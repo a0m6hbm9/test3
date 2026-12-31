@@ -1,3 +1,11 @@
+### SBS廣東話新聞（2027 年 1 月 1 日）
+
+*2027-01-01 09:48*
+
+2027 年 1 月 1 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【環球薈報】年輕人政治冷感？南韓大學生寒冬上街捍衛司法獨立
 
 *2026-12-31 18:39*
@@ -787,11 +795,3 @@ Practise speaking the dialogue from episode #125 Returning or exchanging an item
 *2026-12-18 14:14*
 
 超市集團遭網絡攻擊後，五日內錄得近 1.8 億元銷售額虧損，有分析指，問題將為超市帶來持續衝擊，食品市場加價風險是否在所難免？ #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 多州假期實施雙倍扣分 一地改例加強道路安全
-
-*2026-12-18 13:13*
-
-聖誕新年假期來臨，多地對交通違例實施雙倍扣分。另外昆州放寬「死火燈」使用規定，以提高道路安全。 #sbsaudiopodcast #sbscantonese #cantonese

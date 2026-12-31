@@ -1,88 +1,120 @@
-### 天氣預報／大陸冷氣團南下 北東轉雨各地降溫
+### 任內最後新年演說談功過 馬克宏：歷史自有評斷
 
-*2027-01-01 07:02｜王育偉*
+*2027-01-01 07:39｜吳寧康*
 
-[Rti央廣新聞] 中央氣象署指出，今天(1日，元旦)大陸冷氣團南下，迎風面的北部、東半部地區及恆春半島有局部短暫雨，...
+[Rti央廣新聞] 法國總統馬克宏(Emmanuel Macron)在31日除夕夜發表任內最後一次新年演說，呼籲民眾在明年的總統大選傳...
 
-中央氣象署指出，今天(1日，元旦)大陸冷氣團南下，迎風面的北部、東半部地區及恆春半島有局部短暫雨，中部山區也有零星短暫雨，其他地區則為多雲到晴。溫度方面，白天中部以北及宜花地區氣溫明顯下降，高溫約攝氏17至19度，南部及台東約21至24度；入夜後氣溫將進一步下降，西半部及宜蘭地區低溫普遍為12至13度，花東約15至16度，請做好保暖工作。
+法國總統馬克宏(Emmanuel Macron)在31日除夕夜發表任內最後一次新年演說，呼籲民眾在明年的總統大選傳達出他們的聲音，表示投票是一種「抵抗行動」。
 
-離島天氣：澎湖多雲時陰，16至20度；金門晴時多雲，10至16度；馬祖晴時多雲，10至13度。
+身為歐元區第二大經濟體的法國，將在2027年4月選出接替馬克宏的新總統。2017年上台的馬克宏在2022年勝選連任，他因為法律限制無法再次尋求連任。
 
-東北風明顯偏強，本島各沿海及澎湖、馬祖、蘭嶼、綠島有平均風6級以上或陣風8級以上發生的機會；基隆北海岸、東北部及東部沿海也有長浪發生的機會，請多加留意。
+在法國今年最後的晚間新聞轉播中，這位即將卸任的中間派總統祈願法國擁有「抵抗的精神與對未來的渴望」。他表示，「投票是一種抵抗行動」。
 
-根據環境部空氣品質預報資訊，今天環境風場為東北風，可能挾帶境外污染物移入，中南部位於下風處，污染物容易累積；彰化以南沿海地區風速較強，可能引發地表揚塵，影響空氣品質及能見度。花東空品區為「良好」等級；竹苗、宜蘭空品區為「普通」等級；北部、中部、雲嘉南、高屏空品區及金門、澎湖為「橘色提醒」等級；馬祖為「紅色警示」等級。
+民調顯示，極右派候選人瑪琳．雷朋(Marine Le Pen)在競逐總統大位的聲勢領先，其次則是極左派的梅蘭雄(Jean-Luc Mélenchon)。
 
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+馬克宏準備卸任之際，正值國際投資人日益關切約佔國內生產毛額(GDP)120%的法國公債，這遠超過歐盟的60%上限。
 
+最近數月由學生主導的抗議撼動了這個國家，他們要求更好的學習環境、並譴責生活成本日益高漲。
 
----
-### 川普政府新人事 環保署長出任駐聯合國代理大使
+這位誓言要工作到最後一刻的總統表示，過去10年來為法國服務一直是「此生的最高榮幸」，但他也坦承有部份失敗。「我們不是每件事都成功。我承擔起自己應負的責任」。
 
-*2027-01-01 06:54｜吳寧康*
+馬克宏並補充說，「我未能說服人們，我們需要工作更多年來維持我們的退休金制度，健全我們的公共財政、並捍衛我們的獨立性」。
 
-[Rti央廣新聞] 美國總統川普(Donald Trump)31日表示，環境保護署(EPA)署長澤爾丁(Lee Zeldin)將兼任美國駐聯合國代...
+馬克宏在2023年主打的退休金改革把退休年齡從62歲提高到64歲，引爆長達數月的示威抗議，最後法國總理勒克努(Sébastien Lecornu)為了在懸峙國會(hung parliament)強行通過一項預算案而放棄這項改革計畫。
 
-2027-01-01 06:54(01-01 06:56更新)
+馬克宏為遏制極右派推進在2024年舉行提前大選，但他輸掉了國會多數優勢，反倒是瑪琳．雷朋的「國民聯盟」(National Rally)成為下議院的最大單一政黨。
 
-美國總統川普(Donald Trump)31日表示，環境保護署(EPA)署長澤爾丁(Lee Zeldin)將兼任美國駐聯合國代理大使。在這之前，川普已任命現任駐聯合國大使瓦爾茲(Mike Waltz)出任白宮新聞秘書。
-
-川普31日在社群媒體發文說，「我很高興宣布澤爾丁除了擔任環保署署長之外─他的工作表現傑出，也將成為美國駐聯合國代理大使，即刻生效」。
-
-川普表示，澤爾丁「不只將倡導全球的和平與穩定，也將確保美國因為靠實力確保和平(PEACE THROUGH STRENGTH)而受到肯定！」
-
-一旦任命為正式大使，則需要經由參議院批准。
+這位總統說，「時間會流逝，歷史自有評斷」。
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
 
 ---
-### 美股封關日收黑　標普500全年漲幅收斂至6%
+### 白宮：對加拿大汽車及零組件關稅將提高至35%
 
-*2027-01-01 06:21｜吳寧康*
+*2027-01-01 07:31｜沈鎮江*
 
-[Rti央廣新聞] 美股主要指數31日再度收跌。華爾街股市雖在2026年最後一週連4黑，全年仍以上漲作收。標準普爾500指數全...
+[Rti央廣新聞] 白宮12月31日表示，將對進口至美國的加拿大汽車及汽車零組件加徵關稅，稅率從目前的25%調高至35%，象徵...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/aa339cf4-8f3f-4ad1-babc-4b9824f9b65a.jpg?w=1200&ssl=1&quality=75"></div>
+2027-01-01 07:31(01-01 07:34更新)
 
-華爾街股市雖在2026年最後一週連4黑，全年仍以上漲作收。圖為華爾街路標。( 資料照)
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/dca8417a-d2b6-4a5b-bf94-80cbd3ff429f.jpg?w=1200&ssl=1&quality=75"></div>
 
-美股主要指數31日再度收跌。華爾街股市雖在2026年最後一週連4黑，全年仍以上漲作收。標準普爾500指數全年上漲6.1%，但之前3年的漲幅均達兩位數。綜合路透社與CNBC等媒體報導，道瓊工業指數下跌441.73點或0.88%，收報49520.78點，全年上漲3%。標普500指數下滑65.83點或0.90%，收在7265.61點，全年上漲6.1%。那斯達克綜合指數下跌236.65點或0.96%，收24493.17點，全年上漲5.4%。費城半導體指數挫跌151.43點或1.60%，收9339.92點，但全年大漲31.9%。
+美國將對自加拿大進口的汽車及汽車零組件加徵關稅，稅率從目前的25%調高至35%。
 
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+白宮12月31日表示，將對進口至美國的加拿大汽車及汽車零組件加徵關稅，稅率從目前的25%調高至35%，象徵美國總統川普對北方鄰國的施壓再度升級。
 
+美國國家廣播公司新聞網（NBC News）報導，最新稅率低於川普（Donald Trump）最初揚言課徵的50%，且初步看來並未納入他原先宣布將涵蓋的大型卡車。
 
----
-### 台北跨年逾12萬人觀101煙火 蔣萬安許願幸福帶進2027
+目前美國對加拿大汽車業課徵的關稅為25%。
 
-*2027-01-01 06:17｜王育偉*
+白宮聲明指出，這項關稅將「於商務部在聯邦公報（Federal Register）刊登公告後一週內生效」，但未說明何時刊登公告。
 
-[Rti央廣新聞] 台北跨年晚會昨晚(31日)熱力開唱，後來雖飄起細雨，觀傳局發布至11時人潮續增至12.3萬人次，並在鐵肺天...
+業界警告，調高進口關稅將對加拿大及美國造成「災難性」衝擊。
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/401ca1fb-bef9-4e2a-9c44-606ec6e6135a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台北跨年晚會由市長蔣萬安壓軸登場齊聲倒數迎來101煙火、許願幸福帶進2027。(FB@蔣萬安)</em></p>
-
-台北跨年晚會昨晚(31日)熱力開唱，後來雖飄起細雨，觀傳局發布至11時人潮續增至12.3萬人次，並在鐵肺天后A-Lin熱唱後，由市長蔣萬安壓軸登場齊聲倒數迎來101煙火、許願幸福帶進2027。 「台北最High新年城-2027跨年晚會」昨晚登場，截至晚間9時，由八三夭、5566、街舞表演-捷運盃街舞大賽青年組冠軍THE phoenix、Gummy B、孫盛希、小龍女、麋先生、街舞表演-捷運盃街舞大賽成人組冠軍FRESUKI等陸續上台表演。 晚上10時過後，儘管如氣象預報開始飄雨，在戴愛玲、YENA，以及鐵肺天后A-Lin的熱唱下，人潮持續增加。台北市觀傳局發布，至晚上11時，依照電信信令推估，現場參與人數約為12.3萬人次，較10時發布的10萬人次增加。 就在跨年前15分鐘，副市長陳國君、王玉芬及林奕華，台北101董事長賈永婕、新北市長李四川等一一上台。 接著市長蔣萬安壓軸上台，他表示，回顧這一年，台北市有非常精彩的科技、文化、運動，都令人驚艷、感到驕傲，跨年夜最重要是希望大家開開心心迎接新的一年，把所有不如意、不順心、煩惱都留在2026，把所有好運、幸福都帶進2027；同時也希望多些時間陪家人。 李四川則不忘問台下民眾想不想念他，得到熱情的正面回應後，他笑說，自己也想念大家。賈永婕則祝福大家事事順心。最後現場所有人一起倒數計時10秒、點亮未來，在「新年快樂」聲下，展開101煙火秀。
+與此同時，川普仍持續主張加拿大多年來一直占美國便宜，但未提出證據。他8月首次在社群媒體預告擬對加拿大汽車業課徵50%關稅時，就發表過這番說法。
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
 
 ---
-### 烏魯木齊MERS確診病例 WHO：1同住家屬呈陽性反應
+### 府前元旦升旗細雨中旗海飄揚　民眾盼台灣平安、國運昌隆
 
-*2026-12-31 23:11｜余思瑩*
+*2027-01-01 07:23｜江昭倫*
 
-[Rti央廣新聞] 世界衛生組織(World Health Organization, WHO)今天(31日)表示，在中國新疆烏魯木齊確診的「中東呼吸症...
+[Rti央廣新聞] 2027年第一天，總統府前飄著細雨，仍吸引許多民眾一早前來參加元旦升旗典禮，現場旗海飄揚，賴清德總統...
 
-世界衛生組織(World Health Organization, WHO)今天(31日)表示，在中國新疆烏魯木齊確診的「中東呼吸症候群」(Middle East respiratory syndrome, MERS)病例中，其中一名患者的同住家人經檢測呈陽性反應。
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/e21f47e3-31a3-4f4e-b5a0-7282b7f61b1b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年元旦總統府升旗典禮，民眾不畏細雨，揮舞手中國旗，府前旗海飄揚。（江昭倫 攝）</em></p>
 
-中國本月稍早證實烏魯木齊出現3起MERS病例，這是中國自2015年以來首度出現的病例，其中包括一名已死亡的年長女性。
+2027年第一天，總統府前飄著細雨，仍吸引許多民眾一早前來參加元旦升旗典禮，現場旗海飄揚，賴清德總統也現身向民眾揮手致意。迎接新的一年，民眾紛紛許下新年願望，期盼台灣和平穩定、經濟向好，小朋友則希望考試順利、趕快長高。
 
-世衛表示，這起陽性個案並無症狀，且據報沒有接觸動物或前往該地區以外的旅遊史。世衛補充表示，相關情況目前仍在調查中。
+2027年元旦總統府升旗典禮清晨4時30分開放民眾進場，儘管天空飄著細雨，仍不減民眾熱情。主辦單位除了發送小國旗，也準備限量3,500份國防飄帶及守護御守，為民眾送上新年祝福。
 
-世衛表示，仍需進行進一步的流行病學與實驗室調查，才能釐清這是否屬於新增感染案例，並評估人傳人的可能性。
+北一女中樂儀旗隊在元旦總統府升旗典禮暖場演出，展現青春活力。（江昭倫 攝）
 
-根據中國疾病預防控制局提供的資訊，這3起確診病例在出現症狀前的14天內，均無國際旅遊史，也未曾離開過烏魯木齊。
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/RTI/content/741f76e3-0f57-456a-9291-ddd43a0589d5.jpg?w=1200&ssl=1&quality=75"></div>
 
-MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危險。該病毒主要由受感染的單峰駱駝傳播給人類，但也可能在人與人之間傳播。
+今年升旗典禮首度由台灣國防產業發展協會主辦，以「守護和平，你我一起」為主題，特別將國防產業25種真實工作聲響融入音樂創作，結合北一女中及建中樂儀旗隊、雷昇傳藝劇團、瘋戲樂工作室，以及Luxy Boyz的光影機械舞等演出，透過不同藝術形式，呈現守護台灣的力量。國防部示範樂隊暨三軍儀隊也帶來精彩操演。
+
+賴清德總統現身升旗典禮，向現場民眾揮手致意。上午6時27分，升旗典禮正式登場，今年特別邀請造船、航太、資安、無人載具及國防後勤等五大國防產業第一線職人代表，攜手海軍官校合唱團領唱國歌。
+
+總統賴清德出席2027年元旦升旗典禮，向現場民眾揮手致意，共迎新年。（江昭倫 攝）
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/RTI/content/cc503fa9-8edd-41e2-9768-94edbf12e521.jpg?w=1200&ssl=1&quality=75"></div>
+
+迎接新的一年，民眾也紛紛許下新年願望，從國家和平穩定、經濟發展，到個人生活及學業，大小朋友各有不同的期待。民眾感言：『（原音）感覺今年對於整個和平穩定更有信心，希望工作上跟家人朋友關係都處得更好。』『希望台北越來越棒，就是台灣大家都平安健康、國運昌隆。』『希望可以考試All PASS。』『希望趕快長高！』『經濟越來越好，股票趕快回來。』
+
+升旗典禮結束後，由介壽國中弦樂團接續演出，總統府也舉行元旦大開放活動，今年特別規劃台灣國防產業特展，讓民眾近距離認識國防自主研發成果。
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
+### 中國上海跨年夜 民眾南京路消費廟宇祈福迎新年
+
+*2027-01-01 07:21｜沈鎮江*
+
+[Rti央廣新聞] 跨年夜上海市多個百貨、商圈都延長營業時間、推出季末折扣，把握人潮「促消費」，外灘周邊客流湧現；也...
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/20261231000127.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海外灘商圈為跨年夜延長營業時間，31日晚、跨年夜湧入人潮，現場可見部署大批公安警力。</em></p>
+
+跨年夜上海市多個百貨、商圈都延長營業時間、推出季末折扣，把握人潮「促消費」，外灘周邊客流湧現；也有民眾選在2026年最後一天前往廟宇，為新的一年祈福、祝禱。
+
+上海市官方未舉辦大型跨年倒數活動，百貨、商圈各自辦活動營造節慶氛圍，民眾透過逛街消費、廟宇祈福等方式迎新年。
+
+上海龍華寺31日下午逐漸湧入祈福、祝禱人潮，寺內香火鼎盛。
+
+汪姓民眾表示，每年最後一天都會到龍華寺為新的一年祈福、祝禱，過往若是遇到有煩心的事情，也會傾向到龍華寺走走，跨年夜一般會與親友聚餐度過。
+
+任姓民眾則說，下午到龍華寺祈福，主要是求事業，希望來年工作可以順利；明天是元旦，家裡會在這一天煮湯圓一起享用，象徵好的開始、圓圓滿滿，另也規劃在新年第一天前往浦東滴水湖看煙火秀。
+
+上海市多個百貨、商圈緊貼官方「促消費」政策，透過延長營業時間、推出季末折扣招手消費者。南京路消費商圈連結上海市觀光景點外灘，傍晚逐漸湧入逛街、賞景的遊客，現場也可見大批公安警力部署。
+
+據上海市黃浦區官方統計數據，去年12月31日截至晚間12時，外灘全天累計客流量達42萬人次。
+
+上海地鐵預告將為跨年夜交通疏運需求加開班次、延長營運時間。晚間8時起啟動封站管制，南京東路站、豫園站封站，列車過站不停、出入口關閉，藉此引導人流往附近其他地鐵站移動。
+
+上海市官方未舉辦大型跨年倒數活動與2014年12月31日外灘踩踏事件有關。當天許多民眾聚集上海外灘參與跨年夜活動，有人在樓梯失衡跌倒，引發多人摔倒、疊壓，導致踩踏事件發生，釀成36死、49傷，調查報告認定這是一起管理不當的公共安全責任事件。
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -94,7 +126,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 科幻史詩電影「沙丘：第三部」疑因服飾設計靈感與達賴喇嘛有關，在中國的首映被迫取消，就連央視電影頻...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/e32f4543-aade-4101-9c32-e78e6de88e00.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>「沙丘：第三部」疑因服飾設計靈感與達賴喇嘛有關，導致在中國接連遭禁。圖為沙丘第三部海報。(攝自影片官網)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fe32f4543-aade-4101-9c32-e78e6de88e00.jpg&q=75"></div><p align="center"><em>「沙丘：第三部」疑因服飾設計靈感與達賴喇嘛有關，導致在中國接連遭禁。圖為沙丘第三部海報。(攝自影片官網)</em></p>
 
 科幻史詩電影「沙丘：第三部」疑因服飾設計靈感與達賴喇嘛有關，在中國的首映被迫取消，就連央視電影頻道本將在26、27日重播「沙丘」和「沙丘：第二部」，在媒體報導後也遭撤換。
 
@@ -116,7 +148,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 被控觸犯「港區國安法」遭重判20年的壹傳媒集團創辦人黎智英，21日傳出因急性肝衰竭而被送醫治療，引發...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/4fde6a75-d481-4d33-9fa4-3145d9bab040.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>正在服刑的香港壹傳媒集團創辦人黎智英，21日傳出因急性肝衰竭而被送醫治療。(檔案照)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F4fde6a75-d481-4d33-9fa4-3145d9bab040.jpg&q=75"></div><p align="center"><em>正在服刑的香港壹傳媒集團創辦人黎智英，21日傳出因急性肝衰竭而被送醫治療。(檔案照)</em></p>
 
 被控觸犯「港區國安法」遭重判20年的壹傳媒集團創辦人黎智英，21日傳出因急性肝衰竭而被送醫治療，引發關切。美媒報導，在黎智英健康狀況亮起紅燈下，各界呼籲香港當局和中國領導人習近平發揮政治智慧，讓黎智英保外就醫乃至提前獲釋。
 
@@ -148,7 +180,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 港媒日前披露，美中俄三方會談前，美國建議涉及二戰歷史敘事應稱「中華民國」，但遭北京拒絕。中國大陸...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/49073336-82e4-4e80-944f-aadaf2581c91.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國大陸國台辦今天(23日)聲稱中華人民共和國政府自成立起就「取代中華民國政府」，陸委會則強調，中華民國與中華人民共和國互不隸屬，不存在取代或繼承關係。(黃凡甄 攝)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F49073336-82e4-4e80-944f-aadaf2581c91.jpg&q=75"></div><p align="center"><em>中國大陸國台辦今天(23日)聲稱中華人民共和國政府自成立起就「取代中華民國政府」，陸委會則強調，中華民國與中華人民共和國互不隸屬，不存在取代或繼承關係。(黃凡甄 攝)</em></p>
 
 港媒日前披露，美中俄三方會談前，美國建議涉及二戰歷史敘事應稱「中華民國」，但遭北京拒絕。中國大陸國台辦今天(23日)聲稱中華人民共和國政府自成立起就「取代中華民國政府」，陸委會則強調，中華民國與中華人民共和國互不隸屬，不存在取代或繼承關係。 香港南華早報17日引述知情人士報導，11月19日在深圳舉行的美中俄三方會談前協商過程中，華府提議在涉及第二次世界大戰的表述中，應使用各國當時的國名，即「中華民國」與「蘇聯」，但遭北京拒絕。 最後和平宣言中沒有出現關於二戰歷史相關表述。 中國大陸國台辦發言人張晗今天聲稱，「中華人民共和國中央人民政府，自1949年10月1日成立起，已取代中華民國政府成為代表全中國的唯一合法政府，完全享有和行使中國的主權」，重彈北京一貫的舊調。 對此，陸委會今天下午以書面回應，中華人民共和國在二次大戰結束後4年才成立，二戰的勝利與其無關，且國際文件或條約也從未提及將台灣歸還中華人民共和國。 陸委會強調，中華民國成立迄今屹立不搖，與中華人民共和國互不隸屬，不存在取代或繼承的關係，歷史事實就是歷史事實，不會因為北京當局扭曲的片面敘事而改變。
 
@@ -162,7 +194,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 中國男星張凌赫近期即將迎來生日，不少台灣粉絲計畫發起生日應援，在街頭設置打卡牆。有媒體質疑，此舉...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/0ec3f951-2872-4a3e-82dd-5dd8282e393e.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>針對外界質疑台灣粉絲跨海為中國男星張凌赫舉辦慶生活動，是否涉及統戰，陸委會副主委梁文傑24日表示，政府暫時將相關活動定義為「粉絲經濟」的一環。（黃凡甄 攝）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F0ec3f951-2872-4a3e-82dd-5dd8282e393e.jpg&q=75"></div><p align="center"><em>針對外界質疑台灣粉絲跨海為中國男星張凌赫舉辦慶生活動，是否涉及統戰，陸委會副主委梁文傑24日表示，政府暫時將相關活動定義為「粉絲經濟」的一環。（黃凡甄 攝）</em></p>
 
 中國男星張凌赫近期即將迎來生日，不少台灣粉絲計畫發起生日應援，在街頭設置打卡牆。有媒體質疑，此舉是否可能涉及對台統戰？陸委會副主委梁文傑今天（ 24 日）表示，政府暫時把相關活動定義為「粉絲經濟」的一環，至於張凌赫本人能否來台灣，仍要根據他的言行來決定。
 
@@ -186,9 +218,33 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 美國國會通過嚴格的晶片出口管制包裹法案，美國總統川普（Donald Trump）表態簽署。中國外交部今天（...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/5932a23f-920b-411b-bfce-9a05c5884d33.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國外交部發言人郭嘉昆在例行記者會，回答媒體提問。資料照片。(FB＠MFA.CHN)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F5932a23f-920b-411b-bfce-9a05c5884d33.jpg&q=75"></div><p align="center"><em>中國外交部發言人郭嘉昆在例行記者會，回答媒體提問。資料照片。(FB＠MFA.CHN)</em></p>
 
 美國國會通過嚴格的晶片出口管制包裹法案，美國總統川普（Donald Trump）表態簽署。 中國外交部今天（25日）回應，敦促停止經貿和科技問題政治化、武器化，「否則中方必將堅決反制」。 中國外交部發言人郭嘉昆今天下午在例行記者會上回應時5度以「嚴重」形容。 郭嘉昆表示，有關法案嚴重背離兩國元首重要共識和雙方經貿磋商安排，嚴重損害兩國關係，一旦落地實施，將嚴重破壞國際經貿秩序、嚴重衝擊全球半導體產供鏈穩定、嚴重影響國際人工智慧（AI）合作向上向善發展。 郭嘉昆強調，「中方再次敦促美方停止將經貿和科技問題政治化、武器化，不得推動法案落地生效、落地實施，否則中方必將堅決反制」。 美國參、眾兩院先後通過包裹形式的「現代化出口管制法案」（Export Controls Modernization Act），內容整合人工智慧監督法案（AI Overwatch Act）、硬體技術管制多邊協調法案（MATCH Act）以及晶片安全法案（Chip Security Act）等三大配套。 川普於當地時間24日對媒體表態，將簽署法案以加強限制中國取得美國的先進人工智慧晶片，川普同時向媒體表示，「我們跟中國的關係非常好，我想他們了解現在的局勢」。
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
+### 烏魯木齊MERS確診病例 WHO：1同住家屬呈陽性反應
+
+*2026-12-31 23:11｜余思瑩*
+
+[Rti央廣新聞] 世界衛生組織(World Health Organization, WHO)今天(31日)表示，在中國新疆烏魯木齊確診的「中東呼吸症...
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/04723990-f552-4370-9be0-f3c3abf86f9c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>世界衛生組織31日表示，在中國新疆烏魯木齊確診的「中東呼吸症候群」病例中，其中一名患者的同住家人經檢測呈陽性反應。</em></p>
+
+世界衛生組織(World Health Organization, WHO)今天(31日)表示，在中國新疆烏魯木齊確診的「中東呼吸症候群」(Middle East respiratory syndrome, MERS)病例中，其中一名患者的同住家人經檢測呈陽性反應。
+
+中國本月稍早證實烏魯木齊出現3起MERS病例，這是中國自2015年以來首度出現的病例，其中包括一名已死亡的年長女性。
+
+世衛表示，這起陽性個案並無症狀，且據報沒有接觸動物或前往該地區以外的旅遊史。世衛補充表示，相關情況目前仍在調查中。
+
+世衛表示，仍需進行進一步的流行病學與實驗室調查，才能釐清這是否屬於新增感染案例，並評估人傳人的可能性。
+
+根據中國疾病預防控制局提供的資訊，這3起確診病例在出現症狀前的14天內，均無國際旅遊史，也未曾離開過烏魯木齊。
+
+MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危險。該病毒主要由受感染的單峰駱駝傳播給人類，但也可能在人與人之間傳播。
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -768,7 +824,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 中國經濟失衡日益嚴重，至今卻未爆發全面性危機。「想想論壇」今天(30日)發布「2026中國觀測報告」指出...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261230000054.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>「2026中國觀測報告」計畫主持人、台灣大學政治學系副教授陶儀芬指出，中國高度集權的政經體制賦予其延緩危機的韌性，卻也逐漸喪失經濟自我修復能力，最終恐怕將陷入類似蘇聯的長期停滯。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261230000054.jpg&q=75"></div><p align="center"><em>「2026中國觀測報告」計畫主持人、台灣大學政治學系副教授陶儀芬指出，中國高度集權的政經體制賦予其延緩危機的韌性，卻也逐漸喪失經濟自我修復能力，最終恐怕將陷入類似蘇聯的長期停滯。</em></p>
 
 中國經濟失衡日益嚴重，至今卻未爆發全面性危機。「想想論壇」今天(30日)發布「2026中國觀測報告」指出，中國高度集權的政經體制賦予其延緩危機的韌性，卻也逐漸喪失經濟自我修復能力，最終恐怕將陷入類似蘇聯的長期停滯。
 
@@ -942,39 +998,13 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 
 ---
-### 稱台灣就是中國 學者：川普為反擊國會 向北京表態反對晶片法案
-
-*2026-12-30 11:00｜劉明琦*
-
-[Rti央廣新聞] 川普日前在談論出口管制現代化法案時，發表台灣是中國的一部份言論。學者分析，川普此舉除了受今年4...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F958e1cd7-2db0-4881-8d30-e98dcce7b30a.jpg&q=75"></div><p align="center"><em>美國總統川普(Donald Trump)日前發文聲稱不會簽署「出口管制現代化法案」，並稱「幾乎所有晶片都在中國(台灣！)製造」，引發各界討論。</em></p>
-
-川普日前在談論出口管制現代化法案時，發表台灣是中國的一部份言論。學者分析，川普此舉除了受今年4次「川習會」、北京持續灌輸對台立場的影響外，更是為了反擊美國國會，藉此向北京釋出他反對晶片管制法案的訊號。
-
-美國總統川普27日在「真實社群」（Truth Social）發文聲稱不會簽署「出口管制現代化法案」，並稱「幾乎所有晶片都在中國（台灣！）製造」。另外，美國新聞網站Axios也報導，白宮以川普名義發送給共和黨議員的訊息中，稱台灣「就是中國」，並警告該法案恐使中國攻台「不可避免」。
-
-對此，中華亞太菁英交流協會秘書長王智盛表示，北京利用今年4次的「川習會」，想方設法向川普灌輸北京對台政策的立場與看法，某種程度上影響了川普對台灣在兩岸關係上的認知。
-
-此外，王智盛更 指出，川普選擇在此刻發表相關言論，更大原因與晶片管制法案有關。由於該法案牽動川普過去一年來努力營造良好的美中關係，讓川普覺得在這個議題上必須向美國國會反擊，且要讓北京感受到川普是反對晶片管制法案的立場與態度。
-
-王智盛說：『(原音)某種程度我們覺得說川普可能是在對於這個晶片管制法案的反對，因為會涉及到他跟這一年來努力營造他自認的這種美中的良好的關係，跟習近平的這種交情等等，而讓川普覺得說在這個議題上面他要(與國會)有所反擊，而反擊的方式某種程度當然要讓這個北京感受到他在晶片管制法案上面的一個反對的態度跟立場。』
-
-日本資深媒體人矢板明夫日前也在社群平台 X 上發文表示，川普這些話從邏輯上看，有些說不通，川普一面批評晶片出口管制法案，一面卻選擇不簽署也不行使否決權，讓法案自動生效。矢板明夫認為，川普這番話「很可能主要是說給習近平聽的」。
-
-矢板明夫強調，身為美國總統將台灣稱為中國的一部分，非常錯誤且不負責任，台灣政府理應嚴正表達立場。但若觀察美國國會剛通過加速對台軍售的《豪豬法案》，以及美國在台協會（AIT）多次呼籲台灣強化自我防衛能力等具體行動，美國協助台灣抵禦中國侵略的大方向，迄今並沒有根本性的改變。
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
 ### MyData 遭駭 金管會：民眾若換身分證字號 金融服務衝擊大
 
 *2026-12-31 21:19｜陳林幸虹*
 
 [Rti央廣新聞] 政府個人化資料自主運用平台(MyData)遭駭客入侵，引發民眾擔心金融帳戶安全。金管會今天(31日)表示，目...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/f1d2b37d-9e8f-4025-900d-8e0c158f93f8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>針對MyData 遭駭事件， 金管會表示，民眾若換身分證字號， 金融服務衝擊較大。資料照片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Ff1d2b37d-9e8f-4025-900d-8e0c158f93f8.jpg&q=75"></div><p align="center"><em>針對MyData 遭駭事件， 金管會表示，民眾若換身分證字號， 金融服務衝擊較大。資料照片。</em></p>
 
 政府個人化資料自主運用平台(MyData)遭駭客入侵，引發民眾擔心金融帳戶安全。 金管會 今天(31日)表示，目前並沒有金融機構系統受影響，也沒有銀行資料外洩，未接獲金融機構重大偶發事件通報。不過，若有民眾因保險起見更換身分證字號，對後續金融服務衝擊較大。
 
@@ -1044,7 +1074,7 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 [Rti央廣新聞] 2027年即將到來，金管會今天(29日)公布保險業六大新制，將陸續上路。涵蓋「數位資安防護、保單資訊揭露...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/a2517282-b08c-4551-873f-ebbad53bfba2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金管會29日公布保險業6大新制。圖為保險局副局長蔡火炎。資料照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fa2517282-b08c-4551-873f-ebbad53bfba2.jpg&q=75"></div><p align="center"><em>金管會29日公布保險業6大新制。圖為保險局副局長蔡火炎。資料照。</em></p>
 
 2027年即將到來，金管會今天(29日)公布保險業六大新制，將陸續上路。涵蓋「數位資安防護、保單資訊揭露、弱勢借款紓困、機車駕訓獎勵」等四大民眾有感措施，以及「放寬創投持股限制、新增專案投資事業」2項引導保險資金挹注實體經濟的法規鬆綁，全面強化保戶權益與資金運用效率。
 
@@ -1068,7 +1098,7 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 [Rti央廣新聞] 為降低勞工從屋頂墜落、施工架倒塌等重大職災發生的風險，勞動部今天(22日)公告，明年元旦起，雇主在安...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/264c5ded-c0be-4c86-b332-ff55a19c5571.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>勞動部表示，明年元旦起，雇主在安排勞工從事法定危險作業前，必須先完成風險評估、做好安全防護，並向勞動檢查機構通報。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F264c5ded-c0be-4c86-b332-ff55a19c5571.jpg&q=75"></div><p align="center"><em>勞動部表示，明年元旦起，雇主在安排勞工從事法定危險作業前，必須先完成風險評估、做好安全防護，並向勞動檢查機構通報。</em></p>
 
 為降低勞工從屋頂墜落、施工架倒塌等重大職災發生的風險，勞動部今天(22日)公告，明年元旦起，雇主在安排勞工從事法定危險作業前，必須先完成風險評估、做好安全防護，並向勞動檢查機構通報。新制上路初期將有3個月的宣導及輔導期。
 
@@ -1116,7 +1146,7 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 2026-12-31 18:31(12-31 18:33更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/9da541a9-b290-42a9-97df-3c0df77ec28a.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F9da541a9-b290-42a9-97df-3c0df77ec28a.jpg&q=75"></div>
 
 台灣中油31日表示，2027年1月民生、工業用戶天然氣價格不予調整。(圖：台灣中油臉書)
 
@@ -1160,7 +1190,7 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 [Rti央廣新聞] 2026年新台幣匯市正式封關，由於股市陰霾未散，外資持續匯出，新台幣匯價摜破33元整數大關後，遲遲無法...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/7269c1df-9bc6-49ad-932d-2408e77d0e10.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>由於股市陰霾未散，外資持續匯出，2026年新台幣匯市封關以33.088元兌1美元作收，貶值3.8分，創下23年最低封關價。 (圖:中央社)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F7269c1df-9bc6-49ad-932d-2408e77d0e10.jpg&q=75"></div><p align="center"><em>由於股市陰霾未散，外資持續匯出，2026年新台幣匯市封關以33.088元兌1美元作收，貶值3.8分，創下23年最低封關價。 (圖:中央社)</em></p>
 
 2026年新台幣匯市正式封關，由於股市陰霾未散，外資持續匯出，新台幣匯價摜破33元整數大關後，遲遲無法收復失土，今天(31日)收盤價為33.088元，貶3.8分，創下23年最低封關價。全年重貶1.65元，不只將去年升值的1.343元全數吐光，也是近5年來第四度收黑。
 
@@ -1186,7 +1216,7 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 [Rti央廣新聞] 台北股市今天(31日)迎來2026年最後一個交易日，終場下跌240點，跌幅0.62%，收38,835點，未能順利站上4...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261231000007.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台股31日終場下跌240點，收38835點。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261231000007.jpg&q=75"></div><p align="center"><em>台股31日終場下跌240點，收38835點。</em></p>
 
 台北股市今天(31日)迎來2026年最後一個交易日，終場下跌240點，跌幅0.62%，收38,835點，未能順利站上4萬點封關。以全年來看，台股上漲近萬點，大漲9,871點，創下史上最大年度漲點，總市值攀升至新台幣127.36兆元。隨著2027年即將到來，金管會也提醒，明年台股有3項新措施上路，投資人可多加留意。
 
@@ -1238,7 +1268,7 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 [Rti央廣新聞] 2026年台股今天（31日）封關，加權指數收在38835.27點，全年大漲9871.67點，創歷年最大漲點紀錄。晶...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/788cbc72-d20a-4c4c-b8ac-c7ad2082d9dd.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台積電今年上漲600元，收在2150元，市值增加15.55兆元，貢獻大盤4744點。資料照片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F788cbc72-d20a-4c4c-b8ac-c7ad2082d9dd.jpg&q=75"></div><p align="center"><em>台積電今年上漲600元，收在2150元，市值增加15.55兆元，貢獻大盤4744點。資料照片。</em></p>
 
 2026年台股今天（31日）封關，加權指數收在38835.27點，全年大漲9871.67點，創歷年最大漲點紀錄。晶圓代工廠台積電今年上漲新台幣600元，收在2150元，市值增加新台幣15.55兆元，貢獻大盤4744點，為推升台股上揚的一大動力。
 
@@ -1260,7 +1290,7 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 [Rti央廣新聞] 2026年台股今天（31日）封關，集中市場指數以38835.27點作收，全年大漲9871.67點。台灣證券交易所統...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/af44efa4-acfa-4d4b-9c11-e9005ed19e02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台股全年大漲9871點，證交所指出，依11月底台股投資人開戶數約1486萬人換算，每戶股民今年平均大賺約222萬元。資料照片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Faf44efa4-acfa-4d4b-9c11-e9005ed19e02.jpg&q=75"></div><p align="center"><em>台股全年大漲9871點，證交所指出，依11月底台股投資人開戶數約1486萬人換算，每戶股民今年平均大賺約222萬元。資料照片。</em></p>
 
 2026年台股今天（31日）封關，集中市場指數以38835.27點作收，全年大漲9871.67點。台灣證券交易所統計，全體上市公司2026年封關總市值達新台幣127兆3703億元，較2025年底94兆3589億元增加約33兆元；依11月底台股投資人開戶數約1486萬人換算，每戶股民今年平均大賺約222萬元。
 
@@ -1294,7 +1324,7 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 [Rti央廣新聞] 經濟部投資台灣事務所今天(31日)審核通過今年度最後一批「投資台灣三大方案」申請案共6家、新增新台...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/b3ac009c-80f6-4271-8a8a-317c433d014b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>經濟部投資台灣事務所31日審核通過今年度最後一批「投資台灣三大方案」申請案共6家、新增新台幣79億元投資，使得三大方案今年全年新增投資金額達6,289億。示意圖。(Rti)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fb3ac009c-80f6-4271-8a8a-317c433d014b.jpg&q=75"></div><p align="center"><em>經濟部投資台灣事務所31日審核通過今年度最後一批「投資台灣三大方案」申請案共6家、新增新台幣79億元投資，使得三大方案今年全年新增投資金額達6,289億。示意圖。(Rti)</em></p>
 
 經濟部投資台灣事務所今天(31日)審核通過今年度最後一批「投資台灣三大方案」申請案共6家、新增新台幣79億元投資，使得三大方案今年全年新增投資金額達6,289億，創方案自2019年推動以來的次高紀錄。經濟部表示，這展現企業持續看好台灣投資環境，也反映企業以實際投資行動深耕台灣、布局未來的決心。
 
@@ -1326,7 +1356,7 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 [Rti央廣新聞] 金價恐將寫下2013年以來最大年度跌幅，為動盪的一年畫下句點。在美伊戰爭、人工智慧(AI)投資熱潮退燒，...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/9a8c5d98-faff-4173-a2f8-e3c83489c15b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>在美伊戰火與美國升息等壓力下，今年黃金價格恐創下2013年以來最大年度跌幅。示意圖。(圖：Unsplash)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F9a8c5d98-faff-4173-a2f8-e3c83489c15b.jpg&q=75"></div><p align="center"><em>在美伊戰火與美國升息等壓力下，今年黃金價格恐創下2013年以來最大年度跌幅。示意圖。(圖：Unsplash)</em></p>
 
 金價恐將寫下2013年以來最大年度跌幅，為動盪的一年畫下句點。在美伊戰爭、人工智慧(AI)投資熱潮退燒，以及美國聯準會升息等全球貨幣緊縮趨勢夾擊下，貴金屬行情大逆轉。
 
@@ -1360,7 +1390,7 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 [Rti央廣新聞] 2027年即將到來，經濟部長龔明鑫今天(31日)受訪指出，明年雖然面臨美國新的晶片管制法案、美國新國會與...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/406a0dfa-ef29-4981-80bb-84eb45c48a9f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>對於明年台灣經濟，經濟部長龔明鑫31日表示，樂觀以對，應有機會衝過7%。(謝佳興 攝)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F406a0dfa-ef29-4981-80bb-84eb45c48a9f.jpg&q=75"></div><p align="center"><em>對於明年台灣經濟，經濟部長龔明鑫31日表示，樂觀以對，應有機會衝過7%。(謝佳興 攝)</em></p>
 
 2027年即將到來，經濟部長龔明鑫今天(31日)受訪指出，明年雖然面臨美國新的晶片管制法案、美國新國會與行政部門的磨合，但他認為AI大趨勢不變、傳產已有復甦，預料將持續挹注台灣出口，且經濟部持續輔導百工百業導入AI，應可發揮政策效果；另一方面，明年政府歲出預算約新台幣3.9兆元，創歷史新高，年增約3成，是明年內需的重要支柱，因此他對於明年經濟成長率樂觀看待，且有機會衝過7%。
 
@@ -1404,7 +1434,7 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 [Rti央廣新聞] 國家實驗研究院台灣海洋科技研究中心(國研院海洋中心)自主研發設計的水下遙控無人載具(ROV)「Explorer...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261231000031.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為水下遙控無人載具Explorer-2000。（國研院提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261231000031.jpg&q=75"></div><p align="center"><em>圖為水下遙控無人載具Explorer-2000。（國研院提供）</em></p>
 
 國家實驗研究院台灣海洋科技研究中心(國研院海洋中心)自主研發設計的水下遙控無人載具(ROV)「Explorer-2000」成功克服深海重壓，首度突破千米海深，為台灣的海洋研究締造新里程碑。 ROV是科學家探索深海的重要工具，廣泛應用於海洋生態觀測、海底資源探勘、海底電纜與管線檢測，以及海難搜尋與打撈等工作。 國研院海洋中心於12月24日在小琉球西南方海域附近，以自主研發設計、作業深度2000公尺的「Explorer-2000」ROV，成功下潛至水深1059公尺處，並拍錄到深海生物的近距離影像，是台灣海洋科學界首度以自製的ROV完成千米級的實際海下測試。 在海水中，每下潛10公尺會增加一個大氣壓，物體表面每平方公分要多承受1公斤重壓。國研院海洋中心說明，潛入海洋要戰勝深度帶來的壓力，加上海底暗流洶湧，突發變故多，水面上的操作人員僅能透過影像及數據來推斷與控制ROV，困難度比想像高上許多。 國研院海洋中心曾於2019年以「勵進」研究船搭載的深海工作級ROV，成功尋獲失事幻象2000戰機的黑盒子，展現水下載具在重大海事任務中的價值。海洋中心進一步訂定目標，希望2027年能挑戰1500公尺的深度。 國研院海洋中心機電團隊自2008年起自主研製海底地震儀、資料浮標等科研儀器，2016年成功研發觀察型ROV，2021年進一步推出首款輕型工作級ROV。如今團隊已能自行設計並整合水下電源、光纖通訊、控制系統和感測設備，據以加強ROV載具本體，提升水下作業的能力。 為了讓ROV於貼近海床處能穩定操控，國研院海洋中心表示，團隊正在研發電纜管理系統，希望能自動收放纜線，提高載具的靈活移動能力。 過去台灣進行深海研究，往往得花大錢租借或採購國外設備，甚至操作人員都要申請外援。國研院海洋中心表示，掌握ROV的設計與整合技術後，工程團隊能依研究需求調整載具功能，並自行維修與升級，大幅減少對國外的依賴；未來國內產官學研無論是要近距離觀察生物分布、在指定位置採集樣本，或是繪製高精度的海底地圖，都更具自主性。
 
@@ -1420,7 +1450,7 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 2026-12-31 13:58(12-31 13:58更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/d49843d9-26dc-4d1d-b9ba-906c5275105e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fd49843d9-26dc-4d1d-b9ba-906c5275105e.jpg&q=75"></div>
 
 台股31日加權指數下跌240.64點，收38835.27點。成交值約新台幣5356.59億元。
 
@@ -1442,7 +1472,7 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 2026-12-31 12:08(12-31 12:09更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/0ee07d5c-6d50-47e9-b75c-9b3ab51774c6.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F0ee07d5c-6d50-47e9-b75c-9b3ab51774c6.jpg&q=75"></div>
 
 經濟部國際貿易署31日公告指出，自2027年1月1日起，新增無人機零組件專屬貨品號列案，包含螺旋槳、旋翼、起落架、機身及機翼等，都有專屬的貨品號列。（示意圖/Pixabay）
 
@@ -1462,7 +1492,7 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 [Rti央廣新聞] 受前日美股四大指數下跌影響，台股今天(31日)適逢2026年封關日，表現低量震盪，早盤下跌逾580點，最低...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261231000007.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台股31日適逢2026年封關日，表現低量震盪，早盤下跌逾580點，最低來到38,490點，隨後跌幅收斂，11時30分來到38,922點。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261231000007.jpg&q=75"></div><p align="center"><em>台股31日適逢2026年封關日，表現低量震盪，早盤下跌逾580點，最低來到38,490點，隨後跌幅收斂，11時30分來到38,922點。</em></p>
 
 受前日美股四大指數下跌影響，台股今天(31日)適逢2026年封關日，表現低量震盪，早盤下跌逾580點，最低來到38,490點，隨後跌幅收斂，11時30分來到38,922點。分析師指出，外資仍在放假，台股交易量能有限，指數震盪築底，後續需關注新台幣走勢是否大幅回升，若明年外資仍沒有回頭，台股短線料將持續區間震盪。
 
@@ -1486,7 +1516,7 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 2026-12-31 09:37(12-31 09:40更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261231000009.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261231000009.jpg&q=75"></div>
 
 台股31日早盤最多下跌逾500點，來到38490點附近，其中台積電最多下跌40元至2135元。
 
@@ -1508,7 +1538,7 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 [Rti央廣新聞] 與中國的貿易對台灣經濟成長有很大的幫助，一直是提出台灣與中國應多加往來倡議者過去希望說服台灣社會...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/11c82e0c-d3b9-41d4-941d-56c457438d91.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國國務院關稅稅則委員會28日公布「2027年關稅調整方案」，ECFA仍列入協定稅率實施範圍，部分早收清單商品明年續享零關稅。（示意圖)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F11c82e0c-d3b9-41d4-941d-56c457438d91.jpg&q=75"></div><p align="center"><em>中國國務院關稅稅則委員會28日公布「2027年關稅調整方案」，ECFA仍列入協定稅率實施範圍，部分早收清單商品明年續享零關稅。（示意圖)</em></p>
 
 與中國的貿易對台灣經濟成長有很大的幫助，一直是提出台灣與中國應多加往來倡議者過去希望說服台灣社會的主要論點，甚至持續提出 「 台灣經濟倚賴中國論 」 的說法。在馬英九前總統執政時期，我國與中國在 2010 年 6 月 29 日簽署「兩岸經濟合作架構協議」（ ECFA ），當時的國內社會氛圍有持續以 「自由貿易是好的」簡單用詞來強調與中國簽訂 ECFA 的正當性。從 2011 年至 2015 年，我國經濟成長率分別為 3.67% 、 2.22% 、 2.48% 、 4.72% 、 1.47% 。上述的經濟成長表現與近年台灣經濟成長的實際現況， ECFA 對我國經濟的幫助可能是被高估的。
 
@@ -1562,7 +1592,7 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 [Rti央廣新聞] 中華經濟研究院30日舉辦「台灣採購經理人營運展望研討會」，2026年下半年製造業營運狀況擴散指數由上半...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/139bd9f5-39ca-4eb5-9052-19e1a531a502.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年下半年製造業營運狀況擴散指數由上半年的64.1%降至61.0%，採購價格及平均銷售價格擴散指數分別為78.9%及65.4%。示意圖。(AI生成)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F139bd9f5-39ca-4eb5-9052-19e1a531a502.jpg&q=75"></div><p align="center"><em>2026年下半年製造業營運狀況擴散指數由上半年的64.1%降至61.0%，採購價格及平均銷售價格擴散指數分別為78.9%及65.4%。示意圖。(AI生成)</em></p>
 
 中華經濟研究院30日舉辦「台灣採購經理人營運展望研討會」，2026年下半年製造業營運狀況擴散指數由上半年的64.1%降至61.0%，採購價格及平均銷售價格擴散指數分別為78.9%及65.4%。採購價格平均上漲7.8%，售價僅調漲3.5%，兩者漲幅相差4.3個百分點，利潤率擴散指數也由52.0%降至50.6%，接近持平。
 
@@ -1592,7 +1622,7 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 [Rti央廣新聞] 經濟部投資審議會30日召開第38次會議，共通過11件重大投資案，其中，美商輝達(NVIDIA)以新台幣15億元增...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261130000052.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>經濟部投審會通過輝達15億元增資案，用於取得商辦大樓用地的地上權及開發。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261130000052.jpg&q=75"></div><p align="center"><em>經濟部投審會通過輝達15億元增資案，用於取得商辦大樓用地的地上權及開發。</em></p>
 
 經濟部投資審議會30日召開第38次會議，共通過11件重大投資案，其中，美商輝達(NVIDIA)以新台幣15億元增資台灣輝達經典股份有限公司，用於取得商辦大樓用地的地上權及開發。
 
@@ -1632,7 +1662,7 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 [Rti央廣新聞] 美國擴大晶片及算力管制，市場對AI投資回報的疑慮也逐漸升高。中經院表示，預估明年台灣經濟仍有不錯表...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/b7ad6442-6753-4a50-ba0c-354d9e96e9fe.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中經院院長連賢明表示，受惠於AI產業蓬勃發展，台灣今年經濟成長表現超乎預期，預估明年仍可維持不錯的成長力道。示意圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fb7ad6442-6753-4a50-ba0c-354d9e96e9fe.jpg&q=75"></div><p align="center"><em>中經院院長連賢明表示，受惠於AI產業蓬勃發展，台灣今年經濟成長表現超乎預期，預估明年仍可維持不錯的成長力道。示意圖。</em></p>
 
 美國擴大晶片及算力管制，市場對AI投資回報的疑慮也逐漸升高。中經院表示，預估明年台灣經濟仍有不錯表現，後續須觀察第一季美國出口管制細節，以及第二季雲端大廠是否下修資本支出，屆時明年景氣走勢將更為明朗。
 
@@ -1664,7 +1694,7 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 2026-12-30 13:57(12-30 13:58更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/2b0bb011-a72d-4fcd-a2dd-2fc2922ed353.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F2b0bb011-a72d-4fcd-a2dd-2fc2922ed353.jpg&q=75"></div>
 
 台北股市30日盤中一度下挫逾400點，終場加權指數收在39075.91點，上漲301.47點。資料照。
 
@@ -1680,7 +1710,7 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 [Rti央廣新聞] 根據財政部統計，截至今年11月底，累計貿易順差突破2,000億美元，達到2,045億美元。儘管台灣貿易出超創...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/2633f04c-46e1-4e36-9e90-ed7e82259ab7.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>國泰世華銀行首席經濟學家林啟超(左二)30日出席「AI熱潮下資本配置」論壇時，以實證模型角度分析新台幣匯率走勢。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F2633f04c-46e1-4e36-9e90-ed7e82259ab7.jpg&q=75"></div><p align="center"><em>國泰世華銀行首席經濟學家林啟超(左二)30日出席「AI熱潮下資本配置」論壇時，以實證模型角度分析新台幣匯率走勢。</em></p>
 
 根據財政部統計，截至今年11月底，累計貿易順差突破2,000億美元，達到2,045億美元。儘管台灣貿易出超創新高，但新台幣兌美元匯價卻走貶。中研院、中央廣播電臺以及台灣經濟學會今天(30日)連袂舉辦「AI熱潮下資本配置」論壇，與會的經濟學家也分析，以今年來看，外資動向與企業海外布局是影響新台幣匯價走勢的主因。
 
@@ -1702,7 +1732,7 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 [Rti央廣新聞] 中研院經濟所、中央廣播電臺等單位今天(30日)共同舉辦論壇，探討AI熱潮下的資本配置。合作金庫首席經濟...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/5af0bd1c-3e8a-4704-a73f-6fe817a3548c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>合庫金控首席經濟學家暨投顧董事長徐千婷表示，AI熱潮下，台灣缺的不是錢，而是應創造讓企業投資台灣的條件。(謝佳興 攝)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F5af0bd1c-3e8a-4704-a73f-6fe817a3548c.jpg&q=75"></div><p align="center"><em>合庫金控首席經濟學家暨投顧董事長徐千婷表示，AI熱潮下，台灣缺的不是錢，而是應創造讓企業投資台灣的條件。(謝佳興 攝)</em></p>
 
 中研院經濟所、中央廣播電臺等單位今天(30日)共同舉辦論壇，探討AI熱潮下的資本配置。合作金庫首席經濟學家徐千婷表示，在AI需求驅動下，企業獲利屢創新高，資本支出卻落在海外，其關鍵因素為資金配置考量。不過她認為海外投資不見得會削弱台灣經濟，應聚焦該布局能否帶動國內更高附加價值的活動；且台灣缺的不是錢，而是應創造讓企業投資台灣的條件。
 
@@ -1718,7 +1748,7 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 國泰世華銀行首席經濟學家林啟超指出，企業海外布局帶動的國內投資，牽動台灣未來競爭力。(謝佳興 攝)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/RTI/content/38ef3a72-43d4-4d0c-bc38-776b2969d7c2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2FRTI%2Fcontent%2F38ef3a72-43d4-4d0c-bc38-776b2969d7c2.jpg&q=75"></div>
 
 國泰世華銀行首席經濟學家林啟超也提到，全球AI投資熱潮能否延續，將影響台灣未來出口成長，而企業的海外布局能否帶動國內投資，也將決定AI紅利能否持續為台灣累積生產力及競爭力。
 
@@ -1732,7 +1762,7 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 [Rti央廣新聞] 在國科會支持下，成大研究團隊開發固碳再生混凝土及超高性能混凝土(UHPC)技術，除了將廢棄混凝土轉化為...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/0c8f499f-5050-43d6-bb65-5db3ad2bcea1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>在國科會支持下，成大研究團隊開發固碳再生混凝土及超高性能混凝土(UHPC)技術，將廢棄混凝土轉化為再生材料。(蔡芃敏 攝)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F0c8f499f-5050-43d6-bb65-5db3ad2bcea1.jpg&q=75"></div><p align="center"><em>在國科會支持下，成大研究團隊開發固碳再生混凝土及超高性能混凝土(UHPC)技術，將廢棄混凝土轉化為再生材料。(蔡芃敏 攝)</em></p>
 
 在國科會支持下，成大研究團隊開發固碳再生混凝土及超高性能混凝土(UHPC)技術，除了將廢棄混凝土轉化為再生材料，也提升混凝土性能，降低基礎設施的維護成本。團隊說明，此材料已從私人工程逐步推廣至公共工程，未來國道7號及國道1號的新建橋梁工程也將導入。
 
@@ -1778,7 +1808,7 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 [Rti央廣新聞] 美國空襲古巴引發外界擔心美國高額軍事支出和債務問題，美國公債殖利率攀升，美股主要指數收黑，台指期...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261214000006.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美股主要指數收黑，台指期夜盤下跌370點。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261214000006.jpg&q=75"></div><p align="center"><em>美股主要指數收黑，台指期夜盤下跌370點。</em></p>
 
 美國空襲古巴引發外界擔心美國高額軍事支出和債務問題，美國公債殖利率攀升，美股主要指數收黑，台指期夜盤下跌370點。投顧法人表示，台股反彈量能低於近5日平均水準，須留意上檔面臨年線約40595點反壓。 在美國聯準會(Fed)公布12月會議紀要前夕，美股道瓊工業指數29日小幅下挫25.98點或0.05%，收報50455.94點；標普500指數微跌25.57點或0.34%，收在7393.40點。 那斯達克指數滑落154.30點或0.62%，收24936.33點；費城半導體指數下跌190.28點或1.94%，收9634.80點。 美股主要個股表現方面，台積電ADR(美國存託憑證)收盤跌1.56%，輝達跌1.23%，美光跌4.54%，Anthropic跌2.48%，SpaceX漲0.02%。 台股29日終場上漲904.1點，收38774.44點，漲幅2.39%，成交值新台幣5271.72億元，印刷電路板(PCB)及共同封裝光學(CPO)概念股多檔收漲停。三大法人合計買超378.41億元，其中自營商買超73.43億元，投信買超80.54億元，外資及陸資買超224.44億元。 產業訊息部分，代工廠英業達擴大北美人工智慧(AI)伺服器布局，董事會通過對北美地區子公司現金增資6000萬美元(約新台幣19.8億元)，並規劃投入2.2億美元作為美國休士頓廠房裝修成本；同時決議授權處分穩懋半導體股票逾406萬股，以健全財務結構。 面板驅動晶片和記憶體封測廠南茂29日宣布，規劃以新台幣2.278億元參與半導體設備技術服務與智慧製造廠捷創科技私募普通股現金增資案，預計取得7.74%股權，深化雙方在半導體測試設備技術服務、維修量能與智慧製造系統整合領域策略合作關係。
 
@@ -1792,7 +1822,7 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 [Rti央廣新聞] 渣打銀行日前公告修改《開戶總約定書》，將新增「帳戶管理費」，從2027年2月15日起生效。一般帳戶若月...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/957231f5-6e65-457a-a05a-82e42312842d.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>渣打銀行擬新增分級帳戶管理費，一般帳戶月均資產未達50萬元者月收100元，引發討論後改口尚無收費時程。資料照</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F957231f5-6e65-457a-a05a-82e42312842d.jpg&q=75"></div><p align="center"><em>渣打銀行擬新增分級帳戶管理費，一般帳戶月均資產未達50萬元者月收100元，引發討論後改口尚無收費時程。資料照</em></p>
 
 渣打銀行日前公告修改《開戶總約定書》，將新增「帳戶管理費」，從2027年2月15日起生效。一般帳戶若月均資產未達新台幣50萬元，擬每月收取100元，引發熱議。金管會今天(29日)在回覆媒體提問時表示，會設兩條件把關，避免渣打銀違反公平待客原則。
 
@@ -1814,7 +1844,7 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 [Rti央廣新聞] 近期有民眾在通訊軟體LINE收到「2027年最新稅務審查通告，請電腦查閱.zip」的不明壓縮檔，數發部資安署...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/9ddd418c-778e-491d-b822-11f09dc1328e.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>近期LINE流傳「2027年最新稅務審查通告，請電腦查閱.zip」及「2026年違規違紀人員稽查名單公示，請在電腦端查閱.zip」等不明壓縮檔，資安署提醒民眾切勿任意下載或開啟。示意圖。(圖：翻攝LINE官網)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F9ddd418c-778e-491d-b822-11f09dc1328e.jpg&q=75"></div><p align="center"><em>近期LINE流傳「2027年最新稅務審查通告，請電腦查閱.zip」及「2026年違規違紀人員稽查名單公示，請在電腦端查閱.zip」等不明壓縮檔，資安署提醒民眾切勿任意下載或開啟。示意圖。(圖：翻攝LINE官網)</em></p>
 
 近期有民眾在通訊軟體LINE收到「2027年最新稅務審查通告，請電腦查閱.zip」的不明壓縮檔，數發部資安署今天(29日)表示，這類檔案暗藏惡意程式，提醒民眾切勿任意下載或開啟陌生人透過LINE傳送的壓縮檔，即便是親友傳送的檔案，也應保持查證習慣，以免誤觸資安陷阱。
 
@@ -1840,7 +1870,7 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 2026-12-23 11:41(12-23 11:54更新)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F7fddec5d-55d7-43f2-b181-1c111cfdb532.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/7fddec5d-55d7-43f2-b181-1c111cfdb532.jpg?w=1200&ssl=1&quality=75"></div>
 
 美國老牌影星與導演克林伊斯威特(Clint Eastwood)辭世，享耆壽96歲。
 
@@ -1860,7 +1890,7 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 [Rti央廣新聞] 日本明天(26日)起將迎接入冬以來最強寒流，就連東京都心也有機會飄雪。根據預測，明天下午至入夜不久，...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F9a8ad994-c271-4e08-ad94-865f75d215c4.jpg&q=75"></div><p align="center"><em>東京淺草寺細雪紛飛。攝於2026年12月21日。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/9a8ad994-c271-4e08-ad94-865f75d215c4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>東京淺草寺細雪紛飛。攝於2026年12月21日。</em></p>
 
 日本明天(26日)起將迎接入冬以來最強寒流，就連東京都心也有機會飄雪。 根據預測，明天下午至入夜不久，關東南部部分平地可能下雪或降霰。日本海沿岸則將迎來大雪，部分地區48小時降雪量恐達100公分，為年末返鄉及出遊交通增添變數。 日本氣象資訊網站tenki.jp報導，明天至後天(27日)，日本將受到強烈的冬季型氣壓配置影響，北日本及西日本的日本海沿岸地區，上空約1500公尺處將有攝氏零下12度以下的冷空氣流入，是今年入冬以來最強的一波寒流。 關東及東海地區明後2天主要在山區降雪，不過，明天下午關東南部的平地也可能下雪或降霰，東京都心也有機會見到雪花。 這波平地降雪預計從午後持續至入夜不久，時間不長、雪量也不多，但內陸部分地區到了晚間可能覆上一層薄雪，開車出門的民眾須留意路況變化及路面結冰。 相較下，日本海沿岸的雪勢將更為猛烈。北陸、近畿北部及山陰地區受到「日本海寒帶氣團輻合帶」(JPCZ)影響，雪勢可能在短時間內迅速增強，積雪厚度也會快速增加，預計截至27日下午6時的48小時降雪量，部分地區可能達到100公分左右，恐發生車輛受困、交通中斷等情況。 所謂「日本海寒帶氣團輻合帶」，是指來自西伯利亞的冷空氣受到朝鮮半島北部長白山脈阻擋，分成兩股氣流後，在日本海上空重新匯合，使雪雲更容易發展。當這些雪雲接連移入陸地，往往會在短時間內帶來驚人的降雪量。 此外，平時較少下雪的近畿南部、山陽及四國地區，這次也可能出現積雪。北海道及東北地區從今天起不僅雪勢增強，風勢也將逐漸加大，恐因暴風雪導致能見度下降，對交通的影響可能持續至27日。 由於這波寒流正好碰上日本年末返鄉及出遊高峰，專家提醒，民眾出門前除了掌握最新天氣預報，也別忘了確認道路及交通資訊，必要時可考慮調整出發時間或變更路線，避免行程受到大雪影響。
 
@@ -1874,7 +1904,7 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 [Rti央廣新聞] 伊拉克勢力龐大的親伊朗武裝團體「真主黨旅」（Kataib Hezbollah）今天（26日）發布聲明，警告巴格達美...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/7fae4430-d6d7-4f4f-b30e-b3af35a7fa86.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊拉克勢力龐大的親伊朗武裝團體「真主黨旅」26日發布聲明，警告巴格達美國大使館附近居民撤離。圖為駐守巴格達美國大使館的美軍士兵。 (圖：美國國防部)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F7fae4430-d6d7-4f4f-b30e-b3af35a7fa86.jpg&q=75"></div><p align="center"><em>伊拉克勢力龐大的親伊朗武裝團體「真主黨旅」26日發布聲明，警告巴格達美國大使館附近居民撤離。圖為駐守巴格達美國大使館的美軍士兵。 (圖：美國國防部)</em></p>
 
 伊拉克勢力龐大的親伊朗武裝團體「真主黨旅」（Kataib Hezbollah）今天（26日）發布聲明，警告巴格達美國大使館附近居民撤離，並威脅獲美國支持的總理柴迪（Ali al-Zaidi）的商業夥伴。
 
@@ -1900,7 +1930,7 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 [Rti央廣新聞] 在孟加拉前總理哈希納（Sheikh Hasina）即將結束流亡返國之際，當地警方表示，哈希納的上萬名支持者今...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/b1b34d60-3fbf-4298-b2fa-98ec888f977e.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>孟加拉前總理哈希納(Sheikh Hasina)即將結束流亡返國。(路透社/達志影像)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fb1b34d60-3fbf-4298-b2fa-98ec888f977e.jpg&q=75"></div><p align="center"><em>孟加拉前總理哈希納(Sheikh Hasina)即將結束流亡返國。(路透社/達志影像)</em></p>
 
 在孟加拉前總理哈希納（Sheikh Hasina）即將結束流亡返國之際，當地警方表示，哈希納的上萬名支持者今天（26日）上街聲援她，部分人士投擲汽油彈。
 
@@ -1924,7 +1954,7 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 [Rti央廣新聞] 美國有線電視新聞網(CNN)24日報導，風強浪急、海水冰冷刺骨的白令海(Bering Sea)，是美國漁獲量最大的...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/d5910868-ed65-4f70-bf43-49d990f201fb.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>白令海酸化嚴重，科學家警告，恐腐蝕帝王蟹等生物外殼。圖為在遷徙季節，一大群短尾水薙鳥聚集在阿拉斯加白令海島嶼附近的水面上。資料照片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fd5910868-ed65-4f70-bf43-49d990f201fb.jpg&q=75"></div><p align="center"><em>白令海酸化嚴重，科學家警告，恐腐蝕帝王蟹等生物外殼。圖為在遷徙季節，一大群短尾水薙鳥聚集在阿拉斯加白令海島嶼附近的水面上。資料照片。</em></p>
 
 美國有線電視新聞網(CNN)24日報導，風強浪急、海水冰冷刺骨的白令海(Bering Sea)，是美國漁獲量最大的漁場，盛產如紅帝王蟹(red king crab)和雪蟹(snow crab)等高經濟價值的物種。然而，該地區正浮現一項新危機，威脅到這些珍貴物種的繁殖、骨骼與外殼建構、以及生長發育的能力。
 
@@ -1947,6 +1977,46 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 儘管幾乎全球各地的海洋普遍存在部分具腐蝕性的環境，特別是在深海區域，但在太平洋北極海域中，高度酸性環境現在已擴展至從表層到深層的整個水體。此外，此一海域的腐蝕性全年持續存在，強度也遠高於其他海洋的常見水準。
 
 上訴因素已足以讓莫納奇與「2026年北極報告卡」(2026 Arctic Report Card)的其他作者，使用具「廣泛腐蝕性」一詞來形容該地區的海水環境。
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
+### 川普政府新人事 環保署長出任駐聯合國代理大使
+
+*2027-01-01 06:54｜吳寧康*
+
+[Rti央廣新聞] 美國總統川普(Donald Trump)31日表示，環境保護署(EPA)署長澤爾丁(Lee Zeldin)將兼任美國駐聯合國代...
+
+2027-01-01 06:54(01-01 06:56更新)
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/d6a7e0de-6ca5-4418-8dd6-8567eac6cc83.jpg?w=1200&ssl=1&quality=75"></div>
+
+美國環保署署長澤爾丁(Lee Zeldin)將兼任美國駐聯合國代理大使。
+
+美國總統川普(Donald Trump)31日表示，環境保護署(EPA)署長澤爾丁(Lee Zeldin)將兼任美國駐聯合國代理大使。在這之前，川普已任命現任駐聯合國大使瓦爾茲(Mike Waltz)出任白宮新聞秘書。
+
+川普31日在社群媒體發文說，「我很高興宣布澤爾丁除了擔任環保署署長之外─他的工作表現傑出，也將成為美國駐聯合國代理大使，即刻生效」。
+
+川普表示，澤爾丁「不只將倡導全球的和平與穩定，也將確保美國因為靠實力確保和平(PEACE THROUGH STRENGTH)而受到肯定！」
+
+一旦任命為正式大使，則需要經由參議院批准。
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
+### 美股封關日收黑　標普500全年漲幅收斂至6%
+
+*2027-01-01 06:21｜吳寧康*
+
+[Rti央廣新聞] 美股主要指數31日再度收跌。華爾街股市雖在2026年最後一週連4黑，全年仍以上漲作收。標準普爾500指數全...
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/aa339cf4-8f3f-4ad1-babc-4b9824f9b65a.jpg?w=1200&ssl=1&quality=75"></div>
+
+華爾街股市雖在2026年最後一週連4黑，全年仍以上漲作收。圖為華爾街路標。( 資料照)
+
+美股主要指數31日再度收跌。華爾街股市雖在2026年最後一週連4黑，全年仍以上漲作收。標準普爾500指數全年上漲6.1%，但之前3年的漲幅均達兩位數。綜合路透社與CNBC等媒體報導，道瓊工業指數下跌441.73點或0.88%，收報49520.78點，全年上漲3%。標普500指數下滑65.83點或0.90%，收在7265.61點，全年上漲6.1%。那斯達克綜合指數下跌236.65點或0.96%，收24493.17點，全年上漲5.4%。費城半導體指數挫跌151.43點或1.60%，收9339.92點，但全年大漲31.9%。
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -2002,6 +2072,8 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 [Rti央廣新聞] 印度控制的克什米爾部分地區位在喜馬拉雅山區深處1座偏遠村莊發生大規模雪崩，印度官員31日表示至少有...
 
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/fa65b77e-3311-4b14-b4f7-d5cf5c58ca78.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>印度控制的克什米爾部分地區位在喜馬拉雅山區深處1座偏遠村莊發生大規模雪崩，造成至少65人死亡。</em></p>
+
 印度控制的克什米爾部分地區位在喜馬拉雅山區深處1座偏遠村莊發生大規模雪崩，印度官員31日表示至少有65人死亡。這可能會是印度多年來奪走最多人命的雪崩災難之一。 路透社報導，遭雪崩掩埋的村莊是位於古雷茲谷地（Gurez Valley）的GG謝赫（GG Sheikh），距離印控克什米爾（Kashmir）最大城斯利那加（Srinagar）接近200公里遠，開車約需6小時。當地海拔約2400公尺，四周由覆雪群山圍繞，冬季容易數月對外交通中斷。 GG謝赫因遭遇數十年來最強降雪，對外聯繫已完全中斷長達1週，直到31日有雪崩生還者終於到達有通訊訊號的地方求援，災情才傳出。印度總理莫迪（Narendra Modi）已表達哀悼。 印度國務部長辛赫（Jitendra Singh）告訴印度的亞洲國際新聞社（ANI），雪崩可能發生在2、3天前，直到一些村民成功爬下山抵達有訊號地區才得以通報，目前仍有多人失蹤，並已有至少65人喪生，且遺體挖掘工作證實困難。 印控克什米爾本月遭遇極端降雪，當地國會議員阿瑪德汗（Nazir Ahmad Khan）告訴路透社，山區已發生多起雪崩，造成數座村莊過去1週對外隔絕，目前還不清楚有多少人受困。
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
@@ -2042,6 +2114,8 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 [Rti央廣新聞] 全球各地陸續迎來2027年，韓國首爾普信閣稍早舉行33響敲鐘儀式迎接新年。日本各地寺院則敲鐘108響，...
 
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/4dc3c487-9895-4f47-98f2-a4d15c2f8cb1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>全球各地陸續迎來2027年，日本各地佛寺依循傳統儀式敲鐘108下。民眾也前往神社參拜祈福，家家戶戶團聚享用傳統年糕與蕎麥麵。(示意圖/magnific)</em></p>
+
 全球各地陸續迎來2027年，韓國首爾普信閣稍早舉行33響敲鐘儀式迎接新年。日本各地寺院則敲鐘108響，民眾依循傳統跨年習俗，與家人共享年糕與蕎麥麵。 美聯社報導，數以千計韓國民眾擠在首爾市政府附近寒冷的街道上迎接新年。這場持續數小時、結合K-pop與傳統音樂的跨年倒數活動，在傳統敲鐘儀式中達到高潮。 午夜時分，首爾市長吳世勳、藝人、體壇明星及獲選民眾代表，在普信閣敲響歷史悠久的大鐘，現場民眾忙著拍照，並揮動手機燈光。 當局部署數千名警力來維護普信閣及其他跨年倒數場地的安全，包括樓高123層的樂天世界塔，以及由知名女建築師札哈．哈蒂（Zaha Hadid）設計的東大門設計廣場。 日本各地佛寺依循傳統儀式敲鐘108下，藉此滌除被認為是人類苦難根源的世俗慾望。民眾也前往神社參拜祈福，家家戶戶團聚享用傳統年糕與蕎麥麵。 一些人希望新的一年更加和平，曾任銀行員的黑田千惠子（Chieko Kuroda，音譯）在東京與親友聚餐時說：「以前在日本，總覺得戰爭離我們很遙遠，但現在覺得愈來愈近。我很害怕，我想日本每個人都感到憂心。」
 
 東京因下雨及強風，取消原定結合無人機表演的跨年倒數活動，但日本各地其他慶祝活動仍照常舉行。
@@ -2055,6 +2129,8 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 *2027-01-01 05:35｜吳寧康*
 
 [Rti央廣新聞] 法國內政部表示，負責處理身分證、護照及駕照的國家安全憑證局（ANTS）網站31日遭駭，資料被竊，網站已...
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/345a4aa6-a9a0-4ff1-9cf1-849a969aad9c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>法國負責處理身分證、護照及駕照的國家安全憑證局（ANTS）網站31日遭駭，網站已暫停運作。</em></p>
 
 法國內政部表示，負責處理身分證、護照及駕照的國家安全憑證局（ANTS）網站31日遭駭，資料被竊，網站已暫停運作。 法新社報導，內政部表示，作為「預防性措施」，網站已下線，相關服務暫時停止。 法國總理勒克努（Sebastien Lecornu）30日警告，法國正面臨「前所未見的一波」由人工智慧（AI）推動的網路攻擊。在那之前，法國國會的網站曾遭駭客癱瘓。 內政部31日表示：「上午接近中午時，已確認發生資料外洩事件，國家安全憑證局線上服務的個人資料疑似外洩。」
 
@@ -2070,7 +2146,7 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 [Rti央廣新聞] 聯合國(United Nations)今天(31日)表示，超過300名象牙海岸士兵已抵達海地，加入一支由聯合國支持、...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F0a7f482f-353e-487f-875c-264b989a9632.jpg&q=75"></div><p align="center"><em>超過300名象牙海岸士兵抵達海地太子港，加入一支由聯合國支持、旨在打擊幫派暴力的多國部隊。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/0a7f482f-353e-487f-875c-264b989a9632.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>超過300名象牙海岸士兵抵達海地太子港，加入一支由聯合國支持、旨在打擊幫派暴力的多國部隊。</em></p>
 
 聯合國(United Nations)今天(31日)表示，超過300名象牙海岸士兵已抵達海地，加入一支由聯合國支持、旨在打擊幫派暴力的多國部隊。
 
@@ -2366,7 +2442,7 @@ ASN在一份聲明中表示：「由於網路犯罪威脅持續存在，其主�
 
 [Rti央廣新聞] 受到跨年期間的大雪影響，日本航空與全日空已經紛紛取消在北海道等地起降的航班。日本官方今天(31日)召...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F9a8ad994-c271-4e08-ad94-865f75d215c4.jpg&q=75"></div><p align="center"><em>東京淺草寺細雪紛飛。攝於2026年12月21日。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/9a8ad994-c271-4e08-ad94-865f75d215c4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>東京淺草寺細雪紛飛。攝於2026年12月21日。</em></p>
 
 受到跨年期間的大雪影響，日本航空與全日空已經紛紛取消在北海道等地起降的航班。日本官方今天(31日)召開緊急記者會警告，日本大範圍地區接下來一週恐會持續降下警報級大雪。
 
@@ -2383,47 +2459,5 @@ ASN在一份聲明中表示：「由於網路犯罪威脅持續存在，其主�
 受到大陸冷空氣匯流影響，日本北陸地區周邊從1月1日下午到2日的雪勢可能急遽增強。
 
 日本全國各地預料將面臨惡劣的天氣，北海道局部地區可能遭遇猛烈風雪。國交省表示，視降雪情況而定，不排除在大範圍地區預防性封閉高速公路及國道。
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
-### 外國人申請日本配偶簽證時間變長　平均120天
-
-*2026-12-31 16:17｜陳文蔚*
-
-[Rti央廣新聞] 「日本經濟新聞」分析日本官方的數據後於29日報導，與日本人結婚的外國人向日本當局申請「配偶簽證」的...
-
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/8b6217fa-f36b-4de6-8c30-33739acbbb97.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>在審查趨嚴下，外國人申請日本配偶簽證時間已經拉長至新冠疫情前的1.7倍。示意圖。(圖：Pixabay)</em></p>
-
-「日本經濟新聞」分析日本官方的數據後於29日報導，與日本人結婚的外國人向日本當局申請「配偶簽證」的審查時間變長，平均耗時約120天，是COVID-19疫情前的1.7倍。
-
-出入國在留管理廳簡稱入管廳，相當於出入境管理局。
-
-日經統計入管廳每個月公布的數據，並算出10月份核可的配偶簽證平均耗時121.7天，是COVID-19疫情爆發前2019年10月到12月的1.7倍，當時平均耗時73.3天。
-
-已持有配偶簽證的外籍人士，更新簽證所耗的時間為疫情前的1.4倍，而切換到其他名義的簽證則耗時1.6倍的時間；持有日本永久居留權的外籍人士家屬所申請的「永住者配偶等」，10月份核發平均耗時133.7天，也是疫情前的1.6倍。
-
-報導指出，審查時間約從2023年左右開始變長。疫情影響放緩之後，進入日本的人潮增加，也導致入管廳職員業務量增加。
-
-2025年年中起，審查時間進一步延長。日本在留廳相關人士認為，這與審查趨嚴有關。
-
-日本政府以部分外國人不守法的情況引發日本民眾的不安為由，收緊部分居留資格的申請條件。雖然配偶簽證的申請條件不變，但申請門檻自2026年10月起大幅提高。而這兩種簽證經常由入管廳同一部門負責審查。
-
-加上在新制實施前，湧入大量申請案件，據悉也因此影響配偶簽證的審查進度。
-
-經常承辦居留資格申請案件的行政書士(類似代辦)長岡由剛表示，「最近甚至出現審查超過一年的案例，這種事情已經不算罕見。」
-
-日本名城大學教授近藤敦相當熟悉移民政策。他指出，結婚及組織家庭的權利，受到「國際人權法典」(International Bill of Human Rights)所保障。
-
-儘管如此，即便是其他國家也不代表能立刻取得配偶簽證。像是在美國，等待面談可能需要1至2年，因此有批評者認為「家人無法共同生活，已經構成人權侵害」。
-
-歐洲各國的情況則有很大差異。英國約需3個月，但也有國家需要等待逾一年。甚至有法院判例認為，要求申請者長期等待，已侵害其與家人共同生活的權利。
-
-近藤表示，「日本目前的情況還不能直接斷定構成人權侵害，但如果審查時間持續延長，就難以避免受到國際社會批評。政府有必要妥善安排人力，以縮短申請等待時間。」
-
-日本的配偶簽證正式名稱為「日本人的配偶等」，日本籍人士的夫或妻、親生孩子、養子女等人可以申請這種簽證。截至今年6月，日本有15萬3940人持有這種簽證，占居留日本的外國人總數3.6%。
-
-持有這種簽證的人沒有就業等限制，不過必須每半年到5年更新簽證。另外，有5萬7631人持有日本永久居留權配偶等簽證。
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台

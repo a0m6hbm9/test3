@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-31T22:40:07+00:00</updated>
+  <updated>2026-12-31T23:18:27+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,38 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/nt-cabinet-records-1996-clp-mandatory-sentencing/107547134</id>
+    <title>1996 cabinet records show NT grappling with same issues as today</title>
+    <updated>2026-12-31T23:18:27+00:00</updated>
+    <author>
+      <name>Jack Hislop</name>
+    </author>
+    <content type="html"><![CDATA[<p>Newly released records from 1996 show the Country Liberal Party cabinet considered mandatory prison sentences for property offences and planned for Darwin to be Australia's Asian gateway.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/nt-cabinet-records-1996-clp-mandatory-sentencing/107547134"/>
+    <summary>Newly released records from 1996 show the Country Liberal Party cabinet considered mandatory prison sentences for property offences and planned for Darwin to be Australia's Asian gateway.</summary>
+    <category term="State and Territory Government"/>
+    <category term="Crime"/>
+    <category term="Prisons"/>
+    <published>2026-12-31T23:18:27+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/why-i-am-not-chasing-self-improvement-this-year/107420512</id>
+    <title>This year, what if I decide not to improve myself?</title>
+    <updated>2026-12-31T23:00:00+00:00</updated>
+    <author>
+      <name>Carlie Schofield</name>
+    </author>
+    <content type="html"><![CDATA[<p>While there's nothing wrong with wanting to grow, I've started to wonder why so much of the messaging begins with the assumption that who I already am isn't quite enough.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/why-i-am-not-chasing-self-improvement-this-year/107420512"/>
+    <summary>While there's nothing wrong with wanting to grow, I've started to wonder why so much of the messaging begins with the assumption that who I already am isn't quite enough.</summary>
+    <category term="Wellbeing"/>
+    <category term="Mental Wellbeing"/>
+    <category term="Women"/>
+    <published>2026-12-31T23:00:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294</id>
     <title>Ukraine says three people killed during new year truce with Russia</title>
@@ -343,31 +375,5 @@
     <category term="Human Interest"/>
     <category term="Religion"/>
     <published>2026-12-31T18:44:03+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/gadi-eisenkot-faces-first-test-in-anti-arab-protests/107540758</id>
-    <title>Eisenkot faces first test as anti-Arab protests grip Israel</title>
-    <updated>2026-12-31T18:42:58+00:00</updated>
-    <author>
-      <name>Caitlin Kelly</name>
-    </author>
-    <content type="html"><![CDATA[<p>Violence has spiralled in Israel on Saturday nights over the past three weeks as right-wing supporters protest the new Eisenkot government.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/gadi-eisenkot-faces-first-test-in-anti-arab-protests/107540758"/>
-    <summary>Violence has spiralled in Israel on Saturday nights over the past three weeks as right-wing supporters protest the new Eisenkot government.</summary>
-    <category term="World Politics"/>
-    <published>2026-12-31T18:42:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/news-quiz-january-1/107546742</id>
-    <title>Friday news quiz: US strikes Cuba, a pull-up record and an 11yo spiritual leader</title>
-    <updated>2026-12-31T18:30:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Mark the new year with a crack at 2027's first Friday news quiz!
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/news-quiz-january-1/107546742"/>
-    <summary>Mark the new year with a crack at 2027's first Friday news quiz!</summary>
-    <category term="Puzzles"/>
-    <category term="Games"/>
-    <published>2026-12-31T18:30:00+00:00</published>
   </entry>
 </feed>

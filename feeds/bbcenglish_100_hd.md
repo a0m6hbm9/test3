@@ -46,19 +46,19 @@ Some snow, ice and strong winds are in the forecast as people get ready to celeb
 
 
 ---
-### Trump signs legislation to ban Chinese cars from US market
+### Murder arrest as Battersea stab victim named
 
-*2026-12-31 07:20*
+*2026-12-31 21:08*
 
-The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.
+The victim has been named as Jason Ellington. He was found with stab wounds in Battersea.
 
 
 ---
-### Mother found dead at Dulwich home helped women flee violence, family say
+### Trump says US working to get stranded Americans out of Cuba
 
-*2026-12-31 15:45*
+*2026-12-31 21:46*
 
-Melanie Carew's family say she "always believed in the best of people", after her death on Monday.
+The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.
 
 
 ---
@@ -142,6 +142,14 @@ The Scottish singer's remarkable recovery from a stroke has given her a new leas
 
 
 ---
+### The Papers: 'Eric the Dread' and '£1,100 rise in living costs'
+
+*2026-12-31 23:12*
+
+A cold snap and rising household bills are among the stories on the New Year's Day front pages.
+
+
+---
 ### Why has the US banned Chinese cars?
 
 *2026-12-31 15:16*
@@ -150,19 +158,19 @@ Are Chinese cars more advanced than those made in the US or do state subsidies m
 
 
 ---
-### Can the food we eat boost our mood?
-
-*2026-12-31 01:18*
-
-There is a deep connection between our mind and our gut - so could the right foods boost our mental health?
-
-
----
 ### Will shops open on New Year's Day and are trains running? Your festive guide
 
 *2026-12-30 02:22*
 
 From trains and supermarkets to GPs and dentists, here's all you need to know about the New Year period.
+
+
+---
+### Mother found dead at Dulwich home helped women flee violence, family say
+
+*2026-12-31 15:45*
+
+Melanie Carew's family say she "always believed in the best of people", after her death on Monday.
 
 
 ---
@@ -211,14 +219,6 @@ Social media users contacted the police after Clarke posted footage of himself d
 *2026-12-31 12:18*
 
 Police say the teenager was being chased by a beat officer on a bicycle.
-
-
----
-### 'Sabotage' ruled out after HMS Glasgow warship flooded
-
-*2026-12-31 11:49*
-
-'Hostile activity' ruled out after HMS Glasgow warship flooded
 
 
 ---
@@ -310,8 +310,8 @@ Steve Stacey, became the first footballer of African-American heritage to play i
 
 
 ---
-### Everton aiming to have new owners by summer 2027
+### Sutton's predictions v singer-songwriter & Spurs fan Nippa
 
-*2026-12-31 17:01*
+*2026-12-31 15:32*
 
-Everton are optimistic they will have new owners by summer 2027 as talks over a sale progress.
+BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.

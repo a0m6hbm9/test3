@@ -256,6 +256,20 @@
 
 
 ---
+### 一周要闻: 政府总理黎明兴出席湄公河—澜沧江合作第五次领导人会议
+
+*2027-01-01 06:00*
+
+应中国国务院总理李强邀请，越南政府总理黎明兴本周率越南高级代表团出席在广西桂林举行的湄公河—澜沧江合作第五次领导人会议。
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/hsBD5bBjuqtEspIxhI-wzy-wTSIQRm1YHADwooHqIUeehAktCbdpOaoFFTd5Iyhy/images.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>富国岛：从“玉岛”到国际盛会举办地</em></p>
+
+在越南西南部海域，有一座风光旖旎的岛屿。这里碧海蓝天，白沙绵延，热带风光令人流连忘返。它曾以理想度假胜地的形象为人熟知，如今，正朝着更广阔的国际舞台迈进。这就是被誉为越南“珍珠岛”的富国岛。从一个备受游客青睐的海滨度假胜地，到各国领导人和国际宾客汇聚的盛会举办地，富国岛正在经历怎样的转变？2027年APEC又将为这座“珍珠岛”带来哪些新的发展机遇？
+
+標籤：一周要闻、黎明兴、湄公河
+
+
+---
 ### 越南三大特色美食
 
 *2027-01-01 02:34*
@@ -292,23 +306,11 @@
 
 *2026-12-31 21:59｜更新：2026-12-31 22:08*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQtwQgdLgGzyfrgBDCXDUv0mqfQMIaBqA47R50JHbnqKQ9QeJ2AXtlXJmG29AFarFa8A/duong-sat.png.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQtwQgdLgGzyfrgBDCXDUv0mqfQMIaBqA47R50JHbnqKQ9QeJ2AXtlXJmG29AFarFa8A%2Fduong-sat.png.webp&q=75"></div>
 
 越通社河内——越南政府副总理阮文胜日前签署了第468/2026/NĐ-CP号法令，规定越南国家铁路集团有限责任公司（VNR）的特殊运行机制和财务管理制度。 铁路行业服务和货物订购机制 该法令对铁路行业服务及货物的订购与供应活动作出了特殊机制规定。在选择铁路行业服务和货物供应商时，越南国家铁路集团可排除近3个财政年度年均营业收入这一评审指标。在符合招标法、企业法及相关规定并与越南缔结的国际条约相一致的前提下，该集团可将全部或部分服务和货物交付下属单位承担，或向其持有100%注册资本的企业订购。 允许垫付资金处置紧急铁路工程 该法令还规定了越南国家铁路集团对国家铁路基础设施资产进行管理、养护、维修、改造、升级及功能增补的特殊机制。 当出现需立即处置的紧急、迫切项目和工程或突发抢修任务，以确保铁路安全及按载重、速度指令维持列车运行时，越南国家铁路集团可从铁路基础设施资产开发收益或企业资金中垫付经费。该集团须向铁路管理机构报告，并申请追加国家预算。在主管部门下达预算指标后，建设部负责拨付资金并按规定办理垫付款项的决算返还。 投资失败成本可从税后利润中分摊 法令规定，对于特殊、高风险项目和投资中发生的失败成本，在计算应纳税所得额时不得扣除的，在特定情形下可从税后利润中予以处理。具体包括：因规划调整导致不再符合要求且无法按原批复目标和规模继续实施的项目；受政策变化影响致使企业不再具备实施条件的项目；以及经政府总理决定且不违反《厉行节约、反对浪费法》的其他项目。 根据对清算决算金额出具无保留意见的独立审计报告、国家审计报告或监察结论（如有），越南国家铁路集团可自成员委员会批准符合决算条件之日起，决定在最长5年内完成分摊。 将铁路项目纳入国家投资信贷支持范围 法令将以下项目增补纳入国家投资信贷贷款项目清单：机车车辆生产、组装与采购项目；铁路专用运行设备项目；铁路基础设施养护机械设备项目以及服务于铁路交通工具生产、组装的总成、系统及机械零部件项目。 第468/2026/NĐ-CP号法令自2027年2月15日起生效，第五条自2027财政年度起适用。（完）
 
 標籤：越南、国家铁路集团、管理机制、Nghị quyết 66、pháp luật、đột phá thể chế、NQ 66
-
-
----
-### 越南自2027年1月1日起继续免征成品油环保税及部分进口税
-
-*2026-12-31 20:52｜更新：2026-12-31 21:13*
-
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt97M7BRgVoEwG8fruA5ARMLIWQvGV8d1D9813ehcFZD00fseRelxZU5P5KtXOqOVC8CPERAMC21p5edov2yWZZropw4IkK2d23Bsq8GCtxOm5g3way-ILhGUEyx1xP5DiDE9aMlaW3UM2IO0yt-QxbA/vnanet-potal-luong-tieu-thu-xang-e10-tai-cua-hang-dau-tien-cua-hai-phong-tang-8787370.jpg.webp?w=1200&ssl=1&quality=75"></div>
-
-越通社河内——越南政府副总理阮文胜刚签署2026年12月31日第54/2026/NQ-CP号决议，关于延长成品油、成品油生产原料及航空燃油优惠进口税和环境保护税的适用期限。 *延长成品油及成品油生产原料优惠进口税适用期限 第54/2026/NQ-CP号决议明确指出，将政府2026年4月30日第25/2026/NQ-CP号决议及2026年3月9日第72/2026/NĐ-CP号法令的适用期限延长至2027年3月31日止。 根据第72/2026/NĐ-CP号法令，无铅车用汽油（HS编码：2710.12.21——未调合；2710.12.22——与乙醇调合；2710.12.24——未调合；2710.12.25——与乙醇调合）以及石脑油、重整油等汽油调合原料（HS编码：2710.12.80）的优惠进口税率由10%下调至0%。 柴油、燃料油、航空涡轮燃料和煤油等产品的优惠进口税率也由7%下调至0%。 此外，二甲苯、凝析油、对二甲苯等部分石化原料的税率由3%下调至0%，其他环烃类产品由2%下调至0%。 第72/2026/NĐ-CP号法令原定自2026年3月9日起生效至2026年4月30日止。 此后，越南政府陆续颁布了第25/2026/NQ-CP号、第34/2026/NQ-CP号和第43/2026/NQ-CP号决议，将上述优惠进口税率的适用期限延长至2026年12月31日止。 *延长成品油、成品油生产原料及航空燃油环境保护税适用期限 越南政府将国会2026年4月12日第19/2026/QH16号决议第一条规定的环境保护税适用期限延长至2027年3月31日止。 根据第19/2026/QH16号决议，汽油（乙醇除外）、柴油、煤油、重油和航空燃油的环境保护税税率为0越盾/升。 决议明确指出，汽油、柴油、煤油、重油和航空燃油的增值税，按照经第90/2025/QH15号、第149/2025/QH15号和第09/2026/QH16号法律修订补充的第48/2024/QH15号《增值税法》及相关实施指导文件执行。 汽油特别消费税在2027年3月31日之前按照政府2026年10月31日颁布的关于汽油特别消费税规定的第45/2026/NQ-CP号决议执行；自2027年4月1日起，按照第66/2025/QH15号《特别消费税法》及相关实施指导文件执行。 如为满足经济社会发展、保障能源安全及稳定成品油市场的要求而需调整该决议的有效期限，工贸部将提出建议并送交财政部，由财政部报请政府审议决定。 第54/2026/NQ-CP号决议自2027年1月1日起生效。（完）
-
-標籤：越南、成品油环保税、进口税、An ninh năng lượng、NQ 70
 
 
 ---
@@ -410,23 +412,15 @@
 
 
 ---
-### APEC 2027——越南搭建桥梁，共创亚太合作未来
+### 越南自2027年1月1日起继续免征成品油环保税及部分进口税
 
-*2026-12-21 06:00*
+*2026-12-31 20:52｜更新：2026-12-31 21:13*
 
-回顾越南加入亚太经合组织（APEC）近30年的历程，有几个重要时刻已成为值得自豪的历史记忆：2006年的河内峰会，当时越南刚刚加入世界贸易组织（WTO），以开放市场、融入国际社会的崭新姿态亮相；2017年的岘港峰会，则是在全球化面临诸多挑战和转折的背景下，越南再次展现了出色的组织能力与担当。
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt97M7BRgVoEwG8fruA5ARMLIWQvGV8d1D9813ehcFZD00fseRelxZU5P5KtXOqOVC8CPERAMC21p5edov2yWZZropw4IkK2d23Bsq8GCtxOm5g3way-ILhGUEyx1xP5DiDE9aMlaW3UM2IO0yt-QxbA/vnanet-potal-luong-tieu-thu-xang-e10-tai-cua-hang-dau-tien-cua-hai-phong-tang-8787370.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt0-RF-rXBXIQweHMdNn113vAyDkoi9XJTzAdrE9BcLqDFPYWIDR2rXSOEGErGXh2Rw%2Fd795fd716b3a8264db2b.jpg.webp&q=75"></div>
+越通社河内——越南政府副总理阮文胜刚签署2026年12月31日第54/2026/NQ-CP号决议，关于延长成品油、成品油生产原料及航空燃油优惠进口税和环境保护税的适用期限。 *延长成品油及成品油生产原料优惠进口税适用期限 第54/2026/NQ-CP号决议明确指出，将政府2026年4月30日第25/2026/NQ-CP号决议及2026年3月9日第72/2026/NĐ-CP号法令的适用期限延长至2027年3月31日止。 根据第72/2026/NĐ-CP号法令，无铅车用汽油（HS编码：2710.12.21——未调合；2710.12.22——与乙醇调合；2710.12.24——未调合；2710.12.25——与乙醇调合）以及石脑油、重整油等汽油调合原料（HS编码：2710.12.80）的优惠进口税率由10%下调至0%。 柴油、燃料油、航空涡轮燃料和煤油等产品的优惠进口税率也由7%下调至0%。 此外，二甲苯、凝析油、对二甲苯等部分石化原料的税率由3%下调至0%，其他环烃类产品由2%下调至0%。 第72/2026/NĐ-CP号法令原定自2026年3月9日起生效至2026年4月30日止。 此后，越南政府陆续颁布了第25/2026/NQ-CP号、第34/2026/NQ-CP号和第43/2026/NQ-CP号决议，将上述优惠进口税率的适用期限延长至2026年12月31日止。 *延长成品油、成品油生产原料及航空燃油环境保护税适用期限 越南政府将国会2026年4月12日第19/2026/QH16号决议第一条规定的环境保护税适用期限延长至2027年3月31日止。 根据第19/2026/QH16号决议，汽油（乙醇除外）、柴油、煤油、重油和航空燃油的环境保护税税率为0越盾/升。 决议明确指出，汽油、柴油、煤油、重油和航空燃油的增值税，按照经第90/2025/QH15号、第149/2025/QH15号和第09/2026/QH16号法律修订补充的第48/2024/QH15号《增值税法》及相关实施指导文件执行。 汽油特别消费税在2027年3月31日之前按照政府2026年10月31日颁布的关于汽油特别消费税规定的第45/2026/NQ-CP号决议执行；自2027年4月1日起，按照第66/2025/QH15号《特别消费税法》及相关实施指导文件执行。 如为满足经济社会发展、保障能源安全及稳定成品油市场的要求而需调整该决议的有效期限，工贸部将提出建议并送交财政部，由财政部报请政府审议决定。 第54/2026/NQ-CP号决议自2027年1月1日起生效。（完）
 
-如今，越南第三次接过举办APEC会议的重任。刚刚过去的12月7日至9日，亚太经合组织非正式高官会在嘉莱省举行，正式拉开了越南2027年APEC会议的序幕。
-
-本届APEC “越南年”将举办200多场APEC会议与活动，遍及越南7个地方，并以2027年11月在素有“珍珠岛”美誉的富国岛举行的APEC领导人非正式会议周为高潮。然而，国际观察人士此次特别关注的，不仅是活动规模，更是越南角色的一种实质性转变：越南不再仅仅是一个积极参与的成员或一个周到热情的东道主。
-
-那么，越南将以怎样的理念和思路参与2027年APEC？在地缘政治格局动荡、科技浪潮迅猛发展的时代，越南将如何推动全球最具活力的21个经济体加强互联互通？来自世界各地的专家、学者又对河内发挥引领作用寄予怎样的期待？
-
-在接下来的20分钟里，让我们跟随来自亚洲和欧洲、从遥远的英国到拉丁美洲的经济学家、战略研究学者及外交代表的视角，共同探寻这些问题的答案。
-
-標籤：亚太经合组织、世界贸易组织、开放市场
+標籤：越南、成品油环保税、进口税、An ninh năng lượng、NQ 70
 
 
 ---
@@ -576,22 +570,6 @@
 
 
 ---
-### 脸书账号“Tần Nguyễn”持有人被拘留调查
-
-*2026-12-31 15:39｜更新：2026-12-31 15:56*
-
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8hGIHmGx08_Lmlg_41RaA6PLBBFYoCIXA0yhSIuPqX3eShXcQ-o-EWLCMZyFNR_zu0/tan-nguyen-17986899531831435377194.jpg.webp?w=1200&ssl=1&quality=75"></div>
-
-越通社河内——12月31日中午，胡志明市公安机关表示，该市公安调查警察机关已决定对脸书账号“Tần Nguyễn”持有人阮文秦（Nguyễn Văn Tần，1974年出生，常住胡志明市安庆坊）予以拘留，就其涉嫌违反《刑法》第288条第2款规定的“非法提供或使用计算机网络、电信网络信息”行为展开调查。
-
-此前，胡志明市公安局在网络空间巡查中发现，2026年12月28日和29日两天内，脸书账号“Tần Nguyễn”连续发布5条涉及美国与古巴局势的视频及配文。相关视频包含大量主观臆测、未经核实的内容，措辞失范，含有挑拨分裂的言论，对越南对外关系，特别是越南与古巴之间的传统友谊与特殊团结关系造成不利影响。这些视频累计获得超过420万次播放、逾1.68万条评论以及数百次转发。
-
-初步调查结果显示，阮文秦现任秦阮全球价值投资股份公司经理，该公司主要从事证券投资培训与咨询业务。 在公安机关，阮文秦供认上述5条视频均由其本人直接撰写、剪辑并发布，目的是吸引观众、提升互动量，以利用脸书平台的变现功能谋取非法利益，同时服务于其担任经理的公司的经营活动。 职能部门认定，上述视频内容不符合越南关于美国与古巴事件的官方立场，含有挑拨离间、煽动各民族及各国人民之间仇恨的内容，损害国家在政治、经济、社会及国际声誉方面的合法权益。 目前，胡志明市公安调查警察机关正在进一步调查取证、完善卷宗，依法处理。（完）
-
-標籤：脸书账号、Tần Nguyễn、持有人、拘留、调查、ANPTT
-
-
----
 ### 越南与美国签署联合声明 宣布结束对等贸易协定谈判
 
 *2026-12-15 06:18｜更新：2026-12-15 06:27*
@@ -656,7 +634,7 @@
 
 *2026-12-28 17:46｜更新：2026-12-28 18:09*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8i4IJ2gvDkINmacIzHEeBn8YTQaSKXAsr4jk_T7mmcnNej35BAjKCoyYGZx-tR4A0F0Mf1o1KueMGrgi_0pZu_wdbpxdIQiHQqrwRiG-qB55FR6fi1VCqCB3cM1uJOi2rchrhhdhpG2TZhvtNGXvm4_HkSY-1STRIePMSHZLsXVjw%2Fvnanet_potal-tp-ho-chi-minh-dat-muc-tieu-suat-dau-tu-binh-quan-den-10-trieu-usdha-vao-khu-cong-nghiep-nam-2027-9250280.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8i4IJ2gvDkINmacIzHEeBn8YTQaSKXAsr4jk_T7mmcnNej35BAjKCoyYGZx-tR4A0F0Mf1o1KueMGrgi_0pZu_wdbpxdIQiHQqrwRiG-qB55FR6fi1VCqCB3cM1uJOi2rchrhhdhpG2TZhvtNGXvm4_HkSY-1STRIePMSHZLsXVjw/vnanet_potal-tp-ho-chi-minh-dat-muc-tieu-suat-dau-tu-binh-quan-den-10-trieu-usdha-vao-khu-cong-nghiep-nam-2027-9250280.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社胡志明市——12月28日，胡志明市各出口加工区与工业园区管理委员会（HEPZA）表示，该市设定了2027年各出口加工区和工业园区吸引投资约45亿美元、平均投资强度达每公顷800万至1000万美元的目标。胡志明市将优先吸引高科技项目，推动工业产业向绿色、智能和可持续方向重组升级。 胡志明市各出口加工区与工业园区管理委员会主任裴明智表示，2027年，该市将集中审定、批准21个工业园区，总面积约1.8万公顷；向市人民委员会提交结合重要产业重组的各出口加工区与工业园区转型方案。该市力争至少将一个工业园区转型为生态工业园区。 优先招商引资领域涵盖电子—半导体、人工智能、机器学习、大数据、区块链、生物技术、新材料、环保产业、数字基础设施、清洁能源、机械制造及配套产业。对于新设立的工业园区，预计将预留平均每个园区20公顷或占总面积5%的用地，用于吸引高科技项目、中小企业及创新型企业入驻，并大力发展高层厂房。 胡志明市正加快推进土地储备、征地拆迁补偿及分区规划编制工作。HEPZA将推进已获批投资主张但尚未投入运营的多个工业园区项目，包括机械专业工业园区、盖长（Cây Trường）、隆山油气和万商工业园区；同时开展与设立挂钩盖梅下港区自由贸易区相关的各项工作。 在环境保护方面，HEPZA提出，全部出口加工区和工业园区都要建成达标的集中式污水处理系统。该机构将大力推进行政审批制度改革、流程数字化及数据互联互通；加强政企对话、排忧解难，并推动本土企业融入外商投资企业的供应链体系。 通过系列配套措施，胡志明市不断努力提升招商引资质量、高效利用工业用地，着力构建现代工业生态系统，全面契合绿色、可持续增长的发展要求。（完）
 
@@ -728,7 +706,7 @@
 
 越通社胡志明市——12月31日上午，胡志明市友好组织联合会在胡志明市举行友好见面会，纪念古巴共和国国庆68周年（1959年1月1日—2027年1月1日），并总结胡志明市越古友好协会2026年工作。 胡志明市越古友好协会主席张氏贤在致贺辞时强调，对越南人民而言，纪念古巴国庆是回顾越古两国之间这一在国际关系史上罕见的特殊关系的重要契机。 在胡志明主席与菲德尔·卡斯特罗主席以及两国历代领导人和人民的精心培育下，越古关系经受住了时间、战争和世界局势变动的考验，成为国际团结精神的崇高象征。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbasVm6C3wJRtIJ_uZkz0xVnCuZOA9lsd24lo6G9_gYIZPPkcM0JAPf_lXhJVRFdNYWHKDd0I_MX647kNboTFJsZ_BQ0ICRD8SVBH3JTWvztHefA1u_Ze92UJo4vdAvZa5gA/vnanet_potal-gap-mat-huu-nghi-viet-nam-cuba-tai-thanh-pho-ho-chi-minh-9256192.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbasVm6C3wJRtIJ_uZkz0xVnCuZOA9lsd24lo6G9_gYIZPPkcM0JAPf_lXhJVRFdNYWHKDd0I_MX647kNboTFJsZ_BQ0ICRD8SVBH3JTWvztHefA1u_Ze92UJo4vdAvZa5gA%2Fvnanet_potal-gap-mat-huu-nghi-viet-nam-cuba-tai-thanh-pho-ho-chi-minh-9256192.jpg.avif&q=75"></div>
 
 出席友好见面会的代表合影。图自越通社
 
@@ -742,7 +720,7 @@
 
 *2026-12-29 21:26｜更新：2026-12-30 08:06*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt1VA7rV8TfZL8v_HerI_SdagAHM-qqw7B7joQRx4rFp0i8EJnpl6oaHLik91wSoL7N1Ho7wTfVKr2IIw67a5u3ZdOpnNzoVgTcsJkFVloq6dl_iFq1FvLkeQlyj5B06fhqFwXBnJYLgzc2pvtOMH7yc/vnanet-potal-tp-ho-chi-minh-suc-mua-tang-doanh-nghiep-tung-hang-tet-8469470.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt1VA7rV8TfZL8v_HerI_SdagAHM-qqw7B7joQRx4rFp0i8EJnpl6oaHLik91wSoL7N1Ho7wTfVKr2IIw67a5u3ZdOpnNzoVgTcsJkFVloq6dl_iFq1FvLkeQlyj5B06fhqFwXBnJYLgzc2pvtOMH7yc%2Fvnanet-potal-tp-ho-chi-minh-suc-mua-tang-doanh-nghiep-tung-hang-tet-8469470.jpg.webp&q=75"></div>
 
 越通社胡志明市——在胡志明市服务2027年丁未春节的价值逾30万亿越盾商品中，平抑市场价格商品的价值超过10万亿越盾，约占市场需求的25%至35%。除采取保障供应、物价稳定等举措外，胡志明市还积极拓展分销渠道，确保春节期间将生活必需品送到消费者手中。 胡志明市工贸局副局长阮元方表示，共有66家企业和组织参与2026—2027年度市场平抑计划。春节月份，11大类市场平价商品的供应量均较平常月份有所增加。具体来看，畜肉供应量增长73.9%，蔬菜、水果供应量增长73.6%，水产品供应量增长54.8%。部分主力商品储备量也增加，其中粮食4060吨、食糖1404吨、食用油1216吨、畜肉5283.5吨、蔬果7737吨以及水产品195.3吨。 各企业优先安排越南货物、平抑市场波动的商品、“一乡一品”（OCOP）产品、地方土特产以及符合越南良好农业规范（VietGAP）、全球良好农业操作认证（GlobalGAP）标准且可溯源的农产品。部分零售系统的越南货物占比维持在90%以上。 参与市场平抑计划的企业制定了较登记计划超额5%至10%的储备方案，随时准备将供应量提高至平日的2至3倍，以形成应急储备货源，有效防范消费旺季出现缺货和涨价风险。值得关注的是，各企业承诺在春节前30天及节后30天内保持商品价格稳定，即便投入成本出现波动也不涨价。 在保障货源供应与管控物价的同时，胡志明市积极增设销售网点，拉近商品与消费者的距离。除线下直营零售渠道外，工贸部门还支持企业应用电子商务和网络直播（livestream）等方式拓展销售渠道。 为确保商品顺畅供应，胡志明市工贸局将继续密切监测各批发市场、分销系统及参与企业的货源与价格走势；主动衔接、调节各区域间货源调配；同时与有关部门配合为运送生活必需品及平抑市场波动商品的车辆进入市区提供便利，助力保障2027年春节期间市场供应充足与物价稳定。（完）
 
@@ -843,6 +821,22 @@
 2027年，各旅游企业将加大旅游推广力度，拓展与航空公司及国际旅游合作伙伴的合作，以吸引更多客源。（完）
 
 標籤：国际游客、新年、旅游旺季、2027年元旦假期、CPTPP、NQ 59、HNNG 33_2、NQ10
+
+
+---
+### 脸书账号“Tần Nguyễn”持有人被拘留调查
+
+*2026-12-31 15:39｜更新：2026-12-31 15:56*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8hGIHmGx08_Lmlg_41RaA6PLBBFYoCIXA0yhSIuPqX3eShXcQ-o-EWLCMZyFNR_zu0%2Ftan-nguyen-17986899531831435377194.jpg.webp&q=75"></div>
+
+越通社河内——12月31日中午，胡志明市公安机关表示，该市公安调查警察机关已决定对脸书账号“Tần Nguyễn”持有人阮文秦（Nguyễn Văn Tần，1974年出生，常住胡志明市安庆坊）予以拘留，就其涉嫌违反《刑法》第288条第2款规定的“非法提供或使用计算机网络、电信网络信息”行为展开调查。
+
+此前，胡志明市公安局在网络空间巡查中发现，2026年12月28日和29日两天内，脸书账号“Tần Nguyễn”连续发布5条涉及美国与古巴局势的视频及配文。相关视频包含大量主观臆测、未经核实的内容，措辞失范，含有挑拨分裂的言论，对越南对外关系，特别是越南与古巴之间的传统友谊与特殊团结关系造成不利影响。这些视频累计获得超过420万次播放、逾1.68万条评论以及数百次转发。
+
+初步调查结果显示，阮文秦现任秦阮全球价值投资股份公司经理，该公司主要从事证券投资培训与咨询业务。 在公安机关，阮文秦供认上述5条视频均由其本人直接撰写、剪辑并发布，目的是吸引观众、提升互动量，以利用脸书平台的变现功能谋取非法利益，同时服务于其担任经理的公司的经营活动。 职能部门认定，上述视频内容不符合越南关于美国与古巴事件的官方立场，含有挑拨离间、煽动各民族及各国人民之间仇恨的内容，损害国家在政治、经济、社会及国际声誉方面的合法权益。 目前，胡志明市公安调查警察机关正在进一步调查取证、完善卷宗，依法处理。（完）
+
+標籤：脸书账号、Tần Nguyễn、持有人、拘留、调查、ANPTT
 
 
 ---
@@ -1388,19 +1382,23 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 
 ---
-### 一周要闻: 越南与美国签署联合声明 宣布结束对等贸易协定谈判
+### APEC 2027——越南搭建桥梁，共创亚太合作未来
 
-*2026-12-18 06:00｜更新：2026-12-18 14:18*
+*2026-12-21 06:00*
 
-值此二十国集团峰会在美国佛罗里达州迈阿密举行之际，越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署《越南与美国关于结束公平、对等和平衡贸易协定谈判的联合声明》。双方将继续推进后续工作，争取尽早正式签署协定
+回顾越南加入亚太经合组织（APEC）近30年的历程，有几个重要时刻已成为值得自豪的历史记忆：2006年的河内峰会，当时越南刚刚加入世界贸易组织（WTO），以开放市场、融入国际社会的崭新姿态亮相；2017年的岘港峰会，则是在全球化面临诸多挑战和转折的背景下，越南再次展现了出色的组织能力与担当。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FaKHCXZ2q30qCZSQEcXpLdQRDZEfym9kZryjeQuCNh-EO-S9n-XPApw23lgAYX6vNn1wT1HORt0-UfhmcuNu6qQ%2Fvnanet-nang-nong-3.jpg.avif&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt0-RF-rXBXIQweHMdNn113vAyDkoi9XJTzAdrE9BcLqDFPYWIDR2rXSOEGErGXh2Rw%2Fd795fd716b3a8264db2b.jpg.webp&q=75"></div>
 
-一周要闻：极端高温来袭 全国用电量连续刷新纪录
+如今，越南第三次接过举办APEC会议的重任。刚刚过去的12月7日至9日，亚太经合组织非正式高官会在嘉莱省举行，正式拉开了越南2027年APEC会议的序幕。
 
-本周，极端高温天气导致越南全国用电量连续刷新纪录。据国家电力系统与市场调度运行公司消息， 5月26日国家电力系统及北部地区系统在最大功率和用电量上同步创下2026年新高。其中，国家系统最大功率达58,103兆瓦，较2025年纪录增长5.7%；日产量达12.12亿千瓦时，增长9.1%。北部系统最大功率达29,716兆瓦，增长5.4%；产量达6.29亿千瓦时，增长5.4%。
+本届APEC “越南年”将举办200多场APEC会议与活动，遍及越南7个地方，并以2027年11月在素有“珍珠岛”美誉的富国岛举行的APEC领导人非正式会议周为高潮。然而，国际观察人士此次特别关注的，不仅是活动规模，更是越南角色的一种实质性转变：越南不再仅仅是一个积极参与的成员或一个周到热情的东道主。
 
-標籤：一周要闻、美国、贸易协定谈判
+那么，越南将以怎样的理念和思路参与2027年APEC？在地缘政治格局动荡、科技浪潮迅猛发展的时代，越南将如何推动全球最具活力的21个经济体加强互联互通？来自世界各地的专家、学者又对河内发挥引领作用寄予怎样的期待？
+
+在接下来的20分钟里，让我们跟随来自亚洲和欧洲、从遥远的英国到拉丁美洲的经济学家、战略研究学者及外交代表的视角，共同探寻这些问题的答案。
+
+標籤：亚太经合组织、世界贸易组织、开放市场
 
 
 ---
@@ -1458,18 +1456,6 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 
 ---
-### 2027年越南经济：增长动力从出口向投资转变
-
-*2026-12-31 11:28｜更新：2026-12-31 14:27*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JkWz-9c8L2-Uu50TRzHQYwrCuvUe_azMtySO6C0eLhzag%2Fvnanet_xuat-khau.png.webp&q=75"></div>
-
-越通社胡志明市——在出口增速可能放缓的背景下，VinaCapital基金认为，基础设施投资、国际资本流入以及财政刺激政策将成为助力越南经济在2027年保持高增长势头的重要动力。 基础设施投资弥补出口增速放缓影响 根据VinaCapital于12月30日发布的《2027年经济展望报告》，2027年越南经济增长率有望达到9%至10%左右。值得关注的是，在出口增速逐步回归常态的背景下，越南经济增长动力结构预计将发生转变，发展型投资尤其是基础设施投资将发挥更加突出的作用。 VinaCapital指出，2027年美国经济放缓对越南出口构成的风险将大于美国关税政策带来的影响。然而，政府加大投资力度及其他财政刺激措施将在很大程度上有助于克服这些影响。这也是越南经济增长模式从过度依赖生产和出口的阶段，转向大力推进发展投资、拓展基础设施能力并提升经济互联互通水平的新阶段。 该基金专家表示，2026年越南基础设施投资增长约50%，相当于国内生产总值（GDP）的约6%。政府提出目标，力争在未来几年将该比例逐步提升至GDP的约10%。铁路、地铁及航空领域的大型项目有望改善区域间互联互通、降低物流成本，同时为工业地产和住宅市场拓展新的发展空间。 加大基础设施投资不仅直接拉动建筑、建材及相关服务业发展，还将对整个经济的竞争力产生显著外溢效应。交通与物流体系的不断完善将有力支撑生产活动、吸引外商投资并推动新兴经济中心不断扩大。 据估算，越南提出2026—2030年阶段筹集约1.5万亿美元投资资金的目标，涵盖基础设施、住房和工业生产等领域。为满足这一需求，除国内资金外，还需通过国际融资渠道特别是外债资金予以补充。 在此背景下，越南力争将国家信用评级提升至“投资级”（investment grade），并推进国际金融中心建设，预计将为吸引国际资本创造有利条件。 除投资因素外，VinaCapital预计2027年越南宏观经济各项指标将继续保持稳定：通货膨胀处于可控区间，越盾汇率相对平稳，存款利率可能从年中开始下调。此前较高的存款利率已吸引储蓄资金回流银行体系，若住房贷款利率下调，消费者信心有望进一步改善，从而为房地产市场和国内消费提供支撑。 三大核心动力巩固长期发展前景 值得一提的是，VinaCapital报告指出，未来5年以上，越南将依托工业化、人口红利和国际融资能力等三大核心动力实现突破。 其中，工业化进程被评估为仍具备广阔空间。目前，加工制造业约占越南GDP的25%。 VinaCapital认为，地缘政治变化引发的全球供应链重构，正为越南扩大产能、逐步构建本土供应生态系统创造新机遇。该基金预计越南的工业化进程可能还将持续约15年。 然而，为充分把握这一机遇，越南需进一步提升在全球价值链中的地位，着力发展本土供应商网络、高素质技术人才队伍以及产业集群，帮助本土企业更深度地融入全球生产链条，并从外商投资中获得更高附加值。 在消费层面，人口红利预计将在未来约十年内继续为增长提供支撑。VinaCapital指出，居民收入提升、城镇化进程加快以及中产阶级不断壮大将为国内消费市场创造更多增长空间。 VinaCapital提及的另一项新动力是人工智能（AI），其有望提升越南企业生产率、优化生产流程，并帮助企业以更低成本引入先进商业模式。 尤为突出的是，AI应用不仅惠及科技企业，还对制造业、金融、物流和服务业等领域产生辐射带动效应。 专家指出，基础设施投资、工业化、中产阶级扩张以及科技应用等动力不仅将有力支撑2027年经济增长，还长期提升经济生产能力，助力越南维持更高增速，逐步从过度依赖出口的模式向依托投资、生产率与内需拉动的增长模式转型。（完）
-
-標籤：增长动力、越南、经济增长、增速、出口、VinaCapital、2027年经济展望报告、第68号决议、Kinh tế tư nhân、NQ 68
-
-
----
 ### 优秀党支部书记：推动数字化转型 创新教育管理与教学活动
 
 *2026-12-31 10:35｜更新：2026-12-31 10:42*
@@ -1490,7 +1476,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 *2026-12-29 16:55｜更新：2026-12-29 17:09*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8gN1xFe3I1JnTeky7JiMxUIQeJ2AXtlXJmG29AFarFa8A%2Fvnanet-kl.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8gN1xFe3I1JnTeky7JiMxUIQeJ2AXtlXJmG29AFarFa8A/vnanet-kl.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社胡志明市——胡志明市就业服务中心12月29日表示，2027年全市招聘需求预计约为32万至34.5万个就业岗位，而劳动力供给估计约为22.7万至24.6万名求职者。 预测显示，2027年第一季度招聘需求有望增长，主要是为了在丁未年春节前、春节期间及节后补充人手，服务年初的生产经营计划。第三、第四季度则是企业加大招聘补员力度的时期，以满足出口订单和年底经营需要。 从行业结构来看，工业与建筑板块预计招聘需求约为17.9万至19.4万个岗位，集中在机械操作与技术工人、纺织服装与鞋类、木材加工与家具产品以及生产管理、研发（R&D）及检验等领域。贸易与服务板块需要约14万至15.1万个岗位，主要集中在经营、销售及电子商务，金融、银行、证券及保险，人事、行政、法务及文秘以及会计、审计及税务等领域。 值得关注的是，该中心对2026年劳动力市场的统计分析显示，多个行业招聘需求明显超过求职人数。其中，房地产及项目开发行业招聘岗位超过6800个，岗位需求与求职人数之比达8.82；建筑、基础设施及交通行业招聘岗位近8000个，供需比为3.05；物流、仓储及进出口行业招聘岗位近6200个，供需比为3.32。此外，金融、银行、证券及保险行业招聘岗位达12900个，供需比为2.35；纺织服装及鞋类行业招聘岗位超过44200个，供需比为2.1。
 
@@ -1506,7 +1492,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 *2026-12-29 10:16｜更新：2026-12-29 10:21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIagnkEd7aWJ0RhUZVi-f6rUw6gXC_6yTZsoOzEY57FP-FQVRfqMjyknggd89lLsCaLmF7a2He3VO2RoOm6AqXQcHYZ8fDxb8jt-c58EpG_Yxg%2Fvnanet_potal-ngay-dau-mien-ve-xe-buyt-tai-tp-ho-chi-minh-8860022.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIagnkEd7aWJ0RhUZVi-f6rUw6gXC_6yTZsoOzEY57FP-FQVRfqMjyknggd89lLsCaLmF7a2He3VO2RoOm6AqXQcHYZ8fDxb8jt-c58EpG_Yxg/vnanet_potal-ngay-dau-mien-ve-xe-buyt-tai-tp-ho-chi-minh-8860022.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社胡志明市——免费乘坐公交车政策是胡志明市实现建设文明都市、绿色发展以及将公共交通确立为长期城市发展战略支柱目标的重要举措。 免费乘坐公交车政策是胡志明市实现建设文明都市、绿色发展以及将公共交通确立为长期城市发展战略支柱目标的重要举措。公交车还发挥着连接地铁网络及其他交通方式的“大动脉”作用，使市民出行更加便捷、安全。 服务乘客量创纪录 达近5700万人次 据统计，自2026年7月1日在134条市内公交线路实施全民免费乘车计划以来，在近6个月的运行期内，胡志明市公共交通管理中心已服务乘客近5700万人次，同比增长44%，超出至少增长30%的目标。统计数据显示，准点发车率达97.2%；截至2026年10月底，通过电子票务系统完成身份/票务核验的乘客比例达87.86%。 上述成果体现了票价补贴政策在吸引乘客方面的成效，逐步培养起市民使用公共交通工具的习惯。在每天数以万计运行的公交班次中，绝大多数选择乘坐公交的市民都能切身感受到本市交通行业全面、协同且务实的转变。 针对134条省内公交线路，本市预计为该计划支出约3.877万亿越盾，2027—2030年阶段公共交通发展总预算约为16.785万亿越盾。在加快并同步提升服务质量的同时，市建设局表示将扩大公交免票对象和形式，以便全体市民能够便利、安全地搭乘公交车。 与全民实行免票政策相配套，公共交通管理中心已向老年人和优抚对象发放了数万张公共交通卡，从而为同步、高效地管理乘客提供便利，带来便捷与文明的出行体验。 加快完善基础设施 尽管出现了积极转变，但2025年本市公共交通出行分担率仅约为7%，其中公交车约为1.6%，仍低于市政府设定的15%目标。这一现实表明，需要继续提升公共交通系统的吸引力、覆盖面、可达性和衔接度，并在各阶段补充合理的扶持政策，以培养市民使用公共交通的习惯。 公共交通管理中心也制定了优先发展跨区域线路、连接居民区、工业区、学校、医院、城市轨道交通及公共交通枢纽线路的计划；同时研究扩大运营经费补贴线路范围，根据实际需求开通新线和恢复旧线。在基础设施方面，该中心已初步投资建设37个公交场站，并建设6241个停靠站点及配套充电站、加气/加油站。 截至目前，省内公交线路上的电动车和压缩天然气（CNG）车辆分别达1596和2041辆，占比78.2%。该中心正推进在堤岸、新富、文圣等公交场站安装自动停车场，以高效利用现有基础设施，方便市民停放私家车并换乘公共交通。（完）
 
@@ -1518,7 +1504,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 *2026-12-29 10:04｜更新：2026-12-29 10:18*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8hvoQK7OCZ101pwM8M9KJLaAJVGmTiFLOhpIz8m0NQRJdB4MkjQBciR1r3SUO7JH6iqUZCoDlilM-gIdv89whqOAWOJmKMc0L-87HMjTrBZc0J2noTfQma-QYJD08hmWcE%2Fvnanet_vna-potal-le-trao-giai-thuong-hanh-dong-vi-cong-dong-nam-2026-9251247.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8hvoQK7OCZ101pwM8M9KJLaAJVGmTiFLOhpIz8m0NQRJdB4MkjQBciR1r3SUO7JH6iqUZCoDlilM-gIdv89whqOAWOJmKMc0L-87HMjTrBZc0J2noTfQma-QYJD08hmWcE/vnanet_vna-potal-le-trao-giai-thuong-hanh-dong-vi-cong-dong-nam-2026-9251247.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社河内——12月28日晚，越南《人民报》与VCCorp股份公司在河内还剑湖剧院联合举办2026年“为社区行动”奖（Human Act Prize 2026）颁奖晚会，旨在表彰为社区作出卓越贡献的优秀项目、创意及务实行动，弘扬奉献与持之以恒服务社会的精神，共同迈向更加美好的未来。 越共中央书记处书记、国家副主席武氏映春出席颁奖晚会。 武氏映春在仪式上发表讲话时强调，在经济增长、人的发展和社会保障方面取得的令人自豪的成就中，凝聚着各组织、企业和个人的宝贵贡献。通过开展关爱优抚家庭、帮扶困难群体等务实社区行动，越南民族团结互助、守望相助的优良传统在全社会得到进一步弘扬与传承。 2026年，除企业、社会组织、公益团体和个人外，该奖项还表彰了来自国家机关、高等院校、医疗机构及武装力量单位的多项倡议和项目。获奖项目、产品及服务涵盖医疗健康、教育、儿童与老年人及残疾人帮扶、环境保护、应对气候变化、创造生计以及保护文化遗产等多个领域。值得关注的是，多项倡议积极应用科学技术、推进数字化转型，为创新服务方式和提升为民服务质量作出了贡献。 武氏映春提到了两位2026年“终身奉献”荣誉获得者的倾情奉献历程，分别是河内玛丽·居里学校创始人、校董会主席阮春康教师以及劳动英雄、人民医生、越南橙剂受害者协会副主席、原国会副主席、慈裕医院院长阮氏玉凤教授。 值得一提的是，本届颁奖晚会还表彰了为受暴雨洪涝灾害影响的民众神速新建和修缮数万套房屋的“光中战役”以及旨在搜寻、归集并确认烈士遗骸身份的“500个昼夜”行动，为今年奖项赋予了深刻的社会意义与人文价值。
 
@@ -1534,7 +1520,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 *2026-12-28 16:17｜更新：2026-12-28 17:09*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn0jgwC3AwXGW5teLFdQNw4359LgbCc_orb6NxN_BfM4pE_Q3PyVDANDypfat8sQDzRHswnKVOj2rhRz9XDt1LX-i7wDU3_PmCop8HQi_hB0tLr8DudpOj6g0wwj6Lo-49vm1xzSCzqOIMls4FjNcaOMMAQwMple8CGN2Tc6MKRfQ0J2noTfQma-QYJD08hmWcE%2Fvnanet_potal-hoi-nghi-truc-tuyen-toan-quoc-tong-ket-cong-tac-phong-chong-buon-lau-gian-lan-thuong-mai-va-hang-gia-9250057-1.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn0jgwC3AwXGW5teLFdQNw4359LgbCc_orb6NxN_BfM4pE_Q3PyVDANDypfat8sQDzRHswnKVOj2rhRz9XDt1LX-i7wDU3_PmCop8HQi_hB0tLr8DudpOj6g0wwj6Lo-49vm1xzSCzqOIMls4FjNcaOMMAQwMple8CGN2Tc6MKRfQ0J2noTfQma-QYJD08hmWcE/vnanet_potal-hoi-nghi-truc-tuyen-toan-quoc-tong-ket-cong-tac-phong-chong-buon-lau-gian-lan-thuong-mai-va-hang-gia-9250057-1.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社河内——各职能部门必须持续开展打击走私、商业欺诈、制售假冒伪劣商品及侵犯知识产权行为的专项行动，做到不留禁区、不搞例外。越南常务副总理范家足于12月28日在国家打击走私、商业欺诈和假冒伪劣商品指导委员会2026年工作总结暨2027年任务部署全国视频会议上提出上述要求。 据指导委员会统计，2026年，各职能部门共查处走私、商业欺诈和假冒伪劣商品问题152019起，同比增长23.08%；上缴国库金额超过24.87万亿越盾，同比增长61.60%；立案调查2631起，涉案人员4603名。 范家足在肯定各部委、地方及有关执法力量所作努力的同时指出，2026年取得的成效尚不稳固，违法行为形势依然复杂。假冒伪劣产品涉及药品、保健食品、化妆品等多个直接关系民众健康的领域。电子商务平台和社交媒体上的违法活动手段日趋隐蔽、复杂，给查明卖家身份、货源、仓库位置及资金流向带来重重困难。 范家足强调，必须将保护民众健康及合法权益置于首位，要求各部委、各行业主管部门和地方政府主要负责人对任务落实情况负直接责任，严禁推诿扯皮。各执法力量需严格管控边境、口岸、海港、航空港以及集结中转地；坚决捣毁违法犯罪团伙、窝点和据点，严厉惩处幕后策划者、组织者、领导者以及提供协助、包庇纵容违法行为的人员。在电子商务和数字平台领域，必须明确卖家、电商平台运营方、支付中介、物流运输企业及仓储单位的责任，迅速查明经营主体，追溯货源和资金流向，防止不法分子利用非本人实名账户和匿名交易逃避责任。 聚焦打击犯罪团伙与黑灰产“生态系统” 越南边防部队副司令阮文善少将表示，2026年边境及海域走私、运输违禁品形势依然复杂，突出涉及毒品、烟花爆竹、香烟、一氧化二氮（笑气）、黄金、外币及来源不明商品。 越南海警力量配合公安部毒品犯罪调查警察局（C04）及边防部队，在毗邻印度尼西亚和越南的国际海域成功侦破一起跨国可卡因运输团伙，在涉案船只上缴获毒品1145公斤。 公安部代表、经济、贪腐及走私犯罪调查局（C03）副局长陶鸿山少将通报，2026年，公安机关共立案起诉制售假冒伪劣商品、侵犯知识产权案件1538起，涉及被告人2352名；立案起诉走私及非法跨境运输货物、货币案件175起，涉及被告人467名。 据公安部门分析，当前犯罪活动日益形成相互交织的犯罪链条，涉及走私、商业欺诈、逃税、利用政策谋取不当利益以及洗钱等行为。 河内市人民委员会副主席阮春留表示，该市有关部门共开展检查2.6万次，刑事立案221起，涉及被告人4466名，上缴国库61260亿越盾。然而，网络违法查处仍面临较大困难，主要原因在于不法分子频繁更换账号、链接并删除广告，且相关服务器、支付机构或合作伙伴多设在境外。 河内市代表建议加大对制售假冒伪劣商品行为的处罚力度，特别是对威胁民众健康安全的违法行为从严惩处；同时建立发票、海关、营业执照及各类许可证等电子数据共享机制，以便及时识别并遏制违法违规行为。（完）
 
@@ -1548,7 +1534,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 越通社河内——越南政府总理黎明兴刚签发2026年12月26日第43/CT-TTg号指示，其中要求组织好2027年丁未春节，确保节日欢乐、健康、安全、节俭。 为做好各项准备工作，为人民群众欢度春节创造良好条件，政府总理要求各部部长、部级机关首长以及各省、市人民委员会主席集中落实以下主要任务。 确保商品持续供应、质量可靠、价格合理 工贸部牵头，与各部委、行业和地方配合，密切跟踪市场供求和价格变化；指导企业主动制定方案，做好生活必需品以及春节期间消费需求较大的商品的货源准备；确保商品持续供应、质量有保障、价格合理，防止出现商品短缺、供应中断和价格不合理上涨的情况。 举办文明、节俭的文化活动 文化、体育与旅游部牵头，会同各部委、行业和地方，指导各机关、单位加强组织文化、文艺、体育、游乐和娱乐活动，丰富人民群众的节日文化生活，确保活动内容务实、文明、安全、节俭，弘扬传统文化和文化遗产价值。 打击和遏制走私、商业欺诈及假冒伪劣商品 财政部牵头，与各部委、行业和地方主动开展排查，及时掌握实际情况和救助需求，及时按规定向符合条件的对象调拨国家储备物资，以保障社会民生，确保人民群众春节期间和青黄不接时期不挨饿。 财政部与各部委、行业和地方协调，统筹并确保国家预算资金，用于支付社会保障政策待遇，以及革命有功人员、社会保障对象、贫困人口、生活困难人员和失业劳动者的相关补助；指导越南社会保险机构在2027年1月的发放期内，将2027年1月和2月两个月的养老金及每月社会保险补助合并发放，为政策受益者欢度新春、喜迎春节创造条件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbahqixE9UMMpHw3Yk1JOFIZ4UzHY8oyOSnpqInoTfMWlhikWFSu8mG8rUaNyT-ISLt-XdolvwNpvvzaXKRLs5_Es%2Fvnanet_potal-ve-que-don-tet-8592325.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbahqixE9UMMpHw3Yk1JOFIZ4UzHY8oyOSnpqInoTfMWlhikWFSu8mG8rUaNyT-ISLt-XdolvwNpvvzaXKRLs5_Es/vnanet_potal-ve-que-don-tet-8592325.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 资料图：2026年2月14日（腊月二十七）上午，即丙午年春节假期首日，通往首都出入口的各条道路再次出现车流排队驶离河内的景象。图自越通社
 
@@ -1562,7 +1548,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 *2026-12-27 18:42｜更新：2026-12-27 18:58*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8h4DRIX-wUmb5iZWEo_tMDrs4kKGIdSjAGboc1I1BmNw0KDxexGca8ShaKnxFAaq0kBUcEAWcWy6ArxI9YRUzfuP4y6d8ixScuqNkcRALFPoh0_AQY0XLsnoRqJZiLsHvInzKyzkphpJYlPjTcdXWs2%2Fvnanet_potal-hai-phong-cuu-nan-thanh-cong-10-thuyen-vien-gap-nan-o-khu-vuc-bien-bach-long-vi-9248768.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8h4DRIX-wUmb5iZWEo_tMDrs4kKGIdSjAGboc1I1BmNw0KDxexGca8ShaKnxFAaq0kBUcEAWcWy6ArxI9YRUzfuP4y6d8ixScuqNkcRALFPoh0_AQY0XLsnoRqJZiLsHvInzKyzkphpJYlPjTcdXWs2/vnanet_potal-hai-phong-cuu-nan-thanh-cong-10-thuyen-vien-gap-nan-o-khu-vuc-bien-bach-long-vi-9248768.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社海防——据海防市边防部队指挥部消息，白龙尾边防哨所近日同有关职能部门配合，在白龙尾岛海域及时营救了一艘遇险渔船上的10名船员。 初步消息显示，12月26日7时30分许，由黎飞担任船长的ĐNa 90525-TS号渔船在白龙尾岛以西南方向约7海里的j海域作业时遇险。当时海上风浪达7至8级，船体船板破裂进水，面临沉没风险。船长随即发出求救信息，请求职能部门支援搜救。 接到信息后，海防市边防部队迅速调集力量，通知附近海域作业渔船赶赴现场开展营救，同时与越南海军第一区、海警第一区及渔政部门协同开展救援工作。 海军第一区司令部下令951号舰迅速前往事发海域组织搜救。与此同时，附近一艘岘港渔船也赶抵现场协助遇险渔船。 受恶劣天气影响，接近遇险渔船难度较大。951号舰随即实施带缆拖带方案，将遇险渔船拖往安全区域。截至12月27日5时，951号舰成功将ĐNa 90525-TS号渔船拖至距白龙尾岛约3海里的港池口水域。 随后，白龙尾边防哨所派出人员和船只接应，将渔船及10名船员安全拖带进岛。抵达后，有关职能部门协助开展抽水排涝、安全锚泊、核查受损情况以制定修复方案，并对船员提供协助。（完）
 
@@ -1580,7 +1566,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 在新的革命阶段，打击和预防犯罪工作不能一味追求“多办案、多处理”，而要大力向预防转变；通过侦查活动，及时发现并建议弥补国家管理工作中的漏洞与不足，最大限度减少犯罪滋生的原因和条件。既要确保对违法犯罪行为依法严惩，又要形成强大的震慑与警示效应，起到警示一片、规范一域的作用。同时，还要为立法与执法工作作出积极贡献，推动建设尊法守法、严明纪律、公平正义、民主文明的社会。 发扬光荣传统，依托经验丰富、富有热忱、怀揣革新与奉献抱负的干部队伍，苏林总书记、国家主席希望侦查安全力量按照“忠诚、尽责、机智、人文、公正”的方针生活、战斗和开展工作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5iV2TpwkIHnldQEj-Uj515cn95vlFEx9uZrms4UvDdiduwT6JwMA0_AwgKIa3PlMzVfly1YWnq7nYeI3rKA590wyHaJZ5Se5cuBM7xtUFGGtZgwyhQ9V0KCJino3Red_QHUeH6IK_HdN4y0P6LgFqvdWQzXsRl93Zt1ljYmiy9TQ%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-du-le-ky-niem-75-nam-ngay-truyen-thong-luc-luong-an-ninh-dieu-tra-9248547-1.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5iV2TpwkIHnldQEj-Uj515cn95vlFEx9uZrms4UvDdiduwT6JwMA0_AwgKIa3PlMzVfly1YWnq7nYeI3rKA590wyHaJZ5Se5cuBM7xtUFGGtZgwyhQ9V0KCJino3Red_QHUeH6IK_HdN4y0P6LgFqvdWQzXsRl93Zt1ljYmiy9TQ/vnanet_potal-tong-bi-thu-chu-tich-nuoc-du-le-ky-niem-75-nam-ngay-truyen-thong-luc-luong-an-ninh-dieu-tra-9248547-1.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 越共中央总书记、国家主席苏林向公安部安全调查局授予“人民武装力量英雄”称号。图自越通社
 
@@ -1594,7 +1580,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 *2026-12-27 08:50｜更新：2026-12-29 10:10*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIZnrCgWbVFOKC9alGktr3o46JH-7H7EbihOGJbhFPABpwufeXBa66coBKLaS0B3LEZIgwoqcHPi3j4U9Py_udOQuF6GIrxFCs9pfJ6aQQvGhIbHy_-vcJdzfr-HRxgqTpY%2Fvnanet_potal-ninh-binh-bi-thu-chi-bo-tan-tam-voi-cong-tac-an-sinh-xa-hoi-9246014.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIZnrCgWbVFOKC9alGktr3o46JH-7H7EbihOGJbhFPABpwufeXBa66coBKLaS0B3LEZIgwoqcHPi3j4U9Py_udOQuF6GIrxFCs9pfJ6aQQvGhIbHy_-vcJdzfr-HRxgqTpY/vnanet_potal-ninh-binh-bi-thu-chi-bo-tan-tam-voi-cong-tac-an-sinh-xa-hoi-9246014.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社河内——入选宁平省2026年全国优秀党支部书记受表彰名单的三名个人之一，嘉丰乡春权建设有限责任公司党支部书记、经理阮文权先生为公司党支部赢得了荣誉。更重要的是，这一成绩充分彰显了非国有企业党建工作的强大生命力，为推动该模式继续在当地得到推广注入了动力。 发挥在生产经营发展中的先锋模范作用 在首都参加全国优秀党支部书记表彰大会载誉归来后，春权建设有限责任公司党支部书记、经理阮文权继续在党建工作和生产经营管理中弘扬先锋模范精神。 阮文权表示，这一国家级荣誉是对公司党支部全体成员和广大员工不懈努力的肯定，也为企业进一步发展生产、创造就业机会以及为家乡建设作贡献注入了新的动力。 凭借在砖瓦生产、浮桥收费服务经营以及移动式工程建设等领域的优势，公司在省内外树立了良好的信誉。其突出亮点在于率先将生产基地布局到农村地区，为低洼水田地区的600多名工人提供职业培训并解决就业问题，使其获得每人月均约1000万越南盾的稳定收入。 公司始终确保党在发展战略中的全面领导，党支部注重从管理人员、技术人员和一线生产工人中发现和培养优秀积极分子。目前，党支部共有16名正式党员；仅2026年，就有4名优秀群众参加了入党积极分子培训班，作为继续培养发展的对象。 发扬已取得的成绩，2026年，党支部集体和党支部书记个人继续荣获“出色完成任务”称号。经过10年的建设与成长，春权建设有限责任公司党支部明确彰显了党组织在非国有企业中的作用。 党组织与非国有企业同行 曾连任多届原宁平省嘉远县企业协会主席、现为宁平省退伍军人企业家协会会员的阮文权先生，始终发挥模范党员的担当精神。他深刻认识到党组织的作用，于2017年在本单位达到3名党员条件时提交了成立党支部的申请，并获原嘉远县委常委会指定担任党支部书记。 阮文权认为，非国有企业党支部的领导成效，必须体现在扎实的生产经营成果、员工的信任与拥护，以及地方党委和政府的认可。 在推进经济发展和党建工作的同时，他高度重视社会责任，积极响应知恩图报、奖学助教、新农村建设以及支持防灾减灾、疫情防控等各项运动。自2017年至今，公司用于社会民生保障的资金总额已超过100亿越盾。 凭借不懈贡献，他获得了各级各部门颁发的数百张奖状和表扬信，并于2019年荣获三等劳动勋章。 宁平省嘉丰乡党委书记、人民议会主席吴雄庆表示，阮文权入选2026年全国96名优秀党支部书记，是全乡党组织的荣幸，也印证了在私营经济领域建设党组织的正确方向。党支部集体、公司及阮文权个人都是当地的“排头兵”和示范标杆，可供今后进一步推广。（完）
 
@@ -1606,7 +1592,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 *2026-12-26 16:06｜更新：2026-12-26 16:20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D2wPB82lwXOIVPf90ZGTuzv1YGFwtoiXN4Vg7abp2oud0hd1lcU1klRY3cP8DO8STOhLR6qFu4r5IKd-DdMWR9pihcFwZyWC4M3Nqb7TjB-8n%2Fvnanet_potal-cho-tet-ra-dac-khu-truong-sa-9246713-2.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D2wPB82lwXOIVPf90ZGTuzv1YGFwtoiXN4Vg7abp2oud0hd1lcU1klRY3cP8DO8STOhLR6qFu4r5IKd-DdMWR9pihcFwZyWC4M3Nqb7TjB-8n/vnanet_potal-cho-tet-ra-dac-khu-truong-sa-9246713-2.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 庆和省领导和海军军种向负责向长沙各岛运送年货任务的部队赠送慰问品。图自越通社
 
@@ -1620,7 +1606,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 *2026-12-26 15:11｜更新：2026-12-26 15:23*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn3GOchWh7qb7F08nCX3ZLEd6cQyLMZ47yWnW9Z98ApWVcdeQ4RjlaK68LpXyCE1EMJ2UEMSnjAExpXwQw-KhqOUUI4tyRTJdZg7pEmjHxNMmUlJtZvoyURWWLLdXgpJANxvHbsKEiJchYUdpS_XDt7_W4JeZZ_e72uPBxeim7ZPfw%2Fvnanet_potal-ha-noi-metro-xuyen-dem-khac-phuc-su-co-chu-dong-kiem-dinh-an-toan-tuyen-metro-cat-linh-ha-dong-8852883.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn3GOchWh7qb7F08nCX3ZLEd6cQyLMZ47yWnW9Z98ApWVcdeQ4RjlaK68LpXyCE1EMJ2UEMSnjAExpXwQw-KhqOUUI4tyRTJdZg7pEmjHxNMmUlJtZvoyURWWLLdXgpJANxvHbsKEiJchYUdpS_XDt7_W4JeZZ_e72uPBxeim7ZPfw/vnanet_potal-ha-noi-metro-xuyen-dem-khac-phuc-su-co-chu-dong-kiem-dinh-an-toan-tuyen-metro-cat-linh-ha-dong-8852883.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社河内——河内市人民委员会日前批准了在2027年节假日期间共23天为民众和游客免收公交车及城市铁路票价的建议。具体包括：元旦假期（1月1日至3日）、春节假期（2月4日至10日）、雄王祭祖日（4月16日至18日）、4·30南方解放日及5·1国际劳动节（4月30日至5月3日）、荣军烈士节（7月27日）、国庆节（9月2日至5日）以及越南文化日（11月24日）。免费政策覆盖河内市所有享受财政补贴的公交线路以及两条城市轨道交通线路——2A号线吉灵—河东段和3.1号线呠—河内火车站高架段，所有乘客均可免费乘坐。 河内市人民委员会责成市建设局牵头，指导有关单位、享受财政补贴的公交客运服务企业及河内铁路一人有限责任公司组织实施相关工作，确保公共交通运行安全、顺畅、高效。各单位须密切监测客流变化和出行需求，根据实际情况，在职权范围内灵活调整发车频率和班次安排，保障服务质量，满足民众和游客的出行需求。 为方便民众出行，河内市正推动在VNeID应用程序上建设综合交通服务平台，并加大宣传推广力度。为此，市人民委员会要求市建设局牵头，会同市公安局及各乡、坊人民委员会，对交通运输服务管理、运营和供给单位进行全面排查，涉及公路客运、城市轨道交通、内河水运、客运站、停车场、港口、码头，以及其他交通辅助服务和配套设施。 市建设局将会同市公安局及各乡、坊人民委员会，对各类交通运输服务提供单位进行排查调研，了解其接入平台的需求和条件，并据此制定统一、可行的整合方案。VNeID平台预计整合七大类交通服务，包括航空、停车场查询、公路客运、城市轨道交通、公交、国家铁路和内河水运。 市公安局将负责做好平台接入过程中的信息和网络安全保障，提供技术支持，及时解决相关问题。市文化体育与旅游局将与基层政府配合加强宣传，引导民众使用平台，逐步养成通过VNeID支付交通费用的习惯。（完）
 
@@ -1632,7 +1618,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 *2026-12-26 10:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8ih2aJfyLQmSEHWUIGObmxapQcEWTevYNEfO3lOVExjWw%2Fat9-1-ok20261207001136.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8ih2aJfyLQmSEHWUIGObmxapQcEWTevYNEfO3lOVExjWw/at9-1-ok20261207001136.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社河内——从美国纽约、澳大利亚墨尔本到德国柏林，胡志明市的形象亮相全球各大城市的LED大屏。“活力胡志明市”（Vibrant Ho Chi Minh City）宣传活动旨在推广旅游，传播一座现代、富有特色且融入国际的大都市形象。
 
@@ -1658,7 +1644,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 *2026-12-31 10:10｜更新：2026-12-31 10:13*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIbwvQDBGXcaQoCjGXEAUPhM%2Fmaybay.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIbwvQDBGXcaQoCjGXEAUPhM/maybay.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社河内——由越南工程师团队自主研发、设计与制造的直升机首次成功完成试飞。这一重要里程碑标志着越南在掌握航空技术的征程中迈出新步伐，为提升越南国防工业的自主能力作出贡献。 12月30日下午，在走访慰问即将完成兵役义务的总参谋部第144旅士官和士兵并合影留念时，越共中央政治局委员、政府副总理、国防部长潘文江大将高兴地通知称，军队电信工业集团（Viettel）已成功完成越南自主研发制造的首架直升机的技术试飞。 据军队电信工业集团消息，12月30日上午，该集团组织开展了由Viettel航空技术中心自主研发的VT-H1直升机的首次试飞。越共中央委员、中央军委常务委员、国防部副部长范怀南上将到场观摩并指导试飞工作。 VT-H1直升机成功完成首次试飞，标志着该项目实现重要转折，由研发、地面测试及专用试验系统测试阶段迈入实际飞行测试阶段。这也是Viettel在构建直升机研发、设计、制造能力并逐步掌握相关核心技术进程中取得的初步成果。 该项目旨在掌握直升机的各项核心技术与系统，涵盖机身、外壳、无线电监测系统、飞行控制系统以及航空电子和机械系统等。借此逐步形成国内航空产品的研发与制造能力，摆脱对外部技术的完全依赖。 范怀南上将在活动上发表讲话时强调，研发制造军民两用飞机是一项具有战略意义的任务，有助于提升越南国防工业的自主能力，同时为发展国内航空工业奠定基础。 范怀南上将要求Viettel继续与各有关职能机构和单位密切配合，对首次试飞结果开展全面、客观、科学的评估；在此基础上，进一步完善设计，提升产品质量和可靠性，并制定严密、科学的后续阶段试飞计划，确保绝对安全。 VT-H1直升机研发制造取得的初步成功，充分体现了Viettel干部、工程师和员工队伍在接触并逐步掌握航空领域新锐、复杂技术方面的主动精神、创新意识与坚定决心。这不仅是Viettel发展历程中值得关注的里程碑，还有助于彰显越南在航空技术研发与自主掌控道路上迈出的坚实步伐。（完）
 
@@ -1703,3 +1689,17 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 越通社河内——由于2027丁未春节比往年提前，越南企业也提前启动节日商品备货工作，从生产到销售各环节加大商品储备，优化成本，稳定价格，调整产品结构，以满足年末消费旺季需求。 企业加紧生产 超市增加储备 2026年最后几个月，河内糖果股份公司生产进入旺季。该公司副总经理王仲俊表示，企业从年中便开始制定春节供应计划，提前准备设备、人员和原材料。今年春节商品产量预计同比增长10%至15%，重点包括传统果脯、饼干、糖果及礼品盒等，同时通过降低甜度、提升营养价值和更新包装改良产品。 为控制价格，该公司加强与国内原材料产区合作，优化生产流程，提高生产效率，并坚持不以牺牲产品质量为代价应对成本上涨。公司生产遵循ISO 22000:2018标准和HACCP食品安全管理原则。 越南食品股份公司（Vietfoods）也已提前安排资金、储备原材料，并根据市场预测和订单制定生产计划，同时推出薄荷糖、姜糖、脆米饼及新口味果冻等新品。 在销售环节，WinMart和WinMart+零售系统将生活必需品储备量同比提高30%至50%，通过优化运营成本、与供应商协商稳定价格，并推出数百种商品最高降价50%的促销活动，刺激节日消费。 越南零售商协会主席陈氏芳兰表示，各地和企业计划将春节商品供应量同比提高10%至15%。零售商将储备量提高至日常消费需求的130%至150%，提前至少6个月与生产商签订供货协议，并加强越南商品的展示、宣传和销售。 河内保障供应 稳定市场价格 河内市工贸局副局长阮世协表示，预计春节前后首都居民需要约33.2万吨大米、1.8万吨猪肉、1万吨禽肉、9900万枚鸡蛋及31.2万吨蔬菜。 为满足市场需求，河内实施市场价格稳定计划，组织25家生产经营单位参与，重点储备大米、食糖、食用油、肉类、鸡蛋、加工食品、蔬菜水果及水产品等，并设立约15900个平价销售网点，防止商品短缺和局部价格暴涨。 此外，河内将加强区域供需对接，拓展销售渠道，举办春节展销会，推广地方特色产品。 工贸部要求各地密切关注市场供需变化，主动做好商品储备，保障流通顺畅，防止供应短缺和不合理涨价。市场管理部门将加强对节日热销商品及电子商务活动的监管，严厉打击假冒伪劣、走私和来源不明商品。 在消费者日益注重消费性价比的背景下，春节市场保障不仅要确保货源充足，还要兼顾供应灵活性、产品质量和价格合理性。该公司主动备货与政府部门加强市场调控，将为居民安心采购和新一年生产消费提供有力保障。（完）
 
 標籤：越南春节、2027丁未春节、春节商品供应、越南企业、河内市场、商品储备、稳定物价、WinMart、越南零售市场、节日消费
+
+
+---
+### 投资逾1.4万亿越盾改造岘港国际机场
+
+*2026-12-31 02:05*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt65GcrgYhEM0MwvFNjk13RG0gWn6aWzBnB9fwSVyJFAWlijxs7CljERC83hTqNYeuw%2Fvnanet-san-bay-da-nang.jpg.webp&q=75"></div>
+
+越通社岘港——12月28日，升龙项目管理委员会正式启动岘港国际机场跑道及滑行道改造项目，工程总投资1.427万亿越盾，计划于2027年1月至9月施工。 项目由越南建设部批准实施，主要对机场跑道和滑行道进行改造升级，以满足波音747、787、空客A350等E类大型飞机的运行需求，提高机场保障能力，更好地满足航空运输需求。 越南建设部副部长黎英俊表示，预计2026年岘港国际机场起降架次将达10.4万架次，旅客吞吐量约1760万人次，货物吞吐量约3.95万吨，旅客量和货运量分别增长15.8%和12%。随着航空运输需求持续增长，机场跑道及滑行道升级改造已刻不容缓。 目前，机场35L/17R跑道虽经过维修、升级和延长，但跑道及滑行道系统尚未进行全面、系统的改造，难以满足机场长期稳定运行的需要。为此，建设部已责成越南航空局编制投资政策建议报告，并指定升龙项目管理委员会负责项目实施。 项目完成后，将进一步提升35L/17R跑道的安全性和运行可靠性，增强机场保障E类大型飞机的能力，为岘港及中部沿海地区航空运输和经济社会发展提供有力支撑。 岘港市人民委员会主席阮孟雄在项目启动仪式上表示，岘港国际机场是中部—西原地区重要的航空门户。服务业占岘港地区生产总值（GRDP）近55%，旅游业是当地支柱产业，约80%的游客乘飞机抵达，航空运输与城市经济发展息息相关。 此次改造工程既是保障飞行安全、提高宽体客机运行保障能力的现实需要，也是岘港实现2027—2030年GRDP年均增长11%以上目标的重要基础设施保障。
+
+工程计划于2027年1月至9月实施，期间机场仍将维持正常运行。施工期恰逢丁未年春节、国际游客接待旺季和夏季旅游旺季，同时还涉及机场区域内军事单位的正常活动，施工组织和协调工作面临不小挑战。
+
+標籤：越南、岘港、岘港国际机场、跑道改造、滑行道改造、航空基础设施、宽体客机、航空运输、旅游业发展、CPTPP

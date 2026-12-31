@@ -1,3 +1,23 @@
+### 1996 cabinet records show NT grappling with same issues as today
+
+*2026-12-31 23:18｜Jack Hislop*
+
+Newly released records from 1996 show the Country Liberal Party cabinet considered mandatory prison sentences for property offences and planned for Darwin to be Australia's Asian gateway.
+
+標籤：State and Territory Government、Crime、Prisons
+
+
+---
+### This year, what if I decide not to improve myself?
+
+*2026-12-31 23:00｜Carlie Schofield*
+
+While there's nothing wrong with wanting to grow, I've started to wonder why so much of the messaging begins with the assumption that who I already am isn't quite enough.
+
+標籤：Wellbeing、Mental Wellbeing、Women
+
+
+---
 ### Ukraine says three people killed during new year truce with Russia
 
 *2026-12-31 22:40*
@@ -225,23 +245,3 @@ Former world number one Iga Świątek will play the Brisbane International for t
 Humans are no strangers to tinkering with time. So what do alternative calendars tell us about power, religion and the future?
 
 標籤：Community and Society、Human Interest、Religion
-
-
----
-### Eisenkot faces first test as anti-Arab protests grip Israel
-
-*2026-12-31 18:42｜Caitlin Kelly*
-
-Violence has spiralled in Israel on Saturday nights over the past three weeks as right-wing supporters protest the new Eisenkot government.
-
-標籤：World Politics
-
-
----
-### Friday news quiz: US strikes Cuba, a pull-up record and an 11yo spiritual leader
-
-*2026-12-31 18:30*
-
-Mark the new year with a crack at 2027's first Friday news quiz!
-
-標籤：Puzzles、Games

@@ -2302,7 +2302,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 幾名加拿大反對黨議員寫信給眾議院議會程序與事務委員會，要求它擴大一項正在進行的調查，把中國是否試圖影響加拿大2021年大選結果納入調查范圍。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-premiere%2F16x9%2Fbureau-vote-elections-canada.jpg&q=75"></div><p align="center"><em>投票站。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-premiere/16x9/bureau-vote-elections-canada.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>投票站。</em></p>
 
 一個投票站的標識。 照片：La Presse canadienne / Michael Bell
 

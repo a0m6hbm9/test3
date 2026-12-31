@@ -1,16 +1,64 @@
+### 【2027新年賀詞】艾巴尼斯樂觀迎挑戰 泰勒承認民眾面對經濟困境
+
+*2027-01-01 10:14｜Miles Proust*
+
+兩名領袖展望 2027 年，均讚揚澳洲民眾對國家成功的貢獻。
+
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/76/4c/8dd557af49b2ad535863622eb7ad/compo.png?w=800&ssl=1&quality=75"></div><p align="center"><em>A composite image of two middle-aged white men in suits, smiling</em></p>
+
+艾巴尼斯 (左) 形容澳洲是「全球最好的國家」，泰勒 (右) 則形容澳洲人民「非同凡響」。 Source: AAP / Mick Tsikas
+
+Published 1 January 2027 10:14 am
+
+總理艾巴尼斯 (Anthony Albanese) 在新年賀詞中表示，澳洲將繼續迎難而上，反對黨領袖泰勒 (Angus Taylor) 則承諾重振「令這個國家與眾不同的特質」。
+
+艾巴尼斯在影片中以樂觀的語調表示，澳洲是「全球最好的國家」，擁有「最好的海灘、最好的體育運動，以及得天獨厚的豐富資源」。
+
+他說：「當然，我們最大的資產是人民，共同的價值觀及對澳洲的熱愛將我們團結起來。」
+
+「無論我們是生於澳洲，還是選擇成為澳洲人，無論我們在這片土地上生活了一代、十代，甚至一千代，我們都繼續共同譜寫澳洲的偉大故事。這是多麼非凡、令人自豪的故事。」
+
+他表示，世界將繼續帶來挑戰，同時亦會帶來新機遇，「我們將以澳洲人的方式迎接兩者」。
+
+「彼此照顧、攜手合作，並懷抱理想及抱負。這一直是我們澳洲人民的核心特質，未來亦將如此。」
+
+反對黨領袖泰勒在影片中亦表達了與艾巴尼斯部份相近的看法，形容澳洲是一個由「非凡人民」組成的「非凡國家」。
+
+他承認，在經濟環境艱難的情況下，過去一年對不少民眾而言都是「艱難的一年」。
+
+他說：「當然，這些困難並不會隨著新一天及新一年的到來而消失。」
+
+他表示，澳洲人克服了每一項困難，亦「戰勝了每一次考驗」。
+
+泰勒說：「縱觀我們的歷史，以這片古老而富饒的土地為家的人們，共同創造了舉世無雙的成就。我們克服了每一項困難，戰勝了每一次考驗。我們成功的根源，一直都是我們自己：澳洲人民。」
+
+他表示，新一年是重新認識「我們作為澳洲人是誰」，以及「重拾我們作為一個國家的信心及自信」的時刻。
+
+他說：「長久以來，政府對你們生活的干預實在太多。」
+
+「我希望政府不再對你們諸多干預，不再成為你們的阻礙。我希望政府信任你們、為你們服務，並讓你們有能力自主行事。」
+
+他表示，兩黨聯盟將在新一年繼續闡述其計劃，致力建立一個「更強大、更有信心的澳洲」。
+
+他說：「在 2027 年，我希望澳洲人能夠重新建立信念。再次相信，我們將迎來一個更美好的澳洲。」
+
+hr> 瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+
+---
 ### Woolworths遭黑客入侵損失逾10億元 送貨服務逐步恢復
 
 *2026-12-31 13:12｜SBS/AAP*
 
 超市巨頭 Woolworths 遭受兩次網絡攻擊近一個月，開始有限度恢復食品及日用品送貨服務，事件造成的經濟損失持續，至今已超過 10 億元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F8c%2F27%2Feeaa20c74fdb8ba95616bb3ba0f2%2F20261209189084017473-original.jpg&q=75"></div><p align="center"><em>A Give Way sign stands in front of a large Woolworths logo on the exterior of a supermarket.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/8c/27/eeaa20c74fdb8ba95616bb3ba0f2/20261209189084017473-original.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A Give Way sign stands in front of a large Woolworths logo on the exterior of a supermarket.</em></p>
 
 Woolworths 聲明中表示，貨品供應逐步改善，近日銷售額受到的影響已有所緩和。 Source: AAP / Dan Himbrechts
 
 Published 31 December 2026 1:12 pm
 
-Updated 20 hrs ago, 1:24 pm
+Updated 21 hrs ago, 1:24 pm
 
 Woolworths 於 2026 年 12 月初遭受網絡攻擊，暫停網上購物服務外，內部訂貨、庫存管理及供應鏈系統亦受影響，導致多個州份分店營運陷入混亂。
 
@@ -42,7 +90,7 @@ Woolworths 承諾未來兩個月內，公布本財政年度上半年所受財務
 
 澳洲格蘭披治電單車大賽 (MotoGP) 賽道工程恢復施工前，警方出動偵緝犬及爆炸品處理小組展開搜查。早前一名男子被控多項罪名，包括企圖縱火。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F46%2Fde%2F058e5e344c388a5aeb52099cdb46%2Fsa-police-press.png&q=75"></div><p align="center"><em>SA Police Press.png</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/46/de/058e5e344c388a5aeb52099cdb46/sa-police-press.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SA Police Press.png</em></p>
 
 南澳助理警務處長紐伊特表示，警方是「基於審慎考慮」而展開第二輪搜查。 Credit: SA Police Official Website https://www.police.sa.gov.au/
 
@@ -82,7 +130,7 @@ Published 31 December 2026 12:20 pm
 
 一間電動貨車公司正在調查雪梨一宗充電站起火事件，建議客戶暫時不要使用旗下車輛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F45%2F2e%2Ff60c388e4983971b3e486b6915bb%2Fev-truck.png&q=75"></div><p align="center"><em>ev truck</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/45/2e/f60c388e4983971b3e486b6915bb/ev-truck.png?w=800&ssl=1&quality=75"></div><p align="center"><em>ev truck</em></p>
 
 Janus Electric 旗下的油改電貨車。 Credit: Janus Electric
 

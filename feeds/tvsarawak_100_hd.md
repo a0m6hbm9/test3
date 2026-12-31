@@ -130,49 +130,11 @@ Katanya, beliau bersama pasukannya akan terus mendengar maklum balas rakyat, men
 
 
 ---
-### Penyudah tumpul punca Kuching City gagal raih kemenangan
-
-*2026-12-30 23:15｜更新：2026-12-31 02:17｜Zai Fradaus*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FPvBgCcoWKTM%2Fhqdefault.jpg&q=75"></div>
-
-KUCHING, 31 Dis: Ketumpulan penyudah dikenal pasti sebagai punca Kuching City FC (KCFC) gagal meraih kemenangan ketika melayan kunjungan Penang FC dalam aksi Liga Super yang berkesudahan seri tanpa jaringan, malam tadi.
-
-Ketua Jurulatih KCFC, Aidil Sharin Sahak berkata, pasukannya sepatutnya mampu menjaringkan sekurang-kurangnya satu atau dua gol pada separuh masa pertama berdasarkan peluang yang dicipta.
-
-“Pada separuh masa pertama, kami sepatutnya menyudahkan sekurang-kurangnya satu atau dua peluang, tetapi kami tidak cukup tajam di hadapan gol,” katanya pada sidang media selepas perlawanan di Stadium Taha Ariffin, di sini, malam tadi.
-
-Menurutnya, tugas memburu jaringan menjadi lebih sukar pada separuh masa kedua apabila Penang FC memperketatkan benteng pertahanan, sekali gus mengehadkan ruang serangan tuan rumah.
-
-Bagaimanapun, Aidil berpuas hati dengan disiplin dan komitmen ditampilkan pemainnya sehingga berjaya menamatkan perlawanan tanpa dibolosi.
-
-“Saya menghargai usaha mereka. Bukan sahaja penjaga gol dan pemain pertahanan, tetapi keseluruhan pasukan bertahan dengan baik.
-
-“Mereka yang diturunkan turut mengikuti perancangan permainan dan itu antara perkara positif yang boleh kita lihat,” katanya.
-
-Mengulas persiapan menghadapi Kuala Lumpur pada 9 Januari depan, Aidil berkata tempoh rehat akan dimanfaatkan untuk memulihkan kecergasan pemain sebelum kembali menjalani latihan.
-
-Beliau turut memberi penekanan terhadap aspek keserasian dan semangat berpasukan dalam menghadapi baki saingan liga.
-
-Sementara itu, Ketua Jurulatih Penang FC, Victor Andrag menyifatkan keputusan seri berkenaan sebagai satu mata berharga selepas pasukannya gagal mengutip sebarang mata dalam tiga perlawanan terdahulu di laman sendiri.
-
-“Disiplin pemain dalam menangani asakan lawan membolehkan kami pulang dengan satu mata.
-
-“Selepas tiga perlawanan di laman sendiri yang menyaksikan kami gagal mengutip mata, bukan mudah untuk bangkit, namun saya bersyukur pemain menunjukkan komitmen yang tinggi hari ini,” katanya.
-
-Victor berkata, strategi menutup ruang di bahagian tengah berjaya mengekang gerakan serangan KCFC, namun mengakui kelemahan penyudah masih perlu diperbaiki.
-
-Beliau turut memaklumkan pihaknya sedang meneliti kemungkinan membawa masuk pemain baharu, khususnya di bahagian serangan, dalam usaha mencapai sasaran menamatkan saingan liga dalam kelompok 10 terbaik.
-
-“Berdasarkan perlawanan tadi (malam tadi), penyudah sememangnya antara kelemahan kami, namun, saya menghargai komitmen pemain dalam mencipta ruang dan menjalankan tugasan masing-masing,” katanya. – TVS
-
-
----
 ### AirBorneo rekod 687,000 penumpang tahun pertama operasi
 
 *2026-12-31 07:27｜Atikah Norman*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FIMG_0134.JPG.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/11/IMG_0134.JPG.jpeg?w=1200&ssl=1&quality=75"></div>
 
 KUCHING, 31 Dis: AirBorneo Airways mencatatkan lebih 687,000 penumpang menerusi lebih 35,800 penerbangan sepanjang tahun pertama operasinya sejak mengambil alih perkhidmatan udara daripada MASwings pada 1 Januari 2026.
 
@@ -202,9 +164,9 @@ Beliau turut merakamkan penghargaan kepada penumpang atas kepercayaan yang diber
 ---
 ### ASNB raih agihan pendapatan tertinggi dalam tempoh tujuh tahun
 
-*2026-12-31 07:25｜更新：2026-12-31 07:32｜Amirah Shawel*
+*2026-12-31 07:25｜更新：2026-12-31 22:58｜Amirah Shawel*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-FB-ASB-AGIHAN-01.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/21Mrwkhn75M/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 KUCHING, 31 Dis: Amanah Saham Nasional Berhad (ASNB) mengumumkan pengagihan pendapatan sebanyak 6.00 sen seunit bagi Amanah Saham Bumiputera (ASB) untuk tahun kewangan berakhir 31 Disember 2026 (TK2026), sekali gus mencatatkan kadar tertinggi dalam tempoh tujuh tahun.
 
@@ -240,7 +202,7 @@ Orang ramai boleh menyertai kempen berkenaan melalui aplikasi myasnb atau hadir 
 
 *2026-12-31 03:11｜更新：2026-12-31 03:12｜Bernama*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/04/FW1558011_NS05_23042026_DUN_NS.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F04%2FFW1558011_NS05_23042026_DUN_NS.jpg&q=75"></div>
 
 SEREMBAN, 31 Dis: Yang Dipertuan Besar Negeri Sembilan Tuanku Muhriz Tuanku Munawir menitahkan penarikan balik darjah kebesaran dan pingat negeri yang dikurniakan kepada sembilan individu berkuat kuasa serta-merta.
 
@@ -258,7 +220,7 @@ Mohd Zafir berkata keputusan itu dibuat bagi memelihara kebesaran, kemuliaan dan
 
 *2026-12-31 10:48｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-2.31.08-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-2.31.08-PM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （古来31日讯）地方政府与相关机构之间需要展开更全面合作，以便在全国范围扩大国家早期预警系统（MySIREN）使用。通讯部副部长张念群指出，大马通讯及多媒体委员会正积极加强向地方政府解说这项系统的功能与运作方式。
 
@@ -282,7 +244,7 @@ Mohd Zafir berkata keputusan itu dibuat bagi memelihara kebesaran, kemuliaan dan
 
 *2026-12-31 10:43｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-11.38.17-AM.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-11.38.17-AM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （古晋31日讯）砂基本建设及港口发展部副部长（交通）拿督罗克强承诺，每年将拨出一笔款项，支持华小发展，为学生打造更舒适学习环境。
 
@@ -308,7 +270,7 @@ Mohd Zafir berkata keputusan itu dibuat bagi memelihara kebesaran, kemuliaan dan
 
 *2026-12-31 10:07｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-1.44.47-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-1.44.47-PM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （古晋31日讯）古晋省新闻从业员协会（KDJA）将于2027年1月初推出一站式数码会员管理系统，进一步推动协会行政管理现代化，提升会员服务效率，为协会未来发展奠定更稳固基础。
 
@@ -348,7 +310,7 @@ Mohd Zafir berkata keputusan itu dibuat bagi memelihara kebesaran, kemuliaan dan
 
 *2026-12-31 09:47｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F07%2FWatermark-2026-07-15T171943.989-e1791777973350.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/07/Watermark-2026-07-15T171943.989-e1791777973350.jpg?w=1200&ssl=1&quality=75"></div>
 
 （古晋31日讯）砂政府旗下的婆罗洲航空（AirBorneo）自2026年1月1日接管马航飞翼（MASwings）航空服务以来，首年营运累计执飞超过3万5800趟航班，载客量突破68万7000人次，航线网络也扩大至24个航点。
 
@@ -380,7 +342,7 @@ Mohd Zafir berkata keputusan itu dibuat bagi memelihara kebesaran, kemuliaan dan
 
 *2026-12-31 09:33｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-4.40.33-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-4.40.33-PM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （古晋31日讯）迈入2027年，古晋南市市长拿督黄鸿圣表示，南市市政局将继续以民众福祉为工作重点，尤其关注儿童及乐龄人士需求，同时完善公共设施、提升市政服务，致力打造一座安全、健康及包容的宜居城市。
 
@@ -411,6 +373,44 @@ Mohd Zafir berkata keputusan itu dibuat bagi memelihara kebesaran, kemuliaan dan
 “愿我们的餐桌上，永远能为多一位客人留个位置。”
 
 最后，黄鸿圣代表南市全体市议员、管理层及工作人员，祝愿全体居民及家人2027年新年快乐。
+
+
+---
+### Penyudah tumpul punca Kuching City gagal raih kemenangan
+
+*2026-12-30 23:15｜更新：2026-12-31 02:17｜Zai Fradaus*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FPvBgCcoWKTM%2Fhqdefault.jpg&q=75"></div>
+
+KUCHING, 31 Dis: Ketumpulan penyudah dikenal pasti sebagai punca Kuching City FC (KCFC) gagal meraih kemenangan ketika melayan kunjungan Penang FC dalam aksi Liga Super yang berkesudahan seri tanpa jaringan, malam tadi.
+
+Ketua Jurulatih KCFC, Aidil Sharin Sahak berkata, pasukannya sepatutnya mampu menjaringkan sekurang-kurangnya satu atau dua gol pada separuh masa pertama berdasarkan peluang yang dicipta.
+
+“Pada separuh masa pertama, kami sepatutnya menyudahkan sekurang-kurangnya satu atau dua peluang, tetapi kami tidak cukup tajam di hadapan gol,” katanya pada sidang media selepas perlawanan di Stadium Taha Ariffin, di sini, malam tadi.
+
+Menurutnya, tugas memburu jaringan menjadi lebih sukar pada separuh masa kedua apabila Penang FC memperketatkan benteng pertahanan, sekali gus mengehadkan ruang serangan tuan rumah.
+
+Bagaimanapun, Aidil berpuas hati dengan disiplin dan komitmen ditampilkan pemainnya sehingga berjaya menamatkan perlawanan tanpa dibolosi.
+
+“Saya menghargai usaha mereka. Bukan sahaja penjaga gol dan pemain pertahanan, tetapi keseluruhan pasukan bertahan dengan baik.
+
+“Mereka yang diturunkan turut mengikuti perancangan permainan dan itu antara perkara positif yang boleh kita lihat,” katanya.
+
+Mengulas persiapan menghadapi Kuala Lumpur pada 9 Januari depan, Aidil berkata tempoh rehat akan dimanfaatkan untuk memulihkan kecergasan pemain sebelum kembali menjalani latihan.
+
+Beliau turut memberi penekanan terhadap aspek keserasian dan semangat berpasukan dalam menghadapi baki saingan liga.
+
+Sementara itu, Ketua Jurulatih Penang FC, Victor Andrag menyifatkan keputusan seri berkenaan sebagai satu mata berharga selepas pasukannya gagal mengutip sebarang mata dalam tiga perlawanan terdahulu di laman sendiri.
+
+“Disiplin pemain dalam menangani asakan lawan membolehkan kami pulang dengan satu mata.
+
+“Selepas tiga perlawanan di laman sendiri yang menyaksikan kami gagal mengutip mata, bukan mudah untuk bangkit, namun saya bersyukur pemain menunjukkan komitmen yang tinggi hari ini,” katanya.
+
+Victor berkata, strategi menutup ruang di bahagian tengah berjaya mengekang gerakan serangan KCFC, namun mengakui kelemahan penyudah masih perlu diperbaiki.
+
+Beliau turut memaklumkan pihaknya sedang meneliti kemungkinan membawa masuk pemain baharu, khususnya di bahagian serangan, dalam usaha mencapai sasaran menamatkan saingan liga dalam kelompok 10 terbaik.
+
+“Berdasarkan perlawanan tadi (malam tadi), penyudah sememangnya antara kelemahan kami, namun, saya menghargai komitmen pemain dalam mencipta ruang dan menjalankan tugasan masing-masing,” katanya. – TVS
 
 
 ---

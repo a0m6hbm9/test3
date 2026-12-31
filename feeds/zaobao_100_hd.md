@@ -398,11 +398,35 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 
 ---
+### 中国强调落实就业优先战略 扩大新就业群体社保覆盖面
+
+*2027-01-01 07:23｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+
+中国国务院召开会议，强调要把促进高质量充分就业放在更加重要的位置，积极稳妥推进新就业群体参加社会保险，更好保障劳动者权益。
+
+据新华社报道，中国总理李强星期四（12月31日）主持召开国务院常务会议，部署“两重”建设有关工作，听取安全生产治本攻坚三年行动收官情况汇报，研究新就业群体参加社会保险有关工作，听取深化供销合作社综合改革情况汇报。
+
+会议指出，随着新业态新模式快速发展，中国新就业群体规模不断扩大，已成为劳动力市场的重要组成部分。
+
+会议要求，深入实施就业优先战略，把促进高质量充分就业放在更加重要的位置，主动适应就业形态多样化发展趋势，积极稳妥推进新就业群体参加社会保险；及时优化社会领域政策，进一步落实责任、完善措施、健全制度，更好保障劳动者权益。
+
+在“两重”建设方面，会议提出，要强化部门间统筹协调，完善全链条管理，加快项目建设和资金拨付；有效激发民间投资活力，在项目建设中积极吸纳就业、促进居民增收。要统筹推进硬投资和软建设，严格抓好工程质量管理，构建可持续运营和管护机制。
+
+在安全生产方面，会议指出，要持续抓好烟花爆竹、矿山、交通运输、危化品等重点行业专项整治，严格规范外包安全管理，加强混合生产经营场所安全防范，坚决遏制重特大事故发生；要在从严监督上紧盯不放，持续“打非治违”，加强“行刑衔接”，压紧压实各方责任，守牢安全生产红线。
+
+会议并指，要在源头治本上系统施策，推动企业分类建立安全生产标准化管理体系，规范安全生产行为，加快老旧设备淘汰退出和技术改造，努力将风险隐患消除在萌芽状态。
+
+標籤：李强、中国国务院、中国经济、就业
+
+
+---
 ### 韩咏红：广州医生谭秦东之死
 
 *2027-01-01 05:00｜韩咏红*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F74087642dd8e4fddd31e06bea8fd26893c958cb2f90693983753f38e30da659f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/74087642dd8e4fddd31e06bea8fd26893c958cb2f90693983753f38e30da659f?w=1200&ssl=1&quality=75"></div>
 
 谭秦东医生因心衰引发全身多器官衰竭，在重症监护室治疗了半个多月后终抢救无效，去年12月28日早上9点离世。图为谭秦东。 （取自谭秦东微博）
 
@@ -420,7 +444,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 *2026-12-31 20:34｜沈泽玮*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff36b2cceb327f9921ca7dbb75cecb2bc5f9a8aafc71ff722821b3fd378f5daec%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国国家主席习近平12月31日通过中国中央广播电视总台和互联网，发表2027年新年贺词。 （新华社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f36b2cceb327f9921ca7dbb75cecb2bc5f9a8aafc71ff722821b3fd378f5daec?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国国家主席习近平12月31日通过中国中央广播电视总台和互联网，发表2027年新年贺词。 （新华社）</em></p>
 
 中国国家主席习近平星期四（12月31日）发表2027年新年贺词时指出，人工智能（AI）迅猛发展，中国国产智算集群拔地而起，大模型正加速走进民众生活。 中国央视《新闻联播》星期四晚7时播出这段贺词的录像。习近平和过去两年一样，坐在一幅《万里长城》图前，发表约12分钟讲话。在中美AI竞争日益白热化的背景下，与去年相比，习近平今年在贺词中着墨更多谈及AI发展，视频中也穿插更多AI相关画面。 习近平说，当前AI迅猛发展，中国国产智算集群拔地而起，大模型迭代精进，AI日益走进人们生活。习近平10月曾到内蒙古乌兰察布参访算力中心，他在贺词中形容，当地已从“塞外边城转型为草原‘云谷’”。他还提及今年在上海举行的世界AI大会，称中国发起成立世界AI合作组织，旨在统筹推动AI发展与治理。
 
@@ -450,7 +474,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 *2026-12-31 20:15｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
 
 韩国一对情侣2023年4月赴台旅游，李姓女子在回国前命丧高雄旅馆，金姓男友一审被判无罪，台湾高等法院星期四（12月31日）二审裁定金姓男子将女友打成重伤致死，改判七年半有期徒刑。
 
@@ -482,9 +506,9 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 会议经表决，免去肖天亮的全国人大教育科学文化卫生委员会委员职务；免去王小鸣的全国人大农业与农村委员会委员职务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fce15b44f2e49067b4ad2d1427853bc09421b374438a626fce4df6c0934de6e10&q=75"></div><p align="center"><em>港媒：仅六上将出席晋衔仪式 空军司令员政委缺席</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ce15b44f2e49067b4ad2d1427853bc09421b374438a626fce4df6c0934de6e10?w=1200&ssl=1&quality=75"></div><p align="center"><em>港媒：仅六上将出席晋衔仪式 空军司令员政委缺席</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F36005c6e86c157a649a219bb953e6c80f0cf9010aed6720489e8a71db880ea56&q=75"></div><p align="center"><em>不到半年再换帅 海南副省长巴特尔任自然资源部中共党组书记</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/36005c6e86c157a649a219bb953e6c80f0cf9010aed6720489e8a71db880ea56?w=1200&ssl=1&quality=75"></div><p align="center"><em>不到半年再换帅 海南副省长巴特尔任自然资源部中共党组书记</em></p>
 
 肖天亮是原解放军国防大学校长，上将军衔；王小鸣是原军事科学院副政委，中将军衔。
 
@@ -510,7 +534,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 台湾内政部政务次长董建宏星期四（12月31日）受访时说，所有公民提案都会依程序处理。由于涉及两名前总统的遗体，内政部近期将整理相关资料，再与国防部共同会商，讨论后续处理程序。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2f0d0a49d491bfca332b11a190ba784e99a79ad8e9402cccf69ed47f3a2d9ca1&q=75"></div><p align="center"><em>国民党主席郑丽文拜谒两蒋父子 期许“国共进行和解”</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2f0d0a49d491bfca332b11a190ba784e99a79ad8e9402cccf69ed47f3a2d9ca1?w=1200&ssl=1&quality=75"></div><p align="center"><em>国民党主席郑丽文拜谒两蒋父子 期许“国共进行和解”</em></p>
 
 蒋万安同日接受媒体访问时说，他的立场始终一致，也已表达得非常清楚。
 
@@ -524,7 +548,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 *2026-12-31 18:35｜吕爱丽*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd7754fde7aaba108b6f39487798b60103fb46f970b3f3444484422bec0729b60%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普近期两次在谈论晶片问题时，公开指“台湾是中国一部分”，引发关注。图为特朗普（左）12月28日在佛罗里达州海湖庄园召开记者会，战争部长赫格塞斯在旁聆听。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d7754fde7aaba108b6f39487798b60103fb46f970b3f3444484422bec0729b60?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普近期两次在谈论晶片问题时，公开指“台湾是中国一部分”，引发关注。图为特朗普（左）12月28日在佛罗里达州海湖庄园召开记者会，战争部长赫格塞斯在旁聆听。 （路透社）</em></p>
 
 美国总统特朗普签署加速对台军售的《豪猪法案》，简化部分审批程序，并缩短国会审查期限，台湾今后在相关军售程序上将享有与“北约+”国家相同的待遇。
 
@@ -536,9 +560,9 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 法案将美国国会对重大对台军售案的审查期限从30天缩短至15天，主要国防装备须正式通报国会的金额门槛从1400万元（美元，下同，1823万新元）提高至2500万元，国防物资及服务的通报门槛则从5000万元提高至1亿元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3e045f3f9de90eef60db33d11ffa8fbea69509cbe333a30947db408b87b7e96e&q=75"></div><p align="center"><em>沈泽玮：台北菜市场竖起中共全会周年纪念背景板</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3e045f3f9de90eef60db33d11ffa8fbea69509cbe333a30947db408b87b7e96e?w=1200&ssl=1&quality=75"></div><p align="center"><em>沈泽玮：台北菜市场竖起中共全会周年纪念背景板</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1cb6ad24a0d34a5fcb3392982e43464837d631ad1657c64a3bf0d4905e0e0c37&q=75"></div><p align="center"><em>国台办回应特朗普涉台言论 称民进党“倚外谋独”痴心妄想</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1cb6ad24a0d34a5fcb3392982e43464837d631ad1657c64a3bf0d4905e0e0c37?w=1200&ssl=1&quality=75"></div><p align="center"><em>国台办回应特朗普涉台言论 称民进党“倚外谋独”痴心妄想</em></p>
 
 法案也放宽第三方向台湾移转美制国防装备的限制，符合特定条件的移转项目无须事先取得美国总统同意。此外，法案要求美国国务院评估加速盟友及伙伴国家向台湾移转军备的可行性。
 
@@ -570,7 +594,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 *2026-12-31 18:18｜戴庆成*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4b21f0e0e7e6e7b69a36eb9520f1b2a0a0e7ebcf28c6fc91a766b6a9df1f83e9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>深受旅客欢迎的维港渡轮“天星小轮”，将从1月25日起调高两条专营航线票价，平日成人单程票上限升至6元（港元，约1新元），周末及公众假期最高8.3元，月票则维持190元不变。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4b21f0e0e7e6e7b69a36eb9520f1b2a0a0e7ebcf28c6fc91a766b6a9df1f83e9?w=1200&ssl=1&quality=75"></div><p align="center"><em>深受旅客欢迎的维港渡轮“天星小轮”，将从1月25日起调高两条专营航线票价，平日成人单程票上限升至6元（港元，约1新元），周末及公众假期最高8.3元，月票则维持190元不变。 （法新社）</em></p>
 
 踏入2027年，香港“加风”四起，电力、公屋停车场、专营巴士等多项民生公共服务陆续加价，市民生活成本面临新一轮压力。受访区议员认为加价须有理有据，当局也应同步支援基层市民纾困解忧。
 
@@ -582,7 +606,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 公共交通方面，专营巴士将从1月3日起加价，九龙巴士加7.3%、城巴加9%、新大屿山巴士加8.5%。港府指逾九成通勤路线加幅低于1元，但部分边境口岸及过海线升幅显著，例如往返皇岗口岸的B15线加价17.42%至18.2元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f6387eff150f487f669de0c4e2b60168bcad6f1a7518d0dd335c7a40b19d63a&q=75"></div><p align="center"><em>戴庆成：亮丽数据背后的香港“K型经济”</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6f6387eff150f487f669de0c4e2b60168bcad6f1a7518d0dd335c7a40b19d63a?w=1200&ssl=1&quality=75"></div><p align="center"><em>戴庆成：亮丽数据背后的香港“K型经济”</em></p>
 
 此外，深受旅客欢迎的维港渡轮“天星小轮”，也将从1月25日起调高两条专营航线票价，平日成人单程票上限升至6元，周末及公众假期最高8.3元，月票则维持190元不变。
 
@@ -630,7 +654,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 *2026-12-31 18:07｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F050266b38df273cf605c8c2dff4303dacd6883b9b9f8acb89c4bc699e87275f0%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国广东省珠海市香洲区属国企正方集团出现多笔信托贷款本息逾期，债权人已要求相关贷款提前到期。图为正方集团旗下公司开发的正方·南湾首府住宅项目。 （互联网）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/050266b38df273cf605c8c2dff4303dacd6883b9b9f8acb89c4bc699e87275f0?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国广东省珠海市香洲区属国企正方集团出现多笔信托贷款本息逾期，债权人已要求相关贷款提前到期。图为正方集团旗下公司开发的正方·南湾首府住宅项目。 （互联网）</em></p>
 
 中国广东省珠海市香洲区属国企正方集团出现多笔信托贷款本息逾期，债权人已要求相关贷款提前到期。截至今年9月底，公司资产负债率已接近九成。
 
@@ -642,9 +666,9 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 正方集团的财务状况也面临压力。观点网根据集团披露的2026年三季度财务报表报道，截至去年9月底，集团合并口径总资产约467.96亿元，负债约418.42亿元，资产负债率约89.4%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faf7b33a838d41cc54bc8926d7df94c6f62123da9552c43ffb5231621bf069f1c&q=75"></div><p align="center"><em>下午察：从“特区长子”珠海华发，看地方政府债务压力</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/af7b33a838d41cc54bc8926d7df94c6f62123da9552c43ffb5231621bf069f1c?w=1200&ssl=1&quality=75"></div><p align="center"><em>下午察：从“特区长子”珠海华发，看地方政府债务压力</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa98724a1e02fdf4b28ff5de4bb279a77025d210f8bc0f226f252fb6f6d5c5c4d&q=75"></div><p align="center"><em>珠海华发陷偿债困境 中国上百笔债券发行计划取消</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a98724a1e02fdf4b28ff5de4bb279a77025d210f8bc0f226f252fb6f6d5c5c4d?w=1200&ssl=1&quality=75"></div><p align="center"><em>珠海华发陷偿债困境 中国上百笔债券发行计划取消</em></p>
 
 集团2026年前三季度净亏损9.64亿元，较上年同期的9.24亿元进一步扩大；2025年全年则净亏损约24.67亿元。两年累计亏损约34.31亿元。
 
@@ -654,21 +678,39 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 
 ---
-### 下午察：中共年轻干部频被“敲打”
+### 特朗普将加拿大汽车关税从25%调高至35%
 
-*2026-12-31 17:41｜察客*
+*2027-01-01 07:18｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F93d2fe1bb794b0d42e1339854ee641f7c2749aa458813b594692133279112952%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7def332d3b255b57b0c39840efad48a549ff147a1d6f405a450b9d53241afa88?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年岁末，美国总统特朗普再祭出关税大旗，下令将加拿大进口的汽车和汽车零部件关税从25%提高至35%，但具体落实日期尚不明确。 （法新社）</em></p>
 
-中国官媒连日来多次刊文敲打年轻干部，《人民日报》星期二（12月29日）刊出题为《年轻干部不能搞自我设计》的评论文章后，黑龙江一地组织全体38岁及以下的年轻干部开展专题学习会，集中学习《人民日报》这篇文章。 （取自微信公众号“黑龙江肇源经济开发区管理委员会”）
+美国与加拿大的贸易紧张局势再度升级，美国总统特朗普下令，将从加拿大进口的汽车和汽车零部件关税从25%提高至35%，但具体落实日期尚不明确。
 
-中共二十届五中全会对年轻干部选拔提出“防止和纠正拔苗助长”等要求后，官媒连日来多次刊文敲打年轻干部，指他们中有人急功近利，对诱惑缺乏抵抗力，强调选人用人要老中青梯次配备，不唯年龄。
+特朗普曾在去年8月、渥太华与华盛顿的贸易谈判破裂后首次宣布要对加拿大汽车加征关税。他在星期四（2026年12月31日）签署公告，正式落实这项措施，并指责加拿大“多年来一直在占我们的便宜”。
 
-中共中央纪律检查委员会机关报《中国纪检监察报》星期三（12月30日）刊出题为《加强年轻干部政治培养和政治历练》的评论文章。
+新关税将依据《贸易扩展法》第232条实施，加拿大汽车及零部件此前已按该条款被征收关税。新税率将在美国《联邦公报》刊登通知后生效，但具体日期尚未明确。
 
-这篇被中国多地官方部门新媒体账号密集转发的文章称，中共的年轻干部普遍受过高等教育，思维活跃，但相对缺乏系统的马克思主义理论学习和严格的党内政治生活锻炼，有的缺乏基层磨炼和关键岗位历练，有的做群众工作本领不强，有的心浮气躁、急功近利，还有的对“围猎”、诱惑缺乏抵抗力。
+新关税同样适用于依据美墨加协定（USMCA）自由贸易协定进入美国的产品中的“非美国成分”。加拿大对美国的出口，超过80%通过USMCA进行。
 
-標籤：中国、中国政治、中共、下午察
+加拿大总理卡尼去年8月曾表示，如果新关税落地，渥太华将采取报复措施。不过在特朗普做出最新宣布后，卡尼并未立即宣布反制。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9acec90cc917ad1f35114bcb7a791f0583e77db2553be2a33af8dfd01c4d5a47?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普禁中国车进入美国市场至少15年 商务部可无限期延长禁令</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8b93ad0e8b445b47d96cf3cd905a6c02a38c2ae3125b5a79a7a3d0ba61db27ea&q=75"></div><p align="center"><em>特朗普宣布对精炼铜征关税 禁中国车至2042年</em></p>
+
+他在星期四说，这些关税措施完全没有正当理由，直接违反了美国在USMCA下的义务。加拿大正在仔细审视美国这些新关税措施，如果美国付诸实施，加拿大将毫不犹豫地采取适当行动，保护加拿大的工人和企业。
+
+標籤：关税、特朗普、汽车
+
+
+---
+### 【图集】全球各地火树银花喜迎2027年
+
+*2027-01-01 06:57｜联合早报*
+
+【图集】全球各地火树银花喜迎2027年 - 《联合早报》是全球华文用户信任的媒体，每天与你分享关于政治、社会、文化等热门议题的言论与观点。深入探讨各种议题，尽在zaobao.com.sg。
+
+標籤：新年、烟花
 
 
 ---
@@ -676,7 +718,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 *2026-12-31 23:51｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F846cabb6018cf900967d94928a9b5a6ef9a38e6df713a07aea010e8376c1e8d3%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国空袭古巴后，古巴军方加强了首都的军事部署。一名士兵星期四（12月31日）在古巴首都哈瓦那革命广场的一辆军用装甲车旁站岗。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/846cabb6018cf900967d94928a9b5a6ef9a38e6df713a07aea010e8376c1e8d3?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国空袭古巴后，古巴军方加强了首都的军事部署。一名士兵星期四（12月31日）在古巴首都哈瓦那革命广场的一辆军用装甲车旁站岗。 （法新社）</em></p>
 
 美国对古巴发动空袭后 ，古巴军方加强首都哈瓦那的军事部署，武装军车及荷枪实弹的士兵罕见出现在市内多个战略要地。
 
@@ -688,7 +730,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 美军星期一（28日）空袭哈瓦那港口附近多处军事设施。美国总统特朗普声称，古巴的无人机技术对美国构成威胁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9eb98fce0c7e5579cdbc69482507644793ae3a6585948ee3036bef2ef7698304&q=75"></div><p align="center"><em>美国施压古巴结束共产党统治 古巴总统誓言绝不屈服</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9eb98fce0c7e5579cdbc69482507644793ae3a6585948ee3036bef2ef7698304?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国施压古巴结束共产党统治 古巴总统誓言绝不屈服</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F60541f868a8d5f13a4bee4e0e4dfc461df6636989a3a8e7827e329c2b2a4ccc8&q=75"></div><p align="center"><em>古巴总统：无人机从未对美国构成威胁</em></p>
 
@@ -720,7 +762,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 *2026-12-31 22:52｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F91811b177af0d969a5eb18e1192d56535ddc051430759660b547ef777e20dad6%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>航班追踪平台AirNav Radar的数据显示，全球至少有37趟航班，包括18趟客运航班，按计划将在2027年起飞，却在2026年降落。2026年12月28日，一架美国鹰航空公司的客机从里根华盛顿国家机场起飞。 （彭博社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/91811b177af0d969a5eb18e1192d56535ddc051430759660b547ef777e20dad6?w=1200&ssl=1&quality=75"></div><p align="center"><em>航班追踪平台AirNav Radar的数据显示，全球至少有37趟航班，包括18趟客运航班，按计划将在2027年起飞，却在2026年降落。2026年12月28日，一架美国鹰航空公司的客机从里根华盛顿国家机场起飞。 （彭博社）</em></p>
 
 一些幸运旅客这次将有机会迎接两次2027年，而他们无须乘坐时光机，只要搭乘普通飞机，就能体验“时光倒流”的奇妙旅程。
 
@@ -734,7 +776,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5f72d7a87982e04895eaf59b2de85c5dc7fc3a874d231ad1aa42b8420c18b838&q=75"></div><p align="center"><em>腾讯新年寄语：让所有核心业务站在AI革命最前线</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F003cde0085e5dc5d641b19571b3c9ec82110c00003cccd581c76b6f93a35b84f&q=75"></div><p align="center"><em>告别动荡一年 全球迎接2027</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/003cde0085e5dc5d641b19571b3c9ec82110c00003cccd581c76b6f93a35b84f?w=1200&ssl=1&quality=75"></div><p align="center"><em>告别动荡一年 全球迎接2027</em></p>
 
 全日空NH106航班则定于元旦凌晨零时50分从东京起飞，经过10小时飞行，于当地时间2026年12月31日下午5时50分抵达美国洛杉矶。
 
@@ -750,7 +792,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 *2026-12-31 21:42｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd01330a5508b8e7e0bc65ee16c2bc2e8e2da1d811053737efd1013ad0b2e7c07%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>土耳其证实已放弃俄罗斯制造的S-400防空导弹系统，并将系统移出国境。2019年8月27日，一架载有S-400防空导弹系统部件的俄罗斯运输机，降落在土耳其首都安卡拉郊外的穆尔特德军用机场。 （美联社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d01330a5508b8e7e0bc65ee16c2bc2e8e2da1d811053737efd1013ad0b2e7c07?w=1200&ssl=1&quality=75"></div><p align="center"><em>土耳其证实已放弃俄罗斯制造的S-400防空导弹系统，并将系统移出国境。2019年8月27日，一架载有S-400防空导弹系统部件的俄罗斯运输机，降落在土耳其首都安卡拉郊外的穆尔特德军用机场。 （美联社）</em></p>
 
 土耳其 证实已放弃俄罗斯制造的S-400防空导弹系统，并将系统移出国境，为化解与美国持续多年的军购争端扫除关键障碍。土耳其国防部敦促美国尽快解除制裁，恢复向土耳其供应F-35战斗机。
 
@@ -762,9 +804,9 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 华盛顿担心，土耳其将俄制系统纳入国防体系，可能导致F-35战机的敏感数据落入俄罗斯手中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5988f61110d89d266c6dc835617b22746191dc56a3092ea2853f8ec335f8a508&q=75"></div><p align="center"><em>印尼否认计划向土耳其购买S-400防空系统</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5988f61110d89d266c6dc835617b22746191dc56a3092ea2853f8ec335f8a508?w=1200&ssl=1&quality=75"></div><p align="center"><em>印尼否认计划向土耳其购买S-400防空系统</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F03aa2b1dcee64dca80a5aa2a05c4ebeb9dc32fb4597b0cf08977c6a8258e78f3&q=75"></div><p align="center"><em>加拿大与土耳其建立战略伙伴关系 减少对美国依赖</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/03aa2b1dcee64dca80a5aa2a05c4ebeb9dc32fb4597b0cf08977c6a8258e78f3?w=1200&ssl=1&quality=75"></div><p align="center"><em>加拿大与土耳其建立战略伙伴关系 减少对美国依赖</em></p>
 
 土耳其长期寻求摆脱这一备受争议的防空系统。土耳其国防部说，现阶段已可同步推进解除制裁及消除采购F-35战机的法律障碍。
 
@@ -784,7 +826,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 *2026-12-31 20:47｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f75829b490ecbfb033520a6244e2aa545f60b3682e598b5d8e8a35c93617236%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普签署航空安全法案，要求客机配备可监测附近飞机位置的技术设备，并加强军民航空协调，以防止空中相撞事故重演。图为2025年10月，美国纽约市皇后区拉瓜迪亚机场的空中交通管制塔。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6f75829b490ecbfb033520a6244e2aa545f60b3682e598b5d8e8a35c93617236?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普签署航空安全法案，要求客机配备可监测附近飞机位置的技术设备，并加强军民航空协调，以防止空中相撞事故重演。图为2025年10月，美国纽约市皇后区拉瓜迪亚机场的空中交通管制塔。 （路透社）</em></p>
 
 美国总统 特朗普 签署航空安全法案，要求客机配备可监测附近飞机位置的技术设备，并加强军民航空协调，以防止空中相撞事故重演。
 
@@ -818,7 +860,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 冬季风暴埃里克（Eric）预计元旦凌晨登陆法国，带来强风及暴雨，影响民众新年假期出行。法国西部多个地区的列车服务将暂停或受干扰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3873b0d7e926862abbaa010b417cd4d86403f69f3531f52f8d8046c3ded189f1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3873b0d7e926862abbaa010b417cd4d86403f69f3531f52f8d8046c3ded189f1?w=1200&ssl=1&quality=75"></div>
 
 冬季风暴埃里克（Eric）预计元旦凌晨登陆法国，带来强风及暴雨，法国西部多个地区的列车服务将暂停或受干扰。12月17日，一名携带行李箱的旅客站在法国首都巴黎的东站内。 （法新社）
 
@@ -834,9 +876,9 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 罕见风暴袭澳洲东海岸 悉尼料迎2007年来最冷圣诞
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a2cab28ead6e4b43d7145ca791ab08a9750fa711c4fa180f98d9d69d5fac29f&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8a2cab28ead6e4b43d7145ca791ab08a9750fa711c4fa180f98d9d69d5fac29f?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F96c5d73a23f625ed11c0cdb28715e8d65cc0da92bf41cb8e988cb8364d3a3cdb&q=75"></div><p align="center"><em>跨年极端天气：北美迎风暴 南美陷酷暑</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/96c5d73a23f625ed11c0cdb28715e8d65cc0da92bf41cb8e988cb8364d3a3cdb?w=1200&ssl=1&quality=75"></div><p align="center"><em>跨年极端天气：北美迎风暴 南美陷酷暑</em></p>
 
 其中，诺曼底及布列塔尼地区的列车服务将从元旦中午起暂停运行。
 
@@ -848,7 +890,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 *2026-12-31 19:04｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F831b5979abf18160ba62bee07b7e6b0fb8a90f8cc8989c2d43c8c2a576c02f3b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/831b5979abf18160ba62bee07b7e6b0fb8a90f8cc8989c2d43c8c2a576c02f3b?w=1200&ssl=1&quality=75"></div>
 
 12月30日，获释的乌克兰战俘抵达乌克兰切尔尼戈夫州一处未公开的地点。俄乌双方连续两天各释放350名战俘，于星期四（31日）完成最新一轮战俘交换行动。 （法新社）
 
@@ -880,7 +922,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 *2026-12-31 18:29｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2be2a867cdd84aaae576dfec24a7687741a9ef522a813352c0cb5fef629889db%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国空袭古巴首都哈瓦那后，哈瓦那街头大致保持平静，但警方加强了武装巡逻。当地民众对国家前景的看法不一，有人表明不会轻易屈服于美国，也有人坦言古巴确实需要改变。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2be2a867cdd84aaae576dfec24a7687741a9ef522a813352c0cb5fef629889db?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国空袭古巴首都哈瓦那后，哈瓦那街头大致保持平静，但警方加强了武装巡逻。当地民众对国家前景的看法不一，有人表明不会轻易屈服于美国，也有人坦言古巴确实需要改变。 （法新社）</em></p>
 
 美国空袭古巴首都哈瓦那后 ，继续向古巴政府施压，寻求结束古巴数十年的共产党统治。古巴总统迪亚斯－卡内尔誓言，古巴绝不会向美国屈膝投降。
 
@@ -892,7 +934,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 他指出，接受特朗普的要求，无异于将国家拱手交给一个会羞辱古巴民族、抹杀古巴所有成就及革命成果的强权。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd1d19bbbbdc1021e26e4d592080137f5816d10c01c707784cfa212cf4ceef934&q=75"></div><p align="center"><em>美国官员：情报未显示古巴有能力以无人机袭美</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d1d19bbbbdc1021e26e4d592080137f5816d10c01c707784cfa212cf4ceef934?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国官员：情报未显示古巴有能力以无人机袭美</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F60541f868a8d5f13a4bee4e0e4dfc461df6636989a3a8e7827e329c2b2a4ccc8&q=75"></div><p align="center"><em>古巴总统：无人机从未对美国构成威胁</em></p>
 
@@ -904,97 +946,81 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 
 ---
-### 美情报评估：特朗普虽加大施压 古巴政权仍稳固
+### 盘点淡马锡GIC过去一年布局 交易总额大增投资AI全产业链
 
-*2026-12-31 17:46｜李秈霓*
+*2027-01-01 07:00｜胡渊文*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5f56851b8467dbe324a3b87e3de1a6308b80faac0a6cb88a5db622e59328cb2f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月30日哈瓦那街头，沿路停放着美国制造的老爷车。在世界其他地方只有在博物馆里才能看到的这类老旧车款，却是古巴街头随处可见的日常交通工具。由于多年来受到美国制裁，古巴无法购买美国制造的新车或汽车零部件，满街老爷车，成了古巴独有的风景。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/661b81ae40ef162e5c4e99e81ec674a01582be3eb80955330621c3310828036b?w=1200&ssl=1&quality=75"></div><p align="center"><em>在地缘政治风险升温和融资成本居高不下的环境中，两家机构也看重基础设施和另类投资所带来的分散风险效益。 （档案照片）</em></p>
 
-（华盛顿综合电）美国情报机构评估，尽管 特朗普政府 过去一年多来加大对 古巴 的经济与军事施压力度，但古巴政权根基依然稳固；分析认为即使 美国 推进军事行动，也不太可能促使古巴政权更迭。
+在 人工智能 （AI）投资热潮推动下， 淡马锡控股 和 新加坡政府投资公司 （GIC）过去一年参与的公开投资交易总额大增，分别是2025年的11.4倍和3.4倍，主要由美国两大人工智能公司 OpenAI 和 Anthropic 的巨额融资推高。
 
-美古局势持续紧张，美国政府已发出指示，建议旅居古巴的公民考虑离开。
+受访分析师指出，两家机构积极布局AI产业链，但投资机会不限于开发大型模型的科技企业，也涵盖晶片、数据中心、电力基础设施，以及将AI应用于不同领域的企业。在地缘政治风险升温和融资成本居高不下的环境中，两家机构也看重基础设施和另类投资所带来的分散风险效益。
 
-美国有线电视新闻网（CNN）引述五名消息人士报道，美国情报机构近期评估显示，古巴政权相信自己能熬过特朗普政府的施压。美军本周对哈瓦那海军设施的打击，并不会让古巴迎来新领导层，也无法实现特朗普所宣称的目标，要让古巴人民获得自由。
+根据彭博截至2026年12月23日收集的交易资料，淡马锡这一年共有54项公开投资，有披露数额的交易总值达3461亿元，高于前一年的304亿元。GIC共计35项投资，披露总额1464亿元，高于前一年的435亿元。
 
-一名消息人士说，除非美国采取更直接的行动，否则将难以推翻古巴政权。“如果这件事过去65年来都没发生，那么光凭几枚激光制导炸弹，也不会让它发生。”
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fd086f5779c8b54d7a83186071eac39552c23b41322a96c60a55caaa63a90e9f?w=1200&ssl=1&quality=75"></div>
 
-部分美国官员和专家甚至认为，就算美国采取持续轰炸等更激进的军事行动，包括抓拿古巴高级领导人在内，也难以实现特朗普政府预想中的政权更迭。
+彭博数据包括尚未完成的交易，总额是各项交易的总金额，并非两家机构各自投入的资金。此外，两机构不公布所有投资项目。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fec6b2e3e085385cd0553d781f24c247daeed0b94e463bb81e17ece3398fde43a&q=75"></div><p align="center"><em>美媒：空袭加剧美古谈判难度 鲁比奥外交阻力大</em></p>
+彭博数据显示，淡马锡和GIC各有17项投资归入科技领域，涉及的交易金额分别占各自交易总额的85%和95%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe9010c349737910227ab68a86fe46713a7998294132850dceee2c63c03fbbf8d&q=75"></div><p align="center"><em>盼脱困又恐美军空袭引发动荡 古巴人民深陷两难前路难测</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc0b88faf45bfda41a9ceb4f620687d0d372e02f07e2cc0e99026353f00c423fd&q=75"></div><p align="center"><em>盘点2026年财经界大事件：在狂热与忧虑间摇摆</em></p>
 
-华盛顿此前采取军事行动抓走委内瑞拉时任总统马杜罗，还扶植了临时总统人选，但古巴和委内瑞拉的情况不同，权力结构更具韧性。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/71675e0a1208368fce0cb026c3afe6efaa0138dcca1ce9bf3fc3d5e46fb985c6?w=1200&ssl=1&quality=75"></div><p align="center"><em>主权基金占全球百大资产所有者总额41.2%创新高 GIC“亚洲五强”中排第四</em></p>
 
-在奥巴马执政时期任美国驻哈瓦那临时代办的德劳伦蒂斯说，古巴领导层看起来仍然团结，在意识形态与反美决心上保持一致。委内瑞拉则拥有庞大的私营部门、公民社会和反对派团体，在民主实践方面有更深厚的经验。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e4fc90f810ac3e103cd0678a314c6e4effe83e2ad114959e5793ee652a49c705?w=1200&ssl=1&quality=75"></div>
 
-据悉，美国国务卿鲁比奥日前在与国会议员的电话会议中承认，古巴国内在现政权以外的替代权力结构并不存在。
+其中，淡马锡参与OpenAI在2026年2月发起的融资，总融资额达1220亿美元（约1584亿新元）。GIC在2月和4月两次领投Anthropic，淡马锡也参与。
 
-《纽约时报》引述消息报道，华盛顿虽试图在古巴体制内寻找更务实的合作对象，但潜在人选都与统治古巴60多年的卡斯特罗家族或古巴军方关系密切。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6bcb072404b9a37b9caedb1aa785344eb7fa3b4e02aba8a970cb5ca00b055da1?w=1200&ssl=1&quality=75"></div><p align="center"><em>GIC在今年2月和美国投资公司Coatue领投Anthropic总额300亿美元的融资。Anthropic今年11月在纳斯达克交易所上市。（路透社）</em></p>
 
-其中包括古巴前国家主席劳尔·卡斯特罗的外孙劳尔利托（Raulito，全名Raúl Guillermo Rodríguez Castro）、现任副总理兼贸易和外国投资部长的劳尔·卡斯特罗侄孙佩雷斯-奥利瓦（Oscar Pérez-Oliva Fraga），以及内政部长兼陆军将军卡萨斯（Lázaro Alberto Álvarez Casas）等。
+FSM Global研究及投资组合管理部研究分析员高苑惠接受《联合早报》访问时说，AI是淡马锡的重点投资领域，投资范围涵盖整个产业链，包括晶片、数据中心、能源基础设施、云服务供应商、基础模型，以及AI应用。
 
-过去一年多，华盛顿不断加大对古巴的施压力度，不仅实施严厉制裁、切断古巴大部分石油供应、试图迫使古巴领导人流亡海外， 还在12月28日空袭哈瓦那港军事设施。 这轮行动在美国国内外引发广泛谴责。
+截至2026年3月底，AI相关投资占淡马锡投资组合价值的6%， 公司希望到2031年把这一比率提高至最高15%。 美国将是这一战略的核心市场。
 
-特朗普声称古巴无人机对美国构成了直接威胁，但CNN引述知情者报道，美国中央情报局近两个月的评估认为，古巴自制的无人机根本无法飞抵美国本土。
+从这一年投资案例看，淡马锡对AI在不同行业的应用也颇感兴趣。
 
-据悉，由于担心给美国提供袭击借口，部分古巴官员对获取或研制远程武器有所顾虑。古巴政府否认曾寻求获取用于袭击美国的进攻性武器。
+例如，淡马锡2026年2月参与美国自动驾驶公司Waymo总额160亿美元的融资，也先后参与英国AI药物研发公司Isomorphic Labs的两轮融资。后者利用AI设计和开发新药物，两轮融资总额超过71亿美元。
 
-特朗普在12月29日正式向国会发出的通知函中坚称，此次打击符合他保护美国人民和美国国内外利益的职责，并有助于维护美国的国家安全。
+在晶片领域，淡马锡2026年6月参与领投荷兰半导体设备公司Nearfield Instruments的新一轮融资。这家公司专门开发用于先进晶片制造的精密测量和检测技术。
 
-根据美国《战争权力法》，总统须在采取军事行动后48小时内通报国会领导人。信中称，此次打击“有限、审慎且经过策划”，以最大限度减少平民伤亡。
+GIC的AI投资同样涉及不同应用领域，包括为律师和企业法律部门提供AI工具的美国公司Harvey，以及数据和软件开发平台Supabase。
 
-特朗普还写道：“美国武装部队继续保持部署态势，一旦古巴政府使局势升级，将随时准备保卫关塔那摩美国海军基地和美国大使馆。”
+自2026年11月以来，AI股遭到抛售，反映市场担忧巨额AI投资能否兑现成现金流。淡马锡新加坡投资组合管理公司总裁方静仪12月9日在伦敦举行的彭博大会上说，近期美国AI股票遭到抛售，为加大该领域投资提供机会，淡马锡对AI领域的敞口仅占整体投资组合的约8%，仍处于相当低的水平。
 
-美国驻古巴大使馆星期三（12月30日）发布安全警示称，考虑到古巴安全环境复杂且可能快速变化，所有在当地的美国公民应就地避难，避免在公开场合露面，同时建议在古巴的美国公民考虑撤离。由于袭击导致古巴空中交通中断，数千名美国公民有可能因此滞留古巴。
+她认为，开发AI技术的企业和应用AI技术的企业，都存在投资机会。
 
-標籤：古巴、美国、特朗普
+高苑惠指出，除了AI，淡马锡计划在未来五年扩大核心增值型基础设施和私募信贷的投资，将两者占投资组合价值的比率，分别从目前的约1%和2%，提高至5%。
 
+这反映淡马锡看好长期需求增长所带来的机遇，包括电网现代化、再生能源、储能和传统银行贷款以外的融资方案。
 
----
-### 特朗普禁中国车进入美国市场至少15年 商务部可无限期延长禁令
+GIC在基础设施和房地产领域的投资，包括与巴西能源公司Neoenergia扩大在输电资产方面的合作，以及携手房地产投资管理公司安博（Prologis），成立规模达16亿美元的合资公司，在美国主要市场发展和持有物流设施。
 
-*2026-12-31 17:43｜蔡添成*
+此外， GIC计划未来三年额外投入300亿美元于对冲基金 ，重点关注环球宏观、量化及多策略基金，以进一步分散投资风险。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1b9e9facc490347ef6a7f30b776abff3166ee2c8f0839f9ee9d263f4bf51bd02%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普周三（12月30日）签署的法案，允许商务部无限期延长禁令。这或使中国车企在至少一代人的时间内，难以打入全球利润最高的美国汽车市场。 （法新社）</em></p>
+研究主权财富基金的西班牙IE商学院教授罗梅拉（Manuel Romera Robles）受访时指出，中东冲突推高能源价格，加剧通胀压力，也抬高融资成本，主权财富基金必须重新评估交易的风险和潜在回报。
 
-（华盛顿综合电）美国总统特朗普接连出手收紧贸易与产业政策，一方面在星期三（12月30日）签署法案，至少在2042年及以前 禁止中国汽车进入美国市场 ，另一方面签署公告对进口精炼铜，实施分阶段上调关税。
+他说，主权财富基金因此更审慎挑选投资项目，也更关注基础设施和私募信贷。部分基础设施项目能带来相对可预测的收入，私募信贷投资者则可直接与借款方商定融资条件。
 
-汽车禁令是美国几十年来在汽车领域采取的最重大行动之一。
+除了科技和基础设施，淡马锡和GIC也在消费领域寻找投资机会，投资对象从超级跑车制造商、高端运动鞋品牌，到日本生活用品零售集团和酒店。
 
-白宫官员向路透社证实，法案由国会出于国家安全和就业考量通过，将在2032年前把禁令扩大至中国重型卡车和巴士，并允许商务部无限期延长禁令，或使中国车企在至少一代人的时间内，难以打入全球利润最高的美国汽车市场。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5f70c185f5bd5183a432cadedc1fe14a251db5edb4b3eb3cbb280216a472afdb?w=1200&ssl=1&quality=75"></div><p align="center"><em>科尼赛克由瑞典汽车工程师克里斯蒂安·科尼赛克于1994年创办，是瑞典一家标志性的超级跑车制造商，总部位于恩厄尔霍尔姆（Ängelholm）。（取自Koenigsegg文告）</em></p>
 
-中国外交部发言人毛宁周四在例行记者会上回答记者询问时对此表示强烈不满。她指美方违背市场经济规律，泛化国家安全概念，将经贸问题政治化、武器化，称中方将坚决维护自身正当合法权益。
+淡马锡旗下私募股权投资机构65 Equity Partners 入股瑞典超级跑车制造商科尼赛克（Koenigsegg） ，淡马锡也完成对意大利高端运动鞋品牌Golden Goose的投资，并加码印度乳制品品牌Country Delight。
 
-美国国会议员认为，中国汽车制造商可能会夺取美国汽车市场的大量份额，迫使美国本土制造商关闭。同时，由于这些车辆会收集美国驾驶人的数据，还可能对美国国家安全构成威胁。
+GIC则入股日本时尚及生活零售集团 Sazaby League ，集团经营的品牌包括Afternoon Tea和Ron Herman。此外，据媒体报道，GIC在2026年9月斥资约10亿元，收购分布在日本11个城市的16家酒店。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c2815c83d1514d6a782dab21e426fe25c64e6472737d85e9b498ad6db9f4531&q=75"></div><p align="center"><em>特朗普称已签无烟煤100%关税令 贸易伙伴设上限</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/386995556cfc8832688e6044d52b848939d81833641d5797eb1ea764c121e6f2?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本时尚及生活零售集团Sazaby League旗下的品牌Afternoon Tea。（互联网）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa35e5ca09bbf66f6afe39074e51622013b21007803fd765b86d143b1f9d63b77&q=75"></div><p align="center"><em>中美贸易休战再延半年 晶片稀土角力未歇</em></p>
+展望2027年，罗梅拉认为，主权财富基金须关注三大挑战：AI企业收入能否支撑估值、电力供应能否跟上行业扩张；高利率推高私募市场资产的再融资成本，压低投资回报；关税和技术出口限制可能改变可投资的市场和行业。
 
-在特朗普签署法案后，法案发起人之一的共和党参议员莫雷诺说：“为了廉价的中国商品而牺牲美国产业的时代，已经正式终结”。
+他说：“如果借钱更贵、收入到账更晚、退出时间也推迟，这笔投资还能赚钱吗？”
 
-法案另一名发起人、民主党参议员斯洛特金则说，一旦让中国汽车进入美国市场，美国本土汽车行业将面临灭顶之灾。
+高苑惠对2027年的投资前景审慎乐观。尽管市场预料仍会波动，AI供应链需求依然强劲。她看好韩国和台湾的半导体股，对估值偏高的美国股市则较为审慎。
 
-此前美国汽车制造商警告，中国汽车在欧洲、墨西哥及其他市场所占的市场份额大幅增长，他们曾大力游说国会，推动出台针对中国汽车的禁令。
+她认为，散户可借鉴两家机构分散投资的原则，而非跟进个别交易。AI投资机会不限于晶片制造商和科技平台，也包括数据中心、电力基础设施，以及利用AI提高营运效率的企业。投资者应注重企业估值、盈利基本面和现金流，而非盲目追逐市场热点。
 
-不过批评者认为，正当美国汽车公司纷纷削减电动汽车车款之际，法案却将那些价廉物美的中国电动汽车拒之门外。
-
-上一任拜登政府在2025年初卸任前已实施一项法规，禁止大多数中国汽车制造商，在美国销售或制造汽车，理由是这些车辆可能会将敏感的驾驶人数据传给中国。此外，中国电动汽车在美国还面临超过100％的关税。
-
-金属关税方面 ，特朗普在白宫星期三晚发布的公告中宣布，自2027年1月1日起对进口精炼铜征收15％关税，并在一年后，即2028年1月1日起把关税税率上调至30％。
-
-特朗普说，美方也将与贸易伙伴展开谈判，以调整铜制品进口。
-
-2025年2月特朗普对铜进口启动国家安全调查，并指示商务部长卢特尼克在2026年6月30日前，针对铜精炼产能及市场情况向白宫提交报告，以确定是否应该加征关税。
-
-特朗普称，商务部已提交相关报告，卢特尼克也建议他加征关税。
-
-美国每年约有一半的铜需求依赖进口，智利占美国精炼铜进口量的46％，其次是加拿大、刚果（布）、秘鲁和墨西哥。
-
-大宗商品咨询公司CRU的首席分析师克雷格·朗说，美国精炼铜库存总量约为170万公吨，足以满足美国一年的消费需求。他预计接下来智利及其他供应国，将会向美国寻求关税豁免。
-
-標籤：特朗普、美国、中国
+標籤：淡马锡、GIC、新加坡政府投资公司、投资、人工智能、AI
 
 
 ---
@@ -1002,7 +1028,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 *2027-01-01 05:00｜甘田*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F49fc8f0b3c0b37771c1df9ed6924a719ec5f390ca9f5b90b6118e55794296e05%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>从本地放眼区域经济，新柔地铁预计2月通车，新加坡也将接任亚细安轮值主席国。往返新柔两地的生活方式和经贸合作，都有什么新的发展值得关注？ （海峡时报）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/49fc8f0b3c0b37771c1df9ed6924a719ec5f390ca9f5b90b6118e55794296e05?w=1200&ssl=1&quality=75"></div><p align="center"><em>从本地放眼区域经济，新柔地铁预计2月通车，新加坡也将接任亚细安轮值主席国。往返新柔两地的生活方式和经贸合作，都有什么新的发展值得关注？ （海峡时报）</em></p>
 
 2026年，美联储重启加息，海指攀上新高后大幅回落。踏入2027年，手握股票的投资者能否等到股市回升？准备买房的人，又会面对怎样的房价和借贷成本？
 
@@ -1010,13 +1036,13 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 《联合早报》综合金融机构和受访者的分析，带你展望2027年五大财经看点：
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0e03aebb5e2dd9ec6c635b4c08ee4332d8e33ff26850bb779038de578021d5d7&q=75"></div><p align="center"><em>值得一提的是，银行的浮动利率房贷通常以复利SORA加上贷款利差计算，有房贷的读者还须留意实际房贷利率的变化。（档案图片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0e03aebb5e2dd9ec6c635b4c08ee4332d8e33ff26850bb779038de578021d5d7?w=1200&ssl=1&quality=75"></div><p align="center"><em>值得一提的是，银行的浮动利率房贷通常以复利SORA加上贷款利差计算，有房贷的读者还须留意实际房贷利率的变化。（档案图片）</em></p>
 
 原本盼着利率下降的屋主，2027年可能还得为房贷开支多作打算。 美联储 在2026年9月和12月两度加息，把政策利率目标区间提高到4%至4.25%。
 
 2027年会加息几次？大华银行和华侨银行的研究团队都预测两次，每次0.25个百分点，但前者认为会在1月和3月，后者认为会在1月和4月。星展集团研究团队则预计第一季再加息一次后暂停。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5ae4ea1477ce27a8eed6878fc29b5b9bfb2bc5778341481c8d1f78429fce3a4b&q=75"></div><p align="center"><em>金价四年来首录年度跌幅 分析师看好明年回升至最高5000美元</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5ae4ea1477ce27a8eed6878fc29b5b9bfb2bc5778341481c8d1f78429fce3a4b?w=1200&ssl=1&quality=75"></div><p align="center"><em>金价四年来首录年度跌幅 分析师看好明年回升至最高5000美元</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe524ff53a6fba3d24fb940f5106e442b4e80b701e7467d4b1c05ff3ac1e0a42a&q=75"></div><p align="center"><em>海指2027年能否再创新高？金融机构最高看至6200点</em></p>
 
@@ -1052,7 +1078,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 研究院院长钱文澜教授指出，新盘可能带动积压的购屋需求，但开盘价仍高，买家料会更谨慎地选择。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F098c7e699151d74bd0e0081e033ca30177a329b76f59a6a56f784f2ae57d51d8&q=75"></div><p align="center"><em>新柔地铁运营公司近期公布，往返两地的标准车资合计约12元，其中从新加坡到新山的单程车资为9新元，回程为9令吉（约2.8新元）。（海峡时报）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/098c7e699151d74bd0e0081e033ca30177a329b76f59a6a56f784f2ae57d51d8?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁运营公司近期公布，往返两地的标准车资合计约12元，其中从新加坡到新山的单程车资为9新元，回程为9令吉（约2.8新元）。（海峡时报）</em></p>
 
 2027年2月，新柔地铁（RTS Link）预计投入载客服务，该地铁连接兀兰北站（Woodlands North）和新山的武吉查卡站（Bukit Chagar）。
 
@@ -1086,7 +1112,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 *2026-12-31 23:42｜王阳发*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff438d1126858e340b5f2aa1d988ed50eaca63cdd152fdefb4ef88fea10063897%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>百岁高龄的傅新春，生前坚持阅读新闻跟进国内外大事，也依然活跃于会馆晚宴与慈善筹款活动中。 （周国威摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f438d1126858e340b5f2aa1d988ed50eaca63cdd152fdefb4ef88fea10063897?w=1200&ssl=1&quality=75"></div><p align="center"><em>百岁高龄的傅新春，生前坚持阅读新闻跟进国内外大事，也依然活跃于会馆晚宴与慈善筹款活动中。 （周国威摄）</em></p>
 
 我国知名企业家、华社领袖傅新春星期三（12月30日）逝世，享嵩寿103岁。
 
@@ -1098,7 +1124,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 受访时精神矍铄、思路清晰的傅新春表示，经历过三次“生死大考”的他，面对癌症病情并不恐惧，而是抱着“一步一步去应对”的态度，全力配合医生的治疗。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0a9a4e6489e30fc3c97f752e804d5aee6e13b247fd71a2a85c3e1f33c9e264c3&q=75"></div><p align="center"><em>高龄患癌不放弃 102岁傅新春成功抗癌</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0a9a4e6489e30fc3c97f752e804d5aee6e13b247fd71a2a85c3e1f33c9e264c3?w=1200&ssl=1&quality=75"></div><p align="center"><em>高龄患癌不放弃 102岁傅新春成功抗癌</em></p>
 
 他在2021年出版回忆录《漫漫人生路》，回顾一生的欢乐与挫折、成功与痛苦。书中记载了他的三次“生死大考”：日治时期遭人持枪指头、出海遇上船只沉没，以及误服汽油导致肺部损伤。
 
@@ -1124,7 +1150,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 作为预防措施，大华银行（UOB）已暂停线上表格提交服务。至于个人互联网银行（personal internet banking）及数码银行平台UOB TMRW的服务，均不受影响，客户仍可正常使用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffecf5fd902d42f8bc55b0b79a83b5762cae00fe22fb604157f240809d37c3c22%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fecf5fd902d42f8bc55b0b79a83b5762cae00fe22fb604157f240809d37c3c22?w=1200&ssl=1&quality=75"></div>
 
 大华银行已暂停线上表格提交服务，需要提交表格的客户，可前往分行办理。如需紧急协助，可致电客户联络中心，或联系客户经理。 （档案照片）
 
@@ -1373,24 +1399,6 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 富士印刷铝版星期四股价收平于0.59元，马可波罗海业股价收平于0.104元。
 
 標籤：收购、马可波罗海业、造船业、上市公司
-
-
----
-### 理财锦囊：美股“圣诞老人”旷工三年 亚股“财神爷”红包照发？
-
-*2026-12-31 17:01｜林娉莹*
-
-辞旧迎新之际，美股市场对“圣诞老人行情”的讨论热度，随着股市的反弹迹象再度升温，但在股价大幅波动后，这轮涨势能否维持仍充满不确定。一般上，亚洲股市也会在农历新年前后上涨，但如今同样充满变数。本期《理财锦囊》将解读这些季节性市场行情的形成原因与参考意义，探讨如何从中窥探新一年的股市走势。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff662d68d591424824fb590b96570483a285c5ef714cecb015c61aba880b92c68%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>（插画／翁予瞳）</em></p>
-
-圣诞刚过，新年氛围正浓，美股投资者翘首以盼，2026年底至2027年初的“圣诞老人行情”（Santa Claus Rally）能如期来临，为新一年股市讨个“好彩头”。此前，美股连续三年在岁末年初走势疲软，市场开始审视圣诞老人行情缺席背后意味着什么。
-
-圣诞老人行情是一个季节性的股市现象，一般指美国标普500指数在12月最后的五个交易日和新一年1月头两个交易日期间经常出现的上涨行情。
-
-例如，若2026／2027年的圣诞老人行情如期出现，预计会从2026年12月24日开始，持续至2027年1月5日，不包括假期休市。
-
-標籤：理财锦囊、美股、亚太股市、股市、投资、投资理财、农历新年、圣诞节、新年
 
 
 ---
@@ -2666,6 +2674,24 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 
 ---
+### 下午察：中共年轻干部频被“敲打”
+
+*2026-12-31 17:41｜察客*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F93d2fe1bb794b0d42e1339854ee641f7c2749aa458813b594692133279112952%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+
+中国官媒连日来多次刊文敲打年轻干部，《人民日报》星期二（12月29日）刊出题为《年轻干部不能搞自我设计》的评论文章后，黑龙江一地组织全体38岁及以下的年轻干部开展专题学习会，集中学习《人民日报》这篇文章。 （取自微信公众号“黑龙江肇源经济开发区管理委员会”）
+
+中共二十届五中全会对年轻干部选拔提出“防止和纠正拔苗助长”等要求后，官媒连日来多次刊文敲打年轻干部，指他们中有人急功近利，对诱惑缺乏抵抗力，强调选人用人要老中青梯次配备，不唯年龄。
+
+中共中央纪律检查委员会机关报《中国纪检监察报》星期三（12月30日）刊出题为《加强年轻干部政治培养和政治历练》的评论文章。
+
+这篇被中国多地官方部门新媒体账号密集转发的文章称，中共的年轻干部普遍受过高等教育，思维活跃，但相对缺乏系统的马克思主义理论学习和严格的党内政治生活锻炼，有的缺乏基层磨炼和关键岗位历练，有的做群众工作本领不强，有的心浮气躁、急功近利，还有的对“围猎”、诱惑缺乏抵抗力。
+
+標籤：中国、中国政治、中共、下午察
+
+
+---
 ### 刚果共和国总统下周访华七天
 
 *2026-12-31 17:35｜联合早报*
@@ -2786,7 +2812,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 *2026-12-31 16:48｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
 
 台湾的国民党籍宜兰前县长林姿妙卷入信大水泥弊案，上周被裁定羁押禁见两个月，她过后不服抗告被驳回。与她同案的两个儿子则被撤销原交保裁定。
 
@@ -2838,7 +2864,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 *2026-12-31 16:12｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
 
 官方公告，中国科技企业镭神技术在科创板首次公开招股（IPO）获受理，拟募资逾20亿人民币（3.9亿新元）。
 
@@ -2878,7 +2904,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 *2026-12-31 15:48｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc3179f96be6d09ae5826d1072209472632cb95f5fd3af7f8f9cc2588878a986c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国科技巨企腾讯管理层发布新年寄语，提出让所有核心业务站在人工智能（AI）革命最前线。图为2025年中国国际服务贸易交易会9月在北京举行，腾讯在交易会展位的公司标志。 （路透社档案照）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c3179f96be6d09ae5826d1072209472632cb95f5fd3af7f8f9cc2588878a986c?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国科技巨企腾讯管理层发布新年寄语，提出让所有核心业务站在人工智能（AI）革命最前线。图为2025年中国国际服务贸易交易会9月在北京举行，腾讯在交易会展位的公司标志。 （路透社档案照）</em></p>
 
 中国科技巨企腾讯管理层发布新年寄语，提出让所有核心业务站在人工智能（AI）革命最前线，开启新一轮创业。
 
@@ -2906,7 +2932,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 *2026-12-31 15:48｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F39455e133c75c7a7de4d821fad4b31098cec640ae142720584b10db800bcddbd%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中共总书记习近平在中共机关刊物《求是》发表署名文章，驳斥全面从严治党挫伤干部积极性、妨碍经济社会发展的说法，强调反腐败斗争没有休止符。图为习近平12月24日至25日主持中共中央政治局召开民主生活会并发表讲话。 （新华社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/39455e133c75c7a7de4d821fad4b31098cec640ae142720584b10db800bcddbd?w=1200&ssl=1&quality=75"></div><p align="center"><em>中共总书记习近平在中共机关刊物《求是》发表署名文章，驳斥全面从严治党挫伤干部积极性、妨碍经济社会发展的说法，强调反腐败斗争没有休止符。图为习近平12月24日至25日主持中共中央政治局召开民主生活会并发表讲话。 （新华社）</em></p>
 
 中共总书记、国家主席、中央军委主席习近平在中共机关刊物《求是》发表署名文章，指中共十八大以来持续高压反腐，至今仍有不少干部被查处，说明反腐败斗争形势依然严峻复杂。他也驳斥全面从严治党挫伤干部积极性、妨碍经济社会发展的说法，强调反腐败斗争没有休止符。
 
@@ -2946,7 +2972,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 *2026-12-31 15:16｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
 
 中国明年全国两会召开日期敲定，全国政协年会将在3月4日召开，全国人大年会则将在3月5日召开。
 
@@ -2982,27 +3008,97 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 
 ---
-### 中国海警今年在钓鱼岛周边海域航行358天 创历史新高
+### 美情报评估：特朗普虽加大施压 古巴政权仍稳固
 
-*2026-12-31 14:33｜联合早报*
+*2026-12-31 17:46｜李秈霓*
 
-日本官方统计，中国海警船2026年全年在尖阁诸岛（中国称钓鱼岛）周边海域航行358天，刷新了日本政府2012年“国有化”尖阁诸岛以来的历史新高。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5f56851b8467dbe324a3b87e3de1a6308b80faac0a6cb88a5db622e59328cb2f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月30日哈瓦那街头，沿路停放着美国制造的老爷车。在世界其他地方只有在博物馆里才能看到的这类老旧车款，却是古巴街头随处可见的日常交通工具。由于多年来受到美国制裁，古巴无法购买美国制造的新车或汽车零部件，满街老爷车，成了古巴独有的风景。 （法新社）</em></p>
 
-据日本共同社报道，日本海上保安厅巡逻船星期四（12月31日）在尖阁诸岛周边日本领海外侧的毗连区发现四艘中国海警船航行。
+（华盛顿综合电）美国情报机构评估，尽管 特朗普政府 过去一年多来加大对 古巴 的经济与军事施压力度，但古巴政权根基依然稳固；分析认为即使 美国 推进军事行动，也不太可能促使古巴政权更迭。
 
-迄今为止，日本当局已连续68天在尖阁诸岛周边海域发现中国公务船。中国海警船2026年全年在上述海域航行天数累计达358天，高于2025年的357天。这一数字当时已创下日本政府2012年“国有化”尖阁诸岛以来的历年新高。
+美古局势持续紧张，美国政府已发出指示，建议旅居古巴的公民考虑离开。
 
-报道引述第11管区海上保安总部（那霸）总部长木川嘉将称：“（当地）局势日益严峻，（日方）持续处于不容掉以轻心的状态。我们将持续开展监视工作，确保领海警备万无一失。”
+美国有线电视新闻网（CNN）引述五名消息人士报道，美国情报机构近期评估显示，古巴政权相信自己能熬过特朗普政府的施压。美军本周对哈瓦那海军设施的打击，并不会让古巴迎来新领导层，也无法实现特朗普所宣称的目标，要让古巴人民获得自由。
 
-中国海警船在尖阁诸岛周边航行已成常态。据海上保安厅介绍，今年仅有七天未在尖阁诸岛周边发现中国公务船，当时均有台风来袭。中国公务船今年驶入日本领海的天数累计达24天。
+一名消息人士说，除非美国采取更直接的行动，否则将难以推翻古巴政权。“如果这件事过去65年来都没发生，那么光凭几枚激光制导炸弹，也不会让它发生。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fec08090b139adb782684d3aaf86c9fe40920383e721bb44b4fcf9bee374eb210&q=75"></div><p align="center"><em>中国海警去年巡航钓鱼岛357天 称构建管控台海新格局</em></p>
+部分美国官员和专家甚至认为，就算美国采取持续轰炸等更激进的军事行动，包括抓拿古巴高级领导人在内，也难以实现特朗普政府预想中的政权更迭。
 
-据第11管区称，星期四发现的四艘中国海警船均搭载机关炮。日方巡逻船警告其勿靠近日本领海。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fec6b2e3e085385cd0553d781f24c247daeed0b94e463bb81e17ece3398fde43a&q=75"></div><p align="center"><em>美媒：空袭加剧美古谈判难度 鲁比奥外交阻力大</em></p>
 
-中国海警局局长张建明今年1月在《海警法》颁布实施五周年海上执法专题访谈中通报，中国海警过去五年在钓鱼岛领海巡航134次，2025年钓鱼岛巡航天数达357天，塑造了海上维权“新态势”，构建了按一个中国原则依法管控台海的“新格局”。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe9010c349737910227ab68a86fe46713a7998294132850dceee2c63c03fbbf8d&q=75"></div><p align="center"><em>盼脱困又恐美军空袭引发动荡 古巴人民深陷两难前路难测</em></p>
 
-標籤：中日关系、钓鱼岛、尖阁诸岛
+华盛顿此前采取军事行动抓走委内瑞拉时任总统马杜罗，还扶植了临时总统人选，但古巴和委内瑞拉的情况不同，权力结构更具韧性。
+
+在奥巴马执政时期任美国驻哈瓦那临时代办的德劳伦蒂斯说，古巴领导层看起来仍然团结，在意识形态与反美决心上保持一致。委内瑞拉则拥有庞大的私营部门、公民社会和反对派团体，在民主实践方面有更深厚的经验。
+
+据悉，美国国务卿鲁比奥日前在与国会议员的电话会议中承认，古巴国内在现政权以外的替代权力结构并不存在。
+
+《纽约时报》引述消息报道，华盛顿虽试图在古巴体制内寻找更务实的合作对象，但潜在人选都与统治古巴60多年的卡斯特罗家族或古巴军方关系密切。
+
+其中包括古巴前国家主席劳尔·卡斯特罗的外孙劳尔利托（Raulito，全名Raúl Guillermo Rodríguez Castro）、现任副总理兼贸易和外国投资部长的劳尔·卡斯特罗侄孙佩雷斯-奥利瓦（Oscar Pérez-Oliva Fraga），以及内政部长兼陆军将军卡萨斯（Lázaro Alberto Álvarez Casas）等。
+
+过去一年多，华盛顿不断加大对古巴的施压力度，不仅实施严厉制裁、切断古巴大部分石油供应、试图迫使古巴领导人流亡海外， 还在12月28日空袭哈瓦那港军事设施。 这轮行动在美国国内外引发广泛谴责。
+
+特朗普声称古巴无人机对美国构成了直接威胁，但CNN引述知情者报道，美国中央情报局近两个月的评估认为，古巴自制的无人机根本无法飞抵美国本土。
+
+据悉，由于担心给美国提供袭击借口，部分古巴官员对获取或研制远程武器有所顾虑。古巴政府否认曾寻求获取用于袭击美国的进攻性武器。
+
+特朗普在12月29日正式向国会发出的通知函中坚称，此次打击符合他保护美国人民和美国国内外利益的职责，并有助于维护美国的国家安全。
+
+根据美国《战争权力法》，总统须在采取军事行动后48小时内通报国会领导人。信中称，此次打击“有限、审慎且经过策划”，以最大限度减少平民伤亡。
+
+特朗普还写道：“美国武装部队继续保持部署态势，一旦古巴政府使局势升级，将随时准备保卫关塔那摩美国海军基地和美国大使馆。”
+
+美国驻古巴大使馆星期三（12月30日）发布安全警示称，考虑到古巴安全环境复杂且可能快速变化，所有在当地的美国公民应就地避难，避免在公开场合露面，同时建议在古巴的美国公民考虑撤离。由于袭击导致古巴空中交通中断，数千名美国公民有可能因此滞留古巴。
+
+標籤：古巴、美国、特朗普
+
+
+---
+### 特朗普禁中国车进入美国市场至少15年 商务部可无限期延长禁令
+
+*2026-12-31 17:43｜蔡添成*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1b9e9facc490347ef6a7f30b776abff3166ee2c8f0839f9ee9d263f4bf51bd02%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普周三（12月30日）签署的法案，允许商务部无限期延长禁令。这或使中国车企在至少一代人的时间内，难以打入全球利润最高的美国汽车市场。 （法新社）</em></p>
+
+（华盛顿综合电）美国总统特朗普接连出手收紧贸易与产业政策，一方面在星期三（12月30日）签署法案，至少在2042年及以前 禁止中国汽车进入美国市场 ，另一方面签署公告对进口精炼铜，实施分阶段上调关税。
+
+汽车禁令是美国几十年来在汽车领域采取的最重大行动之一。
+
+白宫官员向路透社证实，法案由国会出于国家安全和就业考量通过，将在2032年前把禁令扩大至中国重型卡车和巴士，并允许商务部无限期延长禁令，或使中国车企在至少一代人的时间内，难以打入全球利润最高的美国汽车市场。
+
+中国外交部发言人毛宁周四在例行记者会上回答记者询问时对此表示强烈不满。她指美方违背市场经济规律，泛化国家安全概念，将经贸问题政治化、武器化，称中方将坚决维护自身正当合法权益。
+
+美国国会议员认为，中国汽车制造商可能会夺取美国汽车市场的大量份额，迫使美国本土制造商关闭。同时，由于这些车辆会收集美国驾驶人的数据，还可能对美国国家安全构成威胁。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c2815c83d1514d6a782dab21e426fe25c64e6472737d85e9b498ad6db9f4531&q=75"></div><p align="center"><em>特朗普称已签无烟煤100%关税令 贸易伙伴设上限</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa35e5ca09bbf66f6afe39074e51622013b21007803fd765b86d143b1f9d63b77&q=75"></div><p align="center"><em>中美贸易休战再延半年 晶片稀土角力未歇</em></p>
+
+在特朗普签署法案后，法案发起人之一的共和党参议员莫雷诺说：“为了廉价的中国商品而牺牲美国产业的时代，已经正式终结”。
+
+法案另一名发起人、民主党参议员斯洛特金则说，一旦让中国汽车进入美国市场，美国本土汽车行业将面临灭顶之灾。
+
+此前美国汽车制造商警告，中国汽车在欧洲、墨西哥及其他市场所占的市场份额大幅增长，他们曾大力游说国会，推动出台针对中国汽车的禁令。
+
+不过批评者认为，正当美国汽车公司纷纷削减电动汽车车款之际，法案却将那些价廉物美的中国电动汽车拒之门外。
+
+上一任拜登政府在2025年初卸任前已实施一项法规，禁止大多数中国汽车制造商，在美国销售或制造汽车，理由是这些车辆可能会将敏感的驾驶人数据传给中国。此外，中国电动汽车在美国还面临超过100％的关税。
+
+金属关税方面 ，特朗普在白宫星期三晚发布的公告中宣布，自2027年1月1日起对进口精炼铜征收15％关税，并在一年后，即2028年1月1日起把关税税率上调至30％。
+
+特朗普说，美方也将与贸易伙伴展开谈判，以调整铜制品进口。
+
+2025年2月特朗普对铜进口启动国家安全调查，并指示商务部长卢特尼克在2026年6月30日前，针对铜精炼产能及市场情况向白宫提交报告，以确定是否应该加征关税。
+
+特朗普称，商务部已提交相关报告，卢特尼克也建议他加征关税。
+
+美国每年约有一半的铜需求依赖进口，智利占美国精炼铜进口量的46％，其次是加拿大、刚果（布）、秘鲁和墨西哥。
+
+大宗商品咨询公司CRU的首席分析师克雷格·朗说，美国精炼铜库存总量约为170万公吨，足以满足美国一年的消费需求。他预计接下来智利及其他供应国，将会向美国寻求关税豁免。
+
+標籤：特朗普、美国、中国
 
 
 ---
@@ -3256,7 +3352,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 *2026-12-31 14:45｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f22d4223e7f46cb7e5eaa0eaad2f7ff1041d2a8726f2b1af7bc2421b40d9150%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>受厄尔尼诺现象影响，巴拉圭亚松森的巴拉圭河12月30日暴涨淹及社区民宅，并逼近垃圾填埋场渗滤液池，当地已发布环境警报。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6f22d4223e7f46cb7e5eaa0eaad2f7ff1041d2a8726f2b1af7bc2421b40d9150?w=1200&ssl=1&quality=75"></div><p align="center"><em>受厄尔尼诺现象影响，巴拉圭亚松森的巴拉圭河12月30日暴涨淹及社区民宅，并逼近垃圾填埋场渗滤液池，当地已发布环境警报。 （法新社）</em></p>
 
 （洛杉矶综合电）受厄尔尼诺现象助推的“大气河”（atmospheric river）风暴席卷美国加利福尼亚州，多地发布洪水与雪崩警报。洛杉矶取消主要除夕庆祝活动，北加州各大滑雪场暂停营运，优胜美地国家公园也关闭至元旦上午。
 
@@ -3268,9 +3364,9 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 阿根廷西北部两省圣诞期间至少37人死于酷热，部分地区气温录得高达摄氏55度。巴拉圭首都亚松森也传出灾情，巴拉圭河暴涨淹没民宅并逼近垃圾填埋场渗滤液池，当地已发布环境警报。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8e12a9972b807756532a7507d547b3298e31d55725e2b7c49a3ae112aae1f922&q=75"></div><p align="center"><em>厄尔尼诺现象引发玻利维亚热浪 已致13人死亡</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8e12a9972b807756532a7507d547b3298e31d55725e2b7c49a3ae112aae1f922?w=1200&ssl=1&quality=75"></div><p align="center"><em>厄尔尼诺现象引发玻利维亚热浪 已致13人死亡</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1652c712f2be63c7401a9f3971fff8260c3dfda8373db0c253b7a7d6459da139&q=75"></div><p align="center"><em>澳洲极端高温加剧林火风险 多地或面临断电</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1652c712f2be63c7401a9f3971fff8260c3dfda8373db0c253b7a7d6459da139?w=1200&ssl=1&quality=75"></div><p align="center"><em>澳洲极端高温加剧林火风险 多地或面临断电</em></p>
 
 標籤：极端气候、跨年、加利福尼亚州、里约热内卢、阿根廷
 
@@ -3280,7 +3376,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 *2026-12-31 14:43｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0c5086b4270fc48a6ee253dc46b1cc6ffed9865a164f0d3d337f513c37139d51%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0c5086b4270fc48a6ee253dc46b1cc6ffed9865a164f0d3d337f513c37139d51?w=1200&ssl=1&quality=75"></div>
 
 澳洲最大超市集团伍尔沃斯12月初遭网络攻击，导致供应链和网上购物系统瘫痪，碰上年底佳节购物旺季，因而蒙受10亿澳元的巨额亏损。 （法新社）
 
@@ -3296,78 +3392,14 @@ Woolworths在声明中表示：“库存管理正在逐步改善，所有核心�
 
 澳洲内政部遭网攻 零售与政务系统连环承压
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa2d473dc15a60160aa1a1ee56eeaa03adf378985f515bdcb1c47f32682a51499&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a2d473dc15a60160aa1a1ee56eeaa03adf378985f515bdcb1c47f32682a51499?w=1200&ssl=1&quality=75"></div>
 
 澳洲超市遭网袭导致顾客资料外泄 商品供应连带受影响
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F61ee759a49aff7b92616e47229dcbdd77f15e6fbe96c0f9e519222c8524045fd&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/61ee759a49aff7b92616e47229dcbdd77f15e6fbe96c0f9e519222c8524045fd?w=1200&ssl=1&quality=75"></div>
 
 公司预计它的整体系统将在本财年第三季度（2027年1月至3月）全面恢复，但在网络风险加剧的背景下，系统加固工作仍将持续推进。
 
+消息：美情报不支持古巴正研制可打击美国导弹
+
 標籤：网络攻击、黑客
-
-
----
-### 消息：美情报不支持古巴正研制可打击美国导弹
-
-*2026-12-31 14:09｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F032a6829de9c870a5b90aadba7e3fae2617bf13dd477925e584335abc3eb42b8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>特朗普政府本周一以消除古巴对美国本土威胁为由，突然空袭哈瓦那，引发国内外强烈反弹，洛杉矶民众周三冒着暴风雨上街抗议。路透社周四引述消息人士指，美国情报机构本身的评估，并不支持特朗普总统关于古巴正在研发能打击美国的导弹的说法。 （法新社）</em></p>
-
-路透社星期四（12月31日）引述消息报道，美国情报机构本身的评估，并不支持特朗普总统关于古巴正在研发能打击美国的导弹的说法。
-
-特朗普在本周一（28日）清晨对哈瓦那多处军事设施实施空袭后对记者说，他下令采取行动是为了摧毁一个正在建造、研发和测试威胁美国的“空中无人机、具有威胁性的导弹以及无人水下攻击系统”的秘密项目。
-
-但消息人士告诉路透社，美国情报机构并未认定古巴存在导弹研发项目。其他可信来源也缺乏证据。
-
-国际战略研究所（IISS）每年发布的全球军力评估报告《军事平衡》（Military Balance）列出了古巴武器库中的苏制导弹，服役时间从上世纪50年代末至80年代中期。
-
-非营利研究机构CNA的防扩散与导弹部队问题专家埃弗莱斯（Decker Eveleth）查看了古巴的商业卫星图像后向路透社表示，他希望看到类似在朝鲜和伊朗的导弹生产设施，但无法在古巴的图像里找到任何蛛丝马迹。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fddd4c79b1cc787a19a47e13937decee37c26a085114686fae67f25e884aa1351&q=75"></div><p align="center"><em>美使馆促美国人考虑撤离古巴</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fff03d956af9c418b0147101df260c4fea8fd20cb47af23352fdbed2f7223d26d&q=75"></div><p align="center"><em>特朗普称美古谈判极顺利 古巴驻新大使断然否认：毫无沟通</em></p>
-
-据埃弗莱斯和其他受访专家介绍，此类设施通常配有被称为“浇注坑”（casting pits）的结构，用于将推进剂浆料浇入导弹发动机壳体并使其固化。其他明显特征还包括用于遏制意外爆炸的防爆墙、装配厂房和发动机试车台。
-
-埃弗莱斯说：“我正在观察古巴主要军用炸药和弹药设施的（卫星图像），这里没有任何东西能让人联想到‘大型导弹’。他们大概能在国内制造用于轻武器和部分火箭弹的各种炸药和推进剂。但大型浇注？我没看到。”
-
-古巴常驻联合国代表古斯曼（Ernesto Soberon Guzman）在发给路透社的书面声明中，强烈否认了华盛顿的说法。
-
-他说：“古巴没有获取或研发用于攻击美国领土的进攻性武器，今后也不会这样做，但古巴不会放弃自卫的主权权利，也不会放弃为此采取一切正当措施的权利。”
-
-標籤：古巴、导弹、特朗普政府、五角大楼、情报、朝鲜、伊朗
-
-
----
-### 美使馆促美国人考虑撤离古巴
-
-*2026-12-31 13:25｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F55534ae2f11dfe44aab07fc7dc09b11ccfec5fc93b61c4489eb6d690f0cc89e1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-美国驻古巴大使馆星期三发布安全警报，敦促在古巴的美国人考虑撤离。民主党人指责特朗普决定攻击古巴，导致美国公民滞留岛上。 （法新社）
-
-美国驻古巴大使馆星期三（12月30日）发布安全警报，敦促在古巴的美国人考虑撤离。
-
-安全警报中说：“所有在古巴的美国人应减少在公共场所露面，并考虑就地避险。美国人也应考虑离开古巴。”
-
-后遭到全球多数国家谴责，多家航空公司已暂停飞往古巴的航班。
-
-民主党人指责特朗普决定攻击古巴，导致美国公民滞留岛上。
-
-众议院外交事务委员会的民主党议员在社媒X上说，“特朗普和鲁比奥向古巴投下炸弹，如今数千名美国人被困在岛上“，并称“这是鲁比奥不可原谅的失职。”
-
-特朗普称美古谈判极顺利 古巴驻新大使断然否认：毫无沟通
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fff03d956af9c418b0147101df260c4fea8fd20cb47af23352fdbed2f7223d26d&q=75"></div>
-
-安理会多国谴责动武 美打击古巴陷外交孤立
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F25c1ef71a69cedb099880c6787f24bcac6c636cf3591fe99086446adacbd3fe8&q=75"></div>
-
-美国大使馆在最新通报中说，哈瓦那的国际机场仍在运营，部分航班已恢复。“持有有效旅行证件、希望离开古巴的美国人应考虑所有商业出行选择，包括在安全的第三国转机的航班。”
-
-使馆也敦促在古巴的美国人避开人群和示威活动，保持低调，检视个人安全计划，并确保旅行证件为最新状态且便于取用。
-
-標籤：古巴、特朗普政府

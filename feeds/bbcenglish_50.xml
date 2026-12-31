@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-31T22:01:34+00:00</updated>
+  <updated>2026-12-31T23:12:11+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -71,24 +71,24 @@
     <published>2026-12-31T12:34:04+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cr622xg3x9z9o</id>
-    <title>Trump signs legislation to ban Chinese cars from US market</title>
-    <updated>2026-12-31T07:20:23+00:00</updated>
-    <content type="html"><![CDATA[<p>The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.
+    <id>https://www.bbc.co.uk/news/articles/cq8jje2vvj7xo</id>
+    <title>Murder arrest as Battersea stab victim named</title>
+    <updated>2026-12-31T21:08:31+00:00</updated>
+    <content type="html"><![CDATA[<p>The victim has been named as Jason Ellington. He was found with stab wounds in  Battersea.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cr622xg3x9z9o"/>
-    <summary>The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.</summary>
-    <published>2026-12-31T07:20:23+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cq8jje2vvj7xo"/>
+    <summary>The victim has been named as Jason Ellington. He was found with stab wounds in  Battersea.</summary>
+    <published>2026-12-31T21:08:31+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqvggpd251g3o</id>
-    <title>Mother found dead at Dulwich home helped women flee violence, family say</title>
-    <updated>2026-12-31T15:45:42+00:00</updated>
-    <content type="html"><![CDATA[<p>Melanie Carew's family say she "always believed in the best of people", after her death on Monday.
+    <id>https://www.bbc.co.uk/news/articles/c6d99l5721g3o</id>
+    <title>Trump says US working to get stranded Americans out of Cuba</title>
+    <updated>2026-12-31T21:46:27+00:00</updated>
+    <content type="html"><![CDATA[<p>The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqvggpd251g3o"/>
-    <summary>Melanie Carew's family say she "always believed in the best of people", after her death on Monday.</summary>
-    <published>2026-12-31T15:45:42+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6d99l5721g3o"/>
+    <summary>The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.</summary>
+    <published>2026-12-31T21:46:27+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go</id>
@@ -191,6 +191,16 @@
     <published>2026-12-31T06:03:37+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqj6683k0g8do</id>
+    <title>The Papers: 'Eric the Dread' and '£1,100 rise in living costs'</title>
+    <updated>2026-12-31T23:12:11+00:00</updated>
+    <content type="html"><![CDATA[<p>A cold snap and rising household bills are among the stories on the New Year's Day front pages.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqj6683k0g8do"/>
+    <summary>A cold snap and rising household bills are among the stories on the New Year's Day front pages.</summary>
+    <published>2026-12-31T23:12:11+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o</id>
     <title>Why has the US banned Chinese cars?</title>
     <updated>2026-12-31T15:16:36+00:00</updated>
@@ -201,16 +211,6 @@
     <published>2026-12-31T15:16:36+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cwddd7l337pqo</id>
-    <title>Can the food we eat boost our mood?</title>
-    <updated>2026-12-31T01:18:06+00:00</updated>
-    <content type="html"><![CDATA[<p>There is a deep connection between our mind and our gut - so could the right foods boost our mental health?
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwddd7l337pqo"/>
-    <summary>There is a deep connection between our mind and our gut - so could the right foods boost our mental health?</summary>
-    <published>2026-12-31T01:18:06+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6n839e57d0no</id>
     <title>Will shops open on New Year's Day and are trains running? Your festive guide</title>
     <updated>2026-12-30T02:22:06+00:00</updated>
@@ -219,6 +219,16 @@
     <link href="https://www.bbc.co.uk/news/articles/c6n839e57d0no"/>
     <summary>From trains and supermarkets to GPs and dentists, here's all you need to know about the New Year period.</summary>
     <published>2026-12-30T02:22:06+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqvggpd251g3o</id>
+    <title>Mother found dead at Dulwich home helped women flee violence, family say</title>
+    <updated>2026-12-31T15:45:42+00:00</updated>
+    <content type="html"><![CDATA[<p>Melanie Carew's family say she "always believed in the best of people", after her death on Monday.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqvggpd251g3o"/>
+    <summary>Melanie Carew's family say she "always believed in the best of people", after her death on Monday.</summary>
+    <published>2026-12-31T15:45:42+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cxg55q0zp831o</id>
@@ -279,16 +289,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cky99v47yz55o"/>
     <summary>Police say the teenager was being chased by a beat officer on a bicycle.</summary>
     <published>2026-12-31T12:18:39+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm0445v9v4r0o</id>
-    <title>'Sabotage' ruled out after HMS Glasgow warship flooded</title>
-    <updated>2026-12-31T11:49:13+00:00</updated>
-    <content type="html"><![CDATA[<p>'Hostile activity' ruled out after HMS Glasgow warship flooded
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm0445v9v4r0o"/>
-    <summary>'Hostile activity' ruled out after HMS Glasgow warship flooded</summary>
-    <published>2026-12-31T11:49:13+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c920x27re746o</id>
@@ -401,13 +401,13 @@
     <published>2026-12-31T19:48:17+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo</id>
-    <title>Everton aiming to have new owners by summer 2027</title>
-    <updated>2026-12-31T17:01:59+00:00</updated>
-    <content type="html"><![CDATA[<p>Everton are optimistic they will have new owners by summer 2027 as talks over a sale progress.
+    <id>https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do</id>
+    <title><![CDATA[Sutton's predictions v singer-songwriter & Spurs fan Nippa]]></title>
+    <updated>2026-12-31T15:32:45+00:00</updated>
+    <content type="html"><![CDATA[<p>BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo"/>
-    <summary>Everton are optimistic they will have new owners by summer 2027 as talks over a sale progress.</summary>
-    <published>2026-12-31T17:01:59+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do"/>
+    <summary>BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.</summary>
+    <published>2026-12-31T15:32:45+00:00</published>
   </entry>
 </feed>

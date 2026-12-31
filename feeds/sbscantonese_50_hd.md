@@ -1,3 +1,11 @@
+### SBS廣東話新聞（2027 年 1 月 1 日）
+
+*2027-01-01 09:48*
+
+2027 年 1 月 1 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【環球薈報】年輕人政治冷感？南韓大學生寒冬上街捍衛司法獨立
 
 *2026-12-31 18:39*
@@ -387,11 +395,3 @@ Let's practise using verbs related to eating. Learn the meaning of slurp, crunch
 *2026-12-24 18:30*
 
 Do you ever feel like you're being watched — through CCTV cameras, smart glasses, or data breaches? Experts say Australians have typically been pretty relaxed about their privacy, but new surveillance technology is sparking concern. - 你有沒有曾覺得自己被監視？無論透過閉路電視、智能眼鏡，還是資料外洩？專家表示，澳洲人向來對私隱問題持相對寬鬆的態度，但創新監控技術正引發大家的擔憂。 #sbsaudiopodcast #sbsexamines - #sbsaudiopodcast #sbscantonese #cantonese #sbsexamines
-
-
----
-### SBS晚間新聞 (2026 年 12 月 24 日)
-
-*2026-12-24 18:02*
-
-請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
