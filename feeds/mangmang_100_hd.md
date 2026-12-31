@@ -3648,7 +3648,7 @@ Tara Rodgers (2010). Pink Noises: Women on Electronic Music and Sound. Duke Univ
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%212Mb0%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fe5f61cd8-d979-4baf-83b3-93769ee6485f_1080x1350.jpeg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21w6sg%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F8a48c919-e1f3-4cd1-93e6-0a053f49f114_1080x1350.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/substackcdn.com/image/fetch/$s_!w6sg!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8a48c919-e1f3-4cd1-93e6-0a053f49f114_1080x1350.jpeg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21_mKM%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fe205e3ee-3d06-455c-80d8-77097cb9d57d_1080x1350.jpeg&q=75"></div>
 
@@ -8314,7 +8314,7 @@ June举自己的例子说，ta和维吾尔同学今年也一起在学校张贴�
 
 也有的藏人选择在现有的教育体制里反抗，2024年阿坝县麦尔玛的 一位资深公立学校老师顿云 被吊销教师资格证并解雇，原因是他鼓励学生学习藏文化和使用藏语，校方称，这位藏文教师的教育方式不符合国家教育政策。这所学校是一所公立的寄宿制学校，2018年后，政府把该校各科目的授课语言从藏语统一改成汉语。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21-IXZ%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fa1df091b-af7c-4b8b-b011-db0cd7211e1d_1068x570.png&q=75"></div><p align="center"><em>阿坝县麦尔玛的教师顿云和学生们 / 西藏之声</em></p>
+<div align="center"><img src="https://i0.wp.com/substackcdn.com/image/fetch/$s_!-IXZ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1df091b-af7c-4b8b-b011-db0cd7211e1d_1068x570.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>阿坝县麦尔玛的教师顿云和学生们 / 西藏之声</em></p>
 
 在学校，几乎所有的老师和学生的母语都不是汉语，大家不断强调自己在坚持传承传统的民族文化。这听起来是一个有些虚无缥缈的概念，我时常问自己，也问别人，究竟什么是传统的民族文化呢？有的人认为是佛教、藏文学、藏语、民俗还有历史。在我看来，拉加学校所强调的民族文化，除去民族特色的历史文化知识本身，更多是强调作为一个藏人传统知识分子应有的样子：灵活变通的逻辑思维，藏民族的主体性带来的文化自信和通达的世界观。
 

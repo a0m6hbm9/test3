@@ -3600,7 +3600,7 @@ Annie Lab透過圖片搜尋，成功確認影片中出現頻率最高的女性�
 
 網傳影片中使用的兩個畫面，擷取自Alo Chapin於2024年7月20日發布的影片（分別對應原片 7:24 及 1:05 的時間點）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_chi_6.1.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/annielab.org/wp-content/uploads/2026/01/20251222_disabled-women_chi_6.1.png?w=1200&ssl=1&quality=75"></div>
 
 為了核實影片內容，Annie Lab諮詢了精通拉丁美洲西班牙語的阿根廷記者兼研究員 Ana Prieto 。
 

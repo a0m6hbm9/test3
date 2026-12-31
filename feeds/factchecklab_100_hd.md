@@ -3504,7 +3504,7 @@ Threads用戶「a6820092」及Facebook用戶「廖太郎」也有發佈相同圖
 
 6月7日，Facebook用戶「王師」發佈帖文並附上相同圖片。帖文獲得逾1,300個讚好、46則留言以及95次分享。 [5]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F-1---jr.lliou.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www-cdn.factchecklab.org/2026/06/-1---jr.lliou.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F-2---metaai.png&q=75"></div>
 
@@ -3868,7 +3868,7 @@ Facebook專頁「Me-Anywhere」於同一日發佈相似圖片，圖片左右經�
 
 翻查特朗普於2026年5月15日離開中國時《BBC》的YouTube直播影片，可發現若干細節與網傳圖片有別，例如飛機頂部形狀、窗戶數量和艙門外觀均不同（見圖5及圖6）。 [7]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F5.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www-cdn.factchecklab.org/2026/05/5.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F6-1.png&q=75"></div>
 

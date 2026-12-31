@@ -64,9 +64,9 @@ The Cuban president strikes a defiant note two days after the US military launch
 ---
 ### California's Rose Parade postponed for first time ever over relentless storm
 
-*2026-12-31 01:34*
+*2026-12-31 02:19*
 
-It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.
+It is the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.
 
 
 ---
@@ -142,11 +142,19 @@ There is a deep connection between our mind and our gut - so could the right foo
 
 
 ---
-### Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack
+### Claudia Winkleman on the 'total difference' between civilian and celebrity Traitors players
 
-*2026-12-30 18:49*
+*2026-12-31 01:57*
 
-The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.
+The show's host says the civilians' drive to win prize money on the TV show affects how they play the game.
+
+
+---
+### 'Tinder' for art: How a Montreal gallery is using swipes to connect collectors and artists
+
+*2026-12-31 01:42*
+
+The tool aims to make buying and commissioning art more accessible, while helping artists reach new audiences.
 
 
 ---
@@ -158,27 +166,19 @@ From trains and supermarkets to GPs and dentists, here's all you need to know ab
 
 
 ---
-### How a horrific accident gave a Hollywood stuntwoman a new purpose
+### What to line your stomach with if you're drinking tonight - from a hangover scientist
 
-*2026-12-30 05:15*
+*2026-12-31 02:10*
 
-Olivia Jackson says she has come to terms with her life-changing injuries.
-
-
----
-### Vikings lead thousands in torchlight procession through Edinburgh
-
-*2026-12-30 11:54*
-
-Edinburgh's Hogmanay begins with a procession of 15,000 torchbearers creating a "river of fire" through the city.
+Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night.
 
 
 ---
-### New video games and industry trends to watch in 2027
+### Susan Boyle: 'There's more to come - I want to sing the James Bond theme'
 
-*2026-12-30 02:56*
+*2026-12-30 23:00*
 
-Video games in 2027: Resident Evil Veronica, God of War Laufey and Fable among ones to watch.
+The Scottish singer's remarkable recovery from a stroke has given her a new lease of life and big ambitions.
 
 
 ---
@@ -187,6 +187,14 @@ Video games in 2027: Resident Evil Veronica, God of War Laufey and Fable among o
 *2026-12-30 17:50*
 
 Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.
+
+
+---
+### Australian supermarket giant Woolworths says cyber-attack cost it $647m
+
+*2026-12-31 01:52*
+
+The retailer shut down its website earlier this month after hackers gained access to its systems.
 
 
 ---
@@ -222,19 +230,19 @@ Firefighters led 40 people to safety using escape hoods after a fire on the eigh
 
 
 ---
-### Mother of Henry Nowak's killer launches legal challenge ahead of deportation
-
-*2026-12-30 18:35*
-
-Kiran Kaur will have a hearing to challenge a judge's decision which prevented her seeking an appeal against her deportation.
-
-
----
 ### Mum gives birth on Christmas Day for second year running
 
 *2026-12-30 13:32*
 
 A Stourport couple welcome their second Christmas Day baby boy in consecutive years.
+
+
+---
+### New video games and industry trends to watch in 2027
+
+*2026-12-30 02:56*
+
+Video games in 2027: Resident Evil Veronica, God of War Laufey and Fable among ones to watch.
 
 
 ---

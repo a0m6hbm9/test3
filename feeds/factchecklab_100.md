@@ -4144,7 +4144,7 @@ Wayback Machine備份網頁在Google搜尋「Neighbors Not Enemies Act」，並�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F-2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F-3.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F-3.png&q=1"></div>
 
 圖1-3：Facebook用戶「Jerry Hu」、Threads用戶「jerryhu1998」及「jinbiao29」帖文截圖。
 
@@ -4214,7 +4214,7 @@ Wayback Machine備份網頁在Google搜尋「Neighbors Not Enemies Act」，並�
 
 由於Threads用戶「Lynnwu」影片右上角有《RT》的標誌，使用關鍵詞「RT Zelensky handshake」在Google搜尋，可發現《RT》2026年4月18日於X（前稱Twitter）發佈的相同影片，配文同樣聲稱瑞典國王拒絕與澤連斯基握手。[5]《RT》是俄羅斯國營媒體，曾因操縱和散播虛假信息被歐盟實施制裁，暫停其在歐盟境內或面向歐盟的活動。 [6]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F5.png&q=75"></div><p align="center"><em>圖5：X用戶「RT」帖文截圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F5.png&q=1"></div><p align="center"><em>圖5：X用戶「RT」帖文截圖。</em></p>
 
 使用Google逆向搜尋網傳片段截圖，可發現卡爾十六世會晤澤連斯基的完整影片，由烏克蘭公共廣播電視台《Suspilne》新聞頻道「Suspilne News」（Суспільне Новини）的YouTube發佈。 [7,8] 經比對，《RT》影片第3至19秒與《Suspilne》影片第6至22秒畫面一致，二人期間並未握手。然而從完整影片可見，數秒後兩人開始握手（見《Suspilne》影片第25至32秒），《RT》影片則在兩人握手前結束，故未有顯示握手畫面。
 

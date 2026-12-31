@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-31T01:34:18+00:00</updated>
+  <updated>2026-12-31T02:19:56+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -93,12 +93,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm2kkvd35dldo</id>
     <title>California's Rose Parade postponed for first time ever over relentless storm</title>
-    <updated>2026-12-31T01:34:18+00:00</updated>
-    <content type="html"><![CDATA[<p>It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.
+    <updated>2026-12-31T02:19:56+00:00</updated>
+    <content type="html"><![CDATA[<p>It is the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cm2kkvd35dldo"/>
-    <summary>It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.</summary>
-    <published>2026-12-31T01:34:18+00:00</published>
+    <summary>It is the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.</summary>
+    <published>2026-12-31T02:19:56+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c68jj04n48meo</id>
@@ -191,14 +191,24 @@
     <published>2026-12-31T01:18:06+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c9gkkg7pr32no</id>
-    <title>Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack</title>
-    <updated>2026-12-30T18:49:24+00:00</updated>
-    <content type="html"><![CDATA[<p>The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.
+    <id>https://www.bbc.co.uk/news/articles/credqd1jz2lxo</id>
+    <title>Claudia Winkleman on the 'total difference' between civilian and celebrity Traitors players</title>
+    <updated>2026-12-31T01:57:48+00:00</updated>
+    <content type="html"><![CDATA[<p>The show's host says the civilians' drive to win prize money on the TV show affects how they play the game.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c9gkkg7pr32no"/>
-    <summary>The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.</summary>
-    <published>2026-12-30T18:49:24+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/credqd1jz2lxo"/>
+    <summary>The show's host says the civilians' drive to win prize money on the TV show affects how they play the game.</summary>
+    <published>2026-12-31T01:57:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/crpddqddle68o</id>
+    <title>'Tinder' for art: How a Montreal gallery is using swipes to connect collectors and artists</title>
+    <updated>2026-12-31T01:42:07+00:00</updated>
+    <content type="html"><![CDATA[<p>The tool aims to make buying and commissioning art more accessible, while helping artists reach new audiences.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/crpddqddle68o"/>
+    <summary>The tool aims to make buying and commissioning art more accessible, while helping artists reach new audiences.</summary>
+    <published>2026-12-31T01:42:07+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6n839e57d0no</id>
@@ -211,34 +221,24 @@
     <published>2026-12-30T02:22:06+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmge3p7j7x7go</id>
-    <title>How a horrific accident gave a Hollywood stuntwoman a new purpose</title>
-    <updated>2026-12-30T05:15:56+00:00</updated>
-    <content type="html"><![CDATA[<p>Olivia Jackson says she has come to terms with her life-changing injuries.
+    <id>https://www.bbc.co.uk/news/articles/cq23jm3lde5vo</id>
+    <title>What to line your stomach with if you're drinking tonight - from a hangover scientist</title>
+    <updated>2026-12-31T02:10:25+00:00</updated>
+    <content type="html"><![CDATA[<p>Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmge3p7j7x7go"/>
-    <summary>Olivia Jackson says she has come to terms with her life-changing injuries.</summary>
-    <published>2026-12-30T05:15:56+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cq23jm3lde5vo"/>
+    <summary>Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night.</summary>
+    <published>2026-12-31T02:10:25+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c60rrzk1dlkno</id>
-    <title>Vikings lead thousands in torchlight procession through Edinburgh</title>
-    <updated>2026-12-30T11:54:15+00:00</updated>
-    <content type="html"><![CDATA[<p>Edinburgh's Hogmanay begins with a procession of 15,000 torchbearers creating a "river of fire" through the city.
+    <id>https://www.bbc.co.uk/news/articles/c8933pzyr930o</id>
+    <title>Susan Boyle: 'There's more to come - I want to sing the James Bond theme'</title>
+    <updated>2026-12-30T23:00:43+00:00</updated>
+    <content type="html"><![CDATA[<p>The Scottish singer's remarkable recovery from a stroke has given her a new lease of life and big ambitions.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c60rrzk1dlkno"/>
-    <summary>Edinburgh's Hogmanay begins with a procession of 15,000 torchbearers creating a "river of fire" through the city.</summary>
-    <published>2026-12-30T11:54:15+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c920x27re746o</id>
-    <title>New video games and industry trends to watch in 2027</title>
-    <updated>2026-12-30T02:56:15+00:00</updated>
-    <content type="html"><![CDATA[<p>Video games in 2027: Resident Evil Veronica, God of War Laufey and Fable among ones to watch.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c920x27re746o"/>
-    <summary>Video games in 2027: Resident Evil Veronica, God of War Laufey and Fable among ones to watch.</summary>
-    <published>2026-12-30T02:56:15+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c8933pzyr930o"/>
+    <summary>The Scottish singer's remarkable recovery from a stroke has given her a new lease of life and big ambitions.</summary>
+    <published>2026-12-30T23:00:43+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cme33450xl04o</id>
@@ -249,6 +249,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cme33450xl04o"/>
     <summary>Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.</summary>
     <published>2026-12-30T17:50:01+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm933gg8dwl2o</id>
+    <title>Australian supermarket giant Woolworths says cyber-attack cost it $647m</title>
+    <updated>2026-12-31T01:52:39+00:00</updated>
+    <content type="html"><![CDATA[<p>The retailer shut down its website earlier this month after hackers gained access to its systems.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm933gg8dwl2o"/>
+    <summary>The retailer shut down its website earlier this month after hackers gained access to its systems.</summary>
+    <published>2026-12-31T01:52:39+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o</id>
@@ -291,16 +301,6 @@
     <published>2026-12-30T18:40:02+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko</id>
-    <title>Mother of Henry Nowak's killer launches legal challenge ahead of deportation</title>
-    <updated>2026-12-30T18:35:33+00:00</updated>
-    <content type="html"><![CDATA[<p>Kiran Kaur will have a hearing to challenge a judge's decision which prevented her seeking an appeal against her deportation.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko"/>
-    <summary>Kiran Kaur will have a hearing to challenge a judge's decision which prevented her seeking an appeal against her deportation.</summary>
-    <published>2026-12-30T18:35:33+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/ckn99v0r0z3go</id>
     <title>Mum gives birth on Christmas Day for second year running</title>
     <updated>2026-12-30T13:32:16+00:00</updated>
@@ -309,6 +309,16 @@
     <link href="https://www.bbc.co.uk/news/articles/ckn99v0r0z3go"/>
     <summary>A Stourport couple welcome their second Christmas Day baby boy in consecutive years.</summary>
     <published>2026-12-30T13:32:16+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c920x27re746o</id>
+    <title>New video games and industry trends to watch in 2027</title>
+    <updated>2026-12-30T02:56:15+00:00</updated>
+    <content type="html"><![CDATA[<p>Video games in 2027: Resident Evil Veronica, God of War Laufey and Fable among ones to watch.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c920x27re746o"/>
+    <summary>Video games in 2027: Resident Evil Veronica, God of War Laufey and Fable among ones to watch.</summary>
+    <published>2026-12-30T02:56:15+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm8e00xw37lno</id>

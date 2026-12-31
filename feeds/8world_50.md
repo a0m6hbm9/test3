@@ -1,3 +1,27 @@
+### 厄瓜多尔军机降落时冲出跑道撞建筑物 多人死伤
+
+*2026-12-31 10:00｜8world*
+
+摘要：厄瓜多尔一架轻型军用飞机30日在昆卡降落时冲出跑道，撞入机场附近商业区并引发大火。
+
+国防部证实事故造成人员死伤，但未公布具体人数；事发时机上有5名机组人员。
+
+昆卡市政府称飞机飞行控制系统完全失灵后宣布紧急状态；机场暂停运作，当局正调查事故原因。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/download-179868242033311686959081709211273afp_e3pb7zq.jpg?w=800&ssl=1&quality=75"></div>
+
+厄瓜多尔一架轻型军用飞机在降落时冲出跑道，撞向机场附近的商业区，导致一栋建筑物燃起大火，造成多人死伤。（图：法新社）
+
+南美洲国家厄瓜多尔一架轻型军用飞机在降落时冲出跑道，撞向机场附近的商业区，导致一栋建筑物燃起大火，造成多人死伤。 法新社报道，这起事故于星期三（30日）发生在厄瓜多尔南部城市昆卡（Cuenca）的马里斯卡尔拉马尔机场（Mariscal La Mar Airport）。 当地媒体播出的闭路电视画面显示，军机在降落时偏离跑道，撞破机场围墙后冲入附近的商业区，导致一栋建筑物燃起熊熊大火。 厄瓜多尔国防部在社交媒体平台X发表声明，证实事故造成人员死伤，但未公布具体伤亡人数。 当地民航部门透露，涉事飞机为比奇空中国王350i（Beechcraft King Air 350i），事发时机上载有五名机组人员。 昆卡市政府指出，涉事军机于当地时间下午3点过后，因飞行控制系统完全失灵而宣布进入紧急状态。 当地媒体播出的画面也显示，救援人员用担架抬走两名男子，另一名脸部明显受伤的男子则自行离开现场。 事发后，消防人员赶到现场扑灭建筑物的大火，飞机残骸散落在道路上。机场方面则宣布暂停运作，以便救援人员展开紧急救援工作。 有关当局正在调查事发原因。
+
+標籤：厄瓜多尔、军事飞机、plane crash、Ecuador、起火
+
+
+---
 ### 美中情局据报评估古巴无人机无法飞抵美国本土
 
 *2026-12-31 09:48｜8world*
@@ -12,7 +36,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fap26365001493355.jpg%3Fitok%3DaQ2pJqDu&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/ap26365001493355.jpg?w=800&ssl=1&quality=75"></div>
 
 一名示威者手持古巴国旗，抗议美国对古巴发动军事打击。（图：美联社）
 
@@ -44,7 +68,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2Fscreenshot_2026-12-29_105653.png%3Fitok%3DSXZ2aZg-&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/29/screenshot_2026-12-29_105653.png?w=800&ssl=1&quality=75"></div>
 
 线上财富管理平台Endowus广告。（图：Facebook/Endowus）
 
@@ -72,7 +96,7 @@ Endowus已通过电邮通知受影响的客户。
 
 她说：“当自己的积蓄面临风险，又从新闻中得知其他人非常私密的个人资料遭外泄时，确实让人感到害怕。受影响的也可能是我。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fscreenshot_2026-12-31_093533.png%3Fitok%3DGZwkyxyb&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/screenshot_2026-12-31_093533.png?w=800&ssl=1&quality=75"></div>
 
 线上财富管理平台Endowus的广告。（图：Facebook/Endowus）
 
@@ -114,7 +138,7 @@ Endowus并非唯一一家因第三方服务供应商发生网络安全事故而�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fmakuang.jpg%3Fitok%3DLH-mSkZm&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/makuang.jpg?w=800&ssl=1&quality=75"></div>
 
 马光中医提醒公众不要点击不明链接。（图：Facebook/马光中医）
 
@@ -144,7 +168,7 @@ Endowus并非唯一一家因第三方服务供应商发生网络安全事故而�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F2026-12-30t155841z_1062250721_rc2eipaooi8a_rtrmadp_3_ukraine-crisis-prisoners-exchange.jpg%3Fitok%3DNHnF4sbJ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/2026-12-30t155841z_1062250721_rc2eipaooi8a_rtrmadp_3_ukraine-crisis-prisoners-exchange.jpg?w=800&ssl=1&quality=75"></div>
 
 获释的乌克兰战俘在俄乌交换战俘后，肩披乌克兰国旗。（图：路透社）
 
@@ -176,7 +200,7 @@ Endowus并非唯一一家因第三方服务供应商发生网络安全事故而�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fscreenshot_2026-12-31_090842.png%3Fitok%3DAPU6nFy0&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/screenshot_2026-12-31_090842.png?w=800&ssl=1&quality=75"></div>
 
 林秀琴宣布明天（1日）推行黄金新婚计划。（图：东方日报）
 
@@ -212,7 +236,7 @@ Endowus并非唯一一家因第三方服务供应商发生网络安全事故而�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fkorea.jpg%3Fitok%3Dg5uoFPoM&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/korea.jpg?w=800&ssl=1&quality=75"></div>
 
 韩国拟推出留学生新签证政策，鼓励高技术人才留韩就业。（图：韩联社）
 
@@ -248,7 +272,7 @@ Endowus并非唯一一家因第三方服务供应商发生网络安全事故而�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_172905.png%3Fitok%3DsDB2qHAS&q=75"></div><p align="center"><em>美国总统特朗普。（图：法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/28/screenshot_2026-12-28_172905.png?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普。（图：法新社）</em></p>
 
 据报道，美国总统特朗普正认真考虑再次对伊朗发动大规模军事打击行动。
 
@@ -1315,42 +1339,6 @@ Asrul 警告，安华或许可以通过权术和内阁改组来延长他的政�
 特朗普和普京也在通话中，讨论了古巴局势。乌沙科夫说，普京向特朗普转达了古巴总统迪亚斯卡内尔就如何防止古美对峙进一步升级所提出的看法。
 
 標籤：俄罗斯、乌克兰、美国、和平谈判
-
-
----
-### 涉利用人工智能攻击西班牙交通总局系统 21岁中国籍男子被捕
-
-*2026-12-31 06:47｜8world*
-
-摘要：西班牙警方在巴塞罗那逮捕一名21岁中国籍男子，指他涉嫌用AI工具发动网络攻击，导致交通管理服务中断逾一周。
-
-嫌犯已被控泄露秘密、非法访问电脑数据等罪名，被拘押候审且不得保释；警方相信他单独行动。
-
-交通总局21日通报遇袭，车辆注册等手续受影响；30日称网上服务仍受限，驾驶考试成绩暂无法查询。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fistock-2277596230.jpg%3Fitok%3DIe_je0rw&q=75"></div><p align="center"><em>西班牙。（图：iStock）</em></p>
-
-西班牙警方在巴塞罗那逮捕了一名中国籍男子；他涉嫌利用人工智能工具发动网络攻击，导致西班牙交通管理部门的服务中断超过一个星期。
-
-国民警卫队发言人表示，这名21岁的嫌犯已被控泄露秘密及非法访问电脑数据等罪名，被拘押候审，不获准保释。
-
-当局发现迹象显示，嫌犯使用了一款能够自动完成多个攻击阶段并同时运行多项操作的人工智能工具。
-
-一名熟悉调查情况的人士告诉路透社，警方相信嫌犯是单独行动。
-
-中国驻马德里大使馆及驻巴塞罗那领事馆表示，并不知晓这起逮捕事件。路透社也无法联系上嫌犯的律师。
-
-西班牙交通总局这个月21日表示遭到网络攻击，影响了车辆注册、车辆所有权转让及其他行政手续。
-
-交通总局昨天（30日）发表声明说，网上服务仍受到限制。在当局确认系统安全之前，驾驶考试成绩将无法供公众查询。
-
-警方不排除事件同近期西班牙各地公共机构及战略性企业遭遇的网络攻击有关联。
-
-標籤：西班牙、网络攻击、cyberattack
 
 
 ---

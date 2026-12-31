@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-31T12:07:00+11:00</updated>
+  <updated>2026-12-31T13:07:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -11,13 +11,23 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
   <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/sydney-income-divide/y8pssdu9i</id>
+    <title>【雪梨收入差距拉闊】西雪梨居民較其他地區低2.3萬元</title>
+    <updated>2026-12-31T13:07:00+11:00</updated>
+    <content type="html"><![CDATA[<p>根據西雪梨研究中心（Centre for Western Sydney）提供的數據，雖然過去五年，雪梨各區的收入都有增長，不過西雪梨與其他地區年薪的差距，並沒有收窄，自2021年以來，更進一步擴大超過3,500元。<br /><br />#sbsaudiopodcast
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/sydney-income-divide/y8pssdu9i"/>
+    <summary><![CDATA[根據西雪梨研究中心（Centre for Western Sydney）提供的數據，雖然過去五年，雪梨各區的收入都有增長，不過西雪梨與其他地區年薪的差距，並沒有收窄，自2021年以來，更進一步擴大超過3,500元。<br /><br />#sbsaudiopodcast]]></summary>
+    <published>2026-12-31T13:07:00+11:00</published>
+  </entry>
+  <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/2026-australian-and-international-news-review/nxpzwa2g8</id>
-    <title>2026 年澳洲及國際新聞大事回顧</title>
+    <title>2026澳洲及國際新聞大事回顧</title>
     <updated>2026-12-31T12:07:00+11:00</updated>
-    <content type="html"><![CDATA[<p>在今集【大眾論壇】， 鄺美玲和梁焱剛回為大家回顧過去一年本地及世界大事。<br /><br />#sbsaudiopodcast
+    <content type="html"><![CDATA[<p>今集【大眾論壇】，鄺美玲和梁焱剛為大家回顧過去一年本地及世界大事。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
 </p>]]></content>
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/2026-australian-and-international-news-review/nxpzwa2g8"/>
-    <summary><![CDATA[在今集【大眾論壇】， 鄺美玲和梁焱剛回為大家回顧過去一年本地及世界大事。<br /><br />#sbsaudiopodcast]]></summary>
+    <summary><![CDATA[今集【大眾論壇】，鄺美玲和梁焱剛為大家回顧過去一年本地及世界大事。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-31T12:07:00+11:00</published>
   </entry>
   <entry>
@@ -999,15 +1009,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-18122026/8o772zgg0"/>
     <summary><![CDATA[2026 年 12 月 18 日 SBS 廣東話節目九點半新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-18T09:44:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/japans-elderly-renters-face-difficulties-while-men-and-women-value-coffee-differently/19ptq30z0</id>
-    <title>【環球薈報】日本獨居長者租屋難 男女對咖啡價值存差異</title>
-    <updated>2026-12-17T23:09:00+11:00</updated>
-    <content type="html"><![CDATA[<p>日本人瑞多，也是全球人口老化問題嚴重的國家之一。隨著長者人口持續增加，獨居長者住屋問題日益受關注。原來單身長者想在日本租屋，不是一件容易的事。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/japans-elderly-renters-face-difficulties-while-men-and-women-value-coffee-differently/19ptq30z0"/>
-    <summary><![CDATA[日本人瑞多，也是全球人口老化問題嚴重的國家之一。隨著長者人口持續增加，獨居長者住屋問題日益受關注。原來單身長者想在日本租屋，不是一件容易的事。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-17T23:09:00+11:00</published>
   </entry>
 </feed>

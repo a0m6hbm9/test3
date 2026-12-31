@@ -1,8 +1,16 @@
-### 2026 年澳洲及國際新聞大事回顧
+### 【雪梨收入差距拉闊】西雪梨居民較其他地區低2.3萬元
+
+*2026-12-31 13:07*
+
+根據西雪梨研究中心（Centre for Western Sydney）提供的數據，雖然過去五年，雪梨各區的收入都有增長，不過西雪梨與其他地區年薪的差距，並沒有收窄，自2021年以來，更進一步擴大超過3,500元。 #sbsaudiopodcast
+
+
+---
+### 2026澳洲及國際新聞大事回顧
 
 *2026-12-31 12:07*
 
-在今集【大眾論壇】， 鄺美玲和梁焱剛回為大家回顧過去一年本地及世界大事。 #sbsaudiopodcast
+今集【大眾論壇】，鄺美玲和梁焱剛為大家回顧過去一年本地及世界大事。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
@@ -387,11 +395,3 @@ Do you ever feel like you're being watched — through CCTV cameras, smart glass
 *2026-12-24 16:08*
 
 Pantone 公布 2027 年代表色「水漾藍 (Aqua Splash)」，象徵科技、自然與情緒健康，反映現代人對生活平衡的追求。另外，熟悉的成語「人山人海」，港式直譯英文「People Mountain People Sea」獲《牛津英語詞典 》收錄。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 澳洲護照再加價 十年期成人護照439元貴絕全球
-
-*2026-12-24 15:56*
-
-澳洲護照是全球申請費最昂貴，2027 年 1 月 1 日起再次加價。 #sbsaudiopodcast #sbscantonese #cantonese

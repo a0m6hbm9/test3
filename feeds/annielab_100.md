@@ -4886,7 +4886,7 @@ News report about the “Emergency Water Rescue Equipment”
 
 正值Annie Lab成立六周年之際，我們檢視成立至今的事實查核報告，並回顧學生記者迄今打擊不實資訊的成果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F07%2Fmasked-wordcloud2-1.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F07%2Fmasked-wordcloud2-1.png&q=1"></div>
 
 Annie Lab 創立於2019年10月，致力成為香港首屈一指的事實查核組織，積極應對數碼時代全球資訊失序的挑戰。值此運作六周年之際，我們決定在今夏 暫停運作 、重整運作模式，並回顧六年工作成果。
 
@@ -4934,7 +4934,7 @@ Annie Lab源自於一套香港大學於2012年為新聞課程設計的新聞素�
 
 This year marks the sixth anniversary of our fact-checking newsroom. We analyzed our reports and reflected on the students’ work so far.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F07%2Fmasked-wordcloud2-1.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F07%2Fmasked-wordcloud2-1.png&q=1"></div>
 
 Since its launch in October 2019, Annie Lab has strived to become Hong Kong’s premier fact-checking initiative, standing at the forefront of the global information disorder in the digital age. As we mark six years of operation, we have decided to reflect on our journey while restructuring our operation over the summer.
 
@@ -5222,7 +5222,7 @@ The origins of each footage are explained below. Scenes 1, 2, 4, 5, 6, and 10 we
 
 In the opening shot, a truck with the sign “中国移动” (China Mobile) printed on the side, written in Simplified Chinese (not Traditional characters used in Taiwan), is visible. The car and the antenna resemble China Mobile’s mobile communication on-site support vehicle .
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250408_TaiwanUnification1.png&q=75"></div><p align="center"><em>The sign of China Mobile is printed on the side of a truck.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250408_TaiwanUnification1.png&q=1"></div><p align="center"><em>The sign of China Mobile is printed on the side of a truck.</em></p>
 
 China Mobile does not operate in Taiwan, according to its official website (archived here ).
 

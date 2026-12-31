@@ -140,13 +140,53 @@
 
 
 ---
+### 《沙丘3》中國首映禮取消後獲准上映
+
+*2026-12-31 02:25｜伊恩·揚斯（Ian Youngs）*
+
+此前消息稱，電影的服裝設計師受訪時表示，其中一套戲服的設計靈感來自西藏流亡精神領袖達賴喇嘛，導致首映禮被取消。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/590f/live/9961bcb0-0454-11f2-b858-7d969661e661.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>北京某電影院外一面屏幕在播放《沙丘：第三部》預告片（19/12/2026）</em></p>
+
+圖像加註文字， 《沙丘：第三部》已被列入中國官方電影上映時間表，定於星期四上映。
+
+儘管好萊塢（Hollywood；荷里活）電影《沙丘：第三部》（Dune: Part Three）在中國的首映禮及優先場放映被取消，但電影仍將按計劃在中國上映。
+
+據報，放映活動被取消與電影服裝設計師的言論有關。她表示，提莫西·查拉梅（Timothée Chalamet；提摩西·夏勒梅／添麥菲·查洛美）穿著的一套服裝，其設計靈感來自西藏流亡精神領袖達賴喇嘛。
+
+電影原定於12月21日在中國舉行首映禮，導演丹尼斯·維倫紐瓦（Denis Villeneuve；丹尼·維勒納夫／丹尼斯·維爾諾夫）亦計劃出席，但活動在舉行前數天被取消。
+
+這令電影能否全面上映成為疑問，但電影現已被列入中國官方電影上映時間表，將按原定計劃於星期四（12月31日）在戲院上映。
+
+《沙丘：第三部》是今年美國最受矚目的電影之一，亦是改編自法蘭克·赫伯特（Frank Herbert）科幻小說的三部曲最終章。
+
+本月較早時，服裝設計師傑奎琳·韋斯特（Jacqueline West）接受《W》雜誌訪問時表示，查拉梅飾演角色保羅·厄崔迪（Paul Atreides）所穿的一件長袍，其設計「靈感來自我曾見過達賴喇嘛穿著的一款服裝」。
+
+中國政府對任何認可達賴喇嘛的行為都高度敏感。達賴喇嘛於1959年在反抗中國軍事控制西藏的起義失敗後逃離家鄉，北京譴責他是分裂主義者。西藏是中國政府監控和管制最嚴密的地區之一。
+
+中國電影監管機構每年只批准極少數外國電影在國內上映，近年尤其如此。
+
+《好萊塢報導》（The Hollywood Reporter）引述匿名消息人士稱，中國監管機構認為該次訪問觸碰了「紅線」，因此指示戲院取消優先場放映。
+
+中國當局和戲院營運商均未有解釋取消首映禮及優先場放映的原因。
+
+不過，本月較早時，中國外交部發言人郭嘉昆被問及這場爭議時表示，達賴喇嘛「披著宗教外衣，長期從事反華分裂活動」。
+
+對於獲准在中國上映的美國電影而言，中國是一個規模可觀的市場。
+
+根據 BoxOfficeMojo 的數據，2021年上映的《沙丘》在中國取得3950萬美元（2.63億元人民幣；13.07億元新台幣）票房，而2024年上映的《沙丘：第二部》則錄得4900萬美元（3.27億元人民幣；16.21億元新台幣）票房。
+
+標籤：電影、中國、娛樂、達賴喇嘛、西藏、審查、好萊塢、美國、中美關係、文化
+
+
+---
 ### 2027年，人類距離世界末日有多遠？
 
 *2026-12-31 00:23｜羅斯·阿特金斯（Ros Atkins）*
 
 2026年，有關世界末日的預言此起彼落。究竟哪些威脅是真實存在的？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3c7f%2Flive%2F7f007550-fe19-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>一張經過影像處理的圖片，顯示一雙手懸於水晶球上方。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3c7f/live/7f007550-fe19-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一張經過影像處理的圖片，顯示一雙手懸於水晶球上方。</em></p>
 
 2026年，可以說是「末日論」走入主流的一年。
 
@@ -166,7 +206,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 當然，末日思潮過去也曾出現，例如冷戰時期。但在2026年，一個問題反覆被人們提起：世界末日是否即將來臨？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe17a%2Flive%2Fcf9d7050-fe26-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>2026年3月11日，北約舉行「寒冷反應」（Cold Response）軍事演習期間，挪威皇家空軍一架美製F-35戰鬥機降落在納爾維克（Narvik）附近的埃沃內斯（Evenes）空軍基地後，滑行前往機庫。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e17a/live/cf9d7050-fe26-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年3月11日，北約舉行「寒冷反應」（Cold Response）軍事演習期間，挪威皇家空軍一架美製F-35戰鬥機降落在納爾維克（Narvik）附近的埃沃內斯（Evenes）空軍基地後，滑行前往機庫。</em></p>
 
 圖像加註文字， F-35戰鬥機既能攜帶常規武器，也能攜帶核武器。圖為挪威空軍使用的美製F-35戰鬥機。
 
@@ -194,7 +234,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 不過，這一切並未阻礙Anthropic在上市後成為全球市值最高的公司之一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7974%2Flive%2F93d060d0-fe28-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>1984年電影《終結者》中的一幕，演員阿諾德·施瓦辛格飾演的終結者在一家餐廳內舉槍瞄準。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7974/live/93d060d0-fe28-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>1984年電影《終結者》中的一幕，演員阿諾德·施瓦辛格飾演的終結者在一家餐廳內舉槍瞄準。</em></p>
 
 圖像加註文字， 1984年的科幻驚悚電影《終結者》，成為人們談論失控AI反過來對付人類時經常引用的例子。
 
@@ -220,7 +260,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 換句話說，當風險逐漸明朗，領導人便會採取行動。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F89c4%2Flive%2F32b7da20-fe29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>1945年8月，日本廣島遭原子彈摧毀數天後，一名男子推着單車穿過市區。照片攝於原爆中心附近，朝西北偏西方向拍攝。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/89c4/live/32b7da20-fe29-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>1945年8月，日本廣島遭原子彈摧毀數天後，一名男子推着單車穿過市區。照片攝於原爆中心附近，朝西北偏西方向拍攝。</em></p>
 
 圖像加註文字， 現今的核武器威力比1945年投在日本廣島和長崎的原子彈強大許多倍。
 
@@ -238,7 +278,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 然而，要想像一場超大規模的網絡攻擊，癱瘓支撐互聯網運作的技術，繼而令部分依賴互聯網的基本公共服務陷入癱瘓，並不是一件困難的事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pb8d58.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 人類真的可能被AI滅絕？我們可以如何阻止？</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pb8d58.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 人類真的可能被AI滅絕？我們可以如何阻止？</em></p>
 
 自擁有核武器的俄羅斯於2022年全面入侵烏克蘭以來，核戰爭的威脅再次受到關注。
 
@@ -260,7 +300,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 穆勒教授對此不以為然。他說：「如果一個時鐘顯示距離午夜還有兩分鐘，卻在同一位置停留了75年或80年，你可能就會開始懷疑，這個時鐘是不是有甚麼問題。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe532%2Flive%2Fcc59f330-fe28-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>2026年10月5日，AI研究員科克森在紐約市議會聽證會上作證前宣誓。他曾任職於OpenAI和Anthropic，並警告AI實驗室正在「拿我們的生命作賭注」。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e532/live/cc59f330-fe28-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年10月5日，AI研究員科克森在紐約市議會聽證會上作證前宣誓。他曾任職於OpenAI和Anthropic，並警告AI實驗室正在「拿我們的生命作賭注」。</em></p>
 
 圖像加註文字， 研究員科克森今年較早時候因憂慮AI安全問題而辭去科技巨頭Anthropic的職務，成為新聞焦點。
 
@@ -282,7 +322,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 穆勒教授對此提出了一些令人安心的看法：「斯大林的精神狀態顯然並不穩定，但據我所知，他甚至從未接近真正使用核武器的地步。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F23c5%2Flive%2F629e1430-fe28-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>2025年10月13日，德國海軍多艘軍艦在挪威哈爾斯塔（Harstad）附近海域參加安德亞島（Andøya）「2025年導彈射擊演習」，於黃昏時分在北海航行，前景為「巴登－符騰堡號」（Baden-Württemberg）巡防艦。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/23c5/live/629e1430-fe28-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2025年10月13日，德國海軍多艘軍艦在挪威哈爾斯塔（Harstad）附近海域參加安德亞島（Andøya）「2025年導彈射擊演習」，於黃昏時分在北海航行，前景為「巴登－符騰堡號」（Baden-Württemberg）巡防艦。</em></p>
 
 圖像加註文字， 北約成員國近年舉行了多場軍事演習，包括圖中德國海軍在北海進行的演習。
 
@@ -322,11 +362,11 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 *2026-12-31 00:23｜凱利‧格羅威爾（Kelly Grovier）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F523b%2Flive%2F4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp&q=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/523b/live/4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
 
 藝術史學家帶你欣賞今年最引人注目的攝影作品，探索它們如何與昔日經典傑作遙相呼應。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd1a7%2Flive%2F831039b0-fef4-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一男一女坐在海灘上的太陽傘下，望著海灘水面。遠處，巨大的濃煙瀰漫天際。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d1a7/live/831039b0-fef4-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一男一女坐在海灘上的太陽傘下，望著海灘水面。遠處，巨大的濃煙瀰漫天際。</em></p>
 
 圖像來源， Maximilien Lamy/Getty Images
 
@@ -340,7 +380,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 這類作品描繪了人們把災禍當作娛樂消遣的情景。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa40b%2Flive%2F9485e820-045d-11f2-b858-7d969661e661.jpg.webp&q=75"></div><p align="center"><em>三名男子抬著一副擔架橫越田徑跑道，擔架上躺著一名機器人參賽者。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a40b/live/9485e820-045d-11f2-b858-7d969661e661.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>三名男子抬著一副擔架橫越田徑跑道，擔架上躺著一名機器人參賽者。</em></p>
 
 圖像來源， Achmad Ibrahim/AP Photos
 
@@ -352,7 +392,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 然而，過去看似天真無邪、展現童年趣味的畫面，如今卻多了一層令人不安的意味。它隱隱預示着一種詭異的未來：人類或許有一天需要反過來照料自己創造並釋放到世界上的人形機器。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd7c0%2Flive%2F0998fda0-fef5-11f1-83aa-1be806eb3ef7.jpg.webp&q=70"></div><p align="center"><em>一名潛水員在水下洞穴清澈見底的水中穿梭，周圍環繞著數量驚人的石筍與鐘乳石，宛如幽靈般的石柱。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d7c0/live/0998fda0-fef5-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=70"></div><p align="center"><em>一名潛水員在水下洞穴清澈見底的水中穿梭，周圍環繞著數量驚人的石筍與鐘乳石，宛如幽靈般的石柱。</em></p>
 
 圖像來源， Alvaro Herrero
 
@@ -364,7 +404,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 唐吉在畫中描繪的異世界荒涼卻細節豐富，其鮮明的地形輪廓既熟悉又陌生。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff346%2Flive%2F55ceb9d0-fef5-11f1-857b-116d6e26972c.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f346/live/55ceb9d0-fef5-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 每天，我們都為前所未見的科技創新感到驚嘆。
 
@@ -374,7 +414,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 數百年來，藝術家一直記錄人們對天體完美排列所產生的永恆驚嘆，其中包括玻璃工藝大師兼畫家安托萬·卡農（Antoine Caron）於1570年創作的 《亞略巴古的狄奧尼修斯使異教哲學家歸信》（Dionysius the Areopagite Converting the Pagan Philosophers） 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8645%2Flive%2F80250b30-fef5-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>2026年8月1日，英國倫敦東部哈克尼區的哈克尼沼澤地，從高處俯瞰，可見一座塵土飛揚的褐色板球場；場地中央有一道道色澤深淺不一、格外翠綠的條紋——那是交替使用的板球道</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8645/live/80250b30-fef5-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年8月1日，英國倫敦東部哈克尼區的哈克尼沼澤地，從高處俯瞰，可見一座塵土飛揚的褐色板球場；場地中央有一道道色澤深淺不一、格外翠綠的條紋——那是交替使用的板球道</em></p>
 
 今年8月，一張由無人機在倫敦東部哈克尼沼澤地（Hackney Marshes）上空拍攝的板球比賽照片，彷彿把球場和球員像素化，變成幾何抽象圖案。
 
@@ -384,7 +424,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 她於1902年出版的開創性著作《色彩問題》（Colour Problems），早已預示了後來更廣為人知的畫家，例如皮特·蒙德里安（Piet Mondrian）和瓦西里·康丁斯基（Wassily Kandinsky）的抽象畫作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb8d1%2Flive%2F0d5f8610-fef6-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>一名赤裸上身的男子正頭下腳上地潛入水中，目前僅有頭頂沒入水面。他的雙臂以誇張的姿態伸向身體兩側及後方，而非率先入水。他穿著長褲，整個人幾乎呈完全垂直的狀態。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b8d1/live/0d5f8610-fef6-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一名赤裸上身的男子正頭下腳上地潛入水中，目前僅有頭頂沒入水面。他的雙臂以誇張的姿態伸向身體兩側及後方，而非率先入水。他穿著長褲，整個人幾乎呈完全垂直的狀態。</em></p>
 
 圖像來源， Hussein Faleh/Getty Images
 
@@ -392,7 +432,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 他的頭頂剛好沒入水面，潛入水中的動作充滿詩意，令人聯想到今年7月逝世的英國藝術家大衛·霍克尼（David Hockney）筆下那些 永恆定格的身體姿態 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ffa34%2Flive%2F75eb7480-ff8e-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>2026年1月5日，美國紐約曼哈頓，委內瑞拉總統尼古拉斯·馬杜羅（Nicolás Maduro）與其妻西莉亞·弗洛雷斯（Cilia Flores）身穿卡其色制服，戴著手銬。他們由三名美國緝毒局（DEA）探員押送；其中兩人身穿軍用迷彩服，另一人則穿著黑色便裝防風外套。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/fa34/live/75eb7480-ff8e-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年1月5日，美國紐約曼哈頓，委內瑞拉總統尼古拉斯·馬杜羅（Nicolás Maduro）與其妻西莉亞·弗洛雷斯（Cilia Flores）身穿卡其色制服，戴著手銬。他們由三名美國緝毒局（DEA）探員押送；其中兩人身穿軍用迷彩服，另一人則穿著黑色便裝防風外套。</em></p>
 
 圖像來源， XNY/ Star Max/ Getty Images
 
@@ -402,7 +442,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 從洛可可藝術大師提也波洛（Tiepolo）想像芝諾比婭女王（Queen Zenobia）被俘的情景，到維多利亞時代畫家查爾斯·伊斯特萊克（Charles Eastlake）描繪 拿破崙成為囚犯 ，身處停泊在普利茅斯灣（Plymouth Sound）的英國軍艦「柏勒羅豐號」（HMS Bellerophon）上的畫面，都是例子。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1989%2Flive%2Fa01e69f0-ff8f-11f1-83aa-1be806eb3ef7.jpg.webp&q=30"></div><p align="center"><em>眾多舞者身著樣式相同的傳統服飾進行表演，色調以紅色與橙色為主。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1989/live/a01e69f0-ff8f-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=50"></div><p align="center"><em>眾多舞者身著樣式相同的傳統服飾進行表演，色調以紅色與橙色為主。</em></p>
 
 圖像來源， Hafiz Ahmed/ ZUMA Press/ Alamy
 
@@ -414,7 +454,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 蒙德里安於1944年逝世時，畫架上仍留着一幅未完成的作品 《勝利之舞》（Victory Boogie Woogie） 。這幅畫作，正是他向音樂那種昇華消融的力量致敬之作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1fe6%2Flive%2Fda6eb290-ff8f-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>2026年1月5日，烏克蘭頓涅茨克地區，一名身穿迷彩服的男子將一架大型無人機高舉過頭，準備將其發射升空。這架無人機重量輕盈，外型呈滑翔機狀，配有三個螺旋槳，且此時螺旋槳已在高速旋轉。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1fe6/live/da6eb290-ff8f-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年1月5日，烏克蘭頓涅茨克地區，一名身穿迷彩服的男子將一架大型無人機高舉過頭，準備將其發射升空。這架無人機重量輕盈，外型呈滑翔機狀，配有三個螺旋槳，且此時螺旋槳已在高速旋轉。</em></p>
 
 圖像來源， Oleg Petrasiuk/ Ukraine's 24th Mechanised Brigade/ Reuters
 
@@ -424,7 +464,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 這個看似高聳入雲的身影，令人聯想到戈雅（Goya；哥雅）畫作 《巨人》（El Coloso，The Colossus） 中令人畏懼的巨人形象。這幅畫常被解讀為西班牙獨立戰爭（Peninsular War；半島戰爭）的寓言。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F038b%2Flive%2F9bf2cc30-ff90-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>2026年2月19日，英格蘭諾福克郡艾爾舍姆，安德魯·蒙巴頓-溫莎（Andrew Mountbatten-Windsor）坐在車內後座，神情顯得相當震驚；前座則坐著另外兩名男子。這兩名男子神情嚴肅，身穿深色衣物；這位昔日的王子直視前方，一道紅光映照在他的右眼上。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/038b/live/9bf2cc30-ff90-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年2月19日，英格蘭諾福克郡艾爾舍姆，安德魯·蒙巴頓-溫莎（Andrew Mountbatten-Windsor）坐在車內後座，神情顯得相當震驚；前座則坐著另外兩名男子。這兩名男子神情嚴肅，身穿深色衣物；這位昔日的王子直視前方，一道紅光映照在他的右眼上。</em></p>
 
 攝影師菲爾·諾布爾（Phil Noble）今年2月拍攝了一張照片，記錄安德魯·蒙巴頓-溫莎（Andrew Mountbatten-Windsor）被捕後，乘車離開諾福克（Norfolk）艾爾舍姆（Aylsham）警署的情景。這張照片迅速為人們留下深刻印象。
 
@@ -434,7 +474,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 不過，這個表情倒與查爾斯·貝爾爵士（Sir Charles Bell）在1806年出版、極具影響力的著作 《繪畫中的表情解剖論》（Essays on the Anatomy of Expression in Painting） 中，描繪極度恐懼的教科書式插圖頗為相似。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa634%2Flive%2Ffa8500b0-ff90-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一隻黑灰色的猴子背對著一面灰牆，神情若有所思地凝視著一隻紅毛猩猩玩偶。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a634/live/fa8500b0-ff90-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一隻黑灰色的猴子背對著一面灰牆，神情若有所思地凝視著一隻紅毛猩猩玩偶。</em></p>
 
 圖像來源， Kim Kyung-Hoon/ Reuters
 
@@ -448,7 +488,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 令人難過的是， 「Punch」於12月初死亡 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3ca8%2Flive%2F6ed89880-ff93-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一隻貓透過卡車那泛著玫瑰色澤的車窗向外凝視；車上載著靠墊與寢具，並用繩索牢牢固定住。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3ca8/live/6ed89880-ff93-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一隻貓透過卡車那泛著玫瑰色澤的車窗向外凝視；車上載著靠墊與寢具，並用繩索牢牢固定住。</em></p>
 
 圖像來源， Orhan Qereman/ Reuters
 
@@ -460,7 +500,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 這幅影像令人聯想到17世紀荷蘭繪畫大師赫里特·道（Gerard Dou）於1657年創作的 《窗台上的貓》（Cat on a Ledge） 。畫中，他以錯視畫法（trompe l'oeil）營造逼真的空間邊界，描繪自己那隻充滿戒備、隨時準備撲出的寵物貓。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8e56%2Flive%2Fd2c81780-ff93-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一道鮮明的彩虹橫越海景，背景是巨大的懸崖。畫面中可見兩艘帆船，其中一艘正朝著彩虹直駛而去。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8e56/live/d2c81780-ff93-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一道鮮明的彩虹橫越海景，背景是巨大的懸崖。畫面中可見兩艘帆船，其中一艘正朝著彩虹直駛而去。</em></p>
 
 圖像來源， David Gray/ Getty Images
 
@@ -470,7 +510,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 這種與虛幻光彩近距離接觸的景象，令人聯想到現實主義畫家尼古拉·尼卡諾羅維奇·杜博夫斯科伊（Nikolay Nikanorovich Dubovskoy）於1892年創作的 一幅畫作 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5c0a%2Flive%2F1a2856d0-ff94-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>從月球望去，地球呈現為一道明亮的白色新月，懸浮在灰色的月球表面之上。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c0a/live/1a2856d0-ff94-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>從月球望去，地球呈現為一道明亮的白色新月，懸浮在灰色的月球表面之上。</em></p>
 
 一幅影像捕捉了脆弱卻充滿生機的地球，緩緩沉入荒涼月球灰白色的地表後方。
 
@@ -480,7 +520,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 自從荷蘭畫家希羅尼穆斯·波希（Hieronymus Bosch）在 《人間樂園》（The Garden of Earthly Delights） 三聯畫的外部畫作上，將創世過程中的地球描繪成一顆漂浮於虛空的單色球體以來，地球似乎從未顯得如此脆弱。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1dc9%2Flive%2F4165d2a0-ff98-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>塵土飛揚、殘破不堪且荒廢的建築物，環繞著一座翠綠的足球場，場上正進行著一場比賽。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1dc9/live/4165d2a0-ff98-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>塵土飛揚、殘破不堪且荒廢的建築物，環繞著一座翠綠的足球場，場上正進行著一場比賽。</em></p>
 
 圖像來源， Mahmoud Issa/ Reuters
 
@@ -491,152 +531,6 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 這種傳統亦可見於16世紀《巴布爾回憶錄》（Baburnama）的一幅 細密畫 中。該書是莫臥兒帝國（Mughal；蒙兀兒帝國）首任皇帝巴布爾（Babur）的回憶錄。
 
 標籤：藝術、攝影、Art Fashion And Design、Painting、科學天地、英國、美國、拉丁美洲、中國、機器人
-
-
----
-### 跨年煙火為何如此繽紛？揭開絢麗色彩背後的化學原理
-
-*2026-12-31 00:23｜凱薩琳·希斯伍德（Catherine Heathwood）*
-
-煙火透過精確控制時間的化學反應，產生繽紛色彩、圖案與聲響。但儘管人們對煙火懷有深厚情感，未來它們或許不會永遠在夜空中綻放。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F769f%2Flive%2F8aa705d0-feba-11f1-b629-6b90790b66f4.jpg.webp&q=75"></div><p align="center"><em>夜晚的海灘上空，數十朵紅色、橘色、紫色、藍色及綠色煙火綻放，絢麗的色彩倒映在下方水面上。</em></p>
-
-圖像來源， Ras Al Khaimah Tourism Development Authority/Reuters
-
-你知道嗎？如果你在今年跨年夜觀賞煙火表演，其實就是在親眼見證元素週期表中的化學元素如何在頭頂上空發揮作用。
-
-煙火絢麗的色彩與形狀，來自經過精密控制的化學反應。不同的化學物質會在天空中產生不同效果。
-
-一般認為，煙火是中國人在1000多年前發明的。
-
-但究竟是什麼讓煙火如此耀眼？隨著外界愈來愈關注煙火對環境的影響，無人機表演等替代方案是否可能取而代之？
-
-煙火基本上是在紙製或紙板外殼內，同時進行大量化學反應。
-
-煙火內部裝有許多顆粒狀的火藥球，稱為「星體」（stars），它們會產生我們在天空中看到的各種效果。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8e73%2Flive%2F9eae9170-041d-11f2-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>煙火彈置於發射筒內的結構示意圖。電子點火裝置引燃發射藥，將煙火彈射向空中，同時點燃延時引信。當煙火彈升至最高點時，引信點燃爆炸藥，使稱為「星體」的彩色火藥顆粒燃燒並向外散開。</em></p>
-
-這些「星體」含有金屬及其鹽類，燃燒時會發出不同波長的光，因此我們能看到不同顏色。
-
-不過，煙火首先必須升上天空。為此，它需要燃料、提供氧氣的氧化劑，以及啟動反應的點火來源。
-
-英國克蘭菲爾德大學（Cranfield University）國防化學教授傑姬·阿哈萬（Prof Jackie Akhavan）在BBC播客節目《Curious Cases》中表示：「當你施加某種啟動因素，例如熱、光或火花，化學反應就會開始。」
-
-大多數煙火使用的燃料與氧化劑，都混合在火藥之中，也就是俗稱的黑火藥（black powder）。
-
-氧氣必須事先與燃料混合，因為化學反應發生得太快，無法及時從周圍空氣中取得足夠氧氣。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F264a%2Flive%2Fb8c43000-fe06-11f1-8035-77e944f4cbcf.jpg.webp&q=75"></div><p align="center"><em>一枚裝在長桿上的火箭式煙火被點燃後，向下噴出大量金色火花。背景可見屋頂，以及紫色夜空中其他正在綻放的煙火。</em></p>
-
-圖像加註文字， 火箭式煙火中的火藥燃燒時，產生的氣體向下噴出，推動火箭升上天空。
-
-在傳統火箭式煙火中，底部的引信會點燃內部火藥，燃燒時產生大量氣體。
-
-阿哈萬解釋：「氣體會被導向下方，因為火箭通常朝上，所以氣體向下噴出，產生強大的推力，讓火箭升上天空。」
-
-大型專業煙火表演則大多使用從發射筒射出的煙火彈，而非火箭式煙火。這些煙火彈能容納規模更大、設計更複雜的效果。
-
-無論採用哪種方式，煙火在高空爆炸都是另一個獨立步驟。
-
-煙火升空時，延時引信會持續燃燒。理想情況下，當煙火升至最高點時，引信會點燃中央少量的爆炸藥，進而引燃星體，並使其向外散開，形成我們從地面看到的圖案。
-
-藍色是最難製造的煙火顏色，因為它依賴銅化合物。如果溫度太高，藍色就會消失；如果溫度太低，則完全無法產生顏色。
-
-阿哈萬說：「如果你想要藍色，就必須稍微降低溫度。」
-
-白色則是透過讓鎂等金屬在極高溫下燃燒，直到發出白光。
-
-如果加入燃燒時會向下墜落的金屬薄片，就能製造出閃閃發亮的「瀑布」效果。
-
-阿哈萬說：「希望它們在落到地面之前就已經燃燒完畢，這就是我們的計畫。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6b1c%2Flive%2Fbde4d540-041d-11f2-b462-6bbda1ac84cb.png.webp&q=75"></div><p align="center"><em>圖表顯示不同金屬如何產生煙火的各種顏色：鍶產生紅色、鋇產生綠色、銅產生藍色、鈉產生黃色、鍶與銅產生紫色、鍶與鈉或鈣產生橘色，而鎂、鋁、鈦或鋯則產生銀色或白色。</em></p>
-
-煙火的圖案與形狀，取決於星體在煙火彈內部的排列方式。
-
-阿哈萬說：「你可能以為這一切都是魔法，但其實不是。」
-
-例如，如果星體在煙火彈內均勻排列成圓形，夜空中就會出現類似的圖案。
-
-她補充說：「如果排列成心形，綻放時就會呈現心形。」
-
-煙火爆炸後聽到的巨大聲響，則來自高溫氣體突然膨脹，在空氣中產生衝擊波。
-
-煙火公司 Titanium Fireworks 總監達里爾·弗萊明（Darryl Fleming）曾負責倫敦跨年煙火表演，以及2012年奧運與帕運典禮的煙火設計。
-
-對他而言，要設計一場令人驚嘆的煙火表演，最重要的是如何將所有元素組合起來。
-
-他說：「你已經掌握了所有這些工具，接下來就是為不同場合選擇最合適的效果。」
-
-然而，正是讓煙火如此壯觀的化學反應，也意味著它必須付出環境代價。
-
-今年印度教排燈節（Diwali）前夕，煙火使印度首都德里的空氣品質 惡化至十年來排燈節期間最差的水平 。
-
-英國伯明翰大學（University of Birmingham）研究人員指出，煙火中的化學反應可能在表演期間及結束後不久，增加空氣中的懸浮微粒濃度。
-
-研究人員表示，短期吸入這些微粒可能加劇氣喘及其他呼吸道疾病。
-
-這些微粒加上煙火釋放的氣體，也可能降低肺功能，並誘發心血管問題。
-
-兒童、老年人及原本患有疾病的人尤其容易受到影響。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9d36%2Flive%2Fed4d25e0-fdff-11f1-b16b-6d56b4275ee4.jpg.webp&q=75"></div><p align="center"><em>2026年11月10日，印度新德里印度門前，一家人沿著兩旁設有路燈的空曠道路行走，朝向遠方一座大型紀念建築前進。濃厚的灰色霧霾使建築物幾乎無法辨認。</em></p>
-
-圖像加註文字， 煙火可能加劇德里等城市的空氣污染。今年排燈節期間，德里的空氣品質進一步惡化。
-
-包括阿哈萬在內的研究人員，已致力開發產生較少煙霧的「更環保」替代方案。
-
-如今已有不含硫的火藥，可以減少二氧化硫排放。
-
-阿哈萬指出，二氧化硫「吸入人體並不是什麼好事」。
-
-但她也表示，煙火能變得多環保仍有其極限。
-
-為了產生紅色與綠色，製造商仍需要使用鍶、鋇及銅等金屬。
-
-她說：「你無法改變這些顏色所需的材料。」
-
-煙火爆炸產生的巨大聲響，也可能干擾野生動物。
-
-研究發現，包括馬在內的許多動物會出現負面反應，例如奔跑逃離；鳥類則可能出現飛行模式受到干擾的情況。
-
-製造商正嘗試開發聲音較小的煙火，例如使用更薄的紙張製作外殼，使煙火在較低壓力下就能爆開，從而降低爆炸聲響。
-
-但阿哈萬表示，要製造完全無聲的煙火是不可能的。
-
-不過，巴西製作公司 Flyworks Drone Show 的合夥人兼執行製作人塞爾吉奧·特瓦爾多夫斯基（Sérgio Twardowski）向BBC國際部表示，無人機表演的目標應是創造全新的體驗，而不是複製煙火表演。
-
-他說：「我們可以創造一幅影像，讓它停留在天空中，賦予它生命，再將它轉變成另一幅影像。」
-
-為迎接2026年，他的團隊使用1,250架無人機，在巴西科帕卡班納海灘（Copacabana）上空，營造出基督救世主像從海中升起的視覺效果。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F11a9%2Flive%2F290b1500-fe10-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>數百架發光無人機在海面上空排列成基督救世主像的形狀，海灘上聚集了大批觀眾。</em></p>
-
-圖像加註文字， 去年里約熱內盧跨年慶祝活動期間，Flyworks Drone Show使用1,250架無人機，在空中呈現這座城市著名的基督救世主像。
-
-圖像來源， Flyworks Drone Show
-
-無人機可以在空中形成肖像、文字、標誌，甚至是觀眾能直接朝天空掃描的有效二維碼（QR Code）。
-
-特瓦爾多夫斯基說：「長久以來，我們一直把慶祝活動的盛大程度與它製造的聲響大小聯繫在一起。無人機讓我們有機會挑戰這種關係。」
-
-完全使用LED無人機的表演，不會產生煙霧、燃燒微粒、碎片或爆炸。
-
-他指出：「煙火製造出來，就是為了在幾秒鐘內燃燒殆盡。」相比之下，同一批無人機可以重複用於數百場表演。
-
-他坦言：「無人機含有電池及電子零件，需要消耗能源，也會產生一些噪音。」
-
-特瓦爾多夫斯基預期，十年後，無人機將在許多慶祝活動中取代煙火，而煙火則會保留在部分文化及傳統活動中，同時也會出現更多結合兩者的混合式表演。
-
-他認為，最大的障礙是人們對煙火的情感與文化依戀。
-
-「傳統不會只是因為出現更有效率的技術就消失。只有當人們發現新的體驗，並能賦予它同樣的情感價值時，傳統才會改變。」
-
-「我相信，我們將看到新一代兒童在成長過程中，把新年的到來與天空中的影像及故事聯繫起來，就像過去幾代人把跨年慶祝與煙火聯繫在一起一樣。」
-
-標籤：Fireworks、New Year、無人機、Chemistry、Metal、科學天地、化學工業、娛樂、歷史
 
 
 ---
@@ -958,6 +852,152 @@ AI帶來產業發展機遇同時，也令資訊安全及技術監管成為新挑
 
 
 ---
+### 跨年煙火為何如此繽紛？揭開絢麗色彩背後的化學原理
+
+*2026-12-31 00:23｜凱薩琳·希斯伍德（Catherine Heathwood）*
+
+煙火透過精確控制時間的化學反應，產生繽紛色彩、圖案與聲響。但儘管人們對煙火懷有深厚情感，未來它們或許不會永遠在夜空中綻放。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F769f%2Flive%2F8aa705d0-feba-11f1-b629-6b90790b66f4.jpg.webp&q=75"></div><p align="center"><em>夜晚的海灘上空，數十朵紅色、橘色、紫色、藍色及綠色煙火綻放，絢麗的色彩倒映在下方水面上。</em></p>
+
+圖像來源， Ras Al Khaimah Tourism Development Authority/Reuters
+
+你知道嗎？如果你在今年跨年夜觀賞煙火表演，其實就是在親眼見證元素週期表中的化學元素如何在頭頂上空發揮作用。
+
+煙火絢麗的色彩與形狀，來自經過精密控制的化學反應。不同的化學物質會在天空中產生不同效果。
+
+一般認為，煙火是中國人在1000多年前發明的。
+
+但究竟是什麼讓煙火如此耀眼？隨著外界愈來愈關注煙火對環境的影響，無人機表演等替代方案是否可能取而代之？
+
+煙火基本上是在紙製或紙板外殼內，同時進行大量化學反應。
+
+煙火內部裝有許多顆粒狀的火藥球，稱為「星體」（stars），它們會產生我們在天空中看到的各種效果。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8e73%2Flive%2F9eae9170-041d-11f2-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>煙火彈置於發射筒內的結構示意圖。電子點火裝置引燃發射藥，將煙火彈射向空中，同時點燃延時引信。當煙火彈升至最高點時，引信點燃爆炸藥，使稱為「星體」的彩色火藥顆粒燃燒並向外散開。</em></p>
+
+這些「星體」含有金屬及其鹽類，燃燒時會發出不同波長的光，因此我們能看到不同顏色。
+
+不過，煙火首先必須升上天空。為此，它需要燃料、提供氧氣的氧化劑，以及啟動反應的點火來源。
+
+英國克蘭菲爾德大學（Cranfield University）國防化學教授傑姬·阿哈萬（Prof Jackie Akhavan）在BBC播客節目《Curious Cases》中表示：「當你施加某種啟動因素，例如熱、光或火花，化學反應就會開始。」
+
+大多數煙火使用的燃料與氧化劑，都混合在火藥之中，也就是俗稱的黑火藥（black powder）。
+
+氧氣必須事先與燃料混合，因為化學反應發生得太快，無法及時從周圍空氣中取得足夠氧氣。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F264a%2Flive%2Fb8c43000-fe06-11f1-8035-77e944f4cbcf.jpg.webp&q=75"></div><p align="center"><em>一枚裝在長桿上的火箭式煙火被點燃後，向下噴出大量金色火花。背景可見屋頂，以及紫色夜空中其他正在綻放的煙火。</em></p>
+
+圖像加註文字， 火箭式煙火中的火藥燃燒時，產生的氣體向下噴出，推動火箭升上天空。
+
+在傳統火箭式煙火中，底部的引信會點燃內部火藥，燃燒時產生大量氣體。
+
+阿哈萬解釋：「氣體會被導向下方，因為火箭通常朝上，所以氣體向下噴出，產生強大的推力，讓火箭升上天空。」
+
+大型專業煙火表演則大多使用從發射筒射出的煙火彈，而非火箭式煙火。這些煙火彈能容納規模更大、設計更複雜的效果。
+
+無論採用哪種方式，煙火在高空爆炸都是另一個獨立步驟。
+
+煙火升空時，延時引信會持續燃燒。理想情況下，當煙火升至最高點時，引信會點燃中央少量的爆炸藥，進而引燃星體，並使其向外散開，形成我們從地面看到的圖案。
+
+藍色是最難製造的煙火顏色，因為它依賴銅化合物。如果溫度太高，藍色就會消失；如果溫度太低，則完全無法產生顏色。
+
+阿哈萬說：「如果你想要藍色，就必須稍微降低溫度。」
+
+白色則是透過讓鎂等金屬在極高溫下燃燒，直到發出白光。
+
+如果加入燃燒時會向下墜落的金屬薄片，就能製造出閃閃發亮的「瀑布」效果。
+
+阿哈萬說：「希望它們在落到地面之前就已經燃燒完畢，這就是我們的計畫。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6b1c%2Flive%2Fbde4d540-041d-11f2-b462-6bbda1ac84cb.png.webp&q=75"></div><p align="center"><em>圖表顯示不同金屬如何產生煙火的各種顏色：鍶產生紅色、鋇產生綠色、銅產生藍色、鈉產生黃色、鍶與銅產生紫色、鍶與鈉或鈣產生橘色，而鎂、鋁、鈦或鋯則產生銀色或白色。</em></p>
+
+煙火的圖案與形狀，取決於星體在煙火彈內部的排列方式。
+
+阿哈萬說：「你可能以為這一切都是魔法，但其實不是。」
+
+例如，如果星體在煙火彈內均勻排列成圓形，夜空中就會出現類似的圖案。
+
+她補充說：「如果排列成心形，綻放時就會呈現心形。」
+
+煙火爆炸後聽到的巨大聲響，則來自高溫氣體突然膨脹，在空氣中產生衝擊波。
+
+煙火公司 Titanium Fireworks 總監達里爾·弗萊明（Darryl Fleming）曾負責倫敦跨年煙火表演，以及2012年奧運與帕運典禮的煙火設計。
+
+對他而言，要設計一場令人驚嘆的煙火表演，最重要的是如何將所有元素組合起來。
+
+他說：「你已經掌握了所有這些工具，接下來就是為不同場合選擇最合適的效果。」
+
+然而，正是讓煙火如此壯觀的化學反應，也意味著它必須付出環境代價。
+
+今年印度教排燈節（Diwali）前夕，煙火使印度首都德里的空氣品質 惡化至十年來排燈節期間最差的水平 。
+
+英國伯明翰大學（University of Birmingham）研究人員指出，煙火中的化學反應可能在表演期間及結束後不久，增加空氣中的懸浮微粒濃度。
+
+研究人員表示，短期吸入這些微粒可能加劇氣喘及其他呼吸道疾病。
+
+這些微粒加上煙火釋放的氣體，也可能降低肺功能，並誘發心血管問題。
+
+兒童、老年人及原本患有疾病的人尤其容易受到影響。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9d36%2Flive%2Fed4d25e0-fdff-11f1-b16b-6d56b4275ee4.jpg.webp&q=75"></div><p align="center"><em>2026年11月10日，印度新德里印度門前，一家人沿著兩旁設有路燈的空曠道路行走，朝向遠方一座大型紀念建築前進。濃厚的灰色霧霾使建築物幾乎無法辨認。</em></p>
+
+圖像加註文字， 煙火可能加劇德里等城市的空氣污染。今年排燈節期間，德里的空氣品質進一步惡化。
+
+包括阿哈萬在內的研究人員，已致力開發產生較少煙霧的「更環保」替代方案。
+
+如今已有不含硫的火藥，可以減少二氧化硫排放。
+
+阿哈萬指出，二氧化硫「吸入人體並不是什麼好事」。
+
+但她也表示，煙火能變得多環保仍有其極限。
+
+為了產生紅色與綠色，製造商仍需要使用鍶、鋇及銅等金屬。
+
+她說：「你無法改變這些顏色所需的材料。」
+
+煙火爆炸產生的巨大聲響，也可能干擾野生動物。
+
+研究發現，包括馬在內的許多動物會出現負面反應，例如奔跑逃離；鳥類則可能出現飛行模式受到干擾的情況。
+
+製造商正嘗試開發聲音較小的煙火，例如使用更薄的紙張製作外殼，使煙火在較低壓力下就能爆開，從而降低爆炸聲響。
+
+但阿哈萬表示，要製造完全無聲的煙火是不可能的。
+
+不過，巴西製作公司 Flyworks Drone Show 的合夥人兼執行製作人塞爾吉奧·特瓦爾多夫斯基（Sérgio Twardowski）向BBC國際部表示，無人機表演的目標應是創造全新的體驗，而不是複製煙火表演。
+
+他說：「我們可以創造一幅影像，讓它停留在天空中，賦予它生命，再將它轉變成另一幅影像。」
+
+為迎接2026年，他的團隊使用1,250架無人機，在巴西科帕卡班納海灘（Copacabana）上空，營造出基督救世主像從海中升起的視覺效果。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F11a9%2Flive%2F290b1500-fe10-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>數百架發光無人機在海面上空排列成基督救世主像的形狀，海灘上聚集了大批觀眾。</em></p>
+
+圖像加註文字， 去年里約熱內盧跨年慶祝活動期間，Flyworks Drone Show使用1,250架無人機，在空中呈現這座城市著名的基督救世主像。
+
+圖像來源， Flyworks Drone Show
+
+無人機可以在空中形成肖像、文字、標誌，甚至是觀眾能直接朝天空掃描的有效二維碼（QR Code）。
+
+特瓦爾多夫斯基說：「長久以來，我們一直把慶祝活動的盛大程度與它製造的聲響大小聯繫在一起。無人機讓我們有機會挑戰這種關係。」
+
+完全使用LED無人機的表演，不會產生煙霧、燃燒微粒、碎片或爆炸。
+
+他指出：「煙火製造出來，就是為了在幾秒鐘內燃燒殆盡。」相比之下，同一批無人機可以重複用於數百場表演。
+
+他坦言：「無人機含有電池及電子零件，需要消耗能源，也會產生一些噪音。」
+
+特瓦爾多夫斯基預期，十年後，無人機將在許多慶祝活動中取代煙火，而煙火則會保留在部分文化及傳統活動中，同時也會出現更多結合兩者的混合式表演。
+
+他認為，最大的障礙是人們對煙火的情感與文化依戀。
+
+「傳統不會只是因為出現更有效率的技術就消失。只有當人們發現新的體驗，並能賦予它同樣的情感價值時，傳統才會改變。」
+
+「我相信，我們將看到新一代兒童在成長過程中，把新年的到來與天空中的影像及故事聯繫起來，就像過去幾代人把跨年慶祝與煙火聯繫在一起一樣。」
+
+標籤：Fireworks、New Year、無人機、Chemistry、Metal、科學天地、化學工業、娛樂、歷史
+
+
+---
 ### 美國轟炸古巴如何影響中國在拉美戰略部署？
 
 *2026-12-30 00:24｜更新：2026-12-30 01:53｜鄭佩珊*
@@ -1269,94 +1309,6 @@ BBC訪問了來自美國各地的多名民眾，了解他們對這次行動的�
 我認為這是一個雄心勃勃的目標，需要政府各部門通力合作。因此，如果把國會排除在這項行動之外，要達成目標將非常困難。
 
 標籤：美國、古巴、唐納德·川普（唐納德·特朗普）、軍事、拉丁美洲、言論自由
-
-
----
-### 中俄在聯合國譴責美國空襲古巴，美方為行動辯護
-
-*2026-12-30 04:14｜亨利·摩爾（Henry Moore）*
-
-俄羅斯和中國代表均譴責美國對古巴的襲擊；聯合國秘書長古特雷斯（António Guterres）指美國違反國際法。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pwjywl.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 聯合國秘書長安東尼奧·古特雷斯（Antonio Guterres）表示，美國對古巴的攻擊違反了國際法 （英語影片）</em></p>
-
-美國在聯合國遭多國代表猛烈批評、各方敦促美方暫停進一步空襲古巴後，堅稱古巴構成「日益加劇的進攻性軍事威脅」。
-
-俄羅斯在聯合國安理會緊急會議上表示，美國周一對哈瓦那（Havana；夏灣拿）一座造船廠發動的襲擊「完全沒有根據，並且違反國際法」，並強調有關行動「沒有任何正當理由」。
-
-中國亦譴責這次襲擊，表示支持古巴維護獨立自主。
-
-但美國常駐聯合國大使邁克·華爾茲（Mike Waltz，沃爾茲、沃爾茨）表示，空襲旨在保護美國領土及國際航道，美方不會容許古巴「就在我們海岸附近」研發「單程自殺式無人機」。
-
-周一，美國總統特朗普（Donald Trump；川普）宣布，美軍對哈瓦那一座造船廠發動「精準打擊」，指控古巴在該處「秘密製造、研發及測試」可能威脅美國及其利益的武器。
-
-華爾茲在安理會發言時重申這些指控，但沒有提出任何新證據。他表示，古巴正發展生產無人機所需的「關鍵基礎設施」，而這些無人機有能力攻擊佛羅里達州及商業航道。
-
-華爾茲說：「完全沒有理由就在我們海岸附近研發一整批單程自殺式攻擊無人機。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1e62%2Flive%2F4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>美國常駐聯合國代表邁克·華爾茲在安理會一場旨在討論美國近期對古巴發動攻擊的會議上發言。他手中拿著一張圖表，上面標示了古巴與佛羅里達州之間的距離，並以醒目的紅色大字寫著「相距 90 英里」。</em></p>
-
-圖像加註文字， 美國常駐聯合國代表邁克·華爾茲將古巴定性為「失敗國家」。
-
-「我們不會容忍就在我們海岸附近出現具備軍事進攻能力的（軍事設施）。」
-
-這名美國代表接着呼籲古巴人民「要求獲得自由選擇自己領導人的權利」，並享有與加勒比海其他國家人民同等的自由。
-
-他補充說：「古巴人民理應享有與今天在場所有國家人民同等的自由。」
-
-特朗普其後暗示，伊朗可能曾協助古巴研發武器。
-
-他說：「這些武器威力非常強大。其中一些採用較舊的技術，但威力依然十分強大。另一些則採用新技術，我們正在調查這些技術的來源。可能來自伊朗。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4b02%2Flive%2F0c53f260-03ec-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>美國總統特朗普在棕櫚灘的海湖莊園（Mar-a-Lago）主持「美洲之盾」峰會。</em></p>
-
-美國總統亦表示，國務卿馬可·盧比奧（Marco Rubio， 魯比奧）正與古巴方面的人士進行「非常良好的會談」，並補充說，盧比奧「每天、甚至每小時都在與他們交談」。
-
-特朗普在一場拉丁美洲領導人晚宴上表示：「我們希望看到一個自由的古巴。」出席晚宴的領導人均來自美國主導的「美洲之盾」（Shield of the Americas）聯盟成員國。
-
-古巴常駐聯合國代表埃內斯托·索韋龍·古斯曼（Ernesto Soberón Guzmán）周二在聯合國會議上回應時，形容古巴是一個「與美國為鄰、愛好和平的小國，對美國或任何其他國家都不構成任何形式的威脅」。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5df6%2Flive%2F15ecde60-0426-11f2-b462-6bbda1ac84cb.png.webp&q=75"></div><p align="center"><em>古巴哈瓦那地圖，標示哈瓦那港，以及位於市中心的古巴國會大廈與中央火車站，附圖則顯示了哈瓦那在古巴西北海岸的地理位置</em></p>
-
-他表示，古巴「譴責並反對」美國「完全非法」、無端發動的軍事侵略，並指有關行動「極其嚴重地違反國際法」。
-
-古斯曼接着形容美國為襲擊提出的理由「完全是誹謗和謊言」，並重申古巴沒有研發用於攻擊美國的進攻性武器。
-
-俄羅斯和中國代表均強烈譴責周一的襲擊，聯合國秘書長古特雷斯（António Guterres）亦持相同立場。
-
-俄羅斯常駐聯合國代表瓦西里·涅本茲雅（Vassily Nebenzia；涅邊賈）表示，美國的空襲「沒有任何正當理由」。他補充說，特朗普政府「未能」證明古巴存在研發武器威脅美國的計劃，這一點「很能說明問題」。
-
-會議結束後，烏克蘭總統澤連斯基（Volodymyr Zelensky）表示，俄羅斯一方面持續全面入侵烏克蘭，另一方面卻譴責美國的襲擊，這種做法「虛偽……而且簡直愚蠢」。
-
-中國常駐聯合國代表傅聰在會上表示，周一的空襲發生後，國際社會「不禁要問」，是誰在破壞國際和地區和平，又是誰在「肆意」侵犯他國主權。
-
-聯合國秘書長古特雷斯表示，美國對古巴的空襲「違反國際法」，並形容這次襲擊是一次「危險的局勢升級」。
-
-他在應俄羅斯和中國要求召開的會議上表示：「《聯合國憲章》十分明確，禁止以武力威脅或使用武力侵犯任何國家的領土完整或政治獨立。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fde1f%2Flive%2F50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg.webp&q=75"></div><p align="center"><em>在美軍發動攻擊後，一群男子在被稱為「哈瓦那造船廠」的軍工複合體（EMI）瓦礫堆中搜尋。</em></p>
-
-圖像來源， AFP via Getty Images
-
-在周二的聯合國會議以外，法國總統馬克龍（Emmanuel Macron）表示，這次襲擊「違反國際法」。
-
-德國政府則表示，尚未收到「足夠資訊顯示，這次軍事干預符合國際法」。
-
-英國首相貝安德（Andy Burnham）周二在社交媒體發文表示，英國「未有看到足以支持美國對古巴採取行動的證據，因此無法支持有關行動」。
-
-貝安德表示，政府正「集中推動局勢降溫及外交斡旋」，並「與美國及合作夥伴保持聯繫」。
-
-周二較早時，英國外交大臣文立彬（Ed Miliband）向傳媒表示，政府未有看到任何證據足以「從國際法角度為這次軍事行動提供正當理由」，因此無法支持有關空襲。
-
-他補充說，「古巴的問題無法透過軍事手段解決」，並呼籲各方「緩和局勢、展開外交斡旋及對話」。
-
-當被追問有關美國周一違反國際法的指控時，特朗普表示，他「未有看到」相關說法。
-
-但古巴總統米格爾·迪亞斯-卡內爾（Miguel Díaz-Canel）形容這次襲擊「完全沒有正當理由」，並表示「美國政府使用的藉口完全是誹謗和謊言」。
-
-他補充說：「古巴既沒有購買，也沒有研發用於攻擊美國領土的進攻性武器，未來亦不會這樣做。」
-
-標籤：古巴、美國、US–Cuba relations、唐納德·川普（唐納德·特朗普）、聯合國、軍事
 
 
 ---

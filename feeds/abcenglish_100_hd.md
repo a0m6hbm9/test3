@@ -1,3 +1,23 @@
+### Injured Aussie pair 'touch and go' to face Black Caps in SCG series finale
+
+*2026-12-31 02:20*
+
+Australia may make two changes for the fourth and final Test against New Zealand, with Mitchell Starc and Matt Renshaw needing to prove their fitness if they are to return.
+
+標籤：Cricket、Sport
+
+
+---
+### Uber driver charged with sexually assaulting customer
+
+*2026-12-31 01:54｜Madeleine Rojahn and Caitlin Maloney*
+
+Police say the woman alleged she was using a rideshare service when the driver took her to a remote location and assaulted her.
+
+標籤：Courts
+
+
+---
 ### Woolworths reveals $1 billion cost of cyber attack
 
 *2026-12-31 01:39｜Scout Wallen*
@@ -110,7 +130,7 @@ The food trends that won over algorithms in the past 12 months.
 
 *2026-12-30 22:46｜Matthew Ward Agius*
 
-South Australian Police have returned to search the MotoGP circuit construction site after a veterinarian was charged with multiple offences including attempted arson.
+Police returned to search the Adelaide MotoGP circuit construction site after a veterinarian was charged with multiple offences including attempted arson, but say "no further evidence" was found.
 
 標籤：Police
 
@@ -223,23 +243,3 @@ Detectives charge a man and a woman from Pakenham with multiple offences followi
 How three women's heritage shaped their shopkeeping in regional New South Wales.
 
 標籤：Community and Society、Community and Cultural Events、Regional Communities、Migration Policy、History
-
-
----
-### Thunder pull off breathtaking catch in massive BBL win over Scorchers
-
-*2026-12-30 20:02*
-
-Tanveer Sangha's remarkable catch is among the highlights of the Sydney Thunder's 83-run victory over the Scorchers in Perth last night.
-
-標籤：Twenty20、Cricket、Sport
-
-
----
-### Athlete's diagnosis prompts study on 'heartbreaking' under-fuelling condition
-
-*2026-12-30 19:40｜Tahlia Roy*
-
-Experts say the chronic under-fuelling condition impacts sporty teenagers and recreational athletes, not just elite competitors.
-
-標籤：Women's Health、Triathlon

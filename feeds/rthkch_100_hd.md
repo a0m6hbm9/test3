@@ -1,8 +1,64 @@
+### 【重溫】2026年12月31日《社評摘要》
+
+*2026-12-31 10:03*
+
+匯集各大報章社論及評論精華，多角度呈現各方觀點。
+
+
+---
+### 【重溫】2026年12月31日《報章摘要》
+
+*2026-12-31 10:03*
+
+每日搜羅本港主要報章要聞，緊貼社會動態。
+
+
+---
+### 內地12月官方製造業景氣略有回升
+
+*2026-12-31 09:56*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883486_1_20261231095641.jpg?w=1200&ssl=1&quality=75"></div>
+
+內地12月製造業PMI廿至49.5，近3個月新高，反映景氣水平略有回升。（新華社資料圖片）
+
+國家統計局聯同物流與採購聯合會公布，內地12月製造業採購經理指數（PMI）為49.5，較11月升0.1，為近3個月新高，反映景氣水平略有回升。 大型企業PMI升至50.8，按月升1.2；中、小型企業PMI分別跌至48.1和47，跌1.7和0.8。 期內，生產指數升至51.2，升0.7，反映製造業生產保持擴張。新訂單指數跌0.1，跌至49.3；原材料庫存指數跌0.2，跌至47.6；從業人員指數跌0.1，跌至至48.2。 至於非製造業商務活動指數升0.3，升至50。綜合PMI產出指數升0.4，升至50.4，反映整體企業生產經營活動較上月擴張。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fnews_feature_images%2Fnews_feature_330_20230811123134.jpg&q=75"></div><p align="center"><em>透視中國經濟</em></p>
+
+內地首3季經濟按年增長4.6%，第3季按年增長4....
+
+
+---
+### 除夕多項跨年活動　港鐵多條路線通宵行駛巴士加強服務
+
+*2026-12-31 09:55*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883485_1_20261231101000.jpg?w=1200&ssl=1&quality=75"></div>
+
+除夕有多項跨年活動，港鐵多條路線通宵行駛，巴士亦會加強服務。（港台圖片）
+
+運輸署總運輸主任曾以揚表示，今日除夕有多項大型跨年活動，中環及西九等地區陸續有封路安排，預計晚上有關地點的交通及人流都會多，呼籲市民和旅客盡量使用公共交通工具。 曾以揚在本台節目《千禧年代》說，為配合活動在凌晨時份完結，港鐵多條路線通宵行駛，加密班次，巴士加強服務。當局又預計不少旅客會返回內地，凌晨1至2時會是出境高峰，為疏導人潮，特區政府已與廣東省政府達成共識，延長部分口岸通關時間，其中羅湖延至凌晨3時，深圳灣會24小時通關。他又提醒公眾不要乘搭「白牌車」。 曾以揚指出，皇崗口岸之前曾出現交通擠塞，今次會有相應處理，包括只有持皇崗口岸禁區紙的車輛才可用這個口岸，可起到一定分流作用。深圳灣亦可分流旅客，皇崗口岸的壓力會相應較低，署方會與警方等部門合作，公共交通優先通行。 香港非專利巴士聯會主席兼跨境快線副總經理蔡順基在同一節目說，今晚會加密班次疏導過關人流，在西九龍等地點加設上車點，方便看完跨年煙花匯演的旅客離開，亦會加派人手協助。
+
+
+---
+### 人行開展9935億元人民幣隔夜逆回購　創1個月最大規模
+
+*2026-12-31 09:52*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883484_1_20261231094319.jpg?w=1200&ssl=1&quality=75"></div>
+
+人行公開市場開展9935億元人民幣隔夜逆回購操作，創1個月最大規模。（港台圖片）
+
+人民銀行公開市場開展9935億元人民幣隔夜逆回購操作，利率維持於1.25厘，創12月1日以來最大單日逆回購規模。 對沖到期量後，單日淨投放7820億元，本周累計淨投放7755億元。
+
+
+---
 ### 內地股市初段變動不大
 
 *2026-12-31 09:36*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883483_1_20261231093701.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883483_1_20261231093701.jpg?w=1200&ssl=1&quality=75"></div>
 
 上證綜合指數較早時報3585點，升2點，升幅0.06%。（港台圖片）
 
@@ -14,7 +70,7 @@
 
 *2026-12-31 09:27*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883482_1_20261231092533.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883482_1_20261231092533.jpg?w=1200&ssl=1&quality=75"></div>
 
 港股除夕半日市，恒生指數競價時段報22573點，跌150點，跌幅0.66%。（港台圖片）
 
@@ -26,7 +82,7 @@
 
 *2026-12-31 09:22*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883481_1_20261231092117.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883481_1_20261231092117.jpg?w=1200&ssl=1&quality=75"></div>
 
 人民幣中間價報6.6988兌1美元，再創近4年半高位。（港台圖片）
 
@@ -38,7 +94,7 @@
 
 *2026-12-31 09:20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883479_1_20261231090845.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883479_1_20261231090845.jpg?w=1200&ssl=1&quality=75"></div>
 
 台灣加權指數較早時報38550點，跌525點，跌幅1.35%。（港台圖片）
 
@@ -50,7 +106,7 @@
 
 *2026-12-31 09:09*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883480_1_20261231093930.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883480_1_20261231093930.jpg?w=1200&ssl=1&quality=75"></div>
 
 通報說如果烏克蘭違反停火規定，俄羅斯武裝力量將予以迴應。（法新社資料圖片）
 
@@ -62,7 +118,7 @@
 
 *2026-12-31 09:04*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883475_1_20261231084202.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883475_1_20261231084202.jpg?w=1200&ssl=1&quality=75"></div>
 
 韓國12月CPI按年升2.9%，按月升0.4%，兩者都高過市場預期。（法新社資料圖片）
 
@@ -74,7 +130,7 @@
 
 *2026-12-31 08:18*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883474_1_20261231082733.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883474_1_20261231082733.jpg?w=1200&ssl=1&quality=75"></div>
 
 古特雷斯向殉職的聯合國人員敬獻花圈後，發表簡短講話。（法新社）
 
@@ -86,7 +142,7 @@
 
 *2026-12-31 08:16*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883473_2_20261231084325.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883473_2_20261231084325.jpg?w=1200&ssl=1&quality=75"></div>
 
 有學者提醒，外置充電器正常使用壽命一般約五年，一旦發現充電器發出異味或異常發熱，便應立即停用，並按安全指引妥善處理或回收。 理工大學建築環境及能源工程學系助理教授袁震然提醒，充電器放入手袋時要確保減少與硬物碰撞，應盡量避免充電器與化妝盒或硬身水樽等放在一起。褲袋如果有硬幣、鎖匙等金屬，亦不建議放在褲袋內以外置充電器充電。 根據環保署指引，表面沒有發脹或爆開的外置充電器，可以帶到「綠在區區」回收，必須用絕緣膠紙將充電口封上。 「綠在黃大仙」高級經理溫美琼表示，已經發脹的外置充電器，電池內部可能因老化、過度使用或受損而積聚化學氣體，隔膜亦有機會受損，市民切勿直接把發脹外置充電器，投入一般垃圾桶或回收箱，因這類電池狀態極不穩定，只要受到輕微擠壓、碰撞或高溫影響，便可能引致短路、自燃、甚至爆炸。 她提醒，已經發脹的外置充電器在丟棄前，包括須先用絕緣膠紙封好金屬連接口，最後將它放入膠袋並封好袋口，以確保棄置期間不會接觸水氣，或與其他物品碰撞引起短路，之後可當普通垃圾棄置。 立法會議員植潔鈴相信，很多市民不清楚正確棄置外置充電器的做法，透露自己家中存放不少舊外置充電器，不知如何丟棄，認為政府需要在宣傳教育方面做得更多。
 
@@ -96,7 +152,7 @@
 
 *2026-12-31 08:12*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883472_1_20261231081140.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883472_1_20261231081140.jpg?w=1200&ssl=1&quality=75"></div>
 
 日本和韓國股市假期休市。（法新社資料圖片）
 
@@ -106,7 +162,7 @@
 
 *2026-12-31 07:35*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883471_1_20261231074351.jpg&q=75"></div><p align="center"><em>拉舒福特為曼聯建功。（路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883471_1_20261231074351.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>拉舒福特為曼聯建功。（路透社）</em></p>
 
 英超比賽，曼聯主場兩球淨勝新特蘭。開波後兩分鐘拉舒福特先開紀錄，曼聯領先一球完半場。他在67分鐘送出助攻，造就般奴費南迪斯破網，紅魔最終贏2:0。 阿仙奴作客2:1反勝富咸。利物浦作客5:2反勝阿士東維拉。車路士4:0大勝葉士域治。卡些度在37分鐘先拔頭籌，到50分鐘個人再下一城，隊友摩根羅渣士在78分鐘將分差擴大到三球，祖奧柏度在83分鐘埋齋。 高雲地利在下半場約一半時間踢少一人的情況下，1:3不敵作客的賓福特。般尼茅夫亦作客取勝，2:0擊敗水晶宮。紐卡素主場與諾定咸森林踢成2:2平手。
 
@@ -116,7 +172,7 @@
 
 *2026-12-31 06:53*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883467_1_20261231065203.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883467_1_20261231065203.jpg?w=1200&ssl=1&quality=75"></div>
 
 友邦和滙控的ADR較本港收市跌近1%或以上。（港台圖片）
 
@@ -128,7 +184,7 @@
 
 *2026-12-31 06:50*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883466_1_20261231064956.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883466_1_20261231064956.jpg?w=1200&ssl=1&quality=75"></div>
 
 現貨金在每盎司3500美元以上徘徊，較早時報3521.59美元，跌幅近0.6%。（法新社資料圖片）
 
@@ -140,7 +196,7 @@
 
 *2026-12-31 06:20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883462_1_20261231061943.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883462_1_20261231061943.jpg?w=1200&ssl=1&quality=75"></div>
 
 英美期油價格收市跌近3%或以上。（法新社資料圖片）
 
@@ -152,7 +208,7 @@
 
 *2026-12-31 06:15*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883461_1_20261231061435.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883461_1_20261231061435.jpg?w=1200&ssl=1&quality=75"></div>
 
 美元指數一度突破107水平，高見107.02，在紐約尾市報106.98，升幅近0.2%。（法新社資料圖片）
 
@@ -164,7 +220,7 @@
 
 *2026-12-31 05:55*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883460_1_20261231055255.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883460_1_20261231055255.jpg?w=1200&ssl=1&quality=75"></div>
 
 道瓊斯指數最多曾跌約600點，收市報49962點，跌493點，跌幅近1%。（法新社資料圖片）
 
@@ -200,7 +256,7 @@
 
 *2026-12-31 05:07*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883457_1_20261231042428.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883457_1_20261231042428.jpg?w=1200&ssl=1&quality=75"></div>
 
 美國延長古巴部分空域的飛行限制，至東岸時間2027年1月1日下午、即本港時間1月2日凌晨。（路透社資料圖片）
 
@@ -1111,59 +1167,3 @@ OpenAI發言人回應指，有關消息純屬揣測，強調工程是因應保�
 *2026-12-30 10:16*
 
 匯集各大報章社論及評論精華，多角度呈現各方觀點。
-
-
----
-### 【重溫】2026年12月30日《報章摘要》
-
-*2026-12-30 10:16*
-
-每日搜羅本港主要報章要聞，緊貼社會動態。
-
-
----
-### 習近平明晚7時發表2027年新年賀詞
-
-*2026-12-30 10:11*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883356_1_20261230101145.jpg&q=75"></div>
-
-習近平將於明晚7時發表2027年新年賀詞。(路透社資料圖片)
-
-國家主席習近平將於明晚7時，透過中央廣播電視總台和互聯網，發表2027年新年賀詞。
-
-
----
-### 周思傑批評芙蓉泌村業主或僱主聘用「黑工」進行工程
-
-*2026-12-30 10:09*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883355_2_20261230105608.jpg&q=75"></div>
-
-周思傑稱從村民口中得知，近兩年不時有工程車出入及運送建築材料。（港台圖片）
-
-飛鵝山芙蓉泌村一幅私人斜坡日前倒塌，一名50歲懷疑非法勞工死亡。香港建造業總工會理事長周思傑表示，工會對事故造成人命傷亡感遺憾及可惜。 周思傑在本台節目《千禧年代》表示，斜坡工程過往較少聽到有「黑工」，他說，從事維修斜坡、護土牆的工人，除了要完成建造業最基本的培訓，持有俗稱「平安卡」的「建造業安全訓練證明書」外，在《建造業工人註冊條例》中，亦要具備相關工藝技能，譬如高空安全訓練；而斜坡、護土牆很多時涉及操作重型機器，甚至鑽孔、岩土勘探、灌漿等比較大型的斜坡鞏固工程，亦需具備相關專業證書。 周思傑表示，昨日曾到事故現場視察，當時現場未解封，但從村民口中得知，近兩年不時有工程車出入及運送建築材料，估計除了斜坡工程，亦有進行其他工程。他批評業主或僱主聘用「黑工」進行工程，是毫無安全質量監督保障可言，建議政府加強宣傳，教育業主不可聘用「黑工」。
-
-
----
-### 特朗普稱魯比奧正與古巴代表談判　華府保留所有選項
-
-*2026-12-30 10:08*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883354_1_20261230100816.jpg&q=75"></div>
-
-特朗普在佛羅里達州海湖莊園接待一班拉丁美洲領導人。（路透社）
-
-美國總統特朗普表示，國務卿魯比奧正與古巴代表談判，進展非常順利。 特朗普在佛羅里達州海湖莊園接待一班拉丁美洲領導人時說，魯比奧向古巴方面提出了美方的條件，他一直與古巴方面溝通，每日甚至每小時都在談，華府保留所有選項，會採取一切必要措施。 特朗普未有透露魯比奧與誰人談判，亦未說明美方的條件是什麼。但《紐約時報》報道，魯比奧曾經與古巴前領導人勞爾的孫、吉列爾莫交談。 另外，特朗普堅稱古巴在首都哈瓦那的造船廠，製造了威力強大的武器，其中一些屬於新技術，正調查來源，有可能來自伊朗。 倫敦國王學院的研究員兼無人機專家卡倫伯恩向法新社表示，這些設備看起來屬於相當小型、技術層次較為初階的無人飛行載具，但仍有可能造成相當嚴重的後果。
-
-
----
-### 卜國明稱鑿山坡填土工程須聘專業人士評估　芙蓉泌村事件嚴重違規
-
-*2026-12-30 09:40*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883353_1_20261230102105.jpg&q=75"></div>
-
-飛鵝山芙蓉泌村一幅私人斜坡日前倒塌。（港台圖片）
-
-飛鵝山芙蓉泌村一幅私人斜坡前日倒塌，一名50歲懷疑非法勞工死亡。屋宇署表示，有關工程進行前並未按《建築物條例》獲署方批准圖則及同意，屬於違例斜坡工程。工程界立法會議員卜國明表示，涉及開鑿山坡或填土工程，一般須先聘請註冊岩土工程師等專業人士評估，否則斜坡塌陷可能影響物業之外，亦有機會影響周邊道路使用者及鄰居的生命財產。 卜國明在本台節目《千禧年代》表示，對意外深表關注及難過，形容事件屬多重嚴重違規，包括涉嫌違例進行高風險斜坡工程、欠缺足夠的職業安全措施、懷疑聘用非法勞工，指有人挺而走險及愚蠢。他指出，若工程未經專業人士評估及計算就開工，容易忽略土質的承受能力、岩土特性、地下水流向及周邊馬路負載情況等，而施工時亦須由適當合資格人士監督，提醒工人如何進行工程及相關做防護措施，否則若斜坡底被過度開挖，會破壞原有平衡，當斜度達70或80度、下雨等會容易導致斜坡倒塌或滑坡。 卜國明強調非法僭建或開鑿山坡屬違例，有機會負上刑事及民事責任，業主開展工程前亦應該先了解工人是否「黑工」。他建議政府考慮更積極善用科技協助監察，以高解像衛星影像圖片作分析，配合無人機及人工智能影像識別技術，若發現有地方的樹木被大幅砍伐或突然有大量泥土堆積，可以鎖定作深入調查。

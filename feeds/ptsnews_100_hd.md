@@ -1,3 +1,71 @@
+### 時報廣場水晶球測試完成 紐約跨年警方高規格維安戒備
+
+*2026-12-31 08:16｜更新：2026-12-31 09:23｜鍾建剛*
+
+美國紐約時報廣場，30日順利完成跨年水晶球升降測試，預估跨年夜將湧入百萬人潮；面對近期伊朗與古巴等國際局勢升溫，紐約警方已啟動高規格維安戒備，出動數千名警力與反無人機團隊嚴防突發狀況。不過美國東岸與西岸，近來接連遭冬季風暴與暴風雪夾擊，也讓跨年假期的陸空交通面臨衝擊。
+
+在測試的倒數聲中，紐約時報廣場1號大樓頂端的巨型水晶球緩緩升起再降下，30日順利完成跨年前的最後測試。今年的水晶球鑲嵌5千280片水晶，主打「無限的愛、友誼與冒險」三大主題；主辦單位前一天也完成彩紙試灑，跨年夜將降下3000磅，夾雜18萬個心願的彩色紙花，迎接2027年到來。
+
+時報廣場聯盟資深副總裁溫克勒表示，「100多年來，人們一直都有。人們一直都在新年夜來到時報廣場，不只紐約市民，還有來自全國各地，當然還有世界各地。他們都是為了這個你們現在看到的，就在我身後的水晶球而來。」
+
+預估跨年夜將有高達100萬人湧入時報廣場，紐約市長與警察局長30日共同說明維安部署。儘管目前沒有接獲具體威脅情資，但考量近期伊朗與古巴局勢緊張，警方仍出動數千名警力與防爆小組、重裝特勤與反無人機團隊，並增派大型垃圾車強化外圍防線。
+
+紐約市警察局長提許指出，「我無法具體指出有什麼改變，是由於古巴所發生的事情。不過我可以說，在襲擊古巴之前，針對時報廣場跨年活動，我們就已經制定非常完善的安全與反恐計畫。」
+
+在歡度假期的同時，全美也面臨極端天氣考驗。近來強烈冬季風暴與暴風雪接連夾擊美國東、西岸，美東遭遇強降雨、降雪，與破壞性強風，造成多地道路封閉、停電與交通大亂；美西的加州同樣遭受風暴重創，導致舊金山機場超過700架次航班受影響，洛杉磯更宣布取消跨年活動。
+
+
+---
+### 俄烏配合跨年停火換戰俘各350人 美俄領袖通話準備重啟和談
+
+*2026-12-31 08:45｜靳元慶*
+
+迎接新年本來是一件開心的事，但俄烏戰火已持續將近五年，新年的短暫停火，卻是烏克蘭人民最卑微的新年願望。48小時停火，已經在台灣時間31日凌晨5時01分正式生效，但在生效前數小時，俄烏依舊壓線猛攻，雙方30日發動致命飛彈與無人機攻勢，造成兩國至少16人死亡；同一天兩國也在白俄羅斯邊境，順利完成第三波大規模換俘，各自釋放350名戰俘。
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306508/conversions/CW1AxYZzAUOIersWYgJxV8oJtqcWQ9T6v2YGh2iG-cover_lg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>（圖／ 美聯社）</em></p>
+
+30日接近傍晚時分，350名烏克蘭戰俘乘車抵達白俄羅斯邊境的新古塔，當地已有不少家屬等候多時，士兵們走下巴士後露出久違的笑容，有人立刻用電話跟家人報平安，也有人想喝上一杯熱咖啡。
+
+烏克蘭戰俘普羅寇佩茲說道：「咖啡、咖啡，我想喝咖啡，也想見到家人。我想要菸跟咖啡，我想念那些味道。你被俘虜多久了？2年。 」
+
+30日獲釋的烏克蘭戰俘年齡介於27到61歲，多數是2年多前在烏東頓內茨克前線被俘，涵蓋陸軍、空降突擊部隊、國土防衛軍、海軍等，過去這2年多，大部分人是靠意志力才能撐到現在回家與家人歡度新年。
+
+烏克蘭戰俘索羅德基表示，「我是靠信念跟意志力撐著。在那裡俄軍試圖瓦解我們的心智，但他們沒有得逞。」
+
+烏克蘭戰俘赫里霍里也提到，「他們在心理上嚴重虐待我們，鏡頭前不能說他們都對我們做了什麼。你完全無法想像的。」
+
+根據美烏俄三方協議與最新進展，這場跨年度大換俘，30日屬於第3波，雙方31日將繼續交換各350人。此外加上最新敲定，明（2027）年1月7日加碼的1000人，總計為5波。
+
+而這次換俘也配合了跨年的48小時停火，但停火前跟前一波耶誕停火一樣，雙方都發動猛烈攻勢，俄軍發射超過50枚飛彈與350架無人機，轟炸烏國能源與水電設施，導致基輔等9個地區緊急停電。
+
+俄國庫斯克州邊境城鎮也遭烏軍襲擊，雙方至少16人死亡，40人受傷，顯示俄烏都把每一次停火當作是戰術喘息，而非真的和平前奏。
+
+另一方面，美俄領袖30日也進行了2026年的第8次通話，經過40分鐘的通話後，美國總統川普（Donald Trump）表示，他強烈感覺蒲亭（Vladimir Putin）想結束戰爭，並敦促雙方遵守新年停火。俄方則表示，正籌備最快2027年1月在阿布達比舉行新一輪俄烏和平談判。
+
+
+---
+### 台灣職棒選手旅日創佳績 2027年新球季表現備受關注
+
+*2026-12-31 07:33｜更新：2026-12-31 08:40｜劉烜*
+
+台灣好手在日本職棒太平洋聯盟表現亮眼，像是古林睿煬飆出160公里火球、徐若熙初先發就繳出6局無失分，林安可更敲出再見全壘打。而從2027年起連續5年，國內有專業體育頻道將直播賽事，讓球迷可以鎖定台將的表現。
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306507/conversions/jE0OXxOgqVHGZSWqvqUbm95HjOhCFnhK3UfA2PZ4-cover_lg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>（圖／愛爾達電視提供）</em></p>
+
+台灣好手在日本職棒太平洋聯盟繳出不少代表作，先來看到效力北海道火腿的古林睿煬，曾在2025年投出9局98球飆7K完封勝，2026年改從牛棚出發，還飆出生涯最速的160公里火球，展現強大壓制力。
+
+另外一位強投，福岡軟銀鷹的徐若熙，前進日職的第一年同樣有好成績，初先發就繳出6局無失分摘勝，整季6場先發，更有4場優質好投。
+
+而打者同樣有亮點，效力埼玉西武獅的林安可，生涯首轟就是石破天驚的再見轟，第一個球季在一軍留下8支全壘打，而歐力士猛牛陣中的陳睦衡，也正式升格為支配下成員，力拚爭取一軍出賽機會。再加上東北樂天金鷲陣中的台灣野手陽柏翔、育成選手蕭齊和劉致榮，多位台將齊聚洋聯打拚，新球季表現備受期待。
+
+想追這些旅日好手的比賽，國內有專業體育頻道也宣布，取得2027到2031年、日職洋聯台灣轉播總代理，未來5個球季6隊主場賽事看好看滿，而轉播單位的布局也不只日職賽事。
+
+愛爾達電視董事長陳怡君表示，「目前我們已經取得2028洛杉磯奧運，還有2030年的世界盃足球賽、以及2030年的亞運。我相信在這整個體育內容的護城河，愛爾達已經從2026的年末這個點，已經看到2030年。」
+
+搶下多項國際大賽轉播權，加上今年受惠經典賽、世足及亞運帶動營收成長，業者在法說會上也透露，未來將跨足線下運動旅遊跟寵物運動內容，持續擴大體育媒體版圖。
+
+
+---
 ### 基隆公辦民營天外天焚化廠 擬明年調漲處理費20%
 
 *2026-12-30 21:16｜更新：2026-12-30 21:25｜張梓嘉*
@@ -60,7 +128,7 @@
 
 新幹線車站裡人潮滿滿，全都是準備返鄉過節的民眾。返鄉回福岡縣學童表示，「想回故鄉跟阿公玩接球遊戲。」返鄉回德島縣民眾說，「今日因為有許多證照考試，因此忙著準備考試，今日就要返鄉好好休息一下。」不只返鄉人潮擠滿月台，各大車站大廳內，也滿是迎接孫子、孫女的銀髮族群。日本每年從12月29日開始，到隔年1月3日，是歲末年初的跨年假期，各大新幹線所有列車幾乎每班車都滿座。除了交通機關人潮滿滿，鳥取縣港口城市
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306484%2Fconversions%2FfwHQn1qG4NBvNJZrzdAR4G4YzA4ZJMZMzeSdTy26-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306484/conversions/fwHQn1qG4NBvNJZrzdAR4G4YzA4ZJMZMzeSdTy26-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 新幹線車站裡人潮滿滿，全都是準備返鄉過節的民眾。
 
@@ -2113,55 +2181,3 @@ Presiden Kuba, Miguel Díaz-Canel menyangkal negaranya memiliki persenjataan yan
 == Miguel Díaz-Canel // Presiden Kuba== Kami tegaskan kembali sikap yang telah berulang kali disampaikan Kami tidak akan pernah melakukan dialog Di bawah tekanan, pemaksaan, ataupun ancaman
 
 Militer Kuba telah memasuki status siaga tempur penuh. Menteri Luar Negeri Kuba juga resmi mengumumkan pemutusan hubungan diplomatik dengan AS, memberikan tenggat waktu pada dilomat AS untuk meninggalkan Kuba, dan menangguhkan penerimaan penerbangan deportasi imigran dari AS. Sementara itu, militer AS telah siap melakukan evakuasi terhadap personel kedutaannya di Kuba.
-
-
----
-### Bantu PMA hadapi musim dingin, Welldoer House bagikan pakaian hangat gratis
-
-*2026-12-30 10:38｜Maidin Hindrawan*
-
-Organisasi Welldoer House di Hualien hari ini mulai membagikan pakaian musim dingin secara gratis bagi pekerja dan nelayan migran. Tahap awal ramai didatangi pengasuh migran. Pihak penyelenggara juga merencanakan pembagian pakaian secara langsung ke daerah, menjadi program pembagian pakaian hangat terbesar yang pernah diselenggarakan dalam beberapa tahun terakhir.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306386%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Pakaian musim dingin dalam jumlah besar bertumpukan di aula lantai satu kantor organisasi Welldoer House di Hualien. Begitu pembagian dimulai, banyak pekerja migran berdatangan untuk memilih pakaian, mulai dari jaket hingga celana tebal dalam kondisi sangat bagus. Semuanya terlihat gembira usai mendapatkan pakaian hangat secara gratis.
-
-== Pengasuh migran asal Indonesia == Saat membeli pakaian musim dingin Terkadang harganya terlalu mahal Jadi kami beli yang biasa Yang tidak begitu tebal seperti ini Kami juga sangat senang (karena) tidak perlu membelinya
-
-Hampir semua nelayan di Pelabuhan Perikanan Hualien berasal dari Indonesia. Kebanyakan tidak terbiasa dengan suhu rendah musim dingin Taiwan, dan membutuhkan pakaian tebal saat bekerja di laut. Asosiasi nelayan pun mengirimkan perwakilannya untuk membantu memilih pakaian.
-
-== Lin Yu-han // Ketua Asosiasi Nelayan Area Hualien == Di Pelabuhan Perikanan Hualien sini Ada sekitar 200-an nelayan asing Utamanya berasal dari Indonesia Mereka sebenarnya jarang mengalami cuaca dingin
-
-Mengingat bahwa para PMA ini pernah membentuk kelompok relawan Pasukan Kulit Hitam untuk membantu pertolongan bencana banjir di Matai'an, Hualien, dan bahwa banyak darinya yang baru enam bulan di Taiwan masih harus melunasi hutang, penggalangan pengumpulan pakaian musim dingin tahun ini pun menjadi bentuk apresiasi pada kontribusi mereka.
-
-Menurut Welldoer House, pembagian juga direncanakan menjangkau daerah terpencil, pengasuh migran yang berkesulitan datang boleh meminta majikan membantu mengambilkan pakaian. Waktu pengambilan berlangsung setiap Selasa hingga Sabtu, pukul 09.00 hingga 11.30 pagi.
-
-
----
-### Lulusan asing dan Tionghoa perantauan mudah menetap di Taiwan mulai 2027
-
-*2026-12-30 10:37｜Shantina*
-
-Peluang lulusan asing tinggal dan bekerja di Taiwan makin terbuka! Mulai Januari depan, Kementerian Dalam Negeri memberlakukan skema baru izin tinggal permanen. Selain potongan masa tinggal sesuai jenjang pendidikan, lulusan asing yang memenuhi syarat gaji, bahasa Mandarin, serta kualifikasi profesional kian mudah mengajukan izin.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306385%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Sebelumnya, warga asing yang ingin mengajukan izin tinggal permanen di Taiwan wajib tinggal dan bekerja legal selama lima tahun berturut-turut serta bergaji dua kali upah minimum, atau memenuhi persyaratan terkait kemampuan finansial dan kualifikasi profesional. Lewat aturan baru, lulusan doktor, magister, sarjana hingga diploma cukup bekerja dua hingga empat tahun sesuai jenjang untuk mengajukan izin tinggal permanen. Skema alternatif ini juga terbuka bagi pemilik sertifikat profesional berkemampuan Mandarin B1 menyimak dan membaca yang memiliki gaji rata-rata 1,5 kali upah minimum atau sekitar NT$46.350. Kebijakan ini diperkirakan bermanfaat bagi sekitar 3.000 lulusan asing dan perantauan Tionghoa.
-
-
----
-### Sejumlah kebijakan baru MOHW berlaku mulai tahun baru, vaksin rotavirus gratis
-
-*2026-12-30 10:37｜Maidin Hindrawan*
-
-Sejumlah kebijakan baru akan diluncurkan oleh Kementerian Kesehatan dan Kesejahteraan (MOHW) pada 1 Januari tahun depan, termasuk vaksin rotavirus gratis bagi balita, perluasan konseling psikologis usia 12 tahun ke atas, serta tunjangan NT$5.000 per bulan bagi lebih dari tiga juta anak dan remaja usia 0-18 tahun.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306384%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Untuk mengurangi beban pengasuhan anak, Kementerian Kesehatan dan Kesejahteraan (MOHW) berencana meluncurkan program "Subsidi Pertumbuhan Anak dan Remaja Usia 0-18 Tahun", memberikan tunjangan bulanan sebesar NT$5.000 kepada setiap anak tanpa batasan penghasilan keluarga. Tujuannya adalah untuk mengurangi beban pengasuhan anak bagi keluarga dan membantu anak-anak mengumpulkan tabungan awal untuk pendidikan, pekerjaan, dan perkembangan masa depan.
-
-== Chang Mei-mei // Wakil Direktur Administrasi Urusan Sosial dan Keluarga, MOHW == Alasan utamanya adalah karena masalah rendahnya angka kelahiran Pemerintah berharap memberikan dukungan lebih besar kepada (setiap) keluarga Sehingga ketika anak-anak tumbuh dewasa nanti Akan memiliki dana yang dapat dimanfaatkan
-
-Menurut MOHW, anak di bawah 6 tahun akan menerima bantuan tunai NT$5.000 per bulan, selain tunjangan pengasuhan dan penitipan anak yang berlaku saat ini. Anak berusia 6-18 tahun akan menerima NT$2.500 per bulan, sementara NT$2.500 lainnya akan disetorkan pemerintah ke rekening khusus untuk ditabung atau diinvestasikan dan baru dapat dicairkan setelah sang anak dewasa. Total dana yang dikumpulkan sejak lahir hingga 18 tahun dapat mencapai NT$1.08 juta, diperkirakan 3 jutaan anak dan remaja akan memperoleh manfaat darinya. Detail program masih menunggu pengumuman lebih lanjut.
-
-Masih ada sejumlah kebijakan baru lain tentang aspek kehidupan dan perawatan medis masyarakat yang akan diberlakukan mulai 2027, antara lain dimasukkannya vaksin rotavirus dalam program vaksinasi yang didanai pemerintah untuk anak-anak kecil, yang dapat menghemat biaya orang tua hingga NT$6.000; diperluasnya program dukungan kesehatan mental untuk dewasa muda agar berlaku bagi yang berusia 12 hingga 45 tahun, dengan setiap orang berhak atas tiga sesi konseling psikologis gratis per tahun; serta direvisinya cakupan asuransi kesehatan, dengan menambahkan hal-hal seperti perawatan ibu hamil untuk diabetes gestasional.

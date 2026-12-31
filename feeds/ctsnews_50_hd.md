@@ -1,10 +1,40 @@
+### 新北電動機車補助最高領4萬2600元！　加碼學生、育兒、電池三大方案 - 生活
+
+*2026-12-31 10:10｜華視新聞網*
+
+新北電動機車補助最高領4萬2600元！ 加碼學生、育兒、電池三大方案
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/0b/92/76/7a/0b92767a8134704bfa00a0d7bbf08908.webp"></div><p align="center"><em>(圖/新北市政府 提供)</em></p>
+
+為加速運具電動化，推動淨零減污，新北市環保局今(31)日公布「116年度電動機車補助方案」，除延續新購、汰舊換購及「雙汰舊」等補助措施，明（116）年更首度新增「電池資費」、「學生」及「家庭」三大加碼方案，結合經濟部及環境部補助與獎勵金，單筆最高可領4萬2,600元。此外，設籍新北市的中低收入戶還可再加碼補助1萬元，不限名額，鼓勵市民把握機會汰換老舊機車。
+
+環保局長程大維表示，新北市今年度老舊機車汰舊數及電動機車設籍數均位居六都之冠，為延續汰舊換新成效，116年將持續提供三項基礎補助，包括新購電動機車最高補助4,000元（限額7,000名）、汰舊換購電動機車最高補助1萬元（限額8,000名），以及淘汰1至3期老舊燃油機車，改購微型電動二輪車或電動輔助自行車，每輛最高補助4,000元（不限名額）。另外，考量今年同時淘汰2輛老舊機車、換購1輛電動機車的「雙汰舊」方案申請踴躍，116年也將持續加碼6,000元。
+
+除了既有補助，116年更推出三大新加碼措施，讓不同族群都能享有購車優惠，包括汰舊換購電動機車加碼6,000元的「電池資費」方案、大專院校學生加碼3,000元的「學生」方案，以及家中育有設籍新北市12歲以下孩童加碼6,000元的「家庭」方案。
+
+環保局表示，搭配市府及中央相關補助與獎勵金，符合各項資格的民眾單筆最高可領4萬2,600元（中央補助及獎勵金依各單位最新公告為準），呼籲市民把握補助機會，汰換高污染老舊機車，讓日常通勤也能兼顧環保與便利。
+
+環保局補充，申請「116年度電動機車補助方案」須年滿18歲、設籍新北市滿1年，並於116年度向本市登記商家購車。補助採全程線上申請，自116年1月1日起受理，限額項目依申請順序辦理，額滿為止，提醒有購車需求的民眾及早申請。各項補助資格及申請方式，請至「機車汰舊換新補助專區」（https://motor.ntpc.gov.tw/）查詢，或撥打專線（02）2965-1501洽詢。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/f9/2a/82/bd/f92a82bd6eb5887993e1bfd6414e0e5b.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612303117576.jpg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fde%2F86%2F33%2Fe0%2Fde8633e0334556af7b0d72b31a8266d1.webp&q=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117709.jpg"></div>
+
+標籤：機車、補助、電動機車、新北
+
+
+---
 ### 公民提案「兩蔣遺體火化及安葬」連署達標！　主管機關須限期回應 - 政治
 
 *2026-12-31 09:50｜華視新聞網*
 
 公民提案「兩蔣遺體火化及安葬」連署達標！ 主管機關須限期回應
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fde%2F86%2F33%2Fe0%2Fde8633e0334556af7b0d72b31a8266d1.webp&q=75"></div><p align="center"><em>(圖/翻攝自 桃園觀光導覽網)</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/de/86/33/e0/de8633e0334556af7b0d72b31a8266d1.webp"></div><p align="center"><em>(圖/翻攝自 桃園觀光導覽網)</em></p>
 
 近日有民眾在國發會公共政策網路參與平台提案「建請兩蔣遺體火化及安葬處置」，提出由政府正式與家屬展開溝通，評估採行火化入塔、環保葬，或交由家屬依一般國民禮俗辦理火化安葬，在兼顧基本尊重的前提下，終結國家資源的長期特權配置。該提案短短8天就達標，主管機關將在2027年2月22日前提出具體回應。
 
@@ -22,7 +52,7 @@
 
 該提案目前已獲得超過6000附議，內政部及國防部將於116年2月22日前正式回應。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612303117371.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612303117371.jpg"></div>
 
 標籤：蔣中正、遺體、蔣經國、火化、慈湖
 
@@ -58,11 +88,11 @@
 
 就連和啦啦隊同框，這名憲兵弟兄動作絲毫不遜色，完美還原這首爆紅神曲，影片在社群平台迅速被轉載，快速累積觀看次數，網友盛讚原來高手在國軍，賽事主播VS.球評說：「他這個腰力啊，真的跟我們的戰神Girls，有得一拚啊。」平常形象嚴肅的國軍，熱舞驚艷眾人，也讓精彩的籃球比賽更增添話題性。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116581.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116581.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F23%2Fa8%2F31%2Ff3%2F23a831f374d6f38e31e74112da2f90bd.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/23/a8/31/f3/23a831f374d6f38e31e74112da2f90bd.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117706.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117706.jpg"></div>
 
 標籤：跳舞、憲兵、熱舞、TPBL
 
@@ -84,9 +114,9 @@
 
 徐巧芯發文後不久段宜康就緊接著出面還原始末，證實選後曾和賴清德見面，主動提及林宜瑾的官司，並建議林宜瑾在明年1月主動請辭，讓選區能有補選的機會，而賴總統則要他直接向林宜瑾提出建議，林宜瑾也接連發文反擊，痛批徐巧芯胡亂影射血口噴人，強調自己日前陪同台南鄉親參訪總統府，賴總統確實關心她的近況及官司進度，卻沒想到一段私下閒聊，遭到惡意剪輯影射總統干預司法，一支忘了關的麥克風，意外讓綠營立委布局曝光，也掀起新一波政治攻防。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610133089305.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202610/202610133089305.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117707.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117707.jpg"></div>
 
 標籤：立法院、賴清德、司法、林宜瑾、徐巧芯
 
@@ -98,7 +128,7 @@
 
 宣布「參選2028台中立委選舉」 蔡壁如：每個建議都放在心上
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F23%2Fa8%2F31%2Ff3%2F23a831f374d6f38e31e74112da2f90bd.webp&q=75"></div><p align="center"><em>(圖/資料照片)</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/23/a8/31/f3/23a831f374d6f38e31e74112da2f90bd.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
 
 前民眾黨立委蔡壁如今(31)日宣布，將投入 2028 年台中海線第一選區的區域立委選舉。蔡壁如表示，她會把支持者提供的的每一個建議，一件一件落實，「請給我一點鼓勵，也請繼續給我指教。」而蔡壁如在2024年曾代表民眾黨參選台中市第一選區立委，敗給現任民進黨總召蔡其昌。
 
@@ -110,87 +140,13 @@
 
 蔡壁如強調，她會把大家給我的每一個建議，一件一件落實：多走訪、多參與、多傾聽，也歡迎各界朋友一起組成後援會，陪她走這一程。「接下來的日子，我會用腳步、用誠意，一步一步走到每位鄉親面前。如果您願意，請給我一點鼓勵，也請繼續給我指教。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115832.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115832.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117700.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117698.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117698.jpg"></div>
 
 標籤：立委、選舉、蔡壁如、民眾黨、藍白合
-
-
----
-### 戰機編隊貼近飛行　翼尖距離藏精密計算 - 政治
-
-*2026-12-31 09:15｜華視新聞網*
-
-台灣F-16這回後方撞到前方機翼後燃燒，不只在地面，空中更要注意。四架戰機緊密排列，翼尖幾乎貼在一起，在空中靈活變換隊形，看似驚險，其實背後都有精密的距離計算。無論是美軍雷鳥特技小組，還是我國雷虎小組，甚至F-16戰機五機編隊衝場，如何在展現飛行默契的同時，避免前機尾流干擾、維持安全距離，都是飛行員必須克服的高難度考驗。
-
-四架F-16戰機以緊密的經典菱形編隊飛行這個是美國空軍雷鳥隊，翼尖貼著翼尖相距只有18英寸約45公分，在空中靈活變換隊形，不只美軍，看看雷虎衝場五色彩煙，空中緊密編隊飛行時，兩架戰機的翼尖橫向距離，約60至90公分相當於一到兩個成人肩膀的寬度。
-
-看看我國5架F-16戰機在日出時分衝場，五機呈現大雁隊形兩機最靠近的時候，相距也只有一公尺但這安全距離如何精準掌握十分關鍵，解說影片說：「在翼尖處展向流最強，在機翼後緣形成強烈的渦流，就稱為翼尖渦流。」簡單來說戰機在飛行時因為前機產生的翼尖渦流和尾流，可能嚴重干擾後機航行稍有不慎就可能相撞，所以像編隊飛行，前後也會有固定的縱向距離，並配合特定的「階梯高度差」，以避免擦撞或受到前方氣流干擾。
-
-蘇紫雲說：「依照美國空軍一般飛行的規則規定，如果在跑道進行編隊起飛的話，每一機的左右翼要跟鄰機，相距大概10英尺，也就是3.3公尺左右，那如果是不同的機種的話，則依照它特定的機令來作為規範。」看似整齊劃一的空中編隊背後其實是精密的距離計算，也讓高難度的編隊飛行成為對飛行員技術與默契的嚴峻考驗。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117572.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612053108697.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F46%2Fd3%2F9c%2F70%2F46d39c7022e8275a4674aa954cb079bf.webp&q=75"></div>
-
-標籤：戰機、飛行、F－16
-
-
----
-### 缺工又A流請假「人力不足」　桃機入境等行李3小時 - 生活
-
-*2026-12-31 09:15｜華視新聞網*
-
-缺工又A流請假「人力不足」 桃機入境等行李3小時
-
-跨年出國或者農曆過年要出國的人非常多，桃園機場卻爆發行李大塞車！29日晚間大批旅客回來台灣，在桃園機場遲遲等不到行李，有人苦等超過3小時。桃園航勤表示，因為人力不足，有不少員工請假，包括得A型流感的員工，一共34人請假，加上天候不佳、航班晚到，卸行李就塞車了。那麼接下來的出國潮，人力調度恐怕是一大考驗，交通部長陳世凱表示，將協調桃園機場三家航勤的人力互相支援。
-
-大批旅客剛下飛機，就聚集在行李傳送帶，等著要拿自己的行李，但仔細一看，卻發現傳送帶並沒有在運作，只見人潮越來越多，乘客等得好辛苦遲遲等不到行李，社群平台上哀聲連連，有網友表示自己第一次出國旅行，回來就碰上行李延遲超過2個小時，甚至有人晚上7點到的飛機10點10分才拿到行李，整整等了3個多小時，原來是桃園機場人力出狀況，現場民眾說：「慢死了，很慢，剛剛應該等了20分鐘。」
-
-29日晚間桃園機場，行李轉盤大塞車旅客們抱怨頻傳，桃園航勤也發出聲明，表示除了預先請假人員之外，還有人因為A型流感臨時請假，累計共34人缺席，導致現場人力遠超負荷，再加上當天天氣狀況差行李裝卸不易，又有客機晚到，種種原因累加，才會導致行李卸載嚴重延誤，現場民眾說：「那個人力不足啊，那就希望他能夠改善啊，不然每次都要等一兩個小時的話，我的後面行程都，都DELAY啊。」
-
-然而接下來還得面對即將到來的跨年以及過年出國潮，人力問題恐怕是一大考驗，桃勤公司聲明中也指出，從4月起就開始招募航站服務員，原本預期160名但到職僅僅只有90名，12月起預計招募計時契約工100名，投入客艙服務作業但目前也尚未招滿，預計明年會再招募100名，將重新調整客艙及裝卸部門人員的調動。
-
-卸貨人員VS.記者說：「沒有算欸因為都一直撿，(500、600件跑不掉吧)，有啦，算滿辛苦的，(現在缺人到底缺多少)，缺不少吧各單位，尤其外面更多。」
-
-交通部長陳世凱，昨(30)日下午來到桃園機場，視察地勤行李卸載作業，為即將來臨的元旦連假和春節假期提前準備，交通部長陳世凱說：「航勤公司必須要想辦法，把公司的福利做好，該給的津貼，該給的薪資，這個部分我們要把它做好，讓人力可以補充充足。」陳世凱也表示，將協調3家航勤互相支援，解決連假期間燃眉之急，避免影響旅客服務。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612293117145.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612293117177.jpg&q=75"></div>
-
-標籤：機場、交通部長、出國、行李、人力、桃園機場、陳世凱、缺工、A流
-
-
----
-### 民進黨7席立委補選布局出爐　劉方慈成焦點 - 政治
-
-*2026-12-31 09:15｜華視新聞網*
-
-民進黨7席立委補選布局出爐 劉方慈成焦點
-
-九合一選戰落幕，民進黨有七名區域立委轉戰縣市長成功，留下的立委席次也成為下一波選戰焦點。民進黨拍板補選提名布局，除了派出資深戰將翁章梁、蘇治芬回鍋參戰，最受矚目的就是主播劉方慈，將挑戰台中市長何欣純原本的立委選區。儘管地方對於政治素人的選戰經驗有所疑慮，何欣純仍表態將全力輔選。
-
-齊聲喊口號展現勝選氣勢，九合一選戰落幕民進黨有七名區域立委，挑戰縣市長成功，29日拍板補選提名名單，昨(30)日中執會正式通過，這次名單中討論度最高的就是主播劉方慈將挑戰台中市長何欣純原本的選區，不過綠營基層有人擔憂，劉方慈缺乏地方經營及選戰經驗，對於民進黨派出的奇兵，似乎也有正反評價。
-
-台中市立委補選參選人(民)劉方慈說：「我坦誠我在地方的經驗是不夠的，可是我覺得如同剛才所說我一直準備好。」民進黨主席賴清德說：「候選人要全力投入，當選縣市長要肩負輔選重責大任。」
-
-兼任黨主席的總統賴清德喊話新任縣市長扛起輔選重任，而面對政治素人劉方慈，要接棒深耕多年的立委選區，台中市長何欣純也表示會全力相挺，台中市長何欣純說：「當然我們就是全力以赴，全力輔選，那我相信，方慈也一定會是最接地氣的立委候選人，未來她會全心全力的投入選戰。」
-
-進一步來看這次民進黨提名名單，除了台中劉方慈外，彰化由行政院中部聯合服務中心，副執行長吳音寧出戰，嘉義市提名律師曾錦源，台南是不分區立委王義川，高雄則派出前觀光局長高閔琳，另外有兩位，賴總統比喻為資深戰將，分別是前嘉義縣長翁章梁，以及前雲林縣長蘇治芬。
-
-嘉義縣立委補選參選人(民)翁章梁說：「因為賴清德主席的關係，從今天開始有事(做)了。」從政治新人到資深戰將，民進黨全力備戰，儘管金門決定不予提名，但8個補選選區當中，其餘7席原本都是綠營的立委席次，就盼立委補選能延續大選氣勢，繼續在地方插旗。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F07%2F31%2F70%2F6b%2F0731706b4680d0fff8f375e47325968c.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117227.jpg&q=75"></div>
-
-標籤：立委、民進黨、補選、蘇治芬、何欣純、九合一選舉、翁章梁、劉方慈
 
 
 ---
@@ -256,7 +212,7 @@ SpaceX已向美國美國聯邦傳播委員會(FCC)，申請部署605顆的衛星
 
 專家認為，建商若是利用閒置資金投資，沒有過度動用槓桿，對本業的衝擊相對有限，近期甚至有投信，逐步回補高殖利率營建股，只是預售屋掀起解約潮，截至11月統計，全台預售屋解約突破5150筆，明年又將迎來，新屋交屋潮，考驗建商資金回收能力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117635.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117635.jpg"></div>
 
 標籤：獲利、台股、上市公司
 
@@ -278,11 +234,11 @@ SpaceX已向美國美國聯邦傳播委員會(FCC)，申請部署605顆的衛星
 
 除了透過指定車次，分散自由座旅客，高鐵也在初四及初五兩天，加碼推出「紅眼優惠」，只要搭乘早上9點前，或是晚上10點後的車次，就有機會享有最低77折的優惠，票價甚至比自由座還便宜，希望能透過分流新制，加上優惠票價，雙管齊下，讓春節返家之路，不再是人擠人的考驗。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc3%2Fe0%2F19%2F98%2Fc3e01998e271a77cbea397313c43c089.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/c3/e0/19/98/c3e01998e271a77cbea397313c43c089.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116256.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116256.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F46%2Fba%2Fba%2F4e%2F46baba4e3e3b734a546a224b045bec6a.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/46/ba/ba/4e/46baba4e3e3b734a546a224b045bec6a.webp"></div>
 
 標籤：高鐵、春假、連假
 
@@ -306,11 +262,11 @@ SpaceX已向美國美國聯邦傳播委員會(FCC)，申請部署605顆的衛星
 
 清潔員推測應該是有住戶，趁著年前大掃除誤丟現金，呼籲失主趕快去警局認領，回收撿到上萬元確實罕見，而拾金不昧也是美談一件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612253115886.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612253115886.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117377.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117377.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117373.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117373.jpg"></div>
 
 標籤：紅包、清潔隊、回收
 
@@ -334,7 +290,7 @@ SpaceX已向美國美國聯邦傳播委員會(FCC)，申請部署605顆的衛星
 
 原本要傳達的交通管制訊息，反而成了民眾猜不透的路口謎題，高公局表示，後續將和南投縣府相關單位會勘，若確認沒有設置必要，就會由高公局負責移除，這面在路口17年的神秘標誌，也可能就此走入歷史。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbb%2F4f%2F76%2F01%2Fbb4f76010185cea08389b2e21fdf6ee2.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/bb/4f/76/01/bb4f76010185cea08389b2e21fdf6ee2.webp"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117428.jpg&q=75"></div>
 
@@ -350,7 +306,7 @@ SpaceX已向美國美國聯邦傳播委員會(FCC)，申請部署605顆的衛星
 
 台中育兒租金補貼1/1開放申請！ 0-12歲子女補助4000元、人數無上限
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F22%2F56%2F56%2F9f%2F2256569fc31dc1252645c9022ee3ce26.webp&q=75"></div><p align="center"><em>(圖/台中市政府 提供)</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/22/56/56/9f/2256569fc31dc1252645c9022ee3ce26.webp"></div><p align="center"><em>(圖/台中市政府 提供)</em></p>
 
 為減輕租屋家庭育兒負擔，台中市政府運用囤房稅稅收辦理「台中市育兒租金補貼」，自明（116）年1月1日起至12月31日受理申請。台中市政府住宅發展工程處表示，凡在台中租屋且符合財稅規定的市民，每名0至12歲子女可獲4,000元補助，補助子女數不設上限，承租社會住宅的家庭也可申請，預計補貼約1萬6,930戶，若經費提前用罄，將提前停止受理。
 
@@ -360,13 +316,35 @@ SpaceX已向美國美國聯邦傳播委員會(FCC)，申請部署605顆的衛星
 
 住宅處提醒，採紙本申請的民眾，請於受理期間填妥申請書及備妥相關文件，於上班時間親送至住宅處住宅服務科（台中市西屯區文心路二段588號行政1館），或以郵寄方式提出申請，申請日期以寄出時郵戳為憑。相關補貼資訊及申辦疑問，可洽諮詢服務專線04-2293-6001。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612293116981.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612293116981.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117413.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117414.jpg&q=75"></div>
 
 標籤：台中、補助、租金、育兒
+
+
+---
+### 戰機編隊貼近飛行　翼尖距離藏精密計算 - 政治
+
+*2026-12-31 09:15｜華視新聞網*
+
+台灣F-16這回後方撞到前方機翼後燃燒，不只在地面，空中更要注意。四架戰機緊密排列，翼尖幾乎貼在一起，在空中靈活變換隊形，看似驚險，其實背後都有精密的距離計算。無論是美軍雷鳥特技小組，還是我國雷虎小組，甚至F-16戰機五機編隊衝場，如何在展現飛行默契的同時，避免前機尾流干擾、維持安全距離，都是飛行員必須克服的高難度考驗。
+
+四架F-16戰機以緊密的經典菱形編隊飛行這個是美國空軍雷鳥隊，翼尖貼著翼尖相距只有18英寸約45公分，在空中靈活變換隊形，不只美軍，看看雷虎衝場五色彩煙，空中緊密編隊飛行時，兩架戰機的翼尖橫向距離，約60至90公分相當於一到兩個成人肩膀的寬度。
+
+看看我國5架F-16戰機在日出時分衝場，五機呈現大雁隊形兩機最靠近的時候，相距也只有一公尺但這安全距離如何精準掌握十分關鍵，解說影片說：「在翼尖處展向流最強，在機翼後緣形成強烈的渦流，就稱為翼尖渦流。」簡單來說戰機在飛行時因為前機產生的翼尖渦流和尾流，可能嚴重干擾後機航行稍有不慎就可能相撞，所以像編隊飛行，前後也會有固定的縱向距離，並配合特定的「階梯高度差」，以避免擦撞或受到前方氣流干擾。
+
+蘇紫雲說：「依照美國空軍一般飛行的規則規定，如果在跑道進行編隊起飛的話，每一機的左右翼要跟鄰機，相距大概10英尺，也就是3.3公尺左右，那如果是不同的機種的話，則依照它特定的機令來作為規範。」看似整齊劃一的空中編隊背後其實是精密的距離計算，也讓高難度的編隊飛行成為對飛行員技術與默契的嚴峻考驗。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117572.jpg&q=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612053108697.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/46/d3/9c/70/46d39c7022e8275a4674aa954cb079bf.webp"></div>
+
+標籤：戰機、飛行、F－16
 
 
 ---
@@ -426,9 +404,9 @@ SpaceX已向美國美國聯邦傳播委員會(FCC)，申請部署605顆的衛星
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117695.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117694.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117694.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117693.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117693.jpg"></div>
 
 標籤：精品咖啡
 
@@ -568,9 +546,9 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612303117664.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612303117664.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612303117657.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612303117657.jpg"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 
@@ -620,7 +598,7 @@ AI人工智慧蓬勃發展，然而各國資料中心一間間蓋起來，也因
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117428.jpg&q=75"></div>
 

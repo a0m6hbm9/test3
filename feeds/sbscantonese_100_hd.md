@@ -1,8 +1,16 @@
-### 2026 年澳洲及國際新聞大事回顧
+### 【雪梨收入差距拉闊】西雪梨居民較其他地區低2.3萬元
+
+*2026-12-31 13:07*
+
+根據西雪梨研究中心（Centre for Western Sydney）提供的數據，雖然過去五年，雪梨各區的收入都有增長，不過西雪梨與其他地區年薪的差距，並沒有收窄，自2021年以來，更進一步擴大超過3,500元。 #sbsaudiopodcast
+
+
+---
+### 2026澳洲及國際新聞大事回顧
 
 *2026-12-31 12:07*
 
-在今集【大眾論壇】， 鄺美玲和梁焱剛回為大家回顧過去一年本地及世界大事。 #sbsaudiopodcast
+今集【大眾論壇】，鄺美玲和梁焱剛為大家回顧過去一年本地及世界大事。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
@@ -787,11 +795,3 @@ Practise speaking the dialogue from episode #125 Returning or exchanging an item
 *2026-12-18 09:44*
 
 2026 年 12 月 18 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【環球薈報】日本獨居長者租屋難 男女對咖啡價值存差異
-
-*2026-12-17 23:09*
-
-日本人瑞多，也是全球人口老化問題嚴重的國家之一。隨著長者人口持續增加，獨居長者住屋問題日益受關注。原來單身長者想在日本租屋，不是一件容易的事。 #sbsaudiopodcast #sbscantonese #cantonese

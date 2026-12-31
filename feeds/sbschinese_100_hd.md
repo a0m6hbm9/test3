@@ -1,40 +1,78 @@
+### Woolworths遭黑客入侵損失逾10億元 送貨服務逐步恢復
+
+*2026-12-31 13:12｜SBS/AAP*
+
+超市巨頭 Woolworths 遭受兩次網絡攻擊近一個月，開始有限度恢復食品及日用品送貨服務，事件造成的經濟損失持續，至今已超過 10 億元。
+
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/8c/27/eeaa20c74fdb8ba95616bb3ba0f2/20261209189084017473-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A Give Way sign stands in front of a large Woolworths logo on the exterior of a supermarket.</em></p>
+
+Woolworths 聲明中表示，貨品供應逐步改善，近日銷售額受到的影響已有所緩和。 Source: AAP / Dan Himbrechts
+
+Published 31 December 2026 1:12 pm
+
+Updated Just now, 1:24 pm
+
+Woolworths 於 2026 年 12 月初遭受網絡攻擊，暫停網上購物服務外，內部訂貨、庫存管理及供應鏈系統亦受影響，導致多個州份分店營運陷入混亂。
+
+偏遠地區、雪梨及墨爾本外圍市郊的顧客，一度面對貨架空空如也，部份農民亦因難以找到其他買家，惟有任由農產品腐爛。
+
+Woolworths 周四 (12 月 31 日) 向證券交易所公布，自 2026 年 12 月 4 日及 12 月 8 日發生網絡攻擊事件後，集團旗下所有零售分店，短短三周內，銷售額大跌 10 億元。
+
+對澳洲食品零售業務的打擊最為嚴重，損失 8.6 億元銷售額。新西蘭實體門市銷售額亦減少 9,000 萬新西蘭元。
+
+同屬 Woolworths 集團旗下的 Big W，期內銷售減少 8,000 萬元。
+
+大部份銷售損失集中在聖誕節前一周，當時正值消費需求高峰期，但貨品供應卻受限制。
+
+Woolworths 在聲明中表示，目前貨品供應逐步改善，近日銷售額所受影響已見緩和。雖然網購服務仍然暫停，但集團旗下的送貨服務 MilkRun 已陸續在各大城市恢復運作。
+
+鑑於目前網絡安全風險加劇，這間超市巨頭承諾進一步加強系統安全，預計網上購物服務將於 2027 年 1 月底前恢復。
+
+而所有受影響系統，預計將於 2027 年 3 月前全面恢復運作。
+
+集團短期業務前景不太樂觀，但股價穩步回升，周四 (12 月 31 日) 早上升約 1%。
+
+Woolworths 承諾未來兩個月內，公布本財政年度上半年所受財務影響的詳細數據。
+
+
+---
 ### MotoGP賽道施工地盤遭縱火 南澳警方拘捕一男子
 
 *2026-12-31 12:20｜SBS*
 
 澳洲格蘭披治電單車大賽 (MotoGP) 賽道工程恢復施工前，警方出動偵緝犬及爆炸品處理小組展開搜查。早前一名男子被控多項罪名，包括企圖縱火。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F46%2Fde%2F058e5e344c388a5aeb52099cdb46%2Fsa-police-press.png&q=75"></div><p align="center"><em>SA Police Press.png</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/46/de/058e5e344c388a5aeb52099cdb46/sa-police-press.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>SA Police Press.png</em></p>
 
 南澳助理警務處長紐伊特表示，警方是「基於審慎考慮」而展開第二輪搜查。 Credit: SA Police Official Website https://www.police.sa.gov.au/
 
 Published 31 December 2026 12:20 pm
 
-警方於 12 月 27 日在阿德雷德東區拘捕 57 歲男子斯潘納 (Andrew Michael Spanner)，並落案控告他多項罪名，包括管有製造爆炸品的物料或採取製造爆炸品的步驟，以及擅闖私人地方。
+警方於 12 月 27 日在阿德雷德東區，拘捕 57 歲男子斯潘納 (Andrew Michael Spanner)，並落案控告多項罪名，包括管有製造爆炸品物料或採取製造爆炸品步驟，以及擅闖私人地方。
 
-被告目前尚未就企圖縱火、管有製造爆炸品的物料或採取製造爆炸品的步驟，以及管有物品以作犯罪用途等控罪答辯。他另外被控三項非法干預車輛的罪名，涉及三部橙色挖泥機，及擅闖私人地方。
+被告目前尚未就企圖縱火、管有製造爆炸品物料或採取製造爆炸品步驟，以及管有物品作犯罪用途等控罪答辯。另外被控三項非法干預車輛的罪名，涉及三部橙色挖泥機，及擅闖私人地方。
 
-斯潘納的鄰居向七號台 (7NEWS) 透露，周日有大批警員在他位於市中心一帶的住所外戒備。
+斯潘納鄰居向七號台 (7NEWS) 透露，周日有大批警員在他位於市中心一帶的住所外戒備。
 
-被告於周二在阿德雷德裁判法院提堂。他涉嫌干犯多項罪行，包括非法進入位於阿德雷德市區邊緣 East Terrace 的處所。他的保釋申請被拒，將繼續被還押至最少明年 4 月。
+被告於周二在阿德雷德裁判法院提堂。涉嫌干犯多項罪行，包括非法進入位於阿德雷德市區邊緣 East Terrace 處所。保釋申請被拒，將繼續還押至最少 2027 年 4 月。
 
-澳洲廣播公司 (ABC) 查閱的法庭文件顯示，斯潘納涉嫌於 12 月 27 日干預一部由阿德雷德一間工程及建築公司擁有的車輛。
+澳洲廣播公司 (ABC) 查閱法庭文件顯示，斯潘納涉嫌於 2026 年 12 月 27 日干預一部，由阿德雷德一間工程及建築公司擁有的車輛。
 
-南澳助理警務處長紐伊特 (Philip Newitt) 表示，警方今日將聯同偵緝犬及爆炸品應變小組人員，再度到地盤展開搜查。不過他強調警方並非搜尋炸彈。
+南澳助理警務處長紐伊特 (Philip Newitt) 表示，警方今日將聯同偵緝犬及爆炸品應變小組人員，再度到地盤展開搜查，強調警方並非搜尋炸彈。
 
-「我們並非搜尋炸彈，而是搜尋與燃燒裝置有關的物料，這亦是我們目前向法庭提出的指控。我們指控的罪行涉及企圖縱火，即企圖以火焚毀財物。」
+「我們並非搜尋炸彈，而是搜尋與燃燒裝置有關物料，這是我們目前向法庭提出的指控。我們指控的罪行涉及企圖縱火，即企圖以火焚毀財物。」
 
-因應假期，地盤大部份工程自 12 月 24 日起暫停，預計 2027 年 1 月 4 日恢復施工。警方在周末拘捕該名男子後，已對涉事機械設備及周邊範圍展開大規模搜查。
+因應假期，地盤大部份工程自 12 月 24 日起暫停，預計 2027 年 1 月 4 日恢復施工。警方於過去周末拘捕該名男子後，已對涉事機械設備及周邊範圍展開大規模搜查。
 
-紐伊特表示，為審慎起見，警方主動向賽道工程承建商 McConnell Dowell 提議進行第二輪搜查，並獲對方同意。他表示：「這類事件在阿德雷德實屬罕見。我們明白公眾或有所憂慮，而我們正希望消除這些疑慮。」
+紐伊特表示，為審慎起見，警方主動向賽道工程承建商 McConnell Dowell 提議進行第二輪搜查，獲得對方同意。他表示：「這類事件在阿德雷德實屬罕見。我們明白公眾或有所憂慮，而我們正希望消除這些疑慮。」
 
-今日的搜查行動將集中於 East Terrace 及 Rundle Road 鄰近的公園綠地。
+今日的搜查行動集中於 East Terrace 及 Rundle Road 鄰近的公園綠地。
 
-賽道工程於 12 月初展開，至今已有近 300 棵位於公園綠地的樹木被砍伐，以興建新賽道及一系列賽事設施。
+賽道工程於 2026 年 12 月初展開，至今有近 300 棵位於公園綠地的樹木被砍伐，以興建新賽道及一系列賽事設施。
 
-賽道興建計劃一直備受爭議，部份原因是工程涉及砍伐多棵已生長多年的樹木。
+賽道興建計劃一直備受爭議，部份原因是工程涉及砍伐多棵生長多年的樹木。
 
-阿德雷德公園綠地協會 (Adelaide Park Lands Association) 發言人表示，斯潘納並非該組織的成員，過往亦從未加入該組織，並強調任何涉嫌暴力的行為，均無助於推動該組織所倡議的保育工作。
+阿德雷德公園綠地協會 (Adelaide Park Lands Association) 發言人表示，斯潘納並非組織成員，過往從未加入該組織，強調任何涉嫌暴力的行為，均無助推動組織倡議的保育工作。
 
 
 ---
@@ -44,13 +82,13 @@ Published 31 December 2026 12:20 pm
 
 一間電動貨車公司正在調查雪梨一宗充電站起火事件，建議客戶暫時不要使用旗下車輛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F45%2F2e%2Ff60c388e4983971b3e486b6915bb%2Fev-truck.png&q=75"></div><p align="center"><em>ev truck</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/45/2e/f60c388e4983971b3e486b6915bb/ev-truck.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ev truck</em></p>
 
 Janus Electric 旗下的油改電貨車。 Credit: Janus Electric
 
 Published 30 December 2026 6:49 pm
 
-Updated 18 hrs ago, 6:56 pm
+Updated 19 hrs ago, 6:56 pm
 
 專門將柴油貨車改裝成電動貨車的公司 Janus Electric，向澳洲證券交易所 (ASX) 發聲明，證實周日 (12 月 27 日) 雪梨西南區 Moorebank 一個充電站，旗下車輛在充電期間，懷疑過熱引發火災。
 
@@ -86,13 +124,13 @@ Updated 18 hrs ago, 6:56 pm
 
 將黃色內褲反轉穿、午夜 12 時吃下 12 顆葡萄，或拖著行李箱到屋外走一圈...... 不同文化有各自有趣又獨特的迎新年習俗，希望藉此為新一年帶來好運、財富和美好。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fd8%2Fea%2Fc7a4edd34885903823ec2855284d%2Fgfx-241226-new-years-traditions-header.png&q=75"></div><p align="center"><em>Fireworks on Sydney Harbour for New Year's.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/d8/ea/c7a4edd34885903823ec2855284d/gfx-241226-new-years-traditions-header.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Fireworks on Sydney Harbour for New Year's.</em></p>
 
 在一些文化中，吃長麵條或穿黃色內褲，是常見的「迎新年」習俗。 Source: Getty / Anadolu
 
 Published 30 December 2026 3:05 pm
 
-Updated 21 hrs ago, 3:50 pm
+Updated 22 hrs ago, 3:50 pm
 
 世界各地不同社群，有各自的傳統習俗，相信透過特定儀式，能為新一年帶來好運、財富及新機遇。SBS 多種語言節目製作人，分享不同社群別具特色的新年慶祝方式。
 
@@ -106,7 +144,7 @@ SBS 西班牙語節目製作人 Esther Lozano 表示：「通常在除夕夜穿�
 
 「有些人會先將內褲反轉穿，再翻回正面，相信這象徵新舊一年的延續。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fb0%2Faa%2F39ed3b604dc2af048584acc2a79e%2Fgettyimages-2252931670.jpg&q=75"></div><p align="center"><em>A woman stands at a table outside and holds up red and yellow underwear on hangers</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/b0/aa/39ed3b604dc2af048584acc2a79e/gettyimages-2252931670.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A woman stands at a table outside and holds up red and yellow underwear on hangers</em></p>
 
 Mexico City 小販售賣紅色及黃色內褲。 Source: NurPhoto / NurPhoto/NurPhoto via Getty Images
 
@@ -118,7 +156,7 @@ SBS 菲律賓語節目製作人 Shiela Cubero 表示：「波點形狀猶如錢�
 
 SBS 葡萄牙語節目製作人 Fernando Vives 表示：「如果你在除夕夜身處澳洲海灘，看見有人身穿白色服飾，在午夜跳過海浪，並向大海獻上鮮花，十之八九是巴西人。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F28%2F51%2Fe9f906e64d1fb5f9baea676ad1d2%2Fgettyimages-2253643243.jpg&q=75"></div><p align="center"><em>People dressed in white in the surf at night as fireworks go off in the background</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/28/51/e9f906e64d1fb5f9baea676ad1d2/gettyimages-2253643243.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>People dressed in white in the surf at night as fireworks go off in the background</em></p>
 
 巴西人穿上白衣，在海中跳過海浪，迎接新一年來臨。 Source: Anadolu / via Getty Images
 
@@ -140,7 +178,7 @@ SBS 日語節目製作人 Haruka Shinno 表示：「細長的麵條象徵長壽�
 
 Esther Lozano 憶述：「我記得媽媽以前會預先去掉葡萄籽，因為當時還沒有無籽的葡萄。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F27%2F20%2Ffae367934ed0aa71a2a15c637564%2Fpeople-gather-at-puerta-del-sol-to-celebrate-and-eat-the-traditional-12-grapes-getty.jpg&q=75"></div><p align="center"><em>People in a crowd. Some are eating grapes</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/27/20/fae367934ed0aa71a2a15c637564/people-gather-at-puerta-del-sol-to-celebrate-and-eat-the-traditional-12-grapes-getty.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>People in a crowd. Some are eating grapes</em></p>
 
 民眾聚集在西班牙首都馬德里，一同吃葡萄慶祝新年。 Source: LightRocket / Marcos del Mazo/ via Getty Images
 
@@ -168,7 +206,7 @@ Anastasia Rallis 表示：「洋蔥即使採摘後，仍能繼續生長，象徵
 
 在日本，佛教寺院會透過一項名為「除夜之鐘」(Joya no Kanep) 的傳統儀式，敲響 108 下鐘聲，迎接新年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F15%2Ff1%2Fbf172aeb4581b9b7d0df21f3ab9a%2Fgettyimages-1245902584.jpg&q=75"></div><p align="center"><em>Two monks stand below a huge bell they are ringing</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/15/f1/bf172aeb4581b9b7d0df21f3ab9a/gettyimages-1245902584.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Two monks stand below a huge bell they are ringing</em></p>
 
 在日本透過名為「除夜之鐘」的傳統儀式，敲響 108 下鐘聲迎新年。 Source: Anadolu / via Getty Images
 
@@ -180,7 +218,7 @@ SBS 日語節目製作人 Haruka Shinno 表示：「這項儀式旨在讓人放�
 
 SBS 中文節目製作人 Rena Li 表示：「我很喜歡一項新年習俗是『登高』。透過攀登山峰或到訪高處迎接新年，象徵好運、新開始及更上一層樓。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F21%2F90%2Fc52314964268aa7509e476c4f1b8%2Fgettyimages-2191998233.jpg&q=75"></div><p align="center"><em>Lots of people on a mountain area at sunrise</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/21/90/c52314964268aa7509e476c4f1b8/gettyimages-2191998233.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Lots of people on a mountain area at sunrise</em></p>
 
 在中國登高迎接新年是受歡迎的活動之一。 Credit: VCG via Getty Images
 
@@ -271,68 +309,6 @@ ABC 取得文件顯示，國際投資爭端解決中心已正式受理案件，�
 他回答：「這是我們所作承諾，而且是始終如一的承諾。當然還有一些手續需要進行，包括國際程序，但我們已明確表明立場，達爾文港應由澳洲人掌控。」
 
 嵐橋表示，公司從未就達爾文港的租約問題與聯邦政府進行磋商或談判。
-
-
----
-### 芬蘭擊落疑似俄羅斯巡航導彈 歐洲多國領袖譴責
-
-*2026-12-27 11:27*
-
-芬蘭總統表示，烏克蘭戰事已波及鄰近地區，並引發魯莽及危險的情況。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F8d%2Fb8%2F0a19b2dc4f69a72e22864d5eb209%2F20261224160546431544-original.jpg&q=75"></div><p align="center"><em>A bright orange glow and a thick plume of white smoke rise from a small fire among snow-covered evergreen trees on a steep mountainside.</em></p>
-
-芬蘭國防部長表示，空軍軍機從邊境開始追蹤一個飛行物，其後在芬蘭中部 Pihtipudas 東北約 20 公里 Havukkamäki 地區將其擊落。 Source: AAP / Finland Air Force / EPA
-
-Published 27 December 2026 11:27 am
-
-Updated 28 December 2026 10:08 am
-
-芬蘭周五表示，兩日前在該國領空擊落的飛行物，「極有可能」是俄羅斯巡航導彈。這是俄烏戰事爆發以來，北歐及波羅的海地區首宗有報告同類攔截事件。
-
-芬蘭國防部長其後表示，一架俄羅斯軍機涉嫌於周五晚上侵犯芬蘭領空，是近年多宗同類事件之一。
-
-芬蘭總統斯圖布 (Alexander Stubb) 在記者會表示，該枚巡航導彈載有炸藥，懷疑由軍機發射的俄羅斯 Kh-101 巡航導彈。
-
-他指目前沒有理由認為導彈事件是「蓄意針對芬蘭的行為」，軍方決定將導彈擊落，部份原因是導彈飛經一個彈藥儲存庫附近。
-
-斯圖布表示：「俄羅斯在烏克蘭發動的侵略戰爭，已波及我們鄰近地區，並引發這類魯莽及危險情況。局勢意外升級的風險確實存在。歐洲必須攜手合作，結束這場戰爭。」
-
-芬蘭空軍司令赫拉寧 (Timo Herranen) 表示，周三領空遭侵犯前不久，芬蘭曾接獲俄羅斯聖彼得堡地區航空交通管制部門的警告，指一個不明飛行物正飛向芬蘭領空。
-
-芬蘭國防部長海凱寧 (Antti Häkkänen) 聲明中表示，涉嫌周五侵犯芬蘭領空的軍機，越過芬蘭位於波羅的海的海上邊界。
-
-他說：「我們嚴肅看待這宗涉嫌侵犯領土事件，並已立即展開調查。」
-
-俄羅斯政府周五暫未就兩宗事件作出回應。位於芬蘭首都赫爾辛基的俄羅斯大使館因聖誕假期關閉，亦未有即時回應。
-
-多名歐洲領袖及官員相繼譴責導彈事件，指過去一年安全事故持續增加，責任在於俄羅斯。
-
-歐盟委員會主席馮德萊恩 (Ursula von der Leyen) 表示：「我讚揚芬蘭當局迅速而果斷的應對措施。這些挑釁行為只會令歐洲更團結，加強我們協助烏克蘭取得勝利的決心。」
-
-歐盟外交政策主管卡拉斯 (Kaja Kallas) 形容，今次事件是「莫斯科一連串不斷增加魯莽挑釁行為中的最新一宗」。
-
-由八個北歐及波羅的海國家組成的國家集團表示，俄羅斯必須為對烏克蘭發動戰爭所引發的安全事故負上全部責任。
-
-今年 11 月及 7 月，俄羅斯巡航導彈先後墜落波蘭境內，波蘭當時形容事件是挑釁行為。
-
-北歐及波羅的海國家亦發生多宗軍用無人機入侵事件，不少涉及烏克蘭無人機。烏克蘭政府指，這些無人機受俄羅斯訊號干擾而偏離航道。
-
-部份無人機已遭擊落，但區內過往未有攔截巡航導彈報告。
-
-該枚疑似巡航導彈從俄羅斯進入芬蘭領空，周三在距離 Haapajärvi 彈藥儲存庫約 30 公里地方，遭芬蘭空軍軍機擊落。芬蘭在該儲存庫存放火炮及迫擊炮彈藥。
-
-周三導彈墜落後不久拍攝的空中照片顯示，白雪覆蓋的森林中，出現一處火光明亮但範圍有限的火場，現場冒出大量灰色濃煙。
-
-斯圖布表示：「空軍決定擊落導彈的其中一個原因，是導彈當時位於彈藥儲存庫附近，但這是整個事件中的其中一項因素，我們目前尚未據此作出結論。」
-
-他說：「芬蘭目前並未面臨直接的軍事威脅，但今次事件非常嚴重，亦極不尋常。」
-
-斯圖布補充，已與北約盟國及北約秘書長呂特 (Mark Rutte) 聯絡。
-
-芬蘭東部與俄羅斯接壤，兩國邊境長達 1,340 公里。為應對俄羅斯全面入侵烏克蘭，芬蘭於 2023 年加入北大西洋公約組織 (NATO)，結束維持數十年、歷經冷戰時期的中立政策。
-
-呂特表示，北約與成員國芬蘭堅定團結一致，並將繼續加強北約東翼的防禦能力。
 
 
 ---
@@ -567,6 +543,68 @@ Published 20 August 2026 3:04 pm
 布里斯本裁判法院裁判官 Peter Saggers 表示，商業環境必須公平競爭，每個人必須擁有相同機會，任何企圖從中牟利的人，將受懲罰。
 
 裁判官判處被告監禁 12 個月，但刑期立即全部暫緩執行；早前被羈押的 26 天獲認定為已服刑時間。他立即獲釋，將被澳洲驅逐出境，並盡快遣返回中國。
+
+
+---
+### 芬蘭擊落疑似俄羅斯巡航導彈 歐洲多國領袖譴責
+
+*2026-12-27 11:27*
+
+芬蘭總統表示，烏克蘭戰事已波及鄰近地區，並引發魯莽及危險的情況。
+
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/8d/b8/0a19b2dc4f69a72e22864d5eb209/20261224160546431544-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A bright orange glow and a thick plume of white smoke rise from a small fire among snow-covered evergreen trees on a steep mountainside.</em></p>
+
+芬蘭國防部長表示，空軍軍機從邊境開始追蹤一個飛行物，其後在芬蘭中部 Pihtipudas 東北約 20 公里 Havukkamäki 地區將其擊落。 Source: AAP / Finland Air Force / EPA
+
+Published 27 December 2026 11:27 am
+
+Updated 28 December 2026 10:08 am
+
+芬蘭周五表示，兩日前在該國領空擊落的飛行物，「極有可能」是俄羅斯巡航導彈。這是俄烏戰事爆發以來，北歐及波羅的海地區首宗有報告同類攔截事件。
+
+芬蘭國防部長其後表示，一架俄羅斯軍機涉嫌於周五晚上侵犯芬蘭領空，是近年多宗同類事件之一。
+
+芬蘭總統斯圖布 (Alexander Stubb) 在記者會表示，該枚巡航導彈載有炸藥，懷疑由軍機發射的俄羅斯 Kh-101 巡航導彈。
+
+他指目前沒有理由認為導彈事件是「蓄意針對芬蘭的行為」，軍方決定將導彈擊落，部份原因是導彈飛經一個彈藥儲存庫附近。
+
+斯圖布表示：「俄羅斯在烏克蘭發動的侵略戰爭，已波及我們鄰近地區，並引發這類魯莽及危險情況。局勢意外升級的風險確實存在。歐洲必須攜手合作，結束這場戰爭。」
+
+芬蘭空軍司令赫拉寧 (Timo Herranen) 表示，周三領空遭侵犯前不久，芬蘭曾接獲俄羅斯聖彼得堡地區航空交通管制部門的警告，指一個不明飛行物正飛向芬蘭領空。
+
+芬蘭國防部長海凱寧 (Antti Häkkänen) 聲明中表示，涉嫌周五侵犯芬蘭領空的軍機，越過芬蘭位於波羅的海的海上邊界。
+
+他說：「我們嚴肅看待這宗涉嫌侵犯領土事件，並已立即展開調查。」
+
+俄羅斯政府周五暫未就兩宗事件作出回應。位於芬蘭首都赫爾辛基的俄羅斯大使館因聖誕假期關閉，亦未有即時回應。
+
+多名歐洲領袖及官員相繼譴責導彈事件，指過去一年安全事故持續增加，責任在於俄羅斯。
+
+歐盟委員會主席馮德萊恩 (Ursula von der Leyen) 表示：「我讚揚芬蘭當局迅速而果斷的應對措施。這些挑釁行為只會令歐洲更團結，加強我們協助烏克蘭取得勝利的決心。」
+
+歐盟外交政策主管卡拉斯 (Kaja Kallas) 形容，今次事件是「莫斯科一連串不斷增加魯莽挑釁行為中的最新一宗」。
+
+由八個北歐及波羅的海國家組成的國家集團表示，俄羅斯必須為對烏克蘭發動戰爭所引發的安全事故負上全部責任。
+
+今年 11 月及 7 月，俄羅斯巡航導彈先後墜落波蘭境內，波蘭當時形容事件是挑釁行為。
+
+北歐及波羅的海國家亦發生多宗軍用無人機入侵事件，不少涉及烏克蘭無人機。烏克蘭政府指，這些無人機受俄羅斯訊號干擾而偏離航道。
+
+部份無人機已遭擊落，但區內過往未有攔截巡航導彈報告。
+
+該枚疑似巡航導彈從俄羅斯進入芬蘭領空，周三在距離 Haapajärvi 彈藥儲存庫約 30 公里地方，遭芬蘭空軍軍機擊落。芬蘭在該儲存庫存放火炮及迫擊炮彈藥。
+
+周三導彈墜落後不久拍攝的空中照片顯示，白雪覆蓋的森林中，出現一處火光明亮但範圍有限的火場，現場冒出大量灰色濃煙。
+
+斯圖布表示：「空軍決定擊落導彈的其中一個原因，是導彈當時位於彈藥儲存庫附近，但這是整個事件中的其中一項因素，我們目前尚未據此作出結論。」
+
+他說：「芬蘭目前並未面臨直接的軍事威脅，但今次事件非常嚴重，亦極不尋常。」
+
+斯圖布補充，已與北約盟國及北約秘書長呂特 (Mark Rutte) 聯絡。
+
+芬蘭東部與俄羅斯接壤，兩國邊境長達 1,340 公里。為應對俄羅斯全面入侵烏克蘭，芬蘭於 2023 年加入北大西洋公約組織 (NATO)，結束維持數十年、歷經冷戰時期的中立政策。
+
+呂特表示，北約與成員國芬蘭堅定團結一致，並將繼續加強北約東翼的防禦能力。
 
 
 ---

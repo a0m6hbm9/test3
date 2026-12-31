@@ -38,22 +38,6 @@
 
 
 ---
-### 股市开盘:KOSPI▼77.82
-
-*2026-12-31 09:01｜中文新闻组*
-
-KOSPI开盘报5160.62点，较前一交易日下跌77.82点。
-
-
----
-### 股市开盘:KOSDAQ▼2.96
-
-*2026-12-31 09:01｜中文新闻组*
-
-KOSDAQ开盘报758.84点，较前一交易日下跌2.96点。
-
-
----
 ### 金正恩向普京致新年贺电 重申全力支持俄罗斯
 
 *2026-12-31 08:53｜刘羽安*
@@ -64,7 +48,7 @@ KOSDAQ开盘报758.84点，较前一交易日下跌2.96点。
 
 金正恩指出，我本人和朝鲜政府将恪守《朝俄全面战略伙伴关系条约》，坚定不移地向你和俄罗斯人民提供坚定的政治支持和一切可能的援助。过去的2026年，是朝俄两国在实现各自理想和目标的征程上进一步深化友谊和战斗情谊，认真负责地展现真诚同盟关系的力量和生命力的意义深远的一年。在巩固当前朝俄关系的积极发展趋势并向新领域逐步加以扩大方面，我始终最重视同你的战略沟通。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2024%2F06%2F20%2FPYH2024062012040004200_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2024/06/20/PYH2024062012040004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：2024年6月，在平壤，金正恩（右）与普京举行会晤。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -96,9 +80,9 @@ KOSDAQ开盘报758.84点，较前一交易日下跌2.96点。
 
 2026年12月24日韩国主要报纸头条新闻
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F30%2FMYH20261230016900038_P1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/31/MYH20261231001400038_P1.jpg?w=1200&ssl=1&quality=75"></div>
 
-韩综股指2026年收官报5177.8点 较去年末涨近23%
+首尔多地将举行跨年活动 地铁公交延时运行
 
 2026年12月31日韩国主要报纸头条新闻
 
@@ -110,9 +94,9 @@ KOSDAQ开盘报758.84点，较前一交易日下跌2.96点。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122704710001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：首尔一家大型超市 韩联社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F30%2FMYH20261230016900038_P1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/31/MYH20261231001400038_P1.jpg?w=1200&ssl=1&quality=75"></div>
 
-韩综股指2026年收官报5177.8点 较去年末涨近23%
+首尔多地将举行跨年活动 地铁公交延时运行
 
 快讯：韩国2026年CPI同比上涨2.7%
 
@@ -178,7 +162,7 @@ KOSDAQ开盘报758.84点，较前一交易日下跌2.96点。
 
 统一部分析认为，朝鲜将对美政策与金正恩和特朗普的私人关系分开对待，继续为朝美对话的可能性留下空间。关于金正恩强调今年调遣洲际弹道导弹（ICBM）并将于明年新设ICBM部队等内容，统一部认为，此举意在对美炫耀战略核武能力，增加谈判筹码。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123005350004200_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123005350004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 据朝鲜中央电视台12月30日报道，朝鲜第十五届最高人民会议第二次会议于28日至29日在平壤议事堂举行，国务委员会委员长金正恩发表施政演说。 韩联社/朝鲜央视（图片仅限韩国国内使用，严禁转载复制）
 
@@ -276,7 +260,7 @@ KOSPI当天低开1.49%（77.82点），报5160.62点，之后跌势持续，一�
 
 韩国外交部30日发表评论，对美古局势进一步升级的可能性表示担忧，并呼吁有关各方通过外交手段和平解决问题。这是自美国空袭古巴之后，韩国政府首次就此发表评论。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F30%2FACK20261230004300881_02_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/30/ACK20261230004300881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 据朝中社12月30日报道，朝鲜第十五届最高人民会议第二次会议于28日至29日在平壤议事堂举行，国务委员会委员长金正恩发表施政演说。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -290,7 +274,7 @@ KOSPI当天低开1.49%（77.82点），报5160.62点，之后跌势持续，一�
 
 据朝中社30日报道，普京29日向金正恩发送新年贺信。普京评价称，今年俄朝关系实现了飞跃式发展，符合全面战略伙伴关系的精神。俄朝两国在政治、经贸和人文等诸多方面积极开展合作，议会高层对话积极推进，地方之间的合作也取得了成果。普京还强调，毋庸置疑，我将继续同金正恩委员长就紧迫的双边问题、地区及国际问题开展对话，并推进“最为紧密的共同项目”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2025%2F09%2F04%2FPYH2025090401820088100_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2025/09/04/PYH2025090401820088100_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：据朝中社2025年9月4日报道，访华出席中国人民抗日战争暨世界反法西斯战争胜利80周年纪念活动的朝鲜国务委员会委员长金正恩（左）前一天在北京钓鱼台国宾馆同俄罗斯总统普京举行会谈。图为二人握手合影。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -329,6 +313,26 @@ KOSDAQ收盘报779.11点，较前一交易日上升17.31点。
 *2026-12-30 15:31｜中文新闻组*
 
 KOSPI收盘报5177.80点，较前一交易日下跌60.64点。
+
+
+---
+### 15：30外汇汇率:1美元=1333.0韩元
+
+*2026-12-30 15:30｜中文新闻组*
+
+韩元对美元汇率报1333.0，较前一交易日下跌2.7韩元。
+
+
+---
+### YG娱乐新人男女团体明年将双双出道
+
+*2026-12-30 15:18｜全寅庆*
+
+韩联社首尔12月30日电 经纪公司YG娱乐30日表示，公司将于明年推出新人男团和女团。
+
+这将是YG成立以来首次在同一年推出新人男女团体。YG新男团和新女团将分别时隔7年和3年诞生。两支团体正在录制样品，YG计划待主打歌确定之后公开具体的出道安排。
+
+YG此前先行公开新女团“NEXT MONSTER”（暂名）一部分成员，包括EVELLI、CHANYA和KAYCI。新男团成员尚未公开。（完）
 
 
 ---
@@ -402,12 +406,6 @@ KOSPI收盘报5177.80点，较前一交易日下跌60.64点。
 
 12月29日，在首尔汝矣岛，韩国国会召开全体会议。 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123103940088100_P2.jpg&q=75"></div><p align="center"><em>光化门广场爱心温度塔</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123016930088100_P2.jpg&q=75"></div><p align="center"><em>李在明夫妇走访福利机构</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123013760088100_P2.jpg&q=75"></div><p align="center"><em>喂羊迎新岁</em></p>
-
 
 ---
 ### 古巴驻韩大使：望国际社会谴责美国打击古巴
@@ -459,12 +457,6 @@ KOSPI收盘报5177.80点，较前一交易日下跌60.64点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F05%2F26%2FPYH2026052614110001300_P4.jpg&q=75"></div>
 
 资料图片：5月26日，在庆尚南道昌原市，韩国总统李在明出席未来国防战略委员会第一次会议，并听取有关核动力潜艇研发计划的报告。 韩联社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123103940088100_P2.jpg&q=75"></div><p align="center"><em>光化门广场爱心温度塔</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123016930088100_P2.jpg&q=75"></div><p align="center"><em>李在明夫妇走访福利机构</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123013760088100_P2.jpg&q=75"></div><p align="center"><em>喂羊迎新岁</em></p>
 
 
 ---
@@ -535,12 +527,6 @@ KOSPI收盘报5177.80点，较前一交易日下跌60.64点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F28%2FPYH2026122813620001300_P4.jpg&q=75"></div>
 
 12月28日，在中央政府果川办公楼，检察总长人选推荐委员会委员长文武一发言。 韩联社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123103940088100_P2.jpg&q=75"></div><p align="center"><em>光化门广场爱心温度塔</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123016930088100_P2.jpg&q=75"></div><p align="center"><em>李在明夫妇走访福利机构</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123013760088100_P2.jpg&q=75"></div><p align="center"><em>喂羊迎新岁</em></p>
 
 
 ---
@@ -618,6 +604,12 @@ KOSPI收盘报5177.80点，较前一交易日下跌60.64点。
 
 12月28日，在青瓦台，韩国总统李在明（左）向国情院院长康锦实颁发任命书。 韩联社/青瓦台供图（图片严禁转载复制）
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123103940088100_P2.jpg&q=75"></div><p align="center"><em>光化门广场爱心温度塔</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123016930088100_P2.jpg&q=75"></div><p align="center"><em>李在明夫妇走访福利机构</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123013760088100_P2.jpg&q=75"></div><p align="center"><em>喂羊迎新岁</em></p>
+
 
 ---
 ### 李在明发文驳斥在野党所谓“独裁宣言”指责
@@ -690,13 +682,11 @@ KOSPI收盘报5177.80点，较前一交易日下跌60.64点。
 
 据朝中社12月30日报道，朝鲜第十五届最高人民会议第二次会议于28日至29日在平壤议事堂举行，国务委员会委员长金正恩（中）发表施政演说。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123103940088100_P2.jpg&q=75"></div><p align="center"><em>光化门广场爱心温度塔</em></p>
 
----
-### 15：30外汇汇率:1美元=1333.0韩元
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123016930088100_P2.jpg&q=75"></div><p align="center"><em>李在明夫妇走访福利机构</em></p>
 
-*2026-12-30 15:30｜中文新闻组*
-
-韩元对美元汇率报1333.0，较前一交易日下跌2.7韩元。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123013760088100_P2.jpg&q=75"></div><p align="center"><em>喂羊迎新岁</em></p>
 
 
 ---
@@ -735,12 +725,6 @@ KOSDAQ开盘报758.84点，较前一交易日下跌2.96点。
 *2026-12-29 15:33｜中文新闻组*
 
 KOSDAQ收盘报761.80点，较前一交易日上升24.10点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123103940088100_P2.jpg&q=75"></div><p align="center"><em>光化门广场爱心温度塔</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123016930088100_P2.jpg&q=75"></div><p align="center"><em>李在明夫妇走访福利机构</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123013760088100_P2.jpg&q=75"></div><p align="center"><em>喂羊迎新岁</em></p>
 
 
 ---
@@ -804,6 +788,12 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 KOSPI开盘报5181.18点，较前一交易日上升42.09点。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123103940088100_P2.jpg&q=75"></div><p align="center"><em>光化门广场爱心温度塔</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123016930088100_P2.jpg&q=75"></div><p align="center"><em>李在明夫妇走访福利机构</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123013760088100_P2.jpg&q=75"></div><p align="center"><em>喂羊迎新岁</em></p>
+
 
 ---
 ### 股市开盘：KOSDAQ▲3.83
@@ -812,8 +802,10 @@ KOSPI开盘报5181.18点，较前一交易日上升42.09点。
 
 KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123103940088100_P2.jpg&q=75"></div><p align="center"><em>光化门广场爱心温度塔</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123016930088100_P2.jpg&q=75"></div><p align="center"><em>李在明夫妇走访福利机构</em></p>
+---
+### 股市收盘：KOSDAQ▲0.47
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123013760088100_P2.jpg&q=75"></div><p align="center"><em>喂羊迎新岁</em></p>
+*2026-12-28 15:33｜中文新闻组*
+
+KOSDAQ收盘报737.70点，较前一交易日上升0.47点。

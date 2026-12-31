@@ -1,10 +1,92 @@
+### 满18岁自动登记公积金 每年增约50万年轻会员
+
+*2026-12-31 02:24｜马新社*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/02/3b32f947ef4caefad53d231490c2bca7.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>满18岁自动登记公积金 每年增约50万年轻会员</em></p>
+
+（吉隆坡31日讯）年满18岁自动登记成为雇员公积金局会员的措施一旦生效，预计每年将有约50万名大马年轻人纳入国家退休储蓄体系。
+
+根据大马统计局的数据，公积金局目前拥有逾1860万名会员，随着这项措施的落实，会员人数将进一步增加。
+
+首相拿督斯里安华于10月9日提呈2027年财政预算案时宣布这项措施，旨在鼓励国人提早储蓄退休金。
+
+他当时在下议院说：“为加强社会保障，每名公民年满18岁时将自动登记成为公积金会员，以便及早开始储蓄退休金。”
+
+尽管公积金局尚未公布落实日期及运作详情，但其“退休收入充足”框架下的两项改进措施将于2027年1月1日生效。
+
+这包括将60岁会员的基本储蓄标准从27万令吉提高至30万令吉，以及将55岁以下会员提领超额储蓄的门槛，从110万令吉提高至120万令吉。
+
+这项措施推出之际，会员人数正呈现强劲增长态势，2026年首9个月公积金局新增近65万9000名会员，截至9月30日的会员总数增至逾1860万人，包括外籍雇员。
+
+活跃会员增至1120万人，活跃与非活跃会员的比例提升至60比40，另有5万4336名新雇主登记，使活跃雇主增至64万6686名。
+
+2026年第3季的缴纳总额从去年同期的278亿4000万令吉，增长9.34%至304亿4000万令吉，首9个月的自愿缴纳额则达182亿7000万令吉。
+
+公积金局在2027年财案公布后发文告说，自动登记能让更多人参与退休储蓄计划，而现行制度则要求雇主缴纳首笔公积金、雇主直接登记或由个人自行登记。
+
+鉴于政府没有提供启动资金，也没有强制未就业的年轻人缴纳公积金，因此公积金局的数码自愿储蓄渠道将发挥关键作用，鼓励大专生、零工工作者及非正规领域从业者提早储蓄。
+
+统计局的数据显示，2026年中期，在我国的3439万人口中，大马公民占3102万人，其中252万人的年龄介于15至19岁。
+
+统计局向马新社提供的进一步数据显示，2026年共有51万4200名年满18岁的大马公民，17岁公民则有48万9000人。
+
+该局说，预计18岁公民人数将在2027年达到49万7100人，2028年增至54万1500人，随后于2029年降至50万1100人。
+
+预计这一人数将在2030年回升至52万6700人，2031年则为52万5500人。
+
+上述数据显示，2027年至2031年期间，平均每年约有51万8000名大马公民年满18岁，进一步印证公积金局自动登记措施的预期规模。
+
+在每年预计新增上述会员之际，我国人口增长也趋缓，人口自然增长人数从2008年的36万6105人，降至2025年的19万6368人，几乎减半。
+
+2025年的活产婴儿人数降至39万6175人，死亡人数则为19万9807人。
+
+人口自然增长粗率也从2008年的每千人13.3人，降至2025年的每千人5.7人。
+
+人口增长放缓的趋势延续至2026年，首9个月的人口自然增长人数从2025年同期的14万6882人，减少13.9%至12万6422人，第3季的人口增长率则为0.5%。
+
+在此背景下，随着我国人口结构不断变化，自动登记措施预计将让更多大马年轻人参与正规退休储蓄计划，同时鼓励他们更早开始累积储蓄。
+
+另一方面，截至9月30日的首9个月，公积金局的投资总收入从去年同期的639亿9000万令吉增长30%至833亿2000万令吉，2026年第3季的投资收入则增长3%至258亿2000万令吉。
+
+截至9月30日，公积金局的投资资产达1兆5500亿令吉，其中38%投资于海外，而海外投资贡献136亿8000万令吉，占第3季投资收入的53%。
+
+標籤：公积金、18岁以上、自动登记
+
+
+---
+### 赛城非法摆摊月赚逾万 雪邦市议会查封6摊位
+
+*2026-12-31 02:15｜雪兰莪媒体团队*
+
+雪邦市议会四度突击赛城非法摊位并充公6个据点，揭发有人以月租约2000令吉违规出租摊位牟利。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/90de1ac67ac056a680182b0b76f96814.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>赛城非法摆摊月赚逾万 雪邦市议会查封6摊位</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/edc74a47756cceb99845e7213cabf254.jpg?w=1200&ssl=1&quality=75"></div>
+
+（雪邦31日讯）赛城有人未获地方政府批准，以每月约2000令吉租金非法出租摆摊地点。雪邦市议会在接获居民投诉后，已查封6个非法摊位。
+
+房屋及地方政府部副部长艾曼阿蒂拉今日在脸书发文表示，雪邦市议会于12月29日展开“突击与行动”取缔行动。检查发现，有关非法活动涉及未持执照营业的本地小贩和外籍人士。
+
+她透露，这些非法营业活动每月估计可赚取1万2000令吉至1万5000令吉的利润。
+
+她说，这引起严重质疑，反映确实有人通过非法摆摊活动获取暴利，却完全无视法律、环境卫生及公共秩序。
+
+艾曼阿蒂拉指出，尽管当局早前已展开充公行动，并在现场设置禁止牌，但非法摆摊活动仍不断重现。这是执法队伍第四次在同一地点展开取缔行动。
+
+她强调，当局将持续加强执法，以遏止这些严重影响环境卫生和公共秩序的违规活动。
+
+標籤：雪邦市议会、非法摊贩、查封、赛城
+
+
+---
 ### 乌干达女郎走私3.1公斤可卡因 机场关税局起获值逾140万
 
 *2026-12-31 02:02｜马新社*
 
 KLIA关税局破获约140万令吉可卡因走私案，逮捕一名乌干达女子，起获3129克疑似可卡因，女子已被控上庭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2023%2F07%2FDADAH-1.jpg&q=75"></div><p align="center"><em>乌干达女郎走私3.1公斤可卡因 机场关税局起获值逾140万</em></p>
+<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2023/07/DADAH-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌干达女郎走私3.1公斤可卡因 机场关税局起获值逾140万</em></p>
 
 （雪邦31日讯）吉隆坡国际机场关税局日前挫败一宗市值约140万令吉的可卡因走私案，在第一航站楼逮捕一名乌干达籍女子，并起获3,129克疑似可卡因。
 
@@ -62,7 +144,7 @@ KLIA关税局破获约140万令吉可卡因走私案，逮捕一名乌干达女�
 
 雪兰莪蒲种乌达玛公寓惊现垃圾袋弃婴，遗体疑遭从高楼抛下；警方逮捕女婴生母及另一名女子，并援引谋杀条文调查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F12%2F7ea580ed47712b10ffb59036a01616f6.webp&q=75"></div><p align="center"><em>公寓弃婴疑从高楼抛下 警捕生母及另一女助查</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/12/7ea580ed47712b10ffb59036a01616f6.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>公寓弃婴疑从高楼抛下 警捕生母及另一女助查</em></p>
 
 （吉隆坡31日讯）雪兰莪州蒲种乌达玛一座公寓昨日发生弃婴案，一名仍连着脐带的女婴被发现装在绿色垃圾袋内。警方已逮捕两名女子，包括女婴生母，以协助调查。
 
@@ -88,7 +170,7 @@ KLIA关税局破获约140万令吉可卡因走私案，逮捕一名乌干达女�
 
 警方本周二再逮捕2名人士，包括一名网红，以协助调查连锁金店投资诈骗案，被捕人数增至41人，并扣押车辆及冻结资产。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F11483084c58c75478c8d168f691c40e1.jpg&q=75"></div><p align="center"><em>警方再捕2人包括网红 金店诈骗案41人被捕</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/11483084c58c75478c8d168f691c40e1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>警方再捕2人包括网红 金店诈骗案41人被捕</em></p>
 
 （莎阿南31日讯）警方本周二再逮捕2名人士，包括一名网红，以协助调查一家连锁金店的投资诈骗案，被捕人数增至41人。
 
@@ -114,7 +196,7 @@ KLIA关税局破获约140万令吉可卡因走私案，逮捕一名乌干达女�
 
 *2026-12-31 01:17｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F06%2Fbdfb3ad5210d981a9d03e22c55f6655c.jpg&q=75"></div><p align="center"><em>巫统遵元首谕令 1月9日特大敲定党立场</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/06/bdfb3ad5210d981a9d03e22c55f6655c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巫统遵元首谕令 1月9日特大敲定党立场</em></p>
 
 （吉隆坡31日讯）巫统宣传主任拿督斯里阿莎丽娜宣布，巫统将于明年1月9日召开特别代表大会，以敲定该党立场。
 
@@ -136,15 +218,15 @@ KLIA关税局破获约140万令吉可卡因走私案，逮捕一名乌干达女�
 
 *2026-12-31 01:01｜Nadhirah Fattah*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2021%2F08%2Fe27d0cca0703c5df01c0e31946b16dde.jpg&q=75"></div><p align="center"><em>雪州不只追求访客人数 推动旅游更重视地方经济效益</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2021/08/e27d0cca0703c5df01c0e31946b16dde.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪州不只追求访客人数 推动旅游更重视地方经济效益</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F04%2F73974ebea66458f87815257f4912c06a.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/04/73974ebea66458f87815257f4912c06a.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F0d95f672fe7904b23179ac7a50ae6a20.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/0d95f672fe7904b23179ac7a50ae6a20.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2F03f111f4587cc75d8e654479c271a39f.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/03/03f111f4587cc75d8e654479c271a39f.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2F8d3056aed15dfaf71039009d986b247e.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/03/8d3056aed15dfaf71039009d986b247e.jpg?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南31日讯）雪兰莪州政府将加强以社区为基础及体验式旅游，确保旅游业带来的经济效益能够惠及当地经营者及社区居民。
 
@@ -156,7 +238,7 @@ KLIA关税局破获约140万令吉可卡因走私案，逮捕一名乌干达女�
 
 黄瑞林接受《雪兰莪媒体》访问时，这么指出。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F719df6324937de6a4585f406582eab9a.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/719df6324937de6a4585f406582eab9a.jpg?w=1200&ssl=1&quality=75"></div>
 
 他说，雪州政府自2025年1月推行 雪州旅游年 以来，从中汲取了多项经验，其中一项重要启示，就是必须加强社区参与，让旅游业的经济效益真正落到基层。
 
@@ -164,7 +246,7 @@ KLIA关税局破获约140万令吉可卡因走私案，逮捕一名乌干达女�
 
 他说，持续且有针对性地举办全年活动，已证明比单纯举办季节性活动更有效，尤其结合富有创意的数码宣传，更能扩大旅游推广成效。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F12%2Fdf12c0a395a43b1344c40dd6f878c88e.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/12/df12c0a395a43b1344c40dd6f878c88e.jpg?w=1200&ssl=1&quality=75"></div>
 
 与此同时，他认为，州政府、地方政府及本地业者之间必须加强合作，确保各县区能够均衡地展示各自的特色及独特旅游产品。
 
@@ -681,56 +763,6 @@ KLIA关税局破获约140万令吉可卡因走私案，逮捕一名乌干达女�
 另一方面，他说，该机构已在10月底，即东北季候风来临前向各州政府拨出灾难行动资金，以协助地方官员展开灾害管理工作。
 
 標籤：NADMA、水灾、强降雨
-
-
----
-### 疑持镰刀虐狗致死 男子向加影警方自首
-
-*2026-12-30 08:06｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F420d949456963ebc4cf0cad59000cc21.webp&q=75"></div><p align="center"><em>疑持镰刀虐狗致死 男子向加影警方自首</em></p>
-
-（莎阿南30日讯）一名男子涉嫌在加影斯里布特拉镇（Bandar Seri Putra）一座公寓内，使用镰刀虐待一只狗，昨日前往加影警区总部自首。
-
-雪兰莪州兽医局（DVSSEL）指出，随着有关事件的闭路电视（CCTV）画面在网上流传，当局于上周六傍晚6时36分，通过MyAnimalWelfare系统接获相关投报。
-
-当局于上周日从加影锡米山一家私人兽医诊所，扣押涉事狗只的尸体。
-
-该局今日发文告指出，初步检查发现，狗只右前腿及嘴巴右侧均有伤口。
-
-“有关狗只的尸体已送往中区兽医实验室解剖，以查明死因。”
-
-据《每日都会》（Harian Metro）报道，雪州兽医局也联合警方突击检查相信是嫌犯住处的住宅，并起获一把疑似用于干案的镰刀。
-
-当局援引2015年动物福利法令第29（1）（e）条文调查此案。一旦罪成，可被判罚款2万至10万令吉，或监禁最高3年，或两者兼施。
-
-调查报告将提呈雪兰莪州检控办公室，以采取进一步行动。
-
-標籤：雪州兽医局、虐待动物、锡米山
-
-
----
-### 政府开拓经济机会提高家庭收入 赛夫丁：提供乡区青年技能培训
-
-*2026-12-30 07:42｜马新社*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F075922ce2fefad5ff5a6795dc5236008.jpg&q=75"></div><p align="center"><em>政府开拓经济机会提高家庭收入 赛夫丁：提供乡区青年技能培训</em></p>
-
-（布城30日讯）乡村及区域发展部长拿督斯里赛夫丁纳苏申指出，昌明政府在推动国家乡区发展议程中，持续着重于开拓经济机会、扶持本地企业家及提高家庭收入。
-
-他在脸书发文表示，相关努力也包括为年轻一代提供教育机会及技能培训。
-
-他说，有关举措由乡区部属下的5个区域发展局共同推动，即柔佛东南部发展局（KEJORA）、登嘉楼中部发展局（KETENGAH）、吉兰丹南部发展局（KESEDAR）、吉打区域发展局（KEDA），以及槟城区域发展局（PERDA）。
-
-“各局负责的区域各有特色与发展潜能，但拥有共同目标，即提升人民的生活水平与福祉。乡区发展不仅是修建道路、提供基本设施或开发住宅区。”
-
-周一正式出任乡区部长的赛夫丁，也分享上述5个发展局的职责，并形容它们多年来在推动发展及提升乡区社区福祉方面，发挥重要作用。
-
-“在我看来，它们是国家乡区发展议程中的无名英雄，每天在前线努力工作，开拓机会，协助改善人民生活。”
-
-他希望各区域的发展成果能够转化为人民在日常生活中切实感受到的改变。
-
-標籤：乡村及区域发展部、赛夫丁纳苏申、企业家、昌明政府
 
 
 ---
