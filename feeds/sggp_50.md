@@ -144,45 +144,19 @@
 
 
 ---
-### 越南自主研发制造的首架直升机成功完成技术试飞
-
-*2026-12-31 10:37*
-
-据越通社报道，由越南工程师团队自主研发、设计与制造的直升机首次成功完成试飞。这一重要里程碑标志着越南在掌握航空技术的征程中迈出新步伐，为提升越南国防工业的自主能力作出贡献。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_31/img-0046-5765.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>越南自主研发制造的首架直升机成功完成技术试飞。视频截图</em></p>
-
-12月30日下午，在走访慰问即将完成兵役义务的总参谋部第144旅士官和士兵并合影留念时，党中央政治局委员、政府副总理、国防部长潘文江大将高兴地通知称，军队电信工业集团（Viettel）已成功完成越南自主研发制造的首架直升机的技术试飞。
-
-据军队电信工业集团消息，12月30日上午，该集团组织开展了由Viettel航空技术中心自主研发的VT-H1直升机的首次试飞。党中央委员、中央军委常务委员、国防部副部长范怀南上将到场观摩并指导试飞工作。
-
-VT-H1直升机成功完成首次试飞，标志着该项目实现重要转折，由研发、地面测试及专用试验系统测试阶段迈入实际飞行测试阶段。这也是Viettel在构建直升机研发、设计、制造能力并逐步掌握相关核心技术进程中取得的初步成果。
-
-该项目旨在掌握直升机的各项核心技术与系统，涵盖机身、外壳、无线电监测系统、飞行控制系统以及航空电子和机械系统等。借此逐步形成国内航空产品的研发与制造能力，摆脱对外部技术的完全依赖。
-
-范怀南上将在活动上发表讲话时强调，研发制造军民两用飞机是一项具有战略意义的任务，有助于提升越南国防工业的自主能力，同时为发展国内航空工业奠定基础。
-
-范怀南上将要求Viettel继续与各有关职能机构和单位密切配合，对首次试飞结果开展全面、客观、科学的评估；在此基础上，进一步完善设计，提升产品质量和可靠性，并制定严密、科学的后续阶段试飞计划，确保绝对安全。
-
-VT-H1直升机研发制造取得的初步成功，充分体现了Viettel干部、工程师和员工队伍在接触并逐步掌握航空领域新锐、复杂技术方面的主动精神、创新意识与坚定决心。这不仅是Viettel发展历程中值得关注的里程碑，还有助于彰显越南在航空技术研发与自主掌控道路上迈出的坚实步伐。
-
-標籤：越南直升机、VT-H1、Viettel、军队电信、航空技术、首次试飞、自主研发、直升机制造、国防工业、航空工业
-
-
----
 ### 胡志明市市委常务副书记阮文得向贫困者赠送礼物
 
 *2026-12-31 10:24｜阮新、黎釵*
 
 12月31日上午，党中央委员、胡志明市市委常务副书记阮文得在胡志明市巴点乡，向巴点、春泰山、东盛和福门4个乡的贫困家庭及劳动者赠送200份礼物，迎接2027年丁未年春节。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_31/img-0040-8695.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>市委常务副书记阮文得向贫困家庭及劳动者赠送礼物。越勇摄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_31%2Fimg-0040-8695.jpeg&q=75"></div><p align="center"><em>市委常务副书记阮文得向贫困家庭及劳动者赠送礼物。越勇摄</em></p>
 
 仪式上，市委常务副书记阮文得表示，2026年，在党中央的辅助、市领导的坚定决心，以及人民和企业的同心协力与支持下，本市经济社会发展取得多项积极成果。大多数指标均达到或超过计划目标，其中经济增长率达10.12%，财政收入超过1000万亿元，公共投资资金到位率达100%，社会保障工作继续受到重视和关怀。
 
 阮文得常务副书记强调，此次赠送的200份礼物，体现了市领导对一直以来支持胡志明市发展、为城市建设作出贡献的群众的关怀与感谢。阮文得同志希望群众继续努力克服困难，为城市发展作出贡献。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_31/img-0041-4899.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Xa_hoi</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_31%2Fimg-0041-4899.jpeg&q=75"></div><p align="center"><em>Xa_hoi</em></p>
 
 市委常务副书记阮文得向人民赠送礼物。越勇摄
 
@@ -198,13 +172,13 @@ VT-H1直升机研发制造取得的初步成功，充分体现了Viettel干部�
 
 12月30日下午，党中央委员、胡志明市委副书记、市人委会主席黎国峰主持会议，与36个坊、乡讨论2026年经济社会情况及2027年重点任务和措施。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_31/img-0023-627.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>市人委会主席黎国峰在会议总结时发表讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_31%2Fimg-0023-627.jpeg&q=75"></div><p align="center"><em>市人委会主席黎国峰在会议总结时发表讲话。</em></p>
 
 总结会议时，市人委会主席黎国峰高度评价各地方在2026年所作出的努力。
 
 黎国峰主席强调，36个坊、乡所在区域约占全市总面积的40%、总人口的五分之一，以及全市工业区总面积的51.4%。这是推动胡志明市提高工业比重、实现可持续增长的重要动力区域。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_31/img-0024-6147.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Ctri</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_31%2Fimg-0024-6147.jpeg&q=75"></div><p align="center"><em>Ctri</em></p>
 
 富安坊人委会主席陈宝林在会议上发表意见。
 
@@ -212,7 +186,7 @@ VT-H1直升机研发制造取得的初步成功，充分体现了Viettel干部�
 
 在规划和投资方面，黎国峰主席责成胡志明市规划与建筑厅协助各坊、乡加快具体落实规划；各地方须加强跨坊、乡分区规划协调，将共同发展利益放在首位。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_31/img-0025-1955.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_31%2Fimg-0025-1955.jpeg&q=75"></div>
 
 宝鹏乡人委会主席阮友论在会议上发表意见。
 
@@ -222,7 +196,7 @@ VT-H1直升机研发制造取得的初步成功，充分体现了Viettel干部�
 
 市人委会主席黎国峰强调：“市政府将以数据库为基础开展管理和调度。各地方有责任完整、定期提供和更新数据，包括居民及企业的投资活动，确保准确、全面统计对经济增长作出贡献的资源。各地方的任务执行成果将通过数据系统进行评估。”
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_31/img-0026-2509.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_31%2Fimg-0026-2509.jpeg&q=75"></div>
 
 市司法厅厅长阮氏红幸答复地方提出的建议。
 
@@ -244,7 +218,7 @@ VT-H1直升机研发制造取得的初步成功，充分体现了Viettel干部�
 
 据越通社报道，党中央书记处常务书记陈锦秀要求各级党委、各机关和地方集中力量，加强领导和指导，坚决落实各项任务，力争实现2027年经济增长超过10%的目标；同时统筹推进党的建设、制度完善、干部工作改革和数字化转型。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_31/img-0032-224.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>陈锦秀在党中央总部主持召开2026年第四季度工作例会暨2027年任务部署会议。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_31%2Fimg-0032-224.jpeg&q=75"></div><p align="center"><em>陈锦秀在党中央总部主持召开2026年第四季度工作例会暨2027年任务部署会议。图自越通社</em></p>
 
 12月30日下午，党中央书记处常务书记陈锦秀在党中央总部主持召开2026年第四季度工作例会暨2027年任务部署会议。
 
@@ -252,7 +226,7 @@ VT-H1直升机研发制造取得的初步成功，充分体现了Viettel干部�
 
 在党的建设和政治体系建设方面，要继续全面推进党的廉洁、坚强建设，完善组织机构，提高干部队伍素质，加强检查、监督和党纪执行，强化权力制约，主动预防和打击腐败、浪费及消极现象。创新决议、指示的制定和发布方式，做到简明易懂、便于执行，明确具体目标，并以实际成果作为可量化的衡量标准。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_31/img-0033-4953.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Ctri</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_31%2Fimg-0033-4953.jpeg&q=75"></div><p align="center"><em>Ctri</em></p>
 
 党中央书记处常务书记陈锦秀发表讲话。图自越通社
 
@@ -300,6 +274,42 @@ VIFC-HCMC成员银行若能按照国际标准在当地提供这些服务，将�
 
 
 ---
+### 苏林总书记、国家主席：政策建议绝不能受局部利益和利益集团左右
+
+*2026-12-30 19:21*
+
+据越通社报道，党中央总书记、国家主席苏林要求中央政策与战略部加强战略研究和预测，确保各项政策建议始终立足国家和民族利益，绝不能受到局部利益和利益集团左右。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_30%2Fanh-2-8738.jpeg&q=75"></div>
+
+12月30日下午，中央政策与战略部在河内举行2026年工作总结暨2027年工作部署会议。苏林总书记、国家主席出席会议并发表指导讲话。
+
+苏林总书记、国家主席指出，2027年是加快落实党“十四大”决议的关键一年。越南力争实现GDP增长10%以上，同时保持宏观经济稳定、控制通胀，确保经济运行在合理区间。制定发展政策时，必须着眼长远，谋划能够支撑整个任期经济持续高速增长的动力。
+
+他要求中央政策与战略部主动研究、提出重大政策主张，同时密切跟踪中央关于继续革新和完善党的领导方式、执政方式的第29号《决议》的具体化和落实情况。
+
+谈及战略研究和预测工作，苏林总书记、国家主席强调，预测必须客观、准确，为中央决策留出充足的研究和研判时间，确保及时作出决策。目标越高，对预测工作的要求也越高。不能以既定目标代替客观预测，否则既无法准确判断实现目标的难度，也难以提出有针对性的解决方案。
+
+对于下一阶段的重点工作，他要求集中力量和智慧，认真准备提交第十四届党中央执委会第五次全体会议的各项提案；深入研究人口变化、社会结构演变以及社会治理面临的新要求。经济发展必须与文化发展相协调，切实确保民生和人的安全，不断提高人民生活水平和生活质量。同时，要进一步提高政策审议质量，密切跟踪中央决策落实情况，创新研究方法，广泛汇聚国内外专家学者的智慧。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_30%2Fanh-23-8022.jpeg&q=75"></div>
+
+苏林总书记、国家主席发表讲话。
+
+在历史总结和长远战略研究方面，苏林总书记、国家主席责成中央政策与战略部主任牵头负责1975年至1986年历史阶段总结工作，为总结党领导越南革命100周年和《纲领》实施40周年作准备。重点是厘清基层探索和创新实践对党的革新路线形成所发挥的重要作用。此外，该部门将与胡志明国家政治学院合作，研究2030年至2130年国家发展方向。
+
+苏林总书记、国家主席还要求加强党的组织建设、机关建设和干部队伍建设，不断提高履职能力。对党组织和主要负责人的考核，首先要看政治任务完成情况；对科研干部，则要注重考察研究成果质量和实际贡献。
+
+他强调，每一名干部、党员都必须始终把国家和民族利益放在首位。领导干部要善于倾听，特别是认真听取不同意见，鼓励干部大胆发表见解。中央政策与战略部要注重培养和使用政治立场坚定、专业功底扎实、具有战略思维和跨学科研究能力的干部。科研诚信还必须体现在严守言论纪律、切实履行维护党和国家秘密的责任上。
+
+此前，在会议开幕式上，中央政策与战略部主任阮青毅表示，2026年是落实党“十四大”决议的第一年，也是越南迈入新发展阶段的开局之年。新阶段的发展目标更高、任务要求更严，着眼于实现2030年和2045年国家发展目标。
+
+面对复杂多变、充满不确定性的国际形势，越南革新发展模式、完善体制机制、培育新的增长动力以及增强经济自主能力、提升生产率、发展质量、经济效益和竞争力的任务日益紧迫。这对战略研究和政策建言工作提出了更高要求，尤其需要进一步解放思想、拓展战略视野、提升形势研判和预测能力。
+
+標籤：中央政策与战略部、战略研究、形势预测、国家利益、民族利益、经济增长、宏观经济稳定、党“十四大”决议、干部队伍建设
+
+
+---
 ### 各华人单位携手市慈善妇女会关爱偏远区贫困户
 
 *2026-12-30 10:55｜更新：2026-12-30 14:51｜心雨*
@@ -330,6 +340,32 @@ VIFC-HCMC成员银行若能按照国际标准在当地提供这些服务，将�
 
 
 ---
+### 美国库存增加 国际油价下跌3%
+
+*2026-12-31 11:44｜庆漓*
+
+12月30日交易日，国际油价下跌约3%，但全年涨幅仍有望创下2021年以来最高水平。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_31/img-0037-4958.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国新泽西州林登市的一家炼油厂。新华社</em></p>
+
+收盘时，布伦特原油价格下跌2.34美元（2.62%），至每桶87.03美元；美国西得克萨斯中质原油（WTI）价格下跌2.57美元（3.26%），至每桶76.36美元。全年布伦特原油价格上涨43%，美国原油价格上涨33%。
+
+当天油价下跌主要受美国原油库存意外增加影响，其影响超过胡塞武装再次袭击沙特阿拉伯及美国袭击古巴所带来的影响。
+
+截至12月25日的一周，美国原油库存增加500万桶，达到4亿2830万桶，与分析师此前预测减少210万桶的情况完全相反。
+
+美国能源信息署（EIA）表示，原油库存增加是由于炼油厂降低加工量，以及出口活动放缓所致。
+
+三菱日联金融集团（MUFG）的分析师认为，美国原油库存增加，加上市场预期2027年全球供应将明显过剩，正不断加大油价下行压力，尽管中东地区仍存在军事冲突再次升级的潜在风险。
+
+同日，能源服务公司贝克休斯（Baker Hughes）公布报告显示，美国能源企业目前的钻井平台总数较去年同期增加约12.5%。正在运作的钻井平台数量被视为预测未来开采产量的先行指标。
+
+此外，KCM Trade首席市场分析师蒂姆·沃特勒（Tim Waterer）认为，中东通过管道系统及船舶间转运的石油出口量，与美伊冲突爆发后不久的低谷相比，目前保持相对稳定。他指出，目前这一水平足以抵消针对海湾地区海上运输活动的袭击所造成的影响。
+
+標籤：国际油价、原油库存、美国库存、布伦特原油、西得克萨斯原油、WTI、美国能源署、炼油厂、石油出口、钻井平台
+
+
+---
 ### 著名音乐家范宣逝世
 
 *2026-12-31 10:58｜永春*
@@ -353,6 +389,32 @@ VIFC-HCMC成员银行若能按照国际标准在当地提供这些服务，将�
 范宣音乐家曾在越南之声广播电台、越南电视台及广播电视委员会工作。凭借对国家音乐事业的贡献，他于2001年获颁国家文学艺术奖，2012年获颁胡志明奖文学艺术奖。
 
 標籤：范宣、音乐家、音乐创作、儿童歌曲、南风报、范琼、宫廷雅乐、越南之声、越南电视台、杜鸿军
+
+
+---
+### 越南自主研发制造的首架直升机成功完成技术试飞
+
+*2026-12-31 10:37*
+
+据越通社报道，由越南工程师团队自主研发、设计与制造的直升机首次成功完成试飞。这一重要里程碑标志着越南在掌握航空技术的征程中迈出新步伐，为提升越南国防工业的自主能力作出贡献。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_31/img-0046-5765.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>越南自主研发制造的首架直升机成功完成技术试飞。视频截图</em></p>
+
+12月30日下午，在走访慰问即将完成兵役义务的总参谋部第144旅士官和士兵并合影留念时，党中央政治局委员、政府副总理、国防部长潘文江大将高兴地通知称，军队电信工业集团（Viettel）已成功完成越南自主研发制造的首架直升机的技术试飞。
+
+据军队电信工业集团消息，12月30日上午，该集团组织开展了由Viettel航空技术中心自主研发的VT-H1直升机的首次试飞。党中央委员、中央军委常务委员、国防部副部长范怀南上将到场观摩并指导试飞工作。
+
+VT-H1直升机成功完成首次试飞，标志着该项目实现重要转折，由研发、地面测试及专用试验系统测试阶段迈入实际飞行测试阶段。这也是Viettel在构建直升机研发、设计、制造能力并逐步掌握相关核心技术进程中取得的初步成果。
+
+该项目旨在掌握直升机的各项核心技术与系统，涵盖机身、外壳、无线电监测系统、飞行控制系统以及航空电子和机械系统等。借此逐步形成国内航空产品的研发与制造能力，摆脱对外部技术的完全依赖。
+
+范怀南上将在活动上发表讲话时强调，研发制造军民两用飞机是一项具有战略意义的任务，有助于提升越南国防工业的自主能力，同时为发展国内航空工业奠定基础。
+
+范怀南上将要求Viettel继续与各有关职能机构和单位密切配合，对首次试飞结果开展全面、客观、科学的评估；在此基础上，进一步完善设计，提升产品质量和可靠性，并制定严密、科学的后续阶段试飞计划，确保绝对安全。
+
+VT-H1直升机研发制造取得的初步成功，充分体现了Viettel干部、工程师和员工队伍在接触并逐步掌握航空领域新锐、复杂技术方面的主动精神、创新意识与坚定决心。这不仅是Viettel发展历程中值得关注的里程碑，还有助于彰显越南在航空技术研发与自主掌控道路上迈出的坚实步伐。
+
+標籤：越南直升机、VT-H1、Viettel、军队电信、航空技术、首次试飞、自主研发、直升机制造、国防工业、航空工业
 
 
 ---
@@ -454,7 +516,7 @@ VIFC-HCMC成员银行若能按照国际标准在当地提供这些服务，将�
 
 2026年12月30日，国际经济领域出现多项重要消息。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_31/img-0016-9884.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大不列颠哥伦比亚省三角洲市货运港口景象。新华社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_31%2Fimg-0016-9884.jpeg&q=75"></div><p align="center"><em>加拿大不列颠哥伦比亚省三角洲市货运港口景象。新华社</em></p>
 
 一、加拿大寻求贸易多元化，降低对美国的依赖
 
@@ -466,7 +528,7 @@ VIFC-HCMC成员银行若能按照国际标准在当地提供这些服务，将�
 
 泰国虾业协会主席埃卡波·约德皮尼特表示，自2013年早期死亡综合征（EMS）疫情暴发以来，该国虾业累计损失超过7800亿泰铢（约230亿美元），年收入下降约60%，从1000亿泰铢降至约400亿泰铢。面对疫病、洪灾和出口壁垒，该协会呼吁政府将恢复虾业列为国家优先事项。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_31/img-0017-7213.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Kte</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_31%2Fimg-0017-7213.jpeg&q=75"></div><p align="center"><em>Kte</em></p>
 
 中国江苏省一家工厂生产的电动汽车。新华社
 
@@ -481,62 +543,6 @@ VIFC-HCMC成员银行若能按照国际标准在当地提供这些服务，将�
 12月30日，伦敦金属交易所（LME）铝价跌至18个月来最低水平，3个月期铝合约下跌1.25%，至每吨2518美元；上海期货交易所铝价则跌至43个月来最低水平。LME采取干预措施后，市场供应紧张状况有所缓解，多项预测显示，明年铝市场可能出现供应过剩。
 
 標籤：国际经济、加拿大、马克卡尼、贸易多元化、美国关税、法国电力、核电、泰国虾业、早期死亡综合征、中国电动车
-
-
----
-### 俄乌开始实施新年停火协议
-
-*2026-12-31 08:22｜明州*
-
-俄罗斯与乌克兰新年停火协议于12月31日上午生效。这项由美国斡旋达成的协议预计持续48小时。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_31/img-0019-5606.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯士兵在前线。图片：俄罗斯国际文传电讯社（RIA NOVOSTI）</em></p>
-
-俄罗斯国防部当天发表声明，确认停火令自12月31日0时01分（俄罗斯时间）起至2027年1月2日0时01分止，适用于乌克兰特别军事行动地区。
-
-在此期间，俄罗斯军队将在乌克兰全线停火。俄罗斯国防部警告，俄军将对任何违反停火令的行为作出适当回应。
-
-此前，乌克兰军队总参谋部宣布，停火令适用于所有类型的武器，涵盖乌克兰全境及黑海海域。
-
-另一方面，俄罗斯总统助理尤里·乌沙科夫表示，俄罗斯总统弗拉基米尔·普京已与美国总统唐纳德·特朗普通电话，讨论双方共同关心的问题，包括乌克兰问题。
-
-尤里·乌沙科夫指出，莫斯科与华盛顿同意于2027年1月在阿联酋阿布扎比举行新一轮乌克兰问题谈判，美国总统特使史蒂夫·威特科夫和贾里德·库什纳将参与谈判。
-
-通话中，俄罗斯总统强调，莫斯科希望为乌克兰冲突寻求持久、长期、全面及和平的解决方案，而不只是达成短期停火协议。
-
-与此同时，美国总统表示，已与俄罗斯总统讨论乌克兰冲突，并相信俄罗斯总统确实希望结束冲突、实现和平。
-
-標籤：俄罗斯、乌克兰、新年停火、停火协议、美国斡旋、俄罗斯国防部、乌军、普京、特朗普、尤里乌沙科夫
-
-
----
-### 2026年越南外交成果：越韩关系巩固互信、面向未来
-
-*2026-12-31 07:30*
-
-据越通社报道，在2026年收官，2027年降临这一重要里程碑，越通社驻首尔记者就越韩全面战略伙伴关系取得的突出成就、新合作前景、侨务工作，以及两国建交35周年纪念活动和越南担任2027 APEC东道主之年的外交方向，对越南驻韩国特命全权大使武胡进行了专访。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_30/viet-nam-han-quoc-cung-co-niem-tin-huong-ve-tuong-lai-9254173-8272.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>越通社驻首尔记者对越南驻韩国特命全权大使武胡进行专访。</em></p>
-
-越南驻韩国大使武胡强调，2026年越韩全面战略伙伴关系最显著的印记是两国之间的互信得到明显的提升，其次是各领域合作活动日益走深走实。两国的战略互信通过两国高层互访频繁不断得以深化。2026年两国关系中的另一件特殊事件是国会主席陈青敏于9月对韩国进行的正式访问。
-
-武胡大使认为，2025年苏林总书记访问韩国为2026年的发展奠定了基础；2026年4月李在明总统的访问为两国关系发展打下更加稳固的基础；而国会主席陈青敏访韩之行则为各项合作活动向实质性纵深发展进一步完善了法律框架和法律走廊。
-
-此外，两国合作借此势头在内容上也日益务实，在形式上更加丰富多样和开放，在质量上迈向更高水平。
-
-科学技术与革新创新是发展进程中至关重要的领域。两国在2026年推动这一方向迈出了重要步伐，最具体的是在2026年4月签署的合作总体规划框架，将联合研究、人才培养和专家交流纳入同一轨道。
-
-在旅游和人文交流方面，两国合作空间依然十分广阔。据统计，2026年前11个月，越南吸引韩国游客达近370万人次。除了两国结合文化、美食及当地生活的各类季节性旅游项目和产品之外，这一数据已充分彰显韩国赴越旅游市场的庞大规模与巨大潜力。
-
-在韩国生活的越南人社群不断发展壮大；30多年来，旅韩越南人社群规模已发展至近40万人，日益深度融入当地经济社会生活，在韩国发展进程中的作用也得到越来越广泛的认可。
-
-武胡大使指出，面对地缘政治博弈以及全球安全、政治、经济、文化等方面的忧虑，两国以及东南亚和东北亚两大地区正经历复杂的发展阶段。因此，双方需要寻找共同点、共同利益和共同关切，携手分担、防范风险并迈向可持续发展。
-
-2027年，越南将担任2027年APEC东道主。越南与韩国的携手合作，不仅有助于确保东道主年取得成功，也是两国共同制定贸易与经济领域共同规则、擘画双边关系新发展步伐的契机。
-
-武胡大使相信，凭借当前的基础，韩国将成为2027 APEC年作出特别突出贡献的经济体之一。
-
-標籤：越韩关系、战略互信、高层互访、合作总体规划框架、革新创新、旅游、人文交流、越韩全面战略伙伴关系
 
 
 ---
@@ -754,6 +760,62 @@ VIFC-HCMC成员银行若能按照国际标准在当地提供这些服务，将�
 
 
 ---
+### 俄乌开始实施新年停火协议
+
+*2026-12-31 08:22｜明州*
+
+俄罗斯与乌克兰新年停火协议于12月31日上午生效。这项由美国斡旋达成的协议预计持续48小时。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_31/img-0019-5606.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯士兵在前线。图片：俄罗斯国际文传电讯社（RIA NOVOSTI）</em></p>
+
+俄罗斯国防部当天发表声明，确认停火令自12月31日0时01分（俄罗斯时间）起至2027年1月2日0时01分止，适用于乌克兰特别军事行动地区。
+
+在此期间，俄罗斯军队将在乌克兰全线停火。俄罗斯国防部警告，俄军将对任何违反停火令的行为作出适当回应。
+
+此前，乌克兰军队总参谋部宣布，停火令适用于所有类型的武器，涵盖乌克兰全境及黑海海域。
+
+另一方面，俄罗斯总统助理尤里·乌沙科夫表示，俄罗斯总统弗拉基米尔·普京已与美国总统唐纳德·特朗普通电话，讨论双方共同关心的问题，包括乌克兰问题。
+
+尤里·乌沙科夫指出，莫斯科与华盛顿同意于2027年1月在阿联酋阿布扎比举行新一轮乌克兰问题谈判，美国总统特使史蒂夫·威特科夫和贾里德·库什纳将参与谈判。
+
+通话中，俄罗斯总统强调，莫斯科希望为乌克兰冲突寻求持久、长期、全面及和平的解决方案，而不只是达成短期停火协议。
+
+与此同时，美国总统表示，已与俄罗斯总统讨论乌克兰冲突，并相信俄罗斯总统确实希望结束冲突、实现和平。
+
+標籤：俄罗斯、乌克兰、新年停火、停火协议、美国斡旋、俄罗斯国防部、乌军、普京、特朗普、尤里乌沙科夫
+
+
+---
+### 2026年越南外交成果：越韩关系巩固互信、面向未来
+
+*2026-12-31 07:30*
+
+据越通社报道，在2026年收官，2027年降临这一重要里程碑，越通社驻首尔记者就越韩全面战略伙伴关系取得的突出成就、新合作前景、侨务工作，以及两国建交35周年纪念活动和越南担任2027 APEC东道主之年的外交方向，对越南驻韩国特命全权大使武胡进行了专访。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_30%2Fviet-nam-han-quoc-cung-co-niem-tin-huong-ve-tuong-lai-9254173-8272.jpeg&q=75"></div><p align="center"><em>越通社驻首尔记者对越南驻韩国特命全权大使武胡进行专访。</em></p>
+
+越南驻韩国大使武胡强调，2026年越韩全面战略伙伴关系最显著的印记是两国之间的互信得到明显的提升，其次是各领域合作活动日益走深走实。两国的战略互信通过两国高层互访频繁不断得以深化。2026年两国关系中的另一件特殊事件是国会主席陈青敏于9月对韩国进行的正式访问。
+
+武胡大使认为，2025年苏林总书记访问韩国为2026年的发展奠定了基础；2026年4月李在明总统的访问为两国关系发展打下更加稳固的基础；而国会主席陈青敏访韩之行则为各项合作活动向实质性纵深发展进一步完善了法律框架和法律走廊。
+
+此外，两国合作借此势头在内容上也日益务实，在形式上更加丰富多样和开放，在质量上迈向更高水平。
+
+科学技术与革新创新是发展进程中至关重要的领域。两国在2026年推动这一方向迈出了重要步伐，最具体的是在2026年4月签署的合作总体规划框架，将联合研究、人才培养和专家交流纳入同一轨道。
+
+在旅游和人文交流方面，两国合作空间依然十分广阔。据统计，2026年前11个月，越南吸引韩国游客达近370万人次。除了两国结合文化、美食及当地生活的各类季节性旅游项目和产品之外，这一数据已充分彰显韩国赴越旅游市场的庞大规模与巨大潜力。
+
+在韩国生活的越南人社群不断发展壮大；30多年来，旅韩越南人社群规模已发展至近40万人，日益深度融入当地经济社会生活，在韩国发展进程中的作用也得到越来越广泛的认可。
+
+武胡大使指出，面对地缘政治博弈以及全球安全、政治、经济、文化等方面的忧虑，两国以及东南亚和东北亚两大地区正经历复杂的发展阶段。因此，双方需要寻找共同点、共同利益和共同关切，携手分担、防范风险并迈向可持续发展。
+
+2027年，越南将担任2027年APEC东道主。越南与韩国的携手合作，不仅有助于确保东道主年取得成功，也是两国共同制定贸易与经济领域共同规则、擘画双边关系新发展步伐的契机。
+
+武胡大使相信，凭借当前的基础，韩国将成为2027 APEC年作出特别突出贡献的经济体之一。
+
+標籤：越韩关系、战略互信、高层互访、合作总体规划框架、革新创新、旅游、人文交流、越韩全面战略伙伴关系
+
+
+---
 ### 为越南出口注入新动力
 
 *2026-12-31 06:46*
@@ -790,7 +852,7 @@ VIFC-HCMC成员银行若能按照国际标准在当地提供这些服务，将�
 
 据越通社报道，澳大利亚驻越南大使吉莉安·伯德（Gillian Bird）表示，于2024年建立的越澳全面战略伙伴关系正在多个领域中取得务实成果，其中行动计划为下一阶段双边合作发挥着引领作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_30%2Faustralia-4068.jpeg&q=75"></div><p align="center"><em>澳大利亚驻越南大使吉莉安·伯德。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_30/australia-4068.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>澳大利亚驻越南大使吉莉安·伯德。</em></p>
 
 接受越通社记者采访时，吉莉安·伯德大使评价称，2026年是澳越关系中的重要里程碑。
 
@@ -800,7 +862,7 @@ VIFC-HCMC成员银行若能按照国际标准在当地提供这些服务，将�
 
 在贸易方面，开放澳大利亚袋鼠肉和鹿肉市场将为出口商创造更多机遇。更新后的航空服务协定以及越捷航空（Vietjet）开通飞往新建的西悉尼国际机场（Western Sydney International Airport）航线的计划，将进一步促进两国的旅游、经贸往来和人文交流。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_30%2Fpomelo-8110.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_30/pomelo-8110.jpeg?w=800&ssl=1&quality=75"></div>
 
 越南驻澳大利亚商务处代表、4 Ways Fresh集团、越南小商贩及悉尼批发市场（Sydney Market）工作人员出席越南柚子进入澳大利亚市场推介活动。
 
@@ -826,7 +888,7 @@ VIFC-HCMC成员银行若能按照国际标准在当地提供这些服务，将�
 
 吉莉安大使强调，澳大利亚将继续作为越南所需资源的可靠供应国，并在长期能源转型进程中为越南提供支持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_30%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-va-thu-tuong-australia-gap-go-bao-chi-8946583-2-7950.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_30/potal-tong-bi-thu-chu-tich-nuoc-to-lam-va-thu-tuong-australia-gap-go-bao-chi-8946583-2-7950.jpeg?w=800&ssl=1&quality=75"></div>
 
 对澳大利亚进行国事访问期间，当地时间8月11日中午，党中央总书记、国家主席苏林与澳大利亚总理安东尼·阿尔巴尼斯（Anthony Albanese）在堪培拉举行会谈后共同会见了记者。
 
@@ -912,7 +974,7 @@ VIFC-HCMC成员银行若能按照国际标准在当地提供这些服务，将�
 
 据越通社报道， 2026年即将落下帷幕，世界经济仍面临地缘政治局势不稳定、运输成本高企以及多个主要市场纷纷设置技术壁垒等挑战。在困难重重、变数难测的背景下，越南各拳头经济产业依然创造一项纪录，成为推动增长目标冲线达标的“发射台”。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_30/n-8630.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>附图：同奈市香蕉出口企业进行出口前的包装工序。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_30%2Fn-8630.jpeg&q=75"></div><p align="center"><em>附图：同奈市香蕉出口企业进行出口前的包装工序。</em></p>
 
 投资、贸易、旅游和公共投资等领域均创下纪录
 
@@ -958,7 +1020,7 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 12月30日下午，2026年全国新闻出版工作会议在河内举行。党中央政治局委员、中央书记处书记、中央宣教部部长郑文决出席会议并作指导。会议以现场与线上相结合的方式举行，设有33个分会场。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_30/1000075609-1509.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中央宣教部部长郑文决与各位代表参观2026年新闻出版工作成果展区。图片：光福</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_30%2F1000075609-1509.jpg&q=75"></div><p align="center"><em>中央宣教部部长郑文决与各位代表参观2026年新闻出版工作成果展区。图片：光福</em></p>
 
 根据会议报告，2026年具有特殊意义，是国家开启新发展纪元的开局之年。这一年举行了多项重大政治活动，包括越南共产党第十四次全国代表大会、第十六届国会代表选举，以及2026—2031年任期各级人民议会代表选举。
 
@@ -966,7 +1028,7 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 除了取得的成果外，2026年新闻媒体工作仍存在一些不足之处。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_30/1000075610-6751.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_30%2F1000075610-6751.jpg&q=75"></div>
 
 出席河内会议的代表。图片：光福
 
@@ -985,30 +1047,6 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 六是协调合作关系。统一新闻媒体、出版机构、企业及多渠道管理单位之间的行为准则，加强各方协调配合。
 
 標籤：全国新闻出版工作会议、人工智能、党十四大、数字化转型、新闻代表、新闻行业发展、政治宣传、版权保护、新闻作品质量、新闻出版发展
-
-
----
-### 胡志明市4家大型医院第二、第三分院即将投入运行
-
-*2026-12-30 20:55｜成山*
-
-胡志明市卫生厅12月30日表示，从2027年初起，胡志明市将在远离市中心的地区投入运行各家大型医院的4个新分院，逐步缩小合并后各区域之间的诊疗质量差距。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_30/2aoborn8rfmij59piutrbjbdakmo6qqke7ajxaba-1595.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>嘉定人民医院-富美分院将于2027年1月1日起投入运营。（图：医院提供）</em></p>
-
-继慈裕医院在芹耶设立第二分院、嘉定人民医院在西贡全科医院设立第二分院之后，从2027年初起，胡志明市医疗部门将继续启用以下4个新分院，具体包括：
-
-范玉石医院—范友志分院：通过将范友志肺科医院合并入范玉石医院而设立，发展呼吸系统疾病和结核病的专深诊疗能力。
-
-嘉定人民医院—富美分院：通过将富美区域医疗中心合并入嘉定人民医院而设立，提升急诊、重症监护及多专科诊疗能力，满足居民以及工业区、海港劳动者的健康照料需求。
-
-115人民医院——昆岛分院：通过将昆岛军民医疗中心合并入115人民医院而设立，提高岛上的急诊、重症监护及治疗能力，逐步减少将患者转送至大陆治疗的情况。
-
-守德区域全科医院—濠庄分院： 通过将濠庄区域医疗中心合并入守德区域全科医院而设立，提高当地居民和游客的诊疗质量。
-
-曾志尚副教授、博士、医生表示，胡志明市卫生厅确定，将现有医疗单位合并入大型医院事宜，不仅是重组和健全组织架构，而是旨在提升专业和管理能力，共享高素质人力资源，并发挥地方投资资源的效果。
-
-標籤：医疗部门、医疗中心、肺科医院、呼吸系统疾病、结核病、急诊、重症监护、多专科诊疗、医疗资源、人力资源
 
 
 ---
@@ -1035,6 +1073,36 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 强风和大浪可能危及船舶航行及海上作业安全。
 
 標籤：元旦假期、冷空气、国家气象水文预报中心、降雨、雷暴、龙卷风、雷电、冰雹、强阵风、北部湾
+
+
+---
+### 乂安省逮捕4人 涉嫌非法饲养13只老虎
+
+*2026-12-31 11:24｜玉威*
+
+12月30日下午，乂安省公安厅通报，警方同步展开搜查，逮捕4名涉嫌在乂安省东成乡非法饲养老虎者。
+
+当天上午，乂安省公安厅牵头，联合公安部环境犯罪防治警察局，对东成乡东山村的两处住宅区同步展开搜查。
+
+警方调动500多名干部、警员，分成10个工作组展开搜查，逮捕3人，分别为阮大义（1984年出生）、裴青龙（1969年出生）和阮氏桃（1967年出生，均居住在东山村），涉嫌“非法饲养老虎及藏匿濒危、珍贵、稀有野生动物制品”。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_31/img-0034-2381.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Pluat</em></p>
+
+老虎被关在昏暗的笼舍内。红幸摄
+
+现场，执法人员发现13只被关在笼舍中的老虎，以及51袋装有鳞片的蛇皮袋，总重量超过1.5吨，疑似穿山甲鳞片。扩大调查后，执法人员继续逮捕居住在东山村的胡士幸（1987年出生），涉嫌“非法买卖老虎”。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_31/img-0035-2485.jpeg?w=800&ssl=1&quality=75"></div>
+
+执法人员对老虎实施麻醉，以便将其移出非法饲养场所。红幸摄
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_31/img-0036-8300.jpeg?w=800&ssl=1&quality=75"></div>
+
+执法人员将老虎运送至照料地点。红幸摄
+
+乂安省公安厅正完善案件卷宗，进一步扩大调查范围，依法处理涉案者。
+
+標籤：乂安省、东成乡、东山村、非法饲养、老虎、13只老虎、野生动物、穿山甲鳞片、非法买卖、乂安公安厅
 
 
 ---
@@ -1090,30 +1158,6 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 
 ---
-### 胡志明市交警严查配送员的“堆山”载货行为
-
-*2026-12-30 09:55｜孟灵 / 《新闻与民族报》*
-
-12月29日，胡志明市公安厅交警科通报称，杭青交警队正加强巡逻管控和查处，集中整治外卖及快递配送员违规装载大件超限货物、遮挡车牌编号等潜伏交通安全隐患的突出问题，尤其是在岁末年终货运高峰期间。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_30%2Fdoi-csgt-hang-xanh-xu-ly-tinh-trang-nguoi-giao-hang-shipper-cho-hang-hoa-cong-kenh-7047.jpg&q=75"></div><p align="center"><em>杭青交警队依法查处配送员违规装载大件超限货物行为。图：PC08科</em></p>
-
-胡志明市公安厅交警科认为，时值年终岁末，市民商品运输与寄递需求大幅攀升，上路通行的配送车辆日益增多。然而，部分配送员违规搭载大件超宽货物、堆货超出规定尺寸限制，甚至用货箱、编织袋遮挡车牌的现象仍屡见不鲜，给道路交通安全带来严重隐患。
-
-值得注意的是，遮挡号牌的行为不仅给交警部门抓拍取证及依法查处交通违法带来困难，一旦发生交通事故，特别是涉事驾驶人逃逸离开现场时，还将直接影响肇事车辆的身份核查与追踪侦破工作。
-
-针对上述情况，杭青交警队持续强化路面检查、提示及依法查处力度，助力提升配送从业人员的守法意识，切实预防道路交通事故发生，全力维护辖区交通秩序与安全畅通。
-
-胡志明市公安厅交警科劝喻市民及配送员群体，应根据货物重量和尺寸选用相匹配的运输车辆；严禁超限装载货物，严禁遮挡车牌编号及车辆重要部件。上路行驶前，务必将货物摆放整齐并捆扎牢固，切实保障自身及他人的道路交通安全。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_30%2F1-cac-truong-hop-nguoi-giao-hang-shipper-cho-hang-hoa-cong-kenh-bi-csgt-xu-ly-5574.jpg&q=75"></div><p align="center"><em>1-Các trường hợp người giao hàng (shipper) chở hàng hóa cồng kềnh bị CSGT xử lý.jpg</em></p>
-
-﻿多名违规搭载大件超限货物的配送员被交警依法查处。图：PC08科
-
-標籤：胡志明市、市公安厅、交警科、配送员、超限装载货物、查处力度、交通安全隐患
-
-
----
 ### The Reverie Saigon 以 "精华荟萃" 礼盒敬献团圆佳节与富贵新春祝福
 
 *2026-12-28 15:04*
@@ -1156,17 +1200,17 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 2026年岁末，迎来节庆与年终聚餐的旺季，胡志明市西贡银庭餐厅以丰富多样的美食体系和私密典雅的VIP包间，成为值得考虑的用餐之选亦是年终聚餐一站式解决方案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084555-4304-5909.png&q=75"></div><p align="center"><em>西贡银庭——打造难忘的年终聚餐空间</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084555-4304-5909.png?w=800&ssl=1&quality=75"></div><p align="center"><em>西贡银庭——打造难忘的年终聚餐空间</em></p>
 
 岁末之际，市中心的年终聚餐、家庭聚会及旅游接待需求持续攀升。企业客户与三代同堂的家庭，往往希望寻觅交通便利、私密性好，且菜式丰富、老少皆宜的用餐空间。 西贡银庭座落于繁华的崛起街，空间层次分明。除融合古典与现代中式建筑风格的大堂外，餐厅还设有温馨雅致、隔音良好的 VIP包间，可灵活满足家庭聚会、中型公司宴请乃至隆重商务接待的不同需求。
 
 餐厅的亮点，在于同时兼具两大菜系：传统粤菜与潮州鲜牛肉火锅。粤菜方面，宴席菜单汇聚脆皮烧鸭、蚝油焖鲍鱼、手工点心及锅气十足的热炒等名菜。今年节庆季更推出"三味精华"系列，包括鸡油菌炒凤尾大虾、川味蒜泥火箭鱿鱼及黑松露荔浦香芋扣肉，为宴席增添新意。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084600-6745-8251.png&q=75"></div><p align="center"><em>Screenshot 2026-12-17 084600.png</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084600-6745-8251.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Screenshot 2026-12-17 084600.png</em></p>
 
 二楼现代风格的用餐空间，则是潮州鲜牛肉火锅爱好者的聚会之地，设有可为每位宾客提供独立锅具的 VIP包间。潮州火锅讲究食材的原味鲜美，牛肉按单现切，搭配以牛骨、甘蔗、白萝卜、胡萝卜及香草慢火熬煮八小时的清甜汤底。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084604-597-6556.png&q=75"></div><p align="center"><em>Screenshot 2026-12-17 084604.png</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084604-597-6556.png?w=800&ssl=1&quality=70"></div><p align="center"><em>Screenshot 2026-12-17 084604.png</em></p>
 
 预订生日宴专享优惠: 通过热线或线上渠道预订生日宴，且人数达2位及以上，每位宾客均可获赠寿包寓意吉祥，祝愿健康平安。
 
@@ -1174,7 +1218,7 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 凭借空间、食材与服务的全面用心，西贡银庭将继续作为胡志明市中心中华美食的代表之选，陪伴宾客度过岁末佳节。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084558-8247-4909.png&q=75"></div><p align="center"><em>Screenshot 2026-12-17 084558.png</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084558-8247-4909.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Screenshot 2026-12-17 084558.png</em></p>
 
 西贡银庭是胡志明市中心历史悠久的中华餐厅，以传统粤菜、手工点心及潮州手切鲜牛肉火锅闻名。
 
@@ -1190,7 +1234,7 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 越捷航空（Vietjet）近日获全球权威品牌价值评估机构 Brand Finance 授予 “2026年全球增长最快的航空公司品牌”（Fastest-growing Airline Brand Globally 2026）称号。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_15%2Fvvvvv2-8940-1190.jpg&q=75"></div><p align="center"><em>越捷航空榮获“2026年全球增长最快的航空公司品牌”称号</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_15/vvvvv2-8940-1190.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越捷航空榮获“2026年全球增长最快的航空公司品牌”称号</em></p>
 
 根据Brand Finance发布的《2026年全球航空品牌50强》（Airlines 50 2026）报告，越捷航空的品牌价值较去年同期实现翻倍以上增长，增幅高达117%，达到9.06亿美元。这一亮眼成绩使越捷航空跻身全球增速最快的航空品牌行列，并成功入围全球最具价值航空品牌50强。Brand Finance指出，越捷航空的强劲突破得益于其国际航线网络的持续拓展、旺盛的客运需求、多元化的辅助收入来源以及卓越的运营效率。此前在2025年，越捷航空也曾入选Brand Finance东盟最具价值航空品牌榜单，并蝉联越南最具价值航空品牌。
 
@@ -1198,13 +1242,13 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 目前，越捷航空正持续拓展国际航线版图，不断加大在运营能力、技术创新及多元化服务方面的投入。公司接连斩获多项国际权威大奖，包括世界旅游大奖（World Travel Awards）颁发的“2026年亚洲领先航空品牌”、亚太航空中心（CAPA）授予的“亚洲年度低成本/混合型航空公司”，以及《世界商业展望》（World Business Outlook）颁发的2026年投资者关系与企业财务战略双料全球大奖。此外，越捷航空还连续多年获评“全球最安全航空公司”之一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_15%2Fvvvvvv3-9401-1900.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_15/vvvvvv3-9401-1900.jpg?w=800&ssl=1&quality=75"></div>
 
 越捷航空的可持续发展战略再次获得国际认可，在台湾地区举办的 “ESG交通可持续发展奖” 评选中荣膺金奖
 
 谈及越捷航空在国际市场的发展战略及品牌价值提升路径，越捷航空首席执行官阮青山表示：“越捷航空正致力于转型成为一家全球化的混合型航空公司（Hybrid Airline），将高性价比优势与多元化、高品质的飞行体验有机结合。我们坚定推进国际航线网络拓展、现代化机队投资及数字化转型战略，并持续提升服务品质。这不仅是推动业务增长的坚实基础，更有助于构建可持续的品牌价值，赢得全球旅客及合作伙伴的信赖。凭借累计服务逾3亿人次旅客所积累的信任，越捷航空将继续在世界范围内连接各地目的地，承载机遇、梦想与未来。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_15%2Fvvvvvv1-3921-9566.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_15/vvvvvv1-3921-9566.jpg?w=800&ssl=1&quality=75"></div>
 
 越捷航空现代化机队
 
@@ -1218,7 +1262,7 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 *2026-12-29 10:11｜更新：2026-12-29 12:15*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbwvvopqi%2F2026_12_29%2Floi-cam-ta-cu-chi-291226-9230.jpg&q=25"></div><p align="center"><em>鸣谢启事</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bwvvopqi/2026_12_29/loi-cam-ta-cu-chi-291226-9230.jpg?w=800&ssl=1&quality=25"></div><p align="center"><em>鸣谢启事</em></p>
 
 岁序更新，辞旧迎新，春回大地之际，古芝关帝庙全体理事会成员谨向各华人社团、各会馆及社会各界热心人士致以诚挚的问候和美好的祝福，恭祝大家吉祥如意、瑞气盈门、身心康泰、阖家幸福！
 
@@ -1246,13 +1290,13 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 开幕仪式上，释传强上座致欢迎词，并介绍胡志明市华人佛教的发展历程。目前，全市华人寺院、精舍共有54座，僧尼约90位。华人佛教于1973年5月20日正式成立，先后由超尘长老、福光长老、德本长老、宗实长老等领导。2010年，释慧功和尚接任，2012年起实行5年一届任期规制，并先后担任3届华人佛教正代表。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_29%2Fa1079592-09a1-46e5-ae35-be9186ef30b7-7057.jpeg&q=70"></div><p align="center"><em>市越南佛教证明释日喜和尚向市华人佛教执委成员办法证书。曾原健/摄</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_29/a1079592-09a1-46e5-ae35-be9186ef30b7-7057.jpeg?w=800&ssl=1&quality=65"></div><p align="center"><em>市越南佛教证明释日喜和尚向市华人佛教执委成员办法证书。曾原健/摄</em></p>
 
 大会同时总结上一届的工作活动成果。华人佛教与义安会馆曾联合举办多次“万人缘祈安普度大法会”；2026年4月21日至24日，承办世界华僧佛教会第十二届第三次会议，促进各国华人法师交流与弘法经验分享。此外，该单位积极推动僧众及居士佛学教育，鼓励学习佛法、建立正信。各寺院及精舍也积极参与慈善福利工作，通过扶助贫困家庭、赈济风灾水灾灾民、兴建爱心房屋等善举，发扬佛教慈悲济世精神。
 
 在2026至2031年任期，新一届代表委员会共有24名成员。释慧功和尚荣任僧长，释传强上座荣任正代表，副代表有释惟镇和尚、释了明上座及释明通上座；越文文书由释忠义法师担任，中文文书由陈健安居士担任，总务由释心德、释振宝法师负责，另有多位僧尼担任各职责。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_29%2F2dad2571-babc-457c-b978-bb5e5b95c176-9081.png&q=70"></div><p align="center"><em>2DAD2571-BABC-457C-B978-BB5E5B95C176.png-nguoi-hoa</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_29/2dad2571-babc-457c-b978-bb5e5b95c176-9081.png?w=800&ssl=1&quality=65"></div><p align="center"><em>2DAD2571-BABC-457C-B978-BB5E5B95C176.png-nguoi-hoa</em></p>
 
 市越南佛教理事会证明释日喜和尚向市华人佛教执委成员颁发证书。曾原健/摄
 
@@ -1260,11 +1304,11 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 释传强上座表示，承蒙佛教会的信任与推举，出任新一届正代表，深感荣幸与责任重大。未来将竭尽所能，团结华人僧尼及信众，推动华人佛教持续发展，并配合佛教教会宪章及《宗教信仰法》的相关规定，开创佛教事业新局面。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_29%2Fimg-6859-2774.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_29/img-6859-2774.jpeg?w=800&ssl=1&quality=75"></div>
 
 市华人佛教正代表释传强上座（右）向释慧功和尚赠送礼物祝贺荣获二等劳动勋章。曾原健/摄
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_29%2Fimg-6860-5486.jpeg&q=75"></div><p align="center"><em>IMG_6860.jpeg- nguoi-hoa</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_29/img-6860-5486.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>IMG_6860.jpeg- nguoi-hoa</em></p>
 
 市华人佛教向释传强（左二）赠送礼物祝贺荣任正代表。曾原健/摄
 
@@ -1272,11 +1316,11 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 仪式上，多个单位向新一届执委赠送鲜花祝贺。华人佛教也分别向释慧功和尚及释传强上座赠送纪念品，祝贺前者荣获二等劳动勋章，后者荣任正代表。此外，华人佛教向市越南祖国阵线委员会捐助6000万元，支持兴建一间大团结屋。市越南祖国阵线委员会也向华人佛教颁发奖状，以表彰其积极参与社会公益及慈善工作的贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_29%2Fimg-6861-964.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_29/img-6861-964.jpeg?w=800&ssl=1&quality=75"></div>
 
 市华人佛教赞助捐建一间“大团结”屋6000万元。曾原健/摄
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_29%2Fimg-6862-9061.jpeg&q=75"></div><p align="center"><em>IMG_6862.jpeg-nguoi-hoa</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_29/img-6862-9061.jpeg?w=800&ssl=1&quality=70"></div><p align="center"><em>IMG_6862.jpeg-nguoi-hoa</em></p>
 
 市越南祖国阵线委员会向市华人佛教颁发奖状。曾原健/摄
 
@@ -1290,13 +1334,13 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 建成后，新泰协坊第一小学和第二小学将新增58间教室，可容纳2030名学生就读。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_29%2Ftruong-tan-thoi-hiep-8814.jpg&q=75"></div><p align="center"><em>胡志明市人委会副主席裴明盛在动工仪式上献花祝贺。图：吴平</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_29/truong-tan-thoi-hiep-8814.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市人委会副主席裴明盛在动工仪式上献花祝贺。图：吴平</em></p>
 
 12月29日上午，新泰协坊人委会举行第一小学和第二小学工程动工仪式。胡志明市人委会副主席裴明盛出席仪式。
 
 两项工程总投资近2400亿元，经费来自胡志明市财政预算。两所学校都将配套建设图书馆、游泳池、多功能室、体育活动区，以及配置教学所需设备。工程建成后，将新增58间教室，可满足2030名学生的就学需求，有助于缓解当地学校及教室超负荷的压力，并为开展全天两个时段教学创造条件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_29%2Ftruong-tan-thoi-hiep-1-6703.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_29/truong-tan-thoi-hiep-1-6703.jpg?w=800&ssl=1&quality=75"></div>
 
 裴明盛副主席在开工仪式上发表讲话。图：吴平
 
@@ -1306,7 +1350,7 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 裴明盛副主席要求新泰协坊与教育部门配合，根据各学年、学段及居民区的情况，盘点并预测学校和教室需求，主动安排土地储备、制定投资项目清单，优先考虑人口增长较快、学校及教室仍然不足的地区。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_29%2Ftruong-tan-thoi-hiep-2-6650.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_29/truong-tan-thoi-hiep-2-6650.jpg?w=800&ssl=1&quality=75"></div>
 
 代表们举行奠基仪式，正式启动学校建设工程。图：吴平
 
@@ -1324,7 +1368,7 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 12月28日上午，胡志明市教育与培训厅正式公布2027年十年级招生考试试卷结构，考试科目共三科，分别为数学、语文和英语。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075320-4629.jpg&q=75"></div><p align="center"><em>附图。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075320-4629.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>附图。</em></p>
 
 据胡志明市教育与培训厅公布，2027-2028学年十年级招生考试的组织方案及第三科考试科目具体如下：
 
@@ -1346,21 +1390,21 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 比赛先由各所学校自行举行初赛，并从中选出各名表现优秀的学生组成代表队，参加市级决赛。12月26日，市教育培训厅举行市级比赛轮，共有62支队伍报名参赛，其中小学组12队、初中组27队、高中组24队，每队由3名学生组成，参赛学校逾50所。一般情况下，每所学校派出一支队伍，若学校设有多个教育阶段，则可按不同学段派队参赛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_27%2F1000075285-6369.jpg&q=75"></div><p align="center"><em>市教育培训厅颁发奖状给参加市级中文演讲比赛的学生。图：心雨</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_27/1000075285-6369.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>市教育培训厅颁发奖状给参加市级中文演讲比赛的学生。图：心雨</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_27%2F1000075281-8898.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_27/1000075281-8898.jpg?w=800&ssl=1&quality=75"></div>
 
 鸣凤学校（旧范文二学校）学生参加比赛。图：心雨
 
 此次比赛吸引麦剑雄、鸣凤（旧范文二）、陈佩姬及阮曰春、明德学校等多所设有华文增强班学校踊跃参加，充分展现各校对华文教育及学生语言能力培养的重视。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_27%2F1000075283-5475.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_27/1000075283-5475.jpg?w=800&ssl=1&quality=75"></div>
 
 明德学校的学生参加市级中文演讲比赛中。图：心雨
 
 市教育培训厅专员王桂秋老师表示，斯次是市级首次举行中文演讲比赛，目前正积极整理及评审比赛成绩，争取于2027年1月公布比赛结果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_27%2F1000075288-9439.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_27/1000075288-9439.jpg?w=800&ssl=1&quality=75"></div>
 
 麦剑雄学校学生参加中文演讲比赛。图心雨
 
@@ -1374,7 +1418,7 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 据越通社援引越南足协（VFF）消息，根据12月22日在马来西亚吉隆坡亚足联（AFC）总部举行的抽签结果，越南U17女足与日本、澳大利亚和印度尼西亚同分在C组。该组汇集了多支实力强劲的球队，其中包括上届亚军和一支亚洲顶级球队。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Fu17-nu-chau-a-248-689.jpg&q=75"></div><p align="center"><em>越南与日本、澳大利亚和印度尼西亚同组。图自AFC</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/u17-nu-chau-a-248-689.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越南与日本、澳大利亚和印度尼西亚同组。图自AFC</em></p>
 
 抽签前，越南U17女足与菲律宾和印度同处第三档种子队，在12支参赛球队的种子排名中位列第七。亚足联的分档依据是亚足联根据各队在最近三届赛事中的排名进行积分，并据此确定种子档次。 按照分档规则，越南队将与其余三个种子档次各一支球队分在同一小组。
 
@@ -1396,17 +1440,17 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 组委会表示初赛将于2027年1月2日至3日，在胡志明市体育师范大学体育馆（堤岸坊阮廌街639号）举行。应届赛事吸引来自全国各地的26支龙狮队伍参赛。除了胡志明市的龙狮队伍外，还有来自安江、林同、德乐、同塔等省市的队伍报名角逐，充分展现各地龙狮艺术的精湛技艺与独特魅力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_22%2F1000074862-2493-9679.jpg&q=75"></div><p align="center"><em>2027年堤岸HTV国际龙狮锦标赛——堤岸杯梅花桩赛初赛抽签仪式。图：心雨</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_22/1000074862-2493-9679.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2027年堤岸HTV国际龙狮锦标赛——堤岸杯梅花桩赛初赛抽签仪式。图：心雨</em></p>
 
 堤岸HTV国际龙狮锦标赛已逐渐发展成为规模较大、影响广泛的传统体育文化活动。赛事旨在迎接新春佳节，同时为各地龙狮队伍提供交流经验、切磋技艺的平台。今年赛事竞争预计更加激烈，经过两天的初赛角逐后，将选出表现优秀的队伍晋级决赛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_22%2F1000074863-4661-7709.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_22/1000074863-4661-7709.jpg?w=800&ssl=1&quality=75"></div>
 
 市龙狮协会主席、穗城会馆理事长卢耀南鼓励各队。图：心雨
 
 据悉，决赛阶段还将邀请3支外国龙狮队伍前来参赛，与国内优秀队伍同场竞技，为观众呈现一场精彩纷呈的国际龙狮文化盛会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_22%2F1000074864-7365-9768.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_22/1000074864-7365-9768.jpg?w=800&ssl=1&quality=75"></div>
 
 各队参加初赛抽签。图：心雨
 
@@ -1420,13 +1464,13 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 据越通社报道，12月20日下午，题为“两国一赛道”的越南老街—中国红河国际自行车赛闭幕式在越南老街省老街坊举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_21%2Fpotal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-2-4984-7772.jpg&q=75"></div><p align="center"><em>参赛运动员。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_21/potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-2-4984-7772.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>参赛运动员。图自越通社</em></p>
 
 老街省文体与旅游厅领导代表在闭幕式上表示，本届赛事留下的不仅是成绩、奖牌和名次，更是越南老街与中国红河两地运动员、体育代表团及人民之间结下的深厚情谊与互助精神。赛事有助于促进老街省与红河州在体育、文化和旅游领域的交流，进一步深化双方友好合作，为建设和平、友好、稳定与发展的边境地区作出积极贡献。
 
 本届国际自行车赛于12月18日至20日在老街省举行，为期三天。该赛事创办于2017年，今年是第七届。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVAQ1fyir6C69zqU6UlupzuGirQVSyNYFcp-d7Xv6iR1lJOZmQ0O10bfzmkzCZ_tEvIKaXk4XxuyPp13Y6DON-Zv_O3FlFFVvvqg79-rvNvtfi6U09JthB8g-GIQ6J0Sa_mUCamOTyUBrdzVEPhk_eGGPicOjOW6ENKo0UzV0ZMDAVK744Mi1mRWEasfFQYcR8lyynohtu2wBg5NgkP0A9EI%2Fvnanet_potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-1.jpg.avif&q=75"></div><p align="center"><em>颁奖典礼。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/oLEkzPrlN42noGehH_8OVAQ1fyir6C69zqU6UlupzuGirQVSyNYFcp-d7Xv6iR1lJOZmQ0O10bfzmkzCZ_tEvIKaXk4XxuyPp13Y6DON-Zv_O3FlFFVvvqg79-rvNvtfi6U09JthB8g-GIQ6J0Sa_mUCamOTyUBrdzVEPhk_eGGPicOjOW6ENKo0UzV0ZMDAVK744Mi1mRWEasfFQYcR8lyynohtu2wBg5NgkP0A9EI/vnanet_potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-1.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>颁奖典礼。图自越通社</em></p>
 
 本届赛事吸引了来自两国的近600名运动员参赛，其中包括254名越南运动员和339名中国运动员，共设两个竞赛项目。其中，山地越野自行车赛在老街坊和甘塘坊举行，设男、女个人赛及越中友谊团体赛，赛程25公里；公路自行车赛设男、女个人赛及越中友谊团体赛，总赛程80公里，其中越南老街赛段45公里，中国河口赛段35公里。
 
@@ -1442,41 +1486,41 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 值越南荣军烈士节79周年（1947.7.27－2026.7.27）之际，全国人民共同缅怀和深切追思为捍卫革命成果、建设和平、独立、民主、繁荣、文明、幸福的越南而奉献青春、英勇战斗、壮烈牺牲的优秀儿女。当前，全国正如火如荼地开展“500昼夜加快推进烈士遗骸搜寻、归集和身份确认行动”。这是一项发自内心的使命，是在和平年代寻找和平缔造者的特殊征程，也是越南民族“饮水思源”、“报恩答义”优良传统的延续。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F1-7675-3629.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/1-7675-3629.jpg?w=800&ssl=1&quality=75"></div>
 
 在胡志明市黎氏莲文化公园开展烈士遗骸搜寻、发掘和迁葬工作。图：越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F2-3016-388.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/2-3016-388.jpg?w=800&ssl=1&quality=75"></div>
 
 2026年7月17日，党中央总书记、国家主席苏林前往胡志明市黎氏莲文化公园，看望并检查执行烈士遗骸搜寻、迁葬任务的有关力量。图：越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F3-8604-6031.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/3-8604-6031.jpg?w=800&ssl=1&quality=75"></div>
 
 越南政府总理黎明兴与各有关力量在胡志明市和兴坊黎氏莲文化公园参加烈士遗骸迁葬工作。图：越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F4-5493-6719.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/4-5493-6719.jpg?w=800&ssl=1&quality=75"></div>
 
 党中央书记处书记，政府副总理，国家烈士遗骸搜寻、归集和身份确认指委会主任范氏青茶查看现场初步发现的烈士遗物。图：越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F5-4403-4380.jpg&q=70"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/5-4403-4380.jpg?w=800&ssl=1&quality=75"></div>
 
 香溪乡烈士陵园安葬逾750位烈士，其中84座烈士墓尚未确认身份信息。图：越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F6-6894-3655.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/6-6894-3655.jpg?w=800&ssl=1&quality=75"></div>
 
 使用探测设备对烈士遗骸搜寻、归集区域内遗留的地雷、爆炸物等危险物进行探测和清除。图：越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F7-3600-4569.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/7-3600-4569.jpg?w=800&ssl=1&quality=75"></div>
 
 协助年迈、身体虚弱的烈士亲属前往DNA生物样本采集点采集样本。图：越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F8-800-9508.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/8-800-9508.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F9-348-6610.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/9-348-6610.jpg?w=800&ssl=1&quality=75"></div>
 
 广治古城是越南重要的历史遗迹，也是缅怀为祖国英勇牺牲的英雄烈士的重要红色教育基地。图：越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F10-1106-6906.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/10-1106-6906.jpg?w=800&ssl=1&quality=75"></div>
 
 “500昼夜行动”是一项发自内心的使命，是在和平年代寻找和平缔造者的特殊征程，也是越南民族“饮水思源”“报恩答义”优良传统的延续。图：越通社
 
@@ -1492,60 +1536,28 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 这是都市发展战略中的核心任务，有助实现中央和党中央政治局关于建设文明、现代、情义城市的导向。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong2-7798-6928.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mognug/2026_07_12/song2-7798-6928.jpg?w=800&ssl=1&quality=75"></div>
 
 在政兴坊阮维街沿线的双涌进行打桩、筑护堤（属于双涌北岸疏浚、基础设施建设、环境整饬项目，总投资超过7万3000亿元）。
 
 从曾经严重污染的河涌，至今穿心涌、双涌、环术河等整饬项目正加快进度，延续饶禄-氏艺涌的“重生”历程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong3-930-6748.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mognug/2026_07_12/song3-930-6748.jpg?w=800&ssl=1&quality=75"></div>
 
 阮维街支线上的协恩桥正在完善中，连接政兴坊和富定坊（属于双涌北岸疏浚、基础设施建设及环境整饬项目）。
 
 未来，这些河涌将成为绿色空间、景观亮点，服务水路旅游、体育和社群活动。这些天工地上紧张的施工氛围，反映了政府的决心和民众在恢复河涌系统活力、迈向绿色、清洁、现代的胡志明市进程中的同行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong4-511-2188.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mognug/2026_07_12/song4-511-2188.jpg?w=800&ssl=1&quality=75"></div>
 
 在安仁坊穿心涌整饬项目中的桩基连接焊接。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong5-3597-3033.jpg&q=50"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mognug/2026_07_12/song5-3597-3033.jpg?w=800&ssl=1&quality=65"></div>
 
 穿心涌改造项目投资总额约17万2290亿元，有望改善生活环境和胡志明市的容貌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong6-8674-9893.jpg&q=70"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mognug/2026_07_12/song6-8674-9893.jpg?w=800&ssl=1&quality=70"></div>
 
 整饬后，饶禄-氏艺涌不仅有助改善环境，还成为胡志明市文化、体育与旅游空间。
 
 標籤：都市整饬、河涌、迁移住房、穿心涌、双涌、环术河、饶禄-氏艺涌、绿色空间、胡志明市
-
-
----
-### 公安部救援队已抵达15名被困人员所在区域
-
-*2026-07-01 11:27*
-
-7月1日上午，正在委内瑞拉执行国际救援任务的越南公安部工作组通报称，救援力量已抵达位于拉瓜伊拉州一栋倒塌的9层居民楼现场。目前，仍有15名居民被困在废墟之中。
-
-据工作组透露，这栋居民楼在6月24日发生的双重地震后几乎完全倒塌。救援人员抵达现场后，立即在废墟区域展开搜寻行动，全力搜救被困人员。
-
-由于当地气温超过30摄氏度、灾区全面停电且通信受限，救援工作面临诸多困难。此外，现场存在较高的二次坍塌风险，救援人员必须周密制定救援方案，谨慎实施救援行动，以确保被困人员和执行任务人员的安全。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_07_01%2Fz7994849360553-264eff5b0697d7f9d7bf18fedb58cd12-6180-9989.jpg&q=75"></div>
-
-搜救人员进入倒塌楼房展开搜救。
-
-目前，救援现场仍缺少重型破拆设备以协助搜寻并救出被困人员。
-
-越南公安部干部、战士在委内瑞拉拉瓜伊拉州一栋倒塌居民楼现场展开搜救行动。图片由越南公安部提供。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_07_01%2Fz7994848771513-803f5bb380906742a9cbb7983423a986-7060-4498.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_07_01%2Fz7994847565464-1ad20b8e5f9d1b801cd9e29dd531b669-3156-4813.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_07_01%2Fz7994846980062-b2e0b51b6487dbea7a28c957eb06a141-4534-2606.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_07_01%2Fz7994846361584-9e25cbc05969aa874a090fbfb9f74e50-2484-5393.jpg&q=75"></div>
-
-参与搜救行动的干部战士在工作间隙短暂休息、用餐。
-
-標籤：公安部救援队、15名被困人员、所在区域、灾区、救援工作、执行任务人员、越南公安部、一栋倒塌居民楼、委内瑞拉拉瓜伊拉州

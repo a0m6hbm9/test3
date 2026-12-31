@@ -380,7 +380,7 @@
 
 二十国集团迈阿密峰会既令人失望，又超出预期。之所以令人失望，是因为人们原本指望由美国总统特朗普主办的公开活动能更具浮华与戏剧色彩；而之所以超出预期，则是因为此次讨论展现出了异乎寻常的透明度与政治分量，其意义无疑远超我们以往对多边会议的认知。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b33c6cec99cc204850c018f.png&q=75"></div><p align="center"><em>俄专家：世界正在学习与永久危机共存</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b33c6cec99cc204850c018f.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄专家：世界正在学习与永久危机共存</em></p>
 
 不过，峰会现场也出现了一幕外交冷遇。巴西总统卢拉宣布，巴西代表团拒绝签署峰会最终宣言，原因是主办国坚持要求删掉文稿中涉及环境问题与全球不平等的内容。作为G20创始成员的南非，则被完全排除在本次会议之外；巴西对此表达了声援。当然，卢拉这一基于原则的立场也带有相当程度的个人色彩—— 毕竟在近期的巴西大选中，特朗普曾鼎力支持卢拉的竞选对手，并且在对方败选后为其提供庇护。
 
@@ -388,7 +388,7 @@ G20 最初设立的初衷，是在国际经济陷入极度困境时安抚全球�
 
 然而时至今日，危机已不再是孤立的事件，而是演变成了国际事务的常态。心理治疗依然有用，但其作用日益转变为帮助患者适应病症，而非彻底治愈疾病；迈阿密这场峰会，恰恰起到了这样的作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b33f433f9523a783200fa39.jpg&q=75"></div><p align="center"><em>美国总统特朗普 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b33f433f9523a783200fa39.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普 Gettyimages.ru</em></p>
 
 自今年2月美国和以色列对伊朗发动打击以来，特朗普越来越难以将自己塑造成一位仁慈的和平缔造者——这是他显然十分享受的角色。因此，那场军事行动的最终结果，或者说“毫无结果”，反倒让外界愈发质疑此举是否明智。
 
@@ -400,7 +400,7 @@ G20 最初设立的初衷，是在国际经济陷入极度困境时安抚全球�
 
 这一转变在欧盟内部引发近乎歇斯底里的反应，只是欧盟领导人正竭力掩饰。但他们已经十分擅长阻挠美方的各项提议。因此，没有太多理由认为美国此次外交努力会比以往更加成功，因为美国尚未证明自己有本事克服乌克兰及其欧洲支持者的联合抵制。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b33f528341bf1029208e718.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b33f528341bf1029208e718.jpg?w=1200&ssl=1&quality=75"></div>
 
 和往常一样，迈阿密峰会的一大焦点是中美元首之间的互动。这是二人本年度第四次会面，以两国关系的性质来看，会面频次相当高。
 
@@ -420,7 +420,7 @@ G20迈阿密峰会从某种意义上说，成为了深圳会晤的扩大版和�
 
 塞尔维亚执政联盟“学生名单”候选人、院士拉多米尔·萨伊奇奇在提前总统选举中获胜。此次选举因亚历山大·武契奇辞职而举行。据选举委员会数据，在几乎全部投票站数据处理完毕后，萨伊奇奇以84.8%的得票率领先。他主张与莫斯科发展“富有成效的关系”，认为反俄制裁可能危及塞尔维亚的能源安全。这位政治家确信，争议问题应通过对话解决。分析人士认为，在新总统任内，塞尔维亚仍将处于俄罗斯与欧盟之间的中间位置，但布鲁塞尔将继续向贝尔格莱德施压，促其与莫斯科断交。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b33d90cd915a6a80902000d.png&q=75"></div><p align="center"><em>“介于西方与东方之间”：关于塞尔维亚当选总统</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b33d90cd915a6a80902000d.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>“介于西方与东方之间”：关于塞尔维亚当选总统</em></p>
 
 塞尔维亚执政联盟“学生名单”宣布其候选人、院士拉多米尔·萨伊奇奇在提前总统选举中获胜。此次选举因亚历山大·武契奇辞职而举行。据该国选举委员会初步信息，在几乎全部投票站数据处理完毕后，萨伊奇奇以84.8%的得票率领先。
 
@@ -438,7 +438,7 @@ G20迈阿密峰会从某种意义上说，成为了深圳会晤的扩大版和�
 
 该机构还指出，运动领导人关于不愿忽视国家利益、不准备融入“统一欧洲”的声明，对欧洲官僚来说是一盆冷水。据对外情报局数据，欧盟委员会主席乌尔苏拉·冯德莱恩也对运动争取科索沃和拒绝与俄罗斯断交的意愿感到恼火。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b33d93362d5e5da9a0dba2c.jpg&q=75"></div><p align="center"><em>塞尔维亚总统选举 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b33d93362d5e5da9a0dba2c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>塞尔维亚总统选举 Gettyimages.ru</em></p>
 
 拉多米尔·萨伊奇奇1961年10月31日出生于贝尔格莱德。他在一次采访中说，他的先祖——黑山军官亚历山大·萨伊奇奇曾参加日俄战争，甚至获得过尼古拉二世的奖赏。
 
@@ -450,7 +450,7 @@ G20迈阿密峰会从某种意义上说，成为了深圳会晤的扩大版和�
 
 2012年，萨伊奇奇成为塞尔维亚科学与艺术学院通讯院士，自2018年起为正式院士。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b33d95ca254a7ec550ecc1c.jpg&q=75"></div><p align="center"><em>拉多米尔·萨伊奇奇 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b33d95ca254a7ec550ecc1c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>拉多米尔·萨伊奇奇 Gettyimages.ru</em></p>
 
 2025年6月签署要求武契奇总统辞职的请愿书后，萨伊奇奇继续支持学生的要求和抗议。
 
@@ -468,7 +468,7 @@ G20迈阿密峰会从某种意义上说，成为了深圳会晤的扩大版和�
 
 “这条历史线索让塞尔维亚人感兴趣。他们非常喜欢这位当选总统履历中的这一片段，而他直到不久之前还没有政治经验。”波诺马廖娃在接受RT采访时指出。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b33d9acc99cc204850c0194.jpg&q=75"></div><p align="center"><em>塞尔维亚执政联盟“学生名单”的标志</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b33d9acc99cc204850c0194.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>塞尔维亚执政联盟“学生名单”的标志</em></p>
 
 不过据她所说，塞尔维亚人同样关心萨伊奇奇的政治观点。
 

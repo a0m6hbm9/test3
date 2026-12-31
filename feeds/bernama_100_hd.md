@@ -1,8 +1,40 @@
+### 明年首3批国民服务训练改期
+
+*2026-12-31 12:17｜BERNAMA*
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2935875665fdf11a281effb6fbce184a6a38b65f876fa?w=1200&ssl=1&quality=75"></div>
+
+（吉隆坡31日马新社讯）国民服务训练局重新调整2027年国民服务计划3.0的训练日期，原定的4期训练中有3批改期。
+
+该局总监拿督马祖基莫达少将说，这次调整涉及第1、第2及第3期训练，第4期则如期于9月25日至11月8日展开。
+
+第1期训练的新日期为3月20日至5月3日，第2期为5月22日至7月5日，第3期则为7月24日至9月6日。
+
+马祖基今日发文告说：“这次调整考虑到数项主要因素，包括2026年大马教育文凭（SPM）考试时间表有变，由于考试预定于2027年1月21日结束，与第1期训练的原定日期重叠。
+
+“重新编排时间表除了让考生有时间在参训前完成学业，也考虑到穆斯林须在斋戒月期间履行宗教义务，以及欢庆开斋节。预计斋戒月从2月8日起至3月8日，开斋节则落在3月9日。”
+
+他指出，这次全面调整时间表兼顾学员的利益、训练管理工作的流畅度，以及所有国民服务训练营（CLKN）的准备情况。
+
+“我们的首要任务是确保每名学员能在良好的环境下接受训练，同时让管理层及教官有充足的准备时间，以确保训练课程的教学素质。”
+
+在运作方面，马祖基说，每期训练之间至少相隔18天，以便各训练营做好迎接新一批学员的准备，并确保学员在整个训练期间做好身心准备。
+
+“准备工作包括营区、宿舍、厕所及食堂清理、维修器材和设施、备妥服装和后勤物资，以及处理行政和登记事务。
+
+“调整时间表是确保国民服务计划3.0有系统、有规划及有效落实的其中一项举措，以培养具备爱国精神、自我认同，以及团结和志愿服务精神的年轻一代。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fca4aa6eb35d6da9e857611ad14edaf656b35bfe298e5a-medium&q=75"></div>
+
+標籤：明年首3批国民服务训练改期、news malaysia
+
+
+---
 ### 森严端谕令撤9人勋衔·数传统领袖名列其中
 
 *2026-12-31 11:22｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6eba47308d63953e1c6b0fcddead9de469672aac20bb5&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/6eba47308d63953e1c6b0fcddead9de469672aac20bb5?w=1200&ssl=1&quality=75"></div>
 
 （芙蓉31日马新社讯）森美兰最高统治者端姑慕力兹殿下谕令，即日起撤销颁赐予9人的州级勋衔及勋章，其中包括数名森州传统习俗领袖。
 
@@ -24,7 +56,7 @@
 
 大潮叠加强降雨引发数州水灾·NADMA：
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F1d78dc75ed0a8a67658566745b77530767dd402e267c7&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1d78dc75ed0a8a67658566745b77530767dd402e267c7?w=1200&ssl=1&quality=75"></div>
 
 （丰盛港30日马新社讯）国家灾难管理机构（NADMA）总监拿督米奥依斯迈指出，最近数个州属发生水灾，主要是大潮及较强降雨量叠加所致。
 
@@ -44,6 +76,8 @@
 
 另一方面，他说，该机构已在10月底，即东北季候风来临前向各州政府拨出灾难行动资金，以协助地方官员展开灾害管理工作。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2935875665fdf11a281effb6fbce184a6a38b65f876fa-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：大潮叠加强降雨引发数州水灾·NADMA：柔佛防范第二波水灾、news malaysia
 
 
@@ -54,7 +88,7 @@
 
 MICSEA促雇主委任专人监督守法 · 加强
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F831bc11a99fd4eee692a2cd6780d312e5ee5bb2f72b3d&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/831bc11a99fd4eee692a2cd6780d312e5ee5bb2f72b3d?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡30日马新社讯）随着2026年网络罪案法令即将于明年1月1日生效，大马工业、商业及服务业雇主联合会（MICSEA）促请雇主委任及培训负责监督企业遵守相关法令的人员，并加强查核电子病假单。
 
@@ -78,41 +112,9 @@ MICSEA建议雇主在遵守隐私规定的前提下，向签发可疑病假单�
 
 其他条文也可视具体情况而适用，包括涉及身份盗用，例如冒用医生身份犯罪，以及散播经篡改的内容以促成犯罪的相关条文。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2935875665fdf11a281effb6fbce184a6a38b65f876fa-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：MICSEA促雇主委任专人监督守法 · 加强查核电子病假单以防造假、news malaysia
-
-
----
-### 7万3500名6岁儿童报读小一·助教育部筹备2029年强制入学
-
-*2026-12-30 14:48｜BERNAMA*
-
-7万3500名6岁儿童报读小一·助教育部筹
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5b1dbeb34861fbca889b7e0ee39b70c86b348228e947e&q=75"></div>
-
-（布城30日马新社讯）教育总监拿督莫哈末阿占博士说，约7万3500名6岁儿童报读2027学年一年级，成为教育部在2029年落实6岁儿童强制入读小学一年级政策展开准备工作的基础。
-
-他指出，教育部已做提前准备，以应付一年级新生入学需求，包括考量增建课室的需要，以及学校接收学生的能力。
-
-他说：“我们将采用工业化建筑系统（IBS）增建课室，若没空间及其他因素，则会采取上下午班制。”
-
-他今天在布城第11区国小二校巡视一年级新生注册暨迎新日，以及特殊教育融合班后，对媒体这么说。
-
-莫哈末阿占说，目前未强制6岁儿童入读小学一年级，家长可自行选择是否为6岁孩子报读，教育部有两年时间针对此措施的执行情况做评估。
-
-他说：“若家长认为孩子已做好充分的入学准备，即可选择为孩子报读。”
-
-他提到，6岁及7岁的一年级新生将修读相同的课程，不会因年龄不同而有所区分。
-
-“我们没降低（课程标准）。我们参考教育、儿童等等领域专家的意见制定教学大纲，符合孩子们的认知水平。”
-
-他也说，相关教师已具备教育工作者所需的专业技能，并将通过课堂评估（PBD）鉴定学生的学习掌握程度，若发现学生在学习方面有弱点，则会采取干预措施，以加强他们的知识及技能。
-
-首相拿督斯里安华在1月20日推介2026至2035年国家教育大蓝图时宣布，明年起6岁可以进入小学一年级，胥视家长的意愿，不会强制执行。
-
-莫哈末阿占则在11月24日透露，政府将从2029年起强制6岁儿童入读小学一年级。
-
-標籤：7万3500名6岁儿童报读小一·助教育部筹备2029年强制入学、news malaysia
 
 
 ---
@@ -144,7 +146,7 @@ MICSEA建议雇主在遵守隐私规定的前提下，向签发可疑病假单�
 
 法迪拉祝贺全马人民2027年新年快乐，并祈愿新的一年为大家带来福泽、健康、和平与繁荣。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F23e9046b6f8096a46d76a29f05a1550b6b34e6bd2672d-medium&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2935875665fdf11a281effb6fbce184a6a38b65f876fa-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：法迪拉：须以事实评估资讯·勿让科技沦为制造分裂工具、news malaysia
 
@@ -178,6 +180,8 @@ PLUS指出，增设厕所隔间尤其是在女厕也获优先关注，以满足�
 
 “增设坐式马桶则旨在为乐龄人士、孕妇及有健康问题的使用者，提供更舒适的环境。”
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2935875665fdf11a281effb6fbce184a6a38b65f876fa-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：PLUS耗资逾五千万提升厕所 · 98地点厕所获五星评级、news malaysia
 
 
@@ -210,6 +214,8 @@ PLUS指出，增设厕所隔间尤其是在女厕也获优先关注，以满足�
 
 “登嘉楼及彭亨数个县的灾民人数仍呈上升趋势。”
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2935875665fdf11a281effb6fbce184a6a38b65f876fa-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：临时疏散中心没暴发传染病 · 卫生部：灾民减至4024人、news malaysia
 
 
@@ -233,6 +239,8 @@ PLUS指出，增设厕所隔间尤其是在女厕也获优先关注，以满足�
 “在我看来，它们是国家乡区发展议程中的无名英雄，每天在前线努力工作，开拓机会，协助改善人民生活。”
 
 他希望各区域的发展成果能够转化为人民在日常生活中切实感受到的改变。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2935875665fdf11a281effb6fbce184a6a38b65f876fa-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：政府开拓经济机会提高家庭收入 赛夫丁：提供乡区青年技能培训、news malaysia
 
@@ -259,6 +267,8 @@ PLUS指出，增设厕所隔间尤其是在女厕也获优先关注，以满足�
 爱德华林谷指出，党主席在最高理事会会议上提到，任何政党或组织都必须遵守及执行有关纪律与规则，以确保组织有效管理及取得成功，避免陷入混乱。
 
 他说，该党将继续致力于捍卫沙巴人民在1963年马来西亚协议下的各项权益，并促请全体党员尊重这项正式决定，以维护党的和谐与团结。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2935875665fdf11a281effb6fbce184a6a38b65f876fa-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：涉嫌策划推动党最高领导层 ·沙巴立新党署理主席遭开除、news malaysia
 
@@ -340,7 +350,7 @@ PLUS指出，增设厕所隔间尤其是在女厕也获优先关注，以满足�
 
 截至9月30日，公积金局的投资资产达1兆5500亿令吉，其中38%投资于海外，而海外投资贡献136亿8000万令吉，占第3季投资收入的53%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F23e9046b6f8096a46d76a29f05a1550b6b34e6bd2672d-medium&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2935875665fdf11a281effb6fbce184a6a38b65f876fa-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：满18岁自动登记公积金·每年增约50万年轻会员、news malaysia
 
@@ -379,6 +389,8 @@ I LITE U 2.0周六武吉免登引爆 · 周边道
 配合2027年大马旅游年，武吉免登也将迎来全新面貌，包括新设武吉免登迎宾牌楼、20盏街道装饰灯、40支全新灯柱、1000盏闪烁灯饰及投影设备。
 
 位于主舞台对面的升禧广场（The Starhill）也将呈献镭射灯光秀，让整个武吉免登商圈流光溢彩，洋溢浓厚的节庆气氛。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2935875665fdf11a281effb6fbce184a6a38b65f876fa-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：I LITE U 2.0周六武吉免登引爆 · 周边道路下午5时至午夜暂封、news malaysia
 
@@ -458,6 +470,8 @@ I LITE U 2.0周六武吉免登引爆 · 周边道
 
 “我们理解此次服务中断为客户带来的不便与担忧，并向客户致歉。保障客户资金及资料安全，始终是银行的首要任务。”
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2935875665fdf11a281effb6fbce184a6a38b65f876fa-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：马银行新加坡网络安全事故·138客户22.7万新元被转走、news malaysia
 
 
@@ -487,6 +501,8 @@ I LITE U 2.0周六武吉免登引爆 · 周边道
 同时，视频也展现我国与邻国的友好关系，包括黑木山至沙道的新道路通车仪式、第27届马汶年度领袖磋商会、第13届马新领导人非正式峰会，以及我国在国际层面致力于维护和平及人道精神的坚定立场，包括与缅甸总统敏昂莱展开的外交举措。
 
 安华说，马来西亚作为一个拥有主权、独立、坚持原则及具尊严的国家，将不断充满信心地阔步前行，并持续扮演积极角色，为世界塑造一个更公正和更具人道精神的未来。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2935875665fdf11a281effb6fbce184a6a38b65f876fa-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：安华回顾2026年外交成果 · 大马在国际舞台发挥作用、news malaysia
 
@@ -528,6 +544,8 @@ NAPIC也强调利用有关数据对比特定地区现有房产库存、新供应
 
 “完善数据整合的目的是让发展商能够根据实际市场需求作出更明智的决定，而非主要依赖假设或个别市场评估。”
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2935875665fdf11a281effb6fbce184a6a38b65f876fa-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：未售房产库存非等同供应过剩·成熟区仍吸引发展商开发住宅、news malaysia
 
 
@@ -552,67 +570,35 @@ NAPIC也强调利用有关数据对比特定地区现有房产库存、新供应
 
 
 ---
-### 波哥大居民携手为 Ciudad Bolívar 的 200 名儿童带去圣诞欢乐
+### 从核心市场到全球团队：Holafly for Business 扩大企业 eSIM 管理规模
 
-*2026-12-30 14:59｜BERNAMA*
+*2026-12-31 12:16｜BERNAMA*
 
-波哥大居民携手为 Ciudad Bolívar 的 200
+从核心市场到全球团队：Holafly for Busin
 
-哥伦比亚波哥大, Dec 30 (Bernama) -- 今年圣诞季，200 多名波哥大居民携手行动，为 Ciudad Bolívar 的 Sierra Morena 社区 200 名儿童和青少年送去圣诞礼物，展现了集体善举如何为当地社区带来积极而深远的影响。
+都柏林, Dec 31 (Bernama) -- 抵达另一个国家参加客户会议，本不该从寻找当地 SIM 卡或担心漫游账单开始。在全球各个市场，拥有出差团队的组织正逐步摆脱难以预估的漫游费用，转而采用更简便的方式，让员工在海外保持联网。
 
-12 月 17 日至 18 日，全球差价合约 (CFD) 经纪商 PU Prime 通过旗下 Dream Fund 牵头，联合 Fundación Gente 开展了“Comparte la Alegría”活动。活动将当地居民、企业和社区组织凝聚在同一目标之下：让基金会帮扶的每一名儿童都能感受圣诞的喜悦。
+过去一年， Holafly for Business 新增逾 2,000 家企业客户，客户总数突破 3,000 家。依托在欧洲核心市场建立的稳固市场地位，该业务部门正朝着成为全球领先的企业 eSIM 解决方案提供商迈进。
 
-从波哥大街头到 Ciudad Bolívar 中心地带
+这一发展势头既得益于现有客户的持续信任，也得益于零售、工程、航空、咨询、银行、制药和建筑等行业的新企业不断加入。无论是安排少量日常差旅，还是协调大型国际团队，这些企业都面临同样的挑战：确保员工无论身处何地开展工作，都能使用可靠的移动网络，同时不给总部增加额外的行政工作。
 
-活动始于波哥大街头。音乐、现场演出和节日活动吸引路人暂时停下日常事务的脚步，参与这项公益活动。
+实际上，企业差旅管理者可以同时解决两个问题。对于出差员工而言，顺畅联网意味着能够与客户、同事和家人保持联系，充分利用海外差旅时间，而不必担心漫游费用。对于雇主而言，这意味着能够集中管理、控制并预测每次差旅的国际移动数据支出，同时相比传统漫游方式最高可节省 85% 的费用。
 
-200 多名居民积极响应，让基金会帮扶的每一名儿童和青少年都能收到一份圣诞礼物。
+近期的产品更新体现了这一双重关注重点。Holafly Business Center 推出了全新的管理平台，旨在简化差旅和财务团队的日常工作，并新增发票自动化等工具，以提高管理效率并实现集中管理。与此同时，该部门还推出了 Daily，这是一款全球 eSIM，在任何目的地均采用每天 3 欧元的统一资费，帮助企业在员工出发前就明确差旅预算。
 
-在居民们的共同努力下，最终在 Ciudad Bolívar 的 Fundación Gente 举办了一场节日聚会。除了领取礼物，孩子们还体验了面部彩绘和气球造型，并一起享用了社区午餐。活动还邀请孩子们回顾这一年来那些影响自己生活的善举，进一步弘扬了此次庆祝活动所传递的慷慨与奉献精神。 对 Sierra Morena 的儿童和家庭而言，这场聚会让他们有机会共同庆祝，并感受到整个波哥大社区给予的支持。
+Holafly B2B 直销销售负责人 Davide Ilardi 表示：“员工因公出国时，不应该还要为移动数据操心。企业需要可预见的成本和更简便的管理流程，员工则需要从抵达目的地的那一刻起就能获得可靠的网络连接。我们的目标是帮助企业更高效地管理国际移动数据，同时让员工能够自由地在工作职责需要他们前往的任何地方开展工作。”
 
-“ 我们的承诺不只是进行一次性捐助，更在于探索如何携手合作，满足社区的实际需求，为当地居民的生活带来积极影响。 ” PU Prime 代表 Juan Cálad 表示。
+随着跨境差旅持续成为各行业日常业务的一部分，各组织希望其差旅工具能够在后台默默发挥作用。依托在欧洲核心市场建立的稳固市场基础，Holafly for Business 正在将其企业 eSIM 服务模式拓展至全球各地的国际化员工团队。
 
-此次活动的影响也得到 Fundación Gente 的肯定，该基金会强调企业、社会组织与当地居民之间合作的重要性。
+员工在境外联网，不再意味着财务团队需要面对意外账单，也不意味着出差员工必须受到手机使用限制。对于 3,000 多家企业而言，如今飞机一落地，商务差旅便有可靠的移动数据连接相伴。
 
-“ 对我们基金会和 Sierra Morena 的家庭而言，这一天的意义远不止收到一份礼物；在这里，我们的儿童和青少年感受到整座城市的关注、重视与支持， ” Fundación Gente 总协调人 Zulmy Viviana Martínez 表示。
+本公告所附照片可通过以下链接获取： http://www.globenewswire.com/NewsRoom/AttachmentNg/d354770a-73be-4e46-9f41-59f9e4390a38
 
-Ciudad Bolívar 的这项活动，是 PU Prime 在哥伦比亚持续开展社会责任工作的延续。2026 年早些时候，公司曾向 Chocó 省的 34 户家庭提供人道主义援助。
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2935875665fdf11a281effb6fbce184a6a38b65f876fa-medium?w=1200&ssl=1&quality=75"></div>
 
-从 Chocó 到波哥大，这些举措体现了 PU Prime 致力于与当地组织携手合作、回应社区需求，并在核心业务之外创造有意义的社会影响。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fca4aa6eb35d6da9e857611ad14edaf656b35bfe298e5a-medium&q=75"></div>
 
-这场圣诞庆祝活动不仅为 200 名儿童和青少年带来了欢乐，也展现了企业与社区携手满足社会需求、共建更具包容性未来的潜力。
-
-关于 PU Prime Dream Fund
-
-PU Prime Dream Fund 于 2026 年启动，是一项长期公益项目，致力于通过教育帮助儿童成长。该项目与值得信赖的非政府组织、教育机构和当地社区组织合作，旨在拓展教育机会、消除学习障碍，并帮助儿童充分发挥自身潜能。Dream Fund 秉持透明、问责和儿童保护原则，体现了 PU Prime 超越交易业务范畴，致力于为其服务的社区带来有意义且持久的改变。
-
-Fundación Gente 成立于 2008 年，是一家哥伦比亚非营利基金会，致力于改善弱势群体的生活质量。18 年来，该基金会一直致力于帮助处境困难的个人和家庭，包括儿童、青少年、老年人以及以女性为户主的家庭。通过社会服务、培训和赋能项目，基金会致力于增进福祉、促进社会包容，创造通向美好未来的机会，帮助新一代提升生活质量。
-
-PU Prime 成立于 2015 年，是一家领先的全球金融科技公司，也是值得信赖的差价合约经纪商。目前，公司提供的受监管金融产品涵盖外汇、大宗商品、指数、股票和债券。PU Prime 业务遍及 100 多个国家和地区，应用下载量超过 4,000 万次；公司提供创新的交易平台和整合式跟单交易功能，助力全球交易者满怀信心地实现财务成功。
-
-本公告所附照片可通过以下链接获取： http://www.globenewswire.com/NewsRoom/AttachmentNg/f53efba0-7a0e-4343-8e9a-2aa8827e398e
-
-SOURCE: Pacific Union Seychelles Limited
-
-DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
-
-標籤：波哥大居民携手为 Ciudad Bolívar 的 200 名儿童带去圣诞欢乐、news malaysia
-
-
----
-### YYForce (NASDAQ：YFOR) 完成高管团队组建，为 2027 年全球扩张蓄势
-
-*2026-12-30 14:57｜BERNAMA*
-
-YYForce (NASDAQ：YFOR) 完成高管团队组建
-
-新任首席运营官、首席战略官与首席架构官加入现有管理层，共同执行 2027 增长计划，并推进 YYForce 2030 愿景
-
-新加坡, Dec 30 (Bernama) -- YYForce Inc. (NASDAQ：YFOR，以下简称“YYForce”或“公司”）是一家业务遍及亚洲和中东地区、AI 赋能的一线劳动力、机器人及设施解决方案提供商，今日宣布在 2027 财年到来之前完成核心高管领导团队组建。随着 Robin Leow 博士、Andrew Davison 与 Ren Diao 博士近期履新，分别出任首席运营官、首席战略官与首席架构官，YYForce 的关键领导岗位均已到位，以执行 2027 年增长计划，并推动公司迈向 2030 年长期愿景。
-
-过去一年，YYForce 系统性地加强了运营、战略、技术、财务和人力资本等领域的管理人才储备，以支持公司从区域领先企业向跨国企业 (MNC) 转型。新组建的高管团队汇聚了企业规模化发展、战略扩张、物理 AI 和云原生架构等领域的专业人才：
-
-標籤：YYForce (NASDAQ：YFOR) 完成高管团队组建、为 2027 年全球扩张蓄势、news malaysia
+標籤：news malaysia
 
 
 ---
@@ -647,6 +633,8 @@ GM Klang总经理陈向慧指出，残障人士不仅是需要社会援助的群
 本次活动内容包括残障创业者产品展销、残疾人士乐队特别表演、雪州国家文化与艺术局呈献的文化表演，以及艺术活动和创意工作坊。
 
 其中，“才艺表演舞台”（Pentas Ekspresi Bakat）成为当天的一大亮点，该环节一共有16名参与者登台，通过歌唱、舞蹈及其他创意表演展现才华。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2935875665fdf11a281effb6fbce184a6a38b65f876fa-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：MyOKU Fest登场：巴生巨盟为残障群体搭建展才创业舞台、news malaysia
 
@@ -690,6 +678,8 @@ J&T Express 马来西亚首席执行员刘伟盛在开幕仪式上表示，该�
 
 J&T Express 马来西亚表示，吉兰丹转运中心的启用，是公司持续加强全国物流基础设施的一部分，未来将继续配合国内电子商务市场的发展，提升物流服务能力。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2935875665fdf11a281effb6fbce184a6a38b65f876fa-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：J&T Express 吉兰丹转运中心启用 包裹处理能力提升140%、news malaysia
 
 
@@ -728,47 +718,45 @@ J&T Express 马来西亚表示，吉兰丹转运中心的启用，是公司持�
 
 本次活动也见证由ChildESG™创办人叶秀菡发起、VIP Media Group开发的大马数码平台ChildESG™首次试点应用，旨在通过人工智能及数码科技连接家庭、学校、企业、政府机构及民间组织，让社会贡献能够被记录、追踪及衡量。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2935875665fdf11a281effb6fbce184a6a38b65f876fa-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：青少年染毒人数微降仍不能松懈 · 禁毒组织：防毒教育应从小扎根、news malaysia
 
 
 ---
-### 携手UNIMAS办青年理财嘉年华 · 保诚：助年轻人提升理财能力
+### 7万3500名6岁儿童报读小一·助教育部筹备2029年强制入学
 
-*2026-11-25 17:56｜BERNAMA*
+*2026-12-30 14:48｜BERNAMA*
 
-携手UNIMAS办青年理财嘉年华 · 保诚：
+7万3500名6岁儿童报读小一·助教育部筹
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F46657878f37630e42606fa69b76768c06b06b01eec88f&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5b1dbeb34861fbca889b7e0ee39b70c86b348228e947e?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F565f509c4853dfedd55bbf6837809bf76b06b06864db8&q=75"></div>
+（布城30日马新社讯）教育总监拿督莫哈末阿占博士说，约7万3500名6岁儿童报读2027学年一年级，成为教育部在2029年落实6岁儿童强制入读小学一年级政策展开准备工作的基础。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9e23c3c4499c4b92edb2a273cafd90d16b06b0ad58bb6&q=75"></div>
+他指出，教育部已做提前准备，以应付一年级新生入学需求，包括考量增建课室的需要，以及学校接收学生的能力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F8d854b7e7a68262a9b49120111b5e9286b06b0de76979&q=75"></div>
+他说：“我们将采用工业化建筑系统（IBS）增建课室，若没空间及其他因素，则会采取上下午班制。”
 
-（古晋25日马新社讯）马来西亚保诚保险有限公司（保诚保险）持续致力于提升半岛及东马年轻马来西亚人的理财知识，协助他们为未来打下更稳固的财务基础。
+他今天在布城第11区国小二校巡视一年级新生注册暨迎新日，以及特殊教育融合班后，对媒体这么说。
 
-青年理财嘉年华（前称砂拉越毕业生理财大会SGFC）已迈入第三年，由保诚与砂拉越马来西亚大学（UNIMAS）联办，汇聚来自砂拉越15所高等教育院校的800名学生，学习管理金钱与做出明智的理财决定。
+莫哈末阿占说，目前未强制6岁儿童入读小学一年级，家长可自行选择是否为6岁孩子报读，教育部有两年时间针对此措施的执行情况做评估。
 
-保诚保险今日发文告说，学生通过“现金流游戏”，学习如何赚取、储蓄、消费和捐献，从小培养良好的理财习惯，因为许多学生毕业时背负学习贷款，同时还要开始管理人生的第一份薪水。
+他说：“若家长认为孩子已做好充分的入学准备，即可选择为孩子报读。”
 
-截至2026年8月31日，仍有116万名国家高等教育基金局（PTPTN）借贷人尚欠107亿令吉的未偿还款项。
+他提到，6岁及7岁的一年级新生将修读相同的课程，不会因年龄不同而有所区分。
 
-2027年财政预算案也允许月入不超过2500令吉的PTPTN借贷人延后还款，让应届毕业生有时间适应第一份工作。
+“我们没降低（课程标准）。我们参考教育、儿童等等领域专家的意见制定教学大纲，符合孩子们的认知水平。”
 
-文告说，砂拉越及全马的年轻人是国家的未来，理财信心将帮助他们把握各种机会，及早养成的理财习惯往往能受用一生。
+他也说，相关教师已具备教育工作者所需的专业技能，并将通过课堂评估（PBD）鉴定学生的学习掌握程度，若发现学生在学习方面有弱点，则会采取干预措施，以加强他们的知识及技能。
 
-UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的踊跃参加感到高兴，并指学生懂得如何储蓄、明智消费和提前规划，则能为他们打下稳固的基础。
+首相拿督斯里安华在1月20日推介2026至2035年国家教育大蓝图时宣布，明年起6岁可以进入小学一年级，胥视家长的意愿，不会强制执行。
 
-保诚加强理财知识的努力不仅限于大会，今年10月，保诚马来西亚推出理财教育平台Levela，协助年轻马来西亚人培养实用的理财技能，建立财务信心。
+莫哈末阿占则在11月24日透露，政府将从2029年起强制6岁儿童入读小学一年级。
 
-文告说，通过 Levela、青年理财嘉年华（YFC）及其他理财教育计划，保诚持续协助年轻马来西亚人建立知识与习惯，终身都能做出更好的理财决定。
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2935875665fdf11a281effb6fbce184a6a38b65f876fa-medium?w=1200&ssl=1&quality=75"></div>
 
-“保诚希望鼓励年轻人及早建立理财基础，让他们更有信心地管理当下的财务，同时为自己和所爱的人逐步实现理想的未来。”
-
-本次嘉年华由保诚保险与砂拉越马来西亚大学（UNIMAS）联办，并获得瀚亚投资、国民信托基金公司（ASNB）、艾芬银行、砂拉越进步阵线（AZAM），及砂拉越经济发展机构（SEDC）的支持。
-
-標籤：携手UNIMAS办青年理财嘉年华 · 保诚：助年轻人提升理财能力、news malaysia
+標籤：7万3500名6岁儿童报读小一·助教育部筹备2029年强制入学、news malaysia
 
 
 ---
@@ -800,6 +788,8 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 国行也劝请民众通过其官方渠道、政府机构、金融机构或支付服务供应商获取最新及可靠资讯，并时刻提防任何诈骗企图。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2935875665fdf11a281effb6fbce184a6a38b65f876fa-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：国行：银行体系稳健存款安全·民众可通过多种渠道办理交易、news malaysia
 
 
@@ -823,60 +813,6 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 巫统主席拿督斯里阿末扎希博士昨晚指出，巫统最高理事会会议一致拒绝接受任何内阁职位委任，包括副首相职、部长及副部长，以及任何政治委任职位。
 
 標籤：旺罗斯迪辞去MPUPK特别顾问职、news malaysia
-
-
----
-### 特百惠委任唯一经销商续留大马市场
-
-*2026-12-21 20:52｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fefcd81347d7b3453b50032adfc70fa0c6b292161edf2d&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbf76074d376405401f693cd57c3a7a456b291f39eb9ad&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F819e2c3053fdc9a802916bcbba1c92036b292063bff75&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F06c686945db3af782cae7d5a28705c176b34b1497084a&q=75"></div>
-
-（吉隆坡21日马新社讯）ASG Advanced私人有限公司获委为特百惠（Tupperware）在马来西亚的唯一授权经销商，并于2027年1月8日起生效。
-
-鉴于市场环境不断变化、消费者行为转变，以及有必要建立更具可持续性的营运架构，特百惠已作出战略决定，将大马业务从直接营运模式转为经销商主导的商业模式。
-
-配合这项业务转型，ASG Advanced获委负责全国经销业务，以确保全国消费者仍能购买特百惠产品。
-
-随着上述转型，ASG Advanced将成为特百惠在大马的授权经销商，负责通过官方渠道进口及供应正品的特百惠产品。
-
-这项转型旨在建立更高效、灵活且更能迅速回应本地市场需求的商业模式，以更好地满足大马消费者不断变化的需求。
-
-这家厨房用品及保鲜盒品牌早前告诉马新社：“通过这项新商业模式，特百惠旨在加强全国经销网络、提升产品的购买便利性，并为国人创造更多机会，让他们发掘、体验及享用自己喜爱的产品。”
-
-特百惠于2026年7月1日庆祝全球创立80周年。该公司强调，尽管商业模式有所转变，但大马消费者仍可通过ASG Advanced购买特百惠产品；ASG Advanced将致力于让全国各地家庭继续购买创新、优质且深受喜爱的特百惠产品，这也是该品牌享誉全球的特点。
-
-特百惠也意识到这项转型对利益相关者所带来的影响，并承诺以负责任的态度，尊重所有受影响者的权益，妥善处理整个过程。
-
-该公司正致力于有序落实转型工作，并履行相关义务。
-
-“品牌期待继续为忠实顾客提供服务，同时接触更多家庭，并向新一代消费者介绍特百惠。”
-
-特百惠也指出，创新始终是品牌的核心；从开创保鲜盒解决方案，到开发精心设计、符合现代消费者不断变化需求的产品，该品牌持续重新定义日常生活。
-
-随着生活方式和消费者喜好不断演变，特百惠也持续扩大产品系列，不再局限于传统的食品储存用品，进一步推出涵盖炊具、饮具、食品处理、厨房收纳及外出生活用品等领域的创新产品。
-
-通过结合值得信赖的品质、现代设计、实用功能及可重复使用的特点，特百惠致力于开发让日常生活更简单、便利及愉悦的产品。
-
-该公司说，大马消费者仍可通过ASG Advanced，购买他们熟悉且喜爱的经典特百惠产品。
-
-从2027年1月8日起，有意购买产品、寻求客户服务或了解商业合作机会的顾客、现有业务伙伴及其他人士，可通过电邮hello@asgadvanced.com，或面子书专页Advanced Sales Ampang联系ASG Advanced。
-
-ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有兴趣的人士开放，不论是否具备商业经验，惟须遵守相关条款与条件。
-
-她告诉马新社：“我们将与商业伙伴携手合作，通过这项新概念扩大业务……为所有人创造更美好的未来，并提供更多机会，让大家共同努力，迈向更光明的前景。”
-
-她说，该公司计划于2027年上半年在大马半岛开设20家零售店，并在东马开设5家；下半年也放眼相同的扩展目标。
-
-“凭借25年的特百惠业务经验，以及连续13年创下大马最高销售额的纪录，我有信心，这项新商业模式将为各方创造更多机会。”
-
-標籤：特百惠委任唯一经销商续留大马市场、news malaysia
 
 
 ---
@@ -919,6 +855,8 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 谈及税务申报义务的执法工作，刘镇东指出，将罚款额定在2万至10万令吉，旨在加强税务合规和透明度。
 
 他说，有关法案的修正本质上属于行政与执法层面的调整，并非推介新税或提高税率。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2935875665fdf11a281effb6fbce184a6a38b65f876fa-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚、news malaysia
 
@@ -963,6 +901,8 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 他说，政府继续致力于根据2023年公共财政及财政责任法令，循序渐进推进财政整顿，同时巩固收入、通过目标式补贴优化开销，以及优先落实高影响力的发展计划。
 
 政府也将加强债务管理，以及对负债和财政风险的监督，以提升国家财政韧性。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2935875665fdf11a281effb6fbce184a6a38b65f876fa-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：石油收入占比降至15% · 财政逐步摆脱油价牵动、news malaysia
 
@@ -1016,41 +956,9 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 其他重点包括本地成分要求，确保更多中小微企业参与大型计划；简化中小微企业融资、放宽融资条件和提供更多元化的融资选项，以及增强本地经济韧性，提高国内生产能力并减少对外国企业的依赖。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2935875665fdf11a281effb6fbce184a6a38b65f876fa-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：强化中小微企业生态系统·企合部扩大融资市场准入、news malaysia
-
-
----
-### 推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用【视频】
-
-*2026-12-19 09:08｜BERNAMA*
-
-推槟城港口私人5G试点计划 · 张念群
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991&q=75"></div>
-
-（北海18日马新社讯）槟城港口通过推行专属频谱的私人5G网络，将网络可用率提升至99.95%，为未来迈向基于人工智能（AI）和自主运行技术的智能港口营运做好准备。
-
-通讯部副部长张念群指出，该计划的落实不仅将网络可用率从99.5%提升至99.95%，也将数据传输延迟从40毫秒缩短至15毫秒。
-
-她说，网络性能的提升已达到未来支持AI和自主运行技术驱动的智能港口营运所需的最低要求。
-
-“我希望通过槟城港口的这项试点项目，能够看到一个配备5G网络，并为未来应用AI和自主运行技术做好准备的智能港口。”
-
-她今日视察槟城港口后对记者说，这个专属频谱的私人5G网络覆盖约2.5平方公里的范围，涉及5个基站和9台5G无线电设备。
-
-张念群说，推行上述网络也有助于解决互联网覆盖盲区的问题，并降低数据传输延迟，以满足港口营运需求。
-
-她指出，该网络的所有运作均在港口现场进行，所收集的数据也在槟城港口范围储存和处理，无需传输至港口以外的地方。
-
-她说，下一步是确保5G技术在工业领域获得更广泛的应用，充分发挥潜力，以提高生产力和营运效率。
-
-她希望槟城港口成为马来西亚首个采用私人5G网络的港口，但并非最后一个，从而推动这项技术在工业领域的应用。
-
-此外，张念群指出，国家数码公司（DNB）所建设的5G网络，目前在全国拥有7468个基站，人口密集区覆盖率达82.4%；至于由U Mobile开发的第二5G网络，已有8049个基站完成升级，以支持5G服务，人口密集区覆盖率达90.5%。
-
-“在槟城，DNB已设立447个5G基站，人口密集区覆盖率达91.9%；U Mobile则已完成411个基站的升级，覆盖率达99.6%。”
-
-標籤：推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用【视频】、news malaysia
 
 
 ---
@@ -1089,6 +997,8 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 本案主控官为沙巴州检控主任娜兹雅、副检察司沙里尔艾扎及莫哈末沙里尔，所有被告皆无律师代表。
 
 较早前，所有被告在抵达法庭范围及庭讯期间，均受到警方的严密控制。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2935875665fdf11a281effb6fbce184a6a38b65f876fa-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓、news malaysia
 
@@ -1138,6 +1048,8 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 苏尤迪说，涉案警员已被安置在特别拘留所等待纪律程序；两个集团的嫌犯则根据印尼毒品法令，面对包括死刑或终身监禁在内的刑罚，另外也可能被控洗黑钱罪名。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2935875665fdf11a281effb6fbce184a6a38b65f876fa-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒、news malaysia
 
 
@@ -1164,7 +1076,17 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 ---
 ### 用户反映Meta旗下平台故障·Whatsapp面子书IG受影响
 
-*2026-12-14 16:24｜BERNAMA*
+*2026-12-14 16:24*
+
+|
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
+
+国际
+
+14/12/2026 04:24 PM
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4f12369e444e0c33b14c923623e28b315ea143b30066c&q=75"></div>
 
@@ -1174,7 +1096,61 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 尽管这次服务中断的规模和受影响的平台尚不明确，但实时监测网络服务故障的网站Downdetector已录得用户通报数量激增。
 
-標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
+KEYWORDS
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F170bacfb971eb58568651cf78c5595b46b30dad2f3048-medium&q=75"></div>
+
+16h ago
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5574fb99f23ae1234d504f8679ca912b6b30d1bc0a054-medium&q=75"></div>
+
+15h ago
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fkerjaya.png&q=75"></div>
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fbnr-hubungi-kami.jpg&q=75"></div>
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[\[click here\]](https://bernama.com/man/news.php?id=2647857#) helpdesk\[at\]bernama.com
+
+Post
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ftwitter.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_left.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_right.svg&q=75"></div>
 
 
 ---
@@ -1203,6 +1179,8 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 安华昨日在联合记者会上说，应拉赫蒙邀请，他计划于明年初对塔吉克展开正式回访。
 
 这是拉赫蒙第3次访马，他于2003年来马展开工作访问，并于2014年进行国事访问。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2935875665fdf11a281effb6fbce184a6a38b65f876fa-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：拉赫蒙结束访问离马、news malaysia
 
@@ -1244,19 +1222,51 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 此外，安华赞赏拉赫蒙的领导能力和丰富经验，带领塔吉克迈向和平与经济发展，并促进贸易和投资，并向在场的拉赫蒙保证，大马将继续加强与该国的友好关系与合作。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2935875665fdf11a281effb6fbce184a6a38b65f876fa-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽、news malaysia
+
+
+---
+### YYForce (NASDAQ：YFOR) 完成高管团队组建，为 2027 年全球扩张蓄势
+
+*2026-12-30 14:57｜BERNAMA*
+
+YYForce (NASDAQ：YFOR) 完成高管团队组建
+
+新任首席运营官、首席战略官与首席架构官加入现有管理层，共同执行 2027 增长计划，并推进 YYForce 2030 愿景
+
+新加坡, Dec 30 (Bernama) -- YYForce Inc. (NASDAQ：YFOR，以下简称“YYForce”或“公司”）是一家业务遍及亚洲和中东地区、AI 赋能的一线劳动力、机器人及设施解决方案提供商，今日宣布在 2027 财年到来之前完成核心高管领导团队组建。随着 Robin Leow 博士、Andrew Davison 与 Ren Diao 博士近期履新，分别出任首席运营官、首席战略官与首席架构官，YYForce 的关键领导岗位均已到位，以执行 2027 年增长计划，并推动公司迈向 2030 年长期愿景。
+
+过去一年，YYForce 系统性地加强了运营、战略、技术、财务和人力资本等领域的管理人才储备，以支持公司从区域领先企业向跨国企业 (MNC) 转型。新组建的高管团队汇聚了企业规模化发展、战略扩张、物理 AI 和云原生架构等领域的专业人才：
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2935875665fdf11a281effb6fbce184a6a38b65f876fa-medium?w=1200&ssl=1&quality=75"></div>
+
+標籤：YYForce (NASDAQ：YFOR) 完成高管团队组建、为 2027 年全球扩张蓄势、news malaysia
 
 
 ---
 ### HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT”亮相 CES 2027
 
-*2026-12-24 10:27｜BERNAMA*
+*2026-12-24 10:27*
 
-HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT
+|
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
+
+商讯
+
+24/12/2026 10:27 AM
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fimg_825x516_23.jpg&q=75"></div>
 
 拉斯维加斯, Dec 24 (Bernama) -- HKC、KOORUI 和 ANTGAMER 将于 1 月 6 日至 9 日在内华达州拉斯维加斯举办的 CES 2027（2027 年美国拉斯维加斯消费电子展）上，展示面向游戏、娱乐及创意工作领域的全新显示器。HKC 的参展主题“SEE WHAT’S NEXT”（遇见未来）与 CES 2027 的标语“Next Starts Here”（未来由此开始）遥相呼应。
 
 在 30424 号展位，参观者可以体验 HKC 的两项全球首创产品，探索 KOORUI 的显示器产品阵容，并试用 ANTGAMER 最新的电竞显示器。
+
+CES 2027 显示器亮点
 
 HKC 将展示全球首款 83.4 英寸 12K 超宽曲面显示器，带来沉浸式全景观看体验。它还将揭晓全球首款 43.8 英寸 24:9 曲面 Mini LED 显示器，其专为 AI 辅助工作流打造，支持内容创作和办公。
 
@@ -1264,21 +1274,81 @@ KOORUI 将展示一系列游戏显示器，包括一款 27 英寸三模机型。
 
 ANTGAMER 将展示全球首款原生 1000Hz 游戏显示器，使高刷新率游戏在技术层面继续拓展前沿。另外还将推出多款搭载其自研 HMO 技术的机型，实现出众的动态画面流畅度。ANTGAMER 将为每一位电竞玩家带来专业级游戏体验。
 
+全系列规格将于展会现场公布。
+
+期待与您相遇 CES 2027
+
 HKC、KOORUI 和 ANTGAMER 诚邀全球客户、商业合作伙伴、媒体代表和行业专业人士莅临联合展位，体验最新显示技术，探索合作机遇。
 
 日期： 2027 年 1 月 6 日至 9 日 场地： Las Vegas Convention Center (LVCC), South Hall 1 展位： 30424 地址： 3150 Paradise Road, Las Vegas, NV 89109, USA
+
+关于 HKC
 
 HKC 是一家显示技术公司，专注于显示器及其他显示产品的研发与制造。通过持续的研究和产品创新，HKC 为全球客户和合作伙伴提供高品质视觉体验，并创造长期价值。
 
 除同名品牌外，HKC 还运营两个专业显示器品牌。消费品牌 KOORUI 提供一系列面向游戏、工作和娱乐的显示器产品。电竞品牌 ANTGAMER 专注于面向竞技游戏的高刷新率显示器。
 
-网站： www.hkcglobal.net/ koorui.com/ www.antgamer.net/
-
 此公告随附的照片可在以下网址查看： https://www.globenewswire.com/NewsRoom/AttachmentNg/5aad454e-1668-42fa-8a00-05ecf2f2fbfd
 
 SOURCE: HKC Corporation Limited
 
-標籤：HKC、news malaysia
+--BERNAMA
+
+KEYWORDS
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2935875665fdf11a281effb6fbce184a6a38b65f876fa-medium?w=1200&ssl=1&quality=75"></div>
+
+40m ago
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fimg_350x219_23.jpg&q=75"></div>
+
+41m ago
+
+1h ago
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fkerjaya.png&q=75"></div>
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fbnr-hubungi-kami.jpg&q=75"></div>
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[\[click here\]](https://bernama.com/man/news.php?id=2651468#) helpdesk\[at\]bernama.com
+
+Post
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ftwitter.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_left.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_right.svg&q=75"></div>
 
 
 ---
@@ -1311,6 +1381,8 @@ PU Prime 成立于 2015 年，是全球领先的金融科技公司，也是值�
 SOURCE: Pacific Union Seychelles Limited
 
 DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2935875665fdf11a281effb6fbce184a6a38b65f876fa-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”、树立移动交易新标杆、news malaysia
 
@@ -1349,6 +1421,8 @@ YYForce Inc. (NASDAQ: YFOR) 是一家 AI 赋能的劳动力解决方案与综合
 此公告随附的照片可在以下网址查看： https://www.globenewswire.com/NewsRoom/AttachmentNg/b24cf63e-c7e2-45c5-8a42-897775291e33
 
 SOURCE: YYForce Inc.
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2935875665fdf11a281effb6fbce184a6a38b65f876fa-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：全面加速集团 AI 转型、news malaysia
 
@@ -1404,15 +1478,15 @@ Parabilis Medicines (Nasdaq: PBLS) 是一家临床阶段生物制药公司，致
 
 SOURCE: Parabilis Medicines, Inc.
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2935875665fdf11a281effb6fbce184a6a38b65f876fa-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：news malaysia
 
 
 ---
 ### YYForce (NASDAQ：YFOR) 在新加坡推出 AI 无人机外立面清洗服务
 
-*2026-12-18 17:53｜BERNAMA*
-
-YYForce (NASDAQ：YFOR) 在新加坡推出 AI 无
+*2026-12-18 17:53*
 
 旗下子公司 FacadeVision AI 完成首个商业项目落地，无需屋顶锚点即可将作业时间缩短 33%–50%
 
@@ -1420,13 +1494,41 @@ YYForce (NASDAQ：YFOR) 在新加坡推出 AI 无
 
 依托传统绳索作业领域约六年的运营经验，FacadeVision AI 合资团队 (由 YYForce 与 Integral Cleaning 按 70:30 比例组建) 部署了专业高空清洗无人机，以解决传统建筑外墙维护在安全性、基础设施及效率方面的局限。
 
+现场效率与商业可扩展性
+
 在首个有地住宅太阳能电池板清洗项目中，FacadeVision AI 无人机系统在 1 小时内完成了全部实际清洗工作。包含运输、进场调动与设备架设在内的全流程端到端作业，耗时约 2 小时。相比之下，同类范围的传统绳索作业通常需要 3 至 4 小时 (其中绳索架设约 1 小时、清洗 1 至 2 小时、撤收约 1 小时)，总作业时间缩短了 33% 至 50%。
 
 当拓展至规模更大的商业物业时，FacadeVision AI 预估，传统绳索作业需要 10 个工作日的幕墙或太阳能清洗项目，采用无人机技术有望在 4 至 5 个工作日内完成（含进场调动及雨天等天气缓冲），项目工期预计可缩短 50% 至 60%。
 
+新加坡建筑业与太阳能领域的广阔市场机遇
+
 FacadeVision AI 的推出，正值新加坡对自动化建筑维护和清洁能源运维的结构性需求不断增长之际：
 
-標籤：news malaysia
+* 强制性定期外立面检查 (PFI)： 根据新加坡建设局 (BCA) 的 PFI 制度，楼龄超过 20 年且高度超过 13 米的建筑必须每七年接受一次强制性外立面检查，其中包括对建筑外立面进行 100% 目视检查；经认证的无人驾驶航空系统 (UAS) 获认可用于安全、高效的航拍数据采集。 * 高密度高层建筑存量： 新加坡全岛拥有超过 10,000 栋组屋，以及数千座高层商业大厦、酒店、公寓和工业设施。如此密集的垂直城市环境，需要持续进行外墙清洗、重新粉刷前的准备工作及预防性维护。 * 屋顶太阳能快速扩张： 新加坡已提前实现最初设定的 2 吉瓦峰值 (GWp) 太阳能目标，并将全国太阳能部署目标上调至 2030 年达到 3 GWp、2035 年达到 4 GWp，覆盖超过 5,300 栋配备太阳能设施的 HDB 组屋、商业建筑屋顶、工业园区及有地住宅。随着装机容量不断增长，定期清洗太阳能电池板对于保障资产发电收益变得愈发重要。据国际能源署 (International Energy Agency) 光伏发电系统项目统计，太阳能电池板上积聚的污垢与污染物预计会导致全球约 4% 至 7% 的太阳能发电损失。
+
+相比传统绳索作业的关键运营优势 * 提升作业安全并减轻疲劳： 无人机作业大幅减少了技术人员在高处亲自作业、长时间悬空以及直接暴露于阳光下的需要。通过轮换多名持证无人机飞手，FacadeVision AI 能够在较长时间内保持高专注度与高产能，同时降低身体劳损。 * 降低锚点基建成本： 建筑物若无合适的屋面锚点，在开展绳索作业前，通常需要实施成本高昂的钻孔、锚点安装工程，并且还要取得专业工程师 (PE) 认证背书。无人机清洗无需进行此类结构改造，只需配备合格人员、落实场地安全规范并取得新加坡民航局 (CAAS) 相应审批即可作业。 * 改善可达性并保护物业： 由于无人机不会对屋顶结构施加物理重量，因此可安全清洗脆弱屋顶、玻璃雨棚及复杂建筑构件，同时降低结构或外立面受损风险，从而扩大清洗覆盖范围，使常规太阳能电池板维护更具可行性。
+
+可在此观看 FacadeVision AI 在另一项目中利用无人机清洗玻璃雨棚的短视频： https://www.youtube.com/shorts/HM1A65SFjUk
+
+YYForce 董事长兼集团首席执行官 Mike Fu 表示：“_在新加坡完成首个无人机清洗项目，是将实用型机器人技术与 AI 引入日常设施管理的重要里程碑。凭借六年来积累的一线绳索作业经验，我们的团队清楚传统作业方式的短板所在。虽然传统绳索作业在专项整改和重型工程中仍不可或缺，但无人机技术为新加坡各地的业主提供了一种更安全、更快速、更具可扩展性的日常外立面和太阳能电池板维护解决方案。_”
+
+展望未来，FacadeVision AI 计划将符合 CAAS 规范的无人机清洗与检测服务拓展至新加坡的商业写字楼、酒店物业、工业设施、公共组屋社区及住宅开发项目。
+
+关于 FacadeVision AI Pte. Ltd.
+
+FacadeVision AI Pte. Ltd. 是 YYForce Inc. 与 Integral Cleaning 在新加坡成立的合资企业，专注于提供无人机辅助及 AI 驱动的外立面检测、外墙清洗和太阳能电池板维护解决方案。
+
+关于 YYForce Inc.
+
+YYForce Inc. (NASDAQ：YFOR) 是一家 AI 赋能的劳动力解决方案与综合设施管理服务提供商，业务遍及亚洲及其他地区。公司以“通过 AI、机器人技术及综合劳动力解决方案变革一线工作”为使命，将人员、智能软件与商用机器人整合为一个互联生态。其业务组合涵盖智能劳动力匹配 (YY Circle、Yolara AI)、数字物业管理 (24iFM)，以及服务机器人的部署、租赁与维护，以及人形机器人的研发，服务于酒店、设施管理、零售、物流及其他以一线员工为主导的行业。秉持“开创人与智能技术共同发展的未来工作模式”的愿景，YYForce 帮助企业提升生产力、改善日常体验，并打造更智能、更可持续的员工队伍。
+
+如需了解更多信息，请访问 https://www.yyforce.ai 。
+
+安全港声明
+
+本新闻稿包含经修订的《1933 年证券法》第 27A 条及经修订的《1934 年证券交易法》第 21E 条所界定的前瞻性陈述，包括大型项目预估节省时间、无人机清洗与检测的市场需求，以及 FacadeVision AI 在新加坡扩展服务的计划。这些陈述基于当前预期，并受各种风险和不确定性影响，可能导致实际结果与预期存在重大差异，包括取得并维持新加坡民航局及其他监管审批；天气与现场条件；无人机设备的性能、可靠性与安全性；与空中作业相关的责任及保险风险；对公司合资伙伴的依赖；客户接受度；竞争；以及公司最新 20-F 表格年度报告“风险因素”部分及其向美国证券交易委员会提交的其他文件中所述的其他风险。大型项目的时间节省估算基于单一已完成项目及管理层假设，实际结果可能有所不同。公司网站、YouTube 频道或本新闻稿提及的任何视频中所包含或可通过其访问的信息，均不并入本新闻稿，亦不构成本新闻稿的一部分。除法律要求外，公司无义务更新前瞻性陈述。
+
+投资者关系
 
 
 ---
@@ -1443,43 +1545,3 @@ Multiverse Computing
 此次合作将 Xoople 在提供结构化、持续更新的地球数据方面的能力，与 Multiverse Computing 在高效 AI、模型压缩及先进优化算法方面的专长相结合。双方旨在共同赋能全球企业及政府机构，从地球数据中提取更大价值，理解物理世界的变化，并做出更明智的运营与战略决策。
 
 標籤：Xoople 与 Multiverse Computing 宣布建立战略合作、推进 AI 驱动的地球智能、news malaysia
-
-
----
-### ​GTCFX 在迪拜举行 Golden Falcon Awards 2026 颁奖典礼，表彰年度成就
-
-*2026-12-18 11:14｜BERNAMA*
-
-​GTCFX 在迪拜举行 Golden Falcon Awards 2026
-
-阿联酋迪拜, Dec 18 (Bernama) -- 全球金融服务品牌 GTCFX 在 Dubai World Trade Centre 举办 Golden Falcon Awards 2026，汇聚了来自阿联酋及全球其他地区的逾千名嘉宾，向塑造了公司这一年的人士、合作关系与里程碑致意。
-
-一部特别制作的 2026 年度成就影片回顾了公司的发展历程。其中一项重要里程碑是获得 UAE Capital Market Authority (CMA) 颁发的 Category 1 牌照。首席执行官 Charbel Raffoul 与总经理 Abdulrahman Ahmed Al Ali 向嘉宾致辞，创始人 Jack Zheng 以线上方式出席。
-
-贵宾包括 UAE Securities and Commodities Authority 前首席执行官 Mariam Al Suwaidi 博士；Cambodia Derivatives Exchange 董事 Wang Yu Lin 与首席执行官 Yu Pei Ju；以及阿联酋当地工商协会的代表。
-
-特邀演讲嘉宾、Circle 首席经济学家兼研究主管 Gordon Liao 博士登台，带来广博的学术与金融专业积淀。他拥有 Harvard University 经济学博士学位，曾任 US Federal Reserve 高级经济学家。
-
-Golden Falcon Awards
-
-GTCFX 共设 34 个奖项类别，表彰各领域的杰出贡献，所颁荣誉包括 Global Market Expansion Award、Enduring Partnership Award 和 Innovation Excellence Award。Mohammad Hewad 荣膺 Strategic Partner of the Year，并获颁一辆 Tesla Model 3。
-
-GTCFX 总经理 Abdulrahman Ahmed Al Ali 表示：“每一个里程碑的背后，都有一段关于奉献、信任与协作的故事。”
-
-当晚活动包括灯光秀、宝莱坞舞蹈、女高音 Ana Kovačević 带来的歌剧《卡门》表演、国际文化演出、幸运抽奖及 DJ 压轴演出。
-
-Golden Falcon Awards 体现了 GTCFX 的承诺：表彰成就，并礼赞塑造其发展历程的各方关系。今夜属于成就，2027 年属于雄心。
-
-GTCFX 成立于 2012 年，是一家全球多资产在线交易经纪商，业务覆盖 100 多个国家和地区，通过 MT4、MT5 及 GTC GO 移动应用提供参与金融市场的渠道。
-
-场外衍生品与外汇交易涉及高风险，可能不适合所有投资者。
-
-电子邮箱： marketing@gtcfx.com
-
-网站： https://www.gtcfx.com/en-intl
-
-SOURCE: GTC Global Trade Capital Co. Limited
-
-DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
-
-標籤：表彰年度成就、news malaysia

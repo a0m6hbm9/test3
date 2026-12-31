@@ -36,6 +36,8 @@
 
 12月27日，在首尔普信阁，工作人员正在设置安全护栏。 韩联社
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/31/MYH20261231005000038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国2026年CPI同比上涨2.7% 创三年来最高</em></p>
+
 
 ---
 ### 详讯：韩国2026年CPI同比上涨2.7% 创三年来最高
@@ -49,6 +51,10 @@
 具体来看，石油类价格同比上涨12.6%，涨幅创下2022年（22.2%）以来的最高水平。扣除食品和能源价格的核心消费价格指数同比上涨2.7%。反映民众实际感受物价变化的生活物价指数（相当于百姓体感指数）同比上涨2.6%。
 
 12月居民消费价格指数为103.8，同比上涨2.9%。从单月物价涨幅来看，5月和6月分别扩至3.3%，7月回落至2.9%，8月反弹至3.2%，9月（3%）、10月（2.9%）和11月（2.8%)连续三个月下降，本月略有反弹。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F31%2FACK20261231000600881_01_i_P4.jpg&q=75"></div><p align="center"><em>资料图片：首尔一家大型超市 韩联社</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/31/MYH20261231005000038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国2026年CPI同比上涨2.7% 创三年来最高</em></p>
 
 
 ---
@@ -67,6 +73,8 @@
 资料图片：2024年6月，在平壤，金正恩（右）与普京举行会晤。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
 朝俄双方于2024年6月签署《全面战略伙伴关系条约》。朝鲜依据该条约中有关紧急情况下提供军事援助的规定，自同年10月起向俄乌战场派遣部队，与俄罗斯结成“血盟”，并通过出口军需物资等方式扩大经济合作。金正恩29日在最高人民会议施政演说中表示，朝鲜今后也将在政治和军事上给予俄罗斯全力支持和声援。普京同一天也在致金正恩的新年贺信中表示，将继续开展最密切的合作。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/31/MYH20261231005000038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国2026年CPI同比上涨2.7% 创三年来最高</em></p>
 
 
 ---
@@ -94,9 +102,9 @@
 
 2026年12月24日韩国主要报纸头条新闻
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F31%2FMYH20261231001400038_P1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/31/MYH20261231005000038_P1.jpg?w=800&ssl=1&quality=75"></div>
 
-首尔多地将举行跨年活动 地铁公交延时运行
+韩国2026年CPI同比上涨2.7% 创三年来最高
 
 2026年12月31日韩国主要报纸头条新闻
 
@@ -108,9 +116,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122704710001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：首尔一家大型超市 韩联社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F31%2FMYH20261231001400038_P1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/31/MYH20261231005000038_P1.jpg?w=800&ssl=1&quality=75"></div>
 
-首尔多地将举行跨年活动 地铁公交延时运行
+韩国2026年CPI同比上涨2.7% 创三年来最高
 
 快讯：韩国2026年CPI同比上涨2.7%
 
@@ -162,6 +170,8 @@
 
 2024年 韩国总统尹锡悦因涉嫌带头发动内乱被批准拘留。这是韩国宪政史上司法机关首次对现任总统采取强制措施。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/31/MYH20261231005000038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国2026年CPI同比上涨2.7% 创三年来最高</em></p>
+
 
 ---
 ### 韩统一部：朝对美政策与对特朗普态度有别 留对话余地
@@ -179,6 +189,8 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123005350004200_P4.jpg&q=75"></div>
 
 据朝鲜中央电视台12月30日报道，朝鲜第十五届最高人民会议第二次会议于28日至29日在平壤议事堂举行，国务委员会委员长金正恩发表施政演说。 韩联社/朝鲜央视（图片仅限韩国国内使用，严禁转载复制）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/31/MYH20261231005000038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国2026年CPI同比上涨2.7% 创三年来最高</em></p>
 
 
 ---
@@ -278,6 +290,8 @@ KOSPI当天低开1.49%（77.82点），报5160.62点，之后跌势持续，一�
 
 据朝中社12月30日报道，朝鲜第十五届最高人民会议第二次会议于28日至29日在平壤议事堂举行，国务委员会委员长金正恩发表施政演说。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/31/MYH20261231005000038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国2026年CPI同比上涨2.7% 创三年来最高</em></p>
+
 
 ---
 ### 朝俄领导人重申深化合作 推进紧密合作项目
@@ -295,6 +309,8 @@ KOSPI当天低开1.49%（77.82点），报5160.62点，之后跌势持续，一�
 同一天，金正恩在最高人民会议上发表施政演说称，将持续高度重视朝俄缔结的政治军事同盟关系，并一如以往地推动其向前发展，推进“紧密的共同项目”，促使朝俄友好合作关系进一步发展。
 
 据分析，金正恩和普京所提及的“紧密的共同项目”或指包括朝鲜向俄派兵在内的军事合作以及经济合作。朝鲜于2024年6月同俄罗斯签署了《朝俄全面战略伙伴关系条约》，并据此自同年10月起向俄罗斯派兵，双方建立“血盟关系”，同时扩大武器出口，深化经济合作。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/31/MYH20261231005000038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国2026年CPI同比上涨2.7% 创三年来最高</em></p>
 
 
 ---

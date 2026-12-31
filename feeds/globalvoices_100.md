@@ -48,7 +48,7 @@
 
 怒瓦闊特縣比德爾市／半毀的避難所，這裡曾是溫暖的家（照片由作者提供；經授權使用）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FOnce-a-whole-world-of-somebody.webp&q=70"></div><p align="center"><em>某人曾經的一切只剩下瓦礫堆／怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FOnce-a-whole-world-of-somebody.webp&q=1"></div><p align="center"><em>某人曾經的一切只剩下瓦礫堆／怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
 
 怒瓦闊特縣比德爾市／某人曾經的一切如今都成了瓦礫（照片由作者提供；經授權使用）
 
@@ -2358,7 +2358,7 @@ Eikeland 現在回到挪威，當起了老師。但他在世界彼端的尼泊�
 
 教他烹調達八的是 Subhadra Bhusal；而 Subhadra 對於這個挪威學生，也可說是傾囊相授。 她先是帶著 Eikeland 來到 Tansen 鎮上的市集，就為了要買上好的石缽和研杵來磨細香料；對於哪道菜該搭配什麼佐料、該以什麼樣的順序來烹調各種食材，Subhadra 也都有她的堅持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F04%2Fdv5.jpg&q=45"></div><p align="center"><em>Image by Kunda Dixit via Nepali Times. Used with permission.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F04%2Fdv5.jpg&q=1"></div><p align="center"><em>Image by Kunda Dixit via Nepali Times. Used with permission.</em></p>
 
 攝影：Kunda Dixit／ 尼泊爾時報 ／經許可使用
 
@@ -2480,7 +2480,7 @@ This guided tours remind us that we must be patient and should not become indiff
 
 台灣的賽德克族也曾有過一段為了自身權益、挺身對抗日本殖民政權的歷史。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F07%2FSeediq-House.png&q=65"></div><p align="center"><em>A traditional Seediq House. Image by Kaisanan Ahuan. Used with permission.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F07%2FSeediq-House.png&q=1"></div><p align="center"><em>A traditional Seediq House. Image by Kaisanan Ahuan. Used with permission.</em></p>
 
 賽德克族的傳統建築（照片：Kaisanan Ahuan／經許可使用）
 
@@ -2758,7 +2758,7 @@ Why do we have to see this poster [Editor's note: the poster reads “we want br
 
 「公民科學」的概念，就是鼓勵未經訓練的社會大眾〔一起投入科學活動〕，來協助專業團隊達成他們的研究目標；這些民眾可以參與的任務也是相當多元，比方說：在美國航太總署的「 特徵獵人 」計畫中，他們就在資料分析方面幫了大忙；在「 看見鬣蜥 」的計畫裡，他們也在瀕危物種的數量統計中起到了作用；有時候，他們也會協助收集樣本 ── 收集塑膠碎片的活動，便是這樣的例子。我總認為，如果可以從宏觀的角度去看事情、再搭配生活中的在地實踐，那麼便可以期待最好的結果 ── 因為你在拯救地球的同時，也可以造福鄉里。我在我任職的科學中心負責推動這項有關塑膠碎片的公民科學計畫時，也是這樣想的。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F07%2FFot.-Michal-Karmelita-4.jpg&q=65"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F07%2FFot.-Michal-Karmelita-4.jpg&q=1"></div>
 
 公民科學的參與者是尋找塑膠碎片的重要助力（攝影：Michał Karmelita／經許可使用）
 
@@ -3684,7 +3684,7 @@ At the international level, democracies are being weakened by the asymmetry betw
 
 *2022-04-01 06:00｜更新：2022-12-25 14:37｜Arzu Geybullayeva*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F03%2FIMG_1652.png&q=75"></div>
+<div align="center"><img src="https://globalvoices.org/wp-content/uploads/2022/03/IMG_1652.png"></div>
 
 伊斯坦堡：「俄人反戰」慈善音樂會（照片由作者提供）
 

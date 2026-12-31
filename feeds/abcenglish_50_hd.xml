@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-31T03:52:46+00:00</updated>
+  <updated>2026-12-31T04:41:10+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,11 +11,50 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/alice-springs-man-arrested-over-alleged-axe-attack/107547834</id>
+    <title>Man arrested over alleged tomahawk attack in Alice Springs</title>
+    <updated>2026-12-31T04:41:10+00:00</updated>
+    <content type="html"><![CDATA[<p>A 28-year-old man is arrested after allegedly throwing a tomahawk at police officers.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/alice-springs-man-arrested-over-alleged-axe-attack/107547834"/>
+    <summary>A 28-year-old man is arrested after allegedly throwing a tomahawk at police officers.</summary>
+    <category term="Crime"/>
+    <category term="Police"/>
+    <published>2026-12-31T04:41:10+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/tassal-florfenicol-use-bruny-island-great-taylors-bay/107546928</id>
+    <title>Salmon company Tassal to start using antibiotic florfenicol in Tasmania</title>
+    <updated>2026-12-31T04:40:27+00:00</updated>
+    <author>
+      <name>Jano Gibson</name>
+    </author>
+    <content type="html"><![CDATA[<p>Salmon company Tassal has announced plans to start using the antibiotic florfenicol, triggering concerns from critics about the impact on public waterways and wild fisheries in Tasmania.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/tassal-florfenicol-use-bruny-island-great-taylors-bay/107546928"/>
+    <summary>Salmon company Tassal has announced plans to start using the antibiotic florfenicol, triggering concerns from critics about the impact on public waterways and wild fisheries in Tasmania.</summary>
+    <category term="Fishing and Aquaculture Industry"/>
+    <category term="Agriculture"/>
+    <published>2026-12-31T04:40:27+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/melbourne-to-hobart-yacht-race-decided-by-just-59-seconds/107547844</id>
+    <title>Melbourne to Hobart yacht race decided by just 59 seconds</title>
+    <updated>2026-12-31T04:08:42+00:00</updated>
+    <content type="html"><![CDATA[<p>Godzilla's giant effort has fallen just short in the Melbourne to Hobart yacht race.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/melbourne-to-hobart-yacht-race-decided-by-just-59-seconds/107547844"/>
+    <summary>Godzilla's giant effort has fallen just short in the Melbourne to Hobart yacht race.</summary>
+    <category term="Sailing"/>
+    <category term="Sport"/>
+    <published>2026-12-31T04:08:42+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-31/shepparton-push-to-immortalise-hometown-hero-jarman-impey/107547172</id>
-    <title>Shepparton's push to immortalise hometown hero Jarman Impey</title>
+    <title>Jarman Impey had planned to bring son on Country, Yorta Yorta elder says</title>
     <updated>2026-12-31T03:52:46+00:00</updated>
     <author>
-      <name>Tyrone Dalton</name>
+      <name>Tyrone Dalton and Warwick Long</name>
     </author>
     <content type="html"><![CDATA[<p>As a professional AFL player, Jarman Impey would regularly travel home to Shepparton and run football clinics for children and visit family.
 </p>]]></content>
@@ -30,6 +69,9 @@
     <id>https://www.abc.net.au/news/2026-12-31/sydney-hobart-2026-bci-origami-overall-winners-trophy/107546930</id>
     <title>BCI Origami crew presented with Sydney Hobart trophy after 'race for everyone'</title>
     <updated>2026-12-31T03:39:36+00:00</updated>
+    <author>
+      <name>Ashleigh Barraclough</name>
+    </author>
     <content type="html"><![CDATA[<p>The crew of New Caledonian yacht BCI Origami has been presented with the trophy for Overall Honours. Meanwhile in the Melbourne to Hobart Yacht Race, Line Honours winner Cadibarra has also been named Overall winner.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-31/sydney-hobart-2026-bci-origami-overall-winners-trophy/107546930"/>
@@ -310,49 +352,5 @@
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-30T21:18:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/2026-pictures-stories-perth-western-australia-abc-news/107464290</id>
-    <title>Stunning pictures reveal a year of triumph and tragedy in Western Australia</title>
-    <updated>2026-12-30T21:15:06+00:00</updated>
-    <author>
-      <name>Gian De Poloni and Jemillah Dawson</name>
-    </author>
-    <content type="html"><![CDATA[<p>Through the lenses of ABC reporters and readers, these are the images that tell the stories of the year that was in Perth and Western Australia.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/2026-pictures-stories-perth-western-australia-abc-news/107464290"/>
-    <summary>Through the lenses of ABC reporters and readers, these are the images that tell the stories of the year that was in Perth and Western Australia.</summary>
-    <category term="Human Interest"/>
-    <category term="Photography"/>
-    <published>2026-12-30T21:15:06+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/beware-lethal-danger-of-tasmanian-poppy/107546262</id>
-    <title>Beware lethal danger of Tasmanian poppy, new campaign warns</title>
-    <updated>2026-12-30T21:09:44+00:00</updated>
-    <content type="html"><![CDATA[<p>People are being warned that the "human body cannot process the chemicals in the Tasmanian poppy", as part of a joint government and industry safety campaign.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/beware-lethal-danger-of-tasmanian-poppy/107546262"/>
-    <summary>People are being warned that the "human body cannot process the chemicals in the Tasmanian poppy", as part of a joint government and industry safety campaign.</summary>
-    <category term="Drug Education"/>
-    <category term="Poisoning"/>
-    <category term="Agricultural Crops"/>
-    <published>2026-12-30T21:09:44+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/nt-remote-residents-appeal-for-relief-over-severe-food-stress/107545202</id>
-    <title>'$450 for a box of groceries': Remote communities face cost-of-living stress</title>
-    <updated>2026-12-30T21:07:08+00:00</updated>
-    <author>
-      <name>Jane Bardon</name>
-    </author>
-    <content type="html"><![CDATA[<p>A federal government grocery subsidy scheme has made some items more affordable in remote NT communities, but residents struggling to afford food say it needs to include more items and greater discounts.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/nt-remote-residents-appeal-for-relief-over-severe-food-stress/107545202"/>
-    <summary>A federal government grocery subsidy scheme has made some items more affordable in remote NT communities, but residents struggling to afford food say it needs to include more items and greater discounts.</summary>
-    <category term="Cost of Living"/>
-    <category term="Indigenous Australians"/>
-    <category term="Rural and Remote Communities"/>
-    <published>2026-12-30T21:07:08+00:00</published>
   </entry>
 </feed>

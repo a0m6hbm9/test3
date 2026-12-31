@@ -1,6 +1,94 @@
+### 天文台：冷鋒今晚至明日初時橫過廣東沿岸　元旦市區16至20度
+
+*2026-12-31 12:32*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883512_1_20261231125352.jpg&q=75"></div>
+
+天文台預料一道冷鋒會在今晚至明日初時橫過廣東沿岸，晚上北風增強，氣溫開始顯著下降，雲量較多，亦會有一兩陣雨。（港台圖片）
+
+天文台發出特別天氣提示，表示廣東沿岸風勢較為微弱，本港下午及今晚大致多雲，有一兩陣雨，部分地區能見度頗低。預料一道冷鋒會在今晚至明日初時橫過廣東沿岸，晚上北風增強，氣溫開始顯著下降，雲量較多，亦會有一兩陣雨，空曠地方及高地風勢頗大。 天文台科學主任勞浚鏘表示，根據最新的九天天氣預測，明日元旦市區氣溫介乎16至20度，展望星期六大致多雲，風勢頗大，顯著轉涼。
+
+
+---
+### 港股半日市　恒指升49點　全年跌逾11%　科指跌逾36%
+
+*2026-12-31 12:29*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883508_1_20261231121238.jpg?w=1200&ssl=1&quality=75"></div>
+
+恒指收市報22773點，升49點，全年跌逾11%。（港台圖片）
+
+港股在今年最後交易日半日市，恒生指數一度失守22600點關口，跌約160點，收市報22773點，升49點，升幅0.2%，主板成交額近1068億元。 科技指數報3528點，升3點。ATMXJ個別發展，京東集團跌近1%，小米升近2%。晶片和人工智能大模型股下跌，壁仞科技和MINIMAX跌逾3%。 重磅金融股個別發展。 美國精鍊銅關稅落地，銅礦股急升，洛陽鉬業升逾13%，紫金礦業升近7%，是升幅最大兩隻藍籌股。 恒指全年累計跌逾11%，科指跌逾36%，兩者均結束連續兩年升勢。
+
+
+---
+### 保監局轄下委員會覆檢2024年22宗個案　涉及投訴和涉嫌違規
+
+*2026-12-31 12:27*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883511_1_20261231125304.jpg&q=75"></div>
+
+委員會在報告提出，建議保監局訂立更清晰的牌照申請指引、加強發牌後的監察工作。（港台圖片）
+
+保險業監管局程序覆檢委員會發表2025年周年報告，共覆檢2024年22宗個案，包括針對保險公司及保監局或其職員的投訴，亦有個案涉及受保監局規管的個人和商業實體的各種涉嫌違規行為等，處理時間介乎11至33個月。 委員會在報告提出，建議保監局訂立更清晰的牌照申請指引、加強發牌後的監察工作、就耗時較長或同步處理的個案改善溝通，加強刑事檢控能力和訂立更清晰的公眾披露指引等。 財經事務及庫務局發言人表示，委員會獨立檢視保監局在執行各項監管職能時所採用的內部程序和運作指引，並在報告提出觀察所得和建議，有助確保保監局公平而一致履行規管職能，增強公眾對本港保險規管制度的信心，推動保險業可持續發展，進一步鞏固香港作為國際金融中心和全球風險管理中心的地位。
+
+
+---
+### 李家超：2027年意義非凡　落實首個五年規劃並持續深化改革
+
+*2026-12-31 12:15*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883509_1_20261231124249.jpg&q=75"></div>
+
+李家超在《紫荊》雜誌發表新年寄語，以「風正帆懸 三十而立 由治及興啓新程」為題。（港台圖片）
+
+行政長官李家超在《紫荊》雜誌發表新年寄語，以「風正帆懸 三十而立 由治及興啓新程」為題，形容2027對香港意義非凡，既是香港回歸祖國30周年，亦是本屆特區政府任期收官之年，同時是香港第一個五年規劃全面推進、更好對接國家「十五五」規劃的關鍵之年。 他相信三十而立的香港，有國家作堅強後盾，有社會各界共同努力，一定能展現新擔當、實現新作為，「一國兩制」實踐必將在更高起點上開創高質量發展新局面。 李家超在文章中提出三點寄望，第一，全面準確貫徹「一國兩制」，堅持「愛國者治港」原則，更好統籌發展和安全，保持香港大局穩定。特區政府會攜手社會各界，籌辦系列慶回歸活動，加強愛國主義教育；持續向國際社會說好國家故事及香港故事。 第二，落實好香港第一個五年規劃的各項部署，鞏固提升傳統優勢，增強發展新動能，更好對接國家戰略，推動香港高質量發展。新一年會將中長期發展藍圖轉化為具體行動，進一步鞏固提升香港國際金融、航運、貿易中心和國際航空樞紐地位，建設國際創新科技中心，全力提速北部都會區建設等。 第三，團結社會各界，持續深化改革，讓市民共享發展紅利。 李家超強調，唯有經濟多元發展、產業升級轉型，才能創造更多優質的就業與創業機會，讓市民安居樂業，把規劃藍圖轉化為市民看得見、摸得着的實際成果。 李家超祝願香港繁榮穩定、百業興旺；國家山河錦繡、國泰民安；市民生活美滿、順遂安康。
+
+
+---
+### 分析：環球經濟變數多內地製造業活動將反覆
+
+*2026-12-31 12:11*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883507_1_20261231121124.jpg&q=75"></div>
+
+林樵基估計受假期因素影響內地製造業景氣短期受壓；隨着政策出台PMI有望重返擴張區間。（新華社資料圖片）
+
+內地12月製造業採購經理指數（PMI）為49.5，較11月升0.1，反映景氣水平略有回升。 資深經濟學家林樵基估計，受假期因素影響，內地製造業景氣或短期受壓，未來一至兩月PMI維持在50以下；但隨着政策逐步出台，PMI仍有機會重返擴張區間，環球經濟變數多，走勢難免反覆。 他指出，中美貿易佔比近年收窄，但經第三方轉口往其他市場的情況增加，預計雙方貿易休戰期延長有助改善企業信心，明年內地外貿也可望繼續錄得可觀增長。 內地12月非製造業商務活動指數報50，按月升0.3，當中服務業景氣重返擴張，但建築業就受寒潮天氣影響而回落。 林樵基說，服務消費對勞工市場和經濟的影響顯著，相信未來政策會向服務經濟傾斜。隨著地方政府逐步推行「十五五規劃」相關基建項目，地方經濟亦有望回穩。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fnews_feature_images%2Fnews_feature_330_20230811123134.jpg&q=75"></div><p align="center"><em>透視中國經濟</em></p>
+
+內地首3季經濟按年增長4.6%，第3季按年增長4....
+
+
+---
+### 運輸署於內地社交平台提醒跨年倒數留意尾班車　不要坐非法黑車
+
+*2026-12-31 12:07*
+
+今日是除夕，運輸署在內地社交平台表示，為迎接歷來最大規模的跨年煙花倒數，公眾應提前計劃行程，預留充足交通時間，選好過關口岸，留意尾班車時間，同時不要坐非法「黑車」，以免冒風險。 運輸署提到，下午起港島和九龍多個地區分階段封路，部分巴士和小巴改道、調整或加強服務，港鐵大部分本地線通宵運行，亦會加密班次。 另外，羅湖口岸延長通關至元旦凌晨3時，東鐵往羅湖尾班車凌晨1時56分由金鐘開出，在維港兩岸看完煙花、於紅館或啟德看完演唱會都可乘搭港鐵。公眾亦可搭港鐵到元朗、天水圍或屯門，分別換乘NB2或NB3巴士到深圳灣口岸，或在上水換乘NB73到皇崗口岸過關。 至於灣仔、太子、油麻地、佐敦以及西九高鐵站外，亦有跨境巴士直達深圳灣或皇崗口岸。 運輸署又提醒自駕人士，留意元旦凌晨零時至早上6時半，持有深圳灣、香園圍、文錦渡/沙頭角口岸禁區紙的跨境私家車，須改行深圳灣口岸；持有皇崗口岸禁區紙的司機可以行皇崗或深圳灣口岸。
+
+
+---
+### 滬指半日靠穩　深證成指升近1%
+
+*2026-12-31 12:01*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883502_1_20261231114619.jpg&q=75"></div>
+
+深證成份指數半日報10423點，升99點，升幅0.96%。（法新社資料圖片）
+
+滬深股市半日上升，數據及網絡安全、軟件開發、數字貨幣、量子科技等相關股份上升；銀行、造紙、廚衛電器、港口航運和房地產股下跌。 上證綜合指數報3589點，升5點，升幅0.15%。 深證成份指數報10423點，升99點，升幅0.96%。 創業板指數報2205點，升10點，升幅0.47%。
+
+
+---
 ### 工廈單位未獲批准改建成迷你倉　業主不遵從清拆令罰款6萬多元
 
 *2026-12-31 11:43*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883501_1_20261231120952.jpg&q=75"></div>
+
+對於未有遵從清拆令及修葺令的業主，屋宇署會繼續採取執法行動，包括提出檢控。（港台圖片）
 
 一名業主不遵從《建築物條例》發出的清拆令及修葺令，昨日在西九龍裁判法院被定罪及判罰款合共68000多元，當中36000多元是因應罪行持續的日數而判處的罰款。 有關個䅁涉及荃灣半山街一幢工業大廈改建成迷你倉單位。有關改建及加建工程未有事先獲屋宇署批准及同意，並阻礙逃生途徑及消防和救援進出途徑，同時影響樓宇的耐火結構。屋宇署根據《建築物條例》向業主發出一張清拆令及一張修葺令，但業主沒有履行法定命令，遭屋宇署檢控。 屋宇署發言人說，違例改建引致阻礙逃生途徑及消防和救援進出途徑，或影響樓宇的耐火結構，可導致嚴重後果，業主必須盡快遵從清拆令及修葺令。對於未有遵從清拆令及修葺令的業主，屋宇署會繼續採取執法行動，包括提出檢控，以保障樓宇及公眾安全。
 
@@ -10,7 +98,7 @@
 
 *2026-12-31 11:37*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883500_1_20261231114000.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883500_1_20261231114000.jpg&q=75"></div>
 
 協會不建議在飛行時以外置充電器為其他電器產品充電。（路透社資料圖片）
 
@@ -30,7 +118,7 @@
 
 *2026-12-31 11:34*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883498_1_20261231114416.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883498_1_20261231114416.jpg&q=75"></div>
 
 5名持雙程證男子涉嫌違反逗留條件，在觀塘裁判法院提堂。（鍾家銘攝）
 
@@ -42,11 +130,11 @@
 
 *2026-12-31 11:00*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883494_1_20261231111556.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883494_1_20261231111556.jpg&q=75"></div>
 
 「八仙嶺紅葉水耕樂」特色路線的其中一個景點是流水響灌溉水塘。（政府新聞處）
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883494_2_20261231111556.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883494_2_20261231111556.jpg&q=75"></div>
 
 「南區一日漁夫體驗」特色路線的其中一項活動捕魚示範。 （政府新聞處）
 
@@ -58,7 +146,7 @@
 
 *2026-12-31 10:35*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883492_1_20261231110100.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883492_1_20261231110100.jpg&q=75"></div>
 
 今晚除夕倒數匯演，海事處提醒市民出海觀賞時須注意海上安全。（港台圖片）
 
@@ -70,7 +158,7 @@
 
 *2026-12-31 10:34*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883491_1_20261231110145.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883491_1_20261231110145.jpg&q=75"></div>
 
 政府宣布委任陳祖恒和簡慧敏為獨立監察警方處理投訴委員會副主席。（港台圖片）
 
@@ -82,7 +170,7 @@
 
 *2026-12-31 10:24*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883490_1_20261231104227.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883490_1_20261231104227.jpg&q=75"></div>
 
 習近平與普京互致新年賀電。（法新社資料圖片）
 
@@ -110,7 +198,7 @@
 
 *2026-12-31 09:56*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883486_1_20261231095641.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883486_1_20261231095641.jpg&q=75"></div>
 
 內地12月製造業PMI廿至49.5，近3個月新高，反映景氣水平略有回升。（新華社資料圖片）
 
@@ -134,7 +222,7 @@
 
 *2026-12-31 09:52*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883484_1_20261231094319.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883484_1_20261231094319.jpg&q=75"></div>
 
 人行公開市場開展9935億元人民幣隔夜逆回購操作，創1個月最大規模。（港台圖片）
 
@@ -146,7 +234,7 @@
 
 *2026-12-31 09:36*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883483_1_20261231093701.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883483_1_20261231093701.jpg&q=75"></div>
 
 上證綜合指數較早時報3585點，升2點，升幅0.06%。（港台圖片）
 
@@ -158,7 +246,7 @@
 
 *2026-12-31 09:27*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883482_1_20261231092533.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883482_1_20261231092533.jpg&q=75"></div>
 
 港股除夕半日市，恒生指數競價時段報22573點，跌150點，跌幅0.66%。（港台圖片）
 
@@ -170,7 +258,7 @@
 
 *2026-12-31 09:22*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883481_1_20261231092117.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883481_1_20261231092117.jpg&q=75"></div>
 
 人民幣中間價報6.6988兌1美元，再創近4年半高位。（港台圖片）
 
@@ -182,7 +270,7 @@
 
 *2026-12-31 09:20*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883479_1_20261231090845.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883479_1_20261231090845.jpg&q=75"></div>
 
 台灣加權指數較早時報38550點，跌525點，跌幅1.35%。（港台圖片）
 
@@ -194,7 +282,7 @@
 
 *2026-12-31 09:09*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883480_1_20261231093930.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883480_1_20261231093930.jpg&q=75"></div>
 
 通報說如果烏克蘭違反停火規定，俄羅斯武裝力量將予以迴應。（法新社資料圖片）
 
@@ -206,7 +294,7 @@
 
 *2026-12-31 09:04*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883475_1_20261231084202.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883475_1_20261231084202.jpg&q=75"></div>
 
 韓國12月CPI按年升2.9%，按月升0.4%，兩者都高過市場預期。（法新社資料圖片）
 
@@ -218,7 +306,7 @@
 
 *2026-12-31 08:18*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883474_1_20261231082733.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883474_1_20261231082733.jpg&q=75"></div>
 
 古特雷斯向殉職的聯合國人員敬獻花圈後，發表簡短講話。（法新社）
 
@@ -230,7 +318,7 @@
 
 *2026-12-31 08:16*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883473_2_20261231084325.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883473_2_20261231084325.jpg&q=75"></div>
 
 有學者提醒，外置充電器正常使用壽命一般約五年，一旦發現充電器發出異味或異常發熱，便應立即停用，並按安全指引妥善處理或回收。 理工大學建築環境及能源工程學系助理教授袁震然提醒，充電器放入手袋時要確保減少與硬物碰撞，應盡量避免充電器與化妝盒或硬身水樽等放在一起。褲袋如果有硬幣、鎖匙等金屬，亦不建議放在褲袋內以外置充電器充電。 根據環保署指引，表面沒有發脹或爆開的外置充電器，可以帶到「綠在區區」回收，必須用絕緣膠紙將充電口封上。 「綠在黃大仙」高級經理溫美琼表示，已經發脹的外置充電器，電池內部可能因老化、過度使用或受損而積聚化學氣體，隔膜亦有機會受損，市民切勿直接把發脹外置充電器，投入一般垃圾桶或回收箱，因這類電池狀態極不穩定，只要受到輕微擠壓、碰撞或高溫影響，便可能引致短路、自燃、甚至爆炸。 她提醒，已經發脹的外置充電器在丟棄前，包括須先用絕緣膠紙封好金屬連接口，最後將它放入膠袋並封好袋口，以確保棄置期間不會接觸水氣，或與其他物品碰撞引起短路，之後可當普通垃圾棄置。 立法會議員植潔鈴相信，很多市民不清楚正確棄置外置充電器的做法，透露自己家中存放不少舊外置充電器，不知如何丟棄，認為政府需要在宣傳教育方面做得更多。
 
@@ -240,7 +328,7 @@
 
 *2026-12-31 08:12*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883472_1_20261231081140.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883472_1_20261231081140.jpg&q=75"></div>
 
 日本和韓國股市假期休市。（法新社資料圖片）
 
@@ -250,7 +338,7 @@
 
 *2026-12-31 07:35*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883471_1_20261231074351.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>拉舒福特為曼聯建功。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883471_1_20261231074351.jpg&q=75"></div><p align="center"><em>拉舒福特為曼聯建功。（路透社）</em></p>
 
 英超比賽，曼聯主場兩球淨勝新特蘭。開波後兩分鐘拉舒福特先開紀錄，曼聯領先一球完半場。他在67分鐘送出助攻，造就般奴費南迪斯破網，紅魔最終贏2:0。 阿仙奴作客2:1反勝富咸。利物浦作客5:2反勝阿士東維拉。車路士4:0大勝葉士域治。卡些度在37分鐘先拔頭籌，到50分鐘個人再下一城，隊友摩根羅渣士在78分鐘將分差擴大到三球，祖奧柏度在83分鐘埋齋。 高雲地利在下半場約一半時間踢少一人的情況下，1:3不敵作客的賓福特。般尼茅夫亦作客取勝，2:0擊敗水晶宮。紐卡素主場與諾定咸森林踢成2:2平手。
 
@@ -260,7 +348,7 @@
 
 *2026-12-31 06:53*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883467_1_20261231065203.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883467_1_20261231065203.jpg&q=75"></div>
 
 友邦和滙控的ADR較本港收市跌近1%或以上。（港台圖片）
 
@@ -272,7 +360,7 @@
 
 *2026-12-31 06:50*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883466_1_20261231064956.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883466_1_20261231064956.jpg&q=75"></div>
 
 現貨金在每盎司3500美元以上徘徊，較早時報3521.59美元，跌幅近0.6%。（法新社資料圖片）
 
@@ -284,7 +372,7 @@
 
 *2026-12-31 06:20*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883462_1_20261231061943.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883462_1_20261231061943.jpg&q=75"></div>
 
 英美期油價格收市跌近3%或以上。（法新社資料圖片）
 
@@ -296,7 +384,7 @@
 
 *2026-12-31 06:15*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883461_1_20261231061435.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883461_1_20261231061435.jpg&q=75"></div>
 
 美元指數一度突破107水平，高見107.02，在紐約尾市報106.98，升幅近0.2%。（法新社資料圖片）
 
@@ -308,7 +396,7 @@
 
 *2026-12-31 05:55*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883460_1_20261231055255.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883460_1_20261231055255.jpg&q=75"></div>
 
 道瓊斯指數最多曾跌約600點，收市報49962點，跌493點，跌幅近1%。（法新社資料圖片）
 
@@ -344,7 +432,7 @@
 
 *2026-12-31 05:07*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883457_1_20261231042428.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883457_1_20261231042428.jpg&q=75"></div>
 
 美國延長古巴部分空域的飛行限制，至東岸時間2027年1月1日下午、即本港時間1月2日凌晨。（路透社資料圖片）
 
@@ -459,10 +547,6 @@
 ### 香港歷來最大型無人機匯演紅磡新海濱上演　元旦日加入煙火元素
 
 *2026-12-30 23:41*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883442_1_20261230234855.jpg&q=75"></div>
-
-今晚表演動用5000架無人機。(發展局社交平台)
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883442_2_20261230234855.jpg&q=75"></div>
 
@@ -1075,87 +1159,3 @@ OpenAI發言人回應指，有關消息純屬揣測，強調工程是因應保�
 芯天下和曦華科技首日掛牌，成為今年最後一批新股上市。（趙嘉駿攝）
 
 今年最後一批新股掛牌。內地無晶圓廠存儲晶片供應商芯天下董事長兼首席執行官龍冬慶表示，來港上市是公司國際化戰略重要支撐，坦言當前資本市場溫度較低，並非最佳發行時間，但公司上市是非常堅定的一步，對未來業績亦有信心，故按原定計劃今年完成上市。 他提到，公司早於2021年已在香港科學園設立研發中心，上市後會加大在港投入，同時視香港為公司國際化重要「橋頭堡」，在香港將設銷售公司覆蓋全球市場，助力海外拓展。 龍冬慶說，本輪晶片漲價主要由AI需求拉動，相信供應鏈緊缺短期難以緩解。公司與中芯國際及華虹等都有長期合作基礎與產能安排，公司核心產品線都由兩家晶片廠代工，往後會持續優化供應鏈部署，確保業務連續性與供應鏈安全。 另一隻新股曦華科技董事長陳曦在上市儀式致辭說，香港正以更大力度擁抱人工智能，提到登陸港股是公司擁抱國際資本市場、拓展全球市場新起點，未來將持續技術創新，夯實中國晶片實力，並且為香港建設國際創新科技中心貢獻力量。
-
-
----
-### 恒指半日升212點　汽車及電池股向好
-
-*2026-12-30 12:20*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883377_1_20261230121307.jpg&q=75"></div>
-
-恒指中午收市報22709點，升212點，升幅近1%。（港台圖片）
-
-港股延續上日升勢，恒生指數曾接近22800點關口，升約300點，中午收市報22709點，升212點，升幅近1%，半日主板成交額近905億元。 科技指數變動不大，報3520點。ATMXJ除京東集團跌近1%，其餘升近1%至近2%，以騰訊升幅較大。 內地支持新能源車以舊換新，汽車及電池股造好，比亞迪股份升逾4%，寧德時代、理想汽車和小鵬集團升逾2%。 部分消費股和中資電信股上升，海底撈和華潤啤酒升逾4%至近5%；中聯通和中電信升約3%。 人工智能大模型及晶片股急跌， MINIMAX跌近15%，天數智芯跌9%。 兩隻新股首日掛牌，曦華科技半日報80.45元，較招股價高近1.1倍。芯天下報77.2元，較招股價高近1.04倍。
-
-
----
-### 港鐵︰為配合警方行動　九龍塘站A1、A2及E出入口暫關閉
-
-*2026-12-30 12:07*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883376_1_20261230121409.jpg&q=75"></div>
-
-港鐵指，九龍塘站A1、A2及E出入口暫時關閉。（港台圖片）
-
-警方表示，早上約11時35分接報，在港鐵九龍塘站大堂發現可疑行李，警方爆炸品處理課人員到場了解。 港鐵為配合警方行動，九龍塘站A1、A2及E出入口暫時關閉，呼籲乘客使用其他出入口。
-
-
----
-### 粵港澳大灣區調解員名冊（2026年）發布載列282名調解員
-
-*2026-12-30 12:05*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883375_1_20261230121244.jpg&q=75"></div>
-
-律政司稱名冊有效促進三地資源優勢互補。（港台圖片）
-
-粵港澳三地法律部門發布《粵港澳大灣區調解員名冊（2026年）》。 律政司表示，名冊載列來自香港、廣東及澳門的282名調解員，將進一步促進大灣區爭議解決人才對接，並與同日發布的經修訂《粵港澳大灣區調解員資格資歷評審標準》、《粵港澳大灣區調解員專業操守最佳準則》及《粵港澳大灣區跨境爭議調解示範規則》相互配合。 律政司指，名冊有效促進三地資源優勢互補，推動在大灣區更廣泛運用調解，進一步完善大灣區多元化解決爭議機制。
-
-
----
-### 政府向港郵批出營運管理啟德郵輪碼頭十年租約　2028年中生效
-
-*2026-12-30 11:50*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883374_1_20261230121142.jpg&q=75"></div>
-
-政府向香港郵輪碼頭管理有限公司批出營運及管理啟德郵輪碼頭十年租約。（港台圖片）
-
-文化體育及旅遊局公布，向香港郵輪碼頭管理有限公司批出營運及管理啟德郵輪碼頭十年租約，2028年6月1日起生效。 港郵是由華林集團旗下的華林碼頭管理有限公司及全球最大的郵輪碼頭營運商Global Ports Holding旗下GPH Cruise Port Finance Ltd合資組成。 文體旅局發言人表示，港郵結合了股東營運郵輪碼頭豐富經驗、對香港郵輪業運作的深入認識，以及與國際郵輪公司的網絡優勢，有助進一步提升啟德郵輪碼頭整體管理水平和競爭力，吸引更多郵輪在香港停泊，並以香港為母港。 當局指出，租約期內，港郵須按標書建議向政府繳交固定及浮動租金，固定租金每月約為41萬7千元，浮動租金為按年度總收入8%計算。新租約引入四項關鍵績效指標，包括每年郵輪停泊次數達140次、每年非郵輪活動次數達20次、每年非郵輪活動的訪客人數達2萬5千人次，以及附屬商業區的租用率達九成。 政府說，考慮到碼頭營運商需時調整並適應碼頭運作，若未能達標時須向政府作出補償條款，將由租約第三年起生效。若港郵表現理想，政府可按租約條款考慮續約五年。
-
-
----
-### 深證成指和創業板指數半日跌近1%或以上
-
-*2026-12-30 11:43*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883373_1_20261230114003.jpg&q=75"></div>
-
-深證成份指數半日報10232點，跌幅0.83%；創業板指數報2177點，跌幅1.01%。（法新社資料圖片）
-
-滬深股市半日反覆偏軟，創業板指數表現較遜色。電機、消費電子、光刻機等相關股份下跌；電池、保險和白酒等股份上升。 上證綜合指數上午收市報3557點，跌4點，跌幅0.13%。 深證成份指數報10232點，跌85點，跌幅0.83%。 創業板指數報2177點，跌22點，跌幅1.01%。
-
-
----
-### 香港與意大利工作假期計劃　本周五起開始接受申請
-
-*2026-12-30 11:39*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883372_1_20261230120135.jpg&q=75"></div>
-
-計劃允許香港和意大利青年前往對方經濟體旅遊及逗留最多12個月。（法新社）
-
-香港與意大利雙邊工作假期計劃生效，由2027年1月1日起開始接受申請。 計劃允許香港和意大利的青年，前往對方經濟體旅遊及逗留最多12個月，期間可從事短暫工作以賺取旅費，又或修讀短期課程，藉此擴闊視野並體驗不同文化。 有關簽證申請詳情，香港的申請人可瀏覽意大利駐香港總領事館網頁conshongkong.esteri.it/consolato_hongkong/en/，意大利的申請人則可瀏覽香港入境事務處網頁www.immd.gov.hk。 自2001年起，香港已先後與新西蘭、澳洲、愛爾蘭、德國、日本、加拿大、韓國、法國、英國、奥地利、匈牙利、瑞典、荷蘭及意大利實施工作假期計劃，至今已有約11萬名香港青年參與計劃。
-
-
----
-### 金管局：專責小組發布AI網絡風險實務指引　助業界提升應對能力
-
-*2026-12-30 11:39*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883369_1_20261230113231.jpg&q=75"></div>
-
-阮國恒表示，「人工智能生成網絡風險專責小組」有助監察人工智能帶來的新興網絡威脅。（港台圖片）
-
-金管局表示，「人工智能生成網絡風險專責小組」發布兩份刊物，分別為《應對人工智能相關網絡風險的實務指引》及《A.I. 網絡防衛用例集》，協助金融業及早部署人工智能迅速發展帶來的網絡風險，提升應對能力。 金管局指，專責小組自6月舉行首次會議以來，積極協助各方更有效地管理人工智能相關網絡風險，減少資訊差距。專責小組舉辦一系列研討會，主題涵蓋業界關注的最新發展，例如潛在網絡攻擊途徑及應對方法。至今共有超過6000人參與，涵蓋約500間來自銀行、資本市場、保險及強積金界別的金融機構。 副總裁阮國恒表示，提升網絡防衛韌性有賴各方共同努力，專責小組將專業知識轉化成惠及公眾的資源，有助維護香港以至其他地區的金融穩定。金管局將繼續通過專責小組和其他渠道，監察人工智能帶來的新興網絡威脅，並促進金融業界互相分享最佳做法。 專責小組由金管局牽頭成立，包括4間金融監管機構、相關政府決策局及部門，以及來自不同界別、業界組織和學術界的網絡安全專家。

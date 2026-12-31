@@ -14,11 +14,11 @@ Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their
 
 
 ---
-### Second 48-hour ceasefire between Ukraine and Russia takes effect
+### Trump signs legislation to ban Chinese cars from US market
 
-*2026-12-30 21:03*
+*2026-12-31 04:30*
 
-The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.
+The measure is one of the most significant motor industry actions by Washington in decades.
 
 
 ---
@@ -30,9 +30,9 @@ Questions are being raised about Britain's energy security and the system's incr
 
 
 ---
-### Storm Eric to bring New Year's Day snow to parts of England and Wales
+### Cold health alert as Storm Eric threatens to bring snow to some parts on New Year's Day
 
-*2026-12-30 20:19*
+*2026-12-31 04:15*
 
 Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.
 
@@ -51,6 +51,14 @@ Ten of the 83 dogs rescued from a house in Tickhill reunited for a special play 
 *2026-12-31 00:10*
 
 The world's longest managed coastal path is having to be moved inland because of the forces of nature.
+
+
+---
+### Second 48-hour ceasefire between Ukraine and Russia takes effect
+
+*2026-12-30 21:03*
+
+The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.
 
 
 ---
@@ -83,14 +91,6 @@ Kering told media outlets the comments "do not reflect the substance or spirit o
 *2026-12-30 19:17*
 
 Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.
-
-
----
-### Meta's chief AI officer apologises for using slur and calling humans 'stupid'
-
-*2026-12-30 15:32*
-
-Alexandr Wang apologised for his language and said his comments had been taken "out of context".
 
 
 ---
@@ -190,6 +190,14 @@ The Scottish singer's remarkable recovery from a stroke has given her a new leas
 
 
 ---
+### Meta's chief AI officer apologises for using slur and calling humans 'stupid'
+
+*2026-12-30 15:32*
+
+Alexandr Wang apologised for his language and said his comments had been taken "out of context".
+
+
+---
 ### Australian supermarket giant Woolworths says cyber-attack cost it $647m
 
 *2026-12-31 01:52*
@@ -211,14 +219,6 @@ Tributes are paid after the death of Melanie Carew, 69, who was chair of the loc
 *2026-12-30 17:50*
 
 Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.
-
-
----
-### 'Delirious' tourist trapped on mountain rescued after Royal Marines hear cry for help
-
-*2026-12-30 13:11*
-
-Three commandos were on an afternoon hike in Eryri National Park, also known as Snowdonia, when they heard a cry of “help”.
 
 
 ---

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.swissinfo.ch/chi</id>
   <title>瑞士資訊 SWI swissinfo.ch 中文（SRG SSR）</title>
-  <updated>2026-12-31T01:35:06+00:00</updated>
+  <updated>2026-12-31T03:50:08+00:00</updated>
   <author>
     <name>瑞士資訊 SWI swissinfo.ch 中文（SRG SSR）</name>
   </author>
@@ -11,13 +11,36 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.swissinfo.ch.ico</icon>
   <subtitle>瑞士資訊 SWI swissinfo.ch 中文（SRG SSR） 自動轉載 ─ 授權：版權屬瑞士廣播電視集團（SRG SSR）所有</subtitle>
   <entry>
-    <id>https://www.swissinfo.ch/chi/axios%e4%b8%8e%e7%ba%bd%e6%97%b6%ef%bc%9a%e5%b7%9d%e6%99%ae%e6%ad%a3%e8%80%83%e8%99%91%e5%af%b9%e4%bc%8a%e6%9c%97%e5%8f%91%e5%8a%a8%e6%96%b0%e4%b8%80%e6%b3%a2%e6%94%bb%e5%87%bb/92616972</id>
-    <title>Axios与纽时：川普正考虑对伊朗发动新一波攻击</title>
-    <updated>2026-12-31T02:05:50+00:00</updated>
+    <id>https://www.swissinfo.ch/chi/%e4%bc%8a%e6%9c%97%e5%ae%98%e5%aa%92%ef%bc%9a%e4%bb%a5%e8%89%b2%e5%88%97%e6%98%af%e5%be%b7%e9%bb%91%e5%85%b0%e8%bf%91%e9%83%8a%e7%a7%91%e5%ad%a6%e5%ae%b6%e6%9a%97%e6%9d%80%e6%a1%88%e4%b8%bb%e8%b0%8b/92617084</id>
+    <title>伊朗官媒：以色列是德黑兰近郊科学家暗杀案主谋</title>
+    <updated>2026-12-31T04:05:56+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92616959.jpg%3Fver%3D929afd51&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92617071.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>afp_tickers</em>
+</p>
+<p>（法新社德黑兰30日电） 伊朗国营媒体今天首度指控，本月稍早在德黑兰近郊发生的攻击事件造成包括一名科学家在内至少2人丧生，以色列就是幕后黑手。以色列并未证实执行这项行动。
+</p>
+<p>伊朗国营媒体20日曾报导马拉德郡（Malard County）发生爆炸，当时报导中未指明罹难者身分，也未指出是何人所为。伊朗媒体后来确认，其中一名罹难者是工程师沙拉比法拉尼（Reza Shahrabi-Farahni），并称他也是科学家。
+</p>
+<p>美国新闻网站Axios曾报导，沙拉比法拉尼参与伊朗的化学武器计画，但德黑兰否认这项指控。
+</p>
+<p>伊朗长期指控以色列暗杀伊朗科学家，当中许多人参与伊朗遭严厉制裁的核子计画。2020年，核子物理学家法克里札德（Mohsen Fakhrizadeh）在德黑兰附近因车队遇袭身亡，德黑兰当时也将此归咎于以色列。
+</p>]]></content>
+    <link href="https://www.swissinfo.ch/chi/%e4%bc%8a%e6%9c%97%e5%ae%98%e5%aa%92%ef%bc%9a%e4%bb%a5%e8%89%b2%e5%88%97%e6%98%af%e5%be%b7%e9%bb%91%e5%85%b0%e8%bf%91%e9%83%8a%e7%a7%91%e5%ad%a6%e5%ae%b6%e6%9a%97%e6%9d%80%e6%a1%88%e4%b8%bb%e8%b0%8b/92617084"/>
+    <summary>（法新社德黑兰30日电）  伊朗国营媒体今天首度指控，本月稍早在德黑兰近郊发生的攻击事件造成包括一名科学家在内至少2人丧生，以色列就是幕后黑手。以色列并未证实执行这项行动。</summary>
+    <published>2026-12-31T03:50:08+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.swissinfo.ch/chi/axios%e4%b8%8e%e7%ba%bd%e6%97%b6%ef%bc%9a%e5%b7%9d%e6%99%ae%e6%ad%a3%e8%80%83%e8%99%91%e5%af%b9%e4%bc%8a%e6%9c%97%e5%8f%91%e5%8a%a8%e6%96%b0%e4%b8%80%e6%b3%a2%e6%94%bb%e5%87%bb/92616972</id>
+    <title>Axios与纽时：川普正考虑对伊朗发动新一波攻击</title>
+    <updated>2026-12-31T05:04:33.294188+00:00</updated>
+    <author>
+      <name>SWI swissinfo.ch</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92616959.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -44,11 +67,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e7%be%8e%e7%a9%ba%e8%a2%ad%e4%bf%83%e7%bb%88%e7%bb%93%e5%85%b1%e4%ba%a7%e7%bb%9f%e6%b2%bb%e3%80%80%e5%8f%a4%e5%b7%b4%e6%80%bb%e7%bb%9f%e8%aa%93%e4%b8%8d%e5%b1%88%e8%86%9d/92616928</id>
     <title>美空袭促终结共产统治　古巴总统誓不屈膝</title>
-    <updated>2026-12-31T01:35:49+00:00</updated>
+    <updated>2026-12-31T05:04:33.294188+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92616915.jpg%3Fver%3D175f2cdf&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92616915.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -73,11 +96,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e5%b0%bc%e5%9d%a6%e9%9b%85%e8%83%a1%e6%8b%92%e8%bf%81%e5%87%ba%e6%80%bb%e7%90%86%e5%ae%98%e9%82%b8-%e4%bb%a5%e8%89%b2%e5%88%97%e6%96%b0%e6%80%bb%e7%90%86%e8%a2%ab%e8%bf%ab%e4%bd%8f%e9%a5%ad%e5%ba%97/92616689</id>
     <title>尼坦雅胡拒迁出总理官邸 以色列新总理被迫住饭店</title>
-    <updated>2026-12-30T21:05:53+00:00</updated>
+    <updated>2026-12-31T05:04:33.294188+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92616676.jpg%3Fver%3D46576906&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92616676.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -726,11 +749,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e7%be%8e%e5%9b%bd%e7%a9%ba%e8%a2%ad%e5%8f%a4%e5%b7%b4%e3%80%80%e5%8f%a4%e7%89%b9%e7%91%9e%e6%96%af%e5%90%81%e5%81%9c%e6%ad%a2%e8%bf%9b%e4%b8%80%e6%ad%a5%e5%86%9b%e4%ba%8b%e8%a1%8c%e5%8a%a8/92611997</id>
     <title>美国空袭古巴　古特瑞斯吁停止进一步军事行动</title>
-    <updated>2026-12-30T23:56:24.947809+00:00</updated>
+    <updated>2026-12-31T05:04:33.294188+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92611984.jpg%3Fver%3D6cbcfbbd&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92611984.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -759,11 +782,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e7%be%8e%e8%a2%ad%e5%8f%a4%e5%b7%b4%e3%80%80%e4%b9%8c%e5%85%8b%e5%85%b0%e5%bf%a7%e8%bd%ac%e7%a7%bb%e6%b3%a8%e6%84%8f%e5%8a%9b%e5%87%8f%e5%b0%91%e5%85%a8%e7%90%83%e6%8f%b4%e4%b9%8c%e5%8a%9b%e9%81%93/92611897</id>
     <title>美袭古巴　乌克兰忧转移注意力减少全球援乌力道</title>
-    <updated>2026-12-30T23:56:24.947809+00:00</updated>
+    <updated>2026-12-31T05:04:33.294188+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92611884.jpg%3Fver%3D2acb86f5&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92611884.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -790,11 +813,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e6%b3%bd%e4%bc%a6%e6%96%af%e5%9f%ba%e7%a4%ba%e8%ad%a6%ef%bc%9a%e4%bf%84%e7%bd%97%e6%96%af%e6%8b%9f%e5%9c%a8%e6%96%b0%e5%b9%b4%e5%81%9c%e7%81%ab%e5%89%8d%e5%8f%91%e5%8a%a8%e5%a4%a7%e8%a7%84%e6%a8%a1%e6%94%bb%e5%87%bb/92611446</id>
     <title>泽伦斯基示警：俄罗斯拟在新年停火前发动大规模攻击</title>
-    <updated>2026-12-30T23:56:24.947809+00:00</updated>
+    <updated>2026-12-31T05:04:33.294188+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92611433.jpg%3Fver%3De7a9f2ed&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92611433.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -815,11 +838,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e7%be%8e%e5%86%9b%e5%8a%a0%e6%b2%b9%e6%9c%ba%e4%bb%8d%e5%9c%a8%e5%8f%a4%e5%b7%b4%e9%99%84%e8%bf%91%e3%80%80%e7%a9%ba%e8%a2%ad%e5%90%8e%e5%86%9b%e4%ba%8b%e8%a1%8c%e5%8a%a8%e5%a8%81%e8%83%81%e6%9c%aa%e6%ad%87/92611104</id>
     <title>美军加油机仍在古巴附近　空袭后军事行动威胁未歇</title>
-    <updated>2026-12-30T23:56:24.947809+00:00</updated>
+    <updated>2026-12-31T05:04:33.294188+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92611091.jpg%3Fver%3D2f6a688e&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92611091.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -844,11 +867,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e5%8f%a4%e5%b7%b4%e9%81%ad%e7%be%8e%e5%86%9b%e7%a9%ba%e8%a2%ad%e5%90%8e%e3%80%80%e7%9f%a5%e5%90%8d%e5%bc%82%e8%ae%ae%e4%ba%ba%e5%a3%ab%e5%a5%8e%e6%96%af%e5%a1%94%e9%81%ad%e6%8b%98%e7%95%99/92610648</id>
     <title>古巴遭美军空袭后　知名异议人士奎斯塔遭拘留</title>
-    <updated>2026-12-30T23:56:24.947809+00:00</updated>
+    <updated>2026-12-31T05:04:33.294188+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92610635.jpg%3Fver%3De6d3b53a&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92610635.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -873,11 +896,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e7%be%8e%e5%86%9b%e7%a9%ba%e8%a2%ad%e5%93%88%e7%93%a6%e9%82%a3%e6%b8%af%e3%80%80%e5%8d%ab%e6%98%9f%e5%bd%b1%e5%83%8f%e6%9b%9d%e8%87%b3%e5%b0%91%e4%b8%a4%e5%bb%ba%e7%89%a9%e8%a2%ab%e6%af%81/92610662</id>
     <title>美军空袭哈瓦那港　卫星影像曝至少两建物被毁</title>
-    <updated>2026-12-30T23:56:24.947809+00:00</updated>
+    <updated>2026-12-31T05:04:33.294188+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92610649.jpg%3Fver%3D2e0f6061&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92610649.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -900,11 +923,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e4%bf%84%e5%86%9b%e7%a9%ba%e8%a2%ad%e4%b9%8c%e5%85%8b%e5%85%b0%e5%8d%97%e9%83%a8%e6%9c%ad%e6%b3%a2%e7%bd%97%e7%83%ad%e5%b8%82-%e8%87%b3%e5%b0%913%e6%ad%bb8%e4%bc%a4/92610273</id>
     <title>俄军空袭乌克兰南部札波罗热市 至少3死8伤</title>
-    <updated>2026-12-30T23:56:24.947809+00:00</updated>
+    <updated>2026-12-31T05:04:33.294188+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92610260.jpg%3Fver%3D0ca3492f&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92610260.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -931,11 +954,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e5%a5%88%e5%8f%8a%e5%88%a9%e4%ba%9a%e5%8d%a1%e8%bd%a6%e5%a4%b1%e6%8e%a7%e7%bf%bb%e8%a6%86%e3%80%8041%e6%ad%bb/92609964</id>
     <title>奈及利亚卡车失控翻覆　41死</title>
-    <updated>2026-12-30T23:56:24.947809+00:00</updated>
+    <updated>2026-12-31T05:04:33.294188+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92609951.jpg%3Fver%3Dbdd63a32&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92609951.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -958,11 +981,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e6%95%b0%e5%8d%83%e5%8f%a4%e5%b7%b4%e4%ba%ba%e7%be%8e%e5%9b%bd%e5%a4%a7%e4%bd%bf%e9%a6%86%e5%a4%96%e6%8a%97%e8%ae%ae%e3%80%80%e6%80%bb%e7%bb%9f%e7%8b%84%e4%ba%9a%e5%a3%ab-%e5%8d%a1%e5%a5%88%ef%bc%9a%e7%bb%9d%e4%b8%8d%e6%8a%95%e9%99%8d/92609992</id>
     <title>数千古巴人美国大使馆外抗议　总统狄亚士-卡奈：绝不投降</title>
-    <updated>2026-12-30T23:56:24.947809+00:00</updated>
+    <updated>2026-12-31T05:04:33.294188+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92609979.jpg%3Fver%3D46a14240&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92609979.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -987,11 +1010,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/11%e5%b2%81%e7%94%b7%e7%ab%a5%e6%88%90%e8%92%99%e5%8f%a4%e5%9b%bd%e8%97%8f%e4%bc%a0%e4%bd%9b%e6%95%99%e9%a2%86%e8%a2%96%e3%80%80%e6%81%90%e6%83%b9%e6%80%92%e4%b8%ad%e5%9b%bd/92609978</id>
     <title>11岁男童成蒙古国藏传佛教领袖　恐惹怒中国</title>
-    <updated>2026-12-30T23:56:24.947809+00:00</updated>
+    <updated>2026-12-31T05:04:33.294188+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92609965.jpg%3Fver%3D966c7609&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92609965.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -1010,11 +1033,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e7%be%8e%e5%9b%bd%e5%86%9b%e4%ba%8b%e6%89%93%e5%87%bb%e5%8f%a4%e5%b7%b4%e3%80%80%e8%8b%b1%e5%a4%96%e4%ba%a4%e5%a4%a7%e8%87%a3%ef%bc%9a%e6%97%a0%e6%b3%95%e6%94%af%e6%8c%81/92609647</id>
     <title>美国军事打击古巴　英外交大臣：无法支持</title>
-    <updated>2026-12-30T23:56:24.947809+00:00</updated>
+    <updated>2026-12-31T05:04:33.294188+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92609634.jpg%3Fver%3D9ff5cb30&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92609634.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -1037,13 +1060,13 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/various/%e7%91%9e%e5%a3%ab%e4%ba%ba%e8%b6%8a%e6%9d%a5%e8%b6%8a%e8%bf%9c%e7%a6%bb%e6%95%99%e4%bc%9a%ef%bc%8c%e5%8d%b4%e6%9c%aa%e5%bf%85%e5%a4%b1%e5%8e%bb%e4%bf%a1%e4%bb%b0/92589186</id>
     <title>瑞士无宗教信仰人口持续增长</title>
-    <updated>2026-12-30T23:56:24.947809+00:00</updated>
+    <updated>2026-12-31T05:04:33.294188+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
     <content type="html"><![CDATA[<p>瑞士 无宗教归属人口持续增长，2025年占总人口的38%，已超过天主教徒，成为最大群体。年轻人、男性及大学学历者更倾向于没有宗教归属。但不属于任何宗教并不意味着完全排斥精神信仰，部分人仍相信来世或特殊的治愈能力。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F82031d180c6861aa8c2a7ed4448d41bdea80fad6-92582278.jpg%3Fver%3Da6fcd54b&q=75"/>
+<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/82031d180c6861aa8c2a7ed4448d41bdea80fad6-92582278.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>无宗教信仰仍是瑞士社会的一大趋势。</em>
 </p>
@@ -1059,7 +1082,7 @@
 </p>
 <p>从地域分布来看，瑞士北部和西部的无宗教归属者比例相对较高，尤其是在法语区。2025年，法语区共有41%的居民表示自己没有宗教归属。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2024%2F02%2Fchurch-data-49175274.jpg%3Fver%3D30ff0677&q=75"/>
+<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2024/02/church-data-49175274.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>许多瑞士教会都在面对信徒人数有减无增的现状。</em>
 </p>
@@ -1088,11 +1111,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e5%ae%98%e5%91%98%ef%bc%9a%e5%95%86%e8%88%b9%e9%81%ad%e6%97%a0%e4%ba%ba%e6%9c%ba%e6%94%bb%e5%87%bb%e3%80%80%e4%b8%80%e5%90%8d%e5%8d%b0%e5%ba%a6%e8%88%b9%e5%91%98%e4%b8%a7%e7%94%9f/92608678</id>
     <title>官员：商船遭无人机攻击　一名印度船员丧生</title>
-    <updated>2026-12-30T23:56:24.947809+00:00</updated>
+    <updated>2026-12-31T05:04:33.294188+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92608665.jpg%3Fver%3D0ab2ed24&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92608665.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -1115,11 +1138,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e5%b7%9d%e6%99%ae%e7%a7%b0%e5%8f%a4%e5%b7%b4%e5%a8%81%e8%83%81%e7%9f%b3%e6%b2%b9%e5%87%ba%e5%8f%a3-%e5%90%88%e7%90%86%e5%8c%96%e5%8a%a8%e6%ad%a6/92608562</id>
     <title>川普称古巴威胁石油出口 合理化动武</title>
-    <updated>2026-12-30T23:56:24.947809+00:00</updated>
+    <updated>2026-12-31T05:04:33.294188+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92608549.jpg%3Fver%3D0426f5f4&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92608549.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -1152,11 +1175,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e7%be%8e%e5%86%9b%e7%a9%ba%e8%a2%ad%e5%8f%a4%e5%b7%b4-%e5%9b%bd%e5%8a%a1%e5%8d%bf%e5%8d%a2%e6%af%94%e6%ac%a7%e6%88%90%e6%a0%b8%e5%bf%83%e6%8e%a8%e6%89%8b/92608604</id>
     <title>美军空袭古巴 国务卿卢比欧成核心推手</title>
-    <updated>2026-12-30T23:56:24.947809+00:00</updated>
+    <updated>2026-12-31T05:04:33.294188+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92608591.jpg%3Fver%3Dc200f460&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92608591.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -1187,11 +1210,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e4%bf%84%e7%bd%97%e6%96%af%e5%9b%bd%e4%bc%9a%e8%ae%ae%e5%91%98%ef%bc%9a%e4%bf%84%e4%b9%8c%e6%9c%88%e5%ba%95%e5%b0%86%e5%90%84%e9%87%8a700%e6%88%98%e4%bf%98/92608576</id>
     <title>俄罗斯国会议员：俄乌月底将各释700战俘</title>
-    <updated>2026-12-30T23:56:24.947809+00:00</updated>
+    <updated>2026-12-31T05:04:33.294188+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92608563.jpg%3Fver%3D6b96fd00&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92608563.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -1216,11 +1239,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e5%8d%b0%e6%8e%a7%e5%85%8b%e4%bb%80%e7%b1%b3%e5%b0%94%e9%9b%aa%e5%b4%a9-4%e5%90%8d%e5%86%9b%e4%ba%ba%e7%bd%b9%e9%9a%be/92608618</id>
     <title>印控克什米尔雪崩 4名军人罹难</title>
-    <updated>2026-12-30T23:56:24.947809+00:00</updated>
+    <updated>2026-12-31T05:04:33.294188+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92608605.jpg%3Fver%3Df18cb2fd&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92608605.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -1241,11 +1264,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e5%8d%ab%e7%94%9f%e5%bd%93%e5%b1%80%ef%bc%9a%e4%bb%a5%e5%93%88%e5%bc%80%e6%88%98%e8%87%b3%e4%bb%8a%e5%8a%a0%e8%90%a8%e8%b5%b0%e5%bb%8a%e5%b7%b2%e6%9c%897%2e5%e4%b8%87%e4%ba%ba%e4%b8%a7%e7%94%9f/92608590</id>
     <title>卫生当局：以哈开战至今加萨走廊已有7.5万人丧生</title>
-    <updated>2026-12-30T23:56:24.947809+00:00</updated>
+    <updated>2026-12-31T05:04:33.294188+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92608577.jpg%3Fver%3Da47f642f&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92608577.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -1274,11 +1297,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e4%b8%93%e5%ae%b6%e7%a7%b0%e9%81%ad%e7%be%8e%e6%96%b9%e9%94%81%e5%ae%9a%e7%9a%84%e5%8f%a4%e5%b7%b4%e6%97%a0%e4%ba%ba%e6%9c%ba-%e6%9c%ba%e8%ba%ab%e5%b0%8f%e4%b8%94%e6%8a%80%e6%9c%af%e7%ae%80%e9%99%8b/92608447</id>
     <title>专家称遭美方锁定的古巴无人机 机身小且技术简陋</title>
-    <updated>2026-12-30T23:56:24.947809+00:00</updated>
+    <updated>2026-12-31T05:04:33.294188+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92608434.jpg%3Fver%3D6bfe205e&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92608434.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -1307,11 +1330,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e7%be%8e%e7%a9%ba%e8%a2%ad%e5%93%88%e7%93%a6%e9%82%a3%e5%bc%95%e5%8f%8d%e5%bc%b9-%e6%ac%a7%e6%b4%b2%e5%a4%9a%e5%9b%bd%e6%b0%91%e4%bc%97%e4%b8%8a%e8%a1%97%e5%a3%b0%e6%8f%b4%e5%8f%a4%e5%b7%b4/92608433</id>
     <title>美空袭哈瓦那引反弹 欧洲多国民众上街声援古巴</title>
-    <updated>2026-12-30T23:56:24.947809+00:00</updated>
+    <updated>2026-12-31T05:04:33.294188+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92608420.jpg%3Fver%3Db785244d&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92608420.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -1352,11 +1375,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e5%8d%b0%e5%ba%a6%e4%b8%9c%e5%8c%97%e9%83%a8%e4%bc%a0%e6%9e%aa%e5%93%8d%e3%80%80%e6%ad%a6%e8%a3%85%e5%88%86%e5%ad%90%e4%bc%8f%e5%87%bb%e9%82%a3%e5%8a%a0%e6%97%8f%e4%ba%ba%e9%85%bf7%e6%ad%bb/92608405</id>
     <title>印度东北部传枪响　武装分子伏击那加族人酿7死</title>
-    <updated>2026-12-30T23:56:24.947809+00:00</updated>
+    <updated>2026-12-31T05:04:33.294188+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92608392.jpg%3Fver%3D5b060706&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92608392.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -1379,11 +1402,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e5%8a%a0%e5%b7%9e%e9%94%a1%e5%85%8b%e6%95%99%e5%af%ba%e5%ba%99%e6%9e%aa%e5%87%bb%e3%80%80%e9%85%bf1%e6%ad%bb5%e4%bc%a4/92608419</id>
     <title>加州锡克教寺庙枪击　酿1死5伤</title>
-    <updated>2026-12-30T23:56:24.947809+00:00</updated>
+    <updated>2026-12-31T05:04:33.294188+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92608406.jpg%3Fver%3D22ae849b&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92608406.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -1408,11 +1431,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e6%99%ae%e4%b8%81%e8%ae%a4%e8%b4%a3%e4%bf%84%e9%a3%9e%e5%bc%b9%e9%97%af%e8%8a%ac%e5%85%b0%e9%a2%86%e7%a9%ba-%e7%a7%b0%e6%8a%80%e6%9c%af%e6%95%85%e9%9a%9c%e7%bd%95%e8%a7%81%e8%87%b4%e6%ad%89/92608475</id>
     <title>普丁认责俄飞弹闯芬兰领空 称技术故障罕见致歉</title>
-    <updated>2026-12-30T23:56:24.947809+00:00</updated>
+    <updated>2026-12-31T05:04:33.294188+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92608462.jpg%3Fver%3Ddb353bb5&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92608462.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -1443,11 +1466,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e4%b8%ad%e5%9b%bd%e5%a4%96%e9%95%bf%e7%8e%8b%e6%af%85%e7%9b%9b%e8%b5%9e2026%e6%98%af%e7%be%8e%e4%b8%ad%e5%85%b3%e7%b3%bb%e5%8e%86%e5%8f%b2%e6%80%a7%e4%b8%80%e5%b9%b4/92608461</id>
     <title>中国外长王毅盛赞2026是美中关系历史性一年</title>
-    <updated>2026-12-30T23:56:24.947809+00:00</updated>
+    <updated>2026-12-31T05:04:33.294188+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92608448.jpg%3Fver%3D4825a43e&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92608448.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -1554,60 +1577,5 @@
     <link href="https://www.swissinfo.ch/chi/%e9%97%af%e5%85%b3%e8%bf%94%e5%9b%bd%e6%9c%aa%e6%88%90%e3%80%80%e5%ad%9f%e5%8a%a0%e6%8b%89%e5%89%8d%e6%80%bb%e7%90%86%e5%93%88%e5%b8%8c%e7%ba%b3%e6%94%bf%e6%b2%bb%e8%83%bd%e9%87%8f%e5%8f%8d%e5%a2%9e/92608289"/>
     <summary>（法新社新德里29日电）  分析人士指出，遭罢黜的孟加拉前总理哈希纳（Sheikh Hasina）从流亡所在地印度试图返国却以失败告终，不仅让她重新成为政治焦点，也加深这印度与孟加拉两个邻国间的外交裂痕。</summary>
     <published>2026-12-29T05:05:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.swissinfo.ch/chi/%e5%b7%9d%e6%99%ae%e4%b8%8b%e4%bb%a4%e6%94%bb%e5%87%bb%e5%8f%a4%e5%b7%b4%e3%80%80%e5%9b%bd%e9%99%85%e7%a4%be%e4%bc%9a%e5%a4%9a%e5%9b%bd%e8%b0%b4%e8%b4%a3%e5%b0%91%e6%95%b0%e5%8a%9b%e6%8c%ba/92608247</id>
-    <title>川普下令攻击古巴　国际社会多国谴责少数力挺</title>
-    <updated>2026-12-29T17:22:21.227447+00:00</updated>
-    <author>
-      <name>SWI swissinfo.ch</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92608234.jpg%3Fver%3D517a8a2a&q=75"/>
-</p>
-<p align="center"><em>afp_tickers</em>
-</p>
-<p>（法新社巴黎28日综合外电报导）美国总统川普下令对古巴发动军事攻击，国际社会今天普遍予以谴责，仅少数国家表示支持。
-</p>
-<p>联合国秘书长古特瑞斯（Antonio Guterres）抨击美国攻击行动违反国际法，并呼吁各方保持克制。他表示：「我们这个世界最不需要的，就是再发生一场军事对抗。」
-</p>
-<p>巴西总统鲁拉（Luiz Inacio Lula da Silva）表示，美国的攻击行动「不可接受」，并破坏「维护拉丁美洲及加勒比海地区作为和平区域的努力」。
-</p>
-<p>鲁拉在致联合国安全理事会常任理事国的公开信中写道：「这再次证明，强权国家如何扭曲现实，以服务自身利益。」     ● 加拿大
-</p>
-<p>加拿大总理卡尼（Mark Carney）表示，渥太华当局对这起攻击事件「深表关切」，同时呼吁缓和局势并展开对话。
-</p>
-<p>他在社群平台X的贴文中表示，加拿大「完全致力于与伙伴紧密合作」，为古巴寻求稳定且民主的未来。
-</p>
-<p>墨西哥总统薛恩鲍姆（Claudia Sheinbaum）在X发布的声明中表示：「我们要求无条件尊重古巴的主权与领土完整，并停止任何威胁和平的行动。」
-</p>
-<p>阿根廷总统米雷伊（Javier Milei）政府表态支持古巴人民摆脱「独裁统治」、争取「自由」。
-</p>
-<p>阿根廷外交部在声明中表示：「阿根廷认同美国的目标，也就是建立安全、自由且繁荣的西半球，这也是美国总统川普所倡议的方向。」
-</p>
-<p>南非谴责这是违反国际法的「侵略行为」，并表达「与古巴人民同在」的团结立场。
-</p>
-<p>南非外交部在声明中指出：「现任美国政府似乎已放弃任何遵守法治的假象。」并敦促联合国大会召开特别会议，以处理这起攻击事件。         ● 西班牙
-</p>
-<p>可能出任西班牙新任总理的保守派政治人物费霍（Alberto Nunez Feijoo）在X发文表示：「我们呼吁各方保持克制并尊重国际法。」但他也呼吁推动「和平转型，让古巴迈向全面民主」。
-</p>
-<p>欧盟呼吁各方保持「最大克制」，并表示成员国正与身处古巴的公民保持联系，同时强调他们与所有平民的安全「仍是我们的首要任务」。
-</p>
-<p>欧盟理事会主席柯斯塔（Antonio Costa）在X发文写道：「每次国际法遭到违反，世界就会变得更加危险。」
-</p>
-<p>欧盟外交和安全政策高级代表卡拉斯（Kaja Kallas）在声明中表示：「对话与外交是维护区域和平与稳定的关键。」这项声明获得欧盟27个成员国中的26国支持，仅斯洛伐克未予支持。
-</p>
-<p>哥伦比亚总统艾思普雷雅（Abelardo de la Espriella）表示，哥伦比亚政府「坚定支持」美国的攻击行动。
-</p>
-<p>这名右翼领导人也是川普的亲密盟友，他在X发文表示：「我赞扬美国对古巴政权采取的军事行动。自由世界再也无法容忍那个残暴的共产独裁政权。」
-</p>
-<p>澳洲总理艾班尼斯（Anthony Albanese）表示：「我们不希望看到另一场战争。」他并补充道：「我们不希望看到战争所带来的后果波及全世界。」
-</p>
-<p>土耳其外交部在声明中表示：「我们支持在国际法的基础上，透过对话解决问题。」土耳其执政党正义发展党（AKP）发言人契利克（Omer Celik）则表示：「针对古巴主权及领土完整的攻击行动不可接受。」
-</p>
-<p>菲律宾政府表示，「对古巴的局势发展表达关切」，强调各方必须遵守国际法。菲律宾也呼吁保持克制，并重视保护平民的必要性。
-</p>]]></content>
-    <link href="https://www.swissinfo.ch/chi/%e5%b7%9d%e6%99%ae%e4%b8%8b%e4%bb%a4%e6%94%bb%e5%87%bb%e5%8f%a4%e5%b7%b4%e3%80%80%e5%9b%bd%e9%99%85%e7%a4%be%e4%bc%9a%e5%a4%9a%e5%9b%bd%e8%b0%b4%e8%b4%a3%e5%b0%91%e6%95%b0%e5%8a%9b%e6%8c%ba/92608247"/>
-    <summary>（法新社巴黎28日综合外电报导）美国总统川普下令对古巴发动军事攻击，国际社会今天普遍予以谴责，仅少数国家表示支持。</summary>
-    <published>2026-12-29T04:50:06+00:00</published>
   </entry>
 </feed>

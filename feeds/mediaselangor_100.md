@@ -1,3 +1,93 @@
+### 持镰刀抢劫面包店400令吉 30岁嫌犯不到8小时落网
+
+*2026-12-31 05:04｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/4c5da8571f880a70688ab22da320a802.png?w=800&ssl=1&quality=75"></div><p align="center"><em>持镰刀抢劫面包店400令吉 30岁嫌犯不到8小时落网</em></p>
+
+（马六甲31日讯）一名30岁本地男子涉嫌持镰刀抢劫面包店，劫走400令吉现金，警方在案发不到8小时内迅速将他逮捕归案。
+
+马六甲中央警区主任哈林阿巴斯助理总监指出，这起案件于本周二（29日）上午8时40分，在 鲁容百思达里花园（Taman Duyong Bestari）一家面包店发生。
+
+他说，警方于同日下午约4时30分，在 鲁容百思达里花园第二期逮捕该名30岁本地男子。
+
+他今日发文告指出，嫌犯案发时戴着头盔，手持一把镰刀，涉嫌勒住一名24岁女店员的颈部，随后从收银柜台抽屉取走现金，并迅速逃离现场。
+
+哈林说，警方在行动中起获多件相信与案件有关的物品，包括摩托车、手机、头盔及衣物。
+
+他说，调查发现，嫌犯拥有两项涉及毒品及刑事案件的前科，尿液检测结果也对甲基苯丙胺（冰毒）呈阳性反应。
+
+“警方相信，嫌犯将抢来的钱用于购买毒品及支付日常开销。”
+
+他说，嫌犯从昨日（30日）起延扣6天，以协助警方援引刑事法典第392及397条文展开调查。
+
+標籤：马六甲中央警区主任、抢劫
+
+
+---
+### 雪州2026影像回顾 镜头记录发展与人文温情
+
+*2026-12-31 04:51｜雪兰莪媒体团队*
+
+雪州2026年影像回顾，从官方庆典、基础建设到社区与文化日常，镜头记录州属发展与人民生活的精彩瞬间。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/6fef6cfb7527c6b35f1940aeef36c218.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州2026影像回顾 镜头记录发展与人文温情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4bc2f927b78edeeaa925b139da479550.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/6d4bf62affe4bf8a0c2366a1cedc3301.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/3850250b609edaa70958c1587fbb41bb.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/4148d7fa187b6435e9afc2b1405c3a27.jpg?w=800&ssl=1&quality=75"></div>
+
+（莎阿南31日讯）2026年，雪兰莪州在官方庆典、基础建设、社区活动、文化节庆与日常生活中留下多个重要时刻。《雪兰莪媒体》摄影团队以镜头记录这些画面，拼凑出雪州一年来的发展轨迹与人民生活故事。
+
+这一年，州政府举办的多项活动备受关注，包括雪兰莪苏丹沙拉夫丁殿下华诞庆典、2027年雪兰莪州财政预算案提呈、国庆日庆典，以及各类发展与人民福祉计划。
+
+每一幅照片都是珍贵的视觉记录，呈现州行政团队推动进步与繁荣的历程。在快速发展的同时，雪州也展现丰富的特色与魅力，彰显自然生态之美、多元文化、历史遗产，以及各族和谐共处的社会面貌。
+
+秀丽的景色、欢腾的庆典、体育竞技精神和别具特色的旅游景点，共同展现雪州多姿多彩的面貌。每一个画面不仅记录事件，也传达真挚情感与深厚的人文意义。
+
+笑容、欢乐、奋斗精神、无私奉献，以及社区之间紧密相连的情谊，交织成2026年雪州人民生活脉动的视觉故事。
+
+《雪兰莪媒体》摄影团队带领读者回望全年最值得记住的时刻。每个被定格的瞬间不仅保存珍贵回忆，也是这片州属持续发展、传承传统及关怀人民的历史影像记录。
+
+標籤：沙拉夫丁殿下、雪兰莪
+
+
+---
+### 明年首3批国民服务训练改期
+
+*2026-12-31 04:31｜马新社*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/10/d8d8d9dbed477b26b88da480c6e840d8.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>明年首3批国民服务训练改期</em></p>
+
+（吉隆坡31日讯）国民服务训练局重新调整2027年国民服务计划3.0的训练日期，原定的4期训练中有3批改期。
+
+该局总监拿督马祖基莫达少将说，这次调整涉及第1、第2及第3期训练，第4期则如期于9月25日至11月8日展开。
+
+第1期训练的新日期为3月20日至5月3日，第2期为5月22日至7月5日，第3期则为7月24日至9月6日。
+
+马祖基今日发文告说：“这次调整考虑到数项主要因素，包括2026年大马教育文凭（SPM）考试时间表有变，由于考试预定于2027年1月21日结束，与第1期训练的原定日期重叠。
+
+“重新编排时间表除了让考生有时间在参训前完成学业，也考虑到穆斯林须在斋戒月期间履行宗教义务，以及欢庆开斋节。预计斋戒月从2月8日起至3月8日，开斋节则落在3月9日。”
+
+他指出，这次全面调整时间表兼顾学员的利益、训练管理工作的流畅度，以及所有国民服务训练营（CLKN）的准备情况。
+
+“我们的首要任务是确保每名学员能在良好的环境下接受训练，同时让管理层及教官有充足的准备时间，以确保训练课程的教学素质。”
+
+在运作方面，马祖基说，每期训练之间至少相隔18天，以便各训练营做好迎接新一批学员的准备，并确保学员在整个训练期间做好身心准备。
+
+“准备工作包括营区、宿舍、厕所及食堂清理、维修器材和设施、备妥服装和后勤物资，以及处理行政和登记事务。
+
+“调整时间表是确保国民服务计划3.0有系统、有规划及有效落实的其中一项举措，以培养具备爱国精神、自我认同，以及团结和志愿服务精神的年轻一代。”
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/10/8ac95bc8fe9b830fad599ad1d0f88b65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>拟将国民服务前营地改监狱 缓解监狱拥挤问题</em></p>
+
+標籤：国民服务计划、SPM
+
+
+---
 ### 女尸绑水泥桶弃河案 3男再延扣7天助查
 
 *2026-12-31 04:21｜雪兰莪媒体团队*
@@ -172,7 +262,7 @@
 
 *2026-12-31 03:31｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe9be1d7a925a1c741f5365d8a2a292bb.jpg&q=75"></div><p align="center"><em>印尼东爪哇海域发生6.8级地震</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e9be1d7a925a1c741f5365d8a2a292bb.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>印尼东爪哇海域发生6.8级地震</em></p>
 
 （雅加达31日讯）印尼东爪哇省附近海域今日发生6.8级地震。
 
@@ -190,7 +280,7 @@
 
 *2026-12-31 03:22｜马新社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F293266fc065c4f7945c49f2827bef7c2.webp&q=75"></div><p align="center"><em>森严端谕令撤9人勋衔 数传统领袖名列其中</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/293266fc065c4f7945c49f2827bef7c2.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>森严端谕令撤9人勋衔 数传统领袖名列其中</em></p>
 
 （芙蓉31日讯）森美兰最高统治者端姑慕力兹殿下谕令，即日起撤销颁赐予9人的州级勋衔及勋章，包括数名森州传统习俗领袖。
 
@@ -212,7 +302,7 @@
 
 在2027年即将到来之际，法迪拉呼吁马来西亚人民以事实评估资讯，并善用科技巩固团结及推动国家进步。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F07%2F54e566659d69b5672784ea7fc2603cf4.jpg&q=75"></div><p align="center"><em>法迪拉：须以事实评估资讯 勿让科技沦为制造分裂工具</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/07/54e566659d69b5672784ea7fc2603cf4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>法迪拉：须以事实评估资讯 勿让科技沦为制造分裂工具</em></p>
 
 （吉隆坡31日讯）在2027年即将到来之际，副首相拿督斯里法迪拉呼吁马来西亚人民以事实评估资讯，并善用科技巩固团结及推动国家进步。
 
@@ -246,7 +336,7 @@
 
 柔佛、彭亨、登嘉楼及霹雳4州水灾灾民人数整体下滑，截至今早临时疏散中心灾民降至1931人，较昨日下午3608人减少。柔佛略增至499人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F0546ae2dfa56e7b3bf847482e9b60aa5.jpg&q=75"></div><p align="center"><em>全国4州水灾灾民减少 1931人仍滞留疏散中心</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0546ae2dfa56e7b3bf847482e9b60aa5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>全国4州水灾灾民减少 1931人仍滞留疏散中心</em></p>
 
 （吉隆坡31日讯）全国数个州属，包括柔佛、彭亨、登嘉楼及霹雳共4州，截至今早的水灾灾民人数整体下滑，仍在临时疏散中心（PPS）避难灾民人数已降至1931人，较昨日下午的3608人有所减少。
 
@@ -284,15 +374,15 @@ JPS通过官网通报，登州4个监测站的河流水位仍超过警戒水平�
 
 雪州自2022年起减少158个水灾风险区，降幅约40.5%；州政府锁定65个高风险地点，应对东北季候风。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4d9dcea5c4a9d909766ed1a297623b94.jpg&q=75"></div><p align="center"><em>雪州治水4年见成效 水灾黑区减少40.5%</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4d9dcea5c4a9d909766ed1a297623b94.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州治水4年见成效 水灾黑区减少40.5%</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F642391f5ea9ba23f6d1a63e07e5b057c.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/642391f5ea9ba23f6d1a63e07e5b057c.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fbc0814592da455f1a0ffdff66f747d0e.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/bc0814592da455f1a0ffdff66f747d0e.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F9346af75ec5b505007a09d3f37543cbf.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/9346af75ec5b505007a09d3f37543cbf.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F06%2Fce8dd5dd5aa6c21e0e2766c129b0bf48.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/06/ce8dd5dd5aa6c21e0e2766c129b0bf48.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南31日讯）雪兰莪自2022年起落实多项缓解措施，州内水灾风险区已减少158个，从390个降至232个，降幅约40.5%。
 
@@ -318,7 +408,7 @@ JPS通过官网通报，登州4个监测站的河流水位仍超过警戒水平�
 
 *2026-12-31 02:24｜马新社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F02%2F3b32f947ef4caefad53d231490c2bca7.jpg&q=75"></div><p align="center"><em>满18岁自动登记公积金 每年增约50万年轻会员</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/02/3b32f947ef4caefad53d231490c2bca7.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>满18岁自动登记公积金 每年增约50万年轻会员</em></p>
 
 （吉隆坡31日讯）年满18岁自动登记成为雇员公积金局会员的措施一旦生效，预计每年将有约50万名大马年轻人纳入国家退休储蓄体系。
 
@@ -376,9 +466,9 @@ JPS通过官网通报，登州4个监测站的河流水位仍超过警戒水平�
 
 雪邦市议会四度突击赛城非法摊位并充公6个据点，揭发有人以月租约2000令吉违规出租摊位牟利。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F90de1ac67ac056a680182b0b76f96814.jpg&q=75"></div><p align="center"><em>赛城非法摆摊月赚逾万 雪邦市议会查封6摊位</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/90de1ac67ac056a680182b0b76f96814.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>赛城非法摆摊月赚逾万 雪邦市议会查封6摊位</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fedc74a47756cceb99845e7213cabf254.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/edc74a47756cceb99845e7213cabf254.jpg?w=800&ssl=1&quality=75"></div>
 
 （雪邦31日讯）赛城有人未获地方政府批准，以每月约2000令吉租金非法出租摆摊地点。雪邦市议会在接获居民投诉后，已查封6个非法摊位。
 
@@ -402,7 +492,7 @@ JPS通过官网通报，登州4个监测站的河流水位仍超过警戒水平�
 
 KLIA关税局破获约140万令吉可卡因走私案，逮捕一名乌干达女子，起获3129克疑似可卡因，女子已被控上庭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2023%2F07%2FDADAH-1.jpg&q=75"></div><p align="center"><em>乌干达女郎走私3.1公斤可卡因 机场关税局起获值逾140万</em></p>
+<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2023/07/DADAH-1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>乌干达女郎走私3.1公斤可卡因 机场关税局起获值逾140万</em></p>
 
 （雪邦31日讯）吉隆坡国际机场关税局日前挫败一宗市值约140万令吉的可卡因走私案，在第一航站楼逮捕一名乌干达籍女子，并起获3,129克疑似可卡因。
 
@@ -460,7 +550,7 @@ KLIA关税局破获约140万令吉可卡因走私案，逮捕一名乌干达女�
 
 雪兰莪蒲种乌达玛公寓惊现垃圾袋弃婴，遗体疑遭从高楼抛下；警方逮捕女婴生母及另一名女子，并援引谋杀条文调查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F12%2F7ea580ed47712b10ffb59036a01616f6.webp&q=75"></div><p align="center"><em>公寓弃婴疑从高楼抛下 警捕生母及另一女助查</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/12/7ea580ed47712b10ffb59036a01616f6.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>公寓弃婴疑从高楼抛下 警捕生母及另一女助查</em></p>
 
 （吉隆坡31日讯）雪兰莪州蒲种乌达玛一座公寓昨日发生弃婴案，一名仍连着脐带的女婴被发现装在绿色垃圾袋内。警方已逮捕两名女子，包括女婴生母，以协助调查。
 
@@ -486,7 +576,7 @@ KLIA关税局破获约140万令吉可卡因走私案，逮捕一名乌干达女�
 
 警方本周二再逮捕2名人士，包括一名网红，以协助调查连锁金店投资诈骗案，被捕人数增至41人，并扣押车辆及冻结资产。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F11483084c58c75478c8d168f691c40e1.jpg&q=75"></div><p align="center"><em>警方再捕2人包括网红 金店诈骗案41人被捕</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/11483084c58c75478c8d168f691c40e1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>警方再捕2人包括网红 金店诈骗案41人被捕</em></p>
 
 （莎阿南31日讯）警方本周二再逮捕2名人士，包括一名网红，以协助调查一家连锁金店的投资诈骗案，被捕人数增至41人。
 
@@ -512,7 +602,7 @@ KLIA关税局破获约140万令吉可卡因走私案，逮捕一名乌干达女�
 
 *2026-12-31 01:17｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F06%2Fbdfb3ad5210d981a9d03e22c55f6655c.jpg&q=75"></div><p align="center"><em>巫统遵元首谕令 1月9日特大敲定党立场</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/06/bdfb3ad5210d981a9d03e22c55f6655c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>巫统遵元首谕令 1月9日特大敲定党立场</em></p>
 
 （吉隆坡31日讯）巫统宣传主任拿督斯里阿莎丽娜宣布，巫统将于明年1月9日召开特别代表大会，以敲定该党立场。
 
@@ -534,15 +624,15 @@ KLIA关税局破获约140万令吉可卡因走私案，逮捕一名乌干达女�
 
 *2026-12-31 01:01｜Nadhirah Fattah*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2021%2F08%2Fe27d0cca0703c5df01c0e31946b16dde.jpg&q=75"></div><p align="center"><em>雪州不只追求访客人数 推动旅游更重视地方经济效益</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2021/08/e27d0cca0703c5df01c0e31946b16dde.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州不只追求访客人数 推动旅游更重视地方经济效益</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F04%2F73974ebea66458f87815257f4912c06a.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/04/73974ebea66458f87815257f4912c06a.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F0d95f672fe7904b23179ac7a50ae6a20.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/0d95f672fe7904b23179ac7a50ae6a20.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2F03f111f4587cc75d8e654479c271a39f.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/03/03f111f4587cc75d8e654479c271a39f.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2F8d3056aed15dfaf71039009d986b247e.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/03/8d3056aed15dfaf71039009d986b247e.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南31日讯）雪兰莪州政府将加强以社区为基础及体验式旅游，确保旅游业带来的经济效益能够惠及当地经营者及社区居民。
 
@@ -554,7 +644,7 @@ KLIA关税局破获约140万令吉可卡因走私案，逮捕一名乌干达女�
 
 黄瑞林接受《雪兰莪媒体》访问时，这么指出。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F719df6324937de6a4585f406582eab9a.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/719df6324937de6a4585f406582eab9a.jpg?w=800&ssl=1&quality=75"></div>
 
 他说，雪州政府自2025年1月推行 雪州旅游年 以来，从中汲取了多项经验，其中一项重要启示，就是必须加强社区参与，让旅游业的经济效益真正落到基层。
 
@@ -562,7 +652,7 @@ KLIA关税局破获约140万令吉可卡因走私案，逮捕一名乌干达女�
 
 他说，持续且有针对性地举办全年活动，已证明比单纯举办季节性活动更有效，尤其结合富有创意的数码宣传，更能扩大旅游推广成效。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F12%2Fdf12c0a395a43b1344c40dd6f878c88e.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/12/df12c0a395a43b1344c40dd6f878c88e.jpg?w=800&ssl=1&quality=75"></div>
 
 与此同时，他认为，州政府、地方政府及本地业者之间必须加强合作，确保各县区能够均衡地展示各自的特色及独特旅游产品。
 
@@ -571,102 +661,6 @@ KLIA关税局破获约140万令吉可卡因走私案，逮捕一名乌干达女�
 黄瑞林指出，提升本地企业家的经营能力，同时维护环境永续发展及文化遗产，对于确保雪州旅游业保持韧性，以及长期为当地社区创造收入，扮演重要角色。
 
 標籤：旅游、黄瑞林
-
-
----
-### 回顾2026年发展历程 雪州养猪业政策逐步调整
-
-*2026-12-31 00:00｜Naeem Raffi*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fdf409327ab5c4995cf56025e2f2cc8ae.png&q=75"></div><p align="center"><em>回顾2026年发展历程 雪州养猪业政策逐步调整</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fdb0664824b743861962af8b58eab3098.webp&q=75"></div>
-
-（莎阿南31日讯）雪兰莪州养猪业课题在2026年经历数次政策转变，以解决持续超过10年的环境污染问题，尤其是在瓜拉冷岳丹绒士拔一带的污染情况。
-
-雪州政府今年初计划以现代化的集中养殖模式，取代传统养猪场的运作方式，惟基于当地居民反对，加上首相拿督斯里安华建议调整计划，因此原定将养猪场迁往乌鲁雪兰莪武吉达卡（Bukit Tagar）的计划，被暂时搁置。
-
-随着雪兰莪苏丹沙拉夫丁殿下于今年2月谕令，禁止州内继续进行养猪活动后，养猪业的发展方向也随之出现转变，而州政府也将工作重点转向逐步关闭养猪场、修复受影响地区，以及照顾养猪业者的福利。
-
-以下是雪州养猪业在2026年的主要发展历程：
-
-1月：提出集中养殖计划 掀武吉达卡居民反对
-
-1月8日 - 雪州政府将丹绒士拔敦布（Ladang Tumbuk）列为州内唯一获准养猪的地点，涉及112座养猪场，并计划在3年内落实有关措施。
-
-业者必须更新执照并遵守更严格的条件，包括采用封闭式养殖系统、落实零排放废水管理，以及设立缓冲区，州政府也计划于2030年，在武吉达卡设立现代化养猪中心并投入运作。
-
-1月10日 - 雪州苏丹沙拉夫丁对允许丹绒士拔继续养猪，并于2030年才迁往武吉达卡的计划，表示不满及反对。
-
-殿下原则上同意以小规模及受管制的方式养猪，以满足非穆斯林社群的食用需求，但不赞成大规模养殖活动，殿下也指自2010年以来，养猪场引发的臭味污染、河水污染及苍蝇滋生问题，已影响当地居民的生活。
-
-1月12日 - 雪州基础设施及农业行政议员拿督依兹汉指出，州政府将把瓜拉冷岳及雪邦养猪场迁往武吉达卡的计划，从原定2030年提前至2026年落实，阿南沙王宫同日宣布，殿下谕令逐步停止丹绒士拔的养猪活动，并将所有养猪场迁往武吉达卡。
-
-殿下也要求展开研究，了解猪肉的实际需求，确保产量仅用于满足本地市场，而非供出口用途，而王宫强调，搬迁计划必须由私人界推动，不得动用州政府公款。
-
-1月13日 - 雪州大臣拿督斯里阿米鲁丁指出，在落实武吉达卡养猪场搬迁计划前，州政府将优先进行环境影响评估（EIA）及社会影响评估（SIA）。
-
-有关搬迁计划涉及69名仍活跃的养猪业者，并将通过与业者协商的方式落实。
-
-1月17日至26日 - 在武吉达卡设立集中养猪中心的建议，引起当地居民及多个非政府组织反对。
-
-1月23日 - 安华基于居民担忧，建议取消有关计划，或将项目迁往更合适的地点，阿米鲁丁随后宣布暂缓有关计划，以便州政府研究其他替代方案及地点。
-
-1月28日 - 阿米鲁丁表示，建议设立集中养猪场，旨在取代丹绒士拔造成环境污染的传统养猪模式，同时补充，受影响地区的土壤至少需要6年时间，才能完成修复。
-
-2月9日 - 雪州政府决定不再更新现有养猪场执照，并给予丹绒士拔养猪业者6个月期限，迁离现有养猪场。
-
-依兹汉指出，这项决定已考虑非洲猪瘟（ASF）传播风险及环境污染问题，而当局也提醒养猪业者，不得展开新一轮繁殖活动。
-
-2月10日 - 苏丹殿下谕令，基于空气污染及水源污染问题，州内所有县区一律不得继续进行养猪活动，同时建议通过发放猪肉进口准证，满足非穆斯林社群的需求，并将原有养猪场土地改作发展及住宅用途。
-
-2月12日 - 雪州行政议会表态支持苏丹殿下的谕令，并确认不再发出任何养猪执照。
-
-阿米鲁丁指出，州政府自1月起已停止发出养猪执照，而丹绒士拔现有养猪场也将分阶段迁空。
-
-在作出有关决定前，雪州约70%的猪肉需求依赖州外供应。随着新政策落实，州内所有猪肉供应将必须从雪州以外地区引进。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F6bb7d806996c3d82eb16593cdf1d7d36.jpg&q=75"></div>
-
-4月28日 - 依兹汉在雪州议会会议上指出，州政府允许从砂拉越运入活猪，但必须遵守严格条件。
-
-有关活猪必须直接运往万挠屠宰场，途中不得在其他地点停留。
-
-与此同时，阿米鲁丁重申州政府将落实苏丹殿下的谕令，并协助受影响养猪业者转型，寻找其他收入来源。
-
-州政府在州议会答复中指出，将提供咨询服务及技术指导，协助猪农转向其他商业领域。
-
-5月19日 - 丹绒士拔州议员拿督柏汉阿曼指出，当地养猪场预计从7月起全面关闭，当局给予业者至6个月的期限，以处理牲畜相关事务，之后将对未遵守指示的业者采取执法行动。
-
-5月28日 - 雪州政府着手重整原有养猪场土地，涉及114座养猪场，占地约350英亩（141.64公顷）。
-
-依兹汉指出，部分养猪业者已开始转型种植酸柑及饲养鸡只。
-
-当局也正在审核土地地位，并持续监测河流及附近海域的水质，而有关水质据报已有改善。
-
-7月23日 - 依兹汉指出，州政府放眼在10月前完成瓜拉冷岳养猪场的迁空工作。
-
-根据兽医局的审核结果，当地剩余生猪约1万2000头，相比关闭养猪场程序展开前的约24万头，减少约95%。
-
-他也说，随着养猪场逐步关闭，有关土地及附近沿海地区的清洁状况已有所改善。
-
-10月20日 - 阿米鲁丁指出，州政府将调查有关活猪从砂拉越经巴生港口运入雪州的报道，以确定有关运输的目的，以及活猪的实际运送地点，但根据初步报告，部分活猪相信是准备运往其他州属。
-
-10月26日 - 农业及粮食安全部副部长拿督陈泓缣指出，从砂拉越运入活猪至雪州的措施，早在2025年7月便已获得批准，并受到严格程序管制。
-
-有关措施旨在稳定因非洲猪瘟疫情冲击，而受到影响的生猪供应及市场价格，并非雪州决定全面禁止养猪后才推出的新政策。
-
-有关活猪直接运往万挠屠宰场，途中不得在其他地点停留。
-
-养猪场关闭，并不意味着受污染地区的修复工作已经完成。
-
-丹绒士拔居民承受环境污染问题超过10年，因此，土壤修复及水质监测工作仍须持续进行。
-
-与此同时，原有养猪业者的福利仍是关注重点，尤其是多年来依赖养猪业维持生计的业者。
-
-另一方面，州政府也必须通过雪州以外的供应来源，满足非穆斯林社群的猪肉需求，同时确保州内不再恢复养猪活动。
-
-標籤：养猪课题、武吉达卡
 
 
 ---
@@ -812,75 +806,99 @@ KLIA关税局破获约140万令吉可卡因走私案，逮捕一名乌干达女�
 
 
 ---
-### 孩子可否6岁读一年级 教职工会：应考量独立能力
+### 回顾2026年发展历程 雪州养猪业政策逐步调整
 
-*2026-12-30 10:30｜雪兰莪媒体团队*
+*2026-12-31 00:00｜Naeem Raffi*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F2d9d92727f74a9e0a5ece0723a4b3138.jpg&q=75"></div><p align="center"><em>孩子可否6岁读一年级 教职工会：应考量独立能力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fdf409327ab5c4995cf56025e2f2cc8ae.png&q=75"></div><p align="center"><em>回顾2026年发展历程 雪州养猪业政策逐步调整</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fc58afb775b083dd25a6ce109fe518a5e.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fdb0664824b743861962af8b58eab3098.webp&q=75"></div>
 
-（吉隆坡30日讯）究竟是否要让孩子 6岁就读一年级 ？全国教学专业职工会建议，家长在下决定前，应将孩子能否独立应对及适应学校环境的能力，列为主要考量之一。
+（莎阿南31日讯）雪兰莪州养猪业课题在2026年经历数次政策转变，以解决持续超过10年的环境污染问题，尤其是在瓜拉冷岳丹绒士拔一带的污染情况。
 
-全国教学专业职工会（NUTP）总秘书弗兹指出，家长不应单凭孩子是否具备阅读能力，作为衡量他们是否做好入学准备的主要标准，反而更应关注孩子与同龄人互动及社交的能力。
+雪州政府今年初计划以现代化的集中养殖模式，取代传统养猪场的运作方式，惟基于当地居民反对，加上首相拿督斯里安华建议调整计划，因此原定将养猪场迁往乌鲁雪兰莪武吉达卡（Bukit Tagar）的计划，被暂时搁置。
 
-“孩子是否会阅读，那是学校教师负责的事情。最重要的是，他们能与他人互动，避免孤立自己及感到压力。”
+随着雪兰莪苏丹沙拉夫丁殿下于今年2月谕令，禁止州内继续进行养猪活动后，养猪业的发展方向也随之出现转变，而州政府也将工作重点转向逐步关闭养猪场、修复受影响地区，以及照顾养猪业者的福利。
 
-他日前受邀参与马新社电视台制作的《你好，马来西亚（Apa Khabar Malaysia）》访谈节目，并在讨论“2027年教育转型：推动学生卓越发展”课题时，作出上述表示。
+以下是雪州养猪业在2026年的主要发展历程：
 
-他说，学生的入学准备情况须从整体角度进行评估，因为沟通、独立处理事务及适应新环境的能力，也会影响他们在学校的学习与生活体验。
+1月：提出集中养殖计划 掀武吉达卡居民反对
 
-弗兹提及，提前入学政策能否成功落实，也取决于整个教育生态系统是否做好准备，包括教师、校方及家长，以确保学生的需求获得满足。
+1月8日 - 雪州政府将丹绒士拔敦布（Ladang Tumbuk）列为州内唯一获准养猪的地点，涉及112座养猪场，并计划在3年内落实有关措施。
 
-“教育部必须提前做好基础设施及师资方面的准备，确保拥有足够的教师，尤其是考虑到有关政策可能在2028年获得更积极的响应。”
+业者必须更新执照并遵守更严格的条件，包括采用封闭式养殖系统、落实零排放废水管理，以及设立缓冲区，州政府也计划于2030年，在武吉达卡设立现代化养猪中心并投入运作。
 
-另一方面，马来亚大学（UM）高级讲师莫哈末纳兹里阿都拉曼指出，家长无须过度担忧孩子承受学业压力，因为2027年课程纲要更注重愉快及全面的学习体验。
+1月10日 - 雪州苏丹沙拉夫丁对允许丹绒士拔继续养猪，并于2030年才迁往武吉达卡的计划，表示不满及反对。
 
-他说，新课程通过“自然与人类”科目，结合科学、艺术、语言及数学领域，为学生提供更全面的发展空间。
+殿下原则上同意以小规模及受管制的方式养猪，以满足非穆斯林社群的食用需求，但不赞成大规模养殖活动，殿下也指自2010年以来，养猪场引发的臭味污染、河水污染及苍蝇滋生问题，已影响当地居民的生活。
 
-纳兹里表示，教师也必须做好准备并改变传统的教学方式，从单纯传授知识转变为“引导学生理解知识”，成为协助学生将所学应用于日常生活的引导者。
+1月12日 - 雪州基础设施及农业行政议员拿督依兹汉指出，州政府将把瓜拉冷岳及雪邦养猪场迁往武吉达卡的计划，从原定2030年提前至2026年落实，阿南沙王宫同日宣布，殿下谕令逐步停止丹绒士拔的养猪活动，并将所有养猪场迁往武吉达卡。
 
-“有关当局须为教师提供适当的培训及相关知识，让他们能根据儿童的需求及发展阶段，调整教学方式。”
+殿下也要求展开研究，了解猪肉的实际需求，确保产量仅用于满足本地市场，而非供出口用途，而王宫强调，搬迁计划必须由私人界推动，不得动用州政府公款。
 
-从2027年新学年起，政府允许年满6岁的儿童自愿提前入读小学一年级，而这也是我国教育制度改革的一部分。
+1月13日 - 雪州大臣拿督斯里阿米鲁丁指出，在落实武吉达卡养猪场搬迁计划前，州政府将优先进行环境影响评估（EIA）及社会影响评估（SIA）。
 
-这项措施配合2027年新课纲的落实，旨在更加注重学生的全面发展。
+有关搬迁计划涉及69名仍活跃的养猪业者，并将通过与业者协商的方式落实。
 
-標籤：NUTP、6岁就读一年级
+1月17日至26日 - 在武吉达卡设立集中养猪中心的建议，引起当地居民及多个非政府组织反对。
 
+1月23日 - 安华基于居民担忧，建议取消有关计划，或将项目迁往更合适的地点，阿米鲁丁随后宣布暂缓有关计划，以便州政府研究其他替代方案及地点。
 
----
-### PLUS斥资逾5000万令吉 提升109地点厕所设施
+1月28日 - 阿米鲁丁表示，建议设立集中养猪场，旨在取代丹绒士拔造成环境污染的传统养猪模式，同时补充，受影响地区的土壤至少需要6年时间，才能完成修复。
 
-*2026-12-30 10:03｜雪兰莪媒体团队*
+2月9日 - 雪州政府决定不再更新现有养猪场执照，并给予丹绒士拔养猪业者6个月期限，迁离现有养猪场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F05%2Fb84ac9e88e1b8287d084528e18fd379f.png&q=75"></div><p align="center"><em>PLUS斥资逾5000万令吉 提升109地点厕所设施</em></p>
+依兹汉指出，这项决定已考虑非洲猪瘟（ASF）传播风险及环境污染问题，而当局也提醒养猪业者，不得展开新一轮繁殖活动。
 
-（吉隆坡30日讯）南北大道大道公司（PLUS）自2023年以来，斥资超过5000万令吉，提升旗下大道沿线109个地点的公共厕所设施，以改善每日约200万名大道使用者的如厕体验。
+2月10日 - 苏丹殿下谕令，基于空气污染及水源污染问题，州内所有县区一律不得继续进行养猪活动，同时建议通过发放猪肉进口准证，满足非穆斯林社群的需求，并将原有养猪场土地改作发展及住宅用途。
 
-南北大道大道公司今日发文告指出，有关提升工程涵盖全国南北大道沿线的休息区（R&R）、天桥餐厅、路边休息站，以及部分收费站。
+2月12日 - 雪州行政议会表态支持苏丹殿下的谕令，并确认不再发出任何养猪执照。
 
-文告指出，今年已有17个地点完成厕所提升工程，霹雳武吉干当南下方向休息站，以及森美兰不叻士宁宜北上方向休息站的厕所提升工程则仍在进行中。
+阿米鲁丁指出，州政府自1月起已停止发出养猪执照，而丹绒士拔现有养猪场也将分阶段迁空。
 
-南北大道表示，厕所的设计，包括厕格数量、布局及建筑材料选择，均根据公司内部针对使用者流量、高峰时段及各地点使用模式的研究结果规划。
+在作出有关决定前，雪州约70%的猪肉需求依赖州外供应。随着新政策落实，州内所有猪肉供应将必须从雪州以外地区引进。
 
-“有关设计也参考日本及韩国等国家，在大道及公共休息站厕所设施方面的国际最佳实践标准。”
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F6bb7d806996c3d82eb16593cdf1d7d36.jpg&q=75"></div>
 
-该公司指出，厕所提升工程也充分考虑长途旅客、家庭、儿童、乐龄人士及残障人士的不同需求。
+4月28日 - 依兹汉在雪州议会会议上指出，州政府允许从砂拉越运入活猪，但必须遵守严格条件。
 
-新增设施包括残障人士、儿童及家庭专用厕格、婴儿尿布更换室、更多坐式马桶、淋浴间、等候区，以及儿童专用小便斗和洗手盆。
+有关活猪必须直接运往万挠屠宰场，途中不得在其他地点停留。
 
-此外，南北大道公司也采用节水卫生系统及易于维护的建筑材料，以确保厕所长期保持清洁与舒适。
+与此同时，阿米鲁丁重申州政府将落实苏丹殿下的谕令，并协助受影响养猪业者转型，寻找其他收入来源。
 
-森美兰芙蓉休息区（南下方向）的厕所，荣获房屋及地方政府部颁发的2026年马来西亚最佳厕所奖（TOTYA'26）休息区组别奖项。
+州政府在州议会答复中指出，将提供咨询服务及技术指导，协助猪农转向其他商业领域。
 
-与此同时，南北大道沿线另有98个休息区、路边休息站及收费站的厕所，今年获得地方政府颁发的五星级评级。
+5月19日 - 丹绒士拔州议员拿督柏汉阿曼指出，当地养猪场预计从7月起全面关闭，当局给予业者至6个月的期限，以处理牲畜相关事务，之后将对未遵守指示的业者采取执法行动。
 
-南此大道公司强调，提升工程特别注重增加厕格数量，尤其是女性厕所，以应付佳节及学校假期期间激增的使用需求。
+5月28日 - 雪州政府着手重整原有养猪场土地，涉及114座养猪场，占地约350英亩（141.64公顷）。
 
-“增设更多坐式马桶，也是为了让乐龄人士、孕妇及有健康问题的使用者，享有更舒适的如厕环境。”
+依兹汉指出，部分养猪业者已开始转型种植酸柑及饲养鸡只。
 
-標籤：南北大道、休息区、公共厕所
+当局也正在审核土地地位，并持续监测河流及附近海域的水质，而有关水质据报已有改善。
+
+7月23日 - 依兹汉指出，州政府放眼在10月前完成瓜拉冷岳养猪场的迁空工作。
+
+根据兽医局的审核结果，当地剩余生猪约1万2000头，相比关闭养猪场程序展开前的约24万头，减少约95%。
+
+他也说，随着养猪场逐步关闭，有关土地及附近沿海地区的清洁状况已有所改善。
+
+10月20日 - 阿米鲁丁指出，州政府将调查有关活猪从砂拉越经巴生港口运入雪州的报道，以确定有关运输的目的，以及活猪的实际运送地点，但根据初步报告，部分活猪相信是准备运往其他州属。
+
+10月26日 - 农业及粮食安全部副部长拿督陈泓缣指出，从砂拉越运入活猪至雪州的措施，早在2025年7月便已获得批准，并受到严格程序管制。
+
+有关措施旨在稳定因非洲猪瘟疫情冲击，而受到影响的生猪供应及市场价格，并非雪州决定全面禁止养猪后才推出的新政策。
+
+有关活猪直接运往万挠屠宰场，途中不得在其他地点停留。
+
+养猪场关闭，并不意味着受污染地区的修复工作已经完成。
+
+丹绒士拔居民承受环境污染问题超过10年，因此，土壤修复及水质监测工作仍须持续进行。
+
+与此同时，原有养猪业者的福利仍是关注重点，尤其是多年来依赖养猪业维持生计的业者。
+
+另一方面，州政府也必须通过雪州以外的供应来源，满足非穆斯林社群的猪肉需求，同时确保州内不再恢复养猪活动。
+
+標籤：养猪课题、武吉达卡
 
 
 ---
@@ -888,7 +906,7 @@ KLIA关税局破获约140万令吉可卡因走私案，逮捕一名乌干达女�
 
 *2026-12-30 09:16｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F86f3a00d000f4367ffd4a9f76be6cb36.jpg&q=75"></div><p align="center"><em>雪邦市会率队取缔非法小贩 开3罚单充公物品</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/86f3a00d000f4367ffd4a9f76be6cb36.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪邦市会率队取缔非法小贩 开3罚单充公物品</em></p>
 
 （赛城30日讯）雪邦市议会（MPSepang）执法组日前在赛城APEC大道数据中心一带，取缔非法小贩，共开出3张罚单通知书和展开充公行动，遏制小贩违规营业。
 
@@ -910,9 +928,9 @@ KLIA关税局破获约140万令吉可卡因走私案，逮捕一名乌干达女�
 
 *2026-12-30 07:57｜Norrasyidah Arshad*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/de208b906aa2d14a0d94892e8cb9b01a.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州平台注册人数破4万 助中小企业腾飞</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fde208b906aa2d14a0d94892e8cb9b01a.jpg&q=75"></div><p align="center"><em>雪州平台注册人数破4万 助中小企业腾飞</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/5886463a30af2a5b41e66a547364537b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F5886463a30af2a5b41e66a547364537b.jpg&q=75"></div>
 
 （莎阿南30日讯）截至目前，雪兰莪平台（PLATS）已吸引14万6873名中小型企业（PKS）注册，逐步接近第二雪州计划（RS-2）所设下的“扶持15万名创业者”目标。
 
@@ -930,7 +948,7 @@ KLIA关税局破获约140万令吉可卡因走私案，逮捕一名乌干达女�
 
 “通过POS PLATS计划，所有参与者累计创下1470万令吉的销售额。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/160db6e4127f0e458fcc41804a878176.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F160db6e4127f0e458fcc41804a878176.png&q=75"></div>
 
 她续说，上述各项措施得以成功落实，也有赖于多个单位的合作，包括雪州经济策划单位、教育及经济委员会、雪州旅游局、地方政府及相关机构。
 
@@ -946,9 +964,9 @@ PLATS于2020年斋戒月期间首次推出，旨在完善雪州数码化议程�
 
 *2026-12-30 07:33｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f2f96852669b5d078e1f924ee68f7521.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>入水口现异味臭阈值达2 LUAS采紧急措施阻污染</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff2f96852669b5d078e1f924ee68f7521.jpg&q=75"></div><p align="center"><em>入水口现异味臭阈值达2 LUAS采紧急措施阻污染</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b54768172bebabdd2dbd937aafcf9d99.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb54768172bebabdd2dbd937aafcf9d99.jpg&q=75"></div>
 
 （莎阿南30日讯）贞德兰希流（Jenderam Hilir）入水口昨日出现异味，雪兰莪水务管理局（LUAS）随即启动雪州生水保障计划（SJAM），包括稀释河流与加强监测，所幸河水情况已受控，未发生污染事件。
 
@@ -1383,38 +1401,6 @@ YANIS今日透过脸书发文指出，有兴趣的家长及监护人，可通过
 杰斯丁也提醒各政党尊重王室机构，不应过度强调各自的政党利益。
 
 標籤：国家元首、阿斯拉夫、公正党、武吉拉惹、报案
-
-
----
-### 涉疏忽照顾致猫狗死亡 69岁兽医诊所业主须自辩
-
-*2026-12-29 10:13｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2Fcfc5ed6ab6655a96f97122013f72e1c3.webp&q=75"></div><p align="center"><em>涉疏忽照顾致猫狗死亡 69岁兽医诊所业主须自辩</em></p>
-
-（莎阿南29日讯）一名私人兽医诊所业主涉嫌疏忽照顾一只猫及一只狗，导致两只动物于去年死亡，今日被地庭谕令出庭自辩。
-
-法官诺鲁兹拉瓦蒂莫哈末诺在控方完成举证后，裁定控方已针对69岁的被告法兹拉艾妮表罪成立，因此谕令被告进入自辩阶段。
-
-法庭择定明年2月2日、10日、15日、16日及23日展开自辩程序。被告选择以宣誓方式，在证人栏供证。
-
-代表被告的律师莫哈末阿菲特里指出，辩方将传召3名证人，包括被告本人。
-
-根据控状，被告涉嫌于去年12月在没有合理理由的情况下，将上述猫狗留在诊所内无人照料，最终导致两只动物死亡。
-
-被告被控抵触2015年动物福利法令第29（1）（e）条文，并可在同法令第29（1）条文下治罪。一旦罪成，可被判罚款2万至10万令吉、监禁最长3年，或两者兼施。
-
-此案于今年7月13日开审，控方先后传召9名证人供证。
-
-控方由兽医局检控官莫哈末沙里夫及法兹里占负责。
-
-此案此前曾引起公众强烈关注，社交媒体广泛流传有关猫狗遗体的照片及视频。
-
-相关画面也显示，诊所环境卫生恶劣、缺乏妥善管理，笼子损坏，场内堆积垃圾，地面散落动物粪便。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F7c7641dfa6f38dff5073873ac0c54843.jpg&q=75"></div><p align="center"><em>猫狗遗弃案接1920宗投诉 兽医局澄清适用法律条文</em></p>
-
-標籤：兽医诊所、表罪成立、自辩
 
 
 ---
@@ -1890,7 +1876,7 @@ YANIS今日透过脸书发文指出，有兴趣的家长及监护人，可通过
 
 *2025-12-09 00:30｜张语萱*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/ca8f95b4fdb68b7d79777c9d662675aa.png?w=800&ssl=1&quality=75"></div><p align="center"><em>【驶向世界的巴生港1/3】政策、地理与效率齐发力 巴生港口驶向世界级舞台</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fca8f95b4fdb68b7d79777c9d662675aa.png&q=75"></div><p align="center"><em>【驶向世界的巴生港1/3】政策、地理与效率齐发力 巴生港口驶向世界级舞台</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F3931e6b7f05bba6e983738bdf853113a.png&q=75"></div>
 

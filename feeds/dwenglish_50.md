@@ -188,16 +188,6 @@ Two Latvian men are accused of planning an arson attack on a defense plant at th
 
 
 ---
-### Dune: Part Three to screen in China after delay due to Dali Lama row
-
-*2026-12-30 10:24*
-
-The third film in the successful sci-fi series will be screened in China following a Dalai Lama controversey involving the movie's costume manager.
-
-標籤：News
-
-
----
 ### How has 20 years in the EU changed Bulgaria and Romania?
 
 *2026-12-30 08:28*
@@ -205,6 +195,16 @@ The third film in the successful sci-fi series will be screened in China followi
 January 1 marks 20 years since Bulgaria and Romania joined the European Union, only 17 years after abandoning communism. How have the neighbors fared over the past two decades, and what has EU membership brought?
 
 標籤：World
+
+
+---
+### Man charged with murder over Leverkusen building collapse
+
+*2026-12-30 07:18*
+
+Eight people were killed when an apartment building in Leverkusen, north of Cologne, collapsed this week. One of the tenants now faces multiple charges of murder and attempted murder.
+
+標籤：News
 
 
 ---

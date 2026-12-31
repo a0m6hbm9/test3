@@ -1,10 +1,74 @@
+### 20 evacuated as Fanling warehouse catches fire
+
+*2026-12-31 12:32*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883504_1_20261231115014.jpg&q=75"></div>
+
+The building owner told police that no one was inside when the fire started. File photo: RTHK
+
+A fire broke out at a warehouse in Fanling on Thursday morning, prompting police to evacuate about 20 people from the surrounding area. Officers were alerted at around 11am to the building blaze in Kwan Tei North Village. The building owner told officers that no one was inside when the fire started. Preliminary findings suggest the blaze was caused by a short circuit. Photos shared online showed black smoke billowing from the building. According to the Fire Services Department, the building measures roughly 25 metres by 25 metres. Firefighters are battling the blaze with one hose line and a breathing apparatus team. People affected by the smoke are urged to close their doors and windows and remain calm.
+
+
+---
+### Per capita waste disposal hits 10-year low
+
+*2026-12-31 12:23*
+
+Hong Kong’s daily municipal solid waste disposal per person fell to its lowest level in a decade in 2025, while th...
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883510_1_20261231121542.jpg&q=75"></div>
+
+Hong Kong disposed of 1.38kg of municipal solid waste per person per day in 2025, down from 1.4kg in 2024. Photo courtesy of Environmental Protection Department
+
+Hong Kong’s daily municipal solid waste disposal per person fell to its lowest level in a decade in 2025, while the recovery rate rose for the fifth year in a row, the Environmental Protection Department said on Thursday. Speaking on RTHK’s Backchat programme, Steve Wong, the department’s acting deputy director for waste reduction, said the proportion of municipal solid waste recovered rose for the fifth year in a row, from 34 percent in 2024 to 35 percent in 2025. The amount of food waste thrown away fell by 5.1 percent, while plastic waste disposal dropped by 3.1 percent. Wong attributed the declines in part to the expansion of community recycling outlets and food waste collection services. He said more than 140 companies had taken part in a government scheme to cut back on packaging. “Approximately 13,000 tons of packaging materials have been reduced in total, which is equivalent to the weight of about 900 double-decker buses,” he said. Wong said the government is also expanding recycling at pick-up points so customers could leave packaging there for collection. Meanwhile, the total amount of construction waste generated in 2025 increased 0.6 percent from 2024 to an average of about 50,826 metric tons per day. The amount sent to landfills rose 3.6 percent year over year, slightly lower than the approximately six percent rise recorded in 2024. He said more than 90 percent of construction waste was recovered, with suitable materials either reused or stored for future projects such as reclamation. Wong also pointed out that Hong Kong’s first waste-to-energy plant, I.PARK1, had treated about 480,000 tonnes of waste since trial operations began in December last year. Wong said the second plant is expected to come on stream in the early 2030s. He estimated that once both plants were fully operational, they could treat a combined 9,000 tonnes of municipal solid waste a day and help the city to meet its goal of ending its reliance on landfills by 2035.
+
+
+---
+### Musk says 'dispute with Anthropic resolved rapidly'
+
+*2026-12-31 12:16*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883497_1_20261231113033.jpg&q=75"></div>
+
+SpaceX engineers reportedly used Anthropic's models to train their own AI system, leading SpaceX to suspend access to Claude. Image: Reuters
+
+Elon Musk said he had briefly cut off access to Anthropic's AI models at SpaceX and Tesla over a dispute involving "tainted data", following a report that his space and artificial intelligence company had covertly used the technology behind Claude to train its Grok system. The New York Times reported on Wednesday that SpaceX engineers had used Anthropic's models to train their own competing AI system, prompting complaints from the startup and leading SpaceX to suspend employee access to Claude. Tesla employees also lost access to Anthropic's technology around the same time, the report said. It added that SpaceX had used Anthropic's models to improve Grok for more than a year, finding new workarounds each time its access was cut off. "The dispute with Anthropic was resolved rapidly in a common sense way and I restored access within a few days," Musk wrote in a post on X on Wednesday. He also said Tesla had signed a long-term agreement to use Anthropic's technology last week and described the relationship between the companies as "very positive". The dispute highlights the complex ties between Musk's companies and Anthropic, which compete in the AI race while also relying on each other as suppliers. SpaceX has a deal worth up to US$120.5 billion to provide Anthropic with cloud-computing capacity through 2029, a key revenue driver for its xAI division, whose models have lagged behind leading systems from Anthropic and OpenAI. Shares of SpaceX fell more than three percent while Anthropic rose about one percent. (Reuters/AFP)
+
+
+---
+### 2027 a pivotal year for Hong Kong: CE
+
+*2026-12-31 12:11*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883505_1_20261231115606.jpg&q=75"></div>
+
+John Lee says Hong Kong will reach new heights with the country’s support. File photo: RTHK
+
+Chief Executive John Lee on Thursday said 2027 holds profound significance for Hong Kong, as it marks the 30th anniversary of the establishment of the SAR and the final year of the current administration. In a New Year message published in the Bauhinia Magazine, Lee said the coming year will be a pivotal one for the advancement of Hong Kong's first five-year plan, ensuring the SAR's alignment with the national 15th Five-Year Plan. Lee expressed three hopes for the new year, including fully and accurately implementing the "One Country, Two Systems" principle and upholding the principle of patriots administering Hong Kong to better coordinate development and security, and ensure the city's stability. He said the government would work with various sectors in the SAR to host events celebrating the SAR's 30th anniversary while stepping up patriotic education. The authorities would also continue to tell good stories of Hong Kong and the nation, he added. Lee also expressed the hope that the city could implement plans set out in the city's first five-year plan, consolidating its traditional advantages while enhancing new drivers for development to better align with national strategies and promote the high-quality development of Hong Kong. In the coming year, the government will translate its medium- to long-term development blueprint into concrete actions to further consolidate and enhance the city's status as an international financial, shipping, and trade centre, as well as a global aviation hub, he said. Hong Kong will also develop an international innovation and technology centre and a hub for global high-end talent, accelerate the construction of the Northern Metropolis and participate in the development of the Greater Bay Area, he added. Lee went on to say that the authorities would unite all sectors of society and continue reforms so that people can benefit from the city's development. He said the SAR, with the nation's support and efforts made by various sectors, will take on new responsibilities and achieve new accomplishments.
+
+
+---
+### Longer hours at crossings to cope with travel rush
+
+*2026-12-31 12:01*
+
+With various large-scale New Year's Eve events planned for the city, authorities said they expect outbound passenge...
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883496_1_20261231120150.jpg&q=75"></div>
+
+The Lo Wu crossing will operate until 3am on Friday. File photo: RTHK
+
+With various large-scale New Year's Eve events planned for the city, authorities said they expect outbound passenger traffic at cross-boundary crossings to peak during 1am to 2am on Friday. Chief Transport Officer (Boundary/Projects) Ian Tsang told an RTHK programme on Thursday that SAR and Guangdong authorities have agreed to extend the opening hours of a number of checkpoints to cater to higher demand. Lo Wu will operate until 3am and Shenzhen Bay will open overnight. Public transport will also make adjustments accordingly. Several MTR lines, for example, will run overnight. Tsang urged revellers to make use of public transport as they usher in the new year. "Members of the public can take the East Rail Line to cross the border at Lo Wu after watching the fireworks or concerts," he said. "Other boundary-control points will step up their cross-boundary services accordingly, which together will hopefully handle the peak travel rush back to the mainland." He also reminded the public to refrain from using illegal cross-boundary hire cars. Eddie Choi, chairman of Hong Kong Non-franchised Bus Association, told the same programme that there will be more pick-up points in Kowloon for cross-boundary coaches, and service would be increased to help facilitate passenger clearance. He hopes to keep the waiting time for coaches under 20 minutes.
+
+
+---
 ### PMI climbs for China's manufacturing sector
 
 *2026-12-31 11:58｜Robert Yeap*
 
 The purchasing managers' index for China's manufacturing sector came in at 49.5 in December, up 0.1 percentage...
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883503_1_20261231114838.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883503_1_20261231114838.jpg&q=75"></div>
 
 China has extended a trade-in subsidy programme through 2027 to encourage household spending. File photo: Reuters
 
@@ -16,7 +80,7 @@ The purchasing managers' index for China's manufacturing sector came in at 49.5 
 
 *2026-12-31 11:41*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883493_1_20261231105927.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883493_1_20261231105927.jpg&q=75"></div>
 
 Authorities say the new Kai Tak Cruise Terminal lease will start on June 1, 2028 and could be extended for another five years subject to performance. File photo: RTHK
 
@@ -28,7 +92,7 @@ Travel industry and legislative representatives have expressed confidence in the
 
 *2026-12-31 11:11｜Edmond Fong*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883495_1_20261231110456.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883495_1_20261231110456.jpg&q=75"></div>
 
 President Xi Jinping says ties between Beijing and Moscow have made "new and important progress". File photo: Xinhua
 
@@ -40,7 +104,7 @@ President Xi Jinping on Thursday exchanged New Year greetings with his Russian c
 
 *2026-12-31 10:36*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883489_2_20261231104015.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883489_2_20261231104015.jpg&q=75"></div>
 
 The Shanghai Composite Index opened slightly lower on Thursday. File photo: RTHK
 
@@ -54,7 +118,7 @@ China Reform Holdings Corp and China Chengtong Holdings Group, two leading state
 
 Los Angeles cancelled its main New Year's Eve celebration, and northern California ski resorts closed their lifts a...
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883488_1_20261231100702.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883488_1_20261231100702.jpg&q=75"></div>
 
 The main New Year's Eve celebration in Los Angeles has been cancelled while the Pasadena Tournament of Roses Parade has been postponed as authorities warned of flooding. Photo: Reuters
 
@@ -66,7 +130,7 @@ Los Angeles cancelled its main New Year's Eve celebration, and northern Californ
 
 *2026-12-31 10:26*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883487_1_20261231100020.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883487_1_20261231100020.jpg&q=75"></div>
 
 Donald Trump is reportedly considering fresh attacks on Iran to force Tehran to return to the negotiating table. File photo: Reuters
 
@@ -78,11 +142,11 @@ US President Donald Trump is considering new military strikes against Iran, two 
 
 *2026-12-31 09:02*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883476_1_20261231084959.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883476_1_20261231084959.jpg&q=75"></div>
 
 Antonio Guterres praised UN staff as he prepares for his final day as UN secretary-general. Photo: Reuters
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883476_2_20261231084959.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883476_2_20261231084959.jpg&q=75"></div>
 
 Antonio Guterres says the UN will stay in good hands as he passes the baton to the interim secretary-general, Catherine Pollard. Photo: Reuters
 
@@ -94,7 +158,7 @@ UN Secretary-General Antonio Guterres bade farewell to UN staff and diplomats in
 
 *2026-12-31 07:34*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883470_1_20261231073454.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883470_1_20261231073454.jpg&q=75"></div>
 
 Lorenzo Musetti earned a US$6m payday by defeating Novak Djokovic to win the Six Kings Slam. Photo: Reuters
 
@@ -106,7 +170,7 @@ Lorenzo Musetti won the Six Kings Slam exhibition tournament in Riyadh on Wednes
 
 *2026-12-31 07:31*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883445_1_20261231004145.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883445_1_20261231004145.jpg&q=75"></div>
 
 Lee launched a campaign in 2014 calling for access to 60,000 adoption records held by the state, private adoption agencies and the Catholic Church. File photo: Reuters
 
@@ -118,11 +182,11 @@ Irish adoption rights activist Philomena Lee has died, Ireland's deputy prime mi
 
 *2026-12-31 07:23*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883469_1_20261231072357.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883469_1_20261231072357.jpg&q=75"></div>
 
 Christos Tzolis scored the winning goal for Arsenal to extend their lead at the top of the Premier League. Photo: Reuters
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883469_2_20261231072357.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883469_2_20261231072357.jpg&q=75"></div>
 
 Manchester United's Bruno Fernandes celebrates scoring their second goal as the club notches their second straight win. Photo: Reuters
 
@@ -134,7 +198,7 @@ Arsenal came from behind to beat Fulham 2-1 and extend their Premier League lead
 
 *2026-12-31 07:12*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883446_1_20261231005350.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883446_1_20261231005350.jpg&q=75"></div>
 
 Ousted Israeli PM Benjamin Netanyahu has reportedly requested an extension of his stay at the official prime minister's residence. File photo: Reuters
 
@@ -146,7 +210,7 @@ Gadi Eisenkot may have ousted Benjamin Netanyahu from office, but he has yet to 
 
 *2026-12-31 07:10*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883450_1_20261231012250.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883450_1_20261231012250.jpg&q=75"></div>
 
 The four-storey building collapsed in Leverkusen, north of Cologne, after a pre-dawn explosion on Monday. Photo: Reuters
 
@@ -158,7 +222,7 @@ German police on Wednesday charged a man suspected of having caused a huge blast
 
 *2026-12-31 07:09*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883451_1_20261231015256.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883451_1_20261231015256.jpg&q=75"></div>
 
 As part of the agreement, Snapchat will cap total use for young users at 90 minutes per day. File photo: Reuters
 
@@ -170,7 +234,7 @@ Snapchat on Wednesday became the latest social media company to strike an agreem
 
 *2026-12-31 07:04*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883455_1_20261231025055.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883455_1_20261231025055.jpg&q=75"></div>
 
 Specialised avalanche rescue teams from the army have been conducting search and rescue operations. Photo: Reuters
 
@@ -182,7 +246,7 @@ At least 25 people have died after a week of the heaviest snowfall in decades in
 
 *2026-12-31 06:57*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883468_1_20261231065726.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883468_1_20261231065726.jpg&q=75"></div>
 
 Moscow and Kiev accused each other of launching deadly strikes in the run-up to the two-day ceasefire. Photo: Reuters
 
@@ -196,7 +260,7 @@ A New Year ceasefire between Russia and Ukraine due to last till the night of Ja
 
 *2026-12-31 06:49*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883465_1_20261231064912.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883465_1_20261231064912.jpg&q=75"></div>
 
 Cuban President Miguel Diaz-Canel said it was "ridiculous" to claim that Cuba's drones posed a threat to the United States. File photo: Reuters
 
@@ -210,7 +274,7 @@ A defiant Cuban President Miguel Diaz-Canel vowed on Wednesday that his country 
 
 *2026-12-31 06:35*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883464_1_20261231063538.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883464_1_20261231063538.jpg&q=75"></div>
 
 Minutes from the US Federal Reserve's December meeting showed policymakers were concerned about broader based inflation. File photo: Reuters
 
@@ -222,7 +286,7 @@ Nearly all US Federal Reserve officials at the central bank's December 8-9 meeti
 
 *2026-12-31 06:27*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883463_1_20261231062700.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883463_1_20261231062700.jpg&q=75"></div>
 
 As uncertainty continues to grow over the AI trade, US Federal Reserve minutes showed officials at the central bank remained worried about inflation. File photo: Reuters
 
@@ -234,7 +298,7 @@ US stocks tumbled on Wednesday, as uncertainty surrounding the durability of the
 
 *2026-12-30 22:44*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883439_1_20261230224401.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883439_1_20261230224401.jpg&q=75"></div>
 
 The prisoners of war being released by Russia were seen on a bus in Belarus. Photo courtesy of Russian Defence Ministry
 
@@ -246,7 +310,7 @@ Russia and Ukraine on Wednesday swapped 350 prisoners of war each, Moscow and Ky
 
 *2026-12-30 21:26*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883434_1_20261230212626.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883434_1_20261230212626.jpg&q=75"></div>
 
 Kering CEO Luca de Meo says customers "must have some kind of illness" to spend so much every year. File photo: AFP
 
@@ -270,7 +334,7 @@ Evening News on TV32 - Dec 30
 
 *2026-12-30 18:44*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883420_1_20261231112838.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883420_1_20261231112838.jpg&q=75"></div>
 
 Taxi fleet Amigo says it has cut ties with the driver and will never hire him again. File photo: RTHK
 
@@ -559,69 +623,3 @@ Democratic People's Republic of Korea (DPRK) leader Kim Jong Un said in his spee
 DPRK leader Kim Jong Un also condemned the US attack on Cuba, calling it the most severe violation of its sovereignty. Photo: KCNA via Reuters
 
 Democratic People's Republic of Korea (DPRK) leader Kim Jong Un said in his speech at the Supreme People's Assembly on Tuesday that he still has "good feelings" towards US President Donald Trump, the state media outlet Korean Central News Agency reported. "If the United States respects our state's present status as stipulated in the Constitution and withdraws its hostile policy toward the DPRK, there is no reason why we cannot get along well with it," he said. "Trump has mentioned our country's possession of nuclear weapons several times and expressed the view that it was a good thing for the United States to maintain good relations with a country that has considerable nuclear capabilities," Kim said. "I also agree that it is not a bad thing for two countries with dangerous and tremendous capabilities to make efforts to avoid confrontation and showdown and for their top leaders to maintain good relations," he said. Trump said earlier this month that a meeting with Kim would be arranged for sometime next year. He had expressed his intention to meet the DPRK leader, but Kim did not attend the Asia-Pacific Economic Cooperation summit in Shenzhen in November. Kim also criticised the United States' bombing in Cuba, according to KCNA. US warplanes bombed a warehouse and shipyard in the port of Havana on Monday. "The United States once again crossed the line in international relations that it should not," he said. "The aggressive and barbaric violation of sovereignty by the United States can never be tolerated on any grounds." "The illegal use of force by the United States against Cuba and all forms of unilateral coercion, including sanctions and blockade, must be withdrawn," he said. The US strikes against Cuba have shown to the international community that a country's sovereignty and security collapse when it does not have power to stand up to tyranny, Kim said. Pyongyang has deployed mobile and underground intercontinental ballistic missile systems in three areas this year, he said, in a move to counter new threats. Two newly formed strategic missile units will be on "combat alert duty" from January to work with the ICBM system, he added. South Korea is the country the DPRK should be most wary of, Kim said. Pyongyang must "thoroughly ignore" Seoul and take an "overwhelming response" against it, he said. South Korea's Unification Ministry was not immediately available for comment. Kim said his country's work to fortify the border with South Korea will reduce risks of potential military clashes between the two Koreas. He said the work is "a legitimate exercise of sovereignty" to permanently remove all possibilities of being engaged with South Korea, calling it "an enemy state." South Korea called on Pyongyang in August to immediately halt the work, saying such activities were increasing tensions on the Korean Peninsula. Kim said a two-day meeting of the South Korea-US Nuclear Consultative Group earlier this month showed the two allies are "the most hostile states" against the DPRK. The two countries reiterated their commitment to the denuclearisation of the DPRK at the meeting, South Korea's Defence Ministry said earlier this month. "I once again make it clear that our possession of nuclear weapons is our core interest that must be defended," Kim said. "Anyone challenging our constitutional status with the rhetoric of 'denuclearisation' will be categorised as an enemy. (Reuters)
-
-
----
-### Wall Street ends lower amid AI worries, rising yields
-
-*2026-12-30 07:04*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883324_1_20261230055341.jpg&q=75"></div>
-
-Investors are questioning whether or not they will ever see a return on the massive amounts of money pumped into the AI trade. File photo: Reuters
-
-US stocks closed lower on Tuesday, as worries over the AI trade weighed on tech megacaps, while a rise in Treasury yields and recent US military strikes in Cuba also held equities in check. Google said a hacker stole copies of code from two of its widely available Gemini AI models in a data breach, sending shares of parent company Alphabet down 1.6 percent as the biggest drag on the Dow. Other megacap stocks also fell, with Nvidia off 1.2 percent and Microsoft closing 0.4 percent lower. Chipmakers also declined, with Micron Technology dropping 4.5 percent and Broadcom falling 1.5 percent to pull down the S&P 500 information technology index by 0.7 percent. "I suspect you're going to see the next couple of days just kind of drift, and then once a new year comes, and the slate is wiped clean again and you get to start over from zero in terms of performance, that's when I think you'll see a little bit more movement," said Ken Polcari, partner and chief market strategist at SlateStone Wealth in Jupiter, Florida. "The hacking stuff is very real, but that's a consequence of the world we live in now, because all these hacks just prove that the technology is not fail-safe." The Dow Jones Industrial Average fell 25.98 points, or 0.1 percent, to 50,455.94, the S&P 500 lost 25.57 points, or 0.3 percent, to 7,393.40 and the Nasdaq Composite lost 154.30 points, or 0.6 percent, to 24,936.33. The latest overhang on the AI trade came after US President Donald Trump said on Sunday he would allow legislation imposing curbs on Chinese access to advanced US technology to become law without his signature. Investors have been questioning whether the AI trade can last, given the debt-funded buildout of AI infrastructure and uncertain returns on the heavy spending, as interest rates rise on expectations of more Fed rate hikes. Yields on US Treasuries climbed on Tuesday, with the yield on the benchmark 10-year Treasury reaching 5.105 percent, its highest level since December 4. Cuba severed diplomatic ties with Washington on Monday after US warplanes bombed military facilities in Havana. However, the absence of military retaliation and Cuba's limited ties to global trade offered some reassurance that the confrontation might remain contained. The majority of the 11 major S&P sectors were lower, but the S&P 500 energy index gained more than 1 percent to help curb declines even as oil prices fell despite fresh attacks on shipping in and near the Strait of Hormuz. With the S&P 500 closing lower for a second straight session, prospects diminished for a "Santa Claus rally," which typically involves the benchmark S&P index gaining over the final five trading sessions of the year and the first two of the new year, according to the Stock Trader's Almanac. The Federal Reserve is due to release minutes from its latest meeting on Wednesday, which investors will assess for clues on the interest rate outlook. The Fed has raised rates twice this year by a quarter point each time. Among individual stocks, IonQ jumped 8.4 percent, as the quantum computing company is scheduled to join the S&P MidCap 400 index before the opening of trading on January 4. (Reuters)
-
-
----
-### Cuba airspace restrictions eased for US airlines
-
-*2026-12-30 06:57*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883330_1_20261230065723.jpg&q=75"></div>
-
-The US Federal Aviation Administration had earlier banned American commercial flights over most of Cuba, but is now scaling back the airspace restrictions. Photo: Reuters
-
-The US Federal Aviation Administration scaled back its ban on US airlines flying over Cuba on Tuesday, allowing flights to resume in parts of the country's airspace following Washington's military strikes a day earlier. In the wake of Monday's early-morning attacks, the FAA and the European Union Aviation Safety Agency (Easa) had asked airlines under their oversight not to fly in the Havana region. The FAA said flights would remain prohibited in part of the Havana flight information region until 2 pm ET on Wednesday, according to a Notice to Airmen. The original restrictions covered a wider area because of safety risks from military activity in Cuba. Easa has separately advised European airlines to avoid Cuban airspace until January 4. Cuba's airspace is regularly used by US pilots flying to Caribbean countries such as Jamaica and to South America, raising concerns that prolonged US action could spill over and delay flights in the tourist-dependent region. According to Jamaica's tourism minister, 92 percent of aviation traffic into Jamaica passes over Cuba. Several carriers, including American Airlines and Southwest, have cancelled flights, adjusted routes or warned of potential delays. American had a Boeing 737 jet stranded on the tarmac of an airport in Cuba, a source familiar with the matter told Reuters. The Boeing 737-800 narrowbody jet with the registration N813NN was scheduled to depart on Monday morning from Santa Clara airport in Cuba to Miami, Florida, but the flight was cancelled, according to flight-tracking service Flightradar24. American declined to comment. Miami International Airport, a major gateway for travel between the US, Latin America and the Caribbean, said on Tuesday that passengers travelling to or from the Caribbean may face flight delays or cancellations. The airport operator said on social media platform X it was monitoring developments in Cuba. American Airlines, which operates 22 to 24 daily flights between Miami and Cuba, said on Monday it would cancel flights to the country through January 1. "While airspace closure remains the broader risk in the event Cuba retaliates, we see the more likely near-term risk as longer routings, higher fuel consumption and potential delays, with broader or prolonged restrictions creating greater risk to aircraft utilisation and connecting schedules," Raymond James analyst Savanthi Syth said. The disruption comes during the peak holiday season when millions of travellers, especially from the US, fly to the region, stoking concerns over the potential hit to the tourism-dependent economies. Shares of cruise operators have also come under pressure following the attacks. Norwegian Cruise Line Holdings closed down 1.6 percent while Carnival Corp ended flat. "Current visibility points to limited earnings impact, though close-in Caribbean bookings could experience temporary softness as Wave Season begins," analysts at Goldman Sachs said. "Wave Season" refers to the cruise industry's peak first-quarter booking period, when demand is particularly sensitive to headlines. The latest interruptions add to an already difficult year for air travel to Cuba. The Trump administration has allowed only relatively small shipments of fuel to reach the island's private sector in a programme aimed at undercutting the Cuban government. (Reuters)
-
-
----
-### US takes heat at UN Security Council over Cuba
-
-*2026-12-30 06:44*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883326_1_20261230064454.jpg&q=75"></div>
-
-China and Russia condemned the US attacks while the UK and France both broke with Washington over its Cuba strikes. Photo: Reuters
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883326_2_20261230064454.jpg&q=75"></div>
-
-China's UN representative Fu Cong said Washington's claim that Cuba was hosting major military and intelligence sites from China and Russia were "utterly groundless". Photo: Reuters
-
-The United States faced broad criticism on Tuesday at an emergency UN Security Council meeting, with China and Russia denouncing Washington's Cuba strikes while Britain and France made a rare break with Washington in refusing to support the attack. Addressing the US envoy and other officials, Cuba's representative to the United Nations accused Washington of seriously endangering regional and international security with its "criminal act." Cuba's Ernesto Soberon Guzman warned that the US attack risks dragging Americans into "another senseless war with incalculable consequences." He urged the Security Council to "prevent further aggression against Cuba" after the US strikes on Monday, lashing out at what he called "cowardly aggression." The Cuban official's remarks followed a chorus of calls to cease further military action against the island, with only Colombia and Argentina backing Washington's position. The emergency gathering was convened in New York after requests by Beijing and Moscow. Cuba also pushed for the meeting following the strikes, which marked the first US military intervention on the island since 1961. Havana denies President Donald Trump's assertion that Cuba poses a direct military threat to the United States, the stated reason for ordering the nighttime attack on Monday. UN Secretary-General Antonio Guterres urged an end to military action in Cuba at the opening of the session, adding that "the force of law must prevail over the law of force" at a time of growing division and dangerous confrontation. China said Beijing supported Cuba's right to defend its national sovereignty. "We urge the US to heed the calls of the international community that are loud and clear: immediately cease its military operations against Cuba, avoid further escalation of tensions, and return to the right path of dialogue and cooperation," said China's UN representative Fu Cong. "Any attempt to substitute brute might for justice and to harm the legitimate rights and interests of other countries to serve one's selfish ends will be met with pushback from the international community, uniting as one," he added. Russia's representative Vasily Nebenzya accused Washington of regarding Latin America "as its own backyard" and imposing "neo-colonial" rules on sovereign states. France's envoy to the UN invoked the criticism by French President Emmanuel Macron, saying Macron "deplored the US's military action against Cuba, which was undertaken in violation of international law." The United Kingdom's Ambassador to the UN Sarah MacIntosh, said: "we have not seen the evidence that would justify, in international law, the military action taken on 28 December, and consequently cannot support it." "Cuba's issues are not going to be solved militarily," added MacIntosh. She said the Britain backs a way forward "based on diplomacy and dialogue" with regional partners, Washington and the Cuban government, one that "relieves the suffering of the Cuban people" and "does not increase the risk of conflict." Meanwhile Brazil's representative charged that the US grounds for military action "strikes us, to say the least, as fiction." But Argentina's UN ambassador Francisco Fabian Tropepi targeted Cuba's government over its restriction of civil and political freedoms, saying it "hounds those with dissenting views" and adding that citizens should be able to choose who governs them. US Ambassador to the UN Mike Waltz mounted a fiery response to the criticism, insisting that Trump had struck Cuba to protect the US homeland. Waltz, who is Trump's incoming White House press secretary, doubled down on Washington's justification that the raid responded to a "military threat." He charged that Cuba was stockpiling dangerous weapons that threaten shipping lanes, saying that Trump "did his duty." "He acted to protect the American homeland from a growing offensive military threat just 90 miles off of my home state of Florida," Waltz added. He also said Cuba was hosting major military and intelligence sites from China and Russia, which Fu later called an "utterly groundless" claim. Waltz accused Cuba's government of amassing drones and other devices, saying they were not for self-defence as he held up images that he presented as evidence. He said that Cuba was gathering dangerous technology while being "aided by the same Iranian regime that has armed the Houthis" in Yemen, referring to the armed group that controls large parts of the Middle East nation and that has attacked other targets and shipping in the region. Trump "will not allow a tottering, destabilising, failed state of the Cuban regime to become the Houthis of the Caribbean," he said. He added that it was Trump's "responsibility to stop it before it affects global commerce." (Agencies)
-
-
----
-### UK can't support US strike on Cuba: Burnham
-
-*2026-12-29 22:26*
-
-Britain cannot support the United States' strike on Cuba because it has not seen any evidence that would have justi...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883301_1_20261229221240.jpg&q=75"></div>
-
-Andy Burnham says the focus is on "de-escalation and diplomacy" after the strike on Cuba. File photo: Reuters
-
-Britain cannot support the United States' strike on Cuba because it has not seen any evidence that would have justified the military action, Prime Minister Andy Burnham said on Tuesday. His comments stopped short of those of French President Emmanuel Macron, who on Monday condemned the strikes as a violation of international law. "We haven't seen evidence to justify US action in Cuba and can't support it," Burnham posted on X. "We are focusing on de-escalation and diplomacy and are in touch with the US and partners." Earlier, Foreign Secretary Ed Miliband declined to say if the US strike was a breach of international law, stating only that Britain had seen no evidence to justify the action. US President Donald Trump said Monday's strike targeted Cuba's drone and missile programme, which he said could directly threaten the United States. Britain's position echoes its stance at the start of the US-Israeli war with Iran in February, when then-prime minister Keir Starmer initially blocked US planes from using British bases for the attacks. It later allowed their use for strikes on Iranian missile sites. Trump at the time told the Sun newspaper that the relationship with Britain was "obviously not what it was". Miliband said Britain had not been informed in advance of the US strike on Cuba but that the "very close" UK-US relationship endured. A spokeswoman for Burnham said the foreign ministry had received only two calls for support from British holidaymakers in Cuba. (Reuters)
-
-
----
-### DH probes Matilda hospital data breach
-
-*2026-12-29 21:40*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883298_1_20261229211705.jpg&q=75"></div>
-
-Personal data on the hospital's website was accessed without authorisation on Sunday. Photo courtesy of Matilda International Hospital's website
-
-The Department of Health on Tuesday said Matilda International Hospital has reported unauthorised access to some of its patients' personal data on its website. An investigation conducted by the private hospital on Mount Kellett Road showed the incident occurred on Sunday, with affected data covering patients' names, identity card numbers and phone numbers. The hospital said it had notified affected patients, as well as relevant law enforcement and regulatory authorities. The department said it is highly concerned and has launched an investigation, while asking the hospital to submit a detailed report within four weeks. It will also assess whether the hospital has contravened the Private Healthcare Facilities Ordinance or the Code of Practice for Private Hospitals and take actions if necessary. The department called on all private healthcare facilities to enhance their information security to protect patients' privacy.

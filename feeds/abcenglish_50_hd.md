@@ -1,6 +1,36 @@
-### Shepparton's push to immortalise hometown hero Jarman Impey
+### Man arrested over alleged tomahawk attack in Alice Springs
 
-*2026-12-31 03:52｜Tyrone Dalton*
+*2026-12-31 04:41*
+
+A 28-year-old man is arrested after allegedly throwing a tomahawk at police officers.
+
+標籤：Crime、Police
+
+
+---
+### Salmon company Tassal to start using antibiotic florfenicol in Tasmania
+
+*2026-12-31 04:40｜Jano Gibson*
+
+Salmon company Tassal has announced plans to start using the antibiotic florfenicol, triggering concerns from critics about the impact on public waterways and wild fisheries in Tasmania.
+
+標籤：Fishing and Aquaculture Industry、Agriculture
+
+
+---
+### Melbourne to Hobart yacht race decided by just 59 seconds
+
+*2026-12-31 04:08*
+
+Godzilla's giant effort has fallen just short in the Melbourne to Hobart yacht race.
+
+標籤：Sailing、Sport
+
+
+---
+### Jarman Impey had planned to bring son on Country, Yorta Yorta elder says
+
+*2026-12-31 03:52｜Tyrone Dalton and Warwick Long*
 
 As a professional AFL player, Jarman Impey would regularly travel home to Shepparton and run football clinics for children and visit family.
 
@@ -10,7 +40,7 @@ As a professional AFL player, Jarman Impey would regularly travel home to Sheppa
 ---
 ### BCI Origami crew presented with Sydney Hobart trophy after 'race for everyone'
 
-*2026-12-31 03:39*
+*2026-12-31 03:39｜Ashleigh Barraclough*
 
 The crew of New Caledonian yacht BCI Origami has been presented with the trophy for Overall Honours. Meanwhile in the Melbourne to Hobart Yacht Race, Line Honours winner Cadibarra has also been named Overall winner.
 
@@ -213,33 +243,3 @@ Chinese star Han Xu's return to Western Australia ends in heartache after the Pe
 New Zealand captain Tom Latham says he is confident his side can secure a Test series victory over Australia in Sydney.
 
 標籤：Cricket、Sport
-
-
----
-### Stunning pictures reveal a year of triumph and tragedy in Western Australia
-
-*2026-12-30 21:15｜Gian De Poloni and Jemillah Dawson*
-
-Through the lenses of ABC reporters and readers, these are the images that tell the stories of the year that was in Perth and Western Australia.
-
-標籤：Human Interest、Photography
-
-
----
-### Beware lethal danger of Tasmanian poppy, new campaign warns
-
-*2026-12-30 21:09*
-
-People are being warned that the "human body cannot process the chemicals in the Tasmanian poppy", as part of a joint government and industry safety campaign.
-
-標籤：Drug Education、Poisoning、Agricultural Crops
-
-
----
-### '$450 for a box of groceries': Remote communities face cost-of-living stress
-
-*2026-12-30 21:07｜Jane Bardon*
-
-A federal government grocery subsidy scheme has made some items more affordable in remote NT communities, but residents struggling to afford food say it needs to include more items and greater discounts.
-
-標籤：Cost of Living、Indigenous Australians、Rural and Remote Communities

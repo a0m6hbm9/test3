@@ -1,10 +1,74 @@
+### 20 evacuated as Fanling warehouse catches fire
+
+*2026-12-31 12:32*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883504_1_20261231115014.jpg&q=75"></div>
+
+The building owner told police that no one was inside when the fire started. File photo: RTHK
+
+A fire broke out at a warehouse in Fanling on Thursday morning, prompting police to evacuate about 20 people from the surrounding area. Officers were alerted at around 11am to the building blaze in Kwan Tei North Village. The building owner told officers that no one was inside when the fire started. Preliminary findings suggest the blaze was caused by a short circuit. Photos shared online showed black smoke billowing from the building. According to the Fire Services Department, the building measures roughly 25 metres by 25 metres. Firefighters are battling the blaze with one hose line and a breathing apparatus team. People affected by the smoke are urged to close their doors and windows and remain calm.
+
+
+---
+### Per capita waste disposal hits 10-year low
+
+*2026-12-31 12:23*
+
+Hong Kong’s daily municipal solid waste disposal per person fell to its lowest level in a decade in 2025, while th...
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883510_1_20261231121542.jpg&q=75"></div>
+
+Hong Kong disposed of 1.38kg of municipal solid waste per person per day in 2025, down from 1.4kg in 2024. Photo courtesy of Environmental Protection Department
+
+Hong Kong’s daily municipal solid waste disposal per person fell to its lowest level in a decade in 2025, while the recovery rate rose for the fifth year in a row, the Environmental Protection Department said on Thursday. Speaking on RTHK’s Backchat programme, Steve Wong, the department’s acting deputy director for waste reduction, said the proportion of municipal solid waste recovered rose for the fifth year in a row, from 34 percent in 2024 to 35 percent in 2025. The amount of food waste thrown away fell by 5.1 percent, while plastic waste disposal dropped by 3.1 percent. Wong attributed the declines in part to the expansion of community recycling outlets and food waste collection services. He said more than 140 companies had taken part in a government scheme to cut back on packaging. “Approximately 13,000 tons of packaging materials have been reduced in total, which is equivalent to the weight of about 900 double-decker buses,” he said. Wong said the government is also expanding recycling at pick-up points so customers could leave packaging there for collection. Meanwhile, the total amount of construction waste generated in 2025 increased 0.6 percent from 2024 to an average of about 50,826 metric tons per day. The amount sent to landfills rose 3.6 percent year over year, slightly lower than the approximately six percent rise recorded in 2024. He said more than 90 percent of construction waste was recovered, with suitable materials either reused or stored for future projects such as reclamation. Wong also pointed out that Hong Kong’s first waste-to-energy plant, I.PARK1, had treated about 480,000 tonnes of waste since trial operations began in December last year. Wong said the second plant is expected to come on stream in the early 2030s. He estimated that once both plants were fully operational, they could treat a combined 9,000 tonnes of municipal solid waste a day and help the city to meet its goal of ending its reliance on landfills by 2035.
+
+
+---
+### Musk says 'dispute with Anthropic resolved rapidly'
+
+*2026-12-31 12:16*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883497_1_20261231113033.jpg&q=75"></div>
+
+SpaceX engineers reportedly used Anthropic's models to train their own AI system, leading SpaceX to suspend access to Claude. Image: Reuters
+
+Elon Musk said he had briefly cut off access to Anthropic's AI models at SpaceX and Tesla over a dispute involving "tainted data", following a report that his space and artificial intelligence company had covertly used the technology behind Claude to train its Grok system. The New York Times reported on Wednesday that SpaceX engineers had used Anthropic's models to train their own competing AI system, prompting complaints from the startup and leading SpaceX to suspend employee access to Claude. Tesla employees also lost access to Anthropic's technology around the same time, the report said. It added that SpaceX had used Anthropic's models to improve Grok for more than a year, finding new workarounds each time its access was cut off. "The dispute with Anthropic was resolved rapidly in a common sense way and I restored access within a few days," Musk wrote in a post on X on Wednesday. He also said Tesla had signed a long-term agreement to use Anthropic's technology last week and described the relationship between the companies as "very positive". The dispute highlights the complex ties between Musk's companies and Anthropic, which compete in the AI race while also relying on each other as suppliers. SpaceX has a deal worth up to US$120.5 billion to provide Anthropic with cloud-computing capacity through 2029, a key revenue driver for its xAI division, whose models have lagged behind leading systems from Anthropic and OpenAI. Shares of SpaceX fell more than three percent while Anthropic rose about one percent. (Reuters/AFP)
+
+
+---
+### 2027 a pivotal year for Hong Kong: CE
+
+*2026-12-31 12:11*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883505_1_20261231115606.jpg&q=75"></div>
+
+John Lee says Hong Kong will reach new heights with the country’s support. File photo: RTHK
+
+Chief Executive John Lee on Thursday said 2027 holds profound significance for Hong Kong, as it marks the 30th anniversary of the establishment of the SAR and the final year of the current administration. In a New Year message published in the Bauhinia Magazine, Lee said the coming year will be a pivotal one for the advancement of Hong Kong's first five-year plan, ensuring the SAR's alignment with the national 15th Five-Year Plan. Lee expressed three hopes for the new year, including fully and accurately implementing the "One Country, Two Systems" principle and upholding the principle of patriots administering Hong Kong to better coordinate development and security, and ensure the city's stability. He said the government would work with various sectors in the SAR to host events celebrating the SAR's 30th anniversary while stepping up patriotic education. The authorities would also continue to tell good stories of Hong Kong and the nation, he added. Lee also expressed the hope that the city could implement plans set out in the city's first five-year plan, consolidating its traditional advantages while enhancing new drivers for development to better align with national strategies and promote the high-quality development of Hong Kong. In the coming year, the government will translate its medium- to long-term development blueprint into concrete actions to further consolidate and enhance the city's status as an international financial, shipping, and trade centre, as well as a global aviation hub, he said. Hong Kong will also develop an international innovation and technology centre and a hub for global high-end talent, accelerate the construction of the Northern Metropolis and participate in the development of the Greater Bay Area, he added. Lee went on to say that the authorities would unite all sectors of society and continue reforms so that people can benefit from the city's development. He said the SAR, with the nation's support and efforts made by various sectors, will take on new responsibilities and achieve new accomplishments.
+
+
+---
+### Longer hours at crossings to cope with travel rush
+
+*2026-12-31 12:01*
+
+With various large-scale New Year's Eve events planned for the city, authorities said they expect outbound passenge...
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883496_1_20261231120150.jpg&q=75"></div>
+
+The Lo Wu crossing will operate until 3am on Friday. File photo: RTHK
+
+With various large-scale New Year's Eve events planned for the city, authorities said they expect outbound passenger traffic at cross-boundary crossings to peak during 1am to 2am on Friday. Chief Transport Officer (Boundary/Projects) Ian Tsang told an RTHK programme on Thursday that SAR and Guangdong authorities have agreed to extend the opening hours of a number of checkpoints to cater to higher demand. Lo Wu will operate until 3am and Shenzhen Bay will open overnight. Public transport will also make adjustments accordingly. Several MTR lines, for example, will run overnight. Tsang urged revellers to make use of public transport as they usher in the new year. "Members of the public can take the East Rail Line to cross the border at Lo Wu after watching the fireworks or concerts," he said. "Other boundary-control points will step up their cross-boundary services accordingly, which together will hopefully handle the peak travel rush back to the mainland." He also reminded the public to refrain from using illegal cross-boundary hire cars. Eddie Choi, chairman of Hong Kong Non-franchised Bus Association, told the same programme that there will be more pick-up points in Kowloon for cross-boundary coaches, and service would be increased to help facilitate passenger clearance. He hopes to keep the waiting time for coaches under 20 minutes.
+
+
+---
 ### PMI climbs for China's manufacturing sector
 
 *2026-12-31 11:58｜Robert Yeap*
 
 The purchasing managers' index for China's manufacturing sector came in at 49.5 in December, up 0.1 percentage...
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883503_1_20261231114838.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883503_1_20261231114838.jpg&q=75"></div>
 
 China has extended a trade-in subsidy programme through 2027 to encourage household spending. File photo: Reuters
 
@@ -16,7 +80,7 @@ The purchasing managers' index for China's manufacturing sector came in at 49.5 
 
 *2026-12-31 11:41*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883493_1_20261231105927.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883493_1_20261231105927.jpg&q=75"></div>
 
 Authorities say the new Kai Tak Cruise Terminal lease will start on June 1, 2028 and could be extended for another five years subject to performance. File photo: RTHK
 
@@ -28,7 +92,7 @@ Travel industry and legislative representatives have expressed confidence in the
 
 *2026-12-31 11:11｜Edmond Fong*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883495_1_20261231110456.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883495_1_20261231110456.jpg&q=75"></div>
 
 President Xi Jinping says ties between Beijing and Moscow have made "new and important progress". File photo: Xinhua
 
@@ -40,7 +104,7 @@ President Xi Jinping on Thursday exchanged New Year greetings with his Russian c
 
 *2026-12-31 10:36*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883489_2_20261231104015.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883489_2_20261231104015.jpg&q=75"></div>
 
 The Shanghai Composite Index opened slightly lower on Thursday. File photo: RTHK
 
@@ -54,7 +118,7 @@ China Reform Holdings Corp and China Chengtong Holdings Group, two leading state
 
 Los Angeles cancelled its main New Year's Eve celebration, and northern California ski resorts closed their lifts a...
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883488_1_20261231100702.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883488_1_20261231100702.jpg&q=75"></div>
 
 The main New Year's Eve celebration in Los Angeles has been cancelled while the Pasadena Tournament of Roses Parade has been postponed as authorities warned of flooding. Photo: Reuters
 
@@ -66,7 +130,7 @@ Los Angeles cancelled its main New Year's Eve celebration, and northern Californ
 
 *2026-12-31 10:26*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883487_1_20261231100020.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883487_1_20261231100020.jpg&q=75"></div>
 
 Donald Trump is reportedly considering fresh attacks on Iran to force Tehran to return to the negotiating table. File photo: Reuters
 
@@ -78,11 +142,11 @@ US President Donald Trump is considering new military strikes against Iran, two 
 
 *2026-12-31 09:02*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883476_1_20261231084959.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883476_1_20261231084959.jpg&q=75"></div>
 
 Antonio Guterres praised UN staff as he prepares for his final day as UN secretary-general. Photo: Reuters
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883476_2_20261231084959.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883476_2_20261231084959.jpg&q=75"></div>
 
 Antonio Guterres says the UN will stay in good hands as he passes the baton to the interim secretary-general, Catherine Pollard. Photo: Reuters
 
@@ -94,7 +158,7 @@ UN Secretary-General Antonio Guterres bade farewell to UN staff and diplomats in
 
 *2026-12-31 07:34*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883470_1_20261231073454.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883470_1_20261231073454.jpg&q=75"></div>
 
 Lorenzo Musetti earned a US$6m payday by defeating Novak Djokovic to win the Six Kings Slam. Photo: Reuters
 
@@ -106,7 +170,7 @@ Lorenzo Musetti won the Six Kings Slam exhibition tournament in Riyadh on Wednes
 
 *2026-12-31 07:31*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883445_1_20261231004145.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883445_1_20261231004145.jpg&q=75"></div>
 
 Lee launched a campaign in 2014 calling for access to 60,000 adoption records held by the state, private adoption agencies and the Catholic Church. File photo: Reuters
 
@@ -118,11 +182,11 @@ Irish adoption rights activist Philomena Lee has died, Ireland's deputy prime mi
 
 *2026-12-31 07:23*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883469_1_20261231072357.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883469_1_20261231072357.jpg&q=75"></div>
 
 Christos Tzolis scored the winning goal for Arsenal to extend their lead at the top of the Premier League. Photo: Reuters
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883469_2_20261231072357.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883469_2_20261231072357.jpg&q=75"></div>
 
 Manchester United's Bruno Fernandes celebrates scoring their second goal as the club notches their second straight win. Photo: Reuters
 
@@ -134,7 +198,7 @@ Arsenal came from behind to beat Fulham 2-1 and extend their Premier League lead
 
 *2026-12-31 07:12*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883446_1_20261231005350.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883446_1_20261231005350.jpg&q=75"></div>
 
 Ousted Israeli PM Benjamin Netanyahu has reportedly requested an extension of his stay at the official prime minister's residence. File photo: Reuters
 
@@ -146,7 +210,7 @@ Gadi Eisenkot may have ousted Benjamin Netanyahu from office, but he has yet to 
 
 *2026-12-31 07:10*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883450_1_20261231012250.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883450_1_20261231012250.jpg&q=75"></div>
 
 The four-storey building collapsed in Leverkusen, north of Cologne, after a pre-dawn explosion on Monday. Photo: Reuters
 
@@ -158,7 +222,7 @@ German police on Wednesday charged a man suspected of having caused a huge blast
 
 *2026-12-31 07:09*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883451_1_20261231015256.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883451_1_20261231015256.jpg&q=75"></div>
 
 As part of the agreement, Snapchat will cap total use for young users at 90 minutes per day. File photo: Reuters
 
@@ -170,7 +234,7 @@ Snapchat on Wednesday became the latest social media company to strike an agreem
 
 *2026-12-31 07:04*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883455_1_20261231025055.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883455_1_20261231025055.jpg&q=75"></div>
 
 Specialised avalanche rescue teams from the army have been conducting search and rescue operations. Photo: Reuters
 
@@ -182,7 +246,7 @@ At least 25 people have died after a week of the heaviest snowfall in decades in
 
 *2026-12-31 06:57*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883468_1_20261231065726.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883468_1_20261231065726.jpg&q=75"></div>
 
 Moscow and Kiev accused each other of launching deadly strikes in the run-up to the two-day ceasefire. Photo: Reuters
 
@@ -196,7 +260,7 @@ A New Year ceasefire between Russia and Ukraine due to last till the night of Ja
 
 *2026-12-31 06:49*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883465_1_20261231064912.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883465_1_20261231064912.jpg&q=75"></div>
 
 Cuban President Miguel Diaz-Canel said it was "ridiculous" to claim that Cuba's drones posed a threat to the United States. File photo: Reuters
 
@@ -210,7 +274,7 @@ A defiant Cuban President Miguel Diaz-Canel vowed on Wednesday that his country 
 
 *2026-12-31 06:35*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883464_1_20261231063538.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883464_1_20261231063538.jpg&q=75"></div>
 
 Minutes from the US Federal Reserve's December meeting showed policymakers were concerned about broader based inflation. File photo: Reuters
 
@@ -222,7 +286,7 @@ Nearly all US Federal Reserve officials at the central bank's December 8-9 meeti
 
 *2026-12-31 06:27*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883463_1_20261231062700.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883463_1_20261231062700.jpg&q=75"></div>
 
 As uncertainty continues to grow over the AI trade, US Federal Reserve minutes showed officials at the central bank remained worried about inflation. File photo: Reuters
 
@@ -234,7 +298,7 @@ US stocks tumbled on Wednesday, as uncertainty surrounding the durability of the
 
 *2026-12-30 22:44*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883439_1_20261230224401.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883439_1_20261230224401.jpg&q=75"></div>
 
 The prisoners of war being released by Russia were seen on a bus in Belarus. Photo courtesy of Russian Defence Ministry
 
@@ -246,7 +310,7 @@ Russia and Ukraine on Wednesday swapped 350 prisoners of war each, Moscow and Ky
 
 *2026-12-30 21:26*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883434_1_20261230212626.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883434_1_20261230212626.jpg&q=75"></div>
 
 Kering CEO Luca de Meo says customers "must have some kind of illness" to spend so much every year. File photo: AFP
 
@@ -270,7 +334,7 @@ Evening News on TV32 - Dec 30
 
 *2026-12-30 18:44*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883420_1_20261231112838.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883420_1_20261231112838.jpg&q=75"></div>
 
 Taxi fleet Amigo says it has cut ties with the driver and will never hire him again. File photo: RTHK
 
@@ -1191,57 +1255,3 @@ A draft amendment to the Price Law was submitted on Monday to the 26th session o
 A family of five heading to Hokkaido have prepared down jackets and snow boots for their trip. Photo: RTHK
 
 Hong Kong travellers heading to Japan to celebrate the new year have said they are ready to embrace wintery conditions, as the popular tourist destination is blasted by a cold front. Some holidaymakers departed from Hong Kong International Airport on Monday despite the prospect of sub-zero temperatures, heavy snow and travel disruptions as the northern and western regions of Japan are being hit by the strongest cold wave of this winter. A man said his family of five will spend about a week in Hokkaido. “Our itinerary isn’t set in stone – we plan to adjust it once we are there according to the weather,” he said. “We may put off skiing and other snow activities, and mainly stay indoors, such as going to shopping malls and eating. “We’ve booked a car in advance so we don’t have to rely on public transport.” The man added his family prepared down jackets and snow boots and that he has heard the weather is improving in Japan. He stressed that the trip would go on because he did not want to disappoint their children. Another traveller, a woman who was travelling to Hokkaido for a solo ski trip, set off in a long down jacket and boots. She said no changes will be made to her itinerary, since the weather there was improving. Meanwhile, a man said his family would celebrate the New Year in the city of Osaka. He said the family had made full preparations, including bringing along heat packs.
-
-
----
-### Road closures set for New Year's Eve fireworks
-
-*2026-12-28 12:47*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883085_1_20261228124722.jpg&q=75"></div>
-
-Police urge members of the public to use public transportation on New Year's Eve. Photo: RTHK
-
-Parts of Hong Kong Island and Kowloon will be closed to traffic on New Year's Eve ahead of the SAR's largest-ever countdown fireworks, police said on Monday. Road closures on Hong Kong Island will begin near Lan Kwai Fong at 2pm. They will be extended to Wan Chai starting from 7pm, and North Point from 10.45pm. There could be more closures around Central depending on how busy it gets, the force added. In Kowloon, road closures will be implemented in four phases starting at 6pm, covering central Tsim Sha Tsui, Tsim Sha Tsui East and West Kowloon Cultural District. The Star Ferry Public Transport Interchange and Tsim Sha Tsui East (Mody Road) Public Transport Interchange will also be closed. Police urged residents to use public transportation as much as possible. Service at cross-border points will also be extended on New Year's Eve. The Lo Wu Control Point will operate until 3am, while Shenzhen Bay port will run overnight.
-
-
----
-### Hasina headed for Bangladesh crossing as bombs go off
-
-*2026-12-28 12:01*
-
-Bangladesh's ousted prime minister Sheikh Hasina landed in India's Kolkata on Monday and headed towards the bo...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883077_2_20261228135405.jpg&q=75"></div>
-
-Sheikh Hasina waves as she arrives at the Petrapole land port border crossing with Bangladesh. Photo: Reuters
-
-Bangladesh's ousted prime minister Sheikh Hasina landed in India's Kolkata on Monday and headed towards the border in a bid to return home after more than two years in exile, even as anti-Hasina protesters detonated crude bombs on the Bangladeshi side. The 79-year-old, who fled to India in August 2024 after a deadly student-led uprising toppled her government, plans to return via Benapole Land Port despite facing a death sentence in her home country. Hundreds of supporters of Hasina's banned Awami League party, many exiled since 2024, gathered before dawn in Kolkata, about 90km from the border, and set off in a convoy of more than a dozen vehicles towards the crossing. Government supporters protesting Hasina's return detonated three crude bombs on the Bangladeshi side of the border, according to a witness. The current Tarique Rahman-led Bangladesh government has called for India to formally extradite her and says she faces arrest if she enters the country. Rahman has called for an urgent meeting with other political parties in Dhaka ahead of Hasina's return, the prime minister's office said. Naziul Khan, 33, an Awami League member, flew in from Australia late on Sunday to join the gathering. "Our leader is facing capital punishment but still willing to go. There is no reason she should not be allowed to go," Khan said. Senior Awami League leader Hasan Mahmud said Hasina had left New Delhi and reached West Bengal, and was on her way to the border. Hasina dominated Bangladeshi politics for decades, serving as prime minister for about 20 years and her planned return threatens to fuel fresh unrest in Bangladesh, a country of 175 million people still grappling with political divisions and violence following her ouster. Since Hasina announced plans to return to Bangladesh, Awami League supporters have clashed with security forces in several parts of the country, resulting in nearly one dozen deaths. In the latest violence, a police sub-inspector was shot dead on Sunday during clashes with Awami League activists in the border district of Jashore. Bangladesh Railway has cancelled 27 train services across the country until the end of the month, citing security concerns. Indian and Bangladeshi authorities have tightened security along the border. Security personnel patrolled the Indian border town of Petrapole, where shops were ordered to close. Crossings at the Petrapole-Benapole border have been suspended for two days. (Reuters)
-
-
----
-### 'Po Pin Chau no-show ban showing desired effect'
-
-*2026-12-28 11:58*
-
-A country parks officer said on Monday there were "significantly" fewer no-shows for reserved slots to hike along Sai Kung's Po Pin Chau trail, after rules were changed to ban these people from making further reservations for six months. It was the first sign that the Agriculture, Fisheries and Conservation Department's new mechanism to prevent people from hoarding the free slots was having the desired impact. A senior country parks officer of ranger services Aidia Chan told RTHK that the situation at Po Pin Chau was smooth after the arrangement took effect on Friday. She said the trail recorded an average of 1,400 daily visits from Friday to Sunday, with Sunday being the busiest day with 1,570 hikers turning up. "We have seen a significant drop in no-show figures," Chan said. "In the first phase of the reservation arrangement, the no-show rate was around 50 to 60 percent. "But over the past three days, the rate has clearly fallen to around 30 to 40 percent." Chan said authorities would continue to monitor the situation, adding that some people might not have shown up over the past weekend because of the cold weather. However, she said that people who decide not to visit the trail due to weather concerns would not be subject to the ban. The department attaches great importance to visitors' safety, Chan added, noting that officers would also be on site to remind visitors to be aware of weather conditions. Chan stressed the six-month ban was only levied to have a deterrent effect to prevent people from not showing up for no obvious reason. Looking ahead, she said reservations for New Year's Day and a day after that were full, she added. Meanwhile, New Territories South East lawmaker Christine Fong said the authorities could consider charging a booking fee of HK$100 to further prevent no-shows.
-
-
----
-### Three unis to be eligible under top-talent scheme
-
-*2026-12-28 11:25*
-
-Three universities will be added to the aggregate list of eligible institutions under the Top Talent Pass Scheme (TTPS), while six are to be removed, as the government announced updates on Monday to reflect changes in university rankings. The new list takes effect on January 1, 2027. Xiamen University, University College Dublin and Pratt Institute are the newly added institutions. Six others will be removed from the list: Nagoya University, University of Montreal, Technical University of Denmark, University of California, Santa Cruz, Dartmouth College and Hotelschool The Hague. From January 1, 2027, bachelor's degree graduates of these six institutions will no longer be eligible to apply under two of the three categories of the TTPS. The government said the removals reflect changes in the relevant 2026 university rankings. The number of eligible universities and institutions on the updated list will be 197, down from the current 200. The TTPS aims to attract high-earning professionals and graduates from top global universities. At present, the aggregate list comprises the top 100 universities or institutions in four world university rankings, the government said. They are the Times Higher Education World University Rankings, the Quacquarelli Symonds (QS) World University Rankings, the US News and World Report's Best Global Universities Rankings and the ShanghaiRanking's Academic Ranking of World Universities.
-
-
----
-### HK slips as Trump makes his stance known on chip curbs
-
-*2026-12-28 11:10*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883064_2_20261228111053.jpg&q=75"></div>
-
-The Hang Seng Index started 43 points, or 0.19 percent, lower at 22,653 in Hong Kong on Monday. File photo: RTHK
-
-Asian stocks made a tentative start to the final week of the year on Monday as investor sentiment remained fragile after US President Donald Trump said he would allow a bill meant to curb China's access to advanced AI chips to become law but without his signature. In Hong Kong, the Hang Seng Index started trading for the day 43 points, or 0.19 percent, lower at 22,653, and its losses deepened to put the benchmark 210 points down at one stage in early trading. The tech index was 13 points, or 0.37 percent, down at 3,608 while the China Enterprises Index slipped 16 points, or 0.21 percent, to 7,732. Across the border, the Shanghai Composite Index opened down nine points or 0.26 percent, at 3,548. The Shenzhen Component Index was 47 points or 0.46 percent, lower at 10,262 while the ChiNext Index fell 12 points or 0.56 percent, to 2,177. The opening losses came after Trump had, in a post on his Truth Social network, called the export-control legislation an unnecessary measure that would harm ties with China and reduce Chinese dependence on US technology. "I will allow this misguided legislation to move forward, but will not sign it, because it is so bad and dangerous for our country, and its national security," he said. Tech stocks have been hammered in the past few weeks as the bill, which passed Congress last week with no opposition, raise the prospect of tit-for-tat measures with China just as the two countries agreed a six-month extension of their tariff-capping Busan trade agreement. After Trump initially indicated he would sign the bill, China reacted sharply, vowing "resolute countermeasures". In Tokyo, the Nikkei started 143 points, or 0.24 percent, lower at 60,102 and was 248 points down at one stage before noon on losses for the tech counters. In Seoul, the Kospi fell 73 points, or 1.4 percent, to 5,173 and was 65 points lower at one stage before lunch. "The market has taken this [legislation] as a full step up in China chip curbs and a major policy bottleneck for chipmakers," said Anna Wu, founder of Floodlines Research. "The bill is a lump of coal in the stocking of wishful thinkers who hope to bring the AI trade back with no lag." The developments have added to further doubts about the AI trade, which has been volatile for weeks as the market has questioned the amounts invested in AI and whether the stocks' valuations are justified. Investor focus during the holiday-shortened week will be on Wednesday's minutes covering the Federal Reserve's latest meeting, when the US central bank raised rates and suggested more hikes in 2027. Investors will examine the minutes for hints about the US central bank's plans for further interest rate hikes next year. The Fed is seeking to bring down inflation that has persistently run above its two percent annual target. Traders are pricing in at least two more hikes next year. (Agencies)

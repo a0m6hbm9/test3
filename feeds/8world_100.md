@@ -1,3 +1,167 @@
+### 印尼东爪哇南部海域发生6.8级地震 多地有感
+
+*2026-12-31 12:34｜8world*
+
+印度尼西亚东爪哇南部海域发生6.8级浅层地震，多个地区有强烈震感。《安塔拉通讯社》报道，印尼气象、气候和地球物理局表示，地震发生在当地时间今天（31日）早上9点16分，震中位于东爪哇特伦加莱（Trenggalek）东南方大约178公里处，震源深度为10公里。当局表示，地震不会引发海啸。东爪哇的特伦加莱、图隆阿贡、玛琅等地区都有明显震感，一些民众跑到户外避险。除了东爪哇，峇厘岛多个地区，包括登巴萨和库塔，也感受到震动。目前还无法确认地震造成的损失。地方救灾机构正在密切监测情况。当局吁请民众保持镇定，并严防可能出现的余震。
+
+摘要：印度尼西亚东爪哇南部海域31日早上发生6.8级浅层地震，震源深度10公里。
+
+东爪哇多地和峇厘岛部分地区有震感，一些民众跑到户外避险。
+
+当局表示地震不会引发海啸，损失仍待确认，并提醒民众防范余震。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/19/istock-2172629295.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+
+印度尼西亚东爪哇南部海域发生6.8级浅层地震，多个地区有强烈震感。
+
+《安塔拉通讯社》报道，印尼气象、气候和地球物理局表示，地震发生在当地时间今天（31日）早上9点16分，震中位于东爪哇特伦加莱（Trenggalek）东南方大约178公里处，震源深度为10公里。
+
+东爪哇的特伦加莱、图隆阿贡、玛琅等地区都有明显震感，一些民众跑到户外避险。
+
+除了东爪哇，峇厘岛多个地区，包括登巴萨和库塔，也感受到震动。
+
+目前还无法确认地震造成的损失。地方救灾机构正在密切监测情况。当局吁请民众保持镇定，并严防可能出现的余震。
+
+標籤：印尼、地震、东爪哇、earthquake
+
+
+---
+### 19岁青少年下落不明 最后现身兀兰53通道一带
+
+*2026-12-31 12:21｜8world*
+
+摘要：一名19岁青少年Vaness Chia Jing Hao下落不明。警方呼吁公众提供线索，协助寻找他的下落。
+
+警方表示，他最后一次被人看见是这个星期一（28日）凌晨1点左右。地点是兀兰53通道第555座组屋附近。他当时身穿米色上衣，以及黑白色短裤，脚上则穿着黑色凉鞋。
+
+知情人士可拨打警方热线1800-255-0000，或通过警方网站提供线索。所有信息将严格保密。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/missing_boy.jpeg?w=800&ssl=1&quality=75"></div>
+
+19岁的Vaness Chia Jing Hao下落不明，最后一次现身在兀兰53通道第555座组屋附近。
+
+一名19岁青少年Vaness Chia Jing Hao下落不明。警方呼吁公众提供线索，协助寻找他的下落。警方今天（31日）发文告说，失踪的Vaness Chia Jing Hao最后一次被人看见是在这个星期一（28日）凌晨1点左右。地点是兀兰53通道（Woodlands Drive 53）第555座组屋附近。他当时身穿米色上衣，以及黑白色短裤，脚上则穿着黑色凉鞋。知情人士可拨打警方热线1800-255-0000，或通过警方网站提供线索。所有信息将严格保密。
+
+標籤：新加坡警察部队、失踪、寻人启事、兀兰
+
+
+---
+### 曾代表工人党出征淡滨尼集选区 王锐斌获增补进入工人党中委会
+
+*2026-12-31 12:28｜8world*
+
+摘要：工人党宣布增补王锐斌博士为中央执行委员会委员，任命从2027年1月1日起生效。
+
+考虑到王锐斌的工作安排，双方经协商后敲定任命生效日期。
+
+王锐斌是心理卫生学院高级首席临床心理学家，去年首次参加全国大选，代表工人党竞逐淡滨尼集选区，但未能胜出。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/untitled_design_22.png?w=800&ssl=1&quality=75"></div>
+
+王锐斌曾在去年全国大选代表工人党竞逐淡滨尼集选区。（图：Facebook/王锐斌）
+
+曾在去年全国大选代表工人党竞逐淡滨尼集选区的王锐斌博士，获增补为中央执行委员会委员，任命将从明天（2027年1月1日）起生效。
+
+工人党今天（31日）在Facebook发文宣布消息。
+
+工人党表示，考虑到王锐斌的工作安排，双方经协商后敲定任命生效日期。
+
+工人党也期待王锐斌为党的领导团队作出贡献。
+
+根据职业社交网站领英的资料，王锐斌目前担任心理卫生学院高级首席临床心理学家。早前报道指出，他已在心理卫生学院服务超过20年。
+
+他去年首次参加全国大选，代表工人党竞逐淡滨尼集选区。团队最终在四角战中以47.37%的选票败选。
+
+標籤：工人党、中央执行委员会、王锐斌
+
+
+---
+### 虚假测评损害小米汽车声誉 中国百万粉丝博主二审维持原判
+
+*2026-12-31 11:56｜8world*
+
+摘要：中国汽车博主高若翔因发布小米SU7虚假碰撞测试视频，被二审维持原判，监禁一年八个月并罚款10万元人民币。
+
+法院认定他捏造事实，构成损害商品声誉罪；涉事视频全网播放及转发量逾300万次。
+
+据报道，这是《网络测评活动规范》实施以来，中国首起宣判的虚假测评刑事案件。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/unname_9.jpg?w=800&ssl=1&quality=75"></div>
+
+高若翔被判监禁一年八个月，并被处以罚金10万元人民币。（图：香港01、网络）
+
+中国一名拥有百万粉丝的汽车博主因发布小米SU7虚假碰撞测试视频，损害商品声誉被判监禁一年八个月，并被处以罚金10万元人民币（约1万9400新元）。案件二审结果出炉，法院维持原判。
+
+《红星新闻》报道，汽车博主高若翔及其团队于2024年8月策划并发布一段小米SU7与其他品牌汽车进行碰撞测试的视频。
+
+视频显示，小米SU7在碰撞后出现车门无法打开、自动紧急呼叫系统未见启动，以及中控电子屏幕不亮等情况。有关视频在全网的播放及转发量超过300万次。
+
+不过，有网民发现视频中小米汽车的小电瓶标签等细节存在出入，质疑博主曾拆除小电瓶进行拍摄，刻意营造车辆碰撞后断电的情况，以抹黑汽车品牌。
+
+事件发酵后，小米公司向博主提起民事诉讼。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/screenshot_2026-12-31_120308.png?w=800&ssl=1&quality=75"></div>
+
+汽车博主高若翔及其团队于2024年8月策划并发布一段小米SU7与其他品牌汽车进行碰撞测试的视频。（图：网络）
+
+北京市海淀区人民法院今年7月作出一审判决，认定博主捏造事实，构成损害商品声誉罪，判处他监禁一年八个月，并处以罚金10万元人民币（约1万9400新元）。
+
+当地媒体昨天（30日）从北京司法机关获悉，法院经二审开庭审理后，决定维持一审判决。
+
+据报道，这是中国国家互联网信息办公室及国家市场监督管理总局联合发布的《网络测评活动规范》实施以来，首起宣判的虚假测评刑事案件。
+
+標籤：小米、xiaomi SUV7、测试、判监禁、中国
+
+
+---
+### 特朗普签署法案 禁中国汽车进入美国市场至少至2042年
+
+*2026-12-31 12:02｜8world*
+
+美国总统特朗普签署法案，禁止中国汽车进入美国市场，禁令将至少持续到2042年。《路透社》引述白宫官员的话说，特朗普在昨天（30日）签署了这项法案。较早前，美国国会基于国家安全和保障国内就业的考量，表决通过这项法案。根据新法案，美国商务部有权无限期延长禁令，可能导致中国汽车在未来数十年内，都无法进军美国汽车市场。禁令也将最迟在2032年，扩大到中国制造的重型卡车和巴士。
+
+摘要：特朗普30日签署法案，禁止中国汽车进入美国市场，禁令至少持续到2042年。
+
+美国国会此前以国家安全和保障国内就业为由通过法案。
+
+美国商务部可无限期延长禁令；禁令最迟2032年扩大至中国制造重型卡车和巴士。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/ap26352391340193.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>比亚迪位于北京的门店。（图：美联社）</em></p>
+
+美国总统特朗普签署法案，禁止中国汽车进入美国市场，禁令将至少持续到2042年。
+
+《路透社》引述白宫官员的话说，特朗普在昨天（30日）签署了这项法案。
+
+较早前，美国国会基于国家安全和保障国内就业的考量，表决通过这项法案。
+
+根据新法案，美国商务部有权无限期延长禁令，可能导致中国汽车在未来数十年内，都无法进军美国汽车市场。
+
+禁令也将最迟在2032年，扩大到中国制造的重型卡车和巴士。
+
+標籤：中美贸易、中国汽车、美国、特朗普
+
+
+---
 ### “碧康清”婴幼儿乳膏验出强效类固醇 卫科局吁公众勿购买使用
 
 *2026-12-30 17:54｜8world*
@@ -276,62 +440,6 @@
 
 
 ---
-### 厄瓜多尔军机降落时冲出跑道撞建筑物 多人死伤
-
-*2026-12-31 10:00｜8world*
-
-摘要：厄瓜多尔一架轻型军用飞机30日在昆卡降落时冲出跑道，撞入机场附近商业区并引发大火。
-
-国防部证实事故造成人员死伤，但未公布具体人数；事发时机上有5名机组人员。
-
-昆卡市政府称飞机飞行控制系统完全失灵后宣布紧急状态；机场暂停运作，当局正调查事故原因。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/download-179868242033311686959081709211273afp_e3pb7zq.jpg?w=800&ssl=1&quality=75"></div>
-
-厄瓜多尔一架轻型军用飞机在降落时冲出跑道，撞向机场附近的商业区，导致一栋建筑物燃起大火，造成多人死伤。（图：法新社）
-
-南美洲国家厄瓜多尔一架轻型军用飞机在降落时冲出跑道，撞向机场附近的商业区，导致一栋建筑物燃起大火，造成多人死伤。 法新社报道，这起事故于星期三（30日）发生在厄瓜多尔南部城市昆卡（Cuenca）的马里斯卡尔拉马尔机场（Mariscal La Mar Airport）。 当地媒体播出的闭路电视画面显示，军机在降落时偏离跑道，撞破机场围墙后冲入附近的商业区，导致一栋建筑物燃起熊熊大火。 厄瓜多尔国防部在社交媒体平台X发表声明，证实事故造成人员死伤，但未公布具体伤亡人数。 当地民航部门透露，涉事飞机为比奇空中国王350i（Beechcraft King Air 350i），事发时机上载有五名机组人员。 昆卡市政府指出，涉事军机于当地时间下午3点过后，因飞行控制系统完全失灵而宣布进入紧急状态。 当地媒体播出的画面也显示，救援人员用担架抬走两名男子，另一名脸部明显受伤的男子则自行离开现场。 事发后，消防人员赶到现场扑灭建筑物的大火，飞机残骸散落在道路上。机场方面则宣布暂停运作，以便救援人员展开紧急救援工作。 有关当局正在调查事发原因。
-
-標籤：厄瓜多尔、军事飞机、plane crash、Ecuador、起火
-
-
----
-### 美中情局据报评估古巴无人机无法飞抵美国本土
-
-*2026-12-31 09:48｜8world*
-
-摘要：据报道，中情局近期评估认为，古巴自制无人机无法飞抵美国本土。
-
-评估让特朗普政府本周空袭古巴的理由受质疑；特朗普早前称古巴无人机构成直接威胁。
-
-报道指古巴扩大无人机生产是为防范美军入侵；美国官员仍称行动消除威胁，中情局拒评。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fap26365001493355.jpg%3Fitok%3DaQ2pJqDu&q=75"></div>
-
-一名示威者手持古巴国旗，抗议美国对古巴发动军事打击。（图：美联社）
-
-据报道，美国中央情报局近期的评估显示，古巴自行制造的无人机无法飞抵美国本土，古巴政府内部也有官员对发展远程无人机持保留态度。
-
-《美国有线电视新闻网CNN》报道，这份过去两个月内取得的情报，让特朗普政府本星期空袭古巴的理由受到质疑。美国总统特朗普早前声称，古巴的无人机对美国本土构成直接威胁。
-
-报道说，美国今年较早前采取军事行动抓捕委内瑞拉时任总统马杜罗后，古巴开始扩大无人机生产规模，但目的是防范美军入侵，而不是先发制人，攻击美国本土。
-
-消息人士透露，古巴一些官员也担心，发展远程武器会给美国更多发动攻击的借口。中情局评估认为，古巴还未具备这种能力。
-
-针对有关报道，一名美国官员坚称，特朗普果断采取行动，消除了古巴攻击型无人机计划对美国本土和人民构成的威胁。中情局则拒绝置评。
-
-標籤：美国对古巴动武、US Strikes On Cuba、美国、United States、古巴、Cuba
-
-
----
 ### 财富管理平台客户资料外泄 金管局要求平台全面支援受影响客户
 
 *2026-12-31 09:35｜8world*
@@ -346,7 +454,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2Fscreenshot_2026-12-29_105653.png%3Fitok%3DSXZ2aZg-&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/29/screenshot_2026-12-29_105653.png?w=800&ssl=1&quality=75"></div>
 
 线上财富管理平台Endowus广告。（图：Facebook/Endowus）
 
@@ -374,7 +482,7 @@ Endowus已通过电邮通知受影响的客户。
 
 她说：“当自己的积蓄面临风险，又从新闻中得知其他人非常私密的个人资料遭外泄时，确实让人感到害怕。受影响的也可能是我。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fscreenshot_2026-12-31_093533.png%3Fitok%3DGZwkyxyb&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/screenshot_2026-12-31_093533.png?w=800&ssl=1&quality=75"></div>
 
 线上财富管理平台Endowus的广告。（图：Facebook/Endowus）
 
@@ -416,7 +524,7 @@ Endowus并非唯一一家因第三方服务供应商发生网络安全事故而�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fmakuang.jpg%3Fitok%3DLH-mSkZm&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/makuang.jpg?w=800&ssl=1&quality=75"></div>
 
 马光中医提醒公众不要点击不明链接。（图：Facebook/马光中医）
 
@@ -429,38 +537,6 @@ Endowus并非唯一一家因第三方服务供应商发生网络安全事故而�
 马光中医也呼吁公众在采取任何行动前，先通过官方渠道核实信息的真伪，以保护个人信息安全。
 
 標籤：马光中医、Ma Kuang TCM、whatsapp
-
-
----
-### 俄乌两天元旦停火协议生效 双方再交换战俘
-
-*2026-12-31 09:20｜8world*
-
-摘要：俄乌为期两天的元旦停火协议生效，目前未通报违反停火情况。
-
-停火前双方再交换战俘，各释放350人；预计本周各释放共700人。
-
-泽连斯基指责俄罗斯停火前大规模攻击，导致乌克兰多地一度停电；基辅供电已恢复稳定。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F2026-12-30t155841z_1062250721_rc2eipaooi8a_rtrmadp_3_ukraine-crisis-prisoners-exchange.jpg%3Fitok%3DNHnF4sbJ&q=75"></div>
-
-获释的乌克兰战俘在俄乌交换战俘后，肩披乌克兰国旗。（图：路透社）
-
-俄罗斯和乌克兰为期两天的元旦停火协议生效。双方在停火前再次交换战俘，但也互相发动攻击，造成平民伤亡，乌克兰多个地区也一度停电。
-
-俄罗斯国防部表示，俄军将遵守停火协议，但如果乌方违反协议，俄军将作出适当回应。乌克兰军方则提醒民众在停火期间也不要忽视空袭警报。
-
-不过，目前还没有出现违反停火协议的通报。
-
-俄乌双方在停火前分别释放了350名战俘。官员预计，双方这个星期将各释放总共700名战俘。
-
-另外，乌克兰总统泽连斯基指责俄罗斯在停火前发动大规模攻击，导致民众失去电力、暖气和水供，使外交努力失去意义。首都基辅的电力供应目前已恢复稳定。
-
-標籤：俄罗斯、乌克兰、战俘
 
 
 ---
@@ -478,7 +554,7 @@ Endowus并非唯一一家因第三方服务供应商发生网络安全事故而�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fnhg.jpg%3Fitok%3DyzahIjcX&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/nhg.jpg?w=800&ssl=1&quality=75"></div>
 
 国立健保集团明天起不再单凭身份证号码核实身份。（图：FB/国立健保集团）
 
@@ -613,80 +689,6 @@ Harvey Norman呼吁公众提高警惕，切勿因这类招聘信息而透露个�
 在恢复阶段，代理须安全恢复受影响的系统及业务运作，安排独立第三方进行数码取证调查、拟定最终事件报告，并在事后检讨应对措施。
 
 標籤：陆路交通管理局、Land transport authority、cyber security、网络安全
-
-
----
-### WhatsApp出现假法庭传票 法院吁公众勿打开可疑附件
-
-*2026-12-30 22:26｜8world*
-
-摘要：新加坡法院今天（30日）在Facebook发文指出，当局发现一则可疑的WhatsApp信息，附有一个ZIP压缩文件，声称内含由高等法院普通庭发出的传票。
-
-当局警告附件可能含有恶意软件，并提醒公众不应下载、打开或转发任何可疑附件。
-
-若对法庭文件的真实性存有疑问，公众可通过新加坡法院官方网站所列出的官方渠道联系当局或庭令认证网站（Authentic Court Orders）的网页核实庭令。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F25%2Funtitled_design_10_0.jpg%3Fitok%3D6GrU3KOc&q=75"></div>
-
-新加坡法院发出诈骗警示，指有人通过WhatsApp发送声称内含高等法院传票的压缩文件，附件可能含有恶意软件，当局呼吁公众提高警惕，切勿下载、打开或转发可疑附件。（图：彭博社）
-
-新加坡法院发出诈骗警示，指有人通过WhatsApp发送声称内含高等法院传票的压缩文件，附件可能含有恶意软件。当局呼吁公众提高警惕，切勿下载、打开或转发可疑附件。
-
-新加坡法院今天（30日）在Facebook发文指出，当局留意到一则可疑的WhatsApp信息，附有一个ZIP压缩文件，声称内含由高等法院普通庭发出的传票。
-
-信息还要求收件人将文件转发给公司的财务经理，并使用电脑打开文件。
-
-新加坡法院提醒公众，即使信息来自认识的人，也不应下载、打开或转发任何可疑附件。
-
-若对法庭文件的真实性存有疑问，公众可通过 新加坡法院官方网站所列出的官方渠道 联系当局，也可通过 庭令认证网站（Authentic Court Orders）的网页 核实符合条件的庭令。
-
-公众如需要有关诈骗的咨询，也可拨打ScamShield防诈骗热线1799询问。
-
-標籤：新加坡法院、SG Courts、new scam、scam alert、防诈骗、scams、WhatsApp
-
-
----
-### 马来亚银行身份验证程序存漏洞 致客户资金被未经授权转走
-
-*2026-12-30 22:47｜8world*
-
-摘要：网络安全局和金融管理局今天（30日）发表联合文告指出，马来亚银行新加坡早前遭受网络攻击，是源自于银行自行开发的个人网上应用程序存在身份验证漏洞。
-
-马来亚银行已修复相关漏洞并赔偿受影响客户的损失，目前正进一步测试系统，才恢复网上银行服务。
-
-两家机构将与其他金融机构合作加强网络安全监控及利用人工智能辅助网络安全测试，并建议公众准备其他付款方式，以应对服务暂时中断的情况。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fmar_6498.jpg%3Fitok%3D90s7oaYA&q=75"></div>
-
-马来亚银行新加坡。（图：CNA/Marcus Mark Ramos）
-
-马来亚银行新加坡早前遭受网络攻击，受影响的1000多名客户中，138名客户的账户出现未经授权的转账，涉及总金额达22万7000元。调查发现，事件源于银行自行开发的个人网上银行应用程序存在身份验证漏洞。
-
-网络安全局和金融管理局今天（30日）发表联合文告指出，攻击者利用身份验证程序中的一个漏洞发起交易，再利用另一个漏洞绕过双重身份验证机制，完成未经授权的交易。
-
-双重身份验证机制原本是为了确保交易请求是由账户持有人发出的。
-
-当局指出，本地其他主要银行经过检查后，并未发现其网上及手机银行应用程序存在类似漏洞。
-
-当局表示，马来亚银行已修复相关漏洞，目前正与网络安全服务供应商合作，进一步测试系统后，才恢复个人网上银行服务。
-
-银行也已赔偿受影响客户的损失，并要求他们亲自到银行分行重设数码银行认证资料，以进一步保障账户安全。
-
-金管局和网络安全局表示，理解公众对近期网络安全事件的担忧，并强调金融机构有责任保障自身的系统及客户的安全。
-
-两家机构将继续与金融机构密切合作，通过加强安全监控及利用人工智能辅助网络安全测试等措施，应对网络威胁，及早识别和修复潜在漏洞，防止漏洞遭利用。
-
-当局也建议公众准备其他付款方式，包括PayNow、二维码付款、NETS扣账卡、信用卡、电子钱包或现金，以应对日常使用的数码银行或支付服务暂时中断的情况。
-
-標籤：马来亚银行、Maybank、cybersecurity、网络安全
 
 
 ---
@@ -1048,81 +1050,91 @@ Harvey Norman呼吁公众提高警惕，切勿因这类招聘信息而透露个�
 
 
 ---
-### 分析：马国政治博弈安华看似赢家 但要赢下届大选仍面对挑战
+### 厄瓜多尔军机降落时冲出跑道撞建筑物 多人死伤
 
-*2026-12-30 16:12｜8world*
+*2026-12-31 10:00｜8world*
 
-摘要：马国首相安华小幅改组内阁，免去巫统主席阿末扎希副首相职，改委首相署部长。
+摘要：厄瓜多尔一架轻型军用飞机30日在昆卡降落时冲出跑道，撞入机场附近商业区并引发大火。
 
-受访分析员认为，安华借改组重申权威，保住多数席位，也削弱阿末扎希的政治筹码。
+国防部证实事故造成人员死伤，但未公布具体人数；事发时机上有5名机组人员。
 
-阿末扎希是否接受新职仍成焦点；分析员预料1月9日巫统特别大会将决定下一步政治反制。
-
-安华虽掌握大选时机更大主动权，但要赢回马来农村支持、赢得下届大选仍具挑战。
+昆卡市政府称飞机飞行控制系统完全失灵后宣布紧急状态；机场暂停运作，当局正调查事故原因。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F16%2Fscreenshot-2026-08-16-091107.png%3Fitok%3DMA9ognby&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/download-179868242033311686959081709211273afp_e3pb7zq.jpg?w=800&ssl=1&quality=75"></div>
 
-马来西亚首相安华（右）和前副首相兼国民阵线主席阿末扎希（左）。（图：马来邮报）
+厄瓜多尔一架轻型军用飞机在降落时冲出跑道，撞向机场附近的商业区，导致一栋建筑物燃起大火，造成多人死伤。（图：法新社）
 
-马来西亚首相安华，在最新一轮小幅改组内阁中，宣布免去巫统主席阿末扎希的副首相职位，并委任他出任首相署部长。在这场政治博弈中，安华看似赢了阿末扎希，但受访分析员认为，安华要赢得下届大选仍面对挑战。
+南美洲国家厄瓜多尔一架轻型军用飞机在降落时冲出跑道，撞向机场附近的商业区，导致一栋建筑物燃起大火，造成多人死伤。 法新社报道，这起事故于星期三（30日）发生在厄瓜多尔南部城市昆卡（Cuenca）的马里斯卡尔拉马尔机场（Mariscal La Mar Airport）。 当地媒体播出的闭路电视画面显示，军机在降落时偏离跑道，撞破机场围墙后冲入附近的商业区，导致一栋建筑物燃起熊熊大火。 厄瓜多尔国防部在社交媒体平台X发表声明，证实事故造成人员死伤，但未公布具体伤亡人数。 当地民航部门透露，涉事飞机为比奇空中国王350i（Beechcraft King Air 350i），事发时机上载有五名机组人员。 昆卡市政府指出，涉事军机于当地时间下午3点过后，因飞行控制系统完全失灵而宣布进入紧急状态。 当地媒体播出的画面也显示，救援人员用担架抬走两名男子，另一名脸部明显受伤的男子则自行离开现场。 事发后，消防人员赶到现场扑灭建筑物的大火，飞机残骸散落在道路上。机场方面则宣布暂停运作，以便救援人员展开紧急救援工作。 有关当局正在调查事发原因。
 
-亚洲新闻台CNA形容，安华星期一（28日）在觐见马国国家元首苏丹依布拉欣后，牢牢掌握了内阁人事的安排和大选时机的主导权。他向阿末扎希提供的首相署部长职位，是一种“要么接受，要么放弃”的让步，该职位的“具体特别职务由首相来决定”。
+標籤：厄瓜多尔、军事飞机、plane crash、Ecuador、起火
 
-星期二（29日），安华在电视新闻发布会上表示，除一人外，巫统所有部长和副部长都将被留任。他解释说，他希望“在不造成过多政治紧张局势的情况下进一步加强政府”。
 
-据亚洲新闻台CNA采访的观察人士，他们都一致认为，在这场政治博弈棋局中，安华已经胜过阿末扎希。
+---
+### 美中情局据报评估古巴无人机无法飞抵美国本土
 
-The Asia Group 的政治分析师 Asrul Hadi Sani表示，安华利用内阁改组来重申自己的权威，并明确划清与巫统的关系界限。巫统是他联合政府的关键盟友，但双方关系已经疏远。
+*2026-12-31 09:48｜8world*
 
-“国家元首苏丹依布拉欣的干预，巩固了安华的地位，并限制了阿末扎希利用国阵撤回支持作为政治筹码的能力，”
+摘要：据报道，中情局近期评估认为，古巴自制无人机无法飞抵美国本土。
 
-“扎希的这一举动，非但没有让他获得更大的政治影响力，反而让他失去了副首相的职位 。对于这场意义重大的政治豪赌而言，这是一个令人失望的结局。 ”
+评估让特朗普政府本周空袭古巴的理由受质疑；特朗普早前称古巴无人机构成直接威胁。
 
-尽管如此，分析人士指出，尽管阿末扎希风波可能导致巫统内部分裂，但巫统已同反对党国民联盟（Perikatan Nasional）建立起强大的盟友关系。
+报道指古巴扩大无人机生产是为防范美军入侵；美国官员仍称行动消除威胁，中情局拒评。
 
-双方凭借马来人团结的声势，在近期举行的马来西亚半岛州选中取得压倒性胜利，这股势头也可能延续至第16届全国大选。
+本摘要由AI辅助生成，仅供参考
 
-来自独立研究机构兼智库Ilham Centre的另一名受访分析员Hisommudin Abu Bakar告诉亚洲新闻台：“真正的风暴将在1月9日到来。我们将拭目以待，看看阿末扎希会如何反制安华。”
+---
 
-马来西亚国际伊斯兰大学 (IIUM) 的政治学家Syaza Shukri 表示，无论扎希是否接受安华的提议，安华都会从中受益。
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/ap26365001493355.jpg?w=800&ssl=1&quality=75"></div>
 
-“安华是赢家，因为他不仅保住了多数席位和政府，而且还实现了他最初的目标，那就是降职阿末扎希。”
+一名示威者手持古巴国旗，抗议美国对古巴发动军事打击。（图：美联社）
 
-“他采取的另一个明智之举是，让阿末扎希自己决定是去还是留。”
+据报道，美国中央情报局近期的评估显示，古巴自行制造的无人机无法飞抵美国本土，古巴政府内部也有官员对发展远程无人机持保留态度。
 
-马来西亚沙巴大学（UMS）的政治分析师Syahruddin Awang Ahmad表示，安华内阁小改组，表明“谁真正掌握了权力杠杆”。
+《美国有线电视新闻网CNN》报道，这份过去两个月内取得的情报，让特朗普政府本星期空袭古巴的理由受到质疑。美国总统特朗普早前声称，古巴的无人机对美国本土构成直接威胁。
 
-他说，给予阿末扎希较低职位体现了务实的治国之道，表明政府有意降低政治紧张局势，防止旷日持久的反抗，并维护联盟未来的和谐运作。
+报道说，美国今年较早前采取军事行动抓捕委内瑞拉时任总统马杜罗后，古巴开始扩大无人机生产规模，但目的是防范美军入侵，而不是先发制人，攻击美国本土。
 
-Syahruddin将阿末扎希的选择描述为“一个棘手的政治困境”。
+消息人士透露，古巴一些官员也担心，发展远程武器会给美国更多发动攻击的借口。中情局评估认为，古巴还未具备这种能力。
 
-如果阿末扎希拒绝这一职位，他可摆出一副维护党内决定的有原则领导人的姿态，但这会使他在政治上陷入孤立。其他巫统部长则继续在国家元首的命令下任职。
+针对有关报道，一名美国官员坚称，特朗普果断采取行动，消除了古巴攻击型无人机计划对美国本土和人民构成的威胁。中情局则拒绝置评。
 
-“无论他做出何种选择，失去副首相一职都会严重削弱扎希的地位，并鼓舞巫统内部亲政府派系。”
+標籤：美国对古巴动武、US Strikes On Cuba、美国、United States、古巴、Cuba
 
-Hisommudin 则表示，如果阿末扎希决定留在内阁外，巫统可能会重蹈2021年8月至2022年10月依斯迈沙比里担任首相期间的内讧覆辙。
 
-他也预计，阿末扎希会拒绝担任首相署部长的职位，并专注于促使巫统在1月9日的特别大会上做出决定。
+---
+### 俄乌两天元旦停火协议生效 双方再交换战俘
 
-Asrul说：“他需要证明，失去副首相的职位，并不一定会让他失去巫统主席的职位。”
+*2026-12-31 09:20｜8world*
 
-“他面临的更大挑战是防止巫统陷入内部领导层纷争，而应该重建其选举前景并为第16届全国大选做准备。”
+摘要：俄乌为期两天的元旦停火协议生效，目前未通报违反停火情况。
 
-阿末扎希星期天（27日）称，国家元首已下令第16届全国大选最迟于2027年6月举行，但一天后马国王宫澄清说，议会只有在首相的建议下才会解散。
+停火前双方再交换战俘，各释放350人；预计本周各释放共700人。
 
-Asrul 表示，王宫的澄清让安华对政治日程有了更大的控制权。不过，他认为，民众对安华的潜在政治情绪依然存在。
+泽连斯基指责俄罗斯停火前大规模攻击，导致乌克兰多地一度停电；基辅供电已恢复稳定。
 
-“安华仍然面临着巨大的挑战，尤其是在赢回马来农村地区的支持方面。”
+本摘要由AI辅助生成，仅供参考
 
-Asrul 警告，安华或许可以通过权术和内阁改组来延长他的政治生涯，但这无法完成赢得马来农村地区支持的“更艰巨的任务”。
+---
 
-“他能否将这种政治喘息之机转化为真正的选举支持，将是他任期最后阶段的关键问题。”
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F2026-12-30t155841z_1062250721_rc2eipaooi8a_rtrmadp_3_ukraine-crisis-prisoners-exchange.jpg%3Fitok%3DNHnF4sbJ&q=75"></div>
 
-標籤：马来西亚、马国国阵退出团结政府、国民阵线、Barisan Nasional、UMNO、巫统
+获释的乌克兰战俘在俄乌交换战俘后，肩披乌克兰国旗。（图：路透社）
+
+俄罗斯和乌克兰为期两天的元旦停火协议生效。双方在停火前再次交换战俘，但也互相发动攻击，造成平民伤亡，乌克兰多个地区也一度停电。
+
+俄罗斯国防部表示，俄军将遵守停火协议，但如果乌方违反协议，俄军将作出适当回应。乌克兰军方则提醒民众在停火期间也不要忽视空袭警报。
+
+不过，目前还没有出现违反停火协议的通报。
+
+俄乌双方在停火前分别释放了350名战俘。官员预计，双方这个星期将各释放总共700名战俘。
+
+另外，乌克兰总统泽连斯基指责俄罗斯在停火前发动大规模攻击，导致民众失去电力、暖气和水供，使外交努力失去意义。首都基辅的电力供应目前已恢复稳定。
+
+標籤：俄罗斯、乌克兰、战俘
 
 
 ---
@@ -1140,7 +1152,7 @@ Asrul 警告，安华或许可以通过权术和内阁改组来延长他的政�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fkorea.jpg%3Fitok%3Dg5uoFPoM&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/korea.jpg?w=800&ssl=1&quality=75"></div>
 
 韩国拟推出留学生新签证政策，鼓励高技术人才留韩就业。（图：韩联社）
 
@@ -1216,7 +1228,7 @@ Asrul 警告，安华或许可以通过权术和内阁改组来延长他的政�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fimages.jpeg%3Fitok%3D8n0Ohtz-&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/images.jpeg?w=800&ssl=1&quality=75"></div>
 
 SpaceX和Anthropic。（图：路透社）
 
@@ -1258,7 +1270,7 @@ SpaceX和特斯拉员工上个月被禁使用Anthropic的人工智能模型。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F2026-12-30t171126z_955618170_rc2gipa7rntf_rtrmadp_3_new-year-new-york.jpg%3Fitok%3DZmCGgcod&q=70"></div><p align="center"><em>纽约时报广场。（图：路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/2026-12-30t171126z_955618170_rc2gipa7rntf_rtrmadp_3_new-year-new-york.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>纽约时报广场。（图：路透社）</em></p>
 
 美国在海外的军事冲突导致恐怖主义威胁加剧，纽约市宣布加强时代广场跨年庆祝活动的反恐保安措施。预计，活动将吸引约100万人参加。
 
@@ -1301,40 +1313,6 @@ SpaceX和特斯拉员工上个月被禁使用Anthropic的人工智能模型。
 随着人工智能技术日益先进，发动网络攻击的速度加快，成本也降低，导致全球网安事件激增。
 
 標籤：意大利、网络攻击、人工智能
-
-
----
-### 古巴总统驳斥特朗普有关军事威胁说法 誓言绝不向美国低头
-
-*2026-12-31 07:26｜8world*
-
-古巴总统迪亚斯卡内尔誓言，古巴绝不会向美国低头。美国总统特朗普较早前声称，美军袭击的海军造船厂存放了威胁美国安全的无人机和鱼雷。迪亚斯卡内尔接受国营的“反抗者广播电台”访问时，驳斥有关说法。他引述国际专家的分析说，这些专家已明确指出，这些设备对美国构成威胁的说法是“荒谬的”。迪亚斯卡内尔指出，那些无人机大部分是商用无人机，就重量、性能、尺寸和航程而言，在任何情况下都不构成威胁。他还说，部分空袭目标包括一些厨房电器和其他家居用品的组装厂。迪亚斯卡内尔誓言捍卫古巴革命成果。他说，向美国屈服等同于把国家拱手让人。古巴绝不愿被贴上懦夫的标签，更不会向帝国投降并下跪。
-
-摘要：古巴总统迪亚斯卡内尔誓言，古巴绝不会向美国低头。
-
-他驳斥特朗普称美军袭击造船厂是因当地存放威胁美国安全的无人机和鱼雷。
-
-迪亚斯卡内尔称无人机多为商用，部分空袭目标甚至是家电和家居用品组装厂。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F2026-03-27t100444z_1_lynxmpem2q0hy_rtroptp_3_usa-cuba.jpg%3Fitok%3DHG-QDaS8&q=75"></div><p align="center"><em>古巴总统迪亚斯卡内尔。（图：路透社）</em></p>
-
-古巴总统迪亚斯卡内尔誓言，古巴绝不会向美国低头。
-
-美国总统特朗普较早前声称，美军袭击的海军造船厂存放了威胁美国安全的无人机和鱼雷。迪亚斯卡内尔接受国营的“反抗者广播电台”访问时，驳斥有关说法。
-
-他引述国际专家的分析说，这些专家已明确指出，这些设备对美国构成威胁的说法是“荒谬的”。
-
-迪亚斯卡内尔指出，那些无人机大部分是商用无人机，就重量、性能、尺寸和航程而言，在任何情况下都不构成威胁。
-
-他还说，部分空袭目标包括一些厨房电器和其他家居用品的组装厂。
-
-迪亚斯卡内尔誓言捍卫古巴革命成果。他说，向美国屈服等同于把国家拱手让人。古巴绝不愿被贴上懦夫的标签，更不会向帝国投降并下跪。
-
-標籤：美国对古巴动武、US Strikes On Cuba、美国、United States、古巴、Cuba
 
 
 ---
@@ -1775,42 +1753,6 @@ SpaceX和特斯拉员工上个月被禁使用Anthropic的人工智能模型。
 在等待救援期间，患者应避免自行进食或喝水，也不要热敷、揉按腹部或催吐，更不应自行服用止痛药或抗生素，应由医护人员评估及处理。
 
 標籤：china 中国、长沙、女子、减肥、消化系统疾病
-
-
----
-### 台湾流感重症三个月累计1125起 近十年最严峻
-
-*2026-12-29 16:04｜8world*
-
-摘要：台湾流感疫情严峻，本季已累计1125起重症病例、281人死亡，是近十年来最严重之一。
-
-疾管署预计疫情跨年后升温，农历新年期间达高峰，恐加重医疗系统负担。
-
-台湾明年1月5日起扩大免费加强型流感疫苗接种，让65岁及以上未接种本季疫苗者免费接种。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2Fscreenshot_2026-12-29_160405.png%3Fitok%3DcJ1g6VS5&q=75"></div>
-
-台湾医院急诊部门；台湾自10月起累计超过1000起流感重症病例。（图：香港中通社)
-
-台湾流感疫情严峻，短短三个月内累计超过1000起重症病例，是近十年来最严峻的一波疫情之一。
-
-台湾《中央社》报道，台湾疾病管制署署长罗一钧预计，疫情将在跨年后升温，并在农历新年期间达到高峰。
-
-台湾上星期新增81起流感重症病例和22起死亡病例，多数感染甲型H1N1流感病毒。
-
-自今年10月1日流感季开始以来，台湾累计通报1125起流感重症病例，其中281人死亡。重症患者中，近七成是65岁及以上的年长者，超过八成有慢性病史，近九成没有接种本季流感疫苗。
-
-罗一钧担心，在上一波疫情中未曾感染的年长者，可能成为下一波疫情中出现重症的高风险群体，而农历新年期间的疫情高峰也可能加重医疗系统的负担。
-
-为此，台湾当局将从明年1月5日起，扩大免费加强型流感疫苗的接种范围，让全台65岁及以上、尚未接种本季流感疫苗的年长者也能免费接种。
-
-当局也呼吁民众，随着年底聚餐、跨年庆祝活动和旅游活动增多，病毒传播风险可能提高，符合资格的年长者应尽早接种疫苗，降低感染和出现重症的风险。
-
-標籤：台湾、流感、influenza、Taiwan
 
 
 ---
@@ -2554,6 +2496,76 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 
 ---
+### 顺德爆红“干蒸” VivoCity吃得到！新加坡首间商场干蒸专门店“蒸顺” 菜式$6.80起
+
+*2026-12-31 09:56｜吴淑慧*
+
+摘要：广东顺德“干蒸”料理登陆新加坡，蒸顺（Zhen Shun）进驻VivoCity，主打约300°C无水铁锅现点现蒸，号称本地首家设于商场的顺德干蒸专门店，菜价从$6.80起。
+
+餐馆超过30道菜，招牌包括豉汁黄鳝、干蒸黄花鱼配香辣黄灯笼椒、窝蛋梅菜肉饼和烤鸭伊面，突出焦香、嫩滑、多汁与镬气。
+
+蒸顺设开放式厨房，室内融入岭南风格，适合家庭聚餐；餐厅位于VivoCity，营业时间为11am – 10pm。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-interior-_5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：商家提供）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-_1.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-_2.jpg?w=800&ssl=1&quality=70"></div>
+
+广东顺德近年爆红的“干蒸”料理，终于来到新加坡啦！全新粤菜餐馆蒸顺（Zhen Shun）进驻VivoCity，标榜是本地第一间开在购物商场里的顺德干蒸专门店。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-1.jpg?w=800&ssl=1&quality=75"></div>
+
+所谓干蒸，不是用水蒸，而是在密封铁锅里用约300°C的高温把食材“火蒸”熟，不加水，让食材靠自身汁水煮熟，吃起来外皮带点焦香、里面嫩滑多汁，还有镬气。餐馆超过30道菜，价格从$6.80起，全部现点现蒸，上桌时铁锅还滋滋作响。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-2.jpg?w=800&ssl=1&quality=75"></div>
+
+vibes这次受邀试吃，先说结论：如果你喜欢粤菜那种“镬气+鲜味+重口味”，这间值得专程去VivoCity一趟。试吃菜单里最惊艳的是 豉汁黄鳝（Eel in Fermented Black Bean Sauce，$16.80） ，黄鳝肉弹牙，豉汁是餐馆自制的发酵豆豉酱，咸香浓郁又不会死咸，锅底那层焦脆的“锅巴”记得铲起来吃。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-3.jpg?w=800&ssl=1&quality=75"></div>
+
+干蒸黄花鱼配香辣黄灯笼椒（Yellow Croaker with Yellow Chilli Sauce，$36.80） 也很特别，鱼肉嫩滑，黄灯笼椒的酸辣把鲜味提得很亮，爱吃辣的人会一口接一口。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-4.jpg?w=800&ssl=1&quality=75"></div>
+
+窝蛋梅菜肉饼（Pork Patty with Mei Cai & Egg，$8.80） 是家常菜的升级版，肉饼蒸得松软多汁，梅菜咸香，中间那颗蛋半熟，戳破后蛋液混进肉汁里，非常下饭。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-5.jpeg?w=800&ssl=1&quality=50"></div><p align="center"><em>（摄影：吴淑慧）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-6.jpg?w=800&ssl=1&quality=75"></div>
+
+干香猪颈肉（Pork Jowl with Ginger & Scallion，$12.80） 边缘微焦，咬下去爽脆带油脂香； 豉香排骨（Pork Ribs with Fermented Black Beans，$8.50） 入味又不柴，豉香和排骨的肉甜平衡得刚好。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-7.jpg?w=800&ssl=1&quality=75"></div>
+
+粤式酸甜炸蛋（ Canto Sweet & Sour Fried Eggs，$9.80 ）是四颗蛋一起炸，外皮酥脆、里面还是流心，酸甜酱汁开胃，视觉和口感都很有记忆点。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-8.jpg?w=800&ssl=1&quality=75"></div>
+
+烤鸭伊面（Roast Duck Yee Fu Noodles，$24.80） 用的熟成烤鸭经过最多10天干式熟成，鸭味更浓、肉质更嫩，伊面吸满微甜酱汁，是整桌人都会想夹的一道。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-interior-_1.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-interior-_2.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-interior-_3.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-interior-_4.jpg?w=800&ssl=1&quality=75"></div>
+
+蒸顺落地窗望出去就是圣淘沙，室内以深蓝、沙色、木饰面和藤背椅为主，还有岭南“满洲窗”灵感的彩色玻璃。开放式厨房让你可以看到师傅在铁锅前现蒸，圆桌和卡座都适合家庭聚餐。想吃顺德干蒸又不想飞广东，这间可以先记下来。
+
+地点：VivoCity，1 HarbourFront Walk，#01-169/170，Singapore 098585 时间：11am – 10pm
+
+標籤：蒸顺、Zhen Shun、VivoCity
+
+
+---
 ### 《早春晴朗》孙千人气飙升，成为Burberry品牌大使！抢先演绎英伦新春时尚
 
 *2026-12-31 11:09｜陈诗雨*
@@ -2595,66 +2607,6 @@ Burberry首席创意总监Daniel Lee称赞孙千兼具多元表演魅力与优�
 其中，她换上毛茸茸的酒红色夹克，胸前饰有一只叼着旗帜奔跑的小羊图案，为造型增添俏皮感。另一套则以红色大衣搭配经典红色格纹围巾，喜气洋洋又不失英伦格调，也为即将到来的农历新年提供穿搭灵感。
 
 標籤：Burberry、孙千、早春晴朗、Sun Qian
-
-
----
-### #sgdeals Molly Tea进驻兀兰，新店开幕连续3天买1送1，还有免费赠礼！
-
-*2026-12-31 09:46｜vibes by 8world*
-
-摘要：Molly Tea将于2027年1月6日进驻兀兰Woods Square，开设本地第4家分店，也是品牌首家北部门店，营业时间为10am - 10pm。
-
-1月6日至8日，新店推出6款招牌茶饮买1送1，包括招牌茉莉奶茶、茉莉葡萄奶茶等；优惠仅限门店购买，免费饮品为较低价的一杯。
-
-开幕期间设有多波限时活动，包括试营业12%折扣、前200名顾客赠周边、社媒打卡礼、扭蛋抽奖、App优惠券及买两杯送香氛包。
-
-Molly Tea自2026年3月登陆新加坡后反应热烈，Orchard Central首店开幕周末卖出超过1万8000杯，曾创下品牌全球门店纪录。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_molly-tea-woods-square-render.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>新店示意图（图：Molly Tea）</em></p>
-
-住在北部的奶茶控有口福了！中国人气茶饮品牌Molly Tea将于2027年1月6日进驻兀兰Woods Square，开设本地第4家分店，也是品牌首家位于北部的门店。
-
-欢庆新店开幕，1月6日至8日连续3天推出6款招牌茶饮买1送1优惠，还有粉色随行杯、新加坡限定冰箱贴、扭蛋抽奖等好康等你拿！
-
-Molly Tea自2026年3月登陆新加坡，掀起一股花香奶茶热潮。Orchard Central首店开幕周末就卖出超过1万8000杯茶饮，创下品牌全球门店纪录，开幕首周排队时间更一度长达5小时。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_molly-tea-premium-jasmine-milk-tea.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>招牌茉莉奶茶（图：Molly Tea）</em></p>
-
-到Molly Tea不知道喝什么？推荐从品牌全球销量冠军——招牌茉莉奶茶（Premium Jasmine Milk Tea，$5.20）入手。选用广西新鲜双瓣茉莉花，经过7道窨制工序，让高山茶吸收花香，再融入牛奶，主打清新淡雅的花香与奶香。
-
-喜欢果香的，可尝试融合葡萄风味与绵密奶盖的茉莉葡萄奶茶（Premium Jasmine Grape Milk Tea，$6.50）；偏爱浓郁口感的，则可选择缀有茉莉奶油和碧根果碎的雪顶茉莉（Snowy Jasmine，$6.50），或结合椰子水与开心果芝士奶盖的开心果茉莉椰子茶（Pistachio Jasmine Coconut ，$6.20）。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_molly-tea-drinks.jpg?w=800&ssl=1&quality=75"></div>
-
-茉莉葡萄奶茶（左起）、雪顶茉莉、开心果茉莉椰子茶（图：Molly Tea）
-
-另外两款参与优惠的茶饮为白兰奶茶（White Champaca Milk Tea ，$5.20）和抹茶奶盖白兰茶（Velvety White Champaca ，$6.90），后者搭配升级版抹茶芝士奶盖，花香与抹茶风味兼具。
-
-买1送1优惠仅限到门店购买，免费茶饮为价格较低的一杯，每笔订单最多享有4组优惠，售完为止。
-
-想把可爱的粉色周边带回家？1月6日至8日，每天首100名到店消费的顾客可获赠粉色波点随行杯，第101至200名顾客则可获得新加坡限定冰箱贴。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_molly-tea-merchandise.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：Molly Tea）</em></p>
-
-• 1月4日及5日： 试营业期间，6款招牌茶饮享12%折扣。
-
-• 1月4日至8日： 消费后在指定社媒平台发帖并加上#MollyTeaWoodsSquare，可获赠四瓣花挂饰。新App用户也有机会获赠钥匙扣。
-
-• 1月6日至15日： 购买任意茶饮即可凭收据参加扭蛋抽奖，有机会赢取买1送1优惠券、粉色波点随行杯等奖品。
-
-• 1月9日至11日： App会员通过App下单消费满$1，即可获得9折优惠券。
-
-• 1月9日至15日： 购买任意两杯茶饮，即可获赠粉色珍珠链香氛包，每天限量100个。
-
-所有赠礼数量有限，送完为止。新店也出售粉色豹纹随行杯、豹纹帆布袋等吸睛周边。
-
-Molly Tea @ Woods Square 地址：6 Woodlands Square, #01-03, Singapore 737737 营业时间：10am - 10pm
-
-標籤：Molly Tea、手摇饮
 
 
 ---
@@ -2834,73 +2786,63 @@ Briel Adams-Wheatley于25日在IG分享老公Adam Adams-Wheatley送上的圣诞�
 
 
 ---
-### 顺德爆红“干蒸” VivoCity吃得到！新加坡首间商场干蒸专门店“蒸顺” 菜式$6.80起
+### #sgdeals Molly Tea进驻兀兰，新店开幕连续3天买1送1，还有免费赠礼！
 
-*2026-12-31 09:56｜吴淑慧*
+*2026-12-31 09:46｜vibes by 8world*
 
-摘要：广东顺德“干蒸”料理登陆新加坡，蒸顺（Zhen Shun）进驻VivoCity，主打约300°C无水铁锅现点现蒸，号称本地首家设于商场的顺德干蒸专门店，菜价从$6.80起。
+摘要：Molly Tea将于2027年1月6日进驻兀兰Woods Square，开设本地第4家分店，也是品牌首家北部门店，营业时间为10am - 10pm。
 
-餐馆超过30道菜，招牌包括豉汁黄鳝、干蒸黄花鱼配香辣黄灯笼椒、窝蛋梅菜肉饼和烤鸭伊面，突出焦香、嫩滑、多汁与镬气。
+1月6日至8日，新店推出6款招牌茶饮买1送1，包括招牌茉莉奶茶、茉莉葡萄奶茶等；优惠仅限门店购买，免费饮品为较低价的一杯。
 
-蒸顺设开放式厨房，室内融入岭南风格，适合家庭聚餐；餐厅位于VivoCity，营业时间为11am – 10pm。
+开幕期间设有多波限时活动，包括试营业12%折扣、前200名顾客赠周边、社媒打卡礼、扭蛋抽奖、App优惠券及买两杯送香氛包。
+
+Molly Tea自2026年3月登陆新加坡后反应热烈，Orchard Central首店开幕周末卖出超过1万8000杯，曾创下品牌全球门店纪录。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_molly-tea-woods-square-render.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>新店示意图（图：Molly Tea）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-interior-_5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：商家提供）</em></p>
+住在北部的奶茶控有口福了！中国人气茶饮品牌Molly Tea将于2027年1月6日进驻兀兰Woods Square，开设本地第4家分店，也是品牌首家位于北部的门店。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-_1.jpg?w=800&ssl=1&quality=75"></div>
+欢庆新店开幕，1月6日至8日连续3天推出6款招牌茶饮买1送1优惠，还有粉色随行杯、新加坡限定冰箱贴、扭蛋抽奖等好康等你拿！
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-_2.jpg?w=800&ssl=1&quality=70"></div>
+Molly Tea自2026年3月登陆新加坡，掀起一股花香奶茶热潮。Orchard Central首店开幕周末就卖出超过1万8000杯茶饮，创下品牌全球门店纪录，开幕首周排队时间更一度长达5小时。
 
-广东顺德近年爆红的“干蒸”料理，终于来到新加坡啦！全新粤菜餐馆蒸顺（Zhen Shun）进驻VivoCity，标榜是本地第一间开在购物商场里的顺德干蒸专门店。
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_molly-tea-premium-jasmine-milk-tea.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>招牌茉莉奶茶（图：Molly Tea）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-1.jpg?w=800&ssl=1&quality=75"></div>
+到Molly Tea不知道喝什么？推荐从品牌全球销量冠军——招牌茉莉奶茶（Premium Jasmine Milk Tea，$5.20）入手。选用广西新鲜双瓣茉莉花，经过7道窨制工序，让高山茶吸收花香，再融入牛奶，主打清新淡雅的花香与奶香。
 
-所谓干蒸，不是用水蒸，而是在密封铁锅里用约300°C的高温把食材“火蒸”熟，不加水，让食材靠自身汁水煮熟，吃起来外皮带点焦香、里面嫩滑多汁，还有镬气。餐馆超过30道菜，价格从$6.80起，全部现点现蒸，上桌时铁锅还滋滋作响。
+喜欢果香的，可尝试融合葡萄风味与绵密奶盖的茉莉葡萄奶茶（Premium Jasmine Grape Milk Tea，$6.50）；偏爱浓郁口感的，则可选择缀有茉莉奶油和碧根果碎的雪顶茉莉（Snowy Jasmine，$6.50），或结合椰子水与开心果芝士奶盖的开心果茉莉椰子茶（Pistachio Jasmine Coconut ，$6.20）。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_molly-tea-drinks.jpg?w=800&ssl=1&quality=75"></div>
 
-vibes这次受邀试吃，先说结论：如果你喜欢粤菜那种“镬气+鲜味+重口味”，这间值得专程去VivoCity一趟。试吃菜单里最惊艳的是 豉汁黄鳝（Eel in Fermented Black Bean Sauce，$16.80） ，黄鳝肉弹牙，豉汁是餐馆自制的发酵豆豉酱，咸香浓郁又不会死咸，锅底那层焦脆的“锅巴”记得铲起来吃。
+茉莉葡萄奶茶（左起）、雪顶茉莉、开心果茉莉椰子茶（图：Molly Tea）
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-3.jpg?w=800&ssl=1&quality=75"></div>
+另外两款参与优惠的茶饮为白兰奶茶（White Champaca Milk Tea ，$5.20）和抹茶奶盖白兰茶（Velvety White Champaca ，$6.90），后者搭配升级版抹茶芝士奶盖，花香与抹茶风味兼具。
 
-干蒸黄花鱼配香辣黄灯笼椒（Yellow Croaker with Yellow Chilli Sauce，$36.80） 也很特别，鱼肉嫩滑，黄灯笼椒的酸辣把鲜味提得很亮，爱吃辣的人会一口接一口。
+买1送1优惠仅限到门店购买，免费茶饮为价格较低的一杯，每笔订单最多享有4组优惠，售完为止。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-4.jpg?w=800&ssl=1&quality=75"></div>
+想把可爱的粉色周边带回家？1月6日至8日，每天首100名到店消费的顾客可获赠粉色波点随行杯，第101至200名顾客则可获得新加坡限定冰箱贴。
 
-窝蛋梅菜肉饼（Pork Patty with Mei Cai & Egg，$8.80） 是家常菜的升级版，肉饼蒸得松软多汁，梅菜咸香，中间那颗蛋半熟，戳破后蛋液混进肉汁里，非常下饭。
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_molly-tea-merchandise.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：Molly Tea）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-5.jpeg?w=800&ssl=1&quality=50"></div><p align="center"><em>（摄影：吴淑慧）</em></p>
+• 1月4日及5日： 试营业期间，6款招牌茶饮享12%折扣。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-6.jpg?w=800&ssl=1&quality=75"></div>
+• 1月4日至8日： 消费后在指定社媒平台发帖并加上#MollyTeaWoodsSquare，可获赠四瓣花挂饰。新App用户也有机会获赠钥匙扣。
 
-干香猪颈肉（Pork Jowl with Ginger & Scallion，$12.80） 边缘微焦，咬下去爽脆带油脂香； 豉香排骨（Pork Ribs with Fermented Black Beans，$8.50） 入味又不柴，豉香和排骨的肉甜平衡得刚好。
+• 1月6日至15日： 购买任意茶饮即可凭收据参加扭蛋抽奖，有机会赢取买1送1优惠券、粉色波点随行杯等奖品。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-7.jpg?w=800&ssl=1&quality=75"></div>
+• 1月9日至11日： App会员通过App下单消费满$1，即可获得9折优惠券。
 
-粤式酸甜炸蛋（ Canto Sweet & Sour Fried Eggs，$9.80 ）是四颗蛋一起炸，外皮酥脆、里面还是流心，酸甜酱汁开胃，视觉和口感都很有记忆点。
+• 1月9日至15日： 购买任意两杯茶饮，即可获赠粉色珍珠链香氛包，每天限量100个。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-8.jpg?w=800&ssl=1&quality=75"></div>
+所有赠礼数量有限，送完为止。新店也出售粉色豹纹随行杯、豹纹帆布袋等吸睛周边。
 
-烤鸭伊面（Roast Duck Yee Fu Noodles，$24.80） 用的熟成烤鸭经过最多10天干式熟成，鸭味更浓、肉质更嫩，伊面吸满微甜酱汁，是整桌人都会想夹的一道。
+Molly Tea @ Woods Square 地址：6 Woodlands Square, #01-03, Singapore 737737 营业时间：10am - 10pm
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-interior-_1.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-interior-_2.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-interior-_3.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-interior-_4.jpg?w=800&ssl=1&quality=75"></div>
-
-蒸顺落地窗望出去就是圣淘沙，室内以深蓝、沙色、木饰面和藤背椅为主，还有岭南“满洲窗”灵感的彩色玻璃。开放式厨房让你可以看到师傅在铁锅前现蒸，圆桌和卡座都适合家庭聚餐。想吃顺德干蒸又不想飞广东，这间可以先记下来。
-
-地点：VivoCity，1 HarbourFront Walk，#01-169/170，Singapore 098585 时间：11am – 10pm
-
-標籤：蒸顺、Zhen Shun、VivoCity
+標籤：Molly Tea、手摇饮
 
 
 ---

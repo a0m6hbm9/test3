@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-31T03:00:20+00:00</updated>
+  <updated>2026-12-31T04:30:42+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -31,14 +31,14 @@
     <published>2026-12-30T22:32:39+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo</id>
-    <title>Second 48-hour ceasefire between Ukraine and Russia takes effect</title>
-    <updated>2026-12-30T21:03:27+00:00</updated>
-    <content type="html"><![CDATA[<p>The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.
+    <id>https://www.bbc.co.uk/news/articles/cr622xg3x9z9o</id>
+    <title>Trump signs legislation to ban Chinese cars from US market</title>
+    <updated>2026-12-31T04:30:42+00:00</updated>
+    <content type="html"><![CDATA[<p>The measure is one of the most significant motor industry actions by Washington in decades.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"/>
-    <summary>The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.</summary>
-    <published>2026-12-30T21:03:27+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cr622xg3x9z9o"/>
+    <summary>The measure is one of the most significant motor industry actions by Washington in decades.</summary>
+    <published>2026-12-31T04:30:42+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo</id>
@@ -52,13 +52,13 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/c5744kppl7l8o</id>
-    <title>Storm Eric to bring New Year's Day snow to parts of England and Wales</title>
-    <updated>2026-12-30T20:19:05+00:00</updated>
+    <title>Cold health alert as Storm Eric threatens to bring snow to some parts on New Year's Day</title>
+    <updated>2026-12-31T04:15:32+00:00</updated>
     <content type="html"><![CDATA[<p>Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/weather/articles/c5744kppl7l8o"/>
     <summary>Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.</summary>
-    <published>2026-12-30T20:19:05+00:00</published>
+    <published>2026-12-31T04:15:32+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6lyy4qlpq10o</id>
@@ -79,6 +79,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cmkggw51egl3o"/>
     <summary>The world's longest managed coastal path is having to be moved inland because of the forces of nature.</summary>
     <published>2026-12-31T00:10:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo</id>
+    <title>Second 48-hour ceasefire between Ukraine and Russia takes effect</title>
+    <updated>2026-12-30T21:03:27+00:00</updated>
+    <content type="html"><![CDATA[<p>The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"/>
+    <summary>The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.</summary>
+    <published>2026-12-30T21:03:27+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c5y448l1mv9ko</id>
@@ -119,16 +129,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cmwy07x8xn96o"/>
     <summary>Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.</summary>
     <published>2026-12-30T19:17:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6877pgrel7jo</id>
-    <title>Meta's chief AI officer apologises for using slur and calling humans 'stupid'</title>
-    <updated>2026-12-30T15:32:19+00:00</updated>
-    <content type="html"><![CDATA[<p>Alexandr Wang apologised for his language and said his comments had been taken "out of context".
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6877pgrel7jo"/>
-    <summary>Alexandr Wang apologised for his language and said his comments had been taken "out of context".</summary>
-    <published>2026-12-30T15:32:19+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/articles/cre33l4leyvyo</id>
@@ -251,6 +251,16 @@
     <published>2026-12-30T23:00:43+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6877pgrel7jo</id>
+    <title>Meta's chief AI officer apologises for using slur and calling humans 'stupid'</title>
+    <updated>2026-12-30T15:32:19+00:00</updated>
+    <content type="html"><![CDATA[<p>Alexandr Wang apologised for his language and said his comments had been taken "out of context".
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6877pgrel7jo"/>
+    <summary>Alexandr Wang apologised for his language and said his comments had been taken "out of context".</summary>
+    <published>2026-12-30T15:32:19+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm933gg8dwl2o</id>
     <title>Australian supermarket giant Woolworths says cyber-attack cost it $647m</title>
     <updated>2026-12-31T01:52:39+00:00</updated>
@@ -279,16 +289,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cme33450xl04o"/>
     <summary>Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.</summary>
     <published>2026-12-30T17:50:01+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cwm22j2y36jyo</id>
-    <title>'Delirious' tourist trapped on mountain rescued after Royal Marines hear cry for help</title>
-    <updated>2026-12-30T13:11:10+00:00</updated>
-    <content type="html"><![CDATA[<p>Three commandos were on an afternoon hike in Eryri National Park, also known as Snowdonia, when they heard a cry of “help”.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwm22j2y36jyo"/>
-    <summary>Three commandos were on an afternoon hike in Eryri National Park, also known as Snowdonia, when they heard a cry of “help”.</summary>
-    <published>2026-12-30T13:11:10+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm788e8ppjjxo</id>
