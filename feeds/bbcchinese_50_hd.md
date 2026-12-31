@@ -106,8 +106,6 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 本月較早時候，微軟總裁布拉德·史密斯（Brad Smith）警告，如果不採取措施防範AI帶來的安全風險，可能會發生「真正的災難」。他說：「如果我們採取的措施仍然不足，恐怕留給我們的時間已經不多了。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7498%2Flive%2F758e27a0-0592-11f0-9541-3d90994a77b1.jpg.webp&q=75"></div><p align="center"><em>藏傳佛教精神領袖達賴喇嘛於2022年7月28日在列城（Leh）主持講經法會時比出手勢。</em></p>
-
 此外，俄羅斯全面入侵烏克蘭至今已近五年，一些學者也指出，核戰爭的威脅仍然存在。今年5月，俄羅斯舉行了一系列核軍事演習，包括試射導彈。
 
 當然，末日思潮過去也曾出現，例如冷戰時期。但在2026年，一個問題反覆被人們提起：世界末日是否即將來臨？
@@ -481,8 +479,6 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 這些「星體」含有金屬及其鹽類，燃燒時會發出不同波長的光，因此我們能看到不同顏色。
 
 不過，煙火首先必須升上天空。為此，它需要燃料、提供氧氣的氧化劑，以及啟動反應的點火來源。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7498%2Flive%2F758e27a0-0592-11f0-9541-3d90994a77b1.jpg.webp&q=75"></div><p align="center"><em>藏傳佛教精神領袖達賴喇嘛於2022年7月28日在列城（Leh）主持講經法會時比出手勢。</em></p>
 
 英國克蘭菲爾德大學（Cranfield University）國防化學教授傑姬·阿哈萬（Prof Jackie Akhavan）在BBC播客節目《Curious Cases》中表示：「當你施加某種啟動因素，例如熱、光或火花，化學反應就會開始。」
 

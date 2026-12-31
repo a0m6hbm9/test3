@@ -106,6 +106,80 @@
 
 
 ---
+### 冰球女將普蘭、前駐美大使麥肯納以及人權領袖科特勒獲頒加拿大勛章最高榮譽
+
+*2026-12-31 21:38*
+
+其他獲加拿大勛章官佐和成員級別的，還包括加拿大首位亞裔參議員、提升社會對亞裔加拿大歷史認知的利德蕙。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/sports/16x9/marie-philip-poulin-ordre-canada.JPG?w=800&ssl=1&quality=75"></div>
+
+普蘭曾隨國家女子冰球隊奪得五枚奧運獎牌，其中三次擔任隊長。 照片：La Presse canadienne / Christopher Katsarov
+
+普蘭曾隨國家女子冰球隊奪得五枚奧運獎牌，其中三次擔任隊長。
+
+照片：La Presse canadienne / Christopher Katsarov
+
+總督宣布79人加入成為加拿大勛章新成員，當中三人獲最高“同伴”（Companion）級別，包括加拿大冰球傳奇人物普蘭（Marie-Philip Poulin）、駐美國大使麥肯納（Frank McKenna）以及人權領袖科特勒（Irwin Cotler）。
+
+加拿大勛章（Order of Canada）迎來60周年紀念，這是加拿大最高平民榮譽，用于彰顯對杰出人士在不同領域的表現。除了最高 同伴 級別，還有 官佐 （Officer）和 成員 （Member）級別。
+
+總督阿爾伯（Louise Arbour）今日將數十名來自體育、藝術、新聞、商業及人權領域的杰出人士列入榜單。
+
+總督在聲明中表示： 加拿大勛章的最新獲授者，體現了這種雄心與潛力的精神，展現了挑戰常規、突破界限的勇氣。他們各自以自己的方式，為建設明日加拿大的宏偉事業作出貢獻。
+
+普蘭曾隨國家女子冰球隊奪得五枚奧運獎牌，其中三次擔任隊長。今年2月在米蘭-科爾蒂納（Milano Cortina）冬奧會上，她以20個入球成為奧運會女子冰球歷史最佳射手。自2023年女子職業冰球聯賽（PWHL）成立以來，她一直 擔任蒙特利爾勝利隊（Montreal Victoire）隊長 ，并于2026年率隊奪得沃爾特杯（Walter Cup）。
+
+與普蘭一同獲得勛章最高榮譽的還有加拿大前駐美國大使麥肯納（Frank McKenna）以及人權領袖科特勒（Irwin Cotler）。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/frank-mckenna-53983.PNG?w=800&ssl=1&quality=75"></div><p align="center"><em>麥肯納（Frank McKenna）。</em></p>
+
+麥肯納（Frank McKenna）表示，在加美關系依然充滿不確定性的當下獲得這一榮譽，令他感慨良多。 照片：La Presse canadienne / Andrew Vaughan
+
+麥肯納（Frank McKenna）表示，在加美關系依然充滿不確定性的當下獲得這一榮譽，令他感慨良多。
+
+照片：La Presse canadienne / Andrew Vaughan
+
+麥肯納表示，能夠與少數獲得最高榮譽的人士并列 感到非常榮幸 ： 坦白說，在今年這樣一個作為加拿大人的自豪感空前高漲、我們都深感愛國的年份，能夠獲得國家的表彰非常令人欣慰。
+
+麥肯納曾在前總理馬丁（Paul Martin）執政期間擔任駐美大使。在此之前，他曾擔任新不倫瑞克省（New Brunswick）省長10年，并在其首次省長選舉中贏得了該省的全部席位。
+
+麥肯納表示，在加美關系依然充滿不確定性的當下獲得這一榮譽，令他感慨良多： 我深知我們所處的時代。我為加拿大人挺身而出、捍衛國家主權感到無比自豪。我從未見過加拿大人如此愛國，也從未見過他們如此愿意為國家作出犧牲。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/irwin-cotler-mariage-homosexuel-meme-sexe-canada-ministre-justice-canada.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>科特勒（Irwin Cotler）。</em></p>
+
+科特勒（Irwin Cotler）于2014年從公職退休后，仍積極致力于人權和國際司法倡導工作。 照片：La Presse canadienne / TOM HANSON
+
+科特勒（Irwin Cotler）于2014年從公職退休后，仍積極致力于人權和國際司法倡導工作。
+
+照片：La Presse canadienne / TOM HANSON
+
+科特勒同樣曾在馬丁政府任職，于2003年至2006年擔任司法部長兼總檢察長。他曾提出加拿大首個反種族主義國家司法倡議，推薦任命了加拿大首位猶太裔女性最高法院法官，并推行政策優先推進原住民和解。
+
+科特勒于2014年從公職退休，但仍積極致力于人權和國際司法倡導工作。他于2015年創立了人權中心（Raoul Wallenberg Centre for Human Rights），并繼續擔任國際主席。
+
+科特勒表示： 這份榮譽屬于我多年來有幸參與的案件與事業，也屬于我有幸代表和辯護的政治犯們。他們才是冒著生命危險的人。因此，無論我們能做些什么來保護他們，這份榮譽都屬于他們。
+
+他對加拿大人的寄語是，我們應該把世界看作一半善、一半惡： 因此，任何一天行善，就能讓天平從惡轉向善。既然我們每個人每天都能行善，我們每個人都能產生深遠的影響。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/vivienne-poy-speaking.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>利德蕙。</em></p>
+
+提升社會對亞裔加拿大歷史認知的加拿大第一位亞裔參議員利德蕙，亦獲官佐級別加拿大勛章。 照片：Radio-Canada / Photo courtesy of Vivienne Poy
+
+提升社會對亞裔加拿大歷史認知的加拿大第一位亞裔參議員利德蕙，亦獲官佐級別加拿大勛章。
+
+照片：Radio-Canada / Photo courtesy of Vivienne Poy
+
+其他獲加拿大勛章官佐和成員級別的，還包括加拿大第一位亞裔參議員、提升社會對亞裔加拿大歷史認知的利德蕙；人權記者組織（Journalists for Human Rights）總裁普爾弗（Rachel Pulfer）、80歲的前衛音樂人波普（Carole Pope），以及2020年榮獲普利策獎（Pulitzer Prize）的政治漫畫家布利特（Barry Blitt）。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/2x3/barry-blitt-cartoon-the-new-yorker.png?w=800&ssl=1&quality=75"></div><p align="center"><em>《紐約客》（The New Yorker）的漫畫。</em></p>
+
+布利特（Barry Blitt）于9月10日為《紐約客》（The New Yorker）創作的漫畫。 照片：The New Yorker
+
+布利特（Barry Blitt）于9月10日為《紐約客》（The New Yorker）創作的漫畫。
+
+
+---
 ### 元旦前夕，新一輪關稅威脅籠罩加拿大
 
 *2026-12-31 20:38*
@@ -320,6 +394,8 @@
 
 他說： 我們需要把一切準備好，但我們對這個機會感到非常興奮。在加拿大以及滑鐵盧的科學界生活，對我們來說將會非常棒。
 
+夫婦兩人的申請早在2024年12月遞交，但因安全審查而被拖延，他為此已多次推遲入學。
+
 聯邦法院法官吳瑤瑤（Avvy Yao-Yao Go）在12月4日的裁決書中寫道： 我認定申請人已完成了處理其申請所需的一切程序，而（移民）部長卻因仍不透明的原因擱置了他們的檔案。
 
 法官還斥責該部門在處理來自約旦河西岸的申請時間問題上缺乏透明度： 在我面前沒有任何證據表明為何會如此。移民部律師稱，加拿大移民、難民及公民部（IRCC） 無法提供處理時間，是因為該地區沖突不斷演變，這純粹是在猜測。
@@ -425,96 +501,6 @@ CBC News 早于2025年7月已采訪過阿拉，此后他已推遲入學。
 他表示，雖然目前的本地庫存能夠滿足患者的需求，但他們需要此前已預約的獻血者按時赴約，同時也需要更多免預約的獻血者前來。
 
 找尋就近的捐血中心及開放時間： https://at.blood.ca/updates/ （新窗口）
-
-
----
-### 聯合國安理會緊急會議上多國批評美國打擊古巴
-
-*2026-12-29 20:32*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Finternational-relations-79490.JPG&q=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
-
-在美國于前一天空襲古巴軍事設施后，聯合國安理會成員國召開會議，討論古巴局勢。 照片：Reuters / Eduardo Munoz
-
-在美國于前一天空襲古巴軍事設施后，聯合國安理會成員國召開會議，討論古巴局勢。
-
-照片：Reuters / Eduardo Munoz
-
-聯合國安理會就昨日凌晨美國對古巴發動的空襲舉行了緊急會議。美國常駐聯合國代表沃爾茨（Mike Waltz）在安理會上表示，總統特朗普打擊古巴是“履行職責”；而古巴常駐聯合國代表則要求安理會“堅定果斷地采取行動”，追究美方責任。
-
-美軍昨天摧毀了古巴哈瓦那（亦稱夏灣拿，Havana）港的一處古巴軍事設施和一座海軍造船廠，特朗普辯稱古巴對美國構成威脅，但古巴方面予以否認。
-
-襲擊引發國際廣泛批評，聯合國即將卸任的秘書長古特雷斯（António Guterres）譴責美國的打擊行動違反國際法，他呼吁 所有有關方面 停止進一步采取軍事行動，并強調古巴民眾一直承受著 深重的經濟和人道主義困難 。
-
-聯合國助理秘書長希亞里（Khaled Khiari）提及古巴當前的局勢，指由于長期結構性經濟挑戰以及基本資源的持續短缺，古巴民眾正面臨尤為艱難的時期，目前醫療保健、供水、食品分配和其他基本服務已受到影響，進一步軍事行動可能會造成 嚴重后果 。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fernesto-soberon-guzman-onu-conseil-securite-cuba-frappes-etats-unis.jpg&q=75"></div><p align="center"><em>古巴常駐聯合國代表古斯曼（Ernesto Soberón Guzmán）</em></p>
-
-古巴常駐聯合國代表古斯曼（Ernesto Soberón Guzmán）呼吁安理會堅定果斷地采取行動，追究美方的責任。。 照片：afp via getty images / LEONARDO MUNOZ
-
-古巴常駐聯合國代表古斯曼（Ernesto Soberón Guzmán）呼吁安理會堅定果斷地采取行動，追究美方的責任。。
-
-照片：afp via getty images / LEONARDO MUNOZ
-
-古巴常駐聯合國代表古斯曼（Ernesto Soberón Guzmán）表示古巴不對美國或任何其他國家構成威脅。他指出，除美國的燃料封鎖和已在這個島國造成巨大苦難與死亡的 集體懲罰 之外，美方還實施了這一 懦弱 的侵略行徑。他呼吁安理會 堅定果斷地采取行動 ，追究美方的責任。
-
-惟安理會最后在持續三個多小時的特別會議后，未有通過決議或表決，因為美國是安理會五個常任理事國之一，可以否決任何決議。而擁有193個成員國的聯合國大會，雖可以通過譴責決議，但聯大決議不具法律約束力，權威性遠不及安理會決議。
-
-在三小時的會議中，多國均作出譴責，俄羅斯代表涅邊賈（Vassily Nebenzia）表示，俄方譴責針對古巴的軍事行動，稱其是有預謀的、完全無端的非法武力使用。
-
-中國代表傅聰也譴責此次襲擊，稱其侵犯了古巴的主權，不僅對加勒比和拉美地區，也對全世界的和平與安全構成了嚴重威脅。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ffu-cong-antonio-guterres-onu-conseil-securite.JPG&q=75"></div><p align="center"><em>中國常駐聯合國代表傅聰向聯合國秘書長古特雷斯（António Guterres）致意。</em></p>
-
-中國常駐聯合國代表傅聰在會議前向聯合國秘書長古特雷斯（António Guterres）致意。 照片：Reuters / Eduardo Munoz
-
-中國常駐聯合國代表傅聰在會議前向聯合國秘書長古特雷斯（António Guterres）致意。
-
-照片：Reuters / Eduardo Munoz
-
-巴拿馬代表德阿爾瓦（Eloy Alfaro de Alba）指出，拉丁美洲和加勒比地區在全球糧食生產與供應，以及能源和原材料生產中發揮著重要作用。他說，是次軍事行動在加勒比地區引發的動蕩，可能會影響貿易流動，并對該地區乃至更廣泛地區的糧食安全造成嚴重影響。
-
-美國即將卸任的常駐聯合國代表沃爾茨為美國辯護，稱特朗普下令發動精確打擊是 履行職責 ， 旨在保護美國本土免受日益增長的進攻性軍事威脅 。
-
-他下達這個命令絕對沒錯，美國人民——尤其是古巴裔美國人——都為此向他鼓掌 ，他說。
-
-他表示，古巴政權的無人機威脅日增，且已曾 多次 收到要求其停止研發的警告。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmike-waltz-ambadassadeur-etats-unis-onu-conseil-securite-cuba-47588.jpg&q=75"></div><p align="center"><em>美國常駐聯合國代表沃爾茨（Mike Waltz）舉起一張他所稱的古巴海軍水面無人艇照片。</em></p>
-
-美國常駐聯合國代表沃爾茨（Mike Waltz）在聯合國安理會緊急會議上發言時，舉起一張他所稱的古巴海軍水面無人艇照片。 照片：afp via getty images / LEONARDO MUNOZ
-
-美國常駐聯合國代表沃爾茨（Mike Waltz）在聯合國安理會緊急會議上發言時，舉起一張他所稱的古巴海軍水面無人艇照片。
-
-期間，他展示了古巴擁有的精密水下無人潛航器照片，直指這些并非為自衛而制造。
-
-盡管沃爾茨大肆警告古巴無人機對美國及佛羅里達州以南航道構成的威脅，但他卻無法拿出任何證據，證明古巴有意將其用于進攻性用途。
-
-相反，他在發言中羅列的是過去六十年以來的威脅，而且過去30年，更沒有任何具體事例可舉。沃爾茨只在會上舉起一份美國國務院近期的報告，指古巴七十年來一直針對美國開展 持續的轉移視線行動 。惟這份百頁報告中，關于古巴所謂攻擊型無人機威脅的篇幅，僅只一句話。
-
-沃爾茨又表示，美國嚴厲的制裁措施中，設有出于人道主義的豁免條款，而且美國剛向古巴提供了一億美元的援助。
-
-沃爾茨在接受美國有線電視新聞網（CNN）采訪時表示，中國和俄羅斯在古巴擁有多個情報站點。
-
-他聲稱： 這些設施屬于軍民兩用性質，其中許多也可用于民用目的，情況極其復雜。中國和俄羅斯在古巴各自擁有18個站點，這些是規模最大的情報收集中心之一。
-
-2023年，美國媒體曾報道稱，中國自2019年以來一直在古巴運營情報站點。
-
-今晚美國總統特朗普將會見他在西半球最親密的一批盟友。他將為 美洲之盾 （Shield of the Americas）的領導人設宴——這是他組建的新型安全聯盟，由19個西半球國家組成。加拿大未參與該聯盟。
-
-而據特朗普透露，美國國務卿盧比奧（Marco Rubio）今天也將在某個時候與古巴高級官員通話。
-
-有專家質疑此次軍事行動能否促使古巴實現政權更迭。多倫多智庫 21世紀問題研究所 （Institute for 21st Century Questions）所長斯圖丁（Irvin Studin）提醒，不要輕信美國 解放受壓迫民眾 的說辭： 在接下來的幾周，美方會發出明確的威脅，會對資源提出要求，然后這場戲就會繼續演下去。
-
-他直言： 這不會是一場解放古巴民眾的行動。
-
-他認為，這次襲擊更多是為了在海外彰顯美國的主導地位。特朗普是在向整個西半球、包括加拿大在內傳遞一個信號。他又指，特朗普很可能是想在民主黨新年接管國會控制權之前采取這次軍事行動。
-
-在加拿大的古巴裔人士，對此次軍事行動表達了復雜的看法：有人認為這是實現這個社會主義國家政權更迭的必要之舉，也有人稱其毫無正當性。
-
-渥太華周一有兩場對立的示威活動，一場由 古巴裔加拿大人聯盟 （Cuban Canadians Coalition）組織，表示支持美國的行動；另一場由 渥太華古巴聯誼會 （Ottawa Cuban Connections）發起的示威，則譴責空襲。
-
-多倫多古巴外賣餐廳 Cubano Kings 的老板 Felix King 表示，感受十分復雜。全家人目前仍住在古巴的他說，家人正抱著 期待新事物到來 的希望。雖然擔心空襲會升級為戰爭，但古巴人民同時渴望自由。
 
 
 ---
@@ -4354,57 +4340,93 @@ PEQ項目曾于2025年11月被叫停，取而代之的是 技術工人甄選項�
 
 
 ---
-### 11歲男童成蒙古國藏傳佛教領袖
+### 聯合國安理會緊急會議上多國批評美國打擊古巴
 
-*2026-12-29 17:27*
+*2026-12-29 20:32*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Faltannar-reincarnation-jebtsundamba-khutuktu-bogd-gegeen-mongolia-buddhism-tibetan-dalai-lama.jpg&q=75"></div><p align="center"><em>A·阿爾坦納爾（A. Altannar)。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/international-relations-79490.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
-現年11歲的A·阿爾坦納爾（A. Altannar），成為蒙古國藏傳佛教的新任精神領袖哲布尊丹巴呼圖克圖（Jebtsundamba Khutuktu, 又稱博克多格根 , Bogd Gegeen）的第十世轉世靈童。 照片：ap photo/
+在美國于前一天空襲古巴軍事設施后，聯合國安理會成員國召開會議，討論古巴局勢。 照片：Reuters / Eduardo Munoz
 
-現年11歲的A·阿爾坦納爾（A. Altannar），成為蒙古國藏傳佛教的新任精神領袖哲布尊丹巴呼圖克圖（Jebtsundamba Khutuktu, 又稱博克多格根 , Bogd Gegeen）的第十世轉世靈童。
+在美國于前一天空襲古巴軍事設施后，聯合國安理會成員國召開會議，討論古巴局勢。
 
-蒙古國今天為一名11歲男童舉行坐床典禮，正式確認其為該國藏傳佛教最高領袖。這場儀式可能引發與北京方面的緊張關系。
+照片：Reuters / Eduardo Munoz
 
-這名未有完全公開姓名，僅以 A·阿爾坦納爾 （A. Altannar）為名字的新任精神領袖，成為蒙古國藏傳佛教的哲布尊丹巴呼圖克圖（Jebtsundamba Khutuktu, 又稱博克多格根 , Bogd Gegeen）的第十世轉世靈童。
+聯合國安理會就昨日凌晨美國對古巴發動的空襲舉行了緊急會議。美國常駐聯合國代表沃爾茨（Mike Waltz）在安理會上表示，總統特朗普打擊古巴是“履行職責”；而古巴常駐聯合國代表則要求安理會“堅定果斷地采取行動”，追究美方責任。
 
-在烏蘭巴托甘丹寺（Gandantegchenling Monastery），男童身穿華麗的金紅色僧袍，在資深僧侶的簇擁下出席坐床典禮。現場座無虛席，并通過電視向全國進行了現場直播。
+美軍昨天摧毀了古巴哈瓦那（亦稱夏灣拿，Havana）港的一處古巴軍事設施和一座海軍造船廠，特朗普辯稱古巴對美國構成威脅，但古巴方面予以否認。
 
-博克多格根是蒙古主要宗教——藏傳佛教的最高精神領袖。在遴選與坐床過程中，得到了藏傳佛教精神領袖達賴喇嘛的支持。
+襲擊引發國際廣泛批評，聯合國即將卸任的秘書長古特雷斯（António Guterres）譴責美國的打擊行動違反國際法，他呼吁 所有有關方面 停止進一步采取軍事行動，并強調古巴民眾一直承受著 深重的經濟和人道主義困難 。
 
-遴選藏傳佛教領袖一事成為中國政府與達賴喇嘛的角力。中國宣稱對藏傳佛教相關宗教事務擁有管轄權，并聲稱有權遴選其領袖。事實上，周二的典禮上，沒有出現任何蒙古政府官員或政界人士出席，很可能就是為了避免激怒北京。
+聯合國助理秘書長希亞里（Khaled Khiari）提及古巴當前的局勢，指由于長期結構性經濟挑戰以及基本資源的持續短缺，古巴民眾正面臨尤為艱難的時期，目前醫療保健、供水、食品分配和其他基本服務已受到影響，進一步軍事行動可能會造成 嚴重后果 。
 
-中國外交部發言人毛寧表示，中方已注意到此次坐床儀式，并補充說： （我們）敦促蒙方重視中方立場，堅決抵御外部勢力特別是達賴集團插手干預。
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/ernesto-soberon-guzman-onu-conseil-securite-cuba-frappes-etats-unis.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴常駐聯合國代表古斯曼（Ernesto Soberón Guzmán）</em></p>
 
-新任精神領袖出生于美國一個富裕家庭，并有一名雙胞胎兄弟。其家人和佛教領袖并未對外透露雙胞胎中哪一位才是真正的博格多格根，而且同時對兩個孩子進行栽培。
+古巴常駐聯合國代表古斯曼（Ernesto Soberón Guzmán）呼吁安理會堅定果斷地采取行動，追究美方的責任。。 照片：afp via getty images / LEONARDO MUNOZ
 
-他的父親欽楚倫（Altannar Chinchuluun）是蒙古國立大學的數學教授；母親納爾曼達赫（Munkhnasan Narmandakh）則是 蒙波利美特集團 （MonPolymet Group）的首席執行官。該企業起家于金礦開采，此后業務拓展至建筑材料領域。
+古巴常駐聯合國代表古斯曼（Ernesto Soberón Guzmán）呼吁安理會堅定果斷地采取行動，追究美方的責任。。
 
-達賴喇嘛早在2016年已宣布找到第十世哲布尊丹巴，并于2023年3月公開介紹這名男童。
+照片：afp via getty images / LEONARDO MUNOZ
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmongolie-oulanbator-dalai-lama.jpg&q=75"></div><p align="center"><em>達賴喇嘛。</em></p>
+古巴常駐聯合國代表古斯曼（Ernesto Soberón Guzmán）表示古巴不對美國或任何其他國家構成威脅。他指出，除美國的燃料封鎖和已在這個島國造成巨大苦難與死亡的 集體懲罰 之外，美方還實施了這一 懦弱 的侵略行徑。他呼吁安理會 堅定果斷地采取行動 ，追究美方的責任。
 
-達賴喇嘛2016年在蒙古烏蘭巴托宣布，找到第十世哲布尊丹巴。 照片：Reuters
+惟安理會最后在持續三個多小時的特別會議后，未有通過決議或表決，因為美國是安理會五個常任理事國之一，可以否決任何決議。而擁有193個成員國的聯合國大會，雖可以通過譴責決議，但聯大決議不具法律約束力，權威性遠不及安理會決議。
 
-達賴喇嘛2016年在蒙古烏蘭巴托宣布，找到第十世哲布尊丹巴。
+在三小時的會議中，多國均作出譴責，俄羅斯代表涅邊賈（Vassily Nebenzia）表示，俄方譴責針對古巴的軍事行動，稱其是有預謀的、完全無端的非法武力使用。
 
-我將努力不辜負大家的信任，勤勉修習佛法，致力于造福佛教和一切眾生 ，男童在周二的坐床典禮上對公眾說道。
+中國代表傅聰也譴責此次襲擊，稱其侵犯了古巴的主權，不僅對加勒比和拉美地區，也對全世界的和平與安全構成了嚴重威脅。
 
-人權倡導組織西藏觀察（Tibet Watch）成員桑德斯（Kate Saunders）表示，博克多格根是一個始于1639年的轉世法脈，初代哲布尊丹巴扎納巴扎爾（Jebtsundamba Zanabazar）是成吉思汗的后裔。歷史上博克多格根曾負上政治角色，1911年蒙古脫離清朝獨立時，第八世博克多格根就曾擔任獨立后蒙古的最高統治者。
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/fu-cong-antonio-guterres-onu-conseil-securite.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>中國常駐聯合國代表傅聰向聯合國秘書長古特雷斯（António Guterres）致意。</em></p>
 
-周二的坐床典禮正值第八世博格多格根登基115周年暨蒙古獨立日，凸顯了儀式背后的政治意義。
+中國常駐聯合國代表傅聰在會議前向聯合國秘書長古特雷斯（António Guterres）致意。 照片：Reuters / Eduardo Munoz
 
-來自全國各地的信徒紛紛趕往現場，一睹新任精神領袖的風采。一位自稱多爾金（Doljin）的80歲老婦人表示，她驅車超過400公里，只為參加活動： 昨天一聽說活佛要坐床的消息，我和兒子就開了一整天的車趕過來。我想在去世前親眼見到他。現在我的心愿終于達成了。
+中國常駐聯合國代表傅聰在會議前向聯合國秘書長古特雷斯（António Guterres）致意。
 
-中國與達賴喇嘛在藏傳佛教領袖的遴選問題上，發生過沖突。
+照片：Reuters / Eduardo Munoz
 
-1995年，中國拒絕了達賴喇嘛認定的班禪喇嘛（藏傳佛教地位僅次于達賴喇嘛的領袖）人選，另行冊立了自己的候選人。
+巴拿馬代表德阿爾瓦（Eloy Alfaro de Alba）指出，拉丁美洲和加勒比地區在全球糧食生產與供應，以及能源和原材料生產中發揮著重要作用。他說，是次軍事行動在加勒比地區引發的動蕩，可能會影響貿易流動，并對該地區乃至更廣泛地區的糧食安全造成嚴重影響。
 
-盡管博克多格根并不負責遴選下一世達賴喇嘛，但桑德斯說今次認定一位新的藏傳佛教高級領袖意義重大： 一位不受北京控制的、得到公認的博克多格根，未來可能會為在自由環境下尋訪到的達賴喇嘛轉世靈童賦予合法性。
+美國即將卸任的常駐聯合國代表沃爾茨為美國辯護，稱特朗普下令發動精確打擊是 履行職責 ， 旨在保護美國本土免受日益增長的進攻性軍事威脅 。
 
-2016年，達賴喇嘛在訪問蒙古期間，宣布已認定第十世博克多格根。中國為表反對，關閉了中蒙邊境。蒙古是一個內陸國家，經濟高度依賴礦產資源出口，臨時限制措施對蒙古造成了沉重打擊。
+他下達這個命令絕對沒錯，美國人民——尤其是古巴裔美國人——都為此向他鼓掌 ，他說。
 
-自1959年達賴喇嘛及其他藏人因西藏爆發武裝沖突而流亡海外后，北京與達賴喇嘛之間的關系緊張。北京將達賴喇嘛視為企圖將西藏從中國分裂出去的危險分子，并對西藏地區的文化與宗教生活實施了嚴格管控。而藏人權利組織則指責中國政府鼓勵其他地區民眾遷入西藏，試圖借此抹殺西藏的佛教文化與語言。
+他表示，古巴政權的無人機威脅日增，且已曾 多次 收到要求其停止研發的警告。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mike-waltz-ambadassadeur-etats-unis-onu-conseil-securite-cuba-47588.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國常駐聯合國代表沃爾茨（Mike Waltz）舉起一張他所稱的古巴海軍水面無人艇照片。</em></p>
+
+美國常駐聯合國代表沃爾茨（Mike Waltz）在聯合國安理會緊急會議上發言時，舉起一張他所稱的古巴海軍水面無人艇照片。 照片：afp via getty images / LEONARDO MUNOZ
+
+美國常駐聯合國代表沃爾茨（Mike Waltz）在聯合國安理會緊急會議上發言時，舉起一張他所稱的古巴海軍水面無人艇照片。
+
+期間，他展示了古巴擁有的精密水下無人潛航器照片，直指這些并非為自衛而制造。
+
+盡管沃爾茨大肆警告古巴無人機對美國及佛羅里達州以南航道構成的威脅，但他卻無法拿出任何證據，證明古巴有意將其用于進攻性用途。
+
+相反，他在發言中羅列的是過去六十年以來的威脅，而且過去30年，更沒有任何具體事例可舉。沃爾茨只在會上舉起一份美國國務院近期的報告，指古巴七十年來一直針對美國開展 持續的轉移視線行動 。惟這份百頁報告中，關于古巴所謂攻擊型無人機威脅的篇幅，僅只一句話。
+
+沃爾茨又表示，美國嚴厲的制裁措施中，設有出于人道主義的豁免條款，而且美國剛向古巴提供了一億美元的援助。
+
+沃爾茨在接受美國有線電視新聞網（CNN）采訪時表示，中國和俄羅斯在古巴擁有多個情報站點。
+
+他聲稱： 這些設施屬于軍民兩用性質，其中許多也可用于民用目的，情況極其復雜。中國和俄羅斯在古巴各自擁有18個站點，這些是規模最大的情報收集中心之一。
+
+2023年，美國媒體曾報道稱，中國自2019年以來一直在古巴運營情報站點。
+
+今晚美國總統特朗普將會見他在西半球最親密的一批盟友。他將為 美洲之盾 （Shield of the Americas）的領導人設宴——這是他組建的新型安全聯盟，由19個西半球國家組成。加拿大未參與該聯盟。
+
+而據特朗普透露，美國國務卿盧比奧（Marco Rubio）今天也將在某個時候與古巴高級官員通話。
+
+有專家質疑此次軍事行動能否促使古巴實現政權更迭。多倫多智庫 21世紀問題研究所 （Institute for 21st Century Questions）所長斯圖丁（Irvin Studin）提醒，不要輕信美國 解放受壓迫民眾 的說辭： 在接下來的幾周，美方會發出明確的威脅，會對資源提出要求，然后這場戲就會繼續演下去。
+
+他直言： 這不會是一場解放古巴民眾的行動。
+
+他認為，這次襲擊更多是為了在海外彰顯美國的主導地位。特朗普是在向整個西半球、包括加拿大在內傳遞一個信號。他又指，特朗普很可能是想在民主黨新年接管國會控制權之前采取這次軍事行動。
+
+在加拿大的古巴裔人士，對此次軍事行動表達了復雜的看法：有人認為這是實現這個社會主義國家政權更迭的必要之舉，也有人稱其毫無正當性。
+
+渥太華周一有兩場對立的示威活動，一場由 古巴裔加拿大人聯盟 （Cuban Canadians Coalition）組織，表示支持美國的行動；另一場由 渥太華古巴聯誼會 （Ottawa Cuban Connections）發起的示威，則譴責空襲。
+
+多倫多古巴外賣餐廳 Cubano Kings 的老板 Felix King 表示，感受十分復雜。全家人目前仍住在古巴的他說，家人正抱著 期待新事物到來 的希望。雖然擔心空襲會升級為戰爭，但古巴人民同時渴望自由。
 
 
 ---
@@ -4724,13 +4746,67 @@ Radio Canada International.
 
 
 ---
+### 11歲男童成蒙古國藏傳佛教領袖
+
+*2026-12-29 17:27*
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/altannar-reincarnation-jebtsundamba-khutuktu-bogd-gegeen-mongolia-buddhism-tibetan-dalai-lama.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A·阿爾坦納爾（A. Altannar)。</em></p>
+
+現年11歲的A·阿爾坦納爾（A. Altannar），成為蒙古國藏傳佛教的新任精神領袖哲布尊丹巴呼圖克圖（Jebtsundamba Khutuktu, 又稱博克多格根 , Bogd Gegeen）的第十世轉世靈童。 照片：ap photo/
+
+現年11歲的A·阿爾坦納爾（A. Altannar），成為蒙古國藏傳佛教的新任精神領袖哲布尊丹巴呼圖克圖（Jebtsundamba Khutuktu, 又稱博克多格根 , Bogd Gegeen）的第十世轉世靈童。
+
+蒙古國今天為一名11歲男童舉行坐床典禮，正式確認其為該國藏傳佛教最高領袖。這場儀式可能引發與北京方面的緊張關系。
+
+這名未有完全公開姓名，僅以 A·阿爾坦納爾 （A. Altannar）為名字的新任精神領袖，成為蒙古國藏傳佛教的哲布尊丹巴呼圖克圖（Jebtsundamba Khutuktu, 又稱博克多格根 , Bogd Gegeen）的第十世轉世靈童。
+
+在烏蘭巴托甘丹寺（Gandantegchenling Monastery），男童身穿華麗的金紅色僧袍，在資深僧侶的簇擁下出席坐床典禮。現場座無虛席，并通過電視向全國進行了現場直播。
+
+博克多格根是蒙古主要宗教——藏傳佛教的最高精神領袖。在遴選與坐床過程中，得到了藏傳佛教精神領袖達賴喇嘛的支持。
+
+遴選藏傳佛教領袖一事成為中國政府與達賴喇嘛的角力。中國宣稱對藏傳佛教相關宗教事務擁有管轄權，并聲稱有權遴選其領袖。事實上，周二的典禮上，沒有出現任何蒙古政府官員或政界人士出席，很可能就是為了避免激怒北京。
+
+中國外交部發言人毛寧表示，中方已注意到此次坐床儀式，并補充說： （我們）敦促蒙方重視中方立場，堅決抵御外部勢力特別是達賴集團插手干預。
+
+新任精神領袖出生于美國一個富裕家庭，并有一名雙胞胎兄弟。其家人和佛教領袖并未對外透露雙胞胎中哪一位才是真正的博格多格根，而且同時對兩個孩子進行栽培。
+
+他的父親欽楚倫（Altannar Chinchuluun）是蒙古國立大學的數學教授；母親納爾曼達赫（Munkhnasan Narmandakh）則是 蒙波利美特集團 （MonPolymet Group）的首席執行官。該企業起家于金礦開采，此后業務拓展至建筑材料領域。
+
+達賴喇嘛早在2016年已宣布找到第十世哲布尊丹巴，并于2023年3月公開介紹這名男童。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mongolie-oulanbator-dalai-lama.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>達賴喇嘛。</em></p>
+
+達賴喇嘛2016年在蒙古烏蘭巴托宣布，找到第十世哲布尊丹巴。 照片：Reuters
+
+達賴喇嘛2016年在蒙古烏蘭巴托宣布，找到第十世哲布尊丹巴。
+
+我將努力不辜負大家的信任，勤勉修習佛法，致力于造福佛教和一切眾生 ，男童在周二的坐床典禮上對公眾說道。
+
+人權倡導組織西藏觀察（Tibet Watch）成員桑德斯（Kate Saunders）表示，博克多格根是一個始于1639年的轉世法脈，初代哲布尊丹巴扎納巴扎爾（Jebtsundamba Zanabazar）是成吉思汗的后裔。歷史上博克多格根曾負上政治角色，1911年蒙古脫離清朝獨立時，第八世博克多格根就曾擔任獨立后蒙古的最高統治者。
+
+周二的坐床典禮正值第八世博格多格根登基115周年暨蒙古獨立日，凸顯了儀式背后的政治意義。
+
+來自全國各地的信徒紛紛趕往現場，一睹新任精神領袖的風采。一位自稱多爾金（Doljin）的80歲老婦人表示，她驅車超過400公里，只為參加活動： 昨天一聽說活佛要坐床的消息，我和兒子就開了一整天的車趕過來。我想在去世前親眼見到他。現在我的心愿終于達成了。
+
+中國與達賴喇嘛在藏傳佛教領袖的遴選問題上，發生過沖突。
+
+1995年，中國拒絕了達賴喇嘛認定的班禪喇嘛（藏傳佛教地位僅次于達賴喇嘛的領袖）人選，另行冊立了自己的候選人。
+
+盡管博克多格根并不負責遴選下一世達賴喇嘛，但桑德斯說今次認定一位新的藏傳佛教高級領袖意義重大： 一位不受北京控制的、得到公認的博克多格根，未來可能會為在自由環境下尋訪到的達賴喇嘛轉世靈童賦予合法性。
+
+2016年，達賴喇嘛在訪問蒙古期間，宣布已認定第十世博克多格根。中國為表反對，關閉了中蒙邊境。蒙古是一個內陸國家，經濟高度依賴礦產資源出口，臨時限制措施對蒙古造成了沉重打擊。
+
+自1959年達賴喇嘛及其他藏人因西藏爆發武裝沖突而流亡海外后，北京與達賴喇嘛之間的關系緊張。北京將達賴喇嘛視為企圖將西藏從中國分裂出去的危險分子，并對西藏地區的文化與宗教生活實施了嚴格管控。而藏人權利組織則指責中國政府鼓勵其他地區民眾遷入西藏，試圖借此抹殺西藏的佛教文化與語言。
+
+
+---
 ### 美國空襲古巴：飛往加勒比海及拉丁美洲航班或延長
 
 *2026-12-28 21:59*
 
 實時航班追蹤網站Flight Aware的地圖顯示，航班似乎都繞古巴島而飛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fwestjet-air-canada.png&q=75"></div><p align="center"><em>加航及西捷的班機。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/westjet-air-canada.png?w=800&ssl=1&quality=75"></div><p align="center"><em>加航及西捷的班機。</em></p>
 
 加航、波特航空（Porter）、西捷和越洋周一均表示，由于需要繞飛古巴，往返加勒比海及拉丁美洲鄰國的航班可能會受到影響。 照片：CBC
 
@@ -4746,7 +4822,7 @@ Radio Canada International.
 
 美國往返古巴的主要航空樞紐邁阿密國際機場表示，除受空域限制影響導致其他航班延誤外，周一上午飛往古巴的航班已全部取消。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fvoyageurs-aeroport-31820.jpg&q=75"></div><p align="center"><em>美國邁阿密國際機場。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/voyageurs-aeroport-31820.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國邁阿密國際機場。</em></p>
 
 美國邁阿密國際機場周一上午飛往古巴的航班已全部取消。 照片：Getty Images / CHANDAN KHANNA
 
@@ -4758,7 +4834,7 @@ Radio Canada International.
 
 自年初委內瑞拉總統馬杜羅（Nicolás Maduro）被美國逮捕、古巴被切斷委內瑞拉石油供應并陷入燃料短缺后，加拿大航空、西捷航空和越洋航空（Air Transat）此前已無限期取消飛往古巴的航線。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcuba-frappe-etats-unis-militaires-trump-havane-92161.jpg&q=75"></div><p align="center"><em>美國空襲古巴造成的破壞。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/cuba-frappe-etats-unis-militaires-trump-havane-92161.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國空襲古巴造成的破壞。</em></p>
 
 美國空襲古巴造成的破壞。 照片：Associated Press / Ramon Espinosa
 
@@ -4796,7 +4872,7 @@ Radio Canada International.
 
 自從網上購物及不同的促銷活動、如 Cyber Monday 及 Black Friday 出現后，節禮日/拆禮物日（Boxing Day）爭相購物的人群已大減。不過，不少中小企仍然愿意努力經營節禮日。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/josee-primeau-viviane-leblanc-employees-spin-it.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>蒙克頓的 Spin-It Records & Video 唱片店。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjosee-primeau-viviane-leblanc-employees-spin-it.jpg&q=75"></div><p align="center"><em>蒙克頓的 Spin-It Records & Video 唱片店。</em></p>
 
 蒙克頓的 Spin-It Records & Video 唱片店，在圣誕后的周末仍來"涌進店"的客人。 照片：Radio-Canada / Emilie David
 
@@ -4824,7 +4900,7 @@ Radio Canada International.
 
 蒙克頓的 Spin-It Records & Video 唱片店的顧客拉巴里（Andry Rabary）解釋說： 我本來就想好了要在這里買東西，后來發現商場里的價格貴得多，所以決定來這里。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/andry-rabary-client-spin-it-moncton.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fandry-rabary-client-spin-it-moncton.jpg&q=75"></div>
 
 唱片店的顧客拉巴里（Andry Rabary）。 照片：Radio-Canada / Emilie David
 
@@ -4838,7 +4914,7 @@ Radio Canada International.
 
 勒珀蒂解釋道： 我們有常客……也有通過社交媒體和口碑發現我們的新客人。因此，我們不僅更新了客戶群，也結識了更多新朋友。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/stephane-lepetit-maison-saveurs.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>蒙克頓市奶酪店 Maison des Saveurs店主勒珀蒂（Stéphane Lepetit）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fstephane-lepetit-maison-saveurs.jpg&q=75"></div><p align="center"><em>蒙克頓市奶酪店 Maison des Saveurs店主勒珀蒂（Stéphane Lepetit）。</em></p>
 
 蒙克頓市奶酪店 Maison des Saveurs店主勒珀蒂（Stéphane Lepetit）說，圣誕節是一年中最重要的時期。 照片：Radio-Canada / Emilie David
 
@@ -4866,7 +4942,7 @@ Radio Canada International.
 
 這項 令美國總統特朗普陷入兩難的法案 ，是為防止中國在內的外國對手獲取美國尖端技術。法案此前在國會獲得兩黨一致通過，因為議員對 英偉達（亦稱輝達，Nvidia）丑聞 、以及特朗普政府處理芯片流入中國的方式均感到憤怒。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/donald-trump-xi-jinping-67969.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>中國國家主席習近平與美國總統特朗普。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fdonald-trump-xi-jinping-67969.JPG&q=75"></div><p align="center"><em>中國國家主席習近平與美國總統特朗普。</em></p>
 
 美國總統特朗普一直致力與中國國家主席習近平保持良好關系。 照片：Reuters / Jonathan Ernst
 
@@ -5168,7 +5244,7 @@ Radio Canada International.
 
 卡尼譴責俄羅斯發射了一枚"極可能"是巡航導彈的物體闖入芬蘭領空。他在聲明中贊揚芬蘭軍隊擊落導彈，并稱此次入侵事件是俄羅斯的最新挑釁，警示加拿大及其盟友在俄羅斯入侵烏克蘭數年后仍面臨持續威脅。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Frussia-ukraine-war-32231.png&q=75"></div><p align="center"><em>戰斗機攔截一個疑似巡航導彈的物體。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/russia-ukraine-war-32231.png?w=800&ssl=1&quality=75"></div><p align="center"><em>戰斗機攔截一個疑似巡航導彈的物體。</em></p>
 
 由戰斗機飛行員拍攝的照片顯示，12月23日，芬蘭空軍在芬蘭中部哈武卡邁基（Havukkamäki）地區攔截一個疑似巡航導彈的物體。 照片： (llmavoimat/The Associated Press)
 
@@ -5213,38 +5289,6 @@ Radio Canada International.
 不過，烏克蘭無人機也曾出現偏航。近幾個月，除了在芬蘭邊境附近飛行并墜毀在該國外，基輔的無人機還撞擊了愛沙尼亞一家發電廠的煙囪，擊中拉脫維亞的空燃料罐，并被駐扎在立陶宛的羅馬尼亞戰斗機擊落。
 
 烏克蘭對此表示歉意，稱這些無人機當時正在瞄準俄羅斯境內的軍事目標，但受俄羅斯的電子干擾而偏離航線
-
-
----
-### 卡尼圣誕致辭：頌揚加拿大團結
-
-*2026-12-25 15:27*
-
-卡尼沒有提及一年來加拿大應對的國際局面，只強調加拿大人在有需要時會互助的韌性。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/mark-carney-noel-canada-voeux.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>總理卡尼。</em></p>
-
-總理卡尼圣誕致辭。 照片：Radio-Canada
-
-總理卡尼在圣誕節致辭中提醒加拿大人，國家在團結一致時最為強大。
-
-卡尼表示，加拿大人每天都在實踐同情、謙遜與為人服務的價值觀——無論是迎接逃離野火的家庭、幫助無家可歸者，還是投入時間和精力照顧所愛之人。
-
-他說，加拿大人珍視彼此肩負的責任，并深知 團結更強 的道理。
-
-過去一年，加拿大與美國陷入持續的貿易戰，卡尼政府則致力于推動出口多元化，并與歐盟建立更緊密的聯系。
-
-卡尼表示，節假日提供了一個放慢腳步、享受與親人相伴，以及銘記 最重要之事 的機會。
-
-他說，當加拿大人心懷善意時，善意便會增長；當加拿大人團結一致時，團結便會增強。
-
-至於英國國王查爾斯三世周五發表了他的第五次圣誕致辭。
-
-查爾斯在致辭中回顧了曾祖父喬治五世1932年在英國廣播公司首次發表的圣誕廣播講話，以此引出核心主題：在瞬息萬變的時代，珍惜讓我們之所以為人的本質。
-
-盡管全文沒有直接點名人工智能，但他提醒人們，新科技發展日益迅速，既有帶來巨大福祉的潛力，也可能造成嚴重危害。
-
-他說，今年在各地訪問中最打動他的，不是寫進電腦代碼或嵌入芯片的東西，而是人們無私的人性。
 
 
 ---

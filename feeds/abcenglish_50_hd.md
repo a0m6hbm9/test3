@@ -1,3 +1,43 @@
+### Spirit overcomes injury to clinch WNBL thriller against Fire
+
+*2026-12-31 21:34*
+
+The Bendigo Spirit sends a warning shot to its WNBL rivals by ending Townsville Fire's 12-game winning streak.
+
+標籤：WNBL、Basketball、Sport
+
+
+---
+### After grim 2026, SA road safety advocates call for strategy rethink
+
+*2026-12-31 21:31｜Thomas Kelsall*
+
+Ninety-eight people lost their lives on South Australian roads last year, prompting calls for a "reset" in road safety strategy.
+
+標籤：Road Accidents and Incidents
+
+
+---
+### Baz is 'a real data guy' who loves his job as an island 'weather walker'
+
+*2026-12-31 21:20｜Lucy Loram and Kirrin McKechnie*
+
+Every day, without fail, Baz Brown sets off at 9am and follows a well-trodden path to collect rainfall, temperature and surf data for the Bureau of Meteorology. There are no sleep-ins or holidays, but he wouldn't change a thing.
+
+標籤：Weather
+
+
+---
+### The existential challenge facing Perth musicians amid AI, venue closures
+
+*2026-12-31 21:19｜Kenith Png*
+
+Perth has lost over a third of its live music venues in just 10 years. Despite this — as well as the threat of AI, and rising costs — musicians are refusing to give up.
+
+標籤：Music、Performing Arts、Arts Events、Music Industry
+
+
+---
 ### Cooler change on the way for south-east Queensland
 
 *2026-12-31 21:17｜Jason Dasey, Liam Walsh, and Emma Johnson*
@@ -48,7 +88,7 @@ A bushfire sparked by a band of dry lightning in the state's remote south-west h
 
 
 ---
-### Inside Havana, some fear more bombs as Trump keeps Cuba guessing
+### 'I've never been able to buy a toy': Cuban mother despairs for kids' future
 
 *2026-12-31 20:47｜Kamin Gock and Bradley McLennan*
 
@@ -118,7 +158,7 @@ Pregnant and in custody, Sydney mother Sarah wondered how she would build a posi
 
 
 ---
-### Base jumper successfully alters will by video day before dying
+### Base jumper who suffered catastrophic injuries used video to change will
 
 *2026-12-31 19:11｜Eva Blandis*
 
@@ -198,50 +238,10 @@ Quolls once inhabited large parts of mainland Australia, but many people are unf
 
 
 ---
-### Murder file of Melbourne gangland figure released
+### A key figure in Melbourne's early mafia days stabbed a good Samaritan to death
 
 *2026-12-31 18:18｜Tim Callanan*
 
 Michele Scriva was a key figure in the early days of Melbourne's mafia, but the murder that saw him sentenced to death had no links to the criminal underworld.
 
 標籤：History
-
-
----
-### Experts push for greater awareness around childhood developmental regression
-
-*2026-12-31 18:07｜Alexandra Alvaro*
-
-Hux's parents Liska and Kel Bendon soon learned their son was experiencing what is known as developmental regression, estimated to affect at least one child a day in Australia.
-
-標籤：Children's Health、Autism Spectrum Disorder、Alzheimer's and Dementia
-
-
----
-### Four tips to win a pay rise this year — including using AI to help you
-
-*2026-12-31 18:00｜Jessica Irvine*
-
-Whether it's AI bots coming to steal your job or the growing queue of jobless Australians, employees have more than a few reasons to feel a bit nervous entering into pay negotiations this year.
-
-標籤：Personal Finance、Cost of Living、New Year
-
-
----
-### Popovic named coach of South Korean club after Socceroos exit
-
-*2026-12-31 16:43*
-
-Just days after leaving his post with the Socceroos, Tony Popovich confirms his move to South Korean club football.
-
-標籤：Sport
-
-
----
-### The 2006 super 'surprise' that shocked the finance minister
-
-*2026-12-31 14:10｜Lexie Jeuniewic*
-
-It's budget night in 2006, and a bombshell is coming. Even the finance minister is in the dark.
-
-標籤：Federal Government、Government and Politics、Federal Parliament

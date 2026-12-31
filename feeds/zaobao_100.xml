@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.zaobao.com.sg/</id>
   <title>聯合早報（新報業媒體信託 SPH Media）</title>
-  <updated>2027-01-01T01:05:55+08:00</updated>
+  <updated>2027-01-01T05:00:00+08:00</updated>
   <author>
     <name>聯合早報（新報業媒體信託 SPH Media）</name>
   </author>
@@ -564,6 +564,29 @@
     <published>2026-12-31T18:58:51+08:00</published>
   </entry>
   <entry>
+    <id>https://www.zaobao.com.sg/news/china/story20270101-10231683</id>
+    <title>韩咏红：广州医生谭秦东之死</title>
+    <updated>2027-01-01T05:00:00+08:00</updated>
+    <author>
+      <name>韩咏红</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F74087642dd8e4fddd31e06bea8fd26893c958cb2f90693983753f38e30da659f%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p>谭秦东医生因心衰引发全身多器官衰竭，在重症监护室治疗了半个多月后终抢救无效，去年12月28日早上9点离世。图为谭秦东。 （取自谭秦东微博）
+</p>
+<p>2026年末，一名47岁的医生在广州与世长辞，引起舆论界震动。
+</p>
+<p>谭秦东医生的妻子在社媒发布讣告，宣布谭医生因心衰引发全身多器官衰竭，在重症监护室治疗了半个多月后终抢救无效，28日早上9点离世。
+</p>
+<p>他是八年前轰动一时的“鸿茅药酒事件”当事人。2017年12月19日，谭秦东在网上发布了一篇题为《中国神酒“鸿毛药酒”，来自天堂的毒药》（编注：原文就是“鸿毛”），在他那只有五个粉丝的账号里，文章的阅读量只有2000多。20天后，内蒙古自治区乌兰察布市凉城县公安，不远千里到广州把他强行抓捕。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/china/story20270101-10231683"/>
+    <summary>2026年末，一名47岁的医生在广州与世长辞，引起舆论界震动。</summary>
+    <category term="广州"/>
+    <category term="医生"/>
+    <published>2027-01-01T05:00:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261231-10231843</id>
     <title>习近平2027年新年贺词聚焦AI发展 谈中俄美会晤与解放军建军百年</title>
     <updated>2026-12-31T12:34:09+00:00</updated>
@@ -894,27 +917,6 @@
     <category term="中共"/>
     <category term="下午察"/>
     <published>2026-12-31T17:41:01+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/china/story20261231-10231284</id>
-    <title>刚果共和国总统下周访华七天</title>
-    <updated>2026-12-31T09:35:52+00:00</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1e811cb2185651ae1a1b9afe4d7b0f25ce2d2cb5878983ef605522b7e74f3910%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
-</p>
-<p>刚果共和国总统德尼·萨苏－恩格索（Denis Sassou Nguesso）将从下星期二（1月5日）起对中国进行为期七天的国事访问。图为德尼·萨苏－恩格索2026年10月29日在俄罗斯莫斯科出席第三届俄罗斯—非洲峰会。 （路透社档案照片）
-</p>
-<p>刚果共和国总统德尼·萨苏－恩格索（Denis Sassou Nguesso）将从下星期二（1月5日）起对中国进行为期七天的国事访问。
-</p>
-<p>中国外交部星期四（12月31日）宣布，应中国国家主席习近平邀请，德尼·萨苏－恩格索将于2027年1月5日至11日访华。
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/china/story20261231-10231284"/>
-    <summary>刚果共和国总统德尼·萨苏－恩格索（Denis Sassou Nguesso）将从下星期二（1月5日）起对中国进行为期七天的国事访问。</summary>
-    <category term="中国"/>
-    <category term="刚果"/>
-    <published>2026-12-31T17:35:52+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261231-10232167</id>
@@ -1355,6 +1357,109 @@
     <published>2026-12-31T17:43:57+08:00</published>
   </entry>
   <entry>
+    <id>https://www.zaobao.com.sg/finance/singapore/story20270101-10147708</id>
+    <title>房贷会更贵？股市能回升？我的钱还安全吗？2027年五大财经看点</title>
+    <updated>2027-01-01T05:00:00+08:00</updated>
+    <author>
+      <name>甘田</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F49fc8f0b3c0b37771c1df9ed6924a719ec5f390ca9f5b90b6118e55794296e05%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p align="center"><em>从本地放眼区域经济，新柔地铁预计2月通车，新加坡也将接任亚细安轮值主席国。往返新柔两地的生活方式和经贸合作，都有什么新的发展值得关注？ （海峡时报）</em>
+</p>
+<p>2026年，美联储重启加息，海指攀上新高后大幅回落。踏入2027年，手握股票的投资者能否等到股市回升？准备买房的人，又会面对怎样的房价和借贷成本？
+</p>
+<p>从本地放眼区域经济， 新柔地铁 预计2月通车，新加坡也将接任亚细安轮值主席国。往返新柔两地的生活方式和经贸合作，会迎来什么变化？
+</p>
+<p>《联合早报》综合金融机构和受访者的分析，带你展望2027年五大财经看点：
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0e03aebb5e2dd9ec6c635b4c08ee4332d8e33ff26850bb779038de578021d5d7&q=75"/>
+</p>
+<p align="center"><em>值得一提的是，银行的浮动利率房贷通常以复利SORA加上贷款利差计算，有房贷的读者还须留意实际房贷利率的变化。（档案图片）</em>
+</p>
+<p>原本盼着利率下降的屋主，2027年可能还得为房贷开支多作打算。 美联储 在2026年9月和12月两度加息，把政策利率目标区间提高到4%至4.25%。
+</p>
+<p>2027年会加息几次？大华银行和华侨银行的研究团队都预测两次，每次0.25个百分点，但前者认为会在1月和3月，后者认为会在1月和4月。星展集团研究团队则预计第一季再加息一次后暂停。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5ae4ea1477ce27a8eed6878fc29b5b9bfb2bc5778341481c8d1f78429fce3a4b&q=75"/>
+</p>
+<p align="center"><em>金价四年来首录年度跌幅 分析师看好明年回升至最高5000美元</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe524ff53a6fba3d24fb940f5106e442b4e80b701e7467d4b1c05ff3ac1e0a42a&q=75"/>
+</p>
+<p align="center"><em>海指2027年能否再创新高？金融机构最高看至6200点</em>
+</p>
+<p>美国加息会影响全球资金和利率走势，新加坡利率也可能受到牵动。大华银行研究团队预计，三个月复利新元隔夜利率（SORA）将从2027年首季的1.56%，逐季升至第四季的1.70%。
+</p>
+<p>华侨银行汇率及利率策略主管张淑娴也预计，隔夜SORA到2027年底将在1.7%左右波动。
+</p>
+<p>屋主看来要做好准备迎接较高利率，但目前看来不会回到2023年至2024年的高利率时代，当时三个月SORA最高超过3.7%，房贷利率可高达4.5%至4.6%。
+</p>
+<p>2026年9月， 海指 一度突破5800点，随后大幅回落。经历这一轮起伏， 投资者在2027年还有机会看到海指再创新高吗？ 多家金融机构对后市仍持乐观看法。
+</p>
+<p>摩根大通分析师团队把海指2027年的基本情境目标定在6000点，乐观情况下可达6200点。
+</p>
+<p>星展集团研究团队预计海指2027年底可达5550点，花旗研究团队则给出5325点的目标，对2027年上半年的新加坡股市的态度趋于谨慎。
+</p>
+<p>占海指逾半权重的三大 银行股 能否重拾涨势，是市场关注的焦点。华侨银行高级股票分析师王德清看好财富管理等业务继续支撑银行盈利，花旗分析师团队则担心净利息收益率收窄和融资成本上升。
+</p>
+<p>多家金融机构认为，2027年新加坡股市的投资机会将不局限于银行股，具备盈利增长潜力和稳定派息能力的企业也值得关注。辉立证券首席股票经纪谭莹莹也预计，随着 人工智能 （AI）投资增速放缓，部分资金可能转向能源、公用事业、电信和制造业等传统行业。
+</p>
+<p>市场分析公司LSEG旗下富时罗素全球投资研究部资深经理张若芃接受《联合早报》采访时说，新加坡股市在2026年能源冲击和科技股抛售期间相对抗跌。
+</p>
+<p>她认为，股息率较高、估值合理，仍是2027年新加坡股市的优势。
+</p>
+<p>准备在2027年买房的人，料有更多新盘可选，但房价和每月须偿还多少贷款，仍是两笔要算清楚的账。博纳产业（PropNex）研究与内容主管黄秀莹估计，不包括执行共管公寓（EC），新加坡2027年可能推出约27个私宅项目、约1万2400个单位。
+</p>
+<p>她预计发展商全年可售出约1万1000至1万2000个 私宅 单位（不包括EC）。
+</p>
+<p>尽管新盘供应略高于2026年，分析师仍预计房价会上涨。合登集团（Huttons）预计，若无意外情况，2027年整体私宅价格可能较2026年上涨2%至5%。
+</p>
+<p>黄秀莹指出，较高的购地和建筑成本可能影响新盘定价。借贷成本上升则会增加买家的每月还款额。
+</p>
+<p>不过，业界对短期行情更谨慎。新加坡国立大学城市与房地产研究院（IREUS）12月22日公布的调查显示，房地产业者对接下来半年的市场前景由乐观转为悲观。约88%的受访者把通胀和利率上升列为未来六个月的主要风险，高于上一季的81.8%。
+</p>
+<p>研究院院长钱文澜教授指出，新盘可能带动积压的购屋需求，但开盘价仍高，买家料会更谨慎地选择。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F098c7e699151d74bd0e0081e033ca30177a329b76f59a6a56f784f2ae57d51d8&q=75"/>
+</p>
+<p align="center"><em>新柔地铁运营公司近期公布，往返两地的标准车资合计约12元，其中从新加坡到新山的单程车资为9新元，回程为9令吉（约2.8新元）。（海峡时报）</em>
+</p>
+<p>2027年2月，新柔地铁（RTS Link）预计投入载客服务，该地铁连接兀兰北站（Woodlands North）和新山的武吉查卡站（Bukit Chagar）。
+</p>
+<p>两站列车车程约五分钟，高峰时段每小时单向可接载多达1万人次。乘客在出发站完成两国通关手续。
+</p>
+<p>运营新柔地铁的新马联营公司RTS Operations（简称RTSO）上星期公布标准单程票价：从新加坡出发的单程车资为9新元，从新山出发则为9令吉（约2.8新元）。马国交通部计划推出月票配套，新加坡暂无月票计划。
+</p>
+<p>新加坡工商联合总会的一份研究报告预计，新柔地铁通车后，更多新加坡人料到马来西亚柔佛州新山消费，当地零售餐饮收益预计增加10亿5000万元，比新山人在新加坡新增消费7亿5600万元多近四成。不过报告指出，如果马来西亚政府为当地居民提供车资补贴，或吸引更多新山消费者来新。
+</p>
+<p>全国商联总会秘书长李庆文则认为， 邻里商店 有便利和价格合理的优势，居民日常消费习惯不会轻易改变。
+</p>
+<p>在电商和“零元包邮”促销的冲击下，邻里商店已经面临重重挑战，新柔地铁通车会进一步加剧竞争，还是能吸引更多马来西亚游客前来消费，仍有待观察。
+</p>
+<p>2026年尾，新加坡金融机构接连遭遇网络攻击，涉及证券交易、资产管理、支付和个人理财等业务，引发人们对存款和投资资产安全的担忧。
+</p>
+<p>马来亚银行（新加坡）网银平台遭网络攻击，138名客户的户头被转走共22万7000元。至今的调查显示，银行个人网银平台的身份验证程序存在漏洞。新加坡其他主要银行经检查后，并未发现它们的网上银行和手机银行应用存在类似漏洞。
+</p>
+<p>随着人工智能降低网络犯罪的技术门槛，不法分子能更迅速、更大规模地发动攻击。即使客户资产当下没受损，外泄的个人资料、投资持仓和交易记录，也可能在数月甚至数年后被用来实施更具针对性的诈骗。
+</p>
+<p>新加坡金融管理局已要求金融机构保持高度戒备，加强安全监测和系统防御能力，并做好业务中断的应变准备。新加坡银行公会说，银行已大幅加大力度强化网络防御，并可能会采取额外的预防措施以保护客户，若因银行自身或外包服务提供商的 网络安全 防线被攻破而导致客户账户受损，银行将予以赔偿。
+</p>
+<p>对普通消费者而言，除了提高防骗意识，也应善用银行的资金锁定功能、开启交易通知，以及避免在不同平台使用相同密码。
+</p>
+<p>如何在交易便利与资金安全之间取得平衡，将是新一年金融业和消费者共同面对的课题。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/finance/singapore/story20270101-10147708"/>
+    <summary>2026年，美联储重启加息，海指攀上新高后大幅回落。踏入2027年，手握股票的投资者能否等到股市回升？准备买房的人，又会面对怎样的房价和借贷成本？</summary>
+    <category term="美国联邦储备局"/>
+    <category term="房贷"/>
+    <category term="利率"/>
+    <category term="海峡时报指数"/>
+    <category term="银行股"/>
+    <category term="私宅"/>
+    <published>2027-01-01T05:00:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.zaobao.com.sg/finance/singapore/story20261231-10231979</id>
     <title>傅长春储运集团联合创办人傅新春逝世 享嵩寿103岁</title>
     <updated>2026-12-31T20:26:08.807575+00:00</updated>
@@ -1756,63 +1861,6 @@
     <category term="圣诞节"/>
     <category term="新年"/>
     <published>2026-12-31T17:01:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/finance/singapore/story20261231-10229295</id>
-    <title>金管局：网安事件后若有未经授权交易 金融机构必要时应赔偿</title>
-    <updated>2026-12-31T16:28:02.200450+00:00</updated>
-    <author>
-      <name>林娉莹</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc11d0b436cde86ee68ad4746ff42af37b2fe091d49a888e809a7c11a8dd6b065%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
-</p>
-<p align="center"><em>金管局发言人说，在决定适当的处理方式时，金融机构在一些特定情况下须提供财务赔偿，这包括“账户遭入侵完全归因于机构自身安全管控措施存在缺陷的情形”。 （档案照片）</em>
-</p>
-<p>近期多家证券行和财富管理平台接连发生网络安全事件。尽管目前未有消息显示投资者因此蒙受资金损失，但个人资料及理财信息外泄，引发公众对投资户头安全的担忧。若投资者因未经授权的交易而蒙受损失，相关金融机构须承担什么责任？
-</p>
-<p>新加坡金融管理局 （MAS）回复《联合早报》询问时指出，当有公众通报未经授权交易时，金融机构应彻查每一起个案，并决定适当的处理方式。
-</p>
-<p>金管局发言人说，在决定适当的处理方式时，金融机构在一些特定情况下须提供财务赔偿，这包括“账户遭入侵完全归因于机构自身安全管控措施存在缺陷的情形”。
-</p>
-<p>金管局也要求所有金融机构都必须维持稳健的管控措施，并能够公平、有效且及时地处理客户投诉。
-</p>
-<p>发言人说，当局严正看待未能达到网络安全及客户保障要求的金融机构，并在有必要时毫不犹豫地采取监管行动。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb69126c93bb7cb694e45543cf0f5ce68fdd7de8d725c433801f9ed289abf5c88&q=75"/>
-</p>
-<p align="center"><em>马来亚银行新加坡分行发生网安事件 138名客户损失22万7000元</em>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6ed6b267a2591c739c37d561154ef3e91b31569437fea8ad32d7f5fdcec219b9&q=75"/>
-</p>
-<p align="center"><em>银行公会：银行已加强防御 网安防线若失守 受影响客户将获赔</em>
-</p>
-<p>肯尼狄理德律师事务所（Kennedys Law）合伙人李德龙接受《联合早报》访问时指出，共同责任框架（Shared Responsibility Framework）主要针对商业银行及主要支付机构所涉及的特定网络钓鱼诈骗。
-</p>
-<p>投资者若因投资户头遭入侵、登录资料外泄等情况，导致资金被挪用或出现未经授权的交易，并蒙受经济损失，这类情况并不在共同责任框架的保障范围内。
-</p>
-<p>不过，李德龙指出，这并不意味着相关金融机构无须承担责任。发生网络安全事件后，投资银行、私人银行或经纪机构等金融机构，在特定情况下可能仍须承担法律责任，或面临监管处罚。
-</p>
-<p>另外，投资者信息外泄后，也会面临更高的诈骗风险。李德龙补充说，若诈骗者在网上冒用机构名称或标识，金融机构也有义务对此进行监测或干预，并及时向用户发出警示。
-</p>
-<p>本周遭遇网络安全事件的智安投（Endowus）发言人回复《联合早报》说，平台目前运作一切正常，未发现任何因此次事件导致的未经授权交易，或是未经授权访问智安投账户信息、应用或网站的情形。
-</p>
-<p>智安投也在12月28日确认，被泄露的用户个人信息尚不足以让任何人访问其智安投账户、进行交易或提取资金。
-</p>
-<p>更早前，证券行大华继显（UOB Kay Hian）和私募股权投资公司Azalea遭遇网络安全攻击，分别约有8万5000名和8万7000名用户的个人资料恐被外泄。
-</p>
-<p>Azalea在遭遇网络攻击后，为用户免费提供为期12个月的网安工具Equifax WebDefend使用权限。工具会扫描互联网并监测社交媒体平台，并在诈骗者常用的网站上发现机构用户的个人信息时，及时向用户发出提醒。
-</p>
-<p>其他投资平台也主动向用户说明资金保障措施。智能投资平台StashAway近日发电邮给用户说，鉴于近期针对金融机构的网络攻击日益增多，平台已加强安全监测和系统防御。
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/finance/singapore/story20261231-10229295"/>
-    <summary>近期多家证券行和财富管理平台接连发生网络安全事件。尽管目前未有消息显示投资者因此蒙受资金损失，但个人资料及理财信息外泄，引发公众对投资户头安全的担忧。若投资者因未经授权的交易而蒙受损失，相关金融机构须承担什么责任？</summary>
-    <category term="新加坡金融管理局"/>
-    <category term="金管局"/>
-    <category term="金融机构"/>
-    <category term="网络安全"/>
-    <category term="银行"/>
-    <category term="金融业"/>
-    <published>2026-12-31T16:45:59+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/sea/story20261231-10232035</id>
@@ -3537,6 +3585,27 @@
     <published>2026-12-31T16:00:45+08:00</published>
   </entry>
   <entry>
+    <id>https://www.zaobao.com.sg/news/china/story20261231-10231284</id>
+    <title>刚果共和国总统下周访华七天</title>
+    <updated>2026-12-31T09:35:52+00:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1e811cb2185651ae1a1b9afe4d7b0f25ce2d2cb5878983ef605522b7e74f3910%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p>刚果共和国总统德尼·萨苏－恩格索（Denis Sassou Nguesso）将从下星期二（1月5日）起对中国进行为期七天的国事访问。图为德尼·萨苏－恩格索2026年10月29日在俄罗斯莫斯科出席第三届俄罗斯—非洲峰会。 （路透社档案照片）
+</p>
+<p>刚果共和国总统德尼·萨苏－恩格索（Denis Sassou Nguesso）将从下星期二（1月5日）起对中国进行为期七天的国事访问。
+</p>
+<p>中国外交部星期四（12月31日）宣布，应中国国家主席习近平邀请，德尼·萨苏－恩格索将于2027年1月5日至11日访华。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/china/story20261231-10231284"/>
+    <summary>刚果共和国总统德尼·萨苏－恩格索（Denis Sassou Nguesso）将从下星期二（1月5日）起对中国进行为期七天的国事访问。</summary>
+    <category term="中国"/>
+    <category term="刚果"/>
+    <published>2026-12-31T17:35:52+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261231-10230960</id>
     <title>中国国防部：辽宁舰编队此次砺剑深蓝是年度例行性安排</title>
     <updated>2026-12-31T09:32:00+00:00</updated>
@@ -3957,43 +4026,6 @@
     <category term="钓鱼岛"/>
     <category term="尖阁诸岛"/>
     <published>2026-12-31T14:33:04+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/china/story20261231-10229949</id>
-    <title>日本据报尚未接受新总领事 中国外交部：双方就此保持沟通</title>
-    <updated>2026-12-31T10:03:01.771398+00:00</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <content type="html"><![CDATA[<p>日本据报尚未接受中国任命的新任驻大阪总领事，因为中方未接受日方任命的新任驻重庆总领事。中国外交部回应时说，中日双方通过外交渠道就此保持沟通。
-</p>
-<p>中国外交部发言人毛宁星期三（12月30日）在例行记者会上，针对相关提问做出上述回应。
-</p>
-<p>日本经济新闻报道，日本尚未批准中国驻大阪总领事新人选，以取代原任总领事薛剑。此举被视为回应中国尚未批准日本驻重庆新总领事。
-</p>
-<p>日本首相高市早苗去年11月在国会发表“台湾有事论”后，薛剑同月曾发表“斩首论”回击，称高市把脖子伸到不该伸的地方，“那种肮脏的头就应该毫不犹豫斩掉”，引起舆论哗然。
-</p>
-<p>薛剑上月30日结束任期，离任返回中国后，中国驻大阪总领事一职截至目前是空缺的。中国驻大阪总领事馆官网显示，薛剑离任后，代总领事方炜出席了两场忘年会。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8ce37ec8e7976a42987452a190da85f932a88caee1b83cdd3108f9c7d26b6846&q=75"/>
-</p>
-<p align="center"><em>日驻渝代理总领事到任 分析：中方仅维持最低工作往来</em>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Feeb9325b8feca2315a92b97e39af845f9bcf623f8c69e06f6a09f3864c31960f&q=75"/>
-</p>
-<p align="center"><em>曾因“斩首论”引中日外交纠纷 中国驻大阪总领事薛剑离任归国</em>
-</p>
-<p>日本驻重庆前总领事高田真里去年12月被调往沈阳，出任驻沈阳总领事。此后日本驻重庆总领事一直空缺。日本驻重庆总领事馆官网仍显示高田真里为总领事，尚未更新。
-</p>
-<p>日本媒体曾在今年8月引述日本政府相关人士说，外交官西海茂洋已于同月作为日本驻重庆代理总领事到任。
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/china/story20261231-10229949"/>
-    <summary>日本据报尚未接受中国任命的新任驻大阪总领事，因为中方未接受日方任命的新任驻重庆总领事。中国外交部回应时说，中日双方通过外交渠道就此保持沟通。</summary>
-    <category term="重庆"/>
-    <category term="大阪"/>
-    <category term="日本"/>
-    <category term="中日关系"/>
-    <published>2026-12-31T14:05:05+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261231-10231108</id>

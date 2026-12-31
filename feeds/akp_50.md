@@ -1,236 +1,218 @@
-### 名朝鲜籍男子因涉嫌网络诈骗及洗钱被起诉
+### 东盟重申打击非法武器贸易的承诺，并支持东盟排雷行动区域中心（ARMAC）
 
-*2026-12-31*
+*2026-10-22｜Agence Kampuchea Presse - AKP*
 
-Share to ៖​
+东盟重申，将致力于加强区域和国际合作，预防和打击小型武器和轻武器的非法贸易，同时支持相关工作，以应对地雷及战争遗留爆炸物造成的人道主义影响。
 
-柬新社，金边2026年12月31日 -- 据柬埔寨网络诈骗打击委员会秘书处（CCOS）消息，一名25岁的朝鲜籍男子因涉嫌参与针对美国和加拿大公民的网络诈骗及洗钱活动而被正式起诉。 柬埔寨网络诈骗打击委员会秘书处于12月30日发布公告称，在该委员会专业人员与相关机构执法人员联合展开调查后，已将嫌疑人 TONG KANG RYOK 的案件移交金边初级法院检察院处理。 公告指出，嫌疑人属于一个有组织的犯罪网络。该网络分为五个小组，专门诱骗美国和加拿大公民申请银行贷款。 调查还发现，嫌疑人涉嫌从事比特币交易及洗钱活动。在长达1年7个月零12天的时间内，共进行了1,154笔交易，涉及12,888.939211枚比特币，交易总额达1,210,968,496.65美元。 此外，检察院还以使用伪造的老挝护照为由对嫌疑人提起诉讼。该护照使用的姓名为 XAYYASONE PHOUMEK。与此同时，嫌疑人还持有一本以其本人姓名签发的朝鲜民主主义人民共和国护照。 司法警察查获了768,135.96美元现金，以及两辆汽车，分别为2024年款丰田 Alphard 和2025年款 Denza D9，相关财物将移交法院处理。 在审查案件材料、讯问被告并核实现有证据后，预审法官下令对该嫌疑人实施审前羁押。
+10月21日，柬埔寨常驻联合国代表兼大使谢乔（Keo Chhea）在美国纽约联合国总部举行的联合国大会第一委员会（裁军与国际安全委员会）关于“常规武器”议题的讨论中，代表东盟发表声明，强调了上述承诺。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F31%2Fakp_20261231_145414_5995.jpg&q=75"></div>
+谢乔大使在声明中强调，加强信息交流与能力建设至关重要，有助于凝聚各方力量，共同预防和打击小型武器和轻武器的非法贸易。
 
+他还强调，东盟支持东盟排雷行动区域中心（ARMAC）的相关工作，以应对地雷及战争遗留爆炸物所造成的人道主义后果。
 
----
-### 新年前夕近3,000名邮轮游客到访柬埔寨
-
-*2026-12-31*
-
-Share to ៖​
-
-柬新社，西哈努克省2026年12月31日 -- 12月31日，邮轮“蓝宝石公主号”（Sapphire Princess）载着2,793名外国游客抵达柬埔寨，在西哈努克省进行为期一天的停靠访问。当时，当地正热烈举行迎接2027年新年的庆祝活动。 西哈努克省副省长及相关部门官员在西哈努克港自治港迎接邮轮乘客。 据国际港口边境检查站移民警察部门消息，这艘悬挂巴哈马国旗的邮轮载有来自57个国家的乘客，其中包括1,503名女性，以及来自57个国家的1,046名船员。 该邮轮从泰国出发，于上午8时50分抵达柬埔寨，并计划于当天晚上8时离港，前往越南的一座港口。 乘客人数最多的两个国家分别是美国和澳大利亚，其中美国游客941人，澳大利亚游客506人。此外，还有两名乘客前往文化名省暹粒省参观。 游客可以参观Tomnub Rolok渔村、当地市场、西哈努克市和贡布松地区的海滩及公共雕塑，以及包括佛教寺庙在内的文化景点。 此次停靠是2026年12月29日至31日期间三艘大型邮轮陆续到访西哈努克省的一系列活动之一。其中，“西丹号”（Westerdam）载有2,008名游客，“钻石公主号”（Diamond Princess）载有2,858名游客，而“蓝宝石公主号”（Sapphire Princess）则载有2,793名游客。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F31%2Fakp_20261231_150629_9df1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F31%2Fakp_20261231_150629_3bb3.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F31%2Fakp_20261231_150629_feab.jpg&q=75"></div>
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
 ---
-### 桔井省启动日产5,000吨水泥生产线
+### 柬埔寨首相呼吁民众相信政府维护国家领土完整的努力
 
-*2026-12-31*
+*2026-10-22｜Agence Kampuchea Presse - AKP*
 
-Share to ៖​
+柬埔寨首相洪玛奈亲王呼吁柬埔寨人民给予王国政府时间，并信任政府为解决柬泰边境问题所作出的努力。他强调，在维护国家领土完整方面，必须保持冷静，并采取审慎细致的处理方式。
 
-柬新社，金边2026年12月31日 -- 桔井省工业发展迈出新的一步。由 K.P. Cement Industry Co., Ltd. 投资建设的一座水泥厂正式启动日产5,000吨水泥生产线的试运行阶段，该项目总投资额达3.5亿美元。
+洪玛奈亲王于今日上午在金边索卡酒店（Sokha Phnom Penh Hotel）出席《2026—2030年微型、小型和中型企业发展国家战略》正式启动仪式时发表上述讲话。
 
-12月30日，桔井省省长 Va Thorn 亲自主持了该水泥厂试运行启动仪式。工厂位于桑博县（Sambor）Boeung Char乡 Boeung Char村。 该生产线由中国能源建设集团（Energy China）代表 K.P. Cement Industry Co., Ltd. 负责开发建设，将进一步提升柬埔寨的水泥生产能力。 Va Thorn 在仪式上致辞时，对这一项目的建成表示祝贺，并称这是桔井省工业发展取得的又一重要进展。 该水泥厂预计将提高柬埔寨国内水泥生产能力，以满足建筑业和基础设施领域日益增长的需求。 随着试运行阶段的启动，该工厂距离实现全面投产又迈进一步。不过，目前尚未公布正式商业运营的具体日期。
+他强调，领土问题和维护国家主权是每个人都高度重视和关切的重大事项，并重申王国政府从未放弃捍卫国家领土的责任。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F31%2FN_66.jpg&q=75"></div>
+洪玛奈亲王批评反对派政治人物翁森安（Um Sam An）在缺乏明确证据、仅凭传闻的情况下，对52号至59号界碑之间的边境地区提出指控。他表示，此类言论可能误导公众，并在柬埔寨人民之间制造猜疑与分歧。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F31%2FN_67.jpg&q=75"></div>
+首相还提醒公众，不要轻信缺乏事实依据的信息，以免造成误解。他呼吁民众给予政府充分时间，让政府以审慎的方式继续开展工作，维护柬埔寨的领土完整。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F31%2FN_69.jpg&q=75"></div>
+他进一步批评反对派团体，特别是在选举临近之际，指责他们通过提出指控和设置条件来谋取政治利益，并试图逃避责任，而非真正展现爱国精神。
 
+洪玛奈亲王还针对翁森安有关边境问题的言论提出质疑，询问对方为何不愿返回柬埔寨，就这一问题展开直接、面对面的辩论。
 
----
-### 柬埔寨与中国承诺进一步深化双边关系与合作
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F22%2F5zhtd6lEDUTcwpRy6tDi1fsIjchT5vXIKdkWkcoH.jpg&q=75"></div>
 
-*2026-12-30*
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F22%2Fzsao6VGfz8I3CchjSEwozft1d4LNarBEShkklsS6.jpg&q=75"></div>
 
-Share to ៖​
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F21%2FqUzV7TZgtLSZTz0AEsqx0t90yqEQw5MPzFvD1Zya.jpg&q=75"></div>
 
-柬新社 金边， 2026 年 12 月 30 日
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F21%2FMWlF3OakbWsMLqjaG4RRQVKPC6LUbr4h2rzIenoC.jpg&q=75"></div>
 
-柬埔寨与中国重申，双方将进一步加强和深化双边关系，并扩大各领域的合作。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F20%2Fsiqx7Dsf23yZqeAmqgLJNxNLaVhsxab3IhhynEKE.jpg&q=75"></div>
 
-双方在柬埔寨王国首相洪玛奈亲王与中华人民共和国国务院总理李强于周二上午在中国桂林举行的会晤中，进一步强调了上述承诺。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75"></div>
 
-此次会晤是在2026年12月27日至29日在中国桂林举行的第五届澜湄合作领导人会议期间举行的。
-
-李强总理感谢洪玛奈亲王率领柬埔寨代表团出席此次会议，并高度评价两国之间牢固且积极的双边关系与合作。他重申，中国愿与柬埔寨密切合作，进一步加强和深化双边关系，同时再次强调中国将继续支持柬埔寨的社会经济发展。
-
-对此，洪玛奈亲王祝贺中国成功主办并取得第五届澜湄合作领导人会议的丰硕成果。此次会议由中国共同主持。他同时赞赏中国取得的显著经济增长，并对柬中双边关系与合作不断取得稳步进展、持续巩固表示赞赏。
-
-两国领导人重申，将继续推动柬中伙伴关系发展，并就扩大重点领域合作的方式进行讨论。合作领域包括经济、贸易与投资、国防与安全、工业、科技与人工智能（AI）、能源、基础设施建设、旅游、职业技能培训，以及民间交流。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F30%2FA_07.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F30%2FA_08.jpg&q=75"></div>
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
 ---
-### 柬埔寨重申致力于通过和平方式解决与泰国的边界争端
+### 联合国海洋法公约调解委员会同意将柬埔寨提出的建议纳入建立信任措施一揽子方案
 
-*2026-12-30*
+*2026-10-21｜Agence Kampuchea Presse - AKP*
 
-柬新社 金边， 2026 年 12 月 30 日
+柬新社 金边， 2026 年 10 月 21 日
 
-柬埔寨重申，将坚定不移地致力于通过和平方式解决与泰国之间的争端，并表示愿意在中国持续支持下，与邻国泰国携手合作，实现持久和平。
+根据《联合国海洋法公约》（UNCLOS）设立的调解委员会已同意将柬埔寨提出的四项关键建议纳入建立信任措施一揽子方案，旨在缓解紧张局势，为和平解决柬埔寨与泰国之间的海上边界争端创造有利环境。
 
-据柬埔寨外交与国际合作部发布的新闻公报，柬埔寨首相洪玛奈亲王于12月28日在中国桂林与中国国务院总理李强和泰国总理阿努廷·参威拉军举行三方会晤时，重申了上述立场。
+柬埔寨副首相兼外交与国际合作部大臣普拉索昆阁下于2026年10月20日在柬埔寨国家电视台（TVK）播出的特别专访中宣布了这一成果。此前，调解委员会已在荷兰海牙举行第二次会议。
 
-此次三方会晤应中国国务院总理李强邀请，在第五届澜湄合作（MLC）领导人会议期间举行。会议重点讨论了巩固停火局势、重建柬埔寨与泰国之间的相互信任，以及维护地区和平与稳定等议题。
+这四项建议涵盖：开展建设性公共沟通、避免威胁或使用武力、将外交代表级别恢复至适当水平，以及全面落实现有协议。
 
-三国领导人进行了坦诚、公开且富有建设性的讨论。洪玛奈亲王也分享了自己的观点，并向会议通报了柬泰边界争端的实际情况。
+双方预计将避免发表可能损害谈判进程的煽动性言论，并承诺不在有关海域进行军事威胁或使用武力，以确保航行安全并保护沿海渔业社区的生计。
 
-柬埔寨首相再次呼吁，必须本着诚意，全面、有效并完整地落实2025年12月27日发表的《联合声明》。
+在外交代表级别方面，柬埔寨提议将双方关系恢复至适当水平，包括让双方外交使团副团长返回各自岗位。此前，两国外交代表级别均已降至二等秘书级别。这项措施旨在维持两国政府之间的直接沟通，特别是两国总理和外交部长之间的沟通，以便通过外交途径而非军事手段解决问题。
 
-他强调，只有通过以国际法以及两国现有协议为坚实基础，寻求公正且持久的解决方案，两国人民才能和平共处，实现持久和平与共同繁荣。
+第四项建议要求双方忠实落实现有协议，尤其是停火协议以及2025年12月27日发表的《联合声明》。普拉索昆副首相强调，陆地上的紧张局势可能对海上调解进程产生负面影响。因此，尽管调解委员会的职责范围涉及海洋事务，双方仍有必要遵守与陆地问题相关的协议。
 
-洪玛奈亲王对中国国家主席习近平为促进和巩固柬埔寨与泰国之间的停火、推动实现永久和平所展现的大胆领导力和亲自作出的努力，表示深切感谢。
+双方还同意在两国海军指挥官之间建立直接热线，以便在谈判期间及时处理紧急海上事件。此外，调解委员会承认柬埔寨有权在国际舞台上发表声明，以澄清事实、维护其合法权利并纠正不实信息。
 
-他同时感谢中国国务院总理李强主办此次会议，并感谢中国持续积极、建设性地参与和发挥领导作用，推动两国开展对话，支持通过和平方式解决双方争端。
+针对泰国此前指责柬埔寨将自己塑造成受害者的说法，普拉索昆副首相表示：“柬埔寨没有必要扮演受害者的角色，因为我们本来就是受害者。”
 
-三方会晤结束后，洪玛奈亲王与泰国总理阿努廷·参威拉军举行了双边会谈。
+他强调，这些建立信任措施具有重要的法律、政治和道义意义，因为相关措施是在海牙和平宫内开展的。和平宫是国际法院（ICJ）和常设仲裁法院（PCA）的所在地。
 
-三国领导人在三方会晤结束时共同发表了《桂林共识》（Guilin Consensus）。
+他将各方在这些国际机构面前作出的承诺，比作在佛塔内佛教僧侣面前立誓，以此强调遵守国际法和履行外交承诺的重要性。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F30%2FA_05.jpg&q=75"></div>
+普拉索昆阁下表示，调解委员会第三次会议将于2026年11月23日至27日在马来西亚吉隆坡举行，第四次会议则计划于2027年1月下旬在海牙举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F30%2FA_06.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F22%2F5zhtd6lEDUTcwpRy6tDi1fsIjchT5vXIKdkWkcoH.jpg&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F22%2Fzsao6VGfz8I3CchjSEwozft1d4LNarBEShkklsS6.jpg&q=75"></div>
 
----
-### “双赢政策”——柬埔寨和平、政治稳定与可持续发展的基石
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F21%2FqUzV7TZgtLSZTz0AEsqx0t90yqEQw5MPzFvD1Zya.jpg&q=75"></div>
 
-*2026-12-30*
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F21%2FMWlF3OakbWsMLqjaG4RRQVKPC6LUbr4h2rzIenoC.jpg&q=75"></div>
 
-柬新社 金边， 2026 年 12 月 30 日
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F20%2Fsiqx7Dsf23yZqeAmqgLJNxNLaVhsxab3IhhynEKE.jpg&q=75"></div>
 
-柬埔寨正在纪念“双赢政策”（Win-Win Policy）成功实施28周年。该政策结束了柬埔寨长达数十年的内战，恢复了国家全面统一和领土完整，并为政治稳定与可持续发展奠定了坚实基础。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75"></div>
 
-柬埔寨王国政府于12月29日至31日在金边“双赢纪念碑”举行连续三天的庆祝活动，主题为：“连接历史、世代与领导力，传承双赢精神，共同维护柬埔寨和平”。此次活动不仅是为了纪念这一历史性里程碑，也为回顾柬埔寨和平建设进程，以及思考如何将和平建设的历史经验传承给下一代提供了重要契机。
-
-从政治层面来看，由前首相洪森亲王发起的柬埔寨“双赢政策”，成功结束了长期内战，并在没有造成进一步流血冲突的情况下，瓦解了红色高棉的政治和军事组织。该政策的成功建立在三项核心保障之上：保障加入该政策人员的人身安全；保障其职业和工作不受影响；以及保护其动产和不动产。这三项保障措施有助于推动国家和解，并建立国家建设、经济发展以及柬埔寨融入国际社会所必需的政治与社会稳定环境。
-
-12月29日举行的主要庆祝仪式由国王最高顾问委员会成员、曾参与实施“双赢政策”的重要领导人之一迪班亲王主持。出席活动的还有高级官员、公务员、武装部队成员、学生以及社会各界人士。
-
-“双赢纪念碑”现场装饰着国旗、宗教旗帜和王室旗帜，并设置了横幅及多个展览摊位。纪念碑周围展示的历史照片、文献资料和艺术作品，记录了柬埔寨从内部纷争走向国家全面统一的历史历程。在为期三天的庆祝活动期间，德佐和平博物馆（Techo Peace Museum）也向公众开放，为年轻一代和研究人员提供了解柬埔寨和平进程的机会。
-
-在纪念日致辞中，参议院主席洪森亲王向全国人民致以祝贺，庆祝“双赢政策”实施28周年、2026年柬埔寨和平日，以及“双赢纪念碑”落成八周年。他表示，内战的结束为全国带来了和平与发展，并重申12月29日被定为国家法定公共假日，是为了回应柬埔寨人民对和平的期盼，以及对战争的坚决拒绝。
-
-柬埔寨首相洪玛奈亲王也发表了贺词，向“双赢政策”的设计者和领导者洪森亲王，以及所有为结束长期内战、实现1998年12月29日国家全面统一而冒着生命危险作出贡献的人士致以崇高敬意。
-
-洪玛奈表示，今年的纪念主题突显了“双赢政策”的历史意义，以及社会各界人士在维护和平、团结和国家统一方面所发挥的作用，同时也向为实现和平与民族和解作出贡献、付出牺牲并展现英勇精神的领导人、士兵和前辈们致以敬意。
-
-和平的重要性也体现在曾亲身经历战争艰难岁月的柬埔寨民众邦昆（Bun Khorn）的讲述中。他表示，对于他这一代人而言，和平意味着生存，以及摆脱恐惧的自由。
-
-他解释说，带年轻一代的家庭成员参观德佐和平博物馆，是希望帮助他们理解，和平并非偶然获得，而是通过复杂的政治决策和努力才得以实现的。他同时呼吁所有柬埔寨人民共同保护和平以及和平带来的各项成果，并强调，任何国家都无法在战争环境中实现持久进步。
-
-过去28年来，和平与政治稳定为柬埔寨推进国家改革、社会经济发展，以及融入区域和国际社会提供了必要条件。随着国家持续推进发展转型，深入了解本国政治历史，对于维护社会稳定和培育和平文化仍具有重要意义。
-
-每年12月29日举行的柬埔寨和平日纪念活动，提醒人们铭记战争和国家分裂所带来的苦难，同时鼓励各个世代珍惜、维护和守护来之不易的和平，将其作为实现持久繁荣与可持续发展的根本基础。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F30%2FA_01.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F30%2FA_02.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F30%2FA_03.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F30%2FA_04.jpg&q=75"></div>
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
 ---
-### 洪森亲王敦促柬埔寨与老挝力争到2030年将双边贸易额提升至7亿美元
+### 普拉索昆副首相：恢复外交关系是和平解决争端的关键
 
-*2026-12-28*
+*2026-10-21｜Agence Kampuchea Presse - AKP*
 
-柬新社 金边， 2026 年 12 月 28 日
+柬新社 金边， 2026 年 10 月 21 日
 
-柬埔寨参议院主席洪森亲王呼吁柬埔寨和老挝两国政府加大力度促进贸易、投资及商品交流，力争到2030年将双边贸易额提高至7亿美元。
+柬埔寨副首相兼外交与国际合作部大臣普拉索昆阁下强调，恢复柬埔寨与泰国之间的外交关系至关重要。他表示，加强外交代表级别将有助于两国和平解决争端、防止误解，并加强双边合作。
 
-据柬埔寨参议院发言人 谢提里斯阁下介绍，洪森亲王于周一在参议院团结大厦会见了到访的老挝人民民主共和国国会主席 宋赛西潘敦阁下。后者专程前来拜会洪森亲王。
+在周二晚间由柬埔寨国家电视台（TVK）播出的特别专访中，普拉索昆阁下谈及了柬埔寨与泰国根据《联合国海洋法公约》（UNCLOS）设立的调解委员会第二次会议的成果。
 
-洪森亲王热烈欢迎老挝国会主席及其代表团，并表示，此次访问不仅有助于加强两国立法机构之间的关系与合作，也将进一步推动两国立法机构和行政机构之间的双边关系发展。
+他表示，加强外交代表级别对两国都十分重要，因为这有助于促进两国人民之间的相互尊重与友谊。在紧张局势和冲突期间，外交关系更显重要，因为外交渠道能够帮助双方维持和平关系，通过对话而非军事手段解决争端，维护和平并防止误解。
 
-洪森亲王还祝贺宋赛西潘敦阁下当选老挝国会主席，并祝愿他在履行重要职责的过程中取得圆满成功。
+他指出，目前，柬埔寨与泰国之间的外交关系已降至二等秘书级别，这是两国之间最低级别的外交代表关系。
 
-对此，老挝国会主席对柬方给予的热情接待表示诚挚感谢，并相信此次访问将为进一步加强和扩大两国立法机构之间的合作提供良好契机。
+普拉索昆阁下解释说，恢复外交关系并非一项新的倡议。去年，两国总理在吉隆坡达成一致，同意将外交关系恢复至适当级别，并责成双方外交部长共同努力，落实这一协议。
 
-他强调，柬埔寨与老挝拥有传统友谊和全面战略伙伴关系，双方关系密切且历史悠久。他同时高度评价柬埔寨持续取得的发展成就，特别是人民生活水平的改善、国家国际地位的不断提升，以及柬埔寨在国际合作中发挥的积极作用，并赞扬柬埔寨成功主办近期举行的法语国家组织峰会。
+经过多轮磋商，双方就各自外交使团副团长返回驻在国外交机构的日期达成一致。然而，随着紧张局势持续升级，该安排的落实工作随后受到阻碍。
 
-洪森亲王感谢对方的积极评价，并强调两国立法机构之间的合作应与双方行政机构之间已经取得积极进展的关系同步发展。他还指出，加强两国执政党之间的关系，对于巩固双方友谊与合作基础具有重要意义。
+他补充说，今年5月，两国总理再次同意采取建立信任的措施，以恢复双边关系，其中包括让双方外交使团副团长返回各自岗位。尽管会后双方互换了外交照会，但这一安排至今仍未落实。
 
-在经济和贸易合作方面，洪森亲王指出，与两国密切的友谊和政治关系相比，目前双边贸易额仍然相对有限。因此，他鼓励两国政府加大力度，扩大贸易、投资及商品交流，争取到2030年实现7亿美元的双边贸易目标。双方一致同意，以更加积极和有效的方式进一步推动贸易合作。
+普拉索昆阁下表示，柬埔寨始终坚信，恢复外交关系对于建立有效的沟通渠道至关重要，使两国能够通过外交手段而非军事手段解决彼此之间的问题。
 
-两位领导人还就两国共同边境地区的持续合作交换了意见，并指出，柬埔寨与老挝边境地区目前保持和平稳定，两国有关部门之间的合作良好。
+他表示，希望泰国既然已表明致力于外交与对话，就能将这些承诺转化为实际行动，落实两国此前达成的各项协议。
 
-双方同意鼓励边境地区地方政府及相关执法机构保持密切协调，共同预防和打击违法行为及跨国犯罪，从而维护边境地区的安全、稳定与安宁，造福两国人民。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F22%2F5zhtd6lEDUTcwpRy6tDi1fsIjchT5vXIKdkWkcoH.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F28%2FM_12.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F22%2Fzsao6VGfz8I3CchjSEwozft1d4LNarBEShkklsS6.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F28%2FM_18.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F21%2FqUzV7TZgtLSZTz0AEsqx0t90yqEQw5MPzFvD1Zya.jpg&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F21%2FMWlF3OakbWsMLqjaG4RRQVKPC6LUbr4h2rzIenoC.jpg&q=75"></div>
 
----
-### 柬埔寨敦促立即恢复与泰国联合边界委员会的工作
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F20%2Fsiqx7Dsf23yZqeAmqgLJNxNLaVhsxab3IhhynEKE.jpg&q=75"></div>
 
-*2026-12-28*
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75"></div>
 
-柬新社 金边， 2026 年 12 月 28 日
-
-柬埔寨再次呼吁立即恢复与泰国联合边界委员会（JBC）的工作，以解决尚未解决的边界问题，并推动约2万名流离失所的柬埔寨平民安全、有尊严地返回家园，不再受到任何延误。
-
-柬埔寨外交与国际合作部发言人在柬泰边境总委员会（GBC）第三次特别会议《联合声明》签署一周年之际，作出了上述呼吁。
-
-该《联合声明》于2025年12月27日在普隆—班帕卡国际口岸（Prum-Ban Pak Kard International Point of Entry）签署。该口岸连接柬埔寨拜林省与泰国尖竹汶府。
-
-柬埔寨外交部发言人重申，柬埔寨王国政府坚定不移地致力于通过和平方式解决争端，并全面、有效地落实《联合声明》的各项内容，切实遵守其文字规定及精神实质。
-
-发言人表示，该声明仍然是缓和紧张局势、恢复相互信任以及促进边境地区实现持久和平与稳定的重要框架，并强调所有争端都必须根据国际法及现有双边协议，通过和平对话加以解决。
-
-在《联合国宪章》和《东盟宪章》的指导下，特别是遵循尊重主权和领土完整以及禁止使用武力的原则，柬埔寨将继续致力于通过和平方式解决与泰国之间的分歧。
-
-与此同时，柬埔寨重申其一贯立场，即任何边界均不得通过使用武力或威胁使用武力的方式予以改变。
-
-发言人表示，作为邻国，柬埔寨和泰国肩负着维护和平、安全与稳定的重大共同责任，以造福两国人民及子孙后代。
-
-发言人补充说，恪守双方承诺并通过和平方式解决分歧，也将有助于维护地区稳定，并推动建设团结、凝聚力强且繁荣发展的东盟共同体。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F28%2FM_26.jpg&q=75"></div>
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
 ---
-### 柬埔寨与中国科技企业加强数字化环境监测领域合作
+### 柬埔寨与法国重申贸易合作承诺
 
-*2026-12-25*
+*2026-10-20｜Agence Kampuchea Presse - AKP*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fakp.gov.kh%2Ffronts%2Fimg%2Fakp-english.png&q=75"></div>
+柬新社 金边， 2026 年 10 月 20 日
 
-Share to ៖​
+2026年10月19日，柬埔寨王国商业部部长占尼莫尔阁下在巴黎与法兰西共和国负责对外贸易和经济吸引力事务的部长级代表尼古拉·福里西耶阁下举行双边会晤。双方重申，将进一步深化双边经济关系，加强贸易合作。
 
-柬新社，金边2026年12月25日
+会晤在柬埔寨国家展馆举行。占尼莫尔阁下高度评价柬埔寨与法国之间的良好关系。
 
-柬埔寨环境部与中国科技企业广西邦盛时空科技有限公司签署了一份项目提案，旨在通过数字技术加强环境监测工作，推动绿色发展。
+她表示，这是柬埔寨商业部首次组织设立柬埔寨国家展馆，并促成约30家柬埔寨企业参展，展示本国产品并寻求新的商业合作伙伴。此外，柬埔寨稻米联合会展馆也组织了12家大米出口企业参加2026年巴黎国际食品展（SIAL Paris 2026）。
 
-周四下午，柬埔寨环境部长 英索帕莱博士阁下 (Eang Sophalleth)在环境部总部主持了签署仪式。此前，他与该公司代表团举行工作会议，共同审议并制定该项目的实施计划。
+占尼莫尔部长确认，柬埔寨将继续参加未来几届巴黎国际食品展，以便展示更多具有发展潜力的柬埔寨产品，并在国际舞台上进一步推广柬埔寨商品。
 
-环境部长表示，双方是长期以来保持良好关系的老朋友，此次进一步加强和扩大合作，将有利于保护柬埔寨环境及全球生态环境，特别是在推动绿色经济发展和协助减缓气候变化方面发挥积极作用。
+尼古拉·福里西耶阁下对占尼莫尔阁下及柬埔寨代表团出席2026年巴黎国际食品展表示热烈欢迎，并对双方在其他具有潜力的领域加强贸易合作表达了乐观态度。
 
-该项目旨在通过应用先进的数字技术系统，提高柬埔寨环境质量监测、检查及管理工作的效率。
+他还对法国与柬埔寨之间卓有成效的合作及密切关系表示感谢。
 
-预计这些系统将有助于推动绿色发展，并支持环境部环境战略的实施，最终实现建设更加清洁、绿色和可持续发展的柬埔寨这一目标。
+巴黎国际食品展凭借其独特的展会优势，持续吸引来自全球130多个国家的约8,000家参展商、285,000名参观者以及众多潜在采购商。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F25%2FM_15.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F22%2F5zhtd6lEDUTcwpRy6tDi1fsIjchT5vXIKdkWkcoH.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F25%2FM_16.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F22%2Fzsao6VGfz8I3CchjSEwozft1d4LNarBEShkklsS6.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F25%2FM_17.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F21%2FqUzV7TZgtLSZTz0AEsqx0t90yqEQw5MPzFvD1Zya.jpg&q=75"></div>
 
-最新消息
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F21%2FMWlF3OakbWsMLqjaG4RRQVKPC6LUbr4h2rzIenoC.jpg&q=75"></div>
 
-* * *
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F20%2Fsiqx7Dsf23yZqeAmqgLJNxNLaVhsxab3IhhynEKE.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75"></div>
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
+### 柬埔寨与阿塞拜疆承诺加强政治、经济关系及多边合作
+
+*2026-10-12｜Agence Kampuchea Presse - AKP*
+
+柬新社 金边， 2026 年 10 月 12 日
+
+柬埔寨首相洪玛奈亲王阁下与阿塞拜疆总统伊利哈姆·阿利耶夫阁下于周一在阿塞拜疆首都巴库举行会谈，双方重申将致力于加强双边政治关系，并扩大在国际平台上的合作。
+
+在双边会谈后的联合新闻发布会上，阿利耶夫总统阁下表示，柬埔寨与阿塞拜疆是友好国家和合作伙伴，并强调双方一直保持积极合作，致力于在双边及多边事务中相互支持。
+
+阿利耶夫总统阁下指出，两国保持着良好的政治关系，并积极在联合国及其他国际框架内开展合作。两国领导人还同意加强双边交往，将长期友谊转化为更加务实的合作成果。
+
+阿利耶夫总统强调，加强议会间关系十分重要，并指出两国均已成立议会友好小组。他还欢迎柬埔寨支持阿塞拜疆参与东盟各国议会间大会（AIPA）的相关活动，并表示东南亚是阿塞拜疆外交政策重点关注的重要地区。
+
+洪玛奈亲王首相也重申了加强合作的承诺。他表示，在此次正式访问期间，双方就广泛议题进行了讨论。他强调，在当前全球形势日益复杂的背景下，加强双边交往也有助于推动双方在国际平台上的合作。
+
+柬埔寨领导人指出，此次访问期间，双方共签署了三项协议，为进一步拓展贸易、教育及其他潜在领域的合作奠定了基础。双方还同意成立联合工作组，制定具体措施，以加强贸易与投资关系。
+
+洪玛奈亲王首相强调：“通过今天的访问，我坚信双方能够共同努力，改善包括贸易关系在内的各个领域。我们同意建立一项框架协议，并据此成立联合工作组，负责推动实施并商定具体行动，以改善两国贸易关系。”
+
+除经济合作外，两国领导人还讨论了加强国防与安全、教育、交通运输及互联互通领域合作的机会。双方还探讨了签署航空运输服务协定的可能性，以便利两国人员往来与交流。
+
+阿利耶夫总统阁下进一步强调国际法、国家主权和领土完整的重要性，并指出和平与安全是国家发展的必要条件。
+
+两国领导人均强调，合作对于应对共同挑战十分重要，其中包括地雷问题。
+
+此次会谈体现了柬埔寨与阿塞拜疆进一步深化政治对话、加强机构间联系以及扩大双边合作的共同意愿。
+
+洪玛奈亲王首相对阿塞拜疆给予柬埔寨的支持，特别是在教育奖学金方面提供的帮助，表示感谢，并邀请阿利耶夫总统阁下未来访问柬埔寨。
+
+两国领导人均强调，下一阶段的重点是将双方达成的协议和会谈成果转化为具体行动，使两国及两国人民从中受益。
+
+<div align="center"><img src="http://web.archive.org/web/20261012220945im_/https://cn.akp.gov.kh/uploads/posts/2026/10/12/fPaYPwanAjEtGJtvsqpprObLpSwgzJlapDETmhxz.jpg"></div>
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261012220945im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/12/eMDgFOijEFFEXCcs3KekZ1sVMJviJ2cdOqM1g0It.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20261012220945im_/https://cn.akp.gov.kh/uploads/posts/2026/10/09/ELR3nNd0IFbMagn3lIsJYy8CEIa9bu2xfVBHPTWG.jpg"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20261012220945im_/https://cn.akp.gov.kh/uploads/posts/2026/10/09/PMTI46rvNk1uEqpDfZLKuxRHpWYR1Gv6KljZEmKl.jpg"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20261012220945im_/https://cn.akp.gov.kh/uploads/posts/2026/10/09/5prP3907ifdQWeNKnQIidQTqSSoOnJuiMzdUGOIX.jpg"></div>
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261012220945im_/https:/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=800&quality=75"></div>
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
 ---
@@ -262,62 +244,100 @@ Share to ៖​
 
 
 ---
+### 汪文斌大使向2108户流离失所家庭提供援助物资
+
+*2026-04-12｜Agence Kampuchea Presse - AKP*
+
+中国驻柬埔寨大使汪文斌于4月12日前往卜迭棉芷省与奥多棉芷省临时安置点，慰问当地流离失所民众，并向共计2108户家庭提供人道主义援助物资。其中，卜迭棉芷省共计1700户，奥多棉芷省408户。
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
+### 洪玛奈首相会见亚投行行长兼董事会主席
+
+*2026-04-01｜Agence Kampuchea Presse - AKP*
+
+柬埔寨首相于年4月1日上午在和平大厦会见亚洲基础设施投资银行（AIIB）行长兼董事会主席邹加怡，双方进行了礼节性拜会并就相关工作交换意见。
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
 ### 驻柬外交使节及国际组织代表赴菩萨省实地视察泰军侵犯行为
 
-*2026-03-27*
+*2026-03-27｜Agence Kampuchea Presse - AKP*
 
-Share to ៖​
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260906143632im_%2Fhttps%3A%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_1.jpg&q=75"></div>
 
-柬新社菩萨省2026年3月27日 --
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260906143632im_%2Fhttps%3A%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_2.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260906143632im_%2Fhttps%3A%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_3.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_2.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260906143632im_%2Fhttps%3A%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_4.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_3.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260906143632im_%2Fhttps%3A%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_5.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_4.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260906143632im_%2Fhttps%3A%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_6.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_5.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906143632im_/https:/cloud.vdootech.com/cn/February/27/f_5_7.jpg?w=800&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_6.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906143632im_/https:/cloud.vdootech.com/cn/February/27/f_5_8.jpg?w=800&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_7.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_8.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_9.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906143632im_/https:/cloud.vdootech.com/cn/February/27/f_5_9.jpg?w=800&quality=75"></div>
 
 驻柬埔寨的各国大使及多个国际组织代表于3月27日前往菩萨省威荣县特摩达乡，实地视察泰军侵犯柬埔寨主权的行为。该视察活动由柬埔寨副首相兼外交与国际合作部部长巴速坤率团出席。
 
-图片：Khem Sovannara
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
+### 碧占莫妮夫人向磅清扬省烈士家属移交新居
+
+*2026-03-09｜Agence Kampuchea Presse - AKP*
+
+柬埔寨第一夫人碧占莫妮前往磅清扬省，向为保卫国家领土而牺牲的烈士家属移交新居。此次移交的新居是由洪玛奈首相与碧占莫妮夫人共同捐赠，同时移交的物资包括慰问金、生活用品和食品等物资。
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
+### 洪森亲王会见法语国家国际组织秘书长
+
+*2026-03-02｜Agence Kampuchea Presse - AKP*
+
+今日上午，柬埔寨代国家元首洪森亲王在金边团结大楼会见法语国家国际组织（OIF）秘书长路易丝·穆希基瓦博（Louise Mushikiwabo）女士，双方进行了礼节性拜会并就相关工作交换意见。
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
+### 洪玛奈首相会见新任联合国驻柬协调员
+
+*2026-03-02｜Agence Kampuchea Presse - AKP*
+
+今日上午，柬埔寨首相洪玛奈在金边和平大厦会见新任联合国驻柬埔寨协调员瓦当卡·安瓦尔（Vladanka Andreeva）女士，双方进行了礼节性拜会并就相关工作交换意见。
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
+### 洪玛奈首相出席和平委员会会议
+
+*2026-02-20｜Agence Kampuchea Presse - AKP*
+
+柬新社华盛顿，2026年2月20日 --
+
+2月19日上午（美国时间），柬埔寨首相洪玛奈在美国华盛顿出席美国和平研究所（USIP）举行的“和平委员会”（Board of Peace）会议。该委员会由美国总统特朗普倡议设立。
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
 ---
 ### 外交部向外国使节通报打击网络犯罪行动情况
 
-*2026-02-18*
-
-Share to ៖​
-
-柬新社金边，2026年2月18日
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv2.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv4.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv6.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv7.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv8.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv9.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv10.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv3.jpg&q=75"></div>
+*2026-02-18｜Agence Kampuchea Presse - AKP*
 
 2月18日上午，柬埔寨外交与国际合作部代理部长Eat Sophea，以及国务部长兼打击网络诈骗委员会秘书长Chhay Sinarith，在金边外交与国际合作部共同主持召开专题通报会，向各国驻柬使节介绍柬埔寨政府近期开展打击网络犯罪行动的有关情况。
 
-图片来源：Suos Savy
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website

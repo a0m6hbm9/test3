@@ -14,9 +14,9 @@ Cubans in Havana tell the BBC about what change they wish to see in their countr
 
 
 ---
-### Child killer Mary Bell has died, BBC understands
+### Child killer Mary Bell has died
 
-*2026-12-31 21:13*
+*2026-12-31 21:33*
 
 Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.
 
@@ -70,11 +70,11 @@ Oil prices jump more than 6% on the reports that the US president discussed resu
 
 
 ---
-### Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way
+### Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations
 
 *2026-12-31 20:15*
 
-The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day. The mayor of Ukraine's Kharkiv city said a drone attack had killed a 16-year-old boy and injured two other people. Ukrainian military officials said on Thursday evening that three people had been killed and 11 injured since the ceasefire went into effect.
+The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.
 
 
 ---

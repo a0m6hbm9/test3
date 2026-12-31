@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-31T21:17:35+00:00</updated>
+  <updated>2026-12-31T21:34:51+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,64 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/wnbl-basketball-bendigo-spirit-townsville-fire/107549190</id>
+    <title>Spirit overcomes injury to clinch WNBL thriller against Fire</title>
+    <updated>2026-12-31T21:34:51+00:00</updated>
+    <content type="html"><![CDATA[<p>The Bendigo Spirit sends a warning shot to its WNBL rivals by ending Townsville Fire's 12-game winning streak.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/wnbl-basketball-bendigo-spirit-townsville-fire/107549190"/>
+    <summary>The Bendigo Spirit sends a warning shot to its WNBL rivals by ending Townsville Fire's 12-game winning streak.</summary>
+    <category term="WNBL"/>
+    <category term="Basketball"/>
+    <category term="Sport"/>
+    <published>2026-12-31T21:34:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/calls-for-road-safety-reset-after-2026-worst-road-deaths/107545490</id>
+    <title>After grim 2026, SA road safety advocates call for strategy rethink</title>
+    <updated>2026-12-31T21:31:44+00:00</updated>
+    <author>
+      <name>Thomas Kelsall</name>
+    </author>
+    <content type="html"><![CDATA[<p>Ninety-eight people lost their lives on South Australian roads last year, prompting calls for a "reset" in road safety strategy.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/calls-for-road-safety-reset-after-2026-worst-road-deaths/107545490"/>
+    <summary>Ninety-eight people lost their lives on South Australian roads last year, prompting calls for a "reset" in road safety strategy.</summary>
+    <category term="Road Accidents and Incidents"/>
+    <published>2026-12-31T21:31:44+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/north-stradbroke-island-weather-man-baz-brown-best-job-in-world/107489836</id>
+    <title>Baz is 'a real data guy' who loves his job as an island 'weather walker'</title>
+    <updated>2026-12-31T21:20:37+00:00</updated>
+    <author>
+      <name>Lucy Loram and Kirrin McKechnie</name>
+    </author>
+    <content type="html"><![CDATA[<p>Every day, without fail, Baz Brown sets off at 9am and follows a well-trodden path to collect rainfall, temperature and surf data for the Bureau of Meteorology. There are no sleep-ins or holidays, but he wouldn't change a thing.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/north-stradbroke-island-weather-man-baz-brown-best-job-in-world/107489836"/>
+    <summary>Every day, without fail, Baz Brown sets off at 9am and follows a well-trodden path to collect rainfall, temperature and surf data for the Bureau of Meteorology. There are no sleep-ins or holidays, but he wouldn't change a thing.</summary>
+    <category term="Weather"/>
+    <published>2026-12-31T21:20:37+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/perth-live-music-challenges-venue-closures-ai-threat/107426536</id>
+    <title>The existential challenge facing Perth musicians amid AI, venue closures</title>
+    <updated>2026-12-31T21:19:54+00:00</updated>
+    <author>
+      <name>Kenith Png</name>
+    </author>
+    <content type="html"><![CDATA[<p>Perth has lost over a third of its live music venues in just 10 years. Despite this — as well as the threat of AI, and rising costs — musicians are refusing to give up.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/perth-live-music-challenges-venue-closures-ai-threat/107426536"/>
+    <summary>Perth has lost over a third of its live music venues in just 10 years. Despite this — as well as the threat of AI, and rising costs — musicians are refusing to give up.</summary>
+    <category term="Music"/>
+    <category term="Performing Arts"/>
+    <category term="Arts Events"/>
+    <category term="Music Industry"/>
+    <published>2026-12-31T21:19:54+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/queensland-severe-weather-warnings-across-state-new-years-day/107547120</id>
     <title>Cooler change on the way for south-east Queensland</title>
@@ -90,7 +148,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/cubans-in-havana-and-little-havana-react-to-us-strike/107547042</id>
-    <title>Inside Havana, some fear more bombs as Trump keeps Cuba guessing</title>
+    <title>'I've never been able to buy a toy': Cuban mother despairs for kids' future</title>
     <updated>2026-12-31T20:47:18+00:00</updated>
     <author>
       <name>Kamin Gock and Bradley McLennan</name>
@@ -191,7 +249,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/base-jumper-alters-will-with-video-day-before-he-died/107545140</id>
-    <title>Base jumper successfully alters will by video day before dying</title>
+    <title>Base jumper who suffered catastrophic injuries used video to change will</title>
     <updated>2026-12-31T19:11:55+00:00</updated>
     <author>
       <name>Eva Blandis</name>
@@ -304,7 +362,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/vic-capital-file-released-michele-scriva/107527032</id>
-    <title>Murder file of Melbourne gangland figure released</title>
+    <title>A key figure in Melbourne's early mafia days stabbed a good Samaritan to death</title>
     <updated>2026-12-31T18:18:36+00:00</updated>
     <author>
       <name>Tim Callanan</name>
@@ -315,64 +373,5 @@
     <summary>Michele Scriva was a key figure in the early days of Melbourne's mafia, but the murder that saw him sentenced to death had no links to the criminal underworld.</summary>
     <category term="History"/>
     <published>2026-12-31T18:18:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/childhood-dementia-among-conditions-causing-kids-to-lose-skills/107545052</id>
-    <title>Experts push for greater awareness around childhood developmental regression</title>
-    <updated>2026-12-31T18:07:26+00:00</updated>
-    <author>
-      <name>Alexandra Alvaro</name>
-    </author>
-    <content type="html"><![CDATA[<p>Hux's parents Liska and Kel Bendon soon learned their son was experiencing what is known as developmental regression, estimated to affect at least one child a day in Australia.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/childhood-dementia-among-conditions-causing-kids-to-lose-skills/107545052"/>
-    <summary>Hux's parents Liska and Kel Bendon soon learned their son was experiencing what is known as developmental regression, estimated to affect at least one child a day in Australia.</summary>
-    <category term="Children's Health"/>
-    <category term="Autism Spectrum Disorder"/>
-    <category term="Alzheimer's and Dementia"/>
-    <published>2026-12-31T18:07:26+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/how-to-get-a-pay-rise-in-2027/107531476</id>
-    <title>Four tips to win a pay rise this year — including using AI to help you</title>
-    <updated>2026-12-31T18:00:00+00:00</updated>
-    <author>
-      <name>Jessica Irvine</name>
-    </author>
-    <content type="html"><![CDATA[<p>Whether it's AI bots coming to steal your job or the growing queue of jobless Australians, employees have more than a few reasons to feel a bit nervous entering into pay negotiations this year.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/how-to-get-a-pay-rise-in-2027/107531476"/>
-    <summary>Whether it's AI bots coming to steal your job or the growing queue of jobless Australians, employees have more than a few reasons to feel a bit nervous entering into pay negotiations this year.</summary>
-    <category term="Personal Finance"/>
-    <category term="Cost of Living"/>
-    <category term="New Year"/>
-    <published>2026-12-31T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/tony-popovic-south-korea/107548838</id>
-    <title>Popovic named coach of South Korean club after Socceroos exit</title>
-    <updated>2026-12-31T16:43:02+00:00</updated>
-    <content type="html"><![CDATA[<p>Just days after leaving his post with the Socceroos, Tony Popovich confirms his move to South Korean club football.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/tony-popovic-south-korea/107548838"/>
-    <summary>Just days after leaving his post with the Socceroos, Tony Popovich confirms his move to South Korean club football.</summary>
-    <category term="Sport"/>
-    <published>2026-12-31T16:43:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/the-2006-super-surprise-that-shocked-the-finance-minister/107507444</id>
-    <title>The 2006 super 'surprise' that shocked the finance minister</title>
-    <updated>2026-12-31T14:10:15+00:00</updated>
-    <author>
-      <name>Lexie Jeuniewic</name>
-    </author>
-    <content type="html"><![CDATA[<p>It's budget night in 2006, and a bombshell is coming. Even the finance minister is in the dark.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/the-2006-super-surprise-that-shocked-the-finance-minister/107507444"/>
-    <summary>It's budget night in 2006, and a bombshell is coming. Even the finance minister is in the dark.</summary>
-    <category term="Federal Government"/>
-    <category term="Government and Politics"/>
-    <category term="Federal Parliament"/>
-    <published>2026-12-31T14:10:15+00:00</published>
   </entry>
 </feed>
