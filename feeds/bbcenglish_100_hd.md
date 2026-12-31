@@ -14,11 +14,11 @@ The measure, one of the biggest motor industry actions by Washington in decades,
 
 
 ---
-### Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help
+### 'This is no way to live': Cubans call for change after US strikes
 
-*2026-12-31 08:35*
+*2026-12-31 17:51*
 
-Following the US airstrikes on Cuba, people on the island worry about what may lie in store.
+Cubans in Havana tell the BBC about what change they wish to see in their country.
 
 
 ---
@@ -294,11 +294,11 @@ Everton are optimistic they will have new owners by summer 2027 as talks over a 
 
 
 ---
-### Farke signs new Leeds deal until 2029
+### The men's footballers who could be on the move in January
 
-*2026-12-31 13:59*
+*2026-12-31 19:07*
 
-Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.
+BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.
 
 
 ---

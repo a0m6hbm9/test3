@@ -770,7 +770,7 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 2026年收官之际，VN-Index以绿色收盘，报1579.95点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_31%2Fimg-5798-675png-8396.jpg&q=75"></div><p align="center"><em>2026年最后一个交易日，市场分化明显。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_31/img-5798-675png-8396.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年最后一个交易日，市场分化明显。</em></p>
 
 12月31日，2026年最后一个交易日的证券市场以绿色收市。在流动性有所改善的背景下，VN-Index连续第三个交易日上涨。
 
@@ -778,7 +778,7 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 相反，多只股票大幅下跌，其中GEE、NVL和KLB跌停；MCH下跌2.6%，GAS下跌2.1%……值得注意的是，坚龙商业股份银行（KienlongBank）的KLB股票由涨转跌并跌停，股价降至每股2万7300元，跌停卖单接近96万2000股，且没有买盘。这一走势终结了KLB连续25个交易日上涨的纪录，其中包括10个涨停交易日。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_31%2Fscreenshot-2026-12-31-at-153329-9704png-5494.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_31/screenshot-2026-12-31-at-153329-9704png-5494.jpg?w=1200&ssl=1&quality=75"></div>
 
 外资在胡志明市证券交易所连续第4个交易日净买入。
 
@@ -922,13 +922,13 @@ VN-Index较2026年所创峰值回落超过18%
 
 12月31日上午，胡志明市第14竞赛组举行2026年竞赛、奖励工作总结会议，并部署2027年工作方向与任务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2026_12_31%2Fcum-thi-dua-14-8752.jpg&q=75"></div><p align="center"><em>富教乡人委会主席武海理在会议上发表讲话。图：阮明</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_31%2Fcum-thi-dua-14-8752.jpg&q=75"></div><p align="center"><em>富教乡人委会主席武海理在会议上发表讲话。图：阮明</em></p>
 
 2026年，竞赛组中各地方已同步开展爱国竞赛运动，成为推动社经发展的动力。
 
 多个乡取得令人瞩目的增长成果：油曳乡生产总值预计增长12.44%，富教乡财政预算总收入估计超过9740亿元（超出调整后预算目标20%，公共投资资金拨付超过6850亿元（达到调整后资金计划的100%）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2026_12_31%2Fcum-thi-dua-14-1-5301.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_31%2Fcum-thi-dua-14-1-5301.jpg&q=75"></div>
 
 第14竞赛组各乡代表出席会议。
 
@@ -938,7 +938,7 @@ VN-Index较2026年所创峰值回落超过18%
 
 富教乡已向45个受影响民户中的44户支付场地回收补偿款项，总额1340亿元，并移环瓦溪（suối Vàm Vá）整饬项目超过90%场地。途经该乡的平阳1—真诚500千伏输电线项目，也通过动员工作完成100%场地面积移交，以服务工程施工。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2026_12_31%2Fcum-thi-dua-14-2-2055.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_31%2Fcum-thi-dua-14-2-2055.jpg&q=75"></div>
 
 第14竞赛组各乡代表出席会议。
 

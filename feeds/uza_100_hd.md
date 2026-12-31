@@ -410,6 +410,22 @@
 
 
 ---
+### 古巴：对美国打击作何反应？
+
+*2026-12-29 10:21｜Sherzod Isayev*
+
+在国际舞台上，对美国打击的反应各不相同。一些国家谴责这一举措，另一些则表示支持。
+
+
+---
+### 哈萨克斯坦将为外国投资者和高技能专家引入“黄金签证”
+
+*2026-12-28 15:56｜Sherzod Isayev*
+
+据哈萨克斯坦共和国议会新闻处消息，“黄金签证”（Altyn Visa）获得权将授予外国投资者和商业移民、高技能专家、为在国家和国有部门工作而吸引的董事会成员和官员，以及在国际或国家层面取得成就的人士。
+
+
+---
 ### 塔什干—毛里求斯直航开通
 
 *2026-12-28 16:35｜Sherzod Isayev*
@@ -456,7 +472,7 @@
 
 在近期开展的监督检查中，全国各地的建筑、住房和饮用水设施发现了违反生态规定的行为。数百项工程被叫停，并下达了整改要求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2021%2F04%2F08%2F14%2F34%2FB72Mw9aOZs9nN1n3SpNn0Bc4WP0y4d40_low.jpg&q=75"></div><p align="center"><em>在乌兹别克斯坦，绿地减少了不到 8%</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2021/04/08/14/34/B72Mw9aOZs9nN1n3SpNn0Bc4WP0y4d40_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>在乌兹别克斯坦，绿地减少了不到 8%</em></p>
 
 
 ---
@@ -482,7 +498,7 @@
 
 在首都举行了由“正义”国家法律信息中心制作的英文版“宪法之旅”互动书籍及其配套法律动画片的推介会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2023%2F03%2F30%2F16%2F18%2FjdVxFBHN7lYraT28XTBo4g2jtCXqKvq9_low.jpg&q=75"></div><p align="center"><em>宪法加强了对保护家庭、儿童权利的保障</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2023/03/30/16/18/jdVxFBHN7lYraT28XTBo4g2jtCXqKvq9_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>宪法加强了对保护家庭、儿童权利的保障</em></p>
 
 
 ---
@@ -562,7 +578,7 @@
 
 *2026-09-22 09:44｜Sherzod Isayev*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F07%2F30%2F20%2F24%2FXdz17AMsZNgu3BaF8NSfFiL6sYw7INN1_low.jpg&q=75"></div><p align="center"><em>Oltiariq 葡萄征服世界市场</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2025/07/30/20/24/Xdz17AMsZNgu3BaF8NSfFiL6sYw7INN1_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Oltiariq 葡萄征服世界市场</em></p>
 
 
 ---
@@ -644,7 +660,7 @@
 
 我国正在实施的大规模改革旨在开放经济、发展创业、营造有利于外国投资的环境以及提高人民福祉。尤其是在我国国家元首的倡议下，突厥语系国家之间的友好、兄弟情谊和战略伙伴关系提升到了新的水平。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2024%2F11%2F01%2F00%2F28%2FYvqLuvpITftVtKIINV6bl1UaghHsMrKe_low.jpg&q=75"></div><p align="center"><em>高效项目正在成为纳沃伊地区经济的支柱</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2024/11/01/00/28/YvqLuvpITftVtKIINV6bl1UaghHsMrKe_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>高效项目正在成为纳沃伊地区经济的支柱</em></p>
 
 
 ---
@@ -662,7 +678,7 @@
 
 纳沃伊州努罗塔区区长阿扎马特·法伊济耶夫会见了中国投资者肖义库。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F06%2F03%2F16%2F01%2FDBDvVDp9uVyHx91qeFOA94wdy9pir6Uo_low.jpg&q=75"></div><p align="center"><em>讨论了新的投资项目</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/06/03/16/01/DBDvVDp9uVyHx91qeFOA94wdy9pir6Uo_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>讨论了新的投资项目</em></p>
 
 
 ---
@@ -696,7 +712,7 @@
 
 穆巴拉克区公民K·赛义多夫名下，因一块其已未使用且早已归还区政府储备基金的土地，被核算出超过13.34亿索姆的税款欠款。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2023%2F02%2F12%2F12%2F42%2FCInFwqbY7mOCCX0eUgVcXwYL0I8oTUUp_low.jpg&q=75"></div><p align="center"><em>对不守纪律的纳税人进行了一项实验</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2023/02/12/12/42/CInFwqbY7mOCCX0eUgVcXwYL0I8oTUUp_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>对不守纪律的纳税人进行了一项实验</em></p>
 
 
 ---
@@ -738,7 +754,7 @@
 
 乌兹别克斯坦中央银行发行了一套特别的纪念币，以纪念该国独立35周年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F21%2F09%2F26%2Frdh0yvWdNCQwVutuKh9VA4JCx2Axkzs3_low.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/08/21/09/26/rdh0yvWdNCQwVutuKh9VA4JCx2Axkzs3_low.webp?w=1200&ssl=1&quality=75"></div>
 
 独立体现在人们的生活中，体现在年轻人的抱负中，体现在企业家的进取精神中，体现在科学家的探索中，体现在运动员的胜利中……
 
@@ -774,7 +790,7 @@
 
 我国与外国伙伴在各个重要领域共同推动的举措范围正在扩大。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2023%2F05%2F02%2F10%2F47%2FXq92T78350hGwugBHXFK9kDbl6N4l53L_low.JPG&q=75"></div><p align="center"><em>乌兹别克斯坦和德国愿迅速发展双边合作</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2023/05/02/10/47/Xq92T78350hGwugBHXFK9kDbl6N4l53L_low.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌兹别克斯坦和德国愿迅速发展双边合作</em></p>
 
 
 ---
@@ -784,7 +800,7 @@
 
 今年1月，作为总统访华的一部分，纳曼干州州长沙夫卡特·阿卜杜拉佐科夫率领的代表团与中矿（山西）能源集团有限公司达成了价值2亿美元的重大经济协议。 根据该协议，拟在楚斯特地区实施铜矿开采项目。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F12%2F16%2F07%2FfjqvsDQDvDpC8Dw5F1wEGuRTfVtQXShV_low.jpg&q=75"></div><p align="center"><em>与中国的伙伴关系进入新阶段</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/08/12/16/07/fjqvsDQDvDpC8Dw5F1wEGuRTfVtQXShV_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>与中国的伙伴关系进入新阶段</em></p>
 
 
 ---
@@ -826,22 +842,4 @@
 
 由纳曼干州州长沙夫卡特·阿卜杜拉扎科夫率领的工作小组访问了纳曼干第一专业中学，并了解了新图书馆、“人工智能心理学家”平台以及旨在发展教育的多个现代化项目。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F05%2F23%2F14%2F27%2FXegkLQWrIh37M1QDPuBSiGWeG9jC6Sjo_low.jpg&q=75"></div><p align="center"><em>教育外交服务于该地区的发展</em></p>
-
-
----
-### 突厥语系国家正在为初创企业创造新的机遇
-
-*2026-09-24 16:05｜Sherzod Isayev*
-
-对于一家在一个国家崛起的初创企业来说，下一步就是进军新市场。但从构思到在另一个国家推出产品并非易事。突厥语系国家正开始加强彼此间的技术生态系统联系，以促进这一进程。
-
-
----
-### 国际合作在增强网络韧性方面发挥着至关重要的作用
-
-*2026-07-04 14:25｜Sherzod Isayev*
-
-数字技术部长谢尔佐德·谢尔马托夫会见了网络安全公司 Group-IB 的领导层。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F05%2F04%2F17%2F38%2FctZWJSeJq2D55WsYXlr3x9WCuOwdOztV_low.jpg&q=75"></div><p align="center"><em>乌兹别克斯坦扩大全球数字化转型合作</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/05/23/14/27/XegkLQWrIh37M1QDPuBSiGWeG9jC6Sjo_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>教育外交服务于该地区的发展</em></p>

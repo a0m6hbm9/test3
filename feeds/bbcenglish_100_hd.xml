@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-31T18:24:35+00:00</updated>
+  <updated>2026-12-31T19:07:30+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -31,14 +31,14 @@
     <published>2026-12-31T07:20:23+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo</id>
-    <title>Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help</title>
-    <updated>2026-12-31T08:35:33+00:00</updated>
-    <content type="html"><![CDATA[<p>Following the US airstrikes on Cuba, people on the island worry about what may lie in store.
+    <id>https://www.bbc.co.uk/news/videos/cqe882jrwwweo</id>
+    <title>'This is no way to live': Cubans call for change after US strikes</title>
+    <updated>2026-12-31T17:51:20+00:00</updated>
+    <content type="html"><![CDATA[<p>Cubans in Havana tell the BBC about what change they wish to see in their country.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo"/>
-    <summary>Following the US airstrikes on Cuba, people on the island worry about what may lie in store.</summary>
-    <published>2026-12-31T08:35:33+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/cqe882jrwwweo"/>
+    <summary>Cubans in Havana tell the BBC about what change they wish to see in their country.</summary>
+    <published>2026-12-31T17:51:20+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c39ww88kpjpro</id>
@@ -381,14 +381,14 @@
     <published>2026-12-31T17:01:59+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o</id>
-    <title>Farke signs new Leeds deal until 2029</title>
-    <updated>2026-12-31T13:59:50+00:00</updated>
-    <content type="html"><![CDATA[<p>Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.
+    <id>https://www.bbc.co.uk/sport/football/articles/cmrllk63201no</id>
+    <title>The men's footballers who could be on the move in January</title>
+    <updated>2026-12-31T19:07:30+00:00</updated>
+    <content type="html"><![CDATA[<p>BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o"/>
-    <summary>Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.</summary>
-    <published>2026-12-31T13:59:50+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cmrllk63201no"/>
+    <summary>BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.</summary>
+    <published>2026-12-31T19:07:30+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo</id>

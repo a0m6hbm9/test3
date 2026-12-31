@@ -10,7 +10,7 @@ Woolworths 聲明中表示，貨品供應逐步改善，近日銷售額受到的
 
 Published 31 December 2026 1:12 pm
 
-Updated 16 hrs ago, 1:24 pm
+Updated 17 hrs ago, 1:24 pm
 
 Woolworths 於 2026 年 12 月初遭受網絡攻擊，暫停網上購物服務外，內部訂貨、庫存管理及供應鏈系統亦受影響，導致多個州份分店營運陷入混亂。
 

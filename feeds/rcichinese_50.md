@@ -102,7 +102,7 @@
 
 在跨省抓捕譚秦東事件之后，該公司照常經營。根據鳳凰網報道，2024年，該公司的總資產為7.46億元。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/changement-portefeuille-2027-finances-personnelles.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2027年有哪些變化可能會影響你的個人財務？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fchangement-portefeuille-2027-finances-personnelles.jpg&q=75"></div><p align="center"><em>2027年有哪些變化可能會影響你的個人財務？</em></p>
 
 襲擊引發國際廣泛批評，聯合國即將卸任的秘書長古特雷斯（António Guterres）譴責美國的打擊行動違反國際法，他呼吁所有有關方面停止進一步采取軍事行動，并強調古巴民眾一直承受著深重的經濟和人道主義困難。
 
@@ -1582,7 +1582,7 @@ Former Conservative MP Kenny Chiu reads through former governor general David Jo
 
 人權組織 加拿大香港之友 （Canadian Friends of Hong Kong, CFHK）表示退出加拿大對外國干涉的公開調查，理由是它對三名被指與中國過從甚密的政客參與及盤問證人的資格，表示嚴重關切。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/yuen-pau-woo.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>卑詩省參議員胡元豹（Yuen Pau Woo）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fyuen-pau-woo.jpg&q=75"></div><p align="center"><em>卑詩省參議員胡元豹（Yuen Pau Woo）。</em></p>
 
 胡元豹稱，在沒有足夠證據下假設加拿大中文媒體的帖子是外國干預的例子，損害了加拿大新聞媒體的聲譽。 照片：La Presse canadienne / Justin Tang
 
@@ -1590,7 +1590,7 @@ Former Conservative MP Kenny Chiu reads through former governor general David Jo
 
 卑詩省參議員胡元豹（Yuen Pau Woo）對2021年兩份聯邦選舉監測報告的結果表示質疑，認為當中指中國政府針對保守黨議員的指控沒有根據。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/yuesheng-wang-proces-espionnage.JPG?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fyuesheng-wang-proces-espionnage.JPG&q=75"></div>
 
 王躍生的代表律師馬丁（Gary Martin）在聆訊后與王的伴侶交談。 照片：La Presse canadienne / Ryan Remiorz
 
@@ -1644,7 +1644,7 @@ CSIS前副局長瓊斯（Alan Jones）表示，加拿大處理國家安全問題
 
 維吾爾維權項目（Uyghur Rights Advocacy Project）的聲明說： 維吾爾維權項目拒絕參與一個旨在調解（Reconcile）外國干擾的程序，這程序抬高了同謀而且從中受益的個人。委員會袒護受爭議的外國代理人，對受跨國鎮壓的受害人卻亳無保障，暴露出調查的系統性失調。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/marie-josee-hogue-3686.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>外國干擾加拿大選舉公開聽證（PIFI）調查專員霍格（Marie-Josée Hogue）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmarie-josee-hogue-3686.JPG&q=75"></div><p align="center"><em>外國干擾加拿大選舉公開聽證（PIFI）調查專員霍格（Marie-Josée Hogue）。</em></p>
 
 1月29日，外國干擾加拿大選舉公開聽證（PIFI）調查專員霍格（Marie-Josée Hogue）在第一天的聽證會上。 照片：The Canadian Press / Adrian Wyld
 
@@ -1652,7 +1652,7 @@ CSIS前副局長瓊斯（Alan Jones）表示，加拿大處理國家安全問題
 
 本周聽證焦點：如何公開討論涉及國家安全的機密信息，及如何在聽證過程中傳達這些信息？
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/canada-chine-drapeau.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大和中國的國旗。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcanada-chine-drapeau.jpg&q=75"></div><p align="center"><em>加拿大和中國的國旗。</em></p>
 
 2022 年僑務辦另一名前雇員已曾因類似理由被加拿大視為不可入境。 照片：pool/afp via getty images / JASON LEE
 
@@ -1662,7 +1662,7 @@ CSIS前副局長瓊斯（Alan Jones）表示，加拿大處理國家安全問題
 
 中國僑務辦一名工作了十一年的前雇員，去年六月被加拿大驅逐出境， 理由是她曾隸屬的機構 一直涉及針對中國在加拿大目標人物及團體的間諜活動 。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/jennifer-may-canada-chine.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大駐華大使梅倩琳（Jennifer May）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjennifer-may-canada-chine.jpg&q=75"></div><p align="center"><em>加拿大駐華大使梅倩琳（Jennifer May）。</em></p>
 
 加拿大駐華大使梅倩琳（Jennifer May）認為，外國干擾調查將使中國政府深感不安。 照片：Twitter / Jennifer May
 
@@ -1752,7 +1752,7 @@ Marie-Josée Hogue 照片：Université de Sherbrooke
 
 加拿大安全情報局（CSIS）提醒北方因紐特社區，中俄等國的投資可能會讓它們在加拿大獲得從事干預活動的據點。而因紐特人領袖則希望能獲得更詳細的相關信息，以幫助他們作出正確的決策。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/lion-quartier-chinois-chinatown-montreal.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>唐人街石獅子。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Flion-quartier-chinois-chinatown-montreal.jpg&q=75"></div><p align="center"><em>唐人街石獅子。</em></p>
 
 蒙特利爾市唐人街。 照片：Radio-Canada / Ivanoh Demers
 
@@ -1812,7 +1812,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 加拿大外交部星期三（8月9日）發表聲明，稱在微信上發現了大量攻擊保守黨議員莊文浩（Michael Chong）的虛假信息。莊文浩隨后發表聲明，批評政府在外國干預問題上措施不力，并再次呼吁政府就此進行公開調查。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/rcmp-69045.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>one policeman</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Frcmp-69045.JPG&q=75"></div><p align="center"><em>one policeman</em></p>
 
 皇家騎警正就加拿大的中國警務站展開調查。 照片：La Presse canadienne / DARRYL DYCK
 
@@ -1956,7 +1956,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 加拿大外長喬美蘭（Mélanie Joly）星期一下午發表聲明說，加拿大政府決定宣布中國外交官趙巍為不受歡迎的人。這意味著他被要求限期離境。喬美蘭在聲明中說。加拿大不會容忍對其內部事務的任何形式的外國干涉。驅逐趙巍的決定是經過慎重考慮后作出的。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/essentiels-info/16x9/trudeau-xi.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fessentiels-info%2F16x9%2Ftrudeau-xi.jpg&q=75"></div>
 
 11月16日，習近平與特魯多在二十國峰會上短暫交談的一段視頻，引發國際關注和解讀。 照片：Radio-Canada / 視頻截圖
 
@@ -2004,7 +2004,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 他批評聯邦政府就此進行的公眾咨詢不透明，沒有清晰的立法時間線，沒有跨黨派咨詢。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/brouillard-parlement-ottawa.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大議會山。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fbrouillard-parlement-ottawa.JPG&q=75"></div><p align="center"><em>加拿大議會山。</em></p>
 
 加拿大議會山。 照片：La Presse canadienne / Adrian Wyld
 
@@ -2058,7 +2058,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 加拿大媒體《環球郵報》獲得的一份談話錄音顯示，加拿大華人聯合總會（CCSA）和加拿大華人社團聯席會（CACA）的會長人選必須通過中國駐溫哥華總領事館的政治審查。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/trudeau-20230404.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ftrudeau-20230404.png&q=75"></div>
 
 特魯多政府被催促允許兩個調查外國選舉干預指的機構查閱內閣文件。 照片：La Presse canadienne / Chris Young
 
@@ -2172,7 +2172,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 華裔活動人士批評警方做法：如果兩個華人服務中心最終被關閉，這對社區是個悲劇。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mayor-ken-sim.png?w=800&ssl=1&quality=75"></div><p align="center"><em>沈觀健</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmayor-ken-sim.png&q=75"></div><p align="center"><em>沈觀健</em></p>
 
 溫哥華市長沈觀健 照片：Justine Boulin/CBC News
 
@@ -2302,7 +2302,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 據加拿大環球新聞報道，來自多倫多的自由黨議員董晗鵬 (Han Dong) 在2019年大選中得到過中國駐多倫多總領館的幫助，加拿大安全情報局為此曾建議自由黨取消他的候選人資格。加拿大總理特魯多星期一（2月27日）回應說，誰能做一個黨的候選人不是由安全部門來決定的，這一點對一個自由民主社會非常重要。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/elections-federales-charlottetown-ipe-voter-bureau-vote-election.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Felections-federales-charlottetown-ipe-voter-bureau-vote-election.jpg&q=75"></div>
 
 選民投票。 照片：La Presse canadienne / Nathan Rochford
 
@@ -2330,13 +2330,13 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 前加拿大駐華大使馬大維（David Mulroney）不久前做客加拿大智庫 公民參與中心 的《 焦點對話 （新窗口） 》，分析加拿大的對華政策。他認為，特魯多在中國問題上的天真導致加拿大在面對中國的咄咄逼人時格外脆弱。他的尖銳可能令特魯多和中國方面都感到惱怒。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/station-police-chine-markham.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>建筑物。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fstation-police-chine-markham.jpg&q=75"></div><p align="center"><em>建筑物。</em></p>
 
 . 照片：CBC
 
 西班牙人權組織 保護衛士 所披露的關于海外中國警務站的信息在加拿大引起了關注。有安全專家表示，中國政府對加拿大的滲透行動實際上范圍很廣，并且已經進行多年。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/chinese-police-stations.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fchinese-police-stations.jpeg&q=75"></div>
 
 安大略省萬錦市被懷疑用作中國警務服務站的兩處建筑，而中國政府否認這些服務站違反了加拿大法律。 照片：Radio-Canada / Yan Liang / RCI
 
@@ -2352,7 +2352,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 為了保護家人，蔣佳冀在很長時間里避免公開發表自己的看法。但是，最近有關中國在加拿大境內進行干涉活動的報道促使他打破了沉默。加拿大皇家騎警對大多地區的三個中國 警務站 的調查尤其使他受到震動。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/justin-trudeau-halifax-85621.JPG?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjustin-trudeau-halifax-85621.JPG&q=75"></div>
 
 加拿大總理特魯多。 照片：The Canadian Press / Riley Smith
 
@@ -2362,19 +2362,19 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 環球新聞此前引用多個匿名消息來源報道說，加拿大安全情報官員今年1月份向特魯多匯報，中國政府采取各種手段滲透、干預加拿大。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/ambassade-chine-canada-ottawa.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國大使館。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fambassade-chine-canada-ottawa.jpg&q=75"></div><p align="center"><em>中國大使館。</em></p>
 
 中國駐加拿大大使館。 照片：La Presse canadienne / Sean Kilpatrick
 
 據加拿大環球新聞（Global News）報道，有消息來源稱，多倫多華裔商人魏成義目前處于兩項獨立調查中，這兩項調查都和加拿大情報官員今年一月份的一系列報告和備忘錄有關。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/pierre-poilievre-parti-conservateur-canada-chambre-communes-disposition-derogation.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>保守黨領袖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fpierre-poilievre-parti-conservateur-canada-chambre-communes-disposition-derogation.JPG&q=75"></div><p align="center"><em>保守黨領袖。</em></p>
 
 保守黨領袖普瓦列弗爾。 照片：La Presse canadienne / Adrian Wyld
 
 加拿大保守黨領袖普瓦列弗爾（Pierre Poilievre）星期三（11月9日）表示，總理特魯多沒能有效防范中國對加拿大民主體制的威脅，因此該黨議員正在推動成立一個跨黨派委員會對他進行調查。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/foreign-interference-20230.png?w=800&ssl=1&quality=75"></div><p align="center"><em>新聞發布會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fforeign-interference-20230.png&q=75"></div><p align="center"><em>新聞發布會。</em></p>
 
 加拿大總理特魯多在新聞發布會上。 照片： (Sean Kilpatrick/The Canadian Press)
 
@@ -2382,7 +2382,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 加拿大總理特魯多星期一（11月7日）表示，中國等國想方設法對加拿大民主體制和機構進行干擾。加拿大政府已經采取有力措施加以防范，正與情報部門合作以加強維護國家安全，并將繼續作出必要的投入和改變來捍衛加拿大人的權利、自由和價值觀。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-premiere/16x9/mlarge-juneau-katsuya.png?w=800&ssl=1&quality=75"></div><p align="center"><em>朱諾-卡蘇亞。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-premiere%2F16x9%2Fmlarge-juneau-katsuya.png&q=75"></div><p align="center"><em>朱諾-卡蘇亞。</em></p>
 
 前加拿大安全情報局官員米歇爾.朱諾-卡蘇亞。 照片：Radio-Canada / Olivier Lalande
 
@@ -3718,7 +3718,7 @@ All Flowers Mahjong 將于3月重啟麻將活動。
 
 另一名青少年則在布魯克林家庭法院面臨指控，該法院專門審理因年齡過小而無法承擔刑事責任的未成年人案件。案發時他12歲，現年13歲。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fnew-york-jie-cai-manifestation-mamdani-violence.jpg&q=75"></div><p align="center"><em>人們示威。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/new-york-jie-cai-manifestation-mamdani-violence.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>人們示威。</em></p>
 
 梁杰財的慘劇，除了令外界對非常婉惜外，也對兒童犯下嚴重罪行的刑罰、亞裔在美國受歧視等問題引起激烈討論。 照片：Getty Images / Ryan Murphy
 
@@ -4798,7 +4798,7 @@ Radio Canada International.
 
 *2026-12-28 15:10*
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/capitol-washington-60901.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國國會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fcapitol-washington-60901.jpg&q=75"></div><p align="center"><em>美國國會。</em></p>
 
 美國國會兩黨早前一致通過芯片管制法案，逼使總統特朗普難以否決。 照片：Getty Images / AFP / Daniel Slim
 
@@ -4810,7 +4810,7 @@ Radio Canada International.
 
 這項 令美國總統特朗普陷入兩難的法案 ，是為防止中國在內的外國對手獲取美國尖端技術。法案此前在國會獲得兩黨一致通過，因為議員對 英偉達（亦稱輝達，Nvidia）丑聞 、以及特朗普政府處理芯片流入中國的方式均感到憤怒。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/donald-trump-xi-jinping-67969.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>中國國家主席習近平與美國總統特朗普。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fdonald-trump-xi-jinping-67969.JPG&q=75"></div><p align="center"><em>中國國家主席習近平與美國總統特朗普。</em></p>
 
 美國總統特朗普一直致力與中國國家主席習近平保持良好關系。 照片：Reuters / Jonathan Ernst
 
@@ -4842,7 +4842,7 @@ Radio Canada International.
 
 加東時間17：15更新：古巴總統周一發表電視講話，稱"永不會攻擊美國"。加拿大總理卡尼表達了深切關切，但未明確譴責此次軍事行動。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/cuba-frappe-etats-unis-militaires-trump-havane.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>軍人檢查破壞。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fcuba-frappe-etats-unis-militaires-trump-havane.jpg&q=75"></div><p align="center"><em>軍人檢查破壞。</em></p>
 
 軍人檢查美軍空襲給古巴哈瓦那（亦稱夏灣拿，Havana）造船廠造成的破壞。 照片：Associated Press / Ramon Espinosa
 
@@ -4852,7 +4852,7 @@ Radio Canada International.
 
 周一清晨，美國總統特朗普在社交媒體發帖稱，此次 精準打擊 旨在 摧毀 古巴可能威脅美國的無人機和導彈項目。然而古巴是否確實擁有上述項目至今無法證實；在特朗普執政期間，美國軍方亦從未公開表示古巴對美國構成任何軍事威脅。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/donald-trump-frappes-cuba.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國總統特朗普。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fdonald-trump-frappes-cuba.jpg&q=75"></div><p align="center"><em>美國總統特朗普。</em></p>
 
 美國總統特朗普在社交媒體寫道："如果古巴對美國采取任何進攻性舉動，他們將遭受更強大、更嚴厲的打擊。我們已經子彈上膛，隨時準備行動！" 照片：Getty Images / Joe Raedle
 
@@ -4864,7 +4864,7 @@ Radio Canada International.
 
 美國國防部長黑格塞斯（Pete Hegseth）稱，打擊由F-35戰斗機執行。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/cuba-frappe-etats-unis-militaires-trump-havane-70765.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>一面墻壁布滿了彈痕。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcuba-frappe-etats-unis-militaires-trump-havane-70765.jpg&q=75"></div><p align="center"><em>一面墻壁布滿了彈痕。</em></p>
 
 古巴哈瓦那（亦稱夏灣拿，Havana）造船廠被美軍空襲，一面墻壁布滿了彈痕。 照片：Associated Press / Ramon Espinosa
 
@@ -4940,7 +4940,7 @@ Radio Canada International.
 
 2026來到尾聲，加廣中文整理了這一年值得被記住名字的加拿大人，與讀者一同重溫。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/anne-carson-prix-nobel-litterature-suede-roi.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fanne-carson-prix-nobel-litterature-suede-roi.jpg&q=75"></div>
 
 詩人卡森（Anne Carson）獲諾貝爾文學獎。 照片：Associated Press / Christine Olsson
 
@@ -4952,7 +4952,7 @@ Radio Canada International.
 
 樂隊 Angine de Poitrine
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-tele/16x9/adisq-2026-angine-poitrine-rayonnement-international.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-tele%2F16x9%2Fadisq-2026-angine-poitrine-rayonnement-international.jpg&q=75"></div>
 
 樂隊 Angine de Poitrine。 照片：Radio-Canada
 
@@ -4962,7 +4962,7 @@ Radio Canada International.
 
 滑雪運動員 金斯伯里（Mikaël Kingsbury）
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/sports/16x9/mikael-kingsbury-retraite-saint-sauveur.JPG?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2Fsports%2F16x9%2Fmikael-kingsbury-retraite-saint-sauveur.JPG&q=75"></div>
 
 滑雪運動員金斯伯里（Mikaël Kingsbury）。 照片：The Canadian Press / Sean Kilpatrick
 
@@ -4974,7 +4974,7 @@ Radio Canada International.
 
 宇航員 漢森（Jeremy Hansen）
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/essentiels-info/16x9/jeremy-hansen-astronaute-agence-spatiale-canadienne-artemis-ii.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>宇航員 漢森（Jeremy Hansen）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fessentiels-info%2F16x9%2Fjeremy-hansen-astronaute-agence-spatiale-canadienne-artemis-ii.jpg&q=75"></div><p align="center"><em>宇航員 漢森（Jeremy Hansen）。</em></p>
 
 宇航員漢森（Jeremy Hansen）。 照片：afp via getty images / MIGUEL J. RODRIGUEZ CARRILLO
 
@@ -4986,7 +4986,7 @@ Radio Canada International.
 
 安省 Marineland 的30頭白鯨與4頭海豚
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/cyprus-seaworld-sandiego.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>白鯨Cyprus。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcyprus-seaworld-sandiego.jpg&q=75"></div><p align="center"><em>白鯨Cyprus。</em></p>
 
 其中一頭運送到去美國后去世的白鯨Cyprus。 照片：SeaWorld San Diego
 
@@ -5000,7 +5000,7 @@ Radio Canada International.
 
 加拿大第31任總督 阿爾伯（Louise Arbour）
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/arbour-presse-parlementaire-carney.JPG?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Farbour-presse-parlementaire-carney.JPG&q=75"></div>
 
 加拿大第31任總督阿爾伯（Louise Arbour）。 照片：La Presse canadienne / Keito Newman
 
@@ -5012,7 +5012,7 @@ Radio Canada International.
 
 保守黨黨領 博勵治（Pierre Poilievre）
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/pierre-poilievre-discours-toronto-economie.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>保守黨黨領 博勵治（Pierre Poilievre）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fpierre-poilievre-discours-toronto-economie.JPG&q=75"></div><p align="center"><em>保守黨黨領 博勵治（Pierre Poilievre）。</em></p>
 
 保守黨黨領博勵治（Pierre Poilievre）。 照片：La Presse canadienne / Chris Young
 
@@ -5024,7 +5024,7 @@ Radio Canada International.
 
 艾伯塔省省長 戴思敏（Danielle Smith）
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/alberta-premier-danielle-smith.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Falberta-premier-danielle-smith.png&q=75"></div>
 
 艾伯塔省省長戴思敏（Danielle Smith）。 照片：(Jeff McIntosh/The Canadian Press)
 
@@ -5038,7 +5038,7 @@ Radio Canada International.
 
 加拿大總理 卡尼（Mark Carney）
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/transit/16x9/entrevue-de-daniel-thibault-avec-le-premier-ministre-du-canada-mark-carney-pour-le-telejournal-18h00-sur-la-photo-mark-carney-en-entrevue-avec-daniel-thibault-photo-prise-dans-ses-bureaux-a-otta-85707.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2Ftransit%2F16x9%2Fentrevue-de-daniel-thibault-avec-le-premier-ministre-du-canada-mark-carney-pour-le-telejournal-18h00-sur-la-photo-mark-carney-en-entrevue-avec-daniel-thibault-photo-prise-dans-ses-bureaux-a-otta-85707.jpg&q=75"></div>
 
 加拿大總理卡尼（Mark Carney）。 照片：Radio-Canada / Ivanoh Demers
 
@@ -5052,7 +5052,7 @@ Radio Canada International.
 
 曼尼托巴省省長 基紐（Wab Kinew）
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/ab-kinew-congres-npd-2026.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fab-kinew-congres-npd-2026.png&q=75"></div>
 
 曼尼托巴省省長基紐（Wab Kinew）。 照片：La Presse canadienne / Darren Calabrese
 
@@ -5066,7 +5066,7 @@ Radio Canada International.
 
 卑詩省前省長 尹大衛（David Eby）
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/david-eby-demission-depute-npd.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fdavid-eby-demission-depute-npd.jpg&q=75"></div>
 
 卑詩省前省長尹大衛（David Eby）。 照片：Radio-Canada / Mike McArthur/CBC
 
@@ -5080,7 +5080,7 @@ Radio Canada International.
 
 魁北克省前省長 弗雷謝特（Christine Fréchette）
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/christine-frechette-caq-coalition-avenir-quebec-29310.JPG?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fchristine-frechette-caq-coalition-avenir-quebec-29310.JPG&q=75"></div>
 
 魁北克省前省長弗雷謝特（Christine Fréchette）。 照片：La Presse canadienne / Jacques Boissinot
 
@@ -5094,7 +5094,7 @@ Radio Canada International.
 
 魁北克新任省長 圣皮埃爾·普拉蒙東（Paul St-Pierre Plamondon）
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/transit/16x9/assemblee-nationale-assermentations-conseil-des-ministres-pq-sur-la-photo-paul-st-pierre-plamondon-le-21-octobre-2026_21102026-photo-sylvain-roy-roussel-cbc-radio-canada-assnat0129.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>魁北克新任省長圣皮埃爾·普拉蒙東（Paul St-Pierre Plamondon）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2Ftransit%2F16x9%2Fassemblee-nationale-assermentations-conseil-des-ministres-pq-sur-la-photo-paul-st-pierre-plamondon-le-21-octobre-2026_21102026-photo-sylvain-roy-roussel-cbc-radio-canada-assnat0129.jpg&q=75"></div><p align="center"><em>魁北克新任省長圣皮埃爾·普拉蒙東（Paul St-Pierre Plamondon）。</em></p>
 
 魁北克新任省長圣皮埃爾·普拉蒙東（Paul St-Pierre Plamondon）。 Sur la photo: Paul St-Pierre Plamondon Le 21 octobre 2026_21102026 Photo Sylvain Roy Roussel CBC Radio-Canada assnat0129 照片：Radio-Canada / Sylvain Roy Roussel
 
@@ -5198,7 +5198,7 @@ Radio Canada International.
 
 這兩年經濟不確定下，很多獨立藝術家深受包括藝術材料在內的物價上漲、生活成本上升困擾，他們期待2026年聯邦新預算中增加藝術家免稅額度能夠有所幫助，但認為政府做的可以更多。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/lam-wong-zheng-shengtian-and-steven-dragon.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>3 men</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Flam-wong-zheng-shengtian-and-steven-dragon.JPG&q=75"></div><p align="center"><em>3 men</em></p>
 
 2023年，龍燧洋的畫廊推出《云城內外之景觀》。圖為在開幕式上，從左至右，策展人王藝林，著名藝術家、策展人鄭勝天，以及沙甸咸水鋪總監龍邃洋。 照片：Radio-Canada / Roy Hoh
 
@@ -5216,7 +5216,7 @@ Radio Canada International.
 
 她告訴加廣中文，自己對加拿大藝術家目前的處境感到擔憂。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/linda-leith-and-felicia.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2 women</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Flinda-leith-and-felicia.jpg&q=75"></div><p align="center"><em>2 women</em></p>
 
 琳達.里斯（左）十五年前創辦了以自己名字命名的出版社。今年，她決定把出版社交給Felicia Mihali(右）來經營。 照片：Radio-Canada / LLP MTL
 
@@ -5248,7 +5248,7 @@ Radio Canada International.
 
 她苦笑說，過去十五年，她和丈夫大衛（David ）苦心經營這間叫做琳達里斯出版社的獨立機構，盡管在出版界頗受好評，但多年入不敷出，收益甚至連平日的開銷都無法支付。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/xiaoyan-and-steven-dragon.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>2 men</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fxiaoyan-and-steven-dragon.JPG&q=75"></div><p align="center"><em>2 men</em></p>
 
 楊小彥與龍燧洋的對談“藝起說”（截圖） 照片：Radio-Canada / Canton-Sardine
 
@@ -5272,7 +5272,7 @@ Radio Canada International.
 
 *2026-12-05 01:46*
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/alimentation-banque-montreal-quartier-chinois-china-town-ensemble-sans-abris.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>拖著紅色購物車的老婆婆在輪候食物。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Falimentation-banque-montreal-quartier-chinois-china-town-ensemble-sans-abris.JPG&q=75"></div><p align="center"><em>拖著紅色購物車的老婆婆在輪候食物。</em></p>
 
 11月29日周日中午，拖著紅色購物車的華裔老婆婆在蒙特利爾唐人街輪候慈善組織派發食物時，因插隊而被義工勸阻。 照片：Radio-Canada / Donna Chan
 
@@ -5284,7 +5284,7 @@ Radio Canada International.
 
 每周日，蒙特利爾唐人街附近，都有一群人在輪候索取這個塑料袋。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/sac-plastique-ensemblre-pour-sans-abris-alimentation-banque-food-distribution-china-town-quartier-chinois.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>塑料袋。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fsac-plastique-ensemblre-pour-sans-abris-alimentation-banque-food-distribution-china-town-quartier-chinois.JPG&q=75"></div><p align="center"><em>塑料袋。</em></p>
 
 老婆婆對領取食物規則熟悉不過，看到塑料袋沒有號碼，即隨手丟掉。 照片：Radio-Canada / Donna Chan
 
@@ -5296,7 +5296,7 @@ Radio Canada International.
 
 這個名為 Ensemble pour les sans-abris （新窗口） 的組織，原是為露宿者派發食物，但他們也不會拒絕其他有需要人士。數個說中文的長者，就在隊列中。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/4x3/ensemble-sans-abris-alimentation-banque-hot-meals-montreal-quartier-chinois.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Ensemble pour les sans-abris的食物。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F4x3%2Fensemble-sans-abris-alimentation-banque-hot-meals-montreal-quartier-chinois.jpg&q=75"></div><p align="center"><em>Ensemble pour les sans-abris的食物。</em></p>
 
 Ensemble pour les sans-abris的食物豐富，上周日就有雞腿、炒面及焗薯等熱食，對不少人來說尤如及時雨。 照片：Radio-Canada / Donna Chan
 
@@ -5312,7 +5312,7 @@ Ensemble pour les sans-abris的食物豐富，上周日就有雞腿、炒面及�
 
 組織負責人Guillaume Côté說，領取食物的人由最初二三十人，發展至現在每周過百人。組織無分四季地幫助有需要人士，冬天志工甚至要在派餐前先鏟雪，工作并不容易。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/guillaume-cote-ensemble-pour-sans-abris-alimentation-quartier-chinois-montreal.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fguillaume-cote-ensemble-pour-sans-abris-alimentation-quartier-chinois-montreal.JPG&q=75"></div><p align="center"><em>Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人。</em></p>
 
 Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三年來每周日下午都在唐人街社區派發食物，"除了有一次貨車壞了之外"，他說。 照片：Radio-Canada / Donna Chan
 
@@ -5336,7 +5336,7 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 
 為了多省一點，她還會上網格價，找最便宜的超市買食物。 搭車免費嘛，有乜所謂？ （意指蒙特利爾市政府給予65歲或以上人士免費乘搭公共交通工具的政策，因此坐車到較遠的地方買食物也不要緊。）
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/chine-canada-chinatown-alberta-relations-diplomatie-hong-kong.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>華人長者。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fchine-canada-chinatown-alberta-relations-diplomatie-hong-kong.jpg&q=75"></div><p align="center"><em>華人長者。</em></p>
 
 住屋、食物及醫療，是加拿大華人長者的最主要開銷。 照片：La Presse canadienne / Jeff McIntosh
 
@@ -5352,7 +5352,7 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 
 在大多倫多地區的恩典食物銀行，一樣有上班族求助者。該食物銀行的季度項目協調員黃月華說，使用者約一半為華人，而且九成是到加拿大不久的新移民。因為人生路不熟、或是仍在進修英語，來食物銀行的人往往只能做工作不穩定或工時不足的散工，生活捉襟見肘。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/cours-francisation-gatineau-centre-nouvel-horizon-immigrants.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>移民學法語。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcours-francisation-gatineau-centre-nouvel-horizon-immigrants.JPG&q=75"></div><p align="center"><em>移民學法語。</em></p>
 
 不少人移民加拿大后要抽時間學英或法語，令他們無法即時加入勞動市場。 照片：Radio-Canada / Yasmine Mehdi
 
@@ -5390,7 +5390,7 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 
 Dr. Yoo: 我總是鼓勵更多的醫生使用社交媒體，與大眾分享他們的醫學常識和認知，意識到社交媒體的重要作用。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/peizhong-wang.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>a man</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fpeizhong-wang.jpeg&q=75"></div><p align="center"><em>a man</em></p>
 
 加拿大華裔公共衛生專家王培忠教授榮獲2025年的“杰出移民貢獻獎”。 照片：Radio-Canada / Samir Bendjafer
 
@@ -5446,7 +5446,7 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 他也在考慮，如果有政府資金支持，也會請有自媒體經驗的人來做醫學傳播短片等。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/vaccination-38078.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Un enfant se fait vacciner.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fvaccination-38078.jpg&q=75"></div><p align="center"><em>Un enfant se fait vacciner.</em></p>
 
 全加拿大的衛生部門開始接種流感以及新冠疫苗。 照片：Reuters / Hannah Beier
 
@@ -5478,7 +5478,7 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 平權會主席陳緯安：歸根結底，我們最擔憂是它帶來的影響，這項法案制造了“二等公民”身份。如果將第 33 條但書條款視為絕對的擋箭牌，少數族裔和宗教群體將再次面臨國家層面合法化歧視的風險。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/bill-21-court-challenge.png?w=800&ssl=1&quality=75"></div><p align="center"><em>People take part in a demonstration following a Superior Court ruling on Bill 21, Quebec's secularism law, in Montreal on Tuesday, April 20, 2021.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fbill-21-court-challenge.png&q=75"></div><p align="center"><em>People take part in a demonstration following a Superior Court ruling on Bill 21, Quebec's secularism law, in Montreal on Tuesday, April 20, 2021.</em></p>
 
 2021年四月，蒙特利爾有人聚集，抗議第21號法案，也稱”世俗主義法案“。 照片：(Paul Chiasson/The Canadian Press)
 
@@ -5494,7 +5494,7 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 平權會會長陳緯安（Ryan Chan）接受加廣專訪時表示，在最高法院就這項法案辯論時，他曾作為這兩間機構的法律代表在最高法院法官面前陳詞，表達對這一法案侵害少數族裔權益的擔心。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/ryan-chan.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>a man</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fryan-chan.jpg&q=75"></div><p align="center"><em>a man</em></p>
 
 加拿大華裔人權會（CCNC-SJ）會長陳緯安（Ryan Chan)。 照片：Radio-Canada / 本人提供
 
@@ -5518,7 +5518,7 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 但它不適用于民主權利（第3–5條）、遷徙與居留權（第6條）、官方語言以及少數族裔語言權利（第16–23條）及性別平等保障（第28條）等條款。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/bill-21.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Bill 21</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fbill-21.jpg&q=75"></div><p align="center"><em>Bill 21</em></p>
 
 魁北克省世俗化法禁止的部分宗教服飾。（Radio-Canada） 照片：Radio-Canada
 
@@ -5544,7 +5544,7 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 這項審議也涉及但書條款。從理論上講，法院必須遵循既有先例。但最終是否會再次出現意見嚴重分歧的判決，是否有機會對第33條進行重新考量，我們拭目以待。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/paul-st-pierre-plamondon-pspp-45701.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>Paul St-Pierre Plamondon parle en conférence de presse devant deux drapeaux du Québec.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fpaul-st-pierre-plamondon-pspp-45701.JPG&q=75"></div><p align="center"><em>Paul St-Pierre Plamondon parle en conférence de presse devant deux drapeaux du Québec.</em></p>
 
 魁北克省長帕拉蒙東（Paul St-Pierre Plamondon）稱，最高法院針對魁省第21號法案的裁定是”世俗主義的勝利“。 照片：The Canadian Press / Jacques Boissinot
 
@@ -5590,7 +5590,7 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 因為巨大的不確定性，大批申請者再次陷入焦慮。下周六（12月五日），他們將在省移民部抗議，希望省政府盡快恢復這一項目，也呼吁聯邦政府協助。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/peq-may-22-3.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>PEQ May 22</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fpeq-may-22-3.JPG&q=75"></div><p align="center"><em>PEQ May 22</em></p>
 
 魁北克省政府在6月12日期限前公布了重啟PEQ項目的細則，移民顧問稱，幾家歡樂幾家愁。 照片：Radio-Canada / 憨憨攝影
 
@@ -5612,7 +5612,7 @@ PEQ項目倡議組織呼吁下周六（12月5日）在魁北克省政府移民�
 
 他擔憂的是，上屆政府已經說明，這一項目恢復至 2028 年為止，那么，還要等待多長時間才能等到第二輪申請？
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/yannick-yang.png?w=800&ssl=1&quality=75"></div><p align="center"><em>a man</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fyannick-yang.png&q=75"></div><p align="center"><em>a man</em></p>
 
 加拿大以及魁北克省執牌移民顧問楊峰（Yannick Yang).(本人提供） 照片：Radio-Canada
 
@@ -5638,7 +5638,7 @@ PEQ項目倡議組織呼吁下周六（12月5日）在魁北克省政府移民�
 
 憨憨表示，魁省的工會和商會很多站在他們一邊，因為他們缺乏勞動力。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/transit/16x9/assemblee-nationale-assermentations-conseil-des-ministres-pq-sur-la-photo-catherine-gentilcore-le-21-octobre-2026_21102026-photo-sylvain-roy-roussel-cbc-radio-canada-assnat0139.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>assnat0139</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2Ftransit%2F16x9%2Fassemblee-nationale-assermentations-conseil-des-ministres-pq-sur-la-photo-catherine-gentilcore-le-21-octobre-2026_21102026-photo-sylvain-roy-roussel-cbc-radio-canada-assnat0139.jpg&q=75"></div><p align="center"><em>assnat0139</em></p>
 
 魁北克政府的新任移民部長凱瑟琳·讓蒂爾科爾（Catherine Gentilcore）。 照片：Radio-Canada / Sylvain Roy Roussel
 
@@ -5656,7 +5656,7 @@ PEQ項目倡議組織呼吁下周六（12月5日）在魁北克省政府移民�
 
 他稱，現在最模糊的地方就是政府不承諾什么時候重開，而是說，那是上一屆政府的承諾，這就有點在踢皮球了。如果拖到 2028 年，那很多人就不符合要求了。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/peq-quebec-immigration-etudiants-travailleurs-60418.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>Des personnes tenant des pancartes dans la rue.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fpeq-quebec-immigration-etudiants-travailleurs-60418.JPG&q=75"></div><p align="center"><em>Des personnes tenant des pancartes dans la rue.</em></p>
 
 PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada International / Samir Bendjafer
 
@@ -5670,7 +5670,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 自1996年的陳水扁，民進黨已經有近三十年沒有主政臺北。“臺北市長選舉結果可能影響臺灣未來政治生態而格外引人注目”。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/shen-and-jiang.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>Shen and chiang</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fshen-and-jiang.JPG&q=75"></div><p align="center"><em>Shen and chiang</em></p>
 
 2026年臺北市長選舉兩位候選人，國民黨候選人蔣萬安（右）以及民進黨候選人沈伯洋在造勢現場。 照片：Radio-Canada / Yan Liang/RCI/AP Photo/Chiang Ying-ying
 
@@ -5704,7 +5704,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 而即便沈伯洋輸掉了這場選舉，他也是打了一場非常漂亮的選中，他給蔣萬安和國民黨帶來了強勁的挑戰，
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/puma-shen-taiwan-taipei-mayor-maire-election.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>Campaign billboards for Puma Shen, the ruling Democratic Progressive Party's candidate for Taipei mayor, are displayed above a street crossing in Taipei, Taiwan, November 5, 2026. REUTERS/Ann Wang</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fpuma-shen-taiwan-taipei-mayor-maire-election.JPG&q=75"></div><p align="center"><em>Campaign billboards for Puma Shen, the ruling Democratic Progressive Party's candidate for Taipei mayor, are displayed above a street crossing in Taipei, Taiwan, November 5, 2026. REUTERS/Ann Wang</em></p>
 
 臺北市長選舉，民眾從巨型沈伯洋競選廣告牌下走過。 照片：Reuters / Ann Wang
 
@@ -5746,7 +5746,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 兩位專家一致認為，無論哪位勝出，他們都在臺灣政壇留下了印記，會對臺灣未來產生影響。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/taipei-mayor-chiang-wan-an-taiwan-election-maire.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>Taipei Mayor Chiang Wan-an, who is seeking re-election, greets supporters at a morning market during a campaign event in Taipei, Taiwan, November 15, 2026. REUTERS/Ann Wang</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ftaipei-mayor-chiang-wan-an-taiwan-election-maire.JPG&q=75"></div><p align="center"><em>Taipei Mayor Chiang Wan-an, who is seeking re-election, greets supporters at a morning market during a campaign event in Taipei, Taiwan, November 15, 2026. REUTERS/Ann Wang</em></p>
 
 國民黨候選人蔣萬安與民眾互動。 照片：Reuters / Ann Wang
 
@@ -5762,7 +5762,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 專家：我們需要留意，隨著黃仁勛的回歸，他支持的對華芯片銷售是否會繼續；特朗普或許只是借用黃仁勛復職，股市上升，來掩蓋他的政府忽視國家安全的丑聞。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/jensen-huang-trump-55021.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>President Donald Trump, right, presents the National Medal of Science to Nvidia CEO Jensen Huang during an event at the U.S. Institute of Peace, Thursday, Oct. 8, 2026, in Washington. (AP Photo/Julia Demaree Nikhinson)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjensen-huang-trump-55021.jpg&q=75"></div><p align="center"><em>President Donald Trump, right, presents the National Medal of Science to Nvidia CEO Jensen Huang during an event at the U.S. Institute of Peace, Thursday, Oct. 8, 2026, in Washington. (AP Photo/Julia Demaree Nikhinson)</em></p>
 
 2026年10月8日，美國總統特朗普向黃仁勛等頒發“國家科學獎章”。 照片：ap photo/julia demaree nikhinson / Julia Demaree Nikhinson
 
@@ -5786,7 +5786,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 紐約城市大學政治學教授夏明對加廣中文表示，黃仁勛辭職又很快復職事件最具爭議的是，他明顯涉及到了美國國家安全問題，比如，他是否違反了美國的禁令、出口管制，在和黃樂存在親密關系期間，是否涉及泄密，這些都是未知。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/alice-huang-jensen-megaspeed-nvidia.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Alice Huang regarde Jensen Huang dans un lieu public.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Falice-huang-jensen-megaspeed-nvidia.png&q=75"></div><p align="center"><em>Alice Huang regarde Jensen Huang dans un lieu public.</em></p>
 
 2025年5月，黃仁勛與其出軌對象，被疑為中國間諜的黃樂（Alice Huang)在臺北一家餐廳。 照片：Reuters / CTI
 
@@ -5804,7 +5804,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 實際上，特朗普的做法已經引發美國政壇參眾兩院跨黨派更加激烈的公開批評，指責他沒有意識到國家安全的重要性，并公開干預一家上市公司，涉嫌股市操縱。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/jensen-huang-nvidia-espionnage-chine-relation-extraconjugale.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>Nvidia CEO Jensen Huang gestures on the day of the Invest in Germany Summit in Berlin, Germany, October 19, 2026. REUTERS/Lisi Niesner</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjensen-huang-nvidia-espionnage-chine-relation-extraconjugale.JPG&q=75"></div><p align="center"><em>Nvidia CEO Jensen Huang gestures on the day of the Invest in Germany Summit in Berlin, Germany, October 19, 2026. REUTERS/Lisi Niesner</em></p>
 
 一手創辦英偉達公司并擔任CEO三十多年的黃仁勛，過去半個月，經歷離職又復職的戲劇性遭遇。 照片：Reuters / Lisi Niesner
 
@@ -5848,7 +5848,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 副總監舒納德：希望新移民們可以了解，當你遇到各類困難時，我們在你們身后，這是一場雙向奔赴，就像一個大家庭。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/ran-yiqiao-wang-li.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>two people</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fran-yiqiao-wang-li.jpeg&q=75"></div><p align="center"><em>two people</em></p>
 
 CARI圣勞倫移民中心兩位融入顧問，冉夷僑（左）和王麗。 照片：Radio-Canada / Yan Liang / RCI
 
@@ -5882,7 +5882,7 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 倆人介紹說，每一位融入顧問的專長是不一樣的，遇到個案，大家會相互協助，以達到最好的協助新移民效果。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/jocelyn-chouinard.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>a man</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjocelyn-chouinard.jpeg&q=75"></div><p align="center"><em>a man</em></p>
 
 圣勞倫移民服務中心副總監喬斯林·舒納德( Jocelyn Chouinard) 。 照片：Radio-Canada / Yan Liang / RCI
 
@@ -5912,7 +5912,7 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 他稱，CARI圣勞倫的獨特之處在于，從創立之初，他們就意識到，不能向所有人提供 一刀切 單一服務，因為各種不同背景的人群有他們不同的實際需求。而且，中心必須踐行現在常說的 公平、多元與包容 （EDI）理念。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/cari-st-laurent.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>building</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcari-st-laurent.jpeg&q=75"></div><p align="center"><em>building</em></p>
 
 蒙特利爾最大的新移民服務中心之一，CARI圣勞倫移民接待中心。 照片：Radio-Canada / Yan Liang / RCI
 
@@ -5946,7 +5946,7 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 能夠幫助別人，從中得到快樂和滿足，冉夷僑笑稱，這可能就是網路上說的 用愛發電 吧。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/siiq-2026-88686.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>SIIG2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fsiiq-2026-88686.jpeg&q=75"></div><p align="center"><em>SIIG2026</em></p>
 
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。 照片：Radio-Canada / Yan Liang / RCI
 

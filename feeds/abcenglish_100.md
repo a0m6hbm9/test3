@@ -1,3 +1,63 @@
+### Base jumper's video will accepted in 'unusual' court ruling
+
+*2026-12-31 19:11｜Eva Blandis*
+
+South Australia’s Supreme Court has found that a man involved in a base jumping accident overseas successfully altered his will a day before he died from injuries which rendered him a quadriplegic.
+
+標籤：Courts、Personal Finance、Death and Dying
+
+
+---
+### Iran 'ready for war' as Trump weighs fresh military action
+
+*2026-12-31 19:09*
+
+Oil prices rose 6 per cent following news the US president was considering a return to military action.
+
+標籤：Unrest, Conflict and War
+
+
+---
+### UK's 'generational' smoking ban amid a raft of new rules to ring in 2027
+
+*2026-12-31 18:59｜Patrick Martin*
+
+Countries around the world are introducing a range of new laws from today, from restrictions on social media to a ban on hidden car doorhandles.
+
+標籤：Government Policy、World Politics
+
+
+---
+### Former number one starting quest for career grand slam in Brisbane
+
+*2026-12-31 18:45*
+
+Former world number one Iga Świątek will play the Brisbane International for the first time as she aims to add one elusive major title to her collection.
+
+標籤：Tennis、Sport
+
+
+---
+### Welcome to the year 2570! Or is it 2019?
+
+*2026-12-31 18:44｜Erin Handley*
+
+Humans are no strangers to tinkering with time. So what do alternative calendars tell us about power, religion and the future?
+
+標籤：Community and Society、Human Interest、Religion
+
+
+---
+### Eisenkot faces first test as anti-Arab protests grip Israel
+
+*2026-12-31 18:42｜Caitlin Kelly*
+
+Violence has spiralled in Israel on Saturday nights over the past three weeks as right-wing supporters protest the new Eisenkot government.
+
+標籤：World Politics
+
+
+---
 ### Friday news quiz: US strikes Cuba, a pull-up record and an 11yo spiritual leader
 
 *2026-12-31 18:30*
@@ -48,11 +108,11 @@ Whether it's AI bots coming to steal your job or the growing queue of jobless Au
 
 
 ---
-### Tony Popovic named coach of South Korean team after Socceroos exit
+### Popovic named coach of South Korean club after Socceroos exit
 
 *2026-12-31 16:43*
 
-Popovich confirmed the move after resigning as Socceroos coach this week.
+Tony Popovich confirms the move after resigning as Socceroos coach this week.
 
 標籤：Sport
 
@@ -185,63 +245,3 @@ From huge hailstones to sweltering heatwaves, the sunshine state has seen it all
 Anthony Albanese has shared a New Year's Eve message, urging Australians to face 2027 together amid growing anxieties about cyber attacks, AI going rogue and ongoing global conflicts.
 
 標籤：Government and Politics
-
-
----
-### Man arrested over alleged tomahawk attack in Alice Springs
-
-*2026-12-31 04:41*
-
-A 28-year-old man is arrested after allegedly throwing a tomahawk at police officers.
-
-標籤：Crime、Police
-
-
----
-### Salmon company Tassal to start using antibiotic florfenicol in Tasmania
-
-*2026-12-31 04:40｜Jano Gibson*
-
-Salmon company Tassal has announced plans to start using the antibiotic florfenicol, triggering concerns from critics about the impact on public waterways and wild fisheries in Tasmania.
-
-標籤：Fishing and Aquaculture Industry、Agriculture
-
-
----
-### Melbourne to Hobart yacht race decided by just 59 seconds
-
-*2026-12-31 04:08*
-
-Godzilla's giant effort has fallen just short in the Melbourne to Hobart yacht race.
-
-標籤：Sailing、Sport
-
-
----
-### Jarman Impey had planned to bring son on Country, Yorta Yorta elder says
-
-*2026-12-31 03:52｜Tyrone Dalton and Warwick Long*
-
-As a professional AFL player, Jarman Impey would regularly travel home to Shepparton and run football clinics for children and visit family.
-
-標籤：AFL、Australian Rules Football、Indigenous Peoples
-
-
----
-### BCI Origami crew presented with Sydney Hobart trophy after 'race for everyone'
-
-*2026-12-31 03:39｜Ashleigh Barraclough*
-
-The crew of New Caledonian yacht BCI Origami has been presented with the trophy for Overall Honours. Meanwhile in the Melbourne to Hobart Yacht Race, Line Honours winner Cadibarra has also been named Overall winner.
-
-標籤：Sailing
-
-
----
-### Ice cream maker apologises as supply problems prompt customer 'angst'
-
-*2026-12-31 03:28｜Tahlia Fahey and Daniel Keane*
-
-In-store shortages of Golden North ice cream products have left freezers empty and customers frosty, prompting an apology from the company which says it is working "to restore supply as quickly as possible".
-
-標籤：Food and Beverage Processing Industry、Food and Drink、Retail Industry

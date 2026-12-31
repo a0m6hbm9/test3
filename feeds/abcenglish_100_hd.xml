@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-31T18:30:00+00:00</updated>
+  <updated>2026-12-31T19:11:55+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,90 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/base-jumper-alters-will-with-video-day-before-he-died/107545140</id>
+    <title>Base jumper's video will accepted in 'unusual' court ruling</title>
+    <updated>2026-12-31T19:11:55+00:00</updated>
+    <author>
+      <name>Eva Blandis</name>
+    </author>
+    <content type="html"><![CDATA[<p>South Australia’s Supreme Court has found that a man involved in a base jumping accident overseas successfully altered his will a day before he died from injuries which rendered him a quadriplegic.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/base-jumper-alters-will-with-video-day-before-he-died/107545140"/>
+    <summary>South Australia’s Supreme Court has found that a man involved in a base jumping accident overseas successfully altered his will a day before he died from injuries which rendered him a quadriplegic.</summary>
+    <category term="Courts"/>
+    <category term="Personal Finance"/>
+    <category term="Death and Dying"/>
+    <published>2026-12-31T19:11:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/iran-ready-for-war-trump-strikes/107548990</id>
+    <title>Iran 'ready for war' as Trump weighs fresh military action</title>
+    <updated>2026-12-31T19:09:38+00:00</updated>
+    <content type="html"><![CDATA[<p>Oil prices rose 6 per cent following news the US president was considering a return to military action.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/iran-ready-for-war-trump-strikes/107548990"/>
+    <summary>Oil prices rose 6 per cent following news the US president was considering a return to military action.</summary>
+    <category term="Unrest, Conflict and War"/>
+    <published>2026-12-31T19:09:38+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/new-year-new-ai-social-media-wage-laws-in-force/107371486</id>
+    <title>UK's 'generational' smoking ban amid a raft of new rules to ring in 2027</title>
+    <updated>2026-12-31T18:59:40+00:00</updated>
+    <author>
+      <name>Patrick Martin</name>
+    </author>
+    <content type="html"><![CDATA[<p>Countries around the world are introducing a range of new laws from today, from restrictions on social media to a ban on hidden car doorhandles.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/new-year-new-ai-social-media-wage-laws-in-force/107371486"/>
+    <summary>Countries around the world are introducing a range of new laws from today, from restrictions on social media to a ban on hidden car doorhandles.</summary>
+    <category term="Government Policy"/>
+    <category term="World Politics"/>
+    <published>2026-12-31T18:59:40+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/iga-%C5%9Bwi%C4%85tek-begins-australian-open-preparation-brisbane/107548596</id>
+    <title>Former number one starting quest for career grand slam in Brisbane</title>
+    <updated>2026-12-31T18:45:45+00:00</updated>
+    <content type="html"><![CDATA[<p>Former world number one Iga Świątek will play the Brisbane International for the first time as she aims to add one elusive major title to her collection.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/iga-%C5%9Bwi%C4%85tek-begins-australian-open-preparation-brisbane/107548596"/>
+    <summary>Former world number one Iga Świątek will play the Brisbane International for the first time as she aims to add one elusive major title to her collection.</summary>
+    <category term="Tennis"/>
+    <category term="Sport"/>
+    <published>2026-12-31T18:45:45+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/new-year-alternative-calendars-thailand-2570-ethiopia-2019/107548276</id>
+    <title>Welcome to the year 2570! Or is it 2019?</title>
+    <updated>2026-12-31T18:44:03+00:00</updated>
+    <author>
+      <name>Erin Handley</name>
+    </author>
+    <content type="html"><![CDATA[<p>Humans are no strangers to tinkering with time. So what do alternative calendars tell us about power, religion and the future?
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/new-year-alternative-calendars-thailand-2570-ethiopia-2019/107548276"/>
+    <summary>Humans are no strangers to tinkering with time. So what do alternative calendars tell us about power, religion and the future?</summary>
+    <category term="Community and Society"/>
+    <category term="Human Interest"/>
+    <category term="Religion"/>
+    <published>2026-12-31T18:44:03+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/gadi-eisenkot-faces-first-test-in-anti-arab-protests/107540758</id>
+    <title>Eisenkot faces first test as anti-Arab protests grip Israel</title>
+    <updated>2026-12-31T18:42:58+00:00</updated>
+    <author>
+      <name>Caitlin Kelly</name>
+    </author>
+    <content type="html"><![CDATA[<p>Violence has spiralled in Israel on Saturday nights over the past three weeks as right-wing supporters protest the new Eisenkot government.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/gadi-eisenkot-faces-first-test-in-anti-arab-protests/107540758"/>
+    <summary>Violence has spiralled in Israel on Saturday nights over the past three weeks as right-wing supporters protest the new Eisenkot government.</summary>
+    <category term="World Politics"/>
+    <published>2026-12-31T18:42:58+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/news-quiz-january-1/107546742</id>
     <title>Friday news quiz: US strikes Cuba, a pull-up record and an 11yo spiritual leader</title>
@@ -87,12 +171,12 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/tony-popovic-south-korea/107548838</id>
-    <title>Tony Popovic named coach of South Korean team after Socceroos exit</title>
+    <title>Popovic named coach of South Korean club after Socceroos exit</title>
     <updated>2026-12-31T16:43:02+00:00</updated>
-    <content type="html"><![CDATA[<p>Popovich confirmed the move after resigning as Socceroos coach this week.
+    <content type="html"><![CDATA[<p>Tony Popovich confirms the move after resigning as Socceroos coach this week.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2027-01-01/tony-popovic-south-korea/107548838"/>
-    <summary>Popovich confirmed the move after resigning as Socceroos coach this week.</summary>
+    <summary>Tony Popovich confirms the move after resigning as Socceroos coach this week.</summary>
     <category term="Sport"/>
     <published>2026-12-31T16:43:02+00:00</published>
   </entry>
@@ -280,90 +364,5 @@
     <summary>Anthony Albanese has shared a New Year's Eve message, urging Australians to face 2027 together amid growing anxieties about cyber attacks, AI going rogue and ongoing global conflicts.</summary>
     <category term="Government and Politics"/>
     <published>2026-12-31T05:02:15+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/alice-springs-man-arrested-over-alleged-axe-attack/107547834</id>
-    <title>Man arrested over alleged tomahawk attack in Alice Springs</title>
-    <updated>2026-12-31T04:41:10+00:00</updated>
-    <content type="html"><![CDATA[<p>A 28-year-old man is arrested after allegedly throwing a tomahawk at police officers.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/alice-springs-man-arrested-over-alleged-axe-attack/107547834"/>
-    <summary>A 28-year-old man is arrested after allegedly throwing a tomahawk at police officers.</summary>
-    <category term="Crime"/>
-    <category term="Police"/>
-    <published>2026-12-31T04:41:10+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/tassal-florfenicol-use-bruny-island-great-taylors-bay/107546928</id>
-    <title>Salmon company Tassal to start using antibiotic florfenicol in Tasmania</title>
-    <updated>2026-12-31T04:40:27+00:00</updated>
-    <author>
-      <name>Jano Gibson</name>
-    </author>
-    <content type="html"><![CDATA[<p>Salmon company Tassal has announced plans to start using the antibiotic florfenicol, triggering concerns from critics about the impact on public waterways and wild fisheries in Tasmania.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/tassal-florfenicol-use-bruny-island-great-taylors-bay/107546928"/>
-    <summary>Salmon company Tassal has announced plans to start using the antibiotic florfenicol, triggering concerns from critics about the impact on public waterways and wild fisheries in Tasmania.</summary>
-    <category term="Fishing and Aquaculture Industry"/>
-    <category term="Agriculture"/>
-    <published>2026-12-31T04:40:27+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/melbourne-to-hobart-yacht-race-decided-by-just-59-seconds/107547844</id>
-    <title>Melbourne to Hobart yacht race decided by just 59 seconds</title>
-    <updated>2026-12-31T04:08:42+00:00</updated>
-    <content type="html"><![CDATA[<p>Godzilla's giant effort has fallen just short in the Melbourne to Hobart yacht race.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/melbourne-to-hobart-yacht-race-decided-by-just-59-seconds/107547844"/>
-    <summary>Godzilla's giant effort has fallen just short in the Melbourne to Hobart yacht race.</summary>
-    <category term="Sailing"/>
-    <category term="Sport"/>
-    <published>2026-12-31T04:08:42+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/shepparton-push-to-immortalise-hometown-hero-jarman-impey/107547172</id>
-    <title>Jarman Impey had planned to bring son on Country, Yorta Yorta elder says</title>
-    <updated>2026-12-31T03:52:46+00:00</updated>
-    <author>
-      <name>Tyrone Dalton and Warwick Long</name>
-    </author>
-    <content type="html"><![CDATA[<p>As a professional AFL player, Jarman Impey would regularly travel home to Shepparton and run football clinics for children and visit family.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/shepparton-push-to-immortalise-hometown-hero-jarman-impey/107547172"/>
-    <summary>As a professional AFL player, Jarman Impey would regularly travel home to Shepparton and run football clinics for children and visit family.</summary>
-    <category term="AFL"/>
-    <category term="Australian Rules Football"/>
-    <category term="Indigenous Peoples"/>
-    <published>2026-12-31T03:52:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/sydney-hobart-2026-bci-origami-overall-winners-trophy/107546930</id>
-    <title>BCI Origami crew presented with Sydney Hobart trophy after 'race for everyone'</title>
-    <updated>2026-12-31T03:39:36+00:00</updated>
-    <author>
-      <name>Ashleigh Barraclough</name>
-    </author>
-    <content type="html"><![CDATA[<p>The crew of New Caledonian yacht BCI Origami has been presented with the trophy for Overall Honours. Meanwhile in the Melbourne to Hobart Yacht Race, Line Honours winner Cadibarra has also been named Overall winner.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/sydney-hobart-2026-bci-origami-overall-winners-trophy/107546930"/>
-    <summary>The crew of New Caledonian yacht BCI Origami has been presented with the trophy for Overall Honours. Meanwhile in the Melbourne to Hobart Yacht Race, Line Honours winner Cadibarra has also been named Overall winner.</summary>
-    <category term="Sailing"/>
-    <published>2026-12-31T03:39:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/golden-north-acknowledges-ice-cream-supply-issue/107547004</id>
-    <title>Ice cream maker apologises as supply problems prompt customer 'angst'</title>
-    <updated>2026-12-31T03:28:58+00:00</updated>
-    <author>
-      <name>Tahlia Fahey and Daniel Keane</name>
-    </author>
-    <content type="html"><![CDATA[<p>In-store shortages of Golden North ice cream products have left freezers empty and customers frosty, prompting an apology from the company which says it is working "to restore supply as quickly as possible".
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/golden-north-acknowledges-ice-cream-supply-issue/107547004"/>
-    <summary>In-store shortages of Golden North ice cream products have left freezers empty and customers frosty, prompting an apology from the company which says it is working "to restore supply as quickly as possible".</summary>
-    <category term="Food and Beverage Processing Industry"/>
-    <category term="Food and Drink"/>
-    <category term="Retail Industry"/>
-    <published>2026-12-31T03:28:58+00:00</published>
   </entry>
 </feed>

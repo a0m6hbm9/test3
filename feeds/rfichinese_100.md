@@ -1,3 +1,33 @@
+### 2026年的关键词：战争、气候灾害与AI，全球在不确定性中迎接2027年
+
+*2026-12-31 19:17｜更新：2026-12-31 19:19｜左依*
+
+全球各地陆续迎来2027年，澳大利亚和亚洲多国率先展开跨年庆祝活动。过去一年，全球依然冲突不断，此外，能源价格飙升、人工智能引发担忧，以及气候灾害肆虐。新的一年，既有希望，也充满了不确定性。
+
+发表时间： 31/12/2026 - 20:17 更改时间： 31/12/2026 - 20:19
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2f8fa98a-0546-11f2-8f4a-59ec80bf33d0/w:1024/p:16x9/AP26365631089821.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2027年1月1日星期五，在泰国曼谷的新年庆祝活动中，烟花照亮了湄南河。</em></p>
+
+2027年1月1日星期五，在泰国曼谷的新年庆祝活动中，烟花照亮了湄南河。 © AP Photo / Sakchai Lalit
+
+澳大利亚率先迎接2027年。随后，香港、马尼拉、首尔、新加坡、台北和东京也陆续迎来2027年。在香港，绚丽的烟花照亮维多利亚港夜空。在日本，佛教寺庙敲响108下钟声，象征在新年到来之际净化世俗烦恼。而在欧洲更西部地区，一场强烈的大西洋风暴正逼近西欧，当局警告可能出现狂风和暴雨。
+
+此外，几家欢喜几家愁，世界仍有不少地方饱受战争的创痛。
+
+在乌克兰，周三晚间开始的48小时停火似乎总体得到遵守，让自俄罗斯发动全面入侵以来、饱受近五年战争之苦的平民获得短暂喘息。 目前来看，由美国斡旋、旨在结束这场二战以来欧洲最血腥冲突的俄乌谈判，迄今几乎没有取得进展。生活在基辅的一名洗衣店员工在接受法新社采访时反问道：“生活在战争之中，还有什么节日可言？”
+
+而除了乌克兰战争外，美国总统特朗普领导的政府在过去一年以前所未有的方式展示军事力量。2026年伊始，美军便发动夜间突袭，抓获委内瑞拉总统马杜罗。目前，马杜罗仍被美国拘押。2月底，美国又对伊朗发动战争，引发具有重要战略意义的霍尔木兹海峡遭封锁，导致全球能源价格飙升。11月，美国选民在国会选举中对特朗普政府的政策表达了强烈不满，削弱了特朗普在剩余任期内推行政策的能力。尽管如此，特朗普仍在年底对古巴发动袭击，引发国际社会广泛谴责。至于饱受战争摧残的加沙，巴勒斯坦民众则希望2027年能够恢复和平与安宁，让因战争和流离失所而分离的家庭重新团聚。
+
+这一年除了战争外，气候变化使全球天气变得更加极端，也更加难以预测。世界气象组织（WMO）12月初宣布，2026年至2027年的厄尔尼诺事件，是自1950年开始现代气象观测以来强度最大的一次。特别是在尼泊尔，8月底靠近中国边境的山区发生山体和冰川崩塌，引发灾难性洪水，造成两国超过4000人死亡或失踪。欧洲则在夏季接连遭遇致命且破纪录的热浪。
+
+最后，人工智能在2026年进一步渗透人们的日常生活，与此同时，有关人工智能可能导致世界末日的警告也不断出现。 年末，全球范围内出现了一波网络攻击，多国政府网站遭袭，导致公民个人信息大范围泄露。 科技行业也爆出今年最受关注的丑闻之一。美国芯片巨头英伟达首席执行官黄仁勋的丑闻引发股市剧烈震荡。
+
+对于希望2027年更加平静的人而言，新的一年恐怕仍难以如愿。
+
+標籤：国际、政治
+
+
+---
 ### 美中关系2026年回顾：特朗普与习近平四度会面 贸易休战难掩战略分歧
 
 *2026-12-31 18:30｜华盛顿特约记者 陈米亚*
@@ -6,7 +36,7 @@
 
 发表时间： 31/12/2026 - 19:30
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6371ee74-e4a9-11f1-88b8-ebb478925cf0%2Fw%3A1024%2Fp%3A16x9%2F20-11-%25E7%2589%25B9%25E6%259C%2597%25E6%2599%25AE-%25E5%25B7%25A6-%25E5%2592%258C%25E4%25B9%25A0%25E8%25BF%2591%25E5%25B9%25B3-%25E5%258F%25B3-%25E4%25BB%258A%25E5%25B9%25B4%25E4%25B8%2589%25E5%25BA%25A6%25E4%25BC%259A%25E9%259D%25A2-%25E4%25BD%2586%25E6%25B7%25B1%25E5%259C%25B3%25E4%25BC%259A%25E6%2599%25A4%25E5%2590%258E%25E6%259A%2582%25E6%259C%25AA%25E6%259C%2589%25E5%2585%25AC%25E5%25BC%2580%25E4%25BA%25A4%25E4%25BB%25A3-%25E6%259C%2589%25E5%2590%25A6%25E5%2586%258D%25E6%25AC%25A1%25E4%25BA%2589%25E5%258F%2596%25E9%2587%258A%25E6%2594%25BE%25E9%25BB%258E%25E6%2599%25BA%25E8%258B%25B1%25E7%259A%2584%25E9%2597%25AE%25E9%25A2%2598-%25E8%25B7%25AF%25E9%2580%258F%25E7%25A4%25BE%25E5%259B%25BE%25E7%2589%2587.jpg&q=75"></div><p align="center"><em>特朗普(左)和习近平(右)今年三度会面，但深圳会晤后暂未有公开交代，有否再次争取释放黎智英的问题。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6371ee74-e4a9-11f1-88b8-ebb478925cf0/w:1024/p:16x9/20-11-%E7%89%B9%E6%9C%97%E6%99%AE-%E5%B7%A6-%E5%92%8C%E4%B9%A0%E8%BF%91%E5%B9%B3-%E5%8F%B3-%E4%BB%8A%E5%B9%B4%E4%B8%89%E5%BA%A6%E4%BC%9A%E9%9D%A2-%E4%BD%86%E6%B7%B1%E5%9C%B3%E4%BC%9A%E6%99%A4%E5%90%8E%E6%9A%82%E6%9C%AA%E6%9C%89%E5%85%AC%E5%BC%80%E4%BA%A4%E4%BB%A3-%E6%9C%89%E5%90%A6%E5%86%8D%E6%AC%A1%E4%BA%89%E5%8F%96%E9%87%8A%E6%94%BE%E9%BB%8E%E6%99%BA%E8%8B%B1%E7%9A%84%E9%97%AE%E9%A2%98-%E8%B7%AF%E9%80%8F%E7%A4%BE%E5%9B%BE%E7%89%87.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普(左)和习近平(右)今年三度会面，但深圳会晤后暂未有公开交代，有否再次争取释放黎智英的问题。</em></p>
 
 特朗普(左)和习近平(右)今年三度会面，但深圳会晤后暂未有公开交代，有否再次争取释放黎智英的问题。 © 路透社图片
 
@@ -64,7 +94,7 @@
 
 发表时间： 31/12/2026 - 19:38
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5ad66234-046d-11f2-aa63-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP26364361089381.jpg&q=75"></div><p align="center"><em>2026 年 12 月 30 日星期三，路人经过俄罗斯导弹袭击留下的弹坑，这次袭击在一夜之间袭击了乌克兰基辅的一栋公寓楼。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/5ad66234-046d-11f2-aa63-b345180e84f4/w:1024/p:16x9/AP26364361089381.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026 年 12 月 30 日星期三，路人经过俄罗斯导弹袭击留下的弹坑，这次袭击在一夜之间袭击了乌克兰基辅的一栋公寓楼。</em></p>
 
 2026 年 12 月 30 日星期三，路人经过俄罗斯导弹袭击留下的弹坑，这次袭击在一夜之间袭击了乌克兰基辅的一栋公寓楼。 AP Photo/Efrem Lukatsky - Efrem Lukatsky
 
@@ -96,7 +126,7 @@
 
 发表时间： 31/12/2026 - 19:14
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd4b05088-601c-11f1-83a0-005056bf30b7%2Fw%3A1024%2Fp%3A16x9%2FAP26154313530552.jpg&q=75"></div><p align="center"><em>德国总理墨茨</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d4b05088-601c-11f1-83a0-005056bf30b7/w:1024/p:16x9/AP26154313530552.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>德国总理墨茨</em></p>
 
 德国总理墨茨 AP Photo/Markus Schreiber - Markus Schreiber
 
@@ -134,7 +164,7 @@
 
 发表时间： 31/12/2026 - 19:15
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1be47bd0-051f-11f2-80aa-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-30T004947Z-760780938-RC20IPAY8KT1-RTRMADP-3-CUBA-CRISIS-TRUMP-SECURITY.jpg&q=75"></div><p align="center"><em>2026年12月29日，美国总统特朗普在美国佛罗里达州海湖庄园出席“美洲之盾”领导人活动。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1be47bd0-051f-11f2-80aa-b345180e84f4/w:1024/p:16x9/2026-12-30T004947Z-760780938-RC20IPAY8KT1-RTRMADP-3-CUBA-CRISIS-TRUMP-SECURITY.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月29日，美国总统特朗普在美国佛罗里达州海湖庄园出席“美洲之盾”领导人活动。</em></p>
 
 2026年12月29日，美国总统特朗普在美国佛罗里达州海湖庄园出席“美洲之盾”领导人活动。 © Eric Lee / Reuters
 
@@ -158,7 +188,7 @@
 
 发表时间： 31/12/2026 - 16:38
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd45b016e-fed7-11f1-bdb0-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-19T171047Z-1539207718-RC24BPAE2PWX-RTRMADP-3-FRANCE-PROTEST.jpg&q=75"></div><p align="center"><em>在巴黎圣诞假期首日，作为“黄背心”运动组织的新一轮全国性周六抗议活动的一部分，抗议高生活成本和紧缩政策的示威活动中，警方在协和广场与国民议会之间的协和桥（Pont de la Concorde）上维持秩序。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d45b016e-fed7-11f1-bdb0-216aed18483f/w:1024/p:16x9/2026-12-19T171047Z-1539207718-RC24BPAE2PWX-RTRMADP-3-FRANCE-PROTEST.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在巴黎圣诞假期首日，作为“黄背心”运动组织的新一轮全国性周六抗议活动的一部分，抗议高生活成本和紧缩政策的示威活动中，警方在协和广场与国民议会之间的协和桥（Pont de la Concorde）上维持秩序。</em></p>
 
 在巴黎圣诞假期首日，作为“黄背心”运动组织的新一轮全国性周六抗议活动的一部分，抗议高生活成本和紧缩政策的示威活动中，警方在协和广场与国民议会之间的协和桥（Pont de la Concorde）上维持秩序。 REUTERS - Stephanie Lecocq
 
@@ -190,7 +220,7 @@
 
 发表时间： 31/12/2026 - 16:46 更改时间： 31/12/2026 - 16:46
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4a2d56ee-0531-11f2-9675-595a5dbdf734%2Fw%3A1024%2Fp%3A16x9%2F2026-12-20T140642Z-59896970-RC2NBPADTWCY-RTRMADP-3-EUROPE-WEATHER-FRANCE.jpg&q=75"></div><p align="center"><em>2026年12月20日，在法国西部布列塔尼大区洛里昂附近的普洛默尔，飓风“黛安”肆虐期间，巨浪拍打着停泊船只后方的防波堤。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/4a2d56ee-0531-11f2-9675-595a5dbdf734/w:1024/p:16x9/2026-12-20T140642Z-59896970-RC2NBPADTWCY-RTRMADP-3-EUROPE-WEATHER-FRANCE.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月20日，在法国西部布列塔尼大区洛里昂附近的普洛默尔，飓风“黛安”肆虐期间，巨浪拍打着停泊船只后方的防波堤。</em></p>
 
 2026年12月20日，在法国西部布列塔尼大区洛里昂附近的普洛默尔，飓风“黛安”肆虐期间，巨浪拍打着停泊船只后方的防波堤。 © Stephane Mahe, Reuters
 
@@ -225,38 +255,6 @@
 此外，上法兰西大区因预计出现强风，高速公路最高限速将于周五上午11时至晚上9时下调20公里，以降低交通事故风险。
 
 標籤：法国
-
-
----
-### 法国税务网站因网络攻击风险暂停在线服务至1月4日
-
-*2026-12-31 14:19｜更新：2026-12-31 14:56｜娜塔莎*
-
-据法新社报道，法国税务管理门户网站 impots.gouv.fr 的在线服务因近期针对公共机构网站的网络攻击激增，于周四起采取预防性措施暂停运行，预计将持续至1月4日。
-
-发表时间： 31/12/2026 - 15:19 更改时间： 31/12/2026 - 15:56
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fdb7a1c5a-c296-11f1-bbf1-c55799ef8309%2Fw%3A1024%2Fp%3A16x9%2F2026-09-10T140411Z-1315495157-RC2VFNAHQ2FY-RTRMADP-3-FRANCE-ECONOMY.jpg&q=75"></div><p align="center"><em>2026年9月9日，位于法国巴黎的法国经济与财政部大楼。</em></p>
-
-2026年9月9日，位于法国巴黎的法国经济与财政部大楼。 REUTERS - Abdul Saboor
-
-这一决定出台之际，针对企业和公共机构的网络攻击接连发生，而人工智能模型能力快速提升，也被认为进一步增强了网络攻击者的作案能力。
-
-最近几起攻击事件包括周三晚间针对法国国民议会官方网站的攻击，以及12月23日至24日夜间针对法国税务部门地籍查询服务的网络攻击。
-
-法国总理塞巴斯蒂安·勒科尔尼（Sébastien Lecornu）周三表示，法国正面临“一场规模和强度前所未有的网络攻击浪潮”，并承诺将“加快”国家信息系统的安全防护工作。
-
-法国公共财政总局（DGFiP）向法新社表示：“鉴于近几天针对公共和私营网站的网络攻击明显增加，公共财政总局出于审慎考虑，决定暂时关闭所有面向互联网开放的应用程序，包括向合作伙伴提供的相关服务，暂停措施将持续至1月4日上午。”该部门证实了法国广播电台（Radio France）此前的报道。
-
-税务部门表示，在暂停期间，公众将无法查阅税务资料及最新信息，也无法下载相关表格；个人和企业用户均无法登录各自账户，公共财政总局提供的全部在线服务也将暂停使用。
-
-税务部门同时表示，对于受此次停服影响的部分缴费事项，将实施“宽限措施”，以减少对纳税人的影响。
-
-网络安全专业网站 FrenchBreaches 此前称，在针对税务部门地籍查询系统的网络攻击中，超过3,500万个私人业主账户标识信息可能遭窃。不过，法国经济和财政部表示，相关调查仍在继续，以进一步确认数据泄露的具体范围。
-
-与此同时，法国内政部周四发表声明宣布，负责办理身份证、护照及驾驶证等业务的法国行政证件服务网站 France Titres 因发生数据泄露事件，已“临时”暂停服务。
-
-標籤：法国、网络袭击
 
 
 ---
@@ -360,6 +358,38 @@
 
 
 ---
+### 法国税务网站因网络攻击风险暂停在线服务至1月4日
+
+*2026-12-31 14:19｜更新：2026-12-31 14:56｜娜塔莎*
+
+据法新社报道，法国税务管理门户网站 impots.gouv.fr 的在线服务因近期针对公共机构网站的网络攻击激增，于周四起采取预防性措施暂停运行，预计将持续至1月4日。
+
+发表时间： 31/12/2026 - 15:19 更改时间： 31/12/2026 - 15:56
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/db7a1c5a-c296-11f1-bbf1-c55799ef8309/w:1024/p:16x9/2026-09-10T140411Z-1315495157-RC2VFNAHQ2FY-RTRMADP-3-FRANCE-ECONOMY.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年9月9日，位于法国巴黎的法国经济与财政部大楼。</em></p>
+
+2026年9月9日，位于法国巴黎的法国经济与财政部大楼。 REUTERS - Abdul Saboor
+
+这一决定出台之际，针对企业和公共机构的网络攻击接连发生，而人工智能模型能力快速提升，也被认为进一步增强了网络攻击者的作案能力。
+
+最近几起攻击事件包括周三晚间针对法国国民议会官方网站的攻击，以及12月23日至24日夜间针对法国税务部门地籍查询服务的网络攻击。
+
+法国总理塞巴斯蒂安·勒科尔尼（Sébastien Lecornu）周三表示，法国正面临“一场规模和强度前所未有的网络攻击浪潮”，并承诺将“加快”国家信息系统的安全防护工作。
+
+法国公共财政总局（DGFiP）向法新社表示：“鉴于近几天针对公共和私营网站的网络攻击明显增加，公共财政总局出于审慎考虑，决定暂时关闭所有面向互联网开放的应用程序，包括向合作伙伴提供的相关服务，暂停措施将持续至1月4日上午。”该部门证实了法国广播电台（Radio France）此前的报道。
+
+税务部门表示，在暂停期间，公众将无法查阅税务资料及最新信息，也无法下载相关表格；个人和企业用户均无法登录各自账户，公共财政总局提供的全部在线服务也将暂停使用。
+
+税务部门同时表示，对于受此次停服影响的部分缴费事项，将实施“宽限措施”，以减少对纳税人的影响。
+
+网络安全专业网站 FrenchBreaches 此前称，在针对税务部门地籍查询系统的网络攻击中，超过3,500万个私人业主账户标识信息可能遭窃。不过，法国经济和财政部表示，相关调查仍在继续，以进一步确认数据泄露的具体范围。
+
+与此同时，法国内政部周四发表声明宣布，负责办理身份证、护照及驾驶证等业务的法国行政证件服务网站 France Titres 因发生数据泄露事件，已“临时”暂停服务。
+
+標籤：法国、网络袭击
+
+
+---
 ### 要闻解说 - 2026，以国际法为基础的多边主义经历多重挑战的一年
 
 *2026-12-31 15:28｜更新：2026-12-31 15:34｜瑞迪*
@@ -398,7 +428,7 @@
 
 发表时间： 31/12/2026 - 13:01 更改时间： 31/12/2026 - 13:12
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5bbd1de0-0513-11f2-910d-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26358508085185.jpg&q=75"></div><p align="center"><em>2026年12月24日星期四，在北京，一名男子驾驶着三轮车，另一名男子则骑着自行车。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/5bbd1de0-0513-11f2-910d-dda51d11c6f2/w:1024/p:16x9/AP26358508085185.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日星期四，在北京，一名男子驾驶着三轮车，另一名男子则骑着自行车。</em></p>
 
 2026年12月24日星期四，在北京，一名男子驾驶着三轮车，另一名男子则骑着自行车。 © Anupam Nath, AP
 
@@ -428,7 +458,7 @@
 
 发表时间： 31/12/2026 - 13:16
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6c578764-04fd-11f2-9045-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-09T220129Z-856734005-RC2KDMAH7CS7-RTRMADP-3-USA-CHINA-CARS.jpg&q=75"></div><p align="center"><em>A drone view of new cars lining up at an export terminal at the port in Shanghai, China July 14, 2026. China Daily via REUTERS ATTENTION EDITORS - THIS IMAGE WAS PROVIDED BY A THIRD PARTY. CHINA OUT.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6c578764-04fd-11f2-9045-c96e65c7c051/w:1024/p:16x9/2026-12-09T220129Z-856734005-RC2KDMAH7CS7-RTRMADP-3-USA-CHINA-CARS.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A drone view of new cars lining up at an export terminal at the port in Shanghai, China July 14, 2026. China Daily via REUTERS ATTENTION EDITORS - THIS IMAGE WAS PROVIDED BY A THIRD PARTY. CHINA OUT.</em></p>
 
 资料图片：2026年12月30日，美国总统特朗普签署由国会朝野两党联合推动的《联网汽车安全法》，在未来至少15年内，禁止中国产汽车和联网软硬件进入美国市场。图为上海港口某出口码头待运汽车场景。摄于2026年7月14日。 via REUTERS - CHINA DAILY
 
@@ -458,7 +488,7 @@
 
 大家好，法国主流日报头版在2026年的最后一天12月31日推出的议题各有千秋，例如《解放报》封面呼吁「别再扔了」！该报指出，尽管付出了努力，生活垃圾的总量减少得太慢，而且我们“灰色垃圾桶”中三分之二的物品本不该出现在那里。大家少买点，修一修，翻新一下吧……「乌克兰、伊朗、古巴… 2027年仍将笼罩在战争阴影下」则是《费加罗报》年终警句，该报认为，2026年的种种威胁将在新的一年里继续笼罩世界，而特朗普意图的不确定性以及普京针对北约的挑衅行为，都更将加剧这种局势。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F57631318-fedc-11f1-9d02-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP26351627103415.jpg&q=75"></div><p align="center"><em>2026年12月17日，在纽约时代广场举行的庆祝活动中，高逾两米的“2027”数字被点亮。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/57631318-fedc-11f1-9d02-b345180e84f4/w:1024/p:16x9/AP26351627103415.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月17日，在纽约时代广场举行的庆祝活动中，高逾两米的“2027”数字被点亮。</em></p>
 
 2026年12月17日，在纽约时代广场举行的庆祝活动中，高逾两米的“2027”数字被点亮。 © Yuki Iwamura / AP Photo
 
@@ -514,7 +544,7 @@
 
 发表时间： 31/12/2026 - 11:59 更改时间： 31/12/2026 - 13:01
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbfb80294-793e-11f1-a879-005056a90284%2Fw%3A1024%2Fp%3A16x9%2FJCG-Takuy%25C5%258D-HL-02.jpg&q=75"></div><p align="center"><em>日本海上保安厅拓洋測量船（2代）</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/bfb80294-793e-11f1-a879-005056a90284/w:1024/p:16x9/JCG-Takuy%C5%8D-HL-02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>日本海上保安厅拓洋測量船（2代）</em></p>
 
 日本海上保安厅拓洋測量船（2代） © Wikipédia
 
@@ -532,13 +562,13 @@
 
 *2026-12-31 11:27｜曼谷特约记者 江枫*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3c695e30-6ffe-11ed-adec-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%259B%25BC%25E8%25B0%25B7%25E4%25B8%2593%25E6%25A0%258F-bankok.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3c695e30-6ffe-11ed-adec-005056a97e36/w:480/p:1x1/carre-3000-%E6%9B%BC%E8%B0%B7%E4%B8%93%E6%A0%8F-bankok.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 31/12/2026 - 12:27
 
 辞旧迎新之际，俄乌冲突、中东战争与恶劣气候造成的旧伤尚未抚平，美国突袭古巴再度引发国际公愤。亚洲媒体就“美中俄可能就共享全球势力范围达成默契”、 “国际机制缺乏强制力” 等话题进行广泛讨论之际，印度亮出7.8%经济增长率领跑亚洲，使这一地区被视为新年度全球经济发展的重要引擎。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F851031d4-02dc-11f2-8ad4-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP26362444825361.jpg&q=75"></div><p align="center"><em>People demonstrate in support of U.S. military strikes in Cuba, in Miami's Little Havana neighborhood, Monday, Dec. 28, 2026. (AP Photo/Rebecca Blackwell)</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/851031d4-02dc-11f2-8ad4-c96e65c7c051/w:1024/p:16x9/AP26362444825361.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>People demonstrate in support of U.S. military strikes in Cuba, in Miami's Little Havana neighborhood, Monday, Dec. 28, 2026. (AP Photo/Rebecca Blackwell)</em></p>
 
 People demonstrate in support of U.S. military strikes in Cuba, in Miami's Little Havana neighborhood, Monday, Dec. 28, 2026. (AP Photo/Rebecca Blackwell) AP Photo/Rebecca Blackwell - Rebecca Blackwell
 
@@ -578,7 +608,7 @@ People demonstrate in support of U.S. military strikes in Cuba, in Miami's Littl
 
 发表时间： 31/12/2026 - 10:43 更改时间： 31/12/2026 - 10:45
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F8b3dc6a8-0466-11f2-a292-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAFP-20151126-DV2188546-v2-MidRes.jpg&q=75"></div><p align="center"><em>俄罗斯S-400防空导弹。图片由俄罗斯国防部提供。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/8b3dc6a8-0466-11f2-a292-b345180e84f4/w:1024/p:16x9/AFP-20151126-DV2188546-v2-MidRes.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯S-400防空导弹。图片由俄罗斯国防部提供。</em></p>
 
 俄罗斯S-400防空导弹。图片由俄罗斯国防部提供。 © AFP
 
@@ -604,7 +634,7 @@ People demonstrate in support of U.S. military strikes in Cuba, in Miami's Littl
 
 发表时间： 31/12/2026 - 09:49
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F011a7700-04f7-11f2-8ea7-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-30T155813Z-407361699-RC2EIPAO6CSD-RTRMADP-3-UKRAINE-CRISIS-PRISONERS-EXCHANGE.jpg&q=75"></div><p align="center"><em>2026年12月30日，在俄罗斯对乌克兰发动进攻之际，乌克兰战俘在交换后坐在一辆巴士上，地点位于乌克兰某未公开地点。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/011a7700-04f7-11f2-8ea7-b345180e84f4/w:1024/p:16x9/2026-12-30T155813Z-407361699-RC2EIPAO6CSD-RTRMADP-3-UKRAINE-CRISIS-PRISONERS-EXCHANGE.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月30日，在俄罗斯对乌克兰发动进攻之际，乌克兰战俘在交换后坐在一辆巴士上，地点位于乌克兰某未公开地点。</em></p>
 
 2026年12月30日，在俄罗斯对乌克兰发动进攻之际，乌克兰战俘在交换后坐在一辆巴士上，地点位于乌克兰某未公开地点。 © Valentyn Ogirenko, Reuters
 
@@ -638,7 +668,7 @@ People demonstrate in support of U.S. military strikes in Cuba, in Miami's Littl
 
 发表时间： 31/12/2026 - 09:34 更改时间： 31/12/2026 - 13:00
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F13b6cb82-04f4-11f2-8a8a-595a5dbdf734%2Fw%3A1024%2Fp%3A16x9%2F%25E7%25BE%258E%25E5%259B%25BD%25E4%25BB%25A5-%25E8%2587%25AA%25E7%2594%25B1%25E5%258F%25A4%25E5%25B7%25B4-%25E7%25A9%25BA%25E8%25A2%25AD%25E5%258F%25A4%25E5%25B7%25B4%25E5%2593%2588%25E7%2593%25A6%25E9%2582%25A3%25E6%25B8%25AF.jpg&q=75"></div><p align="center"><em>美国以「自由古巴」空袭古巴哈瓦那港</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/13b6cb82-04f4-11f2-8a8a-595a5dbdf734/w:1024/p:16x9/%E7%BE%8E%E5%9B%BD%E4%BB%A5-%E8%87%AA%E7%94%B1%E5%8F%A4%E5%B7%B4-%E7%A9%BA%E8%A2%AD%E5%8F%A4%E5%B7%B4%E5%93%88%E7%93%A6%E9%82%A3%E6%B8%AF.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国以「自由古巴」空袭古巴哈瓦那港</em></p>
 
 美国以「自由古巴」空袭古巴哈瓦那港 © 图片來源：陳筱涵 Stellina Chen
 
@@ -670,7 +700,7 @@ People demonstrate in support of U.S. military strikes in Cuba, in Miami's Littl
 
 发表时间： 31/12/2026 - 09:25
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F895132ac-04f3-11f2-a0ae-595a5dbdf734%2Fw%3A1024%2Fp%3A16x9%2F31-12-%25E9%25A6%2599%25E6%25B8%25AF%25E7%2589%25B9%25E9%25A6%2596%25E6%259D%258E%25E5%25AE%25B6%25E8%25B6%2585%25E4%25B8%258E%25E7%25BC%2585%25E7%2594%25B8%25E6%2580%25BB%25E7%25BB%259F%25E6%2595%258F%25E6%2598%2582%25E8%258E%25B1%25E5%2595%2586%25E8%25B0%2588%25E5%258A%25A0%25E5%25BC%25BA%25E4%25B8%25A4%25E5%259C%25B0%25E6%2589%2593%25E5%2587%25BB%25E7%25BD%2591%25E9%25AA%2597-%25E5%25B7%25A6%25E5%259B%25BE-%25E7%25BF%258C%25E6%2597%25A5-12%25E6%259C%258831%25E6%2597%25A5-%25E6%25B6%2589%25E5%258F%258A%25E4%25B8%258E%25E7%25BD%2591%25E9%25AA%2597%25E9%259B%2586%25E5%259B%25A2%25E7%259B%25B8%25E5%2585%25B3%25E5%2585%25AC%25E5%258F%25B8%25E9%259B%2587%25E7%2594%25A8%25E7%259A%2584%25E7%259A%2584%25E4%25BA%2594%25E5%2590%258D%25E6%2580%2580%25E7%2596%2591-%25E9%25BB%2591%25E5%25B7%25A5-%25E7%2594%25B1%25E8%25AD%25A6%25E8%25BD%25A6%25E6%258A%25BC%25E8%2587%25B3%25E6%25B3%2595%25E9%2599%25A2%25E6%258F%2590%25E5%25A0%2582-%25E6%25B8%25AF%25E5%25BA%259C%25E6%2596%25B0%25E9%2597%25BB%25E5%25A4%2584%25E5%258F%258A%25E9%25BA%25A6%25E7%2587%2595.jpg&q=75"></div><p align="center"><em>香港特首李家超与缅甸总统敏昂莱商谈加强两地打击网骗(左图)；翌日(12月31日)，涉及与网骗集团相关公司雇用的的五名怀疑「黑工」，由警车押至法院提堂。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/895132ac-04f3-11f2-a0ae-595a5dbdf734/w:1024/p:16x9/31-12-%E9%A6%99%E6%B8%AF%E7%89%B9%E9%A6%96%E6%9D%8E%E5%AE%B6%E8%B6%85%E4%B8%8E%E7%BC%85%E7%94%B8%E6%80%BB%E7%BB%9F%E6%95%8F%E6%98%82%E8%8E%B1%E5%95%86%E8%B0%88%E5%8A%A0%E5%BC%BA%E4%B8%A4%E5%9C%B0%E6%89%93%E5%87%BB%E7%BD%91%E9%AA%97-%E5%B7%A6%E5%9B%BE-%E7%BF%8C%E6%97%A5-12%E6%9C%8831%E6%97%A5-%E6%B6%89%E5%8F%8A%E4%B8%8E%E7%BD%91%E9%AA%97%E9%9B%86%E5%9B%A2%E7%9B%B8%E5%85%B3%E5%85%AC%E5%8F%B8%E9%9B%87%E7%94%A8%E7%9A%84%E7%9A%84%E4%BA%94%E5%90%8D%E6%80%80%E7%96%91-%E9%BB%91%E5%B7%A5-%E7%94%B1%E8%AD%A6%E8%BD%A6%E6%8A%BC%E8%87%B3%E6%B3%95%E9%99%A2%E6%8F%90%E5%A0%82-%E6%B8%AF%E5%BA%9C%E6%96%B0%E9%97%BB%E5%A4%84%E5%8F%8A%E9%BA%A6%E7%87%95.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>香港特首李家超与缅甸总统敏昂莱商谈加强两地打击网骗(左图)；翌日(12月31日)，涉及与网骗集团相关公司雇用的的五名怀疑「黑工」，由警车押至法院提堂。</em></p>
 
 香港特首李家超与缅甸总统敏昂莱商谈加强两地打击网骗(左图)；翌日(12月31日)，涉及与网骗集团相关公司雇用的的五名怀疑「黑工」，由警车押至法院提堂。 © 港府新闻处及麦燕庭
 
@@ -701,6 +731,22 @@ People demonstrate in support of U.S. military strikes in Cuba, in Miami's Littl
 资深媒体人李锦洪亦认为，今次事件的涉案公司与国际性的非法勾当有关，期待警方进一步交代调查的情况。而吴杰庄作为立法会议员，难以仅以不知情撇清关系，认为吴杰庄需要再交代与王氏家族的关系。
 
 標籤：香港、缅甸、港台
+
+
+---
+### 第二次播音 19:00 - 20:00（北京时间） - 法广2026年12月31日第二次播音 北京时间19-20点
+
+*2026-12-31 14:59｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc3968476-7000-11ed-8449-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25BA%258C%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-deuxiemediffusion.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd7349262-4505-11ea-860f-005056a917b9%2Fw%3A1024%2Fp%3A16x9%2Fdi_er_ci_bo_yin_wb19272-rfi-cn-20100414_cartouche.jpg&q=75"></div><p align="center"><em>第二次播音 北京时间 19:00-20:00</em></p>
+
+第二次播音 北京时间 19:00-20:00 RFI
+
+第二次播音 2026年12月25日 北京时间19点-20点
+
+標籤：第二次播音、首页、第二次播音 19:00 - 20:00（北京时间）
 
 
 ---
@@ -742,29 +788,13 @@ People demonstrate in support of U.S. military strikes in Cuba, in Miami's Littl
 
 
 ---
-### 第二次播音 19:00 - 20:00（北京时间） - 法广2026年12月31日第二次播音 北京时间19-20点
-
-*2026-12-31 14:59｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc3968476-7000-11ed-8449-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25BA%258C%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-deuxiemediffusion.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd7349262-4505-11ea-860f-005056a917b9%2Fw%3A1024%2Fp%3A16x9%2Fdi_er_ci_bo_yin_wb19272-rfi-cn-20100414_cartouche.jpg&q=75"></div><p align="center"><em>第二次播音 北京时间 19:00-20:00</em></p>
-
-第二次播音 北京时间 19:00-20:00 RFI
-
-第二次播音 2026年12月25日 北京时间19点-20点
-
-標籤：第二次播音、首页、第二次播音 19:00 - 20:00（北京时间）
-
-
----
 ### 第一次播音 06:00 - 07:00（北京时间） - 法广2026年12月31日第一次播音 北京时间6点至7点
 
 *2026-12-30 23:12*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F92c66816-7000-11ed-9f79-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25B8%2580%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-premierediffusion.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/92c66816-7000-11ed-9f79-005056a97e36/w:480/p:1x1/carre-3000-%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%92%AD%E9%9F%B3%20%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B4-premierediffusion.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F43b86d4a-0db7-11ea-b48f-005056bfe576%2Fw%3A1024%2Fp%3A16x9%2Fdi_yi_ci_bo_yin_wb161909-rfi-cn-20150122_cartouche.jpg&q=75"></div><p align="center"><em>第一次播音 北京时间 06:00-07:00</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/43b86d4a-0db7-11ea-b48f-005056bfe576/w:1024/p:16x9/di_yi_ci_bo_yin_wb161909-rfi-cn-20150122_cartouche.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>第一次播音 北京时间 06:00-07:00</em></p>
 
 第一次播音 北京时间 06:00-07:00 RFI
 
@@ -972,7 +1002,7 @@ WilmerHale本身亦曾与特朗普政府发生法律争议。特朗普第二个�
 
 发表时间： 30/12/2026 - 21:17 更改时间： 30/12/2026 - 21:30
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Faccfcd40-044b-11f2-a268-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP26345388318143.jpg&q=75"></div><p align="center"><em>2026年12月11日星期五，在巴黎，法国总理勒科努在国民议会发表讲话后离场。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/accfcd40-044b-11f2-a268-c96e65c7c051/w:1024/p:16x9/AP26345388318143.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月11日星期五，在巴黎，法国总理勒科努在国民议会发表讲话后离场。</em></p>
 
 2026年12月11日星期五，在巴黎，法国总理勒科努在国民议会发表讲话后离场。 © Thibault Camus, AP
 
@@ -993,36 +1023,6 @@ WilmerHale本身亦曾与特朗普政府发生法律争议。特朗普第二个�
 此外，法国宪法委员会周三还批准了一项扩大核试验受害者赔偿范围的法案的绝大部分条款。该法案涉及法国1960年至1996年间在阿尔及利亚和法属波利尼西亚进行的核试验，此前曾在最后关头遭到法国政府反对。
 
 標籤：法国、政治
-
-
----
-### 美国联邦法官认为特朗普旗下Truth Social付费访问服务可能违宪
-
-*2026-12-30 22:48｜左依*
-
-美国一名联邦法官周三表示，总统特朗普通过旗下社交平台Truth Social推出付费访问服务的做法，可能违反美国宪法。
-
-发表时间： 30/12/2026 - 23:48
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fdc05cbda-0470-11f2-97f2-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-30T030259Z-662537310-RC20IPARSFON-RTRMADP-3-CUBA-CRISIS-TRUMP-SECURITY.jpg&q=75"></div><p align="center"><em>资料图片</em></p>
-
-资料图片 © Eric Lee / Reuters
-
-这项名为Truth API的付费服务旨在让订阅用户几乎即时获取美国总统发布的信息，比普通公众提前零点几秒。在理论上，这一时间差可能使投资者得以提前预判金融市场的大幅波动。
-
-为获得这一服务，投资者每月最多需要支付10万美元。
-
-今年8月，美国两家媒体机构The Intercept和新闻自由基金会（Freedom of the Press Foundation）对提供该服务的特朗普媒体与科技集团（Trump Media and Technology Group）提起诉讼。
-
-联邦法官J.保罗·奥特肯（J. Paul Oetken）在周二公布的一份裁决中认为，这项付费服务“很可能”违反美国宪法第一修正案和第五修正案。两项修正案分别涉及新闻自由和禁止歧视性待遇。
-
-法官指出，Truth API“建立了一套优先获取政府发布信息的机制”，从而使特朗普本人获得“个人经济利益”。特朗普是特朗普媒体与科技集团的最大股东。法官还表示，至少已有12家公司订阅了每月收费10万美元的服务，这意味着特朗普媒体与科技集团每月可从中获得约120万美元的收入。
-
-白宫批评这一裁决是“一名由奥巴马任命的激进派法官令人愤慨的越权干预”，并宣布打算提起上诉。
-
-事实上，特朗普已将私人社交平台Truth Social作为其首选的对外沟通渠道。他曾通过该平台宣布对古巴实施军事打击，以及其他重大军事或外交决定。此外，特朗普还经常利用该平台猛烈抨击政治对手、发布由人工智能生成的美化自身形象的图片，或宣传其众多建筑项目。他本人及其家族经常受到政治对手指责，称他们利用总统职位推动私人商业利益，包括支持与加密货币有关的项目，以及推广家族持有的房地产资产等。据美国《福布斯》杂志估算，自特朗普赢得2024年总统选举以来，其个人财富已从23亿美元跃升至65亿美元。
-
-標籤：美国、政治
 
 
 ---
@@ -1264,6 +1264,36 @@ Elbows Up 策略切合加拿大人运动精神
 
 
 ---
+### 美国联邦法官认为特朗普旗下Truth Social付费访问服务可能违宪
+
+*2026-12-30 22:48｜左依*
+
+美国一名联邦法官周三表示，总统特朗普通过旗下社交平台Truth Social推出付费访问服务的做法，可能违反美国宪法。
+
+发表时间： 30/12/2026 - 23:48
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/dc05cbda-0470-11f2-97f2-c96e65c7c051/w:1024/p:16x9/2026-12-30T030259Z-662537310-RC20IPARSFON-RTRMADP-3-CUBA-CRISIS-TRUMP-SECURITY.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片</em></p>
+
+资料图片 © Eric Lee / Reuters
+
+这项名为Truth API的付费服务旨在让订阅用户几乎即时获取美国总统发布的信息，比普通公众提前零点几秒。在理论上，这一时间差可能使投资者得以提前预判金融市场的大幅波动。
+
+为获得这一服务，投资者每月最多需要支付10万美元。
+
+今年8月，美国两家媒体机构The Intercept和新闻自由基金会（Freedom of the Press Foundation）对提供该服务的特朗普媒体与科技集团（Trump Media and Technology Group）提起诉讼。
+
+联邦法官J.保罗·奥特肯（J. Paul Oetken）在周二公布的一份裁决中认为，这项付费服务“很可能”违反美国宪法第一修正案和第五修正案。两项修正案分别涉及新闻自由和禁止歧视性待遇。
+
+法官指出，Truth API“建立了一套优先获取政府发布信息的机制”，从而使特朗普本人获得“个人经济利益”。特朗普是特朗普媒体与科技集团的最大股东。法官还表示，至少已有12家公司订阅了每月收费10万美元的服务，这意味着特朗普媒体与科技集团每月可从中获得约120万美元的收入。
+
+白宫批评这一裁决是“一名由奥巴马任命的激进派法官令人愤慨的越权干预”，并宣布打算提起上诉。
+
+事实上，特朗普已将私人社交平台Truth Social作为其首选的对外沟通渠道。他曾通过该平台宣布对古巴实施军事打击，以及其他重大军事或外交决定。此外，特朗普还经常利用该平台猛烈抨击政治对手、发布由人工智能生成的美化自身形象的图片，或宣传其众多建筑项目。他本人及其家族经常受到政治对手指责，称他们利用总统职位推动私人商业利益，包括支持与加密货币有关的项目，以及推广家族持有的房地产资产等。据美国《福布斯》杂志估算，自特朗普赢得2024年总统选举以来，其个人财富已从23亿美元跃升至65亿美元。
+
+標籤：美国、政治
+
+
+---
 ### 21岁中国籍男子涉嫌利用AI攻击西班牙交管局，致部分服务中断超一周
 
 *2026-12-30 19:01｜左依*
@@ -1272,7 +1302,7 @@ Elbows Up 策略切合加拿大人运动精神
 
 发表时间： 30/12/2026 - 20:01
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2286102c-f997-11f1-bbdb-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-16T130012Z-476455841-RC2B6OAQ9T30-RTRMADP-3-AI-HEALTH-ANXIETY.jpg&q=75"></div><p align="center"><em>资料图片</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2286102c-f997-11f1-bbdb-c96e65c7c051/w:1024/p:16x9/2026-12-16T130012Z-476455841-RC2B6OAQ9T30-RTRMADP-3-AI-HEALTH-ANXIETY.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片</em></p>
 
 资料图片 REUTERS - Dado Ruvic
 
@@ -1332,7 +1362,7 @@ Anthropic旗下Claude系列模型被广泛认为在编程等领域处于领先�
 
 发表时间： 30/12/2026 - 20:04
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F118f4b76-e8df-11f1-a1db-95e072ff0a91%2Fw%3A1024%2Fp%3A16x9%2F2026-11-25T065631Z-753737872-RC2QCIAGAQ3F-RTRMADP-3-AUSTRALIA-INTERNET.jpg&q=75"></div><p align="center"><em>资料图片</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/118f4b76-e8df-11f1-a1db-95e072ff0a91/w:1024/p:16x9/2026-11-25T065631Z-753737872-RC2QCIAGAQ3F-RTRMADP-3-AUSTRALIA-INTERNET.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片</em></p>
 
 资料图片 REUTERS - Hollie Adams
 
@@ -1366,7 +1396,7 @@ Instagram和Facebook的日活跃用户均约为20亿，而Snapchat的日活跃�
 
 发表时间： 30/12/2026 - 19:20 更改时间： 30/12/2026 - 19:23
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F12105918-047e-11f2-a72e-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP56879724178.jpg&q=75"></div><p align="center"><em>General view of Lomener's harbor, near Lorient, western France, Friday, Jan. 3, 2014. Britanny has been placed under red flood warning due to heavy rain and high tidal coefficient. (AP Photo/David Vin</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/12105918-047e-11f2-a72e-b345180e84f4/w:1024/p:16x9/AP56879724178.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>General view of Lomener's harbor, near Lorient, western France, Friday, Jan. 3, 2014. Britanny has been placed under red flood warning due to heavy rain and high tidal coefficient. (AP Photo/David Vin</em></p>
 
 资料图片：2014年1月3日星期五，法国西部洛里昂（Lorient）附近的洛梅内（Lomener）港口全景。受强降雨和高潮系数影响，布列塔尼（Brittany）地区已发布红色洪水预警。（美联社照片/David Vincent） AP - David Vincent
 
@@ -1422,7 +1452,7 @@ Instagram和Facebook的日活跃用户均约为20亿，而Snapchat的日活跃�
 
 大家好，欢迎收听法国报纸摘要，周三12月30日出刊的法国主流日报头版议题显得分散，但美国空袭古巴的后续则依然是各报国际版的关注焦点，据《费加罗报》报道，北京周二呼吁华盛顿停止对古巴的军事行动，并警告称这可能导致紧张局势升级。中国外交部还重申了对古巴主权的支持。除此之外《十字架报》国际版刊登分析文章指出，就在美军空袭古巴前几个小时，12月27日星期天，美国总统特朗普在其社媒平台Truth Social上发帖，明确称台湾是中国的一部分。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe90f3f0a-f8ae-11f1-8081-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T173711Z-1136099216-RC2H8PAV90MF-RTRMADP-3-G20-SUMMIT.jpg&q=75"></div><p align="center"><em>12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/e90f3f0a-f8ae-11f1-8081-216aed18483f/w:1024/p:16x9/2026-12-15T173711Z-1136099216-RC2H8PAV90MF-RTRMADP-3-G20-SUMMIT.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。</em></p>
 
 12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。 © 路透社图片
 
@@ -1436,7 +1466,7 @@ Instagram和Facebook的日活跃用户均约为20亿，而Snapchat的日活跃�
 
 《十字架报》这篇文章表示，在台湾，特朗普的言论再次引发紧张局势。在27日的帖文中，他批评了美国国会近期通过的一项法案，该法案旨在限制对华先进半导体出口。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9d24a4cc-0434-11f2-b36e-b345180e84f4%2Fw%3A1024%2F20261229192724.jpg&q=75"></div><p align="center"><em>特朗普发文称大部分芯片都在中国制造，并在中国一词括弧台湾。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9d24a4cc-0434-11f2-b36e-b345180e84f4/w:1024/20261229192724.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>特朗普发文称大部分芯片都在中国制造，并在中国一词括弧台湾。</em></p>
 
 特朗普发文称大部分芯片都在中国制造，并在中国一词括弧台湾。 © 翻摄特朗普Truth Social
 
@@ -1472,7 +1502,7 @@ Instagram和Facebook的日活跃用户均约为20亿，而Snapchat的日活跃�
 
 发表时间： 30/12/2026 - 17:18 更改时间： 30/12/2026 - 17:20
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fafb398b8-046c-11f2-9b99-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-30T155837Z-1563977284-RC2EIPAZ6HPF-RTRMADP-3-UKRAINE-CRISIS-PRISONERS-EXCHANGE.jpg&q=75"></div><p align="center"><em>2026年12月30日，乌克兰某未公开地点，几名乌克兰战俘在交换后露出笑容。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/afb398b8-046c-11f2-9b99-c96e65c7c051/w:1024/p:16x9/2026-12-30T155837Z-1563977284-RC2EIPAZ6HPF-RTRMADP-3-UKRAINE-CRISIS-PRISONERS-EXCHANGE.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月30日，乌克兰某未公开地点，几名乌克兰战俘在交换后露出笑容。</em></p>
 
 2026年12月30日，乌克兰某未公开地点，几名乌克兰战俘在交换后露出笑容。 REUTERS - Valentyn Ogirenko
 
@@ -1491,54 +1521,6 @@ Instagram和Facebook的日活跃用户均约为20亿，而Snapchat的日活跃�
 不过，欧洲国家及乌克兰均认为，俄罗斯至今未有放宽和谈条件，仍坚持乌方割让领土及永久限制军事能力作为展开和谈或长期停火的前提，因此外界对和谈前景仍持审慎态度。
 
 標籤：乌克兰、俄罗斯、欧洲
-
-
----
-### 要闻解说 - 从门罗到唐罗主义：特朗普如何复兴美国的古老教条
-
-*2026-12-30 16:14｜艾米*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75"></div>
-
-发表时间： 30/12/2026 - 17:14
-
-12月28号，美国总统特朗普援引强化版西半球主导政策“唐罗主义”（Donroe Doctrine），下令美军对古巴哈瓦那港军事设施与海军造船厂发动空袭，随后美方称国务卿鲁比奥正与古巴代表谈判。在全球一篇谴责声中，联合国安理会周二就此召开紧急会议时，北约盟国英国和法国罕见地与美国决裂，在会议上拒绝支持此次军事行动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F21c5f10e-0458-11f2-a76c-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26364062565780.jpg&q=75"></div><p align="center"><em>美国总统特朗普 , 2026年12月29号，佛罗里达州</em></p>
-
-美国总统特朗普 , 2026年12月29号，佛罗里达州 © Alex Brandon / AP
-
-在委内瑞拉之后，特朗普对古巴发动的袭击不仅引发谴责，也引起关于“门罗主义”或特朗普倡导的“唐罗主义”的分析。因为对古巴的打击，让舆论重新关注他关于美国在西半球占据主导地位的愿景，即“唐罗主义”这个将他自己的名字和一项拥有 200 年历史的美国外交政策原则的巧妙结合的新学说，并作为美国干预的理由。
-
-门罗主义的始祖是美国总统詹姆斯·门罗，1823年出现在在向国会提交的例行年度咨文中，核心口号是“美洲是美洲人的美洲”，警告欧洲列强不要进一步殖民或干涉美洲，当时美洲的几个国家刚刚赢得独立。该宣言确立了一项将影响美国外交政策数代人的外交原则：即华盛顿将外部势力试图扩大其在西半球的影响力视为对美国利益的威胁。
-
-最初是对外部干涉的警告，后来演变为美国干预的理由。而历届政府采取接受、重新诠释甚至与之划清界限的做法。
-
-1903 年，美国总统罗斯福支持巴拿马脱离哥伦比亚独立，派遣美国军舰支持，并确保美国拥有修建和控制巴拿马运河的权利。一年后，罗斯福扩展了门罗主义，声称华盛顿有权干预拉丁美洲国家，以维护秩序并阻止欧洲国家因拖欠债务而进行军事干预。所谓的“罗斯福推论”为美国在该地区的军事干预提供了正当理由。1906年，在古巴政治动荡之际，他派遣美军进入古巴。
-
-20世纪30年代，富兰克林·罗斯福总统推行睦邻政策，逐步放弃了对拉丁美洲的军事干预。冷战期间，华盛顿屡次以共产主义势力威胁为由，为其干预拉丁美洲事务辩护。比如，美国支持了1954年危地马拉的政变，1962年在古巴对抗苏联导弹，1965年军事干预多米尼加共和国，20世纪70年代初对智利社会主义政府进行秘密军事行动，并于1983年入侵格林纳达。此外，在20世纪80年代，美国还向萨尔瓦多政府提供军事援助和顾问，帮助其打击左翼叛军。
-
-最大的变化发生在2013年，当时的美国总统巴拉克·奥巴马的国务卿约翰·克里宣布：“门罗主义时代已经结束。 ” 他反对华盛顿单方面决定何时干预邻国事务，而是主张平等伙伴之间开展合作。
-
-特朗普的做法虽然与奥巴马的决定背道而驰，但与历史遥相呼应，不同色是，其政府强调了中国日益增长的影响力、战略基础设施、毒品走私和移民问题。但在委内瑞拉和古巴的军事行动表明，美国愿意动用武力来实现其目标。
-
-“唐罗主义”是特朗普自己的解读，并在其政府的2025年国家安全战略中正式将其描述为“门罗主义的特朗普推论”。值得强调的是，该推论承诺恢复美国在西半球的霸权地位。
-
-2026年1月，美军抓获委内瑞拉总统尼古拉斯·马杜罗后，特朗普宣称：“门罗主义意义重大，但我们已经远远超越了它，真的远远超越了。他们现在称之为‘唐罗主义’。”
-
-特朗普援引该理论为周一打击古巴的行动辩护，指责哈瓦那发展威胁美国的武器，并为中国、俄罗斯和伊朗提供立足点。古巴否认拥有旨在攻击美国领土的武器。
-
-特朗普说：“根据我们重申和加强的门罗主义原则，美国将确保美国在本半球永远不会受到威胁。”
-
-门罗主义具有法律效力吗？其他国家如何应对？
-
-据路透社的报道，门罗主义是美国外交政策的声明，而不是国会通过的法律或对其他国家具有约束力的条约。它并未赋予军事干预独立的法律依据。任何美国军事行动都必须根据适用的国内法和国际法进行评估，无论总统是否援引该原则。
-
-其他国家的应对方式随着时间推移和局势演变发生了变化，最初一些新独立的拉丁美洲国家等欢迎门罗主义，将其视为抵御欧洲殖民野心的保护伞。但随着华盛顿越来越多地援引门罗主义来为其干预该地区的行为辩护，它反而成为了怨恨和猜疑的根源。美国的干预加剧了该地区对不干涉和尊重国家主权的呼声。特朗普再次入住白宫后一直试图扩大在拉丁美洲的影响力，在那里并采取胡萝卜加大棒的策略，使南美大陆陷入动荡不安的局面。墨西哥和巴西谴责美国对古巴的空袭，而哥伦比亚总统则表示欢迎。其他一些国家的政府则寻求与华盛顿加强安全合作。
-
-在美国国内，特朗普对军事干预的支持也与其长期以来避免卷入外国事务的承诺形成鲜明对比。一些民主党人和共和党人质疑古巴是否构成迫在眉睫的威胁，以至于需要采取军事行动。
-
-標籤：美国、特朗普、古巴、美洲、要闻解说
 
 
 ---
@@ -1818,7 +1800,7 @@ Chine © 网络
 
 发表时间： 29/12/2026 - 10:23 更改时间： 29/12/2026 - 10:27
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe90f3f0a-f8ae-11f1-8081-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T173711Z-1136099216-RC2H8PAV90MF-RTRMADP-3-G20-SUMMIT.jpg&q=75"></div><p align="center"><em>12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/e90f3f0a-f8ae-11f1-8081-216aed18483f/w:1024/p:16x9/2026-12-15T173711Z-1136099216-RC2H8PAV90MF-RTRMADP-3-G20-SUMMIT.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。</em></p>
 
 12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。 © 路透社图片
 
@@ -2328,7 +2310,7 @@ Vessels in the Strait of Hormuz near the beach of Bandar Abbas via REUTERS - Raz
 
 发表时间： 30/12/2026 - 13:22 更改时间： 30/12/2026 - 13:25
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Faccfcd40-044b-11f2-a268-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP26345388318143.jpg&q=75"></div><p align="center"><em>2026年12月11日星期五，在巴黎，法国总理勒科努在国民议会发表讲话后离场。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/accfcd40-044b-11f2-a268-c96e65c7c051/w:1024/p:16x9/AP26345388318143.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月11日星期五，在巴黎，法国总理勒科努在国民议会发表讲话后离场。</em></p>
 
 2026年12月11日星期五，在巴黎，法国总理勒科努在国民议会发表讲话后离场。 © Thibault Camus, AP
 
