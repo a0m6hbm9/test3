@@ -3338,7 +3338,7 @@ Simon Says的菜单并不局限于海南菜，还备有深受本地人喜爱的�
 
 今晚就来新加坡河畔观赏跨年烟火。（图：Simon Says提供）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261230_ls_food_simon-says_08.jpeg%3Fitok%3DdVvALwdG&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261230_ls_food_simon-says_08.jpeg?w=1200&ssl=1&quality=75"></div>
 
 小吃+小酌，无比惬意。（图：Simon Says提供）
 
@@ -3502,7 +3502,7 @@ Simon Says的菜单并不局限于海南菜，还备有深受本地人喜爱的�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ls_sco.jpg%3Fitok%3DbnOF6Cv1&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/29/20261229_ls_sco.jpg?w=1200&ssl=1&quality=75"></div>
 
 位于新加坡大会堂（Singapore Conference Hall）的新加坡华乐团音乐厅将于2026年12月31日起暂时关闭，以进行翻新工程，预计于2031年重新开放。
 

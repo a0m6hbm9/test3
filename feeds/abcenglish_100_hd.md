@@ -1,3 +1,13 @@
+### Post-custody program for women aims to tackle 'dirty little secret'
+
+*2026-12-31 19:26｜Phoebe Pin*
+
+Pregnant and in custody, Sydney mother Sarah wondered how she would build a positive future for her family without a permanent address.
+
+標籤：Support Services、Women's Health、Homelessness
+
+
+---
 ### Base jumper's video will accepted in 'unusual' court ruling
 
 *2026-12-31 19:11｜Eva Blandis*
@@ -112,7 +122,7 @@ Whether it's AI bots coming to steal your job or the growing queue of jobless Au
 
 *2026-12-31 16:43*
 
-Tony Popovich confirms the move after resigning as Socceroos coach this week.
+Just days after leaving his post with the Socceroos, Tony Popovich confirms his move to South Korean club football.
 
 標籤：Sport
 
@@ -235,13 +245,3 @@ Tasmania Police says it will maintain a heightened presence on the state's roads
 From huge hailstones to sweltering heatwaves, the sunshine state has seen it all this year. Here's Queensland's 2026 weather wrapped.
 
 標籤：Weather
-
-
----
-### Prime minister urges Australians to face 2027 challenges 'united'
-
-*2026-12-31 05:02*
-
-Anthony Albanese has shared a New Year's Eve message, urging Australians to face 2027 together amid growing anxieties about cyber attacks, AI going rogue and ongoing global conflicts.
-
-標籤：Government and Politics

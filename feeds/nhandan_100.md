@@ -2244,10 +2244,6 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 *2026-12-31 23:41｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6333eKVIr4qQZ84l3RnbifNoynX8bO52cCE9VsKMSA8_FxvHwkplSoISjD_SzM7s0%2Fchung-khoan31122026.jpg.webp&q=75"></div>
-
-2026年12月31日星期四 23:41
-
 当天，胡志明市证券交易所的越南指数（VN-Index）收报1579.95点。
 
 標籤：越南证券市场、越南指数、'越南证券市场、越南指数'

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-31T19:11:55+00:00</updated>
+  <updated>2026-12-31T19:26:47+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,22 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/nsw-from-now-program-accommodation-for-pregnant-women-in-custody/107489490</id>
+    <title>Post-custody program for women aims to tackle 'dirty little secret'</title>
+    <updated>2026-12-31T19:26:47+00:00</updated>
+    <author>
+      <name>Phoebe Pin</name>
+    </author>
+    <content type="html"><![CDATA[<p>Pregnant and in custody, Sydney mother Sarah wondered how she would build a positive future for her family without a permanent address.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/nsw-from-now-program-accommodation-for-pregnant-women-in-custody/107489490"/>
+    <summary>Pregnant and in custody, Sydney mother Sarah wondered how she would build a positive future for her family without a permanent address.</summary>
+    <category term="Support Services"/>
+    <category term="Women's Health"/>
+    <category term="Homelessness"/>
+    <published>2026-12-31T19:26:47+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/base-jumper-alters-will-with-video-day-before-he-died/107545140</id>
     <title>Base jumper's video will accepted in 'unusual' court ruling</title>
@@ -173,10 +189,10 @@
     <id>https://www.abc.net.au/news/2027-01-01/tony-popovic-south-korea/107548838</id>
     <title>Popovic named coach of South Korean club after Socceroos exit</title>
     <updated>2026-12-31T16:43:02+00:00</updated>
-    <content type="html"><![CDATA[<p>Tony Popovich confirms the move after resigning as Socceroos coach this week.
+    <content type="html"><![CDATA[<p>Just days after leaving his post with the Socceroos, Tony Popovich confirms his move to South Korean club football.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2027-01-01/tony-popovic-south-korea/107548838"/>
-    <summary>Tony Popovich confirms the move after resigning as Socceroos coach this week.</summary>
+    <summary>Just days after leaving his post with the Socceroos, Tony Popovich confirms his move to South Korean club football.</summary>
     <category term="Sport"/>
     <published>2026-12-31T16:43:02+00:00</published>
   </entry>
@@ -353,16 +369,5 @@
     <summary>From huge hailstones to sweltering heatwaves, the sunshine state has seen it all this year. Here's Queensland's 2026 weather wrapped.</summary>
     <category term="Weather"/>
     <published>2026-12-31T05:12:41+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/anthony-albanese-urges-australians-to-face-new-year-united/107547796</id>
-    <title>Prime minister urges Australians to face 2027 challenges 'united'</title>
-    <updated>2026-12-31T05:02:15+00:00</updated>
-    <content type="html"><![CDATA[<p>Anthony Albanese has shared a New Year's Eve message, urging Australians to face 2027 together amid growing anxieties about cyber attacks, AI going rogue and ongoing global conflicts.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/anthony-albanese-urges-australians-to-face-new-year-united/107547796"/>
-    <summary>Anthony Albanese has shared a New Year's Eve message, urging Australians to face 2027 together amid growing anxieties about cyber attacks, AI going rogue and ongoing global conflicts.</summary>
-    <category term="Government and Politics"/>
-    <published>2026-12-31T05:02:15+00:00</published>
   </entry>
 </feed>

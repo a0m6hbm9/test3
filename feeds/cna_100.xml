@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.cna.com.tw/</id>
   <title>中央社 CNA 全球書面語新聞</title>
-  <updated>2027-01-01T02:49:00+08:00</updated>
+  <updated>2027-01-01T03:21:00+08:00</updated>
   <author>
     <name>中央社 CNA 全球書面語新聞</name>
   </author>
@@ -13,7 +13,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aopl/202701010012.aspx</id>
     <title>馬來西亞歡慶跨年　國油雙峰塔璀璨煙火秀點亮夜空</title>
-    <updated>2027-01-01T03:01:00+08:00</updated>
+    <updated>2026-12-31T19:01:00+00:00</updated>
     <author>
       <name>黃自強</name>
     </author>
@@ -59,6 +59,67 @@
     <summary>隨著跨年倒數聲結束，璀璨煙火點亮馬來西亞首都吉隆坡夜空，國油雙峰塔周邊歡呼聲四起，民眾共同歡慶2027年到來，並許下新年新希望。</summary>
     <category term="吉隆坡"/>
     <published>2027-01-01T02:49:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cna.com.tw/news/amov/202701010014.aspx</id>
+    <title>曼谷跨年華語金曲掀回憶殺　流星雨、中國娃娃驚喜登場</title>
+    <updated>2027-01-01T03:21:00+08:00</updated>
+    <author>
+      <name>李宗憲</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>（中央社記者 李宗憲 曼谷1日專電）曼谷跨年晚會出現華語流行金曲，泰國藝人陳普明在跨年舞台演唱F4的「流星雨」，吸引台下民眾一同大合唱；另一場跨年晚會則邀請女團中國娃娃China Dolls登台，重現2000年代亞洲流行音樂，讓參與的台灣民眾驚呼連連。
+</p>
+<p>泰國演員兼歌手陳普明（Phuwin Tangsakyuen）在尚泰中央百貨公司（centralwOrld）舉行的跨年晚會演出中，以流利華語演唱台灣男團F4的歌曲「流星雨」，現場轉播畫面顯示，台下有許多觀眾一同合唱，氣氛熱絡。
+</p>
+<p>F4於2001年推出的「流星雨」因台劇「流星花園」風靡東南亞地區。F4成員言承旭、周渝民、吳建豪及五月天主唱阿信，2026年中曾在曼谷一連兩天舉行演唱會。
+</p>
+<p>陳普明演唱「流星雨」的影片在社群網路引發討論，有網友表示，原本以為聽到其他歌曲，沒想到竟是「流星雨」，掀起回憶殺，許多人紛紛稱讚陳普明歌唱表現出色。
+</p>
+<p>另一場在暹羅天地（Iconsiam）舉行的跨年晚會則邀請女子團體中國娃娃China Dolls演出，她們演唱了多首知名歌曲，其中包括2000年發行的中文專輯「單眼皮女生」的同名主打歌，當年以恰恰曲風搭配趣味歌詞「大錯特錯不要來，侮辱我的美」，曾在台灣走紅。
+</p>
+<p>中國娃娃當時也憑此專輯入圍第12屆金曲獎「最佳重唱組合獎」，隔年推出專輯「賀歲喔！喔！喔！」再創經典，成為年節必聽曲目。
+</p>
+<p>曼谷跨年活動每年吸引國內外民眾參與，除大型購物中心舉辦跨年晚會外，各地也有煙火表演，成為泰國迎接新年的重要活動。（編輯：楊昭彥）1160101
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/amov/202701010014.aspx"/>
+    <summary>曼谷跨年晚會出現華語流行金曲，泰國藝人陳普明在跨年舞台演唱F4的「流星雨」，吸引台下民眾一同大合唱；另一場跨年晚會則邀請女團中國娃娃China Dolls登台，重現2000年代亞洲流行音樂，讓參與的台灣民眾驚呼連連。</summary>
+    <category term="F4"/>
+    <category term="流星雨"/>
+    <category term="阿信"/>
+    <category term="周渝民"/>
+    <category term="五月天"/>
+    <published>2027-01-01T03:21:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cna.com.tw/news/aopl/202701010013.aspx</id>
+    <title>全球歡慶2027年到來　韓日依傳統敲鐘迎新年</title>
+    <updated>2027-01-01T03:18:00+08:00</updated>
+    <author>
+      <name>楊昭彥</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>（中央社首爾/東京1日綜合外電報導）全球各地陸續迎來2027年，韓國首爾普信閣稍早舉行33響敲鐘儀式迎接新年。日本各地寺院則敲鐘108響，民眾依循傳統跨年習俗，與家人共享年糕與蕎麥麵。
+</p>
+<p>美聯社報導，數以千計韓國民眾擠在首爾市政府附近寒冷的街道上迎接新年。這場持續數小時、結合K-pop與傳統音樂的跨年倒數活動，在傳統敲鐘儀式中達到高潮。
+</p>
+<p>午夜時分，首爾市長吳世勳、藝人、體壇明星及獲選民眾代表，在普信閣敲響歷史悠久的大鐘，現場民眾忙著拍照，並揮動手機燈光。
+</p>
+<p>當局部署數千名警力來維護普信閣及其他跨年倒數場地的安全，包括樓高123層的樂天世界塔，以及由知名女建築師札哈．哈蒂（Zaha Hadid）設計的東大門設計廣場。
+</p>
+<p>日本各地佛寺依循傳統儀式敲鐘108下，藉此滌除被認為是人類苦難根源的世俗慾望。民眾也前往神社參拜祈福，家家戶戶團聚享用傳統年糕與蕎麥麵。
+</p>
+<p>一些人希望新的一年更加和平，曾任銀行員的黑田千惠子（Chieko Kuroda，音譯）在東京與親友聚餐時說：「以前在日本，總覺得戰爭離我們很遙遠，但現在覺得愈來愈近。我很害怕，我想日本每個人都感到憂心。」
+</p>
+<p>東京因下雨及強風，取消原定結合無人機表演的跨年倒數活動，但日本各地其他慶祝活動仍照常舉行。（編譯： 楊昭彥 ）1160101
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/aopl/202701010013.aspx"/>
+    <summary>全球各地陸續迎來2027年，韓國首爾普信閣稍早舉行33響敲鐘儀式迎接新年。日本各地寺院則敲鐘108響，民眾依循傳統跨年習俗，與家人共享年糕與蕎麥麵。</summary>
+    <category term="普信閣"/>
+    <category term="首爾"/>
+    <category term="東京"/>
+    <category term="日本"/>
+    <published>2027-01-01T03:18:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/aipl/202701010011.aspx</id>
@@ -231,63 +292,6 @@
     <category term="八三夭"/>
     <category term="A-Lin"/>
     <published>2027-01-01T00:51:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/aloc/202701010006.aspx</id>
-    <title>劍湖山跨年煙火600架無人機演繹柯南　888秒迎接2027年</title>
-    <updated>2026-12-31T16:56:00+00:00</updated>
-    <author>
-      <name>姜宜菁</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20270101%2F1600x900_wmky_0_C20270101000018.jpg&q=75"/>
-</p>
-<p align="center"><em>劍湖山世界2027摩天輪跨年煙火秀在115年12月31日近跨年倒數時刻璀璨登場，同時有600架無人機燈光展演「名偵探柯南」主題，打造總長888秒的視覺盛宴。中央社記者姜宜菁攝 116年1月1日</em>
-</p>
-<p>（中央社記者 姜宜菁 雲林縣1日電）劍湖山世界2027摩天輪跨年煙火秀，由600架無人機燈光展演「名偵探柯南」主題，結合摩天輪煙火與千米環繞式跑動煙火，打造總長888秒的視覺盛宴。
-</p>
-<p>劍湖山世界樂園昨晚7時起舉辦跨年晚會，多名歌手接力演場，炒熱現場氣氛，連嗨5.5小時，現場逾1萬人一齊倒數，觀看長達888秒的由600架無人機燈光展演「名偵探柯南」主題，結合摩天輪煙火，迎接2027年。
-</p>
-<p>雲林縣長劉建國表示，劍湖山世界跨年煙火進入第20年，實屬不易，期盼透過煙火秀為在地與雲林創造更好表現，讓世界看見雲林。並祝福全國民眾在倒數許願時都能心想事成、身體健康、一切順利。
-</p>
-<p>劍湖山世界指出，今年跨年重頭戲「沉浸式推理888秒跨年煙火大秀」，以電影預告式磅璃開開場，600架無人機在夜空中化作璀璨光影，演繹完整的「名偵探柯南」推理劇情，故事從一封神秘的「預告信」開始，接續由柯南與怪盜基德帥氣交鋒；接著透過「放大鏡」尋找蛛絲馬跡，夜空出現線條牆壁與探頭現身的「犯人」，最後以「領結型變變聲器」宣告破案、浮現「手錶型麻醉槍」準心圖案。（編輯：高照芬）1160101
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20270101%2F1200x900_wmky_0_C20270101000016.jpg&q=75"/>
-</p>
-<p align="center"><em>迎接2027年，劍湖山世界12月31日舉辦跨年晚會，雲林縣長劉建國（中）也到場共襄盛舉，祝福全國民眾在倒數許願時都能心想事成、身體健康、一切順利。中央社記者姜宜菁攝 116年1月1日</em>
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aloc/202701010006.aspx"/>
-    <summary>劍湖山世界2027摩天輪跨年煙火秀，由600架無人機燈光展演「名偵探柯南」主題，結合摩天輪煙火與千米環繞式跑動煙火，打造總長888秒的視覺盛宴。</summary>
-    <category term="名偵探柯南"/>
-    <category term="劍湖山世界"/>
-    <category term="劉建國"/>
-    <category term="雲林"/>
-    <published>2027-01-01T00:40:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/aloc/202701010005.aspx</id>
-    <title>迎接2027嘉義市跨年晚會　王美惠偕市民一起倒數</title>
-    <updated>2026-12-31T17:52:46.360653+00:00</updated>
-    <author>
-      <name>黃國芳</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20270101%2F1597x900_wmkn_0_C20270101000021.jpg&q=75"/>
-</p>
-<p align="center"><em>嘉義市政府12月31日在市立體育場舉辦「迎接2027嘉義市跨年晚會」，市長王美惠（右）也特地到場，與市民共同倒數、迎接新的一年。（嘉義市政府提供）中央社記者黃國芳傳真 116年1月1日</em>
-</p>
-<p>（中央社記者 黃國芳 嘉義市1日電）嘉義市政府昨天在市立體育場舉辦「迎接2027嘉義市跨年晚會」，現場湧入人潮，日前剛就職的新任市長王美惠特地帶領市府團隊，於今天凌晨零時與市民共同倒數迎接新的一年。
-</p>
-<p>嘉義市政府於去年12月31日晚上6時起，在市立體育場舉辦「迎接2027嘉義市跨年晚會」，活動持續至今天凌晨0時30分，有15組人氣歌手輪番登台演唱，搭配體育場周邊92家特色市集、美食攤位，熱鬧滾滾；民眾自昨天傍晚陸續湧入，在迎接2027年倒數時刻，現場擠滿人潮，迎接新年。
-</p>
-<p>準備倒數前，王美惠與市府團隊、議員等民代陸續上台，先與市民共同回顧2026年屬於嘉義市的精彩時刻影片，感謝各行各業的努力與付出；最後倒數時刻，大家帶著對2027年的期待與祝福，迎接新的一年。
-</p>
-<p>王美惠致詞表示，很開心與鄉親一起參與跨年晚會，在送走2026年、迎接2027年時刻，祝福所有市民新年快樂，以及嘉義市越來越進步，迎接更加美好的一年。（編輯：楊昭彥）1160101
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aloc/202701010005.aspx"/>
-    <summary>嘉義市政府昨天在市立體育場舉辦「迎接2027嘉義市跨年晚會」，現場湧入人潮，日前剛就職的新任市長王美惠特地帶領市府團隊，於今天凌晨零時與市民共同倒數迎接新的一年。</summary>
-    <category term="嘉義市政府"/>
-    <category term="嘉義市"/>
-    <category term="王美惠"/>
-    <published>2027-01-01T00:30:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/aipl/202701010004.aspx</id>
@@ -739,31 +743,6 @@
     <category term="菲律賓衛生部"/>
     <category term="菲律賓"/>
     <published>2026-12-31T18:36:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/aopl/202612310264.aspx</id>
-    <title>傳美國擬再對伊朗動武　國際油價聞訊飆漲逾5%</title>
-    <updated>2026-12-31T10:28:00+00:00</updated>
-    <author>
-      <name>劉淑琴</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>（中央社倫敦31日綜合外電報導）美國媒體報導，美國總統川普正考慮對伊朗發動新一波軍事打擊，市場憂心中東局勢再度升溫，國際油價今天聞訊飆漲逾5%。
-</p>
-<p>倫敦北海布倫特原油價格最新報大漲5.57%，來到每桶89.02美元；紐約西德州中級原油價格則勁揚5.74%，來到每桶80.74美元。
-</p>
-<p>美國今年2月底與以色列聯手對伊朗發動攻擊以來，伊朗軍方封鎖波斯灣油輪通行的重要航道荷莫茲海峽（Strait of Hormuz），導致全球能源價格飆升。（編譯：）1151231
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aopl/202612310264.aspx"/>
-    <summary>美國媒體報導，美國總統川普正考慮對伊朗發動新一波軍事打擊，市場憂心中東局勢再度升溫，國際油價今天聞訊飆漲逾5%。</summary>
-    <category term="荷莫茲海峽"/>
-    <category term="美國"/>
-    <category term="西德州中級原油"/>
-    <category term="伊朗"/>
-    <category term="以色列"/>
-    <category term="布倫特原油"/>
-    <category term="川普"/>
-    <published>2026-12-31T18:28:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/acn/202612310305.aspx</id>
@@ -1964,7 +1943,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/ahel/202701010002.aspx</id>
     <title>台北101跨年煙火迎2027　五大章節點亮夜空</title>
-    <updated>2026-12-31T18:25:07.315754+00:00</updated>
+    <updated>2026-12-31T19:44:06.604833+00:00</updated>
     <author>
       <name>何秀玲</name>
     </author>
@@ -2004,11 +1983,11 @@
 </p>
 <p align="center"><em>台北101跨年煙火1日凌晨零時璀璨登場，以「一起點亮未來」為主題，規劃約6分鐘主秀，分為5大篇章，與民眾一起熱情歡迎2027年到來。中央社記者張新偉攝 116年1月1日</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20270101%2F678x1200_wmky_0_C20270101000002.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20270101/678x1200_wmky_0_C20270101000002.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>台北101跨年煙火以「一起點亮未來」為主題，規劃約6分鐘主秀，在1日新年到來同時，透過5大章節串聯音樂與煙火，與民眾一同璀璨迎接2027年。中央社記者張新偉攝 116年1月1日</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20270101%2F749x1200_wmky_0_C20270101000005.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20270101/749x1200_wmky_0_C20270101000005.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>台北101跨年煙火以「一起點亮未來」為主題，規劃約6分鐘主秀，透過5大章節串聯音樂與煙火，迎接2027年，儘管天降細雨，絢爛煙火仍然閃耀台北夜空。中央社記者張新偉攝 116年1月1日</em>
 </p>]]></content>
@@ -2490,11 +2469,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/asoc/202612310249.aspx</id>
     <title>土城男當街殺妻子小姨子一審判無期　二審明年3/4宣判</title>
-    <updated>2026-12-31T12:29:18.685810+00:00</updated>
+    <updated>2026-12-31T19:44:06.604833+00:00</updated>
     <author>
       <name>李念庭</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261231%2F1200x959_wmky_220536655170_202611250205000000.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261231/1200x959_wmky_220536655170_202611250205000000.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>圖為被告謝文雄。（中央社檔案照片）</em>
 </p>
@@ -2530,15 +2509,72 @@
     <published>2026-12-31T17:45:00+08:00</published>
   </entry>
   <entry>
+    <id>https://www.cna.com.tw/news/aloc/202701010006.aspx</id>
+    <title>劍湖山跨年煙火600架無人機演繹柯南　888秒迎接2027年</title>
+    <updated>2026-12-31T16:56:00+00:00</updated>
+    <author>
+      <name>姜宜菁</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20270101%2F1600x900_wmky_0_C20270101000018.jpg&q=75"/>
+</p>
+<p align="center"><em>劍湖山世界2027摩天輪跨年煙火秀在115年12月31日近跨年倒數時刻璀璨登場，同時有600架無人機燈光展演「名偵探柯南」主題，打造總長888秒的視覺盛宴。中央社記者姜宜菁攝 116年1月1日</em>
+</p>
+<p>（中央社記者 姜宜菁 雲林縣1日電）劍湖山世界2027摩天輪跨年煙火秀，由600架無人機燈光展演「名偵探柯南」主題，結合摩天輪煙火與千米環繞式跑動煙火，打造總長888秒的視覺盛宴。
+</p>
+<p>劍湖山世界樂園昨晚7時起舉辦跨年晚會，多名歌手接力演場，炒熱現場氣氛，連嗨5.5小時，現場逾1萬人一齊倒數，觀看長達888秒的由600架無人機燈光展演「名偵探柯南」主題，結合摩天輪煙火，迎接2027年。
+</p>
+<p>雲林縣長劉建國表示，劍湖山世界跨年煙火進入第20年，實屬不易，期盼透過煙火秀為在地與雲林創造更好表現，讓世界看見雲林。並祝福全國民眾在倒數許願時都能心想事成、身體健康、一切順利。
+</p>
+<p>劍湖山世界指出，今年跨年重頭戲「沉浸式推理888秒跨年煙火大秀」，以電影預告式磅璃開開場，600架無人機在夜空中化作璀璨光影，演繹完整的「名偵探柯南」推理劇情，故事從一封神秘的「預告信」開始，接續由柯南與怪盜基德帥氣交鋒；接著透過「放大鏡」尋找蛛絲馬跡，夜空出現線條牆壁與探頭現身的「犯人」，最後以「領結型變變聲器」宣告破案、浮現「手錶型麻醉槍」準心圖案。（編輯：高照芬）1160101
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20270101%2F1200x900_wmky_0_C20270101000016.jpg&q=75"/>
+</p>
+<p align="center"><em>迎接2027年，劍湖山世界12月31日舉辦跨年晚會，雲林縣長劉建國（中）也到場共襄盛舉，祝福全國民眾在倒數許願時都能心想事成、身體健康、一切順利。中央社記者姜宜菁攝 116年1月1日</em>
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/aloc/202701010006.aspx"/>
+    <summary>劍湖山世界2027摩天輪跨年煙火秀，由600架無人機燈光展演「名偵探柯南」主題，結合摩天輪煙火與千米環繞式跑動煙火，打造總長888秒的視覺盛宴。</summary>
+    <category term="名偵探柯南"/>
+    <category term="劍湖山世界"/>
+    <category term="劉建國"/>
+    <category term="雲林"/>
+    <published>2027-01-01T00:40:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cna.com.tw/news/aloc/202701010005.aspx</id>
+    <title>迎接2027嘉義市跨年晚會　王美惠偕市民一起倒數</title>
+    <updated>2026-12-31T17:52:46.360653+00:00</updated>
+    <author>
+      <name>黃國芳</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20270101%2F1597x900_wmkn_0_C20270101000021.jpg&q=75"/>
+</p>
+<p align="center"><em>嘉義市政府12月31日在市立體育場舉辦「迎接2027嘉義市跨年晚會」，市長王美惠（右）也特地到場，與市民共同倒數、迎接新的一年。（嘉義市政府提供）中央社記者黃國芳傳真 116年1月1日</em>
+</p>
+<p>（中央社記者 黃國芳 嘉義市1日電）嘉義市政府昨天在市立體育場舉辦「迎接2027嘉義市跨年晚會」，現場湧入人潮，日前剛就職的新任市長王美惠特地帶領市府團隊，於今天凌晨零時與市民共同倒數迎接新的一年。
+</p>
+<p>嘉義市政府於去年12月31日晚上6時起，在市立體育場舉辦「迎接2027嘉義市跨年晚會」，活動持續至今天凌晨0時30分，有15組人氣歌手輪番登台演唱，搭配體育場周邊92家特色市集、美食攤位，熱鬧滾滾；民眾自昨天傍晚陸續湧入，在迎接2027年倒數時刻，現場擠滿人潮，迎接新年。
+</p>
+<p>準備倒數前，王美惠與市府團隊、議員等民代陸續上台，先與市民共同回顧2026年屬於嘉義市的精彩時刻影片，感謝各行各業的努力與付出；最後倒數時刻，大家帶著對2027年的期待與祝福，迎接新的一年。
+</p>
+<p>王美惠致詞表示，很開心與鄉親一起參與跨年晚會，在送走2026年、迎接2027年時刻，祝福所有市民新年快樂，以及嘉義市越來越進步，迎接更加美好的一年。（編輯：楊昭彥）1160101
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/aloc/202701010005.aspx"/>
+    <summary>嘉義市政府昨天在市立體育場舉辦「迎接2027嘉義市跨年晚會」，現場湧入人潮，日前剛就職的新任市長王美惠特地帶領市府團隊，於今天凌晨零時與市民共同倒數迎接新的一年。</summary>
+    <category term="嘉義市政府"/>
+    <category term="嘉義市"/>
+    <category term="王美惠"/>
+    <published>2027-01-01T00:30:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.cna.com.tw/news/aloc/202701010003.aspx</id>
     <title>高雄跨年晚會　賴瑞隆抱著「小小兵」迎接2027</title>
-    <updated>2026-12-31T17:52:46.360653+00:00</updated>
+    <updated>2026-12-31T19:44:06.604833+00:00</updated>
     <author>
       <name>蔡孟妤</name>
     </author>
     <content type="html"><![CDATA[<p>（中央社記者 蔡孟妤 高雄1日電）「2027雄嗨趴」高雄跨年晚會於2026年12月31日晚間在時代大道舉行，倒數前，市長賴瑞隆抱著「小小兵」玩偶上台，並致詞感謝市民對高雄的支持，一起度過精彩2026年、迎接美好2027年。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20270101%2F1349x900_wmkn_0_C20270101000007.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20270101/1349x900_wmkn_0_C20270101000007.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>「2027雄嗨趴」高雄跨年晚會12月31日晚間在高雄夢時代前時代大道舉行，現場湧入大批人潮，一同迎接新年到來。（高雄市政府提供）中央社記者蔡孟妤傳真 116年1月1日</em>
 </p>
@@ -2595,19 +2631,19 @@
   <entry>
     <id>https://www.cna.com.tw/news/aloc/202612310311.aspx</id>
     <title>台北跨年晚會湧入8.4萬人　八三夭、5566輪番登台【圖輯】</title>
-    <updated>2026-12-31T16:27:19.438406+00:00</updated>
+    <updated>2026-12-31T19:44:06.604833+00:00</updated>
     <author>
       <name>楊淑閔</name>
     </author>
     <content type="html"><![CDATA[<p>（中央社記者 楊淑閔 台北31日電）台北跨年晚會今晚在市民廣場登場，八三夭、5566等多組藝人輪番登台，截至晚間9時，晚會參與人數約8.4萬人次。此外，北捷統計至晚上8時，捷運全線總運量約231.1萬人次，較去年跨年平均運量增約8.3萬人次。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261231%2F1430x900_wmky_0_C20261231000113.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261231/1430x900_wmky_0_C20261231000113.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>「台北最HIGH新年城－2027跨年晚會」31日晚間在台北市政府前市民廣場登場，成軍25週年的男子團體5566睽違多年再登台北跨年舞台，帶來勁歌熱舞。中央社記者鄭清元攝 115年12月31日</em>
 </p>
 <p>「台北最High新年城-2027跨年晚會」今晚登場，截至今晚9時，八三夭、5566、捷運盃街舞大賽青年組冠軍THE phoenix、Gummy B、孫盛希等陸續上台表演。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261231%2F1313x900_wmky_0_C20261231000096.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261231/1313x900_wmky_0_C20261231000096.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>搖滾樂團八三夭（圖）率先登台演出，為晚會揭開序幕。中央社記者鄭清元攝 115年12月31日</em>
 </p>
@@ -2615,11 +2651,11 @@
 </p>
 <p>兒童新樂園今晚也舉辦跨年煙火秀，台北市長蔣萬安致詞時說，今年的主題是「台北第一發．世界零時差」，特地跟國際同步，與紐西蘭一起倒數，除晚上6時59分倒數施放第一場煙火，第二場煙火在晚上8時27分施放，因20時27分象徵2027年，他預祝嶄新的一年大家順心、闔家平安。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261231%2F1294x900_wmky_0_C20261231000105.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261231/1294x900_wmky_0_C20261231000105.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>跨年夜，台北市立兒童新樂園31日晚間7時配合紐西蘭當地跨年時刻施放煙火，粉紅與藍紫色光芒在夜空中交織，與一旁摩天輪形成美麗夜景。中央社記者王飛華攝 115年12月31日</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261231%2F1455x900_wmky_0_C20261231000111.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261231/1455x900_wmky_0_C20261231000111.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>台北市立兒童新樂園31日晚間熱鬧舉行跨年活動，明亮煙火在夜空中盛綻，吸引民眾目光也增添歡樂慶典氛圍。中央社記者王飛華攝 115年12月31日</em>
 </p>
@@ -2629,39 +2665,39 @@
 </p>
 <p>北捷淡水線今晚候車人潮眾多，北捷說，因應淡水信義線人潮眾多，持續加密列車班距，並延駛北投區間車往淡水方向疏運，至人潮紓緩。（編輯：蕭博文）1151231
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261231%2F1451x900_wmky_0_C20261231000115.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261231/1451x900_wmky_0_C20261231000115.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>YouTuber團體The DoDo Men（嘟嘟人）31日晚間在台北跨年晚會登台演出，與現場民眾同歡，迎接2027年到來。中央社記者鄭清元攝 115年12月31日</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261231%2F892x1200_wmky_0_C20261231000116.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261231/892x1200_wmky_0_C20261231000116.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>饒舌歌手Gummy B登台演出，陪伴民眾迎接新年。中央社記者鄭清元攝 115年12月31日</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261231%2F1273x900_wmky_0_C20261231000118.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261231/1273x900_wmky_0_C20261231000118.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>金曲歌后孫盛希（中）率舞群登台演出，與現場民眾共度跨年夜。中央社記者鄭清元攝 115年12月31日</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261231%2F1350x900_wmky_0_C20261231000106.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261231/1350x900_wmky_0_C20261231000106.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>台北市立兒童新樂園31日跨年夜配合紐西蘭當地跨年時刻，在晚間7時率先施放繽紛煙火，吸引許多民眾到場欣賞，提前感受迎接2027年的歡樂氣氛。中央社記者王飛華攝 115年12月31日</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261231%2F1350x900_wmky_0_C20261231000110.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261231/1350x900_wmky_0_C20261231000110.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>台北市立兒童新樂園31日晚間施放煙火，與民眾一同開心迎接新年。大型放射狀煙火在摩天輪旁綻放，紅白色光芒照亮夜空，增添歡樂節慶氣氛。中央社記者王飛華攝 115年12月31日</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261231%2F1368x900_wmky_0_C20261231000152.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261231/1368x900_wmky_0_C20261231000152.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>甫獲韓國MAMA Awards最佳女子個人舞蹈表演獎的歌手YENA（崔叡娜）（中）31日登上台北跨年晚會舞台，率舞群帶來精彩演出，與台北民眾一同迎新年。中央社記者鄭清元攝 115年12月31日</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261231%2F1302x900_wmky_0_C20261231000149.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261231/1302x900_wmky_0_C20261231000149.jpg?w=800&ssl=1&quality=70"/>
 </p>
 <p align="center"><em>「台北最HIGH新年城–2027跨年晚會」31日晚間熱鬧登場，大批民眾聚集在台北市政府前市民廣場及周邊道路，一同等待跨年倒數，期待2027年的到來。中央社記者鄭清元攝 115年12月31日</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261231%2F1248x900_wmky_0_C20261231000148.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261231/1248x900_wmky_0_C20261231000148.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>「台北最HIGH新年城－2027跨年晚會」31日晚間在台北市政府前市民廣場登場，「鐵肺天后」戴愛玲（圖）登台獻唱，陪伴民眾迎接新年。中央社記者鄭清元攝 115年12月31日</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261231%2F1294x900_wmky_0_C20261231000157.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261231/1294x900_wmky_0_C20261231000157.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>金曲歌后A-Lin（中）31日晚間在台北跨年晚會登台獻唱，搭配舞群及絢麗舞台特效，為跨年倒數炒熱氣氛。中央社記者鄭清元攝 115年12月31日</em>
 </p>]]></content>
@@ -2769,11 +2805,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/acul/202612310210.aspx</id>
     <title>安平古堡北側挖出荷式磚牆　疑熱蘭遮城長官公署</title>
-    <updated>2026-12-31T15:09:22.485391+00:00</updated>
+    <updated>2026-12-31T19:44:06.604833+00:00</updated>
     <author>
       <name>張榮祥</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261231%2F1199x900_wmkn_0_C20261231000067.jpg&q=50"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261231/1199x900_wmkn_0_C20261231000067.jpg?w=800&ssl=1&quality=65"/>
 </p>
 <p align="center"><em>台南市考古團隊在安平古堡北側挖出疑似熱蘭遮城長官公署西側牆體，為熱蘭遮城建築空間研究帶來重要新線索。（台南市政府提供）中央社記者張榮祥台南傳真 115年12月31日</em>
 </p>
@@ -2833,11 +2869,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/acul/202612310111.aspx</id>
     <title>詩人向陽詩選「講予暗暝聽」　回首半世紀母語書寫之路</title>
-    <updated>2026-12-31T15:09:22.485391+00:00</updated>
+    <updated>2026-12-31T19:44:06.604833+00:00</updated>
     <author>
       <name>邱祖胤</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261231%2F1200x800_wmky_282159699363_202408300230000000.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261231/1200x800_wmky_282159699363_202408300230000000.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>詩人、前國家文藝基金會董事長向陽（林淇瀁），以台語入詩長達半世紀，新編台語詩選集「講予暗暝聽」（講給黑夜聽），收錄60首台語詩，回首他的母語書寫之路，也見證台灣文學步履。（中央社檔案照片）</em>
 </p>
@@ -3378,39 +3414,5 @@
     <category term="費城76人"/>
     <category term="美國職籃NBA"/>
     <published>2026-12-30T16:48:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/amov/202612310296.aspx</id>
-    <title>印尼BTS粉絲斥資打造巨型手燈應援　追星行動融入生活</title>
-    <updated>2026-12-31T16:27:19.438406+00:00</updated>
-    <author>
-      <name>羅薇佳</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261231%2F1200x900_wmky_0_C20261231000107.jpg&q=75"/>
-</p>
-<p align="center"><em>印尼網紅合作打造近8公尺高的BTS官方應援手燈「ARMY BOMB」，設置於雅加達蘇迪曼中央商務區（SCBD），製作經費超過3億印尼盾（約新台幣53萬7000元）。中央社記者羅薇佳雅加達攝 115年12月31日</em>
-</p>
-<p>（中央社記者 羅薇佳 雅加達31日專電）韓國天團防彈少年團（BTS）睽違9年再度全員齊赴印尼開唱，印尼粉絲除了到場支持，也以不同方式表達對團體的喜愛。兩名印尼網紅合作打造近8公尺高的BTS官方應援手燈ARMY BOMB大型裝置，粉絲對團體的支持也延伸至日常生活。
-</p>
-<p>印尼網紅艾琳（Irene Suwandi）與阿羅菲（Arrofi Ramadhan）合作打造這座大型裝置，設置於雅加達蘇迪曼中央商務區（SCBD）。兩人接受印尼媒體Kumparan訪問時表示，製作經費超過3億印尼盾（約新台幣53萬7000元），希望藉此迎接從印尼各地及海外前來的歌迷。
-</p>
-<p>對許多粉絲而言，對BTS的喜愛不只表現在演唱會或音樂欣賞，也成為日常生活的一部分。一名印尼歌迷薩爾瑪（Salma）告訴中央社，她喜歡BTS的歌曲，也欣賞成員間自然逗趣的互動；透過對團體的共同喜愛，她認識更多朋友，也開始參加粉絲聚會。
-</p>
-<p>這類聚會讓粉絲有機會從網路交流走到實體空間。BTS雅加達演唱會期間，多家咖啡廳舉辦團體主題活動，展示成員照片及專輯，並設置留言牆供歌迷留下祝福，也安排合唱及周邊商品交換，讓沒有演唱會門票的粉絲也能參與。
-</p>
-<p>對歌迷丁達（Dinda）而言，BTS的歌曲帶給她鼓勵，也讓她開始學習韓語，希望能更直接理解歌詞及團體相關內容。
-</p>
-<p>另一名歌迷拉夏（Rasya）則把對BTS的喜愛延伸至工作以外的生活，開始販售粉絲周邊商品給其他歌迷。她表示，喜歡BTS也讓她有機會透過販售周邊商品增加額外收入。
-</p>
-<p>粉絲對周邊商品的需求，也帶動相關店家買氣。印尼電視台Metro TV報導，雅加達南區Blok M的K-pop周邊商品店在BTS演唱會期間，營業額較平日增加約70%，每日售出商品超過100件。
-</p>
-<p>粉絲對偶像的支持也延伸至公開應援活動。BTS成員V於30日迎來31歲生日，印尼當地及海外粉絲在雅加達多處大型LED螢幕播放生日祝賀影像，也藉由共同參與應援，與其他歌迷分享對偶像的喜愛，一同為V慶生。（編輯：陳慧萍）1151231
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/amov/202612310296.aspx"/>
-    <summary>韓國天團防彈少年團（BTS）睽違9年再度全員齊赴印尼開唱，印尼粉絲除了到場支持，也以不同方式表達對團體的喜愛。兩名印尼網紅合作打造近8公尺高的BTS官方應援手燈ARMY BOMB大型裝置，粉絲對團體的支持也延伸至日常生活。</summary>
-    <category term="防彈少年團"/>
-    <category term="印尼"/>
-    <category term="雅加達"/>
-    <published>2026-12-31T20:12:00+08:00</published>
   </entry>
 </feed>

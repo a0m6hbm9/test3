@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.cna.com.tw/</id>
   <title>中央社 CNA 全球書面語新聞</title>
-  <updated>2027-01-01T02:49:00+08:00</updated>
+  <updated>2027-01-01T03:21:00+08:00</updated>
   <author>
     <name>中央社 CNA 全球書面語新聞</name>
   </author>
@@ -13,7 +13,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aopl/202701010012.aspx</id>
     <title>馬來西亞歡慶跨年　國油雙峰塔璀璨煙火秀點亮夜空</title>
-    <updated>2027-01-01T03:01:00+08:00</updated>
+    <updated>2026-12-31T19:01:00+00:00</updated>
     <author>
       <name>黃自強</name>
     </author>
@@ -59,6 +59,67 @@
     <summary>隨著跨年倒數聲結束，璀璨煙火點亮馬來西亞首都吉隆坡夜空，國油雙峰塔周邊歡呼聲四起，民眾共同歡慶2027年到來，並許下新年新希望。</summary>
     <category term="吉隆坡"/>
     <published>2027-01-01T02:49:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cna.com.tw/news/amov/202701010014.aspx</id>
+    <title>曼谷跨年華語金曲掀回憶殺　流星雨、中國娃娃驚喜登場</title>
+    <updated>2027-01-01T03:21:00+08:00</updated>
+    <author>
+      <name>李宗憲</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>（中央社記者 李宗憲 曼谷1日專電）曼谷跨年晚會出現華語流行金曲，泰國藝人陳普明在跨年舞台演唱F4的「流星雨」，吸引台下民眾一同大合唱；另一場跨年晚會則邀請女團中國娃娃China Dolls登台，重現2000年代亞洲流行音樂，讓參與的台灣民眾驚呼連連。
+</p>
+<p>泰國演員兼歌手陳普明（Phuwin Tangsakyuen）在尚泰中央百貨公司（centralwOrld）舉行的跨年晚會演出中，以流利華語演唱台灣男團F4的歌曲「流星雨」，現場轉播畫面顯示，台下有許多觀眾一同合唱，氣氛熱絡。
+</p>
+<p>F4於2001年推出的「流星雨」因台劇「流星花園」風靡東南亞地區。F4成員言承旭、周渝民、吳建豪及五月天主唱阿信，2026年中曾在曼谷一連兩天舉行演唱會。
+</p>
+<p>陳普明演唱「流星雨」的影片在社群網路引發討論，有網友表示，原本以為聽到其他歌曲，沒想到竟是「流星雨」，掀起回憶殺，許多人紛紛稱讚陳普明歌唱表現出色。
+</p>
+<p>另一場在暹羅天地（Iconsiam）舉行的跨年晚會則邀請女子團體中國娃娃China Dolls演出，她們演唱了多首知名歌曲，其中包括2000年發行的中文專輯「單眼皮女生」的同名主打歌，當年以恰恰曲風搭配趣味歌詞「大錯特錯不要來，侮辱我的美」，曾在台灣走紅。
+</p>
+<p>中國娃娃當時也憑此專輯入圍第12屆金曲獎「最佳重唱組合獎」，隔年推出專輯「賀歲喔！喔！喔！」再創經典，成為年節必聽曲目。
+</p>
+<p>曼谷跨年活動每年吸引國內外民眾參與，除大型購物中心舉辦跨年晚會外，各地也有煙火表演，成為泰國迎接新年的重要活動。（編輯：楊昭彥）1160101
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/amov/202701010014.aspx"/>
+    <summary>曼谷跨年晚會出現華語流行金曲，泰國藝人陳普明在跨年舞台演唱F4的「流星雨」，吸引台下民眾一同大合唱；另一場跨年晚會則邀請女團中國娃娃China Dolls登台，重現2000年代亞洲流行音樂，讓參與的台灣民眾驚呼連連。</summary>
+    <category term="F4"/>
+    <category term="流星雨"/>
+    <category term="阿信"/>
+    <category term="周渝民"/>
+    <category term="五月天"/>
+    <published>2027-01-01T03:21:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cna.com.tw/news/aopl/202701010013.aspx</id>
+    <title>全球歡慶2027年到來　韓日依傳統敲鐘迎新年</title>
+    <updated>2027-01-01T03:18:00+08:00</updated>
+    <author>
+      <name>楊昭彥</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>（中央社首爾/東京1日綜合外電報導）全球各地陸續迎來2027年，韓國首爾普信閣稍早舉行33響敲鐘儀式迎接新年。日本各地寺院則敲鐘108響，民眾依循傳統跨年習俗，與家人共享年糕與蕎麥麵。
+</p>
+<p>美聯社報導，數以千計韓國民眾擠在首爾市政府附近寒冷的街道上迎接新年。這場持續數小時、結合K-pop與傳統音樂的跨年倒數活動，在傳統敲鐘儀式中達到高潮。
+</p>
+<p>午夜時分，首爾市長吳世勳、藝人、體壇明星及獲選民眾代表，在普信閣敲響歷史悠久的大鐘，現場民眾忙著拍照，並揮動手機燈光。
+</p>
+<p>當局部署數千名警力來維護普信閣及其他跨年倒數場地的安全，包括樓高123層的樂天世界塔，以及由知名女建築師札哈．哈蒂（Zaha Hadid）設計的東大門設計廣場。
+</p>
+<p>日本各地佛寺依循傳統儀式敲鐘108下，藉此滌除被認為是人類苦難根源的世俗慾望。民眾也前往神社參拜祈福，家家戶戶團聚享用傳統年糕與蕎麥麵。
+</p>
+<p>一些人希望新的一年更加和平，曾任銀行員的黑田千惠子（Chieko Kuroda，音譯）在東京與親友聚餐時說：「以前在日本，總覺得戰爭離我們很遙遠，但現在覺得愈來愈近。我很害怕，我想日本每個人都感到憂心。」
+</p>
+<p>東京因下雨及強風，取消原定結合無人機表演的跨年倒數活動，但日本各地其他慶祝活動仍照常舉行。（編譯： 楊昭彥 ）1160101
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/aopl/202701010013.aspx"/>
+    <summary>全球各地陸續迎來2027年，韓國首爾普信閣稍早舉行33響敲鐘儀式迎接新年。日本各地寺院則敲鐘108響，民眾依循傳統跨年習俗，與家人共享年糕與蕎麥麵。</summary>
+    <category term="普信閣"/>
+    <category term="首爾"/>
+    <category term="東京"/>
+    <category term="日本"/>
+    <published>2027-01-01T03:18:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/aipl/202701010011.aspx</id>
@@ -231,63 +292,6 @@
     <category term="八三夭"/>
     <category term="A-Lin"/>
     <published>2027-01-01T00:51:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/aloc/202701010006.aspx</id>
-    <title>劍湖山跨年煙火600架無人機演繹柯南　888秒迎接2027年</title>
-    <updated>2026-12-31T16:56:00+00:00</updated>
-    <author>
-      <name>姜宜菁</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20270101%2F1600x900_wmky_0_C20270101000018.jpg&q=75"/>
-</p>
-<p align="center"><em>劍湖山世界2027摩天輪跨年煙火秀在115年12月31日近跨年倒數時刻璀璨登場，同時有600架無人機燈光展演「名偵探柯南」主題，打造總長888秒的視覺盛宴。中央社記者姜宜菁攝 116年1月1日</em>
-</p>
-<p>（中央社記者 姜宜菁 雲林縣1日電）劍湖山世界2027摩天輪跨年煙火秀，由600架無人機燈光展演「名偵探柯南」主題，結合摩天輪煙火與千米環繞式跑動煙火，打造總長888秒的視覺盛宴。
-</p>
-<p>劍湖山世界樂園昨晚7時起舉辦跨年晚會，多名歌手接力演場，炒熱現場氣氛，連嗨5.5小時，現場逾1萬人一齊倒數，觀看長達888秒的由600架無人機燈光展演「名偵探柯南」主題，結合摩天輪煙火，迎接2027年。
-</p>
-<p>雲林縣長劉建國表示，劍湖山世界跨年煙火進入第20年，實屬不易，期盼透過煙火秀為在地與雲林創造更好表現，讓世界看見雲林。並祝福全國民眾在倒數許願時都能心想事成、身體健康、一切順利。
-</p>
-<p>劍湖山世界指出，今年跨年重頭戲「沉浸式推理888秒跨年煙火大秀」，以電影預告式磅璃開開場，600架無人機在夜空中化作璀璨光影，演繹完整的「名偵探柯南」推理劇情，故事從一封神秘的「預告信」開始，接續由柯南與怪盜基德帥氣交鋒；接著透過「放大鏡」尋找蛛絲馬跡，夜空出現線條牆壁與探頭現身的「犯人」，最後以「領結型變變聲器」宣告破案、浮現「手錶型麻醉槍」準心圖案。（編輯：高照芬）1160101
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20270101%2F1200x900_wmky_0_C20270101000016.jpg&q=75"/>
-</p>
-<p align="center"><em>迎接2027年，劍湖山世界12月31日舉辦跨年晚會，雲林縣長劉建國（中）也到場共襄盛舉，祝福全國民眾在倒數許願時都能心想事成、身體健康、一切順利。中央社記者姜宜菁攝 116年1月1日</em>
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aloc/202701010006.aspx"/>
-    <summary>劍湖山世界2027摩天輪跨年煙火秀，由600架無人機燈光展演「名偵探柯南」主題，結合摩天輪煙火與千米環繞式跑動煙火，打造總長888秒的視覺盛宴。</summary>
-    <category term="名偵探柯南"/>
-    <category term="劍湖山世界"/>
-    <category term="劉建國"/>
-    <category term="雲林"/>
-    <published>2027-01-01T00:40:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/aloc/202701010005.aspx</id>
-    <title>迎接2027嘉義市跨年晚會　王美惠偕市民一起倒數</title>
-    <updated>2026-12-31T17:52:46.360653+00:00</updated>
-    <author>
-      <name>黃國芳</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20270101%2F1597x900_wmkn_0_C20270101000021.jpg&q=75"/>
-</p>
-<p align="center"><em>嘉義市政府12月31日在市立體育場舉辦「迎接2027嘉義市跨年晚會」，市長王美惠（右）也特地到場，與市民共同倒數、迎接新的一年。（嘉義市政府提供）中央社記者黃國芳傳真 116年1月1日</em>
-</p>
-<p>（中央社記者 黃國芳 嘉義市1日電）嘉義市政府昨天在市立體育場舉辦「迎接2027嘉義市跨年晚會」，現場湧入人潮，日前剛就職的新任市長王美惠特地帶領市府團隊，於今天凌晨零時與市民共同倒數迎接新的一年。
-</p>
-<p>嘉義市政府於去年12月31日晚上6時起，在市立體育場舉辦「迎接2027嘉義市跨年晚會」，活動持續至今天凌晨0時30分，有15組人氣歌手輪番登台演唱，搭配體育場周邊92家特色市集、美食攤位，熱鬧滾滾；民眾自昨天傍晚陸續湧入，在迎接2027年倒數時刻，現場擠滿人潮，迎接新年。
-</p>
-<p>準備倒數前，王美惠與市府團隊、議員等民代陸續上台，先與市民共同回顧2026年屬於嘉義市的精彩時刻影片，感謝各行各業的努力與付出；最後倒數時刻，大家帶著對2027年的期待與祝福，迎接新的一年。
-</p>
-<p>王美惠致詞表示，很開心與鄉親一起參與跨年晚會，在送走2026年、迎接2027年時刻，祝福所有市民新年快樂，以及嘉義市越來越進步，迎接更加美好的一年。（編輯：楊昭彥）1160101
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aloc/202701010005.aspx"/>
-    <summary>嘉義市政府昨天在市立體育場舉辦「迎接2027嘉義市跨年晚會」，現場湧入人潮，日前剛就職的新任市長王美惠特地帶領市府團隊，於今天凌晨零時與市民共同倒數迎接新的一年。</summary>
-    <category term="嘉義市政府"/>
-    <category term="嘉義市"/>
-    <category term="王美惠"/>
-    <published>2027-01-01T00:30:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/aipl/202701010004.aspx</id>
@@ -739,31 +743,6 @@
     <category term="菲律賓衛生部"/>
     <category term="菲律賓"/>
     <published>2026-12-31T18:36:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/aopl/202612310264.aspx</id>
-    <title>傳美國擬再對伊朗動武　國際油價聞訊飆漲逾5%</title>
-    <updated>2026-12-31T10:28:00+00:00</updated>
-    <author>
-      <name>劉淑琴</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>（中央社倫敦31日綜合外電報導）美國媒體報導，美國總統川普正考慮對伊朗發動新一波軍事打擊，市場憂心中東局勢再度升溫，國際油價今天聞訊飆漲逾5%。
-</p>
-<p>倫敦北海布倫特原油價格最新報大漲5.57%，來到每桶89.02美元；紐約西德州中級原油價格則勁揚5.74%，來到每桶80.74美元。
-</p>
-<p>美國今年2月底與以色列聯手對伊朗發動攻擊以來，伊朗軍方封鎖波斯灣油輪通行的重要航道荷莫茲海峽（Strait of Hormuz），導致全球能源價格飆升。（編譯：）1151231
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aopl/202612310264.aspx"/>
-    <summary>美國媒體報導，美國總統川普正考慮對伊朗發動新一波軍事打擊，市場憂心中東局勢再度升溫，國際油價今天聞訊飆漲逾5%。</summary>
-    <category term="荷莫茲海峽"/>
-    <category term="美國"/>
-    <category term="西德州中級原油"/>
-    <category term="伊朗"/>
-    <category term="以色列"/>
-    <category term="布倫特原油"/>
-    <category term="川普"/>
-    <published>2026-12-31T18:28:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/acn/202612310305.aspx</id>
@@ -1668,5 +1647,40 @@
     <category term="美中"/>
     <category term="微軟公司"/>
     <published>2026-12-31T05:32:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cna.com.tw/news/ait/202612310272.aspx</id>
+    <title>馬斯克淡化SpaceX疑用Anthropic模型訓練Grok</title>
+    <updated>2026-12-31T10:51:00+00:00</updated>
+    <author>
+      <name>張正芊</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>（中央社舊金山30日綜合外電報導）SpaceX遭美國媒體披露未經授權使用競爭對手、大型語言模型（LLM）Claude開發商Anthropic的人工智慧（AI）技術，來訓練自家AI助理Grok，執行長馬斯克今天淡化此事。
+</p>
+<p>根據「紐約時報」（The New York Times）今天報導，SpaceX（太空探索科技公司）1年多來利用所謂「蒸餾」技術，繞過多道封鎖來使用Anthropic的模型以改進Grok。
+</p>
+<p>「蒸餾」是利用1個AI模型生成的回覆來訓練另個AI模型，這種做法普遍，但違反Anthropic的服務條款。報導指出，SpaceX在接獲Anthropic抗議後，11月停止員工使用Claude的權限。
+</p>
+<p>法新社報導，馬斯克（Elon Musk）今天在社群媒體平台X發文回應此事，他未明白否認旗下公司使用Anthropic的資料，而是指責紐時刊登了「一半的真相與全然的謊言」 。
+</p>
+<p>根據馬斯克說法，由於SpaceX和Anthropic對於Anthropic的模型處理得出的資料歸屬權有爭議，於是他親自決定暫時切斷Claude使用權限，並適用於旗下電動車大廠特斯拉（Tesla）。
+</p>
+<p>馬斯克強調，訓練Grok使用約130兆個token（詞元），相比之下「極少量的Anthropic編碼範例無關緊要」。
+</p>
+<p>馬斯克還稱，由於與Anthropic的爭議「很快就解決了」，他也在「幾天內」恢復使用權限。然而根據紐時報導，SpaceX負責訓練Grok的工程師至今仍無法使用Claude。
+</p>
+<p>Anthropic同時是SpaceX的算力租賃客戶，雙方合約至2029年，合約價值可能最高達1205億美元。（編譯： 張正芊 ）1151231
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/ait/202612310272.aspx"/>
+    <summary>SpaceX遭美國媒體披露未經授權使用競爭對手、大型語言模型（LLM）Claude開發商Anthropic的人工智慧（AI）技術，來訓練自家AI助理Grok，執行長馬斯克今天淡化此事。</summary>
+    <category term="Claude"/>
+    <category term="Anthropic"/>
+    <category term="Grok"/>
+    <category term="人工智慧"/>
+    <category term="馬斯克"/>
+    <category term="特斯拉"/>
+    <category term="SpaceX"/>
+    <published>2026-12-31T18:51:00+08:00</published>
   </entry>
 </feed>
