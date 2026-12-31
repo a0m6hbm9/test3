@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.cna.com.tw/</id>
   <title>中央社 CNA 全球書面語新聞</title>
-  <updated>2027-01-01T01:09:00+08:00</updated>
+  <updated>2027-01-01T01:43:00+08:00</updated>
   <author>
     <name>中央社 CNA 全球書面語新聞</name>
   </author>
@@ -13,7 +13,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aopl/202701010009.aspx</id>
     <title>新加坡濱海灣跨年煙火秀迎2027　國際遊客嗨慶新年</title>
-    <updated>2027-01-01T01:26:00+08:00</updated>
+    <updated>2026-12-31T17:26:00+00:00</updated>
     <author>
       <name>吳昇鴻</name>
     </author>
@@ -50,9 +50,30 @@
     <published>2027-01-01T01:09:00+08:00</published>
   </entry>
   <entry>
+    <id>https://www.cna.com.tw/news/afe/202701010010.aspx</id>
+    <title>歐股收盤漲跌互見　告別2026震盪年</title>
+    <updated>2027-01-01T01:43:00+08:00</updated>
+    <author>
+      <name>楊昭彥</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>（中央社倫敦31日綜合外電報導）歐洲主要股市今天收盤走勢不一，為大起大落的2026年畫下句點。這一年，人工智慧（AI）投資蓬勃發展，地緣政治危機接連爆發，全球利率也走高。
+</p>
+<p>法新社報導，倫敦FTSE 100指數上漲0.1%，收報10954.15點，全年累計上漲10.3%。
+</p>
+<p>法蘭克福股市今天休市，DAX指數全年上漲8.6%。
+</p>
+<p>巴黎CAC 40指數下跌0.3%，收報8377.92點，全年僅上漲2.8%。（編譯：）1160101
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/afe/202701010010.aspx"/>
+    <summary>歐洲主要股市今天收盤走勢不一，為大起大落的2026年畫下句點。這一年，人工智慧（AI）投資蓬勃發展，地緣政治危機接連爆發，全球利率也走高。</summary>
+    <category term="DAX"/>
+    <published>2027-01-01T01:43:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.cna.com.tw/news/aloc/202701010008.aspx</id>
     <title>何欣純首以市長身分跨年　喊「嶄新台中」迎2027</title>
-    <updated>2027-01-01T01:16:00+08:00</updated>
+    <updated>2026-12-31T17:16:00+00:00</updated>
     <author>
       <name>蘇木春</name>
     </author>
@@ -87,7 +108,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aloc/202701010007.aspx</id>
     <title>台北跨年逾12萬人觀101煙火　蔣萬安許願幸福帶進2027</title>
-    <updated>2027-01-01T01:12:00+08:00</updated>
+    <updated>2026-12-31T18:25:07.315754+00:00</updated>
     <author>
       <name>楊淑閔</name>
     </author>
@@ -257,65 +278,6 @@
     <category term="高雄"/>
     <category term="TRASH"/>
     <published>2027-01-01T00:21:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/ahel/202701010002.aspx</id>
-    <title>台北101跨年煙火迎2027　五大章節點亮夜空</title>
-    <updated>2026-12-31T17:52:46.360653+00:00</updated>
-    <author>
-      <name>何秀玲</name>
-    </author>
-    <content type="html"><![CDATA[<p>（中央社記者 何秀玲 台北1日電）台北101跨年煙火以「一起點亮未來」為主題，規劃約6分鐘主秀，透過5大章節串聯音樂與煙火，迎接2027年。今年煙火經費維持新台幣3000萬元，由歌手A-Lin擔任音樂總顧問。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20270101%2F1355x900_wmky_0_C20270101000006.jpg&q=75"/>
-</p>
-<p align="center"><em>2027年到來瞬間，台北101也準時施放跨年煙火，繽紛火花照亮夜空，北市府前廣場人潮滿滿，大批民眾身穿雨衣、撐傘共賞，在雨中迎接新的一年。中央社記者鄭清元攝 116年1月1日</em>
-</p>
-<p>台北101日前舉行雙跨年系列活動記者會，董事長賈永婕表示，今年煙火著重音樂節奏與煙火設計的結合，不以施放發數作為宣傳重點。
-</p>
-<p>依台北101公布的安排，煙火主秀由「啟航未來」揭開序幕，接續「幸福在歌唱」、「愛越滾越大」、「島嶼心跳」，最後以「熱情不夜」收尾，透過不同章節呈現跨年主題。
-</p>
-<p>音樂部分，A-Lin演唱的「幸福在歌唱」及新歌「愛越滾越大」納入主秀，搭配煙火隨歌聲與節奏變化，串聯整場演出。
-</p>
-<p>除了跨年煙火，台北101跨年光雕展演至2027年1月1日，每晚6時起登場，邀集交通部觀光署、金車噶瑪蘭、酷澎、中華電信及台灣證券交易所等5個合作夥伴參與，透過不同主題的影像及光影變化，呈現建築外牆風貌。
-</p>
-<p>迎接新年，91樓戶外觀景台改裝後預計1月18日重新開幕，依台北101觀景台購票平台公告，一般門票將由新台幣600元調整為800元。（編輯：張良知）1160101
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20270101%2F1388x900_wmky_0_C20270101000003.jpg&q=75"/>
-</p>
-<p align="center"><em>迎接2027年到來，台北101在1日凌晨施放長達360秒、以「一起點亮未來」為主題的跨年煙火，台北市政府前市民廣場聚集大批民眾，不畏雨勢，共同欣賞璀璨煙火，迎接新的一年。中央社記者鄭清元攝 116年1月1日</em>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20270101%2F1350x900_wmky_0_C20270101000011.jpg&q=75"/>
-</p>
-<p align="center"><em>台北跨年晚會12月31日熱力開唱，在鐵肺天后A-Lin跨年前壓軸熱唱後，再由市長蔣萬安登場與民眾齊聲倒數，迎來眾所矚目的台北101跨年煙火秀。中央社記者張新偉攝 116年1月1日</em>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20270101%2F1392x900_wmky_0_C20270101000014.jpg&q=75"/>
-</p>
-<p align="center"><em>備受矚目的台北101跨年煙火秀1日凌晨在夜空中盛綻，金色火花沿著大樓層層綻放，與跨年晚會舞台燈光相互輝映，與民眾一同迎接2027年到來。中央社記者鄭清元攝 116年1月1日</em>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20270101%2F742x1200_wmky_0_C20270101000013.jpg&q=75"/>
-</p>
-<p align="center"><em>喜迎2027年，台北101跨年煙火秀1日凌晨零時盛大登場，主秀以「一起點亮未來」為主題，全長約6分鐘，絢爛煙火閃耀台北夜空，也讓現場觀眾驚呼聲連連。中央社記者張新偉攝 116年1月1日</em>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20270101%2F1258x900_wmky_0_C20270101000012.jpg&q=75"/>
-</p>
-<p align="center"><em>台北101跨年煙火1日凌晨零時璀璨登場，以「一起點亮未來」為主題，規劃約6分鐘主秀，分為5大篇章，與民眾一起熱情歡迎2027年到來。中央社記者張新偉攝 116年1月1日</em>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20270101%2F678x1200_wmky_0_C20270101000002.jpg&q=75"/>
-</p>
-<p align="center"><em>台北101跨年煙火以「一起點亮未來」為主題，規劃約6分鐘主秀，在1日新年到來同時，透過5大章節串聯音樂與煙火，與民眾一同璀璨迎接2027年。中央社記者張新偉攝 116年1月1日</em>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20270101%2F749x1200_wmky_0_C20270101000005.jpg&q=75"/>
-</p>
-<p align="center"><em>台北101跨年煙火以「一起點亮未來」為主題，規劃約6分鐘主秀，透過5大章節串聯音樂與煙火，迎接2027年，儘管天降細雨，絢爛煙火仍然閃耀台北夜空。中央社記者張新偉攝 116年1月1日</em>
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/ahel/202701010002.aspx"/>
-    <summary>台北101跨年煙火以「一起點亮未來」為主題，規劃約6分鐘主秀，透過5大章節串聯音樂與煙火，迎接2027年。今年煙火經費維持新台幣3000萬元，由歌手A-Lin擔任音樂總顧問。</summary>
-    <category term="賈永婕"/>
-    <category term="台北101觀景台"/>
-    <category term="台北101"/>
-    <category term="A-Lin"/>
-    <published>2027-01-01T00:09:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/aipl/202612310308.aspx</id>
@@ -1681,36 +1643,6 @@
     <published>2026-12-31T17:56:00+08:00</published>
   </entry>
   <entry>
-    <id>https://www.cna.com.tw/news/afe/202612310219.aspx</id>
-    <title>台積電今年上漲600元　貢獻大盤4744點</title>
-    <updated>2026-12-31T09:00:00+00:00</updated>
-    <author>
-      <name>張建中</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>（中央社記者 張建中 台北31日電）2026年台股今天封關，加權指數收在38835.27點，全年大漲9871.67點，創歷年最大漲點紀錄。晶圓代工廠台積電今年上漲600元，收在2150元，市值增加新台幣15.55兆元，貢獻大盤4744點，為推升台股上揚的一大動力。
-</p>
-<p>受惠人工智慧（AI）對先進製程和先進封裝需求強勁，台積電今年來營運高度成長，累計前11月營收達新台幣5兆475.23億元，年增45.29%。台積電預期，今年美元營收可望創下歷史新高，成長約44%，增幅將創下26年來新高。
-</p>
-<p>台積電挾製程技術領先優勢，不僅是AI晶片龍頭廠輝達（NVIDIA）主要供應商，也是超微（AMD）AI晶片、博通（Broadcom）和聯發科AI特殊應用晶片（ASIC）代工廠，是AI浪潮下最大受惠者。
-</p>
-<p>隨著Google積極擴展自研晶片市場，明年全球AI ASIC出貨量可望超越輝達的繪圖處理器（GPU），法人預期，除Google合作夥伴聯發科可望受惠外，台積電營運仍將持續與AI市場同步成長。
-</p>
-<p>台積電今年股價一度創下2590元新天價，雖然受美國期中選舉民主黨大勝，以及輝達執行長黃仁勳外遇事件且具國安疑慮，美國加大AI晶片出口管制影響，股價自高點回檔，今天收在2150元，今年仍累計上漲600元，漲幅約38.71%，市值增加新台幣15.55兆元，達到55.75兆元，貢獻大盤4744點。（編輯：張良知）1151231
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/afe/202612310219.aspx"/>
-    <summary>2026年台股今天封關，加權指數收在38835.27點，全年大漲9871.67點，創歷年最大漲點紀錄。晶圓代工廠台積電今年上漲600元，收在2150元，市值增加新台幣15.55兆元，貢獻大盤4744點，為推升台股上揚的一大動力。</summary>
-    <category term="人工智慧"/>
-    <category term="聯發科"/>
-    <category term="博通"/>
-    <category term="台積電"/>
-    <category term="台股"/>
-    <category term="輝達"/>
-    <category term="超微"/>
-    <category term="Google"/>
-    <published>2026-12-31T17:00:00+08:00</published>
-  </entry>
-  <entry>
     <id>https://www.cna.com.tw/news/ait/202612310013.aspx</id>
     <title>微軟人工智慧主管預測：2027年恐發生嚴重AI失控事件</title>
     <updated>2026-12-31T08:08:23.396707+00:00</updated>
@@ -2042,6 +1974,65 @@
     <category term="美國國家航空暨太空總署"/>
     <category term="太空人"/>
     <published>2026-12-30T04:02:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cna.com.tw/news/ahel/202701010002.aspx</id>
+    <title>台北101跨年煙火迎2027　五大章節點亮夜空</title>
+    <updated>2026-12-31T18:25:07.315754+00:00</updated>
+    <author>
+      <name>何秀玲</name>
+    </author>
+    <content type="html"><![CDATA[<p>（中央社記者 何秀玲 台北1日電）台北101跨年煙火以「一起點亮未來」為主題，規劃約6分鐘主秀，透過5大章節串聯音樂與煙火，迎接2027年。今年煙火經費維持新台幣3000萬元，由歌手A-Lin擔任音樂總顧問。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20270101%2F1355x900_wmky_0_C20270101000006.jpg&q=75"/>
+</p>
+<p align="center"><em>2027年到來瞬間，台北101也準時施放跨年煙火，繽紛火花照亮夜空，北市府前廣場人潮滿滿，大批民眾身穿雨衣、撐傘共賞，在雨中迎接新的一年。中央社記者鄭清元攝 116年1月1日</em>
+</p>
+<p>台北101日前舉行雙跨年系列活動記者會，董事長賈永婕表示，今年煙火著重音樂節奏與煙火設計的結合，不以施放發數作為宣傳重點。
+</p>
+<p>依台北101公布的安排，煙火主秀由「啟航未來」揭開序幕，接續「幸福在歌唱」、「愛越滾越大」、「島嶼心跳」，最後以「熱情不夜」收尾，透過不同章節呈現跨年主題。
+</p>
+<p>音樂部分，A-Lin演唱的「幸福在歌唱」及新歌「愛越滾越大」納入主秀，搭配煙火隨歌聲與節奏變化，串聯整場演出。
+</p>
+<p>除了跨年煙火，台北101跨年光雕展演至2027年1月1日，每晚6時起登場，邀集交通部觀光署、金車噶瑪蘭、酷澎、中華電信及台灣證券交易所等5個合作夥伴參與，透過不同主題的影像及光影變化，呈現建築外牆風貌。
+</p>
+<p>迎接新年，91樓戶外觀景台改裝後預計1月18日重新開幕，依台北101觀景台購票平台公告，一般門票將由新台幣600元調整為800元。（編輯：張良知）1160101
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20270101%2F1388x900_wmky_0_C20270101000003.jpg&q=75"/>
+</p>
+<p align="center"><em>迎接2027年到來，台北101在1日凌晨施放長達360秒、以「一起點亮未來」為主題的跨年煙火，台北市政府前市民廣場聚集大批民眾，不畏雨勢，共同欣賞璀璨煙火，迎接新的一年。中央社記者鄭清元攝 116年1月1日</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20270101%2F1350x900_wmky_0_C20270101000011.jpg&q=75"/>
+</p>
+<p align="center"><em>台北跨年晚會12月31日熱力開唱，在鐵肺天后A-Lin跨年前壓軸熱唱後，再由市長蔣萬安登場與民眾齊聲倒數，迎來眾所矚目的台北101跨年煙火秀。中央社記者張新偉攝 116年1月1日</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20270101%2F1392x900_wmky_0_C20270101000014.jpg&q=75"/>
+</p>
+<p align="center"><em>備受矚目的台北101跨年煙火秀1日凌晨在夜空中盛綻，金色火花沿著大樓層層綻放，與跨年晚會舞台燈光相互輝映，與民眾一同迎接2027年到來。中央社記者鄭清元攝 116年1月1日</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20270101%2F742x1200_wmky_0_C20270101000013.jpg&q=75"/>
+</p>
+<p align="center"><em>喜迎2027年，台北101跨年煙火秀1日凌晨零時盛大登場，主秀以「一起點亮未來」為主題，全長約6分鐘，絢爛煙火閃耀台北夜空，也讓現場觀眾驚呼聲連連。中央社記者張新偉攝 116年1月1日</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20270101%2F1258x900_wmky_0_C20270101000012.jpg&q=75"/>
+</p>
+<p align="center"><em>台北101跨年煙火1日凌晨零時璀璨登場，以「一起點亮未來」為主題，規劃約6分鐘主秀，分為5大篇章，與民眾一起熱情歡迎2027年到來。中央社記者張新偉攝 116年1月1日</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20270101%2F678x1200_wmky_0_C20270101000002.jpg&q=75"/>
+</p>
+<p align="center"><em>台北101跨年煙火以「一起點亮未來」為主題，規劃約6分鐘主秀，在1日新年到來同時，透過5大章節串聯音樂與煙火，與民眾一同璀璨迎接2027年。中央社記者張新偉攝 116年1月1日</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20270101%2F749x1200_wmky_0_C20270101000005.jpg&q=75"/>
+</p>
+<p align="center"><em>台北101跨年煙火以「一起點亮未來」為主題，規劃約6分鐘主秀，透過5大章節串聯音樂與煙火，迎接2027年，儘管天降細雨，絢爛煙火仍然閃耀台北夜空。中央社記者張新偉攝 116年1月1日</em>
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/ahel/202701010002.aspx"/>
+    <summary>台北101跨年煙火以「一起點亮未來」為主題，規劃約6分鐘主秀，透過5大章節串聯音樂與煙火，迎接2027年。今年煙火經費維持新台幣3000萬元，由歌手A-Lin擔任音樂總顧問。</summary>
+    <category term="賈永婕"/>
+    <category term="台北101觀景台"/>
+    <category term="台北101"/>
+    <category term="A-Lin"/>
+    <published>2027-01-01T00:09:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/ahel/202612310310.aspx</id>

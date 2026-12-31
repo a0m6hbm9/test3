@@ -106,6 +106,30 @@
 
 
 ---
+### Jambatan kayu siap dibaik pulih, bantu lancarkan aliran air
+
+*2026-12-31 04:18｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-82.jpg&q=75"></div>
+
+SIBU, 31 Dis: Kerja-kerja membaik pulih sebuah jambatan kayu di kawasan Bawang Assan telah siap dilaksanakan bagi menangani masalah struktur jambatan serta menambah baik sistem perparitan di kawasan berkenaan.
+
+Ahli Dewan Undangan Negeri (ADUN) Bawang Assan Kevin Lau Kor Jie berkata, kerja pembaikan tersebut dilaksanakan di bawah seliaan Jabatan Pengairan dan Saliran (JPS) Sibu susulan aduan penduduk setempat mengenai keadaan jambatan berkenaan.
+
+Menurutnya, beliau bersama pasukannya sebelum ini telah membawa jurutera JPS meninjau keadaan jambatan tersebut selepas menerima maklum balas daripada penduduk.
+
+“Jambatan berkenaan mengalami mendapan sejak sekian lama menyebabkan kedudukannya menjadi rendah dan mudah ditenggelami air.
+
+“Saya gembira melihat kerja-kerja pembaikan telah selesai dan kedudukan jambatan tersebut kini ditinggikan,” katanya kepada pemberita ketika ditemui pada Rabu.
+
+Lau berkata, pembaikan itu bukan sahaja menangani masalah struktur jambatan, malah membolehkan aliran air melalui parit tanah menjadi lebih lancar, sekali gus mengurangkan halangan aliran air dan menambah baik sistem perparitan setempat.
+
+Beliau turut merakamkan penghargaan kepada JPS Sibu atas kerjasama erat dan komitmen yang diberikan dalam menangani permasalahan dibangkitkan penduduk.
+
+Katanya, beliau bersama pasukannya akan terus mendengar maklum balas rakyat, mengambil tindakan susulan serta bekerjasama rapat dengan agensi kerajaan berkaitan bagi menambah baik persekitaran kehidupan masyarakat setempat.
+
+
+---
 ### Penyudah tumpul punca Kuching City gagal raih kemenangan
 
 *2026-12-30 23:15｜更新：2026-12-31 02:17｜Zai Fradaus*
@@ -141,30 +165,6 @@ Victor berkata, strategi menutup ruang di bahagian tengah berjaya mengekang gera
 Beliau turut memaklumkan pihaknya sedang meneliti kemungkinan membawa masuk pemain baharu, khususnya di bahagian serangan, dalam usaha mencapai sasaran menamatkan saingan liga dalam kelompok 10 terbaik.
 
 “Berdasarkan perlawanan tadi (malam tadi), penyudah sememangnya antara kelemahan kami, namun, saya menghargai komitmen pemain dalam mencipta ruang dan menjalankan tugasan masing-masing,” katanya. – TVS
-
-
----
-### Jambatan kayu siap dibaik pulih, bantu lancarkan aliran air
-
-*2026-12-31 04:18｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-82.jpg&q=75"></div>
-
-SIBU, 31 Dis: Kerja-kerja membaik pulih sebuah jambatan kayu di kawasan Bawang Assan telah siap dilaksanakan bagi menangani masalah struktur jambatan serta menambah baik sistem perparitan di kawasan berkenaan.
-
-Ahli Dewan Undangan Negeri (ADUN) Bawang Assan Kevin Lau Kor Jie berkata, kerja pembaikan tersebut dilaksanakan di bawah seliaan Jabatan Pengairan dan Saliran (JPS) Sibu susulan aduan penduduk setempat mengenai keadaan jambatan berkenaan.
-
-Menurutnya, beliau bersama pasukannya sebelum ini telah membawa jurutera JPS meninjau keadaan jambatan tersebut selepas menerima maklum balas daripada penduduk.
-
-“Jambatan berkenaan mengalami mendapan sejak sekian lama menyebabkan kedudukannya menjadi rendah dan mudah ditenggelami air.
-
-“Saya gembira melihat kerja-kerja pembaikan telah selesai dan kedudukan jambatan tersebut kini ditinggikan,” katanya kepada pemberita ketika ditemui pada Rabu.
-
-Lau berkata, pembaikan itu bukan sahaja menangani masalah struktur jambatan, malah membolehkan aliran air melalui parit tanah menjadi lebih lancar, sekali gus mengurangkan halangan aliran air dan menambah baik sistem perparitan setempat.
-
-Beliau turut merakamkan penghargaan kepada JPS Sibu atas kerjasama erat dan komitmen yang diberikan dalam menangani permasalahan dibangkitkan penduduk.
-
-Katanya, beliau bersama pasukannya akan terus mendengar maklum balas rakyat, mengambil tindakan susulan serta bekerjasama rapat dengan agensi kerajaan berkaitan bagi menambah baik persekitaran kehidupan masyarakat setempat.
 
 
 ---

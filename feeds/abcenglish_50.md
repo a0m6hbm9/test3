@@ -1,3 +1,33 @@
+### Murder file of Melbourne gangland figure released
+
+*2026-12-31 18:18｜Tim Callanan*
+
+Michele Scriva was a key figure in the early days of Melbourne's mafia, but the murder that saw him sentenced to death had no links to the criminal underworld.
+
+標籤：History
+
+
+---
+### Childhood dementia among conditions causing kids to lose skills they once had
+
+*2026-12-31 18:07｜Alexandra Alvaro*
+
+Hux's parents Liska and Kel Bendon soon learned their son was experiencing what is known as developmental regression, estimated to affect at least one child a day in Australia.
+
+標籤：Children's Health、Autism Spectrum Disorder、Alzheimer's and Dementia
+
+
+---
+### Four tips to win a pay rise this year — including using AI to help you
+
+*2026-12-31 18:00｜Jessica Irvine*
+
+Whether it's AI bots coming to steal your job or the growing queue of jobless Australians, employees have more than a few reasons to feel a bit nervous entering into pay negotiations this year.
+
+標籤：Personal Finance、Cost of Living、New Year
+
+
+---
 ### Tony Popovic named coach of South Korean team after Socceroos exit
 
 *2026-12-31 16:43*
@@ -215,33 +245,3 @@ New information about Jeffrey Epstein's abuse of young women at his ranch in New
 An interaction between star quick Nathan Smith and opener Devon Conway on day five of the Boxing Day Test has exploded on social media.
 
 標籤：Cricket、Sport
-
-
----
-### Injured Aussie pair 'touch and go' to face Black Caps in series finale
-
-*2026-12-31 02:20*
-
-Australia may make two changes for the fourth and final Test against New Zealand, with Mitchell Starc and Matt Renshaw needing to prove their fitness if they are to return.
-
-標籤：Cricket、Sport
-
-
----
-### Uber driver charged with sexually assaulting customer
-
-*2026-12-31 01:54｜Madeleine Rojahn and Caitlin Maloney*
-
-Police say the woman alleged she was using a rideshare service when the driver took her to a remote location and assaulted her.
-
-標籤：Courts
-
-
----
-### Woolworths reveals $1 billion cost of cyber attack
-
-*2026-12-31 01:39｜Scout Wallen*
-
-In a statement to the ASX, Woolworths puts the cost of the early December cyber attack on the retailer at $1 billion.
-
-標籤：Cyber Crime、Cyber Security、Supermarkets、Company News、Retail Industry

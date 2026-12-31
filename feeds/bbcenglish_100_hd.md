@@ -1,6 +1,6 @@
 ### At least 31 dead and dozens missing after avalanche buries Kashmir village
 
-*2026-12-31 13:29*
+*2026-12-31 17:53*
 
 Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.
 
@@ -64,7 +64,7 @@ A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the
 ---
 ### Teen dies and eight in hospital after Dudley car and bus crash
 
-*2026-12-31 17:18*
+*2026-12-31 18:24*
 
 The 17-year-old driver died, while another teenager and five bus passengers were seriously injured.
 
@@ -88,7 +88,7 @@ The critically endangered species has been spotted after being released in Somer
 ---
 ### Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list
 
-*2026-12-30 23:56*
+*2026-12-31 18:12*
 
 Also being recognised are Winter Olympians, comedian Sarah Millican, musician Goldie and footballer Fara Williams.
 
@@ -190,7 +190,7 @@ The vehicle had been travelling to Georgia for new year's celebrations before it
 
 
 ---
-### Real Madrid agree to sign Gabriel on three-year deal
+### Real Madrid agree to sign Gabriel, 16, on three-year deal
 
 *2026-12-31 16:28*
 

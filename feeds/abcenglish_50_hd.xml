@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-31T16:43:02+00:00</updated>
+  <updated>2026-12-31T18:18:36+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,52 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/vic-capital-file-released-michele-scriva/107527032</id>
+    <title>Murder file of Melbourne gangland figure released</title>
+    <updated>2026-12-31T18:18:36+00:00</updated>
+    <author>
+      <name>Tim Callanan</name>
+    </author>
+    <content type="html"><![CDATA[<p>Michele Scriva was a key figure in the early days of Melbourne's mafia, but the murder that saw him sentenced to death had no links to the criminal underworld.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/vic-capital-file-released-michele-scriva/107527032"/>
+    <summary>Michele Scriva was a key figure in the early days of Melbourne's mafia, but the murder that saw him sentenced to death had no links to the criminal underworld.</summary>
+    <category term="History"/>
+    <published>2026-12-31T18:18:36+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/childhood-dementia-among-conditions-causing-kids-to-lose-skills/107545052</id>
+    <title>Childhood dementia among conditions causing kids to lose skills they once had</title>
+    <updated>2026-12-31T18:07:26+00:00</updated>
+    <author>
+      <name>Alexandra Alvaro</name>
+    </author>
+    <content type="html"><![CDATA[<p>Hux's parents Liska and Kel Bendon soon learned their son was experiencing what is known as developmental regression, estimated to affect at least one child a day in Australia.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/childhood-dementia-among-conditions-causing-kids-to-lose-skills/107545052"/>
+    <summary>Hux's parents Liska and Kel Bendon soon learned their son was experiencing what is known as developmental regression, estimated to affect at least one child a day in Australia.</summary>
+    <category term="Children's Health"/>
+    <category term="Autism Spectrum Disorder"/>
+    <category term="Alzheimer's and Dementia"/>
+    <published>2026-12-31T18:07:26+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/how-to-get-a-pay-rise-in-2027/107531476</id>
+    <title>Four tips to win a pay rise this year — including using AI to help you</title>
+    <updated>2026-12-31T18:00:00+00:00</updated>
+    <author>
+      <name>Jessica Irvine</name>
+    </author>
+    <content type="html"><![CDATA[<p>Whether it's AI bots coming to steal your job or the growing queue of jobless Australians, employees have more than a few reasons to feel a bit nervous entering into pay negotiations this year.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/how-to-get-a-pay-rise-in-2027/107531476"/>
+    <summary>Whether it's AI bots coming to steal your job or the growing queue of jobless Australians, employees have more than a few reasons to feel a bit nervous entering into pay negotiations this year.</summary>
+    <category term="Personal Finance"/>
+    <category term="Cost of Living"/>
+    <category term="New Year"/>
+    <published>2026-12-31T18:00:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/tony-popovic-south-korea/107548838</id>
     <title>Tony Popovic named coach of South Korean team after Socceroos exit</title>
@@ -315,49 +361,5 @@
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-31T02:31:01+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/australia-new-zealand-black-caps-scg-test-starc-renshaw/107547478</id>
-    <title>Injured Aussie pair 'touch and go' to face Black Caps in series finale</title>
-    <updated>2026-12-31T02:20:23+00:00</updated>
-    <content type="html"><![CDATA[<p>Australia may make two changes for the fourth and final Test against New Zealand, with Mitchell Starc and Matt Renshaw needing to prove their fitness if they are to return.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/australia-new-zealand-black-caps-scg-test-starc-renshaw/107547478"/>
-    <summary>Australia may make two changes for the fourth and final Test against New Zealand, with Mitchell Starc and Matt Renshaw needing to prove their fitness if they are to return.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-31T02:20:23+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/rideshare-driver-court-sexual-assault-canberra/107547168</id>
-    <title>Uber driver charged with sexually assaulting customer</title>
-    <updated>2026-12-31T01:54:10+00:00</updated>
-    <author>
-      <name>Madeleine Rojahn and Caitlin Maloney</name>
-    </author>
-    <content type="html"><![CDATA[<p>Police say the woman alleged she was using a rideshare service when the driver took her to a remote location and assaulted her.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/rideshare-driver-court-sexual-assault-canberra/107547168"/>
-    <summary>Police say the woman alleged she was using a rideshare service when the driver took her to a remote location and assaulted her.</summary>
-    <category term="Courts"/>
-    <published>2026-12-31T01:54:10+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/impact-woolworths-cyber-attack-1-billion-dollars/107547270</id>
-    <title>Woolworths reveals $1 billion cost of cyber attack</title>
-    <updated>2026-12-31T01:39:03+00:00</updated>
-    <author>
-      <name>Scout Wallen</name>
-    </author>
-    <content type="html"><![CDATA[<p>In a statement to the ASX, Woolworths puts the cost of the early December cyber attack on the retailer at $1 billion.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/impact-woolworths-cyber-attack-1-billion-dollars/107547270"/>
-    <summary>In a statement to the ASX, Woolworths puts the cost of the early December cyber attack on the retailer at $1 billion.</summary>
-    <category term="Cyber Crime"/>
-    <category term="Cyber Security"/>
-    <category term="Supermarkets"/>
-    <category term="Company News"/>
-    <category term="Retail Industry"/>
-    <published>2026-12-31T01:39:03+00:00</published>
   </entry>
 </feed>
