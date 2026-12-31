@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-31T00:49:08+00:00</updated>
+  <updated>2026-12-31T01:25:34+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,21 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/nt-2026-promise-tracker-what-was-delivered-and-delayed/107528252</id>
+    <title>NT projects that were delivered and delayed in 2026</title>
+    <updated>2026-12-31T01:25:34+00:00</updated>
+    <author>
+      <name>Olivana Lathouris</name>
+    </author>
+    <content type="html"><![CDATA[<p>The NT often has the reputation for taking its time to deliver on what its residents are asking for. So with another year having come and gone, the ABC takes a look at which of the big-ticket items for 2026 were delivered, and which were delayed.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/nt-2026-promise-tracker-what-was-delivered-and-delayed/107528252"/>
+    <summary>The NT often has the reputation for taking its time to deliver on what its residents are asking for. So with another year having come and gone, the ABC takes a look at which of the big-ticket items for 2026 were delivered, and which were delayed.</summary>
+    <category term="State and Territory Government"/>
+    <category term="State and Territory Elections"/>
+    <published>2026-12-31T01:25:34+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-31/nt-katherine-crime-spree-stolen-vehicles/107544994</id>
     <title>Youths post video on social media of allegedly stolen car being rolled</title>
@@ -349,17 +364,5 @@
     <category term="Movies"/>
     <category term="Television"/>
     <published>2026-12-30T19:31:27+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/pat-cummins-confident-in-australia-after-boxing-day-test/107546310</id>
-    <title>Captain Cummins says MCG Test ended with best two days of the series</title>
-    <updated>2026-12-30T19:21:04+00:00</updated>
-    <content type="html"><![CDATA[<p>Australia may have been saved by the rain in Melbourne, but captain Pat Cummins believes his side has momentum going into next week's final Test in Sydney.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/pat-cummins-confident-in-australia-after-boxing-day-test/107546310"/>
-    <summary>Australia may have been saved by the rain in Melbourne, but captain Pat Cummins believes his side has momentum going into next week's final Test in Sydney.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-30T19:21:04+00:00</published>
   </entry>
 </feed>

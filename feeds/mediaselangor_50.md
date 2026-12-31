@@ -1,3 +1,57 @@
+### 公寓弃婴疑从高楼抛下 警捕生母及另一女助查
+
+*2026-12-31 01:39｜雪兰莪媒体团队*
+
+雪兰莪蒲种乌达玛公寓惊现垃圾袋弃婴，遗体疑遭从高楼抛下；警方逮捕女婴生母及另一名女子，并援引谋杀条文调查。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/12/7ea580ed47712b10ffb59036a01616f6.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>公寓弃婴疑从高楼抛下 警捕生母及另一女助查</em></p>
+
+（吉隆坡31日讯）雪兰莪州蒲种乌达玛一座公寓昨日发生弃婴案，一名仍连着脐带的女婴被发现装在绿色垃圾袋内。警方已逮捕两名女子，包括女婴生母，以协助调查。
+
+梳邦再也警区主任旺阿兹兰助理总监指出，警方于昨日上午11时07分接获公众来电投报此案。
+
+他表示，警方在公寓范围内展开调查时，发现一具仍连着脐带的女婴遗体，遗体被装在一个绿色垃圾袋内。
+
+他昨日在文告中说，经在现场展开初步调查后，警方相信女婴遗体是从该公寓其中一个住宅单位被抛下。
+
+他续说，警方已逮捕两名年龄分别为26岁及27岁的女子，包括女婴母亲助查。两人皆居住在该公寓8楼。
+
+旺阿兹兰指出，警方也在现场发现数件与案件有关的物品。女婴遗体已被送往沙登医院进行验尸。
+
+目前，警方援引刑事法典第302条文（谋杀）调查此案。
+
+標籤：女婴、梳邦再也警区主任
+
+
+---
+### 警方再捕2人包括网红 金店诈骗案41人被捕
+
+*2026-12-31 01:27｜雪兰莪媒体团队*
+
+警方本周二再逮捕2名人士，包括一名网红，以协助调查连锁金店投资诈骗案，被捕人数增至41人，并扣押车辆及冻结资产。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F11483084c58c75478c8d168f691c40e1.jpg&q=75"></div><p align="center"><em>警方再捕2人包括网红 金店诈骗案41人被捕</em></p>
+
+（莎阿南31日讯）警方本周二再逮捕2名人士，包括一名网红，以协助调查一家连锁金店的投资诈骗案，被捕人数增至41人。
+
+武吉阿曼全国警察总长秘书处反洗黑钱罪案调查组（AMLA）主任拿督 法兹利山 指出，警方在吉兰丹哥打峇鲁一处住宅展开突击行动，逮捕其中一名男网红嫌犯。
+
+据《大都会日报》报道，他昨日受询时表示，有关嫌犯已在吉隆坡获得法庭批准延扣4天。
+
+“被捕者包括一名活跃于社交媒体的本地男子，以及一名在涉案公司担任管理层职位的本地女子。”他说。
+
+他补充，警方也在上述突击行动中扣押一辆运动型多用途休旅车（SUV）、一辆多用途休旅车（MPV）及4辆摩托车。
+
+另一方面，据报道，吉兰丹州总警长拿督莫哈末尤索夫日前提及，警方分别在哥打峇鲁及话望生逮捕2名年龄皆为30余岁的男女金店经理。
+
+警方是在接获12宗涉及上述黄金投资计划的投报后展开逮捕行动。与此同时，警方也起获超过311克黄金，包括32枚金币（第纳尔）及36块金条，总值16万5000令吉。
+
+此外，警方也冻结位于巴生谷以外地区的3块土地及一栋独立洋房，估计总值65万令吉。
+
+標籤：黄金投资、AMLA、被捕
+
+
+---
 ### 巫统遵元首谕令 1月9日特大敲定党立场
 
 *2026-12-31 01:17｜雪兰莪媒体团队*
@@ -68,9 +122,9 @@
 
 *2026-12-31 00:00｜Naeem Raffi*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/df409327ab5c4995cf56025e2f2cc8ae.png?w=800&ssl=1&quality=75"></div><p align="center"><em>回顾2026年发展历程 雪州养猪业政策逐步调整</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fdf409327ab5c4995cf56025e2f2cc8ae.png&q=75"></div><p align="center"><em>回顾2026年发展历程 雪州养猪业政策逐步调整</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/db0664824b743861962af8b58eab3098.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fdb0664824b743861962af8b58eab3098.webp&q=75"></div>
 
 （莎阿南31日讯）雪兰莪州养猪业课题在2026年经历数次政策转变，以解决持续超过10年的环境污染问题，尤其是在瓜拉冷岳丹绒士拔一带的污染情况。
 
@@ -116,7 +170,7 @@
 
 在作出有关决定前，雪州约70%的猪肉需求依赖州外供应。随着新政策落实，州内所有猪肉供应将必须从雪州以外地区引进。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/6bb7d806996c3d82eb16593cdf1d7d36.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F6bb7d806996c3d82eb16593cdf1d7d36.jpg&q=75"></div>
 
 4月28日 - 依兹汉在雪州议会会议上指出，州政府允许从砂拉越运入活猪，但必须遵守严格条件。
 
@@ -164,7 +218,7 @@
 
 *2026-12-30 11:46｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/5e4a2946e490c15d57a160582734aa0e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>网络攻击导致机票遭擅自签发 旅游代理恐损失数百万令吉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F5e4a2946e490c15d57a160582734aa0e.jpg&q=75"></div><p align="center"><em>网络攻击导致机票遭擅自签发 旅游代理恐损失数百万令吉</em></p>
 
 （吉隆坡30日讯）国内旅游及机票代理业者疑遭网络攻击，导致机票在未经授权的情况下被签发，并涉及欺诈交易及票务系统遭入侵，业者恐因此蒙受高达数百万令吉的损失。
 
@@ -196,7 +250,7 @@
 
 *2026-12-30 11:32｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/d665fcab138b028cbd5115122f1a9878.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>明年起收紧行动电源规定 马航：超100瓦时禁带上机</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd665fcab138b028cbd5115122f1a9878.jpg&q=75"></div><p align="center"><em>明年起收紧行动电源规定 马航：超100瓦时禁带上机</em></p>
 
 （莎阿南30日讯）马航（MAS ） 自2027年1月1日起，将实施修订后的行动电源携带、存放及使用规定，其中容量超过100瓦时的行动电源（Power Bank），一律禁止携带上机。
 
@@ -224,7 +278,7 @@
 
 *2026-12-30 11:16｜马新社*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/a1cf597581b6354cf670094cdf76de52.png?w=800&ssl=1&quality=70"></div><p align="center"><em>I LITE U 2.0周六武吉免登引爆 周边道路下午5时至午夜暂封</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fa1cf597581b6354cf670094cdf76de52.png&q=75"></div><p align="center"><em>I LITE U 2.0周六武吉免登引爆 周边道路下午5时至午夜暂封</em></p>
 
 （吉隆坡30日讯）配合于本周六晚上7时30分在吉隆坡柏威年广场前举行的第二届“I LITE U 2.0”新年大游行，武吉免登周边主要道路及出入口当天下午5时至午夜12时实施临时封路及交通管制。
 
@@ -260,7 +314,7 @@
 
 *2026-12-30 11:08｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/575a55789ef408e7c499bd67888d522b.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>学校假期最后一天 民众涌雪州国民登记局办事</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F575a55789ef408e7c499bd67888d522b.webp&q=75"></div><p align="center"><em>学校假期最后一天 民众涌雪州国民登记局办事</em></p>
 
 （莎阿南30日讯）适逢学校假期最后一天，大批民众趁机前往雪兰莪州国民登记局（JPN）办理各项事务，导致现场出现人潮拥挤的情况。
 
@@ -286,7 +340,7 @@
 
 *2026-12-30 10:56｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/c094f0025e06329ede6e445fed33c6cc.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>各类汽柴油价格维持不变 RON95无津贴汽油每公升3令吉37仙</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Fc094f0025e06329ede6e445fed33c6cc.webp&q=75"></div><p align="center"><em>各类汽柴油价格维持不变 RON95无津贴汽油每公升3令吉37仙</em></p>
 
 （莎阿南30日讯）财政部公布最新一周燃油零售价格，无津贴RON95汽油、RON97汽油及无津贴柴油价格全面维持不变，津贴汽柴油价格也保持不变。
 
@@ -306,9 +360,9 @@
 
 *2026-12-30 10:30｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/2d9d92727f74a9e0a5ece0723a4b3138.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>孩子可否6岁读一年级 教职工会：应考量独立能力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F2d9d92727f74a9e0a5ece0723a4b3138.jpg&q=75"></div><p align="center"><em>孩子可否6岁读一年级 教职工会：应考量独立能力</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/c58afb775b083dd25a6ce109fe518a5e.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fc58afb775b083dd25a6ce109fe518a5e.jpg&q=75"></div>
 
 （吉隆坡30日讯）究竟是否要让孩子 6岁就读一年级 ？全国教学专业职工会建议，家长在下决定前，应将孩子能否独立应对及适应学校环境的能力，列为主要考量之一。
 
@@ -344,7 +398,7 @@
 
 *2026-12-30 10:03｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/05/b84ac9e88e1b8287d084528e18fd379f.png?w=800&ssl=1&quality=75"></div><p align="center"><em>PLUS斥资逾5000万令吉 提升109地点厕所设施</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F05%2Fb84ac9e88e1b8287d084528e18fd379f.png&q=75"></div><p align="center"><em>PLUS斥资逾5000万令吉 提升109地点厕所设施</em></p>
 
 （吉隆坡30日讯）南北大道大道公司（PLUS）自2023年以来，斥资超过5000万令吉，提升旗下大道沿线109个地点的公共厕所设施，以改善每日约200万名大道使用者的如厕体验。
 
@@ -378,7 +432,7 @@
 
 *2026-12-30 09:41｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/10d25e516860d9ef1cdd0929e4778f72.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>闯路障逃逸遭警追29公里 2男子落网包括1外籍人士</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F10d25e516860d9ef1cdd0929e4778f72.webp&q=75"></div><p align="center"><em>闯路障逃逸遭警追29公里 2男子落网包括1外籍人士</em></p>
 
 （莎阿南30日讯）两名男子包括一名外籍人士，昨日在雪兰莪州适耕庄附近企图逃避警方路障检查，结果遭警方追逐约29公里，最终双双落网。
 
@@ -404,7 +458,7 @@
 
 *2026-12-30 09:16｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/86f3a00d000f4367ffd4a9f76be6cb36.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪邦市会率队取缔非法小贩 开3罚单充公物品</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F86f3a00d000f4367ffd4a9f76be6cb36.jpg&q=75"></div><p align="center"><em>雪邦市会率队取缔非法小贩 开3罚单充公物品</em></p>
 
 （赛城30日讯）雪邦市议会（MPSepang）执法组日前在赛城APEC大道数据中心一带，取缔非法小贩，共开出3张罚单通知书和展开充公行动，遏制小贩违规营业。
 
@@ -426,7 +480,7 @@
 
 *2026-12-30 08:56｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0285e1cf2d5b0728ff5e19e0bf9f283e.png?w=800&ssl=1&quality=75"></div><p align="center"><em>雷雨来袭 雪州与3州料迎有雨至7pm</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F0285e1cf2d5b0728ff5e19e0bf9f283e.png&q=75"></div><p align="center"><em>雷雨来袭 雪州与3州料迎有雨至7pm</em></p>
 
 （莎阿南30日讯）雷雨来袭！雪兰莪与3个州属预计将迎来雷雨天气，直至今日晚上7时。
 
@@ -446,7 +500,7 @@
 
 *2026-12-30 08:53｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/fd4518161acf7fd38690d2ee09ebb995.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>轿车失控坠2米深沟渠 72岁退休公务员毙命</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2Ffd4518161acf7fd38690d2ee09ebb995.jpg&q=75"></div><p align="center"><em>轿车失控坠2米深沟渠 72岁退休公务员毙命</em></p>
 
 （日底30日讯）一名72岁退休公务员今日驾驶轿车时，疑失控冲入深约2米的灌溉沟渠，不幸毙命。
 
@@ -468,11 +522,11 @@
 
 *2026-12-30 08:41｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/b2422b8f0361678d5dd99ed6bc27c938.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>希腊元旦起禁15岁以下童用社媒 违例平台可罚全球营收6%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fb2422b8f0361678d5dd99ed6bc27c938.jpg&q=75"></div><p align="center"><em>希腊元旦起禁15岁以下童用社媒 违例平台可罚全球营收6%</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/0fdbf5840b25edc938a1165f963c78f1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F0fdbf5840b25edc938a1165f963c78f1.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/4ee25129f0d3ea075b38f720a60d569b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F4ee25129f0d3ea075b38f720a60d569b.jpg&q=75"></div>
 
 （雅典30日讯）希腊将从2027年1月1日起，禁止15岁以下儿童拥有社交媒体账号，成为欧盟首个在全国范围内实施 儿童社交媒体禁令 的国家。
 
@@ -510,7 +564,7 @@
 
 *2026-12-30 08:28｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/aa5c6e7e7bfc9f357dbab7bddb75f590.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>男扮女装潜入民宅干案 加影警捕4男侦破两宗案件</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Faa5c6e7e7bfc9f357dbab7bddb75f590.webp&q=75"></div><p align="center"><em>男扮女装潜入民宅干案 加影警捕4男侦破两宗案件</em></p>
 
 （吉隆坡30日讯）一名41岁本地男子涉嫌男扮女装，潜入加影一间民宅破门行窃，最终落入警网。他也是警方在加影侦办两宗不同刑事案件中，逮捕的4名男子之一。
 
@@ -548,7 +602,7 @@
 
 *2026-12-30 08:15｜马新社*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/1a1eb945a28ef66aea51f87a2083e3ab.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>大潮叠加强降雨引发数州水灾 NADMA：柔佛防范第二波水灾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F1a1eb945a28ef66aea51f87a2083e3ab.jpg&q=75"></div><p align="center"><em>大潮叠加强降雨引发数州水灾 NADMA：柔佛防范第二波水灾</em></p>
 
 （丰盛港30日讯）国家灾难管理机构（NADMA）总监拿督米奥依斯迈指出，最近数个州属发生水灾，主要是大潮及较强降雨量叠加所致。
 
@@ -576,7 +630,7 @@
 
 *2026-12-30 08:06｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/420d949456963ebc4cf0cad59000cc21.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>疑持镰刀虐狗致死 男子向加影警方自首</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F420d949456963ebc4cf0cad59000cc21.webp&q=75"></div><p align="center"><em>疑持镰刀虐狗致死 男子向加影警方自首</em></p>
 
 （莎阿南30日讯）一名男子涉嫌在加影斯里布特拉镇（Bandar Seri Putra）一座公寓内，使用镰刀虐待一只狗，昨日前往加影警区总部自首。
 
@@ -598,47 +652,11 @@
 
 
 ---
-### 雪州平台注册人数破4万 助中小企业腾飞
-
-*2026-12-30 07:57｜Norrasyidah Arshad*
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/de208b906aa2d14a0d94892e8cb9b01a.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州平台注册人数破4万 助中小企业腾飞</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/5886463a30af2a5b41e66a547364537b.jpg?w=800&ssl=1&quality=75"></div>
-
-（莎阿南30日讯）截至目前，雪兰莪平台（PLATS）已吸引14万6873名中小型企业（PKS）注册，逐步接近第二雪州计划（RS-2）所设下的“扶持15万名创业者”目标。
-
-雪州大臣机构（MBI）助理总经理兼PLATS项目主任哈兹娃妮指出，这项成果令人鼓舞，也反映创业者积极响应雪州政府为强化创业生态系统，所推出的各项措施。
-
-她表示，今年共落实168项计划，吸引来自不同领域的3376名企业参与，并创下超过200万令吉的销售额。
-
-“随着注册创业者人数突破14万6000人，雪州平台将持续通过数码化、培训、融资，以及开拓国内外市场等方式，为初创企业创造更多机会。”
-
-她接受《雪兰莪媒体》访问时说，各项培训计划的参与者满意度达84.8%，涵盖 “雪州平台”企业发展培训数码计划（U-PLATS Digital）、拓展计划（U-PLATS Expand）、清真计划（U-PLATS Halal）和特别贷款计划（U-PLATS Biaya）等。
-
-哈兹娃妮表示，拓展市场的努力也取得成果，今年共有9名创业者进军国际市场，成功创造超过1000万令吉的出口销售额。
-
-此外，MBI也通过雪州平台销售设备（POSPLATS），向200名参与者免费提供设备，以便他们处理业务，包括记录销售交易。
-
-“通过POS PLATS计划，所有参与者累计创下1470万令吉的销售额。”
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/160db6e4127f0e458fcc41804a878176.png?w=800&ssl=1&quality=75"></div>
-
-她续说，上述各项措施得以成功落实，也有赖于多个单位的合作，包括雪州经济策划单位、教育及经济委员会、雪州旅游局、地方政府及相关机构。
-
-PLATS于2020年斋戒月期间首次推出，旨在完善雪州数码化议程的生态系统，随后PLATS 2.0于2021年推出，协助商家全天候创造收入。
-
-该平台之后于2022年4月，在雪州发展有限公司（PNSB） 及雪州数码伙伴（RDS） 的合作下，迈入3.0阶段。
-
-標籤：雪州平台、中小型企业、MBI
-
-
----
 ### 政府开拓经济机会提高家庭收入 赛夫丁：提供乡区青年技能培训
 
 *2026-12-30 07:42｜马新社*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/075922ce2fefad5ff5a6795dc5236008.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>政府开拓经济机会提高家庭收入 赛夫丁：提供乡区青年技能培训</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F075922ce2fefad5ff5a6795dc5236008.jpg&q=75"></div><p align="center"><em>政府开拓经济机会提高家庭收入 赛夫丁：提供乡区青年技能培训</em></p>
 
 （布城30日讯）乡村及区域发展部长拿督斯里赛夫丁纳苏申指出，昌明政府在推动国家乡区发展议程中，持续着重于开拓经济机会、扶持本地企业家及提高家庭收入。
 
@@ -710,57 +728,39 @@ PLATS于2020年斋戒月期间首次推出，旨在完善雪州数码化议程�
 
 
 ---
-### 120公斤男子昏迷卧房 消拯员合力抬送医院
+### 雪州平台注册人数破4万 助中小企业腾飞
 
-*2026-12-30 06:07｜雪兰莪媒体团队*
+*2026-12-30 07:57｜Norrasyidah Arshad*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2290a05e5ac8b89c2e1a43d5f88d6daa.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>120公斤男子昏迷卧房 消拯员合力抬送医院</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fde208b906aa2d14a0d94892e8cb9b01a.jpg&q=75"></div><p align="center"><em>雪州平台注册人数破4万 助中小企业腾飞</em></p>
 
-（槟城30日讯）一名体重约120公斤的32岁肥胖男子，昨日昏迷在住家卧房内，槟州消拯局派出5名消拯员到场协助，将男子抬上救护车送院治疗。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F5886463a30af2a5b41e66a547364537b.jpg&q=75"></div>
 
-槟城消防及拯救局行动副局长约翰沙贡今日发文告指出，当局于昨日凌晨12时51分接获卫生部求助电话，要求协助搬抬一名失去意识的男子。
+（莎阿南30日讯）截至目前，雪兰莪平台（PLATS）已吸引14万6873名中小型企业（PKS）注册，逐步接近第二雪州计划（RS-2）所设下的“扶持15万名创业者”目标。
 
-他说，该名男子在牛汝莪敦沙顿花园（Taman Tun Sardon）的住家卧房内昏迷，体重估计约120公斤。
+雪州大臣机构（MBI）助理总经理兼PLATS项目主任哈兹娃妮指出，这项成果令人鼓舞，也反映创业者积极响应雪州政府为强化创业生态系统，所推出的各项措施。
 
-他指出，来自霹雳路消拯局的5名消拯员随即展开援助行动，并在现场圣约翰救伤队人员的协助下，将男子安全搬抬送医。
+她表示，今年共落实168项计划，吸引来自不同领域的3376名企业参与，并创下超过200万令吉的销售额。
 
-男子随后由私人救护车送往槟城中央医院接受治疗。
+“随着注册创业者人数突破14万6000人，雪州平台将持续通过数码化、培训、融资，以及开拓国内外市场等方式，为初创企业创造更多机会。”
 
-標籤：肥胖、昏迷、槟城消拯局
+她接受《雪兰莪媒体》访问时说，各项培训计划的参与者满意度达84.8%，涵盖 “雪州平台”企业发展培训数码计划（U-PLATS Digital）、拓展计划（U-PLATS Expand）、清真计划（U-PLATS Halal）和特别贷款计划（U-PLATS Biaya）等。
 
+哈兹娃妮表示，拓展市场的努力也取得成果，今年共有9名创业者进军国际市场，成功创造超过1000万令吉的出口销售额。
 
----
-### 抢BTS演唱会门票反被骗！ 227印尼粉丝被骗75万令吉
+此外，MBI也通过雪州平台销售设备（POSPLATS），向200名参与者免费提供设备，以便他们处理业务，包括记录销售交易。
 
-*2026-12-30 05:58｜雪兰莪媒体团队*
+“通过POS PLATS计划，所有参与者累计创下1470万令吉的销售额。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/419a2216b06e30f15b0426181cb5489a.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>抢BTS演唱会门票反被骗！ 227印尼粉丝被骗75万令吉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F160db6e4127f0e458fcc41804a878176.png&q=75"></div>
 
-（雅加达30日讯）印尼警方逮捕6名涉嫌利用韩国人气男团防弹少年团（BTS）演唱会门票诈骗的嫌犯，案件涉及227名受害者，损失总额高达33亿3000万印尼盾（约75万令吉）。
+她续说，上述各项措施得以成功落实，也有赖于多个单位的合作，包括雪州经济策划单位、教育及经济委员会、雪州旅游局、地方政府及相关机构。
 
-雅加达大都会警察公共关系主任布迪赫曼托指出，截至周二（29日），警方共接获29宗相关投报，涉及演唱会门票销售及代购服务诈骗活动。
+PLATS于2020年斋戒月期间首次推出，旨在完善雪州数码化议程的生态系统，随后PLATS 2.0于2021年推出，协助商家全天候创造收入。
 
-他说，调查人员目前仍在审查接获的投报，包括向报案人、证人及相关人士录取口供。
+该平台之后于2022年4月，在雪州发展有限公司（PNSB） 及雪州数码伙伴（RDS） 的合作下，迈入3.0阶段。
 
-“我们也持续追查与此案有关的资金流向。”
-
-他通过印尼警方官方新闻网站Tribratanews发表声明时指出，警方正追查涉及诈骗活动的资产及金融交易，以期为受害者追回部分或全部损失。
-
-警方也起获数台电子设备及手提包，相信有关物品是嫌犯利用诈骗所得购买。
-
-调查方向也包括嫌犯是否将诈骗所得以现金形式收藏，或存放在银行户头。
-
-目前，6名嫌犯均在印尼刑事法典下，因涉嫌诈骗及失信罪接受调查。
-
-另一方面，布迪表示，警方已设立24小时投诉中心，方便受害者报案。
-
-他呼吁受害者主动挺身而出，并提供相关证据，包括交易记录、聊天记录、门票销售宣传截图，以及事件发生经过等资料，以协助警方调查。
-
-由7名成员组成的韩国男团BTS，原定配合“Arirang”世界巡回演唱会，于12月26日、27日及29日在雅加达朋卡诺体育场（Gelora Bung Karno）举行演唱会。
-
-有关演唱会门票早前已全部售罄，也是BTS自2017年以来再次赴印尼开唱。
-
-標籤：印尼警方、BTS、演唱会、诈骗
+標籤：雪州平台、中小型企业、MBI
 
 
 ---

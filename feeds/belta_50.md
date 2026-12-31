@@ -1856,48 +1856,6 @@ Wednesday, 30 December 2026
 
 
 ---
-### 卢卡申科：为了孩子，我们什么都不吝惜
-
-*2026-12-30 11:19*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1798619377_50690_big.jpg&q=75"></div>
-
-白通社明斯克区12月30日电 白通社报道。白俄罗斯为了孩子，特别是那些需要医疗救助的孩子，什么都不吝惜。白俄罗斯总统亚历山大·卢卡申科在与儿童肿瘤、血液和免疫学科学实践中心集体交流时作出上述表示。
-
-国家元首表示：“为了孩子，我们什么都不吝惜。希望不仅是你们，我们所有人都关心所有孩子。对我来说，没有‘别人家的孩子’，对你们也是如此。但父母也要在家里稍微动起来，关注健康。”
-
-谈到该中心最近投入使用的新楼，亚历山大·卢卡申科向医务人员祝贺这座“殿堂”，那里将治疗最重的患者，给他们生的机会。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F2163_result.jpg&q=75"></div>
-
-总统表示：“感谢你们学会了世界上任何地方都不做的操作。这是最伟大的。如果我们会做什么并能教给别人，这非常宝贵。我们有时不收这笔钱，因为能收什么呢……我们是在给孩子治病。但这非常昂贵。在‘天堂花园’（白通社注：欧盟前外交负责人何塞普·博雷利曾将欧盟比作‘天堂花园’，将世界大部分地区比作‘丛林’）旁边，我们这里手术和治疗可能要花50万，甚至100万。我们非常‘富有’，所以我们一起用预算给自己的孩子治病。因为没有人免费治疗（白通社注：指医疗救助费用），尤其是在你们这里，这些都是昂贵的事情。”
-
-亚历山大·卢卡申科还指出，正是在医学等领域，真正的实践型科学家有施展空间，他们的研发成果随后不仅在白俄罗斯、而且在国外都有需求。他表示：“感谢你们向前推进，推动科学发展。这是最宝贵的。我认为科学家应当在这里，他们从那里（白通社注：从实践）汲取知识，在此基础上写论文、作出结论和判断，不仅在我国、而且在全世界都能为所有人所用。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F2694_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK0993_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F1111111111111%2FST1_2969_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F1339-4_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F1111111111111%2FGOR_7686-kopija_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F1111111111111%2FST1_3831_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F1538_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_9976_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_8306_result.jpg&q=75"></div>
-
-总统祝贺所有人新年快乐，最重要的是祝愿不生病。亚历山大·卢卡申科还强调，尽管医生重要且必要，但战胜疾病的关键是患者的心态。国家元首确信：“头脑、心情。如果一个人有心情，并且为自己的生命而斗争，他一定会康复。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F1683_result-1.jpg&q=75"></div>
-
-
----
 ### 卢卡申科向儿童肿瘤、血液和免疫学科学实践中心赠送办公设备
 
 *2026-12-30 11:29*

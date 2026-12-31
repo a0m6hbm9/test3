@@ -62,6 +62,14 @@ The Cuban president strikes a defiant note two days after the US military launch
 
 
 ---
+### California's Rose Parade postponed for first time ever over relentless storm
+
+*2026-12-31 01:09*
+
+It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.
+
+
+---
 ### Boss of Gucci owner apologises after saying they 'milk' big spenders like cows
 
 *2026-12-30 16:27*
@@ -83,14 +91,6 @@ Dave Pearson founded the unusual club 15 years ago after finding it difficult to
 *2026-12-30 15:32*
 
 Alexandr Wang apologised for his language and said his comments had been taken "out of context".
-
-
----
-### 'Delirious' tourist trapped on mountain rescued after Royal Marines hear cry for help
-
-*2026-12-30 13:11*
-
-Three commandos were on an afternoon hike in Eryri National Park, also known as Snowdonia, when they heard a cry of “help”.
 
 
 ---
@@ -134,6 +134,14 @@ Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes i
 
 
 ---
+### Can the food we eat boost our mood?
+
+*2026-12-31 01:18*
+
+There is a deep connection between our mind and our gut - so could the right foods boost our mental health?
+
+
+---
 ### Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack
 
 *2026-12-30 18:49*
@@ -147,14 +155,6 @@ The two potential presidential contenders have to balance Trump’s legacy-defin
 *2026-12-30 02:22*
 
 From trains and supermarkets to GPs and dentists, here's all you need to know about the New Year period.
-
-
----
-### Watch: Combining life on Kyiv's front line and backstage at the ballet
-
-*2026-12-30 13:02*
-
-Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.
 
 
 ---
@@ -198,6 +198,14 @@ Tributes are paid after the death of Melanie Carew, 69, who was chair of the loc
 
 
 ---
+### 'Delirious' tourist trapped on mountain rescued after Royal Marines hear cry for help
+
+*2026-12-30 13:11*
+
+Three commandos were on an afternoon hike in Eryri National Park, also known as Snowdonia, when they heard a cry of “help”.
+
+
+---
 ### Reform says it would sell Channel 4 to help fund stripped back
 
 *2026-12-30 22:00*
@@ -219,14 +227,6 @@ Firefighters led 40 people to safety using escape hoods after a fire on the eigh
 *2026-12-30 18:35*
 
 Kiran Kaur will have a hearing to challenge a judge's decision which prevented her seeking an appeal against her deportation.
-
-
----
-### Bishop says more than 30 Christians beheaded in Mozambique
-
-*2026-12-30 15:35*
-
-The latest attacks have drawn condemnation from countries around the world.
 
 
 ---
@@ -282,7 +282,7 @@ Marcus Rashford's recent form has changed the mood around him - and whether he s
 
 *2026-12-31 00:58*
 
-Tyrone Mings' red card helped Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over persistent flaws.
+Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.
 
 
 ---

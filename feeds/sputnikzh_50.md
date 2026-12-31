@@ -86,7 +86,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Vyacheslav Prokofev
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0b/14/1074268252_0:20:1024:596_1920x0_80_0_0_540c3364dcaeb7fb0a42cfc02a87efc0.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>俄中美三国元首会晤 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F14%2F1074268252_0%3A20%3A1024%3A596_1920x0_80_0_0_f8ea3a7ed4002caaf5478afc46ab8014.jpg&q=75"></div><p align="center"><em>俄中美三国元首会晤 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月30日电 俄总统助理乌沙科夫表示，俄罗斯总统普京和美国总统特朗普对在中国举行的双边会晤以及与中国国家主席习近平进行的三方会谈给予了积极评价。
 
@@ -710,39 +710,43 @@ Anthropic应对：淡化加固，组合化解
 ---
 ### “北溪”管道遭恐怖袭击
 
-*2025-09-26 23:31｜更新：2025-09-27 00:28｜俄罗斯卫星通讯社*
+*2025-09-26 23:31｜更新：2026-11-11 22:17｜俄罗斯卫星通讯社*
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e7/03/11/1048767085_0:0:3640:2047_600x0_80_0_0_4f398af69631bd8af7f9b8c9ed0b8b18.jpg?w=800&quality=75"></div><p align="center"><em>“北溪”爆炸 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/03/11/1048767085_0:0:3640:2047_600x0_80_0_0_4f398af69631bd8af7f9b8c9ed0b8b18.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>“北溪”爆炸 - 俄罗斯卫星通讯社</em></p>
 
 “北溪-1”（全长1224公里）与“北溪-2”（全长1200公里）是俄罗斯经由波罗的海海底向欧洲输送天然气的管道项目，旨在实现绕过渡境国的直接供气。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e9/09/1a/1067620803_395:0:901:900_600x0_80_0_0_27e48cef91e8ab2b5aa0ba579e2a72a4.jpg?w=800&quality=75"></div><p align="center"><em>“北溪-2”天然气管道 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/images/07e9/09/1a/1067620102.png?w=800&ssl=1&quality=75"></div><p align="center"><em>“北溪”管道遭袭事件 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e9/09/1a/1067620824_75:0:1275:900_600x0_80_0_0_9cf221dec73f9230bb5316453f864059.jpg?w=800&quality=75"></div><p align="center"><em>铺管船“福尔图娜”号离开维斯马港 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/images/07e9/09/1a/1067620044.png?w=800&ssl=1&quality=1"></div>
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e9/09/1a/1067620865_75:0:1275:900_600x0_80_0_0_fba84090e297c32ed1cbe9bd2aae53de.jpg?w=800&quality=75"></div><p align="center"><em>员工在俄罗斯列宁格勒地区金吉谢普市附近的“北溪-2”管道施工现场工作。“北溪-2”项目包括建设一条双线管道，每年将向德国及其他欧洲国家输送约550亿立方米的天然气。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/09/1a/1067620803_395:0:901:900_600x0_80_0_0_27e48cef91e8ab2b5aa0ba579e2a72a4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>“北溪-2”天然气管道 - 俄罗斯卫星通讯社</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/09/1a/1067620824_75:0:1275:900_600x0_80_0_0_9cf221dec73f9230bb5316453f864059.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>铺管船“福尔图娜”号离开维斯马港 - 俄罗斯卫星通讯社</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/09/1a/1067620865_75:0:1275:900_600x0_80_0_0_fba84090e297c32ed1cbe9bd2aae53de.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>员工在俄罗斯列宁格勒地区金吉谢普市附近的“北溪-2”管道施工现场工作。“北溪-2”项目包括建设一条双线管道，每年将向德国及其他欧洲国家输送约550亿立方米的天然气。 - 俄罗斯卫星通讯社</em></p>
 
 员工在俄罗斯列宁格勒地区金吉谢普市附近的“北溪-2”管道施工现场工作。“北溪-2”项目包括建设一条双线管道，每年将向德国及其他欧洲国家输送约550亿立方米的天然气。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/103159/94/1031599456_0:0:1000:541_600x0_80_0_0_1dad3f013ef08ee302ac04fd83dab8fb.jpg?w=800&quality=75"></div><p align="center"><em>北溪-2天然气管道施工现场一名工人的安全帽 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/103159/94/1031599456_0:0:1000:541_600x0_80_0_0_1dad3f013ef08ee302ac04fd83dab8fb.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>北溪-2天然气管道施工现场一名工人的安全帽 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705im_/https:/cdn.sputniknews.cn/img/07e7/09/1a/1053654801_0:0:0:0_600x0_80_0_0_7f9e50c71693d703ef706e5d59d5cb0e.png?w=800&quality=75"></div><p align="center"><em>“北溪”管道爆炸事件一周年 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/09/1a/1053654801_0:0:0:0_600x0_80_0_0_7f9e50c71693d703ef706e5d59d5cb0e.png?w=800&ssl=1&quality=75"></div><p align="center"><em>“北溪”管道爆炸事件一周年 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705im_/https:/cdn.sputniknews.cn/img/07e7/09/1a/1053655236_0:0:0:0_600x0_80_0_0_6bd8c1c736d5b56e9349b71633247fee.png?w=800&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/09/1a/1053655236_0:0:0:0_600x0_80_0_0_6bd8c1c736d5b56e9349b71633247fee.png?w=800&ssl=1&quality=75"></div>
 
 2022年10月，瑞典《快报》首次发布“北溪”管道受损画面。水下无人机拍摄到管道严重损坏。
 
 若要查看此视频，请启用JavaScript，并考虑升级到支持HTML5视频的网络浏览器。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e6/09/1b/1044305868_227:0:921:694_600x0_80_0_0_8f69117e6baf9e0a79dbe5769e42c717.jpg?w=800&quality=75"></div><p align="center"><em>"北溪-2"管道天然气泄漏点。9月26日，"北溪-2"天然气管道公司报告称，"北溪-2"管道在丹麦博恩霍尔姆岛附近海域的一条支线发生事故，管内压力骤降 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/09/1b/1044305868_227:0:921:694_600x0_80_0_0_8f69117e6baf9e0a79dbe5769e42c717.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>"北溪-2"管道天然气泄漏点。9月26日，"北溪-2"天然气管道公司报告称，"北溪-2"管道在丹麦博恩霍尔姆岛附近海域的一条支线发生事故，管内压力骤降 - 俄罗斯卫星通讯社</em></p>
 
 "北溪-2"管道天然气泄漏点。 9月26日，"北溪-2"天然气管道公司报告称，"北溪-2"管道在丹麦博恩霍尔姆岛附近海域的一条支线发生事故，管内压力骤降
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e7/02/10/1047983529_204:0:757:553_600x0_80_0_0_613035d70f2d4b7429328a0eb3c0c6ec.png?w=800&quality=75"></div><p align="center"><em>瑞典海岸警卫队2022年9月27日提供的照片显示，其飞机在波罗的海上空拍摄到"北溪"管道泄漏的天然气 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/02/10/1047983529_204:0:757:553_600x0_80_0_0_613035d70f2d4b7429328a0eb3c0c6ec.png?w=800&ssl=1&quality=75"></div><p align="center"><em>瑞典海岸警卫队2022年9月27日提供的照片显示，其飞机在波罗的海上空拍摄到"北溪"管道泄漏的天然气 - 俄罗斯卫星通讯社</em></p>
 
 瑞典海岸警卫队2022年9月27日提供的照片显示，其飞机在波罗的海上空拍摄到"北溪"管道泄漏的天然气
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e9/09/1a/1067622736_140:0:699:559_600x0_80_0_0_d8847b5aef53216656d955084df83fe9.jpg?w=800&quality=75"></div><p align="center"><em>瑞典海岸警卫队2022年9月28日提供的照片显示，"北溪-2"管道发生小规模泄漏 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/09/1a/1067622736_140:0:699:559_600x0_80_0_0_d8847b5aef53216656d955084df83fe9.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>瑞典海岸警卫队2022年9月28日提供的照片显示，"北溪-2"管道发生小规模泄漏 - 俄罗斯卫星通讯社</em></p>
 
 瑞典海岸警卫队2022年9月28日提供的照片显示，"北溪-2"管道发生小规模泄漏
 
@@ -1474,6 +1478,32 @@ LiveInternet counter /LiveInternet
 
 
 ---
+### 俄外交部：北约已听到加里宁格勒的警告
+
+*2026-12-31 09:26｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社莫斯科12月31日电 俄罗斯外交部副部长亚历山大·格鲁什科向卫星通讯社表示，北约已听到俄方关于加里宁格勒的警告，但其在波罗的海地区和加里宁格勒州周边的"地面活动"依然没有减弱。
+
+格鲁什科指出，从北约及其成员国领导层好战言辞降温来看，他们听到了俄方的信号，但北约在波罗的海地区和加里宁格勒州周边的"地面活动"依然没有减弱。
+
+俄副外长还指出，北约在增兵，"不断举行演习，展开密集的侦察活动"。
+
+俄罗斯此前警告北约，在周边的行动和制造风波急剧提高了直接武装冲突的风险，俄罗斯准备动用现存武器库所有力量保卫本国领土。克宫指出，俄罗斯没有人说要使用核武器，俄罗斯的警告不是威胁。
+
+格鲁什科在接受卫星通讯社采访时还表示，如果北约成员国愿意，俄罗斯可以在2021年提议的背景下考虑向北约个别国家提供个体安全保障。
+
+他说："我们2021年的安全保障提议还有效，至今依然如此。如果北约成员国愿意，在这种背景下个别保障依然可以考虑。"
+
+格鲁什科指出，俄罗斯欢迎对话，欢迎探索互相都可以接受的解决方案，但"我们尚未看到北约国家同样的欢迎态度和正常讨论安全问题的意愿"。
+
+俄罗斯2021年12月向美国和北约提出了安全保障条约草案，莫斯科尤其提出北约不得继续扩大，限制向1997年之后加入北约的国家增兵和部署武器。
+
+俄方曾多次表示，北约东扩和北约军事基础设施抵近俄罗斯边境已经对国家安全构成威胁。
+
+標籤：俄罗斯、北约、加里宁格勒、安全保障
+
+
+---
 ### 俄网球协会主席塔皮舍夫认为米拉·安德烈耶娃1月将排名世界第一
 
 *2026-12-31 01:03｜俄罗斯卫星通讯社*
@@ -1496,24 +1526,10 @@ LiveInternet counter /LiveInternet
 
 俄罗斯卫星通讯社莫斯科12月30日电 俄罗斯总统助理乌沙科夫在俄美领导人通话会谈结束后对媒体表示，计划于明年1月在阿布扎比举行新一轮乌克兰调解谈判，美方谈判代表威特科夫和库什纳将出席。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimages%2Fsharing%2Farticle%2Fchn%2F1074898756.jpg%3F10645779001798663190&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/images/sharing/article/chn/1074898756.jpg?w=800&ssl=1&quality=75"></div>
 
 乌沙科夫说：“美方谈判代表威特科夫和库什纳正朝这一方向开展工作，其中包括计划最早于1月在阿布扎比举行新一轮谈判。”
 
 12月30日，俄总统普京与美总统特朗普通了电话。乌沙科夫介绍了俄美领导人通话内容：🔹 根据俄美协议达成的首次停火已顺利实施，尽管乌方存在违反行为。🔹 普京与特朗普以积极态度讨论了俄乌关于大规模交换战俘的协议。🔹 普京高度评价特朗普政府为寻求乌克兰冲突解决途径所作的努力。🔹 特朗普在与普京的通话中，再次强调希望尽快结束乌克兰冲突。🔹 普京在与特朗普的通话中，对接触线局势作出客观评估：俄军在接触线拥有战略优势。
 
 標籤：俄罗斯、美国、国际、通话
-
-
----
-### 俄人权事务代表在白俄罗斯-乌克兰边境迎接俄罗斯被俘人员
-
-*2026-12-30 21:30｜更新：2026-12-31 04:54｜俄罗斯卫星通讯社*
-
-俄罗斯卫星通讯社新古塔（白俄罗斯）12月30日电 俄罗斯联邦人权事务全权代表兰特拉托娃在白俄罗斯与乌克兰边境迎接抵达当地准备进行交换的俄罗斯被俘人员。
-
-12月30日，俄乌被俘人员交换首日行动，在白俄罗斯戈梅利州“新古塔”口岸进行。载有军人的大巴驶入边境检查站站区后，兰特拉托娃逐车探望，并与从乌克兰返回的俄罗斯被俘人员交谈。
-
-12月29日，俄罗斯总统助理、俄罗斯谈判代表团团长梅金斯基表示，俄罗斯与将于12月30日和31日相互交换700名战俘。上一次俄乌大规模换俘行动于12月15日至16日在白俄罗斯境内举行，共有1002名被俘俄军人返回了俄罗斯；同时，俄方也向乌方移交了1002名乌战俘。
-
-標籤：乌克兰、乌克兰冲突、俄罗斯

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-31T08:18:00+08:00</updated>
+  <updated>2026-12-31T09:27:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,76 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883482-20261231.htm</id>
+    <title>港股半日市　恒指競價時段跌150點</title>
+    <updated>2026-12-31T09:27:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883482_1_20261231092533.jpg&q=75"/>
+</p>
+<p>港股除夕半日市，恒生指數競價時段報22573點，跌150點，跌幅0.66%。（港台圖片）
+</p>
+<p>港股在今年最後一個交易日回軟，恒生指數競價時段報22573點，跌150點，跌幅0.66%。 科技指數報3493點，跌31點，跌幅0.91%。 港股今日只有半日市。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883482-20261231.htm"/>
+    <summary>港股在今年最後一個交易日回軟，恒生指數競價時段報22573點，跌150點，跌幅0.66%。 科技指數報3493點，跌31點，跌幅0.91%。 港股今日只有半日市。 編輯：方嘉莉</summary>
+    <published>2026-12-31T09:27:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883481-20261231.htm</id>
+    <title>人民幣兌美元中間價再創近4年半高位</title>
+    <updated>2026-12-31T09:22:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883481_1_20261231092117.jpg&q=75"/>
+</p>
+<p>人民幣中間價報6.6988兌1美元，再創近4年半高位。（港台圖片）
+</p>
+<p>人民幣中間價報6.6988兌1美元，較上日中間價升10點子，再創近4年半高位。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883481-20261231.htm"/>
+    <summary>人民幣中間價報6.6988兌1美元，較上日中間價升10點子，再創近4年半高位。 編輯：方嘉莉</summary>
+    <published>2026-12-31T09:22:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883479-20261231.htm</id>
+    <title>台股初段跌逾1%</title>
+    <updated>2026-12-31T09:20:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883479_1_20261231090845.jpg&q=75"/>
+</p>
+<p>台灣加權指數較早時報38550點，跌525點，跌幅1.35%。（港台圖片）
+</p>
+<p>台灣股市開市初段下跌，加權指數報38550點，跌525點，跌幅1.35%。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883479-20261231.htm"/>
+    <summary>台灣股市開市初段下跌，加權指數報38550點，跌525點，跌幅1.35%。 編輯：方嘉莉</summary>
+    <published>2026-12-31T09:20:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883480-20261231.htm</id>
+    <title>俄國防部通報稱於特別軍事行動交火線臨時停火</title>
+    <updated>2026-12-31T09:09:00+08:00</updated>
+    <content type="html"><![CDATA[
+<p>俄羅斯國防部在當地星期四凌晨通報，自當日零時1分至2027年1月2日零時1分，俄軍在特別軍事行動的整條交火線上臨時停火。 通報說，特別軍事行動區域內的俄羅斯聯合部隊集群指揮部，已經下達命令，要求在有關時段內，確保整條接觸線全面停火，並停止對烏克蘭領土的縱深打擊。停火期間，俄羅斯武裝力量將於烏克蘭全境停止一切炮擊、導彈襲擊、空襲，停止使用各類長程高精準度武器及無人機。 通報又說，如果烏克蘭武裝力量在特別軍事行動區域內，違反停火規定，或試圖攻擊俄方住宅區與設施，俄羅斯武裝力量將予以迴應。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883480-20261231.htm"/>
+    <summary>俄羅斯國防部在當地星期四凌晨通報，自當日零時1分至2027年1月2日零時1分，俄軍在特別軍事行動的整條交火線上臨時停火。 通報說，特別軍事行動區域內的俄羅斯聯合部隊集群指揮部，已經下達命令，要求在有關時段內，確保整條接觸線全面停火，並停止對...</summary>
+    <published>2026-12-31T09:09:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883475-20261231.htm</id>
+    <title>韓國12月CPI按年升2.9%　高過預期</title>
+    <updated>2026-12-31T09:04:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883475_1_20261231084202.jpg&q=75"/>
+</p>
+<p>韓國12月CPI按年升2.9%，按月升0.4%，兩者都高過市場預期。（法新社資料圖片）
+</p>
+<p>韓國政府公布，12月消費者物價指數（CPI）按年升2.9%，按月升0.4%，兩者都高過市場預期。 韓國全年整體通脹率2.7%。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883475-20261231.htm"/>
+    <summary>韓國政府公布，12月消費者物價指數（CPI）按年升2.9%，按月升0.4%，兩者都高過市場預期。 韓國全年整體通脹率2.7%。 編輯：宋家樑</summary>
+    <published>2026-12-31T09:04:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883474-20261231.htm</id>
     <title>古特雷斯卸任聯合國秘書長在即　稱感謝聯合國人員及外交官奉獻</title>
-    <updated>2026-12-31T08:18:00+08:00</updated>
+    <updated>2026-12-31T00:18:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883474_1_20261231082733.jpg&q=75"/>
 </p>
 <p>古特雷斯向殉職的聯合國人員敬獻花圈後，發表簡短講話。（法新社）
@@ -27,7 +94,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883473-20261231.htm</id>
     <title>學者稱外置充電器壽命約五年　環保署指無發脹充電器可回收</title>
-    <updated>2026-12-31T08:16:00+08:00</updated>
+    <updated>2026-12-31T00:16:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883473_2_20261231084325.jpg&q=75"/>
 </p>
 <p>有學者提醒，外置充電器正常使用壽命一般約五年，一旦發現充電器發出異味或異常發熱，便應立即停用，並按安全指引妥善處理或回收。 理工大學建築環境及能源工程學系助理教授袁震然提醒，充電器放入手袋時要確保減少與硬物碰撞，應盡量避免充電器與化妝盒或硬身水樽等放在一起。褲袋如果有硬幣、鎖匙等金屬，亦不建議放在褲袋內以外置充電器充電。 根據環保署指引，表面沒有發脹或爆開的外置充電器，可以帶到「綠在區區」回收，必須用絕緣膠紙將充電口封上。 「綠在黃大仙」高級經理溫美琼表示，已經發脹的外置充電器，電池內部可能因老化、過度使用或受損而積聚化學氣體，隔膜亦有機會受損，市民切勿直接把發脹外置充電器，投入一般垃圾桶或回收箱，因這類電池狀態極不穩定，只要受到輕微擠壓、碰撞或高溫影響，便可能引致短路、自燃、甚至爆炸。 她提醒，已經發脹的外置充電器在丟棄前，包括須先用絕緣膠紙封好金屬連接口，最後將它放入膠袋並封好袋口，以確保棄置期間不會接觸水氣，或與其他物品碰撞引起短路，之後可當普通垃圾棄置。 立法會議員植潔鈴相信，很多市民不清楚正確棄置外置充電器的做法，透露自己家中存放不少舊外置充電器，不知如何丟棄，認為政府需要在宣傳教育方面做得更多。
@@ -1328,81 +1395,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883351-20261230.htm"/>
     <summary>人民銀行公開市場開展2115億元人民幣隔夜逆回購操作，利率維持在1.25厘，對沖到期量後，單日轉為淨投放，規模1085億元。 編輯：宋家樑</summary>
     <published>2026-12-30T09:39:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883350-20261230.htm</id>
-    <title>滬深股市初段變動不大</title>
-    <updated>2026-12-30T01:38:00+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883350_1_20261230093231.jpg&q=75"/>
-</p>
-<p>上證指數較早時報3568點，升5點，升幅0.16%。（港台圖片）
-</p>
-<p>內地股市初段變動不大。 上證指數較早時報3568點，升5點，升幅0.16%。 深證成份指數報10323點，升5點，升幅0.06%。 創業板指數報2201點，升1點，升幅0.07%。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883350-20261230.htm"/>
-    <summary>內地股市初段變動不大。 上證指數較早時報3568點，升5點，升幅0.16%。 深證成份指數報10323點，升5點，升幅0.06%。 創業板指數報2201點，升1點，升幅0.07%。 編輯：張詩民</summary>
-    <published>2026-12-30T09:38:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883352-20261230.htm</id>
-    <title>高諾國際強調不知芙蓉泌村集團與公司用同一註冊地址亦不知其業務</title>
-    <updated>2026-12-30T01:35:00+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883352_1_20261230101644.jpg&q=75"/>
-</p>
-<p>警方以涉嫌誤殺等罪名拘捕涉案的土地業主「芙蓉泌村集團有限公司」一名董事。（港台圖片）
-</p>
-<p>飛鵝山芙蓉泌村日前發生致命工業意外，一名懷疑非法勞工死亡，警方以涉嫌誤殺等罪名，拘捕涉案的土地業主「芙蓉泌村集團有限公司」一名董事。有傳媒報道，「芙蓉泌村集團」公司註冊地址與「凱銀證券」及「高諾國際」的上環辦公地址相同。而立法會議員吳傑莊申報持有「凱銀」及「高諾」的直接或間接實益權益。 高諾國際就芙蓉泌村集團用同一註冊地址回應傳媒查詢說，高諾國際以合租形式與另外一間證券公司共享辦公室。高諾國際只負責旗下集團其他成員公司的註冊安排，對於芙蓉泌村集團有限公司註冊在同一地址不知情，亦對這個集團的公司業務及營運毫不知情。 高諾國際管理層及行政總裁已就事件向包括吳傑莊在內的公司股東交代相關情況，股東表示理解，亦要求盡快向公眾交代事件及搬離相關辦公室。 高諾國際管理層重申，強烈支持執法機關嚴正處理及調查相關案件，不容許黑工及非法工程在香港出現。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883352-20261230.htm"/>
-    <summary>飛鵝山芙蓉泌村日前發生致命工業意外，一名懷疑非法勞工死亡，警方以涉嫌誤殺等罪名，拘捕涉案的土地業主「芙蓉泌村集團有限公司」一名董事。有傳媒報道，「芙蓉泌村集團」公司註冊地址與「凱銀證券」及「高諾國際」的上環辦公地址相同。而立法會議員吳傑莊申...</summary>
-    <published>2026-12-30T09:35:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883349-20261230.htm</id>
-    <title>恒指競價時段跌70點　兩隻新股開市造好</title>
-    <updated>2026-12-30T01:29:00+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883349_1_20261230092741.jpg&q=75"/>
-</p>
-<p>恒生指數競價時段報22425點，跌70點，跌幅0.31%。（港台圖片）
-</p>
-<p>港股競價時段下跌，恒生指數報22425點，跌70點，跌幅0.31%。 科技指數報3492點，跌20點，跌幅0.58%。 兩隻新股首日掛牌，曦華科技開市報80.8元，較招股價高約1.08倍。芯天下報60.75元，較招股價高逾60%。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883349-20261230.htm"/>
-    <summary>港股競價時段下跌，恒生指數報22425點，跌70點，跌幅0.31%。 科技指數報3492點，跌20點，跌幅0.58%。 兩隻新股首日掛牌，曦華科技開市報80.8元，較招股價高約1.08倍。芯天下報60.75元，較招股價高逾60%。 編輯：方...</summary>
-    <published>2026-12-30T09:29:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883348-20261230.htm</id>
-    <title>人民幣兌美元中間價再創近4年半新高</title>
-    <updated>2026-12-30T01:22:00+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883348_1_20261230092036.jpg&q=75"/>
-</p>
-<p>人民幣中間價報6.6998兌1美元，較上日中間價升4點子，再創近4年半新高。（港台圖片）
-</p>
-<p>人民幣中間價報6.6998兌1美元，較上日中間價升4點子，再創近4年半新高，較市場預測偏弱約200點子。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883348-20261230.htm"/>
-    <summary>人民幣中間價報6.6998兌1美元，較上日中間價升4點子，再創近4年半新高，較市場預測偏弱約200點子。 編輯：方嘉莉</summary>
-    <published>2026-12-30T09:22:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883345-20261230.htm</id>
-    <title>中國乘聯分會：明年汽車補貼政策超預期　料內地車市零售增長3%</title>
-    <updated>2026-12-30T01:15:00+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883345_1_20261230090752.jpg&q=75"/>
-</p>
-<p>崔東樹稱明年汽車消費補貼政策總體好過預期，尤其推出新能源乘用車新購補貼政策。（新華社資料圖片）
-</p>
-<p>中國乘用車市場信息聯席分會秘書長崔東樹表示，明年汽車補貼政策超預期，樂觀預計國內車市零售按年增長3%，新能源車滲透率達75%，車市逐步走出今年階段性低谷。 崔東樹在微信公眾平台上撰文，指出明年汽車消費補貼政策總體好過他早前預期，尤其是推出新能源乘用車新購補貼政策，對拉動首購及增購需求、促進車市恢復增長有很好的促進作用。 他早前預計，明年國內車市零售按年增長2%左右。考慮到今次政策積極變化，他認為明年車市恢復增長的基礎進一步增強，樂觀預計明年國內乘用車零售達到1900萬輛。 內地上日公布明年設備更新及消費品以舊換新政策，其中以舊換新支持3個類別，包括支持個人消費者通過報廢更新、置換更新或直接購買方式購買新能源乘用車及新能源皮卡車。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fnews_feature_images%2Fnews_feature_330_20230811123134.jpg&q=75"/>
-</p>
-<p align="center"><em>透視中國經濟</em>
-</p>
-<p>內地首3季經濟按年增長4.6%，第3季按年增長4....
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883345-20261230.htm"/>
-    <summary>中國乘用車市場信息聯席分會秘書長崔東樹表示，明年汽車補貼政策超預期，樂觀預計國內車市零售按年增長3%，新能源車滲透率達75%，車市逐步走出今年階段性低谷。 崔東樹在微信公眾平台上撰文，指出明年汽車消費補貼政策總體好過他早前預期，尤其是推出新...</summary>
-    <published>2026-12-30T09:15:00+08:00</published>
   </entry>
 </feed>

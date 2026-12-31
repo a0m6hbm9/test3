@@ -1,8 +1,36 @@
+### 賴主恩苦等亞運金牌3年 李洋：持續積極爭取
+
+*2026-12-31 09:17｜江昭倫*
+
+[Rti央廣新聞] 立法院教育及文化委員會今天(31日)審查運動部116年度預算，運動部長李洋會前受訪，針對拳擊好手賴主...
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/ae2ea270-449a-4253-9c53-51b15ce2b835.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>運動部長李洋31日出席立法院教文會預算審查，會前受訪回應近期體壇相關議題。（江昭倫 攝）</em></p>
+
+立法院教育及文化委員會今天(31日)審查運動部116年度預算，運動部長李洋會前受訪，針對拳擊好手賴主恩苦等3年仍未獲杭州亞運金牌遞補通知一事，強調運動部持續透過中華奧會積極爭取，希望正式通知能儘快到來。至於女子五人制足球代表隊爆發選訓爭議，李洋也表示，將再與足協溝通，讓教練及選手能安心備戰。
+
+台灣拳擊好手賴主恩2023年在杭州亞運男子63.5公斤級賽事摘銀，金牌得主蒙古選手巴塔爾蘇赫事後因違反禁藥規定，遭判禁賽4年並取消相關比賽成績，但賴主恩至今仍未收到金牌遞補正式通知。賴主恩日前在社群平台發文表達無奈，全國教育產業總工會也呼籲運動部提高交涉層級，要求亞洲奧林匹克理事會(OCA)明確交代遞補時程。
+
+李洋31日受訪表示，從過去體育署到現在的運動部，都持續積極爭取賴主恩的金牌遞補事宜，目前也請中華奧會透過書信與亞奧理事會積極溝通，希望儘快收到正式通知。李洋：『(原音)這個替補的部分當然是由OCA這邊，然後跟我們的這一個奧會來去做接洽。那我們當然希望說，藉由這樣的機會，可以讓替補正式通知，可以趕快來到。』
+
+另外，預計明年3月底登場的利雅德亞洲室內暨武藝運動會，台灣女子五人制足球代表隊近日傳出教練團及培訓選手名單異動風波，總教練陳書源與教練團、選手質疑選訓程序有瑕疵，要求運動部介入。足協30日則發聲明澄清，並未決議撤換特定教練或原有27名培訓選手，相關擴編建議仍須經選訓委員會審議。
+
+李洋指出，運動部一直與足協保持溝通，可能因為足協新團隊上任，讓教練和選手有所疑慮，後續將再向足協了解。李洋：『(原音)那我們認為說，應該是要讓教練跟選手在培訓的階段可以保持安定，以及為我們國家在明年的時候可以持續來努力。』
+
+此外，世界羽球聯盟(BWF)明年將全面導入3局15分新賽制，日前率先採用新賽制的全日本綜合羽球錦標賽，就爆出前世界球后山口茜在女單4強賽不敵17歲高中生松本紗季的冷門。
+
+身為兩屆奧運羽球男雙金牌得主，李洋認為，15分制有助於延長選手運動生涯，但年輕選手可能更具優勢；尤其男雙屬於高爆發力運動，未來在發球、接發球及進攻方面將更為關鍵。他也相當期待明年羽球賽場的新變化，觀察經驗豐富的選手如何因應年輕世代的衝擊。
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
 ### 川普正式通知國會古巴空襲 稱攻擊行動「有限受控有計畫」
 
 *2026-12-31 09:06｜鄭景懋*
 
 [Rti央廣新聞] 美聯社報導，美國總統川普(Donald Trump)已正式通知國會對古巴採取的軍事行動，稱這波針對哈瓦那海軍造...
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/2d94fefb-a52a-4d28-833a-06a3acefd6d7.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國總統川普(Donald Trump)已正式通知國會對古巴採取的軍事行動，並稱行動符合美國利益。資料照。(AFP)</em></p>
 
 美聯社報導，美國總統川普(Donald Trump)已正式通知國會對古巴採取的軍事行動，稱這波針對哈瓦那海軍造船廠的空襲「符合我保護美國人與美國在國內外的利益，與促進美國國家安全的職責」。
 
@@ -27,6 +55,8 @@
 *2026-12-31 09:01｜鄭景懋*
 
 [Rti央廣新聞] 美國通膨壓力再度升高，聯準會（Fed）決策官員對物價降溫進展轉趨憂心。最新公布的會議紀錄顯示，多數...
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/a49b5a2b-f4ce-4259-8df7-62a9461a4904.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國聯邦準備理事會(Fed)公布最新會議記錄，多數官員認為通膨朝2%長期目標回落的進展已經停滯，野為2027年再度升息留下伏筆。(資料照片) (聯準會)</em></p>
 
 美國通膨壓力再度升高，聯準會（Fed）決策官員對物價降溫進展轉趨憂心。最新公布的會議紀錄顯示，多數官員認為通膨朝2%長期目標回落的進展已經停滯，短期物價壓力仍將居高不下，為2027年進一步升息留下空間。
 
@@ -67,40 +97,6 @@
 民調機構易普索(Ipsos)報告指出，受內亂、政治不確定性以及毀滅性的熱浪與野火影響，高達95%法國受訪者認為2026年對國家而言是糟糕的一年，使得法國成為2026年全球最悲觀的國家。 英國「每日電訊報」(The Telegraph)報導，在「易普索2027年預測報告」(Ipsos Predictions 2027)調查的30個國家中，法國民眾的悲觀情緒連續第2年居全球之冠。 這項年度調查於10月23日至11月6日間進行線上訪問，共收集2萬2024名成人的回覆。結果顯示，羅馬尼亞排名第2，88%受訪者認同今年對國家而言是糟糕的一年；其次是智利84%，以及並列第4的義大利與德國，均為83%。 全球平均值為70%，較去年上升4個百分點。 法國的95%則較前一年增加10個百分點。 這項調查也點出，人工智慧(AI)的影響、氣候變遷、地緣政治不穩定以及核威脅，都是全球民眾最憂心的議題。 野火肆虐法國西南部、破紀錄熱浪、超市冷藏與冷凍設備遭網路攻擊，以及學生主導的抗議演變成暴力衝突，這些畫面與報導讓法國頻頻登上國際新聞版面。 法國將於2027年舉行關鍵總統大選，但展望明年，情況似乎也沒有變得更樂觀。 在即將邁入新年之際，只有25%的法國受訪者有信心國人會對長期未來保持樂觀，遠低於52%的全球平均。 英國的情況也只稍微好一點，有34%的受訪者表示對2027年的未來感到樂觀。 拉丁美洲的樂觀情緒最高，淨得分達61個百分點，明顯高於全球平均的38個百分點。秘魯高居全球之冠，有89%的民眾預期自己明年會更好。 被問及對明年的預測時，全球有71%受訪者預期會出現更多極端天氣。另有近半數受訪者預期，自己國家會放寬環保目標。 至於2027年是否可能爆發核衝突，受訪者看法分歧。 報告指出，綜合這些調查結果可見，民眾正帶著一種廣泛且相互交織的不安全感邁入2027年。 報告補充：「AI引發人們對工作、投資與人類主導權的全新憂慮；氣候變遷不僅讓人擔憂環境惡化，也加深對政府抗暖化決心的質疑；而核風險則讓爆發災難性衝突的陰影，再次浮上大眾心頭。」
 
 報告總結：「明天的威脅並不會取代昨天的憂慮，而是不斷累積，並變得日益盤根錯節。」
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
-### Gucci陷公關風暴 母公司CEO失言稱「如擠牛奶」榨乾大客戶
-
-*2026-12-31 08:44｜鄭景懋*
-
-[Rti央廣新聞] 法國精品業者開雲集團(Kering)執行長德梅奧(Luca de Meo)30日道歉，因為他日前告訴旗下品牌古馳(Gucc...
-
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/90488d96-9a63-427c-905b-f59f6d582bbf.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>法國精品業者開雲集團(Kering)執行長德梅奧(Luca de Meo)30日道歉，因為他日前告訴旗下品牌古馳(Gucci)員工，他們對待出手闊綽的大客戶「如同擠牛奶」。</em></p>
-
-法國精品業者開雲集團(Kering)執行長德梅奧(Luca de Meo)30日道歉，因為他日前告訴旗下品牌古馳(Gucci)員工，他們對待出手闊綽的大客戶「如同擠牛奶」，並承認公司將這些最忠實客戶視為理所當然。
-
-古馳與其母公司開雲集團陷入了公關風暴，因為一段外流的影片顯示，德梅奧稱其每年消費高達10萬歐元的奢侈品客戶是「瘋子」。
-
-德梅奧告訴員工：「你必須有點病才會做這種事，但我們非常喜歡他們」，「你們像擠牛奶一樣榨乾他們」。
-
-德梅奧在一段影音聲明中表示，他這個月稍早在古馳員工會議上的發言「太過分」，「我的一些用詞，尤其是針對我們的客戶與團隊的用詞是錯誤的。我道歉。我對此深感抱歉。」
-
-德梅奧指出他的發言是為了自我批評。德梅奧說：「我們經常將我們最忠實的客戶視為理所當然，給予他們的回饋太少。」
-
-義大利媒體報導，古馳執行長貝萊蒂尼(Francesca Bellettini)30日稍早也對她在同一場會議上的發言致歉，她曾表示客戶被「坑錢」，因為儘管原料價格下跌，但他們仍調漲手提包的售價。
-
-貝萊蒂尼在外流影片中表示，古馳將其GG Marmont手提包售價從1700多歐元調漲至2300歐元，但與此同時，皮革價格則從原本的每平方英尺80歐元，降至40歐元。
-
-開雲集團發言人回應表示，若單獨抽離來看，這些發言不能反映會議討論的實質內容與精神。
-
-在貝萊蒂尼的發言曝光後，義大利消費者權益組織Codacons表示，已向義大利競爭主管機關提出申訴，並希望藉此釐清消費者在這款手提包的價值與品質上，是否遭到誤導。
-
-貝萊蒂尼在接受媒體訪問時指出，產品定價不只取決於原料，還包含創意、工藝技術、品牌定位，以及客戶服務等多重因素。
-
-貝萊蒂尼表示：「我當時談論的是舊款的GG Marmont系列，我的本意是希望能激勵大家做得更好。我意識到自己當時使用的措辭，對我們的客戶、每天投入古馳產品製作的同仁，以及對我們的產品品質來說都有失公允。我對此深感後悔。」
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -1018,7 +1014,7 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 首先，以 2020 年為例，相較於 2020 年中國武漢肺炎引發的 COVID-19 疫情期間，我國經濟成長率仍維持 3.42% ，中國國內疫情相當嚴重而啟動封城的作法，所以中國的內需是持續衰退的，中國有效需求不足的問題也持續至今。因此，台灣的經濟在 COVID-19 疫情時仍維持高成長的結果，已可部分說明台灣經濟高度倚賴中國市場的說法是不正確的。
 
-即使美國對中貿易政策改變而引發國際供應鏈重組，大量台商必須回台灣投資設廠，發展非中供應鏈，但是，許多輿論仍以 2016 年至 2020 年期間我國對中國及香港出口占比持續創高，來說明我國對中國經濟的倚賴增加， 2020 年我國對中國與香港的出口占比 43.9% 為最高，然而，我國出口至中國的產品多集中在電子零組件，我國產品是出口至「中國工廠」而非市場，相關討論可參見本專欄「勿將出口數字創新高「扭曲」為台灣對中國經濟更加依賴」。
+即使美國對中貿易政策改變而引發國際供應鏈重組，大量台商必須回台灣投資設廠，發展非中供應鏈，但是，許多輿論仍以 2016 年至 2020 年期間我國對中國及香港出口占比持續創高，來說明我國對中國經濟的倚賴增加， 2020 年我國對中國與香港的出口占比 43.9% 為最高，然而，我國出口至中國的產品多集中在電子零組件，我國產品是出口至「中國工廠」而非市場，相關討論可參見本專欄「 勿將出口數字創新高「扭曲」為台灣對中國經濟更加依賴 」。
 
 2016 年至今 我國與中國的進出口貿易翻倍成長
 
@@ -1480,7 +1476,7 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 [Rti央廣新聞] 數發部今天(29日)指出，MyData系統服務在16日出現異常，超過45.8萬筆戶籍資料可能遭不當下載或讀取，疑...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/ced2b7f1-6511-48e1-9dd8-216a588864ad.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>數發部在12月16日發現MyData系統服務量異常升高，經檢查研判疑有個資外洩情形，隨即依《資通安全管理法》規定，在1小時內向資安署及行政院通報第3級資通安全事件，並立即採取措施阻斷駭客攻擊。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fced2b7f1-6511-48e1-9dd8-216a588864ad.jpg&q=75"></div><p align="center"><em>數發部在12月16日發現MyData系統服務量異常升高，經檢查研判疑有個資外洩情形，隨即依《資通安全管理法》規定，在1小時內向資安署及行政院通報第3級資通安全事件，並立即採取措施阻斷駭客攻擊。</em></p>
 
 數發部今天(29日)指出，MyData系統服務在16日出現異常，超過45.8萬筆戶籍資料可能遭不當下載或讀取，疑似外洩資料涉及戶籍及身分證資訊。數發部研判駭客利用AI工具繞過身分驗證機制，目前已報請調查局立案調查，並將在30日上午10時起開放民眾查詢，確認個人資料是否受到影響。
 
@@ -1968,6 +1964,40 @@ IC設計廠第4季以來陸續透露，已接獲台積電和聯電等晶圓代�
 
 
 ---
+### Gucci陷公關風暴 母公司CEO失言稱「如擠牛奶」榨乾大客戶
+
+*2026-12-31 08:44｜鄭景懋*
+
+[Rti央廣新聞] 法國精品業者開雲集團(Kering)執行長德梅奧(Luca de Meo)30日道歉，因為他日前告訴旗下品牌古馳(Gucc...
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/90488d96-9a63-427c-905b-f59f6d582bbf.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>法國精品業者開雲集團(Kering)執行長德梅奧(Luca de Meo)30日道歉，因為他日前告訴旗下品牌古馳(Gucci)員工，他們對待出手闊綽的大客戶「如同擠牛奶」。</em></p>
+
+法國精品業者開雲集團(Kering)執行長德梅奧(Luca de Meo)30日道歉，因為他日前告訴旗下品牌古馳(Gucci)員工，他們對待出手闊綽的大客戶「如同擠牛奶」，並承認公司將這些最忠實客戶視為理所當然。
+
+古馳與其母公司開雲集團陷入了公關風暴，因為一段外流的影片顯示，德梅奧稱其每年消費高達10萬歐元的奢侈品客戶是「瘋子」。
+
+德梅奧告訴員工：「你必須有點病才會做這種事，但我們非常喜歡他們」，「你們像擠牛奶一樣榨乾他們」。
+
+德梅奧在一段影音聲明中表示，他這個月稍早在古馳員工會議上的發言「太過分」，「我的一些用詞，尤其是針對我們的客戶與團隊的用詞是錯誤的。我道歉。我對此深感抱歉。」
+
+德梅奧指出他的發言是為了自我批評。德梅奧說：「我們經常將我們最忠實的客戶視為理所當然，給予他們的回饋太少。」
+
+義大利媒體報導，古馳執行長貝萊蒂尼(Francesca Bellettini)30日稍早也對她在同一場會議上的發言致歉，她曾表示客戶被「坑錢」，因為儘管原料價格下跌，但他們仍調漲手提包的售價。
+
+貝萊蒂尼在外流影片中表示，古馳將其GG Marmont手提包售價從1700多歐元調漲至2300歐元，但與此同時，皮革價格則從原本的每平方英尺80歐元，降至40歐元。
+
+開雲集團發言人回應表示，若單獨抽離來看，這些發言不能反映會議討論的實質內容與精神。
+
+在貝萊蒂尼的發言曝光後，義大利消費者權益組織Codacons表示，已向義大利競爭主管機關提出申訴，並希望藉此釐清消費者在這款手提包的價值與品質上，是否遭到誤導。
+
+貝萊蒂尼在接受媒體訪問時指出，產品定價不只取決於原料，還包含創意、工藝技術、品牌定位，以及客戶服務等多重因素。
+
+貝萊蒂尼表示：「我當時談論的是舊款的GG Marmont系列，我的本意是希望能激勵大家做得更好。我意識到自己當時使用的措辭，對我們的客戶、每天投入古馳產品製作的同仁，以及對我們的產品品質來說都有失公允。我對此深感後悔。」
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
 ### 韓星Rain赴緬甸跨年演出 民主派憂替軍政府背書促取消
 
 *2026-12-31 08:19｜柳向華*
@@ -2044,7 +2074,7 @@ CNN報導，玫瑰花車遊行（Rose Parade）自1890年創辦以來，幾乎�
 
 [Rti央廣新聞] 由美國斡旋、俄羅斯與烏克蘭的48小時新年停火協議，在基輔時間30日晚間11時01分、莫斯科時間31日凌晨1...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/d27dc7f6-6f7c-4ccc-bab8-604155a126ec.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>烏克蘭緊急救難單位表示，俄羅斯對烏克蘭的這波空襲，導致基輔1棟建築受損。(圖：X@SESU_UA)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fd27dc7f6-6f7c-4ccc-bab8-604155a126ec.jpg&q=75"></div><p align="center"><em>烏克蘭緊急救難單位表示，俄羅斯對烏克蘭的這波空襲，導致基輔1棟建築受損。(圖：X@SESU_UA)</em></p>
 
 由美國斡旋、俄羅斯與烏克蘭的48小時新年停火協議，在基輔時間30日晚間11時01分、莫斯科時間31日凌晨12時01分(台灣時間31日清晨5時01分)生效。
 
@@ -2070,9 +2100,9 @@ CNN報導，玫瑰花車遊行（Rose Parade）自1890年創辦以來，幾乎�
 
 *2026-12-31 06:28｜鄭景懋*
 
-[Rti央廣新聞] 白宮30日聲明指出，總統川普（Donald Trump）已簽署加速對台軍售的「豪豬法案」（PORCUPINE Act），...
+[Rti央廣新聞] 白宮30日聲明指出，總統川普（Donald Trump）已簽署加速對台軍售的「豪豬法案」（PORCUPINE Act），台...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/ae04307f-2ec8-4f1d-bc32-c9ae39c5e9a9.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>白宮30日聲明指出，總統川普已簽署加速對台軍售的「豪豬法案」。 (圖:@POTUS/示意圖)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fae04307f-2ec8-4f1d-bc32-c9ae39c5e9a9.jpg&q=75"></div><p align="center"><em>白宮30日聲明指出，總統川普已簽署加速對台軍售的「豪豬法案」。 (圖:@POTUS/示意圖)</em></p>
 
 白宮30日聲明指出，總統川普（Donald Trump）已簽署加速對台軍售的「豪豬法案」（PORCUPINE Act），台灣未來相關軍售將享有北約+成員的待遇，簡化同意與認證流程。
 
@@ -2094,7 +2124,7 @@ CNN報導，玫瑰花車遊行（Rose Parade）自1890年創辦以來，幾乎�
 
 [Rti央廣新聞] 微軟公司（Microsoft）AI部門執行長蘇雷曼預測，2027年可能發生嚴重的AI失控事件，同時醫療領域也將...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/6859bf15-64ba-4e2b-b3d1-2e08b671f586.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>微軟AI部門執行長蘇雷曼(Mustafa Suleyman)預測，2027年可能發生嚴重的AI失控事件。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F6859bf15-64ba-4e2b-b3d1-2e08b671f586.jpg&q=75"></div><p align="center"><em>微軟AI部門執行長蘇雷曼(Mustafa Suleyman)預測，2027年可能發生嚴重的AI失控事件。</em></p>
 
 微軟公司（Microsoft）AI部門執行長蘇雷曼預測，2027年可能發生嚴重的AI失控事件，同時醫療領域也將迎來一波重大突破。他呼籲AI實驗室與各國政府將安全置於一切之上。
 
@@ -2130,7 +2160,7 @@ CNN報導，玫瑰花車遊行（Rose Parade）自1890年創辦以來，幾乎�
 
 2026-12-31 06:24(12-31 06:24更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/69279a11-9793-49ba-8ccb-9d881935931f.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F69279a11-9793-49ba-8ccb-9d881935931f.jpg&q=75"></div>
 
 美國總統川普28日強調，美軍空襲哈瓦那港軍事設施，以摧毀「可能直接威脅美國」的空中與兩棲無人機艇。(圖:X@WhiteHouse)
 
@@ -2142,12 +2172,6 @@ CNN報導，玫瑰花車遊行（Rose Parade）自1890年創辦以來，幾乎�
 
 官員還說：「這是政權內部的世代之爭。」 這名官員同時透露，由於涉及機密問題，還有多張照片與多段影片尚未對外公開。
 
-川普正式通知國會古巴空襲 稱攻擊行動「有限受控有計畫」
-
-美聯社報導，美國總統川普(Donald Trump)已正式通知國會對古巴採取的軍事行動，稱這波針對哈瓦那海軍造船廠的空襲「符合我保護美國人與美國在國內外的利益，與促進美國國家安全的職責」。 川普30日致函共和黨參議員葛拉斯里(Chuck Grassley)，他寫道這波空襲「有限度、受控制、有計畫，並以將平民傷亡降到最低的方式...
-
-川普簽署豪豬法案 加速對台軍售流程 美國白宮30日聲明指出，總統川普已簽署加速對台軍售的「豪豬法案」，台灣未來相關軍售將享有北約+成員的待遇，簡化同意與認證流程。 2架駐美F-16戰機地面滑行碰撞 空軍：人員均安 我空軍派駐美國莫里斯基地2架F-16 BLK20型戰機，在美國當地時間29日中午12時55分，於例行訓...
-
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
 
@@ -2158,7 +2182,7 @@ CNN報導，玫瑰花車遊行（Rose Parade）自1890年創辦以來，幾乎�
 
 [Rti央廣新聞] 「華盛頓郵報」（The Washington Post）最新民調顯示，多數美國民眾反對空襲古巴武器設施，反映出美...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/178150c2-7028-478e-b909-006deb627c34.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國對古巴採取軍事行動，古巴首都哈瓦那一座海軍基地內的倉庫冒出濃煙。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F178150c2-7028-478e-b909-006deb627c34.jpg&q=75"></div><p align="center"><em>美國對古巴採取軍事行動，古巴首都哈瓦那一座海軍基地內的倉庫冒出濃煙。</em></p>
 
 「華盛頓郵報」（The Washington Post）最新民調顯示，多數美國民眾反對空襲古巴武器設施，反映出美國選民對伊朗戰爭局勢不滿長達數月後，大多不願再捲入新的海外衝突。
 
@@ -2186,7 +2210,7 @@ CNN報導，玫瑰花車遊行（Rose Parade）自1890年創辦以來，幾乎�
 
 2026-12-31 06:21(12-31 06:22更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/99efdbca-395e-41d5-855c-8b6c3f2854d5.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F99efdbca-395e-41d5-855c-8b6c3f2854d5.jpg&q=75"></div>
 
 紐時30日報導，SpaceX工程師暗中使用Anthropic的AI模型訓練聊天機器人Grok。
 
@@ -2212,7 +2236,7 @@ Anthropic和SpaceX未立即回覆路透社的置評要求。
 
 [Rti央廣新聞] 美國共和黨3名金主告訴財經媒體CNBC，若美方在古巴取得突破性進展，可能有助國務卿盧比歐在2028年的...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/0e8d1bdc-4123-4b12-a4f7-396b787bb116.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美軍攻擊古巴後，美國總統川普28日舉行記者會，左後方為國務卿盧比歐。 (圖:X@WhiteHouse)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F0e8d1bdc-4123-4b12-a4f7-396b787bb116.jpg&q=75"></div><p align="center"><em>美軍攻擊古巴後，美國總統川普28日舉行記者會，左後方為國務卿盧比歐。 (圖:X@WhiteHouse)</em></p>
 
 美國共和黨3名金主告訴財經媒體CNBC，若美方在古巴取得突破性進展，可能有助國務卿盧比歐在2028年的選情，其中2名超級金主私下勸進他角逐總統大位。
 
@@ -2246,7 +2270,7 @@ Anthropic和SpaceX未立即回覆路透社的置評要求。
 
 [Rti央廣新聞] 美國總統川普30日表示，他相信俄羅斯總統普丁希望結束烏克蘭戰爭。值此之際，烏克蘭首都基輔一棟辦公大...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/6821fc7a-1672-443a-a791-dd0c6d6efd7e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國總統川普30日表示，他相信俄羅斯總統普丁希望結束烏克蘭戰爭。 (檔案照)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F6821fc7a-1672-443a-a791-dd0c6d6efd7e.jpg&q=75"></div><p align="center"><em>美國總統川普30日表示，他相信俄羅斯總統普丁希望結束烏克蘭戰爭。 (檔案照)</em></p>
 
 美國總統川普30日表示，他相信俄羅斯總統普丁希望結束烏克蘭戰爭。值此之際，烏克蘭首都基輔一棟辦公大樓發生爆炸，俄烏雙方也互控對方發動新一波致命攻擊。
 
@@ -2280,7 +2304,7 @@ Anthropic和SpaceX未立即回覆路透社的置評要求。
 
 [Rti央廣新聞] 黃仁勳陷國安爭議，新加坡企業Megaspeed創辦人黃樂是關鍵人物。紐時披露，過去兩年半來，兩人會面後，...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/fe4f3a7a-c529-4db9-97c5-2d5dba3e328d.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>紐時披露，過去兩年半來，黃仁勳與黃樂兩人會面後，往往就有晶片交易，讓Megaspeed逐漸成為美國AI晶片被指流向中國的管道。(檔案照)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Ffe4f3a7a-c529-4db9-97c5-2d5dba3e328d.jpg&q=75"></div><p align="center"><em>紐時披露，過去兩年半來，黃仁勳與黃樂兩人會面後，往往就有晶片交易，讓Megaspeed逐漸成為美國AI晶片被指流向中國的管道。(檔案照)</em></p>
 
 黃仁勳陷國安爭議，新加坡企業Megaspeed創辦人黃樂是關鍵人物。紐時披露，過去兩年半來，兩人會面後，往往就有晶片交易，讓Megaspeed逐漸成為美國AI晶片被指流向中國的管道。
 
@@ -2392,7 +2416,7 @@ Anthropic和SpaceX未立即回覆路透社的置評要求。
 
 2026-12-31 05:47(12-31 05:48更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/71ae9e9c-9d27-4401-8c0a-9041a54faf69.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F71ae9e9c-9d27-4401-8c0a-9041a54faf69.jpg&q=75"></div>
 
 美軍28日對古巴發動軍事打擊後，美國總統川普及國務卿盧比歐陸續公布遭美軍摧毀的古巴無人機照片。（圖:翻拍自@realDonaldTrump/Truth Social）
 
@@ -2412,12 +2436,6 @@ Anthropic和SpaceX未立即回覆路透社的置評要求。
 
 他還強調：「我們不會任由自己被冠上懦夫之名，更不會向帝國屈服、卑躬屈膝。」
 
-川普正式通知國會古巴空襲 稱攻擊行動「有限受控有計畫」
-
-美聯社報導，美國總統川普(Donald Trump)已正式通知國會對古巴採取的軍事行動，稱這波針對哈瓦那海軍造船廠的空襲「符合我保護美國人與美國在國內外的利益，與促進美國國家安全的職責」。 川普30日致函共和黨參議員葛拉斯里(Chuck Grassley)，他寫道這波空襲「有限度、受控制、有計畫，並以將平民傷亡降到最低的方式...
-
-川普簽署豪豬法案 加速對台軍售流程 美國白宮30日聲明指出，總統川普已簽署加速對台軍售的「豪豬法案」，台灣未來相關軍售將享有北約+成員的待遇，簡化同意與認證流程。 2架駐美F-16戰機地面滑行碰撞 空軍：人員均安 我空軍派駐美國莫里斯基地2架F-16 BLK20型戰機，在美國當地時間29日中午12時55分，於例行訓...
-
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
 
@@ -2428,7 +2446,7 @@ Anthropic和SpaceX未立即回覆路透社的置評要求。
 
 [Rti央廣新聞] 法新社報導，俄羅斯國防部表示，俄國與烏克蘭雙方今天(30日)各交換了350名戰俘，這是一場大規模換囚行...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/1690d3d9-d72a-4980-bcf5-5c7339f91ff9.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄國與烏克蘭雙方30日各交換了350名戰俘，這是一場大規模換囚行動的最新階段。 (圖:X@ZelenskyyUa)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F1690d3d9-d72a-4980-bcf5-5c7339f91ff9.jpg&q=75"></div><p align="center"><em>俄國與烏克蘭雙方30日各交換了350名戰俘，這是一場大規模換囚行動的最新階段。 (圖:X@ZelenskyyUa)</em></p>
 
 法新社報導，俄羅斯國防部表示，俄國與烏克蘭雙方今天(30日)各交換了350名戰俘，這是一場大規模換囚行動的最新階段。本月初，已有數百人透過此一行動返回家園。
 
@@ -2462,7 +2480,7 @@ Anthropic和SpaceX未立即回覆路透社的置評要求。
 
 [Rti央廣新聞] 法新社今天(30日)根據以色列媒體報導，以色列總理艾森科特(Gadi Eisenkot)雖已將尼坦雅胡(Benjamin N...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/0c62fae7-c28c-4c55-9eb3-554f4190ab46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>以色列總理艾森科特(Gadi Eisenkot)(圖)雖然已經上任，但目前仍暫住飯店。資料照片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F0c62fae7-c28c-4c55-9eb3-554f4190ab46.jpg&q=75"></div><p align="center"><em>以色列總理艾森科特(Gadi Eisenkot)(圖)雖然已經上任，但目前仍暫住飯店。資料照片。</em></p>
 
 法新社今天(30日)根據以色列媒體報導，以色列總理艾森科特(Gadi Eisenkot)雖已將尼坦雅胡(Benjamin Netanyahu)趕下台，但他至今仍無法接替其前任，實際進駐總理官邸。
 
@@ -2500,7 +2518,7 @@ Anthropic和SpaceX未立即回覆路透社的置評要求。
 
 [Rti央廣新聞] 伊拉克今天(30日)表示，已就該國勢力最強大的親伊朗民兵組織「真主黨旅」(Kataib Hezbollah)在2027年6...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/c710854b-b391-42f3-b6fa-773388af23ae.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>伊拉克總理柴迪（Ali al-Zaidi）(圖)會晤真主黨旅領袖，希望避免武裝衝突。資料照片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fc710854b-b391-42f3-b6fa-773388af23ae.jpg&q=75"></div><p align="center"><em>伊拉克總理柴迪（Ali al-Zaidi）(圖)會晤真主黨旅領袖，希望避免武裝衝突。資料照片。</em></p>
 
 伊拉克今天(30日)表示，已就該國勢力最強大的親伊朗民兵組織「真主黨旅」(Kataib Hezbollah)在2027年6月結束前納入國家掌控的問題取得進展。此前，伊拉克總理柴迪(Ali al-Zaidi)與真主黨旅進行了會晤，旨在避免發生武裝衝突。
 
@@ -2536,7 +2554,7 @@ Anthropic和SpaceX未立即回覆路透社的置評要求。
 
 [Rti央廣新聞] 烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）今天(30日)表示，新年停火生效前數小時，俄軍向烏克蘭發...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/cf11f3b4-eced-4576-a756-041db14102f3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄羅斯30日空襲烏克蘭首都基輔，造成住宅區建築受損。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fcf11f3b4-eced-4576-a756-041db14102f3.jpg&q=75"></div><p align="center"><em>俄羅斯30日空襲烏克蘭首都基輔，造成住宅區建築受損。</em></p>
 
 烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）今天(30日)表示，新年停火生效前數小時，俄軍向烏克蘭發射逾50枚飛彈及出動約350架無人機，猛烈攻擊烏克蘭關鍵基礎設施。
 
@@ -2560,7 +2578,7 @@ Anthropic和SpaceX未立即回覆路透社的置評要求。
 
 [Rti央廣新聞] 歐盟即將於2027年停止進口俄羅斯液化天然氣。在今年能源供應出現危機、歐洲儲備又偏低的情況下，這項措...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/bc34011e-3a95-4eba-bd18-7213fb1e315c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>歐盟停購俄羅斯天然氣， 俄國轉向布局亞洲市場。圖為俄羅斯天然氣工業公司(Gazprom)。 資料照片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fbc34011e-3a95-4eba-bd18-7213fb1e315c.jpg&q=75"></div><p align="center"><em>歐盟停購俄羅斯天然氣， 俄國轉向布局亞洲市場。圖為俄羅斯天然氣工業公司(Gazprom)。 資料照片。</em></p>
 
 歐盟即將於2027年停止進口俄羅斯液化天然氣。在今年能源供應出現危機、歐洲儲備又偏低的情況下，這項措施不僅考驗歐洲適應轉型的韌性，也攸關俄國的市場新布局。 根據歐盟2022年5月推出的REPowerEU能源計畫，自2027年元旦起，嚴格禁止進口任何俄羅斯液化天然氣。這項計畫誕生於俄羅斯侵略烏克蘭之後，目標包括節約能源、使能源供應來源多樣化及生產乾淨能源，以逐步擺脫對俄羅斯化石燃料的依賴。
 
@@ -2582,7 +2600,7 @@ Anthropic和SpaceX未立即回覆路透社的置評要求。
 
 [Rti央廣新聞] 羅馬天主教教宗良十四世(Pope Leo XIV)今天(30日)呼籲美國與古巴進行「真誠且具建設性對話」，並譴責「...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/bb593078-4631-40c6-be71-a80e1b199bbe.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>天主教教宗良十四世呼籲美國和古巴對話。資料照片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fbb593078-4631-40c6-be71-a80e1b199bbe.jpg&q=75"></div><p align="center"><em>天主教教宗良十四世呼籲美國和古巴對話。資料照片。</em></p>
 
 羅馬天主教教宗良十四世(Pope Leo XIV)今天(30日)呼籲美國與古巴進行「真誠且具建設性對話」，並譴責「一切形式的暴力」，並表示應尊重「國家主權」。
 
@@ -2608,7 +2626,7 @@ Anthropic和SpaceX未立即回覆路透社的置評要求。
 
 [Rti央廣新聞] 南歐島國馬爾他(Malta)最大的銀行「法勒他銀行」(Bank of Valletta)今天(30日)表示，在經歷疑似網路攻...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/cbb3af5f-82cf-4813-b2fc-ab88ff313526.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬爾他(Malta)最大銀行「法勒他銀行」(Bank of Valletta)。資料照。(AFP)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fcbb3af5f-82cf-4813-b2fc-ab88ff313526.jpg&q=75"></div><p align="center"><em>馬爾他(Malta)最大銀行「法勒他銀行」(Bank of Valletta)。資料照。(AFP)</em></p>
 
 南歐島國馬爾他(Malta)最大的銀行「法勒他銀行」(Bank of Valletta)今天(30日)表示，在經歷疑似網路攻擊導致部分客戶資料外洩及支付服務中斷3天後，該銀行已恢復部分服務。
 
@@ -2625,33 +2643,5 @@ Anthropic和SpaceX未立即回覆路透社的置評要求。
 歐洲中央銀行(European Central Bank, ECB)本月稍早表示，正與各金融機構合作研擬對策，以應對網路安全威脅，同時敦促業者盡速採用抗量子加密(quantum-safe encryption)技術。
 
 歐洲央行銀行監理官員杜米南(Anneli Tuominen)上週接受德國產經媒體「商報」(Handelsblatt)訪問時，敦促民眾在家中預留緊急現金。她警告稱，針對歐洲金融機構的網路攻次數今年已增加了一倍。
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
-### 沙國煉油廠油輪遭飛射物擊中　當局一度發布警報
-
-*2026-12-30 19:30｜戎建宇*
-
-[Rti央廣新聞] 英國海事機構30日表示，一艘停靠沙烏地阿拉伯吉贊煉油廠的油輪遭不明飛射物擊中，船員均安。沙國民防當...
-
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/16f0ed25-05db-4b70-a046-a5a771257be9.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>烏地阿美石油公司(Saudi Aramco)標示。(AFP)</em></p>
-
-英國海事機構30日表示，一艘停靠沙烏地阿拉伯吉贊煉油廠的油輪遭不明飛射物擊中，船員均安。沙國民防當局稍早發布警報後，宣布吉贊地區的威脅解除；目前不清楚兩者是否有關。
-
-綜合路透社與法新社報導，隸屬英國海軍的「英國海事貿易行動辦公室」(UKMTO)表示，事發地點是沙烏地阿美石油公司(Saudi Aramco)位於吉贊(Jazan)的煉油廠，目前未發現對環境造成影響。UKMTO指出，這項通報來自經查證的消息來源，但未提供進一步細節。
-
-沙國民防當局30日稍早針對潛在危險，向南部的吉贊地區發布警報，幾分鐘後表示威脅已經解除，但並未說明是什麼威脅，也未透露是否有設施受到影響。
-
-UKMTO在民防警報發布後發表聲明，目前還不清楚警報和油輪遇襲是否有關。對於UKMTO的通報，沙國政府媒體辦公室未立即回應置評請求。
-
-吉贊位於紅海(Red Sea)沿岸，與葉門接壤，當地這座煉油廠每天可處理40萬桶原油。
-
-葉門親伊朗的青年運動(Houthis)29日宣稱對沙國發動4起攻擊，目標包括南部納吉蘭(Najran)和吉贊地區的能源設施、揚布(Yanbu)以東的一座沙烏地阿美輸油泵站，以及艾卜哈國際機場(Abha International Airport)。
-
-揚布是沙國在紅海的重要石油出口樞紐。沙國當局並未立即證實青年運動的說法。
-
-青年運動還呼籲立即撤空沙國紅海沿岸港口，並要求國際航運公司取消前往當地的航程，警告不配合的船隻可能成為攻擊目標。
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台

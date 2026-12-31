@@ -1,3 +1,19 @@
+### 2026 年澳洲及國際新聞大事回顧
+
+*2026-12-31 12:07*
+
+在今集【大眾論壇】， 鄺美玲和梁焱剛回為大家回顧過去一年本地及世界大事。 #sbsaudiopodcast
+
+
+---
+### 【新州 HSC】父母零施壓 成滿分港產女狀元「最強後盾」
+
+*2026-12-31 11:57*
+
+今年新州高中文憑試（HSC）考獲 ATAR 滿分及 7 科全優的港產女狀元鄭康瑜（Abigail），在接受【職．夢．人】專訪時，分享了她對父母「零施壓」的感激之情，否則她未必能考取佳績。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### SBS廣東話新聞 (2026 年 12 月 31 日)
 
 *2026-12-31 11:06*
@@ -779,19 +795,3 @@ Practise speaking the dialogue from episode #125 Returning or exchanging an item
 *2026-12-17 23:09*
 
 日本人瑞多，也是全球人口老化問題嚴重的國家之一。隨著長者人口持續增加，獨居長者住屋問題日益受關注。原來單身長者想在日本租屋，不是一件容易的事。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS 晚間新聞 (2026 年 12 月 17 日)
-
-*2026-12-17 18:30*
-
-請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 家中應急物資儲備充足嗎？
-
-*2026-12-17 15:54*
-
-超市巨頭 Woolworths 遭受網絡攻擊後，造成部份食品及貨物供應不足，或供應鏈中斷。大家認為自己在應急儲備方面，是否準備充足？ #sbsaudiopodcast #sbscantonese #cantonese

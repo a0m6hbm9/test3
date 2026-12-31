@@ -1,3 +1,13 @@
+### NT projects that were delivered and delayed in 2026
+
+*2026-12-31 01:25｜Olivana Lathouris*
+
+The NT often has the reputation for taking its time to deliver on what its residents are asking for. So with another year having come and gone, the ABC takes a look at which of the big-ticket items for 2026 were delivered, and which were delayed.
+
+標籤：State and Territory Government、State and Territory Elections
+
+
+---
 ### Youths post video on social media of allegedly stolen car being rolled
 
 *2026-12-31 00:49｜Courtney Barrett Peters*
@@ -233,13 +243,3 @@ Our quiz-apalooza will help you send off 2026 with a bang. May your score be as 
 From Sesame Street favourites to Fraggle Rock and The Dark Crystal, Jim Henson's puppets have delighted generations and are on display in a world-exclusive exhibition in Brisbane.
 
 標籤：Art、Visual Art、Arts, Culture and Entertainment、Libraries, Museums and Galleries、Movies、Television
-
-
----
-### Captain Cummins says MCG Test ended with best two days of the series
-
-*2026-12-30 19:21*
-
-Australia may have been saved by the rain in Melbourne, but captain Pat Cummins believes his side has momentum going into next week's final Test in Sydney.
-
-標籤：Cricket、Sport

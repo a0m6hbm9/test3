@@ -792,6 +792,28 @@ Bốc xếp hàng hóa xuất khẩu ở cảng Container Quốc tế Hải Phò
 
 
 ---
+### 中东冲突：多艘油轮在海湾地区遭袭
+
+*2026-12-23 03:41*
+
+打印
+
+星期三, 23/12/2026, 10:41
+
+\[VOVWORLD\] - 海湾地区针对商船的袭击事件持续升级，至少四艘油轮和一艘货船在伊拉克和阿联酋沿海发生的独立事件中遭到袭击，引发了人们对这一战略区域海上安全的担忧。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/23.12_fms_9_0.jpg"></div>
+
+一艘油轮在霍尔木兹海峡遭到袭击并起火。图片来源：Reuters。
+
+12月22日在伊拉克水域，油轮“三叉戟9号”（MT TRIDENT 9）遭到无人机袭击。伊拉克军方报告称，在船上发现了一个可疑物体，据信是一枚未爆炸的炸弹。专业小组已被部署处理该事件。
+
+同一天，悬挂巴拿马国旗的“奥菲莉亚1号”（OPHELIA1）在巴士拉港附近被无人机袭击另一艘船只产生的碎片击中。该事件仅造成一些窗户破碎，无人伤亡。此前，另一艘油轮在伊拉克法奥港东南方向也遭到两个不明物体的袭击。
+
+与此同时，在阿联酋水域，一艘液化天然气（LNG）运输船在霍尔法坎东南约13公里处被不明物体撞击，导致船上起火。附近另一艘货船也被击中，但没有人员伤亡报告。
+
+
+---
 ### 黎明兴抵达桂林，开始出席澜湄合作领导人会议
 
 *2026-12-27 07:02*
@@ -1127,6 +1149,82 @@ VOV5、丽芝、明玉
 <div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/mua_dong_18.jpg"></div>
 
 在感恩墙、留言簿上，国内外公众向为国家独立、自由奉献青春和生命的人表达感恩。摄影：丽芝。
+
+
+---
+### 2026年越南国际防务展开幕
+
+*2026-12-10 13:50*
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/vov5-tet.svg"></div>
+
+Thứ năm, 10/12/2026, 20:50
+
+叶草、志方
+
+\[VOVWORLD\] - 2026年越南国际防务展于12月10日至14日在河内嘉林机场举行，主题为“和平·友好·合作共促发展”。
+
+今年，越南国际防务展规模大于前两届，吸引44个国家的约80个国际代表团前来参观。
+
+这不仅是展示现代国防工业成就和产品的平台，更为越南与各国、国际伙伴交流、对接和推动合作提供机会。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh1.jpg"></div>
+
+12月10日上午在防务展开幕式上，越共中央总书记、国家主席苏林和政府副总理、国防部长潘文江大将检阅仪仗队。图片来源：VOV，摄影：叶草。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh2.jpg"></div>
+
+开幕式上，各位代表和各种力量出席升旗仪式。摄影：志方。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh3.jpg"></div>
+
+越共中央总书记、国家主席苏林、各国代表和41个受邀代表团代表出席防务展。图片来源：VOV，摄影：叶草。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh4.jpg"></div>
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh5.jpg"></div>
+
+防空空军部队直升机编队悬挂国旗飞越河内天空。摄影：志方。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh6.jpg"></div>
+
+悬挂国旗的无人机（UAV）在2026年越南国际防务展上进行飞行表演。摄影：志方。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh7.jpg"></div>
+
+越南人民军各种力量，其中包括维和力量官兵。摄影：志方。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh8.jpg"></div>
+
+特种部队武术表演。摄影：志方。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh9.jpg"></div>
+
+开幕式的亮点是“越南高飞”艺术演出及其中扶董天王乘铁马升天的形象。节目主要表现扶董天王传说和越南民族建国卫国历史。摄影：志方。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh10.jpg"></div>
+
+5V27-VT防空导弹，这是S-125 Pechora防空系统导弹的现代升级版。摄影：志方。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh11.jpg"></div>
+
+多种现代化军事装备、器材在展览上展示。摄影：志方。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh12.jpg"></div>
+
+展览介绍越南48种新器材，并首次为参观者设置国防、军事游戏体验区。摄影：志方。
+
+<div align="center"><img src="https://i0.wp.com/vovworld.vn/sites/default/files/2026-12/bq_10.12_psa_qp_anh13.jpg?w=800&ssl=1&quality=75"></div>
+
+总面积约12万3800平方米，是三届中最大的一届，2026年越南国际防务展是介绍越南和世界国防工业成就的平台……
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh14.jpg"></div>
+
+……也是国际伙伴与越南会面、交流之地。摄影：志方。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh15.1.png"></div>
+
+参展各国国旗在风中飘扬。摄影：志方。
 
 
 ---
@@ -1955,6 +2053,24 @@ Thứ năm, 10/09/2026, 14:57
 2027年，光平乡将加强对党和国家在就业支持、教育、卫生、住房、清洁用水、环境卫生和社会援助等方面的政策和指导方针的宣传。特别是，将继续鼓励村民在经济发展和可持续减贫方面增强自力更生的能力。（完）
 
 来源: vov
+
+
+---
+### 胡志明市提出出口加工区引资45亿美元的目标
+
+*2026-12-29 07:04*
+
+打印
+
+星期二, 29/12/2026, 14:04
+
+\[VOVWORLD\] - 胡志明市提出出口加工区引资45亿美元的目标
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/29.12-fms-5.jpg"></div>
+
+图片来源：Thanh Vũ/TTXVN
+
+胡志明市出口加工区和工业区管理委员会（HEPZA）28日表示，胡市确定了2027年出口加工区和工业区吸引约45亿美元投资的 目标，投资密度为每公顷800万至1000万美元。重点不仅在于吸引大型高科技项目，还在于重组主力产业，按照绿色、智能和可持续方向转变增长模式。 胡市出口加工区和工业区管理委员会主任裴明智表示，2027年将集中审批21个工业区，总面积约1.8万公顷；同时，向市人民委员会提交关于出口加工区和工业区转型的提案，结合重组主力产业、发展高科技产业、生态产业以及新一代智慧工业区。 胡市优先吸引世界大型科技集团和企业，瞄准高附加值、环境友好和具有战略性的领域。胡志明市致力于提高招商引资质量，有效利用工业用地基金，推动技术革新，形成现代化、高竞争力的工业生态系统，满足绿色增长和可持续发展要求。
 
 
 ---

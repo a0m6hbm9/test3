@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-31T00:58:09+00:00</updated>
+  <updated>2026-12-31T01:18:06+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -91,6 +91,16 @@
     <published>2026-12-30T16:12:12+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm2kkvd35dldo</id>
+    <title>California's Rose Parade postponed for first time ever over relentless storm</title>
+    <updated>2026-12-31T01:09:09+00:00</updated>
+    <content type="html"><![CDATA[<p>It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm2kkvd35dldo"/>
+    <summary>It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.</summary>
+    <published>2026-12-31T01:09:09+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c68jj04n48meo</id>
     <title>Boss of Gucci owner apologises after saying they 'milk' big spenders like cows</title>
     <updated>2026-12-30T16:27:31+00:00</updated>
@@ -119,16 +129,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c6877pgrel7jo"/>
     <summary>Alexandr Wang apologised for his language and said his comments had been taken "out of context".</summary>
     <published>2026-12-30T15:32:19+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cwm22j2y36jyo</id>
-    <title>'Delirious' tourist trapped on mountain rescued after Royal Marines hear cry for help</title>
-    <updated>2026-12-30T13:11:10+00:00</updated>
-    <content type="html"><![CDATA[<p>Three commandos were on an afternoon hike in Eryri National Park, also known as Snowdonia, when they heard a cry of “help”.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwm22j2y36jyo"/>
-    <summary>Three commandos were on an afternoon hike in Eryri National Park, also known as Snowdonia, when they heard a cry of “help”.</summary>
-    <published>2026-12-30T13:11:10+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/articles/cre33l4leyvyo</id>
@@ -181,6 +181,16 @@
     <published>2026-12-30T18:33:47+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cwddd7l337pqo</id>
+    <title>Can the food we eat boost our mood?</title>
+    <updated>2026-12-31T01:18:06+00:00</updated>
+    <content type="html"><![CDATA[<p>There is a deep connection between our mind and our gut - so could the right foods boost our mental health?
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cwddd7l337pqo"/>
+    <summary>There is a deep connection between our mind and our gut - so could the right foods boost our mental health?</summary>
+    <published>2026-12-31T01:18:06+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c9gkkg7pr32no</id>
     <title>Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack</title>
     <updated>2026-12-30T18:49:24+00:00</updated>
@@ -199,16 +209,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c6n839e57d0no"/>
     <summary>From trains and supermarkets to GPs and dentists, here's all you need to know about the New Year period.</summary>
     <published>2026-12-30T02:22:06+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/videos/cr7443w7kyp7o</id>
-    <title>Watch: Combining life on Kyiv's front line and backstage at the ballet</title>
-    <updated>2026-12-30T13:02:34+00:00</updated>
-    <content type="html"><![CDATA[<p>Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cr7443w7kyp7o"/>
-    <summary>Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.</summary>
-    <published>2026-12-30T13:02:34+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmge3p7j7x7go</id>
@@ -261,6 +261,16 @@
     <published>2026-12-30T15:34:27+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cwm22j2y36jyo</id>
+    <title>'Delirious' tourist trapped on mountain rescued after Royal Marines hear cry for help</title>
+    <updated>2026-12-30T13:11:10+00:00</updated>
+    <content type="html"><![CDATA[<p>Three commandos were on an afternoon hike in Eryri National Park, also known as Snowdonia, when they heard a cry of “help”.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cwm22j2y36jyo"/>
+    <summary>Three commandos were on an afternoon hike in Eryri National Park, also known as Snowdonia, when they heard a cry of “help”.</summary>
+    <published>2026-12-30T13:11:10+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm788e8ppjjxo</id>
     <title>Reform says it would sell Channel 4 to help fund stripped back</title>
     <updated>2026-12-30T22:00:12+00:00</updated>
@@ -289,16 +299,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko"/>
     <summary>Kiran Kaur will have a hearing to challenge a judge's decision which prevented her seeking an appeal against her deportation.</summary>
     <published>2026-12-30T18:35:33+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o</id>
-    <title>Bishop says more than 30 Christians beheaded in Mozambique</title>
-    <updated>2026-12-30T15:35:16+00:00</updated>
-    <content type="html"><![CDATA[<p>The latest attacks have drawn condemnation from countries around the world.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o"/>
-    <summary>The latest attacks have drawn condemnation from countries around the world.</summary>
-    <published>2026-12-30T15:35:16+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckn99v0r0z3go</id>
@@ -364,10 +364,10 @@
     <id>https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo</id>
     <title>A sliding doors moment - so will the real Liverpool now stand up?</title>
     <updated>2026-12-31T00:58:09+00:00</updated>
-    <content type="html"><![CDATA[<p>Tyrone Mings' red card helped Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over persistent flaws.
+    <content type="html"><![CDATA[<p>Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo"/>
-    <summary>Tyrone Mings' red card helped Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over persistent flaws.</summary>
+    <summary>Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.</summary>
     <published>2026-12-31T00:58:09+00:00</published>
   </entry>
   <entry>

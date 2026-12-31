@@ -386,8 +386,6 @@ KOSPI收盘报5177.80点，较前一交易日下跌60.64点。
 
 12月29日，外交部领事安全局局长柳秉锡（左一）主持召开外交部与驻古巴大使馆的联合情况检查会。 韩联社/外交部供图（图片严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123103940088100_P2.jpg&q=75"></div><p align="center"><em>光化门广场爱心温度塔</em></p>
-
 
 ---
 ### 韩国国会通过驻外维和部队派遣期限延长案
@@ -403,8 +401,6 @@ KOSPI收盘报5177.80点，较前一交易日下跌60.64点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914610001300_P4.jpg&q=75"></div>
 
 12月29日，在首尔汝矣岛，韩国国会召开全体会议。 韩联社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123103940088100_P2.jpg&q=75"></div><p align="center"><em>光化门广场爱心温度塔</em></p>
 
 
 ---
@@ -458,8 +454,6 @@ KOSPI收盘报5177.80点，较前一交易日下跌60.64点。
 
 资料图片：5月26日，在庆尚南道昌原市，韩国总统李在明出席未来国防战略委员会第一次会议，并听取有关核动力潜艇研发计划的报告。 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123015180088100_P2.jpg&q=75"></div><p align="center"><em>朝鲜撤走边境火炮</em></p>
-
 
 ---
 ### 韩国第一代国产护卫舰全部退役
@@ -494,8 +488,6 @@ KOSPI收盘报5177.80点，较前一交易日下跌60.64点。
 
 12月29日，外交部领事安全局局长柳秉锡（左一）主持召开外交部与驻古巴大使馆的联合情况检查会。 韩联社/外交部供图（图片严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123015180088100_P2.jpg&q=75"></div><p align="center"><em>朝鲜撤走边境火炮</em></p>
-
 
 ---
 ### 韩宪院现有审判庭将审理最高院长弹劾案 无法官回避
@@ -511,8 +503,6 @@ KOSPI收盘报5177.80点，较前一交易日下跌60.64点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228003300881_01_i_P4.jpg&q=75"></div>
 
 12月28日，在宪法法院前，警力正在执勤。 韩联社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123015180088100_P2.jpg&q=75"></div><p align="center"><em>朝鲜撤走边境火炮</em></p>
 
 
 ---
@@ -560,8 +550,6 @@ KOSPI收盘报5177.80点，较前一交易日下跌60.64点。
 
 12月28日，任雄淳（右）发文介绍与美国驻韩大使米歇尔·斯蒂尔会见情况。 任雄淳社交平台X账号截图（图片严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123015180088100_P2.jpg&q=75"></div><p align="center"><em>朝鲜撤走边境火炮</em></p>
-
 
 ---
 ### 韩新型宙斯盾驱逐舰“茶山丁若镛”号正式入列
@@ -594,7 +582,7 @@ KOSPI收盘报5177.80点，较前一交易日下跌60.64点。
 
 资料图片：当地时间12月19日，在美国佛罗里达州瓦科达哈契湿地公园，韩国总统李在明与随行记者团座谈。 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123103940088100_P2.jpg&q=75"></div><p align="center"><em>光化门广场爱心温度塔</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123015180088100_P2.jpg&q=75"></div><p align="center"><em>朝鲜撤走边境火炮</em></p>
 
 
 ---
@@ -615,8 +603,6 @@ KOSPI收盘报5177.80点，较前一交易日下跌60.64点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F28%2FPYH2026122806350001300_P4.jpg&q=75"></div>
 
 12月28日，在青瓦台，韩国总统李在明（左）向国情院院长康锦实颁发任命书。 韩联社/青瓦台供图（图片严禁转载复制）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123015180088100_P2.jpg&q=75"></div><p align="center"><em>朝鲜撤走边境火炮</em></p>
 
 
 ---
@@ -658,8 +644,6 @@ KOSPI收盘报5177.80点，较前一交易日下跌60.64点。
 
 据朝中社12月30日报道，朝鲜第十五届最高人民会议第二次会议于28日至29日在平壤议事堂举行。图为最高人民会议常委会委员长朱昌日29日在会上致闭幕词。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123015180088100_P2.jpg&q=75"></div><p align="center"><em>朝鲜撤走边境火炮</em></p>
-
 
 ---
 ### 详讯：金正恩出席最高人民会议 对美示好对韩排斥
@@ -692,8 +676,6 @@ KOSPI收盘报5177.80点，较前一交易日下跌60.64点。
 
 据朝中社12月30日报道，朝鲜第十五届最高人民会议第二次会议于28日至29日在平壤议事堂举行，国务委员会委员长金正恩（中）发表施政演说。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123015180088100_P2.jpg&q=75"></div><p align="center"><em>朝鲜撤走边境火炮</em></p>
-
 
 ---
 ### 15：30外汇汇率:1美元=1333.0韩元
@@ -724,8 +706,6 @@ KOSPI收盘报5177.80点，较前一交易日下跌60.64点。
 
 KOSPI开盘报5160.62点，较前一交易日下跌77.82点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123103940088100_P2.jpg&q=75"></div><p align="center"><em>光化门广场爱心温度塔</em></p>
-
 
 ---
 ### 股市开盘:KOSDAQ▼2.96
@@ -733,8 +713,6 @@ KOSPI开盘报5160.62点，较前一交易日下跌77.82点。
 *2026-12-30 09:01｜中文新闻组*
 
 KOSDAQ开盘报758.84点，较前一交易日下跌2.96点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123103940088100_P2.jpg&q=75"></div><p align="center"><em>光化门广场爱心温度塔</em></p>
 
 
 ---
@@ -744,8 +722,6 @@ KOSDAQ开盘报758.84点，较前一交易日下跌2.96点。
 
 KOSDAQ收盘报761.80点，较前一交易日上升24.10点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123103940088100_P2.jpg&q=75"></div><p align="center"><em>光化门广场爱心温度塔</em></p>
-
 
 ---
 ### 股市收盘：KOSPI▲99.35
@@ -753,8 +729,6 @@ KOSDAQ收盘报761.80点，较前一交易日上升24.10点。
 *2026-12-29 15:33｜中文新闻组*
 
 KOSPI收盘报5238.44点，较前一交易日上升99.35点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123015180088100_P2.jpg&q=75"></div><p align="center"><em>朝鲜撤走边境火炮</em></p>
 
 
 ---
@@ -781,8 +755,6 @@ PARATA航空邀请中国旅游业人士来韩开展旅游考察交流活动。 P
 PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初期，中国出发航班的预订率已达90%，乘客中中国籍旅客占比较高。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229002100881_02_i_P4.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123103940088100_P2.jpg&q=75"></div><p align="center"><em>光化门广场爱心温度塔</em></p>
 
 
 ---
@@ -817,5 +789,3 @@ KOSPI开盘报5181.18点，较前一交易日上升42.09点。
 *2026-12-29 09:01｜中文新闻组*
 
 KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123015180088100_P2.jpg&q=75"></div><p align="center"><em>朝鲜撤走边境火炮</em></p>
