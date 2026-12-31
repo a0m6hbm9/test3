@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-31T09:34:08+00:00</updated>
+  <updated>2026-12-31T10:33:42+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -23,12 +23,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwlyy8dexke3o</id>
     <title>Dozens feared dead after avalanche buries Kashmir village</title>
-    <updated>2026-12-31T09:34:08+00:00</updated>
-    <content type="html"><![CDATA[<p>Rescue teams are trying to reach the area and the death toll has not yet been confirmed.
+    <updated>2026-12-31T10:33:42+00:00</updated>
+    <content type="html"><![CDATA[<p>At least 28 people have been killed and more than 60 missing after a massive avalanche struck Kashmir.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cwlyy8dexke3o"/>
-    <summary>Rescue teams are trying to reach the area and the death toll has not yet been confirmed.</summary>
-    <published>2026-12-31T09:34:08+00:00</published>
+    <summary>At least 28 people have been killed and more than 60 missing after a massive avalanche struck Kashmir.</summary>
+    <published>2026-12-31T10:33:42+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cr622xg3x9z9o</id>
@@ -61,14 +61,14 @@
     <published>2026-12-31T04:15:32+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cr1eegddg6ewo</id>
-    <title>Household energy bills forecast to fall in spring - but by just 1%</title>
-    <updated>2026-12-31T09:21:59+00:00</updated>
-    <content type="html"><![CDATA[<p>Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.
+    <id>https://www.bbc.co.uk/news/articles/c39ww88kpjpro</id>
+    <title>UK woman trafficked to Epstein ranch, New Mexico investigation alleges</title>
+    <updated>2026-12-31T10:11:44+00:00</updated>
+    <content type="html"><![CDATA[<p>A new report into pedophile financier Jeffery Epstein's ranch in New Mexico has uncovered Andrew Mountbatten Windsor allegedly visited.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cr1eegddg6ewo"/>
-    <summary>Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.</summary>
-    <published>2026-12-31T09:21:59+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c39ww88kpjpro"/>
+    <summary>A new report into pedophile financier Jeffery Epstein's ranch in New Mexico has uncovered Andrew Mountbatten Windsor allegedly visited.</summary>
+    <published>2026-12-31T10:11:44+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6lyy4qlpq10o</id>
@@ -91,14 +91,14 @@
     <published>2026-12-31T00:10:50+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo</id>
-    <title>Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on</title>
-    <updated>2026-12-31T00:07:05+00:00</updated>
-    <content type="html"><![CDATA[<p>Questions are being raised about Britain's energy security and the system's increasing cost.
+    <id>https://www.bbc.co.uk/news/articles/cr1eegddg6ewo</id>
+    <title>Household energy bills forecast to fall in spring - but by just 1%</title>
+    <updated>2026-12-31T09:21:59+00:00</updated>
+    <content type="html"><![CDATA[<p>Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo"/>
-    <summary>Questions are being raised about Britain's energy security and the system's increasing cost.</summary>
-    <published>2026-12-31T00:07:05+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cr1eegddg6ewo"/>
+    <summary>Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.</summary>
+    <published>2026-12-31T09:21:59+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo</id>
@@ -171,6 +171,16 @@
     <published>2026-12-31T01:57:48+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo</id>
+    <title>Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on</title>
+    <updated>2026-12-31T00:07:05+00:00</updated>
+    <content type="html"><![CDATA[<p>Questions are being raised about Britain's energy security and the system's increasing cost.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo"/>
+    <summary>Questions are being raised about Britain's energy security and the system's increasing cost.</summary>
+    <published>2026-12-31T00:07:05+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c8933pzyr930o</id>
     <title>Susan Boyle: 'There's more to come - I want to sing the James Bond theme'</title>
     <updated>2026-12-31T06:03:37+00:00</updated>
@@ -179,16 +189,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c8933pzyr930o"/>
     <summary>The Scottish singer's remarkable recovery from a stroke has given her a new lease of life and big ambitions.</summary>
     <published>2026-12-31T06:03:37+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmwy07x8xn96o</id>
-    <title>Bonding at Bite Club: The shark attack survivor group you hope to never join</title>
-    <updated>2026-12-30T19:17:46+00:00</updated>
-    <content type="html"><![CDATA[<p>Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmwy07x8xn96o"/>
-    <summary>Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.</summary>
-    <published>2026-12-30T19:17:46+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/c6233085kvjpo</id>
@@ -233,12 +233,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o</id>
     <title>Al Jazeera cameraman killed in drone strike on hotel in Sudan</title>
-    <updated>2026-12-31T06:32:41+00:00</updated>
+    <updated>2026-12-31T10:21:51+00:00</updated>
     <content type="html"><![CDATA[<p>Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o"/>
     <summary>Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.</summary>
-    <published>2026-12-31T06:32:41+00:00</published>
+    <published>2026-12-31T10:21:51+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo</id>
@@ -362,7 +362,7 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo</id>
-    <title>A sliding doors moment - so will the real Liverpool now stand up?</title>
+    <title>A sliding-doors moment - so will the real Liverpool now stand up?</title>
     <updated>2026-12-31T00:58:09+00:00</updated>
     <content type="html"><![CDATA[<p>Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.
 </p>]]></content>
@@ -391,13 +391,23 @@
     <published>2026-12-31T09:00:18+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo</id>
-    <title>Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre Ibrox red card</title>
-    <updated>2026-12-31T00:06:24+00:00</updated>
-    <content type="html"><![CDATA[<p>Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances at Ibrox on Wednesday, but was he a victim of miscommunication?
+    <id>https://www.bbc.co.uk/sport/cricket/articles/c370059vk9r2o</id>
+    <title>Dropped spinner Lyon in Australia plans for India</title>
+    <updated>2026-12-31T10:29:16+00:00</updated>
+    <content type="html"><![CDATA[<p>Nathan Lyon remains in Australia's plans for their Test tour of India despite being dropped for the series against New Zealand, says head coach Andrew McDonald.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo"/>
-    <summary>Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances at Ibrox on Wednesday, but was he a victim of miscommunication?</summary>
-    <published>2026-12-31T00:06:24+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/c370059vk9r2o"/>
+    <summary>Nathan Lyon remains in Australia's plans for their Test tour of India despite being dropped for the series against New Zealand, says head coach Andrew McDonald.</summary>
+    <published>2026-12-31T10:29:16+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo</id>
+    <title>Maguire penalty award at Arsenal was incorrect - panel</title>
+    <updated>2026-12-31T10:02:13+00:00</updated>
+    <content type="html"><![CDATA[<p>Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on 2 December, the Premier League's Key Match Incidents Panel rules.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo"/>
+    <summary>Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on 2 December, the Premier League's Key Match Incidents Panel rules.</summary>
+    <published>2026-12-31T10:02:13+00:00</published>
   </entry>
 </feed>

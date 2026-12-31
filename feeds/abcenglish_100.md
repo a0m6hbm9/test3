@@ -10,7 +10,7 @@ US rapper Future is accused of raping and assaulting an ex-girlfriend over sever
 ---
 ### At least 60 people feared buried under avalanche in Indian Kashmir valley
 
-*2026-12-31 08:38*
+*2026-12-31 08:38｜Bhat Burhan*
 
 Officials say a rescue operation is underway and they there are coordinating with teams on the ground to facilitate relief operations.
 
@@ -208,11 +208,11 @@ In a statement to the ASX, Woolworths puts the cost of the early December cyber 
 
 
 ---
-### Revellers flock to secure prime New Year's Eve fireworks spots
+### New Year's Eve parties in full swing as Australia prepares to welcome 2027
 
 *2026-12-31 01:36*
 
-Revellers have braved dreary weather to secure a prime viewing spot for the Sydney Harbour New Year's Eve fireworks, ahead of celebrations taking place across the country to mark the start of 2027.
+New Year's Eve parties around Australia are in full swing, as revellers swarmed to Sydney Harbour for the city's world-famous fireworks show and a concert from Icehouse.
 
 標籤：New Year、Arts Events
 

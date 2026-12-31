@@ -618,6 +618,122 @@ SOURCE: Slovenian Tourist Board
 
 
 ---
+### MyOKU Fest登场：巴生巨盟为残障群体搭建展才创业舞台
+
+*2026-12-10 12:14｜BERNAMA*
+
+MyOKU Fest登场：巴生巨盟为残障群体搭
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57d8451a4c3fd8db90a2812e891d67476b1a26a720f6a&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5bacd0d8ce43e152483be5750aaf78bb6b1a272ee1491&q=75"></div>
+
+（吉隆坡10日马新社讯）配合国际残障人士日，巴生巨盟批发城（GM Klang）举办MyOKU Fest 2026，汇集24名残障创业者展示各自的产品与创意，展现他们的多元才能与创业潜力。
+
+这项为期2天的活动是于本月5至6日在GM Klang的文创空间Port Seni举行，由GM Klang、雪州MyOKU企业家合作社及巴生王城市政厅（MBDK）社区发展部联办。
+
+GM Klang总经理陈向慧指出，残障人士不仅是需要社会援助的群体，也是具备创业能力、艺术才华及专业技能的社会一份子。
+
+她说，社会应给予残障人士更多机会，让他们展示本身的作品与能力，从而协助他们拓展市场、建立人脉及发掘发展潜力。
+
+“我们不希望社会仅将残障人士视为接受援助的群体。他们同样是创业者、艺术工作者，也是拥有才华与技能的人才，有自己的产品，也具备持续发展的潜力。
+
+“通过此类举措，GM Klang希望让更多残障人士的才华与产品获得市场关注，同时协助他们拓展人脉与合作网络，为未来的发展开拓更多可能。”
+
+她指出，选择Port Seni作为此次活动的主要场地也别具意义，这个文创空间正是以艺术、文化、社区及本地创业为核心理念而打造。
+
+“Port Seni的设立旨在为人才、创意与社区提供一个展示及交流的平台，让更多社会大众认识他们。
+
+“MyOKU Fest 2026延续了这一理念，让残障人士的创意与创业成果融入一个更具活力、包容性与多元性的社区环境。”
+
+本次活动内容包括残障创业者产品展销、残疾人士乐队特别表演、雪州国家文化与艺术局呈献的文化表演，以及艺术活动和创意工作坊。
+
+其中，“才艺表演舞台”（Pentas Ekspresi Bakat）成为当天的一大亮点，该环节一共有16名参与者登台，通过歌唱、舞蹈及其他创意表演展现才华。
+
+標籤：MyOKU Fest登场：巴生巨盟为残障群体搭建展才创业舞台、news malaysia
+
+
+---
+### J&T Express 吉兰丹转运中心启用 包裹处理能力提升140%
+
+*2026-12-09 15:26｜BERNAMA*
+
+J&T Express 吉兰丹转运中心启用 包裹处
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fea5f0d694e50617d9ce8ee7043c63b236b19019e9995e&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb4279f08971c7ac171524b37287eb97d6b1902002ca55&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdde45429aec81152cf7ed75b72ce21386b1902457d5e4&q=70"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0239aabfc9028766ab7e9c4e91d86ad46b1902a210844&q=75"></div>
+
+（哥打峇鲁9日马新社讯）J&T Express马来西亚在吉兰丹设立的新转运中心正式启用，预计可将当地包裹处理能力提升约140%，同时缩短包裹配送时间，进一步加强吉兰丹州的物流服务网络。
+
+这项耗资5000万令吉的投资计划，占地约13万5000平方尺，并引进先进自动化设备，以提升包裹处理效率及整体营运能力。新转运中心投入运作后，寄往吉兰丹的平均包裹配送时效也改善了10.4%。
+
+目前，该中心支援吉兰丹州内40家J&T Express分行及21家加盟合作伙伴，为当地商家及电子商务卖家提供物流支援。项目也创造约350个就业机会，让当 地居民有机会参与物流行业发展，同时带动地方就业。
+
+J&T Express 马来西亚首席执行员刘伟盛在开幕仪式上表示，该分拣中心的启用是公司进一步强化东海岸物流网络的重要一步，同时也将支持吉兰丹州商业及 电子商务领域的发展。
+
+他说：“新设施不只是为了满足公司的营运需求，更重要的是建立更完善的物流网络，为本地商家、加盟合作伙伴及电子商务卖家提供更好的支援，并持续提 升服务效率与品质。
+
+“我们期待与吉兰丹州政府及相关机构保持紧密合作，共同推动州内经济发展，进一步完善当地物流与电子商务生态圈。”
+
+吉兰丹州投资、工业、人力资源、贸易及企业发展行政议员拿督莫哈末阿尼占 也对这项投资表示肯定，认为新转运中心将为当地物流发展及社区带来正面效益。
+
+他说：“新转运中心的设立，是配合电子商务成长、加强吉兰丹物流网络的重要 一步。它不仅能让包裹更有效率地送达州内各地，也为当地居民创造就业机会。
+
+“这项投资所带来的效益不局限于物流服务，也有望惠及周边商家、本地供应商 及相关服务业者，为吉兰丹州整体经济发展作出贡献。”
+
+出席开幕仪式的嘉宾包括吉兰丹州消拯局局长法汉苏菲安，以及马来西亚皇家警察哥打峇鲁警区总部罪案防范与社区安全组主任海鲁阿祖拉。
+
+J&T Express 马来西亚表示，吉兰丹转运中心的启用，是公司持续加强全国物流基础设施的一部分，未来将继续配合国内电子商务市场的发展，提升物流服务能力。
+
+標籤：J&T Express 吉兰丹转运中心启用 包裹处理能力提升140%、news malaysia
+
+
+---
+### 青少年染毒人数微降仍不能松懈 · 禁毒组织：防毒教育应从小扎根
+
+*2026-12-08 18:12｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F269bbbdc86a3d12ab9f9942901ea6d656b17d7f3d055b&q=75"></div>
+
+（吉隆坡8日马新社讯）尽管13至18岁染毒青少年已有下降趋势，但禁毒组织提醒，仍须加强青少年预防教育，协助他们建立正确价值观及判断能力，以免受到毒品诱惑。
+
+禁毒及社会公益组织指出，面对电子烟、毒品及非传染性疾病对下一代带来的威胁，单靠政府或个别机构的努力并不足够。
+
+马来西亚防范毒品协会（PEMADAM）培训局主任莫哈末苏海米说，青少年时期是建立正确价值观与判断能力的重要阶段。
+
+“防范毒品不能只是告诉孩子什么不能做，更重要的是让他们明白为什么不能做，以及面对诱惑时如何作出正确的选择。”
+
+配合PEMADAM成立50周年，莫哈末苏海米早前出席“2026年非传染性疾病健康嘉年华”，在会上这么说。
+
+根据大会发给马新社的一篇文告，上述嘉年华会由PEMADAM与公益与关怀平台“梦同行”（Dreams Series）、儿童公益数码化平台ChildESG联办，并获得卫生部及吉隆坡市政厅支持。
+
+国家反毒机构（AADK）的数据显示，2025年全国涉及毒品滥用并接受治疗及康复的人数达19万1832人，较2024年的19万2857人微降约 0.5%。
+
+当中，13至18岁青少年已从2024年的1255人，略降至2025年的1213人（占总数的0.63%）。此外，2025年未录得5至12岁儿童涉毒个案，2024年则有3宗。
+
+另外，嘉年华筹委会主席兼梦同行主席彭伟进指出，预防教育不应等到青少年成为受害者后才展开，而应及早融入家庭、学校及社区。
+
+他强调，相关教育也必须采用年轻一代容易接受的方式传递，以提高他们的防范意识。
+
+他指出，本次嘉年华以联合国可持续发展目标SDG 17“促进目标实现的伙伴关系”为核心，通过娱乐式教育、健康筛检、专家分享及亲子互动，探索可持续的全民预防教育模式。
+
+“我们希望改变的不只是教育内容，更是教育的传递方式，让孩子愿意听、愿意参与，并将所学应用在生活中。”
+
+活动共举办7场专家专题分享，涵盖非传染性疾病预防、财商教育、校园霸凌与法律意识、家庭营养、婴幼儿急救、生命最初1000天及儿童发展早期干预。
+
+本次活动也见证由ChildESG™创办人叶秀菡发起、VIP Media Group开发的大马数码平台ChildESG™首次试点应用，旨在通过人工智能及数码科技连接家庭、学校、企业、政府机构及民间组织，让社会贡献能够被记录、追踪及衡量。
+
+標籤：青少年染毒人数微降仍不能松懈 · 禁毒组织：防毒教育应从小扎根、news malaysia
+
+
+---
 ### 携手UNIMAS办青年理财嘉年华 · 保诚：助年轻人提升理财能力
 
 *2026-11-25 17:56｜BERNAMA*
@@ -662,7 +778,7 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 *2026-09-13 16:21｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5e7bf29149c9c2784f4582548e6cdcb15e9e6f5b769aa&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5e7bf29149c9c2784f4582548e6cdcb15e9e6f5b769aa?w=800&ssl=1&quality=75"></div>
 
 （亚罗士打13日马新社讯）吉打反贪污委员会延扣一名肥料供应公司的董事经理，以协助调查稻米额外复合肥料（Baja 3）供应延误案。
 
@@ -684,7 +800,7 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 *2026-09-14 09:14｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F42f83dd5464eb6a9a3901c0cad57d0415f1fb0f929b46&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/42f83dd5464eb6a9a3901c0cad57d0415f1fb0f929b46?w=800&ssl=1&quality=75"></div>
 
 （布城13日马新社讯）选举委员会主席拿督斯里南兰哈伦说，选委会将胥视修宪情况，研究选区重划事宜。
 
@@ -706,7 +822,7 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 *2026-09-13 15:21｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff32c74b09156c1db9d6d5ba0b3d2b6506aa64b68249d7&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f32c74b09156c1db9d6d5ba0b3d2b6506aa64b68249d7?w=800&ssl=1&quality=75"></div>
 
 （哥打峇鲁13日马新社讯）随着砂拉越内陆地区“飞行医生服务”（FDS）暂停以进行直升机事故调查，卫生部启动替代方案，通过4家执法机构协助展开空中医疗任务，为有医疗需求的居民提供援助。
 
@@ -746,7 +862,7 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 房地部拨642万推环境卫生运动 · 艾曼
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0a5457c14ddc0ac8671582fab2255af35e706307a1848&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/0a5457c14ddc0ac8671582fab2255af35e706307a1848?w=800&ssl=1&quality=75"></div>
 
 （甲抛峇底13日马新社讯）自2021年至今年期间，房屋及地方政府部发放642万7000令吉，在635个地方政府管辖地区推行环境卫生运动。
 
@@ -774,7 +890,7 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 *2026-09-13 17:57｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F23c6b1d4c0ebe714966fd0f64a3ef10963450e10568af&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/23c6b1d4c0ebe714966fd0f64a3ef10963450e10568af?w=800&ssl=1&quality=75"></div>
 
 （乔治市13日马新社讯）随着医疗保险费用上涨，卫生部持续针对医疗服务需求进行规划和预测，以应对政府医院病患人数可能增加的情况。
 
@@ -804,7 +920,7 @@ Medi-Asas旨在让大马人民能获得更可负担且具永续性的医疗保�
 
 *2026-09-13 18:52｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6a7dcc96f8c2456a0518f54a6c6668266aa6279259121&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/6a7dcc96f8c2456a0518f54a6c6668266aa6279259121?w=800&ssl=1&quality=75"></div>
 
 （布城13日马新社讯）环境局强调，任何使用该局官员姓名、职务或资料处理公务，但并非通过规定的官方渠道和程序发出的信函或文件均属无效，也不会被承认为该局的正式文件。
 
@@ -828,7 +944,7 @@ Medi-Asas旨在让大马人民能获得更可负担且具永续性的医疗保�
 
 *2026-09-13 11:03｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0ea8ab8646771d9ffe066d19d885a4016aa61270b03b7&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/0ea8ab8646771d9ffe066d19d885a4016aa61270b03b7?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡13日马新社讯）卫生部长拿督斯里祖基菲里阿末博士说，弄勒浪飞行医生服务（FDS）直升机事故5名罹难者的遗体通过脱氧核糖核酸（DNA）分析鉴定身份之后，已于今早在美里医院法医部移交予家属。
 
@@ -858,7 +974,7 @@ Medi-Asas旨在让大马人民能获得更可负担且具永续性的医疗保�
 
 *2026-09-14 09:15｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F863d22264acf35e9761e85605dd3c2c46aa52886b1c01&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/863d22264acf35e9761e85605dd3c2c46aa52886b1c01?w=800&ssl=1&quality=75"></div>
 
 （美里12日马新社讯）弄勒浪飞行医生服务（FDS）直升机事故的5名罹难者遗体，已于今日分别移交予家属。
 
@@ -884,7 +1000,7 @@ Medi-Asas旨在让大马人民能获得更可负担且具永续性的医疗保�
 
 *2026-09-12 18:21｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F00bb1c560b67ab39431c78f381bbac046aa52276c97e6&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/00bb1c560b67ab39431c78f381bbac046aa52276c97e6?w=800&ssl=1&quality=75"></div>
 
 （江沙12日马新社讯）公共服务委员会至今已填补公共领域逾1000个护士职位空缺，并通过公开面试招募，以加快填补空缺。
 
@@ -916,7 +1032,7 @@ Medi-Asas旨在让大马人民能获得更可负担且具永续性的医疗保�
 
 *2026-09-13 18:52｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F984eff53a2271d3dc65357540c0619e86aa6805acf0bd&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/984eff53a2271d3dc65357540c0619e86aa6805acf0bd?w=800&ssl=1&quality=75"></div>
 
 （新德里13日马新社讯）首相兼财长拿督斯里安华呼吁建立更公平的全球融资体系，并强调任何国家都不应被迫在偿还债务与履行对人民的责任之间作出取舍。
 
@@ -960,7 +1076,7 @@ Medi-Asas旨在让大马人民能获得更可负担且具永续性的医疗保�
 
 *2026-09-13 17:06｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F714e8bc9ba76b5867bc099fc4637055d6aa6676fcce1e&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/714e8bc9ba76b5867bc099fc4637055d6aa6676fcce1e?w=800&ssl=1&quality=75"></div>
 
 （新德里13日马新社讯）首相兼财长拿督斯里安华在第18届金砖国家领导人峰会结束后，启程前往印度南部的喀拉拉邦，展开其印度工作访问的第二站。
 
@@ -980,7 +1096,7 @@ Medi-Asas旨在让大马人民能获得更可负担且具永续性的医疗保�
 
 “Virgo Transport 8”客船失联 · 外交部
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F26b7c351e801802331c3be31eb9cfe3f6899b9eab3039&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/26b7c351e801802331c3be31eb9cfe3f6899b9eab3039?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡13日马新社讯）大马外交部没接获任何有关大马人涉及“Virgo Transport 8”号客船在爪哇海域失联事件的信息。
 
@@ -1503,101 +1619,3 @@ Holafly B2B 直销销售负责人 Davide Ilardi 表示：“员工因公出国�
 本公告所附照片可通过以下链接获取： http://www.globenewswire.com/NewsRoom/AttachmentNg/d354770a-73be-4e46-9f41-59f9e4390a38
 
 標籤：news malaysia
-
-
----
-### 波哥大居民携手为 Ciudad Bolívar 的 200 名儿童带去圣诞欢乐
-
-*2026-12-30 14:59｜BERNAMA*
-
-波哥大居民携手为 Ciudad Bolívar 的 200
-
-哥伦比亚波哥大, Dec 30 (Bernama) -- 今年圣诞季，200 多名波哥大居民携手行动，为 Ciudad Bolívar 的 Sierra Morena 社区 200 名儿童和青少年送去圣诞礼物，展现了集体善举如何为当地社区带来积极而深远的影响。
-
-12 月 17 日至 18 日，全球差价合约 (CFD) 经纪商 PU Prime 通过旗下 Dream Fund 牵头，联合 Fundación Gente 开展了“Comparte la Alegría”活动。活动将当地居民、企业和社区组织凝聚在同一目标之下：让基金会帮扶的每一名儿童都能感受圣诞的喜悦。
-
-从波哥大街头到 Ciudad Bolívar 中心地带
-
-活动始于波哥大街头。音乐、现场演出和节日活动吸引路人暂时停下日常事务的脚步，参与这项公益活动。
-
-200 多名居民积极响应，让基金会帮扶的每一名儿童和青少年都能收到一份圣诞礼物。
-
-在居民们的共同努力下，最终在 Ciudad Bolívar 的 Fundación Gente 举办了一场节日聚会。除了领取礼物，孩子们还体验了面部彩绘和气球造型，并一起享用了社区午餐。活动还邀请孩子们回顾这一年来那些影响自己生活的善举，进一步弘扬了此次庆祝活动所传递的慷慨与奉献精神。 对 Sierra Morena 的儿童和家庭而言，这场聚会让他们有机会共同庆祝，并感受到整个波哥大社区给予的支持。
-
-“ 我们的承诺不只是进行一次性捐助，更在于探索如何携手合作，满足社区的实际需求，为当地居民的生活带来积极影响。 ” PU Prime 代表 Juan Cálad 表示。
-
-此次活动的影响也得到 Fundación Gente 的肯定，该基金会强调企业、社会组织与当地居民之间合作的重要性。
-
-“ 对我们基金会和 Sierra Morena 的家庭而言，这一天的意义远不止收到一份礼物；在这里，我们的儿童和青少年感受到整座城市的关注、重视与支持， ” Fundación Gente 总协调人 Zulmy Viviana Martínez 表示。
-
-Ciudad Bolívar 的这项活动，是 PU Prime 在哥伦比亚持续开展社会责任工作的延续。2026 年早些时候，公司曾向 Chocó 省的 34 户家庭提供人道主义援助。
-
-从 Chocó 到波哥大，这些举措体现了 PU Prime 致力于与当地组织携手合作、回应社区需求，并在核心业务之外创造有意义的社会影响。
-
-这场圣诞庆祝活动不仅为 200 名儿童和青少年带来了欢乐，也展现了企业与社区携手满足社会需求、共建更具包容性未来的潜力。
-
-关于 PU Prime Dream Fund
-
-PU Prime Dream Fund 于 2026 年启动，是一项长期公益项目，致力于通过教育帮助儿童成长。该项目与值得信赖的非政府组织、教育机构和当地社区组织合作，旨在拓展教育机会、消除学习障碍，并帮助儿童充分发挥自身潜能。Dream Fund 秉持透明、问责和儿童保护原则，体现了 PU Prime 超越交易业务范畴，致力于为其服务的社区带来有意义且持久的改变。
-
-Fundación Gente 成立于 2008 年，是一家哥伦比亚非营利基金会，致力于改善弱势群体的生活质量。18 年来，该基金会一直致力于帮助处境困难的个人和家庭，包括儿童、青少年、老年人以及以女性为户主的家庭。通过社会服务、培训和赋能项目，基金会致力于增进福祉、促进社会包容，创造通向美好未来的机会，帮助新一代提升生活质量。
-
-PU Prime 成立于 2015 年，是一家领先的全球金融科技公司，也是值得信赖的差价合约经纪商。目前，公司提供的受监管金融产品涵盖外汇、大宗商品、指数、股票和债券。PU Prime 业务遍及 100 多个国家和地区，应用下载量超过 4,000 万次；公司提供创新的交易平台和整合式跟单交易功能，助力全球交易者满怀信心地实现财务成功。
-
-本公告所附照片可通过以下链接获取： http://www.globenewswire.com/NewsRoom/AttachmentNg/f53efba0-7a0e-4343-8e9a-2aa8827e398e
-
-SOURCE: Pacific Union Seychelles Limited
-
-DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
-
-標籤：波哥大居民携手为 Ciudad Bolívar 的 200 名儿童带去圣诞欢乐、news malaysia
-
-
----
-### YYForce (NASDAQ：YFOR) 完成高管团队组建，为 2027 年全球扩张蓄势
-
-*2026-12-30 14:57｜BERNAMA*
-
-YYForce (NASDAQ：YFOR) 完成高管团队组建
-
-新任首席运营官、首席战略官与首席架构官加入现有管理层，共同执行 2027 增长计划，并推进 YYForce 2030 愿景
-
-新加坡, Dec 30 (Bernama) -- YYForce Inc. (NASDAQ：YFOR，以下简称“YYForce”或“公司”）是一家业务遍及亚洲和中东地区、AI 赋能的一线劳动力、机器人及设施解决方案提供商，今日宣布在 2027 财年到来之前完成核心高管领导团队组建。随着 Robin Leow 博士、Andrew Davison 与 Ren Diao 博士近期履新，分别出任首席运营官、首席战略官与首席架构官，YYForce 的关键领导岗位均已到位，以执行 2027 年增长计划，并推动公司迈向 2030 年长期愿景。
-
-过去一年，YYForce 系统性地加强了运营、战略、技术、财务和人力资本等领域的管理人才储备，以支持公司从区域领先企业向跨国企业 (MNC) 转型。新组建的高管团队汇聚了企业规模化发展、战略扩张、物理 AI 和云原生架构等领域的专业人才：
-
-標籤：YYForce (NASDAQ：YFOR) 完成高管团队组建、为 2027 年全球扩张蓄势、news malaysia
-
-
----
-### HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT”亮相 CES 2027
-
-*2026-12-24 10:27｜BERNAMA*
-
-HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT
-
-拉斯维加斯, Dec 24 (Bernama) -- HKC、KOORUI 和 ANTGAMER 将于 1 月 6 日至 9 日在内华达州拉斯维加斯举办的 CES 2027（2027 年美国拉斯维加斯消费电子展）上，展示面向游戏、娱乐及创意工作领域的全新显示器。HKC 的参展主题“SEE WHAT’S NEXT”（遇见未来）与 CES 2027 的标语“Next Starts Here”（未来由此开始）遥相呼应。
-
-在 30424 号展位，参观者可以体验 HKC 的两项全球首创产品，探索 KOORUI 的显示器产品阵容，并试用 ANTGAMER 最新的电竞显示器。
-
-HKC 将展示全球首款 83.4 英寸 12K 超宽曲面显示器，带来沉浸式全景观看体验。它还将揭晓全球首款 43.8 英寸 24:9 曲面 Mini LED 显示器，其专为 AI 辅助工作流打造，支持内容创作和办公。
-
-KOORUI 将展示一系列游戏显示器，包括一款 27 英寸三模机型。玩家可切换到高分辨率模式，以获得更清晰的画面和更细腻的细节；选择高刷新率模式，以在竞技类游戏中获得更流畅的体验；或选择兼顾两者的平衡模式。该产品阵容还包括 S2741LM，这是一款 4K Mini LED 显示器，因其亮度和对比度广受好评。
-
-ANTGAMER 将展示全球首款原生 1000Hz 游戏显示器，使高刷新率游戏在技术层面继续拓展前沿。另外还将推出多款搭载其自研 HMO 技术的机型，实现出众的动态画面流畅度。ANTGAMER 将为每一位电竞玩家带来专业级游戏体验。
-
-HKC、KOORUI 和 ANTGAMER 诚邀全球客户、商业合作伙伴、媒体代表和行业专业人士莅临联合展位，体验最新显示技术，探索合作机遇。
-
-日期： 2027 年 1 月 6 日至 9 日 场地： Las Vegas Convention Center (LVCC), South Hall 1 展位： 30424 地址： 3150 Paradise Road, Las Vegas, NV 89109, USA
-
-HKC 是一家显示技术公司，专注于显示器及其他显示产品的研发与制造。通过持续的研究和产品创新，HKC 为全球客户和合作伙伴提供高品质视觉体验，并创造长期价值。
-
-除同名品牌外，HKC 还运营两个专业显示器品牌。消费品牌 KOORUI 提供一系列面向游戏、工作和娱乐的显示器产品。电竞品牌 ANTGAMER 专注于面向竞技游戏的高刷新率显示器。
-
-网站： www.hkcglobal.net/ koorui.com/ www.antgamer.net/
-
-此公告随附的照片可在以下网址查看： https://www.globenewswire.com/NewsRoom/AttachmentNg/5aad454e-1668-42fa-8a00-05ecf2f2fbfd
-
-SOURCE: HKC Corporation Limited
-
-標籤：HKC、news malaysia

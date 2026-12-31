@@ -1,3 +1,65 @@
+### 岑浩輝元旦賀詞: 緊扣“三五”規劃推動經濟多元新作為
+
+*2026-12-31 18:02｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/bd506429e6b0deaa22ec8e4e781088c2.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 行政長官岑浩輝發表 2027年元旦賀詞，全文如下：
+
+各位親愛的市民，
+
+各位朋友：
+
+大家好！
+
+歲月不居，時節如流。轉眼2026年已近尾聲，2027年的序幕即將開啟。值此辭舊迎新之際，我謹代表澳門特別行政區政府，向全體市民和關心支持澳門發展的海內外朋友，致以最誠摯的新年問候和最美好的節日祝福！
+
+日前，我赴北京述職，習近平主席和中央高度關心關懷澳門特區的發展建設和民生福祉，充分肯定特區政府過去一年的工作，並對未來工作提出了要求、作出了指示。我們將認真學習領會、堅決貫徹落實習主席的重要講話指示精神，堅持“愛國者治澳”原則，更好統籌發展和安全，保持澳門長期繁榮穩定，推動經濟適度多元發展取得更大的成效，深入推進橫琴粵澳深度合作區建設，為以中國式現代化全面推進中華民族偉大復興作出新的貢獻。
+
+2026年，是國家“十五五”規劃的開局之年，是中國共產黨成立105周年，亦是二十屆五中全會勝利召開之年。過去一年，國家各項事業蓬勃發展，經濟實力、科技實力、國防實力、綜合國力躍上新台階。祖國的繁榮昌盛，是澳門最堅實的底氣，更是全體澳門同胞的榮光與驕傲。
+
+2026年，對澳門同樣意義非凡。面對複雜嚴峻的發展環境，在中央的堅強領導和祖國的大力支持下，特區政府團結帶領社會各界，深入貫徹落實習近平主席系列重要講話和指示精神，凝心聚力、銳意改革，於變局中開新局、在奮進中謀突破，實現經濟社會發展穩中有進的良好局面，充分展現出“一國兩制”實踐的強大生機與活力。
+
+回望過去一年，我們以實幹篤行回應時代召喚，以並肩奮進書寫發展華章。無數定格在歲月中的高光時刻，凝聚成我們共同的記憶，久久難忘。
+
+這一年，我們廣泛凝聚社會共識，集中力量科學編製並實施第三個五年規劃，擘畫澳門未來五年發展藍圖；堅定履行維護國家安全的憲制責任和主體責任，堅決維護國家主權、安全、發展利益，確保社會大局穩定，依法開展首宗國家安全犯罪案件的審理工作；堅持和完善行政主導，全力推進公共行政改革，順利完成18個公共部門及立法會輔助部門的重組；我們紮實推動經濟適度多元，四大產業穩步發展，重點項目多點突破，首期200億元政府引導基金正式運作，澳琴國際教育（大學）城一期投入使用，橫琴前置貨站航空打板業務先行先試“首單首飛”順利落地，澳門國際科技產業中心揭牌，澳門國博文化館建築概念設計方案完成遴選。我們始終牢記開發橫琴的初心，秉持“澳琴一盤棋”理念，對標“三個要看、三個有沒有”檢驗標準，不斷加強“硬聯通”、“軟聯通”、“心聯通”，澳琴一體化水平全面提升，促進澳門經濟適度多元發展的新產業向實向優。
+
+這一年，我們成功承辦亞太經合組織第十三屆旅遊部長會議，時隔12年再度向世界展現澳門的發展成就；隆重舉辦第十九屆媽祖文化旅遊節，為兩岸關係和平發展貢獻力量。澳門代表團在亞運會和世界技能大賽雙雙創下歷史最佳戰績，為澳門爭光、為祖國添彩。紀律部隊在國慶升旗儀式上邁出鏗鏘有力的中式步操，盡顯與祖國同心同向、血脈相連的赤子之情。
+
+我們以市民為中心，持續加大資源投入、推進精細化治理，落實系列惠民措施，支持青年成長成才，切實保障居民就業、養老、醫療及教育權益；成立“促進都市更新領導小組”，統籌協調都更工作取得新突破；發揮內聯外通優勢，以“拼船出海”創新模式，推動“澳門+內地+國際市場”協同發展；深化“一中心、一平台、一基地”和“一高地”建設，積極參與和助力共建“一帶一路”與粵港澳大灣區高質量發展，深度融入和服務國家發展大局。
+
+過去一年的成績，是全體市民共同努力的結果。在此，我向每一位奮鬥者、參與者，致以崇高的敬意和衷心的感謝！
+
+各位市民，各位朋友：
+
+當前，世界經濟增長動能不足，單邊主義、保護主義逆流湧動。面對時代變局，習近平主席高瞻遠矚，在2026年亞太經合組織工商領導人峰會上提出“支持成立世界灣區經濟合作聯盟”。這一重要倡議不僅為全球灣區協同發展擘畫了新藍圖，更將粵港澳大灣區推向國際合作前沿，為澳門對接全球灣區資源、拓展國際經貿網絡，帶來新機遇、注入新動能。
+
+為政之本，重在利民；施政之要，貴在力行。2027年，特區政府將堅決貫徹落實中央決策部署，緊扣“三五”規劃目標任務及“三張清單”要求，嚴守國家安全防線，厚植愛國愛澳根基，全面提升治理效能，加速建設智慧宜居城市，切實兜牢民生底線，不斷增強廣大市民的獲得感、幸福感，推動經濟適度多元發展與橫琴合作區建設在提質增效中展現新作為、取得新突破，繼續發揮自身優勢、深化灣區合作，在強國建設、民族復興偉業中展現更大作為，開創澳門更加廣闊的發展新天地！
+
+潮起海天闊，揚帆正當時。讓我們乘時代東風、聚奮進合力，以開放的胸襟擁抱機遇，以篤行的姿態闊步前行，攜手為夢想築路、為幸福耕耘，共同將宏偉願景變成美好現實！
+
+新年的旭日即將升起。祝祖國繁榮富強、國泰民安！
+
+祝澳門蓬勃發展、蒸蒸日上！
+
+祝大家新年進步、幸福安康！
+
+
+---
+### 琴澳聯動疏導除夕客流 橫琴凌晨增接駁巴
+
+*2026-12-31 17:57｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c4826959e7f284f17d372e0c2a1e2ca2.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 除夕夜，橫琴口岸預料將迎來離澳客流集中通關高峰，橫琴粵澳深度合作區執行委員會與澳門特區政府共同啟動琴澳應對橫琴口岸客流高峰協調聯動機制，優化交通運力。
+
+其中元旦凌晨零時起，橫琴口岸二層南迎客平台將新增到南屏街口的接駁大巴，至客流高峰結束；橫琴口岸前廣場公交站加開巴士，途經灣仔、南屏至北山華發商都。
+
+另外，的士乘車地點設於橫琴口岸二層南迎客平台；網約車及私家車可選擇二層北迎客平台、一層南送客平台或一層北送客平台乘車；而十字門隧道將延長通行時間至元旦日凌晨 2時。深合區執委會呼籲旅客聽從現場工作人員指引安排，有序通行。(郭錦冰 李芬艷)
+
+
+---
 ### 修改控煙法明起生效 擬配隨身攝錄機執法
 
 *2026-12-31 10:40｜澳廣視 TDM（澳門廣播電視）*
@@ -17,30 +79,6 @@
 新青協副秘書長陳家賢相信，新法實施後，學生將減少受二手煙影響，並認識煙草危害，建議當局加強與社團合作，向年輕人宣傳防範不斷變化的新型煙草產品。
 
 無煙澳門健康生活協會理事長葉偉成表示，新法封堵新型煙草的管控缺口，而擴大室外禁煙範圍可有效保護兒童和長者等群體，期望未來進一步擴大公共空間禁煙範圍。 (何霆軒 黃翠婷)
-
-
----
-### 今年破多項氣象紀錄 料成1952年以來最熱
-
-*2026-12-31 12:29｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F893b1643da608045ecc9b71f64776cbb.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F520bee14a48267bf469042a0498ec5cc.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F126a0566161999c25531afc3fd92bf98.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe89b2814e857825c6eaa9a4ee57c8a0d.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5ca0f96131317e6093338ba893d005ae.jpg&q=75"></div>
-
-(澳門電台消息) 氣象局回顧今年(2026年)澳門天氣時指出，在超強厄爾尼諾及全球暖化背景下，本澳今年多項氣象紀錄被打破，是 2015年以來首次全年無 8號風球，但暴雨警告則打破發出次數及最晚發出紀錄。
-
-氣象局指出，今年西北太平洋雖有 32個熱帶氣旋生成，但僅有 3個進入南海並影響本澳，較氣候值偏少 2.2個，最高只發出 3號風球。暴雨警告次數則創現行系統生效以來新高，全年共發出 54次，包括 10次紅雨，本月(12月)更發出最晚的暴雨警告，今年總降雨量偏多達 2,707.6毫米。降雨日數共 125天，最高日降雨量於 7月 20日錄得 151.2毫米，而 7 月及本月(12月)總雨量均創同期新高。
-
-氣溫方面，今年最高氣溫於 8月 9日和 10日錄得 35.9℃，年平均氣溫為 23.7℃，較氣候平均值高 0.9℃，很大機會成為自 1952年以來最熱年份，其中 10月為有紀錄以來最暖。全年寒冷日數僅 22天，大幅減少，最低氣溫則於 12月 21日錄得 7℃。氣象局強調，將持續強化預警服務，包括增建監測站等，應對極端天氣。
-
-氣象局預料，當前超強厄爾尼諾現象正釋放海洋熱量，進一步加劇高溫與極端天氣，相關影響將持續至 2027年。 (陳嘉信 李芬艷)
 
 
 ---
@@ -98,73 +136,11 @@
 
 
 ---
-### 岑浩輝元旦賀詞: 緊扣“三五”規劃推動經濟多元新作為
-
-*2026-12-31 18:02｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbd506429e6b0deaa22ec8e4e781088c2.jpg&q=75"></div>
-
-(澳門電台消息) 行政長官岑浩輝發表 2027年元旦賀詞，全文如下：
-
-各位親愛的市民，
-
-各位朋友：
-
-大家好！
-
-歲月不居，時節如流。轉眼2026年已近尾聲，2027年的序幕即將開啟。值此辭舊迎新之際，我謹代表澳門特別行政區政府，向全體市民和關心支持澳門發展的海內外朋友，致以最誠摯的新年問候和最美好的節日祝福！
-
-日前，我赴北京述職，習近平主席和中央高度關心關懷澳門特區的發展建設和民生福祉，充分肯定特區政府過去一年的工作，並對未來工作提出了要求、作出了指示。我們將認真學習領會、堅決貫徹落實習主席的重要講話指示精神，堅持“愛國者治澳”原則，更好統籌發展和安全，保持澳門長期繁榮穩定，推動經濟適度多元發展取得更大的成效，深入推進橫琴粵澳深度合作區建設，為以中國式現代化全面推進中華民族偉大復興作出新的貢獻。
-
-2026年，是國家“十五五”規劃的開局之年，是中國共產黨成立105周年，亦是二十屆五中全會勝利召開之年。過去一年，國家各項事業蓬勃發展，經濟實力、科技實力、國防實力、綜合國力躍上新台階。祖國的繁榮昌盛，是澳門最堅實的底氣，更是全體澳門同胞的榮光與驕傲。
-
-2026年，對澳門同樣意義非凡。面對複雜嚴峻的發展環境，在中央的堅強領導和祖國的大力支持下，特區政府團結帶領社會各界，深入貫徹落實習近平主席系列重要講話和指示精神，凝心聚力、銳意改革，於變局中開新局、在奮進中謀突破，實現經濟社會發展穩中有進的良好局面，充分展現出“一國兩制”實踐的強大生機與活力。
-
-回望過去一年，我們以實幹篤行回應時代召喚，以並肩奮進書寫發展華章。無數定格在歲月中的高光時刻，凝聚成我們共同的記憶，久久難忘。
-
-這一年，我們廣泛凝聚社會共識，集中力量科學編製並實施第三個五年規劃，擘畫澳門未來五年發展藍圖；堅定履行維護國家安全的憲制責任和主體責任，堅決維護國家主權、安全、發展利益，確保社會大局穩定，依法開展首宗國家安全犯罪案件的審理工作；堅持和完善行政主導，全力推進公共行政改革，順利完成18個公共部門及立法會輔助部門的重組；我們紮實推動經濟適度多元，四大產業穩步發展，重點項目多點突破，首期200億元政府引導基金正式運作，澳琴國際教育（大學）城一期投入使用，橫琴前置貨站航空打板業務先行先試“首單首飛”順利落地，澳門國際科技產業中心揭牌，澳門國博文化館建築概念設計方案完成遴選。我們始終牢記開發橫琴的初心，秉持“澳琴一盤棋”理念，對標“三個要看、三個有沒有”檢驗標準，不斷加強“硬聯通”、“軟聯通”、“心聯通”，澳琴一體化水平全面提升，促進澳門經濟適度多元發展的新產業向實向優。
-
-這一年，我們成功承辦亞太經合組織第十三屆旅遊部長會議，時隔12年再度向世界展現澳門的發展成就；隆重舉辦第十九屆媽祖文化旅遊節，為兩岸關係和平發展貢獻力量。澳門代表團在亞運會和世界技能大賽雙雙創下歷史最佳戰績，為澳門爭光、為祖國添彩。紀律部隊在國慶升旗儀式上邁出鏗鏘有力的中式步操，盡顯與祖國同心同向、血脈相連的赤子之情。
-
-我們以市民為中心，持續加大資源投入、推進精細化治理，落實系列惠民措施，支持青年成長成才，切實保障居民就業、養老、醫療及教育權益；成立“促進都市更新領導小組”，統籌協調都更工作取得新突破；發揮內聯外通優勢，以“拼船出海”創新模式，推動“澳門+內地+國際市場”協同發展；深化“一中心、一平台、一基地”和“一高地”建設，積極參與和助力共建“一帶一路”與粵港澳大灣區高質量發展，深度融入和服務國家發展大局。
-
-過去一年的成績，是全體市民共同努力的結果。在此，我向每一位奮鬥者、參與者，致以崇高的敬意和衷心的感謝！
-
-各位市民，各位朋友：
-
-當前，世界經濟增長動能不足，單邊主義、保護主義逆流湧動。面對時代變局，習近平主席高瞻遠矚，在2026年亞太經合組織工商領導人峰會上提出“支持成立世界灣區經濟合作聯盟”。這一重要倡議不僅為全球灣區協同發展擘畫了新藍圖，更將粵港澳大灣區推向國際合作前沿，為澳門對接全球灣區資源、拓展國際經貿網絡，帶來新機遇、注入新動能。
-
-為政之本，重在利民；施政之要，貴在力行。2027年，特區政府將堅決貫徹落實中央決策部署，緊扣“三五”規劃目標任務及“三張清單”要求，嚴守國家安全防線，厚植愛國愛澳根基，全面提升治理效能，加速建設智慧宜居城市，切實兜牢民生底線，不斷增強廣大市民的獲得感、幸福感，推動經濟適度多元發展與橫琴合作區建設在提質增效中展現新作為、取得新突破，繼續發揮自身優勢、深化灣區合作，在強國建設、民族復興偉業中展現更大作為，開創澳門更加廣闊的發展新天地！
-
-潮起海天闊，揚帆正當時。讓我們乘時代東風、聚奮進合力，以開放的胸襟擁抱機遇，以篤行的姿態闊步前行，攜手為夢想築路、為幸福耕耘，共同將宏偉願景變成美好現實！
-
-新年的旭日即將升起。祝祖國繁榮富強、國泰民安！
-
-祝澳門蓬勃發展、蒸蒸日上！
-
-祝大家新年進步、幸福安康！
-
-
----
-### 琴澳聯動疏導除夕客流 橫琴口岸凌晨增接駁巴
-
-*2026-12-31 17:57｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc4826959e7f284f17d372e0c2a1e2ca2.jpg&q=75"></div>
-
-(澳門電台消息) 除夕夜，橫琴口岸預料將迎來離澳客流集中通關高峰，橫琴粵澳深度合作區執行委員會與澳門特區政府共同啟動琴澳應對橫琴口岸客流高峰協調聯動機制，優化交通運力。
-
-其中元旦凌晨零時起，橫琴口岸二層南迎客平台將新增到南屏街口的接駁大巴，至客流高峰結束；橫琴口岸前廣場公交站加開巴士，途經灣仔、南屏至北山華發商都。
-
-另外，的士乘車地點設於橫琴口岸二層南迎客平台；網約車及私家車可選擇二層北迎客平台、一層南送客平台或一層北送客平台乘車；而十字門隧道將延長通行時間至元旦日凌晨 2時。深合區執委會呼籲旅客聽從現場工作人員指引安排，有序通行。(郭錦冰 李芬艷)
-
-
----
 ### 習近平:明年推動經濟持續向新向優向好發展
 
 *2026-12-31 17:44｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4cc5515bb3e3bf73491c6326877ff316.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4cc5515bb3e3bf73491c6326877ff316.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 全國政協舉行新年茶話會。中共中央總書記、國家主席、中央軍委主席習近平發表重要講話。
 
@@ -190,7 +166,7 @@
 
 *2026-12-31 17:23｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F754c53678e6982d40f262ca7511cb9bd.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/754c53678e6982d40f262ca7511cb9bd.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 氣象局表示，一道冷鋒正逐漸移近華南沿岸，預料本澳未來 2天氣溫顯著下降及北風頗大，預測明日(1月 1日)晚間最低溫降至約 14℃，週日(1月3日)最低溫進一步降至 11℃，溫度體感會較實際溫度更低。
 
@@ -202,7 +178,7 @@
 
 *2026-12-31 17:22｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb708a5fb1f5fa1d8cb94ea8d94af5b5c.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b708a5fb1f5fa1d8cb94ea8d94af5b5c.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 今日是除夕(12月31日)，治安警公布，截至下午 5時，本澳各口岸共有近 43.7萬人次出入境，其中入境逾 25.7萬人次。
 
@@ -214,7 +190,7 @@
 
 *2026-12-31 17:13｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd8f5de11fd94a563fabd06f8c7f17663.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d8f5de11fd94a563fabd06f8c7f17663.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 據報美國總統特朗普簽署法案，禁止中國汽車進入美國市場。在北京，外交部發言人毛寧表示，美方違背市場經濟規律，泛化國家安全概念，將經貿問題政治化、武器化，中方強烈不滿、堅決反對。這種保護主義措施，破壞全球產供鏈穩定。中方將堅決維護自身的正當合法權益。
 
@@ -226,7 +202,7 @@
 
 *2026-12-31 17:04｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F39d96b16038f2f6b064d1474370afb50.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/39d96b16038f2f6b064d1474370afb50.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 涉嫌由泰國偷運約 8公斤大麻來澳的 38歲內地男子，被羈押候審。
 
@@ -240,7 +216,7 @@
 
 *2026-12-31 16:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1c827de4ef8e3dc627681f1c34500119.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1c827de4ef8e3dc627681f1c34500119.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 青洲東街悅暉護養院 17名院友集體感染流感樣疾病，全部患者已就醫，其中 5人需住院治療，病情穩定，無其他嚴重併發症的情況。
 
@@ -254,11 +230,11 @@
 
 <div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/13ea2d8659c274a260c8b7e967c061f2.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6bcb3617c609ecbcc9641525f91d9825.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6bcb3617c609ecbcc9641525f91d9825.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Faecb70c3ca91dc65f1563f9711630e4d.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/aecb70c3ca91dc65f1563f9711630e4d.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F06477cdbbb95d1f83e5ee2d161352036.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/06477cdbbb95d1f83e5ee2d161352036.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/859fc26bb5324e3e418581bae77e67b8.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -278,7 +254,7 @@
 
 *2026-12-31 15:40｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4020f37f24ebdaea4039bf1c0fb811c9.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4020f37f24ebdaea4039bf1c0fb811c9.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 明年(2027年)全國人大會議將於 3月 5日在北京召開，全國政協會議則於 3月 4日召開。
 
@@ -292,7 +268,7 @@
 
 *2026-12-31 15:32｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1b03ec70b13d0a1e4cf48ccf9c7b87b6.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1b03ec70b13d0a1e4cf48ccf9c7b87b6.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 今年(2026年)經橫琴口岸出入境的澳門居民突破 1,000萬人次，同比增長 31.9%，佔口岸客流總數 26.4%，是橫琴口岸開通以來，澳門居民年通關量首次突破千萬人次。
 
@@ -340,7 +316,7 @@
 
 *2026-12-31 14:52｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe6e76e4fa6c7fab8c77c8249ac0cc574.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e6e76e4fa6c7fab8c77c8249ac0cc574.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 國務院總理李強簽署國務院令，公布《反間諜法實施條例》明年 (2027年) 2月1日起生效。
 
@@ -354,11 +330,11 @@
 
 *2026-12-31 14:05｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe88879fc8f9cc2081a871f93d6913951.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e88879fc8f9cc2081a871f93d6913951.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbd6e32a8b7d65f35dc1f8069f4d23d36.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/bd6e32a8b7d65f35dc1f8069f4d23d36.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F00cba267deff6488ff475261c3eab91c.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/00cba267deff6488ff475261c3eab91c.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 英格蘭超級足球聯賽，曼聯主場兩球淨勝新特蘭，今季首次連勝。榜首阿仙奴作客 2:1反勝富咸，領先優勢擴大至 6分。利物浦作客 5:2反勝阿士東維拉。車路士作客 4:0大勝榜尾的葉士域治。
 
@@ -370,7 +346,7 @@ NBA常規賽，底特律活塞主場 115 : 97撃敗新奧爾良鵜鶘，拿到 3
 
 *2026-12-31 13:53｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff585f9484b66667c3aa05fde684046c5.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f585f9484b66667c3aa05fde684046c5.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 日本新潟市有 3車發生碰撞，其中 1輛車上 4名香港遊客 3死 1人重傷。據報死者包括 1名 4歲女童。
 
@@ -414,7 +390,7 @@ NBA常規賽，底特律活塞主場 115 : 97撃敗新奧爾良鵜鶘，拿到 3
 
 *2026-12-31 13:36｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F53393c95dace504f5a5b00f102330410.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/53393c95dace504f5a5b00f102330410.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 中方未來 2年暫緩對加拿大部分關稅措施。
 
@@ -536,15 +512,15 @@ NBA常規賽，底特律活塞主場 115 : 97撃敗新奧爾良鵜鶘，拿到 3
 
 *2026-12-31 13:10｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F634274af8e57da8c63d75aed0d0cc6e8.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/634274af8e57da8c63d75aed0d0cc6e8.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5757d9d63050185cb01036a252cdb9e1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5757d9d63050185cb01036a252cdb9e1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa0a3eb477272c84a26d990baec469b8d.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a0a3eb477272c84a26d990baec469b8d.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F08df357788bdc7f66b0259cedc740252.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/08df357788bdc7f66b0259cedc740252.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa17156998a33ffdd4420a4dfa1f5863d.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a17156998a33ffdd4420a4dfa1f5863d.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 今日(12月 31日)是除夕，中區一帶人流不少。一家大細來澳的香港旅客文先生稱，澳門街道、建築均別具古韻，已計劃乘坐發財巴，期望新一年(2027年)能發財；亦有黑龍江旅客來澳“避寒”，認為澳門的節慶氛圍濃厚，街道乾淨整齊，體驗到跟家鄉不一樣的冬日。
 
@@ -558,7 +534,7 @@ NBA常規賽，底特律活塞主場 115 : 97撃敗新奧爾良鵜鶘，拿到 3
 
 *2026-12-31 12:38｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa202aaf0cdde7471d0e6192c94b4f262.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a202aaf0cdde7471d0e6192c94b4f262.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 印尼東爪哇省以南海域發生 6.8級地震，氣象部門稱，地震沒有海嘯風險。
 
@@ -575,6 +551,30 @@ NBA常規賽，底特律活塞主場 115 : 97撃敗新奧爾良鵜鶘，拿到 3
 國家主席習近平、國務院總理李強、全國人大常委會委員長趙樂際等黨和國家領導人，周三晚約7時45分，來到國家大劇院晚會現場，全場響起熱烈掌聲。
 
 由器樂演奏《鑼鼓賀新春》拉開晚會序幕，包括京劇聯唱《藝苑青秀》，崑曲《玉簪記》選段，名劇名段《徽漢合流匯皮黃》，餘韻悠長的戲歌《戲傳千載》將晚會氣氛推向高潮，藝術家們的精彩表演贏得全場喝彩和熱烈掌聲。
+
+
+---
+### 今年破多項氣象紀錄 料成1952年以來最熱
+
+*2026-12-31 12:29｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/893b1643da608045ecc9b71f64776cbb.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/520bee14a48267bf469042a0498ec5cc.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/126a0566161999c25531afc3fd92bf98.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e89b2814e857825c6eaa9a4ee57c8a0d.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5ca0f96131317e6093338ba893d005ae.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 氣象局回顧今年(2026年)澳門天氣時指出，在超強厄爾尼諾及全球暖化背景下，本澳今年多項氣象紀錄被打破，是 2015年以來首次全年無 8號風球，但暴雨警告則打破發出次數及最晚發出紀錄。
+
+氣象局指出，今年西北太平洋雖有 32個熱帶氣旋生成，但僅有 3個進入南海並影響本澳，較氣候值偏少 2.2個，最高只發出 3號風球。暴雨警告次數則創現行系統生效以來新高，全年共發出 54次，包括 10次紅雨，本月(12月)更發出最晚的暴雨警告，今年總降雨量偏多達 2,707.6毫米。降雨日數共 125天，最高日降雨量於 7月 20日錄得 151.2毫米，而 7 月及本月(12月)總雨量均創同期新高。
+
+氣溫方面，今年最高氣溫於 8月 9日和 10日錄得 35.9℃，年平均氣溫為 23.7℃，較氣候平均值高 0.9℃，很大機會成為自 1952年以來最熱年份，其中 10月為有紀錄以來最暖。全年寒冷日數僅 22天，大幅減少，最低氣溫則於 12月 21日錄得 7℃。氣象局強調，將持續強化預警服務，包括增建監測站等，應對極端天氣。
+
+氣象局預料，當前超強厄爾尼諾現象正釋放海洋熱量，進一步加劇高溫與極端天氣，相關影響將持續至 2027年。 (陳嘉信 李芬艷)
 
 
 ---

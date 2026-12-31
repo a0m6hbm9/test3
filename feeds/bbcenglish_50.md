@@ -8,9 +8,9 @@ Also being recognised are Winter Olympians, comedian Sarah Millican, musician Go
 ---
 ### Dozens feared dead after avalanche buries Kashmir village
 
-*2026-12-31 09:34*
+*2026-12-31 10:33*
 
-Rescue teams are trying to reach the area and the death toll has not yet been confirmed.
+At least 28 people have been killed and more than 60 missing after a massive avalanche struck Kashmir.
 
 
 ---
@@ -38,11 +38,11 @@ Cold weather returns to the UK with a risk of ice and snow over the next few day
 
 
 ---
-### Household energy bills forecast to fall in spring - but by just 1%
+### UK woman trafficked to Epstein ranch, New Mexico investigation alleges
 
-*2026-12-31 09:21*
+*2026-12-31 10:11*
 
-Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.
+A new report into pedophile financier Jeffery Epstein's ranch in New Mexico has uncovered Andrew Mountbatten Windsor allegedly visited.
 
 
 ---
@@ -62,11 +62,11 @@ The world's longest managed coastal path is having to be moved inland because of
 
 
 ---
-### Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on
+### Household energy bills forecast to fall in spring - but by just 1%
 
-*2026-12-31 00:07*
+*2026-12-31 09:21*
 
-Questions are being raised about Britain's energy security and the system's increasing cost.
+Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.
 
 
 ---
@@ -126,19 +126,19 @@ The show's host says the civilians' drive to win prize money on the TV show affe
 
 
 ---
+### Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on
+
+*2026-12-31 00:07*
+
+Questions are being raised about Britain's energy security and the system's increasing cost.
+
+
+---
 ### Susan Boyle: 'There's more to come - I want to sing the James Bond theme'
 
 *2026-12-31 06:03*
 
 The Scottish singer's remarkable recovery from a stroke has given her a new lease of life and big ambitions.
-
-
----
-### Bonding at Bite Club: The shark attack survivor group you hope to never join
-
-*2026-12-30 19:17*
-
-Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.
 
 
 ---
@@ -176,7 +176,7 @@ From trains and supermarkets to GPs and dentists, here's all you need to know ab
 ---
 ### Al Jazeera cameraman killed in drone strike on hotel in Sudan
 
-*2026-12-31 06:32*
+*2026-12-31 10:21*
 
 Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.
 
@@ -278,7 +278,7 @@ Marcus Rashford's recent form has changed the mood around him - and whether he s
 
 
 ---
-### A sliding doors moment - so will the real Liverpool now stand up?
+### A sliding-doors moment - so will the real Liverpool now stand up?
 
 *2026-12-31 00:58*
 
@@ -302,8 +302,16 @@ What better way to bring in 2027 than by testing your knowledge on all things sp
 
 
 ---
-### Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre Ibrox red card
+### Dropped spinner Lyon in Australia plans for India
 
-*2026-12-31 00:06*
+*2026-12-31 10:29*
 
-Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances at Ibrox on Wednesday, but was he a victim of miscommunication?
+Nathan Lyon remains in Australia's plans for their Test tour of India despite being dropped for the series against New Zealand, says head coach Andrew McDonald.
+
+
+---
+### Maguire penalty award at Arsenal was incorrect - panel
+
+*2026-12-31 10:02*
+
+Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on 2 December, the Premier League's Key Match Incidents Panel rules.

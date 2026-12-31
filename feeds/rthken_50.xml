@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/en/</id>
   <title>RTHK English News (Hong Kong public broadcaster)</title>
-  <updated>2026-12-31T17:44:00+08:00</updated>
+  <updated>2026-12-31T17:57:00+08:00</updated>
   <author>
     <name>RTHK English News (Hong Kong public broadcaster)</name>
   </author>
@@ -11,9 +11,23 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>RTHK English News (Hong Kong public broadcaster) 自動轉載 ─ 授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/en/component/k2/1883542-20261231.htm</id>
+    <title>Early parties pack TST for fireworks extravaganza</title>
+    <updated>2026-12-31T17:57:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883542_1_20261231171141.jpg&q=75"/>
+</p>
+<p>A group of revellers pack fun and games at the Tsim Sha Tsui promenade while waiting for the big fireworks bang to begin. Photo: RTHK
+</p>
+<p>Revellers flocked to the Tsim Sha Tsui promenade on Thursday hours ahead of the fireworks display ushering in the New Year that will run for a record 15 minutes and feature more than 50,000 fireworks. Among the crowd was a man, Chang, from Taiwan, who arrived with more than a dozen members of a smartphone photography society to capture the spectacle. "We have held exhibitions... and this time we brought students from Taiwan to take photos." Chang also shared tips on how to capture fireworks with a smartphone. "For smartphones, we use an neutral density filter together with a remote shutter release. "For cameras, we don't need an ND filter – just getting the settings right is enough." "Smartphones are the main focus of our classes. About 10 years ago, shooting fireworks on a phone was out of the question, but in recent years, smartphones have become great for photographing fireworks." The group is staying in Hong Kong for four days and plans to spend about HK$15,000 per person. A worker from Shenzhen took a day off and arrived at around noon to secure a good viewing spot. "Everyone counts down together – ten, nine, eight, seven, six, five, four, three, two, one – to ring in the New Year together, followed by the fireworks," the man, Cai, said. "I just want to see and enjoy that atmosphere. "For my New Year’s wish, I hope everything goes smoothly and that I can be happy every day." Residents also came out to soak up the festive spirit. Pun, a woman who arrived with her family of five, said they had watched the fireworks in previous years and did not expect such large crowds this time around. The customary display was cancelled last year out of respect for the victims of the deadly blaze at Wang Fuk Court in Tai Po.
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/en/component/k2/1883542-20261231.htm"/>
+    <summary>Revellers flocked to the Tsim Sha Tsui promenade on Thursday hours ahead of the fireworks display ushering in the New Ye...</summary>
+    <published>2026-12-31T17:57:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1883547-20261231.htm</id>
     <title>Lo Wai-kwok to chair new building maintenance council</title>
-    <updated>2026-12-31T17:44:00+08:00</updated>
+    <updated>2026-12-31T09:44:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883547_1_20261231172942.jpg&q=75"/>
 </p>
 <p>Lo Wai-kwok will serve a three-year term starting on Friday. File photo: RTHK
@@ -27,7 +41,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1883531-20261231.htm</id>
     <title>US warned of firm opposition to Chinese car ban</title>
-    <updated>2026-12-31T17:32:00+08:00</updated>
+    <updated>2026-12-31T09:32:00+00:00</updated>
     <author>
       <name>Robert Yeap</name>
     </author>
@@ -723,19 +737,5 @@
     <link href="https://news.rthk.hk/rthk/en/component/k2/1883365-20261230.htm"/>
     <summary>Asian markets diverged on Wednesday as technology firms continued to fluctuate amid concerns about the impact of new US...</summary>
     <published>2026-12-30T11:12:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/en/component/k2/1883343-20261230.htm</id>
-    <title>Google says hacker accessed code from two AI models</title>
-    <updated>2026-12-30T03:40:02.418875+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883343_1_20261230081730.jpg&q=75"/>
-</p>
-<p>Google did not detail the scope of the theft, fuelling concerns that model weights – the prized end product of expensive training to build the AI models – may have been compromised. Image: Reuters
-</p>
-<p>An unidentified hacker accessed and copied the code from two of Google's AI models, known as Gemini 4 Hydrogen and Carbon, in a cloud-based "testing environment," the tech giant said on Tuesday, in what experts said was the first disclosed theft of AI technology from a major Silicon Valley firm. "There are no signs of model tampering, insider involvement, or unauthorised access to customer, user, or training data," Google said in a blog post. However, the company did not address whether the underlying model weights were copied. Model weights reflect the knowledge acquired by the model during training, which complements the instructions contained within the code. "If they've got the weights, [they] could take off the safeguards... there's really scary capabilities that no one else has seen in the wild yet," a former UK security official told the Financial Times. The incident, which Google described an an "unauthorised exfiltration," occured on December 24 and 25, and the company said it was also "working with law enforcement to investigate the incident and identify the attacker." "We have seen a number of attempts to access, distil, or exfiltrate code of AI models from Google and other AI companies," the blog post continued. The company describes its Carbon model as its "strongest reasoning model" which is ideal for tasks like software engineering, scientific research and cybersecurity. Cybersecurity experts said the breach's severity depended on what exactly was stolen. "Assuming 'model code' refers to their inferencing stack or surrounding systems, this isn't all that worrying," said Juan Andres Guerrero-Saade, distinguished fellow for security and AI research at cybersecurity firm SentinelOne, referring to the software setup that runs a trained AI model to produce answers. "If it's opaque shorthand for 'model weights,' then that's a different level of concern altogether. Model weights are considered the crown jewels of the AI trade. They represent the condensed results of a very expensive pipeline of data and computation that an attacker could probably make use of in replicating part of Google's offering." The Google hack marks the first publicly known occurrence of code theft from a leading AI company, according to Isaac Evans, the founder and CEO of software security firm Semgrep. He said that might simply be because "Google’s excellence at security means they might be more likely to detect a leak like this than other players." Matt Suiche, an engineer at agentic AI cybersecurity company Tolmo, said while it was the first such announcement, it would not likely be the last. "We assume that frontier labs have been targeted because they are highly valuable targets now, if not the most valuable target in the realm of computing," Suiche said. He noted that Google's disclosure came two days after French AI company Mistral said it suffered a “security incident” that affected its testing environments. Mistral did not disclose when the incident happened or provide details of what was compromised. (Agencies)
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/en/component/k2/1883343-20261230.htm"/>
-    <summary>An unidentified hacker accessed and copied the code from two of Google's AI models, known as Gemini 4 Hydrogen and...</summary>
-    <published>2026-12-30T08:17:00+08:00</published>
   </entry>
 </feed>

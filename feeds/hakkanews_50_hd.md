@@ -518,7 +518,7 @@ Te Hiku Media的經驗說明，社區媒體可以成為語料的守護者，條�
 
 2026語言復振影展閉幕論壇28日在台北真善美戲院舉辦，邀請金馬影后陳淑芳、金馬特別貢獻獎得主剪接大師廖慶松、金馬新導演獎得主張吉安等藝文界人士、學者對談，從不同族群、世代及文化經驗出發，探討母語如何走出歷史與影像，重新回到生活日常，為首屆語言復振影展畫下精彩句點。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-29-dsc08220.webp&q=75"></div><p align="center"><em>全國客家日／客委會辦影展討論語言復振 古秀妃：這條路我們不會停止努力</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-29-dsc08220.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>全國客家日／客委會辦影展討論語言復振 古秀妃：這條路我們不會停止努力</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-29-dsc08183.webp&q=75"></div><p align="center"><em>客家委員會12月28日全國客家日舉辦「語言復振影展」閉幕論壇，邀集影視工作者、學者及不同族群代表，共同探討母語復振與未來發展。蔡依璇攝</em></p>
 
@@ -826,7 +826,7 @@ VirusTotal 是一個線上資安檢測平台，可以簡單用來檢查檔案或
 
 *2026-12-28 14:47｜更新：2026-12-28 18:49｜簡琬真*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-28-202638.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-28-202638.webp?w=1200&ssl=1&quality=75"></div>
 
 【簡琬真／綜合報導】今（28）天是全國客家日，也是還我母語運動38周年，剛結束縣市長選戰的客家子弟黃世杰、温世政，紛紛在社群上喊話講客的重要，並邀請大家一起關心客家文化。温世政表示，38年後的今天，我們有了說母語的自由，但如何讓母語繼續留在生活裡，仍是值得我們努力的事；黃世杰則用客語錄製短影音，呼籲大家一起講客語。
 
@@ -1202,7 +1202,7 @@ VirusTotal 是一個線上資安檢測平台，可以簡單用來檢查檔案或
 
 「我相信，客家文化的生命力來自日常生活。」謝子涵分享，自己從小接受大埔客家鄉土教育，客家是成長過程中熟悉的語言、餐桌上的味道、家鄉的風景，以及人與人之間深厚的情感。未來她會持續深化客語教育、陪伴客庄發展，支持青年創業與產業接班，強化伯公照護站的服務，活化各地客家場館，連結全市客家社群。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-28-202638.webp&q=75"></div><p align="center"><em>全國客家日／紀念還我母語38周年 黃世杰、温世政發聲「讓客語留在生活裡」</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-28-202638.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>全國客家日／紀念還我母語38周年 黃世杰、温世政發聲「讓客語留在生活裡」</em></p>
 
 謝子涵長期擔任中央客委會諮詢委員，也曾任行政院副發言人、台灣客家聯盟協會理事及客庄創生業師，自2016年起參與推動台灣地方創生政策。
 

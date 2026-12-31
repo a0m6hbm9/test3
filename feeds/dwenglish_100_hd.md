@@ -1,3 +1,23 @@
+### Iran 'loaded, locked' against any renewed US strikes: foreign minister
+
+*2026-12-31 10:23*
+
+Iranian Foreign Minister Abbas Araghchi has warned the US against further strikes following reports that President Donald Trump is weighing whether to resume major combat operations against Iran.
+
+標籤：News
+
+
+---
+### Germany's Bundeswehr races to rearm — but at what cost?
+
+*2026-12-31 10:16*
+
+Germany's armed forces will have more money than ever in 2027. But the record budget raises questions: Will it be spent on the right weapons? Can they manage to recruit thousands of new soldiers?
+
+標籤：Germany
+
+
+---
 ### Ban on Czech beer? Government looks to restrict alcohol sales
 
 *2026-12-31 09:48*
@@ -175,16 +195,6 @@ The Italian fashion brand has had to issue an apology after its parent company C
 Miray-Selin Kutlu is one of only a few women who referee men's football matches in Bremen and the first to wear a hijab. She aims not only to inspire other young women but also one day make it to Germany's Bundesliga.
 
 標籤：Sports
-
-
----
-### Emirati business women hit new record in 2026 ― despite gender bias
-
-*2026-12-30 16:04*
-
-Even with months of regional tensions and the economic fallout of the wider Iran war, women entrepreneurs across the Gulf have had a remarkable year. What is driving their success across the Middle East?
-
-標籤：World
 
 
 ---
@@ -755,16 +765,6 @@ Questions of identity, migration and democratic values have turned into major ta
 Each year, tens of thousands of young people in Germany participate in voluntary service programs. The number could be higher if conditions were better, but the government's reform plans have met met with skepticism.
 
 標籤：Germany
-
-
----
-### Police partially clear Berlin anarchist squat, Rigaer Strasse 94
-
-*2026-12-15 17:59*
-
-The partial clearance comes after a legal battle that lasted years. Authorities deem the Rigaer Strasse 94 squat as a hub for the city's extreme-left anarchist scene. More than 50 people were detained in the operation.
-
-標籤：News
 
 
 ---

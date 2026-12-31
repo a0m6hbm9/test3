@@ -1,3 +1,109 @@
+### 印度克什米尔偏远村庄遭雪崩掩埋　恐逾60死
+
+*2026-12-31 09:50｜更新：2026-12-31 10:06｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92618431.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社印度斯利那加31日电） 印度控制的克什米尔地区首长今天表示，当地一个地处偏远的村庄遭雪崩掩埋，恐怕已有60多人罹难。
+
+查摩与克什米尔行政首长阿布杜拉（Omar Abdullah）在社群平台X发文说：「古雷兹谷（Gurez Valley）传来噩耗。谷恩谷村（Gund Gul）雪崩造成的死亡人数尚待确认，但迹象显示将超过60人。」
+
+这场雪崩据信于27日晚间袭击该村，但由于通讯中断，灾情延迟传达给当局。
+
+当地议员阿玛德汗（Nazir Ahmad Khan）告诉新德里电视台（NDTV）：「这是一场重大悲剧。整个村庄都遭雪崩掩埋，目前没有任何关于是否有人生还的消息。」
+
+阿布杜拉表示，搜救队已赶往该村。当地邻近军事戒备森严的印巴边境。
+
+
+---
+### 2026年瑞士警界奇葩事件大盘点
+
+*2026-12-31 08:30｜SWI swissinfo.ch*
+
+在 瑞士 ， 警察 接到报警，往往意味着出了什么乱子：犯罪、事故、火灾…… 但偶尔，他们也会接到一些出人意料、甚至有些令人啼笑皆非的求助。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/667d7cee56d8355f05ef016b2833665ea69a73ce-92598662.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年，瑞士警察叔叔们遇到了不少让人哭笑不得的出警事件。</em></p>
+
+2026年，瑞士警察叔叔们遇到了不少让人哭笑不得的出警事件。 Keystone-SDA
+
+下面就按时间顺序，看看2026年瑞士警察们都碰上了哪些稀奇古怪的出警事件。
+
+今年1月，苏黎世第三区有路人报警称，一所学校附近发生了激烈斗殴。市警察局巡逻人员立即赶到现场，却发现所谓的“斗殴者”原来是两名击剑爱好者。显然，这两位觉得在俱乐部里训练还不够过瘾，索性把训练场搬到了室外，在人行道上展开了一场“决斗”。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/keystone-highres-369826407.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>“勃艮第火锅”把肉放在热油里炸，而“中国火锅”则用高汤涮煮。前者用切成方块的牛肉，后者用的是切成薄片的畜肉或禽肉。</em></p>
+
+此内容发布于 2026年12月31日 每逢圣诞和新年，“中国火锅”都是无数瑞士家庭餐桌上的主菜。可这道经典的节日美食，除了名字，跟中国几乎没什么关系。这样的例子在瑞士可不少。
+
+2月的一个星期天，温特图尔市警察接到报警，称一名女子站在阳台上大声呼救。警察立即赶到现场，还出动了云梯车。正当云梯准备就位时，另一名女子出现了，原来她才是这套公寓的住户。事情的真相让人哭笑不得：阳台上呼救的女子其实是来做客的，结果被锁在了屋里。原来，公寓住户出门时习惯性地随手锁上了门，没想到把客人也一并锁在了里面。
+
+6月，苏黎世市警察接到报警，称一名男子只穿着一条丁字裤、背着一对天使翅膀，在厄尔利孔(Oerlikon)街头晃悠。可问题是，以电子音乐、花车巡游和奇装异服闻名的苏黎世街头狂欢节(Street Parade)要到8月才举行。警察赶去查看这名男子是否安好，却怎么也找不到他的踪影。看来，这位“天使”早已“振翅”飞走了。
+
+8月11日，日内瓦湖警接到报警，称科洛尼(Cologny)附近的湖面上有一只体型较大的动物正在游泳。警察随即出动两艘船前去查看，结果发现，离岸500米远的湖面上，竟然有一只狍子正在畅游！经过几番尝试，警察终于成功将这位“不速之客”带回岸上，随后在瑞西(Jussy)的树林里将其放归野外。
+
+10月的一个夜晚，外阿彭策尔州警方接到报警，称一大群绵羊出现在尼德托伊芬(Niederteufen)附近的公路上。第二天早上，警方发言人在通报中幽默地写道，这120只绵羊“显然决定集体加入道路交通”。经过一番耐心周旋，救援人员终于成功将羊群赶到一起。警方笑称，这“恐怕是当晚最‘毛茸茸’的一场交通堵塞了”。
+
+同样是在10月的一个夜晚，卢塞恩州希尔迪斯里登(Hildisrieden)一名年轻司机出了车祸。21岁的司机想把事故车辆拖走，于是请一名22岁的朋友开着拖拉机来帮忙。遗憾的是，不仅司机本人喝醉了，连赶来帮忙的“救兵”也醉醺醺的。更尴尬的是，两人折腾一番，车还是没能拖出来。最终，两人的驾照双双被吊销。
+
+10月，圣加仑一名农场主发现自家一只怀孕的恩加丁绵羊不见了，于是向警方报案。市警察随后发布寻羊启事，呼吁知情者提供线索。两天后，谜底揭晓：**这只羊既没有走失，也没有被偷，而是悄悄躲进了自家围栏内的树林里，平平安安地生下了一只健康的小羊羔。
+
+众所周知，狗的祖宗是狼。瑞士伯尔尼的一位居民估计也是这么琢磨的- “既然是亲戚，四舍五入都一样呗”，于是他真在家里养了只大灰狼。当年这小家伙还是个狼崽子时，就被他走私入境，还上了“狗户口”。可惜，伪装总有破绽，最终有热心人向当局举报了这只“长得不太像狗的狗”。基因检测证实了大家的怀疑：果然是只纯种狼。伯尔尼官方在11月通报，该狼已被依法收缴，并送往了符合动物福利规范的专业机构。
+
+12月，格劳宾登州警方不得不出警处理一起“私奔”事件，主角是一匹马。据警方资讯网polizeiticker.ch报道，母马汉娜(Hanna)大概是按捺不住思念，自己设法破门而出，去寻她的“意中马”斯特凡(Stefan)。原来，这两匹马在山地牧场度过了一个甜蜜的夏天，之后便不得不各回各家。汉娜一路奔波，终于凭着执念找到了斯特凡的马厩；虽然汉娜跑得大汗淋漓、饥肠辘辘，但结局还算圆满- 看在它如此深情的份上，大家特许它当晚就在斯特凡隔壁的马栏里过夜。
+
+去年12月，瑞士卢塞恩州一位90岁的老太太给电信骗子好好上了一课。诈骗分子冒充银行工作人员致电老人，声称她的账户“出了大问题”，需要派专人亲自上门“代收”一笔现金。老太太不仅没被唬住，反而反手报了警。结果，那名22岁的乌克兰小伙满心欢喜地上门“提款”时，迎面撞上了恭候多时的警察叔叔。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75"></div>
+
+
+---
+### 联合国：2026年全球海上移民获报至少4400人死亡或失踪
+
+*2026-12-31 07:50｜更新：2026-12-31 08:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92617730.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社日内瓦30日电） 联合国（UN）今天表示，自今年1月以来，全球6条主要海上移民路线已通报至少4400人死亡或失踪。
+
+这个数字相当于每周将近90人死亡或失踪。地中海中部仍是全球最致命的海上移民路线，2026年迄今获报1133人死亡或失踪。
+
+联合国难民署（UNHCR）发表声明说，尽管海上移民人数减少，但部分路线的死亡人数续增，同时警告说这项数据仅根据已通报案例得出最低估计值，实际数字可能更高。
+
+今年来，地中海西部海上移民路线的死亡与失踪人数大增45%或475人；地中海东部暴增87%或625人，写下2014年开始追踪这项资料以来最高。
+
+声明指出：「任何逃离迫害或冲突的人，都不该被迫在家乡所面对的危险和通往安全之路的危险之间做出选择。」
+
+
+---
+### 俄乌跨年停火生效　为期48小时
+
+*2026-12-31 07:05｜更新：2026-12-31 07:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92617601.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社基辅30日电） 美国居中斡旋的俄罗斯与乌克兰48小时跨年停火今夜生效。俄乌先前互控对方发动致命攻击，造成超过20人丧生。
+
+根据俄乌两国军方说法，这波停火于今天格林威治时间2101（台湾时间31日清晨5时1分）开始，持续至1月1日同一时间。
+
+这波停火前数小时，俄乌双方各交换350名战俘。乌克兰谈判代表阿拉哈米亚（David Arakhamia）表示，双方同意将于1月7日前后再各换500人。
+
+
+---
+### 厄瓜多军机降落冲出跑道　至少2死
+
+*2026-12-31 07:05｜更新：2026-12-31 07:36｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92617615.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社昆卡31日电） 厄瓜多国防部表示，一架轻型军机今天在南部降落时坠毁，造成至少2人死亡，受伤人数不明。
+
+民航主管机关表示，这架豪客比奇（Beechcraft）King Air 350i小型飞机上有5名机组人员。
+
+当地媒体播出的监视器画面显示，这架飞机在安地斯山区城市昆卡（Cuenca）的一座机场偏离跑道，撞破机场围墙后冲入商业区，撞击引发一栋建筑物大火。
+
+昆卡市政府表示，这架飞机在下午3时刚过不久，「因飞行操控功能完全失效而宣布进入紧急状态」。
+
+
+---
 ### 新国会上任前　川普否决跨党派许可改革法案
 
 *2026-12-31 06:50｜更新：2026-12-31 07:06｜SWI swissinfo.ch*
@@ -17,6 +123,22 @@
 民主党明年1月重掌国会后，外界预期双方未来可能在对外冲突、国内政策议程及涉嫌贪腐等议题上展开激烈交锋。
 
 至于这项遭到否决的许可改革技术更新法案，仍可能在新一届国会会期中重新交付表决。
+
+
+---
+### 美斡旋俄乌谈判　克里姆林宫：最快可能1月重返阿布达比
+
+*2026-12-31 06:50｜更新：2026-12-31 07:36｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92617629.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社莫斯科30日电） 克里姆林宫外交政策顾问鄂夏柯夫（Yuri Ushakov）今天表示，美国居中斡旋的俄罗斯与乌克兰新一轮谈判「最快」可能于1月举行。
+
+鄂夏柯夫告诉媒体，美国总统川普一再强调自己有意尽快终结俄乌战争，并说「美国正就此事与欧洲及乌克兰方面密切联系」。
+
+鄂夏柯夫表示，美国特使魏科夫（Steve Witkoff）与川普女婿库许纳（Jared Kushner）将持续推动相关工作，包括争取最快于明年1月在阿布达比举行新一轮谈判。
+
+俄乌双方上次在阿布达比举行谈判是在11月，但未能取得突破。俄罗斯不愿放弃强硬的政治与领土要求，乌克兰与盟邦批评这些要求形同迫使乌克兰投降。
 
 
 ---
@@ -206,7 +328,7 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 *2026-12-31 01:05｜更新：2026-12-31 01:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92616915.jpg%3Fver%3D175f2cdf&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92616915.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哈瓦那30日电） 古巴首都哈瓦那（Havana）遭空袭后，华府施压要求结束共产政权统治。古巴总统狄亚士-卡奈（Miguel Diaz-Canel）今天态度强硬，矢言绝不向美国「帝国屈膝」。
 
@@ -228,7 +350,7 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 *2026-12-30 20:50｜更新：2026-12-30 21:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92616676.jpg%3Fver%3D46576906&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92616676.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社耶路撒冷30日电） 以色列媒体报导，艾森科特（Gadi Eisenkot）虽然已取代尼坦雅胡出任总理，却尚未能正式入住总理官邸，被迫暂时栖身饭店。
 
@@ -734,7 +856,7 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 *2026-12-29 18:05｜更新：2026-12-29 18:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92611984.jpg%3Fver%3D6cbcfbbd&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92611984.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社纽约联合国总部29日电） 美国对古巴发动打击后，联合国秘书长古特瑞斯（Antonio Guterres）今天在安全理事会紧急会议上发言，呼吁停止对古巴的任何进一步军事冲突。
 
@@ -760,7 +882,7 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 *2026-12-29 17:35｜更新：2026-12-29 18:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92611884.jpg%3Fver%3D2acb86f5&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92611884.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅29日电） 美国28日空袭古巴首都哈瓦那军事设施后，乌克兰外交部长西比哈（Andriy Sybiga）担心此举可能转移外界对俄罗斯入侵乌克兰的注意力，甚至缩减国际社会支持乌克兰的力道。
 
@@ -784,7 +906,7 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 *2026-12-29 15:50｜更新：2026-12-29 16:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92611433.jpg%3Fver%3De7a9f2ed&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92611433.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅29日电） 乌克兰总统泽伦斯基今天警告，在俄乌新年停火于明天晚间生效前，俄罗斯正计划对乌克兰发动大规模飞弹攻击，情况类似耶诞停火前长达24小时的攻击行动。
 
@@ -802,7 +924,7 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 *2026-12-29 14:20｜更新：2026-12-29 15:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92611091.jpg%3Fver%3D2f6a688e&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92611091.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哈瓦那29日电） 美军空袭哈瓦那港后，美国总统川普扬言要让古巴共产党领导人屈从于他的意志。美军飞机今天仍部署在古巴附近，古巴持续笼罩在美国可能再度采取军事行动的威胁下。
 
@@ -824,7 +946,7 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 *2026-12-29 13:20｜更新：2026-12-29 13:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92610635.jpg%3Fver%3De6d3b53a&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92610635.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哈瓦那29日电） 古巴知名异议人士奎斯塔（Manuel Cuesta）所属团体今天表示，在美军空袭古巴首都哈瓦那的军事设施后，古巴当局已拘留奎斯塔。
 
@@ -846,7 +968,7 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 *2026-12-29 13:05｜更新：2026-12-29 13:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92610649.jpg%3Fver%3D2e0f6061&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92610649.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社巴黎29日电） 法新社今天分析「星球实验室公司」（Planet Labs）的卫星影像发现，美军空袭古巴后，古巴首都哈瓦那的港口至少有两栋建筑物局部或完全被摧毁，另有其他建筑受损。
 
@@ -866,7 +988,7 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 *2026-12-29 12:05｜更新：2026-12-29 12:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92610260.jpg%3Fver%3D0ca3492f&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92610260.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅29日电） 乌克兰警方表示，俄罗斯军方今天攻击乌克兰南部城市札波罗热（Zaporizhzhia），造成3人死亡、至少8人受伤。
 
@@ -890,7 +1012,7 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 *2026-12-29 11:05｜更新：2026-12-29 11:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92609951.jpg%3Fver%3Dbdd63a32&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92609951.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社奈及利亚明纳29日电） 奈及利亚当局表示，一辆载有超过100名乘客的超载卡车在公路上发生事故，造成41人死亡。
 
@@ -910,7 +1032,7 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 *2026-12-29 11:05｜更新：2026-12-29 11:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92609979.jpg%3Fver%3D46a14240&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92609979.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哈瓦那28日电） 美军今天空袭古巴首都哈瓦那后，古巴总统狄亚士-卡奈（Miguel Diaz-Canel）在美国驻古巴大使馆外向数千名示威者喊话，誓言古巴人民绝不投降。
 
@@ -925,81 +1047,3 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 美军空袭哈瓦那造成1人受伤，并将1座海军造船厂部分设施炸成废墟。狄亚士-卡奈对此虽努力展现坚定意志，但也表明希望避免紧张情势升高。
 
 他稍早发表电视谈话时强调，古巴「绝不会攻击美国」。在美国大使馆外的集会上，狄亚士-卡奈也重申古巴政府正在「审慎」应对。
-
-
----
-### 11岁男童成蒙古国藏传佛教领袖　恐惹怒中国
-
-*2026-12-29 10:50｜更新：2026-12-29 11:36｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92609965.jpg%3Fver%3D966c7609&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社乌兰巴托29日电） 蒙古国今天为一名11岁男童举行坐床典礼，使他成为该国藏传佛教最高领袖。这场仪式具有深远的历史意义，也涉及与中国之间敏感的外交问题。
-
-这名男童获尊为第10世「哲布尊丹巴呼图克图」（Jebtsundamba Khutuktu），身穿鲜红色僧袍，登上乌兰巴托甘丹寺（Gandantegchinlen Monastery）的传统狮子座。
-
-身着栗红、藏红花色与金色法衣的僧侣列队聚集，信众则将哈达敬献于法座，并呈献佛经及其他宗教供品。
-
-流亡海外的西藏宗教领袖达赖喇嘛（Dalai Lama）于2016年访问蒙古期间，认定这名男童是第9世哲布尊丹巴呼图克图的转世灵童。
-
-
----
-### 美国军事打击古巴　英外交大臣：无法支持
-
-*2026-12-29 10:05｜更新：2026-12-29 10:40｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92609634.jpg%3Fver%3D9ff5cb30&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社伦敦29日电） 英国外交大臣米勒班（Ed Miliband）今天表示，英国政府「无法支持」美国对古巴发动军事打击，并呼吁缓和局势、透过外交途径解决问题及展开对话。
-
-米勒班向英国媒体表示：「我们尚未看到证据，足以证明这项军事行动符合国际法，因此我国政府无法支持。」
-
-「我们确实认为，古巴需要经济与政治改革，包括停止镇压人民，同时经济制裁也应解除。」
-
-米勒班表示，他昨晚与美国国务卿卢比欧（Marco Rubio）通话，讨论「不会升高美国与古巴间军事局势的」外交途径。
-
-他说，应该找到「一条能减轻古巴人民苦难、促成我们期盼在古巴看到的政治与经济改革，又不会为世界增添另一场冲突或战争的道路」。
-
-英国昨天发表声明，对这场军事打击表达关切，表示未参与行动，并强调必须维护国际法。
-
-
----
-### 瑞士无宗教信仰人口持续增长
-
-*2026-12-29 08:30｜SWI swissinfo.ch*
-
-瑞士 无宗教归属人口持续增长，2025年占总人口的38%，已超过天主教徒，成为最大群体。年轻人、男性及大学学历者更倾向于没有宗教归属。但不属于任何宗教并不意味着完全排斥精神信仰，部分人仍相信来世或特殊的治愈能力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F82031d180c6861aa8c2a7ed4448d41bdea80fad6-92582278.jpg%3Fver%3Da6fcd54b&q=75"></div><p align="center"><em>无宗教信仰仍是瑞士社会的一大趋势。</em></p>
-
-无宗教信仰仍是瑞士社会的一大趋势。 Keystone-SDA
-
-去年无宗教归属者占瑞士人口的38%，再次成为占比最大的群体。早在2022年，这一群体的人数就已超过天主教徒。
-
-瑞士联邦统计局(FSO)的数据显示，过去十年间，无宗教归属者的人数增长了近60%。
-
-2015年，24%的瑞士居民表示自己没有宗教归属。2015-2025年间，天主教徒人数减少了21%，而福音归正教会的成员人数则下降了27%。
-
-在无宗教群体中，男性、25-44岁人群及拥有大学学历者的占比高于他们在总人口中的占比。
-
-从地域分布来看，瑞士北部和西部的无宗教归属者比例相对较高，尤其是在法语区。2025年，法语区共有41%的居民表示自己没有宗教归属。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2024%2F02%2Fchurch-data-49175274.jpg%3Fver%3D30ff0677&q=75"></div><p align="center"><em>许多瑞士教会都在面对信徒人数有减无增的现状。</em></p>
-
-此内容发布于 2024年02月14日 瑞士的宗教正在经受一次身份危机。无宗教信仰首次成为瑞士最大的“宗教信仰”。
-
-无宗教归属者也更多集中在城市地区，其中巴塞尔城市州的比例最高，达到47%，其次是纳沙泰尔州，为43%。
-
-瑞士联邦统计局指出，人们退出教会主要出于两个原因：近三分之一的前教会成员表示，缺乏宗教信仰或信仰的丧失是他们退出教会的主要原因；约四分之一的人则因不认同所属宗教团体的立场而选择退出。
-
-年轻的无宗教归属者往往从未加入过教会，而年长者通常是在一生中的某个阶段退出教会。
-
-家庭的影响同样起着决定性作用。据瑞士联邦统计局透露，父母的宗教归属以及童年时期是否定期参加教会礼拜，会显著影响一个人成年后是否保持无宗教归属状态，或加入教会。
-
-根据瑞士联邦统计局的调查，大多数无宗教归属者认为自己是无神论者或不可知论者。其中42%不相信存在任何超自然力量或神明，27%则认为这类存在是否真实尚不明确，或者根本无法得知。尽管如此，仍有超过四分之一的人表示，自己重视精神或心灵层面的体验。
-
-约三分之一的无宗教归属者也相信死后世界的存在，或相信某些人具有治愈疾病的特殊能力。另一方面，祈祷、参加教会礼拜等宗教活动在他们的日常生活中几乎没有什么地位。
-
-不过，护身符等被认为具有保护或治愈功效的物品是个例外：没有宗教归属的女性使用这类物品的比例(25%)，与有宗教信仰的女性相当。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75"></div>

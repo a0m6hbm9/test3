@@ -1,3 +1,43 @@
+### KDJA革新行政管理 数码会员系统明年启用
+
+*2026-12-31 10:07｜Jeeridyne*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-1.44.47-PM.jpeg?w=800&ssl=1&quality=75"></div>
+
+（古晋31日讯）古晋省新闻从业员协会（KDJA）将于2027年1月初推出一站式数码会员管理系统，进一步推动协会行政管理现代化，提升会员服务效率，为协会未来发展奠定更稳固基础。
+
+该系统将在协会年度会员大会召开前正式启用，而年度会员大会订于明年1月15日傍晚6时30分，在古晋河滨阁宴会厅（Grand Riverine）举行。
+
+这套系统由该协会第二副主席林俏妘倡议及开发，让新会员及现有会员能通过线上平台办理入会申请及会员资格更新手续，减少对传统人工行政作业的依赖。
+
+会员也可通过该平台获取电子会员证、查询会员资格状态、提交付款凭证及下载电子收据。系统同时设有自动续会提醒功能，方便会员掌握会员资格的届满日期，及时办理续会手续。
+
+古晋省新闻从业员协会主席张德伟对这项举措表示欢迎，并形容这是协会与时俱进的重要里程碑，充分体现协会致力提升运作效率及服务古晋新闻从业员的承诺。
+
+他说，随着协会规模不断扩大，推动行政管理及会员沟通方式现代化显得尤为重要。
+
+“这套数码平台不仅能简化协会的行政作业流程，也让工作繁忙的新闻从业员能更便捷地办理会员相关事务。”
+
+张德伟也肯定林俏妘主动将自身专业技术知识转化为协会实用管理工具的努力，并鼓励会员熟悉新系统，踊跃出席即将召开的年度会员大会，共同规划协会未来发展方向。
+
+另一方面，林俏妘表示，这项举措配合张德伟及理事会持续加强协会组织能力、提升会员服务水平的努力。
+
+她指出，随着会员人数不断增加，协会的行政管理能力也必须与时俱进，确保现有系统不仅能有效应对当前需求，也具备支持协会未来发展能力。
+
+“作为新闻从业员，我们时刻都在适应科技发展与变化。同样重要的是，协会也必须在日常运作及会员服务方面积极拥抱创新。”
+
+她说，这项计划结合了她在斯威本科技大学砂分校修读资讯科技硕士课程期间所掌握的专业知识，以及参与区域和全国性专业发展培训项目所累积的经验。
+
+她认为，专业发展不应仅局限于个人成长，其真正价值在于如何将所学知识、见识及经验，转化为对所服务群体具有实际意义的贡献。
+
+“这是我将所学付诸实践的方式，希望为协会建设更健全的组织架构、提升数码化能力，以及应对未来发展需求贡献一份力量。”
+
+鉴于2027年是协会理事会改选年，张德伟也呼吁全体会员踊跃出席明年1月15日举行的年度会员大会，共同参与协会未来领导团队的选举。
+
+他同时鼓励有志于服务协会的会员积极挺身而出，参与理事会工作，贡献新思维与力量，共同推动古晋新闻从业员群体的发展，进一步凝聚本地媒体界的力量。
+
+
+---
 ### 婆航首年载客逾68万人次 航线网络扩至24航点
 
 *2026-12-31 09:47｜Jeeridyne*
@@ -136,42 +176,6 @@
 
 
 ---
-### 黄鸿圣考察昆明少儿馆 借鉴儿童友好城市经验
-
-*2026-12-31 08:37｜Jeeridyne*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-12.19.32-PM.jpeg?w=800&ssl=1&quality=75"></div>
-
-（昆明31日讯）古晋南市市长拿督黄鸿圣日前率团访问中国昆明少年儿童图书馆，深入了解当地如何通过公共设施规划与设计，为不同需求及能力的儿童打造安全、包容且无障碍学习环境，并借鉴其成功经验，进一步推动古晋南市儿童友好城市建设。
-
-随行人员包括南市市议员兼儿童友好城市倡议（CFCI）主席郑神彬，以及南市市政局高级助理秘书刘丽莲。
-
-访问期间，昆明少年儿童图书馆以儿童需求为核心的建设理念，尤其让黄鸿圣留下深刻印象。
-
-该图书馆除了提供种类丰富的阅读资源，也特别为视障人士准备盲文书籍，确保不同需求及能力的儿童都能平等享有获取知识与学习机会，充分体现“不让任何人掉队”的包容理念。
-
-此外，图书馆的室内设计也充分考虑儿童及学生的安全与舒适度，从空间布局、家具选用到阅读区域规划，均以儿童实际需求为出发点，致力营造安全、舒适且友善阅读环境。
-
-昆明市于2023年4月成功入选中国第二批国家儿童友好城市建设名单，成为云南省首个入选城市。
-
-配合中国国家发展规划，昆明市政府近年来积极推进儿童友好城市建设，涵盖儿童参与、城市规划、公共空间、教育、医疗保健、儿童权益保护及社区服务等多个领域。
-
-其中，重点发展方向包括建设儿童友好公园及社区、鼓励儿童参与城市发展、完善公共设施，以及加强儿童发展领域的国际交流与合作。
-
-此次考察对古晋南市市政局而言尤具参考价值，因为古晋南市是马来西亚第二个，同时也是砂及婆罗洲首个获得儿童友好城市倡议（CFCI）候选城市资格的城市。
-
-随着南市市政局持续提升辖区内公共公园、社区图书馆及其他社区设施，昆明在儿童友好城市建设方面的经验，尤其是如何将儿童需求、安全及无障碍理念融入公共设施规划与设计，值得南市借鉴。
-
-同时，辉盛社区中心及图书馆的设立，也是南市市政局推动社区设施贴近居民生活的重要举措之一，旨在为儿童提供安全、温馨的公共空间，让他们能在这里阅读、学习、玩乐，并与不同年龄层的社区居民互动交流。
-
-黄鸿圣强调，城市发展必须学会从儿童视角出发。建设儿童友好城市，不仅是增设儿童游乐场或休闲设施，更重要的是在公共设施与服务规划、设计及落实过程中，充分考虑儿童实际需求。
-
-他表示，南市市政局将继续借鉴其他城市的成功经验与良好实践，致力打造一座安全、包容且对儿童友好城市，确保每一名儿童都能享有平等成长与发展机会，不让任何人掉队。
-
-中方接待人员包括昆明少年儿童图书馆馆长黄琦，以及昆明市妇联四级调研员许玉文。
-
-
----
 ### Empat ditahan dalam Ops Tapis Khas di Limbang
 
 *2026-12-30 12:47｜TVS*
@@ -193,28 +197,6 @@ Katanya, operasi selama tiga hari yang dilaksanakan Bahagian Siasatan Jenayah Na
 Orang ramai yang mempunyai maklumat berkaitan kegiatan dadah diminta menghubungi IPD Limbang di talian 085-211466 atau talian hotline Jabatan Siasatan Jenayah Narkotik (JSJN) Sarawak di 017-5929211 yang beroperasi 24 jam.
 
 Parum turut menegaskan bahawa polis tidak akan berkompromi dengan mana-mana pihak yang terbabit dalam kegiatan pengedaran dan penyalahgunaan dadah.
-
-
----
-### 延续旅游年发展势头 张庆信：拓展诗巫新机遇
-
-*2026-12-30 10:31｜Siaw Yan*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/938371416_1779858500173587_6411749217519299009_n.jpg?w=800&ssl=1&quality=75"></div>
-
-（诗巫30日讯）2026马来西亚旅游年即将落下帷幕，但诗巫的旅游推广工作不应就此止步，而应持续推进，以延续旅游业的发展势头。
-
-旅游、艺术及文化部长拿督斯里张庆信指出，诗巫拥有巨大的旅游发展潜力，可通过举办更多元化的活动，吸引国内外游客到访，提升旅游知名度，并带动地方经济发展。
-
-他说，举办“诗巫韵律，魅力马来西亚”（Rentak Sibu, Pesona Malaysia）等活动，不仅为民众提供休闲娱乐的平台，也有助于向游客推介诗巫多元化的旅游特色。
-
-张庆信在出席有关活动后，通过脸书发文如是指出。有关活动包括匹克球比赛、电子竞技赛事及各类娱乐表演。
-
-“游客到访有助于带动商业活动，增加本地商家收入，同时创造更多就业及经济发展机会。”
-
-与此同时，他强调，面对日益严峻的全球经济环境，必须持续加大力度吸引投资、巩固旅游业及推动地方经济发展。
-
-因此，他认为，在2026马来西亚旅游年结束后，持续开展旅游推广工作至关重要，以确保旅游年所积累的发展势头得以延续。
 
 
 ---
@@ -295,6 +277,158 @@ Dalam pada itu, MPS turut memaklumkan bahawa pemberian diskaun 50 peratus bagi N
 Sehubungan itu, orang ramai digalakkan membuat persediaan sewajarnya serta membiasakan diri dengan penggunaan aplikasi SMC Cares bagi memastikan kelancaran peralihan kepada sistem parkir digital.
 
 MPS turut merakamkan penghargaan atas kerjasama dan sokongan berterusan orang ramai terhadap pelaksanaan sistem berkenaan. -TVS
+
+
+---
+### Festival Tahun Baharu 2027 tarik pengunjung tempatan, antarabangsa
+
+*2026-12-30 12:35｜Vivie Emirza*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-33-1.png?w=800&ssl=1&quality=75"></div>
+
+KUALA LUMPUR, 30 Dis: Festival Tahun Baharu 2027 di Dataran Merdeka, di sini, mula menarik kehadiran pengunjung tempatan dan antarabangsa pada hari pertama penganjurannya hari ini.
+
+Tinjauan TVS mendapati festival bertemakan ‘Semangat Malaysia’ itu menyaksikan ia menawarkan pelbagai pengisian merangkumi seni, budaya, makanan dan permainan tradisional yang mencerminkan kepelbagaian masyarakat di negara ini.
+
+Bagi pasangan suami isteri yang juga penjawat awam, Aien Rasidi dan Muhammad Hasri, kepelbagaian makanan dari seluruh negara menjadi antara tarikan utama festival berkenaan.
+
+“Saya teruja melihat pelbagai pilihan makanan dari seluruh negeri di Malaysia. Memang menarik, cuma tidak mungkin dapat mencuba semuanya.
+
+“Jadi, saya ambil peluang untuk merasa sedikit daripada setiap hidangan,” kata Aien ketika ditemui TVS di festival itu di sini, hari ini.
+
+Muhammad Hasri pula melihat penganjuran festival itu sebagai platform untuk memperkenalkan identiti dan budaya Malaysia kepada pengunjung, khususnya pelancong antarabangsa.
+
+“Saya gembira dan bangga melihat seni serta budaya kita diperkenalkan kepada pelancong menerusi festival ini. Secara tidak langsung, mereka dapat mengenali identiti dan warisan budaya Malaysia dengan lebih dekat,” katanya.
+
+Aien dan Muhammad Hasri berharap festival berkenaan dapat diteruskan pada setiap tahun sebagai platform memeriahkan sambutan tahun baharu serta memperkenalkan kepelbagaian budaya Malaysia kepada pengunjung antarabangsa.
+
+Sementara itu, Zainor Zailani, yang berasal dari Sarawak, turut menyambut baik penganjuran festival itu dan menyifatkan pengalaman mengunjunginya sebagai sesuatu yang menyeronokkan.
+
+Menurutnya, kepelbagaian aktiviti yang disediakan, termasuk permainan tradisional, turut menggambarkan keharmonian masyarakat di Malaysia.
+
+“Saya berasa seronok melihat kehadiran pengunjung, termasuk pelancong dari luar negara. Sebagai rakyat Malaysia, kita berasa bangga dan gembira apabila budaya negara diperkenalkan kepada mereka.
+
+“Pelbagai aktiviti dan permainan tradisional yang diketengahkan ini menunjukkan bahawa masyarakat Malaysia hidup dalam suasana harmoni meskipun mempunyai latar belakang budaya yang berbeza,” katanya.
+
+Festival itu turut menarik perhatian dua beradik dari China, Linyan Diao dan Linyue Diao, yang sedang melanjutkan pengajian di universiti tempatan.
+
+Berkongsi pengalaman mereka kepada TVS, kedua-duanya menyifatkan kepelbagaian budaya di Malaysia sebagai peluang untuk masyarakat saling mengenali dan berkongsi warisan masing-masing.
+
+“Kepelbagaian budaya ini memberi peluang kepada masyarakat untuk saling berkongsi dan mengenali budaya antara satu sama lain,” kata salah seorang daripada mereka.
+
+Festival yang berlangsung selama lima hari itu bukan sahaja menawarkan pengisian sempena sambutan tahun baharu, malah menjadi wadah untuk meraikan kepelbagaian budaya dan memperlihatkan keharmonian masyarakat Malaysia kepada pengunjung tempatan serta antarabangsa.- TVS
+
+
+---
+### 黄鸿圣考察昆明少儿馆 借鉴儿童友好城市经验
+
+*2026-12-31 08:37｜Jeeridyne*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-12.19.32-PM.jpeg?w=800&ssl=1&quality=75"></div>
+
+（昆明31日讯）古晋南市市长拿督黄鸿圣日前率团访问中国昆明少年儿童图书馆，深入了解当地如何通过公共设施规划与设计，为不同需求及能力的儿童打造安全、包容且无障碍学习环境，并借鉴其成功经验，进一步推动古晋南市儿童友好城市建设。
+
+随行人员包括南市市议员兼儿童友好城市倡议（CFCI）主席郑神彬，以及南市市政局高级助理秘书刘丽莲。
+
+访问期间，昆明少年儿童图书馆以儿童需求为核心的建设理念，尤其让黄鸿圣留下深刻印象。
+
+该图书馆除了提供种类丰富的阅读资源，也特别为视障人士准备盲文书籍，确保不同需求及能力的儿童都能平等享有获取知识与学习机会，充分体现“不让任何人掉队”的包容理念。
+
+此外，图书馆的室内设计也充分考虑儿童及学生的安全与舒适度，从空间布局、家具选用到阅读区域规划，均以儿童实际需求为出发点，致力营造安全、舒适且友善阅读环境。
+
+昆明市于2023年4月成功入选中国第二批国家儿童友好城市建设名单，成为云南省首个入选城市。
+
+配合中国国家发展规划，昆明市政府近年来积极推进儿童友好城市建设，涵盖儿童参与、城市规划、公共空间、教育、医疗保健、儿童权益保护及社区服务等多个领域。
+
+其中，重点发展方向包括建设儿童友好公园及社区、鼓励儿童参与城市发展、完善公共设施，以及加强儿童发展领域的国际交流与合作。
+
+此次考察对古晋南市市政局而言尤具参考价值，因为古晋南市是马来西亚第二个，同时也是砂及婆罗洲首个获得儿童友好城市倡议（CFCI）候选城市资格的城市。
+
+随着南市市政局持续提升辖区内公共公园、社区图书馆及其他社区设施，昆明在儿童友好城市建设方面的经验，尤其是如何将儿童需求、安全及无障碍理念融入公共设施规划与设计，值得南市借鉴。
+
+同时，辉盛社区中心及图书馆的设立，也是南市市政局推动社区设施贴近居民生活的重要举措之一，旨在为儿童提供安全、温馨的公共空间，让他们能在这里阅读、学习、玩乐，并与不同年龄层的社区居民互动交流。
+
+黄鸿圣强调，城市发展必须学会从儿童视角出发。建设儿童友好城市，不仅是增设儿童游乐场或休闲设施，更重要的是在公共设施与服务规划、设计及落实过程中，充分考虑儿童实际需求。
+
+他表示，南市市政局将继续借鉴其他城市的成功经验与良好实践，致力打造一座安全、包容且对儿童友好城市，确保每一名儿童都能享有平等成长与发展机会，不让任何人掉队。
+
+中方接待人员包括昆明少年儿童图书馆馆长黄琦，以及昆明市妇联四级调研员许玉文。
+
+
+---
+### 法迪拉吁巩固联邦精神 团结稳定和谐不容牺牲
+
+*2026-12-31 08:20｜Bong Yi Sien*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-26.png?w=800&ssl=1&quality=75"></div>
+
+（吉隆坡31日讯）迈入2027年之际，副首相拿督阿玛法迪拉尤索夫强调，马来西亚必须持续巩固尊重各州多元性、权益及独特性的联邦精神，并通过公平与均衡发展、紧密合作及相互尊重，为国家团结、稳定与繁荣奠定坚实基础。
+
+法迪拉在元旦献词中指出，社会存在不同意见是民主制度常态，但国家团结、稳定与和谐，绝不能因此受到牺牲。
+
+他强调，全民必须继续捍卫《联邦宪法》、尊重法治精神，并维护国家体制。
+
+“同时，尊重各州多元性、权益及独特性的联邦精神，必须继续加强。公平均衡发展、紧密合作以及互相尊重态度，将使马来西亚更加稳固与繁荣。”
+
+法迪拉指出，面对全球经济不确定性、生活成本上升及政治局势变化等诸多挑战，人民与国家利益必须始终摆在首位。
+
+他强调，衡量国家进步的真正标准，不仅在于经济成就或科技发展，更在于发展成果能否惠及社会各阶层，让全民共享国家发展红利。
+
+展望2027年，法迪拉呼吁全国人民秉持开放心态，坚持中庸原则，以理性和智慧应对各种挑战，并进一步加强彼此之间的合作与互信。
+
+他期盼全民携手前行，共同维护国家团结与稳定，增进人民福祉，推动马来西亚迈向更繁荣未来。
+
+
+---
+### 安华回顾年度点滴 感谢人民一路相伴
+
+*2026-12-31 08:13｜Bong Yi Sien*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/985515418_1786964342785125_1890855220937923330_n.jpg?w=800&ssl=1&quality=75"></div>
+
+（吉隆坡31日讯）随着2026年即将画下句点，首相拿督斯里安华感谢全国人民一路以来的提醒与支持，让他时刻谨记，国家不能失去对人民的关爱，而手中权力，更必须始终以诚信来守护。
+
+安华今日在脸书发表年终感言时指出，2026年所经历的点点滴滴，即将成为回忆，并载入历史。
+
+他也随帖附上一段长达2分24秒视频，并以美国摇滚乐团My Chemical Romance歌曲《Famous Last Words》作为背景音乐，记录他过去一年与人民互动的温馨时刻，包括与年长者亲切交谈，以及与小朋友交流的画面。
+
+安华也在贴文中引用古罗马哲学家马可奥勒留在《沉思录》中的名言，提醒人们铭记身边人的善意，这也是让内心感到愉悦的方式之一。
+
+他说，支撑人生不断前行的力量，往往蕴藏在生活中平凡点滴，包括朋友之间的欢笑与关怀、陌生人一句亲切问候，以及始终陪伴在身边人所给予的关爱。
+
+他形容，岁末不仅是回顾过往、学会释怀时刻，也是从身边值得学习的人身上汲取力量，继续迈向新旅程契机。
+
+“这就是2026年的故事。生命中一部分将成为回忆，而你们当中一些人，将继续陪伴我走过这段漫长旅程。”
+
+在辞旧迎新之际，安华也向全体马来西亚人民送上新年祝福，祝愿大家2027年新年快乐！
+
+
+---
+### 盼退休联邦公仆获花红 贝保锠吁肯定毕生贡献
+
+*2026-12-31 08:03｜Jeeridyne*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-12.54.12-PM-4.jpeg?w=800&ssl=1&quality=75"></div>
+
+（古晋31日讯）荣休校长贝保锠希望砂政府向在砂任职的联邦公务员发放花红之余，也能考虑惠及曾在砂任职的退休联邦公务员，以肯定他们多年来为砂发展所作出的贡献。
+
+他希望，砂副总理拿督阿玛沈桂贤能协助向砂政府反映有关诉求，让退休联邦公务员同样获得关怀与肯定。
+
+“许多荣休教育工作者将一生最宝贵的年华奉献给砂教育事业，若能获得这份认可，对他们而言将具有深远意义。”
+
+贝保锠昨晚出席由巴达旺县华小校长工委会举办的晋汉连省华小校长荣休晚宴，并代表八位荣休校长致词时，如是表示。
+
+回顾数十载的教育生涯，他感慨，从初登讲台时的忐忑，到肩负掌校治学的重任，一路走来，虽历经风雨与甘苦，却也收获桃李满园的欣慰。
+
+“尽管如今已卸下教育岗位重担，但对教育事业的关怀与热忱依然不减。华文教育发展道路充满艰辛与挑战，传承使命更是任重道远。”
+
+身为学校管理者，他们始终秉持华文教育初心，坚守岗位，肩负文化传承与培育下一代的使命。这不仅是这一代教育工作者交给自己的答卷，更是对下一代的郑重承诺。
+
+同时，贝保锠也强调，华校在举办各类校园活动时，应以华文作为活动主题的主要用语，彰显华校应有的办学特色与文化内涵。
+
+他认为，这并非形式之争，而是关乎华文教育文化根脉。母语是华校灵魂，只有在校园中营造浓厚的华文学习与文化氛围，才能让学生在耳濡目染中认识自身文化根源，增强对中华文化的认同感。
+
+他期盼华教工作者继续坚守办学初心，肩负母语教育与文化传承使命，让华文教育薪火相传，生生不息。
 
 
 ---
@@ -384,11 +518,33 @@ MPS turut merakamkan penghargaan atas kerjasama dan sokongan berterusan orang ra
 
 
 ---
+### 延续旅游年发展势头 张庆信：拓展诗巫新机遇
+
+*2026-12-30 10:31｜Siaw Yan*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/938371416_1779858500173587_6411749217519299009_n.jpg?w=800&ssl=1&quality=75"></div>
+
+（诗巫30日讯）2026马来西亚旅游年即将落下帷幕，但诗巫的旅游推广工作不应就此止步，而应持续推进，以延续旅游业的发展势头。
+
+旅游、艺术及文化部长拿督斯里张庆信指出，诗巫拥有巨大的旅游发展潜力，可通过举办更多元化的活动，吸引国内外游客到访，提升旅游知名度，并带动地方经济发展。
+
+他说，举办“诗巫韵律，魅力马来西亚”（Rentak Sibu, Pesona Malaysia）等活动，不仅为民众提供休闲娱乐的平台，也有助于向游客推介诗巫多元化的旅游特色。
+
+张庆信在出席有关活动后，通过脸书发文如是指出。有关活动包括匹克球比赛、电子竞技赛事及各类娱乐表演。
+
+“游客到访有助于带动商业活动，增加本地商家收入，同时创造更多就业及经济发展机会。”
+
+与此同时，他强调，面对日益严峻的全球经济环境，必须持续加大力度吸引投资、巩固旅游业及推动地方经济发展。
+
+因此，他认为，在2026马来西亚旅游年结束后，持续开展旅游推广工作至关重要，以确保旅游年所积累的发展势头得以延续。
+
+
+---
 ### 120公斤男子昏迷家中 5消拯员深夜出动救援
 
 *2026-12-30 10:25｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-16-4.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-16-4.png?w=800&ssl=1&quality=75"></div>
 
 （乔治市30日讯）一名体重达120公斤的男子昨晚被发现昏迷在槟城牛汝莪敦沙顿花园（Taman Tun Sardon）一间住宅的卧室内，消拯人员接获求助后到场协助，将男子抬出并送院治疗。
 
@@ -401,28 +557,6 @@ MPS turut merakamkan penghargaan atas kerjasama dan sokongan berterusan orang ra
 男子随后由私人救护车送往槟城医院接受进一步治疗。
 
 他说，这项救援行动共出动霹雳路消拯局5名消拯人员，并于凌晨1时15分结束。
-
-
----
-### Dua suspek kes tembak ahli perniagaan direman lima hari
-
-*2026-12-30 09:36｜TVS*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-30-at-5.30.54-PM.jpeg?w=800&ssl=1&quality=75"></div>
-
-BUKIT MERTAJAM, 30 Dis: Dua lelaki direman selama lima hari bagi membantu siasatan kes tembakan yang menyebabkan seorang ahli perniagaan cedera di sebuah pusat hiburan di Icon City, di sini, Ahad lalu.
-
-Perintah reman terhadap kedua-dua suspek berusia 26 dan 33 tahun itu dikeluarkan Majistret Sharifah Razali di Mahkamah Majistret di sini, bermula hari ini hingga 3 Januari depan.
-
-Reman itu bagi membolehkan polis menjalankan siasatan mengikut Seksyen 307 Kanun Keseksaan kerana cubaan membunuh.
-
-Kedua-dua suspek ditahan polis kira-kira 10 malam tadi di sekitar Sri Muda, Shah Alam, Selangor.
-
-Dalam kejadian kira-kira 2.30 pagi itu, mangsa berusia 50 tahun mengalami kecederaan pada bahu dan belakang badan selepas terkena dua das tembakan.
-
-Difahamkan, lima das tembakan dilepaskan dari jarak dekat, manakala mangsa yang tidak mengenali suspek kini menerima rawatan di sebuah hospital.
-
-Siasatan awal mendapati tiga suspek dipercayai terbabit dalam kejadian itu, dengan seorang lagi masih diburu polis.- TVS
 
 
 ---
@@ -459,101 +593,3 @@ Siasatan awal mendapati tiga suspek dipercayai terbabit dalam kejadian itu, deng
 黄鸿圣相信，正式缔结友好城市关系，将为两市企业、青年、文化团体及社区创造更多交流机会，建立长远合作伙伴关系。
 
 出席签约仪式者包括云南省人民政府外事办公室主任杨绍成、昆明市人大常委会主任刘申寿、古晋南市市议员郑神彬、市政局高级助理秘书Lilian Liew等人。
-
-
----
-### 国家灾管机构提前拨款 确保各州救灾顺畅
-
-*2026-12-30 09:31｜Siaw Yan*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/BER1575137_JB14_30122026_BANJIR_MERSING-mpr.jpg?w=800&ssl=1&quality=75"></div>
-
-（丰盛港30日讯）国家灾难管理机构（NADMA）已在东北季候风来临前，向各州政府发放灾难应对行动拨款，以确保各县的救灾工作顺利进行。
-
-国家灾难管理机构总监拿督米奥依斯迈指出，据了解，各州政府已于今年10月底收到有关拨款，以方便县级官员开展救灾行动。
-
-“在救灾行动方面，我们已在东北季候风来临前向各州发放拨款，以利县级官员展开相关工作。”
-
-他今日在丰盛港县署灾难行动室听取特别汇报后，向媒体如是指出。
-
-米奥依斯迈也对当地各机构的紧密合作及充分准备表示满意，以应对可能出现的第二波水灾。
-
-他指出，多个州属发生水灾，主要是受到大涨潮与高降雨量同时出现的影响。
-
-他说，丰盛港上周日也出现类似情况，当地持续下豪雨长达8小时，加上海水涨潮水位达3.8米，高于平时不足3米的水平。
-
-“我刚从登嘉楼甘马挽及彭亨关丹返回，纵观近期水灾情况，大部分都是由大涨潮遇上高降雨量所引发。”
-
-与此同时，米奥依斯迈指出，各机构在水灾管理方面的合作及准备工作进展良好，确保任何问题都能及时获得处理。
-
-针对临时疏散中心的管理，他表示，丰盛港县内各疏散中心均按照既定程序顺利运作，迄今未接获任何问题的报告。
-
-另一方面，丰盛港县长加米尔哈斯尼阿都拉指出，当局计划于今日下午向因水灾而与外界失去联系的甘榜Tewowoh及甘榜Punan两个原住民村落运送援助物资，涉及约150户家庭。
-
-截至今早，登嘉楼、彭亨、柔佛及霹雳4州仍安置在临时疏散中心的灾民人数，已从昨午的5846人减至4027人。
-
-
----
-### 全国水灾疏散中心 暂未现传染病疫情
-
-*2026-12-30 09:25｜Mui Chin Tay*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-05T075904.444.png?w=800&ssl=1&quality=75"></div>
-
-（布城30日讯）东北季候风引发多地水灾，惟全国各地的临时疏散中心至今没有传出传染病疫情。
-
-卫生部今日发文告指出，目前已有5482名灾民接受健康检查，其中17人被转送到医院接受进一步治疗。
-
-文告指出，当局也在55所临时疏散中心展开病媒滋生检查，结果在其中两所疏散中心发现3个滋生病媒的容器。
-
-“另外，东北季候风期间，因水灾而受到影响的13所医疗设施，目前已全面恢复运作。全国危机准备及应对中心也在本月28日启动水灾行动室，加强监督及协调医疗应对工作。”
-
-卫生部提醒水灾高风险区的居民及疏散中心的灾民，注意饮食、饮用水及环境卫生，同时避免直接接触可能受到污染的洪水。
-
-民众一旦出现发烧、腹泻、呕吐或肌肉酸痛等症状，尤其是在接触洪水后，应立即求医。
-
-“灾民受促确保药物供应充足，撤离到临时疏散中心时，务必携带药物及治疗记录，同时切勿使用被洪水浸泡过的药物。”
-
-另一方面，截至今早6时，全国安顿在临时疏散中心的灾民人数，已从星期二的6506人，减少至4024人，涉及1081户家庭。
-
-仍在运作的临时疏散中心也从58所减少至42所，分布在4个州属的8个县。
-
-其中，登嘉楼的灾民人数最多，共有3327人，其次是柔佛529人、霹雳119人，以及彭亨49人。
-
-
----
-### 民都鲁购物广场后方河面惊现浮尸
-
-*2026-12-30 09:23｜Mui Chin Tay*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-11.00.53-AM.jpeg&q=75"></div>
-
-（民都鲁30日讯）民都鲁新欣购物广场（The Sring）后方的河面上，今早发现一具浮尸，死者身份及死因仍有待警方调查。
-
-砂消拯局行动中心发文告指出，当局是在今早7时50分接获民众投报后，随即派出消拯员赶往现场。
-
-消拯员抵达现场后，协助将遗体打捞上岸，随后交由警方采取进一步行动。
-
-现场情况在早上8时11分受到控制，消拯员在确认现场安全后，于早上8时55分结束行动。
-
-目前，死者的身份及事件发生的具体经过尚不明确，警方正在对此展开调查。
-
-
----
-### 砂强化防灾部署 应对双重气候威胁
-
-*2026-12-30 09:19｜Mui Chin Tay*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F05%2FWATERMARK-TVS-DO-NOT-DELETE-2026-05-16T095613.188.jpg&q=75"></div>
-
-（古晋30日讯）砂灾难管理委员会将进一步加强各相关机构的防灾准备，应对从今年11月持续到明年3月的东北季候风，以及可能出现的厄尔尼诺现象。
-
-砂副总理兼砂灾难管理委员会主席拿督阿玛道格拉斯表示，砂各省必须密切监督水灾风险，同时留意可能因天气炎热干旱而面临水供短缺的地区。
-
-“在应对经常引发水灾的东北季候风之际，我们也接获通知，厄尔尼诺现象将出现，可能带来豪雨及炎热干旱天气。因此，我们已指示各省灾难管理委员会主席，即各省省长，密切监督两方面的情况。第一，水灾情况；第二，密切关注可能出现炎热干旱天气地区的水供情况。”
-
-道格拉斯周二出席砂灾难管理委员会应对2026至2027年东北季候风筹备会议后，接受媒体访问时，这么表示。
-
-针对MySiren早期预警系统，他说，安全及执法单位有必要举办详细的汇报会，让民众了解有关系统的功能及使用方式。
-
-他也提醒民众时刻保持警惕，尤其是居住在水灾黑区的居民。
