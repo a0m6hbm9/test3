@@ -6370,7 +6370,7 @@ The Bingtuan: China’s Paramilitary Colonizing Force in East Turkestan 04.2018 
 
 很冷，我从未历经过这样的春寒，也从未历经这般遥远又近在咫尺的恐惧。自从知道有人在那边被捕，我便开始一遍遍预习我被捕获的场景。会是无窗的四面墙壁吗？会有将眼睛刺激得流泪不止的白炽灯吗，像姐姐说的一样？我是如此弱小不堪一击，如果我坐在那张椅子上的时候正在月经来潮怎么办？他们会嘲笑我的流血吗？我有资格坐在那里由他们嘲笑吗？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21hBhm%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fe6644956-4ba4-4a77-928a-19cdf97ca9d0_1326x1919.png&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21hBhm%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fe6644956-4ba4-4a77-928a-19cdf97ca9d0_1326x1919.png&q=5"></div>
 
 “自从知道有人在那边被捕，我便开始一遍遍预习我被捕获的场景。”
 

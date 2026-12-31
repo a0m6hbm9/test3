@@ -66,7 +66,7 @@ The Cuban president strikes a defiant note two days after the US military launch
 
 *2026-12-31 02:19*
 
-It is the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.
+It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.
 
 
 ---
@@ -158,6 +158,14 @@ The tool aims to make buying and commissioning art more accessible, while helpin
 
 
 ---
+### The Papers: 'Risk of winter blackout' and 'Cracking news, Gromit'
+
+*2026-12-31 03:00*
+
+The New Year Honours list dominates Thursday's papers, with Wallace & Gromit creator Nick Park on many front pages.
+
+
+---
 ### Will shops open on New Year's Day and are trains running? Your festive guide
 
 *2026-12-30 02:22*
@@ -182,14 +190,6 @@ The Scottish singer's remarkable recovery from a stroke has given her a new leas
 
 
 ---
-### Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee
-
-*2026-12-30 17:50*
-
-Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.
-
-
----
 ### Australian supermarket giant Woolworths says cyber-attack cost it $647m
 
 *2026-12-31 01:52*
@@ -203,6 +203,14 @@ The retailer shut down its website earlier this month after hackers gained acces
 *2026-12-30 15:34*
 
 Tributes are paid after the death of Melanie Carew, 69, who was chair of the local tennis club.
+
+
+---
+### Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee
+
+*2026-12-30 17:50*
+
+Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.
 
 
 ---
@@ -227,14 +235,6 @@ Nigel Farage's party wants to abolish the licence fee and stop government plans 
 *2026-12-30 18:40*
 
 Firefighters led 40 people to safety using escape hoods after a fire on the eighth floor.
-
-
----
-### Mum gives birth on Christmas Day for second year running
-
-*2026-12-30 13:32*
-
-A Stourport couple welcome their second Christmas Day baby boy in consecutive years.
 
 
 ---

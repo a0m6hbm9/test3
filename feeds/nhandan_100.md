@@ -638,6 +638,16 @@
 
 
 ---
+### 富国岛：2027年APEC领导人会议周举办地【图表新闻】
+
+*2026-12-28 08:12｜更新：2026-12-28 09:56｜Nhan Dan Online*
+
+越南选择富国岛作为2027年APEC领导人会议周举办地。富国岛自然风光壮丽，是一个正在崛起的旅游中心，力争发展成为创新、旅游和服务中心。越南希望向国际友人展示充满活力、富有吸引力的富国岛形象，将其打造成为集旅游、体验和创新于一体的目的地，展现国家在新时代的蓬勃发展。
+
+標籤：富国岛、2027年APEC、旅游中心、'富国岛、旅游中心'
+
+
+---
 ### 越南呼吁立即停止针对古巴的军事行动
 
 *2026-12-28 22:32｜Nhan Dan Online*
@@ -651,16 +661,6 @@
 据越南驻古巴大使馆信息，目前尚未记录到越南公民受到影响。大使馆将密切跟踪形势，与当地越南人社群保持联系。（完）
 
 標籤：古巴、军事行动、领土完整、武力行为、美国、'古巴、美国'
-
-
----
-### 富国岛：2027年APEC领导人会议周举办地【图表新闻】
-
-*2026-12-28 08:12｜更新：2026-12-28 09:56｜Nhan Dan Online*
-
-越南选择富国岛作为2027年APEC领导人会议周举办地。富国岛自然风光壮丽，是一个正在崛起的旅游中心，力争发展成为创新、旅游和服务中心。越南希望向国际友人展示充满活力、富有吸引力的富国岛形象，将其打造成为集旅游、体验和创新于一体的目的地，展现国家在新时代的蓬勃发展。
-
-標籤：富国岛、2027年APEC、旅游中心、'富国岛、旅游中心'
 
 
 ---
@@ -2100,7 +2100,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 *2026-12-30 15:35｜更新：2026-12-30 18:49｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTq3iDqYuqFOxxFQkB--wynY-S2fDR0-LY-Oc1m0XgzUxKQpNUTXwnc3_YHeYBVO3ek/chung-khoan-4200.png.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTq3iDqYuqFOxxFQkB--wynY-S2fDR0-LY-Oc1m0XgzUxKQpNUTXwnc3_YHeYBVO3ek%2Fchung-khoan-4200.png.webp&q=75"></div>
 
 2026年12月30日星期三 15:35
 
@@ -2124,7 +2124,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 *2026-12-30 08:42｜更新：2026-12-30 09:06｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjmBAEfUluWmzrzFr_ikqCVYDm3U4ie7f6BG_2UK-ZA1A/ty-gia-1612.png.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjmBAEfUluWmzrzFr_ikqCVYDm3U4ie7f6BG_2UK-ZA1A%2Fty-gia-1612.png.webp&q=75"></div>
 
 2026年12月30日星期三 08:42
 

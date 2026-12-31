@@ -1,3 +1,107 @@
+### 《沙丘3》中國首映禮取消後獲准上映
+
+*2026-12-31 02:25｜伊恩·揚斯（Ian Youngs）*
+
+此前消息稱，電影的服裝設計師受訪時表示，其中一套戲服的設計靈感來自西藏流亡精神領袖達賴喇嘛，導致首映禮被取消。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F590f%2Flive%2F9961bcb0-0454-11f2-b858-7d969661e661.jpg.webp&q=75"></div><p align="center"><em>北京某電影院外一面屏幕在播放《沙丘：第三部》預告片（19/12/2026）</em></p>
+
+圖像加註文字， 《沙丘：第三部》已被列入中國官方電影上映時間表，定於星期四上映。
+
+儘管好萊塢（Hollywood；荷里活）電影《沙丘：第三部》（Dune: Part Three）在中國的首映禮及優先場放映被取消，但電影仍將按計劃在中國上映。
+
+據報，放映活動被取消與電影服裝設計師的言論有關。她表示，提莫西·查拉梅（Timothée Chalamet；提摩西·夏勒梅／添麥菲·查洛美）穿著的一套服裝，其設計靈感來自西藏流亡精神領袖達賴喇嘛。
+
+電影原定於12月21日在中國舉行首映禮，導演丹尼斯·維倫紐瓦（Denis Villeneuve；丹尼·維勒納夫／丹尼斯·維爾諾夫）亦計劃出席，但活動在舉行前數天被取消。
+
+這令電影能否全面上映成為疑問，但電影現已被列入中國官方電影上映時間表，將按原定計劃於星期四（12月31日）在戲院上映。
+
+《沙丘：第三部》是今年美國最受矚目的電影之一，亦是改編自法蘭克·赫伯特（Frank Herbert）科幻小說的三部曲最終章。
+
+本月較早時，服裝設計師傑奎琳·韋斯特（Jacqueline West）接受《W》雜誌訪問時表示，查拉梅飾演角色保羅·厄崔迪（Paul Atreides）所穿的一件長袍，其設計「靈感來自我曾見過達賴喇嘛穿著的一款服裝」。
+
+中國政府對任何認可達賴喇嘛的行為都高度敏感。達賴喇嘛於1959年在反抗中國軍事控制西藏的起義失敗後逃離家鄉，北京譴責他是分裂主義者。西藏是中國政府監控和管制最嚴密的地區之一。
+
+中國電影監管機構每年只批准極少數外國電影在國內上映，近年尤其如此。
+
+《好萊塢報導》（The Hollywood Reporter）引述匿名消息人士稱，中國監管機構認為該次訪問觸碰了「紅線」，因此指示戲院取消優先場放映。
+
+中國當局和戲院營運商均未有解釋取消首映禮及優先場放映的原因。
+
+不過，本月較早時，中國外交部發言人郭嘉昆被問及這場爭議時表示，達賴喇嘛「披著宗教外衣，長期從事反華分裂活動」。
+
+對於獲准在中國上映的美國電影而言，中國是一個規模可觀的市場。
+
+根據 BoxOfficeMojo 的數據，2021年上映的《沙丘》在中國取得3950萬美元（2.63億元人民幣；13.07億元新台幣）票房，而2024年上映的《沙丘：第二部》則錄得4900萬美元（3.27億元人民幣；16.21億元新台幣）票房。
+
+標籤：電影、中國、娛樂、達賴喇嘛、西藏、審查、好萊塢、美國、中美關係、文化
+
+
+---
+### 蒙古認定11歲男童為最高藏傳佛教領袖 北京不滿
+
+*2026-12-30 03:29｜伊恩·莫瓦特—凱西（Ian Mowat-Casey）*
+
+圖像加註文字， 這名男童的父母最初拒絕接受達賴喇嘛認定他為第十世哲布尊丹巴呼圖克圖。
+
+一名在美國出生的11歲男童，在蒙古國首都烏蘭巴托一座寺院舉行的儀式後，成為蒙古地位最高的佛教領袖。
+
+他於星期二（12月29日）正式坐床，成為第十世哲布尊丹巴呼圖克圖。哲布尊丹巴呼圖克圖是藏傳佛教的重要人物，在蒙古廣為人知的稱號是「博格多格根」。蒙古是一個以藏傳佛教為主要宗教的國家。
+
+藏傳佛教精神領袖達賴喇嘛於2023年公開認定這名男童為博格多格根活佛世系的最新一代轉世靈童。
+
+這項認定激怒了中國。中國統治西藏，長期以來一直否認流亡海外的達賴喇嘛在政治上的合法性，北京視他為危險的分裂主義分子。
+
+達賴喇嘛去年確認 ，他的繼任者將由他創立的信託機構指定，這勢必引發與北京的對峙。北京長期以來一直聲稱，下一任達賴喇嘛必須來自中國境內，並須獲得政府批准。
+
+如今，藏傳佛教如此重要的人物在中國境外獲得認定，對北京試圖控制藏傳佛教最高精神領袖繼任安排的努力構成另一項挑戰。
+
+北京星期二發出警告，敦促蒙古尊重中國的立場，並「抵制干涉」。
+
+這名男童於2015年5月出生，公開身份僅以阿勒坦納爾（A. Altannar）為人所知。他出生於美國，來自蒙古一個顯赫家族，是一對雙胞胎男孩的其中一人。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd444%2Flive%2Ffa3ee9e0-0418-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>譚秦東獲釋後在一處車站等候返家（胡定峰提供；4/2018）</em></p>
+
+達賴喇嘛2016年訪問蒙古期間，首次認定他為第十世博格多格根活佛，但這項決定直到2023年才公開。
+
+第十世博格多格根在星期二的儀式上向出席者表示：「我會努力不辜負大家的信任，致力於學習。」
+
+他亦祝賀蒙古人脫離中國最後一個皇朝清朝統治、獨立115週年。
+
+在甘丹寺舉行的儀式上，他身披色彩鮮艷的法袍，坐在寶座上，信眾則獻上佛教經典和供品。
+
+蒙古佛教徒中心負責人兼甘丹寺（Gandantegchinlen Monastery）住持賈夫贊多爾吉·杜拉姆拉格查（Javzandorj Dulamragchaa）在儀式上表示：「我們等待這一天已經很多年了。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2a44%2Flive%2F0c20e930-03a4-11f2-9391-51c9875fea60.jpg.webp&q=75"></div><p align="center"><em>年幼的博格多格根活佛坐在寶座上，手持一件由僧人遞給他的金色物品。這名僧人身穿紅黃相間的僧袍，頭戴鮮黃色頭飾（29/12/2026）</em></p>
+
+圖像加註文字， 在蒙古烏蘭巴托甘丹寺舉行的坐床大典上，人們向年幼的博格多格根活佛獻上宗教供品。
+
+1959年，中共軍隊鎮壓西藏一場未遂起義後，達賴喇嘛逃離西藏，此後一直流亡印度。
+
+自此，這位精神領袖因呼籲給予西藏更大自治權，被中國視為危險的分裂主義分子。
+
+男童的母親蒙赫納桑·納爾曼達赫（Munkhnasan Narmandakh）2025年接受BBC訪問時表示：「這完全令人震驚。」
+
+納爾曼達赫說：「我們當然非常擔心，因為我們認為自己將面臨安全問題，所以最初拒絕接受這項認定。」
+
+「我們必須自行確認遴選過程究竟是怎樣進行的，以及我們的家庭是如何被列入候選名單的。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ffb50%2Flive%2Fa9e87390-03a4-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>僧人為達賴喇嘛披上黃色僧袍</em></p>
+
+圖像加註文字， 今年7月，西藏流亡精神領袖達賴喇嘛迎來91歲壽辰。
+
+這位最新轉世的博格多格根活佛，是第三位居住在蒙古的轉世者。他的前任於2012年圓寂。
+
+達賴喇嘛2016年訪問蒙古時， 中國政府作出負面反應 ，關閉了一條對蒙古至關重要的貿易通道。
+
+自此，蒙古一直沒有允許達賴喇嘛再次到訪。
+
+中國外交部發言人毛寧星期二表示：「我們注意到有關動向，敦促蒙方重視中方立場，堅決抵御外部勢力特別是達賴集團插手干預。」
+
+標籤：達賴喇嘛、Tibetan Buddhism、蒙古、西藏、中國、佛教、宗教信仰
+
+
+---
 ### 醫生譚秦東去世引中國網民悼念 八年前舊案為何重提
 
 *2026-12-30 09:24*
@@ -76,117 +180,13 @@
 
 
 ---
-### 蒙古認定11歲男童為最高藏傳佛教領袖 北京不滿
-
-*2026-12-30 03:29｜伊恩·莫瓦特—凱西（Ian Mowat-Casey）*
-
-圖像加註文字， 這名男童的父母最初拒絕接受達賴喇嘛認定他為第十世哲布尊丹巴呼圖克圖。
-
-一名在美國出生的11歲男童，在蒙古國首都烏蘭巴托一座寺院舉行的儀式後，成為蒙古地位最高的佛教領袖。
-
-他於星期二（12月29日）正式坐床，成為第十世哲布尊丹巴呼圖克圖。哲布尊丹巴呼圖克圖是藏傳佛教的重要人物，在蒙古廣為人知的稱號是「博格多格根」。蒙古是一個以藏傳佛教為主要宗教的國家。
-
-藏傳佛教精神領袖達賴喇嘛於2023年公開認定這名男童為博格多格根活佛世系的最新一代轉世靈童。
-
-這項認定激怒了中國。中國統治西藏，長期以來一直否認流亡海外的達賴喇嘛在政治上的合法性，北京視他為危險的分裂主義分子。
-
-達賴喇嘛去年確認 ，他的繼任者將由他創立的信託機構指定，這勢必引發與北京的對峙。北京長期以來一直聲稱，下一任達賴喇嘛必須來自中國境內，並須獲得政府批准。
-
-如今，藏傳佛教如此重要的人物在中國境外獲得認定，對北京試圖控制藏傳佛教最高精神領袖繼任安排的努力構成另一項挑戰。
-
-北京星期二發出警告，敦促蒙古尊重中國的立場，並「抵制干涉」。
-
-這名男童於2015年5月出生，公開身份僅以阿勒坦納爾（A. Altannar）為人所知。他出生於美國，來自蒙古一個顯赫家族，是一對雙胞胎男孩的其中一人。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd444%2Flive%2Ffa3ee9e0-0418-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>譚秦東獲釋後在一處車站等候返家（胡定峰提供；4/2018）</em></p>
-
-達賴喇嘛2016年訪問蒙古期間，首次認定他為第十世博格多格根活佛，但這項決定直到2023年才公開。
-
-第十世博格多格根在星期二的儀式上向出席者表示：「我會努力不辜負大家的信任，致力於學習。」
-
-他亦祝賀蒙古人脫離中國最後一個皇朝清朝統治、獨立115週年。
-
-在甘丹寺舉行的儀式上，他身披色彩鮮艷的法袍，坐在寶座上，信眾則獻上佛教經典和供品。
-
-蒙古佛教徒中心負責人兼甘丹寺（Gandantegchinlen Monastery）住持賈夫贊多爾吉·杜拉姆拉格查（Javzandorj Dulamragchaa）在儀式上表示：「我們等待這一天已經很多年了。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2a44%2Flive%2F0c20e930-03a4-11f2-9391-51c9875fea60.jpg.webp&q=75"></div><p align="center"><em>年幼的博格多格根活佛坐在寶座上，手持一件由僧人遞給他的金色物品。這名僧人身穿紅黃相間的僧袍，頭戴鮮黃色頭飾（29/12/2026）</em></p>
-
-圖像加註文字， 在蒙古烏蘭巴托甘丹寺舉行的坐床大典上，人們向年幼的博格多格根活佛獻上宗教供品。
-
-1959年，中共軍隊鎮壓西藏一場未遂起義後，達賴喇嘛逃離西藏，此後一直流亡印度。
-
-自此，這位精神領袖因呼籲給予西藏更大自治權，被中國視為危險的分裂主義分子。
-
-男童的母親蒙赫納桑·納爾曼達赫（Munkhnasan Narmandakh）2025年接受BBC訪問時表示：「這完全令人震驚。」
-
-納爾曼達赫說：「我們當然非常擔心，因為我們認為自己將面臨安全問題，所以最初拒絕接受這項認定。」
-
-「我們必須自行確認遴選過程究竟是怎樣進行的，以及我們的家庭是如何被列入候選名單的。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ffb50%2Flive%2Fa9e87390-03a4-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>僧人為達賴喇嘛披上黃色僧袍</em></p>
-
-圖像加註文字， 今年7月，西藏流亡精神領袖達賴喇嘛迎來91歲壽辰。
-
-這位最新轉世的博格多格根活佛，是第三位居住在蒙古的轉世者。他的前任於2012年圓寂。
-
-達賴喇嘛2016年訪問蒙古時， 中國政府作出負面反應 ，關閉了一條對蒙古至關重要的貿易通道。
-
-自此，蒙古一直沒有允許達賴喇嘛再次到訪。
-
-中國外交部發言人毛寧星期二表示：「我們注意到有關動向，敦促蒙方重視中方立場，堅決抵御外部勢力特別是達賴集團插手干預。」
-
-標籤：達賴喇嘛、Tibetan Buddhism、蒙古、西藏、中國、佛教、宗教信仰
-
-
----
-### 《沙丘3》中國首映禮取消後獲准上映
-
-*2026-12-31 02:25｜伊恩·揚斯（Ian Youngs）*
-
-此前消息稱，電影的服裝設計師受訪時表示，其中一套戲服的設計靈感來自西藏流亡精神領袖達賴喇嘛，導致首映禮被取消。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/590f/live/9961bcb0-0454-11f2-b858-7d969661e661.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>北京某電影院外一面屏幕在播放《沙丘：第三部》預告片（19/12/2026）</em></p>
-
-圖像加註文字， 《沙丘：第三部》已被列入中國官方電影上映時間表，定於星期四上映。
-
-儘管好萊塢（Hollywood；荷里活）電影《沙丘：第三部》（Dune: Part Three）在中國的首映禮及優先場放映被取消，但電影仍將按計劃在中國上映。
-
-據報，放映活動被取消與電影服裝設計師的言論有關。她表示，提莫西·查拉梅（Timothée Chalamet；提摩西·夏勒梅／添麥菲·查洛美）穿著的一套服裝，其設計靈感來自西藏流亡精神領袖達賴喇嘛。
-
-電影原定於12月21日在中國舉行首映禮，導演丹尼斯·維倫紐瓦（Denis Villeneuve；丹尼·維勒納夫／丹尼斯·維爾諾夫）亦計劃出席，但活動在舉行前數天被取消。
-
-這令電影能否全面上映成為疑問，但電影現已被列入中國官方電影上映時間表，將按原定計劃於星期四（12月31日）在戲院上映。
-
-《沙丘：第三部》是今年美國最受矚目的電影之一，亦是改編自法蘭克·赫伯特（Frank Herbert）科幻小說的三部曲最終章。
-
-本月較早時，服裝設計師傑奎琳·韋斯特（Jacqueline West）接受《W》雜誌訪問時表示，查拉梅飾演角色保羅·厄崔迪（Paul Atreides）所穿的一件長袍，其設計「靈感來自我曾見過達賴喇嘛穿著的一款服裝」。
-
-中國政府對任何認可達賴喇嘛的行為都高度敏感。達賴喇嘛於1959年在反抗中國軍事控制西藏的起義失敗後逃離家鄉，北京譴責他是分裂主義者。西藏是中國政府監控和管制最嚴密的地區之一。
-
-中國電影監管機構每年只批准極少數外國電影在國內上映，近年尤其如此。
-
-《好萊塢報導》（The Hollywood Reporter）引述匿名消息人士稱，中國監管機構認為該次訪問觸碰了「紅線」，因此指示戲院取消優先場放映。
-
-中國當局和戲院營運商均未有解釋取消首映禮及優先場放映的原因。
-
-不過，本月較早時，中國外交部發言人郭嘉昆被問及這場爭議時表示，達賴喇嘛「披著宗教外衣，長期從事反華分裂活動」。
-
-對於獲准在中國上映的美國電影而言，中國是一個規模可觀的市場。
-
-根據 BoxOfficeMojo 的數據，2021年上映的《沙丘》在中國取得3950萬美元（2.63億元人民幣；13.07億元新台幣）票房，而2024年上映的《沙丘：第二部》則錄得4900萬美元（3.27億元人民幣；16.21億元新台幣）票房。
-
-標籤：電影、中國、娛樂、達賴喇嘛、西藏、審查、好萊塢、美國、中美關係、文化
-
-
----
 ### 2027年，人類距離世界末日有多遠？
 
 *2026-12-31 00:23｜羅斯·阿特金斯（Ros Atkins）*
 
 2026年，有關世界末日的預言此起彼落。究竟哪些威脅是真實存在的？
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3c7f/live/7f007550-fe19-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一張經過影像處理的圖片，顯示一雙手懸於水晶球上方。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3c7f%2Flive%2F7f007550-fe19-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>一張經過影像處理的圖片，顯示一雙手懸於水晶球上方。</em></p>
 
 2026年，可以說是「末日論」走入主流的一年。
 
@@ -206,7 +206,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 當然，末日思潮過去也曾出現，例如冷戰時期。但在2026年，一個問題反覆被人們提起：世界末日是否即將來臨？
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e17a/live/cf9d7050-fe26-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年3月11日，北約舉行「寒冷反應」（Cold Response）軍事演習期間，挪威皇家空軍一架美製F-35戰鬥機降落在納爾維克（Narvik）附近的埃沃內斯（Evenes）空軍基地後，滑行前往機庫。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe17a%2Flive%2Fcf9d7050-fe26-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>2026年3月11日，北約舉行「寒冷反應」（Cold Response）軍事演習期間，挪威皇家空軍一架美製F-35戰鬥機降落在納爾維克（Narvik）附近的埃沃內斯（Evenes）空軍基地後，滑行前往機庫。</em></p>
 
 圖像加註文字， F-35戰鬥機既能攜帶常規武器，也能攜帶核武器。圖為挪威空軍使用的美製F-35戰鬥機。
 
@@ -234,7 +234,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 不過，這一切並未阻礙Anthropic在上市後成為全球市值最高的公司之一。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7974/live/93d060d0-fe28-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>1984年電影《終結者》中的一幕，演員阿諾德·施瓦辛格飾演的終結者在一家餐廳內舉槍瞄準。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7974%2Flive%2F93d060d0-fe28-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>1984年電影《終結者》中的一幕，演員阿諾德·施瓦辛格飾演的終結者在一家餐廳內舉槍瞄準。</em></p>
 
 圖像加註文字， 1984年的科幻驚悚電影《終結者》，成為人們談論失控AI反過來對付人類時經常引用的例子。
 
@@ -260,7 +260,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 換句話說，當風險逐漸明朗，領導人便會採取行動。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/89c4/live/32b7da20-fe29-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>1945年8月，日本廣島遭原子彈摧毀數天後，一名男子推着單車穿過市區。照片攝於原爆中心附近，朝西北偏西方向拍攝。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F89c4%2Flive%2F32b7da20-fe29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>1945年8月，日本廣島遭原子彈摧毀數天後，一名男子推着單車穿過市區。照片攝於原爆中心附近，朝西北偏西方向拍攝。</em></p>
 
 圖像加註文字， 現今的核武器威力比1945年投在日本廣島和長崎的原子彈強大許多倍。
 
@@ -278,7 +278,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 然而，要想像一場超大規模的網絡攻擊，癱瘓支撐互聯網運作的技術，繼而令部分依賴互聯網的基本公共服務陷入癱瘓，並不是一件困難的事。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pb8d58.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 人類真的可能被AI滅絕？我們可以如何阻止？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pb8d58.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 人類真的可能被AI滅絕？我們可以如何阻止？</em></p>
 
 自擁有核武器的俄羅斯於2022年全面入侵烏克蘭以來，核戰爭的威脅再次受到關注。
 
@@ -300,7 +300,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 穆勒教授對此不以為然。他說：「如果一個時鐘顯示距離午夜還有兩分鐘，卻在同一位置停留了75年或80年，你可能就會開始懷疑，這個時鐘是不是有甚麼問題。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e532/live/cc59f330-fe28-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年10月5日，AI研究員科克森在紐約市議會聽證會上作證前宣誓。他曾任職於OpenAI和Anthropic，並警告AI實驗室正在「拿我們的生命作賭注」。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe532%2Flive%2Fcc59f330-fe28-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>2026年10月5日，AI研究員科克森在紐約市議會聽證會上作證前宣誓。他曾任職於OpenAI和Anthropic，並警告AI實驗室正在「拿我們的生命作賭注」。</em></p>
 
 圖像加註文字， 研究員科克森今年較早時候因憂慮AI安全問題而辭去科技巨頭Anthropic的職務，成為新聞焦點。
 
@@ -322,7 +322,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 穆勒教授對此提出了一些令人安心的看法：「斯大林的精神狀態顯然並不穩定，但據我所知，他甚至從未接近真正使用核武器的地步。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/23c5/live/629e1430-fe28-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年10月13日，德國海軍多艘軍艦在挪威哈爾斯塔（Harstad）附近海域參加安德亞島（Andøya）「2025年導彈射擊演習」，於黃昏時分在北海航行，前景為「巴登－符騰堡號」（Baden-Württemberg）巡防艦。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F23c5%2Flive%2F629e1430-fe28-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>2025年10月13日，德國海軍多艘軍艦在挪威哈爾斯塔（Harstad）附近海域參加安德亞島（Andøya）「2025年導彈射擊演習」，於黃昏時分在北海航行，前景為「巴登－符騰堡號」（Baden-Württemberg）巡防艦。</em></p>
 
 圖像加註文字， 北約成員國近年舉行了多場軍事演習，包括圖中德國海軍在北海進行的演習。
 
@@ -362,11 +362,11 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 *2026-12-31 00:23｜凱利‧格羅威爾（Kelly Grovier）*
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/523b/live/4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F523b%2Flive%2F4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp&q=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
 
 藝術史學家帶你欣賞今年最引人注目的攝影作品，探索它們如何與昔日經典傑作遙相呼應。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d1a7/live/831039b0-fef4-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一男一女坐在海灘上的太陽傘下，望著海灘水面。遠處，巨大的濃煙瀰漫天際。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd1a7%2Flive%2F831039b0-fef4-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一男一女坐在海灘上的太陽傘下，望著海灘水面。遠處，巨大的濃煙瀰漫天際。</em></p>
 
 圖像來源， Maximilien Lamy/Getty Images
 
@@ -380,7 +380,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 這類作品描繪了人們把災禍當作娛樂消遣的情景。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a40b/live/9485e820-045d-11f2-b858-7d969661e661.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>三名男子抬著一副擔架橫越田徑跑道，擔架上躺著一名機器人參賽者。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa40b%2Flive%2F9485e820-045d-11f2-b858-7d969661e661.jpg.webp&q=75"></div><p align="center"><em>三名男子抬著一副擔架橫越田徑跑道，擔架上躺著一名機器人參賽者。</em></p>
 
 圖像來源， Achmad Ibrahim/AP Photos
 
@@ -392,7 +392,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 然而，過去看似天真無邪、展現童年趣味的畫面，如今卻多了一層令人不安的意味。它隱隱預示着一種詭異的未來：人類或許有一天需要反過來照料自己創造並釋放到世界上的人形機器。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d7c0/live/0998fda0-fef5-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名潛水員在水下洞穴清澈見底的水中穿梭，周圍環繞著數量驚人的石筍與鐘乳石，宛如幽靈般的石柱。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd7c0%2Flive%2F0998fda0-fef5-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一名潛水員在水下洞穴清澈見底的水中穿梭，周圍環繞著數量驚人的石筍與鐘乳石，宛如幽靈般的石柱。</em></p>
 
 圖像來源， Alvaro Herrero
 
@@ -404,7 +404,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 唐吉在畫中描繪的異世界荒涼卻細節豐富，其鮮明的地形輪廓既熟悉又陌生。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f346/live/55ceb9d0-fef5-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff346%2Flive%2F55ceb9d0-fef5-11f1-857b-116d6e26972c.jpg.webp&q=75"></div>
 
 每天，我們都為前所未見的科技創新感到驚嘆。
 
@@ -414,7 +414,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 數百年來，藝術家一直記錄人們對天體完美排列所產生的永恆驚嘆，其中包括玻璃工藝大師兼畫家安托萬·卡農（Antoine Caron）於1570年創作的 《亞略巴古的狄奧尼修斯使異教哲學家歸信》（Dionysius the Areopagite Converting the Pagan Philosophers） 。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8645/live/80250b30-fef5-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年8月1日，英國倫敦東部哈克尼區的哈克尼沼澤地，從高處俯瞰，可見一座塵土飛揚的褐色板球場；場地中央有一道道色澤深淺不一、格外翠綠的條紋——那是交替使用的板球道</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8645%2Flive%2F80250b30-fef5-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>2026年8月1日，英國倫敦東部哈克尼區的哈克尼沼澤地，從高處俯瞰，可見一座塵土飛揚的褐色板球場；場地中央有一道道色澤深淺不一、格外翠綠的條紋——那是交替使用的板球道</em></p>
 
 今年8月，一張由無人機在倫敦東部哈克尼沼澤地（Hackney Marshes）上空拍攝的板球比賽照片，彷彿把球場和球員像素化，變成幾何抽象圖案。
 
@@ -424,7 +424,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 她於1902年出版的開創性著作《色彩問題》（Colour Problems），早已預示了後來更廣為人知的畫家，例如皮特·蒙德里安（Piet Mondrian）和瓦西里·康丁斯基（Wassily Kandinsky）的抽象畫作。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b8d1/live/0d5f8610-fef6-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名赤裸上身的男子正頭下腳上地潛入水中，目前僅有頭頂沒入水面。他的雙臂以誇張的姿態伸向身體兩側及後方，而非率先入水。他穿著長褲，整個人幾乎呈完全垂直的狀態。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb8d1%2Flive%2F0d5f8610-fef6-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>一名赤裸上身的男子正頭下腳上地潛入水中，目前僅有頭頂沒入水面。他的雙臂以誇張的姿態伸向身體兩側及後方，而非率先入水。他穿著長褲，整個人幾乎呈完全垂直的狀態。</em></p>
 
 圖像來源， Hussein Faleh/Getty Images
 
@@ -432,7 +432,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 他的頭頂剛好沒入水面，潛入水中的動作充滿詩意，令人聯想到今年7月逝世的英國藝術家大衛·霍克尼（David Hockney）筆下那些 永恆定格的身體姿態 。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/fa34/live/75eb7480-ff8e-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年1月5日，美國紐約曼哈頓，委內瑞拉總統尼古拉斯·馬杜羅（Nicolás Maduro）與其妻西莉亞·弗洛雷斯（Cilia Flores）身穿卡其色制服，戴著手銬。他們由三名美國緝毒局（DEA）探員押送；其中兩人身穿軍用迷彩服，另一人則穿著黑色便裝防風外套。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ffa34%2Flive%2F75eb7480-ff8e-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>2026年1月5日，美國紐約曼哈頓，委內瑞拉總統尼古拉斯·馬杜羅（Nicolás Maduro）與其妻西莉亞·弗洛雷斯（Cilia Flores）身穿卡其色制服，戴著手銬。他們由三名美國緝毒局（DEA）探員押送；其中兩人身穿軍用迷彩服，另一人則穿著黑色便裝防風外套。</em></p>
 
 圖像來源， XNY/ Star Max/ Getty Images
 
@@ -442,7 +442,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 從洛可可藝術大師提也波洛（Tiepolo）想像芝諾比婭女王（Queen Zenobia）被俘的情景，到維多利亞時代畫家查爾斯·伊斯特萊克（Charles Eastlake）描繪 拿破崙成為囚犯 ，身處停泊在普利茅斯灣（Plymouth Sound）的英國軍艦「柏勒羅豐號」（HMS Bellerophon）上的畫面，都是例子。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1989/live/a01e69f0-ff8f-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>眾多舞者身著樣式相同的傳統服飾進行表演，色調以紅色與橙色為主。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1989%2Flive%2Fa01e69f0-ff8f-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>眾多舞者身著樣式相同的傳統服飾進行表演，色調以紅色與橙色為主。</em></p>
 
 圖像來源， Hafiz Ahmed/ ZUMA Press/ Alamy
 
@@ -454,7 +454,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 蒙德里安於1944年逝世時，畫架上仍留着一幅未完成的作品 《勝利之舞》（Victory Boogie Woogie） 。這幅畫作，正是他向音樂那種昇華消融的力量致敬之作。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1fe6/live/da6eb290-ff8f-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年1月5日，烏克蘭頓涅茨克地區，一名身穿迷彩服的男子將一架大型無人機高舉過頭，準備將其發射升空。這架無人機重量輕盈，外型呈滑翔機狀，配有三個螺旋槳，且此時螺旋槳已在高速旋轉。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1fe6%2Flive%2Fda6eb290-ff8f-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>2026年1月5日，烏克蘭頓涅茨克地區，一名身穿迷彩服的男子將一架大型無人機高舉過頭，準備將其發射升空。這架無人機重量輕盈，外型呈滑翔機狀，配有三個螺旋槳，且此時螺旋槳已在高速旋轉。</em></p>
 
 圖像來源， Oleg Petrasiuk/ Ukraine's 24th Mechanised Brigade/ Reuters
 
@@ -464,7 +464,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 這個看似高聳入雲的身影，令人聯想到戈雅（Goya；哥雅）畫作 《巨人》（El Coloso，The Colossus） 中令人畏懼的巨人形象。這幅畫常被解讀為西班牙獨立戰爭（Peninsular War；半島戰爭）的寓言。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/038b/live/9bf2cc30-ff90-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年2月19日，英格蘭諾福克郡艾爾舍姆，安德魯·蒙巴頓-溫莎（Andrew Mountbatten-Windsor）坐在車內後座，神情顯得相當震驚；前座則坐著另外兩名男子。這兩名男子神情嚴肅，身穿深色衣物；這位昔日的王子直視前方，一道紅光映照在他的右眼上。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F038b%2Flive%2F9bf2cc30-ff90-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>2026年2月19日，英格蘭諾福克郡艾爾舍姆，安德魯·蒙巴頓-溫莎（Andrew Mountbatten-Windsor）坐在車內後座，神情顯得相當震驚；前座則坐著另外兩名男子。這兩名男子神情嚴肅，身穿深色衣物；這位昔日的王子直視前方，一道紅光映照在他的右眼上。</em></p>
 
 攝影師菲爾·諾布爾（Phil Noble）今年2月拍攝了一張照片，記錄安德魯·蒙巴頓-溫莎（Andrew Mountbatten-Windsor）被捕後，乘車離開諾福克（Norfolk）艾爾舍姆（Aylsham）警署的情景。這張照片迅速為人們留下深刻印象。
 
@@ -474,7 +474,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 不過，這個表情倒與查爾斯·貝爾爵士（Sir Charles Bell）在1806年出版、極具影響力的著作 《繪畫中的表情解剖論》（Essays on the Anatomy of Expression in Painting） 中，描繪極度恐懼的教科書式插圖頗為相似。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a634/live/fa8500b0-ff90-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一隻黑灰色的猴子背對著一面灰牆，神情若有所思地凝視著一隻紅毛猩猩玩偶。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa634%2Flive%2Ffa8500b0-ff90-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一隻黑灰色的猴子背對著一面灰牆，神情若有所思地凝視著一隻紅毛猩猩玩偶。</em></p>
 
 圖像來源， Kim Kyung-Hoon/ Reuters
 
@@ -488,7 +488,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 令人難過的是， 「Punch」於12月初死亡 。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3ca8/live/6ed89880-ff93-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一隻貓透過卡車那泛著玫瑰色澤的車窗向外凝視；車上載著靠墊與寢具，並用繩索牢牢固定住。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3ca8%2Flive%2F6ed89880-ff93-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一隻貓透過卡車那泛著玫瑰色澤的車窗向外凝視；車上載著靠墊與寢具，並用繩索牢牢固定住。</em></p>
 
 圖像來源， Orhan Qereman/ Reuters
 
@@ -500,7 +500,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 這幅影像令人聯想到17世紀荷蘭繪畫大師赫里特·道（Gerard Dou）於1657年創作的 《窗台上的貓》（Cat on a Ledge） 。畫中，他以錯視畫法（trompe l'oeil）營造逼真的空間邊界，描繪自己那隻充滿戒備、隨時準備撲出的寵物貓。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8e56/live/d2c81780-ff93-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一道鮮明的彩虹橫越海景，背景是巨大的懸崖。畫面中可見兩艘帆船，其中一艘正朝著彩虹直駛而去。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8e56%2Flive%2Fd2c81780-ff93-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一道鮮明的彩虹橫越海景，背景是巨大的懸崖。畫面中可見兩艘帆船，其中一艘正朝著彩虹直駛而去。</em></p>
 
 圖像來源， David Gray/ Getty Images
 
@@ -510,7 +510,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 這種與虛幻光彩近距離接觸的景象，令人聯想到現實主義畫家尼古拉·尼卡諾羅維奇·杜博夫斯科伊（Nikolay Nikanorovich Dubovskoy）於1892年創作的 一幅畫作 。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c0a/live/1a2856d0-ff94-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>從月球望去，地球呈現為一道明亮的白色新月，懸浮在灰色的月球表面之上。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5c0a%2Flive%2F1a2856d0-ff94-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>從月球望去，地球呈現為一道明亮的白色新月，懸浮在灰色的月球表面之上。</em></p>
 
 一幅影像捕捉了脆弱卻充滿生機的地球，緩緩沉入荒涼月球灰白色的地表後方。
 
@@ -520,7 +520,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 自從荷蘭畫家希羅尼穆斯·波希（Hieronymus Bosch）在 《人間樂園》（The Garden of Earthly Delights） 三聯畫的外部畫作上，將創世過程中的地球描繪成一顆漂浮於虛空的單色球體以來，地球似乎從未顯得如此脆弱。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1dc9/live/4165d2a0-ff98-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>塵土飛揚、殘破不堪且荒廢的建築物，環繞著一座翠綠的足球場，場上正進行著一場比賽。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1dc9%2Flive%2F4165d2a0-ff98-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>塵土飛揚、殘破不堪且荒廢的建築物，環繞著一座翠綠的足球場，場上正進行著一場比賽。</em></p>
 
 圖像來源， Mahmoud Issa/ Reuters
 
@@ -1366,19 +1366,19 @@ BBC訪問了來自美國各地的多名民眾，了解他們對這次行動的�
 
 
 ---
-### 特朗普下令空襲古巴：古巴民眾如何看待美國的軍事行動？
+### 台北故居清拆前 走進李敖書房
 
-*2026-12-30 09:42*
+*2026-12-31 02:46｜李洛*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0pwmm64.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0pwmslr.jpg&q=75"></div>
 
-美國週一（28日）對古巴發動空襲，最新衛星影像顯示，首都哈瓦那港內的造船廠受損。
+李敖故居清拆前 走進台北書房閱讀他的爭議人生
 
-美國總統特朗普稱，古巴對美國構成「直接威脅」，指軍事行動旨在摧毀無人機及其他武器，但古巴政府否認擁有用於攻擊美國的進攻性武器，並譴責美國的軍事行動。
+李敖逝世八年後，他生前位於台北市大安區、收藏大量書籍與史料的書房即將因都市更新走入歷史。兒子李戡近年整理父親留下的藏書、手稿與文件，並首度開放故居參觀，希望讓更多人認識「真實的李敖」。
 
-空襲引發不同反應。有哈瓦那居民擔心局勢進一步升級，也有民眾表示不會屈服。在美國邁阿密，部分古巴流亡人士希望美國的行動能促成古巴政治變革。
+從黨外運動、立法委員到兩岸統一主張，李敖一生充滿爭議。面對外界不同評價，李戡認為，人們總會從自己的立場認識李敖，但父親最值得被記住的，或許是始終忠於信念、堅持到底的人生態度。
 
-標籤：古巴、美國、唐納德·川普（唐納德·特朗普）、軍事
+標籤：台灣、政治、言論自由、中國
 
 
 ---
@@ -1398,25 +1398,19 @@ BBC訪問了來自美國各地的多名民眾，了解他們對這次行動的�
 
 
 ---
-### 韓國最高法院院長遭彈劾掀學運 五千名學生遊行至國會
+### 特朗普下令空襲古巴：古巴民眾如何看待美國的軍事行動？
 
-*2026-12-25 08:59*
+*2026-12-30 09:42*
 
-約五千名韓國大學生周三（23日）走上首爾街頭，抗議國會彈劾最高法院院長曹喜大。執政的共同民主黨指曹喜大在前總統尹錫悅戒嚴案中，未能維護司法權威為由提出彈劾。學生們批評彈劾威脅民主與法治。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0pwmm64.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0pw2xbv.jpg&q=75"></div>
+美國週一（28日）對古巴發動空襲，最新衛星影像顯示，首都哈瓦那港內的造船廠受損。
 
-「二、三十歲的人並非不關心政治」，參加遊行的大學生說道。
+美國總統特朗普稱，古巴對美國構成「直接威脅」，指軍事行動旨在摧毀無人機及其他武器，但古巴政府否認擁有用於攻擊美國的進攻性武器，並譴責美國的軍事行動。
 
-約五千名韓國大學生周三（23日）走上首爾街頭，抗議國會彈劾最高法院院長曹喜大。
+空襲引發不同反應。有哈瓦那居民擔心局勢進一步升級，也有民眾表示不會屈服。在美國邁阿密，部分古巴流亡人士希望美國的行動能促成古巴政治變革。
 
-主辦方指，來自20多間大學的五千人從新村出發，遊行前往國會。
-
-執政的共同民主黨指曹喜大在前總統尹錫悅戒嚴案中，未能維護司法權威為由提出彈劾。學生們批評彈劾威脅民主與法治。
-
-曹喜大否認有任何不當行為，他目前已被停職，案件將由憲法法院審理。
-
-標籤：韓國、抗議、政治、法律、亞洲
+標籤：古巴、美國、唐納德·川普（唐納德·特朗普）、軍事
 
 
 ---

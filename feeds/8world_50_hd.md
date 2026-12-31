@@ -12,7 +12,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/download-179868242033311686959081709211273afp_e3pb7zq.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fdownload-179868242033311686959081709211273afp_e3pb7zq.jpg%3Fitok%3DJBePf3p5&q=75"></div>
 
 厄瓜多尔一架轻型军用飞机在降落时冲出跑道，撞向机场附近的商业区，导致一栋建筑物燃起大火，造成多人死伤。（图：法新社）
 
@@ -36,7 +36,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/ap26365001493355.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fap26365001493355.jpg%3Fitok%3DaQ2pJqDu&q=75"></div>
 
 一名示威者手持古巴国旗，抗议美国对古巴发动军事打击。（图：美联社）
 
@@ -68,7 +68,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/29/screenshot_2026-12-29_105653.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2Fscreenshot_2026-12-29_105653.png%3Fitok%3DSXZ2aZg-&q=75"></div>
 
 线上财富管理平台Endowus广告。（图：Facebook/Endowus）
 
@@ -96,7 +96,7 @@ Endowus已通过电邮通知受影响的客户。
 
 她说：“当自己的积蓄面临风险，又从新闻中得知其他人非常私密的个人资料遭外泄时，确实让人感到害怕。受影响的也可能是我。”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/screenshot_2026-12-31_093533.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fscreenshot_2026-12-31_093533.png%3Fitok%3DGZwkyxyb&q=75"></div>
 
 线上财富管理平台Endowus的广告。（图：Facebook/Endowus）
 
@@ -138,7 +138,7 @@ Endowus并非唯一一家因第三方服务供应商发生网络安全事故而�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/makuang.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fmakuang.jpg%3Fitok%3DLH-mSkZm&q=75"></div>
 
 马光中医提醒公众不要点击不明链接。（图：Facebook/马光中医）
 
@@ -168,7 +168,7 @@ Endowus并非唯一一家因第三方服务供应商发生网络安全事故而�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/2026-12-30t155841z_1062250721_rc2eipaooi8a_rtrmadp_3_ukraine-crisis-prisoners-exchange.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F2026-12-30t155841z_1062250721_rc2eipaooi8a_rtrmadp_3_ukraine-crisis-prisoners-exchange.jpg%3Fitok%3DNHnF4sbJ&q=75"></div>
 
 获释的乌克兰战俘在俄乌交换战俘后，肩披乌克兰国旗。（图：路透社）
 
@@ -200,7 +200,7 @@ Endowus并非唯一一家因第三方服务供应商发生网络安全事故而�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/screenshot_2026-12-31_090842.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fscreenshot_2026-12-31_090842.png%3Fitok%3DAPU6nFy0&q=75"></div>
 
 林秀琴宣布明天（1日）推行黄金新婚计划。（图：东方日报）
 
@@ -236,7 +236,7 @@ Endowus并非唯一一家因第三方服务供应商发生网络安全事故而�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/korea.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fkorea.jpg%3Fitok%3Dg5uoFPoM&q=75"></div>
 
 韩国拟推出留学生新签证政策，鼓励高技术人才留韩就业。（图：韩联社）
 

@@ -22,7 +22,7 @@
 
 迎接新年本來是一件開心的事，但俄烏戰火已持續將近五年，新年的短暫停火，卻是烏克蘭人民最卑微的新年願望。48小時停火，已經在台灣時間31日凌晨5時01分正式生效，但在生效前數小時，俄烏依舊壓線猛攻，雙方30日發動致命飛彈與無人機攻勢，造成兩國至少16人死亡；同一天兩國也在白俄羅斯邊境，順利完成第三波大規模換俘，各自釋放350名戰俘。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306508/conversions/CW1AxYZzAUOIersWYgJxV8oJtqcWQ9T6v2YGh2iG-cover_lg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>（圖／ 美聯社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306508%2Fconversions%2FCW1AxYZzAUOIersWYgJxV8oJtqcWQ9T6v2YGh2iG-cover_lg.webp&q=75"></div><p align="center"><em>（圖／ 美聯社）</em></p>
 
 30日接近傍晚時分，350名烏克蘭戰俘乘車抵達白俄羅斯邊境的新古塔，當地已有不少家屬等候多時，士兵們走下巴士後露出久違的笑容，有人立刻用電話跟家人報平安，也有人想喝上一杯熱咖啡。
 
@@ -50,7 +50,7 @@
 
 台灣好手在日本職棒太平洋聯盟表現亮眼，像是古林睿煬飆出160公里火球、徐若熙初先發就繳出6局無失分，林安可更敲出再見全壘打。而從2027年起連續5年，國內有專業體育頻道將直播賽事，讓球迷可以鎖定台將的表現。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306507/conversions/jE0OXxOgqVHGZSWqvqUbm95HjOhCFnhK3UfA2PZ4-cover_lg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>（圖／愛爾達電視提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306507%2Fconversions%2FjE0OXxOgqVHGZSWqvqUbm95HjOhCFnhK3UfA2PZ4-cover_lg.webp&q=75"></div><p align="center"><em>（圖／愛爾達電視提供）</em></p>
 
 台灣好手在日本職棒太平洋聯盟繳出不少代表作，先來看到效力北海道火腿的古林睿煬，曾在2025年投出9局98球飆7K完封勝，2026年改從牛棚出發，還飆出生涯最速的160公里火球，展現強大壓制力。
 
@@ -128,7 +128,7 @@
 
 新幹線車站裡人潮滿滿，全都是準備返鄉過節的民眾。返鄉回福岡縣學童表示，「想回故鄉跟阿公玩接球遊戲。」返鄉回德島縣民眾說，「今日因為有許多證照考試，因此忙著準備考試，今日就要返鄉好好休息一下。」不只返鄉人潮擠滿月台，各大車站大廳內，也滿是迎接孫子、孫女的銀髮族群。日本每年從12月29日開始，到隔年1月3日，是歲末年初的跨年假期，各大新幹線所有列車幾乎每班車都滿座。除了交通機關人潮滿滿，鳥取縣港口城市
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306484/conversions/fwHQn1qG4NBvNJZrzdAR4G4YzA4ZJMZMzeSdTy26-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306484%2Fconversions%2FfwHQn1qG4NBvNJZrzdAR4G4YzA4ZJMZMzeSdTy26-cover_lg.webp&q=75"></div>
 
 新幹線車站裡人潮滿滿，全都是準備返鄉過節的民眾。
 

@@ -184,7 +184,7 @@ Bagaimanapun, identiti mangsa serta punca kejadian masih belum dikenal pasti dan
 
 *2026-12-30 03:56｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-15-3.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-15-3.png&q=75"></div>
 
 （古晋30日讯）配合古晋河滨公园举行的2027年跨年倒数庆典，古晋市区10处道路将于12月31日起分阶段实施封路及改道措施，以确保交通顺畅。
 
@@ -212,7 +212,7 @@ Bagaimanapun, identiti mangsa serta punca kejadian masih belum dikenal pasti dan
 
 *2026-12-30 04:00｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-30-at-11.44.16-AM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-11.44.16-AM.jpeg&q=75"></div>
 
 （古晋30日讯）七哩篮球俱乐部主席本固鲁赖文麒指出，本届赛事共有43支球队报名参赛，历时约一个半月，吸引诗巫及其他地区球队远道而来，展现本地篮球运动的热度。
 
@@ -230,27 +230,23 @@ Bagaimanapun, identiti mangsa serta punca kejadian masih belum dikenal pasti dan
 
 
 ---
-### 【叶耀星杯】Tay Motors-X力压群雄 勇夺男子组冠军
+### Mohamad Nayan memangku tugas Ketua Polis Balai Beratok
 
-*2026-12-30 04:30｜Bong Yi Sien*
+*2026-12-30 09:03｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-11.50.54-AM-1.jpeg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-4.48.04-PM.jpeg&q=75"></div>
 
-（古晋30日讯）由七哩篮球协会举办的第五届叶耀星杯篮球赛昨晚圆满落幕，Tay Motors-X在男子公开组赛事中脱颖而出，成功夺得冠军。
+PADAWAN, 30 Dis: Sarjan Mohamad Nayan Harun dilantik sebagai Pemangku Ketua Polis Balai Beratok menerusi majlis serah terima tugas di Ibu Pejabat Polis Daerah (IPD) Padawan, hari ini.
 
-男子公开组冠军战昨晚在七哩室内篮球场举行，由1212 Sports迎战Tay Motors-X，双方展开精彩对决，吸引大批球迷及支持者到场观赛。最终，Tay Motors-X成功夺冠，1212 Sports获得亚军，陌生人俱乐部及S3 Raiders则分别排名第三及第四。
+Beliau menerima tugas daripada Sarjan Mejar Christopher Peter Samat pada majlis yang disaksikan Ketua Polis Daerah Padawan, Superintendan Barry William.
 
-此外，Tay Motors-X球员黄智隆（9号）凭借出色表现，获选为男子公开组最有价值球员（FMVP）。
+“Kita mengucapkan tahniah kepada Mohamad Nayan atas pelantikan sebagai Pemangku Ketua Polis Balai Beratok,” kata Barry dalam ucapannya pada majlis berkenaan.
 
-其他组别方面，女子公开组由FlyCats x DS’C勇夺冠军，Tay Motors获得亚军，Tay Motor-J及傲阳分别排名第三和第四，黄以芝（12号）获选最有价值球员。
+Barry turut merakamkan penghargaan kepada Christopher atas jasa, pengorbanan dan khidmat baktinya sepanjang 32 tahun lima bulan berkhidmat dalam Polis Diraja Malaysia (PDRM), khususnya di IPD Padawan.
 
-男子18岁以下组冠军由U-STAR夺得，四中（鸿安）获得亚军，圣心勇士及Tay Motors分别取得季军和殿军，黄薇文（10号）荣膺最有价值球员。
+Beliau turut menekankan kepentingan komitmen dalam melaksanakan tugas bagi memastikan keselamatan dan kesejahteraan masyarakat setempat terus terpelihara.
 
-男子15岁以下组方面，Tay Motors-Black夺冠，圣心勇士获得亚军，U-STAR排名第三，晋中（傲阳）位居第四，黄耀翔（13号）获选最有价值球员。
-
-女子15岁以下组则由西连篮总称冠，晋中（傲阳）获得亚军，Tapah篮球俱乐部及七哩篮球俱乐部分别排名第三和第四，张以涵（5号）荣膺最有价值球员。
-
-本届赛事共设5个组别，吸引43支球队报名参赛，历时约一个半月，为不同年龄层的球员提供交流及竞技平台。
+“Pada masa sama, saya ingin mengingatkan agar amanah dan tanggungjawab yang diberikan dilaksanakan dengan penuh integriti, disiplin serta profesionalisme,” katanya.
 
 
 ---
@@ -381,6 +377,30 @@ Bagaimanapun, identiti mangsa serta punca kejadian masih belum dikenal pasti dan
 校方将通过科技创新，全面提升校园科技应用水平、教学素质及行政效率，致力打造更安全、高效及具可持续发展能力的智慧校园。
 
 四小也将秉持以科技赋能教育、以智慧推动发展理念，携手校董会、教师及家长，为学生创造更优质学习环境，推动学校迈向新发展里程碑。
+
+
+---
+### 【叶耀星杯】Tay Motors-X力压群雄 勇夺男子组冠军
+
+*2026-12-30 04:30｜Bong Yi Sien*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-11.50.54-AM-1.jpeg&q=75"></div>
+
+（古晋30日讯）由七哩篮球协会举办的第五届叶耀星杯篮球赛昨晚圆满落幕，Tay Motors-X在男子公开组赛事中脱颖而出，成功夺得冠军。
+
+男子公开组冠军战昨晚在七哩室内篮球场举行，由1212 Sports迎战Tay Motors-X，双方展开精彩对决，吸引大批球迷及支持者到场观赛。最终，Tay Motors-X成功夺冠，1212 Sports获得亚军，陌生人俱乐部及S3 Raiders则分别排名第三及第四。
+
+此外，Tay Motors-X球员黄智隆（9号）凭借出色表现，获选为男子公开组最有价值球员（FMVP）。
+
+其他组别方面，女子公开组由FlyCats x DS’C勇夺冠军，Tay Motors获得亚军，Tay Motor-J及傲阳分别排名第三和第四，黄以芝（12号）获选最有价值球员。
+
+男子18岁以下组冠军由U-STAR夺得，四中（鸿安）获得亚军，圣心勇士及Tay Motors分别取得季军和殿军，黄薇文（10号）荣膺最有价值球员。
+
+男子15岁以下组方面，Tay Motors-Black夺冠，圣心勇士获得亚军，U-STAR排名第三，晋中（傲阳）位居第四，黄耀翔（13号）获选最有价值球员。
+
+女子15岁以下组则由西连篮总称冠，晋中（傲阳）获得亚军，Tapah篮球俱乐部及七哩篮球俱乐部分别排名第三和第四，张以涵（5号）荣膺最有价值球员。
+
+本届赛事共设5个组别，吸引43支球队报名参赛，历时约一个半月，为不同年龄层的球员提供交流及竞技平台。
 
 
 ---

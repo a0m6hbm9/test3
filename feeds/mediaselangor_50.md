@@ -1,8 +1,154 @@
+### 印尼东爪哇海域发生6.8级地震
+
+*2026-12-31 03:31｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe9be1d7a925a1c741f5365d8a2a292bb.jpg&q=75"></div><p align="center"><em>印尼东爪哇海域发生6.8级地震</em></p>
+
+（雅加达31日讯）印尼东爪哇省附近海域今日发生6.8级地震。
+
+印尼气象、气候与地球物理局（BMKG）指出，地震震源深度为10公里。
+
+同时，马来西亚气象局在官方脸书说，上述地震惟不会对大马构成海啸威胁。
+
+根据地震资料，震央位于南纬9.5度、东经111.7度，距离印尼勿里达（Blitar）以南约165公里处，震源深度为93公里。
+
+標籤：地震
+
+
+---
+### 森严端谕令撤9人勋衔 数传统领袖名列其中
+
+*2026-12-31 03:22｜马新社*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F293266fc065c4f7945c49f2827bef7c2.webp&q=75"></div><p align="center"><em>森严端谕令撤9人勋衔 数传统领袖名列其中</em></p>
+
+（芙蓉31日讯）森美兰最高统治者端姑慕力兹殿下谕令，即日起撤销颁赐予9人的州级勋衔及勋章，包括数名森州传统习俗领袖。
+
+勋衔注册官拿督莫哈末扎菲今日发文告说，殿下谕令撤销颁赐予莫哈末阿兹米的社会服务有功奖章（PJK）、社会服务优良奖章（PMC）、森州效忠成员勋章（ANS）和森州效忠勋章（DNS）。
+
+鲁斯里阿都拉获颁的ANS及阿姆鲁斯的DNS也一并收回。
+
+其他被分别是拉惹依祖丁（ANS、DNS）、柏拉汉乌江（PJK）、再努阿里芬（PJK、PMC）、马哈帝莫哈末（PJK）、阿都拉曼沙布杜（PJK、PMC），以及阿都卡立乌江（PJK、PMC、ANS）。
+
+莫哈末扎菲说，此举旨在维护森州王室的崇高地位、尊严及声誉。
+
+標籤：森美兰王室、端姑慕力兹、勋衔
+
+
+---
+### 法迪拉：须以事实评估资讯 勿让科技沦为制造分裂工具
+
+*2026-12-31 03:10｜马新社*
+
+在2027年即将到来之际，法迪拉呼吁马来西亚人民以事实评估资讯，并善用科技巩固团结及推动国家进步。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F07%2F54e566659d69b5672784ea7fc2603cf4.jpg&q=75"></div><p align="center"><em>法迪拉：须以事实评估资讯 勿让科技沦为制造分裂工具</em></p>
+
+（吉隆坡31日讯）在2027年即将到来之际，副首相拿督斯里法迪拉呼吁马来西亚人民以事实评估资讯，并善用科技巩固团结及推动国家进步。
+
+他指出，面对网络安全威胁、人工智能（AI）滥用、资讯操纵及社交媒体的影响，社会大众在判断时须更加警惕及成熟。
+
+他今日在脸书发表新年献词说，当面对这些发展时，国民须以事实及理性判断为先，而非意气用事或轻易受挑衅影响。
+
+“我们应善用科技造福社会、凝聚人心及带来进步，而非让科技沦为制造分裂的工具。”
+
+法迪拉表示，每一则资讯都须仔细审视，表达意见须有分寸，采取行动前也须深思熟虑。
+
+他提醒，面对今年全球经济的不确定性、生活成本及政治局势的演变，各方须发挥智慧、保持耐心及相互配合。
+
+他说，人民及国家利益须时刻摆在首位，处理意见分歧时也不能牺牲团结、稳定与和谐。
+
+他也呼吁人民继续尊崇联邦宪法、尊重法治及维护国家体制。
+
+“我们须尊重各州的多元性、权利及独特性，以加强联邦精神，同时确保发展公平及均衡。
+
+“归根结底，衡量进步的真正标准不仅在于经济成就或科技进步，更在于人民能在多大程度上从中受惠、共享机会，以及没有任何群体被边缘化。”
+
+法迪拉祝贺全马人民2027年新年快乐，并祈愿新的一年为大家带来福泽、健康、和平与繁荣。
+
+標籤：副首相、法迪拉、新年献词、科技
+
+
+---
+### 全国4州水灾灾民减少 1931人仍滞留疏散中心
+
+*2026-12-31 03:00｜雪兰莪媒体团队*
+
+柔佛、彭亨、登嘉楼及霹雳4州水灾灾民人数整体下滑，截至今早临时疏散中心灾民降至1931人，较昨日下午3608人减少。柔佛略增至499人。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F0546ae2dfa56e7b3bf847482e9b60aa5.jpg&q=75"></div><p align="center"><em>全国4州水灾灾民减少 1931人仍滞留疏散中心</em></p>
+
+（吉隆坡31日讯）全国数个州属，包括柔佛、彭亨、登嘉楼及霹雳共4州，截至今早的水灾灾民人数整体下滑，仍在临时疏散中心（PPS）避难灾民人数已降至1931人，较昨日下午的3608人有所减少。
+
+不过，柔佛州今早的灾民人数略增至143户家庭的499人，昨日为496人。
+
+柔佛州灾难管理委员会主席拿督莫哈末里达阿都卡迪今日发文告指出，截至目前，州内两个受灾县仍有6所临时疏散中心继续运作，分别是丰盛港4所及哥打丁宜2所。
+
+他表示，丰盛港共有132户家庭的459名灾民，安置在4所临时疏散中心，而哥打丁宜的灾民人数则维持在11户家庭的40人，分别安置2所临时疏散中心。
+
+在彭亨州，马兰县今早的水灾灾民人数略增至5户家庭的18人，彭州灾难管理委员会秘书处的消息透露，所有灾民均被安置在甘榜峇鲁柏达尼安的民众会堂（Balai Raya Kampung Baru Pertanian）。
+
+与此同时，水利灌溉局（JPS）通过Public Infobanjir网站通报，截至今早8时，甘榜古尼亚（Kampung Kurnia）的云冰河水位已超过危险水平，但呈下降趋势。
+
+在登嘉楼州，今早仍有345户家庭的1295名灾民，被安置在11所临时疏散中心，相比起较昨日下午的2977人，已明显减少。
+
+登州灾难管理委员会秘书处指出，甘马挽县仍有184户家庭的679名灾民，安置在5所临时疏散中心，而龙运县仍有161户家庭的616名灾民，安置在6所临时疏散中心。
+
+同时，乌鲁登嘉楼县的水灾情况则已全面恢复，最后一所临时疏散中心，即于本月28日开放的甘榜巴也勿刹OKB综合中心（Kompleks OKB Kampung Paya Besar），已于昨日下午6时关闭。
+
+JPS通过官网通报，登州4个监测站的河流水位仍超过警戒水平，分别是勿述县的Keruak桥（F2）勿述河监测站、Keruak桥勿述河监测站、瓜登的幸福岛抽水站（F1），以及乌登甘榜士加尤（F1）的德沙河监测站。
+
+在霹雳州方面，今早的水灾灾民人数维持在30户家庭的119人，所有灾民均被安置在中霹雳县的拉央拉央基里国小（SK Layang-Layang Kiri）临时疏散中心。
+
+霹雳灾难管理委员会秘书处指出，所有灾民均来自甘榜巴力6（Kampung Parit 6），当地自上周日起受到水灾影响。
+
+另一方面，马来西亚气象局预测，霹雳州全部12个县将在今日下午及晚上时段，出现雷雨及降雨天气。
+
+標籤：水灾、灾民人数、PPS、柔佛、登嘉楼、彭亨、霹雳
+
+
+---
+### 雪州治水4年见成效 水灾黑区减少40.5%
+
+*2026-12-31 02:48｜雪兰莪媒体团队*
+
+雪州自2022年起减少158个水灾风险区，降幅约40.5%；州政府锁定65个高风险地点，应对东北季候风。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4d9dcea5c4a9d909766ed1a297623b94.jpg&q=75"></div><p align="center"><em>雪州治水4年见成效 水灾黑区减少40.5%</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F642391f5ea9ba23f6d1a63e07e5b057c.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fbc0814592da455f1a0ffdff66f747d0e.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F9346af75ec5b505007a09d3f37543cbf.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F06%2Fce8dd5dd5aa6c21e0e2766c129b0bf48.jpg&q=75"></div>
+
+（莎阿南31日讯）雪兰莪自2022年起落实多项缓解措施，州内水灾风险区已减少158个，从390个降至232个，降幅约40.5%。
+
+雪州政府秘书办公室今日在脸书发文告说，州内水灾风险区数量于2025年减至290个，截至今年11月则进一步下降至232个。不过，剩余地点仍有水灾反复发生的风险，因此有必要持续推行缓解措施并加强监测。
+
+文告引述：“要解决这项延续数十年的水灾问题，并非短时间内能够完成。不过，每一项取得的进展，都将成为我们继续前进的基础。”
+
+“迈入2027年，雪州政府将持续加大努力并履行承诺，处理有关问题，为所有人民建设一个更安全、更具韧性和更繁荣的州属。”
+
+与此同时，雪州政府目前正重点关注东北季候风期间的65个水灾高风险地点。有关季候风预计将持续至明年3月。
+
+这些重点地点分布在7个县，包括八打灵、巴生、雪邦、鹅唛、瓜拉冷岳、乌鲁冷岳以及瓜拉雪兰莪。
+
+文告指出，州政府将持续强化缓解措施及监测工作，以降低水灾风险并提升州属的抗灾能力。
+
+本月初，雪州政府秘书办公室管理服务组秘书莫 哈末哈尼夫 也表示，由于东北季候风期间天气变化难以预测，所有相关机构已加强戒备，以应对水灾可能反复发生的风险。
+
+標籤：水灾、治水、黑区
+
+
+---
 ### 满18岁自动登记公积金 每年增约50万年轻会员
 
 *2026-12-31 02:24｜马新社*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/02/3b32f947ef4caefad53d231490c2bca7.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>满18岁自动登记公积金 每年增约50万年轻会员</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F02%2F3b32f947ef4caefad53d231490c2bca7.jpg&q=75"></div><p align="center"><em>满18岁自动登记公积金 每年增约50万年轻会员</em></p>
 
 （吉隆坡31日讯）年满18岁自动登记成为雇员公积金局会员的措施一旦生效，预计每年将有约50万名大马年轻人纳入国家退休储蓄体系。
 
@@ -60,9 +206,9 @@
 
 雪邦市议会四度突击赛城非法摊位并充公6个据点，揭发有人以月租约2000令吉违规出租摊位牟利。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/90de1ac67ac056a680182b0b76f96814.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>赛城非法摆摊月赚逾万 雪邦市议会查封6摊位</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F90de1ac67ac056a680182b0b76f96814.jpg&q=75"></div><p align="center"><em>赛城非法摆摊月赚逾万 雪邦市议会查封6摊位</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/edc74a47756cceb99845e7213cabf254.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fedc74a47756cceb99845e7213cabf254.jpg&q=75"></div>
 
 （雪邦31日讯）赛城有人未获地方政府批准，以每月约2000令吉租金非法出租摆摊地点。雪邦市议会在接获居民投诉后，已查封6个非法摊位。
 
@@ -86,7 +232,7 @@
 
 KLIA关税局破获约140万令吉可卡因走私案，逮捕一名乌干达女子，起获3129克疑似可卡因，女子已被控上庭。
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2023/07/DADAH-1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>乌干达女郎走私3.1公斤可卡因 机场关税局起获值逾140万</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2023%2F07%2FDADAH-1.jpg&q=75"></div><p align="center"><em>乌干达女郎走私3.1公斤可卡因 机场关税局起获值逾140万</em></p>
 
 （雪邦31日讯）吉隆坡国际机场关税局日前挫败一宗市值约140万令吉的可卡因走私案，在第一航站楼逮捕一名乌干达籍女子，并起获3,129克疑似可卡因。
 
@@ -144,7 +290,7 @@ KLIA关税局破获约140万令吉可卡因走私案，逮捕一名乌干达女�
 
 雪兰莪蒲种乌达玛公寓惊现垃圾袋弃婴，遗体疑遭从高楼抛下；警方逮捕女婴生母及另一名女子，并援引谋杀条文调查。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/12/7ea580ed47712b10ffb59036a01616f6.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>公寓弃婴疑从高楼抛下 警捕生母及另一女助查</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F12%2F7ea580ed47712b10ffb59036a01616f6.webp&q=75"></div><p align="center"><em>公寓弃婴疑从高楼抛下 警捕生母及另一女助查</em></p>
 
 （吉隆坡31日讯）雪兰莪州蒲种乌达玛一座公寓昨日发生弃婴案，一名仍连着脐带的女婴被发现装在绿色垃圾袋内。警方已逮捕两名女子，包括女婴生母，以协助调查。
 
@@ -170,7 +316,7 @@ KLIA关税局破获约140万令吉可卡因走私案，逮捕一名乌干达女�
 
 警方本周二再逮捕2名人士，包括一名网红，以协助调查连锁金店投资诈骗案，被捕人数增至41人，并扣押车辆及冻结资产。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/11483084c58c75478c8d168f691c40e1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>警方再捕2人包括网红 金店诈骗案41人被捕</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F11483084c58c75478c8d168f691c40e1.jpg&q=75"></div><p align="center"><em>警方再捕2人包括网红 金店诈骗案41人被捕</em></p>
 
 （莎阿南31日讯）警方本周二再逮捕2名人士，包括一名网红，以协助调查一家连锁金店的投资诈骗案，被捕人数增至41人。
 
@@ -196,7 +342,7 @@ KLIA关税局破获约140万令吉可卡因走私案，逮捕一名乌干达女�
 
 *2026-12-31 01:17｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/06/bdfb3ad5210d981a9d03e22c55f6655c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>巫统遵元首谕令 1月9日特大敲定党立场</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F06%2Fbdfb3ad5210d981a9d03e22c55f6655c.jpg&q=75"></div><p align="center"><em>巫统遵元首谕令 1月9日特大敲定党立场</em></p>
 
 （吉隆坡31日讯）巫统宣传主任拿督斯里阿莎丽娜宣布，巫统将于明年1月9日召开特别代表大会，以敲定该党立场。
 
@@ -218,15 +364,15 @@ KLIA关税局破获约140万令吉可卡因走私案，逮捕一名乌干达女�
 
 *2026-12-31 01:01｜Nadhirah Fattah*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2021/08/e27d0cca0703c5df01c0e31946b16dde.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州不只追求访客人数 推动旅游更重视地方经济效益</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2021%2F08%2Fe27d0cca0703c5df01c0e31946b16dde.jpg&q=75"></div><p align="center"><em>雪州不只追求访客人数 推动旅游更重视地方经济效益</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/04/73974ebea66458f87815257f4912c06a.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F04%2F73974ebea66458f87815257f4912c06a.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/0d95f672fe7904b23179ac7a50ae6a20.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F0d95f672fe7904b23179ac7a50ae6a20.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/03/03f111f4587cc75d8e654479c271a39f.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2F03f111f4587cc75d8e654479c271a39f.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/03/8d3056aed15dfaf71039009d986b247e.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2F8d3056aed15dfaf71039009d986b247e.jpg&q=75"></div>
 
 （莎阿南31日讯）雪兰莪州政府将加强以社区为基础及体验式旅游，确保旅游业带来的经济效益能够惠及当地经营者及社区居民。
 
@@ -238,7 +384,7 @@ KLIA关税局破获约140万令吉可卡因走私案，逮捕一名乌干达女�
 
 黄瑞林接受《雪兰莪媒体》访问时，这么指出。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/719df6324937de6a4585f406582eab9a.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F719df6324937de6a4585f406582eab9a.jpg&q=75"></div>
 
 他说，雪州政府自2025年1月推行 雪州旅游年 以来，从中汲取了多项经验，其中一项重要启示，就是必须加强社区参与，让旅游业的经济效益真正落到基层。
 
@@ -246,7 +392,7 @@ KLIA关税局破获约140万令吉可卡因走私案，逮捕一名乌干达女�
 
 他说，持续且有针对性地举办全年活动，已证明比单纯举办季节性活动更有效，尤其结合富有创意的数码宣传，更能扩大旅游推广成效。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/12/df12c0a395a43b1344c40dd6f878c88e.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F12%2Fdf12c0a395a43b1344c40dd6f878c88e.jpg&q=75"></div>
 
 与此同时，他认为，州政府、地方政府及本地业者之间必须加强合作，确保各县区能够均衡地展示各自的特色及独特旅游产品。
 
@@ -594,28 +740,6 @@ KLIA关税局破获约140万令吉可卡因走私案，逮捕一名乌干达女�
 
 
 ---
-### 雪邦市会率队取缔非法小贩 开3罚单充公物品
-
-*2026-12-30 09:16｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F86f3a00d000f4367ffd4a9f76be6cb36.jpg&q=75"></div><p align="center"><em>雪邦市会率队取缔非法小贩 开3罚单充公物品</em></p>
-
-（赛城30日讯）雪邦市议会（MPSepang）执法组日前在赛城APEC大道数据中心一带，取缔非法小贩，共开出3张罚单通知书和展开充公行动，遏制小贩违规营业。
-
-雪邦市议会小贩组的执法人员，在房屋与地方政府部副部长拿督艾曼阿蒂拉的带领下，于昨日（29日）展开上述行动，旨在对付非法小贩和占用公共空间而造成阻碍的商业活动。
-
-市议会今日透过脸书发文指出，执法人员援引2007年雪邦市议会小贩条例第3条文，针对无牌小贩开具3张罚款通知书（NTK）。
-
-此外，当局也援引1974年道路、沟渠及建筑物法令第46（1）（d）条文，就小贩遗留在公共场所并造成阻碍的物品，采取充公行动。
-
-市议会表示，将持续加强监督和执法工作对付非法小贩，确保所有商贩遵守现有的小贩条例及执照规定营业。
-
-当局也提醒商贩，必须在经商前取得合法执照，同时不得随意摆放物品，避免对公共通道或公共设施的使用，造成阻碍。
-
-標籤：MPSepang、非法小贩、执法行动
-
-
----
 ### 雷雨来袭 雪州与3州料迎有雨至7pm
 
 *2026-12-30 08:56｜雪兰莪媒体团队*
@@ -636,133 +760,25 @@ KLIA关税局破获约140万令吉可卡因走私案，逮捕一名乌干达女�
 
 
 ---
-### 轿车失控坠2米深沟渠 72岁退休公务员毙命
+### 雪邦市会率队取缔非法小贩 开3罚单充公物品
 
-*2026-12-30 08:53｜雪兰莪媒体团队*
+*2026-12-30 09:16｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2Ffd4518161acf7fd38690d2ee09ebb995.jpg&q=75"></div><p align="center"><em>轿车失控坠2米深沟渠 72岁退休公务员毙命</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F86f3a00d000f4367ffd4a9f76be6cb36.jpg&q=75"></div><p align="center"><em>雪邦市会率队取缔非法小贩 开3罚单充公物品</em></p>
 
-（日底30日讯）一名72岁退休公务员今日驾驶轿车时，疑失控冲入深约2米的灌溉沟渠，不幸毙命。
+（赛城30日讯）雪邦市议会（MPSepang）执法组日前在赛城APEC大道数据中心一带，取缔非法小贩，共开出3张罚单通知书和展开充公行动，遏制小贩违规营业。
 
-这起事故发生在登嘉楼日底甘榜贡杜益（Kampung Gong Duek），靠近阿罗格拉基祈祷室（Surau Alor Keraki）的路段。
+雪邦市议会小贩组的执法人员，在房屋与地方政府部副部长拿督艾曼阿蒂拉的带领下，于昨日（29日）展开上述行动，旨在对付非法小贩和占用公共空间而造成阻碍的商业活动。
 
-死者为72岁的莫哈末德拉曼，生前是登嘉楼州森林局的退休职员。事发后，他受困在车内。
+市议会今日透过脸书发文指出，执法人员援引2007年雪邦市议会小贩条例第3条文，针对无牌小贩开具3张罚款通知书（NTK）。
 
-日底消拯局局长莫哈末拉兹里指出，当局于上午11时52分接获紧急投报，随即派出一辆消防车及6名消拯员赶往现场。
+此外，当局也援引1974年道路、沟渠及建筑物法令第46（1）（d）条文，就小贩遗留在公共场所并造成阻碍的物品，采取充公行动。
 
-他说，消拯队伍于中午12时03分抵达现场，发现一辆绿色第二国产车Viva坠入沟渠，车内有一名男子受困。
+市议会表示，将持续加强监督和执法工作对付非法小贩，确保所有商贩遵守现有的小贩条例及执照规定营业。
 
-“消拯员随后将男子从车内救出，并移至沟渠岸边，再把遗体交由警方采取进一步行动。”
+当局也提醒商贩，必须在经商前取得合法执照，同时不得随意摆放物品，避免对公共通道或公共设施的使用，造成阻碍。
 
-標籤：轿车失控、死亡、坠沟
-
-
----
-### 希腊元旦起禁15岁以下童用社媒 违例平台可罚全球营收6%
-
-*2026-12-30 08:41｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fb2422b8f0361678d5dd99ed6bc27c938.jpg&q=75"></div><p align="center"><em>希腊元旦起禁15岁以下童用社媒 违例平台可罚全球营收6%</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F0fdbf5840b25edc938a1165f963c78f1.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F4ee25129f0d3ea075b38f720a60d569b.jpg&q=75"></div>
-
-（雅典30日讯）希腊将从2027年1月1日起，禁止15岁以下儿童拥有社交媒体账号，成为欧盟首个在全国范围内实施 儿童社交媒体禁令 的国家。
-
-据美联社报道，希腊国会于今年10月通过相关法令，规定社交媒体平台必须负责核实用户年龄，确保账号持有人已年满15岁，或将在有关日历年内满15岁。
-
-希腊数码治理部长帕帕斯特吉乌接受美联社访问时指出，如今的儿童成长于一个与过去截然不同的世界。
-
-“我认为大家都明白，我们的孩子正成长于一个完全不同的世界。这未必是坏事，但对于15岁以下、尚无法清楚分辨现实与数码世界的儿童而言，问题便开始浮现。”
-
-近年来，全球多个国家陆续采取措施，限制儿童及青少年使用社交媒体。随着社交平台可能带来的负面影响日益受到关注，尤其是具有无限滚动浏览功能的平台，更引起专家及家长的担忧。
-
-澳洲已于去年12月实施全球首个禁止16岁以下儿童使用社交媒体的措施。
-
-根据希腊新法令，受管制的平台包括允许用户建立个人账号、与他人互动及分享内容的社交媒体，例如脸书（Facebook）、TikTok及Instagram。
-
-未遵守规定的社交媒体公司，最高可被罚款相当于其全球营业额6%的金额。
-
-帕帕斯特吉乌强调，政府对落实禁令的态度十分认真，并已向各大社交媒体平台传达明确立场。
-
-“我们绝不是说说而已，这也是我们向各大平台传达的信息。”
-
-他强调，核实用户年龄的责任完全落在社交媒体平台身上，而非家长或政府。
-
-“家长没有责任日夜追踪孩子浏览什么内容，政府也不可能在公共场所逐一检查儿童的手机。”
-
-“社交媒体平台才有责任确保，不向15岁以下儿童提供服务。”
-
-他补充，希腊政府推出的应用程序“Kids Wallet”，可用于核实用户年龄，而且无需向社交媒体平台提供任何个人资料。
-
-標籤：社交媒体、年龄限制、希腊
-
-
----
-### 男扮女装潜入民宅干案 加影警捕4男侦破两宗案件
-
-*2026-12-30 08:28｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Faa5c6e7e7bfc9f357dbab7bddb75f590.webp&q=75"></div><p align="center"><em>男扮女装潜入民宅干案 加影警捕4男侦破两宗案件</em></p>
-
-（吉隆坡30日讯）一名41岁本地男子涉嫌男扮女装，潜入加影一间民宅破门行窃，最终落入警网。他也是警方在加影侦办两宗不同刑事案件中，逮捕的4名男子之一。
-
-加影警区主任纳兹隆助理总监指出，警方于本周一（28日）上午8时52分接获投报，指加影乌达玛花园（Taman Kajang Utama）发生一起破门行窃案，涉及一名身穿女装的男子。
-
-他说，警方于昨日凌晨2时18分逮捕该名嫌犯。嫌犯涉嫌潜入有关民宅，偷走多件贵重物品，包括金饰、金条、钱币收藏品、现金及手提电脑。
-
-“调查发现，嫌犯拥有13项涉及刑事及毒品案件的犯罪前科，初步尿液检测也对甲基苯丙胺（冰毒）及安非他命呈阳性反应。”
-
-他今日发文告指出，警方怀疑该名嫌犯也涉及加影区内另外3宗破门行窃案。
-
-警方从嫌犯处起获多件物品，包括金饰、金条、钱币收藏品、两台手提电脑、一辆摩托车及3000令吉现金。
-
-嫌犯从昨日开始延扣3天，以协助警方援引刑事法典第457条文展开调查。
-
-另一方面，警方在另一宗案件中，通过“门行动”（Ops Pintu）及“迅速行动”（Ops Lejang），逮捕3名年龄介于33至38岁的本地男子。
-
-纳兹隆指出，警方于昨日早上9时07分接获投报，指蕉赖皇冠城发生破门行窃及一辆丰田Corolla Cross休旅车失窃案。
-
-他说，警方在行动中起获3辆汽车，包括报失的丰田Corolla Cross，以及手机、汽车遥控器、疑似用于破门行窃的工具，另有1.99克疑似冰毒的毒品。
-
-“3名嫌犯均有刑事及毒品犯罪前科，尿液检测也对甲基苯丙胺呈阳性反应，目前延扣至明年1月2日，以协助调查。”
-
-他说，警方援引刑事法典第457条文（破门行窃）及第379A条文（偷窃交通工具），以及1952年危险毒品法令第15（1）（a）条文调查此案。
-
-此外，其中一名嫌犯也在同法令第12（2）条文下接受调查。
-
-警方呼吁掌握蕉赖皇冠城案件相关线索的民众，致电013-6672892，联系查案官英丹诺哈丽达警长，提供情报。
-
-標籤：男扮女装、加影警区主任、破门行窃、危险毒品法令
-
-
----
-### 大潮叠加强降雨引发数州水灾 NADMA：柔佛防范第二波水灾
-
-*2026-12-30 08:15｜马新社*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F1a1eb945a28ef66aea51f87a2083e3ab.jpg&q=75"></div><p align="center"><em>大潮叠加强降雨引发数州水灾 NADMA：柔佛防范第二波水灾</em></p>
-
-（丰盛港30日讯）国家灾难管理机构（NADMA）总监拿督米奥依斯迈指出，最近数个州属发生水灾，主要是大潮及较强降雨量叠加所致。
-
-他说，上周日丰盛港也出现类似情况，当地持续降雨长达8小时，当时潮位也达3.8公尺。
-
-他说，有关潮位高于平常水平，平时通常低于3公尺。
-
-“从目前的趋势来看，我刚好从登嘉楼甘马挽及彭亨关丹返回，大多数水灾事故都是大潮与较强降雨量叠加所致。”
-
-他今日在丰盛港县灾难行动室听取特别汇报后，向记者这么说。
-
-此外，米奥依斯迈对柔佛各机构应对可能出现第二波水灾的准备工作表示满意。
-
-他说，各机构之间的合作及周密准备工作进展顺利，以确保能够迅速应对任何突发情况。
-
-谈及临时疏散中心遵守标准作业程序的情况时，他说，该县各 临时疏散中心 的管理工作按既定规定顺利进行，至今没有接获任何问题报告。
-
-另一方面，他说，该机构已在10月底，即东北季候风来临前向各州政府拨出灾难行动资金，以协助地方官员展开灾害管理工作。
-
-標籤：NADMA、水灾、强降雨
+標籤：MPSepang、非法小贩、执法行动
 
 
 ---
@@ -1374,38 +1390,6 @@ MPKL今日透过脸书发文指出，垃圾管理和环境卫生局官员于本�
 
 
 ---
-### 网传实达阿南现非法聚居地 移民局：已被执法和拆除
-
-*2026-12-29 07:44｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe7cfe4f5733cff14615ab9037c2dfa33.jpg&q=55"></div><p align="center"><em>网传实达阿南现非法聚居地 移民局：已被执法和拆除</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff276e629b160b18a64cd0af2e6184edb.jpg&q=75"></div>
-
-（莎阿南29日讯）社交媒体流传实达阿南（Setia Alam）出现外籍人士非法聚居地，移民局接报后即率队到场视察，发现有关的聚居地已被拆除。
-
-雪兰莪州移民局副局长（管制组）莫哈末库赛里指出，随着上述事件在社交媒体上广泛流传后，当局已前往相关地点展开监督及检查工作。
-
-“检查发现，有关聚居地已被拆除，现场也没发现外籍人士非法聚居的情况。”
-
-他今日发文告表示，雪州移民局已于2026年4月4日与莎阿南市政厅（MBSA），合作展开执法行动，随后双方曾三度联合进行实地巡视，并与地主会面及商讨有关拆除行动的事宜。
-
-他也感谢社会大众积极提供情报，并承诺将继续与相关机构合作，持续展开执法及监督工作。
-
-此前，一名Threads用户揭露，当地出现外籍人士非法聚居地，并通过社交媒体向移民局及市政厅通报此事。
-
-据悉，有关聚居地相信位于实达马末主要道路（Persiaran Setia Makmur）附近的一处油棕园内。
-
-根据媒体今年4月的报道，执法当局在实达阿南一带，共3处非法聚居地展开执法行动，并 检查了356名外籍人士 ，其中214人因涉嫌非法入境或逗留而被扣留。
-
-参与上述联合执法行动的机构，包括马来西亚皇家警察、国民登记局（JPN）、民防部队（APM）及莎阿南市政厅。
-
-此外，媒体也曾于今年7月报道称，MBSA拆除了实达阿南及甘榜布迪曼（Kampung Budiman）的 非法建筑 ，并指示地主修复有关地区。
-
-標籤：外籍人士、非法聚居、移民局
-
-
----
 ### 我们的雪州救护车 为B40群开出的生命之车
 
 *2025-12-04 00:30｜雪兰莪媒体团队*
@@ -1878,7 +1862,7 @@ MPKL今日透过脸书发文指出，垃圾管理和环境卫生局官员于本�
 
 *2025-12-09 00:30｜张语萱*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/ca8f95b4fdb68b7d79777c9d662675aa.png?w=800&ssl=1&quality=75"></div><p align="center"><em>【驶向世界的巴生港1/3】政策、地理与效率齐发力 巴生港口驶向世界级舞台</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fca8f95b4fdb68b7d79777c9d662675aa.png&q=75"></div><p align="center"><em>【驶向世界的巴生港1/3】政策、地理与效率齐发力 巴生港口驶向世界级舞台</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F3931e6b7f05bba6e983738bdf853113a.png&q=75"></div>
 

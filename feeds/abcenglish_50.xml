@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-31T02:20:23+00:00</updated>
+  <updated>2026-12-31T02:44:04+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,8 +11,33 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/jeffrey-epstein-report-shows-law-enforcement-failures-new-mexico/107547176</id>
+    <title>Epstein report exposes 'societal failures' for not investigating abuse</title>
+    <updated>2026-12-31T02:44:04+00:00</updated>
+    <content type="html"><![CDATA[<p>New information about Jeffrey Epstein's abuse of young women at his ranch in New Mexico has been revealed in a report.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/jeffrey-epstein-report-shows-law-enforcement-failures-new-mexico/107547176"/>
+    <summary>New information about Jeffrey Epstein's abuse of young women at his ranch in New Mexico has been revealed in a report.</summary>
+    <category term="Courts"/>
+    <category term="Child Abuse"/>
+    <category term="Human Trafficking"/>
+    <published>2026-12-31T02:44:04+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/new-zealand-online-ball-tampering-accusations-mcg/107547514</id>
+    <title>Kiwis brush off online ball-tampering accusations as a 'low five'</title>
+    <updated>2026-12-31T02:31:01+00:00</updated>
+    <content type="html"><![CDATA[<p>An interaction between star quick Nathan Smith and opener Devon Conway on day five of the Boxing Day Test has exploded on social media.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/new-zealand-online-ball-tampering-accusations-mcg/107547514"/>
+    <summary>An interaction between star quick Nathan Smith and opener Devon Conway on day five of the Boxing Day Test has exploded on social media.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-31T02:31:01+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-31/australia-new-zealand-black-caps-scg-test-starc-renshaw/107547478</id>
-    <title>Injured Aussie pair 'touch and go' to face Black Caps in SCG series finale</title>
+    <title>Injured Aussie pair 'touch and go' to face Black Caps in series finale</title>
     <updated>2026-12-31T02:20:23+00:00</updated>
     <content type="html"><![CDATA[<p>Australia may make two changes for the fourth and final Test against New Zealand, with Mitchell Starc and Matt Renshaw needing to prove their fitness if they are to return.
 </p>]]></content>
@@ -57,7 +82,7 @@
     <title>Revellers flock to secure prime New Year's Eve fireworks spots</title>
     <updated>2026-12-31T01:36:02+00:00</updated>
     <author>
-      <name>Shannon Corvo, Andi Yu, Olivia Sanders, and Annabel Whitehouse</name>
+      <name>Shannon Corvo, Andi Yu, Olivia Sanders, Annabel Whitehouse, Lewis Wiseman, and Lauren Smith</name>
     </author>
     <content type="html"><![CDATA[<p>Revellers have braved dreary weather to secure a prime viewing spot for the Sydney Harbour New Year's Eve fireworks, ahead of celebrations taking place across the country to mark the start of 2027.
 </p>]]></content>
@@ -89,10 +114,10 @@
     <author>
       <name>Courtney Barrett Peters</name>
     </author>
-    <content type="html"><![CDATA[<p>At least 11 cars have been stolen across the Top End in the past week, with one man "gutted" his prized ute was rolled and destroyed.
+    <content type="html"><![CDATA[<p>At least a dozen cars have been stolen across the Top End in the past week, with one man "gutted" his prized ute was rolled and destroyed.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-31/nt-katherine-crime-spree-stolen-vehicles/107544994"/>
-    <summary>At least 11 cars have been stolen across the Top End in the past week, with one man "gutted" his prized ute was rolled and destroyed.</summary>
+    <summary>At least a dozen cars have been stolen across the Top End in the past week, with one man "gutted" his prized ute was rolled and destroyed.</summary>
     <category term="Youth Crime"/>
     <category term="Crime"/>
     <published>2026-12-31T00:49:08+00:00</published>
@@ -139,7 +164,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-31/man-charged-with-murder-over-alleged-hit-and-run-greta/107547020</id>
-    <title>Man refused bail over alleged hit-and-run murder in Hunter Valley</title>
+    <title>Man charged with murder as police allege hit-and-run was 'premeditated'</title>
     <updated>2026-12-30T23:52:15+00:00</updated>
     <author>
       <name>Giselle Wakatama</name>
@@ -268,6 +293,7 @@
     <summary>People are being warned that the "human body cannot process the chemicals in the Tasmanian poppy", as part of a joint government and industry safety campaign.</summary>
     <category term="Drug Education"/>
     <category term="Poisoning"/>
+    <category term="Agricultural Crops"/>
     <published>2026-12-30T21:09:44+00:00</published>
   </entry>
   <entry>
@@ -331,34 +357,5 @@
     <category term="War"/>
     <category term="International Law"/>
     <published>2026-12-30T20:29:48+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/vic-taskforce-hawk-drug-arrests-construction/107546724</id>
-    <title>Charges laid over alleged drug trafficking in construction sector</title>
-    <updated>2026-12-30T20:10:22+00:00</updated>
-    <content type="html"><![CDATA[<p>Detectives charge a man and a woman from Pakenham with multiple offences following a raid linked to cocaine and ketamine trafficking in Victoria's construction sector.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/vic-taskforce-hawk-drug-arrests-construction/107546724"/>
-    <summary>Detectives charge a man and a woman from Pakenham with multiple offences following a raid linked to cocaine and ketamine trafficking in Victoria's construction sector.</summary>
-    <category term="Crime"/>
-    <published>2026-12-30T20:10:22+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/old-school-shops-hold-stories-of-bathurst-post-war-migration/107523944</id>
-    <title>These simple shops haven't changed in more than 40 years</title>
-    <updated>2026-12-30T20:03:07+00:00</updated>
-    <author>
-      <name>Micaela Hambrett</name>
-    </author>
-    <content type="html"><![CDATA[<p>How three women's heritage shaped their shopkeeping in regional New South Wales.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/old-school-shops-hold-stories-of-bathurst-post-war-migration/107523944"/>
-    <summary>How three women's heritage shaped their shopkeeping in regional New South Wales.</summary>
-    <category term="Community and Society"/>
-    <category term="Community and Cultural Events"/>
-    <category term="Regional Communities"/>
-    <category term="Migration Policy"/>
-    <category term="History"/>
-    <published>2026-12-30T20:03:07+00:00</published>
   </entry>
 </feed>

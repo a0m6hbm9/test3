@@ -1,4 +1,24 @@
-### Injured Aussie pair 'touch and go' to face Black Caps in SCG series finale
+### Epstein report exposes 'societal failures' for not investigating abuse
+
+*2026-12-31 02:44*
+
+New information about Jeffrey Epstein's abuse of young women at his ranch in New Mexico has been revealed in a report.
+
+標籤：Courts、Child Abuse、Human Trafficking
+
+
+---
+### Kiwis brush off online ball-tampering accusations as a 'low five'
+
+*2026-12-31 02:31*
+
+An interaction between star quick Nathan Smith and opener Devon Conway on day five of the Boxing Day Test has exploded on social media.
+
+標籤：Cricket、Sport
+
+
+---
+### Injured Aussie pair 'touch and go' to face Black Caps in series finale
 
 *2026-12-31 02:20*
 
@@ -30,7 +50,7 @@ The company says it has so far been negatively impacted by about $1 billion due 
 ---
 ### Revellers flock to secure prime New Year's Eve fireworks spots
 
-*2026-12-31 01:36｜Shannon Corvo, Andi Yu, Olivia Sanders, and Annabel Whitehouse*
+*2026-12-31 01:36｜Shannon Corvo, Andi Yu, Olivia Sanders, Annabel Whitehouse, Lewis Wiseman, and Lauren Smith*
 
 Revellers have braved dreary weather to secure a prime viewing spot for the Sydney Harbour New Year's Eve fireworks, ahead of celebrations taking place across the country to mark the start of 2027.
 
@@ -52,7 +72,7 @@ The NT often has the reputation for taking its time to deliver on what its resid
 
 *2026-12-31 00:49｜Courtney Barrett Peters*
 
-At least 11 cars have been stolen across the Top End in the past week, with one man "gutted" his prized ute was rolled and destroyed.
+At least a dozen cars have been stolen across the Top End in the past week, with one man "gutted" his prized ute was rolled and destroyed.
 
 標籤：Youth Crime、Crime
 
@@ -88,7 +108,7 @@ Different coastlines and different cultures, but one shared mission of saving li
 
 
 ---
-### Man refused bail over alleged hit-and-run murder in Hunter Valley
+### Man charged with murder as police allege hit-and-run was 'premeditated'
 
 *2026-12-30 23:52｜Giselle Wakatama*
 
@@ -182,7 +202,7 @@ Through the lenses of ABC reporters and readers, these are the images that tell 
 
 People are being warned that the "human body cannot process the chemicals in the Tasmanian poppy", as part of a joint government and industry safety campaign.
 
-標籤：Drug Education、Poisoning
+標籤：Drug Education、Poisoning、Agricultural Crops
 
 
 ---
@@ -223,23 +243,3 @@ The number of Queensland road fatalities in 2026 hit the 300 mark for the third 
 Some Cubans living in Australia have condemned the US strikes on Havana, while others are calling for Donald Trump to escalate things further.
 
 標籤：World Politics、War、International Law
-
-
----
-### Charges laid over alleged drug trafficking in construction sector
-
-*2026-12-30 20:10*
-
-Detectives charge a man and a woman from Pakenham with multiple offences following a raid linked to cocaine and ketamine trafficking in Victoria's construction sector.
-
-標籤：Crime
-
-
----
-### These simple shops haven't changed in more than 40 years
-
-*2026-12-30 20:03｜Micaela Hambrett*
-
-How three women's heritage shaped their shopkeeping in regional New South Wales.
-
-標籤：Community and Society、Community and Cultural Events、Regional Communities、Migration Policy、History

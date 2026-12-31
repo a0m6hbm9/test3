@@ -12,7 +12,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/download-179868242033311686959081709211273afp_e3pb7zq.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fdownload-179868242033311686959081709211273afp_e3pb7zq.jpg%3Fitok%3DJBePf3p5&q=75"></div>
 
 厄瓜多尔一架轻型军用飞机在降落时冲出跑道，撞向机场附近的商业区，导致一栋建筑物燃起大火，造成多人死伤。（图：法新社）
 
@@ -36,7 +36,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/ap26365001493355.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fap26365001493355.jpg%3Fitok%3DaQ2pJqDu&q=75"></div>
 
 一名示威者手持古巴国旗，抗议美国对古巴发动军事打击。（图：美联社）
 
@@ -68,7 +68,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/29/screenshot_2026-12-29_105653.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2Fscreenshot_2026-12-29_105653.png%3Fitok%3DSXZ2aZg-&q=75"></div>
 
 线上财富管理平台Endowus广告。（图：Facebook/Endowus）
 
@@ -96,7 +96,7 @@ Endowus已通过电邮通知受影响的客户。
 
 她说：“当自己的积蓄面临风险，又从新闻中得知其他人非常私密的个人资料遭外泄时，确实让人感到害怕。受影响的也可能是我。”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/screenshot_2026-12-31_093533.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fscreenshot_2026-12-31_093533.png%3Fitok%3DGZwkyxyb&q=75"></div>
 
 线上财富管理平台Endowus的广告。（图：Facebook/Endowus）
 
@@ -138,7 +138,7 @@ Endowus并非唯一一家因第三方服务供应商发生网络安全事故而�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/makuang.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fmakuang.jpg%3Fitok%3DLH-mSkZm&q=75"></div>
 
 马光中医提醒公众不要点击不明链接。（图：Facebook/马光中医）
 
@@ -168,7 +168,7 @@ Endowus并非唯一一家因第三方服务供应商发生网络安全事故而�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/2026-12-30t155841z_1062250721_rc2eipaooi8a_rtrmadp_3_ukraine-crisis-prisoners-exchange.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F2026-12-30t155841z_1062250721_rc2eipaooi8a_rtrmadp_3_ukraine-crisis-prisoners-exchange.jpg%3Fitok%3DNHnF4sbJ&q=75"></div>
 
 获释的乌克兰战俘在俄乌交换战俘后，肩披乌克兰国旗。（图：路透社）
 
@@ -200,7 +200,7 @@ Endowus并非唯一一家因第三方服务供应商发生网络安全事故而�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/screenshot_2026-12-31_090842.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fscreenshot_2026-12-31_090842.png%3Fitok%3DAPU6nFy0&q=75"></div>
 
 林秀琴宣布明天（1日）推行黄金新婚计划。（图：东方日报）
 
@@ -236,7 +236,7 @@ Endowus并非唯一一家因第三方服务供应商发生网络安全事故而�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/korea.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fkorea.jpg%3Fitok%3Dg5uoFPoM&q=75"></div>
 
 韩国拟推出留学生新签证政策，鼓励高技术人才留韩就业。（图：韩联社）
 
@@ -272,7 +272,7 @@ Endowus并非唯一一家因第三方服务供应商发生网络安全事故而�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/28/screenshot_2026-12-28_172905.png?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_172905.png%3Fitok%3DsDB2qHAS&q=75"></div><p align="center"><em>美国总统特朗普。（图：法新社）</em></p>
 
 据报道，美国总统特朗普正认真考虑再次对伊朗发动大规模军事打击行动。
 
@@ -2402,10 +2402,6 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_boonhuilu_01.jpeg%3Fitok%3DXFL9s5nV&q=75"></div><p align="center"><em>成为独立歌手后想“穿辣一点”，文慧如还想解锁唱跳技能！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_zhang_linghe_01.jpg%3Fitok%3DcjiATD65&q=75"></div><p align="center"><em>张凌赫生日直播闹年龄乌龙！自曝没有年龄焦虑却最怕“这件事”</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
 定居台湾的本地歌手文慧如成为独立歌手后，勇于突破过去的框架，除了想在造型上展现更性感的一面，未来也想挑战唱跳。
@@ -2474,12 +2470,6 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_boonhuilu_01.jpeg%3Fitok%3DXFL9s5nV&q=75"></div><p align="center"><em>成为独立歌手后想“穿辣一点”，文慧如还想解锁唱跳技能！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_zhang_linghe_01.jpg%3Fitok%3DcjiATD65&q=75"></div><p align="center"><em>张凌赫生日直播闹年龄乌龙！自曝没有年龄焦虑却最怕“这件事”</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_chris_wang_01.jpg.jpg%3Fitok%3DUuDAHyYd&q=75"></div>
-
 （综合讯）台湾艺人宥胜先前爆出婚变，近日又被爆料身边早有新欢，对此，其妻子林慈惠证实夫妻俩已分居近2个月；而宥胜则在29日声称“多年前已正式离婚”。不过，随后便有网友挖出，他在今年5月曾分享夫妻之间的对话截图，当时他仍称女方为“老婆”，而让人质疑其说辞。
 
 宥胜于5月7日曾晒出和妻子的聊天截图，只见女方传了一条新闻连结，内容是有关于房仲YouTuber子杰过劳死的报道，对方提醒说“要休息”，宥胜则回道：“我睡多一点。”并配文写下：“老婆传这给我是不是有点夸张了？R.I.P.”对比宥胜日前“离婚多年”的说法，网友在其声明下留言质疑：“可是你5月的帖文还称对方老婆！？”对此，宥胜则暂未有回应。
@@ -2505,10 +2495,6 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_boonhuilu_01.jpeg%3Fitok%3DXFL9s5nV&q=75"></div><p align="center"><em>成为独立歌手后想“穿辣一点”，文慧如还想解锁唱跳技能！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_zhang_linghe_01.jpg%3Fitok%3DcjiATD65&q=75"></div><p align="center"><em>张凌赫生日直播闹年龄乌龙！自曝没有年龄焦虑却最怕“这件事”</em></p>
 
 （综合讯）中国男星张凌赫昨天（30日）迎来29岁生日，特别透过直播和粉丝互动，没想到直播一开始就闹出年龄乌龙！他在读粉丝来信时，看到对方祝贺自己“29岁生日快乐”，竟一脸疑惑反问：“我29岁生日吗？不是30岁吗？”搞不清楚自己到底几岁，逗趣十足！
 
@@ -2602,10 +2588,6 @@ Simon Says也吸纳Prince Coffee House部分旧员工，让老顾客有新聚点
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_boonhuilu_01.jpeg%3Fitok%3DXFL9s5nV&q=75"></div><p align="center"><em>成为独立歌手后想“穿辣一点”，文慧如还想解锁唱跳技能！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_zhang_linghe_01.jpg%3Fitok%3DcjiATD65&q=75"></div><p align="center"><em>张凌赫生日直播闹年龄乌龙！自曝没有年龄焦虑却最怕“这件事”</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ls_food_simon-says_01.jpeg%3Fitok%3DVceQA9lD&q=75"></div>
@@ -2678,7 +2660,7 @@ Simon Says的菜单并不局限于海南菜，还备有深受本地人喜爱的�
 
 今晚就来新加坡河畔观赏跨年烟火。（图：Simon Says提供）
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261230_ls_food_simon-says_08.jpeg?w=800&ssl=1&quality=60"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261230_ls_food_simon-says_08.jpeg%3Fitok%3DdVvALwdG&q=70"></div>
 
 小吃+小酌，无比惬意。（图：Simon Says提供）
 
@@ -2704,13 +2686,13 @@ Briel Adams-Wheatley强调，自己不会购买无法独立使用的物品，残
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_briel_adams-wheatley_01.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_briel_adams-wheatley_01.jpg%3Fitok%3DiSXWoudZ&q=75"></div>
 
 （综合讯）天生没有四肢的28岁网红Briel Adams-Wheatley，凭藉化妆教学和分享日常生活走红，在各大社媒平台累积近千万名粉丝。她今年圣诞节收到老公送的LV（Louis Vuitton）名牌包，开心分享这份惊喜，没想到竟引来部分网友质疑，没有双手的她要如何使用包包，对此，她也亲自列出4种使用方式，霸气反击外界的刻板印象！
 
 Briel Adams-Wheatley于25日在IG分享老公Adam Adams-Wheatley送上的圣诞礼物的视频，收到人生第一个精品包的她相当开心，帖文也吸引数十万人点赞。然而，面对部分网友的质疑，她隔天再度发文，无奈写下：“显然，对一个没有双手的人来说，收到手提包竟然是一份具有争议性的圣诞礼物。”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_briel_adams-wheatley_02.jpg.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_briel_adams-wheatley_02.jpg.jpg%3Fitok%3DG38PG77m&q=75"></div>
 
 她接着解释，自己可以将包包斜背在身上、背在肩膀上，或是挂在轮椅上，更幽默补充：“还有更疯狂的是，我有一个有双手的老公，他可以帮我拿包包。很令人震惊吧！我知道！”
 
@@ -2720,73 +2702,39 @@ Briel Adams-Wheatley于25日在IG分享老公Adam Adams-Wheatley送上的圣诞�
 
 
 ---
-### 顺德爆红“干蒸” VivoCity吃得到！新加坡首间商场干蒸专门店“蒸顺” 菜式$6.80起
+### 昏迷4天死里逃生！94岁胡枫病愈喊话“绝不退休”，分享1招防退化
 
-*2026-12-31 09:56｜吴淑慧*
+*2026-12-31 10:31｜vibes by 8world*
 
-摘要：广东顺德“干蒸”料理登陆新加坡，蒸顺（Zhen Shun）进驻VivoCity，主打约300°C无水铁锅现点现蒸，号称本地首家设于商场的顺德干蒸专门店，菜价从$6.80起。
+摘要：94岁的胡枫7月因胆结石堵塞引发急性胆管炎，一度插管并在加护病房昏迷4天，病情稳定后才公开实情。
 
-餐馆超过30道菜，招牌包括豉汁黄鳝、干蒸黄花鱼配香辣黄灯笼椒、窝蛋梅菜肉饼和烤鸭伊面，突出焦香、嫩滑、多汁与镬气。
+胡枫在YouTube频道《修哥万花筒》表明“绝不退休”，认为不少人退休后少活动，健康反而更快下滑。
 
-蒸顺设开放式厨房，室内融入岭南风格，适合家庭聚餐；餐厅位于VivoCity，营业时间为11am – 10pm。
+胡枫分享养生习惯，强调多走动和与人交流能帮助动脑；经历生死关头后，他也更珍惜亲友相聚时光。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_bowie_wu_01.jpg%3Fitok%3DFQ9yoAjM&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-interior-_5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：商家提供）</em></p>
+（综合讯） 94 岁的香港资深男演员胡枫，今年 7 月 曾因胆结石堵塞引发急性胆管炎送进加护病房 ，抢救期间一度因呼吸不顺须插管，在加护病房昏迷了 4 天，所幸最终从鬼门关前抢回一命。近日胡枫在节目上明确表示自己“绝不退休”，除了透露原因，也公开自己的日常养生法。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-_1.jpg?w=800&ssl=1&quality=75"></div>
+胡枫近日在个人 YouTube 频道《修哥万花筒》中，分享和嘉宾黄日华的对谈内容。胡枫表示自己“绝不退休”，坦言观察到许多朋友退休后因待在家里“不动”，健康反而迅速下滑。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-_2.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_bowie_wu_02.jpg.jpg%3Fitok%3D8fWvX8Ag&q=75"></div>
 
-广东顺德近年爆红的“干蒸”料理，终于来到新加坡啦！全新粤菜餐馆蒸顺（Zhen Shun）进驻VivoCity，标榜是本地第一间开在购物商场里的顺德干蒸专门店。
+65岁的黄日华提到，在家制作手串、挑珠子配色，甚至是打麻将都有助于动脑，不过胡枫认为人与人之间的互动更为关键，透过一来一往地说话、思考如何回应，才能让脑筋转得快。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-1.jpg?w=800&ssl=1&quality=75"></div>
+黄日华更透露，有一次去胡枫家吃饭，饭后竟发现胡枫绕着桌子走了半小时，忍不住好奇询问“是不是你的习惯？”胡枫笑说，自己过去在TVB拍戏即使拍到凌晨4am都没坐过，总是习惯在走廊或摄影棚内来回走动。黄日华听完笑亏，难怪以前曾有人半夜在片场看到有东西走来走去，还以为撞见“脏东西”，胡枫也幽默自招“一定是我！”
 
-所谓干蒸，不是用水蒸，而是在密封铁锅里用约300°C的高温把食材“火蒸”熟，不加水，让食材靠自身汁水煮熟，吃起来外皮带点焦香、里面嫩滑多汁，还有镬气。餐馆超过30道菜，价格从$6.80起，全部现点现蒸，上桌时铁锅还滋滋作响。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_bowie_wu_03.jpeg%3Fitok%3DygIfnSQU&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-2.jpg?w=800&ssl=1&quality=75"></div>
+回顾先前病况，胡枫当时其实在鬼门关前走了一遭，家人担心消息曝光引发各界忧心，也怕打扰医院运作，对外只说他得了新冠和流感，直到病情稳定后才吐露实情。就连胡枫的医师都直言他这次简直是死里逃生，指出急性胆管炎一旦细菌进入血液、演变成败血症，随时可能危及性命。
 
-vibes这次受邀试吃，先说结论：如果你喜欢粤菜那种“镬气+鲜味+重口味”，这间值得专程去VivoCity一趟。试吃菜单里最惊艳的是 豉汁黄鳝（Eel in Fermented Black Bean Sauce，$16.80） ，黄鳝肉弹牙，豉汁是餐馆自制的发酵豆豉酱，咸香浓郁又不会死咸，锅底那层焦脆的“锅巴”记得铲起来吃。
+胡枫也坦言，昏迷期间脑海里不断浮现亲友与干儿女的模样，靠着不想放下大家的念头硬是撑了过来，大病一场后他也下定决心，未来会更加把握与身边人相聚的每一刻。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-3.jpg?w=800&ssl=1&quality=75"></div>
-
-干蒸黄花鱼配香辣黄灯笼椒（Yellow Croaker with Yellow Chilli Sauce，$36.80） 也很特别，鱼肉嫩滑，黄灯笼椒的酸辣把鲜味提得很亮，爱吃辣的人会一口接一口。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-4.jpg?w=800&ssl=1&quality=75"></div>
-
-窝蛋梅菜肉饼（Pork Patty with Mei Cai & Egg，$8.80） 是家常菜的升级版，肉饼蒸得松软多汁，梅菜咸香，中间那颗蛋半熟，戳破后蛋液混进肉汁里，非常下饭。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-5.jpeg?w=800&ssl=1&quality=50"></div><p align="center"><em>（摄影：吴淑慧）</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-6.jpg?w=800&ssl=1&quality=75"></div>
-
-干香猪颈肉（Pork Jowl with Ginger & Scallion，$12.80） 边缘微焦，咬下去爽脆带油脂香； 豉香排骨（Pork Ribs with Fermented Black Beans，$8.50） 入味又不柴，豉香和排骨的肉甜平衡得刚好。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-7.jpg?w=800&ssl=1&quality=75"></div>
-
-粤式酸甜炸蛋（ Canto Sweet & Sour Fried Eggs，$9.80 ）是四颗蛋一起炸，外皮酥脆、里面还是流心，酸甜酱汁开胃，视觉和口感都很有记忆点。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-8.jpg?w=800&ssl=1&quality=75"></div>
-
-烤鸭伊面（Roast Duck Yee Fu Noodles，$24.80） 用的熟成烤鸭经过最多10天干式熟成，鸭味更浓、肉质更嫩，伊面吸满微甜酱汁，是整桌人都会想夹的一道。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-interior-_1.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-interior-_2.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-interior-_3.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-interior-_4.jpg?w=800&ssl=1&quality=75"></div>
-
-蒸顺落地窗望出去就是圣淘沙，室内以深蓝、沙色、木饰面和藤背椅为主，还有岭南“满洲窗”灵感的彩色玻璃。开放式厨房让你可以看到师傅在铁锅前现蒸，圆桌和卡座都适合家庭聚餐。想吃顺德干蒸又不想飞广东，这间可以先记下来。
-
-地点：VivoCity，1 HarbourFront Walk，#01-169/170，Singapore 098585 时间：11am – 10pm
-
-標籤：蒸顺、Zhen Shun、VivoCity
+標籤：胡枫、Bowie Wu
 
 
 ---
@@ -2796,7 +2744,7 @@ vibes这次受邀试吃，先说结论：如果你喜欢粤菜那种“镬气+�
 
 Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心碎与禁忌迷恋的神秘故事即将揭开序幕！由秀智、金宣虎主演的血色唯美韩剧“Portraits of Delusion”，邀请观众踏入一个眼见未必为凭的诡谲世界。剧情讲述受到当局追捕的画家尹以浩，为了逃离京城的重重危机，躲进南门宾馆，并受托替宾馆隐居的主人绘制肖像。这间地处偏僻、与世隔绝的宾馆，长年笼罩在离奇死亡、骇人警告与难以言喻的诡异传闻之中。然而，当以浩初次见到宾馆主人美丽而神秘的孙女时，逃亡的念头便顿时被抛诸脑后。这名年轻画家深深为她的魅力所迷惑，同时试图揭开她过往的身世谜团，全然不知道自己将卷入一场关于吸血鬼的古老战争。1月4日，星期一，Disney+上线。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261231_ent_tvhighlights_01_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：Disney+）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_tvhighlights_01_0.jpg%3Fitok%3Dnk2K5Yw2&q=75"></div><p align="center"><em>（图：Disney+）</em></p>
 
 寒冬将至，长夜渐深，一段交织着谜团、心碎与禁忌迷恋的神秘故事即将揭开序幕！由秀智、金宣虎主演的血色唯美韩剧“Portraits of Delusion”，邀请观众踏入一个眼见未必为凭的诡谲世界。
 
@@ -2806,7 +2754,7 @@ Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心�
 
 这名年轻画家深深为她的魅力所迷惑，同时试图揭开她过往的身世谜团，全然不知道自己将卷入一场关于吸血鬼的古老战争。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261231_ent_tvhighlights_02.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_tvhighlights_02.jpg%3Fitok%3DC-7E-Bwc&q=75"></div>
 
 8频道新剧《早知道》由田铭耀、蔡琦慧、郭亮、胡煜诗、黃振隆、谢俊峰及卓芳娴主演。
 
@@ -2816,7 +2764,7 @@ Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心�
 
 1月5日起，星期二， mewatch 上线。1月7日起，每逢星期一至五，9pm，8频道播出。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261231_ent_tvhighlights_03.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：星期二特写）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_tvhighlights_03.jpg%3Fitok%3Dw4SkqyFX&q=75"></div><p align="center"><em>（图：星期二特写）</em></p>
 
 岛是一个很有意思的字。一只鸟停在一座山上，飞越海洋时，它需要一个落脚的地方。停下来，歇一歇，再继续出发。人与岛的关系，或许也是如此。
 
@@ -2826,7 +2774,7 @@ Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心�
 
 1月5日起，每逢星期二，8.30pm，8频道和 mewatch 上线。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261231_ent_tvhighlights_04.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：Netflix）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_tvhighlights_04.jpg%3Fitok%3Ds-JJ1xZZ&q=75"></div><p align="center"><em>（图：Netflix）</em></p>
 
 韩国料理竞赛节目“Culinary Class Wars”第3季将首度不再由主厨个人单打独斗，而是改由餐厅作为参赛单位，展开“餐厅对决餐厅”的全新竞赛。由4位目前任职于同一家餐厅的主厨组队，将以餐厅之名出战，让过去展现个人实力的舞台，升级为团队共同捍卫荣誉、奋力求胜的生存之战。
 
@@ -2850,21 +2798,17 @@ Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_boonhuilu_01.jpeg%3Fitok%3DXFL9s5nV&q=75"></div><p align="center"><em>成为独立歌手后想“穿辣一点”，文慧如还想解锁唱跳技能！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_zhang_linghe_01.jpg%3Fitok%3DcjiATD65&q=75"></div><p align="center"><em>张凌赫生日直播闹年龄乌龙！自曝没有年龄焦虑却最怕“这件事”</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_eric_chou_dacie_chao_01.jpg.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_eric_chou_dacie_chao_01.jpg.jpg%3Fitok%3DaUCaIz4M&q=75"></div>
 
 （综合讯）周兴哲和赵岱新结婚4年，婚后迎来一对儿女，家庭生活幸福美满。近日赵岱新透过IG分享前往北京旅游的系列美照，不过有眼尖网友从其中两张照片发现她的小腹似乎微微隆起，掀起第3胎揣测。由于周兴哲过去曾公开表示，希望能够拥有至少3个孩子，也让外界好奇他“要当三宝爸了？”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_eric_chou_dacie_chao_02.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_eric_chou_dacie_chao_02.jpeg%3Fitok%3DoQm7hQUw&q=75"></div>
 
 赵岱新于2024年9月也曾因身形变化引发怀孕联想，当时周兴哲随即透过经纪人证实妻子怀上男宝宝，隔年1月14日顺利迎来儿子，一家四口正式凑成“好”字。尽管周兴哲曾向往热闹的大家庭，不过实际体验育儿生活后，夫妻俩对於是否再添新成员，已改为抱持顺其自然的态度。
 
 从小在3兄弟家庭长大的周兴哲，自从2023年8月迎来大女儿后，便彻底成为“女儿傻瓜”，不仅对女儿的穿著格外讲究，担心衣服太薄、太透，甚至早早订下“18岁才能交男友”的规定。赵岱新也曾大赞老公是育儿神队友，举凡换尿布、喂奶、拍嗝及哄睡都能一手包办，即使工作忙到深夜，返家后仍会抽空陪伴孩子。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_eric_chou_dacie_chao_03.jpeg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_eric_chou_dacie_chao_03.jpeg%3Fitok%3Dyq2ou6We&q=75"></div>
 
 不过，初为人父的周兴哲也曾历经惊魂时刻，2025年下半年，当时年仅2岁的女儿因生病突发热痉挛，甚至出现翻白眼的情况，让他吓得当场落泪，紧急呼叫救护车送医，所幸最后平安无事。
 
@@ -2935,8 +2879,6 @@ Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_boonhuilu_01.jpeg%3Fitok%3DXFL9s5nV&q=75"></div><p align="center"><em>成为独立歌手后想“穿辣一点”，文慧如还想解锁唱跳技能！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -3067,46 +3009,6 @@ Bob林盛斌说，刘浩龙与公司有合作，许惠菁又是旗下艺人，�
 不过，他否认自己从中撮合两人。被问到如果两人真的交往却没有告诉他，林盛斌则笑言：“如果、如果是这样，我也拿他们没办法！”
 
 標籤：许惠菁、Charmaine Hui、Wilfred Lau、刘浩龙、Bob Lam、林盛斌
-
-
----
-### Rain缅甸跨年演出遭抵制，疑主办方与军政府有关
-
-*2026-12-30 19:37｜vibes by 8world*
-
-摘要：Rain原定12月31日在仰光参加“2027 New Year Countdown Show”，但主办公司Shwe Nadi Shwe Yi被指与敏昂莱（Min Aung Hlaing）家族有关，演出安排引发争议。
-
-缅甸自2021年政变后仍陷内战，外界担心活动被军政府用来营造局势已恢复正常的形象，多个人权与民主团体因此要求Rain取消演出。
-
-金艾瑞斯（Kim Aris）公开喊话Rain慎重决定；原受邀的SUHO已取消行程。截稿时，Rain和Rain Company仍未正式回应。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_singer_rain.jpg%3Fitok%3DKFKtXjx9&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
-
-（综合讯） 韩国天王Rain（郑智薰）原定于跨年夜赴缅甸仰光参加倒数演出，却因活动主办方疑与当地军政府领导人的家族有关，引发争议，多个人权团体呼吁他取消演出。
-
-据法新社报道，缅甸自2021年发生军事政变，翁山淑枝领导的民选政府遭推翻后，至今仍深陷内战。
-
-Rain原定于12月31日出席在仰光举行的“2027 New Year Countdown Show”，与当地歌手同台演出。不过，活动主办公司Shwe Nadi Shwe Yi被指与缅甸军政府领导人敏昂莱（Min Aung Hlaing）的家族有所关联。
-
-外界因此质疑，这场演出可能被军政府利用，借国际艺人的影响力营造当地局势已恢复正常的形象。不过，法新社表示，目前无法独立查证相关家族关系。
-
-缅甸前国务资政翁山淑枝的儿子金艾瑞斯（Kim Aris）透过公开信向Rain喊话，质问他是否值得为一晚的演出酬劳，赔上数十年来累积的声誉，呼吁Rain重新考虑是否参与演出。
-
-他指出，Rain无需为军政府的行为负责，但必须为自己的选择负责，因为他有权决定是否让自己的名气及声誉成为一场可能掩盖相关暴行的活动的一部分。
-
-他也提到，当Rain站上舞台娱乐观众时，缅甸仍有许多无辜民众，包括妇女及儿童，持续承受战火带来的苦难。
-
-事实上，原本同样受邀参与这场跨年演出的韩国男团EXO成员SUHO（金俊勉），此前已在当地粉丝发起抵制行动后取消行程。其所属经纪公司SM娱乐也向法新社证实他不会参与演出，但未说明具体原因。
-
-此外，缅甸民主运动团体及韩国民间组织也于28日前往Rain所属经纪公司Rain Company的办公大楼前召开记者会，要求他取消演出。
-
-截至相关报道刊出时，Rain尚未宣布退出活动，其经纪公司也未针对外界质疑作出正式回应。
-
-標籤：Jung Ji Hoon、郑智薰、缅甸政府
 
 
 ---
@@ -3350,9 +3252,9 @@ Rain原定于12月31日出席在仰光举行的“2027 New Year Countdown Show�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_cam.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ls_food_soonli_yongtaufoo_2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ls_food_soonli_yongtaufoo_2.jpg%3Fitok%3D0Y1yBcqV&q=75"></div>
 
 （图：Ivan Tan/Google、Hawkers United - Dabao 2020 FB）
 
@@ -3382,7 +3284,7 @@ Rain原定于12月31日出席在仰光举行的“2027 New Year Countdown Show�
 
 材料：排骨(小排或腩排）/500g生抽/1汤匙蚝油/1汤匙绍兴酒/1汤匙盐/少许白糖/1茶匙白胡椒粉/少许鸡蛋（打成液）/半个 玉米粉/1.5茶匙食用油/适量番茄酱/2汤匙白醋/1汤匙* 白糖/1.5汤匙生抽/1茶匙蚝油/1茶匙清水/3汤匙黑醋/1茶匙（可选）辣椒酱/1茶匙（可选）蒜末/1汤匙姜末/1茶匙青椒/适量（可选）红椒/适量（可选）做法：1. 排骨切成适合入口的大小，用清水洗净后沥干，再用厨房纸巾擦干表面水分。2. 放入大碗中，加入生抽、蚝油、料酒、盐、白糖和白胡椒粉，充分抓拌均匀，让调味料渗入排骨。3. 加入鸡蛋液和玉米粉，再次抓拌，让每块排骨均匀裹上腌料。盖好，放入冰箱冷藏腌制至少30分钟。4. 锅中倒入适量食用油，加热至170°C。放入排骨，以中火炸至金黄色并确保内部熟透。捞起沥油备用。想要外皮更加酥脆，可提高油温后复炸20秒，迅速捞起。5. 准备一个小碗，加入番茄酱、白醋、白糖、生抽、蚝油和清水，搅拌均匀成酸甜酱汁，备用。喜欢味道更有层次，可以加入1茶匙黑醋和1茶匙辣椒酱。6. 锅中留少许食用油，加入蒜末和姜末，以小火炒香，直到闻到浓郁的蒜姜香气。7. 倒入预先调好的酸甜酱汁，用小火慢慢煮至微微沸腾，期间轻轻搅拌，让糖完全融化。煮至酱汁稍微浓稠、呈现油亮光泽。8. 加入炸好的排骨，快速翻炒，让每块排骨均匀裹上浓郁酱汁。如果喜欢，可以加入青椒和红椒，快速翻炒至酱汁牢牢附着在排骨表面，立即关火盛盘。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ls_food_king-of-pork-ribs-recipe.jpeg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ls_food_king-of-pork-ribs-recipe.jpeg%3Fitok%3DVslfRzH9&q=75"></div>
 
 （食谱、图：Mr. Peter Cooking Show FB）
 
@@ -3688,7 +3590,7 @@ RTS每天6am至12am运行，单程约5分钟，无需提前订票或划位，可
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_rts-link-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_rts-link-1.jpg%3Fitok%3DOfYbd12f&q=75"></div>
 
 新柔地铁（RTS Link）票价正式公布！从新加坡兀兰北站（Woodlands North）到新山武吉查卡站（Bukit Chagar），单程票价为新币$9；从新山到新加坡则为RM9（约新币$2.79）。
 
@@ -3718,7 +3620,7 @@ RTS每天从6am运行至12am，往返武吉查卡站和兀兰北站，车程约5
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_ivylee_01.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：艾薇IG）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_01.jpg%3Fitok%3D1pqCqEQu&q=75"></div><p align="center"><em>（图：艾薇IG）</em></p>
 
 在台湾发展演艺事业的马来西亚女歌手艾薇，不只拥有爆发力十足的唱功，还有一个武打女星梦！她自认身手不凡，渴望跨界挑战动作戏。
 
@@ -3730,7 +3632,7 @@ RTS每天从6am运行至12am，往返武吉查卡站和兀兰北站，车程约5
 
 “这样就圆了我自己的梦，也圆了我爸爸的梦。但我相信吸引力法则，我一直想、一直想，我觉得有一天一定会成功的。”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_ivylee_02.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_02.jpg%3Fitok%3DZQAEkbyW&q=75"></div>
 
 艾薇与小3岁的男友吳霏交往多年，感情始终甜蜜，两人更从情侣变成音乐搭档，组成双人组合“iF”，携手在音乐路上探索更多可能性。
 
@@ -3746,7 +3648,7 @@ RTS每天从6am运行至12am，往返武吉查卡站和兀兰北站，车程约5
 
 尽管感情稳定，两人现阶段并不急于步入人生的下一阶段。艾薇透露，成家可能还需要等上几年，笑言：“因为吳霏小我3岁啦，他还很年轻，是千禧年出生的。”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_ivylee_03.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_03.jpg%3Fitok%3D7JLpgcQK&q=75"></div>
 
 艾薇与身为老板的本地歌手邱锋泽私交甚笃。她形容，尽管对方是乐坛大前辈，却从未让她感到有距离感。“其实我们跟锋泽哥的相处不像跟老板的相处，比较像是一个哥哥。”
 
@@ -3774,9 +3676,9 @@ Akairi鼓励想尝试的人“Just do it”，可先从喜欢的角色和基础�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jt.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_akairi_01.jpg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_01.jpg%3Fitok%3DsDsk4NF0&q=75"></div>
 
 Cosplay – 角色扮演，是动漫或游戏迷将对角色的热爱化为现实的一种方式。他们的出现总引来好奇的眼光：试想在平日沉闷的环境中，突然出现一位跨次元、从2D世界走入3D世界的角色，是不是相当惊喜呢？而在这兴趣背后，是一群默默为爱发电的人。即将于本周亮相Game On, Dreamers!（G.O.D）的本地cosplayer Akairi向vibes分享，自己如何从cosplay找到自信。
 
@@ -3790,7 +3692,7 @@ Akairi从13岁开始接触日本动漫，她在好友的介绍和陪伴下踏入
 
 Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网，引来他人的议论。另外，家人起初对她的兴趣也有所顾虑，认为年纪尚轻的她应该将更多心思放在学业上。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_akairi_02.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_02.jpg%3Fitok%3DPFdNtvWm&q=75"></div>
 
 不过随着cosplay经验的累积，她逐渐学会不过于在意别人的看法，“我又没有做什么错事或者违法的事情……如果他们想讲，就让他们讲吧”。家人的态度也随着时间推移逐渐改变。她透露之前飞往沙特阿拉伯参加比赛，自己为了准备比赛道具把家里弄得乱七八糟，但家人也愿意包容，以自己的方式默默支持她追求兴趣。
 
@@ -3800,7 +3702,7 @@ Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网�
 
 拥有超过15年cosplay经验的Akairi，也见证了这个兴趣圈子的变化。她指出以前电商仍未普及，许多cosplayer需要自己制作服装，或请裁缝代劳，再自行修改钮扣、领子等细节。但如今无论是假发、服装还是道具，都能轻易在网上买到，让更多有兴趣的人能够踏入这个世界。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_akairi_03.jpg?w=800&ssl=1&quality=50"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_03.jpg%3Fitok%3DwDIZb7Ze&q=65"></div>
 
 在动漫展上，她经常看到其他cosplayer用心装扮自己喜欢的角色，并与志同道合的人交流，分享对动漫、游戏和角色的喜爱。对于越来越多人加入这个行列，她乐见其成。
 
@@ -3834,9 +3736,9 @@ Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_se.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_se.jpg%3Fitok%3Du3n5W7Js&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ent_sulwyn_jazreel_01.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（摄影：潘雪忆）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_01.jpg%3Fitok%3D2A-YEjnk&q=75"></div><p align="center"><em>（摄影：潘雪忆）</em></p>
 
 从本地动画长片《 沧海琴声 》摘下法国安纳西国际动画电影节“SACEM最佳原创长片音乐奖”，到《 我们不是陌生人 》荣获第63届金马奖“最佳原创电影音乐”，本地影视配乐人才接连在国际舞台上绽放光芒，也让这个鲜少受到关注的幕后创作领域走进大众视野。
 
@@ -3844,7 +3746,7 @@ Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网�
 
 32岁的本地音乐人Sulwyn骆思卫和29岁的Jazreel刘佳慧，便是其中两位值得关注的新生代影视配乐师。两人接受vibes专访，畅谈各自走上音乐之路的契机，以及如何在理想与现实之间找到平衡，谱写属于自己的人生乐章。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ent_sulwyn_jazreel_06_.png?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：受访者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_06_.png%3Fitok%3DK0NY1A1J&q=75"></div><p align="center"><em>（图：受访者提供）</em></p>
 
 回溯音乐启蒙时，Sulwyn回忆自己3、4岁时参加祖父的丧礼，被和尚诵经的声音深深吸引，趁着休息时段，他还好奇地摆弄木鱼、钟、锣等法器。
 
@@ -3852,7 +3754,7 @@ Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网�
 
 中学时期接触华乐的Sulwyn，升上初级学院后修读物理、化学和数学，原本有望朝工程或金融领域发展，却在面临升学抉择时，开始思考自己真正想过怎样的人生。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ent_sulwyn_jazreel_sco.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_sco.jpg%3Fitok%3D0wzqOyjq&q=75"></div>
 
 骆思卫（右）和华乐团演奏家（图：受访者IG）
 
@@ -3860,7 +3762,7 @@ Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网�
 
 “比起技术性的工作，我更喜欢创意工作。原本以为毕业后只有一条路可走，后来才发现，人生其实有许多不同的道路，只是未必都是大家熟悉的康庄大道。”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ent_sulwyn_jazreel_04.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_04.jpg%3Fitok%3D8TCeFfZd&q=75"></div>
 
 Jazreel从4岁开始学钢琴，中学加入管乐团后，逐渐发现自己对音乐创作的热爱。尽管升上初级学院后修读的是数学、科学等学科，她最终仍选择追随内心的向往，毅然申请修读拉萨尔艺术学院的作曲课程。
 
@@ -3868,13 +3770,13 @@ Jazreel从4岁开始学钢琴，中学加入管乐团后，逐渐发现自己对
 
 “学校启发我们的创意，让我们对未来充满憧憬，但真正踏入社会后，我才发现自己甚至不知道合约条款是否合理、公平。我们懂得如何成为艺术家，却不懂得如何经营事业。”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ent_sulwyn_jazreel_02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：受访者IG）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_02.jpg%3Fitok%3D3c9eTo07&q=75"></div><p align="center"><em>（图：受访者IG）</em></p>
 
 毕业时适逢冠病疫情，Jazreel曾靠教钢琴维持生计，后来虽找到收入稳定的全职工作，却因忙于协助他人创作，近2年没有为自己写过音乐，甚至一度陷入自我怀疑：“明明很想创作，却一点力气都没有，这是不是意味着我是个糟糕的作曲家？”
 
 直到导师提醒她，日常工作本身已在消耗创作精力，她才重新审视自己的处境，下定决心专注于真正热爱的作曲事业。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ent_sulwyn_sul_with_dick_lee.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_sul_with_dick_lee.jpg%3Fitok%3DuUWYoK0L&q=75"></div>
 
 骆思卫和本地音乐人Dick Lee合影（图：受访者提供）
 
@@ -3886,7 +3788,7 @@ Jazreel从4岁开始学钢琴，中学加入管乐团后，逐渐发现自己对
 
 “刚开始也会担心，提出这样的要求，会不会显得自己很大牌？后来才发现，客户其实愿意理解和配合，这个过程也让我慢慢认识到自己的价值。”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ent_sulwyn_in_recording.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>骆思卫（中）参与录音（图：受访者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_in_recording.jpg%3Fitok%3DKfLz6G_S&q=75"></div><p align="center"><em>骆思卫（中）参与录音（图：受访者提供）</em></p>
 
 Sulwyn和Jazreel近期携手创办iki music co.，但两人的缘分早在2022年便已结下。当时他们分别前往奥地利参加为期1个月的音乐工作坊，后来Sulwyn从纽约回到新加坡，两人重新联系，交流影视配乐的工作经验，渐渐发现彼此虽有不同的音乐背景和创作方式，却有着相近的理念。
 
@@ -3894,7 +3796,7 @@ Sulwyn和Jazreel近期携手创办iki music co.，但两人的缘分早在2022�
 
 两人也恰好都曾获得全国青年电影奖（National Youth Film Awards，现为Singapore Youth Film Festival）“最佳原创音乐”奖。Sulwyn于2019年凭“Bodhi”获奖，同年共有3部由他配乐的作品入围，其中“ADAM”更入选戛纳电影节Cinéfondation单元；Jazreel则于2023年凭纪录短片“Pulau”获奖。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ent_sulwyn_jazreel_austria_01.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_austria_01.jpeg%3Fitok%3DJk7y_U0-&q=75"></div>
 
 两人相识于奥地利音乐工作坊（图：受访者提供）
 
@@ -3906,7 +3808,7 @@ Sulwyn曾在杨秀桃音乐学院教授影视配乐工作坊时，利用Jazreel�
 
 明明是完全相同的画面，但音乐出现前后，却让学生对故事和人物的理解有了明显的变化。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ent_sulwyn_jazreel_sul_working_with_musicians_recording_session5.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_sul_working_with_musicians_recording_session5.png%3Fitok%3DCL2NF24i&q=75"></div>
 
 骆思卫（右）录制演奏家音乐（图：受访者提供）
 
@@ -3916,7 +3818,7 @@ Sulwyn曾在杨秀桃音乐学院教授影视配乐工作坊时，利用Jazreel�
 
 进入制作阶段后，还得考量预算、乐器配置、录音和混音等实际操作问题。有时画面只改动了几秒，音乐便得重新调整速度或拍子，才能让情绪和画面精准衔接。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ent_sulwyn_jazreel_03.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_03.jpg%3Fitok%3DVXACmg9g&q=75"></div>
 
 刘佳慧（左）和乐团演奏家（图：受访者IG）
 
@@ -3928,7 +3830,7 @@ Jazreel认为，影视配乐最吸引她的，正是这种跨领域的合作过�
 
 当时制作团队原本希望使用经典贺岁歌曲《恭喜恭喜》，却因制作时间紧迫，难以及时处理版权授权，Sulwyn索性提议：“不然我写一首新的给你们？”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ent_sulwyn_jazreel_burst_of_luck_cny.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_burst_of_luck_cny.jpeg%3Fitok%3DUhTh90CO&q=75"></div>
 
 从作曲、编曲到录音，他在短时间内完成一首原创贺岁歌曲，还亲自叠录了好几层人声。原本只是为了解决几秒钟画面的音乐需求，没想到这段旋律后来被反复运用在社交媒体的宣传短片中，意外成了影片的音乐记忆点。
 
@@ -3936,7 +3838,7 @@ Jazreel认为，影视配乐最吸引她的，正是这种跨领域的合作过�
 
 Sulwyn另一部让自己颇为满意的作品，则是由Noah Yap主演、2025年在纽约亚洲电影节世界首映的本地电影《We Can Save the World!!!》。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ent_sulwyn_jazreel_we_can_save_the_world_pdn_team.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_we_can_save_the_world_pdn_team.jpg%3Fitok%3DBUIrpalZ&q=75"></div>
 
 骆思卫（中）和“We Can Save The World!!!”制作团队（图：受访者提供）
 
@@ -3946,7 +3848,7 @@ Sulwyn另一部让自己颇为满意的作品，则是由Noah Yap主演、2025�
 
 从夸张荒谬的喜剧配乐，到细腻而克制的纪录片音乐，对两人而言，创作的重点从来不是展示自己能写出多少种风格，而是为故事编出最有意境的声音。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ent_sulwyn_jazreel_jaz_working_with_musicians_recording_session4_with_guzheng_player_sim_kee_.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_jaz_working_with_musicians_recording_session4_with_guzheng_player_sim_kee_.png%3Fitok%3DUe82LmUe&q=75"></div>
 
 刘佳慧（左）为《戏罗刹》配乐，录制古筝演奏家弹奏曲目（图：受访者提供）
 
@@ -3956,7 +3858,7 @@ Jazreel不否认AI对行业带来的冲击，尤其是较为制式化的商业�
 
 “作为艺术家，如果在作品上署名，你真的会为它感到骄傲吗？对客户而言，这段音乐是否具有原创性，又能否拥有相关知识产权？这些都是必须考虑的问题。”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ent_sulwyn_nus_in_studio_2026.jpg?w=800&ssl=1&quality=45"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_nus_in_studio_2026.jpg%3Fitok%3DwOfSosQ0&q=65"></div>
 
 骆思卫（左）回到母校录音（图：受访者提供）
 
