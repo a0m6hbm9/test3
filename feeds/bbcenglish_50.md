@@ -8,9 +8,9 @@ Also being recognised are Winter Olympians, comedian Sarah Millican, musician Go
 ---
 ### Dozens feared dead after avalanche buries Kashmir village
 
-*2026-12-31 08:48*
+*2026-12-31 09:34*
 
-Rescue operations are still under way and the death toll has not yet been confirmed.
+Rescue teams are trying to reach the area and the death toll has not yet been confirmed.
 
 
 ---
@@ -22,7 +22,7 @@ The measure, one of the biggest motor industry actions by Washington in decades,
 
 
 ---
-### Exhausted Cubans want lives to improve but question whether US strikes will help
+### Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help
 
 *2026-12-31 08:35*
 
@@ -40,7 +40,7 @@ Cold weather returns to the UK with a risk of ice and snow over the next few day
 ---
 ### Household energy bills forecast to fall in spring - but by just 1%
 
-*2026-12-31 08:58*
+*2026-12-31 09:21*
 
 Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.
 
@@ -86,14 +86,6 @@ The bus plunged from a height of 50m in a mountainous region in eastern Turkey, 
 
 
 ---
-### Claudia Winkleman on the 'total difference' between civilian and celebrity Traitors players
-
-*2026-12-31 01:57*
-
-The show's host says the civilians' drive to win prize money on the TV show affects how they play the game.
-
-
----
 ### 'I started a petition as a worried mum' - honours for social media campaigners
 
 *2026-12-30 22:32*
@@ -123,6 +115,14 @@ The Commonwealth athlete was diagnosed with inoperable brain tumours at the age 
 *2026-12-30 22:33*
 
 How the New Year, King's Birthday, and other UK honours are decided and awarded.
+
+
+---
+### Claudia Winkleman on the 'total difference' between civilian and celebrity Traitors players
+
+*2026-12-31 01:57*
+
+The show's host says the civilians' drive to win prize money on the TV show affects how they play the game.
 
 
 ---
@@ -158,14 +158,6 @@ There is a deep connection between our mind and our gut - so could the right foo
 
 
 ---
-### The Papers: 'Risk of winter blackout' and 'Cracking news, Gromit'
-
-*2026-12-31 03:00*
-
-The New Year Honours list dominates Thursday's papers, with Wallace & Gromit creator Nick Park on many front pages.
-
-
----
 ### What to line your stomach with if you're drinking tonight - from a hangover scientist
 
 *2026-12-31 02:10*
@@ -198,6 +190,14 @@ The payout for Denise Coates, who founded the firm in 2000, comes as profits dro
 
 
 ---
+### Cardiff blood cancer patients isolate for weeks with just a commode
+
+*2026-12-31 06:08*
+
+The hospital risks losing accreditation for specialist blood cancer treatment if improvements are not made.
+
+
+---
 ### Reform says it would sell Channel 4 to help fund stripped back
 
 *2026-12-31 08:54*
@@ -219,14 +219,6 @@ It is the first time the popular New Year's Day parade with flower-covered float
 *2026-12-31 01:42*
 
 The tool aims to make buying and commissioning art more accessible, while helping artists reach new audiences.
-
-
----
-### Former Liberia vice-president ordered back to prison over drug charges
-
-*2026-12-31 06:48*
-
-Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026
 
 
 ---
@@ -302,16 +294,16 @@ England batter Asa Tribe reveals he could have lost some sight in his right eye 
 
 
 ---
-### Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights
+### Can you beat BBC Sport's bumper sports quiz of 2026?
 
-*2026-12-31 07:56*
+*2026-12-31 09:00*
 
-What a year of football 2026 has been. We have asked BBC pundits for their highlights of the past 12 months.
+What better way to bring in 2027 than by testing your knowledge on all things sport in 2026?
 
 
 ---
-### Humphries powers through and Joyce wins thriller to complete last-eight line-up
+### Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre Ibrox red card
 
-*2026-12-30 23:55*
+*2026-12-31 00:06*
 
-Luke Humphries maintains his bid for a second PDC World Darts Championship with a commanding victory over Jermaine Wattimena.
+Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances at Ibrox on Wednesday, but was he a victim of miscommunication?

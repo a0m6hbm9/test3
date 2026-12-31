@@ -4,13 +4,13 @@
 
 超市巨頭 Woolworths 遭受兩次網絡攻擊近一個月，開始有限度恢復食品及日用品送貨服務，事件造成的經濟損失持續，至今已超過 10 億元。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/8c/27/eeaa20c74fdb8ba95616bb3ba0f2/20261209189084017473-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A Give Way sign stands in front of a large Woolworths logo on the exterior of a supermarket.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F8c%2F27%2Feeaa20c74fdb8ba95616bb3ba0f2%2F20261209189084017473-original.jpg&q=75"></div><p align="center"><em>A Give Way sign stands in front of a large Woolworths logo on the exterior of a supermarket.</em></p>
 
 Woolworths 聲明中表示，貨品供應逐步改善，近日銷售額受到的影響已有所緩和。 Source: AAP / Dan Himbrechts
 
 Published 31 December 2026 1:12 pm
 
-Updated 7 hrs ago, 1:24 pm
+Updated 8 hrs ago, 1:24 pm
 
 Woolworths 於 2026 年 12 月初遭受網絡攻擊，暫停網上購物服務外，內部訂貨、庫存管理及供應鏈系統亦受影響，導致多個州份分店營運陷入混亂。
 
@@ -194,7 +194,7 @@ ABC 取得文件顯示，國際投資爭端解決中心已正式受理案件，�
 
 生活成本持續高企，但一年一度「拆禮物日」減價優惠依然吸引不少人趁機購物。預計全國消費額將達到 16.4 億元，反映面對經濟壓力，市民仍希望把握折扣優惠，節省購物開支。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/9b/d5/dc338c9b401788b402b8c259c6b9/20241226159431440207-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Dense crowds of pedestrians fill a tree-lined city shopping street, with a large digital advertising screen displaying a black-and-white portrait of a man.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F9b%2Fd5%2Fdc338c9b401788b402b8c259c6b9%2F20241226159431440207-original.jpg&q=75"></div><p align="center"><em>Dense crowds of pedestrians fill a tree-lined city shopping street, with a large digital advertising screen displaying a black-and-white portrait of a man.</em></p>
 
 隨著零售商在「拆禮物日」推出大減價優惠，預計數以百萬計的澳洲民眾趁機外出購物。 Source: AAP / Stephen Saphore
 
@@ -246,7 +246,7 @@ Updated 26 December 2026 5:20 pm
 
 生活成本壓力依然沉重，但有調查顯示，未有影響澳洲人 2027 年假期的外遊計劃。比較機票價格、住宿費用及匯率後，哪些旅遊目的地能在 2027 年脫穎而出？
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/7c/4f/6d0a4e124a02a3c0818b4c80f34d/gettyimages-550859205.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>An aerial shot of a small city among trees and the water.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F7c%2F4f%2F6d0a4e124a02a3c0818b4c80f34d%2Fgettyimages-550859205.jpg&q=75"></div><p align="center"><em>An aerial shot of a small city among trees and the water.</em></p>
 
 有旅遊公司指出，斯里蘭卡是其中一個性價比較高的旅遊目的地。 Source: Getty / Tuul & Bruno Morandi
 
@@ -264,7 +264,7 @@ Expedia Australia 高級總監卡沙根 (Darren Karshagen) 向 SBS 新聞表示�
 
 Skyscanner 根據經濟艙票價趨勢作出的分析，發現多個目的地機票價格較一年前有所回落。
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/41/6e/a87b293f40a2b37462ef7dff1190/expedia-best-value-destinations.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>A graph showing the travel destinations that have dropped in flight cost.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F41%2F6e%2Fa87b293f40a2b37462ef7dff1190%2Fexpedia-best-value-destinations.png&q=75"></div><p align="center"><em>A graph showing the travel destinations that have dropped in flight cost.</em></p>
 
 機票跌幅較大十個目的地。 Source: SBS
 
@@ -304,7 +304,7 @@ Expedia 數據反映出類似行為轉變，使用「經濟型住宿」篩選器
 
 最新數據顯示，澳洲青少年犯罪率過去十年下跌 31%。但相關案件為何仍不時成為新聞頭條，甚至成為政壇關注焦點？
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/11/48/49cd3fb8498280ef762f3062dcb5/gettyimages-454343924.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A close-up rear view of a person wearing denim shorts and a striped shirt with their hands cuffed behind their back.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F11%2F48%2F49cd3fb8498280ef762f3062dcb5%2Fgettyimages-454343924.jpg&q=75"></div><p align="center"><em>A close-up rear view of a person wearing denim shorts and a striped shirt with their hands cuffed behind their back.</em></p>
 
 有社會服務機構指出，全國青少年司法數據顯示，澳洲青少年犯罪率下跌，與外界所稱的「青少年犯罪危機」說法不太相符。 Source: Getty / Robert Nickelsberg
 
@@ -358,7 +358,7 @@ Higginson 副教授警告，嚴刑峻法可能產生反效果。她表示：「�
 
 一名男子被指為中國政府從事間諜活動，包括監視澳洲官員和香港民主活動人士，因涉嫌外國干預罪行被捕。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/cb/2a/3722033a4825b3931cc1edaeb73d/spy-presser.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A police officer speaks at a press conference. The Australian Federal Police logo is behind her.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fcb%2F2a%2F3722033a4825b3931cc1edaeb73d%2Fspy-presser.jpg&q=75"></div><p align="center"><em>A police officer speaks at a press conference. The Australian Federal Police logo is behind her.</em></p>
 
 聯邦警察負責國家安全的副警務處長西雷克。 Source: AAP / Mick Tsikas
 
@@ -394,7 +394,7 @@ Published 8 December 2026 5:26 pm
 
 一名中國太陽能公司經理涉嫌將現金藏在茶葉禮盒內，企圖賄賂聯邦公職人員，被判囚 12 個月，刑期獲暫緩執行。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/74/d6/1a05218b497e921f1500b783a623/untitled.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F74%2Fd6%2F1a05218b497e921f1500b783a623%2Funtitled.jpg&q=75"></div>
 
 被告在雪梨國際機場準備離境時被捕，之後被引渡到昆州。 Credit: AFP/Queensland Police
 
@@ -428,7 +428,7 @@ Published 20 August 2026 3:04 pm
 
 SBS 廣東話節目報道澳洲各大城市、中、港、台及全球新聞，並在各地設有廣東話通訊員，搜羅當地人文時事與趣聞。
 
-<div align="center"><img src="https://i0.wp.com/videocdn-sbs.akamaized.net/u/video/SBS/managed/images/2025/06/16/2433461315812_06160406_image162505_full.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvideocdn-sbs.akamaized.net%2Fu%2Fvideo%2FSBS%2Fmanaged%2Fimages%2F2025%2F06%2F16%2F2433461315812_06160406_image162505_full.jpg&q=75"></div>
 
 31 December 2024 11:23 am
 
@@ -446,7 +446,7 @@ Skip to article content
 
 夏日英語《生活日常篇》是特別推出的夏日英語系列，透過輕鬆有趣的內容，讓你享受在假日用英語交流。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/b6/86/5c40e8204796b7f5db2e651ccdf0/gettyimages-1331541560.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Chasing a good time</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fb6%2F86%2F5c40e8204796b7f5db2e651ccdf0%2Fgettyimages-1331541560.jpg&q=75"></div><p align="center"><em>Chasing a good time</em></p>
 
 兩位女士沿着海灘散步，開懷大笑。 Credit: mihailomilovanovic/Getty Images
 
@@ -472,7 +472,7 @@ Published 30 December 2026 7:00 am
 
 維州墨爾本西區 Altona 海灘發生致命水上電單車意外，造成兩名泳客死亡。事件引起外界要求加強規管。維州州長威爾遜 (Jess Wilson) 拒絕全面禁止水上電單車，但會研究收緊使用限制，並加強執法。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/7b/ac/5efef46e435aa12c417fd1d4079a/20250109143850811860-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A police officer in a high vis shirt rides a jet ski in the ocean.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F7b%2Fac%2F5efef46e435aa12c417fd1d4079a%2F20250109143850811860-original.jpg&q=75"></div><p align="center"><em>A police officer in a high vis shirt rides a jet ski in the ocean.</em></p>
 
 墨爾本海灘日前發生致命水上電單車意外，引起外界要求州政府加強監管。 Source: AAP / Joel Carrett
 
@@ -980,7 +980,7 @@ By Niv Sadrolodabaee
 
 將黃色內褲反轉穿、午夜 12 時吃下 12 顆葡萄，或拖著行李箱到屋外走一圈...... 不同文化有各自有趣又獨特的迎新年習俗，希望藉此為新一年帶來好運、財富和美好。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/d8/ea/c7a4edd34885903823ec2855284d/gfx-241226-new-years-traditions-header.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Fireworks on Sydney Harbour for New Year's.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fd8%2Fea%2Fc7a4edd34885903823ec2855284d%2Fgfx-241226-new-years-traditions-header.png&q=75"></div><p align="center"><em>Fireworks on Sydney Harbour for New Year's.</em></p>
 
 在一些文化中，吃長麵條或穿黃色內褲，是常見的「迎新年」習俗。 Source: Getty / Anadolu
 
@@ -998,7 +998,7 @@ SBS 意大利語節目製作人 Andrea Borghese 表示：「最廣為人知的�
 
 SBS 西班牙語節目製作人 Esther Lozano 表示：「通常在除夕夜穿上黃色內褲，相信這樣能帶來財運和好運。有些人會先將內褲反轉穿，再翻回正面，相信這象徵新舊一年的延續。」
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/b0/aa/39ed3b604dc2af048584acc2a79e/gettyimages-2252931670.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A woman stands at a table outside and holds up red and yellow underwear on hangers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fb0%2Faa%2F39ed3b604dc2af048584acc2a79e%2Fgettyimages-2252931670.jpg&q=75"></div><p align="center"><em>A woman stands at a table outside and holds up red and yellow underwear on hangers</em></p>
 
 Mexico City 小販售賣紅色及黃色內褲。 Source: NurPhoto / NurPhoto/NurPhoto via Getty Images
 
@@ -1010,7 +1010,7 @@ SBS 菲律賓語節目製作人 Shiela Cubero 表示：「波點形狀猶如錢�
 
 SBS 葡萄牙語節目製作人 Fernando Vives 表示：「如果你在除夕夜身處澳洲海灘，看見有人身穿白色服飾，在午夜跳過海浪，並向大海獻上鮮花，十之八九是巴西人。」
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/28/51/e9f906e64d1fb5f9baea676ad1d2/gettyimages-2253643243.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>People dressed in white in the surf at night as fireworks go off in the background</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F28%2F51%2Fe9f906e64d1fb5f9baea676ad1d2%2Fgettyimages-2253643243.jpg&q=75"></div><p align="center"><em>People dressed in white in the surf at night as fireworks go off in the background</em></p>
 
 巴西人穿上白衣，在海中跳過海浪，迎接新一年來臨。 Source: Anadolu / via Getty Images
 
@@ -1028,7 +1028,7 @@ SBS 日語節目製作人 Haruka Shinno 表示：「細長的麵條象徵長壽�
 
 Esther Lozano 憶述：「我記得媽媽以前會預先去掉葡萄籽，因為當時還沒有無籽的葡萄。」
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/27/20/fae367934ed0aa71a2a15c637564/people-gather-at-puerta-del-sol-to-celebrate-and-eat-the-traditional-12-grapes-getty.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>People in a crowd. Some are eating grapes</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F27%2F20%2Ffae367934ed0aa71a2a15c637564%2Fpeople-gather-at-puerta-del-sol-to-celebrate-and-eat-the-traditional-12-grapes-getty.jpg&q=75"></div><p align="center"><em>People in a crowd. Some are eating grapes</em></p>
 
 民眾聚集在西班牙首都馬德里，一同吃葡萄慶祝新年。 Source: LightRocket / Marcos del Mazo/ via Getty Images
 
@@ -1054,7 +1054,7 @@ SBS 希臘語節目製作人 Anastasia Rallis 表示：「在希臘，石榴被�
 
 SBS 日語節目製作人 Haruka Shinno 表示：「這項儀式旨在讓人放下這些煩惱與執念，以清晰的思緒與純淨心靈迎接新一年。」
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/15/f1/bf172aeb4581b9b7d0df21f3ab9a/gettyimages-1245902584.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Two monks stand below a huge bell they are ringing</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F15%2Ff1%2Fbf172aeb4581b9b7d0df21f3ab9a%2Fgettyimages-1245902584.jpg&q=75"></div><p align="center"><em>Two monks stand below a huge bell they are ringing</em></p>
 
 在日本透過名為「除夜之鐘」的傳統儀式，敲響 108 下鐘聲迎新年。 Source: Anadolu / via Getty Images
 
@@ -1066,7 +1066,7 @@ SBS 中文節目製作人李芯蕊 (Rena Li) 表示：「我很喜歡一項新�
 
 SBS 西班牙語節目製作人 Esther Lozano 表示：「有些人會在行李箱內放入夏季衣物，希望能到海灘度假；亦有人會放入護照，期盼實現夢寐以求的旅程。」
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/21/90/c52314964268aa7509e476c4f1b8/gettyimages-2191998233.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Lots of people on a mountain area at sunrise</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F21%2F90%2Fc52314964268aa7509e476c4f1b8%2Fgettyimages-2191998233.jpg&q=75"></div><p align="center"><em>Lots of people on a mountain area at sunrise</em></p>
 
 在中國登高迎接新年是受歡迎的活動之一。 Credit: VCG via Getty Images
 

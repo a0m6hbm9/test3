@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-31T08:58:57+00:00</updated>
+  <updated>2026-12-31T09:34:08+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -23,12 +23,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwlyy8dexke3o</id>
     <title>Dozens feared dead after avalanche buries Kashmir village</title>
-    <updated>2026-12-31T08:48:16+00:00</updated>
-    <content type="html"><![CDATA[<p>Rescue operations are still under way and the death toll has not yet been confirmed.
+    <updated>2026-12-31T09:34:08+00:00</updated>
+    <content type="html"><![CDATA[<p>Rescue teams are trying to reach the area and the death toll has not yet been confirmed.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cwlyy8dexke3o"/>
-    <summary>Rescue operations are still under way and the death toll has not yet been confirmed.</summary>
-    <published>2026-12-31T08:48:16+00:00</published>
+    <summary>Rescue teams are trying to reach the area and the death toll has not yet been confirmed.</summary>
+    <published>2026-12-31T09:34:08+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cr622xg3x9z9o</id>
@@ -42,7 +42,7 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo</id>
-    <title>Exhausted Cubans want lives to improve but question whether US strikes will help</title>
+    <title>Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help</title>
     <updated>2026-12-31T08:35:33+00:00</updated>
     <content type="html"><![CDATA[<p>Following the US airstrikes on Cuba, people on the island worry about what may lie in store.
 </p>]]></content>
@@ -63,12 +63,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cr1eegddg6ewo</id>
     <title>Household energy bills forecast to fall in spring - but by just 1%</title>
-    <updated>2026-12-31T08:58:57+00:00</updated>
+    <updated>2026-12-31T09:21:59+00:00</updated>
     <content type="html"><![CDATA[<p>Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cr1eegddg6ewo"/>
     <summary>Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.</summary>
-    <published>2026-12-31T08:58:57+00:00</published>
+    <published>2026-12-31T09:21:59+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6lyy4qlpq10o</id>
@@ -121,16 +121,6 @@
     <published>2026-12-31T06:09:41+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/credqd1jz2lxo</id>
-    <title>Claudia Winkleman on the 'total difference' between civilian and celebrity Traitors players</title>
-    <updated>2026-12-31T01:57:48+00:00</updated>
-    <content type="html"><![CDATA[<p>The show's host says the civilians' drive to win prize money on the TV show affects how they play the game.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/credqd1jz2lxo"/>
-    <summary>The show's host says the civilians' drive to win prize money on the TV show affects how they play the game.</summary>
-    <published>2026-12-31T01:57:48+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo</id>
     <title>'I started a petition as a worried mum' - honours for social media campaigners</title>
     <updated>2026-12-30T22:32:39+00:00</updated>
@@ -169,6 +159,16 @@
     <link href="https://www.bbc.co.uk/news/articles/c4g64e1e5xyo"/>
     <summary>How the New Year, King's Birthday, and other UK honours are decided and awarded.</summary>
     <published>2026-12-30T22:33:01+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/credqd1jz2lxo</id>
+    <title>Claudia Winkleman on the 'total difference' between civilian and celebrity Traitors players</title>
+    <updated>2026-12-31T01:57:48+00:00</updated>
+    <content type="html"><![CDATA[<p>The show's host says the civilians' drive to win prize money on the TV show affects how they play the game.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/credqd1jz2lxo"/>
+    <summary>The show's host says the civilians' drive to win prize money on the TV show affects how they play the game.</summary>
+    <published>2026-12-31T01:57:48+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c8933pzyr930o</id>
@@ -211,16 +211,6 @@
     <published>2026-12-31T01:18:06+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c60mm917zvlxo</id>
-    <title>The Papers: 'Risk of winter blackout' and 'Cracking news, Gromit'</title>
-    <updated>2026-12-31T03:00:20+00:00</updated>
-    <content type="html"><![CDATA[<p>The New Year Honours list dominates Thursday's papers, with Wallace & Gromit creator Nick Park on many front pages.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c60mm917zvlxo"/>
-    <summary><![CDATA[The New Year Honours list dominates Thursday's papers, with Wallace & Gromit creator Nick Park on many front pages.]]></summary>
-    <published>2026-12-31T03:00:20+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cq23jm3lde5vo</id>
     <title>What to line your stomach with if you're drinking tonight - from a hangover scientist</title>
     <updated>2026-12-31T02:10:25+00:00</updated>
@@ -261,6 +251,16 @@
     <published>2026-12-31T08:11:04+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c9rkggg13vp7o</id>
+    <title>Cardiff blood cancer patients isolate for weeks with just a commode</title>
+    <updated>2026-12-31T06:08:22+00:00</updated>
+    <content type="html"><![CDATA[<p>The hospital risks losing accreditation for specialist blood cancer treatment if improvements are not made.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c9rkggg13vp7o"/>
+    <summary>The hospital risks losing accreditation for specialist blood cancer treatment if improvements are not made.</summary>
+    <published>2026-12-31T06:08:22+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm788e8ppjjxo</id>
     <title>Reform says it would sell Channel 4 to help fund stripped back</title>
     <updated>2026-12-31T08:54:54+00:00</updated>
@@ -289,16 +289,6 @@
     <link href="https://www.bbc.co.uk/news/videos/crpddqddle68o"/>
     <summary>The tool aims to make buying and commissioning art more accessible, while helping artists reach new audiences.</summary>
     <published>2026-12-31T01:42:07+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/crpddzjznj4yo</id>
-    <title>Former Liberia vice-president ordered back to prison over drug charges</title>
-    <updated>2026-12-31T06:48:52+00:00</updated>
-    <content type="html"><![CDATA[<p>Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/crpddzjznj4yo"/>
-    <summary>Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026</summary>
-    <published>2026-12-31T06:48:52+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm933gg8dwl2o</id>
@@ -391,23 +381,23 @@
     <published>2026-12-31T06:23:35+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/ckreejrzrrnzo</id>
-    <title>Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights</title>
-    <updated>2026-12-31T07:56:20+00:00</updated>
-    <content type="html"><![CDATA[<p>What a year of football 2026 has been. We have asked BBC pundits for their highlights of the past 12 months.
+    <id>https://www.bbc.co.uk/sport/articles/c6jee25lejkwo</id>
+    <title>Can you beat BBC Sport's bumper sports quiz of 2026?</title>
+    <updated>2026-12-31T09:00:18+00:00</updated>
+    <content type="html"><![CDATA[<p>What better way to bring in 2027 than by testing your knowledge on all things sport in 2026?
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/ckreejrzrrnzo"/>
-    <summary>What a year of football 2026 has been. We have asked BBC pundits for their highlights of the past 12 months.</summary>
-    <published>2026-12-31T07:56:20+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/articles/c6jee25lejkwo"/>
+    <summary>What better way to bring in 2027 than by testing your knowledge on all things sport in 2026?</summary>
+    <published>2026-12-31T09:00:18+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/cmkggdg16922o</id>
-    <title>Humphries powers through and Joyce wins thriller to complete last-eight line-up</title>
-    <updated>2026-12-30T23:55:49+00:00</updated>
-    <content type="html"><![CDATA[<p>Luke Humphries maintains his bid for a second PDC World Darts Championship with a commanding victory over Jermaine Wattimena.
+    <id>https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo</id>
+    <title>Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre Ibrox red card</title>
+    <updated>2026-12-31T00:06:24+00:00</updated>
+    <content type="html"><![CDATA[<p>Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances at Ibrox on Wednesday, but was he a victim of miscommunication?
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/cmkggdg16922o"/>
-    <summary>Luke Humphries maintains his bid for a second PDC World Darts Championship with a commanding victory over Jermaine Wattimena.</summary>
-    <published>2026-12-30T23:55:49+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo"/>
+    <summary>Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances at Ibrox on Wednesday, but was he a victim of miscommunication?</summary>
+    <published>2026-12-31T00:06:24+00:00</published>
   </entry>
 </feed>

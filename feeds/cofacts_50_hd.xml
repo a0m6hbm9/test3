@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-31T08:20:35.564000+00:00</updated>
+  <updated>2026-12-31T09:54:37.454000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,68 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/20ta14wg2kzfv</id>
+    <title>今天沒檢查</title>
+    <updated>2026-12-31T09:54:37.454000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>LINE可能直接被刪
+</p>
+<p>只連FB沒綁電話的人
+</p>
+<p>今天晚上十一點五十九分截止
+</p>
+<p>貼圖聊天紀錄刪了救不回
+</p>
+<p>主頁右上設定
+</p>
+<p>點我的帳號
+</p>
+<p>電話號碼空白就是沒綁
+</p>
+<p>沒門號先綁Apple或Google
+</p>]]></content>
+    <link href="https://cofacts.tw/article/20ta14wg2kzfv"/>
+    <summary>今天沒檢查</summary>
+    <published>2026-12-31T09:54:37.454000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/29zn7djz850pf</id>
+    <title>朋友是記者，寫到快爛掉的新聞</title>
+    <updated>2026-12-31T09:44:40.649000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>還是怕有人不知道
+</p>
+<p>最近LINE的兩件事情
+</p>
+<p>現在打開妳的設定>我的帳號
+</p>
+<p>上面看你有沒有綁定手機號碼、信箱
+</p>
+<p>你如果沒有綁定的話
+</p>
+<p>明天你的帳號就會被刪掉喔
+</p>
+<p>第二個是有人在散播LINE病毒
+</p>
+<p>最近有人傳一個什麼zip檔案
+</p>
+<p>不果檔案是什麼名字千萬都不能點開
+</p>
+<p>只要點開你的帳號就會被盜
+</p>
+<p>如果是你好朋友傳給你的話 表示他已經被盜帳號了喔！！
+</p>]]></content>
+    <link href="https://cofacts.tw/article/29zn7djz850pf"/>
+    <summary>朋友是記者，寫到快爛掉的新聞</summary>
+    <published>2026-12-31T09:44:40.649000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/Djovy6IBEY7yIwhpxk13</id>
     <title>16:11</title>

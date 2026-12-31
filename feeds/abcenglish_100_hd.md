@@ -1,3 +1,13 @@
+### US rapper Future accused of raping ex-girlfriend
+
+*2026-12-31 09:14*
+
+US rapper Future is accused of raping and assaulting an ex-girlfriend over several years, including when she was pregnant with his child.
+
+標籤：Sexual Offences、Arts, Culture and Entertainment、Music
+
+
+---
 ### At least 60 people feared buried under avalanche in Indian Kashmir valley
 
 *2026-12-31 08:38*
@@ -235,13 +245,3 @@ At least a dozen cars have been stolen across the Top End in the past week, with
 Italian fashion brand Gucci and its parent company Kering are fielding a public relations disaster after videos from a closed-door meeting were leaked to the public.
 
 標籤：Retail Industry
-
-
----
-### Allegedly stolen SUV crashes into home with mother and children inside
-
-*2026-12-31 00:14｜Charles Rushforth and Kelly Fuller*
-
-A teenager has been charged with a range of serious offences after an allegedly stolen SUV crashed into a Woonona home following a police pursuit, narrowly avoiding injuring a family of four.
-
-標籤：Transport Accidents and Incidents、Police

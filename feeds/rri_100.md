@@ -310,13 +310,31 @@ Serban Toader (谢芦宾) , 16.09.2019, 11:40
 
 
 ---
+### 2026年12月31日：新闻
+
+*2026-12-31 09:42｜Xuebin Burican (学斌)*
+
+布加勒斯特 罗马尼亚东南部加拉茨县近日发布了六项空中警报，并通过RO-ALERT信息系统警告民众，由于俄罗斯在 […]
+
+<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/carnati-muraturi-traditionale-agerpres-28dec2026.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Produse tradționale / Foto: Agerpres</em></p>
+
+Xuebin Burican (学斌) , 31.12.2026, 11:42
+
+罗马尼亚东南部加拉茨县近日发布了六项空中警报，并通过RO-ALERT信息系统警告民众，由于俄罗斯在乌克兰的战争，无人机可能入侵罗马尼亚领空。居民被建议保持冷静，前往避难所或待在建筑物内，远离窗户和外墙。星期二，东南部图尔恰县也发布了多项警报。由于俄罗斯对乌克兰的袭击，伊萨恰和奥尔利夫卡之间的多瑙河渡轮暂时停运。
+
+欧盟外交政策负责人卡娅·卡拉斯就美国对古巴的军事行动发表声明，除斯洛伐克外，包括罗马尼亚在内的所有成员国均表示支持。该声明虽未明确谴责美国的干预行动，但敦促各方避免采取进一步军事行动，并缓和紧张局势。此前在布加勒斯特，罗马尼亚外交部长丹·内库勒埃斯库表示，对话可以防止局势升级。内库勒埃斯库还表示，布加勒斯特当局正与欧洲伙伴保持联系，罗马尼亚驻哈瓦那大使馆随时准备向在古巴的罗马尼亚公民提供援助。
+
+罗马尼亚文化部宣布，罗马尼亚作为主宾国参加2028年德国法兰克福书展的筹备工作正在进行中。据文化部称，罗马尼亚以主宾国身份参展，是提升罗马尼亚文学和文化在国际出版界知名度和影响力的重要契机之一。顾问委员会将在筹备工作中发挥重要作用。该委员会由五名成员组成，他们应文化部长伊奥娜·乔坎的邀请，凭借各自的经验，为罗马尼亚参展的战略方向和理念制定贡献力量。成员包括前外交部长安德烈·普莱舒和埃米尔·胡雷泽亚努。顾问委员会将协助塑造罗马尼亚在法兰克福书展的总体理念、形象和信息，并指导文学和文化艺术项目的开展，包括展馆、展位和公共宣传等方面。邻国摩尔多瓦共和国在罗马尼亚的这项计划中占据着独特的地位。候选国文件中专门有一章题为“两国，一种语言”，旨在将摩尔多瓦共和国的作家和艺术家融入罗马尼亚的计划，重视共同的语言和文化遗产，鼓励翻译并促进其国际推广。
+
+
+---
 ### 2026年12月30日：新闻
 
 *2026-12-30 14:09｜Xuebin Burican (学斌)*
 
 XXX 罗马尼亚国家银行董事会成员克里斯蒂安·波帕在领英上宣布，罗马尼亚的100列伊纸币在国际纸币协会举办的全 […]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2Fbrad-Craciun-Annie-Spratt-unsplash-com.jpg&q=75"></div><p align="center"><em>Foto: Annie Spratt / unsplash.com</em></p>
+<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/brad-Craciun-Annie-Spratt-unsplash-com.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Foto: Annie Spratt / unsplash.com</em></p>
 
 Xuebin Burican (学斌) , 30.12.2026, 16:09
 
@@ -372,7 +390,7 @@ Nora Zainea（小玉） , 28.12.2026, 12:20
 
 XXX 全球人工智能领域的投资明年可能达到1.8万亿美元。与此同时，专家们越来越频繁地警告，人工智能的发展可能 […]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2FMaica-Domnului-foto-Mariana-Chirita.png&q=75"></div><p align="center"><em>foto: Mariana Chiriţă/RRI</em></p>
+<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/Maica-Domnului-foto-Mariana-Chirita.png?w=800&ssl=1&quality=75"></div><p align="center"><em>foto: Mariana Chiriţă/RRI</em></p>
 
 Nora Zainea（小玉） , 27.12.2026, 12:16
 
@@ -390,7 +408,7 @@ Nora Zainea（小玉） , 27.12.2026, 12:16
 
 布加勒斯特 罗马尼亚经济有望于2027年复苏，民众生活水平或将随之改善。如果不出现新的重大冲击，例如石油价格突 […]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2FDan-Neculaescu-CAE-dec2026-mae-ro.jpg&q=75"></div><p align="center"><em>Dan Neculăescu / Foto: mae.ro</em></p>
+<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/Dan-Neculaescu-CAE-dec2026-mae-ro.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Dan Neculăescu / Foto: mae.ro</em></p>
 
 Nora Zainea（小玉） , 26.12.2026, 11:48
 
@@ -408,7 +426,7 @@ Nora Zainea（小玉） , 26.12.2026, 11:48
 
 罗马尼亚总理卢卡·尼库列斯库在圣诞节致辞中表示：“罗马尼亚领导层有责任重新唤起罗马尼亚人民的信心，让他们相信自己能够在祖国建设美好的未来。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2FLuca-Niculescu-copii-PV-gov-ro.jpg&q=75"></div><p align="center"><em>Premierul Niculescu, alături de un un grup de copii, la Plataul Victoria / Foto: gov.ro</em></p>
+<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/Luca-Niculescu-copii-PV-gov-ro.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Premierul Niculescu, alături de un un grup de copii, la Plataul Victoria / Foto: gov.ro</em></p>
 
 Nora Zainea（小玉） , 25.12.2026, 10:14
 
@@ -426,7 +444,7 @@ Nora Zainea（小玉） , 25.12.2026, 10:14
 
 XXX 据法新社报道，圭亚那外交官凯瑟琳·波拉德已被正式任命为联合国代理秘书长，任期自1月1日至2月28日，并 […]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2FCraciun-la-Darmanesti-foto-facebook-parohia-darmanesti.jpg&q=75"></div><p align="center"><em>2026年12月24日: 新闻</em></p>
+<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/Craciun-la-Darmanesti-foto-facebook-parohia-darmanesti.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日: 新闻</em></p>
 
 Xuebin Burican (学斌) , 24.12.2026, 12:49
 
@@ -718,7 +736,7 @@ Roxana Ribu (洛河) , 08.12.2026, 16:23
 
 布加勒斯特 每年的12月6日基督徒们庆祝圣尼古拉斯节，他是最受欢迎的圣人之一，与他相关的还有给孩子们送礼物的传 […]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2FSf-Iearh-Nicolae-foto-M-Chirita-RRI.jpg&q=75"></div><p align="center"><em>2026年12月6日：新闻</em></p>
+<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/Sf-Iearh-Nicolae-foto-M-Chirita-RRI.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月6日：新闻</em></p>
 
 Xuebin Burican (学斌) , 06.12.2026, 19:48
 
@@ -736,7 +754,7 @@ Xuebin Burican (学斌) , 06.12.2026, 19:48
 
 布加勒斯特 据罗马尼亚国家统计局公布的数据显示，罗马尼亚零售业已连续15个月下滑。下滑始于去年8月，当时政府为 […]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2FGaudeamus-Bucuresti-foto-gaudeamus-facebook.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/Gaudeamus-Bucuresti-foto-gaudeamus-facebook.jpg?w=800&ssl=1&quality=75"></div>
 
 Xuebin Burican (学斌) , 05.12.2026, 14:52
 
@@ -800,7 +818,7 @@ Irina Ivașcu （逸雪） , 02.12.2026, 10:21
 
 为庆祝12月1日罗马尼亚国庆日，传统的阅兵式在布加勒斯特举行。据罗国防部报道，超过2000名罗马尼亚士兵展示了130件装备，其中包括45架飞机。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2Favioane-parada-1-dec-agerpres-01dec2026.jpg&q=75"></div><p align="center"><em>Foto: Agerpres</em></p>
+<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/avioane-parada-1-dec-agerpres-01dec2026.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Foto: Agerpres</em></p>
 
 Roxana Ribu (洛河) , 01.12.2026, 14:07
 
@@ -881,28 +899,6 @@ Radio România Internațional , 26.11.2026, 16:33
 罗马尼亚众议院周三通过了由71名来自国家自由党（PNL）和拯救罗马尼亚联盟党（USR）的议员针对卫生部长亚历山德鲁·罗戈贝（Alexandru Rogobete)提出的简单不信任动议。动议签署人称，罗戈贝特更关心个人形象，对医疗系统面临的问题重视不足。投票结果为154票“赞成”、91票“反对”、17票“弃权”。另有6名议员未参与投票。该不信任动议于上周在众议院全体会议上提交，标题为：“病人无法吞下数据表，医院不能靠新闻稿建起来。罗戈贝特先生，您该为的政治失败负责了。”
 
 周三，罗马尼亚总理卢卡·尼库莱斯库 （Luca Niculescu） 要求政府成员迅速采取必要措施，全面落实有关预防和打击杀害妇女行为及此类案件发生前的暴力行为的新法律。这是总理在为纪念“消除对妇女暴力行为国际日”而举办的会议上提出的要求。总理指出，当务之急是批准相关机制，使相关机构能够在虐待行为演变为悲剧之前评估和管理风险。他强调，如果相关机构无法及时干预，仅靠良好的法律是不够的。总理指出，罗马尼亚已加强了保护令机制、对施暴者的电子监控以及受害者支持服务。但他呼吁警方、司法部门、社会服务机构、医疗系统、学校和非政府组织之间开展更有效的合作，重点放在预防和教育上。卢卡·尼库莱斯库特别指出，应关注所有形式的暴力，包括恐吓、控制、违背意愿的行为以及数字环境中的虐待。他强调，成果应以挽救的生命和避免的悲剧来衡量，而不仅仅是统计数据。总理对将于12月10日结束的 “反对针对妇女的暴力行为16天行动” 表达支持 ，并表示预防和打击暴力行为仍将是政府的优先事项。
-
-
----
-### 2026年11月25日
-
-*2026-11-25 09:59｜Irina Ivașcu （逸雪）*
-
-布加勒斯特讯 罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）与亚美尼亚总理尼科尔·帕希尼扬（Nikol […]
-
-罗马尼亚总统尼库绍尔·达恩与亚美尼亚总理尼科尔·帕希尼扬周二在布加勒斯特签署有关建立战略伙伴关系的声明。
-
-Irina Ivașcu （逸雪） , 25.11.2026, 11:59
-
-罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）与亚美尼亚总理尼科尔·帕希尼扬（Nikol Pashinyan）周二在布加勒斯特签署有关建立战略伙伴关系的声明。尼库绍尔·达恩表示，这一举措表明两国进一步发展双边关系的雄心。他还补充说，他与帕希尼扬讨论了亚美尼亚加强与欧盟联系的问题，罗马尼亚将支持亚美尼亚为此作出的努力。帕希尼扬强调了双边经济关系的重要性，并指出，罗马尼亚正凭借其港口成为亚美尼亚通往欧盟的门户。访问布加勒斯特期间，帕希尼扬还与罗总理卢卡·尼库莱斯库（Luca Niculescu）就大黑海地区当前的安全形势以及贸易、投资和旅游等议题交换了意见。
-
-周二在布加勒斯特发布的一份报告指出，司法独立和法治的有效运行是罗马尼亚经济保持竞争力的必要条件。这份报告由意大利前总理、雅克·德洛尔研究所所长恩里科·莱塔（Enrico Letta）牵头撰写，为罗马尼亚提出了2027年至2035年的发展战略。报告建议消除政治因素对司法官员任命和晋升的干预，缓解司法系统人员短缺，并加快司法程序。报告还指出，政治不稳定和不确定性是阻碍投资落地的主要因素。
-
-罗马尼亚总理卢卡·尼库莱斯库（Luca Niculescu）周三到访罗马尼亚南部，参观位于米奥韦尼（Mioveni）的达契亚工厂和位于克拉约瓦（Craiova）的福特奥托桑工厂。卢卡·尼库莱斯库近日表示，罗政府拟出台一揽子措施支持我国汽车产业。受能源价格高企和中国汽车业竞争影响，罗汽车产量和出口量均大幅下降。今年前10个月，罗马尼亚汽车市场大幅萎缩，跌幅居欧盟首位，达契亚汽车在欧洲市场的注册量下降逾10%。达契亚汽车公司自1999年起隶属法国雷诺集团。
-
-欧委会周二通过欧洲学期秋季一揽子方案，并宣布，在进入过度赤字程序的10个欧盟成员国中，奥地利、比利时、芬兰、法国、意大利、波兰、罗马尼亚和斯洛伐克8国的相关程序暂缓推进。欧委会在这份公报中说，现阶段将暂不采取新的程序性措施，现有程序仍未结束，相关成员国仍须遵循欧盟理事会的建议。待2026年财政数据出炉后，欧委会将于明年春季重新评估相关情况。欧委会警告罗方，要减少公共资金浪费，加强税收征管，并继续推进改革，以免投资者信心受损、借贷成本进一步上升。欧委会还要求罗政府控制支出，改革养老金制度和公共部门薪酬制度，提高行政效率。
-
-罗马尼亚众议院周三将对反对党国家自由党和拯救罗马尼亚联盟提交的简单动议进行审议和表决。该动议针对卫生部长亚历山德鲁·罗戈贝特（Alexandru Rogobete）。动议签署人称，罗戈贝特更关心个人形象，对医疗系统面临的问题重视不足，其中包括癌症患者和精神障碍患者所需的基本药物短缺。动议还指责罗戈贝特推卸责任、美化工作成效，并把患者反映的问题当作形象问题来处理。罗戈贝特否认有关指控，称反对党的做法是民粹主义之举。他说，医疗系统需要的是解决方案，而非 “政治作秀和相互算账” 。
 
 
 ---

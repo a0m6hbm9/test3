@@ -1,3 +1,23 @@
+### Ban on Czech beer? Government looks to restrict alcohol sales
+
+*2026-12-31 09:48*
+
+Drinking alcohol is part of everyday life in the Czech Republic. But given the thousands of annual alcohol-related deaths, the government wants to restrict nighttime alcohol sales. Not everyone in government agrees.
+
+標籤：World
+
+
+---
+### India news: Scores feared dead after avalanche buries Kashmir village
+
+*2026-12-31 09:38*
+
+More than 60 people are feared dead after an avalanche buried a village in Kashmir's Gurez valley. Heavy snowfall has disrupted rescue operations and stranded people across the Himalayan region. DW has more.
+
+標籤：News
+
+
+---
 ### Turkey bus crash kills more than 20 on New Year's tour to Georgia
 
 *2026-12-31 08:31*
@@ -58,16 +78,6 @@ It's been a tough year for Chancellor Friedrich Merz. The far-right AfD has long
 
 
 ---
-### India news: Severe cold wave disrupts northern India's New Year plans
-
-*2026-12-31 05:38*
-
-A severe cold front and dense fog grip northern India, with more snow and rain forecast. Weather-related incidents have caused several casualties, many in avalanches, landslides and icy-road accidents. DW has more.
-
-標籤：News
-
-
----
 ### 'Wallace & Gromit' creator Nick Park knighted by King Charles
 
 *2026-12-31 03:40*
@@ -104,7 +114,7 @@ The new commission is tasked with a major electoral overhaul that would also exp
 
 German Chancellor Friedrich Merz said the country should be proud of how its people help each other when facing crises. He called on everyone to work together to fight "radical forces" and xenophobia.
 
-標籤：News
+標籤：Germany
 
 
 ---
@@ -173,16 +183,6 @@ Miray-Selin Kutlu is one of only a few women who referee men's football matches 
 *2026-12-30 16:04*
 
 Even with months of regional tensions and the economic fallout of the wider Iran war, women entrepreneurs across the Gulf have had a remarkable year. What is driving their success across the Middle East?
-
-標籤：World
-
-
----
-### India's astrologers losing customers to AI apps
-
-*2026-12-30 15:14*
-
-ChatGPT and AI-powered astrology apps are challenging India's traditional astrologers. But can technology replace the human trust at the heart of a centuries-old practice?
 
 標籤：World
 

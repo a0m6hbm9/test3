@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-31T08:38:58+00:00</updated>
+  <updated>2026-12-31T09:14:11+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/us-rapper-future-accused-of-raping-ex-girlfriend/107548552</id>
+    <title>US rapper Future accused of raping ex-girlfriend</title>
+    <updated>2026-12-31T09:14:11+00:00</updated>
+    <content type="html"><![CDATA[<p>US rapper Future is accused of raping and assaulting an ex-girlfriend over several years, including when she was pregnant with his child.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/us-rapper-future-accused-of-raping-ex-girlfriend/107548552"/>
+    <summary>US rapper Future is accused of raping and assaulting an ex-girlfriend over several years, including when she was pregnant with his child.</summary>
+    <category term="Sexual Offences"/>
+    <category term="Arts, Culture and Entertainment"/>
+    <category term="Music"/>
+    <published>2026-12-31T09:14:11+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-31/dozens-buried-in-indian-kashmir-avalanche/107548572</id>
     <title>At least 60 people feared buried under avalanche in Indian Kashmir valley</title>
@@ -338,20 +351,5 @@
     <summary>Italian fashion brand Gucci and its parent company Kering are fielding a public relations disaster after videos from a closed-door meeting were leaked to the public.</summary>
     <category term="Retail Industry"/>
     <published>2026-12-31T00:32:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/arrest-made-after-stolen-suv-crashes-into-woonona-family-home/107546944</id>
-    <title>Allegedly stolen SUV crashes into home with mother and children inside</title>
-    <updated>2026-12-31T00:14:47+00:00</updated>
-    <author>
-      <name>Charles Rushforth and Kelly Fuller</name>
-    </author>
-    <content type="html"><![CDATA[<p>A teenager has been charged with a range of serious offences after an allegedly stolen SUV crashed into a Woonona home following a police pursuit, narrowly avoiding injuring a family of four.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/arrest-made-after-stolen-suv-crashes-into-woonona-family-home/107546944"/>
-    <summary>A teenager has been charged with a range of serious offences after an allegedly stolen SUV crashed into a Woonona home following a police pursuit, narrowly avoiding injuring a family of four.</summary>
-    <category term="Transport Accidents and Incidents"/>
-    <category term="Police"/>
-    <published>2026-12-31T00:14:47+00:00</published>
   </entry>
 </feed>

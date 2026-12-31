@@ -1,3 +1,151 @@
+### 安华政治秘书：至少五名国阵部长愿重返内阁
+
+*2026-12-31 17:05｜8world*
+
+摘要：马来西亚公正党主席办公室秘书处高级政治秘书罗姆里透露，至少五名国阵部长愿意重返马国内阁，其中四人来自巫统。
+
+巫统须在31日期限前决定是否接受首相安华的内阁职务安排，否则党代表职务将自动失效。
+
+巫统主席阿末扎希将不再任副首相；安华邀请他出任首相署部长。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fcover_for_article_0.png%3Fitok%3DjE5szRud&q=75"></div>
+
+公正党主席办公室秘书处高级政治秘书罗姆里披露，目前至少有五名国阵部长表明愿意重返内阁。（图：Facebook/罗姆里）
+
+马来西亚公正党主席办公室秘书处高级政治秘书罗姆里透露，已有至少五名国民阵线部长表示愿意重返内阁，其中四人来自巫统，另一人是沙巴人民团结党主席亚瑟古律。
+
+《星洲网》报道，这五名部长分别是：投资、贸易及工业部长佐哈利、国防部长卡立诺丁、外交部长莫哈末哈山、首相署（法律及体制改革）部长阿莎丽娜，以及天然资源及环境永续部长亚瑟古律。
+
+巫统必须在今天（31日）期限届满前决定是否接受首相安华提出的内阁职务安排，否则这些党代表的内阁职务将自动失效。
+
+这也包括巫统主席阿末扎希的职务安排。他将不再担任副首相，但安华已邀请他出任首相署部长。
+
+罗姆里强调，安华一直将巫统视为维持国家行政稳定的合作伙伴，并给予巫统空间自行决定去留。他希望巫统将国家稳定和政府利益置于政党考量之上，进一步巩固团结政府。
+
+標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、Malaysia、Anwar、安华
+
+
+---
+### 大雨无阻跨年兴致 公众提早逾八小时到加冷汇占位赏烟火
+
+*2026-12-31 17:24｜林映慧*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fwhatsapp_image_2026-12-31_at_5.10.07_pm.jpeg%3Fitok%3DkTr-mceM&q=75"></div>
+
+公众提前到加冷汇水上运动中心二楼占位观赏无人机灯光秀和烟火汇演。（图：林祥龙）
+
+大雨挡不住跨年热情！有公众提早逾八小时到加冷汇的倒数活动现场，希望抢占最佳位置观赏无人机表演及烟火汇演，迎接2027年到来。
+
+加冷汇今晚在多个地点同步举行倒数活动。除了在国家体育场前的Stadium Roar广场举行大型演唱会，公众也可以从晚上7点开始，到加冷汇华侨银行广场（OCBC Square）参加亲子活动及观赏免费演出等。
+
+值得一提的是，加冷汇今晚将呈现四场烟火秀，共长达35分钟。它将是我国今年历时最长的烟火汇演。另外，首次举行的无人机灯光秀也是一大亮点。
+
+46岁的Julie今天（31日）下午约3点15分就抵达体育场河滨走道（Stadium Riverside），抢占前排的好位置，准备迎接新年到来。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fwhatsapp_image_2026-12-31_at_5.05.11_pm.jpeg%3Fitok%3DRym0ZndB&q=75"></div>
+
+46岁的Julie同丈夫一同提早到现场，盼与留学放假回来的儿子创造美好回忆。（图：林映慧）
+
+她接受《8视界新闻网》采访时说，过去30多年来，每年元旦前夕都会同家人外出参与跨年倒数活动，而今年是她首次到加冷汇跨年。
+
+“我的儿子目前在澳大利亚珀斯念大学，趁假期回国。他希望能尽情庆祝新一年到来，带着美好的回忆返回澳洲，所以我和丈夫就特地提早到场占位。”
+
+Julie也分享，今年首次选择到加冷汇跨年，也是因为这里的庆祝活动较早开始，还有无人机和灯光表演，节目丰富精彩。由于等待的时间长，他们准备了零食、椅子和雨伞。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fwhatsapp_image_2026-12-31_at_5.03.20_pm.jpeg%3Fitok%3DDpjOQyyb&q=75"></div>
+
+27岁的许子杨与朋友下午两点多就抵达体育场河滨走道（Stadium Riverside）抢占前排的有利位置。（图：林映慧）
+
+27岁的许子杨则是下午2点多抵达现场占位，准备与约八名友人一同迎接新年。
+
+他表示，去年也曾到这里参与跨年倒数活动，今年再次前来，主要是为了欣赏音乐演出、无人机表演和烟花。
+
+他说，根据去年的经验，傍晚6点多才会陆续有大批人潮涌入。但是他仍特地提早到场，希望抢占最佳观赏位置。
+
+许子杨和友人带了野餐垫、椅子和零食，还准备了手机支架，计划在今晚拍摄跨年盛况。
+
+据记者观察，十多名公众在下午4点30分左右来到水上运动中心的二楼有盖地方等待雨势变小。
+
+11岁的的张佳芯说，最期待参与在华侨银行广场举行的各种亲子和互动活动。
+
+为了享受户外野餐乐趣，她与同学的家人自备野餐用品。家长还提前订购晚餐，打算到加冷娱乐广场（Kallang Wave Mall）领取餐点。
+
+张佳芯也认为，烟火表演分多个时段举行的安排不错，让他们有更充裕的时间四处走走，参与不同的活动。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fwhatsapp_image_2026-12-31_at_5.06.53_pm.jpeg%3Fitok%3DFtFbAnud&q=75"></div>
+
+11岁的的张佳芯与朋友谢惠恩以及家人一同到加冷汇参与倒数活动。（图：林映慧）
+
+《8视界新闻网》早前报道 ，加冷汇的四场烟火秀将分别在晚上9点、11点、11点17分及午夜登场。加冷盆地（Kallang Basin）水面上还将布置1000个发光漂浮球体。
+
+加冷汇华侨银行广场（OCBC Square）将推出免费亲子活动，包括泡泡秀、充气城堡、儿童合唱及舞蹈派对。
+
+跨年演唱会则由韩国男团Highlight（前身为Beast）领衔，华侨银行广场及水上运动中心也将免费转播演唱会。
+
+標籤：加冷汇、倒数活动、元旦前夕、烟火表演
+
+
+---
+### 美驻古巴大使馆发安全警告 吁美国公民考虑离境
+
+*2026-12-31 17:14｜8world*
+
+美国驻古巴大使馆呼吁身在古巴的美国人考虑离境，并减少在公共场所露面。法新社报道，美国大使馆在X社交平台发布安全警告说，古巴的安全局势复杂，而且可能迅速变化，因此呼吁美国人尽量避免在公共场所露面，并考虑留在安全的室内地点。随着哈瓦那国际机场的商业航班逐步恢复，大使馆也呼吁有意离境的美国公民考虑各种航班选择，包括经由安全的第三国转机。一些美国航空公司已暂停往返古巴的航班，直到元旦。
+
+摘要：美国驻古巴大使馆呼吁在古巴的美国人考虑离境，并减少在公共场所露面。
+
+大使馆警告，古巴安全局势复杂且可能迅速变化，建议美国人尽量留在安全的室内地点。
+
+哈瓦那国际机场商业航班逐步恢复；部分美国航空公司暂停往返古巴航班至元旦。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F2026-12-30t203749z_743423890_rc2gipa3mg1z_rtrmadp_3_cuba-crisis.jpg%3Fitok%3D3laW_A4w&q=75"></div>
+
+2026年12月30日，古巴首都哈瓦那街头，民众走在路上，车辆在道路上通行。（图：路透社）
+
+美国驻古巴大使馆呼吁身在古巴的美国人考虑离境，并减少在公共场所露面。
+
+法新社报道，美国大使馆在X社交平台发布安全警告说，古巴的安全局势复杂，而且可能迅速变化，因此呼吁美国人尽量避免在公共场所露面，并考虑留在安全的室内地点。
+
+随着哈瓦那国际机场的商业航班逐步恢复，大使馆也呼吁有意离境的美国公民考虑各种航班选择，包括经由安全的第三国转机。
+
+一些美国航空公司已暂停往返古巴的航班，直到元旦。
+
+標籤：美国对古巴动武、US Strikes On Cuba、美国、United States、古巴、Cuba
+
+
+---
+### 国人赶在购物券到期前消费 有商家反映近期交易额翻倍
+
+*2026-12-31 17:13｜8world*
+
+摘要：建国60周年邻里购物券和今年1月发放的社区发展理事会邻里购物券今天到期。受访业者和小贩表示，过去两周，更多国人到熟食中心或邻里商店使用购物券，数额甚至比平时高出一倍。
+
+在宏茂桥中心的邻里商店，业者也发现近期有更多公众消费，除了住在附近的居民，还有不少是新顾客。
+
+至于6月发放的社理会邻里购物券，商家说不少人已使用。政府将在下个月，发放新一轮的社理会邻里购物券。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fcdc_1.jpeg%3Fitok%3DSaFvvhl-&q=75"></div>
+
+受访业者和小贩表示，过去两周，更多国人到熟食中心或邻里商店使用购物券。
+
+随着2026年步入尾声，建国60周年邻里购物券和今年1月发放的社区发展理事会邻里购物券今天到期。受访业者和小贩表示，过去两周，更多国人到熟食中心或邻里商店使用购物券，数额甚至比平时高出一倍。 在荷兰通道巴刹与熟食中心售卖日式盐面包的摊贩就发现，过去几天使用购物券的公众有所增加。摊贩表示，以往平日购物券的消费总额介于100到200元，但光是昨天却多达400元。 Butter Town联合创办人陈思霖说：“我们看到的趋势是因为可能年底了，就公司有很多活动，还是年底的派对之类的，所以很多顾客会来买大量的面包，就是可能回去办公室跟同事们分享，然后他们就会趁着这个时间就会用掉他们的社区发展理事会邻里购物券。” 荷兰通道商店巴刹联合会主席陈奕政说：“有很多人，因为这两个星期要完了，要到年底了，所以有很多人来用掉社区发展理事会邻里购物券。” 在宏茂桥中心的邻里商店，业者也发现近期有更多公众消费，除了住在附近的居民，还有不少是新顾客。 美林彩色负责人罗志略表示：“他们都是购买那些好像盲盒这些新的产品，或者是一个趋势年轻人买胶卷的相机，那种传统的相机。” 华益瓷器负责人卓金慧说：都是其他区的年轻人会来买这些家庭用品跟厨房用品。“ The Eyes Inc负责人梁智雄说：“占了约30%到40%，大多数都会把全部的购物券完全用完。” 宏茂桥商联会会长何金龙表示：“很多顾客在网上看到我们宏茂桥的邻里商店可以使用社区发展理事会邻里购物券，也看到很多年轻人来邻里消费。” 至于6月发放的社理会邻里购物券，商家说不少人已使用。政府将在下个月，发放新一轮的社理会邻里购物券。
+
+標籤：SG60 Vouchers、CDC voucher
+
+
+---
 ### 上海严打无证网约车 车资上涨司机生计受冲击
 
 *2026-12-31 16:33｜8world*
@@ -76,7 +224,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/2026-12-31t081635z_1788156830_rc2wipam8usl_rtrmadp_3_turkey-accident.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F2026-12-31t081635z_1788156830_rc2wipam8usl_rtrmadp_3_turkey-accident.jpg%3Fitok%3DGKo5LxW7&q=75"></div>
 
 无人机航拍画面显示，一辆旅游巴士在土耳其东部埃尔祖鲁姆省（Erzurum）翻落悬崖后的情景。（图：路透社/伊赫拉斯通讯社）
 
@@ -380,6 +528,50 @@
 
 
 ---
+### 黄总理：我国12月网安事件超前四个月总和 须防范基本服务受袭
+
+*2026-12-31 16:47｜8world*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F02%2F2025-07-02_19h00_30.png%3Fitok%3Dc1PpUa2D&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+
+我国面对的网络安全威胁日益严峻。黄循财总理指出，单是12月发生的网络安全事件，就比此前四个月的总和还要多。除了窃取个人资料，黑客也很可能发动更具破坏性的攻击，企图扰乱基本服务的运作，我国必须做好准备。 黄总理发表2027年新年献词时指出，近几个月来，全球各地的网络攻击事件激增，新加坡也不例外。其中一个主要原因是人工智能改变了网络威胁的性质。黑客如今能更迅速地找出电脑系统的安全漏洞，并以前所未有的速度和规模发动网络攻击。 黄总理说：“到目前为止，不少网络攻击事件都涉及个人资料被窃取。这本身就令人十分担忧。但我们不能以为黑客只会针对个人资料下手。”
+
+黄总理指出，政府正调动一切可用资源，全力应对日益严峻的网络威胁。 相关人员正日以继夜地加强我国关键基础设施的网络防御。政府也正同本地企业和机构合作，协助它们尽快找出并消除系统中的安全隐患。 不过，总理强调，尽管政府已全力加强网络防御，我国仍须做好准备，应对可能更加频繁、手法更加复杂的网络攻击，增强抵御攻击的能力，尽量减少损害，并迅速恢复正常运作。
+
+黄总理也说，我国不能因为担心网络安全风险而对采用科技望而却步。 他说，我国必须继续推进数码化和人工智能的应用，以发展新能力、保持竞争力，同时将网络安全融入采用和运用新科技的各个环节。
+
+標籤：黄循财、新年献词、网络安全、人工智能
+
+
+---
+### 黄总理：政府将进一步减轻国人生活负担 加强毕业生就业援助
+
+*2026-12-31 16:43｜8world*
+
+摘要：黄循财总理指出，尽管我国经济表现超出预期，连续三年每年增长至少5%，但经济表现更好，并不意味着每个国人都觉得生活有所改善。
+
+政府将采取更多措施减轻国人眼前的生活负担，也将为应届毕业生提供更多就业帮助。
+
+黄总理说，在推动经济转型的过程中，政府会始终为工友提供支持，并同雇主和工会紧密合作，也会给予应届毕业生更多就业帮助。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fmddi_02.jpeg%3Fitok%3Dfntd3rAk&q=75"></div>
+
+黄循财总理发表新年献词。(图：数码发展及新闻部)
+
+政府将采取更多措施减轻国人眼前的生活负担，也将为应届毕业生提供更多就业帮助。黄循财总理指出，尽管我国经济表现超出预期，连续三年每年增长至少5%，但经济表现更好，并不意味着每个国人都觉得生活有所改善。 黄总理发表2027年新年献词时指出，过去一年，国际局势动荡多变，我国面对中东冲突引发的能源价格上涨、跨境烟霾、美国新关税措施，以及先进半导体出口管制收紧等挑战。 我国将继续同美国政府保持建设性沟通，以维护我国的经济利益，同时维持国际社会对新加坡营商环境的信任。 黄总理指出，全球局势仍充满变数，我国不能指望经济一直保持这样的增长速度。 黄总理说：“我知道，许多国人仍感受到生活费上涨的压力。许多家庭担心能否应付日常开销，以及能否为子女提供所需。” 他说，政府在为应对未来挑战做好准备的同时，也会采取更多措施，减轻国人眼前的生活负担。
+
+黄总理指出，我国今年完成了经济策略检讨工作，为经济制定新的发展方向，接下来的重点是将计划化为行动，取得实际成果。 “这项工作刻不容缓。人工智能蕴藏着巨大的潜力。若能在经济和社会各个层面有效运用人工智能，我们就能获得长远的效益，包括提高生产力、改善公共服务，以及提升国人的生活品质。” 不过，人工智能也在改变工作的性质，包括向来帮助年轻人开启职业生涯的入门级职位。加上就业市场开始出现疲弱迹象，难免让人感到不安。 黄总理说，在推动经济转型的过程中，政府会始终为工友提供支持，并同雇主和工会紧密合作，帮助工友掌握新技能、转到新岗位，也会给予应届毕业生更多就业帮助。 政府希望国人继续拥有好工作，在事业上有所发展，收入也能进一步提高。
+
+黄总理说，除了推动经济发展，政府也要巩固社会契约，让国人过上更充实、更安稳的生活。 在教育方面，政府将继续拓宽成功的定义，减少过度的学业竞争，并为学生开拓更多教育途径，让他们有更多空间发掘长处、追求兴趣和发挥潜能，而不是让考试成绩成为衡量学生的唯一标准。 政府也将加强公积金制度，让年长国人在医疗保健和退休生活方面享有更充分的经济保障，尤其是那些在工作期间较少有机会储蓄的国人。
+
+標籤：黄循财、新年献词、公积金、人工智能
+
+
+---
 ### 白沙车祸撞死61岁女行人 男子涉在药物影响下驾驶被控
 
 *2026-12-31 14:11｜8world*
@@ -561,140 +753,6 @@
 公众如果遇到眼镜蛇，应保持冷静，缓慢后退，切勿自行捕捉，并拨打国家公园局的热线，交由专业人员处理。 如果不慎被蛇咬伤，或蛇的毒液溅入眼睛，应立即拨打995求助。居民如果发现蛇踪或路旁杂草丛生的情况，也可联系实龙岗区团队反映。
 
 標籤：眼镜蛇、cobra、mei hwan、美苑、实龙岗花园
-
-
----
-### 裕廊西两车一巴士发生车祸 三人送院
-
-*2026-12-31 12:52｜8world*
-
-摘要：裕廊西昨天（30日）傍晚发生涉及两辆汽车和一辆新捷运198号巴士的交通事故，三人清醒送院。
-
-涉事巴士和一辆红色汽车占据两条车道，导致后方车辆无法通行。
-
-一名72岁的男汽车司机正在协助警方调查。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Funtitled_design_23.png%3Fitok%3Dbby4RX0V&q=75"></div>
-
-裕廊渠和裕廊西1道的交界处，昨天傍晚发生车祸，涉及两辆汽车和一辆巴士。（视频截图：小红书/DragonPig）
-
-裕廊西一带昨天傍晚（30日）发生涉及两辆汽车和一辆公共巴士的交通事故，三人在清醒的情况下被送往医院。一名72岁的男汽车司机正在协助警方调查。
-
-根据小红书用户DragonPig分享的视频，事故发生后，一辆新捷运198号双层巴士停在右边车道，一辆红色汽车则打横停在另一条车道上，车尾紧贴着双层巴士的左后方。
-
-一辆亮着警示灯的警车停在事故车辆后方，另有一辆银灰色汽车停在不远处的路口。
-
-警方答复《8视界新闻网》询问时表示，昨天（30日）傍晚5点45分左右接获通报，指裕廊渠（Jurong Canal）和裕廊西1道（Jurong West Avenue 1）的交界处发生车祸。
-
-两名年龄分别为72岁和20岁的男汽车司机，以及20岁司机车上的一名52岁女乘客，在意识清醒的情况下被送往医院。
-
-民防部队受询时则表示，将一人送往新加坡国立大学医院，另外两人则被送往黄廷方综合医院。
-
-72岁的男汽车司机正在协助警方调查。警方的调查工作仍在进行中。
-
-《8视界新闻网》也已联系新捷运了解更多详情。
-
-標籤：裕廊西、车祸、公共巴士、新加坡警察部队、新加坡民防部队
-
-
----
-### 19岁青少年下落不明 最后现身兀兰53通道一带
-
-*2026-12-31 12:21｜8world*
-
-摘要：一名19岁青少年Vaness Chia Jing Hao下落不明。警方呼吁公众提供线索，协助寻找他的下落。
-
-警方表示，他最后一次被人看见是这个星期一（28日）凌晨1点左右。地点是兀兰53通道第555座组屋附近。他当时身穿米色上衣，以及黑白色短裤，脚上则穿着黑色凉鞋。
-
-知情人士可拨打警方热线1800-255-0000，或通过警方网站提供线索。所有信息将严格保密。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fmissing_boy.jpeg%3Fitok%3DQzwC7pqM&q=75"></div>
-
-19岁的Vaness Chia Jing Hao下落不明，最后一次现身在兀兰53通道第555座组屋附近。
-
-一名19岁青少年Vaness Chia Jing Hao下落不明。警方呼吁公众提供线索，协助寻找他的下落。警方今天（31日）发文告说，失踪的Vaness Chia Jing Hao最后一次被人看见是在这个星期一（28日）凌晨1点左右。地点是兀兰53通道（Woodlands Drive 53）第555座组屋附近。他当时身穿米色上衣，以及黑白色短裤，脚上则穿着黑色凉鞋。知情人士可拨打警方热线1800-255-0000，或通过警方网站提供线索。所有信息将严格保密。
-
-標籤：新加坡警察部队、失踪、寻人启事、兀兰
-
-
----
-### 曾代表工人党出征淡滨尼集选区 王锐斌获增补进入工人党中委会
-
-*2026-12-31 12:28｜8world*
-
-摘要：工人党宣布增补王锐斌博士为中央执行委员会委员，任命从2027年1月1日起生效。
-
-考虑到王锐斌的工作安排，双方经协商后敲定任命生效日期。
-
-王锐斌是心理卫生学院高级首席临床心理学家，去年首次参加全国大选，代表工人党竞逐淡滨尼集选区，但未能胜出。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Funtitled_design_22.png%3Fitok%3D2sHIa55y&q=75"></div>
-
-王锐斌曾在去年全国大选代表工人党竞逐淡滨尼集选区。（图：Facebook/王锐斌）
-
-曾在去年全国大选代表工人党竞逐淡滨尼集选区的王锐斌博士，获增补为中央执行委员会委员，任命将从明天（2027年1月1日）起生效。
-
-工人党今天（31日）在Facebook发文宣布消息。
-
-工人党表示，考虑到王锐斌的工作安排，双方经协商后敲定任命生效日期。
-
-工人党也期待王锐斌为党的领导团队作出贡献。
-
-根据职业社交网站领英的资料，王锐斌目前担任心理卫生学院高级首席临床心理学家。早前报道指出，他已在心理卫生学院服务超过20年。
-
-他去年首次参加全国大选，代表工人党竞逐淡滨尼集选区。团队最终在四角战中以47.37%的选票败选。
-
-標籤：工人党、中央执行委员会、王锐斌
-
-
----
-### “碧康清”婴幼儿乳膏验出强效类固醇 卫科局吁公众勿购买使用
-
-*2026-12-30 17:54｜8world*
-
-一款标榜只含草本成分的婴幼儿抑菌乳膏，被验出含有四种未申报的强效药物成分，包括强效类固醇。卫生科学局吁请公众不要购买或使用有关产品，经常或长期使用这款产品的人应尽快求医。
-
-卫生科学局今天（31日）发文告说，涉事产品名为“碧康清婴幼儿草本抑菌乳膏”。
-
-一名21个月大的幼儿涂抹这款乳膏后，皮疹迅速好转。医生怀疑乳膏中含有类固醇，于是向卫生科学局通报。当局检测后发现，产品含有四种未申报的药物成分，包括强效类固醇丙酸氯倍他索（clobetasol propionate）、止痛药扑热息痛（paracetamol），以及两种抗真菌药物，即咪康唑（miconazole）和特比萘芬（terbinafine）。
-
-卫生科学局吁请经常或长期使用这款产品的人尽快求医，切勿在没有医生指导的情况下突然停用，以免原有病情恶化或出现类固醇戒断症状。
-
-卫生科学局说，幼儿的家长是在兀兰一家中药行买了这款乳膏，从今年初起断断续续给孩子涂抹，以缓解湿疹。产品标签声称只含茶树油等草本成分，具有抑菌和预防感染的功效，并注明适合婴幼儿使用。
-
-这款乳膏也曾在本地电商平台Lazada出售。卫科局已同Lazada合作将产品下架，并指示卖家停售。当局仍在调查这款产品在本地的供应情况。
-
-卫生科学局指出，婴幼儿更容易受到类固醇的影响，出现相关副作用的风险也可能更高。
-
-丙酸氯倍他索通常用于治疗慢性湿疹和银屑病等炎症性皮肤疾病，必须在医生严格监督下使用。
-
-在没有医生监督的情况下长期使用含类固醇的乳膏，可能导致皮肤变薄，也可能引发外用类固醇戒断症状，包括皮肤灼热、泛红、瘙痒或疼痛。
-
-长期或大面积涂抹含类固醇的乳膏，也可能使身体吸收类固醇，引发高血压、白内障、肌肉和骨骼疾病等严重副作用，增加感染风险，甚至导致库欣综合征（Cushing's syndrome），出现“满月脸”、上半身肥胖和四肢纤细等特征。
-
-长期使用类固醇后，如果未经医生指导就突然停用，也可能导致肾上腺功能不全，使身体无法产生足够的类固醇激素，引发疲劳、全身乏力、肌肉和关节疼痛、低血压，甚至抽搐或休克。
-
-此外，不当使用咪康唑和特比萘芬可能引起皮肤刺激、瘙痒、皮疹和灼热感。扑热息痛则可能在罕见情况下引发皮疹等过敏反应。
-
-卫生科学局提醒公众，为婴幼儿选购产品时应格外谨慎，尤其要警惕能异常迅速缓解症状的产品，因为这类产品可能含有未申报的强效药物成分。如果孩子持续出疹或湿疹反复发作，家长应带孩子求医，避免自行使用不熟悉的产品。
-
-当局强调，包括电商平台在内的所有商家和供应商都必须立即停售这款乳膏。售卖或供应掺有强效药物成分的产品者，一旦罪成，可被判监禁最长两年、罚款最高5万元，或两者兼施。
-
-公众若掌握售卖或供应非法保健产品的线索，可在星期一至五的办公时间拨打6866 3485，联系卫科局执法组，或 上网举报 。
-
-標籤：卫生科学局、HSA、类固醇、steroids、婴幼儿、湿疹
 
 
 ---
@@ -1032,44 +1090,6 @@
 
 
 ---
-### 涉持镰刀砍死流浪狗 马国男子潜逃后自首
-
-*2026-12-30 18:23｜8world*
-
-摘要：马来西亚雪兰莪加影一名男子涉嫌持镰刀砍死流浪狗，狗只送医时已无生命迹象。
-
-兽医服务局26日接获通报并取得闭路电视画面；狗只右前腿及嘴部有伤，尸体送验剖验。
-
-嫌犯一度逃离住处，警方搜获疑似干案镰刀；男子29日已自首并协助调查。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2Fweb_1.png%3Fitok%3DrQPSqa67&q=75"></div>
-
-马来西亚一名男子涉嫌持镰刀砍死流浪狗，导致狗只右前腿及嘴部受伤。（图：中国报）
-
-马来西亚一名男子涉嫌持镰刀砍死流浪狗，导致狗只右前腿及嘴部受伤，被送往兽医诊所时已无生命迹象。涉事男子一度潜逃，最终到警局自首。
-
-马国《中国报》报道，雪兰莪州兽医服务局上星期六（ 26 日）下午约 6 点 36 分接获通报，指加影一栋公寓发生疑似虐狗事件，并取得相关闭路电视画面。
-
-马来西亚流浪动物协会指出，一名公寓居民目击男子持不明物体殴打流浪狗后，向警方报案。
-
-狗只随后被送往当地一家私人兽医诊所，但已无生命迹象。
-
-初步调查发现，狗只的右前腿及嘴部右侧有伤痕，尸体已被送往兽医化验室进行剖验。
-
-动物福利官员随后联同警方突击搜查相信是嫌犯住处的公寓单位，但男子当时已逃离。执法人员在现场搜获一把疑为干案工具的镰刀。
-
-兽医服务局昨天（ 29 日）接获警方通知，指涉事男子已自首，并协助调查。
-
-一旦罪成，涉事者可被判监禁最长三年、罚款 2 万至 10 万令吉（约 6236 至 3 万 1170 新元），或两者兼施。
-
-標籤：马来西亚、Malaysia、持刀、流浪狗、assualt、stray dog
-
-
----
 ### 金正恩誓言深化朝俄关系 开拓双边合作新领域
 
 *2026-12-31 12:31｜8world*
@@ -1391,40 +1411,6 @@ Meta四个月前也达成类似的和解。目前全球已有超过20个国家�
 另外，乌克兰总统泽连斯基指责俄罗斯在停火前发动大规模攻击，导致民众失去电力、暖气和水供，使外交努力失去意义。首都基辅的电力供应目前已恢复稳定。
 
 標籤：俄罗斯、乌克兰、战俘
-
-
----
-### 韩国拟推留学生新签证政策 鼓励专业人才留韩就业
-
-*2026-12-31 08:39｜8world*
-
-摘要：韩国将推出新签证政策，鼓励外国留学生毕业后留韩就业定居，以缓解部分行业劳动力短缺。
-
-新措施显示韩国引才方向从低技能劳工，转向留住专业技术人才。
-
-符合语言等条件的STEM毕业生，可把D-2留学签证转换为E-7专业技术人才工作签证。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fkorea.jpg%3Fitok%3Dg5uoFPoM&q=75"></div>
-
-韩国拟推出留学生新签证政策，鼓励高技术人才留韩就业。（图：韩联社）
-
-为缓解国内部分行业劳动力短缺的问题，韩国政府计划针对外国留学生推出新的签证政策，鼓励专业技术人才毕业后留在当地就业和定居。
-
-韩联社报道，韩国法务部昨天（30日）在首尔举行的简报会上宣布一系列新措施。这意味着韩国过去以引进海外低技能劳动力为主的政策方向将有所转变。
-
-新措施包括加强对外国留学生入境时留学目的的审查，并根据当地产业的劳动力需求，为外国留学生毕业后在韩国就业和定居提供支援。
-
-根据新措施，在韩国大学取得科学、技术、工程及数学（STEM）相关学位的外国留学生，毕业后将有机会转换签证类型。
-
-只要符合语言能力及其他资格要求，他们就可将D-2留学签证转换为面向专业技术人才的E-7工作签证。
-
-韩国法务部指出，此举将有助于填补制造业等领域的专业技术人才缺口，同时尽可能减少对当地求职者的影响。
-
-標籤：Seoul、韩国、留学生、高技术专业人才、就业市场
 
 
 ---
@@ -2392,7 +2378,7 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 从2027年1月4日起，陈碧玉与陈建彬将分别调往其他时段，李国煌与周崇庆则继续留守早班阵地，携手新加入的蔡荣祖和陈粉樱，以全新组合《圈粉蔡煌崇》之名，每天早上6am至11an陪伴听众开启新的一天。 来听6位DJ面对班次变动的真实心情与期待。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231ent_e-news_love-972-programme-reshuffle_02.png%3Fitok%3Dv6Hu4LNj&q=1"></div><p align="center"><em>（图：陈碧玉提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231ent_e-news_love-972-programme-reshuffle_02.png%3Fitok%3Dv6Hu4LNj&q=55"></div><p align="center"><em>（图：陈碧玉提供）</em></p>
 
 陈碧玉坦言早有心理准备，因此对离开早班并不感到意外或失落。过去一、两年，4人已陆续讨论过未来安排，甚至考虑到工作与体力状况，大家都明白组合不可能永远不变。“所以不是突然接到通知，觉得为什么做得好好的，却要把我们分开？”
 
@@ -2576,31 +2562,31 @@ vibes这次受邀试吃，先说结论：如果你喜欢粤菜那种“镬气+�
 
 干蒸黄花鱼配香辣黄灯笼椒（Yellow Croaker with Yellow Chilli Sauce，$36.80） 也很特别，鱼肉嫩滑，黄灯笼椒的酸辣把鲜味提得很亮，爱吃辣的人会一口接一口。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-4.jpg%3Fitok%3DRrB9z3TB&q=75"></div>
 
 窝蛋梅菜肉饼（Pork Patty with Mei Cai & Egg，$8.80） 是家常菜的升级版，肉饼蒸得松软多汁，梅菜咸香，中间那颗蛋半熟，戳破后蛋液混进肉汁里，非常下饭。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-5.jpeg?w=800&ssl=1&quality=50"></div><p align="center"><em>（摄影：吴淑慧）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-5.jpeg%3Fitok%3DAuXMspg6&q=65"></div><p align="center"><em>（摄影：吴淑慧）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-6.jpg%3Fitok%3DciwZjoFB&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-6.jpg%3Fitok%3DciwZjoFB&q=75"></div>
 
 干香猪颈肉（Pork Jowl with Ginger & Scallion，$12.80） 边缘微焦，咬下去爽脆带油脂香； 豉香排骨（Pork Ribs with Fermented Black Beans，$8.50） 入味又不柴，豉香和排骨的肉甜平衡得刚好。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-7.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-7.jpg%3Fitok%3DfUFiHZSu&q=75"></div>
 
 粤式酸甜炸蛋（ Canto Sweet & Sour Fried Eggs，$9.80 ）是四颗蛋一起炸，外皮酥脆、里面还是流心，酸甜酱汁开胃，视觉和口感都很有记忆点。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-8.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-8.jpg%3Fitok%3DEzB6tHJP&q=75"></div>
 
 烤鸭伊面（Roast Duck Yee Fu Noodles，$24.80） 用的熟成烤鸭经过最多10天干式熟成，鸭味更浓、肉质更嫩，伊面吸满微甜酱汁，是整桌人都会想夹的一道。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-interior-_1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-interior-_1.jpg%3Fitok%3DSaKeBGYo&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-interior-_2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-interior-_2.jpg%3Fitok%3D-kJpgCKz&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-interior-_3.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-interior-_3.jpg%3Fitok%3DnMSFmG6d&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-interior-_4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-interior-_4.jpg%3Fitok%3DboSGrjjM&q=75"></div>
 
 蒸顺落地窗望出去就是圣淘沙，室内以深蓝、沙色、木饰面和藤背椅为主，还有岭南“满洲窗”灵感的彩色玻璃。开放式厨房让你可以看到师傅在铁锅前现蒸，圆桌和卡座都适合家庭聚餐。想吃顺德干蒸又不想飞广东，这间可以先记下来。
 
@@ -2684,6 +2670,36 @@ Briel Adams-Wheatley于25日在IG分享老公Adam Adams-Wheatley送上的圣诞�
 
 
 ---
+### 陆元琪跨年感性忆前夫袁惟仁，放下10年怨恨：宁可记得被疼爱的日子
+
+*2026-12-31 17:51｜vibes by 8world*
+
+摘要：陆元琪在2026年最后一天发文，回顾与已故前夫袁惟仁的过往，坦言离婚后10年来心情复杂，今年送别对方后感触更深。
+
+陆元琪表示，如今已放下怨恨，比起记住不愉快，更愿意保留曾被疼爱的快乐回忆。
+
+陆元琪也透露家里接下来或有大变化，并感谢儿女体贴支持，期许2027年卸下压力、活出新的自己。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_lu_yuan_chi_john_yuan_01.jpeg%3Fitok%3DrtjbM1kj&q=75"></div>
+
+（综合讯）陆元琪在2026年的最后一天发文，感性分享 送走已故前夫袁惟仁 的心情。她坦言10年前结束婚姻，一度五味杂陈，但如今只记得快乐的日子，心中的怨恨已经完全放下，她也向儿女致谢，期许2027年能活出新的自己。
+
+陆元琪今天（31日）在社媒帖文中提到和袁惟仁的过去，她写道：“10年前结束了那段不是不爱，但知道离开是唯一选择的婚姻”，而“今年也送祂去了另一个平行时空。”她坦言，心里五味杂陈了10年，尤其今年每天都被回忆和念头扰乱思绪，“如果不让自己忙碌，那就会陷入隐形的漩涡里。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_lu_yuan_chi_john_yuan_02.jpeg%3Fitok%3DbfdfcQlo&q=75"></div>
+
+她表示，当天早上女儿出门祭拜爸爸，自己仍忍不住耳提面命交代该怎么做、该说些什么，“这种感觉非常之微妙，离都离了，这么多不开心也都发生过了，可是我怎么记着的都是快乐的……”但陆元琪也豁达地认为：“我觉得这样挺好的，与其怀抱着怨恨过馀生，我宁可记得那些被疼爱的日子。”
+
+陆元琪透露，接下来家中可能会有“很大的变化”，但感谢儿女愿意支持她，“你们怕我过得太委屈辛苦，便从不把在外面遇到的困难告诉我，这让我很心疼……”期望在2027年解决所有压力与烦恼、专注当好妈妈，“2027，我一定能活出新的自己。祝福你们，在新的一年也都能丰盛结果。”
+
+標籤：陆元琪、Lu Yuan Chi、袁惟仁、袁惟仁病逝、John Yuan
+
+
+---
 ### 梅艳芳骨灰遭窃5个月仍下落不明，歌迷求助张学友
 
 *2026-12-31 16:23｜vibes by 8world*
@@ -2698,7 +2714,7 @@ Briel Adams-Wheatley于25日在IG分享老公Adam Adams-Wheatley送上的圣诞�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_anita_mui_01.jpg.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_anita_mui_01.jpg.jpg%3Fitok%3DW7LGkccA&q=75"></div>
 
 （综合讯）已故香港乐坛天后梅艳芳逝世23周年，然而她今年7月在大屿山宝莲禅寺海会塔的骨灰被发现遭盗走，资深电影人文隽一度 声称警方已锁定嫌犯 后又出现逆转，他承认自己没有查证消息真伪，有关内容竟来自AI生成视频，梅艳芳家属也紧急澄清，强调 消息“绝对是假的”。
 
@@ -2726,17 +2742,17 @@ Briel Adams-Wheatley于25日在IG分享老公Adam Adams-Wheatley送上的圣诞�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_sun_chengxiao_01.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_sun_chengxiao_01.jpg%3Fitok%3DrAqfO7KF&q=75"></div>
 
 （综合讯）曾演出《苍月无烬》、《不可靠近的他》、《两京十五日》等戏剧的26岁中国男星孙丞潇，和 大17岁女星金莎认爱3年后，于今年4月结婚 。近来他自曝身体出现癌变风险，因健康状况登上热搜！
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_sun_chengxiao_03.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_sun_chengxiao_03.jpeg%3Fitok%3DVQHyS52z&q=75"></div>
 
 近日，孙丞潇透过视频透露自己先前因查出胆结石并服药治疗，没想到却开始长期腹泻，起初他以为只是单纯的药物副作用，因此没有特别放在心上，直到持续拉肚子查不出原因，才决定主动前往医院接受胃镜与肠镜检查，结果竟意外揪出潜在的健康危机。
 
 他坦言，做完无痛胃肠镜、从麻醉中甦醒后，医生告知他的体内长了一块“较大的肠息肉”。更让他心惊的是，医生明确警告，这块息肉存在癌变风险，如果现在不尽快进行手术处理，等到30岁之后，演变成恶性肿瘤的几率将会大幅增加。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_sun_chengxiao_02.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_sun_chengxiao_02.jpg%3Fitok%3DGAhzH2w9&q=75"></div>
 
 突如其来的诊断结果，让年仅26岁的孙丞潇相当震撼，也让他忍不住重新思考人生与健康的重要性。他特地在视频中呼吁大众，千万不要觉得自己还年轻就掉以轻心，平常若出现长期的肠胃不适或其他身体警讯，务必提高警觉并及时就医检查，才能避免错失黄金治疗时机。
 
@@ -2794,23 +2810,23 @@ Briel Adams-Wheatley于25日在IG分享老公Adam Adams-Wheatley送上的圣诞�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_sun_yi_wu_yize_01.jpg.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_sun_yi_wu_yize_01.jpg.jpg%3Fitok%3DmZvKTQx1&q=75"></div>
 
 （综合讯）33岁中国女星孙怡日前 被传热恋小10岁的桌球世界冠军吴宜泽 ，没想到，男方随后就遭爆劈腿、有正宫女友，也导致孙怡卷入小三疑云。对此，孙怡昨天（30日）发声澄清“当小三不是事实”，更公开与吴宜泽的对话截图自清，而吴宜泽也在不久后发文回应，表示会认真面对。
 
 孙怡在帖文中坦言，她在这几天看了每一条关于自己感情的讨论，决定亲自说清楚，“网传聊天纪录内容并不完整，不是全部真相。请允许我把话说全，当小三，不是事实，我不认。”她承认曾对吴宜泽有好感并聊过天，但从一开始就反覆确认对方是否单身，对方每次都回答得很干脆“是单身”。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_sun_yi_wu_yize_03.jpg.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_sun_yi_wu_yize_03.jpg.jpg%3Fitok%3DAPBQCeUG&q=75"></div>
 
 孙怡也晒出7月9日的对话截图佐证，当时她问吴宜泽：“你有女朋友吗？”男方回“没有啊”、“妳不是问了”，她才放心表示：“那就行，别到时候抓小三抓到我了。”并表示自己继续与对方相处，“所以‘我知道他有女朋友还和他联系’，完全不是事实！另外，我和他已经好几个月没有任何联系了。”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_sun_yi_wu_yize_02.jpg.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_sun_yi_wu_yize_02.jpg.jpeg%3Fitok%3DwTHbMO2Y&q=75"></div>
 
 对于另一名女子的指控，孙怡表示自己也替对方感到难过，“她的生气、委屈和后来的爆发，都是因为她也是被瞒着的人。换作谁，都会很难过。”孙怡直言，自己和对方听到的说辞大概都是同一套，“真要说错，错在有人把我们几个女生都当成了傻子。”
 
 另一方面，吴宜泽也在稍早透过社媒发声，恳请外界以完整事实为依据理性看待，“不要仅凭片段化以及不实信息作出判断。”他也呼吁网友停止对他人进行猜测、攻击或打扰，强调“她们的个人隐私和正常生活都应该得到尊重。”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_sun_yi_wu_yize_04.jpg.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_sun_yi_wu_yize_04.jpg.jpg%3Fitok%3DRHOaiFqv&q=75"></div>
 
 吴宜泽表示，这段时间的讨论让他意识到，身为职业运动员，个人言行同样需要承担相应责任，承诺会认真面对这次事件，但并未对于感情状态和其中的争议做出详细解释。
 
@@ -2836,7 +2852,7 @@ Briel Adams-Wheatley于25日在IG分享老公Adam Adams-Wheatley送上的圣诞�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_music_joey-wee-original-song-to-feature-at-jiangsu-spring-festival-gala-and-hong_kong-show-on-feb-8.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_music_joey-wee-original-song-to-feature-at-jiangsu-spring-festival-gala-and-hong_kong-show-on-feb-8.jpeg%3Fitok%3Dy3HX-9PT&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
 
 本地歌手黄绣惠迎来演艺事业新喜讯！她昨天（30日）在社媒上难掩兴奋地宣布：“我要上春晚啦！”
 
@@ -2868,13 +2884,13 @@ Briel Adams-Wheatley于25日在IG分享老公Adam Adams-Wheatley送上的圣诞�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_tantara_01.jpg.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_tantara_01.jpg.jpg%3Fitok%3DjkC6rMst&q=75"></div>
 
 （综合讯）由宋慧乔和孔刘主演的Netflix年度大戏《梦响年代》（Tantara）爆出历史考据争议，该剧斥资约800亿韩元（约7千824万8616新元）打造，为重现1960至1980年代韩国娱乐圈风貌，剧组不惜搭建约3000坪大型场景，光是街道招牌就制作作超过400个，没想到近日却被网友抓包，第2集教室场景中出现的太极旗竟然画错，中央红蓝太极图案和四周乾坤坎离的排列位置都与正确版本不符，相关画面曝光后迅速引发讨论。
 
 争议从28日起在韩国网络社群及社媒平台延烧，有网友指出，《梦》第2集开头的教室场景中，黑板上方悬挂的韩国国旗出现明显错误，画面约持续10秒。仔细查看可以发现，中央红色与蓝色太极图案的弧线方向与正确样式相反，四个角落的乾、坤、坎、离四卦位置也排列错误，并非单纯因画面左右翻转造成。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_tantara_02.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_tantara_02.jpeg%3Fitok%3DT_p4Wgnu&q=75"></div>
 
 根据韩国现行太极旗规范，从正面观看，左上方应为乾卦、右上方为坎卦，左下方为离卦、右下方则为坤卦。事实上，韩国早在1949年10月15日便透过政府公告确立国旗制作规范，而《梦》故事背景设定在1960至1980年代，当时早已采用与现今相同的太极旗形式，因此也难以用时代背景不同来解释。
 
@@ -2952,7 +2968,7 @@ Briel Adams-Wheatley于25日在IG分享老公Adam Adams-Wheatley送上的圣诞�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/28/20261229_ent_music_local-chinese-new-year-song-celebrates-the-spirit-of-homecoming_01.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261229_ent_music_local-chinese-new-year-song-celebrates-the-spirit-of-homecoming_01.png%3Fitok%3DaOdw05Ki&q=75"></div>
 
 左起：钟添飞、张惜雯以及郑利杰。（图：歌手提供）
 
@@ -2960,7 +2976,7 @@ Briel Adams-Wheatley于25日在IG分享老公Adam Adams-Wheatley送上的圣诞�
 
 这首作品从词曲创作、编曲、录音、混音到MV导演、掌镜与后期剪辑，全由郑利杰一手包办。拍摄期间，他没有聘请助理，独自背着沉重器材奔走现场，身兼导演与摄影，将独立音乐人的热忱发挥得淋漓尽致。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/28/20261229_ent_music_local-chinese-new-year-song-celebrates-the-spirit-of-homecoming_02.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261229_ent_music_local-chinese-new-year-song-celebrates-the-spirit-of-homecoming_02.png%3Fitok%3Dd3wFC7Jd&q=75"></div>
 
 《回家过年》由郑利杰一脚踢完成。（图：歌手提供）
 
@@ -2974,7 +2990,7 @@ Briel Adams-Wheatley于25日在IG分享老公Adam Adams-Wheatley送上的圣诞�
 
 面对马来西亚贺岁歌在年轻化与表现力上的强势竞争，郑利杰认为本地环境确有挑战。但他不设太远大的目标，只盼歌曲能跳脱“恭喜发财”的框架：“希望每个人每年要回家时，都会想起这首歌，唱一唱。”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/28/20261229_ent_music_local-chinese-new-year-song-celebrates-the-spirit-of-homecoming_03.png?w=800&ssl=1&quality=70"></div><p align="center"><em>（图：歌手提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261229_ent_music_local-chinese-new-year-song-celebrates-the-spirit-of-homecoming_03.png%3Fitok%3DrzdKGNYU&q=75"></div><p align="center"><em>（图：歌手提供）</em></p>
 
 对钟添飞而言，这也是他首度参与原创贺岁歌的正式录制。相比起走红或赚钱，如今回归音乐的他更看重合作时的自在与默契：“这次不是为了赚大钱，也不是为了红，最主要是大家一起玩音乐，录完音开开心心的。”
 
@@ -3002,7 +3018,7 @@ Briel Adams-Wheatley于25日在IG分享老公Adam Adams-Wheatley送上的圣诞�
 
 Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心碎与禁忌迷恋的神秘故事即将揭开序幕！由秀智、金宣虎主演的血色唯美韩剧“Portraits of Delusion”，邀请观众踏入一个眼见未必为凭的诡谲世界。剧情讲述受到当局追捕的画家尹以浩，为了逃离京城的重重危机，躲进南门宾馆，并受托替宾馆隐居的主人绘制肖像。这间地处偏僻、与世隔绝的宾馆，长年笼罩在离奇死亡、骇人警告与难以言喻的诡异传闻之中。然而，当以浩初次见到宾馆主人美丽而神秘的孙女时，逃亡的念头便顿时被抛诸脑后。这名年轻画家深深为她的魅力所迷惑，同时试图揭开她过往的身世谜团，全然不知道自己将卷入一场关于吸血鬼的古老战争。1月4日，星期一，Disney+上线。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261231_ent_tvhighlights_01_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：Disney+）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_tvhighlights_01_0.jpg%3Fitok%3Dnk2K5Yw2&q=75"></div><p align="center"><em>（图：Disney+）</em></p>
 
 寒冬将至，长夜渐深，一段交织着谜团、心碎与禁忌迷恋的神秘故事即将揭开序幕！由秀智、金宣虎主演的血色唯美韩剧“Portraits of Delusion”，邀请观众踏入一个眼见未必为凭的诡谲世界。
 
@@ -3012,7 +3028,7 @@ Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心�
 
 这名年轻画家深深为她的魅力所迷惑，同时试图揭开她过往的身世谜团，全然不知道自己将卷入一场关于吸血鬼的古老战争。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261231_ent_tvhighlights_02.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_tvhighlights_02.jpg%3Fitok%3DC-7E-Bwc&q=75"></div>
 
 8频道新剧《早知道》由田铭耀、蔡琦慧、郭亮、胡煜诗、黃振隆、谢俊峰及卓芳娴主演。
 
@@ -3022,7 +3038,7 @@ Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心�
 
 1月5日起，星期二， mewatch 上线。1月7日起，每逢星期一至五，9pm，8频道播出。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261231_ent_tvhighlights_03.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：星期二特写）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_tvhighlights_03.jpg%3Fitok%3Dw4SkqyFX&q=75"></div><p align="center"><em>（图：星期二特写）</em></p>
 
 岛是一个很有意思的字。一只鸟停在一座山上，飞越海洋时，它需要一个落脚的地方。停下来，歇一歇，再继续出发。人与岛的关系，或许也是如此。
 
@@ -3032,7 +3048,7 @@ Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心�
 
 1月5日起，每逢星期二，8.30pm，8频道和 mewatch 上线。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261231_ent_tvhighlights_04.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：Netflix）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_tvhighlights_04.jpg%3Fitok%3Ds-JJ1xZZ&q=75"></div><p align="center"><em>（图：Netflix）</em></p>
 
 韩国料理竞赛节目“Culinary Class Wars”第3季将首度不再由主厨个人单打独斗，而是改由餐厅作为参赛单位，展开“餐厅对决餐厅”的全新竞赛。由4位目前任职于同一家餐厅的主厨组队，将以餐厅之名出战，让过去展现个人实力的舞台，升级为团队共同捍卫荣誉、奋力求胜的生存之战。
 
@@ -3058,7 +3074,7 @@ Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/29/20261229_ent_singaporetv_01.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>（摄影：林家豪）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3DB9wr63MJ&q=75"></div><p align="center"><em>（摄影：林家豪）</em></p>
 
 新加坡华族文化中心与新传媒携手打造的“闪耀四方：新加坡电视剧特展”开放至2027年1月26日，让观众重温新加坡电视剧的黄金年代。若能选一部本地经典剧翻拍，阿姐郑惠玉、向云、陈丽贞及黄炯耀各自的首选是哪部剧？
 
@@ -3068,7 +3084,7 @@ Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心�
 
 若有机会参与经典剧翻拍，郑惠玉认为《三》围绕3名女孩各自的发展，似乎没有适合自己的角色。相较之下，她倒是有兴趣在《双天至尊》中客串，饰演挑战主角赌艺的高手。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/29/20261229_ent_singaporetv_02.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_02.jpeg%3Fitok%3DyaACI-ya&q=75"></div>
 
 向云则希望1987年播出的《戏班》能再度搬上荧幕。当年一人分饰母女两角的她，至今仍对这部作品念念不忘。
 
@@ -3078,7 +3094,7 @@ Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心�
 
 “我一定要演戏班里的一员，不管演什么角色都可以。因为这部剧讲述一个戏班的兴衰，还有花旦、小生之间的感情和爱恨纠葛。其实这真的是一部很好很好的电视剧。”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/29/20261229_ent_singaporetv_03.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_03.jpeg%3Fitok%3DciJQhuqu&q=75"></div>
 
 陈丽贞同样对《双》情有独钟，当年未能参与演出，至今仍留有遗憾。
 
@@ -3086,7 +3102,7 @@ Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心�
 
 至于心仪的角色，陈丽贞毫不犹豫地说：“我就是要演赌后！”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/29/20261229_ent_singaporetv_04.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_04.jpeg%3Fitok%3Dgjt84DrJ&q=75"></div>
 
 黄炯耀不假思索地表示，自己最想翻拍的经典剧是《雾锁南洋》。
 
@@ -3206,7 +3222,7 @@ Molly Tea自2026年3月登陆新加坡后反应热烈，Orchard Central首店开
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_molly-tea-woods-square-render.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>新店示意图（图：Molly Tea）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_molly-tea-woods-square-render.jpg%3Fitok%3Di5fd1UpS&q=75"></div><p align="center"><em>新店示意图（图：Molly Tea）</em></p>
 
 住在北部的奶茶控有口福了！中国人气茶饮品牌Molly Tea将于2027年1月6日进驻兀兰Woods Square，开设本地第4家分店，也是品牌首家位于北部的门店。
 
@@ -3214,13 +3230,13 @@ Molly Tea自2026年3月登陆新加坡后反应热烈，Orchard Central首店开
 
 Molly Tea自2026年3月登陆新加坡，掀起一股花香奶茶热潮。Orchard Central首店开幕周末就卖出超过1万8000杯茶饮，创下品牌全球门店纪录，开幕首周排队时间更一度长达5小时。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_molly-tea-premium-jasmine-milk-tea.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>招牌茉莉奶茶（图：Molly Tea）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_molly-tea-premium-jasmine-milk-tea.jpg%3Fitok%3DzQTrA_rY&q=75"></div><p align="center"><em>招牌茉莉奶茶（图：Molly Tea）</em></p>
 
 到Molly Tea不知道喝什么？推荐从品牌全球销量冠军——招牌茉莉奶茶（Premium Jasmine Milk Tea，$5.20）入手。选用广西新鲜双瓣茉莉花，经过7道窨制工序，让高山茶吸收花香，再融入牛奶，主打清新淡雅的花香与奶香。
 
 喜欢果香的，可尝试融合葡萄风味与绵密奶盖的茉莉葡萄奶茶（Premium Jasmine Grape Milk Tea，$6.50）；偏爱浓郁口感的，则可选择缀有茉莉奶油和碧根果碎的雪顶茉莉（Snowy Jasmine，$6.50），或结合椰子水与开心果芝士奶盖的开心果茉莉椰子茶（Pistachio Jasmine Coconut ，$6.20）。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_molly-tea-drinks.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_molly-tea-drinks.jpg%3Fitok%3D5K5m9UzQ&q=75"></div>
 
 茉莉葡萄奶茶（左起）、雪顶茉莉、开心果茉莉椰子茶（图：Molly Tea）
 
@@ -3230,7 +3246,7 @@ Molly Tea自2026年3月登陆新加坡，掀起一股花香奶茶热潮。Orchar
 
 想把可爱的粉色周边带回家？1月6日至8日，每天首100名到店消费的顾客可获赠粉色波点随行杯，第101至200名顾客则可获得新加坡限定冰箱贴。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_molly-tea-merchandise.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：Molly Tea）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_molly-tea-merchandise.jpg%3Fitok%3Dw7w33Kmq&q=75"></div><p align="center"><em>（图：Molly Tea）</em></p>
 
 • 1月4日及5日： 试营业期间，6款招牌茶饮享12%折扣。
 
@@ -3755,63 +3771,3 @@ RTS每天从6am运行至12am，往返武吉查卡站和兀兰北站，车程约5
 艾薇也大赞邱锋泽是个十分支持旗下艺人的老板，不仅给予艺人支持，也愿意认真聆听大家的想法和需求。
 
 標籤：艾薇、Ivy Lee
-
-
----
-### 13岁踏入Cosplay世界！Akairi从害怕被嘲笑到勇敢做自己
-
-*2026-12-09 12:15｜陈秋如*
-
-摘要：本地cosplayer Akairi拥有超过15年经验，这次以亲手制作的初音未来造型受访。她因喜爱角色背后的音乐与创作文化，持续投入cosplay。
-
-Akairi 13岁开始接触cosplay，初期曾担心被路人嘲笑、偷拍，家人也有顾虑；但随着经验累积，她逐渐建立自信，也获得家人理解与支持。
-
-Akairi曾向民众俱乐部的阿姨学习缝纫，挑战自制服装与道具，并乐在其中。她也指出网购普及后，更多人更容易入门cosplay。
-
-Akairi鼓励想尝试的人“Just do it”，可先从喜欢的角色和基础装扮开始，重点是勇敢跨出第一步，享受兴趣带来的快乐。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_01.jpg%3Fitok%3DsDsk4NF0&q=75"></div>
-
-Cosplay – 角色扮演，是动漫或游戏迷将对角色的热爱化为现实的一种方式。他们的出现总引来好奇的眼光：试想在平日沉闷的环境中，突然出现一位跨次元、从2D世界走入3D世界的角色，是不是相当惊喜呢？而在这兴趣背后，是一群默默为爱发电的人。即将于本周亮相Game On, Dreamers!（G.O.D）的本地cosplayer Akairi向vibes分享，自己如何从cosplay找到自信。
-
-顶着一头重约1.2kg的绿色双马尾假发，穿上亲手缝制的兔子服装，拥有超过15年cosplay经验的Akairi，为这次访问化身为自己最喜欢的角色初音未来（Hatsune Miku）。
-
-初音未来是Crypton以Yamaha的VOCALOID语音合成引擎为基础，所开发的虚拟歌手。她能代替真人歌手演唱，协助音乐人在创作时将自行编写的旋律和歌词转化为歌声。苍绿色的双马尾是她最具辨识度的标志。
-
-Akairi喜欢初音未来，不仅因为她的音乐，更因为世界各地有无数音乐人和画家为她创作歌曲、画作及服装。这份来自不同创作者的热爱深深打动了Akairi。
-
-Akairi从13岁开始接触日本动漫，她在好友的介绍和陪伴下踏入cosplay的世界，第一次扮演的是日本动漫《家庭教师 HITMAN REBORN!》中的一名男性角色。为了还原角色复杂的棕色发型，她用上了大量定型喷雾和发胶。虽然觉得过程十分有趣，但第一次装扮成动漫角色出门时，她的心情却难免忐忑。
-
-Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网，引来他人的议论。另外，家人起初对她的兴趣也有所顾虑，认为年纪尚轻的她应该将更多心思放在学业上。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_02.jpg%3Fitok%3DPFdNtvWm&q=75"></div>
-
-不过随着cosplay经验的累积，她逐渐学会不过于在意别人的看法，“我又没有做什么错事或者违法的事情……如果他们想讲，就让他们讲吧”。家人的态度也随着时间推移逐渐改变。她透露之前飞往沙特阿拉伯参加比赛，自己为了准备比赛道具把家里弄得乱七八糟，但家人也愿意包容，以自己的方式默默支持她追求兴趣。
-
-对Akairi而言，cosplay不仅是穿上喜欢的角色服装，更是一个发挥创意、挑战自己的过程。她回忆起到民众俱乐部向年长的阿姨们学习缝纫的过程，原本教她制作裙子、裤子和普通衬衫的阿姨们，在看到她想制作的动漫角色服装时，也不禁对那些特别的设计感到新奇。
-
-她曾亲手制作一件缀满大型花朵的蓬蓬裙，其中约一半的花朵都是她用纸张或布料制作的。由于裙子的底部采用铁丝搭建结构，加上服装造型特别，她甚至需要两个人协助才能穿上。尽管制作过程充满挑战，她却乐在其中。
-
-拥有超过15年cosplay经验的Akairi，也见证了这个兴趣圈子的变化。她指出以前电商仍未普及，许多cosplayer需要自己制作服装，或请裁缝代劳，再自行修改钮扣、领子等细节。但如今无论是假发、服装还是道具，都能轻易在网上买到，让更多有兴趣的人能够踏入这个世界。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_03.jpg%3Fitok%3DwDIZb7Ze&q=65"></div>
-
-在动漫展上，她经常看到其他cosplayer用心装扮自己喜欢的角色，并与志同道合的人交流，分享对动漫、游戏和角色的喜爱。对于越来越多人加入这个行列，她乐见其成。
-
-对于那些想尝试Cosplay，却因为害羞或缺乏自信而迟迟不敢行动的人，Akairi给出的建议很简单：Just do it。
-
-她认为最重要的是勇敢踏出第一步，接下来的事情便会慢慢变得自然。初学者不必一开始就挑战复杂的服装制作，可以先选一个自己喜欢的角色，购买假发和服装，再逐步尝试。当真正穿上喜欢的角色服装时，或许就能体会到其中的乐趣。
-
-从担心被人嘲笑，到如今能够穿着亲手制作的服装出国参赛，Akairi在这些年为cosplay种下一颗颗名为“热爱”的种子，已绽放成绚丽的花朵，让她收获了勇敢做自己的底气。
-
-或许兴趣本该如此：不为迎合他人的眼光，只为忠于自己内心。
-
-日期： 12月11日至13日（Fri-Sun） 时间： 10am – 10pm 地点： 滨海湾金沙会展中心B2 Hall D, E, F 票价： 日间票（10am – 5pm）$35起、夜间票（6pm – 10pm）$20起、全天票$53起、3日通行证$150 官网： www.gameondreamers.com
-
-標籤：Game On、Dreamers!、G.O.D、Akairi

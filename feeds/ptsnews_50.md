@@ -1,3 +1,41 @@
+### 兒少成長津貼1/4開放登記 申請流程、撥款時間一次看
+
+*2026-12-31 16:50｜更新：2026-12-31 16:50｜洪詩宸*
+
+行政院宣布「0到18歲兒童及少年成長津貼」實施細節，預計從明（2027）年1月開始針對實施對象，每人每月發放5000元補助，1月4日開放登記。民眾該怎麼申請？何時可領到錢？
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306613%2Fconversions%2F51zlkGiq23Sz8YBLlESDaUXuA874wUiY2W1OgLnU-cover_lg.webp&q=75"></div><p align="center"><em>行政院說明「0到18歲兒童及少年成長津貼」細節。（圖／資料照）</em></p>
+
+行政院自2027年（民國116年）起正式實施「0至18歲兒少成長津貼」，符合資格的兒童及少年，每人每月可獲得5000元補助，從出生起一路領取至成年，累計本金至少可達108萬元。
+
+行政院發言人李慧芝表示，該措施昭示著台灣從「補助式育兒」轉型為「公共支持式育兒」。
+
+衛福部社家署說明，成長津貼採不排富設計，只要同時滿足具備我國國籍、在台灣設有戶籍、最近1年居住國內超過183日等3項條件的未滿18歲兒少都可以領取成長津貼。
+
+成長津貼可分為「現金成長津貼」、「專戶成長津貼」2部分申請，其中現金成長津貼需由法定代理人或實際照顧者提出申請（ 申請網址 ），應備文件包含申請人身分證正反面、最近3個月戶籍謄本、申請人或兒少的存摺封面等。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306614%2Fconversions%2F01MB5MPK4RSA4TGSZ5KQ1SRS8W-webp.webp&q=75"></div><p align="center"><em>成長津貼申請與撥款時程。（圖／社家署）</em></p>
+
+周道君表示，為了要讓系統穩定運作，將從2027年1月4日上午10時起，依申請人其中一方的身分證尾數分流受理，並從1月9日不分尾數全面開放。
+
+專戶成長津貼則必須由滿18歲的青年提出申請，應備文件為本人身分證正反面與本人存摺封面等，申請時間則是從滿18歲當月起10年內提出申請。
+
+周道君說明，成長津貼的預算都被編列在2027年的公務預算中，目前仍在立院審議中，因此中央雖然會先受理民眾登記與申請，但要等到預算通過後3個月內才會發放。
+
+周道君表示，「民眾不一定要急著在1月就申請，即使3月或者4月提出申請，我們審核通過之後，一樣會回溯到1月發放。」
+
+社家署規劃，兒少0至6歲時，會每個月給予家長5000元現金補助，紓解家長照顧壓力；6至18歲的現金補助則調整為每月2500元，餘下的2500元則會統一提撥到政府的專戶中，並統一投資運用，該專戶中的款項需等待兒少年滿18歲後，才能以個人名義提取。
+
+社家署署長周道君指出，即使不計入投資報酬，兒少若全程領滿18年，至少可獲得108萬元的津貼收入。
+
+周道君說明，成長津貼與育兒津貼、公共化托育補助、準公共化托育補助等並不衝突，因此若家中有0至6歲的兒童，未來家長每個月可領1萬至1.8萬不等的補助；若家中有2名以上子女，則會視胎次再加成。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306615%2Fconversions%2F01MB5MPK8QE241QM04BDWGZTX4-webp.webp&q=75"></div><p align="center"><em>育兒津貼福利疊加一覽。（圖／社家署）</em></p>
+
+此外，為避免該津貼會產生社會排除效應、導致家庭納稅負擔，因此成長津貼不會被計入家庭收入與家庭財產，也可免依《所得稅法》規定繳納綜合所得稅。
+
+
+---
 ### 場地難搶、音量受限，台灣街頭藝人的困境！【獨立特派員】
 
 *2026-12-31 15:31｜江文慧*
@@ -1357,21 +1395,3 @@ WWA從142個極端氣候事件中，深入調查了橫跨六大洲的24個案例
 根據該研究，2026年的聖嬰現象集中在下半年，加劇了下半年全球部分地區的乾旱和火災，但範圍並非平均分布於全球各地。
 
 不過研究也指出，人類的選擇也會決定災害後果，例如都市規劃不佳、基礎設施不足等，都會加劇了災害造成的風險，因此呼籲各國增加對關鍵基礎設施的投資。
-
-
----
-### Đài Loan vượt Nhật Bản, thành điểm đến số 1 của lao động Việt
-
-*2026-12-30 18:21｜Tố Nga*
-
-Nhằm giảm bớt gánh nặng chi phí cho người lao động Việt Nam khi ra nước ngoài làm việc, chính phủ Việt Nam đề xuất mở rộng chính sách hủy bỏ phí môi giới lao động sang Đài Loan, áp dụng cho tất cả ngành nghề, và dự kiến có hiệu lực từ tháng 3 năm 2027. Mặt khác, số lượng lao động Việt Nam sang Đài Loan tiếp tục tăng mạnh, năm nay có khả năng vượt 64.000 người, đưa Đài Loan trở thành điểm đến hấp dẫn nhất đối với lao động Việt Nam.
-
-Số lượng lao động Việt Nam sang Đài Loan tiếp tục tăng mạnh. Theo thống kê mới nhất từ phía Việt Nam, năm nay ước tính có hơn 64.000 lao động xuất cảnh sang Đài Loan làm việc, chính thức vượt qua Nhật Bản để trở thành thị trường tiếp nhận lao động lớn nhất của Việt Nam. Ngoài văn hóa sinh hoạt gần gũi và cộng đồng đồng hương đông đảo, cơ hội tăng ca làm thêm tương đối nhiều là những yếu tố chính hút người lao động. Dù vậy, tình trạng lao động mất liên lạc vẫn là vấn đề được cả phía Đài Loan và Việt Nam đặc biệt quan tâm.
-
-==Nghiên cứu viên Ngô Tĩnh Như // Hiệp hội Lao động Quốc tế Đài Loan (Bài phỏng vấn ngày 04/09/2026)== Không được tự do chuyển đổi chủ sử dụng lao động, phí môi giới quá cao. Lao động giúp việc gia đình hiện vẫn chỉ có 20.000 Đài tệ/ tháng, rồi còn phải túc trực làm việc 24/24. Tôi cảm thấy tất cả những điều này là những điều kiện lao động mà chính chúng ta cũng không muốn gánh chịu huống chi là những người lao động đang phải gánh trên vai khoản nợ lớn này,
-
-Theo thống kê tính đến cuối tháng 11, Đài Loan ghi nhận khoảng 87.000 lao động di trú mất liên lạc, trong đó người Việt Nam chiếm hơn 60%. Tháng 9 vừa qua, Chính phủ Việt Nam đã sửa đổi luật, tăng nặng chế tài đối với lao động bỏ trốn và các đơn vị môi giới trái phép. Kết hợp với chính sách giảm một nửa tiền phạt cho người tự ra trình diện của Sở Di dân Đài Loan, số lao động mất liên lạc tính đến cuối tháng 11 đã giảm trên 6.000 người so với cuối năm ngoái.
-
-Mới đây, Bộ Nội vụ Việt Nam đã đề xuất dự thảo đưa mức trần phí môi giới về 0 cho toàn bộ ngành nghề xuất khẩu lao động sang Đài Loan. Quy định này sẽ mở rộng từ ngành thuyền viên đánh bắt xa bờ hiện hành sang các ngành sản xuất, chăm sóc và nông nghiệp. Tuy nhiên, không thu phí môi giới không có nghĩa là miễn phí hoàn toàn, các doanh nghiệp cung ứng vẫn được phép thu phí dịch vụ theo khung quy định. Cụ thể, với mỗi 12 tháng hợp đồng tại thị trường Đài Loan, hộ lý và y tá tại bệnh viện, trung tâm dưỡng lão chịu mức trần tối đa 0,7 tháng lương; còn lao động chăm sóc tại gia đình và nông nghiệp là 0,4 tháng lương.
-
-Dự thảo hiện đang trong quá trình thảo luận và dự kiến có hiệu lực từ tháng 3/2027. Chính phủ Việt Nam kỳ vọng việc cắt giảm chi phí môi giới sẽ giảm bớt gánh nặng tài chính cho người lao động, đồng thời khuyến khích doanh nghiệp cung ứng hợp tác trực tiếp với chủ sử dụng nước ngoài, hạn chế phụ thuộc vào khâu trung gian. Thời gian tới, Đài Loan và Việt Nam sẽ tiếp tục thảo luận về chi phí tuyển dụng và cơ chế phối hợp thông qua các hội nghị hợp tác lao động song phương.

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-31T08:31:00+00:00</updated>
+  <updated>2026-12-31T09:48:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/ban-on-czech-beer-government-looks-to-restrict-alcohol-sales/a-80321081?maca=en-rss-en-all-1573-rdf</id>
+    <title>Ban on Czech beer? Government looks to restrict alcohol sales</title>
+    <updated>2026-12-31T09:48:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Drinking alcohol is part of everyday life in the Czech Republic. But given the thousands of annual alcohol-related deaths, the government wants to restrict nighttime alcohol sales. Not everyone in government agrees.
+</p>]]></content>
+    <link href="https://www.dw.com/en/ban-on-czech-beer-government-looks-to-restrict-alcohol-sales/a-80321081?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Drinking alcohol is part of everyday life in the Czech Republic. But given the thousands of annual alcohol-related deaths, the government wants to restrict nighttime alcohol sales. Not everyone in government agrees.</summary>
+    <category term="World"/>
+    <published>2026-12-31T09:48:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/india-news-scores-feared-dead-after-avalanche-buries-kashmir-village/live-80323748?maca=en-rss-en-all-1573-rdf</id>
+    <title>India news: Scores feared dead after avalanche buries Kashmir village</title>
+    <updated>2026-12-31T09:38:00+00:00</updated>
+    <content type="html"><![CDATA[<p>More than 60 people are feared dead after an avalanche buried a village in Kashmir's Gurez valley. Heavy snowfall has disrupted rescue operations and stranded people across the Himalayan region. DW has more.
+</p>]]></content>
+    <link href="https://www.dw.com/en/india-news-scores-feared-dead-after-avalanche-buries-kashmir-village/live-80323748?maca=en-rss-en-all-1573-rdf"/>
+    <summary>More than 60 people are feared dead after an avalanche buried a village in Kashmir's Gurez valley. Heavy snowfall has disrupted rescue operations and stranded people across the Himalayan region. DW has more.</summary>
+    <category term="News"/>
+    <published>2026-12-31T09:38:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/turkey-bus-crash-kills-more-than-20-on-new-year-s-tour-to-georgia/a-80324203?maca=en-rss-en-all-1573-rdf</id>
     <title>Turkey bus crash kills more than 20 on New Year's tour to Georgia</title>
@@ -77,17 +99,6 @@
     <published>2026-12-31T05:52:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/india-news-severe-cold-wave-disrupts-northern-india-s-new-year-plans/live-80323748?maca=en-rss-en-all-1573-rdf</id>
-    <title>India news: Severe cold wave disrupts northern India's New Year plans</title>
-    <updated>2026-12-31T05:38:00+00:00</updated>
-    <content type="html"><![CDATA[<p>A severe cold front and dense fog grip northern India, with more snow and rain forecast. Weather-related incidents have caused several casualties, many in avalanches, landslides and icy-road accidents. DW has more.
-</p>]]></content>
-    <link href="https://www.dw.com/en/india-news-severe-cold-wave-disrupts-northern-india-s-new-year-plans/live-80323748?maca=en-rss-en-all-1573-rdf"/>
-    <summary>A severe cold front and dense fog grip northern India, with more snow and rain forecast. Weather-related incidents have caused several casualties, many in avalanches, landslides and icy-road accidents. DW has more.</summary>
-    <category term="News"/>
-    <published>2026-12-31T05:38:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.dw.com/en/wallace-gromit-creator-nick-park-knighted-by-king-charles/a-80323555?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA['Wallace & Gromit' creator Nick Park knighted by King Charles]]></title>
     <updated>2026-12-31T03:40:00+00:00</updated>
@@ -128,7 +139,7 @@
 </p>]]></content>
     <link href="https://www.dw.com/en/germany-sticks-together-says-merz-in-new-year-s-address/a-80321570?maca=en-rss-en-all-1573-rdf"/>
     <summary>German Chancellor Friedrich Merz said the country should be proud of how its people help each other when facing crises. He called on everyone to work together to fight "radical forces" and xenophobia.</summary>
-    <category term="News"/>
+    <category term="Germany"/>
     <published>2026-12-30T23:00:00+00:00</published>
   </entry>
   <entry>
@@ -207,17 +218,6 @@
     <summary>Even with months of regional tensions and the economic fallout of the wider Iran war, women entrepreneurs across the Gulf have had a remarkable year. What is driving their success across the Middle East?</summary>
     <category term="World"/>
     <published>2026-12-30T16:04:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/india-s-astrologers-losing-customers-to-ai-apps/a-80321191?maca=en-rss-en-all-1573-rdf</id>
-    <title>India's astrologers losing customers to AI apps</title>
-    <updated>2026-12-30T15:14:00+00:00</updated>
-    <content type="html"><![CDATA[<p>ChatGPT and AI-powered astrology apps are challenging India's traditional astrologers. But can technology replace the human trust at the heart of a centuries-old practice?
-</p>]]></content>
-    <link href="https://www.dw.com/en/india-s-astrologers-losing-customers-to-ai-apps/a-80321191?maca=en-rss-en-all-1573-rdf"/>
-    <summary>ChatGPT and AI-powered astrology apps are challenging India's traditional astrologers. But can technology replace the human trust at the heart of a centuries-old practice?</summary>
-    <category term="World"/>
-    <published>2026-12-30T15:14:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/how-has-20-years-in-the-eu-changed-bulgaria-and-romania/a-80264754?maca=en-rss-en-all-1573-rdf</id>

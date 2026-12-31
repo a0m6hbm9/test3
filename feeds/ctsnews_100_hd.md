@@ -1,30 +1,182 @@
-### 吳克群、明道出席中國文聯惹議　文化部：已發函要求說明 - 政治
+### 台鐵百福站鋼軌凹陷暫加固　列車慢速通行.晚間搶修 - 綜合
 
-*2026-12-31 16:30｜華視新聞網*
+*2026-12-31 18:00｜華視新聞網*
 
-吳克群、明道出席中國文聯惹議 文化部：已發函要求說明
+台鐵百福站鋼軌凹陷暫加固 列車慢速通行.晚間搶修
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/eb/d0/37/8d/ebd0378dad37aa6b14ec5caba46d6ef0.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
+跨年、元旦在即，台鐵軌道卻傳出異常！基隆百福站最北端西正線的鋼軌，今(31)日早上九點多，有機車長通報凹陷疑似斷裂，台鐵緊急派員到場查看，發現鋼軌有明顯下凹，大約一到兩公分，立即通報行車控制員，七堵往返汐止西正線，一度禁止通行！台鐵針對凹陷處先暫時加固，列車以時速60公里慢速通過，會在晚間進行搶修，而交通部長陳世凱、基隆市長謝國樑也不敢大意，一前一後到場視察。
 
-台灣藝人吳克群、明道日前以「正式代表」身分出席中國文聯、中國作協全國代表大會，引發爭議。陸委會認定此舉違反《兩岸人民關係條例》，最高可處新台幣50萬元罰鍰，吳克群則稱「罰再多都願意」。而文化部今(31)日表示，已發函要求當事人用書面陳述意見，限期10天，期限過後將依事證做出處分。
+記者VS.施工人員說：「所以裂縫就在這邊嘛。」施工人員在軌道上，拿鏟子將道碴清到一旁，可以看見鋼軌明顯有凹陷痕跡，拿扳手拴緊固定，台鐵基隆百福站最北端西正線鋼軌。
 
-吳克群及明道日前赴北京出席「中國文學藝術界聯合會第十二次全國代表大會」及「中國作家協會第十一次全國代表大會」開幕式，更以「正式代表」身分與會並在場外接受採訪，稱他們「會用藝術講好兩岸故事」。
+31日上午發現鋼軌下凹約1到2公分，立即通報「行車控制員」，七堵到汐止西正線禁止通行，台鐵百福站廣播說：「10點54分原本開往基隆的區間車，今日只行駛到七堵站為止，往基隆方向的旅客請在七堵站換車。」突發狀況，造成不少班列車延誤。
 
-陸委會副主委梁文傑則表示，根據《兩岸人民關係條例》第33條，台灣地區人民、法人或團體等，不得擔任經行政院大陸委員會會商各該主管機關公告禁止的大陸地區黨政軍機關職務，或成為其成員。陸委會將蒐整相關事證進行跨部會研商，若違反相關規定則最高可處新台幣50萬元罰鍰。
+台鐵解釋，兩根鋼軌凹陷約1公分，鋼軌間有微小伸縮縫，目前先用「魚尾夾」固定，台鐵澄清鋼軌沒有斷裂，是因為近期溫差變化大，導致鋼軌「熱脹冷縮」才會凹陷，基隆火車站長徐天安說：「它其實不是斷，它是有一根稍微凹陷大概1公分左右，它兩個還是連在一起。」
 
-而文化部文化交流司副司長簡德源今日在行政院會後記者會表示，文化部已於24日發函給吳克群、明道，給予10天用書面說明、陳述意見的機會，期限過後，將依蒐集到的事證綜合判定，做最妥適的處分。
+台鐵台北工務段，緊急把凹陷處暫時加固，往來列車以時速60慢速通過，台鐵公司人員VS.交通部長陳世凱說：「大家會在這邊監看(我們會有一個同仁)，隨時會有一個同仁在這邊監看，(對，隨時會有一個人在這邊監看到今天的營業時間)。」
+
+交通部長陳世凱不敢大意，和台鐵董事長鄭光遠，一同北上查看，基隆市長謝國樑也趕到場，指示晚間搶修時務必要換軌完成，基隆市長謝國樑說：「換軌的距離大概是10幾到20公尺，(換軌)不要影響到明天(1/1)車輛的通行。」跨年元旦在即，軌道突傳異常，台鐵急忙搶修，就怕會影響返鄉出遊人潮。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Qu5XSwaeMTw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/KBaqWrHQziI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3f9uowhENhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O0saqR9NDpU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O43RQnsLU18/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610073087078.jpg"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Dq91f-c5Hnw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253116048.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612163112378.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612063108923.jpg"></div>
 
-標籤：中國、陸委會、明道、吳克群、文化部
+標籤：搶修、台鐵、軌道、列車、異常
+
+
+---
+### 倫敦年逾8萬起手機竊搶案　警掃蕩犯罪集團奏效 - 國際
+
+*2026-12-31 18:00｜華視新聞網*
+
+倫敦年逾8萬起手機竊搶案 警掃蕩犯罪集團奏效
+
+英國首都倫敦，一直被視為是手機大盜的天堂！光是2024年，平均每6分半鐘，就發生一起手機竊盜或搶劫案。警方深入追查更發現，光是一個走私集團，短短兩年間就把多達4萬支失竊手機運往中國。倫敦警方因此改變辦案策略，鎖定幕後犯罪集團展開掃蕩，今年11月的案件數也比兩年前同期大減45%。
+
+英國倫敦警方為了追捕嫌犯，竟然還得親自跳進池塘，而他們要找的東西究竟是什麼，倫敦警員說：「一二三四五六。」一口氣撈出6支手機，每一支外頭還包著鋁箔紙，企圖阻隔訊號躲避追蹤。
+
+原來這名21歲男子，為了逃避警方追捕，情急之下竟然跳進池塘，還把疑似偷來的手機全丟進水裡，倫敦警員說：「你因為涉嫌搶劫現在要被逮捕了。」
+
+英國首都倫敦，每年吸引數千萬名遊客造訪，然而這座享譽全球的觀光勝地，卻也是手機竊賊的天堂，低頭滑個手機，一不留神就可能成為歹徒目標，倫敦警員說：「發現一名搶匪，他騎著LIME共享單車。」
+
+光是2024年，倫敦就發生超過8萬起，手機竊盜和搶劫案，不過到了2026年11月，案件數已經比兩年前同期，大幅減少45%，關鍵就在於警方改變了辦案策略，倫敦警察廳指揮官Andy Featherstone說：「我們逐漸發現，這背後有一整個犯罪網絡，有人專門經手數以千計的手機，再把這些手機運出英國。」
+
+倫敦警方估計，光是當地失竊手機的地下交易，一年規模就高達5千萬英鎊，警方先前更破獲一個走私集團，短短兩年間就把多達，4萬支失竊手機運往中國，警方為此也開始把手機竊案，當成組織犯罪偵辦。
+
+除了街頭行搶的歹徒，收購贓物的中間人，還有負責走私的幕後主嫌，全都成了掃蕩對象，倫敦便衣警員說：「他們一鑽進小巷子，我們就很難繼續追捕，因為汽車根本開不進去，這時候摩托車就派上用場了。」
+
+倫敦警方展開新一波利爪行動，CNN記者也跟著攔截小組，在倫敦南部展開夜間巡邏，員警換上便服穿上跑鞋，開著沒有警用標誌的車輛，另外還有員警騎著重機隨行，就怕歹徒趁隙逃脫， CNN記者 Ivana Kottasová vs.倫敦便衣員警說：「(你覺得情況有改善嗎)，整體來說有，尤其是出動摩托車巡邏的時候，我們發現犯罪案件明顯減少。」
+
+不過追得上街頭搶匪，對於警方來說還只是第一步，更要設法斬斷背後的銷贓管道，讓歹徒就算搶得到手機，也找不到買家脫手。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Qu5XSwaeMTw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/KBaqWrHQziI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3f9uowhENhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O0saqR9NDpU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610173090923.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117960.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117959.jpg"></div>
+
+標籤：竊盜、犯罪、手機、搶劫、倫敦、掃蕩
+
+
+---
+### 張惠春壓軸.圭賢助陣！　台東跨年人潮爆棚 - 綜合
+
+*2026-12-31 18:00｜華視新聞網*
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117960.jpg"></div><p align="center"><em>張惠春壓軸.圭賢助陣！ 台東跨年人潮爆棚</em></p>
+
+台東跨年晚會今年卡司陣容十分華麗，不僅天后張惠妹的妹妹張惠春壓軸獻唱，還有韓流情歌王子圭賢，以及徐佳瑩、彭佳慧、蔡健雅等實力派歌手輪番登場。為了搶占最佳位置，有歌迷從外縣市連夜南下，甚至提早一天開著露營車卡位，就連攤商也嗅到商機，準備比往年多一倍的食材，推出重達220公斤的烤乳豬，晚會還沒開唱，現場氣氛已經相當熱鬧。
+
+舞台上賣力勁歌熱舞，全場氣氛嗨到最高點，她是阿妹的妹妹歌手張惠春，31日將登上台東跨年晚會的舞台，壓軸獻唱，還有韓流情歌王子圭賢也會登場，台東跨年晚會，今年卡司陣容相當華麗，還有知名歌手徐佳瑩、彭佳慧蔡健雅等。
+
+從上午開始，舞台前方就擠滿等待人潮，民眾說：「高雄(來的)，佔位子，最前排，彭佳慧吧。」民眾說：「昨天晚上凌晨12點出發啊，來卡位啊，看蔡健雅跟那個什麼啦，徐佳瑩，還有那個那個圭賢。」
+
+超強陣容讓粉絲期待值破表，有人撐起陽傘頂著大太陽，還有人全家出動直接在草地上搭起帳篷，甚至還有民眾提早一天搭露營車卡位，就連攤商也嗅到商機，現場架起烤乳豬，攤商說：「準備了一隻220公斤的豬，大概200個人份，配五花肉80公斤，還有杏鮑菇、魷魚、馬鈴薯啊。」攤商說：「多一倍的量啊，事前準備，要不然來不及。」
+
+直到30日還有民眾在網路上發文，想找台東跨年住的飯店，也有人哀嚎都跑遍了還是租不到機車，甚至有網友就連買站票也要前往，從歌迷提早卡位，到攤商備料搶商機，台東跨年還沒開唱，現場氣氛早已沸騰。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Qu5XSwaeMTw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/KBaqWrHQziI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3f9uowhENhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O0saqR9NDpU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117799.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116997.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612303117493.jpg"></div>
+
+標籤：人潮、晚會、跨年、張惠春、圭賢
+
+
+---
+### 逆轉！　韓男涉殺女友一審無罪　二審改判7年6月 - 社會
+
+*2026-12-31 18:00｜華視新聞網*
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117959.jpg"></div><p align="center"><em>逆轉！ 韓男涉殺女友一審無罪 二審改判7年6月</em></p>
+
+2023年4月，一名韓國籍金姓男子來到高雄旅遊，涉嫌在商旅殺害他的女友，法院在一審時因為缺乏凶器證據判決無罪，全案上訴二審後逆轉，高雄高分院，根據台大醫學院的醫學報告，認定金姓男子在「密室」內持硬物重擊女友頭部，依傷害致死罪，改判7年6個月徒刑，全案仍可上訴。
+
+2023年，大批警方進出高雄這間商旅，因為一名來旅遊的韓國籍金姓男子在這邊涉嫌殺害他的女友，一審被判無罪，31日上午，二審判決出現逆轉，高雄高分院庭長李淑惠說：「金姓被告竟然基於傷害的故意，徒手毆打被害人，並且拿堅硬的鈍物，用力毆打被害人的頭部。」
+
+金姓男子在回國前一天，衝出房門求救，當時女友倒臥浴室門口，幾乎沒有呼吸，送醫宣告不治，偵訊時男子始終否認犯案，而一審判決，負責解剖的法醫，認為死者頭部對撞傷，通常就是在身體移動的狀態下，譬如跌倒時發生。
+
+但另名法醫認為，死者腦部超過150㏄的出血量，比較像外力介入，不過由於現場缺乏兇器，依無罪推定，判金姓男子無罪，高雄高分院庭長李淑惠說：「本院判決有罪，是根據台大醫學院鑑定報告，以及被害人傷勢分布情形，現場的狀況，因此認為被告涉犯刑法第277條第2項前段。」
+
+二審判決逆轉高雄高分院，依據台大醫學院鑑定報告與法醫解剖報告等事證，排除女友自行滑倒撞擊可能，認定是金姓男子在「密室」內持硬物重擊女友頭部所致，依傷害致死罪，改判7年6個月有期徒刑，全案仍可上訴。
+
+法醫高大成說：「這個就是法醫沒有配合去現場，還有鑑識人員到底，她碰撞的地點在什麼地方，地板也可以是一個凶器，你只要用力給她敲打，這樣撞，一直撞，也是會撞到流血啊，因為一般的跌倒，會造成顱內出血機會是不大。」
+
+台大鑑定報告成了整起案件逆轉關鍵，不過犯案兇器到是什麼，又被藏在哪裡，恐怕是接下來的攻防爭點。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Qu5XSwaeMTw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/KBaqWrHQziI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3f9uowhENhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O0saqR9NDpU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117960.jpg"></div>
+
+標籤：傷害致死、判決、殺害、逆轉
+
+
+---
+### 日本迎新年！　栃木神社供奉700kg超大鏡餅祭祀 - 國際
+
+*2026-12-31 17:45｜華視新聞網*
+
+日本迎新年！ 栃木神社供奉700kg超大鏡餅祭祀
+
+2027年即將到來，日本各地也都在準備迎接新年，茨城縣常陸太田市有12名即將滿20歲的年輕人，到高約100公尺上的橋上，參加紀念的高空彈跳活動。栃(讀：ㄌㄧˋ)木縣高根澤町則是有神社供奉日本最大的鏡餅，總重超過700公斤。
+
+安住神社宮司荒井清勝說：「衝啊。」神職人員開著堆高機，載著兩塊過年祭祀用的鏡餅，最上面一層則是由人力搬運。位於日本栃木縣高根澤町的安住神社，為了表達一年來感謝，以及祈求隔年豐收，每年都會準備巨型鏡餅，三層加起來高約90公分，總重超過700公斤，堪稱是日本最大，民眾說：「非常大一個很驚人。」
+
+宇都宮市的護國神社，則是舉行蕎麥獻穀祭，參加者接連轉動石臼磨製蕎麥粉，供奉約1.5公斤的白米，換取手工的蕎麥麵，神社指出，收到的白米將會用在2月提供的惠方卷上，參拜民眾說：「抱著這一年能平安的結束真是太好了，這樣的心情去磨了(蕎麥粉)。」
+
+隨著年關將近，日本民眾也上街採買，埼玉縣埼玉市的大宮市場，商家為了出清存貨降價販售，不少民眾都來搶便宜，民眾說：「新年就是要吃螃蟹螃蟹，本來是要買來跨完年用的，但因為很便宜今天就能煮來吃了。」
+
+日本一年一度的盛事之一，紅白歌合戰的彩排也如火如荼地進行中，31日上午，包含一名台灣籍成員，王奕翔的9人組合&TEAM，在舞台上進行表演前的最終確認，工作人員也按照實際演出，調整運鏡跟燈光。
+
+高空彈跳參加者說：「出社會第3年，我會帶著社會人士的自覺，繼續努力。」喊完抱負之後直接從100公尺高的橋上往下跳，茨城縣常陸太田市，從2014年開始，每年1月都會舉行紀念年滿20歲的高空彈跳活動，12名被選為執行委員的年輕人，則是在27日提前挑戰，高空彈跳參加者說：「超級爽快的，我覺得我什麼都不怕了。」
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Qu5XSwaeMTw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/KBaqWrHQziI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3f9uowhENhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O0saqR9NDpU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117829.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610233093145.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610223092950.jpg"></div>
+
+標籤：祭祀、新年、神社、2027
 
 
 ---
@@ -44,13 +196,13 @@
 
 看準跨年夜人潮會湧入信義區，像是全家建鑫店相較平常多準備5倍貨量、動員5倍人力，也增設到14台收銀機，各大超商備足貨量人力，迎戰人潮搶攻跨年商機，也方便民眾採購補給開心迎接2027年。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Qu5XSwaeMTw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/KBaqWrHQziI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3f9uowhENhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O0saqR9NDpU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O43RQnsLU18/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Dq91f-c5Hnw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/57/70/a0/47/5770a047f96d669288eb7caca60566c5.webp"></div>
 
@@ -78,15 +230,15 @@
 
 該提案在短短8天內就達標，相關部會機關須在2個月內、明年2月22日前正式回應。對此，蔣萬安今日受訪時表示，「身為家屬的後輩，尊重長輩意見，也希望中央能以尊重歷史和家屬意見為原則，妥善處理，這部分需要家屬共同討論並形成共識」。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Qu5XSwaeMTw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/KBaqWrHQziI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3f9uowhENhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O0saqR9NDpU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O43RQnsLU18/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Dq91f-c5Hnw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fde%2F86%2F33%2Fe0%2Fde8633e0334556af7b0d72b31a8266d1.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/de/86/33/e0/de8633e0334556af7b0d72b31a8266d1.webp"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612303117371.jpg"></div>
 
@@ -112,13 +264,13 @@
 
 原本打算透過跨年晚會作為壓力測試，如今突然不封了，後續調整是否耗費更多人民納稅錢，市民都在看。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Qu5XSwaeMTw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/KBaqWrHQziI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3f9uowhENhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O0saqR9NDpU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O43RQnsLU18/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Dq91f-c5Hnw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/bb/4f/76/01/bb4f76010185cea08389b2e21fdf6ee2.webp"></div>
 
@@ -142,13 +294,13 @@
 
 對於幫助老先生的暖舉，幾個人都覺得沒什麼，只是也因為他們的善行，讓老先生能平安回家，也阻止了可能發生的意外，目擊民眾拍下影片PO網表示，這些平凡而溫暖的舉動，讓我們看見社會最美好的一面，感謝辛勤付出的清潔隊員，除了守護我們的環境，也用行動守護了彼此的安全，願我們都能成為別人生命中那一道溫暖的光，最美的風景是人，向清潔隊員致敬。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Qu5XSwaeMTw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/KBaqWrHQziI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3f9uowhENhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O0saqR9NDpU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O43RQnsLU18/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Dq91f-c5Hnw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117801.jpg"></div>
 
@@ -174,13 +326,13 @@
 
 廟方人員說：「這樣就不對啊。」法官審酌王姓會計犯案時間達8年，金額龐大，但考量坦承犯罪，並且言詞辯論終結前，已賠償展望會和代天府共15萬元最終判刑3年10月，扣除已賠款項後諭知沒收，與追徵其餘犯罪所得全案仍可上訴。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Qu5XSwaeMTw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/KBaqWrHQziI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3f9uowhENhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O0saqR9NDpU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O43RQnsLU18/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Dq91f-c5Hnw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610273094470.jpg"></div>
 
@@ -208,13 +360,13 @@
 
 高雄市警左營分局博愛四路派出所所長鄭煒派說：「警方除依規定受理，並開立報案證明外，另當場協助指導報案人，循臉書官方申訴機制，訴請下架冒名帳號。」李雅慧團隊後續也已經報警處理，而警方目前沒有接獲受害民眾報案，只是沒想連民意代表的小物也能成為詐騙誘餌，免費年曆變成詐騙陷阱，民眾可得多留一份心。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Qu5XSwaeMTw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/KBaqWrHQziI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3f9uowhENhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O0saqR9NDpU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O43RQnsLU18/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Dq91f-c5Hnw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113790.jpg"></div>
 
@@ -242,13 +394,13 @@
 
 民眾說：「昨天下午3-4點來，從台北要看HUR+。」高雄夢時代跨年晚會請來孫淑媚彭佳慧畢書盡等大咖歌手，還有女團HUR+現有陣容最後一次合體，粉絲們蓄勢待發，準備好好迎接2027。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Qu5XSwaeMTw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/KBaqWrHQziI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3f9uowhENhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O0saqR9NDpU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O43RQnsLU18/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Dq91f-c5Hnw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117829.jpg"></div>
 
@@ -274,13 +426,13 @@
 
 雲林立委補選國民黨還沒確定，民進黨則已經拍板前縣長蘇治芬再披戰袍，蘇治芬接受民進黨徵召出戰，隔天也動起來，一早7點多在臉書發文寫，「台灣民主的道路上我們都是小水滴」，號召鄉親在明年3月13日立委補選投票日拿出行動動起來，保護台灣的民主守住立法院的一席。距離立委補選剩下兩個多月，藍營人選即將敲定，綠營已經投入選戰，要拚立委席次保衛戰。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Qu5XSwaeMTw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/KBaqWrHQziI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3f9uowhENhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O0saqR9NDpU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O43RQnsLU18/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Dq91f-c5Hnw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117698.jpg&q=75"></div>
 
@@ -312,13 +464,13 @@
 
 此次事件，環保局昨晚接獲通報後，第一時間立即出動沖吸兩用車、沖溝車，水車等，並全力動員18名同仁沖洗案址道路及側溝，連夜搶復舊，於當晚23時許清理完成，恢復原有環境，以保障民眾生活環境品質及用路人安全。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Qu5XSwaeMTw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/KBaqWrHQziI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3f9uowhENhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O0saqR9NDpU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O43RQnsLU18/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Dq91f-c5Hnw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117784.jpg"></div>
 
@@ -348,13 +500,13 @@
 
 清潔員推測應該是有住戶，趁著年前大掃除誤丟現金，呼籲失主趕快去警局認領，回收撿到上萬元確實罕見，而拾金不昧也是美談一件。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Qu5XSwaeMTw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/KBaqWrHQziI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3f9uowhENhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O0saqR9NDpU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O43RQnsLU18/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Dq91f-c5Hnw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612253115886.jpg&q=75"></div>
 
@@ -384,13 +536,13 @@
 
 原本要傳達的交通管制訊息，反而成了民眾猜不透的路口謎題，高公局表示，後續將和南投縣府相關單位會勘，若確認沒有設置必要，就會由高公局負責移除，這面在路口17年的神秘標誌，也可能就此走入歷史。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Qu5XSwaeMTw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/KBaqWrHQziI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3f9uowhENhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O0saqR9NDpU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O43RQnsLU18/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Dq91f-c5Hnw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117830.jpg"></div>
 
@@ -418,13 +570,13 @@
 
 住宅處提醒，採紙本申請的民眾，請於受理期間填妥申請書及備妥相關文件，於上班時間親送至住宅處住宅服務科（台中市西屯區文心路二段588號行政1館），或以郵寄方式提出申請，申請日期以寄出時郵戳為憑。相關補貼資訊及申辦疑問，可洽諮詢服務專線04-2293-6001。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Qu5XSwaeMTw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/KBaqWrHQziI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3f9uowhENhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O0saqR9NDpU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O43RQnsLU18/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Dq91f-c5Hnw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612293116981.jpg&q=75"></div>
 
@@ -436,37 +588,75 @@
 
 
 ---
-### 緊鄰軌道.轉運站！　礁溪車站旁鷹架強風中劇烈晃動 - 綜合
+### 忘關麥自爆「賴醫師關心官司」　林宜瑾宣布請辭立委 - 政治
 
-*2026-12-31 12:20｜華視新聞網*
+*2026-12-31 17:30｜華視新聞網*
 
-緊鄰軌道.轉運站！ 礁溪車站旁鷹架強風中劇烈晃動
+忘關麥自爆「賴醫師關心官司」 林宜瑾宣布請辭立委
 
-真的好驚險！昨(30)日有民眾拍下鄰近宜蘭礁溪轉運站、礁溪車站附近，有處民宅頂樓的大型廣告看板鷹架，帆布被強風吹到快掀開，好幾根骨架的鋼條更疑似鬆脫，懸掛在半空中強烈晃動！尤其鄰近15公尺處就有鐵軌軌道，不時還有火車經過，若被風給吹落，後果不堪設想，雖說業者發現後趕緊連夜拆除，但建管處表示，若沒有妥善處理完，最高可開罰20萬。
+<div align="center"><img src="https://www.cts.com.tw/data/images/a6/8e/62/ed/a68e62ed3eecb00242bc7be362d8b4e1.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
 
-抬頭往上一看強風颳起，民宅頂樓鷹架上的帆布被吹到快掀開，連帶上頭好幾根鋼條骨架，疑似鬆脫尾端僅靠著布條連接，懸掛在半空被吹得劇烈搖擺，看似就快掉下來，危險景象就在台鐵軌道附近，全被民眾給拍下。
+民進黨立委林宜瑾因涉詐領助理費案，一審遭判刑7年、褫奪公權4年。而林宜瑾昨(30)日在立法院教文委員會休息期間，疑似忘了關麥克風，私下對話提及「我去總統府、賴醫師關心我的官司」等語，引發藍委質疑。而林宜瑾今(31)日宣布，已遞出辭呈，辭去立委職務。
 
-30日下午礁溪地區風勢強勁，店家發現情況後連夜拆除看板，今(31)日回到現場已經只剩下骨架，但還是可見聚光燈掉在半空，值得注意的是，鷹架的位置就在宜蘭縣礁溪車站附近，兩地僅隔約15公尺，就怕鋼條砸到鐵軌或通行旅客，尤其對面還是通勤人潮眾多的礁溪轉運站，路過民眾不免擔心。
+林宜瑾稍早在臉書發文表示，已遞出辭呈，辭去立委職務。林宜瑾說，擔任近30年民代，深知對選民和國家的承諾和責任何等重大。一切工作的終極目標，都是要讓選區有更好的發展，讓台灣有更順遂的未來。
 
-民眾說：「如果它一直飄的話，走在那邊，因為光有點大，還是會擔心一點，平常低頭就滑手機，對啊，抬頭會，還是會看到一下。」、「掉下來，如果風再大一點掉下來，找誰，怕，會怕。」
+「辭職的決定就跟參選的初衷一樣，盼望地方和國家建設能夠永不停歇。」林宜瑾也強調，離開立法院後會好好面對官司，並且尊重最終的判決結果。
 
-宜蘭縣建設處長邱程瑋說：「要求它的廣告物主人來做立即的處理，啊如果不處理，我們會以建築法，來做強制處理。」建管處強調，店家沒有妥善處理的話，可裁罰4萬到20萬元罰鍰，只是罰錢事小，若傷及無辜，後果難以想像。
+林宜瑾昨日在立法院教文委員會休息期間，疑似忘記關閉麥克風，私下對話遭直播播出，而她在談話內容中提到「賴醫師不敢跟我講，叫小段來跟我講，來跟我討論辭這件事」、「一開始賴醫師關心我的官司，我去總統府，啊他關心我官司」等語。
+
+這段話引發國民黨立委徐巧芯質疑，誰能在總統府內關心司法案件？這所謂的「賴醫師」可能違反刑法一七二之三條妨害司法公正罪。
+
+林宜瑾對話內容提到「小段」則是民進黨前立委段宜康，他證實，選後曾和總統賴清德見面，主動提及林宜瑾的官司，並建議林宜瑾在明年1月主動請辭，賴總統則要他直接向林宜瑾提出建議。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Qu5XSwaeMTw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/KBaqWrHQziI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3f9uowhENhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O0saqR9NDpU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O43RQnsLU18/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117780.jpg"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Dq91f-c5Hnw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612313117813.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117570.jpg"></div>
+標籤：立委、民進黨、賴清德、助理費、林宜瑾
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117782.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117784.jpg"></div>
+---
+### TaiwanPlus英語時事節目《Taiwan Talks》訪印度退役中將 - 娛樂
 
-標籤：宜蘭、轉運站、看板、鷹架、礁溪車站
+*2026-12-31 17:30｜華視新聞網*
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/ed/a1/1f/d6/eda11fd63da418ceb434fe8be2b003d2.webp"></div><p align="center"><em>TaiwanPlus英語時事節目《Taiwan Talks》訪印度退役中將</em></p>
+
+TaiwanPlus 旗艦國際時事訪談節目《 Taiwan Talks 》自 2022 年開播以來，已訪談超過 500 位政經領域專家，不僅收視屢創佳績，來賓的國際性與代表性也不斷提升。今年 9 月， 節目 獨家 請到 前 印度陸軍 炮兵署長 尚卡爾（P. R. Shankar ） 中將 ，深入解析印度自製超音速巡弋飛彈布拉莫斯（ BrahMos ）發展過程，及菲律賓、越南、印尼爭相洽購下可能形成的對中海上包圍圈。此外，現任菲律賓國防部長鐵歐多洛（ Gilberto Teodoro ）近日亦透露自己常收看《 Taiwan Talks 》，表示「節目資訊量豐富，且對議題探討得相當深入。」
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/8e/cb/d6/a5/8ecbd6a516c94176c66b8f7472c59113.webp"></div>
+
+《 Taiwan Talks 》關注印太地緣政治議題，邀請台灣及各國學者、專家和政治人物以英語對談，為國際觀眾提供深入理解台海與印太的窗口，包括前美國國防部官員胡振東、淡江大學戰略所副教授黃介正、遠景基金會執行長賴怡忠等，皆為節目常客，近期更兩度邀得曾親自參與「布拉莫斯」飛彈試射的尚卡爾中將。他表示，由於飛行速度高達近 3 馬赫，中國現有軍備均難以攔截此超音速飛彈。而包括印尼、越南、阿聯、沙烏地阿拉伯等多個潛在買主，都正與印度洽談當中；菲律賓更在接收首批飛彈後，和印度進行追加採購協商，以提升對中國軍艦的嚇阻能力。
+
+除在台錄影外，《 Taiwan Talks 》也主動出擊，自 2024 年起陸續赴日本、韓國及菲律賓實地拍攝，參與新加坡「香格里拉對話」及「馬尼拉南海對話」論壇，拓展與各國國際關係及國防安全領域人士的交流。其中，節目團隊曾兩度赴菲律賓，專訪菲國國防部發言人帕蒂亞 - 塔伯路帕（ Francel Margareth Padilla-Taborlupa ）上校、海巡署發言人塔瑞耶拉（ Jay Tarriela ）少將等現役官員，第一手訪談菲國政府如何面對中國灰色衝突手段，將印太區域的重大安全議題帶給全球觀眾。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/fc/92/a9/4d/fc92a94dc7aa3188a6034ef03e4b70cf.webp"></div>
+
+對於節目多年來持續成長，主持人郭一吟（ Yin Khvat ）深感欣慰。她表示，《 Taiwan Talks 》已逐步改變國際社會對台灣的認知，讓台灣不再只是區域安全議題的討論對象，更成為國際對話中具有公信力與影響力的參與者，甚至能進一步形塑全球對相關議題的討論。她也感性地說：「我是為了台灣而努力做這個節目。」
+
+TaiwanPlus 執行長何國華表示，《 Taiwan Talks 》是 TaiwanPlus 面向國際觀眾的重要旗艦節目。 2026 年至今，《 Taiwan Talks 》已在 YouTube 累積超過 2,400 萬次觀看，海外觀眾占比超過九成，尤其特別受到來自菲律賓、印度及美國觀眾的青睞，顯示節目已逐步建立穩定的國際觀眾群。何國華也分享：「《 Taiwan Talks 》影響力近年愈發擴大，邀請尚卡爾將軍談『布拉莫斯』飛彈的其中一集，觀看次數已突破 187 萬，創下該節目的最高紀錄。此外，主持人前年赴菲拍攝時，竟被當地路人認出。而菲國防部長最近公開向記者肯定《 Taiwan Talks 》內容豐富，皆讓團隊感到振奮，也顯示 TaiwanPlus 又在推進使命的路上更進一步。」
+
+《 Taiwan Talks 》以台灣為觀察起點，聚焦國際政治、地緣戰略、國家安全、全球經濟及科技發展等重要議題，透過深度訪談、專業分析與多元觀點交鋒，協助國際觀眾理解印太局勢，以及台灣在其中扮演的關鍵角色，讓來自台灣的觀點成為國際公共對話的一環。歡迎至 TaiwanPlus 官網 及《 Taiwan Talks 》YouTube 頻道 收看，掌握印太局勢最新動態。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Qu5XSwaeMTw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/KBaqWrHQziI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3f9uowhENhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O0saqR9NDpU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612273116371.jpg"></div>
+
+標籤：英語、時事
 
 
 ---
@@ -510,19 +700,19 @@
 
 資料涵蓋：社團、論壇與 Threads 等網友自然討論，統一超商 CITY PRIMA 精品咖啡共 4,438 筆、全家 Let’s café 單品咖啡共 1,613 筆。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Qu5XSwaeMTw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/KBaqWrHQziI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3f9uowhENhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O0saqR9NDpU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O43RQnsLU18/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Dq91f-c5Hnw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117695.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117694.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117694.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117693.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117693.jpg"></div>
 
 標籤：精品咖啡
 
@@ -546,15 +736,55 @@ Djokovic跟Musetti其實在賽前交手過11次，喬帥就贏了10次，雖然�
 
 Musetti 錯過跟家人一起歡度耶誕節沒關係，他帶回超大好禮，生涯至今最大的一筆獎金，還有一把「鍍金ㄟ」黃金球拍要送給女朋友。Djokovic雖然落敗，但也證明了自己油箱裡還有油，他除了跟沙國的球迷說「明年見」，也將到澳洲備戰新的賽季。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Qu5XSwaeMTw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/KBaqWrHQziI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3f9uowhENhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O0saqR9NDpU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O43RQnsLU18/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Dq91f-c5Hnw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 標籤：網球、Djokovic、喬科維奇、Musetti、穆塞蒂
+
+
+---
+### 北市動物園報喜　棉頭絹猴產雙胞胎寶寶 - 生活
+
+*2026-12-31 16:59｜華視新聞網*
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/7a/27/5b/e5/7a275be53e09770e8afad157c7ad9a62.webp"></div><p align="center"><em>圖 / 台北市立動物園</em></p>
+
+台北市立動物園穿山甲館在2026年聖誕節一早傳來喜訊，館內極度瀕危物種棉頭絹猴（Cotton-top Tamarin）家族迎來兩位新成員，保育員於12月25日早上巡視時，發現棉頭絹猴「一字眉」已經升格當媽媽，成功產下一對雙胞胎。兩隻新生的棉頭絹猴寶寶小小的四肢緊抓在媽媽背上，隨著媽媽在樹枝間移動，就像多了兩團小毛球跟著移動，隨時都可能從館內參觀的遊客身旁經過。棉頭絹猴「一字眉」是第一次當媽媽，但過去已有協助照顧弟妹的經驗，面對育幼工作展現出不錯的適應能力。動物園提醒遊客，穿山甲館是沉浸式參觀空間，棉頭絹猴親子可能隨時出現在身旁的枝頭或步道附近，請大家輕聲觀察、保持適當距離，給新手媽媽一個安心育幼的環境。 圖 / 台北市立動物園
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/79/e4/cd/e6/79e4cde6b355251cdf156402517faf72.webp"></div>
+
+動物園表示，穿山甲館（熱帶雨林室內館）在今(2026)年夏天，嘗試讓棉頭絹猴「炯煌」（公）和「一字眉」（母）混群配對，棉頭絹猴的懷孕期大約6個月，通常一胎會產下雙胞胎。
+
+動物園指出，保育員在2026年12月25日早上發現棉頭絹猴「一字眉」產下一對雙胞胎寶寶，正緊緊抓附在媽媽身上，而且還會主動移動到媽媽身體前側喝奶，初步判斷是健康的寶寶。棉頭絹猴經常以一對繁殖的成體和牠們的兒女組成家庭共同生活。家庭中的成年或亞成體後代都會協助照顧弟弟妹妹，棉頭絹猴「一字眉」過去就曾有幫忙照顧弟妹、揹負幼猴的經驗，這些家庭生活中的照護歷練，讓牠有機會提前熟悉揹負幼猴及與幼猴互動的方式。如今棉頭絹猴「一字眉」雖然是新手媽媽，已能將兩隻寶寶穩穩揹在身上，也會留意周遭環境的動靜，展現出良好的育幼適應情形。
+
+動物園說，棉頭絹猴寶寶雖然體型嬌小，但兩隻同時揹在身上，對媽媽來說仍是不小的重量。棉頭絹猴的育幼工作並非媽媽獨自承擔，爸爸也會分擔揹負及照顧寶寶的工作，因此接下來除了觀察媽媽與寶寶的互動，也有機會看到小寶寶轉移到爸爸「炯煌」身上，由爸爸接手當起育幼幫手。依據以往的經驗，棉頭絹猴寶寶約3至4週大以後，就會開始試著自己行動，隨著身體發育及活動能力增加，未來也有機會看到牠們在樹枝間探索、穿梭，慢慢學習生活所需的各種技能。
+
+動物園表示，棉頭絹猴是原產於中南美洲哥倫比亞等地的極度瀕危物種，野外族群面臨棲地破壞與非法捕捉等生存威脅。動物園透過族群管理、繁殖照護與教育推廣，持續參與瀕危物種保育工作。新生命的誕生固然令人欣喜，如何讓親子在穩定、安心的環境中成長，同樣是保育照護的重要課題。 圖 / 台北市立動物園
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/d2/f8/b7/6b/d2f8b76bf47358aecc6c8f63d0f8352a.webp"></div>
+
+動物園提醒大家，穿山甲館是沉浸式走入的參觀空間，遊客有機會近距離觀察動物在環境中的自然活動，也代表動物可能從身旁的枝條或步道附近經過。動物園特別提醒，若遇見棉頭絹猴親子，請放慢腳步、降低音量，與動物保持適當距離，不要伸手觸摸、餵食，也請避免大聲呼喊、追逐或刻意以動作吸引牠們注意，讓新手媽媽能安心照顧寶寶，一起用安靜與尊重，守護棉頭絹猴親子的新生活！
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Qu5XSwaeMTw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/KBaqWrHQziI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3f9uowhENhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O0saqR9NDpU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612313117935.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612313117934.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612313117932.jpg"></div>
+
+標籤：雙胞胎、北市動物園、棉頭絹猴
 
 
 ---
@@ -576,19 +806,19 @@ Musetti 錯過跟家人一起歡度耶誕節沒關係，他帶回超大好禮，
 
 而下週三(6日)起預估又有一波大陸冷氣團或強烈大陸冷氣團南下，各地低溫有機會降到10度以下，提醒民眾做好保暖準備。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Qu5XSwaeMTw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/KBaqWrHQziI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3f9uowhENhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O0saqR9NDpU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O43RQnsLU18/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/01/18/80/9b/0118809b851f6f9f44f1352f779e75b6.webp"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Dq91f-c5Hnw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/85/89/34/01/8589340148d3db4362077ef5fedefdef.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F01%2F18%2F80%2F9b%2F0118809b851f6f9f44f1352f779e75b6.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F85%2F89%2F34%2F01%2F8589340148d3db4362077ef5fedefdef.webp&q=1"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F83%2F25%2Fe3%2F9f%2F8325e39fce6abf6ce6541a386a74c799.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/83/25/e3/9f/8325e39fce6abf6ce6541a386a74c799.webp"></div>
 
 標籤：天氣、冷氣團、降溫、氣象
 
@@ -610,13 +840,13 @@ Musetti 錯過跟家人一起歡度耶誕節沒關係，他帶回超大好禮，
 
 2024帶耶穌2026帶聖母瑪利亞聖方濟各，來自巴西的信眾手抱聖尊，這是他們第三次參加，2017年他們曾帶著遠在巴西，300年來從未踏出國門的黑聖母來台，當時吸引大批民眾關注，這場聯誼會超過，1000家海內外宮廟共襄盛舉，這場世界神明聯誼會，不只有各國神明齊聚，更能看見不同國家的信仰特色。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Qu5XSwaeMTw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/KBaqWrHQziI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3f9uowhENhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O0saqR9NDpU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O43RQnsLU18/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Dq91f-c5Hnw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116886.jpg&q=75"></div>
 
@@ -646,19 +876,19 @@ Musetti 錯過跟家人一起歡度耶誕節沒關係，他帶回超大好禮，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Qu5XSwaeMTw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/KBaqWrHQziI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3f9uowhENhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O0saqR9NDpU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O43RQnsLU18/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Dq91f-c5Hnw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117574.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/a6/8e/62/ed/a68e62ed3eecb00242bc7be362d8b4e1.webp"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -718,19 +948,19 @@ Musetti 錯過跟家人一起歡度耶誕節沒關係，他帶回超大好禮，
 
 曾經是伸展台上的亮麗焦點，轉身投身公益現場，擔任終身志工，人生軌道進入瑜伽教室，她以不同身分，為生命各階段寫下註記。年齡不是問題，她持續學習，陳淑麗的下半場人生，依舊綻放精彩亮點。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Qu5XSwaeMTw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/KBaqWrHQziI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3f9uowhENhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O0saqR9NDpU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O43RQnsLU18/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202609/202609263082409.jpg"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Dq91f-c5Hnw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/0b/92/76/7a/0b92767a8134704bfa00a0d7bbf08908.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202609%2F202609263082409.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F0b%2F92%2F76%2F7a%2F0b92767a8134704bfa00a0d7bbf08908.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fde%2F86%2F33%2Fe0%2Fde8633e0334556af7b0d72b31a8266d1.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/de/86/33/e0/de8633e0334556af7b0d72b31a8266d1.webp"></div>
 
 標籤：藝人、明星、瑜珈、華視新聞雜誌、孫越、陳淑麗、反菸、公益
 
@@ -750,13 +980,13 @@ Musetti 錯過跟家人一起歡度耶誕節沒關係，他帶回超大好禮，
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Qu5XSwaeMTw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/KBaqWrHQziI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3f9uowhENhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O0saqR9NDpU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O43RQnsLU18/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Dq91f-c5Hnw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
@@ -788,13 +1018,13 @@ AI人工智慧蓬勃發展，然而各國資料中心一間間蓋起來，也因
 
 華爾街日報報導，他們的最新測試型號Ocean 3，已搭載GPU運算，發電量約30千瓦，他們計畫在2027年，推出新一代產品，發電量達200千瓦，並且正式商業化，面對AI浪潮來襲，如何解決能源問題，也是各國首要課題。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Qu5XSwaeMTw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/KBaqWrHQziI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3f9uowhENhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O0saqR9NDpU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O43RQnsLU18/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Dq91f-c5Hnw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117618.jpg&q=75"></div>
 
@@ -820,13 +1050,13 @@ AI人工智慧蓬勃發展，然而各國資料中心一間間蓋起來，也因
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Qu5XSwaeMTw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/KBaqWrHQziI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3f9uowhENhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O0saqR9NDpU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O43RQnsLU18/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Dq91f-c5Hnw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
 
