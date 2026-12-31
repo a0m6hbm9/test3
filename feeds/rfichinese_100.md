@@ -1,3 +1,35 @@
+### 法国税务网站因网络攻击风险暂停在线服务至1月4日
+
+*2026-12-31 14:19｜更新：2026-12-31 14:56｜娜塔莎*
+
+据法新社报道，法国税务管理门户网站 impots.gouv.fr 的在线服务因近期针对公共机构网站的网络攻击激增，于周四起采取预防性措施暂停运行，预计将持续至1月4日。
+
+发表时间： 31/12/2026 - 15:19 更改时间： 31/12/2026 - 15:56
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/db7a1c5a-c296-11f1-bbf1-c55799ef8309/w:1024/p:16x9/2026-09-10T140411Z-1315495157-RC2VFNAHQ2FY-RTRMADP-3-FRANCE-ECONOMY.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年9月9日，位于法国巴黎的法国经济与财政部大楼。</em></p>
+
+2026年9月9日，位于法国巴黎的法国经济与财政部大楼。 REUTERS - Abdul Saboor
+
+这一决定出台之际，针对企业和公共机构的网络攻击接连发生，而人工智能模型能力快速提升，也被认为进一步增强了网络攻击者的作案能力。
+
+最近几起攻击事件包括周三晚间针对法国国民议会官方网站的攻击，以及12月23日至24日夜间针对法国税务部门地籍查询服务的网络攻击。
+
+法国总理塞巴斯蒂安·勒科尔尼（Sébastien Lecornu）周三表示，法国正面临“一场规模和强度前所未有的网络攻击浪潮”，并承诺将“加快”国家信息系统的安全防护工作。
+
+法国公共财政总局（DGFiP）向法新社表示：“鉴于近几天针对公共和私营网站的网络攻击明显增加，公共财政总局出于审慎考虑，决定暂时关闭所有面向互联网开放的应用程序，包括向合作伙伴提供的相关服务，暂停措施将持续至1月4日上午。”该部门证实了法国广播电台（Radio France）此前的报道。
+
+税务部门表示，在暂停期间，公众将无法查阅税务资料及最新信息，也无法下载相关表格；个人和企业用户均无法登录各自账户，公共财政总局提供的全部在线服务也将暂停使用。
+
+税务部门同时表示，对于受此次停服影响的部分缴费事项，将实施“宽限措施”，以减少对纳税人的影响。
+
+网络安全专业网站 FrenchBreaches 此前称，在针对税务部门地籍查询系统的网络攻击中，超过3,500万个私人业主账户标识信息可能遭窃。不过，法国经济和财政部表示，相关调查仍在继续，以进一步确认数据泄露的具体范围。
+
+与此同时，法国内政部周四发表声明宣布，负责办理身份证、护照及驾驶证等业务的法国行政证件服务网站 France Titres 因发生数据泄露事件，已“临时”暂停服务。
+
+標籤：法国、网络袭击
+
+
+---
 ### 习近平称完成2026年经济社会发展目标 内需疲弱仍受关注
 
 *2026-12-31 12:01｜更新：2026-12-31 12:12｜娜塔莎*
@@ -6,7 +38,7 @@
 
 发表时间： 31/12/2026 - 13:01 更改时间： 31/12/2026 - 13:12
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5bbd1de0-0513-11f2-910d-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26358508085185.jpg&q=75"></div><p align="center"><em>2026年12月24日星期四，在北京，一名男子驾驶着三轮车，另一名男子则骑着自行车。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/5bbd1de0-0513-11f2-910d-dda51d11c6f2/w:1024/p:16x9/AP26358508085185.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日星期四，在北京，一名男子驾驶着三轮车，另一名男子则骑着自行车。</em></p>
 
 2026年12月24日星期四，在北京，一名男子驾驶着三轮车，另一名男子则骑着自行车。 © Anupam Nath, AP
 
@@ -60,7 +92,7 @@
 
 *2026-12-31 11:17｜夏榕*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 31/12/2026 - 12:17
 
@@ -204,40 +236,6 @@ People demonstrate in support of U.S. military strikes in Cuba, in Miami's Littl
 
 
 ---
-### 俄乌进入新年停火 战俘交换持续推进
-
-*2026-12-31 08:49｜娜塔莎*
-
-据美联社报道，俄罗斯与乌克兰已进入新年停火期，并准备于周四完成一轮大规模战俘交换。
-
-发表时间： 31/12/2026 - 09:49
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/011a7700-04f7-11f2-8ea7-b345180e84f4/w:1024/p:16x9/2026-12-30T155813Z-407361699-RC2EIPAO6CSD-RTRMADP-3-UKRAINE-CRISIS-PRISONERS-EXCHANGE.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月30日，在俄罗斯对乌克兰发动进攻之际，乌克兰战俘在交换后坐在一辆巴士上，地点位于乌克兰某未公开地点。</em></p>
-
-2026年12月30日，在俄罗斯对乌克兰发动进攻之际，乌克兰战俘在交换后坐在一辆巴士上，地点位于乌克兰某未公开地点。 © Valentyn Ogirenko, Reuters
-
-继上周圣诞节期间实施48小时停火后，双方于莫斯科时间午夜再次启动为期两天的停火。第三轮节日停火预计将于1月6日至8日东正教圣诞节期间实施。
-
-尽管俄罗斯和乌克兰互相指责对方违反了上周的停火协议，但在战俘交换及节日期间短暂停火方面，双方仍作出一定妥协。然而，激烈战事并未因此停止。
-
-停火生效前数小时，俄罗斯发射导弹和无人机，对乌克兰首都基辅及另外四个地区发动空袭，导致部分地区供水和供电中断。
-
-与此同时，俄罗斯库尔斯克州州长亚历山大·欣施泰因表示，乌克兰无人机周三袭击边境城市利戈夫，造成19人死亡、40人受伤。
-
-周三，俄罗斯与乌克兰各交换了350名战俘。双方计划于周四在与两国接壤的白俄罗斯继续交换相同数量的战俘，为本月初启动的一系列交换行动画上阶段性句号。此次系列交换预计将使超过3,400名战俘返回家园。
-
-白俄罗斯国家通讯社Belta报道，两架载有乌克兰战俘的飞机于周四凌晨降落在靠近边境的戈梅利。
-
-乌克兰执政党议会党团负责人达维德·阿拉哈米亚周三表示，双方还计划于1月7日前后再交换各500名战俘。
-
-此次战俘交换及节日期间停火协议，是美国持续斡旋推动和平解决冲突努力的一部分。然而，双方在结束这场即将进入第五个年头冲突的关键分歧上，迄今仍未取得突破。
-
-美国总统唐纳德·特朗普表示，他于周三与俄罗斯总统弗拉基米尔·普京通电话，并对达成和平协议表示乐观。克里姆林宫外交事务顾问尤里·乌沙科夫随后向记者表示，美国特使史蒂夫·威特科夫和贾里德·库什纳将继续开展调解工作，并计划于下月在阿联酋阿布扎比举行新一轮俄乌代表团会谈。
-
-標籤：乌克兰战争、俄罗斯、欧洲
-
-
----
 ### 英法股市2026年封关日　开盘走势不一
 
 *2026-12-31 13:02｜RFI - 法国国际广播电台*
@@ -334,6 +332,40 @@ People demonstrate in support of U.S. military strikes in Cuba, in Miami's Littl
 
 
 ---
+### 俄乌进入新年停火 战俘交换持续推进
+
+*2026-12-31 08:49｜娜塔莎*
+
+据美联社报道，俄罗斯与乌克兰已进入新年停火期，并准备于周四完成一轮大规模战俘交换。
+
+发表时间： 31/12/2026 - 09:49
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/011a7700-04f7-11f2-8ea7-b345180e84f4/w:1024/p:16x9/2026-12-30T155813Z-407361699-RC2EIPAO6CSD-RTRMADP-3-UKRAINE-CRISIS-PRISONERS-EXCHANGE.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月30日，在俄罗斯对乌克兰发动进攻之际，乌克兰战俘在交换后坐在一辆巴士上，地点位于乌克兰某未公开地点。</em></p>
+
+2026年12月30日，在俄罗斯对乌克兰发动进攻之际，乌克兰战俘在交换后坐在一辆巴士上，地点位于乌克兰某未公开地点。 © Valentyn Ogirenko, Reuters
+
+继上周圣诞节期间实施48小时停火后，双方于莫斯科时间午夜再次启动为期两天的停火。第三轮节日停火预计将于1月6日至8日东正教圣诞节期间实施。
+
+尽管俄罗斯和乌克兰互相指责对方违反了上周的停火协议，但在战俘交换及节日期间短暂停火方面，双方仍作出一定妥协。然而，激烈战事并未因此停止。
+
+停火生效前数小时，俄罗斯发射导弹和无人机，对乌克兰首都基辅及另外四个地区发动空袭，导致部分地区供水和供电中断。
+
+与此同时，俄罗斯库尔斯克州州长亚历山大·欣施泰因表示，乌克兰无人机周三袭击边境城市利戈夫，造成19人死亡、40人受伤。
+
+周三，俄罗斯与乌克兰各交换了350名战俘。双方计划于周四在与两国接壤的白俄罗斯继续交换相同数量的战俘，为本月初启动的一系列交换行动画上阶段性句号。此次系列交换预计将使超过3,400名战俘返回家园。
+
+白俄罗斯国家通讯社Belta报道，两架载有乌克兰战俘的飞机于周四凌晨降落在靠近边境的戈梅利。
+
+乌克兰执政党议会党团负责人达维德·阿拉哈米亚周三表示，双方还计划于1月7日前后再交换各500名战俘。
+
+此次战俘交换及节日期间停火协议，是美国持续斡旋推动和平解决冲突努力的一部分。然而，双方在结束这场即将进入第五个年头冲突的关键分歧上，迄今仍未取得突破。
+
+美国总统唐纳德·特朗普表示，他于周三与俄罗斯总统弗拉基米尔·普京通电话，并对达成和平协议表示乐观。克里姆林宫外交事务顾问尤里·乌沙科夫随后向记者表示，美国特使史蒂夫·威特科夫和贾里德·库什纳将继续开展调解工作，并计划于下月在阿联酋阿布扎比举行新一轮俄乌代表团会谈。
+
+標籤：乌克兰战争、俄罗斯、欧洲
+
+
+---
 ### 专家警告特朗普空袭古巴恐被北京用来合理化对台施压
 
 *2026-12-31 08:34｜更新：2026-12-31 12:00｜台北特约记者 陈筱涵*
@@ -412,13 +444,13 @@ People demonstrate in support of U.S. military strikes in Cuba, in Miami's Littl
 
 *2026-12-30 23:48｜阿曼亭*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 31/12/2026 - 00:48
 
 欢迎收听法国世界报摘要节目，今天，主要摘播该报刊出的两篇和中国有关的经济类文章。 第一篇文章事关华为在法国的一座全新的工厂正在挂牌出售。第一篇文章讲的是，2026年底，中国汽车制造商的日子很不好过。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb0f09814-0ec6-11ea-bdff-005056a9aa4d%2Fw%3A1024%2Fp%3A16x9%2Ffa_guo_shi_jie_bao_wb161923-rfi-cn-20150123_cartouche.jpg&q=75"></div><p align="center"><em>法国世界报</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b0f09814-0ec6-11ea-bdff-005056a9aa4d/w:1024/p:16x9/fa_guo_shi_jie_bao_wb161923-rfi-cn-20150123_cartouche.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>法国世界报</em></p>
 
 法国世界报 RFI
 
@@ -454,7 +486,7 @@ People demonstrate in support of U.S. military strikes in Cuba, in Miami's Littl
 
 发表时间： 30/12/2026 - 23:16
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/5fd8533c-0404-11f2-9185-c96e65c7c051/w:1024/p:16x9/AFP-20261230-E3M26GF-v1-MidRes-UkraineRussiaConflictWar.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月29日晚，由于担心俄罗斯可能发动空袭，人们在基辅的一个地铁站避难过夜。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5fd8533c-0404-11f2-9185-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261230-E3M26GF-v1-MidRes-UkraineRussiaConflictWar.jpg&q=75"></div><p align="center"><em>2026年12月29日晚，由于担心俄罗斯可能发动空袭，人们在基辅的一个地铁站避难过夜。</em></p>
 
 2026年12月29日晚，由于担心俄罗斯可能发动空袭，人们在基辅的一个地铁站避难过夜。 AFP - SERHII OKUNEV
 
@@ -482,13 +514,13 @@ People demonstrate in support of U.S. military strikes in Cuba, in Miami's Littl
 
 *2026-12-30 19:54｜更新：2026-12-30 19:55*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 30/12/2026 - 20:54
 
 纽时（The New York Times）继续深挖黄乐搭上黄仁勋后2年半交易内幕，透过数百份Megaspeed内部文件及数十次访谈，重建并充实英伟达（Nvidia）执行长黄仁勋与中国籍女商人黄乐（Alice Huang）之间关系发展的时间链条。从而揭露黄仁勋对Megaspeed提供了多少协助、如何为这家公司牵线重要的商业伙伴，以及两家公司如何变得紧密交织。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b7ecf108-dd9f-11f1-b005-f71d22e7fea9/w:1024/p:16x9/11-11-%E9%BB%84%E4%BB%81%E5%8B%8B%E8%87%AA%E8%AE%A4%E4%B8%8E%E9%BB%84%E4%B9%90%E6%9C%89%E5%A9%9A%E5%A4%96%E6%83%85-%E5%B7%A6%E5%9B%BE-%E4%BA%8C%E4%BA%BA%E8%AE%A4%E8%AF%86%E4%B9%8B2023%E5%B9%B4-%E9%BB%84%E4%B9%90-%E5%8F%B3%E5%9B%BE%E5%B7%A6%E4%BA%8C-%E4%B8%8E%E4%B8%88%E5%A4%AB%E5%BA%B7%E4%BC%9F-%E5%8F%B3%E5%9B%BE%E5%B7%A6%E4%B8%80-%E6%9B%BE%E4%BB%A5%E9%A2%86%E5%85%88%E7%A7%91%E6%8A%80%E6%8A%95%E8%B5%84%E8%80%85%E8%BA%AB%E4%BB%BD%E5%8F%82%E8%A7%82%E4%B8%AD%E6%B1%BD%E5%88%9B%E6%99%BA%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-AB-Kuai-Dong-X-%E5%92%8C%E4%B8%AD%E6%B1%BD%E5%88%9B%E6%99%BA%E6%88%AA%E5%9B%BE.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>黄仁勋自认与黄乐有婚外情(左图)，二人认识之2023年，黄乐(右图左二)与丈夫康伟(右图左一)曾以领先科技投资者身份参观中汽创智科技有限公司。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb7ecf108-dd9f-11f1-b005-f71d22e7fea9%2Fw%3A1024%2Fp%3A16x9%2F11-11-%25E9%25BB%2584%25E4%25BB%2581%25E5%258B%258B%25E8%2587%25AA%25E8%25AE%25A4%25E4%25B8%258E%25E9%25BB%2584%25E4%25B9%2590%25E6%259C%2589%25E5%25A9%259A%25E5%25A4%2596%25E6%2583%2585-%25E5%25B7%25A6%25E5%259B%25BE-%25E4%25BA%258C%25E4%25BA%25BA%25E8%25AE%25A4%25E8%25AF%2586%25E4%25B9%258B2023%25E5%25B9%25B4-%25E9%25BB%2584%25E4%25B9%2590-%25E5%258F%25B3%25E5%259B%25BE%25E5%25B7%25A6%25E4%25BA%258C-%25E4%25B8%258E%25E4%25B8%2588%25E5%25A4%25AB%25E5%25BA%25B7%25E4%25BC%259F-%25E5%258F%25B3%25E5%259B%25BE%25E5%25B7%25A6%25E4%25B8%2580-%25E6%259B%25BE%25E4%25BB%25A5%25E9%25A2%2586%25E5%2585%2588%25E7%25A7%2591%25E6%258A%2580%25E6%258A%2595%25E8%25B5%2584%25E8%2580%2585%25E8%25BA%25AB%25E4%25BB%25BD%25E5%258F%2582%25E8%25A7%2582%25E4%25B8%25AD%25E6%25B1%25BD%25E5%2588%259B%25E6%2599%25BA%25E7%25A7%2591%25E6%258A%2580%25E6%259C%2589%25E9%2599%2590%25E5%2585%25AC%25E5%258F%25B8-AB-Kuai-Dong-X-%25E5%2592%258C%25E4%25B8%25AD%25E6%25B1%25BD%25E5%2588%259B%25E6%2599%25BA%25E6%2588%25AA%25E5%259B%25BE.jpg&q=75"></div><p align="center"><em>黄仁勋自认与黄乐有婚外情(左图)，二人认识之2023年，黄乐(右图左二)与丈夫康伟(右图左一)曾以领先科技投资者身份参观中汽创智科技有限公司。</em></p>
 
 黄仁勋自认与黄乐有婚外情(左图)，二人认识之2023年，黄乐(右图左二)与丈夫康伟(右图左一)曾以领先科技投资者身份参观中汽创智科技有限公司。 © 麦燕庭提供(AB Kuai.Dong_X 和中汽创智截图)
 
@@ -576,7 +608,7 @@ People demonstrate in support of U.S. military strikes in Cuba, in Miami's Littl
 
 发表时间： 30/12/2026 - 21:17
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/74f62e94-1201-11ea-8f3b-005056a99247/w:1024/p:16x9/zmgxt.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中美</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F74f62e94-1201-11ea-8f3b-005056a99247%2Fw%3A1024%2Fp%3A16x9%2Fzmgxt.jpg&q=75"></div><p align="center"><em>中美</em></p>
 
 《纽约时报》（The New York Times）报导，涉事女律师名为刘婷婷（Tingting Liu），曾在美国知名律师事务所WilmerHale工作超过10年，主要协助企业处理在中国及海外的商业事务。知情人士透露，她曾出席美国驻北京大使馆举办的活动，并在使馆以外的地方接触美国官员，至少与一名美国外交官发展恋爱关系，目前不清楚她曾接触多少名官员。
 
@@ -620,7 +652,7 @@ WilmerHale本身亦曾与特朗普政府发生法律争议。特朗普第二个�
 
 发表时间： 30/12/2026 - 21:58
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/fa37d6d8-045d-11f2-8b31-595a5dbdf734/w:1024/p:16x9/AFP-20261230-AR-20261230155753-AP-30EAFF1A5B894FDD74-155752445-v1-HighRes-UsAtt.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Reunião de emergência do Conselho de Segurança da ONU. Nova Iorque, 29 de Dezembro de 2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ffa37d6d8-045d-11f2-8b31-595a5dbdf734%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261230-AR-20261230155753-AP-30EAFF1A5B894FDD74-155752445-v1-HighRes-UsAtt.jpg&q=75"></div><p align="center"><em>Reunião de emergência do Conselho de Segurança da ONU. Nova Iorque, 29 de Dezembro de 2026</em></p>
 
 联合国安理会就古巴受到美国攻击而举行紧急会议 2026年12月29日 The Yomiuri Shimbun via AFP - TAKANORI YAMAMOTO
 
@@ -678,7 +710,7 @@ WilmerHale本身亦曾与特朗普政府发生法律争议。特朗普第二个�
 
 发表时间： 30/12/2026 - 23:48
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/dc05cbda-0470-11f2-97f2-c96e65c7c051/w:1024/p:16x9/2026-12-30T030259Z-662537310-RC20IPARSFON-RTRMADP-3-CUBA-CRISIS-TRUMP-SECURITY.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fdc05cbda-0470-11f2-97f2-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-30T030259Z-662537310-RC20IPARSFON-RTRMADP-3-CUBA-CRISIS-TRUMP-SECURITY.jpg&q=75"></div><p align="center"><em>资料图片</em></p>
 
 资料图片 © Eric Lee / Reuters
 
@@ -708,7 +740,7 @@ WilmerHale本身亦曾与特朗普政府发生法律争议。特朗普第二个�
 
 发表时间： 30/12/2026 - 20:01
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2286102c-f997-11f1-bbdb-c96e65c7c051/w:1024/p:16x9/2026-12-16T130012Z-476455841-RC2B6OAQ9T30-RTRMADP-3-AI-HEALTH-ANXIETY.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2286102c-f997-11f1-bbdb-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-16T130012Z-476455841-RC2B6OAQ9T30-RTRMADP-3-AI-HEALTH-ANXIETY.jpg&q=75"></div><p align="center"><em>资料图片</em></p>
 
 资料图片 REUTERS - Dado Ruvic
 
@@ -725,38 +757,6 @@ WilmerHale本身亦曾与特朗普政府发生法律争议。特朗普第二个�
 近期，西班牙数字化转型部、内政部、税务局、机场运营商Aena、铁路运营商Renfe，以及银行用于处理金融交易的支付平台Redsys，均面临网络安全威胁。此外，黑客还将目标对准了制药企业Grifols、西班牙伊比利亚航空公司（Iberia）、宜家西班牙公司，以及负责运营西班牙职业足球联赛的西甲联盟（LaLiga）。
 
 標籤：科技、政治
-
-
----
-### SpaceX工程师秘密利用Anthropic人工智能模型训练Grok
-
-*2026-12-30 20:03｜更新：2026-12-30 20:26｜左依*
-
-路透社援引《纽约时报》周三的报道，称马斯克旗下太空探索技术公司（SpaceX）的工程师秘密使用人工智能公司Anthropic的模型训练聊天机器人Grok。Anthropic对此提出投诉后，SpaceX于上月切断了员工对相关模型的访问权限。马斯克周三在社交平台X上发文表示：“与Anthropic的争议很快通过合情合理的方式得到解决，我在几天内就恢复了访问权限。”他还表示，特斯拉上周已签署一项长期使用Anthropic技术的协议，并形容双方关系“非常积极”。
-
-发表时间： 30/12/2026 - 21:03 更改时间： 30/12/2026 - 21:26
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9b22ffb4-e9a6-11f1-921d-174dac1c1bf0%2Fw%3A1024%2Fp%3A16x9%2F2026-11-20T025444Z-497585379-RC22ROAP8UQ3-RTRMADP-3-AI-ANTHROPIC-AUSTRALIA.jpg&q=75"></div><p align="center"><em>资料图片</em></p>
-
-资料图片 REUTERS - Shannon Stapleton
-
-纽时的报道援引现任和前任员工的话称，这些工程师采用了一种名为“蒸馏”（distillation）的技术，即利用一个人工智能模型生成的答案来训练另一个模型。虽然这种做法在业内十分普遍，但Anthropic及大多数其他人工智能公司的服务条款均禁止此类行为。
-
-消息公布后，SpaceX股价在周三早盘交易中下跌超过3%，Anthropic股价也小幅走低。
-
-报道称，在Anthropic高层提出投诉后，SpaceX和特斯拉员工接到通知，相关访问权限“即刻停用”。此外，涉及数百名员工、利用Anthropic人工智能模型训练Grok的项目也被叫停。
-
-报道还指出，今年1月相关访问权限首次被切断后，部分SpaceX工程师转而使用个人账户，以及Blackbox AI等第三方服务，继续访问Anthropic的模型。
-
-这场争端凸显了两家竞争对手截然不同的发展处境以及彼此依赖的关系。双方既在人工智能领域展开竞争，又在供应商关系上相互依赖。
-
-Anthropic旗下Claude系列模型被广泛认为在编程等领域处于领先地位。相比之下，SpaceX旗下人工智能业务部门在用户采用率方面一直难以赶上竞争对手，公司大部分收入来自向Anthropic和谷歌等竞争对手出租数据中心算力。今年5月，Anthropic宣布达成协议，将使用SpaceX位于美国田纳西州孟菲斯的Colossus 1数据中心的全部计算能力。该设施配备超过22万颗英伟达处理器，可为Anthropic增加300兆瓦的算力容量，以满足Claude Code等工具日益增长的需求。
-
-根据Anthropic首次公开募股申报文件披露的协议，该公司可能在2029年底前向SpaceX支付高达1205亿美元，用于购买由英伟达芯片提供支持的计算能力。
-
-今年4月，在马斯克与OpenAI之间的一场诉讼审理中，当被问及为何使用OpenAI的模型训练xAI时，马斯克作证称：“使用其他人工智能来验证自己的人工智能，是一种标准做法。”
-
-標籤：科技、科技与文化
 
 
 ---
@@ -840,6 +840,38 @@ Anthropic旗下Claude系列模型被广泛认为在编程等领域处于领先�
 
 
 ---
+### SpaceX工程师秘密利用Anthropic人工智能模型训练Grok
+
+*2026-12-30 20:03｜更新：2026-12-30 20:26｜左依*
+
+路透社援引《纽约时报》周三的报道，称马斯克旗下太空探索技术公司（SpaceX）的工程师秘密使用人工智能公司Anthropic的模型训练聊天机器人Grok。Anthropic对此提出投诉后，SpaceX于上月切断了员工对相关模型的访问权限。马斯克周三在社交平台X上发文表示：“与Anthropic的争议很快通过合情合理的方式得到解决，我在几天内就恢复了访问权限。”他还表示，特斯拉上周已签署一项长期使用Anthropic技术的协议，并形容双方关系“非常积极”。
+
+发表时间： 30/12/2026 - 21:03 更改时间： 30/12/2026 - 21:26
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9b22ffb4-e9a6-11f1-921d-174dac1c1bf0%2Fw%3A1024%2Fp%3A16x9%2F2026-11-20T025444Z-497585379-RC22ROAP8UQ3-RTRMADP-3-AI-ANTHROPIC-AUSTRALIA.jpg&q=75"></div><p align="center"><em>资料图片</em></p>
+
+资料图片 REUTERS - Shannon Stapleton
+
+纽时的报道援引现任和前任员工的话称，这些工程师采用了一种名为“蒸馏”（distillation）的技术，即利用一个人工智能模型生成的答案来训练另一个模型。虽然这种做法在业内十分普遍，但Anthropic及大多数其他人工智能公司的服务条款均禁止此类行为。
+
+消息公布后，SpaceX股价在周三早盘交易中下跌超过3%，Anthropic股价也小幅走低。
+
+报道称，在Anthropic高层提出投诉后，SpaceX和特斯拉员工接到通知，相关访问权限“即刻停用”。此外，涉及数百名员工、利用Anthropic人工智能模型训练Grok的项目也被叫停。
+
+报道还指出，今年1月相关访问权限首次被切断后，部分SpaceX工程师转而使用个人账户，以及Blackbox AI等第三方服务，继续访问Anthropic的模型。
+
+这场争端凸显了两家竞争对手截然不同的发展处境以及彼此依赖的关系。双方既在人工智能领域展开竞争，又在供应商关系上相互依赖。
+
+Anthropic旗下Claude系列模型被广泛认为在编程等领域处于领先地位。相比之下，SpaceX旗下人工智能业务部门在用户采用率方面一直难以赶上竞争对手，公司大部分收入来自向Anthropic和谷歌等竞争对手出租数据中心算力。今年5月，Anthropic宣布达成协议，将使用SpaceX位于美国田纳西州孟菲斯的Colossus 1数据中心的全部计算能力。该设施配备超过22万颗英伟达处理器，可为Anthropic增加300兆瓦的算力容量，以满足Claude Code等工具日益增长的需求。
+
+根据Anthropic首次公开募股申报文件披露的协议，该公司可能在2029年底前向SpaceX支付高达1205亿美元，用于购买由英伟达芯片提供支持的计算能力。
+
+今年4月，在马斯克与OpenAI之间的一场诉讼审理中，当被问及为何使用OpenAI的模型训练xAI时，马斯克作证称：“使用其他人工智能来验证自己的人工智能，是一种标准做法。”
+
+標籤：科技、科技与文化
+
+
+---
 ### 继Meta之后，Snapchat同意支付3.5亿美元和解金并限制青少年使用时长
 
 *2026-12-30 19:04｜左依*
@@ -848,7 +880,7 @@ Anthropic旗下Claude系列模型被广泛认为在编程等领域处于领先�
 
 发表时间： 30/12/2026 - 20:04
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F118f4b76-e8df-11f1-a1db-95e072ff0a91%2Fw%3A1024%2Fp%3A16x9%2F2026-11-25T065631Z-753737872-RC2QCIAGAQ3F-RTRMADP-3-AUSTRALIA-INTERNET.jpg&q=75"></div><p align="center"><em>资料图片</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/118f4b76-e8df-11f1-a1db-95e072ff0a91/w:1024/p:16x9/2026-11-25T065631Z-753737872-RC2QCIAGAQ3F-RTRMADP-3-AUSTRALIA-INTERNET.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片</em></p>
 
 资料图片 REUTERS - Hollie Adams
 
@@ -932,7 +964,7 @@ Instagram和Facebook的日活跃用户均约为20亿，而Snapchat的日活跃�
 
 *2026-12-30 10:56｜夏榕*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 30/12/2026 - 11:56
 
@@ -988,7 +1020,7 @@ Instagram和Facebook的日活跃用户均约为20亿，而Snapchat的日活跃�
 
 发表时间： 30/12/2026 - 17:18 更改时间： 30/12/2026 - 17:20
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fafb398b8-046c-11f2-9b99-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-30T155837Z-1563977284-RC2EIPAZ6HPF-RTRMADP-3-UKRAINE-CRISIS-PRISONERS-EXCHANGE.jpg&q=75"></div><p align="center"><em>2026年12月30日，乌克兰某未公开地点，几名乌克兰战俘在交换后露出笑容。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/afb398b8-046c-11f2-9b99-c96e65c7c051/w:1024/p:16x9/2026-12-30T155837Z-1563977284-RC2EIPAZ6HPF-RTRMADP-3-UKRAINE-CRISIS-PRISONERS-EXCHANGE.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月30日，乌克兰某未公开地点，几名乌克兰战俘在交换后露出笑容。</em></p>
 
 2026年12月30日，乌克兰某未公开地点，几名乌克兰战俘在交换后露出笑容。 REUTERS - Valentyn Ogirenko
 
@@ -1104,13 +1136,13 @@ Entretien avec Shen Yuan (II)
 
 *2026-12-30 10:38｜台北特约记者 陈筱涵*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F770a47dc-50c4-11ee-a73a-005056a90284%2Fw%3A480%2Fp%3A1x1%2FKINMEN-National-Park-Map-Taiwan-1.png&q=75"></div><p align="center"><em>台湾海峡</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/770a47dc-50c4-11ee-a73a-005056a90284/w:480/p:1x1/KINMEN-National-Park-Map-Taiwan-1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>台湾海峡</em></p>
 
 发表时间： 30/12/2026 - 11:38
 
 2026这一年，中国虽未公布举行大型围台军演，但持续透过灰色地带行动对台施压。至于美国对台态度，特朗普在2026年对台湾态度以「元首交易导向、言词明显向北京靠拢」，尤其在2026年特朗普与习近平一共会晤四次。目前，美国对台军售案也呈现「新案卡关、旧案交运并行」。台湾11月九合一大选后重洗地方版图，虽然外界普遍认为对台海局势直接影响有限，但仍会间接牵动北京的政策工具与美中台三方博弈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc6411544-f219-11f0-9142-005056a90284%2Fw%3A1024%2Fp%3A16x9%2Ft%25C3%25A9l%25C3%25A9chargement-122.jpg&q=75"></div><p align="center"><em>美中台三角关系示意图</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c6411544-f219-11f0-9142-005056a90284/w:1024/p:16x9/t%C3%A9l%C3%A9chargement-122.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美中台三角关系示意图</em></p>
 
 美中台三角关系示意图 © 台媒网络图片
 
@@ -1256,7 +1288,7 @@ Elbows Up 策略切合加拿大人运动精神
 
 发表时间： 30/12/2026 - 16:37 更改时间： 30/12/2026 - 16:52
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fec0bc0ac-0466-11f2-88f7-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-11T060048Z-47752914-RC2XPNAJMJ85-RTRMADP-3-SECURITY-CHINA-RESEARCH-SPYING.jpg&q=75"></div><p align="center"><em>2026年9月24日，在美国华盛顿特区，围绕中国国家主席习近平对美国进行国事访问而举行的示威活动中，亲中共的支持者们站在一面巨大的中国国旗后，身形在旗帜前投下剪影。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ec0bc0ac-0466-11f2-88f7-c96e65c7c051/w:1024/p:16x9/2026-12-11T060048Z-47752914-RC2XPNAJMJ85-RTRMADP-3-SECURITY-CHINA-RESEARCH-SPYING.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年9月24日，在美国华盛顿特区，围绕中国国家主席习近平对美国进行国事访问而举行的示威活动中，亲中共的支持者们站在一面巨大的中国国旗后，身形在旗帜前投下剪影。</em></p>
 
 2026年9月24日，在美国华盛顿特区，围绕中国国家主席习近平对美国进行国事访问而举行的示威活动中，亲中共的支持者们站在一面巨大的中国国旗后，身形在旗帜前投下剪影。 © Nathan Howard, Reuters
 
@@ -1292,7 +1324,7 @@ Elbows Up 策略切合加拿大人运动精神
 
 发表时间： 30/12/2026 - 16:04 更改时间： 30/12/2026 - 16:04
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3e035690-0462-11f2-8114-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP21352371054218.jpg&q=75"></div><p align="center"><em>2021年12月17日星期五，在吉尔吉斯斯坦比什凯克的阿拉图广场，一名男子带着孩子们走在为圣诞节和新年庆祝活动装饰一新的圣诞树旁。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3e035690-0462-11f2-8114-c96e65c7c051/w:1024/p:16x9/AP21352371054218.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2021年12月17日星期五，在吉尔吉斯斯坦比什凯克的阿拉图广场，一名男子带着孩子们走在为圣诞节和新年庆祝活动装饰一新的圣诞树旁。</em></p>
 
 2021年12月17日星期五，在吉尔吉斯斯坦比什凯克的阿拉图广场，一名男子带着孩子们走在为圣诞节和新年庆祝活动装饰一新的圣诞树旁。 © Vladimir Voronin, AP
 
@@ -1324,7 +1356,7 @@ Elbows Up 策略切合加拿大人运动精神
 
 发表时间： 30/12/2026 - 15:00
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F470f4154-fcba-11f1-b7ec-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2Fve7AJfk-swed4kGqECcqRGoOuijEu-qfMjlQ1DI5UNQ.jpg&q=75"></div><p align="center"><em>Chine</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/470f4154-fcba-11f1-b7ec-dda51d11c6f2/w:1024/p:16x9/ve7AJfk-swed4kGqECcqRGoOuijEu-qfMjlQ1DI5UNQ.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Chine</em></p>
 
 Chine © 网络
 
@@ -1412,7 +1444,7 @@ FrenchBreaches表示，法国近期接连遭遇多起网络攻击，包括国民
 
 发表时间： 30/12/2026 - 12:52 更改时间： 30/12/2026 - 17:16
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6fa7d90c-0447-11f2-91db-59ec80bf33d0%2Fw%3A1024%2Fp%3A16x9%2FAP26355290556165.jpg&q=75"></div><p align="center"><em>2026年12月21日星期一，一名男子走过北京某家电影院内宣传电影《沙丘：第三部》的广告牌。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6fa7d90c-0447-11f2-91db-59ec80bf33d0/w:1024/p:16x9/AP26355290556165.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月21日星期一，一名男子走过北京某家电影院内宣传电影《沙丘：第三部》的广告牌。</em></p>
 
 2026年12月21日星期一，一名男子走过北京某家电影院内宣传电影《沙丘：第三部》的广告牌。 © Anupam Nath, AP
 
@@ -1446,7 +1478,7 @@ FrenchBreaches表示，法国近期接连遭遇多起网络攻击，包括国民
 
 发表时间： 30/12/2026 - 13:38
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F10fda404-0410-11f2-98fa-59ec80bf33d0%2Fw%3A1024%2Fp%3A16x9%2F2026-12-30T024037Z-2099517158-RC21IPAB7REQ-RTRMADP-3-CUBA-CRISIS-TRUMP-SECURITY.jpg&q=75"></div><p align="center"><em>2026年12月29日，美国总统唐纳德·特朗普和美国国务卿马可·卢比奥出席在佛罗里达州棕榈滩海湖庄园举行的“美洲之盾”领导人晚宴。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/10fda404-0410-11f2-98fa-59ec80bf33d0/w:1024/p:16x9/2026-12-30T024037Z-2099517158-RC21IPAB7REQ-RTRMADP-3-CUBA-CRISIS-TRUMP-SECURITY.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月29日，美国总统唐纳德·特朗普和美国国务卿马可·卢比奥出席在佛罗里达州棕榈滩海湖庄园举行的“美洲之盾”领导人晚宴。</em></p>
 
 2026年12月29日，美国总统唐纳德·特朗普和美国国务卿马可·卢比奥出席在佛罗里达州棕榈滩海湖庄园举行的“美洲之盾”领导人晚宴。 © Eric Lee / Reuters
 
@@ -1560,7 +1592,7 @@ FrenchBreaches表示，法国近期接连遭遇多起网络攻击，包括国民
 
 发表时间： 29/12/2026 - 22:34
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb7ac7d0e-1271-11ea-aeea-005056a99247%2Fw%3A1024%2Fp%3A16x9%2F960x614_no-caption.jpg&q=75"></div><p align="center"><em>中国国家主席习近平与美国总统特朗普资料图片</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b7ac7d0e-1271-11ea-aeea-005056a99247/w:1024/p:16x9/960x614_no-caption.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中国国家主席习近平与美国总统特朗普资料图片</em></p>
 
 中国国家主席习近平与美国总统特朗普资料图片 图片：法新社/AFP
 
@@ -1628,7 +1660,7 @@ Chine © 网络
 
 发表时间： 29/12/2026 - 15:21
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff33581bc-14d9-11ea-80b2-005056a99247%2Fw%3A1024%2Fp%3A16x9%2F901c4ac198d228fe0bb7007fcd8c7ab7d3204589_0.jpg&q=75"></div><p align="center"><em>资料图片 2013年4月8日，中国外交部发言人洪磊在北京举行的记者会上。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/f33581bc-14d9-11ea-80b2-005056a99247/w:1024/p:16x9/901c4ac198d228fe0bb7007fcd8c7ab7d3204589_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片 2013年4月8日，中国外交部发言人洪磊在北京举行的记者会上。</em></p>
 
 资料图片 2013年4月8日，中国外交部发言人洪磊在北京举行的记者会上。 AFP/Archivos
 
@@ -1654,13 +1686,13 @@ Chine © 网络
 
 *2026-12-29 11:43｜罗拉*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 29/12/2026 - 12:43
 
 法国各报分别报道美国发动对古巴的袭击，《费加罗报》写道美国国务卿卢比奥是华盛顿拉美政策的主要制定者，他曾梦想成为古巴总统的拉丁美洲领事。《回声报》刊登美国塔夫茨大学拉丁美洲问题专家专访，分析为什么古巴和平过渡的可能性非常小。《解放报》头版分析特朗普公布的无人机照片的真伪，指出这是具有“威力强大”且“精密”的武器吗？关于中国方面的消息，《回声报》分析美国采取人工智能的新限制措施，中国发出的威胁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F15e104d2-036d-11f2-8c85-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26362544665398.jpg&q=75"></div><p align="center"><em>美国打击古巴 特朗普期望的胜利</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/15e104d2-036d-11f2-8c85-dda51d11c6f2/w:1024/p:16x9/AP26362544665398.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国打击古巴 特朗普期望的胜利</em></p>
 
 美国打击古巴 特朗普期望的胜利 © Alex Brandon / AP
 
@@ -1748,7 +1780,7 @@ Chine © 网络
 
 发表时间： 29/12/2026 - 09:54
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb4aea594-028f-11f2-b76a-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-28T041905Z-1954565629-RC2MEPASI87V-RTRMADP-3-USA-TRUMP-TAIWAN.jpg&q=75"></div><p align="center"><em>特朗普两度公开将台湾与中国连结 《纽时》警告美近半世纪对台政策恐迎重大转变</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b4aea594-028f-11f2-b76a-b345180e84f4/w:1024/p:16x9/2026-12-28T041905Z-1954565629-RC2MEPASI87V-RTRMADP-3-USA-TRUMP-TAIWAN.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普两度公开将台湾与中国连结 《纽时》警告美近半世纪对台政策恐迎重大转变</em></p>
 
 特朗普两度公开将台湾与中国连结 《纽时》警告美近半世纪对台政策恐迎重大转变 REUTERS - Nathan Howard
 
@@ -1776,13 +1808,13 @@ Chine © 网络
 
 *2026-12-28 23:19｜更新：2026-12-28 23:19｜阿曼亭*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 29/12/2026 - 00:19
 
 法国世界报周一刊出的社论，试图解释中国为什么对《沙丘3》和姆巴佩如此敏感？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb0f09814-0ec6-11ea-bdff-005056a9aa4d%2Fw%3A1024%2Fp%3A16x9%2Ffa_guo_shi_jie_bao_wb161923-rfi-cn-20150123_cartouche.jpg&q=75"></div><p align="center"><em>法国世界报</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b0f09814-0ec6-11ea-bdff-005056a9aa4d/w:1024/p:16x9/fa_guo_shi_jie_bao_wb161923-rfi-cn-20150123_cartouche.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>法国世界报</em></p>
 
 法国世界报 RFI
 
@@ -1832,7 +1864,7 @@ Chine © 网络
 
 发表时间： 28/12/2026 - 22:35 更改时间： 28/12/2026 - 22:37
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F84d0cfa6-0306-11f2-a5b1-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-16T125005Z-504296395-RC2HNMA8SXFA-RTRMADP-3-SOUTHKOREA-CHINA-ESPIONAGE.jpg&q=75"></div><p align="center"><em>CXMT chipmaker production facility in Beijing</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/84d0cfa6-0306-11f2-a5b1-216aed18483f/w:1024/p:16x9/2026-12-16T125005Z-504296395-RC2HNMA8SXFA-RTRMADP-3-SOUTHKOREA-CHINA-ESPIONAGE.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>CXMT chipmaker production facility in Beijing</em></p>
 
 CXMT chipmaker production facility in Beijing REUTERS - Maxim Shemetov
 
@@ -1872,7 +1904,7 @@ CXMT chipmaker production facility in Beijing REUTERS - Maxim Shemetov
 
 发表时间： 28/12/2026 - 14:48 更改时间： 28/12/2026 - 14:49
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b84bc42-02c5-11f2-bcc1-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FChine-Hangzhou-la-voiture-b%25C3%25A9lier-a-fait-des-bless%25C3%25A9s-2026-12-28-144019.png&q=75"></div><p align="center"><em>12月28日法新社消息，据社交媒体上流传的视频显示，中国警方周一表示，杭州发生一起汽车冲撞人群事件，造成多人受伤，其中两人伤势严重。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1b84bc42-02c5-11f2-bcc1-dda51d11c6f2/w:1024/p:16x9/Chine-Hangzhou-la-voiture-b%C3%A9lier-a-fait-des-bless%C3%A9s-2026-12-28-144019.png?w=800&ssl=1&quality=75"></div><p align="center"><em>12月28日法新社消息，据社交媒体上流传的视频显示，中国警方周一表示，杭州发生一起汽车冲撞人群事件，造成多人受伤，其中两人伤势严重。</em></p>
 
 12月28日法新社消息，据社交媒体上流传的视频显示，中国警方周一表示，杭州发生一起汽车冲撞人群事件，造成多人受伤，其中两人伤势严重。 © X视频截图
 
@@ -1900,7 +1932,7 @@ CXMT chipmaker production facility in Beijing REUTERS - Maxim Shemetov
 
 发表时间： 27/12/2026 - 22:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F212f9488-023d-11f2-be68-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T160818Z-1008792115-RC2GAPA9EK58-RTRMADP-3-GM-CHINA-SUPPLY-CHAIN.jpg&q=75"></div><p align="center"><em>Engines assembled are pictured as they make their way through the assembly line at the General Motors (GM) manufacturing plant in Spring Hill</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/212f9488-023d-11f2-be68-93f4f5b28d02/w:1024/p:16x9/2026-12-18T160818Z-1008792115-RC2GAPA9EK58-RTRMADP-3-GM-CHINA-SUPPLY-CHAIN.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Engines assembled are pictured as they make their way through the assembly line at the General Motors (GM) manufacturing plant in Spring Hill</em></p>
 
 Engines assembled are pictured as they make their way through the assembly line at the General Motors (GM) manufacturing plant in Spring Hill REUTERS - Harrison McClary
 
@@ -1960,7 +1992,7 @@ DeepSeek也已公开针对华为昇腾芯片进行优化的部分软件源代码
 
 *2026-12-27 14:04｜林兰*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 27/12/2026 - 15:04
 
@@ -1994,13 +2026,13 @@ DeepSeek也已公开针对华为昇腾芯片进行优化的部分软件源代码
 
 *2026-12-27 09:52｜艾娃*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 27/12/2026 - 10:52
 
 《以色列：政府渴望与过去决裂》是周二出版的法国世界报的头版头条，指出加迪·艾森科特政府上任仅数日，便发布了一系列与前任内塔尼亚胡政策截然不同的声明。周一，政府批准成立一个调查2023年10月7日哈马斯袭击以色列事件及后续冲突的j委员会，而这位前总理一直拒绝这样做。新任国家安全部长亚伊尔·戈兰希望将打击被占领的西岸地区的定居者暴力作为其工作重点之一。欧洲方面对这些初步声明表示欢迎，但仍希望保持压力，并且不打算撤回制裁威胁。而一群知识分子在《世界报》发表评论文章，呼吁在巴勒斯坦举行自由选举。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5508ebc6-eab2-11f1-bd22-77d069279b82%2Fw%3A1024%2Fp%3A16x9%2F2026-11-27T064049Z-1774773498-RC2JJ6AQ6YTD-RTRMADP-3-CHINA-POLITICS.jpg&q=75"></div><p align="center"><em>资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/5508ebc6-eab2-11f1-bd22-77d069279b82/w:1024/p:16x9/2026-11-27T064049Z-1774773498-RC2JJ6AQ6YTD-RTRMADP-3-CHINA-POLITICS.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。</em></p>
 
 资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。 REUTERS - Tingshu Wang
 
@@ -2032,7 +2064,7 @@ DeepSeek也已公开针对华为昇腾芯片进行优化的部分软件源代码
 
 发表时间： 27/12/2026 - 10:08 更改时间： 27/12/2026 - 10:18
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2eea108a-01d4-11f2-9ff2-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-11T074304Z-1370663693-RC2K8OACWEQM-RTRMADP-3-CYBERSECURITY-BORDER.jpg&q=75"></div><p align="center"><em>路透社黑客网络攻击图片</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2eea108a-01d4-11f2-9ff2-216aed18483f/w:1024/p:16x9/2026-12-11T074304Z-1370663693-RC2K8OACWEQM-RTRMADP-3-CYBERSECURITY-BORDER.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>路透社黑客网络攻击图片</em></p>
 
 路透社黑客网络攻击图片 REUTERS - Dado Ruvic
 
@@ -2058,7 +2090,7 @@ DeepSeek也已公开针对华为昇腾芯片进行优化的部分软件源代码
 
 发表时间： 26/12/2026 - 13:40
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6f9eccde-0129-11f2-a250-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FHunanShaoshanPlMaoZedong-2026-12-26-133400.png&q=75"></div><p align="center"><em>X平台视频截图：湖南韶山毛泽东广场 2026年12月25日</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6f9eccde-0129-11f2-a250-93f4f5b28d02/w:1024/p:16x9/HunanShaoshanPlMaoZedong-2026-12-26-133400.png?w=800&ssl=1&quality=75"></div><p align="center"><em>X平台视频截图：湖南韶山毛泽东广场 2026年12月25日</em></p>
 
 X平台视频截图：湖南韶山毛泽东广场 2026年12月25日 © resoundnews
 
@@ -2140,13 +2172,13 @@ X平台视频截图：湖南韶山毛泽东广场 2026年12月25日 © resoundne
 
 *2026-12-26 12:12｜更新：2026-12-26 12:12｜林兰*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 26/12/2026 - 13:12
 
 因为周末原因，今天出刊的法国主要报纸只有《解放报》和《费加罗报》，其中《解放报》为2026年回望特刊，报纸盘点了35件年度国际大事件，从美伊轰炸伊朗，德黑兰封锁霍尔木兹海峡、委内瑞拉总统马杜罗被美国特种部队突袭绑架至美国受审、以及席卷数十个国家的青年抗议浪潮等影响世界地缘政治重要事件，其中涉及中国的两大事件入选，一是被称为“新雅尔塔”的美中俄元首深圳三方峰会，另一件是“AI教父”英伟达总裁黄仁勋涉疑似中国间谍门婚外情事件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F99022d5e-12c6-11ea-be40-005056bf7c53%2Fw%3A1024%2Fp%3A16x9%2F2013-12-24T101150Z_2107506737_GM1E9CO1DXY01_RTRMADP_3_CHINA_0.JPG&q=75"></div><p align="center"><em>文档照片，韶山举行毛泽东诞辰120周年纪念活动前夕，现场的人群。2013年12月24日</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/99022d5e-12c6-11ea-be40-005056bf7c53/w:1024/p:16x9/2013-12-24T101150Z_2107506737_GM1E9CO1DXY01_RTRMADP_3_CHINA_0.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>文档照片，韶山举行毛泽东诞辰120周年纪念活动前夕，现场的人群。2013年12月24日</em></p>
 
 文档照片，韶山举行毛泽东诞辰120周年纪念活动前夕，现场的人群。2013年12月24日 REUTERS/Stringer
 
@@ -2182,7 +2214,7 @@ X平台视频截图：湖南韶山毛泽东广场 2026年12月25日 © resoundne
 
 发表时间： 25/12/2026 - 22:39
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9a98b89c-00ab-11f2-8ad6-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-17T181208Z-959225504-RC237PANVP6E-RTRMADP-3-IRAN-CRISIS-HORMUZ.jpg&q=75"></div><p align="center"><em>Vessels in the Strait of Hormuz near the beach of Bandar Abbas</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9a98b89c-00ab-11f2-8ad6-b345180e84f4/w:1024/p:16x9/2026-12-17T181208Z-959225504-RC237PANVP6E-RTRMADP-3-IRAN-CRISIS-HORMUZ.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Vessels in the Strait of Hormuz near the beach of Bandar Abbas</em></p>
 
 Vessels in the Strait of Hormuz near the beach of Bandar Abbas via REUTERS - Razieh Poudat/ISNA
 
@@ -2214,7 +2246,7 @@ Vessels in the Strait of Hormuz near the beach of Bandar Abbas via REUTERS - Raz
 
 发表时间： 25/12/2026 - 22:20 更改时间： 25/12/2026 - 23:39
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6e16388c-0f43-11ea-8070-005056bfe576%2Fw%3A1024%2Fp%3A16x9%2F66c666bedab0165c912230ef111bb89d70cb9248.jpg&q=75"></div><p align="center"><em>德国国有开发银行复兴银行(KfW)</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6e16388c-0f43-11ea-8070-005056bfe576/w:1024/p:16x9/66c666bedab0165c912230ef111bb89d70cb9248.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>德国国有开发银行复兴银行(KfW)</em></p>
 
 德国国有开发银行复兴银行(KfW) AFP/Archivos
 
@@ -2274,7 +2306,7 @@ Vessels in the Strait of Hormuz near the beach of Bandar Abbas via REUTERS - Raz
 
 发表时间： 29/12/2026 - 22:41
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/8ae4460a-03d0-11f2-80de-b345180e84f4/w:1024/p:16x9/160447ckdwzbfw55b7h58d-png-thumb.png?w=800&ssl=1&quality=75"></div><p align="center"><em>France</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F8ae4460a-03d0-11f2-80de-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F160447ckdwzbfw55b7h58d-png-thumb.png&q=75"></div><p align="center"><em>France</em></p>
 
 France © REUTERS - Alice Sacco
 
@@ -3082,28 +3114,6 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 
 ---
-### 法国媒体CNews涉偏颇报道及煽动仇恨言论 遭创纪录罚款
-
-*2026-12-14 18:17｜更新：2026-12-14 18:22｜娜塔莎*
-
-法国媒体监管机构Arcom星期一对新闻频道CNews开出总额65万欧元的创纪录罚款，并罕见要求电视台在节目中宣读监管声明。法新社报道，CNews表示，将向法国最高行政法院——国务委员会提出上诉。
-
-发表时间： 14/12/2026 - 19:17 更改时间： 14/12/2026 - 19:22
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F57eef73e-f7e8-11f1-9a34-c77440bc5c4d%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T175103Z-1089459953-RC22ZOAFZPUR-RTRMADP-3-FRANCE-MEDIA.jpg&q=75"></div><p align="center"><em>2026年12月1日，在法国巴黎国民议会，记者们正在工作，麦克风上可见法国一家全国性24小时私营新闻电视频道CNEWS的标志。</em></p>
-
-2026年12月1日，在法国巴黎国民议会，记者们正在工作，麦克风上可见法国一家全国性24小时私营新闻电视频道CNEWS的标志。 © Sarah Meyssonnier, Reuters
-
-其中40万欧元罚款，涉及2025年9月至2026年5月播出的七集乌克兰战争相关节目。Arcom认为，节目邀请亲俄评论员克谢尼娅·费多罗娃发言时，没有提供充分的不同观点，违反新闻报道应保持真实、公正的义务。监管机构表示，批评乌克兰或支持俄罗斯的立场属于言论自由，但节目必须提供足够的背景和不同意见。
-
-另外25万欧元罚款，则与两段讨论加沙人口和巴勒斯坦议题的节目有关。Arcom认定，当中涉及穆斯林的言论可能煽动仇恨和歧视。此外，监管机构也要求CNews在八天内，于黄金时段节目开始时宣读一份声明，说明电视台曾播出带有种族刻板印象的言论，而且不得加以评论。
-
-法新社指出，自2017年成立以来，CNews累计已收到12次正式警告和13项罚款，总额达到148万欧元，目前仍有其他案件正在审查中。
-
-標籤：法国
-
-
----
 ### 不敌病魔 冰桶挑战共同发起人奎恩病逝 – 法国国际广播电台 - RFI
 
 *2020-11-23 07:50｜RFI - 法国国际广播电台*
@@ -3162,6 +3172,10 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 哥伦比亚一天两起攻击事件 至少13死2伤
 
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
 （法新社波哥大22日电） 有关当局今天表示，哥伦比亚不同地区发生两起屠杀事件，至少13人丧生。
 
 两场屠杀分别发生在西北部的安迪奥奎亚（Antioquia）和西南部的考卡（Cauca）。
@@ -3196,9 +3210,11 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 *2020-11-23 06:35｜RFI - 法国国际广播电台*
 
-发表时间： 23/11/2020 - 07:35
+磋商期限逼近 WTO努力催生渔业补贴禁令
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1024%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div><p align="center"><em>磋商期限逼近 WTO努力催生渔业补贴禁令</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+发表时间： 23/11/2020 - 07:35
 
 （法新社日内瓦22日电） 随着敲定协议的期限日渐接近，本身已问题丛生的世界贸易组织（WTO），现又得面临能否完成数十亿美元渔业补贴禁令的关键时刻。
 

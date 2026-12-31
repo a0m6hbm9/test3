@@ -354,6 +354,8 @@ CBC News 早于2025年7月已采訪過阿拉，此后他已推遲入學。
 
 對謝里特而言，美國周一的空襲可能會加速古巴的政局變化，或為解除美國制裁鋪平道路，后者絕對有助其重啟古巴礦場，因為美國在五月實施的擴大制裁措施，針對在古巴運營的外國公司，因此謝里特必須獲美國財政部的批準，才能重新開放莫阿礦場。
 
+周二早盤交易中，謝里特在多倫多證券交易所（TSX）上市的股票一度大漲90%。收盤時，該股上漲75%至0.35元，創下八月底以來的最高收盤價。
+
 周一，適逢多倫多證交所因休市，謝里特在美國的場外交易（OTC）股票價格幾乎翻倍。
 
 由于謝里特股價低于1美元，屬小型股票，單條新聞頭條或收購傳聞，就足以導致股價大幅波動，因為小額交易已能迅速推高或拉低股價。
@@ -3536,7 +3538,7 @@ Radio Canada International.
 
 實時航班追蹤網站Flight Aware的地圖顯示，航班似乎都繞古巴島而飛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fwestjet-air-canada.png&q=75"></div><p align="center"><em>加航及西捷的班機。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/westjet-air-canada.png?w=800&ssl=1&quality=75"></div><p align="center"><em>加航及西捷的班機。</em></p>
 
 加航、波特航空（Porter）、西捷和越洋周一均表示，由于需要繞飛古巴，往返加勒比海及拉丁美洲鄰國的航班可能會受到影響。 照片：CBC
 
@@ -3552,7 +3554,7 @@ Radio Canada International.
 
 美國往返古巴的主要航空樞紐邁阿密國際機場表示，除受空域限制影響導致其他航班延誤外，周一上午飛往古巴的航班已全部取消。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fvoyageurs-aeroport-31820.jpg&q=75"></div><p align="center"><em>美國邁阿密國際機場。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/voyageurs-aeroport-31820.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國邁阿密國際機場。</em></p>
 
 美國邁阿密國際機場周一上午飛往古巴的航班已全部取消。 照片：Getty Images / CHANDAN KHANNA
 
@@ -3564,7 +3566,7 @@ Radio Canada International.
 
 自年初委內瑞拉總統馬杜羅（Nicolás Maduro）被美國逮捕、古巴被切斷委內瑞拉石油供應并陷入燃料短缺后，加拿大航空、西捷航空和越洋航空（Air Transat）此前已無限期取消飛往古巴的航線。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcuba-frappe-etats-unis-militaires-trump-havane-92161.jpg&q=75"></div><p align="center"><em>美國空襲古巴造成的破壞。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/cuba-frappe-etats-unis-militaires-trump-havane-92161.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國空襲古巴造成的破壞。</em></p>
 
 美國空襲古巴造成的破壞。 照片：Associated Press / Ramon Espinosa
 
@@ -3840,7 +3842,7 @@ PEQ項目曾于2025年11月被叫停，取而代之的是 技術工人甄選項�
 
 上周六，社區領袖、政界人士及大批民眾游行穿過布魯克林大橋（Brooklyn Bridge），呼吁為梁杰財伸張正義，他的部分家屬也參加了游行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fnew-york-jie-cai-manifestation-mamdani-violence.jpg&q=75"></div><p align="center"><em>民眾游行呼吁為梁杰財伸張正義。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/new-york-jie-cai-manifestation-mamdani-violence.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>民眾游行呼吁為梁杰財伸張正義。</em></p>
 
 上周六，大批民眾游行呼吁為梁杰財伸張正義，他的家屬也參加了游行。 照片：Getty Images / Ryan Murphy
 
@@ -6357,3 +6359,47 @@ Steven Neu （網名：老牛）是艾省卡爾加里某石油公司付總裁，
 他分析說，25%投票希望舉行獨立公投的選民中，有些人是希望能給聯邦政府發出明確的不滿信號 — 估計這個可能占到其中的一半。然后，也有一部分藏著一個心思，就是希望艾省獨立，并且加入美國。所以，從公投數字可以看出來，艾省獨立是不可能的。
 
 他還認為，75%的艾省人投了留在加拿大，很大一部分人有很直覺的愛國主義，對加拿大人身份的認同和自豪，理性的成分真可能比那25%的人少。
+
+
+---
+### 習近平呼吁臺灣同胞“參與兩岸和平發展和祖國統一的大業”
+
+*2026-12-31 15:04*
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/xi-jinping-president-chine-nouvel-an-2027.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>屏幕上播放中國國家主席習近平發表賀詞。</em></p>
+
+2026年12月31日，北京一家餐館的屏幕上正在播放中國國家主席習近平發表的2027年新年賀詞。 照片：Getty Images / ADEK BERRY/ AFP
+
+2026年12月31日，北京一家餐館的屏幕上正在播放中國國家主席習近平發表的2027年新年賀詞。
+
+照片：Getty Images / ADEK BERRY/ AFP
+
+中國國家主席習近平在發表2027年新年賀詞中，呼吁更多臺灣民眾“參與到兩岸和平發展和祖國統一大業中來” 。他還盛贊上個月與美俄元首舉行歷史性會晤所產生的影響。
+
+習近平在除夕夜由官方廣播電視臺中央電視臺發布的視頻講話中表示， 中華兒女無論身在何方，血脈始終相連 。
+
+他說： 祖國是港澳長期繁榮穩定的堅實依托， 希望更多臺灣同胞參與到兩岸和平發展和祖國統一大業中來，歡迎海外僑胞常回家看看
+
+但習近平人沒有說明與臺灣相關的時間表或計劃。
+
+去年的新年賀詞中，習近平曾表示 祖國統一的歷史大勢不可阻擋！
+
+習近平此番講話發表之際，正值外界對臺灣前途擔憂日益加劇之時：美國總統特朗普此前曾暗示臺灣是中國的一部分，言論引發外界猜測美國政府是否在調整華盛頓的立場——華盛頓一直承認北京關于臺灣是中國一部分的立場，但并未明確背書。
+
+臺灣政府對此予以反駁，堅稱 臺灣就是臺灣 。臺灣領導人賴清德周二會見美國眾議員金映玉（Young Kim）時表示，該島的民主與自由是全球高科技和人工智能產業穩定健康發展的重要前提。
+
+盡管2026年全年北京與華盛頓在貿易、技術和臺灣問題上依然存在緊張關系，但習近平和特朗普今年四次面對面會晤，顯示兩大經濟體領導人之間個人關系有所回暖。
+
+兩位領導人與俄羅斯總統普京于11月在中國科技中心深圳會面，是罕見的三方會晤，受到各國政府、媒體和地緣政治觀察人士的密切關注。
+
+習近平周四表示，在變亂交織的世界中，此次領導人會晤及發表的《走向和平宣言》對促進全球穩定、安全與發展發揮了積極作用。
+
+雖然該宣言沒有提及俄羅斯在烏克蘭的戰爭或美國主導的針對伊朗的戰爭，但宣言稱三國一致認為有必要推進聯合國改革、增加石油供應，并就降低核風險開展對話。
+
+習近平又指中國經濟 在風浪中頂壓前行，彰顯出強大活力和韌性 ，稱2026年國內生產總值預計將達到約148萬億元人民幣（約合31萬億加元）。新華社報道稱，這相當于同比增長4.6%。
+
+習近平又提到人工智能的快速發展，說： 國產智算集群不斷涌現，大模型持續迭代優化，人工智能日益融入人們日常生活。
+
+展望未來，習近平表示，執政的中國共產黨將于2027年召開第二十一次全國代表大會，為推進中國式現代化擘畫宏偉藍圖。
+
+外界預計習近平明年將獲得第四個中國共產黨最高領導人任期。他已于2018年取消國家主席任期限制，一些人認為他是自毛澤東以來權力最大的中國領導人。

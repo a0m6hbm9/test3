@@ -1,3 +1,13 @@
+### The 2006 super 'surprise' that shocked the finance minister
+
+*2026-12-31 14:10｜Lexie Jeuniewic*
+
+It's budget night in 2006, and a bombshell is coming. Even the finance minister is in the dark.
+
+標籤：Federal Government、Government and Politics、Federal Parliament
+
+
+---
 ### Howard cabinet minister Minchin questions 9/11 Pentagon terror attack
 
 *2026-12-31 13:56｜Lexie Jeuniewic*
@@ -28,7 +38,7 @@ US rapper Future is accused of raping and assaulting an ex-girlfriend over sever
 
 
 ---
-### At least 65 people feared buried under avalanche in Indian Kashmir valley
+### At least 65 missing after avalanche hits Indian Kashmir valley
 
 *2026-12-31 08:38｜Bhat Burhan*
 
@@ -235,13 +245,3 @@ In a statement to the ASX, Woolworths puts the cost of the early December cyber 
 New Year's Eve revellers swarmed to Sydney Harbour for the city's world-famous fireworks show and a concert from Icehouse.
 
 標籤：New Year、Arts Events
-
-
----
-### NT projects that were delivered and delayed in 2026
-
-*2026-12-31 01:25｜Olivana Lathouris*
-
-The NT often has the reputation for taking its time to deliver on what its residents are asking for. So with another year having come and gone, the ABC takes a look at which of the big-ticket items for 2026 were delivered, and which were delayed.
-
-標籤：State and Territory Government、State and Territory Elections

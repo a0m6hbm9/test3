@@ -1,33 +1,3 @@
-### 2027請假攻略！　兒童+清明「請3休9」.12月「請4休10天」 - 生活
-
-*2026-12-31 20:40｜華視新聞網*
-
-2027請假攻略！ 兒童+清明「請3休9」.12月「請4休10天」
-
-即將進入2027年，大家想好休假要怎麼安排，要去哪玩了嗎？大家對新的一年想要有更多期待，不妨從規劃連假開始，上半年除了元旦、春節，像是四月的兒童節加清明節，可以「請三天休九天」，年底的行憲紀念日，請休四天，就可以一路休到跨年元旦假期結束至少十天，不少人也會根據假期長短來規劃去哪裡玩，旅行社業者也舉例，像是十月國慶日等連假，還是需要請假，可能還是較多會選擇主題性旅遊，不過像年底耶誕節，可能就會有許多人選擇到有節慶氛圍的國家去旅遊。
-
-外出旅遊吃美食欣賞自然風光，享受假期美好時光，不少人會把握連假，到國內外遊山玩水，2027年羊年到來，什麼時候能出去玩，又要去哪玩大家想好了嗎。
-
-民眾說：「歐洲吧，覺得歐洲就是可以順便過聖誕跟跨年，因為歐洲的氛圍會比較，就是濃烈一點，沒有做(請假)攻略，歐洲應該要滿久，十天以上。」
-
-民眾說：「五月吧，大概去日本，我有稍微看，但我沒有很研究，因為好像沒有像今年這樣，這麼好休，感覺明年好像連假比較少。」
-
-上班族想休假出遊，得精打細算好好規劃，不少人也整理出請假攻略，2027年上半年除了元旦春節，像是四月兒童節加清明節請三天能休九天，另外搭配228連假或是五月的勞動節，請四天假就能休九天，雖然六月的端午節在週三，不過前後共請假四天也能有九天連假。
-
-下半年連假相對少，九月有中秋節十月國慶日光復節，都有機會請四天休九天，而十二月的行憲紀念日，請假四天能一路從24號，休到隔年的元旦假期結束，民眾說：「其實請四休十還不錯，不用請到很多天，最重要還是要卡連假，會比較划算。」民眾說：「日本，大概五到七天吧，那如果再遠一點的話，十到十四天左右。」
-
-旅行社國際航假協理朱俊榮說：「十二月耶誕節的時間的話，很多就有耶誕市集的地方去旅遊，那如果說普通區間，像是中秋節，雙十節這種連假的情況的話，畢竟還是請假天數比較多，這個部分的話就會變成是說，像我們主題性的環球影城，跟東京迪士尼，這種可能會比較多。」
-
-不只要上班賺錢，也要好好規畫個人休假，把握時間休息出遊，讓自己充個電。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313118022.jpg&q=1"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313118021.jpg&q=75"></div>
-
-標籤：旅遊、請假、攻略、2027
-
-
----
 ### 跨年夜「冷空氣」攪局　北東愈晚雨愈明顯！ - 氣象
 
 *2026-12-31 18:50｜華視新聞網*
@@ -58,7 +28,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117993.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117992.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117992.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117987.jpg&q=75"></div>
 
@@ -86,11 +56,11 @@
 
 對此超商業者表示，接獲反映後，已經將這款聯名紫米飯糰全面下架，後續交由總公司處理，宜蘭縣衛生局初步了解，飯糰是委由基隆廠商製造，目前已經移請基隆市衛生局追查，後將釐清異物來源。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612103110711.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612103110711.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611133100879.jpg&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610043086121.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610043086121.jpg"></div>
 
 標籤：飯糰、下架、超商、玻璃、聯名
 
@@ -144,7 +114,7 @@
 
 遊樂園協理說：「大怒神，笑傲飛鷹，還有我們水樂園的高空塔，那都有推出限量席次，在倒數時刻，5，4，3，2，1，可以拍攝煙火。」跨年倒數變成刺激冒險，新的一年在尖叫聲度過。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117987.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117987.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117985.jpg&q=75"></div>
 
@@ -174,7 +144,7 @@
 
 當事客運協理魏光男說：「將先致贈2名乘客慰問金各6千元，並負擔全額醫療費用。」當事客運表示，將安排駕駛長召回專案輔導，完善肇事後的處理流程，造成乘客受傷非常抱歉畢竟路上狀況多，駕駛擔負全車乘客安全，勢必得更加小心謹慎。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116087.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116087.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117984.jpg&q=75"></div>
 
@@ -258,7 +228,7 @@
 
 到底人是不是他殺的，高大成認為，以種種跡象來看，金姓男子就是凶手，只是他城府極深，讓檢方不易攻破，而案件從一審的無罪，二審改判7年6個月，關鍵的三審，如何讓他開口認罪，檢方仍極力突破。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117292.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117292.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbc%2Ff4%2Fc6%2Fcc%2Fbcf4c6cc4982df764cc4a6bd6df7afde.webp&q=75"></div>
 
@@ -286,7 +256,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116531.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117992.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117992.jpg&q=1"></div>
 
 標籤：飼主、棄屍、交保、虐狗
 
@@ -448,11 +418,11 @@
 
 至於綠營，嘉義市立委補選參選人(民)曾錦源說：「希望能夠有機會來第一線國會，透過立法監督。」相較藍白還在喬合不合，民進黨已經拍板由律師曾錦源出戰，嘉義市這個藍白合示範區，2027立委補選，是合還是各走各的，持續受關注。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313118009.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313118009.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313118010.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313118010.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313118008.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313118008.jpg&q=1"></div>
 
 標籤：立委、補選、林昱孜、柯莉絲汀
 
@@ -560,9 +530,39 @@ TaiwanPlus 執行長何國華表示，《 Taiwan Talks 》是 TaiwanPlus 面向�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117694.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117693.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117693.jpg&q=1"></div>
 
 標籤：精品咖啡
+
+
+---
+### 2027請假攻略！　兒童+清明「請3休9」.12月「請4休10天」 - 生活
+
+*2026-12-31 20:40｜華視新聞網*
+
+2027請假攻略！ 兒童+清明「請3休9」.12月「請4休10天」
+
+即將進入2027年，大家想好休假要怎麼安排，要去哪玩了嗎？大家對新的一年想要有更多期待，不妨從規劃連假開始，上半年除了元旦、春節，像是四月的兒童節加清明節，可以「請三天休九天」，年底的行憲紀念日，請休四天，就可以一路休到跨年元旦假期結束至少十天，不少人也會根據假期長短來規劃去哪裡玩，旅行社業者也舉例，像是十月國慶日等連假，還是需要請假，可能還是較多會選擇主題性旅遊，不過像年底耶誕節，可能就會有許多人選擇到有節慶氛圍的國家去旅遊。
+
+外出旅遊吃美食欣賞自然風光，享受假期美好時光，不少人會把握連假，到國內外遊山玩水，2027年羊年到來，什麼時候能出去玩，又要去哪玩大家想好了嗎。
+
+民眾說：「歐洲吧，覺得歐洲就是可以順便過聖誕跟跨年，因為歐洲的氛圍會比較，就是濃烈一點，沒有做(請假)攻略，歐洲應該要滿久，十天以上。」
+
+民眾說：「五月吧，大概去日本，我有稍微看，但我沒有很研究，因為好像沒有像今年這樣，這麼好休，感覺明年好像連假比較少。」
+
+上班族想休假出遊，得精打細算好好規劃，不少人也整理出請假攻略，2027年上半年除了元旦春節，像是四月兒童節加清明節請三天能休九天，另外搭配228連假或是五月的勞動節，請四天假就能休九天，雖然六月的端午節在週三，不過前後共請假四天也能有九天連假。
+
+下半年連假相對少，九月有中秋節十月國慶日光復節，都有機會請四天休九天，而十二月的行憲紀念日，請假四天能一路從24號，休到隔年的元旦假期結束，民眾說：「其實請四休十還不錯，不用請到很多天，最重要還是要卡連假，會比較划算。」民眾說：「日本，大概五到七天吧，那如果再遠一點的話，十到十四天左右。」
+
+旅行社國際航假協理朱俊榮說：「十二月耶誕節的時間的話，很多就有耶誕市集的地方去旅遊，那如果說普通區間，像是中秋節，雙十節這種連假的情況的話，畢竟還是請假天數比較多，這個部分的話就會變成是說，像我們主題性的環球影城，跟東京迪士尼，這種可能會比較多。」
+
+不只要上班賺錢，也要好好規畫個人休假，把握時間休息出遊，讓自己充個電。
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313118022.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313118021.jpg"></div>
+
+標籤：旅遊、請假、攻略、2027
 
 
 ---

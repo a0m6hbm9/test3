@@ -1210,12 +1210,6 @@ VinaCapital提及的另一项新动力是人工智能（AI），其有望提升�
 
 12月28日下午，越南政府总理黎明兴离开中国广西壮族自治区桂林市，结束出席湄公河—澜沧江合作第五次领导人会议之行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo1isEihuq7s68KPm5ONcxA2HkO3i02eaoDnB-9VyY4dbg%2F01-9522.jpg.webp&q=75"></div>
-
-2026年12月31日星期四 11:37
-
-12月30日下午，越共中央宣教部同文化体育与旅游部、越南新闻工作者协会和越南出版协会在河内召开2026年全国新闻出版工作会议。越共中央政治局委员、中央书记处书记、中央宣教部部长郑文决出席并主持会议。
-
 標籤：政府总理、黎明兴、湄公河—澜沧江合作第五次领导人会议、中国广西、'政府总理、中国广西'
 
 

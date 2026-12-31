@@ -62,7 +62,7 @@
 
 俄罗斯科学院院士、巴库列夫国家医学研究中心心脏外科研究所主管科学工作的副所长尤里·布济阿什维利因长期患病，不幸逝世，享年72岁。俄罗斯总统普京向其家人与亲友致慰问电。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b34f7a7c99cc204850c019b.jpg&q=75"></div><p align="center"><em>俄科学院院士、心脏外科专家尤里·布济阿什维利逝世</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b34f7a7c99cc204850c019b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄科学院院士、心脏外科专家尤里·布济阿什维利逝世</em></p>
 
 尤里·布济阿什维利于1954年5月5日出生在格鲁吉亚苏维埃社会主义共和国。他曾在巴库列夫心血管外科国家医学研究中心下属核心部门担任领导职务，为俄罗斯心脏外科发展作出重要贡献。
 
@@ -350,7 +350,7 @@
 
 12月29日，美国国务卿鲁比奥在“美洲之盾”（Shield of the Americas）会议上称，“我想明确一点，美国绝不寻求对古巴的支配”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b34e4e9f9523a783200fa3e.jpg&q=75"></div><p align="center"><em>鲁比奥称美国无意干涉或控制古巴</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b34e4e9f9523a783200fa3e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>鲁比奥称美国无意干涉或控制古巴</em></p>
 
 鲁比奥称，“我们不寻求控制古巴，我们甚至无意对其进行干涉”。
 
@@ -364,7 +364,7 @@
 
 当地时间12月29日，古巴外交部长布鲁诺·罗德里格斯·帕里利亚在社媒X上发帖表示，在俄罗斯和中国的支持下，由古巴提议召开的联合国安理会紧急会议，展现了各方对美国针对古巴的军事侵略行径的广泛谴责。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b34e4502a0b80727b0a334e.jpg&q=75"></div><p align="center"><em>古巴外长：联合国安理会谴责美国侵略行径</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b34e4502a0b80727b0a334e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴外长：联合国安理会谴责美国侵略行径</em></p>
 
 帕里利亚指出，“会议对美国针对我国所实施的无理、非法且卑劣的军事侵略行径进行了强烈谴责。美国的这一举动已构成了对和平与安全的严重威胁”。
 
@@ -376,7 +376,7 @@
 
 俄罗斯和中国反对在联合国安理会声明中加入有关埃塞俄比亚领土曾被用作苏丹叛军“快速支援部队”向苏丹东部发动进攻的据点的表述。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b34e202d915a6a809020011.jpg&q=75"></div><p align="center"><em>俄中反对安理会声明涉埃塞俄比亚表述</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b34e202d915a6a809020011.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄中反对安理会声明涉埃塞俄比亚表述</em></p>
 
 12月29日，据《苏丹论坛报》援引外交消息人士的话报道，俄罗斯和中国阻止了联合国安理会通过一份声明。该声明原定在12月28日举行的紧急会议后发布。俄中两国代表团反对英国和利比里亚起草的文件中的第一段内容，该段包含上述指控。
 
@@ -1108,7 +1108,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 二十国集团迈阿密峰会既令人失望，又超出预期。之所以令人失望，是因为人们原本指望由美国总统特朗普主办的公开活动能更具浮华与戏剧色彩；而之所以超出预期，则是因为此次讨论展现出了异乎寻常的透明度与政治分量，其意义无疑远超我们以往对多边会议的认知。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b33c6cec99cc204850c018f.png&q=75"></div><p align="center"><em>俄专家：世界正在学习与永久危机共存</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b33c6cec99cc204850c018f.png?w=800&ssl=1&quality=75"></div><p align="center"><em>俄专家：世界正在学习与永久危机共存</em></p>
 
 不过，峰会现场也出现了一幕外交冷遇。巴西总统卢拉宣布，巴西代表团拒绝签署峰会最终宣言，原因是主办国坚持要求删掉文稿中涉及环境问题与全球不平等的内容。作为G20创始成员的南非，则被完全排除在本次会议之外；巴西对此表达了声援。当然，卢拉这一基于原则的立场也带有相当程度的个人色彩—— 毕竟在近期的巴西大选中，特朗普曾鼎力支持卢拉的竞选对手，并且在对方败选后为其提供庇护。
 
@@ -1116,7 +1116,7 @@ G20 最初设立的初衷，是在国际经济陷入极度困境时安抚全球�
 
 然而时至今日，危机已不再是孤立的事件，而是演变成了国际事务的常态。心理治疗依然有用，但其作用日益转变为帮助患者适应病症，而非彻底治愈疾病；迈阿密这场峰会，恰恰起到了这样的作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b33f433f9523a783200fa39.jpg&q=75"></div><p align="center"><em>美国总统特朗普 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b33f433f9523a783200fa39.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普 Gettyimages.ru</em></p>
 
 自今年2月美国和以色列对伊朗发动打击以来，特朗普越来越难以将自己塑造成一位仁慈的和平缔造者——这是他显然十分享受的角色。因此，那场军事行动的最终结果，或者说“毫无结果”，反倒让外界愈发质疑此举是否明智。
 
@@ -1128,7 +1128,7 @@ G20 最初设立的初衷，是在国际经济陷入极度困境时安抚全球�
 
 这一转变在欧盟内部引发近乎歇斯底里的反应，只是欧盟领导人正竭力掩饰。但他们已经十分擅长阻挠美方的各项提议。因此，没有太多理由认为美国此次外交努力会比以往更加成功，因为美国尚未证明自己有本事克服乌克兰及其欧洲支持者的联合抵制。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b33f528341bf1029208e718.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b33f528341bf1029208e718.jpg?w=800&ssl=1&quality=75"></div>
 
 和往常一样，迈阿密峰会的一大焦点是中美元首之间的互动。这是二人本年度第四次会面，以两国关系的性质来看，会面频次相当高。
 
@@ -1316,7 +1316,7 @@ G20迈阿密峰会从某种意义上说，成为了深圳会晤的扩大版和�
 
 今年2月26日，伊朗与美国代表团在日内瓦举行新一轮会谈，旨在解决围绕伊朗核计划的冲突。尽管未能达成协议，但伊朗外长和担任调解方的阿曼外交大臣均表示，会谈取得了明显进展，双方同意继续在维也纳进行实质性磋商。但仅仅两天后，美国和以色列军队对伊朗发动打击，造成伊朗大量军政领导人死亡，其中包括伊朗最高领袖，而伊朗外交官正是代表他进行谈判。伊朗坚决抵抗并展开报复，众所周知，随后引发了一场全球性危机，而在十个月后的今天，这场危机仍未解决。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2d2c74d915a6a80901fffa.png&q=75"></div><p align="center"><em>当世界不再认同统一的规则时，外交将何去何从？</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2d2c74d915a6a80901fffa.png?w=800&ssl=1&quality=75"></div><p align="center"><em>当世界不再认同统一的规则时，外交将何去何从？</em></p>
 
 在“闪电战”失败后，美国曾多次试图通过外交途径达成解决方案，巴基斯坦是主要沟通渠道，但均无进展。不出所料，双方之间完全缺乏信任被视为谈判破裂的主要原因。
 
@@ -1330,7 +1330,7 @@ G20迈阿密峰会从某种意义上说，成为了深圳会晤的扩大版和�
 
 毫不奇怪，在这种情况下，冲突只能通过一方的事实上投降才能结束，尽管这并不能保证潜在问题得到解决。但这确实使结果可以被宣布为重大胜利，而国际机构也为这一过程提供了便利。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2d33ac6d6c0ee1730ce7eb.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2d33ac6d6c0ee1730ce7eb.jpg?w=800&ssl=1&quality=75"></div>
 
 自由国际秩序的危机改变了世界政治的本质，而国际监管机构的衰落，使我们至少倒退了一个世纪。
 
@@ -1346,7 +1346,7 @@ G20迈阿密峰会从某种意义上说，成为了深圳会晤的扩大版和�
 
 在特朗普私人庄园举行的迈阿密G20峰会，在某种程度上是这场三方会晤的扩大版与复杂版。就目前而言，能取得这样的进展已属不易。沟通渠道已经绕开了那些正式指定的机构，转移到了领导人或其亲信特使之间的私人交往领域。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2d32e48ac629c51d079c1e.jpg&q=75"></div><p align="center"><em>威特科夫和库什纳 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2d32e48ac629c51d079c1e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>威特科夫和库什纳 Gettyimages.ru</em></p>
 
 2026年最受关注的外交进程，是美国总统特使威特科夫和库什纳围绕乌克兰问题展开的穿梭外交，因为它体现了当前局势的全部特征。
 
@@ -1364,7 +1364,7 @@ G20迈阿密峰会从某种意义上说，成为了深圳会晤的扩大版和�
 
 那么，在21世纪的第二个四分之一世纪里，外交将呈现出怎样的特征呢？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2d32396f92cef6240562df.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2d32396f92cef6240562df.jpg?w=800&ssl=1&quality=75"></div>
 
 这要求具备极高的灵活性，在任何时刻都能达成协议的意愿（用特朗普的话说，就是“做成交易”）被置于长期战略之上，因为在实践中，长期战略似乎已经不再奏效。
 

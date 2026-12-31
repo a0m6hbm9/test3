@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-31T13:59:50+00:00</updated>
+  <updated>2026-12-31T14:55:56+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -72,13 +72,13 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo</id>
-    <title>Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold</title>
-    <updated>2026-12-31T11:25:36+00:00</updated>
-    <content type="html"><![CDATA[<p>The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.
+    <title>Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way</title>
+    <updated>2026-12-31T14:55:56+00:00</updated>
+    <content type="html"><![CDATA[<p>A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"/>
-    <summary>The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.</summary>
-    <published>2026-12-31T11:25:36+00:00</published>
+    <summary>A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.</summary>
+    <published>2026-12-31T14:55:56+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmkggw51egl3o</id>
@@ -261,14 +261,24 @@
     <published>2026-12-31T11:53:09+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqx220kzwj7ro</id>
-    <title>New year flu surge possible in England after Christmas meet-ups, despite fall in cases</title>
-    <updated>2026-12-31T10:50:55+00:00</updated>
-    <content type="html"><![CDATA[<p>Fewer people were in hospital with flu last week in England but cases could pick up again after the festive celebrations, say experts.
+    <id>https://www.bbc.co.uk/news/articles/cky99v47yz55o</id>
+    <title>Crowd cheers as off-duty officer detains suspect</title>
+    <updated>2026-12-31T12:18:39+00:00</updated>
+    <content type="html"><![CDATA[<p>Police say the teenager was being chased by a beat officer on a bicycle.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqx220kzwj7ro"/>
-    <summary>Fewer people were in hospital with flu last week in England but cases could pick up again after the festive celebrations, say experts.</summary>
-    <published>2026-12-31T10:50:55+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cky99v47yz55o"/>
+    <summary>Police say the teenager was being chased by a beat officer on a bicycle.</summary>
+    <published>2026-12-31T12:18:39+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm0445v9v4r0o</id>
+    <title>'Sabotage' ruled out after HMS Glasgow warship flooded</title>
+    <updated>2026-12-31T11:49:13+00:00</updated>
+    <content type="html"><![CDATA[<p>'Hostile activity' ruled out after HMS Glasgow warship flooded
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm0445v9v4r0o"/>
+    <summary>'Hostile activity' ruled out after HMS Glasgow warship flooded</summary>
+    <published>2026-12-31T11:49:13+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o</id>
@@ -299,16 +309,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c9rkggg13vp7o"/>
     <summary>The hospital risks losing accreditation for specialist blood cancer treatment if improvements are not made.</summary>
     <published>2026-12-31T06:08:22+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm788e8ppjjxo</id>
-    <title>Reform says it would sell Channel 4 to help fund stripped back</title>
-    <updated>2026-12-31T08:54:54+00:00</updated>
-    <content type="html"><![CDATA[<p>Nigel Farage's party wants to abolish the licence fee and stop government plans to charge every household an annual £150.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm788e8ppjjxo"/>
-    <summary>Nigel Farage's party wants to abolish the licence fee and stop government plans to charge every household an annual £150.</summary>
-    <published>2026-12-31T08:54:54+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c920x27re746o</id>
@@ -361,16 +361,6 @@
     <published>2026-12-29T22:51:30+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o</id>
-    <title>Farke signs new Leeds deal until 2029</title>
-    <updated>2026-12-31T13:59:50+00:00</updated>
-    <content type="html"><![CDATA[<p>Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o"/>
-    <summary>Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.</summary>
-    <published>2026-12-31T13:59:50+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o</id>
     <title>Man Utd have clicked under Pochettino - Mainoo</title>
     <updated>2026-12-31T12:00:37+00:00</updated>
@@ -379,6 +369,16 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o"/>
     <summary>It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally "clicked".</summary>
     <published>2026-12-31T12:00:37+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o</id>
+    <title>Farke signs new Leeds deal until 2029</title>
+    <updated>2026-12-31T13:59:50+00:00</updated>
+    <content type="html"><![CDATA[<p>Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o"/>
+    <summary>Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.</summary>
+    <published>2026-12-31T13:59:50+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo</id>

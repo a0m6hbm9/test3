@@ -1,33 +1,3 @@
-### 2027請假攻略！　兒童+清明「請3休9」.12月「請4休10天」 - 生活
-
-*2026-12-31 20:40｜華視新聞網*
-
-2027請假攻略！ 兒童+清明「請3休9」.12月「請4休10天」
-
-即將進入2027年，大家想好休假要怎麼安排，要去哪玩了嗎？大家對新的一年想要有更多期待，不妨從規劃連假開始，上半年除了元旦、春節，像是四月的兒童節加清明節，可以「請三天休九天」，年底的行憲紀念日，請休四天，就可以一路休到跨年元旦假期結束至少十天，不少人也會根據假期長短來規劃去哪裡玩，旅行社業者也舉例，像是十月國慶日等連假，還是需要請假，可能還是較多會選擇主題性旅遊，不過像年底耶誕節，可能就會有許多人選擇到有節慶氛圍的國家去旅遊。
-
-外出旅遊吃美食欣賞自然風光，享受假期美好時光，不少人會把握連假，到國內外遊山玩水，2027年羊年到來，什麼時候能出去玩，又要去哪玩大家想好了嗎。
-
-民眾說：「歐洲吧，覺得歐洲就是可以順便過聖誕跟跨年，因為歐洲的氛圍會比較，就是濃烈一點，沒有做(請假)攻略，歐洲應該要滿久，十天以上。」
-
-民眾說：「五月吧，大概去日本，我有稍微看，但我沒有很研究，因為好像沒有像今年這樣，這麼好休，感覺明年好像連假比較少。」
-
-上班族想休假出遊，得精打細算好好規劃，不少人也整理出請假攻略，2027年上半年除了元旦春節，像是四月兒童節加清明節請三天能休九天，另外搭配228連假或是五月的勞動節，請四天假就能休九天，雖然六月的端午節在週三，不過前後共請假四天也能有九天連假。
-
-下半年連假相對少，九月有中秋節十月國慶日光復節，都有機會請四天休九天，而十二月的行憲紀念日，請假四天能一路從24號，休到隔年的元旦假期結束，民眾說：「其實請四休十還不錯，不用請到很多天，最重要還是要卡連假，會比較划算。」民眾說：「日本，大概五到七天吧，那如果再遠一點的話，十到十四天左右。」
-
-旅行社國際航假協理朱俊榮說：「十二月耶誕節的時間的話，很多就有耶誕市集的地方去旅遊，那如果說普通區間，像是中秋節，雙十節這種連假的情況的話，畢竟還是請假天數比較多，這個部分的話就會變成是說，像我們主題性的環球影城，跟東京迪士尼，這種可能會比較多。」
-
-不只要上班賺錢，也要好好規畫個人休假，把握時間休息出遊，讓自己充個電。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313118022.jpg&q=1"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313118021.jpg&q=75"></div>
-
-標籤：旅遊、請假、攻略、2027
-
-
----
 ### 跨年夜「冷空氣」攪局　北東愈晚雨愈明顯！ - 氣象
 
 *2026-12-31 18:50｜華視新聞網*
@@ -58,7 +28,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117993.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117992.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117992.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117987.jpg&q=75"></div>
 
@@ -90,7 +60,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611133100879.jpg&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610043086121.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610043086121.jpg"></div>
 
 標籤：飯糰、下架、超商、玻璃、聯名
 
@@ -118,7 +88,7 @@
 
 彰化縣警員林分局東山派出所所長鄧俊傑說：「警方在現場查扣刀子2把，全案移送台灣彰化地方檢察署偵辦。」租賃糾紛演變成刑事案件，警方訊後也依殺人未遂及傷害等罪嫌，將房客移送法辦。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612033108012.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612033108012.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F87%2F1f%2F55%2Ffc%2F871f55fcd480d95ec3ba850c75482767.webp&q=75"></div>
 
@@ -204,7 +174,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117795.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117698.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117698.jpg&q=75"></div>
 
 標籤：立委、民進黨、補選、林宜瑾、郭貞慧
 
@@ -260,7 +230,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117292.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbc%2Ff4%2Fc6%2Fcc%2Fbcf4c6cc4982df764cc4a6bd6df7afde.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbc%2Ff4%2Fc6%2Fcc%2Fbcf4c6cc4982df764cc4a6bd6df7afde.webp&q=75"></div>
 
 標籤：檢警、凶嫌、韓籍、殺女
 
@@ -286,7 +256,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116531.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117992.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117992.jpg&q=1"></div>
 
 標籤：飼主、棄屍、交保、虐狗
 
@@ -448,11 +418,11 @@
 
 至於綠營，嘉義市立委補選參選人(民)曾錦源說：「希望能夠有機會來第一線國會，透過立法監督。」相較藍白還在喬合不合，民進黨已經拍板由律師曾錦源出戰，嘉義市這個藍白合示範區，2027立委補選，是合還是各走各的，持續受關注。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313118009.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313118009.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313118010.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313118010.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313118008.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313118008.jpg&q=75"></div>
 
 標籤：立委、補選、林昱孜、柯莉絲汀
 
@@ -502,7 +472,7 @@ TaiwanPlus 旗艦國際時事訪談節目《 Taiwan Talks 》自 2022 年開播�
 
 除在台錄影外，《 Taiwan Talks 》也主動出擊，自 2024 年起陸續赴日本、韓國及菲律賓實地拍攝，參與新加坡「香格里拉對話」及「馬尼拉南海對話」論壇，拓展與各國國際關係及國防安全領域人士的交流。其中，節目團隊曾兩度赴菲律賓，專訪菲國國防部發言人帕蒂亞 - 塔伯路帕（ Francel Margareth Padilla-Taborlupa ）上校、海巡署發言人塔瑞耶拉（ Jay Tarriela ）少將等現役官員，第一手訪談菲國政府如何面對中國灰色衝突手段，將印太區域的重大安全議題帶給全球觀眾。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ffc%2F92%2Fa9%2F4d%2Ffc92a94dc7aa3188a6034ef03e4b70cf.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ffc%2F92%2Fa9%2F4d%2Ffc92a94dc7aa3188a6034ef03e4b70cf.webp&q=75"></div>
 
 對於節目多年來持續成長，主持人郭一吟（ Yin Khvat ）深感欣慰。她表示，《 Taiwan Talks 》已逐步改變國際社會對台灣的認知，讓台灣不再只是區域安全議題的討論對象，更成為國際對話中具有公信力與影響力的參與者，甚至能進一步形塑全球對相關議題的討論。她也感性地說：「我是為了台灣而努力做這個節目。」
 
@@ -556,13 +526,43 @@ TaiwanPlus 執行長何國華表示，《 Taiwan Talks 》是 TaiwanPlus 面向�
 
 資料涵蓋：社團、論壇與 Threads 等網友自然討論，統一超商 CITY PRIMA 精品咖啡共 4,438 筆、全家 Let’s café 單品咖啡共 1,613 筆。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117695.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117695.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117694.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117693.jpg&q=75"></div>
 
 標籤：精品咖啡
+
+
+---
+### 2027請假攻略！　兒童+清明「請3休9」.12月「請4休10天」 - 生活
+
+*2026-12-31 20:40｜華視新聞網*
+
+2027請假攻略！ 兒童+清明「請3休9」.12月「請4休10天」
+
+即將進入2027年，大家想好休假要怎麼安排，要去哪玩了嗎？大家對新的一年想要有更多期待，不妨從規劃連假開始，上半年除了元旦、春節，像是四月的兒童節加清明節，可以「請三天休九天」，年底的行憲紀念日，請休四天，就可以一路休到跨年元旦假期結束至少十天，不少人也會根據假期長短來規劃去哪裡玩，旅行社業者也舉例，像是十月國慶日等連假，還是需要請假，可能還是較多會選擇主題性旅遊，不過像年底耶誕節，可能就會有許多人選擇到有節慶氛圍的國家去旅遊。
+
+外出旅遊吃美食欣賞自然風光，享受假期美好時光，不少人會把握連假，到國內外遊山玩水，2027年羊年到來，什麼時候能出去玩，又要去哪玩大家想好了嗎。
+
+民眾說：「歐洲吧，覺得歐洲就是可以順便過聖誕跟跨年，因為歐洲的氛圍會比較，就是濃烈一點，沒有做(請假)攻略，歐洲應該要滿久，十天以上。」
+
+民眾說：「五月吧，大概去日本，我有稍微看，但我沒有很研究，因為好像沒有像今年這樣，這麼好休，感覺明年好像連假比較少。」
+
+上班族想休假出遊，得精打細算好好規劃，不少人也整理出請假攻略，2027年上半年除了元旦春節，像是四月兒童節加清明節請三天能休九天，另外搭配228連假或是五月的勞動節，請四天假就能休九天，雖然六月的端午節在週三，不過前後共請假四天也能有九天連假。
+
+下半年連假相對少，九月有中秋節十月國慶日光復節，都有機會請四天休九天，而十二月的行憲紀念日，請假四天能一路從24號，休到隔年的元旦假期結束，民眾說：「其實請四休十還不錯，不用請到很多天，最重要還是要卡連假，會比較划算。」民眾說：「日本，大概五到七天吧，那如果再遠一點的話，十到十四天左右。」
+
+旅行社國際航假協理朱俊榮說：「十二月耶誕節的時間的話，很多就有耶誕市集的地方去旅遊，那如果說普通區間，像是中秋節，雙十節這種連假的情況的話，畢竟還是請假天數比較多，這個部分的話就會變成是說，像我們主題性的環球影城，跟東京迪士尼，這種可能會比較多。」
+
+不只要上班賺錢，也要好好規畫個人休假，把握時間休息出遊，讓自己充個電。
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313118022.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313118021.jpg"></div>
+
+標籤：旅遊、請假、攻略、2027
 
 
 ---

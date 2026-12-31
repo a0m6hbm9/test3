@@ -144,31 +144,11 @@ Antara menteri BN yang terlibat ialah Menteri Luar, Datuk Seri Mohamad Hasan; Me
 
 
 ---
-### Liga Super: Kuching City, Penang FC seri tanpa jaringan
-
-*2026-12-30 14:40｜更新：2026-12-30 14:41｜Zai Fradaus*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F982031235_1245294251401704_5831618911793631567_n-e1798641695371.jpeg&q=75"></div>
-
-KUCHING, 30 Dis: Kuching City FC (KCFC) dan Penang FC berkongsi mata selepas terikat 0-0 dalam aksi Liga Super 2026/2027 di Stadium Taha Ariffin, Petra Jaya, malam ini.
-
-Beraksi dalam keadaan hujan renyai, kedua-dua pasukan mempamerkan aksi bertenaga dengan saling mengatur serangan bagi memburu gol pendahuluan.
-
-KCFC diketuai James Onyekachukwu Okwuosa berdepan tentangan sengit daripada skuad pelawat diketuai Stefano Brundo.
-
-Bagaimanapun, beberapa peluang terhidang gagal disudahkan kedua-dua pasukan dengan separuh masa pertama berakhir tanpa jaringan.
-
-Memasuki babak kedua, kedua-dua pasukan terus mengasak kubu lawan dalam usaha memecah kebuntuan.
-
-Namun, kedudukan 0-0 kekal hingga wisel penamat menyaksikan kedua-dua pasukan masing-masing membawa pulang satu mata.
-
-
----
 ### Penyudah tumpul punca Kuching City gagal raih kemenangan
 
 *2026-12-30 23:15｜更新：2026-12-31 02:17｜Zai Fradaus*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FPvBgCcoWKTM%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PvBgCcoWKTM/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 KUCHING, 31 Dis: Ketumpulan penyudah dikenal pasti sebagai punca Kuching City FC (KCFC) gagal meraih kemenangan ketika melayan kunjungan Penang FC dalam aksi Liga Super yang berkesudahan seri tanpa jaringan, malam tadi.
 
@@ -241,6 +221,30 @@ Pendaftar Darjah Datuk Mohd Zafir Ibrahim dalam kenyataan hari ini berkata ia me
 Yang turut terlibat ialah Raja Izzuddin Raja Sirajuddin (ANS, DNS), Berahan Ujang (PJK), Zainul Ariffin Abd Aziz (PJK, PMC), Mahadi Muhamad Dom (PJK), Abdul Rahman Sabtu (PJK, PMC) dan Abdul Khalid Ujang (PJK, PMC, ANS).
 
 Mohd Zafir berkata keputusan itu dibuat bagi memelihara kebesaran, kemuliaan dan kehormatan Institusi Diraja Negeri Sembilan. -TVS
+
+
+---
+### Dua pembetung dipasang, bantu atasi masalah banjir kilat di Jalan Hock Hing
+
+*2026-12-31 01:43｜更新：2026-12-31 01:56｜TVS*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-83.jpg?w=1200&ssl=1&quality=75"></div>
+
+SIBU, 31 Dis: Pemasangan dua pembetung polietilena berketumpatan tinggi (HDPE) di Jalan Hock Hing, di sini diharap dapat membantu mengatasi masalah banjir kilat yang sering dihadapi penduduk setempat.
+
+Ahli Dewan Undangan Negeri (ADUN) Bawang Assan Kevin Lau Kor Jie berkata, kerja pemasangan pembetung berkenaan bertujuan memperbaiki sistem saliran serta melancarkan aliran air di parit tanah di kawasan tersebut.
+
+Menurutnya, masalah berkenaan pernah dibangkitkan penduduk setempat ketika beliau bersama pasukannya mengadakan kunjungan dari rumah ke rumah sepanjang tempoh kempen pilihan raya lalu.
+
+“Penduduk memaklumkan bahawa saluran perparitan sering tersumbat sehingga menjejaskan kelancaran aliran air dan mengakibatkan banjir kilat, khususnya ketika hujan lebat.
+
+“Susulan perbincangan dan tindakan susulan bersama Majlis Daerah Luar Bandar Sibu (MDLBS), saya gembira melihat kedua-dua pembetung HDPE itu kini berjaya dipasang,” katanya kepada pemberita ketika ditemui pada Rabu.
+
+Lau bersama pasukannya turut mengadakan lawatan bagi meninjau hasil kerja yang telah disiapkan selain berinteraksi dengan penduduk untuk mengetahui perkembangan semasa mereka.
+
+Beliau menegaskan bahawa mendengar keluhan rakyat, mengambil tindakan susulan dan mencari penyelesaian praktikal merupakan inti pati dalam memberikan perkhidmatan serta menunaikan komitmen kepada rakyat.
+
+Lau berharap kerja penambahbaikan tersebut dapat mengurangkan risiko banjir di kawasan berkenaan, seterusnya memberikan keselesaan dan kemudahan kepada penduduk setempat. -TVS
 
 
 ---

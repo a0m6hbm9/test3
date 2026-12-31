@@ -1,3 +1,35 @@
+### 2027年1月1日韩国历史上的今天
+
+*2027-01-01 00:00｜李政芸*
+
+1896年 朝鲜王朝用阳历替代阴历。1900年 大韩帝国加入万国邮政联盟。1905年 京釜线铁路正式开通。1962年 政府开始用公元替代檀纪年号。1963年 庆尚南道釜山市升级为直...
+
+1962年 政府开始用公元替代檀纪年号。
+
+1963年 庆尚南道釜山市升级为直辖市。
+
+1981年 韩国中央情报部更名为“国家安全企划部”。
+
+1988年 韩国开始实施国民年金（养老金）、最低工资制度。
+
+1989年 朝鲜最高领导人金日成在新年致辞中提议成立由韩朝双方领导人参与的政治协商会议。
+
+1989年 出境旅游自由化政策实施对象扩大至全体公民。
+
+1993年 韩国分别与捷克、斯洛伐克建交。
+
+1995年 韩国开始实施垃圾按袋计量收费，按照垃圾投放量征收处理费用，旨在达到减少垃圾产生、促进废品回收利用。
+
+2004年 首尔火车站举行高速列车站竣工仪式，韩国迎来高铁时代。
+
+2015年 韩国香烟价格上调，餐厅全面禁烟。
+
+2022年 一名疑似韩国公民越过江原道东部战线军事分界线（MDL）投奔朝鲜，韩军于次日早上通过西海地区军方通信线通报朝鲜相关情况。
+
+2025年 韩国总统办公室首席秘书级别以上高级幕僚向代行总统职权的副总理兼企划财政部长官（代理总统）崔相穆集体请辞。
+
+
+---
 ### IU年末向6家机构捐款3亿韩元 今年累计捐出9亿韩元
 
 *2026-12-31 20:30｜张黎莉*
@@ -18,7 +50,7 @@ IU将于明年1月4日发行第六张正规专辑《Unknown Person》。（完�
 
 韩联社首尔12月31日电 韩国全国高校总学生会31日表示，若政界不对学生们提出的反对弹劾大法院（最高法院）院长曹喜大的意见作出回应，将于下月8日再次举行大规模集会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123111090001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123111090001300_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 12月31日，在首尔东大门的韩国外国语大学，全国高校学生会联合组成的“维护民主宪政秩序全国高校学生会共同行动”代表们发布会议结果。 韩联社
 
@@ -32,7 +64,7 @@ IU将于明年1月4日发行第六张正规专辑《Unknown Person》。（完�
 
 截至当天下午3时，全国已有75所大学学生会通过谴责国会通过弹劾曹喜大的决议案。通过学生大会、全体学生投票等方式参与表决并赞成谴责决议的学生人数已超过10万人。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122324590001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122324590001300_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 12月23日，在国会前，大学生团体集会反对弹劾最高法院院长。 韩联社
 
@@ -48,7 +80,7 @@ IU将于明年1月4日发行第六张正规专辑《Unknown Person》。（完�
 
 李在明强调称，两极分化是韩国社会面临的最为棘手的难题，明年政府应集中一切力量解决该难题。他指出，政府明年将扩大财政支出100万亿韩元（约合人民币5019亿元），用于提振消费、提供收入补贴、缓解两极分化，以及解决居住、信用评级、工作岗位等问题。他还指示有关部门迅速、有效地执行预算。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123109890001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123109890001300_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 12月31日，李在明在青瓦台主持召开今年最后一场首席秘书和辅佐官会议。 韩联社
 
@@ -138,7 +170,7 @@ BTS于4月在京畿道高阳市举行“阿里郎”首站演唱会，之后在�
 
 该委员会此次重新审查了前身机构“广电通信委员会”于2024年2月7日作出的相关批准。此前，首尔行政法院去年11月就YTN员工持股会提起的撤销批准诉讼作出判决，认为当时广电通信委员会仅有5名委员中的2人参与表决，存在严重程序违法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123017660001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123017660001300_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 12月30日，在中央政府果川办公大楼，广电媒体通信委员会委员长金钟铁出席第62次会议并发言。 韩联社
 
@@ -174,7 +206,7 @@ BTS于4月在京畿道高阳市举行“阿里郎”首站演唱会，之后在�
 
 光化门、明洞一带以及东大门设计广场（DDP）也将举办新年倒计时活动；中区政府还将在明洞乐天百货Young Plaza的巨型电子显示屏前举办“2027明洞广场跨年庆典”；首尔广场滑冰场当天将延长开放时间30分钟，营业至次日凌晨1时；光化门广场南侧的“光化门集市”也将营业至次日凌晨0时30分。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F01%2F01%2FPYH2026010100330001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/01/01/PYH2026010100330001300_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 资料图片：往年的普信阁跨年敲钟仪式 韩联社
 
@@ -182,7 +214,7 @@ BTS于4月在京畿道高阳市举行“阿里郎”首站演唱会，之后在�
 
 为方便深夜参加活动的市民返家，首尔市将延长地铁及途经活动场地周边的市内公交车运营时间，公交车延长运营至次日凌晨2时，地铁末班车则将确保于次日凌晨2时抵达终点站。此外，途经弘大入口站、江南站、钟路二街等11个主要站点的87条公交线路也将延长末班车运营时间。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122704790001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122704790001300_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 12月27日，在首尔普信阁，工作人员正在设置安全护栏。 韩联社
 
@@ -212,7 +244,7 @@ BTS于4月在京畿道高阳市举行“阿里郎”首站演唱会，之后在�
 
 金正恩指出，我本人和朝鲜政府将恪守《朝俄全面战略伙伴关系条约》，坚定不移地向你和俄罗斯人民提供坚定的政治支持和一切可能的援助。过去的2026年，是朝俄两国在实现各自理想和目标的征程上进一步深化友谊和战斗情谊，认真负责地展现真诚同盟关系的力量和生命力的意义深远的一年。在巩固当前朝俄关系的积极发展趋势并向新领域逐步加以扩大方面，我始终最重视同你的战略沟通。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2024%2F06%2F20%2FPYH2024062012040004200_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2024/06/20/PYH2024062012040004200_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 资料图片：2024年6月，在平壤，金正恩（右）与普京举行会晤。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -256,7 +288,7 @@ BTS于4月在京畿道高阳市举行“阿里郎”首站演唱会，之后在�
 
 *2026-12-31 08:00｜边龙珠*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122704710001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：首尔一家大型超市 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122704710001300_P4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片：首尔一家大型超市 韩联社</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F31%2FMYH20261231013200038_P1.jpg&q=75"></div>
 
@@ -270,7 +302,7 @@ BTS于4月在京畿道高阳市举行“阿里郎”首站演唱会，之后在�
 
 *2026-12-31 08:00｜边龙珠*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122214710001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122214710001300_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 资料图片：在首尔一家大型超市，市民正在选购国产牛肉。 韩联社
 
@@ -326,7 +358,7 @@ BTS于4月在京畿道高阳市举行“阿里郎”首站演唱会，之后在�
 
 统一部分析认为，朝鲜将对美政策与金正恩和特朗普的私人关系分开对待，继续为朝美对话的可能性留下空间。关于金正恩强调今年调遣洲际弹道导弹（ICBM）并将于明年新设ICBM部队等内容，统一部认为，此举意在对美炫耀战略核武能力，增加谈判筹码。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123005350004200_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123005350004200_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 据朝鲜中央电视台12月30日报道，朝鲜第十五届最高人民会议第二次会议于28日至29日在平壤议事堂举行，国务委员会委员长金正恩发表施政演说。 韩联社/朝鲜央视（图片仅限韩国国内使用，严禁转载复制）
 
@@ -789,11 +821,3 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229001500881_01_i_P4.jpg&q=75"></div>
 
 农心在上海虹桥祥源希尔顿酒店打造辛拉面体验区。 农心供图（图片严禁转载复制）
-
-
----
-### 股市开盘：KOSPI▲42.09
-
-*2026-12-29 09:01｜中文新闻组*
-
-KOSPI开盘报5181.18点，较前一交易日上升42.09点。

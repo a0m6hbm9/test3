@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-31T13:56:57+00:00</updated>
+  <updated>2026-12-31T14:10:15+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,22 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/the-2006-super-surprise-that-shocked-the-finance-minister/107507444</id>
+    <title>The 2006 super 'surprise' that shocked the finance minister</title>
+    <updated>2026-12-31T14:10:15+00:00</updated>
+    <author>
+      <name>Lexie Jeuniewic</name>
+    </author>
+    <content type="html"><![CDATA[<p>It's budget night in 2006, and a bombshell is coming. Even the finance minister is in the dark.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/the-2006-super-surprise-that-shocked-the-finance-minister/107507444"/>
+    <summary>It's budget night in 2006, and a bombshell is coming. Even the finance minister is in the dark.</summary>
+    <category term="Federal Government"/>
+    <category term="Government and Politics"/>
+    <category term="Federal Parliament"/>
+    <published>2026-12-31T14:10:15+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/nick-minchin-questions-september-11-pentagon-attack/107511332</id>
     <title>Howard cabinet minister Minchin questions 9/11 Pentagon terror attack</title>
@@ -56,7 +72,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-31/dozens-buried-in-indian-kashmir-avalanche/107548572</id>
-    <title>At least 65 people feared buried under avalanche in Indian Kashmir valley</title>
+    <title>At least 65 missing after avalanche hits Indian Kashmir valley</title>
     <updated>2026-12-31T08:38:58+00:00</updated>
     <author>
       <name>Bhat Burhan</name>
@@ -344,20 +360,5 @@
     <category term="New Year"/>
     <category term="Arts Events"/>
     <published>2026-12-31T01:36:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/nt-2026-promise-tracker-what-was-delivered-and-delayed/107528252</id>
-    <title>NT projects that were delivered and delayed in 2026</title>
-    <updated>2026-12-31T01:25:34+00:00</updated>
-    <author>
-      <name>Olivana Lathouris</name>
-    </author>
-    <content type="html"><![CDATA[<p>The NT often has the reputation for taking its time to deliver on what its residents are asking for. So with another year having come and gone, the ABC takes a look at which of the big-ticket items for 2026 were delivered, and which were delayed.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/nt-2026-promise-tracker-what-was-delivered-and-delayed/107528252"/>
-    <summary>The NT often has the reputation for taking its time to deliver on what its residents are asking for. So with another year having come and gone, the ABC takes a look at which of the big-ticket items for 2026 were delivered, and which were delayed.</summary>
-    <category term="State and Territory Government"/>
-    <category term="State and Territory Elections"/>
-    <published>2026-12-31T01:25:34+00:00</published>
   </entry>
 </feed>

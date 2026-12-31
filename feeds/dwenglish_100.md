@@ -1,3 +1,23 @@
+### The world celebrates Beethoven's bicentennial
+
+*2026-12-31 14:45*
+
+The bicentennial of Beethoven's passing will be marked by extraordinary concerts, fresh perspectives, and an exploration of why the composer's music remains so compelling.
+
+標籤：Culture
+
+
+---
+### Why the synthesizer is the 2027 Instrument of the Year
+
+*2026-12-31 14:45*
+
+The synthesizer is a pop music mainstay that is being celebrated in Germany throughout 2027 for bringing people and cultures together. And anyone can play.
+
+標籤：Culture
+
+
+---
 ### Hungary: Man shoots dead 9-year-old Roma girl
 
 *2026-12-31 13:45*
@@ -768,16 +788,6 @@ Questions of identity, migration and democratic values have turned into major ta
 
 
 ---
-### How Germany wants to attract more people to voluntary service
-
-*2026-12-15 19:15*
-
-Each year, tens of thousands of young people in Germany participate in voluntary service programs. The number could be higher if conditions were better, but the government's reform plans have met met with skepticism.
-
-標籤：Germany
-
-
----
 ### EU sanctions bar Russia's flag and anthem at sports events
 
 *2026-12-15 10:52*
@@ -985,13 +995,3 @@ In Afghanistan, Roya Karimi escaped a forced marriage. In Norway, she's built a 
 People around the world are having less sex and fewer children. Researchers believe that such factors as smartphones, pornography and sex dolls may be partly to blame.
 
 標籤：Science
-
-
----
-### AI and economic stagnation reshape employment prospects for youths
-
-*2026-12-05 12:11*
-
-As millions of youths struggle to find a foothold in work and education prospects, advocates say targeted training, better entry-level opportunities and stronger support for entrepreneurs can help bridge the gap.
-
-標籤：Business

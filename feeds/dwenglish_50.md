@@ -1,3 +1,23 @@
+### The world celebrates Beethoven's bicentennial
+
+*2026-12-31 14:45*
+
+The bicentennial of Beethoven's passing will be marked by extraordinary concerts, fresh perspectives, and an exploration of why the composer's music remains so compelling.
+
+標籤：Culture
+
+
+---
+### Why the synthesizer is the 2027 Instrument of the Year
+
+*2026-12-31 14:45*
+
+The synthesizer is a pop music mainstay that is being celebrated in Germany throughout 2027 for bringing people and cultures together. And anyone can play.
+
+標籤：Culture
+
+
+---
 ### Hungary: Man shoots dead 9-year-old Roma girl
 
 *2026-12-31 13:45*
@@ -475,23 +495,3 @@ Rapid advances in artificial intelligence are exposing vulnerabilities in online
 Chancellor Merz has ruled out federal involvement in a working group to examine a possible ban of the far-right AfD. Police have arrested 27 people near a notorious Berlin squat. DW has more.
 
 標籤：News
-
-
----
-### Buying salmon? Here's what the label doesn't tell you
-
-*2026-12-22 08:11*
-
-Warming waters could make it harder to keep farmed salmon healthy. What does that mean for the fish on your plate?
-
-標籤：Environment
-
-
----
-### Germany: Resistance mounts against far-right AfD
-
-*2026-12-21 20:00*
-
-For the first time, Germany's far-right AfD party has taken control of a state government. Now, independent media, churches and grassroots groups are joining forces to push back against its authoritarian policies.
-
-標籤：Germany

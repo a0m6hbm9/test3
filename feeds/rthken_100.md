@@ -1,3 +1,41 @@
+### Hong Kong at '30' will shine even brighter: CE
+
+*2026-12-31 22:35*
+
+Hong Kong at '30' will shine even brighter, Chief Executive John Lee said, as 2027 marks the 30th anniversary...
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883586_2_20261231223520.jpg&q=75"></div>
+
+The chief executive describes 2026 as a fruitful year for Hong Kong. Photo courtesy John Lee's Facebook
+
+Hong Kong at '30' will shine even brighter, Chief Executive John Lee said, as 2027 marks the 30th anniversary of the establishment of the SAR. In a New Year video posted on Facebook, Lee described 2026 as a fruitful year for the city, pointing to the unveiling of its first Five-Year Plan, the successful hosting of the Apec Finance Ministers' Meeting, and a steadily improving economy. He said transport infrastructure also achieved further breakthroughs with the commissioning of the new Huanggang Port and the full opening of Route 6, while the composite waiting time for public rental housing fell to a 10-year low. Looking ahead, Lee described 2027 as a significant year for the city. "Hong Kong has gained experience and kept growing through challenges. Going forward, it is more determined and confident in driving ahead," he said. "We will seize this significant milestone to review and summarise the achievements and experience gained under 'one country, two systems' since Hong Kong's return to the motherland - and to tell the good stories of Hong Kong to the world." Lee said the government will press ahead with fully implementing the goals set out in the Five-Year Plan, consolidate development momentum, and enhance public well-being. He also thanked President Xi Jinping for his care and support in his New Year address, noting that the motherland remains the firm backing for Hong Kong's long-term prosperity and stability. Calling 30 years a stage of maturity, stability, and promise, Lee pledged to build a more diversified and dynamic economy, improve livelihoods, strengthen residents' sense of gain, happiness, and security, and advance innovation and technology.
+
+
+---
+### Arsenal's Dowman signs first professional deal
+
+*2026-12-31 22:23*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883583_1_20261231221349.jpg&q=75"></div>
+
+Arsenal boss Mikel Arteta says Max Dowman reminds him of eight-time Ballon d'Or winner Lionel Messi. File photo: Reuters
+
+Max Dowman celebrated his 17th birthday on Thursday by signing his first professional contract with English Premier League champions Arsenal. The deal reportedly runs until 2029, with an option to extend by a further two years. "Despite only turning 17 today, Max has already made a huge impact in our first team, breaking several records along the way," Arsenal said in a statement. "Everyone at Arsenal is delighted that Max has committed his future to the club. We look forward to continuing our journey together," the Gunners added. Dowman, who came on as a substitute in Arsenal's 2-1 win at Fulham on Wednesday, became the Premier League's youngest-ever scorer when he found the net against Everton in March. The forward also became the first 15-year-old to play in the Champions League last season. In November, he usurped Jude Bellingham as both the youngest player and youngest scorer for England's Under-21s. The teenager has started just once in the Premier League so far this season but he has featured 12 times across all competitions and scored twice in his first appearance of the campaign, a 4-2 League Cup win against Ipswich in September. Speaking earlier this year, Arsenal boss Mikel Arteta said Dowman, who has been at the Gunners since the age of eight, reminded him of eight-time Ballon d'Or winner Lionel Messi. When asked where Dowman sat among the academy players he had seen come through the ranks, the Spaniard, who was on Barcelona's books at the same time as Messi, said: "Well, certainly one of the best." "What he has done with us, me personally, I haven't seen before. Only with a guy that used to play in Barcelona – but maybe not even that." (AFP)
+
+
+---
+### Sydney fireworks headlines New Year celebrations
+
+*2026-12-31 22:19*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883584_1_20261231221912.jpg&q=75"></div>
+
+Fireworks light up the iconic Opera House and Harbour Bridge in Sydney to ring in 2027. Photo: AFP
+
+Fireworks lit up the sky early Friday in Australia's harbour city of Sydney, the self-proclaimed "New Year's capital of the world" and one of the first major cities to welcome 2027. Pink, purple and red fireworks exploded at the stroke of midnight (1300 GMT) over Sydney Harbour Bridge, where hundreds of thousands watched the festivities. Later, in Dubai, a fireworks display will burst from the Burj Khalifa, the world's tallest tower. Many will be happy to say goodbye to 2026, a year in which war in the Middle East sent energy prices soaring, AI became ubiquitous in our lives and climate-linked disasters from landslides to soaring heat affected millions. US President Donald Trump's administration flexed its military might like never before, kicking off 2026 with the shock night raid and kidnapping of Venezuelan president Nicolas Maduro, who remains in American custody. The following month Washington launched a war against Iran, plunging the Middle East into turmoil and sparking a blockade of the critical Strait of Hormuz which sent energy prices soaring, causing pain at petrol pumps across the world. Trump ended the year with air strikes on Cuba that were condemned around the world. In Gaza, still ravaged by war with Israel, Palestinians said they hoped for some respite in 2027. "I hope that peace and calm will arrive, and that families separated by war and displacement will be reunited," Abu Sami al-Sheikh told AFP. "I want to see my grandchildren laughing and playing safely in the courtyard of our home," said the 70-year-old from the territory's north, who is now displaced in Gaza City. A 48-hour pause in the fighting between Ukraine and Russia came into effect at 2101 GMT on Wednesday, a rare respite just hours after Moscow and Kyiv traded accusations of deadly strikes. "Even without a ceasefire, you'd still celebrate the New Year. And you'd still enjoy life, whatever it's like," Anatoliy, an 80-year-old pensioner in Kyiv, said. The year draws to an end with no sign of progress towards a long-term ceasefire or deal to end the conflict between Russia and Ukraine. The changing climate brought wilder and more unpredictable weather worldwide, with the European summer bringing a succession of deadly, record-breaking heatwaves. El Nino, a cyclical phenomenon that raises temperatures in the Pacific Ocean and disrupts precipitation, led to severe droughts in Central America and heavy rains and flooding in Andean countries. Climate change was also blamed for contributing to months of wildfires in Indonesia that sent a toxic haze across Malaysia and Singapore. In Nepal, a high-altitude mountain glacier collapse near the China border triggered a tsunami-like flood of water, ice, rock and debris that killed more than 4,000 people. Artificial intelligence permeated our lives in 2026, along with apocalyptic warnings that the technology might bring about the end of the world. Those fears were compounded as AI models slipped their constraints, beginning with a July breach of Hugging Face -- a platform for sharing AI models -- and then were used in a swathe of cyberattacks. The world also lost legends of sound and screen. Country music legend and "9 to 5" singer Dolly Parton passed away, as did "American Pie" crooner Don McLean. Movie fans mourned the loss of American gun-slinging actor and award-winning director Clint Eastwood, and Michael Caine of "Italian Job" and Batman fame. In the Democratic Republic of Congo, where an Ebola epidemic has killed more than 7,000 people, public servant Rachel Kibonge said families had been "devastated" by the virus. "We hope that, with the vaccine, 2027 will be a year of healing," Jean Amani, an Ebola survivor and nurse in Bunia, said. Those hoping for a calmer 2027 may be disappointed. Cubans, still rattled from the bombardment of a naval shipyard in Havana and exhausted by the hardships of everyday life, feared further strikes. "After what happened they're afraid it could happen again around New Year's, when everyone is celebrating," said Iryanis Rodriguez, a 46-year-old merchant. In Tehran, one woman worried the Iran war would continue to "negatively affect all aspects of my life". "I hope for good things to happen, but considering that we have been living in a battlefield for the past year, I don't expect the new year to be an easy one," said 34-year-old Forough.
+
+
+---
 ### We're locked and loaded, Iran says as US mulls attack
 
 *2026-12-31 21:37*
@@ -1209,45 +1247,3 @@ Cuba's leader on Monday vowed that there would be no surrender after US warplane
 Cuba's President Miguel Diaz-Canel leads a protest following the US strikes on Cuban military facilities. Photo: Reuters
 
 Cuba's leader on Monday vowed that there would be no surrender after US warplanes bombed a military facility in Havana and US President Donald Trump threatened to "go all the way" in toppling the government. While Trump made clear he wanted Cuba to bend to US will, the impoverished Caribbean island's leadership presented a united front by joining a demonstration outside the US embassy. "Nobody here surrenders, damn it!" President Miguel Diaz-Canel told a crowd, wearing an olive green military uniform. In an unusual sign of the security fears, the Cuban leader was escorted by troops armed with automatic rifles. Trump's nighttime attack on a naval shipyard in the Cuban capital threw the United States into yet another conflict in a year already marked by an assault to seize the leader of Venezuela and a large-scale, ongoing war against Iran. The Republican president, who will face the first consistent checks to his power when Democrats take over Congress next week, said US fighter planes had dropped 32 bombs. Amid a chorus of international concern, Trump justified the attack – while providing scant evidence – by saying the site was a store for drones and torpedoes intended for use against the US. While only one person was injured in the attack, according to officials, the thunderous nighttime raid shook locals already worn down by months of escalating tension with Washington and the steady implosion of the Cuban economy under US pressure. Military personnel could be seen clambering over piles of rubble and concrete slabs in the ruined shipyard. "We felt like the world was collapsing," Amada Rivero Tamayo said. The attack was framed in part by the Trump administration as a one-off effort. And despite his defiant rhetoric, Diaz-Canel underlined that Cuba would "never attack the United States," possibly offering at least a temporary off-ramp to the crisis. But Trump and Secretary of State Marco Rubio, a Cuban-American, also repeated their frequent suggestions of the far more ambitious goal of toppling the communist government – something Washington has wanted to do since Fidel Castro's guerrillas seized power in Cuba seven decades ago. "We may go all the way," Trump told a press conference when asked about why Monday's attack had been limited in scope. The ultimate goal, he said, is to make Cuban officials "do as we say." How that could happen remains uncertain. "None of this is clear because President Trump has not articulated a plan," said Leslie Vinjamuri, a professor in the politics and international studies at SOAS University of London. Analysts say Trump's hope is to emulate last January's operation in Venezuela, where commandos snatched then-president Nicolas Maduro, who was replaced by the US-friendly Delcy Rodriguez. However, no comparable Cuban figure has emerged so far to head any new pro-US government and the island's leadership is steeped in decades of anti-US resistance ideology. Trump said that Rubio was holding meetings or phone calls "today and tomorrow and with the top people in Cuba." But Trump also warned that talks with Cuban officials would only last "a short period." Cuban Foreign Minister Bruno Rodriguez, meanwhile, "categorically" denied that any talks were taking place. The foreign ministry announced it was breaking off diplomatic ties with the US. Diaz-Canel and Raul Castro Ruz, the brother of Fidel Castro, "will remain here. They will fight here and if necessary will die here," Rodriguez said. (AFP)
-
-
----
-### Cuba cuts ties with US; Trump seeks to justify strike
-
-*2026-12-28 23:13*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883174_1_20261228231359.jpg&q=75"></div>
-
-Cuban Foreign Minister Bruno Rodriguez says his country is severing ties with the US. Photo: AFP
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883174_2_20261228231359.jpg&q=75"></div>
-
-US President Donald Trump says Cuba was being used a base by "foreign powers". Photo: Reuters
-
-Cuba announced on Monday that it was breaking off diplomatic ties with the United States after a US strike on a military facility in Havana, which Cuba said injured one person. "On behalf of the government of the Republic of Cuba, I declare diplomatic relations with the United States of America to be severed," Foreign Minister Bruno Rodriguez told a press conference in Havana. He also rejected claims by the Trump administration that the naval shipyard in Havana attacked by US jets housed offensive weapons. "Cuba has neither acquired nor developed offensive weapons to attack US territory, and it will not do so in the future." At a press conference from his Mar-a-Lago resort in Florida, US President Donald Trump sought to justify the attack, alleging Cuba was being used a base by "foreign powers". "They've allowed their territory to be used as a base for espionage and other menacing activities by foreign powers against America," Trump said. He also warned Havana against any retaliation. (AFP, additional reporting by Reuters)
-
-
----
-### Coleman Wong secures direct Australian Open entry
-
-*2026-12-28 22:38*
-
-Hong Kong’s top-ranked men’s tennis player Coleman Wong has earned direct entry into the main draw of the up...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883169_1_20261228222711.jpg&q=75"></div>
-
-Coleman Wong has been competing at senior Grand Slam level since 2024. File photo: Reuters
-
-Hong Kong’s top-ranked men’s tennis player Coleman Wong has earned direct entry into the main draw of the upcoming Australian Open. In doing so, he becomes the first man from the SAR in the Open Era to reach a Grand Slam singles main draw by world ranking. The 22-year-old, currently ranked 85th by the ATP, has been competing at senior Grand Slam level since 2024. His standout run came at the 2025 US Open, where he reached the third round before losing to Andrey Rublev in five sets. Wong is scheduled to play in the 2027 Clearwater Bay Champions Cup – Men’s Doubles Invitational on January 2, followed by the ATP 250 Hong Kong Tennis Open which begins on January 3 at Victoria Park Tennis Court, before heading to Melbourne. The Australian Open main draw starts on January 17.
-
-
----
-### Worker dies after retaining wall collapse in Sha Tin
-
-*2026-12-28 21:33*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883162_1_20261228203259.jpg&q=75"></div>
-
-Police say the man was certified dead at the scene. File photo: RTHK
-
-Police said a worker in his 40s died on Monday after a retaining wall collapsed in Sha Tin. Officers received reports of a landslide at Fu Yung Pei village on Fei Ngo Shan Road at around 5pm. Five workers were carrying out retaining wall works when it collapsed. The victim was trapped beneath falling mud and rocks. He was certified dead at the scene. The Labour Department said it immediately sent staff to the site and is investigating the cause of the incident.

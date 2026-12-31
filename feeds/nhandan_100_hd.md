@@ -1210,12 +1210,6 @@ VinaCapital提及的另一项新动力是人工智能（AI），其有望提升�
 
 12月28日下午，越南政府总理黎明兴离开中国广西壮族自治区桂林市，结束出席湄公河—澜沧江合作第五次领导人会议之行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo1isEihuq7s68KPm5ONcxA2HkO3i02eaoDnB-9VyY4dbg%2F01-9522.jpg.webp&q=75"></div>
-
-2026年12月31日星期四 11:37
-
-12月30日下午，越共中央宣教部同文化体育与旅游部、越南新闻工作者协会和越南出版协会在河内召开2026年全国新闻出版工作会议。越共中央政治局委员、中央书记处书记、中央宣教部部长郑文决出席并主持会议。
-
 標籤：政府总理、黎明兴、湄公河—澜沧江合作第五次领导人会议、中国广西、'政府总理、中国广西'
 
 
@@ -2281,12 +2275,6 @@ AI不仅能够从多个维度收集客户信息，还具备数据分类、分析
 *2026-12-31 09:01｜更新：2026-12-31 11:36｜Nhan Dan Online*
 
 2026年12月31日上午，越南国家银行所公布的越盾对美元的中心汇率为25702。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw3MBbRJSwBk_POM8_ENc1DJpCk1RNfCdzf9gd5gFU7d6Q%2F1.png.webp&q=75"></div>
-
-2026年12月31日星期四 18:59
-
-2026年，越南证券市场留下了多个值得关注的重要发展印记，包括富时罗素（FTSE Russell）正式将越南市场升级为“次级新兴市场”、IPO活动回暖、VN-Index创下历史新高，以及证券交易所重组迈出新步伐等。
 
 標籤：中心汇率、越南外汇、'中心汇率、越南外汇'
 

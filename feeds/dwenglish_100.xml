@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-31T13:45:00+00:00</updated>
+  <updated>2026-12-31T14:45:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/the-world-celebrates-beethoven-s-bicentennial/a-80278947?maca=en-rss-en-all-1573-rdf</id>
+    <title>The world celebrates Beethoven's bicentennial</title>
+    <updated>2026-12-31T14:45:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The bicentennial of Beethoven's passing will be marked by extraordinary concerts, fresh perspectives, and an exploration of why the composer's music remains so compelling.
+</p>]]></content>
+    <link href="https://www.dw.com/en/the-world-celebrates-beethoven-s-bicentennial/a-80278947?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The bicentennial of Beethoven's passing will be marked by extraordinary concerts, fresh perspectives, and an exploration of why the composer's music remains so compelling.</summary>
+    <category term="Culture"/>
+    <published>2026-12-31T14:45:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/why-the-synthesizer-is-the-2027-instrument-of-the-year/a-80273830?maca=en-rss-en-all-1573-rdf</id>
+    <title>Why the synthesizer is the 2027 Instrument of the Year</title>
+    <updated>2026-12-31T14:45:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The synthesizer is a pop music mainstay that is being celebrated in Germany throughout 2027 for bringing people and cultures together. And anyone can play.
+</p>]]></content>
+    <link href="https://www.dw.com/en/why-the-synthesizer-is-the-2027-instrument-of-the-year/a-80273830?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The synthesizer is a pop music mainstay that is being celebrated in Germany throughout 2027 for bringing people and cultures together. And anyone can play.</summary>
+    <category term="Culture"/>
+    <published>2026-12-31T14:45:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/hungary-man-shoots-dead-9-year-old-roma-girl/a-80326055?maca=en-rss-en-all-1573-rdf</id>
     <title>Hungary: Man shoots dead 9-year-old Roma girl</title>
@@ -858,17 +880,6 @@
     <published>2026-12-15T22:06:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/how-germany-wants-to-attract-more-people-to-voluntary-service/a-80220322?maca=en-rss-en-all-1573-rdf</id>
-    <title>How Germany wants to attract more people to voluntary service</title>
-    <updated>2026-12-15T19:15:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Each year, tens of thousands of young people in Germany participate in voluntary service programs. The number could be higher if conditions were better, but the government's reform plans have met met with skepticism.
-</p>]]></content>
-    <link href="https://www.dw.com/en/how-germany-wants-to-attract-more-people-to-voluntary-service/a-80220322?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Each year, tens of thousands of young people in Germany participate in voluntary service programs. The number could be higher if conditions were better, but the government's reform plans have met met with skepticism.</summary>
-    <category term="Germany"/>
-    <published>2026-12-15T19:15:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-all-1573-rdf</id>
     <title>EU sanctions bar Russia's flag and anthem at sports events</title>
     <updated>2026-12-15T10:52:00+00:00</updated>
@@ -1098,16 +1109,5 @@
     <summary>People around the world are having less sex and fewer children. Researchers believe that such factors as smartphones, pornography and sex dolls may be partly to blame.</summary>
     <category term="Science"/>
     <published>2026-12-06T06:19:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/ai-and-economic-stagnation-reshape-employment-prospects-for-youths/a-80117686?maca=en-rss-en-all-1573-rdf</id>
-    <title>AI and economic stagnation reshape employment prospects for youths</title>
-    <updated>2026-12-05T12:11:00+00:00</updated>
-    <content type="html"><![CDATA[<p>As millions of youths struggle to find a foothold in work and education prospects, advocates say targeted training, better entry-level opportunities and stronger support for entrepreneurs can help bridge the gap.
-</p>]]></content>
-    <link href="https://www.dw.com/en/ai-and-economic-stagnation-reshape-employment-prospects-for-youths/a-80117686?maca=en-rss-en-all-1573-rdf"/>
-    <summary>As millions of youths struggle to find a foothold in work and education prospects, advocates say targeted training, better entry-level opportunities and stronger support for entrepreneurs can help bridge the gap.</summary>
-    <category term="Business"/>
-    <published>2026-12-05T12:11:00+00:00</published>
   </entry>
 </feed>

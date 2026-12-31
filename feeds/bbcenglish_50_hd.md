@@ -46,11 +46,11 @@ Oil prices jump more than 6% on the reports that the US president discussed resu
 
 
 ---
-### Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold
+### Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way
 
-*2026-12-31 11:25*
+*2026-12-31 14:55*
 
-The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.
+A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.
 
 
 ---
@@ -198,11 +198,19 @@ Social media users contacted the police after Clarke posted footage of himself d
 
 
 ---
-### New year flu surge possible in England after Christmas meet-ups, despite fall in cases
+### Crowd cheers as off-duty officer detains suspect
 
-*2026-12-31 10:50*
+*2026-12-31 12:18*
 
-Fewer people were in hospital with flu last week in England but cases could pick up again after the festive celebrations, say experts.
+Police say the teenager was being chased by a beat officer on a bicycle.
+
+
+---
+### 'Sabotage' ruled out after HMS Glasgow warship flooded
+
+*2026-12-31 11:49*
+
+'Hostile activity' ruled out after HMS Glasgow warship flooded
 
 
 ---
@@ -227,14 +235,6 @@ The payout for Denise Coates, who founded the firm in 2000, comes as profits dro
 *2026-12-31 06:08*
 
 The hospital risks losing accreditation for specialist blood cancer treatment if improvements are not made.
-
-
----
-### Reform says it would sell Channel 4 to help fund stripped back
-
-*2026-12-31 08:54*
-
-Nigel Farage's party wants to abolish the licence fee and stop government plans to charge every household an annual £150.
 
 
 ---
@@ -278,19 +278,19 @@ Life takes a sudden turn. Two strangers find love and joy while living with Park
 
 
 ---
-### Farke signs new Leeds deal until 2029
-
-*2026-12-31 13:59*
-
-Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.
-
-
----
 ### Man Utd have clicked under Pochettino - Mainoo
 
 *2026-12-31 12:00*
 
 It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally "clicked".
+
+
+---
+### Farke signs new Leeds deal until 2029
+
+*2026-12-31 13:59*
+
+Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.
 
 
 ---

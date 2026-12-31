@@ -80,6 +80,86 @@
 
 
 ---
+### 送舊迎新共赴2027 西灣湖除夕演唱會開唱
+
+*2026-12-31 22:23｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b66c66ea2a6e7a75da1938de67979ca1.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/79079d3cd09d88f3cc230787f59e438c.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f29a6947cff3777cbce89b9e63c44728.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b8e26cedeadd71af9c738f2cc0a9ae55.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b4f07fb0b4af378be97692e54e6d34f7.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ee3a42f5e5dad20c6e20c3ace152e77a.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3f283134983b99a2358f7eb8f227b7ed.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/85b1b17bdacb10af74aa240076468547.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a7fef3d751d618f177a262af6d74beef.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d2e9288df0ad81afbc1e8d4de9031343.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1a8d17877ca7e871dc24ae96d198ea35.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/23982d9f86c47ae5ccd7caa3b3bf4f25.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d8dea98ff2eea2f9697077aa8e336161.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1d9d1e060f2e82cb31ce4f3f2be70cd5.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/dca148b6a804b306c1b68ad758270eb8.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 今日(31日)除夕夜，本澳多處舉辦倒數跨年活動，其中設在西灣湖廣場的“2026澳門除夕倒數演唱會”，有來自內地、香港及本澳的多名歌手和樂隊表演，以歌聲陪伴市民和旅客，一同倒數迎接2027年。
+
+西灣湖廣場除夕倒數演唱會晚上 10時上演，活動開場前 2小時開放公眾入場，入夜後現場人流越聚越多，不少樂迷一早到場霸位，手持燈牌和橫幅為心儀歌手打氣，氣氛熱鬧。
+
+觀眾江小姐希望 2027年考研一戰成名，並祝家人與大家健康平安。她又稱現場秩序和氛圍好，工作人員亦很熱情，滿意整體安排；高中生盧同學和黎同學表示，整體氣氛唔錯，特意和朋友前來倒數湊熱鬧，又稱希望身體健康、發達同長高，亦期望自己踢波技術更上一層樓。
+
+旅客白小姐稱，得知偶像來澳跨年演唱消息後，立刻續簽旅遊簽注，並與熟悉的“粉絲朋友”前來跨年，她形容現場人潮超出想像，心情既興奮又期待，希望和偶像一同跨年。旅客羅小姐稱，今天天氣舒爽、舞台開闊，現場氣氛相當熱烈。
+
+因應除夕倒數活動，西灣湖廣場周邊多條道路實施臨時交通管制，現場有警員在場指揮及疏導交通，秩序大致良好。(郭錦冰 黃翠婷)
+
+
+---
+### 金光大道跨年人流眾 部分路段封路限行
+
+*2026-12-31 22:46｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f288756f5f398c221c4901dd5ad9cb1f.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d287288958f82a3e3424160b1c7ea349.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3807d17d88d1cca3dd6398ee98156ab2.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a89e76b27f26c2443f59244b51e179f4.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c703b41984c57d35216045e7f484ebc7.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a45ca339859f1d9d6e8edbf88764797e.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/54f7c55ad95a0ac00c0c50edeeb7953b.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/383dd92d7b1aecc2eeaafca0a4810b4c.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f683c6e5b925a26b7d5a26a151cbad78.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/bf749a7572f929fc275127dbaa916b77.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6a0bff0690ed6472b5fe9db45176923d.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 路氹城金光大道除夕夜設有跨年倒數活動，踏入元旦時將上演煙花匯演和無人機表演，與市民及旅客共迎 2027年。
+
+不少市民旅客提早到場等待觀賞表演，現場人山人海。路氹金光大道晚上 8時至翌日凌晨 4時實施行人管制、晚上 9時至翌日凌晨 4時實施車輛限制通行及封路措施。現場架設圍欄，多名警員在場維持秩序，現場秩序大致井然。
+
+有佛山旅客特意來澳跨年，觀賞煙花和無人機表演，他認為澳門節慶氣氛很好，金光大道一帶人流非常多，特意提早到場霸位，十分期待煙花表演；浙江旅客徐先生稱，透過社交平台得悉跨年活動，認為現場人流較預期多，整體秩序良好和指示清晰，期望新一年身體健康、開心快樂。(李美琪 黃翠婷)
+
+
+---
 ### 岑浩輝：推動經濟適度多元發展取得新突破
 
 *2026-12-31 19:07｜澳廣視 TDM（澳門廣播電視）*
@@ -112,35 +192,11 @@
 
 
 ---
-### 氹仔倒數晚會人氣旺 共度除夕跨年同歡
-
-*2026-12-31 21:42｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a54836b60627b8848d7d1b67c175b256.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/65412ec303b19e68a001799d98c96d64.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/658d43819a7051e94641c5840768fc1c.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9d6ace0ed56df011b2cd467464a4764f.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/fa52af4a56c8946fea264e7c48895534.jpg?w=800&ssl=1&quality=70"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b30f51f6dbcf71b8ceb0a15db2cf5a47.jpg?w=800&ssl=1&quality=70"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/580ec4ced69e6538f23d60fea43ba926.jpg?w=800&ssl=1&quality=75"></div>
-
-(澳門電台消息) 2026氹仔除夕倒數晚會正在龍環葡韻舉行，多位港澳歌手及藝團輪番獻技，吸引不少人到場共度除夕夜。
-
-現場設有特色文化攤位，印度、菲律賓、越南及緬甸居澳社群展示當地的傳統服飾、旅遊資訊和售賣特色小食等。街坊葉小姐表示，在龍環葡韻舉辦這類大型活動十分合適，現場充滿濃厚的節日氛圍。在澳就讀的內地大學生首次在澳跨年，認為澳門的節日氣氛較內地濃厚，剛才在攤位品嚐到印度美食，覺得極具特色。首次來澳跨年的香港旅客分享，2026年過得不太順利，準備在倒數一刻挑戰西班牙跨年習俗，祈求新一年帶來好運。(蔡宛凌 黃翠婷)
-
-
----
 ### 琴澳聯動疏導除夕客流 橫琴凌晨增接駁巴
 
 *2026-12-31 17:57｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c4826959e7f284f17d372e0c2a1e2ca2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc4826959e7f284f17d372e0c2a1e2ca2.jpg&q=75"></div>
 
 (澳門電台消息) 除夕夜，橫琴口岸預料將迎來離澳客流集中通關高峰，橫琴粵澳深度合作區執行委員會與澳門特區政府共同啟動琴澳應對橫琴口岸客流高峰協調聯動機制，優化交通運力。
 
@@ -154,21 +210,21 @@
 
 *2026-12-31 16:16｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc6bfef1a71123106ceb801355bb5ccf8.jpg&q=65"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c6bfef1a71123106ceb801355bb5ccf8.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F47a7de2f712c876d1a7fe5392c404e53.jpg&q=55"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/47a7de2f712c876d1a7fe5392c404e53.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F61fb42f2d10e88aeebe0560d57661a94.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/61fb42f2d10e88aeebe0560d57661a94.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Febbad963e9eee653223ecf73902e59df.jpg&q=55"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ebbad963e9eee653223ecf73902e59df.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff67c9214f52d685b564e5323b1fe7c46.jpg&q=60"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f67c9214f52d685b564e5323b1fe7c46.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbaa58dd1bee53bb9c3590a85e4fb6f6f.jpg&q=65"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/baa58dd1bee53bb9c3590a85e4fb6f6f.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F83032f824020ba378d546a572754c527.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/83032f824020ba378d546a572754c527.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F892c49a617031f708eb397b461b4e874.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/892c49a617031f708eb397b461b4e874.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 橫琴粵澳深合區印發進一步支持澳資商業企業發展的扶持辦法，新政策有效期至 2029年 12月31日，涵蓋租金、裝修、品牌落地、宣傳推廣及參展等 8個方面。
 
@@ -204,17 +260,55 @@
 
 
 ---
-### 習近平向港澳台同胞致新年祝福
+### 習近平:持之以恆推進全面從嚴治黨
 
-*2026-12-31 19:52｜澳廣視 TDM（澳門廣播電視）*
+*2026-12-31 22:36｜澳廣視 TDM（澳門廣播電視）*
 
-國家主席習近平出席全國政協新年茶話會，向全國各族人民及港澳台同胞，致以新年祝福；並表示明年要堅持穩中求進工作總基調，及更好統籌國內國際兩個大局等，以實際行動迎接中共二十一大勝利召開。
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f33b0517f62ee7fdda82bca8c5b08db0.jpg?w=800&ssl=1&quality=75"></div>
 
-央視報道，全國政協今日上午舉行新年茶話會，中共中央總書記、國家主席、中央軍委主席習近平，及國務院總理李強等人出席。習近平在會上向全國各族人民及港澳台同胞，致以新年祝福。
+(澳門電台消息) 明日 (2027年1月1日)出版的新一期《求是》雜誌，將發表中共中央總書記、國家主席、中央軍委主席習近平題為《深入學習貫徹黨二十屆五中全會精神》的文章，強調持之以恆推進全面從嚴治黨反映了全黨的共同意志和全國人民的共同期盼，是勢之必然的戰略抉擇，而決不是權宜之計。
 
-習近平指出，2026年是“十五五”開局之年，國家經濟穩健前行，動能向新，結構向優態勢更趨明顯，新質生產力引領帶動作用增強，改革開放不斷深化，民生保障力度加大，社會大局保持穩定，實現“十五五”良好開局。
+文章指出，黨的十八大以來，管黨治黨不可謂不嚴，懲治腐敗力度不可謂不大，但至今仍有不少幹部被查處，說明黨反腐敗能力在提升、成效很顯著；反腐敗鬥爭形勢嚴峻複雜，清除存量、遏制增量必須持續努力、久久為功。反腐敗鬥爭永遠在路上，沒有休止符。
 
-習近表示，2027年將召開第二十一次全國代表大會，是黨和國家政治生活中一件大事，要堅持穩中求進工作總基調，統籌推進“五位一體”總體佈局，協調推進“四個全面”戰略佈局，更好統籌國內國際兩個大局，更好統籌發展和安全，推動經濟持續向新向優向好發展，保持社會和諧穩定，以實際行動迎接中共二十一大勝利召開。
+文章指出，黨的十八大以來黨和國家事業取得歷史性成就、發生歷史性變革，全面從嚴治黨發揮了根本保障作用，“妨礙發展論”顯然與事實不符。全面從嚴治黨是糾偏治亂，堅決整治一切不正之風和腐敗現象，保護公平競爭的市場環境，阻止將不法利益摻雜其中、損害人民根本利益的有害經濟行為。(黃彩嬋 蔡宛凌)
+
+
+---
+### 關閘口岸及嶺南大廈一帶將滅蚊
+
+*2026-12-31 22:06｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/979a8499bc683c9c05432acd695deec4.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5f8ba488714a9daad3f25de29139d467.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 衛生局接獲內地通報 1例曾訪澳的基孔肯雅熱確診病例，近日將聯同相關場所管理實體於關閘口岸及嶺南大廈附近一帶風險區域滅蚊，風險區域100米半徑範圍列為今次滅蚊範圍。
+
+當局提醒居民注意有關安排並共同採取預防措施，加強防範蚊媒傳染病。(黃翠婷 黃彩嬋)
+
+
+---
+### 氹仔倒數晚會人氣旺 共度除夕跨年同歡
+
+*2026-12-31 21:42｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a54836b60627b8848d7d1b67c175b256.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/65412ec303b19e68a001799d98c96d64.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/658d43819a7051e94641c5840768fc1c.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9d6ace0ed56df011b2cd467464a4764f.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/fa52af4a56c8946fea264e7c48895534.jpg?w=800&ssl=1&quality=70"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b30f51f6dbcf71b8ceb0a15db2cf5a47.jpg?w=800&ssl=1&quality=70"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/580ec4ced69e6538f23d60fea43ba926.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 2026氹仔除夕倒數晚會正在龍環葡韻舉行，多位港澳歌手及藝團輪番獻技，吸引不少人到場共度除夕夜。
+
+現場設有特色文化攤位，印度、菲律賓、越南及緬甸居澳社群展示當地的傳統服飾、旅遊資訊和售賣特色小食等。街坊葉小姐表示，在龍環葡韻舉辦這類大型活動十分合適，現場充滿濃厚的節日氛圍。在澳就讀的內地大學生首次在澳跨年，認為澳門的節日氣氛較內地濃厚，剛才在攤位品嚐到印度美食，覺得極具特色。首次來澳跨年的香港旅客分享，2026年過得不太順利，準備在倒數一刻挑戰西班牙跨年習俗，祈求新一年帶來好運。(蔡宛凌 黃翠婷)
 
 
 ---
@@ -234,7 +328,7 @@
 
 *2026-12-31 20:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/10db7785fe024b9a09fa1fd41cdb4280.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F10db7785fe024b9a09fa1fd41cdb4280.jpg&q=75"></div>
 
 (澳門電台專稿) 北京為落實營商改革，推出十大專項行動，當中首項核心舉措“局處長走流程”，組織近 900名局、處長親身體驗政務辦事過程，已解決逾千個政務難題，大幅提升政務效率和營商環境。請點擊收聽鄭婉英報道。
 
@@ -244,7 +338,7 @@
 
 *2026-12-31 20:14｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/db443f0f25eb7ffeb4b2daa30fd5abfc.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdb443f0f25eb7ffeb4b2daa30fd5abfc.jpg&q=75"></div>
 
 (澳門電台消息) 澳門中聯辦主任鄭新聰發表 2027年新年獻詞，全文如下:
 
@@ -280,7 +374,7 @@
 
 *2026-12-31 19:52｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4d2ff12d0195c2798c3f45df49157751.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4d2ff12d0195c2798c3f45df49157751.jpg&q=75"></div>
 
 (澳門電台消息) 外交部駐澳門特派員公署特派員卞立新發表 2027年元旦賀詞，全文如下：
 
@@ -404,7 +498,7 @@
 
 *2026-12-31 18:28｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F910502b954552c1d79e2f231229d943a.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/910502b954552c1d79e2f231229d943a.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 國防部新聞發言人張曉剛在例行記者會上表示，日本政府修訂“安保三文件”，妄圖進一步擺脫戰後體制束縛，朝著全面強軍擴武、打造戰時體制加速轉變，對外釋放極其危險的信號，嚴重違背日方應遵守的國際義務，嚴重威脅地區和平穩定，嚴重挑戰戰後國際秩序。中方對此強烈不滿，已向日方提出嚴正交涉。
 
@@ -416,7 +510,7 @@
 
 *2026-12-31 17:44｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4cc5515bb3e3bf73491c6326877ff316.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4cc5515bb3e3bf73491c6326877ff316.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 全國政協舉行新年茶話會。中共中央總書記、國家主席、中央軍委主席習近平發表重要講話。
 
@@ -442,7 +536,7 @@
 
 *2026-12-31 17:23｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F754c53678e6982d40f262ca7511cb9bd.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/754c53678e6982d40f262ca7511cb9bd.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 氣象局表示，一道冷鋒正逐漸移近華南沿岸，預料本澳未來 2天氣溫顯著下降及北風頗大，預測明日(1月 1日)晚間最低溫降至約 14℃，週日(1月3日)最低溫進一步降至 11℃，溫度體感會較實際溫度更低。
 
@@ -454,7 +548,7 @@
 
 *2026-12-31 17:22｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb708a5fb1f5fa1d8cb94ea8d94af5b5c.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b708a5fb1f5fa1d8cb94ea8d94af5b5c.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 今日是除夕(12月31日)，治安警公布，截至下午 5時，本澳各口岸共有近 43.7萬人次出入境，其中入境逾 25.7萬人次。
 
@@ -466,7 +560,7 @@
 
 *2026-12-31 17:13｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd8f5de11fd94a563fabd06f8c7f17663.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d8f5de11fd94a563fabd06f8c7f17663.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 據報美國總統特朗普簽署法案，禁止中國汽車進入美國市場。在北京，外交部發言人毛寧表示，美方違背市場經濟規律，泛化國家安全概念，將經貿問題政治化、武器化，中方強烈不滿、堅決反對。這種保護主義措施，破壞全球產供鏈穩定。中方將堅決維護自身的正當合法權益。
 
@@ -478,7 +572,7 @@
 
 *2026-12-31 17:04｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F39d96b16038f2f6b064d1474370afb50.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/39d96b16038f2f6b064d1474370afb50.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 涉嫌由泰國偷運約 8公斤大麻來澳的 38歲內地男子，被羈押候審。
 
@@ -492,7 +586,7 @@
 
 *2026-12-31 16:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1c827de4ef8e3dc627681f1c34500119.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1c827de4ef8e3dc627681f1c34500119.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 青洲東街悅暉護養院 17名院友集體感染流感樣疾病，全部患者已就醫，其中 5人需住院治療，病情穩定，無其他嚴重併發症的情況。
 
@@ -504,7 +598,7 @@
 
 *2026-12-31 15:40｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4020f37f24ebdaea4039bf1c0fb811c9.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4020f37f24ebdaea4039bf1c0fb811c9.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 明年(2027年)全國人大會議將於 3月 5日在北京召開，全國政協會議則於 3月 4日召開。
 
@@ -518,7 +612,7 @@
 
 *2026-12-31 15:32｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1b03ec70b13d0a1e4cf48ccf9c7b87b6.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1b03ec70b13d0a1e4cf48ccf9c7b87b6.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 今年(2026年)經橫琴口岸出入境的澳門居民突破 1,000萬人次，同比增長 31.9%，佔口岸客流總數 26.4%，是橫琴口岸開通以來，澳門居民年通關量首次突破千萬人次。
 
@@ -566,7 +660,7 @@
 
 *2026-12-31 14:52｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe6e76e4fa6c7fab8c77c8249ac0cc574.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e6e76e4fa6c7fab8c77c8249ac0cc574.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 國務院總理李強簽署國務院令，公布《反間諜法實施條例》明年 (2027年) 2月1日起生效。
 
@@ -580,11 +674,11 @@
 
 *2026-12-31 14:05｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe88879fc8f9cc2081a871f93d6913951.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e88879fc8f9cc2081a871f93d6913951.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbd6e32a8b7d65f35dc1f8069f4d23d36.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/bd6e32a8b7d65f35dc1f8069f4d23d36.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F00cba267deff6488ff475261c3eab91c.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/00cba267deff6488ff475261c3eab91c.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 英格蘭超級足球聯賽，曼聯主場兩球淨勝新特蘭，今季首次連勝。榜首阿仙奴作客 2:1反勝富咸，領先優勢擴大至 6分。利物浦作客 5:2反勝阿士東維拉。車路士作客 4:0大勝榜尾的葉士域治。
 
@@ -596,7 +690,7 @@ NBA常規賽，底特律活塞主場 115 : 97撃敗新奧爾良鵜鶘，拿到 3
 
 *2026-12-31 13:53｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff585f9484b66667c3aa05fde684046c5.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f585f9484b66667c3aa05fde684046c5.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 日本新潟市有 3車發生碰撞，其中 1輛車上 4名香港遊客 3死 1人重傷。據報死者包括 1名 4歲女童。
 
@@ -610,7 +704,7 @@ NBA常規賽，底特律活塞主場 115 : 97撃敗新奧爾良鵜鶘，拿到 3
 
 *2026-12-31 13:44｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe375ab8e521f8340207cb425d355b672.jpg&q=60"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e375ab8e521f8340207cb425d355b672.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 養老金及殘疾金受益人明日(2027年 1月 1日)起至 3月底，可辦理在生證明，涉及約 18.3萬人。
 
@@ -624,9 +718,9 @@ NBA常規賽，底特律活塞主場 115 : 97撃敗新奧爾良鵜鶘，拿到 3
 
 *2026-12-31 13:43｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F67afec07fe1859fd8a84ffff160bb9b3.jpg&q=40"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/67afec07fe1859fd8a84ffff160bb9b3.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fea10d8a0e9cd7d8b22a9bd2ef0aefa60.jpg&q=45"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ea10d8a0e9cd7d8b22a9bd2ef0aefa60.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 旅遊局宣布，明天(2027年 1月 1日)起推出香港國際機場至澳門的跨境巴士車票優惠，鼓勵到訪香港的國際旅客延伸行程至澳門，持續拓展客源。優惠期至明年(2027年) 12月 31日，合資格旅客可不限次數獲享優惠。
 
@@ -640,7 +734,7 @@ NBA常規賽，底特律活塞主場 115 : 97撃敗新奧爾良鵜鶘，拿到 3
 
 *2026-12-31 13:36｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F53393c95dace504f5a5b00f102330410.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/53393c95dace504f5a5b00f102330410.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 中方未來 2年暫緩對加拿大部分關稅措施。
 
@@ -748,15 +842,15 @@ NBA常規賽，底特律活塞主場 115 : 97撃敗新奧爾良鵜鶘，拿到 3
 
 *2026-12-31 13:10｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F634274af8e57da8c63d75aed0d0cc6e8.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/634274af8e57da8c63d75aed0d0cc6e8.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5757d9d63050185cb01036a252cdb9e1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5757d9d63050185cb01036a252cdb9e1.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa0a3eb477272c84a26d990baec469b8d.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a0a3eb477272c84a26d990baec469b8d.jpg?w=800&ssl=1&quality=70"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F08df357788bdc7f66b0259cedc740252.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/08df357788bdc7f66b0259cedc740252.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa17156998a33ffdd4420a4dfa1f5863d.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a17156998a33ffdd4420a4dfa1f5863d.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 今日(12月 31日)是除夕，中區一帶人流不少。一家大細來澳的香港旅客文先生稱，澳門街道、建築均別具古韻，已計劃乘坐發財巴，期望新一年(2027年)能發財；亦有黑龍江旅客來澳“避寒”，認為澳門的節慶氛圍濃厚，街道乾淨整齊，體驗到跟家鄉不一樣的冬日。
 
@@ -770,56 +864,8 @@ NBA常規賽，底特律活塞主場 115 : 97撃敗新奧爾良鵜鶘，拿到 3
 
 *2026-12-31 12:38｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa202aaf0cdde7471d0e6192c94b4f262.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a202aaf0cdde7471d0e6192c94b4f262.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 印尼東爪哇省以南海域發生 6.8級地震，氣象部門稱，地震沒有海嘯風險。
 
 地震發生於本澳時間早上 10時 16分，震央距離東爪哇省圖隆阿貢縣 178公里，震源深度約 10公里。當局稱可能發生餘震，提醒民眾保持警惕。 (鄭婉英 何嘉敏)
-
-
----
-### 新年戲曲晚會北京舉行 習近平出席觀看
-
-*2026-12-31 12:31｜澳廣視 TDM（澳門廣播電視）*
-
-2027年新年戲曲晚會，周三晚在國家大劇院舉行，國家主席習近平等黨和國家領導人，同北京各界群眾一同觀看演出，迎接新年的到來。
-
-國家主席習近平、國務院總理李強、全國人大常委會委員長趙樂際等黨和國家領導人，周三晚約7時45分，來到國家大劇院晚會現場，全場響起熱烈掌聲。
-
-由器樂演奏《鑼鼓賀新春》拉開晚會序幕，包括京劇聯唱《藝苑青秀》，崑曲《玉簪記》選段，名劇名段《徽漢合流匯皮黃》，餘韻悠長的戲歌《戲傳千載》將晚會氣氛推向高潮，藝術家們的精彩表演贏得全場喝彩和熱烈掌聲。
-
-
----
-### 今年破多項氣象紀錄 料成1952年以來最熱
-
-*2026-12-31 12:29｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F893b1643da608045ecc9b71f64776cbb.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F520bee14a48267bf469042a0498ec5cc.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F126a0566161999c25531afc3fd92bf98.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe89b2814e857825c6eaa9a4ee57c8a0d.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5ca0f96131317e6093338ba893d005ae.jpg&q=75"></div>
-
-(澳門電台消息) 氣象局回顧今年(2026年)澳門天氣時指出，在超強厄爾尼諾及全球暖化背景下，本澳今年多項氣象紀錄被打破，是 2015年以來首次全年無 8號風球，但暴雨警告則打破發出次數及最晚發出紀錄。
-
-氣象局指出，今年西北太平洋雖有 32個熱帶氣旋生成，但僅有 3個進入南海並影響本澳，較氣候值偏少 2.2個，最高只發出 3號風球。暴雨警告次數則創現行系統生效以來新高，全年共發出 54次，包括 10次紅雨，本月(12月)更發出最晚的暴雨警告，今年總降雨量偏多達 2,707.6毫米。降雨日數共 125天，最高日降雨量於 7月 20日錄得 151.2毫米，而 7 月及本月(12月)總雨量均創同期新高。
-
-氣溫方面，今年最高氣溫於 8月 9日和 10日錄得 35.9℃，年平均氣溫為 23.7℃，較氣候平均值高 0.9℃，很大機會成為自 1952年以來最熱年份，其中 10月為有紀錄以來最暖。全年寒冷日數僅 22天，大幅減少，最低氣溫則於 12月 21日錄得 7℃。氣象局強調，將持續強化預警服務，包括增建監測站等，應對極端天氣。
-
-氣象局預料，當前超強厄爾尼諾現象正釋放海洋熱量，進一步加劇高溫與極端天氣，相關影響將持續至 2027年。 (陳嘉信 李芬艷)
-
-
----
-### 六王表演賽：梅斯迪擊敗迪祖高域奪冠
-
-*2026-12-31 12:10｜澳廣視 TDM（澳門廣播電視）*
-
-在沙特阿拉伯舉行的六王大滿貫網球表演賽，意大利的梅斯迪盤數2比1擊敗塞爾維亞的迪祖高域，奪得冠軍
-
-戴頭巾的梅斯迪以替補身份參賽表現亮眼，上仗爆冷擊敗強敵西班牙的艾卡拿斯，決賽面對迪祖高域，首盤發揮穩定，單手的反手擊球得分，先贏一盤6比2，梅斯迪狀態火熱，多板看似失分的球都救到，第二盤一度領先5比3，但迪祖高域經驗豐富，連追四局，以7比5扳平大分，決勝盤迪祖高域早段破發，不過梅斯迪及時反撲，雙方鬥至決勝局，梅斯迪率先來到冠軍點，以發球迫使迪祖高域失誤，最終梅斯迪贏細分7比4，盤數險勝2比1奪得冠軍，獲得600萬美元，折合約4千8百萬澳門元獎金
-
-至於季軍戰，深藍衫的艾卡拿斯對世界第一的薛華利夫，艾卡拿斯全面控制戰局，首盤贏6比3，第二盤艾卡拿斯越打越順，反手接發球結束比賽，再贏6比1，僅花49分鐘，直落兩盤擊敗薛華利夫，得到季軍
