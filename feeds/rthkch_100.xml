@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-31T09:27:00+08:00</updated>
+  <updated>2026-12-31T09:36:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,23 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883483-20261231.htm</id>
+    <title>內地股市初段變動不大</title>
+    <updated>2026-12-31T09:36:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883483_1_20261231093701.jpg&q=75"/>
+</p>
+<p>上證綜合指數較早時報3585點，升2點，升幅0.06%。（港台圖片）
+</p>
+<p>滬深股市在今年最後一個交易日，開市初段變動不大。 上證綜合指數較早時報3585點，升2點，升幅0.06%。 深證成份指數報10346點，升22點，升幅0.22%。 創業板指數報2197點，升2點，升幅0.12%。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883483-20261231.htm"/>
+    <summary>滬深股市在今年最後一個交易日，開市初段變動不大。 上證綜合指數較早時報3585點，升2點，升幅0.06%。 深證成份指數報10346點，升22點，升幅0.22%。 創業板指數報2197點，升2點，升幅0.12%。 編輯：方嘉莉</summary>
+    <published>2026-12-31T09:36:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883482-20261231.htm</id>
     <title>港股半日市　恒指競價時段跌150點</title>
-    <updated>2026-12-31T09:27:00+08:00</updated>
+    <updated>2026-12-31T01:27:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883482_1_20261231092533.jpg&q=75"/>
 </p>
 <p>港股除夕半日市，恒生指數競價時段報22573點，跌150點，跌幅0.66%。（港台圖片）
@@ -27,7 +41,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883481-20261231.htm</id>
     <title>人民幣兌美元中間價再創近4年半高位</title>
-    <updated>2026-12-31T09:22:00+08:00</updated>
+    <updated>2026-12-31T01:22:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883481_1_20261231092117.jpg&q=75"/>
 </p>
 <p>人民幣中間價報6.6988兌1美元，再創近4年半高位。（港台圖片）
@@ -41,7 +55,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883479-20261231.htm</id>
     <title>台股初段跌逾1%</title>
-    <updated>2026-12-31T09:20:00+08:00</updated>
+    <updated>2026-12-31T01:20:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883479_1_20261231090845.jpg&q=75"/>
 </p>
 <p>台灣加權指數較早時報38550點，跌525點，跌幅1.35%。（港台圖片）
@@ -55,8 +69,11 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883480-20261231.htm</id>
     <title>俄國防部通報稱於特別軍事行動交火線臨時停火</title>
-    <updated>2026-12-31T09:09:00+08:00</updated>
-    <content type="html"><![CDATA[
+    <updated>2026-12-31T01:56:46.444533+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883480_1_20261231093930.jpg&q=75"/>
+</p>
+<p>通報說如果烏克蘭違反停火規定，俄羅斯武裝力量將予以迴應。（法新社資料圖片）
+</p>
 <p>俄羅斯國防部在當地星期四凌晨通報，自當日零時1分至2027年1月2日零時1分，俄軍在特別軍事行動的整條交火線上臨時停火。 通報說，特別軍事行動區域內的俄羅斯聯合部隊集群指揮部，已經下達命令，要求在有關時段內，確保整條接觸線全面停火，並停止對烏克蘭領土的縱深打擊。停火期間，俄羅斯武裝力量將於烏克蘭全境停止一切炮擊、導彈襲擊、空襲，停止使用各類長程高精準度武器及無人機。 通報又說，如果烏克蘭武裝力量在特別軍事行動區域內，違反停火規定，或試圖攻擊俄方住宅區與設施，俄羅斯武裝力量將予以迴應。
 </p>]]></content>
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883480-20261231.htm"/>
@@ -66,7 +83,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883475-20261231.htm</id>
     <title>韓國12月CPI按年升2.9%　高過預期</title>
-    <updated>2026-12-31T09:04:00+08:00</updated>
+    <updated>2026-12-31T01:04:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883475_1_20261231084202.jpg&q=75"/>
 </p>
 <p>韓國12月CPI按年升2.9%，按月升0.4%，兩者都高過市場預期。（法新社資料圖片）
@@ -1381,19 +1398,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883353-20261230.htm"/>
     <summary>飛鵝山芙蓉泌村一幅私人斜坡前日倒塌，一名50歲懷疑非法勞工死亡。屋宇署表示，有關工程進行前並未按《建築物條例》獲署方批准圖則及同意，屬於違例斜坡工程。工程界立法會議員卜國明表示，涉及開鑿山坡或填土工程，一般須先聘請註冊岩土工程師等專業人士評...</summary>
     <published>2026-12-30T09:40:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883351-20261230.htm</id>
-    <title>人行開展2115億元人民幣隔夜逆回購操作</title>
-    <updated>2026-12-30T01:39:00+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883351_1_20261230093445.jpg&q=75"/>
-</p>
-<p>人行公開市場開展2115億元人民幣隔夜逆回購操作，單日轉為淨投放1085億元。（港台圖片）
-</p>
-<p>人民銀行公開市場開展2115億元人民幣隔夜逆回購操作，利率維持在1.25厘，對沖到期量後，單日轉為淨投放，規模1085億元。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883351-20261230.htm"/>
-    <summary>人民銀行公開市場開展2115億元人民幣隔夜逆回購操作，利率維持在1.25厘，對沖到期量後，單日轉為淨投放，規模1085億元。 編輯：宋家樑</summary>
-    <published>2026-12-30T09:39:00+08:00</published>
   </entry>
 </feed>

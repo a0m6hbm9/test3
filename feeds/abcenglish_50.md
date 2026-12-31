@@ -1,3 +1,23 @@
+### Woolworths reveals $1 billion cost of cyber attack
+
+*2026-12-31 01:39｜Scout Wallen*
+
+The company says it has so far been negatively impacted by about $1 billion due to the attack, in a statement to the ASX.
+
+標籤：Cyber Crime、Cyber Security、Supermarkets
+
+
+---
+### Revellers flock to secure prime New Year's Eve fireworks spots
+
+*2026-12-31 01:36｜Shannon Corvo, Andi Yu, Olivia Sanders, and Annabel Whitehouse*
+
+Revellers have braved dreary weather to secure a prime viewing spot for the Sydney Harbour New Year's Eve fireworks, ahead of celebrations taking place across the country to mark the start of 2027.
+
+標籤：New Year、Arts Events
+
+
+---
 ### NT projects that were delivered and delayed in 2026
 
 *2026-12-31 01:25｜Olivana Lathouris*
@@ -8,7 +28,7 @@ The NT often has the reputation for taking its time to deliver on what its resid
 
 
 ---
-### Youths post video on social media of allegedly stolen car being rolled
+### Man moving to Top End has car and possessions stolen, destroyed
 
 *2026-12-31 00:49｜Courtney Barrett Peters*
 
@@ -223,23 +243,3 @@ Tanveer Sangha's remarkable catch is among the highlights of the Sydney Thunder'
 Experts say the chronic under-fuelling condition impacts sporty teenagers and recreational athletes, not just elite competitors.
 
 標籤：Women's Health、Triathlon
-
-
----
-### It's our five-round mega news quiz on the big moments of 2026
-
-*2026-12-30 19:32｜Lincoln Archer*
-
-Our quiz-apalooza will help you send off 2026 with a bang. May your score be as impressive as Taylor and Travis's guest list.
-
-標籤：Games
-
-
----
-### What to see at Make, Believe, Magic: The Worlds of The Jim Henson Company
-
-*2026-12-30 19:31｜Christine Flatley*
-
-From Sesame Street favourites to Fraggle Rock and The Dark Crystal, Jim Henson's puppets have delighted generations and are on display in a world-exclusive exhibition in Brisbane.
-
-標籤：Art、Visual Art、Arts, Culture and Entertainment、Libraries, Museums and Galleries、Movies、Television

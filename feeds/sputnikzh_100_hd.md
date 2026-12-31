@@ -18,17 +18,21 @@
 
 
 ---
-### 俄总统助理：普京向特朗普分享自己对解决古巴当前危机可能方案的看法
+### 联合国秘书长古特雷斯告别纽约联合国总部
 
-*2026-12-31 00:54｜更新：2026-12-31 04:23｜俄罗斯卫星通讯社*
+*2026-12-31 10:00｜俄罗斯卫星通讯社*
 
-俄罗斯卫星通讯社莫斯科12月30日电 俄总统助理乌沙科夫表示，俄罗斯总统普京向美国总统特朗普分享了自己对防止古巴与美国对抗升级的可能解决方案的看法。
+俄罗斯卫星通讯社联合国12月31日电 据卫星通讯社记者报道，联合国秘书长安东尼奥·古特雷斯已告别联合国，启程前往祖国葡萄牙。
 
-12月30日，普京与特朗普进行了2026年的第8次通话。
+古特雷斯自2017年起担任，完成第二个五年任期，其权限于12月31日期满。
 
-向记者表示：“俄总统自然谈到了美国对哈瓦那海港发动空袭一事，并阐述了自己的评价。鉴于普京昨天与古巴国家主席通了电话，他向特朗普转达了这位古巴最高领导人米格尔·迪亚斯-卡内尔·贝穆德斯提出的解决方案，并就此分享了自己的看法，旨在防止古巴与美国之间的对抗升级。
+联合国安理会成员国迄今未能就新任秘书长人选达成一致，只能任命临时代理。凯瑟琳·波拉德将自1月1日起担任这一职务，成为该职位首位女性。
 
-標籤：古巴、普京、美国、国际
+联合国数百名工作人员为古特雷斯送行。古特雷斯在讲话中感谢同僚，并祝愿临时接任者工作顺利。
+
+在联合国总部走廊，古特雷斯最后一次以秘书长身份走在波拉德和同事中间，随后上车，将飞往祖国葡萄牙。
+
+標籤：联合国、联合国秘书长、国际
 
 
 ---
@@ -128,11 +132,11 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Sergei Guneev
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/0b/0f/1054968590_83:94:1837:1080_1920x0_80_0_0_ca2c19a51bf15fa44bd178f74151e70a.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国国家主席习近平 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F0b%2F0f%2F1054968590_83%3A94%3A1837%3A1080_1920x0_80_0_0_ca2c19a51bf15fa44bd178f74151e70a.png&q=75"></div><p align="center"><em>中国国家主席习近平 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
 
 据新华社报道，中国国家主席习近平将于31日晚7时通过中央广播电视总台和互联网，发表二〇二七年新年贺词。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/1f/1074899874_0:242:2503:1243_1920x0_80_0_0_74f5daf5f2de3fde9f1dd695196fb60a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄总统普京 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1f%2F1074899874_0%3A242%3A2503%3A1243_1920x0_80_0_0_74f5daf5f2de3fde9f1dd695196fb60a.jpg&q=75"></div><p align="center"><em>俄总统普京 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
 
 標籤：中国、习近平、新年、新年贺词
 
@@ -712,41 +716,41 @@ Anthropic应对：淡化加固，组合化解
 
 *2025-09-26 23:31｜更新：2026-11-11 22:17｜俄罗斯卫星通讯社*
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/03/11/1048767085_0:0:3640:2047_600x0_80_0_0_4f398af69631bd8af7f9b8c9ed0b8b18.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“北溪”爆炸 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F03%2F11%2F1048767085_0%3A0%3A3640%3A2047_600x0_80_0_0_4f398af69631bd8af7f9b8c9ed0b8b18.jpg&q=75"></div><p align="center"><em>“北溪”爆炸 - 俄罗斯卫星通讯社</em></p>
 
 “北溪-1”（全长1224公里）与“北溪-2”（全长1200公里）是俄罗斯经由波罗的海海底向欧洲输送天然气的管道项目，旨在实现绕过渡境国的直接供气。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/images/07e9/09/1a/1067620102.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>“北溪”管道遭袭事件 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimages%2F07e9%2F09%2F1a%2F1067620102.png&q=75"></div><p align="center"><em>“北溪”管道遭袭事件 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/images/07e9/09/1a/1067620044.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimages%2F07e9%2F09%2F1a%2F1067620044.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/09/1a/1067620803_395:0:901:900_600x0_80_0_0_27e48cef91e8ab2b5aa0ba579e2a72a4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“北溪-2”天然气管道 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F09%2F1a%2F1067620803_395%3A0%3A901%3A900_600x0_80_0_0_27e48cef91e8ab2b5aa0ba579e2a72a4.jpg&q=75"></div><p align="center"><em>“北溪-2”天然气管道 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/09/1a/1067620824_75:0:1275:900_600x0_80_0_0_9cf221dec73f9230bb5316453f864059.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>铺管船“福尔图娜”号离开维斯马港 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F09%2F1a%2F1067620824_75%3A0%3A1275%3A900_600x0_80_0_0_9cf221dec73f9230bb5316453f864059.jpg&q=75"></div><p align="center"><em>铺管船“福尔图娜”号离开维斯马港 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/09/1a/1067620865_75:0:1275:900_600x0_80_0_0_fba84090e297c32ed1cbe9bd2aae53de.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>员工在俄罗斯列宁格勒地区金吉谢普市附近的“北溪-2”管道施工现场工作。“北溪-2”项目包括建设一条双线管道，每年将向德国及其他欧洲国家输送约550亿立方米的天然气。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F09%2F1a%2F1067620865_75%3A0%3A1275%3A900_600x0_80_0_0_fba84090e297c32ed1cbe9bd2aae53de.jpg&q=75"></div><p align="center"><em>员工在俄罗斯列宁格勒地区金吉谢普市附近的“北溪-2”管道施工现场工作。“北溪-2”项目包括建设一条双线管道，每年将向德国及其他欧洲国家输送约550亿立方米的天然气。 - 俄罗斯卫星通讯社</em></p>
 
 员工在俄罗斯列宁格勒地区金吉谢普市附近的“北溪-2”管道施工现场工作。“北溪-2”项目包括建设一条双线管道，每年将向德国及其他欧洲国家输送约550亿立方米的天然气。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/103159/94/1031599456_0:0:1000:541_600x0_80_0_0_1dad3f013ef08ee302ac04fd83dab8fb.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>北溪-2天然气管道施工现场一名工人的安全帽 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103159%2F94%2F1031599456_0%3A0%3A1000%3A541_600x0_80_0_0_1dad3f013ef08ee302ac04fd83dab8fb.jpg&q=75"></div><p align="center"><em>北溪-2天然气管道施工现场一名工人的安全帽 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/09/1a/1053654801_0:0:0:0_600x0_80_0_0_7f9e50c71693d703ef706e5d59d5cb0e.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>“北溪”管道爆炸事件一周年 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F09%2F1a%2F1053654801_0%3A0%3A0%3A0_600x0_80_0_0_7f9e50c71693d703ef706e5d59d5cb0e.png&q=75"></div><p align="center"><em>“北溪”管道爆炸事件一周年 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/09/1a/1053655236_0:0:0:0_600x0_80_0_0_6bd8c1c736d5b56e9349b71633247fee.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F09%2F1a%2F1053655236_0%3A0%3A0%3A0_600x0_80_0_0_6bd8c1c736d5b56e9349b71633247fee.png&q=75"></div>
 
 2022年10月，瑞典《快报》首次发布“北溪”管道受损画面。水下无人机拍摄到管道严重损坏。
 
 若要查看此视频，请启用JavaScript，并考虑升级到支持HTML5视频的网络浏览器。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/09/1b/1044305868_227:0:921:694_600x0_80_0_0_8f69117e6baf9e0a79dbe5769e42c717.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>"北溪-2"管道天然气泄漏点。9月26日，"北溪-2"天然气管道公司报告称，"北溪-2"管道在丹麦博恩霍尔姆岛附近海域的一条支线发生事故，管内压力骤降 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F09%2F1b%2F1044305868_227%3A0%3A921%3A694_600x0_80_0_0_8f69117e6baf9e0a79dbe5769e42c717.jpg&q=75"></div><p align="center"><em>"北溪-2"管道天然气泄漏点。9月26日，"北溪-2"天然气管道公司报告称，"北溪-2"管道在丹麦博恩霍尔姆岛附近海域的一条支线发生事故，管内压力骤降 - 俄罗斯卫星通讯社</em></p>
 
 "北溪-2"管道天然气泄漏点。 9月26日，"北溪-2"天然气管道公司报告称，"北溪-2"管道在丹麦博恩霍尔姆岛附近海域的一条支线发生事故，管内压力骤降
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/02/10/1047983529_204:0:757:553_600x0_80_0_0_613035d70f2d4b7429328a0eb3c0c6ec.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>瑞典海岸警卫队2022年9月27日提供的照片显示，其飞机在波罗的海上空拍摄到"北溪"管道泄漏的天然气 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F02%2F10%2F1047983529_204%3A0%3A757%3A553_600x0_80_0_0_613035d70f2d4b7429328a0eb3c0c6ec.png&q=75"></div><p align="center"><em>瑞典海岸警卫队2022年9月27日提供的照片显示，其飞机在波罗的海上空拍摄到"北溪"管道泄漏的天然气 - 俄罗斯卫星通讯社</em></p>
 
 瑞典海岸警卫队2022年9月27日提供的照片显示，其飞机在波罗的海上空拍摄到"北溪"管道泄漏的天然气
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/09/1a/1067622736_140:0:699:559_600x0_80_0_0_d8847b5aef53216656d955084df83fe9.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>瑞典海岸警卫队2022年9月28日提供的照片显示，"北溪-2"管道发生小规模泄漏 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F09%2F1a%2F1067622736_140%3A0%3A699%3A559_600x0_80_0_0_d8847b5aef53216656d955084df83fe9.jpg&q=75"></div><p align="center"><em>瑞典海岸警卫队2022年9月28日提供的照片显示，"北溪-2"管道发生小规模泄漏 - 俄罗斯卫星通讯社</em></p>
 
 瑞典海岸警卫队2022年9月28日提供的照片显示，"北溪-2"管道发生小规模泄漏
 
@@ -854,30 +858,6 @@ LiveInternet counter /LiveInternet
 
 
 ---
-### 五角大楼认为中国已放缓扩张核武库
-
-*2026-12-30 09:43｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-根据五角大楼提交给美国会的一份报告，2025年中国放缓了核武库的扩张，将其核弹头库存维持在600枚的水平。 2026年12月30日, 俄罗斯卫星通讯社
-
-2026-12-30T09:43+0800
-
-五角大楼指出，2025年中国核弹头的生产速度低于此前阶段。美军方表示，这一趋势最早出现在2024年。
-
-U.S. D.O.D. (SSGT Phil Schmitten)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103150%2F87%2F1031508782_0%3A156%3A2860%3A1765_1920x0_80_0_0_243bc8f356774e3df7cf793b3642b868.jpg&q=75"></div><p align="center"><em>五角大楼认为中国已放缓扩张核武库 - 俄罗斯卫星通讯社, 1920, 30.12.2026</em></p>
-
-根据五角大楼提交给美国会的一份报告，2025年中国放缓了核武库的扩张，将其核弹头库存维持在600枚的水平。
-
-报告指出：“2025年全年，的核弹头库存虽有小幅增加，但仍保持在600枚的水平。”
-
-標籤：中国、美国、核弹头、核武库
-
-
----
 ### 特朗普：乌克兰冲突将停止
 
 *2026-12-30 11:26｜俄罗斯卫星通讯社*
@@ -937,6 +917,32 @@ LiveInternet counter /LiveInternet
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103150%2F87%2F1031508782_0%3A389%3A2860%3A1533_1920x0_80_0_0_bcee99d21c0ef0ae357e2b5a11f064e7.jpg&q=75"></div><p align="center"><em>五角大楼认为中国已放缓扩张核武库 - 俄罗斯卫星通讯社, 1920, 30.12.2026</em></p>
 
 標籤：中国、中国人民解放军、能力、军事、美国、五角大楼
+
+
+---
+### 克宫：普京向习近平和莫迪致以新年祝贺
+
+*2026-12-30 17:20｜更新：2026-12-30 20:38｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+俄罗斯卫星通讯社莫斯科12月30日电 据克里姆林宫新闻局消息，俄罗斯总统普京向中国国家主席习近平和印度总理莫迪致以新年祝贺。 2026年12月30日, 俄罗斯卫星通讯社
+
+2026-12-30T17:20+0800
+
+2026-12-30T20:38+0800
+
+俄罗斯, 俄中关系, 普京, 印度, 国际
+
+© Sputnik / Dmitry Korobeynikov
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F04%2F1069616143_0%3A51%3A1024%3A627_1920x0_80_0_0_59028e01c8e6479d6e5660e52c442b0c.jpg&q=75"></div><p align="center"><em>克里姆林宫 - 俄罗斯卫星通讯社, 1920, 30.12.2026</em></p>
+
+俄罗斯卫星通讯社莫斯科12月30日电 据克里姆林宫新闻局消息，俄罗斯总统普京向中国国家主席习近平和印度总理莫迪致以新年祝贺。
+
+消息显示：“俄罗斯总统普京向多国元首及政府首脑祝贺和即将到来的2027新年，其中包括印度总理纳伦德拉·莫迪和中国国家主席习近平。”
+
+標籤：俄罗斯、俄中关系、普京、印度、国际
 
 
 ---
@@ -1246,7 +1252,7 @@ LiveInternet counter /LiveInternet
 
 据悉，下一步，联合研发团队将联合国家电投集团等具有海上风电产业优势、绿色氢基能源创新优势的中央企业，持续开展海水直接制氢技术迭代与核心装备研制，进一步扩大制氢规模，降低制氢成本，加快推进海上风电与海水直接制氢的深度融合。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101954/32/1019543295_0:73:1025:483_1920x0_80_0_0_b430a27e90b5df9d70ca6b2bf549ea2b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国清洁低碳氢煤混烧技术取得重大突破 - 俄罗斯卫星通讯社, 1920, 07.06.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101954%2F32%2F1019543295_0%3A73%3A1025%3A483_1920x0_80_0_0_b430a27e90b5df9d70ca6b2bf549ea2b.jpg&q=75"></div><p align="center"><em>中国清洁低碳氢煤混烧技术取得重大突破 - 俄罗斯卫星通讯社, 1920, 07.06.2026</em></p>
 
 標籤：中国、科研、海水、技术、新突破
 
@@ -1295,6 +1301,30 @@ LiveInternet counter /LiveInternet
 12月27日，特朗普拒绝签署芯片限制法案，并称几乎所有先进芯片都产自中国。12月28日，中国外交部重申了一个中国原则。
 
 標籤：中国、国台办、台湾、特朗普、台独
+
+
+---
+### 五角大楼认为中国已放缓扩张核武库
+
+*2026-12-30 09:43｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+根据五角大楼提交给美国会的一份报告，2025年中国放缓了核武库的扩张，将其核弹头库存维持在600枚的水平。 2026年12月30日, 俄罗斯卫星通讯社
+
+2026-12-30T09:43+0800
+
+五角大楼指出，2025年中国核弹头的生产速度低于此前阶段。美军方表示，这一趋势最早出现在2024年。
+
+U.S. D.O.D. (SSGT Phil Schmitten)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103150%2F87%2F1031508782_0%3A156%3A2860%3A1765_1920x0_80_0_0_243bc8f356774e3df7cf793b3642b868.jpg&q=75"></div><p align="center"><em>五角大楼认为中国已放缓扩张核武库 - 俄罗斯卫星通讯社, 1920, 30.12.2026</em></p>
+
+根据五角大楼提交给美国会的一份报告，2025年中国放缓了核武库的扩张，将其核弹头库存维持在600枚的水平。
+
+报告指出：“2025年全年，的核弹头库存虽有小幅增加，但仍保持在600枚的水平。”
+
+標籤：中国、美国、核弹头、核武库
 
 
 ---
@@ -1526,7 +1556,7 @@ LiveInternet counter /LiveInternet
 
 俄罗斯卫星通讯社莫斯科12月30日电 俄罗斯总统助理乌沙科夫在俄美领导人通话会谈结束后对媒体表示，计划于明年1月在阿布扎比举行新一轮乌克兰调解谈判，美方谈判代表威特科夫和库什纳将出席。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/images/sharing/article/chn/1074898756.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimages%2Fsharing%2Farticle%2Fchn%2F1074898756.jpg%3F10645779001798663190&q=75"></div>
 
 乌沙科夫说：“美方谈判代表威特科夫和库什纳正朝这一方向开展工作，其中包括计划最早于1月在阿布扎比举行新一轮谈判。”
 
@@ -1682,7 +1712,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Gavriil Grigorov
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/06/13/1059914625_0:0:2924:1645_1920x0_80_0_0_845ad6df2fce5e386e0872167c9cc114.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京访问朝鲜 - 俄罗斯卫星通讯社, 1920, 30.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F06%2F13%2F1059914625_0%3A0%3A2924%3A1645_1920x0_80_0_0_845ad6df2fce5e386e0872167c9cc114.jpg&q=75"></div><p align="center"><em>普京访问朝鲜 - 俄罗斯卫星通讯社, 1920, 30.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月30日电 据克里姆林宫新闻局消息，俄罗斯总统普京向朝鲜领导人金正恩致以新年祝贺。
 
@@ -1740,32 +1770,6 @@ LiveInternet counter /LiveInternet
 
 
 ---
-### 克宫：普京向习近平和莫迪致以新年祝贺
-
-*2026-12-30 17:20｜更新：2026-12-30 20:38｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-俄罗斯卫星通讯社莫斯科12月30日电 据克里姆林宫新闻局消息，俄罗斯总统普京向中国国家主席习近平和印度总理莫迪致以新年祝贺。 2026年12月30日, 俄罗斯卫星通讯社
-
-2026-12-30T17:20+0800
-
-2026-12-30T20:38+0800
-
-俄罗斯, 俄中关系, 普京, 印度, 国际
-
-© Sputnik / Dmitry Korobeynikov
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F04%2F1069616143_0%3A51%3A1024%3A627_1920x0_80_0_0_59028e01c8e6479d6e5660e52c442b0c.jpg&q=75"></div><p align="center"><em>克里姆林宫 - 俄罗斯卫星通讯社, 1920, 30.12.2026</em></p>
-
-俄罗斯卫星通讯社莫斯科12月30日电 据克里姆林宫新闻局消息，俄罗斯总统普京向中国国家主席习近平和印度总理莫迪致以新年祝贺。
-
-消息显示：“俄罗斯总统普京向多国元首及政府首脑祝贺和即将到来的2027新年，其中包括印度总理纳伦德拉·莫迪和中国国家主席习近平。”
-
-標籤：俄罗斯、俄中关系、普京、印度、国际
-
-
----
 ### 媒体：土国防部称俄制S-400系统已运出土耳其
 
 *2026-12-30 16:37｜俄罗斯卫星通讯社*
@@ -1800,7 +1804,7 @@ LiveInternet counter /LiveInternet
 
 谈及俄美关系，拉夫罗夫欢迎美国政府恢复各层级定期政治和外交接触，但强调“”--俄美议程上的许多关键问题目前仍看不到达成协议的迹象。他说，作为两个主要核大国，俄美就战略稳定保持对话是必要的，但恢复对话不能脱离双边关系的整体背景；为此需要采取切实步骤恢复军事和政治领域的信任：美方必须明确声明放弃侵犯俄罗斯根本安全利益的任何行为，并展现出真诚和平合作的意愿。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e4/0a/16/1032356273_0:180:3365:1526_1920x0_80_0_0_ebbbe1973f573ecb62efeeda853a922a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄副外长：希望俄罗斯的对手不会将局势推向使用核武器的地步 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e4%2F0a%2F16%2F1032356273_0%3A180%3A3365%3A1526_1920x0_80_0_0_ebbbe1973f573ecb62efeeda853a922a.jpg&q=75"></div><p align="center"><em>俄副外长：希望俄罗斯的对手不会将局势推向使用核武器的地步 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
 
 俄副外长：希望俄罗斯的对手不会将局势推向使用核武器的地步
 
@@ -2062,39 +2066,55 @@ LiveInternet counter /LiveInternet
 
 
 ---
+### 英媒：胡塞武装将利雅得的一座摩天大楼列为军事目标
+
+*2026-12-31 09:58｜俄罗斯卫星通讯社*
+
+据西方媒体援引胡塞武装的声明报道称，也门“安萨尔·真主”运动（胡塞武装）将沙特阿拉伯首都利雅得的一座摩天大楼列为军事目标。
+
+报道称：“也门胡塞武装呼吁民众立即从沙特阿拉伯首都利雅得的Al-Majdoul Tower大楼撤离……位于法赫德国王大道的这座54层商业摩天大楼已成为其部队的打击目标。”
+
+此前，利雅得已经建立了潜在威胁预警系统。大约10分钟后，该警告被解除。
+
+在经历了四年的平静之后，胡塞武装与沙特阿拉伯之间的军事行动于8月再度升级。作为对由利雅得支持的也门军队炮击萨那机场的报复，胡塞武装开始在红海袭击沙特油轮。
+
+標籤：国际、胡塞武装、军事
+
+
+---
 ### 巴拿马前总统涉贪腐被判10年监禁
 
-*2026-12-31 08:56｜俄罗斯卫星通讯社*
+*2026-12-31 08:56｜更新：2026-12-31 10:04｜俄罗斯卫星通讯社*
 
-据西方媒体报道，巴拿马司法当局12月30日宣布，目前流亡哥伦比亚的巴拿马前总统马蒂内利（Ricardo Martinelli）就一宗腐败案件被判处10年监禁及罚款1100万美元。
+据西方媒体报道，巴拿马司法当局12月30日宣布，目前流亡哥伦比亚的巴拿马前总统马蒂内利（Ricardo Martinelli）因一宗腐败案件被判处10年监禁及罚款1100万美元。
 
-除了马蒂内利，还有另外10人也一同被判刑，刑期从四年多到接近11年不等，其中包括三名前部长的监禁判决。
+除了马蒂内利，还有另外10人也一同被判刑，刑期从4年多到接近11年不等，其中包括三名前部长的监禁判决。
 
 这起案件涉及巴西建筑巨头奥德布雷希特（Odebrecht），马蒂内利被指为这家公司获取合同提供便利，并对涉及贿赂的款项进行洗钱。
 
-马蒂内利此前已因另一起腐败案于2023年被判处10年以上监禁。为躲避逮捕，他进入尼加拉瓜驻巴拿马城使馆寻求庇护，2025年飞抵哥伦比亚并获得政治庇护。
+马蒂内利此前已因另一起腐败案于2023年被判处10年以上监禁。为躲避逮捕，他进入尼加拉瓜驻巴拿马使馆寻求庇护，2025年飞抵哥伦比亚并获得政治庇护。
 
 2023年的判决涉及另一起被称为“新生意”（New Business）的案，该案指控有人动用公共资金收购一家媒体集团，并使马蒂内利获得多数股权。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/09/1074544301_0:59:1350:599_1920x0_80_0_0_d6b8c66059e5775268778cafc9551440.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>阿纳托利·诺萨蒂 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F09%2F1074544301_0%3A59%3A1350%3A599_1920x0_80_0_0_2b80a69d39c32a9d1862c2dc5651ad56.jpg.webp&q=75"></div><p align="center"><em>阿纳托利·诺萨蒂 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
 
 標籤：国际、巴拿马、前总统、贪腐
 
 
 ---
-### 白宫：特朗普坚持解决乌克兰冲突
+### 白宫：特朗普致力于解决乌克兰冲突
 
-*2026-12-31 08:01｜俄罗斯卫星通讯社*
+*2026-12-31 08:01｜更新：2026-12-31 09:47｜俄罗斯卫星通讯社*
 
-俄罗斯卫星通讯社华盛顿12月31日电 白宫副发言人安娜·凯利表示，美国总统特朗普始终致力于推动解决乌克兰冲突。
+俄罗斯卫星通讯社华盛顿12月31日电 白宫副新闻秘书安娜·凯利表示，美国总统特朗普始终致力于推动解决乌克兰冲突。
 
-凯利在接受福克斯新闻台采访时，就俄美领导人通话一事作出上述表态，称"（特朗普）总统一直坚持结束这场冲突"。
+凯利在接受福克斯新闻台采访时就俄美领导人通话一事作出上述表态，称"（特朗普）总统一直致力于结束这场冲突"。
 
-俄罗斯总统弗拉基米尔·普京与美国总统唐纳德·于12月30日通电话。这是特朗普再次入主白宫后的第18次通话，也是2026年以来的第8次通话。
+俄罗斯总统弗拉基米尔·普京与美国总统唐纳德·于12月30日通电话。这是特朗普再次入主白宫后两人的第18次通话，也是2026年以来的第8次通话。
 
 据俄罗斯国防部消息，根据俄罗斯联邦武装力量最高统帅的决策，莫斯科时间2026年12月31日0时01分至2027年1月2日0时01分，特别军事行动区实施停火制度。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/08/12/1043169103_0:298:3112:1543_1920x0_80_0_0_e67ea2f0bad23e55bfb5d00a0f502ff7.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄国防部：特别军事行动区已停火 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F08%2F12%2F1043169103_0%3A298%3A3112%3A1543_1920x0_80_0_0_e67ea2f0bad23e55bfb5d00a0f502ff7.jpg&q=75"></div><p align="center"><em>俄国防部：特别军事行动区已停火 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
 
 標籤：国际、美国、特朗普、乌克兰冲突
 
@@ -2116,6 +2136,20 @@ LiveInternet counter /LiveInternet
 
 
 ---
+### 俄总统助理：普京向特朗普分享自己对解决古巴当前危机可能方案的看法
+
+*2026-12-31 00:54｜更新：2026-12-31 04:23｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社莫斯科12月30日电 俄总统助理乌沙科夫表示，俄罗斯总统普京向美国总统特朗普分享了自己对防止古巴与美国对抗升级的可能解决方案的看法。
+
+12月30日，普京与特朗普进行了2026年的第8次通话。
+
+向记者表示：“俄总统自然谈到了美国对哈瓦那海港发动空袭一事，并阐述了自己的评价。鉴于普京昨天与古巴国家主席通了电话，他向特朗普转达了这位古巴最高领导人米格尔·迪亚斯-卡内尔·贝穆德斯提出的解决方案，并就此分享了自己的看法，旨在防止古巴与美国之间的对抗升级。
+
+標籤：古巴、普京、美国、国际
+
+
+---
 ### 特朗普表示就乌克兰冲突问题与普京通电话
 
 *2026-12-30 22:24｜俄罗斯卫星通讯社*
@@ -2132,7 +2166,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Sergey Bobylev
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F14%2F1074269654_0%3A56%3A3069%3A1782_1920x0_80_0_0_6522deb6c33313cff29894b76209eca5.jpg&q=75"></div><p align="center"><em>美国总统特朗普 - 俄罗斯卫星通讯社, 1920, 30.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F14%2F1074269654_0%3A56%3A3069%3A1782_1920x0_80_0_0_b2cead0a85512cfc69e586625f64bf77.jpg.webp&q=75"></div><p align="center"><em>美国总统特朗普 - 俄罗斯卫星通讯社, 1920, 30.12.2026</em></p>
 
 俄罗斯卫星通讯社华盛顿12月30日电 美国总统特朗普表示，与俄罗斯总统普京通电话讨论乌克兰冲突问题。
 
@@ -2229,25 +2263,3 @@ LiveInternet counter /LiveInternet
 尽管仍有部分船只通行，但海峡的航运密度仍远低于冲突爆发前的水平。
 
 標籤：国际、霍尔木兹海峡、邮轮
-
-
----
-### 西媒：欧盟未明确谴责美打击古巴，因依赖美对乌军援
-
-*2026-12-30 15:40｜俄罗斯卫星通讯社*
-
-俄罗斯卫星通讯社莫斯科12月30日电 据西班牙《理性报》援引消息人士报道，欧盟不愿明确谴责美国对古巴的打击，原因在于其在向乌克兰提供武器方面依赖美国供应。
-
-据美国政治新闻网站《政治报》12月29日报道，欧盟耗时近15小时试图就美国打击古巴制定联合声明，但最终未能达成共识。
-
-报道称："欧盟在声明中没有直接谴责华盛顿的行为，欧盟对美国向乌克兰供应武器的依赖在此起到关键作用。这种考量完全可以理解：没有人愿意得罪一个过去五年中承担了乌克兰40%以上武器供应的国家。"据报道，欧洲对美国的依赖并不限于乌克兰事务，欧洲军方大量使用美制军事装备，并需要华盛顿在北约框架内继续提供战略支持。
-
-美国总统特朗普12月28日称，美军对哈瓦那港的一处军事设施和一处造船厂实施了打击。据他介绍，这些设施用于组装和测试攻击无人机。他还威胁称，如果采取报复行动，将发动更猛烈的攻击。
-
-古巴领导层表示，美国的侵略行为违反国际法。古巴外交部宣布，古巴与美国断绝外交关系。
-
-俄罗斯外交部坚决谴责美国对古巴使用武力，称其完全没有理由且非法。俄外交部指出，俄方愿在国际法的基础上，协助寻求局势的和平解决。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1e%2F1074892248_0%3A423%3A3003%3A1624_1920x0_80_0_0_ded5e84fd423314b43c21b6887d46596.jpg&q=75"></div><p align="center"><em>美媒：美国在打击古巴后陷入外交孤立 - 俄罗斯卫星通讯社, 1920, 30.12.2026</em></p>
-
-標籤：国际、欧盟、古巴、美国

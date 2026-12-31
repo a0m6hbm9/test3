@@ -1,10 +1,68 @@
+### 乌干达女郎走私3.1公斤可卡因 机场关税局起获值逾140万
+
+*2026-12-31 02:02｜马新社*
+
+KLIA关税局破获约140万令吉可卡因走私案，逮捕一名乌干达女子，起获3129克疑似可卡因，女子已被控上庭。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2023%2F07%2FDADAH-1.jpg&q=75"></div><p align="center"><em>乌干达女郎走私3.1公斤可卡因 机场关税局起获值逾140万</em></p>
+
+（雪邦31日讯）吉隆坡国际机场关税局日前挫败一宗市值约140万令吉的可卡因走私案，在第一航站楼逮捕一名乌干达籍女子，并起获3,129克疑似可卡因。
+
+吉隆坡国际机场关税局主任阿斯帕丽拉今日在文告中指出，执法组于12月24日在第一航站楼抵境厅，截查一名涉嫌贩毒的乌干达籍女乘客。
+
+她说，执法人员检查后，在女嫌犯携带的行李箱内起获重达3,129克、疑似可卡因的白色粉末，估算市值超过140万令吉。
+
+阿斯帕丽拉透露，该名女子相信刚从非洲国家抵马。她先从乌干达飞往埃塞俄比亚，再经阿联酋迪拜转机，最后乘搭航班飞抵吉隆坡。
+
+为避开执法人员侦查，嫌犯将毒品藏在汽车垫片包装纸卡，以及经改装的衣扣内。
+
+她说，当局援引1952年危险毒品法令第39B（1）（a）条文调查此案，该名女子已被提控上庭。
+
+谈及2026年全年的毒品查获统计，阿斯帕丽拉指出，吉隆坡国际机场关税局持续加强打击毒品走私的力度，今年共录得69宗毒品案。
+
+她说，这些执法行动共起获重达375,605.12克的各类危险毒品，总市值高达2535万9789令吉60仙。
+
+她强调，有关成绩反映关税局在情报与执法方面的持续承诺与效率，致力堵截违禁品通过国家主要航空门户流入及贩运。
+
+关税局也呼吁公众配合，若掌握任何走私活动情报，可拨打关税局免费热线1-800-88-8855，或联络全国各州最邻近的关税局办公室。当局保证所有情报提供者的身份绝对保密。
+
+標籤：走私、毒品、可卡因
+
+
+---
+### 淡江油站斗殴视频疯传 警漏夜逮捕52岁男子助查
+
+*2026-12-31 01:47｜马新社*
+
+淡江油站斗殴视频疯传，警方逮捕52岁男子助查，并追查其他涉案者，呼吁公众勿揣测案情。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F10d25e516860d9ef1cdd0929e4778f72.webp&q=75"></div><p align="center"><em>淡江油站斗殴视频疯传 警漏夜逮捕52岁男子助查</em></p>
+
+（莎阿南31日讯）油站昨日发生斗殴事件，相关视频在网络广泛流传后引发关注。警方今日凌晨逮捕一名52岁本地男子，以协助调查此案。
+
+安邦再也警区主任凯鲁安努亚助理总监今日在文告中指出，安邦再也警区总部刑事调查组警员于今日凌晨约12时30分逮捕该名嫌犯。
+
+他说，警方目前援引刑事法典第160条文（聚众殴斗）及第506条文（刑事恐吓）调查此案。
+
+凯鲁安努亚表示，警方仍在追查其他相信涉案的人士。他提醒公众不要对案件妄加揣测，以免影响警方调查工作。
+
+他呼吁知情者提供线索。掌握相关情报的民众，可拨打安邦再也警方热线03-42897222，或前往附近警局报案。
+
+较早前，社交媒体流传多段视频，画面显示数名相信来自一支重型摩托车车队的人士在该油站发生口角，随后双方更演变为肢体冲突。
+
+据了解，卷入这场争执的人士还包括一名商人。
+
+標籤：淡江、油站、斗殴
+
+
+---
 ### 公寓弃婴疑从高楼抛下 警捕生母及另一女助查
 
 *2026-12-31 01:39｜雪兰莪媒体团队*
 
 雪兰莪蒲种乌达玛公寓惊现垃圾袋弃婴，遗体疑遭从高楼抛下；警方逮捕女婴生母及另一名女子，并援引谋杀条文调查。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/12/7ea580ed47712b10ffb59036a01616f6.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>公寓弃婴疑从高楼抛下 警捕生母及另一女助查</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F12%2F7ea580ed47712b10ffb59036a01616f6.webp&q=75"></div><p align="center"><em>公寓弃婴疑从高楼抛下 警捕生母及另一女助查</em></p>
 
 （吉隆坡31日讯）雪兰莪州蒲种乌达玛一座公寓昨日发生弃婴案，一名仍连着脐带的女婴被发现装在绿色垃圾袋内。警方已逮捕两名女子，包括女婴生母，以协助调查。
 
@@ -56,7 +114,7 @@
 
 *2026-12-31 01:17｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/06/bdfb3ad5210d981a9d03e22c55f6655c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巫统遵元首谕令 1月9日特大敲定党立场</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F06%2Fbdfb3ad5210d981a9d03e22c55f6655c.jpg&q=75"></div><p align="center"><em>巫统遵元首谕令 1月9日特大敲定党立场</em></p>
 
 （吉隆坡31日讯）巫统宣传主任拿督斯里阿莎丽娜宣布，巫统将于明年1月9日召开特别代表大会，以敲定该党立场。
 
@@ -78,15 +136,15 @@
 
 *2026-12-31 01:01｜Nadhirah Fattah*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2021/08/e27d0cca0703c5df01c0e31946b16dde.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪州不只追求访客人数 推动旅游更重视地方经济效益</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2021%2F08%2Fe27d0cca0703c5df01c0e31946b16dde.jpg&q=75"></div><p align="center"><em>雪州不只追求访客人数 推动旅游更重视地方经济效益</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/04/73974ebea66458f87815257f4912c06a.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F04%2F73974ebea66458f87815257f4912c06a.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/0d95f672fe7904b23179ac7a50ae6a20.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F0d95f672fe7904b23179ac7a50ae6a20.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/03/03f111f4587cc75d8e654479c271a39f.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2F03f111f4587cc75d8e654479c271a39f.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/03/8d3056aed15dfaf71039009d986b247e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2F8d3056aed15dfaf71039009d986b247e.jpg&q=75"></div>
 
 （莎阿南31日讯）雪兰莪州政府将加强以社区为基础及体验式旅游，确保旅游业带来的经济效益能够惠及当地经营者及社区居民。
 
@@ -98,7 +156,7 @@
 
 黄瑞林接受《雪兰莪媒体》访问时，这么指出。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/719df6324937de6a4585f406582eab9a.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F719df6324937de6a4585f406582eab9a.jpg&q=75"></div>
 
 他说，雪州政府自2025年1月推行 雪州旅游年 以来，从中汲取了多项经验，其中一项重要启示，就是必须加强社区参与，让旅游业的经济效益真正落到基层。
 
@@ -106,7 +164,7 @@
 
 他说，持续且有针对性地举办全年活动，已证明比单纯举办季节性活动更有效，尤其结合富有创意的数码宣传，更能扩大旅游推广成效。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/12/df12c0a395a43b1344c40dd6f878c88e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F12%2Fdf12c0a395a43b1344c40dd6f878c88e.jpg&q=75"></div>
 
 与此同时，他认为，州政府、地方政府及本地业者之间必须加强合作，确保各县区能够均衡地展示各自的特色及独特旅游产品。
 
@@ -676,58 +734,6 @@
 
 
 ---
-### 临时疏散中心没通报传染病 卫生部：灾民减至4024人
-
-*2026-12-30 07:06｜马新社*
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/90a0a57a8e553a725929cc89f100d276.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>临时疏散中心没通报传染病 卫生部：灾民减至4024人</em></p>
-
-（布城30日讯）卫生部指出，在东北季候风引发水灾期间，临时疏散中心迄今没通报传染病。
-
-卫生部发文告表示，在55所临时疏散中心展开蚊虫滋生温床检查后，发现其中两间临时疏散中心有3个蚊虫滋生温床。
-
-“已采取滋生温床管控措施，包括喷蚊雾及杜绝孑孓。”
-
-卫生部指出，在临时疏散中心接受健康检查的水灾灾民累计达5482人，其中17名病患被转介至医院获取进一步治疗。
-
-该部说，在东北季候风期间受水灾影响的13间医疗设施已全面恢复运作，全国危机准备及应对中心（CPRC）的水灾行动室，也已于本月28日启动，以加强监督及协调卫生应对工作。
-
-卫生部劝请住在水灾高风险地区的居民及在临时疏散中心的灾民，必须注重食物、饮用水及环境卫生，避免直接接触可能受污染的积水。
-
-至于发烧、腹泻、呕吐或肌肉疼痛的人士，尤其是在接触积水后出现相关症状，应立即寻求检查及治疗。
-
-卫生部也提醒水灾灾民确保药物供应充足，在迁至临时疏散中心时携带药物及治疗记录，勿使用曾浸泡在积水里的药物，陷入情绪压力或需要心理社会支持的灾民，也可向医护人员寻求援助。
-
-卫生部指出，截至今早6时，在临时疏散中心的灾民人数已从昨天的6506人，减至来自1081户家庭的4024人。
-
-该部说，4个州属内8个县的58间活跃临时疏散中心，也减至42间，登嘉楼录得最多灾民，高达3327人，接着是柔佛（529人）、霹雳（119人）及彭亨（49人）。
-
-“登嘉楼及彭亨数个县的灾民人数仍呈上升趋势。”
-
-標籤：卫生部、水灾、疏散中心、传染病
-
-
----
-### 吉隆坡站出发指定州属 ETS车票下月1至3日享15%折扣
-
-*2026-12-30 06:47｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/441d27dbc7381e44bf457716b3cb0a13.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>吉隆坡站出发指定州属 ETS车票下月1至3日享15%折扣</em></p>
-
-（莎阿南30日讯）准备在元旦期间回乡的游子留意！凡欲在2027年1月1日至3日，从吉隆坡车站乘搭双轨电动火车（ETS）出发数州属的乘客，可享受15%的票价优惠。
-
-马来亚铁道公司（KTMB）今日透过脸书发文指出，上述优惠仅限从吉隆坡车站出发至数个地点，且启程日期为1月1日至3日。
-
-“欲享有这项优惠的乘客，可在购票时输入优惠码：𝐊𝐋𝐍𝐄𝐖𝐇𝐔𝐁，以享有超值车票。“
-
-贴文表示，目前仍有许多车票待购买，民众与游子不妨趁早购票，亲身感受这座历史悠久车站的独特魅力。
-
-根据贴文附上的图表显示，共有3个路线的指定班次，可享15%的车票折扣，分别包括吉隆坡往返霹雳州怡保、吉隆坡往返巴东勿刹（Padang Besar），以及吉隆坡往返北海的路线等。
-
-標籤：ETS、车票、折扣
-
-
----
 ### 雪州平台注册人数破4万 助中小企业腾飞
 
 *2026-12-30 07:57｜Norrasyidah Arshad*
@@ -768,9 +774,9 @@ PLATS于2020年斋戒月期间首次推出，旨在完善雪州数码化议程�
 
 *2026-12-30 07:33｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f2f96852669b5d078e1f924ee68f7521.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>入水口现异味臭阈值达2 LUAS采紧急措施阻污染</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff2f96852669b5d078e1f924ee68f7521.jpg&q=75"></div><p align="center"><em>入水口现异味臭阈值达2 LUAS采紧急措施阻污染</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b54768172bebabdd2dbd937aafcf9d99.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb54768172bebabdd2dbd937aafcf9d99.jpg&q=75"></div>
 
 （莎阿南30日讯）贞德兰希流（Jenderam Hilir）入水口昨日出现异味，雪兰莪水务管理局（LUAS）随即启动雪州生水保障计划（SJAM），包括稀释河流与加强监测，所幸河水情况已受控，未发生污染事件。
 
@@ -796,7 +802,7 @@ PLATS于2020年斋戒月期间首次推出，旨在完善雪州数码化议程�
 
 梳邦再也SS 16/1路的建设工地旁的沟渠愈发窄小，引起当地居民担忧排水受阻而发生水灾，对此，有关当局已指示发展商，确保当地沟渠在施工期间排水顺畅，避免殃及居民。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e8c420a7011bbf724c0926c0cb710536.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>SS16/1沟渠变窄引水灾隐忧 当局促发展商确保排水顺畅</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe8c420a7011bbf724c0926c0cb710536.png&q=75"></div><p align="center"><em>SS16/1沟渠变窄引水灾隐忧 当局促发展商确保排水顺畅</em></p>
 
 （莎阿南30日讯）梳邦再也SS 16/1路的建设工地旁的沟渠愈发窄小，令当地居民担忧排水受阻引发水灾，对此，有关当局已指示发展商，确保当地沟渠在施工期间排水顺畅，避免殃及居民。
 
@@ -832,11 +838,11 @@ PLATS于2020年斋戒月期间首次推出，旨在完善雪州数码化议程�
 
 雪州政府明年将动用800万令吉拨款，全力推动医疗旅游、会展奖励旅游及生态旅游，并通过一系列海外巡展与多元推广活动，加大2027年雪州旅游年的宣传力度，致力吸引更多游客将雪州列为首选旅游目的地。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/12/ac0ddaf6e2cd100476059b5986cac523.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪州明年拨800万推旅游业 主攻医疗·会展及生态旅游</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F12%2Fac0ddaf6e2cd100476059b5986cac523.jpg&q=75"></div><p align="center"><em>雪州明年拨800万推旅游业 主攻医疗·会展及生态旅游</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/f1e56586c4d0b46af031f23c7a26d06c.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2Ff1e56586c4d0b46af031f23c7a26d06c.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/04/b30dc4872b118ad18973d35883c8e763.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F04%2Fb30dc4872b118ad18973d35883c8e763.jpg&q=75"></div>
 
 （莎阿南30日讯）雪兰莪州政府明年将动用800万令吉拨款，全力推动医疗旅游、会展奖励旅游（MICE）及生态旅游，并通过一系列海外巡展与多元推广活动，加大2027年雪州旅游年的宣传力度，致力吸引更多游客将雪州列为首选旅游目的地。
 
@@ -848,7 +854,7 @@ PLATS于2020年斋戒月期间首次推出，旨在完善雪州数码化议程�
 
 “其中，我们将率领雪州著名的医疗机构，继续到国外参展摆摊，往后或会到印尼棉兰和雅加达等大城市，同时也将扩大中国市场，另外也概括东南亚、澳洲、台湾、日本和韩国等。“
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/b55135ea6ba022a21029b114371bbcab.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fb55135ea6ba022a21029b114371bbcab.jpg&q=75"></div>
 
 他日前接受《雪兰莪媒体》电访时强调，800万令吉涉及的推广项目与节目，可谓包罗万象，如来临的2027年雪州政府新春晚会，便是其中之一。
 
@@ -872,15 +878,15 @@ PLATS于2020年斋戒月期间首次推出，旨在完善雪州数码化议程�
 
 *2026-12-30 01:54｜Aliff Haiqal Mohamed*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2020/01/3a1e71cdc69e86b54384205592e4d9f0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>孩子看似健康未必营养充足 医生促家长关注均衡饮食</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2020%2F01%2F3a1e71cdc69e86b54384205592e4d9f0.png&q=75"></div><p align="center"><em>孩子看似健康未必营养充足 医生促家长关注均衡饮食</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/69327396a9141189050258727bb512dd.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2F69327396a9141189050258727bb512dd.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ad4814c87bd44e4a7fe22f0255e432c1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fad4814c87bd44e4a7fe22f0255e432c1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/02/989b86a8ad1f8eea42b71f9febe8f83a.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F02%2F989b86a8ad1f8eea42b71f9febe8f83a.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2022/06/d20a1c4dd70ad4620a3092b15f2967fe.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2022%2F06%2Fd20a1c4dd70ad4620a3092b15f2967fe.jpg&q=75"></div>
 
 （莎阿南30日讯）专家提醒，纵使孩童看似健康、活泼，且体重和身高处于正常水平，也不代表他们摄取足够的营养，以支持身体成长与发育。
 
@@ -894,7 +900,7 @@ PLATS于2020年斋戒月期间首次推出，旨在完善雪州数码化议程�
 
 “均衡饮食对儿童的身体成长、脑部发育及长期健康，都非常重要。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e0680d02bd76dc03d4d9e985a814b529.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe0680d02bd76dc03d4d9e985a814b529.jpg&q=75"></div>
 
 根据2024年全国健康和发病率调查（NHMS），5至19岁的儿童及青少年中，有8.1%面对发育迟缓问题、14.4%体重超标，以及13.6%患有肥胖症。
 
@@ -908,7 +914,7 @@ PLATS于2020年斋戒月期间首次推出，旨在完善雪州数码化议程�
 
 因此，她建议家长面对孩子不喜欢吃蔬果的情况下，持续在孩子的日常饮食中，引入各种不同种类的蔬果。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/af8c3e6822ff06be272c7c4f5a7d9cf6.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Faf8c3e6822ff06be272c7c4f5a7d9cf6.png&q=75"></div>
 
 林慧华建议，当面对孩子挑食，尤其不愿食用蔬菜及水果时，家长切勿轻易放弃，更不应强迫孩子进食。
 
@@ -934,9 +940,9 @@ PLATS于2020年斋戒月期间首次推出，旨在完善雪州数码化议程�
 
 *2026-12-30 01:25｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/857118239b272e89fefd00c467b7f25e.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>梳邦镇路铺碎石一周又损坏 依祖安促定期维护</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F857118239b272e89fefd00c467b7f25e.jpg&q=75"></div><p align="center"><em>梳邦镇路铺碎石一周又损坏 依祖安促定期维护</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/d8d4032196a8cb0d7f87c654d080f8a6.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd8d4032196a8cb0d7f87c654d080f8a6.jpg&q=75"></div>
 
 （莎阿南30日讯）为保障道路使用者的安全，州际公路管理公司Infrasel有限公司受促每周定期维护梳邦镇路（Jalan Pekan Subang），直至永久性的修复工程竣工为止。
 
@@ -994,7 +1000,7 @@ PLATS于2020年斋戒月期间首次推出，旨在完善雪州数码化议程�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fdf564b3d456ebe14467ca5f95b027940.jpg&q=75"></div><p align="center"><em>奖掖加码·拓展导览员计划 雪州双管齐下推动国内游</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/04/b30dc4872b118ad18973d35883c8e763.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F04%2Fb30dc4872b118ad18973d35883c8e763.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2F6ab5b9bea9968668b183fe744b2eda5d.jpg&q=75"></div>
 
@@ -1074,9 +1080,9 @@ PLATS于2020年斋戒月期间首次推出，旨在完善雪州数码化议程�
 
 本查阿南艺术空间RUSPA成立，为居民提供戏剧、绘画、艺术疗愈及手工艺工作坊，打造社区创意据点。创办人阿末再克里希望让年轻人自由发挥创意，建立自信与沟通能力。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/21e91d426873c9e58de46e750316c991.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>从戏剧到艺术疗愈 RUSPA为本查阿南居民打开创意之门</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F21e91d426873c9e58de46e750316c991.png&q=75"></div><p align="center"><em>从戏剧到艺术疗愈 RUSPA为本查阿南居民打开创意之门</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/3b70b578debcb2fc29f4bb2b63bf36b9.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3b70b578debcb2fc29f4bb2b63bf36b9.jpg&q=75"></div>
 
 （莎阿南29日讯）随着本查阿南（Puncak Alam）迅速发展，当地居民举办艺术活动及探索创意的空间，却仍然相当有限。
 
@@ -1098,7 +1104,7 @@ PLATS于2020年斋戒月期间首次推出，旨在完善雪州数码化议程�
 
 “我们希望提供一个空间，让他们建立自信、加强沟通能力，并与其他人建立更紧密的联系。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a25f8e45add6a377af96ba52d4065991.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa25f8e45add6a377af96ba52d4065991.jpg&q=75"></div>
 
 阿末兹克里相信，艺术创作能够让人通过不同形式的创意活动，表达内心感受及情绪。
 
@@ -1110,7 +1116,7 @@ PLATS于2020年斋戒月期间首次推出，旨在完善雪州数码化议程�
 
 阿末兹克里指出，RUSPA也经营商业项目，以承担组织活动所需的开销，相关业务所得利润将重新投入，用于推动更多艺术活动。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ec5862fd414457b01489cfd11bd5a869.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fec5862fd414457b01489cfd11bd5a869.png&q=75"></div>
 
 阿末兹克里致力于为社区开拓艺术空间，其实与家族深厚的艺术背景息息相关。
 
@@ -1136,9 +1142,9 @@ PLATS于2020年斋戒月期间首次推出，旨在完善雪州数码化议程�
 
 *2026-12-29 11:11｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/bc84fc7049a8517209abc2796770a261.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>峇冬加里新设建筑垃圾场 有望遏制非法倾倒垃圾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fbc84fc7049a8517209abc2796770a261.jpg&q=75"></div><p align="center"><em>峇冬加里新设建筑垃圾场 有望遏制非法倾倒垃圾</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/cd6adc452ec4d39d232ea96056c6c606.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fcd6adc452ec4d39d232ea96056c6c606.jpg&q=75"></div>
 
 （莎阿南29日讯）峇冬加里新设立的Beyond Go Tradin g建筑垃圾处理场 ，有望协助遏制当地非法倾倒垃圾的活动。
 
@@ -1160,7 +1166,7 @@ PLATS于2020年斋戒月期间首次推出，旨在完善雪州数码化议程�
 
 *2026-12-29 11:00｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/103d9f461cd09a80b8bf74115dc46c3f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>特殊孩童学前教育支援中心 开放4至6岁童职能治疗计划</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F103d9f461cd09a80b8bf74115dc46c3f.jpg&q=75"></div><p align="center"><em>特殊孩童学前教育支援中心 开放4至6岁童职能治疗计划</em></p>
 
 （莎阿南29日讯）雪兰莪特殊孩童人文基金（YANIS）旗下的雪州特殊孩童学前教育支援中心（Pusat Anis），现已开放供4至6岁儿童申请参与职能治疗计划（Program Terapi Cara Kerja）。
 
@@ -1180,7 +1186,7 @@ YANIS今日透过脸书发文指出，有兴趣的家长及监护人，可通过
 
 *2026-12-29 10:42｜Zaki Rahim*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e1e2799b832825487b01a544a3ebaea6.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>指阿斯拉夫言论误导民众 公正党哥打拉惹区部报案</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe1e2799b832825487b01a544a3ebaea6.jpg&q=75"></div><p align="center"><em>指阿斯拉夫言论误导民众 公正党哥打拉惹区部报案</em></p>
 
 （巴生29日讯）公正党哥打拉惹区部针对巫统总秘书拿督阿斯拉夫有关国家元首谕令及巫统代表在内阁地位的言论报警，要求警方展开调查。
 
@@ -1212,7 +1218,7 @@ YANIS今日透过脸书发文指出，有兴趣的家长及监护人，可通过
 
 *2026-12-29 10:13｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/cfc5ed6ab6655a96f97122013f72e1c3.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉疏忽照顾致猫狗死亡 69岁兽医诊所业主须自辩</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2Fcfc5ed6ab6655a96f97122013f72e1c3.webp&q=75"></div><p align="center"><em>涉疏忽照顾致猫狗死亡 69岁兽医诊所业主须自辩</em></p>
 
 （莎阿南29日讯）一名私人兽医诊所业主涉嫌疏忽照顾一只猫及一只狗，导致两只动物于去年死亡，今日被地庭谕令出庭自辩。
 
@@ -1244,13 +1250,13 @@ YANIS今日透过脸书发文指出，有兴趣的家长及监护人，可通过
 
 *2026-12-29 09:00｜Rafiqah Rauf*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/f21e6c53ae28829b14d62b42848a3cc7.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>SIDEC助雪州初创企业 开拓国际市场</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Ff21e6c53ae28829b14d62b42848a3cc7.jpg&q=75"></div><p align="center"><em>SIDEC助雪州初创企业 开拓国际市场</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/af3a38f772032527285ee75244a4733b.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Faf3a38f772032527285ee75244a4733b.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/fc36245c124137950258d99741519f99.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ffc36245c124137950258d99741519f99.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/d2aa5c5be3f62cd07240cb6fab1959b8.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd2aa5c5be3f62cd07240cb6fab1959b8.jpg&q=75"></div>
 
 （莎阿南29日讯）雪兰莪州持续通过各项商业考察团及策略合作，加强国际贸易网络，为本地企业创造更多进军全球市场的机会。
 
@@ -1266,7 +1272,7 @@ Enygma Technologies私人有限公司创办人兼总执行长拉沙萨达祖丁�
 
 他接受《雪兰莪媒体》时事访谈（Bicara Semasa）节目采访时，如是指出。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/6743204c73f366faf862e32ba8e08724.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F6743204c73f366faf862e32ba8e08724.png&q=75"></div>
 
 专注于开发人工智能（AI）解决方案的Enygma，今年也随同SIDEC参与香港国际商务考察团，以探索拓展业务的机会。
 
@@ -1302,9 +1308,9 @@ SIDEC的努力，也与雪州政府通过举办雪州国际商务峰会（SIBS�
 
 “明年的重点，是尽可能在大马实现快速及大规模增长，同时继续物色海外市场的商机。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/517323f5c6b662bc34e8ce4b1f71203d.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>考虑菲律宾及柬埔寨办东盟商务峰会 雪州拓展本地企业海外市场</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F517323f5c6b662bc34e8ce4b1f71203d.jpg&q=75"></div><p align="center"><em>考虑菲律宾及柬埔寨办东盟商务峰会 雪州拓展本地企业海外市场</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/af97cff9ea493518f93dd16660b6609a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪州半导体人才培育见成效 IC设计园工程师增至455人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Faf97cff9ea493518f93dd16660b6609a.jpg&q=75"></div><p align="center"><em>雪州半导体人才培育见成效 IC设计园工程师增至455人</em></p>
 
 標籤：SIDEC、SIBS、SIBS@ASEAN、人工智能、国际市场
 
@@ -1314,9 +1320,9 @@ SIDEC的努力，也与雪州政府通过举办雪州国际商务峰会（SIBS�
 
 *2026-12-29 08:17｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/12618c31262138a03533985ee29c4be1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>瓜冷建筑工地宿舍卫生糟糕 MPKL发违规通知书惩戒</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F12618c31262138a03533985ee29c4be1.jpg&q=75"></div><p align="center"><em>瓜冷建筑工地宿舍卫生糟糕 MPKL发违规通知书惩戒</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/c49bab10447916c2aa7d8c8d7fe75aed.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc49bab10447916c2aa7d8c8d7fe75aed.jpg&q=75"></div>
 
 （莎阿南29日讯）瓜拉冷岳一处建筑工地的员工宿舍，因卫生标准未达标而遭瓜冷市议会（MPKL）发出违规通知书。
 
@@ -1340,9 +1346,9 @@ MPKL今日透过脸书发文指出，垃圾管理和环境卫生局官员于本�
 
 *2026-12-29 07:44｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e7cfe4f5733cff14615ab9037c2dfa33.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>网传实达阿南现非法聚居地 移民局：已被执法和拆除</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe7cfe4f5733cff14615ab9037c2dfa33.jpg&q=75"></div><p align="center"><em>网传实达阿南现非法聚居地 移民局：已被执法和拆除</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f276e629b160b18a64cd0af2e6184edb.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff276e629b160b18a64cd0af2e6184edb.jpg&q=75"></div>
 
 （莎阿南29日讯）社交媒体流传实达阿南（Setia Alam）出现外籍人士非法聚居地，移民局接报后即率队到场视察，发现有关的聚居地已被拆除。
 
@@ -1714,7 +1720,7 @@ MPKL今日透过脸书发文指出，垃圾管理和环境卫生局官员于本�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fcf9cdfe959502f18b4b701f7ab0102b2.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/ca8f95b4fdb68b7d79777c9d662675aa.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fca8f95b4fdb68b7d79777c9d662675aa.png&q=75"></div>
 
 （莎阿南10日讯） 巴生港口成功跻身全球十大最繁忙港口，但业界提醒，真正的挑战才刚开始；政府必须在人才、基建与规划三方面同步发力，才能稳住领先地位。
 
@@ -1784,7 +1790,7 @@ MPKL今日透过脸书发文指出，垃圾管理和环境卫生局官员于本�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F9d17bb6a570afe1b37bc281d259f9e5c.jpg&q=75"></div><p align="center"><em>【驶向世界的巴生港2/3】加厘岛第三港口料2028年动工 启用后年处理量达3000万标准箱</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/ca8f95b4fdb68b7d79777c9d662675aa.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fca8f95b4fdb68b7d79777c9d662675aa.png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F4f26e7c3c8c1ad3c8846bb1db8e61c1b.jpg&q=75"></div>
 
@@ -1840,7 +1846,7 @@ MPKL今日透过脸书发文指出，垃圾管理和环境卫生局官员于本�
 
 *2025-12-09 00:30｜张语萱*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/ca8f95b4fdb68b7d79777c9d662675aa.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>【驶向世界的巴生港1/3】政策、地理与效率齐发力 巴生港口驶向世界级舞台</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fca8f95b4fdb68b7d79777c9d662675aa.png&q=75"></div><p align="center"><em>【驶向世界的巴生港1/3】政策、地理与效率齐发力 巴生港口驶向世界级舞台</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F3931e6b7f05bba6e983738bdf853113a.png&q=75"></div>
 

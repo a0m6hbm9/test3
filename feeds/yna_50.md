@@ -402,6 +402,12 @@ KOSPI收盘报5177.80点，较前一交易日下跌60.64点。
 
 12月29日，在首尔汝矣岛，韩国国会召开全体会议。 韩联社
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123103940088100_P2.jpg&q=75"></div><p align="center"><em>光化门广场爱心温度塔</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123016930088100_P2.jpg&q=75"></div><p align="center"><em>李在明夫妇走访福利机构</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123013760088100_P2.jpg&q=75"></div><p align="center"><em>喂羊迎新岁</em></p>
+
 
 ---
 ### 古巴驻韩大使：望国际社会谴责美国打击古巴
@@ -453,6 +459,12 @@ KOSPI收盘报5177.80点，较前一交易日下跌60.64点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F05%2F26%2FPYH2026052614110001300_P4.jpg&q=75"></div>
 
 资料图片：5月26日，在庆尚南道昌原市，韩国总统李在明出席未来国防战略委员会第一次会议，并听取有关核动力潜艇研发计划的报告。 韩联社
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123103940088100_P2.jpg&q=75"></div><p align="center"><em>光化门广场爱心温度塔</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123016930088100_P2.jpg&q=75"></div><p align="center"><em>李在明夫妇走访福利机构</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123013760088100_P2.jpg&q=75"></div><p align="center"><em>喂羊迎新岁</em></p>
 
 
 ---
@@ -524,7 +536,11 @@ KOSPI收盘报5177.80点，较前一交易日下跌60.64点。
 
 12月28日，在中央政府果川办公楼，检察总长人选推荐委员会委员长文武一发言。 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123015180088100_P2.jpg&q=75"></div><p align="center"><em>朝鲜撤走边境火炮</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123103940088100_P2.jpg&q=75"></div><p align="center"><em>光化门广场爱心温度塔</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123016930088100_P2.jpg&q=75"></div><p align="center"><em>李在明夫妇走访福利机构</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123013760088100_P2.jpg&q=75"></div><p align="center"><em>喂羊迎新岁</em></p>
 
 
 ---
@@ -581,8 +597,6 @@ KOSPI收盘报5177.80点，较前一交易日下跌60.64点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122002440088100_P4.jpg&q=70"></div>
 
 资料图片：当地时间12月19日，在美国佛罗里达州瓦科达哈契湿地公园，韩国总统李在明与随行记者团座谈。 韩联社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123015180088100_P2.jpg&q=75"></div><p align="center"><em>朝鲜撤走边境火炮</em></p>
 
 
 ---
@@ -722,6 +736,12 @@ KOSDAQ开盘报758.84点，较前一交易日下跌2.96点。
 
 KOSDAQ收盘报761.80点，较前一交易日上升24.10点。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123103940088100_P2.jpg&q=75"></div><p align="center"><em>光化门广场爱心温度塔</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123016930088100_P2.jpg&q=75"></div><p align="center"><em>李在明夫妇走访福利机构</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123013760088100_P2.jpg&q=75"></div><p align="center"><em>喂羊迎新岁</em></p>
+
 
 ---
 ### 股市收盘：KOSPI▲99.35
@@ -729,6 +749,12 @@ KOSDAQ收盘报761.80点，较前一交易日上升24.10点。
 *2026-12-29 15:33｜中文新闻组*
 
 KOSPI收盘报5238.44点，较前一交易日上升99.35点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123103940088100_P2.jpg&q=75"></div><p align="center"><em>光化门广场爱心温度塔</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123016930088100_P2.jpg&q=75"></div><p align="center"><em>李在明夫妇走访福利机构</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123013760088100_P2.jpg&q=75"></div><p align="center"><em>喂羊迎新岁</em></p>
 
 
 ---
@@ -754,8 +780,6 @@ PARATA航空邀请中国旅游业人士来韩开展旅游考察交流活动。 P
 
 PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初期，中国出发航班的预订率已达90%，乘客中中国籍旅客占比较高。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229002100881_02_i_P4.jpg&q=75"></div>
-
 
 ---
 ### 韩企农心在上海虹桥祥源希尔顿打造辛拉面体验区
@@ -780,8 +804,6 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 KOSPI开盘报5181.18点，较前一交易日上升42.09点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123015180088100_P2.jpg&q=75"></div><p align="center"><em>朝鲜撤走边境火炮</em></p>
-
 
 ---
 ### 股市开盘：KOSDAQ▲3.83
@@ -789,3 +811,9 @@ KOSPI开盘报5181.18点，较前一交易日上升42.09点。
 *2026-12-29 09:01｜中文新闻组*
 
 KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123103940088100_P2.jpg&q=75"></div><p align="center"><em>光化门广场爱心温度塔</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123016930088100_P2.jpg&q=75"></div><p align="center"><em>李在明夫妇走访福利机构</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123013760088100_P2.jpg&q=75"></div><p align="center"><em>喂羊迎新岁</em></p>

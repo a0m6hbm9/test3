@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-31T09:27:00+08:00</updated>
+  <updated>2026-12-31T09:36:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,23 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883483-20261231.htm</id>
+    <title>內地股市初段變動不大</title>
+    <updated>2026-12-31T09:36:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883483_1_20261231093701.jpg&q=75"/>
+</p>
+<p>上證綜合指數較早時報3585點，升2點，升幅0.06%。（港台圖片）
+</p>
+<p>滬深股市在今年最後一個交易日，開市初段變動不大。 上證綜合指數較早時報3585點，升2點，升幅0.06%。 深證成份指數報10346點，升22點，升幅0.22%。 創業板指數報2197點，升2點，升幅0.12%。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883483-20261231.htm"/>
+    <summary>滬深股市在今年最後一個交易日，開市初段變動不大。 上證綜合指數較早時報3585點，升2點，升幅0.06%。 深證成份指數報10346點，升22點，升幅0.22%。 創業板指數報2197點，升2點，升幅0.12%。 編輯：方嘉莉</summary>
+    <published>2026-12-31T09:36:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883482-20261231.htm</id>
     <title>港股半日市　恒指競價時段跌150點</title>
-    <updated>2026-12-31T09:27:00+08:00</updated>
+    <updated>2026-12-31T01:27:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883482_1_20261231092533.jpg&q=75"/>
 </p>
 <p>港股除夕半日市，恒生指數競價時段報22573點，跌150點，跌幅0.66%。（港台圖片）
@@ -27,7 +41,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883481-20261231.htm</id>
     <title>人民幣兌美元中間價再創近4年半高位</title>
-    <updated>2026-12-31T09:22:00+08:00</updated>
+    <updated>2026-12-31T01:22:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883481_1_20261231092117.jpg&q=75"/>
 </p>
 <p>人民幣中間價報6.6988兌1美元，再創近4年半高位。（港台圖片）
@@ -41,7 +55,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883479-20261231.htm</id>
     <title>台股初段跌逾1%</title>
-    <updated>2026-12-31T09:20:00+08:00</updated>
+    <updated>2026-12-31T01:20:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883479_1_20261231090845.jpg&q=75"/>
 </p>
 <p>台灣加權指數較早時報38550點，跌525點，跌幅1.35%。（港台圖片）
@@ -55,8 +69,11 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883480-20261231.htm</id>
     <title>俄國防部通報稱於特別軍事行動交火線臨時停火</title>
-    <updated>2026-12-31T09:09:00+08:00</updated>
-    <content type="html"><![CDATA[
+    <updated>2026-12-31T01:56:46.444533+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883480_1_20261231093930.jpg&q=75"/>
+</p>
+<p>通報說如果烏克蘭違反停火規定，俄羅斯武裝力量將予以迴應。（法新社資料圖片）
+</p>
 <p>俄羅斯國防部在當地星期四凌晨通報，自當日零時1分至2027年1月2日零時1分，俄軍在特別軍事行動的整條交火線上臨時停火。 通報說，特別軍事行動區域內的俄羅斯聯合部隊集群指揮部，已經下達命令，要求在有關時段內，確保整條接觸線全面停火，並停止對烏克蘭領土的縱深打擊。停火期間，俄羅斯武裝力量將於烏克蘭全境停止一切炮擊、導彈襲擊、空襲，停止使用各類長程高精準度武器及無人機。 通報又說，如果烏克蘭武裝力量在特別軍事行動區域內，違反停火規定，或試圖攻擊俄方住宅區與設施，俄羅斯武裝力量將予以迴應。
 </p>]]></content>
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883480-20261231.htm"/>
@@ -66,7 +83,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883475-20261231.htm</id>
     <title>韓國12月CPI按年升2.9%　高過預期</title>
-    <updated>2026-12-31T09:04:00+08:00</updated>
+    <updated>2026-12-31T01:04:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883475_1_20261231084202.jpg&q=75"/>
 </p>
 <p>韓國12月CPI按年升2.9%，按月升0.4%，兩者都高過市場預期。（法新社資料圖片）
@@ -690,19 +707,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883419-20261230.htm"/>
     <summary>一名過往健康良好的6歲男童感染甲型流感併發腦病變，現時情況危殆，他未有接種流感疫苗。 患者本月27日出現發燒、肌肉疼痛、疲倦、流鼻水、咳嗽和喉嚨痛，同日被帶到私家診所求醫，翌日因急性聽力受損和暈眩，被帶到伊利沙伯醫院急症室求診，入院後出現步...</summary>
     <published>2026-12-30T18:02:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883415-20261230.htm</id>
-    <title>在岸人民幣高收96點子　創逾3星期新高</title>
-    <updated>2026-12-30T09:35:00+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883415_1_20261230171840.jpg&q=75"/>
-</p>
-<p>在岸人民幣收市創逾3星期新高，收報6.6626兌1美元，較上日升96點子。（港台圖片）
-</p>
-<p>在岸人民幣收市創逾3星期新高，報6.6626兌1美元，較上日升96點子。中間價報6.6998兌1美元，是近4年半以來首次升穿6.7關口。 市場人士指，中間價升穿關鍵位置，反映監管當局有意擺脫外部美元強勢的影響，帶動人民幣穩中有升，估計人民幣和美元同步走強的趨勢將延續一段時間。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883415-20261230.htm"/>
-    <summary>在岸人民幣收市創逾3星期新高，報6.6626兌1美元，較上日升96點子。中間價報6.6998兌1美元，是近4年半以來首次升穿6.7關口。 市場人士指，中間價升穿關鍵位置，反映監管當局有意擺脫外部美元強勢的影響，帶動人民幣穩中有升，估計人民幣...</summary>
-    <published>2026-12-30T17:35:00+08:00</published>
   </entry>
 </feed>

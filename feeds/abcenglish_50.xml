@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-31T01:25:34+00:00</updated>
+  <updated>2026-12-31T01:39:03+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,37 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/impact-woolworths-cyber-attack-1-billion-dollars/107547270</id>
+    <title>Woolworths reveals $1 billion cost of cyber attack</title>
+    <updated>2026-12-31T01:39:03+00:00</updated>
+    <author>
+      <name>Scout Wallen</name>
+    </author>
+    <content type="html"><![CDATA[<p>The company says it has so far been negatively impacted by about $1 billion due to the attack, in a statement to the ASX.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/impact-woolworths-cyber-attack-1-billion-dollars/107547270"/>
+    <summary>The company says it has so far been negatively impacted by about $1 billion due to the attack, in a statement to the ASX.</summary>
+    <category term="Cyber Crime"/>
+    <category term="Cyber Security"/>
+    <category term="Supermarkets"/>
+    <published>2026-12-31T01:39:03+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/australia-celebrates-events-fireworks-for-2026-27-new-years-eve/107544430</id>
+    <title>Revellers flock to secure prime New Year's Eve fireworks spots</title>
+    <updated>2026-12-31T01:36:02+00:00</updated>
+    <author>
+      <name>Shannon Corvo, Andi Yu, Olivia Sanders, and Annabel Whitehouse</name>
+    </author>
+    <content type="html"><![CDATA[<p>Revellers have braved dreary weather to secure a prime viewing spot for the Sydney Harbour New Year's Eve fireworks, ahead of celebrations taking place across the country to mark the start of 2027.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/australia-celebrates-events-fireworks-for-2026-27-new-years-eve/107544430"/>
+    <summary>Revellers have braved dreary weather to secure a prime viewing spot for the Sydney Harbour New Year's Eve fireworks, ahead of celebrations taking place across the country to mark the start of 2027.</summary>
+    <category term="New Year"/>
+    <category term="Arts Events"/>
+    <published>2026-12-31T01:36:02+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-31/nt-2026-promise-tracker-what-was-delivered-and-delayed/107528252</id>
     <title>NT projects that were delivered and delayed in 2026</title>
@@ -27,7 +58,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-31/nt-katherine-crime-spree-stolen-vehicles/107544994</id>
-    <title>Youths post video on social media of allegedly stolen car being rolled</title>
+    <title>Man moving to Top End has car and possessions stolen, destroyed</title>
     <updated>2026-12-31T00:49:08+00:00</updated>
     <author>
       <name>Courtney Barrett Peters</name>
@@ -331,38 +362,5 @@
     <category term="Women's Health"/>
     <category term="Triathlon"/>
     <published>2026-12-30T19:40:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/december-31-news-quiz/107501198</id>
-    <title>It's our five-round mega news quiz on the big moments of 2026</title>
-    <updated>2026-12-30T19:32:39+00:00</updated>
-    <author>
-      <name>Lincoln Archer</name>
-    </author>
-    <content type="html"><![CDATA[<p>Our quiz-apalooza will help you send off 2026 with a bang. May your score be as impressive as Taylor and Travis's guest list.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/december-31-news-quiz/107501198"/>
-    <summary>Our quiz-apalooza will help you send off 2026 with a bang. May your score be as impressive as Taylor and Travis's guest list.</summary>
-    <category term="Games"/>
-    <published>2026-12-30T19:32:39+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/five-works-to-see-jim-henson-goma/107416248</id>
-    <title>What to see at Make, Believe, Magic: The Worlds of The Jim Henson Company</title>
-    <updated>2026-12-30T19:31:27+00:00</updated>
-    <author>
-      <name>Christine Flatley</name>
-    </author>
-    <content type="html"><![CDATA[<p>From Sesame Street favourites to Fraggle Rock and The Dark Crystal, Jim Henson's puppets have delighted generations and are on display in a world-exclusive exhibition in Brisbane.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/five-works-to-see-jim-henson-goma/107416248"/>
-    <summary>From Sesame Street favourites to Fraggle Rock and The Dark Crystal, Jim Henson's puppets have delighted generations and are on display in a world-exclusive exhibition in Brisbane.</summary>
-    <category term="Art"/>
-    <category term="Visual Art"/>
-    <category term="Arts, Culture and Entertainment"/>
-    <category term="Libraries, Museums and Galleries"/>
-    <category term="Movies"/>
-    <category term="Television"/>
-    <published>2026-12-30T19:31:27+00:00</published>
   </entry>
 </feed>

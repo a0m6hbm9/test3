@@ -136,6 +136,28 @@
 
 
 ---
+### Dua suspek kes tembak ahli perniagaan direman lima hari
+
+*2026-12-30 09:36｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-5.30.54-PM.jpeg&q=75"></div>
+
+BUKIT MERTAJAM, 30 Dis: Dua lelaki direman selama lima hari bagi membantu siasatan kes tembakan yang menyebabkan seorang ahli perniagaan cedera di sebuah pusat hiburan di Icon City, di sini, Ahad lalu.
+
+Perintah reman terhadap kedua-dua suspek berusia 26 dan 33 tahun itu dikeluarkan Majistret Sharifah Razali di Mahkamah Majistret di sini, bermula hari ini hingga 3 Januari depan.
+
+Reman itu bagi membolehkan polis menjalankan siasatan mengikut Seksyen 307 Kanun Keseksaan kerana cubaan membunuh.
+
+Kedua-dua suspek ditahan polis kira-kira 10 malam tadi di sekitar Sri Muda, Shah Alam, Selangor.
+
+Dalam kejadian kira-kira 2.30 pagi itu, mangsa berusia 50 tahun mengalami kecederaan pada bahu dan belakang badan selepas terkena dua das tembakan.
+
+Difahamkan, lima das tembakan dilepaskan dari jarak dekat, manakala mangsa yang tidak mengenali suspek kini menerima rawatan di sebuah hospital.
+
+Siasatan awal mendapati tiga suspek dipercayai terbabit dalam kejadian itu, dengan seorang lagi masih diburu polis.- TVS
+
+
+---
 ### Mayat individu ditemukan hanyut di sungai berhampiran The Spring Bintulu
 
 *2026-12-30 03:40｜TVS*
@@ -177,28 +199,6 @@ Bagaimanapun, identiti mangsa serta punca kejadian masih belum dikenal pasti dan
 他希望通过赛事吸引更多年轻人参与体育运动，同时加强与其他地区篮球组织交流，吸引更多外地球队参赛，进一步推动本地篮球运动发展。
 
 他也期待明年继续举办第六届叶耀星杯篮球赛，让这项赛事持续发展，并通过篮球凝聚社区力量。
-
-
----
-### Dua suspek kes tembak ahli perniagaan direman lima hari
-
-*2026-12-30 09:36｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-5.30.54-PM.jpeg&q=75"></div>
-
-BUKIT MERTAJAM, 30 Dis: Dua lelaki direman selama lima hari bagi membantu siasatan kes tembakan yang menyebabkan seorang ahli perniagaan cedera di sebuah pusat hiburan di Icon City, di sini, Ahad lalu.
-
-Perintah reman terhadap kedua-dua suspek berusia 26 dan 33 tahun itu dikeluarkan Majistret Sharifah Razali di Mahkamah Majistret di sini, bermula hari ini hingga 3 Januari depan.
-
-Reman itu bagi membolehkan polis menjalankan siasatan mengikut Seksyen 307 Kanun Keseksaan kerana cubaan membunuh.
-
-Kedua-dua suspek ditahan polis kira-kira 10 malam tadi di sekitar Sri Muda, Shah Alam, Selangor.
-
-Dalam kejadian kira-kira 2.30 pagi itu, mangsa berusia 50 tahun mengalami kecederaan pada bahu dan belakang badan selepas terkena dua das tembakan.
-
-Difahamkan, lima das tembakan dilepaskan dari jarak dekat, manakala mangsa yang tidak mengenali suspek kini menerima rawatan di sebuah hospital.
-
-Siasatan awal mendapati tiga suspek dipercayai terbabit dalam kejadian itu, dengan seorang lagi masih diburu polis.- TVS
 
 
 ---

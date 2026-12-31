@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-31T01:18:06+00:00</updated>
+  <updated>2026-12-31T01:34:18+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -93,12 +93,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm2kkvd35dldo</id>
     <title>California's Rose Parade postponed for first time ever over relentless storm</title>
-    <updated>2026-12-31T01:09:09+00:00</updated>
+    <updated>2026-12-31T01:34:18+00:00</updated>
     <content type="html"><![CDATA[<p>It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cm2kkvd35dldo"/>
     <summary>It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.</summary>
-    <published>2026-12-31T01:09:09+00:00</published>
+    <published>2026-12-31T01:34:18+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c68jj04n48meo</id>

@@ -64,7 +64,7 @@ The Cuban president strikes a defiant note two days after the US military launch
 ---
 ### California's Rose Parade postponed for first time ever over relentless storm
 
-*2026-12-31 01:09*
+*2026-12-31 01:34*
 
 It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.
 

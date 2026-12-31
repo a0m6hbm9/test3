@@ -1,3 +1,13 @@
+### France under 'unprecedented' wave of AI-powered cyberattacks — PM
+
+*2026-12-31 01:31*
+
+AI was enabling cyberattacks on an "industrial scale," according to French Prime Minister Sebastien Lecornu. The latest targets were the websites of the French National Assembly and a page on parliamentary elections.
+
+標籤：News
+
+
+---
 ### India sets up commission to redraw country's electoral map
 
 *2026-12-30 23:19*
@@ -152,7 +162,7 @@ India and Pakistan have not played a bilateral cricket series in over a decade, 
 
 *2026-12-30 11:38*
 
-Almost two-thirds of adults in Germany expect the far-right AfD to gain further ground in national polls in 2027. A separate survey points to a busy New Year's Eve for mobile networks. Follow DW for the latest.
+Almost two-thirds of adults in Germany expect the far-right AfD to gain further ground in national polls in 2027. A separate survey points to a busy New Year's Eve for mobile networks.
 
 標籤：News
 
@@ -183,16 +193,6 @@ The third film in the successful sci-fi series will be screened in China followi
 *2026-12-30 10:06*
 
 The US firm has said it is working with the FBI to find hackers who illegally accessed its Gemini AI models. Experts have warned that this could potentially lead to an unprecedented type of cyberattack.
-
-標籤：News
-
-
----
-### Turkey's Russian S-400s out of country, clearing way for US F-35 deal
-
-*2026-12-30 09:01*
-
-Ankara did not specify the Russian weapons systems' new whereabouts. The move could be pave the way for Turkey to buy US-made F-35 fighter jets.
 
 標籤：News
 

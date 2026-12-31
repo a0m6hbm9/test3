@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-30T23:19:00+00:00</updated>
+  <updated>2026-12-31T01:31:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm/a-80323519?maca=en-rss-en-all-1573-rdf</id>
+    <title>France under 'unprecedented' wave of AI-powered cyberattacks — PM</title>
+    <updated>2026-12-31T01:31:00+00:00</updated>
+    <content type="html"><![CDATA[<p>AI was enabling cyberattacks on an "industrial scale," according to French Prime Minister Sebastien Lecornu. The latest targets were the websites of the French National Assembly and a page on parliamentary elections.
+</p>]]></content>
+    <link href="https://www.dw.com/en/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm/a-80323519?maca=en-rss-en-all-1573-rdf"/>
+    <summary>AI was enabling cyberattacks on an "industrial scale," according to French Prime Minister Sebastien Lecornu. The latest targets were the websites of the French National Assembly and a page on parliamentary elections.</summary>
+    <category term="News"/>
+    <published>2026-12-31T01:31:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/india-sets-up-commission-to-redraw-country-s-electoral-map/a-80323490?maca=en-rss-en-all-1573-rdf</id>
     <title>India sets up commission to redraw country's electoral map</title>
@@ -179,10 +190,10 @@
     <id>https://www.dw.com/en/germany-news-most-expect-far-right-afd-support-to-grow/live-80319715?maca=en-rss-en-all-1573-rdf</id>
     <title>Germany news: Most expect far-right AfD support to grow</title>
     <updated>2026-12-30T11:38:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Almost two-thirds of adults in Germany expect the far-right AfD to gain further ground in national polls in 2027. A separate survey points to a busy New Year's Eve for mobile networks. Follow DW for the latest.
+    <content type="html"><![CDATA[<p>Almost two-thirds of adults in Germany expect the far-right AfD to gain further ground in national polls in 2027. A separate survey points to a busy New Year's Eve for mobile networks.
 </p>]]></content>
     <link href="https://www.dw.com/en/germany-news-most-expect-far-right-afd-support-to-grow/live-80319715?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Almost two-thirds of adults in Germany expect the far-right AfD to gain further ground in national polls in 2027. A separate survey points to a busy New Year's Eve for mobile networks. Follow DW for the latest.</summary>
+    <summary>Almost two-thirds of adults in Germany expect the far-right AfD to gain further ground in national polls in 2027. A separate survey points to a busy New Year's Eve for mobile networks.</summary>
     <category term="News"/>
     <published>2026-12-30T11:38:00+00:00</published>
   </entry>
@@ -218,17 +229,6 @@
     <summary>The US firm has said it is working with the FBI to find hackers who illegally accessed its Gemini AI models. Experts have warned that this could potentially lead to an unprecedented type of cyberattack.</summary>
     <category term="News"/>
     <published>2026-12-30T10:06:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/turkey-s-russian-s-400s-out-of-country-clearing-way-for-us-f-35-deal/a-80318841?maca=en-rss-en-all-1573-rdf</id>
-    <title>Turkey's Russian S-400s out of country, clearing way for US F-35 deal</title>
-    <updated>2026-12-30T09:01:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Ankara did not specify the Russian weapons systems' new whereabouts. The move could be pave the way for Turkey to buy US-made F-35 fighter jets.
-</p>]]></content>
-    <link href="https://www.dw.com/en/turkey-s-russian-s-400s-out-of-country-clearing-way-for-us-f-35-deal/a-80318841?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Ankara did not specify the Russian weapons systems' new whereabouts. The move could be pave the way for Turkey to buy US-made F-35 fighter jets.</summary>
-    <category term="News"/>
-    <published>2026-12-30T09:01:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/how-has-20-years-in-the-eu-changed-bulgaria-and-romania/a-80264754?maca=en-rss-en-all-1573-rdf</id>
