@@ -414,11 +414,21 @@ I LITE U 2.0周六武吉免登引爆 · 周边道
 ---
 ### 马银行新加坡网络安全事故·138客户22.7万新元被转走
 
-*2026-12-28 09:47｜BERNAMA*
+*2026-12-28 09:47*
 
-马银行新加坡网络安全事故·138客户22.
+|
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
+
+国际
+
+28/12/2026 09:47 AM
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe81c9e2279e4d3b92fe50ea27e3688176b31bfa54a32d&q=75"></div>
+
+取自网络
 
 （吉隆坡28日马新社讯）马银行新加坡网上银行服务发生网络安全事故，约1160名客户受未经授权活动影响，其中138名客户的资金遭未经授权转账，涉及金额达22万7000新元（约72万6600令吉）。
 
@@ -438,7 +448,49 @@ I LITE U 2.0周六武吉免登引爆 · 周边道
 
 “我们理解此次服务中断为客户带来的不便与担忧，并向客户致歉。保障客户资金及资料安全，始终是银行的首要任务。”
 
-標籤：马银行新加坡网络安全事故·138客户22.7万新元被转走、news malaysia
+KEYWORDS
+
+14h ago
+
+15h ago
+
+17h ago
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fkerjaya.png&q=75"></div>
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fbnr-hubungi-kami.jpg&q=75"></div>
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[\[click here\]](https://bernama.com/man/news.php?id=2652477#) helpdesk\[at\]bernama.com
 
 
 ---
@@ -514,7 +566,15 @@ NAPIC也强调利用有关数据对比特定地区现有房产库存、新供应
 ---
 ### 税局调整预先裁决缴费方式·今起须用虚拟账号付申请费
 
-*2026-12-24 18:22｜BERNAMA*
+*2026-12-24 18:22*
+
+|
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
+
+24/12/2026 06:22 PM
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdbf9ed27ff3078f59cfd399117c7a39f5fbf352ae10c2&q=75"></div>
 
@@ -528,7 +588,57 @@ NAPIC也强调利用有关数据对比特定地区现有房产库存、新供应
 
 “税收局将向申请人通报所生成的虚拟账号，申请人须使用该账号，以通过网上银行、银行柜台或自动提款机缴费。”
 
-標籤：税局调整预先裁决缴费方式·今起须用虚拟账号付申请费、news malaysia
+欲知详情，可浏览 www.hasil.gov.my 。
+
+KEYWORDS
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc0014659d99c8767a227a4e5375f1a036b2e444996af6-medium&q=75"></div>
+
+14h ago
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Faa84360f01fdbf1bdb95b38c7e1849b865ed39663ae62-medium&q=75"></div>
+
+15h ago
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F19322c714bee60d586778f41bcd646236b2e20e4e7788-medium&q=75"></div>
+
+16h ago
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fkerjaya.png&q=75"></div>
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fbnr-hubungi-kami.jpg&q=75"></div>
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[\[click here\]](https://bernama.com/man/news.php?id=2651662#) helpdesk\[at\]bernama.com
 
 
 ---
@@ -598,9 +708,17 @@ YYForce (NASDAQ：YFOR) 完成高管团队组建
 ---
 ### 携手UNIMAS办青年理财嘉年华 · 保诚：助年轻人提升理财能力
 
-*2026-11-25 17:56｜BERNAMA*
+*2026-11-25 17:56*
 
-携手UNIMAS办青年理财嘉年华 · 保诚：
+|
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
+
+党团文告
+
+25/11/2026 05:56 PM
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F46657878f37630e42606fa69b76768c06b06b01eec88f&q=75"></div>
 
@@ -632,7 +750,53 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 本次嘉年华由保诚保险与砂拉越马来西亚大学（UNIMAS）联办，并获得瀚亚投资、国民信托基金公司（ASNB）、艾芬银行、砂拉越进步阵线（AZAM），及砂拉越经济发展机构（SEDC）的支持。
 
-標籤：携手UNIMAS办青年理财嘉年华 · 保诚：助年轻人提升理财能力、news malaysia
+KEYWORDS
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F170bacfb971eb58568651cf78c5595b46b30dad2f3048-medium&q=75"></div>
+
+16h ago
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5574fb99f23ae1234d504f8679ca912b6b30d1bc0a054-medium&q=75"></div>
+
+15h ago
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fkerjaya.png&q=75"></div>
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fbnr-hubungi-kami.jpg&q=75"></div>
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[\[click here\]](https://bernama.com/man/news.php?id=2639364#) helpdesk\[at\]bernama.com
 
 
 ---
@@ -1008,7 +1172,17 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 ---
 ### 加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献
 
-*2026-12-14 16:23｜BERNAMA*
+*2026-12-14 16:23*
+
+|
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
+
+国际
+
+14/12/2026 04:23 PM
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4&q=75"></div>
 
@@ -1022,7 +1196,57 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 安华肯定马丁在创立二十国集团（G20）的过程中起到关键作用，也是为全球最贫困国家争取债务减免的坚定倡导者。
 
-標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
+KEYWORDS
+
+14h ago
+
+15h ago
+
+17h ago
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fkerjaya.png&q=75"></div>
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fbnr-hubungi-kami.jpg&q=75"></div>
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[\[click here\]](https://bernama.com/man/news.php?id=2647927#) helpdesk\[at\]bernama.com
+
+Post
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ftwitter.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_left.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_right.svg&q=75"></div>
 
 
 ---
@@ -1112,40 +1336,6 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 
 ---
-### HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT”亮相 CES 2027
-
-*2026-12-24 10:27｜BERNAMA*
-
-HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT
-
-拉斯维加斯, Dec 24 (Bernama) -- HKC、KOORUI 和 ANTGAMER 将于 1 月 6 日至 9 日在内华达州拉斯维加斯举办的 CES 2027（2027 年美国拉斯维加斯消费电子展）上，展示面向游戏、娱乐及创意工作领域的全新显示器。HKC 的参展主题“SEE WHAT’S NEXT”（遇见未来）与 CES 2027 的标语“Next Starts Here”（未来由此开始）遥相呼应。
-
-在 30424 号展位，参观者可以体验 HKC 的两项全球首创产品，探索 KOORUI 的显示器产品阵容，并试用 ANTGAMER 最新的电竞显示器。
-
-HKC 将展示全球首款 83.4 英寸 12K 超宽曲面显示器，带来沉浸式全景观看体验。它还将揭晓全球首款 43.8 英寸 24:9 曲面 Mini LED 显示器，其专为 AI 辅助工作流打造，支持内容创作和办公。
-
-KOORUI 将展示一系列游戏显示器，包括一款 27 英寸三模机型。玩家可切换到高分辨率模式，以获得更清晰的画面和更细腻的细节；选择高刷新率模式，以在竞技类游戏中获得更流畅的体验；或选择兼顾两者的平衡模式。该产品阵容还包括 S2741LM，这是一款 4K Mini LED 显示器，因其亮度和对比度广受好评。
-
-ANTGAMER 将展示全球首款原生 1000Hz 游戏显示器，使高刷新率游戏在技术层面继续拓展前沿。另外还将推出多款搭载其自研 HMO 技术的机型，实现出众的动态画面流畅度。ANTGAMER 将为每一位电竞玩家带来专业级游戏体验。
-
-HKC、KOORUI 和 ANTGAMER 诚邀全球客户、商业合作伙伴、媒体代表和行业专业人士莅临联合展位，体验最新显示技术，探索合作机遇。
-
-日期： 2027 年 1 月 6 日至 9 日 场地： Las Vegas Convention Center (LVCC), South Hall 1 展位： 30424 地址： 3150 Paradise Road, Las Vegas, NV 89109, USA
-
-HKC 是一家显示技术公司，专注于显示器及其他显示产品的研发与制造。通过持续的研究和产品创新，HKC 为全球客户和合作伙伴提供高品质视觉体验，并创造长期价值。
-
-除同名品牌外，HKC 还运营两个专业显示器品牌。消费品牌 KOORUI 提供一系列面向游戏、工作和娱乐的显示器产品。电竞品牌 ANTGAMER 专注于面向竞技游戏的高刷新率显示器。
-
-网站： www.hkcglobal.net/ koorui.com/ www.antgamer.net/
-
-此公告随附的照片可在以下网址查看： https://www.globenewswire.com/NewsRoom/AttachmentNg/5aad454e-1668-42fa-8a00-05ecf2f2fbfd
-
-SOURCE: HKC Corporation Limited
-
-標籤：HKC、news malaysia
-
-
----
 ### PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”，树立移动交易新标杆
 
 *2026-12-23 16:26｜BERNAMA*
@@ -1177,44 +1367,6 @@ SOURCE: Pacific Union Seychelles Limited
 DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
 
 標籤：PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”、树立移动交易新标杆、news malaysia
-
-
----
-### YYForce (NASDAQ: YFOR) 任命 Ren Diao 博士为首席架构官，全面加速集团 AI 转型
-
-*2026-12-23 14:14｜BERNAMA*
-
-YYForce (NASDAQ: YFOR) 任命 Ren Diao 博士为
-
-这位前 QuikBot 联合创始人、剑桥大学校友将掌舵 YYForce 技术架构，统筹整合集团物理 AI、机器人中间件及智能体 AI 基础设施
-
-新加坡, Dec 23 (Bernama) -- YYForce Inc. (NASDAQ: YFOR)（以下简称“YYForce”或“公司”）是一家业务遍及亚洲和中东地区、AI 赋能的一线劳动力、机器人及设施解决方案提供商，今日宣布任命 Ren Diao 博士为首席架构官。在这一新设立的高管职位上，Diao 博士将主导集团的技术升级路线图，推动 YYForce 旗下的软件、劳动力及机器人生态系统向全面 AI 集成架构转型。
-
-Diao 博士拥有十余年工程和研发管理经验，深耕物理 AI、云原生架构及自主机器人集群编排领域。加入 YYForce 之前，他曾担任 QuikBot Technologies Pte. Ltd. 的联合创始人兼首席科学家，主导设计了面向异构机器人集群的零信任编排与治理平台，该平台已部署于新加坡、阿联酋及日本的楼宇和城市级应用场景。在他的技术领导下，QuikBot 在 South Beach Singapore 启动商业运营，与 Suntec City、One North、Mapletree Business City 和 Punggol Digital District 签署智慧园区谅解备忘录，获评“2025 年 SLA 年度中小企业物流合作伙伴”，并入选 The Robot Report“2025 值得关注百家机器人初创企业”(100 Robotics Startups to Watch 2025) 榜单。
-
-此前，Diao 博士曾历任多项高级技术管理职务，包括 Shenzhen Moying Robotics Technology Co., Ltd. 研发副总裁、Guangdong Anda Automation Solutions Co., Ltd. 联席首席技术官兼研究院副院长，以及 Candela (Shenzhen) Technology Innovate Co., Ltd. 软件工程副总裁。在 Candela 任职期间，他构建了云端与机器人软件平台，助力该公司随后被 Yuhetian Environment (SZSE: 300815) 收购。在职业生涯早期，他曾于伦敦 Wandera 担任数据科学总监，负责大规模实时流分析与异常检测系统。
-
-他拥有阿伯里斯特维斯大学计算机科学博士学位、伯明翰大学互联网软件系统硕士学位（优异成绩），以及剑桥大学计算机科学学士和硕士学位。作为模糊系统、特征选择和集成学习领域的资深学者，其学术成果已被引用超过 1,200 次；近期研究聚焦于视觉-语言-动作 (VLA) 模型以及面向具身 AI 的垂直领域基础模型蒸馏。
-
-YYForce 董事长兼首席执行官 Mike Fu 表示：“我们非常高兴 Ren Diao 博士加入 YYForce 高管团队。随着我们在全球不断扩大机器人部署规模、拓展数字化楼宇平台及一线劳动力解决方案，拥有一位兼具云原生软件和物理 AI 专业知识的世界级架构师至关重要。他在机器人中间件和智能体 AI 基础设施方面的深厚专业知识，将帮助我们整合技术栈，推动 YYForce 的 AI 赋能业务增长迈入新阶段。”
-
-YYForce 首席架构官 Ren Diao 博士表示：“YYForce 已在亚洲及中东地区构建起涵盖五星级酒店服务、设施管理及商用机器人的强大运营网络。我期待与 Mike 及工程团队紧密合作，打造一个统一、可扩展的架构。由此将中间件、云服务与智能体 AI 深度融合，使我们的各个平台与机器人集群作为单一的智能、可部署生态系统运转。”
-
-在 YYForce，Diao 博士将负责集团核心平台的架构整合，涵盖 YY Circle、Yolara AI、24iFM 以及机器人即服务 (RaaS) 业务。他还将建立标准化、合规级 AI 基础设施，以支持不断扩展的企业部署。
-
-YYForce Inc. (NASDAQ: YFOR) 是一家 AI 赋能的劳动力解决方案与综合设施管理服务提供商，业务遍及亚洲及其他地区。公司以“通过 AI、机器人技术及综合劳动力解决方案变革一线工作”为使命，将人员、智能软件与商用机器人整合为一个互联生态。其业务组合涵盖智能劳动力匹配 (YY Circle、Yolara AI)、数字物业管理 (24iFM)，以及服务机器人的部署、租赁与维护，以及人形机器人的研发，服务于酒店、设施管理、零售、物流及其他以一线员工为主导的行业。秉持“开创人与智能技术共同发展的未来工作模式”的愿景，YYForce 帮助企业提升生产力、改善日常体验，并打造更智能、更可持续的员工队伍。
-
-如需了解更多信息，请访问 https://www.yyforce.ai 。
-
-本新闻稿包含《1933 年证券法》（修订版）第 27A 条及《1934 年证券交易法》（修订版）第 21E 条所定义的前瞻性陈述，包括关于公司技术路线图、AI 集成计划及未来增长的陈述。这些陈述基于当前预期，并受各种风险和不确定性影响，可能导致实际结果与预期存在重大差异，包括公司整合其技术平台与机器人业务的能力；技术研发的成本、进度与成败；高管团队过渡与人才留任；网络安全与数据保护要求；对第三方硬件、软件及云服务提供商的依赖；客户对 AI 赋能服务的采纳率；以及公司最新 20-F 表格年度报告“风险因素”(Risk Factors) 部分及其向美国证券交易委员会提交的其他文件中所述的其他风险。文中提及的第三方公司、组织及奖项仅供参考，并不代表相关方提供背书或存在合作关系。除法律要求外，公司无义务更新前瞻性陈述。
-
-投资者关系部 电子邮箱：ir@yyforce.ai 网站： https://www.yyforce.ai
-
-此公告随附的照片可在以下网址查看： https://www.globenewswire.com/NewsRoom/AttachmentNg/b24cf63e-c7e2-45c5-8a42-897775291e33
-
-SOURCE: YYForce Inc.
-
-標籤：全面加速集团 AI 转型、news malaysia
 
 
 ---
@@ -1274,9 +1426,7 @@ SOURCE: Parabilis Medicines, Inc.
 ---
 ### YYForce (NASDAQ：YFOR) 在新加坡推出 AI 无人机外立面清洗服务
 
-*2026-12-18 17:53｜BERNAMA*
-
-YYForce (NASDAQ：YFOR) 在新加坡推出 AI 无
+*2026-12-18 17:53*
 
 旗下子公司 FacadeVision AI 完成首个商业项目落地，无需屋顶锚点即可将作业时间缩短 33%–50%
 
@@ -1284,41 +1434,67 @@ YYForce (NASDAQ：YFOR) 在新加坡推出 AI 无
 
 依托传统绳索作业领域约六年的运营经验，FacadeVision AI 合资团队 (由 YYForce 与 Integral Cleaning 按 70:30 比例组建) 部署了专业高空清洗无人机，以解决传统建筑外墙维护在安全性、基础设施及效率方面的局限。
 
+现场效率与商业可扩展性
+
 在首个有地住宅太阳能电池板清洗项目中，FacadeVision AI 无人机系统在 1 小时内完成了全部实际清洗工作。包含运输、进场调动与设备架设在内的全流程端到端作业，耗时约 2 小时。相比之下，同类范围的传统绳索作业通常需要 3 至 4 小时 (其中绳索架设约 1 小时、清洗 1 至 2 小时、撤收约 1 小时)，总作业时间缩短了 33% 至 50%。
 
 当拓展至规模更大的商业物业时，FacadeVision AI 预估，传统绳索作业需要 10 个工作日的幕墙或太阳能清洗项目，采用无人机技术有望在 4 至 5 个工作日内完成（含进场调动及雨天等天气缓冲），项目工期预计可缩短 50% 至 60%。
 
+新加坡建筑业与太阳能领域的广阔市场机遇
+
 FacadeVision AI 的推出，正值新加坡对自动化建筑维护和清洁能源运维的结构性需求不断增长之际：
 
-標籤：news malaysia
+* 强制性定期外立面检查 (PFI)： 根据新加坡建设局 (BCA) 的 PFI 制度，楼龄超过 20 年且高度超过 13 米的建筑必须每七年接受一次强制性外立面检查，其中包括对建筑外立面进行 100% 目视检查；经认证的无人驾驶航空系统 (UAS) 获认可用于安全、高效的航拍数据采集。 * 高密度高层建筑存量： 新加坡全岛拥有超过 10,000 栋组屋，以及数千座高层商业大厦、酒店、公寓和工业设施。如此密集的垂直城市环境，需要持续进行外墙清洗、重新粉刷前的准备工作及预防性维护。 * 屋顶太阳能快速扩张： 新加坡已提前实现最初设定的 2 吉瓦峰值 (GWp) 太阳能目标，并将全国太阳能部署目标上调至 2030 年达到 3 GWp、2035 年达到 4 GWp，覆盖超过 5,300 栋配备太阳能设施的 HDB 组屋、商业建筑屋顶、工业园区及有地住宅。随着装机容量不断增长，定期清洗太阳能电池板对于保障资产发电收益变得愈发重要。据国际能源署 (International Energy Agency) 光伏发电系统项目统计，太阳能电池板上积聚的污垢与污染物预计会导致全球约 4% 至 7% 的太阳能发电损失。
 
+相比传统绳索作业的关键运营优势 * 提升作业安全并减轻疲劳： 无人机作业大幅减少了技术人员在高处亲自作业、长时间悬空以及直接暴露于阳光下的需要。通过轮换多名持证无人机飞手，FacadeVision AI 能够在较长时间内保持高专注度与高产能，同时降低身体劳损。 * 降低锚点基建成本： 建筑物若无合适的屋面锚点，在开展绳索作业前，通常需要实施成本高昂的钻孔、锚点安装工程，并且还要取得专业工程师 (PE) 认证背书。无人机清洗无需进行此类结构改造，只需配备合格人员、落实场地安全规范并取得新加坡民航局 (CAAS) 相应审批即可作业。 * 改善可达性并保护物业： 由于无人机不会对屋顶结构施加物理重量，因此可安全清洗脆弱屋顶、玻璃雨棚及复杂建筑构件，同时降低结构或外立面受损风险，从而扩大清洗覆盖范围，使常规太阳能电池板维护更具可行性。
 
----
-### Xoople 与 Multiverse Computing 宣布建立战略合作，推进 AI 驱动的地球智能
+可在此观看 FacadeVision AI 在另一项目中利用无人机清洗玻璃雨棚的短视频： https://www.youtube.com/shorts/HM1A65SFjUk
 
-*2026-12-18 18:03｜BERNAMA*
+YYForce 董事长兼集团首席执行官 Mike Fu 表示：“_在新加坡完成首个无人机清洗项目，是将实用型机器人技术与 AI 引入日常设施管理的重要里程碑。凭借六年来积累的一线绳索作业经验，我们的团队清楚传统作业方式的短板所在。虽然传统绳索作业在专项整改和重型工程中仍不可或缺，但无人机技术为新加坡各地的业主提供了一种更安全、更快速、更具可扩展性的日常外立面和太阳能电池板维护解决方案。_”
 
-致力于构建下一代地球数据基础设施 Earth’s System of Record™ 的 ，与欧洲领先的人工智能科技公司 今日宣布建立战略合作，以加速开发 AI 驱动的地球智能解决方案。
+展望未来，FacadeVision AI 计划将符合 CAAS 规范的无人机清洗与检测服务拓展至新加坡的商业写字楼、酒店物业、工业设施、公共组屋社区及住宅开发项目。
 
-马德里, Dec 18 (Bernama) --
+关于 FacadeVision AI Pte. Ltd.
 
-Multiverse Computing
+FacadeVision AI Pte. Ltd. 是 YYForce Inc. 与 Integral Cleaning 在新加坡成立的合资企业，专注于提供无人机辅助及 AI 驱动的外立面检测、外墙清洗和太阳能电池板维护解决方案。
 
-此次合作将 Xoople 在提供结构化、持续更新的地球数据方面的能力，与 Multiverse Computing 在高效 AI、模型压缩及先进优化算法方面的专长相结合。双方旨在共同赋能全球企业及政府机构，从地球数据中提取更大价值，理解物理世界的变化，并做出更明智的运营与战略决策。
+关于 YYForce Inc.
 
-標籤：Xoople 与 Multiverse Computing 宣布建立战略合作、推进 AI 驱动的地球智能、news malaysia
+YYForce Inc. (NASDAQ：YFOR) 是一家 AI 赋能的劳动力解决方案与综合设施管理服务提供商，业务遍及亚洲及其他地区。公司以“通过 AI、机器人技术及综合劳动力解决方案变革一线工作”为使命，将人员、智能软件与商用机器人整合为一个互联生态。其业务组合涵盖智能劳动力匹配 (YY Circle、Yolara AI)、数字物业管理 (24iFM)，以及服务机器人的部署、租赁与维护，以及人形机器人的研发，服务于酒店、设施管理、零售、物流及其他以一线员工为主导的行业。秉持“开创人与智能技术共同发展的未来工作模式”的愿景，YYForce 帮助企业提升生产力、改善日常体验，并打造更智能、更可持续的员工队伍。
+
+如需了解更多信息，请访问 https://www.yyforce.ai 。
+
+安全港声明
+
+本新闻稿包含经修订的《1933 年证券法》第 27A 条及经修订的《1934 年证券交易法》第 21E 条所界定的前瞻性陈述，包括大型项目预估节省时间、无人机清洗与检测的市场需求，以及 FacadeVision AI 在新加坡扩展服务的计划。这些陈述基于当前预期，并受各种风险和不确定性影响，可能导致实际结果与预期存在重大差异，包括取得并维持新加坡民航局及其他监管审批；天气与现场条件；无人机设备的性能、可靠性与安全性；与空中作业相关的责任及保险风险；对公司合资伙伴的依赖；客户接受度；竞争；以及公司最新 20-F 表格年度报告“风险因素”部分及其向美国证券交易委员会提交的其他文件中所述的其他风险。大型项目的时间节省估算基于单一已完成项目及管理层假设，实际结果可能有所不同。公司网站、YouTube 频道或本新闻稿提及的任何视频中所包含或可通过其访问的信息，均不并入本新闻稿，亦不构成本新闻稿的一部分。除法律要求外，公司无义务更新前瞻性陈述。
+
+投资者关系
 
 
 ---
 ### ​GTCFX 在迪拜举行 Golden Falcon Awards 2026 颁奖典礼，表彰年度成就
 
-*2026-12-18 11:14｜BERNAMA*
+*2026-12-18 11:14*
 
-​GTCFX 在迪拜举行 Golden Falcon Awards 2026
+|
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
+
+商讯
+
+18/12/2026 11:14 AM
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fimg_825x516_23.jpg&q=75"></div>
 
 阿联酋迪拜, Dec 18 (Bernama) -- 全球金融服务品牌 GTCFX 在 Dubai World Trade Centre 举办 Golden Falcon Awards 2026，汇聚了来自阿联酋及全球其他地区的逾千名嘉宾，向塑造了公司这一年的人士、合作关系与里程碑致意。
 
+年度回 顾
+
 一部特别制作的 2026 年度成就影片回顾了公司的发展历程。其中一项重要里程碑是获得 UAE Capital Market Authority (CMA) 颁发的 Category 1 牌照。首席执行官 Charbel Raffoul 与总经理 Abdulrahman Ahmed Al Ali 向嘉宾致辞，创始人 Jack Zheng 以线上方式出席。
+
+全球影响力人士 齐 聚
 
 贵宾包括 UAE Securities and Commodities Authority 前首席执行官 Mariam Al Suwaidi 博士；Cambodia Derivatives Exchange 董事 Wang Yu Lin 与首席执行官 Yu Pei Ju；以及阿联酋当地工商协会的代表。
 
@@ -1330,20 +1506,84 @@ GTCFX 共设 34 个奖项类别，表彰各领域的杰出贡献，所颁荣誉�
 
 GTCFX 总经理 Abdulrahman Ahmed Al Ali 表示：“每一个里程碑的背后，都有一段关于奉献、信任与协作的故事。”
 
+全球舞台
+
 当晚活动包括灯光秀、宝莱坞舞蹈、女高音 Ana Kovačević 带来的歌剧《卡门》表演、国际文化演出、幸运抽奖及 DJ 压轴演出。
+
+庆典之 外
 
 Golden Falcon Awards 体现了 GTCFX 的承诺：表彰成就，并礼赞塑造其发展历程的各方关系。今夜属于成就，2027 年属于雄心。
 
+关于 GTCFX
+
 GTCFX 成立于 2012 年，是一家全球多资产在线交易经纪商，业务覆盖 100 多个国家和地区，通过 MT4、MT5 及 GTC GO 移动应用提供参与金融市场的渠道。
 
+风险提 示
+
 场外衍生品与外汇交易涉及高风险，可能不适合所有投资者。
+
+媒体 联系 人
 
 电子邮箱： marketing@gtcfx.com
 
 网站： https://www.gtcfx.com/en-intl
 
+本公告所附照片可通过以下链接获取：
+
 SOURCE: GTC Global Trade Capital Co. Limited
 
-DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
+_ DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article._
 
-標籤：表彰年度成就、news malaysia
+--BERNAMA
+
+KEYWORDS
+
+9h ago
+
+11h ago
+
+13h ago
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fkerjaya.png&q=75"></div>
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fbnr-hubungi-kami.jpg&q=75"></div>
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[\[click here\]](https://bernama.com/man/news.php?id=2649507#) helpdesk\[at\]bernama.com
+
+Post
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ftwitter.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_left.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_right.svg&q=75"></div>

@@ -278,11 +278,11 @@ Marcus Rashford's recent form has changed the mood around him - and whether he s
 
 
 ---
-### 'He's a player I love' - Arteta rules out Lewis-Skelly move
+### A sliding doors moment - so will the real Liverpool now stand up?
 
-*2026-12-30 23:45*
+*2026-12-31 00:58*
 
-Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been "extremely painful" - but he is still a player he "loves".
+Tyrone Mings' red card helped Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over persistent flaws.
 
 
 ---
@@ -294,7 +294,15 @@ Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances at Ibrox on
 
 
 ---
-### Humphries powers into last eight, Joyce wins thriller
+### 'He's a player I love' - Arteta rules out Lewis-Skelly move
+
+*2026-12-30 23:45*
+
+Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been "extremely painful" - but he is still a player he "loves".
+
+
+---
+### Humphries powers through and Joyce wins thriller to complete last-eight line-up
 
 *2026-12-30 23:55*
 

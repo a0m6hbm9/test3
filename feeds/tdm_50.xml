@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.tdm.com.mo/zh-hant/news</id>
   <title>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</title>
-  <updated>2026-12-31T08:02:00+00:00</updated>
+  <updated>2026-12-31T08:55:00+00:00</updated>
   <author>
     <name>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</name>
   </author>
@@ -45,6 +45,26 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1277448"/>
     <published>2026-12-28T15:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1278423</id>
+    <title>聯合國秘書長古特雷斯卸任前夕返葡</title>
+    <updated>2026-12-31T08:55:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0d5d0f8c6cc299710aa5e05cfbc85ee1.jpg&q=75"/>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2463a41d54ff36012a4a066ed305d87c.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 聯合國秘書長古特雷斯在 10年任期屆滿前夕，離開美國紐約的聯合國總部，啟程返回家鄉葡萄牙，將在首都里斯本完成最後 1天履職。
+</p>
+<p>古特雷斯當地週三 (30日) 發表告別演說，讚揚聯合國工作人員在艱難時期的奉獻，各國外交官在國際法面臨嚴峻挑戰下捍衛多邊主義。他卸任後將繼續致力維護聯合國價值觀。
+</p>
+<p>77歲的古特雷斯曾任葡萄牙總理，2017年起就任聯合國秘書長，至今年 (2026年) 底結束 2個五年任期，但接班人選仍未有定案，由副秘書長波拉德出任代理秘書長至明年 2月底。(何嘉敏 鄭家賜)
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1278423"/>
+    <published>2026-12-31T08:55:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1278420</id>
@@ -1041,21 +1061,5 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1278213"/>
     <published>2026-12-30T16:43:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1278234</id>
-    <title>與巴士相撞 的士司機被揭醉駕</title>
-    <updated>2026-12-30T16:40:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F620ddbaa33ab07d2456746a658022510.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 30多歲的士司機工作期間與巴士相撞，警方揭發他涉嫌醉酒駕駛的士，被移送檢察院。
-</p>
-<p>事發於週日 (27日)傍晚約 6時，治安警接報友誼大橋往友誼圓形地方向發生交通事故，一輛的士撞向巴士車尾，事件中無人受傷。的士司機經酒精呼氣測試，每公升血液酒精含量為 1.47克，屬醉駕，的士司機承認當日上午 6時許開工前曾喝酒。(黃偉昌  李芬艷)
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1278234"/>
-    <published>2026-12-30T16:40:00+00:00</published>
   </entry>
 </feed>

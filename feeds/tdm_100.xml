@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.tdm.com.mo/zh-hant/news</id>
   <title>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</title>
-  <updated>2026-12-31T08:02:00+00:00</updated>
+  <updated>2026-12-31T08:55:00+00:00</updated>
   <author>
     <name>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</name>
   </author>
@@ -45,6 +45,26 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1277448"/>
     <published>2026-12-28T15:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1278423</id>
+    <title>聯合國秘書長古特雷斯卸任前夕返葡</title>
+    <updated>2026-12-31T08:55:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0d5d0f8c6cc299710aa5e05cfbc85ee1.jpg&q=75"/>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2463a41d54ff36012a4a066ed305d87c.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 聯合國秘書長古特雷斯在 10年任期屆滿前夕，離開美國紐約的聯合國總部，啟程返回家鄉葡萄牙，將在首都里斯本完成最後 1天履職。
+</p>
+<p>古特雷斯當地週三 (30日) 發表告別演說，讚揚聯合國工作人員在艱難時期的奉獻，各國外交官在國際法面臨嚴峻挑戰下捍衛多邊主義。他卸任後將繼續致力維護聯合國價值觀。
+</p>
+<p>77歲的古特雷斯曾任葡萄牙總理，2017年起就任聯合國秘書長，至今年 (2026年) 底結束 2個五年任期，但接班人選仍未有定案，由副秘書長波拉德出任代理秘書長至明年 2月底。(何嘉敏 鄭家賜)
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1278423"/>
+    <published>2026-12-31T08:55:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1278420</id>
@@ -2045,21 +2065,5 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1278024"/>
     <published>2026-12-30T06:02:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1278021</id>
-    <title>西班牙國王提名費霍為首相候選人</title>
-    <updated>2026-12-29T23:52:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>西班牙國王費利佩六世正式提名保守派人民黨黨魁費霍為首相候選人，預料下月接受國會信任投票。
-  </p>
-  <p>費利佩六世周二在首都馬德里的王宮先後會見極右翼呼聲黨、工人社會黨及人民黨代表，結束一連兩日的政黨磋商，並正式提名費霍為首相候選人。費霍預料將獲得人民黨、呼聲黨及納瓦拉人民聯盟合共186名議員支持，超過眾議院絕對多數門檻。但人民黨與呼聲黨仍未就籌組聯合政府達成協議。費霍一旦順利當選，將結束現任首相桑切斯長達八年多的執政。
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1278021"/>
-    <published>2026-12-29T23:52:00+00:00</published>
   </entry>
 </feed>

@@ -1,3 +1,23 @@
+### Youths post video on social media of allegedly stolen car being rolled
+
+*2026-12-31 00:49｜Courtney Barrett Peters*
+
+At least 11 cars have been stolen across the Top End in the past week, with one man "gutted" his prized ute was rolled and destroyed.
+
+標籤：Youth Crime、Crime
+
+
+---
+### How an internal meeting about Gucci's 'tough time' made things much worse
+
+*2026-12-31 00:32*
+
+Italian fashion brand Gucci and its parent company Kering are fielding a public relations disaster after videos from a closed-door meeting were leaked to the public.
+
+標籤：Retail Industry
+
+
+---
 ### Stolen SUV crashes into NSW home with mother and children inside
 
 *2026-12-31 00:14｜Charles Rushforth and Kelly Fuller*
@@ -18,7 +38,7 @@ Different coastlines and different cultures, but one shared mission of saving li
 
 
 ---
-### Man charged with murder over alleged hit-and-run in Hunter Valley
+### Man refused bail over alleged hit-and-run murder in Hunter Valley
 
 *2026-12-30 23:52｜Giselle Wakatama*
 
@@ -38,11 +58,11 @@ Latoya Fulupualasi Tonuia was swimming near Altona Pier in Melbourne when she wa
 
 
 ---
-### Man dies after being pulled from water at Merimbula beach
+### Man dies after being pulled from water at Merimbula
 
 *2026-12-30 23:36｜Toby Hemmings*
 
-Emergency services were called to Mitchies Jetty at Merimbula this morning after reports a man was pulled unconscious from the water.
+Emergency services were called to Mitchies Jetty at Merimbula this morning after reports a man had been pulled unconscious from the water.
 
 標籤：Accidents and Emergency Incidents
 
@@ -223,23 +243,3 @@ From Sesame Street favourites to Fraggle Rock and The Dark Crystal, Jim Henson's
 Australia may have been saved by the rain in Melbourne, but captain Pat Cummins believes his side has momentum going into next week's final Test in Sydney.
 
 標籤：Cricket、Sport
-
-
----
-### Iran's winter of rolling shutdowns leaves many with 'no hope'
-
-*2026-12-30 19:17｜Caitlin Kelly*
-
-A worsening energy crisis, exacerbated by the ongoing war, is paralysing Iran's economy and forcing the closure of public institutions.
-
-標籤：World Politics、Energy Industry、War
-
-
----
-### Why Trump's attack on Cuba won't yield the same results as Venezuela
-
-*2026-12-30 19:12｜Andrew Thorpe*
-
-With the Trump administration turning its eye towards Cuba, the question is once again being asked: Is regime change in Havana finally on the cards, and what would a Cuba without the Castros look like?
-
-標籤：World Politics、Communism、Foreign Affairs、Unrest, Conflict and War
