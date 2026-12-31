@@ -1,3 +1,79 @@
+### 韩外交部：尼泊尔洪灾两名失踪公民遗体身份获确认
+
+*2026-12-31 16:01｜张黎莉*
+
+韩联社首尔12月31日电 韩国外交部31日表示，尼泊尔方面在对搜寻到的洪灾遇难者遗体进行身份鉴定的过程中，确认其中两具遗体身份与两名失踪韩国公民一致。由此，9名失踪公民中2人遗体身份获确认。
+
+尼泊尔政府于29日晚通过韩国驻尼泊尔大使馆向韩方通告了上述消息。政府当天向遇难者遗属告知该情况，并计划在尊重家属意愿的基础上，为其提供必要的援助。
+
+政府其间一直与尼泊尔政府保持紧密沟通，推进韩国失踪公民搜寻和遗体身份确认工作，并多次请求尼方，一旦确认有遗体身份与韩方失踪人员相符，就尽快通知韩方。
+
+今年8月26日，尼泊尔与中国接壤的喜马拉雅山区发生特大洪灾，位于尼泊尔中北部巴格马蒂省拉苏瓦地区上崔树里1号水电站施工现场遭遇洪水冲击，导致现场9名韩国工作人员失踪，其中包括6名斗山能源公司所属员工和3名韩国南东发电公司员工。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2026/09/09/56/PCM20260909000056990_P4.jpg?w=1200&ssl=1&quality=75"></div>
+
+资料图片：当地时间9月8日，在尼泊尔拉苏瓦地区，韩国应急救援队（KDRT)队员们与当地军人商讨搜寻方案。 韩联社/韩国应急救援队供图（图片严禁转载复制）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/31/MYH20261231005000038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国2026年CPI同比上涨2.7% 创三年来最高</em></p>
+
+
+---
+### BTS世巡“阿里郎”在全球30城吸引483人捧场
+
+*2026-12-31 15:43｜朴慧润*
+
+韩联社首尔12月31日电 经纪公司BIGHIT MUSIC于31日表示，旗下男团防弹少年团（BTS）今年举行的新一轮世巡“阿里郎”在全球30座城市共吸引483.2万名观众捧场。
+
+BTS于4月在京畿道高阳市举行“阿里郎”首站演唱会，之后在亚洲、北美、欧洲和南美的30座城市举行77场演唱会，演唱会门票全部售罄。
+
+单看本月，BTS在东南亚主要城市开唱，包括马来西亚吉隆坡、新加坡、印尼雅加达等。其中，吉隆坡演唱会每场吸引9.2万余名观众，创下本轮世巡最大观众纪录，以及BTS吉隆坡演唱会中最大规模纪录。
+
+“阿里郎”世巡计划在35座城市举行97场演唱会，BTS将于明年2月在澳大利亚墨尔本和悉尼重启世巡。（完）
+
+
+---
+### 15：30外汇汇率：1美元=1,325.9韩元
+
+*2026-12-31 15:32｜中文新闻组*
+
+韩元对美元汇率报1,325.9，较前一交易日上升7.1韩元。
+
+
+---
+### 韩网石IP授权游戏和NC新游获中国进口游戏版号
+
+*2026-12-31 15:01｜张黎莉*
+
+韩联社首尔12月31日电 获得韩国手游开发商网石游戏（Netmarble）IP授权开发的PC游戏《重生·石器时代》，以及NC正在开发的卡片游戏《激战：大牌英雄》获得中国政府颁发的游戏版号。
+
+中国国家新闻出版署30日发布称，29日向《重生·石器时代》等7款进口游戏发放了版号。《重生·石器时代》是中国游戏商银河聚阵与创天互娱联合研发发行的一款还原《石器时代》部分内容的游戏，12月4日起已在当地开启不删档付费公测。
+
+此外，NC正在开发的收集类卡牌游戏《激战：大牌英雄》也获得了PC端和移动端的进口游戏版号。该游戏以NC旗下北美子公司ArenaNet开发的《激战》（Guild Wars）系列游戏为基础打造，将由哔哩哔哩负责在中国市场运营。（完）
+
+
+---
+### 韩YTN电视台最大股东变更批准被撤销 民营化进程中断
+
+*2026-12-31 13:57｜刘羽安*
+
+韩联社首尔12月31日电 韩国广电媒体通信委员会30日召开第62次会议，表决通过撤销此前对“有进ENT”公司变更为YTN电视台最大股东的批准。由此，YTN民营化决定时隔2年10个月被推翻。
+
+该委员会此次重新审查了前身机构“广电通信委员会”于2024年2月7日作出的相关批准。此前，首尔行政法院去年11月就YTN员工持股会提起的撤销批准诉讼作出判决，认为当时广电通信委员会仅有5名委员中的2人参与表决，存在严重程序违法。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123017660001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+
+12月30日，在中央政府果川办公大楼，广电媒体通信委员会委员长金钟铁出席第62次会议并发言。 韩联社
+
+赞成撤销的委员指出，当时广电通信委员会仅2名委员作出决议，以及驳回针对前委员长李东官提出的回避申请等做法，均存在程序瑕疵。他们还认为，有进ENT虽在批准审查过程中承诺尊重劳资协议，但此后围绕相关制度和协议发生矛盾，对其履行公共责任能力的审查也不充分。反对撤销的2名委员则主张，应等待明年2月12日的二审结果出炉后再讨论后续措施，并在会议进入表决程序后离开会场。随后，剩余3名委员投赞成票，撤销变更批准的议案获得通过。
+
+有进ENT目前持有YTN39.17%的股份。撤销决定自有进ENT收到撤销通知书之日起生效，公司将失去YTN最大股东地位。有进方面表示，将采取法律行动，提起撤销诉讼并申请停止执行。YTN方面表示，此举可能加剧公司治理结构和经营方面的不确定性，威胁广播电视机构的生存基础。另一方面，全国媒体工会YTN分会对这一决定表示欢迎，敦促采取后续措施，恢复YTN的公共责任和独立性。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2026/03/02/13/PCM20260302000013895_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：YTN 韩联社</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/31/MYH20261231005000038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国2026年CPI同比上涨2.7% 创三年来最高</em></p>
+
+
+---
 ### 韩军实施下半年将军级人事调整
 
 *2026-12-31 11:36｜边龙珠*
@@ -24,7 +100,7 @@
 
 光化门、明洞一带以及东大门设计广场（DDP）也将举办新年倒计时活动；中区政府还将在明洞乐天百货Young Plaza的巨型电子显示屏前举办“2027明洞广场跨年庆典”；首尔广场滑冰场当天将延长开放时间30分钟，营业至次日凌晨1时；光化门广场南侧的“光化门集市”也将营业至次日凌晨0时30分。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F01%2F01%2FPYH2026010100330001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/01/01/PYH2026010100330001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：往年的普信阁跨年敲钟仪式 韩联社
 
@@ -32,7 +108,7 @@
 
 为方便深夜参加活动的市民返家，首尔市将延长地铁及途经活动场地周边的市内公交车运营时间，公交车延长运营至次日凌晨2时，地铁末班车则将确保于次日凌晨2时抵达终点站。此外，途经弘大入口站、江南站、钟路二街等11个主要站点的87条公交线路也将延长末班车运营时间。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122704790001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122704790001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月27日，在首尔普信阁，工作人员正在设置安全护栏。 韩联社
 
@@ -52,7 +128,7 @@
 
 12月居民消费价格指数为103.8，同比上涨2.9%。从单月物价涨幅来看，5月和6月分别扩至3.3%，7月回落至2.9%，8月反弹至3.2%，9月（3%）、10月（2.9%）和11月（2.8%)连续三个月下降，本月略有反弹。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F31%2FACK20261231000600881_01_i_P4.jpg&q=75"></div><p align="center"><em>资料图片：首尔一家大型超市 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/31/ACK20261231000600881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：首尔一家大型超市 韩联社</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/31/MYH20261231005000038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国2026年CPI同比上涨2.7% 创三年来最高</em></p>
 
@@ -294,26 +370,6 @@ KOSPI当天低开1.49%（77.82点），报5160.62点，之后跌势持续，一�
 
 
 ---
-### 朝俄领导人重申深化合作 推进紧密合作项目
-
-*2026-12-30 16:34｜朴慧润*
-
-韩联社首尔12月30日电 朝鲜国务委员会委员长金正恩和俄罗斯总统普京近期重申将深化朝俄合作，并继续推进“最为紧密的共同项目”。
-
-据朝中社30日报道，普京29日向金正恩发送新年贺信。普京评价称，今年俄朝关系实现了飞跃式发展，符合全面战略伙伴关系的精神。俄朝两国在政治、经贸和人文等诸多方面积极开展合作，议会高层对话积极推进，地方之间的合作也取得了成果。普京还强调，毋庸置疑，我将继续同金正恩委员长就紧迫的双边问题、地区及国际问题开展对话，并推进“最为紧密的共同项目”。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2025%2F09%2F04%2FPYH2025090401820088100_P4.jpg&q=75"></div>
-
-资料图片：据朝中社2025年9月4日报道，访华出席中国人民抗日战争暨世界反法西斯战争胜利80周年纪念活动的朝鲜国务委员会委员长金正恩（左）前一天在北京钓鱼台国宾馆同俄罗斯总统普京举行会谈。图为二人握手合影。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
-
-同一天，金正恩在最高人民会议上发表施政演说称，将持续高度重视朝俄缔结的政治军事同盟关系，并一如以往地推动其向前发展，推进“紧密的共同项目”，促使朝俄友好合作关系进一步发展。
-
-据分析，金正恩和普京所提及的“紧密的共同项目”或指包括朝鲜向俄派兵在内的军事合作以及经济合作。朝鲜于2024年6月同俄罗斯签署了《朝俄全面战略伙伴关系条约》，并据此自同年10月起向俄罗斯派兵，双方建立“血盟关系”，同时扩大武器出口，深化经济合作。（完）
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/31/MYH20261231005000038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国2026年CPI同比上涨2.7% 创三年来最高</em></p>
-
-
----
 ### 李在明提名代理检察总长李定炫为检察总长
 
 *2026-12-30 16:09｜全寅庆*
@@ -327,30 +383,6 @@ KOSPI当天低开1.49%（77.82点），报5160.62点，之后跌势持续，一�
 前一任检察总长沈雨廷去年7月辞职，之后检察总长一职空缺至今。之后，根据《公诉厅法》规定，检察总长成为公诉厅最高负责人，检察官们在公诉厅任职。
 
 李定炫为检察官出身，曾在检察机关主要负责公安工作，历任光州、大邱地方检察厅（现光州、大邱地方公诉厅）公安部主任，大检察厅（现公诉厅）公共调查部主任等职。（完）
-
-
----
-### 股市收盘:KOSDAQ▲17.31
-
-*2026-12-30 15:33｜中文新闻组*
-
-KOSDAQ收盘报779.11点，较前一交易日上升17.31点。
-
-
----
-### 股市收盘:KOSPI▼60.64
-
-*2026-12-30 15:31｜中文新闻组*
-
-KOSPI收盘报5177.80点，较前一交易日下跌60.64点。
-
-
----
-### 15：30外汇汇率:1美元=1333.0韩元
-
-*2026-12-30 15:30｜中文新闻组*
-
-韩元对美元汇率报1333.0，较前一交易日下跌2.7韩元。
 
 
 ---
@@ -408,6 +440,10 @@ KOSPI收盘报5177.80点，较前一交易日下跌60.64点。
 
 12月29日，外交部领事安全局局长柳秉锡（左一）主持召开外交部与驻古巴大使馆的联合情况检查会。 韩联社/外交部供图（图片严禁转载复制）
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110440088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
+
 
 ---
 ### 韩国国会通过驻外维和部队派遣期限延长案
@@ -423,6 +459,10 @@ KOSPI收盘报5177.80点，较前一交易日下跌60.64点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914610001300_P4.jpg&q=75"></div>
 
 12月29日，在首尔汝矣岛，韩国国会召开全体会议。 韩联社
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110440088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
 
 
 ---
@@ -476,6 +516,10 @@ KOSPI收盘报5177.80点，较前一交易日下跌60.64点。
 
 资料图片：5月26日，在庆尚南道昌原市，韩国总统李在明出席未来国防战略委员会第一次会议，并听取有关核动力潜艇研发计划的报告。 韩联社
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110440088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
+
 
 ---
 ### 韩国第一代国产护卫舰全部退役
@@ -510,6 +554,12 @@ KOSPI收盘报5177.80点，较前一交易日下跌60.64点。
 
 12月29日，外交部领事安全局局长柳秉锡（左一）主持召开外交部与驻古巴大使馆的联合情况检查会。 韩联社/外交部供图（图片严禁转载复制）
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110440088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123105950088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>海水部长官清理泄露重油</em></p>
+
 
 ---
 ### 韩宪院现有审判庭将审理最高院长弹劾案 无法官回避
@@ -525,6 +575,10 @@ KOSPI收盘报5177.80点，较前一交易日下跌60.64点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228003300881_01_i_P4.jpg&q=75"></div>
 
 12月28日，在宪法法院前，警力正在执勤。 韩联社
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110440088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
 
 
 ---
@@ -570,6 +624,10 @@ KOSPI收盘报5177.80点，较前一交易日下跌60.64点。
 
 12月28日，任雄淳（右）发文介绍与美国驻韩大使米歇尔·斯蒂尔会见情况。 任雄淳社交平台X账号截图（图片严禁转载复制）
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110440088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
+
 
 ---
 ### 韩新型宙斯盾驱逐舰“茶山丁若镛”号正式入列
@@ -602,25 +660,35 @@ KOSPI收盘报5177.80点，较前一交易日下跌60.64点。
 
 资料图片：当地时间12月19日，在美国佛罗里达州瓦科达哈契湿地公园，韩国总统李在明与随行记者团座谈。 韩联社
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110440088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123105950088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>海水部长官清理泄露重油</em></p>
+
 
 ---
-### 李在明向外长等新任部长颁发任命书
+### 朝俄领导人重申深化合作 推进紧密合作项目
 
-*2026-12-28 14:49｜全寅庆*
+*2026-12-30 16:34｜朴慧润*
 
-韩联社首尔12月28日电 韩国总统李在明28日在总统府青瓦台向新任国务委员及情报机构负责人颁发任命书。
+韩联社首尔12月30日电 朝鲜国务委员会委员长金正恩和俄罗斯总统普京近期重申将深化朝俄合作，并继续推进“最为紧密的共同项目”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F28%2FPYH2026122806320001300_P4.jpg&q=75"></div>
+据朝中社30日报道，普京29日向金正恩发送新年贺信。普京评价称，今年俄朝关系实现了飞跃式发展，符合全面战略伙伴关系的精神。俄朝两国在政治、经贸和人文等诸多方面积极开展合作，议会高层对话积极推进，地方之间的合作也取得了成果。普京还强调，毋庸置疑，我将继续同金正恩委员长就紧迫的双边问题、地区及国际问题开展对话，并推进“最为紧密的共同项目”。
 
-12月28日，在青瓦台，韩国总统李在明（左）向行政安全部长官韩俊镐颁发任命书。 韩联社/青瓦台供图（图片严禁转载复制）
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2025%2F09%2F04%2FPYH2025090401820088100_P4.jpg&q=75"></div>
 
-李在明当天向行政安全部长官韩俊镐、外交部长官任雄淳、统一部长官洪翼杓、文化体育观光部长官姜由桢，以及国家情报院（国情院）院长康锦实颁发任命书，距离五人获得提名已过35天。此前已获任命的法务部长官李镕喆当天也一同获颁任命书。
+资料图片：据朝中社2025年9月4日报道，访华出席中国人民抗日战争暨世界反法西斯战争胜利80周年纪念活动的朝鲜国务委员会委员长金正恩（左）前一天在北京钓鱼台国宾馆同俄罗斯总统普京举行会谈。图为二人握手合影。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
-近日，韩俊镐获任行安部长官持续引发争议，多所高校学生纷纷反对弹劾大法院（最高法院）院长曹喜大，韩国政局陷入混乱。分析认为，李在明在此情况下颁发任命书，或意在扭转当前局面，摆脱施政困局。（完）
+同一天，金正恩在最高人民会议上发表施政演说称，将持续高度重视朝俄缔结的政治军事同盟关系，并一如以往地推动其向前发展，推进“紧密的共同项目”，促使朝俄友好合作关系进一步发展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F28%2FPYH2026122806350001300_P4.jpg&q=75"></div>
+据分析，金正恩和普京所提及的“紧密的共同项目”或指包括朝鲜向俄派兵在内的军事合作以及经济合作。朝鲜于2024年6月同俄罗斯签署了《朝俄全面战略伙伴关系条约》，并据此自同年10月起向俄罗斯派兵，双方建立“血盟关系”，同时扩大武器出口，深化经济合作。（完）
 
-12月28日，在青瓦台，韩国总统李在明（左）向国情院院长康锦实颁发任命书。 韩联社/青瓦台供图（图片严禁转载复制）
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110440088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123105950088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>海水部长官清理泄露重油</em></p>
 
 
 ---
@@ -645,6 +713,12 @@ KOSPI收盘报5177.80点，较前一交易日下跌60.64点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123001740004200_P4.jpg&q=75"></div>
 
 据朝中社12月30日报道，朝鲜第十五届最高人民会议第二次会议于28日至29日在平壤议事堂举行。图为最高人民会议常委会委员长朱昌日29日在会上致闭幕词。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110440088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123105950088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>海水部长官清理泄露重油</em></p>
 
 
 ---
@@ -678,6 +752,44 @@ KOSPI收盘报5177.80点，较前一交易日下跌60.64点。
 
 据朝中社12月30日报道，朝鲜第十五届最高人民会议第二次会议于28日至29日在平壤议事堂举行，国务委员会委员长金正恩（中）发表施政演说。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110440088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
+
+
+---
+### 股市收盘:KOSDAQ▲17.31
+
+*2026-12-30 15:33｜中文新闻组*
+
+KOSDAQ收盘报779.11点，较前一交易日上升17.31点。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110440088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
+
+
+---
+### 股市收盘:KOSPI▼60.64
+
+*2026-12-30 15:31｜中文新闻组*
+
+KOSPI收盘报5177.80点，较前一交易日下跌60.64点。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110440088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123105950088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>海水部长官清理泄露重油</em></p>
+
+
+---
+### 15：30外汇汇率:1美元=1333.0韩元
+
+*2026-12-30 15:30｜中文新闻组*
+
+韩元对美元汇率报1333.0，较前一交易日下跌2.7韩元。
+
 
 ---
 ### 韩政府：四年前经济达到高峰后进入衰退阶段
@@ -700,6 +812,12 @@ KOSPI收盘报5177.80点，较前一交易日下跌60.64点。
 
 KOSPI开盘报5160.62点，较前一交易日下跌77.82点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110440088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123105950088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>海水部长官清理泄露重油</em></p>
+
 
 ---
 ### 股市开盘:KOSDAQ▼2.96
@@ -707,6 +825,12 @@ KOSPI开盘报5160.62点，较前一交易日下跌77.82点。
 *2026-12-30 09:01｜中文新闻组*
 
 KOSDAQ开盘报758.84点，较前一交易日下跌2.96点。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110440088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123105950088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>海水部长官清理泄露重油</em></p>
 
 
 ---
@@ -716,6 +840,12 @@ KOSDAQ开盘报758.84点，较前一交易日下跌2.96点。
 
 KOSDAQ收盘报761.80点，较前一交易日上升24.10点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110440088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123105950088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>海水部长官清理泄露重油</em></p>
+
 
 ---
 ### 股市收盘：KOSPI▲99.35
@@ -723,6 +853,12 @@ KOSDAQ收盘报761.80点，较前一交易日上升24.10点。
 *2026-12-29 15:33｜中文新闻组*
 
 KOSPI收盘报5238.44点，较前一交易日上升99.35点。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110440088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123105950088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>海水部长官清理泄露重油</em></p>
 
 
 ---
@@ -748,6 +884,14 @@ PARATA航空邀请中国旅游业人士来韩开展旅游考察交流活动。 P
 
 PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初期，中国出发航班的预订率已达90%，乘客中中国籍旅客占比较高。（完）
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229002100881_02_i_P4.jpg&q=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110440088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123105950088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>海水部长官清理泄露重油</em></p>
+
 
 ---
 ### 韩企农心在上海虹桥祥源希尔顿打造辛拉面体验区
@@ -772,6 +916,12 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 KOSPI开盘报5181.18点，较前一交易日上升42.09点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110440088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123105950088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>海水部长官清理泄露重油</em></p>
+
 
 ---
 ### 股市开盘：KOSDAQ▲3.83
@@ -779,6 +929,12 @@ KOSPI开盘报5181.18点，较前一交易日上升42.09点。
 *2026-12-29 09:01｜中文新闻组*
 
 KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110440088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123105950088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>海水部长官清理泄露重油</em></p>
 
 
 ---
@@ -788,21 +944,11 @@ KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 
 KOSDAQ收盘报737.70点，较前一交易日上升0.47点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110440088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
 
----
-### 股市收盘：KOSPI▼107.34
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
 
-*2026-12-28 15:33｜中文新闻组*
-
-KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
-
-
----
-### 15：30外汇汇率：1美元=1335.8韩元
-
-*2026-12-28 15:31｜中文新闻组*
-
-韩元对美元汇率报1335.8，较前一交易日下跌1.7韩元。
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123105950088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>海水部长官清理泄露重油</em></p>
 
 
 ---
@@ -827,6 +973,12 @@ KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F30%2FACK20261230001500881_03_i_P4.jpg&q=75"></div>
 
 2025年男女平均时薪资料，紫色为男性，青绿色为女性。 《2026年女性经济活动白皮书》截图（图片严禁转载复制）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110440088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123105950088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>海水部长官清理泄露重油</em></p>
 
 
 ---
@@ -858,11 +1010,11 @@ KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
 
 2026年12月22日韩国主要报纸头条新闻
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123105950088100_P2.jpg&q=75"></div><p align="center"><em>海水部长官清理泄露重油</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110440088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123105520088100_P2.jpg&q=75"></div><p align="center"><em>反对仓促推进机构“迁都”</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123103940088100_P2.jpg&q=75"></div><p align="center"><em>光化门广场爱心温度塔</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123105950088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>海水部长官清理泄露重油</em></p>
 
 2026年12月30日韩国主要报纸头条新闻
 
@@ -908,6 +1060,12 @@ KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
 
 2023年 朝鲜国务委员会委员长金正恩在劳动党第八届中央委员会第九次全体会议上宣布，将韩朝关系定性为“敌对的、交战中的两国关系”，并宣称永远都不能与韩国实现统一。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110440088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123105950088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>海水部长官清理泄露重油</em></p>
+
 
 ---
 ### 详讯：韩最高院长曹喜大弹劾审判首次庭前会议举行
@@ -933,6 +1091,12 @@ KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122915900001300_P4.jpg&q=75"></div>
 
 12月29日，在首尔钟路区的宪法裁判所，曹喜大弹劾审判首次庭前会议举行。 韩联社/联合采访团
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110440088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123105950088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>海水部长官清理泄露重油</em></p>
 
 
 ---
@@ -972,6 +1136,12 @@ KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
 
 12月29日，在全南光州务安机场，济州航空空难遇难者遗属举行追悼活动，要求严惩责任人员。 韩联社/全南光州摄影记者团
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110440088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123105950088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>海水部长官清理泄露重油</em></p>
+
 
 ---
 ### 2026年12月29日韩联社要闻简报
@@ -999,6 +1169,12 @@ KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229003100881_01_i_P4.jpg&q=75"></div>
 
 12月29日，在位于首尔市钟路区的宪法裁判所，韩国大法院院长曹喜大弹劾审判首次庭前会议举行。图为负责梳理弹劾案审理争点的“受命法官”郑亨植（右）和郑桂先出席会议。 韩联社/联合采访团
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110440088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123105950088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>海水部长官清理泄露重油</em></p>
 
 
 ---
@@ -1048,6 +1224,12 @@ KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
 
 2024年12月29日，从泰国曼谷起飞的韩国济州航空7C2216号航班在务安机场降落时坠毁，造成179人遇难。（完）
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110440088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123105950088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>海水部长官清理泄露重油</em></p>
+
 
 ---
 ### 韩国49所高校学生通过决议谴责弹劾最高院长
@@ -1067,6 +1249,12 @@ KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122902030006200_P4.jpg&q=75"></div>
 
 12月29日凌晨，江原大学学生大会在该校春川校区举行。 韩联社/江原大学供图（图片严禁转载复制）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110440088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123105950088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>海水部长官清理泄露重油</em></p>
 
 
 ---
@@ -1112,11 +1300,11 @@ KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
 
 2026年12月21日韩国主要报纸头条新闻
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123105950088100_P2.jpg&q=75"></div><p align="center"><em>海水部长官清理泄露重油</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110440088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123105520088100_P2.jpg&q=75"></div><p align="center"><em>反对仓促推进机构“迁都”</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123103940088100_P2.jpg&q=75"></div><p align="center"><em>光化门广场爱心温度塔</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123105950088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>海水部长官清理泄露重油</em></p>
 
 2026年12月29日韩国主要报纸头条新闻
 
@@ -1168,29 +1356,11 @@ KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
 
 2024年 一架从泰国曼谷出发的济州航空7C2216航班在全罗南道务安国际机场着陆时脱离跑道并撞向机场围墙，造成179人遇难，仅2人幸存。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110440088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
 
----
-### 2026年12月28日韩联社要闻简报
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
 
-*2026-12-28 17:00｜尹洪京*
-
-▲韩国26所高校学生通过决议谴责弹劾最高院院长截至28日，韩国已有26所高校通过学生大会表决通过谴责国会弹劾大法院（最高法院）院长曹喜大的决议。全国范围内，40多所高校及校区当天召...
-
-▲韩国26所高校学生通过决议谴责弹劾最高院院长
-
-截至28日，韩国已有26所高校通过学生大会表决通过谴责国会弹劾大法院（最高法院）院长曹喜大的决议。全国范围内，40多所高校及校区当天召开学生大会，讨论对国会弹劾大法院院长一事的立场。
-
-▲韩总统府：将严肃应对涉总统与记者座谈不实信息
-
-韩国总统府青瓦台官员28日表示，围绕总统李在明与访美随行记者团座谈的‌不实言论正在传播‌，青瓦台对散布此类虚假信息的行为予以严正警告。该官员表示，网上出现青瓦台似乎与媒体私下沟通并施压的说法。对于以这种方式编造、散布涉及总统首脑外交事务的虚假信息，青瓦台将严肃应对。
-
-韩国总统李在明28日在总统府青瓦台向行政安全部长官韩俊镐、外交部长官任雄淳、统一部长官洪翼杓、文化体育观光部长官姜由桢，以及国家情报院院长康锦实颁发任命书，距离五人获得提名已过35天。
-
-据朝中社28日报道，朝鲜国务委员会委员长金正恩前一日在平壤议事堂出席“纪念朝鲜民主主义人民共和国宪法节升国旗仪式暨中央宣誓大会”，表明维护宪法的决心。这是金正恩连续两年亮相宪法节纪念活动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228002800881_01_i_P4.jpg&q=75"></div>
-
-12月26日晚，在首尔中区的东国大学校园，学生们举行学生大会，就反对弹劾曹喜大的决议进行表决。 韩联社
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123105950088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>海水部长官清理泄露重油</em></p>
 
 
 ---
@@ -1278,7 +1448,7 @@ XTNS由9人组成，其中8名成员曾作为练习生团队SMTR25，在去年�
 
 另外，古宫及王陵自助售票机提供的语言服务将在目前的英、中、日三种语言基础上，新增阿拉伯语、法语、俄罗斯语、西班牙语四种语言。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F28%2FPYH2026102817120088100_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/10/28/PYH2026102817120088100_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：10月28日，在首尔景福宫，外国游客穿韩服拍照打卡。 韩联社
 
@@ -1296,7 +1466,7 @@ XTNS由9人组成，其中8名成员曾作为练习生团队SMTR25，在去年�
 
 NCT WISH将于1月14日至16日首次在高尺巨蛋开唱。少女时代成员泰妍将于1月15日至17日在KSPO巨蛋举办专场演出。男团ATEEZ将于1月22日至24日在仁川办演唱会，启动新一轮世界巡演。IVE将于1月29日至31日在KSPO巨蛋举办第二轮世巡的安可演唱会，ZEROBASEONE则将于2月5日至7日在高丽大学化汀体育场开启新一轮世巡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F27%2FACK20261227000500881_06_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/27/ACK20261227000500881_06_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 Stray Kids（上）和魔力红乐队 JPY娱乐、Live Nation韩国公司供图（图片严禁转载复制）
 
@@ -1312,7 +1482,7 @@ Stray Kids（上）和魔力红乐队 JPY娱乐、Live Nation韩国公司供图�
 
 韩联社首尔12月26日电 【要闻回顾】韩片《可能的爱》斩获新墨西哥影评人协会奖四冠王；LE SSERAFIM第二轮世巡圆满落幕；SKZ成员Lee Know下月推首张个人专辑；BTS智旻《Like Crazy》Spotify播放量破15亿。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F24%2FACK20261224000300881_05_i_P4.jpg&q=75"></div><p align="center"><em>资料图片 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/24/ACK20261224000300881_05_i_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片 韩联社</em></p>
 
 ▲韩片《可能的爱》斩获新墨西哥影评人协会奖四冠王
 
@@ -1320,7 +1490,7 @@ Stray Kids（上）和魔力红乐队 JPY娱乐、Live Nation韩国公司供图�
 
 在此之前，《可能的爱》荣膺纽约影评人协会奖双冠王和洛杉矶影评人协会奖三冠王，并夺得美国多项影评人协会奖。若该片获得明年1月揭晓的美国国家影评人协会奖（NSFC），便将包揽美国三大影评人协会奖。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F24%2FACK20261224000300881_02_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/24/ACK20261224000300881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 《可能的爱》剧照 奈飞供图（图片严禁转载复制）
 
@@ -1330,7 +1500,7 @@ Stray Kids（上）和魔力红乐队 JPY娱乐、Live Nation韩国公司供图�
 
 LE SSERAFIM于7月以仁川为起点开启世巡，相继在北美、欧洲、亚洲等全球24座城市举办共35场演出，共吸引约32万人次捧场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F24%2FACK20261224000300881_01_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/24/ACK20261224000300881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：LE SSERAFIM SOURCE MUSIC供图（图片严禁转载复制）
 
@@ -1340,7 +1510,7 @@ LE SSERAFIM于7月以仁川为起点开启世巡，相继在北美、欧洲、�
 
 Lee Know将通过新辑展现出个人风格，以及自身的音乐世界。他计划于明年第一季度入伍服役，具体入伍日期和服役形式尚未公开。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F24%2FACK20261224000300881_03_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/24/ACK20261224000300881_03_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 Lee Know JYP娱乐供图（图片严禁转载复制）
 
@@ -1393,43 +1563,3 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 韩联社首尔12月24日电 高丽大学医疗院24日表示，男团BIGBANG成员大声和其东家RND Company向该院捐款2亿韩元（约合人民币100万元）。这笔善款将用于帮助欠发达国家的患者和患儿接受治疗。
 
 大声表示，希望能把国内外粉丝的厚爱转化为对世界各地弱势群体的帮助，愿这份分享能带去一丝温暖。（完）
-
-
----
-### BTS智旻《Like Crazy》Spotify播放量破15亿
-
-*2026-12-23 14:40｜尹洪京*
-
-韩联社首尔12月23日电 经纪公司BIGHIT MUSIC23日表示，旗下男团防弹少年团（BTS）成员智旻的首张个人专辑主打歌《Like Crazy》在全球最大音乐流媒体平台Spotify上的累计播放量突破15亿次大关。
-
-这是继第二张个人专辑主打歌《Who》之后，智旻第二首播放量破15亿的歌曲。《Like Crazy》于2023年3月上线，是一首以强烈的电子合成器和大鼓声，与智旻情感音色形成对比的歌曲。
-
-《Like Crazy》曾登顶美国公告牌百强单曲榜，创下K-POP个人歌手之先河。该歌曲还曾登顶全球111区iTunes流行歌曲（Top Song）榜、日本公信榜数字单曲日榜，在英国官方排行榜百强单曲榜位居第八。（完）
-
-
----
-### SKZ成员Lee Know下月推首张个人专辑
-
-*2026-12-23 11:16｜尹洪京*
-
-韩联社首尔12月23日电 经纪公司JYP娱乐23日表示，旗下男团Stray Kids成员Lee Know（李旻浩）将于下月19日发表首张个人特别专辑《KNOW》。
-
-新辑预告片已于当天零时在官方社交账号上线。Lee Know将通过新辑展现出个人风格，以及自身的音乐世界。他计划于明年第一季度入伍服役，具体入伍日期和服役形式尚未公开。
-
-另外，Stray Kids将于下月1日至2日在首尔高尺天空巨蛋举办演唱会“RUN IT SEOUL SPECIAL”。（完）
-
-
----
-### 韩片《可能的爱》斩获新墨西哥影评人协会奖四冠王
-
-*2026-12-23 10:16｜全寅庆*
-
-韩联社洛杉矶12月22日电 据美国新墨西哥影评人协会22日在社交平台发布的消息，韩国电影《可能的爱》在第十一届新墨西哥影评人协会奖评选中，斩获最佳影片、最佳女主角、最佳外语片和最佳配乐奖，成为四冠王。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F23%2FACK20261223000600881_03_i_P4.jpg&q=75"></div>
-
-《可能的爱》剧照 奈飞供图（图片严禁转载复制）
-
-在此之前，《可能的爱》荣膺纽约影评人协会奖双冠王和洛杉矶影评人协会奖三冠王，并夺得美国多项影评人协会奖。若该片获得明年1月揭晓的美国国家影评人协会奖（NSFC），将成功把美国三大影评人协会奖收入囊中。
-
-《可能的爱》能否拿下奥斯卡，也备受关注。美国影视奖项预测网站Gold Derby前一天发表一则文章称，得益于《可能的爱》接连获得多项影评人协会奖，其奥斯卡最佳影片奖提名概率提升22个百分点至66%，超过《沙丘3》和《我演洛奇》。（完）

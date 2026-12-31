@@ -1,3 +1,27 @@
+### SBS 晚間新聞 (2026 年 12 月 31 日)
+
+*2026-12-31 18:30*
+
+請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 造硬幣成本高過面值？澳洲鑄幣收益創近 10 年新高
+
+*2026-12-31 17:27*
+
+整 5 仙同 10 仙硬幣嘅成本仲貴過個幣值本身？ #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 【新年投資前瞻】AI巨頭到期交成績表？澳洲市場有何暗湧？
+
+*2026-12-31 16:31*
+
+全球投資者剛經歷充滿變數的一年，踏入 2027 年，有分析機構建議投資者可留意幾個關鍵窗口，以便了解今年市場的實際變化。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【收入版圖一分為二】西雪梨居民年薪低其他地區2.3萬元
 
 *2026-12-31 13:07*
@@ -771,27 +795,3 @@ Practise speaking the dialogue from episode #125 Returning or exchanging an item
 *2026-12-18 10:58*
 
 2026 年 12 月 18 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 三工會聯手向澳航施壓 聖誕航班或受影響
-
-*2026-12-18 10:58*
-
-部份前往東岸及偏遠地區機場的旅客，行程可能受今次工業行動影響。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 調查反猶太主義及社會凝聚力皇家委員會最終報告出爐
-
-*2026-12-18 10:02*
-
-針對去年雪梨邦迪海灘恐擊事件展開調查的皇家委員會，經過一年調查後，今日 (12 月 18 日) 提交最終報告與建議。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS九點半新聞 (2026 年 12 月 18 日)
-
-*2026-12-18 09:44*
-
-2026 年 12 月 18 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese

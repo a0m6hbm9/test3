@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-31T04:30:42+00:00</updated>
+  <updated>2026-12-31T07:20:23+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -14,15 +14,15 @@
     <id>https://www.bbc.co.uk/news/articles/cqx22g7npx1go</id>
     <title><![CDATA[Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list]]></title>
     <updated>2026-12-30T23:56:58+00:00</updated>
-    <content type="html"><![CDATA[<p>Also being recognised are Winter Olympians, comedian Sarah Millican, and campaigners for social media restrictions for under-16s.
+    <content type="html"><![CDATA[<p>Also being recognised are Winter Olympians, comedian Sarah Millican, musician Goldie and footballer Fara Williams.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cqx22g7npx1go"/>
-    <summary>Also being recognised are Winter Olympians, comedian Sarah Millican, and campaigners for social media restrictions for under-16s.</summary>
+    <summary>Also being recognised are Winter Olympians, comedian Sarah Millican, musician Goldie and footballer Fara Williams.</summary>
     <published>2026-12-30T23:56:58+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo</id>
-    <title>Mums who pushed for online safety changes get New Year Honours</title>
+    <title>Mums who campaigned for social media age restrictions get honours</title>
     <updated>2026-12-30T22:32:39+00:00</updated>
     <content type="html"><![CDATA[<p>Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety.
 </p>]]></content>
@@ -33,12 +33,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cr622xg3x9z9o</id>
     <title>Trump signs legislation to ban Chinese cars from US market</title>
-    <updated>2026-12-31T04:30:42+00:00</updated>
-    <content type="html"><![CDATA[<p>The measure is one of the most significant motor industry actions by Washington in decades.
+    <updated>2026-12-31T07:20:23+00:00</updated>
+    <content type="html"><![CDATA[<p>The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cr622xg3x9z9o"/>
-    <summary>The measure is one of the most significant motor industry actions by Washington in decades.</summary>
-    <published>2026-12-31T04:30:42+00:00</published>
+    <summary>The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.</summary>
+    <published>2026-12-31T07:20:23+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo</id>
@@ -81,24 +81,44 @@
     <published>2026-12-31T00:10:50+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo</id>
-    <title>Second 48-hour ceasefire between Ukraine and Russia takes effect</title>
-    <updated>2026-12-30T21:03:27+00:00</updated>
-    <content type="html"><![CDATA[<p>The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.
+    <id>https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro</id>
+    <title>Watch: On the ground in Cuba after US strikes</title>
+    <updated>2026-12-30T19:59:03+00:00</updated>
+    <content type="html"><![CDATA[<p>The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an "attack drone" facility.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"/>
-    <summary>The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.</summary>
-    <published>2026-12-30T21:03:27+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro"/>
+    <summary>The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an "attack drone" facility.</summary>
+    <published>2026-12-30T19:59:03+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c5y448l1mv9ko</id>
-    <title>Cuba 'will not kneel before the empire', President Díaz-Canel says</title>
-    <updated>2026-12-30T16:12:12+00:00</updated>
-    <content type="html"><![CDATA[<p>The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.
+    <id>https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo</id>
+    <title>New year ceasefire between Russia and Ukraine appears to be holding</title>
+    <updated>2026-12-31T06:49:42+00:00</updated>
+    <content type="html"><![CDATA[<p>The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c5y448l1mv9ko"/>
-    <summary>The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.</summary>
-    <published>2026-12-30T16:12:12+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"/>
+    <summary>The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.</summary>
+    <published>2026-12-31T06:49:42+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cxg55q0zp831o</id>
+    <title>Tour bus crashes in Turkey, killing 23 and injuring 25</title>
+    <updated>2026-12-31T06:09:41+00:00</updated>
+    <content type="html"><![CDATA[<p>The bus plunged from a height of 50m in a mountainous region in eastern Turkey, the government says.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cxg55q0zp831o"/>
+    <summary>The bus plunged from a height of 50m in a mountainous region in eastern Turkey, the government says.</summary>
+    <published>2026-12-31T06:09:41+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/credqd1jz2lxo</id>
+    <title>Claudia Winkleman on the 'total difference' between civilian and celebrity Traitors players</title>
+    <updated>2026-12-31T01:57:48+00:00</updated>
+    <content type="html"><![CDATA[<p>The show's host says the civilians' drive to win prize money on the TV show affects how they play the game.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/credqd1jz2lxo"/>
+    <summary>The show's host says the civilians' drive to win prize money on the TV show affects how they play the game.</summary>
+    <published>2026-12-31T01:57:48+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm2kkvd35dldo</id>
@@ -111,28 +131,8 @@
     <published>2026-12-31T02:19:56+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c68jj04n48meo</id>
-    <title>Boss of Gucci owner apologises after saying they 'milk' big spenders like cows</title>
-    <updated>2026-12-30T16:27:31+00:00</updated>
-    <content type="html"><![CDATA[<p>Kering told media outlets the comments "do not reflect the substance or spirit of the discussion".
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c68jj04n48meo"/>
-    <summary>Kering told media outlets the comments "do not reflect the substance or spirit of the discussion".</summary>
-    <published>2026-12-30T16:27:31+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmwy07x8xn96o</id>
-    <title>Bonding at Bite Club: The shark attack survivor group you hope to never join</title>
-    <updated>2026-12-30T19:17:46+00:00</updated>
-    <content type="html"><![CDATA[<p>Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmwy07x8xn96o"/>
-    <summary>Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.</summary>
-    <published>2026-12-30T19:17:46+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/articles/cre33l4leyvyo</id>
-    <title>MBEs for Weston, Stoecker and Norris in New Year Honours</title>
+    <title>Tabby Stoecker and Matt Weston among the sport recipients</title>
     <updated>2026-12-30T22:31:28+00:00</updated>
     <content type="html"><![CDATA[<p>Winter Olympic gold medallists Matt Weston and Tabby Stoecker plus Formula One driver Lando Norris are awarded MBEs in the New Year Honours list.
 </p>]]></content>
@@ -171,6 +171,26 @@
     <published>2026-12-30T22:33:01+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c8933pzyr930o</id>
+    <title>Susan Boyle: 'There's more to come - I want to sing the James Bond theme'</title>
+    <updated>2026-12-31T06:03:37+00:00</updated>
+    <content type="html"><![CDATA[<p>The Scottish singer's remarkable recovery from a stroke has given her a new lease of life and big ambitions.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c8933pzyr930o"/>
+    <summary>The Scottish singer's remarkable recovery from a stroke has given her a new lease of life and big ambitions.</summary>
+    <published>2026-12-31T06:03:37+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmwy07x8xn96o</id>
+    <title>Bonding at Bite Club: The shark attack survivor group you hope to never join</title>
+    <updated>2026-12-30T19:17:46+00:00</updated>
+    <content type="html"><![CDATA[<p>Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmwy07x8xn96o"/>
+    <summary>Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.</summary>
+    <published>2026-12-30T19:17:46+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/videos/c6233085kvjpo</id>
     <title>Watch: Ukrainians hope for respite as two-day ceasefire begins</title>
     <updated>2026-12-30T18:33:47+00:00</updated>
@@ -191,26 +211,6 @@
     <published>2026-12-31T01:18:06+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/credqd1jz2lxo</id>
-    <title>Claudia Winkleman on the 'total difference' between civilian and celebrity Traitors players</title>
-    <updated>2026-12-31T01:57:48+00:00</updated>
-    <content type="html"><![CDATA[<p>The show's host says the civilians' drive to win prize money on the TV show affects how they play the game.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/credqd1jz2lxo"/>
-    <summary>The show's host says the civilians' drive to win prize money on the TV show affects how they play the game.</summary>
-    <published>2026-12-31T01:57:48+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/videos/crpddqddle68o</id>
-    <title>'Tinder' for art: How a Montreal gallery is using swipes to connect collectors and artists</title>
-    <updated>2026-12-31T01:42:07+00:00</updated>
-    <content type="html"><![CDATA[<p>The tool aims to make buying and commissioning art more accessible, while helping artists reach new audiences.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/crpddqddle68o"/>
-    <summary>The tool aims to make buying and commissioning art more accessible, while helping artists reach new audiences.</summary>
-    <published>2026-12-31T01:42:07+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c60mm917zvlxo</id>
     <title>The Papers: 'Risk of winter blackout' and 'Cracking news, Gromit'</title>
     <updated>2026-12-31T03:00:20+00:00</updated>
@@ -219,16 +219,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c60mm917zvlxo"/>
     <summary><![CDATA[The New Year Honours list dominates Thursday's papers, with Wallace & Gromit creator Nick Park on many front pages.]]></summary>
     <published>2026-12-31T03:00:20+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6n839e57d0no</id>
-    <title>Will shops open on New Year's Day and are trains running? Your festive guide</title>
-    <updated>2026-12-30T02:22:06+00:00</updated>
-    <content type="html"><![CDATA[<p>From trains and supermarkets to GPs and dentists, here's all you need to know about the New Year period.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6n839e57d0no"/>
-    <summary>From trains and supermarkets to GPs and dentists, here's all you need to know about the New Year period.</summary>
-    <published>2026-12-30T02:22:06+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq23jm3lde5vo</id>
@@ -241,54 +231,44 @@
     <published>2026-12-31T02:10:25+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c8933pzyr930o</id>
-    <title>Susan Boyle: 'There's more to come - I want to sing the James Bond theme'</title>
-    <updated>2026-12-30T23:00:43+00:00</updated>
-    <content type="html"><![CDATA[<p>The Scottish singer's remarkable recovery from a stroke has given her a new lease of life and big ambitions.
+    <id>https://www.bbc.co.uk/news/articles/c6n839e57d0no</id>
+    <title>Will shops open on New Year's Day and are trains running? Your festive guide</title>
+    <updated>2026-12-30T02:22:06+00:00</updated>
+    <content type="html"><![CDATA[<p>From trains and supermarkets to GPs and dentists, here's all you need to know about the New Year period.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c8933pzyr930o"/>
-    <summary>The Scottish singer's remarkable recovery from a stroke has given her a new lease of life and big ambitions.</summary>
-    <published>2026-12-30T23:00:43+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6n839e57d0no"/>
+    <summary>From trains and supermarkets to GPs and dentists, here's all you need to know about the New Year period.</summary>
+    <published>2026-12-30T02:22:06+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6877pgrel7jo</id>
-    <title>Meta's chief AI officer apologises for using slur and calling humans 'stupid'</title>
-    <updated>2026-12-30T15:32:19+00:00</updated>
-    <content type="html"><![CDATA[<p>Alexandr Wang apologised for his language and said his comments had been taken "out of context".
+    <id>https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o</id>
+    <title>Al Jazeera cameraman killed in drone strike on hotel in Sudan</title>
+    <updated>2026-12-31T06:32:41+00:00</updated>
+    <content type="html"><![CDATA[<p>Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6877pgrel7jo"/>
-    <summary>Alexandr Wang apologised for his language and said his comments had been taken "out of context".</summary>
-    <published>2026-12-30T15:32:19+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o"/>
+    <summary>Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.</summary>
+    <published>2026-12-31T06:32:41+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/crpddqddle68o</id>
+    <title>'Tinder' for art: How a Montreal gallery is using swipes to connect collectors and artists</title>
+    <updated>2026-12-31T01:42:07+00:00</updated>
+    <content type="html"><![CDATA[<p>The tool aims to make buying and commissioning art more accessible, while helping artists reach new audiences.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/crpddqddle68o"/>
+    <summary>The tool aims to make buying and commissioning art more accessible, while helping artists reach new audiences.</summary>
+    <published>2026-12-31T01:42:07+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm933gg8dwl2o</id>
-    <title>Australian supermarket giant Woolworths says cyber-attack cost it $647m</title>
+    <title>Woolworths says cyber-attack cost the Australian supermarket giant $647m</title>
     <updated>2026-12-31T01:52:39+00:00</updated>
     <content type="html"><![CDATA[<p>The retailer shut down its website earlier this month after hackers gained access to its systems.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cm933gg8dwl2o"/>
     <summary>The retailer shut down its website earlier this month after hackers gained access to its systems.</summary>
     <published>2026-12-31T01:52:39+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o</id>
-    <title>Man charged with murder of his mother in south-east London</title>
-    <updated>2026-12-30T15:34:27+00:00</updated>
-    <content type="html"><![CDATA[<p>Tributes are paid after the death of Melanie Carew, 69, who was chair of the local tennis club.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o"/>
-    <summary>Tributes are paid after the death of Melanie Carew, 69, who was chair of the local tennis club.</summary>
-    <published>2026-12-30T15:34:27+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cme33450xl04o</id>
-    <title>Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee</title>
-    <updated>2026-12-30T17:50:01+00:00</updated>
-    <content type="html"><![CDATA[<p>Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cme33450xl04o"/>
-    <summary>Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.</summary>
-    <published>2026-12-30T17:50:01+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm788e8ppjjxo</id>
@@ -301,6 +281,16 @@
     <published>2026-12-30T22:00:12+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/crpddzjznj4yo</id>
+    <title>Former Liberia vice-president ordered back to prison over drug charges</title>
+    <updated>2026-12-31T06:48:52+00:00</updated>
+    <content type="html"><![CDATA[<p>Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/crpddzjznj4yo"/>
+    <summary>Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026</summary>
+    <published>2026-12-31T06:48:52+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cvzee13j5lwzo</id>
     <title>Fifteen taken to hospital after tower block fire</title>
     <updated>2026-12-30T18:40:02+00:00</updated>
@@ -309,6 +299,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cvzee13j5lwzo"/>
     <summary>Firefighters led 40 people to safety using escape hoods after a fire on the eighth floor.</summary>
     <published>2026-12-30T18:40:02+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c68jj04n48meo</id>
+    <title>Boss of Gucci owner apologises after saying they 'milk' big spenders like cows</title>
+    <updated>2026-12-30T16:27:31+00:00</updated>
+    <content type="html"><![CDATA[<p>Kering told media outlets the comments "do not reflect the substance or spirit of the discussion".
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c68jj04n48meo"/>
+    <summary>Kering told media outlets the comments "do not reflect the substance or spirit of the discussion".</summary>
+    <published>2026-12-30T16:27:31+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c920x27re746o</id>
@@ -381,14 +381,24 @@
     <published>2026-12-31T00:58:09+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo</id>
-    <title>Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre Ibrox red card</title>
-    <updated>2026-12-31T00:06:24+00:00</updated>
-    <content type="html"><![CDATA[<p>Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances at Ibrox on Wednesday, but was he a victim of miscommunication?
+    <id>https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo</id>
+    <title>Tribe could have lost some sight in right eye without Christmas operation</title>
+    <updated>2026-12-31T06:23:35+00:00</updated>
+    <content type="html"><![CDATA[<p>England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo"/>
-    <summary>Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances at Ibrox on Wednesday, but was he a victim of miscommunication?</summary>
-    <published>2026-12-31T00:06:24+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo"/>
+    <summary>England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.</summary>
+    <published>2026-12-31T06:23:35+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/darts/articles/cmkggdg16922o</id>
+    <title>Humphries powers through and Joyce wins thriller to complete last-eight line-up</title>
+    <updated>2026-12-30T23:55:49+00:00</updated>
+    <content type="html"><![CDATA[<p>Luke Humphries maintains his bid for a second PDC World Darts Championship with a commanding victory over Jermaine Wattimena.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/cmkggdg16922o"/>
+    <summary>Luke Humphries maintains his bid for a second PDC World Darts Championship with a commanding victory over Jermaine Wattimena.</summary>
+    <published>2026-12-30T23:55:49+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo</id>
@@ -401,13 +411,13 @@
     <published>2026-12-30T23:45:38+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/cmkggdg16922o</id>
-    <title>Humphries powers through and Joyce wins thriller to complete last-eight line-up</title>
-    <updated>2026-12-30T23:55:49+00:00</updated>
-    <content type="html"><![CDATA[<p>Luke Humphries maintains his bid for a second PDC World Darts Championship with a commanding victory over Jermaine Wattimena.
+    <id>https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo</id>
+    <title>Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre Ibrox red card</title>
+    <updated>2026-12-31T00:06:24+00:00</updated>
+    <content type="html"><![CDATA[<p>Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances at Ibrox on Wednesday, but was he a victim of miscommunication?
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/cmkggdg16922o"/>
-    <summary>Luke Humphries maintains his bid for a second PDC World Darts Championship with a commanding victory over Jermaine Wattimena.</summary>
-    <published>2026-12-30T23:55:49+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo"/>
+    <summary>Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances at Ibrox on Wednesday, but was he a victim of miscommunication?</summary>
+    <published>2026-12-31T00:06:24+00:00</published>
   </entry>
 </feed>

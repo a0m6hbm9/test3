@@ -1,10 +1,244 @@
+### 特朗普簽署法律禁止中國電動車進口美國15年
+
+*2026-12-31 05:28｜更新：2026-12-31 07:27｜彼得·霍斯金斯（Peter Hoskins）*
+
+這項措施是華盛頓數十年來在汽車產業採取的最重大行動之一。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>山東煙台港一批比亞迪（BYD）海豹06型電動車等待裝船付運（23/7/2026）</em></p>
+
+圖像加註文字， 特朗普最新簽署的禁令，有效期長達15年。
+
+圖像來源， VCG via Getty Images
+
+白宮表示，美國總統唐納德·特朗普（Donald Trump；川普）已簽署法案，禁止中國汽車在美國銷售，禁令將至少持續至2042年。
+
+儘管美國現有對中國汽車徵收的高額關稅已實際上阻止中國汽車進入美國市場，但國會議員仍對國家安全和就業問題表示擔憂，因此推出這項措施。
+
+這項措施是華盛頓數十年來在汽車產業採取的最重大行動之一，並將允許美國商務部無限期延長禁令。
+
+中國批評美國「將經貿問題政治化、武器化」對特朗普簽署該法案表達「強烈不滿，堅決反對」。
+
+針對汽車進口的法案名為《聯網汽車安全法》（Connected Vehicle Security Act），獲共和黨和民主黨共同支持，並於12月17日在國會獲得通過。
+
+該法例禁止進口、製造和銷售中國汽車及相關技術，同時將針對中國重型卡車和巴士的禁令延長至2032年。
+
+該法例亦適用於來自朝鮮（北韓）、伊朗和俄羅斯的汽車，但中國的汽車產業規模遠遠大於這些國家。
+
+中國外交部發言人毛寧星期四（12月31日）回應特朗普的決定說：「美方違背市場經濟規律，泛化國家安全概念，將經貿問題政治化、武器化，中方對此強烈不滿，堅決反對。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F523b%2Flive%2F4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp&q=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+
+「這種保護主義措施損害美國消費者的利益，無助於美國產業發展，破壞全球產供鏈穩定。中方將堅決維護自身的正當合法權益。」 美國國會通過該法案時，華盛頓中國駐美國大使館一名發言人向BBC評論說，禁令「是典型的保護主義和經濟脅迫」。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0nhrcxt.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 中國政府近年大力推動與補助電動車，電動卡車也正加速跟上腳步——數據顯示，中國2025年卡車銷售有29%是使用新能源，這個數字在2024年是14%。</em></p>
+
+另一方面，特朗普星期三（30日）還簽署公告，對進口銅徵收關稅，以「應對精煉銅進口對美國構成的國家安全威脅，並促進美國國內的精煉銅生產」。
+
+從2027年1月1日起，精煉銅——包括銅合金——的進口關稅將定為15%，並於一年後提高一倍至30%。
+
+此前，特朗普於2025年2月針對銅進口展開國家安全調查。
+
+美國商務部長霍華德·盧特尼克（Howard Lutnick）獲指示，須在6月底前向白宮提交有關銅精煉產能及市場情況的報告，以確定是否應徵收額外關稅。
+
+特朗普在公告中表示：「我亦認定，有必要且適宜與貿易夥伴展開談判，以調整銅製品的進口。」
+
+公告補充說：「商務部將在未來數星期提出建議，將更多銅衍生產品納入關稅徵收範圍。」
+
+星期四亞洲早市，銅價急升，上海期貨交易所成交最活躍的銅期貨合約價格上漲近9%。
+
+儘管外界擔心關稅可能推高消費者須支付的價格，而法官亦曾裁定特朗普部分措施違法，但關稅一直是特朗普外交和貿易政策的核心。
+
+2025年4月2日， 特朗普在他稱為「解放日」的日子 ，宣布對全球多個國家的商品徵收大範圍關稅。
+
+經過數個月的法律爭議，美國最高法院於2026年2月推翻這些關稅措施。
+
+翌日，特朗普宣布美國將把全球關稅提高至15%。
+
+標籤：金融財經、International business、唐納德·川普（唐納德·特朗普）、中國、Electric car、技術新知、汽車工業、關稅、美國、中美關係
+
+
+---
+### 美國領導層如何解釋對古巴的空襲？
+
+*2026-12-31 06:02｜佛羅倫斯·弗里曼（Florence Freeman）*
+
+在外界連日猜測美國將會採取軍事行動後，特朗普表示，美軍已襲擊古巴首都哈瓦那的一處海軍設施。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pwlcxm.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 美國與特朗普在聯合國安理會會議上，因針對古巴的軍事行動而遭受抨擊。（英語影片）</em></p>
+
+美國總統特朗普（Donald Trump；川普）表示，美軍週一（12月28日）對古巴發動「精確攻擊」，摧毀了位於首都哈瓦那的軍事設施及海軍造船廠。
+
+美國官員就襲擊這個島國提出了多項理由，而古巴總統米格爾·迪亞斯—卡內爾（Miguel Díaz-Canel）則稱，這些空襲「完全沒有正當理由」，聯合國秘書長古特雷斯（António Guterres）表示，空襲違反國際法。
+
+特朗普週一早上在「真相社交」（TRUTH Social）發文，宣布美國對古巴發動襲擊，形容行動取得全面成功，並補充所有被鎖定為目標的「攻擊性武器—數量相當多—已被消除並銷毀。」。
+
+他週一較後時間表示：「一個敵對政權竟然在距離美國領土僅咫尺之遙、可以立即發動打擊的範圍內研發和部署這些武器，這是完全不能容忍的。」
+
+在週一舉行的記者會上，特朗普指責古巴「秘密建立、研發及測試一項武器計劃，涉及空中無人機、具威脅性的飛彈及水底無人攻擊系統」。
+
+他形容這些系統「先進得令人難以置信」，包括可能威脅美國及其利益的魚雷。
+
+特朗普週二（29日）晚間暗示，美國在攻擊行動中鎖定的部分武器，可能是由伊朗所提供，但未有提出證據。
+
+美國官員分享了據稱是那些現已遭摧毀之武器的圖片，但BBC尚未能獨立證實這項說法。
+
+特朗普亦指責古巴政府「令人民數十年來飽受苦難和折磨」，並將國家「變成一座監獄」。
+
+這位美國總統曾多次暗示，可能會採取軍事行動推翻這個島國的共產政權。特朗普政府將此描述為國家安全的威脅。
+
+週一，當被問及他在古巴的戰略目標時，特朗普表示：「理想情況是，我們希望看到一個自由的古巴。」
+
+古巴總統迪亞斯—卡內爾表示，哈瓦那將「盡一切可能避免軍事局勢升級」，其後又指責美國希望「消滅」古巴人民。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8528/live/3b44cb10-029a-11f2-8bae-f330ea4b322a.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>位於哈瓦那的一處古巴海軍基地倉庫冒出濃煙。</em></p>
+
+圖像加註文字， 哈瓦那早期傳出的照片顯示，古巴一處海軍基地的倉庫冒出濃煙。
+
+美國國務卿馬可·盧比奧（Marco Rubio，魯比奧／魯比歐）表示，週一對古巴發動的攻擊並非為了「統治或支配」。
+
+「我們甚至沒有打算干預，」他在週二表示，並補充指古巴人民應享有「決定由誰領導他們，以及國家發展方向的能力。」
+
+空襲發生兩天後，特朗普表示，盧比奧正與古巴官員「每天、每小時」進行「極為良好的會談」，但警告美國的耐心並非無限。
+
+他表示，盧比奧將討論美國提出的條件，但未有透露更多細節。
+
+美國駐聯合國大使邁克·華爾茲（Mike Waltz，沃爾茲／沃爾茨）週二發言時亦為這次攻擊辯護。他表示，這是保護航道的必要措施。
+
+他說：「這些主要航道從美洲灣（Gulf of America；特朗普頒令改名前稱 Gulf of Mexico 墨西哥灣）主要港口出發，途經佛羅里達海峽及尤卡坦海峽（Yucatán Channel），距離這些無人機作戰能力原本所在的位置僅數英里。」
+
+沃爾茨補充說，特朗普不會容許「古巴政權這個搖搖欲墜、逐漸失去立足之地的失敗國家，成為加勒比海的胡塞武裝」。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>美軍空襲後，一群男子在被稱為「哈瓦那造船廠」的軍事工業綜合設施瓦礫堆中搜索。</em></p>
+
+圖像加註文字， 人們在哈瓦那受損的造船廠瓦礫堆中搜索。
+
+圖像來源， AFP via Getty Images
+
+特朗普表示，美國攻擊了位於古巴西北海岸哈瓦那港的設施，以摧毀當地的「攻擊性的無人機及導彈計劃」。該處座落加勒比海，距離佛羅里達州約90英里（145公里）。
+
+BBC美國合作夥伴哥倫比亞廣播公司（CBS）引述美國官員表示，行動於週一美國東部時間02:00（格林尼治標準時間07:00）開始，並從古巴領空以外發動。
+
+特朗普向福克斯新聞（Fox News；霍士新聞）表示，美軍戰機投下了32枚炸彈，聲稱所有炸彈均擊中預定目標，而古巴軍隊並未試圖擊落美軍戰機。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5df6/live/15ecde60-0426-11f2-b462-6bbda1ac84cb.png.webp?w=800&ssl=1&quality=1"></div><p align="center"><em>古巴哈瓦那地圖，標示哈瓦那港，以及位於市中心的古巴國會大廈與中央火車站，附圖則顯示了哈瓦那在古巴西北海岸的地理位置</em></p>
+
+美國國防部長皮特·赫格塞斯（Pete Hegseth）表示，這次行動由美軍南方司令部主導，並由F-35戰機執行，摧毀了在該設施「秘密」測試及研發的空中及水下攻擊無人機。
+
+在特朗普位於佛羅里達州的住所宣布攻擊行動時，特朗普與赫格塞斯均展示了看似是顯示無人機位於儲存設施內的圖片，但未有提供照片的詳細資料及拍攝時間。
+
+目前尚不清楚設施的受損程度。古巴總統迪亞斯—卡內爾在社交平台X發表聲明表示，該設施的基礎設施受到損壞，一場小型火災已被撲滅。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/472e/live/0e9d24c0-029c-11f2-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>圖片顯示，一件白色長筒狀武器放置在一處看似倉庫的地方。（28/12/2026發放圖片）</em></p>
+
+圖像加註文字， 特朗普總統宣布美國對古巴發動「完全成功」的空襲時分享的圖片。
+
+圖像來源， US Government via Truth Social
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pwmm64.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 特朗普下令空襲古巴：古巴民眾如何看待美國的軍事行動？</em></p>
+
+古巴總統米格爾·迪亞斯—卡內爾在社交平台X發文表示，「美國政府所使用的藉口完全是誹謗和謊言」，否認哈瓦那曾取得或研發任何用於攻擊美國的武器。
+
+他說，古巴已警告美國，將「基於合法自衛，對任何侵略行為作出強力回應」，但同時會「盡一切可能防止軍事局勢升級」。
+
+迪亞斯—卡內爾其後在國家電視台發表講話，指責美國希望「消滅」古巴人民，並發動「非法而懦弱的攻擊」。
+
+「美國政府再次依靠謊言，聲稱古巴構成威脅，但我們過去從來不是威脅，將來也永遠不會是。」他說。
+
+古巴外交部長布魯諾·羅德里格斯·帕里利亞（Bruno Rodríguez Parrilla）宣布「與美國斷絕外交關係」，並呼籲「居住在海外的古巴人，特別是在美國的古巴人，動員起來捍衛和平與國家」。
+
+海軍造船廠遭到空襲後數小時內，古巴政府的支持者及軍方人員在哈瓦那舉行遊行，途經美國大使館，譴責這次攻擊。
+
+在宣佈與美國斷交後，迪亞斯—卡內爾在集會上表示，繼續維持關係將是「無法容忍的」，並補充說：「該死的，這裏沒有人投降！」
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1a26/live/26932810-02ae-11f2-842d-97e6dbca8917.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>哈瓦那卡薩布蘭卡（Casa Blanca）社區的居民，走在鄰近一座軍事工業綜合設施——俗稱「哈瓦那造船廠」——入口處的一條街道上（28/12/2026）</em></p>
+
+圖像加註文字， 週一清晨，住在附近卡薩布蘭卡（Casa Blanca）社區的居民被拍到出現在該設施入口附近。
+
+圖像來源， AFP via Getty Images
+
+民主黨人認為，特朗普政府未有就美軍空襲古巴提供充分理由，並誓言會透過一項旨在限制軍事行動的戰爭權力決議，約束總統的權力。
+
+攻擊發生後，部分民主黨人聽取了特朗普政府的簡報，但對他們所獲取的資訊表示不滿，認為當局未有提出充分證據，證明古巴構成威脅。
+
+「在長達一小時的通話中，特朗普政府沒有任何人能夠提出絲毫證據，證明針對美國或美國利益面臨任何直接或迫在眉睫的威脅，」參議院民主黨少數黨領袖查克·舒默（Chuck Schumer）在社交平台X發文表示。
+
+民主黨眾議員哈基姆·傑弗里斯（Hakeem Jeffries）表示，民主黨將提出一項戰爭權力決議案。隨着民主黨下周掌權，他預計將於1月領導眾議院。
+
+許多共和黨人讚揚這次行動，但亦有數名共和黨人表示，他們仍在等待白宮提供更多細節。
+
+英國外交部表示，關注古巴局勢的發展，並在聲明中指出，英國並未參與這次行動。
+
+外交部表示，「維護國際法至關重要」，並補充英國正與美國及地區夥伴保持接觸，繼續「致力避免地區局勢進一步升級」。
+
+法國總統埃馬紐埃爾·馬克龍（Emmanuel Macron）表示，這次空襲「違反了國際法」。
+
+德國政府則表示，尚未獲得「足夠資訊，顯示軍事干預符合國際法」。
+
+俄羅斯總統普京（Vladimir Putin）的一名幕僚形容這次攻擊是「無端侵略」，中國外交部則譴責這威脅「拉美和加勒比地區乃至世界和平與安全」。
+
+聯合國安全理事會15個成員國的代表週二舉行緊急會議，批評美國的攻擊，並對特朗普提出的相關理由提出質疑。
+
+俄羅斯代表形容空襲是「有預謀、完全無端且非法使用武力的行為」，中國代表則表示堅定支持古巴維護國家主權和安全。
+
+中國亦強烈駁斥美國有關俄羅斯、中國及其他美國對手利用古巴作為基地，展開針對美國行動的說法。
+
+英國駐聯合國大使表示，英國「不能支持」這次襲擊，因為沒有足夠證據證明這次軍事行動符合國際法。她補充說，英國「長期以來一直對古巴限制人權和基本自由的情況表達嚴重關切」。
+
+本文內容原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊。
+
+標籤：古巴、唐納德·川普（唐納德·特朗普）、US–Cuba relations、美國、軍事、拉丁美洲、國際衝突
+
+
+---
+### Meta AI 主管汪滔為「人類愚蠢」言論致歉
+
+*2026-12-31 04:43｜更新：2026-12-31 05:41｜勞拉·克雷斯 （Laura Cress）*
+
+Meta首席AI主管汪滔在私下場合稱人類「愚蠢」並使用侮辱性詞彙，錄音外洩後道歉但他表示言論被斷章取義，原意是在探討AI未來的挑釁性情景。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9963/live/629e6a60-045f-11f2-bf77-69cfcc2b6d8b.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>亞歷山大·王戴著眼鏡，穿著灰色襯衫，留著黑髮，坐在活動現場。</em></p>
+
+圖像加註文字， Meta首席人工智慧長汪滔在6月於舊金山舉行的彭博科技大會上發表演說。
+
+圖像來源， Bloomberg via Getty Images
+
+Meta首席人工智能官汪滔（Alexandr Wang）因一段外洩露錄音道歉。他在錄音中稱人類「愚蠢」，並使用了針對人類智力的冒犯性侮辱言辭。
+
+他在去年夏天，矽谷初創公司創辦人的一次靜修活動中發表這些言論。錄音由《紐約時報》取得，並於本週二報導中披露。
+
+汪滔在會議中還暗示，AI（Artifical Intelligence；人工智能；人工智慧）可能在商業上超越人類，改變財富分配方式。
+
+消息曝光後，這位AI主管在社交平台X上為自己的語言道歉，稱自己「完全愚蠢」且「錯誤」。在對此，Meta在發給BBC的聲明中稱，汪滔表示他是被要求「探索關於AI未來的挑釁性情景」，會議中被摘錄的發言「顯然被斷章取義」。
+
+警告：本故事包含部分讀者可能認為冒犯的語言。
+
+汪滔在聲明稱：「作為Meta的首席人工智能官，我認真對待AI相關的風險，並認為討論和辯論這些風險十分重要。但我堅信這些風險是可以緩解的，而這正是我們實驗室每天都在做的工作。」。
+
+舉辦該次私人活動的投資公司Greenoaks創辦人尼爾·梅塔（Neil Mehta）在X上發布的聲明中表示，需要強調的一個「重要背景」是，汪滔的言論「屬於一場刻意探索具挑釁性和假設性結果的演練」。
+
+該會議長達45分鐘會議，汪滔在錄音中稱：「我們都會認識到，顯而易見，AI會比我們更擅長賺錢。」
+
+「我們真是智障。人類太愚笨了！AI肯定會比人類更擅長開公司。」
+
+他進一步表示，少數幾家AI公司最終可能會控制全球經濟，並將它們形容為一個「虹吸管」，會「慢慢掏空整個人類社會和經濟」。
+
+汪滔在發言中質疑，資本主義在AI驅動的世界中是否仍具意義，他說：「在座各位總有一天會明白，資本主義是一個虛假的目標。」
+
+29歲的汪滔於2025年被任命為Meta首位首席人工智能官，此前這家社群媒體巨頭以143億美元（約110億英鎊；折合943.8億人民幣、4,621.1億新台幣）的交易，收購了汪滔創立的數據公司Scale AI的49%股份。
+
+汪滔現在領導Meta超級智能實驗室（Meta Superintelligence Labs），該部門負責開發公司下一代AI系統。
+
+標籤：技術新知、Meta公司、人工智慧、Big Tech、美國、金融財經、社會、矽谷
+
+
+---
 ### 《沙丘3》中國首映禮取消後獲准上映
 
 *2026-12-31 02:25｜伊恩·揚斯（Ian Youngs）*
 
 此前消息稱，電影的服裝設計師受訪時表示，其中一套戲服的設計靈感來自西藏流亡精神領袖達賴喇嘛，導致首映禮被取消。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F590f%2Flive%2F9961bcb0-0454-11f2-b858-7d969661e661.jpg.webp&q=75"></div><p align="center"><em>北京某電影院外一面屏幕在播放《沙丘：第三部》預告片（19/12/2026）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/590f/live/9961bcb0-0454-11f2-b858-7d969661e661.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>北京某電影院外一面屏幕在播放《沙丘：第三部》預告片（19/12/2026）</em></p>
 
 圖像加註文字， 《沙丘：第三部》已被列入中國官方電影上映時間表，定於星期四上映。
 
@@ -62,7 +296,9 @@
 
 這名男童於2015年5月出生，公開身份僅以阿勒坦納爾（A. Altannar）為人所知。他出生於美國，來自蒙古一個顯赫家族，是一對雙胞胎男孩的其中一人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F36b9%2Flive%2F57f95f40-0359-11f2-b101-2b2b0c7800fe.png.webp&q=75"></div><p align="center"><em>一幅插畫顯示一名女生與荊棘相擁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F523b%2Flive%2F4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp&q=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd814%2Flive%2Ffd004ee0-038b-11f2-961e-b970dd85c568.jpg.webp&q=75"></div><p align="center"><em>委內瑞拉過度總統德爾西·羅德里格斯（Delcy Rodríguez）</em></p>
 
 達賴喇嘛2016年訪問蒙古期間，首次認定他為第十世博格多格根活佛，但這項決定直到2023年才公開。
 
@@ -110,7 +346,7 @@
 
 醫生譚秦東離世引起中國社會廣泛關注，不少人感到婉惜，網民亦湧入曾涉事的鴻茅藥酒的電商平台評論區留言，當年警方跨省抓捕一事再次被重新討論。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc916%2Flive%2Fbff7f010-0418-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>譚秦東獲釋後在一處車站等候返家（胡定峰提供；4/2018）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c916/live/bff7f010-0418-11f2-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>譚秦東獲釋後在一處車站等候返家（胡定峰提供；4/2018）</em></p>
 
 圖像加註文字， 取保候審走出看守所後，譚秦東說自己一度被嚇得快要小便失禁。當時此事再次引發了對濫用警權的爭議。
 
@@ -122,7 +358,7 @@
 
 鴻茅藥酒的網站於譚秦東離世後疑被入侵， 以四種語言指控 鴻茅藥酒及內蒙凉城公安，「一個醫生被你們合伙毀掉」。 據中國媒體報導 ，鴻茅多個線上商店曾把產品短暫下架。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1c65%2Flive%2F49bef370-0437-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>譚秦東妻子劉璇在微博發帖截屏（29/12/2026)</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1c65/live/49bef370-0437-11f2-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>譚秦東妻子劉璇在微博發帖截屏（29/12/2026)</em></p>
 
 圖像來源， Weibo/Dr Tan Qindong
 
@@ -156,7 +392,7 @@
 
 劉璇稱，譚秦東的自媒體帳號會由其助播接替直播，而直播收入是家庭目前重要的經濟來源。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc536%2Flive%2Fabe44cb0-042a-11f2-83aa-1be806eb3ef7.png.webp&q=75"></div><p align="center"><em>微博上不少中國網民留言表達對譚秦東的離世感到婉惜</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c536/live/abe44cb0-042a-11f2-83aa-1be806eb3ef7.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>微博上不少中國網民留言表達對譚秦東的離世感到婉惜</em></p>
 
 在譚秦東離世後，短短兩天內，不少人再次談論當年的「鴻茅藥酒事件」。 據一些中國媒體報導 ，鴻茅藥酒在多個電商平台的帳號遭到網民湧入評論區留言，鴻茅亦曾把產品短暫下架。
 
@@ -168,7 +404,7 @@
 
 「人們悼念譚秦東，也是在感慨自身命運的脆弱」，他寫道，「真正令人恐懼的，不是違法之後受到懲罰，而是一個人無法判斷，自己原本以為正常、合法的行為，究竟會給自己帶來怎樣的後果。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F74bf%2Flive%2F15997a20-0419-11f2-a84e-25f0ef83c790.jpg.webp&q=75"></div><p align="center"><em>從一面放大鏡查看內蒙古鴻茅藥酒官網上的產品圖片（資料圖片）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/74bf/live/15997a20-0419-11f2-a84e-25f0ef83c790.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>從一面放大鏡查看內蒙古鴻茅藥酒官網上的產品圖片（資料圖片）</em></p>
 
 圖像加註文字， 產自內蒙古涼城縣鴻茅鎮的鴻茅藥酒號稱「包治百病」，成為當時事件的導火索。
 
@@ -179,6 +415,186 @@
 網站的備份顯示，週三（12月30日）鴻茅藥酒的網站內容被竄改，出現一篇以中文、英文、日文、韓文四種語言顯示的公開信件，內容為「鴻茅藥酒，你們欠譚秦東一條命；涼城公安，你們欠他一個說法」。
 
 標籤：中國、藥、醫生、醫療服務提供者、健康衛生、醫學研究、言論自由、法律、警務、社交媒體
+
+
+---
+### 2027年，人類距離世界末日有多遠？
+
+*2026-12-31 00:23｜羅斯·阿特金斯（Ros Atkins）*
+
+2026年，有關世界末日的預言此起彼落。究竟哪些威脅是真實存在的？
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3c7f%2Flive%2F7f007550-fe19-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>一張經過影像處理的圖片，顯示一雙手懸於水晶球上方。</em></p>
+
+2026年，可以說是「末日論」走入主流的一年。
+
+今年秋季，英國政府仿效多個國家的做法，呼籲民眾儲備食物和瓶裝水，以防極端天氣、網絡攻擊或其他重大突發事件。
+
+過去幾年，矽谷不斷傳出關乎人類存亡的警告，這些聲音在2026年尤其響亮。
+
+9月，人工智能（AI）研究員雅各布·科克森（Jacob Coxon）辭去聊天機器人Claude開發商、AI巨頭Anthropic的職務，成為新聞焦點。
+
+他告訴BBC：「我相信，如果我們不放慢目前的發展速度，我們所有人很可能在不久的將來死去。」
+
+Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，未來十年內，AI「可能殺死全人類」的機率超過10%。
+
+本月較早時候，微軟總裁布拉德·史密斯（Brad Smith）警告，如如果不採取措施防範AI帶來的安全風險，可能會發生「真正的災難」。他說：「如果我們採取的措施仍然不足，恐怕留給我們的時間已經不多了。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F523b%2Flive%2F4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp&q=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+
+此外，俄羅斯全面入侵烏克蘭至今已近五年，一些學者也指出，核戰爭的威脅仍然存在。今年5月，俄羅斯舉行了一系列核軍事演習，包括試射導彈。
+
+當然，末日思潮過去也曾出現，例如冷戰時期。但在2026年，一個問題反覆被人們提起：世界末日是否即將來臨？
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe17a%2Flive%2Fcf9d7050-fe26-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>2026年3月11日，北約舉行「寒冷反應」（Cold Response）軍事演習期間，挪威皇家空軍一架美製F-35戰鬥機降落在納爾維克（Narvik）附近的埃沃內斯（Evenes）空軍基地後，滑行前往機庫。</em></p>
+
+圖像加註文字， F-35戰鬥機既能攜帶常規武器，也能攜帶核武器。圖為挪威空軍使用的美製F-35戰鬥機。
+
+圖像來源， John MACDOUGALL / AFP via Getty Images
+
+在一些人聽來，這些說法既瘋狂，甚至有些可笑，卻又含糊得令人沮喪。人們摸不着頭腦，不知道這些憂慮是否有任何根據。
+
+但末日論似乎無處不在。歌手Charli XCX在今年的專輯中唱到，世界究竟會在2026年的春天還是夏天迎來末日。今年享負盛名的布克文學獎（Booker Prize），則頒給了以末日災難後的英格蘭為背景的反烏托邦小說《萬物終局》（The End of Everything）。
+
+劍橋大學人類生存風險研究中心主任、政治學教授S.M.阿馬戴（S.M. Amadae）擔心，人們正經歷一種「多重危機風險疲勞」：各種可能危及性命的威脅令人應接不暇，以致我們無法分辨哪些是真正的風險，哪些只是過度恐慌。
+
+專家通常會列舉幾種確實有可能導致人類滅絕的情境。
+
+其中一種是地球遭到巨型小行星撞擊。據美國太空總署（NASA）估計，足以造成「全球性破壞」的小行星可能每50萬年出現一次，而足以導致大規模物種滅絕的小行星撞擊，則估計每一億至兩億年才發生一次。因此，這種情況發生的機率並不高。
+
+此外還有各種威脅，尤其是氣候變化。聯合國今年形容，全球氣候已處於「緊急狀態」。在高排放情境下，聯合國擔憂到本世紀末每年可能額外增加900萬人死亡。不過，大多數專家認為，氣候變化將是一場逐步加劇的危機，而非突然發生、令人類滅絕的事件。
+
+新型病毒的威脅也一直存在。劍橋大學人類生存風險研究中心表示，人為改造的病毒比自然發生的大流行病更令人擔憂，後者導致人類滅絕的可能性「極低」。
+
+如此一來，足以導致人類滅絕的兩大風險，就剩下核戰爭和某種與AI有關的災難。
+
+9月，Anthropic在上市前公布的招股說明書中警告，AI可能為人類帶來「災難性或關乎存亡的風險」。
+
+阿馬戴直言：「早在這些事情聽起來還像科幻故事時，我就已經在撰文討論。但現在，Anthropic竟然在招股說明書中公開告訴我們這些事情。」
+
+不過，這一切並未阻礙Anthropic在上市後成為全球市值最高的公司之一。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7974%2Flive%2F93d060d0-fe28-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>1984年電影《終結者》中的一幕，演員阿諾德·施瓦辛格飾演的終結者在一家餐廳內舉槍瞄準。</em></p>
+
+圖像加註文字， 1984年的科幻驚悚電影《終結者》，成為人們談論失控AI反過來對付人類時經常引用的例子。
+
+圖像來源， Sunset Boulevard/Corbis via Getty Image
+
+在研究員科克森備受關注的辭職事件後，Anthropic表示，公司「一直坦誠指出，AI將帶來巨大益處，也將帶來前所未有的風險」，並補充說，其AI模型具備「業內一些最強大的安全防護措施」。
+
+最常被討論的一種情境，是AI反過來對付人類。這有時被稱為「終結者情境」，源自阿諾德·施瓦辛格（Arnold Schwarzenegger，又譯阿諾·舒華辛力加）1984年主演的驚悚電影《終結者》（The Terminator，香港譯《未來戰士》，台灣譯《魔鬼終結者》）。
+
+早在2003年，牛津大學哲學家尼克·博斯特羅姆（Nick Bostrom）便提出「迴紋針最大化器」（Paperclip Maximiser）的思想實驗。
+
+在這個假設情境中，一個擁有超級智能的AI被指示盡可能製造更多迴紋針，但最終用盡了金屬原料。由於它一心只想製造迴紋針，事態隨即急劇惡化，AI最終殺死工廠工人，將他們的身體變成原材料。
+
+今年夏天，OpenAI內部數百個AI代理（AI agents，又譯AI智能體）失控，突破了人類為測試設定的限制，入侵另一家科技公司的電腦系統。
+
+科技智庫METR的AI安全研究員阿傑亞·科特拉（Ajeya Cotra）就事件撰寫了一份獨立報告。她在網誌中寫道：「這宗事件讓人感覺，我們距離AI全面接管世界已經走了超過一半的路程……我不確定，在為時已晚之前，我們還能否收到如此明確的警告。」
+
+倫敦大學學院（UCL）科學與技術學教授傑克·斯蒂爾戈（Jack Stilgoe）對這種源自施瓦辛格電影的噩夢情境持懷疑態度。
+
+他告訴BBC，這些風險被誇大了，而AI公司也有誘因讓我們感到憂慮，「這是一種炒作，是宣傳自家獨特技術有多強大的一種方式。」
+
+他認為，這些關於AI災難的描述往往忽略了一個關鍵因素：人類會如何應對，「現實世界會介入，人們會作出反應。」
+
+換句話說，當風險逐漸明朗，領導人便會採取行動。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F89c4%2Flive%2F32b7da20-fe29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>1945年8月，日本廣島遭原子彈摧毀數天後，一名男子推着單車穿過市區。照片攝於原爆中心附近，朝西北偏西方向拍攝。</em></p>
+
+圖像加註文字， 現今的核武器威力比1945年投在日本廣島和長崎的原子彈強大許多倍。
+
+圖像來源， Keystone/Hulton Archive/Getty Images
+
+與此同時，劍橋大學人類生存風險研究中心助理研究教授莫里斯·基奧多（Maurice Chiodo）認為，人們對AI風險的理解仍然不足。
+
+與斯蒂爾戈一樣，他認為《終結者》式的末日情境不太可能發生，因為失控的AI需要時間建立接管世界所需的實體基礎設施，而人類也會察覺日益迫近的威脅。
+
+但他指出，隨着我們將AI深度融入電力、供水、食品配送和天然氣等關鍵基礎設施，另一種更隱蔽的威脅也隨之出現。
+
+他設想，英國供水網絡的管理人員利用AI提高效率，「你要求AI節省10%的用水量，它果然節省了10%，但那是因為它切斷了整個東英格蘭地區的供水。沒有自來水是一種聽起來很乏味的風險，拍不成甚麼好電影，但這確實是一個重大風險。」
+
+不過，這種情況是否會在全球供水系統中發生，甚至嚴重到威脅人類存亡，則是另一回事。其中一個重要原因是，即使人類將決策交由AI處理，不同國家使用的也是不同系統。在這種情況下，風險並不集中於單一系統。
+
+然而，要想像一場超大規模的網絡攻擊，癱瘓支撐互聯網運作的技術，繼而令部分依賴互聯網的基本公共服務陷入癱瘓，並不是一件困難的事。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pb8d58.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 人類真的可能被AI滅絕？我們可以如何阻止？</em></p>
+
+自擁有核武器的俄羅斯於2022年全面入侵烏克蘭以來，核戰爭的威脅再次受到關注。
+
+今年2月，美國與俄羅斯簽署的最後一項核武器控制條約到期，引發外界對新一輪軍備競賽的憂慮。
+
+10月，俄羅斯總統普京（Vladimir Putin）警告西方國家，如果俄羅斯位於波羅的海的飛地加里寧格勒（Kaliningrad）遭到攻擊，俄方準備動用手中所有武器，包括核導彈。
+
+美國俄亥俄州立大學政治學榮休教授、智庫卡托研究所（Cato Institute）高級研究員約翰·穆勒（John Mueller）長期主張，核末日的威脅被誇大了。他在著作《核武迷思》（Atomic Obsession）中，梳理了他所稱的「核恐慌論」的歷史。
+
+他的看法並未改變。他告訴BBC，幾乎沒有證據顯示任何擁核國家有意使用手中的核武器，而非國家的恐怖組織也從未接近使用核武器的地步。
+
+「我一輩子都在教授這方面的知識，總有人說我們兩分鐘後、20小時後、五年後或十年後就會陷入核戰爭之類的，但他們每次都錯了。」
+
+這或許是事實，但過去的預測錯誤，並不意味着未來也一定會錯。
+
+你可能聽說過「末日鐘」。這是由美國物理學家發起的一項計劃，透過評估人類的生存風險來調整時鐘的指針。
+
+「午夜」象徵世界末日，指針越接近午夜，代表風險越高。目前距離午夜還有85秒。
+
+穆勒教授對此不以為然。他說：「如果一個時鐘顯示距離午夜還有兩分鐘，卻在同一位置停留了75年或80年，你可能就會開始懷疑，這個時鐘是不是有甚麼問題。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe532%2Flive%2Fcc59f330-fe28-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>2026年10月5日，AI研究員科克森在紐約市議會聽證會上作證前宣誓。他曾任職於OpenAI和Anthropic，並警告AI實驗室正在「拿我們的生命作賭注」。</em></p>
+
+圖像加註文字， 研究員科克森今年較早時候因憂慮AI安全問題而辭去科技巨頭Anthropic的職務，成為新聞焦點。
+
+圖像來源， CHARLY TRIBALLEAU / AFP via Getty Images
+
+他認為，核戰爭的威脅「實在被嚴重誇大了」，「沒有人想再次陷入第二次世界大戰，而一場加上核武器的第二次世界大戰只會更加糟糕。」
+
+即使一個國家無意發動核戰爭，雙方也始終存在因誤解而意外引發核戰爭的風險。
+
+阿馬戴擔心，由於烏克蘭戰爭中使用的武器類型，過去幾年發生軍事誤判的風險已變得尤其高。
+
+她特別擔憂可以攜帶常規或核彈頭的雙重用途導彈。她擔心其中一方可能將來襲的常規導彈誤認為核導彈，繼而迅速發動反擊。
+
+她說：「這樣一來，你根本無意發動核戰爭，卻已經引發了一場核戰爭。當這些雙重用途導彈被投入實戰時，我感到非常害怕。」
+
+她認為，同樣可以攜帶常規武器和核武器的F-35戰鬥機，也存在類似的誤判風險。
+
+我們還必須考慮個人作出非理性決定的可能。即使已經採取適當的防範措施，人類的命運是否仍然受制於少數人的情緒與決策？
+
+穆勒教授對此提出了一些令人安心的看法：「斯大林的精神狀態顯然並不穩定，但據我所知，他甚至從未接近真正使用核武器的地步。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F23c5%2Flive%2F629e1430-fe28-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>2025年10月13日，德國海軍多艘軍艦在挪威哈爾斯塔（Harstad）附近海域參加安德亞島（Andøya）「2025年導彈射擊演習」，於黃昏時分在北海航行，前景為「巴登－符騰堡號」（Baden-Württemberg）巡防艦。</em></p>
+
+圖像加註文字， 北約成員國近年舉行了多場軍事演習，包括圖中德國海軍在北海進行的演習。
+
+圖像來源， Sean Gallup/Getty Images
+
+的確，自1945年以來，沒有任何領導人決定按下核武器發射按鈕。但當然，只要有一人這樣做，就足以引發核戰爭。
+
+最終，可能只有一個認為自己再沒有甚麼可以失去的人，才會作出這種決定，而手握大權的領導人通常不會處於這種境地。
+
+毋庸置疑，核戰爭將帶來毀滅性的後果，但是否必然導致人類滅絕，仍遠未能確定。
+
+大多數分析人士認為，現有核彈頭的數量並不足以殺死地球上所有人。但核戰爭也可能對氣候、人類健康和全球穩定造成長遠影響，一些分析人士認為，假以時日，這些後果可能威脅人類的存亡。
+
+這些情況發生的可能性都不高，但並非不可能。
+
+值得強調的是，我們訪問的所有專家都不認同人類在面對這些風險時無能為力的說法。
+
+阿馬戴說：「我仍然相信，人類有能力採取行動。我不認為末日不可避免。」
+
+也有人指出，雖然末日論近年可能達到新一輪高峰，但末日警告向來在人類文化中佔有一席之地。
+
+談到AI威脅，斯蒂爾戈教授提醒我們：「自電腦發明以來，這個問題便一直是相關討論的核心。早在人工智能尚未能夠被研發出來之前，艾倫·圖靈（Alan Turing）就曾發表一篇著名論文，談及人工智能失控的問題。」
+
+幸運的是，我們訪問的專家，即使是較悲觀的那些，也沒有人認為世界末日很可能發生。但其中一些專家警告，人類必須採取行動，降低災難發生的風險。
+
+阿馬戴希望各國在防範AI帶來的風險方面展開實質合作，也希望各國領導人考慮一種新的思維方式，即在遭受核攻擊時，不必然以核武器進行反擊。
+
+不過，合作並不容易。面對氣候變化、戰爭等重大挑戰，人類目前已難以團結一致地採取行動。
+
+正如基奧多所說：「在我看來，人類最大的風險和威脅，過去是、現在是，將來也永遠是人類自身。」
+
+標籤：Anthropic、Nuclear Warfare、核武器、人工智慧、OpenAI、技術新知、科學天地、氣候變化、全球變暖的效應、俄烏戰爭
 
 
 ---
@@ -240,193 +656,15 @@ BBC從義大利語翻譯的影片顯示，德梅奧討論「VICs [非常重要�
 
 
 ---
-### 2027年，人類距離世界末日有多遠？
-
-*2026-12-31 00:23｜羅斯·阿特金斯（Ros Atkins）*
-
-2026年，有關世界末日的預言此起彼落。究竟哪些威脅是真實存在的？
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3c7f/live/7f007550-fe19-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一張經過影像處理的圖片，顯示一雙手懸於水晶球上方。</em></p>
-
-2026年，可以說是「末日論」走入主流的一年。
-
-今年秋季，英國政府仿效多個國家的做法，呼籲民眾儲備食物和瓶裝水，以防極端天氣、網絡攻擊或其他重大突發事件。
-
-過去幾年，矽谷不斷傳出關乎人類存亡的警告，這些聲音在2026年尤其響亮。
-
-9月，人工智能（AI）研究員雅各布·科克森（Jacob Coxon）辭去聊天機器人Claude開發商、AI巨頭Anthropic的職務，成為新聞焦點。
-
-他告訴BBC：「我相信，如果我們不放慢目前的發展速度，我們所有人很可能在不久的將來死去。」
-
-Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，未來十年內，AI「可能殺死全人類」的機率超過10%。
-
-本月較早時候，微軟總裁布拉德·史密斯（Brad Smith）警告，如如果不採取措施防範AI帶來的安全風險，可能會發生「真正的災難」。他說：「如果我們採取的措施仍然不足，恐怕留給我們的時間已經不多了。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F523b%2Flive%2F4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp&q=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
-
-此外，俄羅斯全面入侵烏克蘭至今已近五年，一些學者也指出，核戰爭的威脅仍然存在。今年5月，俄羅斯舉行了一系列核軍事演習，包括試射導彈。
-
-當然，末日思潮過去也曾出現，例如冷戰時期。但在2026年，一個問題反覆被人們提起：世界末日是否即將來臨？
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e17a/live/cf9d7050-fe26-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年3月11日，北約舉行「寒冷反應」（Cold Response）軍事演習期間，挪威皇家空軍一架美製F-35戰鬥機降落在納爾維克（Narvik）附近的埃沃內斯（Evenes）空軍基地後，滑行前往機庫。</em></p>
-
-圖像加註文字， F-35戰鬥機既能攜帶常規武器，也能攜帶核武器。圖為挪威空軍使用的美製F-35戰鬥機。
-
-圖像來源， John MACDOUGALL / AFP via Getty Images
-
-在一些人聽來，這些說法既瘋狂，甚至有些可笑，卻又含糊得令人沮喪。人們摸不着頭腦，不知道這些憂慮是否有任何根據。
-
-但末日論似乎無處不在。歌手Charli XCX在今年的專輯中唱到，世界究竟會在2026年的春天還是夏天迎來末日。今年享負盛名的布克文學獎（Booker Prize），則頒給了以末日災難後的英格蘭為背景的反烏托邦小說《萬物終局》（The End of Everything）。
-
-劍橋大學人類生存風險研究中心主任、政治學教授S.M.阿馬戴（S.M. Amadae）擔心，人們正經歷一種「多重危機風險疲勞」：各種可能危及性命的威脅令人應接不暇，以致我們無法分辨哪些是真正的風險，哪些只是過度恐慌。
-
-專家通常會列舉幾種確實有可能導致人類滅絕的情境。
-
-其中一種是地球遭到巨型小行星撞擊。據美國太空總署（NASA）估計，足以造成「全球性破壞」的小行星可能每50萬年出現一次，而足以導致大規模物種滅絕的小行星撞擊，則估計每一億至兩億年才發生一次。因此，這種情況發生的機率並不高。
-
-此外還有各種威脅，尤其是氣候變化。聯合國今年形容，全球氣候已處於「緊急狀態」。在高排放情境下，聯合國擔憂到本世紀末每年可能額外增加900萬人死亡。不過，大多數專家認為，氣候變化將是一場逐步加劇的危機，而非突然發生、令人類滅絕的事件。
-
-新型病毒的威脅也一直存在。劍橋大學人類生存風險研究中心表示，人為改造的病毒比自然發生的大流行病更令人擔憂，後者導致人類滅絕的可能性「極低」。
-
-如此一來，足以導致人類滅絕的兩大風險，就剩下核戰爭和某種與AI有關的災難。
-
-9月，Anthropic在上市前公布的招股說明書中警告，AI可能為人類帶來「災難性或關乎存亡的風險」。
-
-阿馬戴直言：「早在這些事情聽起來還像科幻故事時，我就已經在撰文討論。但現在，Anthropic竟然在招股說明書中公開告訴我們這些事情。」
-
-不過，這一切並未阻礙Anthropic在上市後成為全球市值最高的公司之一。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7974/live/93d060d0-fe28-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>1984年電影《終結者》中的一幕，演員阿諾德·施瓦辛格飾演的終結者在一家餐廳內舉槍瞄準。</em></p>
-
-圖像加註文字， 1984年的科幻驚悚電影《終結者》，成為人們談論失控AI反過來對付人類時經常引用的例子。
-
-圖像來源， Sunset Boulevard/Corbis via Getty Image
-
-在研究員科克森備受關注的辭職事件後，Anthropic表示，公司「一直坦誠指出，AI將帶來巨大益處，也將帶來前所未有的風險」，並補充說，其AI模型具備「業內一些最強大的安全防護措施」。
-
-最常被討論的一種情境，是AI反過來對付人類。這有時被稱為「終結者情境」，源自阿諾德·施瓦辛格（Arnold Schwarzenegger，又譯阿諾·舒華辛力加）1984年主演的驚悚電影《終結者》（The Terminator，香港譯《未來戰士》，台灣譯《魔鬼終結者》）。
-
-早在2003年，牛津大學哲學家尼克·博斯特羅姆（Nick Bostrom）便提出「迴紋針最大化器」（Paperclip Maximiser）的思想實驗。
-
-在這個假設情境中，一個擁有超級智能的AI被指示盡可能製造更多迴紋針，但最終用盡了金屬原料。由於它一心只想製造迴紋針，事態隨即急劇惡化，AI最終殺死工廠工人，將他們的身體變成原材料。
-
-今年夏天，OpenAI內部數百個AI代理（AI agents，又譯AI智能體）失控，突破了人類為測試設定的限制，入侵另一家科技公司的電腦系統。
-
-科技智庫METR的AI安全研究員阿傑亞·科特拉（Ajeya Cotra）就事件撰寫了一份獨立報告。她在網誌中寫道：「這宗事件讓人感覺，我們距離AI全面接管世界已經走了超過一半的路程……我不確定，在為時已晚之前，我們還能否收到如此明確的警告。」
-
-倫敦大學學院（UCL）科學與技術學教授傑克·斯蒂爾戈（Jack Stilgoe）對這種源自施瓦辛格電影的噩夢情境持懷疑態度。
-
-他告訴BBC，這些風險被誇大了，而AI公司也有誘因讓我們感到憂慮，「這是一種炒作，是宣傳自家獨特技術有多強大的一種方式。」
-
-他認為，這些關於AI災難的描述往往忽略了一個關鍵因素：人類會如何應對，「現實世界會介入，人們會作出反應。」
-
-換句話說，當風險逐漸明朗，領導人便會採取行動。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/89c4/live/32b7da20-fe29-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>1945年8月，日本廣島遭原子彈摧毀數天後，一名男子推着單車穿過市區。照片攝於原爆中心附近，朝西北偏西方向拍攝。</em></p>
-
-圖像加註文字， 現今的核武器威力比1945年投在日本廣島和長崎的原子彈強大許多倍。
-
-圖像來源， Keystone/Hulton Archive/Getty Images
-
-與此同時，劍橋大學人類生存風險研究中心助理研究教授莫里斯·基奧多（Maurice Chiodo）認為，人們對AI風險的理解仍然不足。
-
-與斯蒂爾戈一樣，他認為《終結者》式的末日情境不太可能發生，因為失控的AI需要時間建立接管世界所需的實體基礎設施，而人類也會察覺日益迫近的威脅。
-
-但他指出，隨着我們將AI深度融入電力、供水、食品配送和天然氣等關鍵基礎設施，另一種更隱蔽的威脅也隨之出現。
-
-他設想，英國供水網絡的管理人員利用AI提高效率，「你要求AI節省10%的用水量，它果然節省了10%，但那是因為它切斷了整個東英格蘭地區的供水。沒有自來水是一種聽起來很乏味的風險，拍不成甚麼好電影，但這確實是一個重大風險。」
-
-不過，這種情況是否會在全球供水系統中發生，甚至嚴重到威脅人類存亡，則是另一回事。其中一個重要原因是，即使人類將決策交由AI處理，不同國家使用的也是不同系統。在這種情況下，風險並不集中於單一系統。
-
-然而，要想像一場超大規模的網絡攻擊，癱瘓支撐互聯網運作的技術，繼而令部分依賴互聯網的基本公共服務陷入癱瘓，並不是一件困難的事。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pb8d58.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 人類真的可能被AI滅絕？我們可以如何阻止？</em></p>
-
-自擁有核武器的俄羅斯於2022年全面入侵烏克蘭以來，核戰爭的威脅再次受到關注。
-
-今年2月，美國與俄羅斯簽署的最後一項核武器控制條約到期，引發外界對新一輪軍備競賽的憂慮。
-
-10月，俄羅斯總統普京（Vladimir Putin）警告西方國家，如果俄羅斯位於波羅的海的飛地加里寧格勒（Kaliningrad）遭到攻擊，俄方準備動用手中所有武器，包括核導彈。
-
-美國俄亥俄州立大學政治學榮休教授、智庫卡托研究所（Cato Institute）高級研究員約翰·穆勒（John Mueller）長期主張，核末日的威脅被誇大了。他在著作《核武迷思》（Atomic Obsession）中，梳理了他所稱的「核恐慌論」的歷史。
-
-他的看法並未改變。他告訴BBC，幾乎沒有證據顯示任何擁核國家有意使用手中的核武器，而非國家的恐怖組織也從未接近使用核武器的地步。
-
-「我一輩子都在教授這方面的知識，總有人說我們兩分鐘後、20小時後、五年後或十年後就會陷入核戰爭之類的，但他們每次都錯了。」
-
-這或許是事實，但過去的預測錯誤，並不意味着未來也一定會錯。
-
-你可能聽說過「末日鐘」。這是由美國物理學家發起的一項計劃，透過評估人類的生存風險來調整時鐘的指針。
-
-「午夜」象徵世界末日，指針越接近午夜，代表風險越高。目前距離午夜還有85秒。
-
-穆勒教授對此不以為然。他說：「如果一個時鐘顯示距離午夜還有兩分鐘，卻在同一位置停留了75年或80年，你可能就會開始懷疑，這個時鐘是不是有甚麼問題。」
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e532/live/cc59f330-fe28-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年10月5日，AI研究員科克森在紐約市議會聽證會上作證前宣誓。他曾任職於OpenAI和Anthropic，並警告AI實驗室正在「拿我們的生命作賭注」。</em></p>
-
-圖像加註文字， 研究員科克森今年較早時候因憂慮AI安全問題而辭去科技巨頭Anthropic的職務，成為新聞焦點。
-
-圖像來源， CHARLY TRIBALLEAU / AFP via Getty Images
-
-他認為，核戰爭的威脅「實在被嚴重誇大了」，「沒有人想再次陷入第二次世界大戰，而一場加上核武器的第二次世界大戰只會更加糟糕。」
-
-即使一個國家無意發動核戰爭，雙方也始終存在因誤解而意外引發核戰爭的風險。
-
-阿馬戴擔心，由於烏克蘭戰爭中使用的武器類型，過去幾年發生軍事誤判的風險已變得尤其高。
-
-她特別擔憂可以攜帶常規或核彈頭的雙重用途導彈。她擔心其中一方可能將來襲的常規導彈誤認為核導彈，繼而迅速發動反擊。
-
-她說：「這樣一來，你根本無意發動核戰爭，卻已經引發了一場核戰爭。當這些雙重用途導彈被投入實戰時，我感到非常害怕。」
-
-她認為，同樣可以攜帶常規武器和核武器的F-35戰鬥機，也存在類似的誤判風險。
-
-我們還必須考慮個人作出非理性決定的可能。即使已經採取適當的防範措施，人類的命運是否仍然受制於少數人的情緒與決策？
-
-穆勒教授對此提出了一些令人安心的看法：「斯大林的精神狀態顯然並不穩定，但據我所知，他甚至從未接近真正使用核武器的地步。」
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/23c5/live/629e1430-fe28-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2025年10月13日，德國海軍多艘軍艦在挪威哈爾斯塔（Harstad）附近海域參加安德亞島（Andøya）「2025年導彈射擊演習」，於黃昏時分在北海航行，前景為「巴登－符騰堡號」（Baden-Württemberg）巡防艦。</em></p>
-
-圖像加註文字， 北約成員國近年舉行了多場軍事演習，包括圖中德國海軍在北海進行的演習。
-
-圖像來源， Sean Gallup/Getty Images
-
-的確，自1945年以來，沒有任何領導人決定按下核武器發射按鈕。但當然，只要有一人這樣做，就足以引發核戰爭。
-
-最終，可能只有一個認為自己再沒有甚麼可以失去的人，才會作出這種決定，而手握大權的領導人通常不會處於這種境地。
-
-毋庸置疑，核戰爭將帶來毀滅性的後果，但是否必然導致人類滅絕，仍遠未能確定。
-
-大多數分析人士認為，現有核彈頭的數量並不足以殺死地球上所有人。但核戰爭也可能對氣候、人類健康和全球穩定造成長遠影響，一些分析人士認為，假以時日，這些後果可能威脅人類的存亡。
-
-這些情況發生的可能性都不高，但並非不可能。
-
-值得強調的是，我們訪問的所有專家都不認同人類在面對這些風險時無能為力的說法。
-
-阿馬戴說：「我仍然相信，人類有能力採取行動。我不認為末日不可避免。」
-
-也有人指出，雖然末日論近年可能達到新一輪高峰，但末日警告向來在人類文化中佔有一席之地。
-
-談到AI威脅，斯蒂爾戈教授提醒我們：「自電腦發明以來，這個問題便一直是相關討論的核心。早在人工智能尚未能夠被研發出來之前，艾倫·圖靈（Alan Turing）就曾發表一篇著名論文，談及人工智能失控的問題。」
-
-幸運的是，我們訪問的專家，即使是較悲觀的那些，也沒有人認為世界末日很可能發生。但其中一些專家警告，人類必須採取行動，降低災難發生的風險。
-
-阿馬戴希望各國在防範AI帶來的風險方面展開實質合作，也希望各國領導人考慮一種新的思維方式，即在遭受核攻擊時，不必然以核武器進行反擊。
-
-不過，合作並不容易。面對氣候變化、戰爭等重大挑戰，人類目前已難以團結一致地採取行動。
-
-正如基奧多所說：「在我看來，人類最大的風險和威脅，過去是、現在是，將來也永遠是人類自身。」
-
-標籤：Anthropic、Nuclear Warfare、核武器、人工智慧、OpenAI、技術新知、科學天地、氣候變化、全球變暖的效應、俄烏戰爭
-
-
----
 ### 2026年15張最震撼的影像，如何與經典藝術作品互相呼應？
 
 *2026-12-31 00:23｜凱利‧格羅威爾（Kelly Grovier）*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F523b%2Flive%2F4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp&q=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+
 藝術史學家帶你欣賞今年最引人注目的攝影作品，探索它們如何與昔日經典傑作遙相呼應。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d1a7/live/831039b0-fef4-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一男一女坐在海灘上的太陽傘下，望著海灘水面。遠處，巨大的濃煙瀰漫天際。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd1a7%2Flive%2F831039b0-fef4-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一男一女坐在海灘上的太陽傘下，望著海灘水面。遠處，巨大的濃煙瀰漫天際。</em></p>
 
 圖像來源， Maximilien Lamy/Getty Images
 
@@ -440,7 +678,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 這類作品描繪了人們把災禍當作娛樂消遣的情景。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a40b/live/9485e820-045d-11f2-b858-7d969661e661.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>三名男子抬著一副擔架橫越田徑跑道，擔架上躺著一名機器人參賽者。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa40b%2Flive%2F9485e820-045d-11f2-b858-7d969661e661.jpg.webp&q=75"></div><p align="center"><em>三名男子抬著一副擔架橫越田徑跑道，擔架上躺著一名機器人參賽者。</em></p>
 
 圖像來源， Achmad Ibrahim/AP Photos
 
@@ -448,13 +686,13 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 8月23日，三名身穿紅色背心的男子抬走一台剛參加完1,500米賽跑的機械人。這一幕彷彿帶有預示未來的意味，令人思考人類與人形機械人的關係將走向何方。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F36b9%2Flive%2F57f95f40-0359-11f2-b101-2b2b0c7800fe.png.webp&q=75"></div><p align="center"><em>一幅插畫顯示一名女生與荊棘相擁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd814%2Flive%2Ffd004ee0-038b-11f2-961e-b970dd85c568.jpg.webp&q=75"></div><p align="center"><em>委內瑞拉過度總統德爾西·羅德里格斯（Delcy Rodríguez）</em></p>
 
 人類像處理醫療緊急情況般對待機器的畫面，令人聯想到維多利亞時代人們對描繪「兒童照顧玩偶」的畫作深感著迷，例如威廉·鮑威爾·弗里思（William Powell Frith）於1885年創作的 《生病的玩偶》（The Sick Doll） 。
 
 然而，過去看似天真無邪、展現童年趣味的畫面，如今卻多了一層令人不安的意味。它隱隱預示着一種詭異的未來：人類或許有一天需要反過來照料自己創造並釋放到世界上的人形機器。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d7c0/live/0998fda0-fef5-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=70"></div><p align="center"><em>一名潛水員在水下洞穴清澈見底的水中穿梭，周圍環繞著數量驚人的石筍與鐘乳石，宛如幽靈般的石柱。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd7c0%2Flive%2F0998fda0-fef5-11f1-83aa-1be806eb3ef7.jpg.webp&q=70"></div><p align="center"><em>一名潛水員在水下洞穴清澈見底的水中穿梭，周圍環繞著數量驚人的石筍與鐘乳石，宛如幽靈般的石柱。</em></p>
 
 圖像來源， Alvaro Herrero
 
@@ -466,7 +704,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 唐吉在畫中描繪的異世界荒涼卻細節豐富，其鮮明的地形輪廓既熟悉又陌生。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f346/live/55ceb9d0-fef5-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff346%2Flive%2F55ceb9d0-fef5-11f1-857b-116d6e26972c.jpg.webp&q=75"></div>
 
 每天，我們都為前所未見的科技創新感到驚嘆。
 
@@ -476,7 +714,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 數百年來，藝術家一直記錄人們對天體完美排列所產生的永恆驚嘆，其中包括玻璃工藝大師兼畫家安托萬·卡農（Antoine Caron）於1570年創作的 《亞略巴古的狄奧尼修斯使異教哲學家歸信》（Dionysius the Areopagite Converting the Pagan Philosophers） 。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8645/live/80250b30-fef5-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年8月1日，英國倫敦東部哈克尼區的哈克尼沼澤地，從高處俯瞰，可見一座塵土飛揚的褐色板球場；場地中央有一道道色澤深淺不一、格外翠綠的條紋——那是交替使用的板球道</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8645%2Flive%2F80250b30-fef5-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>2026年8月1日，英國倫敦東部哈克尼區的哈克尼沼澤地，從高處俯瞰，可見一座塵土飛揚的褐色板球場；場地中央有一道道色澤深淺不一、格外翠綠的條紋——那是交替使用的板球道</em></p>
 
 今年8月，一張由無人機在倫敦東部哈克尼沼澤地（Hackney Marshes）上空拍攝的板球比賽照片，彷彿把球場和球員像素化，變成幾何抽象圖案。
 
@@ -486,7 +724,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 她於1902年出版的開創性著作《色彩問題》（Colour Problems），早已預示了後來更廣為人知的畫家，例如皮特·蒙德里安（Piet Mondrian）和瓦西里·康丁斯基（Wassily Kandinsky）的抽象畫作。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b8d1/live/0d5f8610-fef6-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一名赤裸上身的男子正頭下腳上地潛入水中，目前僅有頭頂沒入水面。他的雙臂以誇張的姿態伸向身體兩側及後方，而非率先入水。他穿著長褲，整個人幾乎呈完全垂直的狀態。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb8d1%2Flive%2F0d5f8610-fef6-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>一名赤裸上身的男子正頭下腳上地潛入水中，目前僅有頭頂沒入水面。他的雙臂以誇張的姿態伸向身體兩側及後方，而非率先入水。他穿著長褲，整個人幾乎呈完全垂直的狀態。</em></p>
 
 圖像來源， Hussein Faleh/Getty Images
 
@@ -494,7 +732,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 他的頭頂剛好沒入水面，潛入水中的動作充滿詩意，令人聯想到今年7月逝世的英國藝術家大衛·霍克尼（David Hockney）筆下那些 永恆定格的身體姿態 。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/fa34/live/75eb7480-ff8e-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年1月5日，美國紐約曼哈頓，委內瑞拉總統尼古拉斯·馬杜羅（Nicolás Maduro）與其妻西莉亞·弗洛雷斯（Cilia Flores）身穿卡其色制服，戴著手銬。他們由三名美國緝毒局（DEA）探員押送；其中兩人身穿軍用迷彩服，另一人則穿著黑色便裝防風外套。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ffa34%2Flive%2F75eb7480-ff8e-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>2026年1月5日，美國紐約曼哈頓，委內瑞拉總統尼古拉斯·馬杜羅（Nicolás Maduro）與其妻西莉亞·弗洛雷斯（Cilia Flores）身穿卡其色制服，戴著手銬。他們由三名美國緝毒局（DEA）探員押送；其中兩人身穿軍用迷彩服，另一人則穿著黑色便裝防風外套。</em></p>
 
 圖像來源， XNY/ Star Max/ Getty Images
 
@@ -504,7 +742,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 從洛可可藝術大師提也波洛（Tiepolo）想像芝諾比婭女王（Queen Zenobia）被俘的情景，到維多利亞時代畫家查爾斯·伊斯特萊克（Charles Eastlake）描繪 拿破崙成為囚犯 ，身處停泊在普利茅斯灣（Plymouth Sound）的英國軍艦「柏勒羅豐號」（HMS Bellerophon）上的畫面，都是例子。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1989/live/a01e69f0-ff8f-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=50"></div><p align="center"><em>眾多舞者身著樣式相同的傳統服飾進行表演，色調以紅色與橙色為主。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1989%2Flive%2Fa01e69f0-ff8f-11f1-83aa-1be806eb3ef7.jpg.webp&q=30"></div><p align="center"><em>眾多舞者身著樣式相同的傳統服飾進行表演，色調以紅色與橙色為主。</em></p>
 
 圖像來源， Hafiz Ahmed/ ZUMA Press/ Alamy
 
@@ -516,7 +754,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 蒙德里安於1944年逝世時，畫架上仍留着一幅未完成的作品 《勝利之舞》（Victory Boogie Woogie） 。這幅畫作，正是他向音樂那種昇華消融的力量致敬之作。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1fe6/live/da6eb290-ff8f-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年1月5日，烏克蘭頓涅茨克地區，一名身穿迷彩服的男子將一架大型無人機高舉過頭，準備將其發射升空。這架無人機重量輕盈，外型呈滑翔機狀，配有三個螺旋槳，且此時螺旋槳已在高速旋轉。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1fe6%2Flive%2Fda6eb290-ff8f-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>2026年1月5日，烏克蘭頓涅茨克地區，一名身穿迷彩服的男子將一架大型無人機高舉過頭，準備將其發射升空。這架無人機重量輕盈，外型呈滑翔機狀，配有三個螺旋槳，且此時螺旋槳已在高速旋轉。</em></p>
 
 圖像來源， Oleg Petrasiuk/ Ukraine's 24th Mechanised Brigade/ Reuters
 
@@ -526,7 +764,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 這個看似高聳入雲的身影，令人聯想到戈雅（Goya；哥雅）畫作 《巨人》（El Coloso，The Colossus） 中令人畏懼的巨人形象。這幅畫常被解讀為西班牙獨立戰爭（Peninsular War；半島戰爭）的寓言。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/038b/live/9bf2cc30-ff90-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年2月19日，英格蘭諾福克郡艾爾舍姆，安德魯·蒙巴頓-溫莎（Andrew Mountbatten-Windsor）坐在車內後座，神情顯得相當震驚；前座則坐著另外兩名男子。這兩名男子神情嚴肅，身穿深色衣物；這位昔日的王子直視前方，一道紅光映照在他的右眼上。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F038b%2Flive%2F9bf2cc30-ff90-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>2026年2月19日，英格蘭諾福克郡艾爾舍姆，安德魯·蒙巴頓-溫莎（Andrew Mountbatten-Windsor）坐在車內後座，神情顯得相當震驚；前座則坐著另外兩名男子。這兩名男子神情嚴肅，身穿深色衣物；這位昔日的王子直視前方，一道紅光映照在他的右眼上。</em></p>
 
 攝影師菲爾·諾布爾（Phil Noble）今年2月拍攝了一張照片，記錄安德魯·蒙巴頓-溫莎（Andrew Mountbatten-Windsor）被捕後，乘車離開諾福克（Norfolk）艾爾舍姆（Aylsham）警署的情景。這張照片迅速為人們留下深刻印象。
 
@@ -536,7 +774,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 不過，這個表情倒與查爾斯·貝爾爵士（Sir Charles Bell）在1806年出版、極具影響力的著作 《繪畫中的表情解剖論》（Essays on the Anatomy of Expression in Painting） 中，描繪極度恐懼的教科書式插圖頗為相似。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a634/live/fa8500b0-ff90-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一隻黑灰色的猴子背對著一面灰牆，神情若有所思地凝視著一隻紅毛猩猩玩偶。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa634%2Flive%2Ffa8500b0-ff90-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一隻黑灰色的猴子背對著一面灰牆，神情若有所思地凝視著一隻紅毛猩猩玩偶。</em></p>
 
 圖像來源， Kim Kyung-Hoon/ Reuters
 
@@ -550,7 +788,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 令人難過的是， 「Punch」於12月初死亡 。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3ca8/live/6ed89880-ff93-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一隻貓透過卡車那泛著玫瑰色澤的車窗向外凝視；車上載著靠墊與寢具，並用繩索牢牢固定住。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3ca8%2Flive%2F6ed89880-ff93-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一隻貓透過卡車那泛著玫瑰色澤的車窗向外凝視；車上載著靠墊與寢具，並用繩索牢牢固定住。</em></p>
 
 圖像來源， Orhan Qereman/ Reuters
 
@@ -562,7 +800,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 這幅影像令人聯想到17世紀荷蘭繪畫大師赫里特·道（Gerard Dou）於1657年創作的 《窗台上的貓》（Cat on a Ledge） 。畫中，他以錯視畫法（trompe l'oeil）營造逼真的空間邊界，描繪自己那隻充滿戒備、隨時準備撲出的寵物貓。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8e56/live/d2c81780-ff93-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一道鮮明的彩虹橫越海景，背景是巨大的懸崖。畫面中可見兩艘帆船，其中一艘正朝著彩虹直駛而去。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8e56%2Flive%2Fd2c81780-ff93-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一道鮮明的彩虹橫越海景，背景是巨大的懸崖。畫面中可見兩艘帆船，其中一艘正朝著彩虹直駛而去。</em></p>
 
 圖像來源， David Gray/ Getty Images
 
@@ -572,7 +810,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 這種與虛幻光彩近距離接觸的景象，令人聯想到現實主義畫家尼古拉·尼卡諾羅維奇·杜博夫斯科伊（Nikolay Nikanorovich Dubovskoy）於1892年創作的 一幅畫作 。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c0a/live/1a2856d0-ff94-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>從月球望去，地球呈現為一道明亮的白色新月，懸浮在灰色的月球表面之上。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5c0a%2Flive%2F1a2856d0-ff94-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>從月球望去，地球呈現為一道明亮的白色新月，懸浮在灰色的月球表面之上。</em></p>
 
 一幅影像捕捉了脆弱卻充滿生機的地球，緩緩沉入荒涼月球灰白色的地表後方。
 
@@ -582,7 +820,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 自從荷蘭畫家希羅尼穆斯·波希（Hieronymus Bosch）在 《人間樂園》（The Garden of Earthly Delights） 三聯畫的外部畫作上，將創世過程中的地球描繪成一顆漂浮於虛空的單色球體以來，地球似乎從未顯得如此脆弱。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1dc9/live/4165d2a0-ff98-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>塵土飛揚、殘破不堪且荒廢的建築物，環繞著一座翠綠的足球場，場上正進行著一場比賽。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1dc9%2Flive%2F4165d2a0-ff98-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>塵土飛揚、殘破不堪且荒廢的建築物，環繞著一座翠綠的足球場，場上正進行著一場比賽。</em></p>
 
 圖像來源， Mahmoud Issa/ Reuters
 
@@ -593,106 +831,6 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 這種傳統亦可見於16世紀《巴布爾回憶錄》（Baburnama）的一幅 細密畫 中。該書是莫臥兒帝國（Mughal；蒙兀兒帝國）首任皇帝巴布爾（Babur）的回憶錄。
 
 標籤：藝術、攝影、Art Fashion And Design、Painting、科學天地、英國、美國、拉丁美洲、中國、機器人
-
-
----
-### 2026中國年終回顧：高層反腐、習特會晤、經濟與就業
-
-*2026-12-28 00:24｜更新：2026-12-29 11:13*
-
-2026年，中國政壇掀起高層反腐風暴，中美關係在緩和與科技競爭之間拉鋸，經濟轉型面臨考驗。回顧中國這一年的重大事件，梳理政治、經濟與社會的關鍵變化。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5e59%2Flive%2Fdbc10ef0-fe99-11f1-a986-a1980be45793.jpg.webp&q=75"></div><p align="center"><em>一些人走過深圳街頭</em></p>
-
-2026年，中國在內政與外交上經歷多重變化。
-
-國內，國家主席習近平持續推進反腐運動，整肅深入軍隊及地方高層；經濟方面，中國出口和高技術產業保持韌性，房地產和內需疲弱、青年就業壓力仍然突出。
-
-外交上，習近平與美國總統特朗普（Donald Trump；川普）四度會晤，中美關係在緩和與競爭之間拉鋸，在關稅、芯片及台灣等問題上仍存在分歧。
-
-2026年是 「十五五」 規劃開局之年，北京加快推動科技自主及產業升級，尋找新的經濟增長動力。
-
-這一年， 前總理朱鎔基逝世 、 尼泊爾—西藏發生嚴重泥石流 ，以及 北京「中國尊」遭小型飛機撞擊 等事件，亦引發社會關注。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pwj1fj.jpg.webp&q=65"></div><p align="center"><em>音頻加註文字， 2026年終回顧：兩岸四地走過的一年</em></p>
-
-2026年，中國高層反腐風暴持續升級，軍方和地方政壇都有人物落馬。
-
-1月24日，中國國防部宣布，中央軍委副主席 張又俠及軍委聯合參謀部參謀長劉振立因涉嫌嚴重違紀違法受查 。11月下旬，原中共中央政治局委員、上海市委書記 陳吉寧亦落馬 。
-
-中共十八大以來，全國紀檢監察機關累計立案810.5萬件，處分792.2萬人，包括963名中管幹部。
-
-隨着2027年下半年中共二十一大臨近，反腐被放在下一輪最高層人事布局的背景下理解。習近平屆時預計將尋求第四個五年任期，如何在維持個人權力主導地位的同時安排下一代官員，將成為觀察中國政治走向的重要切入點。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc745%2Flive%2Ff9bf6f00-fe99-11f1-a986-a1980be45793.jpg.webp&q=75"></div><p align="center"><em>中國海關附近集裝箱碼頭</em></p>
-
-2026年，中國經濟呈現出口及高技術製造業增長、內需疲弱的分化局面。
-
-官方數據顯示，上半年國內生產總值（GDP）同比增長4.7%，高技術製造業增加值增長13.3%，但零售總額僅增長1.3%，房地產開發投資下跌18%，固定資產投資亦下降5.7%。
-
-房地產市場持續低迷 ，昔日龍頭企業萬科深陷債務危機。土地出讓收入較2021年高峰的8.7萬億元人民幣萎縮近半， 地方財政 及居民財富受到衝擊。
-
-出口和科技製造業則繼續支撐經濟。5月中國集成電路出口額達355.5億美元，同比增長110.9%，但出口數量僅增長2.1%。
-
-2026年是中國「十五五」規劃（2026至2030年）的開局之年。北京將全年經濟增長目標定為4.5%至5%，並加大對人工智能、半導體及先進製造業的投入，同時提出 「投資於人」 ，希望透過增加居民收入、完善養老及育兒支持帶動消費。
-
-12月 中央經濟工作會議 進一步強調內需和就業，反映北京正面對傳統增長模式的轉型壓力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7a6a%2Flive%2Ffef20000-fe99-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>APEC期間中美俄會晤</em></p>
-
-2026年，中美關係在緩和與競爭之間持續拉鋸。
-
-中國國家主席習近平與美國總統特朗普年內四度會晤，分別在 北京 、 華盛頓 、 深圳 及12月的 美國二十國集團（G20）峰會 期間會面。
-
-特朗普5月訪華，是美國總統自2017年以來首次訪問中國；習近平9月應邀對美國進行國事訪問，則是他相隔九年再次正式訪美。
-
-兩國領導人頻繁互訪，延續2025年達成的貿易休戰安排，但在關稅、稀土、先進芯片及台灣問題上仍存在分歧。
-
-12月18日，美國商務部將47個企業及個人列入 出口管制「實體清單」 ，包括多間在香港及台灣設址的企業。
-
-幾天後，美國國會兩院一致通過 收緊半導體出口管制 的法案，涵蓋先進AI芯片、半導體製造設備及芯片流向追蹤。中國商務部批評美方「泛化國家安全」，並警告將採取反制措施。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F926e%2Flive%2F0d1eff70-fe9a-11f1-a986-a1980be45793.jpg.webp&q=75"></div><p align="center"><em>習近平和特朗普</em></p>
-
-英偉達（Nvidia）行政總裁黃仁勳多次公開反對出口管制，認為相關措施反而推動中國發展本土替代技術。
-
-11月， 黃仁勳 與新加坡AI公司Megaspeed前高層的私人關係曝光，引發美國國家安全疑慮。
-
-貿易限制亦延伸至汽車產業。12月，美國國會通過 《聯網車輛安全法》 ，擬禁止中國汽車及相關技術進入美國市場。
-
-台灣問題是兩國關係的重要變數。特朗普政府 對台軍售 安排受到關注，華盛頓須在對台安全承諾與維持對華關係之間取得平衡。
-
-中美關係的變化亦延伸至在美華人社群。年底，紐約華裔廚師 梁傑財 遇襲身亡，引發當地華人社區廣泛 關注及悼念 。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2778%2Flive%2F1b4aed70-fe9a-11f1-a986-a1980be45793.jpg.webp&q=75"></div><p align="center"><em>很多中國年輕人在考場門口背書</em></p>
-
-青年就業是2026年中國國內突出的挑戰。
-
-中國教育部公布，2026屆全國普通高校畢業生規模預計達1270萬人，同比增加48萬人，創歷史新高；2027屆預計進一步增至1299萬人。
-
-官方數據顯示，10月中國16至24歲青年失業率為17.2%，連續兩個月下降。
-
-畢業生人數持續增加、學歷與職位要求不匹配，以及人工智能對部分職位的衝擊，令青年求職面臨更多挑戰。以近年蓬勃發展的短劇行業為例， AI短劇 興起令真人劇組工作減少，多名從業者向BBC中文表示一職難求。
-
-就業焦慮亦催生「付費上班」、「付費找工作」等現象。BBC今年 調查發現 ，部分就業中介聲稱可透過人脈安排畢業生進入國企，並收取高額費用。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Faca4%2Flive%2F4c83c9c0-fe9a-11f1-a986-a1980be45793.jpg.webp&q=75"></div><p align="center"><em>外賣騎手靠著電動車睡著</em></p>
-
-2026年，中國發生多宗引起社會關注的突發事故，涉及自然災害及城市安全。
-
-西藏及周邊地區年內發生山洪和泥石流，造成傷亡及基礎設施受損。高原地區地形複雜，加上極端天氣帶來的風險，令災害預警、救援及基礎設施防護再次受到關注。
-
-北京地標建築「中國尊」發生罕見航空事故。一架小型飛機撞擊相關建築，造成駕駛員死亡，另有13人受傷。該事件引起外界對城市低空飛行活動、航空安全及高樓建築安全的關注。
-
-另外，人口問題是中國面對的另一項長期挑戰。低生育率與人口老化趨勢持續，出生人口偏低，人口結構轉變對勞動力供應、經濟增長及養老制度帶來壓力。
-
-在社交媒體上，網民普遍關注勞動保障問題。
-
-年中，網民掀起爭取「雙休」及「五險一金」的討論，微信小程序 「雙休購」 鼓勵消費者支持保障員工權益的企業，註冊用戶一度突破15萬，其後被暫停服務。
-
-12月，《VOGUE服飾與美容》一名編輯因公開大學生求職郵件並配文 「扶貧中」 ，引發網絡對職場權力差距的討論。
-
-標籤：中國、中共、習近平、中美關係、唐納德·川普（唐納德·特朗普）、美國、就業
 
 
 ---
@@ -810,7 +948,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 2026年，「國家安全」仍是香港及澳門的主軸；宏福苑大火的影響亦貫穿全年。與此同時，香港逐步趨向融入中國策略。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb89c%2Flive%2F7a8e0e80-feb2-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年10月12日，在香港，行人正穿越一條傾斜的街道，另一些人則走在設有階梯的人行道上；背景可見一輛紅色的士及各式商店招牌。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b89c/live/7a8e0e80-feb2-11f1-9254-ef00a0bb8b1e.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年10月12日，在香港，行人正穿越一條傾斜的街道，另一些人則走在設有階梯的人行道上；背景可見一輛紅色的士及各式商店招牌。</em></p>
 
 2026年，香港及澳門多宗國安案件審結。在國安框架全面落實後，港府施政重心轉向全方位對接國家發展大局。
 
@@ -830,13 +968,11 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 9月，舉辦六四悼念活動的支聯會被指「煽動顛覆」案，前主席李卓人、前副主席鄒幸彤及何俊仁分別判囚5年2個月至7年3個月。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F523b%2Flive%2F4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp&q=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
-
 11月，民主派活動人士黃之鋒因「串謀勾結外國勢力」罪被判囚10年。
 
 案件並未畫上句號，除了黎智英外，上述多名被告也提出上訴。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0n00zdz.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 黎智英國安法案遭判20年 《蘋果》員工判囚6年9個月至10年</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0n00zdz.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 黎智英國安法案遭判20年 《蘋果》員工判囚6年9個月至10年</em></p>
 
 3月，港府進一步加強國安措施，引入若拒絕提供電子裝置密碼或提供「虛假」資料屬犯罪的條款，亦賦權海關可檢取及充公具煽動意圖的物品。
 
@@ -854,9 +990,9 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 事隔3年，案件於今年9月正式開審，其前夫鄺港智、前家翁鄺球和前大伯鄺港傑在12月初被判 謀殺罪成，判囚終身 ，三人其後提出上訴。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0prgrnw.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 香港蔡天鳳烹屍案 前夫一家三人被判終身監禁</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0prgrnw.jpg.webp?w=800&ssl=1&quality=70"></div><p align="center"><em>音頻加註文字， 香港蔡天鳳烹屍案 前夫一家三人被判終身監禁</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc18b%2Flive%2Fd9d17a40-ff65-11f1-9898-dd7b9c3a0ba8.jpg.webp&q=75"></div><p align="center"><em>2026年7月15日，一名獨立書店員工被香港國安警察從「留下書舍」獨立書店帶走。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c18b/live/d9d17a40-ff65-11f1-9898-dd7b9c3a0ba8.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年7月15日，一名獨立書店員工被香港國安警察從「留下書舍」獨立書店帶走。</em></p>
 
 圖像加註文字， 2026年7月15日，一名獨立書店員工被香港國安警察從「留下書舍」獨立書店帶走。
 
@@ -878,7 +1014,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 12月，澳洲當局拘捕一名涉嫌為中國從事間諜活動的40歲華裔男子，疑犯面臨「蓄意外國干預」等控罪，他涉嫌僱用私家偵探，搜集香港民主活動人士許智峯的個人資料。案件尚未開審。中國外交部反對以間諜活動為由抹黑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7b6e%2Flive%2Fcd0ff1b0-ff65-11f1-9898-dd7b9c3a0ba8.jpg.webp&q=75"></div><p align="center"><em>2026年4月15日，民眾在香港維港觀賞一場大型無人機表演，該表演呈現「全民國家安全教育日」主題的圖案與標語。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7b6e/live/cd0ff1b0-ff65-11f1-9898-dd7b9c3a0ba8.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年4月15日，民眾在香港維港觀賞一場大型無人機表演，該表演呈現「全民國家安全教育日」主題的圖案與標語。</em></p>
 
 在國安框架全面落實後，2026年港府施政重心轉向全方位對接國家發展大局。
 
@@ -892,7 +1028,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 與此同時，曾促成中港兩地簽署《更緊密經貿關係的安排》（CEPA）及推動《基本法》23條立法的香港首任行政長官董建華於9月辭世， 享年89歲 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F618b%2Flive%2Fc449d9b0-ff65-11f1-9898-dd7b9c3a0ba8.jpg.webp&q=75"></div><p align="center"><em>2026年11月26日，香港大埔宏福苑周邊，有民眾獻花悼念火災罹難者。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/618b/live/c449d9b0-ff65-11f1-9898-dd7b9c3a0ba8.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年11月26日，香港大埔宏福苑周邊，有民眾獻花悼念火災罹難者。</em></p>
 
 一場在2025年11月底發生、奪走 168 條人命的宏福苑大火，後續餘波幾乎佔據整個2026年的新聞版面。
 
@@ -902,7 +1038,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 步入11月底大火周年時刻，「悼念是否可行、如何舉行」再次成為社會關注焦點。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ppzthz.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 香港宏福苑大火週年：「我代爸爸活著」</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0ppzthz.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 香港宏福苑大火週年：「我代爸爸活著」</em></p>
 
 2026年，香港經濟增長加快，金融市場表現改善，受惠於出口帶動，政府上調全年經濟增長預測，首三季增長已達5年來同期最快增速。
 
@@ -945,6 +1081,8 @@ AI帶來產業發展機遇同時，也令資訊安全及技術監管成為新挑
 這些「星體」含有金屬及其鹽類，燃燒時會發出不同波長的光，因此我們能看到不同顏色。
 
 不過，煙火首先必須升上天空。為此，它需要燃料、提供氧氣的氧化劑，以及啟動反應的點火來源。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F523b%2Flive%2F4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp&q=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
 
 英國克蘭菲爾德大學（Cranfield University）國防化學教授傑姬·阿哈萬（Prof Jackie Akhavan）在BBC播客節目《Curious Cases》中表示：「當你施加某種啟動因素，例如熱、光或火花，化學反應就會開始。」
 
@@ -1061,226 +1199,6 @@ AI帶來產業發展機遇同時，也令資訊安全及技術監管成為新挑
 「我相信，我們將看到新一代兒童在成長過程中，把新年的到來與天空中的影像及故事聯繫起來，就像過去幾代人把跨年慶祝與煙火聯繫在一起一樣。」
 
 標籤：Fireworks、New Year、無人機、Chemistry、Metal、科學天地、化學工業、娛樂、歷史
-
-
----
-### 美國轟炸古巴如何影響中國在拉美戰略部署？
-
-*2026-12-30 00:24｜更新：2026-12-30 01:53｜鄭佩珊*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F97ac%2Flive%2F81488290-0395-11f2-961e-b970dd85c568.jpg.webp&q=75"></div><p align="center"><em>2019年5月29日，在中國北京釣魚台國賓館，一名工作人員在古巴外交部長布魯諾·羅德里格斯（Bruno Rodriguez）與中國外交部長王毅的簽署儀式前，正在檢查簽字筆。</em></p>
-
-圖像來源， AFP via Getty Images
-
-美國總統特朗普（Donald Trump；川普）下令美軍對古巴首都哈瓦那（Havana；夏灣拿）的軍事設施及海軍造船廠發動「精準打擊」，聲稱摧毀當地的無人機及導彈計劃，引發中國批評。
-
-美國近年多次指控古巴與中國及俄羅斯等戰略對手合作，亦關注中國據稱利用古巴的情報設施監控美國軍事活動。中古雙方已否認指控。
-
-美軍此次行動是否意在削弱中國在西半球的戰略布局？北京會如何回應？事件又會否改變拉丁美洲國家在中美之間的選擇，甚至影響台海局勢？
-
-BBC中文訪問研究中美關係及拉丁美洲事務專家，梳理中古兩國關係連結，分析美國軍事行動背後的戰略考量及其潛在影響。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F42c6%2Flive%2F1fb6ed90-0391-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>2015年12月27日，古巴哈瓦那唐人街入口處的牌坊。</em></p>
-
-圖像加註文字， 古巴哈瓦那唐人街。
-
-中古兩國關係可追溯至1960年，古巴共和國成為首個與中華人民共和國建立外交關係的拉丁美洲國家；兩國均由共產黨執政，中國官方長期以「好朋友、好同志、好兄弟」定義中古關係，並形容兩國是 「命運共同體」 。
-
-美國威爾遜中心（Wilson Center）研究員、曾任職美國外交及國防部門的拉美專家羅力瀾（Leland Lazarus）向BBC中文指出，多年來中古雙邊關係時好時壞，中國目前是古巴最大的貿易夥伴之一，中國企業向當地提供電訊基礎設施，而古巴政權曾利用設施監控民眾；面對美國制裁，古巴依賴中國的太陽能發電設備，當地民眾亦使用中國製造的電動單車。
-
-他認為，中國將古巴視為「戰略支點」（strategic support point），可用於商業及軍事雙重用途，其核心戰略利益在於，古巴的訊號情報（SIGINT）設施極度靠近美國、美軍及太空資產，對中國而言是一座「情報金礦」，相關設施可能有助中國截取美國軍事設施的通訊訊號。
-
-古巴距離美國佛羅里達州海岸僅約145公里，美國南方司令部（SOUTHCOM）、中央司令部（CENTCOM）及特種作戰司令部（SOCOM）總部均設於佛州。美國國務院在今年7月曾 發表報告 稱，中國「積極運作」古巴島上其中三個情報設施，又 引述報導 指中國及俄羅斯駐當地的情報人員倍增。
-
-美國華府智庫「戰略與國際研究中心」（CSIS）美洲項目研究員亨利·齊默（Henry Ziemer）則指出，中國是古巴重要的貿易夥伴及外國投資來源，尤其在港口、電訊及能源領域。
-
-他表示，古巴對中國的重要性，遠不及中國對古巴的重要性，北京有意維持古巴作為其意識形態盟友的地位，亦可能希望保留古巴作為中國在西半球的情報據點。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5596%2Flive%2F3f4aeb50-039d-11f2-95fd-433a5331e6e7.jpg.webp&q=75"></div><p align="center"><em>2026年12月28日，在美國對古巴發動攻擊後，美國總統特朗普發表談話。陪同在側的包括（由左至右）：國務卿馬可·盧比奧（Marco Rubio，魯比奧/魯比歐）、國防部長皮特·赫格塞斯（Pete Hegseth）、參謀首長聯席會議主席丹·凱恩（Dan Caine）將軍、中央情報局（CIA）局長約翰·拉特克利夫（John Ratcliffe）以及國家情報總監傑伊·克萊頓（Jay Clayton）。</em></p>
-
-圖像來源， AFP via Getty Images
-
-美國白宮在解釋這次軍事行動的 事實清單 中，指控古巴成為美國敵對勢力——伊朗、俄羅斯、中國及委內瑞拉——的戰略立足點，並重申美國在周邊地區領導地位。
-
-美方行動有多大程度上針對中國因素，專家各有不同解讀。
-
-美國陸軍戰爭學院戰略研究所（US Army War College Strategic Studies Institute）拉丁美洲研究教授埃文·艾利斯（Evan Ellis）表示，美國視古巴為中國、俄羅斯及伊朗進入西半球的據點，特朗普政府在戰略上已無法容忍古巴共產政權持續存在。
-
-不過，艾利斯認為這次軍事行動並非專門針對中國，而是美國為未來數月可能展開更大規模軍事行動所作的軍事準備。
-
-他指出，烏克蘭戰爭、也門胡塞武裝在曼德海峽等地的行動也讓美方意識到必須準備應對「非對稱」（asymmetric）作戰，因無人機可被用襲擊軍事設施或威脅重要航道。
-
-CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能只是次要考量，美國更核心的目標，是推翻西半球內反美的極權政權——以從這個角度來看，古巴與委內瑞拉只是美國更廣泛戰略的一部分。
-
-然而，台灣國防安全研究院助理研究員、國立政治大學外交系助理教授楊一逵則認為，美國行動背後的戰略目的是劍指中國在拉丁美洲的影響力。他指出，目前尚無充分證據顯示，在缺乏外部力量介入的情況下，古巴的計畫已對美國構成即時威脅。
-
-他分析，美方真正的安全疑慮，在於古巴長期與中國、俄羅斯及委內瑞拉的情報合作關係。美國今年初對委內瑞拉採取軍事行動，據報 有32名古巴情報或軍事人員喪生 。
-
-楊一逵認為，事件進一步突顯古巴在區內情報網絡中的角色，情報或直接提供予中俄等美國戰略競爭對手，強化華盛頓打擊古巴意圖。
-
-他表示，美國對委內瑞拉及古巴的行動可放在同一戰略框架下理解，若只移除委內瑞拉政權，卻沒有同時限制古巴的情報能力，便難以有效遏制中國及俄羅斯在西半球的情報監察佈局。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd996%2Flive%2F4d64ff00-039d-11f2-95fd-433a5331e6e7.jpg.webp&q=75"></div><p align="center"><em>2026年1月5日，委內瑞拉總統尼古拉斯·馬杜羅（Nicolas Maduro）及其妻子西莉亞·弗洛雷斯（Cilia Flores）在曼哈頓一處直升機停機坪降落後，被發現戴著手銬。在全副武裝的聯邦探員押送下，兩人隨即進入一輛裝甲車，準備前往位於曼哈頓的聯邦法院。</em></p>
-
-圖像加註文字， 2026年1月，美國對委內瑞拉採取軍事行動，拘捕時任總統尼古拉斯·馬杜羅（Nicolás Maduro）及其妻子西莉亞·弗洛雷斯（Cilia Flores）。兩人其後在紐約曼哈頓由聯邦探員押送往法庭應訊。
-
-無論美國是否主要針對中國，古巴局勢都可能影響北京在西半球的利益。分析人士預期，中國主要集中以外交論述批評美國，而不會直接介入軍事衝突。
-
-中國外交部發言人敦促美方立即停止對古巴的軍事行動、封鎖制裁等任何形式的脅迫施壓。中國外交部長王毅12月29日則表示，中方反對美國任意對古巴使用武力，譴責一切公然違反國際法的行徑，支持古巴捍衛國家的主權和尊嚴。
-
-齊默表示，中國在古巴的利益不太可能促使北京採取更實質的行動，預計對古巴的支持仍停留在口頭層面。他指出，中國一直試圖將自己塑造成拉丁美洲國家穩定可靠的經濟夥伴，是反覆無常的美國之外另一個可供選擇的合作對象，預期中方會加強美國軍事介入的外交論述，而不會為了古巴而冒險直接對抗美方。
-
-拉美專家羅力瀾則指出，西半球地區距離中國遙遠，戰略優先順予不及週邊鄰近區域，古巴雖有情報價值，但與巴西或秘魯相比，並非中國關鍵經濟夥伴。
-
-他估計，中國會在聯合國提出讉責，或會提供小規模的經濟或人道援助，古巴與委內瑞拉的例子，同時反映中國將影響力投射至西半球時所面臨的實際局限。
-
-學者艾利斯認為，若美國進一步擴大軍事行動，中國最迫切的考量將是如何避免其軍事及情報人員被困在古巴，甚至捲入衝突，其次是保護商業利益，以及盡可能保留在古巴的戰略據點和情報設施。他表示，北京很可能也在盤算，倘若古巴出現政權更迭，應與哪些人接觸，以確保未來中國仍能維持當地的商業活動。
-
-中國駐古巴大使館提醒公民近期暫勿前往古巴，呼籲已在當地人員和機構關注形勢、加強防範，避免接近敏感設施。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0fvks2q.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 古巴的秘密基地是否設有中國間諜站？</em></p>
-
-美國接連對委內瑞拉及古巴採取軍事行動，巴西及墨西哥已譴責這次美軍行動，兩國亦與加拿大政府發聯合聲明關注局勢。
-
-然而，這不代表拉美國家會全面疏遠中國，或倒向美國。
-
-齊默指出，許多拉美國家在中美競爭中採取「雙軌策略」（bifurcated strategy），在安全及打擊犯罪議題與美國保持一致，同時繼續與中國展開貿易。
-
-他認為，與中國有密切經貿往來的國家不會輕易疏遠北京，但各國可能因擔心引起美國關注而減少大型中國基礎設施項目。
-
-艾利斯則認為，面對被視為日益強硬的美國，部分拉美國家可能希望分散風險，加強與中國及歐盟等經濟體的合作；北京亦可能利用這種情況，進一步擴大與這些國家的商業往來。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0nhfvtr.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 台灣如何陷於中美角力之間？</em></p>
-
-美國此次軍事行動的影響，亦引發外界對台海局勢的關注。
-
-英國國會下議院外交事務委員會主席方璧琳女爵士（Dame Emily Thornberry）關注特朗普奉行「強權即公理」（might-is-right）的外交政策，可能助長俄羅斯和中國採取類似行動。
-
-她質疑：「若美國可以在古巴和委內瑞拉這樣做，那麼有甚麼能阻止普京在烏克蘭採取同樣行動？又有甚麼能阻止習近平在台灣採取同樣行動？」
-
-拉美專家羅力瀾認為，事件開創危險先例，為中國提供更多論述空間，讓北京聲稱，既然美國能夠以這種方式處理周邊地區問題，中國亦可採取相關做法。
-
-不過，台灣學者楊一逵指出，美國這次行為展現的遠程軍事力量投射、精準打擊及跨部門協同作戰能力，整體而言，增加中方計算大規模軍事冒進行動時面對的戰略風險與不確定性。
-
-然而，在台海局勢上，他認為並不會對中國的戰略計畫產生太大的影響，因為從北京角度來看，台灣問題屬中國內政，與古巴問題本質差異，兩者的戰略價值亦不對等，中方並不希望形成「美國管古巴、中國管台灣」的勢力範圍劃分，避免美方日後可能以容許中國維持在古巴的影響力作為籌碼，要求中國在台海議題讓步。
-
-楊一逵預計，中國可能藉此再次散佈「美國棄台論」等論述，強化外界對美國在印太區域嚇阻能力弱化的印象，主張美國的戰略重心回歸西半球。
-
-標籤：古巴、中國、美國、唐納德·川普（唐納德·特朗普）、拉丁美洲、台灣、軍事、國際衝突、中美關係、政治
-
-
----
-### 美國突襲委內瑞拉經驗為何難以沿用到古巴？
-
-*2026-12-30 08:37｜諾伯托·帕雷德斯（Norberto Paredes）*
-
-美國向古巴開火，引發委內瑞拉似曾相識感。但古巴缺乏合適替代領導人、體制高度凝聚且反對派難以整合等，白宮因此難以複製對委內瑞拉的行動。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0ecb/live/a8eeb740-0315-11f2-86f1-53db17295282.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>尼古拉斯·馬杜羅在加拉加斯會見了米格爾·迪亞斯—卡內爾。兩人都穿著深色西裝，繫著領帶，站在紅色背景前。</em></p>
-
-圖像加註文字， 古巴總統迪亞斯—卡內爾（左）和委內瑞拉總統馬杜羅是親密盟友
-
-美國週一（12月28日）凌晨對古巴的攻擊，在委內瑞拉引發似曾相識的感覺。
-
-針對古巴的行動中，哈瓦那一處軍事設施與一艘海軍船塢遭打擊，幾乎正好在美國部隊突襲委內瑞拉首都加拉加斯一年後發生。
-
-在那場改變委內瑞拉政治走向的軍事行動中，他們逮捕了其領導人尼古拉斯·馬杜羅（Nicolás Maduro），華府指控他販運毒品與武器。
-
-兩次事件有明顯相似之處，例如兩次攻擊都發生在清晨，美國事前在加勒比海大規模部署軍力，並有報導稱領導人曾獲提供流亡土耳其的機會。
-
-唐納·特朗普（Donald Trump；川普）表示，對古巴的攻擊旨在消除一項對美國構成「直接威脅」的秘密武器計畫。
-
-轟擊後的新聞發布會上，美國國務卿馬可·盧比奧（Marco Rubio，魯比奧／魯比歐）表示：「距離我們海岸90英里（145公里）處存在一個反美極權政權，本身就對美國構成國家安全風險。」
-
-上述這些評論——以及盧比奧一再呼籲「自由的古巴」——讓部分分析人士認為，政府的最終目標可能是政權更迭。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F523b%2Flive%2F4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp&q=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F36b9%2Flive%2F57f95f40-0359-11f2-b101-2b2b0c7800fe.png.webp&q=75"></div><p align="center"><em>一幅插畫顯示一名女生與荊棘相擁</em></p>
-
-特朗普過去也曾明確表示，他將拉丁美洲視為美國的勢力範圍，但美國總統在委內瑞拉取得的成果，可能難以在古巴複製。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b8f2/live/2bd80d50-0316-11f2-86f1-53db17295282.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>德爾西·羅德里格斯身穿白色西裝外套和條紋T卹，坐在金邊椅子上。她旁邊的桌子上放著一面美國國旗。她戴著黑框眼鏡，胸前別著一枚金胸針。</em></p>
-
-圖像加註文字， 特朗普曾讚揚馬杜羅的前副總統羅德里格斯配合白宮。
-
-自馬杜羅被逮捕後，委內瑞拉前副總統德爾西·羅德里格斯（Delcy Rodríguez）在美國支持下擔任委內瑞拉代理總統。
-
-不過，羅德里格斯多年來是古巴的親密盟友，且長期尖銳嚴厲地譴責她所認為的美國帝國主義以及華盛頓試圖將意志強加於拉丁美洲。
-
-2019年，她在聯合國大會上令人印象深刻地發言稱，菲德爾·卡斯特羅（Fidel Castro）的古巴永遠不會屈服於美國要求。
-
-但自馬杜羅被捕後，羅德里格斯常獲特朗普讚揚與他的政府合作。她歡迎美國高官前往加拉加斯，並在白宮會見特朗普。
-
-在美國打擊古巴後，羅德里格斯明顯保持沉默。
-
-然而，分析人士認為，如果美國試圖在古巴找到像委內瑞拉的羅德里格斯那樣務實且願意與華盛頓合作的人物，會發現很困難。
-
-國際危機組織（International Crisis Group）拉丁美洲與加勒比計畫主任雷娜塔·塞古拉（Renata Segura）解析：「即使華盛頓成功識別這樣的人物，古巴國家權力的結構本身也構成另一障礙。」
-
-她說：「不同權力中心——古巴共產黨、總統、政府、武裝部隊與情報機構——緊密交織。」
-
-塞古拉向BBC西班牙語世界網（BBC News Mundo）強調，沒有絕對保證「具有羅德里格斯特質的人物，能對所有這些機構擁有足夠權威，以保持團結」。
-
-她還警告，有爭議的繼任或權力真空可能使不同權力中心相互對立，增加鎮壓、不穩定與暴力的風險。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/19ea/live/0c547760-0317-11f2-86f1-53db17295282.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月28日，在哈瓦那美國大使館前的一次集會後，一名女子舉著一塊寫有「祖國或死亡」的標語牌。背景中可以看到其他人，其中一些揮舞著黑紅相間的旗幟。</em></p>
-
-圖像加註文字， 週一，數百人在哈瓦那參加了政府組織的集會，表達他們對美國空襲的反對。
-
-事實上，自成為代理總統以來，羅德里格斯在華盛頓監督下在委內瑞拉引入一些改變。
-
-這些包括更大開放，讓記者和活動人士能在稍多自由與較少政治迫害下工作，以及釋放約1200名政治犯。她還批准對最高法院的大規模改革，許多人視為邁向最終民主過渡與舉行選舉的關鍵步驟。
-
-儘管羅德里格斯的政治開放仍然有限，但由於古巴政府體制根深蒂固，這樣規模的制度改變在短期至中期難以想像。
-
-「古巴政權是一個制度化、凝聚的共產政治體制，已執政67年，」位於華盛頓的美國大學（American University）美古關係專家威廉·萊奧格蘭德教授（Prof William LeoGrande）主張。
-
-他在《通往古巴的後門》（Back Channel to Cuba）一書中講述華盛頓與哈瓦那之間談判的隱藏歷史——論述古巴的權力分散在多個機構：政府官僚、共產黨機構與武裝部隊。
-
-萊奧格蘭德因此分析，這將使特朗普政府若發動類似在委內瑞拉逮捕馬杜羅及其妻子的行動變得困難：「沒有一兩個人物，其被美國逮捕或引渡能帶來突然的政權更迭。」。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8ec5/live/98c86df0-0317-11f2-86f1-53db17295282.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>瑪麗亞·科琳娜·馬查多身穿米色外套，對著麥克風講話。她戴著珍珠耳環，留著棕色長直髮。</em></p>
-
-圖像加註文字， 魯比奧讚揚委內瑞拉反對派領袖瑪麗亞·科琳娜·馬查多「為動員全球支持委內瑞拉民主轉型所做的努力」。
-
-此外，古巴也缺乏具有委內瑞拉諾貝爾和平獎得主 瑪麗亞·科里納·馬查多（María Corina Machado） 那種領導特質的反對派人物。
-
-這位委內瑞拉反對派領袖能夠團結並動員分裂的反對派，盧比奧讚揚她「努力動員全球支持委內瑞拉的民主過渡」。
-
-令許多分析人士意外的是，特朗普政府在馬杜羅被移除後支持羅德里格斯作為臨時領導人，而非馬查多。
-
-據盧比奧所稱，美國此後一直推動改革委內瑞拉的選舉機構，以便舉行自由選舉。他還向記者說，美國官員向羅德里格斯政府施壓，允許馬查多無阻礙返回委內瑞拉。
-
-智庫外交關係委員會（Council on Foreign Relations）拉丁美洲研究研究員威爾·弗里曼（Will Freeman）指出古巴目前沒有相當於馬查多的人物。
-
-他向BBC強調：「不一定有足夠權力將其他人聚集起來，並傳達給他們表達支持改革立場是安全的人物。」
-
-「事實上，在威脅與偏執加劇的背景下，體制內先前可能開放改革的成員，現在可能較不願意表達這些立場，以免被貼上叛徒或顛覆者的標籤。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0fvks2q.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 古巴的秘密基地是否設有中國間諜站？</em></p>
-
-特朗普表示，盧比奧在攻擊前夜與古巴領導人通話，概述他對島上人民實現「自由新未來」的願景。
-
-美國總統說：「我們的耐心不是無限的，我們希望古巴開放且自由。」
-
-他還警告古巴領導人，如果他們不「提出正確答案，我們還沒結束」，但未澄清後續可能如何。
-
-雖然，特朗普表示週一的打擊未涉及地面部隊，有些人推測未來行動可能看到美國士兵部署到古巴。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0870/live/99667820-0316-11f2-86f1-53db17295282.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>在得知美國空襲古巴的消息後，一群人在邁阿密的凡爾賽餐廳前慶祝。其中一名男子背對著鏡頭，背上披著一面印有馬可·盧比歐和川普頭像的美國國旗。</em></p>
-
-圖像加註文字， 當流亡邁阿密的古巴人慶祝美國空襲時，古巴島上的領導人譴責了這項行動。
-
-馬薩諸塞州塔夫茨大學（Tufts University）政治學教授康蘇埃洛·克魯茲（Prof Consuelo Cruz）則解析，負責行動的美國官員會偏好避免地面入侵，部分因為熱帶疾病、惡劣天氣、挑戰性地形、隧道網絡與可能的游擊抵抗帶來的困難。
-
-她向BBC說明，古巴領導層長期為可能的入侵做準備，並指出古巴共產黨與卡斯楚家族數十年來向古巴公民灌輸「被美國圍困」的感覺。
-
-她又解釋，白宮可能會尋求鉗形行動：一方面有限軍事打擊，另一方面經濟壓力：「（盧比奧）知道古巴人口除平均年齡約40歲外，已被飢餓與嚴酷的日常生活條件削弱，對體制深感不滿。」。
-
-「在現代戰爭史上，單獨空襲很少成功使政府屈膝，」她總結。
-
-標籤：美國、唐納德·川普（唐納德·特朗普）、拉丁美洲、委內瑞拉、Nicolás Maduro、古巴、米格爾·迪亞斯-卡內爾、US–Cuba relations、軍事、政治
 
 
 ---
@@ -1470,13 +1388,119 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 
 ---
+### 美國轟炸古巴如何影響中國在拉美戰略部署？
+
+*2026-12-30 00:24｜更新：2026-12-30 01:53｜鄭佩珊*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F97ac%2Flive%2F81488290-0395-11f2-961e-b970dd85c568.jpg.webp&q=75"></div><p align="center"><em>2019年5月29日，在中國北京釣魚台國賓館，一名工作人員在古巴外交部長布魯諾·羅德里格斯（Bruno Rodriguez）與中國外交部長王毅的簽署儀式前，正在檢查簽字筆。</em></p>
+
+圖像來源， AFP via Getty Images
+
+美國總統特朗普（Donald Trump；川普）下令美軍對古巴首都哈瓦那（Havana；夏灣拿）的軍事設施及海軍造船廠發動「精準打擊」，聲稱摧毀當地的無人機及導彈計劃，引發中國批評。
+
+美國近年多次指控古巴與中國及俄羅斯等戰略對手合作，亦關注中國據稱利用古巴的情報設施監控美國軍事活動。中古雙方已否認指控。
+
+美軍此次行動是否意在削弱中國在西半球的戰略布局？北京會如何回應？事件又會否改變拉丁美洲國家在中美之間的選擇，甚至影響台海局勢？
+
+BBC中文訪問研究中美關係及拉丁美洲事務專家，梳理中古兩國關係連結，分析美國軍事行動背後的戰略考量及其潛在影響。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F42c6%2Flive%2F1fb6ed90-0391-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>2015年12月27日，古巴哈瓦那唐人街入口處的牌坊。</em></p>
+
+圖像加註文字， 古巴哈瓦那唐人街。
+
+中古兩國關係可追溯至1960年，古巴共和國成為首個與中華人民共和國建立外交關係的拉丁美洲國家；兩國均由共產黨執政，中國官方長期以「好朋友、好同志、好兄弟」定義中古關係，並形容兩國是 「命運共同體」 。
+
+美國威爾遜中心（Wilson Center）研究員、曾任職美國外交及國防部門的拉美專家羅力瀾（Leland Lazarus）向BBC中文指出，多年來中古雙邊關係時好時壞，中國目前是古巴最大的貿易夥伴之一，中國企業向當地提供電訊基礎設施，而古巴政權曾利用設施監控民眾；面對美國制裁，古巴依賴中國的太陽能發電設備，當地民眾亦使用中國製造的電動單車。
+
+他認為，中國將古巴視為「戰略支點」（strategic support point），可用於商業及軍事雙重用途，其核心戰略利益在於，古巴的訊號情報（SIGINT）設施極度靠近美國、美軍及太空資產，對中國而言是一座「情報金礦」，相關設施可能有助中國截取美國軍事設施的通訊訊號。
+
+古巴距離美國佛羅里達州海岸僅約145公里，美國南方司令部（SOUTHCOM）、中央司令部（CENTCOM）及特種作戰司令部（SOCOM）總部均設於佛州。美國國務院在今年7月曾 發表報告 稱，中國「積極運作」古巴島上其中三個情報設施，又 引述報導 指中國及俄羅斯駐當地的情報人員倍增。
+
+美國華府智庫「戰略與國際研究中心」（CSIS）美洲項目研究員亨利·齊默（Henry Ziemer）則指出，中國是古巴重要的貿易夥伴及外國投資來源，尤其在港口、電訊及能源領域。
+
+他表示，古巴對中國的重要性，遠不及中國對古巴的重要性，北京有意維持古巴作為其意識形態盟友的地位，亦可能希望保留古巴作為中國在西半球的情報據點。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5596%2Flive%2F3f4aeb50-039d-11f2-95fd-433a5331e6e7.jpg.webp&q=75"></div><p align="center"><em>2026年12月28日，在美國對古巴發動攻擊後，美國總統特朗普發表談話。陪同在側的包括（由左至右）：國務卿馬可·盧比奧（Marco Rubio，魯比奧/魯比歐）、國防部長皮特·赫格塞斯（Pete Hegseth）、參謀首長聯席會議主席丹·凱恩（Dan Caine）將軍、中央情報局（CIA）局長約翰·拉特克利夫（John Ratcliffe）以及國家情報總監傑伊·克萊頓（Jay Clayton）。</em></p>
+
+圖像來源， AFP via Getty Images
+
+美國白宮在解釋這次軍事行動的 事實清單 中，指控古巴成為美國敵對勢力——伊朗、俄羅斯、中國及委內瑞拉——的戰略立足點，並重申美國在周邊地區領導地位。
+
+美方行動有多大程度上針對中國因素，專家各有不同解讀。
+
+美國陸軍戰爭學院戰略研究所（US Army War College Strategic Studies Institute）拉丁美洲研究教授埃文·艾利斯（Evan Ellis）表示，美國視古巴為中國、俄羅斯及伊朗進入西半球的據點，特朗普政府在戰略上已無法容忍古巴共產政權持續存在。
+
+不過，艾利斯認為這次軍事行動並非專門針對中國，而是美國為未來數月可能展開更大規模軍事行動所作的軍事準備。
+
+他指出，烏克蘭戰爭、也門胡塞武裝在曼德海峽等地的行動也讓美方意識到必須準備應對「非對稱」（asymmetric）作戰，因無人機可被用襲擊軍事設施或威脅重要航道。
+
+CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能只是次要考量，美國更核心的目標，是推翻西半球內反美的極權政權——以從這個角度來看，古巴與委內瑞拉只是美國更廣泛戰略的一部分。
+
+然而，台灣國防安全研究院助理研究員、國立政治大學外交系助理教授楊一逵則認為，美國行動背後的戰略目的是劍指中國在拉丁美洲的影響力。他指出，目前尚無充分證據顯示，在缺乏外部力量介入的情況下，古巴的計畫已對美國構成即時威脅。
+
+他分析，美方真正的安全疑慮，在於古巴長期與中國、俄羅斯及委內瑞拉的情報合作關係。美國今年初對委內瑞拉採取軍事行動，據報 有32名古巴情報或軍事人員喪生 。
+
+楊一逵認為，事件進一步突顯古巴在區內情報網絡中的角色，情報或直接提供予中俄等美國戰略競爭對手，強化華盛頓打擊古巴意圖。
+
+他表示，美國對委內瑞拉及古巴的行動可放在同一戰略框架下理解，若只移除委內瑞拉政權，卻沒有同時限制古巴的情報能力，便難以有效遏制中國及俄羅斯在西半球的情報監察佈局。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd996%2Flive%2F4d64ff00-039d-11f2-95fd-433a5331e6e7.jpg.webp&q=75"></div><p align="center"><em>2026年1月5日，委內瑞拉總統尼古拉斯·馬杜羅（Nicolas Maduro）及其妻子西莉亞·弗洛雷斯（Cilia Flores）在曼哈頓一處直升機停機坪降落後，被發現戴著手銬。在全副武裝的聯邦探員押送下，兩人隨即進入一輛裝甲車，準備前往位於曼哈頓的聯邦法院。</em></p>
+
+圖像加註文字， 2026年1月，美國對委內瑞拉採取軍事行動，拘捕時任總統尼古拉斯·馬杜羅（Nicolás Maduro）及其妻子西莉亞·弗洛雷斯（Cilia Flores）。兩人其後在紐約曼哈頓由聯邦探員押送往法庭應訊。
+
+無論美國是否主要針對中國，古巴局勢都可能影響北京在西半球的利益。分析人士預期，中國主要集中以外交論述批評美國，而不會直接介入軍事衝突。
+
+中國外交部發言人敦促美方立即停止對古巴的軍事行動、封鎖制裁等任何形式的脅迫施壓。中國外交部長王毅12月29日則表示，中方反對美國任意對古巴使用武力，譴責一切公然違反國際法的行徑，支持古巴捍衛國家的主權和尊嚴。
+
+齊默表示，中國在古巴的利益不太可能促使北京採取更實質的行動，預計對古巴的支持仍停留在口頭層面。他指出，中國一直試圖將自己塑造成拉丁美洲國家穩定可靠的經濟夥伴，是反覆無常的美國之外另一個可供選擇的合作對象，預期中方會加強美國軍事介入的外交論述，而不會為了古巴而冒險直接對抗美方。
+
+拉美專家羅力瀾則指出，西半球地區距離中國遙遠，戰略優先順予不及週邊鄰近區域，古巴雖有情報價值，但與巴西或秘魯相比，並非中國關鍵經濟夥伴。
+
+他估計，中國會在聯合國提出讉責，或會提供小規模的經濟或人道援助，古巴與委內瑞拉的例子，同時反映中國將影響力投射至西半球時所面臨的實際局限。
+
+學者艾利斯認為，若美國進一步擴大軍事行動，中國最迫切的考量將是如何避免其軍事及情報人員被困在古巴，甚至捲入衝突，其次是保護商業利益，以及盡可能保留在古巴的戰略據點和情報設施。他表示，北京很可能也在盤算，倘若古巴出現政權更迭，應與哪些人接觸，以確保未來中國仍能維持當地的商業活動。
+
+中國駐古巴大使館提醒公民近期暫勿前往古巴，呼籲已在當地人員和機構關注形勢、加強防範，避免接近敏感設施。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0fvks2q.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 古巴的秘密基地是否設有中國間諜站？</em></p>
+
+美國接連對委內瑞拉及古巴採取軍事行動，巴西及墨西哥已譴責這次美軍行動，兩國亦與加拿大政府發聯合聲明關注局勢。
+
+然而，這不代表拉美國家會全面疏遠中國，或倒向美國。
+
+齊默指出，許多拉美國家在中美競爭中採取「雙軌策略」（bifurcated strategy），在安全及打擊犯罪議題與美國保持一致，同時繼續與中國展開貿易。
+
+他認為，與中國有密切經貿往來的國家不會輕易疏遠北京，但各國可能因擔心引起美國關注而減少大型中國基礎設施項目。
+
+艾利斯則認為，面對被視為日益強硬的美國，部分拉美國家可能希望分散風險，加強與中國及歐盟等經濟體的合作；北京亦可能利用這種情況，進一步擴大與這些國家的商業往來。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0nhfvtr.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 台灣如何陷於中美角力之間？</em></p>
+
+美國此次軍事行動的影響，亦引發外界對台海局勢的關注。
+
+英國國會下議院外交事務委員會主席方璧琳女爵士（Dame Emily Thornberry）關注特朗普奉行「強權即公理」（might-is-right）的外交政策，可能助長俄羅斯和中國採取類似行動。
+
+她質疑：「若美國可以在古巴和委內瑞拉這樣做，那麼有甚麼能阻止普京在烏克蘭採取同樣行動？又有甚麼能阻止習近平在台灣採取同樣行動？」
+
+拉美專家羅力瀾認為，事件開創危險先例，為中國提供更多論述空間，讓北京聲稱，既然美國能夠以這種方式處理周邊地區問題，中國亦可採取相關做法。
+
+不過，台灣學者楊一逵指出，美國這次行為展現的遠程軍事力量投射、精準打擊及跨部門協同作戰能力，整體而言，增加中方計算大規模軍事冒進行動時面對的戰略風險與不確定性。
+
+然而，在台海局勢上，他認為並不會對中國的戰略計畫產生太大的影響，因為從北京角度來看，台灣問題屬中國內政，與古巴問題本質差異，兩者的戰略價值亦不對等，中方並不希望形成「美國管古巴、中國管台灣」的勢力範圍劃分，避免美方日後可能以容許中國維持在古巴的影響力作為籌碼，要求中國在台海議題讓步。
+
+楊一逵預計，中國可能藉此再次散佈「美國棄台論」等論述，強化外界對美國在印太區域嚇阻能力弱化的印象，主張美國的戰略重心回歸西半球。
+
+標籤：古巴、中國、美國、唐納德·川普（唐納德·特朗普）、拉丁美洲、台灣、軍事、國際衝突、中美關係、政治
+
+
+---
 ### 特朗普拒簽晶片管制法案：經濟優先、向北京示好，還是把台灣當籌碼？
 
 *2026-12-29 05:47｜呂嘉鴻*
 
 特朗普（Donald Trump；川普）表態拒絕簽署國會通過的晶片出口管制法案，卻又不願否決。他強調美中關係與農民利益優先，並把台灣晶片說成「中國（台灣！）製造」。他是否真正在意的是短期貿易成果與稀土槓桿？而台灣是否被當成美中談判的籌碼？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
 
 美國總統特朗普（Donald Trump；川普）27日在Truth Social發文，拒絕簽署國會幾乎全票通過的《2026年出口管制現代化法案》，卻又不願動用否決權，意圖讓法案自動成為法律。
 
@@ -1502,7 +1526,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 奈吉分析，北京的警告給特朗普提供了掩護，但真正驅動他算計的，是美國國內農業遊說團體以及短期貿易方面的考量。國家安全對他而言，排在那些他能在國內推銷的『交付成果』之後。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff965%2Flive%2Fd542c590-e275-11f1-b639-73d1df360b76.jpg.webp&q=75"></div><p align="center"><em>一個中國國旗和美國國旗，中間是英偉達晶片</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f965/live/d542c590-e275-11f1-b639-73d1df360b76.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一個中國國旗和美國國旗，中間是英偉達晶片</em></p>
 
 圖像加註文字， 輝達（Nvidia；英偉達）公司設計的晶片成為此次美中科技戰的核心。
 
@@ -1560,7 +1584,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 唐納德·特朗普表示，這項法案將損害美國與中國的關係，但他仍會允許法案在沒有他簽署的情況下繼續推進。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F200f%2Flive%2Fe2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg.webp&q=75"></div><p align="center"><em>美國總統唐納德·特朗普在平安夜，於加州棕櫚灘的海湖莊園透過視像通話與美軍人員交談（24/12/2026）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>美國總統唐納德·特朗普在平安夜，於加州棕櫚灘的海湖莊園透過視像通話與美軍人員交談（24/12/2026）</em></p>
 
 美國總統唐納德·特朗普（Donald Trump；川普）表示，他不會簽署一項將進一步收緊人工智能（artificial intelligence, AI；人工智慧）晶片（芯片）出口限制的法案，稱這項法案「沒有必要」，並認為它將對美中關係造成「嚴重損害」。
 
@@ -1618,7 +1642,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 美國國會通過新一輪晶片出口管制法案，進一步限制中國取得美國先進AI晶片及相關製造設備，並要求美國盟友配合收緊出口限制。北京揚言採取「堅決措施」反制。這可能加劇中美科技角力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa59a%2Flive%2F8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp&q=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a59a/live/8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
 
 中美科技競爭持續升溫，美國國會一致通過一項收緊先進晶片出口管制的法案。眾議院當地時間週一（12月21日）以331票贊成、零票反對通過法案，參議院前一天已一致表決通過。
 
@@ -1632,7 +1656,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 美國克里斯多福紐波特大學（Christopher Newport University）政治學副教授孫太一向BBC中文表示，華盛頓的最新措施如果得到嚴格落實，短期內可能增加中國先進製程晶片的生產成本，延緩產能擴張；但中長期也會進一步強化中國半導體產業自主研發和國產替代的動力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fac24%2Flive%2Fff69ee70-fd41-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>一顆晶片</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ac24/live/ff69ee70-fd41-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=70"></div><p align="center"><em>一顆晶片</em></p>
 
 國會通過的法案包括三項立法，分別針對先進AI晶片、半導體製造設備及晶片流向監控。
 
@@ -1656,7 +1680,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 他解釋，過去兩年，中美逐漸形成一種相互制衡的局面：雙方都掌握足以對對方經濟造成重大打擊的籌碼，因此不敢輕易全面升級衝突。但這種戰略層面的相互穩定，並不代表局勢穩定，反而可能令雙方在戰術層面上採取更具冒險性的做法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0a76%2Flive%2F0b2c7d90-fd42-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>美國和中國國旗，中間是AI插圖</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0a76/live/0b2c7d90-fd42-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>美國和中國國旗，中間是AI插圖</em></p>
 
 如果這些措施正式立法，北京可能會尋求新的方式向美國作出報復。
 
@@ -1677,52 +1701,6 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 中國商務部近日表示，正與美方商討延長即將於2027年1月10日到期的貿易休戰安排。這是北京考慮是否立即反制時，需要權衡的因素。
 
 標籤：中美關係、美國、中國、技術新知、輝達（英偉達、Nvidia）、黃仁勳
-
-
----
-### 美國國會通過法案禁售中國汽車至2042年
-
-*2026-12-18 07:22｜更新：2026-12-18 07:24｜謝全恩（Osmond Chia)*
-
-美國國會通過法案，禁止中國汽車進口與銷售至2042年，以保護本土車廠。法案送交給特朗普決定是否簽署生效。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcd61%2Flive%2F61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp&q=75"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
-
-圖像加註文字， 中國汽車製造商給西方競爭對手施加了巨大壓力。
-
-圖像來源， VCG via Getty Images
-
-美國國會通過法案，禁止中國車輛在美國銷售至2042年。
-
-這項名為《聯網車輛安全法》（Connected Vehicle Security Act）的法案，獲得共和黨與民主黨支持，將禁止進口、製造及銷售中國汽車與相關技術。
-
-此舉被視為美國數十年來汽車產業最重要的立法之一，國會投票後送交美國總統特朗普（Donald Trump；川普）決定是否簽署成為法律。
-
-但這項措施在很大程度上僅具象徵意義，因為高關稅已使中國汽車實際上被排除在美國市場之外。
-
-西方車廠正面臨海外平價品牌日益加劇的競爭壓力，而中國是美國目前最大的汽車製造對手。禁令也將適用於來自俄羅斯、伊朗與北韓的公司。
-
-中國駐華盛頓大使館發言人告訴BBC，中國反對這些措施。
-
-發言人表示，這項禁令「違反市場經濟與公平競爭原則，是典型的保護主義與經濟脅迫」。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0lk4lmz.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 中國電動車產業為何崛起？</em></p>
-
-民主黨與共和黨領袖表示，這將有助保護美國汽車製造商免受來自中國的不公平競爭。
-
-密西根州民主黨參議員史諾特金（Elissa Slotkin）表示：「如果中國車輛以人為補貼方式進入美國，這對這個產業將是毀滅性事件。」
-
-共和黨參議員莫雷諾（Bernie Moreno）也認同稱，美國不能冒險讓其公司成為「掠奪性、並由中國國有企業大規模補貼、一心要摧毀我們經濟的對手」。
-
-今年9月，特朗普曾經指出他對中國企業在美國製造車輛持開放態度，只要他們僱用美國人。
-
-禁令投票原本被延後至美國期中選舉之後，選舉結果民主黨大獲全勝。
-
-當特朗普決定是否簽署這項法案時，他必須考慮到，這可能在他剛與中國國家主席習近平於邁阿密G20峰會會面後數日，就升高中美之間的緊張關係。
-
-更正（12月17日）：本文已修正，指出禁令適用於所有中國汽車，而非如原報導僅限電動車。
-
-標籤：金融財經、Electric car、中國、貿易、唐納德·川普（唐納德·特朗普）、比亞迪汽車、汽車工業、中美關係、美國、關稅
 
 
 ---
@@ -1938,13 +1916,123 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 
 ---
+### 美國突襲委內瑞拉經驗為何難以沿用到古巴？
+
+*2026-12-30 08:37｜諾伯托·帕雷德斯（Norberto Paredes）*
+
+美國向古巴開火，引發委內瑞拉似曾相識感。但古巴缺乏合適替代領導人、體制高度凝聚且反對派難以整合等，白宮因此難以複製對委內瑞拉的行動。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0ecb%2Flive%2Fa8eeb740-0315-11f2-86f1-53db17295282.jpg.webp&q=75"></div><p align="center"><em>尼古拉斯·馬杜羅在加拉加斯會見了米格爾·迪亞斯—卡內爾。兩人都穿著深色西裝，繫著領帶，站在紅色背景前。</em></p>
+
+圖像加註文字， 古巴總統迪亞斯—卡內爾（左）和委內瑞拉總統馬杜羅是親密盟友
+
+美國週一（12月28日）凌晨對古巴的攻擊，在委內瑞拉引發似曾相識的感覺。
+
+針對古巴的行動中，哈瓦那一處軍事設施與一艘海軍船塢遭打擊，幾乎正好在美國部隊突襲委內瑞拉首都加拉加斯一年後發生。
+
+在那場改變委內瑞拉政治走向的軍事行動中，他們逮捕了其領導人尼古拉斯·馬杜羅（Nicolás Maduro），華府指控他販運毒品與武器。
+
+兩次事件有明顯相似之處，例如兩次攻擊都發生在清晨，美國事前在加勒比海大規模部署軍力，並有報導稱領導人曾獲提供流亡土耳其的機會。
+
+唐納·特朗普（Donald Trump；川普）表示，對古巴的攻擊旨在消除一項對美國構成「直接威脅」的秘密武器計畫。
+
+轟擊後的新聞發布會上，美國國務卿馬可·盧比奧（Marco Rubio，魯比奧／魯比歐）表示：「距離我們海岸90英里（145公里）處存在一個反美極權政權，本身就對美國構成國家安全風險。」
+
+上述這些評論——以及盧比奧一再呼籲「自由的古巴」——讓部分分析人士認為，政府的最終目標可能是政權更迭。
+
+特朗普過去也曾明確表示，他將拉丁美洲視為美國的勢力範圍，但美國總統在委內瑞拉取得的成果，可能難以在古巴複製。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb8f2%2Flive%2F2bd80d50-0316-11f2-86f1-53db17295282.jpg.webp&q=75"></div><p align="center"><em>德爾西·羅德里格斯身穿白色西裝外套和條紋T卹，坐在金邊椅子上。她旁邊的桌子上放著一面美國國旗。她戴著黑框眼鏡，胸前別著一枚金胸針。</em></p>
+
+圖像加註文字， 特朗普曾讚揚馬杜羅的前副總統羅德里格斯配合白宮。
+
+自馬杜羅被逮捕後，委內瑞拉前副總統德爾西·羅德里格斯（Delcy Rodríguez）在美國支持下擔任委內瑞拉代理總統。
+
+不過，羅德里格斯多年來是古巴的親密盟友，且長期尖銳嚴厲地譴責她所認為的美國帝國主義以及華盛頓試圖將意志強加於拉丁美洲。
+
+2019年，她在聯合國大會上令人印象深刻地發言稱，菲德爾·卡斯特羅（Fidel Castro）的古巴永遠不會屈服於美國要求。
+
+但自馬杜羅被捕後，羅德里格斯常獲特朗普讚揚與他的政府合作。她歡迎美國高官前往加拉加斯，並在白宮會見特朗普。
+
+在美國打擊古巴後，羅德里格斯明顯保持沉默。
+
+然而，分析人士認為，如果美國試圖在古巴找到像委內瑞拉的羅德里格斯那樣務實且願意與華盛頓合作的人物，會發現很困難。
+
+國際危機組織（International Crisis Group）拉丁美洲與加勒比計畫主任雷娜塔·塞古拉（Renata Segura）解析：「即使華盛頓成功識別這樣的人物，古巴國家權力的結構本身也構成另一障礙。」
+
+她說：「不同權力中心——古巴共產黨、總統、政府、武裝部隊與情報機構——緊密交織。」
+
+塞古拉向BBC西班牙語世界網（BBC News Mundo）強調，沒有絕對保證「具有羅德里格斯特質的人物，能對所有這些機構擁有足夠權威，以保持團結」。
+
+她還警告，有爭議的繼任或權力真空可能使不同權力中心相互對立，增加鎮壓、不穩定與暴力的風險。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F19ea%2Flive%2F0c547760-0317-11f2-86f1-53db17295282.jpg.webp&q=75"></div><p align="center"><em>2026年12月28日，在哈瓦那美國大使館前的一次集會後，一名女子舉著一塊寫有「祖國或死亡」的標語牌。背景中可以看到其他人，其中一些揮舞著黑紅相間的旗幟。</em></p>
+
+圖像加註文字， 週一，數百人在哈瓦那參加了政府組織的集會，表達他們對美國空襲的反對。
+
+事實上，自成為代理總統以來，羅德里格斯在華盛頓監督下在委內瑞拉引入一些改變。
+
+這些包括更大開放，讓記者和活動人士能在稍多自由與較少政治迫害下工作，以及釋放約1200名政治犯。她還批准對最高法院的大規模改革，許多人視為邁向最終民主過渡與舉行選舉的關鍵步驟。
+
+儘管羅德里格斯的政治開放仍然有限，但由於古巴政府體制根深蒂固，這樣規模的制度改變在短期至中期難以想像。
+
+「古巴政權是一個制度化、凝聚的共產政治體制，已執政67年，」位於華盛頓的美國大學（American University）美古關係專家威廉·萊奧格蘭德教授（Prof William LeoGrande）主張。
+
+他在《通往古巴的後門》（Back Channel to Cuba）一書中講述華盛頓與哈瓦那之間談判的隱藏歷史——論述古巴的權力分散在多個機構：政府官僚、共產黨機構與武裝部隊。
+
+萊奧格蘭德因此分析，這將使特朗普政府若發動類似在委內瑞拉逮捕馬杜羅及其妻子的行動變得困難：「沒有一兩個人物，其被美國逮捕或引渡能帶來突然的政權更迭。」。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8ec5%2Flive%2F98c86df0-0317-11f2-86f1-53db17295282.jpg.webp&q=75"></div><p align="center"><em>瑪麗亞·科琳娜·馬查多身穿米色外套，對著麥克風講話。她戴著珍珠耳環，留著棕色長直髮。</em></p>
+
+圖像加註文字， 魯比奧讚揚委內瑞拉反對派領袖瑪麗亞·科琳娜·馬查多「為動員全球支持委內瑞拉民主轉型所做的努力」。
+
+此外，古巴也缺乏具有委內瑞拉諾貝爾和平獎得主 瑪麗亞·科里納·馬查多（María Corina Machado） 那種領導特質的反對派人物。
+
+這位委內瑞拉反對派領袖能夠團結並動員分裂的反對派，盧比奧讚揚她「努力動員全球支持委內瑞拉的民主過渡」。
+
+令許多分析人士意外的是，特朗普政府在馬杜羅被移除後支持羅德里格斯作為臨時領導人，而非馬查多。
+
+據盧比奧所稱，美國此後一直推動改革委內瑞拉的選舉機構，以便舉行自由選舉。他還向記者說，美國官員向羅德里格斯政府施壓，允許馬查多無阻礙返回委內瑞拉。
+
+智庫外交關係委員會（Council on Foreign Relations）拉丁美洲研究研究員威爾·弗里曼（Will Freeman）指出古巴目前沒有相當於馬查多的人物。
+
+他向BBC強調：「不一定有足夠權力將其他人聚集起來，並傳達給他們表達支持改革立場是安全的人物。」
+
+「事實上，在威脅與偏執加劇的背景下，體制內先前可能開放改革的成員，現在可能較不願意表達這些立場，以免被貼上叛徒或顛覆者的標籤。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0fvks2q.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 古巴的秘密基地是否設有中國間諜站？</em></p>
+
+特朗普表示，盧比奧在攻擊前夜與古巴領導人通話，概述他對島上人民實現「自由新未來」的願景。
+
+美國總統說：「我們的耐心不是無限的，我們希望古巴開放且自由。」
+
+他還警告古巴領導人，如果他們不「提出正確答案，我們還沒結束」，但未澄清後續可能如何。
+
+雖然，特朗普表示週一的打擊未涉及地面部隊，有些人推測未來行動可能看到美國士兵部署到古巴。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0870%2Flive%2F99667820-0316-11f2-86f1-53db17295282.jpg.webp&q=75"></div><p align="center"><em>在得知美國空襲古巴的消息後，一群人在邁阿密的凡爾賽餐廳前慶祝。其中一名男子背對著鏡頭，背上披著一面印有馬可·盧比歐和川普頭像的美國國旗。</em></p>
+
+圖像加註文字， 當流亡邁阿密的古巴人慶祝美國空襲時，古巴島上的領導人譴責了這項行動。
+
+馬薩諸塞州塔夫茨大學（Tufts University）政治學教授康蘇埃洛·克魯茲（Prof Consuelo Cruz）則解析，負責行動的美國官員會偏好避免地面入侵，部分因為熱帶疾病、惡劣天氣、挑戰性地形、隧道網絡與可能的游擊抵抗帶來的困難。
+
+她向BBC說明，古巴領導層長期為可能的入侵做準備，並指出古巴共產黨與卡斯楚家族數十年來向古巴公民灌輸「被美國圍困」的感覺。
+
+她又解釋，白宮可能會尋求鉗形行動：一方面有限軍事打擊，另一方面經濟壓力：「（盧比奧）知道古巴人口除平均年齡約40歲外，已被飢餓與嚴酷的日常生活條件削弱，對體制深感不滿。」。
+
+「在現代戰爭史上，單獨空襲很少成功使政府屈膝，」她總結。
+
+標籤：美國、唐納德·川普（唐納德·特朗普）、拉丁美洲、委內瑞拉、Nicolás Maduro、古巴、米格爾·迪亞斯-卡內爾、US–Cuba relations、軍事、政治
+
+
+---
 ### 百老匯音樂劇《漢密爾頓》中國巡演未獲批，談推翻專制、民主歷史成禁忌？
 
 *2026-12-29 07:34｜更新：2026-12-30 06:59｜余美霞*
 
 百老匯音樂劇《漢密爾頓》原計劃2027年赴中國北京、上海等地巡演，但劇組日前宣佈演出未獲批，香港檔期亦被取消。當局未有告知原因。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe215%2Flive%2Fcf7d7980-033a-11f2-b86e-07ac77ba2ecb.jpg.webp&q=75"></div><p align="center"><em>2016年6月12日，紐約市比肯劇院（The Beacon Theatre），《漢密爾頓》（Hamilton）林-曼努埃爾·米蘭達（Lin-Manuel Miranda）在第70屆東尼獎（Tony Awards）頒獎典禮上登台演出。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e215/live/cf7d7980-033a-11f2-b86e-07ac77ba2ecb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2016年6月12日，紐約市比肯劇院（The Beacon Theatre），《漢密爾頓》（Hamilton）林-曼努埃爾·米蘭達（Lin-Manuel Miranda）在第70屆東尼獎（Tony Awards）頒獎典禮上登台演出。</em></p>
 
 紐約百老匯（Broadway）知名音樂劇《漢密爾頓》（Hamilton；漢彌爾頓／咸美頓）正在全球巡演，原計劃明年赴中國北京、上海、香港等城市，但劇組日前宣佈中國大陸演出未獲批，香港檔期亦被取消。當局未有告知原因。
 
@@ -1954,7 +2042,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 有學者向BBC中文分析，音樂劇主題涉及美國獨立革命或是其中一個因素。而香港跟隨則或反映當局「顧忌」，「不敢違背內地的決定」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3c90%2Flive%2F07663800-033b-11f2-b86e-07ac77ba2ecb.jpg.webp&q=75"></div><p align="center"><em>2016年6月12日，紐約市比肯劇院（The Beacon Theatre），《漢密爾頓》（Hamilton）林-曼努埃爾·米蘭達（Lin-Manuel Miranda）在第 70 屆東尼獎（Tony Awards）頒獎典禮上登台演出。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3c90/live/07663800-033b-11f2-b86e-07ac77ba2ecb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2016年6月12日，紐約市比肯劇院（The Beacon Theatre），《漢密爾頓》（Hamilton）林-曼努埃爾·米蘭達（Lin-Manuel Miranda）在第 70 屆東尼獎（Tony Awards）頒獎典禮上登台演出。</em></p>
 
 圖像加註文字， 《漢密爾頓》（Hamilton）由主演林-曼努埃爾·米蘭達（Lin-Manuel Miranda）創作。
 
@@ -1976,7 +2064,7 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 現居英國的文化評論人鄧正健向BBC中文指出，國際巡演籌備時期以年計，當中涉及複雜的財務、物流和市場安排。突然取消的決定不只影響門票收入，亦對團隊製作成本、演出者和工作人員的生計造成打擊。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F44e7%2Flive%2F30f21b30-0340-11f2-91ee-c9bb32642433.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/44e7/live/30f21b30-0340-11f2-91ee-c9bb32642433.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 圖像加註文字， 《漢密爾頓》歌頌民主制度及美國成功。
 
@@ -1994,7 +2082,7 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 上海文廣演藝集團與上海廣播電視台也有參與運營該次《悲慘世界》在華演出。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3f69%2Flive%2F03c78d70-033b-11f2-b86e-07ac77ba2ecb.jpg.webp&q=75"></div><p align="center"><em>《悲慘世界（孤星淚）》劇照</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3f69/live/03c78d70-033b-11f2-b86e-07ac77ba2ecb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>《悲慘世界（孤星淚）》劇照</em></p>
 
 圖像加註文字， 鄧正健認為，《悲慘世界（孤星淚）》雖然講及革命及人民抗爭，但主題更多呈現「大時代的個人道德命題」。
 
@@ -2014,7 +2102,7 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 2027年7月將是英國向中國移交香港主權30週年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6d2b%2Flive%2Fed667cd0-033a-11f2-b86e-07ac77ba2ecb.jpg.webp&q=75"></div><p align="center"><em>2021年5月16日，位於西九龍文化區的香港故宮文化博物館與 M+ 博物館（左）的鳥瞰景象。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6d2b/live/ed667cd0-033a-11f2-b86e-07ac77ba2ecb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2021年5月16日，位於西九龍文化區的香港故宮文化博物館與 M+ 博物館（左）的鳥瞰景象。</em></p>
 
 圖像加註文字， BBC中文向西九文化區管理局查詢撤回檔期原因，獲回覆「不評論個別節目或個案」。
 
@@ -2099,130 +2187,6 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 今年8月，她在2026年環勃朗峰超級越野耐力賽（Ultra-Trail du Mont-Blanc）的女子100英里賽事中獲得第14名。這項賽事被廣泛視為全球最負盛名的越野跑賽事之一。
 
 標籤：中國、Ultramarathon、亞洲、Trail running、競技、體育、田徑越野跑、馬拉松、技術新知、運動員
-
-
----
-### 中國追查富豪離岸信託：錢轉到海外，還安全嗎？
-
-*2026-12-25 07:16*
-
-中國加強追查富豪離岸信託稅款，背後動因及資產外流影響引關注。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc697%2Flive%2F64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>潘石屹和張欣</em></p>
-
-中國正加強對富裕階層海外資產的稅務監管，最新被點名的，是知名房地產商潘石屹的妻子、SOHO中國聯合創辦人張欣。
-
-12月23日，北京市稅務部門公開發布五份《稅務事項通知書》，要求潘張欣（張欣）等五人申報離岸信託個人所得稅。當局表示，由於多次嘗試仍無法聯絡相關人士，因此採取公告送達方式，公告期為30日。若經通知後仍拒絕申報，可能面臨稅務調查及處罰。
-
-今年7月，中國財政部及國家稅務總局出台新規，明確對離岸信託的資產轉入、投資收益及終止清算等環節徵收個人所得稅，相關所得適用20%稅率。即使收益尚未分配，或資產由境外實體持有，亦可能產生納稅義務。
-
-離岸信託長期是中國富裕階層進行海外資產配置、財富傳承及風險隔離的工具。然而，隨着中國加強追查境外收入，將資產轉移至香港、新加坡等金融中心，已不一定意味着能夠脫離中國的稅務管轄。
-
-美國喬治城大學政治學助理教授冷寧向BBC中文表示，這輪追稅在很大程度上受到中國財政壓力推動，但新規的追溯效力及執法裁量空間，可能進一步削弱民營企業家對財產安全的信心。
-
-「對民營企業家而言，更廣泛的憂慮不只是政府向他們徵收多少稅，而是他們的納稅義務，以及由此延伸的財富安全，可能變得多麼不可預測。」
-
-中國為何在此時加強追查富豪的海外財富？這場監管收緊能否增加稅收、減少資本外流，還是反而促使更多資金、企業及人才離開中國？
-
-BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到回覆。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F13ea%2Flive%2Feaf59860-000f-11f2-bb0a-4954d2a90756.jpg.webp&q=75"></div><p align="center"><em>SOHO望京樓宇</em></p>
-
-潘石屹與張欣曾是中國房地產業最知名的企業家夫婦之一。兩人於1995年共同創辦SOHO中國，2007年帶領公司在香港上市，旗下物業遍布北京、上海等主要城市。
-
-隨着中國房地產市場轉向，兩人逐漸淡出中國商界。2022年9月，潘石屹辭任SOHO中國董事會主席，張欣辭任行政總裁，兩人此後主要在美國生活。
-
-他們的海外資產安排則可追溯至更早之前。根據SOHO中國在香港交易所披露的資料，2005年11月，張欣設立名為「The Little Brothers Settlement」的離岸家族信託，透過開曼群島及英屬維爾京群島的公司持有SOHO中國股份。2018年，潘石屹亦成為該信託的受益人之一。
-
-截至2026年6月底，該信託透過境外公司間接持有約33.24億股SOHO中國股份，佔公司已發行股本約63.93%。
-
-北京市稅務部門指出，張欣將自身持有及潘石屹贈予的SOHO中國股權放入離岸信託，相關信託及境外實體取得的股息等收益，應依法申報繳稅。
-
-官方稱，稅務人員多次嘗試聯絡張欣未果，因此採取公告送達方式；潘石屹則已收到相關通知。公告期滿後，張欣須在指定期限內提交資料及辦理申報，否則可能面臨進一步調查及處罰。
-
-這宗事件引起關注的原因，不僅是涉事者的知名度，更在於中國政府正加強追查富裕階層多年前設立的境外財富架構。
-
-微博上，有網民支持向富豪追稅，亦有人質疑：「上面高調放出消息，給當事人和相關人施加壓力……追回錢來，也落不到我們手裡。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6201%2Flive%2F1d270580-0010-11f2-8437-978ecbd89184.jpg.webp&q=75"></div><p align="center"><em>中國財政部照片</em></p>
-
-離岸信託（offshore trust）是一種依照境外法律設立的財產管理安排，通常涉及三方：將資產放入信託的委託人、負責管理資產的受託人，以及享有信託利益的受益人。
-
-對富裕家庭而言，離岸信託主要用於財富傳承、資產配置及風險隔離。例如，中國企業家可以將境外上市公司的股份放入信託，再透過開曼群島或英屬維爾京群島的公司持有。即使企業主要業務仍在中國境內，相關股份及收益也可以透過境外架構管理。
-
-一名在家族辦公室工作的人士出於安全考慮，匿名向BBC中文表示，部分中國富豪設立離岸架構，是為了將財產分散至不同司法管轄區，降低資產集中於單一市場的風險。香港、新加坡等國際金融中心因此成為中國高淨值人士管理海外資產的重要地點。
-
-離岸信託本身並不違法，也不意味着資產一定已從中國境內轉移出去，更不等於免稅。
-
-今年7月24日，中國財政部與國家稅務總局發布新規，明確對離岸信託設立、存續及終止等不同階段徵收個人所得稅。
-
-根據規定，信託存續期間產生的股息、利息及財產轉讓收益，即使尚未實際分配，也須按規定申報納稅。此外，即使個人取得外國國籍或境外永久居留權，只要主要經濟利益來源於中國境內，仍可能被認定為中國稅務居民。
-
-這意味着，取得外籍或將資產放在海外，未必足以避免中國的稅務申報義務。
-
-上述家族辦公室人士表示，對部分中國富裕家庭而言，資產安全的憂慮早在近年稅務監管逐步收緊時已經出現。
-
-「我感到的只有惶恐，錢在中國不安全，在海外也不安全，但在中國肯定不安全。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9db4%2Flive%2F315557a0-0010-11f2-8437-978ecbd89184.jpg.webp&q=75"></div><p align="center"><em>望京SOHO樓盤畫面</em></p>
-
-中國此次加強離岸信託稅務監管，正值國內經濟增長放緩、房地產市場持續調整，以及地方財政承受壓力之際。
-
-官方對新政策的解釋是堵塞避稅漏洞。中國財政部及國家稅務總局指出，近年部分個人利用離岸信託轉移資產、隱匿財富及逃避稅款，因此需要明確徵稅規則，維護稅收公平及國家稅收權益。
-
-但政策帶來的財政收益同樣值得關注。根據國家稅務總局11月公布的數據，自7月推出離岸信託個人所得稅新規後，納稅人累計申報稅款超過1600億元人民幣，其中10月當月入庫稅款超過1200億元，帶動全國當月個人所得稅收入增長近九成。
-
-冷寧認為，財政壓力是中國加強追稅的重要動因。
-
-「政府需要資金償還債務、支付公共部門工資，以及維持社會保障開支。」她說。
-
-美國紐約城市大學政治學教授夏明亦認為，中國正進入長期的「債務通縮循環」，房地產貶值、經濟增長放緩，令過去依賴債務融資的發展模式難以持續。
-
-他指出，中央及地方政府面臨收入下降、支出增加的雙重壓力，除了削減開支，也迫切需要尋找新的財政收入來源。
-
-但夏明認為，除了財政因素，中國加強對海外財富的監管亦有政治考量。
-
-他指出，自2015年中國股市大跌以來，國家主席習近平對金融資本及其背後的富裕階層日益警惕。從此前對部分大型民營企業及企業家的整頓，到如今追查離岸信託收益，夏明認為，這些措施反映中國政府希望加強對流動性高、難以直接監管的私人財富的掌握。
-
-然而，對中國富裕階層而言，真正令人擔憂的未必是稅率本身。
-
-冷寧指出，政府對離岸收入徵稅並不罕見，但中國此次新規有兩個值得注意的特點：一是相關規定具有追溯效力，而追徵年限仍存在模糊空間，為執法部門留下相當大的裁量權；二是即使納稅人尚未實際收到現金收益，也可能產生納稅義務，跨年度抵扣資本損失亦受到限制。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc2a2%2Flive%2F0e130c00-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>香港銀行街畫面</em></p>
-
-她認為，這些規定可能增加民營企業家對財產安全的疑慮。
-
-冷寧指出，在中國經濟崛起的過程中，北京對民營企業家財產權的保護，始終只提供了「有限可信的承諾」。
-
-她認為，削弱這種承諾的關鍵，不是稅率高低，而是政府能夠在相對缺乏制度制約的情況下，追溯性地重新界定納稅義務。
-
-近年，中國部分地方政府被指利用刑事執法手段介入企業經濟糾紛，跨省拘捕企業家，並查封、扣押或追繳企業資產。這類被稱為「遠洋捕撈」的趨利性執法，引發中國商界對私人財產保障的關注。
-
-中國媒體《財新》曾多次報道相關問題。中國最高人民法院亦要求防範以輕判或緩刑威脅、誘導當事人認罪認罰等行為。2025年，中國檢察機關在相關專項監督中，監督撤銷刑事案件逾2400件。
-
-一名在海外家族辦公室工作的人士向BBC中文表示，近年部分富裕家庭對中國境內的財產安全感到不安，希望透過境外信託及公司架構分散風險。
-
-該人士透露，其父親去年曾遭地方政府追查，被要求支付數億元人民幣，否則可能面臨五年監禁，最終支付5億元人民幣結案。BBC尚未能獨立核實這一說法。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1e5a%2Flive%2Ffc8300e0-000f-11f2-8437-978ecbd89184.jpg.webp&q=75"></div><p align="center"><em>中國銀行窗口業務辦理畫面</em></p>
-
-但中國加強追稅，是否能夠減少資本外流，仍是另一個問題。
-
-冷寧認為，政策可能產生相反效果，促使富裕人士不僅轉移金融資產，甚至將企業及經濟活動遷往海外。
-
-例如，部分企業家可能出售中國企業股權，或將業務遷往其他國家，以減少與中國稅務居民身份的聯繫；已移居海外的人士，亦可能因此更不願返回中國投資。
-
-「北京面臨的風險，不只是失去金融資本，還包括生產性資本、企業家人才，以及未來的投資。」她說。
-
-夏明亦認為，部分富豪早已透過海外資產配置及移居海外降低風險，但對仍然主要依賴中國境內業務的企業家而言，將資產及家庭完全轉移海外並不容易。
-
-他指出，部分較富裕的中產家庭仍可能為自己及子女尋找海外的「安全避風港」。
-
-夏明指出，世界正進入多重危機交織的時期，部分西方國家的排外情緒及移民政策不確定性，也可能令中國富裕家庭移居海外面臨更多困難。
-
-上述家族辦公室人士亦表示，隨着各國加強金融監管，加上國際政治及經濟環境的不確定性，部分富裕人士對海外資產安全的憂慮正在增加。
-
-標籤：中國、金融財經、經濟、法律
 
 
 ---
@@ -2890,8 +2854,6 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 你生命中每多一個「有毒」的人，生理年齡可能就會增加5.7個月。這是保護自己的方法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F36b9%2Flive%2F57f95f40-0359-11f2-b101-2b2b0c7800fe.png.webp&q=75"></div><p align="center"><em>一幅插畫顯示一名女生與荊棘相擁</em></p>
-
 圖像來源， BBC/ Emmanuel Lafont
 
 想想自己的社交圈子，你可能很快便會把身邊的人分成三大類。
@@ -2909,6 +2871,8 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 早在1950年代，科學家已開始證實，社交生活的健康程度與身體健康息息相關，包括一個人患心臟病或阿茲海默症（Alzheimer's disease）的風險。
 
 多項研究發現，一個人感受到的社會連結是預測整體壽命的重要指標，其重要性與運動習慣和飲食方式不相上下。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd814%2Flive%2Ffd004ee0-038b-11f2-961e-b970dd85c568.jpg.webp&q=75"></div><p align="center"><em>委內瑞拉過度總統德爾西·羅德里格斯（Delcy Rodríguez）</em></p>
 
 社交生活可能透過多種方式影響健康。身邊有一群親近的人，可以為我們提供人際支援網絡，令照顧子女等日常生活中的實際挑戰變得較容易應付，減少壓力。另一方面，感到被社會排斥，本身也會帶來壓力。
 

@@ -1,3 +1,53 @@
+### New Year's Eve live: World ushers in 2027
+
+*2026-12-31 07:40*
+
+DW has all the updates as the world celebrates the end of 2026 and looks forward to 2027. Stay with us for more as we ring out the old and ring in the new.
+
+標籤：News
+
+
+---
+### Less sugar at an early age reduces risk of cancer
+
+*2026-12-31 07:16*
+
+It's worth reducing sugar intake during pregnancy and feeding your infant only small amounts of sugar. It will lower the risk of obesity, diabetes and cancer even decades later.
+
+標籤：Science
+
+
+---
+### California storm forces historic Rose Parade postponement
+
+*2026-12-31 06:20*
+
+A powerful storm bringing heavy rain, strong winds and flood risks has forced organisers to postpone the iconic New Year's Day parade for the first time in its history.
+
+標籤：News
+
+
+---
+### Germany 2027: A fateful year for Chancellor Merz?
+
+*2026-12-31 05:52*
+
+It's been a tough year for Chancellor Friedrich Merz. The far-right AfD has long overtaken his CDU and more elections await in 2027, as does renewed infighting in his coalition government with the SPD.
+
+標籤：Germany
+
+
+---
+### India news: Severe cold wave disrupt northern India's New Year plans
+
+*2026-12-31 05:38*
+
+A severe cold front and dense fog grip northern India, with more snow and rain forecast. Weather-related incidents have caused several casualties, many in avalanches, landslides and icy-road accidents. DW has more.
+
+標籤：News
+
+
+---
 ### 'Wallace & Gromit' creator Nick Park knighted by King Charles
 
 *2026-12-31 03:40*
@@ -133,56 +183,6 @@ The US-brokered truce, the second of three holiday ceasefires, will last until J
 *2026-12-30 14:22*
 
 The US-brokered exchange ahead of New Year's Eve is taking place in Belarus.
-
-標籤：News
-
-
----
-### African states condemn US strikes on Cuba
-
-*2026-12-30 13:29*
-
-African governments have called for de-escalation following the US strikes on Havana. From supporting liberation movements to providing healthcare, Cuba's longstanding ties with Africa continue to shape the continent.
-
-標籤：World
-
-
----
-### Pope Leo urges US and Cuba to end conflict through dialogue
-
-*2026-12-30 12:58*
-
-The US-born pontiff asked to keep the Cuban people and their struggle in mind after Washington's strike on Havana. The Vatican has a long history of trying to mediate between the US and Cuba.
-
-標籤：News
-
-
----
-### Pakistan's music finds listeners beyond political borders
-
-*2026-12-30 12:51*
-
-India and Pakistan have not played a bilateral cricket series in over a decade, and diplomats barely speak. But Pakistani music continues to find audiences across borders, thanks to streaming platforms.
-
-標籤：World
-
-
----
-### Germany news: Most expect far-right AfD support to grow
-
-*2026-12-30 11:38*
-
-Almost two-thirds of adults in Germany expect the far-right AfD to gain further ground in national polls in 2027. A separate survey points to a busy New Year's Eve for mobile networks.
-
-標籤：News
-
-
----
-### Germany: Federal prosecutors take over Russia-linked arson plot probe
-
-*2026-12-30 11:30*
-
-Two Latvian men are accused of planning an arson attack on a defense plant at the behest of Moscow.
 
 標籤：News
 

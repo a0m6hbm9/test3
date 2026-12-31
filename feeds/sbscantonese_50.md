@@ -1,3 +1,27 @@
+### SBS 晚間新聞 (2026 年 12 月 31 日)
+
+*2026-12-31 18:30*
+
+請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 造硬幣成本高過面值？澳洲鑄幣收益創近 10 年新高
+
+*2026-12-31 17:27*
+
+整 5 仙同 10 仙硬幣嘅成本仲貴過個幣值本身？ #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 【新年投資前瞻】AI巨頭到期交成績表？澳洲市場有何暗湧？
+
+*2026-12-31 16:31*
+
+全球投資者剛經歷充滿變數的一年，踏入 2027 年，有分析機構建議投資者可留意幾個關鍵窗口，以便了解今年市場的實際變化。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【收入版圖一分為二】西雪梨居民年薪低其他地區2.3萬元
 
 *2026-12-31 13:07*
@@ -371,27 +395,3 @@ Do you ever feel like you're being watched — through CCTV cameras, smart glass
 *2026-12-24 17:26*
 
 英國近年面對財政壓力，同時亦要應對青年失業問題，以及數碼時代帶來的各種挑戰。有見及此，英國政府計劃改革兩項影響深遠的制度。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【無咖啡也精彩】島國飲食文化衝擊港人咖啡師
-
-*2026-12-24 16:52*
-
-太平洋島國幾乎沒有咖啡室，餐廳一般不提供咖啡。獨遊女生兼咖啡師李越芙 (Mavis) 在當地長時間旅遊期間，如何止癮？當地哪款傳統菜式，令她覺得味蕾大受衝擊？ #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 七成澳人減價才買禮物 聖誕銷情難救中小企度年關？
-
-*2026-12-24 16:35*
-
-今年全澳聖誕禮物總消費微升，但有研究指，大部份澳洲人要減價才買禮物，業界正憂慮澳洲零售業未必能順利捱過年關。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 2027代表色「水漾藍」登場 「人山人海」獲牛津詞典收錄
-
-*2026-12-24 16:08*
-
-Pantone 公布 2027 年代表色「水漾藍 (Aqua Splash)」，象徵科技、自然與情緒健康，反映現代人對生活平衡的追求。另外，熟悉的成語「人山人海」，港式直譯英文「People Mountain People Sea」獲《牛津英語詞典 》收錄。 #sbsaudiopodcast #sbscantonese #cantonese

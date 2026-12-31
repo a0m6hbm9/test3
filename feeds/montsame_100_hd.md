@@ -20,7 +20,7 @@
 
 *2026-12-29 02:13｜lkhavgadulam*
 
-<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/okSuLiFwLBNA4usR6?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/XBXD6D9u3eqoqDoED?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托2026年12月29日电， 今天迎来了恢复民族自由与独立这一历史性纪念日。
 
@@ -38,7 +38,7 @@
 
 蒙通社乌兰巴托2026年12月31日电，蒙古国海关总署公布了2027年1月边境公路口岸临时闭关时间安排。根据蒙古国、俄罗斯联邦和中华人民共和国政府间协议，元旦期间，蒙古国部分边境口岸将在规定时间内临时闭关
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FFYCLxD5zTRQm2v4EZ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/okSuLiFwLBNA4usR6?w=1200&ssl=1&quality=75"></div>
 
 蒙古国海关总署公布了2027年1月边境公路口岸闭关安排。根据蒙古国、俄罗斯联邦和中华人民共和国政府间协议，元旦期间，部分边境口岸将在规定时间内临时闭关。具体安排如下：
 
@@ -76,7 +76,7 @@
 
 *2026-12-31 02:05｜lkhavgadulam*
 
-<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/XBXD6D9u3eqoqDoED?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/okSuLiFwLBNA4usR6?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月31日电， 蒙古国教育部长鲁·恩赫阿木格楞于12月30日会见了参加在中国举办的ENJOY AI 2026全球总决赛并取得优异成绩的教师、学生以及“Mon STEAM”公司代表，并向其表示祝贺。
 
@@ -110,7 +110,7 @@
 
 蒙通社乌兰巴托12月30日电，据蒙通社驻东方省记者报道，东方省明年计划向环境保护基金拨款16亿图格里克。这笔资金将主要用于保护和恢复自然资源，以及开展适应气候变化相关工作。具体而言，为增加水资源储备、...
 
-<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/XBXD6D9u3eqoqDoED?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/okSuLiFwLBNA4usR6?w=1200&ssl=1&quality=75"></div>
 
 据蒙通社驻东方省记者报道，东方省明年计划向环境保护基金拨款16亿图格里克。这笔资金将主要用于保护和恢复自然资源，以及开展适应气候变化相关工作。具体而言，为增加水资源储备、降低干旱和土地干燥化风险，当地计划建设蓄水池和池塘，增加蓄水设施数量，并实施泉源保护与生态修复工程。
 
@@ -142,7 +142,7 @@
 
 蒙通社乌兰巴托12月30日电，2026年12月29日，第十世哲布尊丹巴呼图克图被尊奉为蒙古国佛教领袖，并在蒙古国佛教中心——甘丹寺举行了隆重的坐床仪式。 正式开始履行宗教职责的第十世哲布尊丹巴呼图克图...
 
-<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/XBXD6D9u3eqoqDoED?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/okSuLiFwLBNA4usR6?w=1200&ssl=1&quality=75"></div>
 
 2026年12月29日，第十世哲布尊丹巴呼图克图被尊奉为蒙古国佛教领袖，并在蒙古国佛教中心——甘丹寺举行了隆重的坐床典礼。
 
@@ -170,7 +170,7 @@
 
 *2026-12-28 08:37｜Myagmardulam S*
 
-<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/XBXD6D9u3eqoqDoED?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/okSuLiFwLBNA4usR6?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月28日电， 为了提高乌兰巴托市公共交通的覆盖率、运行速度和服务质量，缓解道路交通拥堵，乌兰巴托市计划于明年引入大运量“智能有轨电车”以及采用高架桥梁结构的“SkyShuttle” （云巴） 公共交通系统。
 
@@ -370,7 +370,7 @@
 
 蒙通社乌兰巴托12月25日电，据外交部新闻办消息，蒙古国外交部长巴·巴特策策格于12月25日向蒙古国驻中国呼和浩特总领事特·扎纳巴扎尔颁发了领事证书。 期间，外交部长巴特策策格强调，发展与中国的友好关...
 
-<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/XBXD6D9u3eqoqDoED?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/okSuLiFwLBNA4usR6?w=1200&ssl=1&quality=75"></div>
 
 据外交部新闻办消息，蒙古国外交部长巴·巴特策策格于12月25日向蒙古国驻中国呼和浩特总领事特·扎纳巴扎尔颁发了领事证书。
 
@@ -380,33 +380,13 @@
 
 
 ---
-### 以和硕亲王杭达多尔济命名的纪念堂正式揭幕
-
-*2026-12-25 03:14｜lkhavgadulam*
-
-<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/okSuLiFwLBNA4usR6?w=1200&ssl=1&quality=75"></div>
-
-蒙通社乌兰巴托12月25日电， 据外交部新闻办消息，12月24日，蒙古国外交部举行了以明·杭达多尔济命名的纪念堂揭幕仪式。杭达多尔济是蒙古国著名政治家、蒙古现代外交事业的奠基人之一，也是蒙古国首任外交部长，曾获和硕亲王封号。
-
-蒙古国外长巴·巴特策策格、外交部副部长贡·阿玛尔图布辛、国务秘书伦钦·孟赫图希格，以及国家和社会活动家、资深外交官、文化艺术界代表和其他贵宾出席了揭幕仪式。
-
-仪式上，蒙古国外长巴·巴特策策格在致辞中，高度评价了和硕亲王杭达多尔济在恢复和重建蒙古国独立与主权事业中作出的贡献，并强调他的爱国精神、政治担当和外交实践。她指出，应当珍视蒙古国现代外交事业的历史传统和宝贵遗产，并将历代外交官为祖国作出的奉献与努力传承给后代。
-
-揭幕仪式期间，现场安放了明·杭达多尔济的肖像画及国家印玺，以缅怀和纪念其历史功绩与卓越贡献。
-
-1911年，随着民族独立革命的胜利，蒙古国重新宣布独立，并成立了由五个部组成的博克多汗国政府。当时，蒙古国任命和硕亲王杭达多尔济担任副首相、总理大臣兼掌管外交事务大臣。这一任命成为蒙古现代外交机构诞生和发展的历史起点。
-
-此次以外交事务总理大臣、和硕亲王杭达多尔济的纪念堂，由外交部门全体工作人员共同捐资建设。其中，和硕亲王杭达多尔济的肖像画由蒙古国功勋文化工作者、肖像画大师及画家恩·奥尔洪创作；国家印玺则由雕塑家特·达瓦桑布和金银工艺大师格·措格特额尔登共同制作。
-
-
----
 ### “巴嘎诺尔”股份公司计划于2027年开采495万吨煤炭
 
 *2026-12-25 10:08｜Myagmardulam S*
 
 蒙通社乌兰巴托12月25日电，“巴嘎诺尔”股份公司计划于2027年开采495万吨煤炭，实现2913亿图格里克的营业收入。与此同时，公司表示，计划将土壤剥离量减少7.5%，控制在1980万立方米。
 
-<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/XBXD6D9u3eqoqDoED?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/okSuLiFwLBNA4usR6?w=1200&ssl=1&quality=75"></div>
 
 “巴嘎诺尔”股份公司计划于2027年开采495万吨煤炭，实现2913亿图格里克的营业收入。与此同时，公司表示，计划将土壤剥离量减少7.5%，控制在1980万立方米。
 
@@ -700,7 +680,7 @@
 
 刚开始从事畜牧业时，在父母的帮助下，我们拥有了5头带犊的母牛和150只小牲畜。我的父母都是国家优秀牧民，他们把一部分牲畜分给了我们，我们的牧区生活也由此开始。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.xos.erxes.io%2Fcore%2Fv1%2Fread-file%3Fkey%3Derxes-saas%252Fjrfl7tLOd2v4vqOwSgChWUntitled.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.xos.erxes.io%2Fcore%2Fv1%2Fread-file%3Fkey%3Derxes-saas%252Fjrfl7tLOd2v4vqOwSgChWUntitled.png&q=45"></div>
 
 2021年夏天，有三户家庭从城里来到我们家，住了一个多月。他们对牧民的生活方式以及传统乳制品的制作方法非常感兴趣。正是在那个时候，我们开始想到，可以向更多人介绍牧民的生活，让他们了解蒙古民族的传统习俗和文化。
 
@@ -1314,6 +1294,28 @@
 
 蒙古国科学院中国研究中心成立暨《习近平谈治国理政》第三卷首发式举行
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6ace08bee0ac3.jpeg&q=75"></div><p align="center"><em>全球女性议员大会圆满结束</em></p>
+
+
+---
+### 以和硕亲王杭达多尔济命名的纪念堂正式揭幕
+
+*2026-12-25 03:14｜lkhavgadulam*
+
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/okSuLiFwLBNA4usR6?w=1200&ssl=1&quality=75"></div>
+
+蒙通社乌兰巴托12月25日电， 据外交部新闻办消息，12月24日，蒙古国外交部举行了以明·杭达多尔济命名的纪念堂揭幕仪式。杭达多尔济是蒙古国著名政治家、蒙古现代外交事业的奠基人之一，也是蒙古国首任外交部长，曾获和硕亲王封号。
+
+蒙古国外长巴·巴特策策格、外交部副部长贡·阿玛尔图布辛、国务秘书伦钦·孟赫图希格，以及国家和社会活动家、资深外交官、文化艺术界代表和其他贵宾出席了揭幕仪式。
+
+仪式上，蒙古国外长巴·巴特策策格在致辞中，高度评价了和硕亲王杭达多尔济在恢复和重建蒙古国独立与主权事业中作出的贡献，并强调他的爱国精神、政治担当和外交实践。她指出，应当珍视蒙古国现代外交事业的历史传统和宝贵遗产，并将历代外交官为祖国作出的奉献与努力传承给后代。
+
+揭幕仪式期间，现场安放了明·杭达多尔济的肖像画及国家印玺，以缅怀和纪念其历史功绩与卓越贡献。
+
+1911年，随着民族独立革命的胜利，蒙古国重新宣布独立，并成立了由五个部组成的博克多汗国政府。当时，蒙古国任命和硕亲王杭达多尔济担任副首相、总理大臣兼掌管外交事务大臣。这一任命成为蒙古现代外交机构诞生和发展的历史起点。
+
+此次以外交事务总理大臣、和硕亲王杭达多尔济的纪念堂，由外交部门全体工作人员共同捐资建设。其中，和硕亲王杭达多尔济的肖像画由蒙古国功勋文化工作者、肖像画大师及画家恩·奥尔洪创作；国家印玺则由雕塑家特·达瓦桑布和金银工艺大师格·措格特额尔登共同制作。
+
 
 ---
 ### 尼·乌其日勒：将促进非矿产品出口
@@ -1586,24 +1588,6 @@
 
 
 ---
-### 巴彦电站660兆瓦电厂投资协议谈判正式启动
-
-*2026-12-11 03:21｜lkhavgadulam*
-
-<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/okSuLiFwLBNA4usR6?w=1200&ssl=1&quality=75"></div>
-
-蒙通社乌兰巴托12月11日电， 根据蒙古国总理第233号令，成立了负责巴彦660兆瓦电站项目投资谈判的工作组，由第一副总理扎·恩赫巴亚尔牵头开展工作。
-
-12月9日，投资协议工作组首次会议在经济发展部举行。会议听取了投资方关于巴彦电站项目的介绍，并就签署投资协议相关事宜交换了意见。
-
-该项目对于扩大蒙古国电力生产能力、满足不断增长的电力需求、增强能源供应可靠性，以及深化经济和投资合作具有重要意义。电站建成投产后，预计每年可生产37.221亿千瓦时净电力。
-
-截至2026年11月，项目建筑安装工程完成率已超过55%。按照计划，第一台机组将于2027年8月投入运营，第二台机组将于2028年7月投入运营。
-
-会议最后，第一副总理兼经济发展部长扎·恩赫巴亚尔要求工作组成员认真研究投资方提出的方案，并以详细的数据分析和研究为依据，尽快提交相关意见和建议。
-
-
----
 ### 国际货币基金组织：为缓解通胀压力，蒙央行有必要进一步收紧货币政策
 
 *2026-12-17 08:09｜Myagmardulam S*
@@ -1642,7 +1626,7 @@
 
 *2025-11-28 19:25*
 
-<div align="center"><img src="https://i0.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6929868b66a70.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>投资方案制定培训及投资者座谈会举办</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6929868b66a70.jpeg&q=75"></div><p align="center"><em>投资方案制定培训及投资者座谈会举办</em></p>
 
 投资与贸易局于本月27日举办了投资方案制定培训以及面向投资者的座谈会
 
@@ -1658,7 +1642,7 @@
 
 *2023-04-11 09:44*
 
-<div align="center"><img src="https://i0.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6434b052e3681.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>蒙古国设立宣传与信息委员会</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6434b052e3681.jpeg&q=75"></div><p align="center"><em>蒙古国设立宣传与信息委员会</em></p>
 
 据国家大呼拉尔媒体与公共关系司消息，在 4 月 7 日举行的国家大呼拉尔春季例会上，外交部长 巴·巴特策策格 就对外宣传蒙古国的政策、战略和合作措施做了通报。
 
@@ -1678,7 +1662,7 @@
 
 据外交部新闻办消息，蒙古国外交部长巴·巴特策策格日前以视频方式出席第五届中国国际进口博览会开幕式。
 
-<div align="center"><img src="https://i0.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/636dbfd437694.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F636dbfd437694.jpeg&q=75"></div>
 
 蒙古国外交部长巴·巴特策策格日前以视频方式出席第五届中国国际进口博览会开幕式。本届国际进口博览会以“ 为打开世界共同合作发展机会”为主题举行，并共有145 个国家、地区政府首脑和部长代表以视频方式参加。据了 解，第五届中国国际进口博览会开幕式2022年11月5日至10日在中国上海市举行。
 
@@ -1688,7 +1672,7 @@
 
 *2022-05-02 09:28*
 
-<div align="center"><img src="https://i0.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/63d396678aaa1.gif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F63d396678aaa1.gif&q=75"></div>
 
 国际货币基金组织：为缓解通胀压力，蒙央行有必要进一步收紧货币政策
 
@@ -1704,7 +1688,7 @@
 
 蒙通社讯，4月5日蒙古国总理鲁·奥云额尔登拜会国家大呼拉尔主席贡·赞丹沙塔尔，递交一份《关于解决因国际危机引发的大宗商品供应短缺问题和降低其负面影响的法律草案》，提请国家大呼拉尔讨论通过。
 
-<div align="center"><img src="https://i0.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/624bef7cd80e1.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>拟采取特殊手段保持国家经济平稳运行</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F624bef7cd80e1.jpeg&q=75"></div><p align="center"><em>拟采取特殊手段保持国家经济平稳运行</em></p>
 
 日蒙古国总理鲁·奥云额尔登拜会国家大呼拉尔主席贡·赞丹沙塔尔，递交一份《关于解决因国际危机引发的大宗商品供应短缺问题和降低其负面影响的法律草案》，提请国家大呼拉尔讨论通过。
 
@@ -1720,7 +1704,7 @@
 
 *2021-11-22 15:03*
 
-<div align="center"><img src="https://i0.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6194e94d41944.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>道•苏米亚巴扎尔: 力图将乌兰巴托市发展成大都市</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6194e94d41944.jpeg&q=75"></div><p align="center"><em>道•苏米亚巴扎尔: 力图将乌兰巴托市发展成大都市</em></p>
 
 记者日前就 2022 年 1 月 1 日生效的蒙古国《首都法》采访了首都行政长官兼乌兰巴托市长道 • 苏米亚巴扎尔
 
@@ -1746,7 +1730,7 @@
 
 据美国驻蒙古国大使馆消息，美国政 府9月13日宣布，将再向蒙古国政府提供 价值370万美元（约合105亿图格里克） 的紧急援助，以帮助抗击新冠疫情。
 
-<div align="center"><img src="https://i0.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/614a8e57af1ad.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F614a8e57af1ad.jpeg&q=75"></div>
 
 ，美国政府9月13日宣布，将再向蒙古国政府提供 价值370万美元（约合105亿图格里克） 的紧急援助，以帮助抗击新冠疫情。
 
@@ -1760,7 +1744,7 @@
 
 *2021-11-02 13:09*
 
-<div align="center"><img src="https://i0.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/617ed294a026a.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>有意吸引投资的20个项目</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F617ed294a026a.jpeg&q=75"></div><p align="center"><em>有意吸引投资的20个项目</em></p>
 
 在以技术、伙伴关系和投资为号召举办的“2021年额尔登特发展”经济论坛期间，共推出了16个吸引投资的项目 计划和4个社会公益项目计划。下面介绍其中比较有特点的五个项目。
 
@@ -1780,7 +1764,7 @@
 
 *2021-11-01 13:11*
 
-<div align="center"><img src="https://i0.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/617ed3dc2bbb3.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>蒙古国和澳大利亚工程师联合开发采矿规划软件</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F617ed3dc2bbb3.jpeg&q=75"></div><p align="center"><em>蒙古国和澳大利亚工程师联合开发采矿规划软件</em></p>
 
 在全球电子化转型之际，采矿和设计公司需要广泛使用普及性广、价格相对实惠的软件。为满足客户需求而开发的VMINE.IO平台，基于了云技术，工程师可以使用任何设备（例如，笔记本电脑或平板电脑）从家、办公室或矿场进行计 算。用户只需要准备好计算所需的信息和数据。
 
@@ -1802,7 +1786,7 @@ Vmine.io体积估算：可以加入日常在矿山作业中使用的无人机测
 
 *2021-10-21 17:03*
 
-<div align="center"><img src="https://i0.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/61712cce73817.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>投标邀请书</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F61712cce73817.jpeg&q=75"></div><p align="center"><em>投标邀请书</em></p>
 
 项目 : 塔旺陶拉盖 450MW 热电厂及 220kv 输电线路的承建和调试。
 
@@ -1826,7 +1810,7 @@ Vmine.io体积估算：可以加入日常在矿山作业中使用的无人机测
 
 *2021-09-07 13:38*
 
-<div align="center"><img src="https://i0.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/613637ed2b209.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>空运货物增加2300吨</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F613637ed2b209.jpeg&q=75"></div><p align="center"><em>空运货物增加2300吨</em></p>
 
 据国家统计总局提供的消息 ，今年前7个月，空运货物2300吨，同比增加710.5吨即44.4%。同期，空运货物达 8.8吨即0.4%，同比减少 38.2（81.3%）吨。 而国际空运量2300万吨（99.6%），比上年同期增加748.7（48.2% ）吨。
 
@@ -1842,7 +1826,7 @@ Vmine.io体积估算：可以加入日常在矿山作业中使用的无人机测
 
 据蒙央行消息，蒙央行已向符合《国 家支付系统法》要求的金融科技公司颁 发了支付服务许可证。 向“MPSC” 非银行金融机构公司、“ 投资者钱包” 非银行金融机构公司发行 电子货币的许可，向“Ashid Capital” 非银行金融机构公司发行和接收支付 卡的许可，向“ M”公司和“ G e r e g e Systems”公司发行支付卡处理器的许 可。 发放许可证仪式上，蒙央行副行长…
 
-<div align="center"><img src="https://i0.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/61357840ebcb0.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>蒙央行向金融科技公司发放支付服务许可证</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F61357840ebcb0.jpeg&q=75"></div><p align="center"><em>蒙央行向金融科技公司发放支付服务许可证</em></p>
 
 ，蒙央行已向符合《国 家支付系统法》要求的金融科技公司颁发了支付服务许可证。向“MPSC” 非银行金融机构公司、“ 投资者钱包” 非银行金融机构公司发行电子货币的许可，向“Ashid Capital” 非银行金融机构公司发行和接收支付卡的许可，向“ M”公司和“ G e r e g e Systems”公司发行支付卡处理器的许可。
 
@@ -1852,7 +1836,7 @@ Vmine.io体积估算：可以加入日常在矿山作业中使用的无人机测
 
 *2021-08-19 09:09*
 
-<div align="center"><img src="https://i0.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/611daf3c6ff75.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>塔旺陶拉盖精煤厂将从下个月开始满负荷运转</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F611daf3c6ff75.jpeg&q=75"></div><p align="center"><em>塔旺陶拉盖精煤厂将从下个月开始满负荷运转</em></p>
 
 蒙古国总理鲁·奥云额尔登8月16日考察了塔旺陶拉盖燃料公司精煤厂运作情况。据估算，2021-2022 年，乌兰巴托全市将有17.1万户家庭和1000多家企业使用60万吨精煤。
 
@@ -1870,7 +1854,7 @@ Vmine.io体积估算：可以加入日常在矿山作业中使用的无人机测
 
 *2021-08-06 12:16*
 
-<div align="center"><img src="https://i0.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/610cb7a9f1824.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F610cb7a9f1824.jpeg&q=75"></div>
 
 矿业与重工业部长格· 云登日前通报说，为了避免国内汽油短缺，蒙古国决定从中国进口汽油。目前，第一批汽油已运抵边境口岸。俄方表示，由于该国燃油价格上涨，将在一段时间内限制向蒙古国出口98 号和95号汽油。
 
@@ -1882,7 +1866,7 @@ Vmine.io体积估算：可以加入日常在矿山作业中使用的无人机测
 
 *2021-06-08 01:11*
 
-<div align="center"><img src="https://i0.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/60be53569b4df.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>肉类价格已达到近年来最高水平</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F60be53569b4df.jpeg&q=75"></div><p align="center"><em>肉类价格已达到近年来最高水平</em></p>
 
 商户称，每年春天肉类价格都会上涨。这是因为肉类供应减少。调查发现，一些老年人的养老金不够买一只整羊。
 
@@ -1900,7 +1884,7 @@ Vmine.io体积估算：可以加入日常在矿山作业中使用的无人机测
 
 *2021-04-26 09:51*
 
-<div align="center"><img src="https://i0.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/60861c9669056.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F60861c9669056.jpeg&q=75"></div>
 
 RE/MAX Mongolia公司3月份销售额达到740亿图格里克，同比增长两倍，创近 六年来的最高成绩。总销售额的78%由贸易组成，其余部分则由租赁交易组成。按房地产类型来看，公寓占74%，办公楼占7%，其余的 11%为土地和商业地产。
 
@@ -1912,7 +1896,7 @@ RE/MAX Mongolia公司3月份销售额达到740亿图格里克，同比增长两�
 
 蒙通社讯，本期将介绍馆哈 拉和林博物馆馆藏的罗马教皇 英诺森四世写给蒙古大汗的信 和贵由汗写给依诺增爵四世的 回信。 罗马教皇英诺森四世写给蒙 古大汗的信，梵蒂冈，1245年 根据罗马教皇英诺森四世的 命令，方济各会修士普莱诺· 德·卡皮尼于1245年4月16日 为将信转交给蒙古大汗，并为 收集有关蒙古人的信息离开里 昂市。
 
-<div align="center"><img src="https://i0.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/5fd7aca65149c.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>罗马教皇英诺森四世写给蒙古大汗的信</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F5fd7aca65149c.png&q=75"></div><p align="center"><em>罗马教皇英诺森四世写给蒙古大汗的信</em></p>
 
 ，本期将介绍馆哈拉和林博物馆馆藏的罗马教皇英诺森四世写给蒙古大汗的信和贵由汗写给依诺增爵四世的回信。罗马教皇英诺森四世写给蒙古大汗的信，梵蒂冈，1245年根据罗马教皇英诺森四世的命令，方济各会修士普莱诺· 德·卡皮尼于1245年4月16日为将信转交给蒙古大汗，并为 收集有关蒙古人的信息离开里昂市。
 
@@ -1922,7 +1906,7 @@ RE/MAX Mongolia公司3月份销售额达到740亿图格里克，同比增长两�
 
 *2020-12-01 10:46*
 
-<div align="center"><img src="https://i0.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/5fbe92bceed18.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>民众储存美元的意愿下降</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F5fbe92bceed18.jpeg&q=75"></div><p align="center"><em>民众储存美元的意愿下降</em></p>
 
 存款不仅是民众未来的保障，还是能获得高回报的可靠投资。人们存款的目的都不同，有的是存给子女， 有的是用于买房买车。人的物质需求是无限的。您能守护好自己的钱财吗？人们都说花钱容易，挣钱难。但是现如今，存钱更容易。例如，您不必去银行就可以使用互联网和手机在 极短的时间内开设一个帐户。即便是很少的钱，也可以存下来。银行不仅可为您增加资金，而且还能保护您。
 
@@ -2003,3 +1987,25 @@ RE/MAX Mongolia公司3月份销售额达到740亿图格里克，同比增长两�
 沙·巴特巴亚尔强调，“绿色长城”项目是充分体现蒙古国与韩国在环境保护领域合作实际成果的成功项目之一，并表示，将于近期通过项目指导委员会会议讨论与项目后续实施有关的各项事宜。
 
 此外，沙·巴特巴亚尔国务秘书代表部门全体同仁，对李俊根为蒙古国防治荒漠化、开展植树造林、在林业领域引进先进设备与技术、提升本国专业人才能力，以及加强两国友好和主频关系作所作出的重要贡献表示感谢，并祝愿他今后的工作取得更大成就。
+
+
+---
+### 南戈壁省：今年共实施76.85公里公路建设工程
+
+*2026-12-23 04:10｜lkhavgadulam*
+
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/okSuLiFwLBNA4usR6?w=1200&ssl=1&quality=75"></div>
+
+蒙通社驻南戈壁省记者报道， 在“发展中的南戈壁”计划框架下，南戈壁省正分阶段实施公路网络扩建工程，包括通过建设硬化路面公路连接各县与省中心，以及改善地方公路和基础设施。
+
+达兰扎德嘎德—巴彦达莱—古尔班特斯方向的公路建设工程于2013年启动。自2021年以来，累计修建了204公里硬化路面公路，使该线路公路总长度达到234公里。
+
+今年，在达兰扎德嘎德—巴彦达莱—古尔班特斯方向修建了8.8公里公路；修建了连接塞布雷县与巴彦达莱—古尔班特斯方向公路的7.75公里公路；汉洪戈尔—达兰扎德嘎德方向2.3公里；曼达勒敖包—布尔干—达兰扎德嘎德方向2公里；达兰扎德嘎德—诺木贡方向3.4公里；以及连接曼莱县与塔旺陶拉盖—杭吉方向公路的6公里公路。由此，今年共修建了30.25公里硬化路面公路。
+
+此外，目前还在继续实施公路建设工程，其中汉洪戈尔县18.6公里、布尔干县10公里、曼莱县6公里、呼尔门县和诺木贡县各5公里、曼达勒敖包县2公里，合计46.6公里。
+
+2021年至2026年，南戈壁省已在15个县城累计铺设52.82公里公路，改善了当地公路基础设施。
+
+此外，今年还在沙尔泰格路口建设了可容纳200辆汽车的停车场，并在达兰扎德嘎德县迎宾门和送别门附近建设了可容纳54辆汽车的停车场。
+
+公路建设工程将改善各县之间的交通通行条件，为居民提供更加安全、舒适的出行环境，同时为地方基础设施发展作出贡献。

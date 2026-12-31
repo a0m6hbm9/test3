@@ -1,3 +1,83 @@
+### Aussie coach addresses Smith's retirement speculation
+
+*2026-12-31 07:33*
+
+Andrew McDonald remains hopeful Steve Smith will play through Australia's bumper 2027 schedule, but is aware the end is near for the legendary batter.
+
+標籤：Cricket、Sport
+
+
+---
+### Tributes for revered restaurateur who gave SA a taste of Vietnam
+
+*2026-12-31 07:09｜Daniel Keane*
+
+A restaurateur who arrived in Australia as a refugee "with nothing but the clothes on his back" is being remembered for helping introduce Vietnamese culture and cuisine to Adelaide, following his death at the age of 82.
+
+標籤：Chefs、Death and Dying
+
+
+---
+### CommSec customers have passport details stolen in third-party hack
+
+*2026-12-31 06:59｜Ange Lavoipierre*
+
+An undisclosed number of Australian CommSec customers have had copies of their passports or photo ID stolen in a cyber attack on a foreign-owned ID verification provider.
+
+標籤：Cyber Security、Cyber Crime、AI、AI Ethics
+
+
+---
+### US bans Chinese cars until at least 2042
+
+*2026-12-31 06:51*
+
+The US president, Donald Trump, has signed legislation banning the import and sale of Chinese cars for 15 years.
+
+標籤：Trade、World Politics、Automotive Industry
+
+
+---
+### End of half-price fares drives 18,000 Victorians to purchase annual myki
+
+*2026-12-31 06:30｜Emma D'Agostino and Rosie Barnett*
+
+Victoria's discounted public transport fares end on January 2, but thousands of commuters are seeking to lock in savings with annual passes.
+
+標籤：Public Transport、Cost of Living
+
+
+---
+### Two fatal crashes take Tasmania's annual road toll to 40
+
+*2026-12-31 05:57｜Hayden Smith*
+
+Tasmania Police says it will maintain a heightened presence on the state's roads over the new year period after the death of two Tasmanian men in separate car crashes.
+
+標籤：Road Accidents and Incidents
+
+
+---
+### Queensland's 2026 weather wrapped: Scorching heatwaves to large hailstones
+
+*2026-12-31 05:12｜Jacqui McLaren*
+
+From huge hailstones to sweltering heatwaves, the sunshine state has seen it all this year. Here's Queensland's 2026 weather wrapped.
+
+標籤：Weather
+
+
+---
+### Prime minister urges Australians to face 2027 challenges 'united'
+
+*2026-12-31 05:02*
+
+Anthony Albanese has shared a New Year's Eve message, urging Australians to face 2027 together amid growing anxieties about cyber attacks, AI going rogue and ongoing global conflicts.
+
+標籤：Government and Politics
+
+
+---
 ### Man arrested over alleged tomahawk attack in Alice Springs
 
 *2026-12-31 04:41*
@@ -102,15 +182,15 @@ Police say the woman alleged she was using a rideshare service when the driver t
 
 *2026-12-31 01:39｜Scout Wallen*
 
-The company says it has so far been negatively impacted by about $1 billion due to the attack, in a statement to the ASX.
+In a statement to the ASX, Woolworths puts the cost of the early December cyber attack on the retailer at $1 billion.
 
-標籤：Cyber Crime、Cyber Security、Supermarkets
+標籤：Cyber Crime、Cyber Security、Supermarkets、Company News、Retail Industry
 
 
 ---
 ### Revellers flock to secure prime New Year's Eve fireworks spots
 
-*2026-12-31 01:36｜Shannon Corvo, Andi Yu, Olivia Sanders, Annabel Whitehouse, Lewis Wiseman, and Lauren Smith*
+*2026-12-31 01:36*
 
 Revellers have braved dreary weather to secure a prime viewing spot for the Sydney Harbour New Year's Eve fireworks, ahead of celebrations taking place across the country to mark the start of 2027.
 
@@ -148,11 +228,11 @@ Italian fashion brand Gucci and its parent company Kering are fielding a public 
 
 
 ---
-### Stolen SUV crashes into NSW home with mother and children inside
+### Allegedly stolen SUV crashes into home with mother and children inside
 
 *2026-12-31 00:14｜Charles Rushforth and Kelly Fuller*
 
-A person is in custody and a major police search is continuing after a stolen SUV crashed into a Woonona home following a police pursuit, narrowly avoiding injuring a family of four.
+A teenager has been charged with a range of serious offences after an allegedly stolen SUV crashed into a Woonona home following a police pursuit, narrowly avoiding injuring a family of four.
 
 標籤：Transport Accidents and Incidents、Police
 
@@ -165,81 +245,3 @@ A person is in custody and a major police search is continuing after a stolen SU
 Different coastlines and different cultures, but one shared mission of saving lives. The decades-long exchange between Japan and Australia strengthens skills, knowledge and cultural ties.
 
 標籤：Surf Life Saving
-
-
----
-### Man charged with murder as police allege hit-and-run was 'premeditated'
-
-*2026-12-30 23:52｜Giselle Wakatama and Jess Scully*
-
-Police were called to High Street, Greta late last night, where a 28-year-old man had allegedly been hit by a ute.
-
-標籤：Road Accidents and Incidents、Police
-
-
----
-### Teenager killed in jet ski incident was visiting from tiny Pacific nation
-
-*2026-12-30 23:48*
-
-Latoya Fulupualasi Tonuia was swimming near Altona Pier in Melbourne when she was struck by an out-of-control jet ski on Monday afternoon.
-
-標籤：Marine Incidents
-
-
----
-### Man dies after being pulled from water at Merimbula
-
-*2026-12-30 23:36｜Toby Hemmings*
-
-Emergency services were called to Mitchies Jetty at Merimbula this morning after reports a man had been pulled unconscious from the water.
-
-標籤：Accidents and Emergency Incidents
-
-
----
-### Unpacking the social media food trends of 2026
-
-*2026-12-30 23:00｜Anna Chisholm*
-
-The food trends that won over algorithms in the past 12 months.
-
-
----
-### Bomb squad search parklands following vet arrest
-
-*2026-12-30 22:46｜Matthew Ward Agius*
-
-Police returned to search the Adelaide MotoGP circuit construction site after a veterinarian was charged with multiple offences including attempted arson, but say "no further evidence" was found.
-
-標籤：Police
-
-
----
-### Consumers urged to check credit scores after Equifax breach
-
-*2026-12-30 22:12｜Alison Xiao*
-
-Consumers are advised to be vigilant to fraud attempts after Equifax confirmed an unauthorised third party had accessed some credit files.
-
-標籤：Cyber Security
-
-
----
-### Fast-finishing Lynx ends WNBL losing run against Venom
-
-*2026-12-30 22:02*
-
-Chinese star Han Xu's return to Western Australia ends in heartache after the Perth Lynx digs deep to beat Geelong Venom in a back-and-forth encounter.
-
-標籤：WNBL、Basketball、Sport
-
-
----
-### Black Caps claim to have 'a lot of gas' as they chase rare series win
-
-*2026-12-30 21:18*
-
-New Zealand captain Tom Latham says he is confident his side can secure a Test series victory over Australia in Sydney.
-
-標籤：Cricket、Sport

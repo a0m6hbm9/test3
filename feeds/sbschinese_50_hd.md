@@ -10,7 +10,7 @@ Woolworths 聲明中表示，貨品供應逐步改善，近日銷售額受到的
 
 Published 31 December 2026 1:12 pm
 
-Updated 3 hrs ago, 1:24 pm
+Updated 5 hrs ago, 1:24 pm
 
 Woolworths 於 2026 年 12 月初遭受網絡攻擊，暫停網上購物服務外，內部訂貨、庫存管理及供應鏈系統亦受影響，導致多個州份分店營運陷入混亂。
 
@@ -88,7 +88,7 @@ Janus Electric 旗下的油改電貨車。 Credit: Janus Electric
 
 Published 30 December 2026 6:49 pm
 
-Updated 21 hrs ago, 6:56 pm
+Updated 1 day ago, 6:56 pm
 
 專門將柴油貨車改裝成電動貨車的公司 Janus Electric，向澳洲證券交易所 (ASX) 發聲明，證實周日 (12 月 27 日) 雪梨西南區 Moorebank 一個充電站，旗下車輛在充電期間，懷疑過熱引發火災。
 
@@ -115,114 +115,6 @@ Updated 21 hrs ago, 6:56 pm
 署方回應，相關撥款不會用於資助這次起火的舊款電池。
 
 新州消防部門 2025 年發布數據顯示，2024 年汽車起火個案中，每 40 宗有一宗與電動車有關，呈增加趨勢，但比例仍遠低於油車。
-
-
----
-### 【迎接新年】世界各地習俗千奇百趣：穿黃內褲、吃蕎麥麵、登高望遠
-
-*2026-12-30 15:05｜Yumi Oba*
-
-將黃色內褲反轉穿、午夜 12 時吃下 12 顆葡萄，或拖著行李箱到屋外走一圈...... 不同文化有各自有趣又獨特的迎新年習俗，希望藉此為新一年帶來好運、財富和美好。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fd8%2Fea%2Fc7a4edd34885903823ec2855284d%2Fgfx-241226-new-years-traditions-header.png&q=75"></div><p align="center"><em>Fireworks on Sydney Harbour for New Year's.</em></p>
-
-在一些文化中，吃長麵條或穿黃色內褲，是常見的「迎新年」習俗。 Source: Getty / Anadolu
-
-Published 30 December 2026 3:05 pm
-
-Updated 1 day ago, 3:50 pm
-
-世界各地不同社群，有各自的傳統習俗，相信透過特定儀式，能為新一年帶來好運、財富及新機遇。SBS 多種語言節目製作人，分享不同社群別具特色的新年慶祝方式。
-
-對意大利人來說，想在新一年迎來好運，可能只需要選對內褲。
-
-SBS 意大利語節目製作人 Andrea Borghese 表示：「最廣為人知的習俗，是在除夕夜穿上紅色內褲，象徵好運及生育能力。」
-
-不過，在委內瑞拉及厄瓜多爾等國家，黃色才是代表幸運的顏色。
-
-SBS 西班牙語節目製作人 Esther Lozano 表示：「通常在除夕夜穿上黃色內褲，相信這樣能帶來財運和好運。有些人會先將內褲反轉穿，再翻回正面，相信這象徵新舊一年的延續。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fb0%2Faa%2F39ed3b604dc2af048584acc2a79e%2Fgettyimages-2252931670.jpg&q=75"></div><p align="center"><em>A woman stands at a table outside and holds up red and yellow underwear on hangers</em></p>
-
-Mexico City 小販售賣紅色及黃色內褲。 Source: NurPhoto / NurPhoto/NurPhoto via Getty Images
-
-衣著的講究不限於內衣。在菲律賓，有些人會穿上波點圖案的服飾迎接新年。
-
-SBS 菲律賓語節目製作人 Shiela Cubero 表示：「波點形狀猶如錢幣，象徵財富和長壽。」
-
-在巴西，除夕夜是一年中別具意義的日子，不少人會選擇穿上白色服飾迎接新年。
-
-SBS 葡萄牙語節目製作人 Fernando Vives 表示：「如果你在除夕夜身處澳洲海灘，看見有人身穿白色服飾，在午夜跳過海浪，並向大海獻上鮮花，十之八九是巴西人。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F28%2F51%2Fe9f906e64d1fb5f9baea676ad1d2%2Fgettyimages-2253643243.jpg&q=75"></div><p align="center"><em>People dressed in white in the surf at night as fireworks go off in the background</em></p>
-
-巴西人穿上白衣，在海中跳過海浪，迎接新一年來臨。 Source: Anadolu / via Getty Images
-
-白色除了象徵純潔、和平及新的開始，背後亦蘊藏深厚的歷史淵源。
-
-巴西不少新年習俗反映當地多元文化與宗教信仰的交融，包括與非裔巴西宗教信仰中的海洋女神 Yemanjá 相關的傳統儀式。Fernando Vives 表示：「午夜跳過七道海浪，是其中一項習俗。」
-
-對不少社群來說，與親友共享美食，是寄託新年願望、祈求好運的方式。
-
-在日本，在除夕夜吃「年越蕎麥麵」(Toshikoshi Soba)，也就是跨年蕎麥麵，寓意告別舊的一年，迎接新一年。
-
-SBS 日語節目製作人 Haruka Shinno 表示：「細長的麵條象徵長壽，而蕎麥麵容易咬斷，亦寓意告別過去一年的艱辛。」
-
-在西班牙，迎接新年的倒數伴隨一項挑戰：午夜鐘聲響起時，在每一下鐘聲之間，吃下一顆葡萄，共 12 顆。12 顆「幸運葡萄」分別代表一年中的 12 個月份，相傳能帶來財運、好運及豐足生活。但要跟上鐘聲的節奏並非易事。
-
-Esther Lozano 憶述：「我記得媽媽以前會預先去掉葡萄籽，因為當時還沒有無籽的葡萄。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F27%2F20%2Ffae367934ed0aa71a2a15c637564%2Fpeople-gather-at-puerta-del-sol-to-celebrate-and-eat-the-traditional-12-grapes-getty.jpg&q=75"></div><p align="center"><em>People in a crowd. Some are eating grapes</em></p>
-
-民眾聚集在西班牙首都馬德里，一同吃葡萄慶祝新年。 Source: LightRocket / Marcos del Mazo/ via Getty Images
-
-數字「23」在菲律賓別具意義，有些家庭會準備 12 種圓形水果迎接新年。
-
-Shiela Cubero 表示：「圓形猶如錢幣，象徵富足，相信能為一整年帶來財運。」
-
-另一方面在意大利，不少人會以扁豆及意式香料豬肉腸 (Cotechino) 迎接新年，相信這些食物能帶來財富、繁榮及好運。
-
-Andrea Borghese 表示：「我們家族流傳著一句說話，吃得越多扁豆，新一年賺到的錢越多。」
-
-並非所有與食物有關的新年習俗，都講究吃甚麼。在希臘部份地區，如何運用食物，才是習俗的重點。午夜時分，有些家庭會在家門前摔破一個石榴。
-
-SBS 希臘語節目製作人 Anastasia Rallis 表示：「在希臘，石榴被視為好運和富足的象徵。石榴籽散落得越多，寓意一家人在新一年的好運越多。」
-
-希臘另一傳統習俗，是在除夕夜將一種名為「Skylokremmydo」的生洋蔥掛在家門外。
-
-他說：「洋蔥即使採摘後，仍能繼續生長，象徵生命、成長及新的開始。到了元旦，家中最年長的成員會用洋蔥輕拍其他家庭成員的頭部，將他們喚醒，祝願大家在新一年好運連連、身體健康。」
-
-不少新年習俗旨在祈求好運，亦有一些習俗著重放下過去，迎接新開始。
-
-在日本，佛教寺院會透過一項名為「除夜之鐘」(Joya no Kanep) 的傳統儀式，敲響 108 下鐘聲，迎接新年。根據佛教教義，這個數字代表世人的 108 種煩惱與執念。
-
-SBS 日語節目製作人 Haruka Shinno 表示：「這項儀式旨在讓人放下這些煩惱與執念，以清晰的思緒與純淨心靈迎接新一年。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F15%2Ff1%2Fbf172aeb4581b9b7d0df21f3ab9a%2Fgettyimages-1245902584.jpg&q=75"></div><p align="center"><em>Two monks stand below a huge bell they are ringing</em></p>
-
-在日本透過名為「除夜之鐘」的傳統儀式，敲響 108 下鐘聲迎新年。 Source: Anadolu / via Getty Images
-
-在一些文化傳統，迎接新年意味要走出家門、付諸行動，無論登山，還是帶著行李箱散步。
-
-SBS 中文節目製作人李芯蕊 (Rena Li) 表示：「我很喜歡一項新年習俗是『登高』。透過攀登山峰或到訪高處迎接新年，象徵好運、新開始及更上一層樓。」
-
-至於期望在新一年外出旅遊，哥倫比亞及墨西哥等拉丁美洲國家的部份民眾，有另一種迎新方式。他們會帶著行李箱繞街走一圈，期望新一年能踏上更多新旅程。
-
-SBS 西班牙語節目製作人 Esther Lozano 表示：「有些人會在行李箱內放入夏季衣物，希望能到海灘度假；亦有人會放入護照，期盼實現夢寐以求的旅程。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F21%2F90%2Fc52314964268aa7509e476c4f1b8%2Fgettyimages-2191998233.jpg&q=75"></div><p align="center"><em>Lots of people on a mountain area at sunrise</em></p>
-
-在中國登高迎接新年是受歡迎的活動之一。 Credit: VCG via Getty Images
-
-從寓意好運的內褲，到具有象徵意義的食物及儀式，不同文化的新年習俗或許截然不同，但同樣承載著對新一年的共同期盼。
-
-移民及跨文化研究專家 Fethi Mansouri 教授表示，除夕慶祝活動正好體現不同文化傳統如何共存，同時促進社會凝聚力。「如果我們進一步探索，透過深入了解，會發現很多共通的人文及普世價值，將所有人緊密連繫起。而這些價值正是社會凝聚力的核心所在。」
-
-在澳洲這樣的多元文化社會，認識彼此共有價值觀，而非單純聚焦於文化差異，尤其重要。
-
-他說：「當我們開始思考的不單是甚麼對自己最有利，亦會考慮甚麼對他人最好，即使外貌與自己不同、語言不同、有各自的慶祝方式，甚至信奉不同的神明。當這種思考模式在我們腦海裡萌芽，便可以說人類終究是一個大家庭。」
-
-無論透過食物、服飾，還是富有象徵意義的儀式，這些傳統習俗都以不同方式，表達很多人共同的願望：期盼來年更美好！
 
 
 ---
@@ -302,7 +194,7 @@ ABC 取得文件顯示，國際投資爭端解決中心已正式受理案件，�
 
 生活成本持續高企，但一年一度「拆禮物日」減價優惠依然吸引不少人趁機購物。預計全國消費額將達到 16.4 億元，反映面對經濟壓力，市民仍希望把握折扣優惠，節省購物開支。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F9b%2Fd5%2Fdc338c9b401788b402b8c259c6b9%2F20241226159431440207-original.jpg&q=75"></div><p align="center"><em>Dense crowds of pedestrians fill a tree-lined city shopping street, with a large digital advertising screen displaying a black-and-white portrait of a man.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/9b/d5/dc338c9b401788b402b8c259c6b9/20241226159431440207-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Dense crowds of pedestrians fill a tree-lined city shopping street, with a large digital advertising screen displaying a black-and-white portrait of a man.</em></p>
 
 隨著零售商在「拆禮物日」推出大減價優惠，預計數以百萬計的澳洲民眾趁機外出購物。 Source: AAP / Stephen Saphore
 
@@ -354,7 +246,7 @@ Updated 26 December 2026 5:20 pm
 
 生活成本壓力依然沉重，但有調查顯示，未有影響澳洲人 2027 年假期的外遊計劃。比較機票價格、住宿費用及匯率後，哪些旅遊目的地能在 2027 年脫穎而出？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F7c%2F4f%2F6d0a4e124a02a3c0818b4c80f34d%2Fgettyimages-550859205.jpg&q=75"></div><p align="center"><em>An aerial shot of a small city among trees and the water.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/7c/4f/6d0a4e124a02a3c0818b4c80f34d/gettyimages-550859205.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>An aerial shot of a small city among trees and the water.</em></p>
 
 有旅遊公司指出，斯里蘭卡是其中一個性價比較高的旅遊目的地。 Source: Getty / Tuul & Bruno Morandi
 
@@ -372,7 +264,7 @@ Expedia Australia 高級總監卡沙根 (Darren Karshagen) 向 SBS 新聞表示�
 
 Skyscanner 根據經濟艙票價趨勢作出的分析，發現多個目的地機票價格較一年前有所回落。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F41%2F6e%2Fa87b293f40a2b37462ef7dff1190%2Fexpedia-best-value-destinations.png&q=75"></div><p align="center"><em>A graph showing the travel destinations that have dropped in flight cost.</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/41/6e/a87b293f40a2b37462ef7dff1190/expedia-best-value-destinations.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>A graph showing the travel destinations that have dropped in flight cost.</em></p>
 
 機票跌幅較大十個目的地。 Source: SBS
 
@@ -412,7 +304,7 @@ Expedia 數據反映出類似行為轉變，使用「經濟型住宿」篩選器
 
 最新數據顯示，澳洲青少年犯罪率過去十年下跌 31%。但相關案件為何仍不時成為新聞頭條，甚至成為政壇關注焦點？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F11%2F48%2F49cd3fb8498280ef762f3062dcb5%2Fgettyimages-454343924.jpg&q=75"></div><p align="center"><em>A close-up rear view of a person wearing denim shorts and a striped shirt with their hands cuffed behind their back.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/11/48/49cd3fb8498280ef762f3062dcb5/gettyimages-454343924.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A close-up rear view of a person wearing denim shorts and a striped shirt with their hands cuffed behind their back.</em></p>
 
 有社會服務機構指出，全國青少年司法數據顯示，澳洲青少年犯罪率下跌，與外界所稱的「青少年犯罪危機」說法不太相符。 Source: Getty / Robert Nickelsberg
 
@@ -466,7 +358,7 @@ Higginson 副教授警告，嚴刑峻法可能產生反效果。她表示：「�
 
 一名男子被指為中國政府從事間諜活動，包括監視澳洲官員和香港民主活動人士，因涉嫌外國干預罪行被捕。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fcb%2F2a%2F3722033a4825b3931cc1edaeb73d%2Fspy-presser.jpg&q=75"></div><p align="center"><em>A police officer speaks at a press conference. The Australian Federal Police logo is behind her.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/cb/2a/3722033a4825b3931cc1edaeb73d/spy-presser.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A police officer speaks at a press conference. The Australian Federal Police logo is behind her.</em></p>
 
 聯邦警察負責國家安全的副警務處長西雷克。 Source: AAP / Mick Tsikas
 
@@ -502,7 +394,7 @@ Published 8 December 2026 5:26 pm
 
 一名中國太陽能公司經理涉嫌將現金藏在茶葉禮盒內，企圖賄賂聯邦公職人員，被判囚 12 個月，刑期獲暫緩執行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F74%2Fd6%2F1a05218b497e921f1500b783a623%2Funtitled.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/74/d6/1a05218b497e921f1500b783a623/untitled.jpg?w=1200&ssl=1&quality=75"></div>
 
 被告在雪梨國際機場準備離境時被捕，之後被引渡到昆州。 Credit: AFP/Queensland Police
 
@@ -530,75 +422,13 @@ Published 20 August 2026 3:04 pm
 
 
 ---
-### 芬蘭擊落疑似俄羅斯巡航導彈 歐洲多國領袖譴責
-
-*2026-12-27 11:27*
-
-芬蘭總統表示，烏克蘭戰事已波及鄰近地區，並引發魯莽及危險的情況。
-
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/8d/b8/0a19b2dc4f69a72e22864d5eb209/20261224160546431544-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A bright orange glow and a thick plume of white smoke rise from a small fire among snow-covered evergreen trees on a steep mountainside.</em></p>
-
-芬蘭國防部長表示，空軍軍機從邊境開始追蹤一個飛行物，其後在芬蘭中部 Pihtipudas 東北約 20 公里 Havukkamäki 地區將其擊落。 Source: AAP / Finland Air Force / EPA
-
-Published 27 December 2026 11:27 am
-
-Updated 28 December 2026 10:08 am
-
-芬蘭周五表示，兩日前在該國領空擊落的飛行物，「極有可能」是俄羅斯巡航導彈。這是俄烏戰事爆發以來，北歐及波羅的海地區首宗有報告同類攔截事件。
-
-芬蘭國防部長其後表示，一架俄羅斯軍機涉嫌於周五晚上侵犯芬蘭領空，是近年多宗同類事件之一。
-
-芬蘭總統斯圖布 (Alexander Stubb) 在記者會表示，該枚巡航導彈載有炸藥，懷疑由軍機發射的俄羅斯 Kh-101 巡航導彈。
-
-他指目前沒有理由認為導彈事件是「蓄意針對芬蘭的行為」，軍方決定將導彈擊落，部份原因是導彈飛經一個彈藥儲存庫附近。
-
-斯圖布表示：「俄羅斯在烏克蘭發動的侵略戰爭，已波及我們鄰近地區，並引發這類魯莽及危險情況。局勢意外升級的風險確實存在。歐洲必須攜手合作，結束這場戰爭。」
-
-芬蘭空軍司令赫拉寧 (Timo Herranen) 表示，周三領空遭侵犯前不久，芬蘭曾接獲俄羅斯聖彼得堡地區航空交通管制部門的警告，指一個不明飛行物正飛向芬蘭領空。
-
-芬蘭國防部長海凱寧 (Antti Häkkänen) 聲明中表示，涉嫌周五侵犯芬蘭領空的軍機，越過芬蘭位於波羅的海的海上邊界。
-
-他說：「我們嚴肅看待這宗涉嫌侵犯領土事件，並已立即展開調查。」
-
-俄羅斯政府周五暫未就兩宗事件作出回應。位於芬蘭首都赫爾辛基的俄羅斯大使館因聖誕假期關閉，亦未有即時回應。
-
-多名歐洲領袖及官員相繼譴責導彈事件，指過去一年安全事故持續增加，責任在於俄羅斯。
-
-歐盟委員會主席馮德萊恩 (Ursula von der Leyen) 表示：「我讚揚芬蘭當局迅速而果斷的應對措施。這些挑釁行為只會令歐洲更團結，加強我們協助烏克蘭取得勝利的決心。」
-
-歐盟外交政策主管卡拉斯 (Kaja Kallas) 形容，今次事件是「莫斯科一連串不斷增加魯莽挑釁行為中的最新一宗」。
-
-由八個北歐及波羅的海國家組成的國家集團表示，俄羅斯必須為對烏克蘭發動戰爭所引發的安全事故負上全部責任。
-
-今年 11 月及 7 月，俄羅斯巡航導彈先後墜落波蘭境內，波蘭當時形容事件是挑釁行為。
-
-北歐及波羅的海國家亦發生多宗軍用無人機入侵事件，不少涉及烏克蘭無人機。烏克蘭政府指，這些無人機受俄羅斯訊號干擾而偏離航道。
-
-部份無人機已遭擊落，但區內過往未有攔截巡航導彈報告。
-
-該枚疑似巡航導彈從俄羅斯進入芬蘭領空，周三在距離 Haapajärvi 彈藥儲存庫約 30 公里地方，遭芬蘭空軍軍機擊落。芬蘭在該儲存庫存放火炮及迫擊炮彈藥。
-
-周三導彈墜落後不久拍攝的空中照片顯示，白雪覆蓋的森林中，出現一處火光明亮但範圍有限的火場，現場冒出大量灰色濃煙。
-
-斯圖布表示：「空軍決定擊落導彈的其中一個原因，是導彈當時位於彈藥儲存庫附近，但這是整個事件中的其中一項因素，我們目前尚未據此作出結論。」
-
-他說：「芬蘭目前並未面臨直接的軍事威脅，但今次事件非常嚴重，亦極不尋常。」
-
-斯圖布補充，已與北約盟國及北約秘書長呂特 (Mark Rutte) 聯絡。
-
-芬蘭東部與俄羅斯接壤，兩國邊境長達 1,340 公里。為應對俄羅斯全面入侵烏克蘭，芬蘭於 2023 年加入北大西洋公約組織 (NATO)，結束維持數十年、歷經冷戰時期的中立政策。
-
-呂特表示，北約與成員國芬蘭堅定團結一致，並將繼續加強北約東翼的防禦能力。
-
-
----
 ### 我們的團隊 - Meet the Cantonese team
 
 *2014-09-26 14:09*
 
 SBS 廣東話節目報道澳洲各大城市、中、港、台及全球新聞，並在各地設有廣東話通訊員，搜羅當地人文時事與趣聞。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvideocdn-sbs.akamaized.net%2Fu%2Fvideo%2FSBS%2Fmanaged%2Fimages%2F2025%2F06%2F16%2F2433461315812_06160406_image162505_full.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/videocdn-sbs.akamaized.net/u/video/SBS/managed/images/2025/06/16/2433461315812_06160406_image162505_full.jpg?w=1200&ssl=1&quality=75"></div>
 
 31 December 2024 11:23 am
 
@@ -616,7 +446,7 @@ Skip to article content
 
 夏日英語《生活日常篇》是特別推出的夏日英語系列，透過輕鬆有趣的內容，讓你享受在假日用英語交流。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fb6%2F86%2F5c40e8204796b7f5db2e651ccdf0%2Fgettyimages-1331541560.jpg&q=75"></div><p align="center"><em>Chasing a good time</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/b6/86/5c40e8204796b7f5db2e651ccdf0/gettyimages-1331541560.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Chasing a good time</em></p>
 
 兩位女士沿着海灘散步，開懷大笑。 Credit: mihailomilovanovic/Getty Images
 
@@ -642,7 +472,7 @@ Published 30 December 2026 7:00 am
 
 維州墨爾本西區 Altona 海灘發生致命水上電單車意外，造成兩名泳客死亡。事件引起外界要求加強規管。維州州長威爾遜 (Jess Wilson) 拒絕全面禁止水上電單車，但會研究收緊使用限制，並加強執法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F7b%2Fac%2F5efef46e435aa12c417fd1d4079a%2F20250109143850811860-original.jpg&q=75"></div><p align="center"><em>A police officer in a high vis shirt rides a jet ski in the ocean.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/7b/ac/5efef46e435aa12c417fd1d4079a/20250109143850811860-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A police officer in a high vis shirt rides a jet ski in the ocean.</em></p>
 
 墨爾本海灘日前發生致命水上電單車意外，引起外界要求州政府加強監管。 Source: AAP / Joel Carrett
 
@@ -1144,6 +974,176 @@ By Niv Sadrolodabaee
 
 
 ---
+### 【迎接新年】世界各地習俗千奇百趣：穿黃內褲、吃蕎麥麵、登高望遠
+
+*2026-12-30 15:05｜Yumi Oba*
+
+將黃色內褲反轉穿、午夜 12 時吃下 12 顆葡萄，或拖著行李箱到屋外走一圈...... 不同文化有各自有趣又獨特的迎新年習俗，希望藉此為新一年帶來好運、財富和美好。
+
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/d8/ea/c7a4edd34885903823ec2855284d/gfx-241226-new-years-traditions-header.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Fireworks on Sydney Harbour for New Year's.</em></p>
+
+在一些文化中，吃長麵條或穿黃色內褲，是常見的「迎新年」習俗。 Source: Getty / Anadolu
+
+Published 30 December 2026 3:05 pm
+
+Updated 1 day ago, 3:50 pm
+
+世界各地不同社群，有各自的傳統習俗，相信透過特定儀式，能為新一年帶來好運、財富及新機遇。SBS 多種語言節目製作人，分享不同社群別具特色的新年慶祝方式。
+
+對意大利人來說，想在新一年迎來好運，可能只需要選對內褲。
+
+SBS 意大利語節目製作人 Andrea Borghese 表示：「最廣為人知的習俗，是在除夕夜穿上紅色內褲，象徵好運及生育能力。」
+
+不過，在委內瑞拉及厄瓜多爾等國家，黃色才是代表幸運的顏色。
+
+SBS 西班牙語節目製作人 Esther Lozano 表示：「通常在除夕夜穿上黃色內褲，相信這樣能帶來財運和好運。有些人會先將內褲反轉穿，再翻回正面，相信這象徵新舊一年的延續。」
+
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/b0/aa/39ed3b604dc2af048584acc2a79e/gettyimages-2252931670.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A woman stands at a table outside and holds up red and yellow underwear on hangers</em></p>
+
+Mexico City 小販售賣紅色及黃色內褲。 Source: NurPhoto / NurPhoto/NurPhoto via Getty Images
+
+衣著的講究不限於內衣。在菲律賓，有些人會穿上波點圖案的服飾迎接新年。
+
+SBS 菲律賓語節目製作人 Shiela Cubero 表示：「波點形狀猶如錢幣，象徵財富和長壽。」
+
+在巴西，除夕夜是一年中別具意義的日子，不少人會選擇穿上白色服飾迎接新年。
+
+SBS 葡萄牙語節目製作人 Fernando Vives 表示：「如果你在除夕夜身處澳洲海灘，看見有人身穿白色服飾，在午夜跳過海浪，並向大海獻上鮮花，十之八九是巴西人。」
+
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/28/51/e9f906e64d1fb5f9baea676ad1d2/gettyimages-2253643243.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>People dressed in white in the surf at night as fireworks go off in the background</em></p>
+
+巴西人穿上白衣，在海中跳過海浪，迎接新一年來臨。 Source: Anadolu / via Getty Images
+
+白色除了象徵純潔、和平及新的開始，背後亦蘊藏深厚的歷史淵源。
+
+巴西不少新年習俗反映當地多元文化與宗教信仰的交融，包括與非裔巴西宗教信仰中的海洋女神 Yemanjá 相關的傳統儀式。Fernando Vives 表示：「午夜跳過七道海浪，是其中一項習俗。」
+
+對不少社群來說，與親友共享美食，是寄託新年願望、祈求好運的方式。
+
+在日本，在除夕夜吃「年越蕎麥麵」(Toshikoshi Soba)，也就是跨年蕎麥麵，寓意告別舊的一年，迎接新一年。
+
+SBS 日語節目製作人 Haruka Shinno 表示：「細長的麵條象徵長壽，而蕎麥麵容易咬斷，亦寓意告別過去一年的艱辛。」
+
+在西班牙，迎接新年的倒數伴隨一項挑戰：午夜鐘聲響起時，在每一下鐘聲之間，吃下一顆葡萄，共 12 顆。12 顆「幸運葡萄」分別代表一年中的 12 個月份，相傳能帶來財運、好運及豐足生活。但要跟上鐘聲的節奏並非易事。
+
+Esther Lozano 憶述：「我記得媽媽以前會預先去掉葡萄籽，因為當時還沒有無籽的葡萄。」
+
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/27/20/fae367934ed0aa71a2a15c637564/people-gather-at-puerta-del-sol-to-celebrate-and-eat-the-traditional-12-grapes-getty.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>People in a crowd. Some are eating grapes</em></p>
+
+民眾聚集在西班牙首都馬德里，一同吃葡萄慶祝新年。 Source: LightRocket / Marcos del Mazo/ via Getty Images
+
+數字「23」在菲律賓別具意義，有些家庭會準備 12 種圓形水果迎接新年。
+
+Shiela Cubero 表示：「圓形猶如錢幣，象徵富足，相信能為一整年帶來財運。」
+
+另一方面在意大利，不少人會以扁豆及意式香料豬肉腸 (Cotechino) 迎接新年，相信這些食物能帶來財富、繁榮及好運。
+
+Andrea Borghese 表示：「我們家族流傳著一句說話，吃得越多扁豆，新一年賺到的錢越多。」
+
+並非所有與食物有關的新年習俗，都講究吃甚麼。在希臘部份地區，如何運用食物，才是習俗的重點。午夜時分，有些家庭會在家門前摔破一個石榴。
+
+SBS 希臘語節目製作人 Anastasia Rallis 表示：「在希臘，石榴被視為好運和富足的象徵。石榴籽散落得越多，寓意一家人在新一年的好運越多。」
+
+希臘另一傳統習俗，是在除夕夜將一種名為「Skylokremmydo」的生洋蔥掛在家門外。
+
+他說：「洋蔥即使採摘後，仍能繼續生長，象徵生命、成長及新的開始。到了元旦，家中最年長的成員會用洋蔥輕拍其他家庭成員的頭部，將他們喚醒，祝願大家在新一年好運連連、身體健康。」
+
+不少新年習俗旨在祈求好運，亦有一些習俗著重放下過去，迎接新開始。
+
+在日本，佛教寺院會透過一項名為「除夜之鐘」(Joya no Kanep) 的傳統儀式，敲響 108 下鐘聲，迎接新年。根據佛教教義，這個數字代表世人的 108 種煩惱與執念。
+
+SBS 日語節目製作人 Haruka Shinno 表示：「這項儀式旨在讓人放下這些煩惱與執念，以清晰的思緒與純淨心靈迎接新一年。」
+
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/15/f1/bf172aeb4581b9b7d0df21f3ab9a/gettyimages-1245902584.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Two monks stand below a huge bell they are ringing</em></p>
+
+在日本透過名為「除夜之鐘」的傳統儀式，敲響 108 下鐘聲迎新年。 Source: Anadolu / via Getty Images
+
+在一些文化傳統，迎接新年意味要走出家門、付諸行動，無論登山，還是帶著行李箱散步。
+
+SBS 中文節目製作人李芯蕊 (Rena Li) 表示：「我很喜歡一項新年習俗是『登高』。透過攀登山峰或到訪高處迎接新年，象徵好運、新開始及更上一層樓。」
+
+至於期望在新一年外出旅遊，哥倫比亞及墨西哥等拉丁美洲國家的部份民眾，有另一種迎新方式。他們會帶著行李箱繞街走一圈，期望新一年能踏上更多新旅程。
+
+SBS 西班牙語節目製作人 Esther Lozano 表示：「有些人會在行李箱內放入夏季衣物，希望能到海灘度假；亦有人會放入護照，期盼實現夢寐以求的旅程。」
+
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/21/90/c52314964268aa7509e476c4f1b8/gettyimages-2191998233.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Lots of people on a mountain area at sunrise</em></p>
+
+在中國登高迎接新年是受歡迎的活動之一。 Credit: VCG via Getty Images
+
+從寓意好運的內褲，到具有象徵意義的食物及儀式，不同文化的新年習俗或許截然不同，但同樣承載著對新一年的共同期盼。
+
+移民及跨文化研究專家 Fethi Mansouri 教授表示，除夕慶祝活動正好體現不同文化傳統如何共存，同時促進社會凝聚力。「如果我們進一步探索，透過深入了解，會發現很多共通的人文及普世價值，將所有人緊密連繫起。而這些價值正是社會凝聚力的核心所在。」
+
+在澳洲這樣的多元文化社會，認識彼此共有價值觀，而非單純聚焦於文化差異，尤其重要。
+
+他說：「當我們開始思考的不單是甚麼對自己最有利，亦會考慮甚麼對他人最好，即使外貌與自己不同、語言不同、有各自的慶祝方式，甚至信奉不同的神明。當這種思考模式在我們腦海裡萌芽，便可以說人類終究是一個大家庭。」
+
+無論透過食物、服飾，還是富有象徵意義的儀式，這些傳統習俗都以不同方式，表達很多人共同的願望：期盼來年更美好！
+
+
+---
+### 芬蘭擊落疑似俄羅斯巡航導彈 歐洲多國領袖譴責
+
+*2026-12-27 11:27*
+
+芬蘭總統表示，烏克蘭戰事已波及鄰近地區，並引發魯莽及危險的情況。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F8d%2Fb8%2F0a19b2dc4f69a72e22864d5eb209%2F20261224160546431544-original.jpg&q=75"></div><p align="center"><em>A bright orange glow and a thick plume of white smoke rise from a small fire among snow-covered evergreen trees on a steep mountainside.</em></p>
+
+芬蘭國防部長表示，空軍軍機從邊境開始追蹤一個飛行物，其後在芬蘭中部 Pihtipudas 東北約 20 公里 Havukkamäki 地區將其擊落。 Source: AAP / Finland Air Force / EPA
+
+Published 27 December 2026 11:27 am
+
+Updated 28 December 2026 10:08 am
+
+芬蘭周五表示，兩日前在該國領空擊落的飛行物，「極有可能」是俄羅斯巡航導彈。這是俄烏戰事爆發以來，北歐及波羅的海地區首宗有報告同類攔截事件。
+
+芬蘭國防部長其後表示，一架俄羅斯軍機涉嫌於周五晚上侵犯芬蘭領空，是近年多宗同類事件之一。
+
+芬蘭總統斯圖布 (Alexander Stubb) 在記者會表示，該枚巡航導彈載有炸藥，懷疑由軍機發射的俄羅斯 Kh-101 巡航導彈。
+
+他指目前沒有理由認為導彈事件是「蓄意針對芬蘭的行為」，軍方決定將導彈擊落，部份原因是導彈飛經一個彈藥儲存庫附近。
+
+斯圖布表示：「俄羅斯在烏克蘭發動的侵略戰爭，已波及我們鄰近地區，並引發這類魯莽及危險情況。局勢意外升級的風險確實存在。歐洲必須攜手合作，結束這場戰爭。」
+
+芬蘭空軍司令赫拉寧 (Timo Herranen) 表示，周三領空遭侵犯前不久，芬蘭曾接獲俄羅斯聖彼得堡地區航空交通管制部門的警告，指一個不明飛行物正飛向芬蘭領空。
+
+芬蘭國防部長海凱寧 (Antti Häkkänen) 聲明中表示，涉嫌周五侵犯芬蘭領空的軍機，越過芬蘭位於波羅的海的海上邊界。
+
+他說：「我們嚴肅看待這宗涉嫌侵犯領土事件，並已立即展開調查。」
+
+俄羅斯政府周五暫未就兩宗事件作出回應。位於芬蘭首都赫爾辛基的俄羅斯大使館因聖誕假期關閉，亦未有即時回應。
+
+多名歐洲領袖及官員相繼譴責導彈事件，指過去一年安全事故持續增加，責任在於俄羅斯。
+
+歐盟委員會主席馮德萊恩 (Ursula von der Leyen) 表示：「我讚揚芬蘭當局迅速而果斷的應對措施。這些挑釁行為只會令歐洲更團結，加強我們協助烏克蘭取得勝利的決心。」
+
+歐盟外交政策主管卡拉斯 (Kaja Kallas) 形容，今次事件是「莫斯科一連串不斷增加魯莽挑釁行為中的最新一宗」。
+
+由八個北歐及波羅的海國家組成的國家集團表示，俄羅斯必須為對烏克蘭發動戰爭所引發的安全事故負上全部責任。
+
+今年 11 月及 7 月，俄羅斯巡航導彈先後墜落波蘭境內，波蘭當時形容事件是挑釁行為。
+
+北歐及波羅的海國家亦發生多宗軍用無人機入侵事件，不少涉及烏克蘭無人機。烏克蘭政府指，這些無人機受俄羅斯訊號干擾而偏離航道。
+
+部份無人機已遭擊落，但區內過往未有攔截巡航導彈報告。
+
+該枚疑似巡航導彈從俄羅斯進入芬蘭領空，周三在距離 Haapajärvi 彈藥儲存庫約 30 公里地方，遭芬蘭空軍軍機擊落。芬蘭在該儲存庫存放火炮及迫擊炮彈藥。
+
+周三導彈墜落後不久拍攝的空中照片顯示，白雪覆蓋的森林中，出現一處火光明亮但範圍有限的火場，現場冒出大量灰色濃煙。
+
+斯圖布表示：「空軍決定擊落導彈的其中一個原因，是導彈當時位於彈藥儲存庫附近，但這是整個事件中的其中一項因素，我們目前尚未據此作出結論。」
+
+他說：「芬蘭目前並未面臨直接的軍事威脅，但今次事件非常嚴重，亦極不尋常。」
+
+斯圖布補充，已與北約盟國及北約秘書長呂特 (Mark Rutte) 聯絡。
+
+芬蘭東部與俄羅斯接壤，兩國邊境長達 1,340 公里。為應對俄羅斯全面入侵烏克蘭，芬蘭於 2023 年加入北大西洋公約組織 (NATO)，結束維持數十年、歷經冷戰時期的中立政策。
+
+呂特表示，北約與成員國芬蘭堅定團結一致，並將繼續加強北約東翼的防禦能力。
+
+
+---
 ### 新加坡保健系統遭非法登入 三度受襲料110萬人資料被存取
 
 *2026-12-25 16:03*
@@ -1319,36 +1319,6 @@ Updated 21 December 2026 5:27 pm
 受保障機構，包括在澳洲註冊銀行、信用合作社 (Credit Unions) 及房屋互助社。一旦財務索賠計劃啟動，目標是在七日內向存戶退還存款。
 
 單純發生網絡攻擊或銀行服務暫時中斷，不會觸發計劃啟動。這項計劃目的，是在金融機構倒閉時保障用戶。
-
-
----
-### 美國投資大師「股神」巴菲特逝世 終年96歲
-
-*2026-12-02 11:23*
-
-美國傳奇投資者、「股神」巴菲特 (Warren Buffett) 逝世，終年 96 歲。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F25%2Fa4%2F6712c1a24c149e6f860c6dc12cce%2F20261202189026617984-original.jpg&q=75"></div><p align="center"><em>Warren Buffett wearing a black suit and red tie, clasping hands together in front of the US flag.</em></p>
-
-美國投資大師巴菲特 (Warren Buffett) 被譽為股神。 Source: AP / Andrew Harnik
-
-Published 2 December 2026 11:23 am
-
-Source : AFP, Reuters
-
-巴菲特創立的投資旗艦「巴郡公司」(Berkshire Hathaway) 星期三 (12 月 2 日) 發表聲明，巴菲特當日安詳離世，未有公布死因，亦未有透露離世地點。
-
-巴菲特 1930 年出生於美國內布拉斯加州奧馬哈市，正值美國步入經濟大蕭條。其後將一間瀕臨倒閉的新英格蘭紡織廠，發展成市值超過 1.1 萬億美元的跨國企業集團巴郡公司，成為歷來最成功投資者之一，因此有「奧馬哈先知」美譽。
-
-巴菲特一直提倡價值投資理念，對全球多代投資者及企業管理層影響深遠。他以深入淺出方式講解投資哲學，形象親民，深受世界各地投資者尊敬。
-
-今年較早前，巴郡公司委任巴菲特出任榮譽主席。九個月前，他已辭任行政總裁一職，將公司管理工作交由長期副手阿貝爾 (Greg Abel) 接任。
-
-阿貝爾發表悼念聲明表示，歷史將會記錄巴菲特是有史以來最偉大的投資者，認識他的人，不論透過書信，還是親身接觸，都會記得他是一位從未停止學習和教導別人的人。又形容，巴菲特一生是一個充滿美國特色的傳奇故事。
-
-巴菲特今年 9 月致股東信中曾表示，時間終究會戰勝每一個人，但時間對他已相當慷慨。
-
-據悉，巴菲特生前累積約 1,600 億美元，早在 2006 年承諾將 99% 個人財富捐作慈善用途。
 
 
 ---

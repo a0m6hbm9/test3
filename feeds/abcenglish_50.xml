@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-31T04:41:10+00:00</updated>
+  <updated>2026-12-31T07:33:59+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,117 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/australia-coach-addresses-smith-retirement-speculation/106796836</id>
+    <title>Aussie coach addresses Smith's retirement speculation</title>
+    <updated>2026-12-31T07:33:59+00:00</updated>
+    <content type="html"><![CDATA[<p>Andrew McDonald remains hopeful Steve Smith will play through Australia's bumper 2027 schedule, but is aware the end is near for the legendary batter.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/australia-coach-addresses-smith-retirement-speculation/106796836"/>
+    <summary>Andrew McDonald remains hopeful Steve Smith will play through Australia's bumper 2027 schedule, but is aware the end is near for the legendary batter.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-31T07:33:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/vietnamese-restaurant-founder-phan-quang-dinh-remembered/107547462</id>
+    <title>Tributes for revered restaurateur who gave SA a taste of Vietnam</title>
+    <updated>2026-12-31T07:09:20+00:00</updated>
+    <author>
+      <name>Daniel Keane</name>
+    </author>
+    <content type="html"><![CDATA[<p>A restaurateur who arrived in Australia as a refugee "with nothing but the clothes on his back" is being remembered for helping introduce Vietnamese culture and cuisine to Adelaide, following his death at the age of 82.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/vietnamese-restaurant-founder-phan-quang-dinh-remembered/107547462"/>
+    <summary>A restaurateur who arrived in Australia as a refugee "with nothing but the clothes on his back" is being remembered for helping introduce Vietnamese culture and cuisine to Adelaide, following his death at the age of 82.</summary>
+    <category term="Chefs"/>
+    <category term="Death and Dying"/>
+    <published>2026-12-31T07:09:20+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/commsec-clients-passport-details-stolen-cyber-attack/107548210</id>
+    <title>CommSec customers have passport details stolen in third-party hack</title>
+    <updated>2026-12-31T06:59:53+00:00</updated>
+    <author>
+      <name>Ange Lavoipierre</name>
+    </author>
+    <content type="html"><![CDATA[<p>An undisclosed number of Australian CommSec customers have had copies of their passports or photo ID stolen in a cyber attack on a foreign-owned ID verification provider.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/commsec-clients-passport-details-stolen-cyber-attack/107548210"/>
+    <summary>An undisclosed number of Australian CommSec customers have had copies of their passports or photo ID stolen in a cyber attack on a foreign-owned ID verification provider.</summary>
+    <category term="Cyber Security"/>
+    <category term="Cyber Crime"/>
+    <category term="AI"/>
+    <category term="AI Ethics"/>
+    <published>2026-12-31T06:59:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/trump-signs-law-banning-chinese-cars-until-2042/107548260</id>
+    <title>US bans Chinese cars until at least 2042</title>
+    <updated>2026-12-31T06:51:37+00:00</updated>
+    <content type="html"><![CDATA[<p>The US president, Donald Trump, has signed legislation banning the import and sale of Chinese cars for 15 years.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/trump-signs-law-banning-chinese-cars-until-2042/107548260"/>
+    <summary>The US president, Donald Trump, has signed legislation banning the import and sale of Chinese cars for 15 years.</summary>
+    <category term="Trade"/>
+    <category term="World Politics"/>
+    <category term="Automotive Industry"/>
+    <published>2026-12-31T06:51:37+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/vic-half-price-public-transport-pass-purchases/107547318</id>
+    <title>End of half-price fares drives 18,000 Victorians to purchase annual myki</title>
+    <updated>2026-12-31T06:30:30+00:00</updated>
+    <author>
+      <name>Emma D'Agostino and Rosie Barnett</name>
+    </author>
+    <content type="html"><![CDATA[<p>Victoria's discounted public transport fares end on January 2, but thousands of commuters are seeking to lock in savings with annual passes.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/vic-half-price-public-transport-pass-purchases/107547318"/>
+    <summary>Victoria's discounted public transport fares end on January 2, but thousands of commuters are seeking to lock in savings with annual passes.</summary>
+    <category term="Public Transport"/>
+    <category term="Cost of Living"/>
+    <published>2026-12-31T06:30:30+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/two-killed-in-mount-direction-lake-parangana-crashes/107547294</id>
+    <title>Two fatal crashes take Tasmania's annual road toll to 40</title>
+    <updated>2026-12-31T05:57:29+00:00</updated>
+    <author>
+      <name>Hayden Smith</name>
+    </author>
+    <content type="html"><![CDATA[<p>Tasmania Police says it will maintain a heightened presence on the state's roads over the new year period after the death of two Tasmanian men in separate car crashes.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/two-killed-in-mount-direction-lake-parangana-crashes/107547294"/>
+    <summary>Tasmania Police says it will maintain a heightened presence on the state's roads over the new year period after the death of two Tasmanian men in separate car crashes.</summary>
+    <category term="Road Accidents and Incidents"/>
+    <published>2026-12-31T05:57:29+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/qld-2026-weather-wrapped-heatwaves-to-hailstones/107547150</id>
+    <title>Queensland's 2026 weather wrapped: Scorching heatwaves to large hailstones</title>
+    <updated>2026-12-31T05:12:41+00:00</updated>
+    <author>
+      <name>Jacqui McLaren</name>
+    </author>
+    <content type="html"><![CDATA[<p>From huge hailstones to sweltering heatwaves, the sunshine state has seen it all this year. Here's Queensland's 2026 weather wrapped.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/qld-2026-weather-wrapped-heatwaves-to-hailstones/107547150"/>
+    <summary>From huge hailstones to sweltering heatwaves, the sunshine state has seen it all this year. Here's Queensland's 2026 weather wrapped.</summary>
+    <category term="Weather"/>
+    <published>2026-12-31T05:12:41+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/anthony-albanese-urges-australians-to-face-new-year-united/107547796</id>
+    <title>Prime minister urges Australians to face 2027 challenges 'united'</title>
+    <updated>2026-12-31T05:02:15+00:00</updated>
+    <content type="html"><![CDATA[<p>Anthony Albanese has shared a New Year's Eve message, urging Australians to face 2027 together amid growing anxieties about cyber attacks, AI going rogue and ongoing global conflicts.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/anthony-albanese-urges-australians-to-face-new-year-united/107547796"/>
+    <summary>Anthony Albanese has shared a New Year's Eve message, urging Australians to face 2027 together amid growing anxieties about cyber attacks, AI going rogue and ongoing global conflicts.</summary>
+    <category term="Government and Politics"/>
+    <published>2026-12-31T05:02:15+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-31/alice-springs-man-arrested-over-alleged-axe-attack/107547834</id>
     <title>Man arrested over alleged tomahawk attack in Alice Springs</title>
@@ -153,22 +264,21 @@
     <author>
       <name>Scout Wallen</name>
     </author>
-    <content type="html"><![CDATA[<p>The company says it has so far been negatively impacted by about $1 billion due to the attack, in a statement to the ASX.
+    <content type="html"><![CDATA[<p>In a statement to the ASX, Woolworths puts the cost of the early December cyber attack on the retailer at $1 billion.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-31/impact-woolworths-cyber-attack-1-billion-dollars/107547270"/>
-    <summary>The company says it has so far been negatively impacted by about $1 billion due to the attack, in a statement to the ASX.</summary>
+    <summary>In a statement to the ASX, Woolworths puts the cost of the early December cyber attack on the retailer at $1 billion.</summary>
     <category term="Cyber Crime"/>
     <category term="Cyber Security"/>
     <category term="Supermarkets"/>
+    <category term="Company News"/>
+    <category term="Retail Industry"/>
     <published>2026-12-31T01:39:03+00:00</published>
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-31/australia-celebrates-events-fireworks-for-2026-27-new-years-eve/107544430</id>
     <title>Revellers flock to secure prime New Year's Eve fireworks spots</title>
     <updated>2026-12-31T01:36:02+00:00</updated>
-    <author>
-      <name>Shannon Corvo, Andi Yu, Olivia Sanders, Annabel Whitehouse, Lewis Wiseman, and Lauren Smith</name>
-    </author>
     <content type="html"><![CDATA[<p>Revellers have braved dreary weather to secure a prime viewing spot for the Sydney Harbour New Year's Eve fireworks, ahead of celebrations taking place across the country to mark the start of 2027.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-31/australia-celebrates-events-fireworks-for-2026-27-new-years-eve/107544430"/>
@@ -220,15 +330,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-31/arrest-made-after-stolen-suv-crashes-into-woonona-family-home/107546944</id>
-    <title>Stolen SUV crashes into NSW home with mother and children inside</title>
+    <title>Allegedly stolen SUV crashes into home with mother and children inside</title>
     <updated>2026-12-31T00:14:47+00:00</updated>
     <author>
       <name>Charles Rushforth and Kelly Fuller</name>
     </author>
-    <content type="html"><![CDATA[<p>A person is in custody and a major police search is continuing after a stolen SUV crashed into a Woonona home following a police pursuit, narrowly avoiding injuring a family of four.
+    <content type="html"><![CDATA[<p>A teenager has been charged with a range of serious offences after an allegedly stolen SUV crashed into a Woonona home following a police pursuit, narrowly avoiding injuring a family of four.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-31/arrest-made-after-stolen-suv-crashes-into-woonona-family-home/107546944"/>
-    <summary>A person is in custody and a major police search is continuing after a stolen SUV crashed into a Woonona home following a police pursuit, narrowly avoiding injuring a family of four.</summary>
+    <summary>A teenager has been charged with a range of serious offences after an allegedly stolen SUV crashed into a Woonona home following a police pursuit, narrowly avoiding injuring a family of four.</summary>
     <category term="Transport Accidents and Incidents"/>
     <category term="Police"/>
     <published>2026-12-31T00:14:47+00:00</published>
@@ -246,111 +356,5 @@
     <summary>Different coastlines and different cultures, but one shared mission of saving lives. The decades-long exchange between Japan and Australia strengthens skills, knowledge and cultural ties.</summary>
     <category term="Surf Life Saving"/>
     <published>2026-12-31T00:01:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/man-charged-with-murder-over-alleged-hit-and-run-greta/107547020</id>
-    <title>Man charged with murder as police allege hit-and-run was 'premeditated'</title>
-    <updated>2026-12-30T23:52:15+00:00</updated>
-    <author>
-      <name>Giselle Wakatama and Jess Scully</name>
-    </author>
-    <content type="html"><![CDATA[<p>Police were called to High Street, Greta late last night, where a 28-year-old man had allegedly been hit by a ute.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/man-charged-with-murder-over-alleged-hit-and-run-greta/107547020"/>
-    <summary>Police were called to High Street, Greta late last night, where a 28-year-old man had allegedly been hit by a ute.</summary>
-    <category term="Road Accidents and Incidents"/>
-    <category term="Police"/>
-    <published>2026-12-30T23:52:15+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/latoya-fulupualasi-tonuia-identified-as-girl-killed-by-jet-ski/107546824</id>
-    <title>Teenager killed in jet ski incident was visiting from tiny Pacific nation</title>
-    <updated>2026-12-30T23:48:43+00:00</updated>
-    <content type="html"><![CDATA[<p>Latoya Fulupualasi Tonuia was swimming near Altona Pier in Melbourne when she was struck by an out-of-control jet ski on Monday afternoon.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/latoya-fulupualasi-tonuia-identified-as-girl-killed-by-jet-ski/107546824"/>
-    <summary>Latoya Fulupualasi Tonuia was swimming near Altona Pier in Melbourne when she was struck by an out-of-control jet ski on Monday afternoon.</summary>
-    <category term="Marine Incidents"/>
-    <published>2026-12-30T23:48:43+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/man-dies-pulled-from-water-merimbula/107546940</id>
-    <title>Man dies after being pulled from water at Merimbula</title>
-    <updated>2026-12-30T23:36:01+00:00</updated>
-    <author>
-      <name>Toby Hemmings</name>
-    </author>
-    <content type="html"><![CDATA[<p>Emergency services were called to Mitchies Jetty at Merimbula this morning after reports a man had been pulled unconscious from the water.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/man-dies-pulled-from-water-merimbula/107546940"/>
-    <summary>Emergency services were called to Mitchies Jetty at Merimbula this morning after reports a man had been pulled unconscious from the water.</summary>
-    <category term="Accidents and Emergency Incidents"/>
-    <published>2026-12-30T23:36:01+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/social-media-food-trends-2026/107524230</id>
-    <title>Unpacking the social media food trends of 2026</title>
-    <updated>2026-12-30T23:00:00+00:00</updated>
-    <author>
-      <name>Anna Chisholm</name>
-    </author>
-    <content type="html"><![CDATA[<p>The food trends that won over algorithms in the past 12 months.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/social-media-food-trends-2026/107524230"/>
-    <summary>The food trends that won over algorithms in the past 12 months.</summary>
-    <published>2026-12-30T23:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/bomb-response-unit-and-detection-dogs-search-sa-parklands/107546820</id>
-    <title>Bomb squad search parklands following vet arrest</title>
-    <updated>2026-12-30T22:46:20+00:00</updated>
-    <author>
-      <name>Matthew Ward Agius</name>
-    </author>
-    <content type="html"><![CDATA[<p>Police returned to search the Adelaide MotoGP circuit construction site after a veterinarian was charged with multiple offences including attempted arson, but say "no further evidence" was found.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/bomb-response-unit-and-detection-dogs-search-sa-parklands/107546820"/>
-    <summary>Police returned to search the Adelaide MotoGP circuit construction site after a veterinarian was charged with multiple offences including attempted arson, but say "no further evidence" was found.</summary>
-    <category term="Police"/>
-    <published>2026-12-30T22:46:20+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/equifax-customers-fraudulent-loan-pepper-money/107546766</id>
-    <title>Consumers urged to check credit scores after Equifax breach</title>
-    <updated>2026-12-30T22:12:35+00:00</updated>
-    <author>
-      <name>Alison Xiao</name>
-    </author>
-    <content type="html"><![CDATA[<p>Consumers are advised to be vigilant to fraud attempts after Equifax confirmed an unauthorised third party had accessed some credit files.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/equifax-customers-fraudulent-loan-pepper-money/107546766"/>
-    <summary>Consumers are advised to be vigilant to fraud attempts after Equifax confirmed an unauthorised third party had accessed some credit files.</summary>
-    <category term="Cyber Security"/>
-    <published>2026-12-30T22:12:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/perth-lynx-beats-geelong-venom-wnbl/107546860</id>
-    <title>Fast-finishing Lynx ends WNBL losing run against Venom</title>
-    <updated>2026-12-30T22:02:28+00:00</updated>
-    <content type="html"><![CDATA[<p>Chinese star Han Xu's return to Western Australia ends in heartache after the Perth Lynx digs deep to beat Geelong Venom in a back-and-forth encounter.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/perth-lynx-beats-geelong-venom-wnbl/107546860"/>
-    <summary>Chinese star Han Xu's return to Western Australia ends in heartache after the Perth Lynx digs deep to beat Geelong Venom in a back-and-forth encounter.</summary>
-    <category term="WNBL"/>
-    <category term="Basketball"/>
-    <category term="Sport"/>
-    <published>2026-12-30T22:02:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/cricket-black-caps-new-zealand-australia-test-series/107546752</id>
-    <title>Black Caps claim to have 'a lot of gas' as they chase rare series win</title>
-    <updated>2026-12-30T21:18:36+00:00</updated>
-    <content type="html"><![CDATA[<p>New Zealand captain Tom Latham says he is confident his side can secure a Test series victory over Australia in Sydney.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/cricket-black-caps-new-zealand-australia-test-series/107546752"/>
-    <summary>New Zealand captain Tom Latham says he is confident his side can secure a Test series victory over Australia in Sydney.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-30T21:18:36+00:00</published>
   </entry>
 </feed>

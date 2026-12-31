@@ -1,26 +1,72 @@
-### 柬埔寨与中国承诺进一步深化双边关系与合作
+### 柬埔寨重申致力于通过和平方式解决与泰国的边界争端
 
 *2026-12-30*
 
-Share to ៖​
+柬新社 金边， 2026 年 12 月 30 日
+
+柬埔寨重申，将坚定不移地致力于通过和平方式解决与泰国之间的争端，并表示愿意在中国持续支持下，与邻国泰国携手合作，实现持久和平。
+
+据柬埔寨外交与国际合作部发布的新闻公报，柬埔寨首相洪玛奈亲王于12月28日在中国桂林与中国国务院总理李强和泰国总理阿努廷·参威拉军举行三方会晤时，重申了上述立场。
+
+此次三方会晤应中国国务院总理李强邀请，在第五届澜湄合作（MLC）领导人会议期间举行。会议重点讨论了巩固停火局势、重建柬埔寨与泰国之间的相互信任，以及维护地区和平与稳定等议题。
+
+三国领导人进行了坦诚、公开且富有建设性的讨论。洪玛奈亲王也分享了自己的观点，并向会议通报了柬泰边界争端的实际情况。
+
+柬埔寨首相再次呼吁，必须本着诚意，全面、有效并完整地落实2025年12月27日发表的《联合声明》。
+
+他强调，只有通过以国际法以及两国现有协议为坚实基础，寻求公正且持久的解决方案，两国人民才能和平共处，实现持久和平与共同繁荣。
+
+洪玛奈亲王对中国国家主席习近平为促进和巩固柬埔寨与泰国之间的停火、推动实现永久和平所展现的大胆领导力和亲自作出的努力，表示深切感谢。
+
+他同时感谢中国国务院总理李强主办此次会议，并感谢中国持续积极、建设性地参与和发挥领导作用，推动两国开展对话，支持通过和平方式解决双方争端。
+
+三方会晤结束后，洪玛奈亲王与泰国总理阿努廷·参威拉军举行了双边会谈。
+
+三国领导人在三方会晤结束时共同发表了《桂林共识》（Guilin Consensus）。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F30%2FA_05.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F30%2FA_06.jpg&q=75"></div>
+
+
+---
+### “双赢政策”——柬埔寨和平、政治稳定与可持续发展的基石
+
+*2026-12-30*
 
 柬新社 金边， 2026 年 12 月 30 日
 
-柬埔寨与中国重申，双方将进一步加强和深化双边关系，并扩大各领域的合作。
+柬埔寨正在纪念“双赢政策”（Win-Win Policy）成功实施28周年。该政策结束了柬埔寨长达数十年的内战，恢复了国家全面统一和领土完整，并为政治稳定与可持续发展奠定了坚实基础。
 
-双方在柬埔寨王国首相洪玛奈亲王与中华人民共和国国务院总理李强于周二上午在中国桂林举行的会晤中，进一步强调了上述承诺。
+柬埔寨王国政府于12月29日至31日在金边“双赢纪念碑”举行连续三天的庆祝活动，主题为：“连接历史、世代与领导力，传承双赢精神，共同维护柬埔寨和平”。此次活动不仅是为了纪念这一历史性里程碑，也为回顾柬埔寨和平建设进程，以及思考如何将和平建设的历史经验传承给下一代提供了重要契机。
 
-此次会晤是在2026年12月27日至29日在中国桂林举行的第五届澜湄合作领导人会议期间举行的。
+从政治层面来看，由前首相洪森亲王发起的柬埔寨“双赢政策”，成功结束了长期内战，并在没有造成进一步流血冲突的情况下，瓦解了红色高棉的政治和军事组织。该政策的成功建立在三项核心保障之上：保障加入该政策人员的人身安全；保障其职业和工作不受影响；以及保护其动产和不动产。这三项保障措施有助于推动国家和解，并建立国家建设、经济发展以及柬埔寨融入国际社会所必需的政治与社会稳定环境。
 
-李强总理感谢洪玛奈亲王率领柬埔寨代表团出席此次会议，并高度评价两国之间牢固且积极的双边关系与合作。他重申，中国愿与柬埔寨密切合作，进一步加强和深化双边关系，同时再次强调中国将继续支持柬埔寨的社会经济发展。
+12月29日举行的主要庆祝仪式由国王最高顾问委员会成员、曾参与实施“双赢政策”的重要领导人之一迪班亲王主持。出席活动的还有高级官员、公务员、武装部队成员、学生以及社会各界人士。
 
-对此，洪玛奈亲王祝贺中国成功主办并取得第五届澜湄合作领导人会议的丰硕成果。此次会议由中国共同主持。他同时赞赏中国取得的显著经济增长，并对柬中双边关系与合作不断取得稳步进展、持续巩固表示赞赏。
+“双赢纪念碑”现场装饰着国旗、宗教旗帜和王室旗帜，并设置了横幅及多个展览摊位。纪念碑周围展示的历史照片、文献资料和艺术作品，记录了柬埔寨从内部纷争走向国家全面统一的历史历程。在为期三天的庆祝活动期间，德佐和平博物馆（Techo Peace Museum）也向公众开放，为年轻一代和研究人员提供了解柬埔寨和平进程的机会。
 
-两国领导人重申，将继续推动柬中伙伴关系发展，并就扩大重点领域合作的方式进行讨论。合作领域包括经济、贸易与投资、国防与安全、工业、科技与人工智能（AI）、能源、基础设施建设、旅游、职业技能培训，以及民间交流。
+在纪念日致辞中，参议院主席洪森亲王向全国人民致以祝贺，庆祝“双赢政策”实施28周年、2026年柬埔寨和平日，以及“双赢纪念碑”落成八周年。他表示，内战的结束为全国带来了和平与发展，并重申12月29日被定为国家法定公共假日，是为了回应柬埔寨人民对和平的期盼，以及对战争的坚决拒绝。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F30%2FA_07.jpg&q=75"></div>
+柬埔寨首相洪玛奈亲王也发表了贺词，向“双赢政策”的设计者和领导者洪森亲王，以及所有为结束长期内战、实现1998年12月29日国家全面统一而冒着生命危险作出贡献的人士致以崇高敬意。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F30%2FA_08.jpg&q=75"></div>
+洪玛奈表示，今年的纪念主题突显了“双赢政策”的历史意义，以及社会各界人士在维护和平、团结和国家统一方面所发挥的作用，同时也向为实现和平与民族和解作出贡献、付出牺牲并展现英勇精神的领导人、士兵和前辈们致以敬意。
+
+和平的重要性也体现在曾亲身经历战争艰难岁月的柬埔寨民众邦昆（Bun Khorn）的讲述中。他表示，对于他这一代人而言，和平意味着生存，以及摆脱恐惧的自由。
+
+他解释说，带年轻一代的家庭成员参观德佐和平博物馆，是希望帮助他们理解，和平并非偶然获得，而是通过复杂的政治决策和努力才得以实现的。他同时呼吁所有柬埔寨人民共同保护和平以及和平带来的各项成果，并强调，任何国家都无法在战争环境中实现持久进步。
+
+过去28年来，和平与政治稳定为柬埔寨推进国家改革、社会经济发展，以及融入区域和国际社会提供了必要条件。随着国家持续推进发展转型，深入了解本国政治历史，对于维护社会稳定和培育和平文化仍具有重要意义。
+
+每年12月29日举行的柬埔寨和平日纪念活动，提醒人们铭记战争和国家分裂所带来的苦难，同时鼓励各个世代珍惜、维护和守护来之不易的和平，将其作为实现持久繁荣与可持续发展的根本基础。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F30%2FA_01.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F30%2FA_02.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F30%2FA_03.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F30%2FA_04.jpg&q=75"></div>
 
 
 ---
@@ -79,38 +125,6 @@ Share to ៖​
 发言人补充说，恪守双方承诺并通过和平方式解决分歧，也将有助于维护地区稳定，并推动建设团结、凝聚力强且繁荣发展的东盟共同体。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F28%2FM_26.jpg&q=75"></div>
-
-
----
-### 柬埔寨与中国科技企业加强数字化环境监测领域合作
-
-*2026-12-25*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fakp.gov.kh%2Ffronts%2Fimg%2Fakp-english.png&q=75"></div>
-
-Share to ៖​
-
-柬新社，金边2026年12月25日
-
-柬埔寨环境部与中国科技企业广西邦盛时空科技有限公司签署了一份项目提案，旨在通过数字技术加强环境监测工作，推动绿色发展。
-
-周四下午，柬埔寨环境部长 英索帕莱博士阁下 (Eang Sophalleth)在环境部总部主持了签署仪式。此前，他与该公司代表团举行工作会议，共同审议并制定该项目的实施计划。
-
-环境部长表示，双方是长期以来保持良好关系的老朋友，此次进一步加强和扩大合作，将有利于保护柬埔寨环境及全球生态环境，特别是在推动绿色经济发展和协助减缓气候变化方面发挥积极作用。
-
-该项目旨在通过应用先进的数字技术系统，提高柬埔寨环境质量监测、检查及管理工作的效率。
-
-预计这些系统将有助于推动绿色发展，并支持环境部环境战略的实施，最终实现建设更加清洁、绿色和可持续发展的柬埔寨这一目标。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F25%2FM_15.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F25%2FM_16.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F25%2FM_17.jpg&q=75"></div>
-
-最新消息
-
-* * *
 
 
 ---
@@ -218,190 +232,24 @@ Share to ៖​
 
 
 ---
-### 汪文斌大使向2108户流离失所家庭提供援助物资
+### 柬中高度评价排雷合作成果 续深化民生与安全领域协作
 
-*2026-04-12*
-
-Share to ៖​
-
-柬新社金边，2026年4月12日 ——
-
-<div align="center"><img src="https://akp.gov.khhttps//cloud.vdootech.com/cn/2026/Aprial/12/i1.jpg"></div>
-
-<div align="center"><img src="https://akp.gov.khhttps//cloud.vdootech.com/cn/2026/Aprial/12/i2.jpg"></div>
-
-<div align="center"><img src="https://akp.gov.khhttps//cloud.vdootech.com/cn/2026/Aprial/12/i3.jpg"></div>
-
-<div align="center"><img src="https://akp.gov.khhttps//cloud.vdootech.com/cn/2026/Aprial/12/i4.jpg"></div>
-
-<div align="center"><img src="https://akp.gov.khhttps//cloud.vdootech.com/cn/2026/Aprial/12/i5.jpg"></div>
-
-<div align="center"><img src="https://akp.gov.khhttps//cloud.vdootech.com/cn/2026/Aprial/12/i6.jpg"></div>
-
-<div align="center"><img src="https://akp.gov.khhttps//cloud.vdootech.com/cn/2026/Aprial/12/i7.jpg"></div>
-
-<div align="center"><img src="https://akp.gov.khhttps//cloud.vdootech.com/cn/2026/Aprial/12/i8.jpg"></div>
-
-中国驻柬埔寨大使汪文斌于4月12日前往卜迭棉芷省与奥多棉芷省临时安置点，慰问当地流离失所民众，并向共计2108户家庭提供人道主义援助物资。其中，卜迭棉芷省共计1700户，奥多棉芷省408户。
-
-照片：卜迭棉芷省政府/奥多棉芷省政府
-
-记者：金华良
-
-
----
-### 驻柬外交使节及国际组织代表赴菩萨省实地视察泰军侵犯行为
-
-*2026-03-27*
+*2026-02-12*
 
 Share to ៖​
 
-柬新社菩萨省2026年3月27日 --
+柬新社金边，2026年2月12日—— 柬埔寨扫雷行动与受害者援助机构（CMAA）与中国驻柬埔寨大使馆高度评价双方在排雷领域取得的积极成果，并重申将继续深化合作，携手减少事故风险、改善民生福祉。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_1.jpg&q=75"></div>
+2026年2月11日上午，柬埔寨国务部长兼CMAA第一副主席李突阁下率代表团在中国驻柬使馆与中国驻柬埔寨大使汪文斌举行会谈。李突阁下代表柬埔寨首相洪玛奈，介绍了柬埔寨排雷工作取得的进展，并感谢中国政府长期以来提供的宝贵支持。中方援助涵盖排雷行动、技术转移、能力建设、爆炸物风险教育、受害者援助，以及“澜湄合作”框架下排雷项目等内容。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_2.jpg&q=75"></div>
+李突阁下还感谢中方在柬泰边境局势背景下，向爆炸物清除工作提供紧急援助，并为受影响民众提供人道主义支持。他表示，中方合作切实回应基层民众迫切需求，有效减少事故发生，提升社区安全水平，并希望中国继续支持柬埔寨解决地雷和战争遗留爆炸物问题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_3.jpg&q=75"></div>
+汪文斌大使祝贺柬埔寨排雷事业取得显著成效。他强调，排雷合作是柬中务实合作的重要优先领域。中方将继续支持柬埔寨排雷事业，助力拯救生命、改善人民生活条件。双方并计划于2026年开展联合实地考察，推进相关项目落实。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_4.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F1.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_5.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F2.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_6.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F3.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_7.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_8.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_9.jpg&q=75"></div>
-
-驻柬埔寨的各国大使及多个国际组织代表于3月27日前往菩萨省威荣县特摩达乡，实地视察泰军侵犯柬埔寨主权的行为。该视察活动由柬埔寨副首相兼外交与国际合作部部长巴速坤率团出席。
-
-图片：Khem Sovannara
-
-
----
-### 碧占莫妮夫人向磅清扬省烈士家属移交新居
-
-*2026-03-09*
-
-Share to ៖​
-
-柬新社磅清扬，2026年3月9日——
-
-<div align="center"><img src="https://www.akp.gov.khhttps//cloud.vdootech.com/cn/2026/March/9/M_24.jpg"></div>
-
-<div align="center"><img src="https://www.akp.gov.khhttps//cloud.vdootech.com/cn/2026/March/9/M_25.jpg"></div>
-
-<div align="center"><img src="https://www.akp.gov.khhttps//cloud.vdootech.com/cn/2026/March/9/M_26.jpg"></div>
-
-<div align="center"><img src="https://www.akp.gov.khhttps//cloud.vdootech.com/cn/2026/March/9/M_27.jpg"></div>
-
-<div align="center"><img src="https://www.akp.gov.khhttps//cloud.vdootech.com/cn/2026/March/9/M_28.jpg"></div>
-
-<div align="center"><img src="https://www.akp.gov.khhttps//cloud.vdootech.com/cn/2026/March/9/M_29.jpg"></div>
-
-<div align="center"><img src="https://www.akp.gov.khhttps//cloud.vdootech.com/cn/2026/March/9/M_30.jpg"></div>
-
-<div align="center"><img src="https://www.akp.gov.khhttps//cloud.vdootech.com/cn/2026/March/9/M_31.jpg"></div>
-
-柬埔寨第一夫人碧占莫妮前往磅清扬省，向为保卫国家领土而牺牲的烈士家属移交新居。此次移交的新居是由洪玛奈首相与碧占莫妮夫人共同捐赠，同时移交的物资包括慰问金、生活用品和食品等物资。
-
-（图片：洪玛奈首相官方脸书）
-
-
----
-### 洪森亲王会见法语国家国际组织秘书长
-
-*2026-03-02*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fakp.gov.kh%2Ffronts%2Fimg%2Fakp-english.png&q=75"></div>
-
-Share to ៖​
-
-柬新社金边，2026年3月2日——
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_4.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_5.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_6.jpg&q=70"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_7.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_8.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_9.jpg&q=75"></div>
-
-今日上午，柬埔寨代国家元首洪森亲王在金边团结大楼会见法语国家国际组织（OIF）秘书长路易丝·穆希基瓦博（Louise Mushikiwabo）女士，双方进行了礼节性拜会并就相关工作交换意见。
-
-图片：Hun Yuthkun & Kok Ky
-
-最新消息
-
-* * *
-
-
----
-### 洪玛奈首相会见新任联合国驻柬协调员
-
-*2026-03-02*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fakp.gov.kh%2Ffronts%2Fimg%2Fakp-english.png&q=75"></div>
-
-Share to ៖​
-
-柬新社金边，2026年3月2日——
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_10.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_11.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_12.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_13.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_14.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_15.jpg&q=75"></div>
-
-今日上午，柬埔寨首相洪玛奈在金边和平大厦会见新任联合国驻柬埔寨协调员瓦当卡·安瓦尔（Vladanka Andreeva）女士，双方进行了礼节性拜会并就相关工作交换意见。
-
-图片：Kul Renny
-
-最新消息
-
-* * *
-
-
----
-### 洪玛奈首相出席和平委员会会议
-
-*2026-02-20*
-
-Share to ៖​
-
-柬新社华盛顿，2026年2月20日 --
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_2.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_3.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_4.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_5.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_6.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_7.jpg&q=75"></div>
-
-2月19日上午（美国时间），柬埔寨首相洪玛奈在美国华盛顿出席美国和平研究所（USIP）举行的“和平委员会”（Board of Peace）会议。该委员会由美国总统特朗普倡议设立。
-
-图片：洪玛奈首相官方脸书
-
-最新消息
-
-* * *
+图片：CMAA

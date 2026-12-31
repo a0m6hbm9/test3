@@ -1,10 +1,58 @@
+### Five remanded in custody over Sha Tin slope collapse
+
+*2026-12-31 14:57*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883521_1_20261231145758.jpg&q=75"></div>
+
+The five suspected illegal construction workers appeared at Kwun Tong Magistrates' Courts. Photo: RTHK
+
+Five suspected illegal construction workers - whose status came to light following a fatal industrial accident in Sha Tin earlier this week - will be remanded in custody until February. The suspects, all two-way permit holders from Fujian, allegedly took part in unauthorised slope works at Fu Yung Pei Village on Fei Ngo Shan Road. A 50-year-old man, believed to be their colleague, died after mud and rocks collapsed on him at the site on Monday afternoon. The five men, aged between 47 and 56, were arrested on suspicion of breaching conditions of stay. They appeared at Kwun Tong Magistrates' Courts on Thursday and were not required to enter a plea. Prosecutors alleged that the defendants had come to Hong Kong to work rather than sightsee, in breach of their conditions of stay, and applied for an eight-week adjournment pending further police investigation. The Acting Principal Magistrate adjourned the case for mention until February 12 and refused bail for all five defendants. The magistrate cited their lack of local ties and ordered their remand in custody. Police have so far arrested 17 people in connection with the unauthorised slope works, including the 49-year-old director of the company in charge of the site.
+
+
+---
+### Three HK tourists die, one injured, in Japan accident
+
+*2026-12-31 14:45*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883519_1_20261231142751.jpg&q=75"></div>
+
+The accident happened amid snowy conditions in Niigata. File photo: AFP
+
+Four tourists from Hong Kong were involved in a traffic accident in the city of Niigata, central Japan, at around 9pm local time on Wednesday, leaving three dead and one hospitalised with serious injuries, according to the Chinese consulate-general in Niigata. Japanese police notified the consulate-general of the accident at around 8am on Thursday. The Chinese consul-general in Niigata, Cui Weilei, went to the city hospital where the injured tourist was being treated, urged the hospital to make every effort to treat the patient, and helped contact relatives and friends to make necessary arrangements. Cui also urged Japanese police to conduct their investigation in an objective and fair manner and determine responsibility for the accident in accordance with the law. The consulate-general said it will closely follow developments in the case, firmly safeguard the legitimate rights and interests of Chinese citizens, and provide necessary consular assistance to family members traveling to Japan to deal with the aftermath of the accident. (Xinhua)
+
+
+---
+### Chinese tariff relief continues for Canada
+
+*2026-12-31 13:18｜Robert Yeap*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883515_2_20261231134917.jpg&q=75"></div>
+
+Xi Jinping meets Mark Carney in January during their summit at the Great Hall of the People in Beijing. Photo courtesy of Xinhua
+
+China will continue to suspend tariffs on certain Canadian agricultural and seafood imports, including 100 percent duties on rapeseed meal and peas, from January 1, 2027, through December 31, 2028, the Finance Ministry said on Thursday. China will also retain suspensions of a further 25 percent tariff on Canadian lobster and crab, while keeping items such as sea cucumber, mollusks such as geoduck, as well as certain shrimp, prawns, pork and fish free of additional 25 percent duties, the ministry said. The Commerce Ministry said it would continue exempting certain Canadian imports from tariffs imposed under anti-discrimination measures over the same two-year period. The ministry said Beijing was willing to work with Canada to adopt the consensus reached by their leaders and promote healthy, stable economic and trade ties. The news comes after President Xi Jinping and Canadian Prime Minister Mark Carney met in Shenzhen ahead of November's Asia-Pacific Economic Cooperation summit. (Reuters)
+
+
+---
+### Hang Seng Index closes out year on positive note
+
+*2026-12-31 12:46*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883513_2_20261231124624.jpg&q=75"></div>
+
+The Hang Seng Index edged up 49 points, or 0.2 percent, to end at 22,773 on the last day of 2026. File photo: RTHK
+
+Hong Kong stocks ended on Thursday with a small gain but closed out the year more than 11 percent lower as it was weighed by Sino-US tensions and geopolitical concerns. The Hang Seng Index edged up 49 points, or 0.2 percent, to end at 22,773 but was down 11.15 percent from its close at the end of 2025. The tech index also ended up, inching three points, or 0.09 percent, higher to 3,528, while the China Enterprises Index rose 21 points, or 0.28 percent, to 7,753. The Hang Seng Index's loss for the year mirrored those of mainland markets but was in stark contrast to others elsewhere in the region. China's blue-chip CSI300 index is set for a 15 percent drop for the year while Japan's Nikkei ended the year with a 21 percent gain and South Korea's Kospi clocked a 23 percent increase. The Nikkei and Kospi were lifted by the AI rally but have lately faltered as optimism has given way to increasing concerns over massive debt-fuelled spending, rising funding costs and tighter chip export curbs, with recent troubles at chipmaker Nvidia also weighing. Investors are also anxious about a slew of cyberattacks across the globe as advanced AI tools make it easier for hackers to identify software vulnerabilities, accelerate attacks and target a broader range of companies. (AFP & Reuters)
+
+
+---
 ### 20 evacuated as Fanling warehouse catches fire
 
 *2026-12-31 12:32*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883504_1_20261231115014.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883504_2_20261231145216.jpg&q=75"></div>
 
-The building owner told police that no one was inside when the fire started. File photo: RTHK
+The building owner told police that no one was inside when the fire started. Photo: RTHK
 
 A fire broke out at a warehouse in Fanling on Thursday morning, prompting police to evacuate about 20 people from the surrounding area. Officers were alerted at around 11am to the building blaze in Kwan Tei North Village. The building owner told officers that no one was inside when the fire started. Preliminary findings suggest the blaze was caused by a short circuit. Photos shared online showed black smoke billowing from the building. According to the Fire Services Department, the building measures roughly 25 metres by 25 metres. Firefighters are battling the blaze with one hose line and a breathing apparatus team. People affected by the smoke are urged to close their doors and windows and remain calm.
 
@@ -96,7 +144,7 @@ Travel industry and legislative representatives have expressed confidence in the
 
 President Xi Jinping says ties between Beijing and Moscow have made "new and important progress". File photo: Xinhua
 
-President Xi Jinping on Thursday exchanged New Year greetings with his Russian counterpart Vladimir Putin. In his message, Xi said he stands ready to maintain close exchanges with Putin in 2027 and steer China-Russia relations steadily forward along the right course, according to Xinhua News Agency. CCTV also quoted Xi as telling Putin that ties between the two countries have made "new and important progress", with bilateral trade reaching a "new historical high" while energy cooperation "steadily advanced". Premier Li Qiang also told his Russian counterpart Mikhail Mishustin that "China-Russia relations have entered a new stage of more proactive and faster development," CCTV said. (Xinhua & agencies)
+President Xi Jinping on Thursday exchanged New Year greetings with his Russian counterpart Vladimir Putin. In his message, Xi said he stands ready to maintain close exchanges with Putin in 2027 and steer China-Russia relations steadily forward along the right course, according to Xinhua News Agency. CCTV quoted Xi as telling Putin that ties between the two countries have made "new and important progress", with bilateral trade reaching a "new historical high" while energy cooperation "steadily advanced". Xi noted that 2026 marked the 30th anniversary of the China-Russia strategic partnership of coordination and the 25th anniversary of the signing of the China-Russia Treaty of Good-Neighborliness and Friendly Cooperation. Meanwhile, activities under the China-Russia Years of Education have been in full swing, people-to-people exchanges have become more convenient, and the social and public support for the everlasting friendship between the two countries has grown increasingly solid, the president said. Premier Li Qiang also told his Russian counterpart Mikhail Mishustin that "China-Russia relations have entered a new stage of more proactive and faster development," CCTV said. (Xinhua & agencies)
 
 
 ---
@@ -1207,51 +1255,3 @@ US President Donald Trump said on Monday that his country had struck military fa
 The 80 birds were found in cages in the luggage of the mainland traveller. Photo courtesy of Information Services Department
 
 Customs have seized 80 suspected illegally imported live birds at Lo Wu that have an estimated market value of about HK$12,000. They were found in the luggage of a 31-year-old mainland man who had been stopped by officers on Sunday. He was arrested, and the case was handed over to the Agriculture, Fisheries and Conservation Department for follow-up investigations. Under the Public Health (Animals and Birds) Regulations, it is an offence to import any bird unless it is accompanied by a valid health certificate. Upon conviction, an offender can be fined up to HK$25,000. The Customs and Excise Department has called on the public to report any suspected illegal import of live birds.
-
-
----
-### NPC pushes ahead with law draft on AI
-
-*2026-12-28 15:07｜Robert Yeap*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883107_2_20261228150732.jpg&q=75"></div>
-
-The law draft wants AI development to be people-centred, serve the common good and bring benefits to humanity. File photo: AFP
-
-A draft law on artificial intelligence was submitted to the nation's top legislature for its first reading on Monday. Designed as a foundational and comprehensive piece of legislation in the area, the draft sets out provisions on AI development, governance and international cooperation, while leaving room for the technology's application and development across various industries. The draft was submitted at the 26th session of the 14th National People's Congress Standing Committee, which runs from Monday to Thursday. In response to rapid advances in AI and the growing need for AI governance at home and globally, the draft outlines a development path with Chinese characteristics, built on independent innovation, application-driven growth, ecosystem collaboration, openness and mutually beneficial cooperation, and safety and controllability. It also aims to ensure that AI development remains people-centred, serves the common good and brings benefits to humanity. Consisting of six chapters and 81 articles, it calls for balancing AI development with security safeguards, establishing a national coordination mechanism to guide the sector's development, and building an efficient and coordinated innovation system. It also calls for building a comprehensive system to prevent and address safety risks throughout the entire life cycle of AI. To promote AI development, the draft seeks to strengthen innovation capacity across the industrial chain and foster a supportive ecosystem. It also emphasises the need to assess AI's social impact and respond proactively, while promoting research and development, wider application and industrial growth. And the draft law sets out rules for AI governance, including establishing a tiered and categorised governance mechanism and an effective and dynamically adaptable regulatory system, laying out basic principles for AI ethics and safety governance, and setting specific rules for the governance of key AI technologies. (Xinhua)
-
-
----
-### HK, Macao talent reach extended to entire country
-
-*2026-12-28 14:58*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883097_1_20261228133118.jpg&q=75"></div>
-
-Mainland residents working in the tech, health, legal, culture and education sectors may apply for multiple-entry visas as part of exchange activities. File photo: RTHK
-
-The National Immigration Administration announced on Monday that, with immediate effect, it is expanding the scope of the talent endorsement policy for travel to Hong Kong and Macao from earlier pilot areas to the whole country. The move aims to facilitate personnel exchanges between the mainland and the two SARs, support their economic and social development and their integration into the country's overall development, it said, adding it will help them build hubs for high-end international talent. Mainland residents working in technology, healthcare, legal services, culture and education may, when travelling to Hong Kong and Macao for exchange activities, apply for multiple-entry visas for travel to the two SARs that will be valid for 12 months or three and five years. Within the validity period, holders may travel to Hong Kong and Macao an unlimited number of times, staying no more than 30 days per visit. The administration noted that people in these categories may, according to their actual needs, apply separately or simultaneously for travel to Hong Kong and Macao.
-
-
----
-### Nation's top legislature mulls amendment to price law
-
-*2026-12-28 13:19｜Robert Yeap*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883092_2_20261228132002.jpg&q=75"></div>
-
-The draft amendment aims to further regulate pricing conduct, strengthen price oversight, and maintain normal price order. File photo: AFP
-
-A draft amendment to the Price Law was submitted on Monday to the 26th session of the Standing Committee of the 14th National People's Congress in Beijing for its first reading. Consisting of 11 articles, the draft amendment aims to further regulate pricing conduct, strengthen price oversight, and maintain normal price order. In addition to supplementing the overall requirements, the draft amendment improves the price governance mechanism and resolutely rectifies disorderly low-price competition, refines government pricing procedures to ensure that government-set prices are scientific and reasonable, and supplements and improves legal liability. In amending the law, the overarching principle is to coordinate the rule of law with reform, take a problem-oriented approach, and make targeted revisions to provisions that no longer meet current needs. (Xinhua)
-
-
----
-### Japan-bound HK travellers brace for wintery conditions
-
-*2026-12-28 13:12*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883089_1_20261228124358.jpg&q=75"></div>
-
-A family of five heading to Hokkaido have prepared down jackets and snow boots for their trip. Photo: RTHK
-
-Hong Kong travellers heading to Japan to celebrate the new year have said they are ready to embrace wintery conditions, as the popular tourist destination is blasted by a cold front. Some holidaymakers departed from Hong Kong International Airport on Monday despite the prospect of sub-zero temperatures, heavy snow and travel disruptions as the northern and western regions of Japan are being hit by the strongest cold wave of this winter. A man said his family of five will spend about a week in Hokkaido. “Our itinerary isn’t set in stone – we plan to adjust it once we are there according to the weather,” he said. “We may put off skiing and other snow activities, and mainly stay indoors, such as going to shopping malls and eating. “We’ve booked a car in advance so we don’t have to rely on public transport.” The man added his family prepared down jackets and snow boots and that he has heard the weather is improving in Japan. He stressed that the trip would go on because he did not want to disappoint their children. Another traveller, a woman who was travelling to Hokkaido for a solo ski trip, set off in a long down jacket and boots. She said no changes will be made to her itinerary, since the weather there was improving. Meanwhile, a man said his family would celebrate the New Year in the city of Osaka. He said the family had made full preparations, including bringing along heat packs.

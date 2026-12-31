@@ -2,11 +2,11 @@
 
 *2026-12-30 23:56*
 
-Also being recognised are Winter Olympians, comedian Sarah Millican, and campaigners for social media restrictions for under-16s.
+Also being recognised are Winter Olympians, comedian Sarah Millican, musician Goldie and footballer Fara Williams.
 
 
 ---
-### Mums who pushed for online safety changes get New Year Honours
+### Mums who campaigned for social media age restrictions get honours
 
 *2026-12-30 22:32*
 
@@ -16,9 +16,9 @@ Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their
 ---
 ### Trump signs legislation to ban Chinese cars from US market
 
-*2026-12-31 04:30*
+*2026-12-31 07:20*
 
-The measure is one of the most significant motor industry actions by Washington in decades.
+The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.
 
 
 ---
@@ -54,19 +54,35 @@ The world's longest managed coastal path is having to be moved inland because of
 
 
 ---
-### Second 48-hour ceasefire between Ukraine and Russia takes effect
+### Watch: On the ground in Cuba after US strikes
 
-*2026-12-30 21:03*
+*2026-12-30 19:59*
 
-The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.
+The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an "attack drone" facility.
 
 
 ---
-### Cuba 'will not kneel before the empire', President Díaz-Canel says
+### New year ceasefire between Russia and Ukraine appears to be holding
 
-*2026-12-30 16:12*
+*2026-12-31 06:49*
 
-The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.
+The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.
+
+
+---
+### Tour bus crashes in Turkey, killing 23 and injuring 25
+
+*2026-12-31 06:09*
+
+The bus plunged from a height of 50m in a mountainous region in eastern Turkey, the government says.
+
+
+---
+### Claudia Winkleman on the 'total difference' between civilian and celebrity Traitors players
+
+*2026-12-31 01:57*
+
+The show's host says the civilians' drive to win prize money on the TV show affects how they play the game.
 
 
 ---
@@ -78,23 +94,7 @@ It is the first time the popular New Year's Day parade with flower-covered float
 
 
 ---
-### Boss of Gucci owner apologises after saying they 'milk' big spenders like cows
-
-*2026-12-30 16:27*
-
-Kering told media outlets the comments "do not reflect the substance or spirit of the discussion".
-
-
----
-### Bonding at Bite Club: The shark attack survivor group you hope to never join
-
-*2026-12-30 19:17*
-
-Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.
-
-
----
-### MBEs for Weston, Stoecker and Norris in New Year Honours
+### Tabby Stoecker and Matt Weston among the sport recipients
 
 *2026-12-30 22:31*
 
@@ -126,6 +126,22 @@ How the New Year, King's Birthday, and other UK honours are decided and awarded.
 
 
 ---
+### Susan Boyle: 'There's more to come - I want to sing the James Bond theme'
+
+*2026-12-31 06:03*
+
+The Scottish singer's remarkable recovery from a stroke has given her a new lease of life and big ambitions.
+
+
+---
+### Bonding at Bite Club: The shark attack survivor group you hope to never join
+
+*2026-12-30 19:17*
+
+Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.
+
+
+---
 ### Watch: Ukrainians hope for respite as two-day ceasefire begins
 
 *2026-12-30 18:33*
@@ -142,35 +158,11 @@ There is a deep connection between our mind and our gut - so could the right foo
 
 
 ---
-### Claudia Winkleman on the 'total difference' between civilian and celebrity Traitors players
-
-*2026-12-31 01:57*
-
-The show's host says the civilians' drive to win prize money on the TV show affects how they play the game.
-
-
----
-### 'Tinder' for art: How a Montreal gallery is using swipes to connect collectors and artists
-
-*2026-12-31 01:42*
-
-The tool aims to make buying and commissioning art more accessible, while helping artists reach new audiences.
-
-
----
 ### The Papers: 'Risk of winter blackout' and 'Cracking news, Gromit'
 
 *2026-12-31 03:00*
 
 The New Year Honours list dominates Thursday's papers, with Wallace & Gromit creator Nick Park on many front pages.
-
-
----
-### Will shops open on New Year's Day and are trains running? Your festive guide
-
-*2026-12-30 02:22*
-
-From trains and supermarkets to GPs and dentists, here's all you need to know about the New Year period.
 
 
 ---
@@ -182,43 +174,35 @@ Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advi
 
 
 ---
-### Susan Boyle: 'There's more to come - I want to sing the James Bond theme'
+### Will shops open on New Year's Day and are trains running? Your festive guide
 
-*2026-12-30 23:00*
+*2026-12-30 02:22*
 
-The Scottish singer's remarkable recovery from a stroke has given her a new lease of life and big ambitions.
-
-
----
-### Meta's chief AI officer apologises for using slur and calling humans 'stupid'
-
-*2026-12-30 15:32*
-
-Alexandr Wang apologised for his language and said his comments had been taken "out of context".
+From trains and supermarkets to GPs and dentists, here's all you need to know about the New Year period.
 
 
 ---
-### Australian supermarket giant Woolworths says cyber-attack cost it $647m
+### Al Jazeera cameraman killed in drone strike on hotel in Sudan
+
+*2026-12-31 06:32*
+
+Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.
+
+
+---
+### 'Tinder' for art: How a Montreal gallery is using swipes to connect collectors and artists
+
+*2026-12-31 01:42*
+
+The tool aims to make buying and commissioning art more accessible, while helping artists reach new audiences.
+
+
+---
+### Woolworths says cyber-attack cost the Australian supermarket giant $647m
 
 *2026-12-31 01:52*
 
 The retailer shut down its website earlier this month after hackers gained access to its systems.
-
-
----
-### Man charged with murder of his mother in south-east London
-
-*2026-12-30 15:34*
-
-Tributes are paid after the death of Melanie Carew, 69, who was chair of the local tennis club.
-
-
----
-### Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee
-
-*2026-12-30 17:50*
-
-Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.
 
 
 ---
@@ -230,11 +214,27 @@ Nigel Farage's party wants to abolish the licence fee and stop government plans 
 
 
 ---
+### Former Liberia vice-president ordered back to prison over drug charges
+
+*2026-12-31 06:48*
+
+Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026
+
+
+---
 ### Fifteen taken to hospital after tower block fire
 
 *2026-12-30 18:40*
 
 Firefighters led 40 people to safety using escape hoods after a fire on the eighth floor.
+
+
+---
+### Boss of Gucci owner apologises after saying they 'milk' big spenders like cows
+
+*2026-12-30 16:27*
+
+Kering told media outlets the comments "do not reflect the substance or spirit of the discussion".
 
 
 ---
@@ -294,11 +294,19 @@ Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Asto
 
 
 ---
-### Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre Ibrox red card
+### Tribe could have lost some sight in right eye without Christmas operation
 
-*2026-12-31 00:06*
+*2026-12-31 06:23*
 
-Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances at Ibrox on Wednesday, but was he a victim of miscommunication?
+England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.
+
+
+---
+### Humphries powers through and Joyce wins thriller to complete last-eight line-up
+
+*2026-12-30 23:55*
+
+Luke Humphries maintains his bid for a second PDC World Darts Championship with a commanding victory over Jermaine Wattimena.
 
 
 ---
@@ -310,8 +318,8 @@ Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad h
 
 
 ---
-### Humphries powers through and Joyce wins thriller to complete last-eight line-up
+### Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre Ibrox red card
 
-*2026-12-30 23:55*
+*2026-12-31 00:06*
 
-Luke Humphries maintains his bid for a second PDC World Darts Championship with a commanding victory over Jermaine Wattimena.
+Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances at Ibrox on Wednesday, but was he a victim of miscommunication?
