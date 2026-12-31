@@ -1,3 +1,13 @@
+### Woman makes history as first Yolŋu mental health first aid instructor
+
+*2026-12-31 21:53｜Tilda Colling*
+
+As the Northern Territory grapples with high mental illness and suicide rates, the East Arnhem region is embracing Yolŋu-led solutions.
+
+標籤：Mental Health
+
+
+---
 ### Spirit overcomes injury to clinch WNBL thriller against Fire
 
 *2026-12-31 21:34*
@@ -28,7 +38,7 @@ Every day, without fail, Baz Brown sets off at 9am and follows a well-trodden pa
 
 
 ---
-### The existential challenge facing Perth musicians amid AI, venue closures
+### Musicians lament 'obscenely unfair' AI training amid venue closures
 
 *2026-12-31 21:19｜Kenith Png*
 
@@ -235,13 +245,3 @@ Mark the new year with a crack at 2027's first Friday news quiz!
 Quolls once inhabited large parts of mainland Australia, but many people are unfamiliar with one of our spottiest marsupials. It is one of four under-appreciated Aussie animals we are profiling this month.
 
 標籤：Endangered and Protected Species、Science and Technology、Mammals、Science
-
-
----
-### A key figure in Melbourne's early mafia days stabbed a good Samaritan to death
-
-*2026-12-31 18:18｜Tim Callanan*
-
-Michele Scriva was a key figure in the early days of Melbourne's mafia, but the murder that saw him sentenced to death had no links to the criminal underworld.
-
-標籤：History

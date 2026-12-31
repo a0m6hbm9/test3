@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-31T21:34:51+00:00</updated>
+  <updated>2026-12-31T21:53:31+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,20 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/east-arnhem-nt-yolngu-aboriginal-mental-health-solutions/107537732</id>
+    <title>Woman makes history as first Yolŋu mental health first aid instructor</title>
+    <updated>2026-12-31T21:53:31+00:00</updated>
+    <author>
+      <name>Tilda Colling</name>
+    </author>
+    <content type="html"><![CDATA[<p>As the Northern Territory grapples with high mental illness and suicide rates, the East Arnhem region is embracing Yolŋu-led solutions.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/east-arnhem-nt-yolngu-aboriginal-mental-health-solutions/107537732"/>
+    <summary>As the Northern Territory grapples with high mental illness and suicide rates, the East Arnhem region is embracing Yolŋu-led solutions.</summary>
+    <category term="Mental Health"/>
+    <published>2026-12-31T21:53:31+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/wnbl-basketball-bendigo-spirit-townsville-fire/107549190</id>
     <title>Spirit overcomes injury to clinch WNBL thriller against Fire</title>
@@ -53,7 +67,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/perth-live-music-challenges-venue-closures-ai-threat/107426536</id>
-    <title>The existential challenge facing Perth musicians amid AI, venue closures</title>
+    <title>Musicians lament 'obscenely unfair' AI training amid venue closures</title>
     <updated>2026-12-31T21:19:54+00:00</updated>
     <author>
       <name>Kenith Png</name>
@@ -359,19 +373,5 @@
     <category term="Mammals"/>
     <category term="Science"/>
     <published>2026-12-31T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/vic-capital-file-released-michele-scriva/107527032</id>
-    <title>A key figure in Melbourne's early mafia days stabbed a good Samaritan to death</title>
-    <updated>2026-12-31T18:18:36+00:00</updated>
-    <author>
-      <name>Tim Callanan</name>
-    </author>
-    <content type="html"><![CDATA[<p>Michele Scriva was a key figure in the early days of Melbourne's mafia, but the murder that saw him sentenced to death had no links to the criminal underworld.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/vic-capital-file-released-michele-scriva/107527032"/>
-    <summary>Michele Scriva was a key figure in the early days of Melbourne's mafia, but the murder that saw him sentenced to death had no links to the criminal underworld.</summary>
-    <category term="History"/>
-    <published>2026-12-31T18:18:36+00:00</published>
   </entry>
 </feed>

@@ -662,7 +662,7 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 *2026-09-13 16:21｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5e7bf29149c9c2784f4582548e6cdcb15e9e6f5b769aa&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260913215305/https:/web14.bernama.com/storage/photos/5e7bf29149c9c2784f4582548e6cdcb15e9e6f5b769aa?w=800&quality=75"></div>
 
 （亚罗士打13日马新社讯）吉打反贪污委员会延扣一名肥料供应公司的董事经理，以协助调查稻米额外复合肥料（Baja 3）供应延误案。
 

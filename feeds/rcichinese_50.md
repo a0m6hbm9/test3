@@ -102,15 +102,13 @@
 
 在跨省抓捕譚秦東事件之后，該公司照常經營。根據鳳凰網報道，2024年，該公司的總資產為7.46億元。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/industrie-auto-canada-etats-unis-796.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>工人在組裝汽車。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/marie-philip-poulin-ordre-canada.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>普蘭曾隨國家女子冰球隊奪得五枚奧運獎牌，其中三次擔任隊長。</em></p>
 
 
 ---
 ### 冰球女將普蘭、前駐美大使麥肯納以及人權領袖科特勒獲頒加拿大勛章最高榮譽
 
 *2026-12-31 21:38*
-
-其他獲加拿大勛章官佐和成員級別的，還包括加拿大首位亞裔參議員、提升社會對亞裔加拿大歷史認知的利德蕙。
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/sports/16x9/marie-philip-poulin-ordre-canada.JPG?w=800&ssl=1&quality=75"></div>
 

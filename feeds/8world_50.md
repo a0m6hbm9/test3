@@ -1,3 +1,39 @@
+### 康盛人生发生网络安全事故 业务应用程序遭未经授权访问
+
+*2026-12-31 23:52｜8world*
+
+摘要：脐带血库公司康盛人生集团近日发生网络安全事故，一个业务应用程序遭未经授权访问，公司正在调查是否有资料受到影响，以及受影响的程度。
+
+集团的实验室、财务运作和生物样本储存系统暂未发现受到影响的迹象，集团其他子公司也没有受到影响的迹象。
+
+公司已关闭和隔离受影响的应用程序，通报相关监管机构，并聘请网络安全专家协助调查及采取补救措施。目前调查仍处于初步阶段。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F04%2F11%2Fcapture_0.png%3Fitok%3Debj0bxKP&q=75"></div>
+
+康盛人生集团（Cordlife Group Limited）近日发生网络安全事故，旗下一个业务应用程序遭未经授权访问，公司正在调查是否有数据外泄及受影响的范围。（图：TODAY）
+
+脐带血库公司康盛人生集团（Cordlife Group Limited）发生网络安全事故，公司的一个业务应用程序近日遭未经授权访问，公司正在调查是否有资料受到影响，以及受影响的程度。
+
+目前没有迹象显示集团的生物样本储存系统受到影响。
+
+集团昨天（31日）发声明说，公司在发现事故后立即展开内部调查，并采取措施控制事态，包括关闭和隔离受影响的应用程序。
+
+集团说，目前来看，旗下实验室、财务运作和生物样本储存系统并未受到影响，集团其他子公司也没有受到影响的迹象。
+
+公司已通报相关监管机构，并聘请网络安全专家协助控制事态、调查事件和采取补救措施。
+
+公司表示，若事件有任何重大进展，将按照新加坡交易所的上市条例向股东提供最新消息，同时提醒股东和潜在投资者在买卖公司股票时应谨慎行事。
+
+公司也建议股东和潜在投资者，若对应采取的行动有任何疑虑，应向股票经纪、银行经理、律师或其他专业顾问寻求意见。
+
+標籤：cordlife、康盛人生、康盛人生集团、网络安全事故、cybersecurity
+
+
+---
 ### 全岛多地烟火点亮夜空 璀璨迎2027年
 
 *2026-12-31 22:55｜8world*
@@ -328,98 +364,6 @@
 
 
 ---
-### 全球各地陆续迎接2027年 寄望新一年和平繁荣
-
-*2026-12-31 21:53｜8world*
-
-全球各地民众准备告别2026年，迎接希望、和平与繁荣的2027年。路透社报道，最先辞旧迎新的是俗称圣诞岛的基里蒂马蒂（Kiritimati）以及毗邻的太平洋岛屿，紧随其后的是萨摩亚（Samoa）、汤加（Tonga）和新西兰。
-
-摘要：全球各地陆续告别2026年，迎接2027年，太平洋岛国最先跨年。
-
-奥克兰、悉尼等城市以烟火和庆典迎新；雅典和纽约时代广场也准备跨年活动。
-
-2026年经历中东冲突、疫情和极端天气，也有世界杯、美国建国250周年、医学和太空探索进展等亮点。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F2026-12-31t172653z_529915910_rc25jpa7e7qg_rtrmadp_5_new-year-thailand-fireworks.jpg%3Fitok%3DKCttwHua&q=75"></div>
-
-泰国曼谷的跨年烟火秀。（图：路透社/Patipat Janthong）
-
-全球各地民众准备告别 2026 年，迎接希望、和平与繁荣的 2027 年。
-
-路透社报道，最先辞旧迎新的是俗称圣诞岛的基里蒂马蒂（ Kiritimati ）以及毗邻的太平洋岛屿，紧随其后的是萨摩亚（ Samoa ）、汤加（ Tonga ）和新西兰。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F2026-12-31t113334z_1_lop845331122026rp1_rtrmadp_baseimage-960x540_new-year-newzealand-fireworks_0.jpg%3Fitok%3DDTplXmxR&q=75"></div><p align="center"><em>新西兰奥克兰的烟花秀。（图：路透社）</em></p>
-
-美联社报道，拥有约 170 万人口的奥克兰（ Auckland ）以市中心的烟火秀迎接新年，璀灿的火光照亮新西兰最高楼天空塔（ Sky Tower ）周围的夜空。
-
-澳大利亚也在悉尼海港大桥（ Sydney Harbour Bridge ）上空举行烟花汇演和音乐盛典迎接新年。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fweb%2520%284%29.png%3Fitok%3D1nwZ1yqv&q=75"></div><p align="center"><em>澳大利亚也在悉尼海港大桥上空举行烟花汇演迎接新年。（图：路透社）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F2026-12-31t140725z_150920551_rc21jpaqnfib_rtrmadp_3_new-year-australia-fireworks.jpg%3Fitok%3D-NC4hijp&q=75"></div><p align="center"><em>烟花在澳大利亚悉尼歌剧院和悉尼海港大桥上空绽放，迎接新年。（图：路透社）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F2026-12-31t135953z_766962432_rc21jpaew9u2_rtrmadp_3_new-year-australia-fireworks.jpg%3Fitok%3DGnpCvL0W&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fweb_5.png%3Fitok%3DN88SV15O&q=75"></div><p align="center"><em>烟花在悉尼港湾大桥上空绽放。（图：美联社）</em></p>
-
-雅典则准备在卫城（ Acropolis ）绽放烟花，而纽约时代广场（ Times Square ）的跨年活动举办方则正在测试跨年水晶球，为一年一度的降球仪式做准备。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F2026-12-31t144745z_1416997571_rc22jpa0f0mk_rtrmadp_5_new-year-ukraine.jpg%3Fitok%3D5Yi-Xi0v&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F2026-12-31t144743z_430038504_rc22jpahp7vw_rtrmadp_5_new-year-ukraine.jpg%3Fitok%3Dt1YVAMyK&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F2026-12-31t144741z_1658347589_rc22jpaqukgk_rtrmadp_5_new-year-ukraine.jpg%3Fitok%3DocyVNqqj&q=75"></div>
-
-在俄罗斯持续攻打乌克兰之际，乌克兰敖德萨民众身穿象征驱邪纳福的传统服饰，在12月31日参加乌克兰传统民俗节庆马兰卡（Malanka），祈求来年好运。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F2026-12-31t155119z_1974405146_rc23jpaphbgv_rtrmadp_3_fireworks-mark-the-start-of-2027-at-lotte-world-tower-in-seoul_0.jpg%3Fitok%3D9_TTjUkb&q=75"></div><p align="center"><em>烟花在韩国123层的乐天世界塔和湖面上绽放开来。（图：路透社）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F2026-12-31t162448z_1141432658_rc24jpavzyss_rtrmadp_3_new-year-malaysia.jpg%3Fitok%3DCai-uZ5X&q=75"></div><p align="center"><em>烟花在马来西亚吉隆坡的双子塔上空绽放。（图：路透社）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fweb%2520%287%29.png%3Fitok%3DbibUyLYc&q=75"></div><p align="center"><em>日本千叶的船桥赛马场无人机表演。（图：路透社）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F2026-12-31t153334z_748849753_rc23jpa5m1b5_rtrmadp_3_new-year-china.jpg%3Fitok%3DAG5fNoMA&q=75"></div><p align="center"><em>中国北京的跨年活动。（图：路透社）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F2026-12-31t155245z_198357189_rc23jpa7y09p_rtrmadp_5_new-year-china.jpg%3Fitok%3D-7Wbn9Yq&q=75"></div>
-
-韩国最具代表性的新年庆祝活动，是在首尔市中心历史悠久的普信阁（Bosingak Pavilion）举行敲钟仪式。
-
-《韩国时报》（The Korea Times）报道，数万人预计聚集在阁前，当倒计时接近尾声时，首尔市长与受邀嘉宾轮流敲钟。钟声深沉庄严，漫过人群并传向周边街道，共敲响33响。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F2026-12-31t164536z_1830762515_rc24jpattuit_rtrmadp_3_new-year-hongkong.jpg%3Fitok%3DfFAVdFNX&q=75"></div><p align="center"><em>香港文化中心的跨年投影。（图：路透社）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fweb_9.png%3Fitok%3DVw33fA1j&q=75"></div><p align="center"><em>香港维多利亚港举办历来规模最大的跨年倒数烟花汇演。（图：香港01/香港旅游局）</em></p>
-
-《香港01》报道，香港在维多利亚港举办历来规模最大的跨年倒数烟花汇演。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F2026-12-31t162710z_666024938_rc24jpa8clvk_rtrmadp_3_new-year-taiwan-fireworks.jpg%3Fitok%3DU6plkN2P&q=75"></div><p align="center"><em>台北地标101大楼历时约六分钟的跨年烟火汇演。（图：路透社）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F2026-12-31t162035z_1226452934_rc24jpaw6ukf_rtrmadp_3_new-year-taiwan-fireworks.jpg%3Fitok%3DfHNWCSMt&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fap26365506508572.jpg%3Fitok%3DygUS-vWs&q=75"></div><p align="center"><em>台湾台北市政府大楼前的2027台北跨年庆祝活动。（图：美联社）</em></p>
-
-在台湾，多个县市将通过烟花秀及演唱会迎接新年；台北地标101大楼也照往例，举办历时约六分钟的跨年烟火汇演。新北淡水的烟花表演时长全台最长，预计长达13分钟14秒。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fweb_8.png%3Fitok%3Dn8N7GSd2&q=75"></div><p align="center"><em>无人机在泰国曼谷的大皇宫上空组成了“2027新年快乐”的字样。（图：路透社）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F2026-12-31t115052z_939575021_rc2zipase16z_rtrmadp_3_new-year-thailand.jpg%3Fitok%3DuZcfzr1V&q=75"></div><p align="center"><em>泰国曼谷除夕夜新年烟花的热门观赏点Iconsiam以及湄南河。（图：路透社）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F2026-12-31t150723z_1276405816_rc22jpay94zr_rtrmadp_3_new-year-thailand-fireworks.jpg%3Fitok%3DU_A4JkWN&q=75"></div><p align="center"><em>人们在泰国曼谷考山路的跨年夜拍照留念。（图：路透社）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fap26365489553109.jpg%3Fitok%3D88jj3j3Z&q=75"></div><p align="center"><em>舞者们准备在印度尼西亚巴厘岛登巴萨举行的新年前夜游行中表演。（图：美联社）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fap26365492788456.jpg%3Fitok%3DejDN69wG&q=75"></div><p align="center"><em>舞者在印度尼西亚巴厘岛登巴萨举行的新年前夕游行中表演。（图：美联社）</em></p>
-
-相对较迟迎接新年的印度尼西亚则在巴厘岛举行跨年游行，泰国曼谷则在大皇宫上空举行无人机表演。
-
-標籤：跨年倒数、New Year's Eve countdown、倒数活动、烟花秀、fireworks
-
-
----
 ### 加冷跨年倒数活动人潮渐增 警方关闭两个区域
 
 *2026-12-31 21:44｜8world*
@@ -651,48 +595,6 @@ MHC和合作伙伴正通过电邮通知可能受影响的会员，说明涉及�
 警方逮捕了涉嫌毒品相关罪行的45岁男子，并起获一件吸毒用具作为案件证物。案件已交由中央肃毒局处理。
 
 標籤：中央肃毒局、Central Narcotics Bureau (CNB)、毒品、drugs、乌节路、Orchard Road
-
-
----
-### 警方回顾千禧年倒数盛况 逾50万人挤满乌节路 3100多名警员护航
-
-*2026-12-31 18:37｜8world*
-
-摘要：警方发文回顾27年前我国迎接千禧年的盛况。当年超过50万人涌入乌节路跨年，警方出动3100多名警员，展开当时警队历来最大规模的人群管控行动。
-
-庆祝活动由170辆哈雷摩托车组成的车队拉开序幕，超过60名电视艺人参与演出，时任总理吴作栋带领群众倒数迎接千禧年。
-
-警方沿路设立临时警岗，为公众提供协助并维持秩序。其他内政团队机构、新加坡武装部队和民防部队也派员提供支援。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fmillennium_swing_singapore.jpg%3Fitok%3D3kdDSu98&q=75"></div>
-
-1999年12月31日在乌节路举行的大型千禧年倒数活动。（图：Facebook/新加坡警察部队）
-
-今天（31日）是跨年夜，警方发文回顾27年前我国迎接千禧年的盛况。当年，超过50万人涌入乌节路狂欢，警方出动3100多名警员维持秩序，展开当时警队历来最大规模的人群管控行动。
-
-新加坡警察部队今天（31日）在Facebook发布贴文，回顾1999年12月31日在乌节路举行的大型千禧年倒数活动（Millennium Swing Singapore）。
-
-这场庆祝活动重现了年度街头派对Swing Singapore的传统。这项街头派对上一次举行是在1991年，而当年的千禧年庆祝活动原本预计吸引多达50万人参与。
-
-由于乌节路属于东陵警署的管辖范围，如何确保这条繁忙交通干道的安全，并维持公共秩序，对警署而言是一大挑战。
-
-当年的庆祝活动表演阵容庞大，除了有本地乐团和舞蹈员带来表演，还有超过60名新加坡电视机构（TCS，新传媒的前身）的艺人参与演出，本地电台主持人也负责播放音乐。
-
-由170辆哈雷戴维森摩托车（Harley-Davidson motorcycles）组成的车队为庆祝活动拉开序幕，128个扬声器和1700盏灯则把乌节路打造成热闹的街头派对场地。
-
-随着午夜临近，时任总理吴作栋带领群众倒数，现场亮起“2000”字样，配合巨型地球仪、绚丽烟火和漫天彩纸，迎接千禧年的到来。
-
-由于当晚有超过50万人聚集在乌节路，警方出动3100多名警员沿路执勤，其他内政团队机构、新加坡武装部队和民防部队也派员提供支援。
-
-警方也设立临时警岗，为公众提供协助，并维持公共秩序。
-
-警方指出，这场千禧年庆祝活动的筹备和执行，展现了管理如此大型活动所需的大量协调工作。
-
-標籤：跨年夜、new year eve
 
 
 ---
@@ -1081,6 +983,80 @@ MHC和合作伙伴正通过电邮通知可能受影响的会员，说明涉及�
 当局调查发现，自2024年8月以来，至少有三公吨、市值达1亿5600万令吉（4883万新元）的毒品通过空军设施运送。
 
 標籤：马来西亚、空军军官、贿赂、运毒、Malaysia、drug smuggling、Air Force
+
+
+---
+### 全球各地陆续迎接2027年 寄望新一年和平繁荣
+
+*2026-12-31 21:53｜8world*
+
+全球各地民众准备告别2026年，迎接希望、和平与繁荣的2027年。路透社报道，最先辞旧迎新的是俗称圣诞岛的基里蒂马蒂（Kiritimati）以及毗邻的太平洋岛屿，紧随其后的是萨摩亚（Samoa）、汤加（Tonga）和新西兰。
+
+摘要：全球各地陆续告别2026年，迎接2027年，太平洋岛国最先跨年。
+
+奥克兰、悉尼等城市以烟火和庆典迎新；雅典和纽约时代广场也准备跨年活动。
+
+2026年经历中东冲突、疫情和极端天气，也有世界杯、美国建国250周年、医学和太空探索进展等亮点。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fweb_5.png%3Fitok%3DN88SV15O&q=75"></div>
+
+烟花在悉尼港湾大桥上空绽放。（图：美联社）
+
+全球各地民众准备告别 2026 年，迎接希望、和平与繁荣的 2027 年。
+
+路透社报道，最先辞旧迎新的是俗称圣诞岛的基里蒂马蒂（ Kiritimati ）以及毗邻的太平洋岛屿，紧随其后的是萨摩亚（ Samoa ）、汤加（ Tonga ）和新西兰。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F2026-12-31t113334z_1_lop845331122026rp1_rtrmadp_baseimage-960x540_new-year-newzealand-fireworks_0.jpg%3Fitok%3DDTplXmxR&q=75"></div><p align="center"><em>新西兰奥克兰的烟花秀。（图：路透社）</em></p>
+
+美联社报道，拥有约 170 万人口的奥克兰（ Auckland ）以市中心的烟火秀迎接新年，璀灿的火光照亮新西兰最高楼天空塔（ Sky Tower ）周围的夜空。
+
+澳大利亚也在悉尼海港大桥（ Sydney Harbour Bridge ）上空举行烟花汇演和音乐盛典迎接新年。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fweb%2520%284%29.png%3Fitok%3D1nwZ1yqv&q=75"></div><p align="center"><em>澳大利亚也在悉尼海港大桥上空举行烟花汇演迎接新年。（图：路透社）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F2026-12-31t140725z_150920551_rc21jpaqnfib_rtrmadp_3_new-year-australia-fireworks.jpg%3Fitok%3D-NC4hijp&q=75"></div><p align="center"><em>烟花在澳大利亚悉尼歌剧院和悉尼海港大桥上空绽放，迎接新年。（图：路透社）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F2026-12-31t135953z_766962432_rc21jpaew9u2_rtrmadp_3_new-year-australia-fireworks.jpg%3Fitok%3DGnpCvL0W&q=75"></div>
+
+雅典则准备在卫城（ Acropolis ）绽放烟花，而纽约时代广场（ Times Square ）的跨年活动举办方则正在测试跨年水晶球，为一年一度的降球仪式做准备。
+
+即将过去的一年因中东冲突、伊波拉和麻疹疫情以及极端天气等事件而留下印记，但这一年也充满足球世界杯、美国建国 250 周年庆典、医学和太空探索进展等欢乐时刻。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F2026-12-31t144745z_1416997571_rc22jpa0f0mk_rtrmadp_5_new-year-ukraine.jpg%3Fitok%3D5Yi-Xi0v&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F2026-12-31t144743z_430038504_rc22jpahp7vw_rtrmadp_5_new-year-ukraine.jpg%3Fitok%3Dt1YVAMyK&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F2026-12-31t144741z_1658347589_rc22jpaqukgk_rtrmadp_5_new-year-ukraine.jpg%3Fitok%3DocyVNqqj&q=75"></div>
+
+在俄罗斯持续攻打乌克兰之际，乌克兰敖德萨民众身穿象征驱邪纳福的传统服饰，在12月31日参加乌克兰传统民俗节庆马兰卡（Malanka），祈求来年好运。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fap26365492788456.jpg%3Fitok%3DejDN69wG&q=75"></div><p align="center"><em>舞者在印度尼西亚巴厘岛登巴萨举行的新年前夕游行中表演。（图：美联社）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fap26365489553109.jpg%3Fitok%3D88jj3j3Z&q=75"></div><p align="center"><em>舞者们准备在印度尼西亚巴厘岛登巴萨举行的新年前夜游行中表演。（图：美联社）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fweb%2520%287%29.png%3Fitok%3DbibUyLYc&q=75"></div><p align="center"><em>日本千叶的船桥赛马场无人机表演。（图：路透社）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F2026-12-31t115052z_939575021_rc2zipase16z_rtrmadp_3_new-year-thailand.jpg%3Fitok%3DuZcfzr1V&q=75"></div><p align="center"><em>泰国曼谷除夕夜新年烟花的热门观赏点Iconsiam以及湄南河。（图：路透社）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F2026-12-31t150723z_1276405816_rc22jpay94zr_rtrmadp_3_new-year-thailand-fireworks.jpg%3Fitok%3DU_A4JkWN&q=75"></div><p align="center"><em>人们在泰国曼谷考山路的跨年夜拍照留念。（图：路透社）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fap26365506508572.jpg%3Fitok%3DygUS-vWs&q=75"></div><p align="center"><em>台湾台北市政府大楼前的2027台北跨年庆祝活动。（图：美联社）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fweb_8.png%3Fitok%3Dn8N7GSd2&q=75"></div><p align="center"><em>无人机在泰国曼谷的大皇宫上空组成了“2027新年快乐”的字样。（图：路透社）</em></p>
+
+韩国最具代表性的新年庆祝活动，是在首尔市中心历史悠久的普信阁（Bosingak Pavilion）举行敲钟仪式。
+
+《韩国时报》（The Korea Times）报道，数万人预计聚集在阁前，当倒计时接近尾声时，首尔市长与受邀嘉宾轮流敲钟。钟声深沉庄严，漫过人群并传向周边街道，共敲响33响。
+
+《香港01》报道，香港在维多利亚港举办历来规模最大的跨年倒数烟花汇演。
+
+在台湾，多个县市将通过烟花秀及演唱会迎接新年；台北地标101大楼也照往例，举办历时约六分钟的跨年烟火汇演。新北淡水的烟花表演时长全台最长，预计长达13分钟14秒。
+
+標籤：跨年倒数、New Year's Eve countdown、倒数活动、烟花秀、fireworks
 
 
 ---

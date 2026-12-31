@@ -16,7 +16,7 @@ Cubans in Havana tell the BBC about what change they wish to see in their countr
 ---
 ### Child killer Mary Bell has died
 
-*2026-12-31 21:33*
+*2026-12-31 21:54*
 
 Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.
 

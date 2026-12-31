@@ -1,8 +1,56 @@
+### 【查證】網傳台灣市面出現新型偽造千元鈔票？確實為假鈔！謹記防偽辨識三口訣
+
+*2027-01-01 04:00｜MyGoPen事實查證網站*
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2027/01/social-cover-1798696600806.webp?w=1200&ssl=1&quality=75"></div>
+
+編按：《客新聞》與《MyGoPen》合作反詐騙，將提供「事實查核」、「詐騙破解」等相關新聞訊息，本篇文章由《MyGoPen》提供，若疑似遭到詐騙，仍有疑問可撥打「165」反詐騙專線。
+
+（1）網傳圖片上方的鈔票為假鈔，正面的「菊花」圖案與左下角的「1000」阿拉伯數字面額，皆與真鈔不同。
+
+（2）民眾辨別鈔票可謹記防偽三口訣「看一看、摸一摸、轉一轉」，檢視鈔票各項防偽特徵，避免收到假鈔。
+
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghJe9ZV1vgQ3GnKmZj9PCmKUwFx-a97DyBHcM5qPDZoBbQ8kxQHw8em8liI_A6tMy-7TcdJNOLry7EPkgi882JngwMRFWsRfjUutT_Ewlo1q5TjT6aDPCxgoXSnmSKu4tepZHhBc-_5l7ycFU9P98k8QNiC-L45Gd89KwGRxLYNpgTD17X33xLPcUeh1k/s1600/social-cover-1798696600806.png?w=1200&ssl=1&quality=75"></div>
+
+2026(115)年12月28日 新型偽造千元鈔票 已經開始： 出現在台灣市面上！ 大家收取千元鈔票 要特別注意 （上面：那張是假鈔） （下面：那張是真鈔）
+
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-JHbxOGzQLC6HVf1vpdPDupJCg7ThNLt20PdKSdAaK8Uc2PN4x9j3z-c481_VKTFtH1NpQmPn0lTbOXxvhd5Fvewvy4JA1zbsntK0IoUM-VLSuDqHUDtOAhJa9j04IrRWc05qlY5OPWqhoPhyphenhyphenh8gTiA7g2prUo77qXqpfQ0kS39uHFibMf3ZMT55qkKI/s1706/image4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>網傳千元鈔票真偽對照照片</em></p>
+
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEicc1x_xnRIB4VLs0FxUjSvWz1pNQlf8A9muHyj6-W4BSa0hwuSVTeX9gJ4lZyKIXZ6ea-r84VmU9I4kJBIRBYd5R58AqiIuqFGjA2lBjpb-ejNYMjPPJjmSuU1GU1CIZgSEO7eMjO6XvHDelJez_3Ji7yYU2h_Q6C48SYWD2qlFec80BOThn_rPg5YFuU/s1222/image1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>社群流傳的新型偽造千元鈔票貼文截圖</em></p>
+
+MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，可以找到網傳圖片最早出自 Facebook 粉絲專頁「 雍爸投資日記 」於 2026 年 12 月 25 日的貼文，內容提到「有人使用假鈔消費，很沒品」，經檢視後，確認即為網傳圖片原始出處。
+
+根據目前 Facebook 上能找到的公開貼文，網傳圖片由用戶「 Jiin Hsu 」發布，除了將原始圖片以紅圈畫記，提醒民眾鈔票有何異狀，也標註上面那張是假鈔，下面才是真鈔。
+
+每年接近年底或是過年前，網路上都會流傳與假鈔有關的訊息，MyGoPen 在 2022 年 11 月，查證過「魔術銀行 100 元偽鈔」的傳言；2023 年 1 月也查證過「ATM 領到假鈔」的傳言，部分確實是真有其事，市面上偶而還是有不肖人士使用假鈔，蒙騙一般民眾。
+
+中央銀行 及 中央印製廠 ，皆有教導民眾如何防偽辨識假鈔， 簡單的鈔券防偽三口訣：「看一看、摸一摸、轉一轉」 。
+
+「看一看」是指拿起鈔券迎光看一看，找找隱藏起來的水印和隱藏字；「摸一摸」是指摸一摸鈔券上面有哪些凹版印紋的觸感；「轉一轉」是指轉一轉鈔券，看看獨特的窗式安全線、變色油墨和光影變化箔膜。
+
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh36FfGZnMcpRB5FdhunUh-9hgpaO_b83MMbImIQ4SXeulyrl-XJuq0szlQURxEvRMS9D8ahyphenhyphenePgfYvTwVwwdmG381whrDFyrQnt7ce1GkjWFlquXg5aZo77Mq_IGppDCzXnUAwQ7AezMSLjbU4GRorMaN6xtA-9noW0_KXTmsNkbYUcbhE0zNq-P4UVqY/s1489/image2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中央銀行券幣數位博物館：鈔券防偽三口訣</em></p>
+
+以傳言提到的 一千元鈔票 為例，正面處（4 個小朋友）左邊空白處，在透光情況下，可以看到層次分明的「菊花」圖案，以及特別明亮的「1000」阿拉伯面額數字。反面的窗式變色安全線，透光時應能清楚看到「1000」阿拉伯數字，不是一整排「00000」，且安全線會與正面的地球儀重疊。網傳圖片的兩張鈔票，即能看出明顯差異。
+
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj99Swo2ZV6pVzRNMckXuIMd8678al0zYkSgg0G2cQrqzZ1tiqJmE8NES5-DvKRUuUfF87_L_EcnF4MlBFARVukoGzqfSmvHeBIhTDz720ffXAsBFyP3Op7XA3uq9vwmbY44IyvkucyHiUHekaVMbxSSmgGHcDI3cv-G9LIifmKSajof3mFOex_J_oVKM4/s1920/image3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>MyGoPen：真假千元鈔票辨識對照圖</em></p>
+
+此外，鈔票正面左上角及左下角的「1000」、左側一條黑色「浮凸點」，以及「中華民國」、「中央銀行」、「壹仟圓」等字樣，都是使用凹版印紋，用手觸摸可感覺墨紋凸出紙面。
+
+若是不慎收到假鈔，切記不要花掉，正確的 處置作法 ，是送到金融機構，金融機構將依 《金融機構處理偽造變造仿造新臺幣券幣辦法》 處理。金融機構會當面告知該紙鈔可能屬於偽（變）造或仿造，並填寫「截留偽造、變造、仿造新臺幣券幣通報單」，其中第二聯交給持有人收執，偽（變）造、仿造的券幣將寄送中央銀行發行局集中處理。
+
+總結來說，近期社群流傳真偽鈔照片，經檢視後確認是假鈔，提醒民眾謹記防偽三口訣「看一看、摸一摸、轉一轉」，防止上當受騙。
+
+Facebook – 雍爸投資日記 中央銀行券幣數位博物館 – 流通券幣防偽 中央印製廠 – 認識新臺幣 中央銀行券幣數位博物館 – 壹仟圓 中央銀行 – 為什麼新臺幣的防偽很重要? 《金融機構處理偽造變造仿造新臺幣券幣辦法》
+
+【查證】最近市場有魔術銀行100元假鈔出現？確實有這種假鈔！三大口訣教你辨識 【查證】在有存款功能的ATM領到假鈔的訊息？缺乏背景說法！機台有辨識鈔票功能
+
+
+---
 ### 【徵稿】你投稿𠊎出銀角！這下就來「寫客文」
 
 *2026-12-31 22:49｜李宥妍*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-31-0.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-31-0.webp?w=1200&ssl=1&quality=75"></div>
 
 客新聞《寫客文》徵求全客文个稿，鄉親做得用客家漢字講想講个話，包含客家事務、時事、國際、科技、文學同生活應用等相關議題，歡迎大家放勢投稿！
 
@@ -20,7 +68,7 @@
 
 MyData資安事件 卓榮泰：數發部應個別通知45萬名當事人 【鍾瑾瑜／桃園楊梅四縣腔】MyData系統近日發生資安事件， 45萬8986戶的戶籍資料可能遭到不當下載或讀取，數發部昨天上午10時起提供個人資料查詢服務，民眾可確認自身資料是否受到這次事件影響。 這起事件引起各界對資訊安全的高度疑慮，行政院長卓榮泰今天表示...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-31-a24c2d80cf860580109bc0df6f41b019.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-31-a24c2d80cf860580109bc0df6f41b019.webp?w=1200&ssl=1&quality=75"></div>
 
 【鍾瑾瑜／桃園楊梅四縣腔】MyData系統近日發生資安事件， 45萬8986戶的戶籍資料可能遭到不當下載或讀取，數發部昨天上午10時起提供個人資料查詢服務，民眾可確認自身資料是否受到這次事件影響。 這起事件引起各界對資訊安全的高度疑慮，行政院長卓榮泰今天表示，雖然戶政系統沒有被入侵，但是駭客繞過MyData的身分驗證程式，導致大量個資外洩，數發部長林宜敬已對此表達深刻檢討以及歉意。卓榮泰指示，第一，要全面檢討資安保護。第二，應依照個資法與資安法通知當事人，讓當事人能做必要保護；第三，政府應實施個資最小化與系統設備更新才能減少風險，目前提升資安系統刻不容緩，要以更高的安全標準提升國家整體資安設備。（中央社）
 
@@ -44,7 +92,7 @@ MyData系統這幾日發生資安事件， 45萬8986戶个戶籍資料可能分�
 
 未來一週2波冷氣團接力報到 跨年夜越晚越冷 【戴君儒／新竹竹北海陸腔】氣象署說，未來一週將有2波冷氣團報到，第1波在今天跨年夜南下，越晚越冷，元旦連假期間要留意低溫，第2波則預計6日南下，強度上看強烈大陸冷氣團。今天白天是相對暖和的時間點，各地多雲到晴，北部山區、花蓮有零星降雨，今天深夜起東北風增強，冷空氣南下，越晚越...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-31-bbf2608a4016cff6bb0563b0fa2f3017.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-31-bbf2608a4016cff6bb0563b0fa2f3017.webp?w=1200&ssl=1&quality=75"></div>
 
 【戴君儒／新竹竹北海陸腔】氣象署說，未來一週將有2波冷氣團報到，第1波在今天跨年夜南下，越晚越冷，元旦連假期間要留意低溫，第2波則預計6日南下，強度上看強烈大陸冷氣團。今天白天是相對暖和的時間點，各地多雲到晴，北部山區、花蓮有零星降雨，今天深夜起東北風增強，冷空氣南下，越晚越冷，北部低溫在今天午夜時約落在15度至16度，明天清晨約13至14度左右。（中央社）
 
@@ -62,13 +110,13 @@ MyData系統這幾日發生資安事件， 45萬8986戶个戶籍資料可能分�
 
 *2026-12-31 15:39｜廖文琪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-31-12027117.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-31-12027117.webp?w=1200&ssl=1&quality=75"></div>
 
 【生活中心／報導】鶯歌陶博館從新入藏品精選出11件現代陶藝作品，以「開創世代」為題，推出「新進藏品精選展」，即日起於1樓陽光特展室前廳展至明年1月17日，帶領觀眾重返1980至1990年代，現代 陶藝 萌芽關鍵時刻與精彩作品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-31-1161171.webp&q=75"></div><p align="center"><em>「新進藏品精選展」即日起至116年1月17日於1樓陽光特展室前廳展出。陶博館提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-31-1161171.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>「新進藏品精選展」即日起至116年1月17日於1樓陽光特展室前廳展出。陶博館提供</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-31-file-1798699329.webp&q=75"></div><p align="center"><em>邱煥堂〈週記〉，把陶盤化作畫紙，以釉彩記下日常。陶博館提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-31-file-1798699329.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>邱煥堂〈週記〉，把陶盤化作畫紙，以釉彩記下日常。陶博館提供</em></p>
 
 在陶瓷被視為日常碗盤器皿的年代，已經有一群藝術家用陶土寫日記、說故事，甚至結合異材質大膽造夢，打破人們對陶瓷的想像；陶博館從2025年新進藏品中精選11件作品，推出「新進藏品精選展」，即日起於1樓陽光特展室前廳展至明年1月17日，帶領觀眾重返1980至1990年代，認識現代陶藝萌芽關鍵時刻與精彩作品，近距離品味開創世代藝術家們跨越時代的創作能量。
 
@@ -88,7 +136,7 @@ MyData系統這幾日發生資安事件， 45萬8986戶个戶籍資料可能分�
 
 *2026-12-31 15:38｜蔡依璇*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-31-2.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-31-2.webp?w=1200&ssl=1&quality=75"></div>
 
 【生活中心／綜合報導】迎接2027年元旦，總統府明（1）日舉辦元旦升旗典禮，府前廣場自清晨5時起安排一系列演出，並於上午9時至下午4時開放民眾入府參觀。今年特別規劃「台灣國防產業特展」，集結11家國防產業相關單位，展出無人機、無人艇及國造潛艦海鯤號模型等裝備，讓民眾近距離了解台灣國防自主研發成果。
 
@@ -100,15 +148,15 @@ MyData系統這幾日發生資安事件， 45萬8986戶个戶籍資料可能分�
 
 其他展品還包括高效能艦艇、快速布雷艇、軍工級無線電通訊模組，以及採用台灣製麥克風與晶片的戰術型耳機，可放大無人機旋翼聲響，同時維持清晰通話品質，展現國防科技與民生產業技術整合的成果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-31-4847935772509699c2c23a921959bb25.webp&q=75"></div><p align="center"><em>總統府元旦開放參觀並特別策劃「台灣國防產業特展」。總統府提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-31-4847935772509699c2c23a921959bb25.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>總統府元旦開放參觀並特別策劃「台灣國防產業特展」。總統府提供</em></p>
 
 元旦暖場演出也融入國防產業特色，台灣國防產業發展協會以「國防產業聲音採集計畫」為創意核心，將國防產業現場採集的25種工作聲響轉化為聲音故事，並邀請北一女中樂儀旗隊、建國中學樂旗隊、雷昇傳藝劇團、瘋戲樂工作室及Luxyboyz等團隊共同演出。
 
 此外，國防部三軍樂儀隊也將於府前廣場進行操演，接續由介壽國中弦樂團演出，與民眾一同揭開新年序幕。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-31-6becdffd23b3b2df080b0dcf2c68e60em.webp&q=75"></div><p align="center"><em>2027年元旦總統府升旗典禮將登場，29日在總統府前凱達格蘭大道總彩排，儘管天公不作美，建國中學樂旗隊學生仍穿著雨衣在雨中進行排練。中央社</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-31-6becdffd23b3b2df080b0dcf2c68e60em.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年元旦總統府升旗典禮將登場，29日在總統府前凱達格蘭大道總彩排，儘管天公不作美，建國中學樂旗隊學生仍穿著雨衣在雨中進行排練。中央社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-31-8968c45a2d51ce13ef60a3e679d6ffd3m.webp&q=75"></div><p align="center"><em>元旦總統府升旗典禮以「守護和平，你我一起」為主題，主辦單位29日在總彩排活動中展示紀念小物「國防飄帶」與「守護御守」，元旦當天將於6處檢查口限量發放3500份。中央社</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-31-8968c45a2d51ce13ef60a3e679d6ffd3m.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>元旦總統府升旗典禮以「守護和平，你我一起」為主題，主辦單位29日在總彩排活動中展示紀念小物「國防飄帶」與「守護御守」，元旦當天將於6處檢查口限量發放3500份。中央社</em></p>
 
 總統府表示，此次開放參觀範圍包括府前廣場、正大門、車廳、2樓敞廳、3樓大禮堂及部分迴廊、1樓展場（包含「民主方舟：臺灣永續前行」常設展、「vol.3科幻篇：對話框裡的未來」漫畫特展，以及總統直選30週年「1996.03.23－時代的分水嶺」系列特展）、迴廊、南苑、北苑、郵局、紀念品中心等區域。
 
@@ -124,7 +172,7 @@ MyData系統這幾日發生資安事件， 45萬8986戶个戶籍資料可能分�
 
 改善內科交通 蔣萬安爭取試辦汐五高架限時開放路肩 台北市長蔣萬安今天列席行政院會，希望爭取試辦國道一號汐五高架段行經內湖科技園區的路段，於特定時段、期程開放路肩，以舒緩交通問題。蔣萬安會後接受聯訪表示，行政院會中討論議題很多，針對內科交通解方，希望向交通部爭取試辦國道一號汐五高架段，從環北交流道到堤頂交流道的路段，於特...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-31-3762141a1ac432dc5a61f13cbf37bd5b.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-31-3762141a1ac432dc5a61f13cbf37bd5b.webp?w=1200&ssl=1&quality=75"></div>
 
 台北市長蔣萬安今天列席行政院會，希望爭取試辦國道一號汐五高架段行經內湖科技園區的路段，於特定時段、期程開放路肩，以舒緩交通問題。蔣萬安會後接受聯訪表示，行政院會中討論議題很多，針對內科交通解方，希望向交通部爭取試辦國道一號汐五高架段，從環北交流道到堤頂交流道的路段，於特定時段、期程開放路肩，感謝交通部給予正面回應，北市府也與高公局多次交換意見。至於松機遷移，蔣萬安說，選舉過了以後，希望中央和地方能夠摒除黨派歧見跟立場，針對未來首都和台灣產業發展和布局有建設性交流。北市府已將台北市松南營區規劃為AI示範區，未來希望能夠進一步擴展到松機腹地，這對AI產業發展能有所推進，將持續跟中央保持溝通跟聯繫。 針對數發部MyData資安事件，蔣萬安說，北市府第一時間要求資訊局全面資安掃描，特別針對戶政、地政、教育及社福等業務進行個資管理、身分查核機制的全面強化。期望行政院在符合個資法前提下，提供影響人數、年齡、性別區間等資訊，以便地方政府隨時掌握、即刻應變。 針對公民連署兩蔣火化安葬，蔣萬安表示，他的立場一致，身為家族後輩，除了尊重長輩的意見，也希望中央能以尊重歷史、尊重家屬意見為原則妥善處理；這也需要家屬共同討論、形成共識。（中央社）
 
@@ -142,23 +190,23 @@ MyData系統這幾日發生資安事件， 45萬8986戶个戶籍資料可能分�
 
 *2026-12-31 15:01｜蔡兆程*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-31-1-1.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-31-1-1.webp?w=1200&ssl=1&quality=75"></div>
 
 【蔡兆程／臺中報導／大埔腔】「使得全國客語文競賽特優、乜使得同舞跳到全國第一、還過也使得在中正盃劍道比賽拿著冠軍」，到今這下擔任校長既經有十年个臺中市新盛國小校長譚至皙，這幾年來帶領學生在語文競賽、還係在運動比賽項目接連奪牌，今年12月，學校著著全國語文競賽臺灣客語「讀者劇場」特優，乜在IDO臺灣世界舞蹈大賽、中正盃劍道錦標賽分別拿著團體冠軍。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-31-tan-zhi-xi-1-scaled-1.webp&q=75"></div><p align="center"><em>新盛國小校長譚至皙帶領學生在語文競賽、運動比賽等項目奪牌。蔡兆程攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-31-tan-zhi-xi-1-scaled-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新盛國小校長譚至皙帶領學生在語文競賽、運動比賽等項目奪牌。蔡兆程攝</em></p>
 
 全國語文競賽「讀者劇場」係針對本土語文設立个團體賽項目 ，這 項賽事斯係 強調學生愛用「生活對話」 个 方式共同演繹自創或者改編文本，並結合賽後 个 現場問答，還過使毋得使用文具、道具（帽、頭巾、彩帶、響板、書架等等）、舞臺背景同配樂，還有服裝也無納入評分，總講斯係已生活性个比賽。
 
 新盛國小小朋友劉語恩、盧芷若、彭振恩同鄭宇翔，對一開始拿到指導先生郭純吉个劇本、正開始練習个時，厥等幾個嘴碼無已好，到現下企上全國大舞台，帶緊滿滿个自信、話講來當滑溜——對逐隻字發音个改正、過還有逐句話語調个起伏，總下係先生引導這四個細人利用早自修个寶貴時間，一遍又一遍學畀熟絡來个成果。一步一腳印、從頭接二，一路做落去，盡尾在12月著著全國語文競賽-讀者劇場「特優」个成績。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-31-xin-sheng-guo-xiao-du-zhe-ju-chang-te-you.webp&q=75"></div><p align="center"><em>新盛國小全國語文競賽台灣客語「讀者劇場」特優。譚至皙提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-31-xin-sheng-guo-xiao-du-zhe-ju-chang-te-you.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新盛國小全國語文競賽台灣客語「讀者劇場」特優。譚至皙提供</em></p>
 
 新盛國小 全國語文競賽台灣客語「讀者劇場」 特優。譚至皙提供
 
 劉語恩毋單淨當熱情來學習客語少數腔調大埔腔，還利用時間去參加學校肚成立到今有二十零年个舞蹈隊，學習跳中國舞。在12月26號，臺北市-國立臺灣戲曲學院過再同IDO台灣世界舞蹈大賽个團體冠軍獎盃拿轉來，使得講同校長都係文武雙全。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-31-wu-dao-bi-sai-di-yi-n.webp&q=75"></div><p align="center"><em>IDO台灣世界舞蹈大賽裡肚，新盛國小舞蹈隊團體賽冠軍。譚至皙提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-31-wu-dao-bi-sai-di-yi-n.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>IDO台灣世界舞蹈大賽裡肚，新盛國小舞蹈隊團體賽冠軍。譚至皙提供</em></p>
 
 新盛國小校長譚至皙屋家係戴在臺中市市區，2024年，佢在上任校長任期做滿8年了正到任新盛國小，本旦有機會調出去離厥自家屋家較近个市區學校做校長，毋過，厥心肝肚還係毋止為著這幾年細心培訓个山城劍道小朋友同選手，還過放毋落無恁簡單在山城東勢正慢慢起勢个劍道薪火，譚至皙還係繼續留在東勢，逐日打早五點半斯愛駛車到東勢上班，已煞猛打拚。
 
@@ -166,7 +214,7 @@ MyData系統這幾日發生資安事件， 45萬8986戶个戶籍資料可能分�
 
 譚至皙為著愛推廣劍道這項算來係高貴个運動，為著來減輕臺中山城地區學生同家長个經濟負擔，斯滿哪去募款並爭取經費，不但募集了已多套一個愛兩萬箍个劍道護具同竹劍，還過再分東勢山城地區个細人做下使得免費學習劍道，校長親身來教授劍道个技巧。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-31-tan-zhi-xi.webp&q=75"></div><p align="center"><em>新盛國小校長譚至皙在臺中市山城劍道成績當打眼。譚至皙提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-31-tan-zhi-xi.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新盛國小校長譚至皙在臺中市山城劍道成績當打眼。譚至皙提供</em></p>
 
 12月26號，在基隆市舉辦个中正盃劍道錦標賽，譚至皙帶領21個細人參加，總共拿著19個獎項，其中新盛國小盧宏銨、郭建毅、楊紘宇个成績係中年級男童團體過關賽冠軍，係在新盛國小成立劍道社團正兩年外以來盡好个成績展現!
 
@@ -184,7 +232,7 @@ MyData系統這幾日發生資安事件， 45萬8986戶个戶籍資料可能分�
 
 台東富岡港旅運中心 明日起收30元清潔維護費 【江芮敏／苗栗市四縣腔】台東縣政府交通及養護工程處交通管理科長劉奇朋今天表示，富岡港旅運中心自115年6月底啟用以來，提供往返綠島及蘭嶼旅客更完善的候船空間與服務環境。為持續維護場站環境品質、設備設施及服務，縣政府依使用者付費原則訂定「台東縣海運客運場站清潔維護管理費收費標...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-31-3f2c9626fc8ec874614fa65092146474.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-31-3f2c9626fc8ec874614fa65092146474.webp?w=1200&ssl=1&quality=75"></div>
 
 【江芮敏／苗栗市四縣腔】台東縣政府交通及養護工程處交通管理科長劉奇朋今天表示，富岡港旅運中心自115年6月底啟用以來，提供往返綠島及蘭嶼旅客更完善的候船空間與服務環境。為持續維護場站環境品質、設備設施及服務，縣政府依使用者付費原則訂定「台東縣海運客運場站清潔維護管理費收費標準」，並自116年1月1日起正式實施。他表示，清潔維護費每人收取30元，將由各客輪業者於售票櫃檯辦理船票銷售時代為收取，費用另計，不併入船票票價。免收對象包含設籍於綠島或蘭嶼2鄉鄉民、持有身心障礙證明者，以及未滿3歲之嬰幼兒。符合免收資格者，請於購票時主動出示相關證明文件，以利櫃檯人員核對。 (中央社)
 
@@ -206,11 +254,11 @@ MyData系統這幾日發生資安事件， 45萬8986戶个戶籍資料可能分�
 
 *2026-12-31 12:56｜簡琬真*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-31-1.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-31-1.webp?w=1200&ssl=1&quality=75"></div>
 
 【生活中心／綜合報導】明年春節7天連假，最後2天單日收假運量恐上看36萬人次。台灣高鐵日前宣布，初四與初五的中午12時至晚間20時，祭出自由座總量管制措施，期間各車站將停售一般自由座車票，有需求的旅客需先購買指定車次自由座車票，並依票面車次及車廂搭乘，於1月12日凌晨0時起，比照對號座方式購票。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-da4db6d9716cd966df6e2eedc530998cm.webp&q=75"></div><p align="center"><em>2027元旦連假及春節期間，台灣高鐵實施自由座限定車廂。圖為台北站管制自由座隊伍。中央社</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-03-da4db6d9716cd966df6e2eedc530998cm.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027元旦連假及春節期間，台灣高鐵實施自由座限定車廂。圖為台北站管制自由座隊伍。中央社</em></p>
 
 台灣高鐵預告，因應明年春節假期只有7天（去年9天），收假日隔天又逢中小學開學日，預估假期特性將使旅客過度集中在收假日（初四及初五）超尖峰時段搭乘。
 
@@ -218,7 +266,7 @@ MyData系統這幾日發生資安事件， 45萬8986戶个戶籍資料可能分�
 
 為此，台灣高鐵啟動「收假日五大疏運指引」，包括採彈性班表增加運能、全面擴大自由座、擴大離峰紅眼優惠最低77折、實施「超尖峰指定車次自由座」並開放預售、每小時2班台中站始發北上列車。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-31-file-1798688910.webp&q=75"></div><p align="center"><em>高鐵提供春節運輸方案，措施一次看。台灣高鐵提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-31-file-1798688910.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>高鐵提供春節運輸方案，措施一次看。台灣高鐵提供</em></p>
 
 ●春節疏運2/2-2/11 加開439班次列車
 
@@ -234,7 +282,7 @@ MyData系統這幾日發生資安事件， 45萬8986戶个戶籍資料可能分�
 
 台灣高鐵提及，搭乘紅眼優惠班次旅客若碰上自由座旅客過多時，將開放除商務車廂外的全車走道、玄關供一般自由座旅客站立，敬請見諒。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-31-277.webp&q=75"></div><p align="center"><em>高鐵於春節收假最後2日（初四、初五）提供離峰時刻紅眼對號做優惠最低77折。台灣高鐵提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-31-277.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>高鐵於春節收假最後2日（初四、初五）提供離峰時刻紅眼對號做優惠最低77折。台灣高鐵提供</em></p>
 
 ●初四、初五實施「超尖峰指定車次自由座」 1/12起預購
 
@@ -248,33 +296,13 @@ MyData系統這幾日發生資安事件， 45萬8986戶个戶籍資料可能分�
 
 此外，配合實施「超尖峰指定車次自由座」，當日一般自由座車票將分時段開放購票，售票時間為中午12時以前及晚間19時30分以後。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-31-112.webp&q=75"></div><p align="center"><em>高鐵將於春節初四、初五執行「超尖峰指定車次自由座」措施，旅客須比照對號座提前購票，於1月12日開放售票。台灣高鐵提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-31-112.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>高鐵將於春節初四、初五執行「超尖峰指定車次自由座」措施，旅客須比照對號座提前購票，於1月12日開放售票。台灣高鐵提供</em></p>
 
 ●初四、初五收假日 台中站每小時提供2班9節自由座列車
 
 台灣高鐵指出，「超尖峰指定車次自由座」措施實施時間，為加強服務台中以北旅客需求，特別每小時提供2班9節台中-南港「指定車次自由座」半程車，提供台中以北旅客更充裕的運能，歡迎多加利用。
 
 標籤：優惠、台灣高鐵、對號座、措施、搭乘、春節、時段、管制、紅眼、自由座
-
-
----
-### 台東冬季限定金黃油菜花田登場　即日起至1月10日把握賞花好時機
-
-*2026-12-31 12:18｜李宥妍*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-31-file-1798687369.webp&q=75"></div>
-
-【生活中心／綜合報導】冬季限定金黃花海登場！隨著氣候轉涼，冬季綠肥作物油菜陸續進入開花期，金黃色花朵點綴田野，為冬日的縱谷農村增添一抹暖意。台東縣政府邀請民眾把握即日起至明（2027）年1月10日的賞花好時機，相揪來臺東迎曙光、賞花海，感受冬日限定的田園風光。
-
-二期稻作收割後，台東的田野間又迎接另一番金黃美景。一朵朵小巧的油菜花，鮮黃色花瓣在翠綠枝葉的襯托下格外耀眼，放眼望去，成片花田隨風搖曳宛如金黃波浪，與遠方山巒相互映襯，展現花東縱谷獨有的冬日風情。
-
-台東縣政府表示，適逢歲末年初，推薦前來台東跨年、迎接新年第一道曙光的民眾，不妨多留一點時間，從東海岸走進花東縱谷，安排一趟冬季賞花小旅行。台東縣內農友配合明年一期稻作整田時程，預計於1月10日前將陸續翻耕還田，各地花況亦會因氣候及農事作業時程而有所不同，呼籲喜愛賞花及攝影的民眾把握機會。
-
-農業處說明，油菜花除具有觀賞價值，更是重要的冬季綠肥作物。農友利用兩期稻作間的農閒期間種植油菜，透過翻耕還田增加土壤有機質、改善地力，為下一期稻作生長做好準備，兼具農業生產與環境保育效益，眼前這片美麗的金黃花海，也蘊藏著農友對土地的用心與呵護。
-
-縣府也提醒民眾，賞花及拍照時請愛護農田，不任意進入或踩踏花田，並留意農機具通行，避免影響農友田間作業，共同維護臺東美麗的田園景觀。
-
-標籤：二期稻作、台東、台東縣政府、油菜花、稻田、美景、臺東、花東縱谷、花況、花海
 
 
 ---
@@ -486,6 +514,26 @@ Te Hiku Media的經驗說明，社區媒體可以成為語料的守護者，條�
 
 
 ---
+### 台東冬季限定金黃油菜花田登場　即日起至1月10日把握賞花好時機
+
+*2026-12-31 12:18｜李宥妍*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-31-file-1798687369.webp&q=75"></div>
+
+【生活中心／綜合報導】冬季限定金黃花海登場！隨著氣候轉涼，冬季綠肥作物油菜陸續進入開花期，金黃色花朵點綴田野，為冬日的縱谷農村增添一抹暖意。台東縣政府邀請民眾把握即日起至明（2027）年1月10日的賞花好時機，相揪來臺東迎曙光、賞花海，感受冬日限定的田園風光。
+
+二期稻作收割後，台東的田野間又迎接另一番金黃美景。一朵朵小巧的油菜花，鮮黃色花瓣在翠綠枝葉的襯托下格外耀眼，放眼望去，成片花田隨風搖曳宛如金黃波浪，與遠方山巒相互映襯，展現花東縱谷獨有的冬日風情。
+
+台東縣政府表示，適逢歲末年初，推薦前來台東跨年、迎接新年第一道曙光的民眾，不妨多留一點時間，從東海岸走進花東縱谷，安排一趟冬季賞花小旅行。台東縣內農友配合明年一期稻作整田時程，預計於1月10日前將陸續翻耕還田，各地花況亦會因氣候及農事作業時程而有所不同，呼籲喜愛賞花及攝影的民眾把握機會。
+
+農業處說明，油菜花除具有觀賞價值，更是重要的冬季綠肥作物。農友利用兩期稻作間的農閒期間種植油菜，透過翻耕還田增加土壤有機質、改善地力，為下一期稻作生長做好準備，兼具農業生產與環境保育效益，眼前這片美麗的金黃花海，也蘊藏著農友對土地的用心與呵護。
+
+縣府也提醒民眾，賞花及拍照時請愛護農田，不任意進入或踩踏花田，並留意農機具通行，避免影響農友田間作業，共同維護臺東美麗的田園景觀。
+
+標籤：二期稻作、台東、台東縣政府、油菜花、稻田、美景、臺東、花東縱谷、花況、花海
+
+
+---
 ### 【詐騙】統一發票逾期還能補領？還要求加財政部LINE帳號？假冒財政部騙個資！無此機制
 
 *2026-12-31 04:00｜MyGoPen事實查證網站*
@@ -592,11 +640,11 @@ Te Hiku Media的經驗說明，社區媒體可以成為語料的守護者，條�
 
 （2）目前流行的新冠變異株為 PJ.2.1， 世衛組織評估該變異株對全球公共衛生造成的額外風險為「低」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgpH7pWMQH-BxrL7Jc7FEIvnPdOdaWyKgPKGPiT4As8F51USDd-jXTJc12HFlZQH2D0dgWA49KPlrgeAUepoW76f3abbDsmBQA9pUrBnLoN2dkMdV0jlVrT7hoe9E1Z6mgF_E7RHhbSuuAyvxRVMk_YtUb6hED8WsUT4Co4QJr43fBCbZZnUak0J7Tj_jc%2Fs1600%2Fsocial-cover-1798539997049.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpH7pWMQH-BxrL7Jc7FEIvnPdOdaWyKgPKGPiT4As8F51USDd-jXTJc12HFlZQH2D0dgWA49KPlrgeAUepoW76f3abbDsmBQA9pUrBnLoN2dkMdV0jlVrT7hoe9E1Z6mgF_E7RHhbSuuAyvxRVMk_YtUb6hED8WsUT4Co4QJr43fBCbZZnUak0J7Tj_jc/s1600/social-cover-1798539997049.png?w=1200&ssl=1&quality=75"></div>
 
 ⚠️⚠️⚠️【緊急通知】⚠️⚠️⚠️ 就在剛剛世衛組織警告新型冠狀病毒正在往歐洲擴散……大家密切做好準備，保持個人衛生！留意最新新型冠狀病毒變化！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgDKAcBLH4Pru3ignaFlBGemxk80-uhUgbGQ7iCWjEG3IVXwsFrirBKpIZ8o2BefHHrpsyT3-OXJJzHlA2lYZp5EHYCfpFVTfGUNpRIw_gJetyzQynEnI8ybQPUWhQYcA7ofonHhnadcEtYjmZimfigHER49T70dsAS6KQso0fLKkNQNv2BLJs3kd1GitQ%2Fs1101%2Fimage2.jpg&q=75"></div><p align="center"><em>社群流傳的緊急通知截圖，引用非世衛官方帳號 World Affairs 的貼文</em></p>
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDKAcBLH4Pru3ignaFlBGemxk80-uhUgbGQ7iCWjEG3IVXwsFrirBKpIZ8o2BefHHrpsyT3-OXJJzHlA2lYZp5EHYCfpFVTfGUNpRIw_gJetyzQynEnI8ybQPUWhQYcA7ofonHhnadcEtYjmZimfigHER49T70dsAS6KQso0fLKkNQNv2BLJs3kd1GitQ/s1101/image2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>社群流傳的緊急通知截圖，引用非世衛官方帳號 World Affairs 的貼文</em></p>
 
 MyGoPen 檢視網傳訊息所附圖片，得知該訊息是由 X 平台用戶「World Affairs」所發布，以此進行搜索，可以找到同名帳號「 @World_Affairs11 」於 2026 年 12 月 23 日發布的貼文，經檢視後，確認即為網傳訊息原始出處。
 
@@ -608,7 +656,7 @@ MyGoPen 檢視網傳訊息所附圖片，得知該訊息是由 X 平台用戶「
 
 根據世衛組織統計，截至 11 月 22 日為止，目前流行的新冠病毒株為 PJ.2.1，MyGoPen 於 12 月 21 日的 查核報告 ， 衛福部疾病管制署 與 世衛組織 皆表示， PJ.2.1 變異株對全球公共衛生造成的額外風險為「低」，目前並沒有證據顯示 PJ.2.1 與疾病嚴重度增加有關 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhjU493fkhXdfoxgf4bhH7HQSzSOj-g8Bz2MnYgHe0FFY3x2mDLxWFdoUl7fu4Y8cCVMwHwJXgk5ZGUyhLEri7ZTVbS31kHPQueNfcvMQ70YB987LfrQ4D1QHXOUokAMcgAFy23ZPWc_UQLD3aTUXIB1Hn5NXF9pDnA0TLHVRVcQqYMWyve3rAAcnO428o%2Fs1703%2Fimage1.jpg&q=75"></div><p align="center"><em>世衛組織變異株監測圖表：2026 年 10 月 25 日至 11 月 22 日</em></p>
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhjU493fkhXdfoxgf4bhH7HQSzSOj-g8Bz2MnYgHe0FFY3x2mDLxWFdoUl7fu4Y8cCVMwHwJXgk5ZGUyhLEri7ZTVbS31kHPQueNfcvMQ70YB987LfrQ4D1QHXOUokAMcgAFy23ZPWc_UQLD3aTUXIB1Hn5NXF9pDnA0TLHVRVcQqYMWyve3rAAcnO428o/s1703/image1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>世衛組織變異株監測圖表：2026 年 10 月 25 日至 11 月 22 日</em></p>
 
 總結來說，傳言並非出自世衛組織官方帳號，世衛組織近期並沒有宣布全球進入新冠疫情緊急狀態，目前流行的 PJ.2.1 變異株，並未對公衛造成重大威脅，網傳訊息過於誇大，與實際情況不符。
 
@@ -639,52 +687,6 @@ X – World Health Organization (WHO) 衛福部疾病管制署 – 網傳「感�
 勞動部勞工保險局也表示，為了讓請領給付與補助更省時便利，不論是勞工申請育兒留職停薪津貼，或雇主申請延長孕產假別薪資補助，都可同樣透過線上快速申辦請領。
 
 標籤：休養、勞工、女性受僱者、婚假、子女、工作、工資、年齡、法定婚假、產假
-
-
----
-### 【資安】親友在LINE傳「2027年最新稅務審查通告」壓縮檔給你？當心惡意程式！別下載或用電腦開啟
-
-*2026-12-29 04:00｜MyGoPen事實查證網站*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1798457660564.webp&q=75"></div>
-
-編按：《客新聞》與《MyGoPen》合作反詐騙，將提供「事實查核」、「詐騙破解」等相關新聞訊息，本篇文章由《MyGoPen》提供，若疑似遭到詐騙，仍有疑問可撥打「165」反詐騙專線。
-
-（1）LINE 收到「2027年最新稅務審查通告查閱，請電腦查閱.zip」？別下載，也不要換到電腦開啟。
-
-（2）經 VirusTotal 檢測，47 家廠商中有 12 家判定為惡意（含木馬程式與網路釣魚）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEja-VVtUsISh5E0j5D47Dn0-C8qyWGs-Jk0qtMi7Qwlq-ruocgWDffKgbs2jAE_U1DkKPKNOWJK2rfyZnHmEGMTRZJsrP9DUJ6vM63iPUTG54HUhjbFuiMJIVPbxbbrgAIk_oxVSuVAiuZ8FyIVwXLSB88AYxJYxAY0lGcCAz3uSjGgRXXgKNq_HEJAAkE%2Fs1600%2Fsocial-cover-1798457660564.png&q=75"></div>
-
-在 LINE 訊息中收到親友傳來類似名稱的檔案：
-
-2027年最新稅務審查通告查閱，請電腦查閱.zip
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEg4YXuZMk5ZPr3LfJ1u6FbEamQVjmDrICDrWhosT_j-B3uWWoBQgwSj3XfrNvWP5c1-eeJgeVUgO2FRBSISnvhd3HnRB4l1GeYve28_MvFD1gUedDRnB_VW3JIQGqxAF9kBd7BAYhl2LTSQiIW4OirH_CNlmRwS5JER5RI-AgUZPd1aTxhs9-VWAcDhd8k%2Fs1600%2F1580505-stamped.png&q=75"></div>
-
-案例截圖中的 LINE 訊息是一個 ZIP 壓縮檔，檔名以「最新稅務審查通告」包裝，還特別寫著「請電腦查閱」。提醒民眾， 即使附件是熟人或同事傳來的，也不要照做；先用電話等原本熟悉的管道，另行確認對方是否真的有傳檔 。
-
-（1）其中一則 Threads 貼文 提到類似附件（檔案大小為 870 kB）。發文者表示，自己的 LINE 帳號在不知情的情況下傳出檔案，提醒好友不要開啟，已點開的人應掃毒。這是發文者的說法，尚無法確認檔案如何傳出。 （2）另外有一則 Facebook 貼文 則表示，從兩位不同聯絡人收到以「2027年最新稅務審查通告查閱」為名的附件，大小都是 646 kB，也與案例截圖顯示的大小相同。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjwdVKUhgdpJzyAdEw0vd5qk-_XDroxulLJ-CHcrmgxEie5ybNH7s6tyVD2TjP2btr1e3bRJcopjYBihXN7SVbl-rm_89s-T1ktee1qUvQ2DpRsgLdVu1hMl0S-5dyDff7E-Ut_kQjFrvhsFSsX2Q655_6dAbjQDbbVGBnbgowvfb5zMZ4aheAjLiZZGTI%2Fs1600%2Fmerged-images-stamped%2B%281%29.png&q=75"></div>
-
-VirusTotal 是一個線上資安檢測平台，可以簡單用來檢查檔案或網址是否被防毒軟體或其他安全工具標記為可疑。
-
-依這份樣本的 VirusTotal 檢測截圖，可以發現在 47 家資安廠商中有 12 家將檔案標記為惡意，其中畫面列出的威脅分類包含木馬程式（trojan）與網路釣魚（phishing）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjbqU-kOxz43MMBMIJazIvT5WpuqP3oVOEQzCZvdg659XvXS-mf8D-Sgb_HYdGkydsUn8KU_IZzjafH5z4-xBxEZko_t3dPGI5N_yixp1PxexkmRxOkM_Nf0OuSOplYE8zWyVheemQdMz6VdNDjIq09z3E1mOWNcwUYxQ8WAxV9jsdWN5f0NYi819de5HQ%2Fs1600%2F%E6%88%AA%E5%9C%96%2B2026-12-28%2B%E4%B8%8B%E5%8D%883.49.21.png&q=75"></div>
-
-（1） 只收到訊息： 不要下載、解壓縮或轉傳原檔 。只看到訊息不代表裝置已中毒；要提醒親友，可以分享警示文章，不要轉傳附件。
-
-（2） 已下載但未開啟： 不要為了確認內容而先打開 。個人裝置可用已更新的安全軟體掃描與隔離檔案；若是公司設備，先通知資訊人員並依內部流程處理。
-
-（3） 已執行檔案或輸入資料： 若執行了附件內的檔案，立即中斷該裝置的 Wi-Fi 或有線網路，找資訊人員或可信任的技術支援協助 。若曾在可疑頁面輸入密碼，請用另一台可信裝置到服務的官方網站更改密碼；若提供了金融資料或有不明交易，立即聯絡銀行，並撥 165 諮詢。
-
-財政部北區國稅局提醒 ，稅務調查等重要事項會以正式公文寄送。若有疑問，請自行到國稅局官網查詢，或撥免費服務電話 0800-000-321 確認，不要用可疑訊息提供的方式查證。
-
-財政部北區國稅局－ 假冒稅務通知防詐提醒
-
-【查證】網傳「13家銀行盜轉案一次看懂」影片？多為誤載不明App！非銀行系統遭駭 【查證】LINE沒綁電話會被刪、網頁版明年停用？整理3大官方公告與帳號檢查重點
 
 
 ---
@@ -1116,11 +1118,35 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 
 ---
+### 桃竹苗4千公頃金黃花海　油菜、向日葵接力迎新春
+
+*2026-12-23 14:14｜廖文琪*
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-4-1.webp?w=1200&ssl=1&quality=75"></div>
+
+【生活中心／綜合報導】 桃竹苗 地區二期稻作後的農田，即將在12月底至1月迎來盛開的金黃 花海 ，農糧署北區分署免費提供油菜、向日葵等 綠肥 種子，在 新屋 、 楊梅 、 新豐 、 湖口 、 苑裡 、 通霄 、 後龍 等約4000公頃休耕田栽種，除增加土壤有機質、蜜蜂冬季優質蜜源，也美化農村帶動觀光，創造多贏效益。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-2026-35ai-1.webp&q=75"></div><p align="center"><em>桃園草莓季開跑！35家草莓農場地圖AI即時看果況</em></p>
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-2026-1-0.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>記錄人物故事與產業變遷 新竹縣《細說峨眉》等3本新書亮相</em></p>
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-file-1797996938.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>農業部農糧署鼓勵農民善用冬季農田休耕期間栽培綠肥作物，目前北部桃竹苗地區種植的向日葵陸續形成金黃色花海，成為冬季農田美景。農糧署提供</em></p>
+
+農業部農糧署為鼓勵農民善用冬季農田休耕期間栽培綠肥作物，每年免費提供種子，目前北部桃竹苗地區種植的向日葵、油菜等綠肥陸續形成金黃色花海，成為冬季農田美景；農民可至鄉（鎮、市）農會免費領取，種類包括油菜、埃及三葉草、苕子、向日葵及蕎麥等。
+
+北區分署長林傳琦表示，今年11月底至12月初，已推廣農民撒播綠肥種子，預估推廣面積達4000公頃，包括桃園市新屋、楊梅，新竹縣新豐、湖口，以及苗栗縣苑裡、通霄、後龍等地區，均有較大面積種植，花期自12月底至明年1月，油菜及向日葵將陸續盛開，形成大片金黃色花海，串聯桃竹苗農村景觀，展現冬季農田繽紛新風貌。
+
+農糧署表示，冬季栽培綠肥具有多重效益，可增加土壤有機質含量，並藉由生物固氮作用補充土壤養分，減少下期作化學肥料使用量，維護農田永續生產力；油菜等綠肥作物也可提供蜜蜂冬季蜜源，營造優質蜜源植物環境，提升養蜂產業價值，大面積黃色花海，可美化農村環境，提升田園景觀特色，有助於地方休閒觀光產業發展。
+
+標籤：休耕、免費、北區分署、向日葵、固氮作用、埃及三葉草、有機質、永續農業、油菜、綠肥
+
+
+---
 ### 何欣純延攬謝子涵掌台中客委會　「別讓阿公阿婆的話慢慢消失」
 
 *2026-12-28 20:13｜更新：2026-12-28 21:10｜簡琬真*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-28-1798463378541.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-28-1798463378541.webp?w=1200&ssl=1&quality=75"></div>
 
 【簡琬真／綜合報導】台中市長何欣純選在今（28）天「全國客家日」公布新一波小內閣名單，由行政院前副發言人、出身東勢客庄的謝子涵出任台中市客委會主委。謝子涵表示，她會和市府團隊一起，落實打造國家級客家人文大道與山城品牌的願景，讓客家成為台中的日常，讓世界看見台中的客家。此外，何欣純也同步發文，響應還我母語運動38周年，呼籲別讓阿公阿婆的話在下一代慢慢消失。
 
@@ -1132,7 +1158,7 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 謝子涵長期擔任中央客委會諮詢委員，也曾任行政院副發言人、台灣客家聯盟協會理事及客庄創生業師，自2016年起參與推動台灣地方創生政策。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-28-file-1798458421.webp&q=75"></div><p align="center"><em>出身東勢客庄的謝子涵出任台中市客委會主委。台中市政府提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-28-file-1798458421.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>出身東勢客庄的謝子涵出任台中市客委會主委。台中市政府提供</em></p>
 
 在全國客家日接任主委一職，謝子涵提及，在向「還我母語運動」的前輩們致敬的同時，也謝謝台中市客委會歷任主委、台中在地的客家前輩、社團夥伴、第一線的客語老師與志工，以及市府和各區公所的同仁長年的堅持與付出。她並強調，回到家鄉服務，是自己的榮幸。
 
@@ -1144,37 +1170,13 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 何欣純提到，未來謝子涵將結合中央行政與國際交流經驗，深耕客庄、陪伴地方，推動客語傳承、產業創新、文化觀光與青年接班，串聯全市客家社群，打造新台中客家品牌，讓世界看見台中客家的多元魅力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-28-28fb-1.webp&q=75"></div><p align="center"><em>台中市長何欣純今（28）天特別發文談還我母語運動、響應全國客家日，喊話別讓阿公阿婆的話，在下一代慢慢消失。翻攝何欣純FB</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-28-28fb-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>台中市長何欣純今（28）天特別發文談還我母語運動、響應全國客家日，喊話別讓阿公阿婆的話，在下一代慢慢消失。翻攝何欣純FB</em></p>
 
 此外，適逢1228全國客家日，何欣純也在臉書貼出參與台中新丁粄節的照片，寫道感謝每一位把客家話留在日常裡的人；她表示自己有四分之一的客家血統，從小由客家外婆照顧長大，對客家一直有很深的感情。
 
 何欣純寫道，38年前的今天，客家前輩走上街頭喊出「還我母語」，希望孩子能大聲說自己的母語，別讓阿公阿婆的話，在下一代慢慢消失，「如果家裡有長輩會說客家話，今天就陪他們聊聊天，學一句也很好。」她並向歷任主委、在地客家前輩、客語老師、志工及市府同仁致謝，因為有他們長年的陪伴，客家文化才能在台中好好傳下來。
 
 標籤：主委、何欣純、全國客家日、台中、台中市政府、大埔、女力、客委會、客家、客庄
-
-
----
-### 桃竹苗4千公頃金黃花海　油菜、向日葵接力迎新春
-
-*2026-12-23 14:14｜廖文琪*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-4-1.webp&q=75"></div>
-
-【生活中心／綜合報導】 桃竹苗 地區二期稻作後的農田，即將在12月底至1月迎來盛開的金黃 花海 ，農糧署北區分署免費提供油菜、向日葵等 綠肥 種子，在 新屋 、 楊梅 、 新豐 、 湖口 、 苑裡 、 通霄 、 後龍 等約4000公頃休耕田栽種，除增加土壤有機質、蜜蜂冬季優質蜜源，也美化農村帶動觀光，創造多贏效益。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-2026-35ai-1.webp&q=75"></div><p align="center"><em>桃園草莓季開跑！35家草莓農場地圖AI即時看果況</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-2026-1-0.webp&q=75"></div><p align="center"><em>記錄人物故事與產業變遷 新竹縣《細說峨眉》等3本新書亮相</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-file-1797996938.webp&q=75"></div><p align="center"><em>農業部農糧署鼓勵農民善用冬季農田休耕期間栽培綠肥作物，目前北部桃竹苗地區種植的向日葵陸續形成金黃色花海，成為冬季農田美景。農糧署提供</em></p>
-
-農業部農糧署為鼓勵農民善用冬季農田休耕期間栽培綠肥作物，每年免費提供種子，目前北部桃竹苗地區種植的向日葵、油菜等綠肥陸續形成金黃色花海，成為冬季農田美景；農民可至鄉（鎮、市）農會免費領取，種類包括油菜、埃及三葉草、苕子、向日葵及蕎麥等。
-
-北區分署長林傳琦表示，今年11月底至12月初，已推廣農民撒播綠肥種子，預估推廣面積達4000公頃，包括桃園市新屋、楊梅，新竹縣新豐、湖口，以及苗栗縣苑裡、通霄、後龍等地區，均有較大面積種植，花期自12月底至明年1月，油菜及向日葵將陸續盛開，形成大片金黃色花海，串聯桃竹苗農村景觀，展現冬季農田繽紛新風貌。
-
-農糧署表示，冬季栽培綠肥具有多重效益，可增加土壤有機質含量，並藉由生物固氮作用補充土壤養分，減少下期作化學肥料使用量，維護農田永續生產力；油菜等綠肥作物也可提供蜜蜂冬季蜜源，營造優質蜜源植物環境，提升養蜂產業價值，大面積黃色花海，可美化農村環境，提升田園景觀特色，有助於地方休閒觀光產業發展。
-
-標籤：休耕、免費、北區分署、向日葵、固氮作用、埃及三葉草、有機質、永續農業、油菜、綠肥
 
 
 ---
@@ -1304,11 +1306,57 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 
 ---
+### 【資安】親友在LINE傳「2027年最新稅務審查通告」壓縮檔給你？當心惡意程式！別下載或用電腦開啟
+
+*2026-12-29 04:00｜MyGoPen事實查證網站*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1798457660564.webp&q=75"></div>
+
+編按：《客新聞》與《MyGoPen》合作反詐騙，將提供「事實查核」、「詐騙破解」等相關新聞訊息，本篇文章由《MyGoPen》提供，若疑似遭到詐騙，仍有疑問可撥打「165」反詐騙專線。
+
+（1）LINE 收到「2027年最新稅務審查通告查閱，請電腦查閱.zip」？別下載，也不要換到電腦開啟。
+
+（2）經 VirusTotal 檢測，47 家廠商中有 12 家判定為惡意（含木馬程式與網路釣魚）。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEja-VVtUsISh5E0j5D47Dn0-C8qyWGs-Jk0qtMi7Qwlq-ruocgWDffKgbs2jAE_U1DkKPKNOWJK2rfyZnHmEGMTRZJsrP9DUJ6vM63iPUTG54HUhjbFuiMJIVPbxbbrgAIk_oxVSuVAiuZ8FyIVwXLSB88AYxJYxAY0lGcCAz3uSjGgRXXgKNq_HEJAAkE%2Fs1600%2Fsocial-cover-1798457660564.png&q=75"></div>
+
+在 LINE 訊息中收到親友傳來類似名稱的檔案：
+
+2027年最新稅務審查通告查閱，請電腦查閱.zip
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEg4YXuZMk5ZPr3LfJ1u6FbEamQVjmDrICDrWhosT_j-B3uWWoBQgwSj3XfrNvWP5c1-eeJgeVUgO2FRBSISnvhd3HnRB4l1GeYve28_MvFD1gUedDRnB_VW3JIQGqxAF9kBd7BAYhl2LTSQiIW4OirH_CNlmRwS5JER5RI-AgUZPd1aTxhs9-VWAcDhd8k%2Fs1600%2F1580505-stamped.png&q=75"></div>
+
+案例截圖中的 LINE 訊息是一個 ZIP 壓縮檔，檔名以「最新稅務審查通告」包裝，還特別寫著「請電腦查閱」。提醒民眾， 即使附件是熟人或同事傳來的，也不要照做；先用電話等原本熟悉的管道，另行確認對方是否真的有傳檔 。
+
+（1）其中一則 Threads 貼文 提到類似附件（檔案大小為 870 kB）。發文者表示，自己的 LINE 帳號在不知情的情況下傳出檔案，提醒好友不要開啟，已點開的人應掃毒。這是發文者的說法，尚無法確認檔案如何傳出。 （2）另外有一則 Facebook 貼文 則表示，從兩位不同聯絡人收到以「2027年最新稅務審查通告查閱」為名的附件，大小都是 646 kB，也與案例截圖顯示的大小相同。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjwdVKUhgdpJzyAdEw0vd5qk-_XDroxulLJ-CHcrmgxEie5ybNH7s6tyVD2TjP2btr1e3bRJcopjYBihXN7SVbl-rm_89s-T1ktee1qUvQ2DpRsgLdVu1hMl0S-5dyDff7E-Ut_kQjFrvhsFSsX2Q655_6dAbjQDbbVGBnbgowvfb5zMZ4aheAjLiZZGTI%2Fs1600%2Fmerged-images-stamped%2B%281%29.png&q=75"></div>
+
+VirusTotal 是一個線上資安檢測平台，可以簡單用來檢查檔案或網址是否被防毒軟體或其他安全工具標記為可疑。
+
+依這份樣本的 VirusTotal 檢測截圖，可以發現在 47 家資安廠商中有 12 家將檔案標記為惡意，其中畫面列出的威脅分類包含木馬程式（trojan）與網路釣魚（phishing）。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjbqU-kOxz43MMBMIJazIvT5WpuqP3oVOEQzCZvdg659XvXS-mf8D-Sgb_HYdGkydsUn8KU_IZzjafH5z4-xBxEZko_t3dPGI5N_yixp1PxexkmRxOkM_Nf0OuSOplYE8zWyVheemQdMz6VdNDjIq09z3E1mOWNcwUYxQ8WAxV9jsdWN5f0NYi819de5HQ%2Fs1600%2F%E6%88%AA%E5%9C%96%2B2026-12-28%2B%E4%B8%8B%E5%8D%883.49.21.png&q=75"></div>
+
+（1） 只收到訊息： 不要下載、解壓縮或轉傳原檔 。只看到訊息不代表裝置已中毒；要提醒親友，可以分享警示文章，不要轉傳附件。
+
+（2） 已下載但未開啟： 不要為了確認內容而先打開 。個人裝置可用已更新的安全軟體掃描與隔離檔案；若是公司設備，先通知資訊人員並依內部流程處理。
+
+（3） 已執行檔案或輸入資料： 若執行了附件內的檔案，立即中斷該裝置的 Wi-Fi 或有線網路，找資訊人員或可信任的技術支援協助 。若曾在可疑頁面輸入密碼，請用另一台可信裝置到服務的官方網站更改密碼；若提供了金融資料或有不明交易，立即聯絡銀行，並撥 165 諮詢。
+
+財政部北區國稅局提醒 ，稅務調查等重要事項會以正式公文寄送。若有疑問，請自行到國稅局官網查詢，或撥免費服務電話 0800-000-321 確認，不要用可疑訊息提供的方式查證。
+
+財政部北區國稅局－ 假冒稅務通知防詐提醒
+
+【查證】網傳「13家銀行盜轉案一次看懂」影片？多為誤載不明App！非銀行系統遭駭 【查證】LINE沒綁電話會被刪、網頁版明年停用？整理3大官方公告與帳號檢查重點
+
+
+---
 ### 客家幣加碼20萬份！哈客網路學院線上學客語最高領1000元
 
 *2026-12-23 16:06｜簡琬真*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-20-1.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-20-1.webp?w=1200&ssl=1&quality=75"></div>
 
 【簡琬真／新北報導】全民都有機會拿到客家幣了！ 客家委員會 今（23）天宣布擴大 客家幣 2.0發放對象至一般民眾，只要到官方「 哈客網路學院 」語言學習專區取得認證時數，累計滿20小時可獲500元、滿30小時可獲1000元客家幣，自明年1月1日起至6月30日止分兩階段實施，限量20萬份，領完為止。
 
@@ -1316,7 +1364,7 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-28-1-8.webp&q=75"></div><p align="center"><em>17萬份客家幣領取資格一次看 最高5000元、12月中陸續發放</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-dad01899-2.webp&q=75"></div><p align="center"><em>客委會主委古秀妃23日舉行客家幣2.0擴大發放對象記者會，談及將發放對象擴及至一般民眾，條件則是到官方「哈客網路學院」學客語累積學習時數。簡琬真攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-dad01899-2.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客委會主委古秀妃23日舉行客家幣2.0擴大發放對象記者會，談及將發放對象擴及至一般民眾，條件則是到官方「哈客網路學院」學客語累積學習時數。簡琬真攝</em></p>
 
 古秀妃今天在客家幣2.0擴大發放對象記者會上表示，哈客網路學院網站設有許多語言專區，大家可以透過做測驗問卷、複習等時數累績，滿20小時有500元客家幣、30小時1000元客家幣，以身分證字號判別學習對象。
 
@@ -1326,19 +1374,19 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 古秀妃提醒，大家會以臉書（Facebook）、Google、LINE帳號等管道申請哈客網會員學習，務必選一個時數最高的帳號，不能把3個帳號加起來計算時數；另外，若是有2.0已領過客家幣的人，也可以上哈客網繼續學客語，領用身分資格互不排擠、可疊加拿幣。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-20.webp&q=75"></div><p align="center"><em>客委會客家幣2.0擴大新制一次看懂。客委會提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-20.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客委會客家幣2.0擴大新制一次看懂。客委會提供</em></p>
 
 客家幣2.0以「建構講客生活圈、尋轉使用客語習慣」為核心，原規劃發放對象有3類型，包括通過客語認證、客語家庭成員、國小／國中／高中修讀客語課程及參與客家藝文競賽之師生。
 
 古秀妃說，客家幣2.0推出以後，收到很多鄉親建議，認為也應開放全民，因此再加碼提供全民可領取的管道，由擁有18萬會員、不分年齡學習客語的網路平台「哈客網路學院」作為擴大對象領取客家幣的管道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-dad01898.webp&q=75"></div><p align="center"><em>古秀妃表示，哈客網路學院網站設有許多語言專區，大家可以透過做測驗問卷、複習等時數累績。簡琬真攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-dad01898.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>古秀妃表示，哈客網路學院網站設有許多語言專區，大家可以透過做測驗問卷、複習等時數累績。簡琬真攝</em></p>
 
 古秀妃說，本次新增客家幣政策預算是2億元，不包含原先的3類對象，假使學客語的每個人都是以最高千元來計算，總共只有20萬份，鼓勵大家越早學越好，接續再去考客語認證，若通過又能拿到客家幣的獎勵。
 
 此外，客家幣2.0第一階段原3類對象自12月中起陸續發放，古秀妃說明，目前還沒收到的人不用擔心，因為資安問題，最晚會在1月15日前一定會讓大家收到。客委會會以E-mail傳送客家幣，民眾要當心客家幣的詐騙訊息，務必認明客委會唯一的官方專屬電子信箱「 [email protected] 」，並記得查看收件匣及垃圾郵件匣，不是官方的內容就不要點開。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-dad01928-2.webp&q=75"></div><p align="center"><em>古秀妃提醒，民眾當心客家幣的詐騙訊息，要認明官方唯一的電子郵件。簡琬真攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-dad01928-2.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>古秀妃提醒，民眾當心客家幣的詐騙訊息，要認明官方唯一的電子郵件。簡琬真攝</em></p>
 
 客委會指出，擴大全民參與客家幣方案，經統計認證時數及審核資格後，由客家幣服務小組以電子郵件寄送專屬加密QR Code給民眾，有意參與 哈客網路學院 認證時數獎勵活動的民眾，請至「會員資料」頁面，確認姓名、身分證字號及電子郵件信箱等個人資料均已填寫完整且正確，並勾選同意授權使用個人資料等事項，以利後續客家幣發放作業。
 
@@ -1352,7 +1400,7 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 *2026-12-28 14:50｜洪藝晅*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-28-fbc73b13-1391-426e-8f70-4c6d6454596e.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-28-fbc73b13-1391-426e-8f70-4c6d6454596e.webp?w=1200&ssl=1&quality=75"></div>
 
 【生活中心／綜合報導】全台冷颼颼，許多民眾只想躲在溫暖被窩裡，不過對大貓熊而言，則是最適合到戶外活動的時節。北市動物園的保育員表示，會讓大貓熊們輪流到戶外活動場，讓牠們在草叢、山坡、木棧板探索和休息，其中，年輕又可愛的大貓熊「圓仔」妹妹——「圓寶」最喜歡爬上枝頭活動、摘茄苳樹的果子當點心，而住在動物園周邊的野生台灣獼猴群也嗅到美味，會趁著清晨穿梭於園區採集茄苳果實。
 
@@ -1396,21 +1444,21 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 劉虹均表示，在父母成長的年代有「禁方言掛狗牌」，所以他們會出來抗爭語言平權，「雖然在我們這代已經不須為這件事上街，但至少客委會將全國客家日從天穿日改成12月28日是蠻好的，有紀念意義和背景脈絡在。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-file-1797824551.webp&q=75"></div><p align="center"><em>劉虹均（左）服務於客家電視台，大多以客語與受訪者對談。劉虹均提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-file-1797824551.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>劉虹均（左）服務於客家電視台，大多以客語與受訪者對談。劉虹均提供</em></p>
 
 與劉虹均同為25歲的客家音樂人ana，也是桃園楊梅客家人，今年剛發行客語創作專輯就入圍金曲獎，但在聽見「全國客家日」這幾個字時，陷入百思不得其解的困惑，數十秒才慢慢地道出，「好像沒有聽過，不記得有這個節日，應該是沒有Follow到。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-ana.webp&q=75"></div><p align="center"><em>新生代客家創作歌手ana於今年推出首張客語專輯，近期結合母語參與演出。ana提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-ana.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新生代客家創作歌手ana於今年推出首張客語專輯，近期結合母語參與演出。ana提供</em></p>
 
 記者告知ana在1988年客家人上街爭取語言權、發起「還我母語運動」，後來客委會將這個日子定為「全國客家日」的歷程，ana才表示，她有聽人講過「還我母語運動」，但不知這日子就是「全國客家日」，且她過去一直以為「還我母語運動」上街抗爭的群眾，多半是說台灣台語的閩南族群，她直呼「我理解直接一個大錯誤。」也忘記是從何開始誤解。
 
 ana認為，她對這段歷史的陌生，可能與其他人一樣，覺得過好自己的日子就好，比較不會特別在意這個節日，「可能文化人或長輩才比較關注。」她說，她比較知道義民祭，「因為辦得很盛大。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-03-ana-1-2.webp&q=75"></div><p align="center"><em>今年25歲的ana以音樂人身份聊到全國客家日，一解過去對節日的謎題。資料照，朱愷元攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/06/2026-06-03-ana-1-2.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>今年25歲的ana以音樂人身份聊到全國客家日，一解過去對節日的謎題。資料照，朱愷元攝</em></p>
 
 在楊梅富岡力推地方創生的近30歲青年張博舜，既是桃園市南桃園客青交流協會理事長，也是創生基地「富富・小山岡」執行長，至今留鄉打拚約6年，與團隊共創客家文化及教育推廣、研發地方商品，也做客語戲劇、夏令營，並創刊記錄在地文化的《富岡報》雜誌書刊。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-file-1798092856.webp&q=75"></div><p align="center"><em>近30歲的客家青年張博舜已留鄉在桃園富岡推動地方創生約6年。簡琬真攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-file-1798092856.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>近30歲的客家青年張博舜已留鄉在桃園富岡推動地方創生約6年。簡琬真攝</em></p>
 
 被問到是否知道全國客家日？張博舜以流利海陸腔秒回，「知啊、知啊！」他說多年前客委會推行結合音樂會的計畫就知了，當時希望全台團體共下響應，先前桃園市客家事務局也有推過這件事情。
 
@@ -1418,7 +1466,7 @@ ana認為，她對這段歷史的陌生，可能與其他人一樣，覺得過�
 
 從事客家工作一段時間後，張博舜的感觸很深，他說，以前的人很辛苦，須走上街表達「𠊎講客」，「還我母語運動」也因客家人上街頭爭取語言平權，才有現在各種的客語復振契機；但他也感嘆說，其實以前富岡居民全部都是講客的人，「現在很多細人仔都不曉得講了。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-file-1798092853.webp&q=75"></div><p align="center"><em>張博舜也有合作學校，向學生介紹客家文化。張博舜提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-file-1798092853.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>張博舜也有合作學校，向學生介紹客家文化。張博舜提供</em></p>
 
 今年以「客家國語腔」意外闢出一條新路的網紅Momo，是一位生於桃園楊梅、長大後長居新竹竹北的客家人，身為30多歲新世代網路紅人的她，對於全國客家日也感到陌生。
 
@@ -1426,7 +1474,7 @@ Momo驚訝地笑說，還真不知道全國客家日，聽到還很疑惑地開�
 
 查找資料時，Momo也意外發現新竹市才剛結束全國客家日的活動，又讓她再吃驚地喊，「我是新竹人卻不知道！」並開始自我反省是否不夠關心，同時感嘆著網路資訊爆炸，客家活動若須被觸及好像有點難度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-img-0722.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/11/2026-11-25-img-0722.webp?w=1200&ssl=1&quality=75"></div>
 
 桃園楊梅的網紅Momo 來自桃園楊梅的網紅Momo，扮演起頭戴笠嫲的熱情客家阿姨，說著一口超對味的「客家國語」，讓她短短兩個月內粉絲增長數飆升至10萬。翻攝自＠momospoootlight IG
 
@@ -1458,7 +1506,7 @@ Momo驚訝地笑說，還真不知道全國客家日，聽到還很疑惑地開�
 
 客委會指出，特別選在這一天舉辦影展閉幕活動，透過影像回顧與跨族群對話，希望延續1988年還我母語運動爭取母語權利的精神，思考在今日多元語言並存的社會中，如何讓母語不只是文化記憶，更能持續在家庭、社區及公共生活中被使用與傳承。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-29-dsc08172.webp&q=75"></div><p align="center"><em>客委會主委古秀妃出席1228客家日「語言復振影展」閉幕論壇，與影視及文化領域人士共同探討母語復振與未來發展。蔡依璇攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-29-dsc08172.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客委會主委古秀妃出席1228客家日「語言復振影展」閉幕論壇，與影視及文化領域人士共同探討母語復振與未來發展。蔡依璇攝</em></p>
 
 為期近一個月的「2026 語言復振影展」，巡迴足跡遍布臺北、新北、桃園、新竹、苗栗、臺中、高雄、及屏東等地，期間激盪出觀眾對於母語議題豐富的交流與對話，也為母語復振埋下了萌發的種子。
 
@@ -1574,17 +1622,17 @@ Momo驚訝地笑說，還真不知道全國客家日，聽到還很疑惑地開�
 
 *2026-12-04 20:02｜更新：2026-12-05 20:02｜簡琬真*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796385697.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-file-1796385697.webp?w=1200&ssl=1&quality=75"></div>
 
 【簡琬真／新北報導】「從小和阿公、阿嬤、爸爸、媽媽都是講客語長大的，客家文化已經刻入身體裡。」月初才剛上任的 客家委員會 政務副主任委員徐佩鈴，今（4）天出席活動「2026後生行世界客家實習計畫」成果分享會，除了肯定青年赴海外交流，也分享個人在客委會的期待與展望。她表示，以前待在文化局、觀光局、教育局所有的經歷，好像都是為今天做準備，希望帶著這些經驗，在客委會深耕文化及觀光事務。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-42026.webp&q=75"></div><p align="center"><em>月初才剛上任的客家委員會副主任委員徐佩鈴，今（4）天現身第一場公開活動「2026後生行世界客家實習計畫」成果分享會。簡琬真攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-42026.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>月初才剛上任的客家委員會副主任委員徐佩鈴，今（4）天現身第一場公開活動「2026後生行世界客家實習計畫」成果分享會。簡琬真攝</em></p>
 
 徐佩鈴是來自台中東勢的客家人，說著道地大埔腔投入公眾事務，畢業於東吳大學中國文學系，一路從台中市東勢區公所區長做起，到台中市政府文化局港區藝術中心主任、交通部觀光局專門委員、嘉義縣文化觀光局局長，至今服務於客家委員會，擔任政務副主委一職。
 
 徐佩鈴說，很高興加入客委會大家庭，一起推動客家文化，在總統賴清德的「客家六箭」政策裡，與今天活動相關的就是客家青年，在記者會上，看到許多台灣後生一起了解客家文化，期待未來除了青年，也可以讓不同族群更加認識客家。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796382851.webp&q=75"></div><p align="center"><em>客家委員會副主任委員徐佩鈴肯定客家後生行世界的實習成果。客委會提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-file-1796382851.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客家委員會副主任委員徐佩鈴肯定客家後生行世界的實習成果。客委會提供</em></p>
 
 徐佩鈴感慨地指出，下一代越來越少人會講客語，要致力保存客家文化，無論是用講的、文字或文化紀錄，都要存留下來，讓後生朋友記得自己是客家人，了解自己的文化與根源是從何而來。
 
@@ -1645,37 +1693,3 @@ Momo驚訝地笑說，還真不知道全國客家日，聽到還很疑惑地開�
 3月2日公告候選人名單；3月3日至3月12日舉辦公辦政見發表會；3月9日前公告選舉人人數；3月13日投票、開票；3月19日前審定當選人名單；3月19日公告當選人名單；3月24日前發給當選證書；4月18日前通知候選人領取補貼之競選費用。
 
 標籤：中央選舉委員會、中選會、何欣純、內政部戶政司、內政部民政司、內政部警政署、內政部資訊服務司、劉建國、台中、台中市
-
-
----
-### 520新內閣／古秀妃投身客家逾30年　豐富實務歷練成出線關鍵
-
-*2024-04-19 11:56｜更新：2024-04-19 11:56｜要聞中心*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F04%2Fhakkanews.tw-2024-04-19_11-56-42_263823-jpg.webp&q=75"></div>
-
-準客家委員會主委古秀妃歷任中央到地方客家事務，目前擔任台南市政府客家事務委員會主委，歷練完整，她自信、低調又簡樸，充分展現客家人氣質，丈夫是導演陳文彬。
-
-「半年來我一直以為你們主委是臨時人員」，台南市政府1名主管曾向台南市客委會幹部說。 古秀妃 2021年接掌台南市客委會，多襯衫、長褲打扮，相較於其他一級局處長外表光鮮亮麗，古秀妃穿著真的樸素，使得很多市府員工一睹廬山真面目後仍無法置信。
-
-1972年出生的古秀妃，出身高雄美濃客家庄，歷任客委會專門委員及主任秘書、台灣省政府參議、屏東縣政府客家事務處長、高雄市客委會主委，接任台南市客委會主委前是財團法人人本教育文教基金會南部辦公室主任。
-
-古秀妃就讀東海大學時期熱心客家事務，創立客家社，曾參與社運，投入反美濃水庫運動，並參與美濃愛鄉協進會推動社區事務，編纂美濃鎮誌，也曾任中央研究院研究助理。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F04%2Fhakkanews.tw-2024-04-19_11-49-57_538377-jpg.webp&q=75"></div><p align="center"><em>準行政院長卓榮泰（左）與準客委會主委古秀妃（右）。宋佩遙攝</em></p>
-
-看更多《客新聞》： https://hakkanews.tw/
-
-古秀妃任屏東縣政府客家事務處長期間，推動全台首創「幼兒客語沉浸式教學」，落實客語返鄉運動。她2011年從高雄市88風災重建會執行長轉任高雄市客委會主委，也是當時全台首名擔任客委會主委的女性（2018年底期滿卸任），大刀闊斧推行小學客華雙語教學、籌建美濃圖書館及文創園區、推動設立全台首座客家實驗學校等。
-
-她渾身上下充滿客家人氣息，為人自信、低調又簡樸，從中央到地方歷練完整，推廣客家文化復甦與傳承工作逾30年。
-
-當然，古秀妃還有一個身分，就是導演陳文彬的老婆，陳文彬是電影「不能沒有你」的男主角，也曾服務於副總統賴清德辦公室，古秀妃和陳文彬2004年合作拍攝紀錄片「家」，獲金馬獎最佳紀錄片入圍。但許多人聽到古秀妃，浮上腦海的名字反而是陳文彬，忽略她在客家事務的專業和歷練，從這裡也能看出古秀妃不想引人注目的個性。
-
-知情人士說，客委會主委職務多由「北客」出任、但也曾有「南客」接任，即使古秀妃事前否認，只是她身為「南客」、又熟悉台南、高雄及屏東客家事務，如今雀屏中選入閣，其實不會讓人太意外。
-
-賴清德選前曾提出「客家六箭」政策，承諾普及客語公共服務、強化青年與客家文化連結、推動客家文創工作、讓客家文化走進國際等。古秀妃長年投身客語復甦、推動客家文化，以及其完整豐富的實務歷練，都是出線重要關鍵。未來她將如何帶動客庄文化繁榮發展、增進台灣客家國際能見度，表現備受期待。（中央社）
-
-「語言」是重要政策 客委會準主委古秀妃：語言若存續，文化就存續
-
-標籤：古秀妃、客家委員會

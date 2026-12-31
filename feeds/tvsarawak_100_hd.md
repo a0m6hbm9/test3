@@ -200,29 +200,11 @@ Beliau turut merakamkan penghargaan kepada penumpang atas kepercayaan yang diber
 
 
 ---
-### Tuanku Muhriz tarik balik darjah kebesaran, pingat sembilan individu
-
-*2026-12-31 03:11｜更新：2026-12-31 03:12｜Bernama*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F04%2FFW1558011_NS05_23042026_DUN_NS.jpg&q=75"></div>
-
-SEREMBAN, 31 Dis: Yang Dipertuan Besar Negeri Sembilan Tuanku Muhriz Tuanku Munawir menitahkan penarikan balik darjah kebesaran dan pingat negeri yang dikurniakan kepada sembilan individu berkuat kuasa serta-merta.
-
-Antara individu terbabit ialah beberapa pemimpin adat Negeri Sembilan.
-
-Pendaftar Darjah Datuk Mohd Zafir Ibrahim dalam kenyataan hari ini berkata ia melibatkan kurniaan Pingat Jasa Kebaktian (PJK), Pingat Khidmat Cemerlang Masyarakat (PMC), Ahli Setia Negeri Sembilan (ANS) dan Darjah Setia Negeri Sembilan (DNS) kepada Mohamad Azmi Abd Aziz, Rusli Abdullah (ANS) dan Amrus Alias (DNS).
-
-Yang turut terlibat ialah Raja Izzuddin Raja Sirajuddin (ANS, DNS), Berahan Ujang (PJK), Zainul Ariffin Abd Aziz (PJK, PMC), Mahadi Muhamad Dom (PJK), Abdul Rahman Sabtu (PJK, PMC) dan Abdul Khalid Ujang (PJK, PMC, ANS).
-
-Mohd Zafir berkata keputusan itu dibuat bagi memelihara kebesaran, kemuliaan dan kehormatan Institusi Diraja Negeri Sembilan. -TVS
-
-
----
 ### ASNB raih agihan pendapatan tertinggi dalam tempoh tujuh tahun
 
 *2026-12-31 07:25｜更新：2026-12-31 07:32｜Amirah Shawel*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-FB-ASB-AGIHAN-01.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-FB-ASB-AGIHAN-01.jpg?w=1200&ssl=1&quality=75"></div>
 
 KUCHING, 31 Dis: Amanah Saham Nasional Berhad (ASNB) mengumumkan pengagihan pendapatan sebanyak 6.00 sen seunit bagi Amanah Saham Bumiputera (ASB) untuk tahun kewangan berakhir 31 Disember 2026 (TK2026), sekali gus mencatatkan kadar tertinggi dalam tempoh tujuh tahun.
 
@@ -251,6 +233,24 @@ Menerusi kempen berkenaan, pelabur yang membuat dan mengekalkan pelaburan bersih
 Kempen berkenaan turut menawarkan hadiah termasuk emas 999 seberat 20 gram, motosikal Yamaha LC135 fi, pakej percutian ke Mulu Marriott, kad hadiah IKEA serta baucar AirAsia, dengan nilai keseluruhan hadiah hampir RM50,000.00.
 
 Orang ramai boleh menyertai kempen berkenaan melalui aplikasi myasnb atau hadir ke kaunter cawangan asnb atau ejen. Info lanjut di ASNB.COM.MY – TVS
+
+
+---
+### Tuanku Muhriz tarik balik darjah kebesaran, pingat sembilan individu
+
+*2026-12-31 03:11｜更新：2026-12-31 03:12｜Bernama*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/04/FW1558011_NS05_23042026_DUN_NS.jpg?w=1200&ssl=1&quality=75"></div>
+
+SEREMBAN, 31 Dis: Yang Dipertuan Besar Negeri Sembilan Tuanku Muhriz Tuanku Munawir menitahkan penarikan balik darjah kebesaran dan pingat negeri yang dikurniakan kepada sembilan individu berkuat kuasa serta-merta.
+
+Antara individu terbabit ialah beberapa pemimpin adat Negeri Sembilan.
+
+Pendaftar Darjah Datuk Mohd Zafir Ibrahim dalam kenyataan hari ini berkata ia melibatkan kurniaan Pingat Jasa Kebaktian (PJK), Pingat Khidmat Cemerlang Masyarakat (PMC), Ahli Setia Negeri Sembilan (ANS) dan Darjah Setia Negeri Sembilan (DNS) kepada Mohamad Azmi Abd Aziz, Rusli Abdullah (ANS) dan Amrus Alias (DNS).
+
+Yang turut terlibat ialah Raja Izzuddin Raja Sirajuddin (ANS, DNS), Berahan Ujang (PJK), Zainul Ariffin Abd Aziz (PJK, PMC), Mahadi Muhamad Dom (PJK), Abdul Rahman Sabtu (PJK, PMC) dan Abdul Khalid Ujang (PJK, PMC, ANS).
+
+Mohd Zafir berkata keputusan itu dibuat bagi memelihara kebesaran, kemuliaan dan kehormatan Institusi Diraja Negeri Sembilan. -TVS
 
 
 ---

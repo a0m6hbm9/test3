@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-31T21:33:51+00:00</updated>
+  <updated>2026-12-31T21:54:34+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -33,12 +33,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo</id>
     <title>Child killer Mary Bell has died</title>
-    <updated>2026-12-31T21:33:51+00:00</updated>
+    <updated>2026-12-31T21:54:34+00:00</updated>
     <content type="html"><![CDATA[<p>Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo"/>
     <summary>Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.</summary>
-    <published>2026-12-31T21:33:51+00:00</published>
+    <published>2026-12-31T21:54:34+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c39ww88kpjpro</id>
