@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-31T18:22:00+00:00</updated>
+  <updated>2026-12-31T21:01:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-all-1573-rdf</id>
+    <title>Pakistan: Dozens killed as Baloch rebels target army post</title>
+    <updated>2026-12-31T21:01:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Pakistan's military said 45 militants and 23 soldiers were killed in two separate ‌clashes ⁠in Balochistan and another province on the border with Afghanistan.
+</p>]]></content>
+    <link href="https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Pakistan's military said 45 militants and 23 soldiers were killed in two separate ‌clashes ⁠in Balochistan and another province on the border with Afghanistan.</summary>
+    <category term="News"/>
+    <published>2026-12-31T21:01:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/india-s-space-start-ups-struggle-to-lift-off-commercially/a-80325929?maca=en-rss-en-all-1573-rdf</id>
     <title>India's space start-ups struggle to lift off commercially</title>
@@ -207,17 +218,6 @@
     <summary>It's been a tough year for Chancellor Friedrich Merz. The far-right AfD has long overtaken his CDU and more elections await in 2027, as does renewed infighting in his coalition government with the SPD.</summary>
     <category term="Germany"/>
     <published>2026-12-31T05:52:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/wallace-gromit-creator-nick-park-knighted-by-king-charles/a-80323555?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA['Wallace & Gromit' creator Nick Park knighted by King Charles]]></title>
-    <updated>2026-12-31T03:40:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Oscar-winning animator Nick Park is famous for the stop-motion shorts and feature films about cheese-obsessed inventor Wallace and his loyal dog Gromit.
-</p>]]></content>
-    <link href="https://www.dw.com/en/wallace-gromit-creator-nick-park-knighted-by-king-charles/a-80323555?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Oscar-winning animator Nick Park is famous for the stop-motion shorts and feature films about cheese-obsessed inventor Wallace and his loyal dog Gromit.</summary>
-    <category term="News"/>
-    <published>2026-12-31T03:40:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/germany-sticks-together-says-merz-in-new-year-s-address/a-80321570?maca=en-rss-en-all-1573-rdf</id>

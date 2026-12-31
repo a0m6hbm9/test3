@@ -688,7 +688,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F12%2Fchu-tich-quoc-hoi-du-hoi-nghi-cong-bo-quy-hoach-tong-the-thanh-pho-ho-chi-minh-9173284.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F12%2Fchu-tich-quoc-hoi-du-hoi-nghi-cong-bo-quy-hoach-tong-the-thanh-pho-ho-chi-minh-9173380.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/12/chu-tich-quoc-hoi-du-hoi-nghi-cong-bo-quy-hoach-tong-the-thanh-pho-ho-chi-minh-9173380.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F12%2Fchu-tich-quoc-hoi-du-hoi-nghi-cong-bo-quy-hoach-tong-the-thanh-pho-ho-chi-minh-9173417.jpg&q=75"></div>
 

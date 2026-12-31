@@ -26,7 +26,7 @@
 
 （北宁报网）据种植与植物保护分局报告，截至2026年12月20日，全市已采收橙子约7500吨，完成计划的26%；柚子采收量约1.58万吨，完成计划的32.65%。目前，各果园正集中开展采摘、分级，并将产品投放市场，以满足年底及农历新年期间的消费需求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Ftrai-cay-tieu-thu-thuan-loi.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/trai-cay-tieu-thu-thuan-loi.jpg?w=1200&ssl=1&quality=75"></div>
 
 各类水果售价总体保持稳定，与去年基本持平。具体而言，青皮柚售价为每公斤3万至5万越盾，其他品种柚子每个1万至1.5万越盾；黄心橙每公斤1.8万至3万越盾，甜橙每公斤4.5万至6万越盾。销售顺畅有助于果农保持生产效益，安心开展采收工作。
 

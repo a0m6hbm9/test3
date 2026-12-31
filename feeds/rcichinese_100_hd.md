@@ -4,7 +4,7 @@
 
 涉事藥酒公司官網被黑。加拿大評論員西昌：事件表明，缺少言論自由與法治環境這些基本權利，會如何影響一個普通人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Ftan-qindong.jpg&q=75"></div><p align="center"><em>one man</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/tan-qindong.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>one man</em></p>
 
 2018年4月17日，譚秦東被拘押97天走出看守所拍攝的照片（右）成為事件代表性圖片，并反復用來與他事件沒有發生前的圖片比對。 照片：Radio-Canada / 互聯網
 
@@ -54,7 +54,7 @@
 
 5月，譚秦東就文章向鴻茅藥業公司 道歉 ，稱文章標題用詞 欠考慮 。鴻茅藥業隨后撤回了報案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fv1%2Fici-info%2Fperso%2Ftan-qindong-2.jpg&q=75"></div><p align="center"><em>poster</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/v1/ici-info/perso/tan-qindong-2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>poster</em></p>
 
 網友自發設計的悼念文案：為眾人報薪者，不可使其凍斃于風雪中。 照片：Radio-Canada / XiaoHongShu
 
@@ -151,8 +151,6 @@
 多種加拿大制造的家具目前正面臨25%的關稅。自1月1日起，這些對美出口壁壘可能會進一步提高。
 
 照片：Radio-Canada / Renaud Boulanger
-
-與鋼鐵和汽車行業一樣，家具行業也是關稅威脅的目標，但白宮就家具行業確實簽署了行政令付諸實施。
 
 除非在最后關頭推遲，否則軟裝面料的家具關稅將從25%上調至30%，而廚柜和浴室柜的關稅壁壘將翻倍至50%。
 
@@ -308,7 +306,7 @@
 
 *2026-12-30 21:10*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fmomin-abdelhafez-and-his-wife-ghaydaa-khateeb.png&q=75"></div><p align="center"><em>阿卜杜勒哈菲茲（Momin Abdelhafez）及妻子哈提卜（Ghaydaa Khateeb）。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/momin-abdelhafez-and-his-wife-ghaydaa-khateeb.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>阿卜杜勒哈菲茲（Momin Abdelhafez）及妻子哈提卜（Ghaydaa Khateeb）。</em></p>
 
 阿卜杜勒哈菲茲（Momin Abdelhafez）及妻子哈提卜（Ghaydaa Khateeb）因移民申請被拖延兩年，最終由聯邦法院迫使加拿大移民部作出裁決，現計劃從被占領的約旦河西岸遷往加拿大。 照片：(Submitted by Momin Abdelhafaz)
 
@@ -336,7 +334,7 @@
 
 她寫道： 處理他們申請的延誤，使他們面臨不斷增加的暴力風險，同時也破壞了他們最初尋求來到加拿大的根本目的。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fpalestinians-damaged-neighbourhoud-israel-87594.png&q=75"></div><p align="center"><em>男子正在查看遭燒毀的受損車輛。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/palestinians-damaged-neighbourhoud-israel-87594.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>男子正在查看遭燒毀的受損車輛。</em></p>
 
 11月22日，在以色列占領的約旦河西岸拉姆安拉附近的卡夫馬利克（Kafr Malik），巴勒斯坦男子正在查看他們指是遭以色列定居者縱火燒毀的受損車輛。 照片：(Mohamad Torokman/Reuters)
 
@@ -376,7 +374,7 @@ CBC News 早于2025年7月已采訪過阿拉，此后他已推遲入學。
 
 *2026-12-30 16:09*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fdons-sang-terre-neuve.jpeg&q=75"></div><p align="center"><em>獻血。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
 
 加拿大血液服務局（Canadian Blood Services）的網站被網絡攻擊導致網上預約獻血方式關閉。該機構呼吁大眾前往捐血。 照片：CBC/ Mike Simms
 
@@ -406,7 +404,7 @@ CBC News 早于2025年7月已采訪過阿拉，此后他已推遲入學。
 
 韋齊納指出，捐獻的血液會被視為國家資源并進行公平分配，血液制品會被送往最需要的地方。他希望呼吁能帶來獻血人數的激增： 我們已經聽說加拿大各地的一些獻血點出現了排隊等候的情況，這是個好消息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fdons-sang-terre-neuve-48859.jpeg&q=75"></div><p align="center"><em>圣約翰斯（St. John's）的注冊護士鮑爾（Lisa Power）獻血。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/dons-sang-terre-neuve-48859.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣約翰斯（St. John's）的注冊護士鮑爾（Lisa Power）獻血。</em></p>
 
 圣約翰斯（St. John's）的注冊護士鮑爾（Lisa Power）周二得知加拿大血液服務局（Canadian Blood Services）的網站被網絡攻擊后便前來獻血。 照片：CBC/ Mike Simms
 
@@ -552,7 +550,7 @@ CBC News 早于2025年7月已采訪過阿拉，此后他已推遲入學。
 
 在美國關稅壓力、全球供應鏈重構以及經濟多元化迫切需求的背景下，卡尼政府對華采取了務實且 循序漸進 的接觸策略，推動雙邊關系重回正軌，構建起 新型戰略伙伴關系 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Faudio%2Fgenerateur-images%2F16x9%2Ftricherie-echec-competition-russe-international-32594.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/audio/generateur-images/16x9/tricherie-echec-competition-russe-international-32594.jpg?w=1200&ssl=1&quality=75"></div>
 
 2026年是全球地緣政治劇烈動蕩、科技與社會秩序深刻重組、同時又見證人類太空探索歷史性突破的一年。 照片：getty images/istockphoto / simpson33
 
@@ -3518,7 +3516,7 @@ Radio Canada International.
 
 *2026-12-29 19:12*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/mahjong-toronto-quartier-chinois.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>打麻將的玩家。</em></p>
 
 每周三，安省黃江夏云山公所都座無虛席，數十名麻將玩家都在此渡過輕松桌游時光。 照片：Radio-Canada / Hugo Levesque
 
@@ -3530,7 +3528,7 @@ Radio Canada International.
 
 麻將牌清脆的碰撞聲，與歡笑和熱烈交談聲交織在一起。新手與老手們圍坐一桌，摸牌、做牌，偶然一聲 碰 或 食糊 ，各出奇謀努力湊出糊牌組合。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois-77972.jpg&q=75"></div><p align="center"><em>麻將活動。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mahjong-toronto-quartier-chinois-77972.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>麻將活動。</em></p>
 
 All Flowers Mahjong舉辦的麻將活動，以30多歲的在職青年為主，但也有不少家庭成員和長輩阿姨。 照片：Radio-Canada / Jessica Chen
 
@@ -3542,7 +3540,7 @@ All Flowers Mahjong舉辦的麻將活動，以30多歲的在職青年為主，�
 
 我想找辦法和不太愛說話的爸爸拉近距離 ，賈斯汀笑著說， 我們是華裔菲律賓人；這也是我們進一步了解自己身份中‘華裔’那一面的方式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois-48640.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mahjong-toronto-quartier-chinois-48640.png?w=1200&ssl=1&quality=75"></div>
 
 賈斯汀·阿比蓋爾·余（Justine Abigail Yu）和父親丹尼（Danny）。 照片：Radio-Canada / Hugo Levesque
 
@@ -3550,7 +3548,7 @@ All Flowers Mahjong舉辦的麻將活動，以30多歲的在職青年為主，�
 
 伯西（Adam Bursey）則是平生第一次打麻將： 我以前最接近摸到麻將牌的經歷，是小時候在網頁游戲 Webkinz 上玩的電子版。這游戲非常有趣，很有策略性，不過我還在努力跟上節奏。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois-48645.jpg&q=75"></div><p align="center"><em>打麻將的伯西（Adam Bursey）。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mahjong-toronto-quartier-chinois-48645.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>打麻將的伯西（Adam Bursey）。</em></p>
 
 第一次來打麻將的伯西（Adam Bursey）。 照片：Radio-Canada / Hugo Levesque
 
@@ -3566,7 +3564,7 @@ All Flowers Mahjong舉辦的麻將活動，以30多歲的在職青年為主，�
 
 2019年，她發起一個讓東亞和東南亞酷兒群體及DIY愛好者連接文化根源的藝術空間。當時她把打麻將加入成為活動，主要只是為了吸引自己的父母到場。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fall-flowers-mahjong-club-toronto.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/all-flowers-mahjong-club-toronto.jpg?w=1200&ssl=1&quality=75"></div>
 
 韓妮亞·鄭（Hannia Cheng）聯合創辦了 All Flowers Mahjong 俱樂部，每周在多倫多唐人街聚集數十名麻將愛好者。 照片：Radio-Canada / Hugo Levesque
 
@@ -3580,7 +3578,7 @@ All Flowers Mahjong舉辦的麻將活動，以30多歲的在職青年為主，�
 
 約克大學社會學系副教授顧伊達·文（Guida Man）指出，新冠疫情期間，因為無法外出的封控措施，令麻將在許多家庭中的地位得到提升。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois-320.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mahjong-toronto-quartier-chinois-320.jpg?w=1200&ssl=1&quality=75"></div>
 
 顧伊達·文（Guida Man）是約克大學亞洲研究中心副研究員。 照片：Radio-Canada / Hugo Levesque
 
@@ -3592,7 +3590,7 @@ All Flowers Mahjong舉辦的麻將活動，以30多歲的在職青年為主，�
 
 這種跨代際的拉近，每周三晚上都在安省黃江夏云山公所里上演。成立過百年的公所，理事黃亨利（Henry Wong）坦言，宗親會最初主要是幫助新移民立足，提供翻譯、醫療照護或經濟援助。但幾十年過去，宗親會已失去了很大一部分原本存在的意義。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fassociation-wong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>安省黃江夏云山公所董事會成員黃亨利（Henry Wong）。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/association-wong-toronto-quartier-chinois.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>安省黃江夏云山公所董事會成員黃亨利（Henry Wong）。</em></p>
 
 黃亨利（Henry Wong）是安省黃江夏云山公所董事會成員，該協會擁有約600名同姓成員。 照片：Radio-Canada / Hugo Levesque
 
@@ -3606,7 +3604,7 @@ All Flowers Mahjong舉辦的麻將活動，以30多歲的在職青年為主，�
 
 目前，All Flowers Mahjong 俱樂部正值冬季休息，他們將在明年三月回歸。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois-22832.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mahjong-toronto-quartier-chinois-22832.jpg?w=1200&ssl=1&quality=75"></div>
 
 All Flowers Mahjong 將于3月重啟麻將活動。 照片：Radio-Canada / Hugo Levesque
 
@@ -4610,7 +4608,7 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 *2026-12-30 18:42*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Faudio%2Fgenerateur-images%2F16x9%2Ftricherie-echec-competition-russe-international-32594.jpg&q=75"></div><p align="center"><em>一盤國際象棋。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/audio/generateur-images/16x9/tricherie-echec-competition-russe-international-32594.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一盤國際象棋。</em></p>
 
 2026年是全球地緣政治劇烈動蕩、科技與社會秩序深刻重組、同時又見證人類太空探索歷史性突破的一年。 照片：getty images/istockphoto / simpson33
 
@@ -4624,7 +4622,7 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 年末12月28日，美軍又對古巴首都哈瓦那（亦稱夏灣拿） 的軍事設施發動“ 精準空襲 ”。頻繁的軍事行動，令2026年成為現代史上活躍武裝沖突最密集的年份之一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fnicolas-maduro-venezuela-presdient-arrestation.JPG&q=75"></div><p align="center"><em>委內瑞拉總統馬杜羅（Nicolas Maduro ）被捕。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/nicolas-maduro-venezuela-presdient-arrestation.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>委內瑞拉總統馬杜羅（Nicolas Maduro ）被捕。</em></p>
 
 1月3日，美國總統特朗普在美東時間凌晨4點半宣布，抓獲委內瑞拉總統馬杜羅（Nicolas Maduro ）和他的妻子弗洛雷斯（Cilia Flores）。 照片：Reuters / ADAM GRAY
 
@@ -4634,7 +4632,7 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 就在全球戰云密布之際，11月19日APEC深圳峰會期間， 中、美、俄三國元首舉行了歷史上首次三邊會晤 。三國領導人圍繞防止核擴散、維持戰略穩定及地區熱點問題交換意見，并共同警告國際機構不要 濫用管轄權 ，試圖在戰后多邊秩序搖搖欲墜的背景下，重新劃定大國協調與互不干涉的底線。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fdonald-trump-xi-jinping-vladimir-poutine-93324.JPG&q=75"></div><p align="center"><em>俄羅斯總統普京、中國國家主席習近平與美國總統特朗普。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/donald-trump-xi-jinping-vladimir-poutine-93324.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄羅斯總統普京、中國國家主席習近平與美國總統特朗普。</em></p>
 
 俄羅斯總統普京、中國國家主席習近平與美國總統特朗普在深圳麒麟山莊舉行三邊會晤。 照片：Reuters / Win McNamee
 
@@ -4646,7 +4644,7 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 2026年，國家級與跨國黑客攻擊頻發，從襲擊多國關鍵基礎設施到針對 歐洲數百間超市冷凍系統的網絡癱瘓事件 ，無不暴露出高度數字化社會的脆弱性。在人工智能領域，盡管技術迭代飛速，但AI被用于大規模 虛假信息傳播 、 深偽 與 跨境監控 的擔憂持續升級，甚至引發了 文學界 與 產業界 對技術失控的廣泛辯論。與此同時，美國持續 收緊先進半導體與AI芯片對華出口限制 ，疊加圍繞芯片巨頭供應鏈的 間諜 與 違規指控 ，使地緣博弈全面滲透至算力與數字主權層面。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ffrance-cyberattaque-epicerie-refrigerateur.png&q=75"></div><p align="center"><em>超市冷凍系統。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/france-cyberattaque-epicerie-refrigerateur.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>超市冷凍系統。</em></p>
 
 由超市冷凍系統、圖書館至發電廠不等，不同國家今年都迎來一波密集的黑客攻擊。 照片：Getty Images / Fred Tanneau/AFP
 
@@ -4656,7 +4654,7 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 年底在紐約發生的 華人移民廚師梁杰財遇害案 ，再次刺痛了北美亞裔與華裔社區的神經。這位勤懇養家的普通移民，在紐約地鐵遭暴力襲擊身亡，并于12月18日 在布魯克林舉殯 （新窗口） ，紐約市長與大批社區民眾到場悼念。此案連同此前紐約法拉盛華裔女性遇害等惡性案件，讓針對亞裔的暴力犯罪、公共安全缺失以及少數族裔在北美的生存處境，再次成為跨國華人社會高度關注的焦點，并在 多地引發聲援與反思 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75"></div><p align="center"><em>a group of ppl</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/jacky-liang-5.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>a group of ppl</em></p>
 
 蒙特利爾聲援紐約梁杰財活動現場。 照片：Radio-Canada / Steven Shi
 
@@ -4668,7 +4666,7 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 臺灣方面，北京持續強化對臺 灰色地帶 施壓，在年末于臺灣以東海域開展所謂 海上交通特別執法行動 ，測試外部反應。另一方面， 國民黨主席鄭麗文于4月率團訪問中國大陸 ，與習近平舉行了近十年來首次國共領導人會晤，雙方重申“九二共識”與反對“臺獨”，提議建立制度化對話機制，引發民進黨強烈批評。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ftaiwan-visite-chine-parti-opposition-cheng-li-wun-xi-jinping-35109.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/taiwan-visite-chine-parti-opposition-cheng-li-wun-xi-jinping-35109.jpg?w=1200&ssl=1&quality=75"></div>
 
 國民黨主席鄭麗文于4月率團訪問中國大陸，與習近平舉行了近十年來首次國共領導人會晤。 照片：AP / Xie Huanchi
 
@@ -4682,7 +4680,7 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 此外，造成168人遇難的宏福苑五級大火迎來一周年，盡管獨立委員會報告點名承建商與多個政府部門失責、特首率高官致歉，但社會圍繞追究責任與公共記憶的悼念活動，依然在 高度敏感的政治氛圍中艱難進行 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fhong-kong-22516.jpg&q=75"></div><p align="center"><em>香港宏福苑大火。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/hong-kong-22516.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>香港宏福苑大火。</em></p>
 
 2025年11月26日發生五級大火的香港宏福苑，一年后由問責到悼念，都成為了當地的敏感詞。 照片：Getty Images / YAN ZHAO / AFP
 
@@ -4692,7 +4690,7 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 2026年的中國政壇經歷了又一波高層 大清洗 。從地方大員到核心軍政高層， 多名重量級人物接連落馬或獲重刑 ：年初，中共政治局委員、中央軍委副主席 張又俠 等軍方高層被查并遭免去職務；政治局委員、前新疆書記 馬興瑞被“雙開” ；上海市委書記、政治局委員 陳吉寧亦傳出受查 ；薄熙來昔日搭檔、重慶前市長 黃奇帆同樣落馬受查 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fchen-jining-chine-china-shanghai-party-secretary-secretaire.jpg&q=75"></div><p align="center"><em>中共中央政治局委員、上海市委書記陳吉寧。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/chen-jining-chine-china-shanghai-party-secretary-secretaire.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中共中央政治局委員、上海市委書記陳吉寧。</em></p>
 
 11月，中國反腐敗監督機構正以涉嫌嚴重違紀違法對中共中央政治局委員、上海市委書記陳吉寧進行調查。 照片：ap photo/ng han guan / Ng Han Guan
 
@@ -4704,7 +4702,7 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 在地球充斥著戰火與動蕩的另一端，太空探索迎來了振奮人心的時刻。2026年4月1日，美國國家航空航天局（NASA）成功發射 阿提米斯2號 （Artemis II）載人飛船，搭載四名宇航員開啟為期10天的繞月飛行任務。這是1972年 阿波羅17號 之后，人類時隔半個多世紀首次重返月球軌道。任務期間，獵戶座飛船在距離地球逾40.6萬公里處飛掠月球背面，一舉打破了 阿波羅13號 保持的紀錄， 創下人類抵達太空最遙遠距離的新歷史 ，為后續載人登月乃至火星探索奠定了關鍵基礎。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fessentiels-info%2F16x9%2Fserfie-viral-mission-artemis-terre.jpg&q=75"></div><p align="center"><em>于太空拍攝的自拍照。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/essentiels-info/16x9/serfie-viral-mission-artemis-terre.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>于太空拍攝的自拍照。</em></p>
 
 這張在“阿提米斯2號”（Artemis II）任務期間于太空拍攝的自拍照，在社交媒體上迅速走紅。 照片：NASA
 
@@ -4712,7 +4710,7 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 2026年4月，荷蘭籍郵輪 洪迪厄斯號 （Hondius）暴發罕見的 漢坦病毒 （Hantavirus，又稱漢他病毒） 疫情。這種早期與普通呼吸道疾病癥狀相似的疫情，在海上迅速引發恐慌。在33個國家和地區追蹤隔離了650多名密切接觸者且無新增病例后，世界衛生組織于7月正式宣疫情結束，事件累計造成13人感染、3人死亡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcongo-rdc-ebola-morts-cimetiere.JPG&q=75"></div><p align="center"><em>新墓地。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/congo-rdc-ebola-morts-cimetiere.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>新墓地。</em></p>
 
 暴發伊波拉疫情的剛果民主共和國伊圖里省（Ituri）的新墓地。 照片：Reuters / Gradel Muyisa Mumbere
 
@@ -5224,7 +5222,7 @@ Radio Canada International.
 
 卡尼沒有提及一年來加拿大應對的國際局面，只強調加拿大人在有需要時會互助的韌性。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fmark-carney-noel-canada-voeux.jpg&q=75"></div><p align="center"><em>總理卡尼。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/mark-carney-noel-canada-voeux.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼。</em></p>
 
 總理卡尼圣誕致辭。 照片：Radio-Canada
 

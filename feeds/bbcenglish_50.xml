@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-31T20:41:30+00:00</updated>
+  <updated>2026-12-31T21:13:30+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -33,12 +33,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo</id>
     <title>Child killer Mary Bell has died, BBC understands</title>
-    <updated>2026-12-31T20:41:30+00:00</updated>
-    <content type="html"><![CDATA[<p>Bell killed two toddlers, Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.
+    <updated>2026-12-31T21:13:30+00:00</updated>
+    <content type="html"><![CDATA[<p>Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo"/>
-    <summary>Bell killed two toddlers, Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.</summary>
-    <published>2026-12-31T20:41:30+00:00</published>
+    <summary>Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.</summary>
+    <published>2026-12-31T21:13:30+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c39ww88kpjpro</id>
@@ -185,16 +185,6 @@ The mayor of Ukraine's Kharkiv city said a drone attack had killed a 16-year-old
     <published>2026-12-31T01:57:48+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo</id>
-    <title>Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on</title>
-    <updated>2026-12-31T00:07:05+00:00</updated>
-    <content type="html"><![CDATA[<p>Questions are being raised about Britain's energy security and the system's increasing cost.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo"/>
-    <summary>Questions are being raised about Britain's energy security and the system's increasing cost.</summary>
-    <published>2026-12-31T00:07:05+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c8933pzyr930o</id>
     <title>Susan Boyle: 'There's more to come - I want to sing the James Bond theme'</title>
     <updated>2026-12-31T06:03:37+00:00</updated>
@@ -213,16 +203,6 @@ The mayor of Ukraine's Kharkiv city said a drone attack had killed a 16-year-old
     <link href="https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o"/>
     <summary>Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?</summary>
     <published>2026-12-31T15:16:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq23jm3lde5vo</id>
-    <title>What to line your stomach with if you're drinking tonight - from a hangover scientist</title>
-    <updated>2026-12-31T02:10:25+00:00</updated>
-    <content type="html"><![CDATA[<p>Dr Andrew Scholey, a member of the Alcohol Hangover Research Group, gives his advice on what to eat before a heavy night.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq23jm3lde5vo"/>
-    <summary>Dr Andrew Scholey, a member of the Alcohol Hangover Research Group, gives his advice on what to eat before a heavy night.</summary>
-    <published>2026-12-31T02:10:25+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwddd7l337pqo</id>
@@ -376,7 +356,7 @@ The mayor of Ukraine's Kharkiv city said a drone attack had killed a 16-year-old
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cmrllk63201no</id>
-    <title>Sidelined stars and wildcards - the players who could move in January</title>
+    <title>The men's footballers who could be on the move in January</title>
     <updated>2026-12-31T19:07:30+00:00</updated>
     <content type="html"><![CDATA[<p>BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.
 </p>]]></content>

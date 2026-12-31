@@ -16,9 +16,9 @@ Cubans in Havana tell the BBC about what change they wish to see in their countr
 ---
 ### Child killer Mary Bell has died, BBC understands
 
-*2026-12-31 20:41*
+*2026-12-31 21:13*
 
-Bell killed two toddlers, Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.
+Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.
 
 
 ---
@@ -134,14 +134,6 @@ The show's host says the civilians' drive to win prize money on the TV show affe
 
 
 ---
-### Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on
-
-*2026-12-31 00:07*
-
-Questions are being raised about Britain's energy security and the system's increasing cost.
-
-
----
 ### Susan Boyle: 'There's more to come - I want to sing the James Bond theme'
 
 *2026-12-31 06:03*
@@ -155,14 +147,6 @@ The Scottish singer's remarkable recovery from a stroke has given her a new leas
 *2026-12-31 15:16*
 
 Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?
-
-
----
-### What to line your stomach with if you're drinking tonight - from a hangover scientist
-
-*2026-12-31 02:10*
-
-Dr Andrew Scholey, a member of the Alcohol Hangover Research Group, gives his advice on what to eat before a heavy night.
 
 
 ---
@@ -286,7 +270,7 @@ A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome
 
 
 ---
-### Sidelined stars and wildcards - the players who could move in January
+### The men's footballers who could be on the move in January
 
 *2026-12-31 19:07*
 

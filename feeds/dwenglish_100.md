@@ -1,3 +1,13 @@
+### Pakistan: Dozens killed as Baloch rebels target army post
+
+*2026-12-31 21:01*
+
+Pakistan's military said 45 militants and 23 soldiers were killed in two separate ‌clashes ⁠in Balochistan and another province on the border with Afghanistan.
+
+標籤：News
+
+
+---
 ### India's space start-ups struggle to lift off commercially
 
 *2026-12-31 18:22*
@@ -175,16 +185,6 @@ A powerful storm bringing heavy rain, strong winds and flood risks has forced or
 It's been a tough year for Chancellor Friedrich Merz. The far-right AfD has long overtaken his CDU and more elections await in 2027, as does renewed infighting in his coalition government with the SPD.
 
 標籤：Germany
-
-
----
-### 'Wallace & Gromit' creator Nick Park knighted by King Charles
-
-*2026-12-31 03:40*
-
-Oscar-winning animator Nick Park is famous for the stop-motion shorts and feature films about cheese-obsessed inventor Wallace and his loyal dog Gromit.
-
-標籤：News
 
 
 ---

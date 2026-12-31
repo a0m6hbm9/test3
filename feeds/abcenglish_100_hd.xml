@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-31T20:48:53+00:00</updated>
+  <updated>2026-12-31T21:17:35+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,16 +11,80 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/queensland-severe-weather-warnings-across-state-new-years-day/107547120</id>
+    <title>Cooler change on the way for south-east Queensland</title>
+    <updated>2026-12-31T21:17:35+00:00</updated>
+    <author>
+      <name>Jason Dasey, Liam Walsh, and Emma Johnson</name>
+    </author>
+    <content type="html"><![CDATA[<p>Temperatures are set to ease across south-east Queensland this weekend after a sweltering New Year's Day, while the state's north braces for potentially heavy rainfall from two tropical lows.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/queensland-severe-weather-warnings-across-state-new-years-day/107547120"/>
+    <summary>Temperatures are set to ease across south-east Queensland this weekend after a sweltering New Year's Day, while the state's north braces for potentially heavy rainfall from two tropical lows.</summary>
+    <category term="Weather"/>
+    <published>2026-12-31T21:17:35+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/in-person-hobbies-social-connections-to-escape-doomscrolling/107523156</id>
+    <title>The shift towards ditching doomscrolling in favour of real-world connections</title>
+    <updated>2026-12-31T21:14:39+00:00</updated>
+    <author>
+      <name>Gemma Ferguson</name>
+    </author>
+    <content type="html"><![CDATA[<p>Looking to escape addictive social media algorithms, Australians are increasingly ditching their screens and embracing in-person hobbies like crafts and sports to foster more meaningful connections in the real world.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/in-person-hobbies-social-connections-to-escape-doomscrolling/107523156"/>
+    <summary>Looking to escape addictive social media algorithms, Australians are increasingly ditching their screens and embracing in-person hobbies like crafts and sports to foster more meaningful connections in the real world.</summary>
+    <category term="Hobbies"/>
+    <category term="Wellbeing"/>
+    <category term="Social Media"/>
+    <category term="Friendship"/>
+    <published>2026-12-31T21:14:39+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/queensland-rob-borbidge-cabinet-documents-1996/107533388</id>
+    <title>What these unsealed 1996 documents reveal about Queensland</title>
+    <updated>2026-12-31T21:14:00+00:00</updated>
+    <author>
+      <name>Alex Brewster</name>
+    </author>
+    <content type="html"><![CDATA[<p>The cabinet documents were originally sealed in 1996. Today, they shed light on the decision-making processes of the Borbidge government.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/queensland-rob-borbidge-cabinet-documents-1996/107533388"/>
+    <summary>The cabinet documents were originally sealed in 1996. Today, they shed light on the decision-making processes of the Borbidge government.</summary>
+    <category term="State and Territory Government"/>
+    <category term="History"/>
+    <published>2026-12-31T21:14:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/mandatory-e-tagging-for-sheep-and-goats-in-australia-from-jan-1/107542692</id>
+    <title>E-tagging for sheep and goats among changes in agriculture in 2027</title>
+    <updated>2026-12-31T21:00:17+00:00</updated>
+    <author>
+      <name>Rio Davis</name>
+    </author>
+    <content type="html"><![CDATA[<p>Electronic tagging of all sheep and goats nationwide comes into effect today, as well as new targets for foreign investment.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/mandatory-e-tagging-for-sheep-and-goats-in-australia-from-jan-1/107542692"/>
+    <summary>Electronic tagging of all sheep and goats nationwide comes into effect today, as well as new targets for foreign investment.</summary>
+    <category term="Agriculture"/>
+    <category term="Sheep Farming"/>
+    <category term="Goat Farming"/>
+    <category term="Trade"/>
+    <category term="Beef Cattle Farming"/>
+    <published>2026-12-31T21:00:17+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2027-01-01/tas-south-west-wilderness-fires-update/107546932</id>
-    <title>Bushfire burning near Tasmanian hike contained, track to re-open</title>
+    <title>Bushfire burning near Tasmanian hike contained, track to reopen</title>
     <updated>2026-12-31T20:48:53+00:00</updated>
     <author>
       <name>Meg Whitfield</name>
     </author>
-    <content type="html"><![CDATA[<p>A bushfire sparked by a band of dry lightning in the state's remote south-west has been contained, allowing a multi-day hiking track to be re-opened to new walkers.
+    <content type="html"><![CDATA[<p>A bushfire sparked by a band of dry lightning in the state's remote south-west has been contained, allowing a multi-day hiking track to be reopened to new walkers.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2027-01-01/tas-south-west-wilderness-fires-update/107546932"/>
-    <summary>A bushfire sparked by a band of dry lightning in the state's remote south-west has been contained, allowing a multi-day hiking track to be re-opened to new walkers.</summary>
+    <summary>A bushfire sparked by a band of dry lightning in the state's remote south-west has been contained, allowing a multi-day hiking track to be reopened to new walkers.</summary>
     <category term="Bushfires"/>
     <published>2026-12-31T20:48:53+00:00</published>
   </entry>
@@ -57,7 +121,7 @@
     <title>The world welcomes in 2027 with fireworks and celebrations</title>
     <updated>2026-12-31T20:26:05+00:00</updated>
     <author>
-      <name>Thomas Morgan</name>
+      <name>Thomas Morgan and Scout Wallen</name>
     </author>
     <content type="html"><![CDATA[<p>From far-flung islands in the Pacific to some of the world's biggest metropolises, revellers farewelled 2026 and celebrated the start of a new year.
 </p>]]></content>
@@ -181,7 +245,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/new-year-alternative-calendars-thailand-2570-ethiopia-2019/107548276</id>
-    <title>Welcome to the year 2570! Or is it 2019?</title>
+    <title>Why some countries are not waking up to 2027</title>
     <updated>2026-12-31T18:44:03+00:00</updated>
     <author>
       <name>Erin Handley</name>
@@ -254,7 +318,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/childhood-dementia-among-conditions-causing-kids-to-lose-skills/107545052</id>
-    <title>Childhood dementia among conditions causing kids to lose skills they once had</title>
+    <title>Experts push for greater awareness around childhood developmental regression</title>
     <updated>2026-12-31T18:07:26+00:00</updated>
     <author>
       <name>Alexandra Alvaro</name>
@@ -310,63 +374,5 @@
     <category term="Government and Politics"/>
     <category term="Federal Parliament"/>
     <published>2026-12-31T14:10:15+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/nick-minchin-questions-september-11-pentagon-attack/107511332</id>
-    <title>Howard cabinet minister Minchin questions 9/11 Pentagon terror attack</title>
-    <updated>2026-12-31T13:56:57+00:00</updated>
-    <author>
-      <name>Lexie Jeuniewic</name>
-    </author>
-    <content type="html"><![CDATA[<p>Nick Minchin, a former Australian consul-general in New York, uses a speech marking the latest release of cabinet papers to air his doubts about the "alleged" Flight 77 crash into the Pentagon during the September 11 terror attacks.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/nick-minchin-questions-september-11-pentagon-attack/107511332"/>
-    <summary>Nick Minchin, a former Australian consul-general in New York, uses a speech marking the latest release of cabinet papers to air his doubts about the "alleged" Flight 77 crash into the Pentagon during the September 11 terror attacks.</summary>
-    <category term="Federal Parliament"/>
-    <category term="Government and Politics"/>
-    <published>2026-12-31T13:56:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/how-australia-celebrated-nye-2027/107527760</id>
-    <title>How Australia celebrated New Year's Eve and welcomed 2027</title>
-    <updated>2026-12-31T13:17:55+00:00</updated>
-    <author>
-      <name>Jeremy Cook</name>
-    </author>
-    <content type="html"><![CDATA[<p>From backyard parties to quiet nights reflecting, here are some of the unique ways Australians rang in the new year and the aspirations they hope will shape 2027.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/how-australia-celebrated-nye-2027/107527760"/>
-    <summary>From backyard parties to quiet nights reflecting, here are some of the unique ways Australians rang in the new year and the aspirations they hope will shape 2027.</summary>
-    <category term="Community and Cultural Events"/>
-    <category term="Arts, Culture and Entertainment"/>
-    <category term="Human Interest"/>
-    <published>2026-12-31T13:17:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/us-rapper-future-accused-of-raping-ex-girlfriend/107548552</id>
-    <title>US rapper Future accused of raping ex-girlfriend</title>
-    <updated>2026-12-31T09:14:11+00:00</updated>
-    <content type="html"><![CDATA[<p>US rapper Future is accused of raping and assaulting an ex-girlfriend over several years, including when she was pregnant with his child.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/us-rapper-future-accused-of-raping-ex-girlfriend/107548552"/>
-    <summary>US rapper Future is accused of raping and assaulting an ex-girlfriend over several years, including when she was pregnant with his child.</summary>
-    <category term="Sexual Offences"/>
-    <category term="Arts, Culture and Entertainment"/>
-    <category term="Music"/>
-    <published>2026-12-31T09:14:11+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/dozens-buried-in-indian-kashmir-avalanche/107548572</id>
-    <title>Dozens dead after avalanche hits Indian Kashmir Valley</title>
-    <updated>2026-12-31T08:38:58+00:00</updated>
-    <author>
-      <name>Bhat Burhan</name>
-    </author>
-    <content type="html"><![CDATA[<p>Officials say a rescue operation is underway and they there are coordinating with teams on the ground to facilitate relief operations.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/dozens-buried-in-indian-kashmir-avalanche/107548572"/>
-    <summary>Officials say a rescue operation is underway and they there are coordinating with teams on the ground to facilitate relief operations.</summary>
-    <category term="Avalanches"/>
-    <published>2026-12-31T08:38:58+00:00</published>
   </entry>
 </feed>

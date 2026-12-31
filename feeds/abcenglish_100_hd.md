@@ -1,8 +1,48 @@
-### Bushfire burning near Tasmanian hike contained, track to re-open
+### Cooler change on the way for south-east Queensland
+
+*2026-12-31 21:17｜Jason Dasey, Liam Walsh, and Emma Johnson*
+
+Temperatures are set to ease across south-east Queensland this weekend after a sweltering New Year's Day, while the state's north braces for potentially heavy rainfall from two tropical lows.
+
+標籤：Weather
+
+
+---
+### The shift towards ditching doomscrolling in favour of real-world connections
+
+*2026-12-31 21:14｜Gemma Ferguson*
+
+Looking to escape addictive social media algorithms, Australians are increasingly ditching their screens and embracing in-person hobbies like crafts and sports to foster more meaningful connections in the real world.
+
+標籤：Hobbies、Wellbeing、Social Media、Friendship
+
+
+---
+### What these unsealed 1996 documents reveal about Queensland
+
+*2026-12-31 21:14｜Alex Brewster*
+
+The cabinet documents were originally sealed in 1996. Today, they shed light on the decision-making processes of the Borbidge government.
+
+標籤：State and Territory Government、History
+
+
+---
+### E-tagging for sheep and goats among changes in agriculture in 2027
+
+*2026-12-31 21:00｜Rio Davis*
+
+Electronic tagging of all sheep and goats nationwide comes into effect today, as well as new targets for foreign investment.
+
+標籤：Agriculture、Sheep Farming、Goat Farming、Trade、Beef Cattle Farming
+
+
+---
+### Bushfire burning near Tasmanian hike contained, track to reopen
 
 *2026-12-31 20:48｜Meg Whitfield*
 
-A bushfire sparked by a band of dry lightning in the state's remote south-west has been contained, allowing a multi-day hiking track to be re-opened to new walkers.
+A bushfire sparked by a band of dry lightning in the state's remote south-west has been contained, allowing a multi-day hiking track to be reopened to new walkers.
 
 標籤：Bushfires
 
@@ -30,7 +70,7 @@ Adam Forde's immediate future as Cairns Taipans coach is up in the air after he 
 ---
 ### The world welcomes in 2027 with fireworks and celebrations
 
-*2026-12-31 20:26｜Thomas Morgan*
+*2026-12-31 20:26｜Thomas Morgan and Scout Wallen*
 
 From far-flung islands in the Pacific to some of the world's biggest metropolises, revellers farewelled 2026 and celebrated the start of a new year.
 
@@ -118,7 +158,7 @@ Former world number one Iga Świątek will play the Brisbane International for t
 
 
 ---
-### Welcome to the year 2570! Or is it 2019?
+### Why some countries are not waking up to 2027
 
 *2026-12-31 18:44｜Erin Handley*
 
@@ -168,7 +208,7 @@ Michele Scriva was a key figure in the early days of Melbourne's mafia, but the 
 
 
 ---
-### Childhood dementia among conditions causing kids to lose skills they once had
+### Experts push for greater awareness around childhood developmental regression
 
 *2026-12-31 18:07｜Alexandra Alvaro*
 
@@ -205,43 +245,3 @@ Just days after leaving his post with the Socceroos, Tony Popovich confirms his 
 It's budget night in 2006, and a bombshell is coming. Even the finance minister is in the dark.
 
 標籤：Federal Government、Government and Politics、Federal Parliament
-
-
----
-### Howard cabinet minister Minchin questions 9/11 Pentagon terror attack
-
-*2026-12-31 13:56｜Lexie Jeuniewic*
-
-Nick Minchin, a former Australian consul-general in New York, uses a speech marking the latest release of cabinet papers to air his doubts about the "alleged" Flight 77 crash into the Pentagon during the September 11 terror attacks.
-
-標籤：Federal Parliament、Government and Politics
-
-
----
-### How Australia celebrated New Year's Eve and welcomed 2027
-
-*2026-12-31 13:17｜Jeremy Cook*
-
-From backyard parties to quiet nights reflecting, here are some of the unique ways Australians rang in the new year and the aspirations they hope will shape 2027.
-
-標籤：Community and Cultural Events、Arts, Culture and Entertainment、Human Interest
-
-
----
-### US rapper Future accused of raping ex-girlfriend
-
-*2026-12-31 09:14*
-
-US rapper Future is accused of raping and assaulting an ex-girlfriend over several years, including when she was pregnant with his child.
-
-標籤：Sexual Offences、Arts, Culture and Entertainment、Music
-
-
----
-### Dozens dead after avalanche hits Indian Kashmir Valley
-
-*2026-12-31 08:38｜Bhat Burhan*
-
-Officials say a rescue operation is underway and they there are coordinating with teams on the ground to facilitate relief operations.
-
-標籤：Avalanches

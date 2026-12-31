@@ -2924,6 +2924,8 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2Fb5baddd22f1973627e2ea8f00fd4150a.jpg&q=75"></div>
 
+<div align="center"><img src="https://selangorkini.my/wp-content/uploads/2025/07/ekonomi.jpg"></div>
+
 配合马来西亚日，《雪兰莪媒体》特别推出 《婚育渐远，人口新局》系列专题，从多个层面剖析马来西亚人口结构变化。一连五天的报道，将带你走进数字背后的故事，听见家庭与国家人口变化所带来的局面和挑战。
 
 随着人口结构的变化，马来西亚未来的政治版图将迎来新的考验。学者认为，随着土著人口比例逐渐增加，而华裔与印裔人口逐步下降，各政党要赢得选民支持，必须更加注重跨族群的共同议题。
@@ -3442,7 +3444,29 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F06%2F001.jpg&q=75"></div><p align="center"><em>假期去哪儿？雪邦12必玩打卡点 等你来嗨翻！</em></p>
 
+<div align="center"><img src="https://selangorkini.my/zh-hans/wp-content/uploads/2025/06/%E9%9B%AA%E9%82%A6%E9%BB%84%E9%87%91%E6%B5%B7%E5%B2%B8%E9%98%BF%E7%93%A6%E5%B0%BC%E5%BA%A6%E5%81%87%E6%9D%91-500x323.jpg"></div>
+
+<div align="center"><img src="https://selangorkini.my/zh-hans/wp-content/uploads/2025/06/%E9%9B%AA%E9%82%A6H%E7%81%AB%E9%BE%99%E6%9E%9C%E7%94%9F%E6%80%81%E5%9B%AD-500x330.jpg"></div>
+
+<div align="center"><img src="https://selangorkini.my/zh-hans/wp-content/uploads/2025/06/%E8%B5%9B%E5%9F%8E-Tamarind-Square.jpg"></div>
+
+<div align="center"><img src="https://selangorkini.my/zh-hans/wp-content/uploads/2025/06/%E8%B5%9B%E5%9F%8E%E6%B9%96%E5%85%AC%E5%9B%AD-500x333.jpg"></div>
+
+<div align="center"><img src="https://selangorkini.my/zh-hans/wp-content/uploads/2025/06/%E8%B5%9B%E5%9F%8E%E6%B8%85%E7%9C%9F%E5%AF%BA-500x341.jpg"></div>
+
+<div align="center"><img src="https://selangorkini.my/zh-hans/wp-content/uploads/2025/06/%E9%9B%AA%E9%82%A6%E5%9B%BD%E9%99%85%E8%B5%9B%E9%81%93%EF%BC%88SIC%EF%BC%89-500x366.jpg"></div>
+
+<div align="center"><img src="https://selangorkini.my/zh-hans/wp-content/uploads/2025/06/%E5%B3%87%E7%9C%BC%E6%8B%89%E6%B5%AA%E6%B5%B7%E6%BB%A9-500x267.jpg"></div>
+
+<div align="center"><img src="https://selangorkini.my/zh-hans/wp-content/uploads/2025/06/%E5%9F%8E%E3%81%AE%E5%86%9C%E5%9C%BA-500x362.jpg"></div>
+
+<div align="center"><img src="https://selangorkini.my/zh-hans/wp-content/uploads/2025/06/IOI-City%E8%B4%AD%E7%89%A9%E5%B9%BF%E5%9C%BA-500x281.jpg"></div>
+
+<div align="center"><img src="https://selangorkini.my/zh-hans/wp-content/uploads/2025/06/%E6%B2%99%E7%99%BB%E5%A4%A7%E9%A9%AC%E5%86%9C%E4%B8%9A%E5%8D%9A%E8%A7%88%E5%85%AC%E5%9B%AD-500x258.jpg"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F06%2FFarm-Fresh-%40-UPM-500x333.jpg&q=75"></div>
+
+<div align="center"><img src="https://selangorkini.my/zh-hans/wp-content/uploads/2025/06/%E4%B8%89%E4%BA%95%E5%A5%A5%E7%89%B9%E8%8E%B1%E6%96%AF%E8%B4%AD%E7%89%A9%E5%9F%8E%EF%BC%8D%E5%90%89%E9%9A%86%E5%9D%A1%E5%9B%BD%E9%99%85%E6%9C%BA%E5%9C%BA-500x281.jpg"></div>
 
 坐落在雪州南部的雪邦完美融合了迷人的自然风光、现代气息和丰富的文化遗产，是州内旅游宣传活动中最全方位、最值得一游的地区之一。
 
