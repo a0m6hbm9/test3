@@ -2,13 +2,13 @@
 
 *2027-01-01｜黄佳琪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb3affece989a9650f755624dfc31e969334337ee58e66aa28b5de3c89f86efcd%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>年度滨海湾跨年烟花汇演从晚上10时30分起，分四个时段在滨海湾水域上空绽放，一场比一场绚丽。每当烟花腾空而起，现场公众纷纷举起手机拍摄，原本的谈笑声顿时化为此起彼伏的惊叹声。 （吴先邦摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbe6ddd79a57d257444c226e42775a38fe428a5fc3d91d94d8633b022cb1f6321%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>年度滨海湾跨年烟花汇演从晚上10时30分起，分四个时段在滨海湾水域上空绽放，一场比一场绚丽。 （李冠卫摄）</em></p>
 
-有人祈愿国家昌盛、身体健康，有人盼望鼓起勇气迎接新机遇，也有人许下“成为某人的首选”这一简单而浪漫的心愿。零时钟声敲响，璀璨烟花照亮滨海湾夜空，万千公众带着各自的期许，在漫天花火中告别2026年，迎接2027年。
+有人祈愿国家昌盛、身体健康，有人盼望鼓起勇气迎接新机遇，也有人许下“成为某人的首选”这一简单而浪漫的心愿。零时零分，璀璨烟花照亮滨海湾夜空，万千公众带着各自期许，在漫天花火中告别2026年，迎接2027年。
 
 新一年，新期许。滨海湾跨年倒数活动的主办方首次邀请公众通过线上表格分享新年愿望，并于星期四（12月31日）跨年夜，将这些心愿投影在滨海湾水域的浮动荧幕上，与现场公众分享。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1f19e7c566668127f70a7fbf1fcdb44fee9728bcbbb568f999dd7c286fe612e7&q=75"></div><p align="center"><em>不少公众一家大小参与滨海湾跨年倒数活动，迎接新一年的到来。（李冠卫摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8b10d52f52fbc5da72d7414c003675f9ec5010d5e147003cac23317f39fabbe6&q=75"></div><p align="center"><em>不少公众一家大小参与滨海湾跨年倒数活动，迎接新一年的到来。（李冠卫摄）</em></p>
 
 “我希望新加坡永远昌盛，而我也永远健康”“但愿2027年将是我鼓起勇气、迎接新机遇的那一年”“我希望通过我的陶艺作品，向大众展示自闭症患者的能力”……一句句或朴实、或充满抱负的心愿，为庆典增添几分温情。
 
@@ -20,7 +20,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F535e03b5e7b3f22ab3f3e990fc99e852b5e77dd5f8ea433fa6a4ce7167c5207c&q=75"></div><p align="center"><em>兀兰海滨公园跨年倒数首燃烟花 新柔地铁轨道为背景迎2027</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F205ae86cd5db64b303e540ab69346f8f90d67432128e915f215bcf4a3ee82707&q=75"></div><p align="center"><em>年度滨海湾跨年烟花汇演从晚上10时30分起，分四个时段在滨海湾水域上空绽放，一场比一场绚丽。每当烟花腾空而起，现场公众纷纷举起手机拍摄，原本的谈笑声顿时化为此起彼伏的惊叹声。（吴先邦摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F205ae86cd5db64b303e540ab69346f8f90d67432128e915f215bcf4a3ee82707&q=75"></div><p align="center"><em>每段烟花汇演间隔二三十分钟，其间现场播放轻快音乐，浮动荧幕继续展示公众的新年愿望，让众人在欢乐与期待中迎接新一年的到来。（吴先邦摄）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd597fbeb480bcb8d97f798bf8b9b722a77e06fb874067deb6532ba98197a65e7&q=75"></div><p align="center"><em>滨海湾跨年倒数活动夜空，呈现以宝可梦为主题的无人机灯光表演。（李冠卫摄）</em></p>
 
 在国际学校担任行政人员的洪欣仪（25岁）受访时说，现场气氛热烈，但人潮相当拥挤，她于是趁两段烟花汇演之间的空档，到商场内稍作休息。她认为，新年未必要许下多么宏大的愿望，只愿大家平安安好。
 
@@ -30,9 +32,11 @@
 
 16岁学生叶忆慧通过社交媒体得知，滨海湾一带除了有烟花汇演，还有名为“PACX Night”的嘉年华式活动，于是与一群朋友相约到场品尝美食、倒数跨年。她的新年愿望是顺利通过O水准会考，进入心仪的初级学院。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9f5a749f2635541d12c0a8e361981b79f420aec910951626979c9824696e93ea&q=75"></div><p align="center"><em>年度滨海湾跨年烟花汇演从晚上10时30分起，分四个时段在滨海湾水域上空绽放，一场比一场绚丽。每当烟花腾空而起，现场公众纷纷举起手机拍摄，原本的谈笑声顿时化为此起彼伏的惊叹声。（吴先邦摄）</em></p>
+
 滨海湾烟花汇演向来是本地跨年庆典的重头戏。主办方市区重建局今年首次推出线上直播，让公众无论是在家中，还是身处异国他乡，都能共赏滨海湾烟花，一起迎接新年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf483d808aca75b2915a361936eca23e1fcccf590ded9e7551b5a4ae253e3a36&q=75"></div><p align="center"><em>每段烟花汇演间隔二三十分钟，其间现场播放轻快音乐，浮动荧幕继续展示公众的新年愿望，让众人在欢乐与期待中迎接新一年的到来。（陈斌勤摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf483d808aca75b2915a361936eca23e1fcccf590ded9e7551b5a4ae253e3a36&q=75"></div><p align="center"><em>每当烟花腾空而起，现场公众纷纷举起手机拍摄，原本的谈笑声顿时化为此起彼伏的惊叹声。（陈斌勤摄）</em></p>
 
 45岁的工程师陈启明为了避开拥挤人潮，加上连日来细雨绵绵，决定留在家中观看直播。“感谢主办方提供倒数直播，让大家无论身在何处，都能欣赏烟花、一起迎新年。提交新年愿望的环节，也让大家更有参与感。”
 
@@ -140,7 +144,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe08edf8b3e95d96eb2b4dcae434d6f1d2be6e33fc8534c3733514a46146efb72%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>千架无人机在加冷盆地上空幻化成一轮皎洁的明月，点点光芒汇聚成梦幻星海，引得现场公众纷纷仰首观赏、举起手机拍摄。这是加冷汇跨年倒数活动首次呈献无人机灯光秀，为岁末夜空增添别样光彩。 （关俊威摄）</em></p>
 
-千架无人机腾空而起，在加冷夜空幻化成月亮、星海和国家体育场；柔佛海峡畔，数千名公众齐聚兀兰海滨公园，守候跨年烟花。从加冷到兀兰，人们与亲友相聚，在欢声笑语中告别2026年，迎接新的一年。
+千架无人机腾空而起，在加冷夜空幻化成月亮、星海和国家体育场；柔佛海峡畔，上万名公众齐聚兀兰海滨公园，守候跨年烟花。从加冷到兀兰，人们与亲友相聚，在欢声笑语中告别2026年，迎接新的一年。
 
 不过，兀兰的烟花汇演出现小插曲，不仅延迟约八分钟登场，演出时间也比原定的短。
 
@@ -205,6 +209,8 @@
 “父母行动不便，坐着轮椅，很难参加义顺在草地上举办的跨年活动。我们希望能待到午夜看烟花，不过如果老人家累了，就得提早回家。”
 
 公园的另一处，35岁的家庭主妇夕京（Shikin）与丈夫及亲属一行10人，在凉亭里摆开丰盛的食物，享受大家庭聚餐的欢乐时光。他们下午4时30分就到场占位，原本只想野餐跨年，得知还有烟花表演，更是喜出望外。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F893257fcfb1d1a57c2ac44be93ed75c9827361fce77dd4af591434cd31aa54bb&q=75"></div><p align="center"><em>一些公众在勿洛蓄水池路一带欣赏无人机灯光秀，迎接新的一年。（陈渊庄摄）</em></p>
 
 標籤：无人机、烟花、加冷、跨年、跨年倒数、兀兰、新柔地铁
 

@@ -1,3 +1,13 @@
+### Tony Popovic named coach of South Korean team after Socceroos exit
+
+*2026-12-31 16:43*
+
+Popovich confirmed the move after resigning as Socceroos coach this week.
+
+標籤：Sport
+
+
+---
 ### The 2006 super 'surprise' that shocked the finance minister
 
 *2026-12-31 14:10｜Lexie Jeuniewic*
@@ -235,13 +245,3 @@ Police say the woman alleged she was using a rideshare service when the driver t
 In a statement to the ASX, Woolworths puts the cost of the early December cyber attack on the retailer at $1 billion.
 
 標籤：Cyber Crime、Cyber Security、Supermarkets、Company News、Retail Industry
-
-
----
-### Australia welcomes 2027 with fireworks, foodie feasts and more
-
-*2026-12-31 01:36*
-
-New Year's Eve revellers swarmed to Sydney Harbour for the city's world-famous fireworks show and a concert from Icehouse.
-
-標籤：New Year、Arts Events

@@ -78,11 +78,11 @@ Costs will remain high following a sharp rise in January, energy consultancy Cor
 
 
 ---
-### The dogs that survived a house of 'horror' and found loving homes
+### Wildcats breed in England for first time in a century
 
-*2026-12-31 00:03*
+*2026-12-31 16:30*
 
-Ten of the 83 dogs rescued from a house in Tickhill reunited for a special play date in Bawtry.
+The critically endangered species has been spotted after being released in Somerset in 2025.
 
 
 ---
@@ -230,11 +230,11 @@ The payout for Denise Coates, who founded the firm in 2000, comes as profits dro
 
 
 ---
-### Cardiff blood cancer patients isolate for weeks with just a commode
+### The dogs that survived a house of 'horror' and found loving homes
 
-*2026-12-31 06:08*
+*2026-12-31 00:03*
 
-The hospital risks losing accreditation for specialist blood cancer treatment if improvements are not made.
+Ten of the 83 dogs rescued from a house in Tickhill reunited for a special play date in Bawtry.
 
 
 ---
@@ -286,11 +286,11 @@ A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome
 
 
 ---
-### Man Utd have clicked under Pochettino - Mainoo
+### Real Madrid agree to sign Gabriel on three-year deal
 
-*2026-12-31 12:00*
+*2026-12-31 16:28*
 
-It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally "clicked".
+Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.
 
 
 ---

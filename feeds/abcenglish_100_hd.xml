@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-31T14:10:15+00:00</updated>
+  <updated>2026-12-31T16:43:02+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/tony-popovic-south-korea/107548838</id>
+    <title>Tony Popovic named coach of South Korean team after Socceroos exit</title>
+    <updated>2026-12-31T16:43:02+00:00</updated>
+    <content type="html"><![CDATA[<p>Popovich confirmed the move after resigning as Socceroos coach this week.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/tony-popovic-south-korea/107548838"/>
+    <summary>Popovich confirmed the move after resigning as Socceroos coach this week.</summary>
+    <category term="Sport"/>
+    <published>2026-12-31T16:43:02+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/the-2006-super-surprise-that-shocked-the-finance-minister/107507444</id>
     <title>The 2006 super 'surprise' that shocked the finance minister</title>
@@ -348,17 +359,5 @@
     <category term="Company News"/>
     <category term="Retail Industry"/>
     <published>2026-12-31T01:39:03+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/australia-celebrates-events-fireworks-for-2026-27-new-years-eve/107544430</id>
-    <title>Australia welcomes 2027 with fireworks, foodie feasts and more</title>
-    <updated>2026-12-31T01:36:02+00:00</updated>
-    <content type="html"><![CDATA[<p>New Year's Eve revellers swarmed to Sydney Harbour for the city's world-famous fireworks show and a concert from Icehouse.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/australia-celebrates-events-fireworks-for-2026-27-new-years-eve/107544430"/>
-    <summary>New Year's Eve revellers swarmed to Sydney Harbour for the city's world-famous fireworks show and a concert from Icehouse.</summary>
-    <category term="New Year"/>
-    <category term="Arts Events"/>
-    <published>2026-12-31T01:36:02+00:00</published>
   </entry>
 </feed>
