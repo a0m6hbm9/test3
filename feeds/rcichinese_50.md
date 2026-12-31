@@ -1596,7 +1596,7 @@ Former Conservative MP Kenny Chiu reads through former governor general David Jo
 
 人權組織 加拿大香港之友 （Canadian Friends of Hong Kong, CFHK）表示退出加拿大對外國干涉的公開調查，理由是它對三名被指與中國過從甚密的政客參與及盤問證人的資格，表示嚴重關切。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fyuen-pau-woo.jpg&q=75"></div><p align="center"><em>卑詩省參議員胡元豹（Yuen Pau Woo）。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/yuen-pau-woo.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>卑詩省參議員胡元豹（Yuen Pau Woo）。</em></p>
 
 胡元豹稱，在沒有足夠證據下假設加拿大中文媒體的帖子是外國干預的例子，損害了加拿大新聞媒體的聲譽。 照片：La Presse canadienne / Justin Tang
 
@@ -1604,7 +1604,7 @@ Former Conservative MP Kenny Chiu reads through former governor general David Jo
 
 卑詩省參議員胡元豹（Yuen Pau Woo）對2021年兩份聯邦選舉監測報告的結果表示質疑，認為當中指中國政府針對保守黨議員的指控沒有根據。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fyuesheng-wang-proces-espionnage.JPG&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/yuesheng-wang-proces-espionnage.JPG?w=800&ssl=1&quality=75"></div>
 
 王躍生的代表律師馬丁（Gary Martin）在聆訊后與王的伴侶交談。 照片：La Presse canadienne / Ryan Remiorz
 
@@ -1658,7 +1658,7 @@ CSIS前副局長瓊斯（Alan Jones）表示，加拿大處理國家安全問題
 
 維吾爾維權項目（Uyghur Rights Advocacy Project）的聲明說： 維吾爾維權項目拒絕參與一個旨在調解（Reconcile）外國干擾的程序，這程序抬高了同謀而且從中受益的個人。委員會袒護受爭議的外國代理人，對受跨國鎮壓的受害人卻亳無保障，暴露出調查的系統性失調。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmarie-josee-hogue-3686.JPG&q=75"></div><p align="center"><em>外國干擾加拿大選舉公開聽證（PIFI）調查專員霍格（Marie-Josée Hogue）。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/marie-josee-hogue-3686.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>外國干擾加拿大選舉公開聽證（PIFI）調查專員霍格（Marie-Josée Hogue）。</em></p>
 
 1月29日，外國干擾加拿大選舉公開聽證（PIFI）調查專員霍格（Marie-Josée Hogue）在第一天的聽證會上。 照片：The Canadian Press / Adrian Wyld
 
@@ -1666,7 +1666,7 @@ CSIS前副局長瓊斯（Alan Jones）表示，加拿大處理國家安全問題
 
 本周聽證焦點：如何公開討論涉及國家安全的機密信息，及如何在聽證過程中傳達這些信息？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcanada-chine-drapeau.jpg&q=75"></div><p align="center"><em>加拿大和中國的國旗。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/canada-chine-drapeau.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大和中國的國旗。</em></p>
 
 2022 年僑務辦另一名前雇員已曾因類似理由被加拿大視為不可入境。 照片：pool/afp via getty images / JASON LEE
 
@@ -1676,7 +1676,7 @@ CSIS前副局長瓊斯（Alan Jones）表示，加拿大處理國家安全問題
 
 中國僑務辦一名工作了十一年的前雇員，去年六月被加拿大驅逐出境， 理由是她曾隸屬的機構 一直涉及針對中國在加拿大目標人物及團體的間諜活動 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjennifer-may-canada-chine.jpg&q=75"></div><p align="center"><em>加拿大駐華大使梅倩琳（Jennifer May）。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/jennifer-may-canada-chine.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大駐華大使梅倩琳（Jennifer May）。</em></p>
 
 加拿大駐華大使梅倩琳（Jennifer May）認為，外國干擾調查將使中國政府深感不安。 照片：Twitter / Jennifer May
 
@@ -1766,7 +1766,7 @@ Marie-Josée Hogue 照片：Université de Sherbrooke
 
 加拿大安全情報局（CSIS）提醒北方因紐特社區，中俄等國的投資可能會讓它們在加拿大獲得從事干預活動的據點。而因紐特人領袖則希望能獲得更詳細的相關信息，以幫助他們作出正確的決策。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Flion-quartier-chinois-chinatown-montreal.jpg&q=75"></div><p align="center"><em>唐人街石獅子。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/lion-quartier-chinois-chinatown-montreal.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>唐人街石獅子。</em></p>
 
 蒙特利爾市唐人街。 照片：Radio-Canada / Ivanoh Demers
 
@@ -1826,7 +1826,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 加拿大外交部星期三（8月9日）發表聲明，稱在微信上發現了大量攻擊保守黨議員莊文浩（Michael Chong）的虛假信息。莊文浩隨后發表聲明，批評政府在外國干預問題上措施不力，并再次呼吁政府就此進行公開調查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Frcmp-69045.JPG&q=75"></div><p align="center"><em>one policeman</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/rcmp-69045.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>one policeman</em></p>
 
 皇家騎警正就加拿大的中國警務站展開調查。 照片：La Presse canadienne / DARRYL DYCK
 
@@ -1970,7 +1970,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 加拿大外長喬美蘭（Mélanie Joly）星期一下午發表聲明說，加拿大政府決定宣布中國外交官趙巍為不受歡迎的人。這意味著他被要求限期離境。喬美蘭在聲明中說。加拿大不會容忍對其內部事務的任何形式的外國干涉。驅逐趙巍的決定是經過慎重考慮后作出的。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fessentiels-info%2F16x9%2Ftrudeau-xi.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/essentiels-info/16x9/trudeau-xi.jpg?w=800&ssl=1&quality=75"></div>
 
 11月16日，習近平與特魯多在二十國峰會上短暫交談的一段視頻，引發國際關注和解讀。 照片：Radio-Canada / 視頻截圖
 
@@ -2018,7 +2018,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 他批評聯邦政府就此進行的公眾咨詢不透明，沒有清晰的立法時間線，沒有跨黨派咨詢。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fbrouillard-parlement-ottawa.JPG&q=75"></div><p align="center"><em>加拿大議會山。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/brouillard-parlement-ottawa.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大議會山。</em></p>
 
 加拿大議會山。 照片：La Presse canadienne / Adrian Wyld
 
@@ -2072,7 +2072,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 加拿大媒體《環球郵報》獲得的一份談話錄音顯示，加拿大華人聯合總會（CCSA）和加拿大華人社團聯席會（CACA）的會長人選必須通過中國駐溫哥華總領事館的政治審查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ftrudeau-20230404.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/trudeau-20230404.png?w=800&ssl=1&quality=75"></div>
 
 特魯多政府被催促允許兩個調查外國選舉干預指的機構查閱內閣文件。 照片：La Presse canadienne / Chris Young
 
@@ -2186,7 +2186,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 華裔活動人士批評警方做法：如果兩個華人服務中心最終被關閉，這對社區是個悲劇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmayor-ken-sim.png&q=75"></div><p align="center"><em>沈觀健</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mayor-ken-sim.png?w=800&ssl=1&quality=75"></div><p align="center"><em>沈觀健</em></p>
 
 溫哥華市長沈觀健 照片：Justine Boulin/CBC News
 
@@ -2316,7 +2316,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 據加拿大環球新聞報道，來自多倫多的自由黨議員董晗鵬 (Han Dong) 在2019年大選中得到過中國駐多倫多總領館的幫助，加拿大安全情報局為此曾建議自由黨取消他的候選人資格。加拿大總理特魯多星期一（2月27日）回應說，誰能做一個黨的候選人不是由安全部門來決定的，這一點對一個自由民主社會非常重要。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Felections-federales-charlottetown-ipe-voter-bureau-vote-election.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/elections-federales-charlottetown-ipe-voter-bureau-vote-election.jpg?w=800&ssl=1&quality=75"></div>
 
 選民投票。 照片：La Presse canadienne / Nathan Rochford
 
@@ -2344,13 +2344,13 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 前加拿大駐華大使馬大維（David Mulroney）不久前做客加拿大智庫 公民參與中心 的《 焦點對話 （新窗口） 》，分析加拿大的對華政策。他認為，特魯多在中國問題上的天真導致加拿大在面對中國的咄咄逼人時格外脆弱。他的尖銳可能令特魯多和中國方面都感到惱怒。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fstation-police-chine-markham.jpg&q=75"></div><p align="center"><em>建筑物。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/station-police-chine-markham.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>建筑物。</em></p>
 
 . 照片：CBC
 
 西班牙人權組織 保護衛士 所披露的關于海外中國警務站的信息在加拿大引起了關注。有安全專家表示，中國政府對加拿大的滲透行動實際上范圍很廣，并且已經進行多年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fchinese-police-stations.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/chinese-police-stations.jpeg?w=800&ssl=1&quality=75"></div>
 
 安大略省萬錦市被懷疑用作中國警務服務站的兩處建筑，而中國政府否認這些服務站違反了加拿大法律。 照片：Radio-Canada / Yan Liang / RCI
 
@@ -2366,7 +2366,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 為了保護家人，蔣佳冀在很長時間里避免公開發表自己的看法。但是，最近有關中國在加拿大境內進行干涉活動的報道促使他打破了沉默。加拿大皇家騎警對大多地區的三個中國 警務站 的調查尤其使他受到震動。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjustin-trudeau-halifax-85621.JPG&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/justin-trudeau-halifax-85621.JPG?w=800&ssl=1&quality=75"></div>
 
 加拿大總理特魯多。 照片：The Canadian Press / Riley Smith
 
@@ -2376,19 +2376,19 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 環球新聞此前引用多個匿名消息來源報道說，加拿大安全情報官員今年1月份向特魯多匯報，中國政府采取各種手段滲透、干預加拿大。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fambassade-chine-canada-ottawa.jpg&q=75"></div><p align="center"><em>中國大使館。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/ambassade-chine-canada-ottawa.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國大使館。</em></p>
 
 中國駐加拿大大使館。 照片：La Presse canadienne / Sean Kilpatrick
 
 據加拿大環球新聞（Global News）報道，有消息來源稱，多倫多華裔商人魏成義目前處于兩項獨立調查中，這兩項調查都和加拿大情報官員今年一月份的一系列報告和備忘錄有關。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fpierre-poilievre-parti-conservateur-canada-chambre-communes-disposition-derogation.JPG&q=75"></div><p align="center"><em>保守黨領袖。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/pierre-poilievre-parti-conservateur-canada-chambre-communes-disposition-derogation.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>保守黨領袖。</em></p>
 
 保守黨領袖普瓦列弗爾。 照片：La Presse canadienne / Adrian Wyld
 
 加拿大保守黨領袖普瓦列弗爾（Pierre Poilievre）星期三（11月9日）表示，總理特魯多沒能有效防范中國對加拿大民主體制的威脅，因此該黨議員正在推動成立一個跨黨派委員會對他進行調查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fforeign-interference-20230.png&q=75"></div><p align="center"><em>新聞發布會。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/foreign-interference-20230.png?w=800&ssl=1&quality=75"></div><p align="center"><em>新聞發布會。</em></p>
 
 加拿大總理特魯多在新聞發布會上。 照片： (Sean Kilpatrick/The Canadian Press)
 
@@ -2396,7 +2396,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 加拿大總理特魯多星期一（11月7日）表示，中國等國想方設法對加拿大民主體制和機構進行干擾。加拿大政府已經采取有力措施加以防范，正與情報部門合作以加強維護國家安全，并將繼續作出必要的投入和改變來捍衛加拿大人的權利、自由和價值觀。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-premiere%2F16x9%2Fmlarge-juneau-katsuya.png&q=75"></div><p align="center"><em>朱諾-卡蘇亞。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-premiere/16x9/mlarge-juneau-katsuya.png?w=800&ssl=1&quality=75"></div><p align="center"><em>朱諾-卡蘇亞。</em></p>
 
 前加拿大安全情報局官員米歇爾.朱諾-卡蘇亞。 照片：Radio-Canada / Olivier Lalande
 

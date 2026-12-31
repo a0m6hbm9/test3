@@ -1,3 +1,23 @@
+### Hungary: Man shoots dead 9-year-old Roma girl
+
+*2026-12-31 13:45*
+
+A man suspected of posting racist threats on social media shot and killed a 9-year-old Roma girl in western Hungary. Prime Minister Peter Magyar has described the ‌attack as "incomprehensible."
+
+標籤：News
+
+
+---
+### India's space start-ups struggle to lift off commercially
+
+*2026-12-31 13:02*
+
+A growing start-up sector and rising investment have yet to make India a major force in the global space market.
+
+標籤：World
+
+
+---
 ### Russia, Ukraine exchange 350 POWs each in latest swap
 
 *2026-12-31 12:27*
@@ -165,26 +185,6 @@ German Chancellor Friedrich Merz said the country should be proud of how its peo
 Fireworks have celebrated peace, projected power and inspired awe. But the pyrotechnic mixture within emerged from an unlikely pursuit: the search for eternal life.
 
 標籤：Culture
-
-
----
-### Israel strikes northern Lebanon over alleged Hezbollah weapons
-
-*2026-12-30 20:22*
-
-Israel's military says it struck a Hezbollah weapons shipment in a civilian vehicle in northern Lebanon. The attack follows a series of Israeli strikes that Lebanon's president called a "dangerous escalation."
-
-標籤：News
-
-
----
-### Snap faces multimillion-dollar payout over youth addiction claims
-
-*2026-12-30 19:50*
-
-Snapchat's parent company, Snap Inc., will pay up to $500 million to settle a teen social media addiction lawsuit. The agreement includes daily screen time limits and stronger parental controls.
-
-標籤：News
 
 
 ---

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-31T09:14:11+00:00</updated>
+  <updated>2026-12-31T13:56:57+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,37 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/nick-minchin-questions-september-11-pentagon-attack/107511332</id>
+    <title>Howard cabinet minister Minchin questions 9/11 Pentagon terror attack</title>
+    <updated>2026-12-31T13:56:57+00:00</updated>
+    <author>
+      <name>Lexie Jeuniewic</name>
+    </author>
+    <content type="html"><![CDATA[<p>Nick Minchin, a former Australian consul-general in New York, uses a speech marking the latest release of cabinet papers to air his doubts about the "alleged" Flight 77 crash into the Pentagon during the September 11 terror attacks.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/nick-minchin-questions-september-11-pentagon-attack/107511332"/>
+    <summary>Nick Minchin, a former Australian consul-general in New York, uses a speech marking the latest release of cabinet papers to air his doubts about the "alleged" Flight 77 crash into the Pentagon during the September 11 terror attacks.</summary>
+    <category term="Federal Parliament"/>
+    <category term="Government and Politics"/>
+    <published>2026-12-31T13:56:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/how-australia-celebrated-nye-2027/107527760</id>
+    <title>How Australia celebrated New Year's Eve and welcomed 2027</title>
+    <updated>2026-12-31T13:17:55+00:00</updated>
+    <author>
+      <name>Jeremy Cook</name>
+    </author>
+    <content type="html"><![CDATA[<p>From backyard parties to quiet nights reflecting, here are some of the unique ways Australians rang in the new year and the aspirations they hope will shape 2027.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/how-australia-celebrated-nye-2027/107527760"/>
+    <summary>From backyard parties to quiet nights reflecting, here are some of the unique ways Australians rang in the new year and the aspirations they hope will shape 2027.</summary>
+    <category term="Community and Cultural Events"/>
+    <category term="Arts, Culture and Entertainment"/>
+    <category term="Human Interest"/>
+    <published>2026-12-31T13:17:55+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-31/us-rapper-future-accused-of-raping-ex-girlfriend/107548552</id>
     <title>US rapper Future accused of raping ex-girlfriend</title>
@@ -304,12 +335,12 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-31/australia-celebrates-events-fireworks-for-2026-27-new-years-eve/107544430</id>
-    <title>New Year's Eve parties in full swing as Australia prepares to welcome 2027</title>
+    <title>Australia welcomes 2027 with fireworks, foodie feasts and more</title>
     <updated>2026-12-31T01:36:02+00:00</updated>
-    <content type="html"><![CDATA[<p>New Year's Eve parties around Australia are in full swing, as revellers swarmed to Sydney Harbour for the city's world-famous fireworks show and a concert from Icehouse.
+    <content type="html"><![CDATA[<p>New Year's Eve revellers swarmed to Sydney Harbour for the city's world-famous fireworks show and a concert from Icehouse.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-31/australia-celebrates-events-fireworks-for-2026-27-new-years-eve/107544430"/>
-    <summary>New Year's Eve parties around Australia are in full swing, as revellers swarmed to Sydney Harbour for the city's world-famous fireworks show and a concert from Icehouse.</summary>
+    <summary>New Year's Eve revellers swarmed to Sydney Harbour for the city's world-famous fireworks show and a concert from Icehouse.</summary>
     <category term="New Year"/>
     <category term="Arts Events"/>
     <published>2026-12-31T01:36:02+00:00</published>
@@ -328,31 +359,5 @@
     <category term="State and Territory Government"/>
     <category term="State and Territory Elections"/>
     <published>2026-12-31T01:25:34+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/nt-katherine-crime-spree-stolen-vehicles/107544994</id>
-    <title>Man moving to Top End has car and possessions stolen, destroyed</title>
-    <updated>2026-12-31T00:49:08+00:00</updated>
-    <author>
-      <name>Courtney Barrett Peters</name>
-    </author>
-    <content type="html"><![CDATA[<p>At least a dozen cars have been stolen across the Top End in the past week, with one man "gutted" his prized ute was rolled and destroyed.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/nt-katherine-crime-spree-stolen-vehicles/107544994"/>
-    <summary>At least a dozen cars have been stolen across the Top End in the past week, with one man "gutted" his prized ute was rolled and destroyed.</summary>
-    <category term="Youth Crime"/>
-    <category term="Crime"/>
-    <published>2026-12-31T00:49:08+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/gucci-leaked-comments-fallout-explained/107547082</id>
-    <title>How an internal meeting about Gucci's 'tough time' made things much worse</title>
-    <updated>2026-12-31T00:32:51+00:00</updated>
-    <content type="html"><![CDATA[<p>Italian fashion brand Gucci and its parent company Kering are fielding a public relations disaster after videos from a closed-door meeting were leaked to the public.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/gucci-leaked-comments-fallout-explained/107547082"/>
-    <summary>Italian fashion brand Gucci and its parent company Kering are fielding a public relations disaster after videos from a closed-door meeting were leaked to the public.</summary>
-    <category term="Retail Industry"/>
-    <published>2026-12-31T00:32:51+00:00</published>
   </entry>
 </feed>

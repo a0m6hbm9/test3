@@ -202,39 +202,11 @@ Beliau turut memaklumkan pihaknya sedang meneliti kemungkinan membawa masuk pema
 
 
 ---
-### Harga RON97, RON95 tanpa subsidi dan diesel kekal hingga 6 Jan
-
-*2026-12-30 13:00｜Bernama*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F06%2Fstand-with-hoses-for-refueling-cars-at-a-gas-stati-2026-03-19-22-09-34-utc.jpg&q=75"></div>
-
-KUALA LUMPUR, 30 Dis: Harga runcit petrol RON97, RON95 tanpa subsidi dan diesel tanpa subsidi kekal masing-masing pada RM3.70, RM3.37 dan RM4.22 seliter bagi tempoh 31 Dis ini hingga 6 Jan 2027.
-
-Kementerian Kewangan (MOF) dalam kenyataan hari ini memaklumkan harga berkenaan ditetapkan berdasarkan formula Mekanisme Harga Automatik (APM).
-
-Menurut MOF, sepanjang tempoh pengiraan APM, harga petrol serantau meningkat sedikit manakala harga diesel menyederhana susulan peningkatan stok produk petroleum pertengahan.
-
-“Harga minyak mentah Brent turut mengalami turun naik dipengaruhi perkembangan bekalan global dan risiko gangguan penghantaran petroleum. Ketidaktentuan geopolitik yang berterusan dijangka mempengaruhi pergerakan harga petroleum dunia pada awal 2027,” menurut kenyataan itu.
-
-Sementara itu, MOF memaklumkan kerajaan terus menyalurkan subsidi bahan api bersasar bagi melindungi pengguna yang layak daripada kesan turun naik harga petroleum global.
-
-Menurut kementerian itu, kerajaan menanggung subsidi RON95 sebanyak RM1.38 seliter menerusi program BUDI MADANI RON95 (BUDI95), bersamaan 41 peratus daripada harga tanpa subsidi.
-
-“Bagi BUDI Diesel, subsidi berjumlah RM2.12 seliter, bersamaan 50 peratus daripada harga tanpa subsidi. Pengguna yang layak boleh membeli RON95 atau diesel bersubsidi melalui BUDI95 atau BUDI Diesel menggunakan MyKad, tertakluk pada had kelayakan bulanan,” menurut kenyataan itu.
-
-Selain itu, harga diesel bersubsidi menerusi Sistem Kawalan Diesel Bersubsidi (SKDS) ditetapkan pada RM2.15 seliter, manakala harga petrol menerusi Sistem Kawalan Petrol Bersubsidi (SKPS) ialah RM2.05 seliter.
-
-MOF memaklumkan kerajaan MADANI akan terus melindungi rakyat dan perniagaan daripada kesan turun naik harga melalui subsidi bahan api bersasar, selain memastikan bekalan bahan api negara kekal mencukupi.
-
-Menerusi Belanjawan 2027, subsidi bahan api dijangka berjumlah kira-kira RM40 bilion.-TVS
-
-
----
 ### Jambatan kayu siap dibaik pulih, bantu lancarkan aliran air
 
 *2026-12-31 04:18｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-82.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-82.jpg?w=800&ssl=1&quality=75"></div>
 
 SIBU, 31 Dis: Kerja-kerja membaik pulih sebuah jambatan kayu di kawasan Bawang Assan telah siap dilaksanakan bagi menangani masalah struktur jambatan serta menambah baik sistem perparitan di kawasan berkenaan.
 
@@ -251,6 +223,24 @@ Lau berkata, pembaikan itu bukan sahaja menangani masalah struktur jambatan, mal
 Beliau turut merakamkan penghargaan kepada JPS Sibu atas kerjasama erat dan komitmen yang diberikan dalam menangani permasalahan dibangkitkan penduduk.
 
 Katanya, beliau bersama pasukannya akan terus mendengar maklum balas rakyat, mengambil tindakan susulan serta bekerjasama rapat dengan agensi kerajaan berkaitan bagi menambah baik persekitaran kehidupan masyarakat setempat.
+
+
+---
+### Tuanku Muhriz tarik balik darjah kebesaran, pingat sembilan individu
+
+*2026-12-31 03:11｜更新：2026-12-31 03:12｜Bernama*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/04/FW1558011_NS05_23042026_DUN_NS.jpg?w=800&ssl=1&quality=75"></div>
+
+SEREMBAN, 31 Dis: Yang Dipertuan Besar Negeri Sembilan Tuanku Muhriz Tuanku Munawir menitahkan penarikan balik darjah kebesaran dan pingat negeri yang dikurniakan kepada sembilan individu berkuat kuasa serta-merta.
+
+Antara individu terbabit ialah beberapa pemimpin adat Negeri Sembilan.
+
+Pendaftar Darjah Datuk Mohd Zafir Ibrahim dalam kenyataan hari ini berkata ia melibatkan kurniaan Pingat Jasa Kebaktian (PJK), Pingat Khidmat Cemerlang Masyarakat (PMC), Ahli Setia Negeri Sembilan (ANS) dan Darjah Setia Negeri Sembilan (DNS) kepada Mohamad Azmi Abd Aziz, Rusli Abdullah (ANS) dan Amrus Alias (DNS).
+
+Yang turut terlibat ialah Raja Izzuddin Raja Sirajuddin (ANS, DNS), Berahan Ujang (PJK), Zainul Ariffin Abd Aziz (PJK, PMC), Mahadi Muhamad Dom (PJK), Abdul Rahman Sabtu (PJK, PMC) dan Abdul Khalid Ujang (PJK, PMC, ANS).
+
+Mohd Zafir berkata keputusan itu dibuat bagi memelihara kebesaran, kemuliaan dan kehormatan Institusi Diraja Negeri Sembilan. -TVS
 
 
 ---
@@ -411,28 +401,6 @@ Katanya, beliau bersama pasukannya akan terus mendengar maklum balas rakyat, men
 “愿我们的餐桌上，永远能为多一位客人留个位置。”
 
 最后，黄鸿圣代表南市全体市议员、管理层及工作人员，祝愿全体居民及家人2027年新年快乐。
-
-
----
-### Permainan tradisional perlu terus diwarisi generasi muda
-
-*2026-12-30 13:16｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-7.58.18-PM.jpeg&q=75"></div>
-
-DARO, 30 Dis: Penganjuran sukaneka berteraskan permainan tradisional mampu memelihara warisan budaya masyarakat, selain memastikan ia tidak dilupakan generasi muda.
-
-Timbalan Menteri di Jabatan Premier Sarawak (Integriti dan Ombudsman), Dr Safiee Ahmad, berkata program seumpama itu wajar diteruskan kerana turut menyemai semangat kerjasama, toleransi dan persefahaman dalam kalangan masyarakat.
-
-“Pendekatan ini penting bagi memastikan permainan tradisional terus diwarisi dan tidak ditelan zaman, selain memberi pendedahan kepada generasi muda mengenai budaya serta cara hidup masyarakat dahulu,” katanya.
-
-Beliau berkata demikian ketika menyempurnakan Majlis Penangguhan Sukaneka Warisan 2.0 Persekutuan Perkumpulan Wanita (PPWS) 2026 anjuran PPWS Kampung Lemang Pek, di sini, hari ini.
-
-Safiee berkata, penganjuran program berkenaan turut membuka peluang kepada penyertaan cawangan PPWS lain, selain menghimpunkan masyarakat pelbagai peringkat umur.
-
-Katanya, aktiviti riadah seumpama itu juga mampu menggalakkan masyarakat mengamalkan gaya hidup aktif dan sihat.
-
-“Saya berharap program ini dapat diteruskan sebagai acara tahunan bagi memperkukuh hubungan kemasyarakatan, memupuk perpaduan serta memastikan warisan permainan tradisional terus dipelihara untuk generasi akan datang,” katanya.
 
 
 ---

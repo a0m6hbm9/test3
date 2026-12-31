@@ -1,8 +1,8 @@
-### At least 28 dead and dozens missing after avalanche buries Kashmir village
+### At least 31 dead and dozens missing after avalanche buries Kashmir village
 
-*2026-12-31 11:19*
+*2026-12-31 13:29*
 
-At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.
+Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.
 
 
 ---
@@ -62,19 +62,19 @@ The world's longest managed coastal path is having to be moved inland because of
 
 
 ---
-### Household energy bills forecast to fall in spring - but by just 1%
-
-*2026-12-31 09:21*
-
-Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.
-
-
----
 ### Teen dies and eight in hospital after Dudley car and bus crash
 
 *2026-12-31 12:31*
 
 The 17-year-old driver died, while another teenager and five bus passengers were seriously injured.
+
+
+---
+### Household energy bills forecast to fall in spring - but by just 1%
+
+*2026-12-31 09:21*
+
+Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.
 
 
 ---
@@ -278,6 +278,14 @@ Life takes a sudden turn. Two strangers find love and joy while living with Park
 
 
 ---
+### Farke signs new Leeds deal until 2029
+
+*2026-12-31 13:59*
+
+Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.
+
+
+---
 ### Man Utd have clicked under Pochettino - Mainoo
 
 *2026-12-31 12:00*
@@ -307,14 +315,6 @@ England batter Asa Tribe reveals he could have lost some sight in his right eye 
 *2026-12-31 09:00*
 
 What better way to bring in 2027 than by testing your knowledge on all things sport in 2026?
-
-
----
-### A sliding-doors moment - so will the real Liverpool now stand up?
-
-*2026-12-31 00:58*
-
-Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.
 
 
 ---

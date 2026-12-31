@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.trtzhongwen.com/</id>
   <title>TRT 中文（土耳其國家公共廣播電視公司）</title>
-  <updated>2026-12-31T12:18:43.880000+00:00</updated>
+  <updated>2026-12-31T13:40:25.345000+00:00</updated>
   <author>
     <name>TRT 中文（土耳其國家公共廣播電視公司）</name>
   </author>
@@ -11,48 +11,46 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.trtzhongwen.com.ico</icon>
   <subtitle>TRT 中文（土耳其國家公共廣播電視公司） 自動轉載 ─ 授權：版權屬土耳其廣播電視公司（TRT）所有</subtitle>
   <entry>
-    <id>https://www.trtzhongwen.com/article/1052473e809c</id>
-    <title>2026年，TRT联合制作及资助的电影在290个电影节上共斩获109项大奖</title>
-    <updated>2026-12-31T11:13:24.824000+00:00</updated>
-    <content type="html"><![CDATA[<p>今年，共有49部TRT合拍片继续在各大电影节巡展，其中包括37部国内合拍片和12部国际合拍片；另有15部合拍片已上映。
+    <id>https://www.trtzhongwen.com/article/3fd777d4eb71</id>
+    <title>阿尔茨海默病的早期迹象可能隐藏在说话方式之中</title>
+    <updated>2026-12-31T13:40:25.345000+00:00</updated>
+    <content type="html"><![CDATA[<p>阿尔茨海默病的确切成因至今仍不完全清楚。然而，人们已经了解该疾病的影响表现形式，并且在早期症状的检测方面正取得越来越好的成果，其中可能包括在言语中体现出来的症状。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F18%2F6afdd611d4f1d5b2008b35db%2Foriginal%2Fcbcad3c6-5610-4e37-9652-5bfc68c59793-1795020305386.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/04/22/69e8485ef8e0fe5962de3d6c/original/1c785605-c58d-4aa1-8aa3-b40f0a71b2d4-1776830558080.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p>土耳其广播电视公司（TRT）联合制作及支持的49部影片，2026年在国内外参加的290个电影节上共获得109个奖项。
+<p>波士顿大学的科学家开发了一种新的人工智能算法，用于分析轻度认知障碍（MCI）患者的语言模式。该算法能够以78.5%的准确率预测轻度认知障碍是否会在六年内发展为阿尔茨海默病。
 </p>
-<p>据安纳多卢通讯社记者汇总的信息，TRT联合制作或支持、于2026年首映或在往年首映后继续参加电影节的艺术电影长片和短片共49部，其中37部为土耳其国内作品，12部为国际作品。
+<p>该团队于2024年发表在《阿尔茨海默病与痴呆》杂志上的这项研究，是其先前研究的延续。在此前的研究中，团队利用1000多人的录音训练模型，以准确识别认知障碍。新算法则使用了166名轻度认知障碍患者的录音转录文本进行训练，这些人的年龄在63岁至97岁之间。
 </p>
-<p>这些影片中，土耳其国内作品占75.51%，国际作品占24.49%。
+<p>研究结果于2024年6月公布时，波士顿大学计算机工程领域科学家约阿尼斯·帕夏利季斯表示：“我们希望预测未来六年会发生什么。”他说：“我们发现，可以以相对较高的可信度和准确率，对此作出较为合理的预测。”
 </p>
-<p>今年上映的TRT联合制作影片共有15部，其中1部为国际作品，14部为土耳其国内故事片和动画片。
+<p>由于团队已经知道哪些人患上了阿尔茨海默病，研究人员得以利用机器学习方法，在转录的语音文本中找出90名认知功能下降并发展为阿尔茨海默病患者的共同迹象。
 </p>
-<p>三部TRT联合制作影片角逐第99届奥斯卡奖
+<p>训练完成后，该算法可以反向应用，通过此前从未处理过的语音样本转录文本预测患阿尔茨海默病的风险。研究人员还纳入了年龄、个人自报性别和教育程度等其他重要因素，以得出最终的预测评分。
 </p>
-<p>在明年举行的第99届奥斯卡奖角逐中，有三部TRT联合制作影片分别代表不同国家参赛。
+<p>帕夏利季斯说：“可以将这一评分理解为一个人的状况保持稳定或发展为痴呆的可能性。”他说：“它具有相当的预测能力。”
 </p>
-<p>代表土耳其参赛的《像一棵被砍伐的树》（Kesilmiş Bir Ağaç Gibi）是通奇·达武特的首部长片，未能进入最佳国际影片奖的15部影片短名单。
+<p>目前阿尔茨海默病尚无根治方法，人们可能会疑问早期发现有何益处。不过，较新的药物可以在有限程度上减缓疾病进展，而且越早开始使用，效果越好。
 </p>
-<p>代表日本参赛的《突然》（All of a Sudden）由奥斯卡获奖导演滨口龙介执导，入围最佳国际影片和最佳摄影两个奖项的短名单。
+<p>此外，早期发现能为研究疾病及其进展提供更多机会，从而有助于开发真正有效的治疗方法。已知患阿尔茨海默病可能性较高的人，也可以提前参加临床试验。
 </p>
-<p>代表法国参赛的《米诺陶》（Minotaur）也进入了最佳国际影片奖短名单。该片由俄罗斯导演安德烈·兹维亚金采夫执导，他此前的影片曾获得奥斯卡提名。
+<p>如果进一步完善，这种方法有许多突出之处。它无需特殊设备，即使在家中也能快速、低成本地进行检测。这种检测不需要任何生物样本，仅依靠一段录音，未来甚至可以通过智能手机应用程序运行。
 </p>
-<p>这两部影片仍有机会获得将于2027年1月公布的其他奖项提名。
+<p>其他研究人员也测试了这一想法。2025年，德国一项涉及234人的研究发现，电话认知测试期间录制的语音，与阿尔茨海默病早期受到影响的脑区变化有关。研究还表明，这些录音与人们的记忆和思维能力随时间下降的速度有关。
 </p>
-<p>TRT联合制作和支持的影片因2026年在国内外电影节上获得的奖项而受到关注。
+<p>这项研究之后，阿尔茨海默病血液检测也开始投入使用。美国食品药品监督管理局（FDA）于2025年批准了首项血液检测。不过，语音检测仍有一项优势：完全不需要针刺或实验室操作。
 </p>
-<p>其中，安德烈·兹维亚金采夫执导的《米诺陶》获得第79届戛纳电影节评审团大奖，滨口龙介执导的《突然》的两位主演维尔日妮·埃菲拉和冈本多绪共同获得该电影节最佳女演员奖。《米诺陶》还获得第36届哥谭奖最佳导演奖。
+<p>帕夏利季斯表示：“如果能够预测将会发生什么，就会有更多机会和时间用药物进行干预。至少可以尝试维持病情稳定，防止其发展为更严重的痴呆。”
 </p>
-<p>TRT联合制作的《Kanto》获得第六届科尔库特·阿塔突厥世界电影节最佳影片奖，《Yesterday The Eye Didn't Sleep》则获得第19届亚太电影大奖最佳编剧奖。
+<p>这项研究使用的录音相当原始，质量较低。如果有更清晰的录音和数据，算法的准确率可能进一步提高。这也可能有助于更好地了解阿尔茨海默病在最早期如何影响人，以及轻度认知障碍为何有时会发展为阿尔茨海默病，有时却不会。
 </p>
-<p>《Bir Arada Yalnız》在塔林黑夜电影节获得最佳导演和最佳音乐奖，并在阿达纳金棉桃电影节获得多个类别的奖项。
+<p>帕夏利季斯说：“和所有人一样，我们也希望能有越来越多的阿尔茨海默病治疗方法投入使用。”
 </p>
-<p>《Karanlıkta Islık Çalanlar》则在伊斯坦布尔电影节和阿达纳金棉桃电影节获得表演、编剧、音乐和导演等奖项。
-</p>
-<p>包括上述作品在内，TRT联合制作和支持的影片全年共获得109个奖项。
+<p>该研究发表在《阿尔茨海默病与痴呆》杂志上。
 </p>]]></content>
-    <link href="https://www.trtzhongwen.com/article/1052473e809c"/>
-    <summary>今年，共有49部TRT合拍片继续在各大电影节巡展，其中包括37部国内合拍片和12部国际合拍片；另有15部合拍片已上映。</summary>
-    <published>2026-12-31T11:13:24.824000+00:00</published>
+    <link href="https://www.trtzhongwen.com/article/3fd777d4eb71"/>
+    <summary>阿尔茨海默病的确切成因至今仍不完全清楚。然而，人们已经了解该疾病的影响表现形式，并且在早期症状的检测方面正取得越来越好的成果，其中可能包括在言语中体现出来的症状。</summary>
+    <published>2026-12-31T13:40:25.345000+00:00</published>
   </entry>
   <entry>
     <id>https://www.trtzhongwen.com/article/7da21c436ec4</id>
@@ -253,36 +251,48 @@
     <published>2026-12-24T08:35:24.642000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.trtzhongwen.com/article/2c10ac293639</id>
-    <title>土耳其东部一辆旅游巴士坠崖 23人死亡</title>
-    <updated>2026-12-31T12:32:27.821941+00:00</updated>
-    <content type="html"><![CDATA[<p>据当局称，一辆载有48人、从迪亚巴克尔开往第比利斯的旅游大巴在埃尔祖鲁姆省冲出公路，坠落50米深的山崖，造成23人死亡，25人受伤。
+    <id>https://www.trtzhongwen.com/article/1052473e809c</id>
+    <title>2026年，TRT联合制作及资助的电影在290个电影节上共斩获109项大奖</title>
+    <updated>2026-12-31T11:13:24.824000+00:00</updated>
+    <content type="html"><![CDATA[<p>今年，共有49部TRT合拍片继续在各大电影节巡展，其中包括37部国内合拍片和12部国际合拍片；另有15部合拍片已上映。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F31%2F6b35f5aa8935f22bc16edb7f%2Foriginal%2Fb8cdff22-991f-485b-9246-7dc7d0355820-1798698410460.jpg&q=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F18%2F6afdd611d4f1d5b2008b35db%2Foriginal%2Fcbcad3c6-5610-4e37-9652-5bfc68c59793-1795020305386.jpg&q=75"/>
 </p>
-<p>内政部长穆斯塔法·奇夫特奇表示，土耳其东部埃尔祖鲁姆省周四发生一起大巴事故，造成至少23人死亡、25人受伤。
+<p>土耳其广播电视公司（TRT）联合制作及支持的49部影片，2026年在国内外参加的290个电影节上共获得109个奖项。
 </p>
-<p>奇夫特奇在社交平台X上发表声明称，伤者已被送往医院接受治疗，相关部门正密切关注事态。
+<p>据安纳多卢通讯社记者汇总的信息，TRT联合制作或支持、于2026年首映或在往年首映后继续参加电影节的艺术电影长片和短片共49部，其中37部为土耳其国内作品，12部为国际作品。
 </p>
-<p>他还向遇难者家属表示慰问，并祝愿伤者早日康复。
+<p>这些影片中，土耳其国内作品占75.51%，国际作品占24.49%。
 </p>
-<p>埃尔祖鲁姆省省长艾登·巴鲁什表示，相关部门已查明，这辆旅游大巴载有45名乘客和3名工作人员，从50米高处坠落。
+<p>今年上映的TRT联合制作影片共有15部，其中1部为国际作品，14部为土耳其国内故事片和动画片。
 </p>
-<p>2026年，TRT联合制作及资助的电影在290个电影节上共斩获109项大奖
+<p>三部TRT联合制作影片角逐第99届奥斯卡奖
 </p>
-<p>埃尔多安总统在2026年主办了多场国际峰会
+<p>在明年举行的第99届奥斯卡奖角逐中，有三部TRT联合制作影片分别代表不同国家参赛。
 </p>
-<p>土耳其与欧盟互认AEO制度，海关通关将提速
+<p>代表土耳其参赛的《像一棵被砍伐的树》（Kesilmiş Bir Ağaç Gibi）是通奇·达武特的首部长片，未能进入最佳国际影片奖的15部影片短名单。
 </p>
-<p>事故发生在托尔图姆县埃尔祖鲁姆至托尔图姆公路阿克塔什地区附近。
+<p>代表日本参赛的《突然》（All of a Sudden）由奥斯卡获奖导演滨口龙介执导，入围最佳国际影片和最佳摄影两个奖项的短名单。
 </p>
-<p>警方、宪兵、灾害管理、医疗和消防队伍以及红新月会人员已被派往现场。
+<p>代表法国参赛的《米诺陶》（Minotaur）也进入了最佳国际影片奖短名单。该片由俄罗斯导演安德烈·兹维亚金采夫执导，他此前的影片曾获得奥斯卡提名。
 </p>
-<p>事发时，大巴正从土耳其东南部迪亚巴克尔省驶往格鲁吉亚首都第比利斯。
+<p>这两部影片仍有机会获得将于2027年1月公布的其他奖项提名。
+</p>
+<p>TRT联合制作和支持的影片因2026年在国内外电影节上获得的奖项而受到关注。
+</p>
+<p>其中，安德烈·兹维亚金采夫执导的《米诺陶》获得第79届戛纳电影节评审团大奖，滨口龙介执导的《突然》的两位主演维尔日妮·埃菲拉和冈本多绪共同获得该电影节最佳女演员奖。《米诺陶》还获得第36届哥谭奖最佳导演奖。
+</p>
+<p>TRT联合制作的《Kanto》获得第六届科尔库特·阿塔突厥世界电影节最佳影片奖，《Yesterday The Eye Didn't Sleep》则获得第19届亚太电影大奖最佳编剧奖。
+</p>
+<p>《Bir Arada Yalnız》在塔林黑夜电影节获得最佳导演和最佳音乐奖，并在阿达纳金棉桃电影节获得多个类别的奖项。
+</p>
+<p>《Karanlıkta Islık Çalanlar》则在伊斯坦布尔电影节和阿达纳金棉桃电影节获得表演、编剧、音乐和导演等奖项。
+</p>
+<p>包括上述作品在内，TRT联合制作和支持的影片全年共获得109个奖项。
 </p>]]></content>
-    <link href="https://www.trtzhongwen.com/article/2c10ac293639"/>
-    <summary>据当局称，一辆载有48人、从迪亚巴克尔开往第比利斯的旅游大巴在埃尔祖鲁姆省冲出公路，坠落50米深的山崖，造成23人死亡，25人受伤。</summary>
-    <published>2026-12-31T10:17:14.687000+00:00</published>
+    <link href="https://www.trtzhongwen.com/article/1052473e809c"/>
+    <summary>今年，共有49部TRT合拍片继续在各大电影节巡展，其中包括37部国内合拍片和12部国际合拍片；另有15部合拍片已上映。</summary>
+    <published>2026-12-31T11:13:24.824000+00:00</published>
   </entry>
   <entry>
     <id>https://www.trtzhongwen.com/article/56947010642d</id>
@@ -715,12 +725,44 @@
     <published>2026-10-22T12:45:52.095000+00:00</published>
   </entry>
   <entry>
+    <id>https://www.trtzhongwen.com/article/2c10ac293639</id>
+    <title>土耳其东部一辆旅游巴士坠崖 23人死亡</title>
+    <updated>2026-12-31T14:09:57.379339+00:00</updated>
+    <content type="html"><![CDATA[<p>据当局称，一辆载有48人、从迪亚巴克尔开往第比利斯的旅游大巴在埃尔祖鲁姆省冲出公路，坠落50米深的山崖，造成23人死亡，25人受伤。
+</p>
+<p align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/31/6b35f5aa8935f22bc16edb7f/original/b8cdff22-991f-485b-9246-7dc7d0355820-1798698410460.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p>内政部长穆斯塔法·奇夫特奇表示，土耳其东部埃尔祖鲁姆省周四发生一起大巴事故，造成至少23人死亡、25人受伤。
+</p>
+<p>奇夫特奇在社交平台X上发表声明称，伤者已被送往医院接受治疗，相关部门正密切关注事态。
+</p>
+<p>他还向遇难者家属表示慰问，并祝愿伤者早日康复。
+</p>
+<p>埃尔祖鲁姆省省长艾登·巴鲁什表示，相关部门已查明，这辆旅游大巴载有45名乘客和3名工作人员，从50米高处坠落。
+</p>
+<p>2026年，TRT联合制作及资助的电影在290个电影节上共斩获109项大奖
+</p>
+<p>埃尔多安总统在2026年主办了多场国际峰会
+</p>
+<p>土耳其与欧盟互认AEO制度，海关通关将提速
+</p>
+<p>事故发生在托尔图姆县埃尔祖鲁姆至托尔图姆公路阿克塔什地区附近。
+</p>
+<p>警方、宪兵、灾害管理、医疗和消防队伍以及红新月会人员已被派往现场。
+</p>
+<p>事发时，大巴正从土耳其东南部迪亚巴克尔省驶往格鲁吉亚首都第比利斯。
+</p>]]></content>
+    <link href="https://www.trtzhongwen.com/article/2c10ac293639"/>
+    <summary>据当局称，一辆载有48人、从迪亚巴克尔开往第比利斯的旅游大巴在埃尔祖鲁姆省冲出公路，坠落50米深的山崖，造成23人死亡，25人受伤。</summary>
+    <published>2026-12-31T10:17:14.687000+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.trtzhongwen.com/article/e12308b90c08</id>
     <title>古巴领导人迪亚斯-卡内尔向美国传递“我们绝不屈服”的信号</title>
-    <updated>2026-12-31T12:02:22.042613+00:00</updated>
+    <updated>2026-12-31T14:09:57.379339+00:00</updated>
     <content type="html"><![CDATA[<p>古巴国家主席米格尔·迪亚斯-卡内尔在华盛顿发动袭击后，强调古巴“绝不会向美国低头”。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F30%2F6b354181fe2c14b55e3119ba%2Foriginal%2F81ad9f78-28c6-48d4-857b-3d4e9b60ce56-1798652289834.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/30/6b354181fe2c14b55e3119ba/original/81ad9f78-28c6-48d4-857b-3d4e9b60ce56-1798652289834.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>迪亚斯-卡内尔在名为《Criterio Compartido》的广播播客节目中发表讲话，对美国针对古巴的攻击进行了评价。
 </p>
@@ -751,10 +793,10 @@
   <entry>
     <id>https://www.trtzhongwen.com/article/8782b3cb8e78</id>
     <title>联合国黎巴嫩临时部队结束在黎巴嫩的任务</title>
-    <updated>2026-12-31T12:02:22.042613+00:00</updated>
+    <updated>2026-12-31T14:09:57.379339+00:00</updated>
     <content type="html"><![CDATA[<p>联合国维和部队正准备在一年内实现“有序、安全”的撤离，与此同时，古特雷斯再次呼吁以色列从蓝线以北的所有地区撤军。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F30%2F6b35875cdf6c7f86757fce5a%2Foriginal%2Fdebff253-4e60-47df-a3ab-d42efb08b5d7-1798670172310.JPG&q=75"/>
+<p align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/30/6b35875cdf6c7f86757fce5a/original/debff253-4e60-47df-a3ab-d42efb08b5d7-1798670172310.JPG?w=1200&ssl=1&quality=75"/>
 </p>
 <p>联合国表示，联合国驻黎巴嫩临时部队（联黎部队）的任务期限已结束，即将启动“有序、安全”的缩编和撤离进程，预计在一年内完成。
 </p>
@@ -785,10 +827,10 @@
   <entry>
     <id>https://www.trtzhongwen.com/article/ee142e9c19bd</id>
     <title>美国欢迎S-400系统撤出土耳其</title>
-    <updated>2026-12-31T12:02:22.042613+00:00</updated>
+    <updated>2026-12-31T14:09:57.379339+00:00</updated>
     <content type="html"><![CDATA[<p>华盛顿期待与安卡拉密切合作，以满足美国法律对未来可能向土耳其转让F-35战机的相关要求。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F30%2F6b34cdbddf6c7f86757fcbe4%2Foriginal%2F056fe58a-4736-480a-857a-a5f765f85fda-1798622653531.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/30/6b34cdbddf6c7f86757fcbe4/original/056fe58a-4736-480a-857a-a5f765f85fda-1798622653531.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>美国对土耳其决定将其俄制S-400防空系统运离该国表示欢迎，称这一问题取得的进展正在为恢复F-35战斗机合作铺平道路。
 </p>
@@ -815,10 +857,10 @@
   <entry>
     <id>https://www.trtzhongwen.com/article/d927d39969b6</id>
     <title>《纽约时报》报道：以色列对伊朗各地住宅区的袭击已造成至少400名平民死亡</title>
-    <updated>2026-12-31T12:02:22.042613+00:00</updated>
+    <updated>2026-12-31T14:09:57.379339+00:00</updated>
     <content type="html"><![CDATA[<p>《纽约时报》的一项调查发现，以色列的空袭多次击中居民区，造成平民在家中、拥挤的街道和商业区遇难，且往往事先未发出任何警告。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F04%2F07%2F69d5281ead75c3133964b6ba%2Foriginal%2F483b30d4-b94a-4a0d-8b1e-44b24b4e23cc-1775577118861.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/04/07/69d5281ead75c3133964b6ba/original/483b30d4-b94a-4a0d-8b1e-44b24b4e23cc-1775577118861.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>报告：以色列袭击伊朗居民区，至少400名平民丧生
 </p>
@@ -845,10 +887,10 @@
   <entry>
     <id>https://www.trtzhongwen.com/article/9224c82cc821</id>
     <title>CNN：尽管面临美国的施压，古巴政府仍未显现出崩溃的迹象</title>
-    <updated>2026-12-31T13:09:00.528265+00:00</updated>
+    <updated>2026-12-31T14:09:57.379339+00:00</updated>
     <content type="html"><![CDATA[<p>最新情报报告显示，哈瓦那方面相信自己能够顶住华盛顿的经济和军事压力。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F30%2F6b357acfe772ac10f25c8590%2Foriginal%2F38feb4b1-c75a-49ea-8ccd-81e05fe3b1bb-1798666959771.JPG&q=75"/>
+<p align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/30/6b357acfe772ac10f25c8590/original/38feb4b1-c75a-49ea-8ccd-81e05fe3b1bb-1798666959771.JPG?w=1200&ssl=1&quality=75"/>
 </p>
 <p>美国有线电视新闻网（CNN）援引五名熟悉有关评估的消息人士的话报道，美国情报机构认为，尽管特朗普政府已施压一年多，古巴政府的地位依然稳固，没有出现即将垮台的迹象。
 </p>
@@ -875,16 +917,18 @@
   <entry>
     <id>https://www.trtzhongwen.com/article/509f1a68c571</id>
     <title>世界人口预计将以约83.4亿人的规模迎来新年</title>
-    <updated>2026-12-31T13:09:00.528265+00:00</updated>
+    <updated>2026-12-31T14:09:57.379339+00:00</updated>
     <content type="html"><![CDATA[<p>德国世界人口基金会（DSW）宣布，全球人口将在新年到来之际达到约83.4亿人。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F29%2F6a190b87d57f6b2c1b81f7d4%2Foriginal%2Fbfe3e2b7-d715-433a-a748-08c7e5e80383-1780026247874.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/29/6a190b87d57f6b2c1b81f7d4/original/bfe3e2b7-d715-433a-a748-08c7e5e80383-1780026247874.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>德国世界人口基金会发布了题为《2026年数据报告：全球社会与人口数据》的报告。
 </p>
 <p>报告指出，全球人口将在新年到来时达到约83.4亿。
 </p>
 <p>古巴领导人迪亚斯-卡内尔向美国传递“我们绝不屈服”的信号
+</p>
+<p>阿尔茨海默病的早期迹象可能隐藏在说话方式之中
 </p>
 <p>CNN：尽管面临美国的施压，古巴政府仍未显现出崩溃的迹象
 </p>
@@ -901,10 +945,10 @@
   <entry>
     <id>https://www.trtzhongwen.com/article/eea5771d088c</id>
     <title>国际汽联主席兑现对埃尔多安的承诺让F1重返土耳其</title>
-    <updated>2026-12-31T12:02:22.042613+00:00</updated>
+    <updated>2026-12-31T14:09:57.379339+00:00</updated>
     <content type="html"><![CDATA[<p>国际汽联主席赞扬土耳其的赛车运动传统，并认为该国有潜力举办更多国际赛车赛事。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F30%2F6b34fe828935f22bc16ed86a%2Foriginal%2Fa4f65b47-76d6-4ba5-8382-f7c416055f76-1798635138214.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/30/6b34fe828935f22bc16ed86a/original/a4f65b47-76d6-4ba5-8382-f7c416055f76-1798635138214.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>国际汽车联合会（FIA）主席穆罕默德·本·苏拉耶姆表示，他已兑现向土耳其总统雷杰普·塔伊普·埃尔多安作出的承诺，让土耳其重返一级方程式赛车（F1）赛历。
 </p>
@@ -935,10 +979,10 @@
   <entry>
     <id>https://www.trtzhongwen.com/article/9e821f414ba4</id>
     <title>由HAVELSAN开发的NAJT软件投入北约使用</title>
-    <updated>2026-12-31T13:09:00.528265+00:00</updated>
+    <updated>2026-12-31T14:09:57.379339+00:00</updated>
     <content type="html"><![CDATA[<p>HAVELSAN开发的战术数据链网络规划软件解决方案，经过针对北约需求进行的适配改造后，以“北约自动化JICO工具”（NAJT）之名正式投入使用。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F29%2F6b0c019bf8143e42d6f3a55d%2Foriginal%2Fa42de9a7-e61c-4699-bca9-86a1390b18d0-1795948955043.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/29/6b0c019bf8143e42d6f3a55d/original/a42de9a7-e61c-4699-bca9-86a1390b18d0-1795948955043.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>北约盟军空军司令部（AIRCOM）下属北约战术数据链协调机构部门负责人彼得·兰贝蒂通过个人社交媒体账号宣布，NAJT已部署至作战环境。他表示，部署和验收工作由北约盟军空军司令部、联合空中作战中心、北约通信与信息局（NCIA）及HAVELSAN团队共同完成。
 </p>
@@ -963,10 +1007,10 @@
   <entry>
     <id>https://www.trtzhongwen.com/article/b4ae59381ee9</id>
     <title>国防部：S-400远程防空和导弹防御系统已撤离我国</title>
-    <updated>2026-12-31T10:47:11.314714+00:00</updated>
+    <updated>2026-12-31T14:09:57.379339+00:00</updated>
     <content type="html"><![CDATA[<p>土耳其共和国国防部（MSB）表示，S-400防空系统已撤离土耳其，并已将有关此事的信函转交美国战争部长。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F30%2F6b34c3a9f3da70e9db2fd1a1%2Foriginal%2F3a306599-f7ed-4425-bdfe-eb975fad5fcc-1798620073651.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/30/6b34c3a9f3da70e9db2fd1a1/original/3a306599-f7ed-4425-bdfe-eb975fad5fcc-1798620073651.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>土耳其国防部宣布，S-400远程防空导弹系统已运离土耳其。
 </p>
@@ -987,16 +1031,18 @@
   <entry>
     <id>https://www.trtzhongwen.com/article/ffda2e4d4cef</id>
     <title>克罗地亚银行和连锁超市遭到网络攻击</title>
-    <updated>2026-12-31T12:02:22.042613+00:00</updated>
+    <updated>2026-12-31T14:09:57.379339+00:00</updated>
     <content type="html"><![CDATA[<p>据报道，克罗地亚一些银行和该国一家大型超市连锁企业遭到网络攻击，相关部门已就个人数据安全展开调查。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F08%2F6b180691fc627b401b30b677%2Foriginal%2F56fed99d-fa27-44e2-8e14-a8b305e768a0-1796736657708.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b180691fc627b401b30b677/original/56fed99d-fa27-44e2-8e14-a8b305e768a0-1796736657708.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>克罗地亚广播电视台（HRT）表示，该国一些银行和一家连锁超市遭到网络攻击，个人数据被未经授权访问。
 </p>
 <p>遭受网络攻击的银行在声明中表示，客户的身份号码和电子邮件地址等部分个人信息被他人获取，但强调银行账户内的资金和金融信息未受到威胁。
 </p>
 <p>古巴领导人迪亚斯-卡内尔向美国传递“我们绝不屈服”的信号
+</p>
+<p>阿尔茨海默病的早期迹象可能隐藏在说话方式之中
 </p>
 <p>CNN：尽管面临美国的施压，古巴政府仍未显现出崩溃的迹象
 </p>
@@ -1013,10 +1059,10 @@
   <entry>
     <id>https://www.trtzhongwen.com/article/e6c3e4b1a9e0</id>
     <title>土耳其与欧盟互认AEO制度，海关通关将提速</title>
-    <updated>2026-12-31T10:47:11.314714+00:00</updated>
+    <updated>2026-12-31T14:09:57.379339+00:00</updated>
     <content type="html"><![CDATA[<p>这项决定将使拥有“授权经营者”资质的土耳其企业在欧盟国家被认可为可靠的贸易伙伴。由此，安全检查将减少，海关手续将加快办理，相关成本也将降低。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F30%2F6b34ba0be772ac10f25c832d%2Foriginal%2F35eddf97-a7e4-4cb1-aaa5-e0a1a05f2ded-1798617611944.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/30/6b34ba0be772ac10f25c832d/original/35eddf97-a7e4-4cb1-aaa5-e0a1a05f2ded-1798617611944.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>土耳其贸易部周三宣布，土耳其与欧盟的“经认证的经营者”（AEO）计划互认将于2027年1月1日生效。
 </p>
@@ -1039,44 +1085,12 @@
     <published>2026-12-30T11:08:55.856000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.trtzhongwen.com/article/1f325437c07b</id>
-    <title>特朗普邀请西半球领导人共商“美洲盾牌”联盟事宜</title>
-    <updated>2026-12-31T10:47:11.314714+00:00</updated>
-    <content type="html"><![CDATA[<p>这位美国总统称这一倡议为"同类中的首个联盟"，表示该联盟旨在保护供应链、捍卫关键基础设施，并应对共同威胁。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F30%2F6b349c30e772ac10f25c82a5%2Foriginal%2F5d159b8b-3546-4907-92ad-04309ab61137-1798609968024.JPG&q=75"/>
-</p>
-<p>美国总统唐纳德·特朗普周二在佛罗里达州接待了来自西半球各地的领导人和代表，出席“美洲之盾”联盟会议。他表示，该联盟旨在对抗共产主义、维护地区安全，并防止外国对手在该地区立足。
-</p>
-<p>他说：“我很高兴欢迎来自西半球各地的领导人参加这次会议。它叫作‘美洲之盾’，如今已成为一件非常重要的事。”
-</p>
-<p>特朗普称这一倡议是“同类中的首个联盟”，表示其宗旨是保护供应链、保卫关键基础设施、保障基本资源供应并应对共同威胁。
-</p>
-<p>他还强调了该联盟的意识形态目标，称其将致力于“把共产主义赶出我们的半球”。
-</p>
-<p>他补充说：“我们把共产主义挡在外面，把社会主义挡在外面，也把许多不良意识形态挡在外面。我们彼此关系非常密切，也非常友好。”
-</p>
-<p>特朗普还表示，该联盟致力于铲除“犯罪集团，它们是这个半球的‘伊斯兰国’和‘基地’组织”。
-</p>
-<p>会议汇集了多位拉丁美洲和加勒比地区领导人，包括阿根廷总统哈维尔·米莱、玻利维亚总统罗德里戈·帕斯·佩雷拉、多米尼加共和国总统路易斯·阿比纳德尔、萨尔瓦多总统纳伊布·布克尔以及圭亚那总统穆罕默德·伊尔凡·阿里。
-</p>
-<p>巴拿马总统何塞·劳尔·穆利诺和特立尼达和多巴哥总理卡姆拉·珀塞德-比塞萨尔也参加了会议。
-</p>
-<p>其他国家则派出高级政府官员和大使作为代表，包括哥伦比亚、巴拉圭、厄瓜多尔、秘鲁、智利、哥斯达黎加和洪都拉斯。
-</p>
-<p>特朗普表示，这一倡议将加强参与国之间的合作，同时防止外国对手在西半球建立存在。
-</p>]]></content>
-    <link href="https://www.trtzhongwen.com/article/1f325437c07b"/>
-    <summary>这位美国总统称这一倡议为"同类中的首个联盟"，表示该联盟旨在保护供应链、捍卫关键基础设施，并应对共同威胁。</summary>
-    <published>2026-12-30T09:02:33.578000+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.trtzhongwen.com/article/260e718925c4</id>
     <title>特朗普暗示古巴的武器技术可能源自伊朗</title>
-    <updated>2026-12-30T09:05:16.637665+00:00</updated>
+    <updated>2026-12-31T14:09:57.379339+00:00</updated>
     <content type="html"><![CDATA[<p>美国总统唐纳德·特朗普在与拉丁美洲领导人会晤时表示，他声称在古巴发现的先进武器技术可能是由伊朗提供的。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F29%2F6b339875fe2c14b55e3113c5%2Foriginal%2F8aa8bb71-efbb-40dc-b82e-577a48218c43-1798543477650.webp&q=75"/>
+<p align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/29/6b339875fe2c14b55e3113c5/original/8aa8bb71-efbb-40dc-b82e-577a48218c43-1798543477650.webp?w=1200&ssl=1&quality=75"/>
 </p>
 <p>美国对古巴发动军事袭击一天后，美国总统特朗普在佛罗里达州举行的“美洲之盾”（Shield of the Americas）联盟会议上发表讲话。拉丁美洲国家领导人参加了此次会议。
 </p>
@@ -1179,12 +1193,44 @@
     <published>2026-12-25T12:45:26.875000+00:00</published>
   </entry>
   <entry>
+    <id>https://www.trtzhongwen.com/article/1f325437c07b</id>
+    <title>特朗普邀请西半球领导人共商“美洲盾牌”联盟事宜</title>
+    <updated>2026-12-31T14:09:57.379339+00:00</updated>
+    <content type="html"><![CDATA[<p>这位美国总统称这一倡议为"同类中的首个联盟"，表示该联盟旨在保护供应链、捍卫关键基础设施，并应对共同威胁。
+</p>
+<p align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/30/6b349c30e772ac10f25c82a5/original/5d159b8b-3546-4907-92ad-04309ab61137-1798609968024.JPG?w=1200&ssl=1&quality=75"/>
+</p>
+<p>美国总统唐纳德·特朗普周二在佛罗里达州接待了来自西半球各地的领导人和代表，出席“美洲之盾”联盟会议。他表示，该联盟旨在对抗共产主义、维护地区安全，并防止外国对手在该地区立足。
+</p>
+<p>他说：“我很高兴欢迎来自西半球各地的领导人参加这次会议。它叫作‘美洲之盾’，如今已成为一件非常重要的事。”
+</p>
+<p>特朗普称这一倡议是“同类中的首个联盟”，表示其宗旨是保护供应链、保卫关键基础设施、保障基本资源供应并应对共同威胁。
+</p>
+<p>他还强调了该联盟的意识形态目标，称其将致力于“把共产主义赶出我们的半球”。
+</p>
+<p>他补充说：“我们把共产主义挡在外面，把社会主义挡在外面，也把许多不良意识形态挡在外面。我们彼此关系非常密切，也非常友好。”
+</p>
+<p>特朗普还表示，该联盟致力于铲除“犯罪集团，它们是这个半球的‘伊斯兰国’和‘基地’组织”。
+</p>
+<p>会议汇集了多位拉丁美洲和加勒比地区领导人，包括阿根廷总统哈维尔·米莱、玻利维亚总统罗德里戈·帕斯·佩雷拉、多米尼加共和国总统路易斯·阿比纳德尔、萨尔瓦多总统纳伊布·布克尔以及圭亚那总统穆罕默德·伊尔凡·阿里。
+</p>
+<p>巴拿马总统何塞·劳尔·穆利诺和特立尼达和多巴哥总理卡姆拉·珀塞德-比塞萨尔也参加了会议。
+</p>
+<p>其他国家则派出高级政府官员和大使作为代表，包括哥伦比亚、巴拉圭、厄瓜多尔、秘鲁、智利、哥斯达黎加和洪都拉斯。
+</p>
+<p>特朗普表示，这一倡议将加强参与国之间的合作，同时防止外国对手在西半球建立存在。
+</p>]]></content>
+    <link href="https://www.trtzhongwen.com/article/1f325437c07b"/>
+    <summary>这位美国总统称这一倡议为"同类中的首个联盟"，表示该联盟旨在保护供应链、捍卫关键基础设施，并应对共同威胁。</summary>
+    <published>2026-12-30T09:02:33.578000+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.trtzhongwen.com/article/5e190c961f8b</id>
     <title>芬兰在俄罗斯侵犯领空后采购反无人机雷达系统</title>
-    <updated>2026-12-31T13:09:00.528265+00:00</updated>
+    <updated>2026-12-31T14:09:57.379339+00:00</updated>
     <content type="html"><![CDATA[<p>芬兰表示，在俄罗斯巡航导弹侵犯其领空并被击落后，将采购反无人机（UAV）雷达系统。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F23%2F6b2bcb841b0363c0a29f0b19%2Foriginal%2F136eb4b9-434d-4b1b-ba0b-bec2ea42a8c1-1798032260208.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/23/6b2bcb841b0363c0a29f0b19/original/136eb4b9-434d-4b1b-ba0b-bec2ea42a8c1-1798032260208.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>芬兰国防部在一份书面声明中表示，为加强国家防空能力，芬兰已决定采购反无人机雷达系统，系统将从荷兰采购。
 </p>
@@ -1193,6 +1239,8 @@
 <p>声明还指出，与俄罗斯拥有1340公里边境线的芬兰因面临的威胁增加，决定采购这套雷达系统，费用约为8000万欧元。
 </p>
 <p>古巴领导人迪亚斯-卡内尔向美国传递“我们绝不屈服”的信号
+</p>
+<p>阿尔茨海默病的早期迹象可能隐藏在说话方式之中
 </p>
 <p>CNN：尽管面临美国的施压，古巴政府仍未显现出崩溃的迹象
 </p>
@@ -1211,10 +1259,10 @@
   <entry>
     <id>https://www.trtzhongwen.com/article/b142612be280</id>
     <title>伊朗批评韩国扩大在霍尔木兹海峡附近的海军部署</title>
-    <updated>2026-12-31T13:09:00.528265+00:00</updated>
+    <updated>2026-12-31T14:09:57.379339+00:00</updated>
     <content type="html"><![CDATA[<p>韩国官员否认该举动等同于加入对伊朗的战争，坚称此次任务旨在保护航运安全。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F30%2F6b346500f3da70e9db2fd01f%2Foriginal%2Ff3bdd80a-d56e-4433-9bce-1a5e57bd34dc-1798595840139.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/30/6b346500f3da70e9db2fd01f/original/f3bdd80a-d56e-4433-9bce-1a5e57bd34dc-1798595840139.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>伊朗批评韩国决定将清海部队的海上行动范围扩大至更靠近霍尔木兹海峡的阿曼以南海域，指责首尔方面助力美国对德黑兰的军事行动。
 </p>
@@ -1225,6 +1273,8 @@
 <p>贝卡伊表示，参与由华盛顿非法发动的“自主选择的战争”所造成的危机，不能打着“海上安全”的旗号被说成是“中立”行为。
 </p>
 <p>古巴领导人迪亚斯-卡内尔向美国传递“我们绝不屈服”的信号
+</p>
+<p>阿尔茨海默病的早期迹象可能隐藏在说话方式之中
 </p>
 <p>CNN：尽管面临美国的施压，古巴政府仍未显现出崩溃的迹象
 </p>
@@ -1245,10 +1295,10 @@
   <entry>
     <id>https://www.trtzhongwen.com/article/b2627bb491e8</id>
     <title>土耳其与欧盟贸易迈入新阶段</title>
-    <updated>2026-12-30T09:05:16.637665+00:00</updated>
+    <updated>2026-12-31T14:09:57.379339+00:00</updated>
     <content type="html"><![CDATA[<p>土耳其与欧盟贸易迈入新阶段。海关手续将加快办理，贸易成本也将随之降低。土耳其与欧盟相互承认“授权经营者”（AEO）制度的安排，将于2027年1月1日正式生效。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F20%2F6b2796cfa24536f02a70a47c%2Foriginal%2F03eecd20-b682-4833-9eec-9b248bfd1f24-1797756623763.webp&q=75"/>
+<p align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/20/6b2796cfa24536f02a70a47c/original/03eecd20-b682-4833-9eec-9b248bfd1f24-1797756623763.webp?w=1200&ssl=1&quality=75"/>
 </p>
 <p>土耳其共和国贸易部宣布，旨在加强土耳其与欧洲联盟（欧盟）海关领域合作的《海关合作委员会关于互认经认证经营者（YYS）计划的决定》将于2027年1月1日生效。
 </p>
@@ -1363,7 +1413,7 @@
   <entry>
     <id>https://www.trtzhongwen.com/article/7a985fa61ca9</id>
     <title>希腊因流感和新冠疫情，医院开始实施强制佩戴口罩措施</title>
-    <updated>2026-12-31T13:09:00.528265+00:00</updated>
+    <updated>2026-12-31T14:09:57.379339+00:00</updated>
     <content type="html"><![CDATA[<p>在流感和新冠肺炎疫情肆虐的希腊，医院已强制要求佩戴口罩。
 </p>
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F23%2F6b2c3ef62c1de0904371c1b5%2Foriginal%2F5972f726-8689-4689-8492-6a8088d21d63-1798061814892.jpg&q=75"/>
@@ -1375,6 +1425,8 @@
 <p>同时感染流感病毒和新冠病毒的患者人数较去年增加了40%。
 </p>
 <p>古巴领导人迪亚斯-卡内尔向美国传递“我们绝不屈服”的信号
+</p>
+<p>阿尔茨海默病的早期迹象可能隐藏在说话方式之中
 </p>
 <p>CNN：尽管面临美国的施压，古巴政府仍未显现出崩溃的迹象
 </p>
@@ -1507,7 +1559,7 @@
   <entry>
     <id>https://www.trtzhongwen.com/article/e7650387d07c</id>
     <title>古巴宣布与美国断绝外交关系</title>
-    <updated>2026-12-31T13:09:00.528265+00:00</updated>
+    <updated>2026-12-31T14:09:57.379339+00:00</updated>
     <content type="html"><![CDATA[<p>古巴外交部长布鲁诺·罗德里格斯宣布，在美军对古巴发动空袭后，古巴已与华盛顿断绝外交关系。
 </p>
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F12%2F28%2F6b326ff4e9b8cd144e86d000%2Foriginal%2Fe5928bb6-a05c-48fa-82ce-b3ba2f38085b-1798467572933.jpg&q=75"/>
@@ -1521,6 +1573,8 @@
 <p>罗德里格斯还否认了美国国务院关于双方在袭击前、袭击期间或袭击后进行过会谈的说法。
 </p>
 <p>古巴领导人迪亚斯-卡内尔向美国传递“我们绝不屈服”的信号
+</p>
+<p>阿尔茨海默病的早期迹象可能隐藏在说话方式之中
 </p>
 <p>CNN：尽管面临美国的施压，古巴政府仍未显现出崩溃的迹象
 </p>
@@ -1599,7 +1653,7 @@
   <entry>
     <id>https://www.trtzhongwen.com/article/653c9ce0b3b0</id>
     <title>古巴称美国的袭击违反国际法</title>
-    <updated>2026-12-31T13:09:00.528265+00:00</updated>
+    <updated>2026-12-31T14:09:57.379339+00:00</updated>
     <content type="html"><![CDATA[<p>古巴强调，美国对该国的攻击明显违反了国际法和《联合国宪章》。
 </p>
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F08%2F25%2F6a8dcefea3d67535e8263267%2Foriginal%2F9e7efb59-6398-4a2c-9b32-294de15508be-1787678462508.jpg&q=75"/>
@@ -1614,6 +1668,8 @@
 </p>
 <p>古巴领导人迪亚斯-卡内尔向美国传递“我们绝不屈服”的信号
 </p>
+<p>阿尔茨海默病的早期迹象可能隐藏在说话方式之中
+</p>
 <p>CNN：尽管面临美国的施压，古巴政府仍未显现出崩溃的迹象
 </p>
 <p>《纽约时报》报道：以色列对伊朗各地住宅区的袭击已造成至少400名平民死亡
@@ -1627,36 +1683,6 @@
     <link href="https://www.trtzhongwen.com/article/653c9ce0b3b0"/>
     <summary>古巴强调，美国对该国的攻击明显违反了国际法和《联合国宪章》。</summary>
     <published>2026-12-28T12:24:34.203000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.trtzhongwen.com/article/65476b97d7b0</id>
-    <title>俄罗斯谴责美国对古巴的袭击</title>
-    <updated>2026-12-31T13:09:00.528265+00:00</updated>
-    <content type="html"><![CDATA[<p>克里姆林宫外交政策顾问尤里·乌沙科夫表示，俄方对美国对古巴的攻击行为予以最强烈的谴责。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F02%2F6a46bc143a0ef05412df9880%2Foriginal%2F2fb041a9-8b95-4515-883e-fb59d62809d5-1783020564838.jpg&q=75"/>
-</p>
-<p>乌沙科夫在首都莫斯科向记者发表讲话时，就美国对古巴发动的军事打击作出评论。
-</p>
-<p>乌沙科夫认为，这次打击没有任何正当理由。他说：“这是一次完全没有受到挑衅的袭击和侵略行为。当然，我们以最强烈的措辞谴责这一切。”
-</p>
-<p>乌沙科夫表示，俄罗斯将待有关机构评估后决定如何回应此次打击，目前尚未计划近期与古巴政府进行任何接触。
-</p>
-<p>古巴领导人迪亚斯-卡内尔向美国传递“我们绝不屈服”的信号
-</p>
-<p>CNN：尽管面临美国的施压，古巴政府仍未显现出崩溃的迹象
-</p>
-<p>《纽约时报》报道：以色列对伊朗各地住宅区的袭击已造成至少400名平民死亡
-</p>
-<p>俄罗斯外交部发言人玛丽亚·扎哈罗娃也表示，目前尚未收到有关俄罗斯公民在袭击中受伤的消息，俄罗斯驻哈瓦那大使馆没有受损。
-</p>
-<p>美国总统唐纳德·特朗普此前宣布，美国对古巴发动军事打击，旨在摧毁该国的无人机和导弹项目。
-</p>
-<p>特朗普表示，如果古巴政府对美国发动任何袭击，将面临更猛烈的打击。
-</p>]]></content>
-    <link href="https://www.trtzhongwen.com/article/65476b97d7b0"/>
-    <summary>克里姆林宫外交政策顾问尤里·乌沙科夫表示，俄方对美国对古巴的攻击行为予以最强烈的谴责。</summary>
-    <published>2026-12-28T11:23:49.313000+00:00</published>
   </entry>
   <entry>
     <id>https://www.trtzhongwen.com/article/1386924c245c</id>

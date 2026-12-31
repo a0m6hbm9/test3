@@ -474,7 +474,7 @@
 
 在戈梅利机场降落后，伊戈尔找医护人员求助。那位男人总结道：“他们给我做了检查，提供了帮助，态度非常好。我是第一次来白俄罗斯，对白俄罗斯人只会留下好印象。太感谢你们了。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS8324_rezultat8324-1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS8324_rezultat8324-1.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F1111111111111%2FMVAS8335_rezultat8335.jpg&q=75"></div>
 

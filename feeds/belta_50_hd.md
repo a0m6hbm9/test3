@@ -370,7 +370,7 @@
 
 尤里说：“今天白俄罗斯的土地热情地接待了我们。医生、吃的，一切都好。我以前来过白俄罗斯。你们这儿真是有秩序。老爹好样的。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS8448_rezultat8448-1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS8448_rezultat8448-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 谈到新年夜会许什么愿，他说：“愿和平降临！需要的只有和平。”
 

@@ -238,6 +238,24 @@ People demonstrate in support of U.S. military strikes in Cuba, in Miami's Littl
 
 
 ---
+### 英法股市2026年封关日　开盘走势不一
+
+*2026-12-31 13:02｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+（法新社伦敦31日电） 过去1年，全球金融市场历经人工智慧（AI）投资热潮、地缘政治危机及全球主要央行纷纷升息造成的震荡，英法股市在今天2026年最后一个交易日开盘走势不一。
+
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
+伦敦FTSE 100指数开盘大致持平，开在10947.51点，2026年迄今累计涨幅约10%。
+
+巴黎CAC 40指数下跌0.6%，开在8352.65点。
+
+
+---
 ### 开云执行长据报嘲讽客户　称砸大钱买精品「有毛病」
 
 *2026-12-31 12:02｜RFI - 法国国际广播电台*
@@ -313,40 +331,6 @@ People demonstrate in support of U.S. military strikes in Cuba, in Miami's Littl
 以便在搜索结果中优先显示 RFI 的内容。
 
 恒生指数以22773点作收小涨49.67点，涨幅0.22%；总计恒指全年下跌了2857点，跌幅达11.1%，在亚洲主要股市之中居后段班。
-
-
----
-### 亚股2026年封关 全年表现不一
-
-*2026-12-31 10:36｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-（法新社香港31日电） 亚洲股市今年来历经人工智慧（AI）热潮、地缘政治疑虑及网路安全事件引发的震荡后，今天来到年终交易日，台日韩股市2026年收红，中国与香港股市全年收黑，呈现两样情。
-
-发表时间： 31/12/2026 - 11:36
-
-亚股今天交易冷清，部分股市因迎接新年假期已经休市。市场原本期待的耶诞行情并未出现，加上美国联邦准备理事会（Fed）可能在2027年进一步升息，压抑投资人信心。
-
-美国通膨压力再度升高，Fed决策官员对物价降温进展转趋忧心。最新公布的会议纪录显示，多数官员认为通膨朝2%长期目标回落的进展已经停滞，短期物价压力仍将居高不下，为2027年进一步升息留下空间。
-
-决策官员在与利率决议同步公布的「经济估测摘要」（Summary of Economic Projections）中暗示，2027年可能至少再升息2次。
-
-这波通膨飙升主要是美国总统川普（Donald Trump）推动的全球对等关税政策，和美国与以色列攻击伊朗所引发，这场中东冲突已造成能源成本失控飙涨。
-
-AI投资热潮推升资料中心建材在内一系列产品需求增加，进一步加重通膨压力。
-
-部分亚股在昨天交易日封关，东京、曼谷及雅加达股市收高，首尔股市收低。
-
-香港和上海股市今天封关日收红，台北、雪梨及威灵顿股市收黑。
-
-科技股成为今年市场涨跌的重要焦点，整体表现呈现明显的上、下半年落差。
-
-今年上半年，投资人对全球大型企业投入钜额资金发展AI抱持高度期待，带动科技产业股价强劲上涨，多家企业股价创下历史新高，也推动许多市场同步走扬。
-
-然而，下半年市场开始忧心，这些庞大投资究竟何时才能转化为实际获利。即使部分企业公布亮眼财报，也难以消除投资人对AI支出可能过度扩张的疑虑。
-
-投资人目前也在评估，美国紧缩关键半导体出口管制、引发中国政府强烈不满后，美中是否可能再度爆发科技对峙。
 
 
 ---
@@ -794,7 +778,7 @@ Anthropic旗下Claude系列模型被广泛认为在编程等领域处于领先�
 
 *2026-12-30 16:14｜艾米*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 30/12/2026 - 17:14
 
@@ -1516,7 +1500,7 @@ FrenchBreaches表示，法国近期接连遭遇多起网络攻击，包括国民
 
 发表时间： 30/12/2026 - 12:27
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe5e5cf2e-0443-11f2-9196-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T182233Z-1924724438-RC2JHMAV9E1C-RTRMADP-3-GOOGLE-AI.jpg&q=75"></div><p align="center"><em>在这张摄于2026年7月20日的插图中，可以看到微型人偶和Gemini的标志。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/e5e5cf2e-0443-11f2-9196-c96e65c7c051/w:1024/p:16x9/2026-12-14T182233Z-1924724438-RC2JHMAV9E1C-RTRMADP-3-GOOGLE-AI.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在这张摄于2026年7月20日的插图中，可以看到微型人偶和Gemini的标志。</em></p>
 
 在这张摄于2026年7月20日的插图中，可以看到微型人偶和Gemini的标志。 REUTERS - Dado Ruvic
 

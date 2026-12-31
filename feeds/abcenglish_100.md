@@ -1,3 +1,23 @@
+### Howard cabinet minister Minchin questions 9/11 Pentagon terror attack
+
+*2026-12-31 13:56｜Lexie Jeuniewic*
+
+Nick Minchin, a former Australian consul-general in New York, uses a speech marking the latest release of cabinet papers to air his doubts about the "alleged" Flight 77 crash into the Pentagon during the September 11 terror attacks.
+
+標籤：Federal Parliament、Government and Politics
+
+
+---
+### How Australia celebrated New Year's Eve and welcomed 2027
+
+*2026-12-31 13:17｜Jeremy Cook*
+
+From backyard parties to quiet nights reflecting, here are some of the unique ways Australians rang in the new year and the aspirations they hope will shape 2027.
+
+標籤：Community and Cultural Events、Arts, Culture and Entertainment、Human Interest
+
+
+---
 ### US rapper Future accused of raping ex-girlfriend
 
 *2026-12-31 09:14*
@@ -208,11 +228,11 @@ In a statement to the ASX, Woolworths puts the cost of the early December cyber 
 
 
 ---
-### New Year's Eve parties in full swing as Australia prepares to welcome 2027
+### Australia welcomes 2027 with fireworks, foodie feasts and more
 
 *2026-12-31 01:36*
 
-New Year's Eve parties around Australia are in full swing, as revellers swarmed to Sydney Harbour for the city's world-famous fireworks show and a concert from Icehouse.
+New Year's Eve revellers swarmed to Sydney Harbour for the city's world-famous fireworks show and a concert from Icehouse.
 
 標籤：New Year、Arts Events
 
@@ -225,23 +245,3 @@ New Year's Eve parties around Australia are in full swing, as revellers swarmed 
 The NT often has the reputation for taking its time to deliver on what its residents are asking for. So with another year having come and gone, the ABC takes a look at which of the big-ticket items for 2026 were delivered, and which were delayed.
 
 標籤：State and Territory Government、State and Territory Elections
-
-
----
-### Man moving to Top End has car and possessions stolen, destroyed
-
-*2026-12-31 00:49｜Courtney Barrett Peters*
-
-At least a dozen cars have been stolen across the Top End in the past week, with one man "gutted" his prized ute was rolled and destroyed.
-
-標籤：Youth Crime、Crime
-
-
----
-### How an internal meeting about Gucci's 'tough time' made things much worse
-
-*2026-12-31 00:32*
-
-Italian fashion brand Gucci and its parent company Kering are fielding a public relations disaster after videos from a closed-door meeting were leaked to the public.
-
-標籤：Retail Industry

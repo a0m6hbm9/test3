@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-31T12:27:00+00:00</updated>
+  <updated>2026-12-31T13:45:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/hungary-man-shoots-dead-9-year-old-roma-girl/a-80326055?maca=en-rss-en-all-1573-rdf</id>
+    <title>Hungary: Man shoots dead 9-year-old Roma girl</title>
+    <updated>2026-12-31T13:45:00+00:00</updated>
+    <content type="html"><![CDATA[<p>A man suspected of posting racist threats on social media shot and killed a 9-year-old Roma girl in western Hungary. Prime Minister Peter Magyar has described the ‌attack as "incomprehensible."
+</p>]]></content>
+    <link href="https://www.dw.com/en/hungary-man-shoots-dead-9-year-old-roma-girl/a-80326055?maca=en-rss-en-all-1573-rdf"/>
+    <summary>A man suspected of posting racist threats on social media shot and killed a 9-year-old Roma girl in western Hungary. Prime Minister Peter Magyar has described the ‌attack as "incomprehensible."</summary>
+    <category term="News"/>
+    <published>2026-12-31T13:45:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/india-s-space-start-ups-struggle-to-lift-off-commercially/a-80325929?maca=en-rss-en-all-1573-rdf</id>
+    <title>India's space start-ups struggle to lift off commercially</title>
+    <updated>2026-12-31T13:02:00+00:00</updated>
+    <content type="html"><![CDATA[<p>A growing start-up sector and rising investment have yet to make India a major force in the global space market.
+</p>]]></content>
+    <link href="https://www.dw.com/en/india-s-space-start-ups-struggle-to-lift-off-commercially/a-80325929?maca=en-rss-en-all-1573-rdf"/>
+    <summary>A growing start-up sector and rising investment have yet to make India a major force in the global space market.</summary>
+    <category term="World"/>
+    <published>2026-12-31T13:02:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-all-1573-rdf</id>
     <title>Russia, Ukraine exchange 350 POWs each in latest swap</title>
@@ -196,28 +218,6 @@
     <summary>Fireworks have celebrated peace, projected power and inspired awe. But the pyrotechnic mixture within emerged from an unlikely pursuit: the search for eternal life.</summary>
     <category term="Culture"/>
     <published>2026-12-30T20:24:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/israel-strikes-northern-lebanon-over-alleged-hezbollah-weapons/a-80322804?maca=en-rss-en-all-1573-rdf</id>
-    <title>Israel strikes northern Lebanon over alleged Hezbollah weapons</title>
-    <updated>2026-12-30T20:22:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Israel's military says it struck a Hezbollah weapons shipment in a civilian vehicle in northern Lebanon. The attack follows a series of Israeli strikes that Lebanon's president called a "dangerous escalation."
-</p>]]></content>
-    <link href="https://www.dw.com/en/israel-strikes-northern-lebanon-over-alleged-hezbollah-weapons/a-80322804?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Israel's military says it struck a Hezbollah weapons shipment in a civilian vehicle in northern Lebanon. The attack follows a series of Israeli strikes that Lebanon's president called a "dangerous escalation."</summary>
-    <category term="News"/>
-    <published>2026-12-30T20:22:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/snap-faces-multimillion-dollar-payout-over-youth-addiction-claims/a-80323137?maca=en-rss-en-all-1573-rdf</id>
-    <title>Snap faces multimillion-dollar payout over youth addiction claims</title>
-    <updated>2026-12-30T19:50:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Snapchat's parent company, Snap Inc., will pay up to $500 million to settle a teen social media addiction lawsuit. The agreement includes daily screen time limits and stronger parental controls.
-</p>]]></content>
-    <link href="https://www.dw.com/en/snap-faces-multimillion-dollar-payout-over-youth-addiction-claims/a-80323137?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Snapchat's parent company, Snap Inc., will pay up to $500 million to settle a teen social media addiction lawsuit. The agreement includes daily screen time limits and stronger parental controls.</summary>
-    <category term="News"/>
-    <published>2026-12-30T19:50:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/9-anticipated-cultural-highlights-of-2027/a-80047910?maca=en-rss-en-all-1573-rdf</id>
