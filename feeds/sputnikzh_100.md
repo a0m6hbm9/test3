@@ -1360,6 +1360,20 @@ LiveInternet counter /LiveInternet
 
 
 ---
+### 世卫组织：包括一例死亡的中国三例中东呼吸综合征冠状病毒感染病例之间未发现关联
+
+*2027-01-01 04:00｜俄罗斯卫星通讯社*
+
+世卫组织表示，专家在包括一例死亡的中国出现的三例中东呼吸综合征冠状病毒（MERS-CoV）感染病例之间未发现关联。
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/images/sharing/article/chn/1074908298.jpg?w=800&ssl=1&quality=75"></div>
+
+世卫组织表示：“迄今为止尚未发现这三例确诊感染病例之间存在流行病学关联。”根据世卫组织的资料显示，在与感染者有过接触并已接受医学监测的人员中未发现新增病例。一名与其中一名感染者居住在一起的人员身上发现了MERS冠状病毒抗体，他身上没有出现任何症状。世卫组织表示，这三名患者在出现症状前两周都在乌鲁木齐市，并且没有离开过乌鲁木齐。去年12月中旬中国确诊了三例中东呼吸综合征冠状病毒（MERS-CoV）感染病例，其中一名患者死亡。俄罗斯联邦消费者权益保护和公益监督局 （Rospotrebnadzor）已向中国发出请求，要求提供有关已确诊感染病例的信息以便进行风险评估。据悉，俄罗斯境内尚未发现病例，并且俄罗斯拥有足够的可以有效检测中东呼吸综合征冠状病毒（MERS-CoV）的检测试剂盒。
+
+標籤：世界卫生组织、冠状病毒、中国
+
+
+---
 ### 英媒：中国智能手机制造商因存储芯片价格上涨而在欧洲失去阵地
 
 *2027-01-01 02:49｜俄罗斯卫星通讯社*
@@ -1408,7 +1422,7 @@ FDM CCS Insight公司预计，在存储芯片价格进一步上涨的背景下�
 
 发言人强调，任何在台湾问题上的越线挑衅都将遭到坚决回应，任何阻挠中国实现统一的图谋都不会得逞。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F01%2F15%2F1063750895_0%3A129%3A960%3A513_1920x0_80_0_0_5a3d34abf5a567b66e1afa86140c10bd.jpg&q=75"></div><p align="center"><em>鲁比奥谈对台军售：卖给你们我们就没有了 - 俄罗斯卫星通讯社, 1920, 24.09.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/01/15/1063750895_0:129:960:513_1920x0_80_0_0_5a3d34abf5a567b66e1afa86140c10bd.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>鲁比奥谈对台军售：卖给你们我们就没有了 - 俄罗斯卫星通讯社, 1920, 24.09.2026</em></p>
 
 標籤：中国、台湾、美国、武器、台独
 
@@ -1450,7 +1464,7 @@ FDM CCS Insight公司预计，在存储芯片价格进一步上涨的背景下�
 
 同日，中国国务院总理李强同俄罗斯总理米舒斯京互致新年贺电。李强表示，在习近平主席和普京总统战略引领下，中俄关系进入更有作为、更快发展的新阶段。中方愿同俄方一道落实好两国元首达成的重要共识，推动中俄关系与合作持续向前发展，更好惠及两国人民。米舒斯京表示，在双方共同努力下，俄中双边贸易额再创历史新高，重大合作项目取得丰硕成果，相信两国合作将迈上更高水平。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F0c%2F1069760318_0%3A405%3A3094%3A1643_1920x0_80_0_0_fb7b9ea96ef81995f6c7149766033559.jpg&q=75"></div><p align="center"><em>克宫：普京总统向特朗普总统致圣诞贺电 - 俄罗斯卫星通讯社, 1920, 26.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/02/0c/1069760318_0:405:3094:1643_1920x0_80_0_0_fb7b9ea96ef81995f6c7149766033559.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>克宫：普京总统向特朗普总统致圣诞贺电 - 俄罗斯卫星通讯社, 1920, 26.12.2026</em></p>
 
 標籤：普京、习近平、新年、贺电、中国、俄罗斯
 
@@ -1466,7 +1480,7 @@ FDM CCS Insight公司预计，在存储芯片价格进一步上涨的背景下�
 
 “中沙防务合作丰富了两国全面战略伙伴关系的内涵，使双边合作从单一方向拓展至多个领域。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101741%2F57%2F1017415709_0%3A165%3A1024%3A575_1920x0_80_0_0_01351a5b4d4756d711fd16d8228df793.jpg&q=75"></div><p align="center"><em>中国国防部建筑群 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101741/57/1017415709_0:165:1024:575_1920x0_80_0_0_59574bafb5998cf70be1b837b025190f.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>中国国防部建筑群 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
 
 中国国防部：将继续为恢复中东地区和平安宁发挥建设性作用
 
@@ -1550,7 +1564,7 @@ Anthropic应对：淡化加固，组合化解
 
 普京总共与31个国家的代表进行了通话。10月中旬，他还与教皇利奥十四世通了电话。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/09/01/1073002627_0:37:2877:1188_1920x0_80_0_0_af08c41871f9713b7667738ab1c72d96.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>习近平和普京 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/09/01/1073002627_0:37:2877:1188_1920x0_80_0_0_0f1678934b78042b7f8f1b12cce8e18b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>习近平和普京 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
 
 標籤：普京、俄罗斯、通话
 
@@ -1568,7 +1582,7 @@ Anthropic应对：淡化加固，组合化解
 
 梅德韦杰夫补充道：“亲爱的朋友们……我想祝愿大家一些简单但对每个人都非常重要的事情：祝您和您的亲人身体健康，内心平静，对明天充满信心，享受与亲人相处的欢乐，工作顺利，最勇敢的计划和希望都能实现。愿我们所爱和珍视的人都在我们身边。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/1f/1074905575_0:297:3640:1753_1920x0_80_0_0_2277030edde1606624c85c5259e5d95e.png?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯人如何迎接新年 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/1f/1074905575_0:297:3640:1753_1920x0_80_0_0_422b238832f2a2a28f43d65c62295b01.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯人如何迎接新年 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
 
 標籤：俄罗斯、新年、德米特里•梅德韦杰夫
 
@@ -1744,7 +1758,7 @@ LiveInternet counter /LiveInternet
 
 俄罗斯卫星通讯社莫斯科12月30日电 俄罗斯总统助理乌沙科夫在俄美领导人通话会谈结束后对媒体表示，计划于明年1月在阿布扎比举行新一轮乌克兰调解谈判，美方谈判代表威特科夫和库什纳将出席。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/images/sharing/article/chn/1074898756.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimages%2Fsharing%2Farticle%2Fchn%2F1074898756.jpg%3F10645779001798663190&q=75"></div>
 
 乌沙科夫说：“美方谈判代表威特科夫和库什纳正朝这一方向开展工作，其中包括计划最早于1月在阿布扎比举行新一轮谈判。”
 
@@ -2124,7 +2138,7 @@ LiveInternet counter /LiveInternet
 
 俄罗斯外交部强烈谴责美国对古巴动用武力，称此举完全是无端且非法的。该部指出，莫斯科愿在国际法基础上协助寻求和平解决局势。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102447%2F35%2F1024473562_0%3A319%3A2965%3A1505_1920x0_80_0_0_13289269105b5f359dcaaad121b75d6f.jpg.webp&q=75"></div><p align="center"><em>美媒：中情局承认古巴无人机不构成威胁 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102447%2F35%2F1024473562_0%3A319%3A2965%3A1505_1920x0_80_0_0_8151eb46f1df1d3cac543548161a2cd8.jpg&q=75"></div><p align="center"><em>美媒：中情局承认古巴无人机不构成威胁 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
 
 標籤：国际、美国、古巴
 
@@ -2146,7 +2160,7 @@ LiveInternet counter /LiveInternet
 
 俄罗斯外交部坚决谴责美国对古巴使用武力，称其完全没有理由且非法。俄外交部指出，俄方愿在国际法的基础上，协助寻求局势的和平解决。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1e%2F1074892248_0%3A423%3A3003%3A1624_1920x0_80_0_0_ded5e84fd423314b43c21b6887d46596.jpg&q=75"></div><p align="center"><em>美媒：美国在打击古巴后陷入外交孤立 - 俄罗斯卫星通讯社, 1920, 30.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1e%2F1074892248_0%3A423%3A3003%3A1624_1920x0_80_0_0_4a980e469753484e53d0ec193d91d9ca.jpg.webp&q=75"></div><p align="center"><em>美媒：美国在打击古巴后陷入外交孤立 - 俄罗斯卫星通讯社, 1920, 30.12.2026</em></p>
 
 標籤：国际、美国、古巴、无人机、美国中央情报局
 
@@ -2208,7 +2222,7 @@ LiveInternet counter /LiveInternet
 
 联合国现任秘书长古特雷斯的任期于12月31日期满。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F0a%2F18%2F1062265496_0%3A2%3A3102%3A1243_1920x0_80_0_0_65822d8e86733c7586655205499cc485.jpg&q=75"></div><p align="center"><em>联合国秘书长古特雷斯告别纽约联合国总部 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F0a%2F18%2F1062265496_0%3A2%3A3102%3A1243_1920x0_80_0_0_5843ba477fb5c37343b0c236e6f42ff4.jpg.webp&q=75"></div><p align="center"><em>联合国秘书长古特雷斯告别纽约联合国总部 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
 
 標籤：国际、联合国、联合国秘书长、候选人
 

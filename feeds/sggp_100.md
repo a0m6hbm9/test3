@@ -816,7 +816,7 @@ VN-Index较2026年所创峰值回落超过18%
 
 *2026-12-31 18:20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_31%2Fkieu-hoi-tp-8520.jpg&q=75"></div><p align="center"><em>胡志明市吸收100亿美元侨汇</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2026_12_31/kieu-hoi-tp-8520.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市吸收100亿美元侨汇</em></p>
 
 据越通社报道，2026年胡志明市吸收侨汇预计达99.9亿美元，较2025年的历史纪录小幅下降3.4%。值得注意的是，侨资在下半年明显复苏，主要增长动力来自亚洲地区。
 
@@ -1950,17 +1950,17 @@ quangcaohoavan09@gmail.com;
 
 越南政府总理黎明兴会见中国两大集团领导人
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sggp.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Online</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75"></div><p align="center"><em>SGGP Online</em></p>
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-dttc.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-dttc.png&q=75"></div>
 
 SGGP Đầu tư Tài chính
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-thethao.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-thethao.png&q=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sg-news.png?w=800&ssl=1&quality=75"></div><p align="center"><em>English Edition</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sg-news.png&q=75"></div><p align="center"><em>English Edition</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-epaper.jpg&q=75"></div><p align="center"><em>SGGP Epaper</em></p>
+<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-epaper.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Epaper</em></p>
 
 : 阮玉英、范文长、裴氏红霜、张德义、范氏云英、杨文光、阮德显、阮克强、陈嘉宝
 
@@ -2120,7 +2120,7 @@ quangcaohoavan09@gmail.com;
 
 俄罗斯与乌克兰新年停火协议于12月31日上午生效。这项由美国斡旋达成的协议预计持续48小时。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0019-5606.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯士兵在前线。图片：俄罗斯国际文传电讯社（RIA NOVOSTI）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_31%2Fimg-0019-5606.jpeg&q=75"></div><p align="center"><em>俄罗斯士兵在前线。图片：俄罗斯国际文传电讯社（RIA NOVOSTI）</em></p>
 
 俄罗斯国防部当天发表声明，确认停火令自12月31日0时01分（俄罗斯时间）起至2027年1月2日0时01分止，适用于乌克兰特别军事行动地区。
 
@@ -2316,7 +2316,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 在12月29日的交易时段内，全球金融市场呈现分化走势，投资者正密切评估美国针对古巴发动军事打击带来的影响，以及华盛顿与德黑兰之间开展对话的前景。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_29%2Fgia-dau-29-12-2130-6398.png&q=75"></div><p align="center"><em>2026年12月29日交易时段国际油价走势。图：OIL PRICE</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2026_12_29%2Fgia-dau-29-12-2130-6398.png&q=75"></div><p align="center"><em>2026年12月29日交易时段国际油价走势。图：OIL PRICE</em></p>
 
 据能源资讯网站《油价网》（Oil Price）报道，国际油价在短线快速冲高后再度回落。其中，布伦特原油期货报每桶90.15美元，下跌0.72%；美国西德克萨斯轻质原油（WTI）期货小幅反弹0.28%，升至每桶80.13美元，此前该品种一度下跌1.3%。
 

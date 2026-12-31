@@ -10,7 +10,7 @@ Woolworths 聲明中表示，貨品供應逐步改善，近日銷售額受到的
 
 Published 31 December 2026 1:12 pm
 
-Updated 17 hrs ago, 1:24 pm
+Updated 18 hrs ago, 1:24 pm
 
 Woolworths 於 2026 年 12 月初遭受網絡攻擊，暫停網上購物服務外，內部訂貨、庫存管理及供應鏈系統亦受影響，導致多個州份分店營運陷入混亂。
 
@@ -88,7 +88,7 @@ Janus Electric 旗下的油改電貨車。 Credit: Janus Electric
 
 Published 30 December 2026 6:49 pm
 
-Updated 1 day ago, 6:56 pm
+Updated 2 days ago, 6:56 pm
 
 專門將柴油貨車改裝成電動貨車的公司 Janus Electric，向澳洲證券交易所 (ASX) 發聲明，證實周日 (12 月 27 日) 雪梨西南區 Moorebank 一個充電站，旗下車輛在充電期間，懷疑過熱引發火災。
 

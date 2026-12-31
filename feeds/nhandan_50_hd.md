@@ -1530,10 +1530,6 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 *2026-12-31 23:38｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.nhandan.vn%2Fassets%2Fweb%2Fstyles%2Fimg%2Fshare_fb.jpg&q=75"></div>
-
-2026年12月31日星期四 23:38
-
 值此古巴革命胜利68周年（1959年1月1日—2027年1月1日）之际，2026年12月31日，越共中央总书记、国家主席苏林向古巴共产党中央委员会第一书记、古巴共和国国家主席米格尔·迪亚斯-卡内尔·贝穆德斯致贺电。
 
 標籤：古巴、古巴革命胜利、'古巴、古巴革命胜利'

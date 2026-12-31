@@ -6,19 +6,19 @@ Search and rescue operations are continuing after a massive avalanche struck a r
 
 
 ---
-### Trump signs legislation to ban Chinese cars from US market
-
-*2026-12-31 07:20*
-
-The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.
-
-
----
 ### 'This is no way to live': Cubans call for change after US strikes
 
 *2026-12-31 17:51*
 
 Cubans in Havana tell the BBC about what change they wish to see in their country.
+
+
+---
+### Child killer Mary Bell has died, BBC understands
+
+*2026-12-31 20:19*
+
+Bell killed two toddlers, Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.
 
 
 ---
@@ -38,11 +38,11 @@ Some snow, ice and strong winds are in the forecast as people get ready to celeb
 
 
 ---
-### Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes
+### Trump signs legislation to ban Chinese cars from US market
 
-*2026-12-31 12:33*
+*2026-12-31 07:20*
 
-Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.
+The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.
 
 
 ---
@@ -54,27 +54,27 @@ Melanie Carew's family say she "always believed in the best of people", after he
 
 
 ---
-### Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way
-
-*2026-12-31 14:55*
-
-A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.
-
-
----
-### Teen dies and eight in hospital after Dudley car and bus crash
-
-*2026-12-31 18:24*
-
-The 17-year-old driver died, while another teenager and five bus passengers were seriously injured.
-
-
----
 ### Actor sues over Grand Theft Auto 6 character's resemblance to him
 
 *2026-12-31 17:09*
 
 George Anthony Richardson says images of Boobie Ike are "substantially" similar to his own likeness.
+
+
+---
+### Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes
+
+*2026-12-31 12:33*
+
+Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.
+
+
+---
+### Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way
+
+*2026-12-31 20:15*
+
+A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.
 
 
 ---
@@ -190,6 +190,14 @@ The vehicle had been travelling to Georgia for new year's celebrations before it
 
 
 ---
+### Teen dies and eight in hospital after Dudley car and bus crash
+
+*2026-12-31 18:24*
+
+The 17-year-old driver died, while another teenager and five bus passengers were seriously injured.
+
+
+---
 ### Real Madrid agree to sign Gabriel, 16, on three-year deal
 
 *2026-12-31 16:28*
@@ -203,14 +211,6 @@ Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on
 *2026-12-31 11:53*
 
 Social media users contacted the police after Clarke posted footage of himself driving erratically.
-
-
----
-### Household energy bills forecast to fall in spring - but by just 1%
-
-*2026-12-31 09:21*
-
-Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.
 
 
 ---
@@ -310,6 +310,14 @@ England batter Asa Tribe reveals he could have lost some sight in his right eye 
 
 
 ---
+### Everton to open talks with Espanyol striker Fernandez
+
+*2026-12-31 20:03*
+
+Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.
+
+
+---
 ### Can you beat BBC Sport's bumper sports quiz of 2026?
 
 *2026-12-31 09:00*
@@ -318,16 +326,8 @@ What better way to bring in 2027 than by testing your knowledge on all things sp
 
 
 ---
-### Maguire penalty award at Arsenal was incorrect - panel
+### Black football pioneer Stacey dies aged 82
 
-*2026-12-31 10:02*
+*2026-12-31 19:48*
 
-Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on 2 December, the Premier League's Key Match Incidents Panel rules.
-
-
----
-### Who makes our pundits' Lions women XV?
-
-*2026-12-31 11:55*
-
-With 2027 bringing the first Lions women's tour to New Zealand, BBC Sport pundits and journalists give their picks of who should make the team for the first Test.
+Steve Stacey, became the first footballer of African-American heritage to play in the English football league, when he appeared for Wrexham in 1966.

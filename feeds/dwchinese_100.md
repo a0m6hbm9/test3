@@ -3686,7 +3686,7 @@ Liam記得兩人第一次在海邊散步。「我告訴她，我是跨性別者�
 
 在被這個社會承認之前，他們的愛本身成了一種安靜的抵抗。Josephine與Liam仍打算以自己的方式繼續「婚姻」生活——有愛無名，依然真實。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/74477686_605.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74477686_605.jpg&q=75"></div>
 
 像Josephine與Liam這樣的跨性別伴侶，仍被困在法律的灰色地帶——既非同性伴侶，也未被正式承認。 圖片來源： May James/DW
 

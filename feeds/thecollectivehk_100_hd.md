@@ -54,11 +54,13 @@ Fanny 拉著活動所派的鄒幸彤舊卡片，上面寫了一個「囚」字�
 ---
 ### 國安大案．刑期｜42人仍服刑　今年料 7 人刑滿出獄
 
-*2027-01-01 01:00｜集誌社記者*
+*2027-01-01 01:00*
 
 踏入 2027 年，多人仍因國安案件在囚。《集誌社》統計，撇除煽動案，現時至少 42 人涉國安案件服刑，當中 7 人料今年內出獄，包括 47 人案 的快必譚得志、鍾錦麟。19 人料 2030 年或之後出獄，當中支聯會案的 鄒幸彤 、及 47 人案不認罪的林卓廷、陳志全等，料 2030 年出獄；《蘋果日報》三高層羅偉光、林文宗、馮偉光， 料 2031 年出獄 ；戴耀廷、鄒家成料 2032 年出獄。最遲是刑期最長、判監 20 年的 黎智英 ，料 2042 年、屆 94 歲時刑滿；其次是涉 47 人案及勾結案，共判監 14 年半的 黃之鋒 ，料 2036 年、屆 40 歲時出獄。
 
 撇除因 23 條煽動罪入獄的人，現時涉國安案件服刑的有至少 42 人，主要涉及 47 人案、蘋果案、支聯會案及光城者案等，亦有數宗煽動顛覆國家政權案。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20270101-819x1024.jpg"></div>
 
 47 人案黃之鋒、鄒家成、戴耀廷最遲獲釋
 
@@ -66,29 +68,35 @@ Fanny 拉著活動所派的鄒幸彤舊卡片，上面寫了一個「囚」字�
 
 判監 10 年的戴耀廷料五年後、2032 年 5 月獲釋，另涉 7.1 暴動案的鄒家成，料同年 11 月獲釋。而原定 2027 年 1 月獲釋的黃之鋒，因承認串謀勾結外國勢力判監 10 年、總刑期 14 年半，料 2036 年 11 月獲釋。他已就刑期提出上訴，待排期聆訊。另何桂藍等 11 人提出終極上訴，早前獲批許可，將排期 4 月 7 日聆訊。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261231172002im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/joshuamigitation.jpeg?w=1200&quality=75"></div>
+_原定今年 1 月獲釋的黃之鋒，因串謀勾結外國勢力罪被判囚 10 年，料 2036 年 11 月獲釋，他已就刑期提出上訴。（資料相片）_
 
-原定今年 1 月獲釋的黃之鋒，因串謀勾結外國勢力罪被判囚 10 年，料 2036 年 11 月獲釋，他已就刑期提出上訴。（資料相片）
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/joshuamigitation-1024x538.jpeg"></div>
 
 支聯會案被告 2028 至 2030 年獲釋
 
 支聯會案去年裁決、判刑，何俊仁、李卓人及鄒幸彤，分別料 2028 年 4 月、2029 年 9 月及 2030 年 1 月獲釋。判監 7 年及 7 年 3 個月的李卓人及鄒幸彤，已就定罪及判刑提出上訴，案件暫未排期聆訊。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261231172002im_/https:/thecollectivehk.com/wp-content/uploads/2026/08/20260828_8964Court_C-11.jpeg?w=1200&quality=75"></div>
+_支聯會案去年裁決，何俊仁、李卓人、鄒幸彤三人被判囚七年和七年三個月。李卓人、鄒幸彤已就定罪和刑期上訴。（資料相片）_
 
-支聯會案去年裁決，何俊仁、李卓人、鄒幸彤三人被判囚七年和七年三個月。李卓人、鄒幸彤已就定罪和刑期上訴。（資料相片）
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260828_8964Court_C-11-1024x683.jpeg"></div>
+
+黎智英欺詐罪獲撤 料 2042 年獲釋
 
 至於蘋果案，任從犯證人的張劍虹、李宇軒、陳梓華已提早獲釋。無任從犯證人的羅偉光、林文宗、馮偉光則料 2031 年獲釋。
 
 黎智英被判監 20 年，是刑期最長的國安法被告。他自 2020 年 12 月起就勾結案還押，其後就四宗未經批准集結案服刑，並就欺詐案罪成判監 5 年 9 個月。他去年 2 月就欺詐案上訴得直，獲撤銷定罪及刑罰，若自他 2022 年完成集結案刑期後，計算國安案 20 年刑期，料他最快 2042 年、屆 94 歲始出獄。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261222-YIK_0367-1024x701.jpeg"></div>
+
+_去年 12 月，被判囚 20 年、79 歲的前壹傳媒創辦人黎智英，因肝臟問題而被送往瑪麗醫院接受治療。（資料相片）_
+
+光城者案餘下三人今明兩年獲釋
 
 另外，光城者被控串謀恐怖活動案，尚餘三人仍在囚。案發時 19 歲的歐文、及被指為主腦的 17 歲何裕泓，料今年內獲釋；至於 2023 年被控的張昊揚，早前上訴得直獲減刑至 5 年 4 個月，料 2028 年出獄。
 
 至於被控煽動顛覆國家政權的「集英楊武堂」武術教練黃德強、招攬人加入台灣「中華保台反共復國黨」的輕度智障男陳浩騫、及「香港獨立黨」黃煡聰，同料今年內獲釋。而香港民主建國聯盟案承認串謀分裂國家的三人，則料 2028 年下半年至 2029 年初獲釋。
 
 此外，涉東頭邨爆炸品案的張黎明，被控串謀恐怖活動罪，承認交替控罪「串謀致可能危害生命或財產爆炸」、及管有爆炸品等另三罪，判監 14 年，料 2036 年獲釋。他早前提出逾時刑罰上訴，案件暫未排期聆訊。
-
-標籤：刑滿日期、國安案刑期、預料出獄日期
 
 
 ---
@@ -215,6 +223,82 @@ Fanny 拉著活動所派的鄒幸彤舊卡片，上面寫了一個「囚」字�
 九月，元朗壆圍南路懷疑有狗咬死一名 27 歲女子。漁護署到場 捉狗 。
 
 標籤：2026回顧、圖輯
+
+
+---
+### 圖輯｜高官躬鞠、聽證會走避、消逝的社區　攝影記者以 15 張圖片回顧 2026
+
+*2026-12-31 10:42*
+
+* 影像 * 2026-12-31 * 10:42 am * 集誌社記者
+
+分享：
+
+新一屆立法會上任、北都收地發展、小店結業、老牌屋邨即將消逝、香港的自然景觀、宏福苑大火聽證、居民限時回家、高官躬鞠道歉，2026 將盡，攝影記者揀選了 15 張今年拍攝過的圖片，跟讀者回顧 2026 年。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E9%9B%86%E8%AA%8C%E7%A4%BE01-20260108-YIK_1744-1024x713.jpeg"></div>
+
+_一月，立法會議員李慧琼等候選舉新一屆立法會主席結果時發出一個表情_ 。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E9%9B%86%E8%AA%8C%E7%A4%BE02-20260217-YIK_7353-1024x699.jpeg"></div>
+
+二月，新春花車巡遊表演一景。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E9%9B%86%E8%AA%8C%E7%A4%BE03-20260316yik-YIK_3795_1-1024x683.jpeg"></div>
+
+三月，位於古洞石仔嶺「廣德隆醬油廠」老闆及職員在廠房前最後合照。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E9%9B%86%E8%AA%8C%E7%A4%BE04-20260327yik-YIK_8615_1-1024x683.jpeg"></div>
+
+_三月，公友祥麻雀象牙店，結業前一天，老闆高潤勤在店內雕刻麻雀牌，公友祥是全港最後三間出售及製作手造麻雀牌的店舖。_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E9%9B%86%E8%AA%8C%E7%A4%BE05-20260331-YIK_0440-1024x663.jpeg"></div>
+
+三月，宏福苑聽證會後，宏泰消防工程公司董事鐘傑文逃避記者追訪。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E9%9B%86%E8%AA%8C%E7%A4%BE06-20260420-YIK_8209-1024x700.jpeg"></div>
+
+_四月，一名宏福苑住戶在返回住處取個人物品時站在窗前休息。_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E9%9B%86%E8%AA%8C%E7%A4%BE07-20260430yik-YIK_1900_1-1024x695.jpeg"></div>
+
+_四月，宏福苑宏泰閣居民 Martin 生日當天，獲准返回以焚毁的單位尋回私人物品。_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E9%9B%86%E8%AA%8C%E7%A4%BE08-20260812yik-DJI_20260812183347_0177d_D-1024x695.jpeg"></div>
+
+_八月，元朗流浮山日落。_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E9%9B%86%E8%AA%8C%E7%A4%BE09-20260823yik-YIK_6228_1a-1024x683.jpeg"></div>
+
+_八月，29歲的「元朗豬肉陀螺戰士 JJ」，在元朗同益街市豬肉檔前與11歲的諾仔對戰_ 。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E9%9B%86%E8%AA%8C%E7%A4%BE10-20260909yik-DJI_20260909130403_0217_D_2a-1024x726.jpeg"></div>
+
+九月，黃埔花園鳥瞰圖。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E9%9B%86%E8%AA%8C%E7%A4%BE11-20260911-YIK_2148-1024x682.jpeg"></div>
+
+_九月，在香港舉辦的「身體自主－香港百年性工作史計畫」展覽上，Daphne（左2）和其他三位性工作者在接受訪問時合影。展覽展出了19位性工作者的故事，包括單人妓院、兼職女友、按摩、繩縛等。_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E9%9B%86%E8%AA%8C%E7%A4%BE12-20260926-YIK_5204-1024x700.jpeg"></div>
+
+_九月，中秋舞火龍後香港仔漁民火龍隊根據傳統在瀑布灣，將火龍送入大海「龍歸滄海」。_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E9%9B%86%E8%AA%8C%E7%A4%BE13-20260927yik-DJI_20260927183429_0134_D_3a-1024x713.jpeg"></div>
+
+_九月，大嶼山大澳黃昏。_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E9%9B%86%E8%AA%8C%E7%A4%BE14-20261001yik-YIK_6333_2a-1024x688.jpeg"></div>
+
+_十月，位於古洞石仔嶺三級歷史建築「華仁盧」屋主楊先生站在屋前，背後是正在興建私人及公營房屋。_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E9%9B%86%E8%AA%8C%E7%A4%BE15-20261029-YIK_3641-1024x683.jpeg"></div>
+
+_十月，特首李家超及一眾主要官員在宏福苑公開報告記者會上向公眾鞠躬道歉。_
+
+Prev Previous 飛鵝山奪命工傷｜五黑工被控違反逗留條件 還押至明年 2.12 再訊
+
+Next 圖輯｜北都消逝、宏福苑災民回家、酷熱的模樣 攝影記者以 15 張圖片回顧 2026 Next
 
 
 ---

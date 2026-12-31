@@ -402,6 +402,42 @@ Lau berharap kerja penambahbaikan tersebut dapat mengurangkan risiko banjir di k
 
 
 ---
+### ASNB raih agihan pendapatan tertinggi dalam tempoh tujuh tahun
+
+*2026-12-31 07:25｜更新：2026-12-31 07:32｜Amirah Shawel*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-FB-ASB-AGIHAN-01.jpg?w=800&ssl=1&quality=75"></div>
+
+KUCHING, 31 Dis: Amanah Saham Nasional Berhad (ASNB) mengumumkan pengagihan pendapatan sebanyak 6.00 sen seunit bagi Amanah Saham Bumiputera (ASB) untuk tahun kewangan berakhir 31 Disember 2026 (TK2026), sekali gus mencatatkan kadar tertinggi dalam tempoh tujuh tahun.
+
+Permodalan Nasional Berhad (PNB) memaklumkan kadar pengagihan pendapatan itu meningkat sebanyak 0.25 sen seunit berbanding tahun kewangan 2025, dengan jumlah pengagihan pendapatan dianggarkan sebanyak RM11.3 bilion kepada kira-kira 11.9 juta pemegang unit berbanding RM10.2 bilion pada tahun kewangan sebelumnya.
+
+Anggaran pengagihan pendapatan bersih bagi pemegang unit beragama Islam yang memilih kaedah Zakat al-Mustaghallat pula adalah sebanyak 5.85 sen seunit.
+
+Presiden dan Ketua Eksekutif PNB, Datuk Rizal Rickman Ramli berkata, ASB berjaya mencatatkan kadar pengagihan tersebut meskipun berdepan cabaran pasaran yang ketara.
+
+“Tumpuan kami kini adalah untuk membantu lebih ramai pemegang unit memanfaatkan pulangan ini bagi membina kekayaan yang berkekalan.
+
+“Dengan mengekalkan dan melabur semula pengagihan pendapatan yang diterima serta melabur secara konsisten, walaupun dalam jumlah kecil, pemegang unit dapat menikmati manfaat kuasa pengkompaunan dan semakin hampir dengan matlamat kewangan mereka,” menurut kenyataan.
+
+Jumlah pengagihan pendapatan dianggarkan sebanyak RM11.3 bilion, sekali gus memberi manfaat kepada kira-kira 11.9 juta pemegang unit berbanding RM10.2 bilion pada tahun kewangan sebelumnya.
+
+Pengagihan pendapatan tahun ini turut menjadikan jumlah terkumpul ASB mencecah RM217.9 bilion sejak dana itu diperkenalkan pada 1990.
+
+Pencapaian tersebut mengukuhkan sumbangan berterusan PNB dalam usaha membina kekayaan masyarakat Bumiputera.
+
+Justeru ASNB menyeru lebih ramai rakyat Sarawak membina masa hadapan kewangan yang lebih kukuh menerusi seruan ‘Juh Melabur, anak Sarawak’, yang telah dilancarkan timbalan perdana menteri, Datuk Amar Fadillah Yusof, di cawangan ASNB kuching pada 22 November lalu.
+
+Kempen ‘Juh, Melabur Menang Mas’ adalah khusus untuk pelabur Sarawak yang berlangsung dari 1 November hingga 31 Januari 2027.
+
+Menerusi kempen berkenaan, pelabur yang membuat dan mengekalkan pelaburan bersih terkumpul sekurang-kurangnya RM5,000.00 sepanjang tempoh kempen layak menerima satu penyertaan automatik dalam cabutan bertuah, tertakluk kepada terma dan syarat.
+
+Kempen berkenaan turut menawarkan hadiah termasuk emas 999 seberat 20 gram, motosikal Yamaha LC135 fi, pakej percutian ke Mulu Marriott, kad hadiah IKEA serta baucar AirAsia, dengan nilai keseluruhan hadiah hampir RM50,000.00.
+
+Orang ramai boleh menyertai kempen berkenaan melalui aplikasi myasnb atau hadir ke kaunter cawangan asnb atau ejen. Info lanjut di ASNB.COM.MY – TVS
+
+
+---
 ### 诗巫西岸木桥维修竣工 居民通行排水同步改善
 
 *2026-12-31 09:14｜Jeeridyne*

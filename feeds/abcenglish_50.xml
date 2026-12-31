@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-31T19:26:47+00:00</updated>
+  <updated>2026-12-31T20:08:34+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,48 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/new-years-eve-police-victoria-arrests/107549054</id>
+    <title>Police generally happy with Victorian New Year's Eve revellers</title>
+    <updated>2026-12-31T20:08:34+00:00</updated>
+    <content type="html"><![CDATA[<p>A woman was seriously injured by illegal fireworks and police made more than 20 arrests, but crowds were generally well behaved.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/new-years-eve-police-victoria-arrests/107549054"/>
+    <summary>A woman was seriously injured by illegal fireworks and police made more than 20 arrests, but crowds were generally well behaved.</summary>
+    <category term="New Year"/>
+    <category term="Crime"/>
+    <published>2026-12-31T20:08:34+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/podcast-helps-young-indigenous-kids-find-their-voice/107509886</id>
+    <title>The youth podcast where interviewees range from sports stars to police</title>
+    <updated>2026-12-31T20:01:49+00:00</updated>
+    <author>
+      <name>Ben Clifford</name>
+    </author>
+    <content type="html"><![CDATA[<p>In a small studio north of Newcastle, young Aboriginal podcasters get to question everyone from sports stars to police officers.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/podcast-helps-young-indigenous-kids-find-their-voice/107509886"/>
+    <summary>In a small studio north of Newcastle, young Aboriginal podcasters get to question everyone from sports stars to police officers.</summary>
+    <category term="Indigenous Australians"/>
+    <category term="Young People"/>
+    <category term="Regional Communities"/>
+    <category term="Broadcasting"/>
+    <published>2026-12-31T20:01:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/bbl-adelaide-strikers-melbourne-stars-ben-stokes-new-years-eve/107549078</id>
+    <title>Stokes shines as Strikers smash Stars to claim BBL's top spot</title>
+    <updated>2026-12-31T19:50:41+00:00</updated>
+    <content type="html"><![CDATA[<p>Ben Stokes's all-round genius lifts the Strikers to a 64-run trouncing of the Stars in front of a bumper crowd in Adelaide.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/bbl-adelaide-strikers-melbourne-stars-ben-stokes-new-years-eve/107549078"/>
+    <summary>Ben Stokes's all-round genius lifts the Strikers to a 64-run trouncing of the Stars in front of a bumper crowd in Adelaide.</summary>
+    <category term="Twenty20"/>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-31T19:50:41+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/nsw-from-now-program-accommodation-for-pregnant-women-in-custody/107489490</id>
     <title>Post-custody program for women aims to tackle 'dirty little secret'</title>
@@ -28,15 +70,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/base-jumper-alters-will-with-video-day-before-he-died/107545140</id>
-    <title>Base jumper's video will accepted in 'unusual' court ruling</title>
+    <title>Base jumper successfully alters will by video day before dying</title>
     <updated>2026-12-31T19:11:55+00:00</updated>
     <author>
       <name>Eva Blandis</name>
     </author>
-    <content type="html"><![CDATA[<p>South Australia’s Supreme Court has found that a man involved in a base jumping accident overseas successfully altered his will a day before he died from injuries which rendered him a quadriplegic.
+    <content type="html"><![CDATA[<p>South Australia's Supreme Court has found that a man involved in a base jumping accident overseas successfully altered his will a day before he died from injuries which rendered him a quadriplegic.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2027-01-01/base-jumper-alters-will-with-video-day-before-he-died/107545140"/>
-    <summary>South Australia’s Supreme Court has found that a man involved in a base jumping accident overseas successfully altered his will a day before he died from injuries which rendered him a quadriplegic.</summary>
+    <summary>South Australia's Supreme Court has found that a man involved in a base jumping accident overseas successfully altered his will a day before he died from injuries which rendered him a quadriplegic.</summary>
     <category term="Courts"/>
     <category term="Personal Finance"/>
     <category term="Death and Dying"/>
@@ -326,48 +368,5 @@
     <category term="World Politics"/>
     <category term="Automotive Industry"/>
     <published>2026-12-31T06:51:37+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/vic-half-price-public-transport-pass-purchases/107547318</id>
-    <title>End of half-price fares drives 18,000 Victorians to purchase annual myki</title>
-    <updated>2026-12-31T06:30:30+00:00</updated>
-    <author>
-      <name>Emma D'Agostino and Rosie Barnett</name>
-    </author>
-    <content type="html"><![CDATA[<p>Victoria's discounted public transport fares end on January 2, but thousands of commuters are seeking to lock in savings with annual passes.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/vic-half-price-public-transport-pass-purchases/107547318"/>
-    <summary>Victoria's discounted public transport fares end on January 2, but thousands of commuters are seeking to lock in savings with annual passes.</summary>
-    <category term="Public Transport"/>
-    <category term="Cost of Living"/>
-    <published>2026-12-31T06:30:30+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/two-killed-in-mount-direction-lake-parangana-crashes/107547294</id>
-    <title>Two fatal crashes take Tasmania's annual road toll to 40</title>
-    <updated>2026-12-31T05:57:29+00:00</updated>
-    <author>
-      <name>Hayden Smith</name>
-    </author>
-    <content type="html"><![CDATA[<p>Tasmania Police says it will maintain a heightened presence on the state's roads over the new year period after the death of two Tasmanian men in separate car crashes.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/two-killed-in-mount-direction-lake-parangana-crashes/107547294"/>
-    <summary>Tasmania Police says it will maintain a heightened presence on the state's roads over the new year period after the death of two Tasmanian men in separate car crashes.</summary>
-    <category term="Road Accidents and Incidents"/>
-    <published>2026-12-31T05:57:29+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/qld-2026-weather-wrapped-heatwaves-to-hailstones/107547150</id>
-    <title>Queensland's 2026 weather wrapped: Scorching heatwaves to large hailstones</title>
-    <updated>2026-12-31T05:12:41+00:00</updated>
-    <author>
-      <name>Jacqui McLaren</name>
-    </author>
-    <content type="html"><![CDATA[<p>From huge hailstones to sweltering heatwaves, the sunshine state has seen it all this year. Here's Queensland's 2026 weather wrapped.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/qld-2026-weather-wrapped-heatwaves-to-hailstones/107547150"/>
-    <summary>From huge hailstones to sweltering heatwaves, the sunshine state has seen it all this year. Here's Queensland's 2026 weather wrapped.</summary>
-    <category term="Weather"/>
-    <published>2026-12-31T05:12:41+00:00</published>
   </entry>
 </feed>

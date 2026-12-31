@@ -38,7 +38,7 @@
 ---
 ### 曼谷跨年華語金曲掀回憶殺　流星雨、中國娃娃驚喜登場
 
-*2027-01-01 03:21｜李宗憲*
+*2027-01-01 03:21｜更新：2027-01-01 03:52｜李宗憲*
 
 （中央社記者 李宗憲 曼谷1日專電）曼谷跨年晚會出現華語流行金曲，泰國藝人陳普明在跨年舞台演唱F4的「流星雨」，吸引台下民眾一同大合唱；另一場跨年晚會則邀請女團中國娃娃China Dolls登台，重現2000年代亞洲流行音樂，讓參與的台灣民眾驚呼連連。
 
@@ -1382,7 +1382,7 @@ NASA表示：「在關閉設備時，團隊優先確保維生系統、關鍵電�
 
 （中央社記者 何秀玲 台北1日電）台北101跨年煙火以「一起點亮未來」為主題，規劃約6分鐘主秀，透過5大章節串聯音樂與煙火，迎接2027年。今年煙火經費維持新台幣3000萬元，由歌手A-Lin擔任音樂總顧問。
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20270101/1355x900_wmky_0_C20270101000006.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年到來瞬間，台北101也準時施放跨年煙火，繽紛火花照亮夜空，北市府前廣場人潮滿滿，大批民眾身穿雨衣、撐傘共賞，在雨中迎接新的一年。中央社記者鄭清元攝 116年1月1日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20270101%2F1355x900_wmky_0_C20270101000006.jpg&q=75"></div><p align="center"><em>2027年到來瞬間，台北101也準時施放跨年煙火，繽紛火花照亮夜空，北市府前廣場人潮滿滿，大批民眾身穿雨衣、撐傘共賞，在雨中迎接新的一年。中央社記者鄭清元攝 116年1月1日</em></p>
 
 台北101日前舉行雙跨年系列活動記者會，董事長賈永婕表示，今年煙火著重音樂節奏與煙火設計的結合，不以施放發數作為宣傳重點。
 
@@ -1396,17 +1396,17 @@ NASA表示：「在關閉設備時，團隊優先確保維生系統、關鍵電�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20270101%2F1388x900_wmky_0_C20270101000003.jpg&q=75"></div><p align="center"><em>迎接2027年到來，台北101在1日凌晨施放長達360秒、以「一起點亮未來」為主題的跨年煙火，台北市政府前市民廣場聚集大批民眾，不畏雨勢，共同欣賞璀璨煙火，迎接新的一年。中央社記者鄭清元攝 116年1月1日</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20270101/1350x900_wmky_0_C20270101000011.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台北跨年晚會12月31日熱力開唱，在鐵肺天后A-Lin跨年前壓軸熱唱後，再由市長蔣萬安登場與民眾齊聲倒數，迎來眾所矚目的台北101跨年煙火秀。中央社記者張新偉攝 116年1月1日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20270101%2F1350x900_wmky_0_C20270101000011.jpg&q=75"></div><p align="center"><em>台北跨年晚會12月31日熱力開唱，在鐵肺天后A-Lin跨年前壓軸熱唱後，再由市長蔣萬安登場與民眾齊聲倒數，迎來眾所矚目的台北101跨年煙火秀。中央社記者張新偉攝 116年1月1日</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20270101/1392x900_wmky_0_C20270101000014.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>備受矚目的台北101跨年煙火秀1日凌晨在夜空中盛綻，金色火花沿著大樓層層綻放，與跨年晚會舞台燈光相互輝映，與民眾一同迎接2027年到來。中央社記者鄭清元攝 116年1月1日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20270101%2F1392x900_wmky_0_C20270101000014.jpg&q=75"></div><p align="center"><em>備受矚目的台北101跨年煙火秀1日凌晨在夜空中盛綻，金色火花沿著大樓層層綻放，與跨年晚會舞台燈光相互輝映，與民眾一同迎接2027年到來。中央社記者鄭清元攝 116年1月1日</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20270101/742x1200_wmky_0_C20270101000013.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喜迎2027年，台北101跨年煙火秀1日凌晨零時盛大登場，主秀以「一起點亮未來」為主題，全長約6分鐘，絢爛煙火閃耀台北夜空，也讓現場觀眾驚呼聲連連。中央社記者張新偉攝 116年1月1日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20270101%2F742x1200_wmky_0_C20270101000013.jpg&q=75"></div><p align="center"><em>喜迎2027年，台北101跨年煙火秀1日凌晨零時盛大登場，主秀以「一起點亮未來」為主題，全長約6分鐘，絢爛煙火閃耀台北夜空，也讓現場觀眾驚呼聲連連。中央社記者張新偉攝 116年1月1日</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20270101/1258x900_wmky_0_C20270101000012.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台北101跨年煙火1日凌晨零時璀璨登場，以「一起點亮未來」為主題，規劃約6分鐘主秀，分為5大篇章，與民眾一起熱情歡迎2027年到來。中央社記者張新偉攝 116年1月1日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20270101%2F1258x900_wmky_0_C20270101000012.jpg&q=75"></div><p align="center"><em>台北101跨年煙火1日凌晨零時璀璨登場，以「一起點亮未來」為主題，規劃約6分鐘主秀，分為5大篇章，與民眾一起熱情歡迎2027年到來。中央社記者張新偉攝 116年1月1日</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20270101/678x1200_wmky_0_C20270101000002.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台北101跨年煙火以「一起點亮未來」為主題，規劃約6分鐘主秀，在1日新年到來同時，透過5大章節串聯音樂與煙火，與民眾一同璀璨迎接2027年。中央社記者張新偉攝 116年1月1日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20270101%2F678x1200_wmky_0_C20270101000002.jpg&q=75"></div><p align="center"><em>台北101跨年煙火以「一起點亮未來」為主題，規劃約6分鐘主秀，在1日新年到來同時，透過5大章節串聯音樂與煙火，與民眾一同璀璨迎接2027年。中央社記者張新偉攝 116年1月1日</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20270101/749x1200_wmky_0_C20270101000005.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台北101跨年煙火以「一起點亮未來」為主題，規劃約6分鐘主秀，透過5大章節串聯音樂與煙火，迎接2027年，儘管天降細雨，絢爛煙火仍然閃耀台北夜空。中央社記者張新偉攝 116年1月1日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20270101%2F749x1200_wmky_0_C20270101000005.jpg&q=75"></div><p align="center"><em>台北101跨年煙火以「一起點亮未來」為主題，規劃約6分鐘主秀，透過5大章節串聯音樂與煙火，迎接2027年，儘管天降細雨，絢爛煙火仍然閃耀台北夜空。中央社記者張新偉攝 116年1月1日</em></p>
 
 標籤：賈永婕、台北101觀景台、台北101、A-Lin
 
@@ -1828,7 +1828,7 @@ NASA表示：「在關閉設備時，團隊優先確保維生系統、關鍵電�
 
 （中央社記者 蔡孟妤 高雄1日電）「2027雄嗨趴」高雄跨年晚會於2026年12月31日晚間在時代大道舉行，倒數前，市長賴瑞隆抱著「小小兵」玩偶上台，並致詞感謝市民對高雄的支持，一起度過精彩2026年、迎接美好2027年。
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20270101/1349x900_wmkn_0_C20270101000007.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>「2027雄嗨趴」高雄跨年晚會12月31日晚間在高雄夢時代前時代大道舉行，現場湧入大批人潮，一同迎接新年到來。（高雄市政府提供）中央社記者蔡孟妤傳真 116年1月1日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20270101%2F1349x900_wmkn_0_C20270101000007.jpg&q=75"></div><p align="center"><em>「2027雄嗨趴」高雄跨年晚會12月31日晚間在高雄夢時代前時代大道舉行，現場湧入大批人潮，一同迎接新年到來。（高雄市政府提供）中央社記者蔡孟妤傳真 116年1月1日</em></p>
 
 「2027雄嗨趴」高雄跨年晚會由藝人木木與黃偉晉聯手主持，帶來逾5小時的馬拉松式開唱。卡司有歌手孫淑媚、許富凱、畢書盡、閻奕格及彭佳慧，還有樂團Ozone、HUR+、宇宙人、TRASH及跨海演出的日本樂團FLOW。
 

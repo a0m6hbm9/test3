@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-31T19:07:30+00:00</updated>
+  <updated>2026-12-31T20:19:33+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -21,16 +21,6 @@
     <published>2026-12-31T17:53:40+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cr622xg3x9z9o</id>
-    <title>Trump signs legislation to ban Chinese cars from US market</title>
-    <updated>2026-12-31T07:20:23+00:00</updated>
-    <content type="html"><![CDATA[<p>The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cr622xg3x9z9o"/>
-    <summary>The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.</summary>
-    <published>2026-12-31T07:20:23+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/videos/cqe882jrwwweo</id>
     <title>'This is no way to live': Cubans call for change after US strikes</title>
     <updated>2026-12-31T17:51:20+00:00</updated>
@@ -39,6 +29,16 @@
     <link href="https://www.bbc.co.uk/news/videos/cqe882jrwwweo"/>
     <summary>Cubans in Havana tell the BBC about what change they wish to see in their country.</summary>
     <published>2026-12-31T17:51:20+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo</id>
+    <title>Child killer Mary Bell has died, BBC understands</title>
+    <updated>2026-12-31T20:19:33+00:00</updated>
+    <content type="html"><![CDATA[<p>Bell killed two toddlers, Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo"/>
+    <summary>Bell killed two toddlers, Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.</summary>
+    <published>2026-12-31T20:19:33+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c39ww88kpjpro</id>
@@ -61,14 +61,14 @@
     <published>2026-12-31T12:34:04+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko</id>
-    <title>Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes</title>
-    <updated>2026-12-31T12:33:17+00:00</updated>
-    <content type="html"><![CDATA[<p>Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.
+    <id>https://www.bbc.co.uk/news/articles/cr622xg3x9z9o</id>
+    <title>Trump signs legislation to ban Chinese cars from US market</title>
+    <updated>2026-12-31T07:20:23+00:00</updated>
+    <content type="html"><![CDATA[<p>The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko"/>
-    <summary>Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.</summary>
-    <published>2026-12-31T12:33:17+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cr622xg3x9z9o"/>
+    <summary>The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.</summary>
+    <published>2026-12-31T07:20:23+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqvggpd251g3o</id>
@@ -81,26 +81,6 @@
     <published>2026-12-31T15:45:42+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo</id>
-    <title>Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way</title>
-    <updated>2026-12-31T14:55:56+00:00</updated>
-    <content type="html"><![CDATA[<p>A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"/>
-    <summary>A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.</summary>
-    <published>2026-12-31T14:55:56+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo</id>
-    <title>Teen dies and eight in hospital after Dudley car and bus crash</title>
-    <updated>2026-12-31T18:24:35+00:00</updated>
-    <content type="html"><![CDATA[<p>The 17-year-old driver died, while another teenager and five bus passengers were seriously injured.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo"/>
-    <summary>The 17-year-old driver died, while another teenager and five bus passengers were seriously injured.</summary>
-    <published>2026-12-31T18:24:35+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go</id>
     <title>Actor sues over Grand Theft Auto 6 character's resemblance to him</title>
     <updated>2026-12-31T17:09:13+00:00</updated>
@@ -109,6 +89,26 @@
     <link href="https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go"/>
     <summary>George Anthony Richardson says images of Boobie Ike are "substantially" similar to his own likeness.</summary>
     <published>2026-12-31T17:09:13+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko</id>
+    <title>Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes</title>
+    <updated>2026-12-31T12:33:17+00:00</updated>
+    <content type="html"><![CDATA[<p>Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko"/>
+    <summary>Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.</summary>
+    <published>2026-12-31T12:33:17+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo</id>
+    <title>Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way</title>
+    <updated>2026-12-31T20:15:31+00:00</updated>
+    <content type="html"><![CDATA[<p>A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"/>
+    <summary>A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.</summary>
+    <published>2026-12-31T20:15:31+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmx22y85enewo</id>
@@ -251,6 +251,16 @@
     <published>2026-12-31T11:08:35+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo</id>
+    <title>Teen dies and eight in hospital after Dudley car and bus crash</title>
+    <updated>2026-12-31T18:24:35+00:00</updated>
+    <content type="html"><![CDATA[<p>The 17-year-old driver died, while another teenager and five bus passengers were seriously injured.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo"/>
+    <summary>The 17-year-old driver died, while another teenager and five bus passengers were seriously injured.</summary>
+    <published>2026-12-31T18:24:35+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro</id>
     <title>Real Madrid agree to sign Gabriel, 16, on three-year deal</title>
     <updated>2026-12-31T16:28:02+00:00</updated>
@@ -269,16 +279,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c9rkkxjyr661o"/>
     <summary>Social media users contacted the police after Clarke posted footage of himself driving erratically.</summary>
     <published>2026-12-31T11:53:09+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cr1eegddg6ewo</id>
-    <title>Household energy bills forecast to fall in spring - but by just 1%</title>
-    <updated>2026-12-31T09:21:59+00:00</updated>
-    <content type="html"><![CDATA[<p>Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cr1eegddg6ewo"/>
-    <summary>Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.</summary>
-    <published>2026-12-31T09:21:59+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cky99v47yz55o</id>
@@ -401,6 +401,16 @@
     <published>2026-12-31T06:23:35+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o</id>
+    <title>Everton to open talks with Espanyol striker Fernandez</title>
+    <updated>2026-12-31T20:03:49+00:00</updated>
+    <content type="html"><![CDATA[<p>Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o"/>
+    <summary>Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.</summary>
+    <published>2026-12-31T20:03:49+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/articles/c6jee25lejkwo</id>
     <title>Can you beat BBC Sport's bumper sports quiz of 2026?</title>
     <updated>2026-12-31T09:00:18+00:00</updated>
@@ -411,23 +421,13 @@
     <published>2026-12-31T09:00:18+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo</id>
-    <title>Maguire penalty award at Arsenal was incorrect - panel</title>
-    <updated>2026-12-31T10:02:13+00:00</updated>
-    <content type="html"><![CDATA[<p>Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on 2 December, the Premier League's Key Match Incidents Panel rules.
+    <id>https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo</id>
+    <title>Black football pioneer Stacey dies aged 82</title>
+    <updated>2026-12-31T19:48:17+00:00</updated>
+    <content type="html"><![CDATA[<p>Steve Stacey, became the first footballer of African-American heritage to play in the English football league, when he appeared for Wrexham in 1966.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo"/>
-    <summary>Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on 2 December, the Premier League's Key Match Incidents Panel rules.</summary>
-    <published>2026-12-31T10:02:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/rugby-union/articles/cwrkknyz7ypxo</id>
-    <title>Who makes our pundits' Lions women XV?</title>
-    <updated>2026-12-31T11:55:47+00:00</updated>
-    <content type="html"><![CDATA[<p>With 2027 bringing the first Lions women's tour to New Zealand, BBC Sport pundits and journalists give their picks of who should make the team for the first Test.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/rugby-union/articles/cwrkknyz7ypxo"/>
-    <summary>With 2027 bringing the first Lions women's tour to New Zealand, BBC Sport pundits and journalists give their picks of who should make the team for the first Test.</summary>
-    <published>2026-12-31T11:55:47+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo"/>
+    <summary>Steve Stacey, became the first footballer of African-American heritage to play in the English football league, when he appeared for Wrexham in 1966.</summary>
+    <published>2026-12-31T19:48:17+00:00</published>
   </entry>
 </feed>

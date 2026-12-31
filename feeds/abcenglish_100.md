@@ -1,3 +1,33 @@
+### Police generally happy with Victorian New Year's Eve revellers
+
+*2026-12-31 20:08*
+
+A woman was seriously injured by illegal fireworks and police made more than 20 arrests, but crowds were generally well behaved.
+
+標籤：New Year、Crime
+
+
+---
+### The youth podcast where interviewees range from sports stars to police
+
+*2026-12-31 20:01｜Ben Clifford*
+
+In a small studio north of Newcastle, young Aboriginal podcasters get to question everyone from sports stars to police officers.
+
+標籤：Indigenous Australians、Young People、Regional Communities、Broadcasting
+
+
+---
+### Stokes shines as Strikers smash Stars to claim BBL's top spot
+
+*2026-12-31 19:50*
+
+Ben Stokes's all-round genius lifts the Strikers to a 64-run trouncing of the Stars in front of a bumper crowd in Adelaide.
+
+標籤：Twenty20、Cricket、Sport
+
+
+---
 ### Post-custody program for women aims to tackle 'dirty little secret'
 
 *2026-12-31 19:26｜Phoebe Pin*
@@ -8,11 +38,11 @@ Pregnant and in custody, Sydney mother Sarah wondered how she would build a posi
 
 
 ---
-### Base jumper's video will accepted in 'unusual' court ruling
+### Base jumper successfully alters will by video day before dying
 
 *2026-12-31 19:11｜Eva Blandis*
 
-South Australia’s Supreme Court has found that a man involved in a base jumping accident overseas successfully altered his will a day before he died from injuries which rendered him a quadriplegic.
+South Australia's Supreme Court has found that a man involved in a base jumping accident overseas successfully altered his will a day before he died from injuries which rendered him a quadriplegic.
 
 標籤：Courts、Personal Finance、Death and Dying
 
@@ -215,33 +245,3 @@ An undisclosed number of Australian CommSec customers have had copies of their p
 The US president, Donald Trump, has signed legislation banning the import and sale of Chinese cars for 15 years.
 
 標籤：Trade、World Politics、Automotive Industry
-
-
----
-### End of half-price fares drives 18,000 Victorians to purchase annual myki
-
-*2026-12-31 06:30｜Emma D'Agostino and Rosie Barnett*
-
-Victoria's discounted public transport fares end on January 2, but thousands of commuters are seeking to lock in savings with annual passes.
-
-標籤：Public Transport、Cost of Living
-
-
----
-### Two fatal crashes take Tasmania's annual road toll to 40
-
-*2026-12-31 05:57｜Hayden Smith*
-
-Tasmania Police says it will maintain a heightened presence on the state's roads over the new year period after the death of two Tasmanian men in separate car crashes.
-
-標籤：Road Accidents and Incidents
-
-
----
-### Queensland's 2026 weather wrapped: Scorching heatwaves to large hailstones
-
-*2026-12-31 05:12｜Jacqui McLaren*
-
-From huge hailstones to sweltering heatwaves, the sunshine state has seen it all this year. Here's Queensland's 2026 weather wrapped.
-
-標籤：Weather

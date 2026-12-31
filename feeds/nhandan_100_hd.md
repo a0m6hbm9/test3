@@ -1530,10 +1530,6 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 *2026-12-31 23:38｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.nhandan.vn%2Fassets%2Fweb%2Fstyles%2Fimg%2Fshare_fb.jpg&q=75"></div>
-
-2026年12月31日星期四 23:38
-
 值此古巴革命胜利68周年（1959年1月1日—2027年1月1日）之际，2026年12月31日，越共中央总书记、国家主席苏林向古巴共产党中央委员会第一书记、古巴共和国国家主席米格尔·迪亚斯-卡内尔·贝穆德斯致贺电。
 
 標籤：古巴、古巴革命胜利、'古巴、古巴革命胜利'
@@ -2255,12 +2251,6 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 *2026-12-31 09:01｜更新：2026-12-31 11:36｜Nhan Dan Online*
 
 2026年12月31日上午，越南国家银行所公布的越盾对美元的中心汇率为25702。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw3MBbRJSwBk_POM8_ENc1DJpCk1RNfCdzf9gd5gFU7d6Q%2F1.png.webp&q=75"></div>
-
-2026年12月31日星期四 18:59
-
-2026年，越南证券市场留下了多个值得关注的重要发展印记，包括富时罗素（FTSE Russell）正式将越南市场升级为“次级新兴市场”、IPO活动回暖、VN-Index创下历史新高，以及证券交易所重组迈出新步伐等。
 
 標籤：中心汇率、越南外汇、'中心汇率、越南外汇'
 

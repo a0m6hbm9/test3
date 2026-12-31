@@ -816,7 +816,7 @@ VN-Index较2026年所创峰值回落超过18%
 
 *2026-12-31 18:20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_31%2Fkieu-hoi-tp-8520.jpg&q=75"></div><p align="center"><em>胡志明市吸收100亿美元侨汇</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2026_12_31/kieu-hoi-tp-8520.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市吸收100亿美元侨汇</em></p>
 
 据越通社报道，2026年胡志明市吸收侨汇预计达99.9亿美元，较2025年的历史纪录小幅下降3.4%。值得注意的是，侨资在下半年明显复苏，主要增长动力来自亚洲地区。
 
