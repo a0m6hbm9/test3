@@ -1,3 +1,31 @@
+### 伊朗军方：过去两晚13艘船在霍尔木兹海峡触及水雷
+
+*2026-12-31 19:21｜8world*
+
+摘要：伊朗军方称，过去两晚有13艘船在霍尔木兹海峡东部、伊朗划定的禁航区触雷。
+
+其中七艘船据称未同伊朗武装部队协调便进入禁航区，触雷后起火。
+
+自2月28日中东战争爆发以来，伊朗限制船只通过霍尔木兹海峡；专家认为，船只可能实际遭无人机和导弹攻击。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F07%2Fscreenshot_2026-05-07_182503.png%3Fitok%3DcruCbnBD&q=75"></div><p align="center"><em>霍尔木兹海峡。（图：路透社）</em></p>
+
+伊朗军方表示，过去两晚共有13艘船在霍尔木兹海峡东部、被伊朗划定为禁航区的海域触及水雷。
+
+法新社报道，伊朗军方发表声明说，其中七艘船在没有同伊朗武装部队协调的情况下，进入禁航区，随后触雷起火。
+
+自今年2月28日、中东战争爆发以来，伊朗一直限制船只通过霍尔木兹海峡。
+
+伊朗也多次声称，进入这个关键海域的船只触雷。不过，专家分析后认为，伊朗实际上可能是使用无人机和导弹攻击这些船只。
+
+標籤：伊朗遇袭、Attack on Iran、霍尔木兹海峡
+
+
+---
 ### 滨海湾跨年人潮渐增 滨海湾多个区域已封闭
 
 *2026-12-31 19:37｜8world*
@@ -390,7 +418,9 @@
 
 *2026-12-31 16:47｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F02%2F2025-07-02_19h00_30.png%3Fitok%3Dc1PpUa2D&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fimage_0.png%3Fitok%3DmobGHaE2&q=75"></div>
+
+黄循财总理发表新年献词。(视频截图：数码发展及新闻部)
 
 我国面对的网络安全威胁日益严峻。黄循财总理表示，政府正调动一切可用资源，全力应对网络威胁，包括加强我国关键基础设施的网络防御，以及协助本地企业和机构尽快消除系统中的安全隐患。
 
@@ -416,7 +446,7 @@
 
 
 ---
-### 大雨无阻跨年兴致 公众提早逾八小时到加冷汇占位赏烟火
+### 【直播】加冷汇迎接元旦 公众陆续抵达庆祝跨年夜
 
 *2026-12-31 17:24｜林映慧*
 
@@ -433,6 +463,10 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fwhatsapp_image_2026-12-31_at_5.10.07_pm.jpeg%3Fitok%3DkTr-mceM&q=75"></div>
 
 公众提前到加冷汇水上运动中心二楼占位观赏无人机灯光秀和烟火汇演。（图：林祥龙）
+
+今晚是跨年夜，加冷汇举办一系列精彩的跨年倒数活动，吸引公众前去。尽管下午下起了雨，但不影响人们的兴致。
+
+稍后将有烟火汇演和无人机表演，大批公众已陆续抵达等待。跟随记者直击现场盛况。
 
 大雨挡不住跨年热情！有公众提早逾八小时到加冷汇的倒数活动现场，希望抢占最佳位置观赏无人机表演及烟火汇演，迎接2027年到来。
 
@@ -1333,38 +1367,6 @@ Meta四个月前也达成类似的和解。目前全球已有超过20个国家�
 他形容自己是世界上受到最多威胁的人，唯一能与他相比的就是美国总统特朗普。
 
 標籤：内坦亚胡、Benjamin Netanyahu、Gadi Eisenkot、以色列总理、以色列
-
-
----
-### 联合国秘书长古特雷斯卸任 结束十年任期
-
-*2026-12-31 10:24｜8world*
-
-联合国秘书长古特雷斯今天（31日）卸任，完成十年任期。他昨天（30日）在纽约联合国总部献上花圈，向因公殉职的联合国人员致敬，并同在场的工作人员道别。古特雷斯发表讲话时，向联合国全体工作人员表达深切谢意。他指出，在这个有太多势力试图削弱多边主义、质疑国际法，并制造条件使冲突加剧、导致人民受苦的世界里，联合国之所以能够为维护多边主义奋战，并取得胜利，很大程度上要归功于各国常驻联合国代表的努力。古特雷斯也祝愿出任临时秘书长的波拉德能取得最大的成功，并表示联合国将继续由可靠的人掌舵。由于遴选新任秘书长的工作陷入僵局，波拉德获任命从明天（1日）起担任临时秘书长，直到2月28日。
-
-摘要：联合国秘书长古特雷斯31日卸任，结束10年任期。
-
-他30日在纽约联合国总部向殉职联合国人员献花，并向工作人员致谢道别。
-
-因新秘书长遴选陷僵局，波拉德1日起任临时秘书长至2月28日。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-联合国秘书长古特雷斯今天（31日）卸任，完成十年任期。
-
-他昨天（30日）在纽约联合国总部献上花圈，向因公殉职的联合国人员致敬，并同在场的工作人员道别。
-
-古特雷斯发表讲话时，向联合国全体工作人员表达深切谢意。
-
-他指出，在这个有太多势力试图削弱多边主义、质疑国际法，并制造条件使冲突加剧、导致人民受苦的世界里，联合国之所以能够为维护多边主义奋战，并取得胜利，很大程度上要归功于各国常驻联合国代表的努力。
-
-古特雷斯也祝愿出任临时秘书长的波拉德能取得最大的成功，并表示联合国将继续由可靠的人掌舵。
-
-由于遴选新任秘书长的工作陷入僵局，波拉德获任命从明天（1日）起担任临时秘书长，直到2月28日。
-
-標籤：联合国秘书长古特雷斯、Antonio Guterres、卸任
 
 
 ---
@@ -2688,6 +2690,58 @@ Briel Adams-Wheatley于25日在IG分享老公Adam Adams-Wheatley送上的圣诞�
 
 
 ---
+### Eco Botanic新开烧腊店 百日鸡有什么特别？
+
+*2026-12-31 19:52｜李宛纹*
+
+摘要：新山Eco Botanic新开的良记烧腊，其实是Perling德记鸡饭的“分身”，由阿德师傅与徒弟阿良师傅联手经营，延续鸡饭与烧腊手艺。
+
+店里主打养殖100-120天的百日鸡，属本地甘榜鸡与大型鸡种的走地鸡，肉质厚实多汁，搭配炸葱和自制绿辣椒是招牌吃法。
+
+良记烧腊每天清晨4am开始备料，供应百日鸡、烧鸡、蜜汁叉烧和脆皮烧肉，均采用本地新鲜食材，由师傅亲自腌制烧烤。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_liang01.jpg%3Fitok%3DbK8teSB8&q=75"></div><p align="center"><em>阿德师傅在柏伶一家人咖啡店开档长达12年，后来创立了德记鸡饭。（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_liang02.jpg%3Fitok%3DM5e3-dat&q=75"></div><p align="center"><em>百日鸡的肉质厚实饱满juicy，吃起来口感不同。（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_liang03.jpg%3Fitok%3D4Rj6D4JP&q=75"></div><p align="center"><em>上桌前撒上炸葱，不需要加任何调味料已经很好吃。（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_liang04.jpg%3Fitok%3DS2sLWQLJ&q=75"></div><p align="center"><em>店家的蜜汁叉烧和脆皮烧肉使用本地新鲜猪肉。（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_liang06.jpg%3Fitok%3DiiV7VUI4&q=75"></div><p align="center"><em>泰式炸豆腐（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_liang05.jpg%3Fitok%3DWeSg4oqG&q=75"></div><p align="center"><em>南乳炸肉面（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_liang07.jpg%3Fitok%3DBu0wuWWU&q=75"></div><p align="center"><em>酸菜（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_liang09.jpg%3Fitok%3DWiPdPzOi&q=75"></div><p align="center"><em>百日鸡一只平均1.9-2kg。（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_liang08.jpg%3Fitok%3DvcSxlSyK&q=75"></div><p align="center"><em>阿德师傅VS徒弟阿良师傅，阿良师傅是西餐总厨厨师出身。（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_liang10.jpg%3Fitok%3DFaSOG_AQ&q=75"></div><p align="center"><em>百日鸡是本地甘榜鸡和大型鸡种，在空地饲养100-120天的走地鸡。（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_liang11.jpg%3Fitok%3D_AQAiFHD&q=75"></div><p align="center"><em>良记烧腊位于新山Eco Botanic，2026年10月才开业。（图：李宛纹）</em></p>
+
+不是30天，而是100天！在新山Eco Botanic发现这里的鸡饭有养殖100天的百日鸡！不说不知，原来这家新开的良记烧腊是Perling德记鸡饭的“分身”！
+
+2004年，阿德师傅在柏伶一家人咖啡店开档长达12年，一脚踢每天3am到店处理食材。阿德师傅说，他在15、16岁就开始卖鸡饭了，当时是在姐夫的档口帮忙，也曾在新加坡打工，间中做过装修。婚后为了有稳定的生活，他开始创业，2015年从档口搬去店面，创立了德记鸡饭，主打鸡饭、叉烧和烧肉。他每天会准备15只鸡、5kg叉烧、6公斤烧肉，营业时间从7am-1pm，主要做本地客生意，卖完就关店（星期五休息）。
+
+目前良记烧腊是由徒弟阿良师傅负责打理，这里平均每天会供应15只百日鸡、20多只烧鸡、12-18kg叉烧、15-20kg烧肉，每天清晨4am就要开始准备。
+
+百日鸡是本地甘榜鸡和大型鸡种，在空地饲养100-120天的走地鸡，每只鸡只平均1.9-2kg。鸡肉肉质厚实饱满juicy，吃起来口感不同，上桌前撒上炸葱，不需要加任何调味料已经很好吃，特别推荐他们家的自制绿辣椒。
+
+店家的蜜汁叉烧和脆皮烧肉使用本地新鲜猪肉，叉烧每天早上腌制一小时，脆皮烧肉则需要腌制2-3天，外皮够干、烧出来才会脆，都是师傅自己亲自烤的。
+
+38, Jalan Eko Botani 3/6, Taman Eko Botani, 79100 Gelang Patah, Johor. 🕥 10.30am-9pm（星期一至五）、 10.30am-9pm（周末）
+
+標籤：烧腊、Eco Botanic、柔佛新山
+
+
+---
 ### 陆元琪跨年感性忆前夫袁惟仁，放下10年怨恨：宁可记得被疼爱的日子
 
 *2026-12-31 17:51｜vibes by 8world*
@@ -3663,40 +3717,6 @@ Cheval Café Bar & Bistro、Made on Monday、a’rest Cafe、Kaetsu、Makan Maka
 重头戏当然是午夜倒数！大家可以在 Circuit Dynamic Area 欣赏独特赛车场景下的烟花秀，一起倒数迎接2027年。相比人挤人的大型跨年场地，Sunway Puteri Hills 多了一份山海景观与休闲氛围。想找一个可以吃美食、听音乐、逛市集，又能看烟花的跨年地点，这里或许是不错的选择。
 
 標籤：Sunway Puteri Hills、Sunway City Iskandar Puteri、HAPIDANBUI、Sanrio、圣诞2026
-
-
----
-### 新柔RTS Link票价出炉！新加坡到新山$9 、反方向RM9 ，车程约5分钟
-
-*2026-12-22 17:54｜吴淑慧*
-
-摘要：RTS Operations公布新柔地铁（RTS Link）票价：从兀兰北站到武吉查卡站，单程新币$9；反方向则为RM9（约新币$2.79）。
-
-车费按出发国家的货币收取，标准单程票价依据乘客量研究、财务模型和预估需求制定。
-
-RTS每天6am至12am运行，单程约5分钟，无需提前订票或划位，可经闸门直接付费，也能用应用程式、网站或售票机购票。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-LOVE 972 新年新气象 《早安！玉建煌崇》2去2留，《圈粉蔡煌崇》登场，DJ有话说！
-
-“Dispatch”2027年元旦情侣是谁？网传神秘暗号再掀BTS V、张员瑛恋爱传闻
-
-成为独立歌手后想“穿辣一点”，文慧如还想解锁唱跳技能！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_rts-link-1.jpg%3Fitok%3DOfYbd12f&q=75"></div>
-
-新柔地铁（RTS Link）票价正式公布！从新加坡兀兰北站（Woodlands North）到新山武吉查卡站（Bukit Chagar），单程票价为新币$9；从新山到新加坡则为RM9（约新币$2.79）。
-
-RTS Operations今天（22日）发文告说，票价按出发国家的货币收费，标准单程票价是根据乘客量研究和财务模型，并考虑预计乘客需求后定下。公司也表示会致力于提供安全、可靠和可持续的跨境铁路服务。
-
-RTS每天从6am运行至12am，往返武吉查卡站和兀兰北站，车程约5分钟，不需要提前订票或划位。你可以选择在自动闸门直接付费，或通过RTS Link应用程式和网站购票，也可以在车站的售票机买票。
-
-標籤：新柔地铁、RTS Link
 
 
 ---

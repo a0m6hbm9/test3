@@ -142,11 +142,11 @@ The Scottish singer's remarkable recovery from a stroke has given her a new leas
 
 
 ---
-### Watch: Ukrainians hope for respite as two-day ceasefire begins
+### From Gucci to Lululemon: How a boss's blunder can hurt a business
 
-*2026-12-31 08:16*
+*2026-12-31 12:06*
 
-Russia and Ukraine traded deadly strikes before a two-day ceasefire came into effect over the new year.
+Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.
 
 
 ---
@@ -270,19 +270,19 @@ Life takes a sudden turn. Two strangers find love and joy while living with Park
 
 
 ---
-### Why Man Utd's January agenda hangs on Rashford's future
+### Arsenal's Dowman signs first professional contract
 
-*2026-12-31 00:08*
+*2026-12-31 12:01*
 
-Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.
+Max Dowman signs his first professional contract at Arsenal with the deal running until 2029.
 
 
 ---
-### A sliding-doors moment - so will the real Liverpool now stand up?
+### Man Utd have clicked under Pochettino - Mainoo
 
-*2026-12-31 00:58*
+*2026-12-31 12:00*
 
-Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.
+It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally "clicked".
 
 
 ---
@@ -302,11 +302,11 @@ What better way to bring in 2027 than by testing your knowledge on all things sp
 
 
 ---
-### Dropped spinner Lyon in Australia plans for India
+### A sliding-doors moment - so will the real Liverpool now stand up?
 
-*2026-12-31 10:29*
+*2026-12-31 00:58*
 
-Nathan Lyon remains in Australia's plans for their Test tour of India despite being dropped for the series against New Zealand, says head coach Andrew McDonald.
+Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.
 
 
 ---

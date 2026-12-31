@@ -76,140 +76,6 @@
 
 
 ---
-### 日本遊客吃到「豆棗」驚豔　台網友熱心指引哪買 - 生活
-
-*2026-12-31 19:45｜華視新聞網*
-
-日本遊客吃到「豆棗」驚豔 台網友熱心指引哪買
-
-台灣的在地美食，最近又成功征服了日本遊客的胃！有一位日本網紅來台旅遊，在飯店吃早餐時，意外愛上了清粥小菜常見的配角「豆棗」，甜甜的滋味讓她念念不忘，特地發文求助哪裡買得到。但不只豆棗，台灣美食享譽國際，還有番薯酥跟烤玉米粒等，也都成為許多日本觀光客來台必吃、必買的熱門選項。
-
-才說日本遊客對台式鍋貼驚為天人，現在對台灣食物驚豔的日本客再添一人，驚豔的是哪位它豆棗，橘紅色的顏值甜甜的口感，是白粥的好搭檔之一。
-
-最近日本YouTuber佐治優子到高雄旅遊，她上網發文表示在飯店的早餐品項中吃到豆棗，覺得很好吃，想要買一些，但不知道哪裡有販售，意外掀起台灣網友熱心推薦她，有人說一般超市菜市場都有賣。
-
-豆棗是台灣一種古早味加工品，多是豆皮油炸後，再以糖醬油鹽等蜜煮入味，外觀呈深褐或紅褐色，口感偏甜帶嚼勁，個頭雖然小，但清粥小菜餐廳的餐檯上，必定有它一席之地，是不是也盤踞來店的日本客肚子裡。
-
-清粥小菜業者說：「他們吃完，吃很乾淨，超乾淨，我就很疑惑，他們全吃了，日本客人喜歡吃還是其他國家客人，也喜歡吃豆棗，台灣客人最喜歡吃。」
-
-也有日本客發文說吃台灣的番薯酥，一片接一片停不下來，還有日本客吃完烤玉米本尊後，還迷上了雲林農會推出的烤玉米粒，炭烤香搭酥脆口感，讓日本旅客來台灣的嘴欲罷不能。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbe%2F6a%2F22%2Fc6%2Fbe6a22c6595e8a99e68790c061a55ca6.webp&q=1"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313118014.jpg&q=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313118011.jpg"></div>
-
-標籤：美食、遊客、豆棗、在地
-
-
----
-### 遭控盲開死亡證明！　名醫吳茂仁50萬交保喊冤 - 社會
-
-*2026-12-31 19:40｜華視新聞網*
-
-遭控盲開死亡證明！ 名醫吳茂仁50萬交保喊冤
-
-從業超過三十年的內科名醫吳茂仁，具有支援住宅、安養機構死者行政相驗資格，卻被檢舉，涉嫌未經了解死因就開立死亡證明，甚至只派助理到場，台北地檢署複訊後，裁定50萬元交保，而他在二十多年前，就曾被民代質疑濫開死亡證明，當時查無不法，而這回又被指控，吳茂仁則是反擊，強調純粹是為民服務，否認違法。
-
-走起路來腳步有些緩慢，被調查局人員帶到台北地檢署，他是名醫吳茂仁，穿著綠色外套的女子，是吳茂仁醫師的助理，同樣被帶到北檢複訊，原來他們被指控，涉嫌勾結殯葬業者，沒有驗屍就開立死亡證明。
-
-吳茂仁醫師遭檢舉，支援住宅或安養機構死者，行政相驗業務時，沒有了解實際死因，只有核對個人資料，就簽發死亡證明，每張收費一到三千，甚至只找女助理到場，涉嫌偽造文書兩人分別以50萬，以及10萬元交保。
-
-當事名醫吳茂仁說：「那麼多醫生裡面，他可能找A找B找C，那他的選擇，那人家選擇我去替他服務，就我的立場，我沒有理由去拒絕人家。」
-
-吳茂仁醫師否認勾結，但在20多年前他就被檢舉過類似案件，時任台北市議員王浩(2024.06)說：「有多少人，不該埋進土裡，不該進了火化爐，我們不知道。」
-
-當時他在內湖開診所，被當時的民代檢舉，28個月內一共開出3089張死亡證明，比榮總台大還要多，超過100張死因都是心律不整，但最後檢方查無不法結案，沒想到歇業多年，吳茂仁再度捲入假證明風波。
-
-當事名醫吳茂仁說：「請他舉出哪一家，任何一家都可以，跟我簽約的關係，請他舉出來，甚至不要說任何一家，任何一個葬儀界的禮儀師都可以，完全沒有。」「對我而言，我20年前一切合法，20年後我還是一切合法。」
-
-吳茂仁醫師解釋所有行為，純粹是出於良心要服務社區，有沒有違法交給司法釐清，但捲入風波時隔多年，名醫再度受到關注。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611103099300.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610173090944.jpg&q=75"></div>
-
-標籤：名醫、交保、死亡證明、吳茂仁
-
-
----
-### 台達電創辦人鄭崇華92歲辭世　打造電源龍頭王國 - 綜合
-
-*2026-12-31 19:40｜華視新聞網*
-
-台達電創辦人鄭崇華92歲辭世 打造電源龍頭王國
-
-台達電創辦人鄭崇華，昨(30)日辭世、享耆壽92歲。他曾謙稱自己只是平凡的人，但回顧他的人生與對產業界的影響，其實很不平凡。他1971年創立台達電子，從15人的加工小廠房，一步步打造成全球電源管理與散熱大廠，也曾以新台幣約4800億元身價，名列台灣前四大富豪。而公司今(31)日發布重訊證實，並表示後續將遵照遺願，懇辭各界輓聯與花籃。
-
-達電創辦人鄭崇華(2023)說：「實際上，我只是個平凡的人，實在不敢當。」台達電創辦人鄭崇華，曾在新書發表會分享畢生見聞，謙稱自己只是平凡的人，但92年來的點點滴滴與對產業界的影響，卻不平凡，台達電創辦人鄭崇華(2023)說：「(爸爸)他說做好事是為自己做，不是為了沽名釣譽。」
-
-鄭崇華在2026年12月30日與世長辭，台達電31日發布重訊證實，將遵照遺願不發訃聞不辦公祭，懇辭各界輓聯與花籃，台達電創辦人鄭崇華(2021)說：「一個公司做到50年啊，我也不知道是長還是短。」
-
-1971年以新台幣30萬元籌資起家，租下廠房帶著15名員工，生產電視機線圈，一步一步，將公司打造成電源管理與散熱大廠，享譽國際，還曾以台幣約4800億身價，名列台灣前四大富豪，更致力環保永續獲得環保教父美名，也出版過不少書籍，台達電創辦人鄭崇華(2024)說：「我們要趕快把核四拿來用，假如再拖下去的話，像外商就不再過去那麼積極與台灣做生意。」
-
-心繫產業發展與能源政策，也長年投入科技產業及學術發展，2013年獲選工研院院士，2016年獲頒二等景星勳章，2024年獲頒李國鼎獎，而2008年時國際天文聯合會，更將一顆小行星以他為名，如今永留星空，台達電創辦人鄭崇華(2016)說：「假如一兩個出問題，你怎麼把它拿下來。」
-
-曾親自帶領前總統蔡英文，時任台南市長的總統賴清德，參觀台達電綠能工廠，對廠內每個細節瞭若指掌，鄭崇華曾以「利他」精神帶領企業走過半世紀，雖然傳奇一生在2026年末落幕，但人生故事與理念將繼續流傳。
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115085.jpg"></div>
-
-標籤：台達電、鄭崇華、辭世
-
-
----
-### 韓星Rain赴緬甸參加跨年　翁山蘇姬次子籲取消 - 國際
-
-*2026-12-31 19:40｜華視新聞網*
-
-韓星Rain赴緬甸參加跨年 翁山蘇姬次子籲取消
-
-2026年的最後一天，世界各地都在舉辦各種活動迎接新的一年。緬甸也在最大城市仰光舉辦跨年活動，還邀來南韓歌手「Rain」和「Suho」參參加。不過這場演出卻遭到緬甸民主派人士抵制，擔心韓星淪為軍方粉飾太平的宣傳工具。就連緬甸民主運動領袖翁山蘇姬的兒子，也親自寫下公開信，呼籲Rain取消演出。不過Rain已經在當地時間29日晚間抵達仰光，準備登台開唱。「Suho」的經紀公司則證實，他已經取消這次的演出。
-
-南韓歌手Rain(12/23)說：「你好緬甸，大家好，我是Rain鄭智薰，為了和緬甸的粉絲們一起迎接新年，我將前往仰光。」南韓媒體報導，韓流巨星Rain，2005年憑韓劇浪漫滿屋，在緬甸走紅，並確立K-POP第一代歌手的地位。
-
-當地一間娛樂公司，日前公布邀請Rain，參加在緬甸第一大城仰光，舉辦的跨年活動，結果遭到緬甸粉絲強烈反彈，緬甸民主派更抵制活動。
-
-JTBC新聞台記者說：「緬甸民主運動的象徵，翁山蘇姬女士的兒子阿里斯，公開請求(Rain)取消出席演出，他呼籲，雖然與歌手的本意無關，但這些演出可能會被利用來，美化軍方的統治，『不希望這位激勵一代人的藝術家，淪為對人類痛苦漠不關心的象徵』。」
-
-綜合外媒報導，主辦跨年活動的公司，疑似與緬甸軍事政變領袖，也就是現任總統敏昂萊家族有關，不過路透社和法新社，並無法證實這個說法，JTBC新聞台記者說：「早在上個月，男團EXO成員Suho，原本也要參加這場演出，但因當地粉絲的強烈反對，最終退出。」
-
-聯合國緬甸人權狀況特別報告員，也呼籲Rain不要美化緬甸軍方的屠殺，並請求他取消演出，根據緬甸媒體報導，Rain已經在29日抵達仰光。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612073109235.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313118014.jpg&q=75"></div>
-
-標籤：跨年、RAIN、翁山蘇姬、韓星
-
-
----
-### 柯莉絲汀願披白袍戰立委補選　林昱孜批：政治投機 - 政治
-
-*2026-12-31 19:40｜華視新聞網*
-
-柯莉絲汀願披白袍戰立委補選 林昱孜批：政治投機
-
-美食網紅柯莉絲汀之前以無黨籍參選嘉義市議員落選，她昨(30)日表態，願代表民眾黨投入2027年嘉義市立委補選，引來曾代表民眾黨參選議員的林昱孜不滿，痛批「這就是最標準的政治投機」，民眾黨嘉義市部主委張啓楷之前曾說，挺國民黨前嘉義市長黃敏惠出戰，面對柯莉絲汀的表態，他說歡迎有意爭取者表達意願，但也強調嘉義市是藍白合示範區，這次補選能否來得及整合，待兩黨中央做最後決定，沒有把話說死。
-
-網紅柯莉絲汀說：「我有意代表台灣民眾黨投入嘉義市立委補選，心存善念，盡力而為。」不過此話一出，也引來白營幹部，這次代表民眾黨出戰議員，以400多票成為落選頭的林昱孜不滿。
-
-民眾黨嘉義黨部副執行長林昱孜說：「昨天有看到柯小姐公開發文表示，願意再次承擔代表台灣民眾黨爭取立委補選，真的看不下去，這就是最標準的政治投機。」而網紅小商人則以電影台詞，「我進來了，我又出去了」來諷刺，九合一選前切割民眾黨的柯莉絲汀。
-
-至於曾表態挺國民黨前嘉義市長黃敏惠，投入立委補選的，民眾黨嘉義市黨部主委張啓楷，發聲明說歡迎有意爭取者表達意願、提出申請，但也強調嘉義市是藍白合示範區，這次立委補選能否來得及整合，尚待兩黨中央做最後決定，沒把話說死，畢竟國民黨主席鄭麗文點名黃敏惠，是黨中央「高度鼓勵」的人選。
-
-至於綠營，嘉義市立委補選參選人(民)曾錦源說：「希望能夠有機會來第一線國會，透過立法監督。」相較藍白還在喬合不合，民進黨已經拍板由律師曾錦源出戰，嘉義市這個藍白合示範區，2027立委補選，是合還是各走各的，持續受關注。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313118009.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313118010.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313118008.jpg&q=1"></div>
-
-標籤：立委、補選、林昱孜、柯莉絲汀
-
-
----
 ### 跨年夜「冷空氣」攪局　北東愈晚雨愈明顯！ - 氣象
 
 *2026-12-31 18:50｜華視新聞網*
@@ -238,9 +104,9 @@ JTBC新聞台記者說：「緬甸民主運動的象徵，翁山蘇姬女士的�
 
 南部山區出現難得一見的壯闊雲海，不少民眾都不畏低溫，清晨上山欣賞，還拍下美麗畫面PO網分享，不過氣象站表示，2027年元旦，受到大陸冷氣團影響，風向轉北風且風力變強，山區出現雲海的機率降低，因此31日的夢幻雲海，加上最後的日出，也為2026年畫下完美句點。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117993.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117993.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117992.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117992.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117987.jpg&q=1"></div>
 
@@ -270,7 +136,7 @@ JTBC新聞台記者說：「緬甸民主運動的象徵，翁山蘇姬女士的�
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612103110711.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611133100879.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611133100879.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610043086121.jpg"></div>
 
@@ -300,11 +166,11 @@ JTBC新聞台記者說：「緬甸民主運動的象徵，翁山蘇姬女士的�
 
 彰化縣警員林分局東山派出所所長鄧俊傑說：「警方在現場查扣刀子2把，全案移送台灣彰化地方檢察署偵辦。」租賃糾紛演變成刑事案件，警方訊後也依殺人未遂及傷害等罪嫌，將房客移送法辦。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612033108012.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612033108012.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/87/1f/55/fc/871f55fcd480d95ec3ba850c75482767.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611253105028.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611253105028.jpg"></div>
 
 標籤：刺傷、房東、攻擊、利器、惡房客
 
@@ -326,11 +192,11 @@ JTBC新聞台記者說：「緬甸民主運動的象徵，翁山蘇姬女士的�
 
 遊樂園協理說：「大怒神，笑傲飛鷹，還有我們水樂園的高空塔，那都有推出限量席次，在倒數時刻，5，4，3，2，1，可以拍攝煙火。」跨年倒數變成刺激冒險，新的一年在尖叫聲度過。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117987.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117987.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117985.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117985.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117986.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117986.jpg"></div>
 
 標籤：跨年、挑戰、樂園、刺激
 
@@ -358,7 +224,7 @@ JTBC新聞台記者說：「緬甸民主運動的象徵，翁山蘇姬女士的�
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116087.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117984.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117984.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117986.jpg&q=75"></div>
 
@@ -382,11 +248,11 @@ JTBC新聞台記者說：「緬甸民主運動的象徵，翁山蘇姬女士的�
 
 曾以基進黨身分，當選台中立委的陳柏惟，在2021年遭罷免後，於2026年4月加入民進黨，出任立委王定宇服務處執行長，證實已遷居台南市歸仁區，在王定宇身邊學習政治工作，被視為交棒參選的前哨，放眼2028立委選舉，地方超前部署已經是現在進行式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fa6%2F8e%2F62%2Fed%2Fa68e62ed3eecb00242bc7be362d8b4e1.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/a6/8e/62/ed/a68e62ed3eecb00242bc7be362d8b4e1.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117795.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117795.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117698.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117698.jpg"></div>
 
 標籤：立委、民進黨、補選、林宜瑾、郭貞慧
 
@@ -414,7 +280,7 @@ JTBC新聞台記者說：「緬甸民主運動的象徵，翁山蘇姬女士的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fa6%2F8e%2F62%2Fed%2Fa68e62ed3eecb00242bc7be362d8b4e1.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117984.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117984.jpg"></div>
 
 標籤：立委、請辭、林宜瑾
 
@@ -440,9 +306,9 @@ JTBC新聞台記者說：「緬甸民主運動的象徵，翁山蘇姬女士的�
 
 到底人是不是他殺的，高大成認為，以種種跡象來看，金姓男子就是凶手，只是他城府極深，讓檢方不易攻破，而案件從一審的無罪，二審改判7年6個月，關鍵的三審，如何讓他開口認罪，檢方仍極力突破。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117292.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117292.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbc%2Ff4%2Fc6%2Fcc%2Fbcf4c6cc4982df764cc4a6bd6df7afde.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/bc/f4/c6/cc/bcf4c6cc4982df764cc4a6bd6df7afde.webp"></div>
 
 標籤：檢警、凶嫌、韓籍、殺女
 
@@ -464,11 +330,11 @@ JTBC新聞台記者說：「緬甸民主運動的象徵，翁山蘇姬女士的�
 
 台南市政府新聞處長黃文鍠說：「就尊重司法的處理，提醒大家對生命要尊重。」事件已經進入了司法程序，所以我們就尊重司法的處理，提醒大家對生命要尊重，貴賓犬從住家消失，遺留下滿屋疑點，飼主供稱棄屍地點，尚未尋獲狗狗遺體，說法是否屬實，有待檢警查證。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117385.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117385.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116531.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116531.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117992.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117992.jpg"></div>
 
 標籤：飼主、棄屍、交保、虐狗
 
@@ -492,11 +358,11 @@ JTBC新聞台記者說：「緬甸民主運動的象徵，翁山蘇姬女士的�
 
 交通部長陳世凱不敢大意，和台鐵董事長鄭光遠，一同北上查看，基隆市長謝國樑也趕到場，指示晚間搶修時務必要換軌完成，基隆市長謝國樑說：「換軌的距離大概是10幾到20公尺，(換軌)不要影響到明天(1/1)車輛的通行。」跨年元旦在即，軌道突傳異常，台鐵急忙搶修，就怕會影響返鄉出遊人潮。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610073087078.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610073087078.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253116048.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253116048.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612063108923.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612063108923.jpg"></div>
 
 標籤：搶修、台鐵、軌道、列車、異常
 
@@ -522,7 +388,7 @@ JTBC新聞台記者說：「緬甸民主運動的象徵，翁山蘇姬女士的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612253115886.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117800.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117800.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117799.jpg"></div>
 
@@ -548,11 +414,11 @@ JTBC新聞台記者說：「緬甸民主運動的象徵，翁山蘇姬女士的�
 
 原本要傳達的交通管制訊息，反而成了民眾猜不透的路口謎題，高公局表示，後續將和南投縣府相關單位會勘，若確認沒有設置必要，就會由高公局負責移除，這面在路口17年的神秘標誌，也可能就此走入歷史。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117830.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117830.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117829.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117829.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612313117835.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612313117835.jpg"></div>
 
 標籤：交通、標誌、神祕、鳥嘴潭
 
@@ -574,97 +440,97 @@ JTBC新聞台記者說：「緬甸民主運動的象徵，翁山蘇姬女士的�
 
 住宅處提醒，採紙本申請的民眾，請於受理期間填妥申請書及備妥相關文件，於上班時間親送至住宅處住宅服務科（台中市西屯區文心路二段588號行政1館），或以郵寄方式提出申請，申請日期以寄出時郵戳為憑。相關補貼資訊及申辦疑問，可洽諮詢服務專線04-2293-6001。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612293116981.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612293116981.jpg&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117830.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117830.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612313117838.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612313117838.jpg"></div>
 
 標籤：台中、補助、租金、育兒
 
 
 ---
-### 北上赴院會請命！　賴瑞隆喊「22項優先建設」 - 政治
+### 日本遊客吃到「豆棗」驚豔　台網友熱心指引哪買 - 生活
 
-*2026-12-31 19:35｜華視新聞網*
+*2026-12-31 19:45｜華視新聞網*
 
-北上赴院會請命！ 賴瑞隆喊「22項優先建設」
+日本遊客吃到「豆棗」驚豔 台網友熱心指引哪買
 
-今(31) 日 行政院會，六都中有五都市長都親自出席，就是要向中央請命，爭取地方建設。高雄市長賴瑞隆更是有備而來，提出22項優先建設。像是高雄捷運經費還短缺136億元，另外紫線的部分，也希望趕在明年第一季完成可行性核定。另外，由於高雄今年淹水災情嚴重，賴瑞隆也特別提到治水，希望針對不足的部分再加強。
+台灣的在地美食，最近又成功征服了日本遊客的胃！有一位日本網紅來台旅遊，在飯店吃早餐時，意外愛上了清粥小菜常見的配角「豆棗」，甜甜的滋味讓她念念不忘，特地發文求助哪裡買得到。但不只豆棗，台灣美食享譽國際，還有番薯酥跟烤玉米粒等，也都成為許多日本觀光客來台必吃、必買的熱門選項。
 
-縣市長們上任後的第一次行政院會，六都中有五都市長親自出席，各自來請命爭取地方建設，台中市長何欣純說：「不好意思讓你們等那麼久。」
+才說日本遊客對台式鍋貼驚為天人，現在對台灣食物驚豔的日本客再添一人，驚豔的是哪位它豆棗，橘紅色的顏值甜甜的口感，是白粥的好搭檔之一。
 
-民進黨今年有三人順利當選直轄市長，分別是台中市長何欣純台南市長陳亭妃，以及高雄市長賴瑞隆，三人紛紛向中央爭取建設經費。其中賴瑞隆更直接向中央提出22項優先建設，2022年動工的高雄黃線，截至11月整體工程進度約16.26%，預計2032年局部通車，2034年全線通車，不過想如期完工，經費很重要！
+最近日本YouTuber佐治優子到高雄旅遊，她上網發文表示在飯店的早餐品項中吃到豆棗，覺得很好吃，想要買一些，但不知道哪裡有販售，意外掀起台灣網友熱心推薦她，有人說一般超市菜市場都有賣。
 
-高雄市長賴瑞隆說：「高雄的捷運的經費今年還短缺了136億，那另外還有紫線，在過去的時候包括賴清德總統也有答應了，這個會全力來協助，能夠趕在今年(2027年)的第一季的時候，來完成可行性的一個核定。」
+豆棗是台灣一種古早味加工品，多是豆皮油炸後，再以糖醬油鹽等蜜煮入味，外觀呈深褐或紅褐色，口感偏甜帶嚼勁，個頭雖然小，但清粥小菜餐廳的餐檯上，必定有它一席之地，是不是也盤踞來店的日本客肚子裡。
 
-向中央喊出具體時間，賴瑞隆很關心捷運工程進度，像是上任第一個重大建設視察，就是捷運黃線工程進度，另外治水也要處理就是因為，高雄淹水，高雄今年淹水災情慘重，賴瑞隆上任後，也前往視察典寶溪芋寮滯洪池工程，工程規劃新增滯洪面積約20公頃，滯洪量約45萬噸。
+清粥小菜業者說：「他們吃完，吃很乾淨，超乾淨，我就很疑惑，他們全吃了，日本客人喜歡吃還是其他國家客人，也喜歡吃豆棗，台灣客人最喜歡吃。」
 
-當時賴瑞隆就指示指示水利局，與國土署協調合作，加速土方去化及喬木移植作業，並請託立委協助爭取水利署，增籌約3億元經費，高雄市長賴瑞隆說：「這幾年其實高雄在於治水，包括滯洪池，抽水站，堤防等等，都有很好的一個成效，但是還是有一些部分還不足的地方，再來拜託院長今年的一個治水的經費，能夠提早的來支持補助。」
+也有日本客發文說吃台灣的番薯酥，一片接一片停不下來，還有日本客吃完烤玉米本尊後，還迷上了雲林農會推出的烤玉米粒，炭烤香搭酥脆口感，讓日本旅客來台灣的嘴欲罷不能。
 
-上任後首次院會，賴瑞隆北上親自向卓院長請命，要承接前市長陳其邁緊緊緊的精神，加速建設港都。
+<div align="center"><img src="https://www.cts.com.tw/data/images/be/6a/22/c6/be6a22c6595e8a99e68790c061a55ca6.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612313117840.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313118014.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612313117835.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313118011.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611233104431.jpg&q=75"></div>
-
-標籤：市長、行政院會、建設、賴瑞隆
+標籤：美食、遊客、豆棗、在地
 
 
 ---
-### 「杜鵑花直飲台」跨年再現　綠憂衛生　蔣：盼節能減碳 - 綜合
+### 柯莉絲汀願披白袍戰立委補選　林昱孜批：政治投機 - 政治
 
-*2026-12-31 19:35｜華視新聞網*
+*2026-12-31 19:40｜華視新聞網*
 
-「杜鵑花直飲台」跨年再現 綠憂衛生 蔣：盼節能減碳
+柯莉絲汀願披白袍戰立委補選 林昱孜批：政治投機
 
-台北101旁邊的人行道上，出現了造型奇特的飲水機，原來這是北水處在大型活動時就會出動的杜鵑花直飲台，可以讓民眾自備水壺裝水、或是直接飲用；但這個特殊的造型也引發部分網友批評，沒有遮蓋的設計也產生衛生疑慮，議員更質疑會不會有老鼠爬上去喝水？對此北水處回應，設置期間都會有專人在現場維護。
+美食網紅柯莉絲汀之前以無黨籍參選嘉義市議員落選，她昨(30)日表態，願代表民眾黨投入2027年嘉義市立委補選，引來曾代表民眾黨參選議員的林昱孜不滿，痛批「這就是最標準的政治投機」，民眾黨嘉義市部主委張啓楷之前曾說，挺國民黨前嘉義市長黃敏惠出戰，面對柯莉絲汀的表態，他說歡迎有意爭取者表達意願，但也強調嘉義市是藍白合示範區，這次補選能否來得及整合，待兩黨中央做最後決定，沒有把話說死。
 
-台北市長蔣萬安說：「它是移動式的，(是)，所以在跨年大型活動，(都可以都可以)。」親自視察台北市跨年晚會現場，從會場維安警員配置人流管制，台北市長蔣萬安也特別走進會場旁邊的，移動式負壓式吸菸室考察，但其實為了讓民眾能在參與跨年晚會時更加便利，北市府還準備了這個設施。
+網紅柯莉絲汀說：「我有意代表台灣民眾黨投入嘉義市立委補選，心存善念，盡力而為。」不過此話一出，也引來白營幹部，這次代表民眾黨出戰議員，以400多票成為落選頭的林昱孜不滿。
 
-三座杜鵑花造型的直飲台，坐落在人來人往松智路上的人行道，路過民眾可以使用水壺裝水，也可以直接飲用，民眾說：「這個看起來很新穎，(使用過)公園外面的(直飲台)，在那邊走一走累了，覺得還不錯啊。」民眾說：「(會使用嗎)，看情況吧，就是生水你喝不喝的問題而已。」
+民眾黨嘉義黨部副執行長林昱孜說：「昨天有看到柯小姐公開發文表示，願意再次承擔代表台灣民眾黨爭取立委補選，真的看不下去，這就是最標準的政治投機。」而網紅小商人則以電影台詞，「我進來了，我又出去了」來諷刺，九合一選前切割民眾黨的柯莉絲汀。
 
-原來這三座杜鵑花直飲台，是移動式飲水機，每當北市府有活動需求比如跨年晚會，就能在會場周邊派上用場，由台北自來水事業處，委託科技設計製造，決標金額為148萬5750元，自2024年12月31日的跨年晚會啟用，每座設置有三個水龍頭，甚至還有一塊太陽能板。
+至於曾表態挺國民黨前嘉義市長黃敏惠，投入立委補選的，民眾黨嘉義市黨部主委張啓楷，發聲明說歡迎有意爭取者表達意願、提出申請，但也強調嘉義市是藍白合示範區，這次立委補選能否來得及整合，尚待兩黨中央做最後決定，沒把話說死，畢竟國民黨主席鄭麗文點名黃敏惠，是黨中央「高度鼓勵」的人選。
 
-台北市議員(民)張文潔說：「我們看到台北市的天空有許多鳥類或昆蟲，或是近期都還能在台北市街頭，看到鼠輩橫行，橫衝直撞的畫面，會不會老鼠口渴也爬上來想飲水。」
+至於綠營，嘉義市立委補選參選人(民)曾錦源說：「希望能夠有機會來第一線國會，透過立法監督。」相較藍白還在喬合不合，民進黨已經拍板由律師曾錦源出戰，嘉義市這個藍白合示範區，2027立委補選，是合還是各走各的，持續受關注。
 
-台北市長蔣萬安說：「那最重要我們希望能夠提供免費的飲水，那更重要也是希望能夠減塑減碳。」對此台北自來水事業處也回應，杜鵑花直飲台設置期間，都會有專人留守，同時宣導節能減碳，要讓民眾喝得安心。
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313118009.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313118008.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313118010.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117995.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313118008.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117994.jpg&q=1"></div>
-
-標籤：衛生、跨年、杜鵑花、節能減碳、直飲台
+標籤：立委、補選、林昱孜、柯莉絲汀
 
 
 ---
-### 台中跨年交通網升級！　停車位.即時路況秒掌握 - 綜合
+### 遭控盲開死亡證明！　名醫吳茂仁50萬交保喊冤 - 社會
 
-*2026-12-31 19:35｜華視新聞網*
+*2026-12-31 19:40｜華視新聞網*
 
-台中跨年交通網升級！ 停車位.即時路況秒掌握
+遭控盲開死亡證明！ 名醫吳茂仁50萬交保喊冤
 
-台中跨年晚會在中央公園登場，因為在這裡舉辦跨年，或是國慶焰火等大型活動，都會湧入大批人車，塞爆會場和周邊道路的交通，交通局今年升級架設「跨年即時交通網」，不同以往只是發圖卡搭配文字，今年的網站不僅串聯「鏡頭君」，點進去就能看到即時路況的影像，還有即時更新的停車位資訊，巧妙運用「水位圖」呈現，車格夠就是綠色，沒車位就是紅色，直覺又有趣的設計，引發民眾討論。
+從業超過三十年的內科名醫吳茂仁，具有支援住宅、安養機構死者行政相驗資格，卻被檢舉，涉嫌未經了解死因就開立死亡證明，甚至只派助理到場，台北地檢署複訊後，裁定50萬元交保，而他在二十多年前，就曾被民代質疑濫開死亡證明，當時查無不法，而這回又被指控，吳茂仁則是反擊，強調純粹是為民服務，否認違法。
 
-記者潘虹恩說：「來到台中中央公園跨年，人多，車也多，最怕的就是找不到車位，或不知道在哪裡搭接駁車，現在只要點開網站，就能一目了然。」點開台中跨年即時交通網站，上面有跨年會場的周邊即時路況，按下去就能看到各區即時影像，民眾說：「會，會比較好，看得滿清楚的。」
+走起路來腳步有些緩慢，被調查局人員帶到台北地檢署，他是名醫吳茂仁，穿著綠色外套的女子，是吳茂仁醫師的助理，同樣被帶到北檢複訊，原來他們被指控，涉嫌勾結殯葬業者，沒有驗屍就開立死亡證明。
 
-不只有即時影像助攻，就連停車場地圖也標給你看，剩餘車位，還是即時浮動更新，用水位圖呈現，車多沒位置就是紅色車位足夠就是綠色，民眾說：「我剛剛是騎車過來的，所以想說可以看一下附近的情形，我覺得有幫助，滿不錯的。」
+吳茂仁醫師遭檢舉，支援住宅或安養機構死者，行政相驗業務時，沒有了解實際死因，只有核對個人資料，就簽發死亡證明，每張收費一到三千，甚至只找女助理到場，涉嫌偽造文書兩人分別以50萬，以及10萬元交保。
 
-台中水湳中央公園舉辦多次跨年國慶焰火等大型活動，吸引大批人潮擠爆會場，搭接駁車也塞騎機車也塞，這次台中市府，推出交通即時網站，要讓民眾掌握路況又能一目了然，記者VS.民眾說：「(有人在討論這樣子)就是看到有人發連結，然後點進去大概看一下。」
+當事名醫吳茂仁說：「那麼多醫生裡面，他可能找A找B找C，那他的選擇，那人家選擇我去替他服務，就我的立場，我沒有理由去拒絕人家。」
 
-過去大多數人看到的交通指引，是一張圖搭配文字，今年市府針對跨年特地升級架設網站，結合即時影像還有動態停車位更新，網站一推出，不少民眾都說，今年的跨年資訊確實是有感升級。
+吳茂仁醫師否認勾結，但在20多年前他就被檢舉過類似案件，時任台北市議員王浩(2024.06)說：「有多少人，不該埋進土裡，不該進了火化爐，我們不知道。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116547.jpg&q=75"></div>
+當時他在內湖開診所，被當時的民代檢舉，28個月內一共開出3089張死亡證明，比榮總台大還要多，超過100張死因都是心律不整，但最後檢方查無不法結案，沒想到歇業多年，吳茂仁再度捲入假證明風波。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F2b%2F86%2F76%2F1c%2F2b86761c122157cb534ff5bbab5ac75b.webp&q=75"></div>
+當事名醫吳茂仁說：「請他舉出哪一家，任何一家都可以，跟我簽約的關係，請他舉出來，甚至不要說任何一家，任何一個葬儀界的禮儀師都可以，完全沒有。」「對我而言，我20年前一切合法，20年後我還是一切合法。」
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117995.jpg"></div>
+吳茂仁醫師解釋所有行為，純粹是出於良心要服務社區，有沒有違法交給司法釐清，但捲入風波時隔多年，名醫再度受到關注。
 
-標籤：跨年、交通、路況、升級
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611103099300.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610173090944.jpg"></div>
+
+標籤：名醫、交保、死亡證明、吳茂仁
 
 
 ---
@@ -672,17 +538,17 @@ JTBC新聞台記者說：「緬甸民主運動的象徵，翁山蘇姬女士的�
 
 *2026-12-31 17:30｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fed%2Fa1%2F1f%2Fd6%2Feda11fd63da418ceb434fe8be2b003d2.webp&q=75"></div><p align="center"><em>TaiwanPlus英語時事節目《Taiwan Talks》訪印度退役中將</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/ed/a1/1f/d6/eda11fd63da418ceb434fe8be2b003d2.webp"></div><p align="center"><em>TaiwanPlus英語時事節目《Taiwan Talks》訪印度退役中將</em></p>
 
 TaiwanPlus 旗艦國際時事訪談節目《 Taiwan Talks 》自 2022 年開播以來，已訪談超過 500 位政經領域專家，不僅收視屢創佳績，來賓的國際性與代表性也不斷提升。今年 9 月， 節目 獨家 請到 前 印度陸軍 炮兵署長 尚卡爾（P. R. Shankar ） 中將 ，深入解析印度自製超音速巡弋飛彈布拉莫斯（ BrahMos ）發展過程，及菲律賓、越南、印尼爭相洽購下可能形成的對中海上包圍圈。此外，現任菲律賓國防部長鐵歐多洛（ Gilberto Teodoro ）近日亦透露自己常收看《 Taiwan Talks 》，表示「節目資訊量豐富，且對議題探討得相當深入。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F8e%2Fcb%2Fd6%2Fa5%2F8ecbd6a516c94176c66b8f7472c59113.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/8e/cb/d6/a5/8ecbd6a516c94176c66b8f7472c59113.webp"></div>
 
 《 Taiwan Talks 》關注印太地緣政治議題，邀請台灣及各國學者、專家和政治人物以英語對談，為國際觀眾提供深入理解台海與印太的窗口，包括前美國國防部官員胡振東、淡江大學戰略所副教授黃介正、遠景基金會執行長賴怡忠等，皆為節目常客，近期更兩度邀得曾親自參與「布拉莫斯」飛彈試射的尚卡爾中將。他表示，由於飛行速度高達近 3 馬赫，中國現有軍備均難以攔截此超音速飛彈。而包括印尼、越南、阿聯、沙烏地阿拉伯等多個潛在買主，都正與印度洽談當中；菲律賓更在接收首批飛彈後，和印度進行追加採購協商，以提升對中國軍艦的嚇阻能力。
 
 除在台錄影外，《 Taiwan Talks 》也主動出擊，自 2024 年起陸續赴日本、韓國及菲律賓實地拍攝，參與新加坡「香格里拉對話」及「馬尼拉南海對話」論壇，拓展與各國國際關係及國防安全領域人士的交流。其中，節目團隊曾兩度赴菲律賓，專訪菲國國防部發言人帕蒂亞 - 塔伯路帕（ Francel Margareth Padilla-Taborlupa ）上校、海巡署發言人塔瑞耶拉（ Jay Tarriela ）少將等現役官員，第一手訪談菲國政府如何面對中國灰色衝突手段，將印太區域的重大安全議題帶給全球觀眾。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ffc%2F92%2Fa9%2F4d%2Ffc92a94dc7aa3188a6034ef03e4b70cf.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/fc/92/a9/4d/fc92a94dc7aa3188a6034ef03e4b70cf.webp"></div>
 
 對於節目多年來持續成長，主持人郭一吟（ Yin Khvat ）深感欣慰。她表示，《 Taiwan Talks 》已逐步改變國際社會對台灣的認知，讓台灣不再只是區域安全議題的討論對象，更成為國際對話中具有公信力與影響力的參與者，甚至能進一步形塑全球對相關議題的討論。她也感性地說：「我是為了台灣而努力做這個節目。」
 
@@ -690,7 +556,7 @@ TaiwanPlus 執行長何國華表示，《 Taiwan Talks 》是 TaiwanPlus 面向�
 
 《 Taiwan Talks 》以台灣為觀察起點，聚焦國際政治、地緣戰略、國家安全、全球經濟及科技發展等重要議題，透過深度訪談、專業分析與多元觀點交鋒，協助國際觀眾理解印太局勢，以及台灣在其中扮演的關鍵角色，讓來自台灣的觀點成為國際公共對話的一環。歡迎至 TaiwanPlus 官網 及《 Taiwan Talks 》YouTube 頻道 收看，掌握印太局勢最新動態。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612273116371.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612273116371.jpg"></div>
 
 標籤：英語、時事
 
@@ -736,11 +602,11 @@ TaiwanPlus 執行長何國華表示，《 Taiwan Talks 》是 TaiwanPlus 面向�
 
 資料涵蓋：社團、論壇與 Threads 等網友自然討論，統一超商 CITY PRIMA 精品咖啡共 4,438 筆、全家 Let’s café 單品咖啡共 1,613 筆。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117695.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117695.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117694.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117693.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117693.jpg"></div>
 
 標籤：精品咖啡
 
@@ -816,7 +682,7 @@ Musetti 錯過跟家人一起歡度耶誕節沒關係，他帶回超大好禮，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fa6%2F8e%2F62%2Fed%2Fa68e62ed3eecb00242bc7be362d8b4e1.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/a6/8e/62/ed/a68e62ed3eecb00242bc7be362d8b4e1.webp"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -876,11 +742,11 @@ Musetti 錯過跟家人一起歡度耶誕節沒關係，他帶回超大好禮，
 
 曾經是伸展台上的亮麗焦點，轉身投身公益現場，擔任終身志工，人生軌道進入瑜伽教室，她以不同身分，為生命各階段寫下註記。年齡不是問題，她持續學習，陳淑麗的下半場人生，依舊綻放精彩亮點。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202609%2F202609263082409.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202609/202609263082409.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F0b%2F92%2F76%2F7a%2F0b92767a8134704bfa00a0d7bbf08908.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/0b/92/76/7a/0b92767a8134704bfa00a0d7bbf08908.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fde%2F86%2F33%2Fe0%2Fde8633e0334556af7b0d72b31a8266d1.webp&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/de/86/33/e0/de8633e0334556af7b0d72b31a8266d1.webp"></div>
 
 標籤：藝人、明星、瑜珈、華視新聞雜誌、孫越、陳淑麗、反菸、公益
 
@@ -902,41 +768,11 @@ Musetti 錯過跟家人一起歡度耶誕節沒關係，他帶回超大好禮，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612303117664.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612303117664.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612303117657.jpg&q=75"></div>
 
 標籤：宜蘭、環境、博覽會、永續
-
-
----
-### 資料中心吃電.噪音多　美企業推「海上浮動資料中心」 - 國際
-
-*2026-12-30 19:45｜華視新聞網*
-
-資料中心吃電.噪音多 美企業推「海上浮動資料中心」
-
-AI人工智慧蓬勃發展，然而各國資料中心一間間蓋起來，也因為影響景觀與噪音，還有AI需要龐大電力等問題，面臨不少民眾反對。不少科技業者也在試圖解決，資料中心需要能源的課題，其中美國一間新創企業，正在測試一款外形像火箭的「浮動式資料中心」，只要讓它浮在海中，就能直接把海浪轉為電力。
-
-起重機被貼上反AI標語，11月6日荷蘭阿姆斯特丹上演，民眾闖入工地的戲碼，反對微軟在當地，興建AI資料中心，隨著AI迅速發展，從歐美到亞洲各國，一座座資料中心拔地而起，在科技界眼中是福音，對一般民眾來說，卻是聽覺和視覺雙重壓力。
-
-日本千葉縣柏市居民後藤進說：「那個壓迫感非常大，我每天看著看著，精神上的負擔相當大。」宛如巨獸的資料中心，難免影響景觀，同時大量的冷卻設備，也成為噪音一大來源。
-
-法國公民團體成員傑哈德說：「研究顯示環境噪音會增加，至少在白天是這樣，也能想像晚上的情況(相同)。」資料中心對環境的影響，也是源自AI需要，非常龐大的電力，而當在陸地面臨阻力，也有科技相關業者，將目光轉往海洋，美國有新創企業，正在測試旗下的，浮動式資料中心。
-
-新創企業技術經濟總監索爾遜說：「我們正在研發一款機械，稱為『能源節點』或簡稱節點，它會把海浪轉化為電力。」外型宛如火箭的裝置，就是他們正在研發的，浮動式資料中心原型，特色是不需纜線，也不用固定海床，只需要讓它直立，浮在海中就能發電。
-
-新創企業總工程師普雷斯說：「它會隨著海浪起伏上下擺動，把海水往上推入一個大型氣室，裡面一半是水一半是空氣，氣室裡的空氣要膨脹，便把水向下擠壓，迫使水往下流過渦輪機，帶動發電機運轉，然後整個循環重新開始。」
-
-華爾街日報報導，他們的最新測試型號Ocean 3，已搭載GPU運算，發電量約30千瓦，他們計畫在2027年，推出新一代產品，發電量達200千瓦，並且正式商業化，面對AI浪潮來襲，如何解決能源問題，也是各國首要課題。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117959.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117972.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117973.jpg&q=75"></div>
-
-標籤：人工智慧、AI、打開世界之門
 
 
 ---
@@ -956,8 +792,8 @@ AI人工智慧蓬勃發展，然而各國資料中心一間間蓋起來，也因
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117830.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117830.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117829.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117829.jpg"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

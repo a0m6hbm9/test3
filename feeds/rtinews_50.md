@@ -1,3 +1,25 @@
+### 習近平新年賀辭 對台重彈統一舊調
+
+*2026-12-31 20:28｜鍾錦隆*
+
+[Rti央廣新聞] 中國國家主席習近平今(31日)晚透過央視新聞聯播發表2027年新年賀辭，除宣稱中國2026年經濟「在風浪中頂...
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/44d1b4d4-11fb-45fc-b58b-38be8145f333.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國國家主席習近平發表2027年新年賀辭。(新華社∕ AFP)</em></p>
+
+中國國家主席習近平今(31日)晚透過央視新聞聯播發表2027年新年賀辭，除宣稱中國2026年經濟「在風浪中頂壓前行，彰顯出強大活力和韌性」外，並在涉台部分重彈北京一貫的「祖國統一大業」等論調。
+
+習近平按慣例在今天發表新年賀詞，內容提到中國經濟「在風浪中頂壓前行，彰顯出強大活力和韌性」，並提到當前人工智慧（AI）迅猛發展，他到內蒙古烏蘭察布看了算力中心，塞外邊城轉型為草原雲谷。
+
+他還說，當今世界變亂交織，中俄美3國元首今年實現歷史性會晤，發表和平宣言，為推動全球穩定安全發展發揮積極作用。
+
+關於2027年，習近平指中共21大將召開，要「團結一心，拚搏進取」，紮實做好各項工作；軍隊還將迎來「百年華誕」（指中共建軍100週年），要推進國防和軍隊現代化，努力建設「世界一流軍隊」。
+
+習近平並針對涉台、涉港澳、涉僑部分，聲稱「中華兒女無論身在何方，血脈始終相連；祖國是港澳長期繁榮穩定的堅實依託；希望更多台灣同胞參與到兩岸和平發展和祖國統一大業中來」。
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
 ### 台鐵春節出勤獎金最高6000元 高鐵調休日領500元
 
 *2026-12-31 19:51｜陳定杰*
@@ -6,7 +28,7 @@
 
 2026-12-31 19:51(12-31 19:59更新)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Ff8ddbded-2578-46d6-bc47-4e954d6aa3af.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/f8ddbded-2578-46d6-bc47-4e954d6aa3af.jpg?w=800&ssl=1&quality=75"></div>
 
 因應春節疏運，台鐵今天(31日)表示，規劃給予出勤員工每天新台幣1500元，最高6000元的出勤獎金。示意圖。 (FB/@TaiwanRailwayCorporation)
 
@@ -26,7 +48,7 @@
 
 [Rti央廣新聞] 台東縣政府舉辦的「2027台東跨年晚會-東漂去旅行」傍晚登場，但民眾中午前已提早到場卡位，有攤商推出...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261231000094.jpg&q=75"></div><p align="center"><em>台東縣政府31日舉辦「2027台東跨年晚會–東漂去旅 行」，下午尚未正式開演前，現場已湧入不少人潮。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261231000094.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>台東縣政府31日舉辦「2027台東跨年晚會–東漂去旅 行」，下午尚未正式開演前，現場已湧入不少人潮。</em></p>
 
 台東縣政府舉辦的「2027台東跨年晚會-東漂去旅行」傍晚登場，但民眾中午前已提早到場卡位，有攤商推出200公斤烤豬吸引遊客。台東縣長吳秀華下午視察，確保活動安全。 昨天(30日)下午已有休旅車進駐台東市海濱公園的晚會現場，今天(31日)中午攤商進場，各地歌迷陸續湧入，甚至有民眾全家出動，在草地上搭起帳篷，一邊等待晚會，一邊享受戶外野餐樂趣。 攤商看好商機，提早準備，一名攤商烤了一隻200公斤的豬，遠處就能聞到陣陣香氣。業者表示，今年(2026年)預估人潮更多，準備的食材數量也比往年增加一倍，希望讓遊客吃得開心，迎接新的一年。 吳秀華今天下午2時前往視察場地，確保能安全演出及動線規劃。 吳秀華表示，台東縣政府團隊已就會場安全維護、人流管制、交通疏導、公廁設置及攤商消費加倍券等事項完成整體規劃，全力做好準備，迎接來自全國各地的民眾。 主辦單位台東縣政府文化處表示，今年跨年晚會邀請徐佳瑩、韋禮安、告五人、彭佳慧、蔡健雅、滅火器等實力唱將輪番演出，韓流情歌王子圭賢、SAYA張惠春「K歌金曲大包廂」，讓全場一起熱血大合唱，下午5時30分開始吳秀華FB、台東縣政府YT、三立新聞網YT、完全娛樂YT、MOD連結首頁轉播，全程無廣告直播。 除藝人演出，今年準備長達600秒的跨年煙火秀，有台東光橋煙火，且高空煙火最大施放至24吋，打造高張力、沉浸式的跨年演唱會體驗。消防局特派一輛消防車現場駐點及出動空拍機即時監測施放區域，並增設場內及場外的人員駐點，以利緊急處理零星火苗燃燒。
 
@@ -43,48 +65,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fced2b7f1-6511-48e1-9dd8-216a588864ad.jpg&q=75"></div><p align="center"><em>數發部指出，MyData系統服務在12月16日出現異常，超過45萬筆戶籍資料可能遭不當下載或讀取。資料照。(Rti)</em></p>
 
 個人化資料自主運用(MyData)系統日前發生資安事件，45萬8986戶的戶籍資料可能遭不當下載或讀取。如今社群平台傳出數發部發公文統計公務員個資洩漏狀況，數發部今天(31日)表示，從未發公文進行任何相關調查或索取個資。 針對網路社群平台謠傳數位發展部「下公文要統計公務員個資洩漏狀況」，數發部今天傍晚嚴正聲明，從未發公文進行任何相關調查或索取個資。 數發部29日表示，駭客利用人工智慧(AI)工具，繞過個人化資料自主運用(MyData)身分驗證程式，透過內政部戶籍資料庫與MyData系統的程式介面(API)，取得戶籍及國民身分證資料，共45萬8986戶的戶籍資料可能遭不當下載或讀取。數發部30日上午10時起提供個人資料查詢服務。 數發部指出，MyData系統提供民眾申請跨政府機關的資料與進行身分驗證，並未保有民眾個資，對於MyData系統資安事件，數發部也不會以手機簡訊、電子郵件或通訊軟體等形式發送相關通知，請民眾提高警覺，避免受騙。數發部也將偕同其他機關主動提醒民眾注意，共同防範詐騙。
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
-### 「沙丘3」中國如期上映 影迷趕進戲院憂很快下檔
-
-*2026-12-31 19:10｜余思瑩*
-
-[Rti央廣新聞] 中國觀眾今天(31日)湧入電影院觀賞「沙丘：第三部」(中國稱「沙丘3」)。此前，由於服裝設計引發爭議，...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fe69ffa1b-c630-4356-8931-bcfe1cade20f.jpg&q=75"></div><p align="center"><em>好萊塢電影「沙丘3」在北京上映。</em></p>
-
-中國觀眾今天(31日)湧入電影院觀賞「沙丘：第三部」(中國稱「沙丘3」)。此前，由於服裝設計引發爭議，該片本月初的優先場次曾遭取消，導致外界一度擔憂電影能否如期上映，不過，該片最終仍順利上映。
-
-「沙丘：第三部」導演丹尼維勒納夫(Denis Villeneuve)原本預定出席的中國首映，以及提前試映的場次，均遭到取消，原因是該片服裝設計師在受訪時提到，男主角「甜茶」提摩西夏勒梅(Timothee Chalamet)在電影中的一套服裝造型，靈感來自達賴喇嘛(Dalai Lama)。
-
-在北京的一家IMAX戲院，該系列的粉絲在上映首日就趕來觀賞這三部曲的最終章。
-
-觀眾法蘭克．孫(Frank Sun)向美聯社表示：「我本來很擔心，但結果還好，至少我們能看到這部電影。」
-
-其他影迷則告訴美聯社，希望盡快進場觀賞，因為擔心電影上映期可能很短。
-
-北京居民孫雅秀(Sun Yaxiu，音譯)買了今天下午場的票。她說：「我覺得越早來看越保險，這樣比較讓人安心。」
-
-不過，法新社報導，今天北京很多前往觀影的民眾婉拒受訪，理由是涉及西藏和達賴喇嘛的話題過於敏感。
-
-一名不願透露全名的20多歲觀眾莉莉安(Lillian)說，她很喜歡「沙丘」系列的前兩部作品，因此過去幾週一直很擔心電影會遭到禁映。
-
-外國政府、企業、體育明星和電影工作者，在面對包括西藏、台灣和新疆地區的維吾爾少數民族等中國敏感議題時，都必須格外小心。
-
-在此同時，美國熱門音樂劇「漢密爾頓」(Hamilton)的製作方27日表示，該劇原定明年在中國演出，但申請已被駁回。
-
-官方並未提供駁回的具體理由。這部音樂劇講述了美國歷史人物亞歷山大．漢密爾頓(Alexander Hamilton)的故事，描述他如何與其他殖民地同胞聯手推翻英國統治，建立一個全新的民主共和國。
-
-今年10月，在皇家馬德里(Real Madrid)球員姆巴佩(Kylian Mbappé)發表了關於中國前領導人毛澤東的言論後，中國官方媒體隨即停止轉播西班牙甲級足球聯賽(La Liga)的賽事。
-
-此外，最新的電玩遊戲「俠盜獵車手6」(Grand Theft Auto VI, GTA 6)因為出現了台灣國旗，也引發了中國方面的不滿。
-
-中國官方電影平台預告 「沙丘3」12/31如期上映 沙丘3中國宣傳接連喊卡 央視原定週末重播前作也遭撤換
-
-中國官方電影平台預告 「沙丘3」12/31如期上映 沙丘3中國宣傳接連喊卡 央視原定週末重播前作也遭撤換 EF5F7204.CAP [IN] 12/31/26 18:28:56
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -218,13 +198,55 @@
 
 
 ---
+### 「沙丘3」中國如期上映 影迷趕進戲院憂很快下檔
+
+*2026-12-31 19:10｜余思瑩*
+
+[Rti央廣新聞] 中國觀眾今天(31日)湧入電影院觀賞「沙丘：第三部」(中國稱「沙丘3」)。此前，由於服裝設計引發爭議，...
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/e69ffa1b-c630-4356-8931-bcfe1cade20f.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>好萊塢電影「沙丘3」在北京上映。</em></p>
+
+中國觀眾今天(31日)湧入電影院觀賞「沙丘：第三部」(中國稱「沙丘3」)。此前，由於服裝設計引發爭議，該片本月初的優先場次曾遭取消，導致外界一度擔憂電影能否如期上映，不過，該片最終仍順利上映。
+
+「沙丘：第三部」導演丹尼維勒納夫(Denis Villeneuve)原本預定出席的中國首映，以及提前試映的場次，均遭到取消，原因是該片服裝設計師在受訪時提到，男主角「甜茶」提摩西夏勒梅(Timothee Chalamet)在電影中的一套服裝造型，靈感來自達賴喇嘛(Dalai Lama)。
+
+在北京的一家IMAX戲院，該系列的粉絲在上映首日就趕來觀賞這三部曲的最終章。
+
+觀眾法蘭克．孫(Frank Sun)向美聯社表示：「我本來很擔心，但結果還好，至少我們能看到這部電影。」
+
+其他影迷則告訴美聯社，希望盡快進場觀賞，因為擔心電影上映期可能很短。
+
+北京居民孫雅秀(Sun Yaxiu，音譯)買了今天下午場的票。她說：「我覺得越早來看越保險，這樣比較讓人安心。」
+
+不過，法新社報導，今天北京很多前往觀影的民眾婉拒受訪，理由是涉及西藏和達賴喇嘛的話題過於敏感。
+
+一名不願透露全名的20多歲觀眾莉莉安(Lillian)說，她很喜歡「沙丘」系列的前兩部作品，因此過去幾週一直很擔心電影會遭到禁映。
+
+外國政府、企業、體育明星和電影工作者，在面對包括西藏、台灣和新疆地區的維吾爾少數民族等中國敏感議題時，都必須格外小心。
+
+在此同時，美國熱門音樂劇「漢密爾頓」(Hamilton)的製作方27日表示，該劇原定明年在中國演出，但申請已被駁回。
+
+官方並未提供駁回的具體理由。這部音樂劇講述了美國歷史人物亞歷山大．漢密爾頓(Alexander Hamilton)的故事，描述他如何與其他殖民地同胞聯手推翻英國統治，建立一個全新的民主共和國。
+
+今年10月，在皇家馬德里(Real Madrid)球員姆巴佩(Kylian Mbappé)發表了關於中國前領導人毛澤東的言論後，中國官方媒體隨即停止轉播西班牙甲級足球聯賽(La Liga)的賽事。
+
+此外，最新的電玩遊戲「俠盜獵車手6」(Grand Theft Auto VI, GTA 6)因為出現了台灣國旗，也引發了中國方面的不滿。
+
+中國官方電影平台預告 「沙丘3」12/31如期上映 沙丘3中國宣傳接連喊卡 央視原定週末重播前作也遭撤換
+
+中國官方電影平台預告 「沙丘3」12/31如期上映 沙丘3中國宣傳接連喊卡 央視原定週末重播前作也遭撤換 EF5F7204.CAP [IN] 12/31/26 18:28:56
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
 ### 福建推購藥惠台措施 陸委會示警自行用藥風險
 
 *2026-12-31 18:26｜黃凡甄*
 
 [Rti央廣新聞] 中國福建省近日公布最新惠台政策，其中提到開放台灣民眾以醫保談判價格購買特定藥品。陸委會副主委梁文...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F0f96d4ec-27fc-403d-a1c4-15cabfec5fb2.jpg&q=75"></div><p align="center"><em>中國福建省近日放寬台灣民眾以醫保談判價格購買高價藥品，陸委會副主委梁文傑表示，民眾擅自買藥服用恐怕會有安全風險，政府也將持續研議將更多藥品納入健保給付。（黃凡甄 攝）</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/0f96d4ec-27fc-403d-a1c4-15cabfec5fb2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國福建省近日放寬台灣民眾以醫保談判價格購買高價藥品，陸委會副主委梁文傑表示，民眾擅自買藥服用恐怕會有安全風險，政府也將持續研議將更多藥品納入健保給付。（黃凡甄 攝）</em></p>
 
 中國福建省近日公布最新惠台政策，其中提到開放台灣民眾以醫保談判價格購買特定藥品。陸委會副主委梁文傑今天（ 31 日）表示，在進口藥物方面，中國確實比台灣更有優勢，但民眾擅自買藥服用恐怕會有安全風險；為了解決用藥問題，政府也將持續研議將更多藥品納入健保給付。
 
@@ -248,7 +270,7 @@
 
 2026-12-31 17:40(12-31 17:42更新)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Ff55fa899-4d0b-4afa-b64d-40940cda5fcc.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/f55fa899-4d0b-4afa-b64d-40940cda5fcc.jpg?w=800&ssl=1&quality=75"></div>
 
 針對中國最新公布的「反間諜法實施條例」，陸委會副主委梁文傑31日提醒赴陸可能遭遇的風險。（黃凡甄 攝）
 
@@ -274,7 +296,7 @@
 
 2026-12-31 16:59(12-31 17:01更新)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fcc2f5629-e5ea-4bf7-912d-a5534732502d.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/cc2f5629-e5ea-4bf7-912d-a5534732502d.jpg?w=800&ssl=1&quality=75"></div>
 
 陸委會副主委梁文傑表示，中華民國與中華人民共和國「互不隸屬」是客觀事實，不會因為任何事情改變。（黃凡甄 攝）
 
@@ -304,7 +326,7 @@
 
 2026-12-31 16:07(12-31 16:09更新)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F5751a394-32ff-4cdb-963e-a8c0d497dbc5.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/5751a394-32ff-4cdb-963e-a8c0d497dbc5.jpg?w=800&ssl=1&quality=75"></div>
 
 2027年中國全國人大、政協會議(通稱「兩會」)將分別於3月5日和4日在北京登場。
 
@@ -330,7 +352,7 @@
 
 [Rti央廣新聞] 美國民主黨於明年1月掌握國會多數後，將於1月5日表決法案，禁止總統未經許可對古巴發動新的敵對行動...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F818503e9-9d28-4271-abf5-33a6f3044974.jpg&q=75"></div><p align="center"><em>美國聯邦眾議院將於2007年1月5日表決禁止未經國會許可對古巴發動新的敵對行動的法案。圖為 美國國會大廈。 (中央社檔案照)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/818503e9-9d28-4271-abf5-33a6f3044974.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國聯邦眾議院將於2007年1月5日表決禁止未經國會許可對古巴發動新的敵對行動的法案。圖為 美國國會大廈。 (中央社檔案照)</em></p>
 
 美國民主黨於明年1月掌握國會多數後，將於1月5日表決法案，禁止總統未經許可對古巴發動新的敵對行動。學者分析，川普搶在新國會上任前出兵，是為了展現總統對軍事外交的絕對掌控權，雖然民主黨企圖以法案宣示抗衡，但面對否決權與立法拉鋸，府會衝突短期難有解方。此外，做為古巴盟友的中國，仍憂心美國將進一步在拉丁美洲清理中國勢力。
 
@@ -354,7 +376,7 @@
 
 [Rti央廣新聞] 美國駐中國大使館公布今天（31日）在微信公眾號發文，列出今年被分享最多的10則內容，中國旅美異議藝術...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F6bd45b6e-9588-4e19-b7fa-867bfff0edd5.jpg&q=75"></div><p align="center"><em>美國駐中國大使館31日在微信公眾號發文，列出今年被分享最多的10則內容，中國旅美異議藝術家高兟被以侵害英雄烈士名譽罪判刑3年的消息上榜。(翻攝美國駐華大使館官網)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/6bd45b6e-9588-4e19-b7fa-867bfff0edd5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國駐中國大使館31日在微信公眾號發文，列出今年被分享最多的10則內容，中國旅美異議藝術家高兟被以侵害英雄烈士名譽罪判刑3年的消息上榜。(翻攝美國駐華大使館官網)</em></p>
 
 美國駐中國大使館公布今天（31日）在微信公眾號發文，列出今年被分享最多的10則內容，中國旅美異議藝術家高兟被以侵害英雄烈士名譽罪判刑3年的消息上榜，其餘有4則內容則與美中元首互動有關。
 
@@ -378,7 +400,7 @@
 
 [Rti央廣新聞] 中國官媒央視新聞報導，中國國家主席習近平和俄羅斯總統普丁（Vladimir Putin）互致新年賀電，習近平強...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fefd57929-cfb4-4184-869b-6b68310d574a.jpg&q=75"></div><p align="center"><em>中國國家主席習近平（右）和俄羅斯總統普丁（左）互致新年賀電。資料照。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/efd57929-cfb4-4184-869b-6b68310d574a.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國國家主席習近平（右）和俄羅斯總統普丁（左）互致新年賀電。資料照。</em></p>
 
 中國官媒央視新聞報導，中國國家主席習近平和俄羅斯總統普丁（Vladimir Putin）互致新年賀電，習近平強調願和普丁在2027年繼續保持密切交往。俄烏戰爭背景下，中俄貿易額2026年創下歷史新高。
 
@@ -402,7 +424,7 @@
 
 [Rti央廣新聞] 上海在年底前清退(強制退場)不合規網約車(網路預約計程車)引發爭議。中國知名經濟學者周其仁對此表達不...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261225000115.jpg&q=75"></div><p align="center"><em>上海交通新規清退不合規網約車(網路預約計程車)，消費者反映「叫車難」。圖為上海虹橋機場第2航廈搭乘網約車處。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261225000115.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>上海交通新規清退不合規網約車(網路預約計程車)，消費者反映「叫車難」。圖為上海虹橋機場第2航廈搭乘網約車處。</em></p>
 
 上海在年底前清退(強制退場)不合規網約車(網路預約計程車)引發爭議。中國知名經濟學者周其仁對此表達不解，並質疑在中國當前經濟景氣偏弱的情況下，透過行政手段提高門檻、將一部分從業人員擠出市場，所產生的社會壓力將由誰來承接。
 
@@ -462,7 +484,7 @@
 
 [Rti央廣新聞] 中國市場監管總局昨天(30日)祭出「外賣平台補貼行為規範10條」，要求外賣平台良性競爭，不得透過長期、...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Ffcd7ded4-3bde-4b2c-8e1e-a9d3a69518f7.jpg&q=75"></div><p align="center"><em>中國市場監管總局30日祭出「外賣平台補貼行為規範10條」，要求外賣平台良性競爭。圖為中國外賣平台淘寶閃購在上海市地鐵站內的廣告。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/fcd7ded4-3bde-4b2c-8e1e-a9d3a69518f7.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國市場監管總局30日祭出「外賣平台補貼行為規範10條」，要求外賣平台良性競爭。圖為中國外賣平台淘寶閃購在上海市地鐵站內的廣告。</em></p>
 
 中國市場監管總局昨天(30日)祭出「外賣平台補貼行為規範10條」，要求外賣平台良性競爭，不得透過長期、大額補貼排除、限制市場競爭；不得變相要求商家、平台外送員承擔補貼成本。
 
@@ -518,7 +540,7 @@
 
 [Rti央廣新聞] 早年中國控制生育，但今天，政府卻急著打電話催生、發放育兒補貼與免費保健品。2016年中國實施「全面二...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F198dc366-0a23-4c6c-aadc-bd2694c5f624.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/198dc366-0a23-4c6c-aadc-bd2694c5f624.jpg?w=800&ssl=1&quality=75"></div>
 
 全面二孩政策實施滿十年，儘管中國政府從限制生育轉向積極催生，卻未能扭轉生育率持續下滑的趨勢。（AI生成）
 
@@ -536,7 +558,7 @@
 
 [Rti央廣新聞] 北京獨立家庭教會「香柏之家」12月20日突遭跨省市抓捕，至少25名骨幹與信徒被帶走，至今仍有14人下落不...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F994891d3-6ca2-4d4a-a7fe-28e2b961de1f.jpg&q=75"></div><p align="center"><em>北京獨立家庭教會「香柏之家」多名成員與信徒日前突遭拘捕。圖為「香柏之家」資深律師馮雪薇。(圖取自對華援助新聞網)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/994891d3-6ca2-4d4a-a7fe-28e2b961de1f.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>北京獨立家庭教會「香柏之家」多名成員與信徒日前突遭拘捕。圖為「香柏之家」資深律師馮雪薇。(圖取自對華援助新聞網)</em></p>
 
 北京獨立家庭教會「香柏之家」12月20日突遭跨省市抓捕，至少25名骨幹與信徒被帶走，至今仍有14人下落不明。對此，對華援助協會創辦人傅希秋表示，中共對獨立家庭教會的打壓已從基本控制轉變為滅絕政策，宛如重回文革時期。他敦促北京依人權公約放人，並呼籲家屬勇敢發聲。
 
@@ -576,7 +598,7 @@
 
 [Rti央廣新聞] 蒙古日前在烏蘭巴托甘丹寺舉行坐床儀式，一名經西藏精神領袖達賴喇嘛(Dalai Lama)認定的11歲轉世靈童，...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F018bb6a9-bfcb-4794-92fd-f33d91471860.jpg&q=75"></div><p align="center"><em>蒙古國29日確立一名經達賴喇嘛認定的11歲的男孩為該國的精神領袖，確認他為哲布尊丹巴呼圖克圖(Jebtsundamba Khutuktu)的第十世轉世。（AFP)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/018bb6a9-bfcb-4794-92fd-f33d91471860.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>蒙古國29日確立一名經達賴喇嘛認定的11歲的男孩為該國的精神領袖，確認他為哲布尊丹巴呼圖克圖(Jebtsundamba Khutuktu)的第十世轉世。（AFP)</em></p>
 
 蒙古日前在烏蘭巴托甘丹寺舉行坐床儀式，一名經西藏精神領袖達賴喇嘛( Dalai Lama) 認定的 11 歲轉世靈童，正式成為「第十世哲布尊丹巴呼圖克圖」( Jebtsundamba Khutuktu) ，在蒙古廣泛被稱為「博格多」，也是蒙古地位最高的藏傳佛教領袖。中國外交部發言人毛寧隨即表示，敦促蒙方重視中方立場，抵禦外部勢力特別是達賴集團插手干預。蒙古政府官員全數缺席，儀式照常完成。中國管得到別國官員出不出席，管不到信仰。
 
@@ -949,30 +971,6 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 國資委表示，目前 82 家央企共控股 403 家境內上市公司，總市值 17.47 兆元；中國誠通與中國國新累計淨增持金額已超過 1000 億元。
 
 不過，護盤成效仍受質疑。《大紀元時報》引述時政評論人士孟春表示，真正決定市場走向的仍是經濟基本面與企業獲利，「國家隊」無法憑空創造收益預期。
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
-### 肅貪落馬 海南前省委常委倪強收賄近2億人民幣案一審判死緩
-
-*2026-12-30 09:06｜程寬厚*
-
-[Rti央廣新聞] 中共海南省委前常委、秘書長倪強被控收賄案，廣西柳州市中級人民法院29日一審宣判，依受賄罪判處他死刑...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F6a1f66c4-27f5-47f0-b25b-c74d31950251.jpg&q=75"></div><p align="center"><em>中共海南省委前常委、秘書長倪強被控收賄案，依受賄罪判處他死刑、緩期2年執行。 (圖:翻拍自微博)</em></p>
-
-中共海南省委前常委、秘書長倪強被控收賄案，廣西柳州市中級人民法院 29 日一審宣判，依受賄罪判處他死刑、緩期 2 年執行，並褫奪政治權利終身、沒收個人全部財產。法院認定，倪強收受的財物合計超過人民幣 1.96 億元。
-
-香港媒體「香港 01 」引述新華社與中國最高人民法院消息報導，法院查明的犯行從 2010 年上半年延續到 2025 年 6 月，前後約 15 年。這段期間，倪強歷任洋浦經濟開發區管委會主任、海口市長、海南省副省長及省委秘書長等職，被認定利用職權，在承攬工程、企業經營和撥付資金等事項上為他人護航，藉此收取財物。
-
-法院指出，倪強收賄金額特別巨大，造成國家和人民利益重大損失，依罪行應判死刑；但考量部分犯行未遂，他到案後坦承犯行，並主動供出辦案機關原本未掌握的大部分收賄事實，且個人實際取得的部分已全數繳回，因此從輕量刑，不立即執行死刑。至於尚未追回的不法所得，將繼續追繳。
-
-全案於今年 9 月 23 日開庭審理，倪強當庭表示認罪悔罪。
-
-現年 60 歲的倪強是江蘇揚中人，擁有管理學博士學位，早年任職企業， 2008 年轉入洋浦經濟開發區， 2013 年出任海口市長， 2021 年升任海南省副省長， 2023 年 10 月起擔任省委常委、秘書長。
-
-倪強於 2025 年 6 月 25 日在任內遭調查，今年 2 月被開除黨籍和公職。中共中央紀委國家監委當時通報，指他「妄議黨中央大政方針」，執行中央決策打折扣，並對抗組織審查、長期從事迷信活動，還縱容配偶未實際工作卻領取薪酬。
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 

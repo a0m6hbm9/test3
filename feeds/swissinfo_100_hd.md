@@ -1,8 +1,24 @@
+### 习近平：美中俄元首会面具有正面意义
+
+*2026-12-31 11:50｜更新：2026-12-31 12:10｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92619077.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社北京31日电） 中国国家主席习近平今天表示，11月举行中、美、俄三国领导人「历史性」峰会，对全球稳定与安全具有正面意义。
+
+习近平在年终谈话中指出：「中、俄、美三国领导人之间的历史性会晤，以及和平宣言的发布，对于促进全球稳定、安全与发展，发挥了正面作用。」
+
+习近平按惯例在今天发表新年贺词，内容提到中国经济「在风浪中顶压前行，彰显出强大活力和韧性」，并提到当前人工智慧（AI）迅猛发展，他到内蒙古乌兰察布看了算力中心，塞外边城转型为草原云谷。
+
+关于2027年，他表示中共21大将召开，要团结一心，拚搏进取，扎实做好各项工作；军队还将迎来百年华诞，要推进国防和军队现代化，努力建设世界一流军队。
+
+
+---
 ### 俄乌完成新一轮换俘　两国各移交350人
 
 *2026-12-31 11:20｜更新：2026-12-31 11:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92618945.jpg%3Fver%3Da9d7f33f&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92618945.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅31日电） 俄罗斯与乌克兰今天表示，两国今天各交换350名战俘（POW）。这是美国斡旋下俄乌最大规模换俘行动的最新一轮。
 
@@ -20,7 +36,7 @@
 
 *2026-12-31 09:50｜更新：2026-12-31 10:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92618431.jpg%3Fver%3D8907b547&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92618431.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社印度斯利那加31日电） 印度控制的克什米尔地区首长今天表示，当地一个地处偏远的村庄遭雪崩掩埋，恐怕已有60多人罹难。
 
@@ -40,7 +56,7 @@
 
 在 瑞士 ， 警察 接到报警，往往意味着出了什么乱子：犯罪、事故、火灾…… 但偶尔，他们也会接到一些出人意料、甚至有些令人啼笑皆非的求助。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F667d7cee56d8355f05ef016b2833665ea69a73ce-92598662.jpg%3Fver%3D482a2959&q=75"></div><p align="center"><em>2026年，瑞士警察叔叔们遇到了不少让人哭笑不得的出警事件。</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/667d7cee56d8355f05ef016b2833665ea69a73ce-92598662.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年，瑞士警察叔叔们遇到了不少让人哭笑不得的出警事件。</em></p>
 
 2026年，瑞士警察叔叔们遇到了不少让人哭笑不得的出警事件。 Keystone-SDA
 
@@ -48,7 +64,7 @@
 
 今年1月，苏黎世第三区有路人报警称，一所学校附近发生了激烈斗殴。市警察局巡逻人员立即赶到现场，却发现所谓的“斗殴者”原来是两名击剑爱好者。显然，这两位觉得在俱乐部里训练还不够过瘾，索性把训练场搬到了室外，在人行道上展开了一场“决斗”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fkeystone-highres-369826407.jpg%3Fver%3D37719b3e&q=75"></div><p align="center"><em>“勃艮第火锅”把肉放在热油里炸，而“中国火锅”则用高汤涮煮。前者用切成方块的牛肉，后者用的是切成薄片的畜肉或禽肉。</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/keystone-highres-369826407.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“勃艮第火锅”把肉放在热油里炸，而“中国火锅”则用高汤涮煮。前者用切成方块的牛肉，后者用的是切成薄片的畜肉或禽肉。</em></p>
 
 此内容发布于 2026年12月31日 每逢圣诞和新年，“中国火锅”都是无数瑞士家庭餐桌上的主菜。可这道经典的节日美食，除了名字，跟中国几乎没什么关系。这样的例子在瑞士可不少。
 
@@ -78,7 +94,7 @@
 
 *2026-12-31 07:50｜更新：2026-12-31 08:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92617730.jpg%3Fver%3D76a570e2&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92617730.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社日内瓦30日电） 联合国（UN）今天表示，自今年1月以来，全球6条主要海上移民路线已通报至少4400人死亡或失踪。
 
@@ -96,7 +112,7 @@
 
 *2026-12-31 07:05｜更新：2026-12-31 07:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92617601.jpg%3Fver%3D20956e9e&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92617601.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅30日电） 美国居中斡旋的俄罗斯与乌克兰48小时跨年停火今夜生效。俄乌先前互控对方发动致命攻击，造成超过20人丧生。
 
@@ -110,7 +126,7 @@
 
 *2026-12-31 07:05｜更新：2026-12-31 07:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92617615.jpg%3Fver%3D77e90163&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92617615.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社昆卡31日电） 厄瓜多国防部表示，一架轻型军机今天在南部降落时坠毁，造成至少2人死亡，受伤人数不明。
 
@@ -126,7 +142,7 @@
 
 *2026-12-31 06:50｜更新：2026-12-31 07:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92617444.jpg%3Fver%3D0e9a40fb&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92617444.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿30日电） 美国总统川普今天否决一项旨在加强保护美洲原住民遗址与农民的跨党派法案，此举凸显在民主党即将主导的新一届国会就职前夕，川普已做好准备与国会对手展开正面交锋。
 
@@ -148,7 +164,7 @@
 
 *2026-12-31 06:50｜更新：2026-12-31 07:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92617629.jpg%3Fver%3D35beb88b&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92617629.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社莫斯科30日电） 克里姆林宫外交政策顾问鄂夏柯夫（Yuri Ushakov）今天表示，美国居中斡旋的俄罗斯与乌克兰新一轮谈判「最快」可能于1月举行。
 
@@ -164,7 +180,7 @@
 
 *2026-12-31 06:35｜更新：2026-12-31 07:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92617458.jpg%3Fver%3Db0f7f119&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92617458.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伊斯坦堡31日电） 土耳其内政部长奇夫奇（Mustafa Ciftci）今天表示，土耳其东部一辆游览车在公路上翻覆，造成至少23人丧生、25人受伤。
 
@@ -180,7 +196,7 @@
 
 *2026-12-31 06:35｜更新：2026-12-31 07:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92617472.jpg%3Fver%3D79b7b1ab&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92617472.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社印尼多隆亚公31日电） 印尼国家灾害应变总署（BNPB）说，印尼东爪哇省（East Java）外海今天发生强震，造成多栋建筑物受损，但未传出人员伤亡消息。
 
@@ -200,7 +216,7 @@
 
 *2026-12-31 06:20｜更新：2026-12-31 06:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92617330.jpg%3Fver%3D0bb205ab&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92617330.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社旧金山30日电） Snapchat今天与美国多州达成协议，成为最新一家透过和解方式解决青少年社群媒体成瘾诉讼的业者；根据协议，Snapchat将针对18岁以下用户祭出使用时间限制。
 
@@ -230,7 +246,7 @@ Snapchat母公司Snap Inc法务长布瑞尔斯（Zachary Briers）说：「今�
 
 *2026-12-31 05:50｜更新：2026-12-31 06:10｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92617218.jpg%3Fver%3D00cceb7b&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92617218.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社雪梨31日电） 2026年即将落幕，全球在中东战火、能源价格飙涨、人工智慧（AI）快速发展及极端气候灾害等冲击下迎接新年。从雪梨到杜拜哈里发塔的跨年烟火，世界各地民众将告别动荡一年，但战争、科技风险与气候危机仍为2027年蒙上阴影。
 
@@ -290,7 +306,7 @@ Snapchat母公司Snap Inc法务长布瑞尔斯（Zachary Briers）说：「今�
 
 *2026-12-31 04:05｜更新：2026-12-31 04:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92617118.jpg%3Fver%3D08351f94&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92617118.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社印尼多隆亚公31日电） 美国地质调查所（USGS）说，印尼东爪哇省（East Java）外海今天发生规模6.1地震，但未触发海啸警报。
 
@@ -306,7 +322,7 @@ Snapchat母公司Snap Inc法务长布瑞尔斯（Zachary Briers）说：「今�
 
 *2026-12-31 03:50｜更新：2026-12-31 04:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92617071.jpg%3Fver%3D414c0089&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92617071.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社德黑兰30日电） 伊朗国营媒体今天首度指控，本月稍早在德黑兰近郊发生的攻击事件造成包括一名科学家在内至少2人丧生，以色列就是幕后黑手。以色列并未证实执行这项行动。
 
@@ -322,7 +338,7 @@ Snapchat母公司Snap Inc法务长布瑞尔斯（Zachary Briers）说：「今�
 
 *2026-12-31 01:35｜更新：2026-12-31 02:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92616959.jpg%3Fver%3D929afd51&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92616959.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社棕榈滩30日电） 美国新闻网站Axios与「纽约时报」今天报导，美国总统川普正考虑对伊朗发动新一波军事攻击。就在数天前，川普才下令攻击古巴的一处军事设施。
 
@@ -999,27 +1015,3 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 与之紧邻的其他建筑物可能也有受损。造船厂北侧一栋大型建筑的屋顶可见痕迹，但成因不明。
 
 法新社昨天在造船厂拍摄的照片显示，多名身穿橄榄绿军服的男子在瓦砾堆中搜寻，现场只剩几根柱子依然矗立，另有一面建筑物外墙布满弹片造成的坑洞。
-
-
----
-### 俄军空袭乌克兰南部札波罗热市 至少3死8伤
-
-*2026-12-29 12:05｜更新：2026-12-29 12:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92610260.jpg%3Fver%3D0ca3492f&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社基辅29日电） 乌克兰警方表示，俄罗斯军方今天攻击乌克兰南部城市札波罗热（Zaporizhzhia），造成3人死亡、至少8人受伤。
-
-札波罗热战前人口约70万人。近几周来，随着俄罗斯加强空袭，当地居民几乎不断遭受轰炸。乌克兰官员表示，俄军猛烈攻击已造成数十人丧命，并锁定连接札波罗热东西两侧的桥梁。
-
-乌克兰警方在通讯软体Telegram表示，俄军今天「以无人机及多管火箭发射器」攻击这座城市。
-
-警方表示，「有3人死亡、8人受伤」，并公布建筑物受损的照片。
-
-死者包括一名63岁妇女，遗体从一栋住宅建筑的瓦砾堆中寻获；另有两名分别为25岁及29岁的男子，在另一起「针对一家企业」的攻击中丧生。
-
-札波罗热横跨乌克兰第聂伯河（Dnipro），距离与俄军交战的前线约30公里。
-
-俄罗斯与乌克兰为期48小时的耶诞节停火已于上周结束，双方另已同意，未来两周内还将实施两次停火。
-
-第2次及第3次停火分别预定于跨年夜及1月的东正教耶诞节实施。

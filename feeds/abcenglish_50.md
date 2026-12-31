@@ -8,7 +8,7 @@ US rapper Future is accused of raping and assaulting an ex-girlfriend over sever
 
 
 ---
-### At least 60 people feared buried under avalanche in Indian Kashmir valley
+### At least 65 people feared buried under avalanche in Indian Kashmir valley
 
 *2026-12-31 08:38｜Bhat Burhan*
 
