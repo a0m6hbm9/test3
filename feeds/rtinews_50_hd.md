@@ -1,3 +1,29 @@
+### 川普正式通知國會空襲古巴 稱攻擊行動「有限受控有計畫」
+
+*2026-12-31 07:39｜鄭景懋*
+
+[Rti央廣新聞] 美聯社報導，美國總統川普(Donald Trump)已正式通知國會對古巴採取的軍事行動，稱這波針對哈瓦那海軍造...
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F0764feba-a328-407e-a1a5-a41fe2d9fdcd.jpg&q=75"></div><p align="center"><em>美國總統川普正式通知國會對古巴採取的軍事行動。 (檔案照)</em></p>
+
+美聯社報導，美國總統川普(Donald Trump)已正式通知國會對古巴採取的軍事行動，稱這波針對哈瓦那海軍造船廠的空襲「符合我保護美國人與美國在國內外的利益，與促進美國國家安全的職責」。
+
+川普30日致函共和黨參議員葛拉斯里(Chuck Grassley)，他寫道這波空襲「有限度、受控制、有計畫，並以將平民傷亡降到最低的方式執行」。葛拉斯里是共和黨最資深的參議員，目前擔任參議院的臨時議長。
+
+川普在信中表示：「美國武裝部隊仍然保持戒備狀態，以保衛關達那摩灣美國海軍基地，以及美國大使館，防範古巴政府升級局勢。」
+
+川普也在29日晚間表示，美國國務卿盧比歐( Marco Rubio )已經「被指派向古巴政府傳達我們的條件」，並且「每天、每個小時都與他們對話」。但川普沒有提供相關細節，國務院也拒絕對盧比歐與古巴的對話發表評論。
+
+一名知情人士指出，盧比歐在攻擊行動後，已經與古巴領導人勞爾．卡斯楚(Raul Castro)的孫子、被稱為「小勞爾」(Raúlito)的勞爾．季勒摩．羅德里格斯．卡斯楚(Raúl Guillermo Rodríguez Castro)進行通話。
+
+這名消息人士因為事涉敏感外交對話而要求匿名，他表示通話時間很短暫，但沒有提供其他細節。
+
+盧比歐2月底在聖克里斯多福及尼維斯舉行的加勒比海領袖會議場邊，曾與小勞爾會面，這是美古官員一系列至今尚未取得成果討論的開端。
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
 ### 宜蘭規模4.2地震 最大震度4級
 
 *2026-12-31 07:19｜王育偉*
@@ -5,6 +31,10 @@
 [Rti央廣新聞] 根據中央氣象署最新資訊，今天(31日)清晨5時41分發生芮氏規模4.2地震，地震深度11公里，震央位於宜蘭縣...
 
 2026-12-31 07:19(12-31 07:22更新)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fd990b65d-539a-402d-99a5-4c616dcf0924.jpg&q=75"></div>
+
+宜蘭近海，31日清晨5時41分發生芮氏規模4.2地震。 (圖:中央氣象署)
 
 根據中央氣象署最新資訊，今天(31日)清晨5時41分發生芮氏規模4.2地震，地震深度11公里，震央位於宜蘭縣政府南南東方38.3公里(位於宜蘭縣近海)，最大震度宜蘭縣4級。
 
@@ -20,7 +50,7 @@
 
 [Rti央廣新聞] 中央氣象署指出，今天(31日)白天各地大多為多雲到晴，東半部地區及北部山區有零星短暫雨。不過，深夜之...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261226000017.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中央氣象署指出，31日白天各地大多為多雲到晴，東半部地區及北部山區有零星短暫雨。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261226000017.jpg&q=75"></div><p align="center"><em>中央氣象署指出，31日白天各地大多為多雲到晴，東半部地區及北部山區有零星短暫雨。</em></p>
 
 中央氣象署指出，今天(31日)白天各地大多為多雲到晴，東半部地區及北部山區有零星短暫雨。不過，深夜之後隨著冷空氣南下，迎風面水氣稍增，北部及東半部地區將轉為有局部短暫雨，外出活動建議攜帶雨具備用。溫度方面，各地清晨低溫普遍為攝氏16至20度，白天新竹以北高溫約21至22度，苗栗以南、宜蘭及花蓮約23至25度，屏東及台東則較為溫暖，可達26至27度；早出晚歸及南來北往的民眾，請適時調整穿著。
 
@@ -40,7 +70,7 @@
 
 [Rti央廣新聞] 由美國斡旋、俄羅斯與烏克蘭的48小時新年停火協議，在基輔時間30日晚間11時01分、莫斯科時間31日凌晨1...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/d27dc7f6-6f7c-4ccc-bab8-604155a126ec.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>烏克蘭緊急救難單位表示，俄羅斯對烏克蘭的這波空襲，導致基輔1棟建築受損。(圖:X@SESU_UA)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fd27dc7f6-6f7c-4ccc-bab8-604155a126ec.jpg&q=75"></div><p align="center"><em>烏克蘭緊急救難單位表示，俄羅斯對烏克蘭的這波空襲，導致基輔1棟建築受損。(圖:X@SESU_UA)</em></p>
 
 由美國斡旋、俄羅斯與烏克蘭的48小時新年停火協議，在基輔時間30日晚間11時01分、莫斯科時間31日凌晨12時01分(台灣時間31日5時01分)生效。
 
@@ -57,28 +87,6 @@
 烏克蘭總統澤倫斯基(Volodymyr Zelensky)表示，莫斯科對烏克蘭發射了超過50枚飛彈，包含15枚彈道飛彈和約350架無人機，並警告空襲可能持續到停火生效。
 
 根據烏克蘭緊急救難單位，這波空襲導致基輔近郊市鎮波里斯皮爾(Boryspil)1人死亡和2人受傷。
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
-### 川普簽署豪豬法案 加速對台軍售流程
-
-*2026-12-31 06:28｜鄭景懋*
-
-[Rti央廣新聞] 白宮30日聲明指出，總統川普（Donald Trump）已簽署加速對台軍售的「豪豬法案」（PORCUPINE Act），...
-
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/ae04307f-2ec8-4f1d-bc32-c9ae39c5e9a9.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>白宮30日聲明指出，總統川普已簽署加速對台軍售的「豪豬法案」。 (圖:@POTUS/示意圖)</em></p>
-
-白宮30日聲明指出，總統川普（Donald Trump）已簽署加速對台軍售的「豪豬法案」（PORCUPINE Act），台灣未來相關軍售將享有北約+成員的待遇，簡化同意與認證流程。
-
-白宮30日聲明指出，總統川普已簽署103項法案，否決3項法案。簽署法案中包括S. 1744，全名為「為區域同伴提供險惡環境下的升級保護法」（Providing Our Regional Companions Upgraded Protection in Nefarious Environments Act），或簡稱為「豪豬法案」。
-
-聯邦眾議院16日在本屆國會休會前，以口頭表決方式通過加速美國對台軍售流程的「豪豬法案」，參院版法案已於去年底通過，川普在2026年結束前正式簽署成為美國法律。
-
-「豪豬法案」重點包括，取消外國或相關機構對台移轉美國售出的防衛項目、服務或特定裝備時，須經美國總統同意的規定。超過一定金額，取得出口許可與對台移轉防衛項目、服務或特定裝備，國會認證程序時間為15天，與美國的北約主要盟友相同。
-
-台灣在美國「武器出口管制法」（Arms Export Control Act）架構下，將比照日本、韓國、以色列、澳洲及紐西蘭，享有北約+（NATO Plus）待遇，對台軍售程序簡化，促進北約及北約+國家透過第三方移轉機制，將美製防衛資源移轉台灣。
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 

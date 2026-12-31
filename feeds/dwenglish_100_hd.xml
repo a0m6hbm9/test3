@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-30T23:00:00+00:00</updated>
+  <updated>2026-12-30T23:19:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -11,8 +11,19 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
   <entry>
+    <id>https://www.dw.com/en/india-sets-up-commission-to-redraw-country-s-electoral-map/a-80323490?maca=en-rss-en-all-1573-rdf</id>
+    <title>India sets up commission to redraw country's electoral map</title>
+    <updated>2026-12-30T23:19:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The new commission is tasked with a major electoral overhaul that would also expand India's parliament and pave the way for more female lawmakers. But opposition parties fear the move would will benefit the ruling BJP.
+</p>]]></content>
+    <link href="https://www.dw.com/en/india-sets-up-commission-to-redraw-country-s-electoral-map/a-80323490?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The new commission is tasked with a major electoral overhaul that would also expand India's parliament and pave the way for more female lawmakers. But opposition parties fear the move would will benefit the ruling BJP.</summary>
+    <category term="News"/>
+    <published>2026-12-30T23:19:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.dw.com/en/germany-sticks-together-says-merz-in-new-year-s-address/a-80321570?maca=en-rss-en-all-1573-rdf</id>
-    <title>'Germany sticks together' says Merz in New Year's address</title>
+    <title>'Germany sticks together,' says Merz in New Year's address</title>
     <updated>2026-12-30T23:00:00+00:00</updated>
     <content type="html"><![CDATA[<p>German Chancellor Friedrich Merz said the country should be proud of how its people help each other when facing crises. He called on everyone to work together to fight "radical forces" and xenophobia.
 </p>]]></content>
@@ -845,17 +856,6 @@
     <summary>The partial clearance comes after a legal battle that lasted years. Authorities deem the Rigaer Strasse 94 squat as a hub for the city's extreme-left anarchist scene. More than 50 people were detained in the operation.</summary>
     <category term="News"/>
     <published>2026-12-15T17:59:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/will-tougher-eu-trade-rules-change-southeast-asia/a-80229847?maca=en-rss-en-all-1573-rdf</id>
-    <title>Will tougher EU trade rules change Southeast Asia?</title>
-    <updated>2026-12-15T14:35:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Brussels is strengthening the link between preferential trade access and human rights, but questions remain over its willingness to penalize governments that violate international standards.
-</p>]]></content>
-    <link href="https://www.dw.com/en/will-tougher-eu-trade-rules-change-southeast-asia/a-80229847?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Brussels is strengthening the link between preferential trade access and human rights, but questions remain over its willingness to penalize governments that violate international standards.</summary>
-    <category term="World"/>
-    <published>2026-12-15T14:35:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-all-1573-rdf</id>

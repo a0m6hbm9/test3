@@ -10,7 +10,7 @@ Janus Electric 旗下的油改電貨車。 Credit: Janus Electric
 
 Published 30 December 2026 6:49 pm
 
-Updated 15 hrs ago, 6:56 pm
+Updated 16 hrs ago, 6:56 pm
 
 專門將柴油貨車改裝成電動貨車的公司 Janus Electric，向澳洲證券交易所 (ASX) 發聲明，證實周日 (12 月 27 日) 雪梨西南區 Moorebank 一個充電站，旗下車輛在充電期間，懷疑過熱引發火災。
 
@@ -176,7 +176,7 @@ SBS 西班牙語節目製作人 Esther Lozano 表示：「有些人會在行李�
 
 Published 30 December 2026 1:30 pm
 
-Updated 20 hrs ago, 2:14 pm
+Updated 21 hrs ago, 2:14 pm
 
 根據澳洲貿易救濟委員會 (Australian Trade Remedies Commission, ATRC) 公布調查結果，相關中國鋼網以低於正常價格出口澳洲，對本地生產同類產品企業造成實質損害，包括令本地產品價格受壓、市場佔有率下降及企業利潤減少。
 
@@ -530,7 +530,7 @@ Higginson 副教授警告，嚴刑峻法可能產生反效果。她表示：「�
 
 一名男子被指為中國政府從事間諜活動，包括監視澳洲官員和香港民主活動人士，因涉嫌外國干預罪行被捕。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/cb/2a/3722033a4825b3931cc1edaeb73d/spy-presser.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A police officer speaks at a press conference. The Australian Federal Police logo is behind her.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fcb%2F2a%2F3722033a4825b3931cc1edaeb73d%2Fspy-presser.jpg&q=75"></div><p align="center"><em>A police officer speaks at a press conference. The Australian Federal Police logo is behind her.</em></p>
 
 聯邦警察負責國家安全的副警務處長西雷克。 Source: AAP / Mick Tsikas
 
@@ -566,7 +566,7 @@ Published 8 December 2026 5:26 pm
 
 一名中國太陽能公司經理涉嫌將現金藏在茶葉禮盒內，企圖賄賂聯邦公職人員，被判囚 12 個月，刑期獲暫緩執行。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/74/d6/1a05218b497e921f1500b783a623/untitled.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F74%2Fd6%2F1a05218b497e921f1500b783a623%2Funtitled.jpg&q=75"></div>
 
 被告在雪梨國際機場準備離境時被捕，之後被引渡到昆州。 Credit: AFP/Queensland Police
 

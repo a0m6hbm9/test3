@@ -1,3 +1,13 @@
+### Man dies after being pulled from water at Merimbula beach
+
+*2026-12-30 23:36｜Toby Hemmings*
+
+Emergency services were called to Mitchies Jetty at Merimbula this morning after reports a man was pulled unconscious from the water.
+
+標籤：Accidents and Emergency Incidents
+
+
+---
 ### Unpacking the social media food trends of 2026
 
 *2026-12-30 23:00｜Anna Chisholm*
@@ -66,7 +76,7 @@ People are being warned that the "human body cannot process the chemicals in the
 
 
 ---
-### Remote communities still under severe cost-of-living stress despite subsidies
+### '$450 for a box of groceries': Remote communities face cost-of-living stress
 
 *2026-12-30 21:07｜Jane Bardon*
 
@@ -126,7 +136,7 @@ How three women's heritage shaped their shopkeeping in regional New South Wales.
 
 
 ---
-### Thunder pulls off breathtaking catch in massive BBL win over Scorchers
+### Thunder pull off breathtaking catch in massive BBL win over Scorchers
 
 *2026-12-30 20:02*
 
@@ -233,13 +243,3 @@ Aboriginal elders onboard the Tribal Warrior fleet perform a traditional smoking
 From bushfires to mourning the Bondi terror attack, the ABC's visual journalists capture 2026 in pictures.
 
 標籤：Photography、Media、Information and Communication
-
-
----
-### Is property investing dead? Your 2027 investing questions answered
-
-*2026-12-30 18:30｜Jessica Irvine*
-
-If "learn to invest" is on your financial vision board for 2027, congratulations! You have arrived at the correct corner of the internet.
-
-標籤：Personal Finance、Personal Investing、Cost of Living

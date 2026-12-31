@@ -1,3 +1,29 @@
+### 川普正式通知國會空襲古巴 稱攻擊行動「有限受控有計畫」
+
+*2026-12-31 07:39｜鄭景懋*
+
+[Rti央廣新聞] 美聯社報導，美國總統川普(Donald Trump)已正式通知國會對古巴採取的軍事行動，稱這波針對哈瓦那海軍造...
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F0764feba-a328-407e-a1a5-a41fe2d9fdcd.jpg&q=75"></div><p align="center"><em>美國總統川普正式通知國會對古巴採取的軍事行動。 (檔案照)</em></p>
+
+美聯社報導，美國總統川普(Donald Trump)已正式通知國會對古巴採取的軍事行動，稱這波針對哈瓦那海軍造船廠的空襲「符合我保護美國人與美國在國內外的利益，與促進美國國家安全的職責」。
+
+川普30日致函共和黨參議員葛拉斯里(Chuck Grassley)，他寫道這波空襲「有限度、受控制、有計畫，並以將平民傷亡降到最低的方式執行」。葛拉斯里是共和黨最資深的參議員，目前擔任參議院的臨時議長。
+
+川普在信中表示：「美國武裝部隊仍然保持戒備狀態，以保衛關達那摩灣美國海軍基地，以及美國大使館，防範古巴政府升級局勢。」
+
+川普也在29日晚間表示，美國國務卿盧比歐( Marco Rubio )已經「被指派向古巴政府傳達我們的條件」，並且「每天、每個小時都與他們對話」。但川普沒有提供相關細節，國務院也拒絕對盧比歐與古巴的對話發表評論。
+
+一名知情人士指出，盧比歐在攻擊行動後，已經與古巴領導人勞爾．卡斯楚(Raul Castro)的孫子、被稱為「小勞爾」(Raúlito)的勞爾．季勒摩．羅德里格斯．卡斯楚(Raúl Guillermo Rodríguez Castro)進行通話。
+
+這名消息人士因為事涉敏感外交對話而要求匿名，他表示通話時間很短暫，但沒有提供其他細節。
+
+盧比歐2月底在聖克里斯多福及尼維斯舉行的加勒比海領袖會議場邊，曾與小勞爾會面，這是美古官員一系列至今尚未取得成果討論的開端。
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
 ### 宜蘭規模4.2地震 最大震度4級
 
 *2026-12-31 07:19｜王育偉*
@@ -5,6 +31,10 @@
 [Rti央廣新聞] 根據中央氣象署最新資訊，今天(31日)清晨5時41分發生芮氏規模4.2地震，地震深度11公里，震央位於宜蘭縣...
 
 2026-12-31 07:19(12-31 07:22更新)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fd990b65d-539a-402d-99a5-4c616dcf0924.jpg&q=75"></div>
+
+宜蘭近海，31日清晨5時41分發生芮氏規模4.2地震。 (圖:中央氣象署)
 
 根據中央氣象署最新資訊，今天(31日)清晨5時41分發生芮氏規模4.2地震，地震深度11公里，震央位於宜蘭縣政府南南東方38.3公里(位於宜蘭縣近海)，最大震度宜蘭縣4級。
 
@@ -20,7 +50,7 @@
 
 [Rti央廣新聞] 中央氣象署指出，今天(31日)白天各地大多為多雲到晴，東半部地區及北部山區有零星短暫雨。不過，深夜之...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261226000017.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中央氣象署指出，31日白天各地大多為多雲到晴，東半部地區及北部山區有零星短暫雨。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261226000017.jpg&q=75"></div><p align="center"><em>中央氣象署指出，31日白天各地大多為多雲到晴，東半部地區及北部山區有零星短暫雨。</em></p>
 
 中央氣象署指出，今天(31日)白天各地大多為多雲到晴，東半部地區及北部山區有零星短暫雨。不過，深夜之後隨著冷空氣南下，迎風面水氣稍增，北部及東半部地區將轉為有局部短暫雨，外出活動建議攜帶雨具備用。溫度方面，各地清晨低溫普遍為攝氏16至20度，白天新竹以北高溫約21至22度，苗栗以南、宜蘭及花蓮約23至25度，屏東及台東則較為溫暖，可達26至27度；早出晚歸及南來北往的民眾，請適時調整穿著。
 
@@ -40,7 +70,7 @@
 
 [Rti央廣新聞] 由美國斡旋、俄羅斯與烏克蘭的48小時新年停火協議，在基輔時間30日晚間11時01分、莫斯科時間31日凌晨1...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/d27dc7f6-6f7c-4ccc-bab8-604155a126ec.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>烏克蘭緊急救難單位表示，俄羅斯對烏克蘭的這波空襲，導致基輔1棟建築受損。(圖:X@SESU_UA)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fd27dc7f6-6f7c-4ccc-bab8-604155a126ec.jpg&q=75"></div><p align="center"><em>烏克蘭緊急救難單位表示，俄羅斯對烏克蘭的這波空襲，導致基輔1棟建築受損。(圖:X@SESU_UA)</em></p>
 
 由美國斡旋、俄羅斯與烏克蘭的48小時新年停火協議，在基輔時間30日晚間11時01分、莫斯科時間31日凌晨12時01分(台灣時間31日5時01分)生效。
 
@@ -57,28 +87,6 @@
 烏克蘭總統澤倫斯基(Volodymyr Zelensky)表示，莫斯科對烏克蘭發射了超過50枚飛彈，包含15枚彈道飛彈和約350架無人機，並警告空襲可能持續到停火生效。
 
 根據烏克蘭緊急救難單位，這波空襲導致基輔近郊市鎮波里斯皮爾(Boryspil)1人死亡和2人受傷。
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
-### 川普簽署豪豬法案 加速對台軍售流程
-
-*2026-12-31 06:28｜鄭景懋*
-
-[Rti央廣新聞] 白宮30日聲明指出，總統川普（Donald Trump）已簽署加速對台軍售的「豪豬法案」（PORCUPINE Act），...
-
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/ae04307f-2ec8-4f1d-bc32-c9ae39c5e9a9.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>白宮30日聲明指出，總統川普已簽署加速對台軍售的「豪豬法案」。 (圖:@POTUS/示意圖)</em></p>
-
-白宮30日聲明指出，總統川普（Donald Trump）已簽署加速對台軍售的「豪豬法案」（PORCUPINE Act），台灣未來相關軍售將享有北約+成員的待遇，簡化同意與認證流程。
-
-白宮30日聲明指出，總統川普已簽署103項法案，否決3項法案。簽署法案中包括S. 1744，全名為「為區域同伴提供險惡環境下的升級保護法」（Providing Our Regional Companions Upgraded Protection in Nefarious Environments Act），或簡稱為「豪豬法案」。
-
-聯邦眾議院16日在本屆國會休會前，以口頭表決方式通過加速美國對台軍售流程的「豪豬法案」，參院版法案已於去年底通過，川普在2026年結束前正式簽署成為美國法律。
-
-「豪豬法案」重點包括，取消外國或相關機構對台移轉美國售出的防衛項目、服務或特定裝備時，須經美國總統同意的規定。超過一定金額，取得出口許可與對台移轉防衛項目、服務或特定裝備，國會認證程序時間為15天，與美國的北約主要盟友相同。
-
-台灣在美國「武器出口管制法」（Arms Export Control Act）架構下，將比照日本、韓國、以色列、澳洲及紐西蘭，享有北約+（NATO Plus）待遇，對台軍售程序簡化，促進北約及北約+國家透過第三方移轉機制，將美製防衛資源移轉台灣。
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -1934,13 +1942,35 @@ IC設計廠第4季以來陸續透露，已接獲台積電和聯電等晶圓代�
 
 
 ---
+### 川普簽署豪豬法案 加速對台軍售流程
+
+*2026-12-31 06:28｜鄭景懋*
+
+[Rti央廣新聞] 白宮30日聲明指出，總統川普（Donald Trump）已簽署加速對台軍售的「豪豬法案」（PORCUPINE Act），...
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fae04307f-2ec8-4f1d-bc32-c9ae39c5e9a9.jpg&q=75"></div><p align="center"><em>白宮30日聲明指出，總統川普已簽署加速對台軍售的「豪豬法案」。 (圖:@POTUS/示意圖)</em></p>
+
+白宮30日聲明指出，總統川普（Donald Trump）已簽署加速對台軍售的「豪豬法案」（PORCUPINE Act），台灣未來相關軍售將享有北約+成員的待遇，簡化同意與認證流程。
+
+白宮30日聲明指出，總統川普已簽署103項法案，否決3項法案。簽署法案中包括S. 1744，全名為「為區域同伴提供險惡環境下的升級保護法」（Providing Our Regional Companions Upgraded Protection in Nefarious Environments Act），或簡稱為「豪豬法案」。
+
+聯邦眾議院16日在本屆國會休會前，以口頭表決方式通過加速美國對台軍售流程的「豪豬法案」，參院版法案已於去年底通過，川普在2026年結束前正式簽署成為美國法律。
+
+「豪豬法案」重點包括，取消外國或相關機構對台移轉美國售出的防衛項目、服務或特定裝備時，須經美國總統同意的規定。超過一定金額，取得出口許可與對台移轉防衛項目、服務或特定裝備，國會認證程序時間為15天，與美國的北約主要盟友相同。
+
+台灣在美國「武器出口管制法」（Arms Export Control Act）架構下，將比照日本、韓國、以色列、澳洲及紐西蘭，享有北約+（NATO Plus）待遇，對台軍售程序簡化，促進北約及北約+國家透過第三方移轉機制，將美製防衛資源移轉台灣。
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
 ### 微軟人工智慧主管預測：2027年恐發生嚴重AI失控事件
 
 *2026-12-31 06:25｜鄭景懋*
 
 [Rti央廣新聞] 微軟公司（Microsoft）AI部門執行長蘇雷曼預測，2027年可能發生嚴重的AI失控事件，同時醫療領域也將...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/6859bf15-64ba-4e2b-b3d1-2e08b671f586.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>微軟AI部門執行長蘇雷曼(Mustafa Suleyman)預測，2027年可能發生嚴重的AI失控事件。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F6859bf15-64ba-4e2b-b3d1-2e08b671f586.jpg&q=75"></div><p align="center"><em>微軟AI部門執行長蘇雷曼(Mustafa Suleyman)預測，2027年可能發生嚴重的AI失控事件。</em></p>
 
 微軟公司（Microsoft）AI部門執行長蘇雷曼預測，2027年可能發生嚴重的AI失控事件，同時醫療領域也將迎來一波重大突破。他呼籲AI實驗室與各國政府將安全置於一切之上。
 
@@ -1976,7 +2006,7 @@ IC設計廠第4季以來陸續透露，已接獲台積電和聯電等晶圓代�
 
 2026-12-31 06:24(12-31 06:24更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/69279a11-9793-49ba-8ccb-9d881935931f.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F69279a11-9793-49ba-8ccb-9d881935931f.jpg&q=75"></div>
 
 美國總統川普28日強調，美軍空襲哈瓦那港軍事設施，以摧毀「可能直接威脅美國」的空中與兩棲無人機艇。(圖:X@WhiteHouse)
 
@@ -1998,7 +2028,7 @@ IC設計廠第4季以來陸續透露，已接獲台積電和聯電等晶圓代�
 
 [Rti央廣新聞] 「華盛頓郵報」（The Washington Post）最新民調顯示，多數美國民眾反對空襲古巴武器設施，反映出美...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/178150c2-7028-478e-b909-006deb627c34.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國對古巴採取軍事行動，古巴首都哈瓦那一座海軍基地內的倉庫冒出濃煙。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F178150c2-7028-478e-b909-006deb627c34.jpg&q=75"></div><p align="center"><em>美國對古巴採取軍事行動，古巴首都哈瓦那一座海軍基地內的倉庫冒出濃煙。</em></p>
 
 「華盛頓郵報」（The Washington Post）最新民調顯示，多數美國民眾反對空襲古巴武器設施，反映出美國選民對伊朗戰爭局勢不滿長達數月後，大多不願再捲入新的海外衝突。
 
@@ -2026,7 +2056,7 @@ IC設計廠第4季以來陸續透露，已接獲台積電和聯電等晶圓代�
 
 2026-12-31 06:21(12-31 06:22更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/99efdbca-395e-41d5-855c-8b6c3f2854d5.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F99efdbca-395e-41d5-855c-8b6c3f2854d5.jpg&q=75"></div>
 
 紐時30日報導，SpaceX工程師暗中使用Anthropic的AI模型訓練聊天機器人Grok。
 
@@ -2050,7 +2080,7 @@ Anthropic和SpaceX未立即回覆路透社的置評要求。
 
 [Rti央廣新聞] 美國共和黨3名金主告訴財經媒體CNBC，若美方在古巴取得突破性進展，可能有助國務卿盧比歐在2028年的...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/0e8d1bdc-4123-4b12-a4f7-396b787bb116.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美軍攻擊古巴後，美國總統川普28日舉行記者會，左後方為國務卿盧比歐。 (圖:X@WhiteHouse)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F0e8d1bdc-4123-4b12-a4f7-396b787bb116.jpg&q=75"></div><p align="center"><em>美軍攻擊古巴後，美國總統川普28日舉行記者會，左後方為國務卿盧比歐。 (圖:X@WhiteHouse)</em></p>
 
 美國共和黨3名金主告訴財經媒體CNBC，若美方在古巴取得突破性進展，可能有助國務卿盧比歐在2028年的選情，其中2名超級金主私下勸進他角逐總統大位。
 
@@ -2084,7 +2114,7 @@ Anthropic和SpaceX未立即回覆路透社的置評要求。
 
 [Rti央廣新聞] 美國總統川普30日表示，他相信俄羅斯總統普丁希望結束烏克蘭戰爭。值此之際，烏克蘭首都基輔一棟辦公大...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/6821fc7a-1672-443a-a791-dd0c6d6efd7e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國總統川普30日表示，他相信俄羅斯總統普丁希望結束烏克蘭戰爭。 (檔案照)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F6821fc7a-1672-443a-a791-dd0c6d6efd7e.jpg&q=75"></div><p align="center"><em>美國總統川普30日表示，他相信俄羅斯總統普丁希望結束烏克蘭戰爭。 (檔案照)</em></p>
 
 美國總統川普30日表示，他相信俄羅斯總統普丁希望結束烏克蘭戰爭。值此之際，烏克蘭首都基輔一棟辦公大樓發生爆炸，俄烏雙方也互控對方發動新一波致命攻擊。
 
@@ -2117,6 +2147,8 @@ Anthropic和SpaceX未立即回覆路透社的置評要求。
 *2026-12-31 05:49｜鄭景懋*
 
 [Rti央廣新聞] 黃仁勳陷國安爭議，新加坡企業Megaspeed創辦人黃樂是關鍵人物。紐時披露，過去兩年半來，兩人會面後，...
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Ffe4f3a7a-c529-4db9-97c5-2d5dba3e328d.jpg&q=75"></div><p align="center"><em>紐時披露，過去兩年半來，黃仁勳與黃樂兩人會面後，往往就有晶片交易，讓Megaspeed逐漸成為美國AI晶片被指流向中國的管道。(檔案照)</em></p>
 
 黃仁勳陷國安爭議，新加坡企業Megaspeed創辦人黃樂是關鍵人物。紐時披露，過去兩年半來，兩人會面後，往往就有晶片交易，讓Megaspeed逐漸成為美國AI晶片被指流向中國的管道。
 
@@ -2228,7 +2260,7 @@ Anthropic和SpaceX未立即回覆路透社的置評要求。
 
 2026-12-31 05:47(12-31 05:48更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/71ae9e9c-9d27-4401-8c0a-9041a54faf69.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F71ae9e9c-9d27-4401-8c0a-9041a54faf69.jpg&q=75"></div>
 
 美軍28日對古巴發動軍事打擊後，美國總統川普及國務卿盧比歐陸續公布遭美軍摧毀的古巴無人機照片。（圖:翻拍自@realDonaldTrump/Truth Social）
 
@@ -2258,7 +2290,7 @@ Anthropic和SpaceX未立即回覆路透社的置評要求。
 
 [Rti央廣新聞] 法新社報導，俄羅斯國防部表示，俄國與烏克蘭雙方今天(30日)各交換了350名戰俘，這是一場大規模換囚行...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fcf11f3b4-eced-4576-a756-041db14102f3.jpg&q=75"></div><p align="center"><em>俄羅斯30日空襲烏克蘭首都基輔，造成住宅區建築受損。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F1690d3d9-d72a-4980-bcf5-5c7339f91ff9.jpg&q=75"></div><p align="center"><em>俄國與烏克蘭雙方30日各交換了350名戰俘，這是一場大規模換囚行動的最新階段。 (圖:X@ZelenskyyUa)</em></p>
 
 法新社報導，俄羅斯國防部表示，俄國與烏克蘭雙方今天(30日)各交換了350名戰俘，這是一場大規模換囚行動的最新階段。本月初，已有數百人透過此一行動返回家園。
 
@@ -2292,7 +2324,7 @@ Anthropic和SpaceX未立即回覆路透社的置評要求。
 
 [Rti央廣新聞] 法新社今天(30日)根據以色列媒體報導，以色列總理艾森科特(Gadi Eisenkot)雖已將尼坦雅胡(Benjamin N...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/0c62fae7-c28c-4c55-9eb3-554f4190ab46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>以色列總理艾森科特(Gadi Eisenkot)(圖)雖然已經上任，但目前仍暫住飯店。資料照片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F0c62fae7-c28c-4c55-9eb3-554f4190ab46.jpg&q=75"></div><p align="center"><em>以色列總理艾森科特(Gadi Eisenkot)(圖)雖然已經上任，但目前仍暫住飯店。資料照片。</em></p>
 
 法新社今天(30日)根據以色列媒體報導，以色列總理艾森科特(Gadi Eisenkot)雖已將尼坦雅胡(Benjamin Netanyahu)趕下台，但他至今仍無法接替其前任，實際進駐總理官邸。
 
@@ -2330,7 +2362,7 @@ Anthropic和SpaceX未立即回覆路透社的置評要求。
 
 [Rti央廣新聞] 伊拉克今天(30日)表示，已就該國勢力最強大的親伊朗民兵組織「真主黨旅」(Kataib Hezbollah)在2027年6...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/c710854b-b391-42f3-b6fa-773388af23ae.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>伊拉克總理柴迪（Ali al-Zaidi）(圖)會晤真主黨旅領袖，希望避免武裝衝突。資料照片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fc710854b-b391-42f3-b6fa-773388af23ae.jpg&q=75"></div><p align="center"><em>伊拉克總理柴迪（Ali al-Zaidi）(圖)會晤真主黨旅領袖，希望避免武裝衝突。資料照片。</em></p>
 
 伊拉克今天(30日)表示，已就該國勢力最強大的親伊朗民兵組織「真主黨旅」(Kataib Hezbollah)在2027年6月結束前納入國家掌控的問題取得進展。此前，伊拉克總理柴迪(Ali al-Zaidi)與真主黨旅進行了會晤，旨在避免發生武裝衝突。
 
@@ -2366,7 +2398,7 @@ Anthropic和SpaceX未立即回覆路透社的置評要求。
 
 [Rti央廣新聞] 烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）今天(30日)表示，新年停火生效前數小時，俄軍向烏克蘭發...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/cf11f3b4-eced-4576-a756-041db14102f3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄羅斯30日空襲烏克蘭首都基輔，造成住宅區建築受損。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fcf11f3b4-eced-4576-a756-041db14102f3.jpg&q=75"></div><p align="center"><em>俄羅斯30日空襲烏克蘭首都基輔，造成住宅區建築受損。</em></p>
 
 烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）今天(30日)表示，新年停火生效前數小時，俄軍向烏克蘭發射逾50枚飛彈及出動約350架無人機，猛烈攻擊烏克蘭關鍵基礎設施。
 
@@ -2390,7 +2422,7 @@ Anthropic和SpaceX未立即回覆路透社的置評要求。
 
 [Rti央廣新聞] 歐盟即將於2027年停止進口俄羅斯液化天然氣。在今年能源供應出現危機、歐洲儲備又偏低的情況下，這項措...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/bc34011e-3a95-4eba-bd18-7213fb1e315c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>歐盟停購俄羅斯天然氣， 俄國轉向布局亞洲市場。圖為俄羅斯天然氣工業公司(Gazprom)。 資料照片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fbc34011e-3a95-4eba-bd18-7213fb1e315c.jpg&q=75"></div><p align="center"><em>歐盟停購俄羅斯天然氣， 俄國轉向布局亞洲市場。圖為俄羅斯天然氣工業公司(Gazprom)。 資料照片。</em></p>
 
 歐盟即將於2027年停止進口俄羅斯液化天然氣。在今年能源供應出現危機、歐洲儲備又偏低的情況下，這項措施不僅考驗歐洲適應轉型的韌性，也攸關俄國的市場新布局。 根據歐盟2022年5月推出的REPowerEU能源計畫，自2027年元旦起，嚴格禁止進口任何俄羅斯液化天然氣。這項計畫誕生於俄羅斯侵略烏克蘭之後，目標包括節約能源、使能源供應來源多樣化及生產乾淨能源，以逐步擺脫對俄羅斯化石燃料的依賴。
 
@@ -2412,7 +2444,7 @@ Anthropic和SpaceX未立即回覆路透社的置評要求。
 
 [Rti央廣新聞] 羅馬天主教教宗良十四世(Pope Leo XIV)今天(30日)呼籲美國與古巴進行「真誠且具建設性對話」，並譴責「...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/bb593078-4631-40c6-be71-a80e1b199bbe.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>天主教教宗良十四世呼籲美國和古巴對話。資料照片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fbb593078-4631-40c6-be71-a80e1b199bbe.jpg&q=75"></div><p align="center"><em>天主教教宗良十四世呼籲美國和古巴對話。資料照片。</em></p>
 
 羅馬天主教教宗良十四世(Pope Leo XIV)今天(30日)呼籲美國與古巴進行「真誠且具建設性對話」，並譴責「一切形式的暴力」，並表示應尊重「國家主權」。
 
@@ -2438,7 +2470,7 @@ Anthropic和SpaceX未立即回覆路透社的置評要求。
 
 [Rti央廣新聞] 南歐島國馬爾他(Malta)最大的銀行「法勒他銀行」(Bank of Valletta)今天(30日)表示，在經歷疑似網路攻...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/cbb3af5f-82cf-4813-b2fc-ab88ff313526.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬爾他(Malta)最大銀行「法勒他銀行」(Bank of Valletta)。資料照。(AFP)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fcbb3af5f-82cf-4813-b2fc-ab88ff313526.jpg&q=75"></div><p align="center"><em>馬爾他(Malta)最大銀行「法勒他銀行」(Bank of Valletta)。資料照。(AFP)</em></p>
 
 南歐島國馬爾他(Malta)最大的銀行「法勒他銀行」(Bank of Valletta)今天(30日)表示，在經歷疑似網路攻擊導致部分客戶資料外洩及支付服務中斷3天後，該銀行已恢復部分服務。
 
@@ -2466,7 +2498,7 @@ Anthropic和SpaceX未立即回覆路透社的置評要求。
 
 [Rti央廣新聞] 英國海事機構30日表示，一艘停靠沙烏地阿拉伯吉贊煉油廠的油輪遭不明飛射物擊中，船員均安。沙國民防當...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/16f0ed25-05db-4b70-a046-a5a771257be9.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>烏地阿美石油公司(Saudi Aramco)標示。(AFP)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F16f0ed25-05db-4b70-a046-a5a771257be9.jpg&q=75"></div><p align="center"><em>烏地阿美石油公司(Saudi Aramco)標示。(AFP)</em></p>
 
 英國海事機構30日表示，一艘停靠沙烏地阿拉伯吉贊煉油廠的油輪遭不明飛射物擊中，船員均安。沙國民防當局稍早發布警報後，宣布吉贊地區的威脅解除；目前不清楚兩者是否有關。
 
@@ -2494,7 +2526,7 @@ UKMTO在民防警報發布後發表聲明，目前還不清楚警報和油輪遇
 
 [Rti央廣新聞] 韓國光州雙年展使用「台灣館」名稱，引發中國不滿，後續撤展、與光州交流中斷及引進大貓熊受阻等風波延...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/42866eb2-da3f-4524-9f52-272d52b47d3c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>光州雙年展在9月5日開幕、已於11月15日落幕。在開幕前，因為光州雙年展逕自將台灣館改為國立台灣美術館(NTMoFA)，引發爭議。許多光州藝術人站出來為台灣聲援，最終順利恢復名稱，以「台灣館」展出。資料照片。(文化部提供)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F42866eb2-da3f-4524-9f52-272d52b47d3c.jpg&q=75"></div><p align="center"><em>光州雙年展在9月5日開幕、已於11月15日落幕。在開幕前，因為光州雙年展逕自將台灣館改為國立台灣美術館(NTMoFA)，引發爭議。許多光州藝術人站出來為台灣聲援，最終順利恢復名稱，以「台灣館」展出。資料照片。(文化部提供)</em></p>
 
 韓國光州雙年展使用「台灣館」名稱，引發中國不滿，後續撤展、與光州交流中斷及引進大貓熊受阻等風波延燒。基金會理事會今天(30日)通過代表理事尹範模解職案；他批評，「無論如何，台灣館事件似乎需要一個代罪羔羊」。 光州雙年展在9月5日開幕、已於11月15日落幕。在開幕前，因為光州雙年展逕自將台灣館改為國立台灣美術館(NTMoFA)，引發爭議。此事也引起韓國藝術界關注，許多光州藝術人站出來為台灣聲援，最終順利恢復名稱，以「台灣館」展出。 根據韓聯社報導，光州雙年展基金會董事會今天舉行非公開董事會議，通過代表理事尹範模的解職案。 今天董事會議由兼任基金會理事長的全南光州統合特別市長閔炯培，以及其他理事與尹範模出席。 報導指出，之前台灣館爭議進一步演變為外交問題，包括中國撤出麗水世界島嶼博覽會展位、民間及官方交流中斷，以及光州牛峙動物園引進大貓熊受阻等。 閔炯培昨天在年終記者座談會上批評基金會表示，「基金會沒有採取措施，導致問題擴大，甚至延燒至大貓熊問題及外交問題」。 不過尹範模也在個人社群媒體上批評，「無論如何，台灣館事件似乎需要一個代罪羔羊，從他們一直以來直接或間接要求身為代表理事的我提交辭呈，就可看出這一點」。他也指責，當時光州地區21個團體也加入要求使用「台灣館」名稱的行列，使事態擴大到難以控制時，市政府幾乎是袖手旁觀。 尹範模提到，中國方面提出的要求中，有一些令人難以承受的要求，其中具有代表性的就是要求將「台灣」這個名稱從展館名單中完全刪除，「這在現實上是不可能接受的要求」。他指出，當初現實上能夠作出的回應，就是「以機構館處理」的方式，但也強調這並非對中國方做出的承諾。 而針對這次解職案，光州在地藝術家也表達反對，根據「光南新聞」報導，由約100名藝術家參與的「全南、光州藝術人共同行動」24日召開記者會，要求撤回解職案並保障基金會的獨立性，他們也要求公開市政府在台灣館名稱決策過程中扮演的角色。
 
@@ -2508,7 +2540,7 @@ UKMTO在民防警報發布後發表聲明，目前還不清楚警報和油輪遇
 
 [Rti央廣新聞] 美國駐敘利亞特使表示，華府期盼大馬士革當局與艾森科特(Gadi Eisenkot)總理所領導的以色列新政府之...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/81c1d4d7-dd6a-4560-bcf7-883df71a362d.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國駐敘利亞特使巴瑞克(Tom Barrack)(圖)表示，期待敘利亞當局與以色列新政府展開更具建設性的對話。資料照片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F81c1d4d7-dd6a-4560-bcf7-883df71a362d.jpg&q=75"></div><p align="center"><em>美國駐敘利亞特使巴瑞克(Tom Barrack)(圖)表示，期待敘利亞當局與以色列新政府展開更具建設性的對話。資料照片。</em></p>
 
 美國駐敘利亞特使表示，華府期盼大馬士革當局與艾森科特(Gadi Eisenkot)總理所領導的以色列新政府之間，能夠展開「更具建設性的對話」，儘管由美國斡旋的新一輪會談目前尚未敲定日期。
 
@@ -2560,7 +2592,7 @@ UKMTO在民防警報發布後發表聲明，目前還不清楚警報和油輪遇
 
 [Rti央廣新聞] 土耳其國防部今天(30日)表示，土耳其的俄製S-400防空系統已經運離該國，該部並補充道，土國國防部長居...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/55acdef5-1d32-4e1d-a70f-4c0c1f7f0e2e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>土耳其國防部30日表示，土耳其的俄製S-400防空系統已經運離該國。（路透社 / 達志影像）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F55acdef5-1d32-4e1d-a70f-4c0c1f7f0e2e.jpg&q=75"></div><p align="center"><em>土耳其國防部30日表示，土耳其的俄製S-400防空系統已經運離該國。（路透社 / 達志影像）</em></p>
 
 土耳其國防部今天(30日)表示，土耳其的俄製S-400防空系統已經運離該國，該部並補充道，土國國防部長居萊(Yasar Guler，又譯：古萊爾)也已就此事致函美國國防部長赫格塞斯(Pete Hegseth)。
 
@@ -2577,31 +2609,5 @@ UKMTO在民防警報發布後發表聲明，目前還不清楚警報和油輪遇
 土耳其已付款購買的6架戰機目前存放在美國，但若要接收這些飛機，土國的飛行員和維修人員仍須重新接受培訓。
 
 目前尚不清楚土耳其能否重返F-35計畫，因為該計畫已進行調整，以填補土耳其退出後留下的空缺。土耳其企業過去負責生產該型戰機約900項零件。
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
-### 印尼否認轉出口輝達晶片 擬強化資料中心監管
-
-*2026-12-30 18:09｜鍾錦隆*
-
-[Rti央廣新聞] 印尼經濟統籌部長艾朗嘉（Airlangga Hartarto）今天(30日)表示，印尼資料中心使用輝達（Nvidia）晶片，...
-
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/9b72ea2e-da1d-44eb-9851-a72c77d49d42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>印尼經濟統籌部長艾朗嘉(Airlangga Hartarto，前)否認印尼轉出口輝達晶片。資料照。</em></p>
-
-印尼經濟統籌部長艾朗嘉（Airlangga Hartarto）今天(30日)表示，印尼資料中心使用輝達（Nvidia）晶片，是為了滿足國內營運需求，並未轉出口至其他國家。
-
-路透社報導，艾朗嘉指出，美國政府對於晶片可能經由印尼轉運一事感到關切。他在聲明中表示：「我們的立場是，輝達半導體用於（印尼）資料中心，而非轉售。」
-
-華府正致力打擊將先進晶片走私至中國的行為，美國總統川普（Donald Trump）的政府本月稍早將數十家公司列入貿易黑名單，其中就包括新加坡雲端服務業者Megaspeed在印尼的子公司。
-
-艾朗嘉表示，為強化國家數位生態系，印尼也在擬訂法規，內容將納入對資料中心高效能運算硬體使用情形的治理。
-
-印尼是東南亞最大經濟體，現正尋求吸引更多外資投資資料中心，盼掌握全球人工智慧（AI）熱潮帶來的商機。
-
-艾朗嘉表示，印尼目前資料中心總容量為800 MW（百萬瓦），另有1.3 GW（十億瓦）的容量正在籌劃當中。
-
-艾朗嘉表示，印尼也在關注美國的AI供應鏈聯盟「矽盛世」（Pax Silica）倡議，視其為深化印尼參與全球科技供應鏈的機會。
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台

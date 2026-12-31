@@ -1,24 +1,12 @@
-### 本澳總人口68.4萬人 長者佔17.1%
+### 除夕有微雨  元旦起降溫週日最低11℃
 
-*2026-12-30 16:18｜澳廣視 TDM（澳門廣播電視）*
+*2026-12-31 07:39｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3ac1da73f4b8489d358a727490bd3d05.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F744bcbdbc9f32d03ed1da31f89184836.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbf92e2b88b4782418125d894be7493a4.jpg&q=75"></div>
+(澳門電台消息) 本澳正受暖濕的偏南氣流影響，今日 (31日) 除夕多雲及有微雨，氣溫介乎 18至22℃。而冬季季風將於明日(2027年1月1日) 元旦抵達華南沿岸，氣象局預測明晚氣溫降至最低約 14℃，週末至下週初天氣寒冷。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fee0c209fab267e2d95e5ca6d3e0b31cf.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe8c38b0e83fd35dec2da313dc1660180.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdfd3a20b601f6cf6e51a092a91f63165.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1a8140b09c01bcfc54aa893f7f88c71b.jpg&q=75"></div>
-
-(澳門電台消息) 統計暨普查局公布 2026年中期人口統計初步結果，截至今年 (2026年) 8月，本澳總人口 68.4萬人，較 2021年人口普查增加 0.3%。當中 0至 14歲佔 12.4%，65歲及以上佔 17.1%，年齡中位數為 41.3歲。
-
-本地人口方面，不包括居澳外僱及外地學生的本地人口有近 56.4萬人，佔總人口 82.5%。當中女性佔 52.9%，性別比為 88.9。按歲組劃分，0至 14歲有 8.4萬人，15至 64歲有 36.3萬多人，65歲及以上則有 11.6萬多人。
-
-住戶方面，全澳住戶達 21.4萬多戶，較 5年前增加 1.1萬多戶，平均每戶 2.79人，仍以 2人戶佔多。按分區劃分，氹仔中心區仍是人口最多分區，有 7.4萬多人，其次為黑沙環新填海區與黑沙環及祐漢區；人口增幅最大的則為路環區，增加 7,471人。當局將於明年第 2季公布詳細結果。 (李芬艷 雷翠雲)
+天氣預報顯示，本澳明日起降溫，週六日寒冷及乾燥，最低溫介乎 11至12℃。 (何嘉敏 鄭家賜) 音頻: 氣象局氣象高級技術員冼桓明講述天氣
 
 
 ---
@@ -36,11 +24,49 @@
 
 
 ---
+### 金正恩稱明年更重視發展與華關係
+
+*2026-12-31 07:47｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F262b1781fa1071b71806b8483cd6e214.jpg&q=75"></div>
+
+(澳門電台消息) 朝鮮領袖金正恩表示，明年 (2027年) 要更重視發展與中國的關係，令朝中關係更健康及不斷發展。
+
+朝中社報導，金正恩日前在最高人民會議第二次會議發表施政演說時稱，朝中兩黨兩國最高領導人在不到一年內實現互訪，開啟兩黨兩國關係發展的新時代。他強調，將朝中關係加強和發展為最特殊、最真誠、最鞏固的戰略關係，是朝鮮勞動黨和政府堅定不移的選擇，亦是朝鮮對外政策的第一項戰略任務。 (鄭家賜 何嘉敏)
+
+
+---
+### 有議員促訂量化路徑提升非博增加值佔比
+
+*2026-12-31 07:40｜澳廣視 TDM（澳門廣播電視）*
+
+分別有議員就非博彩業增加值佔比、樓宇維修支援配套提出書面質詢。
+
+議員高岸聲促請政府訂定量化路徑，以提升非博彩業增加值佔比，並研究建立年度檢視與中期評估安排，按年呈現實際佔比與預期區間對照。
+
+議員呂綺穎促請當局配合首階段舊區建築物普查進度，對發現存在公共安全問題的樓宇主動調配適切支援，打通大廈組織及維修支援瓶頸。
+
+
+---
+### 女籃聯賽：大昌 37-28 赤兔
+
+*2026-12-31 07:39｜澳廣視 TDM（澳門廣播電視）*
+
+全澳籃球聯賽女子公開組，B組的大昌以37比28擊敗赤兔，保留出線希望。
+
+白衫的大昌在分組賽倒數第二輪背水一戰，勝出才能保著晉級一線生機，反觀赤兔在收官戰已經是例行公事，無緣出線之下，反而放開來打，首節雙方互不相讓，一度賽成9比9，重要關頭，大昌的陳筱藝射入個人第二記三分球，帶領球隊領先12比9完首節。
+
+第二節成為分水嶺，赤兔陷入得分荒，整隊僅得4分進帳，射入中距離的何珮琳全場交出11分，是隊中唯一得分上雙的球員，大昌把握機會，半場將優勢擴大至9分。
+
+換邊後赤兔嘗試反撲，第三節贏對手1分，不過大昌靠陳筱藝及官淑敏提供穩定火力，兩人聯手攻入24分，其中射入三分球的陳筱藝取得全場最高13分，幫助球隊守住上半場建立的優勢，結果大昌贏37比28，最後一輪會對火鳥，爭小組次名出線資格。
+
+
+---
 ### 美俄元首通話 下月召開新一輪三方會談
 
 *2026-12-31 06:58｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/660e60b8608ca611df1e6d3f9abf28d5.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F660e60b8608ca611df1e6d3f9abf28d5.jpg&q=75"></div>
 
 (澳門電台消息) 美國總統特朗普與俄羅斯總統普京通電話，討論俄烏戰事及古巴局勢，同意下月 (2027年1月) 在阿聯酋首都阿布扎比舉行新一輪美俄烏三方會談。
 
@@ -54,7 +80,7 @@
 
 *2026-12-31 06:24｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3346c33ef0254c5db9534eb724fbf80e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3346c33ef0254c5db9534eb724fbf80e.jpg&q=75"></div>
 
 (澳門電台消息) 司警表示，本月 (12月) 18至 30日接獲市民舉報 85宗騙案，及時阻截 2人墮入“公檢法”及 26人墮入“假冒客服”電話詐騙，避免共 65萬元的潛在損失。
 
@@ -66,7 +92,7 @@
 
 *2026-12-30 23:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/707ad8ed7286a859349558d2f23086ff.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F707ad8ed7286a859349558d2f23086ff.jpg&q=75"></div>
 
 (澳門電台消息) 國務院原則同意廣州南沙深化粵港澳全面合作發展規劃。
 
@@ -80,13 +106,13 @@
 
 *2026-12-30 23:19｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/fd19464f2f521f2b663c606872e5ca31.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffd19464f2f521f2b663c606872e5ca31.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7326617ac77cb68073a83823ed6c4bbd.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7326617ac77cb68073a83823ed6c4bbd.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/63151534f056971e2009bf03f397f6a3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F63151534f056971e2009bf03f397f6a3.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a02afed8ad3b573ebff1713bc873b43b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa02afed8ad3b573ebff1713bc873b43b.jpg&q=75"></div>
 
 (澳門電台消息) 衛生局接獲內地通報 1宗曾訪澳的登革熱確診病例，近日將聯同相關場所管理實體，於關閘口岸、澳門國際機場、銀河酒店及威尼斯人酒店附近一帶風險區域採取滅蚊措施，風險區域100米半徑範圍列為滅蚊工作區域範圍。
 
@@ -98,7 +124,7 @@
 
 *2026-12-30 23:15｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8f678fbd5e79824b8556df7de5ce3904.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8f678fbd5e79824b8556df7de5ce3904.jpg&q=75"></div>
 
 (澳門電台消息) 法國國民議會官方網站及議會選舉網站遭黑客網絡攻擊，導致網站無法瀏覽。法國國民議會電視台報道，目前尚未確認有國民議會議員、議員助理及機構工作人員的個人數據遭竊取。
 
@@ -751,45 +777,3 @@ NBA，費城七十六人作客128比85大勝薩克拉門托帝王，取得三連
 這場山火於當地周一下午2時左右開始焚燒，仍未救熄。首先起火的地點，位於大島西面以北約11公里處。有當地居民周二在社交媒體發文指，火勢一度迫近房屋及住宅，距離不足100米，救援人員出動推土機在房屋附近開挖防護壕溝。
 
 夏威夷國民警衛隊出動直升機協助滅火及派員撤離居民。當局表示，有超過600間房屋及住宅需要疏散，超過450人入住兩間庇護中心。
-
-
----
-### 11月訪澳團客16.6萬人次
-
-*2026-12-30 16:20｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7408e278eaafc85a0cf2318f065ce154.jpg&q=75"></div>
-
-(澳門電台消息) 統計暨普查局公布，11月隨團入境旅客有 16.6萬人次，按年下跌 14.9%；內地團客減少 15.1%，至 13.5萬人次。
-
-11月酒店客房平均入住率按年上升 1個百分點至 91.3%。期內酒店業場所住客 117.8萬人次，按年減少 0.7%，當中內地住客減少 3%、香港住客增加 8.5%、國際住客增加 7.6%。(李美琪 李芬艷)
-
-
----
-### 11月飲食零售業電子支付交易額按年上升
-
-*2026-12-30 16:14｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff9d650c9695d198d5101f4f4bb2f384a.jpg&q=75"></div>
-
-(澳門電台消息) 統計暨普查局公布，11月份飲食業電子支付交易額 11.9億元，按年升 4.2%，其中日韓餐廳、快廳店交易額均錄得逾 1成的升幅，中式酒樓飯店則持平。
-
-零售業方面，11月電子支付交易額 47.2億元，按年升 1.7 %，其中化妝品及衛生用品、鐘錶及珠寶交易額升幅較顯著，皮具及百貨則有所減少。
-
-1至 11月飲食業電子支付交易額 128.2億元，按年升 2.6%；零售業則升 12.1%至 530.9億元。 (李芬艷 雷翠雲)
-
-
----
-### 2長者墮電騙失57萬 內地漢涉收騙款被捕
-
-*2026-12-30 16:12｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0d7475599849b3e0d42ea8ee2cc50a8c.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Faa111376efd1623cb59d9919040fd3b3.jpg&q=75"></div>
-
-(澳門電台消息) 司警偵破“猜猜我是誰”電話詐騙案，拘捕 1名為犯罪集團收騙款的 27歲內地男子，案中 2名本澳長者受騙合共損失約 57萬元。
-
-案情顯示，1名男長者昨日(29日)接獲來電，對方冒充“兒子”訛稱因傷人需支付 7萬元和解金，同日下午約 1時在北區將款項交給 1名男子，其後聯絡兒子發現受騙。
-
-司警調查後鎖定 1名內地男子，他涉嫌以相同手法收取另 1名女長者 49.9萬港元騙款。司警當晚 7時在新口岸區拘捕嫌疑人，在他身上搜出 10多萬懷疑騙款。司警稱，被捕內地男子按上線指示將騙款兌換成加密貨幣，以掩飾犯罪資金來源及逃避追查，警方正繼續追查其他涉案人及騙款下落。 (黃偉昌 黃翠婷)

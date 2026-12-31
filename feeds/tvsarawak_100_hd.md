@@ -140,7 +140,7 @@
 
 *2026-12-30 03:40｜TVS*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-30-at-11.00.53-AM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-11.00.53-AM.jpeg&q=75"></div>
 
 BINTULU, 30 Dis: Mayat seorang individu ditemukan hanyut di sungai berhampiran kawasan Waterfront, di belakang pusat beli-belah The Spring Bintulu, pagi tadi.
 
@@ -256,7 +256,7 @@ Jumlah kerugian dan punca kejadian masih dalam siasatan.-TVS
 
 *2026-12-30 09:23｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-30-at-11.00.53-AM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-11.00.53-AM.jpeg&q=75"></div>
 
 （民都鲁30日讯）民都鲁新欣购物广场（The Sring）后方的河面上，今早发现一具浮尸，死者身份及死因仍有待警方调查。
 
@@ -379,6 +379,28 @@ Jumlah kerugian dan punca kejadian masih dalam siasatan.-TVS
 校方将通过科技创新，全面提升校园科技应用水平、教学素质及行政效率，致力打造更安全、高效及具可持续发展能力的智慧校园。
 
 四小也将秉持以科技赋能教育、以智慧推动发展理念，携手校董会、教师及家长，为学生创造更优质学习环境，推动学校迈向新发展里程碑。
+
+
+---
+### Dua suspek kes tembak ahli perniagaan direman lima hari
+
+*2026-12-30 09:36｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-5.30.54-PM.jpeg&q=75"></div>
+
+BUKIT MERTAJAM, 30 Dis: Dua lelaki direman selama lima hari bagi membantu siasatan kes tembakan yang menyebabkan seorang ahli perniagaan cedera di sebuah pusat hiburan di Icon City, di sini, Ahad lalu.
+
+Perintah reman terhadap kedua-dua suspek berusia 26 dan 33 tahun itu dikeluarkan Majistret Sharifah Razali di Mahkamah Majistret di sini, bermula hari ini hingga 3 Januari depan.
+
+Reman itu bagi membolehkan polis menjalankan siasatan mengikut Seksyen 307 Kanun Keseksaan kerana cubaan membunuh.
+
+Kedua-dua suspek ditahan polis kira-kira 10 malam tadi di sekitar Sri Muda, Shah Alam, Selangor.
+
+Dalam kejadian kira-kira 2.30 pagi itu, mangsa berusia 50 tahun mengalami kecederaan pada bahu dan belakang badan selepas terkena dua das tembakan.
+
+Difahamkan, lima das tembakan dilepaskan dari jarak dekat, manakala mangsa yang tidak mengenali suspek kini menerima rawatan di sebuah hospital.
+
+Siasatan awal mendapati tiga suspek dipercayai terbabit dalam kejadian itu, dengan seorang lagi masih diburu polis.- TVS
 
 
 ---

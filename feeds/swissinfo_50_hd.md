@@ -1,3 +1,27 @@
+### 尼坦雅胡拒迁出总理官邸 以色列新总理被迫住饭店
+
+*2026-12-30 20:50｜更新：2026-12-30 21:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92616676.jpg%3Fver%3D46576906&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社耶路撒冷30日电） 以色列媒体报导，艾森科特（Gadi Eisenkot）虽然已取代尼坦雅胡出任总理，却尚未能正式入住总理官邸，被迫暂时栖身饭店。
+
+尼坦雅胡（Benjamin Netanyahu）在卸下政府首长职务数周后，仍拒绝搬离这处国有官邸。
+
+身为以色列在任时间最长的总理，尼坦雅胡原本表示会在艾森科特就职满一个月的明年1月10日搬离。
+
+但据报导，他现在不愿如期搬离，理由是他的私人寓所需要施工，才能符合以色列情报机构「国家安全局」（Shin Bet）对前总理的安全标准。
+
+尼坦雅胡的发言人史匹曼（Doron Spielman）今天被法新社问及此事时，反控新政府「试图制造『每日丑闻』，以转移外界对施政失败的注意力」。
+
+史匹曼表示，尼坦雅胡与妻子莎拉（Sara）「正等待国家安全局下令的安全强化工程完工后，就会返回私人住所」。他并未说明工程需要多久，但强调「在能够搬回私宅之前，尼坦雅胡夫妇将自掏腰包支付租金」。
+
+以色列电视台第12频道（Channel 12）昨天晚间报导，目前身为反对党领袖的尼坦雅胡已要求将居住官邸的期限延长一个月。
+
+艾森科特政府尚未公开评论此事，但他的亲信告诉第12频道，艾森科特决心尽快搬进总理官邸，即使得住在专供维安人员使用的公寓也在所不惜。
+
+
+---
 ### 川普：相信普丁希望结束乌克兰战争
 
 *2026-12-30 16:20｜更新：2026-12-30 16:35｜SWI swissinfo.ch*
@@ -484,7 +508,7 @@
 
 *2026-12-29 18:05｜更新：2026-12-29 18:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92611984.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92611984.jpg%3Fver%3D6cbcfbbd&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社纽约联合国总部29日电） 美国对古巴发动打击后，联合国秘书长古特瑞斯（Antonio Guterres）今天在安全理事会紧急会议上发言，呼吁停止对古巴的任何进一步军事冲突。
 
@@ -510,7 +534,7 @@
 
 *2026-12-29 17:35｜更新：2026-12-29 18:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92611884.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92611884.jpg%3Fver%3D2acb86f5&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅29日电） 美国28日空袭古巴首都哈瓦那军事设施后，乌克兰外交部长西比哈（Andriy Sybiga）担心此举可能转移外界对俄罗斯入侵乌克兰的注意力，甚至缩减国际社会支持乌克兰的力道。
 
@@ -534,7 +558,7 @@
 
 *2026-12-29 15:50｜更新：2026-12-29 16:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92611433.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92611433.jpg%3Fver%3De7a9f2ed&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅29日电） 乌克兰总统泽伦斯基今天警告，在俄乌新年停火于明天晚间生效前，俄罗斯正计划对乌克兰发动大规模飞弹攻击，情况类似耶诞停火前长达24小时的攻击行动。
 
@@ -552,7 +576,7 @@
 
 *2026-12-29 14:20｜更新：2026-12-29 15:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92611091.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92611091.jpg%3Fver%3D2f6a688e&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哈瓦那29日电） 美军空袭哈瓦那港后，美国总统川普扬言要让古巴共产党领导人屈从于他的意志。美军飞机今天仍部署在古巴附近，古巴持续笼罩在美国可能再度采取军事行动的威胁下。
 
@@ -574,7 +598,7 @@
 
 *2026-12-29 13:20｜更新：2026-12-29 13:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92610635.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92610635.jpg%3Fver%3De6d3b53a&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哈瓦那29日电） 古巴知名异议人士奎斯塔（Manuel Cuesta）所属团体今天表示，在美军空袭古巴首都哈瓦那的军事设施后，古巴当局已拘留奎斯塔。
 
@@ -596,7 +620,7 @@
 
 *2026-12-29 13:05｜更新：2026-12-29 13:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92610649.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92610649.jpg%3Fver%3D2e0f6061&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社巴黎29日电） 法新社今天分析「星球实验室公司」（Planet Labs）的卫星影像发现，美军空袭古巴后，古巴首都哈瓦那的港口至少有两栋建筑物局部或完全被摧毁，另有其他建筑受损。
 
@@ -616,7 +640,7 @@
 
 *2026-12-29 12:05｜更新：2026-12-29 12:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92610260.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92610260.jpg%3Fver%3D0ca3492f&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅29日电） 乌克兰警方表示，俄罗斯军方今天攻击乌克兰南部城市札波罗热（Zaporizhzhia），造成3人死亡、至少8人受伤。
 
@@ -640,7 +664,7 @@
 
 *2026-12-29 11:05｜更新：2026-12-29 11:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92609951.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92609951.jpg%3Fver%3Dbdd63a32&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社奈及利亚明纳29日电） 奈及利亚当局表示，一辆载有超过100名乘客的超载卡车在公路上发生事故，造成41人死亡。
 
@@ -660,7 +684,7 @@
 
 *2026-12-29 11:05｜更新：2026-12-29 11:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92609979.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92609979.jpg%3Fver%3D46a14240&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哈瓦那28日电） 美军今天空袭古巴首都哈瓦那后，古巴总统狄亚士-卡奈（Miguel Diaz-Canel）在美国驻古巴大使馆外向数千名示威者喊话，誓言古巴人民绝不投降。
 
@@ -682,7 +706,7 @@
 
 *2026-12-29 10:50｜更新：2026-12-29 11:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92609965.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92609965.jpg%3Fver%3D966c7609&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社乌兰巴托29日电） 蒙古国今天为一名11岁男童举行坐床典礼，使他成为该国藏传佛教最高领袖。这场仪式具有深远的历史意义，也涉及与中国之间敏感的外交问题。
 
@@ -698,7 +722,7 @@
 
 *2026-12-29 10:05｜更新：2026-12-29 10:40｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92609634.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92609634.jpg%3Fver%3D9ff5cb30&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伦敦29日电） 英国外交大臣米勒班（Ed Miliband）今天表示，英国政府「无法支持」美国对古巴发动军事打击，并呼吁缓和局势、透过外交途径解决问题及展开对话。
 
@@ -720,7 +744,7 @@
 
 瑞士 无宗教归属人口持续增长，2025年占总人口的38%，已超过天主教徒，成为最大群体。年轻人、男性及大学学历者更倾向于没有宗教归属。但不属于任何宗教并不意味着完全排斥精神信仰，部分人仍相信来世或特殊的治愈能力。
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/82031d180c6861aa8c2a7ed4448d41bdea80fad6-92582278.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>无宗教信仰仍是瑞士社会的一大趋势。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F82031d180c6861aa8c2a7ed4448d41bdea80fad6-92582278.jpg%3Fver%3Da6fcd54b&q=75"></div><p align="center"><em>无宗教信仰仍是瑞士社会的一大趋势。</em></p>
 
 无宗教信仰仍是瑞士社会的一大趋势。 Keystone-SDA
 
@@ -734,7 +758,7 @@
 
 从地域分布来看，瑞士北部和西部的无宗教归属者比例相对较高，尤其是在法语区。2025年，法语区共有41%的居民表示自己没有宗教归属。
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2024/02/church-data-49175274.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>许多瑞士教会都在面对信徒人数有减无增的现状。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2024%2F02%2Fchurch-data-49175274.jpg%3Fver%3D30ff0677&q=75"></div><p align="center"><em>许多瑞士教会都在面对信徒人数有减无增的现状。</em></p>
 
 此内容发布于 2024年02月14日 瑞士的宗教正在经受一次身份危机。无宗教信仰首次成为瑞士最大的“宗教信仰”。
 
@@ -760,7 +784,7 @@
 
 *2026-12-29 07:05｜更新：2026-12-29 07:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92608665.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92608665.jpg%3Fver%3D0ab2ed24&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社新德里29日电） 印度政府今天表示，一艘悬挂安地卡及巴布达国旗的商船遭无人机攻击，造成1名印度船员丧生，成为中东战争爆发以来最新罹难者。
 
@@ -780,7 +804,7 @@
 
 *2026-12-29 06:50｜更新：2026-12-29 07:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92608549.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92608549.jpg%3Fver%3D0426f5f4&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿28日电） 美国川普政府今天凌晨对古巴发动攻击，称古巴对美国石油与天然气出口构成威胁是出兵理由之一，不过专家对这番说法提出怀疑。
 
@@ -810,7 +834,7 @@
 
 *2026-12-29 06:35｜更新：2026-12-29 07:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92608591.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92608591.jpg%3Fver%3Dc200f460&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿28日电） 美国总统川普在美军连夜对古巴发动打击后，今天向记者发表谈话；各界目光也同时聚焦在他对古巴政策的关键操盘手、美国国务卿卢比欧（Marco Rubio）身上。
 
@@ -838,7 +862,7 @@
 
 *2026-12-29 06:35｜更新：2026-12-29 07:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92608563.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92608563.jpg%3Fver%3D6b96fd00&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社莫斯科28日电） 俄罗斯国会议员今天透露，俄罗斯与乌克兰将于本月30日和31日各释放700名战俘。
 
@@ -860,7 +884,7 @@
 
 *2026-12-29 06:35｜更新：2026-12-29 07:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92608605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92608605.jpg%3Fver%3Df18cb2fd&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社印度斯利那加29日电） 印度军方表示，印度控制的克什米尔（Kashmir）地区发生雪崩，造成4名军人丧生；这个喜马拉雅山区正遭遇逾半世纪以来最严重的冬季风暴。
 
@@ -878,7 +902,7 @@
 
 *2026-12-29 06:35｜更新：2026-12-29 07:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92608577.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92608577.jpg%3Fver%3Da47f642f&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社加萨市28日电） 巴勒斯坦武装组织哈玛斯（Hamas）辖下的加萨卫生当局今天表示，自2023年10月7日以色列与哈玛斯爆发战争以来，加萨走廊已有7万5000人丧生。
 
@@ -904,7 +928,7 @@
 
 *2026-12-29 06:20｜更新：2026-12-29 06:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92608434.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92608434.jpg%3Fver%3D6bfe205e&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿28日电） 美国总统川普为美军今天打击哈瓦那辩护，称古巴囤积的无人机威胁国家安全；但专家指出，这些武器虽具潜在破坏力，却不够精密且航程有限。
 
@@ -930,7 +954,7 @@
 
 *2026-12-29 06:20｜更新：2026-12-29 06:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92608420.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92608420.jpg%3Fver%3Db785244d&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社巴黎28日电） 美国空袭古巴首都哈瓦那军事设施，引发欧洲多国民众反弹，数以千计抗议人士今天手持标语走上街头，谴责美军行动并呼吁停止对古巴的攻击。
 
@@ -968,7 +992,7 @@
 
 *2026-12-29 06:20｜更新：2026-12-29 06:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92608392.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92608392.jpg%3Fver%3D5b060706&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社新德里29日电） 印度警方今天表示，东北部曼尼普尔邦发生枪击事件，武装分子杀害7名少数族裔那加族人；这起事件凸显这个动荡地区的族群暴力冲突再度升温。
 
@@ -988,7 +1012,7 @@
 
 *2026-12-29 06:05｜更新：2026-12-29 06:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92608406.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92608406.jpg%3Fver%3D22ae849b&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社洛杉矶28日电） 有关单位表示，美国加州北部圣约金郡（San Joaquin County）一座锡克教寺庙发生枪击，造成1人今天伤重不治，另有5人受伤。
 
@@ -1010,7 +1034,7 @@
 
 *2026-12-29 06:05｜更新：2026-12-29 06:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92608462.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92608462.jpg%3Fver%3Ddb353bb5&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社莫斯科28日电） 俄罗斯总统普丁（Vladimir Putin）承认俄罗斯巡弋飞弹上周侵犯芬兰领空负有责任。
 
@@ -1038,7 +1062,7 @@
 
 *2026-12-29 06:05｜更新：2026-12-29 06:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92608448.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92608448.jpg%3Fver%3D4825a43e&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社北京29日电） 中国外长王毅今天盛赞今年是中美关系「具有历史性意义」的一年，与此同时也抨击华府「任意」对古巴发动攻击。当前北京也正研议如何因应美国即将上路的晶片出口限制。
 
@@ -1200,7 +1224,7 @@
 
 *2026-12-29 00:05｜更新：2026-12-29 00:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92608114.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92608114.jpg%3Fver%3Deecd6b76&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社纽约联合国总部28日电） 联合国安全理事会轮值主席表示，针对美国总统川普下令攻击古巴一事，安理会将于美东时间29日召开紧急会议。
 
@@ -1209,17 +1233,3 @@
 国际社会大多谴责美国于今天凌晨对哈瓦那一座海军造船厂发动的攻击。联合国秘书长古特瑞斯（Antonio Guterres）称此举违反国际法。
 
 古巴也要求安理会召开紧急会议，并否认川普所谓古巴对美国构成直接军事威胁的说法。川普以此作为下令发动攻击的理由。
-
-
----
-### 古巴总统一身戎装　上街抗议美国空袭哈瓦那
-
-*2026-12-28 20:05｜更新：2026-12-28 20:40｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92607850.jpg%3Fver%3D9d57c2c5&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社哈瓦那28日电） 美国政府主张，稍早空袭哈瓦那是因为古巴对美国构成「威胁」。古巴总统狄亚士－卡奈今天就此反驳，并在同天偕妻子上街抗议美国的空袭。
-
-狄亚士－卡奈（Diaz-Canel）今天在美国空袭古巴首都哈瓦那（Havana）的军事设施后透过电视发表谈话。他说：「古巴绝不会攻击美国或其他国家，但是我们不会放弃捍卫自身主权的权利。」
-
-法新社记者目击，66岁的狄亚士－卡奈今天与妻子奎斯塔（Lis Cuesta）以及其他古巴政府高层，一身戎装前往美国驻哈瓦那大使馆外参加示威活动，抗议美国空袭哈瓦那。

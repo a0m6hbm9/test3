@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-30T23:00:00+00:00</updated>
+  <updated>2026-12-30T23:36:01+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,20 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/man-dies-pulled-from-water-merimbula/107546940</id>
+    <title>Man dies after being pulled from water at Merimbula beach</title>
+    <updated>2026-12-30T23:36:01+00:00</updated>
+    <author>
+      <name>Toby Hemmings</name>
+    </author>
+    <content type="html"><![CDATA[<p>Emergency services were called to Mitchies Jetty at Merimbula this morning after reports a man was pulled unconscious from the water.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/man-dies-pulled-from-water-merimbula/107546940"/>
+    <summary>Emergency services were called to Mitchies Jetty at Merimbula this morning after reports a man was pulled unconscious from the water.</summary>
+    <category term="Accidents and Emergency Incidents"/>
+    <published>2026-12-30T23:36:01+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-31/social-media-food-trends-2026/107524230</id>
     <title>Unpacking the social media food trends of 2026</title>
@@ -105,7 +119,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-31/nt-remote-residents-appeal-for-relief-over-severe-food-stress/107545202</id>
-    <title>Remote communities still under severe cost-of-living stress despite subsidies</title>
+    <title>'$450 for a box of groceries': Remote communities face cost-of-living stress</title>
     <updated>2026-12-30T21:07:08+00:00</updated>
     <author>
       <name>Jane Bardon</name>
@@ -196,7 +210,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-31/bbl-sydney-thunder-perth-scorcher-tanveer-sangha-catch/107546716</id>
-    <title>Thunder pulls off breathtaking catch in massive BBL win over Scorchers</title>
+    <title>Thunder pull off breathtaking catch in massive BBL win over Scorchers</title>
     <updated>2026-12-30T20:02:51+00:00</updated>
     <content type="html"><![CDATA[<p>Tanveer Sangha's remarkable catch is among the highlights of the Sydney Thunder's 83-run victory over the Scorchers in Perth last night.
 </p>]]></content>
@@ -362,21 +376,5 @@
     <category term="Media"/>
     <category term="Information and Communication"/>
     <published>2026-12-30T18:43:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/how-to-learn-to-invest-and-sort-your-super-in-2027/107533858</id>
-    <title>Is property investing dead? Your 2027 investing questions answered</title>
-    <updated>2026-12-30T18:30:00+00:00</updated>
-    <author>
-      <name>Jessica Irvine</name>
-    </author>
-    <content type="html"><![CDATA[<p>If "learn to invest" is on your financial vision board for 2027, congratulations! You have arrived at the correct corner of the internet.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/how-to-learn-to-invest-and-sort-your-super-in-2027/107533858"/>
-    <summary>If "learn to invest" is on your financial vision board for 2027, congratulations! You have arrived at the correct corner of the internet.</summary>
-    <category term="Personal Finance"/>
-    <category term="Personal Investing"/>
-    <category term="Cost of Living"/>
-    <published>2026-12-30T18:30:00+00:00</published>
   </entry>
 </feed>

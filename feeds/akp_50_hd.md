@@ -12,11 +12,11 @@ Share to ៖​
 
 汪文斌大使祝贺柬埔寨排雷事业取得显著成效。他强调，排雷合作是柬中务实合作的重要优先领域。中方将继续支持柬埔寨排雷事业，助力拯救生命、改善人民生活条件。双方并计划于2026年开展联合实地考察，推进相关项目落实。
 
-<div align="center"><img src="https://cloud.vdootech.com/cn/February/12/1.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/12/1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://cloud.vdootech.com/cn/February/12/2.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/12/2.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://cloud.vdootech.com/cn/February/12/3.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/12/3.jpg?w=1200&ssl=1&quality=75"></div>
 
 图片：CMAA
 
@@ -48,9 +48,9 @@ Share to ៖​
 
 三国领导人在三方会晤结束时共同发表了《桂林共识》（Guilin Consensus）。
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/media/2026/December/30/A_05.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F30%2FA_05.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/media/2026/December/30/A_06.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F30%2FA_06.jpg&q=75"></div>
 
 
 ---
@@ -84,10 +84,10 @@ Share to ៖​
 
 每年12月29日举行的柬埔寨和平日纪念活动，提醒人们铭记战争和国家分裂所带来的苦难，同时鼓励各个世代珍惜、维护和守护来之不易的和平，将其作为实现持久繁荣与可持续发展的根本基础。
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/media/2026/December/30/A_01.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F30%2FA_01.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/media/2026/December/30/A_02.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F30%2FA_02.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/media/2026/December/30/A_03.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F30%2FA_03.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/media/2026/December/30/A_04.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F30%2FA_04.jpg&q=75"></div>

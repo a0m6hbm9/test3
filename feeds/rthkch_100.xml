@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-31T06:53:00+08:00</updated>
+  <updated>2026-12-31T07:35:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,23 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883471-20261231.htm</id>
+    <title>英超曼聯兩球勝新特蘭　利物浦反勝阿士東維拉</title>
+    <updated>2026-12-31T07:35:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883471_1_20261231074351.jpg&q=75"/>
+</p>
+<p align="center"><em>拉舒福特為曼聯建功。（路透社）</em>
+</p>
+<p>英超比賽，曼聯主場兩球淨勝新特蘭。開波後兩分鐘拉舒福特先開紀錄，曼聯領先一球完半場。他在67分鐘送出助攻，造就般奴費南迪斯破網，紅魔最終贏2:0。 阿仙奴作客2:1反勝富咸。利物浦作客5:2反勝阿士東維拉。車路士4:0大勝葉士域治。卡些度在37分鐘先拔頭籌，到50分鐘個人再下一城，隊友摩根羅渣士在78分鐘將分差擴大到三球，祖奧柏度在83分鐘埋齋。 高雲地利在下半場約一半時間踢少一人的情況下，1:3不敵作客的賓福特。般尼茅夫亦作客取勝，2:0擊敗水晶宮。紐卡素主場與諾定咸森林踢成2:2平手。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883471-20261231.htm"/>
+    <summary>英超比賽，曼聯主場兩球淨勝新特蘭。開波後兩分鐘拉舒福特先開紀錄，曼聯領先一球完半場。他在67分鐘送出助攻，造就般奴費南迪斯破網，紅魔最終贏2:0。 阿仙奴作客2:1反勝富咸。利物浦作客5:2反勝阿士東維拉。車路士4:0大勝葉士域治。卡些度在...</summary>
+    <published>2026-12-31T07:35:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883467-20261231.htm</id>
     <title>港股ADR普遍較本港收市下跌</title>
-    <updated>2026-12-31T06:53:00+08:00</updated>
+    <updated>2026-12-30T22:53:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883467_1_20261231065203.jpg&q=75"/>
 </p>
 <p>友邦和滙控的ADR較本港收市跌近1%或以上。（港台圖片）
@@ -27,7 +41,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883466-20261231.htm</id>
     <title>金價在5周低位附近　因美元上升</title>
-    <updated>2026-12-31T06:50:00+08:00</updated>
+    <updated>2026-12-30T22:50:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883466_1_20261231064956.jpg&q=75"/>
 </p>
 <p>現貨金在每盎司3500美元以上徘徊，較早時報3521.59美元，跌幅近0.6%。（法新社資料圖片）
@@ -1398,16 +1412,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883344-20261230.htm"/>
     <summary>美軍兩架隸屬亞利桑那州空軍國民警衛隊的F-16戰機，在亞利桑那州圖森國際機場相撞，兩名機師逃生。 美國空軍發言人表示，事發在當地星期二下午1時左右，兩名機師成功彈射逃生，正接受醫療評估。當地傳媒發布的現場圖片顯示，F-16戰機機身嚴重受損，...</summary>
     <published>2026-12-30T08:28:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883337-20261230.htm</id>
-    <title>韓國11月工業生產出乎市場預期按月跌0.2%</title>
-    <updated>2026-12-30T00:17:00+00:00</updated>
-    <content type="html"><![CDATA[
-<p>韓國統計廳數據顯示，11月經季節調整後，韓國工業生產按月下跌0.2%，市場原先預期上升2.8%。數據按年升8.6%，升幅低過預期的11%。 期內，服務業產出按月升1%。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883337-20261230.htm"/>
-    <summary>韓國統計廳數據顯示，11月經季節調整後，韓國工業生產按月下跌0.2%，市場原先預期上升2.8%。數據按年升8.6%，升幅低過預期的11%。 期內，服務業產出按月升1%。 編輯：張詩民</summary>
-    <published>2026-12-30T08:17:00+08:00</published>
   </entry>
 </feed>

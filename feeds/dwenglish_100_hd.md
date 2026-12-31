@@ -1,4 +1,14 @@
-### 'Germany sticks together' says Merz in New Year's address
+### India sets up commission to redraw country's electoral map
+
+*2026-12-30 23:19*
+
+The new commission is tasked with a major electoral overhaul that would also expand India's parliament and pave the way for more female lawmakers. But opposition parties fear the move would will benefit the ruling BJP.
+
+標籤：News
+
+
+---
+### 'Germany sticks together,' says Merz in New Year's address
 
 *2026-12-30 23:00*
 
@@ -755,16 +765,6 @@ Each year, tens of thousands of young people in Germany participate in voluntary
 The partial clearance comes after a legal battle that lasted years. Authorities deem the Rigaer Strasse 94 squat as a hub for the city's extreme-left anarchist scene. More than 50 people were detained in the operation.
 
 標籤：News
-
-
----
-### Will tougher EU trade rules change Southeast Asia?
-
-*2026-12-15 14:35*
-
-Brussels is strengthening the link between preferential trade access and human rights, but questions remain over its willingness to penalize governments that violate international standards.
-
-標籤：World
 
 
 ---

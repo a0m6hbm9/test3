@@ -2,7 +2,7 @@
 
 *2026-12-31 07:00｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8247c895df8c5e50e885b1c38b4dc22452f8213d4a32cdf9741b42ded3ec0c1a?w=800&ssl=1&quality=75"></div><p align="center"><em>Three Singaporeans use technology to address the needs of those around them.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8247c895df8c5e50e885b1c38b4dc22452f8213d4a32cdf9741b42ded3ec0c1a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>Three Singaporeans use technology to address the needs of those around them.</em></p>
 
 建设美好家园，每个人都能尽一分力。从帮助沟通障碍者表达心声、以方言连接祖孙，到协助年轻人抒发情绪、促进邻里交流，三名新加坡人从身边人的需求出发，主动寻找解决办法，并借助科技将想法付诸实践。他们的经历展现了国人各尽所能、群策群力，就有能力应对未来的挑战，共同建设一个更美好的新加坡。
 
@@ -24,7 +24,7 @@
 
 黄敬顺至今已参与开发约15至20个应用，不少作品随着比赛结束而搁置。他逐渐意识到，开发出应用还不够，更希望自己的作品能真正投入使用，持续惠及他人。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d9ec0e9f915f7c49772b6ebbb835de10a21b0fec14d743b6da413b2a06515585?w=800&ssl=1&quality=75"></div><p align="center"><em>A Ngee Ann Polytechnic student and his team developed ChurpSG, a web app that allows Tengah residents to apply for one of 44 community garden plots.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd9ec0e9f915f7c49772b6ebbb835de10a21b0fec14d743b6da413b2a06515585&q=75"></div><p align="center"><em>A Ngee Ann Polytechnic student and his team developed ChurpSG, a web app that allows Tengah residents to apply for one of 44 community garden plots.</em></p>
 
 义安理工学院学生黄敬顺和团队开发网页应用ChurpSG，让登加居民便捷申请租用社区园地的44块种植地。（张俊杰摄）
 
@@ -50,7 +50,7 @@ AI技术的发展也降低了软件开发门槛，让开发者能更专注于了
 
 “我不认为一定要是什么大人物，或加入庞大的团队，才能为社会作出贡献。即使只是很小的努力，也能带来改变。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/eb9cf5997bac5852c68aa364eee9b00df7d86c1e1fcaca8978c92e267604883b?w=800&ssl=1&quality=75"></div><p align="center"><em>23 year-old NUS student founded Tiagong SG to help preserve Teochew dialect.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Feb9cf5997bac5852c68aa364eee9b00df7d86c1e1fcaca8978c92e267604883b&q=75"></div><p align="center"><em>23 year-old NUS student founded Tiagong SG to help preserve Teochew dialect.</em></p>
 
 23岁的国大生李映葳利用人工智能辅助编程，自费创建方言社区词典网站Tiagong SG。（受访者提供）
 
@@ -78,7 +78,7 @@ Tiagong SG目前仍处于开发初期，只有12名注册用户。李映葳坦�
 
 李映葳也鼓励其他有想法的年轻人勇于尝试。“现在尝试新事物的成本比过去低得多。即使最后没有成功，过程中也能学到东西；主动迈出第一步，说不定还能带动其他人一起行动。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0265558f93e3ef6e5c3f4b6ad61a12ded4c12eb998f21e0dd7d9bd31a99e635d?w=800&ssl=1&quality=75"></div><p align="center"><em>Gin, founder and creator of SAYLAH, a web based app for persons with difficulties in conveying their needs and expressions, especially persons who are mute</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0265558f93e3ef6e5c3f4b6ad61a12ded4c12eb998f21e0dd7d9bd31a99e635d&q=75"></div><p align="center"><em>Gin, founder and creator of SAYLAH, a web based app for persons with difficulties in conveying their needs and expressions, especially persons who are mute</em></p>
 
 父亲患上渐冻症后逐渐失去说话能力，促使37岁的郑隽泽投入免费沟通辅助工具SayLah的研发，希望帮助有沟通障碍的人更自在、有尊严地表达自己。（陈渊庄摄）
 
@@ -104,7 +104,7 @@ Tiagong SG目前仍处于开发初期，只有12名注册用户。李映葳坦�
 
 虽然这些功能仍在研发阶段，但郑隽泽希望，有朝一日，沟通障碍者不必因为身体状况或经济条件，失去表达自己的机会。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a01f02697649f98357ecd8a2396dc92f57478ca41f817961ff6f933482019816?w=800&ssl=1&quality=75"></div><p align="center"><em>SAYLAH, a web based app for persons with difficulties in conveying their needs and expressions, especially persons who are mute</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa01f02697649f98357ecd8a2396dc92f57478ca41f817961ff6f933482019816&q=75"></div><p align="center"><em>SAYLAH, a web based app for persons with difficulties in conveying their needs and expressions, especially persons who are mute</em></p>
 
 SayLah可在手机和电脑上免费使用、支持新加坡四种官方语言、提供男女声选择，并设有成人日常沟通版，以及供有特殊沟通需求者使用的辅助沟通版。（陈渊庄摄）
 
@@ -128,7 +128,7 @@ SayLah可在手机和电脑上免费使用、支持新加坡四种官方语言�
 
 *2026-12-31 00:28｜郭跃男*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ea23a7adf40f8c468114d80ec4d5cd0d72de2c02ff7827749622332378b08d54?w=800&ssl=1&quality=75"></div><p align="center"><em>烧腊馆“吃3样”曾推出以炭火烤制的广东式烧鹅，但因鹅肉品质未达预期而决定停售。如今随着海南鹅获准进口，不少顾客特意来电询问，“吃3样”已联系供应商，打算重新推出烧鹅。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fea23a7adf40f8c468114d80ec4d5cd0d72de2c02ff7827749622332378b08d54%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>烧腊馆“吃3样”曾推出以炭火烤制的广东式烧鹅，但因鹅肉品质未达预期而决定停售。如今随着海南鹅获准进口，不少顾客特意来电询问，“吃3样”已联系供应商，打算重新推出烧鹅。 （档案照片）</em></p>
 
 食客和餐饮业者引颈期盼的海南鹅，首批冰冻与冰鲜鹅肉已在12月28日抵岸。食品局强调，由任何新获批食品来源进口的首三批货必须经过检测才可进入市场销售，以在食品进入供应链前确保符合我国的安全要求。进口商预计，检测程序约14天，冷冻和冰鲜鹅最快一个月后可进入市场。
 
@@ -140,15 +140,15 @@ SayLah可在手机和电脑上免费使用、支持新加坡四种官方语言�
 
 潘燕雯说，自 食品局批准从中国海南省进口冷冻和冰鲜鹅的消息 传出后，不少顾客纷纷来电询问。她已联系供应商，打算重推烤鹅。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/389c6332879c8bcaaecb6fd18cc81c7ed076f83f68ad7daac75c44d76f1cdc12?w=800&ssl=1&quality=75"></div><p align="center"><em>海南禽肉最快下月新加坡上市 甘牌烧鹅有望农历年前上桌</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F389c6332879c8bcaaecb6fd18cc81c7ed076f83f68ad7daac75c44d76f1cdc12&q=75"></div><p align="center"><em>海南禽肉最快下月新加坡上市 甘牌烧鹅有望农历年前上桌</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e9c6d3db0c055618504ee404ee432088aae1ae0866c48c8deb9b69d645421cf1?w=800&ssl=1&quality=75"></div><p align="center"><em>新加坡批准进口海南冷冻和冰鲜禽猪肉与禽蛋</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe9c6d3db0c055618504ee404ee432088aae1ae0866c48c8deb9b69d645421cf1&q=75"></div><p align="center"><em>新加坡批准进口海南冷冻和冰鲜禽猪肉与禽蛋</em></p>
 
 “匈牙利进口通常都是半年以上才会到新加坡……皮和肉都没那么好了。海南的应该会快很多，更新鲜，而且体型较小，更像港式烧鹅。”
 
 利宝饭店主打广东菜，老板陈董发受访时也持相同看法。他还说明，匈牙利饲养鹅，除了吃肉以外还为了鹅毛等其他目的，因此一般体型偏大且肉质较柴。餐馆近年来已不再售卖烤鹅，仅在熟客特别要求时才少量处理，一年约烤10只左右。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3a195a923c1f5b77f955589fec51aba4011ad831e7def022f7960b044c9f6107?w=800&ssl=1&quality=75"></div><p align="center"><em>烧鹅前先上色水，之后彻底风干再进炉烧烤。（利宝饭店提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3a195a923c1f5b77f955589fec51aba4011ad831e7def022f7960b044c9f6107&q=75"></div><p align="center"><em>烧鹅前先上色水，之后彻底风干再进炉烧烤。（利宝饭店提供）</em></p>
 
 “中国鹅体型较小，又是专门为了吃肉而饲养，应该能更接近中式烧鹅的肉质，烤时应该更容易入味。”
 
@@ -156,7 +156,7 @@ SayLah可在手机和电脑上免费使用、支持新加坡四种官方语言�
 
 他说明，鹅肉成本高昂，若新货源品质不稳定，容易砸了招牌。他提及约20年前“宁波鹅”（本地早期不少餐馆从中国宁波进口鹅）的教训说：“当时进口的宁波鹅看似硕大，但烤熟后严重缩水至仅剩约一两公斤，肉质松散。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d6e3fe7c5af584f4c6a7477902ba28d97f0c2612a45acc17b4017fe0dff4208e?w=800&ssl=1&quality=75"></div><p align="center"><em>“清壶天”餐馆提供潮州卤鹅（左）和特色烤炸鹅。这家老字号餐馆向来以匈牙利鹅肉入菜，业主许得桂不急着换成海南鹅，待货源和品质稳定再做打算。（档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd6e3fe7c5af584f4c6a7477902ba28d97f0c2612a45acc17b4017fe0dff4208e&q=75"></div><p align="center"><em>“清壶天”餐馆提供潮州卤鹅（左）和特色烤炸鹅。这家老字号餐馆向来以匈牙利鹅肉入菜，业主许得桂不急着换成海南鹅，待货源和品质稳定再做打算。（档案照片）</em></p>
 
 陈董发也说，农历新年期间生意繁忙，暂无暇兼顾新菜品研发，打算等进口情况稳定后再考虑重推烧鹅。
 
@@ -164,7 +164,7 @@ SayLah可在手机和电脑上免费使用、支持新加坡四种官方语言�
 
 叶宜霖说，首批抵新的海南鹅目前主要供食品局检测，待完成约14天的检测程序后，最快还要一个月才能正式进入供应链。检测通过后，公司计划再进口至少3000只冷冻和冰鲜鹅，进口时间约七天，比匈牙利等来源地进口要快得多。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/60b9a878e2dda7380e6d6e0a4c9596ffd9340f83fd3f53ea60ec8d267a959ae9?w=800&ssl=1&quality=75"></div><p align="center"><em>首批海南鹅已在星期一抵达新加坡。进口商Sinofresh说，待检测完成确定通过后，公司计划再进口至少3000只冷冻和冰鲜鹅。（Sinofresh提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F60b9a878e2dda7380e6d6e0a4c9596ffd9340f83fd3f53ea60ec8d267a959ae9&q=75"></div><p align="center"><em>首批海南鹅已在星期一抵达新加坡。进口商Sinofresh说，待检测完成确定通过后，公司计划再进口至少3000只冷冻和冰鲜鹅。（Sinofresh提供）</em></p>
 
 除了已率先敲定合作的昇菘超市外，目前也有其他超市及同乐、珍宝等餐饮集团表达采购意愿。她也提到，除了做烧腊的餐馆，主打中国北方菜系的餐馆也来询问，打算做“铁锅炖大鹅”。
 
@@ -190,13 +190,13 @@ SayLah可在手机和电脑上免费使用、支持新加坡四种官方语言�
 
 *2026-12-31 00:15｜郑智浩*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e42c0b6066f596bbdbd4b38a979c43566fc30af7f485c2ea1011450c28ee459a?w=800&ssl=1&quality=75"></div><p align="center"><em>新加坡三家银行提供一系列安全工具，保障客户存款安全。星展银行星期三（12月30日）将主要功能整合到银行手机应用的“安全中心”（Security Hub）。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe42c0b6066f596bbdbd4b38a979c43566fc30af7f485c2ea1011450c28ee459a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>新加坡三家银行提供一系列安全工具，保障客户存款安全。星展银行星期三（12月30日）将主要功能整合到银行手机应用的“安全中心”（Security Hub）。 （档案照片）</em></p>
 
 本地银行在内的多个机构频遭网络攻击，为方便客户管理安全设置，在发现异常时能及时求助，星展银行整合存款锁、管控支付卡和交易通知等功能。
 
 星展银行 星期三（12月30日）强化安全措施。客户登录星展数码银行（digibank）应用后，点击左上方导航栏的“安全中心”（Security Hub），就可进入集中式面板，使用各项工具，降低存款被盗风险。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4ca1393ee537f3cefc7af9ca61f4b73c98c96eee18bab71c86e5bb125077edf8?w=800&ssl=1&quality=55"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4ca1393ee537f3cefc7af9ca61f4b73c98c96eee18bab71c86e5bb125077edf8&q=75"></div>
 
 银行说，这是首款专为反诈防护而设的一站式解决方案，旨在让客户更方便地找到和使用安全功能。
 
@@ -204,7 +204,7 @@ SayLah可在手机和电脑上免费使用、支持新加坡四种官方语言�
 
 面对日益复杂且迅速的网络攻击与诈骗伎俩， 华侨银行 和 大华银行 近年也持续加强安全防线，例如从12月1日起，大华银行客户可通过手机应用验证银行职员的来电，降低冒充身份诈骗的风险。公众也可为不同类别的电子转账设定每日交易限额，若怀疑户头被盗或遭遇诈骗，也应立即紧急冻结户头。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/629657bd905f9dc548c9cedeb0df75df09830dcad1d5fbc0e3de1db21d22f995?w=800&ssl=1&quality=75"></div><p align="center"><em>网络攻击规模扩大 金管局：我国支付系统依然稳健</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F629657bd905f9dc548c9cedeb0df75df09830dcad1d5fbc0e3de1db21d22f995&q=75"></div><p align="center"><em>网络攻击规模扩大 金管局：我国支付系统依然稳健</em></p>
 
 新加坡银行公会 星期三发声明说 ，银行自身或外包服务提供商的网络安全防线被攻破，导致客户蒙受损失，银行将予以赔偿。
 
@@ -218,7 +218,7 @@ SayLah可在手机和电脑上免费使用、支持新加坡四种官方语言�
 
 *2026-12-31 00:01｜郑智浩*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b6c677ec5255146cdeeaec20cf6c851b2a595e15c7dc1d8baf1dbfef9c1d77e8?w=800&ssl=1&quality=75"></div><p align="center"><em>69岁的赖乃旺（中）奉行终身学习的理念，2024年更说服两名女儿赖姿颖（左）和赖资惠，一同报读淡马锡理工学院的人工智能解决方案开发专科文凭课程。 （张俊杰摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb6c677ec5255146cdeeaec20cf6c851b2a595e15c7dc1d8baf1dbfef9c1d77e8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>69岁的赖乃旺（中）奉行终身学习的理念，2024年更说服两名女儿赖姿颖（左）和赖资惠，一同报读淡马锡理工学院的人工智能解决方案开发专科文凭课程。 （张俊杰摄）</em></p>
 
 年近古稀，赖乃旺的 乐龄 生活非但没慢下来，反而更加充实忙碌。他不仅紧跟科技发展趋势、陆续考获四张专科文凭，还说服其中两名女儿陪他组团报读 人工智能 课程，重返校园当起银发新生。
 
@@ -230,9 +230,9 @@ SayLah可在手机和电脑上免费使用、支持新加坡四种官方语言�
 
 赖乃旺1987年赴英攻读学士和硕士学位，随后深耕信息科技与计算机领域，也跨足教育界，近几年在照明公司担任管理职务，直到今年5月卸下全职工作。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d0971590fc62055e8b5fe00a2cfa653916d26cbb71396b434db693278978f6ab?w=800&ssl=1&quality=75"></div><p align="center"><em>由年长者为同龄人导览 “爱家生活室”培训134名乐龄科技大使</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd0971590fc62055e8b5fe00a2cfa653916d26cbb71396b434db693278978f6ab&q=75"></div><p align="center"><em>由年长者为同龄人导览 “爱家生活室”培训134名乐龄科技大使</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/888c42d289ec7c81a6c7342fff6b536f36bfb6fe9b5246eee16504b88868d7d2?w=800&ssl=1&quality=75"></div><p align="center"><em>67岁退而不休 转投社服领域为社区出力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F888c42d289ec7c81a6c7342fff6b536f36bfb6fe9b5246eee16504b88868d7d2&q=75"></div><p align="center"><em>67岁退而不休 转投社服领域为社区出力</em></p>
 
 早在五年前，他便利用工作之余报读老年学等课程，目前正在进修AI驱动数据分析课程。
 
@@ -242,7 +242,7 @@ SayLah可在手机和电脑上免费使用、支持新加坡四种官方语言�
 
 跨过单纯为生计奔波的职涯阶段，赖乃旺如今把精力都投在兴趣与新尝试上。三女儿赖资惠与朋友创立AI咨询公司，赖乃旺就替她出谋划策，不仅探讨并测试WhatsApp自动客服的应用场景，也积极为公司牵线客户。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/81e8871fef862efbeb7b6226b46dd83e61b80014a9b702a13efadff48ec4821f?w=800&ssl=1&quality=75"></div><p align="center"><em>赖乃旺（中）用学到的AI知识，帮助三女儿赖资惠（右）的AI咨询公司出谋划策，AI也成了他日常生活保持活力的助手。（张俊杰摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F81e8871fef862efbeb7b6226b46dd83e61b80014a9b702a13efadff48ec4821f&q=75"></div><p align="center"><em>赖乃旺（中）用学到的AI知识，帮助三女儿赖资惠（右）的AI咨询公司出谋划策，AI也成了他日常生活保持活力的助手。（张俊杰摄）</em></p>
 
 回到日常生活中，赖乃旺会尝试用各类AI工具规划旅游行程、研究保健知识；他担任羽毛球司线员时，也用AI温习比赛规则。
 
@@ -252,7 +252,7 @@ SayLah可在手机和电脑上免费使用、支持新加坡四种官方语言�
 
 进修门槛降低，跨界学习AI的群体中，也有不少过去较少接触这类技术的年长者。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/98f7b0db4f8880e7e4f1e336b7a9eb7466789362890e82e7c0a90c4f132d4747?w=800&ssl=1&quality=75"></div><p align="center"><em>64岁的苏招安（左）报读淡马锡理工学院为期三个月的保安运营课程，学习巡逻与安全检查，也接触机器人在保安监控中的应用。（受访者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F98f7b0db4f8880e7e4f1e336b7a9eb7466789362890e82e7c0a90c4f132d4747&q=75"></div><p align="center"><em>64岁的苏招安（左）报读淡马锡理工学院为期三个月的保安运营课程，学习巡逻与安全检查，也接触机器人在保安监控中的应用。（受访者提供）</em></p>
 
 64岁的苏招安在物流与仓储管理业工作30多年，今年7月刚 退休 ，但他闲不住。他上网报读淡马锡理工学院为期三个月的保安运营课程，学习巡逻与安全检查，也接触机器人在保安监控中的应用。
 
@@ -778,11 +778,53 @@ EDDIES的未经授权访问发生四次，最早一次在今年10月5日，被�
 
 
 ---
+### 俄罗斯与乌克兰新年停火已生效
+
+*2026-12-31 07:33｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4fdd544c07523674ed3dea8eb6b98e57f04de92c3ed4f1548df6bcbebd0aa783%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>俄乌星期三（12月30日）进行战争爆发以来最大规模的战俘交换。当天在乌克兰一处未公开的地点，战俘的亲属和军人手持照片与标语牌，迎接乌克兰战俘回国。 （彭博社）</em></p>
+
+俄罗斯与乌克兰之间第二次为期两天的节日停火于星期四（12月31日）凌晨生效。在前一天，双方交换战俘，俄罗斯猛烈打击乌克兰目标，导致大范围停电，乌克兰也发动了袭击。
+
+俄罗斯国防部确认，停火已生效，表示俄军将遵守停火，并承诺若乌克兰违反停火，俄方将作出”适当”回应。
+
+乌克兰武装部队总参谋部呼吁民众”在这几天里同样”不要忽视防空警报。
+
+美军欧洲司令部表示，将像此前圣诞节首次停火期间那样，继续”在欧洲司令部推动建立一项监督机制，以确保各方之间的沟通与透明度”。
+
+据路透社报道，这次在美国斡旋下达成的停火，暂未出现违反情况的报道。第三次为期两天的停火将于1月7日东正教圣诞节期间生效。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7cba7b71d9b24eb9d6ef0731108f2d0d9f82bbad7366b32538efd2661041633f&q=75"></div><p align="center"><em>乌军警告AI无人机失控风险 俄新年停火前大举空袭乌克兰</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdd3b40463c9de30426bfb7dafa6c7ef50215390499929541291ca51a33287289&q=75"></div><p align="center"><em>特朗普称已与普京通话 讨论换俘与乌克兰战争</em></p>
+
+在停火生效前的数小时内，莫斯科与基辅各交换了350名战俘，这是美国促成的一系列换俘行动中的最新一次。
+
+美国总统特朗普周三（30日）表示，他就此次换俘与俄罗斯总统普京通话，并”强烈感觉到普京总统希望结束战争、实现和平”。
+
+克里姆林宫证实两人通话，并称俄方的目标是全面和平，而非停火。
+
+克里姆林宫外交政策助理乌沙科夫还说，由美国协调的新一轮俄乌和谈可能于下月举行。他说，美国特使威特科夫和库什纳正在推动”最早于1月在阿布扎比举行新一轮会谈”。
+
+但就在战俘们等待乘车越过边境、48小时休战即将开始之际，俄罗斯用无人机和导弹猛烈袭击乌克兰。
+
+袭击导致全国多地断电，造成平民伤亡，并使矿工被困井下。基辅称，这显示莫斯科在蔑视外交努力。
+
+乌克兰总统泽连斯基在Telegram上贴文说：”普京连一分钟的喘息都不愿给予，这表明了他的真实意图，就是尽可能长久地打下去。”
+
+特朗普已推翻美国此前公开支持乌克兰的政策，并表示五年前入侵邻国、挑起战争的普京希望结束这场战争。
+
+但欧洲盟友和乌克兰都称，没有证据表明这一点。俄罗斯并未放软对乌克兰的要求，坚持基辅必须割让领土，并接受永久性的国防限制，以此作为任何和谈或更长期停火的前提条件。
+
+標籤：俄乌战争、停火
+
+
+---
 ### 马斯克：与Anthropic化解模型使用争议
 
 *2026-12-31 07:21｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1df86d859eccd7e1765a79e82d09ea4627f5955302e31112020e4f5441423789?w=800&ssl=1&quality=75"></div><p align="center"><em>报道称，Anthropic向马斯克旗下公司投诉，指它们的工程师暗中利用Anthropic的模型自行开发竞争产品之后，SpaceX已停止让员工使用该模型。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1df86d859eccd7e1765a79e82d09ea4627f5955302e31112020e4f5441423789%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>报道称，Anthropic向马斯克旗下公司投诉，指它们的工程师暗中利用Anthropic的模型自行开发竞争产品之后，SpaceX已停止让员工使用该模型。 （路透社）</em></p>
 
 亿万富豪马斯克表示，他旗下的SpaceX已与人工智能（AI）公司Anthropic就使用后者的AI模型的分歧找到解决方案，并否认《纽约时报》有关SpaceX及特斯拉因不当使用Anthropic的模型而被切断访问权限的报道。
 
@@ -816,7 +858,7 @@ SpaceX的AI部门近期营收已超过其卫星互联网服务星链，成为公
 
 *2026-12-31 07:04｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a76a0705833dfc0a4e5e391202a7bc3f7530f40c48e76941ceb4c00993f7ecf0?w=800&ssl=1&quality=75"></div><p align="center"><em>据联合国难民署统计，2026年在危险的海上偷渡途中，每周有近90人死亡或失踪，其中地中海航线的情况尤为严重。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa76a0705833dfc0a4e5e391202a7bc3f7530f40c48e76941ceb4c00993f7ecf0%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>据联合国难民署统计，2026年在危险的海上偷渡途中，每周有近90人死亡或失踪，其中地中海航线的情况尤为严重。 （法新社）</em></p>
 
 据联合国难民署统计，2026年在危险的海上偷渡途中，每周有近90人死亡或失踪，其中地中海航线的情况尤为严重。
 
@@ -828,9 +870,9 @@ SpaceX的AI部门近期营收已超过其卫星互联网服务星链，成为公
 
 中地中海通道仍是全球已知最致命的海上航线，有1133人被通报死亡或失踪。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/65be8278a1d36fb67cfc6a14129614c43f51052ebbd8eab409c67ecd1ea36be8?w=800&ssl=1&quality=75"></div><p align="center"><em>粮援减前途无望 罗兴亚难民走上绝望死亡航程</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F65be8278a1d36fb67cfc6a14129614c43f51052ebbd8eab409c67ecd1ea36be8&q=75"></div><p align="center"><em>粮援减前途无望 罗兴亚难民走上绝望死亡航程</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f5b9d35316534ae0d5c7f399eb02a6daf670c22342f3003862a685b28532f33e?w=800&ssl=1&quality=75"></div><p align="center"><em>移民船在希腊克里特岛附近海域倾覆 至少五人死亡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff5b9d35316534ae0d5c7f399eb02a6daf670c22342f3003862a685b28532f33e&q=75"></div><p align="center"><em>移民船在希腊克里特岛附近海域倾覆 至少五人死亡</em></p>
 
 近几个月，西非大西洋航线沿线报告的死亡和失踪人数也大幅增加，不过总体伤亡人数略低于2025年。
 
@@ -848,7 +890,7 @@ SpaceX的AI部门近期营收已超过其卫星互联网服务星链，成为公
 
 *2026-12-30 23:29｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/17e7411a4aa1aec9bdd57178384d3cbd7dd3388e4004011847b1dfd706966e57?w=800&ssl=1&quality=75"></div><p align="center"><em>法国国民议会网站遭网络攻击后，星期三（12月30日）无法访问，另一个提供议会选举信息的关联网站，当天也遭到攻击并离线。 （示意图 / 路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F17e7411a4aa1aec9bdd57178384d3cbd7dd3388e4004011847b1dfd706966e57%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>法国国民议会网站遭网络攻击后，星期三（12月30日）无法访问，另一个提供议会选举信息的关联网站，当天也遭到攻击并离线。 （示意图 / 路透社）</em></p>
 
 在黑客导致国家议会网站瘫痪后，法国总理勒科尔尼警告，法国正面临“前所未见”的、由人工智能驱动的网络攻击浪潮。
 
@@ -860,9 +902,9 @@ SpaceX的AI部门近期营收已超过其卫星互联网服务星链，成为公
 
 隔天发生的一起国家房地产登记处数据失窃案中，入侵者盗取8100万条房产登记记录，其中包括3500万人的登录资料以及近350万家公司的资料。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b4978bae34570fb41ed01924e92b071f8cf00dea51d23037502a36d655974a5f?w=800&ssl=1&quality=75"></div><p align="center"><em>谷歌两款AI模型代码被盗 全球AI安全警钟再响</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb4978bae34570fb41ed01924e92b071f8cf00dea51d23037502a36d655974a5f&q=75"></div><p align="center"><em>谷歌两款AI模型代码被盗 全球AI安全警钟再响</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/efb00a516b67e2188cd8397d7af1d737872c5d9a4c64ad6e7d38cf3d571b6a6b?w=800&ssl=1&quality=75"></div><p align="center"><em>槟州政府证实数据外泄 逾10万大马卡数据疑失窃</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fefb00a516b67e2188cd8397d7af1d737872c5d9a4c64ad6e7d38cf3d571b6a6b&q=75"></div><p align="center"><em>槟州政府证实数据外泄 逾10万大马卡数据疑失窃</em></p>
 
 专门追踪黑客事件的网站FrenchBreaches指出，针对国民议会网站的攻击，似乎与制造税务登记处数据失窃案的是同一人或同一团伙。
 
@@ -878,7 +920,7 @@ SpaceX的AI部门近期营收已超过其卫星互联网服务星链，成为公
 
 *2026-12-30 22:33｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d859756785c980ed7cffe587afbde4759f9754837219dc450fa469c23b47b9c2?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd859756785c980ed7cffe587afbde4759f9754837219dc450fa469c23b47b9c2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 俄罗斯国防部12月30日发布的视频截图显示，在白罗斯一处未公开地点完成换俘后，获释的俄罗斯战俘在巴士内挥手。 （法新社）
 
@@ -900,7 +942,7 @@ SpaceX的AI部门近期营收已超过其卫星互联网服务星链，成为公
 
 *2026-12-30 22:02｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/95022332f310669db27bc0b998e06904a1c94c7a812f956f9e9d75e48b03ef2c?w=800&ssl=1&quality=75"></div><p align="center"><em>迪亚斯-卡内尔（中）星期一（12月28日）与数千名古巴民众聚集在美国驻哈瓦那大使馆外，抗议美国当天对哈瓦那港发动袭击。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F95022332f310669db27bc0b998e06904a1c94c7a812f956f9e9d75e48b03ef2c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>迪亚斯-卡内尔（中）星期一（12月28日）与数千名古巴民众聚集在美国驻哈瓦那大使馆外，抗议美国当天对哈瓦那港发动袭击。 （法新社）</em></p>
 
 美国以摧毁古巴进攻性无人机为由对古巴首都哈瓦那发动军事打击后，古巴总统迪亚斯-卡内尔说，华盛顿展示照片试图证明袭击哈瓦那的合理性，但照片中的无人机从未对美国构成威胁。
 
@@ -912,7 +954,7 @@ SpaceX的AI部门近期营收已超过其卫星互联网服务星链，成为公
 
 美国总统特朗普称，对古巴实施精确打击是针对古巴的进攻性无人机和导弹项目，以消除美国面临的安全威胁。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e9010c349737910227ab68a86fe46713a7998294132850dceee2c63c03fbbf8d?w=800&ssl=1&quality=75"></div><p align="center"><em>盼脱困又恐美军空袭引发动荡 古巴人民深陷两难前路难测</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe9010c349737910227ab68a86fe46713a7998294132850dceee2c63c03fbbf8d&q=75"></div><p align="center"><em>盼脱困又恐美军空袭引发动荡 古巴人民深陷两难前路难测</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F25c1ef71a69cedb099880c6787f24bcac6c636cf3591fe99086446adacbd3fe8&q=75"></div><p align="center"><em>安理会多国谴责动武 美打击古巴陷外交孤立</em></p>
 
@@ -930,7 +972,7 @@ SpaceX的AI部门近期营收已超过其卫星互联网服务星链，成为公
 
 *2026-12-30 21:26｜陈婕洺*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9ef85b89f21a57aef3187089741286edf29330747735236a185cd67118844908?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普（中）星期二（12月29日）在佛罗里达州海湖庄园会晤“美洲之盾”联盟成员国领导人。他在会上称美国与古巴的谈判进展顺利，但也警告：美方对古巴政府的耐心有限，不排除进一步采取军事行动。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9ef85b89f21a57aef3187089741286edf29330747735236a185cd67118844908%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普（中）星期二（12月29日）在佛罗里达州海湖庄园会晤“美洲之盾”联盟成员国领导人。他在会上称美国与古巴的谈判进展顺利，但也警告：美方对古巴政府的耐心有限，不排除进一步采取军事行动。 （法新社）</em></p>
 
 美国总统特朗普称，美国与古巴的谈判进展顺利，但仍保留进一步动武的选项。古巴驻新加坡大使卢纳否认哈瓦那与华盛顿目前有任何沟通，并强调：愿与美国谈判，前提是两国相互尊重主权。
 
@@ -944,11 +986,11 @@ SpaceX的AI部门近期营收已超过其卫星互联网服务星链，成为公
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F25c1ef71a69cedb099880c6787f24bcac6c636cf3591fe99086446adacbd3fe8&q=75"></div><p align="center"><em>安理会多国谴责动武 美打击古巴陷外交孤立</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ec6b2e3e085385cd0553d781f24c247daeed0b94e463bb81e17ece3398fde43a?w=800&ssl=1&quality=75"></div><p align="center"><em>美媒：空袭加剧美古谈判难度 鲁比奥外交阻力大</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fec6b2e3e085385cd0553d781f24c247daeed0b94e463bb81e17ece3398fde43a&q=75"></div><p align="center"><em>美媒：空袭加剧美古谈判难度 鲁比奥外交阻力大</em></p>
 
 不过她强调，古巴始终对谈判持开放态度，也欢迎美国企业到古巴投资。但古巴不会在美方威胁下，以牺牲国家主权、领土和资产为代价进行谈判。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b1a38695784e891f6d69ea3bf78207317357afc78e25b54571b28c4c77e1b1fd?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴驻新加坡大使卢纳（Lisbet Quesada Luna）星期三（12月30日）在新加坡召开记者会，谴责美国对古巴发动军事袭击，并强调古巴无意寻求战争，但绝不会放弃捍卫国家主权和领土完整的权利。（陈婕洺摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb1a38695784e891f6d69ea3bf78207317357afc78e25b54571b28c4c77e1b1fd&q=75"></div><p align="center"><em>古巴驻新加坡大使卢纳（Lisbet Quesada Luna）星期三（12月30日）在新加坡召开记者会，谴责美国对古巴发动军事袭击，并强调古巴无意寻求战争，但绝不会放弃捍卫国家主权和领土完整的权利。（陈婕洺摄）</em></p>
 
 不过，彭博社引述知情人士报道， 美军星期一对古巴发动空袭 后，鲁比奥曾与古巴前国家主席劳尔·卡斯特罗的孙子通话，重申华盛顿有意通过政治协商达成协议。但若古巴政府拒绝配合，美方将再次发动攻击。
 
@@ -980,7 +1022,7 @@ SpaceX的AI部门近期营收已超过其卫星互联网服务星链，成为公
 
 *2026-12-30 20:48｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e6bbb8dff65d356ada82e94ebb64d167fbccca949b78ffafb4cb6b04099b2f40?w=800&ssl=1&quality=75"></div><p align="center"><em>图为吉尔吉斯斯坦比什凯克的代孕机构Tang IVF生殖医学诊所外观。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe6bbb8dff65d356ada82e94ebb64d167fbccca949b78ffafb4cb6b04099b2f40%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>图为吉尔吉斯斯坦比什凯克的代孕机构Tang IVF生殖医学诊所外观。 （法新社）</em></p>
 
 吉尔吉斯斯坦当局在一次突击检查中发现20多名代孕婴儿后，国会星期三（12月30日）通过法案，禁止外国公民在当地使用代孕母亲服务。
 
@@ -992,9 +1034,9 @@ SpaceX的AI部门近期营收已超过其卫星互联网服务星链，成为公
 
 代孕在多个欧洲联盟国家同样被禁止，在前苏联地区也日益成为一个具争议性的课题。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8e133784ba2a2ef9c75abc1c041f72080d4260134240b61d21756885693bff89?w=800&ssl=1&quality=75"></div><p align="center"><em>美国加州豪宅案牵出26名代孕儿童 华裔男女被控虐童</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8e133784ba2a2ef9c75abc1c041f72080d4260134240b61d21756885693bff89&q=75"></div><p align="center"><em>美国加州豪宅案牵出26名代孕儿童 华裔男女被控虐童</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bf2d500995a9fc0b1e52d297602aee3312f884ca53d2d0d2832ade324213ddff?w=800&ssl=1&quality=75"></div><p align="center"><em>支持代孕禁令却赴美代孕 德国执政党团领袖辞职</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbf2d500995a9fc0b1e52d297602aee3312f884ca53d2d0d2832ade324213ddff&q=75"></div><p align="center"><em>支持代孕禁令却赴美代孕 德国执政党团领袖辞职</em></p>
 
 同样在12月，格鲁吉亚议员也投票决定全面禁止代孕服务，理由是存在人口贩运以及剥削儿童和妇女的风险。
 
@@ -1006,7 +1048,7 @@ SpaceX的AI部门近期营收已超过其卫星互联网服务星链，成为公
 
 *2026-12-30 20:06｜海珂娴*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/91ca1900cbb17e90b43b2d70c987553c71132e2d55f93af740c66c161ca5e576?w=800&ssl=1&quality=75"></div><p align="center"><em>美国特朗普政府对古巴的军事打击行动引起美国国内强烈反对。明尼苏达州明尼阿波利斯市星期二（12月29日）爆发示威，抗议者手持“别插手古巴”和画着古巴旗帜的标语牌，反对美国对古巴动武。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F91ca1900cbb17e90b43b2d70c987553c71132e2d55f93af740c66c161ca5e576%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国特朗普政府对古巴的军事打击行动引起美国国内强烈反对。明尼苏达州明尼阿波利斯市星期二（12月29日）爆发示威，抗议者手持“别插手古巴”和画着古巴旗帜的标语牌，反对美国对古巴动武。 （路透社）</em></p>
 
 （华盛顿讯）美国总统特朗普声称正在筹划与邻国古巴谈判，但分析认为， 他下令攻打古巴 ，会让谈判变得更加困难。
 
@@ -1048,7 +1090,7 @@ SpaceX的AI部门近期营收已超过其卫星互联网服务星链，成为公
 
 *2026-12-30 19:58｜李秈霓*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5fcb3dbdf9b64aa43d0d31cd283a91657fe5cd6629341500cc86bc735dac7dc6?w=800&ssl=1&quality=75"></div><p align="center"><em>美国常驻联合国代表沃尔兹星期二在联合国安理会紧急会议上坚称，距离佛罗里达州仅90英里（约145公里）的古巴对美国构成军事威胁。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5fcb3dbdf9b64aa43d0d31cd283a91657fe5cd6629341500cc86bc735dac7dc6%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国常驻联合国代表沃尔兹星期二在联合国安理会紧急会议上坚称，距离佛罗里达州仅90英里（约145公里）的古巴对美国构成军事威胁。 （法新社）</em></p>
 
 （联合国／华盛顿综合电） 美国打击古巴 在国内外引发强烈反弹，包括美国盟友在内的多个大国星期二在联合国会议上谴责或质疑此举，并要求美方出示动武证据，使美国在外交上陷入孤立。
 
@@ -1060,7 +1102,7 @@ SpaceX的AI部门近期营收已超过其卫星互联网服务星链，成为公
 
 法国与英国这两个美国的北约盟友也罕见地与美国唱反调。法国常驻联合国代表博纳方说，法国谴责美国违反国际法对古巴采取军事行动，并呼吁美国保持克制。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bf14c4ee4a0c147c9c8918dff9f795c0a10fc33d0545f3ad135f848e18a567db?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普称与古巴进行了“非常好”的会谈</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbf14c4ee4a0c147c9c8918dff9f795c0a10fc33d0545f3ad135f848e18a567db&q=75"></div><p align="center"><em>特朗普称与古巴进行了“非常好”的会谈</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5ded649d17e9cd5630c03a6e4dd542b14758aea6cda637cb03259767a8fd98c2&q=75"></div><p align="center"><em>美袭古巴意图信号矛盾 特朗普言辞摇摆后续行动不明</em></p>
 
@@ -1070,7 +1112,7 @@ SpaceX的AI部门近期营收已超过其卫星互联网服务星链，成为公
 
 古巴常驻联合国代表古斯曼称，美国的空袭是非法、毫无理由且未经挑衅的军事侵略。他重申，古巴从未获得或研制用于攻击美国领土的进攻性武器，但保留自卫和采取一切合法措施的主权权利。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/12c88331ad6d8c7a5ebdc7282dab3d55594169e6ec8378758fe04eae9c1a1aac?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴常驻联合国代表古斯曼在安理会会议上强烈谴责美国对古巴的打击，形容是非法军事侵略。（法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F12c88331ad6d8c7a5ebdc7282dab3d55594169e6ec8378758fe04eae9c1a1aac&q=75"></div><p align="center"><em>古巴常驻联合国代表古斯曼在安理会会议上强烈谴责美国对古巴的打击，形容是非法军事侵略。（法新社）</em></p>
 
 美国常驻联合国代表沃尔兹则坚称，美国总统特朗普下令打击古巴，是为了“保护美国本土免受日益增长的进攻性军事威胁”。他指责古巴在美国海岸附近发展进攻性军事能力，并与伊朗、俄罗斯和中国开展军事及情报合作，称这些能力可能威胁美国与地区国家。
 
@@ -1089,48 +1131,6 @@ SpaceX的AI部门近期营收已超过其卫星互联网服务星链，成为公
 调查还显示，40%的人认为，对古巴采取军事行动将使美国更不安全，仅22%认为美国会更安全。此外，有60%的人支持国会限制总统对他国动武的权力。
 
 標籤：美国、古巴、联合国安理会、特朗普
-
-
----
-### 乌军警告AI无人机失控风险 俄新年停火前大举空袭乌克兰
-
-*2026-12-30 19:49｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/edb609c08a4493c151a3c3d78a219efd86c307dec834a09f4728458b26d6bccd?w=800&ssl=1&quality=75"></div><p align="center"><em>乌克兰无人机部队司令布罗夫迪星期二（12月29日）在首都基辅举行的记者会上警告，他最担心的是AI驱动的系统可能摆脱人类控制，自主决策和选定攻击目标。 （路透社）</em></p>
-
-（基辅综合电）乌克兰无人机部队司令布罗夫迪警告，随着无人机作战技术飞速发展， 人工智能（AI） 在军事领域的应用日益广泛，战场上的武器最终可能脱离人类控制。
-
-布罗夫迪星期二（12月29日）在基辅告诉记者，他最担心的是AI驱动的系统可能摆脱人类控制，自主决策和选定攻击目标。
-
-他说，这可能导致敌方无人机“采取比任何人类都高明的行动”。他警告：“无人机很容易成为第三个千年的祸患。”
-
-布罗夫迪的这番警告分量不轻。 俄罗斯2022年全面入侵乌克兰 后，他从一名陆军志愿兵晋升为乌军核心指挥官之一。他参与研发的现代无人机作战战术，让乌军在对抗兵力远胜己方的俄军时，成为一股不可小觑的力量。
-
-他透露，他的无人机部队接获明确指示，不得将完整作战数据输入AI系统，“因为我们无法确定开发者不会窃取这些信息”。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/290efb6145b1aeaaa7ef62dec7c7018332c9429117f7a7f3e42bf7099564dc6d?w=800&ssl=1&quality=75"></div><p align="center"><em>俄袭致乌中部停电 数百名矿工受困井下</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0c673c6439e88dc880240375d02de90928dcc38fa671352a40c73ac698942e50?w=800&ssl=1&quality=75"></div><p align="center"><em>波兰总理警告俄罗斯企图分化北约成员国</em></p>
-
-无人机的普及已颠覆传统作战策略，将俄乌前线变成广阔的杀戮区，使得大规模军事机动几乎变得不可能。
-
-布罗夫迪也说，乌军近几个月的打击已“大幅削弱”俄军利用克里米亚半岛作战的能力，而基辅希望在明年将克里米亚的军事作用降至“零”。
-
-他说，克里米亚的航运已陷入瘫痪，导弹发射活动停止，无人机基地也撤回俄罗斯境内。
-
-俄罗斯于2014年夺取克里米亚。乌克兰近期加大对克里米亚的打击力度，意在切断俄方在陆上和海上后勤补给线。
-
-随着和谈陷入僵局，布罗夫迪正为长期作战做准备，直言俄罗斯明年也“不会让乌克兰安宁”。
-
-乌克兰总统泽连斯基星期三（30日）说，俄军连夜发射约55枚导弹和近350架无人机，大举袭击乌克兰的能源、供暖和供水设施。
-
-这轮袭击造成基辅郊区一死一伤，中部城市克里维里赫因停电导致223名矿工受困井下，其中146人仍待疏散。包括基辅在内的九个地区实施紧急停电措施。
-
-泽连斯基星期二 批评俄罗斯 一边高调声援遭美国空袭的古巴，一边却筹备大规模袭击乌克兰，既“虚伪”又“荒谬”。
-
-由美国斡旋的三次圣诞和新年停火中，第二次为期48小时的停火定于新加坡时间星期四清晨5时01分生效。
-
-標籤：俄乌战争、泽连斯基、乌克兰、俄罗斯、美国
 
 
 ---
@@ -1176,7 +1176,7 @@ SpaceX的AI部门近期营收已超过其卫星互联网服务星链，成为公
 
 *2026-12-31 05:00｜张仕婷*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/46eb253f18310569bce901952ec11a2473d693eea544fada9641a1d6aff6e5b8?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年全球市场在狂热与忧虑之间反复摇摆。图为12月9日，美国纽约证券交易所（NYSE）交易大厅内，一名交易员正在工作。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F46eb253f18310569bce901952ec11a2473d693eea544fada9641a1d6aff6e5b8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>2026年全球市场在狂热与忧虑之间反复摇摆。图为12月9日，美国纽约证券交易所（NYSE）交易大厅内，一名交易员正在工作。 （路透社）</em></p>
 
 如果说市场通常有迹可循，2026年或许是旧有逻辑频频失灵的一年。
 
@@ -1186,13 +1186,13 @@ SpaceX的AI部门近期营收已超过其卫星互联网服务星链，成为公
 
 又到岁末，《联合早报》带你回顾2026年财经圈五大事件，在一次次预期被打破中，透视变局背后的深层脉络。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ab81c1a815a38fe73875fe80a19657395757cd92017c2b7c615de0ab9edd4e4f?w=800&ssl=1&quality=75"></div><p align="center"><em>沃什（Kevin Warsh）在5月接替鲍威尔（Jerome Powell）出任美联储新主席，终结沿用多年的前瞻指引，改为依靠实时数据决定利率走向。（法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fab81c1a815a38fe73875fe80a19657395757cd92017c2b7c615de0ab9edd4e4f&q=75"></div><p align="center"><em>沃什（Kevin Warsh）在5月接替鲍威尔（Jerome Powell）出任美联储新主席，终结沿用多年的前瞻指引，改为依靠实时数据决定利率走向。（法新社）</em></p>
 
 2月28日， 美国和以色列对伊朗发动军事打击 。承载全球五分之一原油运输的霍尔木兹海峡几近停摆，国际油价从战前约每桶72美元（94新元），一度飙涨至每桶140美元。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/629657bd905f9dc548c9cedeb0df75df09830dcad1d5fbc0e3de1db21d22f995?w=800&ssl=1&quality=75"></div><p align="center"><em>网络攻击规模扩大 金管局：我国支付系统依然稳健</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F629657bd905f9dc548c9cedeb0df75df09830dcad1d5fbc0e3de1db21d22f995&q=75"></div><p align="center"><em>网络攻击规模扩大 金管局：我国支付系统依然稳健</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e524ff53a6fba3d24fb940f5106e442b4e80b701e7467d4b1c05ff3ac1e0a42a?w=800&ssl=1&quality=75"></div><p align="center"><em>海指2027年能否再创新高？金融机构最高看至6200点</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe524ff53a6fba3d24fb940f5106e442b4e80b701e7467d4b1c05ff3ac1e0a42a&q=75"></div><p align="center"><em>海指2027年能否再创新高？金融机构最高看至6200点</em></p>
 
 能源价格飙升，推高全球生产和运输成本，通胀压力卷土重来。
 
@@ -1202,7 +1202,7 @@ SpaceX的AI部门近期营收已超过其卫星互联网服务星链，成为公
 
 利率走高助美元重拾升势，去年大放异彩的黄金则走势坎坷、风光不再。金价在1月底写下每安士近5600美元的新高后跌落，截至12月30日已较高峰回落36.5%。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3ce6df0d15e7f6a7f0b8bc2ed5ea1b6bcf322487784603b51bcd08bb4006e172?w=800&ssl=1&quality=75"></div><p align="center"><em>Anthropic在11月上市，以约810亿美元的筹资额，刷新五个月前SpaceX创下的750亿美元全球最大IPO纪录。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3ce6df0d15e7f6a7f0b8bc2ed5ea1b6bcf322487784603b51bcd08bb4006e172&q=75"></div><p align="center"><em>Anthropic在11月上市，以约810亿美元的筹资额，刷新五个月前SpaceX创下的750亿美元全球最大IPO纪录。（路透社）</em></p>
 
 今年伊始，资本市场对几乎所有沾上AI概念的企业趋之若鹜。科技巨头竞相加码投入算力和数据中心建设，市场更接连迎来两宗史诗级IPO。
 
@@ -1216,7 +1216,7 @@ SpaceX的AI部门近期营收已超过其卫星互联网服务星链，成为公
 
 AI也助长了 网络攻击 ，2026年全球加密货币被盗金额突破100亿美元，是2025年的两倍多。在新加坡，9月起每月网安事故通报增至首八个月平均的三倍，券商、资管公司、支付平台乃至传统银行，都接连遇袭，甚至有资金被非法转移。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fe156ba127411094e27c63cdc457fd090a1e9bbb4b66591ddf34629a8f173fa4?w=800&ssl=1&quality=75"></div><p align="center"><em>12月1日，英伟达首席执行官黄仁勋在辞职又复职后，到美国国会众议院出席首个闭门听证会，长达12个小时。随后多次问询期间，晶片“走私”到中国的讨论屡霸消息头条。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffe156ba127411094e27c63cdc457fd090a1e9bbb4b66591ddf34629a8f173fa4&q=75"></div><p align="center"><em>12月1日，英伟达首席执行官黄仁勋在辞职又复职后，到美国国会众议院出席首个闭门听证会，长达12个小时。随后多次问询期间，晶片“走私”到中国的讨论屡霸消息头条。（路透社）</em></p>
 
 黄仁勋与黄乐，是年底全球市场绕不开的两个名字。11月8日，英伟达创办人 黄仁勋 承认与云计算服务商超速国际前高管黄乐有婚外情。
 
@@ -1232,7 +1232,7 @@ AI也助长了 网络攻击 ，2026年全球加密货币被盗金额突破100亿
 
 东南亚算力设施建设方兴未艾，新规无疑为这股热潮带来阻力。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4bd19e6fd3909e5c83bd1ab14268ce228d9914f2094deafdbc72c17f344bafbb?w=800&ssl=1&quality=75"></div><p align="center"><em>马来亚银行研究显示，自2017年以来，星和与新电信的每用户平均收入，分别下跌54%和36%，预计整合有助缓解业内多年的竞争局面。（海峡时报）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4bd19e6fd3909e5c83bd1ab14268ce228d9914f2094deafdbc72c17f344bafbb&q=75"></div><p align="center"><em>马来亚银行研究显示，自2017年以来，星和与新电信的每用户平均收入，分别下跌54%和36%，预计整合有助缓解业内多年的竞争局面。（海峡时报）</em></p>
 
 本地电信业整合酝酿多年，今年终于取得突破性进展，过程却一波三折。
 
@@ -1248,7 +1248,7 @@ AI也助长了 网络攻击 ，2026年全球加密货币被盗金额突破100亿
 
 资媒局12月初就合并计划展开公众咨询，2027年1月11日中午截止。星和与第一通承诺在合并后一年内，维持部分低价配套的收费不变。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/786e7feeb004bd09dccefc2f9c7e4955f0770bbbbe7a30504e294c9fcd0c33f2?w=800&ssl=1&quality=75"></div><p align="center"><em>尽管新加坡全年经济增长超预期，海指却在11月单月下挫7.2%，全球市场对科技股的忧虑已蔓延至本地银行股。（档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F786e7feeb004bd09dccefc2f9c7e4955f0770bbbbe7a30504e294c9fcd0c33f2&q=75"></div><p align="center"><em>尽管新加坡全年经济增长超预期，海指却在11月单月下挫7.2%，全球市场对科技股的忧虑已蔓延至本地银行股。（档案照片）</em></p>
 
 延续去年的强劲涨势，新加坡海峡时报指数今年屡攀新高，9月4日写下5801.96点的闭市纪录。
 
@@ -1268,7 +1268,7 @@ AI也助长了 网络攻击 ，2026年全球加密货币被盗金额突破100亿
 
 *2026-12-30 23:37｜王阳发*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/66f25ed0674f3acab574b3f2349b668036c6ac43057f6bfc11d2e3e74bb60260?w=800&ssl=1&quality=75"></div><p align="center"><em>上星期马来亚银行（新加坡）网银平台遭入侵，约1160名客户受影响，当中138人的户头被转走共22万7000元，引发关注。 （海峡时报）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F66f25ed0674f3acab574b3f2349b668036c6ac43057f6bfc11d2e3e74bb60260%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>上星期马来亚银行（新加坡）网银平台遭入侵，约1160名客户受影响，当中138人的户头被转走共22万7000元，引发关注。 （海峡时报）</em></p>
 
 新加坡网络安全局 （CSA）与 新加坡金融管理局 （MAS）已查明， 马来亚银行 （新加坡）最近发生的网络安全事故，源于该银行个人网上银行应用程序本身的弱点。两家监管机构也表示，正与金融机构合作，加强网络安全防御。
 
@@ -1282,7 +1282,7 @@ AI也助长了 网络攻击 ，2026年全球加密货币被盗金额突破100亿
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb69126c93bb7cb694e45543cf0f5ce68fdd7de8d725c433801f9ed289abf5c88&q=75"></div><p align="center"><em>马来亚银行新加坡分行发生网安事件 138名客户损失22万7000元</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/22224a8257cca2b2ff81f58f233c9b87f06fb6592cfa8c3589865df94c6505d1?w=800&ssl=1&quality=75"></div><p align="center"><em>分散存款减少电子支付 银行用户加强防范</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F22224a8257cca2b2ff81f58f233c9b87f06fb6592cfa8c3589865df94c6505d1&q=75"></div><p align="center"><em>分散存款减少电子支付 银行用户加强防范</em></p>
 
 金管局和网络安全局表示，“充分理解公众对近期接连发生的网络安全事故感到担忧”。金融机构有责任维护自身系统安全，并保护客户利益。
 
@@ -1296,7 +1296,7 @@ AI也助长了 网络攻击 ，2026年全球加密货币被盗金额突破100亿
 
 *2026-12-30 23:27｜庄慧良*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/af56e6f2e0b9668793200143ea5a270a60e2470e4e45ee5182e045942aefab43?w=800&ssl=1&quality=75"></div><p align="center"><em>受惠于AI（人工智能）出口畅旺，台湾主计总处11月底将2026年经济成长率上修至13.28%，创近半世纪高点。图为台北一处巷弄，背后是地标建筑台北101，摄于12月7日。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faf56e6f2e0b9668793200143ea5a270a60e2470e4e45ee5182e045942aefab43%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>受惠于AI（人工智能）出口畅旺，台湾主计总处11月底将2026年经济成长率上修至13.28%，创近半世纪高点。图为台北一处巷弄，背后是地标建筑台北101，摄于12月7日。 （法新社）</em></p>
 
 台湾中华经济研究院院长连贤明说，台湾明年经济仍可望有不错的表现，但必须观察美国国安法令及 晶片出口管制 的影响，以及全球资料中心大厂是否下修资本支出。
 
@@ -1308,9 +1308,9 @@ AI也助长了 网络攻击 ，2026年全球加密货币被盗金额突破100亿
 
 中经院初步评估大厂受到的影响有限，而一些AI伺服器小厂可能受到比较大的冲击。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/67bd134b59f9c7c9066485553d9c3ef90a6ffeca34cb7567503b277bc99b13fa?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普将签对华晶片出口管制法案四大看点</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F67bd134b59f9c7c9066485553d9c3ef90a6ffeca34cb7567503b277bc99b13fa&q=75"></div><p align="center"><em>特朗普将签对华晶片出口管制法案四大看点</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c78b016f48c558a1099a407af78929e9d835c64be580618f30ad2336b8fc3e6c?w=800&ssl=1&quality=75"></div><p align="center"><em>美国加强AI环保监管与出口管制 学者：恐冲击台湾出口</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc78b016f48c558a1099a407af78929e9d835c64be580618f30ad2336b8fc3e6c&q=75"></div><p align="center"><em>美国加强AI环保监管与出口管制 学者：恐冲击台湾出口</em></p>
 
 台湾政府和相关智库近来陆续对明年经济成长率作出6%到7%的预测，但 美国通过晶片出口管制法案 ，并加强对东南亚的科技出口管制，令台湾厂商趋于谨慎。
 
@@ -1334,7 +1334,7 @@ AI也助长了 网络攻击 ，2026年全球加密货币被盗金额突破100亿
 
 *2026-12-30 23:20｜王阳发*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9fe1162f89bb5b20afc9c617150242ff645eedac4e0bebc07a367b641cb8a5cb?w=800&ssl=1&quality=75"></div><p align="center"><em>金管局星期三（12月30日）发布文告指出，CIMBS在2019年11月至2023年3月间违反相关规定，被罚款220万元。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9fe1162f89bb5b20afc9c617150242ff645eedac4e0bebc07a367b641cb8a5cb%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>金管局星期三（12月30日）发布文告指出，CIMBS在2019年11月至2023年3月间违反相关规定，被罚款220万元。 （档案照片）</em></p>
 
 三家金融机构因违反反洗钱及打击恐怖主义融资（AML/CFT）规定，遭 新加坡金融管理局 （MAS）罚款共550万元。
 
@@ -1346,9 +1346,9 @@ AI也助长了 网络攻击 ，2026年全球加密货币被盗金额突破100亿
 
 违规行为包括：未充分审查与客户背景资料不符、且已被银行系统标记为可疑的异常大额交易；未确保及时展开客户尽职调查；以及未制定并落实适当的反洗钱及打击恐怖主义融资内部政策与程序，以查明并核实洗钱风险较高客户的财富来源。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9866db3bc1d2eec1c53f21528b9287cd486d00360e289a3fc3b4fa75017581d6?w=800&ssl=1&quality=75"></div><p align="center"><em>三券商被中国重罚 金管局：新加坡实体财务独立</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9866db3bc1d2eec1c53f21528b9287cd486d00360e289a3fc3b4fa75017581d6&q=75"></div><p align="center"><em>三券商被中国重罚 金管局：新加坡实体财务独立</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6278547d9ab5efa7cc9a3e81b226942254bf3d992e908ec7d484d319c2697f72?w=800&ssl=1&quality=75"></div><p align="center"><em>李明德辞去联昌银行新加坡首席执行官职务</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6278547d9ab5efa7cc9a3e81b226942254bf3d992e908ec7d484d319c2697f72&q=75"></div><p align="center"><em>李明德辞去联昌银行新加坡首席执行官职务</em></p>
 
 中国银河国际证券因在2016年3月至2026年4月间违反反洗钱及打击恐怖主义融资规定，被罚款190万元。
 
@@ -1372,7 +1372,7 @@ AI也助长了 网络攻击 ，2026年全球加密货币被盗金额突破100亿
 
 *2026-12-30 22:40｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f008ab8bed73bec51ea4239b610951d26df3003acbd3fa00ec08477b7868a877?w=800&ssl=1&quality=75"></div><p align="center"><em>SK海力士已开始大规模生产新一代HBM4E存储晶片，应付下一代AI和数据中心市场需求。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff008ab8bed73bec51ea4239b610951d26df3003acbd3fa00ec08477b7868a877%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>SK海力士已开始大规模生产新一代HBM4E存储晶片，应付下一代AI和数据中心市场需求。 （路透社）</em></p>
 
 韩国存储晶片巨头SK海力士将斥资70亿美元（约91亿新元），向荷兰半导体设备制造商阿斯麦（ASML）购买浸没式深紫外光刻机（DUV），以扩大产能和增强竞争优势。
 
@@ -1384,9 +1384,9 @@ AI晶片需求上涨之际，SK海力士、三星电子，以及美国存储晶�
 
 SK海力士日前也指出，已开始大规模生产新一代HBM4E存储晶片，应付下一代AI和数据中心市场需求。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6044860ba86ab5a26b6450d06b6f3e2dd384e6a6130d0d7850ed43530874c345?w=800&ssl=1&quality=75"></div><p align="center"><em>SK海力士提前量产新一代高带宽存储器 与三星竞争加剧</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6044860ba86ab5a26b6450d06b6f3e2dd384e6a6130d0d7850ed43530874c345&q=75"></div><p align="center"><em>SK海力士提前量产新一代高带宽存储器 与三星竞争加剧</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ce5541f5c32cf6a125bab1b7699ba3c59f84563f4b1568ebd7b443c366192b18?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国SK海力士拟斥资130亿元投资AI与半导体领域</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fce5541f5c32cf6a125bab1b7699ba3c59f84563f4b1568ebd7b443c366192b18&q=75"></div><p align="center"><em>韩国SK海力士拟斥资130亿元投资AI与半导体领域</em></p>
 
 今年以来，三大存储晶片巨头的股价均表现不俗。美光科技的表现最亮眼，大涨近126%；SK海力士走高66%，三星电子则上扬37%。
 
@@ -1400,7 +1400,7 @@ SK海力士日前也指出，已开始大规模生产新一代HBM4E存储晶片�
 
 在美国联邦储备局上次会议纪要公布前，美元汇率星期三（12月30日）走强，徘徊在22个月高点附近，有望创下十多年来的最大年度涨幅。与此同时，在假期交投清淡的情况下，日元从五个月低点回升。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f48f659027f783d4b5ecee43708c838206dc1d4e35f246db7243b6d874681ac0?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff48f659027f783d4b5ecee43708c838206dc1d4e35f246db7243b6d874681ac0%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 衡量美元兑一篮子货币汇率的美元指数上涨0.13%至106.92点。按目前走势，美元指数全年涨幅有望接近9%。 （路透社档案照片）
 
@@ -1434,7 +1434,7 @@ SK海力士日前也指出，已开始大规模生产新一代HBM4E存储晶片�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F35502775971fa7ee988156bab3aedf99e3564bdec14d99c70b574e2b9e1a5c6e&q=75"></div><p align="center"><em>土木工程公司仁春控股拟上市凯利板 集资拓展业务</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a2f4a5136e11c16d8aa236e25aeb3f501f22c205bfb68c166eb38afe6b1773e1?w=800&ssl=1&quality=75"></div><p align="center"><em>放贷业者ATW金融集团提交初步招股书 准备在凯利板上市</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa2f4a5136e11c16d8aa236e25aeb3f501f22c205bfb68c166eb38afe6b1773e1&q=75"></div><p align="center"><em>放贷业者ATW金融集团提交初步招股书 准备在凯利板上市</em></p>
 
 DRX在招股书中说，这次发行所得款项预计将用于拓展东南亚电竞生态系统、扩大子公司的内容知识产权及游戏发行业务，以及支付一般企业开支和营运成本。
 

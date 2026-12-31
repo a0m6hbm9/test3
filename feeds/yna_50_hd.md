@@ -1,8 +1,38 @@
+### 2026年12月31日韩国主要报纸头条新闻
+
+*2026-12-31 08:33｜边龙珠*
+
+《朝鲜日报》谷歌最新AI模型代码遭黑客窃取《中央日报》广播通信委员会取消有进集团YTN最大股东资格《东亚日报》朝鲜借美国空袭古巴要求承认其拥核国地位《韩民族日报》金正恩留与美对话余...
+
+《朝鲜日报》谷歌最新AI模型代码遭黑客窃取
+
+《中央日报》广播通信委员会取消有进集团YTN最大股东资格
+
+《东亚日报》朝鲜借美国空袭古巴要求承认其拥核国地位
+
+《韩民族日报》金正恩留与美对话余地 视韩国为“排斥对象”
+
+《每日经济》Naver收购加密货币交易所Upbit运营商交易终告吹
+
+2026年12月30日韩国主要报纸头条新闻
+
+2026年12月29日韩国主要报纸头条新闻
+
+2026年12月28日韩国主要报纸头条新闻
+
+2026年12月24日韩国主要报纸头条新闻
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F30%2FMYH20261230011500038_P1.jpg&q=75"></div><p align="center"><em>李在明提名代理检察总长李定炫为检察总长</em></p>
+
+2026年12月31日韩国主要报纸头条新闻
+
+
+---
 ### 快讯：韩国2026年CPI同比上涨2.7%
 
 *2026-12-31 08:00｜边龙珠*
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122704710001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：首尔一家大型超市 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122704710001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：首尔一家大型超市 韩联社</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F30%2FMYH20261230011500038_P1.jpg&q=75"></div><p align="center"><em>李在明提名代理检察总长李定炫为检察总长</em></p>
 
@@ -12,7 +42,7 @@
 
 *2026-12-31 08:00｜边龙珠*
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122214710001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122214710001300_P4.jpg&q=75"></div>
 
 资料图片：在首尔一家大型超市，市民正在选购国产牛肉。 韩联社
 
@@ -68,7 +98,7 @@
 
 统一部分析认为，朝鲜将对美政策与金正恩和特朗普的私人关系分开对待，继续为朝美对话的可能性留下空间。关于金正恩强调今年调遣洲际弹道导弹（ICBM）并将于明年新设ICBM部队等内容，统一部认为，此举意在对美炫耀战略核武能力，增加谈判筹码。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123005350004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123005350004200_P4.jpg&q=75"></div>
 
 据朝鲜中央电视台12月30日报道，朝鲜第十五届最高人民会议第二次会议于28日至29日在平壤议事堂举行，国务委员会委员长金正恩发表施政演说。 韩联社/朝鲜央视（图片仅限韩国国内使用，严禁转载复制）
 
@@ -166,7 +196,7 @@ KOSPI当天低开1.49%（77.82点），报5160.62点，之后跌势持续，一�
 
 韩国外交部30日发表评论，对美古局势进一步升级的可能性表示担忧，并呼吁有关各方通过外交手段和平解决问题。这是自美国空袭古巴之后，韩国政府首次就此发表评论。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/30/ACK20261230004300881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F30%2FACK20261230004300881_02_i_P4.jpg&q=75"></div>
 
 据朝中社12月30日报道，朝鲜第十五届最高人民会议第二次会议于28日至29日在平壤议事堂举行，国务委员会委员长金正恩发表施政演说。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -180,7 +210,7 @@ KOSPI当天低开1.49%（77.82点），报5160.62点，之后跌势持续，一�
 
 据朝中社30日报道，普京29日向金正恩发送新年贺信。普京评价称，今年俄朝关系实现了飞跃式发展，符合全面战略伙伴关系的精神。俄朝两国在政治、经贸和人文等诸多方面积极开展合作，议会高层对话积极推进，地方之间的合作也取得了成果。普京还强调，毋庸置疑，我将继续同金正恩委员长就紧迫的双边问题、地区及国际问题开展对话，并推进“最为紧密的共同项目”。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2025/09/04/PYH2025090401820088100_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2025%2F09%2F04%2FPYH2025090401820088100_P4.jpg&q=75"></div>
 
 资料图片：据朝中社2025年9月4日报道，访华出席中国人民抗日战争暨世界反法西斯战争胜利80周年纪念活动的朝鲜国务委员会委员长金正恩（左）前一天在北京钓鱼台国宾馆同俄罗斯总统普京举行会谈。图为二人握手合影。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -670,7 +700,7 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 韩联社襄阳12月29日电 韩国航司PARATA航空（前身为江原航空）29日表示，公司本月26日至28日邀请十余名中国旅行社代表来韩开展旅游考察交流活动，向其介绍江原道的旅游资源。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/29/ACK20261229002100881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229002100881_01_i_P4.jpg&q=75"></div>
 
 PARATA航空邀请中国旅游业人士来韩开展旅游考察交流活动。 PARATA航空供图（图片严禁转载复制）
 
@@ -678,7 +708,7 @@ PARATA航空邀请中国旅游业人士来韩开展旅游考察交流活动。 P
 
 PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初期，中国出发航班的预订率已达90%，乘客中中国籍旅客占比较高。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/29/ACK20261229002100881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229002100881_02_i_P4.jpg&q=75"></div>
 
 
 ---
@@ -692,7 +722,7 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 农心正在国内外开展丰富多彩的活动，庆祝辛拉面上市40周年。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/29/ACK20261229001500881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229001500881_01_i_P4.jpg&q=75"></div>
 
 农心在上海虹桥祥源希尔顿酒店打造辛拉面体验区。 农心供图（图片严禁转载复制）
 
@@ -727,11 +757,3 @@ KOSDAQ收盘报737.70点，较前一交易日上升0.47点。
 *2026-12-28 15:33｜中文新闻组*
 
 KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
-
-
----
-### 15：30外汇汇率：1美元=1335.8韩元
-
-*2026-12-28 15:31｜中文新闻组*
-
-韩元对美元汇率报1335.8，较前一交易日下跌1.7韩元。

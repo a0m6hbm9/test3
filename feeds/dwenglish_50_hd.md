@@ -1,4 +1,14 @@
-### 'Germany sticks together' says Merz in New Year's address
+### India sets up commission to redraw country's electoral map
+
+*2026-12-30 23:19*
+
+The new commission is tasked with a major electoral overhaul that would also expand India's parliament and pave the way for more female lawmakers. But opposition parties fear the move would will benefit the ruling BJP.
+
+標籤：News
+
+
+---
+### 'Germany sticks together,' says Merz in New Year's address
 
 *2026-12-30 23:00*
 
@@ -485,13 +495,3 @@ Icelandic authorities have killed two polar bears, believed to be a mother and h
 Germany lost the Euro final to France but had plenty to celebrate. Two major finals in just 12 months mark a historic achievement, yet women's handball still faces major challenges at home.
 
 標籤：Sports
-
-
----
-### Toxic toys: Why Christmas gifts can seriously harm your children
-
-*2026-12-21 11:20*
-
-For kids, presents are meant to be a source of happiness and fun. But some plastic gifts can be a health risk. Here's why.
-
-標籤：Science
