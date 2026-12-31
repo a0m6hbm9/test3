@@ -210,7 +210,7 @@ Share to ៖​
 
 发言人补充说，恪守双方承诺并通过和平方式解决分歧，也将有助于维护地区稳定，并推动建设团结、凝聚力强且繁荣发展的东盟共同体。
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/media/2026/December/28/M_26.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F28%2FM_26.jpg&q=75"></div>
 
 
 ---
@@ -218,7 +218,7 @@ Share to ៖​
 
 *2026-12-25*
 
-<div align="center"><img src="https://i0.wp.com/akp.gov.kh/fronts/img/akp-english.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fakp.gov.kh%2Ffronts%2Fimg%2Fakp-english.png&q=75"></div>
 
 Share to ៖​
 
@@ -260,11 +260,11 @@ Share to ៖​
 
 汪文斌大使祝贺柬埔寨排雷事业取得显著成效。他强调，排雷合作是柬中务实合作的重要优先领域。中方将继续支持柬埔寨排雷事业，助力拯救生命、改善人民生活条件。双方并计划于2026年开展联合实地考察，推进相关项目落实。
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/12/1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F1.jpg&q=75"></div>
 
-<div align="center"><img src="https://cloud.vdootech.com/cn/February/12/2.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F2.jpg&q=75"></div>
 
-<div align="center"><img src="https://cloud.vdootech.com/cn/February/12/3.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F3.jpg&q=75"></div>
 
 图片：CMAA
 
@@ -368,7 +368,7 @@ Share to ៖​
 
 *2026-03-02*
 
-<div align="center"><img src="https://i0.wp.com/akp.gov.kh/fronts/img/akp-english.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fakp.gov.kh%2Ffronts%2Fimg%2Fakp-english.png&q=75"></div>
 
 Share to ៖​
 
@@ -400,7 +400,7 @@ Share to ៖​
 
 *2026-03-02*
 
-<div align="center"><img src="https://i0.wp.com/akp.gov.kh/fronts/img/akp-english.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fakp.gov.kh%2Ffronts%2Fimg%2Fakp-english.png&q=75"></div>
 
 Share to ៖​
 

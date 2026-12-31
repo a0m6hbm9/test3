@@ -166,7 +166,7 @@
 
 (北宁报网）近年来，越南企业持续参加非洲规模最大的食品、饮料及农产品国际展览会——Food Africa，积极推广和展示越南产品。这进一步彰显了越南通过系统、有序的贸易促进活动，深入开拓北非市场的战略部署。
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/sk.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fsk.jpg&q=75"></div>
 
 越南企业在2026年Food Africa展上的展位。
 
@@ -196,7 +196,7 @@
 
 （北宁报网）北宁市正从传统的农业生产模式向现代化的绿色农业经济转型。这种转型有助于有效开发各地区的优势，为经济、环境和城市空间之间的增长与和谐发展营造空间。
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/10/kt.jpg?w=800&ssl=1&quality=60"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fkt.jpg&q=35"></div>
 
 北宁市凤山、朱、陆岸等地的许多柚子种植区都采用越南良好农业规范标准。
 
@@ -222,7 +222,7 @@
 
 （北宁报网）据有关部门消息，近期，北宁市橙子、柚子、青枣和番石榴等主要水果售价呈现积极上涨趋势，预计较2026年10月底上涨30%至36%。这对果农而言是鼓舞人心的信号，表明当地农产品的市场需求和商业价值正在提升。
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/10/kt1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fkt1.jpg&q=75"></div>
 
 北宁的橙子、柚子、青枣、番石榴等多种水果已上架胡志明市各大超市销售。
 
@@ -242,7 +242,7 @@
 
 (北宁报网）12月3日至6日举行的2026年越南“一乡一品”（OCOP）产品节吸引逾30万人次参观、体验和购物，现场销售额及贸易合同、合作协议金额预计近4000亿越盾。数字平台宣传推广活动累计获得逾3000万次互动，3场产品直播销售额近50亿越盾，彰显了地方特色产品的市场潜力及数字化营销的积极作用。
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/08/kt.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F08%2Fkt.jpg&q=75"></div>
 
 2026年越南OCOP产品节吸引逾30万人次，成交额近4000亿越盾。
 
@@ -272,7 +272,7 @@
 
 （北宁报网）12月4日晚，由北宁市人民委员会主办的以“北宁水果——越南农产品的精华”为主题的2026年北宁水果节开幕式在朱坊中心广场举行。
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/kt1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fkt1.jpg&q=75"></div>
 
 国会副主席阮氏清和各位代表举行2026年北宁水果节开幕式。
 
@@ -280,7 +280,7 @@
 
 北宁市委常务委员会委员、市人民委员会副主席、水果节组委会主任范文盛致开幕词时表示，在前几届成功举办和广泛影响的基础上，2026年北宁水果节将以开放、体验性强、充满数字时代精神设计。
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/le-hoi-trai-cay-bac-ninh-2026-bac-ninh-luc-ngan-chu-cam-buoi2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fle-hoi-trai-cay-bac-ninh-2026-bac-ninh-luc-ngan-chu-cam-buoi2.jpg&q=75"></div>
 
 国会副主席阮氏清和各位代表参观北宁水果节上的水果产品展位。
 
@@ -292,7 +292,7 @@
 
 为了提升北宁水果的品质，打造可持续发展的北宁水果品牌，市人民委员会副主席建议农民、合作社和企业继续研究和选择适合各地区土壤条件的高经济价值水果品种；同时，不断提高质量，改进包装，完善包装、保鲜方法。
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/dau-gia2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fdau-gia2.jpg&q=75"></div>
 
 北宁市人民委员会副主席范文盛向参加北宁水果节期间两场美丽果树拍卖会的企业家赠送鲜花。
 
@@ -318,7 +318,7 @@
 
 (北宁报网）据越南果蔬协会统计，2026年11月，越南果蔬出口额超过9.13亿美元，环比下降9.96%，但同比增长30.2%。2026年前十一月，果蔬出口总额超过92亿美元，同比增长18.6%。
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/kt.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fkt.jpg&q=75"></div>
 
 越南安江省周富乡ANTESCO公司现代化冷冻芒果出口产品加工生产线。
 
@@ -348,7 +348,7 @@
 
 (北宁报网）2026年第六届胡志明市国际音乐节——Hò dô（HOZO）于12月22日起启动系列活动，并于12月25日至26日在黎利大道和阮惠步行街举行为期两晚的免费大型音乐会。
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/23/vh.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F23%2Fvh.jpg&q=75"></div>
 
 2026年第六届胡志明市国际音乐节——Hò dô（HOZO）于12月22日起启动系列活动，并于12月25日至26日在黎利大道和阮惠步行街举行为期两晚的免费大型音乐会。本届音乐节以“世界音乐之城”（City of World Music）为主题，预计将吸引超过20万人次观众。
 
@@ -374,7 +374,7 @@
 
 (北宁报网）越南正迎来依托基础设施同步建设、质量标准化和公私合作（PPP）三大支柱发展会奖旅游（MICE）的良好机遇。签证政策放宽与航线网络拓展，为开拓包括俄罗斯在内的潜力市场创造了广阔前景。
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/23/dl.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F23%2Fdl.jpg&q=75"></div>
 
 在全球各旅游目的地竞争日趋激烈的背景下，发展会奖旅游、打造富有吸引力的旅游产品是越南旅游业的重要发展方向之一。
 
@@ -408,7 +408,7 @@
 
 (北宁报网）参加2026年斯里兰卡国家美食节不仅是推广越南美食的契机，也是旅斯越南人社群心系祖国、弘扬团结精神、增进彼此联系，并肩负起在所在国守护和传播越南文化价值责任的重要机会。
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/kt-copy-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F22%2Fkt-copy-1.jpg&q=75"></div>
 
 牛肉河粉、鸡肉河粉吸引了众多嘉宾和游客。（越南驻斯里兰卡大使馆供图）
 
@@ -456,31 +456,15 @@
 ---
 ### 2026年国际体育舞蹈系列赛在宁平省举行
 
-*2026-12-31*
-
-<div align="center"><img src="https://i0.wp.com/cn.baobacninhtv.vn/images/home.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/res.baobacninhtv.vn/logo/mangsec-cn.png?w=800&ssl=1&quality=75"></div>
-
-搜索
-
-体育
+*2026-12-21*
 
 2026年12月21日 星期一 08:43
 
-<div align="center"><img src="https://i0.wp.com/cn.baobacninhtv.vn/images/icon-font.png?w=800&ssl=1&quality=75"></div>
-
-字体： 小 中 大
-
-分享到：
-
-<div align="center"><img src="https://cn.baobacninhtv.vn/images/zalo-unactive-1.svg"></div>
-
 (北宁报网）越南宁平省与越南体育联合会、越南体育局12月19日晚在宁平省体育馆联合举办2026年国际体育舞蹈系列赛开幕式。
 
-2026年国际体育舞蹈系列赛在宁平省举行。
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Ftt.jpg&q=75"></div>
+
+2026年国际体育舞蹈系列赛在宁平省举行。
 
 2026年国际体育舞蹈系列赛由世界体育舞蹈联合会（WDSF）世界成人拉丁舞锦标赛，WDSF亚洲青年拉丁舞及标准舞锦标赛以及WDSF亚洲壮年二组拉丁舞锦标赛组成，共吸引来自35个国家和地区的1000多名运动员参赛。
 
@@ -489,6 +473,8 @@
 宁平省文化体育旅游厅副厅长、赛事组委会主任阮孟强在致开幕辞时强调，2026年国际体育舞蹈系列赛的承办有利于宣传本省形象、吸引游客，也有助于推动本省乃至越南的经济社会发展。
 
 赛事组委会以本次赛事为契机增进越南与各国和地区相互了解、加深友好情谊、推动双边合作关系不断深入和可持续发展。（完）
+
+標籤：2026年国际体育舞蹈系列赛在宁平省举行
 
 
 ---
@@ -588,31 +574,13 @@
 ---
 ### 第三次官贺之乡足迹北宁遗产马拉松赛将于2027年1月10日开赛
 
-*2026-12-31*
-
-<div align="center"><img src="https://i0.wp.com/cn.baobacninhtv.vn/images/home.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/res.baobacninhtv.vn/logo/mangsec-cn.png?w=800&ssl=1&quality=75"></div>
-
-搜索
-
-体育
-
-2026年12月10日 星期四 18:17
-
-<div align="center"><img src="https://i0.wp.com/cn.baobacninhtv.vn/images/icon-font.png?w=800&ssl=1&quality=75"></div>
-
-字体： 小 中 大
-
-分享到：
-
-<div align="center"><img src="https://cn.baobacninhtv.vn/images/zalo-unactive-1.svg"></div>
+*2026-12-10*
 
 （北宁报网）届时，第三次官贺之乡足迹北宁遗产马拉松赛吸引55000至6000国内外选手参加。
 
-北宁市文化体育与旅游局副局长阮文影在会上发表总结讲话。
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Ftt.jpg&q=75"></div>
+
+北宁市文化体育与旅游局副局长阮文影在会上发表总结讲话。
 
 北宁市文化体育与旅游局12月9日举行会议，讨论第三次官贺之乡足迹北宁遗产马拉松赛筹备工作。
 
@@ -621,3 +589,5 @@
 本次赛事将于1月10日正式开赛。专业运动员、跑步俱乐部成员、体育爱好者、家庭组、学生和北宁市及周边省份民众参赛。本次赛事共设42公里、21公里、10公里和5公里四个比赛项目，赛段经过京北坊、武强坊的道路。
 
 第三次官贺之乡足迹北宁遗产马拉松赛不仅是一场有益的体育活动，更是为连接社区、推广旅游潜力、传播遗产价值搭建重要平台，同时也向国内外友人展现北宁市充满活力、富有文化特色的形象。（完）
+
+標籤：第三次官贺之乡足迹北宁遗产马拉松赛将于2027年1月10日开赛

@@ -38,7 +38,7 @@ US rapper Future is accused of raping and assaulting an ex-girlfriend over sever
 
 
 ---
-### At least 65 missing after avalanche hits Indian Kashmir valley
+### At least 65 feared dead after avalanche hits Indian Kashmir valley
 
 *2026-12-31 08:38｜Bhat Burhan*
 

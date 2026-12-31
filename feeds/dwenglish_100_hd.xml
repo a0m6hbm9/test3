@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-31T15:46:00+00:00</updated>
+  <updated>2026-12-31T16:18:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/us-trump-signs-aviation-safety-bill-after-deadly-midair-collision/a-80327175?maca=en-rss-en-all-1573-rdf</id>
+    <title>US: Trump signs aviation safety bill after deadly midair collision</title>
+    <updated>2026-12-31T16:18:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The aviation safety bill is a direct response to a midair collision over the Potomac River near Washington in 2025 that killed all 67 people aboard the two aircraft.
+</p>]]></content>
+    <link href="https://www.dw.com/en/us-trump-signs-aviation-safety-bill-after-deadly-midair-collision/a-80327175?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The aviation safety bill is a direct response to a midair collision over the Potomac River near Washington in 2025 that killed all 67 people aboard the two aircraft.</summary>
+    <category term="News"/>
+    <published>2026-12-31T16:18:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-all-1573-rdf</id>
     <title>After US airstrikes, an uneasy calm in Havana</title>
@@ -207,17 +218,6 @@
     <summary>Oscar-winning animator Nick Park is famous for the stop-motion shorts and feature films about cheese-obsessed inventor Wallace and his loyal dog Gromit.</summary>
     <category term="News"/>
     <published>2026-12-31T03:40:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm/a-80323519?maca=en-rss-en-all-1573-rdf</id>
-    <title>France under 'unprecedented' wave of AI-powered cyberattacks — PM</title>
-    <updated>2026-12-31T01:31:00+00:00</updated>
-    <content type="html"><![CDATA[<p>AI was enabling cyberattacks on an "industrial scale," according to French Prime Minister Sebastien Lecornu. The latest targets were the websites of the French National Assembly and a page on parliamentary elections.
-</p>]]></content>
-    <link href="https://www.dw.com/en/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm/a-80323519?maca=en-rss-en-all-1573-rdf"/>
-    <summary>AI was enabling cyberattacks on an "industrial scale," according to French Prime Minister Sebastien Lecornu. The latest targets were the websites of the French National Assembly and a page on parliamentary elections.</summary>
-    <category term="News"/>
-    <published>2026-12-31T01:31:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/germany-sticks-together-says-merz-in-new-year-s-address/a-80321570?maca=en-rss-en-all-1573-rdf</id>

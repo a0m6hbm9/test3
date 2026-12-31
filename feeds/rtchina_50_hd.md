@@ -4,7 +4,7 @@
 
 12月31日0点，俄罗斯国防部宣布，根据俄罗斯联邦武装力量最高统帅普京的决定，自2026年12月31日凌晨0时01分（莫斯科时间）至2027年1月2日凌晨0时01分（莫斯科时间）在乌克兰特别军事行动区实施停火。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b3647bdf016e3c7c9018b7e.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯国防部宣布俄乌新年停火</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b3647bdf016e3c7c9018b7e.png&q=75"></div><p align="center"><em>俄罗斯国防部宣布俄乌新年停火</em></p>
 
 ·特别军事行动区联合部队集群指挥部已下达命令，要求在上述时间段内确保整个交战接触线全面停火，并停止对乌克兰境内的纵深打击；
 
@@ -20,7 +20,7 @@
 
 当地时间12月30日，罗马教皇利奥十四世呼吁美国和古巴进行紧急对话，敦促双方将古巴人民的福祉置于首位。此前，美国对古巴发动了空袭，古巴宣布与美国断交。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b36469962d5e5da9a0dba34.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>罗马教皇呼吁美古展开对话 尊重国家主权</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b36469962d5e5da9a0dba34.jpg&q=75"></div><p align="center"><em>罗马教皇呼吁美古展开对话 尊重国家主权</em></p>
 
 利奥十四世表示：“我正密切关注来自古巴的消息，并深感担忧。美国和古巴当局必须立即展开真诚且建设性的对话，避免采取任何可能进一步恶化古巴人民处境的行动，他们原本就已因严重的经济危机而饱受考验。”
 
@@ -34,7 +34,7 @@
 
 12月31日，中国外交部发言人毛宁主持例行记者会。有记者提问，据彭博社援引知情人士报道，美国总统特朗普已于周三签署了《联网汽车安全法案》，该法案将禁止中国汽车进入美国市场。外交部对此有何评论？
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b3645facaa8c061b20848dd.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中方回应特朗普签署法案禁止中国汽车进入美国市场</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b3645facaa8c061b20848dd.jpg&q=75"></div><p align="center"><em>中方回应特朗普签署法案禁止中国汽车进入美国市场</em></p>
 
 毛宁表示，美方违背市场经济规律，泛化国家安全概念，将经贸问题政治化、武器化，中方对此强烈不满，坚决反对。
 
@@ -48,7 +48,7 @@
 
 12月30日，美国总统特朗普在其社交媒体平台“真相社交”发文说，他刚刚与俄罗斯总统普京就俄乌冲突通电话。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b351446c99cc204850c019d.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京特朗普通电话</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b351446c99cc204850c019d.png&q=75"></div><p align="center"><em>普京特朗普通电话</em></p>
 
 特朗普表示，俄方近期释放了1000名被俘人员；另外还进行一场涉及1404人的被俘人员交换行动，俄乌双方各释放702人。他补充道，交换行动将于明日（31日）进行。
 
@@ -62,7 +62,7 @@
 
 俄罗斯科学院院士、巴库列夫国家医学研究中心心脏外科研究所主管科学工作的副所长尤里·布济阿什维利因长期患病，不幸逝世，享年72岁。俄罗斯总统普京向其家人与亲友致慰问电。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b34f7a7c99cc204850c019b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄科学院院士、心脏外科专家尤里·布济阿什维利逝世</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b34f7a7c99cc204850c019b.jpg&q=75"></div><p align="center"><em>俄科学院院士、心脏外科专家尤里·布济阿什维利逝世</em></p>
 
 尤里·布济阿什维利于1954年5月5日出生在格鲁吉亚苏维埃社会主义共和国。他曾在巴库列夫心血管外科国家医学研究中心下属核心部门担任领导职务，为俄罗斯心脏外科发展作出重要贡献。
 
@@ -264,7 +264,7 @@
 
 2026年12月初，欧洲政治议程再次出现有关北约国家——尤其是波兰——是否可以在乌克兰领空击落俄罗斯导弹和无人机的讨论。乍看之下，这一想法在华沙和基辅看来似乎是保护边境地区和波兰领土的合理途径，但在实践中却面临严格的国际法规范、防空系统短缺，以及西方各国首都对与莫斯科发生直接对抗的恐惧。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b33c866dddcf75a8c0d329d.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>波兰试探俄罗斯的红线，北约会为波兰撑腰吗？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b33c866dddcf75a8c0d329d.jpeg&q=75"></div><p align="center"><em>波兰试探俄罗斯的红线，北约会为波兰撑腰吗？</em></p>
 
 有关在乌克兰西部地区上空建立波兰防空“保护伞”的讨论早在2024年就已经开始。波兰与乌克兰签署的双边安全协议尤其曾笼统地提及这一问题。然而，由于美国上一届政府的强烈反对，以及布鲁塞尔方面持怀疑态度，这一倡议始终未能付诸实践。
 
@@ -314,7 +314,7 @@
 
 在塞尔维亚 12月27日提前举行的总统选举中，由“学生再次获胜”公民团体推举的候选人获胜。该政党在一波又一波反腐败抗议浪潮后，于10月上台执政。理论上，院士、化学教授拉多米尔·萨伊契奇的胜选，本应标志着塞尔维亚政治过渡的完成、武契奇时代落幕。但到目前为止，塞尔维亚的“换脸”看起来并不像是一场真正的体系重构，反而越来越像旧瓶装新酒。在“教授式”的换脸背后，真正的权力杠杆依旧掌握在根深蒂固的国家机器手中；同时该国外交政策持续向欧盟入盟标准靠拢 —— 即便越来越多人意识到，在可预见的未来，塞尔维亚正式加入欧盟仍只是空想。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b3514e1d915a6a809020019.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>塞尔维亚的2026：一切都变了？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b3514e1d915a6a809020019.jpg&q=75"></div><p align="center"><em>塞尔维亚的2026：一切都变了？</em></p>
 
 让此次总统选举真正引人注目的，并非其大体上可预测的结果，而是选举在这样一个背景下展开：老牌建制派人物正四处活动，试图嵌入新的政治格局，保住自身权力。塞尔维亚社会党主席、看守内政部长伊维察·达契奇就是典型例子，他以约8.5%至9.2%的得票率位居第二。
 
@@ -350,7 +350,7 @@
 
 12月29日，美国国务卿鲁比奥在“美洲之盾”（Shield of the Americas）会议上称，“我想明确一点，美国绝不寻求对古巴的支配”。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b34e4e9f9523a783200fa3e.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>鲁比奥称美国无意干涉或控制古巴</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b34e4e9f9523a783200fa3e.jpg&q=75"></div><p align="center"><em>鲁比奥称美国无意干涉或控制古巴</em></p>
 
 鲁比奥称，“我们不寻求控制古巴，我们甚至无意对其进行干涉”。
 
@@ -364,7 +364,7 @@
 
 当地时间12月29日，古巴外交部长布鲁诺·罗德里格斯·帕里利亚在社媒X上发帖表示，在俄罗斯和中国的支持下，由古巴提议召开的联合国安理会紧急会议，展现了各方对美国针对古巴的军事侵略行径的广泛谴责。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b34e4502a0b80727b0a334e.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>古巴外长：联合国安理会谴责美国侵略行径</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b34e4502a0b80727b0a334e.jpg&q=75"></div><p align="center"><em>古巴外长：联合国安理会谴责美国侵略行径</em></p>
 
 帕里利亚指出，“会议对美国针对我国所实施的无理、非法且卑劣的军事侵略行径进行了强烈谴责。美国的这一举动已构成了对和平与安全的严重威胁”。
 
@@ -376,7 +376,7 @@
 
 俄罗斯和中国反对在联合国安理会声明中加入有关埃塞俄比亚领土曾被用作苏丹叛军“快速支援部队”向苏丹东部发动进攻的据点的表述。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b34e202d915a6a809020011.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄中反对安理会声明涉埃塞俄比亚表述</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b34e202d915a6a809020011.jpg&q=75"></div><p align="center"><em>俄中反对安理会声明涉埃塞俄比亚表述</em></p>
 
 12月29日，据《苏丹论坛报》援引外交消息人士的话报道，俄罗斯和中国阻止了联合国安理会通过一份声明。该声明原定在12月28日举行的紧急会议后发布。俄中两国代表团反对英国和利比里亚起草的文件中的第一段内容，该段包含上述指控。
 
@@ -1108,7 +1108,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 二十国集团迈阿密峰会既令人失望，又超出预期。之所以令人失望，是因为人们原本指望由美国总统特朗普主办的公开活动能更具浮华与戏剧色彩；而之所以超出预期，则是因为此次讨论展现出了异乎寻常的透明度与政治分量，其意义无疑远超我们以往对多边会议的认知。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b33c6cec99cc204850c018f.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄专家：世界正在学习与永久危机共存</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b33c6cec99cc204850c018f.png&q=75"></div><p align="center"><em>俄专家：世界正在学习与永久危机共存</em></p>
 
 不过，峰会现场也出现了一幕外交冷遇。巴西总统卢拉宣布，巴西代表团拒绝签署峰会最终宣言，原因是主办国坚持要求删掉文稿中涉及环境问题与全球不平等的内容。作为G20创始成员的南非，则被完全排除在本次会议之外；巴西对此表达了声援。当然，卢拉这一基于原则的立场也带有相当程度的个人色彩—— 毕竟在近期的巴西大选中，特朗普曾鼎力支持卢拉的竞选对手，并且在对方败选后为其提供庇护。
 
@@ -1116,7 +1116,7 @@ G20 最初设立的初衷，是在国际经济陷入极度困境时安抚全球�
 
 然而时至今日，危机已不再是孤立的事件，而是演变成了国际事务的常态。心理治疗依然有用，但其作用日益转变为帮助患者适应病症，而非彻底治愈疾病；迈阿密这场峰会，恰恰起到了这样的作用。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b33f433f9523a783200fa39.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b33f433f9523a783200fa39.jpg&q=75"></div><p align="center"><em>美国总统特朗普 Gettyimages.ru</em></p>
 
 自今年2月美国和以色列对伊朗发动打击以来，特朗普越来越难以将自己塑造成一位仁慈的和平缔造者——这是他显然十分享受的角色。因此，那场军事行动的最终结果，或者说“毫无结果”，反倒让外界愈发质疑此举是否明智。
 
@@ -1128,7 +1128,7 @@ G20 最初设立的初衷，是在国际经济陷入极度困境时安抚全球�
 
 这一转变在欧盟内部引发近乎歇斯底里的反应，只是欧盟领导人正竭力掩饰。但他们已经十分擅长阻挠美方的各项提议。因此，没有太多理由认为美国此次外交努力会比以往更加成功，因为美国尚未证明自己有本事克服乌克兰及其欧洲支持者的联合抵制。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b33f528341bf1029208e718.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b33f528341bf1029208e718.jpg&q=75"></div>
 
 和往常一样，迈阿密峰会的一大焦点是中美元首之间的互动。这是二人本年度第四次会面，以两国关系的性质来看，会面频次相当高。
 
@@ -1148,7 +1148,7 @@ G20迈阿密峰会从某种意义上说，成为了深圳会晤的扩大版和�
 
 12月28日，美国总统特朗普在“真相社交”发布声明称，“根据我的指示，美国军方及美国南方司令部已对古巴发动精确打击，旨在摧毁其规模庞大的进攻性无人机与导弹计划。我们已经摧毁了位于哈瓦那港的军事设施和海军造船厂。古巴政权一直在那里建造、组装和测试各种攻击型无人机，包括两栖无人机和空中无人机，这些装备可能直接对美国构成威胁”。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b3216f0a254a7ec550ecc0f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>突发！特朗普称美国对古巴发动精确打击</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b3216f0a254a7ec550ecc0f.jpg&q=75"></div><p align="center"><em>突发！特朗普称美国对古巴发动精确打击</em></p>
 
 特朗普还称：“如果古巴对美国采取任何进攻行动，我们将对其发动威力更大、程度更为严重的打击。我们已经全副武装、严阵以待，随时准备采取行动！”
 
@@ -1160,7 +1160,7 @@ G20迈阿密峰会从某种意义上说，成为了深圳会晤的扩大版和�
 
 与基民盟在最近几次州议会选举失利后所表现出的愤怒反应相比，目前对默茨的批评简直可以说是相当克制。这给人的印象是，一场经过精心拿捏分寸的政治表演正在上演。但其目的究竟是什么？
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2e8a5bcaa8c061b20848ca.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>对默茨的批评：一场冷政变的前奏？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2e8a5bcaa8c061b20848ca.png&q=75"></div><p align="center"><em>对默茨的批评：一场冷政变的前奏？</em></p>
 
 默茨这位可悲的德国总理难得作出一次明智的决定，立刻就遭到了猛烈抨击。当他在一次采访中阻止联邦参议院关于成立联邦与各州联合工作组、推动取缔德国选择党的决议，并表示“联邦与各州之间不会成立这样的工作组”时，或许难得地是政治直觉在发挥作用。
 
@@ -1198,7 +1198,7 @@ G20迈阿密峰会从某种意义上说，成为了深圳会晤的扩大版和�
 
 *2026-12-25 23:12*
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2e87c5a254a7ec550ecc09.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>“把责任推给俄罗斯”——塞尔维亚正在上演熟悉的套路</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2e87c5a254a7ec550ecc09.png&q=75"></div><p align="center"><em>“把责任推给俄罗斯”——塞尔维亚正在上演熟悉的套路</em></p>
 
 2026年12月12日凌晨，位于贝尔格莱德郊区巴里奇的塞尔维亚军工企业“第一火花”（Prva Iskra）发生了一场灾难。短短几天之内，这起事件的影响就远远超出了一场单纯的国内工业灾难的范畴。
 
@@ -1256,7 +1256,7 @@ G20迈阿密峰会从某种意义上说，成为了深圳会晤的扩大版和�
 
 利率上升和技术安全风险正在动摇人们对比特币的信心。黄金作为价值储存手段，已经经受了数千年的考验，而加密货币仍需证明自己能否挺过西方金融体系下一场重大的信任危机。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2d3a20f9523a783200fa1e.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>数十亿美元资金逃离比特币：数字黄金正在失去光芒</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2d3a20f9523a783200fa1e.png&q=75"></div><p align="center"><em>数十亿美元资金逃离比特币：数字黄金正在失去光芒</em></p>
 
 过去几天乃至几周，许多投资者忧心忡忡地提出一个问题：数字黄金究竟还有多安全？考虑到黄金和比特币对于投资者及储蓄者的实际意义，本文也将对这两种资产的金融属性进行综合比较。
 
@@ -1316,7 +1316,7 @@ G20迈阿密峰会从某种意义上说，成为了深圳会晤的扩大版和�
 
 今年2月26日，伊朗与美国代表团在日内瓦举行新一轮会谈，旨在解决围绕伊朗核计划的冲突。尽管未能达成协议，但伊朗外长和担任调解方的阿曼外交大臣均表示，会谈取得了明显进展，双方同意继续在维也纳进行实质性磋商。但仅仅两天后，美国和以色列军队对伊朗发动打击，造成伊朗大量军政领导人死亡，其中包括伊朗最高领袖，而伊朗外交官正是代表他进行谈判。伊朗坚决抵抗并展开报复，众所周知，随后引发了一场全球性危机，而在十个月后的今天，这场危机仍未解决。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2d2c74d915a6a80901fffa.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>当世界不再认同统一的规则时，外交将何去何从？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2d2c74d915a6a80901fffa.png&q=75"></div><p align="center"><em>当世界不再认同统一的规则时，外交将何去何从？</em></p>
 
 在“闪电战”失败后，美国曾多次试图通过外交途径达成解决方案，巴基斯坦是主要沟通渠道，但均无进展。不出所料，双方之间完全缺乏信任被视为谈判破裂的主要原因。
 
@@ -1330,7 +1330,7 @@ G20迈阿密峰会从某种意义上说，成为了深圳会晤的扩大版和�
 
 毫不奇怪，在这种情况下，冲突只能通过一方的事实上投降才能结束，尽管这并不能保证潜在问题得到解决。但这确实使结果可以被宣布为重大胜利，而国际机构也为这一过程提供了便利。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2d33ac6d6c0ee1730ce7eb.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2d33ac6d6c0ee1730ce7eb.jpg&q=75"></div>
 
 自由国际秩序的危机改变了世界政治的本质，而国际监管机构的衰落，使我们至少倒退了一个世纪。
 
@@ -1346,7 +1346,7 @@ G20迈阿密峰会从某种意义上说，成为了深圳会晤的扩大版和�
 
 在特朗普私人庄园举行的迈阿密G20峰会，在某种程度上是这场三方会晤的扩大版与复杂版。就目前而言，能取得这样的进展已属不易。沟通渠道已经绕开了那些正式指定的机构，转移到了领导人或其亲信特使之间的私人交往领域。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2d32e48ac629c51d079c1e.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>威特科夫和库什纳 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2d32e48ac629c51d079c1e.jpg&q=75"></div><p align="center"><em>威特科夫和库什纳 Gettyimages.ru</em></p>
 
 2026年最受关注的外交进程，是美国总统特使威特科夫和库什纳围绕乌克兰问题展开的穿梭外交，因为它体现了当前局势的全部特征。
 
@@ -1364,7 +1364,7 @@ G20迈阿密峰会从某种意义上说，成为了深圳会晤的扩大版和�
 
 那么，在21世纪的第二个四分之一世纪里，外交将呈现出怎样的特征呢？
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2d32396f92cef6240562df.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2d32396f92cef6240562df.jpg&q=75"></div>
 
 这要求具备极高的灵活性，在任何时刻都能达成协议的意愿（用特朗普的话说，就是“做成交易”）被置于长期战略之上，因为在实践中，长期战略似乎已经不再奏效。
 
@@ -1384,7 +1384,7 @@ G20迈阿密峰会从某种意义上说，成为了深圳会晤的扩大版和�
 
 美国谈判代表库什纳表示，美国只会在欧洲解决其与俄罗斯矛盾的情况下，才愿意讨论与乌克兰安全保障相关的问题。他强调，白宫将根据美国国家利益作出最终决定。与此同时，欧洲继续坚持，和平似乎只能按照乌克兰的条件实现，而俄罗斯在地区安全问题上的意见不应被考虑。专家评估认为，华盛顿已不再指望说服，转而采取最后通牒式方法。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2d2c101cf519d1d3018b54.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>务实算计：美国为何要求欧盟与俄罗斯达成协议</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2d2c101cf519d1d3018b54.png&q=75"></div><p align="center"><em>务实算计：美国为何要求欧盟与俄罗斯达成协议</em></p>
 
 美国同意只在欧洲与俄罗斯达成协议的前提下讨论对乌克兰的安全保障。美国商人、美国谈判代表团成员贾里德·库什纳对美国政治新闻网（Politico）表示。
 
@@ -1398,7 +1398,7 @@ G20迈阿密峰会从某种意义上说，成为了深圳会晤的扩大版和�
 
 据Politico指出，特朗普代表的这番评论，是目前“最明确”的指示，说明乌克兰及其欧洲盟友将不得不作出哪些妥协，以争取美国未来的支持。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2d2c3f6f92cef6240562dc.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国谈判代表贾里德·库什纳 AP</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2d2c3f6f92cef6240562dc.jpg&q=75"></div><p align="center"><em>美国谈判代表贾里德·库什纳 AP</em></p>
 
 在这方面，绊脚石仍是一些欧洲官员不愿在与和平解决同步推进的情况下，与俄罗斯就构建地区新安全架构进行对话。
 
@@ -1414,7 +1414,7 @@ G20迈阿密峰会从某种意义上说，成为了深圳会晤的扩大版和�
 
 “首先，我认为俄罗斯根本不应向我们发号施令，也不应有权决定我们采取某些步骤的顺序。我们在欧盟框架内已经有安全架构。所以我们不需要新的安全架构，”瑞典欧洲事务大臣安娜·滕耶说，“我们需要按照乌克兰的条件实现欧洲和平。”
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2d2c5b4ad5de397b008ae8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>瑞典欧洲事务大臣安娜·滕耶 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2d2c5b4ad5de397b008ae8.jpg&q=75"></div><p align="center"><em>瑞典欧洲事务大臣安娜·滕耶 Gettyimages.ru</em></p>
 
 类似做法也在欧盟机构内部传播。例如，欧盟委员会官方发言人副手阿丽安娜·波德斯塔表示，任何关于欧洲安全体系的实质性讨论都只能在“乌克兰停火之后”开始。
 
@@ -1434,7 +1434,7 @@ G20迈阿密峰会从某种意义上说，成为了深圳会晤的扩大版和�
 
 “现在我们听到，未来欧洲安全架构应当不是与俄罗斯一起建立，而是反对俄罗斯……欧洲安全架构只有与俄罗斯一起才能建立——如果那些主张另一种方案的人真的想获得真正稳定有效的架构的话。”这位外交官说。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2d2c81a254a7ec550ecc03.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2d2c81a254a7ec550ecc03.jpg&q=75"></div>
 
 专家在与RT交谈时强调，欧盟和美国在冲突后安排与和平解决问题上的立场差异变得更加明显，原因在于双方解决问题的方式根本不同。
 
@@ -1448,7 +1448,7 @@ G20迈阿密峰会从某种意义上说，成为了深圳会晤的扩大版和�
 
 “既然欧洲不愿意与俄罗斯达成协议，那就意味着它对稳定、发展以及与其它国家的正常关系不感兴趣。中东国家也可能得出某些结论。既然欧洲人这样对待俄罗斯，那他们为什么会以不同方式对待这些国家？”奥列琴科指出。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2d2ce107e44e4d6a0343dd.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国总统唐纳德·特朗普和欧盟国家领导人 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2d2ce107e44e4d6a0343dd.jpg&q=75"></div><p align="center"><em>美国总统唐纳德·特朗普和欧盟国家领导人 Gettyimages.ru</em></p>
 
 就此，帕维尔·费尔德曼推测，能够推动欧洲人改变叙事的一个因素，可能是乌克兰周边升级水平的显著提高。
 
@@ -1460,7 +1460,7 @@ G20迈阿密峰会从某种意义上说，成为了深圳会晤的扩大版和�
 
 *2026-12-24 12:00*
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2be0706f92cef6240562d4.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>欧盟对莫斯科的“强硬言辞”：一种可悲的伪外交</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2be0706f92cef6240562d4.png&q=75"></div><p align="center"><em>欧盟对莫斯科的“强硬言辞”：一种可悲的伪外交</em></p>
 
 在迈阿密，弗里德里希·默茨在镜头前大肆作秀，而其他人则忙于处理国家事务和开展对话。政治分析人士娜杰日达·罗曼年科对在美国举行的二十国集团（G20）峰会进行了总结。
 
@@ -1512,7 +1512,7 @@ G20迈阿密峰会从某种意义上说，成为了深圳会晤的扩大版和�
 
 12月28日，俄罗斯外交部发表声明表示，“俄罗斯坚决谴责美国针对一个主权独立的联合国成员国蓄意策划、完全无端且非法的袭击”。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b323c9ff016e3c7c9018b65.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄外交部：俄方坚决谴责美国对古巴的军事袭击：“无端且非法使用武力”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b323c9ff016e3c7c9018b65.png&q=75"></div><p align="center"><em>俄外交部：俄方坚决谴责美国对古巴的军事袭击：“无端且非法使用武力”</em></p>
 
 俄外交部强调，“此次危机的后果应完全由美方承担。俄方认为，美国的行径旨在摧毁古巴的政治体制，并破坏拉丁美洲的稳定。俄罗斯对古巴政府和人民表示支持，并呼吁美国立即将局势拉回政治外交轨道，停止对古巴的威胁与挑衅”。
 
@@ -1524,7 +1524,7 @@ G20迈阿密峰会从某种意义上说，成为了深圳会晤的扩大版和�
 
 一名化学家在德黑兰附近遇害，三名伊朗人在伊拉克的一次无人机袭击中丧生。与此同时，在以色列新任总理加迪·艾森科特的领导下，以色列似乎正在调整战略：从公开战争转向影子战争。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2d43e562d5e5da9a0dba10.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>针对伊朗的影子战争卷土重来？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2d43e562d5e5da9a0dba10.png&q=75"></div><p align="center"><em>针对伊朗的影子战争卷土重来？</em></p>
 
 两天内接连发生的两起致命袭击，引发了人们对针对伊朗的秘密战争进入新阶段的担忧。周日，在德黑兰以西的萨法达什特，化学家礼萨·沙赫拉比·法拉哈尼及其司机在汽车爆炸事件中丧生。马拉尔德县县长在调查后表示，这是一起暗杀事件。尤其值得关注的是法拉哈尼涉嫌扮演的角色：三名知情人士向美国新闻网站Axios透露，他是伊朗一个化学武器项目的负责人。不过，这一说法尚未得到独立证实。
 
@@ -1556,7 +1556,7 @@ Axios将遇害者与一个涉嫌存在的化学武器项目联系起来，这可
 
 印度空军（IAF）计划在2027年2月举办的印度航展（Aero India 2027）前，开始列装国产设计与制造的“光辉”Mk1A轻型战斗机。印度媒体上周报道称，这款由国营印度斯坦航空有限公司（HAL）制造的战机已正式通过印度空军验收，为该公司向军方交付这批升级版战斗机铺平了道路。尽管官方尚未确认这一进展，但预计本月月底前至少将有5架战机入列。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2bafcff9523a783200fa15.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>印度大胆布局，增强空战能力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2bafcff9523a783200fa15.jpg&q=75"></div><p align="center"><em>印度大胆布局，增强空战能力</em></p>
 
 印度空军的目标是在2027年3月31日（即2027财年末）前组建一个由约16至18架战机组成的完整中队。为了重建其战斗机中队规模，印度空军已订购了180架Mk1A战机；目前其现役中队数量已降至历史最低的29个，远低于42.5个的核定编制。
 
@@ -1566,7 +1566,7 @@ Axios将遇害者与一个涉嫌存在的化学武器项目联系起来，这可
 
 已服役的“光辉”Mk1是印度国产的单发、无尾、复合三角翼轻型战斗机，由印度航空发展局（ADA）研发，印度斯坦航空有限公司（HAL）制造。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2bf4f1d915a6a80901fff4.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2023年11月，印度总理莫迪乘坐印度空军的“光辉”多用途战斗机进行了一次飞行 © narendramodi</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2bf4f1d915a6a80901fff4.jpeg&q=75"></div><p align="center"><em>2023年11月，印度总理莫迪乘坐印度空军的“光辉”多用途战斗机进行了一次飞行 © narendramodi</em></p>
 
 该机旨在替代印度空军于2025年退役的俄制米格-21战机，后者结束了长达60多年的服役生涯。“光辉”Mk1是同级别中尺寸最小、重量最轻的超音速战斗机。它采用一台通用电气F404-IN20加力涡扇发动机，最大起飞重量为13500公斤。机身大量使用碳纤维复合材料，并配备四余度数字电传飞行控制系统。机上9个外挂点可挂载空空导弹、空地弹药及各类吊舱。
 
@@ -1586,7 +1586,7 @@ HAL为Mk1A设有三条生产线，其中两条位于班加罗尔，一条位于�
 
 供应链瓶颈，尤其是GE航空航天F404-IN20发动机交付延迟，导致Mk1A向印度空军的交付时间大幅推后，远超原定的时间表。在2021年为Mk1A机队订购的99台发动机中，尽管交付本应于2023年启动，但首台发动机直到2025年3月25日才运抵HAL。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2bf76b84dbaba3290fa065.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2bf76b84dbaba3290fa065.jpg&q=75"></div>
 
 在广泛的航空航天供应链中断和地区局势动荡的背景下，截至2026年9月，累计交付量仅达到10台。这导致大量已完工的机身只能等待发动机，并促使HAL针对延误启动了违约金索赔程序。截至2026年11月初，发动机交付量增至15台。
 
@@ -1596,7 +1596,7 @@ HAL为Mk1A设有三条生产线，其中两条位于班加罗尔，一条位于�
 
 2026 年 10 月底就任第29任空军参谋长的阿舒托什·迪克西特（Ashutosh Dixit）空军中将此前已将国产“光辉”Mk1A和Mk2战斗机以及先进中型战斗机（AMCA）列为印度空军的首要优先事项。印度空军项目管理团队一直密切跟踪进展，并及时向空军及国防部通报项目状态和延误情况。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2bf4da8ac629c51d079c17.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2bf4da8ac629c51d079c17.jpg&q=75"></div>
 
 HAL与认证机构也在密切合作，以加快相关流程。目前，印度空军强制性的作战集成要求已接近全部达标，适航认证似乎已指日可待。Mk1A战机的“空军定性需求”（ASQR）已由各方共同商定。
 
@@ -1610,7 +1610,7 @@ Mk1A将凭借升级后的航电系统、有源相控阵雷达、电子战系统�
 
 Mk1A的服役将加速“光辉”Mk2的研发与生产进程。Mk2是一款尺寸更大、重量更重、技术更先进的改型，配备功率更强的GE-414发动机。不过，该型号的原型机目前尚未首飞。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2bf70d2a0b80727b0a3337.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2bf70d2a0b80727b0a3337.jpg&q=75"></div>
 
 另一项至关重要的战机项目——“先进中型战斗机”（AMCA，即印度的第五代隐身战斗机）——目前已进入原型机合作伙伴遴选阶段。印度航空发展局（ADA）正在对三家入围竞标者的方案进行评估，预计将在2027年初宣布最终中标者。
 
@@ -1630,7 +1630,7 @@ Mk1A的服役将加速“光辉”Mk2的研发与生产进程。Mk2是一款尺�
 
 *2026-12-23 12:00*
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2a96e40f6230a6c20e4135.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>英国将北欧拉入一场针对俄罗斯的秘密行动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2a96e40f6230a6c20e4135.png&q=75"></div><p align="center"><em>英国将北欧拉入一场针对俄罗斯的秘密行动</em></p>
 
 据英国《每日电讯报》报道，英国正在开展秘密行动，试图破坏俄罗斯国内局势的稳定，其目标是“尽可能在俄罗斯国内制造动荡”。至于英国迄今采取了哪些具体措施，该报并未透露。此外，该报还报道称，一些北欧国家组建了一支针对俄罗斯开展网络战的行动部队。
 
@@ -1706,7 +1706,7 @@ Telegram频道“渔夫”（Rybar）的作者也强调了英国所发挥的作�
 
 *2026-12-22 23:34*
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2a9650a8097d4a6806b23a.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌克兰征兵行动达到高潮</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2a9650a8097d4a6806b23a.png&q=75"></div><p align="center"><em>乌克兰征兵行动达到高潮</em></p>
 
 过去两天，乌克兰媒体和当地记者不断报道，乌克兰征兵中心的工作人员与警方在各大城市的出入口展开大规模突击检查。部分地区排队等候的车辆绵延长达10公里。乌克兰中部和西部地区的检查尤其密集。
 
@@ -1774,7 +1774,7 @@ Telegram频道“渔夫”（Rybar）的作者也强调了英国所发挥的作�
 
 在第33届和平论坛上，与会者讨论了德国在一场针对俄罗斯的战争中可能发挥的领导作用。德国是否已经摆脱跨大西洋关系的束缚，能够在战争与和平问题上独立发挥领导作用？德国联邦和平论坛委员会发言人委员会成员吕尔·亨肯阐述了自己的立场。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b254b282163bd9caa068644.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>德国是否将在对俄战争中发挥领导作用？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b254b282163bd9caa068644.png&q=75"></div><p align="center"><em>德国是否将在对俄战争中发挥领导作用？</em></p>
 
 德国联邦和平论坛委员会发言人之一吕尔·亨肯在第33届和平论坛开幕全体会议上谈到了德国新的军备扩张总体规划。他在题为《德国的战争准备与新型先发打击武器》的演讲中指出，今年4月，德国自第二次世界大战结束以来首次重新制定了自己的军事战略。
 
@@ -1846,7 +1846,7 @@ Telegram频道“渔夫”（Rybar）的作者也强调了英国所发挥的作�
 
 欧洲情报部门建立了一个秘密间谍网络，并试图对俄罗斯开展行动。荷兰《人民报》的调查报道了此事。代号为“乐高乐园”的网络于2024年在英国领导下出现，为基辅政权利益服务。《人民报》消息源强调，有关欧洲情报部门卷入乌克兰冲突的信息是“极其敏感的问题”，而“乐高乐园”的活动甚至对参与国政府也竭力隐瞒。与此同时，俄罗斯驻荷兰大使馆指出，仍有人在继续毫无根据地试图将类似破坏活动归咎于莫斯科。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b22acafdc11cd5e2e0ab6c7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>“情报部门有各种手段”：欧洲曝出用于攻击俄罗斯的秘密情报网络“乐高乐园”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b22acafdc11cd5e2e0ab6c7.png&q=75"></div><p align="center"><em>“情报部门有各种手段”：欧洲曝出用于攻击俄罗斯的秘密情报网络“乐高乐园”</em></p>
 
 北欧国家情报部门，包括荷兰，向乌克兰提供的支持远比此前已知的广泛。这是荷兰《人民报》查明的。
 
@@ -1882,7 +1882,7 @@ Telegram频道“渔夫”（Rybar）的作者也强调了英国所发挥的作�
 
 知情消息源强调，有关欧洲情报部门卷入乌克兰冲突的信息是“极其敏感的问题”，而官员们“不想谈论此事”。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b22ad0818caafdb70089d6c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英国议会 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b22ad0818caafdb70089d6c.jpg&q=75"></div><p align="center"><em>英国议会 Gettyimages.ru</em></p>
 
 “发生的事情比公众想象的多得多，但任何人都不应公开谈论。”一名前欧洲政客对《人民报》说。
 
@@ -1902,7 +1902,7 @@ Telegram频道“渔夫”（Rybar）的作者也强调了英国所发挥的作�
 
 在《人民报》公布信息背景下，俄罗斯驻荷兰大使馆指出，仍有人在继续毫无根据地试图将类似行动归咎于莫斯科。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b22ad81e464b1fa830113cf.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯驻荷兰大使馆 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b22ad81e464b1fa830113cf.jpg&q=75"></div><p align="center"><em>俄罗斯驻荷兰大使馆 Gettyimages.ru</em></p>
 
 “在王国的政治和媒体空间中，反俄歇斯底里的飞轮继续转动。当地官员和情报部门以令人羡慕的执拗，赤裸裸地编造，把进行神话般的‘混合战争’、组织网络攻击和破坏活动归咎于俄罗斯，当然包括在荷兰本土。”外交机构官方声明称。
 
@@ -1930,7 +1930,7 @@ Telegram频道“渔夫”（Rybar）的作者也强调了英国所发挥的作�
 
 正是西方所扶持的乌克兰无人机海战可能使西方列强延续数百年的地缘政治优势失去价值：对世界海洋的主导权。如今，华盛顿已经开始警告欧洲海军将面临的后果。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2256be50397625bc004344.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌克兰如何削弱了西方的海上霸权？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2256be50397625bc004344.png&q=75"></div><p align="center"><em>乌克兰如何削弱了西方的海上霸权？</em></p>
 
 数百年来，西方的全球霸权在很大程度上建立在其控制世界海洋、进而控制最重要的国际贸易航线的能力之上。迄今为止，其他竞争大国若想挑战这种霸权，就必须投入巨额资金，建立规模相当的海军舰队。
 

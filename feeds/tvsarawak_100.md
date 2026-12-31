@@ -148,7 +148,7 @@ Antara menteri BN yang terlibat ialah Menteri Luar, Datuk Seri Mohamad Hasan; Me
 
 *2026-12-30 23:15｜更新：2026-12-31 02:17｜Zai Fradaus*
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PvBgCcoWKTM/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FPvBgCcoWKTM%2Fhqdefault.jpg&q=75"></div>
 
 KUCHING, 31 Dis: Ketumpulan penyudah dikenal pasti sebagai punca Kuching City FC (KCFC) gagal meraih kemenangan ketika melayan kunjungan Penang FC dalam aksi Liga Super yang berkesudahan seri tanpa jaringan, malam tadi.
 
@@ -186,7 +186,7 @@ Beliau turut memaklumkan pihaknya sedang meneliti kemungkinan membawa masuk pema
 
 *2026-12-31 04:18｜TVS*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-82.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-82.jpg&q=75"></div>
 
 SIBU, 31 Dis: Kerja-kerja membaik pulih sebuah jambatan kayu di kawasan Bawang Assan telah siap dilaksanakan bagi menangani masalah struktur jambatan serta menambah baik sistem perparitan di kawasan berkenaan.
 
@@ -210,7 +210,7 @@ Katanya, beliau bersama pasukannya akan terus mendengar maklum balas rakyat, men
 
 *2026-12-31 03:11｜更新：2026-12-31 03:12｜Bernama*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/04/FW1558011_NS05_23042026_DUN_NS.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F04%2FFW1558011_NS05_23042026_DUN_NS.jpg&q=75"></div>
 
 SEREMBAN, 31 Dis: Yang Dipertuan Besar Negeri Sembilan Tuanku Muhriz Tuanku Munawir menitahkan penarikan balik darjah kebesaran dan pingat negeri yang dikurniakan kepada sembilan individu berkuat kuasa serta-merta.
 
@@ -228,7 +228,7 @@ Mohd Zafir berkata keputusan itu dibuat bagi memelihara kebesaran, kemuliaan dan
 
 *2026-12-31 01:43｜更新：2026-12-31 01:56｜TVS*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-83.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-83.jpg&q=75"></div>
 
 SIBU, 31 Dis: Pemasangan dua pembetung polietilena berketumpatan tinggi (HDPE) di Jalan Hock Hing, di sini diharap dapat membantu mengatasi masalah banjir kilat yang sering dihadapi penduduk setempat.
 

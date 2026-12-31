@@ -26,7 +26,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 聯合國(United Nations)今天(31日)表示，超過300名象牙海岸士兵已抵達海地，加入一支由聯合國支持、...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/0a7f482f-353e-487f-875c-264b989a9632.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>超過300名象牙海岸士兵抵達海地太子港，加入一支由聯合國支持、旨在打擊幫派暴力的多國部隊。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F0a7f482f-353e-487f-875c-264b989a9632.jpg&q=75"></div><p align="center"><em>超過300名象牙海岸士兵抵達海地太子港，加入一支由聯合國支持、旨在打擊幫派暴力的多國部隊。</em></p>
 
 聯合國(United Nations)今天(31日)表示，超過300名象牙海岸士兵已抵達海地，加入一支由聯合國支持、旨在打擊幫派暴力的多國部隊。
 
@@ -62,7 +62,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 台北跨年晚會今晚(31日)在市民廣場登場，八三夭、5566等多組藝人輪番登台，截至晚間9時，晚會參與人數...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261231000132.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>「台北最HIGH新年城－2027跨年晚會」31日晚間在台北市政府前市民廣場熱鬧展開，金曲樂團麋先生（MIXER）結合馬戲團元素與搖滾音樂，帶來別具特色的舞台演出。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261231000132.jpg&q=75"></div><p align="center"><em>「台北最HIGH新年城－2027跨年晚會」31日晚間在台北市政府前市民廣場熱鬧展開，金曲樂團麋先生（MIXER）結合馬戲團元素與搖滾音樂，帶來別具特色的舞台演出。</em></p>
 
 台北跨年晚會今晚(31日)在市民廣場登場，八三夭、5566等多組藝人輪番登台，截至晚間9時，晚會參與人數約8.4萬人次。此外，北捷統計至晚上8時，捷運全線總運量約231.1萬人次，較去年跨年平均運量增約8.3萬人次。 「台北最High新年城-2027跨年晚會」今晚登場，截至今晚9時，八三夭、5566、捷運盃街舞大賽青年組冠軍THE phoenix、Gummy B、孫盛希等陸續上台表演。 台北市觀傳局表示，依電信信令推估，統計到晚上9時，活動參與人數約為8.4萬人次。去年觀傳局「台北最High新年城-2026跨年晚會」當晚發布統計，晚間9時現場人數則約為6.5萬人。 兒童新樂園今晚也舉辦跨年煙火秀，台北市長蔣萬安致詞時說，今年的主題是「台北第一發．世界零時差」，特地跟國際同步，與紐西蘭一起倒數，除晚上6時59分倒數施放第一場煙火，第二場煙火在晚上8時27分施放，因20時27分象徵2027年，他預祝嶄新的一年大家順心、闔家平安。 另方面，北捷發布首波統計，截至晚上8時，捷運全線總運量約231.1萬人次，較去年跨年平均運量增約8.3萬人次。 北捷表示，台北市政府周邊4站，包含市政府站、國父紀念館站、台北101/世貿站、象山站，從下午4時到晚上8時，運量9.1萬人次，較去年跨年同時段運量減少約0.3萬人次，營運狀況正常。 北捷淡水線今晚候車人潮眾多，北捷說，因應淡水信義線人潮眾多，持續加密列車班距，並延駛北投區間車往淡水方向疏運，至人潮紓緩。
 
@@ -76,7 +76,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 「台灣光華雜誌」官網將於2027年1月1日改版，優化主題策展、影音專區及檔案館等內容專區，並改善網站瀏...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/ef484a77-a612-4286-b589-4143448331ab.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>外交部「台灣光華雜誌」官網將於2027年1月1日改版，優化主題策展、影音專區及檔案館等內容專區。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fef484a77-a612-4286-b589-4143448331ab.jpg&q=75"></div><p align="center"><em>外交部「台灣光華雜誌」官網將於2027年1月1日改版，優化主題策展、影音專區及檔案館等內容專區。</em></p>
 
 「台灣光華雜誌」官網將於2027年1月1日改版，優化主題策展、影音專區及檔案館等內容專區，並改善網站瀏覽介面、站內搜尋及中英文切換等功能，提升使用便利性，並同步推出首檔線上策展，帶領讀者品味台灣。 外交部今天(31日)發布新聞稿指出，「台灣光華雜誌」(Taiwan Panorama，下稱「光華」)官網(https://www.taiwan-panorama.com/zh)將於2027年1月1日更新內容，並同步推出首檔線上策展。因應數位科技發展及讀者閱讀習慣轉變，外交部自2026年起推動「光華」數位轉型，並以「讀懂台灣、看見時代、連結世界」作為全新定位，期盼透過數位平台活化歷年內容資產。 外交部說明，此次官網改版主要有3項重點。首先，優化「主題策展」、「影音專區」及「檔案館」，讓讀者依主題探索「光華」歷年報導及影音，並查閱珍貴典藏。 其次，改善電腦與行動裝置的瀏覽介面及站內關鍵字搜尋功能，並提供延伸閱讀建議，提升內容查找與閱讀體驗。此外，也改善中英文切換及社群分享功能，方便讀者依需求選擇閱讀語言，並將感興趣的內容分享給海內外親友。 外交部提到，配合官網改版，「光華」也將啟動定期線上策展，規劃每季推出一檔，首檔線上策展以「有故事的台味風景：跟著『光華』品嘗『台灣漫遊錄』裡的風土滋味」為題，從台灣各地飲食文化出發，透過料理、人物及地方故事，呈現不同地域的歷史脈絡、文化特色與生活風貌。
 
@@ -218,7 +218,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 中國國家主席習近平今(31日)晚透過央視新聞聯播發表2027年新年賀辭，除宣稱中國2026年經濟「在風浪中頂...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/44d1b4d4-11fb-45fc-b58b-38be8145f333.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國國家主席習近平發表2027年新年賀辭。(新華社∕ AFP)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F44d1b4d4-11fb-45fc-b58b-38be8145f333.jpg&q=75"></div><p align="center"><em>中國國家主席習近平發表2027年新年賀辭。(新華社∕ AFP)</em></p>
 
 中國國家主席習近平今(31日)晚透過央視新聞聯播發表2027年新年賀辭，除宣稱中國2026年經濟「在風浪中頂壓前行，彰顯出強大活力和韌性」外，並在涉台部分重彈北京一貫的「祖國統一大業」等論調。
 
@@ -240,7 +240,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 中國觀眾今天(31日)湧入電影院觀賞「沙丘：第三部」(中國稱「沙丘3」)。此前，由於服裝設計引發爭議，...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/e69ffa1b-c630-4356-8931-bcfe1cade20f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>好萊塢電影「沙丘3」在北京上映。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fe69ffa1b-c630-4356-8931-bcfe1cade20f.jpg&q=75"></div><p align="center"><em>好萊塢電影「沙丘3」在北京上映。</em></p>
 
 中國觀眾今天(31日)湧入電影院觀賞「沙丘：第三部」(中國稱「沙丘3」)。此前，由於服裝設計引發爭議，該片本月初的優先場次曾遭取消，導致外界一度擔憂電影能否如期上映，不過，該片最終仍順利上映。
 
@@ -282,7 +282,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 中國福建省近日公布最新惠台政策，其中提到開放台灣民眾以醫保談判價格購買特定藥品。陸委會副主委梁文...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/0f96d4ec-27fc-403d-a1c4-15cabfec5fb2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國福建省近日放寬台灣民眾以醫保談判價格購買高價藥品，陸委會副主委梁文傑表示，民眾擅自買藥服用恐怕會有安全風險，政府也將持續研議將更多藥品納入健保給付。（黃凡甄 攝）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F0f96d4ec-27fc-403d-a1c4-15cabfec5fb2.jpg&q=75"></div><p align="center"><em>中國福建省近日放寬台灣民眾以醫保談判價格購買高價藥品，陸委會副主委梁文傑表示，民眾擅自買藥服用恐怕會有安全風險，政府也將持續研議將更多藥品納入健保給付。（黃凡甄 攝）</em></p>
 
 中國福建省近日公布最新惠台政策，其中提到開放台灣民眾以醫保談判價格購買特定藥品。陸委會副主委梁文傑今天（ 31 日）表示，在進口藥物方面，中國確實比台灣更有優勢，但民眾擅自買藥服用恐怕會有安全風險；為了解決用藥問題，政府也將持續研議將更多藥品納入健保給付。
 
@@ -306,7 +306,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 2026-12-31 17:40(12-31 17:42更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/f55fa899-4d0b-4afa-b64d-40940cda5fcc.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Ff55fa899-4d0b-4afa-b64d-40940cda5fcc.jpg&q=75"></div>
 
 針對中國最新公布的「反間諜法實施條例」，陸委會副主委梁文傑31日提醒赴陸可能遭遇的風險。（黃凡甄 攝）
 
@@ -332,7 +332,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 2026-12-31 16:59(12-31 17:01更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/cc2f5629-e5ea-4bf7-912d-a5534732502d.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fcc2f5629-e5ea-4bf7-912d-a5534732502d.jpg&q=75"></div>
 
 陸委會副主委梁文傑表示，中華民國與中華人民共和國「互不隸屬」是客觀事實，不會因為任何事情改變。（黃凡甄 攝）
 
@@ -362,7 +362,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 2026-12-31 16:07(12-31 16:09更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/5751a394-32ff-4cdb-963e-a8c0d497dbc5.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F5751a394-32ff-4cdb-963e-a8c0d497dbc5.jpg&q=75"></div>
 
 2027年中國全國人大、政協會議(通稱「兩會」)將分別於3月5日和4日在北京登場。
 
@@ -388,7 +388,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 美國民主黨於明年1月掌握國會多數後，將於1月5日表決法案，禁止總統未經許可對古巴發動新的敵對行動...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/818503e9-9d28-4271-abf5-33a6f3044974.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國聯邦眾議院將於2007年1月5日表決禁止未經國會許可對古巴發動新的敵對行動的法案。圖為 美國國會大廈。 (中央社檔案照)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F818503e9-9d28-4271-abf5-33a6f3044974.jpg&q=75"></div><p align="center"><em>美國聯邦眾議院將於2007年1月5日表決禁止未經國會許可對古巴發動新的敵對行動的法案。圖為 美國國會大廈。 (中央社檔案照)</em></p>
 
 美國民主黨於明年1月掌握國會多數後，將於1月5日表決法案，禁止總統未經許可對古巴發動新的敵對行動。學者分析，川普搶在新國會上任前出兵，是為了展現總統對軍事外交的絕對掌控權，雖然民主黨企圖以法案宣示抗衡，但面對否決權與立法拉鋸，府會衝突短期難有解方。此外，做為古巴盟友的中國，仍憂心美國將進一步在拉丁美洲清理中國勢力。
 
@@ -412,7 +412,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 美國駐中國大使館公布今天（31日）在微信公眾號發文，列出今年被分享最多的10則內容，中國旅美異議藝術...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/6bd45b6e-9588-4e19-b7fa-867bfff0edd5.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國駐中國大使館31日在微信公眾號發文，列出今年被分享最多的10則內容，中國旅美異議藝術家高兟被以侵害英雄烈士名譽罪判刑3年的消息上榜。(翻攝美國駐華大使館官網)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F6bd45b6e-9588-4e19-b7fa-867bfff0edd5.jpg&q=75"></div><p align="center"><em>美國駐中國大使館31日在微信公眾號發文，列出今年被分享最多的10則內容，中國旅美異議藝術家高兟被以侵害英雄烈士名譽罪判刑3年的消息上榜。(翻攝美國駐華大使館官網)</em></p>
 
 美國駐中國大使館公布今天（31日）在微信公眾號發文，列出今年被分享最多的10則內容，中國旅美異議藝術家高兟被以侵害英雄烈士名譽罪判刑3年的消息上榜，其餘有4則內容則與美中元首互動有關。
 
@@ -436,7 +436,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 中國官媒央視新聞報導，中國國家主席習近平和俄羅斯總統普丁（Vladimir Putin）互致新年賀電，習近平強...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/efd57929-cfb4-4184-869b-6b68310d574a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國國家主席習近平（右）和俄羅斯總統普丁（左）互致新年賀電。資料照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fefd57929-cfb4-4184-869b-6b68310d574a.jpg&q=75"></div><p align="center"><em>中國國家主席習近平（右）和俄羅斯總統普丁（左）互致新年賀電。資料照。</em></p>
 
 中國官媒央視新聞報導，中國國家主席習近平和俄羅斯總統普丁（Vladimir Putin）互致新年賀電，習近平強調願和普丁在2027年繼續保持密切交往。俄烏戰爭背景下，中俄貿易額2026年創下歷史新高。
 
@@ -460,7 +460,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 上海在年底前清退(強制退場)不合規網約車(網路預約計程車)引發爭議。中國知名經濟學者周其仁對此表達不...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261225000115.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海交通新規清退不合規網約車(網路預約計程車)，消費者反映「叫車難」。圖為上海虹橋機場第2航廈搭乘網約車處。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261225000115.jpg&q=75"></div><p align="center"><em>上海交通新規清退不合規網約車(網路預約計程車)，消費者反映「叫車難」。圖為上海虹橋機場第2航廈搭乘網約車處。</em></p>
 
 上海在年底前清退(強制退場)不合規網約車(網路預約計程車)引發爭議。中國知名經濟學者周其仁對此表達不解，並質疑在中國當前經濟景氣偏弱的情況下，透過行政手段提高門檻、將一部分從業人員擠出市場，所產生的社會壓力將由誰來承接。
 
@@ -520,7 +520,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 中國市場監管總局昨天(30日)祭出「外賣平台補貼行為規範10條」，要求外賣平台良性競爭，不得透過長期、...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/fcd7ded4-3bde-4b2c-8e1e-a9d3a69518f7.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國市場監管總局30日祭出「外賣平台補貼行為規範10條」，要求外賣平台良性競爭。圖為中國外賣平台淘寶閃購在上海市地鐵站內的廣告。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Ffcd7ded4-3bde-4b2c-8e1e-a9d3a69518f7.jpg&q=75"></div><p align="center"><em>中國市場監管總局30日祭出「外賣平台補貼行為規範10條」，要求外賣平台良性競爭。圖為中國外賣平台淘寶閃購在上海市地鐵站內的廣告。</em></p>
 
 中國市場監管總局昨天(30日)祭出「外賣平台補貼行為規範10條」，要求外賣平台良性競爭，不得透過長期、大額補貼排除、限制市場競爭；不得變相要求商家、平台外送員承擔補貼成本。
 
@@ -992,7 +992,7 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 [Rti央廣新聞] 政府個人化資料自主運用平台(MyData)遭駭客入侵，引發民眾擔心金融帳戶安全。金管會今天(31日)表示，目...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/f1d2b37d-9e8f-4025-900d-8e0c158f93f8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>針對MyData 遭駭事件， 金管會表示，民眾若換身分證字號， 金融服務衝擊較大。資料照片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Ff1d2b37d-9e8f-4025-900d-8e0c158f93f8.jpg&q=75"></div><p align="center"><em>針對MyData 遭駭事件， 金管會表示，民眾若換身分證字號， 金融服務衝擊較大。資料照片。</em></p>
 
 政府個人化資料自主運用平台(MyData)遭駭客入侵，引發民眾擔心金融帳戶安全。 金管會 今天(31日)表示，目前並沒有金融機構系統受影響，也沒有銀行資料外洩，未接獲金融機構重大偶發事件通報。不過，若有民眾因保險起見更換身分證字號，對後續金融服務衝擊較大。
 
@@ -1086,7 +1086,7 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 [Rti央廣新聞] 為降低勞工從屋頂墜落、施工架倒塌等重大職災發生的風險，勞動部今天(22日)公告，明年元旦起，雇主在安...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/264c5ded-c0be-4c86-b332-ff55a19c5571.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>勞動部表示，明年元旦起，雇主在安排勞工從事法定危險作業前，必須先完成風險評估、做好安全防護，並向勞動檢查機構通報。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F264c5ded-c0be-4c86-b332-ff55a19c5571.jpg&q=75"></div><p align="center"><em>勞動部表示，明年元旦起，雇主在安排勞工從事法定危險作業前，必須先完成風險評估、做好安全防護，並向勞動檢查機構通報。</em></p>
 
 為降低勞工從屋頂墜落、施工架倒塌等重大職災發生的風險，勞動部今天(22日)公告，明年元旦起，雇主在安排勞工從事法定危險作業前，必須先完成風險評估、做好安全防護，並向勞動檢查機構通報。新制上路初期將有3個月的宣導及輔導期。
 
@@ -1134,7 +1134,7 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 2026-12-31 18:31(12-31 18:33更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/9da541a9-b290-42a9-97df-3c0df77ec28a.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F9da541a9-b290-42a9-97df-3c0df77ec28a.jpg&q=75"></div>
 
 台灣中油31日表示，2027年1月民生、工業用戶天然氣價格不予調整。(圖：台灣中油臉書)
 
@@ -1158,7 +1158,7 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 [Rti央廣新聞] 2026外匯市場今天(31日)封關。新台幣兌美元匯價小貶3.8分，收33.088元，創下2003年以來、近23年最低...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/02de0aa1-2c47-405f-9d45-e8d1d0242641.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新台幣兌美元31日匯價小貶3.8分，收33.088元，創下近23年最低封關收盤價。資料照片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F02de0aa1-2c47-405f-9d45-e8d1d0242641.jpg&q=75"></div><p align="center"><em>新台幣兌美元31日匯價小貶3.8分，收33.088元，創下近23年最低封關收盤價。資料照片。</em></p>
 
 2026外匯市場今天(31日)封關。新台幣兌美元匯價小貶3.8分，收33.088元，創下2003年以來、近23年最低封關收盤價。以全年來看，新台幣共重貶1.65元，是近5年來第4度以貶值作收。
 
@@ -1178,7 +1178,7 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 [Rti央廣新聞] 2026年新台幣匯市正式封關，由於股市陰霾未散，外資持續匯出，新台幣匯價摜破33元整數大關後，遲遲無法...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/7269c1df-9bc6-49ad-932d-2408e77d0e10.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>由於股市陰霾未散，外資持續匯出，2026年新台幣匯市封關以33.088元兌1美元作收，貶值3.8分，創下23年最低封關價。 (圖:中央社)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F7269c1df-9bc6-49ad-932d-2408e77d0e10.jpg&q=75"></div><p align="center"><em>由於股市陰霾未散，外資持續匯出，2026年新台幣匯市封關以33.088元兌1美元作收，貶值3.8分，創下23年最低封關價。 (圖:中央社)</em></p>
 
 2026年新台幣匯市正式封關，由於股市陰霾未散，外資持續匯出，新台幣匯價摜破33元整數大關後，遲遲無法收復失土，今天(31日)收盤價為33.088元，貶3.8分，創下23年最低封關價。全年重貶1.65元，不只將去年升值的1.343元全數吐光，也是近5年來第四度收黑。
 
@@ -1228,7 +1228,7 @@ WINDWARD 報告還指出，中國 6000 噸級科考船「北調 996 」 (BEI DIA
 
 [Rti央廣新聞] 台達電創辦人鄭崇華12月30日辭世，享壽92歲。鄭崇華除了一手打造台達電成為全球電源供應器龍頭，他秉持...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/570cee73-7a52-47e9-ad1a-e5fa442e91fa.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台達電創辦人鄭崇華。 (維基百科)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F570cee73-7a52-47e9-ad1a-e5fa442e91fa.jpg&q=75"></div><p align="center"><em>台達電創辦人鄭崇華。 (維基百科)</em></p>
 
 台達電創辦人鄭崇華12月30日辭世，享壽92歲。鄭崇華除了一手打造台達電成為全球電源供應器龍頭，他秉持「環保、節能、愛地球」的經營理念，更成為台灣產業界的永續環保教父。
 

@@ -1,4 +1,4 @@
-### 學者分析習近平新年賀詞：北京外交自信增強，對台論述轉趨「懷柔」
+### 習近平新年賀詞 冀台灣同胞參與「兩岸和平發展」學者：對台論述轉趨「懷柔」
 
 *2026-12-31 15:58*
 
@@ -420,7 +420,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 中國外交部發言人毛寧星期四（12月31日）回應特朗普的決定說：「美方違背市場經濟規律，泛化國家安全概念，將經貿問題政治化、武器化，中方對此強烈不滿，堅決反對。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F590f%2Flive%2F9961bcb0-0454-11f2-b858-7d969661e661.jpg.webp&q=75"></div><p align="center"><em>北京某電影院外一面屏幕在播放《沙丘：第三部》預告片（19/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F36b9%2Flive%2F57f95f40-0359-11f2-b101-2b2b0c7800fe.png.webp&q=75"></div><p align="center"><em>一幅插畫顯示一名女生與荊棘相擁</em></p>
 
 「這種保護主義措施損害美國消費者的利益，無助於美國產業發展，破壞全球產供鏈穩定。中方將堅決維護自身的正當合法權益。」 美國國會通過該法案時，華盛頓中國駐美國大使館一名發言人向BBC評論說，禁令「是典型的保護主義和經濟脅迫」。
 
@@ -830,7 +830,7 @@ BBC美國合作夥伴哥倫比亞廣播公司（CBS）引述美國官員表示�
 
 這名男童於2015年5月出生，公開身份僅以阿勒坦納爾（A. Altannar）為人所知。他出生於美國，來自蒙古一個顯赫家族，是一對雙胞胎男孩的其中一人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F590f%2Flive%2F9961bcb0-0454-11f2-b858-7d969661e661.jpg.webp&q=75"></div><p align="center"><em>北京某電影院外一面屏幕在播放《沙丘：第三部》預告片（19/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F36b9%2Flive%2F57f95f40-0359-11f2-b101-2b2b0c7800fe.png.webp&q=75"></div><p align="center"><em>一幅插畫顯示一名女生與荊棘相擁</em></p>
 
 達賴喇嘛2016年訪問蒙古期間，首次認定他為第十世博格多格根活佛，但這項決定直到2023年才公開。
 

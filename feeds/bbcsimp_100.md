@@ -1,10 +1,10 @@
-### 學者分析習近平新年賀詞：北京外交自信增強，對台論述轉趨「懷柔」
+### 習近平新年賀詞 冀台灣同胞參與「兩岸和平發展」學者：對台論述轉趨「懷柔」
 
 *2026-12-31 15:58*
 
 中國國家主席習近平於12月31日發表2027年新年賀詞，談過去一年中國在國際外交上的「積極作用」；對台論述不再稱「統一大勢不可阻擋」，而是希望台灣同胞一同參與「和平發展大業」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8351/live/c7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8351%2Flive%2Fc7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp&q=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 圖像加註文字， 新年前夕，中國國家主席習近平發表2026年新年賀詞。
 
@@ -28,7 +28,7 @@
 
 在他看來，賀詞反映領導層未有切實理解社會狀況，形容在給人民編織「美好的神話」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/44de/live/ecb60d40-0516-11f2-8c99-63d4bb1b0bbe.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年11月18日，在中國深圳舉行的亞太經濟合作會議（APEC）經濟領袖會議期間，中國國家主席習近平、美國總統特朗普與俄羅斯總統普京在歡迎晚宴前互相致意。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F44de%2Flive%2Fecb60d40-0516-11f2-8c99-63d4bb1b0bbe.jpg.webp&q=75"></div><p align="center"><em>2026年11月18日，在中國深圳舉行的亞太經濟合作會議（APEC）經濟領袖會議期間，中國國家主席習近平、美國總統特朗普與俄羅斯總統普京在歡迎晚宴前互相致意。</em></p>
 
 圖像加註文字， 美國智庫大西洋理事會非常駐研究員宋文笛指出， 與前一年賀詞相比，今年賀詞投射出中國更多戰略自信。
 
@@ -60,7 +60,7 @@
 
 翁履中指出，近來美國對台態度不定，中國正選用「溫和的和平統一方式」來吸引民眾，共享中國民族的偉大復興紅利。「統戰的手段現在會打得更加溫和，軟的更軟，因為它（中國）覺得硬的部分已經不需要了。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e178/live/dd763e40-0516-11f2-8c99-63d4bb1b0bbe.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，台灣總統賴清德在屏東視察實彈軍事演習後發表談話。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe178%2Flive%2Fdd763e40-0516-11f2-8c99-63d4bb1b0bbe.jpg.webp&q=75"></div><p align="center"><em>2026年12月24日，台灣總統賴清德在屏東視察實彈軍事演習後發表談話。</em></p>
 
 圖像加註文字， 2026年12月24日，台灣總統賴清德在屏東視察實彈軍事演習後發表談話。
 
@@ -266,7 +266,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 *2026-12-31 09:23｜更新：2026-12-31 11:45*
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/190a/live/68381840-0478-11f2-922a-7dfd0ce134df.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月18日，在俄羅斯空襲後，烏克蘭救援人員在扎波羅熱霍爾蒂察島（Khortytsia Island）的聖母代禱教堂（Church of the Intercession）火災現場展開救援工作。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F190a%2Flive%2F68381840-0478-11f2-922a-7dfd0ce134df.jpg.webp&q=75"></div><p align="center"><em>2026年12月18日，在俄羅斯空襲後，烏克蘭救援人員在扎波羅熱霍爾蒂察島（Khortytsia Island）的聖母代禱教堂（Church of the Intercession）火災現場展開救援工作。</em></p>
 
 莫斯科與基輔之間新一輪停火協議生效，預計將持續至2027年1月1日晚間。這是聖誕節及新年假期期間預定實施的三次停火中的第二次。
 
@@ -276,9 +276,9 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 儘管俄羅斯在烏克蘭各地的推進速度有所放緩，但隨着這場戰爭即將屆滿五週年，針對經濟和交通基礎設施的襲擊已日益成為戰爭的顯著特徵，對平民造成嚴重影響。BBC俄語（BBC News Russian）軍事記者伊利亞·阿比舍夫（Ilya Abishev）回顧2026年的戰況。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c88b/live/b7871ee0-a42f-11f1-b109-879e35c24276.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>水平分隔線</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc88b%2Flive%2Fb7871ee0-a42f-11f1-b109-879e35c24276.png.webp&q=75"></div><p align="center"><em>水平分隔線</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d050/live/a0393a20-050f-11f2-83aa-1be806eb3ef7.png.webp?w=800&ssl=1&quality=1"></div><p align="center"><em>地圖：俄軍在烏克蘭控制區域</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd050%2Flive%2Fa0393a20-050f-11f2-83aa-1be806eb3ef7.png.webp&q=75"></div><p align="center"><em>地圖：俄軍在烏克蘭控制區域</em></p>
 
 軍事專家認為，2026年是烏克蘭在戰場上表現最好的一年，卻也是其後方局勢最嚴峻的一年。
 
@@ -288,7 +288,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 與此同時，烏克蘭收復了1921平方公里的土地。而在今年秋季，烏克蘭收復的領土面積更超過俄羅斯佔領的面積。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/fa32/live/52017240-ff02-11f1-9fa6-cf13276c3d88.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一名烏克蘭士兵在克拉馬托爾斯克的廢墟中巡邏。該市是頓涅茨克州仍由烏克蘭控制的最後兩座主要城市之一（29/11/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ffa32%2Flive%2F52017240-ff02-11f1-9fa6-cf13276c3d88.jpg.webp&q=75"></div><p align="center"><em>一名烏克蘭士兵在克拉馬托爾斯克的廢墟中巡邏。該市是頓涅茨克州仍由烏克蘭控制的最後兩座主要城市之一（29/11/2026）</em></p>
 
 圖像加註文字， 即使有士兵進駐某個城鎮或村莊，也不再意味著該地已被該方控制。
 
@@ -302,7 +302,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 與此同時，幾乎所有移動物體都可能遭到無人機攻擊的「殺傷區」正持續擴大。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1bdd/live/b546a450-fefe-11f1-9fa6-cf13276c3d88.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年5月27日，俄羅斯入侵烏克蘭期間，烏克蘭武裝部隊第30獨立機械化旅的一名炮兵在頓涅茨克州前線，使用烏克蘭製2S22「博赫達納」（Bohdana）自行榴彈炮向俄軍陣地開火</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1bdd%2Flive%2Fb546a450-fefe-11f1-9fa6-cf13276c3d88.jpg.webp&q=75"></div><p align="center"><em>2026年5月27日，俄羅斯入侵烏克蘭期間，烏克蘭武裝部隊第30獨立機械化旅的一名炮兵在頓涅茨克州前線，使用烏克蘭製2S22「博赫達納」（Bohdana）自行榴彈炮向俄軍陣地開火</em></p>
 
 圖像加註文字， 守住領土仍然需要步兵。
 
@@ -314,7 +314,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 戰場機械人越來越普遍。雖然守住領土仍然需要步兵，但機器正承擔越來越多支援任務。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8f43/live/768f6ef0-046b-11f2-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，俄羅斯入侵烏克蘭期間，一名市政工人在烏克蘭東部城市扎波羅熱的一棵聖誕樹上方架設反無人機防護網</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8f43%2Flive%2F768f6ef0-046b-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>2026年12月24日，俄羅斯入侵烏克蘭期間，一名市政工人在烏克蘭東部城市扎波羅熱的一棵聖誕樹上方架設反無人機防護網</em></p>
 
 圖像加註文字， 烏克蘭在頓涅茨克州、第聶伯羅彼得羅夫斯克州及扎波羅熱州交界地區發動大規模反攻。
 
@@ -330,7 +330,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 2026年其中一場規模最大的戰役發生在科斯蒂安蒂尼夫卡（Kostiantynivka）。這座頓涅茨克州城市與鄰近的德魯日基夫卡（Druzhkivka）、克拉馬托爾斯克及斯洛維揚斯克共同構成一道防線。儘管俄軍指揮官自7月起便聲稱已佔領該市，但激烈戰鬥仍在持續。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f9c5/live/90cf9910-046c-11f2-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一張航拍照片顯示連接俄羅斯與克里米亞的刻赤大橋，該橋最近遭到破壞（烏克蘭國防部21/12/2026發放圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff9c5%2Flive%2F90cf9910-046c-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一張航拍照片顯示連接俄羅斯與克里米亞的刻赤大橋，該橋最近遭到破壞（烏克蘭國防部21/12/2026發放圖片）</em></p>
 
 圖像加註文字， 12月18日至20日的襲擊，導致克里米亞大橋的鐵路交通受到嚴重限制。
 
@@ -352,7 +352,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 11月11日，俄羅斯輕型護衛艦「納羅福明斯克號」（Naro-Fominsk）遭到襲擊。10天後，運輸船「斯巴達二號」（Sparta II）在芬蘭灣受損。翌日，俄羅斯輕型護衛艦「墨丘利號」（Merkury）在利比亞城市班加西附近嚴重受損，基輔則表示該艦已被擊沉。貨船「安加拉號」（Angara）亦遭到襲擊。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8913/live/962ee830-ff02-11f1-9fa6-cf13276c3d88.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年7月7日，烏克蘭首都基輔一棟住宅大樓遭俄羅斯襲擊後嚴重受損，照片從一塊玻璃的圓形破洞往外拍攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8913%2Flive%2F962ee830-ff02-11f1-9fa6-cf13276c3d88.jpg.webp&q=75"></div><p align="center"><em>2026年7月7日，烏克蘭首都基輔一棟住宅大樓遭俄羅斯襲擊後嚴重受損，照片從一塊玻璃的圓形破洞往外拍攝</em></p>
 
 圖像加註文字， 這場戰爭在經濟、基礎設施及人命方面造成的代價持續上升。
 
@@ -362,7 +362,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 這場消耗戰仍在持續，但雙方都未能實現各自的主要戰略目標。領土得失的規模越來越小，俄羅斯仍控制烏克蘭約五分之一的領土，包括克里米亞，而經濟、基礎設施及人命方面的代價則持續上升。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3b20/live/027a8340-0468-11f2-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>烏克蘭士兵在德魯日基夫卡的廢墟中巡邏，沿著一條上方及兩側均設有反無人機防護網的小路，背對鏡頭向前行走（29/11/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3b20%2Flive%2F027a8340-0468-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>烏克蘭士兵在德魯日基夫卡的廢墟中巡邏，沿著一條上方及兩側均設有反無人機防護網的小路，背對鏡頭向前行走（29/11/2026）</em></p>
 
 圖像加註文字， 防止俄軍取得戰略性突破，是烏克蘭優先目標之一。
 
@@ -374,7 +374,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 為確保部隊獲得充足裝備，烏克蘭首先需要發展本國國防工業，減少對外國供應的依賴。其次，烏克蘭需要發展軍事技術，並迅速將成功的創新技術推廣至整支武裝部隊。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/aff7/live/558b8fb0-046e-11f2-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=70"></div><p align="center"><em>2026年7月15日，烏克蘭救援人員在扎波羅熱一處遭俄羅斯制導航空炸彈襲擊的住宅區現場展開救援工作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Faff7%2Flive%2F558b8fb0-046e-11f2-857b-116d6e26972c.jpg.webp&q=70"></div><p align="center"><em>2026年7月15日，烏克蘭救援人員在扎波羅熱一處遭俄羅斯制導航空炸彈襲擊的住宅區現場展開救援工作</em></p>
 
 圖像加註文字， 烏克蘭防空系統的效能，以及迅速修復受損設施的能力，將至關重要。
 
@@ -424,7 +424,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 「這種保護主義措施損害美國消費者的利益，無助於美國產業發展，破壞全球產供鏈穩定。中方將堅決維護自身的正當合法權益。」 美國國會通過該法案時，華盛頓中國駐美國大使館一名發言人向BBC評論說，禁令「是典型的保護主義和經濟脅迫」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0nhrcxt.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 中國政府近年大力推動與補助電動車，電動卡車也正加速跟上腳步——數據顯示，中國2025年卡車銷售有29%是使用新能源，這個數字在2024年是14%。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0nhrcxt.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 中國政府近年大力推動與補助電動車，電動卡車也正加速跟上腳步——數據顯示，中國2025年卡車銷售有29%是使用新能源，這個數字在2024年是14%。</em></p>
 
 另一方面，特朗普星期三（30日）還簽署公告，對進口銅徵收關稅，以「應對精煉銅進口對美國構成的國家安全威脅，並促進美國國內的精煉銅生產」。
 
@@ -918,7 +918,7 @@ BBC美國合作夥伴哥倫比亞廣播公司（CBS）引述美國官員表示�
 
 Gucci高層公開稱VIP客戶「瘋狂」，可像擠乳牛般擠取他們的錢，引發爭議後公開道歉。母公司集團股價一度下跌，業界指道歉可能難挽回頂級客戶信任。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pwp6jm.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 觀看：Gucci母公司老闆稱他們像「擠乳牛」一樣從大客戶口袋撈錢 （英文字幕）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pwp6jm.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 觀看：Gucci母公司老闆稱他們像「擠乳牛」一樣從大客戶口袋撈錢 （英文字幕）</em></p>
 
 古馳（Gucci）母公司老闆因形容其高消費客戶「瘋狂」，且可「像乳牛一樣」被榨乾而致歉。
 
@@ -932,7 +932,7 @@ Gucci高層公開稱VIP客戶「瘋狂」，可像擠乳牛般擠取他們的錢
 
 在發出道歉聲明前，公司的主要大股東、法國皮諾（Pinault）家族的發言人曾表示，仍對德梅奧有信心。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ad76/live/e21e95e0-0440-11f2-867a-3f6d23f2a099.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>盧卡·德·梅奧穿著西裝外套和白襯衫，面帶微笑。他的頭髮灰白，梳得一絲不苟。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fad76%2Flive%2Fe21e95e0-0440-11f2-867a-3f6d23f2a099.jpg.webp&q=75"></div><p align="center"><em>盧卡·德·梅奧穿著西裝外套和白襯衫，面帶微笑。他的頭髮灰白，梳得一絲不苟。</em></p>
 
 圖像加註文字， 盧卡·德·梅奧是開雲集團的首席執行官，該集團旗下擁有古馳和YSL等品牌。
 

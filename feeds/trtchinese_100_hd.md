@@ -4,7 +4,7 @@
 
 土耳其将其S-400系统转移出国后，安卡拉敦促华盛顿解除限制，并采取具体措施，推动土耳其重返F-35计划。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/10/28/6ae1f110b300cd1cf7175ef2/original/e2b25aa7-81a8-4437-a488-b369925f7491-1793192208981.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F28%2F6ae1f110b300cd1cf7175ef2%2Foriginal%2Fe2b25aa7-81a8-4437-a488-b369925f7491-1793192208981.jpg&q=75"></div>
 
 土耳其国防部周四表示，推动解除针对土耳其的制裁以及克服该国采购F-35战斗机所面临的法律障碍，如今可以同时进行。
 
@@ -226,7 +226,7 @@
 
 埃尔多安总统表示，土耳其在维持经济增长、扩大全球外交影响力的同时，在很大程度上使自身免受地区动荡的冲击，并承诺在2027年继续巩固这些成果。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/31/6b3640a7f3da70e9db2fd676/original/d02c975e-4961-4093-ac13-25179648a596-1798717607590.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F31%2F6b3640a7f3da70e9db2fd676%2Foriginal%2Fd02c975e-4961-4093-ac13-25179648a596-1798717607590.jpg&q=75"></div>
 
 土耳其总统雷杰普·塔伊普·埃尔多安周四表示，过去一年，面对从伊朗局势紧张到世界各地冲突等一系列危机，土耳其以国家利益为导向，奉行“有原则、有尊严、建设性与和平”的外交政策。
 
@@ -674,7 +674,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 阿尔茨海默病的确切成因至今仍不完全清楚。然而，人们已经了解该疾病的影响表现形式，并且在早期症状的检测方面正取得越来越好的成果，其中可能包括在言语中体现出来的症状。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/04/22/69e8485ef8e0fe5962de3d6c/original/1c785605-c58d-4aa1-8aa3-b40f0a71b2d4-1776830558080.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F04%2F22%2F69e8485ef8e0fe5962de3d6c%2Foriginal%2F1c785605-c58d-4aa1-8aa3-b40f0a71b2d4-1776830558080.jpg&q=75"></div>
 
 波士顿大学的科学家开发了一种新的人工智能算法，用于分析轻度认知障碍（MCI）患者的语言模式。该算法能够以78.5%的准确率预测轻度认知障碍是否会在六年内发展为阿尔茨海默病。
 
@@ -714,7 +714,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 今年，共有49部TRT合拍片继续在各大电影节巡展，其中包括37部国内合拍片和12部国际合拍片；另有15部合拍片已上映。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/18/6afdd611d4f1d5b2008b35db/original/cbcad3c6-5610-4e37-9652-5bfc68c59793-1795020305386.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F18%2F6afdd611d4f1d5b2008b35db%2Foriginal%2Fcbcad3c6-5610-4e37-9652-5bfc68c59793-1795020305386.jpg&q=75"></div>
 
 土耳其广播电视公司（TRT）联合制作及支持的49部影片，2026年在国内外参加的290个电影节上共获得109个奖项。
 
@@ -788,7 +788,7 @@ TRT联合制作的《Kanto》获得第六届科尔库特·阿塔突厥世界电�
 
 古巴国家主席米格尔·迪亚斯-卡内尔在华盛顿发动袭击后，强调古巴“绝不会向美国低头”。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/30/6b354181fe2c14b55e3119ba/original/81ad9f78-28c6-48d4-857b-3d4e9b60ce56-1798652289834.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F30%2F6b354181fe2c14b55e3119ba%2Foriginal%2F81ad9f78-28c6-48d4-857b-3d4e9b60ce56-1798652289834.jpg&q=75"></div>
 
 迪亚斯-卡内尔在名为《Criterio Compartido》的广播播客节目中发表讲话，对美国针对古巴的攻击进行了评价。
 
@@ -820,7 +820,7 @@ TRT联合制作的《Kanto》获得第六届科尔库特·阿塔突厥世界电�
 
 联合国维和部队正准备在一年内实现“有序、安全”的撤离，与此同时，古特雷斯再次呼吁以色列从蓝线以北的所有地区撤军。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/30/6b35875cdf6c7f86757fce5a/original/debff253-4e60-47df-a3ab-d42efb08b5d7-1798670172310.JPG?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F30%2F6b35875cdf6c7f86757fce5a%2Foriginal%2Fdebff253-4e60-47df-a3ab-d42efb08b5d7-1798670172310.JPG&q=75"></div>
 
 联合国表示，联合国驻黎巴嫩临时部队（联黎部队）的任务期限已结束，即将启动“有序、安全”的缩编和撤离进程，预计在一年内完成。
 
@@ -852,7 +852,7 @@ TRT联合制作的《Kanto》获得第六届科尔库特·阿塔突厥世界电�
 
 华盛顿期待与安卡拉密切合作，以满足美国法律对未来可能向土耳其转让F-35战机的相关要求。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/30/6b34cdbddf6c7f86757fcbe4/original/056fe58a-4736-480a-857a-a5f765f85fda-1798622653531.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F30%2F6b34cdbddf6c7f86757fcbe4%2Foriginal%2F056fe58a-4736-480a-857a-a5f765f85fda-1798622653531.jpg&q=75"></div>
 
 美国对土耳其决定将其俄制S-400防空系统运离该国表示欢迎，称这一问题取得的进展正在为恢复F-35战斗机合作铺平道路。
 
@@ -880,7 +880,7 @@ TRT联合制作的《Kanto》获得第六届科尔库特·阿塔突厥世界电�
 
 《纽约时报》的一项调查发现，以色列的空袭多次击中居民区，造成平民在家中、拥挤的街道和商业区遇难，且往往事先未发出任何警告。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/04/07/69d5281ead75c3133964b6ba/original/483b30d4-b94a-4a0d-8b1e-44b24b4e23cc-1775577118861.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F04%2F07%2F69d5281ead75c3133964b6ba%2Foriginal%2F483b30d4-b94a-4a0d-8b1e-44b24b4e23cc-1775577118861.jpg&q=75"></div>
 
 报告：以色列袭击伊朗居民区，至少400名平民丧生
 
@@ -1042,7 +1042,7 @@ NAJT建立在HAVELSAN多年积累的战术数据链技术和网络规划工程�
 
 美国总统唐纳德·特朗普在与拉丁美洲领导人会晤时表示，他声称在古巴发现的先进武器技术可能是由伊朗提供的。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/29/6b339875fe2c14b55e3113c5/original/8aa8bb71-efbb-40dc-b82e-577a48218c43-1798543477650.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F29%2F6b339875fe2c14b55e3113c5%2Foriginal%2F8aa8bb71-efbb-40dc-b82e-577a48218c43-1798543477650.webp&q=75"></div>
 
 美国对古巴发动军事袭击一天后，美国总统特朗普在佛罗里达州举行的“美洲之盾”（Shield of the Americas）联盟会议上发表讲话。拉丁美洲国家领导人参加了此次会议。
 
@@ -1348,7 +1348,7 @@ ATAK针对高温和高海拔环境下的行动进行了优化，具有声学和�
 
 该男童被认定为第十世哲布尊丹巴呼图克图，其坐床仪式得到了达赖喇嘛的支持。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/29/6b336d151495101eeee4cc64/original/a95a43c9-f25d-416e-8209-a9909bb5cc3a-1798532373362.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F12%2F29%2F6b336d151495101eeee4cc64%2Foriginal%2Fa95a43c9-f25d-416e-8209-a9909bb5cc3a-1798532373362.jpg&q=75"></div>
 
 周二，蒙古国迎来一名11岁男孩担任该国精神领袖，并在一场延续数百年的仪式上认定他为哲布尊丹巴呼图克图（又称博格达·格根）的第十世转世灵童。此举可能引发与北京方面的紧张关系。
 
@@ -1376,7 +1376,7 @@ ATAK针对高温和高海拔环境下的行动进行了优化，具有声学和�
 
 伊斯坦布尔正准备在新年的第一个早晨,第四次在加拉塔大桥上集会,反对加沙的暴行。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/02/69ced2e9f1337afd1edd3233/original/75621027-ed5d-43be-9f87-a086647a25a1-1775162089395.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ced2e9f1337afd1edd3233%2Foriginal%2F75621027-ed5d-43be-9f87-a086647a25a1-1775162089395.jpg&q=75"></div>
 
 2027年1月1日星期五，民族意志平台将在土耳其青年基金会（TÜGVA）的倡导下，以“人类联盟”的名义，在加拉塔大桥举行声援加沙的游行，口号为：“即使所有人都沉默，我们也不会沉默；为了巴勒斯坦，我们相聚加拉塔！”
 
@@ -1402,7 +1402,7 @@ ATAK针对高温和高海拔环境下的行动进行了优化，具有声学和�
 
 在流感和新冠肺炎疫情肆虐的希腊，医院已强制要求佩戴口罩。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/23/6b2c3ef62c1de0904371c1b5/original/5972f726-8689-4689-8492-6a8088d21d63-1798061814892.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F23%2F6b2c3ef62c1de0904371c1b5%2Foriginal%2F5972f726-8689-4689-8492-6a8088d21d63-1798061814892.jpg&q=75"></div>
 
 由于希腊流感、新冠及其他上呼吸道疾病病例增加，希腊卫生部要求医院工作人员、患者和访客佩戴口罩。
 
@@ -1432,7 +1432,7 @@ CNN：尽管面临美国的施压，古巴政府仍未显现出崩溃的迹象
 
 巴西总统路易斯·伊纳西奥·卢拉·达席尔瓦在谴责美国对古巴发动军事袭击后，要求联合国安全理事会紧急召开会议。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/10/6aca635b7d2daf4677547c19/original/20f9c144-46b1-432d-8788-d6629b41f215-1791648603346.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F10%2F10%2F6aca635b7d2daf4677547c19%2Foriginal%2F20f9c144-46b1-432d-8788-d6629b41f215-1791648603346.jpg&q=75"></div>
 
 据官方消息，卢拉·达席尔瓦在社交媒体账号上发布公开信，警告称，美国对古巴的袭击“威胁到拉丁美洲和加勒比地区作为和平区的地位”，并“再次挑战”联合国安理会。
 
@@ -1460,7 +1460,7 @@ CNN：尽管面临美国的施压，古巴政府仍未显现出崩溃的迹象
 
 美国情报机构的评估称，古巴本土生产的无人机是“原始的”“业余爱好者级别的”，这使人们质疑特朗普政府所称的、对哈瓦那涉嫌无人机设施实施打击的依据。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/28/6b3275f2e9b8cd144e86d205/original/e5c0b241-f743-42cc-b2a8-a9e0bc742fb5-1798469106028.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F12%2F28%2F6b3275f2e9b8cd144e86d205%2Foriginal%2Fe5c0b241-f743-42cc-b2a8-a9e0bc742fb5-1798469106028.jpg&q=75"></div>
 
 美国有线电视新闻网（CNN）周一援引四名熟悉美国最新情报评估的消息人士的话报道，古巴国产无人机技术简陋，属于业余爱好者使用的水平，似乎不会对美国构成严重威胁。
 
@@ -1492,7 +1492,7 @@ CNN还报道称，俄罗斯曾向古巴提供一些攻击型无人机，但尚�
 
 俄罗斯总统弗拉基米尔·普京表示，一枚俄罗斯导弹在侵犯芬兰领空后坠落在芬兰境内，原因是技术故障导致导弹偏离原定航线。目前，俄方正在对此事展开调查。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/06/17/6a326402c2de51fdb66c7643/original/125782cb-3f14-4653-b3fd-096a200e9232-1781687298897.JPG?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a326402c2de51fdb66c7643%2Foriginal%2F125782cb-3f14-4653-b3fd-096a200e9232-1781687298897.JPG&q=75"></div>
 
 普京与芬兰总统亚历山大·斯图布通电话后，向俄罗斯记者发表了讲话。
 
@@ -1520,7 +1520,7 @@ CNN还报道称，俄罗斯曾向古巴提供一些攻击型无人机，但尚�
 
 鉴于该国当前的安全局势，土耳其驻哈瓦那大使馆向土耳其公民发布了重要警告。大使馆呼吁，除非必要，否则应避免前往古巴；同时，也呼吁目前身在古巴的公民“保持警惕”。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/28/6b32267af3da70e9db2fc76c/original/ee6ec37c-1d27-4c4e-8c57-2545ea8403a5-1798448762624.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F28%2F6b32267af3da70e9db2fc76c%2Foriginal%2Fee6ec37c-1d27-4c4e-8c57-2545ea8403a5-1798448762624.webp&q=75"></div>
 
 土耳其驻哈瓦那大使馆就古巴近期局势向土耳其公民发布安全与旅行提示。
 
@@ -1538,7 +1538,7 @@ CNN还报道称，俄罗斯曾向古巴提供一些攻击型无人机，但尚�
 
 古巴外交部长布鲁诺·罗德里格斯宣布，在美军对古巴发动空袭后，古巴已与华盛顿断绝外交关系。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/28/6b326ff4e9b8cd144e86d000/original/e5928bb6-a05c-48fa-82ce-b3ba2f38085b-1798467572933.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F12%2F28%2F6b326ff4e9b8cd144e86d000%2Foriginal%2Fe5928bb6-a05c-48fa-82ce-b3ba2f38085b-1798467572933.jpg&q=75"></div>
 
 古巴外长罗德里格斯在新闻发布会上就美国对古巴发动空袭一事发表声明。
 
@@ -1570,7 +1570,7 @@ CNN：尽管面临美国的施压，古巴政府仍未显现出崩溃的迹象
 
 总统雷杰普·塔伊普·埃尔多安表示，土耳其提供免费医疗服务，而这些服务在大多数西方国家的费用可能高达数万美元。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/28/6b32581fe772ac10f25c7a6a/original/c1e8fcbe-88b7-4c0e-ab50-cc245c60f78e-1798461471261.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F28%2F6b32581fe772ac10f25c7a6a%2Foriginal%2Fc1e8fcbe-88b7-4c0e-ab50-cc245c60f78e-1798461471261.jpg&q=75"></div>
 
 土耳其总统雷杰普·塔伊普·埃尔多安高度评价土耳其过去24年来在医疗卫生领域取得的进步，并将国家取得的成就称为一场革命。
 

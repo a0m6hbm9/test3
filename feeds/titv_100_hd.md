@@ -412,7 +412,7 @@ Dawlik（月眉）部落新任傳統領袖 Lasang futing（邱財章）：「我
 
 *2026-12-31 04:13｜更新：2026-12-31 13:09｜Nxy/數位編輯*
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/pk8gqQirw9M/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fpk8gqQirw9M%2Fhqdefault.jpg&q=75"></div>
 
 總統 賴清德：「統計顯示原住民族與全體國人的平均餘命，存在7.5歲的落差，這不僅凸顯健康平權仍有努力的空間，也提醒我們必須加快腳步，強化原住民朋友的健康照護。」
 

@@ -212,11 +212,11 @@
 
 企业已备足货源准备在展销会上架，全力满足春节期间的消费需求。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFu9nBc935UDHzVbrtvvdfGtH-re3SDDafNDWh9arGeUg/bqn_tl_duc-5961.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFu9nBc935UDHzVbrtvvdfGtH-re3SDDafNDWh9arGeUg%2Fbqn_tl_duc-5961.jpg.avif&q=75"></div>
 
 下龙Vincom购物中心已装点一新，喜迎新年。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHoRAhXLjNp7dnAAMBVyTO2tH-re3SDDafNDWh9arGeUg/bqn_tl_duc-8861.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHoRAhXLjNp7dnAAMBVyTO2tH-re3SDDafNDWh9arGeUg%2Fbqn_tl_duc-8861.jpg.avif&q=75"></div>
 
 各大街道上，众多精心布置、色彩斑斓的新年打卡点，为市民和游客提供了观光游览、拍照留念的惬意空间，让大家在欢乐喜悦的氛围与美好期许中，共同定格美好瞬间，迎接2027年的到来。
 

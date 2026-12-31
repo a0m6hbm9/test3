@@ -1,3 +1,27 @@
+### 新疆MERS病患同住者检测呈阳 世卫调查人传人可能性
+
+*2027-01-01 00:08｜8world*
+
+摘要：世卫通报，新疆乌鲁木齐一名MERS确诊患者的同住者检测呈阳性。
+
+这名家庭成员无症状，也没有动物接触史或外出旅行史；相关情况仍在调查。
+
+世卫表示，需进一步调查，以确认是否为新增感染病例，并评估人传人可能性。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fmerschina.jpg%3Fitok%3DXwknylcJ&q=75"></div>
+
+电子显微镜图像显示中东呼吸综合征（MERS）病毒。（图：路透社）
+
+世界卫生组织通报，中国新疆乌鲁木齐一名确诊中东呼吸综合征（MERS）患者的同住者，检测结果呈阳性。路透社报道，这名家庭成员并无症状，也没有与动物接触史或外出旅行史，相关情况仍在调查当中。世卫表示，需要进一步进行流行病学和实验室调查，以确定这是否属于新增感染病例，并评估人传人的可能性。，中国在这个月18日向世卫通报乌鲁木齐出现三起中东呼吸综合征病例，其中一名老妇已经死亡。根据中国国家疾病预防控制局提供的信息，三起确诊病例在症状出现前的14天内均没有国际旅行或乌鲁木齐以外的旅行史。中东呼吸综合征是由冠状病毒引起的呼吸道疾病，罕见但危险性高，主要通过受感染的单峰骆驼传播给人类，也可在人与人之间传播。
+
+標籤：世界卫生组织、WHO、中国新疆、China、Xinjiang、中东呼吸综合征、MERS
+
+
+---
 ### 互联网安全委员会运作半年 处理逾850起网络伤害举报
 
 *2026-12-31 23:30｜8world*
@@ -32,115 +56,25 @@
 ---
 ### 阿申纳同17岁新星道曼签署长期合约
 
-*2026-12-31 23:03*
+*2026-12-31 23:03｜8world*
 
-摘要：[x] 简体 繁体
+英格兰超级足球联赛消息：上届联赛冠军阿申纳（Arsenal）宣布，同进攻型中场新人道曼（Max Dowman）签署长期合约。据英国媒体报道，道曼的新合约将持续到2029年6月，并附带延长两年的选项。阿申纳是在道曼今天（31日）年满17岁时，跟他签署新合约。道曼至今已代表阿申纳出场25次，成为英格兰足坛最具潜力的年轻球员之一，并创下多项最年轻球员纪录，包括英超和阿申纳最年轻进球球员、欧洲冠军杯足球联赛史上最年轻出场球员等。道曼今年3月在对垒埃弗顿的英超比赛中，凭借一次精彩的个人突破取得进球，当时他年仅16岁又73天。在这之前，道曼在英格兰联赛杯第四轮对垒布莱顿的比赛中首发上阵，成为阿申纳队史最年轻的首发球员。当时他年仅15岁又302天。另外，道曼去年11月，在对垒捷克布拉格斯拉维亚的比赛中替补上阵，成为欧冠联赛历史上最年轻的出场球员。
+
+摘要：阿申纳同17岁进攻型中场道曼签署长期合约。
+
+英媒报道，新合约至2029年6月，并附带延长两年选项。
+
+道曼已为阿申纳出场25次，并创下英超、阿申纳和欧冠多项最年轻球员纪录。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-Edition:
-
-8world
-
-- [x] 简体 繁体
-
-- [x]
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/icons/dark_mode_toggle_icon.svg"></div>
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/icons/light_mode_toggle_icon.svg"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/03/25/sns_facebook_icn_white.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/telegram.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/webee.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/instagram.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/tictok.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/youtubr.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/08/27/whatsapp_white.png?w=800&ssl=1&quality=75"></div>
-
-可以玩游戏啦
-
-<div align="center"><img src="https://www.8world.com/images/weather/weather-Cloudy-blue.svg"></div>
-
-<div align="center"><img src="https://www.8world.com/images/weather/weather-Cloudy-white.svg"></div>
-
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/white_search_icn.svg"></div>
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/sticky-logo-news-white.svg"></div>
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-sticky-logo-vibes.svg"></div>
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-sticky-logo-soyoung.svg"></div>
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-分钟
-
-此音频由AI生成
-
-词典
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/black_dictionary_icn.svg"></div>
-
-字号
-
-* 极小 * 小 * 中 * 大 * 特大
-
-收藏 分享
-
-UH-OH! 难免有故障。请稍后再试。
-
-* 体育
-
-* 发布: 31 Dec 2026 23:09 * 更新: 16分钟前
-
-点选设定，提升 Google搜索功能。知道了
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/2026-12-31t131021z_1732253552_rc2h2pajatr8_rtrmadp_3_soccer-england-ars-dowman.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F2026-12-31t131021z_1732253552_rc2h2pajatr8_rtrmadp_3_soccer-england-ars-dowman.jpg%3Fitok%3DYYoH6YQ3&q=75"></div>
 
 道曼（Max Dowman）。（图：路透社）
 
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-点击文内词语，看词语解释、发音及翻译
-
-收藏 收藏
-
-分享
-
-英格兰超级足球联赛消息：
-
 上届联赛冠军阿申纳（Arsenal）宣布，同进攻型中场新人道曼（Max Dowman）签署长期合约。
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-logo-news-black.svg"></div>
 
 据英国媒体报道，道曼的新合约将持续到2029年6月，并附带延长两年的选项。阿申纳是在道曼今天（31日）年满17岁时，跟他签署新合约。
 
@@ -152,117 +86,7 @@ UH-OH! 难免有故障。请稍后再试。
 
 另外，道曼去年11月，在对垒捷克布拉格斯拉维亚的比赛中替补上阵，成为欧冠联赛历史上最年轻的出场球员。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div>
-
-每日接收头条新闻内容
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=800&ssl=1&quality=75"></div>
-
-一机在手，掌握天下事
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=800&ssl=1&quality=75"></div>
-
-天天送上精选好内容！
-
-1m 4s
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/1798726560-image.jpg?w=800&ssl=1&quality=75"></div>
-
-1m 8s
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/1798722615-image.jpg?w=800&ssl=1&quality=75"></div>
-
-50s
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/1798715726-image.jpg?w=800&ssl=1&quality=75"></div>
-
-49s
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/1798715114-image.jpg?w=800&ssl=1&quality=75"></div>
-
-* 东南亚
-
-31/12/2026 05:12
-
-5
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/web.png?w=800&ssl=1&quality=75"></div>
-
-* 新加坡
-
-31/12/2026 00:29
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/flash%20flood%20rainy%20weather%20dec%202025.png?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 00:21
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/982540008_122194448282697384_7019282133674178165_n.jpg?w=800&ssl=1&quality=65"></div>
-
-* 中港台
-
-31/12/2026 00:19
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/canva_72.png?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 01:33
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/840963398_4747809945478639_6929135589393493061_n.jpeg?w=800&ssl=1&quality=75"></div>
-
-30/12/2026 17:01
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/boy_bigrate.jpeg?w=800&ssl=1&quality=45"></div>
-
-* 新加坡
-
-31/12/2026 18:00
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/image_0.png?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 22:56
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/21_77.jpg?w=800&ssl=1&quality=75"></div>
-
-* 国际
-
-31/12/2026 21:56
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/web_5.png?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 20:48
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/1798715111-image.jpg?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 21:52
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/08/6282587966735584416.jpg?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 22:52
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/web_6.png?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 22:55
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_HS_seg1_thumb.jpg?w=800&ssl=1&quality=75"></div>
-
-精选内容速递，时时刻刻掌握最新动态。
-
-- [x] 8world
-
-- [x] vibes by 8world
-
-<div align="center"><img src="https://i0.wp.com/www.8world.com/themes/custom/mc_8world_theme/images/logo/8world-logo.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/onecms-res.cloudinary.com/image/upload/applestore.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/onecms-res.cloudinary.com/image/upload/googleplay.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/onecms-res.cloudinary.com/image/upload/huaweistore_0.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/13/8world_app_dark.png?w=800&ssl=1&quality=1"></div>
-
-Mediacorp News Group © 2026
-
-✓
+標籤：阿申纳、道曼、Max Dowman
 
 
 ---
@@ -314,119 +138,31 @@ Mediacorp News Group © 2026
 ---
 ### 安华与阿邦佐哈里会面 商讨加强联邦与砂政府合作
 
-*2026-12-31 22:44*
+*2026-12-31 22:44｜8world*
 
-摘要：[x] 简体 繁体
+摘要：马国首相安华在官邸会见砂拉越总理阿邦佐哈里，讨论时局及加强联邦与砂拉越州政府合作。
+
+安华感谢砂拉越政党联盟继续支持团结政府，称有助维护国家稳定和人民福祉。
+
+巫统是否退出团结政府未定，将交由明年1月9日特别代表大会决定。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-Edition:
-
-8world
-
-- [x] 简体 繁体
-
-- [x]
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/icons/dark_mode_toggle_icon.svg"></div>
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/icons/light_mode_toggle_icon.svg"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/03/25/sns_facebook_icn_white.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/telegram.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/webee.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/instagram.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/tictok.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/youtubr.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/08/27/whatsapp_white.png?w=800&ssl=1&quality=75"></div>
-
-可以玩游戏啦
-
-<div align="center"><img src="https://vibes.8world.com/images/weather/weather-Cloudy-blue.svg"></div>
-
-<div align="center"><img src="https://vibes.8world.com/images/weather/weather-Cloudy-white.svg"></div>
-
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/white_search_icn.svg"></div>
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/sticky-logo-news-white.svg"></div>
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-sticky-logo-vibes.svg"></div>
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-sticky-logo-soyoung.svg"></div>
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-分钟
-
-此音频由AI生成
-
-词典
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/black_dictionary_icn.svg"></div>
-
-字号
-
-* 极小 * 小 * 中 * 大 * 特大
-
-收藏 分享
-
-UH-OH! 难免有故障。请稍后再试。
-
-* 发布: 31 Dec 2026 22:46 * 更新: 16分钟前
-
-点选设定，提升 Google搜索功能。知道了
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/984566765_1789404275874465_2828414029814179692_n.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F984566765_1789404275874465_2828414029814179692_n.jpg%3Fitok%3DrsMdfqHq&q=75"></div>
 
 马来西亚首相安华今天在官邸接待砂拉越总理阿邦佐哈里。（图：Facebook/安华）
-
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-点击文内词语，看词语解释、发音及翻译
-
-收藏 收藏
-
-分享
 
 马来西亚首相安华今天在官邸接待砂拉越总理阿邦佐哈里，两人共进午餐和讨论时局，并就加强联邦与砂拉越州政府的合作交换意见。
 
 安华在社交媒体发文说，他感谢阿邦佐以及砂拉越其他领袖秉持盟友精神，坚定支持团结政府，共同维护国家稳定和人民福祉。
 
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-logo-news-black.svg"></div>
-
 较早前，在国民阵线最大成员党巫统宣布退出团结政府时，阿邦佐表态，他领导的砂拉越政党联盟将继续支持安华领导的联合政府，直到国会解散，以维护政治和经济稳定。
 
 目前，巫统是否退出团结政府还未成为定局。巫统昨晚（30日）开会后决定，将是否继续留在政府及内阁的问题，交由明年1月9日的特别代表大会决定。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div>
+標籤：阿邦佐哈里、安华、马国国阵退出团结政府、团结政府、砂拉越政党联盟
 
 
 ---
@@ -472,121 +208,21 @@ UH-OH! 难免有故障。请稍后再试。
 ---
 ### 从滨海湾嗨到邻里 全岛热热闹闹迎2027年
 
-*2026-12-31 22:32*
+*2026-12-31 22:32｜8world*
 
-摘要：[x] 简体 繁体
+摘要：全岛多地今天（31日）举行盛大的跨年倒数活动。从滨海湾到榜鹅等邻里社区，大批民众齐聚一堂，期待在璀璨的烟火中辞旧迎新。
+
+加冷汇今年首次呈献无人机灯光秀，四场烟火秀总时长达35分钟，是我国今年历时最长的跨年烟火汇演。滨海湾烟火则从晚上10点30分起分四个阶段燃放。
+
+邻里社区同样洋溢着节庆气氛，不少民众携家人和朋友到榜鹅综合社区中心共度跨年夜，现场将在午夜呈献烟火汇演和LED灯光表演。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-Edition:
-
-8world
-
-- [x] 简体 繁体
-
-- [x]
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/icons/dark_mode_toggle_icon.svg"></div>
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/icons/light_mode_toggle_icon.svg"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/03/25/sns_facebook_icn_white.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/telegram.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/webee.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/instagram.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/tictok.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/youtubr.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/08/27/whatsapp_white.png?w=800&ssl=1&quality=75"></div>
-
-可以玩游戏啦
-
-<div align="center"><img src="https://www.8world.com/images/weather/weather-Cloudy-blue.svg"></div>
-
-<div align="center"><img src="https://www.8world.com/images/weather/weather-Cloudy-white.svg"></div>
-
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/white_search_icn.svg"></div>
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/sticky-logo-news-white.svg"></div>
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-sticky-logo-vibes.svg"></div>
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-sticky-logo-soyoung.svg"></div>
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-分钟
-
-此音频由AI生成
-
-词典
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/black_dictionary_icn.svg"></div>
-
-字号
-
-* 极小 * 小 * 中 * 大 * 特大
-
-收藏 分享
-
-UH-OH! 难免有故障。请稍后再试。
-
-* 新加坡
-
-* 发布: 31 Dec 2026 22:35 * 更新: 16分钟前
-
-点选设定，提升 Google搜索功能。知道了
-
-/
-
-Error Code: VIDEO_CLOUD_ERR_UNKNOWN
-
-Session ID: 2026-12-31:e767ba1aea68cd3f8f025ed Player Element ID: vjs_video_6410353279112
-
-OK
-
-Close Modal Dialog This is a modal window. This modal can be closed by pressing the Escape key or activating the close button.
-
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-点击文内词语，看词语解释、发音及翻译
-
-收藏 收藏
-
-分享
-
 全岛多个地区今天（31日）举行盛大的跨年倒数活动，迎接新一年的到来。从跨年热门地点滨海湾，到榜鹅等邻里社区，大批民众齐聚一堂，期待在璀璨的烟火中辞旧迎新。
 
 随着午夜倒数时刻临近，加冷汇一带人潮涌动，节庆气氛渐浓。
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-logo-news-black.svg"></div>
 
 加冷汇今年首次呈献无人机灯光秀，今晚也安排了四场烟火秀，从晚上9点到午夜分阶段燃放，总时长达35分钟，是我国今年历时最长的跨年烟火汇演。
 
@@ -596,123 +232,13 @@ Close Modal Dialog This is a modal window. This modal can be closed by pressing 
 
 滨海湾一带还安排了一系列庆祝活动，包括现场音乐演出和灯光投影秀。
 
-邻里社区同样洋溢着节庆气氛。
-
 人民协会举办的跨年活动吸引不少民众参与。傍晚时分，已有民众陆续来到榜鹅综合社区中心，准备同家人和朋友共度跨年夜。
 
 有居民表示：“我觉得能和熟悉的人，平日常见面的街坊邻居一起迎接新年，是件很美好的事。”
 
 现场将在午夜时分呈献烟火汇演和LED灯光表演，为跨年庆祝活动掀起高潮。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div>
-
-每日接收头条新闻内容
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=800&ssl=1&quality=75"></div>
-
-一机在手，掌握天下事
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=800&ssl=1&quality=75"></div>
-
-天天送上精选好内容！
-
-1m 4s
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/1798726560-image.jpg?w=800&ssl=1&quality=75"></div>
-
-1m 8s
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/1798722615-image.jpg?w=800&ssl=1&quality=75"></div>
-
-50s
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/1798715726-image.jpg?w=800&ssl=1&quality=75"></div>
-
-49s
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/1798715114-image.jpg?w=800&ssl=1&quality=75"></div>
-
-* 东南亚
-
-31/12/2026 05:12
-
-5
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/web.png?w=800&ssl=1&quality=75"></div>
-
-30/12/2026 03:17
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/16/screenshot-2026-08-16-091107.png?w=800&ssl=1&quality=75"></div>
-
-* 新加坡
-
-31/12/2026 00:29
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/flash%20flood%20rainy%20weather%20dec%202025.png?w=800&ssl=1&quality=75"></div>
-
-29/12/2026 23:45
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/heavy_traffic_at_woodlands_checkpoint.png?w=800&ssl=1&quality=75"></div>
-
-30/12/2026 08:55
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/the_carpet_in_terminal_4_features_the_orchid_petal_which_is_a_design_that_perpetuates_throughout_the_terminal.jpg?w=800&ssl=1&quality=75"></div>
-
-* 中港台
-
-31/12/2026 00:19
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/canva_72.png?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 18:00
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/image_0.png?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 22:56
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/21_77.jpg?w=800&ssl=1&quality=75"></div>
-
-* 国际
-
-31/12/2026 21:56
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/web_5.png?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 20:48
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/1798715111-image.jpg?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 21:52
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/08/6282587966735584416.jpg?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 22:52
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/web_6.png?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 22:55
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_HS_seg1_thumb.jpg?w=800&ssl=1&quality=75"></div>
-
-精选内容速递，时时刻刻掌握最新动态。
-
-- [x] 8world
-
-- [x] vibes by 8world
-
-<div align="center"><img src="https://i0.wp.com/www.8world.com/themes/custom/mc_8world_theme/images/logo/8world-logo.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/onecms-res.cloudinary.com/image/upload/applestore.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/onecms-res.cloudinary.com/image/upload/googleplay.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/onecms-res.cloudinary.com/image/upload/huaweistore_0.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/13/8world_app_dark.png?w=800&ssl=1&quality=1"></div>
-
-Mediacorp News Group © 2026
-
-✓
+標籤：countdown、跨年倒数、新年、kallang、marina bay
 
 
 ---
@@ -774,8 +300,6 @@ Mediacorp News Group © 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F2026-12-31t150723z_1276405816_rc22jpay94zr_rtrmadp_3_new-year-thailand-fireworks.jpg%3Fitok%3DU_A4JkWN&q=75"></div><p align="center"><em>人们在泰国曼谷考山路的跨年夜拍照留念。（图：路透社）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fap26365506508572.jpg%3Fitok%3DygUS-vWs&q=75"></div><p align="center"><em>台湾台北市政府大楼前的2027台北跨年庆祝活动。（图：美联社）</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fweb_8.png%3Fitok%3Dn8N7GSd2&q=75"></div><p align="center"><em>无人机在泰国曼谷的大皇宫上空组成了“2027新年快乐”的字样。（图：路透社）</em></p>
 
 韩国最具代表性的新年庆祝活动，是在首尔市中心历史悠久的普信阁（Bosingak Pavilion）举行敲钟仪式。
@@ -784,7 +308,13 @@ Mediacorp News Group © 2026
 
 《香港01》报道，香港在维多利亚港举办历来规模最大的跨年倒数烟花汇演。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fap26365506508572.jpg%3Fitok%3DssFt0vj2&q=75"></div>
+
+台湾台北市政府大楼前的2027台北跨年庆祝活动。（图：美联社）
+
 在台湾，多个县市将通过烟花秀及演唱会迎接新年；台北地标101大楼也照往例，举办历时约六分钟的跨年烟火汇演。新北淡水的烟花表演时长全台最长，预计长达13分钟14秒。
+
+相对较迟迎接新年的印度尼西亚则在巴厘岛举行跨年游行，泰国曼谷则在大皇宫上空举行无人机表演。
 
 標籤：跨年倒数、New Year's Eve countdown、倒数活动、烟花秀、fireworks
 
@@ -792,121 +322,21 @@ Mediacorp News Group © 2026
 ---
 ### 加冷跨年倒数活动人潮渐增 警方关闭两个区域
 
-*2026-12-31 21:44*
+*2026-12-31 21:44｜8world*
 
-摘要：[x] 简体 繁体
+摘要：加冷跨年倒数活动人潮不断增加，警方已暂时关闭水上活动中心和体育城河滨走道一带两个区域，以确保公众安全，避免人群过度拥挤。
+
+警方今晚（31日）8点31分发布首则人潮情况通报，关闭水上活动中心周边区域，随后在晚上9点10分宣布进一步关闭体育城河滨走道周边区域。
+
+警方吁请公众避开上述两个区域，并通过警方Facebook专页或滨海湾和加冷的人潮监测网站，查询最新人潮和通道关闭情况，再规划行程。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-Edition:
-
-8world
-
-- [x] 简体 繁体
-
-- [x]
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/icons/dark_mode_toggle_icon.svg"></div>
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/icons/light_mode_toggle_icon.svg"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/03/25/sns_facebook_icn_white.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/telegram.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/webee.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/instagram.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/tictok.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/youtubr.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/08/27/whatsapp_white.png?w=800&ssl=1&quality=75"></div>
-
-可以玩游戏啦
-
-<div align="center"><img src="https://vibes.8world.com/images/weather/weather-Cloudy-blue.svg"></div>
-
-<div align="center"><img src="https://vibes.8world.com/images/weather/weather-Cloudy-white.svg"></div>
-
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/white_search_icn.svg"></div>
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/sticky-logo-news-white.svg"></div>
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-sticky-logo-vibes.svg"></div>
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-sticky-logo-soyoung.svg"></div>
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-分钟
-
-此音频由AI生成
-
-词典
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/black_dictionary_icn.svg"></div>
-
-字号
-
-* 极小 * 小 * 中 * 大 * 特大
-
-收藏 分享
-
-8world Whatsapp
-
-8world Facebook
-
-8world Telegram
-
-8world Wechat
-
-8world Twitter
-
-8world Weibo
-
-UH-OH! 难免有故障。请稍后再试。
-
-* 新加坡
-
-* 发布: 31 Dec 2026 21:52 * 更新: 1小时前
-
-点选设定，提升 Google搜索功能。知道了
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/kallang_crowd.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fkallang_crowd.png%3Fitok%3DFlkPGppG&q=75"></div>
 
 加冷跨年倒数活动人潮涌现，警方为确保公众安全，已暂时关闭水上活动中心和体育城河滨走道一带的通道。（图：Facebook/新加坡警察部队）
-
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-点击文内词语，看词语解释、发音及翻译
-
-收藏 收藏
-
-分享
 
 大批民众涌入加冷一带参加跨年倒数活动，警方为确保公众安全和避免人群过度拥挤，已暂时关闭水上活动中心和体育城河滨走道一带两个区域。
 
@@ -916,69 +346,7 @@ UH-OH! 难免有故障。请稍后再试。
 
 警方吁请公众避开上述两个区域，并通过警方的Facebook专页或上网查询最新人潮和通道关闭情况，再规划行程。
 
-滨海湾： https://go.gov.sg/crowd-at-marina-bay
-
-加冷： https://go.gov.sg/crowd-at-the-kallang
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div>
-
-每日接收头条新闻内容
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=800&ssl=1&quality=75"></div>
-
-一机在手，掌握天下事
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=800&ssl=1&quality=75"></div>
-
-天天送上精选好内容！
-
-1m 4s
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/1798726560-image.jpg?w=800&ssl=1&quality=75"></div>
-
-1m 8s
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/1798722615-image.jpg?w=800&ssl=1&quality=75"></div>
-
-50s
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/1798715726-image.jpg?w=800&ssl=1&quality=75"></div>
-
-49s
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/1798715114-image.jpg?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 18:00
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/image_0.png?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 22:56
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/21_77.jpg?w=800&ssl=1&quality=75"></div>
-
-* 国际
-
-31/12/2026 21:56
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/web_5.png?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 20:48
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/1798715111-image.jpg?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 21:52
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/08/6282587966735584416.jpg?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 22:52
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/web_6.png?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 22:55
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_HS_seg1_thumb.jpg?w=800&ssl=1&quality=75"></div>
-
-精选内容速递，时时刻刻掌握最新动态。
+標籤：加冷、kallang、跨年倒数活动、countdown、水上活动中心、Water Sports Centre、体育城河滨走道、Stadium Riverside Walk
 
 
 ---
@@ -1032,299 +400,31 @@ MHC和合作伙伴正通过电邮通知可能受影响的会员，说明涉及�
 ---
 ### 海指全年上涨4.3% 分析师：明年股市波动或加剧
 
-*2026-12-31 21:33*
+*2026-12-31 21:33｜黄秋怡*
 
-摘要：[x] 简体 繁体
+摘要：今天（31日）是2026年股市的最后一个交易日，海指闭市报4846.56点，比去年底高出4.3%。
+
+受访分析师预计，明年股市波动可能进一步加剧，美国利率走势和政局将是风险因素，海指能否重返5000点也有赖于亚洲股市整体表现。
+
+人工智能股明年或不再一枝独秀，能源、公用事业和网络安全等板块有望受到投资者青睐，市场避险情绪升温也可能带动资金流向其他地方。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-Edition:
+今天（31日）是2026年股市的最后一个交易日，海指闭市报4846.56点，比去年底高出4.3%。 受访分析师预计，明年股市波动可能进一步加剧。除了美国利率走势和政治局势，人工智能发展持续受到市场关注。 不过，与人工智能相关的科技股未必继续一枝独秀，为人工智能发展提供支持的能源和公用事业等板块，有望成为新的投资热点。
 
-8world
+海指今年从年初的4600多点，一路攀升至9月4日的5800多点，创下历史新高。不过，随着三大银行股从高位回落，年底比历史高位低近17%。 辉立证券首席股票经纪谭莹莹接受《8视界新闻网》采访时，以“大起大落”形容今年的股市表现。 她指出，人工智能投资热潮带动全球科技股上涨，但中东战事引发能源危机、国际油价飙升，以及美国加息等因素，为市场带来压力，第四季的影响尤其明显。 大华继显财富管理董事吴添福则指出，尽管本地和美国股市今年整体仍取得增长，但股市从高位回落，影响了投资者的信心。 吴添福说，过去也曾出现股市涨幅不如今年、走势却相对平稳的情况。今年市场波动较大，让一些投资者更明显地感受到股市下跌的压力。
 
-- [x] 简体 繁体
+展望2027年，谭莹莹认为，本地股市仍有上涨空间，但市场波动可能比今年更大。 谭莹莹认为，除了国际局势和经济环境的不确定性，人工智能发展也改变了金融市场的运作方式。随着不同人工智能模型不断提升分析和处理信息的速度，金融市场对消息的反应也变得更加迅速。 这意味着，市场在更短的时间内就可能出现较大的价格波动，投资者也需要适应这样的变化。 谭莹莹也提醒，美国政局是明年值得关注的风险因素。民主党和共和党之间的分歧可能加剧政策的不确定性，包括影响美国政府推进开支相关的议案。 加上市场预期美国明年可能进一步加息，投资成本提高，也可能使投资者更加谨慎。
 
-- [x]
+人工智能的热潮也带动今年的半导体及相关科技股上涨。不过，随着科技企业不断扩大资本开支，市场开始审视巨额投资能否带来预期回报，以及相关企业的盈利能否支撑股价。 谭莹莹认为，人工智能明年仍将是市场的关注点，但与人工智能相关的股票过去几年涨得太快，一些公司的股票可能经历调整。市场也会重新评估股价是否与企业的实际盈利相符，部分资金可能转向其他行业。 她指出，人工智能发展离不开大量能源和基础设施，因此能源、公用事业等支持人工智能发展的板块，有望受到更多投资者关注。 至于本地半导体股，谭莹莹认为，其走势仍将在很大程度上受到美国科技股表现的影响。美国对晶片出口的管制措施，也可能对本地部分半导体企业带来压力。 吴添福则认为，目前大型科技企业仍持续采购晶片，只要这些企业继续投入资金发展人工智能，晶片需求就有望获得支撑。 除了人工智能及相关产业，吴添福认为，随着网络攻击事件频发，企业和个人对网络安全服务的需求增加，可能为相关企业带来更多机遇。 另一方面，如果明年市场风险升高，投资者的避险情绪升温，资金可能转向医疗保健和必需消费品等防御性板块。
 
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/icons/dark_mode_toggle_icon.svg"></div>
+市场年初原本预期美国会降息，但持续的通胀压力促使美国联邦储备局加息，本月进一步将基准利率调高到4%至4.25%。美国10年期国债收益率也已超过5%。 谭莹莹指出，美国国债收益率攀升，是今年本地银行股面对下行压力的原因之一。如果美债收益率明年继续走高，银行持有的部分债券市值可能下跌，银行股也可能继续承受压力。 不过，她对本地三大银行仍有信心，认为全年业绩和股息有望为股价提供支撑。 另一方面，吴添福指出，从过去30年的市场表现来看，当美国10年期国债收益率超过5%时，股市往往会出现较大的波动。 他也提醒，高利率对房地产企业和房地产投资信托的影响，可能随着原有贷款陆续到期而进一步显现。 吴添福说：“部分企业目前仍享有之前取得的低息贷款，一旦贷款到期，需要以更高的利率重新融资，不仅可能增加利息开支，也可能影响股价和投资者的回报。”
 
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/icons/light_mode_toggle_icon.svg"></div>
+展望明年的股市，谭莹莹认为，5000点将是海指的重要心理关口。 谭莹莹指出，本地股市明年仍有上涨空间，但如果美国进一步加息，海指短期内恐怕难以重返5000点。能否突破这一关口，除了取决于本地市场，也有赖于亚洲股市的整体表现。 她也说，随着利率上升，投资者面对的房贷、车贷等债务负担可能加重，可用于投资的资金可能减少。因此，明年流入股市的资金未必会像今年那么踊跃。 不过，我国持续推动的股市改革，将为本地市场带来新的发展机会。 政府今年将证券市场发展计划的规模从50亿元扩大至65亿元。截至9月底，金融管理局已向14家资产管理公司分配54亿元资金。 新加坡交易所从今年10月起，将包括三大银行股在内的首批11只股票的最低交易单位，从100股减至10股，降低散户的投资门槛。 谭莹莹认为，政府对本地股市的扶持，有助吸引过去对本地股市兴趣不大的投资者重新入场，也带动其他市场参与者进场。 新交所最新数据显示，截至本月28日，日均交易额至少达到500万元的上市股票共有56只，比去年增加13只，比两年前增加六成，反映更多股票的交易变得活跃。 不过，吴添福指出，尽管金管局推出的投资计划有助提振市场情绪，但部分中小型上市公司的股价今年并没有明显起色，有些甚至出现下跌。 明年可能面对更加剧烈的市场波动，两名分析师建议，投资者放眼长远，不要因为短期新闻或股价涨跌而轻易改变投资策略。 谭莹莹也提醒，投资者应更加了解所投资企业的基本面和盈利状况，避免盲目跟风，也不宜将资金过度集中在单一板块。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/03/25/sns_facebook_icn_white.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/telegram.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/webee.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/instagram.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/tictok.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/youtubr.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/08/27/whatsapp_white.png?w=800&ssl=1&quality=75"></div>
-
-可以玩游戏啦
-
-<div align="center"><img src="https://www.8world.com/images/weather/weather-Cloudy-blue.svg"></div>
-
-<div align="center"><img src="https://www.8world.com/images/weather/weather-Cloudy-white.svg"></div>
-
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/white_search_icn.svg"></div>
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/sticky-logo-news-white.svg"></div>
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-sticky-logo-vibes.svg"></div>
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-sticky-logo-soyoung.svg"></div>
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-分钟
-
-此音频由AI生成
-
-词典
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/black_dictionary_icn.svg"></div>
-
-字号
-
-* 极小 * 小 * 中 * 大 * 特大
-
-收藏 分享
-
-UH-OH! 难免有故障。请稍后再试。
-
-* 新加坡
-
-* 文: 黄秋怡
-
-* 发布: 31 Dec 2026 21:34 * 更新: 21分钟前
-
-点选设定，提升 Google搜索功能。知道了
-
-/
-
-Error Code: VIDEO_CLOUD_ERR_UNKNOWN
-
-Session ID: 2026-12-31:3c3e1f5f1c99de1cb122c75f Player Element ID: vjs_video_6410351112112
-
-OK
-
-Close Modal Dialog This is a modal window. This modal can be closed by pressing the Escape key or activating the close button.
-
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-点击文内词语，看词语解释、发音及翻译
-
-收藏 收藏
-
-分享
-
-今天（31日）是2026年股市的最后一个交易日，海指闭市报4846.56点，比去年底高出4.3%。
-
-受访分析师预计，明年股市波动可能进一步加剧。除了美国利率走势和政治局势，人工智能发展持续受到市场关注。
-
-不过，与人工智能相关的科技股未必继续一枝独秀，为人工智能发展提供支持的能源和公用事业等板块，有望成为新的投资热点。
-
-海指今年从年初的4600多点，一路攀升至9月4日的5800多点，创下历史新高。不过，随着三大银行股从高位回落，年底比历史高位低近17%。
-
-辉立证券首席股票经纪谭莹莹接受《8视界新闻网》采访时，以“大起大落”形容今年的股市表现。
-
-她指出，人工智能投资热潮带动全球科技股上涨，但中东战事引发能源危机、国际油价飙升，以及美国加息等因素，为市场带来压力，第四季的影响尤其明显。
-
-大华继显财富管理董事吴添福则指出，尽管本地和美国股市今年整体仍取得增长，但股市从高位回落，影响了投资者的信心。
-
-吴添福说，过去也曾出现股市涨幅不如今年、走势却相对平稳的情况。今年市场波动较大，让一些投资者更明显地感受到股市下跌的压力。
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-logo-news-black.svg"></div>
-
-展望2027年，谭莹莹认为，本地股市仍有上涨空间，但市场波动可能比今年更大。
-
-谭莹莹认为，除了国际局势和经济环境的不确定性，人工智能发展也改变了金融市场的运作方式。随着不同人工智能模型不断提升分析和处理信息的速度，金融市场对消息的反应也变得更加迅速。
-
-这意味着，市场在更短的时间内就可能出现较大的价格波动，投资者也需要适应这样的变化。
-
-谭莹莹也提醒，美国政局是明年值得关注的风险因素。民主党和共和党之间的分歧可能加剧政策的不确定性，包括影响美国政府推进开支相关的议案。
-
-加上市场预期美国明年可能进一步加息，投资成本提高，也可能使投资者更加谨慎。
-
-人工智能的热潮也带动今年的半导体及相关科技股上涨。不过，随着科技企业不断扩大资本开支，市场开始审视巨额投资能否带来预期回报，以及相关企业的盈利能否支撑股价。
-
-谭莹莹认为，人工智能明年仍将是市场的关注点，但与人工智能相关的股票过去几年涨得太快，一些公司的股票可能经历调整。市场也会重新评估股价是否与企业的实际盈利相符，部分资金可能转向其他行业。
-
-她指出，人工智能发展离不开大量能源和基础设施，因此能源、公用事业等支持人工智能发展的板块，有望受到更多投资者关注。
-
-至于本地半导体股，谭莹莹认为，其走势仍将在很大程度上受到美国科技股表现的影响。美国对晶片出口的管制措施，也可能对本地部分半导体企业带来压力。
-
-吴添福则认为，目前大型科技企业仍持续采购晶片，只要这些企业继续投入资金发展人工智能，晶片需求就有望获得支撑。
-
-除了人工智能及相关产业，吴添福认为，随着网络攻击事件频发，企业和个人对网络安全服务的需求增加，可能为相关企业带来更多机遇。
-
-另一方面，如果明年市场风险升高，投资者的避险情绪升温，资金可能转向医疗保健和必需消费品等防御性板块。
-
-市场年初原本预期美国会降息，但持续的通胀压力促使美国联邦储备局加息，本月进一步将基准利率调高到4%至4.25%。美国10年期国债收益率也已超过5%。
-
-谭莹莹指出，美国国债收益率攀升，是今年本地银行股面对下行压力的原因之一。如果美债收益率明年继续走高，银行持有的部分债券市值可能下跌，银行股也可能继续承受压力。
-
-不过，她对本地三大银行仍有信心，认为全年业绩和股息有望为股价提供支撑。
-
-另一方面，吴添福指出，从过去30年的市场表现来看，当美国10年期国债收益率超过5%时，股市往往会出现较大的波动。
-
-他也提醒，高利率对房地产企业和房地产投资信托的影响，可能随着原有贷款陆续到期而进一步显现。
-
-吴添福说：“部分企业目前仍享有之前取得的低息贷款，一旦贷款到期，需要以更高的利率重新融资，不仅可能增加利息开支，也可能影响股价和投资者的回报。”
-
-展望明年的股市，谭莹莹认为，5000点将是海指的重要心理关口。
-
-谭莹莹指出，本地股市明年仍有上涨空间，但如果美国进一步加息，海指短期内恐怕难以重返5000点。能否突破这一关口，除了取决于本地市场，也有赖于亚洲股市的整体表现。
-
-她也说，随着利率上升，投资者面对的房贷、车贷等债务负担可能加重，可用于投资的资金可能减少。因此，明年流入股市的资金未必会像今年那么踊跃。
-
-不过，我国持续推动的股市改革，将为本地市场带来新的发展机会。
-
-政府今年将证券市场发展计划的规模从50亿元扩大至65亿元。截至9月底，金融管理局已向14家资产管理公司分配54亿元资金。
-
-新加坡交易所从今年10月起，将包括三大银行股在内的首批11只股票的最低交易单位，从100股减至10股，降低散户的投资门槛。
-
-谭莹莹认为，政府对本地股市的扶持，有助吸引过去对本地股市兴趣不大的投资者重新入场，也带动其他市场参与者进场。
-
-新交所最新数据显示，截至本月28日，日均交易额至少达到500万元的上市股票共有56只，比去年增加13只，比两年前增加六成，反映更多股票的交易变得活跃。
-
-不过，吴添福指出，尽管金管局推出的投资计划有助提振市场情绪，但部分中小型上市公司的股价今年并没有明显起色，有些甚至出现下跌。
-
-明年可能面对更加剧烈的市场波动，两名分析师建议，投资者放眼长远，不要因为短期新闻或股价涨跌而轻易改变投资策略。
-
-谭莹莹也提醒，投资者应更加了解所投资企业的基本面和盈利状况，避免盲目跟风，也不宜将资金过度集中在单一板块。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div>
-
-每日接收头条新闻内容
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=800&ssl=1&quality=75"></div>
-
-一机在手，掌握天下事
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=800&ssl=1&quality=75"></div>
-
-天天送上精选好内容！
-
-1m 4s
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/1798726560-image.jpg?w=800&ssl=1&quality=75"></div>
-
-1m 8s
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/1798722615-image.jpg?w=800&ssl=1&quality=75"></div>
-
-50s
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/1798715726-image.jpg?w=800&ssl=1&quality=75"></div>
-
-49s
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/1798715114-image.jpg?w=800&ssl=1&quality=75"></div>
-
-* 新加坡
-
-31/12/2026 01:39
-
-5
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/22/grab_20261022_105659_742_0.jpg?w=800&ssl=1&quality=75"></div>
-
-30/12/2026 09:50
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/10/whatsapp_image_2026-09-10_at_23.56.35.jpeg?w=800&ssl=1&quality=75"></div>
-
-30/12/2026 22:28
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/spf_police_logo.jpeg?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 05:00
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/mddi_02.jpeg?w=800&ssl=1&quality=75"></div>
-
-30/12/2026 04:41
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/06/school_bus_1.jpg?w=800&ssl=1&quality=75"></div>
-
-29/12/2026 22:25
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/09/30/vlcsnap-2022-09-30-09h29m16s624.jpg?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 18:00
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/image_0.png?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 22:56
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/21_77.jpg?w=800&ssl=1&quality=75"></div>
-
-* 国际
-
-31/12/2026 21:56
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/web_5.png?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 20:48
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/1798715111-image.jpg?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 21:52
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/08/6282587966735584416.jpg?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 22:52
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/web_6.png?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 22:55
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_HS_seg1_thumb.jpg?w=800&ssl=1&quality=75"></div>
-
-精选内容速递，时时刻刻掌握最新动态。
-
-- [x] 8world
-
-- [x] vibes by 8world
-
-<div align="center"><img src="https://i0.wp.com/www.8world.com/themes/custom/mc_8world_theme/images/logo/8world-logo.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/onecms-res.cloudinary.com/image/upload/applestore.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/onecms-res.cloudinary.com/image/upload/googleplay.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/onecms-res.cloudinary.com/image/upload/huaweistore_0.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/13/8world_app_dark.png?w=800&ssl=1&quality=1"></div>
-
-Mediacorp News Group © 2026
-
-✓
+標籤：全球股市、新加坡股市、亚洲股市、股票、人工智能
 
 
 ---
@@ -1354,19 +454,29 @@ Mediacorp News Group © 2026
 
 *2026-12-31 19:37｜8world*
 
-摘要：[x] 简体 繁体
+摘要：滨海湾跨年倒数活动的人潮逐渐增加，截至晚上11点，警方已封闭金禧桥、鱼尾狮海滨、富丽敦一号海滨、红灯码头广场滨海艺术中心水滨、滨海艺术中心剧院外水滨和滨海湾金沙濒水区多处等十个区域，以确保公众安全，避免人群过度拥挤。
+
+新加坡警察部队今晚（31日）在Facebook更新人潮管控措施，吁请公众避开这十个区域。
+
+警方提醒公众，可通过警方的Facebook专页或滨海湾和加冷的人潮监测网站，查询最新人潮和通道封闭情况，再规划行程。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fmarina_bay_crowd_update_2.jpeg%3Fitok%3DsHTrQEAE&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2FSharp%2520City%2520Map%2520with%2520Blurred%2520Backdrop.png%3Fitok%3DmFpYJSL0&q=75"></div>
 
-警方已封闭金禧桥、鱼尾狮海滨和富丽敦一号三个区域。（图：Facebook/新加坡警察部队）
+截至晚上11点，滨海湾一带已有十个区域暂时关闭。（图：Facebook/新加坡警察部队）
 
 滨海湾跨年倒数活动的人潮逐渐增加，警方已封闭金禧桥（Jubilee Bridge）、鱼尾狮海滨（Merlion Waterfront）和富丽敦一号（One Fullerton）三个区域，以确保公众安全，避免人群过度拥挤。
 
 新加坡警察部队今晚（31日）7点半左右在Facebook发文，吁请公众避开这三个区域。
+
+接近晚上8点，警方更新帖文说，红灯码头广场（Clifford Square）也因人潮拥挤，已经暂时关闭。
+
+在晚上9点左右，警方再次更新帖文说滨海艺术中心水滨（Esplanade Waterfront）和滨海艺术中心剧院外水滨（Theatres on the Bay Waterfront）也因人潮拥挤，已经暂时关闭。
+
+来到晚上11点，警方再度更新帖文表示， 滨海湾金沙濒水区 多处关闭，这包括靠近艺术科学博物馆、靠近 奢侈品牌路易威登门店、以及 靠近“雨眼”（ Rain Oculus ）三个区域，另外滨海湾中央岬 （The Promontory @ Marina Bay）同样关闭。
 
 警方提醒公众，可通过警方的Facebook专页或上网查询最新人潮和通道封闭情况，再规划行程。
 
@@ -1376,115 +486,11 @@ Mediacorp News Group © 2026
 ---
 ### 雨过人潮聚 数千人齐聚圣淘沙迎新年
 
-*2026-12-31 18:49*
-
-Edition:
-
-8world
-
-- [x] 简体 繁体
-
-- [x]
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/icons/dark_mode_toggle_icon.svg"></div>
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/icons/light_mode_toggle_icon.svg"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/03/25/sns_facebook_icn_white.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/telegram.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/webee.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/instagram.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/tictok.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/youtubr.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/08/27/whatsapp_white.png?w=800&ssl=1&quality=75"></div>
-
-可以玩游戏啦
-
-<div align="center"><img src="https://www.8world.com/images/weather/weather-Cloudy-blue.svg"></div>
-
-<div align="center"><img src="https://www.8world.com/images/weather/weather-Cloudy-white.svg"></div>
-
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/white_search_icn.svg"></div>
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/sticky-logo-news-white.svg"></div>
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-sticky-logo-vibes.svg"></div>
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-sticky-logo-soyoung.svg"></div>
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-分钟
-
-此音频由AI生成
-
-词典
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/black_dictionary_icn.svg"></div>
-
-字号
-
-* 极小 * 小 * 中 * 大 * 特大
-
-收藏 分享
-
-UH-OH! 难免有故障。请稍后再试。
-
-* 新加坡
-
-* 发布: 31 Dec 2026 18:58 * 更新: 20分钟前
-
-点选设定，提升 Google搜索功能。知道了
-
-/
-
-Error Code: VIDEO_CLOUD_ERR_UNKNOWN
-
-Session ID: 2026-12-31:ad88607a57a184555c433d65 Player Element ID: vjs_video_6410351995112
-
-OK
-
-Close Modal Dialog This is a modal window. This modal can be closed by pressing the Escape key or activating the close button.
-
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-点击文内词语，看词语解释、发音及翻译
-
-收藏 收藏
-
-分享
+*2026-12-31 18:49｜吕思娴*
 
 随着雨势渐歇，圣淘沙西乐索海滩的人潮逐渐增加，逾千名公众齐聚现场，准备迎接2027年的到来，一起随记者到现场感染热闹气氛。
 
 新传媒跨年特备节目今晚（31日）将在圣淘沙举行，至少有10名粉丝为了见到韩国人气男团SHINee成员泰民，一早8点便抵达会场排队，希望抢占摇滚区的位置，近距离欣赏偶像的演出，同时迎接新年。
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-logo-news-black.svg"></div>
 
 《8视界新闻网》记者下午3点多抵达会场时，已有不少公众在入口处排队等候入场。
 
@@ -1496,8 +502,6 @@ Close Modal Dialog This is a modal window. This modal can be closed by pressing 
 
 两人透露，原本还有另外两名朋友同行，但朋友因下雨而打消了念头。不过，为了见到偶像，两人依然穿上应援服饰，带着周边商品，冒雨赴约。
 
-“如果不是为了他，我就会在家倒数。”
-
 下午4点左右，已有约百名公众在会场入口处排队。
 
 会场原定下午4点开放入场，但由于现场下起倾盆大雨，主办方延迟开放入口处，并让公众先在安检区的遮雨处等候。
@@ -1505,10 +509,6 @@ Close Modal Dialog This is a modal window. This modal can be closed by pressing 
 直到下午4点40分左右雨势转小，公众才陆续通过安检进入会场。
 
 然而天公不作美丝毫没有浇熄公众参与跨年倒数的热情。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/whatsapp_image_2026-12-31_at_5.26.47_pm.jpeg?w=800&ssl=1&quality=75"></div>
-
-原定下午4点入场，因为天气不作美，公众下午4点40分才开始通过安检进入场内。（图：刘伟聪）
 
 林香伲连续三年携同女儿和帮佣，到新传媒跨年特备节目现场迎接新年。对于元旦前夕下雨，她倒是看得很开。
 
@@ -1518,7 +518,7 @@ Close Modal Dialog This is a modal window. This modal can be closed by pressing 
 
 记者观察到，不少粉丝一入场便难掩兴奋之情，也有公众为了跨年派对精心打扮，其中一人更是化身“蜘蛛侠”，前来迎接新年。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/download-179871467200216949484525843957719whatsapp_image_2026-12-31_at_5.21.01_pm.jpeg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fdownload-179871467200216949484525843957719whatsapp_image_2026-12-31_at_5.21.01_pm.jpeg%3Fitok%3Dw4M4yh0x&q=75"></div>
 
 林香伲连续三年携同女儿和帮佣，到新传媒跨年特备节目现场迎接新年。（图：刘伟聪）
 
@@ -1532,115 +532,7 @@ Close Modal Dialog This is a modal window. This modal can be closed by pressing 
 
 午夜12点，圣淘沙西乐索海滩和巴拉湾海滩将同步上演长达10分钟的璀璨烟火秀，迎接2027年的到来。届时，公众还将有机会欣赏首次在我国绽放的“棒棒糖”造型烟火。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div>
-
-每日接收头条新闻内容
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=800&ssl=1&quality=75"></div>
-
-一机在手，掌握天下事
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=800&ssl=1&quality=75"></div>
-
-天天送上精选好内容！
-
-1m 4s
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/1798726560-image.jpg?w=800&ssl=1&quality=75"></div>
-
-1m 8s
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/1798722615-image.jpg?w=800&ssl=1&quality=75"></div>
-
-50s
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/1798715726-image.jpg?w=800&ssl=1&quality=75"></div>
-
-49s
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/1798715114-image.jpg?w=800&ssl=1&quality=75"></div>
-
-* 东南亚
-
-31/12/2026 05:12
-
-5
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/web.png?w=800&ssl=1&quality=75"></div>
-
-30/12/2026 09:08
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/web_5.png?w=800&ssl=1&quality=75"></div>
-
-* 新加坡
-
-29/12/2026 23:45
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/heavy_traffic_at_woodlands_checkpoint.png?w=800&ssl=1&quality=75"></div>
-
-30/12/2026 08:55
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/the_carpet_in_terminal_4_features_the_orchid_petal_which_is_a_design_that_perpetuates_throughout_the_terminal.jpg?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 01:39
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/22/grab_20261022_105659_742_0.jpg?w=800&ssl=1&quality=75"></div>
-
-* 国际
-
-30/12/2026 05:42
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/untitled.png?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 18:00
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/image_0.png?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 22:56
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/21_77.jpg?w=800&ssl=1&quality=75"></div>
-
-* 国际
-
-31/12/2026 21:56
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/web_5.png?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 20:48
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/1798715111-image.jpg?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 21:52
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/08/6282587966735584416.jpg?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 22:52
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/web_6.png?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 22:55
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_HS_seg1_thumb.jpg?w=800&ssl=1&quality=75"></div>
-
-精选内容速递，时时刻刻掌握最新动态。
-
-- [x] 8world
-
-- [x] vibes by 8world
-
-<div align="center"><img src="https://i0.wp.com/www.8world.com/themes/custom/mc_8world_theme/images/logo/8world-logo.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/onecms-res.cloudinary.com/image/upload/applestore.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/onecms-res.cloudinary.com/image/upload/googleplay.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/onecms-res.cloudinary.com/image/upload/huaweistore_0.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/13/8world_app_dark.png?w=800&ssl=1&quality=1"></div>
-
-Mediacorp News Group © 2026
-
-✓
+標籤：新传媒跨年特备节目、新传媒、圣淘沙、倒数活动、跨年倒数活动
 
 
 ---
@@ -1723,38 +615,6 @@ Mediacorp News Group © 2026
 展望新的一年，黄总理说，尽管外部环境仍存在各种不确定因素，新加坡仍有充分理由对未来抱持信心。 在日益动荡、冲突加剧的世界里，人们更加珍视稳定，也更加看重值得信赖的伙伴，而这些正是新加坡的优势。 只要我国继续巩固和发挥这些优势，就能彰显新加坡的独特价值，让小红点继续绽放光芒。 黄总理呼吁国人以坚定的信念迎接新的一年，彼此关怀、同心协力，让新加坡成为更美好的家园。
 
 標籤：黄循财、新年献词、国民服役、亚细安、亚细安60、ASEAN60
-
-
----
-### 黄总理：政府将进一步减轻国人生活负担 加强毕业生就业援助
-
-*2026-12-31 16:43｜8world*
-
-摘要：黄循财总理指出，尽管我国经济表现超出预期，连续三年每年增长至少5%，但经济表现更好，并不意味着每个国人都觉得生活有所改善。
-
-政府将采取更多措施减轻国人眼前的生活负担，也将为应届毕业生提供更多就业帮助。
-
-黄总理说，在推动经济转型的过程中，政府会始终为工友提供支持，并同雇主和工会紧密合作，也会给予应届毕业生更多就业帮助。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fmddi_02.jpeg%3Fitok%3Dfntd3rAk&q=75"></div>
-
-黄循财总理发表新年献词。(图：数码发展及新闻部)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F467c1075-0938-401c-9dec-b531009d231b%2Fimage.jpg%3Ft%3D1798710133%26size%3DMedium&q=75"></div>
-
-黄循财总理表示，政府将采取更多措施减轻国人眼前的生活负担，也将为应届毕业生提供更多就业帮助。总理发表2027年新年献词时说，我国经济表现超出预期，连续三年每年增长至少5%。不过，经济表现更好，并不意味着每个国人都觉得生活有所改善。
-
-政府将采取更多措施减轻国人眼前的生活负担，也将为应届毕业生提供更多就业帮助。黄循财总理指出，尽管我国经济表现超出预期，连续三年每年增长至少5%，但经济表现更好，并不意味着每个国人都觉得生活有所改善。 黄总理发表2027年新年献词时指出，过去一年，国际局势动荡多变，我国面对中东冲突引发的能源价格上涨、跨境烟霾、美国新关税措施，以及先进半导体出口管制收紧等挑战。 我国将继续同美国政府保持建设性沟通，以维护我国的经济利益，同时维持国际社会对新加坡营商环境的信任。 黄总理指出，全球局势仍充满变数，我国不能指望经济一直保持这样的增长速度。 黄总理说：“我知道，许多国人仍感受到生活费上涨的压力。许多家庭担心能否应付日常开销，以及能否为子女提供所需。” 他说，政府在为应对未来挑战做好准备的同时，也会采取更多措施，减轻国人眼前的生活负担。
-
-黄总理指出，我国今年完成了经济策略检讨工作，为经济制定新的发展方向，接下来的重点是将计划化为行动，取得实际成果。 “这项工作刻不容缓。人工智能蕴藏着巨大的潜力。若能在经济和社会各个层面有效运用人工智能，我们就能获得长远的效益，包括提高生产力、改善公共服务，以及提升国人的生活品质。” 不过，人工智能也在改变工作的性质，包括向来帮助年轻人开启职业生涯的入门级职位。加上就业市场开始出现疲弱迹象，难免让人感到不安。 黄总理说，在推动经济转型的过程中，政府会始终为工友提供支持，并同雇主和工会紧密合作，帮助工友掌握新技能、转到新岗位，也会给予应届毕业生更多就业帮助。 政府希望国人继续拥有好工作，在事业上有所发展，收入也能进一步提高。
-
-黄总理说，除了推动经济发展，政府也要巩固社会契约，让国人过上更充实、更安稳的生活。 在教育方面，政府将继续拓宽成功的定义，减少过度的学业竞争，并为学生开拓更多教育途径，让他们有更多空间发掘长处、追求兴趣和发挥潜能，而不是让考试成绩成为衡量学生的唯一标准。 政府也将加强公积金制度，让年长国人在医疗保健和退休生活方面享有更充分的经济保障，尤其是那些在工作期间较少有机会储蓄的国人。
-
-標籤：黄循财、新年献词、公积金、人工智能
 
 
 ---
@@ -2148,121 +1008,23 @@ Mediacorp News Group © 2026
 ---
 ### 印控克什米尔地区严重雪崩 约60人恐凶多吉少
 
-*2026-12-31 21:47*
+*2026-12-31 21:47｜8world*
 
-摘要：[x] 简体 繁体
+印度控制的克什米尔地区发生严重雪崩，至少60人恐怕凶多吉少。综合路透社和法新社报道，事故发生在一个偏远村庄。查谟和克什米尔首席部长奥马尔（Omar Abdullah）在社交平台X发文表示，雪崩造成的实际死亡人数仍有待确认，但种种迹象显示，死亡人数可能在60人左右。印度国家灾害应急部门正调派救援队伍，设法进入这个偏远地区。克什米尔地区遭遇数十年来最强降雪，当地近日已发生多起同恶劣天气有关的事故，造成至少25人死亡。
+
+摘要：印度控制的克什米尔偏远村庄发生严重雪崩，至少60人恐怕遇难。
+
+查谟和克什米尔首席部长说，实际死亡人数仍待确认，但迹象显示可能约60人。
+
+印度国家灾害应急部门正调派救援队进入灾区；当地遭遇数十年来最强降雪，近日恶劣天气事故已导致至少25人死亡。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-Edition:
-
-8world
-
-- [x] 简体 繁体
-
-- [x]
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/icons/dark_mode_toggle_icon.svg"></div>
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/icons/light_mode_toggle_icon.svg"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/03/25/sns_facebook_icn_white.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/telegram.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/webee.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/instagram.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/tictok.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/youtubr.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/08/27/whatsapp_white.png?w=800&ssl=1&quality=75"></div>
-
-可以玩游戏啦
-
-<div align="center"><img src="https://www.8world.com/images/weather/weather-Cloudy-blue.svg"></div>
-
-<div align="center"><img src="https://www.8world.com/images/weather/weather-Cloudy-white.svg"></div>
-
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/white_search_icn.svg"></div>
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/sticky-logo-news-white.svg"></div>
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-sticky-logo-vibes.svg"></div>
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-sticky-logo-soyoung.svg"></div>
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-分钟
-
-此音频由AI生成
-
-词典
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/black_dictionary_icn.svg"></div>
-
-字号
-
-* 极小 * 小 * 中 * 大 * 特大
-
-收藏 分享
-
-UH-OH! 难免有故障。请稍后再试。
-
-* 国际
-
-* 发布: 31 Dec 2026 21:52 * 更新: 16分钟前
-
-点选设定，提升 Google搜索功能。知道了
-
-/
-
-Error Code: VIDEO_CLOUD_ERR_UNKNOWN
-
-Session ID: 2026-12-31:cee9d4cf4037b6109643d7b Player Element ID: vjs_video_6410351699112
-
-OK
-
-Close Modal Dialog This is a modal window. This modal can be closed by pressing the Escape key or activating the close button.
-
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-点击文内词语，看词语解释、发音及翻译
-
-收藏 收藏
-
-分享
-
 印度控制的克什米尔地区发生严重雪崩，至少60人恐怕凶多吉少。
 
 综合路透社和法新社报道，事故发生在一个偏远村庄。
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-logo-news-black.svg"></div>
 
 查谟和克什米尔首席部长奥马尔（Omar Abdullah）在社交平台X发文表示，雪崩造成的实际死亡人数仍有待确认，但种种迹象显示，死亡人数可能在60人左右。
 
@@ -2270,115 +1032,7 @@ Close Modal Dialog This is a modal window. This modal can be closed by pressing 
 
 克什米尔地区遭遇数十年来最强降雪，当地近日已发生多起同恶劣天气有关的事故，造成至少25人死亡。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div>
-
-每日接收头条新闻内容
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=800&ssl=1&quality=75"></div>
-
-一机在手，掌握天下事
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=800&ssl=1&quality=75"></div>
-
-天天送上精选好内容！
-
-1m 4s
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/1798726560-image.jpg?w=800&ssl=1&quality=75"></div>
-
-1m 8s
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/1798722615-image.jpg?w=800&ssl=1&quality=75"></div>
-
-50s
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/1798715726-image.jpg?w=800&ssl=1&quality=75"></div>
-
-49s
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/1798715114-image.jpg?w=800&ssl=1&quality=75"></div>
-
-* 新加坡
-
-30/12/2026 23:57
-
-5
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/untitled_design_23.png?w=800&ssl=1&quality=75"></div>
-
-* 东南亚
-
-31/12/2026 05:12
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/web.png?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 01:15
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/screenshot_2026-12-31_141047.png?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 00:29
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/flash%20flood%20rainy%20weather%20dec%202025.png?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 00:21
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/982540008_122194448282697384_7019282133674178165_n.jpg?w=800&ssl=1&quality=65"></div>
-
-* 中港台
-
-31/12/2026 00:19
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/canva_72.png?w=800&ssl=1&quality=75"></div>
-
-* 新加坡
-
-31/12/2026 18:00
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/image_0.png?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 22:56
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/21_77.jpg?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 21:56
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/web_5.png?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 20:48
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/1798715111-image.jpg?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 21:52
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/08/6282587966735584416.jpg?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 22:52
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/web_6.png?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 22:55
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_HS_seg1_thumb.jpg?w=800&ssl=1&quality=75"></div>
-
-精选内容速递，时时刻刻掌握最新动态。
-
-- [x] 8world
-
-- [x] vibes by 8world
-
-<div align="center"><img src="https://i0.wp.com/www.8world.com/themes/custom/mc_8world_theme/images/logo/8world-logo.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/onecms-res.cloudinary.com/image/upload/applestore.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/onecms-res.cloudinary.com/image/upload/googleplay.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/onecms-res.cloudinary.com/image/upload/huaweistore_0.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/13/8world_app_dark.png?w=800&ssl=1&quality=1"></div>
-
-Mediacorp News Group © 2026
-
-✓
+標籤：克什米尔地区、雪崩
 
 
 ---
@@ -2740,479 +1394,93 @@ Meta四个月前也达成类似的和解。目前全球已有超过20个国家�
 
 
 ---
-### 台湾嘉义传掳人弃尸命案 三人涉案包括两名少年
+### 习近平：中国今年经济料增长4.6% 顺利完成主要发展目标
 
-*2026-12-31 20:28*
+*2026-12-31 20:54｜8world*
 
-摘要：[x] 简体 繁体
+摘要：中国国家主席习近平表示，中国今年顺利完成经济和社会发展主要目标，全年经济预计增长约4.6%，中国经济总量预计达约人民币148万亿元。
+
+习近平称，新的增长动力不断增强，经济结构持续改善，民生保障也有所加强。
+
+习近平称，明年中共将召开二十一次全国代表大会，并将坚持稳中求进、维护社会稳定。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-Edition:
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fscreenshot_2026-12-31_205542.png%3Fitok%3Dw4ak_pZA&q=75"></div>
 
-8world
+中国国家主席习近平今天（31日）在全国政协新年茶话会上发表讲话。（图：新华网）
 
-- [x] 简体 繁体
+中国国家主席习近平表示，中国今年顺利完成经济和社会发展的主要目标，预计全年经济增长4.6%左右，经济总量达到人民币约148万亿元。
 
-- [x]
+《新华社》报道，习近平今天（31日）在全国政协新年茶话会上发表讲话时指出，过去一年，中国经济稳健发展，新的增长动力不断增强，经济结构持续改善，民生保障也有所加强。
 
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/icons/dark_mode_toggle_icon.svg"></div>
+展望明年，习近平指出，中国共产党将召开第二十一次全国代表大会，这是中国政治生活中的一件大事。
 
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/icons/light_mode_toggle_icon.svg"></div>
+他强调，中国将继续坚持稳中求进的方针，推动经济持续向好发展，同时维护社会和谐稳定。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/03/25/sns_facebook_icn_white.png?w=800&ssl=1&quality=75"></div>
+標籤：习近平、全国政协新年茶话会、中国经济
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/telegram.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/webee.png?w=800&ssl=1&quality=75"></div>
+---
+### 台湾嘉义传掳人弃尸命案 三人涉案包括两名少年
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/instagram.png?w=800&ssl=1&quality=75"></div>
+*2026-12-31 20:28｜8world*
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/tictok.png?w=800&ssl=1&quality=75"></div>
+摘要：台湾嘉义发生命案，一名男子疑被强行掳走后持刀杀害，遗体被弃置高雄小港深山山沟。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/youtubr.png?w=800&ssl=1&quality=75"></div>
+警方已查获3名涉案者；2名少年移送少年法院，1名成年被告因涉伤害致死被羁押禁见。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/08/27/whatsapp_white.png?w=800&ssl=1&quality=75"></div>
+据报道，嫌犯拍下犯案过程并在网上流传；警方19日接报调查，遗体20日寻获。
 
-可以玩游戏啦
+本摘要由AI辅助生成，仅供参考
 
-<div align="center"><img src="https://vibes.8world.com/images/weather/weather-Cloudy-blue.svg"></div>
+---
 
-<div align="center"><img src="https://vibes.8world.com/images/weather/weather-Cloudy-white.svg"></div>
-
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/white_search_icn.svg"></div>
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/sticky-logo-news-white.svg"></div>
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-sticky-logo-vibes.svg"></div>
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-sticky-logo-soyoung.svg"></div>
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-分钟
-
-此音频由AI生成
-
-词典
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/black_dictionary_icn.svg"></div>
-
-字号
-
-* 极小 * 小 * 中 * 大 * 特大
-
-收藏 分享
-
-UH-OH! 难免有故障。请稍后再试。
-
-* 中港台
-
-* 发布: 31 Dec 2026 20:32 * 更新: 2小时前
-
-点选设定，提升 Google搜索功能。知道了
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/02/08/istock-523699180.jpg?w=800&ssl=1&quality=75"></div>
-
-示意图。（图：iStock）
-
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-点击文内词语，看词语解释、发音及翻译
-
-收藏 收藏
-
-分享
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F08%2Fistock-523699180.jpg%3Fitok%3DPI5_ddE9&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 台湾嘉义传出命案。受害者据悉从台中南下嘉义与友人相约唱歌后失联，疑似遭人强行掳走并持刀杀害，遗体被弃置在一处深山的山沟。
 
-台湾 TVBS 新闻网报道，当地警方表示已查获涉案的三人，其中包括两名依少年事件处理法移至管辖法院处理的少年，另一名成年被告则因涉及伤害致死罪被羁押禁见。
+台湾新闻网报道，当地警方表示已查获涉案的三人，其中包括两名依少年事件处理法移至管辖法院处理的少年，另一名成年被告则因涉及伤害致死罪被羁押禁见。
 
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-logo-news-black.svg"></div>
-
-死者家属称，受害者在 17 日遭人强行掳走，并于隔天（18 日）清晨遭人持刀杀害，其遗体之后被载往高雄小港并丢弃在山沟里。
+死者家属称，受害者在日遭人强行掳走，并于隔天（日）清晨遭人持刀杀害，其遗体之后被载往高雄小港并丢弃在山沟里。
 
 据报道，嫌犯还将犯案过程拍下，相关影片之后在网络上流传。
 
 影片画面显示，受害者倒卧在柏油路上、浑身是血，仅剩微弱呼吸，并已无法抵抗，但凶嫌仍继续行刺。
 
-死者家属表示，只盼所有真相都能被查清，所有真正涉案的人都能依法惩处，并强调“人可以走了，但公道不能就这样没了“。
+死者家属表示，只盼所有真相都能被查清，所有真正涉案的人都能依法惩处，并强调人可以走了，但公道不能就这样没了。
 
-报道也指，当地警方于 19 日接获通报后，随即派遣警务人员前往调查。检方指出，逝者遗体最终于 20 日被寻获。
+报道也指，当地警方于日接获通报后，随即派遣警务人员前往调查。检方指出，逝者遗体最终于日被寻获。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div>
-
-每日接收头条新闻内容
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=800&ssl=1&quality=75"></div>
-
-一机在手，掌握天下事
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=800&ssl=1&quality=75"></div>
-
-天天送上精选好内容！
-
-1m 4s
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/1798726560-image.jpg?w=800&ssl=1&quality=75"></div>
-
-1m 8s
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/1798722615-image.jpg?w=800&ssl=1&quality=75"></div>
-
-50s
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/1798715726-image.jpg?w=800&ssl=1&quality=75"></div>
-
-49s
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/1798715114-image.jpg?w=800&ssl=1&quality=75"></div>
-
-* 东南亚
-
-31/12/2026 05:12
-
-5
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/web.png?w=800&ssl=1&quality=75"></div>
-
-* 新加坡
-
-31/12/2026 00:21
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/982540008_122194448282697384_7019282133674178165_n.jpg?w=800&ssl=1&quality=65"></div>
-
-31/12/2026 01:39
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/22/grab_20261022_105659_742_0.jpg?w=800&ssl=1&quality=75"></div>
-
-* 中港台
-
-31/12/2026 00:16
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/taiwan.jpg?w=800&ssl=1&quality=75"></div>
-
-30/12/2026 22:28
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/spf_police_logo.jpeg?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 05:00
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/mddi_02.jpeg?w=800&ssl=1&quality=75"></div>
-
-* 新加坡
-
-31/12/2026 18:00
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/image_0.png?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 22:56
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/21_77.jpg?w=800&ssl=1&quality=75"></div>
-
-* 国际
-
-31/12/2026 21:56
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/web_5.png?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 20:48
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/1798715111-image.jpg?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 21:52
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/08/6282587966735584416.jpg?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 22:52
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/web_6.png?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 22:55
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_HS_seg1_thumb.jpg?w=800&ssl=1&quality=75"></div>
-
-精选内容速递，时时刻刻掌握最新动态。
-
-- [x] 8world
-
-- [x] vibes by 8world
-
-<div align="center"><img src="https://i0.wp.com/www.8world.com/themes/custom/mc_8world_theme/images/logo/8world-logo.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/onecms-res.cloudinary.com/image/upload/applestore.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/onecms-res.cloudinary.com/image/upload/googleplay.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/onecms-res.cloudinary.com/image/upload/huaweistore_0.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/13/8world_app_dark.png?w=800&ssl=1&quality=1"></div>
-
-Mediacorp News Group © 2026
-
-✓
+標籤：台湾、Taiwan、嘉义、命案、murder
 
 
 ---
 ### 特朗普签署法案禁中国汽车进入市场 中方：将维护自身权益
 
-*2026-12-31 18:20*
+*2026-12-31 18:20｜8world*
 
-摘要：[x] 简体 繁体
+摘要：特朗普签署《2026年联网汽车安全法案》，禁止中国汽车进入美国市场，禁令至少持续到2042年。
+
+法案涵盖同中国有关联的汽车进口、制造和销售，以及相关汽车技术。
+
+中国强烈不满并坚决反对，批评美国滥用国家安全概念、将经贸问题政治化，并称将维护自身合法权益。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-Edition:
-
-8world
-
-- [x] 简体 繁体
-
-- [x]
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/icons/dark_mode_toggle_icon.svg"></div>
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/icons/light_mode_toggle_icon.svg"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/03/25/sns_facebook_icn_white.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/telegram.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/webee.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/instagram.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/tictok.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/16/youtubr.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/08/27/whatsapp_white.png?w=800&ssl=1&quality=75"></div>
-
-可以玩游戏啦
-
-<div align="center"><img src="https://vibes.8world.com/images/weather/weather-Cloudy-blue.svg"></div>
-
-<div align="center"><img src="https://vibes.8world.com/images/weather/weather-Cloudy-white.svg"></div>
-
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/white_search_icn.svg"></div>
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/sticky-logo-news-white.svg"></div>
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-sticky-logo-vibes.svg"></div>
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-sticky-logo-soyoung.svg"></div>
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-分钟
-
-此音频由AI生成
-
-词典
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/black_dictionary_icn.svg"></div>
-
-字号
-
-* 极小 * 小 * 中 * 大 * 特大
-
-收藏 分享
-
-UH-OH! 难免有故障。请稍后再试。
-
-* 中港台
-
-* 发布: 31 Dec 2026 18:46 * 更新: 20分钟前
-
-点选设定，提升 Google搜索功能。知道了
-
-/
-
-Error Code: VIDEO_CLOUD_ERR_UNKNOWN
-
-Session ID: 2026-12-31:af9f2f9420ba848767935b64 Player Element ID: vjs_video_6410352174112
-
-OK
-
-Close Modal Dialog This is a modal window. This modal can be closed by pressing the Escape key or activating the close button.
-
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-点击文内词语，看词语解释、发音及翻译
-
-收藏 收藏
-
-分享
-
 针对美国总统特朗普签署法案、禁止中国汽车进入美国市场，中国表达强烈不满和坚决反对，并强调将维护自身合法权益。
 
 中国外交部发言人毛宁今天（31日）在例行记者会上说，美国违背市场经济规律、滥用国家安全概念，将经贸问题政治化和武器化。
-
-<div align="center"><img src="https://www.8world.com/themes/custom/mc_8world_theme/images/logo/new-logo-news-black.svg"></div>
 
 她指出，这种保护主义措施不仅损害美国消费者的利益，也无助于美国产业发展，还会破坏全球供应链的稳定。
 
 较早前，特朗普签署《2026年联网汽车安全法案》，禁止中国汽车进入美国市场，禁令将至少持续到2042年。
 
-法案涵盖同中国有关联的汽车进口、制造和销售，以及相关汽车技术。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div>
-
-每日接收头条新闻内容
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=800&ssl=1&quality=75"></div>
-
-一机在手，掌握天下事
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=800&ssl=1&quality=75"></div>
-
-天天送上精选好内容！
-
-1m 4s
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/1798726560-image.jpg?w=800&ssl=1&quality=75"></div>
-
-1m 8s
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/1798722615-image.jpg?w=800&ssl=1&quality=75"></div>
-
-50s
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/1798715726-image.jpg?w=800&ssl=1&quality=75"></div>
-
-49s
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/1798715114-image.jpg?w=800&ssl=1&quality=75"></div>
-
-* 新加坡
-
-31/12/2026 01:15
-
-5
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/screenshot_2026-12-31_141047.png?w=800&ssl=1&quality=75"></div>
-
-29/12/2026 23:45
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/heavy_traffic_at_woodlands_checkpoint.png?w=800&ssl=1&quality=75"></div>
-
-* 中港台
-
-30/12/2026 10:37
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/web_7.png?w=800&ssl=1&quality=75"></div>
-
-* 东南亚
-
-30/12/2026 03:17
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/16/screenshot-2026-08-16-091107.png?w=800&ssl=1&quality=75"></div>
-
-30/12/2026 23:57
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/untitled_design_23.png?w=800&ssl=1&quality=75"></div>
-
-* 国际
-
-30/12/2026 23:06
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/ap26352391340193.jpg?w=800&ssl=1&quality=75"></div>
-
-* 新加坡
-
-31/12/2026 18:00
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/image_0.png?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 22:56
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/21_77.jpg?w=800&ssl=1&quality=75"></div>
-
-* 国际
-
-31/12/2026 21:56
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/web_5.png?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 20:48
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/1798715111-image.jpg?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 21:52
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/08/6282587966735584416.jpg?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 22:52
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/web_6.png?w=800&ssl=1&quality=75"></div>
-
-31/12/2026 22:55
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_HS_seg1_thumb.jpg?w=800&ssl=1&quality=75"></div>
-
-精选内容速递，时时刻刻掌握最新动态。
-
-- [x] 8world
-
-- [x] vibes by 8world
-
-<div align="center"><img src="https://i0.wp.com/www.8world.com/themes/custom/mc_8world_theme/images/logo/8world-logo.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/onecms-res.cloudinary.com/image/upload/applestore.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/onecms-res.cloudinary.com/image/upload/googleplay.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/onecms-res.cloudinary.com/image/upload/huaweistore_0.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/13/8world_app_dark.png?w=800&ssl=1&quality=1"></div>
-
-Mediacorp News Group © 2026
-
-✓
+標籤：中国汽车、2026年联网汽车安全法案、美国
 
 
 ---
@@ -3464,51 +1732,11 @@ Mediacorp News Group © 2026
 
 
 ---
-### 将乘客行李丢到马路上 香港德士司机被车队永久除名
-
-*2026-12-30 19:05｜8world*
-
-摘要：香港一名德士司机在机场下车区将乘客七件行李抛到马路上，引发争议。
-
-涉事Amigo车队已终止与司机合作，并永久除名；车队称对危害乘客安全或服务不达标行为零容忍。
-
-车队正联系乘客致歉并配合警方和香港运输署调查；运输署提醒司机保持良好服务态度。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2Fweb_1.png%3Fitok%3DWLjo7XPn&q=75"></div>
-
-香港一名德士司机在机场粗暴卸下乘客的七件行李，留下两名女乘客在一旁呆望。（图：香港01/视频截图）
-
-香港一名德士司机在机场下车区将乘客多件行李逐一抛到马路上，引发争议。涉事德士车队证实，已终止与这名司机的合作，并将他永久除名，不再录用。
-
-网上流传的视频显示，司机打开德士后车厢，将七件行李逐一取出并丢到马路上，两名女乘客则站在一旁目睹整个过程。
-
-机场工作人员随后上前了解情况，司机却驾车离开。
-
-香港电台报道， Amigo 车队联合创办人关俊文表示，车队对危害乘客安全或服务素质明显不达标的行为采取 “ 零容忍 “ 态度。
-
-车队正尝试联系受影响的乘客，以跟进事件并致歉，同时配合警方及香港运输署展开调查。
-
-关俊文说，目前尚未详细了解事发原因，涉事司机已加入车队数月，并接受过基本培训。
-
-他指出，车队目前有超过 1000 名司机，绝大多数司机都乐于助人，车队也收到不少乘客对司机服务的赞扬，相信这起事件属于个别案例。
-
-香港运输署已提醒司机保持良好的服务态度，主动协助有需要的乘客。车队也已加强司机培训，并提醒司机若与乘客发生争执，可联系客服团队协助调解。
-
-標籤：Hong Kong、香港、德士司机、taxi driver、行李、luggage
-
-
----
 ### 人工智能投资热潮引发市场忧虑 美股三大指数继续走低
 
 *2026-12-31 07:13｜8world*
 
 美国华尔街股市继续走低。道琼斯工商指数下跌493点，报4万9963点；标准与普尔500指数退低62点，报7331点；反映科技股走势的纳斯达克指数下滑207点，报2万4730点。交易员说，美国太空探索科技公司SpaceX的工程师据报秘密使用Anthropic的人工智能模型，引发市场忧虑人工智能投资热潮能否持续。与此同时，投资者也在消化美国联邦储备局最新公布的会议记录，影响股市表现。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F063_1076544194.jpg%3Fitok%3DliIH4HCz&q=75"></div><p align="center"><em>纽约证券交易所。（图：法新社）</em></p>
 
 道琼斯工商指数下跌493点，报4万9963点；标准与普尔500指数退低62点，报7331点；反映科技股走势的纳斯达克指数下滑207点，报2万4730点。
 

@@ -48,7 +48,7 @@
 
 事發機場關閉約5個小時後，當天晚間已經恢復起降，厄瓜多民航局指出，早在緊急降落之前，機組人員就曾通報，已經完全無法操控飛機，當局也已經成立調查小組，要釐清這架軍機究竟出了什麼問題。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313118021.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313118021.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313118015.jpg&q=1"></div>
 
@@ -78,7 +78,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313118016.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313118015.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313118015.jpg&q=1"></div>
 
 標籤：抗議、蔬菜、鄉親、謝盈盈
 
@@ -124,9 +124,9 @@
 
 也有日本客發文說吃台灣的番薯酥，一片接一片停不下來，還有日本客吃完烤玉米本尊後，還迷上了雲林農會推出的烤玉米粒，炭烤香搭酥脆口感，讓日本旅客來台灣的嘴欲罷不能。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/be/6a/22/c6/be6a22c6595e8a99e68790c061a55ca6.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbe%2F6a%2F22%2Fc6%2Fbe6a22c6595e8a99e68790c061a55ca6.webp&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313118014.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313118014.jpg&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313118011.jpg"></div>
 
@@ -184,7 +184,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612253115886.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117800.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117800.jpg&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117799.jpg"></div>
 
@@ -210,11 +210,11 @@
 
 原本要傳達的交通管制訊息，反而成了民眾猜不透的路口謎題，高公局表示，後續將和南投縣府相關單位會勘，若確認沒有設置必要，就會由高公局負責移除，這面在路口17年的神秘標誌，也可能就此走入歷史。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117830.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117830.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117829.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117829.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612313117835.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612313117835.jpg&q=1"></div>
 
 標籤：交通、標誌、神祕、鳥嘴潭
 
@@ -236,11 +236,11 @@
 
 住宅處提醒，採紙本申請的民眾，請於受理期間填妥申請書及備妥相關文件，於上班時間親送至住宅處住宅服務科（台中市西屯區文心路二段588號行政1館），或以郵寄方式提出申請，申請日期以寄出時郵戳為憑。相關補貼資訊及申辦疑問，可洽諮詢服務專線04-2293-6001。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612293116981.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612293116981.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117830.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612313117838.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612313117838.jpg&q=75"></div>
 
 標籤：台中、補助、租金、育兒
 
@@ -268,7 +268,7 @@
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/04/d0/0b/d4/04d00bd477837fe263d3ac5f6560dc57.webp"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611113099764.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611113099764.jpg&q=1"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612313117866.jpg"></div>
 
@@ -292,11 +292,11 @@
 
 至於綠營，嘉義市立委補選參選人(民)曾錦源說：「希望能夠有機會來第一線國會，透過立法監督。」相較藍白還在喬合不合，民進黨已經拍板由律師曾錦源出戰，嘉義市這個藍白合示範區，2027立委補選，是合還是各走各的，持續受關注。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313118009.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313118009.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313118010.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313118010.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313118008.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313118008.jpg&q=1"></div>
 
 標籤：立委、補選、林昱孜、柯莉絲汀
 
@@ -306,17 +306,17 @@
 
 *2026-12-31 17:30｜華視新聞網*
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/ed/a1/1f/d6/eda11fd63da418ceb434fe8be2b003d2.webp"></div><p align="center"><em>TaiwanPlus英語時事節目《Taiwan Talks》訪印度退役中將</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fed%2Fa1%2F1f%2Fd6%2Feda11fd63da418ceb434fe8be2b003d2.webp&q=75"></div><p align="center"><em>TaiwanPlus英語時事節目《Taiwan Talks》訪印度退役中將</em></p>
 
 TaiwanPlus 旗艦國際時事訪談節目《 Taiwan Talks 》自 2022 年開播以來，已訪談超過 500 位政經領域專家，不僅收視屢創佳績，來賓的國際性與代表性也不斷提升。今年 9 月， 節目 獨家 請到 前 印度陸軍 炮兵署長 尚卡爾（P. R. Shankar ） 中將 ，深入解析印度自製超音速巡弋飛彈布拉莫斯（ BrahMos ）發展過程，及菲律賓、越南、印尼爭相洽購下可能形成的對中海上包圍圈。此外，現任菲律賓國防部長鐵歐多洛（ Gilberto Teodoro ）近日亦透露自己常收看《 Taiwan Talks 》，表示「節目資訊量豐富，且對議題探討得相當深入。」
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/8e/cb/d6/a5/8ecbd6a516c94176c66b8f7472c59113.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F8e%2Fcb%2Fd6%2Fa5%2F8ecbd6a516c94176c66b8f7472c59113.webp&q=75"></div>
 
 《 Taiwan Talks 》關注印太地緣政治議題，邀請台灣及各國學者、專家和政治人物以英語對談，為國際觀眾提供深入理解台海與印太的窗口，包括前美國國防部官員胡振東、淡江大學戰略所副教授黃介正、遠景基金會執行長賴怡忠等，皆為節目常客，近期更兩度邀得曾親自參與「布拉莫斯」飛彈試射的尚卡爾中將。他表示，由於飛行速度高達近 3 馬赫，中國現有軍備均難以攔截此超音速飛彈。而包括印尼、越南、阿聯、沙烏地阿拉伯等多個潛在買主，都正與印度洽談當中；菲律賓更在接收首批飛彈後，和印度進行追加採購協商，以提升對中國軍艦的嚇阻能力。
 
 除在台錄影外，《 Taiwan Talks 》也主動出擊，自 2024 年起陸續赴日本、韓國及菲律賓實地拍攝，參與新加坡「香格里拉對話」及「馬尼拉南海對話」論壇，拓展與各國國際關係及國防安全領域人士的交流。其中，節目團隊曾兩度赴菲律賓，專訪菲國國防部發言人帕蒂亞 - 塔伯路帕（ Francel Margareth Padilla-Taborlupa ）上校、海巡署發言人塔瑞耶拉（ Jay Tarriela ）少將等現役官員，第一手訪談菲國政府如何面對中國灰色衝突手段，將印太區域的重大安全議題帶給全球觀眾。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/fc/92/a9/4d/fc92a94dc7aa3188a6034ef03e4b70cf.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ffc%2F92%2Fa9%2F4d%2Ffc92a94dc7aa3188a6034ef03e4b70cf.webp&q=75"></div>
 
 對於節目多年來持續成長，主持人郭一吟（ Yin Khvat ）深感欣慰。她表示，《 Taiwan Talks 》已逐步改變國際社會對台灣的認知，讓台灣不再只是區域安全議題的討論對象，更成為國際對話中具有公信力與影響力的參與者，甚至能進一步形塑全球對相關議題的討論。她也感性地說：「我是為了台灣而努力做這個節目。」
 
@@ -324,7 +324,7 @@ TaiwanPlus 執行長何國華表示，《 Taiwan Talks 》是 TaiwanPlus 面向�
 
 《 Taiwan Talks 》以台灣為觀察起點，聚焦國際政治、地緣戰略、國家安全、全球經濟及科技發展等重要議題，透過深度訪談、專業分析與多元觀點交鋒，協助國際觀眾理解印太局勢，以及台灣在其中扮演的關鍵角色，讓來自台灣的觀點成為國際公共對話的一環。歡迎至 TaiwanPlus 官網 及《 Taiwan Talks 》YouTube 頻道 收看，掌握印太局勢最新動態。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612273116371.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612273116371.jpg&q=75"></div>
 
 標籤：英語、時事
 
@@ -336,7 +336,7 @@ TaiwanPlus 執行長何國華表示，《 Taiwan Talks 》是 TaiwanPlus 面向�
 
 從小眾精品到日常小奢侈 便利商店精品咖啡以風味創新與跨界聯名帶動浪潮
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/f6/02/da/57/f602da5772475903bae50c49aa5b9b8e.webp"></div><p align="center"><em>圖一、非價格討論與正面話題類型佔比</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff6%2F02%2Fda%2F57%2Ff602da5772475903bae50c49aa5b9b8e.webp&q=75"></div><p align="center"><em>圖一、非價格討論與正面話題類型佔比</em></p>
 
 咖啡已從提神飲品，轉變為日常生活中的儀式感與自我犒賞；便利商店則因取得方便、價格親近，成為許多消費者接觸精品咖啡的入門場域。從近兩年「超商精品咖啡」討論聲量表現可觀察到，2026 年 1–11 月討論筆數達 5,724 筆，較 2025 年同期的 3,837 筆成長約 49%，顯示精品咖啡話題逐漸由小眾圈層擴散到一般消費者的日常討論。
 
@@ -348,7 +348,7 @@ TaiwanPlus 執行長何國華表示，《 Taiwan Talks 》是 TaiwanPlus 面向�
 
 相較全家 Let’s café 單品咖啡的討論多聚焦於特定豆款及品項名稱「阿里山、黃水晶、巴西、堅果」，統一超商CITY PRIMA 精品咖啡更展現豐富且具深度的風味討論，凸顯其在咖啡市場的專業形象與品牌差異化優勢。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/c5/61/23/5b/c561235bb7566594f85a6fe4d14c5a2b.webp"></div><p align="center"><em>圖二、風味相關文字雲</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc5%2F61%2F23%2F5b%2Fc561235bb7566594f85a6fe4d14c5a2b.webp&q=75"></div><p align="center"><em>圖二、風味相關文字雲</em></p>
 
 進一步觀察，從統一超商 CITY PRIMA 精品咖啡的風味討論面向表現可觀察到，網友最常提及「順口不苦」，其次為「果香調性」、「產區處理法」與「層次尾韻」，顯示網友對統一超商 CITY PRIMA的印象，除了好入口，也延伸到果香、產區與層次等精品咖啡的風味語彙。
 
@@ -360,21 +360,21 @@ TaiwanPlus 執行長何國華表示，《 Taiwan Talks 》是 TaiwanPlus 面向�
 
 從統一超商 CITY PRIMA 精品咖啡的聯名討論表現可觀察到，正面內容以「收藏價值」67.0%與「設計質感」53.3%為主，「情緒價值」也占 43.2%，顯示聯名商品不僅是「買來收藏」，也帶出開心、驚喜與心動等情緒連結。由此可見，超商精品咖啡除價格競爭外，也正在發展出以收藏、設計與情緒為核心的多元消費價值。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/61/8c/56/09/618c56093ffd3d4f85238c791820bdef.webp"></div><p align="center"><em>圖三、風味面向雷達圖</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F61%2F8c%2F56%2F09%2F618c56093ffd3d4f85238c791820bdef.webp&q=75"></div><p align="center"><em>圖三、風味面向雷達圖</em></p>
 
 從價格討論、風味口碑到創新飲品與跨界聯名，可以觀察到，超商精品咖啡除了價格競爭，也正發展更多元的消費價值。統一超商 CITY PRIMA 精品咖啡以精品風味為核心，透過創新飲品豐富消費體驗，再以跨界聯名延伸品牌的情緒價值與生活風格，讓消費者選擇一杯咖啡的理由，不再只是優惠。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/70/12/0f/76/70120f76a52a337fc4726e5e8b22b689.webp"></div><p align="center"><em>圖四、聯名正面話題類型佔比</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F70%2F12%2F0f%2F76%2F70120f76a52a337fc4726e5e8b22b689.webp&q=75"></div><p align="center"><em>圖四、聯名正面話題類型佔比</em></p>
 
 分析區間與資料來源：本文分析期間為 2026 年 1 月 1 日至 11 月 30 日。
 
 資料涵蓋：社團、論壇與 Threads 等網友自然討論，統一超商 CITY PRIMA 精品咖啡共 4,438 筆、全家 Let’s café 單品咖啡共 1,613 筆。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117695.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117695.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117694.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117694.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117693.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117693.jpg&q=75"></div>
 
 標籤：精品咖啡
 
@@ -408,11 +408,11 @@ TaiwanPlus 執行長何國華表示，《 Taiwan Talks 》是 TaiwanPlus 面向�
 
 2024帶耶穌2026帶聖母瑪利亞聖方濟各，來自巴西的信眾手抱聖尊，這是他們第三次參加，2017年他們曾帶著遠在巴西，300年來從未踏出國門的黑聖母來台，當時吸引大批民眾關注，這場聯誼會超過，1000家海內外宮廟共襄盛舉，這場世界神明聯誼會，不只有各國神明齊聚，更能看見不同國家的信仰特色。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116886.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116886.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/de/93/93/5b/de93935bb76e08d0a3a77e4232cd5e39.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fde%2F93%2F93%2F5b%2Fde93935bb76e08d0a3a77e4232cd5e39.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117994.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117994.jpg&q=75"></div>
 
 標籤：高雄、佛光山、宗教、宮廟
 
@@ -422,23 +422,23 @@ TaiwanPlus 執行長何國華表示，《 Taiwan Talks 》是 TaiwanPlus 面向�
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/b3/74/04/9c/b374049c4ee736dd81b9972ea131efa3.webp"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
 蔡明翰比對台達電和光寶科優勢並指出，台達電是AI電力基礎建設龍頭，台達電護城河較深且廣，盈餘能見度高；光寶科集中於特定強勢產品，盈餘快速改善但波動較大。他進一步解釋，光寶科因為現在基期低，所以相對比較有成長空間，但波動也會因此變大。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/56/c9/a7/f7/56c9a7f7eb6f129b5b88145d3ae7c7ec.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2Fc9%2Fa7%2Ff7%2F56c9a7f7eb6f129b5b88145d3ae7c7ec.webp&q=75"></div>
 
 從未來預估獲利成長幅度來看，資料顯示，台達電去年EPS成長幅度是70%，2026年再成長77%，甚至到2027年還有58.5%的成長幅度；光寶科2025年EPS成長幅度是27%，2026年成長52%，2027年成長13.5%。以目前的預估來看，長線來看，台達電是較有成長潛力，光寶科則是反映今年營收的成長。
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fa6%2F8e%2F62%2Fed%2Fa68e62ed3eecb00242bc7be362d8b4e1.webp&q=75"></div>
 
@@ -500,11 +500,11 @@ TaiwanPlus 執行長何國華表示，《 Taiwan Talks 》是 TaiwanPlus 面向�
 
 曾經是伸展台上的亮麗焦點，轉身投身公益現場，擔任終身志工，人生軌道進入瑜伽教室，她以不同身分，為生命各階段寫下註記。年齡不是問題，她持續學習，陳淑麗的下半場人生，依舊綻放精彩亮點。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202609/202609263082409.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202609%2F202609263082409.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/0b/92/76/7a/0b92767a8134704bfa00a0d7bbf08908.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F0b%2F92%2F76%2F7a%2F0b92767a8134704bfa00a0d7bbf08908.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fde%2F86%2F33%2Fe0%2Fde8633e0334556af7b0d72b31a8266d1.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fde%2F86%2F33%2Fe0%2Fde8633e0334556af7b0d72b31a8266d1.webp&q=75"></div>
 
 標籤：藝人、明星、瑜珈、華視新聞雜誌、孫越、陳淑麗、反菸、公益
 
@@ -524,11 +524,11 @@ TaiwanPlus 執行長何國華表示，《 Taiwan Talks 》是 TaiwanPlus 面向�
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612303117664.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612303117664.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612303117657.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612303117657.jpg&q=75"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 
@@ -550,8 +550,8 @@ TaiwanPlus 執行長何國華表示，《 Taiwan Talks 》是 TaiwanPlus 面向�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117830.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117830.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117829.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117829.jpg&q=75"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

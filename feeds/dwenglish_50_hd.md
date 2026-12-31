@@ -1,3 +1,13 @@
+### US: Trump signs aviation safety bill after deadly midair collision
+
+*2026-12-31 16:18*
+
+The aviation safety bill is a direct response to a midair collision over the Potomac River near Washington in 2025 that killed all 67 people aboard the two aircraft.
+
+標籤：News
+
+
+---
 ### After US airstrikes, an uneasy calm in Havana
 
 *2026-12-31 15:46*
@@ -173,16 +183,6 @@ It's been a tough year for Chancellor Friedrich Merz. The far-right AfD has long
 *2026-12-31 03:40*
 
 Oscar-winning animator Nick Park is famous for the stop-motion shorts and feature films about cheese-obsessed inventor Wallace and his loyal dog Gromit.
-
-標籤：News
-
-
----
-### France under 'unprecedented' wave of AI-powered cyberattacks — PM
-
-*2026-12-31 01:31*
-
-AI was enabling cyberattacks on an "industrial scale," according to French Prime Minister Sebastien Lecornu. The latest targets were the websites of the French National Assembly and a page on parliamentary elections.
 
 標籤：News
 
