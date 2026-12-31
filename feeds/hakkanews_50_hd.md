@@ -882,7 +882,7 @@ VirusTotal 是一個線上資安檢測平台，可以簡單用來檢查檔案或
 
 高雄內門初二辦桌活動 席開300桌限量預訂 【鍾惠欣／桃園龍潭四縣腔】高雄市內門區素有「總舖師故鄉」美譽，內門區農會結合大年初二回娘家的傳統習俗，以及在地總舖師好手藝，舉辦「初二回娘家呷辦桌」活動，今年邁入第13年。今年活動在內門南海紫竹寺舉行，預計席開300桌，每桌定價8200元。由洪輝雄、吳義雄、李文棧及陳美花等4...
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-30-729477b431ee2adca456e00530913f5b.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-30-729477b431ee2adca456e00530913f5b.webp&q=75"></div>
 
 【鍾惠欣／桃園龍潭四縣腔】高雄市內門區素有「總舖師故鄉」美譽，內門區農會結合大年初二回娘家的傳統習俗，以及在地總舖師好手藝，舉辦「初二回娘家呷辦桌」活動，今年邁入第13年。今年活動在內門南海紫竹寺舉行，預計席開300桌，每桌定價8200元。由洪輝雄、吳義雄、李文棧及陳美花等4名總舖師展現廚藝，推出10道料理，以澎湃佳餚迎接新春。
 
@@ -910,7 +910,7 @@ VirusTotal 是一個線上資安檢測平台，可以簡單用來檢查檔案或
 
 吳德榮：水氣東移各地轉晴 跨年夜起東北風增強轉冷 【宋涵葳／臺中東勢大埔腔】氣象專家吳德榮表示，今、明2天水氣東移，今天北部雨後多雲，其他各地轉晴朗穩定；明天各地晴朗穩定，花東偶有局部短暫降雨的機率，冷空氣減弱，白天北舒適南微熱、各地早晚涼。但明天跨年夜起，東北風增強，大台北地區有短暫雨勢，元旦冷空氣南下氣溫驟降，預估...
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-30-9a08bab58c54f0d498bcdd4f0892edcd.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-30-9a08bab58c54f0d498bcdd4f0892edcd.webp&q=75"></div>
 
 【宋涵葳／臺中東勢大埔腔】氣象專家吳德榮表示，今、明2天水氣東移，今天北部雨後多雲，其他各地轉晴朗穩定；明天各地晴朗穩定，花東偶有局部短暫降雨的機率，冷空氣減弱，白天北舒適南微熱、各地早晚涼。但明天跨年夜起，東北風增強，大台北地區有短暫雨勢，元旦冷空氣南下氣溫驟降，預估溫度最低可達10度以下。明年1月2、3日西半部晴朗穩定、東半部偶有局部短暫雨，白天北台偏冷、中南部舒適，各地早晚很冷。元旦晚、1月2日清晨及1月3日清晨，台北測站將降至攝氏14度以下、符合「大陸冷氣團」定義，竹苗以北部分縣市的平地將降至10度以下。 (中央社)
 
@@ -998,7 +998,7 @@ VirusTotal 是一個線上資安檢測平台，可以簡單用來檢查檔案或
 
 基隆國門廣場辦跨年市集、虎仔山放煙火 【戴君儒／新竹竹北海陸腔】基隆市文化觀光局今天指出，31日下午5時起，於國門廣場推出跨年特色市集，預計集結特色美食及文創商品攤位，還有趣味闖關活動；1月1日0時起在虎仔山施放長達6分鐘煙火。邀請全國民眾相約基隆，共同迎接嶄新的一年。基隆市長謝國樑表示，今年透過煙火展演、特色市集及趣...
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-30-d49a648e260b8a831de1fd6fff679faf.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-30-d49a648e260b8a831de1fd6fff679faf.webp&q=75"></div>
 
 【戴君儒／新竹竹北海陸腔】基隆市文化觀光局今天指出，31日下午5時起，於國門廣場推出跨年特色市集，預計集結特色美食及文創商品攤位，還有趣味闖關活動；1月1日0時起在虎仔山施放長達6分鐘煙火。邀請全國民眾相約基隆，共同迎接嶄新的一年。基隆市長謝國樑表示，今年透過煙火展演、特色市集及趣味闖關活動，讓民眾不僅能欣賞煙火，也能漫步港邊、品嚐美食，感受基隆獨有的城市魅力，帶動地方觀光及商圈經濟。（中央社）
 
@@ -1026,11 +1026,11 @@ VirusTotal 是一個線上資安檢測平台，可以簡單用來檢查檔案或
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-29-20262027-1.webp&q=75"></div><p align="center"><em>2027生養新制一次看 婚假、產假、陪產假、育兒假通通延長</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-28-file-1798449112.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>生一胎至少領9萬！台東鹿野加碼生育補助 每年生日再領2萬</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-28-file-1798449112.webp&q=75"></div><p align="center"><em>生一胎至少領9萬！台東鹿野加碼生育補助 每年生日再領2萬</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-29-2027.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新竹縣政府推出2027年元旦升旗紀念禮，包含鄉親喜愛「竹縣氣味旅行用洗沐露」及娃包等於元旦當日供民眾排隊領取，數量有限送完為止。新竹縣政府提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-29-2027.webp&q=75"></div><p align="center"><em>新竹縣政府推出2027年元旦升旗紀念禮，包含鄉親喜愛「竹縣氣味旅行用洗沐露」及娃包等於元旦當日供民眾排隊領取，數量有限送完為止。新竹縣政府提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-29-13-2027.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新竹縣長鄭朝方就任後迎來首個元旦升旗典禮，邀請13鄉鎮市民眾共同參與，現場準備「竹縣氣味旅行用洗沐露」、星耀加油棒及質感娃包 組成的2027份限量紀念品。新竹縣政府提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-29-13-2027.webp&q=75"></div><p align="center"><em>新竹縣長鄭朝方就任後迎來首個元旦升旗典禮，邀請13鄉鎮市民眾共同參與，現場準備「竹縣氣味旅行用洗沐露」、星耀加油棒及質感娃包 組成的2027份限量紀念品。新竹縣政府提供</em></p>
 
 新竹縣長鄭朝方上任後的第一個元旦升旗典禮，從音樂、氣味及在地文化著手，為升旗典禮增添美學巧思，邀請十三鄉鎮市的鄉親齊聚縣府廣場，共迎新年第一道曙光。
 
@@ -1070,7 +1070,7 @@ VirusTotal 是一個線上資安檢測平台，可以簡單用來檢查檔案或
 
 *2026-12-01 11:35｜蔡依璇*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-01-file-1796096096.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-file-1796096096.webp&q=75"></div>
 
 【客庄中心／綜合報導】新竹縣敬老卡及愛心卡再擴大使用範圍，今（1）天起新增30家農會（直銷站）、105家藥局及21家醫療院所，合計156處據點可使用敬老卡及愛心卡點數折抵，涵蓋農產品採購、保健用品及醫療掛號費，預計近10萬名長者及身障朋友受惠。
 
@@ -1078,7 +1078,7 @@ VirusTotal 是一個線上資安檢測平台，可以簡單用來檢查檔案或
 
 高齡長照處指出，敬老卡及愛心卡每月補助點數已於今年10月從500點提高至1000點，並納入「長照交通車」點數折抵服務。此次再擴大使用範圍，新增的三項補助服務各有不同的點數折抵上限，其中，簽約農會每月最高可折抵200點、合作藥局每月最高折抵200點、合作醫療院所則可於就醫時折抵掛號費，每次扣抵50點，1點等同新台幣1元。卡片仍可持續搭乘既有客運、台鐵、計程車、幸福巴士及使用國民運動中心。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-01-2-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新竹縣合作藥局12月1日起可使用敬老卡愛心卡點數。竹縣府提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-2-1.webp&q=75"></div><p align="center"><em>新竹縣合作藥局12月1日起可使用敬老卡愛心卡點數。竹縣府提供</em></p>
 
 高齡長照處提醒，民眾若有申辦卡片需求，可備妥國民身分證正本、最近半年內2吋半身照片一張及印章，55歲至64歲原住民請另附戶口名簿或戶籍謄本影本，身心障礙者請附身心障礙證明正本，就近至戶籍所在地鄉鎮市公所臨櫃辦理，製卡約需7個工作天；若直接前往縣府W棟1樓聯合服務中心申辦，則可享隨辦隨取服務。
 
@@ -1308,15 +1308,15 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 *2026-12-23 16:06｜簡琬真*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-20-1.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-20-1.webp&q=75"></div>
 
 【簡琬真／新北報導】全民都有機會拿到客家幣了！ 客家委員會 今（23）天宣布擴大 客家幣 2.0發放對象至一般民眾，只要到官方「 哈客網路學院 」語言學習專區取得認證時數，累計滿20小時可獲500元、滿30小時可獲1000元客家幣，自明年1月1日起至6月30日止分兩階段實施，限量20萬份，領完為止。
 
 客委會主委古秀妃也推薦客家幣2.0新攻略「學完再考認證」，鼓勵大家越早學越好，接續再去考客語認證，若通過又能拿到客家幣的獎勵。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-28-1-8.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>17萬份客家幣領取資格一次看 最高5000元、12月中陸續發放</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-28-1-8.webp&q=75"></div><p align="center"><em>17萬份客家幣領取資格一次看 最高5000元、12月中陸續發放</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-dad01899-2.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客委會主委古秀妃23日舉行客家幣2.0擴大發放對象記者會，談及將發放對象擴及至一般民眾，條件則是到官方「哈客網路學院」學客語累積學習時數。簡琬真攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-dad01899-2.webp&q=75"></div><p align="center"><em>客委會主委古秀妃23日舉行客家幣2.0擴大發放對象記者會，談及將發放對象擴及至一般民眾，條件則是到官方「哈客網路學院」學客語累積學習時數。簡琬真攝</em></p>
 
 古秀妃今天在客家幣2.0擴大發放對象記者會上表示，哈客網路學院網站設有許多語言專區，大家可以透過做測驗問卷、複習等時數累績，滿20小時有500元客家幣、30小時1000元客家幣，以身分證字號判別學習對象。
 
@@ -1326,19 +1326,19 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 古秀妃提醒，大家會以臉書（Facebook）、Google、LINE帳號等管道申請哈客網會員學習，務必選一個時數最高的帳號，不能把3個帳號加起來計算時數；另外，若是有2.0已領過客家幣的人，也可以上哈客網繼續學客語，領用身分資格互不排擠、可疊加拿幣。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-20.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客委會客家幣2.0擴大新制一次看懂。客委會提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-20.webp&q=75"></div><p align="center"><em>客委會客家幣2.0擴大新制一次看懂。客委會提供</em></p>
 
 客家幣2.0以「建構講客生活圈、尋轉使用客語習慣」為核心，原規劃發放對象有3類型，包括通過客語認證、客語家庭成員、國小／國中／高中修讀客語課程及參與客家藝文競賽之師生。
 
 古秀妃說，客家幣2.0推出以後，收到很多鄉親建議，認為也應開放全民，因此再加碼提供全民可領取的管道，由擁有18萬會員、不分年齡學習客語的網路平台「哈客網路學院」作為擴大對象領取客家幣的管道。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-dad01898.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>古秀妃表示，哈客網路學院網站設有許多語言專區，大家可以透過做測驗問卷、複習等時數累績。簡琬真攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-dad01898.webp&q=75"></div><p align="center"><em>古秀妃表示，哈客網路學院網站設有許多語言專區，大家可以透過做測驗問卷、複習等時數累績。簡琬真攝</em></p>
 
 古秀妃說，本次新增客家幣政策預算是2億元，不包含原先的3類對象，假使學客語的每個人都是以最高千元來計算，總共只有20萬份，鼓勵大家越早學越好，接續再去考客語認證，若通過又能拿到客家幣的獎勵。
 
 此外，客家幣2.0第一階段原3類對象自12月中起陸續發放，古秀妃說明，目前還沒收到的人不用擔心，因為資安問題，最晚會在1月15日前一定會讓大家收到。客委會會以E-mail傳送客家幣，民眾要當心客家幣的詐騙訊息，務必認明客委會唯一的官方專屬電子信箱「 [email protected] 」，並記得查看收件匣及垃圾郵件匣，不是官方的內容就不要點開。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-dad01928-2.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>古秀妃提醒，民眾當心客家幣的詐騙訊息，要認明官方唯一的電子郵件。簡琬真攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-dad01928-2.webp&q=75"></div><p align="center"><em>古秀妃提醒，民眾當心客家幣的詐騙訊息，要認明官方唯一的電子郵件。簡琬真攝</em></p>
 
 客委會指出，擴大全民參與客家幣方案，經統計認證時數及審核資格後，由客家幣服務小組以電子郵件寄送專屬加密QR Code給民眾，有意參與 哈客網路學院 認證時數獎勵活動的民眾，請至「會員資料」頁面，確認姓名、身分證字號及電子郵件信箱等個人資料均已填寫完整且正確，並勾選同意授權使用個人資料等事項，以利後續客家幣發放作業。
 
@@ -1356,21 +1356,21 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 【生活中心／綜合報導】全台冷颼颼，許多民眾只想躲在溫暖被窩裡，不過對大貓熊而言，則是最適合到戶外活動的時節。北市動物園的保育員表示，會讓大貓熊們輪流到戶外活動場，讓牠們在草叢、山坡、木棧板探索和休息，其中，年輕又可愛的大貓熊「圓仔」妹妹——「圓寶」最喜歡爬上枝頭活動、摘茄苳樹的果子當點心，而住在動物園周邊的野生台灣獼猴群也嗅到美味，會趁著清晨穿梭於園區採集茄苳果實。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-28-27a38171-e243-46e1-a0c0-ef18d2f2bc11.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>清晨時動物園經常有野生獼猴活動，來摘取果子。臺北市立動物園提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-28-27a38171-e243-46e1-a0c0-ef18d2f2bc11.webp&q=75"></div><p align="center"><em>清晨時動物園經常有野生獼猴活動，來摘取果子。臺北市立動物園提供</em></p>
 
 為迎接大貓熊重返戶外活動場，入秋以來保育員便提前做好各項場地整理工作，包括檢查棲架結構、修整植栽、清潔水池，以及確認安全防護設施，仔細檢視大貓熊可能活動的每個角落，確保環境安全。不過，戶外活動場整備完成並不代表大貓熊每天都會外出，實際外出活動時間仍須由照養團隊依當日氣溫、降雨情形及個體健康狀況彈性安排，若當天不適合戶外活動，遊客仍可到室內活動場探訪大貓熊，觀察牠們的日常生活。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-28-549c104c-66f4-4c50-aa21-0c2864273db2.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>大貓熊「圓仔」抱著布包找出其中的點心。臺北市立動物園提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-28-549c104c-66f4-4c50-aa21-0c2864273db2.webp&q=75"></div><p align="center"><em>大貓熊「圓仔」抱著布包找出其中的點心。臺北市立動物園提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-28-1f74ce73-4c96-4be2-aa92-1fb8d93921c3.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>大貓熊「圓仔」戴上聖誕帽的瞬間。臺北市立動物園提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-28-1f74ce73-4c96-4be2-aa92-1fb8d93921c3.webp&q=75"></div><p align="center"><em>大貓熊「圓仔」戴上聖誕帽的瞬間。臺北市立動物園提供</em></p>
 
 「茄苳樹」是台灣低海拔常見的原生樹種，每年秋冬之際至隔年春季正值結果期，枝頭會掛滿成串由綠轉褐的果實，是野生鳥類與哺乳動物的最愛，每年秋冬，大貓熊戶外活動場的茄苳樹結果實時，就是大貓熊「圓圓」、「圓仔」和「圓寶」季節限定的點心。
 
 每當天氣涼爽的早晨，大貓熊「圓寶」吃完竹葉早餐後，便經常發揮靈活的爬樹本領，迅速攀上茄苳樹枝頭摘取果實，有時會連同樹枝一起折下，帶回地面慢慢品嚐，有時則直接坐在樹梢享用這份美味。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-28-3397abce-12d6-4d5d-8864-c5cab991d176.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>全台冷颼颼，許多民眾只想躲在溫暖被窩裡，不過對大貓熊而言，則是最適合到戶外活動的時節。臺北市立動物園提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-28-3397abce-12d6-4d5d-8864-c5cab991d176.webp&q=75"></div><p align="center"><em>全台冷颼颼，許多民眾只想躲在溫暖被窩裡，不過對大貓熊而言，則是最適合到戶外活動的時節。臺北市立動物園提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-28-9c24ec02-176d-4ead-ab79-c497f301a92d.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>冬天正是適合大貓熊戶外活動的季節，好天氣時他們經常坐在木棧板吃早餐。臺北市立動物園提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-28-9c24ec02-176d-4ead-ab79-c497f301a92d.webp&q=75"></div><p align="center"><em>冬天正是適合大貓熊戶外活動的季節，好天氣時他們經常坐在木棧板吃早餐。臺北市立動物園提供</em></p>
 
 雖然近期大貓熊戶外活動場的茄苳樹經歷一番大貓熊「摘果挑戰」後，枝頭上的果實已逐漸變得稀疏，但遊客仍有機會看見大貓熊們爬上樹枝活動的可愛模樣。動物園也提醒，參觀大貓熊戶外活動場或室內展區時，請保持安靜、切勿拍打玻璃，才能讓動物們能自在展現行為。
 

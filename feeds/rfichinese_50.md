@@ -52,13 +52,13 @@
 
 *2026-11-27 23:44｜安德烈*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261207081146im_/https:/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=800&quality=75"></div>
 
 发表时间： 28/11/2026 - 00:44
 
 中共二十一大开幕前这几个月注定不平静，政治局大员接二连三落马，五中全会闭幕不到一月，又一个政治局委员、上海市委书记陈吉宁轰然倒下！
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/5508ebc6-eab2-11f1-bd22-77d069279b82/w:1024/p:16x9/2026-11-27T064049Z-1774773498-RC2JJ6AQ6YTD-RTRMADP-3-CHINA-POLITICS.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。</em></p>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261207081146im_/https:/s.rfi.fr/media/display/5508ebc6-eab2-11f1-bd22-77d069279b82/w:1024/p:16x9/2026-11-27T064049Z-1774773498-RC2JJ6AQ6YTD-RTRMADP-3-CHINA-POLITICS.jpg?w=800&quality=75"></div><p align="center"><em>资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。</em></p>
 
 资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。 REUTERS - Tingshu Wang
 
@@ -96,13 +96,11 @@
 
 *2026-11-24 20:50｜更新：2026-11-24 20:50｜肖曼*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261207081147im_/https:/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=800&quality=75"></div>
 
 发表时间： 24/11/2026 - 21:50
 
 中国官媒新华社本周二（11月24日）报导指：中共中央政治局委员、上海市委书记陈吉宁涉嫌严重违纪违法，目前正接受中央纪委国家监委的审查调查。
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/8a9b0808-e848-11f1-bd06-81da3ab2acbb/w:1024/p:16x9/%E9%99%88%E5%90%89%E5%AE%81.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>陈吉宁</em></p>
 
 陈吉宁 © 网络照片
 
@@ -396,7 +394,7 @@ WilmerHale本身亦曾与特朗普政府发生法律争议。特朗普第二个�
 
 *2026-12-30 19:54｜更新：2026-12-30 19:55*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 30/12/2026 - 20:54
 
@@ -584,7 +582,7 @@ MERS，即中东呼吸综合征，2012年首次在沙特阿拉伯和约旦被发
 
 大家好，欢迎收听法国报纸摘要，周三12月30日出刊的法国主流日报头版议题显得分散，但美国空袭古巴的后续则依然是各报国际版的关注焦点，据《费加罗报》报道，北京周二呼吁华盛顿停止对古巴的军事行动，并警告称这可能导致紧张局势升级。中国外交部还重申了对古巴主权的支持。除此之外《十字架报》国际版刊登分析文章指出，就在美军空袭古巴前几个小时，12月27日星期天，美国总统特朗普在其社媒平台Truth Social上发帖，明确称台湾是中国的一部分。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe90f3f0a-f8ae-11f1-8081-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T173711Z-1136099216-RC2H8PAV90MF-RTRMADP-3-G20-SUMMIT.jpg&q=75"></div><p align="center"><em>12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/e90f3f0a-f8ae-11f1-8081-216aed18483f/w:1024/p:16x9/2026-12-15T173711Z-1136099216-RC2H8PAV90MF-RTRMADP-3-G20-SUMMIT.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。</em></p>
 
 12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。 © 路透社图片
 
@@ -918,7 +916,7 @@ Chine © 网络
 
 发表时间： 29/12/2026 - 10:23 更改时间： 29/12/2026 - 10:27
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe90f3f0a-f8ae-11f1-8081-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T173711Z-1136099216-RC2H8PAV90MF-RTRMADP-3-G20-SUMMIT.jpg&q=75"></div><p align="center"><em>12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/e90f3f0a-f8ae-11f1-8081-216aed18483f/w:1024/p:16x9/2026-12-15T173711Z-1136099216-RC2H8PAV90MF-RTRMADP-3-G20-SUMMIT.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。</em></p>
 
 12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。 © 路透社图片
 
@@ -1174,7 +1172,7 @@ DeepSeek也已公开针对华为昇腾芯片进行优化的部分软件源代码
 
 *2026-12-27 14:04｜林兰*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75"></div>
 
 发表时间： 27/12/2026 - 15:04
 
@@ -1214,7 +1212,7 @@ DeepSeek也已公开针对华为昇腾芯片进行优化的部分软件源代码
 
 《以色列：政府渴望与过去决裂》是周二出版的法国世界报的头版头条，指出加迪·艾森科特政府上任仅数日，便发布了一系列与前任内塔尼亚胡政策截然不同的声明。周一，政府批准成立一个调查2023年10月7日哈马斯袭击以色列事件及后续冲突的j委员会，而这位前总理一直拒绝这样做。新任国家安全部长亚伊尔·戈兰希望将打击被占领的西岸地区的定居者暴力作为其工作重点之一。欧洲方面对这些初步声明表示欢迎，但仍希望保持压力，并且不打算撤回制裁威胁。而一群知识分子在《世界报》发表评论文章，呼吁在巴勒斯坦举行自由选举。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/5508ebc6-eab2-11f1-bd22-77d069279b82/w:1024/p:16x9/2026-11-27T064049Z-1774773498-RC2JJ6AQ6YTD-RTRMADP-3-CHINA-POLITICS.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5508ebc6-eab2-11f1-bd22-77d069279b82%2Fw%3A1024%2Fp%3A16x9%2F2026-11-27T064049Z-1774773498-RC2JJ6AQ6YTD-RTRMADP-3-CHINA-POLITICS.jpg&q=75"></div><p align="center"><em>资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。</em></p>
 
 资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。 REUTERS - Tingshu Wang
 
@@ -1562,7 +1560,7 @@ Magazine Culture du 30 déc 2026
 
 *2026-12-30 17:18｜更新：2026-12-30 17:18｜安东尼*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F33c864d0-6ff2-11ed-bee0-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%2596%2587%25E5%258C%2596%25E8%2589%25BA%25E6%259C%25AF-culture.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/33c864d0-6ff2-11ed-bee0-005056bfb2b6/w:480/p:1x1/carre-3000-%E6%96%87%E5%8C%96%E8%89%BA%E6%9C%AF-culture.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 30/12/2026 - 18:18
 

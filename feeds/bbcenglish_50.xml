@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-31T20:19:33+00:00</updated>
+  <updated>2026-12-31T20:41:30+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -33,12 +33,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo</id>
     <title>Child killer Mary Bell has died, BBC understands</title>
-    <updated>2026-12-31T20:19:33+00:00</updated>
+    <updated>2026-12-31T20:41:30+00:00</updated>
     <content type="html"><![CDATA[<p>Bell killed two toddlers, Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo"/>
     <summary>Bell killed two toddlers, Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.</summary>
-    <published>2026-12-31T20:19:33+00:00</published>
+    <published>2026-12-31T20:41:30+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c39ww88kpjpro</id>
@@ -104,10 +104,14 @@
     <id>https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo</id>
     <title>Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way</title>
     <updated>2026-12-31T20:15:31+00:00</updated>
-    <content type="html"><![CDATA[<p>A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.
+    <content type="html"><![CDATA[<p>The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.
+
+The mayor of Ukraine's Kharkiv city said a drone attack had killed a 16-year-old boy and injured two other people. Ukrainian military officials said on Thursday evening that three people had been killed and 11 injured since the ceasefire went into effect.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"/>
-    <summary>A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.</summary>
+    <summary>The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.
+
+The mayor of Ukraine's Kharkiv city said a drone attack had killed a 16-year-old boy and injured two other people. Ukrainian military officials said on Thursday evening that three people had been killed and 11 injured since the ceasefire went into effect.</summary>
     <published>2026-12-31T20:15:31+00:00</published>
   </entry>
   <entry>
@@ -371,34 +375,14 @@
     <published>2026-12-11T23:18:20+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo</id>
-    <title>Everton aiming to have new owners by summer 2027</title>
-    <updated>2026-12-31T17:01:59+00:00</updated>
-    <content type="html"><![CDATA[<p>Everton are optimistic they will have new owners by summer 2027 as talks over a sale progress.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo"/>
-    <summary>Everton are optimistic they will have new owners by summer 2027 as talks over a sale progress.</summary>
-    <published>2026-12-31T17:01:59+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cmrllk63201no</id>
-    <title>The men's footballers who could be on the move in January</title>
+    <title>Sidelined stars and wildcards - the players who could move in January</title>
     <updated>2026-12-31T19:07:30+00:00</updated>
     <content type="html"><![CDATA[<p>BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/football/articles/cmrllk63201no"/>
     <summary>BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.</summary>
     <published>2026-12-31T19:07:30+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo</id>
-    <title>Tribe could have lost some sight in right eye without Christmas operation</title>
-    <updated>2026-12-31T06:23:35+00:00</updated>
-    <content type="html"><![CDATA[<p>England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo"/>
-    <summary>England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.</summary>
-    <published>2026-12-31T06:23:35+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o</id>
@@ -409,6 +393,16 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o"/>
     <summary>Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.</summary>
     <published>2026-12-31T20:03:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo</id>
+    <title>Tribe could have lost some sight in right eye without Christmas operation</title>
+    <updated>2026-12-31T06:23:35+00:00</updated>
+    <content type="html"><![CDATA[<p>England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo"/>
+    <summary>England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.</summary>
+    <published>2026-12-31T06:23:35+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/articles/c6jee25lejkwo</id>
@@ -429,5 +423,15 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo"/>
     <summary>Steve Stacey, became the first footballer of African-American heritage to play in the English football league, when he appeared for Wrexham in 1966.</summary>
     <published>2026-12-31T19:48:17+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo</id>
+    <title>Everton aiming to have new owners by summer 2027</title>
+    <updated>2026-12-31T17:01:59+00:00</updated>
+    <content type="html"><![CDATA[<p>Everton are optimistic they will have new owners by summer 2027 as talks over a sale progress.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo"/>
+    <summary>Everton are optimistic they will have new owners by summer 2027 as talks over a sale progress.</summary>
+    <published>2026-12-31T17:01:59+00:00</published>
   </entry>
 </feed>

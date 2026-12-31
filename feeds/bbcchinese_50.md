@@ -4,8 +4,6 @@
 
 中國國家主席習近平於12月31日發表2027年新年賀詞，談過去一年中國在國際外交上的「積極作用」；對台論述不再稱「統一大勢不可阻擋」，而是希望台灣同胞一同參與「和平發展大業」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8351%2Flive%2Fc7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp&q=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
-
 圖像加註文字， 新年前夕，中國國家主席習近平發表2026年新年賀詞。
 
 中國國家主席習近平於12月31日發表2027年新年賀詞，每年賀詞內容和措辭，都透露中國當局所關注的重點和未來走向。
@@ -23,6 +21,8 @@
 在社會民生方面，習近平特別提到自己「一直惦念」就業就學、醫療和養老托育問題，稱官方推出一系列助企紓困政策，「千方百計解決就業問題，織密兜牢社會保障網」。
 
 經濟下行、青年就業是2026年中國國內突出的挑戰。官方數據顯示，10月中國16至24歲青年失業率為17.2%，連續兩個月下降。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7498%2Flive%2F758e27a0-0592-11f0-9541-3d90994a77b1.jpg.webp&q=75"></div><p align="center"><em>藏傳佛教精神領袖達賴喇嘛於2022年7月28日在列城（Leh）主持講經法會時比出手勢。</em></p>
 
 美國紐約城市大學（The City University of New York）政治學教授夏明對BBC中文表示，雖然習近平提到中國各方面發展成績，但沒有回應社會正在發生的就業塌方、醫保空轉、老百姓就醫看病難等問題。
 
@@ -420,7 +420,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 中國外交部發言人毛寧星期四（12月31日）回應特朗普的決定說：「美方違背市場經濟規律，泛化國家安全概念，將經貿問題政治化、武器化，中方對此強烈不滿，堅決反對。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8351%2Flive%2Fc7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp&q=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7498%2Flive%2F758e27a0-0592-11f0-9541-3d90994a77b1.jpg.webp&q=75"></div><p align="center"><em>藏傳佛教精神領袖達賴喇嘛於2022年7月28日在列城（Leh）主持講經法會時比出手勢。</em></p>
 
 「這種保護主義措施損害美國消費者的利益，無助於美國產業發展，破壞全球產供鏈穩定。中方將堅決維護自身的正當合法權益。」 美國國會通過該法案時，華盛頓中國駐美國大使館一名發言人向BBC評論說，禁令「是典型的保護主義和經濟脅迫」。
 
@@ -830,7 +830,7 @@ BBC美國合作夥伴哥倫比亞廣播公司（CBS）引述美國官員表示�
 
 這名男童於2015年5月出生，公開身份僅以阿勒坦納爾（A. Altannar）為人所知。他出生於美國，來自蒙古一個顯赫家族，是一對雙胞胎男孩的其中一人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8351%2Flive%2Fc7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp&q=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7498%2Flive%2F758e27a0-0592-11f0-9541-3d90994a77b1.jpg.webp&q=75"></div><p align="center"><em>藏傳佛教精神領袖達賴喇嘛於2022年7月28日在列城（Leh）主持講經法會時比出手勢。</em></p>
 
 達賴喇嘛2016年訪問蒙古期間，首次認定他為第十世博格多格根活佛，但這項決定直到2023年才公開。
 
@@ -1038,7 +1038,7 @@ Meta首席人工智能官汪滔（Alexandr Wang）因一段外洩露錄音道歉
 
 8月23日，三名身穿紅色背心的男子抬走一台剛參加完1,500米賽跑的機械人。這一幕彷彿帶有預示未來的意味，令人思考人類與人形機械人的關係將走向何方。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8351%2Flive%2Fc7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp&q=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7498%2Flive%2F758e27a0-0592-11f0-9541-3d90994a77b1.jpg.webp&q=75"></div><p align="center"><em>藏傳佛教精神領袖達賴喇嘛於2022年7月28日在列城（Leh）主持講經法會時比出手勢。</em></p>
 
 人類像處理醫療緊急情況般對待機器的畫面，令人聯想到維多利亞時代人們對描繪「兒童照顧玩偶」的畫作深感著迷，例如威廉·鮑威爾·弗里思（William Powell Frith）於1885年創作的 《生病的玩偶》（The Sick Doll） 。
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-31T20:08:34+00:00</updated>
+  <updated>2026-12-31T20:48:53+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,63 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/tas-south-west-wilderness-fires-update/107546932</id>
+    <title>Bushfire burning near Tasmanian hike contained, track to re-open</title>
+    <updated>2026-12-31T20:48:53+00:00</updated>
+    <author>
+      <name>Meg Whitfield</name>
+    </author>
+    <content type="html"><![CDATA[<p>A bushfire sparked by a band of dry lightning in the state's remote south-west has been contained, allowing a multi-day hiking track to be re-opened to new walkers.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/tas-south-west-wilderness-fires-update/107546932"/>
+    <summary>A bushfire sparked by a band of dry lightning in the state's remote south-west has been contained, allowing a multi-day hiking track to be re-opened to new walkers.</summary>
+    <category term="Bushfires"/>
+    <published>2026-12-31T20:48:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/cubans-in-havana-and-little-havana-react-to-us-strike/107547042</id>
+    <title>Inside Havana, some fear more bombs as Trump keeps Cuba guessing</title>
+    <updated>2026-12-31T20:47:18+00:00</updated>
+    <author>
+      <name>Kamin Gock and Bradley McLennan</name>
+    </author>
+    <content type="html"><![CDATA[<p>In Cuba's capital, Havana, radiographer Susana Morúa is filled with despair when she thinks about the future for her three-year-old twins.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/cubans-in-havana-and-little-havana-react-to-us-strike/107547042"/>
+    <summary>In Cuba's capital, Havana, radiographer Susana Morúa is filled with despair when she thinks about the future for her three-year-old twins.</summary>
+    <category term="World Politics"/>
+    <category term="Unrest, Conflict and War"/>
+    <published>2026-12-31T20:47:18+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/nbl-cairns-taipans-adam-forde-referee-new-zealand-breakers/107549118</id>
+    <title>Taipans coach launches expletive-laden tirade at NBL referee</title>
+    <updated>2026-12-31T20:41:23+00:00</updated>
+    <content type="html"><![CDATA[<p>Adam Forde's immediate future as Cairns Taipans coach is up in the air after he swore at an NBL referee during last night's game against the New Zealand Breakers.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/nbl-cairns-taipans-adam-forde-referee-new-zealand-breakers/107549118"/>
+    <summary>Adam Forde's immediate future as Cairns Taipans coach is up in the air after he swore at an NBL referee during last night's game against the New Zealand Breakers.</summary>
+    <category term="NBL"/>
+    <category term="Basketball"/>
+    <category term="Sport"/>
+    <published>2026-12-31T20:41:23+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/how-the-world-welcomed-2027/107548846</id>
+    <title>The world welcomes in 2027 with fireworks and celebrations</title>
+    <updated>2026-12-31T20:26:05+00:00</updated>
+    <author>
+      <name>Thomas Morgan</name>
+    </author>
+    <content type="html"><![CDATA[<p>From far-flung islands in the Pacific to some of the world's biggest metropolises, revellers farewelled 2026 and celebrated the start of a new year.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/how-the-world-welcomed-2027/107548846"/>
+    <summary>From far-flung islands in the Pacific to some of the world's biggest metropolises, revellers farewelled 2026 and celebrated the start of a new year.</summary>
+    <category term="New Year"/>
+    <category term="Community and Cultural Events"/>
+    <published>2026-12-31T20:26:05+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/new-years-eve-police-victoria-arrests/107549054</id>
     <title>Police generally happy with Victorian New Year's Eve revellers</title>
@@ -300,7 +357,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-31/dozens-buried-in-indian-kashmir-avalanche/107548572</id>
-    <title>At least 65 feared dead after avalanche hits Indian Kashmir valley</title>
+    <title>Dozens dead after avalanche hits Indian Kashmir Valley</title>
     <updated>2026-12-31T08:38:58+00:00</updated>
     <author>
       <name>Bhat Burhan</name>
@@ -311,62 +368,5 @@
     <summary>Officials say a rescue operation is underway and they there are coordinating with teams on the ground to facilitate relief operations.</summary>
     <category term="Avalanches"/>
     <published>2026-12-31T08:38:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/australia-coach-addresses-smith-retirement-speculation/106796836</id>
-    <title>Aussie coach addresses Smith's retirement speculation</title>
-    <updated>2026-12-31T07:33:59+00:00</updated>
-    <content type="html"><![CDATA[<p>Andrew McDonald remains hopeful Steve Smith will play through Australia's bumper 2027 schedule, but is aware the end is near for the legendary batter.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/australia-coach-addresses-smith-retirement-speculation/106796836"/>
-    <summary>Andrew McDonald remains hopeful Steve Smith will play through Australia's bumper 2027 schedule, but is aware the end is near for the legendary batter.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-31T07:33:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/vietnamese-restaurant-founder-phan-quang-dinh-remembered/107547462</id>
-    <title>Tributes for revered restaurateur who gave SA a taste of Vietnam</title>
-    <updated>2026-12-31T07:09:20+00:00</updated>
-    <author>
-      <name>Daniel Keane</name>
-    </author>
-    <content type="html"><![CDATA[<p>A restaurateur who arrived in Australia as a refugee "with nothing but the clothes on his back" is being remembered for helping introduce Vietnamese culture and cuisine to Adelaide, following his death at the age of 82.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/vietnamese-restaurant-founder-phan-quang-dinh-remembered/107547462"/>
-    <summary>A restaurateur who arrived in Australia as a refugee "with nothing but the clothes on his back" is being remembered for helping introduce Vietnamese culture and cuisine to Adelaide, following his death at the age of 82.</summary>
-    <category term="Chefs"/>
-    <category term="Death and Dying"/>
-    <published>2026-12-31T07:09:20+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/commsec-clients-passport-details-stolen-cyber-attack/107548210</id>
-    <title>CommSec customers have passport details stolen in third-party hack</title>
-    <updated>2026-12-31T06:59:53+00:00</updated>
-    <author>
-      <name>Ange Lavoipierre</name>
-    </author>
-    <content type="html"><![CDATA[<p>An undisclosed number of Australian CommSec customers have had copies of their passports or photo ID stolen in a cyber attack on a foreign-owned ID verification provider.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/commsec-clients-passport-details-stolen-cyber-attack/107548210"/>
-    <summary>An undisclosed number of Australian CommSec customers have had copies of their passports or photo ID stolen in a cyber attack on a foreign-owned ID verification provider.</summary>
-    <category term="Cyber Security"/>
-    <category term="Cyber Crime"/>
-    <category term="AI"/>
-    <category term="AI Ethics"/>
-    <published>2026-12-31T06:59:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/trump-signs-law-banning-chinese-cars-until-2042/107548260</id>
-    <title>US bans Chinese cars until at least 2042</title>
-    <updated>2026-12-31T06:51:37+00:00</updated>
-    <content type="html"><![CDATA[<p>The US president, Donald Trump, has signed legislation banning the import and sale of Chinese cars for 15 years.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/trump-signs-law-banning-chinese-cars-until-2042/107548260"/>
-    <summary>The US president, Donald Trump, has signed legislation banning the import and sale of Chinese cars for 15 years.</summary>
-    <category term="Trade"/>
-    <category term="World Politics"/>
-    <category term="Automotive Industry"/>
-    <published>2026-12-31T06:51:37+00:00</published>
   </entry>
 </feed>

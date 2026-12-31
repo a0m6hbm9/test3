@@ -1,3 +1,39 @@
+### 18 Pakistani soldiers killed in clashes with militants
+
+*2027-01-01 04:39*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883611_1_20270101022545.jpg&q=75"></div>
+
+Militants have launched a wave of recent attacks, including a deadly hostage-taking at Balochistan's Reko Diq mine in early December. File photo: Reuters
+
+Eighteen Pakistani soldiers and 23 militants were killed in fighting in the country's south-western Balochistan province near the border with Afghanistan, the military said in a statement on Thursday. Following operations in Noshki and surrounding areas, "twenty-three terrorists were neutralised, and a large cache of ammo recovered," the military's media wing said in a statement, adding that "eighteen brave sons of the soil" had been killed. Balochistan has been hit by a wave of separatist-linked attacks in recent months, threatening Pakistan's efforts to attract foreign investment to the mineral-rich province. The military said its operations targeted Fitna al-Hindustan, a term used by Pakistani authorities to refer to ethnic separatist militants in Balochistan. Interior Minister Mohsin Naqvi paid tribute to the soldiers' "great sacrifices" and offered condolences to their families. Provincial official Babar Yousafzai said: "We stand shoulder to shoulder with the bereaved families in their grief." Militants killed one Australian and two South African nationals as well as five Pakistani civilians during a deadly hostage-taking at Balochistan's Reko Diq mine earlier this month. Balochistan is home to some of the world's biggest untapped copper reserves and what is believed to be trillions of dollars' worth of mineral resources. The attack on the mine forced Canadian operator Barrick to suspend its operations. Islamabad has said separatist militants in Balochistan use Afghan territory as a haven and receive Indian backing. Both India and Afghanistan's Taliban government have repeatedly denied those accusations. In response to the mine attack, Pakistan launched deadly air strikes on Afghanistan. The long-running conflict between Afghanistan and Pakistan escalated in October last year, and regular clashes have taken place since then. Islamabad labelled the conflict "open war" in February and has carried out deadly air strikes on Afghan cities, including Kabul. More than 500 civilians were killed and over 1,200 more wounded in clashes between the countries from October 1, 2025 to September 30 of this year, according to UN figures. (AFP)
+
+
+---
+### Hong Kong welcomes 2027 with stunning 15-minute show
+
+*2027-01-01 04:29*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883621_1_20270101035132.jpg&q=75"></div>
+
+Over 50,000 fireworks were launched during the display. Photo: Reuters
+
+Hong Kong has welcomed in the New Year with a spectacular fireworks display over Victoria Harbour. With the display extended to 15 minutes for the first time, over 50,000 fireworks were launched. Some mainland tourists near the Tsim Sha Tsui Cultural Centre said it was their first time seeing the fireworks in Hong Kong and that they found it breathtaking. They said the large crowds made the atmosphere more lively and that they would share the footage with their families. "Everyone is really excited about ringing in the New Year. People see it as a day worth remembering, so they choose to come here to celebrate," said one youngster from Chongqing. "I hope I can earn lots and lots of money in 2027. I also hope my grandparents and parents stay healthy, and that my younger sister gets into the university she wants." Police estimated that approximately 456,000 people watched the display from both sides of Victoria Harbour. The display was cancelled last year out of respect for the victims of the deadly blaze at Wang Fuk Court in Tai Po.
+
+
+---
+### Real sign teenage prodigy JJ Gabriel after Man U exit
+
+*2027-01-01 04:15*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883618_1_20270101032537.jpg&q=75"></div>
+
+16-year-old JJ Gabriel has spent time at Man United, Chelsea, Arsenal and West Ham. File photo: Reuters
+
+Teenage prodigy JJ Gabriel has joined Real Madrid's academy after leaving Manchester United, the Spanish club announced on Thursday. The 16-year-old, tipped as a future superstar, spent time in the Chelsea, Arsenal and West Ham academies before joining United's youth system in 2020. He shocked the club by asking for his registration to be cancelled in September, a month before his 16th birthday. Gabriel, who never played a competitive game for United's senior team, posted a farewell message in November. "Real Madrid announces that, within the framework of the excellent institutional relations it maintains with Manchester United, both clubs have reached an agreement that will allow the player JJ Gabriel to join Real Madrid's youth academy," the club said in a brief statement. Real did not disclose the financial details of the deal but, according to Spanish media, EUR 360,000 was paid in "training compensation," and the agreement runs until 2029. A statement from United read: "JJ Gabriel has agreed a move to Real Madrid, subject to international clearance and registration. "JJ's welfare has always remained the club's absolute priority and everyone at Manchester United wishes him well for the next stage of his career." Gabriel is expected to join Real Madrid's reserve team, which plays in Spain's third division. (AFP)
+
+
+---
 ### Hong Kong at '30' will shine even brighter: CE
 
 *2026-12-31 22:35*
@@ -575,39 +611,3 @@ Hong Kong residents can soon stay in Italy for up to 12 months as part of the la
 The MTR temporarily closed exits A1, A2 and E, which reopened shortly after 1pm. Photo: RTHK
 
 Police have arrested a 28-year-old Japanese student after suspicious luggage found on the concourse at Kowloon Tong MTR Station on Wednesday morning triggered a security alert, sources said. At around 10am, a passenger reported unidentified baggage near the lift at one of the station exits. The Explosive Ordnance Disposal Bureau was called to the scene. The MTR temporarily closed exits A1, A2 and E, which reopened shortly after 1pm. The baggage was later found to contain two large lithium batteries, it is understood. After reviewing CCTV footage, police determined that a man had placed the baggage at the scene earlier. He was subsequently arrested in Sham Shui Po on suspicion of a bomb hoax. Sources said the arrested man had also been apprehended in October this year for using an electric mobility device, and the lithium batteries involved are suspected to be batteries for such a device.
-
-
----
-### 'HK and Myanmar can cooperate more in fighting fraud'
-
-*2026-12-30 16:59*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883402_1_20261230162935.jpg&q=75"></div>
-
-Chief Executive John Lee and Myanmar President Min Aung Hlaing at Government House. Photo courtesy of Information Services Department
-
-Chief Executive John Lee on Wednesday said Hong Kong and Myanmar could strengthen law enforcement cooperation in combating cross boundary fraud. Lee made the comments while meeting with Myanmar President Min Aung Hlaing at Government House, and both leaders exchanged views on issues of mutual concern, such as online fraud and related cybercrimes. Min Aung Hlaing was on his first official visit to Hong Kong, along with his delegation. Earlier on Wednesday, Myanmar's leader attended the Myanmar-Hong Kong Special Administrative Region Business Dialogue. Lee said Asean, the Association of Southeast Asian Nations, is Hong Kong's second-largest trading partner, and the SAR had always attached importance to economic and trade cooperation with Asean member states, including Myanmar. He added that the Hong Kong government was actively implementing the city's first five-year plan, giving full play to its role as a functional platform for the Belt and Road Initiative, in which Myanmar is a participating member, to promote high-quality development within the Belt and Road.
-
-
----
-### New scheme allows non-locals to be in HK for training
-
-*2026-12-30 16:51*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883410_1_20261230165134.jpg&q=75"></div>
-
-The government says the new Designated Training Programme aims to boost the SAR's development as a regional training hub and is not a talent admission scheme. File photo: RTHK
-
-The government will roll out a new visa category, allowing non-locals to come here and join short-term training programmes recognised by the government. The new Designated Training Programme scheme aims to bring Hong Kong's experience in various sectors to different regions, such as countries or regions along the Belt and Road Initiative, the authorities said. Applicants must be aged 18 or above and have already been admitted to a recognised programme. Full-time attendance is required. Non-local trainees also need to prove that they can afford the training fee as well as their living expenses in Hong Kong. They will be allowed to stay in Hong Kong for a maximum of 12 months, but banned from bringing any dependents and working in the city during their stay, except for required internships. Under the programme, there's no arrangement for trainees to stay in the SAR after their courses end. Authorities said the training programmes would be subject to strict vetting by the government. For example, those launched by the aviation sector must be approved by transport authorities before being allowed to admit non-local trainees. The government is expected to announce the recognised training courses and institutions from the first quarter of 2027. Sources said officials would review the programmes from time to time to make sure they align with policy objectives and development needs. Authorities also said the new visa category is not a talent admission scheme; instead, it aims to boost the SAR's development as a regional training hub and export technology from competitive industries locally to other regions. Sources said there's no quota for the scheme.
-
-
----
-### Asia stocks finish mostly higher as 2026 winds down
-
-*2026-12-30 16:34*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883405_1_20261230163450.jpg&q=75"></div>
-
-The Hang Seng Index gained one percent with trading volume down due to the holiday period and investor caution over the AI trade and rate hikes. File photo: RTHK
-
-Asian markets mostly rose on Wednesday as 2026 comes to an end, with technology firms fluctuating amid concerns about new US chip export controls, the outlook for the AI investment boom and cybersecurity. Investors were also keeping a wary eye on developments in the Caribbean after US strikes on Cuba that sparked international condemnation, while minutes from the Federal Reserve's December meeting are also due. The mood on trading floors has been subdued by the passage last week by US lawmakers of a bill to restrict chip shipments, fuelling fears of another trade standoff between China and America. That added to long-running worries about the vast sums pumped into the artificial intelligence buildout and when companies will see profits. Meanwhile, cybersecurity questions have been raised by a series of high-profile hacking incidents that have raised concerns about the power of AI technology. In Hong Kong, the Hang Seng gained one percent to finish at 22,723, while the Shanghai Composite Index rose 0.6 percent to 3,583. The market in Shenzhen ended flat at 10,324. In Japan, the benchmark Nikkei 225 added 0.5 percent to end the day at 61,060, as shares of semiconductor maker Kioxia climbed 4.1 percent while computer chip equipment maker Tokyo Electron declined one percent. South Korea’s Kospi dropped 1.2 percent to 5,177. Memory chipmaker SK Hynix sank 2.9 percent and Samsung Electronics shed 2.8 percent. Both indexes gained more than 21 percent in 2026 and reached record highs in June, despite a volatile year for the two markets, which are heavily weighted toward semiconductors shares that have benefited from the AI boom. Australia’s S&P/ASX 200 was little unchanged at 9,075. Markets in Hong Kong and Australia will have shortened sessions on Thursday while stock markets in Japan and South Korea will be closed for the New Year holiday and will reopen on Monday. (Agencies)

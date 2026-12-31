@@ -16,7 +16,7 @@ Cubans in Havana tell the BBC about what change they wish to see in their countr
 ---
 ### Child killer Mary Bell has died, BBC understands
 
-*2026-12-31 20:19*
+*2026-12-31 20:41*
 
 Bell killed two toddlers, Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.
 
@@ -74,7 +74,7 @@ Oil prices jump more than 6% on the reports that the US president discussed resu
 
 *2026-12-31 20:15*
 
-A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.
+The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day. The mayor of Ukraine's Kharkiv city said a drone attack had killed a 16-year-old boy and injured two other people. Ukrainian military officials said on Thursday evening that three people had been killed and 11 injured since the ceasefire went into effect.
 
 
 ---
@@ -286,27 +286,11 @@ A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome
 
 
 ---
-### Everton aiming to have new owners by summer 2027
-
-*2026-12-31 17:01*
-
-Everton are optimistic they will have new owners by summer 2027 as talks over a sale progress.
-
-
----
-### The men's footballers who could be on the move in January
+### Sidelined stars and wildcards - the players who could move in January
 
 *2026-12-31 19:07*
 
 BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.
-
-
----
-### Tribe could have lost some sight in right eye without Christmas operation
-
-*2026-12-31 06:23*
-
-England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.
 
 
 ---
@@ -315,6 +299,14 @@ England batter Asa Tribe reveals he could have lost some sight in his right eye 
 *2026-12-31 20:03*
 
 Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.
+
+
+---
+### Tribe could have lost some sight in right eye without Christmas operation
+
+*2026-12-31 06:23*
+
+England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.
 
 
 ---
@@ -331,3 +323,11 @@ What better way to bring in 2027 than by testing your knowledge on all things sp
 *2026-12-31 19:48*
 
 Steve Stacey, became the first footballer of African-American heritage to play in the English football league, when he appeared for Wrexham in 1966.
+
+
+---
+### Everton aiming to have new owners by summer 2027
+
+*2026-12-31 17:01*
+
+Everton are optimistic they will have new owners by summer 2027 as talks over a sale progress.

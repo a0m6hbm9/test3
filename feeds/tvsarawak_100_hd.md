@@ -218,27 +218,39 @@ Mohd Zafir berkata keputusan itu dibuat bagi memelihara kebesaran, kemuliaan dan
 
 
 ---
-### Dua pembetung dipasang, bantu atasi masalah banjir kilat di Jalan Hock Hing
+### ASNB raih agihan pendapatan tertinggi dalam tempoh tujuh tahun
 
-*2026-12-31 01:43｜更新：2026-12-31 01:56｜TVS*
+*2026-12-31 07:25｜更新：2026-12-31 07:32｜Amirah Shawel*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-83.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-FB-ASB-AGIHAN-01.jpg&q=75"></div>
 
-SIBU, 31 Dis: Pemasangan dua pembetung polietilena berketumpatan tinggi (HDPE) di Jalan Hock Hing, di sini diharap dapat membantu mengatasi masalah banjir kilat yang sering dihadapi penduduk setempat.
+KUCHING, 31 Dis: Amanah Saham Nasional Berhad (ASNB) mengumumkan pengagihan pendapatan sebanyak 6.00 sen seunit bagi Amanah Saham Bumiputera (ASB) untuk tahun kewangan berakhir 31 Disember 2026 (TK2026), sekali gus mencatatkan kadar tertinggi dalam tempoh tujuh tahun.
 
-Ahli Dewan Undangan Negeri (ADUN) Bawang Assan Kevin Lau Kor Jie berkata, kerja pemasangan pembetung berkenaan bertujuan memperbaiki sistem saliran serta melancarkan aliran air di parit tanah di kawasan tersebut.
+Permodalan Nasional Berhad (PNB) memaklumkan kadar pengagihan pendapatan itu meningkat sebanyak 0.25 sen seunit berbanding tahun kewangan 2025, dengan jumlah pengagihan pendapatan dianggarkan sebanyak RM11.3 bilion kepada kira-kira 11.9 juta pemegang unit berbanding RM10.2 bilion pada tahun kewangan sebelumnya.
 
-Menurutnya, masalah berkenaan pernah dibangkitkan penduduk setempat ketika beliau bersama pasukannya mengadakan kunjungan dari rumah ke rumah sepanjang tempoh kempen pilihan raya lalu.
+Anggaran pengagihan pendapatan bersih bagi pemegang unit beragama Islam yang memilih kaedah Zakat al-Mustaghallat pula adalah sebanyak 5.85 sen seunit.
 
-“Penduduk memaklumkan bahawa saluran perparitan sering tersumbat sehingga menjejaskan kelancaran aliran air dan mengakibatkan banjir kilat, khususnya ketika hujan lebat.
+Presiden dan Ketua Eksekutif PNB, Datuk Rizal Rickman Ramli berkata, ASB berjaya mencatatkan kadar pengagihan tersebut meskipun berdepan cabaran pasaran yang ketara.
 
-“Susulan perbincangan dan tindakan susulan bersama Majlis Daerah Luar Bandar Sibu (MDLBS), saya gembira melihat kedua-dua pembetung HDPE itu kini berjaya dipasang,” katanya kepada pemberita ketika ditemui pada Rabu.
+“Tumpuan kami kini adalah untuk membantu lebih ramai pemegang unit memanfaatkan pulangan ini bagi membina kekayaan yang berkekalan.
 
-Lau bersama pasukannya turut mengadakan lawatan bagi meninjau hasil kerja yang telah disiapkan selain berinteraksi dengan penduduk untuk mengetahui perkembangan semasa mereka.
+“Dengan mengekalkan dan melabur semula pengagihan pendapatan yang diterima serta melabur secara konsisten, walaupun dalam jumlah kecil, pemegang unit dapat menikmati manfaat kuasa pengkompaunan dan semakin hampir dengan matlamat kewangan mereka,” menurut kenyataan.
 
-Beliau menegaskan bahawa mendengar keluhan rakyat, mengambil tindakan susulan dan mencari penyelesaian praktikal merupakan inti pati dalam memberikan perkhidmatan serta menunaikan komitmen kepada rakyat.
+Jumlah pengagihan pendapatan dianggarkan sebanyak RM11.3 bilion, sekali gus memberi manfaat kepada kira-kira 11.9 juta pemegang unit berbanding RM10.2 bilion pada tahun kewangan sebelumnya.
 
-Lau berharap kerja penambahbaikan tersebut dapat mengurangkan risiko banjir di kawasan berkenaan, seterusnya memberikan keselesaan dan kemudahan kepada penduduk setempat. -TVS
+Pengagihan pendapatan tahun ini turut menjadikan jumlah terkumpul ASB mencecah RM217.9 bilion sejak dana itu diperkenalkan pada 1990.
+
+Pencapaian tersebut mengukuhkan sumbangan berterusan PNB dalam usaha membina kekayaan masyarakat Bumiputera.
+
+Justeru ASNB menyeru lebih ramai rakyat Sarawak membina masa hadapan kewangan yang lebih kukuh menerusi seruan ‘Juh Melabur, anak Sarawak’, yang telah dilancarkan timbalan perdana menteri, Datuk Amar Fadillah Yusof, di cawangan ASNB kuching pada 22 November lalu.
+
+Kempen ‘Juh, Melabur Menang Mas’ adalah khusus untuk pelabur Sarawak yang berlangsung dari 1 November hingga 31 Januari 2027.
+
+Menerusi kempen berkenaan, pelabur yang membuat dan mengekalkan pelaburan bersih terkumpul sekurang-kurangnya RM5,000.00 sepanjang tempoh kempen layak menerima satu penyertaan automatik dalam cabutan bertuah, tertakluk kepada terma dan syarat.
+
+Kempen berkenaan turut menawarkan hadiah termasuk emas 999 seberat 20 gram, motosikal Yamaha LC135 fi, pakej percutian ke Mulu Marriott, kad hadiah IKEA serta baucar AirAsia, dengan nilai keseluruhan hadiah hampir RM50,000.00.
+
+Orang ramai boleh menyertai kempen berkenaan melalui aplikasi myasnb atau hadir ke kaunter cawangan asnb atau ejen. Info lanjut di ASNB.COM.MY – TVS
 
 
 ---
@@ -399,42 +411,6 @@ Lau berharap kerja penambahbaikan tersebut dapat mengurangkan risiko banjir di k
 “愿我们的餐桌上，永远能为多一位客人留个位置。”
 
 最后，黄鸿圣代表南市全体市议员、管理层及工作人员，祝愿全体居民及家人2027年新年快乐。
-
-
----
-### ASNB raih agihan pendapatan tertinggi dalam tempoh tujuh tahun
-
-*2026-12-31 07:25｜更新：2026-12-31 07:32｜Amirah Shawel*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-FB-ASB-AGIHAN-01.jpg?w=1200&ssl=1&quality=75"></div>
-
-KUCHING, 31 Dis: Amanah Saham Nasional Berhad (ASNB) mengumumkan pengagihan pendapatan sebanyak 6.00 sen seunit bagi Amanah Saham Bumiputera (ASB) untuk tahun kewangan berakhir 31 Disember 2026 (TK2026), sekali gus mencatatkan kadar tertinggi dalam tempoh tujuh tahun.
-
-Permodalan Nasional Berhad (PNB) memaklumkan kadar pengagihan pendapatan itu meningkat sebanyak 0.25 sen seunit berbanding tahun kewangan 2025, dengan jumlah pengagihan pendapatan dianggarkan sebanyak RM11.3 bilion kepada kira-kira 11.9 juta pemegang unit berbanding RM10.2 bilion pada tahun kewangan sebelumnya.
-
-Anggaran pengagihan pendapatan bersih bagi pemegang unit beragama Islam yang memilih kaedah Zakat al-Mustaghallat pula adalah sebanyak 5.85 sen seunit.
-
-Presiden dan Ketua Eksekutif PNB, Datuk Rizal Rickman Ramli berkata, ASB berjaya mencatatkan kadar pengagihan tersebut meskipun berdepan cabaran pasaran yang ketara.
-
-“Tumpuan kami kini adalah untuk membantu lebih ramai pemegang unit memanfaatkan pulangan ini bagi membina kekayaan yang berkekalan.
-
-“Dengan mengekalkan dan melabur semula pengagihan pendapatan yang diterima serta melabur secara konsisten, walaupun dalam jumlah kecil, pemegang unit dapat menikmati manfaat kuasa pengkompaunan dan semakin hampir dengan matlamat kewangan mereka,” menurut kenyataan.
-
-Jumlah pengagihan pendapatan dianggarkan sebanyak RM11.3 bilion, sekali gus memberi manfaat kepada kira-kira 11.9 juta pemegang unit berbanding RM10.2 bilion pada tahun kewangan sebelumnya.
-
-Pengagihan pendapatan tahun ini turut menjadikan jumlah terkumpul ASB mencecah RM217.9 bilion sejak dana itu diperkenalkan pada 1990.
-
-Pencapaian tersebut mengukuhkan sumbangan berterusan PNB dalam usaha membina kekayaan masyarakat Bumiputera.
-
-Justeru ASNB menyeru lebih ramai rakyat Sarawak membina masa hadapan kewangan yang lebih kukuh menerusi seruan ‘Juh Melabur, anak Sarawak’, yang telah dilancarkan timbalan perdana menteri, Datuk Amar Fadillah Yusof, di cawangan ASNB kuching pada 22 November lalu.
-
-Kempen ‘Juh, Melabur Menang Mas’ adalah khusus untuk pelabur Sarawak yang berlangsung dari 1 November hingga 31 Januari 2027.
-
-Menerusi kempen berkenaan, pelabur yang membuat dan mengekalkan pelaburan bersih terkumpul sekurang-kurangnya RM5,000.00 sepanjang tempoh kempen layak menerima satu penyertaan automatik dalam cabutan bertuah, tertakluk kepada terma dan syarat.
-
-Kempen berkenaan turut menawarkan hadiah termasuk emas 999 seberat 20 gram, motosikal Yamaha LC135 fi, pakej percutian ke Mulu Marriott, kad hadiah IKEA serta baucar AirAsia, dengan nilai keseluruhan hadiah hampir RM50,000.00.
-
-Orang ramai boleh menyertai kempen berkenaan melalui aplikasi myasnb atau hadir ke kaunter cawangan asnb atau ejen. Info lanjut di ASNB.COM.MY – TVS
 
 
 ---

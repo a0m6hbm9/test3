@@ -1,3 +1,43 @@
+### Bushfire burning near Tasmanian hike contained, track to re-open
+
+*2026-12-31 20:48｜Meg Whitfield*
+
+A bushfire sparked by a band of dry lightning in the state's remote south-west has been contained, allowing a multi-day hiking track to be re-opened to new walkers.
+
+標籤：Bushfires
+
+
+---
+### Inside Havana, some fear more bombs as Trump keeps Cuba guessing
+
+*2026-12-31 20:47｜Kamin Gock and Bradley McLennan*
+
+In Cuba's capital, Havana, radiographer Susana Morúa is filled with despair when she thinks about the future for her three-year-old twins.
+
+標籤：World Politics、Unrest, Conflict and War
+
+
+---
+### Taipans coach launches expletive-laden tirade at NBL referee
+
+*2026-12-31 20:41*
+
+Adam Forde's immediate future as Cairns Taipans coach is up in the air after he swore at an NBL referee during last night's game against the New Zealand Breakers.
+
+標籤：NBL、Basketball、Sport
+
+
+---
+### The world welcomes in 2027 with fireworks and celebrations
+
+*2026-12-31 20:26｜Thomas Morgan*
+
+From far-flung islands in the Pacific to some of the world's biggest metropolises, revellers farewelled 2026 and celebrated the start of a new year.
+
+標籤：New Year、Community and Cultural Events
+
+
+---
 ### Police generally happy with Victorian New Year's Eve revellers
 
 *2026-12-31 20:08*
@@ -198,50 +238,10 @@ US rapper Future is accused of raping and assaulting an ex-girlfriend over sever
 
 
 ---
-### At least 65 feared dead after avalanche hits Indian Kashmir valley
+### Dozens dead after avalanche hits Indian Kashmir Valley
 
 *2026-12-31 08:38｜Bhat Burhan*
 
 Officials say a rescue operation is underway and they there are coordinating with teams on the ground to facilitate relief operations.
 
 標籤：Avalanches
-
-
----
-### Aussie coach addresses Smith's retirement speculation
-
-*2026-12-31 07:33*
-
-Andrew McDonald remains hopeful Steve Smith will play through Australia's bumper 2027 schedule, but is aware the end is near for the legendary batter.
-
-標籤：Cricket、Sport
-
-
----
-### Tributes for revered restaurateur who gave SA a taste of Vietnam
-
-*2026-12-31 07:09｜Daniel Keane*
-
-A restaurateur who arrived in Australia as a refugee "with nothing but the clothes on his back" is being remembered for helping introduce Vietnamese culture and cuisine to Adelaide, following his death at the age of 82.
-
-標籤：Chefs、Death and Dying
-
-
----
-### CommSec customers have passport details stolen in third-party hack
-
-*2026-12-31 06:59｜Ange Lavoipierre*
-
-An undisclosed number of Australian CommSec customers have had copies of their passports or photo ID stolen in a cyber attack on a foreign-owned ID verification provider.
-
-標籤：Cyber Security、Cyber Crime、AI、AI Ethics
-
-
----
-### US bans Chinese cars until at least 2042
-
-*2026-12-31 06:51*
-
-The US president, Donald Trump, has signed legislation banning the import and sale of Chinese cars for 15 years.
-
-標籤：Trade、World Politics、Automotive Industry
