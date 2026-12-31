@@ -1,3 +1,11 @@
+### 【環球薈報】年輕人政治冷感？南韓大學生寒冬上街捍衛司法獨立
+
+*2026-12-31 18:39*
+
+誰說年輕人只顧玩手機、追星，不關心政治？南韓最近一場政治風波，令全國多所大學的學生在寒冬走上街頭，甚至不惜冒著被父母責罵的風險，也要表達自己的政治立場。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### SBS 晚間新聞 (2026 年 12 月 31 日)
 
 *2026-12-31 18:30*
@@ -6,11 +14,11 @@
 
 
 ---
-### 造硬幣成本高過面值？澳洲鑄幣收益創近 10 年新高
+### 造硬幣成本高過面值？澳洲鑄幣收益創近10年新高
 
 *2026-12-31 17:27*
 
-整 5 仙同 10 仙硬幣嘅成本仲貴過個幣值本身？ #sbsaudiopodcast #sbscantonese #cantonese
+鑄造 5 仙和 10 仙硬幣的成本，高過幣值本身？ #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
@@ -18,7 +26,7 @@
 
 *2026-12-31 16:31*
 
-全球投資者剛經歷充滿變數的一年，踏入 2027 年，有分析機構建議投資者可留意幾個關鍵窗口，以便了解今年市場的實際變化。 #sbsaudiopodcast #sbscantonese #cantonese
+全球投資者剛經歷充滿變數的一年，踏入 2027 年，有分析機構建議投資者可留意多個關鍵窗口，以了解新一年市場的實際變化。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
@@ -787,11 +795,3 @@ Practise speaking the dialogue from episode #125 Returning or exchanging an item
 *2026-12-18 13:13*
 
 聖誕新年假期來臨，多地對交通違例實施雙倍扣分。另外昆州放寬「死火燈」使用規定，以提高道路安全。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS廣東話新聞 (2026 年 12 月 18 日)
-
-*2026-12-18 10:58*
-
-2026 年 12 月 18 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese

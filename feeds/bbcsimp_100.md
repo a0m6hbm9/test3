@@ -26,8 +26,6 @@
 
 中國外交部發言人毛寧星期四（12月31日）回應特朗普的決定說：「美方違背市場經濟規律，泛化國家安全概念，將經貿問題政治化、武器化，中方對此強烈不滿，堅決反對。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F523b%2Flive%2F4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp&q=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
-
 「這種保護主義措施損害美國消費者的利益，無助於美國產業發展，破壞全球產供鏈穩定。中方將堅決維護自身的正當合法權益。」 美國國會通過該法案時，華盛頓中國駐美國大使館一名發言人向BBC評論說，禁令「是典型的保護主義和經濟脅迫」。
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0nhrcxt.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 中國政府近年大力推動與補助電動車，電動卡車也正加速跟上腳步——數據顯示，中國2025年卡車銷售有29%是使用新能源，這個數字在2024年是14%。</em></p>
@@ -258,8 +256,6 @@ Meta首席人工智能官汪滔（Alexandr Wang）因一段外洩露錄音道歉
 
 中國電影監管機構每年只批准極少數外國電影在國內上映，近年尤其如此。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F523b%2Flive%2F4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp&q=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
-
 《好萊塢報導》（The Hollywood Reporter）引述匿名消息人士稱，中國監管機構認為該次訪問觸碰了「紅線」，因此指示戲院取消優先場放映。
 
 中國當局和戲院營運商均未有解釋取消首映禮及優先場放映的原因。
@@ -295,8 +291,6 @@ Meta首席人工智能官汪滔（Alexandr Wang）因一段外洩露錄音道歉
 北京星期二發出警告，敦促蒙古尊重中國的立場，並「抵制干涉」。
 
 這名男童於2015年5月出生，公開身份僅以阿勒坦納爾（A. Altannar）為人所知。他出生於美國，來自蒙古一個顯赫家族，是一對雙胞胎男孩的其中一人。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F523b%2Flive%2F4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp&q=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd814%2Flive%2Ffd004ee0-038b-11f2-961e-b970dd85c568.jpg.webp&q=75"></div><p align="center"><em>委內瑞拉過度總統德爾西·羅德里格斯（Delcy Rodríguez）</em></p>
 
@@ -439,8 +433,6 @@ Meta首席人工智能官汪滔（Alexandr Wang）因一段外洩露錄音道歉
 Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，未來十年內，AI「可能殺死全人類」的機率超過10%。
 
 本月較早時候，微軟總裁布拉德·史密斯（Brad Smith）警告，如如果不採取措施防範AI帶來的安全風險，可能會發生「真正的災難」。他說：「如果我們採取的措施仍然不足，恐怕留給我們的時間已經不多了。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F523b%2Flive%2F4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp&q=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
 
 此外，俄羅斯全面入侵烏克蘭至今已近五年，一些學者也指出，核戰爭的威脅仍然存在。今年5月，俄羅斯舉行了一系列核軍事演習，包括試射導彈。
 
@@ -626,8 +618,6 @@ BBC從義大利語翻譯的影片顯示，德梅奧討論「VICs [非常重要�
 
 「我的意思是，你必須有某種病態才會做這種事，但我們很喜歡他們。他們是我們認識的人，我們一起外出、共進晚餐、參加威尼斯電影節——他們幾乎變成朋友。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F523b%2Flive%2F4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp&q=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
-
 「所以總是那些你認識的20或30人，你像擠乳牛一樣榨取他們。對吧？」
 
 對此，時尚買手兼部落客普里亞·拉傑（Priya Raj）向BBC解釋：「此時道歉沒什麼用，而是長期提供妥善、真誠服務與關懷，才是留住奢侈品客戶的方式。」
@@ -659,8 +649,6 @@ BBC從義大利語翻譯的影片顯示，德梅奧討論「VICs [非常重要�
 ### 2026年15張最震撼的影像，如何與經典藝術作品互相呼應？
 
 *2026-12-31 00:23｜凱利‧格羅威爾（Kelly Grovier）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F523b%2Flive%2F4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp&q=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
 
 藝術史學家帶你欣賞今年最引人注目的攝影作品，探索它們如何與昔日經典傑作遙相呼應。
 
@@ -863,8 +851,6 @@ BBC從義大利語翻譯的影片顯示，德梅奧討論「VICs [非常重要�
 5月底，日本與菲律賓啟動專屬經濟區（EEZ）及大陸礁層劃界談判後， 中國海警以「執法巡查」名義進入台灣東部海域 ，並宣稱相關行動將「常態化」。8月， 疑似中國海上民兵的漁船也首次被發現在當地活動 。
 
 台灣東部海域是連接西太平洋的重要戰略空間。軍事專家分析，北京試圖透過海上活動強化海洋權益主張，並測試台灣及周邊國家的反應。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F523b%2Flive%2F4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp&q=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
 
 值得留意的是，11月前後，美方智庫與台灣國安單位曾指，中國解放軍在西太平洋及台灣周邊進行未對外預告的大規模海上兵力集結與演練。這場被外界稱為「無聲軍演」的軍事活動，中方並未否認，但反對「渲染操作」。
 
@@ -1082,8 +1068,6 @@ AI帶來產業發展機遇同時，也令資訊安全及技術監管成為新挑
 
 不過，煙火首先必須升上天空。為此，它需要燃料、提供氧氣的氧化劑，以及啟動反應的點火來源。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F523b%2Flive%2F4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp&q=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
-
 英國克蘭菲爾德大學（Cranfield University）國防化學教授傑姬·阿哈萬（Prof Jackie Akhavan）在BBC播客節目《Curious Cases》中表示：「當你施加某種啟動因素，例如熱、光或火花，化學反應就會開始。」
 
 大多數煙火使用的燃料與氧化劑，都混合在火藥之中，也就是俗稱的黑火藥（black powder）。
@@ -1229,8 +1213,6 @@ BBC訪問了來自美國各地的多名民眾，了解他們對這次行動的�
 就我所知，總統是在單方面採取行動，而且他已經不只一次這麼做。我們仍深陷尚未解決的伊朗衝突。不管你想怎麼稱呼它，那就是一場戰爭。坦白說，與這次對古巴採取行動相比，我們當初對伊朗動武，至少還有多出一百倍、可以明確證實的理由。
 
 憲法原則不應該因為白宮橢圓形辦公室裡坐的是誰而改變。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F523b%2Flive%2F4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp&q=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
 
 如果這位共和黨的總統只要認為某個外國政府構成威脅，就可以繞過國會，那麼當民主黨總統提出同樣理由時，還會剩下什麼有實質意義的限制？
 
@@ -1656,7 +1638,7 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 美國克里斯多福紐波特大學（Christopher Newport University）政治學副教授孫太一向BBC中文表示，華盛頓的最新措施如果得到嚴格落實，短期內可能增加中國先進製程晶片的生產成本，延緩產能擴張；但中長期也會進一步強化中國半導體產業自主研發和國產替代的動力。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ac24/live/ff69ee70-fd41-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=70"></div><p align="center"><em>一顆晶片</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ac24/live/ff69ee70-fd41-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一顆晶片</em></p>
 
 國會通過的法案包括三項立法，分別針對先進AI晶片、半導體製造設備及晶片流向監控。
 

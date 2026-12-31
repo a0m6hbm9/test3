@@ -1,3 +1,63 @@
+### 《8视界》年度十大新闻投选揭晓 哪两则新闻最受关注？
+
+*2026-12-31 15:12｜8world*
+
+摘要：《8视界新闻网》2026年度十大新闻投选揭晓，烟霾来袭和全球晶片角力升温分别成最受关注本地、国际新闻。
+
+本地榜中，私人巴士CTE连撞多车、饮料瓶罐退费制开跑分列第二和第三。
+
+国际榜中，尼泊尔洪灾和印尼林火恶化分列第二和第三；烟霾课题同时跻身本地与国际前三。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fimage.gif%3Fitok%3DqhUJrGlf&q=75"></div><p align="center"><em>（图：CNA、网络、路透社）</em></p>
+
+《8视界新闻网》2026年度十大本地与国际新闻投选活动圆满结束，投选结果正式揭晓！烟霾来袭及全球晶片角力升温，分别成为最多读者投选的年度本地与国际新闻。
+
+本地新闻方面，《2015年以来最严重 烟霾来袭冲击社会各层面》以约25%的得票率位居榜首，反映读者对烟霾问题及其对健康和日常生活影响的关注。
+
+《私人巴士CTE连撞多车 警方现场开枪击毙司机》以约23%的得票率紧随其后。
+
+排名第三的是《饮料瓶罐退费制开跑 措施细节引发广泛讨论》，得票率约9%。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Ftop10result-local.png%3Fitok%3Dtp93ETbO&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fayt_3713.jpg%3Fitok%3DVKi9cy48&q=75"></div><p align="center"><em>CTE巴士撞多车 警现场开多枪 40岁司机身亡</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--b3ngjkLj--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F30%2Fw_8.jpg%3Fitok%3DG5NGj4m-&q=75"></div><p align="center"><em>W 8</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F16%2Fistock-1248692608.jpg%3Fitok%3Dbugkj0Pf&q=75"></div><p align="center"><em>樟宜机场网络安全事故 外泄资料涉及8月1日前部分航班</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F08%2Fgrab_20260908_123048_1831.jpg%3Fitok%3DNHjrR4lw&q=75"></div><p align="center"><em>总理：部长薪金逐年调整 现任政务官加薪最高9%</em></p>
+
+国际新闻方面，《英伟达爆发领导层危机 全球晶片角力升温》以约21%的得票率拔得头筹。
+
+随着人工智能技术迅速发展，全球晶片产业的竞争不仅牵动科技与经济发展，也成为国际地缘政治的重要议题。
+
+《尼泊尔严重洪灾重创当地 外国游客也受波及》及《印尼林火恶化 跨境烟霾再袭东南亚》分别以约16%及15%的得票率，排名第二和第三。
+
+值得一提的是，烟霾相关新闻同时跻身本地与国际新闻前三名，反映读者对这一跨境环境课题的关注。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F261231-top10result_int.png%3Fitok%3DIiCeNeT6&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_153311.png%3Fitok%3Du_rpUvF1&q=75"></div><p align="center"><em>尼泊尔洪灾再有541名失踪者宣告死亡 灾难死亡人数增至4568人</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F27%2F2026-10-27_23h12_30.png%3Fitok%3DZ6rsoZoW&q=75"></div><p align="center"><em>印尼烟霾酿至少35万人患呼吸道疾病 当局出动“氧气巴士”救急</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F07%2Fscreenshot_2026-08-07_080952.png%3Fitok%3DN55Ksy79&q=75"></div><p align="center"><em>伊朗：美国满足条件才重开霍尔木兹海峡</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F20%2Fistock-2211925478.jpg%3Fitok%3Dbt9PbUN3&q=75"></div><p align="center"><em>美国拟对新加坡等14个贸易伙伴加征关税 中国大陆税率或最高</em></p>
+
+感谢所有踊跃参与投选活动的读者，与《8视界新闻网》一同回顾2026年的重大新闻事件，见证本地与国际社会的变迁。
+
+新的一年，《8视界新闻网》将继续为读者带来及时、准确且全面的新闻报道，紧贴国内外时事动态，与你一起见证更多重要时刻。 更多内容，请浏览 《2026年度十大新闻》专页 。
+
+標籤：2026年十大新闻、2026 Top Ten News
+
+
+---
 ### 中国男童独自玩束线带勒颈险窒息 幸获邻居救命
 
 *2026-12-31 15:22｜8world*
@@ -610,28 +670,6 @@ Meta四个月前也达成类似的和解。目前全球已有超过20个国家�
 
 
 ---
-### 151人涉诈骗及充当钱骡助查 受害者损失总额约为190万元
-
-*2026-12-31 11:27｜8world*
-
-摘要：警方在全岛展开为期两周的执法行动。共有151人因涉嫌诈骗或充当钱骡而协助调查。他们的年龄介于16到82岁。
-
-初步调查显示，这151人涉及超过306起诈骗案，受害者总损失金额大约为190万元。
-
-他们涉及的诈骗案包括电子商务诈骗、网络钓鱼诈骗、求职诈骗、冒充政府官员诈骗，以及投资诈骗。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/spf_police_logo.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>151人涉诈骗及充当钱骡助查。</em></p>
-
-警方在全岛展开为期两周的执法行动。共有151人因涉嫌诈骗或充当钱骡而协助调查。初步调查显示，他们涉及超过306起诈骗案，受害者总损失金额大约为190万元。 警方今天（31日）发文告表示，网络指挥处（Cyber Command）和七个警署的警员，在12月17日到30日期间展开执法行动。共有100名男子和51名女子协助警方调查。其中，年龄最小的才16岁，最年长的则有82岁。 初步调查显示，这151人涉及超过306起诈骗案，主要包括电子商务诈骗、网络钓鱼诈骗、求职诈骗、冒充政府官员诈骗，以及投资诈骗。他们目前因涉嫌欺诈、洗钱或无执照提供支付服务而接受调查。 根据我国法律，欺骗罪成最高可被判十年监禁和罚款。洗钱罪成最高可被判十年监禁、50万元罚款或两者兼施。无执照提供支付服务罪成，最高可被判12万5000元罚款、三年监禁或两者兼施。 警方也提醒，诈骗分子以及诈骗集团的成员或招募人员，将面对至少六下、最多24下强制鞭刑。至于协助诈骗分子洗钱、提供电话SIM卡或Singpass登录资料的钱骡，则可面对最高12下酌情鞭刑。 警方强调，任何被发现与这类罪案有关的人士都将被追究责任。在设施限制框架（Facility Restriction Framework）下，涉及钱骡罪行的人士，无论是在调查中被评估为高风险、已被警告、被罚款、被控或被定罪，都可能面临银行服务及手机线路使用的限制，以防止他们继续协助诈骗活动。 此外，涉及诈骗活动外国人的学生准证或工作准证可能被重新审查及撤销，并可能在调查结束后被遣送出境。
-
-標籤：警方、执法行动、诈骗、钱骡、网络指挥处
-
-
----
 ### 印尼东爪哇南部海域发生6.8级地震 多地有感
 
 *2026-12-31 12:34｜8world*
@@ -680,7 +718,7 @@ Meta四个月前也达成类似的和解。目前全球已有超过20个国家�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/image-cc626d2e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>巫统副主席佐哈里。（图：马新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fimage-cc626d2e.jpg%3Fitok%3DXZLGlJId&q=75"></div><p align="center"><em>巫统副主席佐哈里。（图：马新社）</em></p>
 
 马来西亚巫统宣布将在明年1月召开特别代表大会决定是否留在内阁，但巫统副主席佐哈里率先表态，重申他将遵照国家元首的谕令，留任部长直到国会任期结束。
 
@@ -708,7 +746,7 @@ Meta四个月前也达成类似的和解。目前全球已有超过20个国家�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/screenshot_2026-12-31_090842.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fscreenshot_2026-12-31_090842.png%3Fitok%3DAPU6nFy0&q=75"></div>
 
 林秀琴宣布明天（1日）推行黄金新婚计划。（图：东方日报）
 
@@ -1020,7 +1058,7 @@ Meta四个月前也达成类似的和解。目前全球已有超过20个国家�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/ap26352391340193.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>比亚迪位于北京的门店。（图：美联社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fap26352391340193.jpg%3Fitok%3D2or2pk4u&q=75"></div><p align="center"><em>比亚迪位于北京的门店。（图：美联社）</em></p>
 
 美国总统特朗普签署法案，禁止中国汽车进入美国市场，禁令将至少持续到2042年。
 
@@ -1050,7 +1088,7 @@ Meta四个月前也达成类似的和解。目前全球已有超过20个国家�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/china.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fchina.jpg%3Fitok%3D9XBdZsm3&q=75"></div>
 
 美国部分晶片管制措施或延至明年下半年落实。（图：彭博社）
 
@@ -1108,7 +1146,7 @@ Meta四个月前也达成类似的和解。目前全球已有超过20个国家�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/unname_7.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Funname_7.jpg%3Fitok%3DAQnf9HUN&q=75"></div>
 
 前总理内坦亚胡要求延迟搬离官邸，因此艾森科特目前仍住在酒店。（图：路透社）
 
@@ -1130,7 +1168,7 @@ Meta四个月前也达成类似的和解。目前全球已有超过20个国家�
 
 利库德集团也发布视频，展示公寓内部情况，以反驳有关内坦亚胡入住“豪华公寓”的说法。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/unname_8.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Funname_8.jpg%3Fitok%3DptyTQcgS&q=75"></div>
 
 利库德集团发布视频，展示公寓内部情况，以反驳有关内坦亚胡入住“豪华公寓”的说法。（视频截图：X）
 
@@ -1274,7 +1312,7 @@ Meta四个月前也达成类似的和解。目前全球已有超过20个国家�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/korea.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fkorea.jpg%3Fitok%3Dg5uoFPoM&q=75"></div>
 
 韩国拟推出留学生新签证政策，鼓励高技术人才留韩就业。（图：韩联社）
 
@@ -1310,7 +1348,7 @@ Meta四个月前也达成类似的和解。目前全球已有超过20个国家�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/28/screenshot_2026-12-28_172905.png?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_172905.png%3Fitok%3DsDB2qHAS&q=75"></div><p align="center"><em>美国总统特朗普。（图：法新社）</em></p>
 
 据报道，美国总统特朗普正认真考虑再次对伊朗发动大规模军事打击行动。
 
@@ -1350,7 +1388,7 @@ Meta四个月前也达成类似的和解。目前全球已有超过20个国家�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/canva_72.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fcanva_72.png%3Fitok%3DBTFsx5Qy&q=75"></div>
 
 中国福建省最高的摩天轮“福州之眼”原定明年元旦正式开放，岂料开放前夕其中一个座舱突然起火，所幸无人伤亡。（图：山西经济日报）
 
@@ -1374,7 +1412,7 @@ Meta四个月前也达成类似的和解。目前全球已有超过20个国家�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/taiwan.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Ftaiwan.jpg%3Fitok%3D7MIx2P_6&q=75"></div>
 
 被告刘柏葳（白衣者）二审维持无期徒刑，死者家属忧心他日后假释出狱。（图：东森新闻）
 
@@ -1414,7 +1452,7 @@ Meta四个月前也达成类似的和解。目前全球已有超过20个国家�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/unname_9.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Funname_9.jpg%3Fitok%3DO8W6y58Y&q=75"></div>
 
 高若翔被判监禁一年八个月，并被处以罚金10万元人民币。（图：香港01、网络）
 
@@ -1428,7 +1466,7 @@ Meta四个月前也达成类似的和解。目前全球已有超过20个国家�
 
 事件发酵后，小米公司向博主提起民事诉讼。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/screenshot_2026-12-31_120308.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fscreenshot_2026-12-31_120308.png%3Fitok%3DwhIJnGNJ&q=75"></div>
 
 汽车博主高若翔及其团队于2024年8月策划并发布一段小米SU7与其他品牌汽车进行碰撞测试的视频。（图：网络）
 

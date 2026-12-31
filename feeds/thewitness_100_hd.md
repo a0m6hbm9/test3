@@ -218,41 +218,15 @@
 ---
 ### 房協高級經理涉於太古城超市偷食物　准保釋明年2月再訊
 
-*2026-12-30 17:36*
+*2026-12-30 17:36｜更新：2026-12-30 17:36｜The Witness*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2022%2F04%2Fcropped-1.png&q=75"></div>
-
-身在現場 見證記錄
-
-Search
-
-* 2026.12.30 * 17:36
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0362_04_link_01-copy.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261230101244im_%2Fhttps%3A%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0362_04_link_01-copy.jpg&q=75"></div>
 
 42 歲房協高級經理)涉於太古城超巿內偷竊牛扒、三文魚和牛油果等食物，被控 1 項盜竊罪，案件周三（30 日）於東區裁判法院提堂。王證瑜裁判官批准案件押後至 2027 年 2 月 16 日再訊，被告續准以現金 500 元保釋。
 
 被告胡燕姍(42 歲，報稱房協高級經理)，被控於 2026 年 8 月 13 日在太古城康怡廣場永旺百貨內偷竊 1 包西冷扒、1 盒即食海蜇、1 包湯包、1 包咖哩扎肉、1 包三文魚柳、1 個牛油果、及 1 包滷水大腸，而上述物品為永旺（香港）百貨有限公司的財產。
 
-ESCC2579/2026
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2Felementor%2Fthumbs%2Fthumbnail_1200x900-rxn37kbm61z3prezmoj7uxzopep260tex877n5c3s8.png&q=75"></div>
-
-焦點
-
-2026.12.30
-
-最新文章
-
-最新影片
-
-報道全部免費向公眾開放，有賴讀者付費支持營運 訂閱贊助
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2022%2F04%2Fcropped-2.png&q=75"></div>
-
-由一群前法庭記者創立。在瞬息萬變的時代，我們身在香港和法庭現場，見證記錄。
-
-標籤：法庭、房協高級經理、盜竊、社會、超市
+標籤：房協高級經理、盜竊、社會、超市
 
 
 ---

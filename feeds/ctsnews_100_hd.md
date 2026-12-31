@@ -14,94 +14,6 @@
 
 
 ---
-### 0-18歲兒少成長津貼　1/4起線上申請依「身分證尾數」分流 - 政治
-
-*2026-12-31 15:02｜華視新聞網*
-
-0-18歲兒少成長津貼 1/4起線上申請依「身分證尾數」分流
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/8f/b7/a7/44/8fb7a744afef2a99e23db3c0505f2231.webp"></div><p align="center"><em>圖 / 衛福部</em></p>
-
-衛福部配合行政院「台灣人口對策新戰略－家庭支持篇」措施，推動「0-18歲兒少成長津貼」，提供符合資格兒少每人每月新台幣5,000元，透過現金及專戶津貼雙軌支持，不排富、不排擠、免開戶、免排隊，預計116年1月4日上午10時起開放線上申請，首週「依身分證尾數」分流辦理，1月9日起則不分尾數全面開放申請，期望為育兒家庭減輕負擔，並為孩子的未來累積資源。
-
-衛福部表示，成長津貼不排富，提供給具中華民國國籍、在國內現有戶籍，且最近一年居住國內超過183日之兒少，以及政府派赴國外工作人員之子女，每人每月發放5,000元。
-
-衛福部指出，在領取成長津貼的同時，家長仍可領取育兒津貼或托育補助，福利疊加不排擠，且成長津貼不計入家庭總收入、家庭財產及救助總金額，不影響弱勢民眾其他福利，可以安心領取。
-
-衛福部說，申領成長津貼採「現金」及「專戶」雙軌制。「現金」津貼由法定代理人或實際照顧者申領，未滿6歲兒少每人每月發放5,000元；滿6歲當月至滿18歲當月，每人每月發放2,500元。「專戶」津貼則是由政府設立成長津貼專戶，自兒少滿6歲當月至滿18歲當月，每月提撥2,500元，年滿18歲次月起10年內可申請領回。
-
-衛福部指出，成長津貼預計將提供「線上」、「臨櫃」兩階段申請方式，第一階段於116年1月4日上午10時起開放線上申請，民眾屆時可透過「0-18歲兒少成長津貼」官方網站提出申請，依序完成Email驗證、填寫登記資料。為了民眾申辦作業順利，首週「依身分證尾數」分流辦理：
-
-第二階段開放臨櫃申請，可至兒少戶籍地鄉（鎮、市、區）公所臨櫃申辦，上路日期將另行公告。
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/56/35/5c/89/56355c891f3d7bd4040b3c476bb7e685.webp"></div>
-
-衛福部強調，成長津貼採「先受理、後撥款」，實際撥款預計於116年度中央政府總預算完成法定程序後3個月內辦理。凡116年內完成申請且符合資格者，均追溯自116年1月起算，不因申請先後而有差別，民眾不用擔心。
-
-衛福部也提醒民眾認明官方網站，小心詐騙；如接獲可疑來電或訊息，請撥打165反詐騙專線。相關資訊請至衛福部社會及家庭署及「 0-18歲兒少成長津貼 」官方網站查詢。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3f9uowhENhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O0saqR9NDpU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O43RQnsLU18/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Dq91f-c5Hnw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612313117870.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612313117867.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612313117866.jpg"></div>
-
-標籤：衛福部、兒少成長津貼
-
-
----
-### 塞爾提克再退公牛　創81年隊史第2次「單月全勝」 - 運動
-
-*2026-12-31 14:50｜華視新聞網*
-
-塞爾提克再退公牛 創81年隊史第2次「單月全勝」
-
-來關心美國職籃NBA，「綠衫軍」波士頓塞爾提克，創下了隊史新頁。他們在今(31)日進行2026年的最後一場比賽，包括當家一哥塔圖姆(Jayson Tatum)在內，有3人攻下超過20分，以115比100打贏芝加哥公牛，不只豪取13連勝，更在12月完成「單月全勝」的紀錄。在他們創隊的81年歷史中，這僅僅是第2次能達成這項成就，相當難得。
-
-賽事主播說：「Tatum要操刀最後一擊，他往底線切入，創造三分球機會，Hauser，喔耶。」面對三個人包夾，已經退無可退，但塞爾提克一哥Jayson Tatum，硬是能找到機會。助攻射手Sam Hauser飆進壓哨外線，相信隊友投得進，連瞄都不瞄一眼。
-
-賽事主播說：「Pritchard開火了，又命中啦。」近況超火燙的綠衫軍，帶著12連勝氣勢踢館公牛，是他們在2026年的最後一戰。板凳出發的Payton Pritchard，猛砍全隊最高27分，率隊拉開雙位數領先。
-
-賽事主播說：「Paul George踩進去 PG再進帳2分。」儘管公牛持續追趕，但塞爾提克兵多將廣，老將Paul George也拿25分。Tatum展現球星風範，繳出24分10助攻雙十成績單，綠衫軍有3人得分破20大關。
-
-賽事主播說：「塞爾提克拿到本季第25勝，連勝也延續到第13場。」最終比數115比100，塞爾提克不只豪取13連勝，也創下了12月全勝的紀錄。
-
-從黃蜂、活塞、老鷹，到NBA盃冠軍賽擊敗馬刺，塞爾提克一路贏贏贏，完美衝進2027。而這是他們隊史81個賽季，僅僅第2度的單月全勝，上一次要回溯到1959年，實在難能可貴。打贏球賽後繼續練，塞爾提克持續以25勝8敗，穩坐東區龍頭，迎接嶄新一年。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3f9uowhENhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O0saqR9NDpU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O43RQnsLU18/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Dq91f-c5Hnw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-標籤：塞爾提克、全勝、芝加哥公牛、綠衫軍
-
-
----
-### 中國福建官場再傳高官落馬　離卸任僅約50天 - 國際
-
-*2026-12-31 14:40｜華視新聞網*
-
-中國福建官場再傳高官落馬 離卸任僅約50天
-
-中國官方30日下午表示，前福建省紀律檢查委員會書記魏曉奎，因為涉嫌嚴重違紀違法，目前正在接受調查，不過沒有說明具體原因。
-
-魏曉奎從2024年11月起，先後擔任福建省副省長、福建省委員會常委、省紀委書記等等職位。距離他卸任省紀委書記，只有1個月又20天，沒想到就遭到官方搜查。今年福建省的官場也持續遭到清洗，從8月至今，已經有6名高官遭到調查。
-
-標籤：中國、違紀、福建、高官
-
-
----
 ### 跨年一級戰區！　台北信義區超商拆門.出動行動購物車 - 生活
 
 *2026-12-31 13:10｜華視新聞網*
@@ -194,7 +106,7 @@
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Dq91f-c5Hnw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbb%2F4f%2F76%2F01%2Fbb4f76010185cea08389b2e21fdf6ee2.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/bb/4f/76/01/bb4f76010185cea08389b2e21fdf6ee2.webp"></div>
 
 標籤：封路、市府路、市民廣場、蔣萬安、縫合、洪婉臻
 
@@ -304,7 +216,7 @@
 
 *2026-12-31 12:35｜華視新聞網*
 
-跨年開唱！粉絲漏夜排長龍 出動帳篷.紙箱卡位
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117799.jpg"></div><p align="center"><em>跨年開唱！粉絲漏夜排長龍 出動帳篷.紙箱卡位</em></p>
 
 迎接2027年，各縣市的跨年晚會今晚登場，桃園市今(2026)年陣容集結「玖壹壹」、「八三夭」！今(31)日一大清早，桃園機場捷運站附近就出現長長排隊人龍，要搶最佳位置，而在高雄市的跨年也同樣人氣旺！夢時代廣場一早就有大批民眾來卡位，粉絲們頂著寒風苦等十幾個小時，就是為了一睹偶像風采。
 
@@ -324,11 +236,11 @@
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Dq91f-c5Hnw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117829.jpg"></div>
+
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117686.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116997.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116967.jpg"></div>
 
 標籤：排隊、卡位、晚會、跨年、2027
 
@@ -356,9 +268,9 @@
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Dq91f-c5Hnw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117698.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117698.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F07%2F31%2F70%2F6b%2F0731706b4680d0fff8f375e47325968c.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/07/31/70/6b/0731706b4680d0fff8f375e47325968c.webp"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116579.jpg"></div>
 
@@ -510,6 +422,50 @@
 
 
 ---
+### 0-18歲兒少成長津貼　1/4起線上申請依「身分證尾數」分流 - 政治
+
+*2026-12-31 15:02｜華視新聞網*
+
+0-18歲兒少成長津貼 1/4起線上申請依「身分證尾數」分流
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/8f/b7/a7/44/8fb7a744afef2a99e23db3c0505f2231.webp"></div><p align="center"><em>圖 / 衛福部</em></p>
+
+衛福部配合行政院「台灣人口對策新戰略－家庭支持篇」措施，推動「0-18歲兒少成長津貼」，提供符合資格兒少每人每月新台幣5,000元，透過現金及專戶津貼雙軌支持，不排富、不排擠、免開戶、免排隊，預計116年1月4日上午10時起開放線上申請，首週「依身分證尾數」分流辦理，1月9日起則不分尾數全面開放申請，期望為育兒家庭減輕負擔，並為孩子的未來累積資源。
+
+衛福部表示，成長津貼不排富，提供給具中華民國國籍、在國內現有戶籍，且最近一年居住國內超過183日之兒少，以及政府派赴國外工作人員之子女，每人每月發放5,000元。
+
+衛福部指出，在領取成長津貼的同時，家長仍可領取育兒津貼或托育補助，福利疊加不排擠，且成長津貼不計入家庭總收入、家庭財產及救助總金額，不影響弱勢民眾其他福利，可以安心領取。
+
+衛福部說，申領成長津貼採「現金」及「專戶」雙軌制。「現金」津貼由法定代理人或實際照顧者申領，未滿6歲兒少每人每月發放5,000元；滿6歲當月至滿18歲當月，每人每月發放2,500元。「專戶」津貼則是由政府設立成長津貼專戶，自兒少滿6歲當月至滿18歲當月，每月提撥2,500元，年滿18歲次月起10年內可申請領回。
+
+衛福部指出，成長津貼預計將提供「線上」、「臨櫃」兩階段申請方式，第一階段於116年1月4日上午10時起開放線上申請，民眾屆時可透過「0-18歲兒少成長津貼」官方網站提出申請，依序完成Email驗證、填寫登記資料。為了民眾申辦作業順利，首週「依身分證尾數」分流辦理：
+
+第二階段開放臨櫃申請，可至兒少戶籍地鄉（鎮、市、區）公所臨櫃申辦，上路日期將另行公告。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/56/35/5c/89/56355c891f3d7bd4040b3c476bb7e685.webp"></div>
+
+衛福部強調，成長津貼採「先受理、後撥款」，實際撥款預計於116年度中央政府總預算完成法定程序後3個月內辦理。凡116年內完成申請且符合資格者，均追溯自116年1月起算，不因申請先後而有差別，民眾不用擔心。
+
+衛福部也提醒民眾認明官方網站，小心詐騙；如接獲可疑來電或訊息，請撥打165反詐騙專線。相關資訊請至衛福部社會及家庭署及「 0-18歲兒少成長津貼 」官方網站查詢。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3f9uowhENhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O0saqR9NDpU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/O43RQnsLU18/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Dq91f-c5Hnw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612313117870.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612313117867.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612313117866.jpg"></div>
+
+標籤：衛福部、兒少成長津貼
+
+
+---
 ### 緊鄰軌道.轉運站！　礁溪車站旁鷹架強風中劇烈晃動 - 綜合
 
 *2026-12-31 12:20｜華視新聞網*
@@ -534,7 +490,7 @@
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Dq91f-c5Hnw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117570.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117570.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117782.jpg"></div>
 
@@ -638,9 +594,9 @@
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117695.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117694.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117694.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117693.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117693.jpg"></div>
 
 標籤：精品咖啡
 
@@ -702,11 +658,11 @@ Musetti 錯過跟家人一起歡度耶誕節沒關係，他帶回超大好禮，
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Dq91f-c5Hnw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F01%2F18%2F80%2F9b%2F0118809b851f6f9f44f1352f779e75b6.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/01/18/80/9b/0118809b851f6f9f44f1352f779e75b6.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F85%2F89%2F34%2F01%2F8589340148d3db4362077ef5fedefdef.webp&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/85/89/34/01/8589340148d3db4362077ef5fedefdef.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F83%2F25%2Fe3%2F9f%2F8325e39fce6abf6ce6541a386a74c799.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/83/25/e3/9f/8325e39fce6abf6ce6541a386a74c799.webp"></div>
 
 標籤：天氣、冷氣團、降溫、氣象
 
@@ -844,11 +800,11 @@ Musetti 錯過跟家人一起歡度耶誕節沒關係，他帶回超大好禮，
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Dq91f-c5Hnw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202609%2F202609263082409.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202609/202609263082409.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F0b%2F92%2F76%2F7a%2F0b92767a8134704bfa00a0d7bbf08908.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/0b/92/76/7a/0b92767a8134704bfa00a0d7bbf08908.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fde%2F86%2F33%2Fe0%2Fde8633e0334556af7b0d72b31a8266d1.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/de/86/33/e0/de8633e0334556af7b0d72b31a8266d1.webp"></div>
 
 標籤：藝人、明星、瑜珈、華視新聞雜誌、孫越、陳淑麗、反菸、公益
 

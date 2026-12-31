@@ -1,3 +1,11 @@
+### 【環球薈報】年輕人政治冷感？南韓大學生寒冬上街捍衛司法獨立
+
+*2026-12-31 18:39*
+
+誰說年輕人只顧玩手機、追星，不關心政治？南韓最近一場政治風波，令全國多所大學的學生在寒冬走上街頭，甚至不惜冒著被父母責罵的風險，也要表達自己的政治立場。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### SBS 晚間新聞 (2026 年 12 月 31 日)
 
 *2026-12-31 18:30*
@@ -6,11 +14,11 @@
 
 
 ---
-### 造硬幣成本高過面值？澳洲鑄幣收益創近 10 年新高
+### 造硬幣成本高過面值？澳洲鑄幣收益創近10年新高
 
 *2026-12-31 17:27*
 
-整 5 仙同 10 仙硬幣嘅成本仲貴過個幣值本身？ #sbsaudiopodcast #sbscantonese #cantonese
+鑄造 5 仙和 10 仙硬幣的成本，高過幣值本身？ #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
@@ -18,7 +26,7 @@
 
 *2026-12-31 16:31*
 
-全球投資者剛經歷充滿變數的一年，踏入 2027 年，有分析機構建議投資者可留意幾個關鍵窗口，以便了解今年市場的實際變化。 #sbsaudiopodcast #sbscantonese #cantonese
+全球投資者剛經歷充滿變數的一年，踏入 2027 年，有分析機構建議投資者可留意多個關鍵窗口，以了解新一年市場的實際變化。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
@@ -387,11 +395,3 @@ Do you ever feel like you're being watched — through CCTV cameras, smart glass
 *2026-12-24 18:02*
 
 請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【環球薈報】財來自有方 英國每戶每年課金睇BBC
-
-*2026-12-24 17:26*
-
-英國近年面對財政壓力，同時亦要應對青年失業問題，以及數碼時代帶來的各種挑戰。有見及此，英國政府計劃改革兩項影響深遠的制度。 #sbsaudiopodcast #sbscantonese #cantonese

@@ -976,7 +976,7 @@ VirusTotal 是一個線上資安檢測平台，可以簡單用來檢查檔案或
 
 *2026-12-28 23:59｜更新：2026-12-29 10:06｜李宥妍*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-29-dsc08220.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-29-dsc08220.webp&q=75"></div>
 
 【李宥妍、蔡依璇／台北報導】今（12月28）天是全國客家日，客家委員會首度用「語言復振影展」紀念這一天。客委會主委古秀妃表示，用電影討論語言復振是個嘗試，許多電影表面和語言復振無關，但語言卻是鑲在其中，看不太清楚，但又很關鍵。她強調，語言復振議題沒有結束的一天，「全球少數的語言一直在消失，台灣的平埔族、原住民的語言也面臨到同樣的困難。所以，在這條路上我們不會停止努力。」
 
@@ -2538,7 +2538,7 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 <div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-06-fan09638.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>記者會特別安排交陪奉茶對談，金鐘廣播主持人陳明珠主持（左）擔任座談主持，與荒野基金會創辦人徐仁修（中）、遠流出版公司董事長王榮文（右）分享諺語及個人經驗。范修語攝</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-04-0-5.webp&q=75"></div><p align="center"><em>聽到哪句，你就可秒辨識他是客家人？</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/08/2026-08-04-0-5.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>聽到哪句，你就可秒辨識他是客家人？</em></p>
 
 除了對談活動，現場更邀請今年榮獲第14屆世界合唱大賽三面金牌的「尼布恩合唱團」，到場演繹《布農組曲》，以世界級的多聲部和聲，展現原鄉與自然共生的生命力。
 

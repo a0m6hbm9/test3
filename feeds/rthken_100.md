@@ -1,3 +1,15 @@
+### Unis submit proposals as application deadline closes
+
+*2026-12-31 15:50*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883528_1_20261231153042.jpg&q=75"></div>
+
+The project is the first of three university towns planned under the Northern Metropolis.
+
+At least four universities in Hong Kong have submitted proposals for campus sites in the Hung Shui Kiu university town, with the application deadline closing on Thursday. The three sites in the Hung Shui Kiu campus area total about 26 hectares. The project is the first of three university towns planned under the Northern Metropolis. The Chinese University of Hong Kong said it aims to deepen collaboration with leading institutions and partners in the mainland and beyond, with shared teaching and research facilities to foster joint programmes, research and exchange. City University of Hong Kong, meanwhile, proposed to establish a global campus that brings together international research talent and students. The university said the initiative would also support the long-term development needs of the Greater Bay Area while helping Hong Kong better integrate into and contribute to national development. If the government accepts its proposal, CityU expects to begin construction of major buildings in 2027 and to welcome its first cohort of students in the 2032-33 academic year. The Hong Kong University of Science and Technology said it hopes to foster an integrated, industry-facing innovation ecosystem that connects applied education, frontier research, technology translation and international talent for the benefit of Hong Kong, the Greater Bay Area and beyond. It added that leading universities and research institutions across Europe, Asia and the Middle East have expressed strong interest in partnering with HKUST on postgraduate education, applied research and global talent exchange within the proposed ecosystem. Lingnan University said it looks forward to seizing the opportunities presented by the Hung Shui Kiu university town and fully leveraging the area’s advantages for integrated development across education, technology and industry. By strengthening industry-academia-research collaboration, Lingnan aims to align academic research more closely with practical industry needs and help translate research findings into practical applications and wider adoption.
+
+
+---
 ### Five remanded in custody over Sha Tin slope collapse
 
 *2026-12-31 14:57*
@@ -50,7 +62,7 @@ Hong Kong stocks ended on Thursday with a small gain but closed out the year mor
 
 *2026-12-31 12:32*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883504_2_20261231145216.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883504_3_20261231155906.jpg&q=75"></div>
 
 The building owner told police that no one was inside when the fire started. Photo: RTHK
 
@@ -1243,15 +1255,3 @@ The Immigration Department will launch a pilot automated immigration clearance s
 *2026-12-28 15:43*
 
 US President Donald Trump said on Monday that his country had struck military facilities in Cuba's capital Havana. "Our strike on Cuba was completely successful, and all offensive weapons, of which there were many, have been eliminated and destroyed," Trump added in his Truth Social post, saying a military facility and naval shipyard were hit. The prospect of conflict in Cuba, on top of the war with Iran, has alarmed politicians across the spectrum in the US as well as around Latin America. "At my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba to eliminate its offensive drone and missile programme," Trump said in his post. "If Cuba makes any offensive moves against the US, a much more powerful and severe attack will be thrust upon them," he said, calling Cuba's government a "brutal dictatorship". Trump's administration has repeatedly claimed that the Cuban government is inept and corrupt, and called for its ouster, occasionally threatening military intervention. Cuba, which has been under economic sanctions from Washington for decades, denies it is a threat to the US. US Secretary of State Marco Rubio said Washington struck Cuba's "dangerous" drone programme because it posed a "threat to the national security of the United States". "The Cuban people deserve freedom, prosperity and peace not the failed system that has brought them oppression and poverty for 68 years," Rubio said in a post on his personal account on X. US defence secretary Pete Hegseth said US F-35 stealth fighters carried out strikes on targets in Cuba. He also claimed that Cuba had been "covertly procuring, assembling, storing, and testing" attack drones. In a social media post, Cuba's Deputy Foreign Minister Carlos Fernandez de Cossio quoted the government's long-time revolutionary motto: "Homeland or death, we will prevail." There was no further immediate official reaction from Havana. The strikes began at 3am Cuban time, and hit four warehouse units in Havana, with no further attacks planned, said a reporter from US broadcaster CBS on X, citing sources. Yoani Sanchez, a prominent journalist and blogger in Havana, said on X that most of the city had electricity, and some people in the Luyano neighbourhood and near the bay had reported hearing explosions. (Reuters/AFP)
-
-
----
-### Mainland man held over 80 live birds found in luggage
-
-*2026-12-28 15:25*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883101_1_20261228141640.jpg&q=75"></div>
-
-The 80 birds were found in cages in the luggage of the mainland traveller. Photo courtesy of Information Services Department
-
-Customs have seized 80 suspected illegally imported live birds at Lo Wu that have an estimated market value of about HK$12,000. They were found in the luggage of a 31-year-old mainland man who had been stopped by officers on Sunday. He was arrested, and the case was handed over to the Agriculture, Fisheries and Conservation Department for follow-up investigations. Under the Public Health (Animals and Birds) Regulations, it is an offence to import any bird unless it is accompanied by a valid health certificate. Upon conviction, an offender can be fined up to HK$25,000. The Customs and Excise Department has called on the public to report any suspected illegal import of live birds.

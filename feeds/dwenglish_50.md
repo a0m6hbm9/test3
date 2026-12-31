@@ -38,7 +38,7 @@ It's been a tough year for Chancellor Friedrich Merz. The far-right AfD has long
 
 
 ---
-### India news: Severe cold wave disrupt northern India's New Year plans
+### India news: Severe cold wave disrupts northern India's New Year plans
 
 *2026-12-31 05:38*
 

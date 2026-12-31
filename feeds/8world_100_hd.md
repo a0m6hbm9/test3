@@ -1,3 +1,63 @@
+### 《8视界》年度十大新闻投选揭晓 哪两则新闻最受关注？
+
+*2026-12-31 15:12｜8world*
+
+摘要：《8视界新闻网》2026年度十大新闻投选揭晓，烟霾来袭和全球晶片角力升温分别成最受关注本地、国际新闻。
+
+本地榜中，私人巴士CTE连撞多车、饮料瓶罐退费制开跑分列第二和第三。
+
+国际榜中，尼泊尔洪灾和印尼林火恶化分列第二和第三；烟霾课题同时跻身本地与国际前三。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fimage.gif%3Fitok%3DqhUJrGlf&q=75"></div><p align="center"><em>（图：CNA、网络、路透社）</em></p>
+
+《8视界新闻网》2026年度十大本地与国际新闻投选活动圆满结束，投选结果正式揭晓！烟霾来袭及全球晶片角力升温，分别成为最多读者投选的年度本地与国际新闻。
+
+本地新闻方面，《2015年以来最严重 烟霾来袭冲击社会各层面》以约25%的得票率位居榜首，反映读者对烟霾问题及其对健康和日常生活影响的关注。
+
+《私人巴士CTE连撞多车 警方现场开枪击毙司机》以约23%的得票率紧随其后。
+
+排名第三的是《饮料瓶罐退费制开跑 措施细节引发广泛讨论》，得票率约9%。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Ftop10result-local.png%3Fitok%3Dtp93ETbO&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fayt_3713.jpg%3Fitok%3DVKi9cy48&q=75"></div><p align="center"><em>CTE巴士撞多车 警现场开多枪 40岁司机身亡</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--b3ngjkLj--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F30%2Fw_8.jpg%3Fitok%3DG5NGj4m-&q=75"></div><p align="center"><em>W 8</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F16%2Fistock-1248692608.jpg%3Fitok%3Dbugkj0Pf&q=75"></div><p align="center"><em>樟宜机场网络安全事故 外泄资料涉及8月1日前部分航班</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F08%2Fgrab_20260908_123048_1831.jpg%3Fitok%3DNHjrR4lw&q=75"></div><p align="center"><em>总理：部长薪金逐年调整 现任政务官加薪最高9%</em></p>
+
+国际新闻方面，《英伟达爆发领导层危机 全球晶片角力升温》以约21%的得票率拔得头筹。
+
+随着人工智能技术迅速发展，全球晶片产业的竞争不仅牵动科技与经济发展，也成为国际地缘政治的重要议题。
+
+《尼泊尔严重洪灾重创当地 外国游客也受波及》及《印尼林火恶化 跨境烟霾再袭东南亚》分别以约16%及15%的得票率，排名第二和第三。
+
+值得一提的是，烟霾相关新闻同时跻身本地与国际新闻前三名，反映读者对这一跨境环境课题的关注。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F261231-top10result_int.png%3Fitok%3DIiCeNeT6&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_153311.png%3Fitok%3Du_rpUvF1&q=75"></div><p align="center"><em>尼泊尔洪灾再有541名失踪者宣告死亡 灾难死亡人数增至4568人</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F27%2F2026-10-27_23h12_30.png%3Fitok%3DZ6rsoZoW&q=75"></div><p align="center"><em>印尼烟霾酿至少35万人患呼吸道疾病 当局出动“氧气巴士”救急</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F07%2Fscreenshot_2026-08-07_080952.png%3Fitok%3DN55Ksy79&q=75"></div><p align="center"><em>伊朗：美国满足条件才重开霍尔木兹海峡</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F20%2Fistock-2211925478.jpg%3Fitok%3Dbt9PbUN3&q=75"></div><p align="center"><em>美国拟对新加坡等14个贸易伙伴加征关税 中国大陆税率或最高</em></p>
+
+感谢所有踊跃参与投选活动的读者，与《8视界新闻网》一同回顾2026年的重大新闻事件，见证本地与国际社会的变迁。
+
+新的一年，《8视界新闻网》将继续为读者带来及时、准确且全面的新闻报道，紧贴国内外时事动态，与你一起见证更多重要时刻。 更多内容，请浏览 《2026年度十大新闻》专页 。
+
+標籤：2026年十大新闻、2026 Top Ten News
+
+
+---
 ### 中国男童独自玩束线带勒颈险窒息 幸获邻居救命
 
 *2026-12-31 15:22｜8world*
@@ -308,7 +368,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/flash%20flood%20rainy%20weather%20dec%202025.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fflash%2520flood%2520rainy%2520weather%2520dec%25202025.png%3Fitok%3D-fL5Sf7E&q=75"></div>
 
 我国明年1月上半月预计大多数日子下午都会出现雷阵雨，部分雨天的最低气温则可能降至23摄氏度左右。
 
@@ -464,7 +524,7 @@ Meta四个月前也达成类似的和解。目前全球已有超过20个国家�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/982540008_122194448282697384_7019282133674178165_n.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F982540008_122194448282697384_7019282133674178165_n.jpg%3Fitok%3DGyQaH2bK&q=75"></div>
 
 美苑（Mei Hwan）和实龙岗花园一带今年9月到12月间，陆续有人发现黑色喷毒眼镜蛇。（图：Facebook/ Kenneth Tiong）
 
@@ -490,7 +550,7 @@ Meta四个月前也达成类似的和解。目前全球已有超过20个国家�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/untitled_design_23.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Funtitled_design_23.png%3Fitok%3Dbby4RX0V&q=75"></div>
 
 裕廊渠和裕廊西1道的交界处，昨天傍晚发生车祸，涉及两辆汽车和一辆巴士。（视频截图：小红书/DragonPig）
 
@@ -552,7 +612,7 @@ Meta四个月前也达成类似的和解。目前全球已有超过20个国家�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/untitled_design_22.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Funtitled_design_22.png%3Fitok%3D2sHIa55y&q=75"></div>
 
 王锐斌曾在去年全国大选代表工人党竞逐淡滨尼集选区。（图：Facebook/王锐斌）
 
@@ -610,28 +670,6 @@ Meta四个月前也达成类似的和解。目前全球已有超过20个国家�
 
 
 ---
-### 151人涉诈骗及充当钱骡助查 受害者损失总额约为190万元
-
-*2026-12-31 11:27｜8world*
-
-摘要：警方在全岛展开为期两周的执法行动。共有151人因涉嫌诈骗或充当钱骡而协助调查。他们的年龄介于16到82岁。
-
-初步调查显示，这151人涉及超过306起诈骗案，受害者总损失金额大约为190万元。
-
-他们涉及的诈骗案包括电子商务诈骗、网络钓鱼诈骗、求职诈骗、冒充政府官员诈骗，以及投资诈骗。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fspf_police_logo.jpeg%3Fitok%3DmNG8XMjq&q=75"></div><p align="center"><em>151人涉诈骗及充当钱骡助查。</em></p>
-
-警方在全岛展开为期两周的执法行动。共有151人因涉嫌诈骗或充当钱骡而协助调查。初步调查显示，他们涉及超过306起诈骗案，受害者总损失金额大约为190万元。 警方今天（31日）发文告表示，网络指挥处（Cyber Command）和七个警署的警员，在12月17日到30日期间展开执法行动。共有100名男子和51名女子协助警方调查。其中，年龄最小的才16岁，最年长的则有82岁。 初步调查显示，这151人涉及超过306起诈骗案，主要包括电子商务诈骗、网络钓鱼诈骗、求职诈骗、冒充政府官员诈骗，以及投资诈骗。他们目前因涉嫌欺诈、洗钱或无执照提供支付服务而接受调查。 根据我国法律，欺骗罪成最高可被判十年监禁和罚款。洗钱罪成最高可被判十年监禁、50万元罚款或两者兼施。无执照提供支付服务罪成，最高可被判12万5000元罚款、三年监禁或两者兼施。 警方也提醒，诈骗分子以及诈骗集团的成员或招募人员，将面对至少六下、最多24下强制鞭刑。至于协助诈骗分子洗钱、提供电话SIM卡或Singpass登录资料的钱骡，则可面对最高12下酌情鞭刑。 警方强调，任何被发现与这类罪案有关的人士都将被追究责任。在设施限制框架（Facility Restriction Framework）下，涉及钱骡罪行的人士，无论是在调查中被评估为高风险、已被警告、被罚款、被控或被定罪，都可能面临银行服务及手机线路使用的限制，以防止他们继续协助诈骗活动。 此外，涉及诈骗活动外国人的学生准证或工作准证可能被重新审查及撤销，并可能在调查结束后被遣送出境。
-
-標籤：警方、执法行动、诈骗、钱骡、网络指挥处
-
-
----
 ### 印尼东爪哇南部海域发生6.8级地震 多地有感
 
 *2026-12-31 12:34｜8world*
@@ -680,7 +718,7 @@ Meta四个月前也达成类似的和解。目前全球已有超过20个国家�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/image-cc626d2e.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巫统副主席佐哈里。（图：马新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fimage-cc626d2e.jpg%3Fitok%3DXZLGlJId&q=75"></div><p align="center"><em>巫统副主席佐哈里。（图：马新社）</em></p>
 
 马来西亚巫统宣布将在明年1月召开特别代表大会决定是否留在内阁，但巫统副主席佐哈里率先表态，重申他将遵照国家元首的谕令，留任部长直到国会任期结束。
 
@@ -708,7 +746,7 @@ Meta四个月前也达成类似的和解。目前全球已有超过20个国家�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/screenshot_2026-12-31_090842.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fscreenshot_2026-12-31_090842.png%3Fitok%3DAPU6nFy0&q=75"></div>
 
 林秀琴宣布明天（1日）推行黄金新婚计划。（图：东方日报）
 
@@ -1020,7 +1058,7 @@ Meta四个月前也达成类似的和解。目前全球已有超过20个国家�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/ap26352391340193.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>比亚迪位于北京的门店。（图：美联社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fap26352391340193.jpg%3Fitok%3D2or2pk4u&q=75"></div><p align="center"><em>比亚迪位于北京的门店。（图：美联社）</em></p>
 
 美国总统特朗普签署法案，禁止中国汽车进入美国市场，禁令将至少持续到2042年。
 
@@ -1050,7 +1088,7 @@ Meta四个月前也达成类似的和解。目前全球已有超过20个国家�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/china.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fchina.jpg%3Fitok%3D9XBdZsm3&q=75"></div>
 
 美国部分晶片管制措施或延至明年下半年落实。（图：彭博社）
 
@@ -1108,7 +1146,7 @@ Meta四个月前也达成类似的和解。目前全球已有超过20个国家�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/unname_7.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Funname_7.jpg%3Fitok%3DAQnf9HUN&q=75"></div>
 
 前总理内坦亚胡要求延迟搬离官邸，因此艾森科特目前仍住在酒店。（图：路透社）
 
@@ -1130,7 +1168,7 @@ Meta四个月前也达成类似的和解。目前全球已有超过20个国家�
 
 利库德集团也发布视频，展示公寓内部情况，以反驳有关内坦亚胡入住“豪华公寓”的说法。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/unname_8.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Funname_8.jpg%3Fitok%3DptyTQcgS&q=75"></div>
 
 利库德集团发布视频，展示公寓内部情况，以反驳有关内坦亚胡入住“豪华公寓”的说法。（视频截图：X）
 
@@ -1274,7 +1312,7 @@ Meta四个月前也达成类似的和解。目前全球已有超过20个国家�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/korea.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fkorea.jpg%3Fitok%3Dg5uoFPoM&q=75"></div>
 
 韩国拟推出留学生新签证政策，鼓励高技术人才留韩就业。（图：韩联社）
 
@@ -1310,7 +1348,7 @@ Meta四个月前也达成类似的和解。目前全球已有超过20个国家�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/28/screenshot_2026-12-28_172905.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_172905.png%3Fitok%3DsDB2qHAS&q=75"></div><p align="center"><em>美国总统特朗普。（图：法新社）</em></p>
 
 据报道，美国总统特朗普正认真考虑再次对伊朗发动大规模军事打击行动。
 
@@ -1350,7 +1388,7 @@ Meta四个月前也达成类似的和解。目前全球已有超过20个国家�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/canva_72.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fcanva_72.png%3Fitok%3DBTFsx5Qy&q=75"></div>
 
 中国福建省最高的摩天轮“福州之眼”原定明年元旦正式开放，岂料开放前夕其中一个座舱突然起火，所幸无人伤亡。（图：山西经济日报）
 
@@ -1374,7 +1412,7 @@ Meta四个月前也达成类似的和解。目前全球已有超过20个国家�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/taiwan.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Ftaiwan.jpg%3Fitok%3D7MIx2P_6&q=75"></div>
 
 被告刘柏葳（白衣者）二审维持无期徒刑，死者家属忧心他日后假释出狱。（图：东森新闻）
 
@@ -1414,7 +1452,7 @@ Meta四个月前也达成类似的和解。目前全球已有超过20个国家�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/unname_9.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Funname_9.jpg%3Fitok%3DO8W6y58Y&q=75"></div>
 
 高若翔被判监禁一年八个月，并被处以罚金10万元人民币。（图：香港01、网络）
 
@@ -1428,7 +1466,7 @@ Meta四个月前也达成类似的和解。目前全球已有超过20个国家�
 
 事件发酵后，小米公司向博主提起民事诉讼。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/screenshot_2026-12-31_120308.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fscreenshot_2026-12-31_120308.png%3Fitok%3DwhIJnGNJ&q=75"></div>
 
 汽车博主高若翔及其团队于2024年8月策划并发布一段小米SU7与其他品牌汽车进行碰撞测试的视频。（图：网络）
 
@@ -2336,11 +2374,9 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231ent_e-news_love-972-programme-reshuffle_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>LOVE 972 新年新气象 《早安！玉建煌崇》2去2留，《圈粉蔡煌崇》登场，DJ有话说！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_bts_v_jang_won-young_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”2027年元旦情侣是谁？网传神秘暗号再掀BTS V、张员瑛恋爱传闻</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231ent_e-news_love-972-programme-reshuffle_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：meWATCH）</em></p>
 
 陪伴无数听众走过美好的早晨时光、屡获《红星大奖》肯定的LOVE 972王牌早班《早安！玉建煌崇》，将在明天（2027年1月1日）正式告一段落。
 
@@ -2356,7 +2392,7 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 她眼中的洪圣安幽默有才华，两人年龄与成长背景不同，在音乐品味和生活经历上料能擦出不一样火花。她透露，《早安！玉建煌崇》4人未来仍有望透过方言版播客延续合作，详情待定。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231ent_e-news_love-972-programme-reshuffle_03.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：陈建彬提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231ent_e-news_love-972-programme-reshuffle_03.png%3Fitok%3DGY16EAzh&q=75"></div><p align="center"><em>（图：陈建彬提供）</em></p>
 
 对于换班安排，“大哥”陈建彬显得相当淡定——他早在一年前就已向管理层表达不想再做早班的意愿。
 
@@ -2412,9 +2448,7 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231ent_e-news_love-972-programme-reshuffle_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>LOVE 972 新年新气象 《早安！玉建煌崇》2去2留，《圈粉蔡煌崇》登场，DJ有话说！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_bts_v_jang_won-young_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”2027年元旦情侣是谁？网传神秘暗号再掀BTS V、张员瑛恋爱传闻</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_bts_v_jang_won-young_01.jpg?w=1200&ssl=1&quality=75"></div>
 
 （综合讯）韩国媒体“Dispatch”每逢元旦是否公开“元旦情侣”，总是备受外界关注，随着2027年即将到来，外界纷纷好奇，今年又会是哪对明星恋人被公开。而近日网络上流传一则预测新年第一对演艺圈情侣的帖文，当中出现神秘缩写“ㄱㅌㅎ♥ㅈㅇㅇ”，被不少网友解读为BTS成员V（金泰亨）和IVE张员瑛，让两人恋爱传闻再度掀起讨论。
 
@@ -2444,13 +2478,7 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231ent_e-news_love-972-programme-reshuffle_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>LOVE 972 新年新气象 《早安！玉建煌崇》2去2留，《圈粉蔡煌崇》登场，DJ有话说！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_bts_v_jang_won-young_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”2027年元旦情侣是谁？网传神秘暗号再掀BTS V、张员瑛恋爱传闻</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261231_ent_boonhuilu_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（摄影：林家豪）</em></p>
 
 定居台湾的本地歌手文慧如成为独立歌手后，勇于突破过去的框架，除了想在造型上展现更性感的一面，未来也想挑战唱跳。
 
@@ -2464,7 +2492,7 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 是否有信心挑战唱跳，成为下一个 蔡依林 ？她笑言：“蔡依林是没办法啦，但是我心目中自己的蔡依林是可以的，达到我自己的标准就可以了。”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261231_ent_boonhuilu_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：文慧如FB）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_boonhuilu_02.jpg%3Fitok%3Degr-OJoD&q=75"></div><p align="center"><em>（图：文慧如FB）</em></p>
 
 文慧如早前推出新歌《万人迷》，希望借此鼓励大家找回自我价值，不必依赖他人的喜爱和肯定，成为自己最忠实的歌迷和影迷。
 
@@ -2476,7 +2504,7 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 现阶段，文慧如给自己定下尽量每个月推出一首新歌的目标，希望持续以作品与歌迷保持联系。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261231_ent_boonhuilu_03.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_boonhuilu_03.jpg%3Fitok%3D59qEi245&q=75"></div>
 
 与音乐制作人老公张暐弘从大学时期就相识，文慧如坦言，婚前婚后的生活模式和习惯并没有太大改变，笑称两人的相处“十年如一日”。
 
@@ -2488,7 +2516,7 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 不过，台湾定时收垃圾的方式仍让她感到不便，工作时一旦错过垃圾车，就得再等上一两天。十分怕冷的她，每逢冬天也格外向往新加坡温暖的天气。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261231_ent_boonhuilu_04.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_boonhuilu_04.jpg%3Fitok%3D8QFL4DoL&q=75"></div>
 
 曾尝试跨界演戏的文慧如，亲身体验过演员与歌手截然不同的工作节奏。
 
@@ -2517,10 +2545,6 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231ent_e-news_love-972-programme-reshuffle_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>LOVE 972 新年新气象 《早安！玉建煌崇》2去2留，《圈粉蔡煌崇》登场，DJ有话说！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_bts_v_jang_won-young_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”2027年元旦情侣是谁？网传神秘暗号再掀BTS V、张员瑛恋爱传闻</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -2594,13 +2618,9 @@ Burberry首席创意总监Daniel Lee称赞孙千兼具多元表演魅力与优�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231ent_e-news_love-972-programme-reshuffle_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>LOVE 972 新年新气象 《早安！玉建煌崇》2去2留，《圈粉蔡煌崇》登场，DJ有话说！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_bts_v_jang_won-young_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”2027年元旦情侣是谁？网传神秘暗号再掀BTS V、张员瑛恋爱传闻</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_burberry-sun-qian-cover.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：Burberry）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_burberry-sun-qian-cover.jpg%3Fitok%3DARApz-WT&q=75"></div><p align="center"><em>（图：Burberry）</em></p>
 
 中国女星 孙千 今年凭借电视剧 《早春晴朗》 人气飙升，与 井柏然 的甜蜜对手戏更让不少剧迷看得脸红心跳。拥有172cm高挑身材的她，不仅在影视圈表现亮眼，也深受时尚品牌青睐。
 
@@ -2608,7 +2628,7 @@ Burberry首席创意总监Daniel Lee称赞孙千兼具多元表演魅力与优�
 
 拥有一双据说长达111cm的逆天长腿，加上从小学芭蕾舞练就的优雅仪态，孙千堪称天生的衣架子。甜美脸蛋与超模般高挑身材形成反差，让她圈粉无数。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_burberry-sun-qian-joins-burberry-family.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_burberry-sun-qian-joins-burberry-family.jpg%3Fitok%3DcO3JquYY&q=75"></div>
 
 原本担任Celine品牌大使的孙千，在年底惊喜转换时尚阵营，投入Burberry怀抱。品牌首席创意总监Daniel Lee赞孙千拥有多元的表演魅力，以及优雅从容的气质。
 
@@ -2616,7 +2636,7 @@ Burberry首席创意总监Daniel Lee称赞孙千兼具多元表演魅力与优�
 
 孙千则表示：“很早就与Burberry相识，像是一位认识很久的老朋友。根植于英伦百年匠艺与传承，Burberry始终保有不断创新的活力与精神。很开心能够与Burberry携手同行，在经典之中，探索更多不一样的表达。”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_sun-qian2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：艺人微博）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_sun-qian2.jpg%3Fitok%3DsiOE_dH5&q=75"></div><p align="center"><em>（图：艺人微博）</em></p>
 
 随着新身份官宣，孙千率先演绎品牌新春系列的多张照片也曝光。
 
@@ -2640,10 +2660,6 @@ Briel Adams-Wheatley强调，自己不会购买无法独立使用的物品，残
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231ent_e-news_love-972-programme-reshuffle_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>LOVE 972 新年新气象 《早安！玉建煌崇》2去2留，《圈粉蔡煌崇》登场，DJ有话说！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_bts_v_jang_won-young_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”2027年元旦情侣是谁？网传神秘暗号再掀BTS V、张员瑛恋爱传闻</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_briel_adams-wheatley_01.jpg%3Fitok%3DiSXWoudZ&q=75"></div>
 
 （综合讯）天生没有四肢的28岁网红Briel Adams-Wheatley，凭藉化妆教学和分享日常生活走红，在各大社媒平台累积近千万名粉丝。她今年圣诞节收到老公送的LV（Louis Vuitton）名牌包，开心分享这份惊喜，没想到竟引来部分网友质疑，没有双手的她要如何使用包包，对此，她也亲自列出4种使用方式，霸气反击外界的刻板印象！
@@ -2657,6 +2673,38 @@ Briel Adams-Wheatley于25日在IG分享老公Adam Adams-Wheatley送上的圣诞�
 她强调，自己和老公都不会花钱购买她无法独立使用的物品。“我的‘身心障碍’并不代表我没有资格享受生活中的美好事物。你缺乏‘常识’，并不代表我的能力有所不足。”最后，她也不忘感谢所有替她收到人生第一个精品包而感到开心的粉丝。
 
 標籤：Briel Adams-Wheatley、网红、Louis Vuitton
+
+
+---
+### 26岁男星服胆结石药后长期腹泻，竟查出肠息肉有癌变风险！
+
+*2026-12-31 15:45｜vibes by 8world*
+
+摘要：26岁中国男星孙丞潇近来因健康问题登上热搜。他原本因胆结石服药，后来长期腹泻，最终决定到医院做胃镜与肠镜检查。
+
+检查后，医生发现孙丞潇体内有一块较大的肠息肉，并提醒这块息肉存在癌变风险，若不尽快手术处理，30岁后恶化几率会明显增加。
+
+突如其来的诊断让孙丞潇深受震动，也促使他公开提醒大众，别因年轻而忽视长期肠胃不适，应及早检查、把握治疗时机。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_sun_chengxiao_01.jpg?w=1200&ssl=1&quality=75"></div>
+
+（综合讯）曾演出《苍月无烬》、《不可靠近的他》、《两京十五日》等戏剧的26岁中国男星孙丞潇，和 大17岁女星金莎认爱3年后，于今年4月结婚 。近来他自曝身体出现癌变风险，因健康状况登上热搜！
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_sun_chengxiao_03.jpeg?w=1200&ssl=1&quality=75"></div>
+
+近日，孙丞潇透过视频透露自己先前因查出胆结石并服药治疗，没想到却开始长期腹泻，起初他以为只是单纯的药物副作用，因此没有特别放在心上，直到持续拉肚子查不出原因，才决定主动前往医院接受胃镜与肠镜检查，结果竟意外揪出潜在的健康危机。
+
+他坦言，做完无痛胃肠镜、从麻醉中甦醒后，医生告知他的体内长了一块“较大的肠息肉”。更让他心惊的是，医生明确警告，这块息肉存在癌变风险，如果现在不尽快进行手术处理，等到30岁之后，演变成恶性肿瘤的几率将会大幅增加。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_sun_chengxiao_02.jpg?w=1200&ssl=1&quality=75"></div>
+
+突如其来的诊断结果，让年仅26岁的孙丞潇相当震撼，也让他忍不住重新思考人生与健康的重要性。他特地在视频中呼吁大众，千万不要觉得自己还年轻就掉以轻心，平常若出现长期的肠胃不适或其他身体警讯，务必提高警觉并及时就医检查，才能避免错失黄金治疗时机。
+
+標籤：孙丞潇、Sun Cheng Xiao、金莎
 
 
 ---
@@ -2674,11 +2722,7 @@ Briel Adams-Wheatley于25日在IG分享老公Adam Adams-Wheatley送上的圣诞�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231ent_e-news_love-972-programme-reshuffle_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>LOVE 972 新年新气象 《早安！玉建煌崇》2去2留，《圈粉蔡煌崇》登场，DJ有话说！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_bts_v_jang_won-young_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”2027年元旦情侣是谁？网传神秘暗号再掀BTS V、张员瑛恋爱传闻</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_yuzheng_01.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_yuzheng_01.jpeg%3Fitok%3DcPC64Dwq&q=75"></div>
 
 （综合讯）中国制作人兼编剧于正前天（29日）在个人社媒直播，建议代拍别只盯着自家剧组，改去横店蹲点其他剧组，随即爆料娱乐圈有所谓“四大癫公”，形容对方在片场耍大牌、不许别人笑，甚至胃痛怪男演员。他全程拒点名，仅称是“有点红又不是很红”的演员，事后却在留言区回覆“都是女的”，瞬间引爆全网猜谜与热议。
 
@@ -2714,27 +2758,23 @@ Briel Adams-Wheatley于25日在IG分享老公Adam Adams-Wheatley送上的圣诞�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231ent_e-news_love-972-programme-reshuffle_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>LOVE 972 新年新气象 《早安！玉建煌崇》2去2留，《圈粉蔡煌崇》登场，DJ有话说！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_bts_v_jang_won-young_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”2027年元旦情侣是谁？网传神秘暗号再掀BTS V、张员瑛恋爱传闻</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_sun_yi_wu_yize_01.jpg.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_sun_yi_wu_yize_01.jpg.jpg%3Fitok%3DmZvKTQx1&q=75"></div>
 
 （综合讯）33岁中国女星孙怡日前 被传热恋小10岁的桌球世界冠军吴宜泽 ，没想到，男方随后就遭爆劈腿、有正宫女友，也导致孙怡卷入小三疑云。对此，孙怡昨天（30日）发声澄清“当小三不是事实”，更公开与吴宜泽的对话截图自清，而吴宜泽也在不久后发文回应，表示会认真面对。
 
 孙怡在帖文中坦言，她在这几天看了每一条关于自己感情的讨论，决定亲自说清楚，“网传聊天纪录内容并不完整，不是全部真相。请允许我把话说全，当小三，不是事实，我不认。”她承认曾对吴宜泽有好感并聊过天，但从一开始就反覆确认对方是否单身，对方每次都回答得很干脆“是单身”。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_sun_yi_wu_yize_03.jpg.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_sun_yi_wu_yize_03.jpg.jpg%3Fitok%3DAPBQCeUG&q=75"></div>
 
 孙怡也晒出7月9日的对话截图佐证，当时她问吴宜泽：“你有女朋友吗？”男方回“没有啊”、“妳不是问了”，她才放心表示：“那就行，别到时候抓小三抓到我了。”并表示自己继续与对方相处，“所以‘我知道他有女朋友还和他联系’，完全不是事实！另外，我和他已经好几个月没有任何联系了。”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_sun_yi_wu_yize_02.jpg.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_sun_yi_wu_yize_02.jpg.jpeg%3Fitok%3DwTHbMO2Y&q=75"></div>
 
 对于另一名女子的指控，孙怡表示自己也替对方感到难过，“她的生气、委屈和后来的爆发，都是因为她也是被瞒着的人。换作谁，都会很难过。”孙怡直言，自己和对方听到的说辞大概都是同一套，“真要说错，错在有人把我们几个女生都当成了傻子。”
 
 另一方面，吴宜泽也在稍早透过社媒发声，恳请外界以完整事实为依据理性看待，“不要仅凭片段化以及不实信息作出判断。”他也呼吁网友停止对他人进行猜测、攻击或打扰，强调“她们的个人隐私和正常生活都应该得到尊重。”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_sun_yi_wu_yize_04.jpg.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_sun_yi_wu_yize_04.jpg.jpg%3Fitok%3DRHOaiFqv&q=75"></div>
 
 吴宜泽表示，这段时间的讨论让他意识到，身为职业运动员，个人言行同样需要承担相应责任，承诺会认真面对这次事件，但并未对于感情状态和其中的争议做出详细解释。
 
@@ -2757,10 +2797,6 @@ Briel Adams-Wheatley于25日在IG分享老公Adam Adams-Wheatley送上的圣诞�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231ent_e-news_love-972-programme-reshuffle_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>LOVE 972 新年新气象 《早安！玉建煌崇》2去2留，《圈粉蔡煌崇》登场，DJ有话说！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_bts_v_jang_won-young_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”2027年元旦情侣是谁？网传神秘暗号再掀BTS V、张员瑛恋爱传闻</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -2796,10 +2832,6 @@ Briel Adams-Wheatley于25日在IG分享老公Adam Adams-Wheatley送上的圣诞�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231ent_e-news_love-972-programme-reshuffle_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>LOVE 972 新年新气象 《早安！玉建煌崇》2去2留，《圈粉蔡煌崇》登场，DJ有话说！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_bts_v_jang_won-young_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”2027年元旦情侣是谁？网传神秘暗号再掀BTS V、张员瑛恋爱传闻</em></p>
-
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_tantara_01.jpg.jpg?w=1200&ssl=1&quality=75"></div>
 
 （综合讯）由宋慧乔和孔刘主演的Netflix年度大戏《梦响年代》（Tantara）爆出历史考据争议，该剧斥资约800亿韩元（约7千824万8616新元）打造，为重现1960至1980年代韩国娱乐圈风貌，剧组不惜搭建约3000坪大型场景，光是街道招牌就制作作超过400个，没想到近日却被网友抓包，第2集教室场景中出现的太极旗竟然画错，中央红蓝太极图案和四周乾坤坎离的排列位置都与正确版本不符，相关画面曝光后迅速引发讨论。
@@ -2834,23 +2866,19 @@ Briel Adams-Wheatley于25日在IG分享老公Adam Adams-Wheatley送上的圣诞�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231ent_e-news_love-972-programme-reshuffle_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>LOVE 972 新年新气象 《早安！玉建煌崇》2去2留，《圈粉蔡煌崇》登场，DJ有话说！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_bts_v_jang_won-young_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”2027年元旦情侣是谁？网传神秘暗号再掀BTS V、张员瑛恋爱传闻</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_bowie_wu_01.jpg%3Fitok%3DFQ9yoAjM&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_bowie_wu_01.jpg?w=1200&ssl=1&quality=75"></div>
 
 （综合讯） 94 岁的香港资深男演员胡枫，今年 7 月 曾因胆结石堵塞引发急性胆管炎送进加护病房 ，抢救期间一度因呼吸不顺须插管，在加护病房昏迷了 4 天，所幸最终从鬼门关前抢回一命。近日胡枫在节目上明确表示自己“绝不退休”，除了透露原因，也公开自己的日常养生法。
 
 胡枫近日在个人 YouTube 频道《修哥万花筒》中，分享和嘉宾黄日华的对谈内容。胡枫表示自己“绝不退休”，坦言观察到许多朋友退休后因待在家里“不动”，健康反而迅速下滑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_bowie_wu_02.jpg.jpg%3Fitok%3D8fWvX8Ag&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_bowie_wu_02.jpg.jpg?w=1200&ssl=1&quality=75"></div>
 
 65岁的黄日华提到，在家制作手串、挑珠子配色，甚至是打麻将都有助于动脑，不过胡枫认为人与人之间的互动更为关键，透过一来一往地说话、思考如何回应，才能让脑筋转得快。
 
 黄日华更透露，有一次去胡枫家吃饭，饭后竟发现胡枫绕着桌子走了半小时，忍不住好奇询问“是不是你的习惯？”胡枫笑说，自己过去在TVB拍戏即使拍到凌晨4am都没坐过，总是习惯在走廊或摄影棚内来回走动。黄日华听完笑亏，难怪以前曾有人半夜在片场看到有东西走来走去，还以为撞见“脏东西”，胡枫也幽默自招“一定是我！”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_bowie_wu_03.jpeg%3Fitok%3DygIfnSQU&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_bowie_wu_03.jpeg?w=1200&ssl=1&quality=75"></div>
 
 回顾先前病况，胡枫当时其实在鬼门关前走了一遭，家人担心消息曝光引发各界忧心，也怕打扰医院运作，对外只说他得了新冠和流感，直到病情稳定后才吐露实情。就连胡枫的医师都直言他这次简直是死里逃生，指出急性胆管炎一旦细菌进入血液、演变成败血症，随时可能危及性命。
 
@@ -2873,10 +2901,6 @@ Briel Adams-Wheatley于25日在IG分享老公Adam Adams-Wheatley送上的圣诞�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231ent_e-news_love-972-programme-reshuffle_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>LOVE 972 新年新气象 《早安！玉建煌崇》2去2留，《圈粉蔡煌崇》登场，DJ有话说！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_bts_v_jang_won-young_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”2027年元旦情侣是谁？网传神秘暗号再掀BTS V、张员瑛恋爱传闻</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
@@ -2925,10 +2949,6 @@ Briel Adams-Wheatley于25日在IG分享老公Adam Adams-Wheatley送上的圣诞�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231ent_e-news_love-972-programme-reshuffle_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>LOVE 972 新年新气象 《早安！玉建煌崇》2去2留，《圈粉蔡煌崇》登场，DJ有话说！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_bts_v_jang_won-young_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”2027年元旦情侣是谁？网传神秘暗号再掀BTS V、张员瑛恋爱传闻</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -2981,10 +3001,6 @@ Briel Adams-Wheatley于25日在IG分享老公Adam Adams-Wheatley送上的圣诞�
 *2026-12-30 23:09｜vibes by 8world*
 
 Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心碎与禁忌迷恋的神秘故事即将揭开序幕！由秀智、金宣虎主演的血色唯美韩剧“Portraits of Delusion”，邀请观众踏入一个眼见未必为凭的诡谲世界。剧情讲述受到当局追捕的画家尹以浩，为了逃离京城的重重危机，躲进南门宾馆，并受托替宾馆隐居的主人绘制肖像。这间地处偏僻、与世隔绝的宾馆，长年笼罩在离奇死亡、骇人警告与难以言喻的诡异传闻之中。然而，当以浩初次见到宾馆主人美丽而神秘的孙女时，逃亡的念头便顿时被抛诸脑后。这名年轻画家深深为她的魅力所迷惑，同时试图揭开她过往的身世谜团，全然不知道自己将卷入一场关于吸血鬼的古老战争。1月4日，星期一，Disney+上线。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231ent_e-news_love-972-programme-reshuffle_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>LOVE 972 新年新气象 《早安！玉建煌崇》2去2留，《圈粉蔡煌崇》登场，DJ有话说！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_bts_v_jang_won-young_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”2027年元旦情侣是谁？网传神秘暗号再掀BTS V、张员瑛恋爱传闻</em></p>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261231_ent_tvhighlights_01_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：Disney+）</em></p>
 
@@ -3040,13 +3056,9 @@ Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231ent_e-news_love-972-programme-reshuffle_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>LOVE 972 新年新气象 《早安！玉建煌崇》2去2留，《圈粉蔡煌崇》登场，DJ有话说！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_bts_v_jang_won-young_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”2027年元旦情侣是谁？网传神秘暗号再掀BTS V、张员瑛恋爱传闻</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3DB9wr63MJ&q=75"></div><p align="center"><em>（摄影：林家豪）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/29/20261229_ent_singaporetv_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（摄影：林家豪）</em></p>
 
 新加坡华族文化中心与新传媒携手打造的“闪耀四方：新加坡电视剧特展”开放至2027年1月26日，让观众重温新加坡电视剧的黄金年代。若能选一部本地经典剧翻拍，阿姐郑惠玉、向云、陈丽贞及黄炯耀各自的首选是哪部剧？
 
@@ -3056,7 +3068,7 @@ Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心�
 
 若有机会参与经典剧翻拍，郑惠玉认为《三》围绕3名女孩各自的发展，似乎没有适合自己的角色。相较之下，她倒是有兴趣在《双天至尊》中客串，饰演挑战主角赌艺的高手。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_02.jpeg%3Fitok%3DyaACI-ya&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/29/20261229_ent_singaporetv_02.jpeg?w=1200&ssl=1&quality=75"></div>
 
 向云则希望1987年播出的《戏班》能再度搬上荧幕。当年一人分饰母女两角的她，至今仍对这部作品念念不忘。
 
@@ -3066,7 +3078,7 @@ Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心�
 
 “我一定要演戏班里的一员，不管演什么角色都可以。因为这部剧讲述一个戏班的兴衰，还有花旦、小生之间的感情和爱恨纠葛。其实这真的是一部很好很好的电视剧。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_03.jpeg%3Fitok%3DciJQhuqu&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/29/20261229_ent_singaporetv_03.jpeg?w=1200&ssl=1&quality=75"></div>
 
 陈丽贞同样对《双》情有独钟，当年未能参与演出，至今仍留有遗憾。
 
@@ -3074,7 +3086,7 @@ Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心�
 
 至于心仪的角色，陈丽贞毫不犹豫地说：“我就是要演赌后！”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_04.jpeg%3Fitok%3Dgjt84DrJ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/29/20261229_ent_singaporetv_04.jpeg?w=1200&ssl=1&quality=75"></div>
 
 黄炯耀不假思索地表示，自己最想翻拍的经典剧是《雾锁南洋》。
 
@@ -3101,10 +3113,6 @@ Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231ent_e-news_love-972-programme-reshuffle_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>LOVE 972 新年新气象 《早安！玉建煌崇》2去2留，《圈粉蔡煌崇》登场，DJ有话说！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_bts_v_jang_won-young_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”2027年元旦情侣是谁？网传神秘暗号再掀BTS V、张员瑛恋爱传闻</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_e-news_ai-dramas-empty-hengdian-as-80-percent-of-actors-face-job-loss.jpeg%3Fitok%3D1T-sYJEz&q=75"></div><p align="center"><em>横店昔日的热闹已不复存。（图：互联网）</em></p>
 
@@ -3141,10 +3149,6 @@ Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231ent_e-news_love-972-programme-reshuffle_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>LOVE 972 新年新气象 《早安！玉建煌崇》2去2留，《圈粉蔡煌崇》登场，DJ有话说！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_bts_v_jang_won-young_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”2027年元旦情侣是谁？网传神秘暗号再掀BTS V、张员瑛恋爱传闻</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_jaychou_amit_amei.jpg%3Fitok%3D3WadVqKm&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
 
@@ -3201,10 +3205,6 @@ Molly Tea自2026年3月登陆新加坡后反应热烈，Orchard Central首店开
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231ent_e-news_love-972-programme-reshuffle_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>LOVE 972 新年新气象 《早安！玉建煌崇》2去2留，《圈粉蔡煌崇》登场，DJ有话说！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_bts_v_jang_won-young_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”2027年元旦情侣是谁？网传神秘暗号再掀BTS V、张员瑛恋爱传闻</em></p>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_molly-tea-woods-square-render.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新店示意图（图：Molly Tea）</em></p>
 
@@ -3267,10 +3267,6 @@ Simon Says也吸纳Prince Coffee House部分旧员工，让老顾客有新聚点
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231ent_e-news_love-972-programme-reshuffle_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>LOVE 972 新年新气象 《早安！玉建煌崇》2去2留，《圈粉蔡煌崇》登场，DJ有话说！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_bts_v_jang_won-young_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”2027年元旦情侣是谁？网传神秘暗号再掀BTS V、张员瑛恋爱传闻</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -3344,7 +3340,7 @@ Simon Says的菜单并不局限于海南菜，还备有深受本地人喜爱的�
 
 今晚就来新加坡河畔观赏跨年烟火。（图：Simon Says提供）
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261230_ls_food_simon-says_08.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261230_ls_food_simon-says_08.jpeg%3Fitok%3DdVvALwdG&q=75"></div>
 
 小吃+小酌，无比惬意。（图：Simon Says提供）
 
@@ -3371,10 +3367,6 @@ Simon Says的菜单并不局限于海南菜，还备有深受本地人喜爱的�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231ent_e-news_love-972-programme-reshuffle_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>LOVE 972 新年新气象 《早安！玉建煌崇》2去2留，《圈粉蔡煌崇》登场，DJ有话说！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_bts_v_jang_won-young_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”2027年元旦情侣是谁？网传神秘暗号再掀BTS V、张员瑛恋爱传闻</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75"></div>
 
@@ -3417,10 +3409,6 @@ Simon Says的菜单并不局限于海南菜，还备有深受本地人喜爱的�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231ent_e-news_love-972-programme-reshuffle_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>LOVE 972 新年新气象 《早安！玉建煌崇》2去2留，《圈粉蔡煌崇》登场，DJ有话说！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_bts_v_jang_won-young_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”2027年元旦情侣是谁？网传神秘暗号再掀BTS V、张员瑛恋爱传闻</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -3476,10 +3464,6 @@ Simon Says的菜单并不局限于海南菜，还备有深受本地人喜爱的�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231ent_e-news_love-972-programme-reshuffle_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>LOVE 972 新年新气象 《早安！玉建煌崇》2去2留，《圈粉蔡煌崇》登场，DJ有话说！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_bts_v_jang_won-young_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”2027年元旦情侣是谁？网传神秘暗号再掀BTS V、张员瑛恋爱传闻</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ls_bodysos_avoid-drinking-5-types-of-tea_01.jpg%3Fitok%3DCJNopnfE&q=75"></div>
 
 忙碌之余泡上一杯清茶，是许多人生活中惬意又养生的习惯。然而，茶虽好喝，却并非随时随地、来者不拒。
@@ -3520,10 +3504,6 @@ Simon Says的菜单并不局限于海南菜，还备有深受本地人喜爱的�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231ent_e-news_love-972-programme-reshuffle_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>LOVE 972 新年新气象 《早安！玉建煌崇》2去2留，《圈粉蔡煌崇》登场，DJ有话说！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_bts_v_jang_won-young_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”2027年元旦情侣是谁？网传神秘暗号再掀BTS V、张员瑛恋爱传闻</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ls_sco.jpg%3Fitok%3DbnOF6Cv1&q=75"></div>
 
 位于新加坡大会堂（Singapore Conference Hall）的新加坡华乐团音乐厅将于2026年12月31日起暂时关闭，以进行翻新工程，预计于2031年重新开放。
@@ -3559,10 +3539,6 @@ Simon Says的菜单并不局限于海南菜，还备有深受本地人喜爱的�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231ent_e-news_love-972-programme-reshuffle_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>LOVE 972 新年新气象 《早安！玉建煌崇》2去2留，《圈粉蔡煌崇》登场，DJ有话说！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_bts_v_jang_won-young_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”2027年元旦情侣是谁？网传神秘暗号再掀BTS V、张员瑛恋爱传闻</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming1a.jpg%3Fitok%3Dt9M7ZWFM&q=75"></div><p align="center"><em>2026年事业爱情丰收，杨明形容这是相当开心、收获丰富的一年。（图：李宛纹）</em></p>
 
@@ -3625,10 +3601,6 @@ Sunway Puteri Hills主打户外体验，可看海边灯饰、扭蛋屋，集齐3
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231ent_e-news_love-972-programme-reshuffle_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>LOVE 972 新年新气象 《早安！玉建煌崇》2去2留，《圈粉蔡煌崇》登场，DJ有话说！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_bts_v_jang_won-young_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”2027年元旦情侣是谁？网传神秘暗号再掀BTS V、张员瑛恋爱传闻</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox03.jpg%3Fitok%3DNeGeNRwS&q=75"></div><p align="center"><em>圣诞亮灯仪式邀请了网络人气歌手Bell玲惠来演唱（图：李宛纹）</em></p>
 
@@ -3710,11 +3682,7 @@ RTS每天6am至12am运行，单程约5分钟，无需提前订票或划位，可
 
 LOVE 972 新年新气象 《早安！玉建煌崇》2去2留，《圈粉蔡煌崇》登场，DJ有话说！
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231ent_e-news_love-972-programme-reshuffle_01.jpeg?w=1200&ssl=1&quality=75"></div>
-
 “Dispatch”2027年元旦情侣是谁？网传神秘暗号再掀BTS V、张员瑛恋爱传闻
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_bts_v_jang_won-young_01.jpg?w=1200&ssl=1&quality=75"></div>
 
 成为独立歌手后想“穿辣一点”，文慧如还想解锁唱跳技能！
 
@@ -3747,10 +3715,6 @@ RTS每天从6am运行至12am，往返武吉查卡站和兀兰北站，车程约5
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231ent_e-news_love-972-programme-reshuffle_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>LOVE 972 新年新气象 《早安！玉建煌崇》2去2留，《圈粉蔡煌崇》登场，DJ有话说！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_bts_v_jang_won-young_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”2027年元旦情侣是谁？网传神秘暗号再掀BTS V、张员瑛恋爱传闻</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
@@ -3810,10 +3774,6 @@ Akairi鼓励想尝试的人“Just do it”，可先从喜欢的角色和基础�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231ent_e-news_love-972-programme-reshuffle_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>LOVE 972 新年新气象 《早安！玉建煌崇》2去2留，《圈粉蔡煌崇》登场，DJ有话说！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_bts_v_jang_won-young_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”2027年元旦情侣是谁？网传神秘暗号再掀BTS V、张员瑛恋爱传闻</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_01.jpg%3Fitok%3DsDsk4NF0&q=75"></div>
@@ -3855,161 +3815,3 @@ Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网�
 日期： 12月11日至13日（Fri-Sun） 时间： 10am – 10pm 地点： 滨海湾金沙会展中心B2 Hall D, E, F 票价： 日间票（10am – 5pm）$35起、夜间票（6pm – 10pm）$20起、全天票$53起、3日通行证$150 官网： www.gameondreamers.com
 
 標籤：Game On、Dreamers!、G.O.D、Akairi
-
-
----
-### 骆思卫、刘佳慧专访 听光影背后的新生代音符
-
-*2026-12-07 20:50｜潘雪忆*
-
-摘要：本地影视配乐受到更多关注，Sulwyn骆思卫和Jazreel刘佳慧分享入行经历，分别从童年启蒙与钢琴学习走上作曲路。
-
-两人都曾在理想与生计间挣扎，后来逐步转向专注创作，并携手创办iki music co.，互相支持发展事业。
-
-他们指出，影视配乐不只是写旋律，还需紧扣导演意图、画面节奏与制作条件，为故事建立情感层次。
-
-面对AI生成音乐兴起，两人认为技术可作辅助，但原创性、知识产权，以及人对叙事和情感的理解仍难被取代。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231ent_e-news_love-972-programme-reshuffle_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>LOVE 972 新年新气象 《早安！玉建煌崇》2去2留，《圈粉蔡煌崇》登场，DJ有话说！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_bts_v_jang_won-young_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”2027年元旦情侣是谁？网传神秘暗号再掀BTS V、张员瑛恋爱传闻</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_se.jpg%3Fitok%3Du3n5W7Js&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_01.jpg%3Fitok%3D2A-YEjnk&q=75"></div><p align="center"><em>（摄影：潘雪忆）</em></p>
-
-从本地动画长片《 沧海琴声 》摘下法国安纳西国际动画电影节“SACEM最佳原创长片音乐奖”，到《 我们不是陌生人 》荣获第63届金马奖“最佳原创电影音乐”，本地影视配乐人才接连在国际舞台上绽放光芒，也让这个鲜少受到关注的幕后创作领域走进大众视野。
-
-而在影视光影背后，也正跳动着新一代作曲配乐家的梦想和音符。
-
-32岁的本地音乐人Sulwyn骆思卫和29岁的Jazreel刘佳慧，便是其中两位值得关注的新生代影视配乐师。两人接受vibes专访，畅谈各自走上音乐之路的契机，以及如何在理想与现实之间找到平衡，谱写属于自己的人生乐章。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_06_.png%3Fitok%3DK0NY1A1J&q=75"></div><p align="center"><em>（图：受访者提供）</em></p>
-
-回溯音乐启蒙时，Sulwyn回忆自己3、4岁时参加祖父的丧礼，被和尚诵经的声音深深吸引，趁着休息时段，他还好奇地摆弄木鱼、钟、锣等法器。
-
-“那时候我就告诉父母，长大后想当和尚。后来才发现，其实我想成为的是音乐家，只是当时年纪太小，根本不知道有音乐家这个职业！”
-
-中学时期接触华乐的Sulwyn，升上初级学院后修读物理、化学和数学，原本有望朝工程或金融领域发展，却在面临升学抉择时，开始思考自己真正想过怎样的人生。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_sco.jpg%3Fitok%3D0wzqOyjq&q=75"></div>
-
-骆思卫（右）和华乐团演奏家（图：受访者IG）
-
-后来，就读于新加坡国立大学杨秀桃音乐学院开设的录音艺术与科学（Recording Arts and Science）的他在求学过程中逐渐认清自己对创作的热爱。
-
-“比起技术性的工作，我更喜欢创意工作。原本以为毕业后只有一条路可走，后来才发现，人生其实有许多不同的道路，只是未必都是大家熟悉的康庄大道。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_04.jpg%3Fitok%3D8TCeFfZd&q=75"></div>
-
-Jazreel从4岁开始学钢琴，中学加入管乐团后，逐渐发现自己对音乐创作的热爱。尽管升上初级学院后修读的是数学、科学等学科，她最终仍选择追随内心的向往，毅然申请修读拉萨尔艺术学院的作曲课程。
-
-然而，当兴趣成为职业，现实远比想象中复杂。
-
-“学校启发我们的创意，让我们对未来充满憧憬，但真正踏入社会后，我才发现自己甚至不知道合约条款是否合理、公平。我们懂得如何成为艺术家，却不懂得如何经营事业。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_02.jpg%3Fitok%3D3c9eTo07&q=75"></div><p align="center"><em>（图：受访者IG）</em></p>
-
-毕业时适逢冠病疫情，Jazreel曾靠教钢琴维持生计，后来虽找到收入稳定的全职工作，却因忙于协助他人创作，近2年没有为自己写过音乐，甚至一度陷入自我怀疑：“明明很想创作，却一点力气都没有，这是不是意味着我是个糟糕的作曲家？”
-
-直到导师提醒她，日常工作本身已在消耗创作精力，她才重新审视自己的处境，下定决心专注于真正热爱的作曲事业。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_sul_with_dick_lee.jpg%3Fitok%3DuUWYoK0L&q=75"></div>
-
-骆思卫和本地音乐人Dick Lee合影（图：受访者提供）
-
-刚从杨秀桃音乐学院毕业时，Sulwyn为了维持生计及探索兴趣，身兼乐团、音乐制作和录音等多项工作，却发现留给作曲的时间与精力越来越少。
-
-为了专注创作，他从2019年前后开始调整事业方向，将工作重心放在作曲上，后来更获得奖学金，赴纽约大学（NYU）修读影视配乐，并在当地生活和学习约3年。
-
-随着事业逐渐发展，如何兼顾音乐事业与家庭生活，也成了他面对的另一项课题。由于影视配乐涉及录音、排练等工作，熬夜甚至牺牲周末都是常有的事，Sulwyn也开始尝试主动和客户沟通，尽量将工作安排在平日的办公时段。
-
-“刚开始也会担心，提出这样的要求，会不会显得自己很大牌？后来才发现，客户其实愿意理解和配合，这个过程也让我慢慢认识到自己的价值。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_in_recording.jpg%3Fitok%3DKfLz6G_S&q=75"></div><p align="center"><em>骆思卫（中）参与录音（图：受访者提供）</em></p>
-
-Sulwyn和Jazreel近期携手创办iki music co.，但两人的缘分早在2022年便已结下。当时他们分别前往奥地利参加为期1个月的音乐工作坊，后来Sulwyn从纽约回到新加坡，两人重新联系，交流影视配乐的工作经验，渐渐发现彼此虽有不同的音乐背景和创作方式，却有着相近的理念。
-
-“很难得遇到一个真正的知音，对故事、对配乐这门技艺有着同样的尊重。在新加坡，像我们这样专注影视配乐的人并不多，既然理念相近，为什么不一起合作？”
-
-两人也恰好都曾获得全国青年电影奖（National Youth Film Awards，现为Singapore Youth Film Festival）“最佳原创音乐”奖。Sulwyn于2019年凭“Bodhi”获奖，同年共有3部由他配乐的作品入围，其中“ADAM”更入选戛纳电影节Cinéfondation单元；Jazreel则于2023年凭纪录短片“Pulau”获奖。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_austria_01.jpeg%3Fitok%3DJk7y_U0-&q=75"></div>
-
-两人相识于奥地利音乐工作坊（图：受访者提供）
-
-除了创作理念契合，两人在事业上也能互相扶持，甚至有了为彼此争取权益的底气。“作为自由工作者，我不太擅长为自己争取权益，但如果是为了别人，我反而能够站出来。”
-
-他们也透露，创办iki music co.的初期成本主要用于网站、行政及营运开销，4位数便能起步，但两人过去在音乐制作软件、虚拟乐器及音源库上的投入，估计已达数万元。而这些年各自累积的创作经验与人脉，更是无法单以金钱衡量的资产。
-
-Sulwyn曾在杨秀桃音乐学院教授影视配乐工作坊时，利用Jazreel的获奖作品“Pulau”做了一个有趣的实验。他先将纪录片开头约一分钟的声音完全关掉，让学生单看画面，猜测故事的发展、人物的处境，以及画面带给他们的感受，再打开声音，让大家重新观看同一段影片。
-
-明明是完全相同的画面，但音乐出现前后，却让学生对故事和人物的理解有了明显的变化。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_sul_working_with_musicians_recording_session5.png%3Fitok%3DCL2NF24i&q=75"></div>
-
-骆思卫（右）录制演奏家音乐（图：受访者提供）
-
-“画面可能看起来很开心，但导演希望观众感受到的，未必只是快乐，也可能是一种很复杂的情绪，甚至让人怀疑眼前的快乐是否真实。配乐师要思考的是，如何透过音乐，让观众体验到导演想传达的感受。”
-
-因此，在真正动手作曲前，两人往往得花不少时间和导演沟通，从对方为何想拍这部电影、希望表达什么，到人物的情绪、故事的节奏，甚至导演本身的成长背景和世界观，都可能成为音乐创作的依据。
-
-进入制作阶段后，还得考量预算、乐器配置、录音和混音等实际操作问题。有时画面只改动了几秒，音乐便得重新调整速度或拍子，才能让情绪和画面精准衔接。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_03.jpg%3Fitok%3DVXACmg9g&q=75"></div>
-
-刘佳慧（左）和乐团演奏家（图：受访者IG）
-
-Jazreel认为，影视配乐最吸引她的，正是这种跨领域的合作过程。
-
-“导演、制片人、摄影师、剪辑师，都是各自领域的专业人士。当这些拥有不同专长的人聚在一起创作，最后完成的作品，能够超越任何一个人单独创作所能达到的成果。这是我觉得电影制作特别有意义的地方。”
-
-还记得年初数码发展及新闻部（MDDI）所推出的农历新年短片《顺风顺水》吗？这个作品是iki music co.的作品之一，原来幕后竟有个鲜为人知的小插曲。
-
-当时制作团队原本希望使用经典贺岁歌曲《恭喜恭喜》，却因制作时间紧迫，难以及时处理版权授权，Sulwyn索性提议：“不然我写一首新的给你们？”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_burst_of_luck_cny.jpeg%3Fitok%3DUhTh90CO&q=75"></div>
-
-从作曲、编曲到录音，他在短时间内完成一首原创贺岁歌曲，还亲自叠录了好几层人声。原本只是为了解决几秒钟画面的音乐需求，没想到这段旋律后来被反复运用在社交媒体的宣传短片中，意外成了影片的音乐记忆点。
-
-“短片播出后，有朋友和亲戚一看到我，就直接唱里面的旋律给我听！”
-
-Sulwyn另一部让自己颇为满意的作品，则是由Noah Yap主演、2025年在纽约亚洲电影节世界首映的本地电影《We Can Save the World!!!》。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_we_can_save_the_world_pdn_team.jpg%3Fitok%3DBUIrpalZ&q=75"></div>
-
-骆思卫（中）和“We Can Save The World!!!”制作团队（图：受访者提供）
-
-而Jazreel最满意的作品，则是动画短片《戏罗刹》（The Mask）。她将西洋管弦乐、华乐与古筝结合，并邀请古筝演奏家参与实际录音，让不同音乐元素共同构筑动画里的声音世界。
-
-另一部令她难忘的纪录短片“Last Time”，则采用了截然不同的音乐处理方式。她写下一段简短的钢琴旋律，加入混响后再将声音倒放，营造出空灵的听觉效果，仿佛时间正在缓缓倒流。
-
-从夸张荒谬的喜剧配乐，到细腻而克制的纪录片音乐，对两人而言，创作的重点从来不是展示自己能写出多少种风格，而是为故事编出最有意境的声音。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_jaz_working_with_musicians_recording_session4_with_guzheng_player_sim_kee_.png%3Fitok%3DUe82LmUe&q=75"></div>
-
-刘佳慧（左）为《戏罗刹》配乐，录制古筝演奏家弹奏曲目（图：受访者提供）
-
-当AI短短几秒就能生成一段音乐，两人是否担心自己的专业有一天会被取代？
-
-Jazreel不否认AI对行业带来的冲击，尤其是较为制式化的商业配乐。她也曾尝试利用AI探索不同音乐风格的可能性，但对于作品的原创性及知识产权，仍有所顾虑。
-
-“作为艺术家，如果在作品上署名，你真的会为它感到骄傲吗？对客户而言，这段音乐是否具有原创性，又能否拥有相关知识产权？这些都是必须考虑的问题。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_nus_in_studio_2026.jpg%3Fitok%3DwOfSosQ0&q=75"></div>
-
-骆思卫（左）回到母校录音（图：受访者提供）
-
-Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难以取代的部分。
-
-“你可以让AI生成一段悲伤的钢琴曲，但悲伤有很多层次，究竟是哪一种悲伤？情绪的出发点又是什么？”
-
-在他看来，配乐既是一门艺术，也是一门技艺。创作者必须深入了解导演的背景、世界观和创作初衷，再融入自身的人生经历与感悟，为故事谱写贯穿始终的音乐脉络。
-
-这也是两人选择在AI时代携手创业的初衷，在科技不断革新的同时，坚守影视音乐创作中属于人的情感和温度。
-
-標籤：骆思卫、Sulwyn Lok、刘佳慧、Jazreel Low

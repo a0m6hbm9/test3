@@ -432,7 +432,7 @@ AI泡沫與「後黃仁勳時代」： 簡立峰將黃仁勳比喻為掌握核�
 ---
 ### 移工政策傳言動態
 
-*2026-12-18 06:38｜更新：2026-12-22 10:23｜spring*
+*2026-12-18 06:38｜更新：2026-12-31 07:59｜spring*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F157640_2.png&q=75"></div>
 
@@ -507,6 +507,10 @@ AI泡沫與「後黃仁勳時代」： 簡立峰將黃仁勳比喻為掌握核�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F05%2F4143-1.jpg&q=75"></div>
 
 產業移工適用勞退舊制，更換雇主年資就要重新計算，並非網傳「工作10年就能領退休金」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4475-1.jpg&q=75"></div>
+
+外籍生當公車司機可領33萬元？桃園計畫本國勞工早已納入，補助更高
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4404-1.jpg&q=75"></div>
 
