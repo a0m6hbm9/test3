@@ -56,17 +56,95 @@
 
 
 ---
+### 深合區新扶持政策進一步支持澳企發展
+
+*2026-12-31 16:16｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c6bfef1a71123106ceb801355bb5ccf8.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/47a7de2f712c876d1a7fe5392c404e53.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/61fb42f2d10e88aeebe0560d57661a94.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ebbad963e9eee653223ecf73902e59df.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f67c9214f52d685b564e5323b1fe7c46.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/baa58dd1bee53bb9c3590a85e4fb6f6f.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/83032f824020ba378d546a572754c527.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/892c49a617031f708eb397b461b4e874.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 橫琴粵澳深合區印發進一步支持澳資商業企業發展的扶持辦法，新政策有效期至 2029年 12月31日，涵蓋租金、裝修、品牌落地、宣傳推廣及參展等 8個方面。合資格澳資企業即日起可提出申請。
+
+新辦法在 2023年原政策基礎上全面優化，構建“澳資+澳人”疊加支持機制，對帶動澳門居民就業的澳資企業給予更大力度支持。聘請澳門籍員工的澳資企業，商業用房租金和裝修扶持最高可按評估價的 7成執行，租金單價上限每月每平方米 70元，裝修上限每平方米 1,000元。新政策並加大品牌及連鎖經營扶持力度，新增“澳門✦品牌”、國際品牌及多項餐飲榜單入選餐廳，開設首店最高可獲 200萬元扶持；設立連鎖品牌管理總部並開店可獲 100萬元扶持。統一運營商業綜合體每年最高可獲 1,800萬元扶持。 (譚偉浩 李芬艷)
+
+
+---
 ### 《澳門講場特派員》2026年12月28日
 
 *2026-12-28 15:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a873428e7feae8bb73e73180e74f83c4.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa873428e7feae8bb73e73180e74f83c4.png&q=75"></div>
 
 【貪一時之“便”】灑三盞燈一地 為難了攤販？
 
 (澳門電台消息) 有三盞燈小販區的檔主在《澳門講場》反映，每晚都有人於攤檔附近便溺，搞到臭氣熏天，造成衛生問題，希望政府關注。特派員去現場睇過......
 
 請點擊連結收看：
+
+
+---
+### 護養院17院友染流感樣疾病 5人住院
+
+*2026-12-31 16:45｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1c827de4ef8e3dc627681f1c34500119.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 青洲東街悅暉護養院 17名院友集體感染流感樣疾病，全部患者已就醫，其中 5人需住院治療，病情穩定，無其他嚴重併發症的情況。
+
+衛生局表示，患者為 7男 10女，週二(29日)起出現發熱及咳嗽等上呼吸道症狀。經檢測，5人對甲型流感病毒呈陽性。有關場所已加強清潔消毒、保持室內空氣流通及嚴格執行患者隔離。當局又稱，本澳流感病毒仍持續活躍，呼籲居民加強防範，儘快接種流感疫苗。 (陳嘉信 李芬艷)
+
+
+---
+### 團體辦除夕園遊會氣氛熱鬧
+
+*2026-12-31 16:35｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/13ea2d8659c274a260c8b7e967c061f2.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6bcb3617c609ecbcc9641525f91d9825.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/aecb70c3ca91dc65f1563f9711630e4d.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/06477cdbbb95d1f83e5ee2d161352036.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/859fc26bb5324e3e418581bae77e67b8.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/29dce208bdd00c444adfe78cd70ea4e6.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e50353e32c28ee78b59d0095c039d608.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 團體在祐漢公園舉辦除夕園遊會，現場設有舞台表演、攤位遊戲及手作坊等，吸引不少市民一家大小到場遊玩，氣氛熱鬧。
+
+市民潘婆婆表示，活動攤位好玩且節日氣氛濃厚，期望新一年家人身體健康、世界和平；有小朋友亦表示現場遊戲及表演豐富，晚上會和家人參與跨年活動，並期望新一年學業進步，大眾身體健康。
+
+主辦方、馬黑祐坊會常務理事長鄭綺霞受訪時稱，活動已舉辦多年，期望透過活動讓市民感受除夕氣氛，並帶動周邊商戶人流及社區經濟。她又稱，下月 (2027年 1月)北區將首次舉辦夜市市集，為期 8個週末，期間橫跨多個中西方傳統節日，希望讓市民及遊客感受北區文化與節慶氛圍，並藉此累積經驗，進一步活化區內夜間經濟。 (蔡鎮涵 雷翠雲)
+
+
+---
+### 明年全國兩會3月初召開
+
+*2026-12-31 15:40｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4020f37f24ebdaea4039bf1c0fb811c9.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 明年(2027年)全國人大會議將於 3月 5日在北京召開，全國政協會議則於 3月 4日召開。
+
+全國人大常委會會議，決定建議十四屆全國人大五次會議的議程，包括審議政府工作報告、審查 2026年國民經濟和社會發展計劃執行情況與 2027年國民經濟和社會發展計劃草案的報告、2027年國民經濟和社會發展計劃草案，亦會審議全國人大常委會關於提請審議《國有資產法（草案）》、《刑事訴訟法（修正草案）》、《香港特別行政區選舉第十五屆全國人大代表的辦法（草案）》，《澳門特別行政區選舉第十五屆全國人民代表大會代表的辦法（草案）》的議案，以及全國人大常委會、最高人民法院和最高人民檢察院的工作報告。
+
+另外，政協第十四屆全國委員會日前召開主席會議，建議全國政協十四屆五次會議於 3月 4日在北京召開。(鄭婉英 黃彩嬋)
 
 
 ---
@@ -79,6 +157,24 @@
 (澳門電台消息) 今年(2026年)經橫琴口岸出入境的澳門居民突破 1,000萬人次，同比增長 31.9%，佔口岸客流總數 26.4%，是橫琴口岸開通以來，澳門居民年通關量首次突破千萬人次。
 
 新華社報道，近年來邊檢部門持續優化橫琴口岸通關政策和設施，便利澳門居民往來，下一步將持續推進智慧口岸建設，加快智能查驗技術應用，不斷提升口岸通關效能，優化出行體驗。 (何霆軒 雷翠雲)
+
+
+---
+### 美俄元首通話 俄冀持久解決烏克蘭問題
+
+*2026-12-31 15:30｜澳廣視 TDM（澳門廣播電視）*
+
+俄羅斯總統普京和美國總統特朗普就俄烏局勢通電話，美方計劃下月在阿聯酋展開新一輪烏克蘭問題談判。另外，俄烏第二輪節日停火生效，但雙方在停火生效前持續互襲，導致多人死傷，烏克蘭全國多地停電。
+
+俄羅斯和烏克蘭的新年停火於本澳時間周四清晨五時零一分生效，為期四十八小時。
+
+在停火前一日，俄烏繼續互相襲擊，俄軍對烏克蘭多地軍工及能源設施發動大規模空襲，其中首都基輔當地周三有住宅大樓及幼稚園受波及損毀。烏方稱，俄軍襲擊導致境內多人死傷，基輔部分地區及全國多個地區斷電，逾四十萬戶家庭受影響。
+
+俄羅斯國防部表示，當日西部庫爾斯克州有城鎮遭烏方襲擊，造成數十人死傷。
+
+與此同時，俄烏雙方再在白俄羅斯邊境展開新一輪交換戰俘行動，首階段各自釋放三百五十人，預計行動持續兩日，將合共交換一千四百人。
+
+俄羅斯總統普京和美國總統特朗普同日就俄烏局勢等，進行四十分鐘通話，是兩人今年內第八次通電話。普京強調，俄方並非尋求短期停火，而是尋求持久、長期、全面、和平解決烏克蘭問題；俄方官員引述特朗普稱，希望盡快結束俄烏戰事及達成可保證雙方安全的協議，並預告新一輪烏克蘭問題談判，將於2027年1月在阿聯酋阿布扎比舉行。特朗普在社交平台發文表示，普京有意結束戰事，相信歐洲領導人也希望實現和平。
 
 
 ---
@@ -454,7 +550,7 @@ NBA常規賽，底特律活塞主場 115 : 97撃敗新奧爾良鵜鶘，拿到 3
 
 *2026-12-31 10:56｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/41315416cea5fdf457cda1ea5e6725c4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F41315416cea5fdf457cda1ea5e6725c4.jpg&q=75"></div>
 
 (澳門電台消息) 居住於內地的澳門居民醫療保險津貼計劃範圍，明日(2027年 1月 1日)起覆蓋內地全境。
 
@@ -468,7 +564,7 @@ NBA常規賽，底特律活塞主場 115 : 97撃敗新奧爾良鵜鶘，拿到 3
 
 *2026-12-31 10:47｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/238b9c7589b4cfe763088bc19408dc9e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F238b9c7589b4cfe763088bc19408dc9e.jpg&q=75"></div>
 
 (澳門電台消息) 俄烏展開新一輪 48小時節日停火，至莫斯科時間 1月 1日午夜後結束，俄羅斯國防部強調將嚴格遵守，警告若烏克蘭違反，將會回應。
 
@@ -566,7 +662,7 @@ NBA常規賽，底特律活塞主場 115 : 97撃敗新奧爾良鵜鶘，拿到 3
 
 *2026-12-31 09:46｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7b9397b4e0d54089b7952884609760c8.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7b9397b4e0d54089b7952884609760c8.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 市政署表示，何賢公園健身區將於下週一 (2027年1月4日) 起暫停開放，展開優化工程，預計下月 (1月) 下旬完成。
 
@@ -578,11 +674,11 @@ NBA常規賽，底特律活塞主場 115 : 97撃敗新奧爾良鵜鶘，拿到 3
 
 *2026-12-31 09:40｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F27872ee282639d9d8cc713651339573f.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/27872ee282639d9d8cc713651339573f.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F566dafece790899d53d91170cca3d2c4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/566dafece790899d53d91170cca3d2c4.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe099c54047da71f62f90e7fb21514879.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e099c54047da71f62f90e7fb21514879.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 澳門大橋北安大馬路出入口下週一 (2027年1月4日) 起夜間實施臨時交通安排，配合大潭山隧道北連接線橋面箱樑吊裝及拆除龍門架等施工。
 
@@ -596,9 +692,9 @@ NBA常規賽，底特律活塞主場 115 : 97撃敗新奧爾良鵜鶘，拿到 3
 
 *2026-12-31 08:55｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0d5d0f8c6cc299710aa5e05cfbc85ee1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0d5d0f8c6cc299710aa5e05cfbc85ee1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2463a41d54ff36012a4a066ed305d87c.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2463a41d54ff36012a4a066ed305d87c.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 聯合國秘書長古特雷斯在 10年任期屆滿前夕，離開美國紐約的聯合國總部，啟程返回家鄉葡萄牙，將在首都里斯本完成最後 1天履職。
 
@@ -669,79 +765,3 @@ NBA常規賽，底特律活塞主場 115 : 97撃敗新奧爾良鵜鶘，拿到 3
 (澳門電台消息) 司警表示，本月 (12月) 18至 30日接獲市民舉報 85宗騙案，及時阻截 2人墮入“公檢法”及 26人墮入“假冒客服”電話詐騙，避免共 65萬元的潛在損失。
 
 司警稱，涉事 26名居民先後接到冒充“抖音客服人員”的來電，訛稱所訂閱的服務即將到期，將會自動續費，隨後假借協助取消服務為名，企圖騙取事主金錢。經局方人員及時介入勸阻，成功挽回潛在損失。 (鄭家賜 何嘉敏)
-
-
----
-### 國務院同意廣州南沙深化粵港澳全面合作發展規劃
-
-*2026-12-30 23:45｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F707ad8ed7286a859349558d2f23086ff.jpg&q=75"></div>
-
-(澳門電台消息) 國務院原則同意廣州南沙深化粵港澳全面合作發展規劃。
-
-國務院辦公廳指出，規劃實施要全面準確、堅定不移貫徹 “一國兩制”方針，進一步深化粵港澳全面合作，強化科技協同創新，擴大高水平對外開放，推進與港澳規則銜接、機制對接，拓展港澳青年創業就業空間，努力將廣州南沙打造成為立足灣區、協同港澳、面向世界的重大戰略性平台，更好推動珠江口東西兩岸融合發展，支持港澳更好融入和服務國家發展大局，奮力開創粵港澳大灣區高質量發展新局面。
-
-國務院辦公廳並指出，廣東省要切實承擔主體責任，加強對規劃實施的組織領導，壓實工作責任，細化政策措施，深化與有關部門和香港、澳門特區政府的協調合作。國務院有關部門要在重要政策實施、重大項目安排、體制機制創新等方面加強指導支持。(李美琪 黃彩嬋)
-
-
----
-### 登革熱患者曾訪澳 4風險區將滅蚊
-
-*2026-12-30 23:19｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffd19464f2f521f2b663c606872e5ca31.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7326617ac77cb68073a83823ed6c4bbd.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F63151534f056971e2009bf03f397f6a3.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa02afed8ad3b573ebff1713bc873b43b.jpg&q=75"></div>
-
-(澳門電台消息) 衛生局接獲內地通報 1宗曾訪澳的登革熱確診病例，近日將聯同相關場所管理實體，於關閘口岸、澳門國際機場、銀河酒店及威尼斯人酒店附近一帶風險區域採取滅蚊措施，風險區域100米半徑範圍列為滅蚊工作區域範圍。
-
-當局提醒居民注意有關安排和共同採取預防措施，加強防範蚊媒傳染病。(李美琪 黃彩嬋)
-
-
----
-### 法國國民議會官方網站等遭網絡攻擊
-
-*2026-12-30 23:15｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8f678fbd5e79824b8556df7de5ce3904.jpg&q=75"></div>
-
-(澳門電台消息) 法國國民議會官方網站及議會選舉網站遭黑客網絡攻擊，導致網站無法瀏覽。法國國民議會電視台報道，目前尚未確認有國民議會議員、議員助理及機構工作人員的個人數據遭竊取。
-
-報道稱，事發當地昨晚 (29日)至今日 (30日)，黑客篡改國民議會網站首頁，替換為帶有黑客署名的黑色頁面。網站於上午 8時進入維護狀態。而用於查詢國民議會選舉候選人及選舉結果的網站，亦遭到同樣攻擊，隨後被關閉。報道指出，網站頁面遭篡改並不意味著機構數據庫或內部信息系統遭到入侵。(李美琪 黃彩嬋)
-
-
----
-### 俄烏停火前互襲並展開換俘
-
-*2026-12-30 23:02｜澳廣視 TDM（澳門廣播電視）*
-
-俄軍在新一輪停火前向烏克蘭發動大規模空襲，造成至少一人死亡，全國超過42萬戶停電。俄烏同日展開新一輪換俘。
-
-烏克蘭首都基輔多幢住宅及一間幼稚園遭到波及，大批居民清理瓦礫。有從頓巴斯地區逃難到基輔的居民再次失去家園。
-
-烏克蘭總統澤連斯基表示，俄軍周三出動約350架無人機及發射55枚導彈，攻擊烏克蘭能源、供暖及供水基礎設施。基輔等多個地區電力及食水供應受到影響，中部城市克里沃羅格有200多名礦工因停電被困井下，當局正展開救援。
-
-俄羅斯國防部表示，俄軍打擊烏方軍事及能源設施。另據俄方通報，庫爾斯克州遭到烏軍空襲，造成至少10人死亡、20多人受傷。
-
-俄烏原定周四起，實施新一輪節日停火，澤連斯基批評俄方試圖破壞外交和平努力。
-
-另一方面，俄烏雙方周三在白俄羅斯展開一連兩日的換俘行動，首日各自釋放350名戰俘，預計兩日合共交換1400人，完成本月涉及3400人的俄烏衝突爆發以來最大規模換俘行動。
-
-
----
-### 中國海警在台島以東執法巡查
-
-*2026-12-30 23:02｜澳廣視 TDM（澳門廣播電視）*
-
-中國海警周三依法在台灣島以東海域開展常態化執法巡查，維護國家領土主權和海洋權益。
-
-中國海警三門艦編隊周三在台灣島以東海域巡查，期間向過往船舶廣播，提醒注意航行安全。海警局表示，本月以來持續加強相關海域執法管控。
-
-國家交通運輸部上周亦在相關海域展開專項執法及海上人命安全救助演練。
-
-國台辦周三表示，有關專項執法是針對日菲單方面宣布啟動該海域所謂“劃界談判”的必要行動，並批評台灣的民進黨當局，對外部勢力侵權行為妥協退讓，妄圖煽動兩岸對立對抗。

@@ -1,16 +1,22 @@
-### 蒙古國冊立11歲男童為活佛　曾獲達賴喇嘛認證 - 國際
+### 吳克群、明道出席中國文聯惹議　文化部：已發函要求說明 - 政治
 
-*2026-12-31 15:40｜華視新聞網*
+*2026-12-31 16:30｜華視新聞網*
 
-蒙古國冊立11歲男童為活佛 曾獲達賴喇嘛認證
+吳克群、明道出席中國文聯惹議 文化部：已發函要求說明
 
-蒙古國29日，冊立一名11歲男童，成為蒙古藏傳佛教新任領袖，受到國際社會高度關注。
+<div align="center"><img src="https://www.cts.com.tw/data/images/eb/d0/37/8d/ebd0378dad37aa6b14ec5caba46d6ef0.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
 
-他的坐床典禮在蒙古首都烏蘭巴托盛大舉行，大批信徒湧入見證。綜合外媒報導，男童本名「阿勒坦納爾」，是出生於美國的蒙古裔，如今被認定為「第10世哲布尊丹巴呼圖克圖」。
+台灣藝人吳克群、明道日前以「正式代表」身分出席中國文聯、中國作協全國代表大會，引發爭議。陸委會認定此舉違反《兩岸人民關係條例》，最高可處新台幣50萬元罰鍰，吳克群則稱「罰再多都願意」。而文化部今(31)日表示，已發函要求當事人用書面陳述意見，限期10天，期限過後將依事證做出處分。
 
-他早在2016年，便獲得西藏精神領袖達賴喇嘛祕密認證，這次從遴選到坐床，也都獲得達賴喇嘛支持，這也被認為，可能引發蒙古國和中國的緊張關係。
+吳克群及明道日前赴北京出席「中國文學藝術界聯合會第十二次全國代表大會」及「中國作家協會第十一次全國代表大會」開幕式，更以「正式代表」身分與會並在場外接受採訪，稱他們「會用藝術講好兩岸故事」。
 
-標籤：達賴喇嘛、蒙古、男童、活佛
+陸委會副主委梁文傑則表示，根據《兩岸人民關係條例》第33條，台灣地區人民、法人或團體等，不得擔任經行政院大陸委員會會商各該主管機關公告禁止的大陸地區黨政軍機關職務，或成為其成員。陸委會將蒐整相關事證進行跨部會研商，若違反相關規定則最高可處新台幣50萬元罰鍰。
+
+而文化部文化交流司副司長簡德源今日在行政院會後記者會表示，文化部已於24日發函給吳克群、明道，給予10天用書面說明、陳述意見的機會，期限過後，將依蒐集到的事證綜合判定，做最妥適的處分。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612163112378.jpg"></div>
+
+標籤：中國、陸委會、明道、吳克群、文化部
 
 
 ---
@@ -168,7 +174,7 @@
 
 *2026-12-31 12:35｜華視新聞網*
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117799.jpg"></div><p align="center"><em>跨年開唱！粉絲漏夜排長龍 出動帳篷.紙箱卡位</em></p>
+跨年開唱！粉絲漏夜排長龍 出動帳篷.紙箱卡位
 
 迎接2027年，各縣市的跨年晚會今晚登場，桃園市今(2026)年陣容集結「玖壹壹」、「八三夭」！今(31)日一大清早，桃園機場捷運站附近就出現長長排隊人龍，要搶最佳位置，而在高雄市的跨年也同樣人氣旺！夢時代廣場一早就有大批民眾來卡位，粉絲們頂著寒風苦等十幾個小時，就是為了一睹偶像風采。
 
@@ -326,42 +332,6 @@
 
 
 ---
-### 0-18歲兒少成長津貼　1/4起線上申請依「身分證尾數」分流 - 政治
-
-*2026-12-31 15:02｜華視新聞網*
-
-0-18歲兒少成長津貼 1/4起線上申請依「身分證尾數」分流
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/8f/b7/a7/44/8fb7a744afef2a99e23db3c0505f2231.webp"></div><p align="center"><em>圖 / 衛福部</em></p>
-
-衛福部配合行政院「台灣人口對策新戰略－家庭支持篇」措施，推動「0-18歲兒少成長津貼」，提供符合資格兒少每人每月新台幣5,000元，透過現金及專戶津貼雙軌支持，不排富、不排擠、免開戶、免排隊，預計116年1月4日上午10時起開放線上申請，首週「依身分證尾數」分流辦理，1月9日起則不分尾數全面開放申請，期望為育兒家庭減輕負擔，並為孩子的未來累積資源。
-
-衛福部表示，成長津貼不排富，提供給具中華民國國籍、在國內現有戶籍，且最近一年居住國內超過183日之兒少，以及政府派赴國外工作人員之子女，每人每月發放5,000元。
-
-衛福部指出，在領取成長津貼的同時，家長仍可領取育兒津貼或托育補助，福利疊加不排擠，且成長津貼不計入家庭總收入、家庭財產及救助總金額，不影響弱勢民眾其他福利，可以安心領取。
-
-衛福部說，申領成長津貼採「現金」及「專戶」雙軌制。「現金」津貼由法定代理人或實際照顧者申領，未滿6歲兒少每人每月發放5,000元；滿6歲當月至滿18歲當月，每人每月發放2,500元。「專戶」津貼則是由政府設立成長津貼專戶，自兒少滿6歲當月至滿18歲當月，每月提撥2,500元，年滿18歲次月起10年內可申請領回。
-
-衛福部指出，成長津貼預計將提供「線上」、「臨櫃」兩階段申請方式，第一階段於116年1月4日上午10時起開放線上申請，民眾屆時可透過「0-18歲兒少成長津貼」官方網站提出申請，依序完成Email驗證、填寫登記資料。為了民眾申辦作業順利，首週「依身分證尾數」分流辦理：
-
-第二階段開放臨櫃申請，可至兒少戶籍地鄉（鎮、市、區）公所臨櫃申辦，上路日期將另行公告。
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/56/35/5c/89/56355c891f3d7bd4040b3c476bb7e685.webp"></div>
-
-衛福部強調，成長津貼採「先受理、後撥款」，實際撥款預計於116年度中央政府總預算完成法定程序後3個月內辦理。凡116年內完成申請且符合資格者，均追溯自116年1月起算，不因申請先後而有差別，民眾不用擔心。
-
-衛福部也提醒民眾認明官方網站，小心詐騙；如接獲可疑來電或訊息，請撥打165反詐騙專線。相關資訊請至衛福部社會及家庭署及「 0-18歲兒少成長津貼 」官方網站查詢。
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612313117870.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612313117867.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612313117866.jpg"></div>
-
-標籤：衛福部、兒少成長津貼
-
-
----
 ### 緊鄰軌道.轉運站！　礁溪車站旁鷹架強風中劇烈晃動 - 綜合
 
 *2026-12-31 12:20｜華視新聞網*
@@ -385,42 +355,6 @@
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117784.jpg"></div>
 
 標籤：宜蘭、轉運站、看板、鷹架、礁溪車站
-
-
----
-### 旺福、6位人氣VTuber跨次元登除夕舞台！《2027 WE ARE》華視2/5晚間8點首播 - 娛樂
-
-*2026-12-31 12:11｜華視新聞網*
-
-旺福、6位人氣VTuber跨次元登除夕舞台！《2027 WE ARE》華視2/5晚間8點首播
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/4f/e4/c6/a2/4fe4c6a200829a018af5b517aa71e772.webp"></div><p align="center"><em>旺福與Vtuber於演出後紛紛自拍留念，留下最卡哇伊回憶</em></p>
-
-文化總會製作、華視與三立電視首播的春節特別節目《2027 WE ARE 我們的除夕夜》（下稱《WE ARE》）今年將共演的版圖拓展至不同次元！這次攜手高雄流行音樂中心，邀請深受各世代喜愛的國民樂團旺福與台灣三大VTuber（Virtual YouTuber，虛擬實況主）團隊旗下6位人氣虛擬偶像跨界共演，這也是《WE ARE》首度有VTuber加入，開拓全新的展演形式。
-
-台灣的VTuber產業近年蓬勃發展，隨著動態捕捉及即時影像等技術日益成熟，虛擬偶像也從網路平台走進實體展演場館。今年10月高雄流行音樂中心舉辦的全VTuber音樂祭「V FUTURE PARTY未來趴」，便吸引近萬人次應援，周邊商品銷售突破百萬元，展現台灣虛擬偶像文化的創作及市場能量。《WE ARE》致力於將台灣多元的文化樣貌呈現在舞台上，此次更期待透過除夕節目，讓原先活躍於網路及音樂祭的VTuber走進家家戶戶，與不同世代的觀眾相遇。
-
-旺福與Vtuber合體，場面虛實交錯、歡樂連連
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/34/b1/b0/ae/34b1b0aed81cbb00d09320ddffd31d95.webp"></div>
-
-曾五度入圍金曲獎最佳樂團獎的旺福，以獨具特色的「Happy Rock」風格聞名，擅長將精湛的音樂技術及天馬行空的想像融入詼諧、歡樂的歌曲中，這次則將想像力延伸至虛擬世界，攜手箱箱THE BOX旗下森森鈴蘭 Lily Linglan、瑪格麗特．諾爾絲 Margaret North，春魚創意旗下涅默 Nemesis、熙歌 Cygnus，及子午計畫旗下澪Rei、煦Hiyori共同演出。有趣的是，6位VTuber今年才在「未來趴」驚喜聯動，共同翻唱旺福的〈我當你空氣〉，這次竟直接與原唱同台！當最擅長用音樂製造歡樂氣氛的旺福遇上來自不同次元的虛擬偶像，勢必為觀眾帶來一場虛實交錯的精彩演出。
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/f5/a7/62/80/f5a76280db8bfc2a3694d3f203197135.webp"></div><p align="center"><em>人氣樂團旺福登上《WE ARE》舞台</em></p>
-
-高雄流行音樂中心執行長丁度嵐興奮表示，此次與文總合作將VTuber推上除夕特別節目的舞台，是讓VTuber文化走向更廣泛觀眾的一次契機。高流作為流行音樂法人機構，希望持續探索流行音樂產業的不同發展方向，VTuber演唱會不僅帶來新的表演形式，也是發掘台灣流行音樂市場新客群與商業模式的機會。
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/93/47/08/51/934708511281b86793643cddb710cb98.webp"></div><p align="center"><em>旺福演唱搭配年味滿滿背景，場面逗趣可愛</em></p>
-
-春節特別節目《2027 WE ARE 我們的除夕夜》將於2027年2月5日（五）晚間8時至凌晨12時於華視首播，並於2月6日（六）凌晨0時至4時及下午1時至5時安排重播，邀請觀眾鎖定華視頻道，一同歡度除夕佳節！
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117780.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117778.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117779.jpg"></div>
-
-標籤：除夕、旺福、VTuber、WE ARE
 
 
 ---
@@ -466,9 +400,9 @@
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117695.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117694.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117694.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313117693.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117693.jpg&q=1"></div>
 
 標籤：精品咖啡
 
@@ -514,11 +448,11 @@ Musetti 錯過跟家人一起歡度耶誕節沒關係，他帶回超大好禮，
 
 而下週三(6日)起預估又有一波大陸冷氣團或強烈大陸冷氣團南下，各地低溫有機會降到10度以下，提醒民眾做好保暖準備。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/01/18/80/9b/0118809b851f6f9f44f1352f779e75b6.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F01%2F18%2F80%2F9b%2F0118809b851f6f9f44f1352f779e75b6.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/85/89/34/01/8589340148d3db4362077ef5fedefdef.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F85%2F89%2F34%2F01%2F8589340148d3db4362077ef5fedefdef.webp&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/83/25/e3/9f/8325e39fce6abf6ce6541a386a74c799.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F83%2F25%2Fe3%2F9f%2F8325e39fce6abf6ce6541a386a74c799.webp&q=75"></div>
 
 標籤：天氣、冷氣團、降溫、氣象
 
@@ -632,11 +566,11 @@ Musetti 錯過跟家人一起歡度耶誕節沒關係，他帶回超大好禮，
 
 曾經是伸展台上的亮麗焦點，轉身投身公益現場，擔任終身志工，人生軌道進入瑜伽教室，她以不同身分，為生命各階段寫下註記。年齡不是問題，她持續學習，陳淑麗的下半場人生，依舊綻放精彩亮點。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202609/202609263082409.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202609%2F202609263082409.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/0b/92/76/7a/0b92767a8134704bfa00a0d7bbf08908.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F0b%2F92%2F76%2F7a%2F0b92767a8134704bfa00a0d7bbf08908.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/de/86/33/e0/de8633e0334556af7b0d72b31a8266d1.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fde%2F86%2F33%2Fe0%2Fde8633e0334556af7b0d72b31a8266d1.webp&q=1"></div>
 
 標籤：藝人、明星、瑜珈、華視新聞雜誌、孫越、陳淑麗、反菸、公益
 
@@ -658,7 +592,7 @@ Musetti 錯過跟家人一起歡度耶誕節沒關係，他帶回超大好禮，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612303117664.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612303117664.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612303117657.jpg&q=75"></div>
 

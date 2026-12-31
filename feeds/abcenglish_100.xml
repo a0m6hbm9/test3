@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-31T07:33:59+00:00</updated>
+  <updated>2026-12-31T08:38:58+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/dozens-buried-in-indian-kashmir-avalanche/107548572</id>
+    <title>At least 60 people feared buried under avalanche in Indian Kashmir valley</title>
+    <updated>2026-12-31T08:38:58+00:00</updated>
+    <content type="html"><![CDATA[<p>Officials say a rescue operation is underway and they there are coordinating with teams on the ground to facilitate relief operations.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/dozens-buried-in-indian-kashmir-avalanche/107548572"/>
+    <summary>Officials say a rescue operation is underway and they there are coordinating with teams on the ground to facilitate relief operations.</summary>
+    <category term="Avalanches"/>
+    <published>2026-12-31T08:38:58+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-31/australia-coach-addresses-smith-retirement-speculation/106796836</id>
     <title>Aussie coach addresses Smith's retirement speculation</title>
@@ -342,19 +353,5 @@
     <category term="Transport Accidents and Incidents"/>
     <category term="Police"/>
     <published>2026-12-31T00:14:47+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/sister-surf-clubs-japan-and-australia-shaping-surf-lifesaving/107535048</id>
-    <title>Surf lifesaving exchange a three-decade friendship built on saving lives</title>
-    <updated>2026-12-31T00:01:35+00:00</updated>
-    <author>
-      <name>Nykayla Dux</name>
-    </author>
-    <content type="html"><![CDATA[<p>Different coastlines and different cultures, but one shared mission of saving lives. The decades-long exchange between Japan and Australia strengthens skills, knowledge and cultural ties.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/sister-surf-clubs-japan-and-australia-shaping-surf-lifesaving/107535048"/>
-    <summary>Different coastlines and different cultures, but one shared mission of saving lives. The decades-long exchange between Japan and Australia strengthens skills, knowledge and cultural ties.</summary>
-    <category term="Surf Life Saving"/>
-    <published>2026-12-31T00:01:35+00:00</published>
   </entry>
 </feed>

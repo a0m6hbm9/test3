@@ -732,7 +732,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 到2030年，胡志明市力争建设成为一座文明、现代、充满活力与创新精神的大都市，跻身东南亚领先的经济、金融、文化、科技、物流和国际交流中心行列。到2045年，胡志明市力争发展成为亚洲具有国际影响力的经济、金融和创新中心，成为绿色、可持续、气候适应能力强、宜居宜业的城市。到2075年及更远的未来，胡志明市将以建设现代化、智慧化全球城市为目标，跻身世界发达城市行列。
 
-<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/28/ok-2026-0526-vn-hcm-kn-moi-muctieu-v2-b1-h84-b1-h84.jpg?w=800&ssl=1&quality=25"></div>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/12/28/ok-2026-0526-vn-hcm-kn-moi-muctieu-v2-b1-h84-b1-h84.jpg"></div>
 
 具体经济指标包括：到2030年，地区生产总值（GRDP）年均增长至少10.5%，经济总量达2000亿至2250亿美元，人均GRDP至少1.45万美元；到2035年，经济总量达4000亿至4500亿美元，人均GRDP达2.5万美元；到2045年，经济总量达1.3万亿至1.7万亿美元，人均GRDP至少7.5万美元。2046—2075年阶段，GRDP年均增长至少6%，人均GRDP至少达10万美元。
 
@@ -742,9 +742,9 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 <div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/10/36.jpg?w=800&ssl=1&quality=70"></div>
 
-<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/10/35.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Đến năm 2045, Thành phố hướng tới trung tâm kinh tế, tài chính quốc tế và đổi mới sáng tạo của châu Á, xanh, bền vững, thích ứng biến đổi khí hậu, chất lượng sống cao.. TTXVN</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/12/10/35.jpg"></div><p align="center"><em>Đến năm 2045, Thành phố hướng tới trung tâm kinh tế, tài chính quốc tế và đổi mới sáng tạo của châu Á, xanh, bền vững, thích ứng biến đổi khí hậu, chất lượng sống cao.. TTXVN</em></p>
 
-<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/10/23.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/12/10/23.jpg"></div>
 
 铁路和大运量公共交通成为城市连接主轴。图自越通社
 

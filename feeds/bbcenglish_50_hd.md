@@ -6,11 +6,11 @@ Also being recognised are Winter Olympians, comedian Sarah Millican, musician Go
 
 
 ---
-### Mums who campaigned for social media age restrictions get honours
+### Dozens feared dead after avalanche buries Kashmir village
 
-*2026-12-30 22:32*
+*2026-12-31 08:48*
 
-Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety.
+Rescue operations are still under way and the death toll has not yet been confirmed.
 
 
 ---
@@ -22,11 +22,11 @@ The measure, one of the biggest motor industry actions by Washington in decades,
 
 
 ---
-### Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on
+### Exhausted Cubans want lives to improve but question whether US strikes will help
 
-*2026-12-31 00:07*
+*2026-12-31 08:35*
 
-Questions are being raised about Britain's energy security and the system's increasing cost.
+Following the US airstrikes on Cuba, people on the island worry about what may lie in store.
 
 
 ---
@@ -35,6 +35,14 @@ Questions are being raised about Britain's energy security and the system's incr
 *2026-12-31 04:15*
 
 Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.
+
+
+---
+### Household energy bills forecast to fall in spring - but by just 1%
+
+*2026-12-31 08:58*
+
+Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.
 
 
 ---
@@ -54,11 +62,11 @@ The world's longest managed coastal path is having to be moved inland because of
 
 
 ---
-### Watch: On the ground in Cuba after US strikes
+### Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on
 
-*2026-12-30 19:59*
+*2026-12-31 00:07*
 
-The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an "attack drone" facility.
+Questions are being raised about Britain's energy security and the system's increasing cost.
 
 
 ---
@@ -86,11 +94,11 @@ The show's host says the civilians' drive to win prize money on the TV show affe
 
 
 ---
-### California's Rose Parade postponed for first time ever over relentless storm
+### 'I started a petition as a worried mum' - honours for social media campaigners
 
-*2026-12-31 02:19*
+*2026-12-30 22:32*
 
-It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.
+Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety.
 
 
 ---
@@ -99,14 +107,6 @@ It is the first time the popular New Year's Day parade with flower-covered float
 *2026-12-30 22:31*
 
 Winter Olympic gold medallists Matt Weston and Tabby Stoecker plus Formula One driver Lando Norris are awarded MBEs in the New Year Honours list.
-
-
----
-### Rabbi who barricaded doors in synagogue attack honoured
-
-*2026-12-30 22:31*
-
-Rabbi Daniel Walker is among the names recognised in the King's New Years Honours list for 2027.
 
 
 ---
@@ -144,9 +144,9 @@ Dave Pearson founded the unusual club 15 years ago after finding it difficult to
 ---
 ### Watch: Ukrainians hope for respite as two-day ceasefire begins
 
-*2026-12-30 18:33*
+*2026-12-31 08:16*
 
-Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.
+Russia and Ukraine traded deadly strikes before a two-day ceasefire came into effect over the new year.
 
 
 ---
@@ -170,7 +170,7 @@ The New Year Honours list dominates Thursday's papers, with Wallace & Gromit cre
 
 *2026-12-31 02:10*
 
-Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night.
+Dr Andrew Scholey, a member of the Alcohol Hangover Research Group, gives his advice on what to eat before a heavy night.
 
 
 ---
@@ -190,27 +190,35 @@ Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of m
 
 
 ---
-### 'Tinder' for art: How a Montreal gallery is using swipes to connect collectors and artists
+### Bet365 boss gets £276m payout but profits fall
 
-*2026-12-31 01:42*
+*2026-12-31 08:11*
 
-The tool aims to make buying and commissioning art more accessible, while helping artists reach new audiences.
-
-
----
-### Woolworths says cyber-attack cost the Australian supermarket giant $647m
-
-*2026-12-31 01:52*
-
-The retailer shut down its website earlier this month after hackers gained access to its systems.
+The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.
 
 
 ---
 ### Reform says it would sell Channel 4 to help fund stripped back
 
-*2026-12-30 22:00*
+*2026-12-31 08:54*
 
 Nigel Farage's party wants to abolish the licence fee and stop government plans to charge every household an annual £150.
+
+
+---
+### California's Rose Parade postponed for first time ever over relentless storm
+
+*2026-12-31 02:19*
+
+It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.
+
+
+---
+### 'Tinder' for art: How a Montreal gallery is using swipes to connect collectors and artists
+
+*2026-12-31 01:42*
+
+The tool aims to make buying and commissioning art more accessible, while helping artists reach new audiences.
 
 
 ---
@@ -222,19 +230,11 @@ Liberia has intensified its crackdown on cocaine trafficking following major dru
 
 
 ---
-### Fifteen taken to hospital after tower block fire
+### Woolworths says cyber-attack cost the Australian supermarket giant $647m
 
-*2026-12-30 18:40*
+*2026-12-31 01:52*
 
-Firefighters led 40 people to safety using escape hoods after a fire on the eighth floor.
-
-
----
-### Boss of Gucci owner apologises after saying they 'milk' big spenders like cows
-
-*2026-12-30 16:27*
-
-Kering told media outlets the comments "do not reflect the substance or spirit of the discussion".
+The retailer shut down its website earlier this month after hackers gained access to its systems.
 
 
 ---
@@ -302,24 +302,16 @@ England batter Asa Tribe reveals he could have lost some sight in his right eye 
 
 
 ---
+### Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights
+
+*2026-12-31 07:56*
+
+What a year of football 2026 has been. We have asked BBC pundits for their highlights of the past 12 months.
+
+
+---
 ### Humphries powers through and Joyce wins thriller to complete last-eight line-up
 
 *2026-12-30 23:55*
 
 Luke Humphries maintains his bid for a second PDC World Darts Championship with a commanding victory over Jermaine Wattimena.
-
-
----
-### 'He's a player I love' - Arteta rules out Lewis-Skelly move
-
-*2026-12-30 23:45*
-
-Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been "extremely painful" - but he is still a player he "loves".
-
-
----
-### Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre Ibrox red card
-
-*2026-12-31 00:06*
-
-Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances at Ibrox on Wednesday, but was he a victim of miscommunication?

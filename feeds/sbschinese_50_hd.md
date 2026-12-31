@@ -10,7 +10,7 @@ Woolworths 聲明中表示，貨品供應逐步改善，近日銷售額受到的
 
 Published 31 December 2026 1:12 pm
 
-Updated 6 hrs ago, 1:24 pm
+Updated 7 hrs ago, 1:24 pm
 
 Woolworths 於 2026 年 12 月初遭受網絡攻擊，暫停網上購物服務外，內部訂貨、庫存管理及供應鏈系統亦受影響，導致多個州份分店營運陷入混亂。
 
@@ -428,7 +428,7 @@ Published 20 August 2026 3:04 pm
 
 SBS 廣東話節目報道澳洲各大城市、中、港、台及全球新聞，並在各地設有廣東話通訊員，搜羅當地人文時事與趣聞。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvideocdn-sbs.akamaized.net%2Fu%2Fvideo%2FSBS%2Fmanaged%2Fimages%2F2025%2F06%2F16%2F2433461315812_06160406_image162505_full.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/videocdn-sbs.akamaized.net/u/video/SBS/managed/images/2025/06/16/2433461315812_06160406_image162505_full.jpg?w=1200&ssl=1&quality=75"></div>
 
 31 December 2024 11:23 am
 
@@ -446,7 +446,7 @@ Skip to article content
 
 夏日英語《生活日常篇》是特別推出的夏日英語系列，透過輕鬆有趣的內容，讓你享受在假日用英語交流。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fb6%2F86%2F5c40e8204796b7f5db2e651ccdf0%2Fgettyimages-1331541560.jpg&q=75"></div><p align="center"><em>Chasing a good time</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/b6/86/5c40e8204796b7f5db2e651ccdf0/gettyimages-1331541560.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Chasing a good time</em></p>
 
 兩位女士沿着海灘散步，開懷大笑。 Credit: mihailomilovanovic/Getty Images
 
@@ -980,7 +980,7 @@ By Niv Sadrolodabaee
 
 將黃色內褲反轉穿、午夜 12 時吃下 12 顆葡萄，或拖著行李箱到屋外走一圈...... 不同文化有各自有趣又獨特的迎新年習俗，希望藉此為新一年帶來好運、財富和美好。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fd8%2Fea%2Fc7a4edd34885903823ec2855284d%2Fgfx-241226-new-years-traditions-header.png&q=75"></div><p align="center"><em>Fireworks on Sydney Harbour for New Year's.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/d8/ea/c7a4edd34885903823ec2855284d/gfx-241226-new-years-traditions-header.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Fireworks on Sydney Harbour for New Year's.</em></p>
 
 在一些文化中，吃長麵條或穿黃色內褲，是常見的「迎新年」習俗。 Source: Getty / Anadolu
 
@@ -998,7 +998,7 @@ SBS 意大利語節目製作人 Andrea Borghese 表示：「最廣為人知的�
 
 SBS 西班牙語節目製作人 Esther Lozano 表示：「通常在除夕夜穿上黃色內褲，相信這樣能帶來財運和好運。有些人會先將內褲反轉穿，再翻回正面，相信這象徵新舊一年的延續。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fb0%2Faa%2F39ed3b604dc2af048584acc2a79e%2Fgettyimages-2252931670.jpg&q=75"></div><p align="center"><em>A woman stands at a table outside and holds up red and yellow underwear on hangers</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/b0/aa/39ed3b604dc2af048584acc2a79e/gettyimages-2252931670.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A woman stands at a table outside and holds up red and yellow underwear on hangers</em></p>
 
 Mexico City 小販售賣紅色及黃色內褲。 Source: NurPhoto / NurPhoto/NurPhoto via Getty Images
 
@@ -1010,7 +1010,7 @@ SBS 菲律賓語節目製作人 Shiela Cubero 表示：「波點形狀猶如錢�
 
 SBS 葡萄牙語節目製作人 Fernando Vives 表示：「如果你在除夕夜身處澳洲海灘，看見有人身穿白色服飾，在午夜跳過海浪，並向大海獻上鮮花，十之八九是巴西人。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F28%2F51%2Fe9f906e64d1fb5f9baea676ad1d2%2Fgettyimages-2253643243.jpg&q=75"></div><p align="center"><em>People dressed in white in the surf at night as fireworks go off in the background</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/28/51/e9f906e64d1fb5f9baea676ad1d2/gettyimages-2253643243.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>People dressed in white in the surf at night as fireworks go off in the background</em></p>
 
 巴西人穿上白衣，在海中跳過海浪，迎接新一年來臨。 Source: Anadolu / via Getty Images
 
@@ -1028,7 +1028,7 @@ SBS 日語節目製作人 Haruka Shinno 表示：「細長的麵條象徵長壽�
 
 Esther Lozano 憶述：「我記得媽媽以前會預先去掉葡萄籽，因為當時還沒有無籽的葡萄。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F27%2F20%2Ffae367934ed0aa71a2a15c637564%2Fpeople-gather-at-puerta-del-sol-to-celebrate-and-eat-the-traditional-12-grapes-getty.jpg&q=75"></div><p align="center"><em>People in a crowd. Some are eating grapes</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/27/20/fae367934ed0aa71a2a15c637564/people-gather-at-puerta-del-sol-to-celebrate-and-eat-the-traditional-12-grapes-getty.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>People in a crowd. Some are eating grapes</em></p>
 
 民眾聚集在西班牙首都馬德里，一同吃葡萄慶祝新年。 Source: LightRocket / Marcos del Mazo/ via Getty Images
 
@@ -1054,7 +1054,7 @@ SBS 希臘語節目製作人 Anastasia Rallis 表示：「在希臘，石榴被�
 
 SBS 日語節目製作人 Haruka Shinno 表示：「這項儀式旨在讓人放下這些煩惱與執念，以清晰的思緒與純淨心靈迎接新一年。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F15%2Ff1%2Fbf172aeb4581b9b7d0df21f3ab9a%2Fgettyimages-1245902584.jpg&q=75"></div><p align="center"><em>Two monks stand below a huge bell they are ringing</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/15/f1/bf172aeb4581b9b7d0df21f3ab9a/gettyimages-1245902584.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Two monks stand below a huge bell they are ringing</em></p>
 
 在日本透過名為「除夜之鐘」的傳統儀式，敲響 108 下鐘聲迎新年。 Source: Anadolu / via Getty Images
 
@@ -1066,7 +1066,7 @@ SBS 中文節目製作人李芯蕊 (Rena Li) 表示：「我很喜歡一項新�
 
 SBS 西班牙語節目製作人 Esther Lozano 表示：「有些人會在行李箱內放入夏季衣物，希望能到海灘度假；亦有人會放入護照，期盼實現夢寐以求的旅程。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F21%2F90%2Fc52314964268aa7509e476c4f1b8%2Fgettyimages-2191998233.jpg&q=75"></div><p align="center"><em>Lots of people on a mountain area at sunrise</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/21/90/c52314964268aa7509e476c4f1b8/gettyimages-2191998233.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Lots of people on a mountain area at sunrise</em></p>
 
 在中國登高迎接新年是受歡迎的活動之一。 Credit: VCG via Getty Images
 

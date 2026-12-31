@@ -1,3 +1,267 @@
+### 巫统质疑安华改组 内阁去留交特大决定
+
+*2026-12-31 08:47｜更新：2026-12-31 08:56｜Mui Chin Tay*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-31T071108.199.jpg?w=800&ssl=1&quality=75"></div>
+
+（吉隆坡31日讯）巫统认为，首相拿督斯里安华日前宣布的小幅内阁改组，有违国家元首苏丹依布拉欣陛下谕令维持联邦政府现状的精神，并决定将是否继续留在内阁问题，交由明年1月9日召开的特别代表大会作出最终决定。
+
+巫统宣传主任拿督斯里阿莎丽娜昨晚在巫统最高理事会特别会议结束后发表文告，重申该党上述立场。
+
+“维持现状的意思非常明确，就是所有部长及副部长回到原有岗位，继续履行各自职责，延续政府在任期初宣誓就职时所确定的施政重点。”
+
+她指出，取消其中一个副首相职位及撤换高等教育部长的安排，同样不符合巫统所理解的维持现状原则，也有违小幅改组内阁精神。
+
+阿莎丽娜表示，根据巫统党章第8条文，代表大会是制定党内政策的最高决策机构。因此，有关内阁改组及该党接下来的立场，将交由明年1月9日召开的特别代表大会作出最终决定。
+
+她说，特别代表大会的通知已依据上届巫统代表大会代表名单，发给全国191个区部。
+
+“巫统也欢迎全国各区部妇女组、巫青团及女青团成员，以观察员身份出席大会。”
+
+回顾事件发展，国阵于本月21日以对首相安华失去信心为由，宣布撤回对团结政府的支持，旗下正副部长也相继辞职。
+
+国家元首随后于本月24日谕令正副部长继续留在联邦政府服务，以维护国家政治稳定及确保行政运作顺畅。
+
+国阵兼巫统主席拿督斯里阿末扎希于本月27日宣布，国阵将遵从国家元首谕令，旗下正副部长将重返联邦政府，继续履行职责。
+
+国家王宫于本月28日发表文告，宣布国家元首御准所有正副部长重返工作岗位，并同意首相提出的小幅内阁改组建议。
+
+不过，安华于本月29日宣布内阁小幅改组，阿末扎希不再担任副首相，转而获献议出任首相署部长，负责特别事务。
+
+安华解释，阿末扎希此前已辞去副首相职务，而有关辞呈也已获得国家元首御准。
+
+随着此次内阁人事调整，拿督阿玛法迪拉成为唯一副首相，而原任高等教育部长拿督斯里赞比里也卸下职务，由拿督鲁卡尼斯曼接任。
+
+同时，安华给予阿末扎希及其他获献议留任的巫统正副部长期限，要求他们最迟于今日（12月31日）明确表态，否则将被视为放弃有关职位。
+
+然而，随着巫统最高理事会决定将最终决定延至明年1月9日的特别代表大会，巫统正副部长在内阁的去留问题，仍有待进一步明朗化。
+
+
+---
+### 黄鸿圣考察昆明少儿馆 借鉴儿童友好城市经验
+
+*2026-12-31 08:37｜Jeeridyne*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-12.19.32-PM.jpeg?w=800&ssl=1&quality=75"></div>
+
+（昆明31日讯）古晋南市市长拿督黄鸿圣日前率团访问中国昆明少年儿童图书馆，深入了解当地如何通过公共设施规划与设计，为不同需求及能力的儿童打造安全、包容且无障碍学习环境，并借鉴其成功经验，进一步推动古晋南市儿童友好城市建设。
+
+随行人员包括南市市议员兼儿童友好城市倡议（CFCI）主席郑神彬，以及南市市政局高级助理秘书刘丽莲。
+
+访问期间，昆明少年儿童图书馆以儿童需求为核心的建设理念，尤其让黄鸿圣留下深刻印象。
+
+该图书馆除了提供种类丰富的阅读资源，也特别为视障人士准备盲文书籍，确保不同需求及能力的儿童都能平等享有获取知识与学习机会，充分体现“不让任何人掉队”的包容理念。
+
+此外，图书馆的室内设计也充分考虑儿童及学生的安全与舒适度，从空间布局、家具选用到阅读区域规划，均以儿童实际需求为出发点，致力营造安全、舒适且友善阅读环境。
+
+昆明市于2023年4月成功入选中国第二批国家儿童友好城市建设名单，成为云南省首个入选城市。
+
+配合中国国家发展规划，昆明市政府近年来积极推进儿童友好城市建设，涵盖儿童参与、城市规划、公共空间、教育、医疗保健、儿童权益保护及社区服务等多个领域。
+
+其中，重点发展方向包括建设儿童友好公园及社区、鼓励儿童参与城市发展、完善公共设施，以及加强儿童发展领域的国际交流与合作。
+
+此次考察对古晋南市市政局而言尤具参考价值，因为古晋南市是马来西亚第二个，同时也是砂及婆罗洲首个获得儿童友好城市倡议（CFCI）候选城市资格的城市。
+
+随着南市市政局持续提升辖区内公共公园、社区图书馆及其他社区设施，昆明在儿童友好城市建设方面的经验，尤其是如何将儿童需求、安全及无障碍理念融入公共设施规划与设计，值得南市借鉴。
+
+同时，辉盛社区中心及图书馆的设立，也是南市市政局推动社区设施贴近居民生活的重要举措之一，旨在为儿童提供安全、温馨的公共空间，让他们能在这里阅读、学习、玩乐，并与不同年龄层的社区居民互动交流。
+
+黄鸿圣强调，城市发展必须学会从儿童视角出发。建设儿童友好城市，不仅是增设儿童游乐场或休闲设施，更重要的是在公共设施与服务规划、设计及落实过程中，充分考虑儿童实际需求。
+
+他表示，南市市政局将继续借鉴其他城市的成功经验与良好实践，致力打造一座安全、包容且对儿童友好城市，确保每一名儿童都能享有平等成长与发展机会，不让任何人掉队。
+
+中方接待人员包括昆明少年儿童图书馆馆长黄琦，以及昆明市妇联四级调研员许玉文。
+
+
+---
+### 法迪拉吁巩固联邦精神 团结稳定和谐不容牺牲
+
+*2026-12-31 08:20｜Bong Yi Sien*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-26.png?w=800&ssl=1&quality=75"></div>
+
+（吉隆坡31日讯）迈入2027年之际，副首相拿督阿玛法迪拉尤索夫强调，马来西亚必须持续巩固尊重各州多元性、权益及独特性的联邦精神，并通过公平与均衡发展、紧密合作及相互尊重，为国家团结、稳定与繁荣奠定坚实基础。
+
+法迪拉在元旦献词中指出，社会存在不同意见是民主制度常态，但国家团结、稳定与和谐，绝不能因此受到牺牲。
+
+他强调，全民必须继续捍卫《联邦宪法》、尊重法治精神，并维护国家体制。
+
+“同时，尊重各州多元性、权益及独特性的联邦精神，必须继续加强。公平均衡发展、紧密合作以及互相尊重态度，将使马来西亚更加稳固与繁荣。”
+
+法迪拉指出，面对全球经济不确定性、生活成本上升及政治局势变化等诸多挑战，人民与国家利益必须始终摆在首位。
+
+他强调，衡量国家进步的真正标准，不仅在于经济成就或科技发展，更在于发展成果能否惠及社会各阶层，让全民共享国家发展红利。
+
+展望2027年，法迪拉呼吁全国人民秉持开放心态，坚持中庸原则，以理性和智慧应对各种挑战，并进一步加强彼此之间的合作与互信。
+
+他期盼全民携手前行，共同维护国家团结与稳定，增进人民福祉，推动马来西亚迈向更繁荣未来。
+
+
+---
+### 安华回顾年度点滴 感谢人民一路相伴
+
+*2026-12-31 08:13｜Bong Yi Sien*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/985515418_1786964342785125_1890855220937923330_n.jpg?w=800&ssl=1&quality=75"></div>
+
+（吉隆坡31日讯）随着2026年即将画下句点，首相拿督斯里安华感谢全国人民一路以来的提醒与支持，让他时刻谨记，国家不能失去对人民的关爱，而手中权力，更必须始终以诚信来守护。
+
+安华今日在脸书发表年终感言时指出，2026年所经历的点点滴滴，即将成为回忆，并载入历史。
+
+他也随帖附上一段长达2分24秒视频，并以美国摇滚乐团My Chemical Romance歌曲《Famous Last Words》作为背景音乐，记录他过去一年与人民互动的温馨时刻，包括与年长者亲切交谈，以及与小朋友交流的画面。
+
+安华也在贴文中引用古罗马哲学家马可奥勒留在《沉思录》中的名言，提醒人们铭记身边人的善意，这也是让内心感到愉悦的方式之一。
+
+他说，支撑人生不断前行的力量，往往蕴藏在生活中平凡点滴，包括朋友之间的欢笑与关怀、陌生人一句亲切问候，以及始终陪伴在身边人所给予的关爱。
+
+他形容，岁末不仅是回顾过往、学会释怀时刻，也是从身边值得学习的人身上汲取力量，继续迈向新旅程契机。
+
+“这就是2026年的故事。生命中一部分将成为回忆，而你们当中一些人，将继续陪伴我走过这段漫长旅程。”
+
+在辞旧迎新之际，安华也向全体马来西亚人民送上新年祝福，祝愿大家2027年新年快乐！
+
+
+---
+### 盼退休联邦公仆获花红 贝保锠吁肯定毕生贡献
+
+*2026-12-31 08:03｜Jeeridyne*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-12.54.12-PM-4.jpeg?w=800&ssl=1&quality=75"></div>
+
+（古晋31日讯）荣休校长贝保锠希望砂政府向在砂任职的联邦公务员发放花红之余，也能考虑惠及曾在砂任职的退休联邦公务员，以肯定他们多年来为砂发展所作出的贡献。
+
+他希望，砂副总理拿督阿玛沈桂贤能协助向砂政府反映有关诉求，让退休联邦公务员同样获得关怀与肯定。
+
+“许多荣休教育工作者将一生最宝贵的年华奉献给砂教育事业，若能获得这份认可，对他们而言将具有深远意义。”
+
+贝保锠昨晚出席由巴达旺县华小校长工委会举办的晋汉连省华小校长荣休晚宴，并代表八位荣休校长致词时，如是表示。
+
+回顾数十载的教育生涯，他感慨，从初登讲台时的忐忑，到肩负掌校治学的重任，一路走来，虽历经风雨与甘苦，却也收获桃李满园的欣慰。
+
+“尽管如今已卸下教育岗位重担，但对教育事业的关怀与热忱依然不减。华文教育发展道路充满艰辛与挑战，传承使命更是任重道远。”
+
+身为学校管理者，他们始终秉持华文教育初心，坚守岗位，肩负文化传承与培育下一代的使命。这不仅是这一代教育工作者交给自己的答卷，更是对下一代的郑重承诺。
+
+同时，贝保锠也强调，华校在举办各类校园活动时，应以华文作为活动主题的主要用语，彰显华校应有的办学特色与文化内涵。
+
+他认为，这并非形式之争，而是关乎华文教育文化根脉。母语是华校灵魂，只有在校园中营造浓厚的华文学习与文化氛围，才能让学生在耳濡目染中认识自身文化根源，增强对中华文化的认同感。
+
+他期盼华教工作者继续坚守办学初心，肩负母语教育与文化传承使命，让华文教育薪火相传，生生不息。
+
+
+---
+### Dua suspek kes tembak ahli perniagaan direman lima hari
+
+*2026-12-30 09:36｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-5.30.54-PM.jpeg&q=75"></div>
+
+BUKIT MERTAJAM, 30 Dis: Dua lelaki direman selama lima hari bagi membantu siasatan kes tembakan yang menyebabkan seorang ahli perniagaan cedera di sebuah pusat hiburan di Icon City, di sini, Ahad lalu.
+
+Perintah reman terhadap kedua-dua suspek berusia 26 dan 33 tahun itu dikeluarkan Majistret Sharifah Razali di Mahkamah Majistret di sini, bermula hari ini hingga 3 Januari depan.
+
+Reman itu bagi membolehkan polis menjalankan siasatan mengikut Seksyen 307 Kanun Keseksaan kerana cubaan membunuh.
+
+Kedua-dua suspek ditahan polis kira-kira 10 malam tadi di sekitar Sri Muda, Shah Alam, Selangor.
+
+Dalam kejadian kira-kira 2.30 pagi itu, mangsa berusia 50 tahun mengalami kecederaan pada bahu dan belakang badan selepas terkena dua das tembakan.
+
+Difahamkan, lima das tembakan dilepaskan dari jarak dekat, manakala mangsa yang tidak mengenali suspek kini menerima rawatan di sebuah hospital.
+
+Siasatan awal mendapati tiga suspek dipercayai terbabit dalam kejadian itu, dengan seorang lagi masih diburu polis.- TVS
+
+
+---
+### Mohamad Nayan memangku tugas Ketua Polis Balai Beratok
+
+*2026-12-30 09:03｜TVS*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-30-at-4.48.04-PM.jpeg?w=800&ssl=1&quality=75"></div>
+
+PADAWAN, 30 Dis: Sarjan Mohamad Nayan Harun dilantik sebagai Pemangku Ketua Polis Balai Beratok menerusi majlis serah terima tugas di Ibu Pejabat Polis Daerah (IPD) Padawan, hari ini.
+
+Beliau menerima tugas daripada Sarjan Mejar Christopher Peter Samat pada majlis yang disaksikan Ketua Polis Daerah Padawan, Superintendan Barry William.
+
+“Kita mengucapkan tahniah kepada Mohamad Nayan atas pelantikan sebagai Pemangku Ketua Polis Balai Beratok,” kata Barry dalam ucapannya pada majlis berkenaan.
+
+Barry turut merakamkan penghargaan kepada Christopher atas jasa, pengorbanan dan khidmat baktinya sepanjang 32 tahun lima bulan berkhidmat dalam Polis Diraja Malaysia (PDRM), khususnya di IPD Padawan.
+
+Beliau turut menekankan kepentingan komitmen dalam melaksanakan tugas bagi memastikan keselamatan dan kesejahteraan masyarakat setempat terus terpelihara.
+
+“Pada masa sama, saya ingin mengingatkan agar amanah dan tanggungjawab yang diberikan dilaksanakan dengan penuh integriti, disiplin serta profesionalisme,” katanya.
+
+
+---
+### Empat ditahan dalam Ops Tapis Khas di Limbang
+
+*2026-12-30 12:47｜TVS*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-32.png?w=800&ssl=1&quality=75"></div>
+
+LIMBANG, 30 Dis: Empat individu termasuk seorang wanita ditahan, manakala satu gram dadah jenis syabu dirampas menerusi Ops Tapis Khas di sekitar daerah ini dari 27 hingga 29 Disember lalu.
+
+Ketua Polis Daerah Limbang, Superintendan Parum Niot, berkata tiga daripada individu terbabit membabitkan dua lelaki tempatan dan seorang wanita disiasat mengikut Seksyen 12(2) Akta Dadah Berbahaya (ADB) 1952 kerana disyaki memiliki dadah.
+
+“Seorang lagi lelaki tempatan pula ditahan mengikut Seksyen 15(1)(a) akta sama kerana disyaki menggunakan dadah berbahaya tanpa kebenaran.
+
+“Polis turut merampas satu gram dadah jenis Methamphetamine atau syabu yang dianggarkan bernilai RM100,” katanya dalam kenyataan hari ini.
+
+Beliau berkata, dadah yang dirampas itu dianggarkan boleh digunakan oleh tujuh penagih.
+
+Katanya, operasi selama tiga hari yang dilaksanakan Bahagian Siasatan Jenayah Narkotik, Ibu Pejabat Polis Daerah (IPD) Limbang itu adalah hasil risikan berterusan polis serta kerjasama orang awam dalam menyalurkan maklumat berkaitan kegiatan dadah.
+
+Orang ramai yang mempunyai maklumat berkaitan kegiatan dadah diminta menghubungi IPD Limbang di talian 085-211466 atau talian hotline Jabatan Siasatan Jenayah Narkotik (JSJN) Sarawak di 017-5929211 yang beroperasi 24 jam.
+
+Parum turut menegaskan bahawa polis tidak akan berkompromi dengan mana-mana pihak yang terbabit dalam kegiatan pengedaran dan penyalahgunaan dadah.
+
+
+---
+### 延续旅游年发展势头 张庆信：拓展诗巫新机遇
+
+*2026-12-30 10:31｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F938371416_1779858500173587_6411749217519299009_n.jpg&q=75"></div>
+
+（诗巫30日讯）2026马来西亚旅游年即将落下帷幕，但诗巫的旅游推广工作不应就此止步，而应持续推进，以延续旅游业的发展势头。
+
+旅游、艺术及文化部长拿督斯里张庆信指出，诗巫拥有巨大的旅游发展潜力，可通过举办更多元化的活动，吸引国内外游客到访，提升旅游知名度，并带动地方经济发展。
+
+他说，举办“诗巫韵律，魅力马来西亚”（Rentak Sibu, Pesona Malaysia）等活动，不仅为民众提供休闲娱乐的平台，也有助于向游客推介诗巫多元化的旅游特色。
+
+张庆信在出席有关活动后，通过脸书发文如是指出。有关活动包括匹克球比赛、电子竞技赛事及各类娱乐表演。
+
+“游客到访有助于带动商业活动，增加本地商家收入，同时创造更多就业及经济发展机会。”
+
+与此同时，他强调，面对日益严峻的全球经济环境，必须持续加大力度吸引投资、巩固旅游业及推动地方经济发展。
+
+因此，他认为，在2026马来西亚旅游年结束后，持续开展旅游推广工作至关重要，以确保旅游年所积累的发展势头得以延续。
+
+
+---
+### 济兴善社庆创阁2周年 中医义诊布施献爱心
+
+*2026-12-30 09:01｜Jeeridyne*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-3.37.02-PM.jpeg&q=75"></div>
+
+（古晋30日讯）古晋德教会济兴善社将于2027年1月9日举行创阁两周年庆典，并举办参拜师尊及特鸾会柳、中医义诊施医赠药及慈善布施三庆大典，弘扬德教济世助人精神，惠及各族民众。
+
+配合创阁两周年庆典，该社将于明年1月9日及10日，一连两天举办免费中医义诊活动，邀请由台湾许国模率领的安康国际爱心医师团队，携手本地医师，为有需要民众提供中医义诊及赠药服务。
+
+济兴善社社长陈瑞兴披露，此次中医义诊活动将分两场进行，不分种族，欢迎各族有需要民众前来接受义诊。
+
+他也感谢中发药业集团（TH Group）慷慨赞助“脱苦宝消炎镇痛风湿膏”（NEOBUN）药贴，届时将在义诊现场免费派发给有需要民众。
+
+陈瑞兴指出，首场中医义诊活动将于明年1月9日，在位于古晋福州第一路的济兴善社举行。当天上午举行创阁两周年庆典仪式后，义诊活动将于下午1时开始，持续至下午4时。
+
+第二场义诊活动则定于1月10日，在同一地点举行，时间为上午9时30分至下午3时30分。
+
+有意参与义诊或欲了解活动详情的民众，可致电011-36964389（林先生）或019-8173106（陈先生）询问。
+
+陈瑞兴透露，目前创阁两周年庆典的各项筹备工作正如火如荼展开，届时将迎来国内外友阁阁长及代表、德生和社会贤达，共襄盛举。
+
+
+---
 ### 校长重责与待遇失衡 蔡文铎促检讨职务津贴
 
 *2026-12-31 05:34｜Jeeridyne*
@@ -84,33 +348,11 @@
 
 
 ---
-### 延续旅游年发展势头 张庆信：拓展诗巫新机遇
-
-*2026-12-30 10:31｜Siaw Yan*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/938371416_1779858500173587_6411749217519299009_n.jpg?w=800&ssl=1&quality=75"></div>
-
-（诗巫30日讯）2026马来西亚旅游年即将落下帷幕，但诗巫的旅游推广工作不应就此止步，而应持续推进，以延续旅游业的发展势头。
-
-旅游、艺术及文化部长拿督斯里张庆信指出，诗巫拥有巨大的旅游发展潜力，可通过举办更多元化的活动，吸引国内外游客到访，提升旅游知名度，并带动地方经济发展。
-
-他说，举办“诗巫韵律，魅力马来西亚”（Rentak Sibu, Pesona Malaysia）等活动，不仅为民众提供休闲娱乐的平台，也有助于向游客推介诗巫多元化的旅游特色。
-
-张庆信在出席有关活动后，通过脸书发文如是指出。有关活动包括匹克球比赛、电子竞技赛事及各类娱乐表演。
-
-“游客到访有助于带动商业活动，增加本地商家收入，同时创造更多就业及经济发展机会。”
-
-与此同时，他强调，面对日益严峻的全球经济环境，必须持续加大力度吸引投资、巩固旅游业及推动地方经济发展。
-
-因此，他认为，在2026马来西亚旅游年结束后，持续开展旅游推广工作至关重要，以确保旅游年所积累的发展势头得以延续。
-
-
----
 ### 120公斤男子昏迷家中 5消拯员深夜出动救援
 
 *2026-12-30 10:25｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-16-4.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-16-4.png&q=75"></div>
 
 （乔治市30日讯）一名体重达120公斤的男子昨晚被发现昏迷在槟城牛汝莪敦沙顿花园（Taman Tun Sardon）一间住宅的卧室内，消拯人员接获求助后到场协助，将男子抬出并送院治疗。
 
@@ -126,251 +368,61 @@
 
 
 ---
-### Dua suspek kes tembak ahli perniagaan direman lima hari
+### UMNO dakwa rombakan Kabinet bercanggah titah Agong, buat keputusan muktamad 9 Januari ini
 
-*2026-12-30 09:36｜TVS*
+*2026-12-30 16:30｜更新：2026-12-31 02:32｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-5.30.54-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u33FyHmuOow/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
-BUKIT MERTAJAM, 30 Dis: Dua lelaki direman selama lima hari bagi membantu siasatan kes tembakan yang menyebabkan seorang ahli perniagaan cedera di sebuah pusat hiburan di Icon City, di sini, Ahad lalu.
+KUALA LUMPUR, 31 Dis: UMNO akan membuat keputusan muktamad berhubung rombakan Kabinet pada Perhimpunan Agung Khas parti itu, 9 Januari ini, susulan perubahan berkenaan didakwa bercanggah dengan titah Yang di-Pertuan Agong, Sultan Ibrahim.
 
-Perintah reman terhadap kedua-dua suspek berusia 26 dan 33 tahun itu dikeluarkan Majistret Sharifah Razali di Mahkamah Majistret di sini, bermula hari ini hingga 3 Januari depan.
+Ketua Penerangan UMNO, Datuk Seri Azalina Othman Said berkata, Majlis Kerja Tertinggi (MKT) UMNO dalam mesyuarat pada malam Rabu menegaskan bahawa rombakan kecil Kabinet itu bercanggah dengan semangat status quo seperti yang dititahkan Yang di-Pertuan Agong pada Isnin lepas.
 
-Reman itu bagi membolehkan polis menjalankan siasatan mengikut Seksyen 307 Kanun Keseksaan kerana cubaan membunuh.
+“Status quo jelas menyebut bahawa semua menteri dan timbalan menteri untuk kembali bertugas dan meneruskan kerja masing-masing sebagaimana menjadi tumpuan utama kerajaan yang telah mengangkat sumpah jawatan di awal penggal,” katanya menerusi kenyataan media yang dikeluarkan selepas mesyuarat MKT di sini, pada Rabu.
 
-Kedua-dua suspek ditahan polis kira-kira 10 malam tadi di sekitar Sri Muda, Shah Alam, Selangor.
+Azalina berkata, pengguguran jawatan Timbalan Perdana Menteri dan Menteri Pendidikan Tinggi juga tidak selari dengan prinsip status quo serta rombakan kecil yang dititahkan.
 
-Dalam kejadian kira-kira 2.30 pagi itu, mangsa berusia 50 tahun mengalami kecederaan pada bahu dan belakang badan selepas terkena dua das tembakan.
+Sehubungan itu, katanya, keputusan muktamad berhubung perkara berkenaan akan dibuat pada Perhimpunan Agung Khas UMNO, 9 Januari ini, selaras dengan Fasal 8 Perlembagaan UMNO yang menetapkan perhimpunan itu sebagai badan tertinggi parti dalam menentukan dasar.
 
-Difahamkan, lima das tembakan dilepaskan dari jarak dekat, manakala mangsa yang tidak mengenali suspek kini menerima rawatan di sebuah hospital.
+“Notis Perhimpunan Agung Khas UMNO telah dihantar kepada kesemua 191 bahagian parti itu di seluruh negara berdasarkan senarai perwakilan pada Perhimpunan Agung UMNO terdahulu.
 
-Siasatan awal mendapati tiga suspek dipercayai terbabit dalam kejadian itu, dengan seorang lagi masih diburu polis.- TVS
+“UMNO juga mengalu-alukan kehadiran pemerhati-pemerhati termasuklah dari kalangan Wanita, Pergerakan Pemuda dan Pergerakan Puteri UMNO Bahagian-Bahagian seluruh Malaysia,” kata kenyataan itu lagi.
 
+Pada 21 Disember lalu, UMNO mengumumkan keputusan menarik sokongan terhadap Kerajaan Perpaduan atas alasan hilang kepercayaan terhadap Perdana Menteri.
 
----
-### 晋四小免收精明课室费 家校携手共筑智慧校园
+Penarikan sokongan itu menyaksikan semua menteri dan timbalan menteri daripada parti itu meletakkan jawatan masing-masing pada 23 Disember lalu.
 
-*2026-12-30 08:36｜Jeeridyne*
+Bagaimanapun, selang sehari kemudian, Yang di-Pertuan Agong, Sultan Ibrahim menitahkan semua menteri dan timbalan menteri daripada parti itu supaya kekal dalam pentadbiran Kerajaan Persekutuan bagi memastikan kestabilan politik serta kelangsungan pentadbiran negara.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-3.04.20-PM.jpeg&q=75"></div>
+Pada 29 Disember lalu, Anwar mengumumkan rombakan kecil Kabinet yang menyaksikan Datuk Seri Dr Ahmad Zahid Hamidi tidak lagi memegang jawatan Timbalan Perdana Menteri, sebaliknya ditawarkan portfolio Menteri di Jabatan Perdana Menteri.
 
-（古晋30日讯）为减轻家长的经济负担，古晋中华小学校董会主席拿督蔡文铎宣布，古晋中华小学第四校（四小）将免收2027年精明课室费用，相关开支将由校董会筹措经费承担，让学生在享有智慧教学资源的同时，减轻家长经济压力。
+Rombakan itu turut menyaksikan Datuk Amar Fadillah Yusof kekal sebagai satu-satunya Timbalan Perdana Menteri, manakala Datuk Seri Dr Zambry Abdul Kadir digugurkan daripada jawatan Menteri Pendidikan Tinggi yang kini disandang Datuk Lukanisman Awang Sauni.
 
-他指出，政府主要承担教师薪金、水电费及基本维修费用，而学校硬体设施建设及提升工作，则需由校董会自行筹措经费。
+Dalam masa sama, Anwar turut memberi tempoh sehingga 31 Disember kepada enam Menteri Barisan Nasional (BN) untuk memuktamadkan pendirian berhubung kedudukan dalam Kabinet.
 
-尽管免收精明课室费用将为校董会带来一定财政压力，但校董会仍决定承担有关费用。他也希望，日后若校方通过义卖会等活动筹募发展经费，家长能鼎力支持，共同推动学校发展。
+Menurutnya, keputusan itu perlu diputuskan dalam tempoh ditetapkan bagi mengelakkan ketidaktentuan berpanjangan, menjelang pelantikan menteri baharu yang dijadual berlangsung pada awal Januari ini.
 
-蔡文铎今日出席古晋四小2027年一年级新生报到日，并在致词时作出上述宣布。
-
-蔡文铎赞扬家长为孩子选择华小的明智决定，并指在全球化时代，掌握华文、马来文及英文三语，同时培养勤奋、自律的良好品格，将为孩子未来升学、就业及参与国际竞争奠定扎实基础。
-
-”四小汇聚不同族群、宗教及文化背景学生，让孩子从小在多元环境中学习包容、尊重与互助，充分体现砂社会所珍视的多元共融及团结精神。“
-
-针对符合条件的6岁孩童可选择提早入学的教育政策变化，蔡文铎呼吁家长以平常心看待，切勿过早比较孩子的学习表现，也不必因此感到焦虑。
-
-他强调，一年级最重要的任务，并非一味追求学业成绩，而是让孩子喜欢上学、培养学习兴趣、建立自信，以及养成良好生活与学习习惯。
-
-随着人工智能时代的到来，他也鼓励家长多陪伴孩子阅读，培养独立思考及自主学习能力，同时适当管理孩子使用手机及其他电子产品的时间。
-
-蔡文铎也提醒家长，若孩子在学习或校园生活中遇到问题，包括纪律或校园霸凌问题，应第一时间通过适当管道，与教师、主任或校长沟通，必要时校董会也会介入协调。
-
-他呼吁家长理性处理问题，避免在社交媒体上发表未经核实或不实言论，以免引发更多误会，并为教师带来不必要压力。
-
-他希望家长与校方建立互信关系，通过有效沟通共同解决问题，为孩子营造安全、健康及充满关爱的学习环境。
-
-活动期间，在校董会成员及3名主任见证下，校长贝荣栋上台完成《2027年四小发展备忘录》移交仪式，象征学校迈向新阶段发展的坚定承诺。
-
-展望未来，四小将持续深化智慧校园建设，重点推进五大核心发展板块，分别为新型基础设施建设、数据与人工智能深度融合、智慧教学与科研、智慧管理与服务，以及安全与运维保障。
-
-校方将通过科技创新，全面提升校园科技应用水平、教学素质及行政效率，致力打造更安全、高效及具可持续发展能力的智慧校园。
-
-四小也将秉持以科技赋能教育、以智慧推动发展理念，携手校董会、教师及家长，为学生创造更优质学习环境，推动学校迈向新发展里程碑。
+Antara menteri BN yang terlibat ialah Menteri Luar, Datuk Seri Mohamad Hasan; Menteri Pertahanan, Datuk Seri Mohamed Khaled Nordin; Menteri di Jabatan Perdana Menteri (Undang-Undang dan Reformasi Institusi), Datuk Seri Azalina Othman Said; Menteri Pelaburan, Perdagangan dan Industri, Datuk Seri Johari Abdul Ghani; Menteri Perladangan dan Komoditi, Datuk Seri Noraini Ahmad serta Menteri Sumber Asli dan Kelestarian Alam, Datuk Seri Arthur Joseph Kurup. – TVS
 
 
 ---
-### Mohamad Nayan memangku tugas Ketua Polis Balai Beratok
+### Liga Super: Kuching City, Penang FC seri tanpa jaringan
 
-*2026-12-30 09:03｜TVS*
+*2026-12-30 14:40｜更新：2026-12-30 14:41｜Zai Fradaus*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-30-at-4.48.04-PM.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/982031235_1245294251401704_5831618911793631567_n-e1798641695371.jpeg?w=800&ssl=1&quality=75"></div>
 
-PADAWAN, 30 Dis: Sarjan Mohamad Nayan Harun dilantik sebagai Pemangku Ketua Polis Balai Beratok menerusi majlis serah terima tugas di Ibu Pejabat Polis Daerah (IPD) Padawan, hari ini.
+KUCHING, 30 Dis: Kuching City FC (KCFC) dan Penang FC berkongsi mata selepas terikat 0-0 dalam aksi Liga Super 2026/2027 di Stadium Taha Ariffin, Petra Jaya, malam ini.
 
-Beliau menerima tugas daripada Sarjan Mejar Christopher Peter Samat pada majlis yang disaksikan Ketua Polis Daerah Padawan, Superintendan Barry William.
+Beraksi dalam keadaan hujan renyai, kedua-dua pasukan mempamerkan aksi bertenaga dengan saling mengatur serangan bagi memburu gol pendahuluan.
 
-“Kita mengucapkan tahniah kepada Mohamad Nayan atas pelantikan sebagai Pemangku Ketua Polis Balai Beratok,” kata Barry dalam ucapannya pada majlis berkenaan.
+KCFC diketuai James Onyekachukwu Okwuosa berdepan tentangan sengit daripada skuad pelawat diketuai Stefano Brundo.
 
-Barry turut merakamkan penghargaan kepada Christopher atas jasa, pengorbanan dan khidmat baktinya sepanjang 32 tahun lima bulan berkhidmat dalam Polis Diraja Malaysia (PDRM), khususnya di IPD Padawan.
+Bagaimanapun, beberapa peluang terhidang gagal disudahkan kedua-dua pasukan dengan separuh masa pertama berakhir tanpa jaringan.
 
-Beliau turut menekankan kepentingan komitmen dalam melaksanakan tugas bagi memastikan keselamatan dan kesejahteraan masyarakat setempat terus terpelihara.
+Memasuki babak kedua, kedua-dua pasukan terus mengasak kubu lawan dalam usaha memecah kebuntuan.
 
-“Pada masa sama, saya ingin mengingatkan agar amanah dan tanggungjawab yang diberikan dilaksanakan dengan penuh integriti, disiplin serta profesionalisme,” katanya.
-
-
----
-### 古晋四小迎接小一新生 家校携手护航幼苗成长
-
-*2026-12-30 08:26｜Jeeridyne*
-
-（古晋30日讯）古晋中华小学第四校（四小）今日举行2027年一年级新生报到日，迎接新生加入校园大家庭，并通过班级互动活动及家长说明会，协助孩子提前熟悉校园环境，为即将展开的小学生活做好准备。
-
-活动期间，新生在各班班主任带领下参与互动活动，在轻松愉快氛围中认识老师及同学，逐步适应新学习环境。
-
-同时，校方也为家长举办说明会，详细介绍校园环境、教学方针及新学期各项注意事项，让家长进一步了解学校的教育理念与日常运作，加强家校之间的沟通与配合。
-
-四小校长贝荣栋在致欢迎词时，感谢家长拨冗出席活动，并给予学校充分信任，将孩子托付给校方。他强调，这份信任也是校方、校董会及全体教师共同肩负的责任。
-
-他以“幼苗长成大树”比喻孩子教育与成长过程，指教育不仅在于追求优异学业表现，更重要的是培养孩子独立思考能力、同理心、责任感、沟通能力及面对压力与挑战的能力，促进孩子全人发展。
-
-他也呼吁家长在孩子成长过程中给予更多陪伴与关怀，并与教师团队保持密切沟通，共同为孩子营造良好学习及成长环境。
-
-贝荣栋指出，四小目前汇聚来自23个族群学生，尽管学校以华语作为主要教学媒介语，但始终敞开校门，欢迎各族群学生就读，这也是学校最独特且珍贵特色。
-
-在班级安排方面，他建议家长尽可能让双胞胎或兄弟姐妹在不同班级学习，以减少不必要的比较，让孩子拥有独立成长及建立自信空间。
-
-此外，他也鼓励家长以积极心态看待孩子在校园生活中遇到的小摩擦或人际关系挑战，并将这些经历视为孩子学习沟通、处理分歧及解决问题的宝贵机会。
-
-他希望家长与校方携手合作，在关注孩子学业发展的同时，也重视品格塑造及身心健康，共同守护每一株幼苗茁壮成长。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-3.01.13-PM.jpeg&q=75"></div><p align="center"><em>四小一年级新生家长聆听校方简报。</em></p>
-
-
----
-### Empat ditahan dalam Ops Tapis Khas di Limbang
-
-*2026-12-30 12:47｜TVS*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-32.png?w=800&ssl=1&quality=75"></div>
-
-LIMBANG, 30 Dis: Empat individu termasuk seorang wanita ditahan, manakala satu gram dadah jenis syabu dirampas menerusi Ops Tapis Khas di sekitar daerah ini dari 27 hingga 29 Disember lalu.
-
-Ketua Polis Daerah Limbang, Superintendan Parum Niot, berkata tiga daripada individu terbabit membabitkan dua lelaki tempatan dan seorang wanita disiasat mengikut Seksyen 12(2) Akta Dadah Berbahaya (ADB) 1952 kerana disyaki memiliki dadah.
-
-“Seorang lagi lelaki tempatan pula ditahan mengikut Seksyen 15(1)(a) akta sama kerana disyaki menggunakan dadah berbahaya tanpa kebenaran.
-
-“Polis turut merampas satu gram dadah jenis Methamphetamine atau syabu yang dianggarkan bernilai RM100,” katanya dalam kenyataan hari ini.
-
-Beliau berkata, dadah yang dirampas itu dianggarkan boleh digunakan oleh tujuh penagih.
-
-Katanya, operasi selama tiga hari yang dilaksanakan Bahagian Siasatan Jenayah Narkotik, Ibu Pejabat Polis Daerah (IPD) Limbang itu adalah hasil risikan berterusan polis serta kerjasama orang awam dalam menyalurkan maklumat berkaitan kegiatan dadah.
-
-Orang ramai yang mempunyai maklumat berkaitan kegiatan dadah diminta menghubungi IPD Limbang di talian 085-211466 atau talian hotline Jabatan Siasatan Jenayah Narkotik (JSJN) Sarawak di 017-5929211 yang beroperasi 24 jam.
-
-Parum turut menegaskan bahawa polis tidak akan berkompromi dengan mana-mana pihak yang terbabit dalam kegiatan pengedaran dan penyalahgunaan dadah.
-
-
----
-### 南市昆明正式缔结友城 廿载友谊迈合作新篇
-
-*2026-12-30 10:24｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-12.21.55-PM.jpeg&q=75"></div>
-
-（昆明市30日讯）古晋南市市政局与中国云南省昆明市正式缔结友好城市关系，为两市延续逾20年友谊写下新篇章，进一步拓展经贸、旅游、美食文化及青年交流等领域的合作机会。
-
-古晋南市市长拿督黄鸿圣昨日与昆明市委副书记、市长杨承新在昆明会堂签署建立友好城市关系协议书，并由云南省委副书记、昆明市委书记刘洪建见证签约。
-
-古晋南市市政局与昆明的友好关系始于2005年古晋中马友谊公园的落成，并于2012年4月签署建立友好城市关系意向书，进一步巩固两市友谊。
-
-多年来，双方在商业、旅游、文化及青年发展等领域保持密切交流，昆明代表团也曾参与古晋节，通过文化表演，让古晋民众认识昆明丰富的文化底蕴。
-
-黄鸿圣指出，此次签署协议不仅是正式确立两市友好城市关系，更是双方将多年友谊转化为实际合作、惠及两地民众的共同承诺。
-
-双方在签约仪式前举行会谈，重点探讨美食、旅游、商业及青年交流等领域的合作机会。
-
-黄鸿圣表示，古晋于2021年成为马来西亚首个获联合国教科文组织认可的创意美食之都，而昆明也拥有丰富传统美食及多元饮食文化。
-
-“两市未来可通过美食交流、参与美食节、厨师互访及推广地方特色食品等方式，进一步拓展餐饮业合作商机。”
-
-双方也就古晋中马友谊公园修复工作展开讨论，特别是园内中式牌楼及凉亭维修与修复工程。
-
-昆明市政府同意派遣专业工匠到古晋协助修复，确保有关建筑保留原有建筑特色、传统工艺及文化内涵。
-
-黄鸿圣感谢昆明市政府给予支持，并强调，中马友谊公园不仅是民众休闲的公共空间，更是见证两市逾20年深厚友谊的重要地标。
-
-此次签署的友好城市关系协议为期5年，并设有延续机制。双方将秉持平等、友好及互惠互利原则，进一步加强经济、贸易、通讯、文化、教育、科技及旅游等领域的合作。
-
-黄鸿圣相信，正式缔结友好城市关系，将为两市企业、青年、文化团体及社区创造更多交流机会，建立长远合作伙伴关系。
-
-出席签约仪式者包括云南省人民政府外事办公室主任杨绍成、昆明市人大常委会主任刘申寿、古晋南市市议员郑神彬、市政局高级助理秘书Lilian Liew等人。
-
-
----
-### 国家灾管机构提前拨款 确保各州救灾顺畅
-
-*2026-12-30 09:31｜Siaw Yan*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FBER1575137_JB14_30122026_BANJIR_MERSING-mpr.jpg&q=75"></div>
-
-（丰盛港30日讯）国家灾难管理机构（NADMA）已在东北季候风来临前，向各州政府发放灾难应对行动拨款，以确保各县的救灾工作顺利进行。
-
-国家灾难管理机构总监拿督米奥依斯迈指出，据了解，各州政府已于今年10月底收到有关拨款，以方便县级官员开展救灾行动。
-
-“在救灾行动方面，我们已在东北季候风来临前向各州发放拨款，以利县级官员展开相关工作。”
-
-他今日在丰盛港县署灾难行动室听取特别汇报后，向媒体如是指出。
-
-米奥依斯迈也对当地各机构的紧密合作及充分准备表示满意，以应对可能出现的第二波水灾。
-
-他指出，多个州属发生水灾，主要是受到大涨潮与高降雨量同时出现的影响。
-
-他说，丰盛港上周日也出现类似情况，当地持续下豪雨长达8小时，加上海水涨潮水位达3.8米，高于平时不足3米的水平。
-
-“我刚从登嘉楼甘马挽及彭亨关丹返回，纵观近期水灾情况，大部分都是由大涨潮遇上高降雨量所引发。”
-
-与此同时，米奥依斯迈指出，各机构在水灾管理方面的合作及准备工作进展良好，确保任何问题都能及时获得处理。
-
-针对临时疏散中心的管理，他表示，丰盛港县内各疏散中心均按照既定程序顺利运作，迄今未接获任何问题的报告。
-
-另一方面，丰盛港县长加米尔哈斯尼阿都拉指出，当局计划于今日下午向因水灾而与外界失去联系的甘榜Tewowoh及甘榜Punan两个原住民村落运送援助物资，涉及约150户家庭。
-
-截至今早，登嘉楼、彭亨、柔佛及霹雳4州仍安置在临时疏散中心的灾民人数，已从昨午的5846人减至4027人。
-
-
----
-### 全国水灾疏散中心 暂未现传染病疫情
-
-*2026-12-30 09:25｜Mui Chin Tay*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-05T075904.444.png&q=75"></div>
-
-（布城30日讯）东北季候风引发多地水灾，惟全国各地的临时疏散中心至今没有传出传染病疫情。
-
-卫生部今日发文告指出，目前已有5482名灾民接受健康检查，其中17人被转送到医院接受进一步治疗。
-
-文告指出，当局也在55所临时疏散中心展开病媒滋生检查，结果在其中两所疏散中心发现3个滋生病媒的容器。
-
-“另外，东北季候风期间，因水灾而受到影响的13所医疗设施，目前已全面恢复运作。全国危机准备及应对中心也在本月28日启动水灾行动室，加强监督及协调医疗应对工作。”
-
-卫生部提醒水灾高风险区的居民及疏散中心的灾民，注意饮食、饮用水及环境卫生，同时避免直接接触可能受到污染的洪水。
-
-民众一旦出现发烧、腹泻、呕吐或肌肉酸痛等症状，尤其是在接触洪水后，应立即求医。
-
-“灾民受促确保药物供应充足，撤离到临时疏散中心时，务必携带药物及治疗记录，同时切勿使用被洪水浸泡过的药物。”
-
-另一方面，截至今早6时，全国安顿在临时疏散中心的灾民人数，已从星期二的6506人，减少至4024人，涉及1081户家庭。
-
-仍在运作的临时疏散中心也从58所减少至42所，分布在4个州属的8个县。
-
-其中，登嘉楼的灾民人数最多，共有3327人，其次是柔佛529人、霹雳119人，以及彭亨49人。
-
-
----
-### 民都鲁购物广场后方河面惊现浮尸
-
-*2026-12-30 09:23｜Mui Chin Tay*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-11.00.53-AM.jpeg&q=75"></div>
-
-（民都鲁30日讯）民都鲁新欣购物广场（The Sring）后方的河面上，今早发现一具浮尸，死者身份及死因仍有待警方调查。
-
-砂消拯局行动中心发文告指出，当局是在今早7时50分接获民众投报后，随即派出消拯员赶往现场。
-
-消拯员抵达现场后，协助将遗体打捞上岸，随后交由警方采取进一步行动。
-
-现场情况在早上8时11分受到控制，消拯员在确认现场安全后，于早上8时55分结束行动。
-
-目前，死者的身份及事件发生的具体经过尚不明确，警方正在对此展开调查。
+Namun, kedudukan 0-0 kekal hingga wisel penamat menyaksikan kedua-dua pasukan masing-masing membawa pulang satu mata.
 
 
 ---
@@ -422,24 +474,68 @@ Parum turut menegaskan bahawa polis tidak akan berkompromi dengan mana-mana piha
 
 
 ---
-### 济兴善社庆创阁2周年 中医义诊布施献爱心
+### 晋四小免收精明课室费 家校携手共筑智慧校园
 
-*2026-12-30 09:01｜Jeeridyne*
+*2026-12-30 08:36｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-30-at-3.37.02-PM.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-3.04.20-PM.jpeg&q=75"></div>
 
-（古晋30日讯）古晋德教会济兴善社将于2027年1月9日举行创阁两周年庆典，并举办参拜师尊及特鸾会柳、中医义诊施医赠药及慈善布施三庆大典，弘扬德教济世助人精神，惠及各族民众。
+（古晋30日讯）为减轻家长的经济负担，古晋中华小学校董会主席拿督蔡文铎宣布，古晋中华小学第四校（四小）将免收2027年精明课室费用，相关开支将由校董会筹措经费承担，让学生在享有智慧教学资源的同时，减轻家长经济压力。
 
-配合创阁两周年庆典，该社将于明年1月9日及10日，一连两天举办免费中医义诊活动，邀请由台湾许国模率领的安康国际爱心医师团队，携手本地医师，为有需要民众提供中医义诊及赠药服务。
+他指出，政府主要承担教师薪金、水电费及基本维修费用，而学校硬体设施建设及提升工作，则需由校董会自行筹措经费。
 
-济兴善社社长陈瑞兴披露，此次中医义诊活动将分两场进行，不分种族，欢迎各族有需要民众前来接受义诊。
+尽管免收精明课室费用将为校董会带来一定财政压力，但校董会仍决定承担有关费用。他也希望，日后若校方通过义卖会等活动筹募发展经费，家长能鼎力支持，共同推动学校发展。
 
-他也感谢中发药业集团（TH Group）慷慨赞助“脱苦宝消炎镇痛风湿膏”（NEOBUN）药贴，届时将在义诊现场免费派发给有需要民众。
+蔡文铎今日出席古晋四小2027年一年级新生报到日，并在致词时作出上述宣布。
 
-陈瑞兴指出，首场中医义诊活动将于明年1月9日，在位于古晋福州第一路的济兴善社举行。当天上午举行创阁两周年庆典仪式后，义诊活动将于下午1时开始，持续至下午4时。
+蔡文铎赞扬家长为孩子选择华小的明智决定，并指在全球化时代，掌握华文、马来文及英文三语，同时培养勤奋、自律的良好品格，将为孩子未来升学、就业及参与国际竞争奠定扎实基础。
 
-第二场义诊活动则定于1月10日，在同一地点举行，时间为上午9时30分至下午3时30分。
+”四小汇聚不同族群、宗教及文化背景学生，让孩子从小在多元环境中学习包容、尊重与互助，充分体现砂社会所珍视的多元共融及团结精神。“
 
-有意参与义诊或欲了解活动详情的民众，可致电011-36964389（林先生）或019-8173106（陈先生）询问。
+针对符合条件的6岁孩童可选择提早入学的教育政策变化，蔡文铎呼吁家长以平常心看待，切勿过早比较孩子的学习表现，也不必因此感到焦虑。
 
-陈瑞兴透露，目前创阁两周年庆典的各项筹备工作正如火如荼展开，届时将迎来国内外友阁阁长及代表、德生和社会贤达，共襄盛举。
+他强调，一年级最重要的任务，并非一味追求学业成绩，而是让孩子喜欢上学、培养学习兴趣、建立自信，以及养成良好生活与学习习惯。
+
+随着人工智能时代的到来，他也鼓励家长多陪伴孩子阅读，培养独立思考及自主学习能力，同时适当管理孩子使用手机及其他电子产品的时间。
+
+蔡文铎也提醒家长，若孩子在学习或校园生活中遇到问题，包括纪律或校园霸凌问题，应第一时间通过适当管道，与教师、主任或校长沟通，必要时校董会也会介入协调。
+
+他呼吁家长理性处理问题，避免在社交媒体上发表未经核实或不实言论，以免引发更多误会，并为教师带来不必要压力。
+
+他希望家长与校方建立互信关系，通过有效沟通共同解决问题，为孩子营造安全、健康及充满关爱的学习环境。
+
+活动期间，在校董会成员及3名主任见证下，校长贝荣栋上台完成《2027年四小发展备忘录》移交仪式，象征学校迈向新阶段发展的坚定承诺。
+
+展望未来，四小将持续深化智慧校园建设，重点推进五大核心发展板块，分别为新型基础设施建设、数据与人工智能深度融合、智慧教学与科研、智慧管理与服务，以及安全与运维保障。
+
+校方将通过科技创新，全面提升校园科技应用水平、教学素质及行政效率，致力打造更安全、高效及具可持续发展能力的智慧校园。
+
+四小也将秉持以科技赋能教育、以智慧推动发展理念，携手校董会、教师及家长，为学生创造更优质学习环境，推动学校迈向新发展里程碑。
+
+
+---
+### 古晋四小迎接小一新生 家校携手护航幼苗成长
+
+*2026-12-30 08:26｜Jeeridyne*
+
+（古晋30日讯）古晋中华小学第四校（四小）今日举行2027年一年级新生报到日，迎接新生加入校园大家庭，并通过班级互动活动及家长说明会，协助孩子提前熟悉校园环境，为即将展开的小学生活做好准备。
+
+活动期间，新生在各班班主任带领下参与互动活动，在轻松愉快氛围中认识老师及同学，逐步适应新学习环境。
+
+同时，校方也为家长举办说明会，详细介绍校园环境、教学方针及新学期各项注意事项，让家长进一步了解学校的教育理念与日常运作，加强家校之间的沟通与配合。
+
+四小校长贝荣栋在致欢迎词时，感谢家长拨冗出席活动，并给予学校充分信任，将孩子托付给校方。他强调，这份信任也是校方、校董会及全体教师共同肩负的责任。
+
+他以“幼苗长成大树”比喻孩子教育与成长过程，指教育不仅在于追求优异学业表现，更重要的是培养孩子独立思考能力、同理心、责任感、沟通能力及面对压力与挑战的能力，促进孩子全人发展。
+
+他也呼吁家长在孩子成长过程中给予更多陪伴与关怀，并与教师团队保持密切沟通，共同为孩子营造良好学习及成长环境。
+
+贝荣栋指出，四小目前汇聚来自23个族群学生，尽管学校以华语作为主要教学媒介语，但始终敞开校门，欢迎各族群学生就读，这也是学校最独特且珍贵特色。
+
+在班级安排方面，他建议家长尽可能让双胞胎或兄弟姐妹在不同班级学习，以减少不必要的比较，让孩子拥有独立成长及建立自信空间。
+
+此外，他也鼓励家长以积极心态看待孩子在校园生活中遇到的小摩擦或人际关系挑战，并将这些经历视为孩子学习沟通、处理分歧及解决问题的宝贵机会。
+
+他希望家长与校方携手合作，在关注孩子学业发展的同时，也重视品格塑造及身心健康，共同守护每一株幼苗茁壮成长。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-3.01.13-PM.jpeg&q=75"></div><p align="center"><em>四小一年级新生家长聆听校方简报。</em></p>

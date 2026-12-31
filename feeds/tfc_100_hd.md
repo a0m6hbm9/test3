@@ -2746,7 +2746,7 @@ Pagella Politica 與 Facta 副執行長托馬索・卡內塔（Tommaso Canetta�
 ---
 ### 2026 選舉工具箱｜地方選舉與公投查核專區
 
-*2026-12-16*
+*2026-12-31*
 
 台灣事實查核中心「2026選舉工具箱」，掌握九合一選舉與公投的即時查核報告、破解常見謠言，以及查核中心發起的「拒絕深偽造假自律倡議」。拒絕資訊操弄！看懂訊息，做出知情的選擇。
 
@@ -2757,6 +2757,10 @@ Pagella Politica 與 Facta 副執行長托馬索・卡內塔（Tommaso Canetta�
 包含縣市長、縣市議員等九合一地方公職人員選舉，以及全國性公民投票第22案（核電公投）。
 
 參與九合一地方選舉投票需年滿 20 歲，公投則須年滿 18 歲；投票當天記得帶身分證、印章、投票通知單。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4477-1.jpg&q=75"></div><p align="center"><em>網路流傳無意義的計算方式質疑選舉作票，忽略投票人數增加、選民投票意願可能改變</em></p>
+
+網路流傳訊息宣稱，民進黨在縣市長選舉的得票比2022年增加逾120萬票，相當於全國有效票淨增量的117%，質疑選舉有作票或黑箱。其實，網傳的計算方式邏輯不通，錯將淨增加的有效票視為政黨得票上限，忽略選民可能改變投票意向。選研學者說，不能僅憑政黨票數改變，就推論選舉存在大規模作票。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4454-1.jpg&q=75"></div><p align="center"><em>網路流傳AI生成的「壓克力透明票匭圖片」誤導視聽</em></p>
 

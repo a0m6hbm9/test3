@@ -1,3 +1,13 @@
+### At least 60 people feared buried under avalanche in Indian Kashmir valley
+
+*2026-12-31 08:38*
+
+Officials say a rescue operation is underway and they there are coordinating with teams on the ground to facilitate relief operations.
+
+標籤：Avalanches
+
+
+---
 ### Aussie coach addresses Smith's retirement speculation
 
 *2026-12-31 07:33*
@@ -235,13 +245,3 @@ Italian fashion brand Gucci and its parent company Kering are fielding a public 
 A teenager has been charged with a range of serious offences after an allegedly stolen SUV crashed into a Woonona home following a police pursuit, narrowly avoiding injuring a family of four.
 
 標籤：Transport Accidents and Incidents、Police
-
-
----
-### Surf lifesaving exchange a three-decade friendship built on saving lives
-
-*2026-12-31 00:01｜Nykayla Dux*
-
-Different coastlines and different cultures, but one shared mission of saving lives. The decades-long exchange between Japan and Australia strengthens skills, knowledge and cultural ties.
-
-標籤：Surf Life Saving

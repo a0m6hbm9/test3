@@ -292,7 +292,7 @@ Meta首席人工智能官汪滔（Alexandr Wang）因一段外洩露錄音道歉
 
 這名男童於2015年5月出生，公開身份僅以阿勒坦納爾（A. Altannar）為人所知。他出生於美國，來自蒙古一個顯赫家族，是一對雙胞胎男孩的其中一人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd814%2Flive%2Ffd004ee0-038b-11f2-961e-b970dd85c568.jpg.webp&q=75"></div><p align="center"><em>委內瑞拉過度總統德爾西·羅德里格斯（Delcy Rodríguez）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>山東煙台港一批比亞迪（BYD）海豹06型電動車等待裝船付運（23/7/2026）</em></p>
 
 達賴喇嘛2016年訪問蒙古期間，首次認定他為第十世博格多格根活佛，但這項決定直到2023年才公開。
 
@@ -304,7 +304,7 @@ Meta首席人工智能官汪滔（Alexandr Wang）因一段外洩露錄音道歉
 
 蒙古佛教徒中心負責人兼甘丹寺（Gandantegchinlen Monastery）住持賈夫贊多爾吉·杜拉姆拉格查（Javzandorj Dulamragchaa）在儀式上表示：「我們等待這一天已經很多年了。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2a44%2Flive%2F0c20e930-03a4-11f2-9391-51c9875fea60.jpg.webp&q=75"></div><p align="center"><em>年幼的博格多格根活佛坐在寶座上，手持一件由僧人遞給他的金色物品。這名僧人身穿紅黃相間的僧袍，頭戴鮮黃色頭飾（29/12/2026）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2a44/live/0c20e930-03a4-11f2-9391-51c9875fea60.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>年幼的博格多格根活佛坐在寶座上，手持一件由僧人遞給他的金色物品。這名僧人身穿紅黃相間的僧袍，頭戴鮮黃色頭飾（29/12/2026）</em></p>
 
 圖像加註文字， 在蒙古烏蘭巴托甘丹寺舉行的坐床大典上，人們向年幼的博格多格根活佛獻上宗教供品。
 
@@ -318,7 +318,7 @@ Meta首席人工智能官汪滔（Alexandr Wang）因一段外洩露錄音道歉
 
 「我們必須自行確認遴選過程究竟是怎樣進行的，以及我們的家庭是如何被列入候選名單的。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ffb50%2Flive%2Fa9e87390-03a4-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>僧人為達賴喇嘛披上黃色僧袍</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/fb50/live/a9e87390-03a4-11f2-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>僧人為達賴喇嘛披上黃色僧袍</em></p>
 
 圖像加註文字， 今年7月，西藏流亡精神領袖達賴喇嘛迎來91歲壽辰。
 
@@ -674,7 +674,7 @@ BBC從義大利語翻譯的影片顯示，德梅奧討論「VICs [非常重要�
 
 8月23日，三名身穿紅色背心的男子抬走一台剛參加完1,500米賽跑的機械人。這一幕彷彿帶有預示未來的意味，令人思考人類與人形機械人的關係將走向何方。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd814%2Flive%2Ffd004ee0-038b-11f2-961e-b970dd85c568.jpg.webp&q=75"></div><p align="center"><em>委內瑞拉過度總統德爾西·羅德里格斯（Delcy Rodríguez）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>山東煙台港一批比亞迪（BYD）海豹06型電動車等待裝船付運（23/7/2026）</em></p>
 
 人類像處理醫療緊急情況般對待機器的畫面，令人聯想到維多利亞時代人們對描繪「兒童照顧玩偶」的畫作深感著迷，例如威廉·鮑威爾·弗里思（William Powell Frith）於1885年創作的 《生病的玩偶》（The Sick Doll） 。
 
@@ -2854,7 +2854,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 多項研究發現，一個人感受到的社會連結是預測整體壽命的重要指標，其重要性與運動習慣和飲食方式不相上下。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd814%2Flive%2Ffd004ee0-038b-11f2-961e-b970dd85c568.jpg.webp&q=75"></div><p align="center"><em>委內瑞拉過度總統德爾西·羅德里格斯（Delcy Rodríguez）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>山東煙台港一批比亞迪（BYD）海豹06型電動車等待裝船付運（23/7/2026）</em></p>
 
 社交生活可能透過多種方式影響健康。身邊有一群親近的人，可以為我們提供人際支援網絡，令照顧子女等日常生活中的實際挑戰變得較容易應付，減少壓力。另一方面，感到被社會排斥，本身也會帶來壓力。
 

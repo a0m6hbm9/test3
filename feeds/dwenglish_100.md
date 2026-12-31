@@ -1,3 +1,23 @@
+### Turkey bus crash kills more than 20 on New Year's tour to Georgia
+
+*2026-12-31 08:31*
+
+A tour bus plunged some 50 meters into a ravine on the Erzurum-Tortum highway in northeastern Turkey.
+
+標籤：News
+
+
+---
+### US: Trump signs bill banning Chinese cars until 2042
+
+*2026-12-31 08:22*
+
+The bill keeping Chinese cars out of the US market, supported by the US automotive industry, received large bipartisan support. China criticized the move and said it would defend its interests.
+
+標籤：News
+
+
+---
 ### New Year's Eve live: World ushers in 2027
 
 *2026-12-31 07:40*
@@ -165,26 +185,6 @@ Even with months of regional tensions and the economic fallout of the wider Iran
 ChatGPT and AI-powered astrology apps are challenging India's traditional astrologers. But can technology replace the human trust at the heart of a centuries-old practice?
 
 標籤：World
-
-
----
-### Ukraine war: New Year ceasefire begins after POW swap
-
-*2026-12-30 14:33*
-
-The US-brokered truce, the second of three holiday ceasefires, will last until January 1. Ukraine and Russia traded heavy strikes ahead of the break in fighting, but also exchanged prisoners. DW has more.
-
-標籤：News
-
-
----
-### Russia and Ukraine POW exchange underway in Belarus
-
-*2026-12-30 14:22*
-
-The US-brokered exchange ahead of New Year's Eve is taking place in Belarus.
-
-標籤：News
 
 
 ---
