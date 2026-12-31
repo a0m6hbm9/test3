@@ -1,3 +1,43 @@
+### Stolen SUV crashes into NSW home with mother and children inside
+
+*2026-12-31 00:14｜Charles Rushforth and Kelly Fuller*
+
+A person is in custody and a major police search is continuing after a stolen SUV crashed into a Woonona home following a police pursuit, narrowly avoiding injuring a family of four.
+
+標籤：Transport Accidents and Incidents、Police
+
+
+---
+### Surf lifesaving exchange a three-decade friendship built on saving lives
+
+*2026-12-31 00:01｜Nykayla Dux*
+
+Different coastlines and different cultures, but one shared mission of saving lives. The decades-long exchange between Japan and Australia strengthens skills, knowledge and cultural ties.
+
+標籤：Surf Life Saving
+
+
+---
+### Man charged with murder over alleged hit-and-run in Hunter Valley
+
+*2026-12-30 23:52｜Giselle Wakatama*
+
+Police were called to High Street, Greta late last night, where a 28-year-old man had allegedly been hit by a ute.
+
+標籤：Road Accidents and Incidents、Police
+
+
+---
+### Teenager killed in jet ski incident was visiting from tiny Pacific nation
+
+*2026-12-30 23:48*
+
+Latoya Fulupualasi Tonuia was swimming near Altona Pier in Melbourne when she was struck by an out-of-control jet ski on Monday afternoon.
+
+標籤：Marine Incidents
+
+
+---
 ### Man dies after being pulled from water at Merimbula beach
 
 *2026-12-30 23:36｜Toby Hemmings*
@@ -16,7 +56,7 @@ The food trends that won over algorithms in the past 12 months.
 
 
 ---
-### Bomb squad and detection dogs to search Adelaide parklands
+### Bomb squad search parklands following vet arrest
 
 *2026-12-30 22:46｜Matthew Ward Agius*
 
@@ -203,43 +243,3 @@ A worsening energy crisis, exacerbated by the ongoing war, is paralysing Iran's 
 With the Trump administration turning its eye towards Cuba, the question is once again being asked: Is regime change in Havana finally on the cards, and what would a Cuba without the Castros look like?
 
 標籤：World Politics、Communism、Foreign Affairs、Unrest, Conflict and War
-
-
----
-### To sack or not to sack? United and the 'Josh Fraser effect'
-
-*2026-12-30 19:11｜Daniel Keane*
-
-The sacking of Adelaide United coach Airton Andrioli was hardly unexpected at a team, and in a sporting code, where underwhelming performance is often met with short shrift.
-
-標籤：A-League Men、Soccer、Sport、Australia Soccer
-
-
----
-### Judge rejects push to stop Lindsay Clancy jurors watching TV
-
-*2026-12-30 18:57*
-
-A push to ban spectators in court from wearing pink clothing was also quashed as a judge hears the prosecution and defence's arguments ahead of the trial commencing.
-
-標籤：Courts、Homicide、Crime
-
-
----
-### The Aboriginal fleet at the heart of Sydney's NYE celebrations
-
-*2026-12-30 18:57｜Digby Werthmuller*
-
-Aboriginal elders onboard the Tribal Warrior fleet perform a traditional smoking ceremony on New Year's Eve, but the organisation's work does not stop there.
-
-標籤：Indigenous Australians、Arts Events、Indigenous Culture、New Year
-
-
----
-### The photographs that captured Australia in 2026
-
-*2026-12-30 18:43｜Rhiannon Stevens*
-
-From bushfires to mourning the Bondi terror attack, the ABC's visual journalists capture 2026 in pictures.
-
-標籤：Photography、Media、Information and Communication

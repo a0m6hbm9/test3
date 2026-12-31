@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-31T07:35:00+08:00</updated>
+  <updated>2026-12-31T08:12:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,21 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883472-20261231.htm</id>
+    <title>日韓股市休市</title>
+    <updated>2026-12-31T08:12:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883472_1_20261231081140.jpg&q=75"/>
+</p>
+<p>日本和韓國股市假期休市。（法新社資料圖片）
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883472-20261231.htm"/>
+    <summary>日本和韓國股市假期休市。 編輯：張詩民</summary>
+    <published>2026-12-31T08:12:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883471-20261231.htm</id>
     <title>英超曼聯兩球勝新特蘭　利物浦反勝阿士東維拉</title>
-    <updated>2026-12-31T07:35:00+08:00</updated>
+    <updated>2026-12-30T23:35:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883471_1_20261231074351.jpg&q=75"/>
 </p>
 <p align="center"><em>拉舒福特為曼聯建功。（路透社）</em>
@@ -694,19 +706,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883403-20261230.htm"/>
     <summary>港股期指結算日低開高走，恒生指數低開70點後，最多升逾300點，收報22723點，升227點，升幅1.01%。主板成交額逾1716億元。 內地繼續支持新能源車以舊換新，汽車股普遍造好，比亞迪升逾6%，是表現最好藍籌股。理想汽車亦升逾4%。...</summary>
     <published>2026-12-30T16:45:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883406-20261230.htm</id>
-    <title>國泰香港往札幌航班因有乘客需緊急醫療協助降落台北桃園機場</title>
-    <updated>2026-12-30T10:04:09.282470+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883406_1_20261230170104.jpg&q=75"/>
-</p>
-<p>國泰稱就事件對顧客帶來不便深表歉意。（港台圖片）
-</p>
-<p>國泰航空表示，今日由香港前往札幌的CX584航班，飛行途中因一名乘客需要緊急醫療協助，轉飛台北桃園國際機場。航機已於當地時間中午約12時半安全降落，該名乘客其後獲送往醫院治理。 發言人指，航班現已從桃園國際機場重新啟程前往札幌，預計當地時間晚上7時半抵達，國泰就事件對顧客帶來的不便深表歉意，並感謝顧客諒解。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883406-20261230.htm"/>
-    <summary>國泰航空表示，今日由香港前往札幌的CX584航班，飛行途中因一名乘客需要緊急醫療協助，轉飛台北桃園國際機場。航機已於當地時間中午約12時半安全降落，該名乘客其後獲送往醫院治理。 發言人指，航班現已從桃園國際機場重新啟程前往札幌，預計當地時間...</summary>
-    <published>2026-12-30T16:41:00+08:00</published>
   </entry>
 </feed>

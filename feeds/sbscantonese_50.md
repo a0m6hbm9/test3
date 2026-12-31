@@ -1,3 +1,11 @@
+### SBS廣東話新聞 (2026 年 12 月 31 日)
+
+*2026-12-31 11:06*
+
+2026 年 12 月 31 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【新年新改革】盤點 2027 年澳洲稅務及民生政策更新
 
 *2026-12-31 10:12*
@@ -387,11 +395,3 @@ Pantone 公布 2027 年代表色「水漾藍 (Aqua Splash)」，象徵科技、�
 *2026-12-24 11:10*
 
 2026 年 12 月 24 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【網絡危機餘波】Coles兩周額外吸金3.6億元 Woolworths變陣救亡
-
-*2026-12-24 10:44*
-
-澳洲大型連鎖超市 Coles 證實，競爭對手 Woolworths 遭遇網絡攻擊後，公司銷售額錄得顯著增長，預計上半財政年度利潤表現強勁。Woolworths 如何變陣試圖挽回流失客源？ #sbsaudiopodcast #sbscantonese #cantonese

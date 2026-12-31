@@ -1,6 +1,6 @@
 ### Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list
 
-*2026-12-30 22:30*
+*2026-12-30 23:56*
 
 Also being recognised are Winter Olympians, comedian Sarah Millican, and campaigners for social media restrictions for under-16s.
 
@@ -22,19 +22,11 @@ The New Year truce, which is due to remain in place until the evening of 1 Janua
 
 
 ---
-### Watch: Ukrainians hope for respite as two-day ceasefire begins
+### Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on
 
-*2026-12-30 18:33*
+*2026-12-31 00:07*
 
-Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.
-
-
----
-### Cuba 'will not kneel before the empire', President Díaz-Canel says
-
-*2026-12-30 16:12*
-
-The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.
+Questions are being raised about Britain's energy security and the system's increasing cost.
 
 
 ---
@@ -43,6 +35,30 @@ The Cuban president strikes a defiant note two days after the US military launch
 *2026-12-30 20:19*
 
 Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.
+
+
+---
+### The dogs that survived a house of 'horror' and found loving homes
+
+*2026-12-31 00:03*
+
+Ten of the 83 dogs rescued from a house in Tickhill reunited for a special play date in Bawtry.
+
+
+---
+### England's record-breaking coastal path facing rerouting in battle with sea
+
+*2026-12-31 00:10*
+
+The world's longest managed coastal path is having to be moved inland because of the forces of nature.
+
+
+---
+### Cuba 'will not kneel before the empire', President Díaz-Canel says
+
+*2026-12-30 16:12*
+
+The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.
 
 
 ---
@@ -59,22 +75,6 @@ Kering told media outlets the comments "do not reflect the substance or spirit o
 *2026-12-30 19:17*
 
 Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.
-
-
----
-### Family sentenced for keeping 84 dogs in squalid house likened to 'horror film'
-
-*2026-12-30 16:55*
-
-David Parkes, together with his wife and son, are indefinitely banned from keeping animals.
-
-
----
-### Brazilian goalkeeper Diogenes and his baby son die in speedboat accident
-
-*2026-12-30 08:23*
-
-Santos goalkeeper Diogenes Vinicius da Silva and his 11-month-old son are among four people to have died in a speedboat accident east of Rio de Janeiro.
 
 
 ---
@@ -126,6 +126,14 @@ How the New Year, King's Birthday, and other UK honours are decided and awarded.
 
 
 ---
+### Watch: Ukrainians hope for respite as two-day ceasefire begins
+
+*2026-12-30 18:33*
+
+Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.
+
+
+---
 ### Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack
 
 *2026-12-30 18:49*
@@ -147,14 +155,6 @@ From trains and supermarkets to GPs and dentists, here's all you need to know ab
 *2026-12-30 13:02*
 
 Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.
-
-
----
-### The end of the world? Why some experts are worried - and others aren't
-
-*2026-12-30 01:03*
-
-2026 saw apocalyptic predictions about the end of the world. What are the real threats?
 
 
 ---
@@ -267,3 +267,35 @@ They're bad and bold, but clever? Not quite! A girl and a mouse show them what's
 *2026-12-29 22:51*
 
 Life takes a sudden turn. Two strangers find love and joy while living with Parkinson’s
+
+
+---
+### Why Man Utd's January agenda hangs on Rashford's future
+
+*2026-12-31 00:08*
+
+Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.
+
+
+---
+### 'He's a player I love' - Arteta rules out Lewis-Skelly move
+
+*2026-12-30 23:45*
+
+Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been "extremely painful" - but he is still a player he "loves".
+
+
+---
+### Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre Ibrox red card
+
+*2026-12-31 00:06*
+
+Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances at Ibrox on Wednesday, but was he a victim of miscommunication?
+
+
+---
+### Humphries powers into last eight, Joyce wins thriller
+
+*2026-12-30 23:55*
+
+Luke Humphries maintains his bid for a second PDC World Darts Championship with a commanding victory over Jermaine Wattimena.

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-30T23:36:01+00:00</updated>
+  <updated>2026-12-31T00:14:47+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,61 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/arrest-made-after-stolen-suv-crashes-into-woonona-family-home/107546944</id>
+    <title>Stolen SUV crashes into NSW home with mother and children inside</title>
+    <updated>2026-12-31T00:14:47+00:00</updated>
+    <author>
+      <name>Charles Rushforth and Kelly Fuller</name>
+    </author>
+    <content type="html"><![CDATA[<p>A person is in custody and a major police search is continuing after a stolen SUV crashed into a Woonona home following a police pursuit, narrowly avoiding injuring a family of four.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/arrest-made-after-stolen-suv-crashes-into-woonona-family-home/107546944"/>
+    <summary>A person is in custody and a major police search is continuing after a stolen SUV crashed into a Woonona home following a police pursuit, narrowly avoiding injuring a family of four.</summary>
+    <category term="Transport Accidents and Incidents"/>
+    <category term="Police"/>
+    <published>2026-12-31T00:14:47+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/sister-surf-clubs-japan-and-australia-shaping-surf-lifesaving/107535048</id>
+    <title>Surf lifesaving exchange a three-decade friendship built on saving lives</title>
+    <updated>2026-12-31T00:01:35+00:00</updated>
+    <author>
+      <name>Nykayla Dux</name>
+    </author>
+    <content type="html"><![CDATA[<p>Different coastlines and different cultures, but one shared mission of saving lives. The decades-long exchange between Japan and Australia strengthens skills, knowledge and cultural ties.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/sister-surf-clubs-japan-and-australia-shaping-surf-lifesaving/107535048"/>
+    <summary>Different coastlines and different cultures, but one shared mission of saving lives. The decades-long exchange between Japan and Australia strengthens skills, knowledge and cultural ties.</summary>
+    <category term="Surf Life Saving"/>
+    <published>2026-12-31T00:01:35+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/man-charged-with-murder-over-alleged-hit-and-run-greta/107547020</id>
+    <title>Man charged with murder over alleged hit-and-run in Hunter Valley</title>
+    <updated>2026-12-30T23:52:15+00:00</updated>
+    <author>
+      <name>Giselle Wakatama</name>
+    </author>
+    <content type="html"><![CDATA[<p>Police were called to High Street, Greta late last night, where a 28-year-old man had allegedly been hit by a ute.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/man-charged-with-murder-over-alleged-hit-and-run-greta/107547020"/>
+    <summary>Police were called to High Street, Greta late last night, where a 28-year-old man had allegedly been hit by a ute.</summary>
+    <category term="Road Accidents and Incidents"/>
+    <category term="Police"/>
+    <published>2026-12-30T23:52:15+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/latoya-fulupualasi-tonuia-identified-as-girl-killed-by-jet-ski/107546824</id>
+    <title>Teenager killed in jet ski incident was visiting from tiny Pacific nation</title>
+    <updated>2026-12-30T23:48:43+00:00</updated>
+    <content type="html"><![CDATA[<p>Latoya Fulupualasi Tonuia was swimming near Altona Pier in Melbourne when she was struck by an out-of-control jet ski on Monday afternoon.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/latoya-fulupualasi-tonuia-identified-as-girl-killed-by-jet-ski/107546824"/>
+    <summary>Latoya Fulupualasi Tonuia was swimming near Altona Pier in Melbourne when she was struck by an out-of-control jet ski on Monday afternoon.</summary>
+    <category term="Marine Incidents"/>
+    <published>2026-12-30T23:48:43+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-31/man-dies-pulled-from-water-merimbula/107546940</id>
     <title>Man dies after being pulled from water at Merimbula beach</title>
@@ -39,7 +94,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-31/bomb-response-unit-and-detection-dogs-search-sa-parklands/107546820</id>
-    <title>Bomb squad and detection dogs to search Adelaide parklands</title>
+    <title>Bomb squad search parklands following vet arrest</title>
     <updated>2026-12-30T22:46:20+00:00</updated>
     <author>
       <name>Matthew Ward Agius</name>
@@ -313,68 +368,5 @@
     <category term="Foreign Affairs"/>
     <category term="Unrest, Conflict and War"/>
     <published>2026-12-30T19:12:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/adelaide-united-and-the-sacking-of-airton-andrioli/107544708</id>
-    <title>To sack or not to sack? United and the 'Josh Fraser effect'</title>
-    <updated>2026-12-30T19:11:49+00:00</updated>
-    <author>
-      <name>Daniel Keane</name>
-    </author>
-    <content type="html"><![CDATA[<p>The sacking of Adelaide United coach Airton Andrioli was hardly unexpected at a team, and in a sporting code, where underwhelming performance is often met with short shrift.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/adelaide-united-and-the-sacking-of-airton-andrioli/107544708"/>
-    <summary>The sacking of Adelaide United coach Airton Andrioli was hardly unexpected at a team, and in a sporting code, where underwhelming performance is often met with short shrift.</summary>
-    <category term="A-League Men"/>
-    <category term="Soccer"/>
-    <category term="Sport"/>
-    <category term="Australia Soccer"/>
-    <published>2026-12-30T19:11:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/lindsey-clancy-jury-tv-pink-judge/107546666</id>
-    <title>Judge rejects push to stop Lindsay Clancy jurors watching TV</title>
-    <updated>2026-12-30T18:57:57+00:00</updated>
-    <content type="html"><![CDATA[<p>A push to ban spectators in court from wearing pink clothing was also quashed as a judge hears the prosecution and defence's arguments ahead of the trial commencing.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/lindsey-clancy-jury-tv-pink-judge/107546666"/>
-    <summary>A push to ban spectators in court from wearing pink clothing was also quashed as a judge hears the prosecution and defence's arguments ahead of the trial commencing.</summary>
-    <category term="Courts"/>
-    <category term="Homicide"/>
-    <category term="Crime"/>
-    <published>2026-12-30T18:57:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/tribal-warrior-smoking-ceremony-first-event-sydney-new-years-eve/107533184</id>
-    <title>The Aboriginal fleet at the heart of Sydney's NYE celebrations</title>
-    <updated>2026-12-30T18:57:16+00:00</updated>
-    <author>
-      <name>Digby Werthmuller</name>
-    </author>
-    <content type="html"><![CDATA[<p>Aboriginal elders onboard the Tribal Warrior fleet perform a traditional smoking ceremony on New Year's Eve, but the organisation's work does not stop there.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/tribal-warrior-smoking-ceremony-first-event-sydney-new-years-eve/107533184"/>
-    <summary>Aboriginal elders onboard the Tribal Warrior fleet perform a traditional smoking ceremony on New Year's Eve, but the organisation's work does not stop there.</summary>
-    <category term="Indigenous Australians"/>
-    <category term="Arts Events"/>
-    <category term="Indigenous Culture"/>
-    <category term="New Year"/>
-    <published>2026-12-30T18:57:16+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/2026-abc-photographs-of-the-year-/107357098</id>
-    <title>The photographs that captured Australia in 2026</title>
-    <updated>2026-12-30T18:43:49+00:00</updated>
-    <author>
-      <name>Rhiannon Stevens</name>
-    </author>
-    <content type="html"><![CDATA[<p>From bushfires to mourning the Bondi terror attack, the ABC's visual journalists capture 2026 in pictures.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/2026-abc-photographs-of-the-year-/107357098"/>
-    <summary>From bushfires to mourning the Bondi terror attack, the ABC's visual journalists capture 2026 in pictures.</summary>
-    <category term="Photography"/>
-    <category term="Media"/>
-    <category term="Information and Communication"/>
-    <published>2026-12-30T18:43:49+00:00</published>
   </entry>
 </feed>

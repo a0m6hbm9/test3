@@ -204,51 +204,53 @@ Jumlah kerugian dan punca kejadian masih dalam siasatan.-TVS
 
 
 ---
-### 【叶耀星杯】Tay Motors-X力压群雄 勇夺男子组冠军
+### Dua suspek kes tembak ahli perniagaan direman lima hari
 
-*2026-12-30 04:30｜Bong Yi Sien*
+*2026-12-30 09:36｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-11.50.54-AM-1.jpeg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-5.30.54-PM.jpeg&q=75"></div>
 
-（古晋30日讯）由七哩篮球协会举办的第五届叶耀星杯篮球赛昨晚圆满落幕，Tay Motors-X在男子公开组赛事中脱颖而出，成功夺得冠军。
+BUKIT MERTAJAM, 30 Dis: Dua lelaki direman selama lima hari bagi membantu siasatan kes tembakan yang menyebabkan seorang ahli perniagaan cedera di sebuah pusat hiburan di Icon City, di sini, Ahad lalu.
 
-男子公开组冠军战昨晚在七哩室内篮球场举行，由1212 Sports迎战Tay Motors-X，双方展开精彩对决，吸引大批球迷及支持者到场观赛。最终，Tay Motors-X成功夺冠，1212 Sports获得亚军，陌生人俱乐部及S3 Raiders则分别排名第三及第四。
+Perintah reman terhadap kedua-dua suspek berusia 26 dan 33 tahun itu dikeluarkan Majistret Sharifah Razali di Mahkamah Majistret di sini, bermula hari ini hingga 3 Januari depan.
 
-此外，Tay Motors-X球员黄智隆（9号）凭借出色表现，获选为男子公开组最有价值球员（FMVP）。
+Reman itu bagi membolehkan polis menjalankan siasatan mengikut Seksyen 307 Kanun Keseksaan kerana cubaan membunuh.
 
-其他组别方面，女子公开组由FlyCats x DS’C勇夺冠军，Tay Motors获得亚军，Tay Motor-J及傲阳分别排名第三和第四，黄以芝（12号）获选最有价值球员。
+Kedua-dua suspek ditahan polis kira-kira 10 malam tadi di sekitar Sri Muda, Shah Alam, Selangor.
 
-男子18岁以下组冠军由U-STAR夺得，四中（鸿安）获得亚军，圣心勇士及Tay Motors分别取得季军和殿军，黄薇文（10号）荣膺最有价值球员。
+Dalam kejadian kira-kira 2.30 pagi itu, mangsa berusia 50 tahun mengalami kecederaan pada bahu dan belakang badan selepas terkena dua das tembakan.
 
-男子15岁以下组方面，Tay Motors-Black夺冠，圣心勇士获得亚军，U-STAR排名第三，晋中（傲阳）位居第四，黄耀翔（13号）获选最有价值球员。
+Difahamkan, lima das tembakan dilepaskan dari jarak dekat, manakala mangsa yang tidak mengenali suspek kini menerima rawatan di sebuah hospital.
 
-女子15岁以下组则由西连篮总称冠，晋中（傲阳）获得亚军，Tapah篮球俱乐部及七哩篮球俱乐部分别排名第三和第四，张以涵（5号）荣膺最有价值球员。
-
-本届赛事共设5个组别，吸引43支球队报名参赛，历时约一个半月，为不同年龄层的球员提供交流及竞技平台。
+Siasatan awal mendapati tiga suspek dipercayai terbabit dalam kejadian itu, dengan seorang lagi masih diburu polis.- TVS
 
 
 ---
-### 印尼捣破跨境黄金走私网 疑经砂入马涉款逾6亿令吉
+### 古晋迎接跨年倒数 10处道路封闭改道
 
-*2026-12-30 05:34｜Jeeridyne*
+*2026-12-30 03:56｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-29-at-9.06.58-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-15-3.png&q=75"></div>
 
-（雅加达30日讯）印尼警方侦破西加里曼丹孟加影一宗非法采金案，揭发一个涉嫌通过砂边境，将黄金从印尼走私至马来西亚的跨境犯罪网络，过去6年走私的黄金总值估计高达2.7兆印尼盾，折合近6亿1000万令吉。
+（古晋30日讯）配合古晋河滨公园举行的2027年跨年倒数庆典，古晋市区10处道路将于12月31日起分阶段实施封路及改道措施，以确保交通顺畅。
 
-根据砂电视台驻印尼记者大卫安德烈亚斯报道，印尼警察刑事侦查局特别犯罪调查主任比斯莫特古普拉科索指出，警方在接获民众举报，指西加里曼丹孟加影存在非法采金活动后，随即展开调查，并成功揭发这个运作多年的黄金走私集团。
+古晋警区主任艾历森助理总监今日发文告指出，有关封路及改道措施将按照既定时间表，从2026年12月31日下午2时起陆续实施，直至2027年1月1日凌晨2时30分。
 
-警方目前锁定5名嫌犯，其中4人已落网，另一人仍在逃，警方正全力追缉。
+他说，涉及的路段包括中国街（Lebuh Cina）、海唇街（Jalan Main Bazaar）、马吉街（Jalan Market）、甘蜜街（Jalan Gambier）、爪哇街（Lebuh Java）及旧法庭路（Jalan Old Courthouse）。
 
-比斯莫昨天在记者会上披露，调查发现，一名姓名缩写为LS的嫌犯，相信是该走私集团幕后主谋，主要负责为矿工提供资金及重型机械，并集中收购非法开采的黄金，再走私至马来西亚出售。
+海唇街与花香街（Lebuh Wayang）交界处
 
-他透露，该集团相信自2020年底开始运作，多年来频繁将黄金运出印尼，涉及交易金额相当庞大。
+宏愿路（Jalan Wawasan）与敦阿邦哈芝奥本路交界处
 
-“LS从2020年开始涉及黄金走私活动，每个月可运送2至4次，每次运送的黄金重量可达5公斤。根据估算，过去6年经西加里曼丹边境关卡走私出境的黄金，总值约达2.7兆印尼盾。”
+海唇街与庙街（Lebuh Temple）交界处
 
-据了解，这起案件是印尼警方近期在全国展开打击非法采矿行动中取得的重大成果之一。
+他指出，部分路段将于12月31日下午2时率先封闭，其余路段则从下午5时起实施封路措施，直至翌日凌晨2时30分。
 
-警方也在相关执法行动中查扣16.97公斤黄金，以及三种不同货币的现金。
+为此，警方劝请有意出席跨年倒数庆典的民众提前规划行程，使用替代路线，并避免将车辆停放在道路两旁，以减缓交通拥堵。
+
+警方也安排多个公共停车地点，方便民众出席庆典，包括Medan Pelita、Plaza Aurora、古晋独立购物广场（Plaza Merdeka）、Hikmah Exchange、砂伊斯兰综合大厦、婆罗洲文化博物馆停车场、Saujana大厦及城市转型中心（UTC）。
+
+民众若有任何关于道路封闭及交通管制的疑问，可拨打082-259900，联系古晋警区交通调查及执法组。
 
 
 ---
@@ -382,25 +384,27 @@ Jumlah kerugian dan punca kejadian masih dalam siasatan.-TVS
 
 
 ---
-### Dua suspek kes tembak ahli perniagaan direman lima hari
+### 【叶耀星杯】Tay Motors-X力压群雄 勇夺男子组冠军
 
-*2026-12-30 09:36｜TVS*
+*2026-12-30 04:30｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-5.30.54-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-11.50.54-AM-1.jpeg&q=75"></div>
 
-BUKIT MERTAJAM, 30 Dis: Dua lelaki direman selama lima hari bagi membantu siasatan kes tembakan yang menyebabkan seorang ahli perniagaan cedera di sebuah pusat hiburan di Icon City, di sini, Ahad lalu.
+（古晋30日讯）由七哩篮球协会举办的第五届叶耀星杯篮球赛昨晚圆满落幕，Tay Motors-X在男子公开组赛事中脱颖而出，成功夺得冠军。
 
-Perintah reman terhadap kedua-dua suspek berusia 26 dan 33 tahun itu dikeluarkan Majistret Sharifah Razali di Mahkamah Majistret di sini, bermula hari ini hingga 3 Januari depan.
+男子公开组冠军战昨晚在七哩室内篮球场举行，由1212 Sports迎战Tay Motors-X，双方展开精彩对决，吸引大批球迷及支持者到场观赛。最终，Tay Motors-X成功夺冠，1212 Sports获得亚军，陌生人俱乐部及S3 Raiders则分别排名第三及第四。
 
-Reman itu bagi membolehkan polis menjalankan siasatan mengikut Seksyen 307 Kanun Keseksaan kerana cubaan membunuh.
+此外，Tay Motors-X球员黄智隆（9号）凭借出色表现，获选为男子公开组最有价值球员（FMVP）。
 
-Kedua-dua suspek ditahan polis kira-kira 10 malam tadi di sekitar Sri Muda, Shah Alam, Selangor.
+其他组别方面，女子公开组由FlyCats x DS’C勇夺冠军，Tay Motors获得亚军，Tay Motor-J及傲阳分别排名第三和第四，黄以芝（12号）获选最有价值球员。
 
-Dalam kejadian kira-kira 2.30 pagi itu, mangsa berusia 50 tahun mengalami kecederaan pada bahu dan belakang badan selepas terkena dua das tembakan.
+男子18岁以下组冠军由U-STAR夺得，四中（鸿安）获得亚军，圣心勇士及Tay Motors分别取得季军和殿军，黄薇文（10号）荣膺最有价值球员。
 
-Difahamkan, lima das tembakan dilepaskan dari jarak dekat, manakala mangsa yang tidak mengenali suspek kini menerima rawatan di sebuah hospital.
+男子15岁以下组方面，Tay Motors-Black夺冠，圣心勇士获得亚军，U-STAR排名第三，晋中（傲阳）位居第四，黄耀翔（13号）获选最有价值球员。
 
-Siasatan awal mendapati tiga suspek dipercayai terbabit dalam kejadian itu, dengan seorang lagi masih diburu polis.- TVS
+女子15岁以下组则由西连篮总称冠，晋中（傲阳）获得亚军，Tapah篮球俱乐部及七哩篮球俱乐部分别排名第三和第四，张以涵（5号）荣膺最有价值球员。
+
+本届赛事共设5个组别，吸引43支球队报名参赛，历时约一个半月，为不同年龄层的球员提供交流及竞技平台。
 
 
 ---
@@ -493,3 +497,27 @@ Siasatan awal mendapati tiga suspek dipercayai terbabit dalam kejadian itu, deng
 从2025年的美食文化交流，到如今有望促成实际商业合作，镇江锅盖面若能成功落户古晋，将为两地餐饮业发展带来新的机遇。
 
 自2012年签署谅解备忘录以来，古晋南市与镇江一直维持友好关系。此次潜在的餐饮合作，也有望成为两地友好关系发展的另一项积极成果，进一步深化双方在美食、文化及经贸领域的交流与合作。
+
+
+---
+### 印尼捣破跨境黄金走私网 疑经砂入马涉款逾6亿令吉
+
+*2026-12-30 05:34｜Jeeridyne*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-29-at-9.06.58-PM.jpeg&q=75"></div>
+
+（雅加达30日讯）印尼警方侦破西加里曼丹孟加影一宗非法采金案，揭发一个涉嫌通过砂边境，将黄金从印尼走私至马来西亚的跨境犯罪网络，过去6年走私的黄金总值估计高达2.7兆印尼盾，折合近6亿1000万令吉。
+
+根据砂电视台驻印尼记者大卫安德烈亚斯报道，印尼警察刑事侦查局特别犯罪调查主任比斯莫特古普拉科索指出，警方在接获民众举报，指西加里曼丹孟加影存在非法采金活动后，随即展开调查，并成功揭发这个运作多年的黄金走私集团。
+
+警方目前锁定5名嫌犯，其中4人已落网，另一人仍在逃，警方正全力追缉。
+
+比斯莫昨天在记者会上披露，调查发现，一名姓名缩写为LS的嫌犯，相信是该走私集团幕后主谋，主要负责为矿工提供资金及重型机械，并集中收购非法开采的黄金，再走私至马来西亚出售。
+
+他透露，该集团相信自2020年底开始运作，多年来频繁将黄金运出印尼，涉及交易金额相当庞大。
+
+“LS从2020年开始涉及黄金走私活动，每个月可运送2至4次，每次运送的黄金重量可达5公斤。根据估算，过去6年经西加里曼丹边境关卡走私出境的黄金，总值约达2.7兆印尼盾。”
+
+据了解，这起案件是印尼警方近期在全国展开打击非法采矿行动中取得的重大成果之一。
+
+警方也在相关执法行动中查扣16.97公斤黄金，以及三种不同货币的现金。

@@ -1,3 +1,11 @@
+### SBS廣東話新聞 (2026 年 12 月 31 日)
+
+*2026-12-31 11:06*
+
+2026 年 12 月 31 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【新年新改革】盤點 2027 年澳洲稅務及民生政策更新
 
 *2026-12-31 10:12*
@@ -787,11 +795,3 @@ Practise speaking the dialogue from episode #125 Returning or exchanging an item
 *2026-12-17 15:54*
 
 超市巨頭 Woolworths 遭受網絡攻擊後，造成部份食品及貨物供應不足，或供應鏈中斷。大家認為自己在應急儲備方面，是否準備充足？ #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【轉工18次】回顧崎嶇職場路 港人工程師Danny：一切自有安排
-
-*2026-12-17 15:09*
-
-香港移民墨爾本的退休工程師梁國才 (Danny)，涉獵八個不同行業，先後從事 19 份工作。曾多次無奈轉工，但始終深信「天自有安排」，每當面對失業或待業的困境，總能找到新的出路。 #sbsaudiopodcast #sbscantonese #cantonese

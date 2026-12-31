@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-31T07:35:00+08:00</updated>
+  <updated>2026-12-31T08:12:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,21 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883472-20261231.htm</id>
+    <title>日韓股市休市</title>
+    <updated>2026-12-31T08:12:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883472_1_20261231081140.jpg&q=75"/>
+</p>
+<p>日本和韓國股市假期休市。（法新社資料圖片）
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883472-20261231.htm"/>
+    <summary>日本和韓國股市假期休市。 編輯：張詩民</summary>
+    <published>2026-12-31T08:12:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883471-20261231.htm</id>
     <title>英超曼聯兩球勝新特蘭　利物浦反勝阿士東維拉</title>
-    <updated>2026-12-31T07:35:00+08:00</updated>
+    <updated>2026-12-30T23:35:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883471_1_20261231074351.jpg&q=75"/>
 </p>
 <p align="center"><em>拉舒福特為曼聯建功。（路透社）</em>
@@ -1398,19 +1410,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883346-20261230.htm"/>
     <summary>台灣股市開市初段下跌，加權指數較早時報38509點，跌265點，跌幅0.68%。 編輯：宋家樑</summary>
     <published>2026-12-30T09:12:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883344-20261230.htm</id>
-    <title>美軍兩架F-16戰機在亞利桑那機場跑道相撞</title>
-    <updated>2026-12-30T01:06:13.755674+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883344_1_20261230082847.jpg&q=75"/>
-</p>
-<p>美軍兩架F-16戰機在亞利桑那機場跑道相撞。(路透社)
-</p>
-<p>美軍兩架隸屬亞利桑那州空軍國民警衛隊的F-16戰機，在亞利桑那州圖森國際機場相撞，兩名機師逃生。 美國空軍發言人表示，事發在當地星期二下午1時左右，兩名機師成功彈射逃生，正接受醫療評估。當地傳媒發布的現場圖片顯示，F-16戰機機身嚴重受損，現場出現火焰和濃煙。 美國聯邦航空管理局表示，兩架F-16戰機在機場滑行期間碰撞，當時一名空管人員指示前面的F-16戰機停低，以避讓另一架飛機，後面的F-16戰機隨後撞上前面戰機的尾部。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883344-20261230.htm"/>
-    <summary>美軍兩架隸屬亞利桑那州空軍國民警衛隊的F-16戰機，在亞利桑那州圖森國際機場相撞，兩名機師逃生。 美國空軍發言人表示，事發在當地星期二下午1時左右，兩名機師成功彈射逃生，正接受醫療評估。當地傳媒發布的現場圖片顯示，F-16戰機機身嚴重受損，...</summary>
-    <published>2026-12-30T08:28:00+08:00</published>
   </entry>
 </feed>
