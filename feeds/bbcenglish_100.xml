@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-31T12:06:55+00:00</updated>
+  <updated>2026-12-31T12:34:04+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -10,16 +10,6 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqx22g7npx1go</id>
-    <title><![CDATA[Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list]]></title>
-    <updated>2026-12-30T23:56:58+00:00</updated>
-    <content type="html"><![CDATA[<p>Also being recognised are Winter Olympians, comedian Sarah Millican, musician Goldie and footballer Fara Williams.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqx22g7npx1go"/>
-    <summary>Also being recognised are Winter Olympians, comedian Sarah Millican, musician Goldie and footballer Fara Williams.</summary>
-    <published>2026-12-30T23:56:58+00:00</published>
-  </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwlyy8dexke3o</id>
     <title>At least 28 dead and dozens missing after avalanche buries Kashmir village</title>
@@ -61,6 +51,26 @@
     <published>2026-12-31T10:11:44+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo</id>
+    <title>Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK</title>
+    <updated>2026-12-31T12:34:04+00:00</updated>
+    <content type="html"><![CDATA[<p>Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo"/>
+    <summary>Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.</summary>
+    <published>2026-12-31T12:34:04+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko</id>
+    <title>Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes</title>
+    <updated>2026-12-31T12:33:17+00:00</updated>
+    <content type="html"><![CDATA[<p>Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko"/>
+    <summary>Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.</summary>
+    <published>2026-12-31T12:33:17+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo</id>
     <title>Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold</title>
     <updated>2026-12-31T11:25:36+00:00</updated>
@@ -69,16 +79,6 @@
     <link href="https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"/>
     <summary>The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.</summary>
     <published>2026-12-31T11:25:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/weather/articles/c5744kppl7l8o</id>
-    <title>Cold health alert as Storm Eric threatens to bring snow to some parts on New Year's Day</title>
-    <updated>2026-12-31T04:15:32+00:00</updated>
-    <content type="html"><![CDATA[<p>Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/weather/articles/c5744kppl7l8o"/>
-    <summary>Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.</summary>
-    <published>2026-12-31T04:15:32+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmkggw51egl3o</id>
@@ -91,16 +91,6 @@
     <published>2026-12-31T00:10:50+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cxg55q0zp831o</id>
-    <title>Tour bus crashes in Turkey, killing 23 and injuring 25</title>
-    <updated>2026-12-31T11:08:35+00:00</updated>
-    <content type="html"><![CDATA[<p>The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cxg55q0zp831o"/>
-    <summary>The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.</summary>
-    <published>2026-12-31T11:08:35+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cr1eegddg6ewo</id>
     <title>Household energy bills forecast to fall in spring - but by just 1%</title>
     <updated>2026-12-31T09:21:59+00:00</updated>
@@ -111,6 +101,16 @@
     <published>2026-12-31T09:21:59+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo</id>
+    <title>Teen dies and eight in hospital after Dudley car and bus crash</title>
+    <updated>2026-12-31T12:31:08+00:00</updated>
+    <content type="html"><![CDATA[<p>The 17-year-old driver died, while another teenager and five bus passengers were seriously injured.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo"/>
+    <summary>The 17-year-old driver died, while another teenager and five bus passengers were seriously injured.</summary>
+    <published>2026-12-31T12:31:08+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6lyy4qlpq10o</id>
     <title>The dogs that survived a house of 'horror' and found loving homes</title>
     <updated>2026-12-31T00:03:27+00:00</updated>
@@ -119,6 +119,16 @@
     <link href="https://www.bbc.co.uk/news/articles/c6lyy4qlpq10o"/>
     <summary>Ten of the 83 dogs rescued from a house in Tickhill reunited for a special play date in Bawtry.</summary>
     <published>2026-12-31T00:03:27+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqx22g7npx1go</id>
+    <title><![CDATA[Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list]]></title>
+    <updated>2026-12-30T23:56:58+00:00</updated>
+    <content type="html"><![CDATA[<p>Also being recognised are Winter Olympians, comedian Sarah Millican, musician Goldie and footballer Fara Williams.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqx22g7npx1go"/>
+    <summary>Also being recognised are Winter Olympians, comedian Sarah Millican, musician Goldie and footballer Fara Williams.</summary>
+    <published>2026-12-30T23:56:58+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo</id>
@@ -231,6 +241,26 @@
     <published>2026-12-30T02:22:06+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cxg55q0zp831o</id>
+    <title>Tour bus crashes in Turkey, killing 23 and injuring 25</title>
+    <updated>2026-12-31T11:08:35+00:00</updated>
+    <content type="html"><![CDATA[<p>The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cxg55q0zp831o"/>
+    <summary>The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.</summary>
+    <published>2026-12-31T11:08:35+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c9rkkxjyr661o</id>
+    <title>Driver takes cocaine and drinks vodka on Facebook live stream before crashing</title>
+    <updated>2026-12-31T11:53:09+00:00</updated>
+    <content type="html"><![CDATA[<p>Social media users contacted the police after Clarke posted footage of himself driving erratically.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c9rkkxjyr661o"/>
+    <summary>Social media users contacted the police after Clarke posted footage of himself driving erratically.</summary>
+    <published>2026-12-31T11:53:09+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cqx220kzwj7ro</id>
     <title>New year flu surge possible in England after Christmas meet-ups, despite fall in cases</title>
     <updated>2026-12-31T10:50:55+00:00</updated>
@@ -239,16 +269,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cqx220kzwj7ro"/>
     <summary>Fewer people were in hospital with flu last week in England but cases could pick up again after the festive celebrations, say experts.</summary>
     <published>2026-12-31T10:50:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo</id>
-    <title>Teen dies and eight in hospital after Dudley car and bus crash</title>
-    <updated>2026-12-31T11:24:36+00:00</updated>
-    <content type="html"><![CDATA[<p>The 17-year-old driver died, while another teenager and five bus passengers were seriously injured.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo"/>
-    <summary>The 17-year-old driver died, while another teenager and five bus passengers were seriously injured.</summary>
-    <published>2026-12-31T11:24:36+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o</id>
@@ -289,16 +309,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cm788e8ppjjxo"/>
     <summary>Nigel Farage's party wants to abolish the licence fee and stop government plans to charge every household an annual £150.</summary>
     <published>2026-12-31T08:54:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/videos/crpddqddle68o</id>
-    <title>'Tinder' for art: How a Montreal gallery is using swipes to connect collectors and artists</title>
-    <updated>2026-12-31T01:42:07+00:00</updated>
-    <content type="html"><![CDATA[<p>The tool aims to make buying and commissioning art more accessible, while helping artists reach new audiences.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/crpddqddle68o"/>
-    <summary>The tool aims to make buying and commissioning art more accessible, while helping artists reach new audiences.</summary>
-    <published>2026-12-31T01:42:07+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c920x27re746o</id>
@@ -351,16 +361,6 @@
     <published>2026-12-29T22:51:30+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo</id>
-    <title>Arsenal's Dowman signs first professional contract</title>
-    <updated>2026-12-31T12:01:21+00:00</updated>
-    <content type="html"><![CDATA[<p>Max Dowman signs his first professional contract at Arsenal with the deal running until 2029.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo"/>
-    <summary>Max Dowman signs his first professional contract at Arsenal with the deal running until 2029.</summary>
-    <published>2026-12-31T12:01:21+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o</id>
     <title>Man Utd have clicked under Pochettino - Mainoo</title>
     <updated>2026-12-31T12:00:37+00:00</updated>
@@ -369,6 +369,16 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o"/>
     <summary>It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally "clicked".</summary>
     <published>2026-12-31T12:00:37+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo</id>
+    <title>Arsenal's Dowman signs first professional contract</title>
+    <updated>2026-12-31T12:01:21+00:00</updated>
+    <content type="html"><![CDATA[<p>Max Dowman signs his first professional contract at Arsenal with the deal running until 2029.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo"/>
+    <summary>Max Dowman signs his first professional contract at Arsenal with the deal running until 2029.</summary>
+    <published>2026-12-31T12:01:21+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo</id>
@@ -409,5 +419,15 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo"/>
     <summary>Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on 2 December, the Premier League's Key Match Incidents Panel rules.</summary>
     <published>2026-12-31T10:02:13+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/rugby-union/articles/cwrkknyz7ypxo</id>
+    <title>Who makes our pundits' Lions women XV?</title>
+    <updated>2026-12-31T11:55:47+00:00</updated>
+    <content type="html"><![CDATA[<p>With 2027 bringing the first Lions women's tour to New Zealand, BBC Sport pundits and journalists give their picks of who should make the team for the first Test.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/rugby-union/articles/cwrkknyz7ypxo"/>
+    <summary>With 2027 bringing the first Lions women's tour to New Zealand, BBC Sport pundits and journalists give their picks of who should make the team for the first Test.</summary>
+    <published>2026-12-31T11:55:47+00:00</published>
   </entry>
 </feed>

@@ -1,3 +1,25 @@
+### Company director remanded over fatal slope collapse
+
+*2026-12-31 20:57*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883554_1_20261231183838.jpg&q=75"></div>
+
+The suspects appeared at Kwun Tong Magistrates' Courts on Thursday. Photo: RTHK
+
+The sole director of a company that owns a plot of land where a fatal industrial accident occurred earlier this week has been remanded in custody until February. A 50-year-old mainland man visiting Hong Kong on a two-way permit died on Monday, after mud and rocks collapsed on him while he was allegedly taking part in unauthorised slope works at Fu Yung Pei Village on Fei Ngo Shan Road. Wang Dingben, director of Fu Yung Pei Village Group, is charged with employing persons not lawfully employable, as well as aiding and abetting a breach of conditions of stay. The 49-year-old man, who arrived in the SAR in 2020 through a talent scheme, was not required to enter a plea when he appeared at Kwun Tong Magistrates' Courts on Thursday afternoon. Prosecutors alleged that he had long known that the works at Fu Yung Pei Village - which began last year - lacked the required approvals, even abetting domestic helpers to work illegally at the site. Two local construction workers, meanwhile, are each charged with aiding and abetting others to breach their conditions of stay. Acting Principal Magistrate Li Chi-ho adjourned the hearings for all three defendants until February 25 pending police investigation, and ordered them to be remanded in custody. Separately, five two-way permit holders from Fujian, who allegedly took part in the unauthorised slope works, appeared at the same court earlier in the day. The five men, aged between 47 and 56, are accused of taking paid or unpaid employment in breach of their conditions of stay. The magistrate adjourned their case for mention until February 12, and denied bail for all five defendants, citing their lack of local ties. Police have so far arrested 17 people in connection with the unauthorised slope works.
+
+
+---
+### Evening News on TV32 - Dec 31
+
+*2026-12-31 20:37*
+
+Evening News on TV32 - Dec 31
+
+- President Xi Jinping hails China's resilient economy as he delivers his New Year's message. - Around 20 people are evacuated as a warehouse catches fire near Fanling. - Crowds are growing either side of Victoria Harbour ahead of tonight's fireworks show.
+
+
+---
 ### Xi hails resilient economy in New Year's Message
 
 *2026-12-31 20:01｜Raymond Yeung*
@@ -583,27 +605,3 @@ Police were called to Kowloon Tong MTR Station on Wednesday morning after a susp
 Cristina Bucsa is currently ranked 11th in the world in women’s doubles and 47th in women’s singles. File photo: AFP
 
 Tennis player Cristina Bucsa has become the latest athlete to settle in Hong Kong under one of the city’s talent schemes. The Spanish player was admitted through the Quality Migrant Admission Scheme, following in the footsteps of snooker stars Ronnie O’Sullivan and Judd Trump and former NBA player Stephon Marbury. In a video posted on the Immigration Department’s social media account on Wednesday, Bucsa said she has fallen in love with the city. "The people here welcome me with open arms, making me feel warm and special. The city has such a great culture, and now I’ve decided to be a part of it," she said. The Immigration Department said it'll continue to welcome highly skilled and passionate people from various sectors to Hong Kong. Moldova-born Bucsa is currently ranked 11th in the world in women’s doubles and 47th in women’s singles. Her career highlights include winning bronze in women’s doubles at the Paris Olympics with Sara Sorribes Tormo and finishing as runner-up in women’s singles at the 2025 Hong Kong Tennis Open.
-
-
----
-### HK and Myanmar have strong economic ties: CS
-
-*2026-12-30 11:50*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883367_1_20261230112123.jpg&q=75"></div>
-
-Chief Secretary Eric Chan at the first Myanmar-Hong Kong Special Administrative Region Business Dialogue. Photo courtesy of Information Services Department
-
-Chief Secretary Eric Chan on Wednesday said Hong Kong and Myanmar had strong economic ties and hoped to deepen the city's connections with Myanmar. "Bilateral trade in goods between Hong Kong and Myanmar reached about US$293.4 million last year, up more than 22 percent, year-on-year," Chan said. The remarks came in a speech at the first Myanmar-Hong Kong Special Administrative Region Business Dialogue, where he welcomed Myanmar President Min Aung Hlaing in his first official visit to Hong Kong. Chan thanked Myanmar for its support of Hong Kong's accession to RCEP, the Regional Comprehensive Economic Partnership, and believed the move would strengthen trade and broader ties between the SAR and the Southeast Asian nation. There is more room for collaboration, he said, as Hong Kong's "super connector" role is supported by the National 15th Five-Year Plan among other national strategies, and he extended his invitation to Myanmar enterprises to enter the mainland market via Hong Kong. Chan said Hong Kong would continue to foster a business-friendly environment to support and work with Myanmar.
-
-
----
-### Union condemns illegal workers after slope collapse
-
-*2026-12-30 11:29*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883361_1_20261230102353.jpg&q=75"></div>
-
-A 50-year-old suspected illegal worker died after mud and rocks collapsed on him at a works site on a slope at Fu Yung Pei village on Fei Ngo Shan Road. Photo: RTHK
-
-The Hong Kong Construction Industry General Union has condemned the use of illegal workers, warning that the problem is "relatively very serious" in both the construction and renovation trades. The union’s chairman, Chau Sze-kit, spoke out after a suspected illegal worker was killed on Monday when mud and rocks collapsed onto him at a worksite on Fei Ngo Shan Road. Speaking on an RTHK programme on Wednesday, Chau said illegal workers were intensifying pressure on local workers in a trade where unemployment is above the overall rate. "The issue of illegal workers is actually quite serious right now, both in the renovation and maintenance trade and in the construction industry," he said. "With unemployment [in the trade] now at over eight percent, the problem of illegal workers in renovation and maintenance is really making things even worse for local workers." Separately, lawmaker Aaron Bok, who represents the engineering functional constituency, warned that slope excavation and filling works should not be carried out by ordinary people because of the risks they pose to nearby property and residents. He said such works generally require prior assessment by professionals, including registered geotechnical engineers. "If you do not do this, you can easily overlook the soil’s bearing capacity and geotechnical properties. Because there is also groundwater, we need to consider the direction of groundwater flow," he said. "We also need to consider whether there are nearby roads and similar loads. Normally you may not see any weight, but when a vehicle passes there is weight. So all these things must be calculated and designed." Bok added that appropriately qualified personnel must supervise construction and remind workers how to carry out the works and adopt related protective measures. "A slope normally has an angle and is in equilibrium. When it becomes 70 or 80 degrees, it can very easily slide down. Usually, for such works, temporary support or soil nails must be installed first, or the work must be done in stages," he said. He also suggested the government make more active use of technology for monitoring, including by analysing high-resolution satellite images and combining them with drones and artificial intelligence image-recognition technology. If an area is found to have had extensive tree felling or a sudden accumulation of soil, he said, it could be targeted for in-depth investigation.

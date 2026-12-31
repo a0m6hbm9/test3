@@ -1,3 +1,13 @@
+### Russia, Ukraine exchange 350 POWs each in latest swap
+
+*2026-12-31 12:27*
+
+Russia and Ukraine have completed the latest stage of a prisoner-of-war exchange, bringing the total number of personnel swapped this week to 1,400. A 48-hour ceasefire to mark the New Year also came into effect.
+
+標籤：News
+
+
+---
 ### Germany news: Revelers and police prep for NYE celebrations
 
 *2026-12-31 10:48*
@@ -985,13 +995,3 @@ People around the world are having less sex and fewer children. Researchers beli
 As millions of youths struggle to find a foothold in work and education prospects, advocates say targeted training, better entry-level opportunities and stronger support for entrepreneurs can help bridge the gap.
 
 標籤：Business
-
-
----
-### Christine Lagarde elected to head WEF in Davos, as ECB stint wraps up
-
-*2026-12-04 20:03*
-
-The World Economic Forum has announced Christine Lagarde as its choice to head the group, if her current employer, the ECB, agrees. The lawyer-turned-politician has often ranked among the world's most powerful women.
-
-標籤：News

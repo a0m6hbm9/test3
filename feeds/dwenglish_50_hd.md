@@ -1,3 +1,13 @@
+### Russia, Ukraine exchange 350 POWs each in latest swap
+
+*2026-12-31 12:27*
+
+Russia and Ukraine have completed the latest stage of a prisoner-of-war exchange, bringing the total number of personnel swapped this week to 1,400. A 48-hour ceasefire to mark the New Year also came into effect.
+
+標籤：News
+
+
+---
 ### Germany news: Revelers and police prep for NYE celebrations
 
 *2026-12-31 10:48*
@@ -485,13 +495,3 @@ Warming waters could make it harder to keep farmed salmon healthy. What does tha
 For the first time, Germany's far-right AfD party has taken control of a state government. Now, independent media, churches and grassroots groups are joining forces to push back against its authoritarian policies.
 
 標籤：Germany
-
-
----
-### Iceland kills two stray polar bears over public safety concerns
-
-*2026-12-21 19:48*
-
-Icelandic authorities have killed two polar bears, believed to be a mother and her cub, following an extensive search operation. Polar bear sightings are rare in Iceland, where the animals are not native.
-
-標籤：News

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.8world.com/</id>
   <title>8world 新傳媒中文新聞</title>
-  <updated>2026-12-31T19:52:00+08:00</updated>
+  <updated>2026-12-31T19:37:54+08:00</updated>
   <author>
     <name>8world 新傳媒中文新聞</name>
   </author>
@@ -13,7 +13,7 @@
   <entry>
     <id>https://www.8world.com/world/iran-naval-mine-3386516</id>
     <title>伊朗军方：过去两晚13艘船在霍尔木兹海峡触及水雷</title>
-    <updated>2026-12-31T19:21:48+08:00</updated>
+    <updated>2026-12-31T11:21:48+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -48,11 +48,16 @@
   <entry>
     <id>https://www.8world.com/singapore/marina-bay-crowd-police-update-3386521</id>
     <title>滨海湾跨年人潮渐增 滨海湾多个区域已封闭</title>
-    <updated>2026-12-31T11:37:54+00:00</updated>
+    <updated>2026-12-31T13:03:40.099451+00:00</updated>
     <author>
       <name>8world</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fmarina_bay_crowd_update_2.jpeg%3Fitok%3DsHTrQEAE&q=75"/>
+    <content type="html"><![CDATA[<p>摘要：[x] 简体 繁体
+</p>
+<p>本摘要由AI辅助生成，仅供参考
+</p>
+<hr/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fmarina_bay_crowd_update_2.jpeg%3Fitok%3DsHTrQEAE&q=75"/>
 </p>
 <p>警方已封闭金禧桥、鱼尾狮海滨和富丽敦一号三个区域。（图：Facebook/新加坡警察部队）
 </p>
@@ -521,15 +526,11 @@
   <entry>
     <id>https://www.8world.com/singapore/pm-new-year-message-on-cybersecurity-3386366</id>
     <title>黄总理：政府正调动一切可用资源 全力应对网络威胁</title>
-    <updated>2026-12-31T12:29:11.842758+00:00</updated>
+    <updated>2026-12-31T13:03:40.099451+00:00</updated>
     <author>
       <name>8world</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fimage_0.png%3Fitok%3DmobGHaE2&q=75"/>
-</p>
-<p>黄循财总理发表新年献词。(视频截图：数码发展及新闻部)
-</p>
-<p>我国面对的网络安全威胁日益严峻。黄循财总理表示，政府正调动一切可用资源，全力应对网络威胁，包括加强我国关键基础设施的网络防御，以及协助本地企业和机构尽快消除系统中的安全隐患。
+    <content type="html"><![CDATA[<p>我国面对的网络安全威胁日益严峻。黄循财总理表示，政府正调动一切可用资源，全力应对网络威胁，包括加强我国关键基础设施的网络防御，以及协助本地企业和机构尽快消除系统中的安全隐患。
 </p>
 <p>黄总理发表2027年新年献词时指出，近几个月来，全球各地的网络攻击事件激增，新加坡也不例外。单是12月发生的网络安全事件，就比此前四个月的总和还要多。
 </p>
@@ -787,7 +788,7 @@
   <entry>
     <id>https://www.8world.com/singapore/ong-ye-kung-healthcare-cyberattacks-ransom-personal-data-3386271</id>
     <title>王乙康：有医疗机构遭黑客勒索 部分个资或在网上流传</title>
-    <updated>2026-12-31T06:02:48+00:00</updated>
+    <updated>2026-12-31T13:03:40.099451+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -800,8 +801,6 @@
 <p>本摘要由AI辅助生成，仅供参考
 </p>
 <hr/>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F22%2Fgrab_20261022_105659_742_0.jpg%3Fitok%3DTPCDuJlO&q=75"/>
-</p>
 <p>我国医疗领域接连遭受网络攻击，保健卫生部长王乙康透露，已有机构接获勒索要求。他预计，部分个人资料会在网上流传，呼吁公众提高警惕，提防诈骗，切勿转发外泄的个人资料。
 </p>
 <p>王乙康今天（31日）在Facebook发文说，医疗领域是黑客攻击我国的主要目标之一，公共和私人医疗机构、社会服务机构及相关服务业者都未能幸免。黑客如今也借助人工智能工具，更迅速、更有力地发动攻击。
@@ -1334,7 +1333,7 @@
   <entry>
     <id>https://www.8world.com/world/turkey-bus-crash-3386351</id>
     <title>土耳其旅游巴士失控翻覆 至少23死25伤</title>
-    <updated>2026-12-31T11:53:45.773329+00:00</updated>
+    <updated>2026-12-31T13:03:40.099451+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -1349,10 +1348,6 @@
 <p>本摘要由AI辅助生成，仅供参考
 </p>
 <hr/>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F2026-12-31t081635z_1788156830_rc2wipam8usl_rtrmadp_3_turkey-accident.jpg%3Fitok%3DGKo5LxW7&q=75"/>
-</p>
-<p>无人机航拍画面显示，一辆旅游巴士在土耳其东部埃尔祖鲁姆省（Erzurum）翻落悬崖后的情景。（图：路透社/伊赫拉斯通讯社）
-</p>
 <p>土耳其一辆旅游巴士在公路失控翻覆，造成至少23人死亡，另外25人受伤。
 </p>
 <p>法新社报道，土耳其内政部长奇夫奇（Mustafa Ciftci）在X社交平台发文说，事故发生在土耳其东部埃尔祖鲁姆（Erzurum）。
@@ -1502,7 +1497,7 @@
   <entry>
     <id>https://www.8world.com/world/trump-signs-law-banning-chinese-vehicles-until-2042-3386131</id>
     <title>特朗普签署法案 禁中国汽车进入美国市场至少至2042年</title>
-    <updated>2026-12-31T08:08:16.870246+00:00</updated>
+    <updated>2026-12-31T13:03:40.099451+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -1517,10 +1512,6 @@
 <p>本摘要由AI辅助生成，仅供参考
 </p>
 <hr/>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fap26352391340193.jpg%3Fitok%3D2or2pk4u&q=75"/>
-</p>
-<p align="center"><em>比亚迪位于北京的门店。（图：美联社）</em>
-</p>
 <p>美国总统特朗普签署法案，禁止中国汽车进入美国市场，禁令将至少持续到2042年。
 </p>
 <p>《路透社》引述白宫官员的话说，特朗普在昨天（30日）签署了这项法案。
@@ -2935,215 +2926,6 @@
     <published>2026-12-17T09:27:50+08:00</published>
   </entry>
   <entry>
-    <id>https://www.8world.com/e-news/love-972-programme-reshuffle-3386081</id>
-    <title>LOVE 972 新年新气象 《早安！玉建煌崇》2去2留，《圈粉蔡煌崇》登场，DJ有话说！</title>
-    <updated>2026-12-31T10:01:49.855320+00:00</updated>
-    <author>
-      <name>高明</name>
-    </author>
-    <content type="html"><![CDATA[<p>摘要：LOVE 972王牌早班《早安！玉建煌崇》将在2027年1月1日画下句点，陪伴听众多年的4人组合正式告别。
-</p>
-<p>1月4日起，李国煌、周崇庆将联同蔡荣祖、陈粉樱主持全新早班《圈粉蔡煌崇》，继续在每天早上6am至11an陪伴听众。
-</p>
-<p>陈碧玉将转往下午4pm至晚上8pn主持《洪豆爱玉冰》；陈建彬则加入上午11am至下午2am的《霖礼彬纷午餐会》。
-</p>
-<p>6位DJ普遍认为换班并不突然，既不舍旧组合默契，也期待新搭档擦出火花，并以更贴近时段的内容带来新鲜感。
-</p>
-<p>本摘要由AI辅助生成，仅供参考
-</p>
-<hr/>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"/>
-</p>
-<p>陪伴无数听众走过美好的早晨时光、屡获《红星大奖》肯定的LOVE 972王牌早班《早安！玉建煌崇》，将在明天（2027年1月1日）正式告一段落。
-</p>
-<p>从2027年1月4日起，陈碧玉与陈建彬将分别调往其他时段，李国煌与周崇庆则继续留守早班阵地，携手新加入的蔡荣祖和陈粉樱，以全新组合《圈粉蔡煌崇》之名，每天早上6am至11an陪伴听众开启新的一天。 来听6位DJ面对班次变动的真实心情与期待。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231ent_e-news_love-972-programme-reshuffle_02.png%3Fitok%3Dv6Hu4LNj&q=55"/>
-</p>
-<p align="center"><em>（图：陈碧玉提供）</em>
-</p>
-<p>陈碧玉坦言早有心理准备，因此对离开早班并不感到意外或失落。过去一、两年，4人已陆续讨论过未来安排，甚至考虑到工作与体力状况，大家都明白组合不可能永远不变。“所以不是突然接到通知，觉得为什么做得好好的，却要把我们分开？”
-</p>
-<p>不过，最让她开心的，莫过于今后终于能睡到自然醒。只是长期习惯早起，转换时段初期生理时钟仍需适应，可能凌晨4am还是会自然醒来。
-</p>
-<p>1月4日起，陈碧玉将调往下午4pm至晚上8pn，与洪圣安搭档《洪豆爱玉冰》。两人过往曾合作，已有默契，她对新组合颇有信心，希望带来温暖、轻松的下班氛围。
-</p>
-<p>她眼中的洪圣安幽默有才华，两人年龄与成长背景不同，在音乐品味和生活经历上料能擦出不一样火花。她透露，《早安！玉建煌崇》4人未来仍有望透过方言版播客延续合作，详情待定。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231ent_e-news_love-972-programme-reshuffle_03.png%3Fitok%3DGY16EAzh&q=75"/>
-</p>
-<p align="center"><em>（图：陈建彬提供）</em>
-</p>
-<p>对于换班安排，“大哥”陈建彬显得相当淡定——他早在一年前就已向管理层表达不想再做早班的意愿。
-</p>
-<p>面对节目走入历史，他毫无“放不下”的情绪。10多年下来，他不仅累积了丰富的广播经历，也凭节目捧回6座《红星大奖》“10大”奖项，笑言算是有收获了。他认为任何节目都有生命周期，与其等观众失去新鲜感，不如适时转换方向，留下美好回忆；未来4人偶尔合体，反而会成为听众期待的特别时刻。
-</p>
-<p>新的一年，陈建彬将调往上午11am至下午2am，与蔡礼莲及吕霖轩搭档《霖礼彬纷午餐会》。目前尚未正式合作，他对新组合暂无具体想法，但希望能带给听众轻松愉快的午餐时光与轻资讯，内容上也会贴近时段，探讨饮食话题。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231ent_e-news_love-972-programme-reshuffle_04.jpg%3Fitok%3D6EEjjbAj&q=75"/>
-</p>
-<p align="center"><em>（图：李国煌社交媒体）</em>
-</p>
-<p>留守早班的李国煌，同样对节目结束不感惊讶。在他看来，一个节目能走过这么多年已非常难得，也到了让听众换口味的时候。“很多东西久了之后，一定会下斜坡。不管当年做得多好、多受欢迎，到某个阶段还是会慢慢下滑。”趁大家还怀念时画下句点，日后4人若偶尔合体，反而更令人期待。
-</p>
-<p>因工作安排使然，早班仍是最适合他的时段。但新节目并非旧组合的简单延续，蔡荣祖和陈粉樱的加入将带来新风格。李国煌形容蔡荣祖思维活跃、说话自成一格，而自己较易配合别人，期待透过磨合找到最舒服的节奏。
-</p>
-<p>至于他一贯幽默、敢讲的风格，基本特色会保留，但内容和呈现方式会调整。他特别强调，“幽默”并非没有界限，涉及政治、宗教、种族等课题更须谨慎。“最重要的是，每一个话题讲出来，除了好笑之外，听众还能从中得到什么。”他希望未来在用词与视角上更深入，多关注国内外时事并思考事件背后的原因，让听众每天早上既能笑一笑，也有所收获。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231ent_e-news_love-972-programme-reshuffle_05.png%3Fitok%3DDq7WwhN8&q=75"/>
-</p>
-<p align="center"><em>（图：周崇庆提供）</em>
-</p>
-<p>周崇庆坦言，得知消息时虽不惊讶，但心里仍有些不舍。最让他留恋的，是4人多年累积的默契与日常点滴——比如每个星期五，陈建彬总会特地买沙爹米粉给他“放纵”一下。这些看似平常的小事，反而成了最难忘的回忆。
-</p>
-<p>谈到早班新搭档，他与蔡荣祖曾有合作，彼此熟悉；首次合作的陈粉樱则让他格外期待。他笑称陈粉樱个性亲切，是个“傻大姐”，相信很容易与3位男主持人擦出火花。不过，陈粉樱除了得适应早起，也要习惯与3个男人共事配合。周崇庆相信新组合能在熟悉感中带来新鲜感，希望听众给予4位主持人适应的时间与空间。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231ent_e-news_love-972-programme-reshuffle_06.jpeg%3Fitok%3DiPgGlhpn&q=75"/>
-</p>
-<p align="center"><em>（图：蔡荣祖提供）</em>
-</p>
-<p>二度进入早班的蔡荣祖，心情既期待又不舍。他曾是《早安！玉建蔡煌崇》的一员一年多，但当时节目班底稳固，他自喻像个“实习生”，主要学习适应本地听众的习惯、语言表达与广播文化。
-</p>
-<p>他坦言，收到调动通知时曾一度挣扎：“我跟亮哥（郭亮）默契很好啊，为什么要把我安排到早班？”但想到电台定期轮换班次的传统，他很快释怀，视之为磨练机会，“入乡随俗，跟不同DJ合作，也是一种磨练。”
-</p>
-<p>这次正式成为早班固定班底，他希望把向李国煌学到的主持技巧与华语表达，以及从蔡礼莲身上加深对本地媒体与音乐文化的理解，通通融会贯通。自认慢热的他，经过几年历练已更懂本地听众，期盼在新节目展现放松、搞笑的一面，用冷幽默与无厘头陪大家开心展开新一天。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231ent_e-news_love-972-programme-reshuffle_07.png%3Fitok%3DObgVvq1F&q=75"/>
-</p>
-<p align="center"><em>（图：陈粉樱提供）</em>
-</p>
-<p>对陈粉樱而言，最大的挑战是告别经营了18年的下午班。过去她长期主持保健与烹饪节目，“18年了，说放就放，真的会有点舍不得。”所幸未来虽不再主持保健节目，烹饪节目仍会继续。
-</p>
-<p>其实她对早班并不陌生。2001年她曾与梁志强搭档一年，后又与陈建彬合作3、4年，累积了约5年早班经验，后来因结婚生子、生活重心转向家庭内容才调往下午班。如今重返早班，最大不同是从以往单人搭档，变成要“应付3个男人”！
-</p>
-<p>尽管尚未正式开播，团队的模拟广播效果颇佳，让她对新组合充满信心，认为3人经历丰富、分享方式各异，定能碰撞出火花。面对《早安！玉建煌崇》留下的高人气，她看得很开：“做节目就是要轻松地做，随心去讲，自然地融入。”她相信只要团队享受过程，听众自然能感受到其中的化学作用。
-</p>]]></content>
-    <link href="https://www.8world.com/e-news/love-972-programme-reshuffle-3386081"/>
-    <summary>陪伴无数听众走过美好的早晨时光、屡获《红星大奖》肯定的LOVE 972王牌早班《早安！玉建煌崇》，将在明天（2027年1月1日）正式告一段落。从2027年1月4日起，陈碧玉与陈建彬将分别调往其他时段，李国煌与周崇庆则继续留守早班阵地，携手新加入的蔡荣祖和陈粉樱，以全新组合《圈粉蔡煌崇》之名，每天早上6am至11an陪伴听众开启新的一天。来听6位DJ面对班次变动的真实心情与期待。</summary>
-    <category term="LOVE 972 (496706"/>
-    <category term="新传媒电台"/>
-    <category term="李国煌"/>
-    <category term="Mark Lee"/>
-    <category term="Marcus Chin"/>
-    <category term="陈建彬"/>
-    <category term="周崇庆"/>
-    <category term="Dennis Chew"/>
-    <category term="Chen Biyu"/>
-    <category term="陈碧玉"/>
-    <published>2026-12-31T11:00:50+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.8world.com/jk-zone/dispatch-2027-new-year-couple-bts-v-wonyoung-dating-rumours-3386301</id>
-    <title>“Dispatch”2027年元旦情侣是谁？网传神秘暗号再掀BTS V、张员瑛恋爱传闻</title>
-    <updated>2026-12-31T06:40:26+00:00</updated>
-    <author>
-      <name>vibes by 8world</name>
-    </author>
-    <content type="html"><![CDATA[<p>摘要：韩国媒体“Dispatch”是否公开“元旦情侣”一向受关注，近日一则预测2027年首对明星情侣的网帖在网上引发热议。
-</p>
-<p>帖文留下“ㄱㅌㅎ♥ㅈㅇㅇ”缩写，网友解读为BTS成员V（金泰亨）与IVE张员瑛，令两人的绯闻再次成为焦点。
-</p>
-<p>早前海外社群曾比对两人社媒照片、用餐场景和活动行程寻找线索，但双方一直未回应，传闻仍停留在猜测阶段。
-</p>
-<p>本摘要由AI辅助生成，仅供参考
-</p>
-<hr/>
-<p>（综合讯）韩国媒体“Dispatch”每逢元旦是否公开“元旦情侣”，总是备受外界关注，随着2027年即将到来，外界纷纷好奇，今年又会是哪对明星恋人被公开。而近日网络上流传一则预测新年第一对演艺圈情侣的帖文，当中出现神秘缩写“ㄱㅌㅎ♥ㅈㅇㅇ”，被不少网友解读为BTS成员V（金泰亨）和IVE张员瑛，让两人恋爱传闻再度掀起讨论。
-</p>
-<p>近日，一则帖文在网上引发热议，发文者神秘预告“Dispatch”2027年元旦公开的第一对明星情侣，将是演艺圈分量相当重的顶级艺人，还留下“ㄱㅌㅎ♥ㅈㅇㅇ”两组韩文缩写，甚至自信喊话：“这篇帖文以后会成为传奇。”
-</p>
-<p>帖文曝光后，立刻引起网友热烈解码，其中“ㄱㅌㅎ”被猜测是BTS成员V，“ㅈㅇㅇ”则被联想到IVE张员瑛。由于两人都是韩国当红顶级偶像，相关猜测迅速在网上发酵，也让这段过去曾被讨论的绯闻再度浮上台面。
-</p>
-<p>事实上，从去年开始，海外社群和网络论坛就陆续有人翻出两人的社媒贴文，针对餐厅照片中的室内装潢、桌面花纹及餐具等细节进行比对，怀疑两人是否透过帖文低调放闪，甚至将相似的美食、甜点照片，以及海外活动行程都列为讨论线索。不过双方始终没有任何回应，仅止于粉丝之间猜测。
-</p>]]></content>
-    <link href="https://www.8world.com/jk-zone/dispatch-2027-new-year-couple-bts-v-wonyoung-dating-rumours-3386301"/>
-    <summary>（综合讯）韩国媒体“Dispatch”每逢元旦是否公开“元旦情侣”，总是备受外界关注，随着2027年即将到来，外界纷纷好奇，今年又会是哪对明星恋人被公开。而近日网络上流传一则预测新年第一对演艺圈情侣的帖文，当中出现神秘缩写“ㄱㅌㅎ♥ㅈㅇㅇ”，被不少网友解读为BTS成员V（金泰亨）和IVE张员瑛，让两人恋爱传闻再度掀起讨论。近日，一则帖文在网上引发热议，发文者神秘预告“Dispatch”2027年元旦公开的第一对明星情侣，将是演艺圈分量相当重的顶级艺人，还留下“ㄱㅌㅎ♥ㅈㅇㅇ”两组韩文缩写，甚至自信喊话：“这篇帖文以后会成为传奇。”帖文曝光后，立刻引起网友热烈解码，其中“ㄱㅌㅎ”被猜测是BTS成员V，“ㅈㅇㅇ”则被联想到IVE张员瑛。由于两人都是韩国当红顶级偶像，相关猜测迅速在网上发酵，也让这段过去曾被讨论的绯闻再度浮上台面。事实上，从去年开始，海外社群和网络论坛就陆续有人翻出两人的社媒贴文，针对餐厅照片中的室内装潢、桌面花纹及餐具等细节进行比对，怀疑两人是否透过帖文低调放闪，甚至将相似的美食、甜点照片，以及海外活动行程都列为讨论线索。不过双方始终没有任何回应，仅止于粉丝之间猜测。</summary>
-    <category term="BTS"/>
-    <category term="BTS V"/>
-    <category term="金泰亨"/>
-    <category term="IVE张员瑛"/>
-    <category term="张员瑛"/>
-    <category term="Jang Won Young"/>
-    <category term="Dispatch"/>
-    <published>2026-12-31T14:40:26+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.8world.com/people/boon-hui-lu-3385891</id>
-    <title>成为独立歌手后想“穿辣一点”，文慧如还想解锁唱跳技能！</title>
-    <updated>2026-12-31T08:08:16.870246+00:00</updated>
-    <author>
-      <name>林家豪</name>
-    </author>
-    <content type="html"><![CDATA[<p>摘要：文慧如成为独立歌手后更敢突破，想尝试较性感造型，也希望挑战R&B、舞曲和唱跳路线；她表示老公张暐弘对此相当支持。
-</p>
-<p>文慧如借新歌《万人迷》鼓励大家肯定自我，不必依赖外界认同；面对网络评论时，她最在意专业意见，并持续调整心态。
-</p>
-<p>文慧如目前希望尽量每个月推出一首新歌，与歌迷保持联系；她也透露夫妻靠沟通和散步维系感情，婚后相处变化不大。
-</p>
-<p>文慧如曾跨界演戏，虽觉得拍摄节奏辛苦，但仍认可演戏的成就感；若遇到喜欢的角色或好剧本，她不排斥再接戏。
-</p>
-<p>本摘要由AI辅助生成，仅供参考
-</p>
-<hr/>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"/>
-</p>
-<p>定居台湾的本地歌手文慧如成为独立歌手后，勇于突破过去的框架，除了想在造型上展现更性感的一面，未来也想挑战唱跳。
-</p>
-<p>文慧如接受vibes专访时透露，有些过去不能做的事情，如今终于可以放胆尝试。她笑说：“就是穿辣一点！但我觉得服装这方面有更多的自由度。”
-</p>
-<p>她认为，独立歌手也必须逐渐建立自己的审美、想法和观点。“当然今天想穿什么就穿什么，但也要经得起大家觉得我穿得好不好看，所以还是有主观和客观的东西在互相做平衡。”
-</p>
-<p>至于老公会不会介意她穿得性感？文慧如表示，另一半在这方面相当开明，“只要是我觉得有自信的东西，我穿得很舒服或者开心，其实他基本上都不会有什么意见。”
-</p>
-<p>拥有一颗摇滚魂的文慧如发现，R&B和舞曲是自己鲜少涉猎的音乐类型，希望未来有机会尝试。
-</p>
-<p>是否有信心挑战唱跳，成为下一个 蔡依林 ？她笑言：“蔡依林是没办法啦，但是我心目中自己的蔡依林是可以的，达到我自己的标准就可以了。”
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_boonhuilu_02.jpg%3Fitok%3Degr-OJoD&q=75"/>
-</p>
-<p align="center"><em>（图：文慧如FB）</em>
-</p>
-<p>文慧如早前推出新歌《万人迷》，希望借此鼓励大家找回自我价值，不必依赖他人的喜爱和肯定，成为自己最忠实的歌迷和影迷。
-</p>
-<p>她笑称自己顶多算是“百人迷”或“千人迷”，不敢自称万人迷。“出道那么久，我慢慢学习自洽，找到自己有自信的地方，然后更勇于把自己喜欢、有自信的事情表现出来。”
-</p>
-<p>早年凭翻唱视频走红，文慧如也曾被突如其来的网络评论吓到，如今已逐渐调整好心态。
-</p>
-<p>“我是一个很理智的人，如果他说我是丑八怪，我反而不会理他。但如果这个人给很专业的意见，觉得文慧如不适合某种曲风，我就会很走心。”
-</p>
-<p>现阶段，文慧如给自己定下尽量每个月推出一首新歌的目标，希望持续以作品与歌迷保持联系。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_boonhuilu_03.jpg%3Fitok%3D59qEi245&q=75"/>
-</p>
-<p>与音乐制作人老公张暐弘从大学时期就相识，文慧如坦言，婚前婚后的生活模式和习惯并没有太大改变，笑称两人的相处“十年如一日”。
-</p>
-<p>除了多沟通、互相理解，她也推荐情侣一起散步。“我觉得这个过程又健康，而且我们在一起，可以分享很多有兴趣的事情。我觉得这是一个蛮好的活动。”
-</p>
-<p>夫妻相处的生活点滴偶尔也会成为她的创作灵感，身边朋友的故事、新闻事件，同样是她汲取创作养分的来源。
-</p>
-<p>在台北生活多年，文慧如已建立自己的朋友圈和支持网络，目前经常在新加坡和台湾两地往返。
-</p>
-<p>不过，台湾定时收垃圾的方式仍让她感到不便，工作时一旦错过垃圾车，就得再等上一两天。十分怕冷的她，每逢冬天也格外向往新加坡温暖的天气。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_boonhuilu_04.jpg%3Fitok%3D8QFL4DoL&q=75"/>
-</p>
-<p>曾尝试跨界演戏的文慧如，亲身体验过演员与歌手截然不同的工作节奏。
-</p>
-<p>她笑说：“后来发现演戏真的好累！你看我们唱歌，上台唱20分钟就下台了。可是演戏，5am就要化妆，然后可能一直待到7pm才能结束，我真的很敬佩我身边的演员朋友。”
-</p>
-<p>虽然拍摄过程辛苦，但与剧组人员共同完成一部作品，也让她体会到演戏独有的乐趣。
-</p>
-<p>“我觉得演好一个角色，会让你很有满足感，因为大家一起努力，会有那种革命情感。”
-</p>
-<p>文慧如对戏剧发展仍持开放态度。“如果有好的剧本，或者是我自己很喜欢、想尝试的角色，我也不排斥去演戏。”
-</p>]]></content>
-    <link href="https://www.8world.com/people/boon-hui-lu-3385891"/>
-    <summary><![CDATA[定居台湾的本地歌手文慧如成为独立歌手后，勇于突破过去的框架，除了想在造型上展现更性感的一面，未来也想挑战唱跳。文慧如接受vibes专访时透露，有些过去不能做的事情，如今终于可以放胆尝试。她笑说：“就是穿辣一点！但我觉得服装这方面有更多的自由度。”她认为，独立歌手也必须逐渐建立自己的审美、想法和观点。“当然今天想穿什么就穿什么，但也要经得起大家觉得我穿得好不好看，所以还是有主观和客观的东西在互相做平衡。”至于老公会不会介意她穿得性感？文慧如表示，另一半在这方面相当开明，“只要是我觉得有自信的东西，我穿得很舒服或者开心，其实他基本上都不会有什么意见。”拥有一颗摇滚魂的文慧如发现，R&B和舞曲是自己鲜少涉猎的音乐类型，希望未来有机会尝试。是否有信心挑战唱跳，成为下一个蔡依林？她笑言：“蔡依林是没办法啦，但是我心目中自己的蔡依林是可以的，达到我自己的标准就可以了。”]]></summary>
-    <category term="文慧如"/>
-    <category term="Boon Hui Lu"/>
-    <published>2026-12-30T23:27:31+08:00</published>
-  </entry>
-  <entry>
     <id>https://www.8world.com/food/zhen-shun-brings-shundes-viral-fire-steaming-cuisine-to-vivocity-3386056</id>
     <title>顺德爆红“干蒸” VivoCity吃得到！新加坡首间商场干蒸专门店“蒸顺” 菜式$6.80起</title>
     <updated>2026-12-31T10:01:49.855320+00:00</updated>
@@ -3313,156 +3095,6 @@
     <published>2026-12-31T09:50:57+08:00</published>
   </entry>
   <entry>
-    <id>https://www.8world.com/travel/eco-botanic-3386531</id>
-    <title>Eco Botanic新开烧腊店 百日鸡有什么特别？</title>
-    <updated>2026-12-31T19:52:00+08:00</updated>
-    <author>
-      <name>李宛纹</name>
-    </author>
-    <content type="html"><![CDATA[<p>摘要：新山Eco Botanic新开的良记烧腊，其实是Perling德记鸡饭的“分身”，由阿德师傅与徒弟阿良师傅联手经营，延续鸡饭与烧腊手艺。
-</p>
-<p>店里主打养殖100-120天的百日鸡，属本地甘榜鸡与大型鸡种的走地鸡，肉质厚实多汁，搭配炸葱和自制绿辣椒是招牌吃法。
-</p>
-<p>良记烧腊每天清晨4am开始备料，供应百日鸡、烧鸡、蜜汁叉烧和脆皮烧肉，均采用本地新鲜食材，由师傅亲自腌制烧烤。
-</p>
-<p>本摘要由AI辅助生成，仅供参考
-</p>
-<hr/>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_liang01.jpg%3Fitok%3DbK8teSB8&q=75"/>
-</p>
-<p align="center"><em>阿德师傅在柏伶一家人咖啡店开档长达12年，后来创立了德记鸡饭。（图：李宛纹）</em>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_liang02.jpg%3Fitok%3DM5e3-dat&q=75"/>
-</p>
-<p align="center"><em>百日鸡的肉质厚实饱满juicy，吃起来口感不同。（图：李宛纹）</em>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_liang03.jpg%3Fitok%3D4Rj6D4JP&q=75"/>
-</p>
-<p align="center"><em>上桌前撒上炸葱，不需要加任何调味料已经很好吃。（图：李宛纹）</em>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_liang04.jpg%3Fitok%3DS2sLWQLJ&q=75"/>
-</p>
-<p align="center"><em>店家的蜜汁叉烧和脆皮烧肉使用本地新鲜猪肉。（图：李宛纹）</em>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_liang06.jpg%3Fitok%3DiiV7VUI4&q=75"/>
-</p>
-<p align="center"><em>泰式炸豆腐（图：李宛纹）</em>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_liang05.jpg%3Fitok%3DWeSg4oqG&q=75"/>
-</p>
-<p align="center"><em>南乳炸肉面（图：李宛纹）</em>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_liang07.jpg%3Fitok%3DBu0wuWWU&q=75"/>
-</p>
-<p align="center"><em>酸菜（图：李宛纹）</em>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_liang09.jpg%3Fitok%3DWiPdPzOi&q=75"/>
-</p>
-<p align="center"><em>百日鸡一只平均1.9-2kg。（图：李宛纹）</em>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_liang08.jpg%3Fitok%3DvcSxlSyK&q=75"/>
-</p>
-<p align="center"><em>阿德师傅VS徒弟阿良师傅，阿良师傅是西餐总厨厨师出身。（图：李宛纹）</em>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_liang10.jpg%3Fitok%3DFaSOG_AQ&q=75"/>
-</p>
-<p align="center"><em>百日鸡是本地甘榜鸡和大型鸡种，在空地饲养100-120天的走地鸡。（图：李宛纹）</em>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_liang11.jpg%3Fitok%3D_AQAiFHD&q=75"/>
-</p>
-<p align="center"><em>良记烧腊位于新山Eco Botanic，2026年10月才开业。（图：李宛纹）</em>
-</p>
-<p>不是30天，而是100天！在新山Eco Botanic发现这里的鸡饭有养殖100天的百日鸡！不说不知，原来这家新开的良记烧腊是Perling德记鸡饭的“分身”！
-</p>
-<p>2004年，阿德师傅在柏伶一家人咖啡店开档长达12年，一脚踢每天3am到店处理食材。阿德师傅说，他在15、16岁就开始卖鸡饭了，当时是在姐夫的档口帮忙，也曾在新加坡打工，间中做过装修。婚后为了有稳定的生活，他开始创业，2015年从档口搬去店面，创立了德记鸡饭，主打鸡饭、叉烧和烧肉。他每天会准备15只鸡、5kg叉烧、6公斤烧肉，营业时间从7am-1pm，主要做本地客生意，卖完就关店（星期五休息）。
-</p>
-<p>目前良记烧腊是由徒弟阿良师傅负责打理，这里平均每天会供应15只百日鸡、20多只烧鸡、12-18kg叉烧、15-20kg烧肉，每天清晨4am就要开始准备。
-</p>
-<p>百日鸡是本地甘榜鸡和大型鸡种，在空地饲养100-120天的走地鸡，每只鸡只平均1.9-2kg。鸡肉肉质厚实饱满juicy，吃起来口感不同，上桌前撒上炸葱，不需要加任何调味料已经很好吃，特别推荐他们家的自制绿辣椒。
-</p>
-<p>店家的蜜汁叉烧和脆皮烧肉使用本地新鲜猪肉，叉烧每天早上腌制一小时，脆皮烧肉则需要腌制2-3天，外皮够干、烧出来才会脆，都是师傅自己亲自烤的。
-</p>
-<p>38, Jalan Eko Botani 3/6, Taman Eko Botani, 79100 Gelang Patah, Johor. 🕥 10.30am-9pm（星期一至五）、 10.30am-9pm（周末）
-</p>]]></content>
-    <link href="https://www.8world.com/travel/eco-botanic-3386531"/>
-    <summary>不是30天，而是100天！在新山Eco Botanic发现这里的鸡饭有养殖100天的百日鸡！不说不知，原来这家新开的良记烧腊是Perling德记鸡饭的“分身”！从鸡饭到烧腊师徒联手2004年，阿德师傅在柏伶一家人咖啡店开档长达12年，一脚踢每天3am到店处理食材。阿德师傅说，他在15、16岁就开始卖鸡饭了，当时是在姐夫的档口帮忙，也曾在新加坡打工，间中做过装修。婚后为了有稳定的生活，他开始创业，2015年从档口搬去店面，创立了德记鸡饭，主打鸡饭、叉烧和烧肉。他每天会准备15只鸡、5kg叉烧、6公斤烧肉，营业时间从7am-1pm，主要做本地客生意，卖完就关店（星期五休息）。目前良记烧腊是由徒弟阿良师傅负责打理，这里平均每天会供应15只百日鸡、20多只烧鸡、12-18kg叉烧、15-20kg烧肉，每天清晨4am就要开始准备。百日鸡是本地甘榜鸡和大型鸡种，在空地饲养100-120天的走地鸡，每只鸡只平均1.9-2kg。鸡肉肉质厚实饱满juicy，吃起来口感不同，上桌前撒上炸葱，不需要加任何调味料已经很好吃，特别推荐他们家的自制绿辣椒。店家的蜜汁叉烧和脆皮烧肉使用本地新鲜猪肉，叉烧每天早上腌制一小时，脆皮烧肉则需要腌制2-3天，外皮够干、烧出来才会脆，都是师傅自己亲自烤的。📍良记烧腊38, Jalan Eko Botani 3/6, Taman Eko Botani,79100 Gelang Patah, Johor.🕥 10.30am-9pm（星期一至五）、10.30am-9pm（周末）</summary>
-    <category term="烧腊"/>
-    <category term="Eco Botanic"/>
-    <category term="柔佛新山"/>
-    <published>2026-12-31T19:52:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.8world.com/e-news/lu-yuan-chi-3386406</id>
-    <title>陆元琪跨年感性忆前夫袁惟仁，放下10年怨恨：宁可记得被疼爱的日子</title>
-    <updated>2026-12-31T10:38:19.375703+00:00</updated>
-    <author>
-      <name>vibes by 8world</name>
-    </author>
-    <content type="html"><![CDATA[<p>摘要：陆元琪在2026年最后一天发文，回顾与已故前夫袁惟仁的过往，坦言离婚后10年来心情复杂，今年送别对方后感触更深。
-</p>
-<p>陆元琪表示，如今已放下怨恨，比起记住不愉快，更愿意保留曾被疼爱的快乐回忆。
-</p>
-<p>陆元琪也透露家里接下来或有大变化，并感谢儿女体贴支持，期许2027年卸下压力、活出新的自己。
-</p>
-<p>本摘要由AI辅助生成，仅供参考
-</p>
-<hr/>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_lu_yuan_chi_john_yuan_01.jpeg%3Fitok%3DrtjbM1kj&q=75"/>
-</p>
-<p>（综合讯）陆元琪在2026年的最后一天发文，感性分享 送走已故前夫袁惟仁 的心情。她坦言10年前结束婚姻，一度五味杂陈，但如今只记得快乐的日子，心中的怨恨已经完全放下，她也向儿女致谢，期许2027年能活出新的自己。
-</p>
-<p>陆元琪今天（31日）在社媒帖文中提到和袁惟仁的过去，她写道：“10年前结束了那段不是不爱，但知道离开是唯一选择的婚姻”，而“今年也送祂去了另一个平行时空。”她坦言，心里五味杂陈了10年，尤其今年每天都被回忆和念头扰乱思绪，“如果不让自己忙碌，那就会陷入隐形的漩涡里。”
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_lu_yuan_chi_john_yuan_02.jpeg%3Fitok%3DbfdfcQlo&q=75"/>
-</p>
-<p>她表示，当天早上女儿出门祭拜爸爸，自己仍忍不住耳提面命交代该怎么做、该说些什么，“这种感觉非常之微妙，离都离了，这么多不开心也都发生过了，可是我怎么记着的都是快乐的……”但陆元琪也豁达地认为：“我觉得这样挺好的，与其怀抱着怨恨过余生，我宁可记得那些被疼爱的日子。”
-</p>
-<p>陆元琪透露，接下来家中可能会有“很大的变化”，但感谢儿女愿意支持她，“你们怕我过得太委屈辛苦，便从不把在外面遇到的困难告诉我，这让我很心疼……”期望在2027年解决所有压力与烦恼、专注当好妈妈，“2027，我一定能活出新的自己。祝福你们，在新的一年也都能丰盛结果。”
-</p>]]></content>
-    <link href="https://www.8world.com/e-news/lu-yuan-chi-3386406"/>
-    <summary>（综合讯）陆元琪在2026年的最后一天发文，感性分享送走已故前夫袁惟仁的心情。她坦言10年前结束婚姻，一度五味杂陈，但如今只记得快乐的日子，心中的怨恨已经完全放下，她也向儿女致谢，期许2027年能活出新的自己。陆元琪今天（31日）在社媒帖文中提到和袁惟仁的过去，她写道：“10年前结束了那段不是不爱，但知道离开是唯一选择的婚姻”，而“今年也送祂去了另一个平行时空。”她坦言，心里五味杂陈了10年，尤其今年每天都被回忆和念头扰乱思绪，“如果不让自己忙碌，那就会陷入隐形的漩涡里。”</summary>
-    <category term="陆元琪"/>
-    <category term="Lu Yuan Chi"/>
-    <category term="袁惟仁"/>
-    <category term="袁惟仁病逝"/>
-    <category term="John Yuan"/>
-    <published>2026-12-31T17:51:47+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.8world.com/e-news/anita-mui-3386346</id>
-    <title>梅艳芳骨灰遭窃5个月仍下落不明，歌迷求助张学友</title>
-    <updated>2026-12-31T10:01:49.855320+00:00</updated>
-    <author>
-      <name>vibes by 8world</name>
-    </author>
-    <content type="html"><![CDATA[<p>摘要：梅艳芳骨灰今年7月被发现于大屿山宝莲禅寺海会塔失窃，消息10月曝光后引发关注，至今已过5个月，骨灰仍未寻回。
-</p>
-<p>大屿山警区重案组持续调查，但案件暂无突破；早前“锁定嫌犯”说法后来证实出自AI生成视频，家属已澄清失实。
-</p>
-<p>歌迷会会长苏笑贞和前经理人王敏慧日前拜祭时表示失落，称未接获勒索电话，也未获警方新进展，也曾求助张学友，并盼事件早日水落石出。
-</p>
-<p>本摘要由AI辅助生成，仅供参考
-</p>
-<hr/>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_anita_mui_01.jpg.jpg%3Fitok%3DW7LGkccA&q=75"/>
-</p>
-<p>（综合讯）已故香港乐坛天后梅艳芳逝世23周年，然而她今年7月在大屿山宝莲禅寺海会塔的骨灰被发现遭盗走，资深电影人文隽一度 声称警方已锁定嫌犯 后又出现逆转，他承认自己没有查证消息真伪，有关内容竟来自AI生成视频，梅艳芳家属也紧急澄清，强调 消息“绝对是假的”。
-</p>
-<p>案件随后虽已交由大屿山警区重案组全力跟进调查，但从至今已过了5个月仍无任何结果，骨灰依旧下落不明。歌迷会会长苏笑贞和前经理人王敏慧昨天（30日）前往拜祭，坦言对案情无进展感到失落。
-</p>
-<p>综合港媒报道，歌迷在今年7月前往大屿山宝莲禅寺海会塔拜祭时，惊见门牌螺丝松脱、存放梅艳芳的骨灰甕不翼而飞，消息于10月曝光后震惊各界。尽管大屿山警区重案组介入追查，但截至12月底逝世23周年这天，事隔5个月案情依旧胶著。
-</p>
-<p>歌迷会会长苏笑贞受访时难掩失落：“大家心情都好不开心，很挂念，不知道是什么人、为什么要这样做。”她坦言至今并未收到任何索要金钱的勒索电话，也未获得警方的最新调查进度。她透露：“我也试过和张学友等人联络，研究用其他方法寻回骨灰，他就说既然已经交给警方处理，就应该由警方处理。”她祈愿事件能早日水落石出、寻回骨灰，让大家得以安心。
-</p>]]></content>
-    <link href="https://www.8world.com/e-news/anita-mui-3386346"/>
-    <summary>（综合讯）已故香港乐坛天后梅艳芳逝世23周年，然而她今年7月在大屿山宝莲禅寺海会塔的骨灰被发现遭盗走，资深电影人文隽一度声称警方已锁定嫌犯后又出现逆转，他承认自己没有查证消息真伪，有关内容竟来自AI生成视频，梅艳芳家属也紧急澄清，强调消息“绝对是假的”。案件随后虽已交由大屿山警区重案组全力跟进调查，但从至今已过了5个月仍无任何结果，骨灰依旧下落不明。歌迷会会长苏笑贞和前经理人王敏慧昨天（30日）前往拜祭，坦言对案情无进展感到失落。综合港媒报道，歌迷在今年7月前往大屿山宝莲禅寺海会塔拜祭时，惊见门牌螺丝松脱、存放梅艳芳的骨灰甕不翼而飞，消息于10月曝光后震惊各界。尽管大屿山警区重案组介入追查，但截至12月底逝世23周年这天，事隔5个月案情依旧胶著。歌迷会会长苏笑贞受访时难掩失落：“大家心情都好不开心，很挂念，不知道是什么人、为什么要这样做。”她坦言至今并未收到任何索要金钱的勒索电话，也未获得警方的最新调查进度。她透露：“我也试过和张学友等人联络，研究用其他方法寻回骨灰，他就说既然已经交给警方处理，就应该由警方处理。”她祈愿事件能早日水落石出、寻回骨灰，让大家得以安心。</summary>
-    <category term="梅艳芳"/>
-    <category term="Anita Mui"/>
-    <category term="张学友"/>
-    <category term="Jacky Cheung"/>
-    <published>2026-12-31T16:23:46+08:00</published>
-  </entry>
-  <entry>
     <id>https://www.8world.com/e-news/sun-chengxiao-3386336</id>
     <title>26岁男星服胆结石药后长期腹泻，竟查出肠息肉有癌变风险！</title>
     <updated>2026-12-31T10:01:49.855320+00:00</updated>
@@ -3536,93 +3168,6 @@
     <category term="于正"/>
     <category term="Yu Zheng"/>
     <published>2026-12-31T13:14:14+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.8world.com/e-news/sun-yi-wu-yize-3386121</id>
-    <title>“当小三，我不认！”孙怡晒对话截图自清，小10岁世界冠军吴宜泽也发声</title>
-    <updated>2026-12-31T10:01:49.855320+00:00</updated>
-    <author>
-      <name>vibes by 8world</name>
-    </author>
-    <content type="html"><![CDATA[<p>摘要：孙怡日前因与吴宜泽的绯闻，被卷入“小三”疑云；她发文否认介入感情，强调相关说法并非事实。
-</p>
-<p>孙怡表示，自己曾反复确认吴宜泽是单身，并晒出7月9日对话截图佐证；她也称两人已好几个月没有联系。
-</p>
-<p>对于另一名女子的爆料，孙怡认为对方同样被隐瞒，问题在于有人同时欺瞒多名女生。
-</p>
-<p>吴宜泽随后回应，呼吁外界依据完整事实理性看待，停止攻击与打扰，并称会认真面对此事。
-</p>
-<p>本摘要由AI辅助生成，仅供参考
-</p>
-<hr/>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_sun_yi_wu_yize_01.jpg.jpg%3Fitok%3DmZvKTQx1&q=75"/>
-</p>
-<p>（综合讯）33岁中国女星孙怡日前 被传热恋小10岁的桌球世界冠军吴宜泽 ，没想到，男方随后就遭爆劈腿、有正宫女友，也导致孙怡卷入小三疑云。对此，孙怡昨天（30日）发声澄清“当小三不是事实”，更公开与吴宜泽的对话截图自清，而吴宜泽也在不久后发文回应，表示会认真面对。
-</p>
-<p>孙怡在帖文中坦言，她在这几天看了每一条关于自己感情的讨论，决定亲自说清楚，“网传聊天纪录内容并不完整，不是全部真相。请允许我把话说全，当小三，不是事实，我不认。”她承认曾对吴宜泽有好感并聊过天，但从一开始就反覆确认对方是否单身，对方每次都回答得很干脆“是单身”。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_sun_yi_wu_yize_03.jpg.jpg%3Fitok%3DAPBQCeUG&q=75"/>
-</p>
-<p>孙怡也晒出7月9日的对话截图佐证，当时她问吴宜泽：“你有女朋友吗？”男方回“没有啊”、“妳不是问了”，她才放心表示：“那就行，别到时候抓小三抓到我了。”并表示自己继续与对方相处，“所以‘我知道他有女朋友还和他联系’，完全不是事实！另外，我和他已经好几个月没有任何联系了。”
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_sun_yi_wu_yize_02.jpg.jpeg%3Fitok%3DwTHbMO2Y&q=75"/>
-</p>
-<p>对于另一名女子的指控，孙怡表示自己也替对方感到难过，“她的生气、委屈和后来的爆发，都是因为她也是被瞒着的人。换作谁，都会很难过。”孙怡直言，自己和对方听到的说辞大概都是同一套，“真要说错，错在有人把我们几个女生都当成了傻子。”
-</p>
-<p>另一方面，吴宜泽也在稍早透过社媒发声，恳请外界以完整事实为依据理性看待，“不要仅凭片段化以及不实信息作出判断。”他也呼吁网友停止对他人进行猜测、攻击或打扰，强调“她们的个人隐私和正常生活都应该得到尊重。”
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_sun_yi_wu_yize_04.jpg.jpg%3Fitok%3DRHOaiFqv&q=75"/>
-</p>
-<p>吴宜泽表示，这段时间的讨论让他意识到，身为职业运动员，个人言行同样需要承担相应责任，承诺会认真面对这次事件，但并未对于感情状态和其中的争议做出详细解释。
-</p>]]></content>
-    <link href="https://www.8world.com/e-news/sun-yi-wu-yize-3386121"/>
-    <summary>（综合讯）33岁中国女星孙怡日前被传热恋小10岁的桌球世界冠军吴宜泽，没想到，男方随后就遭爆劈腿、有正宫女友，也导致孙怡卷入小三疑云。对此，孙怡昨天（30日）发声澄清“当小三不是事实”，更公开与吴宜泽的对话截图自清，而吴宜泽也在不久后发文回应，表示会认真面对。孙怡在帖文中坦言，她在这几天看了每一条关于自己感情的讨论，决定亲自说清楚，“网传聊天纪录内容并不完整，不是全部真相。请允许我把话说全，当小三，不是事实，我不认。”她承认曾对吴宜泽有好感并聊过天，但从一开始就反覆确认对方是否单身，对方每次都回答得很干脆“是单身”。</summary>
-    <category term="孙怡"/>
-    <category term="Sun Yi"/>
-    <category term="吴宜泽"/>
-    <published>2026-12-31T11:49:43+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.8world.com/music/joey-wee-original-song-to-feature-at-jiangsu-spring-festival-gala-and-hong-3386116</id>
-    <title>本地歌手黄绣惠原创歌曲《茶骨南洋》登江苏春晚！2月8日香港开唱</title>
-    <updated>2026-12-31T10:01:49.855320+00:00</updated>
-    <author>
-      <name>高明</name>
-    </author>
-    <content type="html"><![CDATA[<p>摘要：本地歌手黄绣惠宣布将于春节期间登上江苏省广播电视总台国际频道《诗韵国风》新春盛典国际春晚分会场，迎来演艺事业新进展。
-</p>
-<p>黄绣惠将携手Lina Music Studio的小提琴乐队演唱原创歌曲《茶骨南洋》，借作品展现中华文化与南洋风情交融的特色。
-</p>
-<p>黄绣惠希望通过这次国际舞台，让更多海内外观众认识她的音乐创作与新加坡独有的南洋文化。
-</p>
-<p>结束春晚演出后，黄绣惠将于2月8日在香港沙田潮语浸信会举行个人原创音乐会，与当地观众分享《茶》背后的创作心意。
-</p>
-<p>本摘要由AI辅助生成，仅供参考
-</p>
-<hr/>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_music_joey-wee-original-song-to-feature-at-jiangsu-spring-festival-gala-and-hong_kong-show-on-feb-8.jpeg%3Fitok%3Dy3HX-9PT&q=75"/>
-</p>
-<p align="center"><em>（图：艺人社交媒体）</em>
-</p>
-<p>本地歌手黄绣惠迎来演艺事业新喜讯！她昨天（30日）在社媒上难掩兴奋地宣布：“我要上春晚啦！”
-</p>
-<p>春节期间，她将携手Lina Music Studio的小提琴乐队，登上江苏省广播电视总台国际频道《诗韵国风》新春盛典国际春晚分会场，演唱原创歌曲 《茶骨南洋》 。
-</p>
-<p>她在帖文中表示，能够获得这次演出机会深感荣幸，也希望借着原创作品，让世界各地的华人听见来自南洋的声音，感受中华文化底蕴与南洋风情交融的独特韵味。
-</p>
-<p>《茶》以“茶”为文化意象，结合南洋地域特色的创作构思，令人期待她如何将熟悉的文化情怀转化为具有地方色彩的音乐表达。而小提琴乐队的加入，更将以悠扬细腻的音色为歌曲增添层次，碰撞出别样的舞台魅力。 对本地歌手而言，能在国际春晚舞台唱响原创作品是难得的曝光机会。黄绣惠也希望借此让更多海内外观众认识她的音乐创作，以及新加坡独有的南洋文化特色。
-</p>
-<p>而在登上春晚后，她又将马不停蹄地于2月8日（大年初三），在香港沙田潮语浸信会举办个人原创音乐会。
-</p>
-<p>她特别邀请身在香港的朋友到场支持，希望能亲自为当地观众献唱《茶》，分享这首原创歌曲背后的音乐心意，并表示接下来会认真练歌、做好准备，期待现场与大家见面。
-</p>]]></content>
-    <link href="https://www.8world.com/music/joey-wee-original-song-to-feature-at-jiangsu-spring-festival-gala-and-hong-3386116"/>
-    <summary>本地歌手黄绣惠迎来演艺事业新喜讯！她昨天（30日）在社媒上难掩兴奋地宣布：“我要上春晚啦！”春节期间，她将携手Lina Music Studio的小提琴乐队，登上江苏省广播电视总台国际频道《诗韵国风》新春盛典国际春晚分会场，演唱原创歌曲《茶骨南洋》。她在帖文中表示，能够获得这次演出机会深感荣幸，也希望借着原创作品，让世界各地的华人听见来自南洋的声音，感受中华文化底蕴与南洋风情交融的独特韵味。《茶》以“茶”为文化意象，结合南洋地域特色的创作构思，令人期待她如何将熟悉的文化情怀转化为具有地方色彩的音乐表达。而小提琴乐队的加入，更将以悠扬细腻的音色为歌曲增添层次，碰撞出别样的舞台魅力。对本地歌手而言，能在国际春晚舞台唱响原创作品是难得的曝光机会。黄绣惠也希望借此让更多海内外观众认识她的音乐创作，以及新加坡独有的南洋文化特色。</summary>
-    <category term="黄绣惠"/>
-    <category term="Joey Wee"/>
-    <published>2026-12-31T11:38:21+08:00</published>
   </entry>
   <entry>
     <id>https://www.8world.com/music/hazelle-teo-3383476</id>
@@ -3886,45 +3431,46 @@
     <published>2026-12-29T18:22:09+08:00</published>
   </entry>
   <entry>
-    <id>https://www.8world.com/movies-shows/ai-dramas-empty-hengdian-as-80-percent-of-actors-face-job-loss-3383801</id>
-    <title>AI短剧冲击太大！横店沦为“空店”，中国八成演员恐失业</title>
-    <updated>2026-12-31T07:43:40.142984+00:00</updated>
+    <id>https://www.8world.com/music/joey-wee-original-song-to-feature-at-jiangsu-spring-festival-gala-and-hong-3386116</id>
+    <title>本地歌手黄绣惠原创歌曲《茶骨南洋》登江苏春晚！2月8日香港开唱</title>
+    <updated>2026-12-31T10:01:49.855320+00:00</updated>
     <author>
-      <name>vibes by 8world</name>
+      <name>高明</name>
     </author>
-    <content type="html"><![CDATA[<p>摘要：中国影视行业持续低迷，2024年电影总票房较前一年下跌超过两成；2025年虽靠《哪吒2》带动回升，但整体投资仍趋保守。
+    <content type="html"><![CDATA[<p>摘要：本地歌手黄绣惠宣布将于春节期间登上江苏省广播电视总台国际频道《诗韵国风》新春盛典国际春晚分会场，迎来演艺事业新进展。
 </p>
-<p>电视剧市场同步收缩，2026年首季四大平台公开开机长剧仅28部，较两年前同期53部大减，中阶演员与基层幕后人员首当其冲。
+<p>黄绣惠将携手Lina Music Studio的小提琴乐队演唱原创歌曲《茶骨南洋》，借作品展现中华文化与南洋风情交融的特色。
 </p>
-<p>横店剧组明显减少，演员等戏情况增多；同时AI短剧快速扩张，2026年首季上线短剧逾95%为AI制作，进一步挤压真人演员和临时演员工作机会。
+<p>黄绣惠希望通过这次国际舞台，让更多海内外观众认识她的音乐创作与新加坡独有的南洋文化。
+</p>
+<p>结束春晚演出后，黄绣惠将于2月8日在香港沙田潮语浸信会举行个人原创音乐会，与当地观众分享《茶》背后的创作心意。
 </p>
 <p>本摘要由AI辅助生成，仅供参考
 </p>
 <hr/>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_e-news_ai-dramas-empty-hengdian-as-80-percent-of-actors-face-job-loss.jpeg%3Fitok%3D1T-sYJEz&q=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"/>
 </p>
-<p align="center"><em>横店昔日的热闹已不复存。（图：互联网）</em>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_music_joey-wee-original-song-to-feature-at-jiangsu-spring-festival-gala-and-hong_kong-show-on-feb-8.jpeg%3Fitok%3Dy3HX-9PT&q=75"/>
 </p>
-<p>（综合讯）中国影视行业近年持续低迷，电影市场、电视剧制作量双双下滑，昔日被视为演员造梦地的横店影视城，如今也传出剧组大幅减少进驻，甚至出现无戏可拍的情况。业内人士更担忧，未来可能有近八成演员失去工作机会。
+<p align="center"><em>（图：艺人社交媒体）</em>
 </p>
-<p>据报道，中国电影市场自2023年起持续走弱，2024年总票房较前一年下跌超过两成。2025年虽然回升，但主要依靠《哪吒2》的票房表现支撑，其他高成本电影接连失利，让投资方变得更加谨慎。
+<p>本地歌手黄绣惠迎来演艺事业新喜讯！她昨天（30日）在社媒上难掩兴奋地宣布：“我要上春晚啦！”
 </p>
-<p>电视剧市场同样面临寒冬。2026年首季，腾讯、爱奇艺、优酷及芒果TV四大平台公开开机的长剧仅28部，相比两年前同期的53部几乎腰斩。制作成本不断缩减，中阶演员及幕后基层工作人员首当其冲。
+<p>春节期间，她将携手Lina Music Studio的小提琴乐队，登上江苏省广播电视总台国际频道《诗韵国风》新春盛典国际春晚分会场，演唱原创歌曲 《茶骨南洋》 。
 </p>
-<p>曾经聚集大量剧组与演员的横店，如今也不复往日热闹。有临时演员透露，拍摄团队明显减少，不少演员只能等待工作机会。随着直屏短剧兴起，横店甚至被戏称为“竖店”，如今更被形容为“空店”。
+<p>她在帖文中表示，能够获得这次演出机会深感荣幸，也希望借着原创作品，让世界各地的华人听见来自南洋的声音，感受中华文化底蕴与南洋风情交融的独特韵味。
 </p>
-<p>更大的冲击来自AI技术。报道引述中国网络视听协会数据称，2026年首季上线的12.8万部短剧中，有12.2万部由AI制作，占比超过95%；真人短剧开机量则同比暴跌75%。有演员无奈表示，部分拍摄现场已大量使用AI背景，真人只需露面说几句台词，连临时演员的需求也大幅减少。
+<p>《茶》以“茶”为文化意象，结合南洋地域特色的创作构思，令人期待她如何将熟悉的文化情怀转化为具有地方色彩的音乐表达。而小提琴乐队的加入，更将以悠扬细腻的音色为歌曲增添层次，碰撞出别样的舞台魅力。 对本地歌手而言，能在国际春晚舞台唱响原创作品是难得的曝光机会。黄绣惠也希望借此让更多海内外观众认识她的音乐创作，以及新加坡独有的南洋文化特色。
 </p>
-<p>从影视制作缩减到AI技术取代部分工作，中国演艺行业正面临严峻挑战，许多演员与幕后人员的生计也因此受到影响。
+<p>而在登上春晚后，她又将马不停蹄地于2月8日（大年初三），在香港沙田潮语浸信会举办个人原创音乐会。
+</p>
+<p>她特别邀请身在香港的朋友到场支持，希望能亲自为当地观众献唱《茶》，分享这首原创歌曲背后的音乐心意，并表示接下来会认真练歌、做好准备，期待现场与大家见面。
 </p>]]></content>
-    <link href="https://www.8world.com/movies-shows/ai-dramas-empty-hengdian-as-80-percent-of-actors-face-job-loss-3383801"/>
-    <summary>（综合讯）中国影视行业近年持续低迷，电影市场、电视剧制作量双双下滑，昔日被视为演员造梦地的横店影视城，如今也传出剧组大幅减少进驻，甚至出现无戏可拍的情况。业内人士更担忧，未来可能有近八成演员失去工作机会。据报道，中国电影市场自2023年起持续走弱，2024年总票房较前一年下跌超过两成。2025年虽然回升，但主要依靠《哪吒2》的票房表现支撑，其他高成本电影接连失利，让投资方变得更加谨慎。电视剧市场同样面临寒冬。2026年首季，腾讯、爱奇艺、优酷及芒果TV四大平台公开开机的长剧仅28部，相比两年前同期的53部几乎腰斩。制作成本不断缩减，中阶演员及幕后基层工作人员首当其冲。曾经聚集大量剧组与演员的横店，如今也不复往日热闹。有临时演员透露，拍摄团队明显减少，不少演员只能等待工作机会。随着直屏短剧兴起，横店甚至被戏称为“竖店”，如今更被形容为“空店”。更大的冲击来自AI技术。报道引述中国网络视听协会数据称，2026年首季上线的12.8万部短剧中，有12.2万部由AI制作，占比超过95%；真人短剧开机量则同比暴跌75%。有演员无奈表示，部分拍摄现场已大量使用AI背景，真人只需露面说几句台词，连临时演员的需求也大幅减少。从影视制作缩减到AI技术取代部分工作，中国演艺行业正面临严峻挑战，许多演员与幕后人员的生计也因此受到影响。</summary>
-    <category term="中国娱乐圈"/>
-    <category term="中国演艺圈"/>
-    <category term="艺人失业"/>
-    <category term="AI短剧"/>
-    <category term="横店"/>
-    <published>2026-12-29T17:02:18+08:00</published>
+    <link href="https://www.8world.com/music/joey-wee-original-song-to-feature-at-jiangsu-spring-festival-gala-and-hong-3386116"/>
+    <summary>本地歌手黄绣惠迎来演艺事业新喜讯！她昨天（30日）在社媒上难掩兴奋地宣布：“我要上春晚啦！”春节期间，她将携手Lina Music Studio的小提琴乐队，登上江苏省广播电视总台国际频道《诗韵国风》新春盛典国际春晚分会场，演唱原创歌曲《茶骨南洋》。她在帖文中表示，能够获得这次演出机会深感荣幸，也希望借着原创作品，让世界各地的华人听见来自南洋的声音，感受中华文化底蕴与南洋风情交融的独特韵味。《茶》以“茶”为文化意象，结合南洋地域特色的创作构思，令人期待她如何将熟悉的文化情怀转化为具有地方色彩的音乐表达。而小提琴乐队的加入，更将以悠扬细腻的音色为歌曲增添层次，碰撞出别样的舞台魅力。对本地歌手而言，能在国际春晚舞台唱响原创作品是难得的曝光机会。黄绣惠也希望借此让更多海内外观众认识她的音乐创作，以及新加坡独有的南洋文化特色。</summary>
+    <category term="黄绣惠"/>
+    <category term="Joey Wee"/>
+    <published>2026-12-31T11:38:21+08:00</published>
   </entry>
   <entry>
     <id>https://www.8world.com/music/jay-chou-amit-surprise-new-songs-released-dec-30-3384536</id>
@@ -4584,6 +4130,86 @@
     <category term="Sanrio"/>
     <category term="圣诞2026"/>
     <published>2026-12-24T10:42:13+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.8world.com/people/boon-hui-lu-3385891</id>
+    <title>成为独立歌手后想“穿辣一点”，文慧如还想解锁唱跳技能！</title>
+    <updated>2026-12-31T13:03:40.099451+00:00</updated>
+    <author>
+      <name>林家豪</name>
+    </author>
+    <content type="html"><![CDATA[<p>摘要：文慧如成为独立歌手后更敢突破，想尝试较性感造型，也希望挑战R&B、舞曲和唱跳路线；她表示老公张暐弘对此相当支持。
+</p>
+<p>文慧如借新歌《万人迷》鼓励大家肯定自我，不必依赖外界认同；面对网络评论时，她最在意专业意见，并持续调整心态。
+</p>
+<p>文慧如目前希望尽量每个月推出一首新歌，与歌迷保持联系；她也透露夫妻靠沟通和散步维系感情，婚后相处变化不大。
+</p>
+<p>文慧如曾跨界演戏，虽觉得拍摄节奏辛苦，但仍认可演戏的成就感；若遇到喜欢的角色或好剧本，她不排斥再接戏。
+</p>
+<p>本摘要由AI辅助生成，仅供参考
+</p>
+<hr/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"/>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_boonhuilu_01.jpeg%3Fitok%3D4rqKYs-Z&q=75"/>
+</p>
+<p align="center"><em>（摄影：林家豪）</em>
+</p>
+<p>定居台湾的本地歌手文慧如成为独立歌手后，勇于突破过去的框架，除了想在造型上展现更性感的一面，未来也想挑战唱跳。
+</p>
+<p>文慧如接受vibes专访时透露，有些过去不能做的事情，如今终于可以放胆尝试。她笑说：“就是穿辣一点！但我觉得服装这方面有更多的自由度。”
+</p>
+<p>她认为，独立歌手也必须逐渐建立自己的审美、想法和观点。“当然今天想穿什么就穿什么，但也要经得起大家觉得我穿得好不好看，所以还是有主观和客观的东西在互相做平衡。”
+</p>
+<p>至于老公会不会介意她穿得性感？文慧如表示，另一半在这方面相当开明，“只要是我觉得有自信的东西，我穿得很舒服或者开心，其实他基本上都不会有什么意见。”
+</p>
+<p>拥有一颗摇滚魂的文慧如发现，R&B和舞曲是自己鲜少涉猎的音乐类型，希望未来有机会尝试。
+</p>
+<p>是否有信心挑战唱跳，成为下一个 蔡依林 ？她笑言：“蔡依林是没办法啦，但是我心目中自己的蔡依林是可以的，达到我自己的标准就可以了。”
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_boonhuilu_02.jpg%3Fitok%3Degr-OJoD&q=75"/>
+</p>
+<p align="center"><em>（图：文慧如FB）</em>
+</p>
+<p>文慧如早前推出新歌《万人迷》，希望借此鼓励大家找回自我价值，不必依赖他人的喜爱和肯定，成为自己最忠实的歌迷和影迷。
+</p>
+<p>她笑称自己顶多算是“百人迷”或“千人迷”，不敢自称万人迷。“出道那么久，我慢慢学习自洽，找到自己有自信的地方，然后更勇于把自己喜欢、有自信的事情表现出来。”
+</p>
+<p>早年凭翻唱视频走红，文慧如也曾被突如其来的网络评论吓到，如今已逐渐调整好心态。
+</p>
+<p>“我是一个很理智的人，如果他说我是丑八怪，我反而不会理他。但如果这个人给很专业的意见，觉得文慧如不适合某种曲风，我就会很走心。”
+</p>
+<p>现阶段，文慧如给自己定下尽量每个月推出一首新歌的目标，希望持续以作品与歌迷保持联系。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_boonhuilu_03.jpg%3Fitok%3D59qEi245&q=75"/>
+</p>
+<p>与音乐制作人老公张暐弘从大学时期就相识，文慧如坦言，婚前婚后的生活模式和习惯并没有太大改变，笑称两人的相处“十年如一日”。
+</p>
+<p>除了多沟通、互相理解，她也推荐情侣一起散步。“我觉得这个过程又健康，而且我们在一起，可以分享很多有兴趣的事情。我觉得这是一个蛮好的活动。”
+</p>
+<p>夫妻相处的生活点滴偶尔也会成为她的创作灵感，身边朋友的故事、新闻事件，同样是她汲取创作养分的来源。
+</p>
+<p>在台北生活多年，文慧如已建立自己的朋友圈和支持网络，目前经常在新加坡和台湾两地往返。
+</p>
+<p>不过，台湾定时收垃圾的方式仍让她感到不便，工作时一旦错过垃圾车，就得再等上一两天。十分怕冷的她，每逢冬天也格外向往新加坡温暖的天气。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_boonhuilu_04.jpg%3Fitok%3D8QFL4DoL&q=75"/>
+</p>
+<p>曾尝试跨界演戏的文慧如，亲身体验过演员与歌手截然不同的工作节奏。
+</p>
+<p>她笑说：“后来发现演戏真的好累！你看我们唱歌，上台唱20分钟就下台了。可是演戏，5am就要化妆，然后可能一直待到7pm才能结束，我真的很敬佩我身边的演员朋友。”
+</p>
+<p>虽然拍摄过程辛苦，但与剧组人员共同完成一部作品，也让她体会到演戏独有的乐趣。
+</p>
+<p>“我觉得演好一个角色，会让你很有满足感，因为大家一起努力，会有那种革命情感。”
+</p>
+<p>文慧如对戏剧发展仍持开放态度。“如果有好的剧本，或者是我自己很喜欢、想尝试的角色，我也不排斥去演戏。”
+</p>]]></content>
+    <link href="https://www.8world.com/people/boon-hui-lu-3385891"/>
+    <summary><![CDATA[定居台湾的本地歌手文慧如成为独立歌手后，勇于突破过去的框架，除了想在造型上展现更性感的一面，未来也想挑战唱跳。文慧如接受vibes专访时透露，有些过去不能做的事情，如今终于可以放胆尝试。她笑说：“就是穿辣一点！但我觉得服装这方面有更多的自由度。”她认为，独立歌手也必须逐渐建立自己的审美、想法和观点。“当然今天想穿什么就穿什么，但也要经得起大家觉得我穿得好不好看，所以还是有主观和客观的东西在互相做平衡。”至于老公会不会介意她穿得性感？文慧如表示，另一半在这方面相当开明，“只要是我觉得有自信的东西，我穿得很舒服或者开心，其实他基本上都不会有什么意见。”拥有一颗摇滚魂的文慧如发现，R&B和舞曲是自己鲜少涉猎的音乐类型，希望未来有机会尝试。是否有信心挑战唱跳，成为下一个蔡依林？她笑言：“蔡依林是没办法啦，但是我心目中自己的蔡依林是可以的，达到我自己的标准就可以了。”]]></summary>
+    <category term="文慧如"/>
+    <category term="Boon Hui Lu"/>
+    <published>2026-12-30T23:27:31+08:00</published>
   </entry>
   <entry>
     <id>https://www.8world.com/people/ivy-lee-3373671</id>

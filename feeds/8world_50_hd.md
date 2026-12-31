@@ -30,6 +30,12 @@
 
 *2026-12-31 19:37｜8world*
 
+摘要：[x] 简体 繁体
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fmarina_bay_crowd_update_2.jpeg%3Fitok%3DsHTrQEAE&q=75"></div>
 
 警方已封闭金禧桥、鱼尾狮海滨和富丽敦一号三个区域。（图：Facebook/新加坡警察部队）
@@ -418,10 +424,6 @@
 
 *2026-12-31 16:47｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fimage_0.png%3Fitok%3DmobGHaE2&q=75"></div>
-
-黄循财总理发表新年献词。(视频截图：数码发展及新闻部)
-
 我国面对的网络安全威胁日益严峻。黄循财总理表示，政府正调动一切可用资源，全力应对网络威胁，包括加强我国关键基础设施的网络防御，以及协助本地企业和机构尽快消除系统中的安全隐患。
 
 黄总理发表2027年新年献词时指出，近几个月来，全球各地的网络攻击事件激增，新加坡也不例外。单是12月发生的网络安全事件，就比此前四个月的总和还要多。
@@ -643,8 +645,6 @@ Julie也分享，今年首次选择到加冷汇跨年，也是因为这里的庆
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F22%2Fgrab_20261022_105659_742_0.jpg%3Fitok%3DTPCDuJlO&q=75"></div>
 
 我国医疗领域接连遭受网络攻击，保健卫生部长王乙康透露，已有机构接获勒索要求。他预计，部分个人资料会在网上流传，呼吁公众提高警惕，提防诈骗，切勿转发外泄的个人资料。
 
@@ -1096,10 +1096,6 @@ Julie也分享，今年首次选择到加冷汇跨年，也是因为这里的庆
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F2026-12-31t081635z_1788156830_rc2wipam8usl_rtrmadp_3_turkey-accident.jpg%3Fitok%3DGKo5LxW7&q=75"></div>
-
-无人机航拍画面显示，一辆旅游巴士在土耳其东部埃尔祖鲁姆省（Erzurum）翻落悬崖后的情景。（图：路透社/伊赫拉斯通讯社）
-
 土耳其一辆旅游巴士在公路失控翻覆，造成至少23人死亡，另外25人受伤。
 
 法新社报道，土耳其内政部长奇夫奇（Mustafa Ciftci）在X社交平台发文说，事故发生在土耳其东部埃尔祖鲁姆（Erzurum）。
@@ -1241,8 +1237,6 @@ Meta四个月前也达成类似的和解。目前全球已有超过20个国家�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fap26352391340193.jpg%3Fitok%3D2or2pk4u&q=75"></div><p align="center"><em>比亚迪位于北京的门店。（图：美联社）</em></p>
 
 美国总统特朗普签署法案，禁止中国汽车进入美国市场，禁令将至少持续到2042年。
 

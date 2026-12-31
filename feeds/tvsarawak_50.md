@@ -106,30 +106,6 @@
 
 
 ---
-### Empat ditahan dalam Ops Tapis Khas di Limbang
-
-*2026-12-30 12:47｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-32.png&q=75"></div>
-
-LIMBANG, 30 Dis: Empat individu termasuk seorang wanita ditahan, manakala satu gram dadah jenis syabu dirampas menerusi Ops Tapis Khas di sekitar daerah ini dari 27 hingga 29 Disember lalu.
-
-Ketua Polis Daerah Limbang, Superintendan Parum Niot, berkata tiga daripada individu terbabit membabitkan dua lelaki tempatan dan seorang wanita disiasat mengikut Seksyen 12(2) Akta Dadah Berbahaya (ADB) 1952 kerana disyaki memiliki dadah.
-
-“Seorang lagi lelaki tempatan pula ditahan mengikut Seksyen 15(1)(a) akta sama kerana disyaki menggunakan dadah berbahaya tanpa kebenaran.
-
-“Polis turut merampas satu gram dadah jenis Methamphetamine atau syabu yang dianggarkan bernilai RM100,” katanya dalam kenyataan hari ini.
-
-Beliau berkata, dadah yang dirampas itu dianggarkan boleh digunakan oleh tujuh penagih.
-
-Katanya, operasi selama tiga hari yang dilaksanakan Bahagian Siasatan Jenayah Narkotik, Ibu Pejabat Polis Daerah (IPD) Limbang itu adalah hasil risikan berterusan polis serta kerjasama orang awam dalam menyalurkan maklumat berkaitan kegiatan dadah.
-
-Orang ramai yang mempunyai maklumat berkaitan kegiatan dadah diminta menghubungi IPD Limbang di talian 085-211466 atau talian hotline Jabatan Siasatan Jenayah Narkotik (JSJN) Sarawak di 017-5929211 yang beroperasi 24 jam.
-
-Parum turut menegaskan bahawa polis tidak akan berkompromi dengan mana-mana pihak yang terbabit dalam kegiatan pengedaran dan penyalahgunaan dadah.
-
-
----
 ### UMNO dakwa rombakan Kabinet bercanggah titah Agong, buat keputusan muktamad 9 Januari ini
 
 *2026-12-30 16:30｜更新：2026-12-31 02:32｜TVS*
@@ -188,65 +164,93 @@ Namun, kedudukan 0-0 kekal hingga wisel penamat menyaksikan kedua-dua pasukan ma
 
 
 ---
-### Majlis Perbandaran Sibu laksana sistem parkir digital sepenuhnya mulai 1 Januari 2027
+### Penyudah tumpul punca Kuching City gagal raih kemenangan
 
-*2026-12-30 12:43｜TVS*
+*2026-12-30 23:15｜更新：2026-12-31 02:17｜Zai Fradaus*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-31-1.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FPvBgCcoWKTM%2Fhqdefault.jpg&q=75"></div>
 
-SIBU, 30 Dis: Majlis Perbandaran Sibu (MPS) akan melaksanakan sistem parkir digital sepenuhnya menerusi aplikasi SMC Cares berkuatkuasa 1 Januari 2027.
+KUCHING, 31 Dis: Ketumpulan penyudah dikenal pasti sebagai punca Kuching City FC (KCFC) gagal meraih kemenangan ketika melayan kunjungan Penang FC dalam aksi Liga Super yang berkesudahan seri tanpa jaringan, malam tadi.
 
-MPS dalam kenyataan memaklumkan bahawa 31 Disember 2026 merupakan hari terakhir penggunaan kupon parkir fizikal sebelum peralihan sepenuhnya kepada sistem digital.
+Ketua Jurulatih KCFC, Aidil Sharin Sahak berkata, pasukannya sepatutnya mampu menjaringkan sekurang-kurangnya satu atau dua gol pada separuh masa pertama berdasarkan peluang yang dicipta.
 
-Selain itu, penebusan kupon parkir fizikal kepada kredit dalam aplikasi SMC Cares juga hanya dibenarkan sehingga 31 Disember 2026.
+“Pada separuh masa pertama, kami sepatutnya menyudahkan sekurang-kurangnya satu atau dua peluang, tetapi kami tidak cukup tajam di hadapan gol,” katanya pada sidang media selepas perlawanan di Stadium Taha Ariffin, di sini, malam tadi.
 
-“Mulai 1 Januari 2027, semua kupon parkir akan beralih sepenuhnya kepada sistem digital menerusi aplikasi SMC Cares,” menurut kenyataan itu.
+Menurutnya, tugas memburu jaringan menjadi lebih sukar pada separuh masa kedua apabila Penang FC memperketatkan benteng pertahanan, sekali gus mengehadkan ruang serangan tuan rumah.
 
-Dalam pada itu, MPS turut memaklumkan bahawa pemberian diskaun 50 peratus bagi Notis Kompaun Lebih Masa Parkir (OPN) tidak lagi ditawarkan mulai 1 Januari 2027.
+Bagaimanapun, Aidil berpuas hati dengan disiplin dan komitmen ditampilkan pemainnya sehingga berjaya menamatkan perlawanan tanpa dibolosi.
 
-Sehubungan itu, orang ramai digalakkan membuat persediaan sewajarnya serta membiasakan diri dengan penggunaan aplikasi SMC Cares bagi memastikan kelancaran peralihan kepada sistem parkir digital.
+“Saya menghargai usaha mereka. Bukan sahaja penjaga gol dan pemain pertahanan, tetapi keseluruhan pasukan bertahan dengan baik.
 
-MPS turut merakamkan penghargaan atas kerjasama dan sokongan berterusan orang ramai terhadap pelaksanaan sistem berkenaan. -TVS
+“Mereka yang diturunkan turut mengikuti perancangan permainan dan itu antara perkara positif yang boleh kita lihat,” katanya.
+
+Mengulas persiapan menghadapi Kuala Lumpur pada 9 Januari depan, Aidil berkata tempoh rehat akan dimanfaatkan untuk memulihkan kecergasan pemain sebelum kembali menjalani latihan.
+
+Beliau turut memberi penekanan terhadap aspek keserasian dan semangat berpasukan dalam menghadapi baki saingan liga.
+
+Sementara itu, Ketua Jurulatih Penang FC, Victor Andrag menyifatkan keputusan seri berkenaan sebagai satu mata berharga selepas pasukannya gagal mengutip sebarang mata dalam tiga perlawanan terdahulu di laman sendiri.
+
+“Disiplin pemain dalam menangani asakan lawan membolehkan kami pulang dengan satu mata.
+
+“Selepas tiga perlawanan di laman sendiri yang menyaksikan kami gagal mengutip mata, bukan mudah untuk bangkit, namun saya bersyukur pemain menunjukkan komitmen yang tinggi hari ini,” katanya.
+
+Victor berkata, strategi menutup ruang di bahagian tengah berjaya mengekang gerakan serangan KCFC, namun mengakui kelemahan penyudah masih perlu diperbaiki.
+
+Beliau turut memaklumkan pihaknya sedang meneliti kemungkinan membawa masuk pemain baharu, khususnya di bahagian serangan, dalam usaha mencapai sasaran menamatkan saingan liga dalam kelompok 10 terbaik.
+
+“Berdasarkan perlawanan tadi (malam tadi), penyudah sememangnya antara kelemahan kami, namun, saya menghargai komitmen pemain dalam mencipta ruang dan menjalankan tugasan masing-masing,” katanya. – TVS
 
 
 ---
-### Festival Tahun Baharu 2027 tarik pengunjung tempatan, antarabangsa
+### Harga RON97, RON95 tanpa subsidi dan diesel kekal hingga 6 Jan
 
-*2026-12-30 12:35｜Vivie Emirza*
+*2026-12-30 13:00｜Bernama*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-33-1.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F06%2Fstand-with-hoses-for-refueling-cars-at-a-gas-stati-2026-03-19-22-09-34-utc.jpg&q=75"></div>
 
-KUALA LUMPUR, 30 Dis: Festival Tahun Baharu 2027 di Dataran Merdeka, di sini, mula menarik kehadiran pengunjung tempatan dan antarabangsa pada hari pertama penganjurannya hari ini.
+KUALA LUMPUR, 30 Dis: Harga runcit petrol RON97, RON95 tanpa subsidi dan diesel tanpa subsidi kekal masing-masing pada RM3.70, RM3.37 dan RM4.22 seliter bagi tempoh 31 Dis ini hingga 6 Jan 2027.
 
-Tinjauan TVS mendapati festival bertemakan ‘Semangat Malaysia’ itu menyaksikan ia menawarkan pelbagai pengisian merangkumi seni, budaya, makanan dan permainan tradisional yang mencerminkan kepelbagaian masyarakat di negara ini.
+Kementerian Kewangan (MOF) dalam kenyataan hari ini memaklumkan harga berkenaan ditetapkan berdasarkan formula Mekanisme Harga Automatik (APM).
 
-Bagi pasangan suami isteri yang juga penjawat awam, Aien Rasidi dan Muhammad Hasri, kepelbagaian makanan dari seluruh negara menjadi antara tarikan utama festival berkenaan.
+Menurut MOF, sepanjang tempoh pengiraan APM, harga petrol serantau meningkat sedikit manakala harga diesel menyederhana susulan peningkatan stok produk petroleum pertengahan.
 
-“Saya teruja melihat pelbagai pilihan makanan dari seluruh negeri di Malaysia. Memang menarik, cuma tidak mungkin dapat mencuba semuanya.
+“Harga minyak mentah Brent turut mengalami turun naik dipengaruhi perkembangan bekalan global dan risiko gangguan penghantaran petroleum. Ketidaktentuan geopolitik yang berterusan dijangka mempengaruhi pergerakan harga petroleum dunia pada awal 2027,” menurut kenyataan itu.
 
-“Jadi, saya ambil peluang untuk merasa sedikit daripada setiap hidangan,” kata Aien ketika ditemui TVS di festival itu di sini, hari ini.
+Sementara itu, MOF memaklumkan kerajaan terus menyalurkan subsidi bahan api bersasar bagi melindungi pengguna yang layak daripada kesan turun naik harga petroleum global.
 
-Muhammad Hasri pula melihat penganjuran festival itu sebagai platform untuk memperkenalkan identiti dan budaya Malaysia kepada pengunjung, khususnya pelancong antarabangsa.
+Menurut kementerian itu, kerajaan menanggung subsidi RON95 sebanyak RM1.38 seliter menerusi program BUDI MADANI RON95 (BUDI95), bersamaan 41 peratus daripada harga tanpa subsidi.
 
-“Saya gembira dan bangga melihat seni serta budaya kita diperkenalkan kepada pelancong menerusi festival ini. Secara tidak langsung, mereka dapat mengenali identiti dan warisan budaya Malaysia dengan lebih dekat,” katanya.
+“Bagi BUDI Diesel, subsidi berjumlah RM2.12 seliter, bersamaan 50 peratus daripada harga tanpa subsidi. Pengguna yang layak boleh membeli RON95 atau diesel bersubsidi melalui BUDI95 atau BUDI Diesel menggunakan MyKad, tertakluk pada had kelayakan bulanan,” menurut kenyataan itu.
 
-Aien dan Muhammad Hasri berharap festival berkenaan dapat diteruskan pada setiap tahun sebagai platform memeriahkan sambutan tahun baharu serta memperkenalkan kepelbagaian budaya Malaysia kepada pengunjung antarabangsa.
+Selain itu, harga diesel bersubsidi menerusi Sistem Kawalan Diesel Bersubsidi (SKDS) ditetapkan pada RM2.15 seliter, manakala harga petrol menerusi Sistem Kawalan Petrol Bersubsidi (SKPS) ialah RM2.05 seliter.
 
-Sementara itu, Zainor Zailani, yang berasal dari Sarawak, turut menyambut baik penganjuran festival itu dan menyifatkan pengalaman mengunjunginya sebagai sesuatu yang menyeronokkan.
+MOF memaklumkan kerajaan MADANI akan terus melindungi rakyat dan perniagaan daripada kesan turun naik harga melalui subsidi bahan api bersasar, selain memastikan bekalan bahan api negara kekal mencukupi.
 
-Menurutnya, kepelbagaian aktiviti yang disediakan, termasuk permainan tradisional, turut menggambarkan keharmonian masyarakat di Malaysia.
+Menerusi Belanjawan 2027, subsidi bahan api dijangka berjumlah kira-kira RM40 bilion.-TVS
 
-“Saya berasa seronok melihat kehadiran pengunjung, termasuk pelancong dari luar negara. Sebagai rakyat Malaysia, kita berasa bangga dan gembira apabila budaya negara diperkenalkan kepada mereka.
 
-“Pelbagai aktiviti dan permainan tradisional yang diketengahkan ini menunjukkan bahawa masyarakat Malaysia hidup dalam suasana harmoni meskipun mempunyai latar belakang budaya yang berbeza,” katanya.
+---
+### Jambatan kayu siap dibaik pulih, bantu lancarkan aliran air
 
-Festival itu turut menarik perhatian dua beradik dari China, Linyan Diao dan Linyue Diao, yang sedang melanjutkan pengajian di universiti tempatan.
+*2026-12-31 04:18｜TVS*
 
-Berkongsi pengalaman mereka kepada TVS, kedua-duanya menyifatkan kepelbagaian budaya di Malaysia sebagai peluang untuk masyarakat saling mengenali dan berkongsi warisan masing-masing.
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-82.jpg&q=75"></div>
 
-“Kepelbagaian budaya ini memberi peluang kepada masyarakat untuk saling berkongsi dan mengenali budaya antara satu sama lain,” kata salah seorang daripada mereka.
+SIBU, 31 Dis: Kerja-kerja membaik pulih sebuah jambatan kayu di kawasan Bawang Assan telah siap dilaksanakan bagi menangani masalah struktur jambatan serta menambah baik sistem perparitan di kawasan berkenaan.
 
-Festival yang berlangsung selama lima hari itu bukan sahaja menawarkan pengisian sempena sambutan tahun baharu, malah menjadi wadah untuk meraikan kepelbagaian budaya dan memperlihatkan keharmonian masyarakat Malaysia kepada pengunjung tempatan serta antarabangsa.- TVS
+Ahli Dewan Undangan Negeri (ADUN) Bawang Assan Kevin Lau Kor Jie berkata, kerja pembaikan tersebut dilaksanakan di bawah seliaan Jabatan Pengairan dan Saliran (JPS) Sibu susulan aduan penduduk setempat mengenai keadaan jambatan berkenaan.
+
+Menurutnya, beliau bersama pasukannya sebelum ini telah membawa jurutera JPS meninjau keadaan jambatan tersebut selepas menerima maklum balas daripada penduduk.
+
+“Jambatan berkenaan mengalami mendapan sejak sekian lama menyebabkan kedudukannya menjadi rendah dan mudah ditenggelami air.
+
+“Saya gembira melihat kerja-kerja pembaikan telah selesai dan kedudukan jambatan tersebut kini ditinggikan,” katanya kepada pemberita ketika ditemui pada Rabu.
+
+Lau berkata, pembaikan itu bukan sahaja menangani masalah struktur jambatan, malah membolehkan aliran air melalui parit tanah menjadi lebih lancar, sekali gus mengurangkan halangan aliran air dan menambah baik sistem perparitan setempat.
+
+Beliau turut merakamkan penghargaan kepada JPS Sibu atas kerjasama erat dan komitmen yang diberikan dalam menangani permasalahan dibangkitkan penduduk.
+
+Katanya, beliau bersama pasukannya akan terus mendengar maklum balas rakyat, mengambil tindakan susulan serta bekerjasama rapat dengan agensi kerajaan berkaitan bagi menambah baik persekitaran kehidupan masyarakat setempat.
 
 
 ---
@@ -407,6 +411,28 @@ Festival yang berlangsung selama lima hari itu bukan sahaja menawarkan pengisian
 “愿我们的餐桌上，永远能为多一位客人留个位置。”
 
 最后，黄鸿圣代表南市全体市议员、管理层及工作人员，祝愿全体居民及家人2027年新年快乐。
+
+
+---
+### Permainan tradisional perlu terus diwarisi generasi muda
+
+*2026-12-30 13:16｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-7.58.18-PM.jpeg&q=75"></div>
+
+DARO, 30 Dis: Penganjuran sukaneka berteraskan permainan tradisional mampu memelihara warisan budaya masyarakat, selain memastikan ia tidak dilupakan generasi muda.
+
+Timbalan Menteri di Jabatan Premier Sarawak (Integriti dan Ombudsman), Dr Safiee Ahmad, berkata program seumpama itu wajar diteruskan kerana turut menyemai semangat kerjasama, toleransi dan persefahaman dalam kalangan masyarakat.
+
+“Pendekatan ini penting bagi memastikan permainan tradisional terus diwarisi dan tidak ditelan zaman, selain memberi pendedahan kepada generasi muda mengenai budaya serta cara hidup masyarakat dahulu,” katanya.
+
+Beliau berkata demikian ketika menyempurnakan Majlis Penangguhan Sukaneka Warisan 2.0 Persekutuan Perkumpulan Wanita (PPWS) 2026 anjuran PPWS Kampung Lemang Pek, di sini, hari ini.
+
+Safiee berkata, penganjuran program berkenaan turut membuka peluang kepada penyertaan cawangan PPWS lain, selain menghimpunkan masyarakat pelbagai peringkat umur.
+
+Katanya, aktiviti riadah seumpama itu juga mampu menggalakkan masyarakat mengamalkan gaya hidup aktif dan sihat.
+
+“Saya berharap program ini dapat diteruskan sebagai acara tahunan bagi memperkukuh hubungan kemasyarakatan, memupuk perpaduan serta memastikan warisan permainan tradisional terus dipelihara untuk generasi akan datang,” katanya.
 
 
 ---

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-31T10:48:00+00:00</updated>
+  <updated>2026-12-31T12:27:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-all-1573-rdf</id>
+    <title>Russia, Ukraine exchange 350 POWs each in latest swap</title>
+    <updated>2026-12-31T12:27:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Russia and Ukraine have completed the latest stage of a prisoner-of-war exchange, bringing the total number of personnel swapped this week to 1,400. A 48-hour ceasefire to mark the New Year also came into effect.
+</p>]]></content>
+    <link href="https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Russia and Ukraine have completed the latest stage of a prisoner-of-war exchange, bringing the total number of personnel swapped this week to 1,400. A 48-hour ceasefire to mark the New Year also came into effect.</summary>
+    <category term="News"/>
+    <published>2026-12-31T12:27:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/germany-news-revelers-and-police-prep-for-nye-celebrations/live-80324353?maca=en-rss-en-all-1573-rdf</id>
     <title>Germany news: Revelers and police prep for NYE celebrations</title>
@@ -1098,16 +1109,5 @@
     <summary>As millions of youths struggle to find a foothold in work and education prospects, advocates say targeted training, better entry-level opportunities and stronger support for entrepreneurs can help bridge the gap.</summary>
     <category term="Business"/>
     <published>2026-12-05T12:11:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-all-1573-rdf</id>
-    <title>Christine Lagarde elected to head WEF in Davos, as ECB stint wraps up</title>
-    <updated>2026-12-04T20:03:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The World Economic Forum has announced Christine Lagarde as its choice to head the group, if her current employer, the ECB, agrees. The lawyer-turned-politician has often ranked among the world's most powerful women.
-</p>]]></content>
-    <link href="https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The World Economic Forum has announced Christine Lagarde as its choice to head the group, if her current employer, the ECB, agrees. The lawyer-turned-politician has often ranked among the world's most powerful women.</summary>
-    <category term="News"/>
-    <published>2026-12-04T20:03:00+00:00</published>
   </entry>
 </feed>

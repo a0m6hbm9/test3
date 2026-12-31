@@ -46,7 +46,7 @@ TRT联合制作的《Kanto》获得第六届科尔库特·阿塔突厥世界电�
 
 国家元首雷杰普·塔伊普·埃尔多安在2026年期间积极开展国际交往，先后出访9个国家，共进行11次访问，重大国际组织活动也选择在土耳其举行。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/07/08/6a4e936df44ef7258f0f4ce7/original/ce2562c5-50c1-47dd-822f-a4949caf8de4-1783534445975.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F07%2F08%2F6a4e936df44ef7258f0f4ce7%2Foriginal%2Fce2562c5-50c1-47dd-822f-a4949caf8de4-1783534445975.jpg&q=75"></div>
 
 2026年，土耳其总统雷杰普·塔伊普·埃尔多安开展了密集的外交活动，致力于解决地区和全球问题，其中以以色列对巴勒斯坦的袭击为重点。埃尔多安通过正式访问和出席峰会等方式访问了九个国家，并接待了19个国家的元首和政府首脑。在国内，他为出席国际峰会、集中启用仪式、奠基仪式及重要纪念日活动，先后14次到访10座城市。
 
@@ -808,7 +808,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 最新情报报告显示，哈瓦那方面相信自己能够顶住华盛顿的经济和军事压力。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/30/6b357acfe772ac10f25c8590/original/38feb4b1-c75a-49ea-8ccd-81e05fe3b1bb-1798666959771.JPG?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F30%2F6b357acfe772ac10f25c8590%2Foriginal%2F38feb4b1-c75a-49ea-8ccd-81e05fe3b1bb-1798666959771.JPG&q=75"></div>
 
 美国有线电视新闻网（CNN）援引五名熟悉有关评估的消息人士的话报道，美国情报机构认为，尽管特朗普政府已施压一年多，古巴政府的地位依然稳固，没有出现即将垮台的迹象。
 
@@ -836,7 +836,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 德国世界人口基金会（DSW）宣布，全球人口将在新年到来之际达到约83.4亿人。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/29/6a190b87d57f6b2c1b81f7d4/original/bfe3e2b7-d715-433a-a748-08c7e5e80383-1780026247874.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F29%2F6a190b87d57f6b2c1b81f7d4%2Foriginal%2Fbfe3e2b7-d715-433a-a748-08c7e5e80383-1780026247874.jpg&q=75"></div>
 
 德国世界人口基金会发布了题为《2026年数据报告：全球社会与人口数据》的报告。
 
@@ -892,7 +892,7 @@ CNN：尽管面临美国的施压，古巴政府仍未显现出崩溃的迹象
 
 HAVELSAN开发的战术数据链网络规划软件解决方案，经过针对北约需求进行的适配改造后，以“北约自动化JICO工具”（NAJT）之名正式投入使用。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/29/6b0c019bf8143e42d6f3a55d/original/a42de9a7-e61c-4699-bca9-86a1390b18d0-1795948955043.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F29%2F6b0c019bf8143e42d6f3a55d%2Foriginal%2Fa42de9a7-e61c-4699-bca9-86a1390b18d0-1795948955043.jpg&q=75"></div>
 
 北约盟军空军司令部（AIRCOM）下属北约战术数据链协调机构部门负责人彼得·兰贝蒂通过个人社交媒体账号宣布，NAJT已部署至作战环境。他表示，部署和验收工作由北约盟军空军司令部、联合空中作战中心、北约通信与信息局（NCIA）及HAVELSAN团队共同完成。
 
@@ -1120,7 +1120,7 @@ AEO资质授予符合海关合规、记录保存、财务偿付能力及安全�
 
 芬兰表示，在俄罗斯巡航导弹侵犯其领空并被击落后，将采购反无人机（UAV）雷达系统。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/23/6b2bcb841b0363c0a29f0b19/original/136eb4b9-434d-4b1b-ba0b-bec2ea42a8c1-1798032260208.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F23%2F6b2bcb841b0363c0a29f0b19%2Foriginal%2F136eb4b9-434d-4b1b-ba0b-bec2ea42a8c1-1798032260208.jpg&q=75"></div>
 
 芬兰国防部在一份书面声明中表示，为加强国家防空能力，芬兰已决定采购反无人机雷达系统，系统将从荷兰采购。
 
@@ -1148,7 +1148,7 @@ CNN：尽管面临美国的施压，古巴政府仍未显现出崩溃的迹象
 
 韩国官员否认该举动等同于加入对伊朗的战争，坚称此次任务旨在保护航运安全。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/30/6b346500f3da70e9db2fd01f/original/f3bdd80a-d56e-4433-9bce-1a5e57bd34dc-1798595840139.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F30%2F6b346500f3da70e9db2fd01f%2Foriginal%2Ff3bdd80a-d56e-4433-9bce-1a5e57bd34dc-1798595840139.jpg&q=75"></div>
 
 伊朗批评韩国决定将清海部队的海上行动范围扩大至更靠近霍尔木兹海峡的阿曼以南海域，指责首尔方面助力美国对德黑兰的军事行动。
 
@@ -1208,7 +1208,7 @@ CNN：尽管面临美国的施压，古巴政府仍未显现出崩溃的迹象
 
 继菲律宾和尼日利亚之后，孟加拉国首都达卡将成为土耳其国产T129 ATAK武装直升机的第三个出口目的地，相关交付计划于2027年启动。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/29/6b33786cfe2c14b55e311335/original/85232271-04cb-482c-ae2f-797d9ef727ca-1798535276694.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F29%2F6b33786cfe2c14b55e311335%2Foriginal%2F85232271-04cb-482c-ae2f-797d9ef727ca-1798535276694.jpg&q=75"></div>
 
 土耳其已达成协议，向孟加拉国出口6架T129 ATAK攻击和战术侦察直升机。孟加拉国由此成为继菲律宾和尼日利亚之后，该机型的第三个出口目的地。
 
@@ -1240,7 +1240,7 @@ ATAK针对高温和高海拔环境下的行动进行了优化，具有声学和�
 
 该男童被认定为第十世哲布尊丹巴呼图克图，其坐床仪式得到了达赖喇嘛的支持。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/29/6b336d151495101eeee4cc64/original/a95a43c9-f25d-416e-8209-a9909bb5cc3a-1798532373362.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F12%2F29%2F6b336d151495101eeee4cc64%2Foriginal%2Fa95a43c9-f25d-416e-8209-a9909bb5cc3a-1798532373362.jpg&q=75"></div>
 
 周二，蒙古国迎来一名11岁男孩担任该国精神领袖，并在一场延续数百年的仪式上认定他为哲布尊丹巴呼图克图（又称博格达·格根）的第十世转世灵童。此举可能引发与北京方面的紧张关系。
 
@@ -1268,7 +1268,7 @@ ATAK针对高温和高海拔环境下的行动进行了优化，具有声学和�
 
 伊斯坦布尔正准备在新年的第一个早晨,第四次在加拉塔大桥上集会,反对加沙的暴行。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/02/69ced2e9f1337afd1edd3233/original/75621027-ed5d-43be-9f87-a086647a25a1-1775162089395.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ced2e9f1337afd1edd3233%2Foriginal%2F75621027-ed5d-43be-9f87-a086647a25a1-1775162089395.jpg&q=75"></div>
 
 2027年1月1日星期五，民族意志平台将在土耳其青年基金会（TÜGVA）的倡导下，以“人类联盟”的名义，在加拉塔大桥举行声援加沙的游行，口号为：“即使所有人都沉默，我们也不会沉默；为了巴勒斯坦，我们相聚加拉塔！”
 
@@ -1290,7 +1290,7 @@ ATAK针对高温和高海拔环境下的行动进行了优化，具有声学和�
 
 在流感和新冠肺炎疫情肆虐的希腊，医院已强制要求佩戴口罩。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/23/6b2c3ef62c1de0904371c1b5/original/5972f726-8689-4689-8492-6a8088d21d63-1798061814892.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F23%2F6b2c3ef62c1de0904371c1b5%2Foriginal%2F5972f726-8689-4689-8492-6a8088d21d63-1798061814892.jpg&q=75"></div>
 
 由于希腊流感、新冠及其他上呼吸道疾病病例增加，希腊卫生部要求医院工作人员、患者和访客佩戴口罩。
 
@@ -1318,7 +1318,7 @@ CNN：尽管面临美国的施压，古巴政府仍未显现出崩溃的迹象
 
 巴西总统路易斯·伊纳西奥·卢拉·达席尔瓦在谴责美国对古巴发动军事袭击后，要求联合国安全理事会紧急召开会议。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/10/6aca635b7d2daf4677547c19/original/20f9c144-46b1-432d-8788-d6629b41f215-1791648603346.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F10%2F10%2F6aca635b7d2daf4677547c19%2Foriginal%2F20f9c144-46b1-432d-8788-d6629b41f215-1791648603346.jpg&q=75"></div>
 
 据官方消息，卢拉·达席尔瓦在社交媒体账号上发布公开信，警告称，美国对古巴的袭击“威胁到拉丁美洲和加勒比地区作为和平区的地位”，并“再次挑战”联合国安理会。
 
@@ -1378,7 +1378,7 @@ CNN还报道称，俄罗斯曾向古巴提供一些攻击型无人机，但尚�
 
 俄罗斯总统弗拉基米尔·普京表示，一枚俄罗斯导弹在侵犯芬兰领空后坠落在芬兰境内，原因是技术故障导致导弹偏离原定航线。目前，俄方正在对此事展开调查。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/06/17/6a326402c2de51fdb66c7643/original/125782cb-3f14-4653-b3fd-096a200e9232-1781687298897.JPG?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a326402c2de51fdb66c7643%2Foriginal%2F125782cb-3f14-4653-b3fd-096a200e9232-1781687298897.JPG&q=75"></div>
 
 普京与芬兰总统亚历山大·斯图布通电话后，向俄罗斯记者发表了讲话。
 
@@ -1406,7 +1406,7 @@ CNN还报道称，俄罗斯曾向古巴提供一些攻击型无人机，但尚�
 
 鉴于该国当前的安全局势，土耳其驻哈瓦那大使馆向土耳其公民发布了重要警告。大使馆呼吁，除非必要，否则应避免前往古巴；同时，也呼吁目前身在古巴的公民“保持警惕”。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/28/6b32267af3da70e9db2fc76c/original/ee6ec37c-1d27-4c4e-8c57-2545ea8403a5-1798448762624.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F28%2F6b32267af3da70e9db2fc76c%2Foriginal%2Fee6ec37c-1d27-4c4e-8c57-2545ea8403a5-1798448762624.webp&q=75"></div>
 
 土耳其驻哈瓦那大使馆就古巴近期局势向土耳其公民发布安全与旅行提示。
 
@@ -1424,7 +1424,7 @@ CNN还报道称，俄罗斯曾向古巴提供一些攻击型无人机，但尚�
 
 古巴外交部长布鲁诺·罗德里格斯宣布，在美军对古巴发动空袭后，古巴已与华盛顿断绝外交关系。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/28/6b326ff4e9b8cd144e86d000/original/e5928bb6-a05c-48fa-82ce-b3ba2f38085b-1798467572933.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F12%2F28%2F6b326ff4e9b8cd144e86d000%2Foriginal%2Fe5928bb6-a05c-48fa-82ce-b3ba2f38085b-1798467572933.jpg&q=75"></div>
 
 古巴外长罗德里格斯在新闻发布会上就美国对古巴发动空袭一事发表声明。
 
@@ -1482,7 +1482,7 @@ CNN：尽管面临美国的施压，古巴政府仍未显现出崩溃的迹象
 
 马塞利诺·梅迪纳将华盛顿的指控斥为“借口”并予以驳斥：“古巴对美国不构成任何威胁，并保留正当防卫的权利。”
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/28/6b3225cdfe2c14b55e310dbf/original/8526c2c1-da68-4d4c-bdc8-fce36859e5d1-1798448589742.JPG?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F28%2F6b3225cdfe2c14b55e310dbf%2Foriginal%2F8526c2c1-da68-4d4c-bdc8-fce36859e5d1-1798448589742.JPG&q=75"></div>
 
 古巴驻西班牙大使周一谴责美国对古巴发动的军事打击是“完全没有任何正当理由的犯罪和非法行为”，并警告称，此举可能进一步破坏地区稳定。
 
@@ -1510,7 +1510,7 @@ CNN：尽管面临美国的施压，古巴政府仍未显现出崩溃的迹象
 
 古巴强调，美国对该国的攻击明显违反了国际法和《联合国宪章》。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/25/6a8dcefea3d67535e8263267/original/9e7efb59-6398-4a2c-9b32-294de15508be-1787678462508.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F08%2F25%2F6a8dcefea3d67535e8263267%2Foriginal%2F9e7efb59-6398-4a2c-9b32-294de15508be-1787678462508.jpg&q=75"></div>
 
 古巴外交部通过美国X公司的社交媒体平台就此事发表声明。
 
@@ -1540,7 +1540,7 @@ CNN：尽管面临美国的施压，古巴政府仍未显现出崩溃的迹象
 
 克里姆林宫外交政策顾问尤里·乌沙科夫表示，俄方对美国对古巴的攻击行为予以最强烈的谴责。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/02/6a46bc143a0ef05412df9880/original/2fb041a9-8b95-4515-883e-fb59d62809d5-1783020564838.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F02%2F6a46bc143a0ef05412df9880%2Foriginal%2F2fb041a9-8b95-4515-883e-fb59d62809d5-1783020564838.jpg&q=75"></div>
 
 乌沙科夫在首都莫斯科向记者发表讲话时，就美国对古巴发动的军事打击作出评论。
 

@@ -1,11 +1,3 @@
-### Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list
-
-*2026-12-30 23:56*
-
-Also being recognised are Winter Olympians, comedian Sarah Millican, musician Goldie and footballer Fara Williams.
-
-
----
 ### At least 28 dead and dozens missing after avalanche buries Kashmir village
 
 *2026-12-31 11:19*
@@ -38,19 +30,27 @@ The commission is the first state-level legislative inquiry of its kind, and was
 
 
 ---
+### Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK
+
+*2026-12-31 12:34*
+
+Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.
+
+
+---
+### Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes
+
+*2026-12-31 12:33*
+
+Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.
+
+
+---
 ### Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold
 
 *2026-12-31 11:25*
 
 The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.
-
-
----
-### Cold health alert as Storm Eric threatens to bring snow to some parts on New Year's Day
-
-*2026-12-31 04:15*
-
-Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.
 
 
 ---
@@ -62,14 +62,6 @@ The world's longest managed coastal path is having to be moved inland because of
 
 
 ---
-### Tour bus crashes in Turkey, killing 23 and injuring 25
-
-*2026-12-31 11:08*
-
-The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.
-
-
----
 ### Household energy bills forecast to fall in spring - but by just 1%
 
 *2026-12-31 09:21*
@@ -78,11 +70,27 @@ Costs will remain high following a sharp rise in January, energy consultancy Cor
 
 
 ---
+### Teen dies and eight in hospital after Dudley car and bus crash
+
+*2026-12-31 12:31*
+
+The 17-year-old driver died, while another teenager and five bus passengers were seriously injured.
+
+
+---
 ### The dogs that survived a house of 'horror' and found loving homes
 
 *2026-12-31 00:03*
 
 Ten of the 83 dogs rescued from a house in Tickhill reunited for a special play date in Bawtry.
+
+
+---
+### Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list
+
+*2026-12-30 23:56*
+
+Also being recognised are Winter Olympians, comedian Sarah Millican, musician Goldie and footballer Fara Williams.
 
 
 ---
@@ -174,19 +182,27 @@ From trains and supermarkets to GPs and dentists, here's all you need to know ab
 
 
 ---
+### Tour bus crashes in Turkey, killing 23 and injuring 25
+
+*2026-12-31 11:08*
+
+The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.
+
+
+---
+### Driver takes cocaine and drinks vodka on Facebook live stream before crashing
+
+*2026-12-31 11:53*
+
+Social media users contacted the police after Clarke posted footage of himself driving erratically.
+
+
+---
 ### New year flu surge possible in England after Christmas meet-ups, despite fall in cases
 
 *2026-12-31 10:50*
 
 Fewer people were in hospital with flu last week in England but cases could pick up again after the festive celebrations, say experts.
-
-
----
-### Teen dies and eight in hospital after Dudley car and bus crash
-
-*2026-12-31 11:24*
-
-The 17-year-old driver died, while another teenager and five bus passengers were seriously injured.
 
 
 ---
@@ -219,14 +235,6 @@ The hospital risks losing accreditation for specialist blood cancer treatment if
 *2026-12-31 08:54*
 
 Nigel Farage's party wants to abolish the licence fee and stop government plans to charge every household an annual £150.
-
-
----
-### 'Tinder' for art: How a Montreal gallery is using swipes to connect collectors and artists
-
-*2026-12-31 01:42*
-
-The tool aims to make buying and commissioning art more accessible, while helping artists reach new audiences.
 
 
 ---
@@ -270,19 +278,19 @@ Life takes a sudden turn. Two strangers find love and joy while living with Park
 
 
 ---
-### Arsenal's Dowman signs first professional contract
-
-*2026-12-31 12:01*
-
-Max Dowman signs his first professional contract at Arsenal with the deal running until 2029.
-
-
----
 ### Man Utd have clicked under Pochettino - Mainoo
 
 *2026-12-31 12:00*
 
 It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally "clicked".
+
+
+---
+### Arsenal's Dowman signs first professional contract
+
+*2026-12-31 12:01*
+
+Max Dowman signs his first professional contract at Arsenal with the deal running until 2029.
 
 
 ---
@@ -315,3 +323,11 @@ Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Asto
 *2026-12-31 10:02*
 
 Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on 2 December, the Premier League's Key Match Incidents Panel rules.
+
+
+---
+### Who makes our pundits' Lions women XV?
+
+*2026-12-31 11:55*
+
+With 2027 bringing the first Lions women's tour to New Zealand, BBC Sport pundits and journalists give their picks of who should make the team for the first Test.
