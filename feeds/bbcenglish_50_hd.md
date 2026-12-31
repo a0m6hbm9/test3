@@ -64,17 +64,17 @@ A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the
 ---
 ### Teen dies and eight in hospital after Dudley car and bus crash
 
-*2026-12-31 12:31*
+*2026-12-31 17:18*
 
 The 17-year-old driver died, while another teenager and five bus passengers were seriously injured.
 
 
 ---
-### Household energy bills forecast to fall in spring - but by just 1%
+### Actor sues over Grand Theft Auto 6 character's resemblance to him
 
-*2026-12-31 09:21*
+*2026-12-31 17:09*
 
-Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.
+George Anthony Richardson says images of Boobie Ike are "substantially" similar to his own likeness.
 
 
 ---
@@ -190,11 +190,27 @@ The vehicle had been travelling to Georgia for new year's celebrations before it
 
 
 ---
+### Real Madrid agree to sign Gabriel on three-year deal
+
+*2026-12-31 16:28*
+
+Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.
+
+
+---
 ### Driver takes cocaine and drinks vodka on Facebook live stream before crashing
 
 *2026-12-31 11:53*
 
 Social media users contacted the police after Clarke posted footage of himself driving erratically.
+
+
+---
+### Household energy bills forecast to fall in spring - but by just 1%
+
+*2026-12-31 09:21*
+
+Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.
 
 
 ---
@@ -219,22 +235,6 @@ Police say the teenager was being chased by a beat officer on a bicycle.
 *2026-12-31 15:08*
 
 Google is investigating reviews and photos of the so-called waterfall in Levenshulme.
-
-
----
-### Bet365 boss gets £276m payout but profits fall
-
-*2026-12-31 08:11*
-
-The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.
-
-
----
-### The dogs that survived a house of 'horror' and found loving homes
-
-*2026-12-31 00:03*
-
-Ten of the 83 dogs rescued from a house in Tickhill reunited for a special play date in Bawtry.
 
 
 ---
@@ -286,11 +286,11 @@ A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome
 
 
 ---
-### Real Madrid agree to sign Gabriel on three-year deal
+### Everton aiming to have new owners by summer 2027
 
-*2026-12-31 16:28*
+*2026-12-31 17:01*
 
-Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.
+Everton are optimistic they will have new owners by summer 2027 as talks over a sale progress.
 
 
 ---
@@ -299,14 +299,6 @@ Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on
 *2026-12-31 13:59*
 
 Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.
-
-
----
-### Arsenal's Dowman signs first professional contract
-
-*2026-12-31 12:01*
-
-Max Dowman signs his first professional contract at Arsenal with the deal running until 2029.
 
 
 ---

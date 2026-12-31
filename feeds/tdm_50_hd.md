@@ -18,9 +18,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fa772bd2cf55c3fb075e9594f61ae8879.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/98380bde7c5c815baccd36f780ac92bd.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F98380bde7c5c815baccd36f780ac92bd.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/54a9d437e173441bf6d6f673a8b83d37.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F54a9d437e173441bf6d6f673a8b83d37.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fd08500ab697042c3f8ba7ce536210718.jpg&q=75"></div>
 
@@ -154,6 +154,66 @@
 
 
 ---
+### 煙花無人機迎新年 金光大道人流散場有序
+
+*2027-01-01 00:58｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F0507d054fed092061f56a718606a98c7.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fabd34b45e5b9692f3d56573c1f9b1cdf.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Ffc26285137f62bd802d4202cd9782af6.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Ffa57a69f804f91d1f91119b1ab39b50f.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Ff1170172520d6e4f6262b89ed8716ef2.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F5f83af55feabfe810b81d2ab246b7663.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F191fc2d6df47ee348e34e93ea965e3b0.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F1529ee447a4b6df59aa1941cc36d006f.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F4a2eb198866dcb99fbc8e5c334c866c2.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fa85d9bc56fa52238082fd0bb4d01913b.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fc3a2b05e579c73c5022e17ad0dc23e7d.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F024eb4e3bfd6a3df3d87fa7a96690bf3.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F3129f419b21eeb50970842226ea20e87.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F1fcb538194bca24918ea7003249da62e.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F1aac12bc24679876658f4393f0ba2398.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fe35d6f858278fa4f73e6dfa1af73a307.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fc60bdf9abb589645ea5864e7c7bd48b4.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F00d9d80b2151db3b053b6fe088d1d765.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F38d3e21cd763b8553b1a39612c91f811.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fd03d8c16dfdae1536743ae1844f2af68.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F98ea7c15c10897802fe16fb10c17d4cf.jpg&q=75"></div>
+
+(澳門電台消息) 路氹城金光大道的跨年倒數活動吸引大批民眾參與，現場氣氛熱鬧。
+
+踏入 2027年，煙花於夜空绽放，同步上演無人機表演，以英文字“ Happy New Year”展示新年快樂，全場觀眾歡呼及拍攝打卡記錄美好一刻，共迎新一年。
+
+活動結束後，觀眾陸續離場，沿指定路線移動，周邊巴士站有大批候車人流，多名警員在場維持秩序，亦有工作人員指示離場方向，現場秩序良好。
+
+金光大道活動離場設 3條散場專車路線，包括 25T往亞馬喇前地、701T往橫琴澳方口岸，及主辦方免費專線往關閘或青茂。其中，在往横琴口岸的專車乘搭點，有不少人排隊等候上車，有旅客稱，提前做了交通攻略，特意乘搭專車離開，便捷分流，又認為散場過程順暢，現場指示清晰；亦有旅客稱，活動結束後沿着人流動線離場，雖然人流較多，但未影響整體體驗。
+
+輕軌各線延至元旦凌晨 3時開尾班車。在輕軌蓮花站，現場所見，有不少人選擇乘搭輕軌往横琴口岸通關。有旅客稱，乘搭輕軌方便前往横琴口岸通關方便，由排隊至乘車到站需時 10分鐘，認同輕軌及巴士延長服務時間和增加班次。(李美琪 黃翠婷)
+
+註：此稿於 01:27增加內容。
+
+
+---
 ### 陳子勁視察除夕部署
 
 *2027-01-01 00:12｜澳廣視 TDM（澳門廣播電視）*
@@ -234,7 +294,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4540b86aff686b423b59e8395941f203.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7ddc10dfc9cc630bd2377e7b2444069c.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7ddc10dfc9cc630bd2377e7b2444069c.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4cf84643453da1c1cdafe1d2a97a59aa.jpg&q=75"></div>
 
@@ -879,19 +939,3 @@
 司法部和國家安全部負責人表示，當前各類間諜情報活動的主體更複雜、領域更廣泛、手法更隱蔽，修訂實施細則是要適應反間諜鬥爭形勢變化需要。條例明確反間諜工作堅持黨中央集中統一領導，並授權國務院國家安全主管部門等根據國安需要，對間諜組織、敵對組織及成員採取反制、限制和其他懲戒措施。
 
 條例列明 11項間諜行為以外的危害國家安全行為，包括利用人工智能或無人機等實施違法犯罪行為；利用宗教從事危害國家安全活動；境外人士違反有關規定，不聽勸阻，擅自會見境內有危害國安行為重大嫌疑的人。 (何嘉敏 鄭婉英)
-
-
----
-### 英超曼聯主場2:0挫新特蘭 今季首次連勝
-
-*2026-12-31 14:05｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe88879fc8f9cc2081a871f93d6913951.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbd6e32a8b7d65f35dc1f8069f4d23d36.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F00cba267deff6488ff475261c3eab91c.jpg&q=75"></div>
-
-(澳門電台消息) 英格蘭超級足球聯賽，曼聯主場兩球淨勝新特蘭，今季首次連勝。榜首阿仙奴作客 2:1反勝富咸，領先優勢擴大至 6分。利物浦作客 5:2反勝阿士東維拉。車路士作客 4:0大勝榜尾的葉士域治。
-
-NBA常規賽，底特律活塞主場 115 : 97撃敗新奧爾良鵜鶘，拿到 3連勝。 (鄭家賜 何嘉敏)

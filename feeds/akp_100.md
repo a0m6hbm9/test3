@@ -26,6 +26,24 @@ Share to ៖​
 
 
 ---
+### 桔井省启动日产5,000吨水泥生产线
+
+*2026-12-31*
+
+Share to ៖​
+
+柬新社，金边2026年12月31日 -- 桔井省工业发展迈出新的一步。由 K.P. Cement Industry Co., Ltd. 投资建设的一座水泥厂正式启动日产5,000吨水泥生产线的试运行阶段，该项目总投资额达3.5亿美元。
+
+12月30日，桔井省省长 Va Thorn 亲自主持了该水泥厂试运行启动仪式。工厂位于桑博县（Sambor）Boeung Char乡 Boeung Char村。 该生产线由中国能源建设集团（Energy China）代表 K.P. Cement Industry Co., Ltd. 负责开发建设，将进一步提升柬埔寨的水泥生产能力。 Va Thorn 在仪式上致辞时，对这一项目的建成表示祝贺，并称这是桔井省工业发展取得的又一重要进展。 该水泥厂预计将提高柬埔寨国内水泥生产能力，以满足建筑业和基础设施领域日益增长的需求。 随着试运行阶段的启动，该工厂距离实现全面投产又迈进一步。不过，目前尚未公布正式商业运营的具体日期。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F31%2FN_66.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F31%2FN_67.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F31%2FN_69.jpg&q=75"></div>
+
+
+---
 ### 柬埔寨与中国承诺进一步深化双边关系与合作
 
 *2026-12-30*
@@ -334,6 +352,38 @@ Share to ៖​
 
 
 ---
+### 驻柬外交使节及国际组织代表赴菩萨省实地视察泰军侵犯行为
+
+*2026-03-27*
+
+Share to ៖​
+
+柬新社菩萨省2026年3月27日 --
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_1.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_2.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_3.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_4.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_5.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_6.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_7.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_8.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_9.jpg&q=75"></div>
+
+驻柬埔寨的各国大使及多个国际组织代表于3月27日前往菩萨省威荣县特摩达乡，实地视察泰军侵犯柬埔寨主权的行为。该视察活动由柬埔寨副首相兼外交与国际合作部部长巴速坤率团出席。
+
+图片：Khem Sovannara
+
+
+---
 ### 碧占莫妮夫人向磅清扬省烈士家属移交新居
 
 *2026-03-09*
@@ -457,3 +507,33 @@ Share to ៖​
 最新消息
 
 * * *
+
+
+---
+### 外交部向外国使节通报打击网络犯罪行动情况
+
+*2026-02-18*
+
+Share to ៖​
+
+柬新社金边，2026年2月18日
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv2.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv4.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv6.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv7.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv8.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv9.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv10.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv3.jpg&q=75"></div>
+
+2月18日上午，柬埔寨外交与国际合作部代理部长Eat Sophea，以及国务部长兼打击网络诈骗委员会秘书长Chhay Sinarith，在金边外交与国际合作部共同主持召开专题通报会，向各国驻柬使节介绍柬埔寨政府近期开展打击网络犯罪行动的有关情况。
+
+图片来源：Suos Savy

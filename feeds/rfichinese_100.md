@@ -1608,24 +1608,6 @@ FrenchBreaches表示，法国近期接连遭遇多起网络攻击，包括国民
 
 
 ---
-### 第二次播音 19:00 - 20:00（北京时间） - 法广2026年12月30日第二次播音 北京时间19-20点
-
-*2026-12-30 14:02｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc3968476-7000-11ed-8449-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25BA%258C%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-deuxiemediffusion.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd7349262-4505-11ea-860f-005056a917b9%2Fw%3A1024%2Fp%3A16x9%2Fdi_er_ci_bo_yin_wb19272-rfi-cn-20100414_cartouche.jpg&q=75"></div><p align="center"><em>第二次播音 北京时间 19:00-20:00</em></p>
-
-第二次播音 北京时间 19:00-20:00 RFI
-
-第二次播音 2026年12月25日 北京时间19点-20点
-
-第二次播音 2026年12月24日 北京时间19点-20点
-
-標籤：第二次播音、首页、第二次播音 19:00 - 20:00（北京时间）
-
-
----
 ### 中国一夜买入逾70万吨美国大豆　距2500万吨采购承诺目标更进一步
 
 *2026-12-29 21:34｜华盛顿特约记者 陈米亚*
@@ -3136,10 +3118,6 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
-将 RFI 添加到 Google 收藏夹中
-
-以便在搜索结果中优先显示 RFI 的内容。
-
 （法新社华盛顿22日电） 美国总统川普竞选阵营今天宣布，不再与律师鲍尔（Sidney Powell）合作。
 
 川普竞选阵营的律师朱利安尼（Rudy Giuliani）和艾里斯（Jenna Ellis）在声明中说：「鲍尔现在自行执行律师业务，她不是川普法律团队一员。」
@@ -3159,10 +3137,6 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 哥伦比亚一天两起攻击事件 至少13死2伤
-
-将 RFI 添加到 Google 收藏夹中
-
-以便在搜索结果中优先显示 RFI 的内容。
 
 （法新社波哥大22日电） 有关当局今天表示，哥伦比亚不同地区发生两起屠杀事件，至少13人丧生。
 
@@ -3344,10 +3318,6 @@ Deepspot开幕首日约有十多人光顾，包括8名经验丰富、想通过�
 
 今年第8起 澳洲又见鲨鱼攻击人类致死事件
 
-将 RFI 添加到 Google 收藏夹中
-
-以便在搜索结果中优先显示 RFI 的内容。
-
 （法新社雪梨22日电） 澳洲当局今天表示，西北部海岸一处受到游客喜爱的海滩，今天发生男子被鲨鱼咬伤后死亡事件。
 
 法新社报导，警方上午接到鲨鱼攻击事件通报后，赶到凯布尔海滩（Cable Beach），受伤男子从水中被救起并接受治疗，但因伤势过重不治身亡。
@@ -3361,3 +3331,27 @@ Deepspot开幕首日约有十多人光顾，包括8名经验丰富、想通过�
 这是澳洲水域今年出现的第8次鲨鱼攻击人类致死事件。
 
 根据澳洲政府机构塔隆加保育协会（Taronga Conservation Society）资料显示，今年澳洲至少发生22起鲨鱼攻击人类事件。（译者：林沂锋/核稿：林治平）
+
+
+---
+### 布吉纳法索大选笼罩暴力与舞弊阴影 – 法国国际广播电台 - RFI
+
+*2020-11-22 10:05｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+发表时间： 22/11/2020 - 11:05
+
+（法新社布吉纳法索瓦加杜古22日电） 西非国家布吉纳法索今天举行大选，圣战士暴力攻击事件不断，加以反对阵营参选人警告将有「大规模舞弊」，使得这次选举蒙上阴影。
+
+总统卡波雷（Roch Marc Christian Kabore）据料将会成功连任，他的支持者大谈他可能在第一轮投票就一举胜出。
+
+但布吉纳法索有1/5的地区无法进行总统或国会选举投票，因为仍有大片地区不受政府控制，圣战士几乎每天都发动攻击。
+
+近两年，暴力事件迫使约100万人离开家园，占全国2000万人口中的5%，而且自2015年来，已有至少1200 人因此丧命。
+
+地处内陆的布吉纳法索是全世界最贫穷的国家之一，安全危机在这次选举中居关键地位，当局已为了投票日部署数量未公开的部队。
+
+和卡波雷角逐总统大位的12个反对派候选人中，绝大多数都批评他未能阻止流血冲突。
+
+但政治学者特拉奥雷（Drissa Traore）表示，卡波雷仍是「最被看好胜选者，因为反对派未能团结支持单一候选人」。

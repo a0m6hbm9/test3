@@ -868,7 +868,7 @@ LiveInternet counter /LiveInternet
 
 据新华社报道，中国国家主席习近平将于31日晚7时通过中央广播电视总台和互联网，发表二〇二七年新年贺词。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/1f/1074907025_0:0:1919:768_1920x0_80_0_0_ce1e65cef75052b04bbb801ae9b69278.png?w=800&ssl=1&quality=75"></div><p align="center"><em>普京发表2027年新年致辞 - 俄罗斯卫星通讯社, 1920, 01.01.2027</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1f%2F1074907025_0%3A0%3A1919%3A768_1920x0_80_0_0_ce1e65cef75052b04bbb801ae9b69278.png&q=75"></div><p align="center"><em>普京发表2027年新年致辞 - 俄罗斯卫星通讯社, 1920, 01.01.2027</em></p>
 
 標籤：中国、习近平、新年、新年贺词
 

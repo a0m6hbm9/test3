@@ -2,7 +2,7 @@
 
 *2026-12-31 19:33｜更新：2026-12-31 19:44*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1798735450_50755_big.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1798735450_50755_big.jpg&q=75"></div>
 
 白俄罗斯的外交之年，是从国家元首东行开始的：1995 年 1 月 16 日，亚历山大・卢卡申科前往中国。这是白俄罗斯总统第一次对前苏联以外国家进行正式访问。在北京，中国国家主席江泽民接待了他，会谈先以小范围方式进行，随后举行扩大会谈。谈判的成果是签署了关于进一步发展和深化白中合作的联合宣言。
 
@@ -194,7 +194,7 @@ Thursday, 31 December 2026
 
 俄罗斯军人交换后说：“白俄罗斯十二月的雨勾起了彼得堡的氛围，而我就是那里人”
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1798733274_50754_big.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1798733274_50754_big.jpg&q=75"></div>
 
 白通社明斯克 12 月 31 日电 白通社从国家元首新闻局报道。白俄罗斯总统亚历山大・卢卡申科签署法律，批准《欧亚经济联盟成员国关于相互承认学术称号文件的协定》。
 
@@ -292,7 +292,7 @@ Thursday, 31 December 2026
 
 俄罗斯军人谈交换后的最初几分钟：“白俄罗斯医务人员以关怀包围我们。深深鞠躬致谢”
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1798730764_50753_big.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1798730764_50753_big.jpg&q=75"></div>
 
 白通社明斯克 12 月 31 日电 白通社从监管机构新闻处报道。白俄罗斯国家银行自 2027 年 1 月 4 日起将封闭式股份公司 “怀特银行” 列入国家银行加密银行名录。相关决定由国家银行董事会 2026 年 12 月 31 日第 289 号决议作出。
 
@@ -392,7 +392,7 @@ Thursday, 31 December 2026
 
 中国驻白使馆将盘点2026年白中合作十大标志性事件
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1798728894_50751_big.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1798728894_50751_big.jpg&q=75"></div>
 
 白通社明斯克 12 月 31 日电 白通社从国家元首新闻处报道。白俄罗斯总统亚历山大・卢卡申科和白俄罗斯人民陆续收到外国领导人、国际组织领导和知名人士的新年贺电。
 
@@ -402,11 +402,11 @@ Thursday, 31 December 2026
 
 哈萨克斯坦总统卡瑟姆 - 若马尔特・托卡耶夫祝贺白俄罗斯国家元首即将到来的 2027 年，祝愿他身体健康、生活安康、取得新成就，以利于友好的白俄罗斯人民繁荣。
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/1111111111111/vn1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F1111111111111%2Fvn1.jpg&q=75"></div>
 
 吉尔吉斯斯坦总统萨德尔・扎帕罗夫在致亚历山大・卢卡申科的贺电中，高度评价两国之间建立在两个民族牢固历史联系基础上的友谊和相互尊重关系。他还指出，白俄罗斯与吉尔吉斯斯坦的政治对话富有成果，双方都有意进一步加强协作。贺电中说：“我相信，新的一年我们将共同努力，把已有的成绩做大，发展多领域合作，在国际和地区平台上加强协作。尊敬的亚历山大・格里戈里耶维奇，我衷心祝愿您身体健康、精力充沛、家庭幸福，在责任重大的国务活动中取得成就，祝愿友好的白俄罗斯人民和平、幸福、繁荣。”
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/tr.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2Ftr.jpg&q=75"></div>
 
 乌兹别克斯坦总统沙夫卡特・米尔济约耶夫在贺电中提请注意，过去一年乌兹别克斯坦与白俄罗斯建立了战略伙伴关系。这是双边关系史上的标志性事件，也是在互信、尊重和共同致力于进一步深化多领域合作的基础上持续加强联系的必然结果。他强调说：“我相信，通过共同努力，我们将确保已达成协议得到实际落实，进一步扩大相互贸易和生产协作，以利于我们两国和两国人民。” 他祝愿亚历山大・卢卡申科身体健康、生活安康、国务活动取得新成就，祝愿友好的白俄罗斯人民和平与繁荣。
 
@@ -548,19 +548,19 @@ Thursday, 31 December 2026
 
 俄罗斯军人谈获释与未来计划：“绝不想再经历这种事”
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1798727463_50749_big.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1798727463_50749_big.jpg&q=75"></div>
 
 白通社戈梅利区 12 月 31 日电 白通社报道。今天是让人相信奇迹会发生的日子。来自库尔干州的俄罗斯战俘维克托参加了在白俄罗斯 “新古塔” 检查站举行的这场新年前大规模俄乌交换，他对白通社记者这样表示。
 
 在年关将近时，他正回到最亲的人身边。维克托讲起以后的打算：“差两个月就一年没见他们了。家里大概攒了不少事，柴米油盐的。想带妻子出去哪儿玩玩，歇一歇。” 他说，这段时间正是想着亲人，才有力气撑下来。
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/MVAS9833_1-1-2.JPG?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMVAS9833_1-1-2.JPG&q=75"></div>
 
 维克托注意到一件事：“新年前，我相信了奇迹。说实话，本来对很快换回来几乎不抱希望，可新年前奇迹就是会发生。您知道，今天我们一进白俄罗斯，日历上写着十二月，‘新古塔’却照着太阳。当我们把它当作好兆头，一切都会好起来。说真的，这挺奇怪：我们那儿估摸着满地是雪，这里却暖和、出太阳、没有雪。”
 
 在白俄罗斯，他和所有其他参加交换的人一样，得到了热午餐和路上带的干粮。这名军人道谢说：“都很好吃。给我们端了鸡肉，水果，早就想吃了。全是家常味道，真心感谢。”
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/MVAS9129_1.JPG?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMVAS9129_1.JPG&q=75"></div>
 
 当天，白俄罗斯完成了俄罗斯与乌克兰战俘大规模两日交换，方案为 700 对 700。
 
@@ -592,7 +592,7 @@ noindex /noindex /noindex
 
 *2026-12-31 16:45｜更新：2026-12-31 17:41*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1798727103_50748_big.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798727103_50748_big.jpg&q=75"></div>
 
 问：娜塔莉亚・伊万诺夫娜，您领导共和国院已经很久了，而这首先是政治。您认为这是女性的事业吗？
 
@@ -716,29 +716,37 @@ noindex /noindex /noindex
 
 *2026-12-31 15:32｜更新：2026-12-31 15:33*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1798720426_50745_big.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1798720426_50745_big.jpg&q=75"></div>
 
 每个救护车组都配备了全部所需装备。他说：“在双方交换的各个环节，最常被要求提供的是止痛药。我们的储备都很充足，包括氧气瓶、呼吸机等。我们完全准备好、也确实为重病人提供过必要的帮助。也有受到爆炸震荡伤的人，也有需要隔离的病人。”
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/263059-24_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F263059-24_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/263059-14_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F263059-14_result.jpg&q=75"></div>
 
 医护人员注意到军人们在年前的情绪状态。许多人的精神很振作，为即将与亲人温暖相见而高兴。“节前能对人们说一句暖心的话，我们自己也很高兴，哪怕这样也能让人的状况好一点。有的人只是需要有人听他说、理解他。我们根据前来求助者的状况完成了所有必要的处置和救助。能在新年前帮助人们、减轻他们的痛苦，格外让人欣慰。” 这名急救医士总结说。
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/263059-25_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F263059-25_result.jpg&q=75"></div>
 
 白俄罗斯始终秉持爱好和平的立场，奉行调停政策，组织人道主义通道，在家庭团聚、战俘交换、阵亡军人遗体移交等方面提供协助。白俄罗斯境内已进行了约 80 次交换。本阶段将成为今年规模最大的交换行动的收尾。
 
 
 ---
-### 白俄罗斯完成俄罗斯与乌克兰战俘大规模两日交换，方案为 700 对 700
+### 我在白俄罗斯是给你们的这份新年礼物：一名俄罗斯军人在交换后第一次给家人打电话
 
-*2026-12-31 12:55｜更新：2026-12-31 13:42*
+*2026-12-31 14:53｜更新：2026-12-31 15:38*
 
 Thursday, 31 December 2026
 
+哪怕一句暖心的话也能让人好受些：戈梅利一名急救医士谈交换行动中的医疗救助
+
 “新古塔” 检查站：卢比涅茨预告 1 月 7 日进行新的交换阶段
+
+白俄罗斯完成俄罗斯与乌克兰战俘大规模两日交换，方案为 700 对 700
+
+我们准备好保障每一个人道主义任务：瓦列瓦特谈白俄罗斯的调解贡献
+
+载有乌克兰和俄罗斯战俘的车队抵达 “新古塔” 交换地点
 
 欧亚经济联盟扩大对外联系：新伙伴在欧亚市场上寻求什么
 
@@ -786,99 +794,25 @@ Thursday, 31 December 2026
 
 分析人士：白俄罗斯为何是谈判的理想之地，因其“它是关键中心”
 
-“你们想象，多少幸福将进入家庭！”科斯捷维奇谈12月战俘交换
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1798720715_50746_big.jpg&q=75"></div>
 
-克鲁普科：实现和平需要具体成果，“新古塔”交换正提供这一成果
+白通社戈梅利区 12 月 31 日电 白通社报道。来自维堡的俄罗斯军人亚历山大参加了在白俄罗斯举行的这场新年前大规模俄乌交换。他向记者说，自己最大的心愿就是快点见到孩子，抱一抱全家人。
 
-白俄罗斯完成又一轮俄罗斯与乌克兰战俘交换第一天
+亚历山大从 7 月起就没见过亲人。交换手续办完后，他最要紧的事就是给家里打电话。响了几声，听到妻子的声音，他忍不住流下眼泪。他急着把消息告诉家里，也急着问亲人近来怎样、孩子们学业如何：“喂，亲爱的，你好吗？我夜里到莫斯科。赶上交换了，人已经在白俄罗斯。这就是给你们的这份新年礼物。我全熬过来了，全忍下来了，都为了你们。”
 
-兰特拉托娃感谢白俄罗斯保障交换行动和建设性沟通机会
+听筒里传来女儿高兴的声音：“爸爸，我爱你。” 亚历山大又一次情绪涌上来：“娜斯秋莎，我也爱你，我的小甜心，爸爸的乖女儿。”
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1798713770_50742_big.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMVAS9847_1.JPG&q=75"></div>
 
-白通社戈梅利区 12 月 31 日电 白通社报道。俄罗斯与乌克兰战俘的大规模两日交换在白俄罗斯 “新古塔” 检查站结束。双方各 700 人在 2026 年的最后几天回到了亲人和家人身边。
+通话结束后，这名军人坦言，在俘虏营里不让他垮下去的，是想着孩子。他说：“也特别希望母亲还活着。她还活着。我想回家，想孩子。我的新年愿望就是早点见到孩子，现在这对我最要紧。”
 
-白方又一次高水平地为交换行动提供了必要条件，包括车队沿途的安全保障以及 “新古塔” 检查站内整个过程的保障。必要时提供医疗救助的安排一如既往，热食和食品包也已准备就绪。
+他感谢白俄罗斯的接待：“白俄罗斯方面接待得很好，非常感谢。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2Fschgoshschd_rezultat.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F1111111111111%2Fphoto_2026-12-31_10-50-40.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS9022_rezultat9022-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS8717_rezultat8717.jpg&q=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/photo_2026-12-31_10-50-36.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS9004_rezultat9004.jpg&q=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/1111111111111/MVAS8984_result.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS8324_rezultat8324-1.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS8341_rezultat8341-1-2.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS8368_rezultat8368-1.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/1111111111111/MVAS8448_rezultat8448.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/1111111111111/MVAS8494_rezultat8494.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS8514_rezultat8514-1-2.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS8530_rezultat8530.jpg?w=800&ssl=1&quality=75"></div>
-
-据报道，12 月 30 日在 “新古塔” 检查站还举行了三方谈判，白俄罗斯、俄罗斯、乌克兰三方均有较广泛的代表参加。谈判涉及组织进一步调停任务等各方面协作，特别是阵亡者遗体和战俘的交换，以及有助于实现和平、停止战争的其他问题。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FSnimok-ekrana-762_result.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FSnimok-ekrana-761_result.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FSnimok-ekrana-766_result.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FSnimok-ekrana-768_result.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMVAS6636_result.jpg&q=75"></div>
-
-两天里共有 1400 人得以回到家中，回到亲人和家人身边。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FANSK3788_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F1111111111111%2FANSK3745_result.jpg&q=75"></div>
-
-交换在白俄罗斯国家元首亚历山大・卢卡申科的赞助下进行。
+当天，白俄罗斯境内的俄罗斯与乌克兰战俘大规模两日交换结束，方案为 700 对 700。
 
 白俄罗斯始终秉持爱好和平的立场，奉行调停政策，组织人道主义通道，在家庭团聚、战俘交换、阵亡军人遗体移交等方面提供协助。白俄罗斯境内已进行了约 80 次交换。本阶段成为今年规模最大的交换行动的收尾。
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSK3499_result.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSK3383_result-1.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN7553_result.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN7322_result.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN7334_result.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN7478_result.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN7370_result.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN7395_result.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSK3618_result.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN7413_result.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN7403_result.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSK3561_result.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F1111111111111%2Fphoto_2026-12-30_15-26-43.jpg&q=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/MVAS6482_result.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F1111111111111%2Fphoto_2026-12-30_17-53-21_result_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMVAS9107_1.JPG&q=75"></div>
 
 卢卡申科责成尽快落实儿童肿瘤中心发展计划
 
@@ -887,6 +821,8 @@ noindex /noindex /noindex
 卢卡申科向儿童肿瘤、血液和免疫学科学实践中心赠送办公设备
 
 旅游客车与干线牵引车：图尔钦了解MAZ新系列设备
+
+兰特拉托娃感谢白俄罗斯保障交换行动和建设性沟通机会
 
 2026年白俄罗斯十大外交事件：从全球南方方向到欧亚宪章倡议
 
@@ -902,33 +838,29 @@ noindex /noindex /noindex
 
 
 ---
-### 我们准备好保障每一个人道主义任务：瓦列瓦特谈白俄罗斯的调解贡献
+### “新古塔” 检查站：卢比涅茨预告 1 月 7 日进行新的交换阶段
 
-*2026-12-31 12:00｜更新：2026-12-31 15:28*
+*2026-12-31 13:33｜更新：2026-12-31 16:02*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1798720091_50744_big.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1798713294_50741_big.jpg&q=75"></div>
 
-尤里・瓦列瓦特提醒说，此类交换行动和人道主义任务在白俄罗斯境内都由总统亲自赞助进行。他说：“国家元首几乎每一分钟都在关注今天戈梅利州发生的一切。他亲自嘱托要保障全面安全、舒适，并在交换行动中提供交通和其他必要支持。我们希望，白俄罗斯在国家元首嘱托范围内所作的贡献，能够促成联系渠道的建立，尽快化解今天俄罗斯与乌克兰之间存在的冲突问题。”
+白通社戈梅利区 12 月 31 日电 白通社报道。乌克兰最高拉达人权专员德米特里・卢比涅茨在 “新古塔” 检查站与记者交谈时预告了新的交换阶段。当天，今年规模最大的战俘交换行动之一于 12 月 30 日至 31 日完成。
 
-近几个月来，白俄罗斯境内多次举行双方代表的谈判，参加方包括美国代表团，讨论涉及后续人道主义任务、战俘和阵亡军人遗体交换等方面。
+据德米特里・卢比涅茨说，已就 1 月 7 日进行新一阶段交换达成初步协议。正在考虑的方案为 500 对 500。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS8717_rezultat8717.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMVAS9382_1.JPG&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS9022_rezultat9022-1.jpg&q=75"></div>
+卢比涅茨强调，12 月 30 日在 “新古塔” 举行的双方谈判中，已就下一阶段交换达成一致。这一阶段计划在 1 月初进行。他预告说：“初步数字是 500 对 500，也就是又有 1000 名战俘回家。”
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS9030_rezultat9030.jpg?w=800&ssl=1&quality=75"></div>
+他强调说：“哪怕 1 月 1 日就办交换我们也愿意。对我们来说，尽可能快地推进这些交换进程非常重要。与俄方商定的初步日期是 1 月 7 日。不过我们都是现实主义者，明白有些事客观上不取决于我们，但这个日期已经商定。”
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS9150_rezultat9150.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMVAS9103_1.JPG&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS8587_rezultat8587.jpg?w=800&ssl=1&quality=75"></div>
+德米特里・卢比涅茨向所有参与交换的人祝贺即将到来的新年：“祝大家健康、顺利，愿上帝赐福。也祝和平！我们正在努力，让乌克兰和俄罗斯尽快实现和平。”
 
-谈到双方就新一年交换达成的初步协议，这位总统助理兼戈梅利州监察员保证说，各部门都在协调一致地工作。他强调：“任何时候，我们整个社会，包括强力部门和公民社会的代表，都准备好保障每一项人道主义任务。”
+当天，白俄罗斯境内的俄乌战俘大规模交换结束，这次交换历时两天，按 700 对 700 的方案进行。
 
-当天，白俄罗斯继续按初步方案 700 对 700 进行俄罗斯与乌克兰战俘的大规模交换。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS9004_rezultat9004.jpg&q=75"></div>
-
-白俄罗斯始终秉持爱好和平的立场，奉行调停政策，组织人道主义通道，在家庭团聚、战俘交换、阵亡军人遗体移交等方面提供协助。白俄罗斯境内已进行了约 80 次交换。本阶段将成为今年规模最大的交换行动的收尾。
+白俄罗斯始终秉持爱好和平的立场，奉行调停政策，组织人道主义通道，在家庭团聚、战俘交换、阵亡军人遗体移交等方面提供协助。白俄罗斯境内已进行了约 80 次交换。本阶段成为今年规模最大的交换行动的收尾。
 
 
 ---
@@ -996,7 +928,7 @@ Thursday, 31 December 2026
 
 白俄罗斯完成又一轮俄罗斯与乌克兰战俘交换第一天
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1798715030_50743_big.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1798715030_50743_big.jpg&q=75"></div>
 
 白通社戈梅利区 12 月 31 日电 白通社报道。载有乌克兰和俄罗斯战俘的大巴已抵达白俄罗斯与乌克兰边境地区的 “新古塔” 检查站交换地点。预计当天与前一日一样，交换将按 350 对 350 人的方案进行。
 
@@ -1004,19 +936,19 @@ Thursday, 31 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2Fschgoshschd_rezultat.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/photo_2026-12-31_10-50-36.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fphoto_2026-12-31_10-50-36.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/1111111111111/photo_2026-12-31_10-50-48.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F1111111111111%2Fphoto_2026-12-31_10-50-48.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F1111111111111%2Fphoto_2026-12-31_10-50-40.jpg&q=75"></div>
 
 乌克兰一侧，载有俄罗斯战俘的大巴也已抵达检查站。
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS9098_rezultat9098.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS9098_rezultat9098.jpg&q=75"></div>
 
 白俄罗斯始终秉持爱好和平的立场，奉行调停政策，组织人道主义通道，在家庭团聚、战俘交换、阵亡军人遗体移交等方面提供协助。白俄罗斯境内已进行了约 80 次交换。本阶段将成为今年规模最大的交换行动的收尾。
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS9092_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS9092_result.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F1111111111111%2FMVAS8984_result.jpg&q=75"></div>
 
@@ -1041,6 +973,112 @@ noindex /noindex /noindex
 欧亚经济联盟2026：贸易增14%，新伙伴入列，AI上阵
 
 卢卡申科要就白俄罗斯硕士研究生教育未来作出最终决定
+
+
+---
+### 卢卡申科向外国领导人祝贺新年和圣诞节
+
+*2026-12-31 11:35｜更新：2026-12-31 18:02*
+
+Thursday, 31 December 2026
+
+妈妈的信在战俘营里给了我力量：一名乌克兰军人谈力量的来源和新年的奇迹
+
+12 月的‘新古塔’阳光普照是个好兆头：一名俄罗斯军人在交换后说
+
+访谈：科恰诺娃：女性真正的使命是建设、守护、团结
+
+哪怕一句暖心的话也能让人好受些：戈梅利一名急救医士谈交换行动中的医疗救助
+
+我在白俄罗斯是给你们的这份新年礼物：一名俄罗斯军人在交换后第一次给家人打电话
+
+“新古塔” 检查站：卢比涅茨预告 1 月 7 日进行新的交换阶段
+
+乌克兰人权专员卢比涅茨感谢白俄罗斯组织交换
+
+白俄罗斯完成俄罗斯与乌克兰战俘大规模两日交换，方案为 700 对 700
+
+我们准备好保障每一个人道主义任务：瓦列瓦特谈白俄罗斯的调解贡献
+
+载有乌克兰和俄罗斯战俘的车队抵达 “新古塔” 交换地点
+
+欧亚经济联盟扩大对外联系：新伙伴在欧亚市场上寻求什么
+
+白俄罗斯一切平静，到这里马上就轻松了：一名来自基辅的军人感谢交换过程中的帮助
+
+你们这儿真有秩序，老爹真棒！一名乌克兰战俘交换后谈白俄罗斯人的热情接待
+
+七辆大巴和救护车队载着乌克兰战俘驶往边境地区进行交换
+
+我始终没有看到独裁：一名德国公民谈白俄罗斯与人民的选择
+
+如今，我一生中最幸福的时刻之一与白俄罗斯联系在一起: 乌克兰军人在戈梅利降落后如是说
+
+我很想抱抱女儿：一名乌克兰军人谈在戈梅利落地后的感受
+
+但愿天下太平！一名乌克兰战俘谈交换后的第一感受与心愿
+
+换药、止痛与真心相待：交换时战俘最需要哪些帮助
+
+两架伊尔 - 76 把乌克兰战俘送到戈梅利机场，准备后续交换
+
+俄乌新年前战俘交换第二阶段今天在白俄罗斯进行
+
+俄军战俘谈新年心愿：“同一个梦想，希望所有人都能圆梦”
+
+扩大产量与新销售市场：工业部长谈行业2027年任务
+
+免签来白俄罗斯的欧洲人谈什么：“到处都愿意帮忙，能感受到善意”
+
+俄罗斯军人交换后说：“白俄罗斯十二月的雨勾起了彼得堡的氛围，而我就是那里人”
+
+俄罗斯军人谈交换后的最初几分钟：“白俄罗斯医务人员以关怀包围我们。深深鞠躬致谢”
+
+库兹涅佐夫：机床制造是白俄罗斯的战略方向
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1798729333_50752_big.jpg&q=75"></div>
+
+白通社明斯克 12 月 31 日电 白通社从白俄罗斯总统新闻处报道。白俄罗斯总统亚历山大・卢卡申科在新年和圣诞节到来之际，向外国领导人及各国人民致送贺电。贺电中祝愿生活安康、新的一年事业顺利，但最要紧的是祝愿和平与建设成就。
+
+贺电发给了俄罗斯联邦、中华人民共和国、独联体各国领导人，世界各地区国家元首，国际和地区组织负责人，以及知名政治、社会、文艺和宗教界人士、工商界代表。
+
+亚历山大・卢卡申科向俄罗斯总统弗拉基米尔・普京、阿塞拜疆总统伊利哈姆・阿利耶夫、亚美尼亚总统瓦阿格恩・哈恰图良和亚美尼亚总理尼科尔・帕希尼扬、格鲁吉亚总统米哈伊尔・卡韦拉什维利、哈萨克斯坦总统卡瑟姆 - 若马尔特・托卡耶夫和哈萨克斯坦首任总统努尔苏丹・纳扎尔巴耶夫、吉尔吉斯斯坦总统萨德尔・扎帕罗夫、塔吉克斯坦总统埃莫马利・拉赫蒙、土库曼斯坦总统谢尔达尔・别尔德穆哈梅多夫和土库曼斯坦人民民族领袖、人民委员会主席库尔班古力・别尔德穆哈梅多夫、乌兹别克斯坦总统沙夫卡特・米尔济约耶夫致贺。
+
+全球领导人中还包括中国国家主席习近平、美国总统唐纳德・特朗普、匈牙利总统安德拉什・巴卡、斯洛伐克总理罗伯特・菲佐、土耳其总统雷杰普・塔伊普・埃尔多安、摩纳哥亲王阿尔贝二世、埃及总统阿卜杜勒・法塔赫・塞西、阿联酋总统穆罕默德・本・扎耶德・阿勒纳哈扬，阿联酋副总统兼总理、迪拜酋长穆罕默德・本・拉希德・阿勒马克图姆，阿布扎比王储、阿布扎比执行委员会主席哈立德・本・穆罕默德・本・扎耶德・阿勒纳哈扬，阿曼苏丹海赛姆・本・塔里克・阿勒赛义德和阿曼王储齐亚津・本・海赛姆・阿勒赛义德，印度总统德劳帕迪・穆尔穆和印度总理纳伦德拉・莫迪，巴基斯坦总统阿西夫・阿里・扎尔达里和巴基斯坦总理夏巴兹・谢里夫，越南共产党中央委员会总书记、越南国家主席苏林，巴西总统路易斯・伊纳西奥・卢拉・达席尔瓦，古巴总统米格尔・马里奥・迪亚斯 - 卡内尔・贝穆德斯，朝鲜国务委员会委员长金正恩，津巴布韦总统埃默森・姆南加古瓦，博茨瓦纳总统杜马・博科，缅甸总统敏昂莱，墨西哥总统克劳迪娅・辛鲍姆・帕尔多，印度尼西亚总统普拉博沃・苏比安托，南非总统西里尔・拉马福萨，赤道几内亚共和国总统特奥多罗・奥比昂・恩圭马・姆巴索戈，巴勒斯坦总统马哈茂德・阿巴斯，巴拿马总统何塞・劳尔・穆利诺，秘鲁总统藤森庆子，毛里求斯总理纳文钱德拉・拉姆古兰，毛里塔尼亚总统穆罕默德・乌尔德・加兹瓦尼，坦桑尼亚总统萨米娅・苏卢胡，埃塞俄比亚总统塔耶・阿茨克 - 塞拉西，尼泊尔总统拉姆・钱德拉・保德尔，黎巴嫩总统约瑟夫・奥恩，圭亚那总统穆罕默德・伊尔法恩・阿里，多哥总统让 - 吕西安・萨维・德托夫和多哥总理福尔・埃索齐姆纳・格纳辛贝，马达加斯加总统米卡埃尔・兰德里亚尼里纳，波黑塞族共和国总统萨沃・米尼奇，厄立特里亚总统伊萨亚斯・阿费沃基，伊拉克总统尼扎尔・阿米迪。
+
+白俄罗斯国家元首的贺电还发给了巴林国王哈马德・本・伊萨・阿勒哈利法，巴林王储、首相兼国防军副总司令萨勒曼・本・哈马德・阿勒哈利法，科威特国埃米尔米沙勒・艾哈迈德・贾比尔・萨巴赫和科威特王储萨巴赫・哈立德・哈马德・萨巴赫，沙特阿拉伯国王萨勒曼・本・阿卜杜勒阿齐兹・阿勒沙特和沙特阿拉伯王储兼首相穆罕默德・本・萨勒曼・本・阿卜杜勒阿齐兹・阿勒沙特，马来西亚最高元首苏丹易卜拉欣，孟加拉国总统米尔扎・法赫鲁尔・伊斯拉姆・阿拉姆吉尔，柬埔寨国王诺罗敦・西哈莫尼，赞比亚总统哈凯恩德・希奇莱马，耶路撒冷、罗得岛及马耳他圣约翰主权军事医院骑士团亲王兼大团长约翰・邓拉普，泰国国王玛哈・哇集拉隆功，斯里兰卡总统阿努拉・库马拉・迪萨纳亚克，约旦国王阿卜杜拉二世，摩洛哥国王穆罕默德六世，以色列总统伊萨克・赫尔佐格，阿尔及利亚总统阿卜杜勒马吉德・特本，安哥拉总统若昂・洛伦索，肯尼亚总统威廉・鲁托，莫桑比克总统丹尼尔・弗朗西斯科・查波，纳米比亚总统内通博・南迪 - 恩代特瓦，尼日利亚总统博拉・蒂努布，乌干达总统约韦里・穆塞韦尼，尼加拉瓜联合总统何塞・丹尼尔・奥尔特加・萨阿韦德拉和罗萨里奥・穆里略，委内瑞拉代总统德尔西・罗德里格斯，马里共和国临时总统兼武装力量最高统帅阿西米・戈伊塔，乍得总统马哈马特・伊德里斯・代比・伊特诺，多米尼加总统路易斯・罗多尔福・阿比纳德・科罗纳，哥伦比亚总统阿韦拉多・德拉埃斯普列利亚，厄瓜多尔总统丹尼尔・诺沃亚，老挝总统通伦・西苏里，新加坡共和国总统尚达曼，菲律宾总统费迪南德・马科斯（小马科斯），叙利亚总统艾哈迈德・沙拉，加纳总统约翰・德拉马尼・马哈马，利比亚总统委员会主席穆罕默德・尤尼斯・曼菲。
+
+贺电还发给了知名宗教界和社会活动人士，其中包括莫斯科及全俄大牧首基里尔、罗马教皇利奥十四世、亚美尼亚最高牧首兼全体亚美尼亚人宗主教加雷金二世、塞尔维亚圣大牧首兼佩奇大主教、贝尔格莱德 - 卡尔洛瓦茨都主教波尔菲里、全格鲁吉亚大牧首兼宗主教什奥三世。
+
+此外，亚历山大・卢卡申科还向国际和地区组织负责人祝贺节日，包括联合国、独联体、上合组织、欧亚经济委员会、集体安全条约组织、亚洲相互协作与信任措施会议、欧安组织、红十字国际委员会、国际原子能机构和联合国粮农组织。
+
+白俄罗斯总统也收到外国领导人、国际组织领导和知名人士发来的大量新年贺电。
+
+卢卡申科向儿童肿瘤、血液和免疫学科学实践中心赠送办公设备
+
+白俄罗斯将筛查所有新生儿以发现原发性免疫缺陷
+
+卢卡申科责成尽快落实儿童肿瘤中心发展计划
+
+卢卡申科将视察共和国儿童肿瘤、血液和免疫学科学实用中心
+
+noindex /noindex /noindex
+
+旅游客车与干线牵引车：图尔钦了解MAZ新系列设备
+
+联盟项目、论坛与贸易增长：科恰诺娃与外国同行通电话
+
+兰特拉托娃感谢白俄罗斯保障交换行动和建设性沟通机会
+
+2026年白俄罗斯十大外交事件：从全球南方方向到欧亚宪章倡议
+
+“感谢白俄罗斯在这类事情上的帮助”：乌克兰军人感谢白俄罗斯组织交换
+
+戈梅利医务人员队伍准备向俄罗斯和乌克兰战俘提供必要帮助
+
+民调显示：白俄罗斯人对 2026 年评价积极，年轻群体最乐观
+
+欧亚经济联盟2026：贸易增14%，新伙伴入列，AI上阵
 
 
 ---

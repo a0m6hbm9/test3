@@ -148,7 +148,7 @@ Beliau turut memaklumkan pihaknya sedang meneliti kemungkinan membawa masuk pema
 
 *2026-12-31 04:18｜TVS*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-82.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-82.jpg&q=75"></div>
 
 SIBU, 31 Dis: Kerja-kerja membaik pulih sebuah jambatan kayu di kawasan Bawang Assan telah siap dilaksanakan bagi menangani masalah struktur jambatan serta menambah baik sistem perparitan di kawasan berkenaan.
 
@@ -168,29 +168,11 @@ Katanya, beliau bersama pasukannya akan terus mendengar maklum balas rakyat, men
 
 
 ---
-### Tuanku Muhriz tarik balik darjah kebesaran, pingat sembilan individu
-
-*2026-12-31 03:11｜更新：2026-12-31 03:12｜Bernama*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/04/FW1558011_NS05_23042026_DUN_NS.jpg?w=1200&ssl=1&quality=75"></div>
-
-SEREMBAN, 31 Dis: Yang Dipertuan Besar Negeri Sembilan Tuanku Muhriz Tuanku Munawir menitahkan penarikan balik darjah kebesaran dan pingat negeri yang dikurniakan kepada sembilan individu berkuat kuasa serta-merta.
-
-Antara individu terbabit ialah beberapa pemimpin adat Negeri Sembilan.
-
-Pendaftar Darjah Datuk Mohd Zafir Ibrahim dalam kenyataan hari ini berkata ia melibatkan kurniaan Pingat Jasa Kebaktian (PJK), Pingat Khidmat Cemerlang Masyarakat (PMC), Ahli Setia Negeri Sembilan (ANS) dan Darjah Setia Negeri Sembilan (DNS) kepada Mohamad Azmi Abd Aziz, Rusli Abdullah (ANS) dan Amrus Alias (DNS).
-
-Yang turut terlibat ialah Raja Izzuddin Raja Sirajuddin (ANS, DNS), Berahan Ujang (PJK), Zainul Ariffin Abd Aziz (PJK, PMC), Mahadi Muhamad Dom (PJK), Abdul Rahman Sabtu (PJK, PMC) dan Abdul Khalid Ujang (PJK, PMC, ANS).
-
-Mohd Zafir berkata keputusan itu dibuat bagi memelihara kebesaran, kemuliaan dan kehormatan Institusi Diraja Negeri Sembilan. -TVS
-
-
----
 ### AirBorneo rekod 687,000 penumpang tahun pertama operasi
 
 *2026-12-31 07:27｜Atikah Norman*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/11/IMG_0134.JPG.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FIMG_0134.JPG.jpeg&q=75"></div>
 
 KUCHING, 31 Dis: AirBorneo Airways mencatatkan lebih 687,000 penumpang menerusi lebih 35,800 penerbangan sepanjang tahun pertama operasinya sejak mengambil alih perkhidmatan udara daripada MASwings pada 1 Januari 2026.
 
@@ -215,6 +197,24 @@ Dalam perkembangan berkaitan, AirBorneo turut melancarkan filem jenama bertajuk 
 Bagi 2027, Megat berkata, AirBorneo berhasrat meningkatkan pengalaman penumpang, memperkukuh hubungan udara serantau serta mengembangkan operasinya secara mampan.
 
 Beliau turut merakamkan penghargaan kepada penumpang atas kepercayaan yang diberikan serta Kerajaan Sarawak dan Kerajaan Persekutuan atas sokongan terhadap syarikat penerbangan itu.-TVS
+
+
+---
+### Tuanku Muhriz tarik balik darjah kebesaran, pingat sembilan individu
+
+*2026-12-31 03:11｜更新：2026-12-31 03:12｜Bernama*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F04%2FFW1558011_NS05_23042026_DUN_NS.jpg&q=75"></div>
+
+SEREMBAN, 31 Dis: Yang Dipertuan Besar Negeri Sembilan Tuanku Muhriz Tuanku Munawir menitahkan penarikan balik darjah kebesaran dan pingat negeri yang dikurniakan kepada sembilan individu berkuat kuasa serta-merta.
+
+Antara individu terbabit ialah beberapa pemimpin adat Negeri Sembilan.
+
+Pendaftar Darjah Datuk Mohd Zafir Ibrahim dalam kenyataan hari ini berkata ia melibatkan kurniaan Pingat Jasa Kebaktian (PJK), Pingat Khidmat Cemerlang Masyarakat (PMC), Ahli Setia Negeri Sembilan (ANS) dan Darjah Setia Negeri Sembilan (DNS) kepada Mohamad Azmi Abd Aziz, Rusli Abdullah (ANS) dan Amrus Alias (DNS).
+
+Yang turut terlibat ialah Raja Izzuddin Raja Sirajuddin (ANS, DNS), Berahan Ujang (PJK), Zainul Ariffin Abd Aziz (PJK, PMC), Mahadi Muhamad Dom (PJK), Abdul Rahman Sabtu (PJK, PMC) dan Abdul Khalid Ujang (PJK, PMC, ANS).
+
+Mohd Zafir berkata keputusan itu dibuat bagi memelihara kebesaran, kemuliaan dan kehormatan Institusi Diraja Negeri Sembilan. -TVS
 
 
 ---
@@ -399,44 +399,6 @@ Lau berharap kerja penambahbaikan tersebut dapat mengurangkan risiko banjir di k
 “愿我们的餐桌上，永远能为多一位客人留个位置。”
 
 最后，黄鸿圣代表南市全体市议员、管理层及工作人员，祝愿全体居民及家人2027年新年快乐。
-
-
----
-### UMNO dakwa rombakan Kabinet bercanggah titah Agong, buat keputusan muktamad 9 Januari ini
-
-*2026-12-30 16:30｜更新：2026-12-31 02:32｜TVS*
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u33FyHmuOow/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-KUALA LUMPUR, 31 Dis: UMNO akan membuat keputusan muktamad berhubung rombakan Kabinet pada Perhimpunan Agung Khas parti itu, 9 Januari ini, susulan perubahan berkenaan didakwa bercanggah dengan titah Yang di-Pertuan Agong, Sultan Ibrahim.
-
-Ketua Penerangan UMNO, Datuk Seri Azalina Othman Said berkata, Majlis Kerja Tertinggi (MKT) UMNO dalam mesyuarat pada malam Rabu menegaskan bahawa rombakan kecil Kabinet itu bercanggah dengan semangat status quo seperti yang dititahkan Yang di-Pertuan Agong pada Isnin lepas.
-
-“Status quo jelas menyebut bahawa semua menteri dan timbalan menteri untuk kembali bertugas dan meneruskan kerja masing-masing sebagaimana menjadi tumpuan utama kerajaan yang telah mengangkat sumpah jawatan di awal penggal,” katanya menerusi kenyataan media yang dikeluarkan selepas mesyuarat MKT di sini, pada Rabu.
-
-Azalina berkata, pengguguran jawatan Timbalan Perdana Menteri dan Menteri Pendidikan Tinggi juga tidak selari dengan prinsip status quo serta rombakan kecil yang dititahkan.
-
-Sehubungan itu, katanya, keputusan muktamad berhubung perkara berkenaan akan dibuat pada Perhimpunan Agung Khas UMNO, 9 Januari ini, selaras dengan Fasal 8 Perlembagaan UMNO yang menetapkan perhimpunan itu sebagai badan tertinggi parti dalam menentukan dasar.
-
-“Notis Perhimpunan Agung Khas UMNO telah dihantar kepada kesemua 191 bahagian parti itu di seluruh negara berdasarkan senarai perwakilan pada Perhimpunan Agung UMNO terdahulu.
-
-“UMNO juga mengalu-alukan kehadiran pemerhati-pemerhati termasuklah dari kalangan Wanita, Pergerakan Pemuda dan Pergerakan Puteri UMNO Bahagian-Bahagian seluruh Malaysia,” kata kenyataan itu lagi.
-
-Pada 21 Disember lalu, UMNO mengumumkan keputusan menarik sokongan terhadap Kerajaan Perpaduan atas alasan hilang kepercayaan terhadap Perdana Menteri.
-
-Penarikan sokongan itu menyaksikan semua menteri dan timbalan menteri daripada parti itu meletakkan jawatan masing-masing pada 23 Disember lalu.
-
-Bagaimanapun, selang sehari kemudian, Yang di-Pertuan Agong, Sultan Ibrahim menitahkan semua menteri dan timbalan menteri daripada parti itu supaya kekal dalam pentadbiran Kerajaan Persekutuan bagi memastikan kestabilan politik serta kelangsungan pentadbiran negara.
-
-Pada 29 Disember lalu, Anwar mengumumkan rombakan kecil Kabinet yang menyaksikan Datuk Seri Dr Ahmad Zahid Hamidi tidak lagi memegang jawatan Timbalan Perdana Menteri, sebaliknya ditawarkan portfolio Menteri di Jabatan Perdana Menteri.
-
-Rombakan itu turut menyaksikan Datuk Amar Fadillah Yusof kekal sebagai satu-satunya Timbalan Perdana Menteri, manakala Datuk Seri Dr Zambry Abdul Kadir digugurkan daripada jawatan Menteri Pendidikan Tinggi yang kini disandang Datuk Lukanisman Awang Sauni.
-
-Dalam masa sama, Anwar turut memberi tempoh sehingga 31 Disember kepada enam Menteri Barisan Nasional (BN) untuk memuktamadkan pendirian berhubung kedudukan dalam Kabinet.
-
-Menurutnya, keputusan itu perlu diputuskan dalam tempoh ditetapkan bagi mengelakkan ketidaktentuan berpanjangan, menjelang pelantikan menteri baharu yang dijadual berlangsung pada awal Januari ini.
-
-Antara menteri BN yang terlibat ialah Menteri Luar, Datuk Seri Mohamad Hasan; Menteri Pertahanan, Datuk Seri Mohamed Khaled Nordin; Menteri di Jabatan Perdana Menteri (Undang-Undang dan Reformasi Institusi), Datuk Seri Azalina Othman Said; Menteri Pelaburan, Perdagangan dan Industri, Datuk Seri Johari Abdul Ghani; Menteri Perladangan dan Komoditi, Datuk Seri Noraini Ahmad serta Menteri Sumber Asli dan Kelestarian Alam, Datuk Seri Arthur Joseph Kurup. – TVS
 
 
 ---

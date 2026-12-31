@@ -4,6 +4,8 @@
 
 2027請假攻略！ 兒童+清明「請3休9」.12月「請4休10天」
 
+2026/12/31 20:40 / 台北報導 / 臺北市
+
 即將進入2027年，大家想好休假要怎麼安排，要去哪玩了嗎？大家對新的一年想要有更多期待，不妨從規劃連假開始，上半年除了元旦、春節，像是四月的兒童節加清明節，可以「請三天休九天」，年底的行憲紀念日，請休四天，就可以一路休到跨年元旦假期結束至少十天，不少人也會根據假期長短來規劃去哪裡玩，旅行社業者也舉例，像是十月國慶日等連假，還是需要請假，可能還是較多會選擇主題性旅遊，不過像年底耶誕節，可能就會有許多人選擇到有節慶氛圍的國家去旅遊。
 
 外出旅遊吃美食欣賞自然風光，享受假期美好時光，不少人會把握連假，到國內外遊山玩水，2027年羊年到來，什麼時候能出去玩，又要去哪玩大家想好了嗎。
@@ -20,10 +22,6 @@
 
 不只要上班賺錢，也要好好規畫個人休假，把握時間休息出遊，讓自己充個電。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313118022.jpg&q=1"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313118021.jpg&q=75"></div>
-
 標籤：旅遊、請假、攻略、2027
 
 
@@ -33,6 +31,8 @@
 *2026-12-31 19:55｜華視新聞網*
 
 厄瓜多軍機衝出跑道撞店家！ 烈焰竄天至少2死
+
+2026/12/31 19:55 / 楊希哲 端正博 報導 / 厄瓜多
 
 南美洲國家厄瓜多發生軍機失事意外！一架載有5人的小型軍機，當地時間30日下午，在南部城市昆卡緊急降落時，竟然一路衝出跑道，撞上機場外的汽車零件行，瞬間燃起熊熊大火。機上2名軍人不幸罹難，其餘3人受傷送醫，至於地面受到波及的平民，確切傷亡人數目前還不清楚。
 
@@ -48,12 +48,6 @@
 
 事發機場關閉約5個小時後，當天晚間已經恢復起降，厄瓜多民航局指出，早在緊急降落之前，機組人員就曾通報，已經完全無法操控飛機，當局也已經成立調查小組，要釐清這架軍機究竟出了什麼問題。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313118021.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313118015.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313118016.jpg&q=75"></div>
-
 標籤：意外、大火、跑道、軍機、失事
 
 
@@ -63,6 +57,8 @@
 *2026-12-31 19:50｜華視新聞網*
 
 謝盈盈PO「雞肉地瓜便當」 雲林鄉親抗議：怎麼沒蔬菜
+
+2026/12/31 19:50 / 蔡敦盈 吳建宏 洪年輝 雲林報導 / 雲林縣
 
 雲林縣文化觀光處長謝盈盈，上任後在社群分享上班的便當照，其中一份是雞肉絲配白飯跟地瓜，卻因為沒有青菜引來鄉親熱議，說雲林是蔬菜王國，怎麼沒有青菜完全不能接受。謝盈盈強調重心放在工作上，菜色有什麼吃什麼，今(31)日中午她又PO出最新便當照，菜色豐富了許多，雲林是農業大縣，擁有農產廊帶特色，蔬果供應全台灣最多，稻米產量也是全國第一，新團隊上任，未來也要打造AI園區推廣農產品。
 
@@ -74,12 +70,6 @@
 
 雲林縣府新團隊上任後開工，要大力推銷農產品，未來要結合AI科技，打造農業雙技園區，讓雲林農產美食持續發。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115565.jpg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313118016.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313118015.jpg&q=75"></div>
-
 標籤：抗議、蔬菜、鄉親、謝盈盈
 
 
@@ -89,6 +79,8 @@
 *2026-12-31 19:45｜華視新聞網*
 
 靠遊戲手把打仗！ 烏「AI防空系統」剋俄無人機
+
+2026/12/31 19:45 / 綜合報導 / 烏克蘭
 
 烏俄戰爭仍持續進行，而這幾年下來，烏克蘭除了展現無人機作戰能力，最近更將AI人工智慧，整合到傳統防空系統上，如今烏軍已經有幾款「AI砲塔」，能以AI精準追蹤俄軍的「見證者」等無人機，甚至是巡弋飛彈，而烏軍士兵只需要在安全地點，靠著一支遊戲手把，在目標被鎖定後按鈕開火，將俄軍目標擊落。
 
@@ -112,6 +104,8 @@
 
 日本遊客吃到「豆棗」驚豔 台網友熱心指引哪買
 
+2026/12/31 19:45 / 綜合報導 / 臺北市
+
 台灣的在地美食，最近又成功征服了日本遊客的胃！有一位日本網紅來台旅遊，在飯店吃早餐時，意外愛上了清粥小菜常見的配角「豆棗」，甜甜的滋味讓她念念不忘，特地發文求助哪裡買得到。但不只豆棗，台灣美食享譽國際，還有番薯酥跟烤玉米粒等，也都成為許多日本觀光客來台必吃、必買的熱門選項。
 
 才說日本遊客對台式鍋貼驚為天人，現在對台灣食物驚豔的日本客再添一人，驚豔的是哪位它豆棗，橘紅色的顏值甜甜的口感，是白粥的好搭檔之一。
@@ -124,12 +118,6 @@
 
 也有日本客發文說吃台灣的番薯酥，一片接一片停不下來，還有日本客吃完烤玉米本尊後，還迷上了雲林農會推出的烤玉米粒，炭烤香搭酥脆口感，讓日本旅客來台灣的嘴欲罷不能。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbe%2F6a%2F22%2Fc6%2Fbe6a22c6595e8a99e68790c061a55ca6.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313118014.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313118011.jpg&q=75"></div>
-
 標籤：美食、遊客、豆棗、在地
 
 
@@ -139,6 +127,8 @@
 *2026-12-31 19:40｜華視新聞網*
 
 遭控盲開死亡證明！ 名醫吳茂仁50萬交保喊冤
+
+2026/12/31 19:40 / 綜合報導 / 臺北市
 
 從業超過三十年的內科名醫吳茂仁，具有支援住宅、安養機構死者行政相驗資格，卻被檢舉，涉嫌未經了解死因就開立死亡證明，甚至只派助理到場，台北地檢署複訊後，裁定50萬元交保，而他在二十多年前，就曾被民代質疑濫開死亡證明，當時查無不法，而這回又被指控，吳茂仁則是反擊，強調純粹是為民服務，否認違法。
 
@@ -156,10 +146,6 @@
 
 吳茂仁醫師解釋所有行為，純粹是出於良心要服務社區，有沒有違法交給司法釐清，但捲入風波時隔多年，名醫再度受到關注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611103099300.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610173090944.jpg&q=75"></div>
-
 標籤：名醫、交保、死亡證明、吳茂仁
 
 
@@ -169,6 +155,8 @@
 *2026-12-30 19:45｜華視新聞網*
 
 遭控救援狗園藉機募資盜款 潘慧如：未經手283萬善款
+
+2026/12/30 19:45 / 綜合報導 / 臺北市
 
 藝人潘慧如以愛小動物聞名，之前還開過寵物旅館，不過她在今年初，幫忙揭發高雄「美濃森林狗園」不當飼養案，但現在卻被狗園的林姓負責人指控，她是「假救援真竊盜」。當中還涉及「283萬善款流向不明」。今(30)日潘慧如舉行記者會澄清，她認為「善良不應該成為被傷害的理由」。
 
@@ -180,12 +168,6 @@
 
 志工說：「只有潘慧如願意伸出援手，從虎斑就醫安置到後續照顧的整個過程，潘慧如自始至終僅提供金錢援助及相關協助，她從未接觸過虎班。」動保協會出面交代捐款流向，強調200多萬的善款，潘慧如全程沒經手，甚至還靠義賣再捐出50萬，對此高雄動保處也表示，現在美濃森林狗園，還有58隻狗狗在裡面，目前已經稽查25次，未來也將會不定期稽查。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/67/3a/7e/28/673a7e281acdc870dee150edc4bd9e44.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612313118022.jpg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313118021.jpg&q=75"></div>
-
 標籤：救援、狗園、潘慧如
 
 
@@ -196,7 +178,9 @@
 
 彰化分署1/5精品法拍登場！名牌包最低千元起標 2架直升機不到3百萬！
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/6e/65/a1/4d/6e65a14d97fb68fa03383e3843827b54.webp"></div><p align="center"><em>(圖/翻攝自 法務部行政執行署彰化分署)</em></p>
+2026/12/30 14:00 / 武廷融 綜合報導 / 彰化縣
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F6e%2F65%2Fa1%2F4d%2F6e65a14d97fb68fa03383e3843827b54.webp&q=75"></div><p align="center"><em>(圖/翻攝自 法務部行政執行署彰化分署)</em></p>
 
 法務部行政執行署彰化分署將於 1 月 5 日上午 10 時，在彰化縣警察局一樓中庭公開拍賣 26 個名牌包，包括愛馬仕、香奈兒、迪奧等知名精品，最低起標價僅新台幣 1,000 元。另外同日下午將於員林廳舍辦理不動產聯合拍賣，包括兩架直升機與相關零件，合併拍賣底價下殺至 274 萬 2,000 元。
 
@@ -210,12 +194,6 @@
 
 其他標的包括彰化縣溪湖鎮、二林鎮、社頭鄉及芬園鄉等地之土地或建物(含持分標的)，下午 2 時 30 分起受理現場投標，下午3 時公開開標。歡迎有興趣參與法拍、關心公義的民眾踴躍參與法拍。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/04/d0/0b/d4/04d00bd477837fe263d3ac5f6560dc57.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611113099764.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612313117866.jpg"></div>
-
 標籤：拍賣、彰化、精品、包包、直升機、法拍
 
 
@@ -225,6 +203,8 @@
 *2026-12-29 13:10｜華視新聞網*
 
 鳥嘴潭神祕標誌矗立路口17年 用路人霧煞煞
+
+2026/12/29 13:10 / 綜合報導 / 南投縣
 
 南投草屯鳥嘴潭附近，有一面存在了17年的神祕交通標誌，因為圖案是一輛貨車車斗冒出火焰，路過民眾誤以為是「禁止火燒車」，到底是什麼意思。
 
@@ -238,12 +218,6 @@
 
 原本要傳達的交通管制訊息，反而成了民眾猜不透的路口謎題，高公局表示，後續將和南投縣府相關單位會勘，若確認沒有設置必要，就會由高公局負責移除，這面在路口17年的神秘標誌，也可能就此走入歷史。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117830.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117829.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612313117835.jpg&q=75"></div>
-
 標籤：交通、標誌、神祕、鳥嘴潭
 
 
@@ -254,23 +228,19 @@
 
 高雄內門「初二歡喜回娘家」辦桌活動 席開300桌 限量開訂
 
+2026/12/30 15:46 / 林彥廷 綜合報導 / 高雄市
+
 <div align="center"><img src="https://www.cts.com.tw/data/images/d3/cc/63/0f/d3cc630fc6154ba4ad2564dde0905e1b.webp"></div><p align="center"><em>圖 / 高雄市政府農業局</em></p>
 
 高雄市政府農業局輔導內門區農會將於116年2月7日農曆大年初二，在內門南海紫竹寺舉辦「初二歡喜回娘家，喜氣洋洋呷辦桌」活動，預計席開300桌，每桌定價8,200元，邀請民眾攜家帶眷來內門，享受總舖師精心烹調的辦桌佳餚，感受熱鬧的新春團圓氣氛。 圖 / 高雄市政府農業局
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/ba/34/bd/eb/ba34bdeb3616c88067de2cd56adab07a.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fba%2F34%2Fbd%2Feb%2Fba34bdeb3616c88067de2cd56adab07a.webp&q=1"></div>
 
 高雄市內門區素有「總舖師故鄉」美譽，辦桌文化承載地方人情與飲食記憶。內門區農會結合大年初二回娘家的傳統習俗，以及在地總舖師的好手藝，讓返鄉團聚的家人圍坐一桌，也邀請各地朋友認識內門的農業特色與辦桌文化，今年辦桌由洪輝雄、吳義雄、李文棧及陳美花等4位總舖師展現廚藝，推出10道寓意吉祥的料理，包括「金雞報喜迎春祥」黃金蟲草人蔘雞、「年年有魚福滿堂」清蒸龍虎斑、「龍躍祥雲聚滿堂」龍膽石斑火鍋及「大唐御品賀新歲」腿庫等，以澎湃佳餚迎接新春。
 
 內門區也擁有豐富的農業資源，包含風味濃郁的龍眼、鳳梨、荔枝等特色農產，透過辦桌活動結合在地食材與傳統料理技藝，不僅讓民眾品嚐內門好滋味，也讓更多人看見在地農業的特色與農會及農民的用心，農業局也將持續輔導內門區農會，結合農特產品與地方文化，推廣龍鳳酥、龍眼乾禮盒等特色農產，讓內門的好物與好滋味被更多人認識。
 
 高雄市政府農業局姚志旺局長表示，「初二回娘家呷辦桌」今年邁入第13年，已是結合農業、飲食文化與觀光旅遊的重要品牌，農業局誠摯邀請全國民眾，春節期間不妨攜家帶眷親臨內門，串聯旗山、美濃、六龜、杉林及甲仙等周邊景點走春，品嚐道地辦桌料理，以行動支持高雄優質農業，有興趣的民眾趕快把握機會預約訂桌。
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612133111493.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611153101264.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611153101223.jpg"></div>
 
 標籤：辦桌、高雄、內門
 
@@ -282,6 +252,8 @@
 
 柯莉絲汀願披白袍戰立委補選 林昱孜批：政治投機
 
+2026/12/31 19:40 / 陳建邦 嘉義報導 / 嘉義市
+
 美食網紅柯莉絲汀之前以無黨籍參選嘉義市議員落選，她昨(30)日表態，願代表民眾黨投入2027年嘉義市立委補選，引來曾代表民眾黨參選議員的林昱孜不滿，痛批「這就是最標準的政治投機」，民眾黨嘉義市部主委張啓楷之前曾說，挺國民黨前嘉義市長黃敏惠出戰，面對柯莉絲汀的表態，他說歡迎有意爭取者表達意願，但也強調嘉義市是藍白合示範區，這次補選能否來得及整合，待兩黨中央做最後決定，沒有把話說死。
 
 網紅柯莉絲汀說：「我有意代表台灣民眾黨投入嘉義市立委補選，心存善念，盡力而為。」不過此話一出，也引來白營幹部，這次代表民眾黨出戰議員，以400多票成為落選頭的林昱孜不滿。
@@ -292,12 +264,6 @@
 
 至於綠營，嘉義市立委補選參選人(民)曾錦源說：「希望能夠有機會來第一線國會，透過立法監督。」相較藍白還在喬合不合，民進黨已經拍板由律師曾錦源出戰，嘉義市這個藍白合示範區，2027立委補選，是合還是各走各的，持續受關注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313118009.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313118010.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313118008.jpg&q=75"></div>
-
 標籤：立委、補選、林昱孜、柯莉絲汀
 
 
@@ -305,6 +271,8 @@
 ### TaiwanPlus英語時事節目《Taiwan Talks》訪印度退役中將 - 娛樂
 
 *2026-12-31 17:30｜華視新聞網*
+
+2026/12/31 17:30 / 楊慧敏 / 臺北市
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fed%2Fa1%2F1f%2Fd6%2Feda11fd63da418ceb434fe8be2b003d2.webp&q=75"></div><p align="center"><em>TaiwanPlus英語時事節目《Taiwan Talks》訪印度退役中將</em></p>
 
@@ -324,8 +292,6 @@ TaiwanPlus 執行長何國華表示，《 Taiwan Talks 》是 TaiwanPlus 面向�
 
 《 Taiwan Talks 》以台灣為觀察起點，聚焦國際政治、地緣戰略、國家安全、全球經濟及科技發展等重要議題，透過深度訪談、專業分析與多元觀點交鋒，協助國際觀眾理解印太局勢，以及台灣在其中扮演的關鍵角色，讓來自台灣的觀點成為國際公共對話的一環。歡迎至 TaiwanPlus 官網 及《 Taiwan Talks 》YouTube 頻道 收看，掌握印太局勢最新動態。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612273116371.jpg&q=75"></div>
-
 標籤：英語、時事
 
 
@@ -335,6 +301,8 @@ TaiwanPlus 執行長何國華表示，《 Taiwan Talks 》是 TaiwanPlus 面向�
 *2026-12-30 11:22｜華視新聞網*
 
 從小眾精品到日常小奢侈 便利商店精品咖啡以風味創新與跨界聯名帶動浪潮
+
+2026/12/30 11:22 / 綜合報導 / 臺北市
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff6%2F02%2Fda%2F57%2Ff602da5772475903bae50c49aa5b9b8e.webp&q=75"></div><p align="center"><em>圖一、非價格討論與正面話題類型佔比</em></p>
 
@@ -370,12 +338,6 @@ TaiwanPlus 執行長何國華表示，《 Taiwan Talks 》是 TaiwanPlus 面向�
 
 資料涵蓋：社團、論壇與 Threads 等網友自然討論，統一超商 CITY PRIMA 精品咖啡共 4,438 筆、全家 Let’s café 單品咖啡共 1,613 筆。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117695.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117694.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117693.jpg&q=75"></div>
-
 標籤：精品咖啡
 
 
@@ -398,6 +360,8 @@ TaiwanPlus 執行長何國華表示，《 Taiwan Talks 》是 TaiwanPlus 面向�
 
 上千宮廟齊聚佛光山 宗教團體跨海交流進場方式大不同
 
+2026/12/25 19:45 / 綜合報導 / 高雄市
+
 高雄佛光山今(25)日舉行世界神明聯誼會，來自全球各地的宗教團體齊聚一堂，各國進場方式也大不同！菲律賓宿霧聖嬰團身穿華麗傳統服飾，主舞者站在正中央，雙手捧著聖嬰像祈福；美國原住民則戴上鷹羽冠，唱著傳統歌謠進場；台灣各地宮廟則是以神轎和陣頭迎請神明，更有巴西信眾遠道而來，捧著聖尊參與盛會，讓這場聯誼會充滿異國風情。
 
 身穿華麗傳統服飾，搭配飄逸長裙，手持羽毛扇，隨著音樂翩翩起舞，主舞者站在隊伍中央，雙手捧著聖嬰像祈福，這是來自菲律賓宿霧的聖嬰團，頭戴鷹羽冠穿著傳統服飾，跟著歌謠開心歌唱，這是美國印地安原住民，他們信仰的是大地之神，雖然沒有神像，但他們身上的裝扮都具有神聖意涵。
@@ -408,12 +372,6 @@ TaiwanPlus 執行長何國華表示，《 Taiwan Talks 》是 TaiwanPlus 面向�
 
 2024帶耶穌2026帶聖母瑪利亞聖方濟各，來自巴西的信眾手抱聖尊，這是他們第三次參加，2017年他們曾帶著遠在巴西，300年來從未踏出國門的黑聖母來台，當時吸引大批民眾關注，這場聯誼會超過，1000家海內外宮廟共襄盛舉，這場世界神明聯誼會，不只有各國神明齊聚，更能看見不同國家的信仰特色。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116886.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fde%2F93%2F93%2F5b%2Fde93935bb76e08d0a3a77e4232cd5e39.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117994.jpg&q=75"></div>
-
 標籤：高雄、佛光山、宗教、宮廟
 
 
@@ -421,6 +379,8 @@ TaiwanPlus 執行長何國華表示，《 Taiwan Talks 》是 TaiwanPlus 面向�
 ### 放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法 - 財經
 
 *2026-09-04 16:57｜華視新聞網*
+
+2026/09/04 16:57 / 黃育仁 綜合報導 / 臺北市
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
@@ -434,14 +394,6 @@ TaiwanPlus 執行長何國華表示，《 Taiwan Talks 》是 TaiwanPlus 面向�
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fa6%2F8e%2F62%2Fed%2Fa68e62ed3eecb00242bc7be362d8b4e1.webp&q=75"></div>
-
 標籤：台達電、盧燕俐、鈔錢部署
 
 
@@ -451,6 +403,8 @@ TaiwanPlus 執行長何國華表示，《 Taiwan Talks 》是 TaiwanPlus 面向�
 *2026-12-26 23:00｜華視新聞網*
 
 看見不一樣的陳淑麗！終身投入公益、勤學精進瑜伽｜華視新聞雜誌
+
+2026/12/26 23:00 / 謝陳安 採訪/撰稿 張書堯 柯冠丞 攝影/剪輯 / 臺北市
 
 提到藝人陳淑麗，許多四、五、六年級生，對她的印象，可能還停留在，早年伸展台上的亮麗身影，以及電視劇中熟悉的面孔。陳淑麗35歲時，在一次偶然的機會擔任義工，從此她的人生，開始走向另一條，與五光十色演藝圈，截然不同的路。從當紅名模、電視劇《上錯天堂投錯胎》的莊嘉嘉，到投身公益、推動反菸運動，成為董氏基金會的終身義工。今年77歲的她，是一位瑜伽高手，還開班授課當老師。陳淑麗為何決定，在事業巔峰之際，轉身投入公益？從明星到義工，陳淑麗的人生故事，一起來看。
 
@@ -500,12 +454,6 @@ TaiwanPlus 執行長何國華表示，《 Taiwan Talks 》是 TaiwanPlus 面向�
 
 曾經是伸展台上的亮麗焦點，轉身投身公益現場，擔任終身志工，人生軌道進入瑜伽教室，她以不同身分，為生命各階段寫下註記。年齡不是問題，她持續學習，陳淑麗的下半場人生，依舊綻放精彩亮點。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202609%2F202609263082409.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F0b%2F92%2F76%2F7a%2F0b92767a8134704bfa00a0d7bbf08908.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fde%2F86%2F33%2Fe0%2Fde8633e0334556af7b0d72b31a8266d1.webp&q=75"></div>
-
 標籤：藝人、明星、瑜珈、華視新聞雜誌、孫越、陳淑麗、反菸、公益
 
 
@@ -513,6 +461,8 @@ TaiwanPlus 執行長何國華表示，《 Taiwan Talks 》是 TaiwanPlus 面向�
 ### 宜蘭綠博登場！　18展區「寓教於樂」　傳達環境永續理念 - 藝文
 
 *2026-03-28 23:56｜華視新聞網*
+
+2026/03/28 23:56 / 綜合報導
 
 年度環境永續盛事「2026宜蘭綠色博覽會」，3月28日在蘇澳武荖坑風景區登場！今年綠博以格致寶藏為主題，展開為期44天的活動，有18個永續展區寓教於樂，傳達環境永續、愛護自然生態的理念，更還有親子設施可以讓家長和小朋友一起同樂，
 
@@ -524,12 +474,6 @@ TaiwanPlus 執行長何國華表示，《 Taiwan Talks 》是 TaiwanPlus 面向�
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612313118050.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612313118046.jpg"></div>
-
 標籤：宜蘭、環境、博覽會、永續
 
 
@@ -540,6 +484,8 @@ TaiwanPlus 執行長何國華表示，《 Taiwan Talks 》是 TaiwanPlus 面向�
 
 兩大音樂盛事拚場！網盤點「5台灣之光」回家鄉
 
+2026/12/05 18:40 / 綜合報導 / 高雄市
+
 亞洲明星盛典AAA，今(115)年重返高雄世運主場館，像是池昌旭、金宣虎、高允真等，還有多組人氣團體，他們趁著昨(4)日抵台後的空檔，在高雄逛街購物，讓不少幸運粉絲遇上，這次登台的除了擔任主持人的周子瑜來自台灣，TWICE師妹團OURBIRTHDAY中的謝佳軒，就是高雄人，還有CORTIS中的謝雨凡等等，都是台灣囡仔，不過，有24名成員的tripleS，疑似有2個團員因為護照問題無法如期前來，臨時取消今天的演出。
 
 韓劇男神金宣虎，出現在百貨賣場，發現被拍，立刻熱情揮手，酒窩魅力，瞬間讓專櫃人員淪陷，男神級的還有他，民眾說：「那個是誰。」，不用猜就是池昌旭，超商外路邊，百貨商場逛公仔專櫃，不少幸運粉絲遇上大咖男星，亞洲明星盛典AAA，15號的女主持人，就是TWICE中的台灣女孩周子瑜，而她們的師妹團OURBIRTHDAY，成員中金髮的謝佳軒，也來自台灣，而且就是主場高雄人，一到高雄就當起地陪，帶著團員走景點。
@@ -547,11 +493,5 @@ TaiwanPlus 執行長何國華表示，《 Taiwan Talks 》是 TaiwanPlus 面向�
 不只台灣女孩，還有台灣男孩，像是BTS師弟團CORTIS，CORTIS成員趙雨凡說：「準備好了嗎。」，成員中的趙雨凡，以及&TEAM成員王奕翔，都是來自台灣新北，還有一個團體，讓粉絲等好久，今(5)日下午約4點半，終於走進機場入境大廳，有24個人的大型團tripleS，成員中的許念慈，則是台灣台北人，5位台灣囡仔，這次都隨團回家鄉演出。
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117830.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612313117829.jpg&q=75"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

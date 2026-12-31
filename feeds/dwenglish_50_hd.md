@@ -112,7 +112,7 @@ Drinking alcohol is part of everyday life in the Czech Republic. But given the t
 
 *2026-12-31 09:38*
 
-More than 60 people are feared dead after an avalanche buried a village in Kashmir's Gurez valley. Heavy snowfall has disrupted rescue operations and stranded people across the Himalayan region. DW has more.
+More than 60 people are feared dead after an avalanche buried a village in Kashmir's Gurez valley. Heavy snowfall has disrupted rescue operations and stranded people across the Himalayan region.
 
 標籤：News
 
