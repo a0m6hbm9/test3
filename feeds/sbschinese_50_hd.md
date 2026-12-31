@@ -10,7 +10,7 @@ Woolworths 聲明中表示，貨品供應逐步改善，近日銷售額受到的
 
 Published 31 December 2026 1:12 pm
 
-Updated 57 min ago, 1:24 pm
+Updated 2 hrs ago, 1:24 pm
 
 Woolworths 於 2026 年 12 月初遭受網絡攻擊，暫停網上購物服務外，內部訂貨、庫存管理及供應鏈系統亦受影響，導致多個州份分店營運陷入混亂。
 
@@ -88,7 +88,7 @@ Janus Electric 旗下的油改電貨車。 Credit: Janus Electric
 
 Published 30 December 2026 6:49 pm
 
-Updated 19 hrs ago, 6:56 pm
+Updated 20 hrs ago, 6:56 pm
 
 專門將柴油貨車改裝成電動貨車的公司 Janus Electric，向澳洲證券交易所 (ASX) 發聲明，證實周日 (12 月 27 日) 雪梨西南區 Moorebank 一個充電站，旗下車輛在充電期間，懷疑過熱引發火災。
 
@@ -130,7 +130,7 @@ Updated 19 hrs ago, 6:56 pm
 
 Published 30 December 2026 3:05 pm
 
-Updated 22 hrs ago, 3:50 pm
+Updated 23 hrs ago, 3:50 pm
 
 世界各地不同社群，有各自的傳統習俗，相信透過特定儀式，能為新一年帶來好運、財富及新機遇。SBS 多種語言節目製作人，分享不同社群別具特色的新年慶祝方式。
 
@@ -552,7 +552,7 @@ Published 20 August 2026 3:04 pm
 
 芬蘭總統表示，烏克蘭戰事已波及鄰近地區，並引發魯莽及危險的情況。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F8d%2Fb8%2F0a19b2dc4f69a72e22864d5eb209%2F20261224160546431544-original.jpg&q=75"></div><p align="center"><em>A bright orange glow and a thick plume of white smoke rise from a small fire among snow-covered evergreen trees on a steep mountainside.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/8d/b8/0a19b2dc4f69a72e22864d5eb209/20261224160546431544-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A bright orange glow and a thick plume of white smoke rise from a small fire among snow-covered evergreen trees on a steep mountainside.</em></p>
 
 芬蘭國防部長表示，空軍軍機從邊境開始追蹤一個飛行物，其後在芬蘭中部 Pihtipudas 東北約 20 公里 Havukkamäki 地區將其擊落。 Source: AAP / Finland Air Force / EPA
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-31T02:44:04+00:00</updated>
+  <updated>2026-12-31T03:52:46+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,49 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/shepparton-push-to-immortalise-hometown-hero-jarman-impey/107547172</id>
+    <title>Shepparton's push to immortalise hometown hero Jarman Impey</title>
+    <updated>2026-12-31T03:52:46+00:00</updated>
+    <author>
+      <name>Tyrone Dalton</name>
+    </author>
+    <content type="html"><![CDATA[<p>As a professional AFL player, Jarman Impey would regularly travel home to Shepparton and run football clinics for children and visit family.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/shepparton-push-to-immortalise-hometown-hero-jarman-impey/107547172"/>
+    <summary>As a professional AFL player, Jarman Impey would regularly travel home to Shepparton and run football clinics for children and visit family.</summary>
+    <category term="AFL"/>
+    <category term="Australian Rules Football"/>
+    <category term="Indigenous Peoples"/>
+    <published>2026-12-31T03:52:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/sydney-hobart-2026-bci-origami-overall-winners-trophy/107546930</id>
+    <title>BCI Origami crew presented with Sydney Hobart trophy after 'race for everyone'</title>
+    <updated>2026-12-31T03:39:36+00:00</updated>
+    <content type="html"><![CDATA[<p>The crew of New Caledonian yacht BCI Origami has been presented with the trophy for Overall Honours. Meanwhile in the Melbourne to Hobart Yacht Race, Line Honours winner Cadibarra has also been named Overall winner.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/sydney-hobart-2026-bci-origami-overall-winners-trophy/107546930"/>
+    <summary>The crew of New Caledonian yacht BCI Origami has been presented with the trophy for Overall Honours. Meanwhile in the Melbourne to Hobart Yacht Race, Line Honours winner Cadibarra has also been named Overall winner.</summary>
+    <category term="Sailing"/>
+    <published>2026-12-31T03:39:36+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/golden-north-acknowledges-ice-cream-supply-issue/107547004</id>
+    <title>Ice cream maker apologises as supply problems prompt customer 'angst'</title>
+    <updated>2026-12-31T03:28:58+00:00</updated>
+    <author>
+      <name>Tahlia Fahey and Daniel Keane</name>
+    </author>
+    <content type="html"><![CDATA[<p>In-store shortages of Golden North ice cream products have left freezers empty and customers frosty, prompting an apology from the company which says it is working "to restore supply as quickly as possible".
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/golden-north-acknowledges-ice-cream-supply-issue/107547004"/>
+    <summary>In-store shortages of Golden North ice cream products have left freezers empty and customers frosty, prompting an apology from the company which says it is working "to restore supply as quickly as possible".</summary>
+    <category term="Food and Beverage Processing Industry"/>
+    <category term="Food and Drink"/>
+    <category term="Retail Industry"/>
+    <published>2026-12-31T03:28:58+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-31/jeffrey-epstein-report-shows-law-enforcement-failures-new-mexico/107547176</id>
     <title>Epstein report exposes 'societal failures' for not investigating abuse</title>
@@ -167,7 +210,7 @@
     <title>Man charged with murder as police allege hit-and-run was 'premeditated'</title>
     <updated>2026-12-30T23:52:15+00:00</updated>
     <author>
-      <name>Giselle Wakatama</name>
+      <name>Giselle Wakatama and Jess Scully</name>
     </author>
     <content type="html"><![CDATA[<p>Police were called to High Street, Greta late last night, where a 28-year-old man had allegedly been hit by a ute.
 </p>]]></content>
@@ -311,51 +354,5 @@
     <category term="Indigenous Australians"/>
     <category term="Rural and Remote Communities"/>
     <published>2026-12-30T21:07:08+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/cape-otway-lighthouse-renovation-oldest-light-station/107507604</id>
-    <title>After 178 years, oldest lighthouse on Australian mainland gets restoration</title>
-    <updated>2026-12-30T21:04:41+00:00</updated>
-    <author>
-      <name>Jonathon Kendall</name>
-    </author>
-    <content type="html"><![CDATA[<p>Workers find time capsules inside the wall panels of the Cape Otway lighthouse, placed there during past renovations in 1889 and 1939.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/cape-otway-lighthouse-renovation-oldest-light-station/107507604"/>
-    <summary>Workers find time capsules inside the wall panels of the Cape Otway lighthouse, placed there during past renovations in 1889 and 1939.</summary>
-    <category term="History"/>
-    <category term="Oceans"/>
-    <category term="Human Interest"/>
-    <category term="Marine Incidents"/>
-    <category term="Travel and Tourism"/>
-    <published>2026-12-30T21:04:41+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/qld-road-death-toll-2026/107531970</id>
-    <title>More than 300 people die on Queensland roads for the third year in a row</title>
-    <updated>2026-12-30T20:46:23+00:00</updated>
-    <content type="html"><![CDATA[<p>The number of Queensland road fatalities in 2026 hit the 300 mark for the third year in a row.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/qld-road-death-toll-2026/107531970"/>
-    <summary>The number of Queensland road fatalities in 2026 hit the 300 mark for the third year in a row.</summary>
-    <category term="Road Accidents and Incidents"/>
-    <category term="Roads"/>
-    <published>2026-12-30T20:46:23+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/mixed-feelings-for-cuban-diaspora-in-australia-following-strikes/107545392</id>
-    <title>Cubans in Australia experiencing anger and hope over US strikes</title>
-    <updated>2026-12-30T20:29:48+00:00</updated>
-    <author>
-      <name>Bridget Fitzgerald and Steve Vivian</name>
-    </author>
-    <content type="html"><![CDATA[<p>Some Cubans living in Australia have condemned the US strikes on Havana, while others are calling for Donald Trump to escalate things further.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/mixed-feelings-for-cuban-diaspora-in-australia-following-strikes/107545392"/>
-    <summary>Some Cubans living in Australia have condemned the US strikes on Havana, while others are calling for Donald Trump to escalate things further.</summary>
-    <category term="World Politics"/>
-    <category term="War"/>
-    <category term="International Law"/>
-    <published>2026-12-30T20:29:48+00:00</published>
   </entry>
 </feed>

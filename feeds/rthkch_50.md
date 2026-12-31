@@ -1,8 +1,64 @@
+### 工廈單位未獲批准改建成迷你倉　業主不遵從清拆令罰款6萬多元
+
+*2026-12-31 11:43*
+
+一名業主不遵從《建築物條例》發出的清拆令及修葺令，昨日在西九龍裁判法院被定罪及判罰款合共68000多元，當中36000多元是因應罪行持續的日數而判處的罰款。 有關個䅁涉及荃灣半山街一幢工業大廈改建成迷你倉單位。有關改建及加建工程未有事先獲屋宇署批准及同意，並阻礙逃生途徑及消防和救援進出途徑，同時影響樓宇的耐火結構。屋宇署根據《建築物條例》向業主發出一張清拆令及一張修葺令，但業主沒有履行法定命令，遭屋宇署檢控。 屋宇署發言人說，違例改建引致阻礙逃生途徑及消防和救援進出途徑，或影響樓宇的耐火結構，可導致嚴重後果，業主必須盡快遵從清拆令及修葺令。對於未有遵從清拆令及修葺令的業主，屋宇署會繼續採取執法行動，包括提出檢控，以保障樓宇及公眾安全。
+
+
+---
+### 國際航空運輸協會收緊攜帶外置充電器安排
+
+*2026-12-31 11:37*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883500_1_20261231114000.jpg?w=800&ssl=1&quality=75"></div>
+
+協會不建議在飛行時以外置充電器為其他電器產品充電。（路透社資料圖片）
+
+國際航空運輸協會（IATA）明日（2027年1月1日）起，收緊攜帶俗稱「尿袋」的外置充電器安排，所有乘客及機組人員均不得攜帶超過100Wh的外置充電器上機，每人限帶2個。 以往部分航空公司酌情容許攜帶100Wh至160Wh外置充電器的安排會取消。 協會又規定，飛行途中亦不得為外置充電器充電，亦不建議在飛行時以外置充電器為其他電器產品充電。
+
+
+---
+### 粉嶺軍地北村有倉庫起火　消防到場灌救
+
+*2026-12-31 11:37*
+
+粉嶺軍地北村發生火警，現時約20人疏散。 事發上午約11時，警方接獲多宗報案。消防表示，現場有一個倉庫起火，火場面積約25米乘25米，正出動一條喉及一隊煙帽隊灌救。 消防處表示，如市民受到隨風飄散的煙霧和異味影響，請盡量留在室內及關閉門窗，並保持鎮定。
+
+
+---
+### 芙蓉泌村斜坡倒塌5名被捕非法勞工提堂　案件押後
+
+*2026-12-31 11:34*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883498_1_20261231114416.jpg?w=800&ssl=1&quality=75"></div>
+
+5名持雙程證男子涉嫌違反逗留條件，在觀塘裁判法院提堂。（鍾家銘攝）
+
+飛鵝山芙蓉泌村一幅私人斜坡周一倒塌，一名懷疑非法勞工死亡。警方暫拘捕17人，其中5名持雙程證男子涉嫌違反逗留條件，案件在觀塘裁判法院提堂。 5名福建籍被告，任職地盤工人，年齡介乎47至56歲，暫時毋須答辯。控方指被告以來港工作為目的而非旅遊，違反逗留條件。申請押後案件8星期，以等候警方進一步調查。署理主任裁判官將案件押後至明年2月12日再提堂，又表示各被告缺乏本地聯繫，拒絕各人擔保，需繼續還押候訊。 警方另外拘捕7名外籍家庭傭工，同樣涉嫌違反逗留條件，並以誤殺及僱用不可合法受僱的人罪名，拘捕涉事公司的49歲男董事。
+
+
+---
+### 漁護署推出10條特色路線　鼓勵探索漁農業及鄉郊文化
+
+*2026-12-31 11:00*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883494_1_20261231111556.jpg?w=800&ssl=1&quality=75"></div>
+
+「八仙嶺紅葉水耕樂」特色路線的其中一個景點是流水響灌溉水塘。（政府新聞處）
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883494_2_20261231111556.jpg?w=800&ssl=1&quality=75"></div>
+
+「南區一日漁夫體驗」特色路線的其中一項活動捕魚示範。 （政府新聞處）
+
+漁護署正式推出10條「食・玩・買・學」特色路線，並聯同鄉議局舉辦設計及創作比賽，鼓勵市民及旅客探索本港漁農業、自然生態和鄉郊文化。 10條特色路線分佈於全港不同地區，分為「文化美食」、「自然景致」及「季節專線」3個類別，每條路線都將漁農業活動與周邊特色景點串連，讓公眾品嚐地道美食、參與特色活動、選購本地漁農產品。 漁護署發言人表示，10條路線各具特色，希望透過多元化的遊歷和親身體驗，帶領大家走進香港鮮為人知的自然角落，認識漁農業發展，發掘香港精彩的另一面。 另外，鄉議局成立一百周年，署方與鄉議局共同舉辦「漁農十色・山海同遊」設計及創作比賽，邀請市民從文化及藝術角度出發，以創意呈現10條路線獨特的漁農及自然景觀和文化特色，為周年誌慶增添色彩。比賽由今日至明年3月舉行，中小學生可參加的「文創磁石貼設計比賽」，公眾人士則可參加「短片創作比賽」，以鼓勵參加者親身走訪10條特色路線，從不同角度演繹和記錄香港的漁農及自然之美。
+
+
+---
 ### 海事處提醒市民出海觀賞除夕倒數匯演時注意海上安全
 
 *2026-12-31 10:35*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883492_1_20261231110100.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883492_1_20261231110100.jpg?w=800&ssl=1&quality=75"></div>
 
 今晚除夕倒數匯演，海事處提醒市民出海觀賞時須注意海上安全。（港台圖片）
 
@@ -14,7 +70,7 @@
 
 *2026-12-31 10:34*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883491_1_20261231110145.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883491_1_20261231110145.jpg?w=800&ssl=1&quality=75"></div>
 
 政府宣布委任陳祖恒和簡慧敏為獨立監察警方處理投訴委員會副主席。（港台圖片）
 
@@ -26,7 +82,7 @@
 
 *2026-12-31 10:24*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883490_1_20261231104227.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883490_1_20261231104227.jpg?w=800&ssl=1&quality=75"></div>
 
 習近平與普京互致新年賀電。（法新社資料圖片）
 
@@ -54,7 +110,7 @@
 
 *2026-12-31 09:56*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883486_1_20261231095641.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883486_1_20261231095641.jpg?w=800&ssl=1&quality=75"></div>
 
 內地12月製造業PMI廿至49.5，近3個月新高，反映景氣水平略有回升。（新華社資料圖片）
 
@@ -70,10 +126,6 @@
 
 *2026-12-31 09:55*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883485_1_20261231101000.jpg&q=75"></div>
-
-除夕有多項跨年活動，港鐵多條路線通宵行駛，巴士亦會加強服務。（港台圖片）
-
 運輸署總運輸主任曾以揚表示，今日除夕有多項大型跨年活動，中環及西九等地區陸續有封路安排，預計晚上有關地點的交通及人流都會多，呼籲市民和旅客盡量使用公共交通工具。 曾以揚在本台節目《千禧年代》說，為配合活動在凌晨時份完結，港鐵多條路線通宵行駛，加密班次，巴士加強服務。當局又預計不少旅客會返回內地，凌晨1至2時會是出境高峰，為疏導人潮，特區政府已與廣東省政府達成共識，延長部分口岸通關時間，其中羅湖延至凌晨3時，深圳灣會24小時通關。他又提醒公眾不要乘搭「白牌車」。 曾以揚指出，皇崗口岸之前曾出現交通擠塞，今次會有相應處理，包括只有持皇崗口岸禁區紙的車輛才可用這個口岸，可起到一定分流作用。深圳灣亦可分流旅客，皇崗口岸的壓力會相應較低，署方會與警方等部門合作，公共交通優先通行。 香港非專利巴士聯會主席兼跨境快線副總經理蔡順基在同一節目說，今晚會加密班次疏導過關人流，在西九龍等地點加設上車點，方便看完跨年煙花匯演的旅客離開，亦會加派人手協助。
 
 
@@ -82,7 +134,7 @@
 
 *2026-12-31 09:52*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883484_1_20261231094319.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883484_1_20261231094319.jpg?w=800&ssl=1&quality=75"></div>
 
 人行公開市場開展9935億元人民幣隔夜逆回購操作，創1個月最大規模。（港台圖片）
 
@@ -94,7 +146,7 @@
 
 *2026-12-31 09:36*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883483_1_20261231093701.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883483_1_20261231093701.jpg?w=800&ssl=1&quality=75"></div>
 
 上證綜合指數較早時報3585點，升2點，升幅0.06%。（港台圖片）
 
@@ -106,7 +158,7 @@
 
 *2026-12-31 09:27*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883482_1_20261231092533.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883482_1_20261231092533.jpg?w=800&ssl=1&quality=75"></div>
 
 港股除夕半日市，恒生指數競價時段報22573點，跌150點，跌幅0.66%。（港台圖片）
 
@@ -118,7 +170,7 @@
 
 *2026-12-31 09:22*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883481_1_20261231092117.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883481_1_20261231092117.jpg?w=800&ssl=1&quality=75"></div>
 
 人民幣中間價報6.6988兌1美元，再創近4年半高位。（港台圖片）
 
@@ -130,7 +182,7 @@
 
 *2026-12-31 09:20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883479_1_20261231090845.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883479_1_20261231090845.jpg?w=800&ssl=1&quality=75"></div>
 
 台灣加權指數較早時報38550點，跌525點，跌幅1.35%。（港台圖片）
 
@@ -142,7 +194,7 @@
 
 *2026-12-31 09:09*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883480_1_20261231093930.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883480_1_20261231093930.jpg?w=800&ssl=1&quality=75"></div>
 
 通報說如果烏克蘭違反停火規定，俄羅斯武裝力量將予以迴應。（法新社資料圖片）
 
@@ -154,7 +206,7 @@
 
 *2026-12-31 09:04*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883475_1_20261231084202.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883475_1_20261231084202.jpg?w=800&ssl=1&quality=75"></div>
 
 韓國12月CPI按年升2.9%，按月升0.4%，兩者都高過市場預期。（法新社資料圖片）
 
@@ -166,7 +218,7 @@
 
 *2026-12-31 08:18*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883474_1_20261231082733.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883474_1_20261231082733.jpg?w=800&ssl=1&quality=75"></div>
 
 古特雷斯向殉職的聯合國人員敬獻花圈後，發表簡短講話。（法新社）
 
@@ -178,7 +230,7 @@
 
 *2026-12-31 08:16*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883473_2_20261231084325.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883473_2_20261231084325.jpg?w=800&ssl=1&quality=75"></div>
 
 有學者提醒，外置充電器正常使用壽命一般約五年，一旦發現充電器發出異味或異常發熱，便應立即停用，並按安全指引妥善處理或回收。 理工大學建築環境及能源工程學系助理教授袁震然提醒，充電器放入手袋時要確保減少與硬物碰撞，應盡量避免充電器與化妝盒或硬身水樽等放在一起。褲袋如果有硬幣、鎖匙等金屬，亦不建議放在褲袋內以外置充電器充電。 根據環保署指引，表面沒有發脹或爆開的外置充電器，可以帶到「綠在區區」回收，必須用絕緣膠紙將充電口封上。 「綠在黃大仙」高級經理溫美琼表示，已經發脹的外置充電器，電池內部可能因老化、過度使用或受損而積聚化學氣體，隔膜亦有機會受損，市民切勿直接把發脹外置充電器，投入一般垃圾桶或回收箱，因這類電池狀態極不穩定，只要受到輕微擠壓、碰撞或高溫影響，便可能引致短路、自燃、甚至爆炸。 她提醒，已經發脹的外置充電器在丟棄前，包括須先用絕緣膠紙封好金屬連接口，最後將它放入膠袋並封好袋口，以確保棄置期間不會接觸水氣，或與其他物品碰撞引起短路，之後可當普通垃圾棄置。 立法會議員植潔鈴相信，很多市民不清楚正確棄置外置充電器的做法，透露自己家中存放不少舊外置充電器，不知如何丟棄，認為政府需要在宣傳教育方面做得更多。
 
@@ -188,7 +240,7 @@
 
 *2026-12-31 08:12*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883472_1_20261231081140.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883472_1_20261231081140.jpg?w=800&ssl=1&quality=75"></div>
 
 日本和韓國股市假期休市。（法新社資料圖片）
 
@@ -198,7 +250,7 @@
 
 *2026-12-31 07:35*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883471_1_20261231074351.jpg&q=75"></div><p align="center"><em>拉舒福特為曼聯建功。（路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883471_1_20261231074351.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>拉舒福特為曼聯建功。（路透社）</em></p>
 
 英超比賽，曼聯主場兩球淨勝新特蘭。開波後兩分鐘拉舒福特先開紀錄，曼聯領先一球完半場。他在67分鐘送出助攻，造就般奴費南迪斯破網，紅魔最終贏2:0。 阿仙奴作客2:1反勝富咸。利物浦作客5:2反勝阿士東維拉。車路士4:0大勝葉士域治。卡些度在37分鐘先拔頭籌，到50分鐘個人再下一城，隊友摩根羅渣士在78分鐘將分差擴大到三球，祖奧柏度在83分鐘埋齋。 高雲地利在下半場約一半時間踢少一人的情況下，1:3不敵作客的賓福特。般尼茅夫亦作客取勝，2:0擊敗水晶宮。紐卡素主場與諾定咸森林踢成2:2平手。
 
@@ -208,7 +260,7 @@
 
 *2026-12-31 06:53*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883467_1_20261231065203.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883467_1_20261231065203.jpg?w=800&ssl=1&quality=75"></div>
 
 友邦和滙控的ADR較本港收市跌近1%或以上。（港台圖片）
 
@@ -220,7 +272,7 @@
 
 *2026-12-31 06:50*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883466_1_20261231064956.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883466_1_20261231064956.jpg?w=800&ssl=1&quality=75"></div>
 
 現貨金在每盎司3500美元以上徘徊，較早時報3521.59美元，跌幅近0.6%。（法新社資料圖片）
 
@@ -232,7 +284,7 @@
 
 *2026-12-31 06:20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883462_1_20261231061943.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883462_1_20261231061943.jpg?w=800&ssl=1&quality=75"></div>
 
 英美期油價格收市跌近3%或以上。（法新社資料圖片）
 
@@ -244,7 +296,7 @@
 
 *2026-12-31 06:15*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883461_1_20261231061435.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883461_1_20261231061435.jpg?w=800&ssl=1&quality=75"></div>
 
 美元指數一度突破107水平，高見107.02，在紐約尾市報106.98，升幅近0.2%。（法新社資料圖片）
 
@@ -256,7 +308,7 @@
 
 *2026-12-31 05:55*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883460_1_20261231055255.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883460_1_20261231055255.jpg?w=800&ssl=1&quality=75"></div>
 
 道瓊斯指數最多曾跌約600點，收市報49962點，跌493點，跌幅近1%。（法新社資料圖片）
 
@@ -525,59 +577,3 @@
 飛鵝山芙蓉泌村日前有斜坡倒場，一名懷疑非法勞工死亡。(港台圖片)
 
 飛鵝山芙蓉泌村日前有斜坡倒塌，一名懷疑非法勞工死亡。 發展局表示，規劃署及地政總署今早到場調查，而城規會至今無收到涉事用地及周邊地區的規劃申請，若確認有違例發展，規劃署會發出法定通知書，勒令業權人中止違例發展。 局方又指，經確認土地上的構築物為違規已登記寮屋，地政總署今日已向業權人發出警告信及取消違規寮屋的登記編號，不排除採取進一步執行契約條款行動，包括考慮重收有關地段，亦留意到有不合法佔用毗鄰政府土地的情況，已張貼法定通知，如違規情況持續，將安排清理行動和考慮檢控。 發展局在社交平台表示，規劃署過去三年就違例發展發出8424張法定通知書。規劃署與地政總署自去年成立高層次跨部門工作小組，強化雙方情報交流和行動協作。截至2026年第三季，兩署已透過該跨部門機制完成處理15宗違例發展個案，另正積極跟進其餘12宗個案。
-
-
----
-### 的士司機疑無禮待客　運輸署表明不可接受責成車隊調查
-
-*2026-12-30 20:33*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883432_1_20261230204417.jpg&q=75"></div>
-
-運輸署已即時責成涉事的士車隊營辦商跟進調查，嚴正表明有關司機行為不可接受。(港台圖片)
-
-一名的士車隊司機被拍到在香港機場將多件行李拋落地面，懷疑無禮對待乘客。運輸署表示，非常重視的士服務質素，對違法違規的害群之馬零容忍。運輸署已即時責成涉事的士車隊營辦商跟進調查，嚴正表明有關司機行為不可接受。 署方表示，考慮到投訴性質嚴重，車隊營辦商已與涉案司機終止關係，並全力配合警方調查懷疑違規個案，同時向運輸署提交書面報告。署方已要求營辦商加強司機培訓，秉持以禮待客之道，提供優質服務。 運輸署重申，一直密切監察的士車隊的服務質素，車隊營辦商對司機服務質素有嚴格監控，所有車隊的士均安裝司機監察系統，確保車隊服務質素。的士車隊所接獲的投訴數字比一般的士低，而涉及意外的數字亦相對較低。另外，署方已引入記分制和兩級制罰則，不論司機是否隸屬車隊，均受同一制度規管。 署方已透過的士業團體和的士車隊營辦商，提醒司機在元旦假期期間保持良好服務態度及主動協助有需要的乘客，不容拒載、兜路或濫收車資。警方亦會繼續加強宣傳教育及執法，打擊的士司機濫收車資、拒載等違法行為。
-
-
----
-### 土瓜灣炮仗街火警已救熄　一人不適
-
-*2026-12-30 20:30*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883431_2_20261230204152.jpg&q=75"></div>
-
-火警期間，警方封鎖現場，大批居民未能回家。（張連登攝）
-
-土瓜灣炮仗街立基大廈一個單位傍晚發生火警，火警在晚上近7時半救熄，一人不適。約20人自行疏散。 消防在傍晚6時41分接報，現場冒出大量濃煙，消防出動一條喉及一隊煙帽隊灌救，架起雲梯向起火樓層射水，現場所見，起火單位冷氣機燒至燻黑，救護車到場戒備。 另外，灣仔星街及葵盛東邨盛家樓，晚上分別發生火警，消防到場將火救熄，無人受傷。
-
-
----
-### 俄方稱大規模打擊烏軍工和能源設施　烏方稱襲擊致大範圍停電
-
-*2026-12-30 20:07*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883418_1_20261230174917.jpg&q=55"></div>
-
-烏克蘭首都基輔有建築物遇襲，損毀嚴重。（路透社）
-
-烏克蘭國家電力公司通報，俄軍當地星期三凌晨發動的襲擊造成烏克蘭大範圍停電。基輔市以及基輔州、尼古拉耶夫州、敖德薩州、基洛沃格勒州、扎波羅熱州、第聶伯羅彼得羅夫斯克州、哈爾科夫州、波爾塔瓦州和蘇梅州都實施緊急停電措施，維修人員正在受影響地區恢復供電。 俄羅斯國防部通報，武裝部隊當地星期二夜間至星期三凌晨使用陸基及空基高精度武器和無人機，對烏克蘭軍工及能源設施發動大規模打擊，包括基輔市一處無人機組裝和存放地，以及基輔州和利沃夫州的變電站，指有關變電站正為烏軍生產軍用和特種裝備的軍工設施供電。 俄軍又通報在黑海擊中一艘為烏軍運送軍用物資的乾貨船，有關船隻當時正駛往烏克蘭敖德薩州港口。
-
-
----
-### 美國當局擴大特斯拉車門把手缺陷調查範圍　料涉逾370萬輛車
-
-*2026-12-30 20:05*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883413_1_20261230171629.jpg&q=75"></div>
-
-美國當局宣布大幅擴大針對特斯拉電動車車門把手缺陷的調查範圍萬。（路透社資料圖片）
-
-美國交通部屬下的國家公路交通安全管理局宣布，大幅擴大針對特斯拉電動車車門把手缺陷的調查範圍，預計涵蓋超過370萬輛汽車。 當局在公告表示，旗下缺陷調查辦公室將調查範圍從Model Y車型擴大到Model S、Model X、Model 3和賽博越野旅行車，指出有關車型的車門把手在汽車缺電情況下無法使用，阻礙用戶再次進入車內。截至目前，缺陷調查辦公室已收到34宗有關車型車門把手失效的投訴。新調查旨在進一步評估問題的範圍和潛在安全後果。 缺陷調查辦公室據報去年9月對Model Y車型發起初步調查，涉及超過17萬輛汽車。
-
-
----
-### 【重溫】2026年12月30日新聞天地
-
-*2026-12-30 19:51*
-
-詳盡報道本地時事、大中華消息、國際局勢等新聞，緊貼最新熱話。

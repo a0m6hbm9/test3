@@ -1,8 +1,46 @@
+### PMI climbs for China's manufacturing sector
+
+*2026-12-31 11:58｜Robert Yeap*
+
+The purchasing managers' index for China's manufacturing sector came in at 49.5 in December, up 0.1 percentage...
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883503_1_20261231114838.jpg?w=800&ssl=1&quality=75"></div>
+
+China has extended a trade-in subsidy programme through 2027 to encourage household spending. File photo: Reuters
+
+The purchasing managers' index for China's manufacturing sector came in at 49.5 in December, up 0.1 percentage points from the November level, National Bureau of Statistics data showed on Thursday. That growth momentum could test policymakers' resolve in holding back large-scale stimulus and keeping the economy reliant on external demand. The PMI survey asks purchasing managers whether conditions improved, worsened or were unchanged in various areas compared with the previous month. Readings for subindexes showed that production expanded in December, with the gauge hitting a three-month high of 51.2, while the measure for new orders stayed in contraction, reflecting entrenched supply-demand imbalances. The gauge for the backlog of orders fell, suggesting production capacity has been partly directed towards clearing previously accumulated orders, said Wen Tao, an analyst with China Logistics Information Center. "December saw a combination of production expansion and weak demand, while pressures remained in aligning market supply and demand, and enterprises continued to face significant challenges in sales," Wen said. Imbalances also remained between China's advanced manufacturing sectors and other more traditional production, with the PMIs for equipment manufacturing and high-tech manufacturing sectors both pointing to continued expansion, according to National Bureau of Statistics data. The non-manufacturing PMI, which covers services and construction, stood at the 50 mark in December after two months of decline, while the composite PMI came in at 50.4. Economists expect China's annual gross domestic product for the year to grow within Beijing's 4.5 percent to five percent target range. However, that expansion has been unevenly supported by an AI-driven boom in exports, while investment slumped and domestic consumer spending remained tepid. Exports, however, face rising headwinds amid volatility in the global AI market and as China-US tensions mount over legislation in Washington that could further curb Beijing's access to American AI chips. The nation's top leaders had pledged to expand domestic demand, prioritise employment and strive to stabilise the property market in a key policy meeting this month, while also reiterating ambitions to "lead a new wave of technological revolution and industrial transformation". The government has extended a consumer trade-in subsidy programme through 2027 to encourage household spending on new energy vehicles, cleaning robots and other goods, and allocated a tranche of 40 billion yuan treasury bond proceeds to fund the scheme. (Xinhua & Reuters)
+
+
+---
+### Lawmakers, travel industry back new Kai Tak operator
+
+*2026-12-31 11:41*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883493_1_20261231105927.jpg?w=800&ssl=1&quality=75"></div>
+
+Authorities say the new Kai Tak Cruise Terminal lease will start on June 1, 2028 and could be extended for another five years subject to performance. File photo: RTHK
+
+Travel industry and legislative representatives have expressed confidence in the new operator of the Kai Tak Cruise Terminal, saying it could meet ambitious performance targets set by the government. The comments came after the government awarded a 10-year lease to Hong Kong Cruise Terminal Management Company Limited – a joint venture between Wallem Group and Global Ports Holding – starting in June 2028. Speaking on an RTHK radio programme on Thursday, Tommy Tam, chairman of the Travel Industry Council of Hong Kong, pointed out that Wallem Group, a local maritime services provider, could help attract international cruise companies. "Wallem itself does business in more than 20 countries around the world. We believe it has good relationships with many international cruise companies in different places," he said. "We feel it can really help the cruise terminal attract more international cruise ships to Hong Kong." Tam described the four key annual performance indicators – 140 ship calls, 20 non-cruise-related events, 25,000 visitors brought in by such events, and a 90 percent commercial occupancy rate – as ambitious. Still, he did not expect them to be too difficult to meet. He pointed to improving transport links, the planned Kai Tak smart and green mass transit system in 2031, and more people taking occupancy in nearby commercial and residential buildings as factors that could help the terminal. Tam also stressed that the terminal needed to be active all year round, not just on cruise days, and that its interior should appeal to tourists and locals. "We can see that non-cruise activities can be held, for example, dog or pet events, and events of various sizes such as fashion shows or exhibitions for children and young people, and so on," he said. "These can attract people, creating a two-way flow: there will be both tourists and visitors and Hong Kong residents going there. The place will then become lively and can be revitalised." Meanwhile, DAB lawmaker Vincent Cheng, who represents the Kowloon West geographical constituency, said Global Ports Holding could bring its expertise in running terminals in Europe and the Americas – including food and beverage and retail operations – to Hong Kong. He argued that the joint venture combined international and local strengths and could better develop the terminal as a tourism hub, with potential synergies with the Kai Tak Sports Park and nearby promenades. Cheng acknowledged that the KPIs were aggressive, but said they were likely based on the operator’s past experience. Penalties would apply only from the third year if targets were missed. He added that the quality of cruise calls – including high-spending and long-haul visitors – mattered as much as their quantity.
+
+
+---
+### Xi, Putin exchange New Year greetings
+
+*2026-12-31 11:11｜Edmond Fong*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883495_1_20261231110456.jpg?w=800&ssl=1&quality=75"></div>
+
+President Xi Jinping says ties between Beijing and Moscow have made "new and important progress". File photo: Xinhua
+
+President Xi Jinping on Thursday exchanged New Year greetings with his Russian counterpart Vladimir Putin. In his message, Xi said he stands ready to maintain close exchanges with Putin in 2027 and steer China-Russia relations steadily forward along the right course, according to Xinhua News Agency. CCTV also quoted Xi as telling Putin that ties between the two countries have made "new and important progress", with bilateral trade reaching a "new historical high" while energy cooperation "steadily advanced". Premier Li Qiang also told his Russian counterpart Mikhail Mishustin that "China-Russia relations have entered a new stage of more proactive and faster development," CCTV said. (Xinhua & agencies)
+
+
+---
 ### HK, mainland markets open down amid support pledges
 
 *2026-12-31 10:36*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883489_2_20261231104015.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883489_2_20261231104015.jpg?w=800&ssl=1&quality=65"></div>
 
 The Shanghai Composite Index opened slightly lower on Thursday. File photo: RTHK
 
@@ -16,7 +54,7 @@ China Reform Holdings Corp and China Chengtong Holdings Group, two leading state
 
 Los Angeles cancelled its main New Year's Eve celebration, and northern California ski resorts closed their lifts a...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883488_1_20261231100702.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883488_1_20261231100702.jpg?w=800&ssl=1&quality=75"></div>
 
 The main New Year's Eve celebration in Los Angeles has been cancelled while the Pasadena Tournament of Roses Parade has been postponed as authorities warned of flooding. Photo: Reuters
 
@@ -28,7 +66,7 @@ Los Angeles cancelled its main New Year's Eve celebration, and northern Californ
 
 *2026-12-31 10:26*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883487_1_20261231100020.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883487_1_20261231100020.jpg?w=800&ssl=1&quality=75"></div>
 
 Donald Trump is reportedly considering fresh attacks on Iran to force Tehran to return to the negotiating table. File photo: Reuters
 
@@ -40,11 +78,11 @@ US President Donald Trump is considering new military strikes against Iran, two 
 
 *2026-12-31 09:02*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883476_1_20261231084959.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883476_1_20261231084959.jpg?w=800&ssl=1&quality=75"></div>
 
 Antonio Guterres praised UN staff as he prepares for his final day as UN secretary-general. Photo: Reuters
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883476_2_20261231084959.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883476_2_20261231084959.jpg?w=800&ssl=1&quality=75"></div>
 
 Antonio Guterres says the UN will stay in good hands as he passes the baton to the interim secretary-general, Catherine Pollard. Photo: Reuters
 
@@ -56,7 +94,7 @@ UN Secretary-General Antonio Guterres bade farewell to UN staff and diplomats in
 
 *2026-12-31 07:34*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883470_1_20261231073454.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883470_1_20261231073454.jpg?w=800&ssl=1&quality=75"></div>
 
 Lorenzo Musetti earned a US$6m payday by defeating Novak Djokovic to win the Six Kings Slam. Photo: Reuters
 
@@ -68,7 +106,7 @@ Lorenzo Musetti won the Six Kings Slam exhibition tournament in Riyadh on Wednes
 
 *2026-12-31 07:31*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883445_1_20261231004145.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883445_1_20261231004145.jpg?w=800&ssl=1&quality=75"></div>
 
 Lee launched a campaign in 2014 calling for access to 60,000 adoption records held by the state, private adoption agencies and the Catholic Church. File photo: Reuters
 
@@ -80,11 +118,11 @@ Irish adoption rights activist Philomena Lee has died, Ireland's deputy prime mi
 
 *2026-12-31 07:23*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883469_1_20261231072357.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883469_1_20261231072357.jpg?w=800&ssl=1&quality=75"></div>
 
 Christos Tzolis scored the winning goal for Arsenal to extend their lead at the top of the Premier League. Photo: Reuters
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883469_2_20261231072357.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883469_2_20261231072357.jpg?w=800&ssl=1&quality=75"></div>
 
 Manchester United's Bruno Fernandes celebrates scoring their second goal as the club notches their second straight win. Photo: Reuters
 
@@ -96,7 +134,7 @@ Arsenal came from behind to beat Fulham 2-1 and extend their Premier League lead
 
 *2026-12-31 07:12*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883446_1_20261231005350.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883446_1_20261231005350.jpg?w=800&ssl=1&quality=75"></div>
 
 Ousted Israeli PM Benjamin Netanyahu has reportedly requested an extension of his stay at the official prime minister's residence. File photo: Reuters
 
@@ -108,7 +146,7 @@ Gadi Eisenkot may have ousted Benjamin Netanyahu from office, but he has yet to 
 
 *2026-12-31 07:10*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883450_1_20261231012250.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883450_1_20261231012250.jpg?w=800&ssl=1&quality=75"></div>
 
 The four-storey building collapsed in Leverkusen, north of Cologne, after a pre-dawn explosion on Monday. Photo: Reuters
 
@@ -120,7 +158,7 @@ German police on Wednesday charged a man suspected of having caused a huge blast
 
 *2026-12-31 07:09*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883451_1_20261231015256.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883451_1_20261231015256.jpg?w=800&ssl=1&quality=75"></div>
 
 As part of the agreement, Snapchat will cap total use for young users at 90 minutes per day. File photo: Reuters
 
@@ -132,7 +170,7 @@ Snapchat on Wednesday became the latest social media company to strike an agreem
 
 *2026-12-31 07:04*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883455_1_20261231025055.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883455_1_20261231025055.jpg?w=800&ssl=1&quality=75"></div>
 
 Specialised avalanche rescue teams from the army have been conducting search and rescue operations. Photo: Reuters
 
@@ -144,7 +182,7 @@ At least 25 people have died after a week of the heaviest snowfall in decades in
 
 *2026-12-31 06:57*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883468_1_20261231065726.jpg&q=65"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883468_1_20261231065726.jpg?w=800&ssl=1&quality=70"></div>
 
 Moscow and Kiev accused each other of launching deadly strikes in the run-up to the two-day ceasefire. Photo: Reuters
 
@@ -158,13 +196,13 @@ A New Year ceasefire between Russia and Ukraine due to last till the night of Ja
 
 *2026-12-31 06:49*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883465_1_20261231064912.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883465_1_20261231064912.jpg?w=800&ssl=1&quality=75"></div>
 
 Cuban President Miguel Diaz-Canel said it was "ridiculous" to claim that Cuba's drones posed a threat to the United States. File photo: Reuters
 
 Jamie Clarke reports
 
-A defiant Cuban President Miguel Diaz-Canel vowed Wednesday that his country will never "kneel" before the US "empire," as Washington pressed for an end to the communist government in the wake of an airstrike on Havana. US President Donald Trump said his administration was in talks with the Caribbean island's leadership after Monday's bombing of a naval shipyard, which he claimed housed drones and torpedoes that posed a security threat to the United States. Trump has not publicly detailed his demands but warned that Cuba could face further US attacks and has made clear he expects an end to the seven-decades-old communist ruling authority. Diaz-Canel denied that Cuba's weapons ever posed a threat to the United States and vowed to defend the legacy of the 1959 communist revolution led by the late Fidel Castro. "We are not prepared to be branded cowards, much less to surrender and kneel before the empire," he told state-run Radio Rebelde. Acceding to Trump's demands "would be to hand over the country to a power that would humiliate the nation and erase all that it has achieved and all the benefits of the revolution," he added. At a Florida meeting with Latin American leaders on Tuesday, US Secretary of State Marco Rubio said that Washington's goal is to bring democratic elections. "We don't want dominion. We don't want domination," Rubio said. "What we are saying is the people of Cuba deserve ... the ability to determine who leads them and the direction that their country can go." Two days after the US bombing of Havana, the impoverished capital was calm. But underlining the heightened tensions, police patrolled armed with military assault rifles. At his Mar-a-Lago estate in Florida, where he hosted the Latin American leaders, Trump said Rubio, a Cuban-American, had held "extremely good talks" with unnamed figures in Havana. "He's been speaking to them on a daily basis, an hourly basis," Trump said. The New York Times and CNN reported that Rubio had spoken to Raul Guillermo Rodriguez Castro, the grandson of former Cuban leader Raul Castro. Trump again insisted Cuba was producing "very powerful" weapons at the shipyard, adding: "Some were new technology, and we're looking into where that came from – could have been Iran." Diaz-Canel cited analysis by international experts who he said had made clear it was "ridiculous" to claim the equipment posed a threat to the US. "Those drones, many of which are commercial ones... in terms of their weight, their characteristics, their size and their range, at no point pose a threat," he said in the radio interview. He said some of the facilities targeted in Monday's strikes were assembly plants for kitchen appliances and other household goods. (AFP)
+A defiant Cuban President Miguel Diaz-Canel vowed on Wednesday that his country will never "kneel" before the US "empire," as Washington pressed for an end to the communist government in the wake of an airstrike on Havana. US President Donald Trump said his administration was in talks with the Caribbean island's leadership after Monday's bombing of a naval shipyard, which he claimed housed drones and torpedoes that posed a security threat to the United States. Trump has not publicly detailed his demands but warned that Cuba could face further US attacks and has made clear he expects an end to the seven-decades-old communist ruling authority. Diaz-Canel denied that Cuba's weapons ever posed a threat to the United States and vowed to defend the legacy of the 1959 communist revolution led by the late Fidel Castro. "We are not prepared to be branded cowards, much less to surrender and kneel before the empire," he told state-run Radio Rebelde. Acceding to Trump's demands "would be to hand over the country to a power that would humiliate the nation and erase all that it has achieved and all the benefits of the revolution," he added. At a Florida meeting with Latin American leaders on Tuesday, US Secretary of State Marco Rubio said that Washington's goal is to bring democratic elections. "We don't want dominion. We don't want domination," Rubio said. "What we are saying is the people of Cuba deserve... the ability to determine who leads them and the direction that their country can go." Two days after the US bombing of Havana, the impoverished capital was calm. But underlining the heightened tensions, police patrolled armed with military assault rifles. At his Mar-a-Lago estate in Florida, where he hosted the Latin American leaders, Trump said Rubio, a Cuban-American, had held "extremely good talks" with unnamed figures in Havana. "He's been speaking to them on a daily basis, an hourly basis," Trump said. The New York Times and CNN reported that Rubio had spoken to Raul Guillermo Rodriguez Castro, the grandson of former Cuban leader Raul Castro. Trump again insisted Cuba was producing "very powerful" weapons at the shipyard, adding: "Some were new technology, and we're looking into where that came from – could have been Iran." Diaz-Canel cited analysis by international experts who he said had made clear it was "ridiculous" to claim the equipment posed a threat to the US. "Those drones, many of which are commercial ones... in terms of their weight, their characteristics, their size and their range, at no point pose a threat," he said in the radio interview. He said some of the facilities targeted in Monday's strikes were assembly plants for kitchen appliances and other household goods. (AFP)
 
 
 ---
@@ -172,7 +210,7 @@ A defiant Cuban President Miguel Diaz-Canel vowed Wednesday that his country wil
 
 *2026-12-31 06:35*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883464_1_20261231063538.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883464_1_20261231063538.jpg?w=800&ssl=1&quality=75"></div>
 
 Minutes from the US Federal Reserve's December meeting showed policymakers were concerned about broader based inflation. File photo: Reuters
 
@@ -184,7 +222,7 @@ Nearly all US Federal Reserve officials at the central bank's December 8-9 meeti
 
 *2026-12-31 06:27*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883463_1_20261231062700.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883463_1_20261231062700.jpg?w=800&ssl=1&quality=75"></div>
 
 As uncertainty continues to grow over the AI trade, US Federal Reserve minutes showed officials at the central bank remained worried about inflation. File photo: Reuters
 
@@ -196,7 +234,7 @@ US stocks tumbled on Wednesday, as uncertainty surrounding the durability of the
 
 *2026-12-30 22:44*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883439_1_20261230224401.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883439_1_20261230224401.jpg?w=800&ssl=1&quality=75"></div>
 
 The prisoners of war being released by Russia were seen on a bus in Belarus. Photo courtesy of Russian Defence Ministry
 
@@ -208,13 +246,13 @@ Russia and Ukraine on Wednesday swapped 350 prisoners of war each, Moscow and Ky
 
 *2026-12-30 21:26*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883434_1_20261230212626.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883434_1_20261230212626.jpg?w=800&ssl=1&quality=75"></div>
 
 Kering CEO Luca de Meo says customers "must have some kind of illness" to spend so much every year. File photo: AFP
 
 Jamie Clarke reports
 
-Shares in the struggling French luxury conglomerate Kering tumbled Wednesday after its chief executive reportedly said top-spending clients had an "illness" and likened them to cows. The Financial Times on Tuesday quoted CEO Luca de Meo at a recent Gucci company meeting in Italy, citing employees in attendance, some of whom recorded the comments. "The VICs are crazies who are able to spend 20, 30, 50 or 100,000 euros per year, I mean you must have some kind of illness to do something like this ," the paper quoted de Meo as saying, referring to very important clients. "But we like them a lot and we milk them like cows," he said. De Meo apologised on Wednesday, saying his comments were "wrong". "We have often taken our most loyal clients for granted and given too little back. This has to change," he said on a video posted on his Linkedin profile. The FT also quoted Gucci's chief executive, Francesca Bellettini, telling employees at the same gathering that "We screwed customers" with a new handbag whose price was raised even as leather costs fell. Bellettini apologised in an interview with Italy's Corriere della Sera newspaper published Wednesday, saying "I used an expression that is not fair" to either clients or employees. "Words count, even in internal discussions, and we should have chosen them more carefully. We regret not doing so," she said. Kering shares were down around three percent at 145.46 euros in early Paris trading, leading declines among blue-chip stocks. They have fallen nearly 52 percent since the start of the year, and are now at their lowest since July 2016. Kering is controlled by the family of chairman François-Henri Pinault, one of France's richest people, which owns 42 percent. A spokesman for the family said Wednesday that "Luca de Meo has the confidence of the Pinault family", declining to comment further. The revelations are likely to further weigh on de Meo's efforts to reverse years of slumping sales at Kering, in particular for Gucci, by far its biggest profit source. He was poached from French automaker Renault in 2025, and has since been cutting jobs and overseeing the replacement of several top designers, most recently at Saint Laurent, Balenciaga and McQueen. Since riding a post-Covid rebound to record 20 billion euros (US$21.2 billion) in 2022, sales have fallen steadily to 14.7 billion euros last year. (AFP & Reuters)
+Shares in the struggling French luxury conglomerate Kering tumbled on Wednesday after its chief executive reportedly said top-spending clients had an "illness" and likened them to cows. The Financial Times on Tuesday quoted CEO Luca de Meo at a recent Gucci company meeting in Italy, citing employees in attendance, some of whom recorded the comments. "The VICs are crazies who are able to spend 20,000, 30,000, 50,000 or 100,000 euros per year, I mean you must have some kind of illness to do something like this," the paper quoted de Meo as saying, referring to very important clients. "But we like them a lot and we milk them like cows," he said. De Meo apologised on Wednesday, saying his comments were "wrong". "We have often taken our most loyal clients for granted and given too little back. This has to change," he said on a video posted on his Linkedin profile. The FT also quoted Gucci's chief executive, Francesca Bellettini, telling employees at the same gathering that "We screwed customers" with a new handbag whose price was raised even as leather costs fell. Bellettini apologised in an interview with Italy's Corriere della Sera newspaper published on Wednesday, saying "I used an expression that is not fair" to either clients or employees. "Words count, even in internal discussions, and we should have chosen them more carefully. We regret not doing so," she said. Kering shares were down around three percent at 145.46 euros in early Paris trading, leading declines among blue-chip stocks. They have fallen nearly 52 percent since the start of the year, and are now at their lowest since July 2016. Kering is controlled by the family of chairman François-Henri Pinault, one of France's richest people, which owns 42 percent. A spokesman for the family said on Wednesday that "Luca de Meo has the confidence of the Pinault family", declining to comment further. The revelations are likely to further weigh on de Meo's efforts to reverse years of slumping sales at Kering, in particular for Gucci, by far its biggest profit source. He was poached from French automaker Renault in 2025, and has since been cutting jobs and overseeing the replacement of several top designers, most recently at Saint Laurent, Balenciaga and McQueen. Since riding a post-Covid rebound to record 20 billion euros (US$21.2 billion) in 2022, sales have fallen steadily to 14.7 billion euros last year. (AFP & Reuters)
 
 
 ---
@@ -232,11 +270,11 @@ Evening News on TV32 - Dec 30
 
 *2026-12-30 18:44*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883420_1_20261230182125.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883420_1_20261231112838.jpg?w=800&ssl=1&quality=75"></div>
 
 Taxi fleet Amigo says it has cut ties with the driver and will never hire him again. File photo: RTHK
 
-A taxi fleet operator has severed ties with a driver after an online video purportedly showed him hurling passengers’ suitcases onto the ground at the Hong Kong International Airport. The video, which began circulating online since Tuesday, was filmed at the airport's departure drop-off area. The two taxi passengers watched on as the driver removed suitcases from the trunk and slammed them to the ground. An airport staff member then approached the vehicle, but the cabbie drove away from the scene. Reeve Kwan, co-founder of Amigo, one of five taxi fleet licence holders in Hong Kong, said that the driver only joined a few months ago and had received basic training. He told RTHK that his company will not tolerate any behaviour that jeopardises passengers' safety or service quality. It is trying to reach out to the passengers to apologise and follow up. Kwan said the company has since stepped up driver training. "In particular on handling passengers and service quality, we hope that they will know better how to respond to different unexpected incidents in the coming training classes," he said. "We have again reminded them if they have any arguments with passengers or do not know how to handle the situation, they should call our customer service team right away so we can help the drivers to mediate." He believes the incident is an isolated case, as many of the fleet's 1,000 or so drivers have been praised by passengers for their service quality. The Transport Department said it has instructed the fleet operator to follow up on the incident and submit a written report, adding that the driver's behavior was unacceptable. It has also ordered the operator to step up training for drivers.
+A taxi fleet operator has severed ties with a driver after an online video purportedly showed him hurling passengers’ suitcases onto the ground at the Hong Kong International Airport. The video, which began circulating online since Tuesday, was filmed at the airport's departure drop-off area. The two taxi passengers watched on as the driver removed suitcases from the trunk and slammed them to the ground. An airport staff member then approached the vehicle, but the cabbie drove away from the scene. Reeve Kwan, co-founder of Amigo, one of five taxi fleet licence holders in Hong Kong, said that the driver only joined a few months ago and had received basic training. He told RTHK that his company will not tolerate any behaviour that jeopardises passengers' safety or service quality. It is trying to reach out to the passengers to apologise and follow up. Kwan said the company has since stepped up driver training. "In particular on handling passengers and service quality, we hope that they will know better how to respond to different unexpected incidents in the coming training classes," he said. "We have again reminded them if they have any arguments with passengers or do not know how to handle the situation, they should call our customer service team right away so we can help the drivers to mediate." He believes the incident is an isolated case, as many of the fleet's 1,000 or so drivers have been praised by passengers for their service quality. The Transport Department said it has instructed the fleet operator to follow up on the incident and submit a written report, adding that the driver's behaviour was unacceptable. It has also ordered the operator to step up training for drivers.
 
 
 ---
@@ -587,37 +625,3 @@ Britain cannot support the United States' strike on Cuba because it has not seen
 Personal data on the hospital's website was accessed without authorisation on Sunday. Photo courtesy of Matilda International Hospital's website
 
 The Department of Health on Tuesday said Matilda International Hospital has reported unauthorised access to some of its patients' personal data on its website. An investigation conducted by the private hospital on Mount Kellett Road showed the incident occurred on Sunday, with affected data covering patients' names, identity card numbers and phone numbers. The hospital said it had notified affected patients, as well as relevant law enforcement and regulatory authorities. The department said it is highly concerned and has launched an investigation, while asking the hospital to submit a detailed report within four weeks. It will also assess whether the hospital has contravened the Private Healthcare Facilities Ordinance or the Code of Practice for Private Hospitals and take actions if necessary. The department called on all private healthcare facilities to enhance their information security to protect patients' privacy.
-
-
----
-### Evening News on TV32 - Dec 29
-
-*2026-12-29 20:32*
-
-Evening News on TV32 - Dec 29
-
-- A company director's arrested after an illegal worker was killed by falling mud and rocks. - Queen Mary Hospital says it's fixed the faulty lifts in its new clinical building. - China denounces America's military strikes on Cuba.
-
-
----
-### Company director arrested over Sha Tin slope collapse
-
-*2026-12-29 19:49*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883284_1_20261229191126.jpg&q=75"></div>
-
-Police said the employer allegedly failed to take any safety measures at the site. Photo: RTHK
-
-Police on Tuesday said 17 people were arrested following a fatal industrial accident in Sha Tin the day before. A 50-year-old suspected illegal worker from the mainland died after mud and rocks collapsed on him at a works site on a slope at Fu Yung Pei village on Fei Ngo Shan Road on Monday. Speaking at a press conference, senior superintendent of Kowloon East Regional Crime Headquarters Hung Ngan said a director of the company in charge of the site concerned was among those taken into custody. The 49-year-old man was arrested on suspicion of manslaughter and hiring illegal workers. Police are looking for two other company shareholders. “Our on-site investigation also revealed that the employer failed to take any measures to ensure structural and construction safety of the site, did not engage any authorised persons or registered contractors to carry out the works, and failed to provide occupational safety and health measures for the workers,” Hung said. “That may be the cause resulting in this tragedy.” Hung said five other suspected illegal workers who were believed to have been engaged in the slope works along with the victim, as well as 10 other workers at the site, were also arrested. The remaining suspect worked as the driver and assistant of the employer, he added. Police said they have not ruled out making further arrests. Assistant Director of Buildings Ella Yeung said the works were not approved by the authorities, and the Buildings Department would take law enforcement actions. She added that the authorities believed the slope collapse was caused by human factors, rather than natural causes. Assistant Principal Immigration Officer Henry Ng, meanwhile, said the department attaches great importance to combating the employment of illegal workers. “The Immigration Department has all along been closely monitoring the trend of illegal worker-related offences and taking timely enforcement action against illegal workers across different sectors, with a will to protecting job opportunities for local workers,” he said.
-
-
----
-### Beijing urges firms to beef up cybersecurity
-
-*2026-12-29 18:37｜Robert Yeap*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883278_1_20261229181626.jpg&q=75"></div>
-
-The Ministry of Public Security says criminals often strike during weekends, holidays or at night. Image: Reuters
-
-China urged companies on Tuesday to step up cybersecurity measures, following a spate of hacking incidents powered by artificial intelligence that has resulted in significant financial losses. "Recently, internet hackers have been leveraging AI to attack global financial systems," the Ministry of Public Security's criminal investigations department said in an online statement. It also listed seven measures to "mitigate system risks", including patches to vulnerabilities in online systems, payment limits and dual-verification requirements for online banking. The plea adds to growing concern globally about the security of financial institutions in the face of new AI threats. With such tools, hackers can scan corporate information to identify weak spots, gaining control of their systems to steal funds, the ministry warned. "Any firm – large or small – that utilises automated direct bank-enterprise transfer systems is potentially at risk," it said. The criminals often strike during the weekend, holidays or at night as a strategy to avoid detection, it added. In these cases, "recovering the stolen funds becomes extremely difficult", it warned. The cybersecurity recommendations follow a series of risk notices by local mainland authorities and financial institutions in recent days. In one hacking case, a company in the northwestern city of Urumqi reported to police that "hundreds of abnormal transactions" had been made during a 17-hour period on December 22 and 23, authorities said. "This is not an isolated incident," the statement by the Urumqi public security bureau said, noting that at least one company in China had suffered "losses in the tens of millions" of yuan. Meanwhile, Chinese financial news outlet Caixin reported on Saturday that hackers using AI tools had breached settlement accounts tied to more than 50 nonbank payment providers in the mainland. Some of the attacks occurred on Thursday night, Caixin said, with industry sources telling the outlet at least one company lost several million yuan. (AFP)

@@ -1,3 +1,13 @@
+### 'Wallace & Gromit' creator Nick Park knighted by King Charles
+
+*2026-12-31 03:40*
+
+Oscar-winning animator Nick Park is famous for the stop-motion shorts and feature films about cheese-obsessed inventor Wallace and his loyal dog Gromit.
+
+標籤：News
+
+
+---
 ### France under 'unprecedented' wave of AI-powered cyberattacks — PM
 
 *2026-12-31 01:31*
@@ -183,16 +193,6 @@ Two Latvian men are accused of planning an arson attack on a defense plant at th
 *2026-12-30 10:24*
 
 The third film in the successful sci-fi series will be screened in China following a Dalai Lama controversey involving the movie's costume manager.
-
-標籤：News
-
-
----
-### Google's Gemini AI code stolen by unknown hacker
-
-*2026-12-30 10:06*
-
-The US firm has said it is working with the FBI to find hackers who illegally accessed its Gemini AI models. Experts have warned that this could potentially lead to an unprecedented type of cyberattack.
 
 標籤：News
 

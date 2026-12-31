@@ -208,33 +208,11 @@ Bagaimanapun, identiti mangsa serta punca kejadian masih belum dikenal pasti dan
 
 
 ---
-### 43支球队同场竞技 赖文麒盼壮大赛事
-
-*2026-12-30 04:00｜Bong Yi Sien*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-11.44.16-AM.jpeg&q=75"></div>
-
-（古晋30日讯）七哩篮球俱乐部主席本固鲁赖文麒指出，本届赛事共有43支球队报名参赛，历时约一个半月，吸引诗巫及其他地区球队远道而来，展现本地篮球运动的热度。
-
-“看到众多球队踊跃参赛，球员全力以赴，以及球迷热情支持，是我们持续推动赛事的最大鼓励，也反映这项赛事逐渐获得篮球界认同。”
-
-他说，赛事能连续举办五届，有赖哥打圣淘沙区议员叶耀星一直以来对七哩篮球俱乐部及本地体育发展的支持，尤其在推动赛事、提升体育设施及鼓励年轻一代参与体育活动方面给予协助。
-
-他也感谢各界赞助商、筹委会成员、工作人员、裁判、医疗及志愿服务团队，以及幕后摄影团队付出，让赛事得以顺利举行。
-
-赖文麒强调，篮球不仅是胜负较量，更重要的是培养团队精神、纪律、尊重与友谊。
-
-他希望通过赛事吸引更多年轻人参与体育运动，同时加强与其他地区篮球组织交流，吸引更多外地球队参赛，进一步推动本地篮球运动发展。
-
-他也期待明年继续举办第六届叶耀星杯篮球赛，让这项赛事持续发展，并通过篮球凝聚社区力量。
-
-
----
 ### Mohamad Nayan memangku tugas Ketua Polis Balai Beratok
 
 *2026-12-30 09:03｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-4.48.04-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-30-at-4.48.04-PM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 PADAWAN, 30 Dis: Sarjan Mohamad Nayan Harun dilantik sebagai Pemangku Ketua Polis Balai Beratok menerusi majlis serah terima tugas di Ibu Pejabat Polis Daerah (IPD) Padawan, hari ini.
 
@@ -247,6 +225,34 @@ Barry turut merakamkan penghargaan kepada Christopher atas jasa, pengorbanan dan
 Beliau turut menekankan kepentingan komitmen dalam melaksanakan tugas bagi memastikan keselamatan dan kesejahteraan masyarakat setempat terus terpelihara.
 
 “Pada masa sama, saya ingin mengingatkan agar amanah dan tanggungjawab yang diberikan dilaksanakan dengan penuh integriti, disiplin serta profesionalisme,” katanya.
+
+
+---
+### 古晋四小迎接小一新生 家校携手护航幼苗成长
+
+*2026-12-30 08:26｜Jeeridyne*
+
+（古晋30日讯）古晋中华小学第四校（四小）今日举行2027年一年级新生报到日，迎接新生加入校园大家庭，并通过班级互动活动及家长说明会，协助孩子提前熟悉校园环境，为即将展开的小学生活做好准备。
+
+活动期间，新生在各班班主任带领下参与互动活动，在轻松愉快氛围中认识老师及同学，逐步适应新学习环境。
+
+同时，校方也为家长举办说明会，详细介绍校园环境、教学方针及新学期各项注意事项，让家长进一步了解学校的教育理念与日常运作，加强家校之间的沟通与配合。
+
+四小校长贝荣栋在致欢迎词时，感谢家长拨冗出席活动，并给予学校充分信任，将孩子托付给校方。他强调，这份信任也是校方、校董会及全体教师共同肩负的责任。
+
+他以“幼苗长成大树”比喻孩子教育与成长过程，指教育不仅在于追求优异学业表现，更重要的是培养孩子独立思考能力、同理心、责任感、沟通能力及面对压力与挑战的能力，促进孩子全人发展。
+
+他也呼吁家长在孩子成长过程中给予更多陪伴与关怀，并与教师团队保持密切沟通，共同为孩子营造良好学习及成长环境。
+
+贝荣栋指出，四小目前汇聚来自23个族群学生，尽管学校以华语作为主要教学媒介语，但始终敞开校门，欢迎各族群学生就读，这也是学校最独特且珍贵特色。
+
+在班级安排方面，他建议家长尽可能让双胞胎或兄弟姐妹在不同班级学习，以减少不必要的比较，让孩子拥有独立成长及建立自信空间。
+
+此外，他也鼓励家长以积极心态看待孩子在校园生活中遇到的小摩擦或人际关系挑战，并将这些经历视为孩子学习沟通、处理分歧及解决问题的宝贵机会。
+
+他希望家长与校方携手合作，在关注孩子学业发展的同时，也重视品格塑造及身心健康，共同守护每一株幼苗茁壮成长。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-3.01.13-PM.jpeg&q=75"></div><p align="center"><em>四小一年级新生家长聆听校方简报。</em></p>
 
 
 ---
@@ -380,55 +386,27 @@ Beliau turut menekankan kepentingan komitmen dalam melaksanakan tugas bagi memas
 
 
 ---
-### 【叶耀星杯】Tay Motors-X力压群雄 勇夺男子组冠军
+### Empat ditahan dalam Ops Tapis Khas di Limbang
 
-*2026-12-30 04:30｜Bong Yi Sien*
+*2026-12-30 12:47｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-11.50.54-AM-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-32.png?w=1200&ssl=1&quality=75"></div>
 
-（古晋30日讯）由七哩篮球协会举办的第五届叶耀星杯篮球赛昨晚圆满落幕，Tay Motors-X在男子公开组赛事中脱颖而出，成功夺得冠军。
+LIMBANG, 30 Dis: Empat individu termasuk seorang wanita ditahan, manakala satu gram dadah jenis syabu dirampas menerusi Ops Tapis Khas di sekitar daerah ini dari 27 hingga 29 Disember lalu.
 
-男子公开组冠军战昨晚在七哩室内篮球场举行，由1212 Sports迎战Tay Motors-X，双方展开精彩对决，吸引大批球迷及支持者到场观赛。最终，Tay Motors-X成功夺冠，1212 Sports获得亚军，陌生人俱乐部及S3 Raiders则分别排名第三及第四。
+Ketua Polis Daerah Limbang, Superintendan Parum Niot, berkata tiga daripada individu terbabit membabitkan dua lelaki tempatan dan seorang wanita disiasat mengikut Seksyen 12(2) Akta Dadah Berbahaya (ADB) 1952 kerana disyaki memiliki dadah.
 
-此外，Tay Motors-X球员黄智隆（9号）凭借出色表现，获选为男子公开组最有价值球员（FMVP）。
+“Seorang lagi lelaki tempatan pula ditahan mengikut Seksyen 15(1)(a) akta sama kerana disyaki menggunakan dadah berbahaya tanpa kebenaran.
 
-其他组别方面，女子公开组由FlyCats x DS’C勇夺冠军，Tay Motors获得亚军，Tay Motor-J及傲阳分别排名第三和第四，黄以芝（12号）获选最有价值球员。
+“Polis turut merampas satu gram dadah jenis Methamphetamine atau syabu yang dianggarkan bernilai RM100,” katanya dalam kenyataan hari ini.
 
-男子18岁以下组冠军由U-STAR夺得，四中（鸿安）获得亚军，圣心勇士及Tay Motors分别取得季军和殿军，黄薇文（10号）荣膺最有价值球员。
+Beliau berkata, dadah yang dirampas itu dianggarkan boleh digunakan oleh tujuh penagih.
 
-男子15岁以下组方面，Tay Motors-Black夺冠，圣心勇士获得亚军，U-STAR排名第三，晋中（傲阳）位居第四，黄耀翔（13号）获选最有价值球员。
+Katanya, operasi selama tiga hari yang dilaksanakan Bahagian Siasatan Jenayah Narkotik, Ibu Pejabat Polis Daerah (IPD) Limbang itu adalah hasil risikan berterusan polis serta kerjasama orang awam dalam menyalurkan maklumat berkaitan kegiatan dadah.
 
-女子15岁以下组则由西连篮总称冠，晋中（傲阳）获得亚军，Tapah篮球俱乐部及七哩篮球俱乐部分别排名第三和第四，张以涵（5号）荣膺最有价值球员。
+Orang ramai yang mempunyai maklumat berkaitan kegiatan dadah diminta menghubungi IPD Limbang di talian 085-211466 atau talian hotline Jabatan Siasatan Jenayah Narkotik (JSJN) Sarawak di 017-5929211 yang beroperasi 24 jam.
 
-本届赛事共设5个组别，吸引43支球队报名参赛，历时约一个半月，为不同年龄层的球员提供交流及竞技平台。
-
-
----
-### 古晋四小迎接小一新生 家校携手护航幼苗成长
-
-*2026-12-30 08:26｜Jeeridyne*
-
-（古晋30日讯）古晋中华小学第四校（四小）今日举行2027年一年级新生报到日，迎接新生加入校园大家庭，并通过班级互动活动及家长说明会，协助孩子提前熟悉校园环境，为即将展开的小学生活做好准备。
-
-活动期间，新生在各班班主任带领下参与互动活动，在轻松愉快氛围中认识老师及同学，逐步适应新学习环境。
-
-同时，校方也为家长举办说明会，详细介绍校园环境、教学方针及新学期各项注意事项，让家长进一步了解学校的教育理念与日常运作，加强家校之间的沟通与配合。
-
-四小校长贝荣栋在致欢迎词时，感谢家长拨冗出席活动，并给予学校充分信任，将孩子托付给校方。他强调，这份信任也是校方、校董会及全体教师共同肩负的责任。
-
-他以“幼苗长成大树”比喻孩子教育与成长过程，指教育不仅在于追求优异学业表现，更重要的是培养孩子独立思考能力、同理心、责任感、沟通能力及面对压力与挑战的能力，促进孩子全人发展。
-
-他也呼吁家长在孩子成长过程中给予更多陪伴与关怀，并与教师团队保持密切沟通，共同为孩子营造良好学习及成长环境。
-
-贝荣栋指出，四小目前汇聚来自23个族群学生，尽管学校以华语作为主要教学媒介语，但始终敞开校门，欢迎各族群学生就读，这也是学校最独特且珍贵特色。
-
-在班级安排方面，他建议家长尽可能让双胞胎或兄弟姐妹在不同班级学习，以减少不必要的比较，让孩子拥有独立成长及建立自信空间。
-
-此外，他也鼓励家长以积极心态看待孩子在校园生活中遇到的小摩擦或人际关系挑战，并将这些经历视为孩子学习沟通、处理分歧及解决问题的宝贵机会。
-
-他希望家长与校方携手合作，在关注孩子学业发展的同时，也重视品格塑造及身心健康，共同守护每一株幼苗茁壮成长。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-3.01.13-PM.jpeg&q=75"></div><p align="center"><em>四小一年级新生家长聆听校方简报。</em></p>
+Parum turut menegaskan bahawa polis tidak akan berkompromi dengan mana-mana pihak yang terbabit dalam kegiatan pengedaran dan penyalahgunaan dadah.
 
 
 ---
@@ -517,3 +495,49 @@ Beliau turut menekankan kepentingan komitmen dalam melaksanakan tugas bagi memas
 据了解，这起案件是印尼警方近期在全国展开打击非法采矿行动中取得的重大成果之一。
 
 警方也在相关执法行动中查扣16.97公斤黄金，以及三种不同货币的现金。
+
+
+---
+### 【叶耀星杯】Tay Motors-X力压群雄 勇夺男子组冠军
+
+*2026-12-30 04:30｜Bong Yi Sien*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-11.50.54-AM-1.jpeg&q=75"></div>
+
+（古晋30日讯）由七哩篮球协会举办的第五届叶耀星杯篮球赛昨晚圆满落幕，Tay Motors-X在男子公开组赛事中脱颖而出，成功夺得冠军。
+
+男子公开组冠军战昨晚在七哩室内篮球场举行，由1212 Sports迎战Tay Motors-X，双方展开精彩对决，吸引大批球迷及支持者到场观赛。最终，Tay Motors-X成功夺冠，1212 Sports获得亚军，陌生人俱乐部及S3 Raiders则分别排名第三及第四。
+
+此外，Tay Motors-X球员黄智隆（9号）凭借出色表现，获选为男子公开组最有价值球员（FMVP）。
+
+其他组别方面，女子公开组由FlyCats x DS’C勇夺冠军，Tay Motors获得亚军，Tay Motor-J及傲阳分别排名第三和第四，黄以芝（12号）获选最有价值球员。
+
+男子18岁以下组冠军由U-STAR夺得，四中（鸿安）获得亚军，圣心勇士及Tay Motors分别取得季军和殿军，黄薇文（10号）荣膺最有价值球员。
+
+男子15岁以下组方面，Tay Motors-Black夺冠，圣心勇士获得亚军，U-STAR排名第三，晋中（傲阳）位居第四，黄耀翔（13号）获选最有价值球员。
+
+女子15岁以下组则由西连篮总称冠，晋中（傲阳）获得亚军，Tapah篮球俱乐部及七哩篮球俱乐部分别排名第三和第四，张以涵（5号）荣膺最有价值球员。
+
+本届赛事共设5个组别，吸引43支球队报名参赛，历时约一个半月，为不同年龄层的球员提供交流及竞技平台。
+
+
+---
+### 43支球队同场竞技 赖文麒盼壮大赛事
+
+*2026-12-30 04:00｜Bong Yi Sien*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-11.44.16-AM.jpeg&q=75"></div>
+
+（古晋30日讯）七哩篮球俱乐部主席本固鲁赖文麒指出，本届赛事共有43支球队报名参赛，历时约一个半月，吸引诗巫及其他地区球队远道而来，展现本地篮球运动的热度。
+
+“看到众多球队踊跃参赛，球员全力以赴，以及球迷热情支持，是我们持续推动赛事的最大鼓励，也反映这项赛事逐渐获得篮球界认同。”
+
+他说，赛事能连续举办五届，有赖哥打圣淘沙区议员叶耀星一直以来对七哩篮球俱乐部及本地体育发展的支持，尤其在推动赛事、提升体育设施及鼓励年轻一代参与体育活动方面给予协助。
+
+他也感谢各界赞助商、筹委会成员、工作人员、裁判、医疗及志愿服务团队，以及幕后摄影团队付出，让赛事得以顺利举行。
+
+赖文麒强调，篮球不仅是胜负较量，更重要的是培养团队精神、纪律、尊重与友谊。
+
+他希望通过赛事吸引更多年轻人参与体育运动，同时加强与其他地区篮球组织交流，吸引更多外地球队参赛，进一步推动本地篮球运动发展。
+
+他也期待明年继续举办第六届叶耀星杯篮球赛，让这项赛事持续发展，并通过篮球凝聚社区力量。

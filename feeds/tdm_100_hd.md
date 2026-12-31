@@ -1,8 +1,30 @@
+### 修改控煙法明起生效 擬配隨身攝錄機執法
+
+*2026-12-31 10:40｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f55cc53a3fa5bbdfa70821dd172bdb73.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1127e1992885977f00c18628c3e101a5.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/37f20906fc146c75076627d4bdefdbd7.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/cdd3155f45ad9a0e8305b1310970d0da.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 修改控煙法明日(2027年 1月 1日)起生效，室外禁煙範圍擴大至醫院、衛生中心、學校、托兒所等出入口 10米範圍；人流密集地點將設立禁煙區；草本煙和水煙壺等產品禁止製造和分銷；明年(2027年) 7月起禁止管有電子煙；2028年 7月 1日起捲煙包裝標準化。
+
+衛生局防控煙酒辦公室主任林松表示，計劃明年上半年擴展禁煙區至大三巴周邊及關閘廣場。他指出，防控煙酒辦現有約 80名控煙督察及稽查人員，將加強巡查並處罰違規者，不會先勸導，預料執法難度增加，計劃明年下半年為執法人員配備隨身攝錄機，減少因執法產生爭拗。
+
+新青協副秘書長陳家賢相信，新法實施後，學生將減少受二手煙影響，並認識煙草危害，建議當局加強與社團合作，向年輕人宣傳防範不斷變化的新型煙草產品。
+
+無煙澳門健康生活協會理事長葉偉成表示，新法封堵新型煙草的管控缺口，而擴大室外禁煙範圍可有效保護兒童和長者等群體，期望未來進一步擴大公共空間禁煙範圍。 (何霆軒 黃翠婷)
+
+
+---
 ### 除夕有微雨  元旦起降溫週日最低11℃
 
 *2026-12-31 07:39｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F744bcbdbc9f32d03ed1da31f89184836.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/744bcbdbc9f32d03ed1da31f89184836.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 本澳正受暖濕的偏南氣流影響，今日 (31日) 除夕多雲及有微雨，氣溫介乎 18至22℃。而冬季季風將於明日(2027年1月1日) 元旦抵達華南沿岸，氣象局預測明晚氣溫降至最低約 14℃，週末至下週初天氣寒冷。
 
@@ -24,6 +46,44 @@
 
 
 ---
+### 第4季殘疾僱員工作收入補貼下週一起申請
+
+*2026-12-31 11:30｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/52fd56f8b28514b64b1e137fc5e43a92.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 今年(2026年)第 4季度殘疾僱員工作收入補貼計劃，將於下月(2027年 1月) 4日至 29日接受申請，符合資格人士可向勞工事務局提交申請。
+
+凡持有由社會工作局發出有效殘疾評估登記證的本地僱員，如按月累計工作總時數少於 128小時，且當月工作收入少於每小時最低工資金額 35元；或符合按月累計工作總時數等於或多於 128小時，且當月工作收入少於每月最低工資金額 7,280元，均可提出申請。(何霆軒 李芬艷)
+
+
+---
+### 中俄元首互致新年賀電
+
+*2026-12-31 11:26｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/453937e7574a6c590602acedd1835453.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 中俄元首互致新年賀電。國家主席習近平表示，今年(2026年)兩國關係取得新的重要發展，雙邊貿易額再創新高，能源合作穩步推進；明年願同俄羅斯總統普京繼續保持密切交往，引領中俄關係沿正確方向開拓進取、穩步前行，為促進世界發展進步作出新的貢獻。
+
+外交部表示，普京在賀電中稱，今年與習近平多次會晤，為兩國重點領域合作指明新方向。俄方將繼續同中方一道，堅定不移持續鞏固全面戰略協作夥伴關係，他期待與習近平以各種形式保持聯繫。
+
+中俄總理亦互致新年賀電。國務院總理李強表示，願同俄方推動中俄關係與合作持續向前發展；俄羅斯總理米舒斯京稱，相信兩國合作將邁上更高水平。 (何嘉敏 鄭婉英)
+
+
+---
+### 至早上11時18.4萬人次出入境
+
+*2026-12-31 11:25｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/29587df1aed573f5bf596bbefdfef771.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 今日是除夕(12月 31日)，治安警公布截至早上 11時，本澳各口岸共有逾 18.4萬人次出入境，其中入境佔逾 12.4萬人次。
+
+期內近 3萬人次旅客入境，主要經關閘口岸、港珠澳大橋及橫琴口岸；出境旅客則有 1.5萬人次。 (陳嘉信 雷翠雲)
+
+
+---
 ### 重度或極重度失智症納入照顧者津貼受惠範圍
 
 *2026-12-31 11:14｜澳廣視 TDM（澳門廣播電視）*
@@ -36,11 +96,21 @@
 
 
 ---
+### 習近平和普京互致新年賀電
+
+*2026-12-31 11:07｜澳廣視 TDM（澳門廣播電視）*
+
+國家主席習近平和俄羅斯總統普京互致新年賀電。
+
+習近平代表中國政府和中國人民，向普京和俄羅斯人民致以誠摯祝賀和美好祝願。習近平指出，2026年中俄雙邊貿易額再創歷史新高，能源合作穩步推進，新興領域合作動能持續釋放，強調2027年他願同普京繼續保持密切交往，引領中俄關係始終沿著正確方向開拓進取、穩步前行。普京指，俄方將繼續同中方一道，堅定不移持續鞏固俄中全面戰略協作夥伴關係，並期待同習近平以各種形式保持聯繫。
+
+
+---
 ### 第4季巴士服務評鑑問卷調查明開始
 
 *2026-12-31 11:06｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F36ffb26917e2db255a362aab0397fa86.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/36ffb26917e2db255a362aab0397fa86.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 第 4季度“巴士服務評鑑季度問卷調查” 2027年 1月 1日至 31日開展，為期 1個月，乘客可透過“巴士報站”、“澳門出行”手機應用程式或官網填寫問卷。
 
@@ -48,11 +118,43 @@
 
 
 ---
+### 【控煙新規元旦生效】料增執法難度 擬配隨身攝錄機減衝突
+
+*2026-12-31 11:01｜澳廣視 TDM（澳門廣播電視）*
+
+修改《預防及控制吸煙制度》元旦日起生效，包括擴大室外禁煙範圍。有團體認為可減少學生受二手煙影響，同時提升青年對不同煙草製品的防範意識。衛生局防控煙酒辦公室預料執法難度增加，計劃明年下半年為執法人員配備隨身攝錄機，以減低執法衝突及提升效率。
+
+修改《預防及控制吸煙制度》生效後，屆時室外禁煙範圍將擴大至距離醫院、衛生中心、學校等出入口10米範圍，同時禁止管有電子煙，並禁止其他新興煙草產品的製造和流通等。新青協認為可減少學生受二手煙影響，並增強他們對不同形式煙草製品的防範意識，未來會結合青年興趣與需求創新活動形式，透過多渠道宣揚防範資訊。
+
+新青協副秘書長陳家賢：“因應我們青年朋友的喜好或需求，我們更新這些活動形式，也會同政府做好配合，包括我們在健康社區、健康企業的一些活動中，透過青少年的創意，我們可能引入新的活動形式，以一些資訊支持我們的居民做好健康責任第一人。培訓更多的學生、更多的青年，他們都有這一個主觀的意識，做好這一個同輩之間影響，也帶動更多不同的人一起營造無煙城市。”
+
+無煙澳門健康生活協會認為有關措施可減少“火車頭”情況，有效保護兒童和長者等群體，而新法亦禁止其他新興煙草產品的製造和流通，亦能堵塞新型煙草的管控缺口。
+
+無煙澳門健康生活協會理事長葉偉成：“包括對於那個銷售端的管制及購買端，即我們社會上面包括青少年、煙民這些他們的使用，都要做一個教育，多管齊下組合拳去做，才能夠做好我們的禁煙工作。”
+
+衛生局防控煙酒辦公室主任林松表示，由於控煙範圍擴大，預料執法難度將會增加，局方計劃明年下半年為執法人員配備隨身攝錄機，減少因執法而產生的衝突，同時提升效率。
+
+衛生局防控煙酒辦公室主任林松：“使用這個之後，對吸煙人士會有威懾的作用，會減少衝突，在這種情況下，我們可以減少每隊出勤人數，可以提高效率。我們內部都會做一些調整，重點是在這些新實施措施的地方加強巡查。”
+
+他又表示，防控煙酒辦現有約80名控煙督察及稽查人員，未來會按需要調配支援，而對違規者將直接處罰，不會先行勸導。
+
+
+---
+### 料本澳48小時內大幅降溫 周末最低11℃
+
+*2026-12-31 11:00｜澳廣視 TDM（澳門廣播電視）*
+
+氣象局預料本澳48小時內氣溫將大幅顯著下降，周末至下周初天氣寒冷，最低氣溫將降至攝氏11度。
+
+氣象局氣象高級技術員冼桓明：“受到暖濕的偏南氣流影響，預料本澳今天有幾陣雨和能見度較低。展望一股冬季季風將會在明天元旦抵達華南沿岸，屆時本澳北風增強，氣溫下降，周末至下周初天氣寒冷，天色逐漸好轉。”
+
+
+---
 ### 覆蓋至內地全境澳人醫保津貼明起可申請
 
 *2026-12-31 10:56｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F41315416cea5fdf457cda1ea5e6725c4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/41315416cea5fdf457cda1ea5e6725c4.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 居住於內地的澳門居民醫療保險津貼計劃範圍，明日(2027年 1月 1日)起覆蓋內地全境。
 
@@ -66,35 +168,13 @@
 
 *2026-12-31 10:47｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F238b9c7589b4cfe763088bc19408dc9e.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/238b9c7589b4cfe763088bc19408dc9e.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 俄烏展開新一輪 48小時節日停火，至莫斯科時間 1月 1日午夜後結束，俄羅斯國防部強調將嚴格遵守，警告若烏克蘭違反，將會回應。
 
 俄烏在停火前繼續互相攻擊，俄方稱，烏克蘭無人機襲擊庫爾斯克邊境地區的利戈夫鎮，造成 18人死亡，當中包括 1名 4歲兒童，另有 40人受傷。外電報道，俄軍通宵大規模攻擊烏克蘭，造成基輔 1人死亡，多人受傷，數千戶斷電斷水。
 
 另外，俄烏雙方當地週四 (31日)在白俄羅斯繼續交換戰俘行動，預計會交換餘下的700人。烏方稱，雙方計劃下月 (2027年1月)初有第三輪換俘，將交換 500人。(鄭家賜 鄭婉英)
-
-
----
-### 修改控煙法明起生效 當局加強巡查執法
-
-*2026-12-31 10:40｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff55cc53a3fa5bbdfa70821dd172bdb73.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1127e1992885977f00c18628c3e101a5.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F37f20906fc146c75076627d4bdefdbd7.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcdd3155f45ad9a0e8305b1310970d0da.jpg&q=75"></div>
-
-(澳門電台消息) 修改控煙法明日(2027年 1月 1日)起生效，室外禁煙範圍擴大至醫院、衛生中心、學校、托兒所等出入口 10米範圍；人流密集地點將設立禁煙區；草本煙和水煙壺等產品禁止製造和分銷；明年(2027年) 7月起禁止管有電子煙；2028年 7月 1日起捲煙包裝標準化。
-
-衛生局防控煙酒辦公室主任林松表示，計劃明年上半年擴展禁煙區至大三巴周邊及關閘廣場。他指出，防控煙酒辦現有約 80名控煙督察及稽查人員，將加強巡查並處罰違規者，不會先勸導，預料執法難度增加，計劃明年下半年為執法人員配備隨身攝錄機，減少因執法產生爭拗。
-
-新青協副秘書長陳家賢相信，新法實施後，學生將減少受二手煙影響，並認識煙草危害，建議當局加強與社團合作，向年輕人宣傳防範不斷變化的新型煙草產品。
-
-無煙澳門健康生活協會理事長葉偉成表示，新法封堵新型煙草的管控缺口，而擴大室外禁煙範圍可有效保護兒童和長者等群體，期望未來進一步擴大公共空間禁煙範圍。 (何霆軒 黃翠婷)
 
 
 ---
@@ -116,9 +196,9 @@
 
 *2026-12-31 10:27｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F78ca2217024e754be2148f27d8faebc1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/78ca2217024e754be2148f27d8faebc1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb3230f00e958b3c207c9669468c109f5.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b3230f00e958b3c207c9669468c109f5.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 古巴重申目前沒有與美國談判。副外長德科西奧在社交平台發文稱，兩國一直有溝通，古方願透過對話解決分歧，但強烈反對美國軍事侵略，雙方現時並無談判或對話。
 
@@ -204,7 +284,7 @@
 
 *2026-12-31 09:46｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7b9397b4e0d54089b7952884609760c8.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7b9397b4e0d54089b7952884609760c8.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 市政署表示，何賢公園健身區將於下週一 (2027年1月4日) 起暫停開放，展開優化工程，預計下月 (1月) 下旬完成。
 
@@ -216,11 +296,11 @@
 
 *2026-12-31 09:40｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F27872ee282639d9d8cc713651339573f.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/27872ee282639d9d8cc713651339573f.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F566dafece790899d53d91170cca3d2c4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/566dafece790899d53d91170cca3d2c4.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe099c54047da71f62f90e7fb21514879.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e099c54047da71f62f90e7fb21514879.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 澳門大橋北安大馬路出入口下週一 (2027年1月4日) 起夜間實施臨時交通安排，配合大潭山隧道北連接線橋面箱樑吊裝及拆除龍門架等施工。
 
@@ -234,9 +314,9 @@
 
 *2026-12-31 08:55｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0d5d0f8c6cc299710aa5e05cfbc85ee1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0d5d0f8c6cc299710aa5e05cfbc85ee1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2463a41d54ff36012a4a066ed305d87c.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2463a41d54ff36012a4a066ed305d87c.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 聯合國秘書長古特雷斯在 10年任期屆滿前夕，離開美國紐約的聯合國總部，啟程返回家鄉葡萄牙，將在首都里斯本完成最後 1天履職。
 
@@ -1501,87 +1581,3 @@ NBA球星安東尼戴維斯，由華盛頓巫師交易至金州勇士。
 (澳門電台消息) 解放軍南部戰區海空兵力在黃岩島及周邊區域戰備警巡，中國海警同日開展執法巡查。
 
 南部戰區表示，黃岩島是中國固有領土，戰區部隊本月(12月)以來組織海空兵力加強巡邏警戒，進一步強化有關海空域管控力度，有力有效應對各類侵權挑釁行徑，堅決捍衛國家主權安全。中國海警稱，本月持續加強執法巡查，依法依規處置非法侵權船隻，堅決維護國家領土主權和海洋權益。 (何嘉敏 鄭婉英)
-
-
----
-### 幼兒首次入學下週三起登記
-
-*2026-12-30 11:15｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1a237b3c7ac2b971f34ec5c48c2e3976.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdd50fa1edc8dda89027718d771d9392a.jpg&q=75"></div>
-
-(澳門電台消息) 2027/2028學年幼兒首次入學中央登記於明年 (2027年) 1月 6日至 15日接受登記，各校入學面談安排於明年 3月 1日至 30日，明年 4月 7日起正取生名單公布，各校候補生名單則於 4月 10日公布。
-
-教育及青年發展局非高等教育廳代廳長余漢生預計，新學年約 3,400人適齡入讀幼兒教育一年級，有 63所學校招生，家長可為子女報讀最多 6所本澳學校，以及 1所橫琴澳人子弟學校，可透過“一戶通”或教青局網頁辦理。另外，本學年 (2026/2027學年) 9成幼兒獲錄取為正取生。
-
-教青局小學及幼兒教育處處長賈詩燕提到，新學年適齡入學幼兒與本學年 (2026/2027學年)相若，少子化影響下，部分學校出現合併、轉型，令新學年參與招生學校減少 2所。當局將持續與各校保持緊密溝通，因應每間學校實際收生狀況適當調整班級規模，以及因校制訂多元措施，密切跟進各校運作情況。 (李惠珊 雷翠雲)
-
-
----
-### 特朗普稱美古正談判 進展順利
-
-*2026-12-30 10:52｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe93e1daa42b3caea8bca621b804c62f8.jpg&q=75"></div>
-
-(澳門電台消息) 美國總統特朗普表示，國務卿魯比奧正與古巴代表談判，進展非常順利，美方保留所有選項，並將採取一切必要措施。
-
-古巴常駐聯合國代表古斯曼表示，在襲擊發生前後，都沒有與美國政府開展任何談判，並強調古巴沒有研發用於攻擊美國的武器，希望以和平及理智的方式與美國解決分歧。
-
-另一方面，美國聯邦航空管理局解除對古巴首都哈瓦那空域的禁飛令，但對古巴東部部分空域的飛行限制將延長，涵蓋聖地亞哥市和關塔那摩灣等地上空。(曾雪菲 鄭婉英)
-
-
----
-### 警方料除夕倒數後琴岸現大量通關人流
-
-*2026-12-30 10:42｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb9b3309b259bb25b429720baa1003b88.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5a820508ac25c3b041cb809840ae36d9.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F32588ac00e287ff313b98981ffa4c1b6.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F77a2e0562890abb473105e76ae734441.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3df99caf4c2e98de770edd64188d8434.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0670d4935af5396d28fbf574d58159df.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F66f758ad50301885dd5edf062541db67.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd2869ea7f532313f57f4672ce14451eb.jpg&q=75"></div>
-
-(澳門電台消息) 治安警預計，除夕夜 (12月31日) 各區舉行的跨年倒數慶祝活動，將吸引大批人參與，其中在倒數活動結束後，元旦日 (2027年 1月 1日) 凌晨 1時至 4時橫琴口岸將出現大量通關人流，屆時將按實際情況實施人潮管制措施，呼籲市民和旅客提前瀏覽“出入境事務站實時資訊平台”，選擇合適的口岸通關，符合條件的通關人士可選擇經青茂口岸離澳。警方已做好警務部署，將加派警力於市面維持秩序。
-
-治安警又稱，倒數活動周邊將實施多項臨時封路及交通管制措施。其中路氹金光大道除夕夜晚上 8時至翌日凌晨 4時實施行人管制、晚上 9時至翌日凌晨 4時實施車輛限制通行及封路措施；西灣湖和氹仔嘉模一帶部分路段亦限制車輛通行。 (何霆軒 雷翠雲)
-
-
----
-### 美亞利桑那州2架F-16戰機地面碰撞起火
-
-*2026-12-30 10:40｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3b6f5bd17db7c2eb181f8760d7ec596c.jpg&q=75"></div>
-
-(澳門電台消息) 美國亞利桑那州 2架 F-16戰機在圖森國際機場的跑道發生碰撞並起火，飛行員彈射逃生。
-
-事發於當地週二(29日)下午，現場片段所見，2架戰機嚴重受損，冒出火焰及大量黑煙，其後被撲滅。美國聯邦航空管理局稱，兩機同時在跑道滑行，空中交通管制員曾指示前方戰機停下避讓，但仍被後方戰機撞到機尾，事故原因有待調查，飛行員正接受醫學評估，機場維持運作，部分航班受影響延誤。 (何嘉敏 鄭婉英)
-
-
----
-### 譚偉文: 以基礎建設韌性守護祖國掌上明珠
-
-*2026-12-30 10:35｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F619861821bc91393796eb82983913186.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F85f5494fe26d065c2f5275b31dd05409.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F062b240a09876ab578df638ae8a4befa.jpg&q=75"></div>
-
-(澳門電台消息) 運輸工務司司長譚偉文在《新安全》雜誌澳門專刊發表題為“以基礎建設韌性守護祖國掌上明珠”的署名文章，指出澳門運輸工務範疇堅定不移貫徹總體國家安全觀，以人民安全為宗旨、以經濟安全為基礎，把總體國家安全觀落實到城市建設的全過程，從保障民生安全及促進經濟發展 2個維度推進基礎設施韌性建設，實現高質量發展和高水平安全雙向賦能、協同並進。
-
-文章稱，在保障民生安全方面，特區透過強化氣象預報預警及推進內港 (南)雨水泵站、路環西側防洪排澇等防災減災工程，守牢安全防線；持續優化水、電、天然氣供應網絡，並透過垃圾焚化中心“轉廢為能”及污水處理廠等前瞻性環保設施，築牢城市生命線韌性。在促進經濟發展方面，澳門不斷完善道路橋樑及輕軌網絡，加快新城A區公屋建設與社區配套，同時推進澳門輕軌與橫琴軌道交通網貫通、橫琴前置貨站建設等澳琴“硬聯通”項目，緊扣國家“十五五”規劃及澳門“三五”規劃，為澳門長治久安及服務國家安全大局提供堅實支撐。(李芬艷 黃翠婷)

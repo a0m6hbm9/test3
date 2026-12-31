@@ -180,13 +180,69 @@
 
 
 ---
+### Gucci母公司老闆為「把大戶當擠乳牛般榨取」言論道歉
+
+*2026-12-31 03:56｜法雷亞·馬蘇德 （ Faarea Masud）*
+
+Gucci高層公開稱VIP客戶「瘋狂」，可像擠乳牛般擠取他們的錢，引發爭議後公開道歉。母公司集團股價一度下跌，業界指道歉可能難挽回頂級客戶信任。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pwp6jm.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 觀看：Gucci母公司老闆稱他們像「擠乳牛」一樣從大客戶口袋撈錢 （英文字幕）</em></p>
+
+古馳（Gucci）母公司老闆因形容其高消費客戶「瘋狂」，且可「像乳牛一樣」被榨乾而致歉。
+
+本週在社群媒體上分享的影片顯示，開雲集團（Kering，也擁有時裝品牌巴黎世家與聖羅蘭）大老闆盧卡·德梅奧（Luca de Meo）於12月4日在一場內部古馳會議上發表這些言論。
+
+對此，德梅奧在週三一份聲明中表示，他對部分言論「真的很抱歉」，並補充：「我們當時在進行艱難的對話，因為古馳正處於困難時期，但那天我說得太過火了。」他又解釋，公司「經常把最忠誠的客戶視為理所當然，回報太少」。
+
+開雲集團股價當天早些時候下跌4%，之後略有回升。
+
+德梅奧的聲明寫道：「我的一些話，特別是關於我們的客戶和團隊，是錯誤的。我為什此道歉。我對此真的深感歉意」。他補充道：「我關於客戶的那番話，本意是對我們自身的批評。」
+
+在發出道歉聲明前，公司的主要大股東、法國皮諾（Pinault）家族的發言人曾表示，仍對德梅奧有信心。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ad76/live/e21e95e0-0440-11f2-867a-3f6d23f2a099.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>盧卡·德·梅奧穿著西裝外套和白襯衫，面帶微笑。他的頭髮灰白，梳得一絲不苟。</em></p>
+
+圖像加註文字， 盧卡·德·梅奧是開雲集團的首席執行官，該集團旗下擁有古馳和YSL等品牌。
+
+BBC從義大利語翻譯的影片顯示，德梅奧討論「VICs [非常重要客戶]……能夠每年花費2萬、3萬、5萬、10萬歐元的瘋狂客戶」。
+
+「我的意思是，你必須有某種病態才會做這種事，但我們很喜歡他們。他們是我們認識的人，我們一起外出、共進晚餐、參加威尼斯電影節——他們幾乎變成朋友。」
+
+「所以總是那些你認識的20或30人，你像擠乳牛一樣榨取他們。對吧？」
+
+對此，時尚買手兼部落客普里亞·拉傑（Priya Raj）向BBC解釋：「此時道歉沒什麼用，而是長期提供妥善、真誠服務與關懷，才是留住奢侈品客戶的方式。」
+
+她說，儘管德梅奧道歉，但大客戶心中已種下「懷疑的種子」，許多人會感到「非常冒犯」。
+
+她又解釋，這些客戶們該會「既感到尷尬，也感到生氣」。
+
+「頂級客戶知道自己是被推銷對象，」她說，「但他們期望關係多少是真誠的。稱他們『瘋狂』並比作乳牛，等於告訴他們晚餐、禮物與私人預約從來只是關於榨取。」
+
+「這些人也是品牌最容易失去的客戶，因為每個競爭者都想擁有他們、追求他們、討好他們，」她向BBC補充。
+
+此前有報導指出，德梅奧在同一會議上，據稱曾將古馳的銷售低迷歸咎於「情緒低落」的員工。
+
+在銷售額下滑以及歐洲各大奢侈時裝品牌普遍低迷的背景下，開雲集團一直試圖扭轉旗下部分奢侈品牌的頹勢。
+
+中國買家需求下降，加上消費者支出普遍緊縮，多年來一直打擊著該行業。
+
+事實上，這並非開雲集團公司高管首次發表此類言論。
+
+12月初，古馳執行長弗朗西絲卡·貝萊蒂尼（Francesca Bellettini）曾表示，儘管製作GG Marmont手提包的成本正在下降，他們仍成功透過提高價格「宰了消費者一把」。她後來表示後悔發表這些言論，並說她用了一個「對客戶不公平」的措辭。
+
+一款GG Marmont手提包的價格從約1,000英鎊到超過2,000英鎊不等（折合人民幣8,580/新台幣41,900 至 人民幣17,160/新台幣83,980）。
+
+標籤：金融財經、Gucci、伊夫·聖羅蘭、時尚、Luxury retail、零售、制衣業、中國、經濟、最終品
+
+
+---
 ### 2027年，人類距離世界末日有多遠？
 
 *2026-12-31 00:23｜羅斯·阿特金斯（Ros Atkins）*
 
 2026年，有關世界末日的預言此起彼落。究竟哪些威脅是真實存在的？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3c7f%2Flive%2F7f007550-fe19-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>一張經過影像處理的圖片，顯示一雙手懸於水晶球上方。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3c7f/live/7f007550-fe19-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一張經過影像處理的圖片，顯示一雙手懸於水晶球上方。</em></p>
 
 2026年，可以說是「末日論」走入主流的一年。
 
@@ -206,7 +262,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 當然，末日思潮過去也曾出現，例如冷戰時期。但在2026年，一個問題反覆被人們提起：世界末日是否即將來臨？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe17a%2Flive%2Fcf9d7050-fe26-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>2026年3月11日，北約舉行「寒冷反應」（Cold Response）軍事演習期間，挪威皇家空軍一架美製F-35戰鬥機降落在納爾維克（Narvik）附近的埃沃內斯（Evenes）空軍基地後，滑行前往機庫。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e17a/live/cf9d7050-fe26-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年3月11日，北約舉行「寒冷反應」（Cold Response）軍事演習期間，挪威皇家空軍一架美製F-35戰鬥機降落在納爾維克（Narvik）附近的埃沃內斯（Evenes）空軍基地後，滑行前往機庫。</em></p>
 
 圖像加註文字， F-35戰鬥機既能攜帶常規武器，也能攜帶核武器。圖為挪威空軍使用的美製F-35戰鬥機。
 
@@ -234,7 +290,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 不過，這一切並未阻礙Anthropic在上市後成為全球市值最高的公司之一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7974%2Flive%2F93d060d0-fe28-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>1984年電影《終結者》中的一幕，演員阿諾德·施瓦辛格飾演的終結者在一家餐廳內舉槍瞄準。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7974/live/93d060d0-fe28-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>1984年電影《終結者》中的一幕，演員阿諾德·施瓦辛格飾演的終結者在一家餐廳內舉槍瞄準。</em></p>
 
 圖像加註文字， 1984年的科幻驚悚電影《終結者》，成為人們談論失控AI反過來對付人類時經常引用的例子。
 
@@ -260,7 +316,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 換句話說，當風險逐漸明朗，領導人便會採取行動。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F89c4%2Flive%2F32b7da20-fe29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>1945年8月，日本廣島遭原子彈摧毀數天後，一名男子推着單車穿過市區。照片攝於原爆中心附近，朝西北偏西方向拍攝。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/89c4/live/32b7da20-fe29-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>1945年8月，日本廣島遭原子彈摧毀數天後，一名男子推着單車穿過市區。照片攝於原爆中心附近，朝西北偏西方向拍攝。</em></p>
 
 圖像加註文字， 現今的核武器威力比1945年投在日本廣島和長崎的原子彈強大許多倍。
 
@@ -278,7 +334,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 然而，要想像一場超大規模的網絡攻擊，癱瘓支撐互聯網運作的技術，繼而令部分依賴互聯網的基本公共服務陷入癱瘓，並不是一件困難的事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pb8d58.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 人類真的可能被AI滅絕？我們可以如何阻止？</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pb8d58.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 人類真的可能被AI滅絕？我們可以如何阻止？</em></p>
 
 自擁有核武器的俄羅斯於2022年全面入侵烏克蘭以來，核戰爭的威脅再次受到關注。
 
@@ -300,7 +356,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 穆勒教授對此不以為然。他說：「如果一個時鐘顯示距離午夜還有兩分鐘，卻在同一位置停留了75年或80年，你可能就會開始懷疑，這個時鐘是不是有甚麼問題。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe532%2Flive%2Fcc59f330-fe28-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>2026年10月5日，AI研究員科克森在紐約市議會聽證會上作證前宣誓。他曾任職於OpenAI和Anthropic，並警告AI實驗室正在「拿我們的生命作賭注」。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e532/live/cc59f330-fe28-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年10月5日，AI研究員科克森在紐約市議會聽證會上作證前宣誓。他曾任職於OpenAI和Anthropic，並警告AI實驗室正在「拿我們的生命作賭注」。</em></p>
 
 圖像加註文字， 研究員科克森今年較早時候因憂慮AI安全問題而辭去科技巨頭Anthropic的職務，成為新聞焦點。
 
@@ -322,7 +378,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 穆勒教授對此提出了一些令人安心的看法：「斯大林的精神狀態顯然並不穩定，但據我所知，他甚至從未接近真正使用核武器的地步。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F23c5%2Flive%2F629e1430-fe28-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>2025年10月13日，德國海軍多艘軍艦在挪威哈爾斯塔（Harstad）附近海域參加安德亞島（Andøya）「2025年導彈射擊演習」，於黃昏時分在北海航行，前景為「巴登－符騰堡號」（Baden-Württemberg）巡防艦。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/23c5/live/629e1430-fe28-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2025年10月13日，德國海軍多艘軍艦在挪威哈爾斯塔（Harstad）附近海域參加安德亞島（Andøya）「2025年導彈射擊演習」，於黃昏時分在北海航行，前景為「巴登－符騰堡號」（Baden-Württemberg）巡防艦。</em></p>
 
 圖像加註文字， 北約成員國近年舉行了多場軍事演習，包括圖中德國海軍在北海進行的演習。
 
@@ -362,11 +418,11 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 *2026-12-31 00:23｜凱利‧格羅威爾（Kelly Grovier）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F523b%2Flive%2F4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp&q=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/523b/live/4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
 
 藝術史學家帶你欣賞今年最引人注目的攝影作品，探索它們如何與昔日經典傑作遙相呼應。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd1a7%2Flive%2F831039b0-fef4-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一男一女坐在海灘上的太陽傘下，望著海灘水面。遠處，巨大的濃煙瀰漫天際。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d1a7/live/831039b0-fef4-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一男一女坐在海灘上的太陽傘下，望著海灘水面。遠處，巨大的濃煙瀰漫天際。</em></p>
 
 圖像來源， Maximilien Lamy/Getty Images
 
@@ -380,7 +436,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 這類作品描繪了人們把災禍當作娛樂消遣的情景。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa40b%2Flive%2F9485e820-045d-11f2-b858-7d969661e661.jpg.webp&q=75"></div><p align="center"><em>三名男子抬著一副擔架橫越田徑跑道，擔架上躺著一名機器人參賽者。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a40b/live/9485e820-045d-11f2-b858-7d969661e661.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>三名男子抬著一副擔架橫越田徑跑道，擔架上躺著一名機器人參賽者。</em></p>
 
 圖像來源， Achmad Ibrahim/AP Photos
 
@@ -392,7 +448,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 然而，過去看似天真無邪、展現童年趣味的畫面，如今卻多了一層令人不安的意味。它隱隱預示着一種詭異的未來：人類或許有一天需要反過來照料自己創造並釋放到世界上的人形機器。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd7c0%2Flive%2F0998fda0-fef5-11f1-83aa-1be806eb3ef7.jpg.webp&q=70"></div><p align="center"><em>一名潛水員在水下洞穴清澈見底的水中穿梭，周圍環繞著數量驚人的石筍與鐘乳石，宛如幽靈般的石柱。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d7c0/live/0998fda0-fef5-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=70"></div><p align="center"><em>一名潛水員在水下洞穴清澈見底的水中穿梭，周圍環繞著數量驚人的石筍與鐘乳石，宛如幽靈般的石柱。</em></p>
 
 圖像來源， Alvaro Herrero
 
@@ -404,7 +460,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 唐吉在畫中描繪的異世界荒涼卻細節豐富，其鮮明的地形輪廓既熟悉又陌生。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff346%2Flive%2F55ceb9d0-fef5-11f1-857b-116d6e26972c.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f346/live/55ceb9d0-fef5-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 每天，我們都為前所未見的科技創新感到驚嘆。
 
@@ -414,7 +470,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 數百年來，藝術家一直記錄人們對天體完美排列所產生的永恆驚嘆，其中包括玻璃工藝大師兼畫家安托萬·卡農（Antoine Caron）於1570年創作的 《亞略巴古的狄奧尼修斯使異教哲學家歸信》（Dionysius the Areopagite Converting the Pagan Philosophers） 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8645%2Flive%2F80250b30-fef5-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>2026年8月1日，英國倫敦東部哈克尼區的哈克尼沼澤地，從高處俯瞰，可見一座塵土飛揚的褐色板球場；場地中央有一道道色澤深淺不一、格外翠綠的條紋——那是交替使用的板球道</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8645/live/80250b30-fef5-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年8月1日，英國倫敦東部哈克尼區的哈克尼沼澤地，從高處俯瞰，可見一座塵土飛揚的褐色板球場；場地中央有一道道色澤深淺不一、格外翠綠的條紋——那是交替使用的板球道</em></p>
 
 今年8月，一張由無人機在倫敦東部哈克尼沼澤地（Hackney Marshes）上空拍攝的板球比賽照片，彷彿把球場和球員像素化，變成幾何抽象圖案。
 
@@ -424,7 +480,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 她於1902年出版的開創性著作《色彩問題》（Colour Problems），早已預示了後來更廣為人知的畫家，例如皮特·蒙德里安（Piet Mondrian）和瓦西里·康丁斯基（Wassily Kandinsky）的抽象畫作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb8d1%2Flive%2F0d5f8610-fef6-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>一名赤裸上身的男子正頭下腳上地潛入水中，目前僅有頭頂沒入水面。他的雙臂以誇張的姿態伸向身體兩側及後方，而非率先入水。他穿著長褲，整個人幾乎呈完全垂直的狀態。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b8d1/live/0d5f8610-fef6-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一名赤裸上身的男子正頭下腳上地潛入水中，目前僅有頭頂沒入水面。他的雙臂以誇張的姿態伸向身體兩側及後方，而非率先入水。他穿著長褲，整個人幾乎呈完全垂直的狀態。</em></p>
 
 圖像來源， Hussein Faleh/Getty Images
 
@@ -432,7 +488,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 他的頭頂剛好沒入水面，潛入水中的動作充滿詩意，令人聯想到今年7月逝世的英國藝術家大衛·霍克尼（David Hockney）筆下那些 永恆定格的身體姿態 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ffa34%2Flive%2F75eb7480-ff8e-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>2026年1月5日，美國紐約曼哈頓，委內瑞拉總統尼古拉斯·馬杜羅（Nicolás Maduro）與其妻西莉亞·弗洛雷斯（Cilia Flores）身穿卡其色制服，戴著手銬。他們由三名美國緝毒局（DEA）探員押送；其中兩人身穿軍用迷彩服，另一人則穿著黑色便裝防風外套。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/fa34/live/75eb7480-ff8e-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年1月5日，美國紐約曼哈頓，委內瑞拉總統尼古拉斯·馬杜羅（Nicolás Maduro）與其妻西莉亞·弗洛雷斯（Cilia Flores）身穿卡其色制服，戴著手銬。他們由三名美國緝毒局（DEA）探員押送；其中兩人身穿軍用迷彩服，另一人則穿著黑色便裝防風外套。</em></p>
 
 圖像來源， XNY/ Star Max/ Getty Images
 
@@ -442,7 +498,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 從洛可可藝術大師提也波洛（Tiepolo）想像芝諾比婭女王（Queen Zenobia）被俘的情景，到維多利亞時代畫家查爾斯·伊斯特萊克（Charles Eastlake）描繪 拿破崙成為囚犯 ，身處停泊在普利茅斯灣（Plymouth Sound）的英國軍艦「柏勒羅豐號」（HMS Bellerophon）上的畫面，都是例子。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1989%2Flive%2Fa01e69f0-ff8f-11f1-83aa-1be806eb3ef7.jpg.webp&q=30"></div><p align="center"><em>眾多舞者身著樣式相同的傳統服飾進行表演，色調以紅色與橙色為主。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1989/live/a01e69f0-ff8f-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=50"></div><p align="center"><em>眾多舞者身著樣式相同的傳統服飾進行表演，色調以紅色與橙色為主。</em></p>
 
 圖像來源， Hafiz Ahmed/ ZUMA Press/ Alamy
 
@@ -454,7 +510,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 蒙德里安於1944年逝世時，畫架上仍留着一幅未完成的作品 《勝利之舞》（Victory Boogie Woogie） 。這幅畫作，正是他向音樂那種昇華消融的力量致敬之作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1fe6%2Flive%2Fda6eb290-ff8f-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>2026年1月5日，烏克蘭頓涅茨克地區，一名身穿迷彩服的男子將一架大型無人機高舉過頭，準備將其發射升空。這架無人機重量輕盈，外型呈滑翔機狀，配有三個螺旋槳，且此時螺旋槳已在高速旋轉。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1fe6/live/da6eb290-ff8f-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年1月5日，烏克蘭頓涅茨克地區，一名身穿迷彩服的男子將一架大型無人機高舉過頭，準備將其發射升空。這架無人機重量輕盈，外型呈滑翔機狀，配有三個螺旋槳，且此時螺旋槳已在高速旋轉。</em></p>
 
 圖像來源， Oleg Petrasiuk/ Ukraine's 24th Mechanised Brigade/ Reuters
 
@@ -464,7 +520,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 這個看似高聳入雲的身影，令人聯想到戈雅（Goya；哥雅）畫作 《巨人》（El Coloso，The Colossus） 中令人畏懼的巨人形象。這幅畫常被解讀為西班牙獨立戰爭（Peninsular War；半島戰爭）的寓言。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F038b%2Flive%2F9bf2cc30-ff90-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>2026年2月19日，英格蘭諾福克郡艾爾舍姆，安德魯·蒙巴頓-溫莎（Andrew Mountbatten-Windsor）坐在車內後座，神情顯得相當震驚；前座則坐著另外兩名男子。這兩名男子神情嚴肅，身穿深色衣物；這位昔日的王子直視前方，一道紅光映照在他的右眼上。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/038b/live/9bf2cc30-ff90-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年2月19日，英格蘭諾福克郡艾爾舍姆，安德魯·蒙巴頓-溫莎（Andrew Mountbatten-Windsor）坐在車內後座，神情顯得相當震驚；前座則坐著另外兩名男子。這兩名男子神情嚴肅，身穿深色衣物；這位昔日的王子直視前方，一道紅光映照在他的右眼上。</em></p>
 
 攝影師菲爾·諾布爾（Phil Noble）今年2月拍攝了一張照片，記錄安德魯·蒙巴頓-溫莎（Andrew Mountbatten-Windsor）被捕後，乘車離開諾福克（Norfolk）艾爾舍姆（Aylsham）警署的情景。這張照片迅速為人們留下深刻印象。
 
@@ -474,7 +530,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 不過，這個表情倒與查爾斯·貝爾爵士（Sir Charles Bell）在1806年出版、極具影響力的著作 《繪畫中的表情解剖論》（Essays on the Anatomy of Expression in Painting） 中，描繪極度恐懼的教科書式插圖頗為相似。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa634%2Flive%2Ffa8500b0-ff90-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一隻黑灰色的猴子背對著一面灰牆，神情若有所思地凝視著一隻紅毛猩猩玩偶。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a634/live/fa8500b0-ff90-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一隻黑灰色的猴子背對著一面灰牆，神情若有所思地凝視著一隻紅毛猩猩玩偶。</em></p>
 
 圖像來源， Kim Kyung-Hoon/ Reuters
 
@@ -488,7 +544,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 令人難過的是， 「Punch」於12月初死亡 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3ca8%2Flive%2F6ed89880-ff93-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一隻貓透過卡車那泛著玫瑰色澤的車窗向外凝視；車上載著靠墊與寢具，並用繩索牢牢固定住。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3ca8/live/6ed89880-ff93-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一隻貓透過卡車那泛著玫瑰色澤的車窗向外凝視；車上載著靠墊與寢具，並用繩索牢牢固定住。</em></p>
 
 圖像來源， Orhan Qereman/ Reuters
 
@@ -500,7 +556,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 這幅影像令人聯想到17世紀荷蘭繪畫大師赫里特·道（Gerard Dou）於1657年創作的 《窗台上的貓》（Cat on a Ledge） 。畫中，他以錯視畫法（trompe l'oeil）營造逼真的空間邊界，描繪自己那隻充滿戒備、隨時準備撲出的寵物貓。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8e56%2Flive%2Fd2c81780-ff93-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一道鮮明的彩虹橫越海景，背景是巨大的懸崖。畫面中可見兩艘帆船，其中一艘正朝著彩虹直駛而去。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8e56/live/d2c81780-ff93-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一道鮮明的彩虹橫越海景，背景是巨大的懸崖。畫面中可見兩艘帆船，其中一艘正朝著彩虹直駛而去。</em></p>
 
 圖像來源， David Gray/ Getty Images
 
@@ -510,7 +566,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 這種與虛幻光彩近距離接觸的景象，令人聯想到現實主義畫家尼古拉·尼卡諾羅維奇·杜博夫斯科伊（Nikolay Nikanorovich Dubovskoy）於1892年創作的 一幅畫作 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5c0a%2Flive%2F1a2856d0-ff94-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>從月球望去，地球呈現為一道明亮的白色新月，懸浮在灰色的月球表面之上。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c0a/live/1a2856d0-ff94-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>從月球望去，地球呈現為一道明亮的白色新月，懸浮在灰色的月球表面之上。</em></p>
 
 一幅影像捕捉了脆弱卻充滿生機的地球，緩緩沉入荒涼月球灰白色的地表後方。
 
@@ -520,7 +576,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 自從荷蘭畫家希羅尼穆斯·波希（Hieronymus Bosch）在 《人間樂園》（The Garden of Earthly Delights） 三聯畫的外部畫作上，將創世過程中的地球描繪成一顆漂浮於虛空的單色球體以來，地球似乎從未顯得如此脆弱。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1dc9%2Flive%2F4165d2a0-ff98-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>塵土飛揚、殘破不堪且荒廢的建築物，環繞著一座翠綠的足球場，場上正進行著一場比賽。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1dc9/live/4165d2a0-ff98-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>塵土飛揚、殘破不堪且荒廢的建築物，環繞著一座翠綠的足球場，場上正進行著一場比賽。</em></p>
 
 圖像來源， Mahmoud Issa/ Reuters
 
@@ -638,7 +694,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 *2026-12-29 00:27｜更新：2026-12-29 11:13｜蔣宜婷*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3f5f%2Flive%2F1e4b9a50-ff4a-11f1-8040-bf175cbc456c.jpg.webp&q=75"></div><p align="center"><em>一名支持者在競選活動。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3f5f/live/1e4b9a50-ff4a-11f1-8040-bf175cbc456c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一名支持者在競選活動。</em></p>
 
 圖像加註文字， 台灣今年四年一度的地方選舉掀起熱潮，結果也牽動2028年總統大選。
 
@@ -652,7 +708,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pwj1fj.jpg.webp&q=65"></div><p align="center"><em>音頻加註文字， 2026年終回顧：兩岸四地走過的一年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F96fe%2Flive%2F122f85b0-c6c4-11f1-9b46-7b2f89ed4491.jpg.webp&q=75"></div><p align="center"><em>台灣總統賴清德（右二）與國防部長顧立雄（右三）於高雄左營軍港視察漢光演習。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/96fe/live/122f85b0-c6c4-11f1-9b46-7b2f89ed4491.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>台灣總統賴清德（右二）與國防部長顧立雄（右三）於高雄左營軍港視察漢光演習。</em></p>
 
 圖像加註文字， 台灣政府近年持續關注中國海上力量的發展與活動。圖為台灣總統賴清德（右二）與國防部長顧立雄（右三）於高雄左營軍港視察漢光演習。
 
@@ -676,9 +732,9 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 隨著美國新一屆國會將於2027年1月上任，外界關注國會是否進一步施壓特朗普政府放行軍售。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0p3vy7z.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 台灣城鎮韌性演習首次加入「斷網半小時」 模擬台海戰時通訊受限情境</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0p3vy7z.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 台灣城鎮韌性演習首次加入「斷網半小時」 模擬台海戰時通訊受限情境</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4db6%2Flive%2F964f53c0-34a7-11f1-b260-d5e483232ace.jpg.webp&q=75"></div><p align="center"><em>「鄭習會」</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4db6/live/964f53c0-34a7-11f1-b260-d5e483232ace.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>「鄭習會」</em></p>
 
 圖像加註文字， 今年4月，中國國民黨主席鄭麗文訪問北京並與中國國家主席習近平會面。
 
@@ -700,9 +756,9 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 中國國台辦則否認相關指控，批評民進黨政府編造「跨境鎮壓」敘事，藉此製造寒蟬效應、煽動兩岸對立。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0p2k1rz.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 民進黨執政十年 兩岸官方如何溝通？</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0p2k1rz.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 民進黨執政十年 兩岸官方如何溝通？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Feb18%2Flive%2F752071b0-f2bc-11f1-99a1-253766e7ad8b.jpg.webp&q=75"></div><p align="center"><em>沈伯洋參與選前造勢活動。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/eb18/live/752071b0-f2bc-11f1-99a1-253766e7ad8b.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>沈伯洋參與選前造勢活動。</em></p>
 
 圖像加註文字， 台灣地方選舉剛落幕，台北市長民進黨候選人沈伯洋掀起的「洋流」現象，成為選舉焦點。
 
@@ -720,7 +776,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 今年台灣政府收緊陸配參選資格認定，要求自繳交喪失中國大陸戶籍證明起算滿10年，才能登記參選，引發參政權與國家安全之間的爭論。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F06bc%2Flive%2Fb968be70-df3b-11f1-b441-2b33b063138f.jpg.webp&q=75"></div><p align="center"><em>黃仁勳</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06bc/live/b968be70-df3b-11f1-b441-2b33b063138f.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>黃仁勳</em></p>
 
 圖像加註文字， 黃仁勳在台北逛夜市，往往吸引大批媒體和民眾。
 
@@ -858,7 +914,7 @@ AI帶來產業發展機遇同時，也令資訊安全及技術監管成為新挑
 
 煙火透過精確控制時間的化學反應，產生繽紛色彩、圖案與聲響。但儘管人們對煙火懷有深厚情感，未來它們或許不會永遠在夜空中綻放。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F769f%2Flive%2F8aa705d0-feba-11f1-b629-6b90790b66f4.jpg.webp&q=75"></div><p align="center"><em>夜晚的海灘上空，數十朵紅色、橘色、紫色、藍色及綠色煙火綻放，絢麗的色彩倒映在下方水面上。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/769f/live/8aa705d0-feba-11f1-b629-6b90790b66f4.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>夜晚的海灘上空，數十朵紅色、橘色、紫色、藍色及綠色煙火綻放，絢麗的色彩倒映在下方水面上。</em></p>
 
 圖像來源， Ras Al Khaimah Tourism Development Authority/Reuters
 
@@ -874,7 +930,7 @@ AI帶來產業發展機遇同時，也令資訊安全及技術監管成為新挑
 
 煙火內部裝有許多顆粒狀的火藥球，稱為「星體」（stars），它們會產生我們在天空中看到的各種效果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8e73%2Flive%2F9eae9170-041d-11f2-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>煙火彈置於發射筒內的結構示意圖。電子點火裝置引燃發射藥，將煙火彈射向空中，同時點燃延時引信。當煙火彈升至最高點時，引信點燃爆炸藥，使稱為「星體」的彩色火藥顆粒燃燒並向外散開。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8e73/live/9eae9170-041d-11f2-857b-116d6e26972c.png.webp?w=800&ssl=1&quality=1"></div><p align="center"><em>煙火彈置於發射筒內的結構示意圖。電子點火裝置引燃發射藥，將煙火彈射向空中，同時點燃延時引信。當煙火彈升至最高點時，引信點燃爆炸藥，使稱為「星體」的彩色火藥顆粒燃燒並向外散開。</em></p>
 
 這些「星體」含有金屬及其鹽類，燃燒時會發出不同波長的光，因此我們能看到不同顏色。
 
@@ -886,7 +942,7 @@ AI帶來產業發展機遇同時，也令資訊安全及技術監管成為新挑
 
 氧氣必須事先與燃料混合，因為化學反應發生得太快，無法及時從周圍空氣中取得足夠氧氣。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F264a%2Flive%2Fb8c43000-fe06-11f1-8035-77e944f4cbcf.jpg.webp&q=75"></div><p align="center"><em>一枚裝在長桿上的火箭式煙火被點燃後，向下噴出大量金色火花。背景可見屋頂，以及紫色夜空中其他正在綻放的煙火。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/264a/live/b8c43000-fe06-11f1-8035-77e944f4cbcf.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一枚裝在長桿上的火箭式煙火被點燃後，向下噴出大量金色火花。背景可見屋頂，以及紫色夜空中其他正在綻放的煙火。</em></p>
 
 圖像加註文字， 火箭式煙火中的火藥燃燒時，產生的氣體向下噴出，推動火箭升上天空。
 
@@ -910,7 +966,7 @@ AI帶來產業發展機遇同時，也令資訊安全及技術監管成為新挑
 
 阿哈萬說：「希望它們在落到地面之前就已經燃燒完畢，這就是我們的計畫。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6b1c%2Flive%2Fbde4d540-041d-11f2-b462-6bbda1ac84cb.png.webp&q=75"></div><p align="center"><em>圖表顯示不同金屬如何產生煙火的各種顏色：鍶產生紅色、鋇產生綠色、銅產生藍色、鈉產生黃色、鍶與銅產生紫色、鍶與鈉或鈣產生橘色，而鎂、鋁、鈦或鋯則產生銀色或白色。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6b1c/live/bde4d540-041d-11f2-b462-6bbda1ac84cb.png.webp?w=800&ssl=1&quality=1"></div><p align="center"><em>圖表顯示不同金屬如何產生煙火的各種顏色：鍶產生紅色、鋇產生綠色、銅產生藍色、鈉產生黃色、鍶與銅產生紫色、鍶與鈉或鈣產生橘色，而鎂、鋁、鈦或鋯則產生銀色或白色。</em></p>
 
 煙火的圖案與形狀，取決於星體在煙火彈內部的排列方式。
 
@@ -940,7 +996,7 @@ AI帶來產業發展機遇同時，也令資訊安全及技術監管成為新挑
 
 兒童、老年人及原本患有疾病的人尤其容易受到影響。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9d36%2Flive%2Fed4d25e0-fdff-11f1-b16b-6d56b4275ee4.jpg.webp&q=75"></div><p align="center"><em>2026年11月10日，印度新德里印度門前，一家人沿著兩旁設有路燈的空曠道路行走，朝向遠方一座大型紀念建築前進。濃厚的灰色霧霾使建築物幾乎無法辨認。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9d36/live/ed4d25e0-fdff-11f1-b16b-6d56b4275ee4.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年11月10日，印度新德里印度門前，一家人沿著兩旁設有路燈的空曠道路行走，朝向遠方一座大型紀念建築前進。濃厚的灰色霧霾使建築物幾乎無法辨認。</em></p>
 
 圖像加註文字， 煙火可能加劇德里等城市的空氣污染。今年排燈節期間，德里的空氣品質進一步惡化。
 
@@ -970,7 +1026,7 @@ AI帶來產業發展機遇同時，也令資訊安全及技術監管成為新挑
 
 為迎接2026年，他的團隊使用1,250架無人機，在巴西科帕卡班納海灘（Copacabana）上空，營造出基督救世主像從海中升起的視覺效果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F11a9%2Flive%2F290b1500-fe10-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>數百架發光無人機在海面上空排列成基督救世主像的形狀，海灘上聚集了大批觀眾。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/11a9/live/290b1500-fe10-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>數百架發光無人機在海面上空排列成基督救世主像的形狀，海灘上聚集了大批觀眾。</em></p>
 
 圖像加註文字， 去年里約熱內盧跨年慶祝活動期間，Flyworks Drone Show使用1,250架無人機，在空中呈現這座城市著名的基督救世主像。
 
@@ -1110,7 +1166,7 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 美國向古巴開火，引發委內瑞拉似曾相識感。但古巴缺乏合適替代領導人、體制高度凝聚且反對派難以整合等，白宮因此難以複製對委內瑞拉的行動。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0ecb%2Flive%2Fa8eeb740-0315-11f2-86f1-53db17295282.jpg.webp&q=75"></div><p align="center"><em>尼古拉斯·馬杜羅在加拉加斯會見了米格爾·迪亞斯—卡內爾。兩人都穿著深色西裝，繫著領帶，站在紅色背景前。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0ecb/live/a8eeb740-0315-11f2-86f1-53db17295282.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>尼古拉斯·馬杜羅在加拉加斯會見了米格爾·迪亞斯—卡內爾。兩人都穿著深色西裝，繫著領帶，站在紅色背景前。</em></p>
 
 圖像加註文字， 古巴總統迪亞斯—卡內爾（左）和委內瑞拉總統馬杜羅是親密盟友
 
@@ -1132,7 +1188,7 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 特朗普過去也曾明確表示，他將拉丁美洲視為美國的勢力範圍，但美國總統在委內瑞拉取得的成果，可能難以在古巴複製。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb8f2%2Flive%2F2bd80d50-0316-11f2-86f1-53db17295282.jpg.webp&q=75"></div><p align="center"><em>德爾西·羅德里格斯身穿白色西裝外套和條紋T卹，坐在金邊椅子上。她旁邊的桌子上放著一面美國國旗。她戴著黑框眼鏡，胸前別著一枚金胸針。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b8f2/live/2bd80d50-0316-11f2-86f1-53db17295282.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>德爾西·羅德里格斯身穿白色西裝外套和條紋T卹，坐在金邊椅子上。她旁邊的桌子上放著一面美國國旗。她戴著黑框眼鏡，胸前別著一枚金胸針。</em></p>
 
 圖像加註文字， 特朗普曾讚揚馬杜羅的前副總統羅德里格斯配合白宮。
 
@@ -1156,7 +1212,7 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 她還警告，有爭議的繼任或權力真空可能使不同權力中心相互對立，增加鎮壓、不穩定與暴力的風險。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F19ea%2Flive%2F0c547760-0317-11f2-86f1-53db17295282.jpg.webp&q=75"></div><p align="center"><em>2026年12月28日，在哈瓦那美國大使館前的一次集會後，一名女子舉著一塊寫有「祖國或死亡」的標語牌。背景中可以看到其他人，其中一些揮舞著黑紅相間的旗幟。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/19ea/live/0c547760-0317-11f2-86f1-53db17295282.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月28日，在哈瓦那美國大使館前的一次集會後，一名女子舉著一塊寫有「祖國或死亡」的標語牌。背景中可以看到其他人，其中一些揮舞著黑紅相間的旗幟。</em></p>
 
 圖像加註文字， 週一，數百人在哈瓦那參加了政府組織的集會，表達他們對美國空襲的反對。
 
@@ -1172,7 +1228,7 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 萊奧格蘭德因此分析，這將使特朗普政府若發動類似在委內瑞拉逮捕馬杜羅及其妻子的行動變得困難：「沒有一兩個人物，其被美國逮捕或引渡能帶來突然的政權更迭。」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8ec5%2Flive%2F98c86df0-0317-11f2-86f1-53db17295282.jpg.webp&q=75"></div><p align="center"><em>瑪麗亞·科琳娜·馬查多身穿米色外套，對著麥克風講話。她戴著珍珠耳環，留著棕色長直髮。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8ec5/live/98c86df0-0317-11f2-86f1-53db17295282.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>瑪麗亞·科琳娜·馬查多身穿米色外套，對著麥克風講話。她戴著珍珠耳環，留著棕色長直髮。</em></p>
 
 圖像加註文字， 魯比奧讚揚委內瑞拉反對派領袖瑪麗亞·科琳娜·馬查多「為動員全球支持委內瑞拉民主轉型所做的努力」。
 
@@ -1200,7 +1256,7 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 雖然，特朗普表示週一的打擊未涉及地面部隊，有些人推測未來行動可能看到美國士兵部署到古巴。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0870%2Flive%2F99667820-0316-11f2-86f1-53db17295282.jpg.webp&q=75"></div><p align="center"><em>在得知美國空襲古巴的消息後，一群人在邁阿密的凡爾賽餐廳前慶祝。其中一名男子背對著鏡頭，背上披著一面印有馬可·盧比歐和川普頭像的美國國旗。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0870/live/99667820-0316-11f2-86f1-53db17295282.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>在得知美國空襲古巴的消息後，一群人在邁阿密的凡爾賽餐廳前慶祝。其中一名男子背對著鏡頭，背上披著一面印有馬可·盧比歐和川普頭像的美國國旗。</em></p>
 
 圖像加註文字， 當流亡邁阿密的古巴人慶祝美國空襲時，古巴島上的領導人譴責了這項行動。
 
@@ -1222,7 +1278,7 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 部分美國民眾歡迎這次軍事行動，但也有人擔心，美國可能因此捲入另一場衝突。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pwhnm6.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， BBC記者在邁阿密小哈瓦那區現場，直擊古巴人慶祝的情況。（英語影片）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pwhnm6.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， BBC記者在邁阿密小哈瓦那區現場，直擊古巴人慶祝的情況。（英語影片）</em></p>
 
 美國總統唐納德·特朗普（Donald Trump；川普）對位於加勒比海、與美國南方相鄰的古巴發動軍事打擊，引發美國民眾不同看法。
 
@@ -1230,9 +1286,9 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 BBC訪問了來自美國各地的多名民眾，了解他們對這次行動的看法。以下是他們的說法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pwmm64.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 特朗普下令空襲古巴：古巴民眾如何看待美國的軍事行動？</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pwmm64.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 特朗普下令空襲古巴：古巴民眾如何看待美國的軍事行動？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F079c%2Flive%2F01b9acd0-f30f-11f0-a422-4ba8a094a8fa.png.webp&q=75"></div><p align="center"><em>帶有白色星星的藍、紅、紫色分隔線</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/079c/live/01b9acd0-f30f-11f0-a422-4ba8a094a8fa.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>帶有白色星星的藍、紅、紫色分隔線</em></p>
 
 這名共和黨支持者對特朗普今年稍早聯手以色列攻擊伊朗，原本就五味雜陳。如今美國對古巴採取軍事行動，讓他更加質疑美國在國際舞台上應扮演的角色。
 
@@ -1278,7 +1334,7 @@ BBC訪問了來自美國各地的多名民眾，了解他們對這次行動的�
 
 這項行動並不讓我意外。我希望國會能以某種形式作出反制。古巴人民已經受夠苦了。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pwghcd.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 美國對古巴的空襲是否違反國際法？（英語影片）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pwghcd.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 美國對古巴的空襲是否違反國際法？（英語影片）</em></p>
 
 這名古巴裔美國共和黨人擔任佛羅里達州邁阿密青年共和黨組織的財務主管。他對空襲可能為古巴及美國國家安全帶來的影響抱持正面看法，並讚揚國務卿馬可·盧比奧（Marco Rubio，魯比奧／魯比歐）在其中扮演的角色。
 
@@ -1294,7 +1350,7 @@ BBC訪問了來自美國各地的多名民眾，了解他們對這次行動的�
 
 我對他的能力，以及我們接下來仍需完成的工作，抱持極大的信心。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb86d%2Flive%2F19cc2890-036f-11f2-83aa-1be806eb3ef7.png.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b86d/live/19cc2890-036f-11f2-83aa-1be806eb3ef7.png.webp?w=800&ssl=1&quality=75"></div>
 
 這名獨立選民對特朗普提出的動武理由抱持懷疑，也質疑他能否獲得美國不同政治立場選民的支持。
 
@@ -1309,60 +1365,6 @@ BBC訪問了來自美國各地的多名民眾，了解他們對這次行動的�
 我認為這是一個雄心勃勃的目標，需要政府各部門通力合作。因此，如果把國會排除在這項行動之外，要達成目標將非常困難。
 
 標籤：美國、古巴、唐納德·川普（唐納德·特朗普）、軍事、拉丁美洲、言論自由
-
-
----
-### 教宗良十四世迎來華北鬆獅犬進駐梵蒂岡
-
-*2026-12-30 06:54｜佛羅倫斯·弗里曼（Florence Freeman）*
-
-這頭六個月大的幼犬獲贈予教宗良十四世後，被人目睹隨教宗出行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F68b7%2Flive%2F46137be0-036c-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>一隻白色鬆獅犬走過一片綠色草地</em></p>
-
-圖像加註文字， 這隻六個月大的幼犬將由教宗府邸的人員照顧。
-
-羅馬天主教教宗良十四世（Pope Leo XIV）歡迎一頭名叫麥克斯（Max）的鬆獅犬幼犬來到梵蒂岡。
-
-據官方梵蒂岡新聞網報導，這頭六個月大的幼犬原本是一名匿名捐贈者準備送給教宗的禮物，目前已交由教宗府邸的人員照顧。
-
-意大利媒體拍攝到一隻狗隨教宗車隊出行後，這頭幼犬的到來引起廣泛關注。
-
-聖座（The Holy See）的新聞網站表示，希望澄清「多篇不準確的報導」以及並非麥克斯真實照片的圖片，並指出這頭幼犬並非教宗的私人寵物，也沒有違反梵蒂岡長期禁止飼養寵物的規定。
-
-根據教宗保祿六世（Pope Paul VI）於1976年頒布的規定，宗座宮殿及梵蒂岡其他物業均禁止飼養狗隻和其他家養動物。
-
-良十四世教宗同意讓府邸成員飼養這頭幼犬，包括五名修女和兩名私人秘書。梵蒂岡新聞網稱，這項安排旨在培養「家庭感」，讓府邸成員共同分享「照顧寵物的喜悅與責任」。
-
-鬆獅犬是一種古老的中國犬種，以濃密的毛髮、獅子般的外貌，以及獨特的藍黑色舌頭聞名。這種犬隻毛髮濃密，也令牠們在炎熱天氣下容易過熱。
-
-近日，有照片流傳，顯示一隻狗與教宗同乘教宗座車，令這頭幼犬的到來受到關注。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5d94%2Flive%2Fe1bc6070-0376-11f2-bee4-d9097f1e3b0d.jpg.webp&q=75"></div><p align="center"><em>一張在黑暗中拍攝的狗隻照片，狗隻被紅圈圈起</em></p>
-
-圖像加註文字， 意大利電視台拍攝到這隻幼犬乘坐教宗車隊的車輛外出。
-
-梵蒂岡其後試圖澄清，麥克斯是在教宗訪問秘魯之前抵達梵蒂岡，牠的出現與這次訪問無關。
-
-為了證明網上流傳、聲稱拍到麥克斯的部分照片，實際上並非這頭幼犬，梵蒂岡新聞網現已發布在梵蒂岡境內拍攝的照片。
-
-麥克斯的名字源自教宗的拉丁文頭銜「Pontifex Maximus」，而牠與教宗的象徵性聯繫還不止於此。
-
-這頭幼犬出生於6月19日，當天是良十四世晉鐸週年紀念日。據稱，牠淺色的毛髮和獨特的獅子般鬃毛，也呼應了教宗在就任之初選擇的名號「良」（Leo）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1fcf%2Flive%2F28c0c850-0370-11f2-bee4-d9097f1e3b0d.jpg.webp&q=75"></div><p align="center"><em>一隻白色鬆獅犬在梵蒂岡境內的照片</em></p>
-
-圖像加註文字， 鬆獅犬是來自中國北方的犬種。
-
-雖然梵蒂岡明確表示，麥克斯的到來並非「代表現行禁止在梵蒂岡物業飼養寵物的規定有所改變」，但動物偶爾也會出現在教宗的生活中。
-
-1958年逝世的教宗庇護十二世（Pope Pius XII）曾飼養金翅雀，而本篤十六世（Pope Benedict XVI）則特別喜愛貓。據報導，他在2013年退休後，曾在梵蒂岡花園照顧貓隻。
-
-良十四世的前任教宗方濟各則採取不同態度。他在2022年表示，選擇飼養寵物而不生育子女的夫婦表現出「某種形式的自私」， 引發批評 。
-
-2025年10月，波蘭育馬者安傑伊·米哈爾斯基（Andrzej Michalski）向教宗贈送了一匹名叫普羅頓（Proton）的白色阿拉伯馬。米哈爾斯基表示，他看到教宗在秘魯期間騎馬的照片後，受到啟發。
-
-標籤：良十四世、梵蒂岡、羅馬天主教會、欧洲、Pope、動物、中國
 
 
 ---
@@ -2618,7 +2620,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 沈伯洋落敗，但「洋流」引發的「造神」爭議未止。BBC中文訪問了選民與學者，探討台灣政治為何反覆出現對政治人物的熱烈擁戴與失望，「造神、失望、毀神」三部曲的循環是否正在加速。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Feb18%2Flive%2F752071b0-f2bc-11f1-99a1-253766e7ad8b.jpg.webp&q=75"></div><p align="center"><em>洋流</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/eb18/live/752071b0-f2bc-11f1-99a1-253766e7ad8b.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>洋流</em></p>
 
 沈伯洋落敗，但「洋流」未減退，部分支持者的言論和邊哭邊追車等畫面，在選後持續引發「造神」爭議。BBC中文訪問了選民與學者，探討台灣政治為何反覆出現對政治人物的熱烈擁戴與失望，「造神、失望、毀神」三部曲的循環是否正在加速。
 

@@ -1,3 +1,33 @@
+### Shepparton's push to immortalise hometown hero Jarman Impey
+
+*2026-12-31 03:52｜Tyrone Dalton*
+
+As a professional AFL player, Jarman Impey would regularly travel home to Shepparton and run football clinics for children and visit family.
+
+標籤：AFL、Australian Rules Football、Indigenous Peoples
+
+
+---
+### BCI Origami crew presented with Sydney Hobart trophy after 'race for everyone'
+
+*2026-12-31 03:39*
+
+The crew of New Caledonian yacht BCI Origami has been presented with the trophy for Overall Honours. Meanwhile in the Melbourne to Hobart Yacht Race, Line Honours winner Cadibarra has also been named Overall winner.
+
+標籤：Sailing
+
+
+---
+### Ice cream maker apologises as supply problems prompt customer 'angst'
+
+*2026-12-31 03:28｜Tahlia Fahey and Daniel Keane*
+
+In-store shortages of Golden North ice cream products have left freezers empty and customers frosty, prompting an apology from the company which says it is working "to restore supply as quickly as possible".
+
+標籤：Food and Beverage Processing Industry、Food and Drink、Retail Industry
+
+
+---
 ### Epstein report exposes 'societal failures' for not investigating abuse
 
 *2026-12-31 02:44*
@@ -110,7 +140,7 @@ Different coastlines and different cultures, but one shared mission of saving li
 ---
 ### Man charged with murder as police allege hit-and-run was 'premeditated'
 
-*2026-12-30 23:52｜Giselle Wakatama*
+*2026-12-30 23:52｜Giselle Wakatama and Jess Scully*
 
 Police were called to High Street, Greta late last night, where a 28-year-old man had allegedly been hit by a ute.
 
@@ -213,33 +243,3 @@ People are being warned that the "human body cannot process the chemicals in the
 A federal government grocery subsidy scheme has made some items more affordable in remote NT communities, but residents struggling to afford food say it needs to include more items and greater discounts.
 
 標籤：Cost of Living、Indigenous Australians、Rural and Remote Communities
-
-
----
-### After 178 years, oldest lighthouse on Australian mainland gets restoration
-
-*2026-12-30 21:04｜Jonathon Kendall*
-
-Workers find time capsules inside the wall panels of the Cape Otway lighthouse, placed there during past renovations in 1889 and 1939.
-
-標籤：History、Oceans、Human Interest、Marine Incidents、Travel and Tourism
-
-
----
-### More than 300 people die on Queensland roads for the third year in a row
-
-*2026-12-30 20:46*
-
-The number of Queensland road fatalities in 2026 hit the 300 mark for the third year in a row.
-
-標籤：Road Accidents and Incidents、Roads
-
-
----
-### Cubans in Australia experiencing anger and hope over US strikes
-
-*2026-12-30 20:29｜Bridget Fitzgerald and Steve Vivian*
-
-Some Cubans living in Australia have condemned the US strikes on Havana, while others are calling for Donald Trump to escalate things further.
-
-標籤：World Politics、War、International Law
