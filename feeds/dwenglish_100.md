@@ -78,11 +78,11 @@ Russia and Ukraine have completed the latest stage of a prisoner-of-war exchange
 
 
 ---
-### Germany news: Revelers and police prep for NYE celebrations
+### Germany news: Revelers and police gear up for NYE celebrations
 
 *2026-12-31 10:48*
 
-As millions are expected to party into the new year, German police are wary of potential sporadic violence and are increasing their presence in cities. In Essen, a rare set of triplets was born. Follow DW for more.
+As millions party into the new year, German police are wary of potential sporadic violence and are increasing their presence in cities. In Essen, a rare set of triplets was born. Follow DW for more.
 
 標籤：News
 

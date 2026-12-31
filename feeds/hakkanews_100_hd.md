@@ -1936,7 +1936,7 @@ Momo驚訝地笑說，還真不知道全國客家日，聽到還很疑惑地開�
 
 *2025-03-20 10:47｜更新：2025-03-20 11:00｜章倩萍*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F03%2F2025-03-19-1.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2025/03/2025-03-19-1.webp?w=1200&ssl=1&quality=75"></div>
 
 【洪藝晅、蔡依璇、章倩萍／美濃報導】「花生豆腐」是台灣高屏地區客庄六堆相當知名的一道菜，但「花生豆腐」其實不是豆腐，是一種粄。
 
@@ -1946,23 +1946,23 @@ Momo驚訝地笑說，還真不知道全國客家日，聽到還很疑惑地開�
 
 詢問美濃在地人、左營高鐵站司機，哪裡可以買到道地的「花生豆腐」？所有人的答案都一樣，饕客遙指美濃國中校門口斜對面，店門口掛著一塊寫著「花生豆腐」帆布的店家。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F02%2F2025-02-19-errrrr-1116.webp&q=75"></div><p align="center"><em>高雄美濃 花生豆腐 高雄美濃一店面，就是專賣花生豆腐。洪藝晅攝</em></p>
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2025/02/2025-02-19-errrrr-1116.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>高雄美濃 花生豆腐 高雄美濃一店面，就是專賣花生豆腐。洪藝晅攝</em></p>
 
 高雄美濃一店面，就是專賣花生豆腐。洪藝晅攝
 
 《客新聞》記者這天約早上11點左右抵達這家「花生豆腐」，店門口放著一疊製作「花生豆腐」的木棧板，這些木棧板就和一般傳統豆腐店製作擺放豆腐的棧板一樣。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F02%2F2025-02-19-errrrr-1120.webp&q=75"></div><p align="center"><em>花生豆腐 花生豆腐的原料雖然簡單，但製作過程相當繁瑣。洪藝晅攝</em></p>
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2025/02/2025-02-19-errrrr-1120.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>花生豆腐 花生豆腐的原料雖然簡單，但製作過程相當繁瑣。洪藝晅攝</em></p>
 
 花生豆腐的原料雖然簡單，但製作過程相當繁瑣。洪藝晅攝
 
 走進店裡的左手邊，有兩個深約1.5公尺的大鍋，其中一個鍋子裡面裝滿濃稠的花生米漿，有個機械攪拌棒正不停地攪拌，鍋底的瓦斯不斷加熱中。店裡面謙稱不是老闆的一位工作人員表示，「花生豆腐」是用花生和在來米磨成漿，再添加一些地瓜粉、糖、鹽，調和再一起煮，鍋子在大火煮開的狀況下，必須不停地攪拌，小火慢滾5、6個小時。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F02%2F2025-02-19-errrrr-1117.webp&q=75"></div><p align="center"><em>花生豆腐 米漿 花生豆腐流傳超過90年，主要集中在屏東縣六堆客家庄地區。洪藝晅攝</em></p>
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2025/02/2025-02-19-errrrr-1117.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>花生豆腐 米漿 花生豆腐流傳超過90年，主要集中在屏東縣六堆客家庄地區。洪藝晅攝</em></p>
 
 花生豆腐流傳超過90年，主要集中在屏東縣六堆客家庄地區。洪藝晅攝
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F02%2F2025-02-19-errrrr-1119.webp&q=75"></div><p align="center"><em>花生豆腐 店員表示，花生豆腐都是每天現做現賣，賣完為止。洪藝晅攝</em></p>
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2025/02/2025-02-19-errrrr-1119.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>花生豆腐 店員表示，花生豆腐都是每天現做現賣，賣完為止。洪藝晅攝</em></p>
 
 店員表示，花生豆腐都是每天現做現賣，賣完為止。洪藝晅攝
 
@@ -1980,11 +1980,11 @@ Momo驚訝地笑說，還真不知道全國客家日，聽到還很疑惑地開�
 
 營養師則提醒，花生豆腐不是豆腐而是「粄」、「粿」，吃了就不能吃麵飯類，以免醣類和熱量過量！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-10-a0000786.webp&q=75"></div><p align="center"><em>花生豆腐 屏東內埔阿英麵店的花生豆腐相當有彈性。李台源攝</em></p>
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2025/03/2025-03-10-a0000786.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>花生豆腐 屏東內埔阿英麵店的花生豆腐相當有彈性。李台源攝</em></p>
 
 屏東內埔阿英麵店的花生豆腐相當有彈性。李台源攝
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-10-a0000691.webp&q=75"></div><p align="center"><em>花生豆腐 屏東內埔阿英麵店的花生豆腐。李台源攝</em></p>
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2025/03/2025-03-10-a0000691.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>花生豆腐 屏東內埔阿英麵店的花生豆腐。李台源攝</em></p>
 
 帶皮生花生仁2米杯、地瓜粉1米杯、在來米粉1米杯、水850c.c.
 
@@ -2432,7 +2432,7 @@ Momo驚訝地笑說，還真不知道全國客家日，聽到還很疑惑地開�
 
 <div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-06-fan09638.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>記者會特別安排交陪奉茶對談，金鐘廣播主持人陳明珠主持（左）擔任座談主持，與荒野基金會創辦人徐仁修（中）、遠流出版公司董事長王榮文（右）分享諺語及個人經驗。范修語攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/08/2026-08-04-0-5.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>聽到哪句，你就可秒辨識他是客家人？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-04-0-5.webp&q=75"></div><p align="center"><em>聽到哪句，你就可秒辨識他是客家人？</em></p>
 
 除了對談活動，現場更邀請今年榮獲第14屆世界合唱大賽三面金牌的「尼布恩合唱團」，到場演繹《布農組曲》，以世界級的多聲部和聲，展現原鄉與自然共生的生命力。
 
@@ -3536,7 +3536,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-28-1-8.webp&q=75"></div><p align="center"><em>17萬份客家幣領取資格一次看 最高5000元、12月中陸續發放</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-28-2-1-1.webp&q=75"></div><p align="center"><em>客家委員會再推客家幣2.0計畫，共3類對象可領取，包括今年度獲表揚客語家庭成員、今年通過客語認證者，並特別新增與客語學習、教育及推廣相關者。《客新聞》製圖</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-28-2-1-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客家委員會再推客家幣2.0計畫，共3類對象可領取，包括今年度獲表揚客語家庭成員、今年通過客語認證者，並特別新增與客語學習、教育及推廣相關者。《客新聞》製圖</em></p>
 
 今天上午在台北西門紅樓舉辦「客家幣2.0宣告記者會」，由古秀妃與中央銀行、財金公司等20家金融及電支機構代表共同出席。未來符合資格者領取客家幣的民眾，可透過常用的金融或支付APP領用，店家則沿用既有TWQR收款，便利日常消費。
 
@@ -3554,7 +3554,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 「要讓學客語的人有地方能用，環境是每個人一起創造、一起講的。」古秀妃強調，即使有些店家做不到講客也不擔心，下一階段客委會將持續招募、也輔導店家學客語，歡迎大家再來報名。她也笑說，甚至有店家為了學好客語，就直接把小抄放在桌上，邊做邊學邊唸。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-28-20-5.webp&q=75"></div><p align="center"><em>客家委員會主委古秀妃，希望店家成為客語使用環境。范修語攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-28-20-5.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客家委員會主委古秀妃，希望店家成為客語使用環境。范修語攝</em></p>
 
 教育產業工會及教師團體日前對「客家幣2.0校園獎勵計畫」提出質疑，憂心該政策將非教育本務工作層層轉嫁基層學校。對此，古秀妃向學校致歉，「2.0需要學校老師協助學生造冊，造成大家困擾、給予基層行政負擔，非常抱歉」。
 
@@ -3666,7 +3666,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 客家幣2.0使用期間，外場服務人員仍須熟悉客委會指定客語教材內容（ 拼音及音檔下載 ），也會有秘密客不定期抽訪客語服務情形，若店家無法達成講客條件，且輔導後未改善，將從名單移除，鼓勵店家必須養成說客語的習慣；若為百分之百講客的店家，客委會也將透過邀請參與美食展、觀光旅展等獎勵回饋。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F04%2F2026-04-15-1776243573804-1.webp&q=75"></div><p align="center"><em>客家幣2.0全台招商「須講客」 古秀妃：設獎勵機制行銷績優店家</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/04/2026-04-15-1776243573804-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客家幣2.0全台招商「須講客」 古秀妃：設獎勵機制行銷績優店家</em></p>
 
 客委會主委古秀妃先前在立法院備詢時提及，「客家幣2.0」預計於9月推出，本次合作特約店家將擴大至全台，不再限於客家文化重點發展區；對象為國小、國中、高中有參與客語課程學生都不需抽籤，可直接領用，以及納入通過客語認證及客語家庭成員等。
 
@@ -3682,7 +3682,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 *2026-04-15 17:14｜更新：2026-08-28 19:25｜李台源*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F04%2F2026-04-15-1776243573804-1.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/04/2026-04-15-1776243573804-1.webp?w=1200&ssl=1&quality=75"></div>
 
 【李台源／台北報導】客家委員會「客家幣2.0」政策，今年下半年將針對修習客語相關課程的學生、老師，發放20萬份客家幣，使用範圍將打破原本客庄限制，目前已在全台各地招募店家。今（15）天在台北登場的說明會，客委會主委古秀妃強調，客家幣2.0邀請店家成為客語復振基地與堡壘，讓消費者一進門就能聽見客語。目前已針對有興趣參與店家準備教材，店家未來若能百分百講客，更有鼓勵機制，將透過各管道協助宣傳，一起營造講客環境。
 

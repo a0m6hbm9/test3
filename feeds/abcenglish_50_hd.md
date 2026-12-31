@@ -1,3 +1,13 @@
+### Ukraine says three people killed during new year truce with Russia
+
+*2026-12-31 22:40*
+
+Russia and Ukraine accuse each other of breaking their new year truce as another prisoner-of-war swap sees 700 people returned to their homelands.
+
+標籤：Unrest, Conflict and War、World Politics、Defence Forces
+
+
+---
 ### Woman makes history as first Yolŋu mental health first aid instructor
 
 *2026-12-31 21:53｜Tilda Colling*
@@ -28,7 +38,7 @@ Ninety-eight people lost their lives on South Australian roads last year, prompt
 
 
 ---
-### Baz is 'a real data guy' who loves his job as an island 'weather walker'
+### Baz's workday in paradise is over by 10am, but he never gets a day off
 
 *2026-12-31 21:20｜Lucy Loram and Kirrin McKechnie*
 
@@ -58,7 +68,7 @@ Temperatures are set to ease across south-east Queensland this weekend after a s
 
 
 ---
-### The shift towards ditching doomscrolling in favour of real-world connections
+### 'Resurgence of interest' in group activities helping to curb phone addiction
 
 *2026-12-31 21:14｜Gemma Ferguson*
 
@@ -235,13 +245,3 @@ Violence has spiralled in Israel on Saturday nights over the past three weeks as
 Mark the new year with a crack at 2027's first Friday news quiz!
 
 標籤：Puzzles、Games
-
-
----
-### Australia's 'native cat' needs more appreciation — and territory
-
-*2026-12-31 18:30｜David Hamilton*
-
-Quolls once inhabited large parts of mainland Australia, but many people are unfamiliar with one of our spottiest marsupials. It is one of four under-appreciated Aussie animals we are profiling this month.
-
-標籤：Endangered and Protected Species、Science and Technology、Mammals、Science

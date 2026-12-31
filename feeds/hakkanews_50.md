@@ -1184,7 +1184,7 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 *2026-12-23 14:15｜廖文琪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-1-1.webp&q=55"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-1-1.webp?w=800&ssl=1&quality=60"></div>
 
 【客庄中心／苗栗報導】 苗栗縣 西湖 鄉金獅村的天福宮，保存蘇派交趾陶名匠朱朝鳳及朱文淵父子的泥塑、廣東大埔刻花匠師楊玉書神龕，及神龕牌樓木雕、大木匠師葉金萬拜殿藻井等具高度藝術價值的代表作品，苗栗縣府於18日召開古蹟歷建審議會議後，將天福宮登錄為 歷史建築 ，再為地方添一認識重要工藝技術及信仰記憶之 文化資產 。
 
@@ -1432,7 +1432,7 @@ VirusTotal 是一個線上資安檢測平台，可以簡單用來檢查檔案或
 
 *2026-12-28 09:40｜更新：2026-12-28 19:58｜簡琬真*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-28-41228-2.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-28-41228-2.webp?w=800&ssl=1&quality=75"></div>
 
 【簡琬真、洪藝晅／專題報導】每年迎接全國客家日，中央及地方政府常以藝文活動陪伴居民共渡，但年輕世代如何看待這個日子？《客新聞》記者訪談了從事客家文化、傳播工作的客籍年輕人，部分受訪者表示「知道客家日，但不清楚細節。」也有受訪者是因為訪談才第一次聽到客家日，「我是客家人，怎麼會不知道這件事情？」
 

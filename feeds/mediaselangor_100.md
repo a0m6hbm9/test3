@@ -640,7 +640,7 @@
 
 *2026-12-31 06:40｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F525eec751a64717272aed93fe925d6d3.png&q=75"></div><p align="center"><em>涉闯路障拒警方检查 宝马司机控妨碍执勤</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/525eec751a64717272aed93fe925d6d3.png?w=800&ssl=1&quality=75"></div><p align="center"><em>涉闯路障拒警方检查 宝马司机控妨碍执勤</em></p>
 
 （吉隆坡31日讯）一名48岁私人司机涉嫌于上个月驾驶宝马轿车闯过警方路障，拒绝停车检查，今日被控妨碍警员执行公务，惟他否认有罪。
 
@@ -2000,7 +2000,7 @@ PLATS于2020年斋戒月期间首次推出，旨在完善雪州数码化议程�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fca8f95b4fdb68b7d79777c9d662675aa.png&q=75"></div><p align="center"><em>【驶向世界的巴生港1/3】政策、地理与效率齐发力 巴生港口驶向世界级舞台</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F3931e6b7f05bba6e983738bdf853113a.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/3931e6b7f05bba6e983738bdf853113a.png?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F9d17bb6a570afe1b37bc281d259f9e5c.jpg&q=75"></div>
 
@@ -2746,7 +2746,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 “LRT3的通车对巴生区的居民与商家肯定是利好消息，因为这条现代化的公共交通系统已有效的贯通巴生，为社区发展注入新的活力。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2Ff3f68d045f597c219d0ac4d7f9ecd963.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/f3f68d045f597c219d0ac4d7f9ecd963.jpg?w=800&ssl=1&quality=75"></div>
 
 巴生市中心与老街最能体现沉寂的缩影。务边路、太平街与中路，曾是商贸繁盛的地带，但如今人潮锐减，店屋大量空置。
 
@@ -3334,7 +3334,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F03%2Ftourism-selangor_01-.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F03%2Ftourism-selangor_04-1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/tourism-selangor_04-1.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南21日讯）雪兰莪州在国内旅游继续保持领头羊的地位，2024年本地游客人数达到3450万人次，雪州旅游局势必前进捉紧机会，以在今年下半年继续冲刺！
 
@@ -4220,7 +4220,7 @@ klang_tourism_19&20：
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F09%2F0930-10.jpg&q=75"></div><p align="center"><em>2025雪州旅游年蓄势待发 12月推介吉祥物.旅游日历</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2020%2F06%2FTourism-Selangor.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2020/06/Tourism-Selangor.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F09%2FKKB01.jpg&q=75"></div>
 
@@ -4394,7 +4394,7 @@ klang_tourism_19&20：
 
 *2025-08-13 03:30*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F7102f2d9fed9f0d46fa427081849f786.jpg&q=45"></div><p align="center"><em>从蚶田到景点 双溪由渔村华丽转身 【2/2】</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/7102f2d9fed9f0d46fa427081849f786.jpg?w=800&ssl=1&quality=55"></div><p align="center"><em>从蚶田到景点 双溪由渔村华丽转身 【2/2】</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2Fd5cedd027c0a2367129a1c4fb70d241b.jpg&q=75"></div>
 

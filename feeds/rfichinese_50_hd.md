@@ -24,6 +24,78 @@
 
 
 ---
+### 要闻分析 - 2027新年走进暮气沉沉的中国官场
+
+*2026-12-31 20:04｜更新：2026-12-31 20:13｜肖曼*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75"></div>
+
+发表时间： 31/12/2026 - 21:04
+
+有人形容中国老年人比中年和年轻人更加“生龙活虎”，甚至是“活蹦乱跳”。但这说的是部分生活优裕的退休中国老人而不是中国官场生态。
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a2a1fbf8-20b5-11ea-b137-005056bff430/w:1024/p:16x9/xi_jin_ping_.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>习近平</em></p>
+
+习近平 网络照片
+
+习近平上台后，于2018年修改宪法，废除国家主席连任限制，在2022年中共二十大上进入第三任期。外界预期，他在明年的二十一大上仍会谋求连任。此外，近年越来越多超龄任职的中共高官仍“滞留”官场，例如：现年73岁的政治局委员、外交部长王毅；74岁的港澳办主任夏宝龙；71岁的国台办主任宋涛等。中国文联第十二次全国代表大会日前换届，铁凝女士连任文联主席，这是她自2016年以来第三次出任该职。铁凝今年69岁，到2031年届满时也将是74岁。
+
+老年高官越来越多地留任甚至升任，与包括党魁习近平在内的官场高官都想超龄留任的背景有关。而且中国官媒也不断发文营造对年轻官员升迁不利的论调。中共党媒《人民日报》12月29日刊发题为《年轻干部不能搞自我设计》的文章称：有年轻干部热衷于自我设计，盘算几年上一个台阶、几年到一个岗位，心思都用在照着“图纸”找“捷径”上。这些人一旦升迁预期落空，便容易产生失衡心态，甚至滋生“自我补偿”心理，最终走向腐败。
+
+中共党媒曾在2023年首度公开习近平几年前的一段讲话，习说，“优秀年轻干部不能搞成特殊群体，不能像储君一样供在那里坐等提拔。” 这之后，中共官媒多次发文贬抑年轻官员。
+
+2025年8月初北戴河会议期间，中组部刊物发文批评年轻官员“急于求成”，称培养年轻官员需“文火慢炖”。
+
+2026年9月2日，中共《人民日报》刊文批评，年轻官员行事急于求成、遇事拈轻怕重、好大喜功，“政绩观错位失衡”。
+
+今年10月15日，《求是》杂志刊发习近平署名文章，特别提到要加大对年轻干部的查处力度。
+
+2026年10月的中共二十届五中全会提出，培养年轻官员要防止“揠苗助长”。并重申干部“不唯年龄、学历、资历”。
+
+随后，12月14日，新华社旗下的《半月谈》撰文解读称，近年出现贪腐年轻化现象，地方在落实干部队伍年轻化的过程中走形变样。原因是一些地区、领域在选人用人中出现硬性配备、降格以求的情况，在落实干部队伍年轻化的过程中走形变样。
+
+文章列举说，有的地区让年轻干部频繁轮岗、拼凑履历，个别干部5年内换7次岗；有的国有企业将年轻干部提拔指标化、任务化，对“班子成员中85后比例”“中层干部中90后比例”作出硬性规定；有的地方急于让“墩苗干部”当“一把手”，发现其能力不够后又配一位“老黄牛”当“保姆”，造成有“苗”无实。文章声称，政治素质不过关，年纪再轻、学历再高，也不能委以重任。
+
+香港《明报》12月17日刊文称，从《半月谈》文章大致可以判断，中共二十一大高层人事会否出现70后政治局委员，尚待观察。但历来的“七上八下”（中央领导人换届时，67岁可以留任，68岁或以上则离任）并非硬指标，一些被认为“有本事、靠得住”的政坛老将仍将获得重用。
+
+中共官媒曾经吹捧过所谓“最年轻省长”“最年轻部长”，但这一风向早已改变。在习时代，官场上“最年轻”的标签已成为容易招致猜忌的不祥之物：据报道：首名70后正部级官员、国家金融监督管理总局原局长李云泽已经下台，今年5月被罢免全国人大代表职务。李云泽生于1970年9月，是二十届中央候补委员。
+
+有人比较说：2026年，中国官场上有3名80后的中管干部（中央直接管理的干部），他们是：国家数据局副局长张建民（1980年生）、共青团中央书记处书记王艺（1980年生）、人民日报社副总编辑杜尚泽（1981年生）。而当年胡温时期，40多岁晋升正部级的有：孙政才43岁就担任农业部部长，胡春华45岁就担任河北省长，两人进入中央政治局时也只有49岁。
+
+2026年至2027年，中国官场上的省级党委换届正在进行中。X平台账号“中国人事观察”分析说：“2011年/2012年换届后，‘60后’省委常委有117人，占29.1%。2021年/2022年换届后，‘70后’省委常委只有68人，占17.3%，相较10年前的‘60后’，减少了接近一半。2026年/2027年换届后，‘75后’省委常委相较5年前的‘70后’，预计将进一步减少。这就是领导干部老龄化在省级人事的最明显体现。”
+
+有分析指出：“习近平自己54岁时作为接班人进入中央政治局常委会。他非常清楚这个接班制度是怎么运作的。他现在就等于一定要把接班制度给废掉。相应地在对官员的选拔和任用上，就是以他信任与否作为选择的标准，年龄、资历都退居次要。”
+
+过去因中共官员队伍庞大，就从年龄上进行一刀切。在年龄面前一律平等，当然并不是理想的选择模式，但能够避免毛式终生制而具相对合理性。实际恢复最高权位终身制的习近平为建立自己的习家军，提出打破唯年龄论，当然会引发中国官场上年轻世代的不满。后果是：70后、80后干部的晋升空间被严重压缩，中央委员会成员、政治局成员年龄老化严重，80后的副部级干部寥寥无几。而超龄任职的高官滞留官场，70后、80后心生不满、积累怨气，必然给中国政局带来不稳定的危机。
+
+在习近平的前两个任期内，曾被视为接班人的孙政才、胡春华、陈敏尔等人，如今或被关进监狱，或遭边缘化。最近，陈吉宁在上海市委书记任上突然落马，不少分析认为：由于陈吉宁被外界视为热门接班人选，引发习的猜忌而成为致命的硬伤。
+
+標籤：政治、习近平、中国、要闻分析
+
+
+---
+### 古巴国家主席：愿与美方通过“相互尊重的对话”解决分歧
+
+*2026-12-31 22:43｜左依*
+
+在美国对古巴发动空袭四天后，古巴国家主席迪亚斯-卡内尔周四（12月31日）表示，他相信古巴与美国能够通过“相互尊重的对话”解决双方分歧。
+
+发表时间： 31/12/2026 - 23:43
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/8d8e5f4a-0537-11f2-9733-59ec80bf33d0/w:1024/p:16x9/AP26140641854121.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年5月1日，在哈瓦那革命广场，劳尔·卡斯特罗（右）与古巴国家主席米格尔·迪亚斯-卡内尔（左二）及其孙子劳尔·吉列尔莫·罗德里格斯·卡斯特罗（中）一同出席了“五一”游行。</em></p>
+
+2025年5月1日，在哈瓦那革命广场，劳尔·卡斯特罗（右）与古巴国家主席米格尔·迪亚斯-卡内尔（左二）及其孙子劳尔·吉列尔莫·罗德里格斯·卡斯特罗（中）一同出席了“五一”游行。 AP Photo/Ramon Espinosa - Ramon Espinosa
+
+迪亚斯-卡内尔在社交平台X上发文表示，他坚信，“古巴与美国之间的分歧可以通过相互尊重、严肃且负责任的对话加以解决。这种对话应以国际法为基础，不干涉古巴内政、不设先决条件，并遵循平等原则”。他还在帖文中指出，美国发动空袭后，他近日与“多位国家领导人”保持联系，对方均对古巴遭袭表达了“毫无保留的声援”。他表示，自己向这些领导人传达了古巴“捍卫祖国、革命和社会主义的坚定决心”，同时也表达了古巴政府相信能够通过对话解决与美国分歧的立场。
+
+在美国发动空袭后的几天里，迪亚斯-卡内尔多次发表强硬讲话，强调古巴抵抗美国压力的决心。他周三再次表示，古巴人民绝不会投降，也不会“向帝国下跪”。
+
+周一，在美国发动袭击数小时后，数千名古巴民众聚集在位于哈瓦那的美国大使馆前举行抗议集会。迪亚斯-卡内尔当时强调，古巴政府不会在“压力、胁迫或恐吓行为”之下与美国展开对话。
+
+標籤：古巴、政治
+
+
+---
 ### 美国30年期房贷利率创六周来最高水平至7.25%，房地产市场持续低迷
 
 *2026-12-31 20:21｜左依*
@@ -81,56 +153,6 @@
 对于希望2027年更加平静的人而言，新的一年恐怕仍难以如愿。
 
 標籤：国际、政治
-
-
----
-### 要闻分析 - 2027新年走进暮气沉沉的中国官场
-
-*2026-12-31 20:04｜更新：2026-12-31 20:13｜肖曼*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75"></div>
-
-发表时间： 31/12/2026 - 21:04
-
-有人形容中国老年人比中年和年轻人更加“生龙活虎”，甚至是“活蹦乱跳”。但这说的是部分生活优裕的退休中国老人而不是中国官场生态。
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a2a1fbf8-20b5-11ea-b137-005056bff430/w:1024/p:16x9/xi_jin_ping_.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>习近平</em></p>
-
-习近平 网络照片
-
-习近平上台后，于2018年修改宪法，废除国家主席连任限制，在2022年中共二十大上进入第三任期。外界预期，他在明年的二十一大上仍会谋求连任。此外，近年越来越多超龄任职的中共高官仍“滞留”官场，例如：现年73岁的政治局委员、外交部长王毅；74岁的港澳办主任夏宝龙；71岁的国台办主任宋涛等。中国文联第十二次全国代表大会日前换届，铁凝女士连任文联主席，这是她自2016年以来第三次出任该职。铁凝今年69岁，到2031年届满时也将是74岁。
-
-老年高官越来越多地留任甚至升任，与包括党魁习近平在内的官场高官都想超龄留任的背景有关。而且中国官媒也不断发文营造对年轻官员升迁不利的论调。中共党媒《人民日报》12月29日刊发题为《年轻干部不能搞自我设计》的文章称：有年轻干部热衷于自我设计，盘算几年上一个台阶、几年到一个岗位，心思都用在照着“图纸”找“捷径”上。这些人一旦升迁预期落空，便容易产生失衡心态，甚至滋生“自我补偿”心理，最终走向腐败。
-
-中共党媒曾在2023年首度公开习近平几年前的一段讲话，习说，“优秀年轻干部不能搞成特殊群体，不能像储君一样供在那里坐等提拔。” 这之后，中共官媒多次发文贬抑年轻官员。
-
-2025年8月初北戴河会议期间，中组部刊物发文批评年轻官员“急于求成”，称培养年轻官员需“文火慢炖”。
-
-2026年9月2日，中共《人民日报》刊文批评，年轻官员行事急于求成、遇事拈轻怕重、好大喜功，“政绩观错位失衡”。
-
-今年10月15日，《求是》杂志刊发习近平署名文章，特别提到要加大对年轻干部的查处力度。
-
-2026年10月的中共二十届五中全会提出，培养年轻官员要防止“揠苗助长”。并重申干部“不唯年龄、学历、资历”。
-
-随后，12月14日，新华社旗下的《半月谈》撰文解读称，近年出现贪腐年轻化现象，地方在落实干部队伍年轻化的过程中走形变样。原因是一些地区、领域在选人用人中出现硬性配备、降格以求的情况，在落实干部队伍年轻化的过程中走形变样。
-
-文章列举说，有的地区让年轻干部频繁轮岗、拼凑履历，个别干部5年内换7次岗；有的国有企业将年轻干部提拔指标化、任务化，对“班子成员中85后比例”“中层干部中90后比例”作出硬性规定；有的地方急于让“墩苗干部”当“一把手”，发现其能力不够后又配一位“老黄牛”当“保姆”，造成有“苗”无实。文章声称，政治素质不过关，年纪再轻、学历再高，也不能委以重任。
-
-香港《明报》12月17日刊文称，从《半月谈》文章大致可以判断，中共二十一大高层人事会否出现70后政治局委员，尚待观察。但历来的“七上八下”（中央领导人换届时，67岁可以留任，68岁或以上则离任）并非硬指标，一些被认为“有本事、靠得住”的政坛老将仍将获得重用。
-
-中共官媒曾经吹捧过所谓“最年轻省长”“最年轻部长”，但这一风向早已改变。在习时代，官场上“最年轻”的标签已成为容易招致猜忌的不祥之物：据报道：首名70后正部级官员、国家金融监督管理总局原局长李云泽已经下台，今年5月被罢免全国人大代表职务。李云泽生于1970年9月，是二十届中央候补委员。
-
-有人比较说：2026年，中国官场上有3名80后的中管干部（中央直接管理的干部），他们是：国家数据局副局长张建民（1980年生）、共青团中央书记处书记王艺（1980年生）、人民日报社副总编辑杜尚泽（1981年生）。而当年胡温时期，40多岁晋升正部级的有：孙政才43岁就担任农业部部长，胡春华45岁就担任河北省长，两人进入中央政治局时也只有49岁。
-
-2026年至2027年，中国官场上的省级党委换届正在进行中。X平台账号“中国人事观察”分析说：“2011年/2012年换届后，‘60后’省委常委有117人，占29.1%。2021年/2022年换届后，‘70后’省委常委只有68人，占17.3%，相较10年前的‘60后’，减少了接近一半。2026年/2027年换届后，‘75后’省委常委相较5年前的‘70后’，预计将进一步减少。这就是领导干部老龄化在省级人事的最明显体现。”
-
-有分析指出：“习近平自己54岁时作为接班人进入中央政治局常委会。他非常清楚这个接班制度是怎么运作的。他现在就等于一定要把接班制度给废掉。相应地在对官员的选拔和任用上，就是以他信任与否作为选择的标准，年龄、资历都退居次要。”
-
-过去因中共官员队伍庞大，就从年龄上进行一刀切。在年龄面前一律平等，当然并不是理想的选择模式，但能够避免毛式终生制而具相对合理性。实际恢复最高权位终身制的习近平为建立自己的习家军，提出打破唯年龄论，当然会引发中国官场上年轻世代的不满。后果是：70后、80后干部的晋升空间被严重压缩，中央委员会成员、政治局成员年龄老化严重，80后的副部级干部寥寥无几。而超龄任职的高官滞留官场，70后、80后心生不满、积累怨气，必然给中国政局带来不稳定的危机。
-
-在习近平的前两个任期内，曾被视为接班人的孙政才、胡春华、陈敏尔等人，如今或被关进监狱，或遭边缘化。最近，陈吉宁在上海市委书记任上突然落马，不少分析认为：由于陈吉宁被外界视为热门接班人选，引发习的猜忌而成为致命的硬伤。
-
-標籤：政治、习近平、中国、要闻分析
 
 
 ---
@@ -228,37 +250,19 @@ Des feux d'artifice près des tours Petronas lors des célébrations du Nouvel A
 
 
 ---
-### 法国多个政府网站接连遭网络攻击，巴黎检方怀疑是同一黑客所为
+### 美国：对加拿大汽车及汽车零组件关税将调高至35%
 
-*2026-12-31 19:18｜左依*
+*2026-12-31 22:32｜RFI - 法国国际广播电台*
 
-法国巴黎检察院周四（12月31日）表示，近期针对法国多个政府网站的网络攻击，包括国民议会、地籍图查询系统及驾驶执照办理服务等，疑似由“同一恶意行为者”实施。巴黎检方指出，一名使用“0xRuby”代号的嫌疑人此前曾在黑客论坛PwnForums及社交平台TikTok上宣称，对法国国民议会和地籍图查询网站遭袭事件负责。调查人员随后“确认”，这两起攻击“由同一恶意行为者实施”。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
-发表时间： 31/12/2026 - 20:18
+（法新社华盛顿31日电） 美国总统川普（Donald Trump）今天下令，将加拿大进口汽车及汽车零组件的关税从25%调高至35%，使这两个北美邻国之间的贸易紧张情势再度升高。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9cf2cb48-030b-11f2-b9df-b345180e84f4/w:1024/p:16x9/2026-12-21T181344Z-273372000-RC2B8OA48ZDS-RTRMADP-3-NETHERLANDS-CYBERSECURITY-COURT.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>这张截取于2026年10月22日的图片中，出现了“检测到网络攻击”（Cyber​​ Attack Detected）这一短语以及一些PHP代码。</em></p>
+将 RFI 添加到 Google 收藏夹中
 
-这张截取于2026年10月22日的图片中，出现了“检测到网络攻击”（Cyber​​ Attack Detected）这一短语以及一些PHP代码。 REUTERS - Dado Ruvic
+以便在搜索结果中优先显示 RFI 的内容。
 
-今年年底，法国网络攻击事件频发，几乎每天都有新的政府机构成为攻击目标。
-
-周四，负责身份证、护照和驾驶执照等证件办理业务的法国国家证件管理机构（France Titres，原称ANTS）网站因发生数据窃取事件而暂时关闭。当天上午早些时候，法国内政部长宣布，由于怀疑遭到网络攻击，政府已预防性暂停驾驶执照申请处理网站的服务。
-
-据专门发布数据泄露警报的网站(FrenchBreaches)称，一名黑客声称窃取了“驾驶执照管理系统中的1.204亿条数据记录”，并宣称还掌握着“7万份国民身份证和护照的扫描件”。
-
-法国国家证件管理机构今年4月中旬就曾遭受一次大规模网络攻击，涉及近1200万名个人及企业用户。与此同时，法国税务部门周四宣布，出于预防目的，暂停税务官方网站的在线服务，直至2027年1月4日。
-
-这一决定出台之际，法国公共财政总局（DGFiP）刚刚遭遇网络入侵。12月23日至24日夜间，该部门的地籍图查询服务成为攻击目标。据悉，此次网络攻击可能导致超过3500万条个人房产所有者的身份识别信息遭窃。
-
-截至周四晚间，法国国民议会官方网站在遭受周二至周三夜间的网络攻击后，仍处于维护状态。
-
-此前，该网站曾连续数小时显示黑色页面，并出现“Defaced by 0xRuby”（遭0xRuby篡改）的字样，旁边还配有一幅粉色头发人物的图像。
-
-法国国民议会周四表示，“没有任何涉及议员的敏感信息被窃取”，但承认“部分个人数据可能已遭泄露”，涉及曾参观国民议会或参加议会举办活动的人员。
-
-法国总理勒科尔尼周三曾警告称：“法国正面临一波规模和强度前所未有的网络攻击。”他同时指出，人工智能工具使网络攻击得以“工业化、规模化实施”，加剧了当前的网络安全威胁。
-
-標籤：法国、政治
+在美加贸易谈判破裂后，川普于8月首度宣布这项调高关税措施。他在白宫今天公布的一份公告中，指控加拿大「多年来一直占我们便宜」。
 
 
 ---
@@ -266,7 +270,7 @@ Des feux d'artifice près des tours Petronas lors des célébrations du Nouvel A
 
 *2026-12-31 18:08｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
 
 （法新社伦敦31日电） 欧洲主要股市今天收盘走势不一，为大起大落的2026年画下句点。这一年，人工智慧（AI）投资蓬勃发展，地缘政治危机接连爆发，全球利率也走高。
 
@@ -304,7 +308,7 @@ Des feux d'artifice près des tours Petronas lors des célébrations du Nouvel A
 
 *2026-12-31 12:02｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 （法新社巴黎30日电） 法国精品业者开云集团（Kering）执行长德梅奥（Luca de Meo）据报近日曾说，花大钱的顶级客户「肯定有些什么毛病」，这番言论曝光后，集团股价今天重跌。
 
@@ -326,7 +330,7 @@ Des feux d'artifice près des tours Petronas lors des célébrations du Nouvel A
 
 *2026-12-31 11:32｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 （法新社基辅31日电） 俄罗斯与乌克兰今天表示，两国今天各交换350名战俘（POW）。这是美国斡旋下俄乌最大规模换俘行动的最新一轮。
 
@@ -344,21 +348,37 @@ Des feux d'artifice près des tours Petronas lors des célébrations du Nouvel A
 
 
 ---
-### 传美国拟再对伊朗动武　国际油价闻讯飙涨逾5%
+### 法国多个政府网站接连遭网络攻击，巴黎检方怀疑是同一黑客所为
 
-*2026-12-31 11:04｜RFI - 法国国际广播电台*
+*2026-12-31 19:18｜左依*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+法国巴黎检察院周四（12月31日）表示，近期针对法国多个政府网站的网络攻击，包括国民议会、地籍图查询系统及驾驶执照办理服务等，疑似由“同一恶意行为者”实施。巴黎检方指出，一名使用“0xRuby”代号的嫌疑人此前曾在黑客论坛PwnForums及社交平台TikTok上宣称，对法国国民议会和地籍图查询网站遭袭事件负责。调查人员随后“确认”，这两起攻击“由同一恶意行为者实施”。
 
-（法新社伦敦31日电） 美国媒体报导，美国总统川普正考虑对伊朗发动新一波军事打击，市场忧心中东局势再度升温，国际油价今天闻讯飙涨逾5%。
+发表时间： 31/12/2026 - 20:18
 
-将 RFI 添加到 Google 收藏夹中
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9cf2cb48-030b-11f2-b9df-b345180e84f4/w:1024/p:16x9/2026-12-21T181344Z-273372000-RC2B8OA48ZDS-RTRMADP-3-NETHERLANDS-CYBERSECURITY-COURT.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>这张截取于2026年10月22日的图片中，出现了“检测到网络攻击”（Cyber​​ Attack Detected）这一短语以及一些PHP代码。</em></p>
 
-以便在搜索结果中优先显示 RFI 的内容。
+这张截取于2026年10月22日的图片中，出现了“检测到网络攻击”（Cyber​​ Attack Detected）这一短语以及一些PHP代码。 REUTERS - Dado Ruvic
 
-伦敦北海布伦特原油价格最新报大涨5.57%，来到每桶89.02美元；纽约西德州中级原油价格则劲扬5.74%，来到每桶80.74美元。
+今年年底，法国网络攻击事件频发，几乎每天都有新的政府机构成为攻击目标。
 
-美国今年2月底与以色列联手对伊朗发动攻击以来，伊朗军方封锁波斯湾油轮通行的重要航道荷莫兹海峡（Strait of Hormuz），导致全球能源价格飙升。
+周四，负责身份证、护照和驾驶执照等证件办理业务的法国国家证件管理机构（France Titres，原称ANTS）网站因发生数据窃取事件而暂时关闭。当天上午早些时候，法国内政部长宣布，由于怀疑遭到网络攻击，政府已预防性暂停驾驶执照申请处理网站的服务。
+
+据专门发布数据泄露警报的网站(FrenchBreaches)称，一名黑客声称窃取了“驾驶执照管理系统中的1.204亿条数据记录”，并宣称还掌握着“7万份国民身份证和护照的扫描件”。
+
+法国国家证件管理机构今年4月中旬就曾遭受一次大规模网络攻击，涉及近1200万名个人及企业用户。与此同时，法国税务部门周四宣布，出于预防目的，暂停税务官方网站的在线服务，直至2027年1月4日。
+
+这一决定出台之际，法国公共财政总局（DGFiP）刚刚遭遇网络入侵。12月23日至24日夜间，该部门的地籍图查询服务成为攻击目标。据悉，此次网络攻击可能导致超过3500万条个人房产所有者的身份识别信息遭窃。
+
+截至周四晚间，法国国民议会官方网站在遭受周二至周三夜间的网络攻击后，仍处于维护状态。
+
+此前，该网站曾连续数小时显示黑色页面，并出现“Defaced by 0xRuby”（遭0xRuby篡改）的字样，旁边还配有一幅粉色头发人物的图像。
+
+法国国民议会周四表示，“没有任何涉及议员的敏感信息被窃取”，但承认“部分个人数据可能已遭泄露”，涉及曾参观国民议会或参加议会举办活动的人员。
+
+法国总理勒科尔尼周三曾警告称：“法国正面临一波规模和强度前所未有的网络攻击。”他同时指出，人工智能工具使网络攻击得以“工业化、规模化实施”，加剧了当前的网络安全威胁。
+
+標籤：法国、政治
 
 
 ---
@@ -370,7 +390,7 @@ Des feux d'artifice près des tours Petronas lors des célébrations du Nouvel A
 
 发表时间： 31/12/2026 - 19:38
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/5ad66234-046d-11f2-aa63-b345180e84f4/w:1024/p:16x9/AP26364361089381.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026 年 12 月 30 日星期三，路人经过俄罗斯导弹袭击留下的弹坑，这次袭击在一夜之间袭击了乌克兰基辅的一栋公寓楼。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5ad66234-046d-11f2-aa63-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP26364361089381.jpg&q=75"></div><p align="center"><em>2026 年 12 月 30 日星期三，路人经过俄罗斯导弹袭击留下的弹坑，这次袭击在一夜之间袭击了乌克兰基辅的一栋公寓楼。</em></p>
 
 2026 年 12 月 30 日星期三，路人经过俄罗斯导弹袭击留下的弹坑，这次袭击在一夜之间袭击了乌克兰基辅的一栋公寓楼。 AP Photo/Efrem Lukatsky - Efrem Lukatsky
 
@@ -402,7 +422,7 @@ Des feux d'artifice près des tours Petronas lors des célébrations du Nouvel A
 
 发表时间： 31/12/2026 - 19:14
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d4b05088-601c-11f1-83a0-005056bf30b7/w:1024/p:16x9/AP26154313530552.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>德国总理墨茨</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd4b05088-601c-11f1-83a0-005056bf30b7%2Fw%3A1024%2Fp%3A16x9%2FAP26154313530552.jpg&q=75"></div><p align="center"><em>德国总理墨茨</em></p>
 
 德国总理墨茨 AP Photo/Markus Schreiber - Markus Schreiber
 
@@ -440,7 +460,7 @@ Des feux d'artifice près des tours Petronas lors des célébrations du Nouvel A
 
 发表时间： 31/12/2026 - 19:15
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1be47bd0-051f-11f2-80aa-b345180e84f4/w:1024/p:16x9/2026-12-30T004947Z-760780938-RC20IPAY8KT1-RTRMADP-3-CUBA-CRISIS-TRUMP-SECURITY.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月29日，美国总统特朗普在美国佛罗里达州海湖庄园出席“美洲之盾”领导人活动。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1be47bd0-051f-11f2-80aa-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-30T004947Z-760780938-RC20IPAY8KT1-RTRMADP-3-CUBA-CRISIS-TRUMP-SECURITY.jpg&q=75"></div><p align="center"><em>2026年12月29日，美国总统特朗普在美国佛罗里达州海湖庄园出席“美洲之盾”领导人活动。</em></p>
 
 2026年12月29日，美国总统特朗普在美国佛罗里达州海湖庄园出席“美洲之盾”领导人活动。 © Eric Lee / Reuters
 
@@ -464,7 +484,7 @@ Des feux d'artifice près des tours Petronas lors des célébrations du Nouvel A
 
 发表时间： 31/12/2026 - 16:38
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d45b016e-fed7-11f1-bdb0-216aed18483f/w:1024/p:16x9/2026-12-19T171047Z-1539207718-RC24BPAE2PWX-RTRMADP-3-FRANCE-PROTEST.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>在巴黎圣诞假期首日，作为“黄背心”运动组织的新一轮全国性周六抗议活动的一部分，抗议高生活成本和紧缩政策的示威活动中，警方在协和广场与国民议会之间的协和桥（Pont de la Concorde）上维持秩序。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd45b016e-fed7-11f1-bdb0-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-19T171047Z-1539207718-RC24BPAE2PWX-RTRMADP-3-FRANCE-PROTEST.jpg&q=75"></div><p align="center"><em>在巴黎圣诞假期首日，作为“黄背心”运动组织的新一轮全国性周六抗议活动的一部分，抗议高生活成本和紧缩政策的示威活动中，警方在协和广场与国民议会之间的协和桥（Pont de la Concorde）上维持秩序。</em></p>
 
 在巴黎圣诞假期首日，作为“黄背心”运动组织的新一轮全国性周六抗议活动的一部分，抗议高生活成本和紧缩政策的示威活动中，警方在协和广场与国民议会之间的协和桥（Pont de la Concorde）上维持秩序。 REUTERS - Stephanie Lecocq
 
@@ -496,7 +516,7 @@ Des feux d'artifice près des tours Petronas lors des célébrations du Nouvel A
 
 发表时间： 31/12/2026 - 16:46 更改时间： 31/12/2026 - 16:46
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/4a2d56ee-0531-11f2-9675-595a5dbdf734/w:1024/p:16x9/2026-12-20T140642Z-59896970-RC2NBPADTWCY-RTRMADP-3-EUROPE-WEATHER-FRANCE.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月20日，在法国西部布列塔尼大区洛里昂附近的普洛默尔，飓风“黛安”肆虐期间，巨浪拍打着停泊船只后方的防波堤。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4a2d56ee-0531-11f2-9675-595a5dbdf734%2Fw%3A1024%2Fp%3A16x9%2F2026-12-20T140642Z-59896970-RC2NBPADTWCY-RTRMADP-3-EUROPE-WEATHER-FRANCE.jpg&q=75"></div><p align="center"><em>2026年12月20日，在法国西部布列塔尼大区洛里昂附近的普洛默尔，飓风“黛安”肆虐期间，巨浪拍打着停泊船只后方的防波堤。</em></p>
 
 2026年12月20日，在法国西部布列塔尼大区洛里昂附近的普洛默尔，飓风“黛安”肆虐期间，巨浪拍打着停泊船只后方的防波堤。 © Stephane Mahe, Reuters
 
@@ -542,7 +562,7 @@ Des feux d'artifice près des tours Petronas lors des célébrations du Nouvel A
 
 发表时间： 31/12/2026 - 15:19 更改时间： 31/12/2026 - 15:56
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/db7a1c5a-c296-11f1-bbf1-c55799ef8309/w:1024/p:16x9/2026-09-10T140411Z-1315495157-RC2VFNAHQ2FY-RTRMADP-3-FRANCE-ECONOMY.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年9月9日，位于法国巴黎的法国经济与财政部大楼。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fdb7a1c5a-c296-11f1-bbf1-c55799ef8309%2Fw%3A1024%2Fp%3A16x9%2F2026-09-10T140411Z-1315495157-RC2VFNAHQ2FY-RTRMADP-3-FRANCE-ECONOMY.jpg&q=75"></div><p align="center"><em>2026年9月9日，位于法国巴黎的法国经济与财政部大楼。</em></p>
 
 2026年9月9日，位于法国巴黎的法国经济与财政部大楼。 REUTERS - Abdul Saboor
 
@@ -570,7 +590,7 @@ Des feux d'artifice près des tours Petronas lors des célébrations du Nouvel A
 
 *2026-12-31 15:28｜更新：2026-12-31 15:34｜瑞迪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg?w=1200&ssl=1&quality=75"></div>
 
 发表时间： 31/12/2026 - 16:28
 
@@ -604,7 +624,7 @@ Des feux d'artifice près des tours Petronas lors des célébrations du Nouvel A
 
 发表时间： 31/12/2026 - 13:01 更改时间： 31/12/2026 - 13:12
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/5bbd1de0-0513-11f2-910d-dda51d11c6f2/w:1024/p:16x9/AP26358508085185.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日星期四，在北京，一名男子驾驶着三轮车，另一名男子则骑着自行车。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5bbd1de0-0513-11f2-910d-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26358508085185.jpg&q=75"></div><p align="center"><em>2026年12月24日星期四，在北京，一名男子驾驶着三轮车，另一名男子则骑着自行车。</em></p>
 
 2026年12月24日星期四，在北京，一名男子驾驶着三轮车，另一名男子则骑着自行车。 © Anupam Nath, AP
 
@@ -634,7 +654,7 @@ Des feux d'artifice près des tours Petronas lors des célébrations du Nouvel A
 
 发表时间： 31/12/2026 - 13:16
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6c578764-04fd-11f2-9045-c96e65c7c051/w:1024/p:16x9/2026-12-09T220129Z-856734005-RC2KDMAH7CS7-RTRMADP-3-USA-CHINA-CARS.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A drone view of new cars lining up at an export terminal at the port in Shanghai, China July 14, 2026. China Daily via REUTERS ATTENTION EDITORS - THIS IMAGE WAS PROVIDED BY A THIRD PARTY. CHINA OUT.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6c578764-04fd-11f2-9045-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-09T220129Z-856734005-RC2KDMAH7CS7-RTRMADP-3-USA-CHINA-CARS.jpg&q=75"></div><p align="center"><em>A drone view of new cars lining up at an export terminal at the port in Shanghai, China July 14, 2026. China Daily via REUTERS ATTENTION EDITORS - THIS IMAGE WAS PROVIDED BY A THIRD PARTY. CHINA OUT.</em></p>
 
 资料图片：2026年12月30日，美国总统特朗普签署由国会朝野两党联合推动的《联网汽车安全法》，在未来至少15年内，禁止中国产汽车和联网软硬件进入美国市场。图为上海港口某出口码头待运汽车场景。摄于2026年7月14日。 via REUTERS - CHINA DAILY
 
@@ -712,28 +732,6 @@ Des feux d'artifice près des tours Petronas lors des célébrations du Nouvel A
 
 
 ---
-### 2026年中国海警船到钓鱼岛毗邻区巡航天数创历史新高
-
-*2026-12-31 10:59｜更新：2026-12-31 12:01｜东京特约记者 楚良一*
-
-中国海警船在钓鱼岛周边日本认为是“领海”外侧的毗连区内航行的天数达到全年358天，刷新了自2012年日本将钓岛国有化以来的最高纪录。这一数字超过了2025年的357天，再创历史新高。
-
-发表时间： 31/12/2026 - 11:59 更改时间： 31/12/2026 - 13:01
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbfb80294-793e-11f1-a879-005056a90284%2Fw%3A1024%2Fp%3A16x9%2FJCG-Takuy%25C5%258D-HL-02.jpg&q=75"></div><p align="center"><em>日本海上保安厅拓洋測量船（2代）</em></p>
-
-日本海上保安厅拓洋測量船（2代） © Wikipédia
-
-自2012年日本将钓鱼岛国有化以来，中国公务船在钓鱼岛附近毗连区内的航行次数大幅增加，并逐渐常态化，经常发展为与日本海上保安厅巡逻船对峙，并驱赶日本在该海域捕鱼的渔民的状况，日本海上保安厅的巡逻船持续进行监视，并警告中国船只不要进入日本认为是“领海”的海域。
-
-日本和菲律宾之间签订的《互惠准入协定》于2025年9月11日生效，对此，围绕钓鱼岛及其附属岛屿和台湾岛以东海域，中国已建立起由海警主导、海事与军方协同的高频次轮换巡航与战备机制：海警全年无休轮换巡航。中国海警舰艇编队在钓鱼岛海域实行常态化轮换值守，除极端台风天气外几乎全年在岗。中国海警船常驻的天数和活动海域不断增加，地区紧张局势进一步加剧。加强了在钓鱼岛周边巡逻的力度，中国海警还宣布，在台湾东部海域实施了“例行执法巡逻”。
-
-此外，从6月上旬左右开始，中国公务船还断断续续地出现在宫古岛、石垣岛等先岛群岛以南的专属经济区（EEZ）内。中国方面主张其对该专属经济区拥有管辖权等。
-
-標籤：中国、日本、亚洲
-
-
----
 ### 第二次播音 19:00 - 20:00（北京时间） - 法广2026年12月31日第二次播音 北京时间19-20点
 
 *2026-12-31 14:59｜RFI - 法国国际广播电台*
@@ -802,17 +800,39 @@ Des feux d'artifice près des tours Petronas lors des célébrations du Nouvel A
 
 
 ---
+### 2026年中国海警船到钓鱼岛毗邻区巡航天数创历史新高
+
+*2026-12-31 10:59｜更新：2026-12-31 12:01｜东京特约记者 楚良一*
+
+中国海警船在钓鱼岛周边日本认为是“领海”外侧的毗连区内航行的天数达到全年358天，刷新了自2012年日本将钓岛国有化以来的最高纪录。这一数字超过了2025年的357天，再创历史新高。
+
+发表时间： 31/12/2026 - 11:59 更改时间： 31/12/2026 - 13:01
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbfb80294-793e-11f1-a879-005056a90284%2Fw%3A1024%2Fp%3A16x9%2FJCG-Takuy%25C5%258D-HL-02.jpg&q=75"></div><p align="center"><em>日本海上保安厅拓洋測量船（2代）</em></p>
+
+日本海上保安厅拓洋測量船（2代） © Wikipédia
+
+自2012年日本将钓鱼岛国有化以来，中国公务船在钓鱼岛附近毗连区内的航行次数大幅增加，并逐渐常态化，经常发展为与日本海上保安厅巡逻船对峙，并驱赶日本在该海域捕鱼的渔民的状况，日本海上保安厅的巡逻船持续进行监视，并警告中国船只不要进入日本认为是“领海”的海域。
+
+日本和菲律宾之间签订的《互惠准入协定》于2025年9月11日生效，对此，围绕钓鱼岛及其附属岛屿和台湾岛以东海域，中国已建立起由海警主导、海事与军方协同的高频次轮换巡航与战备机制：海警全年无休轮换巡航。中国海警舰艇编队在钓鱼岛海域实行常态化轮换值守，除极端台风天气外几乎全年在岗。中国海警船常驻的天数和活动海域不断增加，地区紧张局势进一步加剧。加强了在钓鱼岛周边巡逻的力度，中国海警还宣布，在台湾东部海域实施了“例行执法巡逻”。
+
+此外，从6月上旬左右开始，中国公务船还断断续续地出现在宫古岛、石垣岛等先岛群岛以南的专属经济区（EEZ）内。中国方面主张其对该专属经济区拥有管辖权等。
+
+標籤：中国、日本、亚洲
+
+
+---
 ### 曼谷专栏 - 2027如期而至 全球局势波诡云谲
 
 *2026-12-31 11:27｜曼谷特约记者 江枫*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3c695e30-6ffe-11ed-adec-005056a97e36/w:480/p:1x1/carre-3000-%E6%9B%BC%E8%B0%B7%E4%B8%93%E6%A0%8F-bankok.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3c695e30-6ffe-11ed-adec-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%259B%25BC%25E8%25B0%25B7%25E4%25B8%2593%25E6%25A0%258F-bankok.jpg&q=75"></div>
 
 发表时间： 31/12/2026 - 12:27
 
 辞旧迎新之际，俄乌冲突、中东战争与恶劣气候造成的旧伤尚未抚平，美国突袭古巴再度引发国际公愤。亚洲媒体就“美中俄可能就共享全球势力范围达成默契”、 “国际机制缺乏强制力” 等话题进行广泛讨论之际，印度亮出7.8%经济增长率领跑亚洲，使这一地区被视为新年度全球经济发展的重要引擎。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/851031d4-02dc-11f2-8ad4-c96e65c7c051/w:1024/p:16x9/AP26362444825361.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>People demonstrate in support of U.S. military strikes in Cuba, in Miami's Little Havana neighborhood, Monday, Dec. 28, 2026. (AP Photo/Rebecca Blackwell)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F851031d4-02dc-11f2-8ad4-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP26362444825361.jpg&q=75"></div><p align="center"><em>People demonstrate in support of U.S. military strikes in Cuba, in Miami's Little Havana neighborhood, Monday, Dec. 28, 2026. (AP Photo/Rebecca Blackwell)</em></p>
 
 People demonstrate in support of U.S. military strikes in Cuba, in Miami's Little Havana neighborhood, Monday, Dec. 28, 2026. (AP Photo/Rebecca Blackwell) AP Photo/Rebecca Blackwell - Rebecca Blackwell
 
@@ -852,7 +872,7 @@ People demonstrate in support of U.S. military strikes in Cuba, in Miami's Littl
 
 发表时间： 31/12/2026 - 10:43 更改时间： 31/12/2026 - 10:45
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/8b3dc6a8-0466-11f2-a292-b345180e84f4/w:1024/p:16x9/AFP-20151126-DV2188546-v2-MidRes.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯S-400防空导弹。图片由俄罗斯国防部提供。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F8b3dc6a8-0466-11f2-a292-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAFP-20151126-DV2188546-v2-MidRes.jpg&q=75"></div><p align="center"><em>俄罗斯S-400防空导弹。图片由俄罗斯国防部提供。</em></p>
 
 俄罗斯S-400防空导弹。图片由俄罗斯国防部提供。 © AFP
 
@@ -878,7 +898,7 @@ People demonstrate in support of U.S. military strikes in Cuba, in Miami's Littl
 
 发表时间： 31/12/2026 - 09:49
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/011a7700-04f7-11f2-8ea7-b345180e84f4/w:1024/p:16x9/2026-12-30T155813Z-407361699-RC2EIPAO6CSD-RTRMADP-3-UKRAINE-CRISIS-PRISONERS-EXCHANGE.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月30日，在俄罗斯对乌克兰发动进攻之际，乌克兰战俘在交换后坐在一辆巴士上，地点位于乌克兰某未公开地点。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F011a7700-04f7-11f2-8ea7-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-30T155813Z-407361699-RC2EIPAO6CSD-RTRMADP-3-UKRAINE-CRISIS-PRISONERS-EXCHANGE.jpg&q=75"></div><p align="center"><em>2026年12月30日，在俄罗斯对乌克兰发动进攻之际，乌克兰战俘在交换后坐在一辆巴士上，地点位于乌克兰某未公开地点。</em></p>
 
 2026年12月30日，在俄罗斯对乌克兰发动进攻之际，乌克兰战俘在交换后坐在一辆巴士上，地点位于乌克兰某未公开地点。 © Valentyn Ogirenko, Reuters
 
@@ -912,7 +932,7 @@ People demonstrate in support of U.S. military strikes in Cuba, in Miami's Littl
 
 发表时间： 31/12/2026 - 09:34 更改时间： 31/12/2026 - 13:00
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/13b6cb82-04f4-11f2-8a8a-595a5dbdf734/w:1024/p:16x9/%E7%BE%8E%E5%9B%BD%E4%BB%A5-%E8%87%AA%E7%94%B1%E5%8F%A4%E5%B7%B4-%E7%A9%BA%E8%A2%AD%E5%8F%A4%E5%B7%B4%E5%93%88%E7%93%A6%E9%82%A3%E6%B8%AF.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国以「自由古巴」空袭古巴哈瓦那港</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F13b6cb82-04f4-11f2-8a8a-595a5dbdf734%2Fw%3A1024%2Fp%3A16x9%2F%25E7%25BE%258E%25E5%259B%25BD%25E4%25BB%25A5-%25E8%2587%25AA%25E7%2594%25B1%25E5%258F%25A4%25E5%25B7%25B4-%25E7%25A9%25BA%25E8%25A2%25AD%25E5%258F%25A4%25E5%25B7%25B4%25E5%2593%2588%25E7%2593%25A6%25E9%2582%25A3%25E6%25B8%25AF.jpg&q=75"></div><p align="center"><em>美国以「自由古巴」空袭古巴哈瓦那港</em></p>
 
 美国以「自由古巴」空袭古巴哈瓦那港 © 图片來源：陳筱涵 Stellina Chen
 
@@ -988,7 +1008,7 @@ People demonstrate in support of U.S. military strikes in Cuba, in Miami's Littl
 
 各位好，我是安东尼，欢迎收听文化艺术。我之前向大家介绍了在巴黎一个Emmaüs 互助会的居住型庇护所 Emmaüs Solidarité | Transfo 里办的展览： Transformation 变身转型；也请艺术家沈远介绍了她的作品和思路： 在一个无家可归的人群得以暂时感到安全和稳定的住宅楼里，艺术家将自己刚到法国时的失落、拮据、迷茫和后来一步一步对社会，对世界的观察和体悟放在一个自传性的作品集里展览。作品面对Emmaüs 互助会里受救助的住户，住户们面对作品；将心比心。 在今天的节目里，Vincent Sabourin， Evleyne Jouanno 和 Marie-Laure Bernadac 从三个不同的角度来谈他们参与的展览。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6a762c12-047a-11f2-ba35-595a5dbdf734%2Fw%3A1024%2Fp%3A16x9%2F5102-1798652292.jpg&q=75"></div><p align="center"><em>巴黎Emmaüs 互助会的居住型庇护所 Transfo 里的展览 Transformation 现场</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6a762c12-047a-11f2-ba35-595a5dbdf734/w:1024/p:16x9/5102-1798652292.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴黎Emmaüs 互助会的居住型庇护所 Transfo 里的展览 Transformation 现场</em></p>
 
 巴黎Emmaüs 互助会的居住型庇护所 Transfo 里的展览 Transformation 现场 © Shen Yuan
 
@@ -1042,13 +1062,13 @@ Magazine Culture du 30 déc 2026
 
 *2026-12-30 17:18｜更新：2026-12-30 17:18｜安东尼*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F33c864d0-6ff2-11ed-bee0-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%2596%2587%25E5%258C%2596%25E8%2589%25BA%25E6%259C%25AF-culture.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/33c864d0-6ff2-11ed-bee0-005056bfb2b6/w:480/p:1x1/carre-3000-%E6%96%87%E5%8C%96%E8%89%BA%E6%9C%AF-culture.jpg?w=1200&ssl=1&quality=75"></div>
 
 发表时间： 30/12/2026 - 18:18
 
 各位好，我是安东尼，欢迎收听文化艺术。在巴黎第10区一个由20世纪初的变电所改造的，为无家可归的人提供的紧急稳定住宿中心，开办了一个文化空间空间，空间取名 Transfo.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff6b81cd2-0473-11f2-a5da-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FIMG-8312-2.jpg&q=75"></div><p align="center"><em>巴黎Emmaüs 互助会的居住型庇护所 Transfo 里的展览 Transformation 现场</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/f6b81cd2-0473-11f2-a5da-b345180e84f4/w:1024/p:16x9/IMG-8312-2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴黎Emmaüs 互助会的居住型庇护所 Transfo 里的展览 Transformation 现场</em></p>
 
 巴黎Emmaüs 互助会的居住型庇护所 Transfo 里的展览 Transformation 现场 © Zuqiang Lin, Radio France Internationale 法国国际广播电台林祖强
 
@@ -1072,13 +1092,13 @@ Entretien avec Shen Yuan (II)
 
 *2026-12-30 10:38｜台北特约记者 陈筱涵*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F770a47dc-50c4-11ee-a73a-005056a90284%2Fw%3A480%2Fp%3A1x1%2FKINMEN-National-Park-Map-Taiwan-1.png&q=75"></div><p align="center"><em>台湾海峡</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/770a47dc-50c4-11ee-a73a-005056a90284/w:480/p:1x1/KINMEN-National-Park-Map-Taiwan-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>台湾海峡</em></p>
 
 发表时间： 30/12/2026 - 11:38
 
 2026这一年，中国虽未公布举行大型围台军演，但持续透过灰色地带行动对台施压。至于美国对台态度，特朗普在2026年对台湾态度以「元首交易导向、言词明显向北京靠拢」，尤其在2026年特朗普与习近平一共会晤四次。目前，美国对台军售案也呈现「新案卡关、旧案交运并行」。台湾11月九合一大选后重洗地方版图，虽然外界普遍认为对台海局势直接影响有限，但仍会间接牵动北京的政策工具与美中台三方博弈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc6411544-f219-11f0-9142-005056a90284%2Fw%3A1024%2Fp%3A16x9%2Ft%25C3%25A9l%25C3%25A9chargement-122.jpg&q=75"></div><p align="center"><em>美中台三角关系示意图</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c6411544-f219-11f0-9142-005056a90284/w:1024/p:16x9/t%C3%A9l%C3%A9chargement-122.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美中台三角关系示意图</em></p>
 
 美中台三角关系示意图 © 台媒网络图片
 
@@ -1258,7 +1278,7 @@ Elbows Up 策略切合加拿大人运动精神
 
 纽时（The New York Times）继续深挖黄乐搭上黄仁勋后2年半交易内幕，透过数百份Megaspeed内部文件及数十次访谈，重建并充实英伟达（Nvidia）执行长黄仁勋与中国籍女商人黄乐（Alice Huang）之间关系发展的时间链条。从而揭露黄仁勋对Megaspeed提供了多少协助、如何为这家公司牵线重要的商业伙伴，以及两家公司如何变得紧密交织。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b7ecf108-dd9f-11f1-b005-f71d22e7fea9/w:1024/p:16x9/11-11-%E9%BB%84%E4%BB%81%E5%8B%8B%E8%87%AA%E8%AE%A4%E4%B8%8E%E9%BB%84%E4%B9%90%E6%9C%89%E5%A9%9A%E5%A4%96%E6%83%85-%E5%B7%A6%E5%9B%BE-%E4%BA%8C%E4%BA%BA%E8%AE%A4%E8%AF%86%E4%B9%8B2023%E5%B9%B4-%E9%BB%84%E4%B9%90-%E5%8F%B3%E5%9B%BE%E5%B7%A6%E4%BA%8C-%E4%B8%8E%E4%B8%88%E5%A4%AB%E5%BA%B7%E4%BC%9F-%E5%8F%B3%E5%9B%BE%E5%B7%A6%E4%B8%80-%E6%9B%BE%E4%BB%A5%E9%A2%86%E5%85%88%E7%A7%91%E6%8A%80%E6%8A%95%E8%B5%84%E8%80%85%E8%BA%AB%E4%BB%BD%E5%8F%82%E8%A7%82%E4%B8%AD%E6%B1%BD%E5%88%9B%E6%99%BA%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-AB-Kuai-Dong-X-%E5%92%8C%E4%B8%AD%E6%B1%BD%E5%88%9B%E6%99%BA%E6%88%AA%E5%9B%BE.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黄仁勋自认与黄乐有婚外情(左图)，二人认识之2023年，黄乐(右图左二)与丈夫康伟(右图左一)曾以领先科技投资者身份参观中汽创智科技有限公司。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb7ecf108-dd9f-11f1-b005-f71d22e7fea9%2Fw%3A1024%2Fp%3A16x9%2F11-11-%25E9%25BB%2584%25E4%25BB%2581%25E5%258B%258B%25E8%2587%25AA%25E8%25AE%25A4%25E4%25B8%258E%25E9%25BB%2584%25E4%25B9%2590%25E6%259C%2589%25E5%25A9%259A%25E5%25A4%2596%25E6%2583%2585-%25E5%25B7%25A6%25E5%259B%25BE-%25E4%25BA%258C%25E4%25BA%25BA%25E8%25AE%25A4%25E8%25AF%2586%25E4%25B9%258B2023%25E5%25B9%25B4-%25E9%25BB%2584%25E4%25B9%2590-%25E5%258F%25B3%25E5%259B%25BE%25E5%25B7%25A6%25E4%25BA%258C-%25E4%25B8%258E%25E4%25B8%2588%25E5%25A4%25AB%25E5%25BA%25B7%25E4%25BC%259F-%25E5%258F%25B3%25E5%259B%25BE%25E5%25B7%25A6%25E4%25B8%2580-%25E6%259B%25BE%25E4%25BB%25A5%25E9%25A2%2586%25E5%2585%2588%25E7%25A7%2591%25E6%258A%2580%25E6%258A%2595%25E8%25B5%2584%25E8%2580%2585%25E8%25BA%25AB%25E4%25BB%25BD%25E5%258F%2582%25E8%25A7%2582%25E4%25B8%25AD%25E6%25B1%25BD%25E5%2588%259B%25E6%2599%25BA%25E7%25A7%2591%25E6%258A%2580%25E6%259C%2589%25E9%2599%2590%25E5%2585%25AC%25E5%258F%25B8-AB-Kuai-Dong-X-%25E5%2592%258C%25E4%25B8%25AD%25E6%25B1%25BD%25E5%2588%259B%25E6%2599%25BA%25E6%2588%25AA%25E5%259B%25BE.jpg&q=75"></div><p align="center"><em>黄仁勋自认与黄乐有婚外情(左图)，二人认识之2023年，黄乐(右图左二)与丈夫康伟(右图左一)曾以领先科技投资者身份参观中汽创智科技有限公司。</em></p>
 
 黄仁勋自认与黄乐有婚外情(左图)，二人认识之2023年，黄乐(右图左二)与丈夫康伟(右图左一)曾以领先科技投资者身份参观中汽创智科技有限公司。 © 麦燕庭提供(AB Kuai.Dong_X 和中汽创智截图)
 
@@ -1416,7 +1436,7 @@ WilmerHale本身亦曾与特朗普政府发生法律争议。特朗普第二个�
 
 发表时间： 30/12/2026 - 21:17 更改时间： 30/12/2026 - 21:30
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/accfcd40-044b-11f2-a268-c96e65c7c051/w:1024/p:16x9/AP26345388318143.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月11日星期五，在巴黎，法国总理勒科努在国民议会发表讲话后离场。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Faccfcd40-044b-11f2-a268-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP26345388318143.jpg&q=75"></div><p align="center"><em>2026年12月11日星期五，在巴黎，法国总理勒科努在国民议会发表讲话后离场。</em></p>
 
 2026年12月11日星期五，在巴黎，法国总理勒科努在国民议会发表讲话后离场。 © Thibault Camus, AP
 
@@ -1495,38 +1515,6 @@ WilmerHale本身亦曾与特朗普政府发生法律争议。特朗普第二个�
 近期，西班牙数字化转型部、内政部、税务局、机场运营商Aena、铁路运营商Renfe，以及银行用于处理金融交易的支付平台Redsys，均面临网络安全威胁。此外，黑客还将目标对准了制药企业Grifols、西班牙伊比利亚航空公司（Iberia）、宜家西班牙公司，以及负责运营西班牙职业足球联赛的西甲联盟（LaLiga）。
 
 標籤：科技、政治
-
-
----
-### SpaceX工程师秘密利用Anthropic人工智能模型训练Grok
-
-*2026-12-30 20:03｜更新：2026-12-30 20:26｜左依*
-
-路透社援引《纽约时报》周三的报道，称马斯克旗下太空探索技术公司（SpaceX）的工程师秘密使用人工智能公司Anthropic的模型训练聊天机器人Grok。Anthropic对此提出投诉后，SpaceX于上月切断了员工对相关模型的访问权限。马斯克周三在社交平台X上发文表示：“与Anthropic的争议很快通过合情合理的方式得到解决，我在几天内就恢复了访问权限。”他还表示，特斯拉上周已签署一项长期使用Anthropic技术的协议，并形容双方关系“非常积极”。
-
-发表时间： 30/12/2026 - 21:03 更改时间： 30/12/2026 - 21:26
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9b22ffb4-e9a6-11f1-921d-174dac1c1bf0/w:1024/p:16x9/2026-11-20T025444Z-497585379-RC22ROAP8UQ3-RTRMADP-3-AI-ANTHROPIC-AUSTRALIA.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片</em></p>
-
-资料图片 REUTERS - Shannon Stapleton
-
-纽时的报道援引现任和前任员工的话称，这些工程师采用了一种名为“蒸馏”（distillation）的技术，即利用一个人工智能模型生成的答案来训练另一个模型。虽然这种做法在业内十分普遍，但Anthropic及大多数其他人工智能公司的服务条款均禁止此类行为。
-
-消息公布后，SpaceX股价在周三早盘交易中下跌超过3%，Anthropic股价也小幅走低。
-
-报道称，在Anthropic高层提出投诉后，SpaceX和特斯拉员工接到通知，相关访问权限“即刻停用”。此外，涉及数百名员工、利用Anthropic人工智能模型训练Grok的项目也被叫停。
-
-报道还指出，今年1月相关访问权限首次被切断后，部分SpaceX工程师转而使用个人账户，以及Blackbox AI等第三方服务，继续访问Anthropic的模型。
-
-这场争端凸显了两家竞争对手截然不同的发展处境以及彼此依赖的关系。双方既在人工智能领域展开竞争，又在供应商关系上相互依赖。
-
-Anthropic旗下Claude系列模型被广泛认为在编程等领域处于领先地位。相比之下，SpaceX旗下人工智能业务部门在用户采用率方面一直难以赶上竞争对手，公司大部分收入来自向Anthropic和谷歌等竞争对手出租数据中心算力。今年5月，Anthropic宣布达成协议，将使用SpaceX位于美国田纳西州孟菲斯的Colossus 1数据中心的全部计算能力。该设施配备超过22万颗英伟达处理器，可为Anthropic增加300兆瓦的算力容量，以满足Claude Code等工具日益增长的需求。
-
-根据Anthropic首次公开募股申报文件披露的协议，该公司可能在2029年底前向SpaceX支付高达1205亿美元，用于购买由英伟达芯片提供支持的计算能力。
-
-今年4月，在马斯克与OpenAI之间的一场诉讼审理中，当被问及为何使用OpenAI的模型训练xAI时，马斯克作证称：“使用其他人工智能来验证自己的人工智能，是一种标准做法。”
-
-標籤：科技、科技与文化
 
 
 ---
@@ -1720,7 +1708,7 @@ MERS，即中东呼吸综合征，2012年首次在沙特阿拉伯和约旦被发
 
 大家好，欢迎收听法国报纸摘要，周三12月30日出刊的法国主流日报头版议题显得分散，但美国空袭古巴的后续则依然是各报国际版的关注焦点，据《费加罗报》报道，北京周二呼吁华盛顿停止对古巴的军事行动，并警告称这可能导致紧张局势升级。中国外交部还重申了对古巴主权的支持。除此之外《十字架报》国际版刊登分析文章指出，就在美军空袭古巴前几个小时，12月27日星期天，美国总统特朗普在其社媒平台Truth Social上发帖，明确称台湾是中国的一部分。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/e90f3f0a-f8ae-11f1-8081-216aed18483f/w:1024/p:16x9/2026-12-15T173711Z-1136099216-RC2H8PAV90MF-RTRMADP-3-G20-SUMMIT.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe90f3f0a-f8ae-11f1-8081-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T173711Z-1136099216-RC2H8PAV90MF-RTRMADP-3-G20-SUMMIT.jpg&q=75"></div><p align="center"><em>12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。</em></p>
 
 12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。 © 路透社图片
 

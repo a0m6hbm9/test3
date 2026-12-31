@@ -24,7 +24,7 @@ LiveInternet counter /LiveInternet
 
 习近平说，当今世界变乱交织。中俄美三国元首实现历史性会晤，发表和平宣言，为推动全球稳定、安全、发展发挥积极作用。我们在上合、金砖、G20等国际场合阐发中国主张，四大全球倡议汇聚广泛共识。国际上的新朋老友纷至沓来，亚太经合组织深圳会议发出共促繁荣的时代强音。 习近平指出，汉字的“人”，是一个相互支撑的形状。中国愿同各国一起，立己达人、美美与共、同行大道，推动构建人类命运共同体。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/1f/1074906731_0:0:1280:720_1920x0_80_0_0_7b8491e532d66c42bfe5a42dbdf063d2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>习近平发表二〇二七年新年贺词 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/1f/1074906731_0:0:1280:720_1920x0_80_0_0_8b9ad97936744c6d3859517a09456bee.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>习近平发表二〇二七年新年贺词 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
 
 俄罗斯卫星通讯社北京12月31日电 中国国家主席习近平在新年前夕发表二〇二七年新年贺词时表示，中俄美三国元首实现历史性会晤，发表和平宣言，为推动全球稳定、安全、发展发挥积极作用。
 
@@ -1642,7 +1642,7 @@ LiveInternet counter /LiveInternet
 
 据俄罗斯旅游运营商协会统计，2026年前9个月，俄罗斯赴华游客数量增长了60%，达到276万人次。2月25日据俄罗斯《新闻报》援引俄罗斯Otello酒店预订服务平台开展的一项民调数据报道，近30%的俄罗斯人表示梦想去一趟中国，其中17%的受访者希望参观长城。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102460%2F79%2F1024607993_0%3A85%3A1000%3A485_1920x0_80_0_0_59b4e7ed4130eeb8110f74ea8c1c16f8.jpg&q=75"></div><p align="center"><em>俄罗斯人新年赴华机票预订量增加83% - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102460/79/1024607993_0:85:1000:485_1920x0_80_0_0_59b4e7ed4130eeb8110f74ea8c1c16f8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯人新年赴华机票预订量增加83% - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
 
 標籤：俄中关系、旅游、游客
 

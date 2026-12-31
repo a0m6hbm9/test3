@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-31T21:53:31+00:00</updated>
+  <updated>2026-12-31T22:40:07+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294</id>
+    <title>Ukraine says three people killed during new year truce with Russia</title>
+    <updated>2026-12-31T22:40:07+00:00</updated>
+    <content type="html"><![CDATA[<p>Russia and Ukraine accuse each other of breaking their new year truce as another prisoner-of-war swap sees 700 people returned to their homelands.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"/>
+    <summary>Russia and Ukraine accuse each other of breaking their new year truce as another prisoner-of-war swap sees 700 people returned to their homelands.</summary>
+    <category term="Unrest, Conflict and War"/>
+    <category term="World Politics"/>
+    <category term="Defence Forces"/>
+    <published>2026-12-31T22:40:07+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/east-arnhem-nt-yolngu-aboriginal-mental-health-solutions/107537732</id>
     <title>Woman makes history as first Yolŋu mental health first aid instructor</title>
@@ -53,7 +66,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/north-stradbroke-island-weather-man-baz-brown-best-job-in-world/107489836</id>
-    <title>Baz is 'a real data guy' who loves his job as an island 'weather walker'</title>
+    <title>Baz's workday in paradise is over by 10am, but he never gets a day off</title>
     <updated>2026-12-31T21:20:37+00:00</updated>
     <author>
       <name>Lucy Loram and Kirrin McKechnie</name>
@@ -98,7 +111,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/in-person-hobbies-social-connections-to-escape-doomscrolling/107523156</id>
-    <title>The shift towards ditching doomscrolling in favour of real-world connections</title>
+    <title>'Resurgence of interest' in group activities helping to curb phone addiction</title>
     <updated>2026-12-31T21:14:39+00:00</updated>
     <author>
       <name>Gemma Ferguson</name>
@@ -355,23 +368,6 @@
     <summary>Mark the new year with a crack at 2027's first Friday news quiz!</summary>
     <category term="Puzzles"/>
     <category term="Games"/>
-    <published>2026-12-31T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/science/2027-01-01/what-you-should-know-about-australias-quoll/107418360</id>
-    <title>Australia's 'native cat' needs more appreciation — and territory</title>
-    <updated>2026-12-31T18:30:00+00:00</updated>
-    <author>
-      <name>David Hamilton</name>
-    </author>
-    <content type="html"><![CDATA[<p>Quolls once inhabited large parts of mainland Australia, but many people are unfamiliar with one of our spottiest marsupials. It is one of four under-appreciated Aussie animals we are profiling this month.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/science/2027-01-01/what-you-should-know-about-australias-quoll/107418360"/>
-    <summary>Quolls once inhabited large parts of mainland Australia, but many people are unfamiliar with one of our spottiest marsupials. It is one of four under-appreciated Aussie animals we are profiling this month.</summary>
-    <category term="Endangered and Protected Species"/>
-    <category term="Science and Technology"/>
-    <category term="Mammals"/>
-    <category term="Science"/>
     <published>2026-12-31T18:30:00+00:00</published>
   </entry>
 </feed>

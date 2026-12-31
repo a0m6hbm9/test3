@@ -1,3 +1,15 @@
+### Police report cyberattack on their recruitment app
+
+*2027-01-01 06:27*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883631_1_20270101062742.jpg&q=75"></div>
+
+Police said anyone wishing to apply to join the force could do so via the Civil Service Bureau website. File photo: RTHK
+
+Police say a cyberattack has hit their recruitment app. In a statement on Thursday, police said an initial investigation pointed to about 540 accounts in its HKPF Recruit app being hacked. The force said it was contacting those affected to check personal data, and to warn about suspicious phone calls and messages. It said no other systems had been affected so far. Police said anyone wishing to apply to join the force could do so via the Civil Service Bureau website. The force said existing selection processes would continue as usual.
+
+
+---
 ### 18 Pakistani soldiers killed in clashes with militants
 
 *2027-01-01 04:39*
@@ -599,15 +611,3 @@ A taxi fleet operator has severed ties with a driver after an online video purpo
 Under the working holiday arrangement, Hong Kong people aged 18 to 30 can stay in Italy for up to 12 months. File photo: AFP
 
 Hong Kong residents can soon stay in Italy for up to 12 months as part of the latest extension to the city's working holiday scheme. Applications for the Hong Kong-Italy Working Holiday Scheme will open on January 1, with an annual quota of 500 places each way, according to the Labour Department. Under the programme, people aged 18 to 30 can stay in the host economy for up to 12 months, with the option to work for no more than six months and take short-term courses for up to half a year. Since 2001, Hong Kong has launched working holiday schemes with more than a dozen partners, including Australia, Germany and the UK. The Labour Department said the scheme allows Hong Kong youngsters to broaden their horizons through experiencing different cultures first hand.
-
-
----
-### Student arrested over Kowloon Tong MTR scare
-
-*2026-12-30 17:30*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883414_1_20261230172012.jpg&q=75"></div>
-
-The MTR temporarily closed exits A1, A2 and E, which reopened shortly after 1pm. Photo: RTHK
-
-Police have arrested a 28-year-old Japanese student after suspicious luggage found on the concourse at Kowloon Tong MTR Station on Wednesday morning triggered a security alert, sources said. At around 10am, a passenger reported unidentified baggage near the lift at one of the station exits. The Explosive Ordnance Disposal Bureau was called to the scene. The MTR temporarily closed exits A1, A2 and E, which reopened shortly after 1pm. The baggage was later found to contain two large lithium batteries, it is understood. After reviewing CCTV footage, police determined that a man had placed the baggage at the scene earlier. He was subsequently arrested in Sham Shui Po on suspicion of a bomb hoax. Sources said the arrested man had also been apprehended in October this year for using an electric mobility device, and the lithium batteries involved are suspected to be batteries for such a device.

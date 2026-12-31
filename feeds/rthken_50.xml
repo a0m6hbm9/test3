@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/en/</id>
   <title>RTHK English News (Hong Kong public broadcaster)</title>
-  <updated>2027-01-01T04:39:00+08:00</updated>
+  <updated>2027-01-01T06:27:00+08:00</updated>
   <author>
     <name>RTHK English News (Hong Kong public broadcaster)</name>
   </author>
@@ -10,6 +10,20 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>RTHK English News (Hong Kong public broadcaster) 自動轉載 ─ 授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾</subtitle>
+  <entry>
+    <id>https://news.rthk.hk/rthk/en/component/k2/1883631-20270101.htm</id>
+    <title>Police report cyberattack on their recruitment app</title>
+    <updated>2027-01-01T06:27:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883631_1_20270101062742.jpg&q=75"/>
+</p>
+<p>Police said anyone wishing to apply to join the force could do so via the Civil Service Bureau website. File photo: RTHK
+</p>
+<p>Police say a cyberattack has hit their recruitment app. In a statement on Thursday, police said an initial investigation pointed to about 540 accounts in its HKPF Recruit app being hacked. The force said it was contacting those affected to check personal data, and to warn about suspicious phone calls and messages. It said no other systems had been affected so far. Police said anyone wishing to apply to join the force could do so via the Civil Service Bureau website. The force said existing selection processes would continue as usual.
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/en/component/k2/1883631-20270101.htm"/>
+    <summary>Police say a cyberattack has hit their recruitment app. In a statement on Thursday, police said an initial investigation...</summary>
+    <published>2027-01-01T06:27:00+08:00</published>
+  </entry>
   <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1883611-20270101.htm</id>
     <title>18 Pakistani soldiers killed in clashes with militants</title>
@@ -732,19 +746,5 @@
     <link href="https://news.rthk.hk/rthk/en/component/k2/1883417-20261230.htm"/>
     <summary>Hong Kong residents can soon stay in Italy for up to 12 months as part of the latest extension to the city's workin...</summary>
     <published>2026-12-30T17:32:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/en/component/k2/1883414-20261230.htm</id>
-    <title>Student arrested over Kowloon Tong MTR scare</title>
-    <updated>2026-12-30T09:30:00+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883414_1_20261230172012.jpg&q=75"/>
-</p>
-<p>The MTR temporarily closed exits A1, A2 and E, which reopened shortly after 1pm. Photo: RTHK
-</p>
-<p>Police have arrested a 28-year-old Japanese student after suspicious luggage found on the concourse at Kowloon Tong MTR Station on Wednesday morning triggered a security alert, sources said. At around 10am, a passenger reported unidentified baggage near the lift at one of the station exits. The Explosive Ordnance Disposal Bureau was called to the scene. The MTR temporarily closed exits A1, A2 and E, which reopened shortly after 1pm. The baggage was later found to contain two large lithium batteries, it is understood. After reviewing CCTV footage, police determined that a man had placed the baggage at the scene earlier. He was subsequently arrested in Sham Shui Po on suspicion of a bomb hoax. Sources said the arrested man had also been apprehended in October this year for using an electric mobility device, and the lithium batteries involved are suspected to be batteries for such a device.
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/en/component/k2/1883414-20261230.htm"/>
-    <summary>Police have arrested a 28-year-old Japanese student after suspicious luggage found on the concourse at Kowloon Tong MTR...</summary>
-    <published>2026-12-30T17:30:00+08:00</published>
   </entry>
 </feed>

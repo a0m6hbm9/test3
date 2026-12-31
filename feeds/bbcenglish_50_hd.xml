@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-31T21:54:34+00:00</updated>
+  <updated>2026-12-31T22:01:34+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo</id>
+    <title>Watch: Fireworks, drones and bell tolling at new year celebrations across the world</title>
+    <updated>2026-12-31T22:01:34+00:00</updated>
+    <content type="html"><![CDATA[<p>Large parts of Asia and the Middle East, including the United Arab Emirates, have welcomed 2027.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo"/>
+    <summary>Large parts of Asia and the Middle East, including the United Arab Emirates, have welcomed 2027.</summary>
+    <published>2026-12-31T22:01:34+00:00</published>
+  </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwlyy8dexke3o</id>
     <title>At least 31 dead and dozens missing after avalanche buries Kashmir village</title>
@@ -109,16 +119,6 @@
     <link href="https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"/>
     <summary>The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.</summary>
     <published>2026-12-31T20:15:31+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmx22y85enewo</id>
-    <title>Wildcats breed in England for first time in a century</title>
-    <updated>2026-12-31T16:30:59+00:00</updated>
-    <content type="html"><![CDATA[<p>The critically endangered species has been spotted after being released in Somerset in 2025.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmx22y85enewo"/>
-    <summary>The critically endangered species has been spotted after being released in Somerset in 2025.</summary>
-    <published>2026-12-31T16:30:59+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqx22g7npx1go</id>
@@ -231,6 +231,16 @@
     <published>2026-12-31T11:08:35+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmx22y85enewo</id>
+    <title>Wildcats breed in England for first time in a century</title>
+    <updated>2026-12-31T16:30:59+00:00</updated>
+    <content type="html"><![CDATA[<p>The critically endangered species has been spotted after being released in Somerset in 2025.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmx22y85enewo"/>
+    <summary>The critically endangered species has been spotted after being released in Somerset in 2025.</summary>
+    <published>2026-12-31T16:30:59+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo</id>
     <title>Teen dies and eight in hospital after Dudley car and bus crash</title>
     <updated>2026-12-31T18:24:35+00:00</updated>
@@ -279,16 +289,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cm0445v9v4r0o"/>
     <summary>'Hostile activity' ruled out after HMS Glasgow warship flooded</summary>
     <published>2026-12-31T11:49:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c3j44n4r9v7jo</id>
-    <title>Google Maps waterfall joke got 'a bit out of hand'</title>
-    <updated>2026-12-31T15:08:20+00:00</updated>
-    <content type="html"><![CDATA[<p>Google is investigating reviews and photos of the so-called waterfall in Levenshulme.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c3j44n4r9v7jo"/>
-    <summary>Google is investigating reviews and photos of the so-called waterfall in Levenshulme.</summary>
-    <published>2026-12-31T15:08:20+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c920x27re746o</id>

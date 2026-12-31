@@ -1,3 +1,11 @@
+### Watch: Fireworks, drones and bell tolling at new year celebrations across the world
+
+*2026-12-31 22:01*
+
+Large parts of Asia and the Middle East, including the United Arab Emirates, have welcomed 2027.
+
+
+---
 ### At least 31 dead and dozens missing after avalanche buries Kashmir village
 
 *2026-12-31 17:53*
@@ -75,14 +83,6 @@ Oil prices jump more than 6% on the reports that the US president discussed resu
 *2026-12-31 20:15*
 
 The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.
-
-
----
-### Wildcats breed in England for first time in a century
-
-*2026-12-31 16:30*
-
-The critically endangered species has been spotted after being released in Somerset in 2025.
 
 
 ---
@@ -174,6 +174,14 @@ The vehicle had been travelling to Georgia for new year's celebrations before it
 
 
 ---
+### Wildcats breed in England for first time in a century
+
+*2026-12-31 16:30*
+
+The critically endangered species has been spotted after being released in Somerset in 2025.
+
+
+---
 ### Teen dies and eight in hospital after Dudley car and bus crash
 
 *2026-12-31 18:24*
@@ -211,14 +219,6 @@ Police say the teenager was being chased by a beat officer on a bicycle.
 *2026-12-31 11:49*
 
 'Hostile activity' ruled out after HMS Glasgow warship flooded
-
-
----
-### Google Maps waterfall joke got 'a bit out of hand'
-
-*2026-12-31 15:08*
-
-Google is investigating reviews and photos of the so-called waterfall in Levenshulme.
 
 
 ---
