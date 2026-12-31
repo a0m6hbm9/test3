@@ -344,9 +344,9 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fweb_5.png%3Fitok%3DN88SV15O&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F2026-12-31t172653z_529915910_rc25jpa7e7qg_rtrmadp_5_new-year-thailand-fireworks.jpg%3Fitok%3DKCttwHua&q=75"></div>
 
-烟花在悉尼港湾大桥上空绽放。（图：美联社）
+泰国曼谷的跨年烟火秀。（图：路透社/Patipat Janthong）
 
 全球各地民众准备告别 2026 年，迎接希望、和平与繁荣的 2027 年。
 
@@ -363,6 +363,8 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F2026-12-31t140725z_150920551_rc21jpaqnfib_rtrmadp_3_new-year-australia-fireworks.jpg%3Fitok%3D-NC4hijp&q=75"></div><p align="center"><em>烟花在澳大利亚悉尼歌剧院和悉尼海港大桥上空绽放，迎接新年。（图：路透社）</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F2026-12-31t135953z_766962432_rc21jpaew9u2_rtrmadp_3_new-year-australia-fireworks.jpg%3Fitok%3DGnpCvL0W&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fweb_5.png%3Fitok%3DN88SV15O&q=75"></div><p align="center"><em>烟花在悉尼港湾大桥上空绽放。（图：美联社）</em></p>
 
 雅典则准备在卫城（ Acropolis ）绽放烟花，而纽约时代广场（ Times Square ）的跨年活动举办方则正在测试跨年水晶球，为一年一度的降球仪式做准备。
 

@@ -144,47 +144,47 @@
 
 *2027-01-01 00:58｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/0507d054fed092061f56a718606a98c7.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F0507d054fed092061f56a718606a98c7.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/abd34b45e5b9692f3d56573c1f9b1cdf.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fabd34b45e5b9692f3d56573c1f9b1cdf.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/fc26285137f62bd802d4202cd9782af6.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Ffc26285137f62bd802d4202cd9782af6.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/fa57a69f804f91d1f91119b1ab39b50f.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Ffa57a69f804f91d1f91119b1ab39b50f.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/f1170172520d6e4f6262b89ed8716ef2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Ff1170172520d6e4f6262b89ed8716ef2.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/5f83af55feabfe810b81d2ab246b7663.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F5f83af55feabfe810b81d2ab246b7663.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/191fc2d6df47ee348e34e93ea965e3b0.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F191fc2d6df47ee348e34e93ea965e3b0.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/1529ee447a4b6df59aa1941cc36d006f.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F1529ee447a4b6df59aa1941cc36d006f.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/4a2eb198866dcb99fbc8e5c334c866c2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F4a2eb198866dcb99fbc8e5c334c866c2.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/a85d9bc56fa52238082fd0bb4d01913b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fa85d9bc56fa52238082fd0bb4d01913b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/c3a2b05e579c73c5022e17ad0dc23e7d.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fc3a2b05e579c73c5022e17ad0dc23e7d.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/024eb4e3bfd6a3df3d87fa7a96690bf3.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F024eb4e3bfd6a3df3d87fa7a96690bf3.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/3129f419b21eeb50970842226ea20e87.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F3129f419b21eeb50970842226ea20e87.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/1fcb538194bca24918ea7003249da62e.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F1fcb538194bca24918ea7003249da62e.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/1aac12bc24679876658f4393f0ba2398.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F1aac12bc24679876658f4393f0ba2398.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/e35d6f858278fa4f73e6dfa1af73a307.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fe35d6f858278fa4f73e6dfa1af73a307.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/c60bdf9abb589645ea5864e7c7bd48b4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fc60bdf9abb589645ea5864e7c7bd48b4.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/00d9d80b2151db3b053b6fe088d1d765.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F00d9d80b2151db3b053b6fe088d1d765.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/38d3e21cd763b8553b1a39612c91f811.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F38d3e21cd763b8553b1a39612c91f811.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/d03d8c16dfdae1536743ae1844f2af68.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fd03d8c16dfdae1536743ae1844f2af68.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/98ea7c15c10897802fe16fb10c17d4cf.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F98ea7c15c10897802fe16fb10c17d4cf.jpg&q=75"></div>
 
 (澳門電台消息) 路氹城金光大道的跨年倒數活動吸引大批民眾參與，現場氣氛熱鬧。
 
@@ -768,7 +768,7 @@
 
 *2026-12-31 17:57｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c4826959e7f284f17d372e0c2a1e2ca2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc4826959e7f284f17d372e0c2a1e2ca2.jpg&q=75"></div>
 
 (澳門電台消息) 除夕夜，橫琴口岸預料將迎來離澳客流集中通關高峰，橫琴粵澳深度合作區執行委員會與澳門特區政府共同啟動琴澳應對橫琴口岸客流高峰協調聯動機制，優化交通運力。
 

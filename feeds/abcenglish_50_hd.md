@@ -1,3 +1,23 @@
+### Friday news quiz: US strikes Cuba, a pull-up record and an 11yo spiritual leader
+
+*2026-12-31 18:30*
+
+Mark the new year with a crack at 2027's first Friday news quiz!
+
+標籤：Puzzles、Games
+
+
+---
+### Australia's 'native cat' needs more appreciation — and territory
+
+*2026-12-31 18:30｜David Hamilton*
+
+Quolls once inhabited large parts of mainland Australia, but many people are unfamiliar with one of our spottiest marsupials. It is one of four under-appreciated Aussie animals we are profiling this month.
+
+標籤：Endangered and Protected Species、Science and Technology、Mammals、Science
+
+
+---
 ### Murder file of Melbourne gangland figure released
 
 *2026-12-31 18:18｜Tim Callanan*
@@ -225,23 +245,3 @@ The crew of New Caledonian yacht BCI Origami has been presented with the trophy 
 In-store shortages of Golden North ice cream products have left freezers empty and customers frosty, prompting an apology from the company which says it is working "to restore supply as quickly as possible".
 
 標籤：Food and Beverage Processing Industry、Food and Drink、Retail Industry
-
-
----
-### Epstein report exposes 'societal failures' for not investigating abuse
-
-*2026-12-31 02:44*
-
-New information about Jeffrey Epstein's abuse of young women at his ranch in New Mexico has been revealed in a report.
-
-標籤：Courts、Child Abuse、Human Trafficking
-
-
----
-### Kiwis brush off online ball-tampering accusations as a 'low five'
-
-*2026-12-31 02:31*
-
-An interaction between star quick Nathan Smith and opener Devon Conway on day five of the Boxing Day Test has exploded on social media.
-
-標籤：Cricket、Sport

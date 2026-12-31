@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-31T18:18:36+00:00</updated>
+  <updated>2026-12-31T18:30:00+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,35 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/news-quiz-january-1/107546742</id>
+    <title>Friday news quiz: US strikes Cuba, a pull-up record and an 11yo spiritual leader</title>
+    <updated>2026-12-31T18:30:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Mark the new year with a crack at 2027's first Friday news quiz!
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/news-quiz-january-1/107546742"/>
+    <summary>Mark the new year with a crack at 2027's first Friday news quiz!</summary>
+    <category term="Puzzles"/>
+    <category term="Games"/>
+    <published>2026-12-31T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/science/2027-01-01/what-you-should-know-about-australias-quoll/107418360</id>
+    <title>Australia's 'native cat' needs more appreciation — and territory</title>
+    <updated>2026-12-31T18:30:00+00:00</updated>
+    <author>
+      <name>David Hamilton</name>
+    </author>
+    <content type="html"><![CDATA[<p>Quolls once inhabited large parts of mainland Australia, but many people are unfamiliar with one of our spottiest marsupials. It is one of four under-appreciated Aussie animals we are profiling this month.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/science/2027-01-01/what-you-should-know-about-australias-quoll/107418360"/>
+    <summary>Quolls once inhabited large parts of mainland Australia, but many people are unfamiliar with one of our spottiest marsupials. It is one of four under-appreciated Aussie animals we are profiling this month.</summary>
+    <category term="Endangered and Protected Species"/>
+    <category term="Science and Technology"/>
+    <category term="Mammals"/>
+    <category term="Science"/>
+    <published>2026-12-31T18:30:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/vic-capital-file-released-michele-scriva/107527032</id>
     <title>Murder file of Melbourne gangland figure released</title>
@@ -336,30 +365,5 @@
     <category term="Food and Drink"/>
     <category term="Retail Industry"/>
     <published>2026-12-31T03:28:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/jeffrey-epstein-report-shows-law-enforcement-failures-new-mexico/107547176</id>
-    <title>Epstein report exposes 'societal failures' for not investigating abuse</title>
-    <updated>2026-12-31T02:44:04+00:00</updated>
-    <content type="html"><![CDATA[<p>New information about Jeffrey Epstein's abuse of young women at his ranch in New Mexico has been revealed in a report.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/jeffrey-epstein-report-shows-law-enforcement-failures-new-mexico/107547176"/>
-    <summary>New information about Jeffrey Epstein's abuse of young women at his ranch in New Mexico has been revealed in a report.</summary>
-    <category term="Courts"/>
-    <category term="Child Abuse"/>
-    <category term="Human Trafficking"/>
-    <published>2026-12-31T02:44:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/new-zealand-online-ball-tampering-accusations-mcg/107547514</id>
-    <title>Kiwis brush off online ball-tampering accusations as a 'low five'</title>
-    <updated>2026-12-31T02:31:01+00:00</updated>
-    <content type="html"><![CDATA[<p>An interaction between star quick Nathan Smith and opener Devon Conway on day five of the Boxing Day Test has exploded on social media.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/new-zealand-online-ball-tampering-accusations-mcg/107547514"/>
-    <summary>An interaction between star quick Nathan Smith and opener Devon Conway on day five of the Boxing Day Test has exploded on social media.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-31T02:31:01+00:00</published>
   </entry>
 </feed>

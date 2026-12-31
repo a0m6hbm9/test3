@@ -2758,7 +2758,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 12月29日，越南驻埃及大使阮南阳与埃及国防部国防武官事务机构负责人穆罕默德·科塔特（Mohamed Kotat）少将举行工作会晤，旨在推动两国安全和国防合作，特别是推进越南在开罗设立国防武官处的进程。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQJmTpDOgJi0hKnI7OsqTxkqYg5qkzps_kqBeYaZwRJkw/cairo.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQJmTpDOgJi0hKnI7OsqTxkqYg5qkzps_kqBeYaZwRJkw%2Fcairo.jpg.webp&q=75"></div>
 
 会晤中，双方就近期越南与埃及安全和国防合作情况交换意见，其中包括由埃及军工生产部部长萨拉赫·苏莱曼·贡布拉特（Salah Soliman Gomblat）率领的该部代表团不久前访问越南并出席第三届越南国际防务展（2026年12月10日至13日）。
 
@@ -2776,7 +2776,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 *2026-12-30 16:21｜更新：2026-12-30 18:49｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIi8PEvhd17Lo689budfFVKjSEKteaMYdV0_HxCXS1yQJQ/ngoai-giao.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIi8PEvhd17Lo689budfFVKjSEKteaMYdV0_HxCXS1yQJQ%2Fngoai-giao.jpg.webp&q=75"></div>
 
 越共十四大对外路线实施的第一年——2026年即将结束。在这一年，越南对外工作呈现出积极主动、坚定自信、务实高效的亮丽图景。尽管全球地缘政治形势风云变幻、难以预料，越南外交仍为维护和平稳定环境、提升国家国际地位作出了重要贡献。
 

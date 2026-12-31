@@ -1448,7 +1448,7 @@ Azalea在遭遇网络攻击后，为用户免费提供为期12个月的网安工
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6fbf3f9c5ef8981312ddf975a69db137073cb4cc73c7592eaea2f9e46419992d&q=75"></div><p align="center"><em>指安华违反维持现状谕令 巫统最高理事会：内阁去留交特大决定</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bf1f0646a88a734355027e23f1be50671fddd0e834a69aebf9bfa84ca5b78c5d?w=1200&ssl=1&quality=75"></div><p align="center"><em>内阁去留未决先传分歧 佐哈里留任或削弱巫统筹码</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbf1f0646a88a734355027e23f1be50671fddd0e834a69aebf9bfa84ca5b78c5d&q=75"></div><p align="center"><em>内阁去留未决先传分歧 佐哈里留任或削弱巫统筹码</em></p>
 
 较早前，人民公正党主席办公室秘书处高级政治秘书罗姆里透露，国阵八名正部长当中，至少五人愿意遵从国家元首的劝谕及内阁改组安排，重返内阁。他们分别是佐哈里、莫哈末卡立、莫哈末哈山、阿莎丽娜及亚瑟古律。
 
@@ -2912,7 +2912,7 @@ Azalea在遭遇网络攻击后，为用户免费提供为期12个月的网安工
 
 一名华南地区支付机构人士告诉财联社记者，近期收到的风险提醒中，来自公安部门的较多。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fe8a82cd50131682e4d522860761974a62659ef7ea79e2dea45c7e787cfb97e7?w=1200&ssl=1&quality=75"></div><p align="center"><em>消息：黑客用AI攻击逾50家中国第三方支付机构</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffe8a82cd50131682e4d522860761974a62659ef7ea79e2dea45c7e787cfb97e7&q=75"></div><p align="center"><em>消息：黑客用AI攻击逾50家中国第三方支付机构</em></p>
 
 一名华东地区支付机构人士则说，近期监管方面已有相关风险提醒，网安部门则通知机构参加相关会议。据这名人员了解，目前各地结合实际情况开展工作，这名人员所在机构暂未收到全国统一的书面通知。
 

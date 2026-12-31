@@ -180,7 +180,7 @@
 
 2026/12/30 14:00 / 武廷融 綜合報導 / 彰化縣
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/6e/65/a1/4d/6e65a14d97fb68fa03383e3843827b54.webp"></div><p align="center"><em>(圖/翻攝自 法務部行政執行署彰化分署)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F6e%2F65%2Fa1%2F4d%2F6e65a14d97fb68fa03383e3843827b54.webp&q=1"></div><p align="center"><em>(圖/翻攝自 法務部行政執行署彰化分署)</em></p>
 
 法務部行政執行署彰化分署將於 1 月 5 日上午 10 時，在彰化縣警察局一樓中庭公開拍賣 26 個名牌包，包括愛馬仕、香奈兒、迪奧等知名精品，最低起標價僅新台幣 1,000 元。另外同日下午將於員林廳舍辦理不動產聯合拍賣，包括兩架直升機與相關零件，合併拍賣底價下殺至 274 萬 2,000 元。
 

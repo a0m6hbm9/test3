@@ -1,3 +1,13 @@
+### India's space start-ups struggle to lift off commercially
+
+*2026-12-31 18:22*
+
+A growing start-up sector and rising investment have yet to make India a major force in the global space market.
+
+標籤：World
+
+
+---
 ### US: Trump signs aviation safety bill after deadly midair collision
 
 *2026-12-31 16:18*
@@ -45,16 +55,6 @@ The synthesizer is a pop music mainstay that is being celebrated in Germany thro
 A man suspected of posting racist threats on social media shot and killed a 9-year-old Roma girl in western Hungary. Prime Minister Peter Magyar has described the ‌attack as "incomprehensible."
 
 標籤：News
-
-
----
-### India's space start-ups struggle to lift off commercially
-
-*2026-12-31 13:02*
-
-A growing start-up sector and rising investment have yet to make India a major force in the global space market.
-
-標籤：World
 
 
 ---
