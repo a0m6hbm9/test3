@@ -80,7 +80,7 @@ IU将于明年1月4日发行第六张正规专辑《Unknown Person》。（完�
 
 李在明强调称，两极分化是韩国社会面临的最为棘手的难题，明年政府应集中一切力量解决该难题。他指出，政府明年将扩大财政支出100万亿韩元（约合人民币5019亿元），用于提振消费、提供收入补贴、缓解两极分化，以及解决居住、信用评级、工作岗位等问题。他还指示有关部门迅速、有效地执行预算。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123109890001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123109890001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月31日，李在明在青瓦台主持召开今年最后一场首席秘书和辅佐官会议。 韩联社
 

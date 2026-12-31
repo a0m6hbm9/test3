@@ -2276,6 +2276,12 @@ AI不仅能够从多个维度收集客户信息，还具备数据分类、分析
 
 2026年12月31日上午，越南国家银行所公布的越盾对美元的中心汇率为25702。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw3MBbRJSwBk_POM8_ENc1DJpCk1RNfCdzf9gd5gFU7d6Q%2F1.png.webp&q=75"></div>
+
+2026年12月31日星期四 18:59
+
+2026年，越南证券市场留下了多个值得关注的重要发展印记，包括富时罗素（FTSE Russell）正式将越南市场升级为“次级新兴市场”、IPO活动回暖、VN-Index创下历史新高，以及证券交易所重组迈出新步伐等。
+
 標籤：中心汇率、越南外汇、'中心汇率、越南外汇'
 
 

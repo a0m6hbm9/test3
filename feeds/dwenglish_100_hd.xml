@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-31T14:45:00+00:00</updated>
+  <updated>2026-12-31T15:46:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-all-1573-rdf</id>
+    <title>After US airstrikes, an uneasy calm in Havana</title>
+    <updated>2026-12-31T15:46:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The markets are open, cafes are busy, and Havana appears calm. But after US airstrikes, fear hangs over Cuba's capital. Will Trump strike again, or can diplomacy prevent further escalation?
+</p>]]></content>
+    <link href="https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The markets are open, cafes are busy, and Havana appears calm. But after US airstrikes, fear hangs over Cuba's capital. Will Trump strike again, or can diplomacy prevent further escalation?</summary>
+    <category term="World"/>
+    <published>2026-12-31T15:46:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/the-world-celebrates-beethoven-s-bicentennial/a-80278947?maca=en-rss-en-all-1573-rdf</id>
     <title>The world celebrates Beethoven's bicentennial</title>
@@ -207,17 +218,6 @@
     <summary>AI was enabling cyberattacks on an "industrial scale," according to French Prime Minister Sebastien Lecornu. The latest targets were the websites of the French National Assembly and a page on parliamentary elections.</summary>
     <category term="News"/>
     <published>2026-12-31T01:31:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/india-sets-up-commission-to-redraw-country-s-electoral-map/a-80323490?maca=en-rss-en-all-1573-rdf</id>
-    <title>India sets up commission to redraw country's electoral map</title>
-    <updated>2026-12-30T23:19:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The new commission is tasked with a major electoral overhaul that would also expand India's parliament and pave the way for more female lawmakers. But opposition parties fear the move would will benefit the ruling BJP.
-</p>]]></content>
-    <link href="https://www.dw.com/en/india-sets-up-commission-to-redraw-country-s-electoral-map/a-80323490?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The new commission is tasked with a major electoral overhaul that would also expand India's parliament and pave the way for more female lawmakers. But opposition parties fear the move would will benefit the ruling BJP.</summary>
-    <category term="News"/>
-    <published>2026-12-30T23:19:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/germany-sticks-together-says-merz-in-new-year-s-address/a-80321570?maca=en-rss-en-all-1573-rdf</id>

@@ -46,19 +46,19 @@ Oil prices jump more than 6% on the reports that the US president discussed resu
 
 
 ---
+### Mother found dead at Dulwich home helped women flee violence, family say
+
+*2026-12-31 15:45*
+
+Melanie Carew's family say she "always believed in the best of people", after her death on Monday.
+
+
+---
 ### Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way
 
 *2026-12-31 14:55*
 
 A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.
-
-
----
-### England's record-breaking coastal path facing rerouting in battle with sea
-
-*2026-12-31 00:10*
-
-The world's longest managed coastal path is having to be moved inland because of the forces of nature.
 
 
 ---
@@ -150,19 +150,11 @@ The Scottish singer's remarkable recovery from a stroke has given her a new leas
 
 
 ---
-### From Gucci to Lululemon: How a boss's blunder can hurt a business
+### Why has the US banned Chinese cars?
 
-*2026-12-31 12:06*
+*2026-12-31 15:16*
 
-Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.
-
-
----
-### Can the food we eat boost our mood?
-
-*2026-12-31 01:18*
-
-There is a deep connection between our mind and our gut - so could the right foods boost our mental health?
+Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?
 
 
 ---
@@ -171,6 +163,14 @@ There is a deep connection between our mind and our gut - so could the right foo
 *2026-12-31 02:10*
 
 Dr Andrew Scholey, a member of the Alcohol Hangover Research Group, gives his advice on what to eat before a heavy night.
+
+
+---
+### Can the food we eat boost our mood?
+
+*2026-12-31 01:18*
+
+There is a deep connection between our mind and our gut - so could the right foods boost our mental health?
 
 
 ---
@@ -214,11 +214,11 @@ Police say the teenager was being chased by a beat officer on a bicycle.
 
 
 ---
-### Al Jazeera cameraman killed in drone strike on hotel in Sudan
+### Google Maps waterfall joke got 'a bit out of hand'
 
-*2026-12-31 10:52*
+*2026-12-31 15:08*
 
-Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.
+Google is investigating reviews and photos of the so-called waterfall in Levenshulme.
 
 
 ---
@@ -262,19 +262,27 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
-### A fairy-tale comedy about a troll, a ghost and a witch
+### The hidden psychology behind The Traitors' twists and betrayals
 
-*2026-12-25 15:36*
+*2026-12-30 06:00*
 
-They're bad and bold, but clever? Not quite! A girl and a mouse show them what's right
+Professor Hannah Fry goes behind the scenes to reveal the science driving every dramatic curveball
 
 
 ---
-### A story of joy, release and love in the face of Parkinson's disease
+### Jason Manford hosts a spectacular celebration of musical theatre
 
-*2026-12-29 22:51*
+*2026-11-27 06:00*
 
-Life takes a sudden turn. Two strangers find love and joy while living with Parkinson’s
+It’s a showstopper! Spectacular performances and a previously unseen treat from Les Mis
+
+
+---
+### Paul Mescal and Denzel Washington star in Ridley Scott’s epic sequel
+
+*2026-12-11 23:18*
+
+A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome’s glory
 
 
 ---

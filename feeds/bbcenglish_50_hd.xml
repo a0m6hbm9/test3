@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-31T14:55:56+00:00</updated>
+  <updated>2026-12-31T15:45:42+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -71,6 +71,16 @@
     <published>2026-12-31T12:33:17+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqvggpd251g3o</id>
+    <title>Mother found dead at Dulwich home helped women flee violence, family say</title>
+    <updated>2026-12-31T15:45:42+00:00</updated>
+    <content type="html"><![CDATA[<p>Melanie Carew's family say she "always believed in the best of people", after her death on Monday.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqvggpd251g3o"/>
+    <summary>Melanie Carew's family say she "always believed in the best of people", after her death on Monday.</summary>
+    <published>2026-12-31T15:45:42+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo</id>
     <title>Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way</title>
     <updated>2026-12-31T14:55:56+00:00</updated>
@@ -79,16 +89,6 @@
     <link href="https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"/>
     <summary>A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.</summary>
     <published>2026-12-31T14:55:56+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmkggw51egl3o</id>
-    <title>England's record-breaking coastal path facing rerouting in battle with sea</title>
-    <updated>2026-12-31T00:10:50+00:00</updated>
-    <content type="html"><![CDATA[<p>The world's longest managed coastal path is having to be moved inland because of the forces of nature.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmkggw51egl3o"/>
-    <summary>The world's longest managed coastal path is having to be moved inland because of the forces of nature.</summary>
-    <published>2026-12-31T00:10:50+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo</id>
@@ -201,24 +201,14 @@
     <published>2026-12-31T06:03:37+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cvj66889373do</id>
-    <title>From Gucci to Lululemon: How a boss's blunder can hurt a business</title>
-    <updated>2026-12-31T12:06:55+00:00</updated>
-    <content type="html"><![CDATA[<p>Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.
+    <id>https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o</id>
+    <title>Why has the US banned Chinese cars?</title>
+    <updated>2026-12-31T15:16:36+00:00</updated>
+    <content type="html"><![CDATA[<p>Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cvj66889373do"/>
-    <summary>Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.</summary>
-    <published>2026-12-31T12:06:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cwddd7l337pqo</id>
-    <title>Can the food we eat boost our mood?</title>
-    <updated>2026-12-31T01:18:06+00:00</updated>
-    <content type="html"><![CDATA[<p>There is a deep connection between our mind and our gut - so could the right foods boost our mental health?
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwddd7l337pqo"/>
-    <summary>There is a deep connection between our mind and our gut - so could the right foods boost our mental health?</summary>
-    <published>2026-12-31T01:18:06+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o"/>
+    <summary>Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?</summary>
+    <published>2026-12-31T15:16:36+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq23jm3lde5vo</id>
@@ -229,6 +219,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cq23jm3lde5vo"/>
     <summary>Dr Andrew Scholey, a member of the Alcohol Hangover Research Group, gives his advice on what to eat before a heavy night.</summary>
     <published>2026-12-31T02:10:25+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cwddd7l337pqo</id>
+    <title>Can the food we eat boost our mood?</title>
+    <updated>2026-12-31T01:18:06+00:00</updated>
+    <content type="html"><![CDATA[<p>There is a deep connection between our mind and our gut - so could the right foods boost our mental health?
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cwddd7l337pqo"/>
+    <summary>There is a deep connection between our mind and our gut - so could the right foods boost our mental health?</summary>
+    <published>2026-12-31T01:18:06+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6n839e57d0no</id>
@@ -281,14 +281,14 @@
     <published>2026-12-31T11:49:13+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o</id>
-    <title>Al Jazeera cameraman killed in drone strike on hotel in Sudan</title>
-    <updated>2026-12-31T10:52:37+00:00</updated>
-    <content type="html"><![CDATA[<p>Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.
+    <id>https://www.bbc.co.uk/news/articles/c3j44n4r9v7jo</id>
+    <title>Google Maps waterfall joke got 'a bit out of hand'</title>
+    <updated>2026-12-31T15:08:20+00:00</updated>
+    <content type="html"><![CDATA[<p>Google is investigating reviews and photos of the so-called waterfall in Levenshulme.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o"/>
-    <summary>Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.</summary>
-    <published>2026-12-31T10:52:37+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c3j44n4r9v7jo"/>
+    <summary>Google is investigating reviews and photos of the so-called waterfall in Levenshulme.</summary>
+    <published>2026-12-31T15:08:20+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo</id>
@@ -341,24 +341,34 @@
     <published>2025-04-30T14:04:28+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/iplayer/episode/m0033nbk</id>
-    <title>A fairy-tale comedy about a troll, a ghost and a witch</title>
-    <updated>2026-12-25T15:36:40+00:00</updated>
-    <content type="html"><![CDATA[<p>They're bad and bold, but clever? Not quite! A girl and a mouse show them what's right
+    <id>https://www.bbc.co.uk/iplayer/episode/m0035ykc</id>
+    <title>The hidden psychology behind The Traitors' twists and betrayals</title>
+    <updated>2026-12-30T06:00:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Professor Hannah Fry goes behind the scenes to reveal the science driving every dramatic curveball
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/iplayer/episode/m0033nbk"/>
-    <summary>They're bad and bold, but clever? Not quite! A girl and a mouse show them what's right</summary>
-    <published>2026-12-25T15:36:40+00:00</published>
+    <link href="https://www.bbc.co.uk/iplayer/episode/m0035ykc"/>
+    <summary>Professor Hannah Fry goes behind the scenes to reveal the science driving every dramatic curveball</summary>
+    <published>2026-12-30T06:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/iplayer/episode/m0033ncc</id>
-    <title>A story of joy, release and love in the face of Parkinson's disease</title>
-    <updated>2026-12-29T22:51:30+00:00</updated>
-    <content type="html"><![CDATA[<p>Life takes a sudden turn. Two strangers find love and joy while living with Parkinson’s
+    <id>https://www.bbc.co.uk/iplayer/episode/m0033hk0</id>
+    <title>Jason Manford hosts a spectacular celebration of musical theatre</title>
+    <updated>2026-11-27T06:00:00+00:00</updated>
+    <content type="html"><![CDATA[<p>It’s a showstopper! Spectacular performances and a previously unseen treat from Les Mis
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/iplayer/episode/m0033ncc"/>
-    <summary>Life takes a sudden turn. Two strangers find love and joy while living with Parkinson’s</summary>
-    <published>2026-12-29T22:51:30+00:00</published>
+    <link href="https://www.bbc.co.uk/iplayer/episode/m0033hk0"/>
+    <summary>It’s a showstopper! Spectacular performances and a previously unseen treat from Les Mis</summary>
+    <published>2026-11-27T06:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/iplayer/episode/m00359jb</id>
+    <title>Paul Mescal and Denzel Washington star in Ridley Scott’s epic sequel</title>
+    <updated>2026-12-11T23:18:20+00:00</updated>
+    <content type="html"><![CDATA[<p>A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome’s glory
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/iplayer/episode/m00359jb"/>
+    <summary>A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome’s glory</summary>
+    <published>2026-12-11T23:18:20+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o</id>

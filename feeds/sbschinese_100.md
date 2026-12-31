@@ -10,7 +10,7 @@ Woolworths 聲明中表示，貨品供應逐步改善，近日銷售額受到的
 
 Published 31 December 2026 1:12 pm
 
-Updated 13 hrs ago, 1:24 pm
+Updated 14 hrs ago, 1:24 pm
 
 Woolworths 於 2026 年 12 月初遭受網絡攻擊，暫停網上購物服務外，內部訂貨、庫存管理及供應鏈系統亦受影響，導致多個州份分店營運陷入混亂。
 
@@ -130,7 +130,7 @@ Updated 1 day ago, 6:56 pm
 
 Published 30 December 2026 1:30 pm
 
-Updated 1 day ago, 2:14 pm
+Updated 2 days ago, 2:14 pm
 
 根據澳洲貿易救濟委員會 (Australian Trade Remedies Commission, ATRC) 公布調查結果，相關中國鋼網以低於正常價格出口澳洲，對本地生產同類產品企業造成實質損害，包括令本地產品價格受壓、市場佔有率下降及企業利潤減少。
 

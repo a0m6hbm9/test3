@@ -1,3 +1,77 @@
+### 網傳帖文稱「新冠疫苗接種者七種主要癌症風險增加」錯誤解讀相關研究
+
+*2026-12-31 15:55｜kayue*
+
+網上流傳「意大利和韓國超過870萬人研究顯示，新冠疫苗接種者7種主要癌症風險增加」的說法，實際上錯誤解讀了有關研究，亦忽略了研究限制。
+
+2026年12月11日，Facebook專頁「偏見書房」發佈帖文，宣稱「新冠『疫苗』是人類史上最大的致癌暴露源之一」，並指「Nicolas引用義大利和韓國超過八百七十萬人的研究稱新冠疫苗接種者七種主要癌症風險增加」，惟帖文加上引號，也沒有提供說法出處或任何資料來源。帖文獲得3,578個表情反應、778個留言及764次分享。 [1]
+
+同日較早時間，Threads用戶「Zoe Freeman」發佈相同帖文。該用戶轉發另一用戶「Dowson Tu」於2026年8月19日發佈的帖文，後者附上一段影片。對比兩則帖文，可見「Zoe Freeman」只是加了首句「打過毒針的人，必要排毒解毒！」，其餘字句相同。 [2,3]
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FFacebook-------------.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FThreads-sunshineinlovewithnepal.png&q=75"></div>
+
+圖1-2：Facebook專頁「偏見書房」及Threads用戶「Zoe Freeman」帖文截圖。
+
+「Dowson Tu」發佈的影片中顯示發言者為侯沙爾（Nicolas Hulscher，片中譯作尼古拉斯·胡爾舍），他在影片中宣稱兩項分別來自意大利及韓國、合計涉及超過870萬人的研究顯示，接種2019 冠狀病毒病疫苗（COVID-19，片中譯作新冠疫苗）者「罹患七種主要癌症的風險增加」。侯沙爾的名字是「Nicolas」，其發言亦與上述帖文相符。
+
+侯沙爾所屬機構為麥卡洛基金會（McCullough Foundation），由麥卡洛（Peter A. McCullough）創辦。[4,5]包括Factcheck Lab在內的多家事實查核機構的查核報告顯示，侯沙爾和麥卡洛過往均曾發佈一些涉及醫療健康的錯誤或誤導訊息。 [6-10]
+
+在Google搜尋「Nicolas Hulscher Italy Korea 8.7 million」，可找到侯沙爾的X帳戶在2025年10月7日曾發佈類似內容，宣稱乳癌、膀胱癌、肺癌、前列腺癌、甲狀腺癌、胃癌以及大腸直腸癌七項癌症病例在接種COVID-19疫苗後增加 [11] ，並在其帖文下貼出兩篇文章的連結，宣稱兩項研究發現COVID-19疫苗增加多項癌症風險。 [12]
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FX-NicHulscher-1.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FX-NicHulscher-2.png&q=75"></div>
+
+圖3-4：X用戶「Nicolas Hulscher, MPH」帖文截圖。
+
+點擊連結可見，兩篇文章均由侯沙爾撰寫，分別發佈於2025年8月31日及2025年9月28日。 [13,14] 兩篇文章分別提到來自意大利及韓國的觀察研究，前者涉及逾29.6萬人，後者涉及近841萬人，合計超過870萬人，與網傳帖文及侯沙爾上述發言符合。 [15,16]
+
+第一項研究透過官方資料庫，分析意大利佩斯卡拉省（Pescara province）共29.6萬名11歲或以上居民的數據，比較未接種、接種最少一劑及最少三劑COVID-19疫苗的居民之死亡及因癌症住院比例，再按性別、年齡、感染SARS-CoV-2（引起COVID-19的病毒）記錄、共病（comorbidities，即同時具有的疾病或症狀，如高血壓、心血管疾病和糖尿病等）等數據，推算接種疫苗者的經調整風險比（adjusted hazards ratios）。數據收集日期為2021年6月至2023年12月。 [17]
+
+第二項研究使用韓國國民健康保險（Korean National Health Insurance）的數據庫，分析2021年至2023年間超過840萬人的數據，包括接種疫苗種類、性別、年齡、SARS-CoV-2感染記錄、保費等級（insurance levels，作為收入的替代指標）及癌症記錄等，再推算出接種COVID-19疫苗者的風險比。 [18]
+
+仔細閱讀兩項研究可發現，侯沙爾以此為理據，宣稱七種癌症的病例在接種疫苗後增加並不嚴謹。
+
+首先，這兩項研究均為觀察研究，不能確立因果關係。 首項研究的作者亦提到研究存在其他限制，例如使用癌症住院數據，未能包含所有癌症病例，以及數據中沒有記錄居民吸煙習慣以作分析等，並表明其發現無可避免屬初步結果（these findings are inevitably preliminary）。 [19]
+
+第二項研究的作者則提到，大多數腫瘤需要超過一年時間形成，而該研究只有一年追蹤期，在評估癌症發生率方面時間較短；另外也無法排除其他可能解釋，例如反向因果關係（reverse causation，此處指潛在症狀或使人傾向接種疫苗）及監測偏誤（surveillance bias，此處指接種者可能進行較多檢查而測出更多病例）。該研究作者同樣表明應審慎解讀其研究結果（cautious interpretation of our findings is warranted）。 [20]
+
+其次，侯沙爾提到的七種癌症屬選擇性解讀兩項研究結果。以下列表顯示他提及的七種癌症（及所有癌症）在兩項研究中推算出的風險比（接種者跟未接種者比較），數字源自首項研究之表三（見圖5）及次項研究之表一（見圖6），其中粗體代表統計上顯著之結果，即p值（p-value）小於0.05。 [21]
+
+從上表可見，根據兩項研究推算的數據，侯沙爾提及的七種癌症當中，全部均未符合「所有風險比大於1，而且統計上顯著」的條件。即使忽略「統計上顯著」這項條件，上表中只有所有癌症、乳癌、大腸直腸癌三行每一欄的風險比均大於1，惟在第二項研究中三個相應的風險比均為1.00至1.01之間。
+
+而在肺癌一行中，更可見三個推算的風險比均小於1，換言之，即使忽略所有研究限制及「統計上顯著」這項條件，侯沙爾仍然不能引用這兩項研究宣稱疫苗增加肺癌風險。
+
+另一項值得注意之處，在於首項研究中三組（接種最少1劑疫苗及3劑疫苗）統計上顯著的風險比中，均可見接種最少3劑疫苗的風險比較低（見表1首三行）。換言之，有關研究結果未顯示接種更多疫苗增加更多風險，因此不宜直接把有關研究結果詮釋成「接種疫苗會增加癌症風險」。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F2025-8400.t3.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FTable-1.png&q=75"></div>
+
+圖5-6：首項研究之表3及次項研究之表1。
+
+綜合以上資料判斷，侯沙爾引用的兩項研究本身不足以證實疫苗增加症癌風險，而且該兩項研究亦未有一致地顯示疫苗增加他提到的七種癌症的風險。
+
+上述兩項研究過往亦曾被引用作宣稱「COVID-19疫苗致癌」的理據，惟事實查核機構Snopes及Full Fact均指出有關說法錯誤，並提及相關的研究限制，說明該兩項研究不足以作為宣稱「COVID-19疫苗致癌」的理據。 [22,23]
+
+2026年12月，有FB帖文宣稱COVID-19疫苗致癌，並指「Nicolas引用義大利和韓國超過八百七十萬人的研究稱新冠疫苗接種者七種主要癌症風險增加」。
+
+經搜尋，說法源自過往曾發佈錯誤健康資訊的侯沙爾（Nicolas Hulscher），在2025年10月他引用兩項研究宣稱COVID-19疫苗增加七種癌症風險，地點及人數與上述宣稱吻合。
+
+然而該兩項研究均為觀察研究，不能確立因果關係。有關研究作者同樣提到其限制，分別指其發現「無可避免屬初步結果」以及「應審慎解讀」。
+
+侯沙爾宣稱該兩項研究顯示COVID-19疫苗增加七種癌症風險，惟他提到的七種癌症均未符合「兩項研究推算的風險比大於1，而且統計上顯著」的條件，而且兩項研究均沒有顯示疫苗量加肺癌風險。
+
+過往亦曾有人引用該兩項研究作類似宣稱，並被事實查核機構判斷為錯誤。
+
+網傳說法錯誤解讀並誇大有關研究結果，屬錯誤訊息。
+
+標籤：事實查核報告
+
+
+---
 ### 網傳「梁傑財案疑犯家屬發表聲明」影片實為無關事件片段
 
 *2026-12-30 15:51｜更新：2026-12-30 16:45｜kayue*
@@ -5917,85 +5991,3 @@ Would you like me to help you draft a similar post or analyze the specific AI in
 所得之 英文 及 中文 結果與上述回應一致。
 
 標籤：事實查核報告
-
-
----
-### 網傳艾普斯坦文件中「雞肉及人腳塗黑照片」實為經後製創作圖片
-
-*2026-02-15 15:58｜更新：2026-04-03 08:52｜kayue*
-
-網上流傳宣稱為Epstein Files中，有一張雞肉與人腳並置、中間塗黑的圖片，實為經後製的數碼創作，圖片早於網上流傳。
-
-（本文涉及裸露和令人不安之內容，敬請注意。）
-
-2019年7月，美國富商艾普斯坦（Jeffrey Epstein）因未成年人性交易案而被捕，8月於獄中死亡，屍檢結果判定為自殺但疑點重重。 [1] 2026年1月30日，美國政府公開最新一批相關文件，其中包括逾300萬頁文件、18萬張圖像和2000段影片，內容有艾普斯坦與多位知名人士之間的電子郵件，引發全球熱議。 [2]
-
-2026年2月1日，Facebook專頁「香港商報」發佈一段影片，其中顯示一張被黑色 方塊遮蓋的照片，方塊旁物體疑似人類腿部，左右兩邊為雞肉。「香港商報」稱此為美國司法部公佈艾普斯坦案文件中編號為「EFTA01646032」的照片，並指訊息源自「環球網援引外媒報道」。有用戶留言「吃人肉；變態的政客」及「……吃人肉的世界嗎！！？？」等，認為片段顯示吃人場景。 [3]
-
-Facebook用戶「Ng Hok Fai」、「Kok Keong Chong」和「全景」於2026年2月發佈包括相同照片的影像，「Ng Hok Fai」稱「這是橙頭族群的食譜… 人肉大餐」。 [4-6] 以上帖文共獲得1,600個表情反應、275個回應及223次分享。
-
-相同影片在其他社交媒體亦有流傳。X（前稱Twitter）用戶「豫章信使」和「杨凡🇨🇳」於2026年2月1日發佈相同影像，「杨凡🇨🇳」聲稱「这群牲口是真的吃人啊」。 [7,8] 以上帖文獲得613個讚好、142個留言、66次轉發、78次收藏以及約75.6萬次查看。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F1-1.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F3-1.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F4-1.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F5-1.png&q=30"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F6-1.png&q=75"></div>
-
-圖1-6：Facebook專頁「香港商報」、用戶「Ng Hok Fai」、用戶「Kok Keong Chong」、用戶「全景」、X用戶「豫章信使」和「杨凡🇨🇳」帖文截圖。
-
-以上帖文中部分影像右下角可見「2003 Harald Seiwert」的字樣。除Facebook用戶「Ng Hok Fai」帖文圖片來源為X用戶「ADAM」（@AdameMedia）之外，其餘均標註環球網的浮水印或提及源自環球網。瀏覽X用戶「ADAM」發佈於2026年2月1日的相同帖文，其中並未提及來源。 [9]
-
-在抖音用戶「环球网」的過往內容中搜尋可發現發佈於2026年2月1日的相同影片，片中第4秒處顯示美國司法部網站中艾普斯坦檔案庫（Epstein Library）的「第十數據集文件」（Data Set 10 Files）的截圖頁面。 [10]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F7-1.png&q=75"></div><p align="center"><em>圖7：抖音用戶「环球网」影片截圖。</em></p>
-
-使用Google逆向搜尋網傳片段截圖，可發現X用戶「Ahmed Hassan 🇾🇪 أحمد حسن زيد」於2026年2月1日發佈包含相同雞肉圖片的截圖，截圖上方顯示美國司法部網站「justice.gov」一份名為「EFTA01645970」的PDF文檔。 [11]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F8-1.png&q=75"></div><p align="center"><em>圖8：X用戶「Ahmed Hassan 🇾🇪 أحمد حسن زيد」帖文截圖。</em></p>
-
-瀏覽美國司法部網站，可發現與環球網影片中相同的「Data Set 10 Files」頁面。 [12] 由於該數據集中的文檔數量和頁數過多，可點擊任意一份文檔後將連結後綴改為「EFTA01645970.pdf」之後訪問。 [13][a] 透過網頁備份工具Wayback Machine可以訪問該文檔存檔於2026年1月31日的版本，其中第63頁為網傳的雞肉圖片。該PDF檔案中並無其他類似圖片。 [14]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F9-1.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F10-1.png&q=75"></div>
-
-圖9-10：「EFTA01645970.pdf」文件在美國司法部網站和Wayback Machine存檔頁面的截圖。
-
-在Google以關鍵詞「Harald Seiwert chicken」搜尋，可發現圖片分享網站YouPic的用戶「harald.seiwert」發佈於11年前的圖片，其中並無網傳圖片中的黑色方塊。簡介顯示，該圖片為一張名為「雞肉」（Chicken）的照片拼貼，中間是一位模仿雞隻姿勢的模特兒，該作品曾參加了2004年意大利素食協會（Italian Vegetarian Association）舉辦的廣告比賽。 [15] 根據其簡介，該用戶為荷蘭的平面設計師及藝術家。 [16]
-
-從圖中人與雞的大小比例、光源及焦點的分別（注意腳部邊緣與後方的雞肉），可見圖片為合成產生。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F11-1.png&q=75"></div><p align="center"><em>圖11：YouPic用戶「harald.seiwert」圖片截圖。</em></p>
-
-Google搜尋結果中的第4頁可發現Harald Seiwert藝術項目「Cumrades」的網站，使用Wayback Machine可檢視該網站2012年的版本。簡介顯示，「Cumrades」是一組有關男同性戀者的裸體藝術作品，通過篩選模特、拍攝照片再進行後期處理而製成。 [17,18] 點擊年滿18歲的同意按鈕後可瀏覽該項目的所有作品，第一頁即為網傳的雞肉圖片，未有加上黑色方塊，同樣有水印顯示Harald Seiwert的名字，惟位置及年份有別。 [19]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F12-1.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F13.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F14.png&q=75"></div>
-
-圖12-14：Google搜尋結果和Wayback Machine存檔的「Cumrades」網站截圖。
-
-該網站下方附有「Cumrades」項目同名書籍的出版社頁面連結 [20] ，該書在購物網站Amazon亦有售，簡介顯示出版日期為2004年。 [21]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F15.png&q=75"></div><p align="center"><em>圖15：Amazon頁面截圖。</em></p>
-
-由此可見，該圖片為照片拼貼作品，早已在網上流傳，並非食人場景。
-
-孟加拉事實查核機構「Rumor Scanner」於2026年2月發佈事實查核報告，將網傳訊息判定為誤導。報告指出，網傳圖片為藝術家Harald Seiwert創作的數字藝術作品，並非艾普斯坦案中的真實場景。 [22]
-
-2026年2月，網絡流傳一張據稱來自美國政府公佈的艾普斯坦案文件的圖片，圖片中間被黑色方塊遮蓋，左右兩邊為雞肉。有帖文指黑色方塊附近物體疑似為人腿，相關帖文下有用戶質疑為吃人肉的場景。
-
-美國司法部網站發佈的艾普斯坦案相關文件中確實包括網傳圖片 [a] ，但該圖片為藝術家Harald Seiwert於2003年創作的照片拼貼作品，早於網上流傳，並非艾普斯坦案的真實場景。
-
-Harald Seiwert的個人作品集網站顯示，網傳圖片為通過篩選模特、拍攝照片再進行後期處理製成。
-
-a. 查核期間該文件無法存取，Factcheck Lab 於本文發佈後再檢視有關連結，並順利下載有關檔案，故刪去原文「惟結果顯示『找不到頁面』（Page not found）」一句以及摘要和結論部分「曾包括網傳圖片」中的「曾」字。（更新時間：2026-03-09 14:33）
-
-標籤：事實查核報告、更新或更正

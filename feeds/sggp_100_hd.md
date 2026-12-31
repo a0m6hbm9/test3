@@ -640,15 +640,15 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 ---
 ### 胡志明市逾70%巴士使用清洁能源
 
-*2026-12-30 20:03｜更新：2026-12-31 11:04｜进力／越通社*
+*2026-12-30 20:03｜进力／越通社*
 
 胡志明市正大力推进公共客运活动绿色转型。截至目前，本市逾72%的巴士使用清洁能源。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_30%2Fpotal-tp-ho-chi-minh-co-them-7-tuyen-xe-buyt-dien-9254189-5865.jpeg&q=75"></div><p align="center"><em>各位代表举行电动巴士投入运营仪式。</em></p>
 
 上述是胡志明市建设厅副厅长裴和安在12月30日上午举行的7条享受财政补贴线路电动巴士投运发布会上分享的信息。
 
 裴和安副厅长表示，绿色转型是胡志明市一贯的重大主张，迈向经济快速、可持续发展，改善人民生活环境。在该路线图中，公共交通必须走在前列，其中巴士是先行领域之一。目前，胡志明市巴士网络共有182条运营线路，2519辆车辆，其中使用电力和压缩天然气（CNG）的车辆有1832辆，占72.7%。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_30%2Fpotal-tp-ho-chi-minh-co-them-7-tuyen-xe-buyt-dien-9254189-5865.jpeg&q=75"></div><p align="center"><em>各位代表举行电动巴士投入运营仪式。</em></p>
 
 2026年，巴士客运量预计达1亿1900万人次，比2025年增长逾24%。值得关注的是，自胡志明市于2026年7月1日起实施巴士票价100%免费政策以来，免费线路的乘客量同比增长45%。
 

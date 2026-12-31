@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.factchecklab.org/</id>
   <title>Factcheck Lab 事實查核實驗室</title>
-  <updated>2026-12-30T16:00:09+00:00</updated>
+  <updated>2026-12-31T15:55:16+00:00</updated>
   <author>
     <name>Factcheck Lab 事實查核實驗室</name>
   </author>
@@ -10,6 +10,84 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.factchecklab.org.ico</icon>
   <subtitle>Factcheck Lab 事實查核實驗室 自動轉載 ─ 授權：CC BY-ND 4.0</subtitle>
+  <entry>
+    <id>https://www.factchecklab.org/20261231/</id>
+    <title>網傳帖文稱「新冠疫苗接種者七種主要癌症風險增加」錯誤解讀相關研究</title>
+    <updated>2026-12-31T15:55:16+00:00</updated>
+    <author>
+      <name>kayue</name>
+    </author>
+    <content type="html"><![CDATA[<p>網上流傳「意大利和韓國超過870萬人研究顯示，新冠疫苗接種者7種主要癌症風險增加」的說法，實際上錯誤解讀了有關研究，亦忽略了研究限制。
+</p>
+<p>2026年12月11日，Facebook專頁「偏見書房」發佈帖文，宣稱「新冠『疫苗』是人類史上最大的致癌暴露源之一」，並指「Nicolas引用義大利和韓國超過八百七十萬人的研究稱新冠疫苗接種者七種主要癌症風險增加」，惟帖文加上引號，也沒有提供說法出處或任何資料來源。帖文獲得3,578個表情反應、778個留言及764次分享。 [1]
+</p>
+<p>同日較早時間，Threads用戶「Zoe Freeman」發佈相同帖文。該用戶轉發另一用戶「Dowson Tu」於2026年8月19日發佈的帖文，後者附上一段影片。對比兩則帖文，可見「Zoe Freeman」只是加了首句「打過毒針的人，必要排毒解毒！」，其餘字句相同。 [2,3]
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FFacebook-------------.png&q=75"/>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FThreads-sunshineinlovewithnepal.png&q=75"/>
+</p>
+<p>圖1-2：Facebook專頁「偏見書房」及Threads用戶「Zoe Freeman」帖文截圖。
+</p>
+<p>「Dowson Tu」發佈的影片中顯示發言者為侯沙爾（Nicolas Hulscher，片中譯作尼古拉斯·胡爾舍），他在影片中宣稱兩項分別來自意大利及韓國、合計涉及超過870萬人的研究顯示，接種2019 冠狀病毒病疫苗（COVID-19，片中譯作新冠疫苗）者「罹患七種主要癌症的風險增加」。侯沙爾的名字是「Nicolas」，其發言亦與上述帖文相符。
+</p>
+<p>侯沙爾所屬機構為麥卡洛基金會（McCullough Foundation），由麥卡洛（Peter A. McCullough）創辦。[4,5]包括Factcheck Lab在內的多家事實查核機構的查核報告顯示，侯沙爾和麥卡洛過往均曾發佈一些涉及醫療健康的錯誤或誤導訊息。 [6-10]
+</p>
+<p>在Google搜尋「Nicolas Hulscher Italy Korea 8.7 million」，可找到侯沙爾的X帳戶在2025年10月7日曾發佈類似內容，宣稱乳癌、膀胱癌、肺癌、前列腺癌、甲狀腺癌、胃癌以及大腸直腸癌七項癌症病例在接種COVID-19疫苗後增加 [11] ，並在其帖文下貼出兩篇文章的連結，宣稱兩項研究發現COVID-19疫苗增加多項癌症風險。 [12]
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FX-NicHulscher-1.png&q=75"/>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FX-NicHulscher-2.png&q=75"/>
+</p>
+<p>圖3-4：X用戶「Nicolas Hulscher, MPH」帖文截圖。
+</p>
+<p>點擊連結可見，兩篇文章均由侯沙爾撰寫，分別發佈於2025年8月31日及2025年9月28日。 [13,14] 兩篇文章分別提到來自意大利及韓國的觀察研究，前者涉及逾29.6萬人，後者涉及近841萬人，合計超過870萬人，與網傳帖文及侯沙爾上述發言符合。 [15,16]
+</p>
+<p>第一項研究透過官方資料庫，分析意大利佩斯卡拉省（Pescara province）共29.6萬名11歲或以上居民的數據，比較未接種、接種最少一劑及最少三劑COVID-19疫苗的居民之死亡及因癌症住院比例，再按性別、年齡、感染SARS-CoV-2（引起COVID-19的病毒）記錄、共病（comorbidities，即同時具有的疾病或症狀，如高血壓、心血管疾病和糖尿病等）等數據，推算接種疫苗者的經調整風險比（adjusted hazards ratios）。數據收集日期為2021年6月至2023年12月。 [17]
+</p>
+<p>第二項研究使用韓國國民健康保險（Korean National Health Insurance）的數據庫，分析2021年至2023年間超過840萬人的數據，包括接種疫苗種類、性別、年齡、SARS-CoV-2感染記錄、保費等級（insurance levels，作為收入的替代指標）及癌症記錄等，再推算出接種COVID-19疫苗者的風險比。 [18]
+</p>
+<p>仔細閱讀兩項研究可發現，侯沙爾以此為理據，宣稱七種癌症的病例在接種疫苗後增加並不嚴謹。
+</p>
+<p>首先，這兩項研究均為觀察研究，不能確立因果關係。 首項研究的作者亦提到研究存在其他限制，例如使用癌症住院數據，未能包含所有癌症病例，以及數據中沒有記錄居民吸煙習慣以作分析等，並表明其發現無可避免屬初步結果（these findings are inevitably preliminary）。 [19]
+</p>
+<p>第二項研究的作者則提到，大多數腫瘤需要超過一年時間形成，而該研究只有一年追蹤期，在評估癌症發生率方面時間較短；另外也無法排除其他可能解釋，例如反向因果關係（reverse causation，此處指潛在症狀或使人傾向接種疫苗）及監測偏誤（surveillance bias，此處指接種者可能進行較多檢查而測出更多病例）。該研究作者同樣表明應審慎解讀其研究結果（cautious interpretation of our findings is warranted）。 [20]
+</p>
+<p>其次，侯沙爾提到的七種癌症屬選擇性解讀兩項研究結果。以下列表顯示他提及的七種癌症（及所有癌症）在兩項研究中推算出的風險比（接種者跟未接種者比較），數字源自首項研究之表三（見圖5）及次項研究之表一（見圖6），其中粗體代表統計上顯著之結果，即p值（p-value）小於0.05。 [21]
+</p>
+<p>從上表可見，根據兩項研究推算的數據，侯沙爾提及的七種癌症當中，全部均未符合「所有風險比大於1，而且統計上顯著」的條件。即使忽略「統計上顯著」這項條件，上表中只有所有癌症、乳癌、大腸直腸癌三行每一欄的風險比均大於1，惟在第二項研究中三個相應的風險比均為1.00至1.01之間。
+</p>
+<p>而在肺癌一行中，更可見三個推算的風險比均小於1，換言之，即使忽略所有研究限制及「統計上顯著」這項條件，侯沙爾仍然不能引用這兩項研究宣稱疫苗增加肺癌風險。
+</p>
+<p>另一項值得注意之處，在於首項研究中三組（接種最少1劑疫苗及3劑疫苗）統計上顯著的風險比中，均可見接種最少3劑疫苗的風險比較低（見表1首三行）。換言之，有關研究結果未顯示接種更多疫苗增加更多風險，因此不宜直接把有關研究結果詮釋成「接種疫苗會增加癌症風險」。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F2025-8400.t3.png&q=75"/>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FTable-1.png&q=75"/>
+</p>
+<p>圖5-6：首項研究之表3及次項研究之表1。
+</p>
+<p>綜合以上資料判斷，侯沙爾引用的兩項研究本身不足以證實疫苗增加症癌風險，而且該兩項研究亦未有一致地顯示疫苗增加他提到的七種癌症的風險。
+</p>
+<p>上述兩項研究過往亦曾被引用作宣稱「COVID-19疫苗致癌」的理據，惟事實查核機構Snopes及Full Fact均指出有關說法錯誤，並提及相關的研究限制，說明該兩項研究不足以作為宣稱「COVID-19疫苗致癌」的理據。 [22,23]
+</p>
+<p>2026年12月，有FB帖文宣稱COVID-19疫苗致癌，並指「Nicolas引用義大利和韓國超過八百七十萬人的研究稱新冠疫苗接種者七種主要癌症風險增加」。
+</p>
+<p>經搜尋，說法源自過往曾發佈錯誤健康資訊的侯沙爾（Nicolas Hulscher），在2025年10月他引用兩項研究宣稱COVID-19疫苗增加七種癌症風險，地點及人數與上述宣稱吻合。
+</p>
+<p>然而該兩項研究均為觀察研究，不能確立因果關係。有關研究作者同樣提到其限制，分別指其發現「無可避免屬初步結果」以及「應審慎解讀」。
+</p>
+<p>侯沙爾宣稱該兩項研究顯示COVID-19疫苗增加七種癌症風險，惟他提到的七種癌症均未符合「兩項研究推算的風險比大於1，而且統計上顯著」的條件，而且兩項研究均沒有顯示疫苗量加肺癌風險。
+</p>
+<p>過往亦曾有人引用該兩項研究作類似宣稱，並被事實查核機構判斷為錯誤。
+</p>
+<p>網傳說法錯誤解讀並誇大有關研究結果，屬錯誤訊息。
+</p>]]></content>
+    <link href="https://www.factchecklab.org/20261231/"/>
+    <summary>網上流傳「意大利和韓國超過870萬人研究顯示，新冠疫苗接種者7種主要癌症風險增加」的說法，實際上錯誤解讀了有關研究，亦忽略了研究限制。</summary>
+    <category term="事實查核報告"/>
+    <published>2026-12-31T15:55:16+00:00</published>
+  </entry>
   <entry>
     <id>https://www.factchecklab.org/20261230/</id>
     <title>網傳「梁傑財案疑犯家屬發表聲明」影片實為無關事件片段</title>
@@ -1758,7 +1836,7 @@
 </p>
 <p>相似說法亦於X（前稱Twitter）和YouTube傳播。X用戶「找尋歷史腳步-柏」發佈於9月26日的片段獲得310個讚好、138個回應及逾58.5萬次查看。 [4] YouTube頻道「升旗易日報」發佈的影片獲得逾2.3萬次觀看。 [5]
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F1-1.PNG&q=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F1-1.png&q=75"/>
 </p>
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F2-1.png&q=75"/>
 </p>
@@ -3207,67 +3285,5 @@
     <summary>有社交媒體帖文宣稱韓國總統夫人金惠景失禮，理由為一段她跟蒙古總統握手後甩手的影片，惟影片經過剪輯，刪去脈絡，屬誤導內容。</summary>
     <category term="事實查核報告"/>
     <published>2026-07-30T15:19:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.factchecklab.org/20260720/</id>
-    <title>網傳「解放軍擺拍雨中睡覺」影片經後期編輯，原照片並無大雨</title>
-    <updated>2026-12-25T12:27:35.738452+00:00</updated>
-    <author>
-      <name>kayue</name>
-    </author>
-    <content type="html"><![CDATA[<p>2026年7月，社交媒體流傳帖文，宣稱一段影片為解放軍擺拍大雨下睡在路邊。然而該影片經後製，原圖為2021年7月鄭州暴雨救災後的救災照片，原圖並無大雨。
-</p>
-<p>2026年7月上旬，受颱風「美莎克」影響，廣西持續大雨導致嚴重洪澇災害。據當局統計，受災人口超過260萬人，直接經濟損失高達221.8億元人民幣。 [1]
-</p>
-<p>2026年7月15日，Threads用戶「caishuangqi」發佈一段影片，顯示大雨中多名身穿軍裝的人躺在馬路兩側，旁白高聲大叫「抗洪時不見佛祖，救災時不見菩薩。生死關頭，衝在最前面的永遠是我們的子弟兵。你進廟它坐着，你得跪着；進烈士陵園，他們躺着，卻讓你有尊嚴地站着。這話有錯嗎？怎麼就沒人支持？」不過帖文質疑影片造假，指其為「設計場景」，並表示「雨只下鏡頭前的場景而且水龍頭噴的也太不均勻了」。。同日，Threads用戶「chrislov84」用簡體中文發佈相同帖文，並附上相同影片。兩則帖文合計共獲得超過1萬個讚好、1,759則留言、1,936次分享以及超過68萬次觀看。 [2,3]
-</p>
-<p>Instagram上也有流傳相同宣稱及類似影片。Instagram用戶「stan77a」在7月15日發佈帖文，貼出相似的影片，與上述影片分別主要為上方顯示黃底黑字「这雨很有党性」。帖文合計共獲得44個讚好、14則留言以及8次分享。 [4]
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-1---Threads---Caishuangqi-.png&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-2---Threads---chrislov84-.png&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-3---Instagram---stan77a-.png&q=75"/>
-</p>
-<p>圖1-3：Threads用戶「caishuangqi」、「chrislov84」及Instagram用戶「stan77a」帖文截圖。
-</p>
-<p>仔細檢視網傳影片可見，當中存在不合理之處，例如雨水滴到路上積水時沒有出現漣漪，水中的樹影也靜止不動。
-</p>
-<p>上述帖文沒有標註影片資訊來源。在Google逆向搜尋影片截圖，最早可見《大公報》在2021年7月21日鄭州暴雨的報導中有類似照片，標註為「就地休息的抗洪官兵」（見圖4）。 [5]
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-4--------.jpg&q=75"/>
-</p>
-<p align="center"><em>圖4：大公文匯網網頁截圖。</em>
-</p>
-<p>對比該圖片與網傳影片截圖，可發現多個畫面細節相同，包括躺在地上的抗洪部隊成員姿勢、積水位置及地上積水中的樹影等，惟報導配圖中照片中沒有大雨，而且最前方睡覺的人腳邊沒有礦泉水樽（見圖5）。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-5------.jpg&q=75"/>
-</p>
-<p align="center"><em>圖5：《大公報》配圖（左）與網傳影片（右）截圖對比，由Factcheck lab合併。</em>
-</p>
-<p>在百度識圖逆向搜尋影片截圖，可發現類似內容同樣最早於2021年7月21日在網絡流傳，例如2021年7月21日抖音用戶「福派麻椒鸡，」發佈的影片以及微博用戶「周大静同学」發佈的帖文附圖。這些影象都是靜態圖片，而非雨中的影片。 [6,7]
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-6-------.png&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-7-------.png&q=75"/>
-</p>
-<p>圖6-7：抖音用戶「福派麻椒鸡，」影片及微博用戶「周大静同学」帖文截圖。
-</p>
-<p>在抖音逆向搜尋影片截圖，可找到「新华日报交汇点」2021年7月22日發佈的鄭州抗洪救災後影片。影片中出現與上述照片中相同的車與沙包，士兵躺在馬路兩旁休息。影片中沒有降雨，也未見擺拍及人造雨的痕跡。 [8]
-</p>
-<p>綜合以上資料判斷，網傳「解放軍人工造景擺拍雨中睡覺」的影片經後期編輯，以2021年7月鄭州暴雨後的救災照片添加下雨特效後製成。該影片無法作為「解放軍人工造景擺拍雨中睡覺」的證據。
-</p>
-<p>2026年7月上旬，受颱風「美莎克」影響，廣西持續性強降雨，現嚴重洪澇災害，損失嚴重。隨後社交媒體流傳帖文，宣稱一段影片為解放軍擺拍大雨下睡在路邊。
-</p>
-<p>仔細檢視可發現網傳影片中存在不合理之處，例如積水中沒有漣漪、水中樹影靜止不動。
-</p>
-<p>早於2021年7月，網上已流傳相同畫面的照片，圖中為鄭州暴雨救災期間就地休息的抗洪部隊成員，但照片中並沒有大雨。當時另一角度的影片顯示，抗洪部隊成員沒有在大雨中休息。
-</p>
-<p>綜合資料判斷，網傳影片使用鄭州暴雨後的照片，再以後期製作加上大雨特效，影片並非擺拍證據。
-</p>]]></content>
-    <link href="https://www.factchecklab.org/20260720/"/>
-    <summary>2026年7月，社交媒體流傳帖文，宣稱一段影片為解放軍擺拍大雨下睡在路邊。然而該影片經後製，原圖為2021年7月鄭州暴雨救災後的救災照片，原圖並無大雨。</summary>
-    <category term="事實查核報告"/>
-    <published>2026-07-20T12:56:55+00:00</published>
   </entry>
 </feed>

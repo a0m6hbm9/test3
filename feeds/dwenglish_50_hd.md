@@ -1,3 +1,13 @@
+### After US airstrikes, an uneasy calm in Havana
+
+*2026-12-31 15:46*
+
+The markets are open, cafes are busy, and Havana appears calm. But after US airstrikes, fear hangs over Cuba's capital. Will Trump strike again, or can diplomacy prevent further escalation?
+
+標籤：World
+
+
+---
 ### The world celebrates Beethoven's bicentennial
 
 *2026-12-31 14:45*
@@ -173,16 +183,6 @@ Oscar-winning animator Nick Park is famous for the stop-motion shorts and featur
 *2026-12-31 01:31*
 
 AI was enabling cyberattacks on an "industrial scale," according to French Prime Minister Sebastien Lecornu. The latest targets were the websites of the French National Assembly and a page on parliamentary elections.
-
-標籤：News
-
-
----
-### India sets up commission to redraw country's electoral map
-
-*2026-12-30 23:19*
-
-The new commission is tasked with a major electoral overhaul that would also expand India's parliament and pave the way for more female lawmakers. But opposition parties fear the move would will benefit the ruling BJP.
 
 標籤：News
 
