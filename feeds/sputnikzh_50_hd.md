@@ -28,7 +28,7 @@
 
 发言人强调，任何在台湾问题上的越线挑衅都将遭到坚决回应，任何阻挠中国实现统一的图谋都不会得逞。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/01/15/1063750895_0:129:960:513_1920x0_80_0_0_5a3d34abf5a567b66e1afa86140c10bd.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>鲁比奥谈对台军售：卖给你们我们就没有了 - 俄罗斯卫星通讯社, 1920, 24.09.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F01%2F15%2F1063750895_0%3A129%3A960%3A513_1920x0_80_0_0_5a3d34abf5a567b66e1afa86140c10bd.jpg&q=75"></div><p align="center"><em>鲁比奥谈对台军售：卖给你们我们就没有了 - 俄罗斯卫星通讯社, 1920, 24.09.2026</em></p>
 
 標籤：中国、台湾、美国、武器、台独
 
@@ -98,7 +98,7 @@ LiveInternet counter /LiveInternet
 
 毛宁表示，美方违背市场经济规律，泛化国家安全概念，将经贸问题政治化、武器化，中方对此强烈不满，坚决反对。这种保护主义措施损害美国消费者的利益，无助于美国产业发展，破坏全球产供链稳定。中方将坚决维护自身的正当合法权益。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/06/02/1071635357_0:478:2733:1571_1920x0_80_0_0_d7bfabc22af04fdd616d6f76fcd664da.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普签署法案禁中国车进口至2042年 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F06%2F02%2F1071635357_0%3A478%3A2733%3A1571_1920x0_80_0_0_d7bfabc22af04fdd616d6f76fcd664da.jpg&q=75"></div><p align="center"><em>特朗普签署法案禁中国车进口至2042年 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
 
 標籤：中国、美国、中美关系、汽车、贸易
 
@@ -118,7 +118,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Evgeny Pavlov
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/03/05/1070074749_0:160:3072:1888_1920x0_80_0_0_e113669b68a3ef30f71fff0c8ecdbe1c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国公布2027年两会召开时间 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F05%2F1070074749_0%3A160%3A3072%3A1888_1920x0_80_0_0_e113669b68a3ef30f71fff0c8ecdbe1c.jpg&q=75"></div><p align="center"><em>中国公布2027年两会召开时间 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
 
 据央视新闻报道，十四届全国人大常委会第二十六次会议今天表决通过了关于召开十四届全国人大五次会议的决定。根据决定，十四届全国人大五次会议将于2027年3月5日在北京召开。
 
@@ -144,7 +144,7 @@ LiveInternet counter /LiveInternet
 
 德国政府所谓的“五贤人”委员会成立于1963年，负责独立评估国家宏观经济发展，由五位顶尖经济学家组成。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/04/1c/1071001713_0:540:3071:1768_1920x0_80_0_0_5d91775f1de55b43dff95b24230d3404.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>默茨承认德国经济存在问题 - 俄罗斯卫星通讯社, 1920, 25.10.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F04%2F1c%2F1071001713_0%3A540%3A3071%3A1768_1920x0_80_0_0_5d91775f1de55b43dff95b24230d3404.jpg&q=75"></div><p align="center"><em>默茨承认德国经济存在问题 - 俄罗斯卫星通讯社, 1920, 25.10.2026</em></p>
 
 標籤：国际、德国、预算
 
@@ -544,7 +544,7 @@ LiveInternet counter /LiveInternet
 
 “然而，古特雷斯又无法改变安理会的权力结构，也无法强制大国履行停火协议或接受裁决，毕竟真正的政治决定权在，尤其是常任理事国手中。”钱亚旭继续分析称。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/0a/18/1062265496_0:2:3102:1243_1920x0_80_0_0_65822d8e86733c7586655205499cc485.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>联合国秘书长古特雷斯告别纽约联合国总部 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F0a%2F18%2F1062265496_0%3A2%3A3102%3A1243_1920x0_80_0_0_65822d8e86733c7586655205499cc485.jpg&q=75"></div><p align="center"><em>联合国秘书长古特雷斯告别纽约联合国总部 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
 
 钱亚旭强调，古特雷斯的任期是联合国在大国回归、战争常态化、多边机制失灵的大背景下，努力维护《联合国宪章》的十年。
 
@@ -558,7 +558,7 @@ LiveInternet counter /LiveInternet
 
 古特雷斯即将离任之际，他的继任者仍未能产生。根据《联合国宪章》，联合国秘书长经安理会推荐，由联合国大会任命。下一任联合国秘书长遴选于2025年11月启动。安理会从今年7月30日开始已进行10轮意向性投票，但迄今仍未产生推荐人选。当地时间12月23日，第81届联合国大会通过决议，任命凯瑟琳·波拉德为联合国代理秘书长，任期自2027年1月1日起，至2027年2月28日止。决议强调，遴选和任命下一任秘书长的程序将继续进行。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e4/09/16/1032180125_0:410:3073:1639_1920x0_80_0_0_8dd4615f795a80a8c0d581f63037a55b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>消息人士：联合国秘书长新人选未定 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e4%2F09%2F16%2F1032180125_0%3A410%3A3073%3A1639_1920x0_80_0_0_8dd4615f795a80a8c0d581f63037a55b.jpg&q=75"></div><p align="center"><em>消息人士：联合国秘书长新人选未定 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
 
 標籤：评论、联合国、联合国秘书长、安东尼奥•古特雷斯、卸任
 
@@ -758,7 +758,7 @@ LiveInternet counter /LiveInternet
 
 俄罗斯联邦武装力量全面停止炮兵射击，以及导弹部队、航空兵和高精度武器在乌克兰全境的打击。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0b/14/1074269380_0:238:3069:1465_1920x0_80_0_0_9a6c2bd6300bf391339d7827b64df13b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普：期待俄罗斯和乌克兰遵守新年停火 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F14%2F1074269380_0%3A238%3A3069%3A1465_1920x0_80_0_0_9a6c2bd6300bf391339d7827b64df13b.jpg&q=75"></div><p align="center"><em>特朗普：期待俄罗斯和乌克兰遵守新年停火 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
 
 標籤：停火、新年
 
@@ -808,20 +808,6 @@ LiveInternet counter /LiveInternet
 
 
 ---
-### 俄总统助理：普京向特朗普分享自己对解决古巴当前危机可能方案的看法
-
-*2026-12-31 00:54｜更新：2026-12-31 04:23｜俄罗斯卫星通讯社*
-
-俄罗斯卫星通讯社莫斯科12月30日电 俄总统助理乌沙科夫表示，俄罗斯总统普京向美国总统特朗普分享了自己对防止古巴与美国对抗升级的可能解决方案的看法。
-
-12月30日，普京与特朗普进行了2026年的第8次通话。
-
-向记者表示：“俄总统自然谈到了美国对哈瓦那海港发动空袭一事，并阐述了自己的评价。鉴于普京昨天与古巴国家主席通了电话，他向特朗普转达了这位古巴最高领导人米格尔·迪亚斯-卡内尔·贝穆德斯提出的解决方案，并就此分享了自己的看法，旨在防止古巴与美国之间的对抗升级。
-
-標籤：古巴、普京、美国、国际
-
-
----
 ### 特朗普签署法案禁中国车进口至2042年
 
 *2026-12-31 12:41｜俄罗斯卫星通讯社*
@@ -835,6 +821,20 @@ LiveInternet counter /LiveInternet
 此前，中国商务部表示，中方敦促美方尊重市场经济规律，停止泛化国家安全概念，停止将经贸问题政治化、武器化。
 
 標籤：中国、美国、特朗普、法案、汽车、禁令
+
+
+---
+### 俄总统助理：普京向特朗普分享自己对解决古巴当前危机可能方案的看法
+
+*2026-12-31 00:54｜更新：2026-12-31 04:23｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社莫斯科12月30日电 俄总统助理乌沙科夫表示，俄罗斯总统普京向美国总统特朗普分享了自己对防止古巴与美国对抗升级的可能解决方案的看法。
+
+12月30日，普京与特朗普进行了2026年的第8次通话。
+
+向记者表示：“俄总统自然谈到了美国对哈瓦那海港发动空袭一事，并阐述了自己的评价。鉴于普京昨天与古巴国家主席通了电话，他向特朗普转达了这位古巴最高领导人米格尔·迪亚斯-卡内尔·贝穆德斯提出的解决方案，并就此分享了自己的看法，旨在防止古巴与美国之间的对抗升级。
+
+標籤：古巴、普京、美国、国际
 
 
 ---
@@ -852,11 +852,11 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Sergei Guneev
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/0b/0f/1054968590_83:94:1837:1080_1920x0_80_0_0_ca2c19a51bf15fa44bd178f74151e70a.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国国家主席习近平 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F0b%2F0f%2F1054968590_83%3A94%3A1837%3A1080_1920x0_80_0_0_ca2c19a51bf15fa44bd178f74151e70a.png&q=75"></div><p align="center"><em>中国国家主席习近平 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
 
 据新华社报道，中国国家主席习近平将于31日晚7时通过中央广播电视总台和互联网，发表二〇二七年新年贺词。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/1f/1074899874_0:242:2503:1243_1920x0_80_0_0_74f5daf5f2de3fde9f1dd695196fb60a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄总统普京 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1f%2F1074899874_0%3A242%3A2503%3A1243_1920x0_80_0_0_74f5daf5f2de3fde9f1dd695196fb60a.jpg&q=75"></div><p align="center"><em>俄总统普京 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
 
 標籤：中国、习近平、新年、新年贺词
 
@@ -1044,7 +1044,7 @@ LiveInternet counter /LiveInternet
 
 LiveInternet counter /LiveInternet
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/0c/1d/1036871447_0:194:2881:674_1920x0_80_0_0_33e015b6d40549d43cfb032e1f8133fb.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>- 俄罗斯卫星通讯社, 1920</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F0c%2F1d%2F1036871447_0%3A194%3A2881%3A674_1920x0_80_0_0_33e015b6d40549d43cfb032e1f8133fb.jpg&q=75"></div><p align="center"><em>- 俄罗斯卫星通讯社, 1920</em></p>
 
 俄罗斯横跨11个时区，从堪察加半岛到加里宁格勒，各地将陆续迎来2027年。 2026年12月31日, 俄罗斯卫星通讯社
 
@@ -1106,6 +1106,26 @@ LiveInternet counter /LiveInternet
 
 
 ---
+### 中国统计局：12月份中国制造业采购经理指数为49.5% 生产指数为51.2%
+
+*2026-12-31 19:43｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社北京12月31日电 中国国家统计局12月31日发布的数据显示，今年12月份，中国制造业采购经理指数（PMI）为49.5%，生产指数为51.2%。
+
+根据数据，今年12月份，制造业采购经理指数（PMI）为49.5%，比上月上升0.1个百分点，制造业景气水平略有回升。
+
+从企业规模看，大型企业PMI为50.8%，比上月上升1.2个百分点，高于临界点；中、小型企业PMI分别为48.1%和47.0%，比上月下降1.7个和0.8个百分点，低于临界点。
+
+从分类指数看，构成制造业PMI的5个分类指数中，生产指数和供应商配送时间指数高于临界点；新订单指数、原材料库存指数和从业人员指数均低于临界点。
+
+此外，生产指数为51.2%，比上月上升0.7个百分点，表明制造业生产保持扩张。
+
+数据还显示，12月份，非制造业商务活动指数为50.0%，比上月上升0.3个百分点，升至临界点。
+
+標籤：中国、制造业采购经理指数、经济
+
+
+---
 ### 中国商务部将调整对加拿大反歧视措施
 
 *2026-12-31 12:07｜俄罗斯卫星通讯社*
@@ -1142,7 +1162,7 @@ LiveInternet counter /LiveInternet
 
 同日，中国国务院总理李强同俄罗斯总理米舒斯京互致新年贺电。李强表示，在习近平主席和普京总统战略引领下，中俄关系进入更有作为、更快发展的新阶段。中方愿同俄方一道落实好两国元首达成的重要共识，推动中俄关系与合作持续向前发展，更好惠及两国人民。米舒斯京表示，在双方共同努力下，俄中双边贸易额再创历史新高，重大合作项目取得丰硕成果，相信两国合作将迈上更高水平。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/02/0c/1069760318_0:405:3094:1643_1920x0_80_0_0_fb7b9ea96ef81995f6c7149766033559.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>克宫：普京总统向特朗普总统致圣诞贺电 - 俄罗斯卫星通讯社, 1920, 26.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F0c%2F1069760318_0%3A405%3A3094%3A1643_1920x0_80_0_0_4b24715d9a5f687bce354516d95ed147.jpg.webp&q=75"></div><p align="center"><em>克宫：普京总统向特朗普总统致圣诞贺电 - 俄罗斯卫星通讯社, 1920, 26.12.2026</em></p>
 
 標籤：普京、习近平、新年、贺电、中国、俄罗斯
 
@@ -1174,7 +1194,7 @@ LiveInternet counter /LiveInternet
 
 “中沙防务合作丰富了两国全面战略伙伴关系的内涵，使双边合作从单一方向拓展至多个领域。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101741/57/1017415709_0:165:1024:575_1920x0_80_0_0_01351a5b4d4756d711fd16d8228df793.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国国防部建筑群 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101741%2F57%2F1017415709_0%3A165%3A1024%3A575_1920x0_80_0_0_01351a5b4d4756d711fd16d8228df793.jpg&q=75"></div><p align="center"><em>中国国防部建筑群 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
 
 中国国防部：将继续为恢复中东地区和平安宁发挥建设性作用
 
@@ -1290,20 +1310,6 @@ LiveInternet counter /LiveInternet
 
 
 ---
-### 俄专家：中国芯片生产能力对特朗普拒绝签署相关法案产生影响
-
-*2026-12-30 10:28｜俄罗斯卫星通讯社*
-
-俄罗斯东方学家弗拉基米尔·扎哈罗夫在接受卫星通讯社采访时表示，特朗普拒绝签署芯片限制法案的影响因素之一是中国在自主生产芯片方面取得的显著成就。
-
-他表示：“显然，特朗普立场的转变以及签署芯片限制法案，受到了英伟达CEO黄仁勋丑闻、行政监管范围有限以及中国在自主生产芯片方面取得的显著成就的影响。我认为，向台湾提供的140亿美元军事援助，以及由于技术问题导致60架F-16战斗机向台湾延迟交付两年，都将不可避免地影响双边关系的发展。特朗普正在采取策略，试图规避来自亲台的国会及其民主党多数派日益增长的压力。”
-
-12月27日，特朗普拒绝签署芯片限制法案，并称几乎所有先进芯片都产自中国。12月28日，中国外交部重申了一个中国原则。
-
-標籤：特朗普、中国、芯片、法案
-
-
----
 ### 普京2026年与美国代表接触15次
 
 *2026-12-31 14:53｜更新：2026-12-31 15:41｜俄罗斯卫星通讯社*
@@ -1334,13 +1340,13 @@ LiveInternet counter /LiveInternet
 
 © . Dr. Alex H Parker, NASA and the SDSS
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102984/23/1029842342_80:0:1468:781_1920x0_80_0_0_13ed69beb3929d357a0e546f831afe75.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄外交部呼吁各国不要在太空部署武器 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102984%2F23%2F1029842342_80%3A0%3A1468%3A781_1920x0_80_0_0_13ed69beb3929d357a0e546f831afe75.png&q=75"></div><p align="center"><em>俄外交部呼吁各国不要在太空部署武器 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
 
 俄外交部发言人玛丽亚·扎哈罗娃表示，俄罗斯呼吁所有在太空领域具有重要地位的国家承诺不在太空部署武器。
 
 俄外交部网站发布的评论称："俄罗斯作为负责任的大国，呼吁所有在太空领域具有重要地位的国家承担国际法律义务，不在太空部署武器，也不在太空使用或威胁使用武力。"
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101686/40/1016864077_0:368:3079:1600_1920x0_80_0_0_7d779555d4c2205d3503fcf23a96f049.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国拟摧毁太空系统面临的威胁 - 俄罗斯卫星通讯社, 1920, 30.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101686%2F40%2F1016864077_0%3A368%3A3079%3A1600_1920x0_80_0_0_7d779555d4c2205d3503fcf23a96f049.jpg&q=75"></div><p align="center"><em>美国拟摧毁太空系统面临的威胁 - 俄罗斯卫星通讯社, 1920, 30.12.2026</em></p>
 
 標籤：俄罗斯、俄外交部、太空、太空武器
 
@@ -1394,13 +1400,13 @@ LiveInternet counter /LiveInternet
 
 普京, 金正恩, 朝鲜, 俄罗斯, 贺电, 新年
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/08/0d/1066833407_0:69:666:444_1920x0_80_0_0_0a670e79a1ce0bba169f294dc551014e.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F08%2F0d%2F1066833407_0%3A69%3A666%3A444_1920x0_80_0_0_0a670e79a1ce0bba169f294dc551014e.jpg&q=75"></div><p align="center"><em>金正恩 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
 
 据朝中社报道，朝鲜国务委员会委员长金正恩12月30日向俄罗斯联邦总统弗拉基米尔·普京致贺电，向俄罗斯联邦政府和俄罗斯人民致以亲切祝愿和战斗问候，并重申全力支持俄罗斯的立场。
 
 金正恩称：“巩固当前的积极发展趋势，并向新领域逐步加以扩大，我始终最重视同你的战略沟通。我和我国政府要基于朝俄全面战略伙伴关系条约，对你和俄罗斯人民提供坚定政治支持和一切可能的支援的。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/06/13/1059914625_0:0:2924:1171_1920x0_80_0_0_5d4fd78e15e27792f48173c6083cfe84.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京访问朝鲜 - 俄罗斯卫星通讯社, 1920, 30.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F06%2F13%2F1059914625_0%3A0%3A2924%3A1171_1920x0_80_0_0_5d4fd78e15e27792f48173c6083cfe84.jpg&q=75"></div><p align="center"><em>普京访问朝鲜 - 俄罗斯卫星通讯社, 1920, 30.12.2026</em></p>
 
 標籤：普京、金正恩、朝鲜、俄罗斯、贺电、新年
 
@@ -1416,7 +1422,7 @@ LiveInternet counter /LiveInternet
 
 2026-12-31T11:17+0800
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/03/03/1039675869_0:161:3071:1888_1920x0_80_0_0_74fadf17c4724bb21411a2d2edb6a19f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄外交部指出与欧洲就安全问题进行谈判的条件 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F03%2F03%2F1039675869_0%3A161%3A3071%3A1888_1920x0_80_0_0_74fadf17c4724bb21411a2d2edb6a19f.jpg&q=75"></div><p align="center"><em>俄外交部指出与欧洲就安全问题进行谈判的条件 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
 
 俄罗斯外交部副部长亚历山大·格鲁什科在接受卫星通讯社采访时表示，只有当欧洲方面认识到孤立俄罗斯的政策毫无前途时，才可能就欧亚安全架构与欧洲展开建设性对话。
 

@@ -2,7 +2,7 @@
 
 *2026-12-31 13:33*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/6b35ef.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F6b35ef.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月31日，卡巴尔通讯社） 据吉尔吉斯斯坦内阁新闻处消息，内阁总理兼总统办公厅主任阿德尔别克·卡瑟马利耶夫向吉尔吉斯共和国财政部国家海关总署工作人员致以节日祝贺 和海关总署成立35周年。
 
@@ -28,7 +28,7 @@
 
 *2026-12-30 16:37*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/IMG_04_PjRUY0c.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2FIMG_04_PjRUY0c.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月30日，卡巴尔通讯社） 据卡巴尔通讯社报道，在全球地缘政治格局变动和重大经济变革条件下，中亚正引起大国关注。如今，亚洲中心正形成的不再是全球有影响力大国争夺影响力的舞台，而是一个务实中心，能够捍卫自身利益并准备向大国提出自己的条件。这不是普通的外交寒暄，其背后是地区潜力、国家利益保护、过境走廊和数十亿美元投资。
 
@@ -74,7 +74,7 @@ Grandview Institution分析中心分析师阿尔乔姆·汗认为，世界贸易
 
 *2026-12-30 16:27*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/1_XH.2.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F1_XH.2.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月30日，卡巴尔通讯社） 据卡巴尔通讯社报道，即将过去的2026年按东方历法是红火马年。在吉尔吉斯民族中，马传统上被视为速度、力量、自由和不断运动的象征。俗话说“马是人的翅膀”，强调骏马在人生活中的特殊地位。今年国家包括家庭都发生了变化，采取步骤落实许多善举，并为实现既定目标付出努力。卡巴尔通讯社总结即将过去的一年，并介绍新年将有哪些期待。
 
@@ -138,7 +138,7 @@ Grandview Institution分析中心分析师阿尔乔姆·汗认为，世界贸易
 
 *2026-12-30 08:52*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/1798_a.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F1798_a.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月29日，卡巴尔通讯社） 据卡巴尔通讯社报道，在冬季用电增长期，吉尔吉斯斯坦正采取额外措施保障居民用电并降低能源系统负荷。政府为低收入家庭引入货币补偿，限制国家机构用电，与工业企业商定转为夜间工作制，并加强对各地区电力分配的监督。总统萨德尔·扎帕罗夫确定的总体原则是：最大负荷时段应优先保障居民，对居民用户的限制只应在用尽其他可能性之后实施。
 
@@ -290,7 +290,7 @@ Grandview Institution分析中心分析师阿尔乔姆·汗认为，世界贸易
 
 *2026-12-29 16:56*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/9604d4.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F9604d4.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月29日，卡巴尔通讯社） 据卡巴尔通讯社报道，将今天的能源短缺转化为明天的经济机遇。稳定保障中亚电力供应的前景正被积极讨论。位于河流上游的吉尔吉斯斯坦和塔吉克斯坦押注水电，而位于下游的哈萨克斯坦、乌兹别克斯坦和土库曼斯坦则押注煤炭和天然气。同时，该地区向绿色能源转型和建设核电站的意愿增强。各国同时尝试落实联合机制和项目。显然，此类大规模倡议的成功取决于每个国家单独和共同采取的果断步骤。
 
@@ -328,7 +328,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-31 13:21*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/IMG_20_bidajPR.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2FIMG_20_bidajPR.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据比什凯克市政府消息，2026年12月31日至2027年1月1日夜间，比什凯克部分公共交通线路将延长运营时间，大约至凌晨4:00至5:00。
 
@@ -346,7 +346,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-31 13:18*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/94d6b7.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F94d6b7.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据吉尔吉斯斯坦紧急情况部长卡纳特别克·奇内巴耶夫在“第一广播”直播节目中通报，2026年吉尔吉斯斯坦登记356起泥石流事件，比2025年增长2.5倍。
 
@@ -364,7 +364,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-31 13:16*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/webp_6.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fwebp_6.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据吉尔吉斯斯坦地震研究所消息，12月31日05:02，哈萨克斯坦境内靠近吉尔吉斯斯坦边境发生3级地震。
 
@@ -378,7 +378,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-31 13:15*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/38b7a4.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F38b7a4.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月31日，卡巴尔通讯社） 据吉尔吉斯斯坦总统办公厅消息，总统萨德尔·扎帕罗夫签署了吉尔吉斯共和国《关于修改〈吉尔吉斯共和国生态鉴定法〉的法律》。
 
@@ -412,7 +412,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-31 13:10*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/981984.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F981984.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据奥什市政府消息，奥什市“玛纳斯-阿塔”辖区举行了更新后的第2家庭医生组大楼——奥什市第2家庭医学中心分部的启用仪式。
 
@@ -430,7 +430,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-31 13:06*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/images_lzuogaU.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimages_lzuogaU.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月31日，卡巴尔通讯社） 据卡巴尔通讯社报道，吉尔吉斯共和国最高议会2026年12月30日三读通过了法案，规定收紧对代孕的法律监管并限制向外国公民提供相关服务。
 
@@ -452,7 +452,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-31 13:04*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/WhatsA_LjZGehk.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2FWhatsA_LjZGehk.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据卡巴尔通讯社报道，吉尔吉斯斯坦国家监狱执行局获移交47台新汽车运输和专用设备。交接仪式于12月31日举行，内阁总理阿德尔别克·卡瑟马利耶夫参加。
 
@@ -472,7 +472,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-31 08:48*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/WhatsA_6RMESvx.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2FWhatsA_6RMESvx.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据比什凯克市政府消息，市政府向市政部门移交了11辆公务车和14台专用设备。此外，市政检查局和土地使用监督局的20名员工获得了各5万索姆的现金证书。
 
@@ -496,7 +496,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-31 08:46*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/4184.2.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F4184.2.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月30日，卡巴尔通讯社） 据吉尔吉斯斯坦卫生部消息，新年节日期间，全国医疗机构将不间断提供急救和紧急医疗救助。
 
@@ -516,7 +516,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-31 08:44*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/IMG__r_Ld6ueqj.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2FIMG__r_Ld6ueqj.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据卡巴尔通讯社报道，奥什大型企业使用柴油发电机满足自身电力需求，帮助降低共同能源系统负荷。能源部第一副部长库尔桑特别克·奥穆尔别科夫通报了这一情况。
 
@@ -534,7 +534,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-28 09:22*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/530558.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F530558.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月27日，卡巴尔通讯社） 据卡巴尔通讯社报道，吉尔吉斯斯坦总统萨德尔·扎帕罗夫就代孕问题表态，指出必须检查法律遵守情况、查明许可证发放情况并弄清有多少儿童被非法运往国外。他在社交媒体上向同胞发表的讲话中作出上述表示。总统还通报，总检察长因对法律执行监督不力受到训诫。
 
@@ -564,29 +564,11 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 
 ---
-### 库卢巴耶夫参加中亚和中国外长会议
-
-*2026-12-21 17:22*
-
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__KzyFHWA.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
-
-据吉尔吉斯斯坦外交部消息，外交部长热恩别克·库卢巴耶夫12月21日参加了‌在福建泉州举行‌的中国—中亚外长第七次会晤。
-
-（比什凯克，12月21日，卡巴尔通讯社）
-
-据该部消息，会议期间，各代表团团长详细讨论了定于2027年举行的第三次“中亚—中国”峰会的筹备问题，并审议了第二次峰会成果协议的执行情况。双方就中亚国家与中国多领域合作的现状和前景交换了意见，特别关注该格式参与国外交部门的协调互动。
-
-库卢巴耶夫在发言中详细介绍了吉尔吉斯斯坦社会经济发展成就，通报了正在实施的重大投资和基础设施项目，包括“塔姆奇”特别金融投资区和“阿拉套度假区”旅游综合体。他还邀请该格式参与国积极参加将于2027年举行的第二届“比什凯克+25”全球山地峰会。
-
-会议成果是六国外长通过了联合声明。此外，各国外长就“中亚—中国”格式秘书处活动问题签署了一系列决定。
-
-
----
 ### 欧亚经济联盟国家元首在圣彼得堡签署一系列文件
 
 *2026-12-23 08:28*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__uUEzXTv.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__uUEzXTv.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月22日，卡巴尔通讯社） 据吉尔吉斯斯坦总统办公厅消息，12月22日在圣彼得堡举行的最高欧亚经济理事会例行会议成果是签署了一系列文件。
 
@@ -598,7 +580,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-22 17:25*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__VZknLpy.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__VZknLpy.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据卡巴尔通讯社报道，12月23日至25日，吉尔吉斯斯坦山区预计发生雪崩并形成积雪堆。危险预报包括“阿拉套度假区”山地滑雪集群热尔加兰地段以及卡拉科尔—埃尼尔切克公路。
 
@@ -616,7 +598,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-22 17:18*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__Q5gfuDN.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__Q5gfuDN.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月22日，卡巴尔通讯社） 据卡巴尔通讯社报道，吉尔吉斯斯坦经济在年末继续呈现稳定增长。2026年前11个月，国内生产总值增长10.2%，关键发展指标已连续四年保持两位数增长。
 
@@ -650,7 +632,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-22 09:05*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__kEbNTYA.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__kEbNTYA.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据吉尔吉斯斯坦总统办公厅消息，吉尔吉斯斯坦总统萨德尔·扎帕罗夫12月21日参加了在圣彼得堡举行的独联体国家元首传统非正式会晤。
 
@@ -670,7 +652,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-25 09:14*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__iZIt479.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__iZIt479.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据吉尔吉斯斯坦总统萨德尔·扎帕罗夫在社交媒体上发文，总统责成研究将工厂转为夜间工作制以降低高峰用电时段电网负荷的可能性。
 
@@ -688,11 +670,33 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 
 ---
+### 卫生部通报比什凯克发现的22名婴儿状况
+
+*2026-12-29 08:17*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F6b3237_YN8zuT3.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+
+据吉尔吉斯斯坦内阁消息，此前在比什凯克一处私人住宅中发现的22名新生儿中，有4名在医院住院治疗，其余18名儿童在儿童康复和家庭支持中心接受必要照护。
+
+（比什凯克，12月28日，卡巴尔通讯社）
+
+卫生部副部长古尔巴拉·伊舍纳佩索娃在副总理乌兰·马马特卡诺夫主持的公共卫生协调委员会会议上通报了儿童状况信息。
+
+据悉，卫生部已就该问题设立指挥部，执法机关正在开展侦查行动。
+
+会议成果是责成相关国家机关确保对全部22名儿童健康状况和照护条件进行特别监督，采取必要措施保护其生命和健康，并持续监测形势。
+
+需要指出的是，12月25日，在比什凯克一处私人住宅中发现22名五个月以下婴儿。社交媒体传播信息称这些儿童据称由代孕母亲生育。所有儿童已被送至儿童康复和家庭支持中心。
+
+内务部通报了发现的非法安置新生儿和为其办理文件的事实。已就此依据吉尔吉斯共和国刑法第262条刑事立案。
+
+
+---
 ### 吉总统签署关于非法交易红皮书动物责任的法律
 
 *2026-12-30 16:43*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/6846_U.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F6846_U.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据卡巴尔通讯社报道，吉尔吉斯斯坦总统萨德尔·扎帕罗夫签署了吉尔吉斯共和国《关于修改吉尔吉斯共和国部分法规（〈吉尔吉斯共和国刑法典〉、〈吉尔吉斯共和国违法行为法典〉）的法律》。
 
@@ -740,113 +744,79 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 
 ---
-### 最高议会三读通过水烟馆活动监管法案
+### 马马塔利耶夫：第八届最高议会一年通过203部法律和930项决议
 
-*2026-12-24 16:18*
+*2026-12-25 08:46*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__OhFmsIf.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__cZmGkfR.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
-据吉尔吉斯斯坦最高议会新闻处消息，最高议会议员12月24日在议会会议上三读通过了旨在完善水烟馆活动法律监管的法案。
+（比什凯克，12月24日，卡巴尔通讯社） 据吉尔吉斯斯坦最高议会消息，第八届最高议会2026年举行了67次全体会议，通过203部法律和930项决议。议长马尔伦·马马塔利耶夫在最高议会会议上介绍年度工作成果时通报了这一情况。
+
+据他介绍，报告期内议会收到276项法案，其中103项由议员提出。基于议员倡议通过了37部法律。同时9项法案被否决，另有8部法律因总统异议被退回，其中6部达成一致决定，2部被否决。
+
+马马塔利耶夫还指出了一系列社会导向的立法修改。具体而言，自2027年1月1日起，获得“英雄母亲”勋章母亲的月度养老金补贴将从1000索姆提高至5000索姆，涉及30609名母亲。
+
+此外，还通过了考虑消费价格上涨对工资进行指数化、简化儿童普通护照办理以及完善住房保险机制的法律。
+
+在监督活动框架内，议会各委员会听取了国家机81份报告和通报，审议了33部法律和51项决议的执行情况。成立了15个工作组和4个临时议员委员会，举行了4次议会听证会和2次内阁日。
+
+351项议定指示中已执行93项，其余258项正在执行中。
+
+议长强调：“我们今后的任务不是将监督局限于形式化听取报告，而是将这一职能用于评估法律成效、消除发现的问题并检查所采取措施的成果。”
+
+谈到与民众的工作时，他通报，年内议会收到20262份公民诉求，其中4084份为电子形式。
+
+在国际合作领域，议会访问覆盖27个国家，举行了93次国际会晤。在吉尔吉斯斯坦组织了11场高级别国际活动，包括突厥国家议会大会会议。
+
+议长还介绍了议会活动数字化情况。引入了基于人工智能的公众接待室、“E-Parliament”电子文件流转系统以及面向议员的“e-Kenesh”移动应用程序。
+
+据马马塔利耶夫数据，报告期内最高议会官网访问量达530万次，议会社交网络账号总订阅者超过22.3万人。
+
+此外，年内有11663人参观议会。在议长基金工作框架内，向636个案例提供财政援助，包括重病患者和低收入家庭。
+
+发言最后，马马塔利耶夫通报了制定至2031年最高议会发展战略草案的情况。文件规定完善议会的立法、代表和监督职能，引入数字技术和人工智能，并加强社会对话。
+
+据他介绍，议员的主要任务是回报人民信任并继续已开始的工作。
+
+
+---
+### 吉尔吉斯斯坦总理阿德尔别克·卡瑟马利耶夫会见全国优秀学生
+
+*2026-12-24 16:22*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__EzNhfJW.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+
+据吉尔吉斯斯坦内阁消息，内阁总理兼总统办公厅主任阿德尔别克·卡瑟马利耶夫会见了来自吉尔吉斯斯坦各地区以及比什凯克和奥什的学业优秀学生。
 
 （比什凯克，12月24日，卡巴尔通讯社）
 
-该文件由内阁总理提出。财政、预算、企业和竞争发展委员会主席阿尔滕别克·库代别尔季耶夫介绍了法案信息。
+新年前夕，内阁总理向学生赠送礼物，祝贺即将到来的节日，并祝愿他们学业成功。
 
-文件规定对违法行为法典以及许可审批制度法和保护公民健康免受烟草和尼古丁消费后果影响法进行修改。
-
-该法案旨在将水烟馆从经济影子部门中引出、加强国家监管、降低腐败风险并增加共和国预算收入。同时其目标之一是保护公民健康。
-
-此外，最高议会一读通过了关于修改《具有特殊法律制度和地位的“塔姆奇”特别金融投资区法》的法案。
-
-文件规定将“塔姆奇”特别金融投资区机构列入特别金融投资区主体清单。该法案同样由内阁总理提出。
-
-吉议会委员会三读通过《电视与广播法》修正案
+阿德尔别克·卡瑟马利耶夫会见英国贸易代表
 
 
 ---
-### 吉尔吉斯斯坦总统扎帕罗夫祝贺阿利耶夫生日
+### 别克舍夫呼吁卫生部明确对保健品广告的立场
 
-*2026-12-24 08:55*
+*2026-12-24 16:13*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__JTNu0R4.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__Cw8tW1n.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
-据吉尔吉斯斯坦总统办公厅消息，12月23日，吉尔吉斯共和国总统萨德尔·扎帕罗夫与阿塞拜疆共和国总统伊利哈姆·阿利耶夫通电话。
+（比什凯克，12月24日，卡巴尔通讯社） 据吉尔吉斯斯坦最高议会消息，议员达斯坦·别克舍夫在12月24日的议会会议上呼吁卫生部就生物活性添加剂（保健品）及可能对其广告实施的限制形成明确立场。
 
-（比什凯克，12月23日，卡巴尔通讯社）
+讨论中，议员询问卫生部副部长努尔别克·布库耶夫是否存在证实保健品益处或危害的科学研究。
 
-通话开始时，萨德尔·扎帕罗夫祝贺伊利哈姆·阿利耶夫即将到来的65岁生日，祝愿他身体健康、家庭幸福并在国家活动中取得更大成功。
+据副部长介绍，吉尔吉斯斯坦不开展此类研究，因为该国不生产保健品。同时他指出，生产商提交其产品研究结果，这些结果可在公开来源中找到。
 
-他指出伊利哈姆·阿利耶夫在加强双边联系中的特殊作用，强调兄弟国家互动的战略性质。
+别克舍夫质疑此类研究的客观性，指出它们可能带有广告性质。他还关注到，禁止广告不会使添加剂本身消失，其推广可能转入医疗环境。
 
-通话中，两国元首总结了2026年富有成效的合作，指出吉阿关系提升到同盟新水平。
+议员指出，一些医生现在就在向患者推荐保健品，尽管它们不是药品。据他介绍，存在一种风险：实施限制后，公司可能开始通过医务人员推广产品，邀请他们参加会议、研讨会并提供其他服务。
 
-两国元首还讨论了2027年双边合作进一步发展的计划和前景，确定了扩大各方向互动的后续步骤。
+别克舍夫表示：“激进的广告会结束，但会更糟，只是转移到另一部分。医生自己将从事广告。他们本来就在做这个。”
 
-最后，萨德尔·扎帕罗夫祝愿兄弟的阿塞拜疆人民和平、幸福与繁荣。
+努尔别克·布库耶夫同意此类情况确实存在，并表示法律通过后将研究对参与保健品激进广告的医务人员采取措施。
 
-伊利哈姆·阿利耶夫：与吉尔吉斯斯坦的合作已提升至最高水平
-
-萨德尔·扎帕罗夫祝贺沙夫卡特·米尔济约耶夫69岁生日
-
-
----
-### 吉总理卡瑟马利耶夫：国际象棋发展增强国家智力潜力
-
-*2026-12-24 08:29*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__Z6whhgJ.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
-
-（比什凯克，12月23日，卡巴尔通讯社） 据吉尔吉斯斯坦内阁新闻处消息，内阁总理兼总统办公厅主任阿德尔别克·卡瑟马利耶夫参加了吉尔吉斯共和国总统杯国际象棋青少年男女组决赛开幕式。
-
-卡瑟马利耶夫在活动上指出，国际象棋不仅是智力运动，也是培养年轻一代战略思维、分析能力、耐心和责任感的有效工具。
-
-他强调，国内国际象棋发展是国家政策战略方向之一，旨在增强吉尔吉斯斯坦智力潜力。
-
-为此，根据国家元首倡议，通过了《2026—2030年吉尔吉斯共和国国际象棋发展和普及紧急措施》命令。文件规定形成国际象棋发展的系统性基础设施、扩大其可及性并提高儿童和青年对国际象棋的兴趣。在落实命令框架内，成立了国家国际象棋学院和国际象棋发展基金。
-
-卡瑟马利耶夫指出，得益于所采取措施，正在形成统一的国际象棋发展体系，从学校发现少年人才到其专业培训和参加国际比赛。
-
-谈到国家发展战略方向时，内阁总理还涉及国家边界问题解决、经济增长、教育改革、旅游业发展、大型基础设施项目建设 and 能源安全加强。
-
-他强调，如同国际象棋，国家发展需要战略思维、连贯性以及预测每项决策后果的能力。
-
-最后，卡瑟马利耶夫祝愿少年棋手取得好成绩、新成就和胜利，并感谢教练、裁判、家长、体育组织、国家机关和赞助商对国内国际象棋发展的贡献。
-
-他指出：“也许今天出席总统杯决赛的少年棋手中就有未来的世界冠军。为此需要不懈努力并相信自己的力量。”
-
-吉尔吉斯共和国总统杯决赛有来自全国各地区的约500名儿童参加。
-
-
----
-### 卡瑟马利耶夫：巴拉萨贡国立大学新教学楼启用是该大学发展的重要阶段
-
-*2026-12-22 17:14*
-
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__bw3BPY1.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
-
-（比什凯克，12月22日，卡巴尔通讯社） 据吉尔吉斯斯坦内阁消息，吉尔吉斯共和国内阁总理兼总统办公厅主任阿德尔别克·卡瑟马利耶夫参加了茹苏普·巴拉萨贡吉尔吉斯国立大学新16层综合体启用仪式。
-
-据内阁新闻处消息，新楼建于大学原宿舍址上。综合体包括9层学生宿舍，可容纳500多人，以及教室、200个座位的24小时图书馆、50个座位的幼儿园、体育和休息区以及博物馆。
-
-内阁总理在仪式上指出，新综合体不仅为学生学习和生活创造了现代条件，还促进了大学基础设施发展。
-
-卡瑟马利耶夫表示：“我们完全保留了宿舍功能，同时显著改善了学生居住条件。这里在一个综合体内为学习、工作、运动、上幼儿园和休息创造了所有必要条件。该综合体可称为一座小型16层城市。”
-
-建设总造价为13.7982亿索姆，其中5亿索姆为大学自有资金。卡瑟马利耶夫说，这值得特别评价。
-
-内阁总理强调，新教学楼建设是大学发展的重要阶段。据他介绍，巴拉萨贡国立大学上一座教学楼建于1971年，最后一座宿舍建于1992年。过去几十年大学基础设施几乎未更新。
-
-卡瑟马利耶夫还提醒，在总统倡议的跨地区学生流动计划框架内，规定了8000个名额的配额。这项工作框架内计划在五个州以及比什凯克和奥什建设九座新学生宿舍，总容量超过7000个床位。
-
-内阁总理还特别谈到大学在科学发展、创新和经济中的作用。他强调必须加强教育机构、雇主和生产部门之间的联系，支持学生初创企业和科研开发。
-
-卡瑟马利耶夫说：“今天仅有一张文凭是不够的。学生不应只是吸收现成信息的人，而应成为能够创造新知识的人。大楼是条件。而将在其墙内做出哪些科学发现、培养哪些专家——这才是决定大学真正水平的关键。”
-
-他还指出，巴拉萨贡国立大学发展的新阶段不仅应与物质技术基础更新相联系，还应与提高教育质量、引进现代技术和培养符合时代要求的专家相联系。
-
-内阁总理祝贺教师和学生新综合体启用，祝愿大学进一步发展取得成功。
-
-视察大学期间，卡瑟马利耶夫了解了学生学习和生活条件，还参观了展出珍稀书籍的博物馆和图书馆。
+最后，议员强调，卫生部必须就这一问题形成明确立场，不仅基于情绪评价，还应基于科学数据。
 
 
 ---
@@ -854,7 +824,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-31 08:30*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/9665.2.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F9665.2.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据吉尔吉斯斯坦国家体育运动局消息，吉尔吉斯斯坦运动员2026年在国际和共和国比赛包括世界锦标赛和洲际锦标赛中获得1544枚奖牌。
 
@@ -1542,7 +1512,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-08 08:41*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__574RW1l.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__574RW1l.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 ​ 吉尔吉斯斯坦总统萨德尔·扎帕罗夫签署命令，根据本人申请，免去阿扎玛特·卡德拉利耶夫总统办公厅副主任兼总统和内阁决议准备局局长职务。
 
@@ -1558,7 +1528,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-11-23 11:05*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__gripNlc.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__gripNlc.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据吉尔吉斯斯坦紧急情况部消息，扎米尔别克·卡瑟姆别科维奇·纳德尔别科夫被任命为吉尔吉斯共和国紧急情况部新任副部长。
 
@@ -1568,7 +1538,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-28 17:16*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/2141.2.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F2141.2.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据俄罗斯新闻社报道，花样滑冰史上最成功的教练之一塔季扬娜·塔拉索娃于12月27日去世，享年79岁。
 
@@ -1582,7 +1552,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-25 08:37*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__p3OtP1R.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__p3OtP1R.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据UzDaily报道，在邻国能源部门形势严峻背景下，哈萨克斯坦向乌兹别克斯坦派出402节装载汽油、柴油、天然气、凝析油和煤油的车厢。
 
@@ -1602,7 +1572,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-22 08:54*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__1rG1FMA.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__1rG1FMA.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月21日，卡巴尔通讯社） 据卡巴尔通讯社报道，近日中亚国家信息流越来越频繁地报道电网事故、长时间停电和燃气管网压力下降。该地区若干邻国也出现类似困难：供电中断，包括与设备维修和能源设备高负荷有关的中断。如果说大城市局势相对稳定，那么在一些小居民点，居民面临数小时停电。此外，一些地区还报告天然气供应中断。
 
@@ -1644,7 +1614,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 据哈萨克国际通讯社报道，12月15日（周二）国际油价小幅下跌。 具体而言，美国WTI原油价格下跌55美分，跌幅0.71%，至每桶76.97美元。 布伦特原油期货下跌0.11美元，跌幅0.13%，至每桶84.67美元。 跌幅最明显的是俄罗斯乌拉尔原油，价格下跌9.49美元，跌幅12.72%，至每桶65.12美元。
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__3ukPMY7.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__3ukPMY7.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据哈萨克国际通讯社报道，12月15日（周二）国际油价小幅下跌。
 
@@ -1658,11 +1628,29 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 
 ---
+### 库卢巴耶夫参加中亚和中国外长会议
+
+*2026-12-21 17:22*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__KzyFHWA.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+
+据吉尔吉斯斯坦外交部消息，外交部长热恩别克·库卢巴耶夫12月21日参加了‌在福建泉州举行‌的中国—中亚外长第七次会晤。
+
+（比什凯克，12月21日，卡巴尔通讯社）
+
+据该部消息，会议期间，各代表团团长详细讨论了定于2027年举行的第三次“中亚—中国”峰会的筹备问题，并审议了第二次峰会成果协议的执行情况。双方就中亚国家与中国多领域合作的现状和前景交换了意见，特别关注该格式参与国外交部门的协调互动。
+
+库卢巴耶夫在发言中详细介绍了吉尔吉斯斯坦社会经济发展成就，通报了正在实施的重大投资和基础设施项目，包括“塔姆奇”特别金融投资区和“阿拉套度假区”旅游综合体。他还邀请该格式参与国积极参加将于2027年举行的第二届“比什凯克+25”全球山地峰会。
+
+会议成果是六国外长通过了联合声明。此外，各国外长就“中亚—中国”格式秘书处活动问题签署了一系列决定。
+
+
+---
 ### 总统：奥什缆车收入可与“阿拉套度假区”相媲美
 
 *2026-12-21 08:35*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__i07WAYZ.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__i07WAYZ.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据卡巴尔通讯社报道，吉尔吉斯斯坦总统萨德尔·扎帕罗夫在第五届人民库鲁尔台大会上回应代表提出的旅游发展问题时表示，奥什沿阿克-布乌拉河5公里长缆车运营收入可与“阿拉套度假区”收入相媲美。
 
@@ -1682,7 +1670,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-18 08:35*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__FkRUFC6.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__FkRUFC6.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月17日，卡巴尔通讯社） 据卡巴尔通讯社报道，吉尔吉斯斯坦外交部长热恩别克·库卢巴耶夫与抵达吉尔吉斯斯坦进行正式访问的阿曼外交部长巴德尔·阿尔布赛迪会谈中，地区和国际议程现实问题占相当大篇幅。库卢巴耶夫在与媒体代表共同发言时作出上述表示。
 
@@ -1700,7 +1688,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-14 15:39*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__hkQHW17.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__hkQHW17.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据卡巴尔通讯社报道，吉尔吉斯斯坦外交部长热恩别克·库卢巴耶夫在与纳米比亚国际关系与贸易部长塞尔玛·阿希帕拉-穆萨维共同发表的声明中表示，吉尔吉斯斯坦一贯奉行加强与非洲国家合作的政策。
 
@@ -1720,7 +1708,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-11 13:44*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__beZ6YcR.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__beZ6YcR.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据吉尔吉斯斯坦外交部消息，12月10日，外交部长热恩别克·库卢巴耶夫与葡萄牙国务部长兼外交部长保罗·兰热尔通电话。
 
@@ -1738,7 +1726,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-08 10:24*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__0oUUWIT.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__0oUUWIT.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据吉尔吉斯斯坦外交部消息，在日前于比什凯克举行的外交部长热恩别克·库卢巴耶夫与法国外交部中亚与互联互通事务特别代表尼古拉·德布扬·德拉克斯特的会晤中获悉，吉尔吉斯斯坦与法国正在筹备2027年庆祝建交35周年的联合活动。
 
@@ -1758,7 +1746,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-08 08:14*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__J9kdcWU.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__J9kdcWU.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 吉尔吉斯斯坦总统萨德尔·扎帕罗夫签署了吉尔吉斯共和国《关于批准吉尔吉斯共和国内阁与法兰西共和国政府关于建立和运营文化中心的协定（2026年4月16日于巴黎签署）》的法律。该法由最高议会于2026年11月18日通过。
 
@@ -1772,7 +1760,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-02 15:25*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__Df3xz9B.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__Df3xz9B.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据吉尔吉斯斯坦外交部消息，外交部长热恩别克·库卢巴耶夫将于12月3日至4日出席在瑞士卢加诺举行的第33届欧洲安全与合作组织（欧安组织）外交部长理事会会议。
 
@@ -1786,7 +1774,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-11-30 19:21*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__7LCNz2M.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__7LCNz2M.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=70"></div>
 
 据吉尔吉斯斯坦国家边防局消息，吉乌边境正在安装新的界标，其涂层使用寿命为10年。相关工作在贾拉拉巴德州阿拉-布卡区塔什-阿雷克地区继续进行。
 
@@ -1806,7 +1794,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-11-25 16:33*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__IJJnI2W.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__IJJnI2W.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，11月25日，卡巴尔通讯社） 吉尔吉斯共和国总统萨德尔·扎帕罗夫11月25日接受了联合王国驻吉尔吉斯斯坦大使文森特·索莱尔·杜卡尔递交的国书。
 
@@ -1838,7 +1826,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-11-25 11:43*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__Z3bV4AI.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__Z3bV4AI.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据吉尔吉斯斯坦内务部消息，内务部长乌兰·尼亚兹别科夫会见了乌兹别克斯坦驻吉尔吉斯斯坦大使赛义迪克拉姆·尼亚兹霍贾耶夫。
 
@@ -1858,7 +1846,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-11-19 16:28*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__ZKBBN9t.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__ZKBBN9t.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据吉尔吉斯斯坦外交部消息，11月19日，外交部长热恩别克·库卢巴耶夫会见了哈萨克斯坦驻吉尔吉斯斯坦大使阿贝尔卡伊尔·斯卡科夫。
 
@@ -1876,7 +1864,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-11-19 16:27*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__lOefZh3.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__lOefZh3.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据吉尔吉斯斯坦内务部新闻处消息，内务部副部长苏云别克·尼亚兹别科夫会见了蒙古驻吉尔吉斯斯坦大使德姆奇格·特格什扎尔嘎勒。
 
@@ -1896,7 +1884,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-11-13 13:32*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__MV68ais.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__MV68ais.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据吉尔吉斯斯坦外交部消息，吉尔吉斯斯坦驻匈牙利大使埃尔兰·阿贝尔德拉耶夫日前会见了匈牙利副总理兼外交部长阿妮塔·欧尔班。
 
@@ -1918,7 +1906,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-11-09 11:17*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__fUhuB7w.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__fUhuB7w.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 吉尔吉斯斯坦总统萨德尔·扎帕罗夫责成建设部处理托克马克市一名女居民的住房问题。该女子虽已全额支付房款，但自2022年以来一直未能拿到住房。这是国家元首会见托克马克市、楚河区和克明区居民时获悉的。
 
@@ -1934,7 +1922,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-11-05 10:53*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__b06UAGF.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__b06UAGF.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 吉尔吉斯共和国外交部副部长梅德尔·阿巴基罗夫于11月4日会见了抵达吉尔吉斯共和国参加联合国中亚经济体特别方案活动的联合国亚洲及太平洋经济社会委员会执行秘书阿尔米达·阿利沙赫巴纳。吉尔吉斯斯坦外交部发布了这一消息。
 
@@ -1950,7 +1938,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-11-03 17:59*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__L2ivdMH.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__L2ivdMH.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，11月3日，卡巴尔通讯社） 吉尔吉斯斯坦和格鲁吉亚计划在经济、能源、物流、旅游和投资领域加强合作。这一消息是在国家议会议长马尔连·马马塔利耶夫与对吉尔吉斯斯坦进行正式访问的格鲁吉亚议会议长沙尔瓦·帕普阿什维利的会晤中透露的。
 
@@ -1970,7 +1958,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-10-28 12:16*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__SCvd416.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__SCvd416.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据吉尔吉斯斯坦外交部发布的消息，吉尔吉斯斯坦外交部讨论了中国国家主席对吉进行国事访问和吉担任上海合作组织轮值主席国的成果。
 
@@ -1990,7 +1978,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-10-23 14:45*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__BnbCF0Q.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__BnbCF0Q.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 在撒马尔罕世界峰会框架内，吉尔吉斯斯坦劳动、社会保障与移民部与乌兹别克斯坦总统下属国家社会保障署签署了社会领域合作备忘录。
 
@@ -2006,7 +1994,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-10-23 14:44*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__FPDdWlX.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__FPDdWlX.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，10月23日，卡巴尔通讯社） 10月22日，吉尔吉斯斯坦外交部长热恩别克·库鲁巴耶夫在巴统会见了格鲁吉亚副总理兼外交部长玛卡·博乔里什维利。
 
@@ -2026,7 +2014,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-10-23 14:31*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__UKXExRP.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__UKXExRP.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 吉尔吉斯斯坦外交部长热恩别克·库鲁巴耶夫10月22日抵达巴统市进行工作访问，出席“中亚—格鲁吉亚”外长首次会晤。
 
@@ -2044,7 +2032,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-10-15 09:22*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__E1Jlk37.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__E1Jlk37.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 吉尔吉斯斯坦外交部第一副部长阿塞因·伊萨耶夫会见了奥地利联邦国防部秘书长阿诺尔德·卡梅尔。
 
@@ -2070,7 +2058,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-10-12 09:07*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__7qBKnRL.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__7qBKnRL.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 吉尔吉斯斯坦外交部强烈谴责针对沙特阿拉伯利雅得哈立德国王国际机场的袭击。袭击造成了人员死亡，平民受伤。该部门呼吁各方保持克制，停止采取可能导致中东局势进一步不稳定的行动。
 
@@ -2090,7 +2078,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-10-08 12:18*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__J84v09e.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__J84v09e.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 10月7日，吉尔吉斯斯坦外交部代表团在土库曼巴希市参加了中亚国家及阿塞拜疆共和国外交部长会议。
 
@@ -2106,7 +2094,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-10-02 17:13*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/23820.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F23820.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，10月2日，卡巴尔通讯社）吉尔吉斯斯坦常驻联合国代表阿亚兹·巴耶托夫向联合国秘书长安东尼奥·古特雷斯递交国书。吉尔吉斯斯坦外交部对此进行了通报。
 
@@ -2122,7 +2110,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-15 15:32*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__tZQz69I.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__tZQz69I.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月15日，卡巴尔通讯社） 2026多彩贵州·第十九届中国原生态国际摄影大展于12月14日在吉尔吉斯斯坦比什凯克国立大学启动海外巡展，向当地观众展示中国贵州省的自然风光、文化底蕴与日常生活。
 
@@ -2142,7 +2130,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-15 14:04*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__Y43miSE.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__Y43miSE.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据吉尔吉斯斯坦文化、信息和青年政策部消息，12月14日，国家青年剧院“乌丘尔”舞台上首演了根据法国作家安托万·德·圣埃克苏佩里同名作品改编的《小王子》。
 
@@ -2162,7 +2150,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-15 08:50*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__GCtPnOD.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__GCtPnOD.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据吉尔吉斯斯坦文化、信息和青年政策部消息，12月13日，比什凯克举行了钦吉斯·艾特玛托夫奖章颁发仪式。
 
@@ -2184,7 +2172,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-14 15:13*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__iyijDF7.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__iyijDF7.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月14日，卡巴尔通讯社） 据吉尔吉斯斯坦电影工作者联盟消息，首届吉尔吉斯国家电影节于12月12日至15日在比什凯克举行。
 
@@ -2208,7 +2196,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-14 13:51*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__pv9x1w0.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__pv9x1w0.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据吉尔吉斯斯坦文化、信息和青年政策部消息，比什凯克举行了向伟大吉尔吉斯作家钦吉斯·艾特马托夫纪念碑献花仪式。活动旨在纪念12月12日的国家文学日。
 
@@ -2224,7 +2212,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-11 14:37*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__mWWprqJ.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__mWWprqJ.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月11日，卡巴尔通讯社） 据俄罗斯国立赫尔岑师范大学新闻处消息，吉尔吉斯斯坦作家钦吉斯·艾特玛托夫中心在圣彼得堡俄罗斯国立赫尔岑师范大学揭幕。
 
@@ -2246,7 +2234,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-11 14:32*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__W3yAf5X.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__W3yAf5X.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月11日，卡巴尔通讯社） 据吉尔吉斯斯坦文化、信息和青年政策部消息，加帕尔·艾季耶夫吉尔吉斯国家造型艺术博物馆宣布举办“橱柜里的博物馆”在线展览竞赛，吉尔吉斯斯坦民众可借此讲述家中珍藏的独特物品。
 
@@ -2268,7 +2256,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-07 18:14*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__Oqn06ya.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__Oqn06ya.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 吉尔吉斯斯坦文化部消息，2026年12月5日，俄罗斯莫斯科全俄展览中心（ВДНХ）园区内的吉尔吉斯斯坦展馆举行了《玛纳斯》史诗日纪念活动。
 
@@ -2284,7 +2272,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-07 17:46*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__cMHCpuA.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__cMHCpuA.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 吉尔吉斯斯坦总统萨德尔·扎帕罗夫签署了《吉尔吉斯共和国内阁与法兰西共和国政府关于设立和运营文化中心的协议》批准法。该协议于2026年4月16日在巴黎签署，吉尔吉斯斯坦议会（最高议会）于2026年11月18日通过了该法律。
 
@@ -2298,7 +2286,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-04 15:16*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__89YbBT9.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__89YbBT9.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月4日，卡巴尔通讯社） 吉尔吉斯共和国国务秘书阿尔斯兰·科伊奇耶夫在“玛纳斯史诗日”国家活动上表示，《玛纳斯》史诗反映了吉尔吉斯斯坦人民的历史记忆、精神价值观和争取维护独立的斗争。
 
@@ -2320,7 +2308,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-01 15:19*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__1tMbRGP.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__1tMbRGP.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据比什凯克市政府消息，比什凯克体育运动、旅游和青年工作局已启动首都文化旅游设施数字化工作。
 
@@ -2340,7 +2328,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-11-30 19:37*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/27796.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F27796.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 新年前夕，阿·马尔德巴耶夫吉尔吉斯斯坦国家学术歌剧与芭蕾舞剧院将上演备受期待的彼得·柴可夫斯基经典芭蕾舞剧《胡桃夹子》。
 
@@ -2358,7 +2346,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-11-30 19:35*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/27793.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F27793.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，11月30日，卡巴尔通讯社） 12月13日和20日，比什凯克将面向儿童及家庭观众免费放映四部伊朗动画电影。影片将以俄语播放，放映地点为恰·艾特玛托夫电影之家。
 
@@ -2384,7 +2372,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-11-27 11:01*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__Fho4hKt.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__Fho4hKt.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据吉尔吉斯斯坦文化、信息和青年政策部消息，吉尔吉斯斯坦拍摄了体育题材剧情喜剧剧集《顶级联队》（Топ Юнайтед），讲述足球和一支青少年球队的故事。
 
@@ -2406,7 +2394,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-11-26 14:48*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__1Peed3K.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__1Peed3K.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，11月26日，卡巴尔通讯社） 据卡拉科尔民间工匠组织“托尔戈奈阿帕”负责人达米拉·阿卜德别科娃在“农业中的女性：从成就到新机遇”全国论坛期间向卡巴尔通讯社介绍，该组织用牦牛毛制作绳索、用羊毛制作毡制品和毡房装饰品，近期还启动了一家羊毛加工厂。
 
@@ -2428,7 +2416,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-11-24 11:40*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__fwzjxji.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__fwzjxji.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据吉尔吉斯斯坦文化、信息和青年政策部消息，“吉尔吉斯斯坦文化之家”民族文化展在伊斯坦布尔开幕，向参观者介绍吉尔吉斯斯坦人民的历史、传统和文化遗产。
 

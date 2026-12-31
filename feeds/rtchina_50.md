@@ -1,3 +1,17 @@
+### 中方回应特朗普签署法案禁止中国汽车进入美国市场
+
+*2026-12-31 20:10*
+
+12月31日，中国外交部发言人毛宁主持例行记者会。有记者提问，据彭博社援引知情人士报道，美国总统特朗普已于周三签署了《联网汽车安全法案》，该法案将禁止中国汽车进入美国市场。外交部对此有何评论？
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b3645facaa8c061b20848dd.jpg&q=75"></div><p align="center"><em>中方回应特朗普签署法案禁止中国汽车进入美国市场</em></p>
+
+毛宁表示，美方违背市场经济规律，泛化国家安全概念，将经贸问题政治化、武器化，中方对此强烈不满，坚决反对。
+
+毛宁指出，这种保护主义措施，损害美国消费者的利益，无助于美国产业发展，破坏全球产供链稳定。中方将坚决维护自身的正当合法权益。
+
+
+---
 ### 普京特朗普通电话
 
 *2026-12-30 22:25*
@@ -49,24 +63,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b34e4502a0b80727b0a334e.jpg&q=75"></div><p align="center"><em>古巴外长：联合国安理会谴责美国侵略行径</em></p>
 
 帕里利亚指出，“会议对美国针对我国所实施的无理、非法且卑劣的军事侵略行径进行了强烈谴责。美国的这一举动已构成了对和平与安全的严重威胁”。
-
-
----
-### 俄中反对安理会声明涉埃塞俄比亚表述
-
-*2026-12-30 18:56*
-
-俄罗斯和中国反对在联合国安理会声明中加入有关埃塞俄比亚领土曾被用作苏丹叛军“快速支援部队”向苏丹东部发动进攻的据点的表述。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b34e202d915a6a809020011.jpg&q=75"></div><p align="center"><em>俄中反对安理会声明涉埃塞俄比亚表述</em></p>
-
-12月29日，据《苏丹论坛报》援引外交消息人士的话报道，俄罗斯和中国阻止了联合国安理会通过一份声明。该声明原定在12月28日举行的紧急会议后发布。俄中两国代表团反对英国和利比里亚起草的文件中的第一段内容，该段包含上述指控。
-
-12月25日，苏丹军方声称，已击退从埃塞俄比亚境内发动的“快速支援部队”攻势。此次袭击发生在苏丹东部的加达里夫州。据苏丹方面称，约有5000名武装人员参与了此次行动，并得到了埃塞俄比亚空军的直接支持。
-
-在此背景下，苏丹国家安全与国防委员会于12月27日宣布将埃塞俄比亚定性为“侵略国”。
-
-埃塞俄比亚政府否认支持“快速支援部队”的指控，并强调在苏丹冲突中始终保持中立。此外，埃塞俄比亚国家情报与安全局局长雷德万·侯赛因表示，近几个月来，苏丹军方曾多次使用无人机袭击埃塞俄比亚境内的军事和民用设施。
 
 
 ---
@@ -258,13 +254,27 @@
 
 
 ---
+### 罗马教皇呼吁美古展开对话 尊重国家主权
+
+*2026-12-31 20:12*
+
+当地时间12月30日，罗马教皇利奥十四世呼吁美国和古巴进行紧急对话，敦促双方将古巴人民的福祉置于首位。此前，美国对古巴发动了空袭，古巴宣布与美国断交。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b36469962d5e5da9a0dba34.jpg&q=75"></div><p align="center"><em>罗马教皇呼吁美古展开对话 尊重国家主权</em></p>
+
+利奥十四世表示：“我正密切关注来自古巴的消息，并深感担忧。美国和古巴当局必须立即展开真诚且建设性的对话，避免采取任何可能进一步恶化古巴人民处境的行动，他们原本就已因严重的经济危机而饱受考验。”
+
+利奥十四世还补充道：“（美古双方）必须克服各种形式的暴力，开辟一条对话与和平的道路，同时充分尊重（古巴）人民的尊严、人权、公民自由以及国家主权。”
+
+
+---
 ### 波兰试探俄罗斯的红线，北约会为波兰撑腰吗？
 
 *2026-12-31 12:00*
 
 2026年12月初，欧洲政治议程再次出现有关北约国家——尤其是波兰——是否可以在乌克兰领空击落俄罗斯导弹和无人机的讨论。乍看之下，这一想法在华沙和基辅看来似乎是保护边境地区和波兰领土的合理途径，但在实践中却面临严格的国际法规范、防空系统短缺，以及西方各国首都对与莫斯科发生直接对抗的恐惧。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b33c866dddcf75a8c0d329d.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>波兰试探俄罗斯的红线，北约会为波兰撑腰吗？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b33c866dddcf75a8c0d329d.jpeg&q=75"></div><p align="center"><em>波兰试探俄罗斯的红线，北约会为波兰撑腰吗？</em></p>
 
 有关在乌克兰西部地区上空建立波兰防空“保护伞”的讨论早在2024年就已经开始。波兰与乌克兰签署的双边安全协议尤其曾笼统地提及这一问题。然而，由于美国上一届政府的强烈反对，以及布鲁塞尔方面持怀疑态度，这一倡议始终未能付诸实践。
 
@@ -314,7 +324,7 @@
 
 在塞尔维亚 12月27日提前举行的总统选举中，由“学生再次获胜”公民团体推举的候选人获胜。该政党在一波又一波反腐败抗议浪潮后，于10月上台执政。理论上，院士、化学教授拉多米尔·萨伊契奇的胜选，本应标志着塞尔维亚政治过渡的完成、武契奇时代落幕。但到目前为止，塞尔维亚的“换脸”看起来并不像是一场真正的体系重构，反而越来越像旧瓶装新酒。在“教授式”的换脸背后，真正的权力杠杆依旧掌握在根深蒂固的国家机器手中；同时该国外交政策持续向欧盟入盟标准靠拢 —— 即便越来越多人意识到，在可预见的未来，塞尔维亚正式加入欧盟仍只是空想。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b3514e1d915a6a809020019.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>塞尔维亚的2026：一切都变了？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b3514e1d915a6a809020019.jpg&q=75"></div><p align="center"><em>塞尔维亚的2026：一切都变了？</em></p>
 
 让此次总统选举真正引人注目的，并非其大体上可预测的结果，而是选举在这样一个背景下展开：老牌建制派人物正四处活动，试图嵌入新的政治格局，保住自身权力。塞尔维亚社会党主席、看守内政部长伊维察·达契奇就是典型例子，他以约8.5%至9.2%的得票率位居第二。
 
@@ -344,13 +354,31 @@
 
 
 ---
+### 俄中反对安理会声明涉埃塞俄比亚表述
+
+*2026-12-30 18:56*
+
+俄罗斯和中国反对在联合国安理会声明中加入有关埃塞俄比亚领土曾被用作苏丹叛军“快速支援部队”向苏丹东部发动进攻的据点的表述。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b34e202d915a6a809020011.jpg&q=75"></div><p align="center"><em>俄中反对安理会声明涉埃塞俄比亚表述</em></p>
+
+12月29日，据《苏丹论坛报》援引外交消息人士的话报道，俄罗斯和中国阻止了联合国安理会通过一份声明。该声明原定在12月28日举行的紧急会议后发布。俄中两国代表团反对英国和利比里亚起草的文件中的第一段内容，该段包含上述指控。
+
+12月25日，苏丹军方声称，已击退从埃塞俄比亚境内发动的“快速支援部队”攻势。此次袭击发生在苏丹东部的加达里夫州。据苏丹方面称，约有5000名武装人员参与了此次行动，并得到了埃塞俄比亚空军的直接支持。
+
+在此背景下，苏丹国家安全与国防委员会于12月27日宣布将埃塞俄比亚定性为“侵略国”。
+
+埃塞俄比亚政府否认支持“快速支援部队”的指控，并强调在苏丹冲突中始终保持中立。此外，埃塞俄比亚国家情报与安全局局长雷德万·侯赛因表示，近几个月来，苏丹军方曾多次使用无人机袭击埃塞俄比亚境内的军事和民用设施。
+
+
+---
 ### 金正恩：朝鲜将继续支持俄方解决乌克兰冲突根源
 
 *2026-12-30 18:48*
 
 据朝中社报道，12月29日，朝鲜最高领导人金正恩在朝鲜民主主义人民共和国第十五届最高人民会议第二次会议上表示，朝鲜将继续向俄罗斯提供全面政治与军事支持，助力俄方消除乌克兰冲突的根源，捍卫国家主权、领土完整与国际公平正义，抵制西方霸权行径，同时履行朝俄《全面战略伙伴关系条约》义务。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b34e0e8a254a7ec550ecc24.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>金正恩：朝鲜将继续支持俄方解决乌克兰冲突根源</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b34e0e8a254a7ec550ecc24.jpg&q=75"></div><p align="center"><em>金正恩：朝鲜将继续支持俄方解决乌克兰冲突根源</em></p>
 
 金正恩同时强调：“和中华人民共和国一样，俄罗斯联邦是我国传统友邦，是朝鲜民主主义人民共和国强大同盟国。”
 
@@ -366,7 +394,7 @@
 
 当地时间12月29日，古巴国家主席迪亚斯-卡内尔在社媒发文表示：“我与俄罗斯联邦总统弗拉基米尔·普京进行了电话交谈。我代表我国人民，对过去几小时内来自这个兄弟国家的各种支持与声援表示感谢。”
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b34e02b341bf1029208e71b.png?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴国家主席感谢俄罗斯的支持与声援</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b34e02b341bf1029208e71b.png&q=75"></div><p align="center"><em>古巴国家主席感谢俄罗斯的支持与声援</em></p>
 
 俄罗斯总统普京与古巴国家主席迪亚斯-卡内尔
 
@@ -380,7 +408,7 @@
 
 二十国集团迈阿密峰会既令人失望，又超出预期。之所以令人失望，是因为人们原本指望由美国总统特朗普主办的公开活动能更具浮华与戏剧色彩；而之所以超出预期，则是因为此次讨论展现出了异乎寻常的透明度与政治分量，其意义无疑远超我们以往对多边会议的认知。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b33c6cec99cc204850c018f.png?w=800&ssl=1&quality=75"></div><p align="center"><em>俄专家：世界正在学习与永久危机共存</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b33c6cec99cc204850c018f.png&q=75"></div><p align="center"><em>俄专家：世界正在学习与永久危机共存</em></p>
 
 不过，峰会现场也出现了一幕外交冷遇。巴西总统卢拉宣布，巴西代表团拒绝签署峰会最终宣言，原因是主办国坚持要求删掉文稿中涉及环境问题与全球不平等的内容。作为G20创始成员的南非，则被完全排除在本次会议之外；巴西对此表达了声援。当然，卢拉这一基于原则的立场也带有相当程度的个人色彩—— 毕竟在近期的巴西大选中，特朗普曾鼎力支持卢拉的竞选对手，并且在对方败选后为其提供庇护。
 
@@ -388,7 +416,7 @@ G20 最初设立的初衷，是在国际经济陷入极度困境时安抚全球�
 
 然而时至今日，危机已不再是孤立的事件，而是演变成了国际事务的常态。心理治疗依然有用，但其作用日益转变为帮助患者适应病症，而非彻底治愈疾病；迈阿密这场峰会，恰恰起到了这样的作用。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b33f433f9523a783200fa39.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b33f433f9523a783200fa39.jpg&q=75"></div><p align="center"><em>美国总统特朗普 Gettyimages.ru</em></p>
 
 自今年2月美国和以色列对伊朗发动打击以来，特朗普越来越难以将自己塑造成一位仁慈的和平缔造者——这是他显然十分享受的角色。因此，那场军事行动的最终结果，或者说“毫无结果”，反倒让外界愈发质疑此举是否明智。
 
@@ -400,7 +428,7 @@ G20 最初设立的初衷，是在国际经济陷入极度困境时安抚全球�
 
 这一转变在欧盟内部引发近乎歇斯底里的反应，只是欧盟领导人正竭力掩饰。但他们已经十分擅长阻挠美方的各项提议。因此，没有太多理由认为美国此次外交努力会比以往更加成功，因为美国尚未证明自己有本事克服乌克兰及其欧洲支持者的联合抵制。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b33f528341bf1029208e718.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b33f528341bf1029208e718.jpg&q=75"></div>
 
 和往常一样，迈阿密峰会的一大焦点是中美元首之间的互动。这是二人本年度第四次会面，以两国关系的性质来看，会面频次相当高。
 
@@ -420,7 +448,7 @@ G20迈阿密峰会从某种意义上说，成为了深圳会晤的扩大版和�
 
 塞尔维亚执政联盟“学生名单”候选人、院士拉多米尔·萨伊奇奇在提前总统选举中获胜。此次选举因亚历山大·武契奇辞职而举行。据选举委员会数据，在几乎全部投票站数据处理完毕后，萨伊奇奇以84.8%的得票率领先。他主张与莫斯科发展“富有成效的关系”，认为反俄制裁可能危及塞尔维亚的能源安全。这位政治家确信，争议问题应通过对话解决。分析人士认为，在新总统任内，塞尔维亚仍将处于俄罗斯与欧盟之间的中间位置，但布鲁塞尔将继续向贝尔格莱德施压，促其与莫斯科断交。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b33d90cd915a6a80902000d.png?w=800&ssl=1&quality=75"></div><p align="center"><em>“介于西方与东方之间”：关于塞尔维亚当选总统</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b33d90cd915a6a80902000d.png&q=75"></div><p align="center"><em>“介于西方与东方之间”：关于塞尔维亚当选总统</em></p>
 
 塞尔维亚执政联盟“学生名单”宣布其候选人、院士拉多米尔·萨伊奇奇在提前总统选举中获胜。此次选举因亚历山大·武契奇辞职而举行。据该国选举委员会初步信息，在几乎全部投票站数据处理完毕后，萨伊奇奇以84.8%的得票率领先。
 
@@ -438,7 +466,7 @@ G20迈阿密峰会从某种意义上说，成为了深圳会晤的扩大版和�
 
 该机构还指出，运动领导人关于不愿忽视国家利益、不准备融入“统一欧洲”的声明，对欧洲官僚来说是一盆冷水。据对外情报局数据，欧盟委员会主席乌尔苏拉·冯德莱恩也对运动争取科索沃和拒绝与俄罗斯断交的意愿感到恼火。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b33d93362d5e5da9a0dba2c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>塞尔维亚总统选举 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b33d93362d5e5da9a0dba2c.jpg&q=75"></div><p align="center"><em>塞尔维亚总统选举 Gettyimages.ru</em></p>
 
 拉多米尔·萨伊奇奇1961年10月31日出生于贝尔格莱德。他在一次采访中说，他的先祖——黑山军官亚历山大·萨伊奇奇曾参加日俄战争，甚至获得过尼古拉二世的奖赏。
 
@@ -450,7 +478,7 @@ G20迈阿密峰会从某种意义上说，成为了深圳会晤的扩大版和�
 
 2012年，萨伊奇奇成为塞尔维亚科学与艺术学院通讯院士，自2018年起为正式院士。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b33d95ca254a7ec550ecc1c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>拉多米尔·萨伊奇奇 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b33d95ca254a7ec550ecc1c.jpg&q=75"></div><p align="center"><em>拉多米尔·萨伊奇奇 Gettyimages.ru</em></p>
 
 2025年6月签署要求武契奇总统辞职的请愿书后，萨伊奇奇继续支持学生的要求和抗议。
 
@@ -468,23 +496,11 @@ G20迈阿密峰会从某种意义上说，成为了深圳会晤的扩大版和�
 
 “这条历史线索让塞尔维亚人感兴趣。他们非常喜欢这位当选总统履历中的这一片段，而他直到不久之前还没有政治经验。”波诺马廖娃在接受RT采访时指出。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b33d9acc99cc204850c0194.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>塞尔维亚执政联盟“学生名单”的标志</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b33d9acc99cc204850c0194.jpg&q=75"></div><p align="center"><em>塞尔维亚执政联盟“学生名单”的标志</em></p>
 
 不过据她所说，塞尔维亚人同样关心萨伊奇奇的政治观点。
 
 “他表明反对反俄制裁的立场并非偶然，因为许多塞尔维亚公民支持的正是这种路线。同时，萨伊奇奇谈到必须加强欧洲一体化。欧盟希望在此背景下促使贝尔格莱德加入对莫斯科的制裁。不过，欧盟所有这些倡议都会被精心包装，说成是让塞尔维亚符合欧洲规范以便随后加入共同体。这在实践中如何结合——是个很大的问题。但显然，欧盟想游说自己的利益。”波诺马廖娃总结道。
-
-
----
-### 普京同古巴国家主席通电话 俄方表达了对古巴的坚定声援
-
-*2026-12-29 23:17*
-
-12月29日，据克里姆林宫网站消息，俄罗斯总统普京同古巴国家主席迪亚斯-卡内尔通电话。
-
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b33ce0d341bf1029208e712.png?w=800&ssl=1&quality=75"></div><p align="center"><em>普京同古巴国家主席通电话 俄方表达了对古巴的坚定声援</em></p>
-
-俄方对美国采取武力行动作出原则性评价：该行动针对一个主权独立的联合国成员国，违反国际法的基本原则与准则；同时俄方表达了对古巴政府以及友好的古巴人民的坚定声援。
 
 
 ---
@@ -1284,7 +1300,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 今年2月26日，伊朗与美国代表团在日内瓦举行新一轮会谈，旨在解决围绕伊朗核计划的冲突。尽管未能达成协议，但伊朗外长和担任调解方的阿曼外交大臣均表示，会谈取得了明显进展，双方同意继续在维也纳进行实质性磋商。但仅仅两天后，美国和以色列军队对伊朗发动打击，造成伊朗大量军政领导人死亡，其中包括伊朗最高领袖，而伊朗外交官正是代表他进行谈判。伊朗坚决抵抗并展开报复，众所周知，随后引发了一场全球性危机，而在十个月后的今天，这场危机仍未解决。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2d2c74d915a6a80901fffa.png?w=800&ssl=1&quality=75"></div><p align="center"><em>当世界不再认同统一的规则时，外交将何去何从？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2d2c74d915a6a80901fffa.png&q=75"></div><p align="center"><em>当世界不再认同统一的规则时，外交将何去何从？</em></p>
 
 在“闪电战”失败后，美国曾多次试图通过外交途径达成解决方案，巴基斯坦是主要沟通渠道，但均无进展。不出所料，双方之间完全缺乏信任被视为谈判破裂的主要原因。
 
@@ -1298,7 +1314,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 毫不奇怪，在这种情况下，冲突只能通过一方的事实上投降才能结束，尽管这并不能保证潜在问题得到解决。但这确实使结果可以被宣布为重大胜利，而国际机构也为这一过程提供了便利。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2d33ac6d6c0ee1730ce7eb.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2d33ac6d6c0ee1730ce7eb.jpg&q=75"></div>
 
 自由国际秩序的危机改变了世界政治的本质，而国际监管机构的衰落，使我们至少倒退了一个世纪。
 
@@ -1314,7 +1330,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 在特朗普私人庄园举行的迈阿密G20峰会，在某种程度上是这场三方会晤的扩大版与复杂版。就目前而言，能取得这样的进展已属不易。沟通渠道已经绕开了那些正式指定的机构，转移到了领导人或其亲信特使之间的私人交往领域。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2d32e48ac629c51d079c1e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>威特科夫和库什纳 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2d32e48ac629c51d079c1e.jpg&q=75"></div><p align="center"><em>威特科夫和库什纳 Gettyimages.ru</em></p>
 
 2026年最受关注的外交进程，是美国总统特使威特科夫和库什纳围绕乌克兰问题展开的穿梭外交，因为它体现了当前局势的全部特征。
 
@@ -1332,7 +1348,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 那么，在21世纪的第二个四分之一世纪里，外交将呈现出怎样的特征呢？
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2d32396f92cef6240562df.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2d32396f92cef6240562df.jpg&q=75"></div>
 
 这要求具备极高的灵活性，在任何时刻都能达成协议的意愿（用特朗普的话说，就是“做成交易”）被置于长期战略之上，因为在实践中，长期战略似乎已经不再奏效。
 
@@ -1352,7 +1368,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 美国谈判代表库什纳表示，美国只会在欧洲解决其与俄罗斯矛盾的情况下，才愿意讨论与乌克兰安全保障相关的问题。他强调，白宫将根据美国国家利益作出最终决定。与此同时，欧洲继续坚持，和平似乎只能按照乌克兰的条件实现，而俄罗斯在地区安全问题上的意见不应被考虑。专家评估认为，华盛顿已不再指望说服，转而采取最后通牒式方法。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2d2c101cf519d1d3018b54.png?w=800&ssl=1&quality=75"></div><p align="center"><em>务实算计：美国为何要求欧盟与俄罗斯达成协议</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2d2c101cf519d1d3018b54.png&q=75"></div><p align="center"><em>务实算计：美国为何要求欧盟与俄罗斯达成协议</em></p>
 
 美国同意只在欧洲与俄罗斯达成协议的前提下讨论对乌克兰的安全保障。美国商人、美国谈判代表团成员贾里德·库什纳对美国政治新闻网（Politico）表示。
 
@@ -1366,7 +1382,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 据Politico指出，特朗普代表的这番评论，是目前“最明确”的指示，说明乌克兰及其欧洲盟友将不得不作出哪些妥协，以争取美国未来的支持。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2d2c3f6f92cef6240562dc.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国谈判代表贾里德·库什纳 AP</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2d2c3f6f92cef6240562dc.jpg&q=75"></div><p align="center"><em>美国谈判代表贾里德·库什纳 AP</em></p>
 
 在这方面，绊脚石仍是一些欧洲官员不愿在与和平解决同步推进的情况下，与俄罗斯就构建地区新安全架构进行对话。
 
@@ -1382,7 +1398,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 “首先，我认为俄罗斯根本不应向我们发号施令，也不应有权决定我们采取某些步骤的顺序。我们在欧盟框架内已经有安全架构。所以我们不需要新的安全架构，”瑞典欧洲事务大臣安娜·滕耶说，“我们需要按照乌克兰的条件实现欧洲和平。”
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2d2c5b4ad5de397b008ae8.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>瑞典欧洲事务大臣安娜·滕耶 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2d2c5b4ad5de397b008ae8.jpg&q=75"></div><p align="center"><em>瑞典欧洲事务大臣安娜·滕耶 Gettyimages.ru</em></p>
 
 类似做法也在欧盟机构内部传播。例如，欧盟委员会官方发言人副手阿丽安娜·波德斯塔表示，任何关于欧洲安全体系的实质性讨论都只能在“乌克兰停火之后”开始。
 
@@ -1402,7 +1418,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 “现在我们听到，未来欧洲安全架构应当不是与俄罗斯一起建立，而是反对俄罗斯……欧洲安全架构只有与俄罗斯一起才能建立——如果那些主张另一种方案的人真的想获得真正稳定有效的架构的话。”这位外交官说。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2d2c81a254a7ec550ecc03.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2d2c81a254a7ec550ecc03.jpg&q=75"></div>
 
 专家在与RT交谈时强调，欧盟和美国在冲突后安排与和平解决问题上的立场差异变得更加明显，原因在于双方解决问题的方式根本不同。
 
@@ -1416,7 +1432,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 “既然欧洲不愿意与俄罗斯达成协议，那就意味着它对稳定、发展以及与其它国家的正常关系不感兴趣。中东国家也可能得出某些结论。既然欧洲人这样对待俄罗斯，那他们为什么会以不同方式对待这些国家？”奥列琴科指出。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2d2ce107e44e4d6a0343dd.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统唐纳德·特朗普和欧盟国家领导人 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2d2ce107e44e4d6a0343dd.jpg&q=75"></div><p align="center"><em>美国总统唐纳德·特朗普和欧盟国家领导人 Gettyimages.ru</em></p>
 
 就此，帕维尔·费尔德曼推测，能够推动欧洲人改变叙事的一个因素，可能是乌克兰周边升级水平的显著提高。
 
@@ -1428,7 +1444,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 *2026-12-24 12:00*
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2be0706f92cef6240562d4.png?w=800&ssl=1&quality=75"></div><p align="center"><em>欧盟对莫斯科的“强硬言辞”：一种可悲的伪外交</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2be0706f92cef6240562d4.png&q=75"></div><p align="center"><em>欧盟对莫斯科的“强硬言辞”：一种可悲的伪外交</em></p>
 
 在迈阿密，弗里德里希·默茨在镜头前大肆作秀，而其他人则忙于处理国家事务和开展对话。政治分析人士娜杰日达·罗曼年科对在美国举行的二十国集团（G20）峰会进行了总结。
 

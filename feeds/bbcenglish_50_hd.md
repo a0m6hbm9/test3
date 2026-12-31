@@ -6,11 +6,11 @@ Also being recognised are Winter Olympians, comedian Sarah Millican, musician Go
 
 
 ---
-### Dozens feared dead after avalanche buries Kashmir village
+### At least 28 dead and dozens missing after avalanche buries Kashmir village
 
-*2026-12-31 10:33*
+*2026-12-31 11:19*
 
-At least 28 people have been killed and more than 60 missing after a massive avalanche struck Kashmir.
+At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.
 
 
 ---
@@ -30,27 +30,27 @@ Following the US airstrikes on Cuba, people on the island worry about what may l
 
 
 ---
+### UK woman trafficked to Epstein ranch, New Mexico investigation alleges
+
+*2026-12-31 10:11*
+
+The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.
+
+
+---
+### Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold
+
+*2026-12-31 11:25*
+
+The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.
+
+
+---
 ### Cold health alert as Storm Eric threatens to bring snow to some parts on New Year's Day
 
 *2026-12-31 04:15*
 
 Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.
-
-
----
-### UK woman trafficked to Epstein ranch, New Mexico investigation alleges
-
-*2026-12-31 10:11*
-
-A new report into pedophile financier Jeffery Epstein's ranch in New Mexico has uncovered Andrew Mountbatten Windsor allegedly visited.
-
-
----
-### The dogs that survived a house of 'horror' and found loving homes
-
-*2026-12-31 00:03*
-
-Ten of the 83 dogs rescued from a house in Tickhill reunited for a special play date in Bawtry.
 
 
 ---
@@ -62,6 +62,14 @@ The world's longest managed coastal path is having to be moved inland because of
 
 
 ---
+### Tour bus crashes in Turkey, killing 23 and injuring 25
+
+*2026-12-31 11:08*
+
+The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.
+
+
+---
 ### Household energy bills forecast to fall in spring - but by just 1%
 
 *2026-12-31 09:21*
@@ -70,19 +78,11 @@ Costs will remain high following a sharp rise in January, energy consultancy Cor
 
 
 ---
-### New year ceasefire between Russia and Ukraine appears to be holding
+### The dogs that survived a house of 'horror' and found loving homes
 
-*2026-12-31 06:49*
+*2026-12-31 00:03*
 
-The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.
-
-
----
-### Tour bus crashes in Turkey, killing 23 and injuring 25
-
-*2026-12-31 06:09*
-
-The bus plunged from a height of 50m in a mountainous region in eastern Turkey, the government says.
+Ten of the 83 dogs rescued from a house in Tickhill reunited for a special play date in Bawtry.
 
 
 ---
@@ -104,7 +104,7 @@ Winter Olympic gold medallists Matt Weston and Tabby Stoecker plus Formula One d
 ---
 ### Swimmer Archie Goodburn says MBE for brain cancer advocacy is 'bittersweet'
 
-*2026-12-30 22:30*
+*2026-12-31 11:04*
 
 The Commonwealth athlete was diagnosed with inoperable brain tumours at the age of 22 and recently made a powerful plea for more research funding.
 
@@ -174,9 +174,25 @@ From trains and supermarkets to GPs and dentists, here's all you need to know ab
 
 
 ---
+### New year flu surge possible in England after Christmas meet-ups, despite fall in cases
+
+*2026-12-31 10:50*
+
+Fewer people were in hospital with flu last week in England but cases could pick up again after the festive celebrations, say experts.
+
+
+---
+### Teen dies and eight in hospital after Dudley car and bus crash
+
+*2026-12-31 11:24*
+
+The 17-year-old driver died, while another teenager and five bus passengers were seriously injured.
+
+
+---
 ### Al Jazeera cameraman killed in drone strike on hotel in Sudan
 
-*2026-12-31 10:21*
+*2026-12-31 10:52*
 
 Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.
 
@@ -206,27 +222,11 @@ Nigel Farage's party wants to abolish the licence fee and stop government plans 
 
 
 ---
-### California's Rose Parade postponed for first time ever over relentless storm
-
-*2026-12-31 02:19*
-
-It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.
-
-
----
 ### 'Tinder' for art: How a Montreal gallery is using swipes to connect collectors and artists
 
 *2026-12-31 01:42*
 
 The tool aims to make buying and commissioning art more accessible, while helping artists reach new audiences.
-
-
----
-### Woolworths says cyber-attack cost the Australian supermarket giant $647m
-
-*2026-12-31 01:52*
-
-The retailer shut down its website earlier this month after hackers gained access to its systems.
 
 
 ---

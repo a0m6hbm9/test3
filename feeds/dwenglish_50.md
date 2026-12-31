@@ -1,3 +1,13 @@
+### Germany news: Revelers and police prep for NYE celebrations
+
+*2026-12-31 10:48*
+
+As millions are expected to party into the new year, German police are wary of potential sporadic violence and are increasing their presence in cities. In Essen, a rare set of triplets was born. Follow DW for more.
+
+標籤：News
+
+
+---
 ### Iran 'loaded, locked' against any renewed US strikes: foreign minister
 
 *2026-12-31 10:23*
@@ -175,16 +185,6 @@ Snapchat's parent company, Snap Inc., will pay up to $500 million to settle a te
 Fans of David Bowie and Beethoven already know that 2027 will be special. Here are some of the noteworthy anniversaries and unusual events for the upcoming year.
 
 標籤：Culture
-
-
----
-### Gucci apologizes for leaked 'cow' comments about customers
-
-*2026-12-30 16:22*
-
-The Italian fashion brand has had to issue an apology after its parent company CEO compared its highest-paying shoppers to milk cows.
-
-標籤：News
 
 
 ---

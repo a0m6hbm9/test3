@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-31T10:33:42+00:00</updated>
+  <updated>2026-12-31T11:25:36+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -22,13 +22,13 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwlyy8dexke3o</id>
-    <title>Dozens feared dead after avalanche buries Kashmir village</title>
-    <updated>2026-12-31T10:33:42+00:00</updated>
-    <content type="html"><![CDATA[<p>At least 28 people have been killed and more than 60 missing after a massive avalanche struck Kashmir.
+    <title>At least 28 dead and dozens missing after avalanche buries Kashmir village</title>
+    <updated>2026-12-31T11:19:18+00:00</updated>
+    <content type="html"><![CDATA[<p>At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cwlyy8dexke3o"/>
-    <summary>At least 28 people have been killed and more than 60 missing after a massive avalanche struck Kashmir.</summary>
-    <published>2026-12-31T10:33:42+00:00</published>
+    <summary>At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.</summary>
+    <published>2026-12-31T11:19:18+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cr622xg3x9z9o</id>
@@ -51,6 +51,26 @@
     <published>2026-12-31T08:35:33+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c39ww88kpjpro</id>
+    <title>UK woman trafficked to Epstein ranch, New Mexico investigation alleges</title>
+    <updated>2026-12-31T10:11:44+00:00</updated>
+    <content type="html"><![CDATA[<p>The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c39ww88kpjpro"/>
+    <summary>The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.</summary>
+    <published>2026-12-31T10:11:44+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo</id>
+    <title>Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold</title>
+    <updated>2026-12-31T11:25:36+00:00</updated>
+    <content type="html"><![CDATA[<p>The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"/>
+    <summary>The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.</summary>
+    <published>2026-12-31T11:25:36+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/weather/articles/c5744kppl7l8o</id>
     <title>Cold health alert as Storm Eric threatens to bring snow to some parts on New Year's Day</title>
     <updated>2026-12-31T04:15:32+00:00</updated>
@@ -59,26 +79,6 @@
     <link href="https://www.bbc.co.uk/weather/articles/c5744kppl7l8o"/>
     <summary>Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.</summary>
     <published>2026-12-31T04:15:32+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c39ww88kpjpro</id>
-    <title>UK woman trafficked to Epstein ranch, New Mexico investigation alleges</title>
-    <updated>2026-12-31T10:11:44+00:00</updated>
-    <content type="html"><![CDATA[<p>A new report into pedophile financier Jeffery Epstein's ranch in New Mexico has uncovered Andrew Mountbatten Windsor allegedly visited.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c39ww88kpjpro"/>
-    <summary>A new report into pedophile financier Jeffery Epstein's ranch in New Mexico has uncovered Andrew Mountbatten Windsor allegedly visited.</summary>
-    <published>2026-12-31T10:11:44+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6lyy4qlpq10o</id>
-    <title>The dogs that survived a house of 'horror' and found loving homes</title>
-    <updated>2026-12-31T00:03:27+00:00</updated>
-    <content type="html"><![CDATA[<p>Ten of the 83 dogs rescued from a house in Tickhill reunited for a special play date in Bawtry.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6lyy4qlpq10o"/>
-    <summary>Ten of the 83 dogs rescued from a house in Tickhill reunited for a special play date in Bawtry.</summary>
-    <published>2026-12-31T00:03:27+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmkggw51egl3o</id>
@@ -91,6 +91,16 @@
     <published>2026-12-31T00:10:50+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cxg55q0zp831o</id>
+    <title>Tour bus crashes in Turkey, killing 23 and injuring 25</title>
+    <updated>2026-12-31T11:08:35+00:00</updated>
+    <content type="html"><![CDATA[<p>The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cxg55q0zp831o"/>
+    <summary>The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.</summary>
+    <published>2026-12-31T11:08:35+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cr1eegddg6ewo</id>
     <title>Household energy bills forecast to fall in spring - but by just 1%</title>
     <updated>2026-12-31T09:21:59+00:00</updated>
@@ -101,24 +111,14 @@
     <published>2026-12-31T09:21:59+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo</id>
-    <title>New year ceasefire between Russia and Ukraine appears to be holding</title>
-    <updated>2026-12-31T06:49:42+00:00</updated>
-    <content type="html"><![CDATA[<p>The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.
+    <id>https://www.bbc.co.uk/news/articles/c6lyy4qlpq10o</id>
+    <title>The dogs that survived a house of 'horror' and found loving homes</title>
+    <updated>2026-12-31T00:03:27+00:00</updated>
+    <content type="html"><![CDATA[<p>Ten of the 83 dogs rescued from a house in Tickhill reunited for a special play date in Bawtry.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"/>
-    <summary>The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.</summary>
-    <published>2026-12-31T06:49:42+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cxg55q0zp831o</id>
-    <title>Tour bus crashes in Turkey, killing 23 and injuring 25</title>
-    <updated>2026-12-31T06:09:41+00:00</updated>
-    <content type="html"><![CDATA[<p>The bus plunged from a height of 50m in a mountainous region in eastern Turkey, the government says.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cxg55q0zp831o"/>
-    <summary>The bus plunged from a height of 50m in a mountainous region in eastern Turkey, the government says.</summary>
-    <published>2026-12-31T06:09:41+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6lyy4qlpq10o"/>
+    <summary>Ten of the 83 dogs rescued from a house in Tickhill reunited for a special play date in Bawtry.</summary>
+    <published>2026-12-31T00:03:27+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo</id>
@@ -143,12 +143,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6lyyryl08zeo</id>
     <title>Swimmer Archie Goodburn says MBE for brain cancer advocacy is 'bittersweet'</title>
-    <updated>2026-12-30T22:30:39+00:00</updated>
+    <updated>2026-12-31T11:04:17+00:00</updated>
     <content type="html"><![CDATA[<p>The Commonwealth athlete was diagnosed with inoperable brain tumours at the age of 22 and recently made a powerful plea for more research funding.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c6lyyryl08zeo"/>
     <summary>The Commonwealth athlete was diagnosed with inoperable brain tumours at the age of 22 and recently made a powerful plea for more research funding.</summary>
-    <published>2026-12-30T22:30:39+00:00</published>
+    <published>2026-12-31T11:04:17+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c4g64e1e5xyo</id>
@@ -231,14 +231,34 @@
     <published>2026-12-30T02:22:06+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqx220kzwj7ro</id>
+    <title>New year flu surge possible in England after Christmas meet-ups, despite fall in cases</title>
+    <updated>2026-12-31T10:50:55+00:00</updated>
+    <content type="html"><![CDATA[<p>Fewer people were in hospital with flu last week in England but cases could pick up again after the festive celebrations, say experts.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqx220kzwj7ro"/>
+    <summary>Fewer people were in hospital with flu last week in England but cases could pick up again after the festive celebrations, say experts.</summary>
+    <published>2026-12-31T10:50:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo</id>
+    <title>Teen dies and eight in hospital after Dudley car and bus crash</title>
+    <updated>2026-12-31T11:24:36+00:00</updated>
+    <content type="html"><![CDATA[<p>The 17-year-old driver died, while another teenager and five bus passengers were seriously injured.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo"/>
+    <summary>The 17-year-old driver died, while another teenager and five bus passengers were seriously injured.</summary>
+    <published>2026-12-31T11:24:36+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o</id>
     <title>Al Jazeera cameraman killed in drone strike on hotel in Sudan</title>
-    <updated>2026-12-31T10:21:51+00:00</updated>
+    <updated>2026-12-31T10:52:37+00:00</updated>
     <content type="html"><![CDATA[<p>Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o"/>
     <summary>Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.</summary>
-    <published>2026-12-31T10:21:51+00:00</published>
+    <published>2026-12-31T10:52:37+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo</id>
@@ -271,16 +291,6 @@
     <published>2026-12-31T08:54:54+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm2kkvd35dldo</id>
-    <title>California's Rose Parade postponed for first time ever over relentless storm</title>
-    <updated>2026-12-31T02:19:56+00:00</updated>
-    <content type="html"><![CDATA[<p>It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm2kkvd35dldo"/>
-    <summary>It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.</summary>
-    <published>2026-12-31T02:19:56+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/videos/crpddqddle68o</id>
     <title>'Tinder' for art: How a Montreal gallery is using swipes to connect collectors and artists</title>
     <updated>2026-12-31T01:42:07+00:00</updated>
@@ -289,16 +299,6 @@
     <link href="https://www.bbc.co.uk/news/videos/crpddqddle68o"/>
     <summary>The tool aims to make buying and commissioning art more accessible, while helping artists reach new audiences.</summary>
     <published>2026-12-31T01:42:07+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm933gg8dwl2o</id>
-    <title>Woolworths says cyber-attack cost the Australian supermarket giant $647m</title>
-    <updated>2026-12-31T01:52:39+00:00</updated>
-    <content type="html"><![CDATA[<p>The retailer shut down its website earlier this month after hackers gained access to its systems.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm933gg8dwl2o"/>
-    <summary>The retailer shut down its website earlier this month after hackers gained access to its systems.</summary>
-    <published>2026-12-31T01:52:39+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c920x27re746o</id>

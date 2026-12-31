@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-31T10:22:18.268000+00:00</updated>
+  <updated>2026-12-31T11:26:45.182000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,39 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/b1faeeh9aq1y</id>
+    <title>⚠️各位高雄人注意⚠️</title>
+    <updated>2026-12-31T11:26:45.182000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>就是元旦‼️高雄將新增2處科技執法
+</p>
+<p>鳳山區青年路二段及文化路口
+</p>
+<p>鳥松區環湖路近文前路口
+</p>
+<p>小心守護荷包🙂‍↕️
+</p>]]></content>
+    <link href="https://cofacts.tw/article/b1faeeh9aq1y"/>
+    <summary>⚠️各位高雄人注意⚠️</summary>
+    <published>2026-12-31T11:26:45.182000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/37d55kt0mzzxc</id>
+    <title>https://www.threads.com/@gtogtowu/post/Dhmy9z6I7Fg?xmt=AQG01o2fiRfE0NcfHt_Ws1KBa…</title>
+    <updated>2026-12-31T10:58:09.794000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.threads.com/@gtogtowu/post/Dhmy9z6I7Fg?xmt=AQG01o2fiRfE0NcfHt_Ws1KBafdo62KBuYSWxtbF6769zteq5zcCF-TlQgtO8QCD8q5pksI&slof=1
+</p>]]></content>
+    <link href="https://cofacts.tw/article/37d55kt0mzzxc"/>
+    <summary><![CDATA[https://www.threads.com/@gtogtowu/post/Dhmy9z6I7Fg?xmt=AQG01o2fiRfE0NcfHt_Ws1KBafdo62KBuYSWxtbF6769zteq5zcCF-TlQgtO8QCD8q5pksI&slof=1]]></summary>
+    <published>2026-12-31T10:58:09.794000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/-zqfy6IBEY7yIwhpNE2m</id>
     <title>遠傳電信</title>
@@ -2136,414 +2169,5 @@
     <link href="https://cofacts.tw/article/h7jx3m2j4lke"/>
     <summary>【你都把台積電送給他了，他為什麼還要為你流血？】</summary>
     <published>2026-12-30T13:31:43.471000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/1xglczxfkfgvh</id>
-    <title>注意了！239款舊筆電存在資安漏洞　華碩：建議停止使用</title>
-    <updated>2026-12-30T13:13:38.434000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>鏡週刊
-</p>
-<p>更新於 2小時前 • 發布於 2小時前 • 鏡週刊 Mirror Media
-</p>
-<p>華碩公告239款舊筆電的觸控板存在資安漏洞。（本刊資料照）
-</p>
-<p>華碩公告239款舊筆電的觸控板存在資安漏洞。（本刊資料照）
-</p>
-<p>廣告（請繼續閱讀本文）
-</p>
-<p>華碩近日公布停用警告！華碩直指，一個觸控板觸控板驅動漏洞，不僅確定不會再修補，還直接表示不建議繼續使用這些受影響的筆電，多達239款含多款常見機種。
-</p>
-<p>華碩（ASUS）近日發布公告，觸控板驅動程式套件裡的「ASGCoInstaller」元件存在漏洞，編號是CVE-2026-137719，風險評分為7.3分（滿分10分），屬於「高」等級，受影響的驅動共有17個版本，目前驅動已經終止支援，因此華碩不會再推出修正版。
-</p>
-<p>華碩公告直指，不建議繼續使用受影響的舊款筆電，此次受影響的多達239款筆電，其中有113款是X開頭的機種，以及諸如主打輕薄的Zenbook、可拆鍵盤的Transformer Book、翻轉筆電與商務筆電。ASGCoInstaller是觸控板驅動的安裝元件，會用到一個一般帳號都能寫入檔案的資料夾。
-</p>
-<p>倘若有心人士只要將動過手腳的檔案放進去，就有機會用Windows的最高權限（SYSTEM）執行，直接掌控整台電腦；一旦成功，電腦裡的資料就可能被讀取、竄改，甚至讓系統無法正常使用。不過該漏洞無法直接從網路遠端攻擊，對方須拿到電腦上的帳號權限才可。
-</p>
-<p>用戶可透過Windows內建的「系統資訊」來查詢，開啟後找到「系統型號」，對照「CVE-2026-137719漏洞紀錄」來確認自己的筆電是否在名單中，同時清單只是列出可能受影響的機型，然而光憑型號並不能判斷電腦是否遭到入侵。
-</p>]]></content>
-    <link href="https://cofacts.tw/article/1xglczxfkfgvh"/>
-    <summary>注意了！239款舊筆電存在資安漏洞　華碩：建議停止使用</summary>
-    <published>2026-12-30T13:13:38.434000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/qm2aqc2t0dkm</id>
-    <title>快檢查你的line，打開主頁，最上面最右邊的圖案（像齒輪）點進去，再點你的帳號，進去以後看你的電話號碼有沒有寫，沒寫就快點寫好，不然，12月31日起，你的lin…</title>
-    <updated>2026-12-30T11:22:05.270000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>快檢查你的line，打開主頁，最上面最右邊的圖案（像齒輪）點進去，再點你的帳號，進去以後看你的電話號碼有沒有寫，沒寫就快點寫好，不然，12月31日起，你的line就會消失，再也找不到了。快點檢查，不會，就叫阿弟回去幫你弄。
-</p>]]></content>
-    <link href="https://cofacts.tw/article/qm2aqc2t0dkm"/>
-    <summary>快檢查你的line，打開主頁，最上面最右邊的圖案（像齒輪）點進去，再點你的帳號，進去以後看你的電話號碼有沒有寫，沒寫就快點寫好，不然，12月31日起，你的line就會消失，再也找不到了。快點檢查，不會，就叫阿弟回去幫你弄。</summary>
-    <published>2026-12-30T11:22:05.270000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/7jqlxqIBEY7yIwhpPEP-</id>
-    <title>A警報!最新 LINE 木馬病毒詐騙</title>
-    <updated>2026-12-30T11:10:47.545000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>看到這個檔名 千萬別點開!
-</p>
-<p>今天
-</p>
-<p>2027年最新稅務審查通
-</p>
-<p>告,請電腦查閱.zip
-</p>
-<p>下載期限:1/4 16:13
-</p>
-<p>檔案大小:650.05 KB
-</p>
-<p>X這是木馬病毒!
-</p>
-<p>A 詐騙手法大拆解:
-</p>
-<p>假冒公務名義
-</p>
-<p>A 特徵:指定「請電腦查閱」!
-</p>
-<p>偽裝成「稅務審查通告」 「審計公文」降低戒心
-</p>
-<p>專攻 Windows 電腦
-</p>
-<p>故意註明「請電腦查閱」,利用手機無法開的藉口
-</p>
-<p>虛擬光碟木馬
-</p>
-<p>解壓後掛載為虛擬光碟機(ISO), 內含惡意執行檔(.exe)
-</p>
-<p>防範與自救指南
-</p>
-<p>※不小心點了/下載了怎麼辦?
-</p>
-<p>手機點開免驚:手機系統無法執行該程式,通常不會中毒,刪除檔案即可!
-</p>
-<p>電腦已下載:千萬不要點開裡面的程式檔!
-</p>
-<p>趕快這樣做:對虛擬光碟機按右鍵→「退出」,並徹底永久刪除ZIP壓縮檔!
-</p>
-<p>,安全掃描:開啟 Windows 安全性進行快速掃描。
-</p>
-<p>【轉發擴散!快傳到群組提醒親友同事
-</p>
-<p>防詐宣導保護資安
-</p>]]></content>
-    <link href="https://cofacts.tw/article/7jqlxqIBEY7yIwhpPEP-"/>
-    <summary>A警報!最新 LINE 木馬病毒詐騙</summary>
-    <published>2026-12-30T11:10:47.545000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/6zqlxqIBEY7yIwhpPEPw</id>
-    <title>LINE 收到稅務審查ZIP檔?</title>
-    <updated>2026-12-30T11:10:47.529000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>4種情況自救指南
-</p>
-<p>01 | 品收到訊息
-</p>
-<p>別下載、別轉傳,打電話向對方確認
-</p>
-<p>02
-</p>
-<p>已下載,還沒開啟
-</p>
-<p>別解壓縮,用防毒軟體掃描並隔離
-</p>
-<p>03
-</p>
-<p>已解壓縮或執行程式
-</p>
-<p>只解壓縮就先停手,別開啟檔案
-</p>
-<p>若已執行,立即斷網並全面掃毒
-</p>
-<p>04 已輸入帳號密碼
-</p>
-<p>改用安全裝置更換所有共用的密碼
-</p>
-<p>已提供銀行資料?立即聯絡銀行並撥 165
-</p>]]></content>
-    <link href="https://cofacts.tw/article/6zqlxqIBEY7yIwhpPEPw"/>
-    <summary>LINE 收到稅務審查ZIP檔?</summary>
-    <published>2026-12-30T11:10:47.529000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/1DqcxqIBEY7yIwhpnkPD</id>
-    <title>3:55</title>
-    <updated>2026-12-30T11:01:22.750000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>相關:
-</p>
-<p>5G
-</p>
-<p>A.
-</p>
-<p>《國際政治》川普私下談台灣!認陸攻
-</p>
-<p>台「美軍無能為力」:距離太遠了
-</p>
-<p>時報新聞
-</p>
-<p>2026/12/30 15:38
-</p>
-<p>【時報-台北電】若北京對台動武,美國會如何回
-</p>
-<p>應?美國記者羅金(Josh Rogin)接受美國有線電視
-</p>
-<p>新聞網(CNN)訪問時透露,他曾直接與總統川普
-</p>
-<p>談論台灣問題。據羅金轉述,川普當時告訴他,美
-</p>
-<p>國距離台灣太遠,一旦北京攻台,美方也無能為
-</p>
-<p>力。羅金認為,川普似乎把台灣視為「美中關係中
-</p>
-<p>的一根刺」,這樣的看法對北京有利,對台灣不
-</p>
-<p>利。
-</p>
-<p>CNN《Out Front》節目中,記者芮立(Will Ripley)
-</p>
-<p>問羅金,川普近日對台灣的說法,是否等於送了中
-</p>
-<p>國大陸領導人習近平一份「耶誕大禮」?曾撰書探
-</p>
-<p>討川習關係的羅金答道,這是習近平從歷任美國總
-</p>
-<p>統身上都得不到的。他接著回憶:「我曾直接和川
-</p>
-<p>普總統談過台灣問題。他告訴我,美國離台灣太
-</p>
-<p>遠,根本做不了什麼。如果中國大陸攻台,美國也
-</p>
-<p>無能為力。」羅金未透露這場談話的時間。
-</p>
-<p>芮立指出,川普在短短10天内至少3度稱台灣是中國
-</p>
-<p>的一部分,每次都是在談晶片。其中一次,川普談
-</p>
-<p>到晶片產地時說:「這些晶片是在台灣製造的。確
-</p>
-<p>切地說,是在中國製造的。」報導指出,全球逾九
-</p>
-<p>成最先進晶片在台灣生產,而北京從未統治台灣。
-</p>
-<p>川普也曾形容,對台軍售是美國與中國大陸談判時
-</p>
-<p>「非常好的籌碼」。他上週致函國會議員,警告國
-</p>
-<p>會新訂的AI晶片出口限制可能引發美中戰爭,並稱
-</p>
-<p>北京原本不會在他任內考慮攻台,如今「這場攻擊
-</p>
-<p>已無可避色」
-</p>
-<p>更多功能
-</p>
-<p>相關個股
-</p>]]></content>
-    <link href="https://cofacts.tw/article/1DqcxqIBEY7yIwhpnkPD"/>
-    <summary>3:55</summary>
-    <published>2026-12-30T11:01:22.750000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/vzqSxqIBEY7yIwhpiEOY</id>
-    <title>LINE</title>
-    <updated>2026-12-30T10:50:21.709000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>LINE 帳號同步
-</p>
-<p>取消設定教學
-</p>
-<p>解除 Apple/Google 的同步綁定,避免轉移帳號時出現問題
-</p>
-<p>步驟2
-</p>
-<p>步驟1
-</p>
-<p>進入LINE 首頁
-</p>
-<p>點入
-</p>
-<p>點右上角「齒輪」
-</p>
-<p>「我的帳號」
-</p>
-<p>(設定)
-</p>
-<p>步驟3
-</p>
-<p>確認自己的
-</p>
-<p>「電話號碼」
-</p>
-<p>小提醒
-</p>
-<p>若要更換手機或
-</p>
-<p>重新登入帳號,
-</p>
-<p>建議先取消同步,
-</p>
-<p>再進行帳號轉移。
-</p>
-<p>步驟4
-</p>
-<p>將 Apple 與 Google
-</p>
-<p>的「同步」取消
-</p>
-<p>6:191
-</p>
-<p>4G
-</p>
-<p>6:191
-</p>
-<p>6:191
-</p>
-<p>40
-</p>
-<p>6:191
-</p>
-<p>4G
-</p>
-<p>設定
-</p>
-<p>我的帳號
-</p>
-<p>我的帳號
-</p>
-<p>Q 搜寻設定項目,支援中心拍閱說明
-</p>
-<p>基本資訊
-</p>
-<p>基本資訊
-</p>
-<p>地址 2.點齒輪(設定)
-</p>
-<p>電話號碼
-</p>
-<p>電話號碼
-</p>
-<p>貼圖主題 LINE LINE 來電 LINE LI LINE Premium
-</p>
-<p>電子郵件帳號
-</p>
-<p>電子郵件帳號
-</p>
-<p>查看尚未使用的優惠!
-</p>
-<p>密碼
-</p>
-<p>設定成功。
-</p>
-<p>密碼
-</p>
-<p>設定成功。
-</p>
-<p>2026.12.9-2027.1.8
-</p>
-<p>個人資訊
-</p>
-<p>聖誕·跨年·旅遊陪你聊不停
-</p>
-<p>LINE貼圖免費下載中
-</p>
-<p>轉移帳號之前,請務必確認您已設定最
-</p>
-<p>「新的密碼與電子郵件帳號。
-</p>
-<p>轉移帳號之前,請務必確認您已設定最
-</p>
-<p>新的密碼與電子郵件帳號。
-</p>
-<p>回 我的帳號
-</p>
-<p>Face ID
-</p>
-<p>開始同步>
-</p>
-<p>Face ID
-</p>
-<p>開始同步。
-</p>
-<p>隱私設定
-</p>
-<p>Apple
-</p>
-<p>開始同步>
-</p>
-<p>. Apple
-</p>
-<p>取消同步
-</p>
-<p>備份及移動帳號
-</p>
-<p>G Google
-</p>
-<p>開始同步→
-</p>
-<p>G Google
-</p>
-<p>取消同步
-</p>
-<p>關以行動條碼移動帳號
-</p>
-<p>連動中的應用程式
-</p>
-<p>連動中的應用程式
-</p>
-<p>② 移動帳號選項
-</p>
-<p>透過LINE登入或允許存取而與LINE帳
-</p>
-<p>號連結的服務。
-</p>
-<p>透過LINE登入或允許存取而與LINE帳
-</p>
-<p>號連結的服務。
-</p>
-<p>1.首頁點入
-</p>
-<p>商店
-</p>
-<p>顯示項目設定
-</p>
-<p>顯示項目設定
-</p>
-<p>◎ 貼圖
-</p>
-<p>TODAY
-</p>
-<p>完成! 當 Apple 與 Google 都顯示「取消同步」
-</p>
-<p>即表示已成功解除帳號同步。
-</p>
-<p>√ 確認重點
-</p>
-<p>Apple:顯示「取消同步」
-</p>
-<p>圖 Google:顯示「取消同步」
-</p>]]></content>
-    <link href="https://cofacts.tw/article/vzqSxqIBEY7yIwhpiEOY"/>
-    <summary>LINE</summary>
-    <published>2026-12-30T10:50:21.709000+00:00</published>
   </entry>
 </feed>

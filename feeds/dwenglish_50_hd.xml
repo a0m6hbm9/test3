@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-31T10:23:00+00:00</updated>
+  <updated>2026-12-31T10:48:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/germany-news-revelers-and-police-prep-for-nye-celebrations/live-80324353?maca=en-rss-en-all-1573-rdf</id>
+    <title>Germany news: Revelers and police prep for NYE celebrations</title>
+    <updated>2026-12-31T10:48:00+00:00</updated>
+    <content type="html"><![CDATA[<p>As millions are expected to party into the new year, German police are wary of potential sporadic violence and are increasing their presence in cities. In Essen, a rare set of triplets was born. Follow DW for more.
+</p>]]></content>
+    <link href="https://www.dw.com/en/germany-news-revelers-and-police-prep-for-nye-celebrations/live-80324353?maca=en-rss-en-all-1573-rdf"/>
+    <summary>As millions are expected to party into the new year, German police are wary of potential sporadic violence and are increasing their presence in cities. In Essen, a rare set of triplets was born. Follow DW for more.</summary>
+    <category term="News"/>
+    <published>2026-12-31T10:48:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-all-1573-rdf</id>
     <title>Iran 'loaded, locked' against any renewed US strikes: foreign minister</title>
@@ -207,17 +218,6 @@
     <summary>Fans of David Bowie and Beethoven already know that 2027 will be special. Here are some of the noteworthy anniversaries and unusual events for the upcoming year.</summary>
     <category term="Culture"/>
     <published>2026-12-30T17:22:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/gucci-apologizes-for-leaked-cow-comments-about-customers/a-80320430?maca=en-rss-en-all-1573-rdf</id>
-    <title>Gucci apologizes for leaked 'cow' comments about customers</title>
-    <updated>2026-12-30T16:22:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The Italian fashion brand has had to issue an apology after its parent company CEO compared its highest-paying shoppers to milk cows.
-</p>]]></content>
-    <link href="https://www.dw.com/en/gucci-apologizes-for-leaked-cow-comments-about-customers/a-80320430?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The Italian fashion brand has had to issue an apology after its parent company CEO compared its highest-paying shoppers to milk cows.</summary>
-    <category term="News"/>
-    <published>2026-12-30T16:22:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/the-battles-of-a-female-hijab-wearing-referee-in-germany/a-80316027?maca=en-rss-en-all-1573-rdf</id>
