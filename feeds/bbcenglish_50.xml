@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2027-01-01T17:52:19+00:00</updated>
+  <updated>2027-01-01T19:31:21+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo</id>
+    <title>Storm Eric brings snow and ice for parts of the UK</title>
+    <updated>2027-01-01T19:31:21+00:00</updated>
+    <content type="html"><![CDATA[<p>New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo"/>
+    <summary>New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.</summary>
+    <published>2027-01-01T19:31:21+00:00</published>
+  </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo</id>
     <title>Energy bills rise for millions as price cap jumps by 26%</title>
@@ -29,6 +39,26 @@
     <link href="https://www.bbc.co.uk/news/videos/c6pww7z5782ko"/>
     <summary>BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.</summary>
     <published>2027-01-01T17:12:38+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c94ggked2rzjo</id>
+    <title>Cuba says drones targeted in US strikes were for 'defensive' use</title>
+    <updated>2027-01-01T18:18:02+00:00</updated>
+    <content type="html"><![CDATA[<p>The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c94ggked2rzjo"/>
+    <summary>The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.</summary>
+    <published>2027-01-01T18:18:02+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cv4gg681zw37o</id>
+    <title>Staff temporarily pulled out of UK embassy in Iran, says Foreign Office</title>
+    <updated>2027-01-01T19:10:11+00:00</updated>
+    <content type="html"><![CDATA[<p>US President Donald Trump has said there was "nothing imminent" planned against Iran following reports he was considering renewed strikes against the country.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cv4gg681zw37o"/>
+    <summary>US President Donald Trump has said there was "nothing imminent" planned against Iran following reports he was considering renewed strikes against the country.</summary>
+    <published>2027-01-01T19:10:11+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmx22q790zl6o</id>
@@ -61,14 +91,14 @@
     <published>2027-01-01T15:21:46+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/crgjj845g0ewo</id>
-    <title>In pictures: World rings in new year with spectacular celebrations</title>
-    <updated>2027-01-01T11:47:07+00:00</updated>
-    <content type="html"><![CDATA[<p>People around the world ushered in 2027 with a riot of colour - see some of the best pictures.
+    <id>https://www.bbc.co.uk/news/articles/cvzeeln1w4x8o</id>
+    <title>Teen dies after car carrying seven people crashes</title>
+    <updated>2027-01-01T12:26:53+00:00</updated>
+    <content type="html"><![CDATA[<p>Police make five arrests in connection with the crash in the early hours of New Year's Day.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/crgjj845g0ewo"/>
-    <summary>People around the world ushered in 2027 with a riot of colour - see some of the best pictures.</summary>
-    <published>2027-01-01T11:47:07+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cvzeeln1w4x8o"/>
+    <summary>Police make five arrests in connection with the crash in the early hours of New Year's Day.</summary>
+    <published>2027-01-01T12:26:53+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o</id>
@@ -81,16 +111,6 @@
     <published>2027-01-01T16:22:45+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cvzeeln1w4x8o</id>
-    <title>Teen dies after car carrying seven people crashes</title>
-    <updated>2027-01-01T12:26:53+00:00</updated>
-    <content type="html"><![CDATA[<p>Police make five arrests in connection with the crash in the early hours of New Year's Day.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cvzeeln1w4x8o"/>
-    <summary>Police make five arrests in connection with the crash in the early hours of New Year's Day.</summary>
-    <published>2027-01-01T12:26:53+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo</id>
     <title>Lifelong smoking ban for under-18s starts in UK</title>
     <updated>2027-01-01T00:03:29+00:00</updated>
@@ -99,16 +119,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo"/>
     <summary>Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.</summary>
     <published>2027-01-01T00:03:29+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqdjj9d17wnlo</id>
-    <title>Man arrested over attempted rape of girl, 14</title>
-    <updated>2027-01-01T15:33:11+00:00</updated>
-    <content type="html"><![CDATA[<p>A man in his 30s is being questioned by detectives over the incident in the early hours in Stockport.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqdjj9d17wnlo"/>
-    <summary>A man in his 30s is being questioned by detectives over the incident in the early hours in Stockport.</summary>
-    <published>2027-01-01T15:33:11+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o</id>
@@ -131,6 +141,16 @@
     <published>2027-01-01T14:39:55+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/crgjj845g0ewo</id>
+    <title>In pictures: World rings in new year with spectacular celebrations</title>
+    <updated>2027-01-01T11:47:07+00:00</updated>
+    <content type="html"><![CDATA[<p>People around the world ushered in 2027 with a riot of colour - see some of the best pictures.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/crgjj845g0ewo"/>
+    <summary>People around the world ushered in 2027 with a riot of colour - see some of the best pictures.</summary>
+    <published>2027-01-01T11:47:07+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cq62p151y2exo</id>
     <title>New consumer rules make it easier to cancel subscriptions</title>
     <updated>2027-01-01T08:59:50+00:00</updated>
@@ -151,16 +171,6 @@
     <published>2026-12-31T17:03:13+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c35yn8x748e9o</id>
-    <title>Will I get the £100 energy payment and when will I receive it?</title>
-    <updated>2027-01-01T01:36:19+00:00</updated>
-    <content type="html"><![CDATA[<p>Here is what you need to know about the payment that millions will receive from January.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c35yn8x748e9o"/>
-    <summary>Here is what you need to know about the payment that millions will receive from January.</summary>
-    <published>2027-01-01T01:36:19+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/athletics/articles/cm9q832ewq2qo</id>
     <title>The rising cost of running a marathon</title>
     <updated>2027-01-01T08:45:41+00:00</updated>
@@ -172,13 +182,23 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ck3008qlzrg3o</id>
-    <title>Truck explosion in New York City injures at least three</title>
-    <updated>2027-01-01T17:52:19+00:00</updated>
-    <content type="html"><![CDATA[<p>The blast happened in the East Village nighbourhood at midday and could be heard blocks away.
+    <title>Truck explosion in New York City injures eight people</title>
+    <updated>2027-01-01T19:12:43+00:00</updated>
+    <content type="html"><![CDATA[<p>The blast happened in the East Village neighbourhood at midday and could be heard blocks away.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/ck3008qlzrg3o"/>
-    <summary>The blast happened in the East Village nighbourhood at midday and could be heard blocks away.</summary>
-    <published>2027-01-01T17:52:19+00:00</published>
+    <summary>The blast happened in the East Village neighbourhood at midday and could be heard blocks away.</summary>
+    <published>2027-01-01T19:12:43+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqdjj9d17wnlo</id>
+    <title>Man arrested over attempted rape of girl, 14</title>
+    <updated>2027-01-01T15:33:11+00:00</updated>
+    <content type="html"><![CDATA[<p>A man in his 30s is being questioned by detectives over the incident in the early hours in Stockport.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqdjj9d17wnlo"/>
+    <summary>A man in his 30s is being questioned by detectives over the incident in the early hours in Stockport.</summary>
+    <published>2027-01-01T15:33:11+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo</id>
@@ -191,24 +211,14 @@
     <published>2027-01-01T02:07:11+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c86229g1n7deo</id>
-    <title>Lana Del Rey reveals release date for two new albums</title>
-    <updated>2027-01-01T11:19:42+00:00</updated>
-    <content type="html"><![CDATA[<p>The US star has also shared the tracklists on what will be her first studio albums since 2023.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c86229g1n7deo"/>
-    <summary>The US star has also shared the tracklists on what will be her first studio albums since 2023.</summary>
-    <published>2027-01-01T11:19:42+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no</id>
     <title>Brazilian footballer dies after suffering head injury in training</title>
-    <updated>2027-01-01T17:25:08+00:00</updated>
+    <updated>2027-01-01T19:08:26+00:00</updated>
     <content type="html"><![CDATA[<p>Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no"/>
     <summary>Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.</summary>
-    <published>2027-01-01T17:25:08+00:00</published>
+    <published>2027-01-01T19:08:26+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o</id>

@@ -4,7 +4,7 @@
 
 蒙通社乌兰巴托12月31日电， 尊敬的蒙古国人民和同胞们， 从晨曦初露到暮色降临辛勤劳作的人们，勤奋求学的莘莘学子，喜迎新生命的家庭，为国家发展贡献力量的财富创造者，为胜利而拼搏的运动员，捍卫国家神圣...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FSeMQ4fgSRT3BCxsEe&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FWfmDRK6vdY5v89c3L&q=75"></div>
 
 蒙通社乌兰巴托12月31日电，以下为代行总统职权的 国家大呼拉尔主席桑·宾巴朝格特的新年贺词全文。
 
@@ -74,7 +74,7 @@
 
 蒙通社乌兰巴托1月1日电，2026年，蒙古国各博物馆机构共举办了约2200场展览及各类文化活动，同比增长4.6%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FBhbYvsDjppjBjabmx&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FCKAaGetbbG2Ymd6Y3&q=75"></div>
 
 2026年，蒙古国各博物馆机构共举办了约2200场展览及各类文化活动，同比增长4.6%。
 
@@ -90,7 +90,7 @@
 
 蒙通社乌兰巴托2027年1月1日电，在蒙古国政府“解放”国家倡议中的“法律解放”目标框架下，政府废止了未依法规定的条件、要求及限制的规章制度。根据相关决议，将废止55项违反法律规定的政府决议，并对另外...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FyGSQcQnidMgpNQT64&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FWfmDRK6vdY5v89c3L&q=75"></div>
 
 在蒙古国政府“解放”国家倡议中的“法律解放”目标框架下，政府废止了未依法规定的条件、要求及限制的规章制度。根据相关决议，将废止55项违反法律规定的政府决议，并对另外65项决议进行修改。
 
@@ -106,7 +106,7 @@
 
 蒙通社乌兰巴托1月1日电，据外交部新闻办消息，蒙古国外交部国家秘书拉·孟赫图希格于2026年12月30日向蒙古国驻美国芝加哥总领事巴·贡比勒格颁发了领事任命书。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FH9a4dstTAA7SjEoJy&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FTYfP6MJ9wGG5YfchB&q=75"></div>
 
 据外交部新闻办消息，蒙古国外交部国家秘书拉·孟赫图希格于2026年12月30日向蒙古国驻美国芝加哥总领事巴·贡比勒格颁发了领事任命书。
 
@@ -140,7 +140,7 @@
 
 *2026-12-31 02:05｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FH9a4dstTAA7SjEoJy&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FWfmDRK6vdY5v89c3L&q=75"></div>
 
 蒙通社乌兰巴托12月31日电， 蒙古国教育部长鲁·恩赫阿木格楞于12月30日会见了参加在中国举办的ENJOY AI 2026全球总决赛并取得优异成绩的教师、学生以及“Mon STEAM”公司代表，并向其表示祝贺。
 
@@ -192,7 +192,7 @@
 
 蒙通社乌兰巴托12月30日电，据蒙通社驻东方省记者报道，东方省明年计划向环境保护基金拨款16亿图格里克。这笔资金将主要用于保护和恢复自然资源，以及开展适应气候变化相关工作。具体而言，为增加水资源储备、...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FH9a4dstTAA7SjEoJy&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FWfmDRK6vdY5v89c3L&q=75"></div>
 
 据蒙通社驻东方省记者报道，东方省明年计划向环境保护基金拨款16亿图格里克。这笔资金将主要用于保护和恢复自然资源，以及开展适应气候变化相关工作。具体而言，为增加水资源储备、降低干旱和土地干燥化风险，当地计划建设蓄水池和池塘，增加蓄水设施数量，并实施泉源保护与生态修复工程。
 
@@ -206,7 +206,7 @@
 
 *2026-12-30 06:38｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FzE3M7KAadffh46yNr&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FwvTT5TNrHwSnC7qsr&q=75"></div>
 
 蒙通社乌兰巴托12月30日电， 据蒙通社驻南戈壁省记者报道，2027年1月23日至25日，冬季骆驼文化遗产大节、第六届全国牧驼人大会以及“蒙古骆驼日”系列活动将在南戈壁省达兰扎德嘎德市举行。
 
@@ -238,7 +238,7 @@
 
 蒙通社乌兰巴托12月29日电，12月28日，蒙古国政府办公厅主任兼国务部长巴·巴特额尔登介绍了名为 Dashboard.gov.mn 的政府大数据综合信息平台，该平台目前已向公众开放。 该平台公开了多...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FxZEmc9HkdcBY3aDkZ&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FCKAaGetbbG2Ymd6Y3&q=75"></div>
 
 12月28日，蒙古国政府办公厅主任兼国务部长巴·巴特额尔登介绍了名为 的政府大数据综合信息平台，该平台目前已向公众开放。
 
@@ -272,7 +272,7 @@
 
 *2026-12-28 08:37｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F2Ft297f772iQREWB9&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F7NygK4mgXHB3ywEow&q=75"></div>
 
 蒙通社乌兰巴托12月28日电， 为了提高乌兰巴托市公共交通的覆盖率、运行速度和服务质量，缓解道路交通拥堵，乌兰巴托市计划于明年引入大运量“智能有轨电车”以及采用高架桥梁结构的“SkyShuttle” （云巴） 公共交通系统。
 

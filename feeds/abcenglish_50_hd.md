@@ -82,6 +82,8 @@ It's cheap, customisable, and made thousands of kilometres away. Are there any d
 
 Taiwan president's plea to maintain the status quo comes after Chinese President Xi Jinping called for peaceful reunification and for Taiwanese people to join the cause.
 
+標籤：World Politics
+
 
 ---
 ### Woman and child among 18 killed in Gaza strikes, officials say
@@ -134,11 +136,11 @@ Alex de Minaur will launch his revamped Australian Open campaign against Argenti
 
 
 ---
-### India's heaviest snowfall in decades claims 65 lives in Kashmir
+### India's heaviest snowfall in decades claims 72 lives in Kashmir
 
 *2027-01-01 07:47｜Libby Hogan and Bhat Burhan*
 
-At least 65 people have been killed by a massive avalanche in a remote village in Indian-administered Kashmir, after "too much snow" fell.
+At least 72 people have been killed by a massive avalanche in a remote village in Indian-administered Kashmir, after "too much snow" fell.
 
 標籤：Avalanches、Snow
 

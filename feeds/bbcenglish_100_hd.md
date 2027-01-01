@@ -1,3 +1,11 @@
+### Storm Eric brings snow and ice for parts of the UK
+
+*2027-01-01 19:31*
+
+New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.
+
+
+---
 ### Energy bills rise for millions as price cap jumps by 26%
 
 *2027-01-01 10:43*
@@ -11,6 +19,22 @@ Regulator Ofgem's new price cap has now taken effect, pushing up the cost of dom
 *2027-01-01 17:12*
 
 BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.
+
+
+---
+### Cuba says drones targeted in US strikes were for 'defensive' use
+
+*2027-01-01 18:18*
+
+The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.
+
+
+---
+### Staff temporarily pulled out of UK embassy in Iran, says Foreign Office
+
+*2027-01-01 19:10*
+
+US President Donald Trump has said there was "nothing imminent" planned against Iran following reports he was considering renewed strikes against the country.
 
 
 ---
@@ -38,11 +62,11 @@ As Crans-Montana remembers the 41 people killed, those left with life-changing i
 
 
 ---
-### In pictures: World rings in new year with spectacular celebrations
+### Teen dies after car carrying seven people crashes
 
-*2027-01-01 11:47*
+*2027-01-01 12:26*
 
-People around the world ushered in 2027 with a riot of colour - see some of the best pictures.
+Police make five arrests in connection with the crash in the early hours of New Year's Day.
 
 
 ---
@@ -54,27 +78,11 @@ There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot to
 
 
 ---
-### Teen dies after car carrying seven people crashes
-
-*2027-01-01 12:26*
-
-Police make five arrests in connection with the crash in the early hours of New Year's Day.
-
-
----
 ### Lifelong smoking ban for under-18s starts in UK
 
 *2027-01-01 00:03*
 
 Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.
-
-
----
-### Man arrested over attempted rape of girl, 14
-
-*2027-01-01 15:33*
-
-A man in his 30s is being questioned by detectives over the incident in the early hours in Stockport.
 
 
 ---
@@ -94,6 +102,14 @@ The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on th
 
 
 ---
+### In pictures: World rings in new year with spectacular celebrations
+
+*2027-01-01 11:47*
+
+People around the world ushered in 2027 with a riot of colour - see some of the best pictures.
+
+
+---
 ### New consumer rules make it easier to cancel subscriptions
 
 *2027-01-01 08:59*
@@ -110,14 +126,6 @@ How much attention did you pay to what happened in the world over the past seven
 
 
 ---
-### Will I get the £100 energy payment and when will I receive it?
-
-*2027-01-01 01:36*
-
-Here is what you need to know about the payment that millions will receive from January.
-
-
----
 ### The rising cost of running a marathon
 
 *2027-01-01 08:45*
@@ -126,11 +134,19 @@ The cost of entering marathons is going up. BBC Sport looks into whether those w
 
 
 ---
-### Truck explosion in New York City injures at least three
+### Truck explosion in New York City injures eight people
 
-*2027-01-01 17:52*
+*2027-01-01 19:12*
 
-The blast happened in the East Village nighbourhood at midday and could be heard blocks away.
+The blast happened in the East Village neighbourhood at midday and could be heard blocks away.
+
+
+---
+### Man arrested over attempted rape of girl, 14
+
+*2027-01-01 15:33*
+
+A man in his 30s is being questioned by detectives over the incident in the early hours in Stockport.
 
 
 ---
@@ -142,17 +158,9 @@ The 23 contestants also include a political assistant, an A&E nurse, a bus drive
 
 
 ---
-### Lana Del Rey reveals release date for two new albums
-
-*2027-01-01 11:19*
-
-The US star has also shared the tracklists on what will be her first studio albums since 2023.
-
-
----
 ### Brazilian footballer dies after suffering head injury in training
 
-*2027-01-01 17:25*
+*2027-01-01 19:08*
 
 Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.
 

@@ -168,7 +168,7 @@ Flinders University 心理學家兼作家弗伯博士 (Dr Gareth Furber) 表示�
 
 Published 1 January 2027 10:45 am
 
-Updated 18 hrs ago, 12:05 pm
+Updated 19 hrs ago, 12:05 pm
 
 美國政界人士早前就國家安全及就業問題敲響警鐘，美國總統特朗普 (Donald Trump) 於澳洲東部夏令時間周四簽署法案，禁止中國汽車進入美國市場至少至 2042 年。
 
