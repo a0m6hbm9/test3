@@ -790,7 +790,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 在党的建设和政治体系建设方面，要继续全面推进党的廉洁、坚强建设，完善组织机构，提高干部队伍素质，加强检查、监督和党纪执行，强化权力制约，主动预防和打击腐败、浪费及消极现象。创新决议、指示的制定和发布方式，做到简明易懂、便于执行，明确具体目标，并以实际成果作为可量化的衡量标准。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmemtlozc-GdfBirxoYjBdoXBglEGtHukjRyra8t1YAVd/anh11.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmemtlozc-GdfBirxoYjBdoXBglEGtHukjRyra8t1YAVd%2Fanh11.jpg.avif&q=75"></div>
 
 陈锦秀同志强调，要改革干部工作，重点将干部考核与岗位安排、选拔任用、培训和培养相结合；坚决淘汰和调整不符合要求的干部，不必等到任期结束。同时，完善与岗位职责和工作成效挂钩的工资政策，有效落实人才引进和重用机制。
 
@@ -1256,43 +1256,43 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 12月30日上午，越共中央总书记、国家主席、中央军委书记苏林在河内出席国防学院传统日50周年（1977.1.3~2027.1.3）纪念典礼暨胡志明勋章授勋仪式。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrFA2KFiwo5kujdW-ZGokf-szHC92CRw3tUYe4vA2-CZq/02-6257.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrFA2KFiwo5kujdW-ZGokf-szHC92CRw3tUYe4vA2-CZq%2F02-6257.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林和国防学院的干部、战士。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrFA2KFiwo5kujdW-ZGokf-tTYVxQiEdEhVKMHZnR0pk1/03-2578.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrFA2KFiwo5kujdW-ZGokf-tTYVxQiEdEhVKMHZnR0pk1%2F03-2578.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席、中央军委书记苏林出席国防学院传统日50周年纪念典礼。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrFA2KFiwo5kujdW-ZGokf-tVPOFDMICR1kWTAxx39UJd/04-8367.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrFA2KFiwo5kujdW-ZGokf-tVPOFDMICR1kWTAxx39UJd%2F04-8367.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrFA2KFiwo5kujdW-ZGokf-ux2FQK_DtZ-1ROPZ6611jV/05.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrFA2KFiwo5kujdW-ZGokf-ux2FQK_DtZ-1ROPZ6611jV%2F05.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席、中央军委书记苏林和各位代表。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrFA2KFiwo5kujdW-ZGokf-thd1LK2UN6OalP0WdfKXe3/06.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrFA2KFiwo5kujdW-ZGokf-thd1LK2UN6OalP0WdfKXe3%2F06.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林在国防学院的金簿上留言。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrFA2KFiwo5kujdW-ZGokf-tnwqcPFn_BjXMwCowAGzrc/07.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrFA2KFiwo5kujdW-ZGokf-tnwqcPFn_BjXMwCowAGzrc%2F07.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席、中央军委书记苏林和各位代表出席国防学院传统日50周年纪念典礼。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrFA2KFiwo5kujdW-ZGokf-tgRW6XxgZLU7evsopCpqMK/08.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrFA2KFiwo5kujdW-ZGokf-tgRW6XxgZLU7evsopCpqMK%2F08.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林在纪念典礼上发表讲话。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrFA2KFiwo5kujdW-ZGokf-sDtA8fUJSR4x6jt0xjMAwL/09.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrFA2KFiwo5kujdW-ZGokf-sDtA8fUJSR4x6jt0xjMAwL%2F09.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrMqyyN4Zqe-eBeO0cSh_o051ol5tXFHffP6QafuEkaQB/10.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrMqyyN4Zqe-eBeO0cSh_o051ol5tXFHffP6QafuEkaQB%2F10.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席、中央军委书记苏林向国防学院授予胡志明勋章。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrMqyyN4Zqe-eBeO0cSh_o05cq6Pv3esbPzkxLvT8dBWs/11.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrMqyyN4Zqe-eBeO0cSh_o05cq6Pv3esbPzkxLvT8dBWs%2F11.jpg.avif&q=75"></div>
 
 越共中央委员、中央军委委员、国防学院院长陈越科上将在仪式上发表讲话。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrMqyyN4Zqe-eBeO0cSh_o05kpO7TDRR6PxT9F2Vf6fH0/12.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrMqyyN4Zqe-eBeO0cSh_o05kpO7TDRR6PxT9F2Vf6fH0%2F12.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席、中央军委书记苏林和各位代表。
 
@@ -1306,7 +1306,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 12月28日下午，越南政府总理黎明兴离开中国广西壮族自治区桂林市，结束出席湄公河—澜沧江合作第五次领导人会议之行。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo1isEihuq7s68KPm5ONcxA2HkO3i02eaoDnB-9VyY4dbg/01-9522.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo1isEihuq7s68KPm5ONcxA2HkO3i02eaoDnB-9VyY4dbg%2F01-9522.jpg.webp&q=75"></div>
 
 2027年01月01日星期五 11:49
 
@@ -1320,7 +1320,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 *2026-12-29 22:31｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEtBBS1-wvXHoaw_dvck-cMTCDFCt-vVVioSxNA6M6gSA/thevangsua.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEtBBS1-wvXHoaw_dvck-cMTCDFCt-vVVioSxNA6M6gSA%2Fthevangsua.jpg.webp&q=75"></div>
 
 面对毁灭性捕捞导致水产资源面临枯竭的风险，越南宁平省同步实施多项措施，加强捕捞活动管控、严厉打击违法行为并提高民众遵法守法意识，以实现保护水产资源、维护生态平衡及推动可持续渔业发展的目标。
 
@@ -1346,7 +1346,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 *2026-11-03 11:25｜更新：2026-11-04 04:15｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hMa_715hn0mPdmuIOvsiwo8XG8fCSmVKghKMP9LMzuzQ/311tauca.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hMa_715hn0mPdmuIOvsiwo8XG8fCSmVKghKMP9LMzuzQ%2F311tauca.jpg.webp&q=75"></div>
 
 目前，海防市已完成VNFishbase和VNeID系统中的全部渔船数据标准化和清理工作，同时确保所有长度15米以上的渔船接入渔船航行监控系统（VMS）。该市继续加强渔船管理和捕捞活动监管，加大宣传力度，提高渔民对防范非法、不报告和不受管制（IUU）捕捞的认识和责任意识。
 
@@ -1372,7 +1372,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 *2026-05-08 09:22｜更新：2026-05-08 10:35｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHSvO_L60TO1pjZOhXSDT3GMS_j-2Xks6SYirqQK0nSxfLWAYeOzhVx1UAYSnuaCFy1glJu3Cz4vGCg1oKOvzdEac0y2GzEfWRcERKZBcDGfVJsTfiotbdk4RdMbL4ymIb2bw0RC25o3IbdCzjsWHna/vnanet-khanh-hoa-phat-trien-kinh-te-tu-nhan-dong-luc-moi-cua-kinh-te-dia-phuong-8166967jpg.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHSvO_L60TO1pjZOhXSDT3GMS_j-2Xks6SYirqQK0nSxfLWAYeOzhVx1UAYSnuaCFy1glJu3Cz4vGCg1oKOvzdEac0y2GzEfWRcERKZBcDGfVJsTfiotbdk4RdMbL4ymIb2bw0RC25o3IbdCzjsWHna%2Fvnanet-khanh-hoa-phat-trien-kinh-te-tu-nhan-dong-luc-moi-cua-kinh-te-dia-phuong-8166967jpg.jpg.webp&q=75"></div>
 
 据越通社报道，实施一年多来，越共中央政治局关于发展私营经济的第68号决议已在政策以及企业界的认知和行动方面产生了显著变化。在政府推动体制改革、削减行政手续和合规成本的背景下，这些影响正逐步显现，开辟了新的增长空间。
 
@@ -1404,7 +1404,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 *2026-06-04 18:55｜更新：2026-06-04 19:19｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o/viet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o%2Fviet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp&q=75"></div>
 
 6月4日下午，越南外交部发言人范秋姮在外交部例行记者会上回答记者关于中国与荷兰近期就荷兰海军护卫舰德- 鲁伊特（De Ruyter）号在越南黄沙群岛附近海域活动发表的声明提出的提问时表示：
 
@@ -1428,7 +1428,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 *2026-12-26 22:14｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEWwDbVAyuDQwNQEByNSZqlqesEc27nI7DN-fk7MBnMxgjqqwhd7LsZRDNqmNcoyNDbqFLztHyMxcOqJxQBPh0wT7CjLKdR7l1T6ee0g24acOErxqS47gV08fF9pivZmIk/vnanet-potal-phat-huy-gia-tri-van-hoa-muong-tao-suc-hut-du-lich-o-ninh-binh.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEWwDbVAyuDQwNQEByNSZqlqesEc27nI7DN-fk7MBnMxgjqqwhd7LsZRDNqmNcoyNDbqFLztHyMxcOqJxQBPh0wT7CjLKdR7l1T6ee0g24acOErxqS47gV08fF9pivZmIk%2Fvnanet-potal-phat-huy-gia-tri-van-hoa-muong-tao-suc-hut-du-lich-o-ninh-binh.jpg.webp&q=75"></div>
 
 依托芒族文化价值优势，宁平省各地正逐步将文化转化为旅游发展资源。通过保护和传承民间艺术形式、传统习俗与特色饮食，并将其与体验活动有机结合，当地成功打造了独具魅力的旅游目的地，为民众开辟了可持续的生计发展新路径。
 
@@ -1466,7 +1466,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 在迈入2027新年的时刻，河内市天空中绽放着五彩缤纷的烟花。在绚烂的烟花闪耀夜空下，众多市民和国内外游客一同迎接新年，相互送上新年祝福。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/OgLxTpbmDf3udri1H4m_KpKH-4bxslgS70B-pJY4_NIeGO0WKmvfFzVLN395P0orHkO3i02eaoDnB-9VyY4dbg/d87i2074-7013.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>《人民报》社总编辑黎国明与越南劳动总联合会副主席阮春雄在“共筑2027年春节”活动启动仪式上向Coteccons公司的工人赠送春节慰问品。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FOgLxTpbmDf3udri1H4m_KpKH-4bxslgS70B-pJY4_NIeGO0WKmvfFzVLN395P0orHkO3i02eaoDnB-9VyY4dbg%2Fd87i2074-7013.jpg.avif&q=75"></div><p align="center"><em>《人民报》社总编辑黎国明与越南劳动总联合会副主席阮春雄在“共筑2027年春节”活动启动仪式上向Coteccons公司的工人赠送春节慰问品。</em></p>
 
 “共筑2027年春节”活动：为3.5万多名工人送上新春关怀，传递安全文化理念【组图】
 
@@ -1480,7 +1480,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 在广宁市平溪坊仙游山的清静空间中，琼林寺庙会成为一项独具特色的精神文化活动，每逢初春吸引众多僧尼、佛教信徒及四方游客前来参加。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zJrWne0tRwrHfyjpb6VDtjVT7rejrsDlbH-Qv4OWOKSYaBzkBNK7_iWgvHGApiGF_g/720.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zJrWne0tRwrHfyjpb6VDtjVT7rejrsDlbH-Qv4OWOKSYaBzkBNK7_iWgvHGApiGF_g%2F720.jpg.avif&q=75"></div>
 
 这座古寺坐落在东潮陈区域朝历史遗迹群里，与竹林禅派的辉煌印记紧密相连。曾被誉为“第一名胜古迹”的琼林寺在煤炭之乡民众的精神生活中有着特殊地位。琼林寺庙会不仅是弘扬历史价值、缅怀先烈丰功伟绩的一系列庄严信仰仪式，而且成为一个生动的文化交流空间，充分展现东潮区域的浓厚传统文化。
 
@@ -1496,7 +1496,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 在祖国边陲，海浪日夜轻拍着洁白的沙滩，沿海居民的生活与这片土地的历史沧桑紧密相连。每逢春天来临，人们总会不约而同地走向一处已有数百年历史的神圣之地。那就是广宁市芒街二坊的万宁古亭，一座承载着祖国边陲世代居民记忆、信仰与文化特色的古老建筑。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/dKaI-aTn3OQ-53S3BhdByVjN2hAHEYl2o7n9j93sP36vqbVrnjKQq6BOmn8lyT7V/720.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FdKaI-aTn3OQ-53S3BhdByVjN2hAHEYl2o7n9j93sP36vqbVrnjKQq6BOmn8lyT7V%2F720.jpg.avif&q=75"></div>
 
 每年初春，当节庆彩旗将整个村庄装点得一片火红时，万宁村民便齐聚村亭，共同参加万宁亭传统庙会。这是一项具有浓郁东北沿海文化特色的传统节庆活动。
 
@@ -1540,7 +1540,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 据越南工贸部消息，2026年最后一个月，越南货物进出口活动继续保持良好势头。2026年11月，进出口总额超过650亿美元，同比增长66.1%。值得注意的是，国内经济部门和外商直接投资（FDI）部门均实现增长。其中，11月FDI经济部门出口额达556亿美元，同比增长79%；国内经济部门出口额近100亿美元，同比增长17.5%。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfKZ0a-dKAmvL7YefvkUW5x0m0jRpp8rkiDF26zAhZ-7O/1080.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfKZ0a-dKAmvL7YefvkUW5x0m0jRpp8rkiDF26zAhZ-7O%2F1080.jpg.avif&q=75"></div>
 
 今年前11个月，越南出口总额达5647亿美元，同比增长31%。同期，进出口总额达11372亿美元，同比增长35.2%；其中，进口额为5725亿美元，同比增长39.5%。
 
@@ -1562,7 +1562,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 以“加强互联互通，建设包容且具有韧性的经济体”为主题的2027年亚太经合组织（APEC）领导人会议周将于富国岛举行。这一盛会有望提升富国旅游目的地地位，为当地旅游业和房地产市场发展带来新机遇。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtanFkMSfHI6Q8e3cGSwXsU_X_eTabJ8YMJqpI5oIXinTN/1080.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtanFkMSfHI6Q8e3cGSwXsU_X_eTabJ8YMJqpI5oIXinTN%2F1080.jpg.avif&q=75"></div>
 
 2017年APEC会议在岘港举行期间，当年前9个月，岘港接待游客515万人次，同比增长22.7%；外国直接投资增长近两倍，沿海地区房地产价格普遍上涨20%至30%。
 
@@ -1584,7 +1584,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 12月13日下午，为期4天的2026年越南国际防务展在河内嘉林机场圆满落幕。本届展会于12月10日开幕，期间举办了多项精彩活动，吸引了广大民众和国际友人的关注。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtaqYklbJRDxYAF0nL7syVXYyuDOrl8fNu2fIn6Htcv1b2/1080.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtaqYklbJRDxYAF0nL7syVXYyuDOrl8fNu2fIn6Htcv1b2%2F1080.jpg.avif&q=75"></div>
 
 本届展览面积近12.4万平方米，汇聚了众多国内外集团、企业和国防工业单位，展出大量现代化武器装备和军事技术，规模较2024年增长近24%，为历届三届之最。由越南自主研发、设计和制造的多款产品在展会上亮相，成为本届展会的一大亮点，充分展现了越南国防工业的发展进展。
 
@@ -1602,7 +1602,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 在2026年全球经济多重波动背景下，越南民营经济继续保持稳定节奏，巩固其在龙头企业群体中的地位。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw5HCvXzLnm7fXJpV6XmR4jMnMf9TfJgh1QEShQPmJwfFg/261231a06.png.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw5HCvXzLnm7fXJpV6XmR4jMnMf9TfJgh1QEShQPmJwfFg%2F261231a06.png.webp&q=75"></div>
 
 据越通社报道，自越南加入世界贸易组织（WTO）近20年来，越南私营企业在规模和效益上均实现长足发展，但积累能力与引领全球价值链能力之间的差距依然较大。
 
@@ -1628,23 +1628,23 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 2026年12月31日晚，河内还剑湖步行街广场举行的“河内迎接2027倒计时”艺术活动（Ha Noi Countdown 2027）以精彩纷呈的音乐与灯光盛宴，吸引众多市民和游客参与。活动不仅带来一场视听盛宴，也搭建起社区交流与联结的平台，让市民和游客共同分享欢乐，寄托对新年的美好期待。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/X7MaPctyLQ2pHD5XKxhdsBlYoWxBM7TXGVa-8wVVDJo1d7QbAW_bZKpRn_vi-E14_b46x9pIP1bbD9ztv_C-FsCnNWzanLCViWWX4SD5pGW7QMS90qTHzbfC9QPYsoAcLs3vWXFHVJOoQS7BsOWHgQ/vnanet-potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-6999.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>“河内迎接2027倒计时”活动舞台以LED屏幕、灯光及现代化演出特效为亮点。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FX7MaPctyLQ2pHD5XKxhdsBlYoWxBM7TXGVa-8wVVDJo1d7QbAW_bZKpRn_vi-E14_b46x9pIP1bbD9ztv_C-FsCnNWzanLCViWWX4SD5pGW7QMS90qTHzbfC9QPYsoAcLs3vWXFHVJOoQS7BsOWHgQ%2Fvnanet-potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-6999.jpg.avif&q=75"></div><p align="center"><em>“河内迎接2027倒计时”活动舞台以LED屏幕、灯光及现代化演出特效为亮点。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/X7MaPctyLQ2pHD5XKxhdsBlYoWxBM7TXGVa-8wVVDJo1d7QbAW_bZKpRn_vi-E14_b46x9pIP1bbD9ztv_C-FsCnNWzanLCViWWX4SD5pGW7QMS90qTHzbfC9QPYsoAcAn62ngTY0fKLbp32aWzd9w/vnanet-potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FX7MaPctyLQ2pHD5XKxhdsBlYoWxBM7TXGVa-8wVVDJo1d7QbAW_bZKpRn_vi-E14_b46x9pIP1bbD9ztv_C-FsCnNWzanLCViWWX4SD5pGW7QMS90qTHzbfC9QPYsoAcAn62ngTY0fKLbp32aWzd9w%2Fvnanet-potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/X7MaPctyLQ2pHD5XKxhdsBlYoWxBM7TXGVa-8wVVDJo1d7QbAW_bZKpRn_vi-E14_b46x9pIP1bbD9ztv_C-FsCnNWzanLCViWWX4SD5pGW7QMS90qTHzbfC9QPYsoAct0FJ6YBBDWGFLBqDQLuxhQ/vnanet-potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-7499.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FX7MaPctyLQ2pHD5XKxhdsBlYoWxBM7TXGVa-8wVVDJo1d7QbAW_bZKpRn_vi-E14_b46x9pIP1bbD9ztv_C-FsCnNWzanLCViWWX4SD5pGW7QMS90qTHzbfC9QPYsoAct0FJ6YBBDWGFLBqDQLuxhQ%2Fvnanet-potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-7499.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/X7MaPctyLQ2pHD5XKxhdsBlYoWxBM7TXGVa-8wVVDJo1d7QbAW_bZKpRn_vi-E14_b46x9pIP1bbD9ztv_C-FsCnNWzanLCViWWX4SD5pGW7QMS90qTHzbfC9QPYsoAcEj2MmcHnuJi3JMzdS4LaEA/vnanet-potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-806.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FX7MaPctyLQ2pHD5XKxhdsBlYoWxBM7TXGVa-8wVVDJo1d7QbAW_bZKpRn_vi-E14_b46x9pIP1bbD9ztv_C-FsCnNWzanLCViWWX4SD5pGW7QMS90qTHzbfC9QPYsoAcEj2MmcHnuJi3JMzdS4LaEA%2Fvnanet-potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-806.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/X7MaPctyLQ2pHD5XKxhdsBlYoWxBM7TXGVa-8wVVDJo1d7QbAW_bZKpRn_vi-E14_b46x9pIP1bbD9ztv_C-FsCnNWzanLCViWWX4SD5pGW7QMS90qTHzbfC9QPYsoAcR9VOmMIuNJK86O1KjTz31Q/vnanet-potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-3144.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>众多河内市民和游客来到还剑湖步行街打卡留念，在迎接2027年新年之际记录美好瞬间。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FX7MaPctyLQ2pHD5XKxhdsBlYoWxBM7TXGVa-8wVVDJo1d7QbAW_bZKpRn_vi-E14_b46x9pIP1bbD9ztv_C-FsCnNWzanLCViWWX4SD5pGW7QMS90qTHzbfC9QPYsoAcR9VOmMIuNJK86O1KjTz31Q%2Fvnanet-potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-3144.jpg.avif&q=75"></div><p align="center"><em>众多河内市民和游客来到还剑湖步行街打卡留念，在迎接2027年新年之际记录美好瞬间。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/X7MaPctyLQ2pHD5XKxhdsBlYoWxBM7TXGVa-8wVVDJo1d7QbAW_bZKpRn_vi-E14_b46x9pIP1bbD9ztv_C-FsCnNWzanLCViWWX4SD5pGW7QMS90qTHzbfC9QPYsoAc1-kgjA58V-de_o-t3c1mdA/vnanet-potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-5086.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FX7MaPctyLQ2pHD5XKxhdsBlYoWxBM7TXGVa-8wVVDJo1d7QbAW_bZKpRn_vi-E14_b46x9pIP1bbD9ztv_C-FsCnNWzanLCViWWX4SD5pGW7QMS90qTHzbfC9QPYsoAc1-kgjA58V-de_o-t3c1mdA%2Fvnanet-potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-5086.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/X7MaPctyLQ2pHD5XKxhdsBlYoWxBM7TXGVa-8wVVDJo1d7QbAW_bZKpRn_vi-E14_b46x9pIP1bbD9ztv_C-FsCnNWzanLCViWWX4SD5pGW7QMS90qTHzbfC9QPYsoAc7RGpb7mfAanC4YS5G5DnmQ/vnanet-potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-8552.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>外国游客来到还剑湖步行街打卡留念，在迎接2027年新年之际记录美好瞬间。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FX7MaPctyLQ2pHD5XKxhdsBlYoWxBM7TXGVa-8wVVDJo1d7QbAW_bZKpRn_vi-E14_b46x9pIP1bbD9ztv_C-FsCnNWzanLCViWWX4SD5pGW7QMS90qTHzbfC9QPYsoAc7RGpb7mfAanC4YS5G5DnmQ%2Fvnanet-potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-8552.jpg.avif&q=75"></div><p align="center"><em>外国游客来到还剑湖步行街打卡留念，在迎接2027年新年之际记录美好瞬间。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/X7MaPctyLQ2pHD5XKxhdsBlYoWxBM7TXGVa-8wVVDJo1d7QbAW_bZKpRn_vi-E14_b46x9pIP1bbD9ztv_C-FsCnNWzanLCViWWX4SD5pGW7QMS90qTHzbfC9QPYsoAcAUxSuWX7RSeisaYqp79csg/vnanet-potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-7153.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FX7MaPctyLQ2pHD5XKxhdsBlYoWxBM7TXGVa-8wVVDJo1d7QbAW_bZKpRn_vi-E14_b46x9pIP1bbD9ztv_C-FsCnNWzanLCViWWX4SD5pGW7QMS90qTHzbfC9QPYsoAcAUxSuWX7RSeisaYqp79csg%2Fvnanet-potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-7153.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/X7MaPctyLQ2pHD5XKxhdsBlYoWxBM7TXGVa-8wVVDJo1d7QbAW_bZKpRn_vi-E14_b46x9pIP1bbD9ztv_C-FsCnNWzanLCViWWX4SD5pGW7QMS90qTHzbfC9QPYsoAcktvGDVJro8vTDTzraacP-w/vnanet-potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-6647.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FX7MaPctyLQ2pHD5XKxhdsBlYoWxBM7TXGVa-8wVVDJo1d7QbAW_bZKpRn_vi-E14_b46x9pIP1bbD9ztv_C-FsCnNWzanLCViWWX4SD5pGW7QMS90qTHzbfC9QPYsoAcktvGDVJro8vTDTzraacP-w%2Fvnanet-potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-6647.jpg.avif&q=75"></div>
 
 標籤：新年、越南、'新年、越南'
 
@@ -1656,7 +1656,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 12月31日，岘港市文学艺术协会联合会召开2026年文学艺术工作总结暨2027年工作方向和任务部署会议。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7gO5t7DyDIvHy8Q2MHRsDQFHkO3i02eaoDnB-9VyY4dbg/3112danang.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7gO5t7DyDIvHy8Q2MHRsDQFHkO3i02eaoDnB-9VyY4dbg%2F3112danang.jpg.webp&q=75"></div>
 
 2026年，面对落实国家和合并后的岘港市多项重大政治、文化任务的要求，岘港市文学艺术协会联合会主动创新活动方式，提升文艺工作者队伍的地位。
 
@@ -1808,7 +1808,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 2027年1月1日，在欧盟面临诸多重大考验之际，立陶宛正式接任欧洲联盟（欧盟）理事会轮值主席国。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7g9WETSK4LJ9cRDFH9AIEHyHkO3i02eaoDnB-9VyY4dbg/3112litvia.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7g9WETSK4LJ9cRDFH9AIEHyHkO3i02eaoDnB-9VyY4dbg%2F3112litvia.jpg.webp&q=75"></div>
 
 从长期预算分配、巩固经济增长动力到平衡对外政策，在全球格局复杂多变、难以预测的背景下，立陶宛肩负着引领欧盟重塑自身地位的重任。
 
@@ -1858,7 +1858,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 1945年9月23日法国殖民者再次开枪侵略我国后，响应胡伯伯发出的全国抗战号召，秉持抗击外国侵略者的爱国精神，西南部地区军民组织了多场战斗，给敌军造成重大损失。其中，最具代表性的是芹苴寻于（Tầm Vu）大捷。1946年至1948年间接连进行的四次伏击战，不仅使法军的扫荡和补给图谋破产，还标志着革命武装力量的跨越式成长和人民团结的力量。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRS7HWy-_CKCDpJzySrxRQv7-xb5Le2ngLhMLkHB8l01Q/hatien.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRS7HWy-_CKCDpJzySrxRQv7-xb5Le2ngLhMLkHB8l01Q%2Fhatien.jpg.webp&q=75"></div>
 
 1945年底，法军从丐冷战线出发占领丐则，企图打通通往隆美、渭清、迪石和上乌明北部地区的道路。芹苴、迪石的主力部队与新富盛乡游击队坚守阵地，在这条交通要道上不断阻击敌军。掌握敌方运兵运粮机动车队的行动规律后，我军决定在寻于桥头设伏。
 
@@ -1914,7 +1914,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 摆脱德国法西斯的占领后，法国经济遭受重创，政局持续动荡，仅1946年就更换了四任总理。对于巴黎当局而言，重新夺回原有的殖民地体系，尤其是资源丰富的印度支那，被视为恢复经济和重振国际大国地位的关键。在法国国内，殖民主义主战派日益占据上风，直接破坏了枫丹白露会议（1946年7月至9月）后的和平谈判努力。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/B0XykLHbGRDSW7rD2aHIKJzaGcHqw9hwd3ECYTz6rz5bl8z-NQ__sX6PM5YQThBl/1812kahngchien2.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKJzaGcHqw9hwd3ECYTz6rz5bl8z-NQ__sX6PM5YQThBl%2F1812kahngchien2.jpg.avif&q=75"></div>
 
 1946年7月6日，在法国举行的枫丹白露会议开幕式全景。（图片来源：越南国家档案中心）
 
@@ -1936,7 +1936,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 1946年12月19日20时03分，河内打响了抗战的第一枪。此后，越南军民为保卫首都进行了长达60个昼夜的顽强战斗，初步粉碎了法国殖民主义者“速战速决”的战略，同时在当时的国际媒体和舆论界引起了强烈反响。早在1946年底，法国《人道报》（L'Humanité）等进步报刊以及美联社（AP）、《纽约时报》等西方媒体，就不得不接连报道越南军民面对一支装备先进武器的职业远征军所展现出的超乎想象的激烈抵抗。正是这一顽强战斗的实践，迫使世界认识到，越南是一个不可征服的独立实体，从而逐步打破被围困和孤立的局面，进而于1950年初获得中国、苏联及各人民民主国家的正式外交承认。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/B0XykLHbGRDSW7rD2aHIKJzaGcHqw9hwd3ECYTz6rz5iRjP_po2cHEMd6ivYThAE/1812khangchien3.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKJzaGcHqw9hwd3ECYTz6rz5iRjP_po2cHEMd6ivYThAE%2F1812khangchien3.jpg.avif&q=75"></div>
 
 法国及其他西方国家报刊对1946年底越南军民战斗情况的报道。（资料图片）
 
@@ -1954,7 +1954,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 1946年12月19日，越南全国范围内爆发了抗击法国殖民侵略者的战争，开启了保卫民族独立的长期抗战。奋起保卫祖国的决心背后，不仅有党和政府的意志，还有广大人民群众团结起来的力量。这一力量是在越盟阵线、各救国会以及后来的越南国民联合会（简称越联会）动员、团结和组织爱国力量的过程中逐步形成并得到巩固的。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTqhn7GNt0-hwOiIAi7tADAZQ5Jr1bWFxcwEKD-Lo6D6Y6vHqT9pmbvjBd0hG2YbIo0xGs9TtPuR-3ntdsQ36cKDSPjOnuAZ5AEqJAGTcIdH9vGNobyw_ffSbDLqTh8WcFyX1-Hsfjs9U_TL5y_7406ZKW_sMV9Z9xNXITa6Kjja1qLO3YGFgzJJYDMu9lAENJw/vnanet-potal-80-nam-ngay-toan-quoc-khang-chien-19121946-19122026-tu-khat-vong-doc-lap-hoa-binh-den-khat-vong-phat-trien.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTqhn7GNt0-hwOiIAi7tADAZQ5Jr1bWFxcwEKD-Lo6D6Y6vHqT9pmbvjBd0hG2YbIo0xGs9TtPuR-3ntdsQ36cKDSPjOnuAZ5AEqJAGTcIdH9vGNobyw_ffSbDLqTh8WcFyX1-Hsfjs9U_TL5y_7406ZKW_sMV9Z9xNXITa6Kjja1qLO3YGFgzJJYDMu9lAENJw%2Fvnanet-potal-80-nam-ngay-toan-quoc-khang-chien-19121946-19122026-tu-khat-vong-doc-lap-hoa-binh-den-khat-vong-phat-trien.jpg.webp&q=75"></div>
 
 在革命政权尚处于初创阶段、国家面临重重困难的背景下，各阵线组织在扩大全民团结、巩固革命政权的政治和社会基础、动员人民参与国家建设和保卫事业方面发挥了重要作用。
 
@@ -1994,7 +1994,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 此访有助于落实越共十四大确定的对外路线，传播越南作为积极、主动并为湄澜合作作出实质性贡献的成员国形象，发挥越南在湄澜合作中的核心作用，推动合作走深走实、取得实效。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW1jN2hAHEYl2o7n9j93sP37f8MBYn4kLqCpzy0hbR_mu/1-6767.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW1jN2hAHEYl2o7n9j93sP37f8MBYn4kLqCpzy0hbR_mu%2F1-6767.jpg.avif&q=75"></div>
 
 越南政府总理黎明兴。（图片来源：越通社）
 
@@ -2004,7 +2004,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 湄澜合作秉持协商一致、平等、协调配合、互利以及尊重《联合国宪章》和国际法等基本原则，不断发展并取得诸多成就，为各国人民带来实实在在的利益。湄澜合作专项基金于2017年设立，旨在支持各成员国在落实湄澜合作行动计划过程中实施的中小型项目。迄今为止，中国已向该基金出资3亿美元，基金已为各国近1000个项目提供资金支持。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWycMao0f7EOo6y-0YabsFlhegwcJimUq1dyCCZ8PxUGZ/2-628.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWycMao0f7EOo6y-0YabsFlhegwcJimUq1dyCCZ8PxUGZ%2F2-628.jpg.avif&q=75"></div>
 
 （七）司法和执法合作（2025年新增）。
 
@@ -2012,7 +2012,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 2026年，越南主办第二届湄澜水资源合作部长级会议，主题为“促进全流域合作，迈向湄公河—澜沧江流域水资源可持续发展”。会议期间举行了《关于共享湄公河—澜沧江流域水文信息的谅解备忘录》签署仪式，各方同意共享24个重点水文站的实时信息。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW5Xfuw7s0zV4tYqQ9ROqRtwAVgyZUzLOG4OqP72GHkzp/3-2048.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW5Xfuw7s0zV4tYqQ9ROqRtwAVgyZUzLOG4OqP72GHkzp%2F3-2048.jpg.avif&q=75"></div>
 
 2026年11月19日，第二届湄澜水资源合作部长级会议在河内举行。（图片来源：越南政府电子报）
 
@@ -2020,13 +2020,13 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 此次会议将开启合作新阶段，目标是提升合作成效、提升区域联通水平、提升各成员国自强能力等迈入新的合作十年，越南希望巩固和发扬已有成果，同时创新合作思维和方式，推动合作重心从拓展领域切实转向提高质量、落实成效以及产出具体成果的能力。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW_U_dLhWX_bA_5k1ZKjbzwfUZC2kbuWazqdZRQDBH6K_/4-2358.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW_U_dLhWX_bA_5k1ZKjbzwfUZC2kbuWazqdZRQDBH6K_%2F4-2358.jpg.avif&q=75"></div>
 
 2026年11月4日，越共中央政治局委员、外交部长黎怀忠在中国北京举行的湄澜合作第十一次外长会上与各代表团团长合影。（图片来源：越通社）
 
 除具有多边意义外，黎明兴总理此次出访也有助于进一步加强越中关系。2026年以来，两国关系保持良好发展势头，并取得了积极进展。双方继续通过多种灵活形式开展高层交流与接触。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWwLvrHPSC16OPFiXF5vFJVEFU5PczmP3OoGdV12VLcXS/5-1872.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWwLvrHPSC16OPFiXF5vFJVEFU5PczmP3OoGdV12VLcXS%2F5-1872.jpg.avif&q=75"></div>
 
 2026年5月12日，黎明兴总理会见中华人民共和国驻越南特命全权大使何炜。（图片来源：越通社）
 
@@ -2034,7 +2034,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 双方在重点领域上的交流与合作持续开展，其中亮点包括首次举行外交-国防-公安部长级会议，第十届越中边境国防友好交流活动，以及第九次打击犯罪部长级会议。双方司法合作持续推进并不断深化，定期开展代表团互访，分享司法改革经验，开展干部培训和司法协助合作，共同打击跨国犯罪，并妥善处理两国民间交往、经贸和投资活动中产生的法律问题。地方合作十分活跃，务实性不断增强。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW6y1VFcNc5B-pytR6kHgpC7udBDzKEeYrbLGpmBdqpo0/6-1304.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW6y1VFcNc5B-pytR6kHgpC7udBDzKEeYrbLGpmBdqpo0%2F6-1304.jpg.avif&q=75"></div>
 
 2026年11月28日，越中（谅山）国际贸易旅游博览会开幕。（图片来源：越通社）
 
@@ -2042,7 +2042,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 有关旅游合作方面，2025年，越南接待中国游客528万人次，占入境外国游客总数的25%，中国位居越南客源市场首位。2026年前11个月，越南接待中国游客约482万人次，同比增长12.6%。双方本着加强多边协调与合作的精神，在多边机制框架内保持良好协调与合作。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW089PDQQnPgcs9uXihforh0OiViRFM8MFiMmr0jJdyay/7-6047.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW089PDQQnPgcs9uXihforh0OiViRFM8MFiMmr0jJdyay%2F7-6047.jpg.avif&q=75"></div>
 
 2026年12月25日，嘉莱省在符吉机场迎接一架来自中国深圳的包机，机上载有185名国际游客。（图片来源：越通社）
 
@@ -2050,7 +2050,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 越南政府总理此次访华将有力推动两国共识和协议的落实，将其转化为具体工程项目和合作成果，让两国人民和企业从中获益。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW4F5vWn2M_elOd_qoMP2iISlLQ1c--vuq7bhww21P6LV/8-9469.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW4F5vWn2M_elOd_qoMP2iISlLQ1c--vuq7bhww21P6LV%2F8-9469.jpg.avif&q=75"></div>
 
 2026年9月21日晚，由中国云南省代表团于2026年9月20日至22日在越南举办的2026越中中秋文艺晚会和“月照澜湄一江情”幸福云工坊中秋文明集市活动在剑湖剧院（河内），举行。（图片来源：越通社）
 
@@ -2074,13 +2074,13 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 在越美关系方面，苏林总书记、国家主席此次开展双边活动取得多项突出成果，为越美关系树立了新的里程碑，为两国关系在新的发展阶段注入了新的动力。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOcYRuF92em0IBOCa-FEUHo/1.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOcYRuF92em0IBOCa-FEUHo%2F1.jpg.avif&q=75"></div>
 
 当地时间2026年12月15日下午（河内时间16日上午），越共中央总书记、国家主席苏林和越南高级代表团圆满结束了应邀赴美出席2026年二十国集团峰会并开展双边活动之行。
 
 越共中央总书记、国家主席苏林率领越南高级代表团出席2026年二十国集团峰会首日各项活动。峰会由美国总统唐纳德·特朗普主持，G20成员国领导人及受邀国家高级领导人出席。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/dyA4fZRzbF0ygzb83TOqqHawVCyM2ampECqMBdINzo_BT-F10GW0D8PupzFbzhe7/2.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FdyA4fZRzbF0ygzb83TOqqHawVCyM2ampECqMBdINzo_BT-F10GW0D8PupzFbzhe7%2F2.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林出席二十国集团峰会第二阶段全体会议。（图片来源：越通社）
 
@@ -2092,7 +2092,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 第三，充分发挥二十国集团的潜力和战略地位，在国际层面破解资源、人力资源和技术基础设施方面的瓶颈；引导资本流向高生产率领域，确保知识开放流动，推动构建安全、多元且发展中国家深度参与的新技术供应链，让技术革命为所有国家带来繁荣。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPAdJFZ5lgOarCy97ip89MB/3.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPAdJFZ5lgOarCy97ip89MB%2F3.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林出席2026年二十国集团峰会第一阶段会议。（图片来源：越通社）
 
@@ -2100,7 +2100,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 越共中央总书记、国家主席苏林出席2026年全球技术论坛并发表讲话。该论坛在二十国集团峰会前夕举行，汇聚了世界各国领导人、代表性企业以及学者和科学家，共同探讨人工智能、能源、数字资产以及塑造前沿技术的规则等议题。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPMmmCYngxmma_oN2S2DzEp/4.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPMmmCYngxmma_oN2S2DzEp%2F4.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林在2026年全球技术论坛上发表讲话。（图片来源：越通社）
 
@@ -2110,7 +2110,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 苏林总书记、国家主席提出四大重点合作方向：一是共同研究、设计和开发技术；二是共同投资新的增长基础；三是共同发展以企业为主体的创新生态系统；四是共同培养数字时代的人力资源。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOvCDg1TOIejfCJr9_wV7OW/5.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOvCDg1TOIejfCJr9_wV7OW%2F5.jpg.avif&q=75"></div>
 
 出席2026年全球技术论坛的各位代表。（图片来源：越通社）
 
@@ -2120,7 +2120,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 我们将继续落实越南与美国各地方、各企业之间现有的项目和协议，包括此次签署的协议，推动不仅在经济领域的合作，而且巩固政治互信、推进国际合作，为了两国人民的利益，也为了各地区的和平、合作与发展。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zNoso68vWwSL5Rg8uYq_6ih/6.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zNoso68vWwSL5Rg8uYq_6ih%2F6.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林见证越美合作文件及商业合同交换仪式。（图片来源：越通社）
 
@@ -2132,7 +2132,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 双方一致同意，今后继续加快细化和有效落实高层协议与共识，增进政治互信，提升各领域合作质量与实效，夯实民意基础，推动两党两国关系不断向纵深发展，取得更加务实、可持续的成果。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOd7HQ8V3dm4PaBInNC8Vv8/7.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOd7HQ8V3dm4PaBInNC8Vv8%2F7.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林与荷兰首相罗布·耶滕举行双边会见。（图片来源：越通社 ）
 
@@ -2140,13 +2140,13 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 在与印度总理纳伦德拉·莫迪交流时，苏林总书记、国家主席强调，越南始终重视并将对印关系置于高度优先地位。双方高度评价近年来两国合作成果，一致同意加强两国经济对接，在纺织服装、制药、机械制造、电子等优势互补领域加强供应链和价值链连接；进一步推动海运互联互通，发挥两国的优势与地缘战略地位。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zMhhoquaeq87bkAtMmvnCSk/8.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zMhhoquaeq87bkAtMmvnCSk%2F8.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林与印度总理纳伦德拉·莫迪举行双边会见。（图片来源：越通社）
 
 在会见新加坡总理黄循财期间，两国领导人重申继续保持双边关系的强劲势头的决心，并同意继续保持两国高层之间的经常性接触，以便及时就推动双边关系的举措深入交换意见，推动越南与新加坡全面战略伙伴关系日益走深走实，成为助力两国在新阶段成功实现各自发展目标的重要动力。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPEKo5PoVYiH1OTKweHaJiQ/9.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPEKo5PoVYiH1OTKweHaJiQ%2F9.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林会见新加坡总理黄循财。（图片来源：越通社）
 
@@ -2154,7 +2154,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 双方一致同意进一步加强在地区和国际场合，特别是东盟和联合国的密切合作和立场协调，巩固和发挥东盟中心作用，建设强大、团结的东盟共同体。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zP-Zsqz2Pf89jqtCIYnfiSJ/10.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zP-Zsqz2Pf89jqtCIYnfiSJ%2F10.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林会见印度尼西亚总统普拉博沃·苏比安托。（图片来源：越通社）
 
@@ -2164,13 +2164,13 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 两位领导人认为，科技是两国合作的重要领域，发展潜力广阔。苏林总书记、国家主席建议加强航空航天、高铁、矿产等领域的科研合作、技术转让和技术自主能力建设，同时及时解决合作项目推进过程中遇到的困难，确保项目顺利实施。苏林总书记、国家主席对法国议会批准《越南与欧盟投资保护协定》（EVIPA）表示欢迎，认为这将为越南、法国及欧盟企业深化投资合作创造更多机遇。双方还同意继续有效落实《越南与欧盟自由贸易协定》（EVFTA）。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPCxtS27OHpRqiMdi8PBT0p/11.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPCxtS27OHpRqiMdi8PBT0p%2F11.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林会见法国总统埃马纽埃尔·马克龙。（图片来源：越通社）
 
 在与意大利总理焦尔吉娅·梅洛尼交谈时，苏林总书记、国家主席强调，意大利是越南在欧盟头等重要伙伴，希望在所有渠道进一步加强越意战略伙伴关系。梅洛尼总理表示希望在适当时候早日访问越南。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zN7nDvB0DJiYuC0CWm6nroL/12.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zN7nDvB0DJiYuC0CWm6nroL%2F12.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林会见意大利总理焦尔吉娅·梅洛尼。（图片来源：越通社）
 
@@ -2178,13 +2178,13 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 在会见乌兹别克斯坦总统沙夫卡特·米尔济约耶夫时，苏林总书记、国家主席表示，越方一直重视对乌兹别克斯坦的各领域传统友好合作关系，始终铭记乌兹别克斯坦对越南的宝贵支持。沙夫卡特·米尔济约耶夫总统对越南革新40年来取得显著成就深感佩服，希望借鉴和研究越南发展经验。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zNtAaV76QBFxU4Ze0LBTMcw/13.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zNtAaV76QBFxU4Ze0LBTMcw%2F13.jpg.avif&q=75"></div>
 
 苏林总书记、国家主席会见乌兹别克斯坦总统沙夫卡特·米尔济约耶夫。（图片来源：越通社）
 
 双方一致同意加强各级别、各渠道交往；通过有关政策、法律、市场情况与需求以及各自国家潜在出口产品清单的沟通与交流，为两国企业在各自市场上寻求商机创造便利条件，让双边贸易额与两国关系水平相称；推进艺术、体育代表团交流、旅游合作和民间交往等活动。越南愿意为力推乌兹别克斯坦与东南亚各国合作搭建桥梁；双方继续在国际和地区舞台上密切协调、相互支持。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOc2qTVnsoZ_EekSWIzptcO/14.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOc2qTVnsoZ_EekSWIzptcO%2F14.jpg.avif&q=75"></div>
 
 苏林总书记、国家主席会见威廉·鲁托总统。(图片来源：越通社)
 
@@ -2196,7 +2196,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 在与俄罗斯外长谢尔盖·拉夫罗夫交谈时，苏林总书记、国家主席高度评价双方在不断推动越俄全面战略伙伴关系方面所取得的成果。谢尔盖·拉夫罗夫外长表示，越南始终是俄罗斯在亚太地区政策中的可靠伙伴和优先方向。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zN2am-zIOusD5zRqaMWrR19/15.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zN2am-zIOusD5zRqaMWrR19%2F15.jpg.avif&q=75"></div>
 
 苏林总书记、国家主席出席在2026年二十国集团领导人峰会第一阶段会议。（图片来源：越通社）
 
@@ -2204,7 +2204,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 美国总统唐纳德·特朗普在签署仪式上对媒体发表讲话时表示，很高兴接待苏林总书记、国家主席，高度评价苏林总书记、国家主席的领导，并强调两国领导人之间的相互理解。特朗普总统指出，越南是美国第七大贸易伙伴，两国经贸关系为两国人民带来了巨大利益。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPY7U0L4Q24wp2riaRbFZeQ/16.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPY7U0L4Q24wp2riaRbFZeQ%2F16.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普及各位代表合影。（图片来源：越通社）
 
@@ -2216,7 +2216,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 值此之际，越共中央总书记、国家主席苏林诚挚邀请美国总统唐纳德·特朗普对越南进行国事访问并出席2027年亚太经合组织（APEC）领导人会议，同时邀请美国企业赴越南考察，了解并把握投资经营合作机遇。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zNwOCURS8E4csPul5dyNwbP/17.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zNwOCURS8E4csPul5dyNwbP%2F17.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普签署联合声明，结束越美《对等、公平与平衡贸易协定》（ART）谈判。（图片来源：越通社）
 
@@ -2234,7 +2234,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 《海峡时报》、《日经亚洲》、《福布斯》和财经日报《商业标准报》等国际新闻机构和媒体纷纷报道了此次事件，认为两国领导人签署确认结束ART谈判的联合声明，标志着越美经济关系向前迈进了一步，有助于落实越美全面战略伙伴关系框架，并为促进双边经济合作注入动力。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zM1cgctBNG__roTpmca5yhy/18.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zM1cgctBNG__roTpmca5yhy%2F18.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普。（图片来源：越通社）
 
@@ -2246,7 +2246,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 特朗普总统对苏林总书记、国家主席出席G20峰会表示欢迎，表达了对越南国家和人民的喜爱，高度评价越南经济社会发展所取得的成就以及国际地位的不断提升。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/dyA4fZRzbF0ygzb83TOqqHawVCyM2ampECqMBdINzo-PQ4OAkdeICKINhZiACIRA/19.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FdyA4fZRzbF0ygzb83TOqqHawVCyM2ampECqMBdINzo-PQ4OAkdeICKINhZiACIRA%2F19.jpg.avif&q=75"></div>
 
 特朗普总统高度评价越南为推动双边经贸关系发展所展现的诚意和作出的切实努力，欢迎两国企业达成大额合同和协议，并相信结束ART协定谈判将为双方开辟更多新的合作机遇。
 
@@ -2258,7 +2258,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 苏林总书记、国家主席建议越南与FedEx制定更具长远眼光的合作计划，重点发展航空货运枢纽，拓展航空网络和国际贸易连接，推进物流和通关数字化，支持发展越南企业和人才培养。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zNY9uythCSTL0Q0rNJoIjFs/20.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zNY9uythCSTL0Q0rNJoIjFs%2F20.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林会见联邦快递（FedEx）集团国际业务首席运营官兼航空业务首席执行官理查德·W·史密斯。（图片来源：越通社）
 
@@ -2270,7 +2270,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 会见阿特拉斯航空全球控股公司（Atlas Air Worldwide）的首席执行官是迈克尔·斯蒂恩时，苏林总书记、国家主席希望继续研究增加航班频次、提升服务质量、开发货运航线以满足实际需求，从而为促进越美贸易和谐可持续发展做出贡献。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPM4i_N_NEDmSP7Zmf4Zovy/21.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPM4i_N_NEDmSP7Zmf4Zovy%2F21.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林会见阿特拉斯航空全球控股公司的首席执行官是迈克尔·斯蒂恩。（图片来源：越通社）
 
@@ -2282,7 +2282,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 越共中央总书记、国家主席苏林相信，凭借越南航空市场的发展潜力以及FTAI Aviation的能力和经验，双方合作将继续扩大，为企业带来切实利益，为越南航空业发展和越美经济关系作出积极贡献。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOyssFHs6Np19cZhu0XSyxN/22.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOyssFHs6Np19cZhu0XSyxN%2F22.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林会见FTAI Aviation 总裁戴维·莫雷诺。（图片来源：越通社）
 
@@ -2292,7 +2292,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 在会见特朗普集团执行副总裁埃里克·特朗普（Eric Trump）时，越共中央总书记、国家主席苏林欢迎特朗普集团赴越南开展投资合作，为推动越美关系发展，特别是在旅游和服务领域的合作作出贡献。苏林总书记、国家主席强调，美国是越南最重要的战略伙伴之一，并表示，经济、投资和科技合作是越美全面战略伙伴关系框架下的重要支柱。越南将继续为美国企业在越南投资经营创造有利条件，推动将良好构想转化为具体合作项目，为两国企业和人民带来切实利益。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zNat4qtMPocb4au78XSsuh0/23.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zNat4qtMPocb4au78XSsuh0%2F23.jpg.avif&q=75"></div>
 
 苏林总书记、国家主席会见特朗普集团执行副总裁埃里克·特朗普。（图片来源：越通社）
 
@@ -2304,7 +2304,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 越共中央总书记、国家主席苏林表示，越南正大力推进制度、基础设施和人力资源三大战略突破，朝着2045年成为高收入发达国家的目标迈进。越南优先吸引与技术转让、人才培养以及同本土企业联结挂钩的投资项目，愿积极为外国投资者深化与越南合作伙伴对接提供支持。苏林总书记、国家主席建议进一步推动双向投资，并诚挚邀请美国企业界赴越出席2027 APEC年系列活动。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOcZlV2Q1ZT6dOPAXBRMs-B/24.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOcZlV2Q1ZT6dOPAXBRMs-B%2F24.jpg.avif&q=75"></div>
 
 苏林总书记、国家主席与美国企业领导人。（图片来源：越通社）
 
@@ -2332,7 +2332,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 2026年12月31日上午，越南国家银行所公布的越盾对美元的中心汇率为25702。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw3MBbRJSwBk_POM8_ENc1DJpCk1RNfCdzf9gd5gFU7d6Q/1.png.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw3MBbRJSwBk_POM8_ENc1DJpCk1RNfCdzf9gd5gFU7d6Q%2F1.png.webp&q=75"></div>
 
 2026年12月31日星期四 18:59
 
@@ -2368,6 +2368,12 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 值此海地共和国独立223周年（1804年1月1日—2027年1月1日）之际， 12月31日，越南政府总理黎明兴向海地总理阿利克斯·迪迪埃·菲斯-艾梅（Alix Didier Fils-Aime）致贺电。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.nhandan.vn%2Fassets%2Fweb%2Fstyles%2Fimg%2Fshare_fb.jpg&q=75"></div>
+
+2027年01月01日星期五 10:20
+
+老挝驻越南大使坎葆·恩塔万表示，老挝与越南特殊关系正迈入新的发展阶段，其中，科技、数字化转型和网络安全正成为日益重要的合作领域。
+
 標籤：海地、贺电、'海地、贺电'
 
 
@@ -2378,7 +2384,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 12月31日，越共中央宣教部在河内举行全国2026年宣教工作总结暨2027年任务部署会议。越共中央总书记、国家主席苏林出席并发表指导性讲话。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw5HCvXzLnm7fXJpV6XmR4jM4vYXaWgi42z-qEEV-fnvlQ/261231a01.png.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw5HCvXzLnm7fXJpV6XmR4jM4vYXaWgi42z-qEEV-fnvlQ%2F261231a01.png.webp&q=75"></div>
 
 据越通社报道，越共中央政治局委员、中央书记处书记、中央宣教部部长郑文决在致开幕辞时表示，2026年，宣教工作在全党、整个政治体系和人民共同努力下取得了重要成果，为落实越共十四大决议、维护思想基础、凝聚社会共识和推动经济社会发展作出贡献。此次会议集中评估成果、指出限制和原因，确定2027年重点任务和措施。
 
@@ -2404,7 +2410,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 12月31日上午，越南政府副总理胡国勇在政府驻地主持召开科技、创新与战略技术发展工作组（隶属于中央科技、创新与数字化转型指导委员会）会议，评估2026年任务实施情况，部署2027年任务，并就半导体产业发展进行讨论。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iqfKwz4hc2Cyqn6wxSZbkT8XG8fCSmVKghKMP9LMzuzQ/3112dung.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iqfKwz4hc2Cyqn6wxSZbkT8XG8fCSmVKghKMP9LMzuzQ%2F3112dung.jpg.webp&q=75"></div>
 
 据越通社报道，胡国勇副总理发表总结讲话时对2026年所取得的各项成果，特别是在完善体制机制、释放科技、创新与数字化转型发展资源等方面所取得的成果给予肯定。在半导体产业领域，越南已有86家芯片设计企业，超额完成2026年提出的75家企业目标；芯片制造、封装和测试基础设施正逐步形成。
 
@@ -2456,7 +2462,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 制定国家计划，发展具有引领作用的企业和基础工业企业。发挥国有企业在战略领域的作用，发展大型私营集团，鼓励企业对外投资，以引进并掌握核心技术和战略性知识产权。优先考虑能够转让技术、培训人才、扶持本土供应商研发的外商直接投资（FDI）项目，将优惠政策与承诺履行情况挂钩，并确保符合相关法律和国际承诺。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_c-PaDdYCWfXx9JpLIC8Tvp/1-2932.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_c-PaDdYCWfXx9JpLIC8Tvp%2F1-2932.jpg.avif&q=75"></div>
 
 苏林总书记、国家主席在会上发表讲话。
 
@@ -2492,7 +2498,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 关于下一阶段的任务，黎明兴要求政府办公厅重点提升干部队伍素质，确保干部政治坚定、专业扎实、业务精通、熟悉实际情况；继续从根本上革新政策参谋思维，增强研究和战略预测能力。提出的建议必须具有坚实的政治、法律和实践依据，明确解决方案、资源保障、实施路线图及责任分工。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmemtlozc-GdfBirxoYjBdoUaIZD1sBW61-cp7-WpIMMI/thutuong1.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmemtlozc-GdfBirxoYjBdoUaIZD1sBW61-cp7-WpIMMI%2Fthutuong1.jpg.avif&q=75"></div>
 
 会议场面。（图：清江 摄）
 
@@ -2518,7 +2524,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 *2026-12-30 22:46｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRQwLK23k7rzbSFGqG9WmLEHkO3i02eaoDnB-9VyY4dbg/phil.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRQwLK23k7rzbSFGqG9WmLEHkO3i02eaoDnB-9VyY4dbg%2Fphil.jpg.webp&q=75"></div>
 
 据越通社驻东南亚记者报道，12月30日，越南社会主义共和国驻菲律宾共和国特命全权大使赖太平在结束驻菲任期（2023—2026年）之际前往菲律宾总统府辞行拜会菲律宾总统费迪南德·罗慕尔德兹·马科斯。
 
@@ -2570,7 +2576,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 *2026-12-30 19:39｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQlWp_laP2towV3GoOiSZE50f5qZE3xpdvBXEDcfet3xA/phamgiatuc.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQlWp_laP2towV3GoOiSZE50f5qZE3xpdvBXEDcfet3xA%2Fphamgiatuc.jpg.webp&q=75"></div>
 
 越共中央总书记、国家主席苏林11月19日在中国深圳正式接任2027 APEC年东道主职责。担任2027年APEC东道主是彰显越南在区域合作中地位与责任日益提升的重要里程碑。本报刊登2027年APEC国家委员会主席、政府常务副总理范嘉足撰写的署名文章《越南与APEC共创共同繁荣的未来》的主要内容。
 
@@ -2606,7 +2612,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 12月29日，越南驻老挝大使馆在首都万象与老挝新闻媒体管理机构、主要新闻媒体机构以及常驻老挝的4家越南新闻机构举行信息宣传工作会议，总结2026年宣传协作工作，并启动2027年“越老团结友好年”的宣传工作方向。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQkniUuDF7E9MqS_96Cm9VHgwfuqLfh0iGPSt3dSlv9aL0NW-PM33PHSaG32qEhJmpRFjjI7fYMXoMcL4KkDbjrnbOEpu5MXzc8qLu2yLP9EkZ5N8E-wEHgDWn6FecAXm-gi56dGOOCrqQs40B0t_UuqYg5qkzps_kqBeYaZwRJkw/vnanet-vna-potal-day-manh-hop-tac-thong-tin-tuyen-truyen-huong-toi-nam-doan-ket-huu-nghi-viet-nam-lao.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQkniUuDF7E9MqS_96Cm9VHgwfuqLfh0iGPSt3dSlv9aL0NW-PM33PHSaG32qEhJmpRFjjI7fYMXoMcL4KkDbjrnbOEpu5MXzc8qLu2yLP9EkZ5N8E-wEHgDWn6FecAXm-gi56dGOOCrqQs40B0t_UuqYg5qkzps_kqBeYaZwRJkw%2Fvnanet-vna-potal-day-manh-hop-tac-thong-tin-tuyen-truyen-huong-toi-nam-doan-ket-huu-nghi-viet-nam-lao.jpg.webp&q=75"></div>
 
 越南驻老挝大使阮明心在会上发表讲话时强调，在世界和地区形势复杂多变的背景下，越老伟大友谊、特殊团结、全面合作和战略对接关系不断得到巩固，并提升至新的高度。其中，对外信息工作和新闻传播工作真正发挥了“连接的血脉、牢固的桥梁”作用，传播两党路线、两国政策以及两国人民之间的深厚情谊。
 
@@ -2654,7 +2660,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 *2026-12-30 19:12｜更新：2026-12-30 19:40｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhpz2BmO8s5eagvzTlJW2c0J_qCQ0WvAxDacU64z4HPug/a5-bnd.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhpz2BmO8s5eagvzTlJW2c0J_qCQ0WvAxDacU64z4HPug%2Fa5-bnd.jpg.webp&q=75"></div>
 
 越共中央总书记、国家主席苏林要求中央政策与战略部加强战略研究和预测，确保各项政策建议始终立足国家和民族利益，绝不能受到局部利益和利益集团左右。
 
@@ -2694,7 +2700,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 作为军队和国家军事艺术科学研究领先中心，国防学院已主持研究了各级科研课题1400余项，编撰了7500余份文献资料和教材。多项成果在“未雨绸缪”保卫祖国、建设社会主义与保卫祖国的关系、新形势下祖国保卫软实力发展等方面具有深刻的理论和实践价值，为发展越南军事科学与艺术作出了贡献，并就国防与安全领域的诸多战略性问题向党和国家建言献策。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmemtlozc-GdfBirxoYjBdoUsxJ9-2LddurRD7oLGrfGk/hvqp3.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmemtlozc-GdfBirxoYjBdoUsxJ9-2LddurRD7oLGrfGk%2Fhvqp3.jpg.avif&q=75"></div>
 
 出席活动的各位领导、代表。（图：登科 摄）
 
@@ -2704,7 +2710,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 苏林总书记、国家主席要求，要大力创新训练与培训工作，推动由单纯传授知识向培养战略思维、系统思维和实践组织能力深刻转变；着力培养具有坚定政治定力、独立创新思维以及复杂局势预判与处置能力的战役—战略级干部。要提高对党和国家中央管理高级干部的国防与安全知识培训质量，特别是加强对中央各部委、行业以及地方国防与安全任务的研判、评估和指导能力培养。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmemtlozc-GdfBirxoYjBdoXNIECuvOMWdYCbW6V7SPD-/hvqp1.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmemtlozc-GdfBirxoYjBdoXNIECuvOMWdYCbW6V7SPD-%2Fhvqp1.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林向国防部国防学院授予胡志明勋章。（图：登科 摄）
 
@@ -2714,7 +2720,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 在当前形势下，国防学院需继续研究制定斗争举措，挫败“和平演变”、暴乱颠覆、助推内部“自我演变”“自我转化”以及军队“非政治化”等一切阴谋。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmemtlozc-GdfBirxoYjBdoW8unmiciPbJNP6FHYap786/hvqp4.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmemtlozc-GdfBirxoYjBdoW8unmiciPbJNP6FHYap786%2Fhvqp4.jpg.avif&q=75"></div>
 
 苏林总书记、国家主席同各位代表合影留念。（图：登科 摄）
 
@@ -2734,7 +2740,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 在保林乡二西邑，一条条党旗国旗迎风飘扬、鲜花繁茂、灯火通明的道路彻底改变了居民区的面貌。为这一蜕变作出突出贡献的，正是二西邑党支部原书记潘氏娥（1961年生）。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSvCn-OYWpgLHFpEF3vK-1VOOIzOJBooG19B9MjdoErqw/dangvien.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSvCn-OYWpgLHFpEF3vK-1VOOIzOJBooG19B9MjdoErqw%2Fdangvien.jpg.webp&q=75"></div>
 
 在保林（Bàu Lâm）乡二西邑，一条条党旗国旗迎风飘扬、鲜花繁茂、灯火通明的道路彻底改变了居民区的面貌。为这一蜕变作出突出贡献的，正是二西邑党支部原书记潘氏娥（1961年出生）。
 
@@ -2768,7 +2774,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 *2026-12-30 18:45｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRqfsIdNaSR7WjSZ-oBerpvlHQm4Gj1Dm6RKVL1pfjtnA/daisu.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRqfsIdNaSR7WjSZ-oBerpvlHQm4Gj1Dm6RKVL1pfjtnA%2Fdaisu.jpg.webp&q=75"></div>
 
 在2026年收官，2027年降临这一重要里程碑，越通社驻首尔记者就越韩全面战略伙伴关系取得的突出成就、新合作前景、侨务工作，以及两国建交35周年纪念活动和越南担任2027 APEC东道主之年的外交方向，对越南驻韩国特命全权大使武胡进行了专访。
 
@@ -2800,7 +2806,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 12月29日，越南驻埃及大使阮南阳与埃及国防部国防武官事务机构负责人穆罕默德·科塔特（Mohamed Kotat）少将举行工作会晤，旨在推动两国安全和国防合作，特别是推进越南在开罗设立国防武官处的进程。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQJmTpDOgJi0hKnI7OsqTxkqYg5qkzps_kqBeYaZwRJkw/cairo.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQJmTpDOgJi0hKnI7OsqTxkqYg5qkzps_kqBeYaZwRJkw%2Fcairo.jpg.webp&q=75"></div>
 
 会晤中，双方就近期越南与埃及安全和国防合作情况交换意见，其中包括由埃及军工生产部部长萨拉赫·苏莱曼·贡布拉特（Salah Soliman Gomblat）率领的该部代表团不久前访问越南并出席第三届越南国际防务展（2026年12月10日至13日）。
 
@@ -2818,7 +2824,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 *2026-12-30 16:21｜更新：2026-12-30 18:49｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIi8PEvhd17Lo689budfFVKjSEKteaMYdV0_HxCXS1yQJQ/ngoai-giao.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIi8PEvhd17Lo689budfFVKjSEKteaMYdV0_HxCXS1yQJQ%2Fngoai-giao.jpg.webp&q=75"></div>
 
 越共十四大对外路线实施的第一年——2026年即将结束。在这一年，越南对外工作呈现出积极主动、坚定自信、务实高效的亮丽图景。尽管全球地缘政治形势风云变幻、难以预料，越南外交仍为维护和平稳定环境、提升国家国际地位作出了重要贡献。
 
@@ -2874,7 +2880,7 @@ ART谈判成功不仅为推动越美全面战略伙伴关系在科技等关键�
 
 *2026-12-29 22:40｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEbqLu5_4EgEIrIAhr1e_noTCDFCt-vVVioSxNA6M6gSA/onghungsua.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEbqLu5_4EgEIrIAhr1e_noTCDFCt-vVVioSxNA6M6gSA%2Fonghungsua.jpg.webp&q=75"></div>
 
 12月29日下午，越南政府总理黎明兴在河内出席财政部门2026年工作总结暨2027年重点任务部署会议。
 
@@ -2912,7 +2918,7 @@ ART谈判成功不仅为推动越美全面战略伙伴关系在科技等关键�
 
 *2026-12-29 22:35｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGeJJFYMEaZnI2OLpVl9CDW69IJdjUHHmlQYVKCddkUNw/leminhhung.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGeJJFYMEaZnI2OLpVl9CDW69IJdjUHHmlQYVKCddkUNw%2Fleminhhung.jpg.webp&q=75"></div>
 
 越南政府总理黎明兴要求文化、信息、体育和旅游行业着力提升2027年发展质量，推动文化真正成为国家发展的基础、内生动力和重要支撑。同时，要从2027年年初启动越南风土人情传播计划，借助2027年APEC会议契机，向国际社会展示越南的独特魅力。
 
@@ -2966,7 +2972,7 @@ ART谈判成功不仅为推动越美全面战略伙伴关系在科技等关键�
 
 *2026-12-29 22:31｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHUhUsQGohHDpCRRFFFGB5ITCDFCt-vVVioSxNA6M6gSA/quochoisua.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHUhUsQGohHDpCRRFFFGB5ITCDFCt-vVVioSxNA6M6gSA%2Fquochoisua.jpg.webp&q=75"></div>
 
 2026年国会10项代表性事件和活动公布仪式于12月29日下午在河内市举行。越共中央政治局委员、国会党委书记、国会主席陈青敏出席仪式。
 
@@ -3030,7 +3036,7 @@ ART谈判成功不仅为推动越美全面战略伙伴关系在科技等关键�
 
 作为指导委员会常设协助机构，越南外交部在会上介绍了筹备工作及方案实施方向。其中，“2027年越老团结友好年”开幕式预计于2027年1月在河内举行，届时越老两党、两国高层领导人将出席活动。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_d2uvWZlcj_DXbE4L-SLr7d/9-9596.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_d2uvWZlcj_DXbE4L-SLr7d%2F9-9596.jpg.avif&q=75"></div>
 
 指导委员会成员就纪念活动组织计划、各部门与地方间的协同配合、高层代表团互访、新闻宣传、文化交流、民间外交以及经费和后勤保障等议题进行了深入交流。与会意见就实施方向达成一致，并提出了确保工作进度与质量的切实举措。
 
@@ -3062,7 +3068,7 @@ ART谈判成功不仅为推动越美全面战略伙伴关系在科技等关键�
 
 范嘉足副总理还指出，要发挥国内市场优势，为越南企业和品牌进一步拓展国际市场创造条件；同时高度重视青年企业家提出的保护拥有50多年历史的越南品牌这一问题。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_dgaXLTaH8DbMvIBXwjvQwkpCk1RNfCdzf9gd5gFU7d6Q/vnanet-tuc.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>越共中央政治局委员、政府常务副总理范嘉足向越南青年企业家协会赠送纪念品。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_dgaXLTaH8DbMvIBXwjvQwkpCk1RNfCdzf9gd5gFU7d6Q%2Fvnanet-tuc.jpg.avif&q=75"></div><p align="center"><em>越共中央政治局委员、政府常务副总理范嘉足向越南青年企业家协会赠送纪念品。（图片来源：越通社）</em></p>
 
 越共中央委员、胡志明共产主义青年团中央委员会第一书记裴光辉表示，越南私营经济论坛打造了一个开放的对话平台，将生产经营实践中的问题与政策制定和完善过程联系起来。值得肯定的是，青年企业家群体不仅反映企业面临的困难和障碍，还主动开展研究、建言献策、提出解决方案，展现出愿与党和国家携手解决国家发展进程中所面临问题的积极态度。
 
@@ -3080,19 +3086,19 @@ ART谈判成功不仅为推动越美全面战略伙伴关系在科技等关键�
 
 重视文化发展是越南党和国家一贯坚持的方针。越共中央政治局关于越南文化发展的第80-NQ/TW号决议，以及政府、政府总理的指导和文化、体育与旅游部的支持，为各地创新文化设施和活动组织方式、扩大群众参与文化活动的机会创造了有利条件。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfCdVJt9aLoxmNTx8bxCsfaVlYsJDMfFkkzWupJ_MLX-C/dat02165.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>谅山省中心区域雄王路文化空间。（国达 摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfCdVJt9aLoxmNTx8bxCsfaVlYsJDMfFkkzWupJ_MLX-C%2Fdat02165.jpg.avif&q=75"></div><p align="center"><em>谅山省中心区域雄王路文化空间。（国达 摄）</em></p>
 
 每周六晚，谅山省梁文智坊的雄王路都会成为当地居民和游客的聚会场所。艺术舞台、弹琴声、天歌、斯里歌、伦歌、民间游戏、体育活动以及地方特产展位，共同营造出富有民族特色的社区文化空间。
 
 谅山省人民委员会副主席段青山表示，该省拥有众多历史遗迹、风景名胜和各民族丰富的文化宝藏，首要任务是让群众有条件了解、体验并为家乡的历史和文化价值感到自豪，使每一位居民都成为保护和传播谅山文化特色的主体。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfI-_eR8UVcS3fQPtLQMVmIIbYb3Dn2hgHdHsKFhYW7S7xCDTiRb6HNTZLBGyw3_EmsgnUKuHH5gPcT8bepCjpFEmQ_ZN8aF6sE0_fl6ksmXWsXFXXcGbVlD7zWr9hL2ni_18TQcrfWMCcAhk7AWuBTE/1783780164934-8097178854742242033-8097178854742242033-5df2864bd3b0d93406071243b010f90f.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>谅山省领导举行雄王路文化空间开幕仪式。（国达 摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfI-_eR8UVcS3fQPtLQMVmIIbYb3Dn2hgHdHsKFhYW7S7xCDTiRb6HNTZLBGyw3_EmsgnUKuHH5gPcT8bepCjpFEmQ_ZN8aF6sE0_fl6ksmXWsXFXXcGbVlD7zWr9hL2ni_18TQcrfWMCcAhk7AWuBTE%2F1783780164934-8097178854742242033-8097178854742242033-5df2864bd3b0d93406071243b010f90f.jpg.avif&q=75"></div><p align="center"><em>谅山省领导举行雄王路文化空间开幕仪式。（国达 摄）</em></p>
 
 雄王路文化空间自7月11日开放以来，为艺人、文艺工作者、俱乐部、群众文艺团队及青少年提供了交流、表演和体验文化遗产的平台。周末定期举办的活动吸引了数以千计的居民和游客参与。
 
 谅山的实践表明，文化设施的活力很大程度上取决于活动质量和社区参与程度。因此，应充分利用现有设施，在街道、公园和广场拓展文化空间，增强活动的体验性和互动性，并发挥艺人、文艺工作者、各类协会、俱乐部及基层政府的作用。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfCdVJt9aLoxmNTx8bxCsfaWFgRoGtwJjWeYfKBKyQWOQ/dat02259.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>谅山省“边疆之光”灯光节。（图片：国达）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfCdVJt9aLoxmNTx8bxCsfaWFgRoGtwJjWeYfKBKyQWOQ%2Fdat02259.jpg.avif&q=75"></div><p align="center"><em>谅山省“边疆之光”灯光节。（图片：国达）</em></p>
 
 2027年，谅山省计划完善文化空间的管理和运营模式，力争至少举办40场周末活动，加强文化遗产实践活动，并为各乡、坊轮流展示地方文化特色创造条件。同时，雄王路文化空间将逐步与奇吕步行街、奇穷河沿岸空间以及历史遗迹和风景名胜相连接，形成城市文化旅游产品链。
 
@@ -3110,7 +3116,7 @@ ART谈判成功不仅为推动越美全面战略伙伴关系在科技等关键�
 
 12月30日晚，芹苴市在宁桥码头步行桥区域举行2026年第二届水上文化节开幕式，主题为“芹苴——江河交响曲”。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hDLAAPLn4opInSjIxfNoWo8XG8fCSmVKghKMP9LMzuzQ/31cantho.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hDLAAPLn4opInSjIxfNoWo8XG8fCSmVKghKMP9LMzuzQ%2F31cantho.jpg.webp&q=75"></div>
 
 据越通社报道，本届文化节旨在保护和弘扬水上文化特色价值，同时推广芹苴市形象与人文风貌，助力推动文化产业和可持续旅游发展。
 
@@ -3132,7 +3138,7 @@ ART谈判成功不仅为推动越美全面战略伙伴关系在科技等关键�
 
 除经济成就外，40年革新历程也见证了文化发展思维的转变。文化从一个主要体现精神价值的领域，逐步被确立为重要的内生资源，需要对其贡献进行全面量化评估，以便将潜力转化为可持续增长动力。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7gjezT7zcbSlBkEbvm1Wulc8XG8fCSmVKghKMP9LMzuzQ/3112nhac.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7gjezT7zcbSlBkEbvm1Wulc8XG8fCSmVKghKMP9LMzuzQ%2F3112nhac.jpg.webp&q=75"></div>
 
 越共中央政治局于2026年1月7日发布关于越南文化发展的第80-NQ/TW号决议，首次为部分文化领域设定了量化指标。据此，每年国家预算总支出中用于文化领域的资金比例不得低于2%，并根据实际需求逐步提高；到2030年文化产业各领域年均增长约10%，力争到2045年达9%。
 
@@ -3172,7 +3178,7 @@ V-Culture Index共包含92项指标，分为5大支柱下的24个指标组，具
 
 民间艺人、有威望人士、各类俱乐部和群众文艺队伍直接参与文化展示和文化实践指导。在少数民族聚居地区，民族服饰、乐器、手工艺、传统仪式和民间游戏等展示活动，为保护文化特色、加强文化交流以及向年轻一代传承文化遗产创造了有利条件。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/B0XykLHbGRDSW7rD2aHIKAZKW93YPevQFxeVW34C4Y4n7EJNbLrk5ZwbQXs-Q1-G/2911thudo.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKAZKW93YPevQFxeVW34C4Y4n7EJNbLrk5ZwbQXs-Q1-G%2F2911thudo.jpg.avif&q=75"></div>
 
 河内越南文化日系列活动吸引了众多市民的关注。
 

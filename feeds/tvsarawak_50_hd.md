@@ -162,7 +162,7 @@ MCMC表示，这项年龄验证措施也是落实儿童保护守则（CPC）的�
 
 *2026-12-31 23:27｜TVS*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/PIXX-20270101-PERAI-TVS-MOTOSIKAL-BAHAYA.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20270101-PERAI-TVS-MOTOSIKAL-BAHAYA.jpg&q=75"></div>
 
 PERAI, 1 Jan: Hasrat pasangan suami isteri muda membawa bayi mereka meraikan ambang Tahun Baharu terbantut apabila motosikal dinaiki mereka disita Jabatan Pengangkutan Jalan (JPJ) dalam operasi di Plaza Tol Jambatan Pulau Pinang dekat sini malam tadi.
 
@@ -186,37 +186,11 @@ Sementara itu, Zulkifly berkata, dalam operasi itu, pihaknya telah melakukan pem
 
 
 ---
-### Langit ibu negara bermandikan cahaya sambut ketibaan 2027
-
-*2026-12-31 16:25｜Vivie Emirza*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/IMG_2287.JPG.jpeg?w=1200&ssl=1&quality=75"></div>
-
-KUALA LUMPUR, 1 Jan: Laungan sorakan dan percikan bunga api mewarnai suasana sambutan ambang Tahun Baharu 2027 di ibu negara, ketika ribuan pengunjung berhimpun bagi meraikan detik peralihan tahun tepat jam 12 tengah malam.
-
-Keterujaan pengunjung jelas terpancar apabila mereka bersama-sama menyertai kiraan detik sebelum ruang udara dihiasi pertunjukan bunga api berwarna-warni, sekali gus menandakan bermulanya tahun 2027.
-
-Sambutan turut diserikan dengan persembahan cahaya dan formasi dron yang menarik perhatian orang ramai, selain persembahan artis tempatan termasuk Aina Abdul, Ernie Zakri, Belle Sisoski, Reshmonu, Bel Yu Tian, Marsha Milan dan Shiha Zikir.
-
-Persembahan turut dimeriahkan dengan kemunculan DJ Jakeman dan Skeletor, DJ Fuzz serta DJ Perry Kuan yang menghiburkan pengunjung sepanjang sambutan berlangsung.
-
-Turut mencuri perhatian, kehadiran Perdana Menteri, Datuk Seri Anwar Ibrahim yang menyertai ribuan pengunjung meraikan ketibaan Tahun Baharu 2027.
-
-Kehadiran beliau turut disertai Menteri Pelancongan, Seni dan Budaya, Datuk Seri Tiong King Sing; Menteri Pertanian dan Keterjaminan Makanan, Datuk Seri Mohamad Sabu; serta Menteri Belia dan Sukan, Hannah Yeoh.
-
-Mengangkat tema “Semangat Malaysia”, sambutan itu membawa mesej kebersamaan dan perpaduan, dengan kehadiran masyarakat daripada pelbagai kaum dan peringkat usia menyerlahkan kepelbagaian rakyat negara ini.
-
-Pelbagai pengisian turut disediakan sepanjang penganjuran sambutan itu, termasuk aktiviti kebudayaan dan pameran seni bagi mengetengahkan kekayaan budaya serta kreativiti tempatan.
-
-Sambutan di ibu negara bukan sahaja meraikan permulaan tahun baharu, malah menjadi ruang menghimpunkan masyarakat dalam suasana harmoni dan memperkukuh semangat perpaduan.- TVS
-
-
----
 ### 砂元首吁珍惜多元优势 共筑砂美好未来
 
 *2027-01-01 03:39｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/PIXX-20270101-KUCHING-NADIMBOKHARI-AMBANG-TYT-PREMIER-01.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20270101-KUCHING-NADIMBOKHARI-AMBANG-TYT-PREMIER-01.jpg&q=75"></div>
 
 （古晋1日讯）砂元首敦旺朱乃迪指出，多元种族、宗教与文化之间的团结与和谐，是砂拉越维持和平稳定、推动持续发展的重要基础。
 
@@ -246,7 +220,7 @@ Sambutan di ibu negara bukan sahaja meraikan permulaan tahun baharu, malah menja
 
 *2027-01-01 04:06｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/PIXX-20250123-BERNAMA-PASAR-ORANGAWAM.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20250123-BERNAMA-PASAR-ORANGAWAM.jpg&q=75"></div>
 
 （吉隆坡1日讯）约800万名符合资格的大马人民，将从2027年1月8日起陆续获得每月慈悯基本援助金（SARA），根据不同资格类别，每月可领取50至250令吉。
 
@@ -274,7 +248,7 @@ Sambutan di ibu negara bukan sahaja meraikan permulaan tahun baharu, malah menja
 
 *2027-01-01 03:05｜TVS*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/PIXX-20270101-AFAZ-LIMBANG-ABDULRAHMANISMAIL-01.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20270101-AFAZ-LIMBANG-ABDULRAHMANISMAIL-01.jpg&q=75"></div>
 
 LIMBANG, 1 Jan: Bahagian Limbang yang merangkumi daerah Limbang dan Lawas merekodkan jutaan ketibaan pengunjung menerusi empat pintu masuk sempadan sepanjang Januari hingga Oktober 2026.
 
@@ -293,6 +267,28 @@ Katanya, penganjuran pelbagai pesta di Bahagian Limbang tidak seharusnya diangga
 Beliau turut menegaskan usaha menarik lebih ramai pelancong ke Limbang dan Lawas perlu dipertingkatkan bagi merangsang pertumbuhan ekonomi setempat.
 
 “Pesta-pesta ini tidak membazir. Ia memberikan peluang dan pendapatan kepada peniaga-peniaga kecil kita. Kita akan meneruskan pesta ini pada 2027 di bawah jawatankuasa ini,” katanya.
+
+
+---
+### Tun Wan Junaidi, Abang Johari meriahkan 'Sarawak Countdown 2027'
+
+*2027-01-01 00:20｜更新：2027-01-01 00:44｜Izzah Kamilah Yunus*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20270101-KUCHING-NADIMBOKHARI-AMBANG-TYT-PREMIER-01.jpg&q=75"></div>
+
+KUCHING, 1 Jan: Yang di-Pertua Negeri Sarawak, Tun Pehin Sri Dr Wan Junaidi Tuanku Jaafar bersama isteri, Toh Puan Datuk Patinggi Fauziah Mohd Sanusi, memeriahkan ‘Sarawak Countdown 2027’ di Tebingan Kuching di sini, malam tadi.
+
+Turut hadir Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg bersama anaknya, Dayang Norjihan.
+
+Tun Wan Junaidi dan isteri tiba pada jam 10.40 malam, diiringi Abang Johari serta Menteri Bertanggungjawab bagi Sarawak Countdown 2027, Dato Sri Abdul Karim Rahman Hamzah.
+
+Sambutan itu diserikan dengan persembahan artis antaranya Adira Suhaimi dan Hael Husaini, selain pertunjukan 1,000 dron yang memaparkan pelbagai agenda serta pencapaian pembangunan Sarawak.
+
+Pertunjukan dron itu turut menampilkan potret Tun Wan Junaidi dan Abang Johari di ruang udara.
+
+Sambutan mencapai kemuncaknya dengan pertunjukan bunga api selama 10 minit bagi menandakan ketibaan Tahun Baharu 2027.
+
+Tun Wan Junaidi turut beramah mesra dengan orang ramai sebelum meninggalkan lokasi sambutan pada kira-kira jam 12.15 tengah malam. – TVS
 
 
 ---
@@ -404,11 +400,37 @@ Beliau turut menegaskan usaha menarik lebih ramai pelancong ke Limbang dan Lawas
 
 
 ---
+### Langit ibu negara bermandikan cahaya sambut ketibaan 2027
+
+*2026-12-31 16:25｜Vivie Emirza*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FIMG_2287.JPG.jpeg&q=75"></div>
+
+KUALA LUMPUR, 1 Jan: Laungan sorakan dan percikan bunga api mewarnai suasana sambutan ambang Tahun Baharu 2027 di ibu negara, ketika ribuan pengunjung berhimpun bagi meraikan detik peralihan tahun tepat jam 12 tengah malam.
+
+Keterujaan pengunjung jelas terpancar apabila mereka bersama-sama menyertai kiraan detik sebelum ruang udara dihiasi pertunjukan bunga api berwarna-warni, sekali gus menandakan bermulanya tahun 2027.
+
+Sambutan turut diserikan dengan persembahan cahaya dan formasi dron yang menarik perhatian orang ramai, selain persembahan artis tempatan termasuk Aina Abdul, Ernie Zakri, Belle Sisoski, Reshmonu, Bel Yu Tian, Marsha Milan dan Shiha Zikir.
+
+Persembahan turut dimeriahkan dengan kemunculan DJ Jakeman dan Skeletor, DJ Fuzz serta DJ Perry Kuan yang menghiburkan pengunjung sepanjang sambutan berlangsung.
+
+Turut mencuri perhatian, kehadiran Perdana Menteri, Datuk Seri Anwar Ibrahim yang menyertai ribuan pengunjung meraikan ketibaan Tahun Baharu 2027.
+
+Kehadiran beliau turut disertai Menteri Pelancongan, Seni dan Budaya, Datuk Seri Tiong King Sing; Menteri Pertanian dan Keterjaminan Makanan, Datuk Seri Mohamad Sabu; serta Menteri Belia dan Sukan, Hannah Yeoh.
+
+Mengangkat tema “Semangat Malaysia”, sambutan itu membawa mesej kebersamaan dan perpaduan, dengan kehadiran masyarakat daripada pelbagai kaum dan peringkat usia menyerlahkan kepelbagaian rakyat negara ini.
+
+Pelbagai pengisian turut disediakan sepanjang penganjuran sambutan itu, termasuk aktiviti kebudayaan dan pameran seni bagi mengetengahkan kekayaan budaya serta kreativiti tempatan.
+
+Sambutan di ibu negara bukan sahaja meraikan permulaan tahun baharu, malah menjadi ruang menghimpunkan masyarakat dalam suasana harmoni dan memperkukuh semangat perpaduan.- TVS
+
+
+---
 ### 安华：无惧全球动荡 大马以稳健经济告别2026
 
 *2027-01-01 03:51｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-35-1.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-35-1.png&q=75"></div>
 
 （吉隆坡1日讯）首相拿督斯里安华指出，尽管面对全球地缘政治动荡及能源危机，大马经济依然保持稳健，为2026年画下句点。
 
@@ -432,7 +454,7 @@ Beliau turut menegaskan usaha menarik lebih ramai pelancong ke Limbang dan Lawas
 
 *2027-01-01 03:34｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/Screenshot-2027-01-01-113303.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FScreenshot-2027-01-01-113303.jpg&q=75"></div>
 
 （古晋1日讯）砂拉越将在2027年持续推动全面发展，重点加强基础设施建设、教育、生活费援助及扩大就业机会，进一步提升人民福祉。
 
@@ -466,7 +488,7 @@ Beliau turut menegaskan usaha menarik lebih ramai pelancong ke Limbang dan Lawas
 
 *2026-12-31 11:09｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/991190986_1789404155874477_7978919033447219750_n.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F991190986_1789404155874477_7978919033447219750_n.jpg&q=75"></div>
 
 （布城31日讯）首相拿督斯里安华对砂总理拿督巴丁宜丹斯里阿邦佐哈里及砂领导层继续支持昌明政府的坚定立场，表达感谢。
 
@@ -482,7 +504,7 @@ Beliau turut menegaskan usaha menarik lebih ramai pelancong ke Limbang dan Lawas
 
 *2026-12-31 11:05｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-11.38.18-AM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-11.38.18-AM.jpeg&q=75"></div>
 
 （古晋31日讯）十哩中华公学校长王汇媛指出，学校发展必须软硬体并重，除了改善校园设施及教学环境，也应提升教学素质、加强团队合作及关注教职员福利。
 

@@ -284,7 +284,9 @@ Crypto.com强调，客户资金安全，从未面临风险，公司正积极处�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fspf_police_logo.jpeg%3Fitok%3DmNG8XMjq&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F22%2Flittle_professors_cna.png%3Fitok%3D8Y9Ilkry&q=75"></div>
+
+位于裕廊西81街的Little Professors Learning Centre。（图：CNA/Raydza Rahman）
 
 一名42岁男子涉嫌向银行作出虚假陈述，在未经客户授权的情况下，通过财路系统（GIRO）从客户的银行户头扣款，他将在星期六（2日）被控上法庭。 新加坡警察部队今晚（1日）发文告说，涉案男子是 Little Professors Learning Centre Pte Ltd (“LPLC”)的唯一董事兼股东。 警方自去年2月起，就陆续接获多起针对这家托管中心的报案，指中心未经客户授权，通过财路从他们的银行户头扣款。 警方调查发现，男子涉嫌在去年2月12日向大华银行作出虚假陈述，声称托管中心的客户已授权中心通过财路从他们的银行户头扣款，但实际上并未获得客户授权。 警方指出，男子在警方接获第一起报案前就已离开新加坡，并在昨天（12月31日）返回我国时被捕。 男子将面对一项抵触《1871年刑事法典》第424B节条文、以虚假陈述进行欺诈的控状。 一旦罪成，可被判最长20年监禁或罚款或两者兼施。 警方仍在调查男子涉及的其他罪行。 《8视界新闻网》早前报道，在八所小学运营学生托管中心的Little Professors Learning Centre因违约，去年2月14日被教育部终止合约。 这家公司也因涉嫌拖欠员工公积金，去年1月被公积金局提控。
 
@@ -680,7 +682,7 @@ MHC至今未发现相关资料在暗网或公开网站流传的证据。公司�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/web_4.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fweb_4.png%3Fitok%3D6u5pnydL&q=75"></div>
 
 一辆载有27人的旅游巴士从马来西亚云顶高原下山途中失控翻覆。（图：东方日报）
 
@@ -720,7 +722,7 @@ MHC至今未发现相关资料在暗网或公开网站流传的证据。公司�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/selangor_uniform_shop.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fselangor_uniform_shop.jpg%3Fitok%3DTCvDgmlx&q=75"></div>
 
 华族店主20年前让一名马来族父亲赊账购买校服，如今只象征性收取1令吉还清旧债。（图：Threads/brokendam__my）
 
@@ -762,7 +764,7 @@ MHC至今未发现相关资料在暗网或公开网站流传的证据。公司�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/niise_reponse_to_mdac.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fniise_reponse_to_mdac.jpg%3Fitok%3D85G44fRH&q=75"></div>
 
 马国当局宣布，系统过渡期间，旅客仍可通过原有网站和旧版应用程序提交数码入境卡。（图：facebook/NIISe）
 
@@ -800,7 +802,7 @@ MHC至今未发现相关资料在暗网或公开网站流传的证据。公司�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/web_1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fweb_1.png%3Fitok%3D_oD0HWp8&q=75"></div>
 
 一辆载有27人的旅游巴士在马来西亚云顶高原下山途中失控翻覆。（图：中国报）
 
@@ -836,7 +838,7 @@ MHC至今未发现相关资料在暗网或公开网站流传的证据。公司�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/transtar_cross_border_bus_2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Ftranstar_cross_border_bus_2.jpg%3Fitok%3Dx3l-1DwK&q=75"></div>
 
 TS3跨境巴士服务今天（1日）启用，每天提供六趟往返蔡厝港和新山的班次。（图：facebook/Transtar Travel）
 
@@ -868,7 +870,7 @@ TS3跨境巴士服务今天（1日）启用，每天提供六趟往返蔡厝港�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/web.png?w=800&ssl=1&quality=70"></div><p align="center"><em>新柔地铁。（图：马新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fweb.png%3Fitok%3DHt70EHqT&q=75"></div><p align="center"><em>新柔地铁。（图：马新社）</em></p>
 
 新柔地铁（ RTS Link ）预计于 2027 年 2 月投入运作，随着新马跨境交通即将迎来新选择，部分跨境德士业者担心乘客流失，但巴士业者认为，铁路与巴士服务可满足不同乘客需求，未必会形成直接竞争。
 
@@ -954,7 +956,7 @@ TS3跨境巴士服务今天（1日）启用，每天提供六趟往返蔡厝港�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/screenshot_2027-01-01_151737_0.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_151737_0.png%3Fitok%3DBxXJ2C0B&q=75"></div>
 
 慕斯达法耶谷是资深政治人物，长期担任巫统元老俱乐部秘书。（图：阳光日报）
 
@@ -988,7 +990,7 @@ TS3跨境巴士服务今天（1日）启用，每天提供六趟往返蔡厝港�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/img_6745.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fimg_6745.jpg%3Fitok%3DErxXf8IN&q=75"></div>
 
 新山中央车站巴士上车地点。（图：陈筠惠）
 
@@ -1012,7 +1014,7 @@ TS3跨境巴士服务今天（1日）启用，每天提供六趟往返蔡厝港�
 
 他表示，自己找了约五分钟，仍未找到要搭的巴士。不过，他相信乘客习惯新安排后，情况会有所改善。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/img_6747.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fimg_6747.jpg%3Fitok%3D47AmNF77&q=75"></div>
 
 新山中央车站的巴士上车地点正式迁至仁贵二路。（图：陈筠惠）
 
@@ -1046,7 +1048,7 @@ TS3跨境巴士服务今天（1日）启用，每天提供六趟往返蔡厝港�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/thai.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fthai.jpg%3Fitok%3DY9pF7amz&q=75"></div>
 
 泰国旅游警察在曼谷素万那普国际机场巡视，加强新年期间的安保措施。（图: The Thaiger）
 
@@ -1124,7 +1126,7 @@ TS3跨境巴士服务今天（1日）启用，每天提供六趟往返蔡厝港�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/05/apple.png?w=800&ssl=1&quality=75"></div><p align="center"><em>美国科技公司苹果。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F05%2Fapple.png%3Fitok%3Do_17ragg&q=75"></div><p align="center"><em>美国科技公司苹果。（图：路透社）</em></p>
 
 苹果手机操作系统（iOS）近期被发现存在两个安全漏洞，全球多达3亿5000万部苹果手机可能面临安全风险。用户即使没有点击链接或下载文件，手机也可能遭入侵。
 
@@ -1280,7 +1282,7 @@ iVerify估计，全球约三分之一的苹果手机尚未更新至最新的iOS 
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/screenshot_2027-01-01_122410.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_122410.png%3Fitok%3DEwzozEnu&q=75"></div>
 
 爆炸发生在巴黎以北约70公里的蒙塔泰尔镇。（图：X）
 
@@ -1308,7 +1310,7 @@ iVerify估计，全球约三分之一的苹果手机尚未更新至最新的iOS 
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/screenshot_2027-01-01_120343.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_120343.png%3Fitok%3D0z0vxaJg&q=75"></div>
 
 意大利时尚品牌古驰（Gucci）。（图：路透社）
 
@@ -1320,7 +1322,7 @@ iVerify估计，全球约三分之一的苹果手机尚未更新至最新的iOS 
 
 开云集团不愿评论这些商品的价值。路透社按每件平均零售价500美元估算，总值约7850万美元（约1亿新元）。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/screenshot_2027-01-01_120125.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_120125.png%3Fitok%3DO8NfZ7na&q=75"></div>
 
 意大利罗马市中心，一名女子手持古驰的购物袋。（图：彭博社/ARLY MCADOREY）
 
@@ -1378,7 +1380,7 @@ iVerify估计，全球约三分之一的苹果手机尚未更新至最新的iOS 
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/cambodia.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fcambodia.jpg%3Fitok%3Dksr8S16k&q=75"></div>
 
 一名25岁朝鲜籍男子涉嫌在柬埔寨从事网络诈骗及洗钱活动，遭法院下令羁押。（图：高棉时报）
 
@@ -3148,7 +3150,7 @@ Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jh.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3DB9wr63MJ&q=75"></div><p align="center"><em>（摄影：林家豪）</em></p>
 
@@ -3242,7 +3244,7 @@ Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jh.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_hazelleteo_01.jpg%3Fitok%3Dod3bibr2&q=75"></div><p align="center"><em>（图：张颖双提供）</em></p>
 
@@ -3646,7 +3648,7 @@ vibes这次受邀试吃，先说结论：如果你喜欢粤菜那种“镬气+�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jh.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_boonhuilu_01.jpeg%3Fitok%3D4rqKYs-Z&q=75"></div><p align="center"><em>（摄影：林家豪）</em></p>
 
@@ -3718,7 +3720,7 @@ vibes这次受邀试吃，先说结论：如果你喜欢粤菜那种“镬气+�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jh.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_01.jpg%3Fitok%3D1pqCqEQu&q=75"></div><p align="center"><em>（图：艾薇IG）</em></p>
 

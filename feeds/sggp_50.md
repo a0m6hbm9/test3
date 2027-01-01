@@ -94,7 +94,7 @@
 
 据越通社报道，新年曙光初现，预示着2027年将为胡志明市带来诸多新变化、成就与欢乐。在2026年努力推动经济增长和发展实现突破，同时关心民众生活、落实社会保障计划之后，迈入新的一年，胡志明市将继续朝着可持续增长的目标迈进，把经济发展与文化、社会保障和环境保护相结合；保障国防安全；加强对外工作和国际融入。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0088-2142.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>西贡—协福港口系统连接跨区域物流，发挥深水港优势，形成海洋经济—工业—都市发展空间，为城市走向大海注入动力。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0088-2142.jpeg&q=75"></div><p align="center"><em>西贡—协福港口系统连接跨区域物流，发挥深水港优势，形成海洋经济—工业—都市发展空间，为城市走向大海注入动力。图自越通社</em></p>
 
 2027年，胡志明市将继续坚定推进两大重点支柱：保持社会安全稳定；同时推动经济实现突破性、可持续发展，提升竞争力，并有效发挥新模式的作用。党中央政治局委员、胡志明市市委书记陈留光强调了本市新一年的工作任务，同时指出，各厅、部门和单位必须从年初开始立即果断开展工作，更新思维和工作方式，以实现新的目标。
 
@@ -104,7 +104,7 @@
 
 2026年，胡志明市对1338个积压项目、工程和地块进行了审查、分类，并确定了处理方向。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0089-7536.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Ctri</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0089-7536.jpeg&q=75"></div><p align="center"><em>Ctri</em></p>
 
 在迎接2027年新年的除夕夜，胡志明市地铁2号线项目工地依然有许多工人和工程师忙碌作业。图自越通社
 
@@ -136,7 +136,7 @@
 
 据越通社报道，2026年，世界发生深刻变化，越南在联合国留下了鲜明印记。值新的一年到来之际，越南常驻联合国代表团团长杜雄越大使接受了越通社记者采访，就越南2026年的贡献成果以及2027年的工作方向分享了看法。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/potal-doi-ngoai-da-phuong-viet-nam-tai-lhq-vung-vang-tu-tin-va-trach-nhiem-9257160-3688.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越南常驻联合国代表团团长杜雄越大使接受越通社记者采访。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Fpotal-doi-ngoai-da-phuong-viet-nam-tai-lhq-vung-vang-tu-tin-va-trach-nhiem-9257160-3688.jpg&q=75"></div><p align="center"><em>越南常驻联合国代表团团长杜雄越大使接受越通社记者采访。图自越通社</em></p>
 
 杜雄越大使指出，2026年从年初到年末，我们目睹了单边主义、强权政治和使用武力的行为日益增多，违反《联合国宪章》和国际法的现象不断出现。这一趋势令人深感担忧，尤其是对中小国家而言，因为此类先例会侵蚀以主权平等、尊重各国独立、主权和领土完整为基础的国际关系价值观和准则。
 
@@ -202,7 +202,7 @@
 
 胡志明市人委会刚公布2026年全市十大突出亮点，涵盖党建、政治体系建设及经济社会发展等多个领域。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_01/tphcm-10-dau-an-5006.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_01%2Ftphcm-10-dau-an-5006.jpg&q=75"></div>
 
 2026年，胡志明市在体制改革突破、经济增长、超级都市规划以及民生保障等方面取得一系列积极成果，留下诸多突出亮点。
 
@@ -210,7 +210,7 @@
 
 1. 胡志明市以胡伯伯名字命名50周年：传承自豪传统，坚定迈向未来
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/tmxpcwvo/2027_01_01/rop-co-hoa-1-2058-6465-521.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftmxpcwvo%2F2027_01_01%2Frop-co-hoa-1-2058-6465-521.jpg&q=75"></div>
 
 胡志明主席塑像公园。
 
@@ -220,7 +220,7 @@
 
 2026年，合并后，胡志明市发展空间进一步扩大，为连接都市、工业、港口、服务业及科学技术创造有利条件。预计地区生产总值（GRDP）增长10.12%。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/tmxpcwvo/2027_01_01/luat-phat-trien-do-thi-1333f30e-4385.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftmxpcwvo%2F2027_01_01%2Fluat-phat-trien-do-thi-1333f30e-4385.jpg&q=75"></div>
 
 2026年8月24日，在第一次特别会议上，第十六届国会国会通过了《都市发展法》，为胡志明市实施特殊发展机制和政策提供了法律框架。图片：光福
 
@@ -232,7 +232,7 @@
 
 3. 经济增长实现突破，为城市发展积蓄资源
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/tmxpcwvo/2027_01_01/3-2-d09c0aae-9592.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftmxpcwvo%2F2027_01_01%2F3-2-d09c0aae-9592.jpg&q=75"></div>
 
 工人在胡志明市同安二工业区东亚镀锌钢板股份公司生产线上作业。图：黄雄
 
@@ -244,7 +244,7 @@
 
 4. “500个昼夜战役”感恩行动——弘扬“饮水思源”传统美德
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/tmxpcwvo/2027_01_01/4-2-c805d35c-583.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>liet si.webp</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftmxpcwvo%2F2027_01_01%2F4-2-c805d35c-583.jpg&q=75"></div><p align="center"><em>liet si.webp</em></p>
 
 民众手捧白花，怀着崇敬与哀思，在黎氏莲公园前送别英烈。图片：黄朝
 
@@ -258,7 +258,7 @@
 
 5. 胡志明市百年愿景规划——打造多极、多中心超级都市
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/tmxpcwvo/2027_01_01/doan-van-nghe-si-6-4100.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Đoàn văn nghệ sĩ 6.webp</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftmxpcwvo%2F2027_01_01%2Fdoan-van-nghe-si-6-4100.jpg&q=75"></div><p align="center"><em>Đoàn văn nghệ sĩ 6.webp</em></p>
 
 多极化、多中心超级都市发展规划展示空间全景。图片：黄朝
 
@@ -274,7 +274,7 @@
 
 6. 战略基础设施实现突破——加强区域互联互通，拓展面向海洋的发展空间
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/tmxpcwvo/2027_01_01/vanh-dai-3-tphcm-3391.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftmxpcwvo%2F2027_01_01%2Fvanh-dai-3-tphcm-3391.jpg&q=75"></div>
 
 从高空俯瞰环市三路全线。图片：黄雄
 
@@ -282,7 +282,7 @@
 
 除了区域互联互通工程外，胡志明市还推进国道扩建、交通枢纽建设，以及连接海港、工业区和都市的道路干线项目。各项目分别处于准备、动工和施工等不同阶段，逐步推动交通基础设施网络完善。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/tmxpcwvo/2027_01_01/cau-can-gio-319-8929-9250.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftmxpcwvo%2F2027_01_01%2Fcau-can-gio-319-8929-9250.jpg&q=75"></div>
 
 连接芹耶与头顿的跨海桥梁及道路项目效果图。图片：VINGROUP
 
@@ -292,7 +292,7 @@
 
 7. 构建科学技术与创新创意生态系统——开拓新科技发展空间
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/tmxpcwvo/2027_01_01/7-2-5b23e7da-245.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftmxpcwvo%2F2027_01_01%2F7-2-5b23e7da-245.jpg&q=75"></div>
 
 胡志明市隆福坊吉泰生产与贸易有限责任公司的辅助零部件生产线。图片：黄雄
 
@@ -304,7 +304,7 @@
 
 8. 关怀民众生活——民生政策、绿色环境与社区文化
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/tmxpcwvo/2027_01_01/08-tlq-ccdb09b9-7995.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftmxpcwvo%2F2027_01_01%2F08-tlq-ccdb09b9-7995.jpg&q=75"></div>
 
 胡志明市市委书记陈留光向工人赠送回乡车票和机票。图：越勇
 
@@ -316,7 +316,7 @@
 
 “2026祖国在心中”、“2026V Concert—南方之心”、Hò Dô 2026及SAY HI 2027等文化艺术活动，继续满足民众的精神文化需求。特别是响应越南文化日的活动在168个坊、乡和特区展开，助力传播文化价值，增强社区凝聚力。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/tmxpcwvo/2027_01_01/hun04209-original-1583.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftmxpcwvo%2F2027_01_01%2Fhun04209-original-1583.jpg&q=75"></div>
 
 胡志明市公安各支力量始终保持高度戒备，随时做好应对各种情况的准备，为维护社会治安秩序、保障市民安宁幸福作出贡献。图片：黄雄
 
@@ -330,7 +330,7 @@
 
 10. 旅游与对外工作——汇聚资源，提升胡志明市地位
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/tmxpcwvo/2027_01_01/12-2-860b95c9-4508.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>du khach.webp</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftmxpcwvo%2F2027_01_01%2F12-2-860b95c9-4508.jpg&q=75"></div><p align="center"><em>du khach.webp</em></p>
 
 国际游客乘坐双层观光巴士探索胡志明市都市风貌。图片：黄朝
 
@@ -340,7 +340,7 @@
 
 第十届全国体育大会在胡志明市举行，带来住宿间夜超过7.6万个；外省体育代表团及观众的直接消费预计约1480亿元。胡志明市体育代表团夺得197枚金牌，时隔24年重返团体总排名榜首。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/tmxpcwvo/2027_01_01/9-4-bd47c871-21.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftmxpcwvo%2F2027_01_01%2F9-4-bd47c871-21.jpg&q=75"></div>
 
 胡志明市羽毛球队在2026年第十届全国体育运动会上表现出色，勇夺两枚金牌，现场欢呼声与喜悦之情交织。图片：黄朝
 
@@ -356,7 +356,7 @@
 
 *2027-01-01 08:45*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_01/tong-bi-thu-4834.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越南党中央总书记、国家主席苏林。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_01%2Ftong-bi-thu-4834.jpg&q=75"></div><p align="center"><em>越南党中央总书记、国家主席苏林。图自越通社</em></p>
 
 据越通社报道，党中央总书记、国家主席苏林关于越南主办2027 APEC领导人会议的寄语全文：
 
@@ -388,7 +388,7 @@
 
 众多国内外游客抵达胡志明市新山一机场和昆岛机场，喜迎2027年新年，开启新年之旅。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/khach-nhan-qua-200tr-5516jpg-1-3951.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市文体与旅游厅厅长裴佐黄宇向获得价值2亿元特别奖的琳达·麦克唐纳献花祝贺。图：黄雄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fkhach-nhan-qua-200tr-5516jpg-1-3951.jpg&q=75"></div><p align="center"><em>胡志明市文体与旅游厅厅长裴佐黄宇向获得价值2亿元特别奖的琳达·麦克唐纳献花祝贺。图：黄雄</em></p>
 
 1月1日上午，胡志明市文体与旅游厅在新山一国际机场T2航站楼为乘坐越南航空公司从英国伦敦起飞、于上午6时10分抵达新山一国际机场的VN50航班的2027年首批游客举行欢迎仪式。
 
@@ -398,7 +398,7 @@
 
 值此，组委会向首批游客赠送了象征2027年的2027份礼物。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/khach-hao-huc-xem-nan-to-he-11-9229jpg-3489.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fkhach-hao-huc-xem-nan-to-he-11-9229jpg-3489.jpg&q=75"></div>
 
 ﻿游客兴致勃勃地观看艺人捏面塑。图：黄雄
 
@@ -406,21 +406,21 @@
 
 琳达·麦克唐纳女士对机场内的周到接待和礼物感到惊喜和欣喜。她表示，越南传统文化活动为新年伊始带来了令人印象深刻的体验。而友善与好客正是胡志明市独特的魅力所在。她希望能有更多时间品尝美食，探索这座城市的文化和景点。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/don-khach-11-7938jpg-3263.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fdon-khach-11-7938jpg-3263.jpg&q=75"></div>
 
 ﻿2027年首批为胡志明市"开年"的国际游客。图：黄雄
 
 胡志明市旅游促进中心主任阮锦秀表示，在两个航空门户同时举行迎宾仪式，是本市推介新发展空间内旅游产品的契机。2027年，旅游业将加大与企连接力度，进一步丰富都市旅游、文化、历史、美食和海岛度假游等体验，从而延长游客停留时间，刺激旅游消费需求。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/so-vhttdl-chuc-mung-5409jpg-1749.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fso-vhttdl-chuc-mung-5409jpg-1749.jpg&q=75"></div>
 
 ﻿胡志明市文体与旅游厅副厅长范辉平向获得越南航空公司礼物的幸运游客献花祝贺。图：黄雄
 
 同在1月1日上午，昆岛机场也举行新年首批游客迎接活动，欢迎乘坐从胡志明市起飞的0V8051航班抵达昆岛的游客，该航班于上午6时05分降落。首批10名乘客及机组人员获赠鲜花和纪念品；所有乘客均获品尝当地特色OCOP产品。在两个航空门户同时举办活动，旨在宣传充满活力的国际都市与富有保护价值的绿色海岛目的地之间的对接。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/con-dao-5714jpg-3332.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fcon-dao-5714jpg-3332.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/don-khach-1771jpg-8396.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fdon-khach-1771jpg-8396.jpg&q=75"></div>
 
 ﻿2027年首批游客抵达昆岛机场欢迎仪式。
 

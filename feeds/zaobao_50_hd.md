@@ -1,3 +1,25 @@
+### 元旦多多开彩　三注平分各得近180万元
+
+*2027-01-02 00:12｜黄俊贤*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+
+元旦多多星期五（1月1日）晚开彩，三注平分第一组奖金，各赢得超过179万元。
+
+根据新加坡博彩公司官方网站，星期五晚上9时30分开彩的多多中奖号码为1、9、23、39、41和44，额外号码为38。
+
+过去几年，每逢重大佳节，博彩公司都会应节推出主题多多，为节日增添喜庆气氛。元旦多多奖金为500万元；在公众踊跃下注下，第一组奖金在开彩前累积到超过539万5000元。
+
+三注幸运中奖彩票各赢得179万8396元。其中一注通过网上投注户头以普通下注法（Ordinary Entry）下注；一注在樟宜路38A号的7-Eleven便利店投注站以普通快速下注法（QuickPick Ordinary）下注；最后一注则在信佳路（Senja Road）第628座平价超市内的投注站以系统7快速下注法（QuickPick System 7 Entry）下注。
+
+共有10注平分第二组奖金，每注赢得11万3583元。
+
+除了元旦多多，博彩公司预料会延续传统，在农历新年前后推出奖金500万元起的团圆多多，以及常年重头戏、奖金高达1200万元的红包多多。确切开彩安排与销售细节，有待博彩公司日后公布。
+
+標籤：民生民声、新加坡博彩公司
+
+
+---
 ### 新加坡辅导中心和陪月介绍所发生网安事件 客户个人资料外泄
 
 *2027-01-01 22:33｜林伟杰*
@@ -412,68 +434,6 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 
 ---
-### 2元注册费无限租伞 仅存业者盼重新“撑”起共享雨伞
-
-*2027-01-01 18:00｜吴佳芸*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F29a4244f8b02ebda3fa40266fbbf07b1f452e4811a95ce26f26d61389df9be7c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>44岁的刘锦发（左）2019年创办ShareLah，如今是本地仅存的共享雨伞服务商。2026年中，他找来有创业经验的黄依祈（右）加入团队出任首席执行官，期许借着小小的租伞点，撑起大大的“共享”。 （唐家鸿摄）</em></p>
-
-“新加坡人不是不愿意还伞，而是伞架还不够多。”
-
-曾经在本地盛极一时的邻里共享雨伞计划，因人们 有借无还 的习性，大多无疾而终。可44岁的刘锦发却坚信，雨伞终有一日可以融入本地的 共享经济 版图。正是这个信念，让他整整七年来亏本经营着全国硕果仅存的一家共享雨伞服务商ShareLah。
-
-刘锦发2019年创办ShareLah，用户花2元注册即可无限次租伞，每次可用48小时。他接受《联合早报》采访时说，这些年他经历疫情、合伙人出走、公益项目泡汤等多重打击，即使投入高达25万元个人储蓄，生意依然入不敷出。
-
-支撑他的，是年轻时的一股执念。当时他在银行上班，出门不爱带伞，一碰上雨天就得被迫买伞应急。“没过多久，家里就堆满临时买的雨伞。当时美国盛行共享脚踏车，我就想把同个概念应用到雨伞上。”
-
-同一时期，共和理工学院学生策划的共享雨伞计划“Sharella”，2017年首次在三巴旺推出，随后扩展至全岛多地。然而，这项计划过后却频频传出借伞人不归还、基层组织掏钱补伞的新闻。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F51bf01549a69be34197c3c2503e8bcb62406ffaf814107ef914e7fb6f5d4bc09&q=75"></div><p align="center"><em>巴士司机大雨中帮乘客撑伞浑身湿透 公众赞暖心</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffbbea76944d008cea2b5ee1827c75e4a1df731dd6b6d245429c0deb9f7d4aee1&q=75"></div><p align="center"><em>温伟中：让更多共享体验凝聚“我们”</em></p>
-
-刘锦发希望低价出租能改变现状。“网上的留言说，新加坡人不愿意还伞，不像日本人有素养。但换个角度想，把伞带回家后，下回出门如果没下雨，很少人会特地带着伞回到指定地点归还。”
-
-他相信，只要归还点够多，且靠近住家和公司，人们就会更积极还伞。“不过，总会有人想贪小便宜。所以要收费，让大家知道不还伞就会被罚款。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb583b14277a0b8272f8c85d72703eb0603549345de88a34809c390dc4ec0a951&q=75"></div><p align="center"><em>36岁的黄依祈（左）加入ShareLah出任首席执行官，首个项目是研发新的租伞机（两人中间），让未来的注册用户无须下载应用，可按次付费租借雨伞。创办人刘锦发（右）希望在2027年将规模扩大至全岛100个租伞点。（唐家鸿摄）</em></p>
-
-经历多次摸索，刘锦发决定只收取2元注册费，48小时后可付2元续租三天。若逾期不还，则扣除15元押金，归还后可退款。“定价不能太高，雨伞毕竟是低价商品，罚金只是为了鼓励按期归还。”
-
-公司创立两个月便与凯德地产合作设立约20个租伞点。不料随即遇上疫情。联合创始人和天使投资人在2023年退出后，公司只剩他独撑。他与实乞纳南民众俱乐部合推的“如切Sharella”公益项目，同样在短短几个月因归还率太低而告吹。
-
-就连提供租伞服务的同行Nestia和HoSua，也相继黯然离场。Nestia受询时确认，公司因“战略调整”停止租伞；HoSua应用也已无法下载。
-
-在事业低谷期，老用户的一通来电，重燃了刘锦发撑下去的信心。“他们问我伞架都去哪了。我马上就有了斗志。”
-
-近两年，ShareLah迎来转机。有创业经历的黄依祈（36岁）看好ShareLah潜力，加入团队担任首席执行官。ShareLah去年与 新捷运 合作，在17个巴士转换站和地铁站设点摆放租伞机，目前全岛共有39个租伞点。
-
-黄依祈说：“租伞机并不纯粹是个摆放雨伞的机器，更是一个空间，未来可以提供充电宝等其他共享服务。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F068d7bbf90201be5e54ed354f26dff7f474d705d21008e7f115393970769bc16&q=75"></div><p align="center"><em>ShareLah去年与公共交通业者新捷运达成合作协议，滨海市区线武吉班让站的三个出口处都有租伞点。（吴佳芸摄）</em></p>
-
-《联合早报》记者在12月中旬一个雨天走访武吉班让地铁站出口处，在ShareLah租伞点待了30分钟无人问津。但客观来看，服务正逐渐起步，这家公司目前已累积5000多名用户，有半数是过去一年新增的。
-
-公务员穆里欧诺（Andi Mulyono，33岁）认为，伞架设在地铁站方便通勤者，两天租期也很人性化。“我会注册，下雨天就可打伞从地铁站走到公司，下班后或者第二天再还也来得及。”
-
-他认为免费共享雨伞容易适得其反：“这么一来恐怕雨伞很快就全没了，毕竟现在诚实守信的人不多了。”
-
-近年有私企和社区组织分别发起免费共享雨伞企划，情况似乎都不见好转。私召车业者TADA 2026年底发放1100把伞供公众免费使用，下回搭私召车时再归还。截至12月11日只收回94把伞，逾九成被占为己有。
-
-社区层面， 惹兰加由居民联系网约四个月前在两个巴士站提供雨伞 ，记者12月底走访时，只见两个空伞架。住附近的两名女佣说，已有一段时间没看到伞架里有伞。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc8ebf8369f508198d090b9e891d295923a13aca34fda4b066734297c283fa96d&q=75"></div><p align="center"><em>惹兰加由区去年9月间在区内两个巴士站各摆放一个伞架推行共享雨伞计划（左）。议员黄志明（总理公署部长）在脸书发文，说社区落实了居民的好主意，让大家共同“风雨无阻”，并呼吁居民“用后归还”，“也欢迎贡献出家里多出的伞与邻居共享”。记者12月底走访同个地点（右），只剩下空架子，附近居民也说已久未见伞架里有伞。（取自黄志明脸书／吴佳芸摄）</em></p>
-
-吉丰（Keat Hong）居民联系网2022年在蔡厝港第483座组屋底层试行共享雨伞 ，如今空铁架仍在原地，公告已撤，旁边的废弃花瓶里还摆着一把坏伞。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0c612311834b2f4418f9f1a4a44d7411c786f78b2f6a14b079085d6a71c0dcbc&q=75"></div><p align="center"><em>蔡厝港区吉丰第九区居民联系网2022年在第483座组屋底层添加雨伞架和共享雨伞。时隔四年，原本满是两眼红色雨伞的铁架（左），如今空空如也（右），“共享雨伞”公告已撤走，旁边还多出一个废弃花瓶和坏掉的伞。（取自吉丰第九区居民联系网脸书／吴佳芸摄）</em></p>
-
-蔡厝港居民颜春花（77岁，退休者）感叹：“有人心善放伞出来，别人拿了却不还。即使收费也有人钻空子，比如说伞坏了要退钱，最后还不归还......这种事情还是要看人心。”
-
-標籤：共享经济、雨季、惹兰加由、新捷运、武吉班让
-
-
----
 ### 驳“反腐过头论” 习近平：如不重典治乱 中国境况难以想象
 
 *2027-01-01 21:21｜联合早报*
@@ -818,7 +778,7 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 *2027-01-01 23:27｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/342e2b0832457462b1deed8750b2f2f62cd646edf14055801be417e5822f737d?w=1200&ssl=1&quality=75"></div><p align="center"><em>联合国驻黎巴嫩临时部队星期五（1月1日）宣布，已启动分阶段撤离黎巴嫩南部的程序，预计今年底完成撤离。2026年12月，联合国维和人员在黎巴嫩南部舍巴镇站岗。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F342e2b0832457462b1deed8750b2f2f62cd646edf14055801be417e5822f737d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>联合国驻黎巴嫩临时部队星期五（1月1日）宣布，已启动分阶段撤离黎巴嫩南部的程序，预计今年底完成撤离。2026年12月，联合国维和人员在黎巴嫩南部舍巴镇站岗。 （路透社）</em></p>
 
 联合国驻黎巴嫩临时部队星期五（1月1日）宣布，已启动分阶段撤离黎巴嫩南部的程序，预计今年底完成撤离。
 
@@ -830,9 +790,9 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 撤离期间，维和部队将继续执行四项任务，包括协助黎巴嫩陆军排雷、支援黎巴嫩海军、向联合国安全理事会提供信息，以及维持黎以两国军方之间的联系在内，确保双方军事调动的安全。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bae92ea97e5d3d1935cbe055fba800c4721e85173e3442b41f20e3fdcf9619a6?w=1200&ssl=1&quality=75"></div><p align="center"><em>联合国：以军空袭和疏散令 黎巴嫩70万人流离失所</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbae92ea97e5d3d1935cbe055fba800c4721e85173e3442b41f20e3fdcf9619a6&q=75"></div><p align="center"><em>联合国：以军空袭和疏散令 黎巴嫩70万人流离失所</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/af0605a2924e03a7157bfb004ab44ade71ce9878dcb92f1eaf3b025fc5685fe1?w=1200&ssl=1&quality=75"></div><p align="center"><em>以色列空袭致大量黎巴嫩平民伤亡 联合国予以强烈谴责</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faf0605a2924e03a7157bfb004ab44ade71ce9878dcb92f1eaf3b025fc5685fe1&q=75"></div><p align="center"><em>以色列空袭致大量黎巴嫩平民伤亡 联合国予以强烈谴责</em></p>
 
 随着人员及资源逐步减少，维和部队也将在能力范围内继续协助保护平民，并确保由民间机构主导的人道主义援助行动安全开展。
 
@@ -848,7 +808,7 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 *2027-01-01 23:09｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ca2b994a7488b0c9ae4620ab2fc89627964270e52c6407487ecf253004baa067?w=1200&ssl=1&quality=75"></div><p align="center"><em>瑞士西部滑雪胜地克莱恩蒙塔纳发生致命元旦火灾满一周年，民众于元旦当天在已关闭的星座酒吧外的临时纪念处献花，悼念遇难者。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fca2b994a7488b0c9ae4620ab2fc89627964270e52c6407487ecf253004baa067%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>瑞士西部滑雪胜地克莱恩蒙塔纳发生致命元旦火灾满一周年，民众于元旦当天在已关闭的星座酒吧外的临时纪念处献花，悼念遇难者。 （法新社）</em></p>
 
 瑞士滑雪胜地克莱恩蒙塔纳酒吧大火造成41人死亡 ，事隔一年，刑事调查仍未取得重大突破。瑞士联邦主席卡西斯承诺，遇难者家属和幸存者有权知道真相，并获得公道。
 
@@ -860,9 +820,9 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 去年元旦，克莱恩蒙塔纳的星座酒吧发生大火，造成41人死亡、115人受伤，死伤者大多是青少年和年轻人。约半数遇难者为外国公民，主要来自法国和意大利。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/673a3dafca211c2b21389905edbbe1d1d63cfc015387ce3fb6517a4a227f3e7e?w=1200&ssl=1&quality=75"></div><p align="center"><em>瑞士制裁朝鲜儿童营 金与正扬言重新审视双边关系</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F673a3dafca211c2b21389905edbbe1d1d63cfc015387ce3fb6517a4a227f3e7e&q=75"></div><p align="center"><em>瑞士制裁朝鲜儿童营 金与正扬言重新审视双边关系</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e0707d5dfd0b2c23cfa83c9691fe7e99b5b2d28ff4d9f328ed66df95a35ee62b?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国拟提高对瑞士商品关税 经济学家：冲击有限</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe0707d5dfd0b2c23cfa83c9691fe7e99b5b2d28ff4d9f328ed66df95a35ee62b&q=75"></div><p align="center"><em>美国拟提高对瑞士商品关税 经济学家：冲击有限</em></p>
 
 检方认为，有人将插有烟花棒的香槟酒瓶举得太靠近酒吧地下室的天花板，导致隔音泡沫材料起火。
 
@@ -880,7 +840,7 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 *2027-01-01 22:46｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2a386db53872a9b9268cf8a70cdcd811e019ee4f7f8aeb36263f239d885641d3?w=1200&ssl=1&quality=75"></div><p align="center"><em>人工智能公司Anthropic星期四（12月31日）宣布，将审查其数据收集机制及与第三方服务供应商的合作关系。公司也将停止收集不必要的数据，增派人手并加大基础设施投入，以防止类似事件重演。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2a386db53872a9b9268cf8a70cdcd811e019ee4f7f8aeb36263f239d885641d3%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>人工智能公司Anthropic星期四（12月31日）宣布，将审查其数据收集机制及与第三方服务供应商的合作关系。公司也将停止收集不必要的数据，增派人手并加大基础设施投入，以防止类似事件重演。 （路透社）</em></p>
 
 美国人工智能（AI）公司 Anthropic 过去一周接连披露两起涉及用户隐私的事件，公司星期四宣布将审查其数据收集机制及与第三方服务供应商的合作关系。
 
@@ -892,9 +852,9 @@ Anthropic同天另发公告说，公司无意间将旗下人工智能服务Claud
 
 此外，对于曾授权Claude手机应用获取设备定位信息的用户，Sift在少数情况下可能也收集了他们的定位数据，涉及2025年9月至2026年7月间发布的应用版本。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a74ae07512acb850b0a09f86b0c53e56fcfa26176f9a8d7eb4e4d93ab0df7a87?w=1200&ssl=1&quality=75"></div><p align="center"><em>Anthropic推出Claude 5.6 加强安全防护</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa74ae07512acb850b0a09f86b0c53e56fcfa26176f9a8d7eb4e4d93ab0df7a87&q=75"></div><p align="center"><em>Anthropic推出Claude 5.6 加强安全防护</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/966d07ca3a05897bb1d4f5cb12f5186ebec1ca24319f3126a107b31db8e83e3a?w=1200&ssl=1&quality=75"></div><p align="center"><em>马斯克：与Anthropic化解模型使用争议</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F966d07ca3a05897bb1d4f5cb12f5186ebec1ca24319f3126a107b31db8e83e3a&q=75"></div><p align="center"><em>马斯克：与Anthropic化解模型使用争议</em></p>
 
 Anthropic说：“我们正在为所有用户修复这一问题，Sift也正与我们合作，尽快从其系统中删除相关数据。”
 
@@ -908,7 +868,7 @@ Anthropic说：“我们正在为所有用户修复这一问题，Sift也正与�
 
 *2027-01-01 21:58｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5841258292d11b9cf2337bac7c8e759e4e6c4a3d7b0877e3fd8f460f8314fa50?w=1200&ssl=1&quality=75"></div><p align="center"><em>以色列外长拉皮德说，建设印中欧经济走廊，有望为以色列经济释放出巨大机遇。图为以色列主要城市特拉维夫。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5841258292d11b9cf2337bac7c8e759e4e6c4a3d7b0877e3fd8f460f8314fa50%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>以色列外长拉皮德说，建设印中欧经济走廊，有望为以色列经济释放出巨大机遇。图为以色列主要城市特拉维夫。 （路透社档案照片）</em></p>
 
 （特拉维夫路透电） 以色列 宣布计划推进长期搁置的印中欧经济走廊方案，将欧洲、中东与南亚之间的航运通道连接起来，扩大以色列的经济机遇。
 
@@ -920,9 +880,9 @@ Anthropic说：“我们正在为所有用户修复这一问题，Sift也正与�
 
 随着以色列新内阁上台，这项计划终于得以重启。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a3b96364cd22ad6c74c3db85bab392e7a56eb9a636feb2d4e77728fdff54ea49?w=1200&ssl=1&quality=75"></div><p align="center"><em>以色列新政府上台 欧盟代表：双方有机会改善关系</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa3b96364cd22ad6c74c3db85bab392e7a56eb9a636feb2d4e77728fdff54ea49&q=75"></div><p align="center"><em>以色列新政府上台 欧盟代表：双方有机会改善关系</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/90b067c02da6b7abc8f98f7f03dfa859460b270cfd5176385ca8f717c405e361?w=1200&ssl=1&quality=75"></div><p align="center"><em>欧洲12国拟制裁与以色列约旦河西岸定居点的贸易</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F90b067c02da6b7abc8f98f7f03dfa859460b270cfd5176385ca8f717c405e361&q=75"></div><p align="center"><em>欧洲12国拟制裁与以色列约旦河西岸定居点的贸易</em></p>
 
 以色列内阁定于来临星期天（1月3日）投票表决，成立一个部长级委员会，负责制定以色列融入印中欧经济走廊的全面工作方案。
 
@@ -942,7 +902,7 @@ Anthropic说：“我们正在为所有用户修复这一问题，Sift也正与�
 
 *2027-01-01 21:53｜符祝慧*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0e806207b1bd3eda6021f5d6d2f700836b9eaf079d4e7b8484de735754c12ac7?w=1200&ssl=1&quality=75"></div><p align="center"><em>日中经济协会、经团联及日本商工会议所三大经济团体，计划2027年3月下旬向北京派代表团，推动日中双方商业交流与互动。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0e806207b1bd3eda6021f5d6d2f700836b9eaf079d4e7b8484de735754c12ac7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>日中经济协会、经团联及日本商工会议所三大经济团体，计划2027年3月下旬向北京派代表团，推动日中双方商业交流与互动。 （路透社）</em></p>
 
 以日本经济团体联合会（经团联）为首的三大经济团体新年伊始释放信号，计划2027年3月下旬向北京派代表团。此举被视为日本经济界无法“空等”政治管道，拟借2027年迎来中日邦交正常化55周年之际，以经贸的“民间”渠道扭转局势。
 
@@ -954,9 +914,9 @@ Anthropic说：“我们正在为所有用户修复这一问题，Sift也正与�
 
 2026年12月，关西地区的商界代表团曾与中国国务院副总理何立峰会面，并就促进稀土出口顺畅等问题提出诉求。日本经济三团体计划的3月访华，目的是继续开展经济对话。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d6aae5c32a3ff1cc8a8cdaed2f7d9ecada0a7a49addd439080faf941493550fb?w=1200&ssl=1&quality=75"></div><p align="center"><em>连续四天进入钓鱼岛海域 中国海警警告驱离日本渔船</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd6aae5c32a3ff1cc8a8cdaed2f7d9ecada0a7a49addd439080faf941493550fb&q=75"></div><p align="center"><em>连续四天进入钓鱼岛海域 中国海警警告驱离日本渔船</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/188d7e9c8634ab2863af284cbb9fa1607b243048a2aa7def950bd00c289783fc?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本修订安保三文件 中国军事专家称谋求先发制人打击能力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F188d7e9c8634ab2863af284cbb9fa1607b243048a2aa7def950bd00c289783fc&q=75"></div><p align="center"><em>日本修订安保三文件 中国军事专家称谋求先发制人打击能力</em></p>
 
 关西经济界此前的访华被指是迈出重要一步。适逢2027年是中日邦交正常化55周年，日本三大经济团体希望借此契机，更积极地推动双方商业交流与互动。
 
@@ -984,7 +944,7 @@ Anthropic说：“我们正在为所有用户修复这一问题，Sift也正与�
 
 *2027-01-01 21:38｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4d4051fc5ccbe94100273dba56bd98fc86499090ba4532205e5484682ccaeb7f?w=1200&ssl=1&quality=75"></div><p align="center"><em>在加沙地带中部代尔拜拉赫的一家医院，一名巴勒斯坦男子于元旦（1月1日）当天悲伤送别在以军袭击中丧生的亲人。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4d4051fc5ccbe94100273dba56bd98fc86499090ba4532205e5484682ccaeb7f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>在加沙地带中部代尔拜拉赫的一家医院，一名巴勒斯坦男子于元旦（1月1日）当天悲伤送别在以军袭击中丧生的亲人。 （法新社）</em></p>
 
 以色列军方元旦对加沙地带发动多起袭击，造成至少18人死亡，包括两名儿童。这是以色列新任总理艾森科特三周前上台以来，加沙单日死亡人数最多的一天。
 
@@ -996,9 +956,9 @@ Anthropic说：“我们正在为所有用户修复这一问题，Sift也正与�
 
 得知兄弟和侄儿遇难的哈利利哀伤地说：“我们失去了一个小男孩。他究竟做错了什么，要遭受这样的命运？”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6488e3c68b5717bfc96cc3c6d673e60b1bebf33484866523c71eb6429c21dad2?w=1200&ssl=1&quality=75"></div><p align="center"><em>土耳其数万人元旦集会 声援加沙吁结束暴力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6488e3c68b5717bfc96cc3c6d673e60b1bebf33484866523c71eb6429c21dad2&q=75"></div><p align="center"><em>土耳其数万人元旦集会 声援加沙吁结束暴力</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5b0fe2a600c0d475fa6ce230767a4350a5ce653cb53f5d094e2b928319f0c349?w=1200&ssl=1&quality=75"></div><p align="center"><em>加沙卫生部称战争死亡人数达7万5000人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5b0fe2a600c0d475fa6ce230767a4350a5ce653cb53f5d094e2b928319f0c349&q=75"></div><p align="center"><em>加沙卫生部称战争死亡人数达7万5000人</em></p>
 
 另一名遇难者家属说：“人们都在庆祝2027年的到来，我们却在鲜血中迎接新年。”
 
@@ -1014,7 +974,7 @@ Anthropic说：“我们正在为所有用户修复这一问题，Sift也正与�
 
 *2027-01-01 21:00｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/00ab0da23bd9a41c888206c24438064a87458f51d63bb5a4f5773b28f279d183?w=1200&ssl=1&quality=75"></div><p align="center"><em>英国是欧洲首个禁止向2009年1月1日或之后出生的人出售香烟和烟草制品的国家。马尔地夫是首个实施基于年龄的禁烟令的国家。 （示意图/路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F00ab0da23bd9a41c888206c24438064a87458f51d63bb5a4f5773b28f279d183%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>英国是欧洲首个禁止向2009年1月1日或之后出生的人出售香烟和烟草制品的国家。马尔地夫是首个实施基于年龄的禁烟令的国家。 （示意图/路透社）</em></p>
 
 （伦敦法新电） 英国 旨在打造“无烟一代”的新法案正式生效。从星期五（1月1日）起，凡在2009年1月1日及之后出生者，都将无法在英国合法购买烟草。
 
@@ -1026,9 +986,9 @@ Anthropic说：“我们正在为所有用户修复这一问题，Sift也正与�
 
 由于英国合法烟草价格高昂，许多烟民转而购买走私烟、假烟，或自行卷烟。英国每年有7万5000人死于吸烟相关疾病，多数烟民从青少年时期就开始吸烟。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e4b8d71c136ea51064eb4c8f76ded97cc9485d15deb50c573e33c007287226d3?w=1200&ssl=1&quality=75"></div><p align="center"><em>欧盟同意大幅提高烟草税 电子烟及尼古丁袋首次纳税</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe4b8d71c136ea51064eb4c8f76ded97cc9485d15deb50c573e33c007287226d3&q=75"></div><p align="center"><em>欧盟同意大幅提高烟草税 电子烟及尼古丁袋首次纳税</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f8bb903913f1e69919a921ccaa054b14dbddd77983a29e47fae52c94979b75af?w=1200&ssl=1&quality=75"></div><p align="center"><em>西班牙拟禁止在户外公共场所吸烟</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff8bb903913f1e69919a921ccaa054b14dbddd77983a29e47fae52c94979b75af&q=75"></div><p align="center"><em>西班牙拟禁止在户外公共场所吸烟</em></p>
 
 英国国家统计局（ONS）的数据显示，2025年，英国约有490万名成年烟民，占成年人口近10%。
 
@@ -1048,7 +1008,7 @@ Anthropic说：“我们正在为所有用户修复这一问题，Sift也正与�
 
 *2027-01-01 20:47｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/493569350174d6975ab21254f1db1c63475ee7d59ca2637c3f2ab0c5a5dec666?w=1200&ssl=1&quality=75"></div><p align="center"><em>美军空袭哈瓦那后，古巴武装部队加强戒备，以应对美国进一步施压。在首都哈瓦那革命广场，就有士兵和装甲车驻守。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F493569350174d6975ab21254f1db1c63475ee7d59ca2637c3f2ab0c5a5dec666%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美军空袭哈瓦那后，古巴武装部队加强戒备，以应对美国进一步施压。在首都哈瓦那革命广场，就有士兵和装甲车驻守。 （法新社）</em></p>
 
 （华盛顿/哈瓦那综合电）美国总统 特朗普 称，曾接获以色列情报，指古巴无人机可能瞄准他位于佛罗里达州的海湖庄园。不过， 美国情报机构尚未发现证据 ，支持特朗普有关古巴正研发可攻击美国本土导弹的说法，令美军空袭古巴的理据再受质疑。
 
@@ -1086,7 +1046,7 @@ Anthropic说：“我们正在为所有用户修复这一问题，Sift也正与�
 
 *2027-01-01 20:42｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/03aa4fbae641af3d02d051df8a29d7411f6e986a62a9f85113e51d62f0d7f9d9?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国近年来对古巴实施石油封锁，促使更多古巴民众使用太阳能。图为2026年12月10日，哈瓦那某街区两栋建筑房顶的太阳能板。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F03aa4fbae641af3d02d051df8a29d7411f6e986a62a9f85113e51d62f0d7f9d9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国近年来对古巴实施石油封锁，促使更多古巴民众使用太阳能。图为2026年12月10日，哈瓦那某街区两栋建筑房顶的太阳能板。 （法新社）</em></p>
 
 （阿灵顿讯） 美伊冲突 持续影响霍尔木兹海峡航运之际，美国对古巴的袭击暴露了又一关键航道墨西哥湾的脆弱性，进一步放大航运风险。
 
@@ -1098,7 +1058,7 @@ Anthropic说：“我们正在为所有用户修复这一问题，Sift也正与�
 
 伊朗战争持续近一年来，供应商绕过处于冲突核心的霍尔木兹海峡，选择新航线。这虽然大幅拉低燃料价格，但上述风险仍然存在。如今美国打击古巴，则令人关注美国能源出口航道的潜在脆弱性。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9eb98fce0c7e5579cdbc69482507644793ae3a6585948ee3036bef2ef7698304?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国施压古巴结束共产党统治 古巴总统誓言绝不屈服</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9eb98fce0c7e5579cdbc69482507644793ae3a6585948ee3036bef2ef7698304&q=75"></div><p align="center"><em>美国施压古巴结束共产党统治 古巴总统誓言绝不屈服</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a1cc1260bbe9d256fd11881f6aee48478e12bd0baad6204ea3b37566caba384&q=75"></div><p align="center"><em>伊朗否认向古巴提供军事援助 驳斥美国空袭理由</em></p>
 
@@ -1128,7 +1088,7 @@ Anthropic说：“我们正在为所有用户修复这一问题，Sift也正与�
 
 *2027-01-01 20:37｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6f3ea8df06fe17ad0203336540be2c5815610cbb1c6a614a27a976f237089483?w=1200&ssl=1&quality=75"></div><p align="center"><em>土耳其民众星期五（1月1日）手持土耳其和巴勒斯坦国旗，在伊斯坦布尔的加拉塔大桥参加集会，声援饱受加沙战事之苦的巴勒斯坦人民。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f3ea8df06fe17ad0203336540be2c5815610cbb1c6a614a27a976f237089483%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>土耳其民众星期五（1月1日）手持土耳其和巴勒斯坦国旗，在伊斯坦布尔的加拉塔大桥参加集会，声援饱受加沙战事之苦的巴勒斯坦人民。 （法新社）</em></p>
 
 土耳其 数以万计的民众元旦清晨在伊斯坦布尔举行一年一度的声援加沙集会，呼吁结束加沙地带的暴力冲突。
 
@@ -1140,9 +1100,9 @@ Anthropic说：“我们正在为所有用户修复这一问题，Sift也正与�
 
 示威者高喊“世界保持沉默，加沙正在消亡”及“从河流到海洋，巴勒斯坦将获得自由”等口号。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/146444796cbe2ebe9091efc2f79a9c90effc235ca05b4d5260f669c02b629c67?w=1200&ssl=1&quality=75"></div><p align="center"><em>路面结冰打滑 土耳其巴士坠谷致23人死亡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F146444796cbe2ebe9091efc2f79a9c90effc235ca05b4d5260f669c02b629c67&q=75"></div><p align="center"><em>路面结冰打滑 土耳其巴士坠谷致23人死亡</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8075f875e83d6a8b2741489109cf8eba2127b438b1d2f22230e061d85df346f7?w=1200&ssl=1&quality=75"></div><p align="center"><em>土耳其弃用俄制防空系统 促美国解除制裁交付F-35战机</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8075f875e83d6a8b2741489109cf8eba2127b438b1d2f22230e061d85df346f7&q=75"></div><p align="center"><em>土耳其弃用俄制防空系统 促美国解除制裁交付F-35战机</em></p>
 
 与主办方关系密切的土耳其总统埃尔多安幼子比拉尔，以及四名政府部长也出席集会。
 
@@ -1370,7 +1330,7 @@ FSM Global研究及投资组合管理部研究分析员潘哲川也认为，投�
 
 他指出，在2026年，标普500指数的大部分回报来自“其余490只股票”，因此建议投资者应仔细审视所持基金的底层资产，了解实际风险敞口。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5bafa4f6017e7c05d25aa12177d805a7d984af2a81e768ebd9cd6f2c8da84484?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5bafa4f6017e7c05d25aa12177d805a7d984af2a81e768ebd9cd6f2c8da84484&q=75"></div>
 
 潘哲川建议比对各基金前10大持股以发现重叠度，并留意近期AI回档时组合亏损是否超出承受范围，同时可关注2027年盈利有望反弹的医疗保健股。
 
@@ -1454,7 +1414,7 @@ FSM Global研究及投资组合管理部研究分析员潘哲川也认为，投�
 
 自2020年10月以来，吉宝通过非核心资产变现取得的累计收益约达41亿元，这已计入第一通与星和拟议合并交易预计产生的3亿7500万元账面亏损。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c0b88faf45bfda41a9ceb4f620687d0d372e02f07e2cc0e99026353f00c423fd?w=1200&ssl=1&quality=75"></div><p align="center"><em>盘点2026年财经界大事件：在狂热与忧虑间摇摆</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc0b88faf45bfda41a9ceb4f620687d0d372e02f07e2cc0e99026353f00c423fd&q=75"></div><p align="center"><em>盘点2026年财经界大事件：在狂热与忧虑间摇摆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F12208fafc35eb7ae7119c3dc7a6c8c3d43abb3ab01ba6088a498d8707d034ee0&q=75"></div><p align="center"><em>资媒局邀公众就星和与第一通合并计划提意见</em></p>
 
@@ -1810,7 +1770,7 @@ PM2.5污染达到紧急级别的监测站中，有七个位于大马尼拉地区
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8996b8d9e9c2c3ec1d0ae9d18b2f0e57f11a63d96f9f41df6c3c00ef3159076f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>马国国家综合移民系统（NIISe）星期五（1月1日）发文告指出，因部分旅客使用MyNIISe 2.0遇阻，当局允许旅客通过其他管道提交电子入境卡。 （取自NIISe脸书）</em></p>
 
-因部分入境马来西亚的旅客在转用全新的MyNIISe 2.0手机应用期间遇阻，马国当局宣布，过渡期间仍允许旅客通过网站或旧版应用提交电子入境卡。
+因部分入境 马来西亚 的旅客在转用全新的MyNIISe 2.0手机应用期间遇阻，马国当局宣布，过渡期间仍允许旅客通过网站或旧版应用提交电子入境卡。
 
 马国边境管制与保护机构早前宣布，从2027年1月1日起，包括新加坡护照持有者在内的外国旅客须在入境前三天内完成申报，经新山苏丹依斯干达大厦等指定关卡入境者也不例外。
 

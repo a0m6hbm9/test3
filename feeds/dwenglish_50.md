@@ -1,3 +1,23 @@
+### Pope Leo calls for peace and salvation in New Year's message
+
+*2027-01-01 16:24*
+
+The first US pope said neither "the worship of power" nor accelerating technological progress can guarantee the salvation the world needs. He added that "the thirst for peace and freedom is growing."
+
+標籤：News
+
+
+---
+### Europe's crucial elections: What to expect in 2027
+
+*2027-01-01 16:14*
+
+Several European countries are holding elections in 2027. Far-right parties could be the big winners. What will this mean for the EU?
+
+標籤：World
+
+
+---
 ### Family killed as Israeli strikes on Gaza continue
 
 *2027-01-01 12:49*
@@ -78,7 +98,7 @@ Despite a few glimmers of hope, the German government continues to face major fo
 
 
 ---
-### India news: Race to find 34 people missing under snow in Kashmir
+### India news: Race to find dozens missing under snow in Kashmir
 
 *2027-01-01 05:22*
 
@@ -173,16 +193,6 @@ Russia and Ukraine have completed the latest stage of a prisoner-of-war exchange
 *2026-12-31 10:48*
 
 While millions of people in Germany partied their way into 2027, some animals took shelter in local airports. In Berlin, the police and fire departments summed up a night of celebrations. Follow DW for more.
-
-標籤：News
-
-
----
-### Iran 'loaded, locked' against any renewed US strikes: foreign minister
-
-*2026-12-31 10:23*
-
-Iranian Foreign Minister Abbas Araghchi has warned the US against further strikes following reports that President Donald Trump is weighing whether to resume major combat operations against Iran.
 
 標籤：News
 
@@ -485,13 +495,3 @@ Being lonely is never easy, but it can be especially painful at Christmas. DW ha
 Spain's centuries old Christmas lottery has handed out nearly €2.9 billion in prizes, with extravagant celebrations marking one of the country’s most cherished festive traditions.
 
 標籤：News
-
-
----
-### Many times, many ways: How cosmopolitan Berlin says 'Merry Christmas'
-
-*2026-12-22 18:17*
-
-Christians in Berlin celebrate the birth of Jesus at Christmas in three dozen languages. One church has to find time for 37 Christmas baptisms and a concert.
-
-標籤：Germany

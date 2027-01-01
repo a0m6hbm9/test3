@@ -556,6 +556,10 @@ CBC News 早于2025年7月已采訪過阿拉，此后他已推遲入學。
 
 歷史性原住民峰會、《印第安人法》修訂討論、抵制大型經濟項目的浪潮，以及省級政治轉向——第一民族（First Nations）在各個戰線上捍衛自身權利，并爭取更大自治權。以下是2026年五個重大事件的回顧。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-tariffs.JPG&q=75"></div><p align="center"><em>Mark Carney</em></p>
+
+目前尚未確定這一調整何時正式實施。卡尼稱，這一措施”毫無根據“...一旦生效，將毫不猶豫采取適當行動，保護加拿大工人利益。
+
 
 ---
 ### 歡迎來到加拿大！
@@ -1009,6 +1013,10 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 伊朗發生因通貨膨脹經濟惡化而引發的民眾抗議，已造成6人死亡。
 
 伊朗經濟困境引發的示威活動周四蔓延至邊遠省份，當局稱，至少有六人喪生，這是此次示威活動首次出現死亡事件。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-tariffs.JPG&q=75"></div><p align="center"><em>Mark Carney</em></p>
+
+目前尚未確定這一調整何時正式實施。卡尼稱，這一措施”毫無根據“...一旦生效，將毫不猶豫采取適當行動，保護加拿大工人利益。
 
 
 ---
@@ -3004,7 +3012,9 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 無聲之聲團隊賽場外留影。左一，郭大年（Frank Guo)，王樂瑄（Austin Wang）（中）、Evan Liu（右二）、以及Thai Tran（右一）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Ftan-qindong.jpg&q=75"></div><p align="center"><em>one man</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-tariffs.JPG&q=75"></div><p align="center"><em>Mark Carney</em></p>
+
+目前尚未確定這一調整何時正式實施。卡尼稱，這一措施”毫無根據“...一旦生效，將毫不猶豫采取適當行動，保護加拿大工人利益。
 
 
 ---
@@ -3106,8 +3116,6 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 他認為，這次事件中很多華人參與進來是一間好事，說明梁杰財的命運引起了大家的共鳴，希望能夠繼續和其他族裔聯手，共同面對和解決社區的困難。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Ftan-qindong.jpg&q=75"></div><p align="center"><em>one man</em></p>
-
 
 ---
 ### 【報道】蒙特利爾華裔聲援梁杰財大游行：人人都有安全回家的權利
@@ -3194,7 +3202,9 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 
 Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新投入自己的學習、工作和生活。作為少數族裔，我們既有為社會作出貢獻的責任，也有獲得平等、尊嚴與安全的權利。這些權利并不取決于我們的學歷、職業或社會地位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Ftan-qindong.jpg&q=75"></div><p align="center"><em>one man</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-tariffs.JPG&q=75"></div><p align="center"><em>Mark Carney</em></p>
+
+目前尚未確定這一調整何時正式實施。卡尼稱，這一措施”毫無根據“...一旦生效，將毫不猶豫采取適當行動，保護加拿大工人利益。
 
 
 ---
@@ -3283,8 +3293,6 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 社交媒體上發布的加拿大城市悼念信息，請以組織者宣布為準。
 
 照片：Radio-Canada / WeChat
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Ftan-qindong.jpg&q=75"></div><p align="center"><em>one man</em></p>
 
 
 ---
@@ -5372,6 +5380,10 @@ Radio Canada International.
 
 他希望，未來五年，自己的畫廊可以保持 小而精 的狀態，不盲目擴張，繼續踏實做有意義的展覽。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-tariffs.JPG&q=75"></div><p align="center"><em>Mark Carney</em></p>
+
+目前尚未確定這一調整何時正式實施。卡尼稱，這一措施”毫無根據“...一旦生效，將毫不猶豫采取適當行動，保護加拿大工人利益。
+
 
 ---
 ### 【報道】加拿大生活成本上漲，華人亦無法獨善其身
@@ -5486,6 +5498,18 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 
 恩典食物銀行顧問、北約恩典福音堂英文堂主任牧師譚紹南就以撿海星的故事，為各種社區支援的努力作出最佳比喻。
 
+溫哥華 ： 中僑互助會 S.U.C.C.E.S.S. （新窗口）
+
+多倫多： 家和專業輔導中心 Community Family Services of Ontario （新窗口）
+
+渥太華： 渥太華華人社區服務中心 Ottawa Chinese Community Service Centre （新窗口）
+
+卡加利： 卡城華人社區服務中心 Diversecities （新窗口）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-tariffs.JPG&q=75"></div><p align="center"><em>Mark Carney</em></p>
+
+目前尚未確定這一調整何時正式實施。卡尼稱，這一措施”毫無根據“...一旦生效，將毫不猶豫采取適當行動，保護加拿大工人利益。
+
 
 ---
 ### 【評論】傳染病學家王培忠：對錯誤及虛假信息要始終保持警惕
@@ -5575,6 +5599,10 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 他表示，今年，北美華人健康中心得到了加拿大公共衛生署和約克郡的支持，繼續就華裔老人健康狀況等做出調查和建議。
 
 不過，我們沒有政府固定的資助，需要不斷就具體項目進行申請，希望為社區健康做更多的事情。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-tariffs.JPG&q=75"></div><p align="center"><em>Mark Carney</em></p>
+
+目前尚未確定這一調整何時正式實施。卡尼稱，這一措施”毫無根據“...一旦生效，將毫不猶豫采取適當行動，保護加拿大工人利益。
 
 
 ---
@@ -5767,6 +5795,10 @@ PEQ項目倡議組織呼吁下周六（12月5日）在魁北克省政府移民�
 PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada International / Samir Bendjafer
 
 照片：Radio Canada International / Samir Bendjafer
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-tariffs.JPG&q=75"></div><p align="center"><em>Mark Carney</em></p>
+
+目前尚未確定這一調整何時正式實施。卡尼稱，這一措施”毫無根據“...一旦生效，將毫不猶豫采取適當行動，保護加拿大工人利益。
 
 
 ---
@@ -6387,6 +6419,10 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 照片：The Canadian Press / Tom Hanson
 
 加廣感謝杰森.肯尼接收采訪，作為與平反華裔人頭稅的整個過程最為密切的政府官員代表，與我們共同回顧那段對華裔來說非常重要的歷史。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-tariffs.JPG&q=75"></div><p align="center"><em>Mark Carney</em></p>
+
+目前尚未確定這一調整何時正式實施。卡尼稱，這一措施”毫無根據“...一旦生效，將毫不猶豫采取適當行動，保護加拿大工人利益。
 
 
 ---

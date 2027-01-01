@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2027-01-01T15:44:39+00:00</updated>
+  <updated>2027-01-01T16:22:45+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -61,14 +61,14 @@
     <published>2027-01-01T14:22:43+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/cmlyygv2xp23o</id>
-    <title>'A flood of emotions' - One year on from deadly Swiss ski resort fire</title>
-    <updated>2027-01-01T12:16:53+00:00</updated>
-    <content type="html"><![CDATA[<p>Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations.
+    <id>https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o</id>
+    <title>'Every step we take is a victory': One year on from deadly Swiss ski resort fire</title>
+    <updated>2027-01-01T15:21:46+00:00</updated>
+    <content type="html"><![CDATA[<p>As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cmlyygv2xp23o"/>
-    <summary>Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations.</summary>
-    <published>2027-01-01T12:16:53+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o"/>
+    <summary>As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.</summary>
+    <published>2027-01-01T15:21:46+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cvzeeln1w4x8o</id>
@@ -202,13 +202,13 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o</id>
-    <title>Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say</title>
-    <updated>2027-01-01T15:39:51+00:00</updated>
+    <title>Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say</title>
+    <updated>2027-01-01T16:22:45+00:00</updated>
     <content type="html"><![CDATA[<p>There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o"/>
     <summary>There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.</summary>
-    <published>2027-01-01T15:39:51+00:00</published>
+    <published>2027-01-01T16:22:45+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo</id>
@@ -329,6 +329,16 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo"/>
     <summary>Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.</summary>
     <published>2027-01-01T15:44:39+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o</id>
+    <title>Superb Smith dismantles Anderson to book Joyce semi-final</title>
+    <updated>2027-01-01T16:12:40+00:00</updated>
+    <content type="html"><![CDATA[<p>Ross Smith produces a superb display to beat Gary Anderson and make his first World Darts Championship semi-final, where he will face Ryan Joyce.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o"/>
+    <summary>Ross Smith produces a superb display to beat Gary Anderson and make his first World Darts Championship semi-final, where he will face Ryan Joyce.</summary>
+    <published>2027-01-01T16:12:40+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o</id>

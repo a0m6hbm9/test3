@@ -38,11 +38,11 @@ The Ukrainian military says six civilians have been killed since the 48-hour tru
 
 
 ---
-### 'A flood of emotions' - One year on from deadly Swiss ski resort fire
+### 'Every step we take is a victory': One year on from deadly Swiss ski resort fire
 
-*2027-01-01 12:16*
+*2027-01-01 15:21*
 
-Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations.
+As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.
 
 
 ---
@@ -150,9 +150,9 @@ The US star has also shared the tracklists on what will be her first studio albu
 
 
 ---
-### Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say
+### Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say
 
-*2027-01-01 15:39*
+*2027-01-01 16:22*
 
 There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.
 
@@ -251,6 +251,14 @@ A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome
 *2027-01-01 15:44*
 
 Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.
+
+
+---
+### Superb Smith dismantles Anderson to book Joyce semi-final
+
+*2027-01-01 16:12*
+
+Ross Smith produces a superb display to beat Gary Anderson and make his first World Darts Championship semi-final, where he will face Ryan Joyce.
 
 
 ---

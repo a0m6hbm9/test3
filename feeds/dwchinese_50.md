@@ -1554,7 +1554,7 @@ DW實際對照《反間諜法》和 《實施條例》 內容，可以發現後�
 
 轉世靈童究竟怎麼找，又由誰說了算？這兩個問題，也是未來達賴喇嘛繼承之爭的核心。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80313410_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月29日，新坐床的第十世哲布尊丹巴呼圖克圖（Jebtsundamba Khutuktu），又稱博格多格根，在烏蘭巴托甘丹寺（Gandantegchinlen Monastery）出席典禮，成為蒙古地位最高的佛教精神領袖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80313410_605.jpg&q=75"></div><p align="center"><em>2026年12月29日，新坐床的第十世哲布尊丹巴呼圖克圖（Jebtsundamba Khutuktu），又稱博格多格根，在烏蘭巴托甘丹寺（Gandantegchinlen Monastery）出席典禮，成為蒙古地位最高的佛教精神領袖。</em></p>
 
 2026年12月29日，新坐床的第十世哲布尊丹巴呼圖克圖（Jebtsundamba Khutuktu），又稱博格多格根，在烏蘭巴托甘丹寺（Gandantegchinlen Monastery）出席典禮。男童在典禮上對公眾說：「我會努力不辜負大家的信任，勤奮修學佛法，為佛教和一切眾生的福祉奉獻自己。」 圖片來源： Byambasuren Byamba-Ochir/AFP
 
@@ -1566,7 +1566,7 @@ DW實際對照《反間諜法》和 《實施條例》 內容，可以發現後�
 
 典禮當天是 蒙古 的獨立紀念日，也是第八世哲布尊丹巴登基115周年。博格多格根的傳承始於1639年，第一世是成吉思汗的後裔扎那巴扎爾（Zanabazar）。1911年蒙古脫離清帝國時，第八世成為獨立蒙古的統治者。這一職位如今已不具政治性質，但選在這一天仍凸顯了典禮的政治意義。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80312234_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月29日，被認定為第十世哲布尊丹巴呼圖克圖（Jebtsundamba Khutuktu）、又稱博格多格根（Bogd Gegeen）的11歲男童A.阿勒坦納爾（A. Altannar），抵達烏蘭巴托甘丹寺（Gandantegchinlen Monastery）出席典禮。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80312234_605.jpg&q=75"></div><p align="center"><em>2026年12月29日，被認定為第十世哲布尊丹巴呼圖克圖（Jebtsundamba Khutuktu）、又稱博格多格根（Bogd Gegeen）的11歲男童A.阿勒坦納爾（A. Altannar），抵達烏蘭巴托甘丹寺（Gandantegchinlen Monastery）出席典禮。</em></p>
 
 2026年12月29日，被認定為第十世哲布尊丹巴呼圖克圖（Jebtsundamba Khutuktu）、又稱博格多格根（Bogd Gegeen）的11歲男童A.阿勒坦納爾（A. Altannar），抵達烏蘭巴托甘丹寺（Gandantegchinlen Monastery）出席典禮。典禮當天是蒙古的獨立紀念日，也是第八世哲布尊丹巴登基115周年。 圖片來源： AP Photo/dpa/picture alliance
 
@@ -1576,7 +1576,7 @@ DW實際對照《反間諜法》和 《實施條例》 內容，可以發現後�
 
 2016年，這些孩子被帶到甘丹寺接受秘密測試。桌上擺著宗教器物，也放了糖果來分散注意力。有的孩子去拿糖，一名年幼的男童卻挑出一串念珠戴在脖子上，又搖響了冥想用的鈴，還頑皮地爬到一名僧人的腿上。念珠和鈴都是第九世的遺物，那名僧人曾是第九世的助手。在場觀察的宗教學者巴塔‧米謝吉什（Bataa Mishigish）說：「這些都是非常特殊的跡象。我們只是互相看了一眼，什麼也沒說。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80312208_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月29日，藏傳佛教僧侶抵達烏蘭巴托甘丹寺（Gandantegchinlen Monastery），出席歡迎11歲男童A.阿勒坦納爾（A. Altannar）的典禮。他被認定為第十世哲布尊丹巴呼圖克圖（Jebtsundamba Khutuktu），又稱博格多格根（Bogd Gegeen）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80312208_605.jpg&q=75"></div><p align="center"><em>2026年12月29日，藏傳佛教僧侶抵達烏蘭巴托甘丹寺（Gandantegchinlen Monastery），出席歡迎11歲男童A.阿勒坦納爾（A. Altannar）的典禮。他被認定為第十世哲布尊丹巴呼圖克圖（Jebtsundamba Khutuktu），又稱博格多格根（Bogd Gegeen）。</em></p>
 
 2026年12月29日，藏傳佛教僧侶抵達烏蘭巴托甘丹寺（Gandantegchinlen Monastery），出席11歲男童A.阿勒坦納爾（A. Altannar）的坐床典禮。他被認定為第十世哲布尊丹巴呼圖克圖（Jebtsundamba Khutuktu），又稱博格多格根（Bogd Gegeen）。藏傳佛教是蒙古的主要宗教，但沒有政府官員或政界人士出席，可能是為了避免觸怒北京。 圖片來源： AP Photo/dpa/picture alliance
 
@@ -2070,7 +2070,7 @@ Megaspeed於11月表示，公司「極其認真地」履行美國出口管製法
 
 立陶宛總統日前表示，台灣對該國的投資低於預期。台灣予以回應，表示人均來看，台灣對立陶宛的投資排名印太第三。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/59893000_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為2021年11月28日拍攝的駐立陶宛台灣代表處</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F59893000_605.jpg&q=75"></div><p align="center"><em>圖為2021年11月28日拍攝的駐立陶宛台灣代表處</em></p>
 
 2021年11月，駐立陶宛台灣代表處開館 圖片來源： Petras Malukas/AFP/Getty Images
 
@@ -2102,7 +2102,7 @@ Table.Media引述立陶宛前外長蘭茨貝爾吉斯（Gabrielius Landsbergis�
 
 《華爾街日報》報導稱，美國總統川普认為限制晶片對華出口的法案可能引發貿易戰，他提出僅限制高端晶片出口。路透社引述消息人士稱，中國正在考慮對稀土元素實施更廣泛的新貿易限制，甚至可能全面禁止出口。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80229011_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>川普和習近平在邁阿密G20峰會上</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80229011_605.jpg&q=75"></div><p align="center"><em>川普和習近平在邁阿密G20峰會上</em></p>
 
 川普：」我們要保持強硬，但同時也應尊重中國。「 圖片來源： Julia Demaree Nikhinson/AP Photo/dpa/picture alliance
 
