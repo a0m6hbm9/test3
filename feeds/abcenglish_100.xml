@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2027-01-01T03:32:22+00:00</updated>
+  <updated>2027-01-01T04:25:17+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,119 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/sa-premier-says-mile-end-death-in-custody-footage-confronting/107549548</id>
+    <title>Death-in-custody arrest footage 'confronting', SA premier says</title>
+    <updated>2027-01-01T04:25:17+00:00</updated>
+    <content type="html"><![CDATA[<p>Footage of an arrest in Adelaide's west in which an Aboriginal man died in custody on Saturday has been described by the SA premier as "confronting", with Peter Malinauskas saying the incident has to be the subject of a "completely independent examination".
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/sa-premier-says-mile-end-death-in-custody-footage-confronting/107549548"/>
+    <summary>Footage of an arrest in Adelaide's west in which an Aboriginal man died in custody on Saturday has been described by the SA premier as "confronting", with Peter Malinauskas saying the incident has to be the subject of a "completely independent examination".</summary>
+    <category term="Black Deaths In Custody"/>
+    <category term="Indigenous Australians"/>
+    <category term="Police"/>
+    <category term="State and Territory Government"/>
+    <published>2027-01-01T04:25:17+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/wingham-taree-storm-damage-leaves-many-without-power/107549518</id>
+    <title>Thousands without power as back-to-back storms wreak havoc in NSW</title>
+    <updated>2027-01-01T04:17:55+00:00</updated>
+    <author>
+      <name>Samuel O'Brien, Emma Siossian, and Claire Simmonds</name>
+    </author>
+    <content type="html"><![CDATA[<p>Residents on the NSW Mid North Coast were still cleaning up storm damage when another violent weather front lashed the area.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/wingham-taree-storm-damage-leaves-many-without-power/107549518"/>
+    <summary>Residents on the NSW Mid North Coast were still cleaning up storm damage when another violent weather front lashed the area.</summary>
+    <category term="Storms"/>
+    <published>2027-01-01T04:17:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/mitchell-starc-set-to-stop-playing-white-ball-cricket/107549976</id>
+    <title>Starc set to give away white-ball cricket with Tests his priority</title>
+    <updated>2027-01-01T04:10:05+00:00</updated>
+    <content type="html"><![CDATA[<p>Mitchell Starc has declared he wants to play Test cricket into at least next summer, after the quick revealed plans to retire from ODIs after this year's World Cup.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/mitchell-starc-set-to-stop-playing-white-ball-cricket/107549976"/>
+    <summary>Mitchell Starc has declared he wants to play Test cricket into at least next summer, after the quick revealed plans to retire from ODIs after this year's World Cup.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2027-01-01T04:10:05+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/nt-bom-tropical-low-moderate-chance-cyclone/107549724</id>
+    <title>Moderate chance of cyclone developing in NT's Gulf of Carpentaria</title>
+    <updated>2027-01-01T04:05:45+00:00</updated>
+    <author>
+      <name>Grace Atta</name>
+    </author>
+    <content type="html"><![CDATA[<p>The BOM forecasts a tropical low will bring heavy rainfall and storms to the NT's north east Arnhem Land region, with a moderate chance the weather system will develop into a cyclone on Sunday.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/nt-bom-tropical-low-moderate-chance-cyclone/107549724"/>
+    <summary>The BOM forecasts a tropical low will bring heavy rainfall and storms to the NT's north east Arnhem Land region, with a moderate chance the weather system will develop into a cyclone on Sunday.</summary>
+    <category term="Weather Warnings"/>
+    <category term="Cyclones"/>
+    <published>2027-01-01T04:05:45+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/sydney-mum-and-son-mint-australias-first-coin-for-2027/107549128</id>
+    <title>Sydney mum and son mint Australia's first coin for 2027</title>
+    <updated>2027-01-01T04:05:18+00:00</updated>
+    <author>
+      <name>Caitlin Maloney</name>
+    </author>
+    <content type="html"><![CDATA[<p>More than 500 people entered the raffle to win one of the first 100 coins pressed at the mint.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/sydney-mum-and-son-mint-australias-first-coin-for-2027/107549128"/>
+    <summary>More than 500 people entered the raffle to win one of the first 100 coins pressed at the mint.</summary>
+    <category term="Currency"/>
+    <published>2027-01-01T04:05:18+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/smiggle-peter-alexander-hacks-customer-data-taken/107549748</id>
+    <title>Customer data stolen from Peter Alexander, Smiggle in latest cyber breach</title>
+    <updated>2027-01-01T04:01:08+00:00</updated>
+    <author>
+      <name>Andrew Thorpe</name>
+    </author>
+    <content type="html"><![CDATA[<p>The retail chains, both owned by billionaire investor Solomon Lew, said first names and email addresses were among the data stolen, but payment details were not accessed.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/smiggle-peter-alexander-hacks-customer-data-taken/107549748"/>
+    <summary>The retail chains, both owned by billionaire investor Solomon Lew, said first names and email addresses were among the data stolen, but payment details were not accessed.</summary>
+    <category term="Cyber Security"/>
+    <category term="Cyber Crime"/>
+    <category term="Retail Industry"/>
+    <published>2027-01-01T04:01:08+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/amelie-prosser-shaw-la-olympic-flag-football-push/107549678</id>
+    <title>Being snubbed by AFLW draft put player on path to LA Olympics</title>
+    <updated>2027-01-01T03:57:46+00:00</updated>
+    <content type="html"><![CDATA[<p>Amelie Prosser-Shaw is one of Australia's brightest stars in flag football, leading the country's push to qualify for the Olympics.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/amelie-prosser-shaw-la-olympic-flag-football-push/107549678"/>
+    <summary>Amelie Prosser-Shaw is one of Australia's brightest stars in flag football, leading the country's push to qualify for the Olympics.</summary>
+    <category term="Sport"/>
+    <category term="American Football"/>
+    <category term="Olympic Games"/>
+    <published>2027-01-01T03:57:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/liberty-bell-bay-manganese-ore-stockpile-sale/107549834</id>
+    <title>Taxpayers set to lose millions through ore stockpile sale</title>
+    <updated>2027-01-01T03:53:50+00:00</updated>
+    <author>
+      <name>Emily Smith</name>
+    </author>
+    <content type="html"><![CDATA[<p>The Tasmanian government loaned the now-failed Liberty Bell Bay smelter $20 million, most of which was used to buy a shipment of manganese ore that was never used.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/liberty-bell-bay-manganese-ore-stockpile-sale/107549834"/>
+    <summary>The Tasmanian government loaned the now-failed Liberty Bell Bay smelter $20 million, most of which was used to buy a shipment of manganese ore that was never used.</summary>
+    <category term="Mining and Metals Industry"/>
+    <category term="State and Territory Government"/>
+    <published>2027-01-01T03:53:50+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/first-nations-seasons-limestone-coast-seaweed-change/107522876</id>
     <title>Secrets of seasonal shifts revealed using AI – Aboriginal intelligence</title>
@@ -262,128 +375,5 @@
     <summary>Every day, without fail, Baz Brown sets off at 9am and follows a well-trodden path to collect rainfall, temperature and surf data for the Bureau of Meteorology. There are no sleep-ins or holidays, but he wouldn't change a thing.</summary>
     <category term="Weather"/>
     <published>2026-12-31T21:20:37+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/perth-live-music-challenges-venue-closures-ai-threat/107426536</id>
-    <title>Musicians lament 'obscenely unfair' AI training amid venue closures</title>
-    <updated>2026-12-31T21:19:54+00:00</updated>
-    <author>
-      <name>Kenith Png</name>
-    </author>
-    <content type="html"><![CDATA[<p>Perth has lost over a third of its live music venues in just 10 years. Despite this — as well as the threat of AI, and rising costs — musicians are refusing to give up.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/perth-live-music-challenges-venue-closures-ai-threat/107426536"/>
-    <summary>Perth has lost over a third of its live music venues in just 10 years. Despite this — as well as the threat of AI, and rising costs — musicians are refusing to give up.</summary>
-    <category term="Music"/>
-    <category term="Performing Arts"/>
-    <category term="Arts Events"/>
-    <category term="Music Industry"/>
-    <published>2026-12-31T21:19:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/queensland-severe-weather-warnings-across-state-new-years-day/107547120</id>
-    <title>Cooler change on the way for south-east Queensland</title>
-    <updated>2026-12-31T21:17:35+00:00</updated>
-    <author>
-      <name>Jason Dasey, Liam Walsh, and Emma Johnson</name>
-    </author>
-    <content type="html"><![CDATA[<p>Temperatures are set to ease across south-east Queensland this weekend after a sweltering New Year's Day, while the state's north braces for potentially heavy rainfall from two tropical lows.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/queensland-severe-weather-warnings-across-state-new-years-day/107547120"/>
-    <summary>Temperatures are set to ease across south-east Queensland this weekend after a sweltering New Year's Day, while the state's north braces for potentially heavy rainfall from two tropical lows.</summary>
-    <category term="Weather"/>
-    <published>2026-12-31T21:17:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/in-person-hobbies-social-connections-to-escape-doomscrolling/107523156</id>
-    <title>'Resurgence of interest' in group activities helping to curb phone addiction</title>
-    <updated>2026-12-31T21:14:39+00:00</updated>
-    <author>
-      <name>Gemma Ferguson</name>
-    </author>
-    <content type="html"><![CDATA[<p>Looking to escape addictive social media algorithms, Australians are increasingly ditching their screens and embracing in-person hobbies like crafts and sports to foster more meaningful connections in the real world.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/in-person-hobbies-social-connections-to-escape-doomscrolling/107523156"/>
-    <summary>Looking to escape addictive social media algorithms, Australians are increasingly ditching their screens and embracing in-person hobbies like crafts and sports to foster more meaningful connections in the real world.</summary>
-    <category term="Hobbies"/>
-    <category term="Wellbeing"/>
-    <category term="Social Media"/>
-    <category term="Friendship"/>
-    <published>2026-12-31T21:14:39+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/queensland-rob-borbidge-cabinet-documents-1996/107533388</id>
-    <title>The Queensland government decisions kept under wraps for 30 years</title>
-    <updated>2026-12-31T21:14:00+00:00</updated>
-    <author>
-      <name>Alex Brewster</name>
-    </author>
-    <content type="html"><![CDATA[<p>The cabinet documents were originally sealed in 1996. Today, they shed light on the decision-making processes of the Borbidge government.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/queensland-rob-borbidge-cabinet-documents-1996/107533388"/>
-    <summary>The cabinet documents were originally sealed in 1996. Today, they shed light on the decision-making processes of the Borbidge government.</summary>
-    <category term="State and Territory Government"/>
-    <category term="History"/>
-    <published>2026-12-31T21:14:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/mandatory-e-tagging-for-sheep-and-goats-in-australia-from-jan-1/107542692</id>
-    <title>E-tagging for sheep and goats among changes in agriculture in 2027</title>
-    <updated>2026-12-31T21:00:17+00:00</updated>
-    <author>
-      <name>Rio Davis</name>
-    </author>
-    <content type="html"><![CDATA[<p>Electronic tagging of all sheep and goats nationwide comes into effect today, as well as new targets for foreign investment.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/mandatory-e-tagging-for-sheep-and-goats-in-australia-from-jan-1/107542692"/>
-    <summary>Electronic tagging of all sheep and goats nationwide comes into effect today, as well as new targets for foreign investment.</summary>
-    <category term="Agriculture"/>
-    <category term="Sheep Farming"/>
-    <category term="Goat Farming"/>
-    <category term="Trade"/>
-    <category term="Beef Cattle Farming"/>
-    <published>2026-12-31T21:00:17+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/tas-south-west-wilderness-fires-update/107546932</id>
-    <title>Bushfire burning near Tasmanian hike contained, track to reopen</title>
-    <updated>2026-12-31T20:48:53+00:00</updated>
-    <author>
-      <name>Meg Whitfield</name>
-    </author>
-    <content type="html"><![CDATA[<p>A bushfire sparked by a band of dry lightning in the state's remote south-west has been contained, allowing a multi-day hiking track to be reopened to new walkers.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/tas-south-west-wilderness-fires-update/107546932"/>
-    <summary>A bushfire sparked by a band of dry lightning in the state's remote south-west has been contained, allowing a multi-day hiking track to be reopened to new walkers.</summary>
-    <category term="Bushfires"/>
-    <published>2026-12-31T20:48:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/cubans-in-havana-and-little-havana-react-to-us-strike/107547042</id>
-    <title>'I've never been able to buy a toy': Cuban mother despairs for kids' future</title>
-    <updated>2026-12-31T20:47:18+00:00</updated>
-    <author>
-      <name>Kamin Gock and Bradley McLennan</name>
-    </author>
-    <content type="html"><![CDATA[<p>In Cuba's capital, Havana, radiographer Susana Morúa is filled with despair when she thinks about the future for her three-year-old twins.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/cubans-in-havana-and-little-havana-react-to-us-strike/107547042"/>
-    <summary>In Cuba's capital, Havana, radiographer Susana Morúa is filled with despair when she thinks about the future for her three-year-old twins.</summary>
-    <category term="World Politics"/>
-    <category term="Unrest, Conflict and War"/>
-    <published>2026-12-31T20:47:18+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/nbl-cairns-taipans-adam-forde-referee-new-zealand-breakers/107549118</id>
-    <title>Taipans coach stood down as NBL probes expletive-laden tirade at referee</title>
-    <updated>2026-12-31T20:41:23+00:00</updated>
-    <content type="html"><![CDATA[<p>Cairns Taipans coach Adam Forde is stood down by the club and referred to the NBL's game review panel after verbally abusing a referee.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/nbl-cairns-taipans-adam-forde-referee-new-zealand-breakers/107549118"/>
-    <summary>Cairns Taipans coach Adam Forde is stood down by the club and referred to the NBL's game review panel after verbally abusing a referee.</summary>
-    <category term="NBL"/>
-    <category term="Basketball"/>
-    <category term="Sport"/>
-    <published>2026-12-31T20:41:23+00:00</published>
   </entry>
 </feed>

@@ -48,7 +48,7 @@ The 23 contestants also include a political assistant, an A&E nurse, a bus drive
 ---
 ### Trump raises US auto tariffs on Canada in trade war escalation
 
-*2026-12-31 23:49*
+*2027-01-01 04:10*
 
 Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.
 
@@ -62,11 +62,11 @@ Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in
 
 
 ---
-### Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK
+### Storm Eric to bring snow and strong winds as warnings issued for parts of UK on New Year's Day
 
-*2026-12-31 12:34*
+*2027-01-01 04:01*
 
-Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.
+Some snow, ice and strong winds are in the forecast as people celebrate the new year.
 
 
 ---

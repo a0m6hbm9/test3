@@ -346,9 +346,9 @@ BTS于4月在京畿道高阳市举行“阿里郎”首站演唱会，之后在�
 
 2026年12月24日韩国主要报纸头条新闻
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2027%2F01%2F01%2FMYH20270101001200038_P1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2027/01/01/MYH20270101008100038_P1.jpg?w=1200&ssl=1&quality=75"></div>
 
-韩国大学生团体预告再次大规模集会反对弹劾高院院长
+韩外交部：尼泊尔洪灾两名失踪公民遗体身份获确认
 
 2026年12月31日韩国主要报纸头条新闻
 
@@ -360,9 +360,9 @@ BTS于4月在京畿道高阳市举行“阿里郎”首站演唱会，之后在�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122704710001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：首尔一家大型超市 韩联社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2027%2F01%2F01%2FMYH20270101001200038_P1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2027/01/01/MYH20270101008100038_P1.jpg?w=1200&ssl=1&quality=75"></div>
 
-韩国大学生团体预告再次大规模集会反对弹劾高院院长
+韩外交部：尼泊尔洪灾两名失踪公民遗体身份获确认
 
 快讯：韩国2026年CPI同比上涨2.7%
 
@@ -636,6 +636,12 @@ BTS于4月在京畿道高阳市举行“阿里郎”首站演唱会，之后在�
 
 12月28日，任雄淳（右）发文介绍与美国驻韩大使米歇尔·斯蒂尔会见情况。 任雄淳社交平台X账号截图（图片严禁转载复制）
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010106050088100_P2.jpg&q=75"></div><p align="center"><em>釜山无人机秀迎新年</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010105970088100_P2.jpg&q=75"></div><p align="center"><em>李在明参拜显忠院</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010104020088100_P2.jpg&q=75"></div><p align="center"><em>新年第一缕阳光</em></p>
+
 
 ---
 ### 朝鲜最高人民会议调整国家领导班子
@@ -762,6 +768,12 @@ KOSPI开盘报5160.62点，较前一交易日下跌77.82点。
 
 KOSDAQ开盘报758.84点，较前一交易日下跌2.96点。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010106050088100_P2.jpg&q=75"></div><p align="center"><em>釜山无人机秀迎新年</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010105970088100_P2.jpg&q=75"></div><p align="center"><em>李在明参拜显忠院</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010104020088100_P2.jpg&q=75"></div><p align="center"><em>新年第一缕阳光</em></p>
+
 
 ---
 ### 股市收盘：KOSDAQ▲24.10
@@ -803,6 +815,12 @@ PARATA航空邀请中国旅游业人士来韩开展旅游考察交流活动。 P
 PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初期，中国出发航班的预订率已达90%，乘客中中国籍旅客占比较高。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229002100881_02_i_P4.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010106050088100_P2.jpg&q=75"></div><p align="center"><em>釜山无人机秀迎新年</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010105970088100_P2.jpg&q=75"></div><p align="center"><em>李在明参拜显忠院</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010104020088100_P2.jpg&q=75"></div><p align="center"><em>新年第一缕阳光</em></p>
 
 
 ---
@@ -916,6 +934,12 @@ KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 
 据朝中社12月30日报道，朝鲜第十五届最高人民会议第二次会议于28日至29日在平壤议事堂举行，国务委员会委员长金正恩发表施政演说。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010106050088100_P2.jpg&q=75"></div><p align="center"><em>釜山无人机秀迎新年</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010105970088100_P2.jpg&q=75"></div><p align="center"><em>李在明参拜显忠院</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010104020088100_P2.jpg&q=75"></div><p align="center"><em>新年第一缕阳光</em></p>
+
 
 ---
 ### 统计：韩国2025年女性就业率逾55%
@@ -969,6 +993,12 @@ KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 2026年12月23日韩国主要报纸头条新闻
 
 2026年12月22日韩国主要报纸头条新闻
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2027/01/01/PYH2027010107060088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩携女观看新年演出</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010106050088100_P2.jpg&q=75"></div><p align="center"><em>釜山无人机秀迎新年</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010105970088100_P2.jpg&q=75"></div><p align="center"><em>李在明参拜显忠院</em></p>
 
 2026年12月30日韩国主要报纸头条新闻
 

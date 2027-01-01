@@ -1,16 +1,110 @@
+### 【2027旅遊新趨勢】澳洲人熱捧冷門景點 吉爾吉斯搜尋量急升877%
+
+*2027-01-01 14:59｜Alexandra Koster*
+
+從東帝汶到吉爾吉斯，最新旅遊數據顯示，澳洲人在選擇度假目的地方面越來越具冒險精神。
+
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/b4/4a/d82f3733436eac114f20c07e4552/gettyimages-2239674420.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A group of horses walking alongside mountains and a river.</em></p>
+
+澳洲人正計劃於 2027 年前往吉爾吉斯旅遊，當地是眾多備受澳洲人關注、自然景觀豐富的新興旅遊目的地之一。 Source: Getty / Twenty47studio
+
+Published 1 January 2027 2:59 pm
+
+Updated 31 min ago, 3:05 pm
+
+澳洲人仍然計劃前往峇里島及東京等熱門旅遊勝地，但旅遊公司表示，2027 年澳洲人對一些遠離傳統旅遊路線的目的地，興趣增長最為迅速。
+
+各旅遊公司衡量搜尋量、預訂量及住宿需求的方式各有不同，但數據均反映出類似趨勢。
+
+從東帝汶、吉爾吉斯，到法羅群島及中國不同地區，越來越多澳洲人將目光投向傳統度假勝地以外的地方，尋找遊客較少、更具地道特色及相對陌生的旅遊目的地。
+
+以下是澳洲人 2027 年的新興旅遊熱點。
+
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/b7/0b/91ff6a064f92a84594f44a116e0b/lesser-knowns-gaining-popularity.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>A table showing Skyscanner's trending travel destinations.</em></p>
+
+旅遊搜尋平台 Skyscanner 表示，吉爾吉斯首都比什凱克 (Bishkek) 是澳洲人搜尋量增長最快的旅遊目的地，按年急升 877%。 Source: SBS
+
+不同旅遊公司錄得增長的地區各有不同，但不少目的地都有相似特點：遊客較少、相對陌生，過往經常受忽略。
+
+旅遊搜尋平台 Skyscanner 表示，吉爾吉斯首都比什凱克 (Bishkek) 是澳洲人搜尋量增長最快的旅遊目的地，按年急升 877%。
+
+Skyscanner 指，這個中亞旅遊目的地以山間步道、騎馬遠足及高山湖泊聞名，被視為價格相宜、具地道特色，遠離繁囂的旅遊勝地。
+
+該公司亦錄得法國馬賽 (Marseille) 搜尋量增長 98%、菲律賓伊洛伊洛 (Iloilo) 增長 96%、澳洲本土豪勳爵島 (Lord Howe Island) 增長 95%，以及越南峴港 (Da Nang) 增長 81%。
+
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/6f/7a/384e94b24f93ae13222960b9bef5/expedia-best-value-destinations-3.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>A table showing travel data from Intrepid.</em></p>
+
+Intrepid Travel 的越南旅行團錄得最多預訂，但東帝汶 (Timor-Leste) 及法羅群島 (Faroe Islands) 等地的 2027 年預訂量百分比增幅最大。 Source: SBS
+
+Intrepid Travel 的預訂數據則反映不同地區的增長情況。
+
+這間專營小型旅行團的公司表示，東帝汶 (Timor-Leste) 2027 年的預訂量增加 1,046%，其次是法羅群島 (Faroe Islands)，增長 467%、斐濟增長 224%、印尼增長 118%，以及台灣增長 110%。
+
+Expedia 的住宿需求數據則呈現略為不同的情況。中國首都北京位居需求增長最快的旅遊目的地榜首，按年增長 105%，其次是日本兵庫縣 (Hyogo) 增長 75%、中國上海增長 55%、加拿大多倫多增長 45%，以及中國深圳增長 40%。
+
+Skyscanner 的排名以搜尋活動為基礎，Expedia 則以住宿需求為依據，而 Intrepid 的數據來自旗下小型旅行團的預訂量。部份旅遊目的地原有的基數相對較小，因此可能錄得較大的百分比增幅。
+
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/26/b2/83f905eb426b9f97269ee3bfa7c3/destinations-gaining-popularity-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>A graph showing Expedia's trending travel destinations.</em></p>
+
+北京位居 Expedia 的 2027 年澳洲人新興旅遊熱點榜首，住宿需求按年增長 105%。 Source: SBS
+
+綜合各項數據，澳洲人越來越傾向選擇能夠親近大自然、深入體驗當地文化、物有所值，以及遠離人群的旅遊目的地。
+
+Skyscanner 旅遊專家克里斯 (Jarrod Kris) 認為，這種轉變反映旅客的優先考慮因素正在改變。
+
+他接受 SBS 新聞訪問時表示：「2027 年旅遊目的地最大的趨勢，是旅客越來越重視旅行的目的及意義。」
+
+「越來越多澳洲人將目光投向傳統旅遊熱點以外的地方，尋找能夠提供地道、物有所值及有意義體驗的旅遊目的地。」
+
+克里斯指，不少增長最快的旅遊目的地都有共同特點，包括深入體驗當地文化、親近大自然，以及暫時抽離日常生活的機會。
+
+Intrepid Travel 董事總經理米切爾 (Brett Mitchell) 表示，公司亦觀察到類似趨勢。
+
+他說：「我們看到一些以往未必位居澳洲旅客必遊清單前列的地方，錄得相當值得留意的增長。令人鼓舞的是，澳洲人對一些過往可能忽略的地方，正產生更大的好奇心。」
+
+不少錄得強勁增長的旅遊目的地，仍然較少受到澳洲旅客關注。
+
+他說：「它就在我們家門前，但澳洲人對這個地方仍不多了解。當地有優美的山區景色、種植咖啡的社區，以及阿陶羅島 (Atauro Island) 周邊令人驚嘆的海洋生態。」
+
+Skyscanner 增長最快的旅遊目的地亦反映類似趨勢。該公司指，豪勳爵島 (Lord Howe Island) 讓澳洲人在離家較近的地方享受以大自然為主的度假體驗，而越南峴港則成為東南亞一些較成熟旅遊勝地以外、價格更相宜的選擇。
+
+此外，台灣、法羅群島及吉爾吉斯等地，亦吸引希望兼顧文化體驗、戶外活動及避開人群的旅客。
+
+克里斯表示：「澳洲人開始探索傳統旅遊目的地以外的地方，尋求更具冒險精神及能夠深入體驗當地文化的旅程，對亞洲的興趣日益增加。」
+
+「不少這類旅遊目的地都提供地道體驗及親近大自然的機會，相比全球一些較成熟的旅遊勝地，亦更物有所值。」
+
+這個趨勢亦反映在 Expedia 對 2027 年整體旅遊趨勢的預測中。該公司指，「旅客正由參觀地標轉向欣賞自然景觀，尋找自然景觀豐富、更具地道特色及尚未廣為人知的旅遊目的地」。
+
+儘管澳洲人對較少人認識的旅遊目的地興趣日增，但在 2027 年仍不會放棄一向鍾愛的旅遊勝地。
+
+Expedia 數據顯示，2027 年最受澳洲人歡迎的海外旅遊目的地仍是峇里島、東京、新加坡、倫敦及紐約。巴黎、大阪、曼谷及首爾亦是澳洲旅客需求最高的旅遊目的地之一。
+
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/0a/2a/8bc36d8e4b94b646e5bb6ebaa92f/destinations-most-populawr.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>A table showing the most popular travel destinations for Australians in 2027.</em></p>
+
+峇里島、東京及新加坡仍位居 Expedia 的 2027 年澳洲人最熱門旅遊目的地排行榜前列。 Source: SBS
+
+Intrepid 的預訂數據亦顯示，非傳統旅遊目的地日益受歡迎，但該公司 2027 年最受澳洲旅客歡迎的旅遊目的地仍然是越南、摩洛哥、澳洲、埃及及土耳其。
+
+他說：「這些旅遊目的地既包括大家熟悉及喜愛的地方，亦有新興旅遊熱點，反映澳洲人仍然鍾情傳統度假勝地，同時在選擇旅遊目的地方面越來越具冒險精神。」
+
+數據顯示，澳洲人不會在 2027 年停止預訂前往峇里島、東京或倫敦的旅程，但可能有更多旅客選擇探索這些傳統旅遊勝地以外的地方。
+
+
+---
 ### 【新年新目標】如何告別三分鐘熱度？心理學家揭成功關鍵
 
 *2027-01-01 12:08｜Evin Priest*
 
 一些容易被忽略的簡單步驟，有助提高實現新年目標的機會。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F55%2F50%2Fc5cf544e4782998b9409f1aa6a9b%2Fgfx-311226-new-years-resolutions-header.png&q=75"></div><p align="center"><em>artwork of a small open notebook with 2027 GOALS written in large letters above line-drawn pictures including a house, a pair of shoes, love hearts, dollar signs and gym weights. A pair of hands is holding the notebook open and the right hand has a pencil in it.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/55/50/c5cf544e4782998b9409f1aa6a9b/gfx-311226-new-years-resolutions-header.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>artwork of a small open notebook with 2027 GOALS written in large letters above line-drawn pictures including a house, a pair of shoes, love hearts, dollar signs and gym weights. A pair of hands is holding the notebook open and the right hand has a pencil in it.</em></p>
 
 心理學家弗伯博士認為，審視自己希望日常生活出現哪些改變，是堅持實踐新年目標的關鍵。 Source: SBS, Getty / Issa Issyoku/ PrathanChorruangsak / Ayaulym Shakerimova
 
 Published 1 January 2027 12:08 pm
 
-Updated 2 hrs ago, 1:02 pm
+Updated 3 hrs ago, 1:02 pm
 
 澳洲 Flinders University 一名心理學家表示，目標的規模、周詳的計劃及切合個人需要，是元旦煙花過後仍能堅持實踐新年目標的關鍵。
 
@@ -34,7 +128,7 @@ Flinders University 心理學家兼作家弗伯博士 (Dr Gareth Furber) 表示�
 
 他說：「或許你希望自己更有活力、與他人建立更多聯繫，或有更多時間進行戶外活動。了解甚麼對自己最重要，有助確保目標具有實際意義，而非僅僅成為待辦事項清單上的另一個項目。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Ff0%2F9f%2F164a8ed04b4bb9a9724de65972fa%2Fdr-gareth-furber-flinders-university.jpg&q=75"></div><p align="center"><em>a man with a beard and a black tee shirt poses for a photo in a chair</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/f0/9f/164a8ed04b4bb9a9724de65972fa/dr-gareth-furber-flinders-university.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>a man with a beard and a black tee shirt poses for a photo in a chair</em></p>
 
 弗伯博士教授及撰寫有關身心健康與行為改變的課題。 Credit: Flinders University
 
@@ -68,13 +162,13 @@ Flinders University 心理學家兼作家弗伯博士 (Dr Gareth Furber) 表示�
 
 美國政界人士表示，這項法例對美國汽車業的未來至關重要。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Ffe%2Fb7%2Fd1d23e92422787a7abdd0095f1d9%2Fchina-cars-vehicles-trump.jpg&q=75"></div><p align="center"><em>Cars and trucks parked at a port</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/fe/b7/d1d23e92422787a7abdd0095f1d9/china-cars-vehicles-trump.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Cars and trucks parked at a port</em></p>
 
 中國電動車目前已面對美國超過 100% 的關稅。 Source: AP / Chinatopix
 
 Published 1 January 2027 10:45 am
 
-Updated 3 hrs ago, 12:05 pm
+Updated 4 hrs ago, 12:05 pm
 
 美國政界人士早前就國家安全及就業問題敲響警鐘，美國總統特朗普 (Donald Trump) 於澳洲東部夏令時間周四簽署法案，禁止中國汽車進入美國市場至少至 2042 年。
 
@@ -116,7 +210,7 @@ Updated 3 hrs ago, 12:05 pm
 
 兩名領袖展望 2027 年，均讚揚澳洲民眾對國家成功的貢獻。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F76%2F4c%2F8dd557af49b2ad535863622eb7ad%2Fcompo.png&q=75"></div><p align="center"><em>A composite image of two middle-aged white men in suits, smiling</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/76/4c/8dd557af49b2ad535863622eb7ad/compo.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>A composite image of two middle-aged white men in suits, smiling</em></p>
 
 艾巴尼斯 (左) 形容澳洲是「全球最好的國家」，泰勒 (右) 則形容澳洲人民「非同凡響」。 Source: AAP / Mick Tsikas
 
@@ -240,7 +334,7 @@ Published 31 December 2026 12:20 pm
 
 聯邦政府已對部份中國進口焊接鋼網，徵收反傾銷稅，調查認定的傾銷幅度介乎 28.5% 至 45.4%，以保護澳洲本地製造業，免受不公平價格競爭影響。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F92%2F09%2F3cd3fd5a483aba312411c39e122c%2Fsteel-mesh20210505001539835706-original.jpg&q=75"></div><p align="center"><em>ABS BUILDING APPROVAL FIGURES</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/92/09/3cd3fd5a483aba312411c39e122c/steel-mesh20210505001539835706-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>ABS BUILDING APPROVAL FIGURES</em></p>
 
 今次反傾銷措施涉及的焊接鋼網，廣泛用於住宅與建築工程，包括混凝土加固等。 Credit: AAPIMAGE
 
@@ -271,36 +365,6 @@ Updated 30 December 2026 2:14 pm
 近年澳洲陸續對多種中國進口鋼鐵產品，實施反傾銷措施，包括螺栓、護角條及天花板支架等。
 
 中國駐澳洲大使館今年 5 月曾批評，澳洲擴大對中國鋼鐵產品徵收反傾銷稅，損害中國出口企業利益，亦可能令澳洲企業及消費者蒙受損失，影響兩國經貿合作。
-
-
----
-### 中企告上國際調解中心 拒澳洲收回達爾文港
-
-*2026-12-28 18:00*
-
-因應聯邦政府有意收回達爾文港 (Darwin Port) 租約，中方已就此訴諸美國的調解中心，指控澳洲違反國際規則。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F86%2Fd2%2Fb4cbd59e425db9754c7e8a3b3f8a%2F20240512163699053090-original.jpg&q=75"></div><p align="center"><em>A sign is seen at the entry to Darwin Port in Darwin with both English and Chinese characters.</em></p>
-
-北領地政府將達爾文港租給中企 99 年，一直被質疑不利於國家利益。 Source: AAP / Darren England
-
-Published 28 December 2026 6:00 pm
-
-Updated 28 December 2026 10:18 pm
-
-澳洲廣播公司 (ABC) 報道，中國企業嵐橋集團 (Landbridge) 已向設於美國華盛頓的國際投資爭端解決中心 (ICSID) 提出仲裁申請，指控澳洲政府違反國際規則。
-
-嵐橋集團聲稱，聯邦政府違反澳中自由貿易協定，沒有給予公司與同類情況下澳洲本土投資者相同的待遇。
-
-ABC 取得文件顯示，國際投資爭端解決中心已正式受理案件，預計審理過程可能長達 24 個月。嵐橋集團及澳洲政府分別支付 20 萬美元的初期訴訟費用。文件披露雙方聘請的法律代表，澳洲政府法律團隊包括來自雪梨及倫敦的知名大律師。
-
-2015 年，北領地政府以 5.06 億元，將達爾文港租予嵐橋集團，租期長達 99 年。這宗交易其後一直受到澳洲政界人士質疑，認為可能損害國家利益。
-
-工黨政府上台後，表示會採取行動，將港口重新置於澳方控制下。總理艾巴尼斯 (Anthony Albanese) 11 月出席亞太經合組織峰會期間，被記者問到，對達爾文港的承諾會否在本屆任期內兌現。
-
-他回答：「這是我們所作承諾，而且是始終如一的承諾。當然還有一些手續需要進行，包括國際程序，但我們已明確表明立場，達爾文港應由澳洲人掌控。」
-
-嵐橋表示，公司從未就達爾文港的租約問題與聯邦政府進行磋商或談判。
 
 
 ---
@@ -468,13 +532,43 @@ Higginson 副教授警告，嚴刑峻法可能產生反效果。她表示：「�
 
 
 ---
+### 中企告上國際調解中心 拒澳洲收回達爾文港
+
+*2026-12-28 18:00*
+
+因應聯邦政府有意收回達爾文港 (Darwin Port) 租約，中方已就此訴諸美國的調解中心，指控澳洲違反國際規則。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F86%2Fd2%2Fb4cbd59e425db9754c7e8a3b3f8a%2F20240512163699053090-original.jpg&q=75"></div><p align="center"><em>A sign is seen at the entry to Darwin Port in Darwin with both English and Chinese characters.</em></p>
+
+北領地政府將達爾文港租給中企 99 年，一直被質疑不利於國家利益。 Source: AAP / Darren England
+
+Published 28 December 2026 6:00 pm
+
+Updated 28 December 2026 10:18 pm
+
+澳洲廣播公司 (ABC) 報道，中國企業嵐橋集團 (Landbridge) 已向設於美國華盛頓的國際投資爭端解決中心 (ICSID) 提出仲裁申請，指控澳洲政府違反國際規則。
+
+嵐橋集團聲稱，聯邦政府違反澳中自由貿易協定，沒有給予公司與同類情況下澳洲本土投資者相同的待遇。
+
+ABC 取得文件顯示，國際投資爭端解決中心已正式受理案件，預計審理過程可能長達 24 個月。嵐橋集團及澳洲政府分別支付 20 萬美元的初期訴訟費用。文件披露雙方聘請的法律代表，澳洲政府法律團隊包括來自雪梨及倫敦的知名大律師。
+
+2015 年，北領地政府以 5.06 億元，將達爾文港租予嵐橋集團，租期長達 99 年。這宗交易其後一直受到澳洲政界人士質疑，認為可能損害國家利益。
+
+工黨政府上台後，表示會採取行動，將港口重新置於澳方控制下。總理艾巴尼斯 (Anthony Albanese) 11 月出席亞太經合組織峰會期間，被記者問到，對達爾文港的承諾會否在本屆任期內兌現。
+
+他回答：「這是我們所作承諾，而且是始終如一的承諾。當然還有一些手續需要進行，包括國際程序，但我們已明確表明立場，達爾文港應由澳洲人掌控。」
+
+嵐橋表示，公司從未就達爾文港的租約問題與聯邦政府進行磋商或談判。
+
+
+---
 ### 澳洲華裔男子被控外國干預罪 涉為中國國安監視港人
 
 *2026-12-08 17:26*
 
 一名男子被指為中國政府從事間諜活動，包括監視澳洲官員和香港民主活動人士，因涉嫌外國干預罪行被捕。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fcb%2F2a%2F3722033a4825b3931cc1edaeb73d%2Fspy-presser.jpg&q=75"></div><p align="center"><em>A police officer speaks at a press conference. The Australian Federal Police logo is behind her.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/cb/2a/3722033a4825b3931cc1edaeb73d/spy-presser.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A police officer speaks at a press conference. The Australian Federal Police logo is behind her.</em></p>
 
 聯邦警察負責國家安全的副警務處長西雷克。 Source: AAP / Mick Tsikas
 
@@ -501,82 +595,6 @@ Published 8 December 2026 5:26 pm
 中國外交部發言人毛寧在當天的例行記者會，回應澳廣提問時表示不了解相關情況，但「中方一貫反對以間諜活動為由抹黑中國」。
 
 自 2018 年以來，澳洲聯邦警察已對八人提出外國干預罪名起訴，其中兩人被定罪，四人仍在候審，一人刑滿獲釋。
-
-
----
-### 向澳官員贈茶葉藏賄款 中企高管判監禁緩刑獲釋
-
-*2026-08-20 15:04*
-
-一名中國太陽能公司經理涉嫌將現金藏在茶葉禮盒內，企圖賄賂聯邦公職人員，被判囚 12 個月，刑期獲暫緩執行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F74%2Fd6%2F1a05218b497e921f1500b783a623%2Funtitled.jpg&q=75"></div>
-
-被告在雪梨國際機場準備離境時被捕，之後被引渡到昆州。 Credit: AFP/Queensland Police
-
-Published 20 August 2026 3:04 pm
-
-40 歲被告據報為中國太陽能企業古瑞瓦特 (Growatt) 澳洲國家經理朱國鑫，洋名 Allen。今日 (8 月 20 日) 在布里斯本裁判法院承認一項罪名，以不當提供或提出有價值的利益，影響他人處理公司事務或業務。
-
-被告自 7 月底起一直被羈押，他在雪梨國際機場準備離境時被捕，之後引渡到昆州。法庭聆訊披露，他於今年 7 月以古瑞瓦特公司高層的身份來澳洲公幹。
-
-古瑞瓦特當時有多項產品正向澳洲清潔能源委員會 (Clean Energy Council) 申請清潔能源認證。有關認證並非強制要求，但取得認證將有助公司在澳洲的業務。
-
-案情披露，被告在布里斯本 Camp Hill 一個會議期間，在一間咖啡店與清潔能源委員會一名女性代表會面，要求對方加快處理公司的申請。代表表示無法這樣做，被告提出支付一筆費用，但遭到拒絕。
-
-其後兩人再次會面時，被告提出送禮，代表拒絕，並表示自己不能接受禮物，被告堅稱只是茶葉，價值不高。
-
-代表不希望令被告感到冒犯，因此接受禮物，她打開後發現，茶罐間藏有 2 萬元現金。隨即通知上司，並質問被告。法院聆悉，被告當時回答：「對不起，對不起。我知道這是違法。」
-
-辯方律師向法庭表示，被告無意透過賄賂行為「不尊重澳洲」或「不尊重澳洲文化」，稱當事人由衷感到羞愧，又指他是非常善良的人，一直在經濟上支持身在中國的家人，包括年邁父母、子女和妻子。
-
-被告向法庭提交一封信，信中表示自己沒有意識到有關行為的嚴重性，並指出：「在我的國家，這類禮物經常會被送出。」
-
-布里斯本裁判法院裁判官 Peter Saggers 表示，商業環境必須公平競爭，每個人必須擁有相同機會，任何企圖從中牟利的人，將受懲罰。
-
-裁判官判處被告監禁 12 個月，但刑期立即全部暫緩執行；早前被羈押的 26 天獲認定為已服刑時間。他立即獲釋，將被澳洲驅逐出境，並盡快遣返回中國。
-
-
----
-### 油改電貨車充電起火 公司剛獲政府減排資助
-
-*2026-12-30 18:49*
-
-一間電動貨車公司正在調查雪梨一宗充電站起火事件，建議客戶暫時不要使用旗下車輛。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F45%2F2e%2Ff60c388e4983971b3e486b6915bb%2Fev-truck.png&q=75"></div><p align="center"><em>ev truck</em></p>
-
-Janus Electric 旗下的油改電貨車。 Credit: Janus Electric
-
-Published 30 December 2026 6:49 pm
-
-Updated 2 days ago, 6:56 pm
-
-專門將柴油貨車改裝成電動貨車的公司 Janus Electric，向澳洲證券交易所 (ASX) 發聲明，證實周日 (12 月 27 日) 雪梨西南區 Moorebank 一個充電站，旗下車輛在充電期間，懷疑過熱引發火災。
-
-初步調查認為，車輛電池過舊可能是起火原因。事件中無人受傷，火勢很快被安全撲滅。
-
-總部位於新州 Central Coast 的公司建議客戶「對所有 Janus 貨車停止操作、充電和更換電池」，表示公司將負責更換所有舊電池，作為預防措施。
-
-又表示，所有貨車和充電站只有在所有舊電池更換為加拿大公司 Electrovaya 生產電池後，才能恢復營運，而新電池的訂單已發出，預計未來三個月內交付。
-
-公司指舊款電池，每個估值約 200 萬元，目前尚未清楚最終的財務影響。消息公布後，Janus Electric 股價昨日一度暴跌 29%，股價蒸發 2,800 萬元。
-
-公司今年 8 月提交股東的財年業績報告顯示，已將 28 輛貨車從油車改裝為電動，行駛里程超過 75 萬公里，並完成 4,000 次電池更換。
-
-就在兩周前，Janus Electric 剛獲得澳洲再生能源署 (Australian Renewable Energy Agency, ARENA) 有條件批准撥款 2,610 萬元。
-
-這筆資金將用於建造一條從紐卡素到墨爾本、耗資 6,000 萬元的電池更換貨運路線。設立 90 個站點，供貨車充電和更換耗盡的電池。
-
-公司表示今次事件不影響該項目及未來進軍美國市場的計劃。
-
-反對黨批評工黨政府盲目追求 2035 年減排目標，要求當局披露撥款審批過程中，進行了哪些調查，並立即停止批出此類資金。
-
-政府發言人回應，歡迎對事件進行獨立調查，亦支持澳洲再生能源署的撥款流程。「無論貨車是柴油動力，還是電力動力，安全必須放在第一位。」
-
-署方回應，相關撥款不會用於資助這次起火的舊款電池。
-
-新州消防部門 2025 年發布數據顯示，2024 年汽車起火個案中，每 40 宗有一宗與電動車有關，呈增加趨勢，但比例仍遠低於油車。
 
 
 ---
@@ -1129,6 +1147,48 @@ By Niv Sadrolodabaee
 一则留言写道：“她是一位领袖，也是灵感的源泉。罗达长者智慧、慷慨、善良、充满关怀。她让这个世界变得更好。”
 
 罗伯茨的家人已授权SBS和国家原住民电视台（NITV）播出其影像资料，以纪念并致敬她的一生与不朽遗产。
+
+
+---
+### 油改電貨車充電起火 公司剛獲政府減排資助
+
+*2026-12-30 18:49*
+
+一間電動貨車公司正在調查雪梨一宗充電站起火事件，建議客戶暫時不要使用旗下車輛。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F45%2F2e%2Ff60c388e4983971b3e486b6915bb%2Fev-truck.png&q=75"></div><p align="center"><em>ev truck</em></p>
+
+Janus Electric 旗下的油改電貨車。 Credit: Janus Electric
+
+Published 30 December 2026 6:49 pm
+
+Updated 2 days ago, 6:56 pm
+
+專門將柴油貨車改裝成電動貨車的公司 Janus Electric，向澳洲證券交易所 (ASX) 發聲明，證實周日 (12 月 27 日) 雪梨西南區 Moorebank 一個充電站，旗下車輛在充電期間，懷疑過熱引發火災。
+
+初步調查認為，車輛電池過舊可能是起火原因。事件中無人受傷，火勢很快被安全撲滅。
+
+總部位於新州 Central Coast 的公司建議客戶「對所有 Janus 貨車停止操作、充電和更換電池」，表示公司將負責更換所有舊電池，作為預防措施。
+
+又表示，所有貨車和充電站只有在所有舊電池更換為加拿大公司 Electrovaya 生產電池後，才能恢復營運，而新電池的訂單已發出，預計未來三個月內交付。
+
+公司指舊款電池，每個估值約 200 萬元，目前尚未清楚最終的財務影響。消息公布後，Janus Electric 股價昨日一度暴跌 29%，股價蒸發 2,800 萬元。
+
+公司今年 8 月提交股東的財年業績報告顯示，已將 28 輛貨車從油車改裝為電動，行駛里程超過 75 萬公里，並完成 4,000 次電池更換。
+
+就在兩周前，Janus Electric 剛獲得澳洲再生能源署 (Australian Renewable Energy Agency, ARENA) 有條件批准撥款 2,610 萬元。
+
+這筆資金將用於建造一條從紐卡素到墨爾本、耗資 6,000 萬元的電池更換貨運路線。設立 90 個站點，供貨車充電和更換耗盡的電池。
+
+公司表示今次事件不影響該項目及未來進軍美國市場的計劃。
+
+反對黨批評工黨政府盲目追求 2035 年減排目標，要求當局披露撥款審批過程中，進行了哪些調查，並立即停止批出此類資金。
+
+政府發言人回應，歡迎對事件進行獨立調查，亦支持澳洲再生能源署的撥款流程。「無論貨車是柴油動力，還是電力動力，安全必須放在第一位。」
+
+署方回應，相關撥款不會用於資助這次起火的舊款電池。
+
+新州消防部門 2025 年發布數據顯示，2024 年汽車起火個案中，每 40 宗有一宗與電動車有關，呈增加趨勢，但比例仍遠低於油車。
 
 
 ---

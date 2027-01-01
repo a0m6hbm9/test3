@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2027-01-01T02:52:11+00:00</updated>
+  <updated>2027-01-01T04:10:27+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -73,12 +73,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cxr556j571y1o</id>
     <title>Trump raises US auto tariffs on Canada in trade war escalation</title>
-    <updated>2026-12-31T23:49:15+00:00</updated>
+    <updated>2027-01-01T04:10:27+00:00</updated>
     <content type="html"><![CDATA[<p>Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cxr556j571y1o"/>
     <summary>Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.</summary>
-    <published>2026-12-31T23:49:15+00:00</published>
+    <published>2027-01-01T04:10:27+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo</id>
@@ -92,13 +92,13 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo</id>
-    <title>Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK</title>
-    <updated>2026-12-31T12:34:04+00:00</updated>
-    <content type="html"><![CDATA[<p>Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.
+    <title>Storm Eric to bring snow and strong winds as warnings issued for parts of UK on New Year's Day</title>
+    <updated>2027-01-01T04:01:24+00:00</updated>
+    <content type="html"><![CDATA[<p>Some snow, ice and strong winds are in the forecast as people celebrate the new year.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo"/>
-    <summary>Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.</summary>
-    <published>2026-12-31T12:34:04+00:00</published>
+    <summary>Some snow, ice and strong winds are in the forecast as people celebrate the new year.</summary>
+    <published>2027-01-01T04:01:24+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq8jje2vvj7xo</id>

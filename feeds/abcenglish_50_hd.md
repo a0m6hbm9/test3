@@ -1,3 +1,83 @@
+### Death-in-custody arrest footage 'confronting', SA premier says
+
+*2027-01-01 04:25*
+
+Footage of an arrest in Adelaide's west in which an Aboriginal man died in custody on Saturday has been described by the SA premier as "confronting", with Peter Malinauskas saying the incident has to be the subject of a "completely independent examination".
+
+標籤：Black Deaths In Custody、Indigenous Australians、Police、State and Territory Government
+
+
+---
+### Thousands without power as back-to-back storms wreak havoc in NSW
+
+*2027-01-01 04:17｜Samuel O'Brien, Emma Siossian, and Claire Simmonds*
+
+Residents on the NSW Mid North Coast were still cleaning up storm damage when another violent weather front lashed the area.
+
+標籤：Storms
+
+
+---
+### Starc set to give away white-ball cricket with Tests his priority
+
+*2027-01-01 04:10*
+
+Mitchell Starc has declared he wants to play Test cricket into at least next summer, after the quick revealed plans to retire from ODIs after this year's World Cup.
+
+標籤：Cricket、Sport
+
+
+---
+### Moderate chance of cyclone developing in NT's Gulf of Carpentaria
+
+*2027-01-01 04:05｜Grace Atta*
+
+The BOM forecasts a tropical low will bring heavy rainfall and storms to the NT's north east Arnhem Land region, with a moderate chance the weather system will develop into a cyclone on Sunday.
+
+標籤：Weather Warnings、Cyclones
+
+
+---
+### Sydney mum and son mint Australia's first coin for 2027
+
+*2027-01-01 04:05｜Caitlin Maloney*
+
+More than 500 people entered the raffle to win one of the first 100 coins pressed at the mint.
+
+標籤：Currency
+
+
+---
+### Customer data stolen from Peter Alexander, Smiggle in latest cyber breach
+
+*2027-01-01 04:01｜Andrew Thorpe*
+
+The retail chains, both owned by billionaire investor Solomon Lew, said first names and email addresses were among the data stolen, but payment details were not accessed.
+
+標籤：Cyber Security、Cyber Crime、Retail Industry
+
+
+---
+### Being snubbed by AFLW draft put player on path to LA Olympics
+
+*2027-01-01 03:57*
+
+Amelie Prosser-Shaw is one of Australia's brightest stars in flag football, leading the country's push to qualify for the Olympics.
+
+標籤：Sport、American Football、Olympic Games
+
+
+---
+### Taxpayers set to lose millions through ore stockpile sale
+
+*2027-01-01 03:53｜Emily Smith*
+
+The Tasmanian government loaned the now-failed Liberty Bell Bay smelter $20 million, most of which was used to buy a shipment of manganese ore that was never used.
+
+標籤：Mining and Metals Industry、State and Territory Government
+
+
+---
 ### Secrets of seasonal shifts revealed using AI – Aboriginal intelligence
 
 *2027-01-01 03:32｜Sam Bradbrook*
@@ -163,83 +243,3 @@ Ninety-eight people lost their lives on South Australian roads last year, prompt
 Every day, without fail, Baz Brown sets off at 9am and follows a well-trodden path to collect rainfall, temperature and surf data for the Bureau of Meteorology. There are no sleep-ins or holidays, but he wouldn't change a thing.
 
 標籤：Weather
-
-
----
-### Musicians lament 'obscenely unfair' AI training amid venue closures
-
-*2026-12-31 21:19｜Kenith Png*
-
-Perth has lost over a third of its live music venues in just 10 years. Despite this — as well as the threat of AI, and rising costs — musicians are refusing to give up.
-
-標籤：Music、Performing Arts、Arts Events、Music Industry
-
-
----
-### Cooler change on the way for south-east Queensland
-
-*2026-12-31 21:17｜Jason Dasey, Liam Walsh, and Emma Johnson*
-
-Temperatures are set to ease across south-east Queensland this weekend after a sweltering New Year's Day, while the state's north braces for potentially heavy rainfall from two tropical lows.
-
-標籤：Weather
-
-
----
-### 'Resurgence of interest' in group activities helping to curb phone addiction
-
-*2026-12-31 21:14｜Gemma Ferguson*
-
-Looking to escape addictive social media algorithms, Australians are increasingly ditching their screens and embracing in-person hobbies like crafts and sports to foster more meaningful connections in the real world.
-
-標籤：Hobbies、Wellbeing、Social Media、Friendship
-
-
----
-### The Queensland government decisions kept under wraps for 30 years
-
-*2026-12-31 21:14｜Alex Brewster*
-
-The cabinet documents were originally sealed in 1996. Today, they shed light on the decision-making processes of the Borbidge government.
-
-標籤：State and Territory Government、History
-
-
----
-### E-tagging for sheep and goats among changes in agriculture in 2027
-
-*2026-12-31 21:00｜Rio Davis*
-
-Electronic tagging of all sheep and goats nationwide comes into effect today, as well as new targets for foreign investment.
-
-標籤：Agriculture、Sheep Farming、Goat Farming、Trade、Beef Cattle Farming
-
-
----
-### Bushfire burning near Tasmanian hike contained, track to reopen
-
-*2026-12-31 20:48｜Meg Whitfield*
-
-A bushfire sparked by a band of dry lightning in the state's remote south-west has been contained, allowing a multi-day hiking track to be reopened to new walkers.
-
-標籤：Bushfires
-
-
----
-### 'I've never been able to buy a toy': Cuban mother despairs for kids' future
-
-*2026-12-31 20:47｜Kamin Gock and Bradley McLennan*
-
-In Cuba's capital, Havana, radiographer Susana Morúa is filled with despair when she thinks about the future for her three-year-old twins.
-
-標籤：World Politics、Unrest, Conflict and War
-
-
----
-### Taipans coach stood down as NBL probes expletive-laden tirade at referee
-
-*2026-12-31 20:41*
-
-Cairns Taipans coach Adam Forde is stood down by the club and referred to the NBL's game review panel after verbally abusing a referee.
-
-標籤：NBL、Basketball、Sport

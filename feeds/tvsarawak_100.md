@@ -1,8 +1,36 @@
+### SARA援金8日起发放 每月最高250令吉
+
+*2027-01-01 04:06｜Siaw Yan*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/PIXX-20250123-BERNAMA-PASAR-ORANGAWAM.jpg?w=800&ssl=1&quality=75"></div>
+
+（吉隆坡1日讯）约800万名符合资格的大马人民，将从2027年1月8日起陆续获得每月慈悯基本援助金（SARA），根据不同资格类别，每月可领取50至250令吉。
+
+财政部今日发文告指出，2027年财政预算案下的这项援助金将分阶段发放：
+
+财政部指出，昌明政府已将2027年慈悯援助金（STR）及慈悯基本援助金（SARA）的总拨款，从2026年的150亿令吉提高至160亿令吉。
+
+财政部表示，每月SARA受惠者可获得50至150令吉援助，而在赤贫及贫困数据库（eKasih）登记的贫困与赤贫人士，每月可额外获得50或100令吉。
+
+这意味着，符合资格的家庭每月最高可获得250令吉，全年达3000令吉。
+
+财政部长丹斯里佐汉指出，这项措施符合首相拿督斯里安华提出的昌明经济框架，在推动国家经济增长的同时，也致力于提高人民生活水平。
+
+他说，政府了解人民面对日常生活开销的压力，因此除了提供援助，也扩大可购买商品及参与商家的范围，让人民更灵活地使用援助金。
+
+截至2026年12月30日，人民已使用近99亿令吉的SARA援助金购买基本生活用品，占100亿令吉总拨款的99%。
+
+其中，838万名每月SARA受惠者共使用78亿2000万令吉，另有2147万名国人通过全民SARA计划使用20亿8000万令吉。
+
+两项计划的受惠者使用率分别达98%及96%。
+
+
+---
 ### 安华：无惧全球动荡 大马以稳健经济告别2026
 
 *2027-01-01 03:51｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-35-1.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-35-1.png?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡1日讯）首相拿督斯里安华指出，尽管面对全球地缘政治动荡及能源危机，大马经济依然保持稳健，为2026年画下句点。
 
@@ -26,7 +54,7 @@
 
 *2027-01-01 03:39｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20270101-KUCHING-NADIMBOKHARI-AMBANG-TYT-PREMIER-01.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/PIXX-20270101-KUCHING-NADIMBOKHARI-AMBANG-TYT-PREMIER-01.jpg?w=800&ssl=1&quality=75"></div>
 
 （古晋1日讯）砂元首敦旺朱乃迪指出，多元种族、宗教与文化之间的团结与和谐，是砂拉越维持和平稳定、推动持续发展的重要基础。
 
@@ -56,7 +84,7 @@
 
 *2027-01-01 03:34｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FScreenshot-2027-01-01-113303.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/Screenshot-2027-01-01-113303.jpg?w=800&ssl=1&quality=75"></div>
 
 （古晋1日讯）砂拉越将在2027年持续推动全面发展，重点加强基础设施建设、教育、生活费援助及扩大就业机会，进一步提升人民福祉。
 
@@ -102,55 +130,11 @@
 
 
 ---
-### 王汇媛吁软硬体并重 学校发展兼顾教师福利
-
-*2026-12-31 11:05｜Mui Chin Tay*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-11.38.18-AM.jpeg&q=75"></div>
-
-（古晋31日讯）十哩中华公学校长王汇媛指出，学校发展必须软硬体并重，除了改善校园设施及教学环境，也应提升教学素质、加强团队合作及关注教职员福利。
-
-“教师是学校最重要资产之一，除了日常教学，也肩负各项校务工作，因此校方应尽可能照顾教职员福利与需求。”
-
-王汇媛昨晚在十哩中华公学感恩联谊晚宴上致词时表示，该校创效至今已有81年，随着时代发展，校园设施及教学资源仍有待提升，需要社会各界持续支持。
-
-她也希望新任砂基本建设及港口发展部副部长（交通）拿督罗克强，继续在校园建设、教学发展及教职员福利方面给予协助。
-
-王汇媛同时感谢校董会顾问团多年来的支持，尤其是连续两年赞助校刊印刷经费，减轻校方经济负担。
-
-她也对事业有成的校友不忘回馈母校感到欣慰，并期盼各方继续携手合作，为师生打造更优质学习及工作环境。
-
-
----
-### Jambatan kayu siap dibaik pulih, bantu lancarkan aliran air
-
-*2026-12-31 04:18｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-82.jpg&q=75"></div>
-
-SIBU, 31 Dis: Kerja-kerja membaik pulih sebuah jambatan kayu di kawasan Bawang Assan telah siap dilaksanakan bagi menangani masalah struktur jambatan serta menambah baik sistem perparitan di kawasan berkenaan.
-
-Ahli Dewan Undangan Negeri (ADUN) Bawang Assan Kevin Lau Kor Jie berkata, kerja pembaikan tersebut dilaksanakan di bawah seliaan Jabatan Pengairan dan Saliran (JPS) Sibu susulan aduan penduduk setempat mengenai keadaan jambatan berkenaan.
-
-Menurutnya, beliau bersama pasukannya sebelum ini telah membawa jurutera JPS meninjau keadaan jambatan tersebut selepas menerima maklum balas daripada penduduk.
-
-“Jambatan berkenaan mengalami mendapan sejak sekian lama menyebabkan kedudukannya menjadi rendah dan mudah ditenggelami air.
-
-“Saya gembira melihat kerja-kerja pembaikan telah selesai dan kedudukan jambatan tersebut kini ditinggikan,” katanya kepada pemberita ketika ditemui pada Rabu.
-
-Lau berkata, pembaikan itu bukan sahaja menangani masalah struktur jambatan, malah membolehkan aliran air melalui parit tanah menjadi lebih lancar, sekali gus mengurangkan halangan aliran air dan menambah baik sistem perparitan setempat.
-
-Beliau turut merakamkan penghargaan kepada JPS Sibu atas kerjasama erat dan komitmen yang diberikan dalam menangani permasalahan dibangkitkan penduduk.
-
-Katanya, beliau bersama pasukannya akan terus mendengar maklum balas rakyat, mengambil tindakan susulan serta bekerjasama rapat dengan agensi kerajaan berkaitan bagi menambah baik persekitaran kehidupan masyarakat setempat.
-
-
----
 ### 罗克强承诺常年拨款 助十哩中公稳步发展
 
 *2026-12-31 10:43｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-11.38.17-AM.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-11.38.17-AM.jpeg?w=800&ssl=1&quality=75"></div>
 
 （古晋31日讯）砂基本建设及港口发展部副部长（交通）拿督罗克强承诺，每年将拨出一笔款项，支持华小发展，为学生打造更舒适学习环境。
 
@@ -237,6 +221,30 @@ Dalam perkembangan berkaitan, AirBorneo turut melancarkan filem jenama bertajuk 
 Bagi 2027, Megat berkata, AirBorneo berhasrat meningkatkan pengalaman penumpang, memperkukuh hubungan udara serantau serta mengembangkan operasinya secara mampan.
 
 Beliau turut merakamkan penghargaan kepada penumpang atas kepercayaan yang diberikan serta Kerajaan Sarawak dan Kerajaan Persekutuan atas sokongan terhadap syarikat penerbangan itu.-TVS
+
+
+---
+### Hakisan pantai Maludam, Semarang perlu tindakan segera
+
+*2026-12-31 11:08｜TVS*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-6.32.01-PM.jpeg?w=800&ssl=1&quality=75"></div>
+
+MALUDAM, 31 Dis: Isu hakisan pantai di Tanjung Riong Maludam dan Pantai Semarang menjadi tumpuan perbincangan dalam mesyuarat serta lawatan tapak bersama Jabatan Pengairan dan Saliran (JPS) Sarawak di kawasan Parlimen Batang Lupar.
+
+Mesyuarat yang berlangsung di Perpustakaan Desa Kampung Hulu Maludam semalam dihadiri Ahli Parlimen Batang Lupar, Mohamad Shafizan Kepli bagi membincangkan permohonan tindakan segera menerusi pelaksanaan kerja-kerja kecemasan bagi menangani masalah hakisan pantai di kedua-dua kawasan berkenaan.
+
+Turut hadir ialah Ahli Dewan Undangan Negeri (ADUN) Lingga yang juga Timbalan Menteri Pembangunan Usahawan, Dayang Noorazah Awang Sohor dan ADUN Beting Maro, Awang Nashfarini Awang Sarbini.
+
+Hadir sama Pengarah JPS Sarawak, Datu Ahmad Denney Ahmad Fauzi, Pegawai Daerah Pusa, Hamdan Katang dan Residen Bahagian Betong, Datu Richard Michael Abunawas.
+
+Menurut Mohamad Shafizan, isu hakisan pantai berkenaan memerlukan perhatian serius kerana berpotensi menjejaskan kawasan pesisir pantai, persekitaran serta keselamatan dan kehidupan penduduk setempat.
+
+“Lawatan tapak turut diadakan bagi meninjau keadaan semasa di kawasan terjejas, selain mengenal pasti keperluan dan langkah penyelesaian yang bersesuaian.
+
+“Perbincangan bersama JPS Sarawak dan agensi berkaitan diharap dapat mempercepat tindakan susulan, khususnya pelaksanaan langkah kecemasan bagi mengurangkan kesan hakisan pantai,” katanya.
+
+Beliau berkata, usaha berkenaan penting bagi memastikan keselamatan penduduk terus terpelihara, selain melindungi kelestarian kawasan pesisir pantai di Parlimen Batang Lupar.-TVS
 
 
 ---
@@ -333,6 +341,30 @@ Beliau turut merakamkan penghargaan kepada penumpang atas kepercayaan yang diber
 国家早期预警系统是一项采用小区广播系统（CBS）技术的全国预警系统，能向受影响地区内的手机同步发送紧急通知。
 
 这项技术通过电讯网络传递警报，用户无需下载任何应用程式或连接互联网。有关系统可用于发布水灾、暴风雨、恶劣天气及其他需要立即采取安全行动的威胁警报。
+
+
+---
+### Jambatan kayu siap dibaik pulih, bantu lancarkan aliran air
+
+*2026-12-31 04:18｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-82.jpg&q=75"></div>
+
+SIBU, 31 Dis: Kerja-kerja membaik pulih sebuah jambatan kayu di kawasan Bawang Assan telah siap dilaksanakan bagi menangani masalah struktur jambatan serta menambah baik sistem perparitan di kawasan berkenaan.
+
+Ahli Dewan Undangan Negeri (ADUN) Bawang Assan Kevin Lau Kor Jie berkata, kerja pembaikan tersebut dilaksanakan di bawah seliaan Jabatan Pengairan dan Saliran (JPS) Sibu susulan aduan penduduk setempat mengenai keadaan jambatan berkenaan.
+
+Menurutnya, beliau bersama pasukannya sebelum ini telah membawa jurutera JPS meninjau keadaan jambatan tersebut selepas menerima maklum balas daripada penduduk.
+
+“Jambatan berkenaan mengalami mendapan sejak sekian lama menyebabkan kedudukannya menjadi rendah dan mudah ditenggelami air.
+
+“Saya gembira melihat kerja-kerja pembaikan telah selesai dan kedudukan jambatan tersebut kini ditinggikan,” katanya kepada pemberita ketika ditemui pada Rabu.
+
+Lau berkata, pembaikan itu bukan sahaja menangani masalah struktur jambatan, malah membolehkan aliran air melalui parit tanah menjadi lebih lancar, sekali gus mengurangkan halangan aliran air dan menambah baik sistem perparitan setempat.
+
+Beliau turut merakamkan penghargaan kepada JPS Sibu atas kerjasama erat dan komitmen yang diberikan dalam menangani permasalahan dibangkitkan penduduk.
+
+Katanya, beliau bersama pasukannya akan terus mendengar maklum balas rakyat, mengambil tindakan susulan serta bekerjasama rapat dengan agensi kerajaan berkaitan bagi menambah baik persekitaran kehidupan masyarakat setempat.
 
 
 ---

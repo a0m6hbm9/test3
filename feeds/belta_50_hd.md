@@ -786,35 +786,21 @@ noindex /noindex /noindex
 
 
 ---
-### 哪怕一句暖心的话也能让人好受些：戈梅利一名急救医士谈交换行动中的医疗救助
+### 12 月的‘新古塔’阳光普照是个好兆头：一名俄罗斯军人在交换后说
 
-*2026-12-31 15:32｜更新：2026-12-31 15:33*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1798720426_50745_big.jpg&q=75"></div>
-
-每个救护车组都配备了全部所需装备。他说：“在双方交换的各个环节，最常被要求提供的是止痛药。我们的储备都很充足，包括氧气瓶、呼吸机等。我们完全准备好、也确实为重病人提供过必要的帮助。也有受到爆炸震荡伤的人，也有需要隔离的病人。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F263059-24_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F263059-14_result.jpg&q=75"></div>
-
-医护人员注意到军人们在年前的情绪状态。许多人的精神很振作，为即将与亲人温暖相见而高兴。“节前能对人们说一句暖心的话，我们自己也很高兴，哪怕这样也能让人的状况好一点。有的人只是需要有人听他说、理解他。我们根据前来求助者的状况完成了所有必要的处置和救助。能在新年前帮助人们、减轻他们的痛苦，格外让人欣慰。” 这名急救医士总结说。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F263059-25_result.jpg&q=75"></div>
-
-白俄罗斯始终秉持爱好和平的立场，奉行调停政策，组织人道主义通道，在家庭团聚、战俘交换、阵亡军人遗体移交等方面提供协助。白俄罗斯境内已进行了约 80 次交换。本阶段将成为今年规模最大的交换行动的收尾。
-
-
----
-### 我在白俄罗斯是给你们的这份新年礼物：一名俄罗斯军人在交换后第一次给家人打电话
-
-*2026-12-31 14:53｜更新：2026-12-31 15:38*
+*2026-12-31 17:00｜更新：2026-12-31 17:31*
 
 Thursday, 31 December 2026
 
+访谈：科恰诺娃：女性真正的使命是建设、守护、团结
+
 哪怕一句暖心的话也能让人好受些：戈梅利一名急救医士谈交换行动中的医疗救助
 
+我在白俄罗斯是给你们的这份新年礼物：一名俄罗斯军人在交换后第一次给家人打电话
+
 “新古塔” 检查站：卢比涅茨预告 1 月 7 日进行新的交换阶段
+
+乌克兰人权专员卢比涅茨感谢白俄罗斯组织交换
 
 白俄罗斯完成俄罗斯与乌克兰战俘大规模两日交换，方案为 700 对 700
 
@@ -862,31 +848,21 @@ Thursday, 31 December 2026
 
 俄罗斯军人谈获释与未来计划：“绝不想再经历这种事”
 
-俄罗斯军人交换后分享感受：“我迫不及待想快点见到亲人”
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1798727463_50749_big.jpg?w=1200&ssl=1&quality=75"></div>
 
-分析师：白俄罗斯人对明天有信心，投资长期存款并规划未来生活
+白通社戈梅利区 12 月 31 日电 白通社报道。今天是让人相信奇迹会发生的日子。来自库尔干州的俄罗斯战俘维克托参加了在白俄罗斯 “新古塔” 检查站举行的这场新年前大规模俄乌交换，他对白通社记者这样表示。
 
-分析人士：白俄罗斯为何是谈判的理想之地，因其“它是关键中心”
+在年关将近时，他正回到最亲的人身边。维克托讲起以后的打算：“差两个月就一年没见他们了。家里大概攒了不少事，柴米油盐的。想带妻子出去哪儿玩玩，歇一歇。” 他说，这段时间正是想着亲人，才有力气撑下来。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1798720715_50746_big.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/MVAS9833_1-1-2.JPG?w=1200&ssl=1&quality=75"></div>
 
-白通社戈梅利区 12 月 31 日电 白通社报道。来自维堡的俄罗斯军人亚历山大参加了在白俄罗斯举行的这场新年前大规模俄乌交换。他向记者说，自己最大的心愿就是快点见到孩子，抱一抱全家人。
+维克托注意到一件事：“新年前，我相信了奇迹。说实话，本来对很快换回来几乎不抱希望，可新年前奇迹就是会发生。您知道，今天我们一进白俄罗斯，日历上写着十二月，‘新古塔’却照着太阳。当我们把它当作好兆头，一切都会好起来。说真的，这挺奇怪：我们那儿估摸着满地是雪，这里却暖和、出太阳、没有雪。”
 
-亚历山大从 7 月起就没见过亲人。交换手续办完后，他最要紧的事就是给家里打电话。响了几声，听到妻子的声音，他忍不住流下眼泪。他急着把消息告诉家里，也急着问亲人近来怎样、孩子们学业如何：“喂，亲爱的，你好吗？我夜里到莫斯科。赶上交换了，人已经在白俄罗斯。这就是给你们的这份新年礼物。我全熬过来了，全忍下来了，都为了你们。”
+在白俄罗斯，他和所有其他参加交换的人一样，得到了热午餐和路上带的干粮。这名军人道谢说：“都很好吃。给我们端了鸡肉，水果，早就想吃了。全是家常味道，真心感谢。”
 
-听筒里传来女儿高兴的声音：“爸爸，我爱你。” 亚历山大又一次情绪涌上来：“娜斯秋莎，我也爱你，我的小甜心，爸爸的乖女儿。”
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/MVAS9129_1.JPG?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMVAS9847_1.JPG&q=75"></div>
-
-通话结束后，这名军人坦言，在俘虏营里不让他垮下去的，是想着孩子。他说：“也特别希望母亲还活着。她还活着。我想回家，想孩子。我的新年愿望就是早点见到孩子，现在这对我最要紧。”
-
-他感谢白俄罗斯的接待：“白俄罗斯方面接待得很好，非常感谢。”
-
-当天，白俄罗斯境内的俄罗斯与乌克兰战俘大规模两日交换结束，方案为 700 对 700。
-
-白俄罗斯始终秉持爱好和平的立场，奉行调停政策，组织人道主义通道，在家庭团聚、战俘交换、阵亡军人遗体移交等方面提供协助。白俄罗斯境内已进行了约 80 次交换。本阶段成为今年规模最大的交换行动的收尾。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMVAS9107_1.JPG&q=75"></div>
+当天，白俄罗斯完成了俄罗斯与乌克兰战俘大规模两日交换，方案为 700 对 700。
 
 卢卡申科责成尽快落实儿童肿瘤中心发展计划
 
@@ -909,6 +885,26 @@ noindex /noindex /noindex
 欧亚经济联盟2026：贸易增14%，新伙伴入列，AI上阵
 
 卢卡申科要就白俄罗斯硕士研究生教育未来作出最终决定
+
+
+---
+### 哪怕一句暖心的话也能让人好受些：戈梅利一名急救医士谈交换行动中的医疗救助
+
+*2026-12-31 15:32｜更新：2026-12-31 15:33*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1798720426_50745_big.jpg&q=75"></div>
+
+每个救护车组都配备了全部所需装备。他说：“在双方交换的各个环节，最常被要求提供的是止痛药。我们的储备都很充足，包括氧气瓶、呼吸机等。我们完全准备好、也确实为重病人提供过必要的帮助。也有受到爆炸震荡伤的人，也有需要隔离的病人。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F263059-24_result.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F263059-14_result.jpg&q=75"></div>
+
+医护人员注意到军人们在年前的情绪状态。许多人的精神很振作，为即将与亲人温暖相见而高兴。“节前能对人们说一句暖心的话，我们自己也很高兴，哪怕这样也能让人的状况好一点。有的人只是需要有人听他说、理解他。我们根据前来求助者的状况完成了所有必要的处置和救助。能在新年前帮助人们、减轻他们的痛苦，格外让人欣慰。” 这名急救医士总结说。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F263059-25_result.jpg&q=75"></div>
+
+白俄罗斯始终秉持爱好和平的立场，奉行调停政策，组织人道主义通道，在家庭团聚、战俘交换、阵亡军人遗体移交等方面提供协助。白俄罗斯境内已进行了约 80 次交换。本阶段将成为今年规模最大的交换行动的收尾。
 
 
 ---
@@ -1049,3 +1045,45 @@ noindex /noindex /noindex
 欧亚经济联盟2026：贸易增14%，新伙伴入列，AI上阵
 
 卢卡申科要就白俄罗斯硕士研究生教育未来作出最终决定
+
+
+---
+### 卢卡申科：为了孩子，我们什么都不吝惜
+
+*2026-12-30 11:19*
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1798619377_50690_big.jpg?w=1200&ssl=1&quality=75"></div>
+
+白通社明斯克区12月30日电 白通社报道。白俄罗斯为了孩子，特别是那些需要医疗救助的孩子，什么都不吝惜。白俄罗斯总统亚历山大·卢卡申科在与儿童肿瘤、血液和免疫学科学实践中心集体交流时作出上述表示。
+
+国家元首表示：“为了孩子，我们什么都不吝惜。希望不仅是你们，我们所有人都关心所有孩子。对我来说，没有‘别人家的孩子’，对你们也是如此。但父母也要在家里稍微动起来，关注健康。”
+
+谈到该中心最近投入使用的新楼，亚历山大·卢卡申科向医务人员祝贺这座“殿堂”，那里将治疗最重的患者，给他们生的机会。
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/2163_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+总统表示：“感谢你们学会了世界上任何地方都不做的操作。这是最伟大的。如果我们会做什么并能教给别人，这非常宝贵。我们有时不收这笔钱，因为能收什么呢……我们是在给孩子治病。但这非常昂贵。在‘天堂花园’（白通社注：欧盟前外交负责人何塞普·博雷利曾将欧盟比作‘天堂花园’，将世界大部分地区比作‘丛林’）旁边，我们这里手术和治疗可能要花50万，甚至100万。我们非常‘富有’，所以我们一起用预算给自己的孩子治病。因为没有人免费治疗（白通社注：指医疗救助费用），尤其是在你们这里，这些都是昂贵的事情。”
+
+亚历山大·卢卡申科还指出，正是在医学等领域，真正的实践型科学家有施展空间，他们的研发成果随后不仅在白俄罗斯、而且在国外都有需求。他表示：“感谢你们向前推进，推动科学发展。这是最宝贵的。我认为科学家应当在这里，他们从那里（白通社注：从实践）汲取知识，在此基础上写论文、作出结论和判断，不仅在我国、而且在全世界都能为所有人所用。”
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/2694_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/MGUK0993_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/1111111111111/ST1_2969_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/1339-4_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/1111111111111/GOR_7686-kopija_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/1111111111111/ST1_3831_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/1538_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/GOR_9976_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/GOR_8306_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+总统祝贺所有人新年快乐，最重要的是祝愿不生病。亚历山大·卢卡申科还强调，尽管医生重要且必要，但战胜疾病的关键是患者的心态。国家元首确信：“头脑、心情。如果一个人有心情，并且为自己的生命而斗争，他一定会康复。”
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/1683_result-1.jpg?w=1200&ssl=1&quality=75"></div>

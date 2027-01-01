@@ -496,6 +496,250 @@ Google已經與美國聯邦調查局合作，追查幕後駭客。無獨有偶�
 
 
 ---
+### Triệt phá đường dây lao động di trú trộm gia cầm ở Vân Lâm
+
+*2027-01-01 10:30｜更新：2027-01-01 10:31｜Minh Hà*
+
+Thời gian gần đây, nhiều trang trại chăn nuôi gia cầm tại Vân Lâm liên tiếp bị mất cắp. Sau khi mở rộng điều tra, cảnh sát đã bắt giữ 7 nghi phạm, trong đó có 5 người Việt Nam là lao động di trú và di dân mới. Theo điều tra, các vụ trộm xảy ra tại 7 trang trại ở Vân Lâm và Chương Hóa, với tổng cộng 2.200 con gà, vịt bị đánh cắp. Cảnh sát cũng triệt phá mạng lưới tiêu thụ tài sản trộm cắp liên quan.
+
+Cảnh sát đưa các nghi phạm đến trang trại gia cầm để triển khai công tác điều tra. Các nghi phạm lao động di trú bị cáo buộc trộm gà và vịt sống, sau đó tìm cách bán hoặc tiêu thụ qua nhiều kênh khác nhau. Gần đây, 7 trang trại tại Vân Lâm và Chương Hóa liên tiếp bị mất trộm, với tổng cộng 2.200 con gà và vịt, với giá trị thị trường ước tính khoảng 880.000 Đài tệ.
+
+Cảnh sát đã bắt giữ 7 nghi phạm, gồm 2 người Đài Loan và 5 người Việt Nam. Trong đó, một lao động Việt bị đưa đi tạm giam do người này đang bị truy nã. Nhóm trộm cắp này chuyên nhắm vào các trang trại gia cầm ở vùng hẻo lánh hoặc không có camera giám sát. Khi gây án, thường sử dụng biển số xe trộm được để tránh bị phát hiện. Sau khi lấy trộm gà, vịt, nhóm này đưa đến các trang trại bỏ hoang để cất giấu tạm thời.
+
+==Công tố viên trưởng Thái Thắng Hạo Sở Kiểm sát huyện Vân Lâm== Sau khi thẩm vấn, đã nhận định 3 nghi phạm gồm người đàn ông họ Chiêm, họ Thái và phụ nữ họ Nguyễn bị nghi ngờ vi phạm Điều 320 Bộ luật Hình sự với tội trộm cắp và Điều 321 với tội kết nhóm trộm cắp đến ba người trở lên. Do có hiềm nghi lớn và đủ bằng chứng cho thấy họ có thể bỏ trốn hoặc thông đồng với đồng phạm, cũng có nhân chứng và nguy cơ tái phạm, nên yêu cầu Tòa án Vân Lâm tạm giam cấm tiếp xúc đối với 3 nghi phạm, đề nghị đã được tòa chấp thuận.
+
+Một số gà và vịt sau khi bị đánh cắp, các nghi phạm mang đi giết mổ rồi bán ra chợ, số còn lại được vận chuyển đến Đài Nam để bán với giá rẻ. Trung tâm kiểm soát dịch bệnh động vật cảnh báo, gia cầm không rõ nguồn gốc, thiếu giấy chứng nhận kiểm dịch, có thể tiềm ẩn nguy cơ lây lan dịch bệnh, người vi phạm sẽ bị phạt tối đa 1 triệu Đài tệ. Nếu xảy ra dịch bệnh, có thể phải đối mặt với mức án 3 năm tù giam.
+
+
+---
+### THSR bán vé ghế tự do trên các chuyến tàu chỉ định
+
+*2027-01-01 10:30｜Minh Hà*
+
+Đường sắt cao tốc Đài Loan công bố phương án phục vụ vận tải dịp Tết Nguyên Đán. Vào ngày mùng 4 và mùng 5 Tết, tàu cao tốc lần đầu tiên cho áp dụng vé ghế tự do trên một số chuyến tàu chỉ định trong khung giờ cao điểm. Số chuyến, toa tàu và lượng vé được bán với số lượng giới hạn, dự kiến mở bán vé từ ngày 5/1.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306662%2Fcover.bmp&q=75"></div>
+
+Trong kỳ nghỉ Tết Trung thu vừa qua, lượng hành khách mua vé ghế tự do quá đông, tràn sang cả các toa thương gia. Có ngày, lượng khách đi tàu đạt mức kỷ lục 348.000 lượt. Sau tình trạng này, Đường sắt cao tốc Đài Loan đã triển khai nhiều biện pháp kiểm soát hành khách. Đối với kỳ nghỉ Tết Nguyên Đán 2027 sắp tới, THSR dự báo lượng khách trong hai ngày mùng 4 và mùng 5 Tết có thể lên đến 360.000 lượt mỗi ngày. Vì vậy, lần đầu tiên, đơn vị này triển khai hình thức vé ghế tự do trên các chuyến tàu chỉ định vào giờ cao điểm, với số lượng vé được giới hạn và bán trước theo hạn ngạch.
+
+==Giám đốc cấp cao Vương Vận Đình Phòng Kinh doanh Đường sắt Cao tốc== Bạn có thể thấy rằng trên các chuyến tàu được chỉ định toa tàu có chỗ ngồi đặt trước và chỗ tự do. Vì vậy, theo quy trình mua vé cơ bản giống như được áp dụng đối với chỗ ngồi đặt trước.
+
+Trong dịp Tết Nguyên đán, Đường sắt Cao tốc cũng sẽ áp dụng lịch chạy tàu linh hoạt, phân bổ đều các chuyến khởi hành. Mỗi chuyến tàu bố trí từ 5 đến 6 toa ghế tự do. Riêng ngày mùng 4 và mùng 5 Tết, vé ghế chỉ định trong giờ thấp điểm được giảm còn 77% giá vé. Đối với hình thức vé ghế tự do trên các chuyến tàu chỉ định vào giờ cao điểm, lần đầu được triển khai, thời gian áp dụng từ 12 giờ trưa đến 8 giờ tối trong hai ngày này. Hành khách phải lên đúng toa ghế tự do ghi trên vé và không bị giới hạn bởi quy định kiểm soát cổng soát vé như vé ghế tự do thông thường.
+
+Ngoài ra, Đường sắt Cao tốc cũng thông báo, lần đầu tiên sau 20 năm hoạt động sẽ điều chỉnh lịch chạy tàu, nhằm chuẩn bị cho việc đưa đoàn tàu mới vào khai thác từ tháng 7/2027. Lịch trình mới sẽ bắt đầu áp dụng từ ngày 15/3, đồng thời dự kiến tăng thêm 5 đợt chuyến khi đội tàu được mở rộng. Ngoài các tuyến như “chuyến chạy thẳng Vân Lâm – Gia Nghĩa” và “chuyến siêu tốc Bắc – Nam”, “chuyến chạy thẳng Đài Nam” cũng sẽ được đưa vào khai thác thường xuyên. Bên cạnh đó, nhằm đáp ứng nhu cầu đi lại quốc tế, thời gian dừng tại ga Đào Viên sẽ được kéo dài lên 3 phút.
+
+
+---
+### Em vợ người Indonesia bay sang Đài Loan hiến gan cứu anh rể
+
+*2027-01-01 10:29｜Tường Vy*
+
+Theo thống kê, tại Đài Loan hiện có gần 1.000 bệnh nhân đang chờ ghép gan. Gần đây có một trường hợp rất may mắn, bệnh nhân họ Lưu, 65 tuổi, mắc ung thư gan, bệnh tình nhiều lần tái phát, theo bác sĩ giải pháp duy nhất để chữa bệnh là phải ghép gan. Nhưng vợ và con trai đều không thể hiến gan, không ngờ người em vợ từ Indonesia sẵn lòng bay sang Đài Loan hiến gan cứu anh rể.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306661%2Fcover.bmp&q=75"></div>
+
+==Bà Lưu-Người thân của bệnh nhân== Cũng rất cảm ơn mẹ của tôi, bà nói là ủng hộ em trai tôi hãy làm người có tấm lòng tốt giúp cho chồng tôi, cứu được một mạng người.
+
+Bệnh viện Đại học Y Cao Hùng vừa thực hiện thành công một ca ghép gan từ người hiến sống xuyên quốc gia. Ông Lưu, 65 tuổi, bệnh nhân mắc ung thư gan, dù đã nhiều lần điều trị, bệnh tình vẫn liên tục tái phát và ghép gan là hy vọng duy nhất để ông khỏi bệnh. Nhưng vợ ông không đủ sức khỏe hiến gan, trong khi con trai chưa đủ tuổi hiến gan theo quy định. Nào ngờ, người em vợ quốc tịch Indonesia đã không ngần ngại sang Đài Loan, hiến một phần gan để giành lại sự sống cho anh rể. Đằng sau ca phẫu thuật thành công là hàng loạt trở ngại về thủ tục, thẩm định y đức và ngôn ngữ. May mắn, hiện cả người hiến lẫn người nhận đều đang hồi phục rất tốt.
+
+
+---
+### Ngô Quán Vĩ lập kỷ lục về độ cao đi dây chùng trên núi Tuyết Sơn
+
+*2027-01-01 10:29｜Minh Hà*
+
+Môn thể thao đi dây chùng (slackline) đang ngày càng phổ biến trên thế giới. Mới đây, vận động viên Đài Loan Ngô Quán Vĩ đã chinh phục thử thách đi trên sợi dây dài 280 mét, nối giữa hai đỉnh núi ở độ cao hơn 3.800 mét thuộc dãy núiTuyết Sơn, lập kỷ lục mới về độ cao trong bộ môn này tại Đài Loan. Anh hy vọng qua thử thách độc đáo này, đưa vẻ đẹp núi non hùng vĩ của Đài Loan đến với thế giới.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306660%2Fcover.bmp&q=75"></div>
+
+Ở độ cao hơn 3.800 mét trên đỉnh chính núi Tuyết Sơn, hình ảnh sợi dây thừng bản dẹt nối giữa hai đỉnh núi cực kỳ ngoạn mục giữa thung lũng hùng vĩ. Vận động viên Ngô Quán Vĩ dang hai tay giữ thăng bằng, vượt qua những cơn gió mạnh, chinh phục đoạn dây dài 280 mét từ đỉnh chính đến mũi Bắc Lăng Giác, lập kỷ lục mới về độ cao trong bộ môn đi dây chùng tại Đài Loan.
+
+==Người đi dây chùng trên cao Ngô Quán Vĩ== Cá nhân tôi cảm thấy như mình đang ở điểm cao nhất Đài Loan. với núi non hùng vĩ và biển cả trải dài đến tận chân trời, tạo ra một cảnh tượng thật sự độc đáo.
+
+Để thực hiện thử thách giữa núi cao, công tác chuẩn bị cũng không hề đơn giản. Ngô Quán Vĩ cho biết, ngoài việc thường xuyên căng dây để luyện tập, anh còn phải rèn thể lực và tập mang vác hành lý để thích nghi với địa hình núi cao. Anh nhấn mạnh, mục tiêu lần này không phải phá kỷ lục hay chinh phục ngọn núi, mà muốn dùng môn thể thao mới lạ này để giới thiệu vẻ đẹp hùng vĩ của núi rừng Đài Loan đến với thế giới.
+
+==Người đi dây chùng trên cao Ngô Quán Vĩ== Dựa vào những ngọn núi của Đài Loan làm yếu tố chính và nghệ thuật đi trên dây cao làm phương tiện, để sáng tạo một tác phẩm nghệ thuật cảnh quan trên đất liền biến nó thành một tấm danh thiếp, giúp mọi người trên thế giới càng biết được vẻ đẹp thực sự của những ngọn núi Đài Loan.
+
+Đài Loan sở hữu địa hình đa dạng, với hơn 260 ngọn núi cao trên 3.000 mét, tạo điều kiện lý tưởng cho môn thể thao đi dây chùng. Hiệp hội đi dây chùng cho biết, Đài Loan là vùng đất đầy tiềm năng cho bộ môn này. Tuy nhiên vì mới bắt đầu phổ biến, nên công tác hậu cần, nhân lực lắp đặt dây cũng như các hướng dẫn an toàn vẫn đang được hoàn thiện.
+
+Năm 2026 Bộ Thể thao Đài Loan đã đưa môn đi dây chùng vào danh sách các môn thể thao mới nổi. Trong tương lai, bộ môn này có thể được hỗ trợ kinh phí, hướng dẫn phát triển và tổ chức các giải đấu trên toàn quốc. Hiệp hội đi dây chùng cho biết, chính sách mở cửa núi rừng của chính phủ cũng mở ra cơ hội phát triển bộ môn này. Thông qua sức hút của cảnh đẹp núi non Đài Loan, kỳ vọng sẽ đưa môn thể thao mới lạ này đến gần hơn với công chúng.
+
+
+---
+### Bão mùa đông hoành hành, giao thông nghỉ lễ bị ảnh hưởng
+
+*2027-01-01 10:29｜Tường Vy*
+
+Trong khi cả thế giới háo hức chào đón năm mới 2027, nhiều khu vực ở bờ Đông và bờ Tây nước Mỹ lại đang hứng chịu bão mùa đông và bão tuyết, khiến giao thông tê liệt. Tuy nhiên khu vực Quảng trường Times Square vẫn dự kiến đón khoảng một triệu người đến tham dự lễ đếm ngược, hàng nghìn cảnh sát đã được điều động tăng cường an ninh cho sự kiện.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306659%2Fcover.bmp&q=75"></div>
+
+Buổi tổng duyệt trước đêm giao thừa đã hoàn tất, quả cầu pha lê khổng lồ tại Quảng trường Times Square New York nước Mỹ được kết từ 5.280 viên pha lê, quả cầu sẽ cùng 180.000 điều ước trên những mảnh giấy màu rực rỡ, hứa hẹn sẽ tạo nên màn trình diễn đón năm mới 2027 vô cùng hoành tráng, dự kiến khu vực sẽ đón hơn một triệu người đến tham dự. Cảnh sát huy động hàng nghìn nhân viên cùng lực lượng chống máy bay không người lái để thắt chặt an ninh.Trong khi bão mùa đông và bão tuyết liên tiếp càn quét hai bờ Đông,Tây nước Mỹ, khiến nhiều tuyến đường bị phong tỏa, mất điện và giao thông tê liệt. Hơn 700 chuyến bay tại sân bay San Francisco bị ảnh hưởng, Los Angeles thậm chí phải hủy các hoạt động đón năm mới.
+
+
+---
+### ทลายแก๊งลักไก่-เป็ดในฟาร์มที่หยุนหลิน รวบ 5 ใน 7 สัญชาติเวียดนาม
+
+*2027-01-01 10:41｜กฤษณัย ไสยประภาสน์*
+
+หลังพบโจรโผล่ฟาร์มสัตว์ปีกหลายแห่งในหยุนหลิน ตำรวจสืบสวนขยายผลจนจับกุมผู้ต้องหาได้ 7 คน ในจำนวนนี้เป็นชาวเวียดนาม 5 คน ซึ่งมีทั้งแรงงานต่างชาติและผู้ตั้งถิ่นฐานใหม่ หลังตรวจสอบพบฟาร์มในหยุนหลินและจางฮั่วเสียหายรวม 7 แห่ง ไก่และเป็ดถูกขโมยรวม 2,200 ตัว พร้อมทลายเครือข่ายรับซื้อของโจรได้ด้วย
+
+เจ้าหน้าที่ตำรวจควบคุมตัวคนร้ายไปยังสถานที่จัดการไก่-เป็ดที่ขโมยมา เพื่อส่งขายต่อตามช่องทาง ช่วงที่ผ่านมาเกิดเหตุ 7 ฟาร์มเลี้ยงไก่-เป็ดในหยุนหลิน และจางฮั่ว ถูกลักขโมยไปกว่า 2200 ตัว มูลค่ากว่า 8.8 แสนเหรียญไต้หวัน
+
+รวบ 2 ไต้หวัน 5 เวียดนาม หนึ่งในเวียดนามถูกส่งเข้าคุกเพราะมีหมายจับ แก๊งนี้ตั้งเป้าฟาร์มที่ไม่มีกล้องมอนิเตอร์ในพื้นที่ห่างไกล และใช้ป้ายทะเบียนรถที่ขโมยมาก่อคดี เมื่อขโมยมาได้ ก็จะไปเก็บไว้ในฟาร์มร้างเป็นการชั่วคราว
+
+==ไช่เซิ่งห้าว// ผอ.สำนักอัยการหยุนหลิน== เมื่อสอบปากคำแล้ว ตั้งข้อหาลักขโมยตามกฎหมายอาญามาตรา 320 นายไช่ฯ กับนางเหงียน 3 คน รวม 4 คน ส่วนที่เหลือ 3 คน กระทำผิดมาตรา 321 หลักฐานครบถ้วน และอาจหลบหนีหรือสมคบผู้ก่อเหตุ/พยาน ในการให้ปากคำหรือกระทำผิดซ้ำ ศาลท้องถิ่นหยุนหลินจึงเห็นชอบอายัดตัว 3 ผู้ต้องหา
+
+ผู้ต้องหานำไก่เป็ดที่ขโมยมาชำแหละ และส่งขายตลาด บางส่วนถูกส่งไปขายในราคาถูกที่ไถหนาน สถานีป้องกันโรคเปิดเผยว่า เนื้อไก่เป็ดที่ไม่มีแหล่งที่มาแน่ชัด อาจเสี่ยงมีโรคติดต่อ โทษปรับสูงสุด 1 ล้านเหรียญไต้หวัน และหากทำให้เกิดการระบาด มีโทษจำคุกไม่เกิน 3 ปี
+
+
+---
+### ช่วงตรุษจีนใช้มาตรการตั๋วไม่ระบุที่นั่งบางขบวน เปิดจองล่วงหน้า
+
+*2027-01-01 10:40｜กฤษณัย ไสยประภาสน์*
+
+เมื่อวานนี้ (30 ธ.ค. 69) รถไฟความเร็วสูงไต้หวัน (THSR) ประกาศแผนรองรับผู้โดยสารช่วงตรุษจีน ใน 2 วันสุดท้ายของวันหยุด จะใช้ระบบตั๋วไม่ระบุที่นั่งเฉพาะบางขบวน พร้อมจำกัดขบวน ตู้โดยสาร และคุมจำนวนตั๋ว โดยจะเปิดจำหน่ายตั๋วในวันที่ 5 มกราคมนี้
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306673%2Fcover.bmp&q=75"></div>
+
+เทศกาลไหว้พระจันทร์ที่ผ่านมา ผู้โดยสารไม่ระบุที่นั่งทะลักเข้าไปยังตู้โดยสารชั้นธุรกิจ ขณะที่ผู้โดยสารพุ่งสูงถึง 348,000 คนครั้ง/วัน สูงสุดเป็นประวัติการณ์ THSR ไต้หวัน คาดว่ายอดผู้โดยสารเฉลี่ยต่อวันในช่วง 2 วันสุดท้ายของวันหยุดตรุษจีนจะพุ่งสูงถึง 360,000 คนครั้ง จึงงัดมาตรการ "ตั๋วไม่ระบุที่นั่งเฉพาะขบวนเวลาเร่งด่วนพิเศษ" เป็นครั้งแรก โดยใช้ระบบ "จำกัดโควตา" และเปิดให้จองล่วงหน้า
+
+==หวัง ยวิ่นถิง// ผู้จัดการอาวุโสฝ่ายปฏิบัติการ รถไฟความเร็วสูงไต้หวัน== บนตู้โดยสารจะเห็นได้ชัดว่า ส่วนไหนเป็น “ขบวนระบุที่นั่ง” และขบวนไหนเป็น “ตู้ไม่ระบุที่นั่ง” ดังนั้นขั้นตอนการซื้อตั๋ว จึงใช้วิธีการเดียวกับตั๋วระบุที่นั่ง
+
+เทศกาลตรุษจีนนี้ รถไฟความเร็วสูงไต้หวันจะใช้ตารางเดินรถแบบยืดหยุ่นที่ "กระจายเที่ยวเดินรถให้ทั่วถึง" โดยจัดตู้โดยสารไม่ระบุที่นั่งไว้เที่ยวละ 5 ถึง 6 ตู้ พร้อมมอบส่วนลดสูงสุด 23% สำหรับตู้โดยสารระบุที่นั่งใน "ช่วงไม่เร่งด่วน" ของ 2 วันหยุดสุดท้ายของเทศกาล ตั้งแต่เวลา 12:00 น. ถึง 20:00 น.
+
+นอกจากนี้ THSR ไต้หวัน ยังประกาศว่า จะปรับตารางเดินรถเป็นครั้งแรกในรอบ 20 ปี เพื่อต้อนรับตู้ขบวนรถใหม่ในเดือน ก.ค. ปีหน้า ตั้งแต่ 15 มี.ค. โดยจะเพิ่มเที่ยวเดินรถอีก 5 เที่ยว เที่ยวด่วนหยุนหลินเจียอี้ ด่วนพิเศษไทเป-เกาสง และ เที่ยวด่วนไถหนาน เป็นเที่ยวประจำแล้ว ยังจะเพิ่มเวลาจอดรับผู้โดยสารที่มาจากสนามบินอีก 3 นาที
+
+
+---
+### น้องเขยชาวอินโดฯ บริจาคตับช่วยพี่เขย รพ. แพทย์เกาสง ผ่าตัดสำเร็จ
+
+*2027-01-01 10:40｜จารุวรรณ สุทธิธนกูล*
+
+จากสถิติพบว่าทั่วไต้หวันมีผู้ป่วยรอปลูกถ่ายตับเกือบพันราย คุณหลิว วัย 65 ปี ป่วยเป็นมะเร็งตับ และมีภาวะกลับมาเป็นซ้ำหลังรักษา ทำให้การปลูกถ่ายตับเป็นทางเดียวที่จะรักษาให้หายขาดได้ เนื่องจากภรรยาและลูกชายไม่สามารถบริจาคได้ น้องชายของภรรยาที่อยู่อินโดนีเซียจึงเดินทางมาไต้หวัน เพื่อบริจาคตับบางส่วนช่วยชีวิตพี่เขยและครอบครัวพี่สาว
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306672%2Fcover.bmp&q=75"></div>
+
+==ภรรยาของคุณหลิวผู้รับบริจาค== ต้องขอบคุณแม่ของฉันด้วย ท่านบอกให้น้องชายทำความดี ช่วยสามีฉันต่อลมหายใจให้มีชีวิตอยู่ต่อไป
+
+โรงพยาบาลมหาวิทยาลัยการแพทย์เกาสง ผ่าตัดปลูกถ่ายตับจากผู้บริจาคข้ามประเทศสำเร็จ คุณหลิว วัย 65 ปี ป่วยเป็นมะเร็งตับ และมีภาวะกลับมาเป็นซ้ำหลังรักษา ทำให้การปลูกถ่ายตับเป็นทางเดียวที่จะรักษาให้หายขาดได้ เนื่องจากภรรยามีข้อจำกัดด้านสุขภาพ ส่วนลูกชายยังอายุไม่ถึงเกณฑ์บริจาค น้องชายของภรรยาที่อยู่อินโดนีเซียจึงเดินทางมาไต้หวัน เพื่อบริจาคตับบางส่วนช่วยชีวิตพี่เขย ทั้งนี้ กระบวนการปลูกถ่ายตับข้ามประเทศต้องผ่านการเดินเรื่อง การตรวจสอบจริยธรรมทางการแพทย์ และกำแพงภาษา โดยปัจจุบันทั้งคู่ฟื้นตัวหลังผ่าตัดได้ดี
+
+
+---
+### อู๋ก้วนเหว่ยไต่เชือกข้ามยอดเขาเสวี่ยซาน ทุบสถิติความสูงไต่เชือกในไต้หวัน
+
+*2027-01-01 10:39｜กฤษณัย ไสยประภาสน์*
+
+กีฬาเดินไต่เชือก (Slackline) ได้รับความนิยมมากขึ้นในระดับนานาชาติ ล่าสุด อู๋กวนเหว่ย นักเดินไต่เชือกชาวไต้หวัน ได้เดินไต่เชือกบนยอดเขาเสวี่ยซาน ที่มีความสูงกว่า 3,800 เมตรจากระดับน้ำทะเล ทุบสถิติสูงสุดในไต้หวัน โดยเขาหวังว่ากีฬานี้จะช่วยให้โลกได้เห็นความงามของภูเขาไต้หวัน
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306671%2Fcover.bmp&q=75"></div>
+
+ยอดเขาหลักของเสวี่ยซานซึ่งมีความสูงกว่าระดับน้ำทะเล 3,800 เมตร ตัดกันอย่างชัดเจนกับสายสลิงแบนที่ขึงพาดข้ามหุบเขาระหว่างยอดเขาสองลูก อู๋ก้วนเหว่ย ทรงตัวด้วยแขนสองข้างท่ามกลางกระแสลมแรง เดินข้ามระยะทาง 280 เมตร ทุบสถิติระดับความสูงของการเดินสลิงในไต้หวัน
+
+==อู๋ก้วนเหว่ย//นักเดินไต่เชือกไต้หวัน== ส่วนตัวของผมรู้สึกว่าเหมือนกับยืนอยู่บนจุดสูงสุดของไต้หวัน ทั้งสองข้างโอบด้วยขุนเขา ไกลออกไปเป็นท้องทะเล มุมมองนี้ช่างวิเศษจริง ๆ
+
+กว่าจะได้เห็นทัศนียภาพอันตระการตาของขุนเขาและท้องทะเล การเตรียมความพร้อมเป็นสิ่งจำเป็นที่ขาดไม่ได้ อู๋ก้วนเหว่ย บอกว่า นอกจากต้องขึงสายสลิงฝึกซ้อมในพื้นที่โล่งเพื่อฝึกฝนเป็นประจำแล้ว ยังต้องฝึกฝนสมรรถภาพร่างกายและการแบกสัมภาระเพื่อรับมือขุนเขาสูงอีกด้วย เขาย้ำว่าเป้าหมายของการเดินสลิงครั้งนี้ไม่ใช่เพื่อทำลายสถิติหรือพิชิตยอดเขาสูง แต่ต้องการใช้กีฬารูปแบบใหม่นี้ แนะนำความงดงามของขุนเขาในไต้หวันให้ทั่วโลกได้รู้จัก
+
+==อู๋ก้วนเหว่ย// นักเดินไต่เชือกไต้หวัน== ใช้ขุนเขาสูงของไต้หวันเป็นหัวใจ แล้วเดินสลิงกลางเวหาเป็นสื่อกลาง สร้างสรรค์งานศิลปะภูมิทัศน์เหล่านี้ เพื่อเปลี่ยนให้กลายเป็นนามบัตร เพื่อทำห้ผู้คนทั่วโลกได้รับรู้ว่า แท้จริงแล้วภูเขาของไต้หวันนั้นสวยงามมากขนาดไหน
+
+ไต้หวันเพียบพร้อมด้วยภูมิรัฐศาสตร์อันสวยงาม ขุนเขาสูงกว่า 3000 เมตร มีมากกว่า 260 ลูก สมาคมไต่เชือกไต้หวันระบุว่า ไต้หวันเป็นที่ที่เหมาะสมกับกีฬาไต่เชือก เพียงแต่ว่าเพิ่งเริ่มต้นเท่านั้น ยังต้องใช้กำลังคนอีกมาก และวางระเบียบเพื่อความปลอดภัยด้วย
+
+ก.กีฬาไต้หวันได้ระบุให้การไต่เชือกเป็นกีฬาเกิดใหม่ และมีโอกาสให้เงินอุดหนุนช่วยเหลือพัฒนา จัดการแข่งขันระดับชาติ สมาคมฯ ระบุอีกว่า รัฐบาลผลักดันการเปิดป่า ซึ่งเป็นโอกาสทองของกีฬาไต่เชือก จึงหวังว่าทัศนีภาพอันงดงามของป่าและขุนเขาจะดึงดูดให้กีฬานี้แพร่หลายมากขึ้น
+
+
+---
+### พายุฤดูหนาวถล่มสหรัฐฯ พายุหิมะป่วนคมนาคมช่วงวันหยุดปีใหม่
+
+*2027-01-01 10:39｜จารุวรรณ สุทธิธนกูล*
+
+ในขณะที่ทั่วโลกเตรียมฉลองปีใหม่ แต่ชายฝั่งตะวันออกและตะวันตกของสหรัฐฯ กลับเผชิญพายุฤดูหนาวและพายุหิมะต่อเนื่อง ส่งผลให้การคมนาคมปั่นป่วน อย่างไรก็ตาม งานเคานต์ดาวน์ที่ไทมส์สแควร์ นิวยอร์ก ยังคงคาดว่าจะมีผู้เข้าร่วมงานนับล้าน ตำรวจจึงระดมกำลังหลายพันนายเพื่อยกระดับการรักษาความปลอดภัย
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306670%2Fcover.bmp&q=75"></div>
+
+จัตุรัสไทม์สแควร์ นครนิวยอร์ก เผยโฉมลูกบอลคริสตัลยักษ์ที่ประดับด้วยแผ่นคริสตัลถึง 5,280 ชิ้น และในคืนนี้ จะมีการโปรยกระดาษสีที่บรรจุคำอธิษฐาน 180,000 ข้อความ เพื่อต้อนรับปีใหม่ โดยคาดว่าจะมีผู้ร่วมงานนับล้านคน ตำรวจจึงระดมกำลังหลายพันนายรวมถึงหน่วยต่อต้านโดรนเพื่อยกระดับการรักษาความปลอดภัย ขณะที่ชายฝั่งตะวันออกและตะวันตกของสหรัฐฯ เผชิญพายุฤดูหนาวและพายุหิมะพัดถล่มอย่างต่อเนื่อง ส่งผลให้ไฟฟ้าดับ การจราจรโกลาหล และต้องปิดถนนหลายสาย สนามบินซานฟรานซิสโก รัฐแคลิฟอร์เนีย มีเที่ยวบินได้รับผลกระทบกว่า 700 เที่ยว ด้านนครลอสแอนเจลิสประกาศยกเลิกงานเคานต์ดาวน์อย่างเป็นทางการแล้ว
+
+
+---
+### Adik ipar datang dari Indonesia untuk menjadi donor transplantasi hati
+
+*2027-01-01 10:36｜Maidin Hindrawan*
+
+Seorang pria bermarga Liu berusia 65 tahun menderita kanker hati yang terus kambuh, transplantasi hati menjadi satu-satunya jalan untuk menyembuhkan penyakitnya, namun kondisi istri dan putranya tidak memungkinkan menjadi donor. Akhirnya, adik laki-laki istrinya yang berkewarganegaraan Indonesia datang ke Taiwan untuk mendonorkan sebagian hatinya.
+
+==Nyonya Liu // Istri penerima donor== Terima kasih juga kepada ibu saya Ia bilang tidak ada salahnya menjadi orang baik Membantu suami saya dan menyelamatkan satu nyawa
+
+Kaohsiung Medical Universiity Chung-Ho Memorial Hospital (KMUH) baru-baru ini menyelesaikan operasi transplantasi hati dari donor hidup lintas negara. Seorang pria bermarga Liu menderita kanker hati yang berulang kali kambuh meski telah menjalani berbagai pengobatan. Transplantasi hati menjadi satu-satunya pilihan untuk menyembuhkan penyakitnya. Namun, istrinya tidak bisa menjadi donor karena kondisi kesehatan, dan putranya belum memunuhi batas usia minimum. Akhirnya, adik iparnya berinisiatif datang dari Indonesia untuk menjadi donor. Menurut KMUH, transplantasi internasional menghadapi tantangan seperti prosedur administrasi yang kompleks, tinjauan etika medis, dan kendala bahasa. Kedua pasien saat ini dalam kondisi pemulihan yang baik pasca operasi.
+
+
+---
+### Kasus pencurian unggas di Changua+Yunlin, 5 dari 7 oknum adalah warga Vietnam
+
+*2027-01-01 10:36｜Jonathan*
+
+Sejumlah peternakan unggas di Kabupaten Yunlin belakangan menjadi sasaran pencurian beruntun. Tujuh tersangka telah diamankan, lima di antaranya adalah warga Vietnam berstatus pekerja migran atau penduduk baru. Polisi selain menemukan bahwa mereka telah mencuri lebih dari 2.200 ekor ayam dan bebek dari tujuh peternakan unggas di Yunlin dan Changhua, juga berhasil membongkar jaringan penadah hasil curiannya.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306668%2Fcover.bmp&q=75"></div>
+
+Tersangka dikawal polisi ke area penampungan unggas sementara berisi ayam dan bebek hasil curian yang akan dijual melalui sejumlah jalur pemasaran. Belakangan ini, tujuh peternakan unggas di wilayah Yunlin dan Changhua telah menjadi korban pencurian, dengan total 2.200 ekor ayam dan bebek senilai NT$880.000 digasak tersangka.
+
+Oknum terdiri dari dua warga Taiwan dan lima warga Vietnam, salah satunya yang merupakan PMA Vietnam diamankan karena merupakan buronan berstatus gelap. Mengincar peternakan unggas di area terpencil atau yang tidak dilengkapi kamera pengawas, sindikat ini menggunakan kendaraan berpelat nomor curian untuk membawa ayam serta bebek yang dicuri ke sebuah area terlantar untuk ditampung sementara.
+
+==Tsai Sheng-hao // Ketua Jaksa Distrik Yunlin== Hasil investigasi kejaksaan menetapkan 3 tersangka Vietnam, yakni pria bermarga Zhan, Tsai, dan wanita bermarga Nguyen Semuanya terlibat pelanggaran hukum pidana (KUHP) Pasal 321 terkait tindak pidana pencurian Sehubungan dengan bukti kuat terkait dugaan persekongkolan dan risiko kabur Serta potensi melakukan kejahatan berulang kali Permohonan penahanan inkomunikado bagi ke-3 oknum telah diajukan Kepada kejaksaan distrik Yunlin
+
+Pelaku menyembelih dan menjual sebagian unggas curian di pasar setempat, sisanya dibawa ke Tainan untuk dijual dengan harga miring. Pusat Karantina Hewan dan Tumbuh-tumbuhan memperingatkan, unggas tanpa sertifikasi kesehatan yang tak jelas asal-usulnya berisiko menularkan penyakit. Pelanggar berpotensi didenda maksimal NT$1 juta dan terancam hukuman penjara hingga tiga tahun jika tindakan mereka memicu perebakan wabah penyakit.
+
+
+---
+### Wu Kuan-wei cetak rekor akrobat funambulisme di atas ketinggian di Taiwan
+
+*2027-01-01 10:36｜Jonathan*
+
+Atlet funambulisme asal Taiwan, Wu Kuan-wei (吳冠緯) baru-baru ini menantang dirinya berjalan di atas tali yang direntangkan di antara puncak Gunung Xueshan pada ketinggian lebih dari 3.800 meter dan melintasi bentangan sepanjang 280 meter, mencatat rekor baru untuk ketinggian aktivitas funambulisme di Taiwan. Melalui olahraga baru ini, Wu berharap dapat memperkenalkan keindahan pegunungan tinggi Taiwan kepada dunia.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306667%2Fcover.bmp&q=75"></div>
+
+Seutas tali tambang terbentang di antara puncak dan lembah Gunung Xueshan yang menjulang di ketinggian lebih dari 3.800 meter. Atlet bernama Wu Kuan-wei ini berhasil berjalan menempuh jarak 280 meter di atasnya dari puncak utama Gunung Xueshan menuju puncak Beilingjiao sambil melawan embusan angin kecang hanya dengan merentangkan lengan guna menjaga keseimbangan, mencatat rekor baru untuk akrobat funambulisme pada ketinggian di Taiwan.
+
+==Wu Kuan-wei // Atlet funambulisme== Saya merasa seolah-olah berada di titik pandang tertinggi di Taiwan Kedua sisi merupakan pegunungan Garis samudra terbentang sejauh mata memandang Sudut pandang tersebut sangat unik dan istimewa
+
+Akrobat ini membutuhkan persiapan matang. Wu mengungkapkan, selain rutinitas latihan yang mencakup pemasangan tali di area terbuka untuk mengasah keseimbangannya, ia juga melakukan latihan angkat berat guna mendaki gunung di bawah kondisi prima. Namun, ditegaskan bahwa ia tak bermaksud mencetak rekor atau berupaya menaklukkan gunung, sebaliknya, ia ingin memanfaatkan olahraga yang sedang naik daun ini untuk menjelajahi lanskap dan menyajikan perspektif unik sekaligus memperkenalkan keindahan pegunungan Taiwan kepada dunia.
+
+==Wu Kuan-wei // Atlet funambulisme== Pada utamanya, (saya) memanfaatkan pegunungan Taiwan Dan menggunakan olahraga funambulisme sebagai media Untuk merancang sebuah seni lanskap Yang dijadikan sebagai sebuah kartu nama Agar semua warga dunia mengetahui betapa indahnya Pegunungan yang ada di Taiwan
+
+Kaya akan keragaman lanskap geografisnya, Taiwan memiliki total 260-an puncak gunung di atas ketinggian 3.000-an meter. Asosiasi CTSLA (Chinese Taipei Slackline Association) menyampaikan, Taiwan merupakan destinasi ideal untuk olahraga funambulisme. Namun, berhubung olahraga ini belum dikenal secara awam, sarana infrastruktur yang dibutuhkan masih sedang dibangun, mencakup sistem pemasangan tali dan menyusun pedoman keselamatan.
+
+Kementerian Olahraga telah menetapkan funambulisme sebagai cabang olahraga baru per 2026. Ke depannya, pemerintah berpeluang menyediakan subsidi dan bimbingan serta menyelenggarakan lomba tingkat nasional. Inisiatif pemerintah untuk meningkatkan akses ke area kehutanan dan pegunungan merupakan suatu kesempatan emas untuk mempromosikan cabang olah raga ini lewat daya tarik pemandangan alam Taiwan.
+
+
+---
+### Badai musim dingin melanda AS, salju kacaukan lalu lintas libur akhir tahun
+
+*2027-01-01 10:35｜Maidin Hindrawan*
+
+Menjelang momen menyambut tahun baru 2027, wilayah pesisir timur dan barat Amerika Serikat tengah dilanda badai musim dingin dan badai salju yang menimbulkan kekacauan lalu lintas. Meski demikian, Times Square di New York diperkirakan tetap akan dipadati sekitar satu juta orang pada malam pergantian tahun. Polisi pun mengerahkan ribuan personel dan memperketat pengamanan.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306666%2Fcover.bmp&q=75"></div>
+
+Bola kristal raksasa di Times Square, New York, telah menjalani uji coba terakhir pada tanggal 30 Desember menjelang perayaan malam Tahun Baru. Tahun ini, bola kristal tersebut dihiasi 5.280 keping kristal. Sebanyak 180 ribu harapan akan disimbolkan melalui potongan kertas warna-warni yang ditebarkan pada momen menyambut datangnya tahun 2027. Lebih dari satu juga orang diperkirakan memadati lokasi, polisi pun siap mengerahkan ribuan personel untuk pengamanan. Di tengah persiapan menyambut tahun baru, wilayah pesisir timur dan barat AS tengah dilanda badai musim dingin dan badai salju yang mengakibatkan penutupan jalan, pemadaman listrik, serta kekacauan lalu lintas. Di Bandara Internasional San Francisco, California, lebih dari 700 penerbangan terdampak; sementara Los Angeles juga telah mengumumkan pembatalan sejumlah kegiatan perayaan malam Tahun Baru.
+
+
+---
+### Agama minoritas tetap termarginalisasi di tengah diversifikasi beragama di Indonesia
+
+*2027-01-01 10:35｜Jonathan*
+
+Jakarta, Indonesia, sekilas tampak sebagai kota yang menjadi tempat berdampingan berbagai agama. Namun, sejumlah organisasi HAM menyoroti bahwa kelompok minoritas agama di Indonesia masih mengalami diskriminasi, bahkan ada yang dipenjara dengan tuduhan penistaan agama. Sementara itu, kewajiban mencantumkan agama pada KTP juga menyulitkan para ateis untuk mencari pekerjaan.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306665%2Fcover.bmp&q=75"></div>
+
+Warga berbusana Muslim kadang terlihat mengunjungi gereja Katedral di Jakarta. Di tengah populasi 287 juta jiwa di mana hampir 90% di antaranya memeluk agama Islam, Indonesia juga mengakui lima agama besar lainnya, yakni: Katolik, Protestan, Hindu, Buddha, dan Konghucu, mencerminkan tingkat toleransi tinggi di tengah keragaman beragama.
+
+Kendati demikian, kelompok hak asasi manusia merasa masih ada banyak persoalan yang belum mencerminkan kebebasan beragama. Warga Indonesia wajib mencantumkan agama yang mereka peluk pada KTP. Pada 2017, Mahkamah Konstitusi RI memutuskan penambahan kategori ketujuh, yakni "penganut kepercayaan terhadap Tuhan YME" sebagai wujud kepercayaan lainnya. Namun, kategori ini tidak mencakup politeisme, animisme atau pemujaan terhadap leluhur. Selain itu, kaum ateis menghadapi pembatasan yang lebih ketat dibandingkan khalayak umum, terutama saat mencari pekerjaan.
+
+Media AFP melaporkan, organisasi non-pemerintah “Human Rights Watch” mencatat ratusan penganut agama minoritas dan suku adat mengeluh bahwa mereka termarginalsiasi, di mana paling tidak 15 orang di antaranya dijatuhi hukuman penjara atas tuduhan "penistaan agama". Institut SETARA selaku LSM sekaligus lembaga penelitian yang berbasis di Jakarta menyoroti bahwa kelompok minoritas agama menghadapi diskriminasi, bahkan kerap menjadi sasaran serangan, sehingga, di balik realita kehidupan beragama yang harmonis, toleransi beragama antara umat mayoritas dan minoritas di Indonesia masih terpisah oleh jurang yang tak kasatmata dan sulit ditembus.
+
+
+---
 ### 兒少成長津貼1/4開放登記 申請流程、撥款時間一次看
 
 *2026-12-31 16:50｜更新：2026-12-31 16:50｜洪詩宸*
@@ -2115,339 +2359,3 @@ Setelah menerima informasi adanya dugaan penanaman ganja ilegal di rumah warga p
 ==Chen Chih-wen // Wakil Kepala Polsek Caotun== Penyidikan selesai dan didakwa atas pelanggaran UU Pencegahan Bahaya Narkoba Polsek juga melaporkan ke NPA, dan ditetapkan sebagai pabrik narkoba Sekaligus menelusuri ke sumbernya, dan membongkar jaringan hingga ke akarnya
 
 Mengingat skala penanaman dan produksi narkoba dalam kasus ini cukup besar, setelah melimpahkan perkara, tim satgas tetap melanjutkan investigasi guna memastikan ada tidaknya pelaku lain serta aliran narkoba terkait. Polisi juga mengimbau agar warga segera melapor jika menemukan dugaan produksi, penanaman atau peredaran narkoba.
-
-
----
-### Kurang petugas darat, pengambilan bagasi Bandara Taoyuan terlambat
-
-*2026-12-30 17:46｜Shantina*
-
-Proses pengambilan bagasi di Bandara Internasional Taoyuan mengalami keterlambatan tadi malam hingga memicu keluhan penumpang. Pihak pengelola bandara mengonfirmasi kondisi ini disebabkan oleh kurangnya petugas darat karena 34 karyawan berhalangan hadir. Situasi tersebut diperparah oleh keterlambatan sejumlah penerbangan yang membuat beban kerja melampaui kapasitas.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306442%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Di area kedatangan Bandara Internasional Taoyuan, koper keluar perlahan dari ban berjalan. Sejumlah penumpang di Terminal 1 dan 2 bahkan harus menunggu satu hingga dua jam untuk mengambil bagasi mereka, sehingga memicu berbagai keluhan.
-
-Pada 29 Desember, pengelola Bandara Taoyuan memastikan seluruh peralatan beroperasi normal. Keterlambatan dipicu kurangnya petugas darat. Taoyuan International Airport Service (TIAS) menyebut 34 karyawan absen karena influenza A dan cuti mendadak. Cuaca buruk juga menunda 18 penerbangan penumpang, ditambah 11 pesawat kargo, sehingga beban kerja melampaui kapasitas. Pembongkaran bagasi yang terhambat pulih sekitar jam 22.00. Akademisi menyoroti tiga perusahaan jasa darat Taiwan sama-sama kekurangan pekerja, dan menyarankan perbaikan fasilitas istirahat serta meningkatkan kesejahteraan karyawan.
-
-
----
-### AS serang Kuba, Kanada+Meksiko+Brasil serukan agar AS menahan diri
-
-*2026-12-30 17:46｜Diana Lee*
-
-Serangan udara AS ke Kuba memicu kecaman internasional. Pada tanggal 28, Kanada, Meksiko, dan Brasil mengeluarkan pernyataan bersama yang mendesak AS untuk menahan diri dan menghentikan aksi militer lebih lanjut, seraya menegaskan bahwa rakyak Kuba berhak menentukan masa depan negaranya sendiri tanpa campur tangan asing.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306441%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Serangan AS terhadap Kuba memicu perhatian global. Pada 28 Desember, Menteri Luar Negeri Kanada, Meksiko, dan Brasil merilis pernyataan bersama yang menegaskan kembali pentingnya mematuhi Piagam PBB serta menghormati kedaulatan dan hak rakyat Kuba untuk menentukan nasibnya sendiri. Mereka mengimbau semua pihak untuk menahan diri dan menghindari aksi militer lebih lanjut, agar rakyat Kuba dapat menentukan masa depan negaranya tanpa intervensi eksternal.
-
-==Claudia Sheinbaum // Presiden Meksiko== Dia (Presiden Kuba) terutama mengatakan Yang kami harapkan adalah apa yang saat ini terjadi Yakni masyarakat internasional menunjukkan solidaritas Membiarkan rakyat Kuba menentukan masa depan negaranya sendiri Tanpa intervensi militer lebih lanjut
-
-Presiden Rusia, Vladimir Putin berbicara lewat telepon dengan Presiden Kuba Miguel Díaz-Canel pada tanggal 29, sekaligus menyampaikan solidaritas serta dukungan penuh kepada pemerintah dan rakyat Kuba. Tiongkok turut mengimbau AS agar menghentikan aksi militer dan kembali ke jalur dialog. Sementara itu, warga di Buenos Aires, Argentina, membakar poster Presiden AS, Donald Trump dan menggelar aksi protes di depan Kedutaan Besar AS.
-
-==Warga Argentina== Ini adalah serangan terhadap seluruh benua Amerika Termasuk kami
-
-Warga New Delhi di India, Sydney di Australia, dan Seoul di Korea Selatan, juga turun ke jalan menuntut AS menghentikan aksi militer. Namun, ratusan pengungsi Kuba di Spanyol berkumpul di Lapangan Puerta del Sol, di Madrid, mengibarkan bendera Kuba dan menyerukan slogan kebebasan, bahkan berharap AS ikut campur lebih jauh untuk membantu menggulingkan rezim komunis.
-
-
----
-### 馬太鞍新建永久橋北上線通車 12/31中午起開放雙向通行
-
-*2026-12-30 16:20｜更新：2026-12-30 16:27｜吳仲安*
-
-花蓮馬太鞍溪橋因2025年堰塞湖潰壩遭沖毀，歷經一年復建後，永久橋北上線今（30）日宣布通車，將從31日中午12時起開放雙向通行。公路局表示，復建完成的永久橋較舊橋抬高約9公尺，防洪標準也提升至200年，預計明（2027）年7月可完成全線通車。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306439%2Fconversions%2FbkS9ABER9dAX2roHhfuF9tEwT7IrTjIs4iLgv7ML-cover_lg.webp&q=75"></div><p align="center"><em>馬太鞍溪永久橋與鋼便橋（圖／公路局）</em></p>
-
-馬太鞍溪上游堰塞湖2025年9月23日因樺加沙颱風豪雨導致潰壩，滾滾泥流沖毀下游光復鄉重要道路馬太鞍溪橋。在歷經一年復建後，新的馬太鞍溪永久橋30日宣布北上線通車。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306436%2Fconversions%2F01MB30XXMREFA5D70ANDB875VQ-webp.webp&q=75"></div><p align="center"><em>馬太鞍溪永久橋北上段通車（圖／公路局）</em></p>
-
-根據公路局規劃，台九線馬太鞍溪橋採三階復建，去年災後先以「涵管便道」方式通行，今年1月改以「鋼便橋」取代；永久橋的北上線今日如期宣布通車後，將在明（31）日中午12時正式開放民眾雙向行駛。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306437%2Fconversions%2F01MB30XXV9SCS23TYN2YTVT7KN-webp.webp&q=75"></div><p align="center"><em>永久橋未動工前的涵管便道與鋼便橋（圖／公路局）</em></p>
-
-馬太鞍溪新永久橋建於鋼便橋東側，共分為北上線及南下線雙線，目標明年7月完成全橋4車道雙向通車。
-
-公路局指出，永久橋單側橋寬為14公尺、橋長564公尺，上部結構採鋼箱搭配混凝土橋面板，基礎採150公分全套管基樁，橋墩採全周鋼鈑包覆及框架式橋墩柱設計，提升抗剪能力及抵抗洪流衝擊能力。
-
-此次復建工程也配合水利署河川堤防規劃，將橋梁底部較舊橋抬高約9公尺、主跨徑加大至85公尺，讓洪水有更多空間通過，也提升面對極端氣候與洪災的防災韌性。公路局長林福山表示，新永久橋的防洪規格，已從原先的100年提高到200年。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306438%2Fconversions%2F01MB30XY45FDQAM9XKP9PRAMC9-webp.webp&q=75"></div><p align="center"><em>永久橋較舊橋抬高約9公尺；左側較矮鋼便橋將功成身退。（圖／公路局）</em></p>
-
-
----
-### 2027年度文化幣元旦起開放領取 加碼對象、使用方式一次看
-
-*2026-12-30 16:22｜更新：2026-12-30 17:54｜洪詩宸*
-
-文化部2027年持續辦理13至22歲青年每人發放1200點文化幣計畫，新年度的文化幣將從明（2027）年1月1日上午8時起開放領用。文化幣該怎麼領？可以用在哪？哪些地區青少年可額外獲得加碼發放的1200點「文化平權點數」？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306434%2FgGZGpszYtZ3We3Ont80burEvwDgpoYc03beoYbZb.webp&q=75"></div><p align="center"><em>2027年的文化幣將在2027年1月1日上午8時開放領用。（圖／資料照）</em></p>
-
-根據文化部公布資訊，凡是在2005年1月1日至2014年12月31日間出生，且符合下列各款資格條件之一者，都可以領用1200點文化幣：
-
-各級政府機關因公派駐國外人員之具有我國國籍之眷屬。
-
-大陸地區人民為國內現有戶籍國民之配偶，且取得台灣地區依親居留、長期居留許可。
-
-外國人為國內現有戶籍國民之配偶，取得居留許可者。
-
-香港或澳門居民為台灣地區人民之配偶，取得居留許可者。
-
-前三款大陸地區人民、外國人、香港或澳門居民離婚或配偶死亡，其居留許可未廢止者。
-
-第三款至前款之人取得定居許可，尚未設戶籍。
-
-此外，為縮短城鄉文化資源落差，文化部也宣布加碼發放「文化平權點數」，對象為設籍於80個離島、山地原住民鄉，或是交通可及性相對不足的 鄉鎮市區 青少年，除原本1200點文化幣外，將再額外發放1200點文化平權點數，合計可領取2400點，全台估計約有6.6萬人受惠。
-
-文化部說明，2027年度的文化幣將於明年1月1日上午8時起正式開放領用，使用期間至2027年12月31日止。
-
-符合資格的民眾需先下載文化幣App（ App Store 、 Google Play ），完成註冊後點選「我要領文化禮金」，並填寫姓名、身分證字號或居留證號、健保卡號等資料，進行驗證後即可領取。
-
-若是原本已有文化幣App帳號的民眾，可直接在App的「我的帳戶」中點選「文化禮金」欄位，輸入相關資料驗證後即可領取。
-
-若民眾無手機、網路可申請領取，也可聯繫文化部客服（ 客服電話：0809-081-806，服務時間每日上午10時至晚間8時；信箱：cp.service@tradevan.com.tw ），提出申請紙本QR Code需求，客服會提供申請網站供填寫與檢附資料，待審核通過後，即可登入專區網頁列印紙本QR Code於消費時使用。
-
-至於加碼的「文化平權點數」，會隨原本的文化禮金一同發放，符合領取資格的民眾無需另行申請，使用方式與加碼優惠也與文化禮金相同。
-
-文化部說明，因文化幣App設有裝置綁定機制，每帳戶只能綁定1台裝置，3大電信月租型門號的使用者若使用新裝置登入，需重新進行手機門號驗證後才能登入；使用預付卡門號、無行動網路服務，或身分為外籍人士者，則需從登入頁左下方「無法登入，怎麼辦」-「無法進行行動身分識別服務」路徑提出申請。
-
-若民眾是以舊手機門號註冊文化幣App後更換新的門號，文化部提醒，勿以新手機門號重新註冊，而是要點選登入頁左下方的「無法登入，怎麼辦」-「修改文化幣帳號」路徑，提出相關申請。
-
-完成相關申請流程後，若填寫的相關資料均無誤，預計會在5個工作天內變更完成，文化部提醒，民眾申請後可留意查詢進度、確認是否需要補件。
-
-根據文化部規劃，文化禮金1點相當於1元，可於消費時全額折抵，無最低使用限制，但不可找零、轉售或收購，民眾使用時也應隨身攜帶國民身分證或相關身分證明文件供適用店家查核。
-
-文化幣適用範圍，除最初規劃的看表演、看國片、買書、參觀博物館、逛市集及展會、藝文體驗及社區文化小旅行等活動外，2027年度起也將延續國片消費加碼、表演藝術青年席位、視覺藝術青春票、獨立書店2點送1點及消費滿額抽獎等優惠。
-
-
----
-### MyData平台估45萬戶個資遭駭 如何查詢自身資料是否外洩？
-
-*2026-12-30 12:37｜更新：2026-12-31 14:04｜洪詩宸*
-
-數發部個人化資料自主運用平台（MyData）發生資安事件，推估約有45.8萬戶的戶籍資料可能遭不當下載或讀取，數發部除於昨（29）日召開記者會致歉外，也從今日起開放民眾查詢自身資料是否受到本次事件影響。MyData平台是什麼？為什麼會被入侵？如何查詢自己的個資是否外洩？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306396%2Fconversions%2FPIf1QfQ8PgAhSksFs5975nn1YK6ZbGbyiUeIb5Iu-cover_lg.webp&q=75"></div><p align="center"><em>個人化資料自主運用平台（MyData）發生資安事件，估計有45萬戶個資受影響。（圖／資料照）</em></p>
-
-MyData是數發部建置的「數位服務個人化資料自主運用平台」，民眾可透過該平台取得政府機關保存的戶籍、個人所得、勞健保與車駕籍等各式個人資料。
-
-除申請資料外，MyData也可用於臨櫃與線上服務申請，例如民眾至機關臨櫃辦理中低收入戶證明等業務時，可透過該平台下載相關文件的對應條碼，將該條碼交給櫃台人員後，櫃台人員就可取得該筆資料辦理後續服務。
-
-線上服務則是讓民眾可授權機關、企業等從Mydata取得個人資料，例如部分銀行業者系統有與MyData進行串接，民眾申辦這些銀行的信用卡、房貸或信貸等服務時，便可授權銀行從MyData調閱個人所得、勞健保與國民身分證等相關個資，無需再自行準備財力證明。
-
-根據數發部說明，「MyData」平台於16日出現系統服務量異常升高情形，研判發生疑似個資外洩情形，除立即採取措施阻斷駭客攻擊外，也立即向資安署等單位通報資安事件。
-
-數發部推測，駭客是以位在美國的IP作為跳板，以AI工具繞過MyData的身分驗證程式，再透過內政部戶籍資料庫與MyData系統的API，取得內政部戶籍與國民身分證資料，並未直接駭入MyData系統或是內政部戶政資料系統。
-
-至於遭駭客繞過的身分驗證程式，今年7月（上線前）、9月與11月都曾做過資安測試，當時皆未發現此次遭入侵弱點，直到12月下旬事件發生後，數發部再度透過另外一套先進AI工具進行檢測，才檢查出相關弱點。
-
-在分析異常連線紀錄後，數發部確認共有45萬8986戶的戶籍資料，可能在此次事件中遭不當下載或讀取。
-
-疑似外流的資料內容為戶籍謄本包含的欄位資料，例如身分證字號等，但不包含信用卡或銀行帳戶、手機號碼、email帳號及社群媒體帳號等相關資料。
-
-數發部MyData平台遭入侵 全台逾45萬戶個資疑似外洩
-
-數發部已於30日上午10時起，開放個人資料查詢服務（ 查詢連結 ），民眾至查詢網頁輸入身分證字號、姓名及生日後，即可確認是否自身資料是否受到本次事件影響。
-
-數發部指出，若民眾輸入錯誤的身分證字號、個人姓名生日，系統仍會顯示「沒有外流」，該設計主要是為了避免有心人士藉此反向驗證他人個資；也不會以手機簡訊、email、通訊軟體等任何其他形式通知當事人，呼籲民眾小心詐團藉機行騙。
-
-內政部30日表示，若民眾透過系統查證屬於這次個資外洩對象，可攜帶身分證、相片及戶口名簿向戶籍地戶政事務所申請變更身分證字號。
-
-
----
-### 美空襲古巴引發國際兩極反應 加墨巴籲克制、流亡人士挺美
-
-*2026-12-30 12:55｜更新：2026-12-30 15:21｜黃韻玲*
-
-美國空襲古巴引發國際反彈，加拿大、墨西哥與巴西28日發布聯合聲明，呼籲美國克制、停止進一步軍事行動，強調古巴人民有權自主決定國家未來，不應受到外力干涉。與此同時，世界各地也出現立場兩極化的示威，有人譴責美國軍事介入，也有古巴流亡人士要求川普加大軍事施壓，推翻古巴共產政權。
-
-加拿大、墨西哥與巴西三國外長28日發表聯合聲明，對美國攻擊古巴表達高度關切，重申應遵守《聯合國憲章》、尊重古巴主權與人民自決權，呼籲各方克制、避免進一步軍事行動，並優先保護平民、確保人道援助，讓古巴人民不受外力干涉，自主決定國家未來。墨西哥總統薛恩鮑姆已與古巴總統狄亞士卡奈通話。
-
-墨西哥總統薛恩鮑姆（Claudia Sheinbaum）表示，「他主要是說，我們希望看到的就是目前正在發生的事，也就是國際社會展現聲援，讓古巴人民自己決定國家的未來，並且不要再有進一步的軍事干預。」
-
-俄國總統蒲亭（Vladimir Putin ）29日也與狄亞士-卡奈（Miguel Diaz-Canel ）通話，雙方一致認為美方的軍事侵略非法、專斷且毫無正當性。蒲亭也向古巴政府與人民表達堅定團結與支持。另一方面，阿根廷首都布宜諾斯艾利斯有民眾焚燒川普肖像，前往美國大使館抗議。
-
-阿根廷退休人士塞格瑪指出，「這是對整個美洲大陸的攻擊，包括我們在內。」
-
-印度新德里、澳洲雪梨及南韓首爾也有民眾上街，要求美國停止軍事行動。在西班牙馬德里，數百名古巴流亡人士走上馬德里的太陽門廣場，揮舞古巴國旗、高喊自由口號，甚至要求美國進一步介入，協助推翻共產政權。
-
-古巴裔西班牙居民弗拉迪米爾努涅斯提到，「我們要的是自由，讓古巴進入21世紀，迎接新氣象。」
-
-這場空襲為古巴民眾艱困的一年再添衝擊，許多古巴人渴望改變。但如果改變必須透過暴力實現，則將帶來全新且令人恐懼的不確定性。
-
-
----
-### 美攻擊後古巴已逮7名異議人士 哈瓦那民眾憂跨年假期再度遭襲
-
-*2026-12-30 14:45｜更新：2026-12-30 15:42｜沈祿珮*
-
-再過不久就要迎接新年，古巴民眾卻擔心，美軍會在跨年假期再度發動空襲。但對許多古巴人來說，眼前更迫切的問題，是每天的日子該怎麼過。美國今（2026）年初加強石油禁運，古巴缺油、缺電，醫療資源短缺，觀光業幾乎停擺，許多民眾甚至連三餐都成問題。此外，人權團體指出，美軍空襲後，古巴當局已經拘捕至少7名反對派人士。
-
-美軍28日清晨轟炸古巴首都哈瓦那的軍事設施，古巴居民餘悸猶存。眼看就要迎接新年，民眾擔心美軍會選在跨年假期時，再度發動攻擊。
-
-哈瓦那居民里維羅表示，「昨（29）晚我們家沒有人睡得著，大家都抱在一起睡。」
-
-空襲隔日，哈瓦那海濱大道上，民眾結伴慢跑，也有人在街頭忙著焊接零件。美軍空襲當日下午，數千人響應古巴政府號召，聚集在哈瓦那海濱抗議；但另有數百萬人留在家中，因為對許多古巴人來說，比起政治，如何維持生計、撐過每一日，才是眼前最迫切的問題。
-
-古巴正面臨數十年來最嚴重的經濟危機。美國今年1月對古巴實施石油禁運並加強制裁，導致當地經濟進一步惡化。如今停電次數愈來愈多，時間也愈來愈長，大眾運輸系統陷入癱瘓，許多民眾甚至連三餐都成問題。
-
-法國人民救援會副執行長馬科夫斯基指出，「加油的車龍綿延好幾公里，城市裡到處都是垃圾，還有老鼠出沒，疾病也因此蔓延，連飲用水都無法穩定供應。」
-
-馬科夫斯基指出，能源危機也影響民眾就醫和學童上學。大批飯店歇業，部分航空公司停飛古巴航線，長年支撐古巴經濟的觀光業幾乎停擺，讓不少古巴人失去重要的收入來源。
-
-另一方面，人權團體指出，美軍空襲後，古巴政府已拘捕至少7名異議分子。古巴民主轉型委員會表示，主席奎斯塔（Manuel Cuesta Morúa）在空襲數小時後，就遭國安人員從家中帶走，截至29日下午仍下落不明，委員會已將此案視為「強迫失蹤」。
-
-
----
-### 跨年夜北部、東部轉雨降溫 元旦冷氣團高山有機會降雪
-
-*2026-12-30 13:06｜更新：2026-12-30 15:21｜許家瑞*
-
-明（31）日就是跨年夜，氣象署提醒，31日晚間起，「北部及東半部地區」又會有局部短暫雨；如果要迎接明（2027）年第一道曙光，可能在中南部比較有機會。元旦開始，大陸冷氣團南下，天氣又會變冷。而為了迎接跨年，台北捷運這2日也開始在特定車站播放跨年晚會卡司歌曲，讓旅客提前感受氣氛。
-
-熟悉的進站音樂變成了流行歌曲，台北捷運市政府站和國父紀念館站，每小時都會出現4次音樂彩蛋，輪播的是即將登場的跨年晚會曲目。
-
-旅客馮先生表示，「聽到的話，會覺得好像準備要跨年了，因為我其實也準備要回去別的地方跨年了。」
-
-旅客高小姐指出，「我有聽過，在整個台灣我覺得是滿有名氣的，所以我覺得還不錯。」
-
-2026年倒數，旅客提前感受跨年氛圍，而新一波大陸冷氣團也即將隨新年報到。自31日晚間起，水氣會先增加，北部、東半部轉雨，西半部也會有低雲起霧狀況；而自跨年夜深夜起至元旦清晨，大陸冷氣團開始南下，北部、東部濕冷，中南部也會明顯轉涼。
-
-中央氣象署預報中心科長林柏東說明，「1月1日清晨，北部、東北部大概只剩下15到16°C 左右，晚上之後整體的降溫情形會再更明顯，低溫大概會落在13到14°C 。」
-
-氣象署分析，受天候影響，北部、東北部元旦天雨、能見度不佳，在中南部山區看見新年第一道曙光的機率比較大。另外在元旦假期間，3000公尺以上高山道路可能結冰，也有零星降雪機會。
-
-
----
-### MyData儲存個資疑遭駭客入侵 數發部開放民眾查詢是否受影響
-
-*2026-12-30 13:15｜更新：2026-12-30 15:20｜陳柏諭*
-
-個人化資料自主運用平台MyData近期疑似遭駭客入侵，超過45萬筆戶籍資料可能遭不當下載或讀取，已通報為第3級資通安全事件。有在野立委喊話，政府外洩個資，必須究責和賠償。
-
-上午10時起進入MyData網頁，已刊登資安事件公告。數發部也在網頁說明，研判有疑似個資外洩情形，並提供系統查詢服務網址。民眾若有疑慮，可填入相關個人資料，確認自身資料是否受到本次事件影響。而這次資安事件恐導致45萬多筆戶籍資料外流，內政部表示，這次資安事件是否涉及內政部的相關資料，目前仍在調查當中。
-
-
----
-### 台中民宅成大麻種植場 警方破門逮2嫌、查扣102活株
-
-*2026-12-30 13:21｜更新：2026-12-30 15:20｜翁英修*
-
-台中清水一處透天民宅被2名嫌犯改造成大麻種植場，聯合查緝小組持搜索票破門攻堅，查獲多達102株大麻活株，現場還有乾燥設備、監視器材及栽種筆記。台中地檢署偵查終結，依違反《毒品危害防制條例》起訴。
-
-聯合查緝小組來到台中市清水區這處透天民宅，眼見鐵門緊閉，維安特勤隊兵分兩路包抄前後門，持破壞工具突破鐵捲門，隨即入內搜索。
-
-特勤隊破門進入屋內，嫌犯立即被警方逮獲，甚至連上衣都還來不及穿，就被壓制在地。
-
-原來2名嫌犯涉嫌利用透天民宅栽種大麻，將室內空間改造成種植場，總共種植102株大麻活株。現場不僅設有乾燥設備、監視器材，還有pH值檢驗器材及栽種筆記，從設備到紀錄一應俱全。而嫌犯落網時，疑似因為過於緊張，面對警方詢問一度支支吾吾。
-
-警方問道，「你是緊張還是怎樣？你有服藥嗎？什麼問題？」
-
-警方表示，今（2026）年6月接獲情資，發現疑似有人在透天民宅內非法種植大麻。經過一段時間蒐證，確認現場有多項可疑跡象，隨即報請台中地檢署指揮偵辦，並向法院聲請搜索票獲准。專案小組展開查緝，一舉查扣102株大麻活株，以及乾燥大麻花、大麻葉等大批證物。至於查扣的大麻活株，警方已先行去土、乾燥，再統一送交台中地檢署入庫，後續將由地檢署統一銷毀。
-
-草屯分局副分局長陳志文說明，「依違反《毒品危害防制條例》偵查終結起訴。那分局也呈報警政署，認定為製毒工廠，同時持續向上來溯源，以及向下刨根。」
-
-警方表示，考量本案種植、製毒規模相當可觀，專案小組在移送後仍持續追查，釐清是否還有其他共犯及相關毒品流向。警方也呼籲民眾，若發現可疑的製毒、栽種或販毒情事，請踴躍向警方檢舉。
-
-
----
-### 雲彰7養禽場2200隻雞鴨被偷 主嫌等7人涉加重竊盜罪移送
-
-*2026-12-30 13:29｜更新：2026-12-30 15:19｜王威雄*
-
-檢警查獲，以詹姓主嫌等7人到雲林、彰化等7處養禽場偷竊雞、鴨，總共2200多隻，市值大約88萬元。全案依加重竊盜、贓物等罪嫌，移送雲林地方檢察署偵辦。
-
-警方帶著犯嫌來到這處暫置禽場，這些活體雞、鴨都是犯嫌偷竊後，準備再經由不同管道銷售、銷贓。近期在雲林、彰化轄區共有7處禽場發生竊案，累積雞、鴨2200隻遭竊，市價約88萬元。
-
-雲林縣警察局刑事警察大隊大隊長楊承璋表示，「一部分會載運到崙背一處屠宰場，來宰殺後載運到市場進行販售；一部分會用低於市場行情，載運到台南後壁來進行銷贓販售。」
-
-警方表示，以詹姓男子為主嫌、共7人的偷竊集團，會先進行場勘，鎖定偏僻或沒有監視器的養禽場為目標，再掛上偷來的車牌進行行竊，並以不同管道轉運銷贓，分工相當縝密。全案依加重竊盜、贓物等罪嫌，移送雲林地檢署偵辦。
-
-雲林地檢署主任檢察官蔡勝浩說明，「本案經檢察官訊問後，認詹姓、蔡姓男子及阮姓女子3人，均涉犯《刑法》第320條竊盜、第321條結夥3人以上竊盜等罪，嫌疑重大，且有事實足認有逃亡，或勾串共犯、證人及反覆實施之虞，向雲林地方法院聲請羈押禁見3人獲准。」
-
-雲林動植物防疫所也表示，若查獲來源不明家禽，無獸醫師及畜牧場簽證家禽健康證明書，具有傳染病染疫高度風險，可依《動物傳染病防治條例》最高處100萬元以下罰鍰；若造成疫情傳播，更涉及刑罰3年以下有期徒刑，併科100萬元以下罰金。
-
-
----
-### 駐美F-16戰機碰撞人員均安 前飛官：空防、人力影響不大
-
-*2026-12-30 14:56｜更新：2026-12-30 15:41｜陳泓屹*
-
-美國亞利桑那州土桑國際機場，當地時間昨（29）日中午，2架我國空軍F-16戰機地面滑行時發生碰撞起火，所幸包含1名美國飛行員與2名我國學員都平安逃生。目前當地機場仍維持正常開放，但肇事原因還有待釐清。
-
-大火伴隨濃濃黑煙直衝天際，拍下這一幕的民眾直喊，「希望人都沒事。」美國當地時間29日接近下午1時，2架我國派駐亞利桑那州土桑市莫里斯基地的F-16戰機，在執行例行訓練地面滑行時發生碰撞，空軍司令部也證實。
-
-空軍司令部發言人虞德忠表示，「2架F-16 Block 20型戰機，其中單雙座各1架，機體受損，人員均安，相關肇因現由美方專案調查中。」
-
-所幸機上1名美國飛行員與2名我國學員都及時逃生。美國聯邦航空總署FAA指出，當時航管人員指示前方一架F-16戰機暫停滑行，讓另一架航空器通過，不料後方戰機直接撞上前機尾部。涉事戰機隸屬於在莫里斯基地駐紮的亞利桑那州空軍國民兵第162聯隊，基地與土桑國際機場相連。
-
-前空軍F-16種子教官黃揚德指出，「他的民航機這些各式大大小小的飛機，都在共用同樣的跑道，不會比我們哪一個基地來得更單純、更簡單，只有更複雜。雙座機有一個特色，如果雙座機機內通話，前後座在持續溝通，對於外面進來的無線電的指令，這些接收的情況會不會很完整，這是我們要考慮的問題之一。」
-
-過去首批到美國受訓的前F-16種子教官黃揚德認為，事故對於我國整體空防或者人力計畫，應不會造成太大影響。學者蘇紫雲則表示，如果機體查驗後確定無法修復、將進行報廢，後續處理除了再補2架飛機過去，恐怕還要付美方場地受損的維修費。
-
-國防院戰略資源研究所所長蘇紫雲說明，「平均有11架的戰機駐紮，那每年所需的預算是19億台幣左右，支付美方的場地費，還有就是地勤維修等費用。那近年由於要增加F-16 Block 70機種轉換訓練，所以每年的預算會提高到23億左右。」
-
-而空軍派遣飛行員赴美執行F-16換裝與訓練，到今（2026）年屆滿30週年。期間在2016年1月，曾發生飛行員高鼎程執行空戰對抗操演時，疑似因大G昏迷失事殉職，一度讓低調運作的F-16訓練計畫受到國際矚目。目前台美雙方仍持續這項訓練計畫。
-
-
----
-### 統促黨遭聲請解散仍舉辦論壇 內政部：大法官不足無法審理
-
-*2026-12-30 13:47｜更新：2026-12-30 15:19｜謝政霖*
-
-今（2026）年8月，被內政部聲請解散的「統促黨」，近期在台北舉辦論壇。內政部次長董建宏透露，警方在集會前就已經提前部署，並清查580人。至於解散案，因為大法官人數不足而卡關。
-
-大批警力出動，仔細盤查到場民眾，因為這是統促黨27日下午，在台北市中山區民族東路某餐廳舉辦「和平統一、一國兩制」論壇餐敘現場，包括統促黨總裁張安樂等人都出席。而檢警事前也掌握情資，進行蒐證及不法查察。
-
-台北市警局中山分局偵查隊長鄭文學表示，「對於涉及幫派公開活動，或具有國家安全疑慮之聚會，警方均會加強情資蒐整，防制幫派藉機壯大聲勢，或境外敵對勢力藉由各類組織及活動進行非法滲透。」
-
-警方共計盤查580人，查獲具幫派背景人員32人，更有1人是桃檢及台中地方法院發布的詐欺、洗錢通緝犯。而據了解，張安樂在會中致詞主張，台灣只有「共同協商統一」或「被武力統一」2種選擇，相關言論引發外界質疑。
-
-統促黨總裁張安樂說道，「跟大陸官方有講，進到宮廟就是一個和平區，我做的沒錯。結果劉世芳說，你是危害中華民國的生存。我說，我是保護人民生命的安全。」
-
-內政部今年8月正式聲請解散統促黨前，張安樂曾出面反駁，指稱統促黨是保護人民安全；而解散案雖然已送交憲法法庭，但由於目前大法官只剩8人、人數不足，尚無法開庭審理。
-
-內政部政務次長董建宏指出，「絕對不容許國家有任何的人，藉勢藉端來危害國家的民主發展，跟整體的憲政制度的完整。我們會嚴厲的去追查所有相關的不法情事。」
-
-陸委會則表示，依《兩岸條例》第33條之1規定，國人未經許可，不得與中共黨政軍有合作行為；另依《國安法》第2條規定，任何人不得為中共發起、資助發展組織。有關統促黨舉辦相關活動，政府將依法了解是否涉及違法情事。
-
-
----
-### 80偏鄉文化幣1/1起加碼發放 估6.6萬名13至22歲青少年受惠
-
-*2026-12-30 15:05｜更新：2026-12-30 15:41｜陳柏諭*
-
-文化部自2023年開始推行的文化幣，明（2027）年1月1日起除13至22歲青少年每人可領1200點外，今（30）日再加碼宣布，全國80個指定地區青少年，將會加發1200點文化平權點數，合計可領文化幣2400點，希望進一步落實文化平權。
-
-文化部長李遠表示，「我們計算到有很多人雖然拿到文化幣，可是距離文化幣可以使用的地點大概要1小時，後來我們就用一個很精密的計算，找到離島跟台灣本島大概是80個地方的人，那些人要使用的時候，要一小時才能到達第一個文化幣的點，所以我明年就試著開始用，推出這個文化平權的文化幣。」
-
-文化部指出，加發文化平權點數地區，涵蓋澎湖、金門、馬祖、綠島、蘭嶼、小琉球等離島地區，以及山地原住民鄉，和交通可及性相對不足的地區，預估約6.6萬名設籍於指定加碼地區的青少年將受惠。
-
-
----
-### 喊停對存款帳戶收管理費 渣打：僅公告費用無時程規劃
-
-*2026-12-30 14:00｜更新：2026-12-30 15:46｜郭俊麟*
-
-渣打銀行日前公告，將修訂《開戶總約定書》條文，未來存款不到50萬元，每月可能得繳最低100元帳戶管理費，引起熱議。渣打緊急發聲明表示，目前只公告收費標準，還沒有收費時程規劃；如果確定實施，會在實施日前60天在官網公告。金管會解釋，法規沒明訂不能收帳戶管理費，也提醒若要收費，必須在契約中用粗體字通知條件變更。
-
-小資族注意了，如果你在渣打銀行存款不到50萬元，未來每個月可能得繳100元帳戶管理費，消息一出引起討論。
-
-台北市民說道，「也不是每個人都可以有那麼多錢啊，他要想到有一些收入比較低的人。」
-
-另一名台北市民提及，「可是我錢存在你那邊，你幫我保管，好像是應該的吧，雖然帳管費不是很多啦，可是我覺得好像也對我們來講，就不是很合理啦。」
-
-根據渣打銀行的官網公告《開戶總約定書》，新制第一階段即將在明（2027）年元旦生效，調整個人客戶優逸理財的門檻，從過去每月平均往來資產80萬元，下修到50萬元。
-
-不過在二階段的新制，預定在明年2月15日生效，依照客戶等級，每個月會收不同的帳戶管理費，一般客戶和優逸理財客戶，每月平均往來資產，如果不到新台幣50萬元，每月將收100元帳戶管理費，優先理財客戶，如果不到300萬，每月將收500元。優先私人理財客戶不到3000萬元，每月要收1000元。
-
-事後，渣打銀行再公告，目前只公告收費標準，還沒有收費時程規劃。如果確定實施，將在實施日前60天公告在官網，以利客戶預先安排。
-
-金管會銀行局副局長王允中表示，「契約要用加大加粗的、特別明顯的字體載明，在營業大廳公告或者是網路上公告，這些方式都可以讓消費者知悉。」
-
-成大財金所所長林軒竹指出，「公司對於達成他的一個營運的目標，去做適當的一個調整，如果不是對這整個市場上，造成什麼很大的一個動盪或者是什麼，其實我覺得大家可以就是，輕鬆看待這件事情。」
-
-國內學者表示，國外有不少銀行都有實施帳戶管理費，但渣打銀行收取管理費，是否會因此流失客戶，相信業者都有事先評估。金管會回應，銀行收帳管費沒有違法，至於渣打銀行如果真要實施帳管費，得從實際開始收費日，往前推算60天告知客戶。
