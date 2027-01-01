@@ -1,3 +1,153 @@
+### เชิญธงชาติขึ้นสู่ยอดเสา ปธน.ไล่ชิงเต๋ออวยพรปีใหม่
+
+*2027-01-01 17:15｜กฤษณัย ไสยประภาสน์*
+
+วันแรกของปี 2570 ประธานาธิบดีไล่ ชิงเต๋อ กล่าวสุนทรพจน์วันปีใหม่ ย้ำแนวคิด “ปกป้องสันติภาพด้วยศักยภาพ ดูแลประชาชนด้วยความมั่งคั่ง” พร้อมรายงานภาพรวมผลงานด้านเศรษฐกิจในรอบปีที่ผ่านมา และตอกย้ำความพร้อมในการเจรจาแลกเปลี่ยน ควบคู่กับการปกป้องอธิปไตยของชาติ ขณะที่พิธีเชิญธงชาติหน้าทำเนียบประธานาธิบดีช่วงเช้าที่ผ่านมา แม้จะมีฝนตกโปรยปราย แต่มีประชาชนเข้าร่วมอย่างคับคั่ง
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306725%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+อากาศค่อนข้างหนาวเย็นแถมด้วยฝนปรอย ๆ แต่ไม่อาจดับความเร่าร้อนร่วมพิธีเชิญธงชาติขึ้นสู่ยอดเสาที่ลานหน้าทำเนียบประธานาธิบดีได้
+
+เสียงเพลงประสานขบวนเกียรติยศแปรขบวนของ สห. อย่างพร้อมเพรียง จากนั้น ปธน.ไล่ชิงเต๋อได้กล่าวอวยพรปีใหม่ และกำหนด 6 ทิศทางพัฒนาประเทศ ย้ำว่า จีดีพีปีที่แล้วของไต้หวันโตถึง 13.28% การส่งออกทะลุยอด 9 แสนล้านยูเอส ทุบสถิติที่เคยมีมา และยังได้ตอบโต้คำกล่าวของทรัมป์ “ไต้หวันก็คือจีน” ว่า ไม่ตรงกับข้อเท็จจริง
+
+==ประธานาธิบดีไล่ชิงเต๋อ== สาธารณรัฐจีนกับสาธารณรัฐประชาชนจีนไม่ได้ขึ้นต่อกัน การผลิตในไต้หวันกับการผลิตในจีน แตกต่างกันโดยสิ้นเชิง อย่าได้เอาไปปะปนให้เกิดความสับสนโดยเด็ดขาด
+
+เมื่อกล่าวถึงช่องแคบไต้หวัน ปธน.ไล่ฯ ย้ำว่า ยินดีติดต่อแลกเปลี่ยนอย่งเสมอภาค มีศักดิ์ศรี และเป็นขั้นเป็นตอน แต่ก็ย้ำว่า การปะทะกันกับจีนบริเวณพื้นที่สีเทาได้ขยายสู่น่านน้ำฝั่งตะวันออกของไต้หวัน
+
+==ประธานาธิบดีไล่ชิงเต๋อ== ภัยคุกคามไต้หวันจากจีน ได้พัฒนาจากทางอากาศและทางน้ำในช่วงที่ผ่านมา สู่ใต้น้ำและขยายสู่ทะเลไกล กลายเป็นการเผชิญหน้าแบบสามมิติและเป็นประจำ เราเชื่อมั่นว่าเรามีความสามารถพอ ที่จะปกป้องอธิปไตยและความปลอดภัยของประเทศชาติ
+
+ผู้นำรัฐบาลและฝ่ายค้านที่เข้าร่วมพิธีเชิญธงชาติหน้าทำเนียบ ปธน. ต่างเรียกร้องให้ทั้งสองฝ่ายยุติความเป็นปฏิปักษ์ทางการเมืองระหว่างกัน กลายเป็นประเด็นร้อนที่ทุกฝ่ายในไต้หวันจับตาเป็นพิเศษ
+
+
+---
+### นทท. นับหมื่นแห่ชมแสงแรกของปีที่อาลีซาน
+
+*2027-01-01 17:14｜จารุวรรณ สุทธิธนกูล*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306724%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+นักท่องเที่ยวนับหมื่นแห่ชมแสงแรกของปีที่อุทยานแห่งชาติอาลีซาน เมืองเจียอี้ ซึ่งในปีนี้สภาพอากาศเป็นใจ เวลาประมาณ 07:00 น. ฟ้าเริ่มเปิด แสงแรกโผล่พ้นเทือกเขาอวี้ซาน เปิดฉากปี 2570 อย่างงดงาม
+
+เวลา 07:03 น. แสงแรกของปีโผล่พ้นเทือกเขาอวี้ซาน นักท่องเที่ยวกว่าหมื่นคนที่ปักหลักรออยู่บนเขาอาลีซานร่วมกันต้อนรับแสงแรกของปี 2570 เช้าวันนี้ (1 ม.ค. 70) ที่อุทยานแห่งชาติอาลีซาน เมืองเจียอี้ สภาพอากาศเป็นใจ ทำให้นักท่องเที่ยวได้ดื่มด่ำกับเสียงดนตรีพร้อมชมพระอาทิตย์ขึ้น บนยอดเขาเหนือระดับน้ำทะเลกว่า 2,000 เมตร นับเป็นครั้งแรกในรอบ 5 ปี ที่นักท่องเที่ยวได้เห็นแสงแรกอย่างเต็มตา
+
+
+---
+### ทารกเกิดใหม่ต้อนรับปีใหม่ วิตกปีที่ผ่านมามีไม่ถึงแสน
+
+*2027-01-01 17:14｜กฤษณัย ไสยประภาสน์*
+
+โรงพยาบาลหลายแห่งทั่วไต้หวันทำคลอดต้อนรับทารกแรกเกิดวันขึ้นปีใหม่ อย่างไรก็ตาม ภาพรวมจำนวนทารกแรกเกิดของไต้หวันยังคงลดลงต่อเนื่อง สูตินรีแพทย์หวั่นยอดเกิดตลอดทั้งปี 2569 อาจต่ำกว่า 100,000 คน
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306723%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+ยืนมองลูกชายที่หน้าห้องเด็กทารก คุณกัวฯ วัย 40 ดีใจจนออกนอกหน้า เขาแต่งงานมานานกว่า 10 ปี กว่าจะได้ลูกในวันนี้ ตอนแรกเกือบหมดหวังแล้ว แต่สุดท้ายภรรยาก็ตั้งครรภ์ เดิมจะคลอดปลายเดือน ม.ค. แต่ลืมตาดูโลกในวันปีใหม่ตอนเช้าเจ็ดโมงครึ่ง กลายเป็นเด็กวันปีใหม่
+
+โรงพยาบาลต่าง ๆ ในไต้หวันต้อนรับทารกปีใหม่ 2027 แต่ภาพรวมจำนวนทารกเกิดใหม่ในไต้หวันลดลงอย่างต่อเนื่อง จนถึงสิ้นเดือน พ.ย. ปีที่แล้ว มีทารกเกิดใหม่เพียง 8.5 แสนคน ลดลง 50% จากในช่วงเดียวกันของปีก่อนหน้า และ “เกิดน้อยกว่าตาย” ต่อเนื่องเป็นเดือนที่ 71 หมอสูตินรีวิตกว่า ปีที่แล้วอาจมีเด็กเกิดใหม่ไม่ถึงแสน
+
+==หมอไช่เคอซิน// แผนกสูตินรี โรงพยาบาลแอดแวนทิสต์== คิดว่าสาเหตุมีอยู่อย่างหลากหลาย ไม่ใช่มาจากเหตุเดียวล้วน ๆ อย่างเช่น สภาพแวดล้อมโดยรวมหรือเงินเดือน หรือเป็นเพราะสตรีต้องการคุ้มครองผลประโยชน์ของตนเอง
+
+แนวโน้มการแต่งงานและมีบุตรช้า ทำให้คุณหมอบอกตรง ๆ ว่า ตอนนี้พบผู้ตั้งครรภ์อายุค่อนข้างสูงเป็นเรื่องปกติ สถิติของกระทรวงสาธารณสุขพบว่า ในปี 2025 สตรีตั้งครรภ์วัย 35 ปีขึ้นไปมีสัดส่วนสูงถึง 33.51% และเพื่อลดโอกาสของความบกพร่องทางพันธุกรรม คุณหมอแนะนำว่าควรตั้งครรภ์ก่อนวัย 34 ปี ซึ่งมีโอกาสตั้งครรภ์ค่อข้างสูง
+
+
+---
+### คนนับแสนต่อแถวรอรับเหรียญนำโชคที่วัดจื่อหนานกงในวันขึ้นปีใหม่
+
+*2027-01-01 17:14｜จารุวรรณ สุทธิธนกูล*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306722%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+เช้าวันนี้ (1 ม.ค. 70) ที่วัดจื่อหนานกง เมืองหนานโถว มีประชาชนกว่า 100,000 คน มารอต่อแถวยาวเกิน 7 กิโลเมตร เพื่อรับเหรียญนำโชคปีมะแม เสริมสิริมงคล
+
+คนนับแสนแห่รอรับเหรียญนำโชคที่วัดจื่อหนานกง แถวยาวเกิน 7 กม.
+
+หน้าวัดจื่อหนานกง ตำบลจู๋ซาน เมืองหนานโถว มีประชาชนมารอต่อแถวยาวเหยียดตั้งแต่เช้า เพื่อรอรับเหรียญนำโชคปีมะแม โดยทางวัดเห็นว่าอากาศหนาวและมีผู้มารอจำนวนมาก จึงเริ่มแจกก่อนกำหนด เบื้องต้นประเมินว่าปีนี้มีผู้มารอต่อแถวทะลุแสนคน หางแถวยาวกว่า 7 กิโลเมตร คุณจางจากเมืองจางฮั่ว ที่มาปักหลักรอตั้งแต่ตี 5 ของเมื่อวาน คว้าคิวแรกต่อเนื่องเป็นปีที่ 2
+
+
+---
+### Kembang api tahun baru berlangsung meriah, Taiwan hitung mundur sambut 2027
+
+*2027-01-01 17:09｜Diana Lee*
+
+Seluruh dunia menyambut tahun baru, mulai dari pertunjukan kembang api berdurasi terpanjang selama sejarah di Hong Kong dan atraksi cahaya drone yang memukau di Bangkok, hingga hiburan kembang api spektakuler di gedung Taipei 101 di Taiwan!
+
+Pesta kembang api malam tahun baru di Taipei 101 berlangsung meriah. Cahaya warna-warni menghiasi langit malam, pertunjukan diawali dengan tema "Berlayar Menuju Masa Depan". Meski gerimis mengguyur malam pergantian tahun, Distrik Xinyi, Taipei, tetap dipadati 120 ribu orang. Kembang api berdurasi enam menit ini menelan biaya NT$30 juta, memadukan musik dan kembang api dalam lima sesi bertema "Menerangi Masa Depan Bersama", dengan diva A-Lin sebagai konsultan musik utama, mengajak warga menyambut tahun baru di tengah kembang api dan melodi yang menyentuh.
+
+Band rock papan atas Jepang, FLOW, tampil sebagai penutup acara dengan membawakan lagu tema anime populer, dan menyanyikan sejumlah lagu klasik di penampilan perdananya di panggung tahun baru Taiwan. Sementara itu, konser "Hi Party 2027" di Kaohsiung yang digelar di pelataran Times Avenue menarik 320 ribu pengunjung.
+
+Konser malam tahun baru bertajuk "Berwisata ke Taiwan Timur" di Taitung berhasil menarik 100 ribu pengunjung. Grup musik populer Accusefive dan William Wei tampil selama 10 menit, bergantian membawakan lagu balada hingga rock yang membangkitkan nostalgia para penonton.
+
+Beralih ke Asia, Dermaga Victoria di Hong Kong menggelar acara malam tahun baru terbesar berdurasi 15 menit di perairan sepanjang 1,3 km, melibatkan 23 kapal untuk meluncurkan lebih dari 50.000 kembang api bercorak tiga dimensi, termasuk gambar bunga bauhinia dan burung merak dengan ekor terbuka.
+
+Acara tahun baru di Bangkok, Tailan terkonsentrasi di kawasan tepi sungai dan distrik komersial. Pusat perbelanjaan ICONSIAM di tepi Sungai Chao Phraya meluncurkan pertunjukan cahaya drone dan kembang api spektakuler, sementara atraksi kembang api berdurasi tujuh menit juga menerangi angkasa di atas bangunan bersejarah Candi Wat Arun.
+
+Dari Taiwan hingga Hong Kong dan Bangkok, seluruh dunia bersukacita menyongsong tahun baru 2027.
+
+
+---
+### Presiden Lai Ching-te sampaikan pidato upacara bendera di Kantor Kepresidenan
+
+*2027-01-01 17:08｜Diana Lee*
+
+Presiden Lai Ching-te menyampaikan pidato tahun baru bertajuk "menjaga perdamaian dan memastikan kesejahteraan rakyat". Selain meninjau kinerja ekonomi Taiwan tahun lalu, Lai juga menyatakan kesediaan untuk tetap menjalin komunikasi dengan Tiongkok dan memiliki keyakinan untuk mempertahankan kedaulatan negara. Sementara itu, upacara pengibaran bendera berlangsung di depan gedung kantor kepresidenan di bawah rintikan hujan gerimis pagi ini.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306720%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Cuaca dingin dan gerimis tak menyurutkan antusiasme warga untuk menghadiri upacara pengibaran bendera di depan Kantor Kepresidenan.
+
+Diiringi musik, formasi dan ketangkasan senjata, para prajurit tampil kompak. Selanjutnya, dalam pidato Tahun Baru, Presiden Lai memaparkan enam arah pembangunan nasional dan menyebutkan bahwa pertumbuhan ekonomi Taiwan tahun lalu mencapai 13,28%, ekspor menembus US$ 900 miliar, mencetak rekor tertinggi sepanjang sejarah. Menanggapi komentar Trump yang mengklaim bahwa "Taiwan adalah Tiongkok", Lai menegaskan hal tersebut tidak sesuai fakta.
+
+==Presiden Lai Ching-te== R.O.C. dan Republik Rakyat Tiongkok tidak saling tunduk satu sama lain Produk buatan Taiwan dan buatan Tiongkok sangat berbeda Keduanya tidak boleh dicampur aduk
+
+Terkait isu lintas selat, Lai menegaskan kembali bahwa ia bersedia menjalin komunikasi yang sehat dan tertib dengan Tiongkok atas dasar kesetaraan dan martabat, namun juga menyoroti bahwa konflik di zona abu-abu yang dilakukan Tiongkok terhadap Taiwan dewasa ini telah meluas hingga perairan timur.
+
+==Presiden Lai Ching-te== Ancaman Tiongkok terhadap Taiwan Memang telah berkembang dari yang semula hanya berada di udara Dan permukaan laut kini meluas hingga ke bawah air dan perairan lepas pantai Menjadi (ancaman) konkret yang berlangsung secara rutin Kami yakin dan mampu Melindungi kedaulatan dan keamanan nasional
+
+Partai yang berkuasa dan oposisi yang hadir di upacara tahun baru di Kantor Kepresidenan juga saling berseru sambil memberikan sinyal rekonsiliasi. Apakah kedua kubu benar-benar dapat mengatasi perbedaan politik pada tahun yang baru? Hal ini pun menjadi sorotan publik.
+
+
+---
+### Puluhan ribu warga padati Alishan guna menyongsong sinar fajar pertama 2027
+
+*2027-01-01 17:07｜Jonathan*
+
+Sejumlah pengunjung memadati area wisata Alishan di Chiayi untuk menyongsong fajar pertama tahun 2027. Cuaca subuh ini stabil, langit pun mulai terang pada pk. 07:00 pagi dan sinar mentari muncul dari balik puncak Gunung Yushan, menandai tibanya tahun baru.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306719%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Langit perlahan terang dan cahaya fajar pertama muncul dari balik puncak Gunung Yushan pada pk. 07:03 pagi. Puluhan ribu pengunjung yang berkumpul di dek observasi Zhushan di Alishan menyambut mentari pagi 2027 dengan penuh sukacita. Berkat kondisi cuaca stabil, para pengunjung dapat menikmati alunan musik sambil menyaksikan panorama matahari terbit di ketinggian lebih dari 2.000 meter, menandai pertama kalinya acara menyaksikan mentari terbit di Alishan berlangsung lancar dan mulus dalam lima tahun terakhir.
+
+
+---
+### Taiwan sambut bayi tahun baru, dokter: Angka natalitas 2026 tak sampai 100 ribu
+
+*2027-01-01 17:06｜Diana Lee*
+
+Rumah sakit di seluruh Taiwan menyambut sejumlah bayi tahun baru. Namun, seiring dengan merosotnya angka natalitas di Taiwan, kalangan medis menyampaikan bahwa jumlah bayi yang lahir sepanjang tahun 2026 dikhawatirkan tak mencapai 100.000 orang.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306718%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Sambil menatap putranya di depan ruang perawatan bayi, Bapak Kuo yang berusia 40 tahun tak mampu menyembunyikan rasa bahagianya. Pasutri ini sempat ingin menyerah setelah 10 tahun menanti momongan, namun tak diduga sang istri hamil secara alami tahun lalu. Melenceng lebih awal dari perkiraan semula pada akhir Januari 2027, bayi tersebut lahir normal pada pukul 07:30 pagi hari ini.
+
+Banyak rumah sakit menyambut kelahiran bayi pada 1 Januari 2027, namun angka natalitas di Taiwan terus merosot. Statistik Kementerian Dalam Negeri (MOI) menunjukkan, hingga akhir November 2026, jumlah bayi hanya sekitar 85.000 atau turun sekitar 50% dibanding periode yang sama tahun 2017, juga mencatat fenomena di mana angka mortalitas melampaui natalitas selama 71 bulan berturut-turut. Dokter kandungan menyampaikan angka natalitas sepanjang 2026 dikhawatirkan jatuh di bawah 100 ribu.
+
+==Dr. Tsai Ke-hsin // Dokter kandungan, Rumah Sakit Adventis, Taiwan== Menurut saya, penyebabnya sangat beragam Bukan hanya satu faktor saja Namun juga meliputi lingkungan atau gaji secara keseluruhan Atau kesadaran wanita dalam memperjuangkan hak (emansipasi) mereka sendiri
+
+Seiring tren menikah dan melahirkan di usia lebih matang, dokter mengakui tingginya usia ibu yang melahirkan sudah cukup umum di klinik. Berdasarkan data Ditjen Peningkatan Kesehatan (HPA) Kementerian Kesehatan dan Kesejahteraan (MOHW), proporsi ibu yang melahirkan pada usia 35 tahun ke atas mencapai 33,51% pada 2025. Guna mengurangi risiko komplikasi ibu dan bayi serta kelainan kromosom, dokter mengimbau wanita yang punya anak agar merencanakan kehamilan sebelum usia 34 tahun, untuk meningkatkan peluang hamil.
+
+
+---
+### Kuil Zinan bagikan koin keberuntungan, 100.000 warga antre di tengah suhu dingin
+
+*2027-01-01 17:06｜Jonathan*
+
+Sebanyak 100.000 orang memadati Kuil Zinan di Nantou pada hari pertama 2027. Warga rela mengantre sepanjang 7 km demi mendapatkan koin keberuntungan yang diharapkan dapat membawa nasib baik pada Tahun Kambing ini.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306717%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Antrean sepanjang 7 km muncul di depan Kuil Zinan, Nantou. Suhu dingin tak menyurutkan minat ratusan ribu warga untuk memperoleh koin keberuntungan Tahun Kambing. Mempertimbangkan cuaca dingin dan pengunjung yang membludak, pihak penyelenggara memutuskan untuk membagikan koin lebih awal. Posisi terdepan ditempati oleh Bapak Chang dari Changhua yang telah tiba sejak pk 05:00 subuh pada hari sebelumnya, yang berarti ia telah menunggu selama sehari penuh. Menariknya, ini adalah tahun kedua di mana ia berhasil menempati posisi pertama dalam antrean.
+
+
+---
 ### 總統元旦肯定台灣經濟成長 強調台灣、中國製造勿混為一談
 
 *2027-01-01 13:17｜更新：2027-01-01 17:09｜彭耀祖*
@@ -190,17 +340,17 @@
 
 
 ---
-### 污染疑慮成為選舉攻防焦點 賴指示移走水庫光電板
+### 民調顯示近4成民眾不安心 賴清德指示研究移走水庫光電板
 
-*2027-01-01 14:58｜更新：2027-01-01 15:02｜邱福財*
+*2027-01-01 14:58｜更新：2027-01-01 17:57｜邱福財*
 
-總統賴清德今（1）日的新年談話談到水庫光電板，這也成為九合一選舉最後攻防議題。他說已經指示行政院，研究把水庫光電板移到滯洪池或適合的地方。監督施政聯盟認為，民生水庫本來就不該裝設光電板；也有環保律師認為，這是在打壓綠能。
+總統賴清德今（1）日發表新年談話，談到水庫光電板成為九合一選舉最後攻防議題，表達遺憾，並指出，要避免杯弓蛇影效果，已經指示行政院要研究，把水庫光電板移到滯洪池或適合的地方。環團看法迥異，施政監督聯盟認為，民生水庫本來就不該裝設光電板，但環保律師卻認為、此舉在打壓綠能。
 
-烏山頭水庫裝設水域光電板，廣達11.5公頃，不過從清洗到光電板覆蓋水面，都出現污染水源的質疑聲浪，更在去（2026）年九合一地方選舉成了攻防。上午總統賴清德表示，雖然並無科學研究證明水庫光電板會污染水源，但民調顯示近40%民眾不安心，已指示研究移走水庫光電板。
-
-總統賴清德表示，「基於要避免杯弓蛇影的效果，我已經指示行政院應該要研究，把水庫上面的光電板移到滯洪池或適合的地方，讓民眾能夠安心。」
+烏山頭水庫裝設水域光電板，廣達11.5公頃，不過從清洗到光電板覆蓋水面，都出現污染水源的質疑聲浪，更在去（2026）年九合一地方選舉成了攻防。上午總統賴清德表示，雖然並無科學研究證明水庫光電板會污染水源，但民調顯示近4成民眾不安心，已指示研究移走水庫光電板。
 
 經濟部水利署副署長王藝峰說明，「我們會依照總統指示的方向來研議，如何來終止、提前來撤除契約。當然民生用水的水庫是最優先的。」
+
+台南市長陳亭妃則表示樂觀其成，希望行政院能盡快落實總統指示，也相信中央會有自己的配套方式。
 
 去年選前「七大太陽光電產業公協會」舉行記者會，澄清光電板絕無污染水庫水質，痛批抹黑者良心何在？而反核立場鮮明的環保律師詹順貴，認為總統此番言論恐怕是在屈從錯誤資訊、打壓再生能源，並否決蔡政府過去8年的政策方向。
 
@@ -236,27 +386,35 @@
 ---
 ### 總統府國防特展秀無人載具 國軍擬購1320艘無人艇
 
-*2027-01-01 15:29｜謝政霖*
+*2027-01-01 15:29｜更新：2027-01-01 17:22｜謝政霖*
 
-總統府元旦開放民眾參觀，今（2027）年還特別規劃台灣國防產業特展，聚集龍德、台船、雷虎科技等11家單位，現場展示無人機、無人艇，包括龍德展出「黑鯨」水下無人載具，漢翔則秀出偵打一體的黑翼X無人機。參觀民眾表達支持，肯定國防自主的重要性。
+總統府元旦開放民眾參觀，今（2027）年還特別規劃台灣國防產業特展，聚集龍德、台船、雷虎科技等11家單位，現場展示無人機、無人艇，包括龍德展出「黑鯨」水下無人載具，漢翔則秀出偵打一體的黑翼X無人機，董事長曹進平親自向賴總統介紹無人機性能，中科院則對外公開主動攔截無人機反制系統，參觀民眾表達支持國防展，肯定國防自主的重要性。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306704%2Fconversions%2FE2W3MfKbvLbSSlKMNvULvwVRsJDdnuZQ8O1sL7e5-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306733%2Fconversions%2FTFNi0CtnRzVrmucAZi7o0UhO5LDkMhmGGEudoXGM-cover_lg.webp&q=75"></div>
 
-總統賴清德仔細聆聽業者解說，關切國防自主。新年第一日，總統府開放國人參觀，也特別策劃台灣國防產業特展，匯集龍德造船、台船、雷虎科技、漢翔等11家單位，現場展示各式無人機、無人艇，民眾給予高度肯定。
+解說人員回答，「對，它的阻絕距離大概是30公里左右。」
+
+不只聽取無人機性能介紹，也主動發問，總統賴清德關切國防自主，新年第一天，總統府開放國人參觀，也特別策劃台灣國防產業特展，匯集龍德造船、台船、雷虎科技、漢翔等11家單位，現場展示各式無人機、無人艇，吸引民眾目光。
 
 民眾賴先生表示，「你如果靠那個用買的國外東西進來，那如果說人家不賣我，東西被人家堵住，那我們就沒得用，自主是一定要的。」
 
 民眾陳先生指出，「還是要有自主的研發能力，那國內很多廠商也都做這個應用。」
 
-漆黑船身、長度達9公尺，龍德造船打造的「黑鯨」水下無人載具，是展場焦點之一，可執行水下情報監測、反潛作戰、水雷反制；另外，龍德也同步展出「黑潮」無人艇。雷虎則加大力道布局無人載具，現場可見大型無人船USV 680，以及外觀吸睛的中型固定翼飛機。
+漆黑船身，長度達9公尺，這是龍德造船打造的「黑鯨」水下無人載具，可執行水下情報監測、反潛作戰、水雷反制。
 
-打造勇鷹高教機的漢翔也聚焦無人機發展，攜手成功大學打造黑翼X無人機，實現偵打一體，可搜索地面、海上目標，執行精準打擊，搶攻無人機訂單商機。
+龍德解說人員說明，「它的這個設計深潛深度是在300公尺左右。」
 
-解說人員說明，「它是有模組化的快拆設計，所以可以很快速的運輸組裝，然後再搭配它彈射架起飛跟攔截網回收。」
+雷虎近年加大布局無人載具，現場直擊中型固定翼飛機，特色是建造過程，可大幅縮短工時、降低成本；打造勇鷹高教機的漢翔，也聚焦無人機發展，漢翔董事長曹進平更親自向賴總統介紹，研發的黑翼X無人機，能實現偵打一體，可搜索地面、海上目標。
 
-中光電分別展示中程、長程無人機；至於中科院擺出勁蜂四型攻擊無人機，向國人展現台美共同研發成果。對於國軍規劃採購1320艘無人艇，首批先買120艘，有意參與投標的龍德、台船、雷虎等業者各自秀肌肉，互別苗頭意味濃厚。
+曹進平指出，「黑翼X無人機是由漢翔的團隊跟成功大學優秀團隊，合作開發的遊蕩式彈藥，是屬於自殺式攻擊無人機的一種。」
 
-台灣國防產業發展協會理事長吳明蔚補充，「越沒有外部依賴性的情況下，我們才能夠更自給自足、自立自強，所以沒錯，今（1）日不論說是如何做到整機都是台灣盡量自己製造，或是非紅這個供應鏈，都是符合這樣子需要。」
+中科院除了擺出勁蜂四型攻擊無人機，向國人展現台美共同研發成果，也公開主動攔截無人機反制系統，將無人機防禦半徑從原本5公里提高到50公里；至於台船展示國造潛艦海鯤號的模型，也向國人說明海測進度。
+
+台船解說人員表示，「海鯤號軍艦現在進度已進入深水潛航，相信我們台船的造艦團隊會堅持品質跟安全，達到交艦的目的。」
+
+對於國軍規劃採購1320艘無人艇，首批先買120艘，有意參與投標的龍德、台船、雷虎等業者，在國防展各自秀肌肉，互別苗頭意味濃厚。
+
+台灣國防產業發展協會理事長吳明蔚補充，「越沒有外部依賴性的情況下，我們才能夠更自給自足、自立自強，所以沒錯，今天不論說是如何做到整機都是台灣盡量自己製造，或是非紅這個供應鏈，都是符合這樣子需要。」
 
 台海情勢嚴峻，凸顯國防自主的重要性。吳明蔚表示，台灣擁有AI、資安、智慧製造優勢，現階段如何落實MIT、建立非紅供應鏈，是國內業者致力達成的目標。
 
@@ -2517,201 +2675,3 @@ ABC指出，這場購物糾紛正反映了社群平台的「憤怒經濟」。
 美國遊客說，「我在美國就有聽過Hygge的概念，在美國一切都很快速，所以我們想來丹麥體會看看。」
 
 在「全球幸福指數」中，丹麥幾乎每年都榮登前三名。也有研究機構將丹麥首都哥本哈根評選為全球最幸福的城市。或許對於丹麥人來說，幸福從來不必耗費巨資，而是好好享受生活中簡單又溫馨的時刻。
-
-
----
-### 疑用AI駭入西班牙交通局 警方逮1男不排除涉案其他網攻
-
-*2026-12-30 21:43｜更新：2026-12-30 21:57｜翁如玫*
-
-西班牙警方宣布破獲一起利用AI發動的網路攻擊，對象是國家交通總局的網站和APP，目前已經逮捕到一名男子。
-
-調查人員發現這名男子使用的AI工具能夠把網路攻擊的多個階段自動化，並且同時執行多項操作。國家交通總局曾經在21日遭到網攻，導致車輛登記、過戶等行政程序大受影響，警方更不排除嫌犯跟最近幾週其他公部門和企業遭到的網攻有關。
-
-
----
-### 科學家仰賴破冰船度過海冰 冰區引水人靠衛星「精準開道」
-
-*2026-12-30 20:10｜更新：2026-12-30 21:50｜游沛駿*
-
-有不少科學考察站位在冰天雪地的南極，而要幫裡面的科學家補充物資，必須仰賴破冰船通過厚厚的海冰。但是一趟旅程來回要花上兩週的時間，還必須先找出合適的路線，避免受困，任務相當艱鉅。
-
-放眼望去，只見海冰一望無際。這艘法國海軍的破冰船，目前正經過南極東部，準備為科學考察站運送物資。只不過，這趟旅程異常艱辛，不但來回一趟就長達5千公里、耗時兩週，更必須在冰區小心前進，以免受困。
-
-冰區引水人羅宏說，「在通過浮冰層時，目標是盡可能減少衝擊，雖說這是破冰船，但是能突破的冰層厚度還是有限，所以要試圖繞開 待在開放海域上，我們要找到所謂的河道。」
-
-但是茫茫冰海，要找到通道談何容易。因此就需要「冰區引水人」事先比對衛星照片，規劃容易通過的路線，為船長提供意見。
-
-羅宏指出，「我們會事先提供建議，這稱為戰略階段，我們會先分析手上所有資訊，包含冰的影像、雷達和光學影像，來決定進入冰層的最佳位置。」
-
-由於海冰隨時在移動，事先分析的影像和現場總是有差距。有時候碰到厚重的冰山擋路，就必須派出無人機勘查新路線，加上船長的經驗，隨機應變。
-
-由於考察站的停泊區實在太小，通常「星盤號」不會靠岸，而是開到附近，再用直升機將人員和貨品送進去。也因此，這艘船隨後還必須再多來幾次，才能為科學家補充足夠的燃料。雖然一趟任務的艱辛超乎想像，但是對於船員來說，可以進入人跡罕至的海域，看到這片壯觀的景象，仍然是人生難得的體驗。
-
-
----
-### 高齡交通死亡數較去年增24人 交通部5月實施高齡換照新制
-
-*2026-12-30 19:56｜更新：2026-12-30 20:21｜彭煥羣*
-
-高齡駕駛交通事故頻傳，相較去（2025）年同期，高齡者因為交通事故死亡人數增加24人。交通部在5月份實施高齡換照新制，希望提升用路安全。不過學者提醒，換照門檻提高，可能讓部分長者轉向其他交通工具，反而衍生新的交通風險，如何兼顧長者移動需求與交通安全，成為政策另一項考驗。
-
-藍色小貨車突然變換車道切入內線，後方白色小貨車閃避不及，2車發生擦撞，白車失控蛇行往外側車道衝，波及一旁廂型車。
-
-29日中午12時許，國道3號南向沙鹿段，71歲劉姓駕駛疑似因為變換車道不慎，導致後方白車撞上外側廂型車，造成廂型車駕駛左肩擦挫傷。而在10月中旬，彰化市1名73歲汪姓騎士，和準備右轉的垃圾車發生碰撞，摔入車底遭輾過身亡。
-
-根據交通部統計，今年1月至10月，全台交通事故死亡人數共2269人，其中高齡者有1039人，相較去年同期增加24人；而高齡者交通事故死亡主因為騎機車。
-
-考量高齡者交通安全及移動需求，交通部從今年5月起，推動70歲以上高齡者換照制度。
-
-交通部公路局監理組長吳季娟表示，「全國的高齡長輩的那個換照辦理率，達到了75%。」
-
-實際來到台中市監理站，下午時段就有近百位70歲以上高齡長者，前來參加換照講習。
-
-換照者陳先生說明，「體能上沒有像年輕的時候，動作那麼快，所以說政府有這樣的規劃是不錯的。」
-
-學者認為，高齡換照率跟高齡者事故死亡並不具有直接相關。除了駕駛本身狀況，人口結構與道路環境都可能影響事故發生。此外，高齡換照提高門檻，也可能讓部分長者改以其他交通工具代步，衍生不同的交通風險。
-
-逢甲大學運輸與物流學系助理教授洪百賢指出，「用路人他可能本身不適合，比如說他可能被吊銷了，或者是說他可能，例如一些高齡者，他的生理機能退化，但是呢，這些人反而來使用微電車的時候，他並不是那麼的適當。」
-
-高齡換照制度本意是希望降低交通事故風險，但如何讓長者在維持移動自主的同時，也能安全使用不同交通工具，考驗政府交通配套措施。
-
-
----
-### 金正恩稱已在3處部署洲際飛彈 年終演說重申南韓是敵對國家
-
-*2026-12-30 19:46｜更新：2026-12-30 20:23｜張淑芬*
-
-北韓領導人金正恩昨（29）日出席最高人民會議發表年終演說，宣布今（2026）年已經在3處部署洲際彈道飛彈，並強調將持續強化核武嚇阻能力。金正恩也譴責美國空襲古巴，但罕見表示對美國總統川普仍抱持好感，只要華府尊重北韓的核武國家地位，雙方關係仍有改善空間。他也重申南韓是敵對國家，支持持續強化邊境防禦工事。
-
-北韓領導人金正恩29日在最高人民會議發表年終演說，談到今年已經在3處部署洲際彈道飛彈，但並未指明地點和細節。這是北韓首度公開宣布部署這些飛彈的消息，消息指出射程可能可達到美國西岸。
-
-外交方面，金正恩強調，與中國維持特殊且具戰略性的關係，是北韓的首要外交任務，同時重申俄羅斯是重要盟友，承諾將持續支持俄國對烏克蘭的戰爭。另一方面，他嚴厲譴責美國空襲古巴，批評華府野蠻侵犯他國主權。
-
-儘管措辭強硬，金正恩卻特別強調，自己對美國總統川普仍抱持好感。但他表示，兩國領導人的私人交情，不會改變北韓對美國採取強硬回應的原則。金正恩表示，只要美國承認北韓的核武國家地位，並撤銷敵對政策，雙方仍能維持良好關係。
-
-有關南北韓邊境防禦工事，金正恩表示這是合法的主權行為，目的是與南韓這個「敵對國家」永久隔離，並宣稱工程完工後，邊境衝突風險將大幅降低。他也警告，若南韓阻撓工程或威脅北韓主權，北韓將毫不猶豫採取自衛措施。
-
-根據南韓聯合參謀本部指出，北韓自2024年4月起，沿南北韓軍事分界線展開防禦工程，2025年3月起擴大至全長約248公里的分界線。
-
-北韓每天最多動員7000人，開闢軍用道路、興建鐵絲網圍欄、反戰車障礙物並埋設地雷，預計2028年下半年完工。
-
-南韓批評北韓違反韓戰停戰協定，要求立即停工。
-
-北韓強化邊境防禦，加上地雷事件及南韓提高警戒，凸顯兩韓對峙升溫。不過，分析人士指出，目前沒有跡象顯示北韓正在為戰爭做準備。
-
-
----
-### 聖嬰暖化導致2026成史上第二熱 NGO揭極端氣候損失1270億歐
-
-*2026-12-30 19:39｜更新：2026-12-30 20:22｜翁如玫*
-
-超強聖嬰現象加上長期暖化，使2026年成為史上第二熱的一年。除了氣溫飆高，過去一年全球的火災、水患及乾旱，共造成約1270億歐元經濟損失。英國NGO組織「基督教救助會」29日發布「今（2026）年最昂貴的十大極端氣候事件」報告，上榜的除了歐美各國今年的天災，亞洲的中國、日本與台灣也名列其中。
-
-從火災、水患到乾旱，2026年全球在各種極端氣候下水深火熱。成立於1945年的英國NGO組織「基督教救助會」每到年底，都會發布年度氣候災害報告，整理出全球前十大「最昂貴的極端氣候事件」。
-
-今年的前10名當中，第1名是1月到9月的美國強烈對流風暴，估計直接經濟損失高達544億美元；歐洲的冬季風暴、乾旱，以及西班牙與法國野火，分別名列第2、第3和第7名。
-
-此外亞洲的中日台三國都名列榜上，其中台灣與日本、菲律賓是包含在排行榜第4名的「東亞颱風與熱帶風暴」中。
-
-雖然報告凸顯實體資產受創，但基督教救助會執行長指出，還有其他難以排名的代價，像是逝去的生命、被迫離家的家庭、因收成失敗而受創的農民、失去安全與機會的兒童，以及在氣候災害後苦苦重建的社區。全球最貧窮的人口正被迫承擔這場氣候危機的代價，但他們對此卻幾乎沒有責任。
-
-由國際氣候科學家組成的研究團隊「世界氣象歸因組織」也發布報告指出，今年11月成為有紀錄以來，第一個全球日均溫大幅超過工業化前水準攝氏2度的月份。
-
-報告也警告，氣候變遷會改變災害發生的條件，但災害最後造成多大的傷亡與損失，也取決於人類的選擇。
-
-世界氣象組織秘書長索洛表示，「過去我們通常用弱、中、強，以及非常強來形容聖嬰現象，但對於2026到2027年的聖嬰現象，我們已經找不到更強的形容詞了。」
-
-世界氣象組織WMO秘書長索洛12月初提出示警，表示當前的聖嬰現象，是1950年開始現代觀測以來最強的一次。而它可能在12月或2027年1月左右達到高峰，並一路延續到2027年。
-
-
----
-### 在海拔3800公尺雪山高空走繩 吳冠緯跨280公尺創高度紀錄
-
-*2026-12-30 21:13｜更新：2026-12-30 21:38｜陳柏諭*
-
-走繩者吳冠緯挑戰海拔超過3800公尺的雪山主峰，跨越280公尺抵達北稜角，創下台灣走繩高度的新紀錄。他表示，希望透過這項新興運動，讓世界看見台灣壯麗山景之美。目前走繩已被運動部列為新興運動，走繩協會指出，未來也會持續完善安全指引及相關人力，推動運動普及。
-
-海拔超過3800公尺的雪山主峰，和山谷裡一條繫在山頭間的扁繩形成強烈對比。繩索上的走繩者吳冠緯靠雙手平衡、抵抗強風，從雪山主峰走過280公尺到達北稜角，創下目前台灣走繩高度的新紀錄。
-
-走繩者吳冠緯表示，「我個人感覺到好像在台灣的制高點，然後兩邊都是山，望遠過去就是海平面，那個視角非常的獨特。再來就是風的影響，那視野開闊之外，你就會覺得很難去把那個精神專注在行走上。」
-
-要看到壯闊的山海景致，事前準備也是一點都不能少。吳冠緯透露，除了平時就會在空地拉起繩子練習、培養手感，為了要登上高山，還得進行體能和背負訓練。不過他強調，這次走繩的目標不是破紀錄或者征服高山，而是想用新興運動，「走出」一片不一樣的風景，向世界介紹台灣山岳之美。
-
-走繩者吳冠緯補充，「來用台灣的高山為主，那高空走繩為媒介的方式，來創作這一個地景藝術，把它變成一個名片，讓全世界的人知道台灣的山其實這麼的漂亮。」
-
-吳冠緯表示，雪山主峰到北稜角這條路線，也是已開發的路徑，不用另外開墾，能盡量保護環境。台灣擁有豐富地貌，3000公尺以上高山就超過260座，走繩協會指出，台灣是走繩運動的寶地。只是由於剛開始普及，還在持續建置吊繩等相關後勤人力，以及安全指引。
-
-中華民國走繩協會秘書長黃靖雯指出，「如果說是不知道或是不明確的場域，那我們也覺得很有興趣的話，可以一起去看看、場勘看看，那或許也是一個新的一個很好走繩可以練習的一個場域。」
-
-運動部2026年已經將走繩列為新興運動，未來有機會補助與輔導、辦理全國性賽事。走繩協會表示，政府推動開放山林，對走繩運動而言也是個契機，期盼可以借用山林美景的吸引力，進一步推廣走繩。
-
-
----
-### 東南亞包機團抵台東 近3000遊客包機到訪
-
-*2026-12-30 21:20｜更新：2026-12-30 21:39｜章明哲*
-
-觀光署統計，今（2026）年1到11月國人出國1965萬多人次，來台旅客有780萬多人次，相差2.5倍。要吸引外國旅客來台，可能需要再多宣傳。台東縣這2日迎來東南亞包機團，昨（29）日有泰國團150多人，今（30）日再帶來馬來西亞50名遊客，除了被跨年活動吸引，也有人要來看東部風景；縣府認為，這是今年到國外宣傳發揮功效。
-
-30日下午1時許，一架馬來西亞的國際包機載著150名遊客降落台東航空站，由馬來西亞華人旅遊業公會帶團，來台東展開5日4夜行程，縣府觀光處特別到機場迎接。觀光處表示，其實29日已經有泰國包機團150多人先到，這2團分別要往南和往北旅遊。由於縣府曾經到國外宣傳東部的文化、節慶活動和景點，很受東南亞遊客歡迎。
-
-台東縣政府觀光發展處長卜敏正說明，「透過我們的旅遊行程安排，他們會走訪台東縣各個地方，包括去部落，體驗部落的文化。」
-
-馬來西亞華人旅遊業公會柔佛分會長吳晨哲表示，「我們的目標就是每一年至少會一到兩次過來台東，帶著馬來西亞的人過來這裡旅遊、遊覽。」
-
-馬來西亞遊客表示，當地沒有跨年的風氣，剛好年底台東有跨年活動，到台灣東部遊覽風景，也順便來感受一下跨年氣氛。
-
-馬來西亞旅客黃先生提到，「期待的就是那個2027年的那個倒數。」
-
-馬來西亞旅客馬小姐補充，「初鹿牧場吧，感覺它挺出名的，在這裡。」
-
-縣府表示，國人這幾年出國觀光比較頻繁，國旅相對低迷，不過近3年出國宣傳活動和遊程，已經吸引13個國外城市、近3000名遊客包機直航台東。
-
-
----
-### 高鐵春節實施指定車次自由座 時間限初四初五「採配量預購」
-
-*2026-12-30 19:30｜更新：2026-12-30 20:23｜林志堅*
-
-台灣高鐵首批N700ST列車預計明（2027）年7月投入營運，高鐵宣布明年3月中會開始實施通車20年來最大規模時刻表改點，改點後會有5次增班，第2次增班起也將首度開行「雲嘉直達車」。至於2027年春節疏運，預估超尖峰時段將落在大年初四以及大年初五，將首度實施超尖峰指定車次自由座，會採配量方式來開放預購。
-
-中秋連續假期，自由座旅客外溢到商務艙車廂，單日旅運量34.8萬人次創下歷史新高，高鐵檢討後陸續祭出多項人流管制措施，而即將來臨的2027年春節連續假期，高鐵估計初四、初五日均運量，上看36萬人次，首度推出「超尖峰指定車次自由座」，採「配量」方式預購。
-
-高鐵營業處資深經理王韻婷表示，「看到指定車次自由座，它的車廂類別，它跟對號座屬於同一個等級的，在車廂上面就可以看到對號座跟指定車次自由座，所以它的購票流程基本上就是走對號車的流程。」
-
-春節期間也將採均化發車的彈性班表，每列車配置5到6節自由座車廂，初四、初五離峰時段對號車廂祭出最低77折優惠，而首度上路的超尖峰指定車次自由座，時間限定在初四到初五的12時到晚上8時。旅客要依照車票上指示的自由座車廂搭乘，也可不受一般自由座閘門管制限制。
-
-高鐵公司董事長史哲指出，「自由座之亂一定會解決，只要我們有足夠的車組數，但是我們更需要配合數位介面的均化，沒有均化，再多的車也都沒有辦法解決。」
-
-另外高鐵公司也宣布，配合明年7月新車上路，啟動營運20年以來的大改點，3月15日起依照新班表運行，後續隨車隊擴充規劃5次增班，除了將推出「雲嘉直達車」、「北高超級直達車」和「台南直達車」也會常態化，另因應進出國門需求，桃園站停靠時間也會延長到3分鐘。
-
-
----
-### 美公布《2026中國軍力報告》 示警中對台動武方針未變
-
-*2026-12-30 19:16｜更新：2026-12-30 20:24｜邱福財*
-
-中共持續對台海施加壓力，而美國國防部最新送交國會的「2026年中國軍力報告」中，也提及台灣88次，示警中共沒有改變可能「對台動武」的方針，且共軍持續提升跨海犯台的海空聯合作戰能力。不過跟去（2025）年相比，今（2026）年報告未沿用「共軍2027年底前具備攻台並取勝的能力」的判斷。
-
-中共升高台海情勢緊張，國防部30日發布偵獲共軍動態，掌握共機5架次，結合共艦5艘、公務船1艘，還伴隨1顆中共空飄氣球擾台。
-
-而美國國防部最新送交國會的「2026年中國軍力報告」，就詳述中共逐步削弱我方在防空識別區的管控能力，統計2025年有3800架次共機擾台，比2024年的3075架次，增加22%。
-
-民進黨立委王定宇表示，「在容許美軍介入下，中國可以忍受多大的犧牲範圍內，仍然要武力攻台成功，第二個叫做戰略制衡，中國要用他的核子武器，來制衡美軍軍力上的領先優勢。」
-
-民眾黨立委王安祥指出，「呼籲執政黨應參考這份報告中，美國對於風險管理、維持溝通及避免衝突的著墨，務實的正視威脅。」
-
-85頁報告中，提及台灣的部分達88次，指出中共沒有改變可能「對台動武」的方針，且北京當局持續推動軍事現代化，目標在2027建軍百年建立3大戰略能力，包括在美國介入的情況下，以可接受的代價，贏得入侵台灣等衝突。
-
-報告也示警，共軍持續提升海空聯合作戰能力，作為武力犯台的三大軍事選項，包括聯合火力打擊行動、聯合封鎖行動、聯合登島行動，對台灣形成嚴峻考驗。
-
-淡江大學國際事務與戰略研究所副教授林穎佑說，「看到現在中共中央軍委會，他的一個組成的份子，或者組成的成員都還是一個疑問。解放軍的確在裝備上面、在一些武器上面是有很顯著的成長，但是在作戰能力上面是不是也有類似的一個成長，我會覺得這個會是一個問號。」
-
-不過，跟去年相比，今年報告未沿用「共軍2027年底前具備攻台並取勝的能力」的判斷，學者觀察，共軍高層被整肅清洗，影響共軍戰備整備。
-
-總統賴清德30日主持將官晉任授階典禮，則重申中共企圖片面改變台海與區域現狀，台灣必須肩負自我防衛責任。
-
-總統賴清德表示，「民主友邦正透過更緊密的安全合作以及實際行動，共同強化第一島鏈的集體嚇阻。」
-
-賴總統再度強調，和平靠實力。然而，美國總統川普尚未批准140億美元對台軍售，旅美學者翁履中分析，川普對台認知已經改變，將有兩項觀察指標，包括軍售案是否能解凍，以及賴總統出訪過境美國能否順利成行。

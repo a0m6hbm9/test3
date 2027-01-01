@@ -1,3 +1,27 @@
+### China vows to retaliate over 'vile' US car sales ban
+
+*2027-01-01 17:59｜Robert Yeap*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883675_1_20270101132130.jpg&q=70"></div>
+
+The US ban comes at a time when Chinese cars have been selling well in overseas markets. File photo: Reuters
+
+China vowed on Friday to take retaliatory measures after Washington banned the sale of its vehicles in the United States, slamming the move as "vile". US President Donald Trump signed legislation this week banning the sale of Chinese vehicles in the domestic market until at least 2042. The move came more than a year into a fragile trade war truce between Beijing and Washington, and after President Xi Jinping and Trump met four times throughout 2026. "We will take resolute countermeasures to firmly safeguard national sovereignty, security and development interests," a Commerce Ministry spokesperson said. "The US action is a quintessential example of unilateralism and protectionism, severely violating fundamental World Trade Organization principles," the ministry said in a statement. It is "extremely vile in nature", and China "firmly opposes the US Congress's insistence on pushing this legislation forward", it added. (AFP)
+
+
+---
+### Utility fees and fares climb as New Year rolls in
+
+*2027-01-01 17:23*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883677_1_20270101132730.jpg&q=75"></div>
+
+The electricity tariff increases take effect on Friday. File photo: RTHK
+
+The public will have to dig deeper into their pockets with the arrival of the New Year as power tariffs, bus and ferry fares, and Housing Authority-managed car park charges rise. The city’s two energy giants, CLP Power and Hongkong Electric, are raising their tariffs by 1.8 percent and 7.9 percent year on year, respectively. The increases, which take effect on Friday, bring the per-unit average net tariff to 143.2 cents at CLP and 176.2 cents at HK Electric – though the latter utility's fuel charge is actually 2.2 percent lower than last month's. Monthly fees are rising by HK$150 for covered spaces and HK$130 for open spaces at Housing Authority car parks, while the hourly rates for cars, light goods vehicles and motorcycles will go up by HK$1. Under an electric vehicle pilot scheme, "shared charging zones" have been set up at 27 selected car parks, allowing monthly users to take turns juicing up. Three franchised bus operators will raise fares on Sunday, with the vast majority of commuter routes seeing increases of HK$2 or less per trip. KMB fares will rise by an average of 7.3 percent, Citybus by 9 percent, and New Lantao Bus by 8.5 percent. Starting on January 25, fares for Star Ferry’s Central-Tsim Sha Tsui and Wan Chai-Tsim Sha Tsui routes will rise by between 60 cents and HK$1 per trip on weekdays and HK$1 and HK$1.80 on weekends. That will result in, for example, the adult fare for an upper-deck trip between Central and Tsim Sha Tsui costing HK$6 on weekdays and HK$8.30 on weekends and public holidays. There is better news for people making higher and longer trips as several carriers – Cathay Pacific, HK Express, Hong Kong Airlines and Greater Bay Airlines – have lowered fuel surcharges on multiple routes starting on Friday.
+
+
+---
 ### Hopes spike for peace in 2027 as year of tumult ends
 
 *2027-01-01 16:41*
@@ -1209,31 +1233,3 @@ Standard Chartered said on Tuesday it had restored online and mobile banking ser
 Wang Yi addresses the Symposium on the International Situation and China's Foreign Relations in Beijing. Photo: Reuters
 
 Foreign Minister Wang Yi hailed on Tuesday a historic year in relations with the United States, even as he slammed Washington's strike on Cuba and Beijing weighs a response to looming chip export curbs. "This year stands as a historic and landmark period in the history of China-US relations," he said in a year-end speech in Beijing on foreign policy that references four summits between President Xi Jinping and his US counterpart Donald Trump. "From Beijing to Washington, and from Shenzhen to Miami, the two heads of state paid state visits to each other's countries and attended key bilateral meetings within the span of just six months, setting a new precedent for high-level engagement." The world's two largest economies have for over a year navigated a shaky truce to a trade war started by Trump after the beginning of his second term in January 2025. Last week, that arrangement was extended by six months until July 10, allowing further time for negotiations. However, Wang reiterated China's criticism of the US strike on Cuba. And Trump said on Sunday he would allow tough new curbs on chip exports to become law, despite reservations about the bill he called "misguided". China has repeatedly threatened "countermeasures" in response to the legislation, which was approved by US lawmakers in the wake of the Nvidia scandal. Wang also weighed in on Beijing's relationship with the European Union, which has been strained this year by several economic trade issues. "China and Europe have maintained close high-level exchanges, upheld the principles of multilateralism, reaffirmed their partnership, and committed to resolving economic and trade differences through dialogue and negotiation," he said. (AFP)
-
-
----
-### 'New Kowloon waterfront walkway to improve over time'
-
-*2026-12-29 12:57*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883237_1_20261229123652.jpg&q=75"></div>
-
-The new waterfront link between West Kowloon Cultural District and Tai Kok Tsui opened on Monday. Photo courtesy of Information Services Department
-
-Ivan Ho speaks on Backchat programme
-
-The Harbourfront Commission on Tuesday said a balance needed to be struck between the needs of pedestrians and cargo docks when the new waterfront path between West Kowloon and Tai Kok Tsui was planned. The walkway opened on Monday, running along the New Yau Ma Tei Typhoon Shelter and past the New Yau Ma Tei Public Cargo Working Area. Speaking on RTHK’s Backchat programme, the commission's chairman Ivan Ho explained that officials spent several years working with cargo operators there to revise site rules, allowing them to carve out space for pedestrians without disrupting the vital shipping trade. “All the building materials from the marine side land here, and then [are] distributed to different parts of Hong Kong,” he said. “This is a very important area for the economy of Hong Kong, which at the time being, cannot [be] relocated.” He said the project takes an “incremental approach” – connecting the two locations first and then improving the passageway over time. With roughly 13 kilometres of the Hong Kong Island waterfront now connected from Kennedy Town to Shau Kei Wan, Ho also said city planners are shifting their focus to Kowloon. He noted that bridging Kowloon's remaining gaps, such as the Cheung Sha Wan market and the waterfront along the Kowloon City district, will be more challenging. Beyond walking paths, Ho also said the commission wants to pair green spaces with more food and drink options, moving from basic snack kiosks to outdoor dining moving forward.
-
-
----
-### Hong Kong home prices fall again, rents hit record
-
-*2026-12-29 12:36*
-
-Hong Kong’s private residential property prices fell for a second straight month in November, government data show...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883229_1_20261229112119.jpg&q=75"></div>
-
-On an annual basis, small and medium-sized units rose 5.6 percent and large units rose 7.9 percent. File photo: RTHK
-
-Hong Kong’s private residential property prices fell for a second straight month in November, government data showed on Tuesday, while rents continued to climb to record highs. The Rating and Valuation Department’s private residential price index fell to 315.9 last month, down more than 0.7 percent from October. Despite the monthly decline, prices were nearly 5.8 percent higher than a year earlier and have gained 5.4 percent over the first 11 months of the year. Small and medium-sized units led the monthly softening, with prices down nearly 0.8 percent from October, while large-unit prices edged down about 0.2 percent. On an annual basis, small and medium-sized units rose 5.6 percent and large units rose 7.9 percent. Their cumulative gains over the first 11 months were 5.3 percent and 7.6 percent, respectively. Rents, by contrast, remained on an upward trajectory. The rental index reached 213.8 in November – a record high and its 13th consecutive monthly increase. It was up 0.09 percent from October and nearly 6.7 percent from a year earlier, bringing its cumulative gain for the first 11 months to 6.6 percent.

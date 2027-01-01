@@ -1,8 +1,32 @@
+### 古晋南市加强社区关怀 守护长者与教师健康
+
+*2027-01-01 09:33｜Bong Yi Sien*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/WATERMARK-TVS-DO-NOT-DELETE-93.jpg?w=800&ssl=1&quality=75"></div>
+
+（古晋1日讯）古晋南市市政局将持续推动社区关怀计划，为贫困及年长群体提供健康检查，让有需要的民众获得适当的医疗照护。此外，市政局也将关注教师的健康状况，以肯定他们长期以来对教育事业的付出与贡献。
+
+古晋南市市长拿督黄鸿圣表示，节日期间并非所有人都能与家人团聚，因此希望通过社区关怀活动，为有需要的群体送上温暖。这项计划将持续推行，并鼓励更多超级市场参与，共同提供物资援助。
+
+他说，除了物资援助，市政局今年也计划为贫困群体提供基本健康检查，尤其是缺乏交通工具、无法自行前往医疗机构的年长者。初步计划将优先考虑50至60岁以上的特定群体，具体受惠对象将经过筛选。
+
+黄鸿圣今日在古晋南市市政局举办的2027元旦新年社区关怀活动后，受访时这么说道。
+
+另一方面，市政局也希望将关怀范围扩大至教师群体，确保长期肩负培育下一代责任的教师，也能拥有良好的健康状况。
+
+他指出，教师多年来作出了许多牺牲与付出，悉心照顾并培育将决定未来社会的下一代；因此，市政局希望确保教师同样拥有良好的健康状况，以便继续培育新生代，为社会栽培更多人才。
+
+黄鸿圣较早前致词时也说，一份及时的温暖，能给予有需要者希望与力量，也让行善者收获喜乐。
+
+他呼吁民众不分种族与宗教，继续守望相助，让城市每个角落充满关爱与温情。
+
+
+---
 ### 国行7月起设限 稳定医险保费涨幅
 
 *2027-01-01 08:17｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F07%2FPIXX-20250709-KUCHING-FAITULLAHMORNI-BANKNEGARAMALAYSIA-01.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2025/07/PIXX-20250709-KUCHING-FAITULLAHMORNI-BANKNEGARAMALAYSIA-01.jpg?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡1日讯）国家银行宣布，从今年7月1日起，个人实报实销型医疗保险及伊斯兰医疗保险的年度保费调整涨幅，将以过去3年的医疗索赔平均通胀率为上限。
 
@@ -32,7 +56,7 @@
 
 *2027-01-01 06:58｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20270101-BERNAMA-KETUAPOLISNEGARA-MOHDKHALIDISMAIL-01.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/PIXX-20270101-BERNAMA-KETUAPOLISNEGARA-MOHDKHALIDISMAIL-01.jpg?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡1日讯）2026年网络罪案法令（889法令）今日正式生效，进一步完善我国法律框架，强化执法机构打击网络犯罪的能力。
 
@@ -56,7 +80,7 @@
 
 *2027-01-01 06:30｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-9.25.50-PM-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-9.25.50-PM-1.jpeg?w=800&ssl=1&quality=75"></div>
 
 （布城1日讯）首相拿督斯里安华对少数人士辜负所托，滥用国家资源谋取个人利益的行为深表痛心。
 
@@ -107,30 +131,6 @@
 其中，838万名每月SARA受惠者共使用78亿2000万令吉，另有2147万名国人通过全民SARA计划使用20亿8000万令吉。
 
 两项计划的受惠者使用率分别达98%及96%。
-
-
----
-### 安华：无惧全球动荡 大马以稳健经济告别2026
-
-*2027-01-01 03:51｜Siaw Yan*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-35-1.png&q=75"></div>
-
-（吉隆坡1日讯）首相拿督斯里安华指出，尽管面对全球地缘政治动荡及能源危机，大马经济依然保持稳健，为2026年画下句点。
-
-他说，经过3年奠定基础及落实改革，政府在2026年得以将更多经济增长成果及国家节省的开支回馈人民。
-
-“迈入2027年及未来，我们必须拥有更远大的目标。除了减轻人民负担，我们也要提升人民生活水平、增加家庭收入，并确保每一名大马子民都有机会创造更美好的未来。”
-
-安华通过社交媒体发表新年献词时，如是指出。
-
-安华表示，昌明政府将继续协助面对生活费压力的家庭，为劳动者争取更合理的薪资，同时扩大年轻人在教育、就业及创业方面的机会。
-
-与此同时，他强调，政府必须完成已启动的体制改革，并以更坚定的态度打击贪污、资源流失及滥权行为，确保国家资源真正用于造福人民。
-
-安华指出，随着政府迈入本届执政任期的最后一年，他与昌明政府团队将竭力履行职责，为下一代留下一个更加公平、繁荣及有尊严的马来西亚。
-
-“我们将继续仰望高远目标，同时脚踏实地。2027年新年快乐！我们将继续为大马及全体人民努力奋斗。”
 
 
 ---

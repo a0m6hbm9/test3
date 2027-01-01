@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2027-01-01T08:50:55+00:00</updated>
+  <updated>2027-01-01T09:58:48+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/fresh-strikes-in-gaza-city-12-killed/107550508</id>
+    <title>Strikes on home, vehicle kill 12 people in Gaza City</title>
+    <updated>2027-01-01T09:58:48+00:00</updated>
+    <content type="html"><![CDATA[<p>Near-daily Israeli attacks in Gaza have continued ​since Israeli Prime Minister Gadi Eisenkot took office on December 10.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/fresh-strikes-in-gaza-city-12-killed/107550508"/>
+    <summary>Near-daily Israeli attacks in Gaza have continued ​since Israeli Prime Minister Gadi Eisenkot took office on December 10.</summary>
+    <category term="Unrest, Conflict and War"/>
+    <published>2027-01-01T09:58:48+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/anthony-albanese-praises-terrific-pat-cummins/107550476</id>
     <title>PM praises 'terrific' Pat Cummins for 68-minute sandpaper press conference</title>
@@ -105,12 +116,12 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/police-respond-to-serious-incident-wagin-dumbleyung-/107550250</id>
-    <title>Person dead, major police response to 'serious incident' in WA town</title>
+    <title>Manhunt underway after woman killed, another injured in random attack</title>
     <updated>2027-01-01T05:49:12+00:00</updated>
-    <content type="html"><![CDATA[<p>Significant police resources are being sent to a "serious incident" in the Western Australian towns of Wagin and Dumbleyung, 230 kilometres south-east of Perth.
+    <content type="html"><![CDATA[<p>A massive manhunt is underway after a random attack on a remote WA road that has left one woman dead and another seriously injured.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2027-01-01/police-respond-to-serious-incident-wagin-dumbleyung-/107550250"/>
-    <summary>Significant police resources are being sent to a "serious incident" in the Western Australian towns of Wagin and Dumbleyung, 230 kilometres south-east of Perth.</summary>
+    <summary>A massive manhunt is underway after a random attack on a remote WA road that has left one woman dead and another seriously injured.</summary>
     <category term="Crime"/>
     <category term="Accidents and Emergency Incidents"/>
     <published>2027-01-01T05:49:12+00:00</published>
@@ -343,23 +354,5 @@
     <category term="Crime"/>
     <category term="Courts"/>
     <published>2027-01-01T02:02:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/rural/2027-01-01/what-is-this-sorcery-the-working-dogs-making-life-easier/107522632</id>
-    <title>'Sorcery' of working dogs makes life easier for this Queensland cattlewoman</title>
-    <updated>2027-01-01T02:00:09+00:00</updated>
-    <author>
-      <name>Aimee Mitchell</name>
-    </author>
-    <content type="html"><![CDATA[<p>Meet Amanda Loader, the Central Queensland cattlewoman who is taking her passion for working dogs from the paddock to the TV screen as one of the contestants in the fifth season of ABC's Muster Dogs.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/rural/2027-01-01/what-is-this-sorcery-the-working-dogs-making-life-easier/107522632"/>
-    <summary>Meet Amanda Loader, the Central Queensland cattlewoman who is taking her passion for working dogs from the paddock to the TV screen as one of the contestants in the fifth season of ABC's Muster Dogs.</summary>
-    <category term="Reality TV"/>
-    <category term="Agriculture"/>
-    <category term="Livestock Farming"/>
-    <category term="Human Interest"/>
-    <category term="ABC"/>
-    <published>2027-01-01T02:00:09+00:00</published>
   </entry>
 </feed>

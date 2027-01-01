@@ -6,11 +6,11 @@ Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.
 
 
 ---
-### Energy bills rise for millions as new price cap kicks in
+### Energy bills rise for millions as price cap jumps by 26%
 
-*2027-01-01 09:17*
+*2027-01-01 09:24*
 
-Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.
+Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.
 
 
 ---
@@ -22,19 +22,19 @@ Some snow, ice and strong winds are in the forecast as people celebrate the new 
 
 
 ---
-### Two arrested after man dies in Slough triple stabbing
-
-*2027-01-01 06:39*
-
-Another man is in hospital in a serious condition, while a woman suffered injuries to an arm, police say.
-
-
----
 ### Lifelong smoking ban for under-18s starts in UK
 
 *2027-01-01 00:03*
 
 Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.
+
+
+---
+### Two arrested after man dies in Slough triple stabbing
+
+*2027-01-01 06:39*
+
+Another man is in hospital in a serious condition, while a woman suffered injuries to an arm, police say.
 
 
 ---
@@ -62,14 +62,6 @@ Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in
 
 
 ---
-### Woman has to wear stoma bag after developing E. coli following Egypt holiday
-
-*2027-01-01 07:05*
-
-Leanne Kennedy was on an all-inclusive holiday in Sharm el Sheikh when she developed symptoms.
-
-
----
 ### 'They only want change' - One Cuban's hope for the future of the island
 
 *2027-01-01 02:05*
@@ -78,11 +70,19 @@ The BBC spoke to a Cuban man, born the year of the revolution, about life on the
 
 
 ---
-### More than 30 dead and dozens missing in Kashmir avalanche that buried village
+### More than 40 dead and dozens missing in Kashmir avalanche that buried village
 
-*2027-01-01 07:50*
+*2027-01-01 10:06*
 
 The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.
+
+
+---
+### The Who to return with first album in nearly eight years in 2027
+
+*2027-01-01 09:40*
+
+Guitarist Pete Townshend said the rock band had signed a deal to release an album in the spring.
 
 
 ---
@@ -102,7 +102,7 @@ From trains and supermarkets to GPs and dentists, here's all you need to know ab
 
 
 ---
-### Energy bills are soaring - four things you can do that could help
+### Energy bills are soaring - here are four things you can do
 
 *2027-01-01 09:15*
 
@@ -166,9 +166,17 @@ President Trump accuses Iran of "misbehaving" after Tehran said it was "locked a
 
 
 ---
+### Woman has to wear stoma bag after developing E. coli following Egypt holiday
+
+*2027-01-01 07:05*
+
+Leanne Kennedy was on an all-inclusive holiday in Sharm el Sheikh when she developed symptoms.
+
+
+---
 ### Who was Ian Charleson, the actor who inspired acclaimed film Elsinore?
 
-*2026-12-31 23:01*
+*2027-01-01 09:22*
 
 Andrew Scott is gaining Oscar-buzz for his performance as the Edinburgh-born actor who died from a complication of Aids in 1990.
 
@@ -187,14 +195,6 @@ Sutherland has previously denied the allegations, arguing he was acting in self-
 *2026-12-31 20:15*
 
 The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.
-
-
----
-### Trump says US working to get stranded Americans out of Cuba
-
-*2027-01-01 07:43*
-
-The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.
 
 
 ---
@@ -270,6 +270,14 @@ The cost of entering marathons is going up. BBC Sport looks into whether those w
 
 
 ---
+### England face Ireland, France and Italy in World Cup warm-ups
+
+*2027-01-01 10:00*
+
+England will face Ireland, France and Italy as they prepare for the 2027 Rugby World Cup in Australia.
+
+
+---
 ### Real Madrid agree to sign Gabriel, 16, on three-year deal
 
 *2026-12-31 16:28*
@@ -278,11 +286,11 @@ Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on
 
 
 ---
-### Everton to open talks with Espanyol striker Fernandez
+### Europe's overperformers - who will last the pace?
 
-*2026-12-31 20:03*
+*2027-01-01 09:50*
 
-Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.
+Lazio, Paris FC, Bayer Leverkusen and Sevilla are hunting titles or Champions League places, but some would say they are overperformers. Will they keep it going into 2027?
 
 
 ---
@@ -291,11 +299,3 @@ Espanyol have granted Everton permission to speak with striker Roberto Fernandez
 *2026-12-31 15:32*
 
 BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.
-
-
----
-### Black football pioneer Stacey dies aged 82
-
-*2026-12-31 19:48*
-
-Steve Stacey, became the first footballer of African-American heritage to play in the English football league, when he appeared for Wrexham in 1966.

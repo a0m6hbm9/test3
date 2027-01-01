@@ -88,11 +88,167 @@
 
 
 ---
+### 胡志明市2026年十大突出亮点
+
+*2027-01-01 16:46*
+
+胡志明市人委会刚公布2026年全市十大突出亮点，涵盖党建、政治体系建设及经济社会发展等多个领域。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_01/tphcm-10-dau-an-5006.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市2026年十大突出亮点</em></p>
+
+2026年，胡志明市在体制改革突破、经济增长、超级都市规划以及民生保障等方面取得一系列积极成果，留下诸多突出亮点。
+
+2026年，胡志明市主动落实党中央各项主张和决议，同时运用特殊机制与政策，着力破解发展瓶颈、革新治理方式及解决民生问题。多项新模式和创新做法陆续推行，并获得民众及企业界的认同与支持。
+
+1. 胡志明市以胡伯伯名字命名50周年：传承自豪传统，坚定迈向未来
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/tmxpcwvo/2027_01_01/rop-co-hoa-1-2058-6465-521.jpg?w=800&ssl=1&quality=75"></div>
+
+胡志明主席塑像公园。
+
+2026年7月2日，迎来第六届国会决定将西贡—嘉定市更名为胡志明市50周年纪念。这是一个具有特殊意义的历史节点，回顾这座以胡志明主席名字命名的城市半个世纪以来的建设与发展历程。
+
+在这段历程中，胡志明市始终发扬革命传统和积极进取、勇于创新的精神，逐步确立全国重要经济中心的地位。从1986年以前率先探索生产经营机制改革，到1991年成立新顺出口加工区，再到发展高科技园区，胡志明市为国家革新事业积累并贡献了诸多实践经验。
+
+2026年，合并后，胡志明市发展空间进一步扩大，为连接都市、工业、港口、服务业及科学技术创造有利条件。预计地区生产总值（GRDP）增长10.12%。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/tmxpcwvo/2027_01_01/luat-phat-trien-do-thi-1333f30e-4385.jpg?w=800&ssl=1&quality=75"></div>
+
+2026年8月24日，在第一次特别会议上，第十六届国会国会通过了《都市发展法》，为胡志明市实施特殊发展机制和政策提供了法律框架。图片：光福
+
+2026年8月24日，第十六届国会通过《都市发展法》，共5章66条，自2026年10月1日起生效。这是重要的法律依据，旨在建立特殊机制与政策，增强胡志明市组织实施各项发展任务的主动性和责任意识。
+
+相关政策主要涉及城市治理、规划、以公共交通为导向的发展（TOD）、财政与预算、科学技术、海洋经济、自由贸易区、教育、医疗、文化及社会民生等领域。
+
+为推动新机制落地实施，胡志明市与各部委协调，审查并解决各项障碍，同时将属于市级权限的政策具体化。截至2026年12月9日第八次会议，胡志明市人民议会已颁布92项规范性法律文本，以落实该法。
+
+3. 经济增长实现突破，为城市发展积蓄资源
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/tmxpcwvo/2027_01_01/3-2-d09c0aae-9592.jpg?w=800&ssl=1&quality=75"></div>
+
+工人在胡志明市同安二工业区东亚镀锌钢板股份公司生产线上作业。图：黄雄
+
+2026年，胡志明市地区生产总值预计增长10.12%，标志着城市合并后以新发展空间运作的首年取得积极增长成果。尤其是全市国家财政预算收入预计达1000万亿1090亿元，突破1000万亿元大关。
+
+这一成果值得关注，体现胡志明市的经济规模及资源动员能力。在经济增长和财政预算收入增加的同时，胡志明市着力加快公共投资资金拨付进度，推动资源投入基础设施、交通及民生项目。
+
+地区生产总值增长、财政预算收入和公共投资资金拨付这三项指标相互紧密关联，共同影响发展资源的形成、筹集与运用。其中，重要的不仅是增加收入和投资资金，还须确保资源使用效益，加快工程建设进度，为生产经营创造更多动力，并提升公共服务质量。
+
+4. “500个昼夜战役”感恩行动——弘扬“饮水思源”传统美德
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/tmxpcwvo/2027_01_01/4-2-c805d35c-583.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>liet si.webp</em></p>
+
+民众手捧白花，怀着崇敬与哀思，在黎氏莲公园前送别英烈。图片：黄朝
+
+胡志明市开展为期500个昼夜的烈士遗骸搜寻、归集及身份确认战役，其中，黎氏莲公园的搜寻工作成为2026年富有人文意义的重要亮点。从2026年6月23日至12月14日，职能部门在黎氏莲公园共搜寻并归集1247具烈士遗骸，其中389具遗骸附有遗物。
+
+2026年10月14日，胡志明市举行首批731具烈士遗骸悼念及安葬仪式。后续批次的搜寻工作继续开展。民众站在道路两旁，怀着崇敬之情送别烈士们前往安息之地的画面，令人深受感动。
+
+与此同时，胡志明市在18座烈士陵园开展DNA样本采集工作。2026年8月21日，7104份生物样本被运送至河内，用于鉴定工作及建立烈士身份确认数据库。
+
+这一感恩行程体现本市党部、政府和人民对为祖国牺牲先辈所承担的责任，同时通过切实行动弘扬“饮水思源”的传统美德。
+
+5. 胡志明市百年愿景规划——打造多极、多中心超级都市
+
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2027/tmxpcwvo/2027_01_01/doan-van-nghe-si-6-4100.jpg"></div><p align="center"><em>Đoàn văn nghệ sĩ 6.webp</em></p>
+
+多极化、多中心超级都市发展规划展示空间全景。图片：黄朝
+
+2026年11月23日，胡志明市公布2025年至2050年总体规划，展望未来100年。这是合并后重新组织发展空间、确立长期超级都市发展模式的重要依据。
+
+全市面积6772平方公里，规划采用多极、多中心、多层次发展模式，包括5个动力发展极、5个战略联结体系、5个卫星中心和10个发展治理区域。预计到2050年，人口将超过2700万。
+
+规划优先通过多模式交通体系和大运量公共交通连接各地区，同时发展绿色基础设施及适应气候变化的解决方案。
+
+另一项重点是合理布局人口、就业岗位及住房、学校、医院、公园和社区活动空间等基本服务设施。相关内容将在后续规划及投资项目中进一步具体化。
+
+百年愿景规划不仅旨在拓展城市空间，也着眼于减轻现有中心城区的压力，发挥各地区的优势，并提高民众生活质量。
+
+6. 战略基础设施实现突破——加强区域互联互通，拓展面向海洋的发展空间
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/tmxpcwvo/2027_01_01/vanh-dai-3-tphcm-3391.jpg?w=800&ssl=1&quality=75"></div>
+
+从高空俯瞰环市三路全线。图片：黄雄
+
+2026年，胡志明市加快推进多项战略基础设施项目，以加强交通联系、拓展发展空间并发挥海洋经济优势。其中，突出项目包括芹耶—头顿跨海通道、胡志明市—沐牌高速公路主线、濠庄—隆城城市高速公路、平仙桥路项目，以及环市四路各个相关项目。
+
+除了区域互联互通工程外，胡志明市还推进国道扩建、交通枢纽建设，以及连接海港、工业区和都市的道路干线项目。各项目分别处于准备、动工和施工等不同阶段，逐步推动交通基础设施网络完善。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/tmxpcwvo/2027_01_01/cau-can-gio-319-8929-9250.jpg?w=800&ssl=1&quality=75"></div>
+
+连接芹耶与头顿的跨海桥梁及道路项目效果图。图片：VINGROUP
+
+在城市整饬方面，截至2026年10月，参良—滨桔—水涨涌项目已完成约48公里两岸道路及62公里护岸工程。整个项目预计于2027年竣工。
+
+值得关注的是，胡志明市颁布成立胡志明市自由贸易区的决定，该区与丐密下港相连接，为后续投资、物流业及海洋经济发展工作提供法律依据。
+
+7. 构建科学技术与创新创意生态系统——开拓新科技发展空间
+
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2027/tmxpcwvo/2027_01_01/7-2-5b23e7da-245.jpg"></div>
+
+胡志明市隆福坊吉泰生产与贸易有限责任公司的辅助零部件生产线。图片：黄雄
+
+2026年，胡志明市推进多项重要工作，着力构建科学技术、创新创意生态系统，并发展高科技产业。其中，突出成果包括批准北部科学技术都市发展方案，以及新建集中式数字技术园区提案。
+
+根据规划，集中式数字技术园区网络将设有11个重点地点，总规模约1231公顷，优先发展人工智能、半导体、微芯片、大数据、云计算、网络安全及软件等领域。
+
+至于胡志明市北面科学技术都市，核心区规划面积约220公顷，旨在推动研发活动与人才培训及技术转让相结合。
+
+8. 关怀民众生活——民生政策、绿色环境与社区文化
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/tmxpcwvo/2027_01_01/08-tlq-ccdb09b9-7995.jpg?w=800&ssl=1&quality=75"></div>
+
+胡志明市市委书记陈留光向工人赠送回乡车票和机票。图：越勇
+
+2026年，胡志明市实施多项民生保障政策，重点降低基本生活开支、提升教育与医疗质量、改善环境，并扩大社区文化活动。
+
+在教育领域，胡志明市实行免学费政策，并根据学生需求，通过学校图书馆提供免费课本借阅服务。自2026年7月1日至12月31日，全市134多条公交线路实行100%票价补贴，也有助于减轻民众出行负担。
+
+值得关注的是，为期150个昼夜的竞赛行动已完成任务，在2026—2027学年开始前建成、移交并投入使用1027间新教室。截至11月底，全市共有1051万9458人接受健康检查、筛查或更新健康信息，占总人口的81.9%。
+
+“2026祖国在心中”、“2026V Concert—南方之心”、Hò Dô 2026及SAY HI 2027等文化艺术活动，继续满足民众的精神文化需求。特别是响应越南文化日的活动在168个坊、乡和特区展开，助力传播文化价值，增强社区凝聚力。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/tmxpcwvo/2027_01_01/hun04209-original-1583.jpg?w=800&ssl=1&quality=75"></div>
+
+胡志明市公安各支力量始终保持高度戒备，随时做好应对各种情况的准备，为维护社会治安秩序、保障市民安宁幸福作出贡献。图片：黄雄
+
+2026年，胡志明市集中落实各项措施，确保政治安全和社会治安秩序，预防并打击各类犯罪活动。其中，禁毒工作被确定为重点任务，并着重从基层开展落实。
+
+根据胡志明市人委会报告，从2025年12月15日至2026年11月14日，胡志明市公安共侦破并处理6936起涉毒案件，涉及1万9548名人员。这一成果体现职能部门的努力，同时也反映出毒品犯罪形势依然复杂，务必继续加强预防和打击措施。
+
+胡志明市还向168个坊、乡和特区试点部署监测、指挥及调度系统，并设立多个面向社区的禁毒宣传教育点。
+
+此外，保障交通安全秩序、消防与救援、救难，以及运用科技服务民众等措施继续推行。胡志明市提出到2030年建设无毒品城市的目标，并动员整个政治体系、家庭、学校和社区共同参与。
+
+10. 旅游与对外工作——汇聚资源，提升胡志明市地位
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/tmxpcwvo/2027_01_01/12-2-860b95c9-4508.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>du khach.webp</em></p>
+
+国际游客乘坐双层观光巴士探索胡志明市都市风貌。图片：黄朝
+
+2026年，胡志明市旅游业继续保持积极增长，旅游总收入预计达330万亿元，比2025年增长18.5%。值得关注的是，在2026年世界旅游大奖（World Travel Awards）评选中，胡志明市首次获评“世界领先城市旅游目的地”。
+
+合并后，旅游发展空间进一步扩大，城市旅游、文化历史旅游与海洋、岛屿、生态、度假及健康护理等旅游产品实现连接。多项大型体育赛事也为住宿、服务业及旅游目的地宣传推广注入动力。
+
+第十届全国体育大会在胡志明市举行，带来住宿间夜超过7.6万个；外省体育代表团及观众的直接消费预计约1480亿元。胡志明市体育代表团夺得197枚金牌，时隔24年重返团体总排名榜首。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/tmxpcwvo/2027_01_01/9-4-bd47c871-21.jpg?w=800&ssl=1&quality=75"></div>
+
+胡志明市羽毛球队在2026年第十届全国体育运动会上表现出色，勇夺两枚金牌，现场欢呼声与喜悦之情交织。图片：黄朝
+
+在对外工作方面，胡志明市领导率团或参与30次出国访问；全市接待160多个国际领导人及合作伙伴代表团，并签署12份市级合作文件。秋季经济论坛和友好对话等活动，继续拓展国际合作关系。
+
+2026年，胡志明市吸引外国直接投资（FDI）预计约220亿美元。这些成果有助于宣传城市形象、汇聚发展资源，并提升胡志明市在区域及国际贸易合作网络中的地位。
+
+標籤：胡志明市、十大突出亮点、体制改革突破、经济增长、超级都市、社会民生、特殊机制、地区生产总值
+
+
+---
 ### 越南党中央总书记、国家主席苏林关于越南主办2027年APEC领导人会议的寄语
 
 *2027-01-01 08:45*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_01%2Ftong-bi-thu-4834.jpg&q=75"></div><p align="center"><em>越南党中央总书记、国家主席苏林。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_01/tong-bi-thu-4834.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越南党中央总书记、国家主席苏林。图自越通社</em></p>
 
 据越通社报道，党中央总书记、国家主席苏林关于越南主办2027 APEC领导人会议的寄语全文：
 
@@ -124,7 +280,7 @@
 
 众多国内外游客抵达胡志明市新山一机场和昆岛机场，喜迎2027年新年，开启新年之旅。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fkhach-nhan-qua-200tr-5516jpg-1-3951.jpg&q=75"></div><p align="center"><em>胡志明市文体与旅游厅厅长裴佐黄宇向获得价值2亿元特别奖的琳达·麦克唐纳献花祝贺。图：黄雄</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/khach-nhan-qua-200tr-5516jpg-1-3951.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市文体与旅游厅厅长裴佐黄宇向获得价值2亿元特别奖的琳达·麦克唐纳献花祝贺。图：黄雄</em></p>
 
 1月1日上午，胡志明市文体与旅游厅在新山一国际机场T2航站楼为乘坐越南航空公司从英国伦敦起飞、于上午6时10分抵达新山一国际机场的VN50航班的2027年首批游客举行欢迎仪式。
 
@@ -134,7 +290,7 @@
 
 值此，组委会向首批游客赠送了象征2027年的2027份礼物。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fkhach-hao-huc-xem-nan-to-he-11-9229jpg-3489.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/khach-hao-huc-xem-nan-to-he-11-9229jpg-3489.jpg?w=800&ssl=1&quality=75"></div>
 
 ﻿游客兴致勃勃地观看艺人捏面塑。图：黄雄
 
@@ -142,21 +298,21 @@
 
 琳达·麦克唐纳女士对机场内的周到接待和礼物感到惊喜和欣喜。她表示，越南传统文化活动为新年伊始带来了令人印象深刻的体验。而友善与好客正是胡志明市独特的魅力所在。她希望能有更多时间品尝美食，探索这座城市的文化和景点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fdon-khach-11-7938jpg-3263.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/don-khach-11-7938jpg-3263.jpg?w=800&ssl=1&quality=75"></div>
 
 ﻿2027年首批为胡志明市"开年"的国际游客。图：黄雄
 
 胡志明市旅游促进中心主任阮锦秀表示，在两个航空门户同时举行迎宾仪式，是本市推介新发展空间内旅游产品的契机。2027年，旅游业将加大与企连接力度，进一步丰富都市旅游、文化、历史、美食和海岛度假游等体验，从而延长游客停留时间，刺激旅游消费需求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fso-vhttdl-chuc-mung-5409jpg-1749.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/so-vhttdl-chuc-mung-5409jpg-1749.jpg?w=800&ssl=1&quality=75"></div>
 
 ﻿胡志明市文体与旅游厅副厅长范辉平向获得越南航空公司礼物的幸运游客献花祝贺。图：黄雄
 
 同在1月1日上午，昆岛机场也举行新年首批游客迎接活动，欢迎乘坐从胡志明市起飞的0V8051航班抵达昆岛的游客，该航班于上午6时05分降落。首批10名乘客及机组人员获赠鲜花和纪念品；所有乘客均获品尝当地特色OCOP产品。在两个航空门户同时举办活动，旨在宣传充满活力的国际都市与富有保护价值的绿色海岛目的地之间的对接。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fcon-dao-5714jpg-3332.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/con-dao-5714jpg-3332.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fdon-khach-1771jpg-8396.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/don-khach-1771jpg-8396.jpg?w=800&ssl=1&quality=75"></div>
 
 ﻿2027年首批游客抵达昆岛机场欢迎仪式。
 
@@ -170,7 +326,7 @@
 
 新年第一天，我想到2027年出生的孩子们。到2045年国家庆祝独立100周年时，你们将年满18岁。我们将把一个怎样的越南交到你们手中？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftmxpcwvo%2F2027_01_01%2F1000045749-3358.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/tmxpcwvo/2027_01_01/1000045749-3358.jpg?w=800&ssl=1&quality=75"></div>
 
 党中央总书记、国家主席苏林新年贺卡。
 
@@ -266,34 +422,6 @@
 
 
 ---
-### 日本迎来2027年
-
-*2026-12-31 21:17｜更新：2026-12-31 21:24｜中东*
-
-在除夕跨年之际（即越南时间22时），日本各地的寺庙都会按照佛教传统敲响108下钟声，回荡全国，以此驱散邪祟，寄托对平安与幸福生活的期盼。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2026_12_31%2Fviber-image-2026-12-31-21-06-04-346-705.png&q=75"></div><p align="center"><em>日本迎来2027年</em></p>
-
-大批日本民众涌向首都东京的明治神宫，为自己和家人祈求健康、幸福与财运。日本迎接2027年新年的实况，焦点是位于京都的佛教寺院知恩院传统的除夕之钟（Joya no kane）仪式，同时涵盖东京的跨年倒计时活动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2026_12_31%2Fviber-image-2026-12-31-21-14-00-895-3770.png&q=75"></div>
-
-直播画面呈现僧侣们在庄严氛围中协作敲响大钟的场景。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2026_12_31%2Fviber-image-2026-12-31-21-07-07-433-496.png&q=75"></div>
-
-除夕夜的东京寒意袭人，但聚集在这里的人们个个神采奕奕、精神振奋，在充满喜悦与期待的氛围中互致美好祝愿。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2026_12_31%2Fviber-image-2026-12-31-21-14-35-566-508.png&q=75"></div>
-
-据直播间观众分享，敲钟108次象征洗净一年积累的烦恼与欲望；知恩院在敲钟时通常会伴随传统呼号。
-
-明治神宫是日本最神圣的神社之一，供奉着明治天皇——正是他推动维新改革，带领日本走向世界。
-
-標籤：#日本迎来2027年
-
-
----
 ### 华人画家积极参加“仁爱”慈善画展
 
 *2026-12-31 19:54｜心雨*
@@ -342,6 +470,112 @@
 
 
 ---
+### 胡志明市各工地与港口工人在元旦假期坚守岗位
+
+*2027-01-01 17:05｜光武、坚强、春忠*
+
+2027年元旦假期期间，胡志明市各重点工地、工厂及港口的数千名工人与工程师依然坚守一线、连续作业，在新年第一天便展现出热火朝天的劳动干劲。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/anh-ngay-lam-viec-dau-nam-12-5005-5730.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>1月1日上午，工人们在地铁2号线骚坛站施工现场紧张作业。图：坚强</em></p>
+
+2027年1月1日，正当许多市民享受元旦假期之际，全市各重大施工现场、工厂及港口码头的数千名工人与工程技术人员仍在一线紧张忙碌，在新年首日营造出争分夺秒的建设与生产氛围。
+
+据《西贡解放报》记者实地走访了解，1月1日清晨，胡志明市地铁2号线（滨城—参良）施工现场依然一派繁忙景象。仅在骚坛站施工区域，承包商便实行每日三班倒作业机制，调集约110名技术干部与施工人员全力推进地下连续墙施工项目。
+
+据胡志明市都市铁路管委会表示，各车站施工工作在整个元旦假期期间保持连续运转，以确保项目整体建设进度按期推进。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/1-ngay-lam-viec-dau-nam-3-3767-7672.jpg?w=800&ssl=1&quality=75"></div>
+
+﻿2027年新年伊始，各项生产、经营及服务活动便已呈现出繁忙活跃的景象。图：光武
+
+与此同时，在途经土龙木坊路段的胡志明市环市三路施工工地上，各施工班组正集中力量开展路面碎石碾压、排水涵管安装以及技术结构收尾作业。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/2-ngay-lam-viec-dau-nam-14-7372-3610.jpg?w=800&ssl=1&quality=75"></div>
+
+﻿1月1日上午，施工人员正在推进陈平仲街扩建工程建设。图：坚强
+
+承包商共安排约120名工人与技术人员坚守岗位，抢抓晴好天气加快施工进度。预计今年2月，途经该辖区路段将基本完工。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/3-ngay-lam-viec-dau-nam-17-4629-3773.jpg?w=800&ssl=1&quality=75"></div>
+
+﻿各施工单位在途经土龙木坊路段的胡志明市环市三路工地上全力提速施工。图：春忠
+
+同样在元旦当天，位于茉莉园坊的陈平仲街扩建工程工地上，施工人员正加紧完善人行道、路缘石及地砖铺设工作，为1月4日正式通车投用做好充分准备。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/4-ngay-lam-viec-dau-nam-10-5992-4292.jpg?w=800&ssl=1&quality=75"></div>
+
+﻿南方石油建筑安装股份公司（AlphaECC）工人在车间一线作业。图：光武
+
+不仅城市基建工地热火朝天，各工业园区工厂与港口码头的生产作业同样繁忙有序。
+
+在迪椰坊东川工业区，南方石油建筑安装股份公司（AlphaECC）的近1000名工程师和工人正坚守各生产车间，加紧加工制造钢结构件、工艺模块及工业成套设备。
+
+就在新年第一天，该企业按计划向挪威合作伙伴交付一批能源设备模块。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/5-ngay-lam-viec-dau-nam-6-895-7230.jpg?w=800&ssl=1&quality=75"></div>
+
+﻿新年伊始，多家企业与工厂在元旦假期连续生产，全力赶制出口订单。图：光武
+
+南方石油建筑安装股份公司执行董事武文岛表示，2026年公司实现营业收入2万2300亿元，其中出口业务占比约达90%。目前，公司手握订单总价值超过3万亿元，足以保障直至2028年的生产任务。这也为公司继续设定2027年实现两位数增长目标奠定了坚实基础。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/6-ngay-lam-viec-dau-nam-4-5458-2628.jpg?w=800&ssl=1&quality=75"></div>
+
+﻿2027年1月1日上午，一艘来自美国、长367米的货轮在胡志明市新福坊新港—丐密氏槐港进行装卸作业。图：鸿山
+
+在胡志明市新福坊的新港—丐密氏槐港，一艘来自美国、船长367米的大型集装箱货轮正在紧张进行装卸作业，吞吐量约达3000标准箱。该货轮预计于1月1日下午完成装卸任务并离港起航。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/7-ngay-lam-viec-dau-nam-1-6548-7613.jpg?w=800&ssl=1&quality=75"></div>
+
+﻿各海港在2027年元旦假期期间仍维持24小时全天候不间断运营，确保供应链畅通无阻。图：光武
+
+新港—丐密氏槐港有限责任公司调度室副主任陈鸿山告知，新年首日港口共安排逾100名员工值班作业，全力保障码头运营及货物装卸畅通无阻。
+
+多个重点工地、工厂及港口在假期期间始终保持高效运转，这一积极信号充分彰显出胡志明市2027年伊始在基础设施投资建设、工业生产以及现代物流领域昂扬奋进的开局态势。
+
+標籤：胡志明市、新福坊、新港—丐密氏槐港、集装箱、货轮、迪椰坊、东川工业区、南方石油建筑安装股份公司（AlphaECC）、工程师、工人
+
+
+---
+### 元旦首日 西区多条道路出现拥堵
+
+*2027-01-01 16:40｜更新：2027-01-01 16:56｜光荣*
+
+2027年1月1日是元旦假期首日，民众趁假期返乡或出游，胡志明市西区各条国道及高速公路车流量明显增加，部分路段出现局部拥堵。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0090-2166.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市—中良—美顺高速公路途经西宁省平德乡路段，车流量明显增加。</em></p>
+
+一大早，在胡志明市西区门户，通往1号国道及胡志明市—中良高速公路的道路，车流量较平日大幅增加。摩托车和汽车接连驶向南部西区，部分时段通行困难。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0091-3302.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Xa_hoi</em></p>
+
+车辆在西宁省滨沥桥路段的国道1号公路上缓慢通行。
+
+1月1日上午，胡志明市—中良—美顺高速公路出现长距离拥堵，从胡志明市垫市交汇处一直延伸至西宁省滨沥乡一带。
+
+中午时分，该路段交通逐渐恢复平稳。高速公路其他路段虽然车流量较大，车辆排队缓慢行驶，但未发生拥堵。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0092-1462.jpeg?w=800&ssl=1&quality=75"></div>
+
+部分地区因车流量骤增出现局部拥堵，但很快得到疏导。
+
+西宁省境内的1号、22号、62号及N2国道车流量均大幅增加。尤其是滨沥桥及1号国道龙金交汇处一带，多条主要道路在此交会，部分时段汽车拥堵长达2至3公里，摩托车也只能缓慢通行。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0093-3232.jpeg?w=800&ssl=1&quality=75"></div>
+
+同塔省同心交汇处。
+
+另一方面，途经同塔省的1A国道，新香、同心和良富交汇处，车流量也明显增加。1号国道各交汇处仅出现局部、短暂拥堵，整体交通基本保持畅通。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0094-6205.jpeg?w=800&ssl=1&quality=75"></div>
+
+交通警察力量在各个“交通热点”路段值勤，确保交通安全。
+
+各地交通警察安排干部、警员在重点路段值勤，主动疏导、分流车辆，确保假期期间交通秩序与安全。
+
+標籤：元旦假期、南部西区、胡志明市、西面门户、交通拥堵、车流量、高速公路、中良高速、美顺高速、滨沥桥
+
+
+---
 ### 印度海岸警卫队巡逻舰访问胡志明市
 
 *2027-01-01 15:46｜明州*
@@ -350,7 +584,7 @@
 
 越南海警第三区司令部军训副参谋长阮德宣上校，以及胡志明市人委会代表出席欢迎仪式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0086-2779.jpeg&q=75"></div><p align="center"><em>Qte</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0086-2779.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Qte</em></p>
 
 各位代表出席舰艇欢迎仪式。图片：春区
 
@@ -358,7 +592,7 @@
 
 2024年12月，“萨克沙姆”号巡逻舰曾在印度科钦港与越南海警CSB 8005号舰举行联合演练。此次访问旨在落实两国高层领导及越南、印度两国国防部推动国防合作的共同认识，进一步增进越南海警与印度海岸警卫队之间的相互了解与信任，为巩固越印强化全面战略伙伴关系作出贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0087-6952.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0087-6952.jpeg?w=800&ssl=1&quality=75"></div>
 
 “萨克沙姆”号是一艘远洋巡逻舰，舰长105米、宽13米，排水量约2350吨。该舰配备30毫米舰炮（2A42 Medak）及2挺12.7毫米遥控重机枪，设有双引擎直升机起降平台，并配备高速艇，用于海上检查、执法及搜寻救援任务。
 
@@ -372,7 +606,7 @@
 
 2027年1月1日上午，在岘港市会安坊会安亭遗迹区，会安世界文化遗产保护中心与各有关单位配合举行了欢迎2027年首批游客参观会安古埠仪式，同时推出多项全新旅游产品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F2-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-1-7233-7288.jpg&q=75"></div><p align="center"><em>与会代表与新年首批到访会安的游客团合影留念。图：阮强</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/2-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-1-7233-7288.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>与会代表与新年首批到访会安的游客团合影留念。图：阮强</em></p>
 
 2027年首批到访会安古埠的旅游团共有21名意大利籍游客。今年的迎新活动不仅限于传统的新年迎宾礼仪，更将文化遗产展演与互动实践空间直接融入欢迎仪式之中。
 
@@ -386,35 +620,35 @@
 
 新年伊始会安迎接首批游客活动现场部分画面：
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F1-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-4-1909-8865.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/1-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-4-1909-8865.jpg?w=800&ssl=1&quality=75"></div>
 
 ﻿国际游客团受到传统从剧艺术的热烈欢迎。图：阮强
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F3-20270101-093020-9333-9219.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/3-20270101-093020-9333-9219.jpg?w=800&ssl=1&quality=75"></div>
 
 ﻿传统从剧艺术是仪式现场展演的3项全新旅游产品之一。图：阮强
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F4-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-2-2772-8174.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/4-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-2-2772-8174.jpg?w=800&ssl=1&quality=75"></div>
 
 ﻿会安坊领导与新年首批“开年”到访古街的游客亲切交谈。图：阮强
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F5-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-7-9286-8326.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/5-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-7-9286-8326.jpg?w=800&ssl=1&quality=75"></div>
 
 ﻿游客们在会安亭遗迹古色古香的空间内受到隆重接待。图：阮强
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F6-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-6-978-2231.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/6-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-6-978-2231.jpg?w=800&ssl=1&quality=75"></div>
 
 ﻿民间艺人指导游客亲身体验构皮纸拓印技艺。图：阮强
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F7-20270101-084056-3004-7500.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/7-20270101-084056-3004-7500.jpg?w=800&ssl=1&quality=75"></div>
 
 ﻿“会安旅游数字地图”在仪式现场进行展示推介。图：阮强
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F8-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-8-9059-6126.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/8-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-8-9059-6126.jpg?w=800&ssl=1&quality=75"></div>
 
 ﻿游客体验绘制传统从剧脸谱。图：阮强
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F9-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-3-398-7440.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/9-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-3-398-7440.jpg?w=800&ssl=1&quality=75"></div>
 
 ﻿一名游客兴奋地展示刚在艺人指导下完成的拓印画作。图：阮强
 
@@ -424,11 +658,11 @@
 ---
 ### 2027年丁未春节阮惠花街：展现城市发展新貌
 
-*2027-01-01 15:18｜清协*
+*2027-01-01 15:18｜更新：2027-01-01 16:42｜清协*
 
 2027年丁未春节胡志明市花街（阮惠花街）迎来第24届，在艺术创作理念上呈现诸多新意，通过彰显传统手工艺村文化遗产，展现一座充满活力、现代化且富有人情味的城市发展愿景。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0082-5275.jpeg&q=70"></div><p align="center"><em>Van_hoa</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0082-5275.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Van_hoa</em></p>
 
 2027年胡志明市花街夜景设计配景图。组委会供图
 
@@ -436,7 +670,7 @@
 
 今年，花街在吉祥物造型设计理念上有所创新。设计师不再单纯着眼于东方文化中动物的外在美，而是选取山羊的两大特性——群体性与适应能力，传达城市的发展历程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0083-7619.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0083-7619.jpeg?w=800&ssl=1&quality=75"></div>
 
 胡志明市花街2027年丁未春节迎春山羊吉祥物设计配景图。组委会供图
 
@@ -444,7 +678,7 @@
 
 富平灯笼村的特色，通过红、黄、橙等鲜艳色彩的吉祥物造型呈现。𦰡蓧陶瓷工艺则以泥土之美、陶瓷纹饰及冰裂纹釉面展现。富和东米纸村的文化特色，则通过纸浆塑形材料及模拟传统米纸晾晒竹帘的图案融入艺术空间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0084-4692.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0084-4692.jpeg?w=800&ssl=1&quality=75"></div>
 
 2027年胡志明市花街夜景设计配景图。组委会供图
 
@@ -462,13 +696,13 @@
 
 2027年1月1日上午，共青团胡志明市市委举行2026年“胡志明市模范年轻公民”表彰仪式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F1798774711191-414535983303502753-414535983303502753-d802ded5e4e1e0dcef793d3d517a58a1-9083jpg-9816.jpg&q=75"></div><p align="center"><em>出席表彰仪式的代表与模范年轻公民榜样合影。图：越勇</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/1798774711191-414535983303502753-414535983303502753-d802ded5e4e1e0dcef793d3d517a58a1-9083jpg-9816.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>出席表彰仪式的代表与模范年轻公民榜样合影。图：越勇</em></p>
 
 胡志明市人委会主席黎国峰对2026年胡志明市模范年轻公民的成绩致以祝贺并表达钦佩。他表示，这一称号既是对年轻人努力与奉献的认可与推崇，同时提醒他们肩负的责任，更是激励他们朝着更高目标奋进、为本市和国家发展作出更大贡献的动力。
 
 胡志明市人委会主席强调，发现、培养和重用模范青年榜样及年轻人才，就是为本市建设长期战略资源。胡志明市不仅寄予期望，更有责任关照、支持并与年轻人同行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F1798774711127-414535983303502753-414535983303502753-739d19e8882f7a31f172cdd1e5bd7c3f-8423jpg-872.jpg&q=75"></div><p align="center"><em>guong-cong-dan-tre-tieu-bieu</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/1798774711127-414535983303502753-414535983303502753-739d19e8882f7a31f172cdd1e5bd7c3f-8423jpg-872.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>guong-cong-dan-tre-tieu-bieu</em></p>
 
 ﻿黎国峰主席发表讲话，向胡志明市模范年轻公民表示祝贺。图：越勇
 
@@ -476,7 +710,7 @@
 
 黎国峰主席强调：“本市将创造最有利的条件，让年轻公民获得研究、学习和创业资源；大胆给予机会，交付新的任务和艰巨的工作，让大家接受历练、不断成长。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F1798774711042-414535983303502753-414535983303502753-0b5a809a52af375296edbfbe236673c8-9689jpg-1516.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/1798774711042-414535983303502753-414535983303502753-0b5a809a52af375296edbfbe236673c8-9689jpg-1516.jpg?w=800&ssl=1&quality=75"></div>
 
 ﻿在仪式上接受表彰的“胡志明市模范年轻公民”。图：越勇
 
@@ -492,7 +726,7 @@
 
 1月1日上午，2027年顺化文化节组委会在顺化皇城午门区域举行阮朝颁历典礼（即阮朝时期颁发新年历书仪式）再现活动，并公布2027年顺化文化节系列活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftmxpcwvo%2F2027_01_01%2F1798767375994-4547983382803560180-g5236664714229968965-a0785b263cb73df020971577b80326c5-42jpg-5011.jpg&q=75"></div><p align="center"><em>再现阮朝时期颁历典礼。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/tmxpcwvo/2027_01_01/1798767375994-4547983382803560180-g5236664714229968965-a0785b263cb73df020971577b80326c5-42jpg-5011.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>再现阮朝时期颁历典礼。</em></p>
 
 顺化古都遗迹保护中心主任黄越忠表示，阮朝时期的颁历典礼原本在太和殿前院举行。至1840年，明命皇帝下旨将这一仪式迁至午门举行。
 
@@ -500,7 +734,7 @@
 
 活动中，通过向皇宫进呈历书、宣读颁历诏旨，以及向朝廷各级官员颁发历书等仪式环节，再现了传统宫廷礼仪的庄严场景。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftmxpcwvo%2F2027_01_01%2F1798767375987-4547983382803560180-g5236664714229968965-d0e4a742e90aab43f6d971d1167209b4-6429jpg-8886.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/tmxpcwvo/2027_01_01/1798767375987-4547983382803560180-g5236664714229968965-d0e4a742e90aab43f6d971d1167209b4-6429jpg-8886.jpg?w=800&ssl=1&quality=75"></div>
 
 顺化古都遗迹保护中心以舞台化形式再现阮朝颁历典礼。
 
@@ -520,7 +754,7 @@
 
 俄罗斯总统弗拉基米尔·普京在克里姆林宫发表传统新年致辞，向全体俄罗斯人民致以新年祝贺。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftmxpcwvo%2F2027_01_01%2F1128554398-16498123053101n-249.jpg&q=75"></div><p align="center"><em>俄罗斯总统普京。图源：新华社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/tmxpcwvo/2027_01_01/1128554398-16498123053101n-249.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯总统普京。图源：新华社</em></p>
 
 普京总统的新年贺词于当地时间12月31日午夜前在俄罗斯各地区播出，由于俄罗斯横跨11个时区，位于该国东部的堪察加和楚科奇地区与莫斯科相差9个小时，当地居民最先迎来2027年新年。
 
@@ -533,56 +767,6 @@
 根据该总统令，俄罗斯国家元首已成立负责委员会，委任俄罗斯副总理塔季扬娜·戈利科娃担任主席。
 
 標籤：俄罗斯、弗拉基米尔·普京、新年贺词、克里姆林宫、俄罗斯人民、堪察加、爱国情怀、团结精神、国家主权、劳动者年
-
-
----
-### 第16团传统联络处弘扬战友情谊
-
-*2027-01-01 13:41｜阮新*
-
-值第16团成立81周年（1946.1.1—2027.1.1）纪念之际，该团传统联络处举行聚会，重温单位传统，并向荣军、病兵、贫困家庭赠送礼物。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fban-lien-lac-trung-doan-16-tang-qua-dong-doi-8736jpg-4619.jpg&q=75"></div><p align="center"><em>第16团退伍军人参加聚会。</em></p>
-
-在聚会上，与会代表共同回顾了第16团历代干部、战士81年来建设、战斗和成长的历程，继续发挥“团结、坚强、忠勇、决胜”的传统。
-
-组委会在会上向荣军、病兵、感染橙剂的抗战人员以及贫困退伍军人赠送65份礼物，每份价值为50万元。
-
-2026年，联络处有效地与各地方、单位、会团和热心人士保持联系，以开展报恩答义活动。许多生活特别困难的荣军、病兵和烈士家属获推荐，并及时得到帮助。
-
-2027年，第16团传统联络处确定将继续拓展社会化资源，提高优抚关怀活动质量，为弘扬战友情谊、保持单位传统作出贡献。
-
-標籤：第16团、传统联络处、聚会、干部、战士、荣军、病兵、贫困家庭、退伍军人、烈士家属
-
-
----
-### 2027年新年贺词传递发展愿景：中国国家主席强调国际合作
-
-*2027-01-01 12:13｜更新：2027-01-01 12:15｜阮河/越通社*
-
-12月31日，中国发布国家主席习近平2027年新年贺词，内容涉及中国未来发展方向，以及在世界局势复杂多变背景下对国际合作的看法。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftmxpcwvo%2F2027_01_01%2F5ojkvmmx9vt7g5ac-1-8786.jpg&q=75"></div><p align="center"><em>新年前夕，中国国家主席习近平通过中央广播电视总台和互联网，发表二〇二七年新年贺词。新华社发</em></p>
-
-12月31日，中国媒体发布国家主席习近平2027年新年贺词，回顾中国2026年取得的主要成就，同时阐述中国国内发展方向，以及在国际形势复杂多变背景下对国际合作的立场与主张。
-
-贺词强调，要推动经济高质量发展，加快科技创新步伐，改善人民生活，并加强国际合作，共同维护和平稳定，促进共同繁荣。
-
-在国内发展方面，习近平评价，中国经济在面对各种困难和挑战时，继续展现出较强的韧性与活力。预计2026年中国国内生产总值（GDP）将达到约148万亿元人民币（约合2.22万亿美元）。
-
-科技创新和工业领域取得显著进展，尤其是在人工智能、机器人、生物技术及医药等领域。人工智能在生产和日常生活中的应用日益广泛，有助于提升国家发展能力和各经济领域的运行效率。
-
-与此同时，中国继续加大基础设施建设投入，推动绿色转型，发展清洁能源，保障能源安全。农业生产保持良好发展势头，粮食产量继续实现丰收。
-
-在社会民生方面，习近平强调，要积极创造就业机会，完善社会保障体系，提高教育、医疗和民生服务质量。同时，中国继续推动文化、艺术和体育事业发展，传承传统文化价值，提升人民群众的物质和精神生活水平。
-
-谈及2027年的发展方向，习近平强调，要继续团结奋斗，努力实现各项发展目标，推动国家现代化进程，并在各领域取得切实成果。
-
-在国际形势方面，习近平指出，当前世界正经历深刻变化，强调各国应通过对话、合作与协调，共同应对全球面临的各种问题。他提及中国在上海合作组织（SCO）、金砖国家（BRICS）以及二十国集团（G20）等多边机制和国际论坛中的合作活动。
-
-贺词还提及中国、俄罗斯和美国领导人于去年11月在中国深圳举行的2026年亚太经合组织（APEC）领导人非正式会议期间会晤。习近平认为，此次会晤为维护全球稳定与安全、促进世界发展作出了积极贡献。
-
-標籤：中国国家主席、习近平、新年贺词、国际合作
 
 
 ---
@@ -828,33 +1012,53 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 
 ---
-### 胡志明市逾70%巴士使用清洁能源
+### 第16团传统联络处弘扬战友情谊
 
-*2026-12-30 20:03｜更新：2026-12-31 11:04｜进力／越通社*
+*2027-01-01 13:41｜阮新*
 
-胡志明市正大力推进公共客运活动绿色转型。截至目前，本市逾72%的巴士使用清洁能源。
+值第16团成立81周年（1946.1.1—2027.1.1）纪念之际，该团传统联络处举行聚会，重温单位传统，并向荣军、病兵、贫困家庭赠送礼物。
 
-上述是胡志明市建设厅副厅长裴和安在12月30日上午举行的7条享受财政补贴线路电动巴士投运发布会上分享的信息。
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/ban-lien-lac-trung-doan-16-tang-qua-dong-doi-8736jpg-4619.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>第16团退伍军人参加聚会。</em></p>
 
-裴和安副厅长表示，绿色转型是胡志明市一贯的重大主张，迈向经济快速、可持续发展，改善人民生活环境。在该路线图中，公共交通必须走在前列，其中巴士是先行领域之一。目前，胡志明市巴士网络共有182条运营线路，2519辆车辆，其中使用电力和压缩天然气（CNG）的车辆有1832辆，占72.7%。
+在聚会上，与会代表共同回顾了第16团历代干部、战士81年来建设、战斗和成长的历程，继续发挥“团结、坚强、忠勇、决胜”的传统。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_30%2Fpotal-tp-ho-chi-minh-co-them-7-tuyen-xe-buyt-dien-9254189-5865.jpeg&q=75"></div><p align="center"><em>各位代表举行电动巴士投入运营仪式。</em></p>
+组委会在会上向荣军、病兵、感染橙剂的抗战人员以及贫困退伍军人赠送65份礼物，每份价值为50万元。
 
-2026年，巴士客运量预计达1亿1900万人次，比2025年增长逾24%。值得关注的是，自胡志明市于2026年7月1日起实施巴士票价100%免费政策以来，免费线路的乘客量同比增长45%。
+2026年，联络处有效地与各地方、单位、会团和热心人士保持联系，以开展报恩答义活动。许多生活特别困难的荣军、病兵和烈士家属获推荐，并及时得到帮助。
 
-裴和安副厅长表示，2027年，胡志明市的目标是完成100%的市内巴士向电力和绿色能源转型，同时在各存车场发展充电站基础设施。本市也确定继续有效落实市内巴士免票政策，鼓励企业提升服务质量，并吸引乘客。
+2027年，第16团传统联络处确定将继续拓展社会化资源，提高优抚关怀活动质量，为弘扬战友情谊、保持单位传统作出贡献。
 
-与此同时，市建设厅将扩大并重组巴士网络，逐步让车辆更贴近民众住所；关注发展原平阳、巴地-头顿地区以及昆岛特区的线路。本市还计划加强新山一机场与隆城机场之间的连接，增加高峰时段班次，研究开设夜间巴士线路，并推动巴士与地铁1号线及未来各地铁线连接。
+標籤：第16团、传统联络处、聚会、干部、战士、荣军、病兵、贫困家庭、退伍军人、烈士家属
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_30%2Fpotal-tp-ho-chi-minh-co-them-7-tuyen-xe-buyt-dien-9254196-620.jpeg&q=75"></div>
 
-新公布的电动巴士线路将于2027年1月1日起投入运营。
+---
+### 2027年新年贺词传递发展愿景：中国国家主席强调国际合作
 
-自2027年1月1日起，FUTA Bus Lines将在7条线路投入纯电动巴士运营，包括：19号线（滨城-铃中出口加工区-国立大学），20号线（滨城-芽皮），56号线（堤岸巴士站-新东区车站），59号线（第八郡巴士站—“嘉”四岔路口车站），69号线（西贡巴士站-永禄居民区），72号线（西贡巴士站-协福）以及122号线（安霜车站—新归）。
+*2027-01-01 12:13｜更新：2027-01-01 12:15｜阮河/越通社*
 
-这些线路扮演连接滨城、堤岸中心与国立大学、新东区车站、安霜车站以及芽皮、协福、永禄、铃中等地居民区和工业区的角色。
+12月31日，中国发布国家主席习近平2027年新年贺词，内容涉及中国未来发展方向，以及在世界局势复杂多变背景下对国际合作的看法。
 
-標籤：清洁能源、绿色转型、电动巴士、财政补贴、巴士网络、运营线路、巴士客运量、免费政策、绿色能源、充电站
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftmxpcwvo%2F2027_01_01%2F5ojkvmmx9vt7g5ac-1-8786.jpg&q=75"></div><p align="center"><em>新年前夕，中国国家主席习近平通过中央广播电视总台和互联网，发表二〇二七年新年贺词。新华社发</em></p>
+
+12月31日，中国媒体发布国家主席习近平2027年新年贺词，回顾中国2026年取得的主要成就，同时阐述中国国内发展方向，以及在国际形势复杂多变背景下对国际合作的立场与主张。
+
+贺词强调，要推动经济高质量发展，加快科技创新步伐，改善人民生活，并加强国际合作，共同维护和平稳定，促进共同繁荣。
+
+在国内发展方面，习近平评价，中国经济在面对各种困难和挑战时，继续展现出较强的韧性与活力。预计2026年中国国内生产总值（GDP）将达到约148万亿元人民币（约合2.22万亿美元）。
+
+科技创新和工业领域取得显著进展，尤其是在人工智能、机器人、生物技术及医药等领域。人工智能在生产和日常生活中的应用日益广泛，有助于提升国家发展能力和各经济领域的运行效率。
+
+与此同时，中国继续加大基础设施建设投入，推动绿色转型，发展清洁能源，保障能源安全。农业生产保持良好发展势头，粮食产量继续实现丰收。
+
+在社会民生方面，习近平强调，要积极创造就业机会，完善社会保障体系，提高教育、医疗和民生服务质量。同时，中国继续推动文化、艺术和体育事业发展，传承传统文化价值，提升人民群众的物质和精神生活水平。
+
+谈及2027年的发展方向，习近平强调，要继续团结奋斗，努力实现各项发展目标，推动国家现代化进程，并在各领域取得切实成果。
+
+在国际形势方面，习近平指出，当前世界正经历深刻变化，强调各国应通过对话、合作与协调，共同应对全球面临的各种问题。他提及中国在上海合作组织（SCO）、金砖国家（BRICS）以及二十国集团（G20）等多边机制和国际论坛中的合作活动。
+
+贺词还提及中国、俄罗斯和美国领导人于去年11月在中国深圳举行的2026年亚太经合组织（APEC）领导人非正式会议期间会晤。习近平认为，此次会晤为维护全球稳定与安全、促进世界发展作出了积极贡献。
+
+標籤：中国国家主席、习近平、新年贺词、国际合作
 
 
 ---
@@ -896,21 +1100,21 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 越南时间上午11时许，加拿大多伦多迎来跨年夜并上演烟花秀. 多伦多讯 — 随着2027年的钟声敲响，加拿大最大城市多伦多在市中心标志性建筑加拿大国家电视塔（CN Tower）及安大略湖畔（Waterfront）举行了盛大的跨年烟花表演，吸引了众多市民和游客共同见证这一璀璨时刻。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-11-26-50-679-3616.png&q=75"></div><p align="center"><em>多伦多举办盛大跨年烟花秀，迎接2027年新年</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cadwpqrnd/2027_01_01/anh-viber-2027-01-01-11-26-50-679-3616.png?w=800&ssl=1&quality=75"></div><p align="center"><em>多伦多举办盛大跨年烟花秀，迎接2027年新年</em></p>
 
 随着越南时间2027年1月1日上午11时许（当地时间12月31日晚跨年之际）到来，加拿大最大城市多伦多沉浸在喜迎2027年的热烈氛围中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-11-25-10-506-5880.png&q=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_11-25-10-506.png</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cadwpqrnd/2027_01_01/anh-viber-2027-01-01-11-25-10-506-5880.png?w=800&ssl=1&quality=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_11-25-10-506.png</em></p>
 
 在市中心标志性建筑加拿大国家电视塔（CN Tower）及安大略湖畔（Waterfront）一带，璀璨的跨年烟花盛大绽放，迎接新年的到来。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-11-25-26-163-3095.png&q=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_11-25-26-163.png</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cadwpqrnd/2027_01_01/anh-viber-2027-01-01-11-25-26-163-3095.png?w=800&ssl=1&quality=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_11-25-26-163.png</em></p>
 
 夜幕下的多伦多灯火辉煌，五彩斑斓的烟花腾空而起，照亮了城市天际线与宁静的湖面。
 
 大批市民与游客汇聚在湖畔及周边广场，共同倒数计时、欢呼喝彩，用镜头记录下这一难忘的跨年时刻，并互致新年祝福。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-11-28-55-368-7671.png&q=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_11-28-55-368.png</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cadwpqrnd/2027_01_01/anh-viber-2027-01-01-11-28-55-368-7671.png?w=800&ssl=1&quality=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_11-28-55-368.png</em></p>
 
 这场精彩纷呈的烟花表演不仅为当地民众和游客献上了一场视觉盛宴，也标志着多伦多在希望与活力中正式开启2027年的新篇章。
 
@@ -924,13 +1128,13 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 当地时间2027年1月1日零时（越南时间上午7时），随着午夜钟声敲响，英国与葡萄牙、爱尔兰、西班牙、冰岛等国一同正式迈入2027年。截至此时，全球已有超过150个国家和地区先后迎来了新年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-11-05-07-118-4600.png&q=75"></div><p align="center"><em>伦敦烟花盛典点亮泰晤士河 英国迎来2027年新年</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cadwpqrnd/2027_01_01/anh-viber-2027-01-01-11-05-07-118-4600.png?w=800&ssl=1&quality=75"></div><p align="center"><em>伦敦烟花盛典点亮泰晤士河 英国迎来2027年新年</em></p>
 
 在英国首都伦敦，约10万名民众涌上泰晤士河两岸，共同观赏了一场持续12分钟的跨年烟花表演。组织方表示，这是欧洲规模最大的年度烟花盛典。
 
 据统计，这场耗费5个月筹备、由75名专业人员昼夜安装调试的表演规模空前： 共燃放超过12,000枚烟花，配合340多盏灯光与激光设备。 现场动用31吨设备、铺设18公里电缆与点火电路，包含5,000多个精准点火指令。由于观礼人潮汹涌，伦敦大都会警察局在午夜前夕出于安全考量，临时关闭了沃克斯豪尔桥（Vauxhall Bridge）的人行与车辆通道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-11-04-22-814-6049.png&q=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_11-04-22-814.png</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cadwpqrnd/2027_01_01/anh-viber-2027-01-01-11-04-22-814-6049.png?w=800&ssl=1&quality=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_11-04-22-814.png</em></p>
 
 今年的伦敦烟花秀融入了丰富的文化、环保与体育元素。获格莱美提名的伦敦南区歌手雷伊（Raye）献声助阵；英国著名自然纪录片制作人大卫·爱登堡爵士（Sir David Attenborough）通过旁白向全球发出气候危机警示：“自然不仅美丽、迷人，更是我们生存的关键…只有活在当下的人才能构建未来。”
 
@@ -938,7 +1142,7 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 伦敦市长萨迪克·汗（Sadiq Khan）盛赞这是“迄今为止最令人难以置信的跨年表演”，并表示演出向世界传递了“伦敦永远属于每一个人”的信念。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-11-06-19-684-4512.png&q=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_11-06-19-684.png</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cadwpqrnd/2027_01_01/anh-viber-2027-01-01-11-06-19-684-4512.png?w=800&ssl=1&quality=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_11-06-19-684.png</em></p>
 
 与此同时，苏格兰首府爱丁堡也举行了盛大的霍格莫内（Hogmanay）跨年庆典。在爱丁堡城堡上空，一场持续7分钟的绚烂烟花秀伴随着投射在城堡岩上的灯光与激光同步绽放。现场配乐选用了电子乐团Underworld的经典舞曲《Born Slippy (Nuxx)》，将古城夜空变成了一座沸腾的露天派对。
 
@@ -965,30 +1169,6 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_30%2Fscreenshot-2026-08-27-142833-9605-876-7364.jpeg&q=75"></div>
 
 標籤：法国、新年篝火、爆燃
-
-
----
-### 越南三大特色美食
-
-*2027-01-01 10:23*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_01%2Fbanh-beo-vn-3959.jpg&q=75"></div><p align="center"><em>质朴的米糕彰显出风吹日晒的中部土地所蕴含的雅致艺术气质。图自：越南画报</em></p>
-
-据越通社报道，从北部的清雅、中部的浓郁，到南部的豪放，越南美食以丰富多样的风味和文化内涵构成了一幅绚丽多彩的画卷。质朴的食材经由各地民众巧手烹制，化作一道道特色佳肴，充分体现了人与自然的紧密联系以及各地独特的文化风貌。
-
-在北部，田蟹酸汤火锅是一道深受人们喜爱的传统乡土美食。汤底融合了田蟹的天然鲜甜与番茄的清爽酸味，搭配各种新鲜蔬菜同食。热气腾腾的火锅不仅以清鲜爽口的滋味令人垂涎，也让人联想到家人朋友聚餐的温馨氛围。
-
-来到中部，与当地民众生活息息相关的大无花果用于多种别具一格的菜肴。大无花果汤微涩回甘；大无花果拌虾肉则以大无花果的爽脆、虾肉的鲜甜、猪肉的香味与花生的醇香巧妙融合，风味独特。此外，小巧精致、口感和谐的虾松米糕也是这片土地的代表性美食。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FthxHeyXF0d0SHGLmA0ewc6BhzCol6VLInBqfPkKn6OqEwVLJ1gXqWCzQc8GAJXR7CvkeeINnbn7r_4H9V-YJxkJ2noTfQma-QYJD08hmWcE%2F06-mien-trung-va-tron-tom-thit20-16-38.jpg.avif&q=75"></div>
-
-色彩缤纷的虾仁拌无花果，滋味迷人。图自：越南画报
-
-在九龙江平原，砂锅红烧胡鲶是一道充满水乡风味的菜肴。肥美鲜嫩的鱼块放入陶锅中，加入鱼露、白糖和胡椒，以小火慢火炖煮，呈现出诱人的红褐色，咸甜交融。搭配热气腾腾的白米饭一同享用，食客能够真正感受到南部饮食文化中豪爽、质朴的独特韵味。
-
-从朴素的田蟹酸汤火锅，独具匠心的大无花果菜肴到滋味浓郁的砂锅红烧鱼，每一片土地都以各自的方式透过美食讲述文化故事。这种丰富多彩的饮食文化，进一步彰显了越南美食的独特魅力，使其更加受到国际友人的青睐。
-
-標籤：越南、越南特色美食、文化内涵、田蟹酸汤火锅、大无花果菜肴、砂锅红烧鱼、越南美食、水乡风味、大无花果汤、虾松米糕
 
 
 ---
@@ -1052,7 +1232,7 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 胡志明市公安厅已暂时拘押脸书（Facebook）账号“Tần Nguyễn”持有人阮文秦（1974年出生），以调查其涉嫌非法提供或使用计算机网络、电信网络信息的行为。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_31%2Fimg-0061-4.jpeg&q=75"></div><p align="center"><em>公安对阮文秦进行问话并录取口供。市公安厅供图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0061-4.jpeg&q=75"></div><p align="center"><em>公安对阮文秦进行问话并录取口供。市公安厅供图</em></p>
 
 12月31日，胡志明市公安厅表示，刑警科正与网络安全科及相关业务单位配合调查，查明居住于胡志明市安庆坊的阮文秦发布损害越南社会主义共和国对外关系信息一事。
 
@@ -1162,7 +1342,7 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 喜迎缤纷节庆季，"The Leading Hotels of the World" 成员酒店 The Reverie Saigon 隆重推出高端礼品系列"精华荟萃"，包含两款设计：宝玉吉祥与尚宝荣华。每一款礼盒皆经匠心打造，承载着平安、富足与兴旺的美好祝愿。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_28%2F67696376-3413.jpg&q=75"></div><p align="center"><em>The Reverie Saigon 以 "精华荟萃" 礼盒敬献团圆佳节与富贵新春祝福</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fzlhnwurwq%2F2026_12_28%2F67696376-3413.jpg&q=75"></div><p align="center"><em>The Reverie Saigon 以 "精华荟萃" 礼盒敬献团圆佳节与富贵新春祝福</em></p>
 
 "精华荟萃"的灵感源自珍藏贵重物品与美好祝福的经典皮匣。它不仅见证馈赠的温馨瞬间，更是一件典雅的纪念珍藏，让节日团聚的喜悦历久弥存。
 
@@ -1170,13 +1350,13 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 宝玉吉祥礼盒尽显高贵华美，外覆绿色高级丝绒，衬托出以孔雀傲然尾羽为灵感的金色纹样。点睛之处在于中央绚丽的节庆画作，可随每个特别时节的主题灵活更换。盒内盛有精心甄选的佳品，如越南咖啡、饼干、蜂蜜、果干或坚果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_28%2Fbao-ngoc-cat-tuong-the-jade-jewel-3441.jpg&q=75"></div><p align="center"><em>Bảo Ngọc Cát Tường - The Jade Jewel.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fzlhnwurwq%2F2026_12_28%2Fbao-ngoc-cat-tuong-the-jade-jewel-3441.jpg&q=75"></div><p align="center"><em>Bảo Ngọc Cát Tường - The Jade Jewel.jpg</em></p>
 
 尚宝荣华礼盒：每盒 3,288,000 越盾+ 起
 
 尚宝荣华礼盒以经典复古皮箱为造型，温暖的琥珀棕底色上饰以精致的压纹图案，并缀以优雅的皮质吊牌。礼盒分为 Deluxe 尊贵版与Grandeur 臻享两款，汇聚高端产品与精选佳酿。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_28%2Fthuong-bao-vinh-hoa-the-heirloom-case-9343.jpg&q=75"></div><p align="center"><em>Thượng Bảo Vinh Hoa - The Heirloom Case.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fzlhnwurwq%2F2026_12_28%2Fthuong-bao-vinh-hoa-the-heirloom-case-9343.jpg&q=75"></div><p align="center"><em>Thượng Bảo Vinh Hoa - The Heirloom Case.jpg</em></p>
 
 • Deluxe 尊贵版 ： 内含越南咖啡套装、蜂蜜、蜂蜜渍姜、果干或坚果，另有三款顶级特色与健康美味可选。
 

@@ -1,3 +1,153 @@
+### เชิญธงชาติขึ้นสู่ยอดเสา ปธน.ไล่ชิงเต๋ออวยพรปีใหม่
+
+*2027-01-01 17:15｜กฤษณัย ไสยประภาสน์*
+
+วันแรกของปี 2570 ประธานาธิบดีไล่ ชิงเต๋อ กล่าวสุนทรพจน์วันปีใหม่ ย้ำแนวคิด “ปกป้องสันติภาพด้วยศักยภาพ ดูแลประชาชนด้วยความมั่งคั่ง” พร้อมรายงานภาพรวมผลงานด้านเศรษฐกิจในรอบปีที่ผ่านมา และตอกย้ำความพร้อมในการเจรจาแลกเปลี่ยน ควบคู่กับการปกป้องอธิปไตยของชาติ ขณะที่พิธีเชิญธงชาติหน้าทำเนียบประธานาธิบดีช่วงเช้าที่ผ่านมา แม้จะมีฝนตกโปรยปราย แต่มีประชาชนเข้าร่วมอย่างคับคั่ง
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306725%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+อากาศค่อนข้างหนาวเย็นแถมด้วยฝนปรอย ๆ แต่ไม่อาจดับความเร่าร้อนร่วมพิธีเชิญธงชาติขึ้นสู่ยอดเสาที่ลานหน้าทำเนียบประธานาธิบดีได้
+
+เสียงเพลงประสานขบวนเกียรติยศแปรขบวนของ สห. อย่างพร้อมเพรียง จากนั้น ปธน.ไล่ชิงเต๋อได้กล่าวอวยพรปีใหม่ และกำหนด 6 ทิศทางพัฒนาประเทศ ย้ำว่า จีดีพีปีที่แล้วของไต้หวันโตถึง 13.28% การส่งออกทะลุยอด 9 แสนล้านยูเอส ทุบสถิติที่เคยมีมา และยังได้ตอบโต้คำกล่าวของทรัมป์ “ไต้หวันก็คือจีน” ว่า ไม่ตรงกับข้อเท็จจริง
+
+==ประธานาธิบดีไล่ชิงเต๋อ== สาธารณรัฐจีนกับสาธารณรัฐประชาชนจีนไม่ได้ขึ้นต่อกัน การผลิตในไต้หวันกับการผลิตในจีน แตกต่างกันโดยสิ้นเชิง อย่าได้เอาไปปะปนให้เกิดความสับสนโดยเด็ดขาด
+
+เมื่อกล่าวถึงช่องแคบไต้หวัน ปธน.ไล่ฯ ย้ำว่า ยินดีติดต่อแลกเปลี่ยนอย่งเสมอภาค มีศักดิ์ศรี และเป็นขั้นเป็นตอน แต่ก็ย้ำว่า การปะทะกันกับจีนบริเวณพื้นที่สีเทาได้ขยายสู่น่านน้ำฝั่งตะวันออกของไต้หวัน
+
+==ประธานาธิบดีไล่ชิงเต๋อ== ภัยคุกคามไต้หวันจากจีน ได้พัฒนาจากทางอากาศและทางน้ำในช่วงที่ผ่านมา สู่ใต้น้ำและขยายสู่ทะเลไกล กลายเป็นการเผชิญหน้าแบบสามมิติและเป็นประจำ เราเชื่อมั่นว่าเรามีความสามารถพอ ที่จะปกป้องอธิปไตยและความปลอดภัยของประเทศชาติ
+
+ผู้นำรัฐบาลและฝ่ายค้านที่เข้าร่วมพิธีเชิญธงชาติหน้าทำเนียบ ปธน. ต่างเรียกร้องให้ทั้งสองฝ่ายยุติความเป็นปฏิปักษ์ทางการเมืองระหว่างกัน กลายเป็นประเด็นร้อนที่ทุกฝ่ายในไต้หวันจับตาเป็นพิเศษ
+
+
+---
+### นทท. นับหมื่นแห่ชมแสงแรกของปีที่อาลีซาน
+
+*2027-01-01 17:14｜จารุวรรณ สุทธิธนกูล*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306724%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+นักท่องเที่ยวนับหมื่นแห่ชมแสงแรกของปีที่อุทยานแห่งชาติอาลีซาน เมืองเจียอี้ ซึ่งในปีนี้สภาพอากาศเป็นใจ เวลาประมาณ 07:00 น. ฟ้าเริ่มเปิด แสงแรกโผล่พ้นเทือกเขาอวี้ซาน เปิดฉากปี 2570 อย่างงดงาม
+
+เวลา 07:03 น. แสงแรกของปีโผล่พ้นเทือกเขาอวี้ซาน นักท่องเที่ยวกว่าหมื่นคนที่ปักหลักรออยู่บนเขาอาลีซานร่วมกันต้อนรับแสงแรกของปี 2570 เช้าวันนี้ (1 ม.ค. 70) ที่อุทยานแห่งชาติอาลีซาน เมืองเจียอี้ สภาพอากาศเป็นใจ ทำให้นักท่องเที่ยวได้ดื่มด่ำกับเสียงดนตรีพร้อมชมพระอาทิตย์ขึ้น บนยอดเขาเหนือระดับน้ำทะเลกว่า 2,000 เมตร นับเป็นครั้งแรกในรอบ 5 ปี ที่นักท่องเที่ยวได้เห็นแสงแรกอย่างเต็มตา
+
+
+---
+### ทารกเกิดใหม่ต้อนรับปีใหม่ วิตกปีที่ผ่านมามีไม่ถึงแสน
+
+*2027-01-01 17:14｜กฤษณัย ไสยประภาสน์*
+
+โรงพยาบาลหลายแห่งทั่วไต้หวันทำคลอดต้อนรับทารกแรกเกิดวันขึ้นปีใหม่ อย่างไรก็ตาม ภาพรวมจำนวนทารกแรกเกิดของไต้หวันยังคงลดลงต่อเนื่อง สูตินรีแพทย์หวั่นยอดเกิดตลอดทั้งปี 2569 อาจต่ำกว่า 100,000 คน
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306723%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+ยืนมองลูกชายที่หน้าห้องเด็กทารก คุณกัวฯ วัย 40 ดีใจจนออกนอกหน้า เขาแต่งงานมานานกว่า 10 ปี กว่าจะได้ลูกในวันนี้ ตอนแรกเกือบหมดหวังแล้ว แต่สุดท้ายภรรยาก็ตั้งครรภ์ เดิมจะคลอดปลายเดือน ม.ค. แต่ลืมตาดูโลกในวันปีใหม่ตอนเช้าเจ็ดโมงครึ่ง กลายเป็นเด็กวันปีใหม่
+
+โรงพยาบาลต่าง ๆ ในไต้หวันต้อนรับทารกปีใหม่ 2027 แต่ภาพรวมจำนวนทารกเกิดใหม่ในไต้หวันลดลงอย่างต่อเนื่อง จนถึงสิ้นเดือน พ.ย. ปีที่แล้ว มีทารกเกิดใหม่เพียง 8.5 แสนคน ลดลง 50% จากในช่วงเดียวกันของปีก่อนหน้า และ “เกิดน้อยกว่าตาย” ต่อเนื่องเป็นเดือนที่ 71 หมอสูตินรีวิตกว่า ปีที่แล้วอาจมีเด็กเกิดใหม่ไม่ถึงแสน
+
+==หมอไช่เคอซิน// แผนกสูตินรี โรงพยาบาลแอดแวนทิสต์== คิดว่าสาเหตุมีอยู่อย่างหลากหลาย ไม่ใช่มาจากเหตุเดียวล้วน ๆ อย่างเช่น สภาพแวดล้อมโดยรวมหรือเงินเดือน หรือเป็นเพราะสตรีต้องการคุ้มครองผลประโยชน์ของตนเอง
+
+แนวโน้มการแต่งงานและมีบุตรช้า ทำให้คุณหมอบอกตรง ๆ ว่า ตอนนี้พบผู้ตั้งครรภ์อายุค่อนข้างสูงเป็นเรื่องปกติ สถิติของกระทรวงสาธารณสุขพบว่า ในปี 2025 สตรีตั้งครรภ์วัย 35 ปีขึ้นไปมีสัดส่วนสูงถึง 33.51% และเพื่อลดโอกาสของความบกพร่องทางพันธุกรรม คุณหมอแนะนำว่าควรตั้งครรภ์ก่อนวัย 34 ปี ซึ่งมีโอกาสตั้งครรภ์ค่อข้างสูง
+
+
+---
+### คนนับแสนต่อแถวรอรับเหรียญนำโชคที่วัดจื่อหนานกงในวันขึ้นปีใหม่
+
+*2027-01-01 17:14｜จารุวรรณ สุทธิธนกูล*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306722%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+เช้าวันนี้ (1 ม.ค. 70) ที่วัดจื่อหนานกง เมืองหนานโถว มีประชาชนกว่า 100,000 คน มารอต่อแถวยาวเกิน 7 กิโลเมตร เพื่อรับเหรียญนำโชคปีมะแม เสริมสิริมงคล
+
+คนนับแสนแห่รอรับเหรียญนำโชคที่วัดจื่อหนานกง แถวยาวเกิน 7 กม.
+
+หน้าวัดจื่อหนานกง ตำบลจู๋ซาน เมืองหนานโถว มีประชาชนมารอต่อแถวยาวเหยียดตั้งแต่เช้า เพื่อรอรับเหรียญนำโชคปีมะแม โดยทางวัดเห็นว่าอากาศหนาวและมีผู้มารอจำนวนมาก จึงเริ่มแจกก่อนกำหนด เบื้องต้นประเมินว่าปีนี้มีผู้มารอต่อแถวทะลุแสนคน หางแถวยาวกว่า 7 กิโลเมตร คุณจางจากเมืองจางฮั่ว ที่มาปักหลักรอตั้งแต่ตี 5 ของเมื่อวาน คว้าคิวแรกต่อเนื่องเป็นปีที่ 2
+
+
+---
+### Kembang api tahun baru berlangsung meriah, Taiwan hitung mundur sambut 2027
+
+*2027-01-01 17:09｜Diana Lee*
+
+Seluruh dunia menyambut tahun baru, mulai dari pertunjukan kembang api berdurasi terpanjang selama sejarah di Hong Kong dan atraksi cahaya drone yang memukau di Bangkok, hingga hiburan kembang api spektakuler di gedung Taipei 101 di Taiwan!
+
+Pesta kembang api malam tahun baru di Taipei 101 berlangsung meriah. Cahaya warna-warni menghiasi langit malam, pertunjukan diawali dengan tema "Berlayar Menuju Masa Depan". Meski gerimis mengguyur malam pergantian tahun, Distrik Xinyi, Taipei, tetap dipadati 120 ribu orang. Kembang api berdurasi enam menit ini menelan biaya NT$30 juta, memadukan musik dan kembang api dalam lima sesi bertema "Menerangi Masa Depan Bersama", dengan diva A-Lin sebagai konsultan musik utama, mengajak warga menyambut tahun baru di tengah kembang api dan melodi yang menyentuh.
+
+Band rock papan atas Jepang, FLOW, tampil sebagai penutup acara dengan membawakan lagu tema anime populer, dan menyanyikan sejumlah lagu klasik di penampilan perdananya di panggung tahun baru Taiwan. Sementara itu, konser "Hi Party 2027" di Kaohsiung yang digelar di pelataran Times Avenue menarik 320 ribu pengunjung.
+
+Konser malam tahun baru bertajuk "Berwisata ke Taiwan Timur" di Taitung berhasil menarik 100 ribu pengunjung. Grup musik populer Accusefive dan William Wei tampil selama 10 menit, bergantian membawakan lagu balada hingga rock yang membangkitkan nostalgia para penonton.
+
+Beralih ke Asia, Dermaga Victoria di Hong Kong menggelar acara malam tahun baru terbesar berdurasi 15 menit di perairan sepanjang 1,3 km, melibatkan 23 kapal untuk meluncurkan lebih dari 50.000 kembang api bercorak tiga dimensi, termasuk gambar bunga bauhinia dan burung merak dengan ekor terbuka.
+
+Acara tahun baru di Bangkok, Tailan terkonsentrasi di kawasan tepi sungai dan distrik komersial. Pusat perbelanjaan ICONSIAM di tepi Sungai Chao Phraya meluncurkan pertunjukan cahaya drone dan kembang api spektakuler, sementara atraksi kembang api berdurasi tujuh menit juga menerangi angkasa di atas bangunan bersejarah Candi Wat Arun.
+
+Dari Taiwan hingga Hong Kong dan Bangkok, seluruh dunia bersukacita menyongsong tahun baru 2027.
+
+
+---
+### Presiden Lai Ching-te sampaikan pidato upacara bendera di Kantor Kepresidenan
+
+*2027-01-01 17:08｜Diana Lee*
+
+Presiden Lai Ching-te menyampaikan pidato tahun baru bertajuk "menjaga perdamaian dan memastikan kesejahteraan rakyat". Selain meninjau kinerja ekonomi Taiwan tahun lalu, Lai juga menyatakan kesediaan untuk tetap menjalin komunikasi dengan Tiongkok dan memiliki keyakinan untuk mempertahankan kedaulatan negara. Sementara itu, upacara pengibaran bendera berlangsung di depan gedung kantor kepresidenan di bawah rintikan hujan gerimis pagi ini.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306720%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Cuaca dingin dan gerimis tak menyurutkan antusiasme warga untuk menghadiri upacara pengibaran bendera di depan Kantor Kepresidenan.
+
+Diiringi musik, formasi dan ketangkasan senjata, para prajurit tampil kompak. Selanjutnya, dalam pidato Tahun Baru, Presiden Lai memaparkan enam arah pembangunan nasional dan menyebutkan bahwa pertumbuhan ekonomi Taiwan tahun lalu mencapai 13,28%, ekspor menembus US$ 900 miliar, mencetak rekor tertinggi sepanjang sejarah. Menanggapi komentar Trump yang mengklaim bahwa "Taiwan adalah Tiongkok", Lai menegaskan hal tersebut tidak sesuai fakta.
+
+==Presiden Lai Ching-te== R.O.C. dan Republik Rakyat Tiongkok tidak saling tunduk satu sama lain Produk buatan Taiwan dan buatan Tiongkok sangat berbeda Keduanya tidak boleh dicampur aduk
+
+Terkait isu lintas selat, Lai menegaskan kembali bahwa ia bersedia menjalin komunikasi yang sehat dan tertib dengan Tiongkok atas dasar kesetaraan dan martabat, namun juga menyoroti bahwa konflik di zona abu-abu yang dilakukan Tiongkok terhadap Taiwan dewasa ini telah meluas hingga perairan timur.
+
+==Presiden Lai Ching-te== Ancaman Tiongkok terhadap Taiwan Memang telah berkembang dari yang semula hanya berada di udara Dan permukaan laut kini meluas hingga ke bawah air dan perairan lepas pantai Menjadi (ancaman) konkret yang berlangsung secara rutin Kami yakin dan mampu Melindungi kedaulatan dan keamanan nasional
+
+Partai yang berkuasa dan oposisi yang hadir di upacara tahun baru di Kantor Kepresidenan juga saling berseru sambil memberikan sinyal rekonsiliasi. Apakah kedua kubu benar-benar dapat mengatasi perbedaan politik pada tahun yang baru? Hal ini pun menjadi sorotan publik.
+
+
+---
+### Puluhan ribu warga padati Alishan guna menyongsong sinar fajar pertama 2027
+
+*2027-01-01 17:07｜Jonathan*
+
+Sejumlah pengunjung memadati area wisata Alishan di Chiayi untuk menyongsong fajar pertama tahun 2027. Cuaca subuh ini stabil, langit pun mulai terang pada pk. 07:00 pagi dan sinar mentari muncul dari balik puncak Gunung Yushan, menandai tibanya tahun baru.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306719%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Langit perlahan terang dan cahaya fajar pertama muncul dari balik puncak Gunung Yushan pada pk. 07:03 pagi. Puluhan ribu pengunjung yang berkumpul di dek observasi Zhushan di Alishan menyambut mentari pagi 2027 dengan penuh sukacita. Berkat kondisi cuaca stabil, para pengunjung dapat menikmati alunan musik sambil menyaksikan panorama matahari terbit di ketinggian lebih dari 2.000 meter, menandai pertama kalinya acara menyaksikan mentari terbit di Alishan berlangsung lancar dan mulus dalam lima tahun terakhir.
+
+
+---
+### Taiwan sambut bayi tahun baru, dokter: Angka natalitas 2026 tak sampai 100 ribu
+
+*2027-01-01 17:06｜Diana Lee*
+
+Rumah sakit di seluruh Taiwan menyambut sejumlah bayi tahun baru. Namun, seiring dengan merosotnya angka natalitas di Taiwan, kalangan medis menyampaikan bahwa jumlah bayi yang lahir sepanjang tahun 2026 dikhawatirkan tak mencapai 100.000 orang.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306718%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Sambil menatap putranya di depan ruang perawatan bayi, Bapak Kuo yang berusia 40 tahun tak mampu menyembunyikan rasa bahagianya. Pasutri ini sempat ingin menyerah setelah 10 tahun menanti momongan, namun tak diduga sang istri hamil secara alami tahun lalu. Melenceng lebih awal dari perkiraan semula pada akhir Januari 2027, bayi tersebut lahir normal pada pukul 07:30 pagi hari ini.
+
+Banyak rumah sakit menyambut kelahiran bayi pada 1 Januari 2027, namun angka natalitas di Taiwan terus merosot. Statistik Kementerian Dalam Negeri (MOI) menunjukkan, hingga akhir November 2026, jumlah bayi hanya sekitar 85.000 atau turun sekitar 50% dibanding periode yang sama tahun 2017, juga mencatat fenomena di mana angka mortalitas melampaui natalitas selama 71 bulan berturut-turut. Dokter kandungan menyampaikan angka natalitas sepanjang 2026 dikhawatirkan jatuh di bawah 100 ribu.
+
+==Dr. Tsai Ke-hsin // Dokter kandungan, Rumah Sakit Adventis, Taiwan== Menurut saya, penyebabnya sangat beragam Bukan hanya satu faktor saja Namun juga meliputi lingkungan atau gaji secara keseluruhan Atau kesadaran wanita dalam memperjuangkan hak (emansipasi) mereka sendiri
+
+Seiring tren menikah dan melahirkan di usia lebih matang, dokter mengakui tingginya usia ibu yang melahirkan sudah cukup umum di klinik. Berdasarkan data Ditjen Peningkatan Kesehatan (HPA) Kementerian Kesehatan dan Kesejahteraan (MOHW), proporsi ibu yang melahirkan pada usia 35 tahun ke atas mencapai 33,51% pada 2025. Guna mengurangi risiko komplikasi ibu dan bayi serta kelainan kromosom, dokter mengimbau wanita yang punya anak agar merencanakan kehamilan sebelum usia 34 tahun, untuk meningkatkan peluang hamil.
+
+
+---
+### Kuil Zinan bagikan koin keberuntungan, 100.000 warga antre di tengah suhu dingin
+
+*2027-01-01 17:06｜Jonathan*
+
+Sebanyak 100.000 orang memadati Kuil Zinan di Nantou pada hari pertama 2027. Warga rela mengantre sepanjang 7 km demi mendapatkan koin keberuntungan yang diharapkan dapat membawa nasib baik pada Tahun Kambing ini.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306717%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Antrean sepanjang 7 km muncul di depan Kuil Zinan, Nantou. Suhu dingin tak menyurutkan minat ratusan ribu warga untuk memperoleh koin keberuntungan Tahun Kambing. Mempertimbangkan cuaca dingin dan pengunjung yang membludak, pihak penyelenggara memutuskan untuk membagikan koin lebih awal. Posisi terdepan ditempati oleh Bapak Chang dari Changhua yang telah tiba sejak pk 05:00 subuh pada hari sebelumnya, yang berarti ia telah menunggu selama sehari penuh. Menariknya, ini adalah tahun kedua di mana ia berhasil menempati posisi pertama dalam antrean.
+
+
+---
 ### 總統元旦肯定台灣經濟成長 強調台灣、中國製造勿混為一談
 
 *2027-01-01 13:17｜更新：2027-01-01 17:09｜彭耀祖*
@@ -190,17 +340,17 @@
 
 
 ---
-### 污染疑慮成為選舉攻防焦點 賴指示移走水庫光電板
+### 民調顯示近4成民眾不安心 賴清德指示研究移走水庫光電板
 
-*2027-01-01 14:58｜更新：2027-01-01 15:02｜邱福財*
+*2027-01-01 14:58｜更新：2027-01-01 17:57｜邱福財*
 
-總統賴清德今（1）日的新年談話談到水庫光電板，這也成為九合一選舉最後攻防議題。他說已經指示行政院，研究把水庫光電板移到滯洪池或適合的地方。監督施政聯盟認為，民生水庫本來就不該裝設光電板；也有環保律師認為，這是在打壓綠能。
+總統賴清德今（1）日發表新年談話，談到水庫光電板成為九合一選舉最後攻防議題，表達遺憾，並指出，要避免杯弓蛇影效果，已經指示行政院要研究，把水庫光電板移到滯洪池或適合的地方。環團看法迥異，施政監督聯盟認為，民生水庫本來就不該裝設光電板，但環保律師卻認為、此舉在打壓綠能。
 
-烏山頭水庫裝設水域光電板，廣達11.5公頃，不過從清洗到光電板覆蓋水面，都出現污染水源的質疑聲浪，更在去（2026）年九合一地方選舉成了攻防。上午總統賴清德表示，雖然並無科學研究證明水庫光電板會污染水源，但民調顯示近40%民眾不安心，已指示研究移走水庫光電板。
-
-總統賴清德表示，「基於要避免杯弓蛇影的效果，我已經指示行政院應該要研究，把水庫上面的光電板移到滯洪池或適合的地方，讓民眾能夠安心。」
+烏山頭水庫裝設水域光電板，廣達11.5公頃，不過從清洗到光電板覆蓋水面，都出現污染水源的質疑聲浪，更在去（2026）年九合一地方選舉成了攻防。上午總統賴清德表示，雖然並無科學研究證明水庫光電板會污染水源，但民調顯示近4成民眾不安心，已指示研究移走水庫光電板。
 
 經濟部水利署副署長王藝峰說明，「我們會依照總統指示的方向來研議，如何來終止、提前來撤除契約。當然民生用水的水庫是最優先的。」
+
+台南市長陳亭妃則表示樂觀其成，希望行政院能盡快落實總統指示，也相信中央會有自己的配套方式。
 
 去年選前「七大太陽光電產業公協會」舉行記者會，澄清光電板絕無污染水庫水質，痛批抹黑者良心何在？而反核立場鮮明的環保律師詹順貴，認為總統此番言論恐怕是在屈從錯誤資訊、打壓再生能源，並否決蔡政府過去8年的政策方向。
 
@@ -236,27 +386,35 @@
 ---
 ### 總統府國防特展秀無人載具 國軍擬購1320艘無人艇
 
-*2027-01-01 15:29｜謝政霖*
+*2027-01-01 15:29｜更新：2027-01-01 17:22｜謝政霖*
 
-總統府元旦開放民眾參觀，今（2027）年還特別規劃台灣國防產業特展，聚集龍德、台船、雷虎科技等11家單位，現場展示無人機、無人艇，包括龍德展出「黑鯨」水下無人載具，漢翔則秀出偵打一體的黑翼X無人機。參觀民眾表達支持，肯定國防自主的重要性。
+總統府元旦開放民眾參觀，今（2027）年還特別規劃台灣國防產業特展，聚集龍德、台船、雷虎科技等11家單位，現場展示無人機、無人艇，包括龍德展出「黑鯨」水下無人載具，漢翔則秀出偵打一體的黑翼X無人機，董事長曹進平親自向賴總統介紹無人機性能，中科院則對外公開主動攔截無人機反制系統，參觀民眾表達支持國防展，肯定國防自主的重要性。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306704%2Fconversions%2FE2W3MfKbvLbSSlKMNvULvwVRsJDdnuZQ8O1sL7e5-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306733%2Fconversions%2FTFNi0CtnRzVrmucAZi7o0UhO5LDkMhmGGEudoXGM-cover_lg.webp&q=75"></div>
 
-總統賴清德仔細聆聽業者解說，關切國防自主。新年第一日，總統府開放國人參觀，也特別策劃台灣國防產業特展，匯集龍德造船、台船、雷虎科技、漢翔等11家單位，現場展示各式無人機、無人艇，民眾給予高度肯定。
+解說人員回答，「對，它的阻絕距離大概是30公里左右。」
+
+不只聽取無人機性能介紹，也主動發問，總統賴清德關切國防自主，新年第一天，總統府開放國人參觀，也特別策劃台灣國防產業特展，匯集龍德造船、台船、雷虎科技、漢翔等11家單位，現場展示各式無人機、無人艇，吸引民眾目光。
 
 民眾賴先生表示，「你如果靠那個用買的國外東西進來，那如果說人家不賣我，東西被人家堵住，那我們就沒得用，自主是一定要的。」
 
 民眾陳先生指出，「還是要有自主的研發能力，那國內很多廠商也都做這個應用。」
 
-漆黑船身、長度達9公尺，龍德造船打造的「黑鯨」水下無人載具，是展場焦點之一，可執行水下情報監測、反潛作戰、水雷反制；另外，龍德也同步展出「黑潮」無人艇。雷虎則加大力道布局無人載具，現場可見大型無人船USV 680，以及外觀吸睛的中型固定翼飛機。
+漆黑船身，長度達9公尺，這是龍德造船打造的「黑鯨」水下無人載具，可執行水下情報監測、反潛作戰、水雷反制。
 
-打造勇鷹高教機的漢翔也聚焦無人機發展，攜手成功大學打造黑翼X無人機，實現偵打一體，可搜索地面、海上目標，執行精準打擊，搶攻無人機訂單商機。
+龍德解說人員說明，「它的這個設計深潛深度是在300公尺左右。」
 
-解說人員說明，「它是有模組化的快拆設計，所以可以很快速的運輸組裝，然後再搭配它彈射架起飛跟攔截網回收。」
+雷虎近年加大布局無人載具，現場直擊中型固定翼飛機，特色是建造過程，可大幅縮短工時、降低成本；打造勇鷹高教機的漢翔，也聚焦無人機發展，漢翔董事長曹進平更親自向賴總統介紹，研發的黑翼X無人機，能實現偵打一體，可搜索地面、海上目標。
 
-中光電分別展示中程、長程無人機；至於中科院擺出勁蜂四型攻擊無人機，向國人展現台美共同研發成果。對於國軍規劃採購1320艘無人艇，首批先買120艘，有意參與投標的龍德、台船、雷虎等業者各自秀肌肉，互別苗頭意味濃厚。
+曹進平指出，「黑翼X無人機是由漢翔的團隊跟成功大學優秀團隊，合作開發的遊蕩式彈藥，是屬於自殺式攻擊無人機的一種。」
 
-台灣國防產業發展協會理事長吳明蔚補充，「越沒有外部依賴性的情況下，我們才能夠更自給自足、自立自強，所以沒錯，今（1）日不論說是如何做到整機都是台灣盡量自己製造，或是非紅這個供應鏈，都是符合這樣子需要。」
+中科院除了擺出勁蜂四型攻擊無人機，向國人展現台美共同研發成果，也公開主動攔截無人機反制系統，將無人機防禦半徑從原本5公里提高到50公里；至於台船展示國造潛艦海鯤號的模型，也向國人說明海測進度。
+
+台船解說人員表示，「海鯤號軍艦現在進度已進入深水潛航，相信我們台船的造艦團隊會堅持品質跟安全，達到交艦的目的。」
+
+對於國軍規劃採購1320艘無人艇，首批先買120艘，有意參與投標的龍德、台船、雷虎等業者，在國防展各自秀肌肉，互別苗頭意味濃厚。
+
+台灣國防產業發展協會理事長吳明蔚補充，「越沒有外部依賴性的情況下，我們才能夠更自給自足、自立自強，所以沒錯，今天不論說是如何做到整機都是台灣盡量自己製造，或是非紅這個供應鏈，都是符合這樣子需要。」
 
 台海情勢嚴峻，凸顯國防自主的重要性。吳明蔚表示，台灣擁有AI、資安、智慧製造優勢，現階段如何落實MIT、建立非紅供應鏈，是國內業者致力達成的目標。
 
@@ -1175,149 +1333,3 @@ Trong khi cả thế giới háo hức chào đón năm mới 2027, nhiều khu 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306659%2Fcover.bmp&q=75"></div>
 
 Buổi tổng duyệt trước đêm giao thừa đã hoàn tất, quả cầu pha lê khổng lồ tại Quảng trường Times Square New York nước Mỹ được kết từ 5.280 viên pha lê, quả cầu sẽ cùng 180.000 điều ước trên những mảnh giấy màu rực rỡ, hứa hẹn sẽ tạo nên màn trình diễn đón năm mới 2027 vô cùng hoành tráng, dự kiến khu vực sẽ đón hơn một triệu người đến tham dự. Cảnh sát huy động hàng nghìn nhân viên cùng lực lượng chống máy bay không người lái để thắt chặt an ninh.Trong khi bão mùa đông và bão tuyết liên tiếp càn quét hai bờ Đông,Tây nước Mỹ, khiến nhiều tuyến đường bị phong tỏa, mất điện và giao thông tê liệt. Hơn 700 chuyến bay tại sân bay San Francisco bị ảnh hưởng, Los Angeles thậm chí phải hủy các hoạt động đón năm mới.
-
-
----
-### ทลายแก๊งลักไก่-เป็ดในฟาร์มที่หยุนหลิน รวบ 5 ใน 7 สัญชาติเวียดนาม
-
-*2027-01-01 10:41｜กฤษณัย ไสยประภาสน์*
-
-หลังพบโจรโผล่ฟาร์มสัตว์ปีกหลายแห่งในหยุนหลิน ตำรวจสืบสวนขยายผลจนจับกุมผู้ต้องหาได้ 7 คน ในจำนวนนี้เป็นชาวเวียดนาม 5 คน ซึ่งมีทั้งแรงงานต่างชาติและผู้ตั้งถิ่นฐานใหม่ หลังตรวจสอบพบฟาร์มในหยุนหลินและจางฮั่วเสียหายรวม 7 แห่ง ไก่และเป็ดถูกขโมยรวม 2,200 ตัว พร้อมทลายเครือข่ายรับซื้อของโจรได้ด้วย
-
-เจ้าหน้าที่ตำรวจควบคุมตัวคนร้ายไปยังสถานที่จัดการไก่-เป็ดที่ขโมยมา เพื่อส่งขายต่อตามช่องทาง ช่วงที่ผ่านมาเกิดเหตุ 7 ฟาร์มเลี้ยงไก่-เป็ดในหยุนหลิน และจางฮั่ว ถูกลักขโมยไปกว่า 2200 ตัว มูลค่ากว่า 8.8 แสนเหรียญไต้หวัน
-
-รวบ 2 ไต้หวัน 5 เวียดนาม หนึ่งในเวียดนามถูกส่งเข้าคุกเพราะมีหมายจับ แก๊งนี้ตั้งเป้าฟาร์มที่ไม่มีกล้องมอนิเตอร์ในพื้นที่ห่างไกล และใช้ป้ายทะเบียนรถที่ขโมยมาก่อคดี เมื่อขโมยมาได้ ก็จะไปเก็บไว้ในฟาร์มร้างเป็นการชั่วคราว
-
-==ไช่เซิ่งห้าว// ผอ.สำนักอัยการหยุนหลิน== เมื่อสอบปากคำแล้ว ตั้งข้อหาลักขโมยตามกฎหมายอาญามาตรา 320 นายไช่ฯ กับนางเหงียน 3 คน รวม 4 คน ส่วนที่เหลือ 3 คน กระทำผิดมาตรา 321 หลักฐานครบถ้วน และอาจหลบหนีหรือสมคบผู้ก่อเหตุ/พยาน ในการให้ปากคำหรือกระทำผิดซ้ำ ศาลท้องถิ่นหยุนหลินจึงเห็นชอบอายัดตัว 3 ผู้ต้องหา
-
-ผู้ต้องหานำไก่เป็ดที่ขโมยมาชำแหละ และส่งขายตลาด บางส่วนถูกส่งไปขายในราคาถูกที่ไถหนาน สถานีป้องกันโรคเปิดเผยว่า เนื้อไก่เป็ดที่ไม่มีแหล่งที่มาแน่ชัด อาจเสี่ยงมีโรคติดต่อ โทษปรับสูงสุด 1 ล้านเหรียญไต้หวัน และหากทำให้เกิดการระบาด มีโทษจำคุกไม่เกิน 3 ปี
-
-
----
-### ช่วงตรุษจีนใช้มาตรการตั๋วไม่ระบุที่นั่งบางขบวน เปิดจองล่วงหน้า
-
-*2027-01-01 10:40｜กฤษณัย ไสยประภาสน์*
-
-เมื่อวานนี้ (30 ธ.ค. 69) รถไฟความเร็วสูงไต้หวัน (THSR) ประกาศแผนรองรับผู้โดยสารช่วงตรุษจีน ใน 2 วันสุดท้ายของวันหยุด จะใช้ระบบตั๋วไม่ระบุที่นั่งเฉพาะบางขบวน พร้อมจำกัดขบวน ตู้โดยสาร และคุมจำนวนตั๋ว โดยจะเปิดจำหน่ายตั๋วในวันที่ 5 มกราคมนี้
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306673%2Fcover.bmp&q=75"></div>
-
-เทศกาลไหว้พระจันทร์ที่ผ่านมา ผู้โดยสารไม่ระบุที่นั่งทะลักเข้าไปยังตู้โดยสารชั้นธุรกิจ ขณะที่ผู้โดยสารพุ่งสูงถึง 348,000 คนครั้ง/วัน สูงสุดเป็นประวัติการณ์ THSR ไต้หวัน คาดว่ายอดผู้โดยสารเฉลี่ยต่อวันในช่วง 2 วันสุดท้ายของวันหยุดตรุษจีนจะพุ่งสูงถึง 360,000 คนครั้ง จึงงัดมาตรการ "ตั๋วไม่ระบุที่นั่งเฉพาะขบวนเวลาเร่งด่วนพิเศษ" เป็นครั้งแรก โดยใช้ระบบ "จำกัดโควตา" และเปิดให้จองล่วงหน้า
-
-==หวัง ยวิ่นถิง// ผู้จัดการอาวุโสฝ่ายปฏิบัติการ รถไฟความเร็วสูงไต้หวัน== บนตู้โดยสารจะเห็นได้ชัดว่า ส่วนไหนเป็น “ขบวนระบุที่นั่ง” และขบวนไหนเป็น “ตู้ไม่ระบุที่นั่ง” ดังนั้นขั้นตอนการซื้อตั๋ว จึงใช้วิธีการเดียวกับตั๋วระบุที่นั่ง
-
-เทศกาลตรุษจีนนี้ รถไฟความเร็วสูงไต้หวันจะใช้ตารางเดินรถแบบยืดหยุ่นที่ "กระจายเที่ยวเดินรถให้ทั่วถึง" โดยจัดตู้โดยสารไม่ระบุที่นั่งไว้เที่ยวละ 5 ถึง 6 ตู้ พร้อมมอบส่วนลดสูงสุด 23% สำหรับตู้โดยสารระบุที่นั่งใน "ช่วงไม่เร่งด่วน" ของ 2 วันหยุดสุดท้ายของเทศกาล ตั้งแต่เวลา 12:00 น. ถึง 20:00 น.
-
-นอกจากนี้ THSR ไต้หวัน ยังประกาศว่า จะปรับตารางเดินรถเป็นครั้งแรกในรอบ 20 ปี เพื่อต้อนรับตู้ขบวนรถใหม่ในเดือน ก.ค. ปีหน้า ตั้งแต่ 15 มี.ค. โดยจะเพิ่มเที่ยวเดินรถอีก 5 เที่ยว เที่ยวด่วนหยุนหลินเจียอี้ ด่วนพิเศษไทเป-เกาสง และ เที่ยวด่วนไถหนาน เป็นเที่ยวประจำแล้ว ยังจะเพิ่มเวลาจอดรับผู้โดยสารที่มาจากสนามบินอีก 3 นาที
-
-
----
-### น้องเขยชาวอินโดฯ บริจาคตับช่วยพี่เขย รพ. แพทย์เกาสง ผ่าตัดสำเร็จ
-
-*2027-01-01 10:40｜จารุวรรณ สุทธิธนกูล*
-
-จากสถิติพบว่าทั่วไต้หวันมีผู้ป่วยรอปลูกถ่ายตับเกือบพันราย คุณหลิว วัย 65 ปี ป่วยเป็นมะเร็งตับ และมีภาวะกลับมาเป็นซ้ำหลังรักษา ทำให้การปลูกถ่ายตับเป็นทางเดียวที่จะรักษาให้หายขาดได้ เนื่องจากภรรยาและลูกชายไม่สามารถบริจาคได้ น้องชายของภรรยาที่อยู่อินโดนีเซียจึงเดินทางมาไต้หวัน เพื่อบริจาคตับบางส่วนช่วยชีวิตพี่เขยและครอบครัวพี่สาว
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306672%2Fcover.bmp&q=75"></div>
-
-==ภรรยาของคุณหลิวผู้รับบริจาค== ต้องขอบคุณแม่ของฉันด้วย ท่านบอกให้น้องชายทำความดี ช่วยสามีฉันต่อลมหายใจให้มีชีวิตอยู่ต่อไป
-
-โรงพยาบาลมหาวิทยาลัยการแพทย์เกาสง ผ่าตัดปลูกถ่ายตับจากผู้บริจาคข้ามประเทศสำเร็จ คุณหลิว วัย 65 ปี ป่วยเป็นมะเร็งตับ และมีภาวะกลับมาเป็นซ้ำหลังรักษา ทำให้การปลูกถ่ายตับเป็นทางเดียวที่จะรักษาให้หายขาดได้ เนื่องจากภรรยามีข้อจำกัดด้านสุขภาพ ส่วนลูกชายยังอายุไม่ถึงเกณฑ์บริจาค น้องชายของภรรยาที่อยู่อินโดนีเซียจึงเดินทางมาไต้หวัน เพื่อบริจาคตับบางส่วนช่วยชีวิตพี่เขย ทั้งนี้ กระบวนการปลูกถ่ายตับข้ามประเทศต้องผ่านการเดินเรื่อง การตรวจสอบจริยธรรมทางการแพทย์ และกำแพงภาษา โดยปัจจุบันทั้งคู่ฟื้นตัวหลังผ่าตัดได้ดี
-
-
----
-### อู๋ก้วนเหว่ยไต่เชือกข้ามยอดเขาเสวี่ยซาน ทุบสถิติความสูงไต่เชือกในไต้หวัน
-
-*2027-01-01 10:39｜กฤษณัย ไสยประภาสน์*
-
-กีฬาเดินไต่เชือก (Slackline) ได้รับความนิยมมากขึ้นในระดับนานาชาติ ล่าสุด อู๋กวนเหว่ย นักเดินไต่เชือกชาวไต้หวัน ได้เดินไต่เชือกบนยอดเขาเสวี่ยซาน ที่มีความสูงกว่า 3,800 เมตรจากระดับน้ำทะเล ทุบสถิติสูงสุดในไต้หวัน โดยเขาหวังว่ากีฬานี้จะช่วยให้โลกได้เห็นความงามของภูเขาไต้หวัน
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306671%2Fcover.bmp&q=75"></div>
-
-ยอดเขาหลักของเสวี่ยซานซึ่งมีความสูงกว่าระดับน้ำทะเล 3,800 เมตร ตัดกันอย่างชัดเจนกับสายสลิงแบนที่ขึงพาดข้ามหุบเขาระหว่างยอดเขาสองลูก อู๋ก้วนเหว่ย ทรงตัวด้วยแขนสองข้างท่ามกลางกระแสลมแรง เดินข้ามระยะทาง 280 เมตร ทุบสถิติระดับความสูงของการเดินสลิงในไต้หวัน
-
-==อู๋ก้วนเหว่ย//นักเดินไต่เชือกไต้หวัน== ส่วนตัวของผมรู้สึกว่าเหมือนกับยืนอยู่บนจุดสูงสุดของไต้หวัน ทั้งสองข้างโอบด้วยขุนเขา ไกลออกไปเป็นท้องทะเล มุมมองนี้ช่างวิเศษจริง ๆ
-
-กว่าจะได้เห็นทัศนียภาพอันตระการตาของขุนเขาและท้องทะเล การเตรียมความพร้อมเป็นสิ่งจำเป็นที่ขาดไม่ได้ อู๋ก้วนเหว่ย บอกว่า นอกจากต้องขึงสายสลิงฝึกซ้อมในพื้นที่โล่งเพื่อฝึกฝนเป็นประจำแล้ว ยังต้องฝึกฝนสมรรถภาพร่างกายและการแบกสัมภาระเพื่อรับมือขุนเขาสูงอีกด้วย เขาย้ำว่าเป้าหมายของการเดินสลิงครั้งนี้ไม่ใช่เพื่อทำลายสถิติหรือพิชิตยอดเขาสูง แต่ต้องการใช้กีฬารูปแบบใหม่นี้ แนะนำความงดงามของขุนเขาในไต้หวันให้ทั่วโลกได้รู้จัก
-
-==อู๋ก้วนเหว่ย// นักเดินไต่เชือกไต้หวัน== ใช้ขุนเขาสูงของไต้หวันเป็นหัวใจ แล้วเดินสลิงกลางเวหาเป็นสื่อกลาง สร้างสรรค์งานศิลปะภูมิทัศน์เหล่านี้ เพื่อเปลี่ยนให้กลายเป็นนามบัตร เพื่อทำห้ผู้คนทั่วโลกได้รับรู้ว่า แท้จริงแล้วภูเขาของไต้หวันนั้นสวยงามมากขนาดไหน
-
-ไต้หวันเพียบพร้อมด้วยภูมิรัฐศาสตร์อันสวยงาม ขุนเขาสูงกว่า 3000 เมตร มีมากกว่า 260 ลูก สมาคมไต่เชือกไต้หวันระบุว่า ไต้หวันเป็นที่ที่เหมาะสมกับกีฬาไต่เชือก เพียงแต่ว่าเพิ่งเริ่มต้นเท่านั้น ยังต้องใช้กำลังคนอีกมาก และวางระเบียบเพื่อความปลอดภัยด้วย
-
-ก.กีฬาไต้หวันได้ระบุให้การไต่เชือกเป็นกีฬาเกิดใหม่ และมีโอกาสให้เงินอุดหนุนช่วยเหลือพัฒนา จัดการแข่งขันระดับชาติ สมาคมฯ ระบุอีกว่า รัฐบาลผลักดันการเปิดป่า ซึ่งเป็นโอกาสทองของกีฬาไต่เชือก จึงหวังว่าทัศนีภาพอันงดงามของป่าและขุนเขาจะดึงดูดให้กีฬานี้แพร่หลายมากขึ้น
-
-
----
-### พายุฤดูหนาวถล่มสหรัฐฯ พายุหิมะป่วนคมนาคมช่วงวันหยุดปีใหม่
-
-*2027-01-01 10:39｜จารุวรรณ สุทธิธนกูล*
-
-ในขณะที่ทั่วโลกเตรียมฉลองปีใหม่ แต่ชายฝั่งตะวันออกและตะวันตกของสหรัฐฯ กลับเผชิญพายุฤดูหนาวและพายุหิมะต่อเนื่อง ส่งผลให้การคมนาคมปั่นป่วน อย่างไรก็ตาม งานเคานต์ดาวน์ที่ไทมส์สแควร์ นิวยอร์ก ยังคงคาดว่าจะมีผู้เข้าร่วมงานนับล้าน ตำรวจจึงระดมกำลังหลายพันนายเพื่อยกระดับการรักษาความปลอดภัย
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306670%2Fcover.bmp&q=75"></div>
-
-จัตุรัสไทม์สแควร์ นครนิวยอร์ก เผยโฉมลูกบอลคริสตัลยักษ์ที่ประดับด้วยแผ่นคริสตัลถึง 5,280 ชิ้น และในคืนนี้ จะมีการโปรยกระดาษสีที่บรรจุคำอธิษฐาน 180,000 ข้อความ เพื่อต้อนรับปีใหม่ โดยคาดว่าจะมีผู้ร่วมงานนับล้านคน ตำรวจจึงระดมกำลังหลายพันนายรวมถึงหน่วยต่อต้านโดรนเพื่อยกระดับการรักษาความปลอดภัย ขณะที่ชายฝั่งตะวันออกและตะวันตกของสหรัฐฯ เผชิญพายุฤดูหนาวและพายุหิมะพัดถล่มอย่างต่อเนื่อง ส่งผลให้ไฟฟ้าดับ การจราจรโกลาหล และต้องปิดถนนหลายสาย สนามบินซานฟรานซิสโก รัฐแคลิฟอร์เนีย มีเที่ยวบินได้รับผลกระทบกว่า 700 เที่ยว ด้านนครลอสแอนเจลิสประกาศยกเลิกงานเคานต์ดาวน์อย่างเป็นทางการแล้ว
-
-
----
-### Adik ipar datang dari Indonesia untuk menjadi donor transplantasi hati
-
-*2027-01-01 10:36｜Maidin Hindrawan*
-
-Seorang pria bermarga Liu berusia 65 tahun menderita kanker hati yang terus kambuh, transplantasi hati menjadi satu-satunya jalan untuk menyembuhkan penyakitnya, namun kondisi istri dan putranya tidak memungkinkan menjadi donor. Akhirnya, adik laki-laki istrinya yang berkewarganegaraan Indonesia datang ke Taiwan untuk mendonorkan sebagian hatinya.
-
-==Nyonya Liu // Istri penerima donor== Terima kasih juga kepada ibu saya Ia bilang tidak ada salahnya menjadi orang baik Membantu suami saya dan menyelamatkan satu nyawa
-
-Kaohsiung Medical Universiity Chung-Ho Memorial Hospital (KMUH) baru-baru ini menyelesaikan operasi transplantasi hati dari donor hidup lintas negara. Seorang pria bermarga Liu menderita kanker hati yang berulang kali kambuh meski telah menjalani berbagai pengobatan. Transplantasi hati menjadi satu-satunya pilihan untuk menyembuhkan penyakitnya. Namun, istrinya tidak bisa menjadi donor karena kondisi kesehatan, dan putranya belum memunuhi batas usia minimum. Akhirnya, adik iparnya berinisiatif datang dari Indonesia untuk menjadi donor. Menurut KMUH, transplantasi internasional menghadapi tantangan seperti prosedur administrasi yang kompleks, tinjauan etika medis, dan kendala bahasa. Kedua pasien saat ini dalam kondisi pemulihan yang baik pasca operasi.
-
-
----
-### Kasus pencurian unggas di Changua+Yunlin, 5 dari 7 oknum adalah warga Vietnam
-
-*2027-01-01 10:36｜Jonathan*
-
-Sejumlah peternakan unggas di Kabupaten Yunlin belakangan menjadi sasaran pencurian beruntun. Tujuh tersangka telah diamankan, lima di antaranya adalah warga Vietnam berstatus pekerja migran atau penduduk baru. Polisi selain menemukan bahwa mereka telah mencuri lebih dari 2.200 ekor ayam dan bebek dari tujuh peternakan unggas di Yunlin dan Changhua, juga berhasil membongkar jaringan penadah hasil curiannya.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306668%2Fcover.bmp&q=75"></div>
-
-Tersangka dikawal polisi ke area penampungan unggas sementara berisi ayam dan bebek hasil curian yang akan dijual melalui sejumlah jalur pemasaran. Belakangan ini, tujuh peternakan unggas di wilayah Yunlin dan Changhua telah menjadi korban pencurian, dengan total 2.200 ekor ayam dan bebek senilai NT$880.000 digasak tersangka.
-
-Oknum terdiri dari dua warga Taiwan dan lima warga Vietnam, salah satunya yang merupakan PMA Vietnam diamankan karena merupakan buronan berstatus gelap. Mengincar peternakan unggas di area terpencil atau yang tidak dilengkapi kamera pengawas, sindikat ini menggunakan kendaraan berpelat nomor curian untuk membawa ayam serta bebek yang dicuri ke sebuah area terlantar untuk ditampung sementara.
-
-==Tsai Sheng-hao // Ketua Jaksa Distrik Yunlin== Hasil investigasi kejaksaan menetapkan 3 tersangka Vietnam, yakni pria bermarga Zhan, Tsai, dan wanita bermarga Nguyen Semuanya terlibat pelanggaran hukum pidana (KUHP) Pasal 321 terkait tindak pidana pencurian Sehubungan dengan bukti kuat terkait dugaan persekongkolan dan risiko kabur Serta potensi melakukan kejahatan berulang kali Permohonan penahanan inkomunikado bagi ke-3 oknum telah diajukan Kepada kejaksaan distrik Yunlin
-
-Pelaku menyembelih dan menjual sebagian unggas curian di pasar setempat, sisanya dibawa ke Tainan untuk dijual dengan harga miring. Pusat Karantina Hewan dan Tumbuh-tumbuhan memperingatkan, unggas tanpa sertifikasi kesehatan yang tak jelas asal-usulnya berisiko menularkan penyakit. Pelanggar berpotensi didenda maksimal NT$1 juta dan terancam hukuman penjara hingga tiga tahun jika tindakan mereka memicu perebakan wabah penyakit.
-
-
----
-### Wu Kuan-wei cetak rekor akrobat funambulisme di atas ketinggian di Taiwan
-
-*2027-01-01 10:36｜Jonathan*
-
-Atlet funambulisme asal Taiwan, Wu Kuan-wei (吳冠緯) baru-baru ini menantang dirinya berjalan di atas tali yang direntangkan di antara puncak Gunung Xueshan pada ketinggian lebih dari 3.800 meter dan melintasi bentangan sepanjang 280 meter, mencatat rekor baru untuk ketinggian aktivitas funambulisme di Taiwan. Melalui olahraga baru ini, Wu berharap dapat memperkenalkan keindahan pegunungan tinggi Taiwan kepada dunia.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306667%2Fcover.bmp&q=75"></div>
-
-Seutas tali tambang terbentang di antara puncak dan lembah Gunung Xueshan yang menjulang di ketinggian lebih dari 3.800 meter. Atlet bernama Wu Kuan-wei ini berhasil berjalan menempuh jarak 280 meter di atasnya dari puncak utama Gunung Xueshan menuju puncak Beilingjiao sambil melawan embusan angin kecang hanya dengan merentangkan lengan guna menjaga keseimbangan, mencatat rekor baru untuk akrobat funambulisme pada ketinggian di Taiwan.
-
-==Wu Kuan-wei // Atlet funambulisme== Saya merasa seolah-olah berada di titik pandang tertinggi di Taiwan Kedua sisi merupakan pegunungan Garis samudra terbentang sejauh mata memandang Sudut pandang tersebut sangat unik dan istimewa
-
-Akrobat ini membutuhkan persiapan matang. Wu mengungkapkan, selain rutinitas latihan yang mencakup pemasangan tali di area terbuka untuk mengasah keseimbangannya, ia juga melakukan latihan angkat berat guna mendaki gunung di bawah kondisi prima. Namun, ditegaskan bahwa ia tak bermaksud mencetak rekor atau berupaya menaklukkan gunung, sebaliknya, ia ingin memanfaatkan olahraga yang sedang naik daun ini untuk menjelajahi lanskap dan menyajikan perspektif unik sekaligus memperkenalkan keindahan pegunungan Taiwan kepada dunia.
-
-==Wu Kuan-wei // Atlet funambulisme== Pada utamanya, (saya) memanfaatkan pegunungan Taiwan Dan menggunakan olahraga funambulisme sebagai media Untuk merancang sebuah seni lanskap Yang dijadikan sebagai sebuah kartu nama Agar semua warga dunia mengetahui betapa indahnya Pegunungan yang ada di Taiwan
-
-Kaya akan keragaman lanskap geografisnya, Taiwan memiliki total 260-an puncak gunung di atas ketinggian 3.000-an meter. Asosiasi CTSLA (Chinese Taipei Slackline Association) menyampaikan, Taiwan merupakan destinasi ideal untuk olahraga funambulisme. Namun, berhubung olahraga ini belum dikenal secara awam, sarana infrastruktur yang dibutuhkan masih sedang dibangun, mencakup sistem pemasangan tali dan menyusun pedoman keselamatan.
-
-Kementerian Olahraga telah menetapkan funambulisme sebagai cabang olahraga baru per 2026. Ke depannya, pemerintah berpeluang menyediakan subsidi dan bimbingan serta menyelenggarakan lomba tingkat nasional. Inisiatif pemerintah untuk meningkatkan akses ke area kehutanan dan pegunungan merupakan suatu kesempatan emas untuk mempromosikan cabang olah raga ini lewat daya tarik pemandangan alam Taiwan.
-
-
----
-### Badai musim dingin melanda AS, salju kacaukan lalu lintas libur akhir tahun
-
-*2027-01-01 10:35｜Maidin Hindrawan*
-
-Menjelang momen menyambut tahun baru 2027, wilayah pesisir timur dan barat Amerika Serikat tengah dilanda badai musim dingin dan badai salju yang menimbulkan kekacauan lalu lintas. Meski demikian, Times Square di New York diperkirakan tetap akan dipadati sekitar satu juta orang pada malam pergantian tahun. Polisi pun mengerahkan ribuan personel dan memperketat pengamanan.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306666%2Fcover.bmp&q=75"></div>
-
-Bola kristal raksasa di Times Square, New York, telah menjalani uji coba terakhir pada tanggal 30 Desember menjelang perayaan malam Tahun Baru. Tahun ini, bola kristal tersebut dihiasi 5.280 keping kristal. Sebanyak 180 ribu harapan akan disimbolkan melalui potongan kertas warna-warni yang ditebarkan pada momen menyambut datangnya tahun 2027. Lebih dari satu juga orang diperkirakan memadati lokasi, polisi pun siap mengerahkan ribuan personel untuk pengamanan. Di tengah persiapan menyambut tahun baru, wilayah pesisir timur dan barat AS tengah dilanda badai musim dingin dan badai salju yang mengakibatkan penutupan jalan, pemadaman listrik, serta kekacauan lalu lintas. Di Bandara Internasional San Francisco, California, lebih dari 700 penerbangan terdampak; sementara Los Angeles juga telah mengumumkan pembatalan sejumlah kegiatan perayaan malam Tahun Baru.

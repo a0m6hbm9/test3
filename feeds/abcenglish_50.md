@@ -1,3 +1,13 @@
+### Strikes on home, vehicle kill 12 people in Gaza City
+
+*2027-01-01 09:58*
+
+Near-daily Israeli attacks in Gaza have continued ​since Israeli Prime Minister Gadi Eisenkot took office on December 10.
+
+標籤：Unrest, Conflict and War
+
+
+---
 ### PM praises 'terrific' Pat Cummins for 68-minute sandpaper press conference
 
 *2027-01-01 08:50*
@@ -68,11 +78,11 @@ Nick Minchin, a former finance minister and the former Australian consul-general
 
 
 ---
-### Person dead, major police response to 'serious incident' in WA town
+### Manhunt underway after woman killed, another injured in random attack
 
 *2027-01-01 05:49*
 
-Significant police resources are being sent to a "serious incident" in the Western Australian towns of Wagin and Dumbleyung, 230 kilometres south-east of Perth.
+A massive manhunt is underway after a random attack on a remote WA road that has left one woman dead and another seriously injured.
 
 標籤：Crime、Accidents and Emergency Incidents
 
@@ -235,13 +245,3 @@ Canberra's first baby of 2027 was born just after midnight and was named after t
 Police charge a 72-year-old man who was filmed allegedly overtaking a police car in the Perth Hills while doing 70 kilometres per hour above the speed limit, as WA's road toll hits an 18-year high.
 
 標籤：Police、Crime、Courts
-
-
----
-### 'Sorcery' of working dogs makes life easier for this Queensland cattlewoman
-
-*2027-01-01 02:00｜Aimee Mitchell*
-
-Meet Amanda Loader, the Central Queensland cattlewoman who is taking her passion for working dogs from the paddock to the TV screen as one of the contestants in the fifth season of ABC's Muster Dogs.
-
-標籤：Reality TV、Agriculture、Livestock Farming、Human Interest、ABC

@@ -1,3 +1,27 @@
+### China vows to retaliate over 'vile' US car sales ban
+
+*2027-01-01 17:59｜Robert Yeap*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883675_1_20270101132130.jpg&q=70"></div>
+
+The US ban comes at a time when Chinese cars have been selling well in overseas markets. File photo: Reuters
+
+China vowed on Friday to take retaliatory measures after Washington banned the sale of its vehicles in the United States, slamming the move as "vile". US President Donald Trump signed legislation this week banning the sale of Chinese vehicles in the domestic market until at least 2042. The move came more than a year into a fragile trade war truce between Beijing and Washington, and after President Xi Jinping and Trump met four times throughout 2026. "We will take resolute countermeasures to firmly safeguard national sovereignty, security and development interests," a Commerce Ministry spokesperson said. "The US action is a quintessential example of unilateralism and protectionism, severely violating fundamental World Trade Organization principles," the ministry said in a statement. It is "extremely vile in nature", and China "firmly opposes the US Congress's insistence on pushing this legislation forward", it added. (AFP)
+
+
+---
+### Utility fees and fares climb as New Year rolls in
+
+*2027-01-01 17:23*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883677_1_20270101132730.jpg&q=75"></div>
+
+The electricity tariff increases take effect on Friday. File photo: RTHK
+
+The public will have to dig deeper into their pockets with the arrival of the New Year as power tariffs, bus and ferry fares, and Housing Authority-managed car park charges rise. The city’s two energy giants, CLP Power and Hongkong Electric, are raising their tariffs by 1.8 percent and 7.9 percent year on year, respectively. The increases, which take effect on Friday, bring the per-unit average net tariff to 143.2 cents at CLP and 176.2 cents at HK Electric – though the latter utility's fuel charge is actually 2.2 percent lower than last month's. Monthly fees are rising by HK$150 for covered spaces and HK$130 for open spaces at Housing Authority car parks, while the hourly rates for cars, light goods vehicles and motorcycles will go up by HK$1. Under an electric vehicle pilot scheme, "shared charging zones" have been set up at 27 selected car parks, allowing monthly users to take turns juicing up. Three franchised bus operators will raise fares on Sunday, with the vast majority of commuter routes seeing increases of HK$2 or less per trip. KMB fares will rise by an average of 7.3 percent, Citybus by 9 percent, and New Lantao Bus by 8.5 percent. Starting on January 25, fares for Star Ferry’s Central-Tsim Sha Tsui and Wan Chai-Tsim Sha Tsui routes will rise by between 60 cents and HK$1 per trip on weekdays and HK$1 and HK$1.80 on weekends. That will result in, for example, the adult fare for an upper-deck trip between Central and Tsim Sha Tsui costing HK$6 on weekdays and HK$8.30 on weekends and public holidays. There is better news for people making higher and longer trips as several carriers – Cathay Pacific, HK Express, Hong Kong Airlines and Greater Bay Airlines – have lowered fuel surcharges on multiple routes starting on Friday.
+
+
+---
 ### Hopes spike for peace in 2027 as year of tumult ends
 
 *2027-01-01 16:41*
@@ -591,27 +615,3 @@ Arsenal came from behind to beat Fulham 2-1 and extend their Premier League lead
 Ousted Israeli PM Benjamin Netanyahu has reportedly requested an extension of his stay at the official prime minister's residence. File photo: Reuters
 
 Gadi Eisenkot may have ousted Benjamin Netanyahu from office, but he has yet to physically replace his predecessor at the official prime minister's residence, according to Israeli media. Instead, Eisenkot has been forced to reside in a hotel as Netanyahu refuses to leave the state property, weeks after he was removed as the head of government. Israel's longest-serving prime minister had initially said he would leave on January 10, exactly a month after Eisenkot took office. But he now rejects that date, saying his private residence requires work to meet security standards set by the Shin Bet intelligence agency for former prime ministers, according to reports. Netanyahu's spokesman Doron Spielman on Wednesday accused the new government of "trying to engineer a 'daily scandal' to deflect attention away from its failures." Netanyahu and his wife Sara "are waiting to return to their private home once the security reinforcements ordered by the Shin Bet are complete," Spielman said. He did not specify how long this would take but said "the Netanyahus will pay the rent out of their own pocket until they can return to their private home." The residence involved in the standoff is a complex temporarily assigned to the head of government, as the prime minister's permanent residence in Jerusalem has been under renovation since 2021. Channel 12 reported on Tuesday evening that Netanyahu, now the leader of the opposition, had requested a one-month extension to remain in the property. Eisenkot's government has not publicly commented on the matter, but his associates told Channel 12 that the new prime minister was determined to move into the official residence as soon as possible, even if it meant staying in an apartment reserved for security personnel. If Netanyahu insists on staying, this could result in the prime minister and the opposition leader becoming neighbours. According to media reports, Netanyahu owns a house in Caesarea and a share in his parents' house in Jerusalem. The Netanyahus also have another home whose address is kept secret for security reasons, according to newspaper Haaretz, which published a lengthy investigation into the matter in June. (AFP)
-
-
----
-### German man charged with murder after building collapse
-
-*2026-12-31 07:10*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883450_1_20261231012250.jpg&q=75"></div>
-
-The four-storey building collapsed in Leverkusen, north of Cologne, after a pre-dawn explosion on Monday. Photo: Reuters
-
-German police on Wednesday charged a man suspected of having caused a huge blast that destroyed a four-storey residential building this week with eight counts of murder. The suspect, an unidentified 56-year-old man registered at the address of the demolished house, was found injured nearby. He is being treated in hospital and is not fit for questioning, police said. The building collapsed in Leverkusen, north of Cologne, after a pre-dawn explosion on Monday which sparked a massive rescue operation involving hundreds of firefighters and other emergency responders. Four people survived the disaster and eight people were killed. "The accused is strongly suspected of having set a fire in his apartment in a manner yet to be determined... triggering an explosion which, according to current findings, caused the residential building to collapse," police said in a statement. Police also charged the suspect with two counts of attempted murder, causing an explosion involving explosives that resulted in death, aggravated arson and arson resulting in death. Police earlier searched the man's vehicle to secure evidence, seizing a mobile phone and tablet believed to belong to the suspect. "In addition, investigators are currently reviewing video footage that reportedly shows the glow of a fire inside the building shortly before the collapse," an earlier police statement said. Bild daily reported that the unnamed suspect may have sought revenge against his estranged wife and her new partner, both of whom were among those killed – but this was not confirmed and police did not mention a suspected motive. (AFP)
-
-
----
-### Snapchat to pay up to US$500mn in addiction settlement
-
-*2026-12-31 07:09*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883451_1_20261231015256.jpg&q=75"></div>
-
-As part of the agreement, Snapchat will cap total use for young users at 90 minutes per day. File photo: Reuters
-
-Snapchat on Wednesday became the latest social media company to strike an agreement with US states to settle a youth addiction suit, imposing time limits for users younger than 18. The agreement, which requires approval by a US court, comes on the heels of a mammoth settlement between states and Meta announced in August in which the Facebook and Instagram parent agreed to significant restrictions to resolve claims it deliberately engineered its platforms to hook young users. "We may be in California, but this is not the Wild West," said California Attorney General Rob Bonta at a news conference with other prosecutors from US states. "Companies cannot break the law and use innovation as an excuse," Bonta said. "That goes for Meta, that goes for Snap, and it goes for every platform our kids log into." Under the settlement with 39 attorneys general from US states and territories, Snapchat will cap total use for young users at 90 minutes per day. The agreement also requires Snapchat to pay US$350 million to currently participating US states and territories. The sum could reach US$500 million if additional US states join the agreement, Snapchat said. Besides designing the social media and messaging platform in ways to prolong use, an investigation showed Snapchat also allowed adults to befriend teens easily and to easily send or receive nude photos, Bonta's office said in a press release. "Today's agreement introduces stronger protections for teens and more control for parents," said Zachary Briers, general counsel of Snap Inc. "We're grateful to the bipartisan group of Attorneys General for working with us to reach this agreement." In the Meta case, the tech giant agreed to pay as much as US$16.7 billion to 51 states and territories. Texas reached a separate agreement with Meta, which increased the total payout to around US$18 billion. (AFP)

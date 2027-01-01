@@ -1,52 +1,8 @@
-### 以色列攻击加萨酿10死　2名儿童罹难
-
-*2027-01-01 08:50｜更新：2027-01-01 09:06｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2027%2F01%2Fnull-92621088.jpg%3Fver%3D56866a45&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社加萨市1日电） 加萨救援单位表示，以色列今天清晨在当地发动空袭并开火，导致10人丧生，死者中有2名儿童。
-
-法新社报导，哈玛斯（Hamas）当局辖下加萨（Gaza）民防机构指出，以色列无人机在加萨走廊中部迪尔巴拉（Deir al-Balah）以西发动攻击，造成2死、4伤。
-
-加萨民防机构通报，加萨市塔法区（Al-Tuffah）一栋房屋夜间遭攻击，另造成7人死亡，其中包括2名儿童。
-
-加萨民防机构发言人巴萨尔（Mahmoud Bassal）告诉法新社，另有1人在迪尔巴拉以东遭以色列军方开火击毙。
-
-
----
-### 乌克兰：俄罗斯违反停火协议　新年期间6名平民丧生
-
-*2027-01-01 08:35｜更新：2027-01-01 09:06｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2027%2F01%2Fnull-92621116.jpg%3Fver%3Dff9bfc18&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社基辅1日电） 乌克兰军方今天发布声明指控，俄罗斯发动无人机攻击及进行炮击，违反新年停火协议，造成6名平民丧生。
-
-法新社报导，乌克兰参谋总部在社群媒体指出，自停火第2阶段开始，截至2027年1月1日上午8时，已记录敌方5726起违规事件，包括4681起无人机攻击、990起炮击事件及55起突击。这些违规行为导致6名平民死亡、15人受伤。
-
-
----
-### 俄乌跨年休战48小时 停火状况大致维持
-
-*2027-01-01 07:50｜更新：2027-01-01 08:05｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2027%2F01%2Fnull-92620920.jpg%3Fver%3D166f8120&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社基辅31日电） 尽管俄罗斯声称战场前线出现违反协议的情况，且据报乌克兰第2大城哈尔科夫（Kharkiv）遭到无人机袭击，莫斯科与基辅之间的跨年停火协议今天似乎仍大致维持着。
-
-这次跨年休战为期48小时，于格林威治标准时间12月30日21时01分生效。
-
-对于乌克兰平民而言，在历经几乎不间断空袭之后，这场暂时停火是难得的喘息机会。
-
-法新社驻乌克兰首都基辅的记者未听到任何警报声，当地平时一天通常会响起数次空袭警报。
-
-
----
 ### 川普称暂无立即攻击计画　但批伊朗行为不端
 
 *2027-01-01 06:05｜更新：2027-01-01 06:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2027%2F01%2Fnull-92620801.jpg%3Fver%3D9fc383ca&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2027/01/null-92620801.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社棕榈滩31日电） 美国总统川普今天深夜表示，伊朗一直有「行为不端」的情况，但美国不会立即再度发动攻击。
 
@@ -70,7 +26,7 @@
 
 *2027-01-01 05:05｜更新：2027-01-01 05:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2027%2F01%2Fnull-92620745.jpg%3Fver%3D5dd0cf7f&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2027/01/null-92620745.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅31日电） 乌克兰总统泽伦斯基（Volodymyr Zelenskyy）今天在新年谈话中，呼吁乌克兰人民继续抵抗俄罗斯入侵，并将国家比喻为一头「受伤的母狮」。
 
@@ -82,7 +38,7 @@
 
 *2027-01-01 04:35｜更新：2027-01-01 05:11｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2027%2F01%2Fnull-92620703.jpg%3Fver%3D7c18e1f6&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2027/01/null-92620703.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社巴黎31日电） 官员表示，法国警方今天逮捕两名男子，两人分别在史特拉斯堡（Strasbourg）的一座大教堂及一座教堂高喊「真主至大」（Allahu akbar）。位于法国东部的史特拉斯堡多年前曾发生致命的宗教极端分子攻击事件。
 
@@ -108,7 +64,7 @@
 
 *2027-01-01 04:35｜更新：2027-01-01 05:10｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2027%2F01%2Fnull-92620689.jpg%3Fver%3D2eddf392&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2027/01/null-92620689.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社法国里尔1日电） 法国北部31日一场跨年篝火活动发生爆炸，造成20人受伤，其中6人伤势严重送医急救。由于爆炸威力强大，造成周边建筑物窗户破裂，也波及附近车辆，当局出动大批警消及医疗人员到场处理。
 
@@ -128,7 +84,7 @@
 
 *2027-01-01 04:20｜更新：2027-01-01 04:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2027%2F01%2Fnull-92620645.jpg%3Fver%3D1dc15f1e&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2027/01/null-92620645.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社台北1日电） 美国总统川普日前表态拒签晶片出口管制法甚至发出台湾是中国一部分的言论引发华府是否信守对台承诺的疑虑，台湾总统赖清德今天表示，台美关系持续强韧。
 
@@ -152,7 +108,7 @@
 
 *2027-01-01 04:05｜更新：2027-01-01 04:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2027%2F01%2Fnull-92620631.jpg%3Fver%3D79f86e3c&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2027/01/null-92620631.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社棕榈滩31日电） 美国总统川普今天表示，他预期卡斯楚（Castro）家族将离开古巴。数天前，美国发动轰炸攻击，加强施压以推翻古巴共产政府，川普这番言论触及攸关古巴未来的关键议题。
 
@@ -164,7 +120,7 @@
 
 *2027-01-01 04:05｜更新：2027-01-01 04:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2027%2F01%2Fnull-92620659.jpg%3Fver%3D08f3056d&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2027/01/null-92620659.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社里约热内卢31日电） 全球在2026年最后一夜以烟火与派对迎接2027年到来，告别充满战火、能源价格飙涨、人工智慧（AI）威胁及令数百万人苦不堪言气候灾变的一年。
 
@@ -222,7 +178,7 @@
 
 *2027-01-01 03:50｜更新：2027-01-01 04:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2027%2F01%2Fnull-92620603.jpg%3Fver%3D3a5a4fc4&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2027/01/null-92620603.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哈瓦那31日电） 古巴人在2026年最后一天于首都哈瓦那市中心部署防空炮的氛围下迎接新年，在美国战机轰炸这座城市后，忐忑不安地猜想2027年会是何种光景。
 
@@ -280,7 +236,7 @@
 
 *2027-01-01 03:20｜更新：2027-01-01 03:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2027%2F01%2Fnull-92620571.jpg%3Fver%3Df915d2fa&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2027/01/null-92620571.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿31日电） 美国总统川普盟友掌握多数席次的国家首都规划委员会，今天批准将华府一座历史悠久的公共高尔夫球场改建为可举办「锦标赛等级」球场。不过，这项计画引发法律争议，反对团体质疑改建将牺牲现有自行车道及步道。
 
@@ -312,7 +268,7 @@ NCPC目前由川普盟友占据多数席次，过去也曾快速批准这位共�
 
 *2027-01-01 02:20｜更新：2027-01-01 02:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2027%2F01%2Fnull-92620537.jpg%3Fver%3D1f8bd8bd&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2027/01/null-92620537.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿31日电） 美国总统川普今天表示，在他选定现任驻联合国大使出任白宫新闻秘书后，环境保护署署长泽尔丁（Lee Zeldin）将兼任代理美国驻联合国大使。
 
@@ -336,7 +292,7 @@ NCPC目前由川普盟友占据多数席次，过去也曾快速批准这位共�
 
 *2027-01-01 01:35｜更新：2027-01-01 02:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2027%2F01%2Fnull-92620506.jpg%3Fver%3Dddbe8dc5&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2027/01/null-92620506.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社蒙特娄31日电） 美国与加拿大贸易摩擦再度升高。加拿大总理卡尼今天抨击美国对加拿大制汽车和零组件提高关税，称「完全没有正当理由」，并指控此举违反「美墨加贸易协定」，警告若新关税实施，加拿大将采取「适当行动」反制。
 
@@ -350,7 +306,7 @@ NCPC目前由川普盟友占据多数席次，过去也曾快速批准这位共�
 
 *2026-12-31 11:50｜更新：2026-12-31 12:10｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92619077.jpg%3Fver%3D6e72fcfe&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92619077.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社北京31日电） 中国国家主席习近平今天表示，11月举行中、美、俄三国领导人「历史性」峰会，对全球稳定与安全具有正面意义。
 
@@ -434,7 +390,7 @@ NCPC目前由川普盟友占据多数席次，过去也曾快速批准这位共�
 
 去年12月，瑞士卢塞恩州一位90岁的老太太给电信骗子好好上了一课。诈骗分子冒充银行工作人员致电老人，声称她的账户“出了大问题”，需要派专人亲自上门“代收”一笔现金。老太太不仅没被唬住，反而反手报了警。结果，那名22岁的乌克兰小伙满心欢喜地上门“提款”时，迎面撞上了恭候多时的警察叔叔。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=800&ssl=1&quality=75"></div>
 
 
 ---
@@ -732,7 +688,7 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 *2026-12-30 20:50｜更新：2026-12-30 21:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92616676.jpg%3Fver%3D46576906&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92616676.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社耶路撒冷30日电） 以色列媒体报导，艾森科特（Gadi Eisenkot）虽然已取代尼坦雅胡出任总理，却尚未能正式入住总理官邸，被迫暂时栖身饭店。
 
@@ -756,7 +712,7 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 *2026-12-30 16:20｜更新：2026-12-30 16:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92615994.jpg%3Fver%3D493dd70e&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92615994.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社佛州西棕榈滩30日电） 美国总统川普今天表示，他相信俄罗斯总统普丁希望结束乌克兰战争。值此之际，乌克兰首都基辅一栋办公大楼发生爆炸，俄乌双方也互控对方发动新一波致命攻击。
 
@@ -786,7 +742,7 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 *2026-12-30 14:35｜更新：2026-12-30 15:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92615674.jpg%3Fver%3D52dd6828&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92615674.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哈瓦那30日电） 古巴总统狄亚士－卡奈今天表示，华府为合理化空袭哈瓦那所展示的照片中出现的无人机，从未对美国构成威胁。
 
@@ -808,7 +764,7 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 *2026-12-30 14:35｜更新：2026-12-30 15:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92615688.jpg%3Fver%3Dbe9185ee&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92615688.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社莫斯科30日电） 俄罗斯国防部宣布，与乌克兰今天再各交换350名战俘。这是美国斡旋下俄乌最大规模换俘行动的最新一轮；本月稍早，两国已交换共计约2000名战俘。
 
@@ -876,7 +832,7 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 *2026-12-30 12:05｜更新：2026-12-30 12:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92614911.jpg%3Fver%3D5464f8f4&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92614911.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伊斯坦堡30日电） 土耳其今天证实，已将俄制S-400飞弹防御系统撤出境内；土耳其与华府因土方采购这套武器而长期存在争端，此举是化解这项争议的一大进展，并为土耳其重新加入美国F-35战机计画扫除一大障碍。
 
@@ -894,7 +850,7 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 *2026-12-30 11:20｜更新：2026-12-30 11:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92614588.jpg%3Fver%3Df68b99b6&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92614588.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社梵蒂冈30日电） 罗马天主教教宗良十四世（Pope Leo XIV）今天呼吁美国与古巴进行「真诚且具建设性对话」，并谴责「一切形式的暴力」，并表示应尊重「国家主权」。
 
@@ -916,7 +872,7 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 *2026-12-30 10:50｜更新：2026-12-30 11:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92614435.jpg%3Fver%3Db5110f04&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92614435.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社柏林30日电） 德国地方消防单位今天表示，西部一栋4层楼建筑倒塌后，最后一批通报失踪者的遗体已寻获，使死亡人数升至8人。
 
@@ -925,3 +881,75 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 消防官员表示，尽管目前所有失踪者都已确认下落，但仍会继续在瓦砾堆中搜寻是否还有其他可能受困的罹难者。
 
 邻近城市科隆（Cologne）的警方昨天已对该大楼一名56岁住户展开调查；他在倒塌事故中受重伤住院，至今仍无法接受讯问。
+
+
+---
+### 走私、卫生、动保疑虑 日本稽查动物咖啡厅
+
+*2026-12-30 09:05｜更新：2026-12-30 09:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92613859.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社东京30日电） 日本动物咖啡厅近年来蔚为风潮，但是卫生、动物遭不当对待、走私等疑虑出现，日本政府决定着手稽查。
+
+动物咖啡厅最初主要提供顾客与猫、狗互动的空间，后来动物种类扩大到更多外来物种。
+
+近年来这类咖啡厅的数量不断攀升，并吸引游客前往抚摸与喂食这些动物，然而日本政府并不知道这些店家的数量、饲养的物种，以及动物的环境，因此日本环境省计划在明年3月前搜集相关资料，再评估是否制订规范与后续措施。
+
+负责稽查动物咖啡厅的日本官员表示，「这些店家饲养的动物，并非一般家庭常见的宠物…确保这些动物受到妥善照顾非常重要」。
+
+包含部分学者在内，支持这种餐厅的人认为，妥善经营的店家具有教育意义；但保育人士主张，应制定规范，以保护动物以及防止疾病传播。
+
+目前，外界对这个产业的了解大多来自学术研究，一篇2023年发布的论文指出，日本约有140家动物咖啡厅。这些咖啡厅饲养近4000只动物，物种超过400类，其中以鸟类与爬虫类居多。
+
+根据刊登于学术期刊「保育科学与实务」（Conservation Science and Practice）的研究，当中包括数十种濒危物种，例如雪{（猫头鹰的一种）及饼干陆龟。研究人员形容，日本的野生动物交易「缺乏完善监管」。
+
+2025年另一项研究分析日本动物咖啡厅内水獭的DNA后发现，这些水獭可能是从泰国野外非法捕获而来。
+
+香港大学生态保育生物学家包恩布雷克（Timothy Carlton Bonebrake）表示，即使动物来源合法，咖啡厅仍可能助长民众饲养外来宠物的欲望，进而增加野生动物走私的风险。
+
+其他令人担忧的问题包含卫生与动物福利。有些店家被验出具传染性大肠杆菌的残留迹象。
+
+饲养动物的环境同样堪忧。研究人员曾记录到动物被关在狭窄笼舍、猫头鹰遭锁链拴在栖架上，以及夜行性动物被安置在灯光明亮的环境中，与来自截然不同栖地的动物共处。
+
+许多咖啡厅业者不乐见受到关注，因此有数家店家婉拒法新社的采访请求。
+
+不过，对其他业者来说，这项8月宣布的调查，则提供了替「符合伦理」的动物咖啡厅发声的机会。
+
+其中包括酒井贵弘（Takahiro Sakai），他于2020年在东京开设一家颇受欢迎的花栗鼠咖啡厅。
+
+这家咖啡厅位于一家美发沙龙楼上3楼，酒井严格落实卫生管理，确保店内有自然日照，并禁止顾客抚摸动物。
+
+顾客入内前必须先替鞋底消毒、洗手，而且只能将花栗鼠放在摊开的手掌上，不能抚摸它们。
+
+酒井表示：「我相信，只有透过实际体验，才能真正获得知识。」
+
+他说：「我们希望分享的不只是正确的照护方式，也包括与这些仍保有野生习性的动物共同生活的乐趣、魅力及挑战。」
+
+香港大学的学者包恩布雷克建议，日本政府应该建立清单，列出适合在咖啡厅饲养与展示的物种。
+
+他补充说道，若能妥善管理，「让民众有机会接触这些动物并亲身体验，将具有很大的价值」。
+
+
+---
+### 伊朗战争改变了瑞士人的出行模式
+
+*2026-12-30 08:30｜SWI swissinfo.ch*
+
+伊朗战争正改变瑞士人的旅游选择。海湾国家旅游需求骤降，亚洲长途航班预订也曾受到冲击。越来越多瑞士旅客倾向选择直飞航班，宁愿支付更高票价，也不愿在迪拜、多哈等地转机。旅游业能否复苏，关键在于重建安全与信任。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/3c7d11dc6e134e263b53d48e3a19e4c7de74bc2a-92585565.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年，瑞士人的旅行模式发生了很大的变化，伊朗战争在其中起了一定作用。</em></p>
+
+2026年，瑞士人的旅行模式发生了很大的变化，伊朗战争在其中起了一定作用。 Keystone-SDA
+
+据瑞士经济与金融通讯社(AWP)汇总的业内评估显示，前往海湾国家度假的需求大幅下滑，飞往亚洲的长途航班预订量也有所减少。
+
+瑞士旅游联合会(FSV)副主席斯特凡·贾耶特(Stéphane Jayet)解释道：“今年年初有一个非常良好的开端，形势不错。但受冲突影响，春季期间前往中东、东亚和印度洋地区的需求急剧下降。”不过，近几个月市场已出现明显的复苏迹象，尤其是亚洲和东南亚，预订量正逐渐回升至去年同期的水平。
+
+然而，人们对海湾地区旅游地的疑虑依然很高。旅客不仅担心当地的安全状况，还担忧航班可能取消，导致届时难以返回瑞士。苏黎世Bischofberger Reisen旅行社的负责人罗米·奥布里斯特(Romy Obrist)表示，许多客户担心一旦交通中断，自己可能会被困在国外。
+
+这一局势也波及到其他航线，欧亚之间的航线受到航线变更、飞行时间延长以及运力缩减的影响。在苏黎世机场，11月份飞往中东地区的航班客运量降幅最为明显。不过，今年前十一个月，欧洲航线客流量5.2%的增长抵消了洲际航线2.1%的下滑。
+
+在这种旅游偏好转变中，提供直飞亚洲航线的航空公司成为了主要受益者，例如瑞士国际航空(SWISS)、雪绒花航空(Edelweiss)、泰国航空和新加坡航空。对于许多旅客而言，避免在迪拜、多哈或阿布扎比中转已成为一个关键考量因素；他们甚至愿意支付更高的票价，以便直飞目的地。据业内人士分析，仅靠降低票价已不足以重新吸引游客，当务之急仍是恢复人们对航空旅行安全性和可靠性的信心。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=800&ssl=1&quality=75"></div>

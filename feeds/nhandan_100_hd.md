@@ -2434,7 +2434,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 为迎接2027年元旦，胡志明市推出丰富多彩的文化艺术和旅游活动，涵盖滨海跨年庆典、音乐演出、烟花表演及周边短途游，为市民和游客提供多样化的节日休闲选择，进一步激发旅游消费活力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iVpceVT11ytJWhEO9VyX2C%2Fdh.png.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iVpceVT11ytJWhEO9VyX2C/dh.png.webp?w=1200&ssl=1&quality=75"></div>
 
 今年，胡志明市首次将全市重点跨年倒计时活动布局延伸至海滨地区，为游客带来别具特色的迎新年体验。“Coastal Countdown——唤醒黎明浪潮”大型音乐会将于12月31日晚在头顿坊三胜广场举行，预计吸引约4万名观众。活动设有三层舞台，音乐演出持续4个多小时，并安排15分钟烟花表演。
 
@@ -2520,7 +2520,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 关于下一阶段的任务，黎明兴要求政府办公厅重点提升干部队伍素质，确保干部政治坚定、专业扎实、业务精通、熟悉实际情况；继续从根本上革新政策参谋思维，增强研究和战略预测能力。提出的建议必须具有坚实的政治、法律和实践依据，明确解决方案、资源保障、实施路线图及责任分工。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmemtlozc-GdfBirxoYjBdoUaIZD1sBW61-cp7-WpIMMI%2Fthutuong1.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmemtlozc-GdfBirxoYjBdoUaIZD1sBW61-cp7-WpIMMI/thutuong1.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 会议场面。（图：清江 摄）
 
@@ -3116,7 +3116,7 @@ ART谈判成功不仅为推动越美全面战略伙伴关系在科技等关键�
 
 苏林总书记、国家主席要求将检查、监督同严格、全面、严明的党内管理紧密结合起来，绝不允许任何党组织、任何党员处于党的管理、检查和监督之外。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_fTc1cGF22_VThSEw3ziGsj%2F1-9967.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_fTc1cGF22_VThSEw3ziGsj/1-9967.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 苏林总书记、国家主席在会上发表讲话。
 
@@ -3138,7 +3138,7 @@ ART谈判成功不仅为推动越美全面战略伙伴关系在科技等关键�
 
 *2026-12-29 19:13｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEZS1-Y--OJMsmx1NCpicgPTCDFCt-vVVioSxNA6M6gSA%2Fanhxuansua.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEZS1-Y--OJMsmx1NCpicgPTCDFCt-vVVioSxNA6M6gSA/anhxuansua.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 12月28日晚，越南《人民报》社与VCCorp股份公司在河内剑湖剧院联合举办2026年社区行动奖（Human Act Prize 2026）颁奖仪式，旨在表彰为社区作出卓越贡献的优秀项目、创意及务实行动，弘扬奉献与持之以恒服务社会的精神，共同迈向更加美好的未来。
 

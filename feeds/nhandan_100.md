@@ -3116,7 +3116,7 @@ ART谈判成功不仅为推动越美全面战略伙伴关系在科技等关键�
 
 苏林总书记、国家主席要求将检查、监督同严格、全面、严明的党内管理紧密结合起来，绝不允许任何党组织、任何党员处于党的管理、检查和监督之外。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_fTc1cGF22_VThSEw3ziGsj%2F1-9967.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_fTc1cGF22_VThSEw3ziGsj/1-9967.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 苏林总书记、国家主席在会上发表讲话。
 
@@ -3138,7 +3138,7 @@ ART谈判成功不仅为推动越美全面战略伙伴关系在科技等关键�
 
 *2026-12-29 19:13｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEZS1-Y--OJMsmx1NCpicgPTCDFCt-vVVioSxNA6M6gSA%2Fanhxuansua.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEZS1-Y--OJMsmx1NCpicgPTCDFCt-vVVioSxNA6M6gSA/anhxuansua.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 12月28日晚，越南《人民报》社与VCCorp股份公司在河内剑湖剧院联合举办2026年社区行动奖（Human Act Prize 2026）颁奖仪式，旨在表彰为社区作出卓越贡献的优秀项目、创意及务实行动，弘扬奉献与持之以恒服务社会的精神，共同迈向更加美好的未来。
 
