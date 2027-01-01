@@ -1,3 +1,43 @@
+### Plaud部分用户云端资料遭未经授权访问 公司称暂未发现数据遭滥用
+
+*2027-01-01 15:15｜邝瑜慧*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c0ef875aa6eddfcb94f81c83c185076990d57b758c2fe10a1193ce98c91696c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>提供卡片式人工智能录音和笔记服务的初创公司Plaud，证实有部分用户的云端工作区的特定文件遭网络入侵。数目未明的用户的特定录音文件、录音转录文字，以及人工智能生成的摘要内容可能遭泄露。 （档案照片）</em></p>
+
+人工智能（AI）笔记公司Plaud有部分用户的云端工作区的特定文件遭网络入侵，成为近期一系列网络安全事件的最新受害者。
+
+截至目前，公司指出未发现受影响数据有被滥用的迹象。
+
+Plaud是一家具有中国背景的初创公司，总部设在美国旧金山，自2023年推出首款卡片式AI录音设备以来，产品已销往全球170个国家。主要业务包括穿戴式录音设备，以及相搭配的AI软件，每年签订费约为130元到350元。
+
+Plaud发言人星期五（1月1日）向《联合早报》证实发生上述网络安全事件。公司于去年12月15日在其亚马逊云科技（AWS）云端存储系统的有限部分，发现可能存在未经授权的访问活动。
+
+此后公司便一直与独立的网络安全专家合作，仔细审查并确认受影响用户。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc40c5d08cec75126871483fbecf60f2e6ad15207917405a29fd87585c5015ce8&q=75"></div><p align="center"><em>百宝柜系统遭入侵 274笔包裹交易及送货员记录恐外泄</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcc866de7a34f4c8f572674474f029ccb7b559b83f163a93a7b31c09331b4e4c6&q=75"></div><p align="center"><em>职总保健六疗养院访客系统遭入侵 约4000笔个人资料恐外泄</em></p>
+
+公司针对事件专设了回应网页。网页显示，公司在发现异常后立即展开调查、关闭未经授权的访问渠道、通知执法机构，并聘请网安专家协助调查，同时积极落实额外的安全措施，进一步加强系统和用户数据的保护。
+
+公司于2026年12月31日确认，有部分用户的云端工作空间里的特定文件因网安事件被影响。公司也在同一天开始通知用户。
+
+发言人指出，此次审查对于准确厘清受影响的用户和信息资料是有必要的，因此需要一定时间来完成。
+
+专设网页上提及，截至目前的调查显示，入侵者曾访问部分用户的特定录音文件、录音转录文字，以及人工智能生成的摘要内容。不过不同用户遭泄露的信息数据不一。
+
+此外，公司网页内标明：至今没有证据显示受影响的数据有被滥用的情况。
+
+发言人也指出，Plaud的全球业务运营并未因此受干扰，所属设备仍然安全。受委托的网安专家也确认，针对公司AWS云端储存系统的未经授权入侵问题，已得到补救和妥善处理。
+
+发言人说：“保障公司系统和数据是首要任务，公司已和事件中受影响用户直接沟通。”
+
+专设网页上也建议用户检查个人电子邮箱，若未收到Plaud发出的通知邮件，则未受影响无需采取行动。收到邮件的用户可点击登入网页的“登录了解更多信息”键，以及网页附设的常见问题解答部分，以了解更多详情。
+
+標籤：人工智能、网络安全、网络袭击、AI、资料外泄
+
+
+---
 ### 涉在药物影响下开货车撞死五旬妇 56岁男子面控不获保释
 
 *2027-01-01 14:40｜姚进顺*
@@ -364,57 +404,85 @@
 
 
 ---
-### 漫天烟花映照新年心愿 滨海湾万众欢腾迎2027
+### 重庆汽车坠崖致二死三伤
 
-*2027-01-01｜黄佳琪*
+*2027-01-01 15:29｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbe6ddd79a57d257444c226e42775a38fe428a5fc3d91d94d8633b022cb1f6321%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>年度滨海湾跨年烟花汇演从晚上10时30分起，分四个时段在滨海湾水域上空绽放，一场比一场绚丽。 （李冠卫摄）</em></p>
+中国重庆市官方通报，当地发生一起汽车坠崖事故，造成两人遇难、三人受伤。
 
-有人祈愿国家昌盛、身体健康，有人盼望鼓起勇气迎接新机遇，也有人许下“成为某人的首选”这一简单而浪漫的心愿。零时零分，璀璨烟花照亮滨海湾夜空，万千公众带着各自期许，在漫天花火中告别2026年，迎接2027年。
+新华社星期五（2027年1月1日）引述重庆市巫溪县相关部门报道，巫溪县宁厂镇当天上午8时许发生一起小轿车坠崖事故，已致两人死亡，三人受伤。伤员救治、事故调查等工作目前正在进行中。
 
-新一年，新期许。滨海湾跨年倒数活动的主办方首次邀请公众通过线上表格分享新年愿望，并于星期四（12月31日）跨年夜，将这些心愿投影在滨海湾水域的浮动荧幕上，与现场公众分享。
+中国浙江省杭州市星期一（2026年12月28日）发生交通事故，一辆私家车在闹市区全速冲向正在过马路的人群，造成多人受伤，肇事司机已被控制。
 
-“我希望新加坡永远昌盛，而我也永远健康”“但愿2027年将是我鼓起勇气、迎接新机遇的那一年”“我希望通过我的陶艺作品，向大众展示自闭症患者的能力”……一句句或朴实、或充满抱负的心愿，为庆典增添几分温情。
+杭州交警当天通报，目前伤员在全力救治中，其中两人伤势较重。肇事车辆司机是一名25岁男子，已被警方控制，排除酒驾嫌疑，事故原因在进一步调查中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8b10d52f52fbc5da72d7414c003675f9ec5010d5e147003cac23317f39fabbe6&q=75"></div><p align="center"><em>不少公众一家大小参与滨海湾跨年倒数活动，迎接新一年的到来。（李冠卫摄）</em></p>
+標籤：重庆、汽车
 
-年度滨海湾跨年烟花汇演从晚上10时30分起，分四个时段在滨海湾水域上空绽放，一场比一场绚丽。每当烟花腾空而起，现场公众纷纷举起手机拍摄，原本的谈笑声顿时化为此起彼伏的惊叹声。
 
-每段烟花汇演间隔二三十分钟，其间现场播放轻快音乐，浮动荧幕继续展示公众的新年愿望，让众人在欢乐与期待中迎接新一年的到来。
+---
+### 元旦升旗典礼与赖清德零互动 郑丽文：愿再伸友善橄榄枝
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9135e53c778255cdddfd244fdf98f42b13ae60880a928a660b66cb036dad3aca&q=75"></div><p align="center"><em>加冷汇千架无人机绘星海 兀兰海滨共赏跨年烟花</em></p>
+*2027-01-01 15:22｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F535e03b5e7b3f22ab3f3e990fc99e852b5e77dd5f8ea433fa6a4ce7167c5207c&q=75"></div><p align="center"><em>兀兰海滨公园跨年倒数首燃烟花 新柔地铁轨道为背景迎2027</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F368a7b05e118da07be85ae0b881b5b80f12cd83af7905af27e9074105f8bb0a9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>台湾在野的中国国民党主席郑丽文（中）星期五（1月1日）在国民党中央党部前参加元旦升旗典礼，致词时许下八个新年愿望。 （自由时报）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F205ae86cd5db64b303e540ab69346f8f90d67432128e915f215bcf4a3ee82707&q=75"></div><p align="center"><em>每段烟花汇演间隔二三十分钟，其间现场播放轻快音乐，浮动荧幕继续展示公众的新年愿望，让众人在欢乐与期待中迎接新一年的到来。（吴先邦摄）</em></p>
+台湾总统赖清德星期五（1月1日）出席在总统府举行的元旦升旗典礼，期间与在野的中国国民党主席郑丽文零互动。郑丽文则说，自上任以来多次公开向赖清德传达意愿盼能对话，她并愿再次伸出最友善的橄榄枝，张开双手，共同承担起台湾的未来。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd597fbeb480bcb8d97f798bf8b9b722a77e06fb874067deb6532ba98197a65e7&q=75"></div><p align="center"><em>滨海湾跨年倒数活动夜空，呈现以宝可梦为主题的无人机灯光表演。（李冠卫摄）</em></p>
+据联合新闻网报道，赖清德、台湾行政院长卓荣泰、立法院长韩国瑜、郑丽文等人共同出席元旦升旗典礼。赖清德到场后与韩国瑜握手寒暄，而由于郑丽文所处位置较远，两人现场零互动。
 
-在国际学校担任行政人员的洪欣仪（25岁）受访时说，现场气氛热烈，但人潮相当拥挤，她于是趁两段烟花汇演之间的空档，到商场内稍作休息。她认为，新年未必要许下多么宏大的愿望，只愿大家平安安好。
+郑丽文同日在国民党中央党部前参加元旦升旗典礼，致词时则许下八个新年愿望。第一，盼在台湾，法律之前人人平等。司法应超然、独立，守护公理、正义，而不是沦为执政者的打手，检调没有选择性办案，不带政党色彩，还给台湾公平、干净的参政空间。
 
-39岁的电脑工程师蔡勇强平时不太喜欢到人多拥挤的场合，但跨年夜还是与一群志趣相投的摄影爱好者相约到滨海湾拍摄烟花。他提早数小时到场，架好三脚架、调好相机，希望透过镜头，为2026年留下美好回忆。
+她指出，过去这一年，司法对在野力量的追杀、打击、压迫，已到了毫不遮掩的粗暴程度。盼民主的最后一道防线，在法律之前，每一个人都受到平等的保障。
 
-“即使在这里站等几小时，只要能拍到漂亮的烟花照片，都是值得的。希望2027年的经济会有所改善。”
+第二，盼正义不再辜负为台湾牺牲的人。郑丽文提到台南杀警案，指凶手到二审改判无期徒刑，家属悲痛无语问苍天。她问，这两条人命，到底在司法的天平上有多少重量？
 
-16岁学生叶忆慧通过社交媒体得知，滨海湾一带除了有烟花汇演，还有名为“PACX Night”的嘉年华式活动，于是与一群朋友相约到场品尝美食、倒数跨年。她的新年愿望是顺利通过O水准会考，进入心仪的初级学院。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdecc28fd8cfc0da3e1df9cf79c5e0ff38463738eb9a0d4c738477cd3924825c9&q=75"></div><p align="center"><em>赖清德：特朗普签署《豪猪法案》证明台美关系持续强韧</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9f5a749f2635541d12c0a8e361981b79f420aec910951626979c9824696e93ea&q=75"></div><p align="center"><em>年度滨海湾跨年烟花汇演从晚上10时30分起，分四个时段在滨海湾水域上空绽放，一场比一场绚丽。每当烟花腾空而起，现场公众纷纷举起手机拍摄，原本的谈笑声顿时化为此起彼伏的惊叹声。（吴先邦摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcb1fadde7d587c70e2c5342f6aa700b6b2083a7a9b49ac301c68a9e9661023a8&q=75"></div><p align="center"><em>赖清德新年谈话：香港经验告诉台湾 和平不能只靠一纸协定</em></p>
 
-滨海湾烟花汇演向来是本地跨年庆典的重头戏。主办方市区重建局今年首次推出线上直播，让公众无论是在家中，还是身处异国他乡，都能共赏滨海湾烟花，一起迎接新年。
+郑丽文并盼能保护警察，照顾遗属，重视被害者的人权。当要求警察在危险面前，不顾自己的生命保护人民时，政府也要在他们牺牲时，站在他们的背后，成为最大支柱，而不是忘了他们。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf483d808aca75b2915a361936eca23e1fcccf590ded9e7551b5a4ae253e3a36&q=75"></div><p align="center"><em>每当烟花腾空而起，现场公众纷纷举起手机拍摄，原本的谈笑声顿时化为此起彼伏的惊叹声。（陈斌勤摄）</em></p>
+第三，郑丽文表示愿朝野共同守护“中华民国宪法”，并指这才是团结台湾最大的共识跟基石。她称，执政党在过去这一年，11次对立法院所通过三读的法案不予副署，严重破坏宪政秩序。盼回归宪法，巩固台湾得来不易的民主成就，不要掏空台湾的民主。
 
-45岁的工程师陈启明为了避开拥挤人潮，加上连日来细雨绵绵，决定留在家中观看直播。“感谢主办方提供倒数直播，让大家无论身在何处，都能欣赏烟花、一起迎新年。提交新年愿望的环节，也让大家更有参与感。”
+第四，郑丽文表示希望台湾用电无虞，迈向零碳家园，将水库里头的光电板通通拆干净，还安全、放心的饮水环境。
 
-他说，直播的航拍画面清晰呈现滨海湾的璀璨夜景，美中不足的是收音效果欠佳，现场嘈杂的人声盖过了烟花绽放的声响。
+第五，郑丽文表示希望在台湾，媒体守护真相，做人民的耳目，千万不要沦为统治者的传声筒，成为特定人士的放话工具，沦为抹黑、造谣在野势力的工具。
 
-远在德国工作的28岁投资经理黄智健，也通过直播欣赏家乡的跨年烟花。熟悉的城市天际线和绚丽灯火，勾起了他的思乡之情。
+第六，郑丽文指出，今年是两岸开放探亲40年，愿两岸在今年能恢复正常的交流往来，台湾的观光服务业也能重新振兴。
 
-“看到新加坡高楼林立、灯光绚烂的夜景，让我非常想念新加坡。德国没有那么多高楼。”
+她还希望今年两岸能够赶快恢复还没有复航的客运航点，让旅行团双向自由往来，赶紧重新开放两岸的观光、各项的交流，为台湾奄奄一息的服务业注入活水，让很多人已丢掉的饭碗，能够重新捧起来变成金饭碗。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F49a964ea51eab74f6340ad94ce2ab0befeb09e8f59ac2fb54c61f0757ae5247e&q=75"></div><p align="center"><em>主办方市区重建局今年首次推出线上直播，让公众无论是在家中，还是身处异国他乡，都能共赏滨海湾烟花，一起迎接新年。（李冠卫摄）</em></p>
+第七，郑丽文表示希望朝野和解、放下成见，为台湾的未来团结努力。她指出，自上任以来，多次公开诚挚向赖清德传达，希望能见面、交流、对话。
 
-標籤：跨年倒数、烟花、滨海湾
+郑丽文认为，长期累积的敌意、对立，已让台湾民主内耗，建设发展裹足不前，累积非常多恶意，这些对台湾未来没有帮助。
+
+郑丽文说，相信这是台湾人共同愿望：停止恶斗、停止内耗，理性对话、善意交流，化解歧见。不管是从台湾安全、经济发展、教育、人工智能（AI）时代考验，还是青年未来等，种种问题都有待朝野合作努力，台湾不能原地踏步、实质倒退。
+
+她并表示再次伸出最友善的橄榄枝，张开双手，共同承担起台湾的未来。希望能共同为台湾种种艰困的挑战，提出跨党派、跨世代的解决方案。
+
+第八，郑丽文表示希望台海长久和平，希望世界不再有战争。
+
+標籤：郑丽文、国民党、赖清德、民进党、两岸关系
+
+
+---
+### 澳门去年博彩收入增幅创疫情后新低
+
+*2027-01-01 15:06｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6c6e8d8c18a5f919d52273c8183a90802a247cea2905717bc4331f43806221df%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+
+澳门博彩业复苏势头放缓，2026年全年博彩收入仅微增0.1%，增幅为冠病疫情结束以来最低。图为在澳门举行的亚洲国际博彩博览会上展出的轮盘赌装置。 （法新社档案照片）
+
+全球最大博彩中心澳门的博彩业复苏势头放缓，2026年全年博彩收入仅微增0.1%，增幅为冠病疫情结束以来最低。
+
+澳门博彩监察协调局星期五（1月1日）公布的数据显示，澳门去年博彩毛收入达2476亿澳门元（399亿新元）。
+
+据法新社报道，这是澳门在冠病疫情后重新开放边境以来录得的最低年度增幅。澳门博彩收入在2023年、2024年和2025年分别增长333.8%、23.9%和9.1%。
+
+澳门六家博彩运营商的博彩收入去年12月同比下滑4.2%，至200亿澳门元，为连续第七个月同比下降。
+
+標籤：澳门、博彩、博彩业、财经看点
 
 
 ---
@@ -612,103 +680,43 @@
 
 
 ---
-### 赖清德：特朗普签署《豪猪法案》证明台美关系持续强韧
+### 胡塞武装媒体称沙特空袭也门致10人死亡
 
-*2027-01-01 11:45｜联合早报*
+*2027-01-01 15:35｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4e709c1d5d8bad0570fe08abc6ce6e381687f46085e09f181e45b052292e6589%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>台湾总统赖清德星期五（2027年1月1日）在发表新年讲话后受访时说，美国总统特朗普签署《豪猪法案》证明台美关系持续强韧。 （台湾总统府视频截屏）</em></p>
+也门媒体报道称，沙特阿拉伯在元旦当天对也门北部阿姆兰省发动空袭，造成10人死亡。
 
-台湾总统赖清德在发表新年讲话后受访时说，美国总统签署《豪猪法案》证明台美关系持续强韧。
+新华社引述马西拉电视台星期五（1月1日）报道，阿姆兰省的阿姆兰水泥厂附近一处住宅区被击中，已造成至少10人死亡、15人受伤。这个住宅区居住着水泥厂12户工人家庭。
 
-综合台湾《自由时报》《联合报》等报道，赖清德星期五（2027年1月1日）在总统府发表新年讲话后接受媒体采访时说，台美关系长年基于《台湾关系法》及美国对台“六项保证”，坚若磐石。最近参众两院以跨党派的压倒性多数通过《豪猪法案》，让台湾享受“北约+”、加速军购流程的待遇。
+2014年，胡塞武装夺取首都萨那，也门政府被迫迁至南部城市亚丁。2015年，沙特主导的多国联军介入也门冲突，支持也门政府打击胡塞武装。近期，沙特与胡塞武装互袭力度增强。
 
-赖清德强调，美国总统特朗普签署《豪猪法案》，足以证明台美的关系持续强韧，没有任何改变，“我们也希望台湾对美国的军购也能够迅速通过”。
-
-他重申，特朗普对台湾半导体产业的描述并非事实，台湾的半导体产业是40年来政府、企业、学研单位在全民支持下共同努力的成果，更何况“中华民国”与“中华人民共和国”互不隶属，“台湾就是台湾，中国就是中国”。
-
-赖清德指出，台积电到美国投资足以证明“台湾就是台湾，中国就是中国”；否则中国大陆是不可能让台积电赴美国投资的。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb14d9c64a59ea982ef281cb8fe73875374ea8b8c40d14b2a98895010cb515fe3&q=75"></div><p align="center"><em>特朗普签署《豪猪法案》 简化对台军售程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcb1fadde7d587c70e2c5342f6aa700b6b2083a7a9b49ac301c68a9e9661023a8&q=75"></div><p align="center"><em>赖清德新年谈话：香港经验告诉台湾 和平不能只靠一纸协定</em></p>
-
-对于中国大陆攻台的风险评估，赖清德说，中国大陆对台湾的威胁确实已从过去单纯的空中与水面，进一步向水下与远海延伸，呈现立体化、常态化，并假借执法之名、行扩张之实的新样态。
-
-他指出，这不仅是对台湾单方面的灰色地带侵扰，更是企图在第一岛链与西太平洋建立所谓的新常态，破坏以规则为基础的国际秩序，直接冲击区域的航行自由与和平稳定。国际社会高度关注印太区域的情势发展，多次重申反对任何胁迫或武力方式片面改变台海现状。
-
-赖清德强调，台湾过去一年积极强化跨领域的情资整合与即时预警，提升不对称战力与海上执法能量。除加速建置海巡的高科技侦搜装备与执法能量，台军也透过构建实战化训练与不对称战力，确保任何侵扰都无法越雷池一步。
-
-此外，赖清德也肯定行政院长卓荣泰率领的“AI行动内阁”，在经济方面和处理天然灾害及非洲猪瘟等突发事件的表现，明确表示“当务之急并非内阁改组”，并呼吁立法院尽速通过2027年中央政府总预算案。
-
-他说，行政院已依法在2026年8月底前将总预算案送交立法院审议，立法院原应在2026年11月底前完成审议，但至今各委员会仍未全数完成审查。
-
-赖清德期盼，2027年度总预算案不要重演2026年迟至8月才通过的情况，强调总预算延宕，对台湾建设、经济发展及民生均有重大影响。
-
-標籤：台湾、总统、赖清德、元旦、新年、台美关系、两岸关系、中国大陆
+標籤：也门、沙特阿拉伯、空袭
 
 
 ---
-### 首次以新身份亮相 班禅兼任中国藏语系高级佛学院院长
+### 2027年元旦日 日本多地火患至少7人死
 
-*2027-01-01 11:37｜联合早报*
+*2027-01-01 15:06｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F63c0501cd0829023d0443ada6206ceb23c989393e942c7f0e8cd0fbc0606e44a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>班禅额尔德尼·确吉杰布12月8日在西藏日喀则出席扎什伦布寺僧众集体祈愿诵经法会。图为班禅抛撒青稞，祈愿风调雨顺、国泰民安。 （西藏日报）</em></p>
+新华社引述日本媒体综合报道，2027年元旦日开始，日本多地发生住宅火灾，造成至少七人死亡。
 
-中国全国政协常委、中国佛教协会副会长、中国佛教协会西藏分会会长班禅额尔德尼·确吉杰布，星期四（12月31日）在北京以中国藏语系高级佛学院院长身份，出席第十五届藏传佛教教义阐释研讨会并代表主办方致辞。这相信是班禅额尔德尼·确吉杰布首次以院长新身份公开亮相。
+据日本放送协会（NHK）援引消防部门消息报道，东京以南的横滨市（Yokohama）在元旦清晨发生祸患，有三人遇难。消防部门在当地时间清晨6时接到报警，称横滨南区一处住宅冒出火焰和浓烟。约30辆消防车及其他车辆赶赴现场，大火在一个半小时后基本被扑灭。
 
-据中新社报道，星期四的会议由中国藏学研究中心和中国藏语系高级佛学院共同主办，主题为“藏传佛教财富观及其当代阐释”。中国藏学研究中心、中国藏语系高级佛学院师生代表40余人参加研讨。
+在日本中部的长野市（Nagano），凌晨1时左右，一名路人报警称一栋建筑起火。过后，消防人员在一栋两层住宅烧毁后的残骸中发现两具遗体，这个住宅原为一家三口居住。
 
-会议认为，做好藏传佛教教义阐释工作，对于系统推进在华宗教中国化、引导藏传佛教与社会主义社会相适应、加强藏传佛教界思想教育引领具有重要意义。
+警方表明，一名79岁的住户因烧伤被送往医院，另外两名家庭成员仍下落不明。警方正在确认遗体身份，并调查起火原因。
 
-与会人员围绕藏传佛教财富观、戒律中对财物的取舍、僧尼日常生活如何处理好修行与财物的关系、提倡崇俭戒奢等内容进行了研讨，并挖掘藏传佛教经典文献中有关财富的教义思想，结合当前中国宗教界深入开展教风建设的教育活动。
+在日本东北部福岛县(Fukushima）的泉崎村（Izumizaki)，清晨5时刚过接报的一起火灾，烧毁了一栋两层木结构住宅。大火约两个半小时后被扑灭，废墟中发现两具遗体。
 
-公开资料显示，中国藏语系高级佛学院成立于1987年9月，是中国藏传佛教的最高学府，位于北京市东城区西黄寺。该佛学院的学员主要为西藏、青海、四川、甘肃、云南等藏族地区和内蒙古、辽宁、新疆等蒙古族地区的藏传佛教活佛，也有少部分学员为学僧。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1d55477815d838d027fa1f8fa56d5ab0001d897d5f02556c02040b91bfd0a4f5&q=75"></div><p align="center"><em>访日游客创新高 日本旅游业陷严重人手荒</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fceb63c4e9ea421322d5d9523ba21e614933b529f7f0a5422de7740706225eb0e&q=75"></div><p align="center"><em>班禅周一到拉萨大昭寺礼佛</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F57d710626ecef86930027c1b3b7d2729bc00c60de3711f8a81a8185f5514943c&q=75"></div><p align="center"><em>物价高涨 出游消费高 日本人七成“宅家过年”</em></p>
 
-藏传佛教格鲁派第十世班禅额尔德尼——班禅额尔德尼·确吉坚赞是学院首任院长。班禅额尔德尼·确吉杰布星期四以新身份公开亮相前，院长是第六世嘉木样·洛桑久美·图丹却吉尼玛活佛。
+警方说，一名91岁男子安全逃生，但他80多岁的妻子和60多岁的女儿仍无法取得联系。警方正在核实两具遗体的身份。
 
-班禅喇嘛是西藏第二大精神领袖，地位仅次于达赖喇嘛，因将参与下一任达赖喇嘛的认证，地位尤其敏感。第十世班禅额尔德尼于1989年1月在西藏日喀则圆寂，享年51岁。
+据日本消防厅统计，2025年日本共发生建筑物火灾2万2407起，其中55.5%为住宅火灾。在不包括纵火和自杀相关案件的情况下，共有1016人在住宅火灾中死亡。
 
-藏传佛教精神领袖十四世达赖喇嘛曾在1995年承认根敦确吉尼玛为十一世班禅，当时他年仅六岁，据指被确认为转世灵童数日后被中国当局带走，从此杳无音信。
-
-至于中国政府认定的班禅喇嘛——班禅额尔德尼·确吉杰布，则于1990年2月出生在西藏自治区那曲市嘉黎县，1995年11月通过金瓶掣签，经中国国务院批准确认为十世班禅转世灵童，继任为第十一世班禅额尔德尼。
-
-另据《西藏日报》报道，班禅额尔德尼·确吉杰布星期三（12月30日）结束在西藏履职办公、社会调研和佛事活动，乘机离藏返京。在藏期间，班禅完成拉萨、阿里各项活动后，于10月21日起在日喀则履职办公，并开展社会调研和佛事活动。
-
-在藏开展佛事活动时，班禅额尔德尼·确吉杰布勉励僧众要铸牢中华民族共同体意识，深入挖掘教义教规中有利于社会和谐、时代进步、健康文明的内容，对教义教规作出符合当代中国发展进步要求、符合中华优秀传统文化的阐释。
-
-班禅额尔德尼·确吉杰布并要求要弘扬爱国爱教、护国利民优良传统，旗帜鲜明反对分裂，全力维护民族团结进步、社会和谐稳定的良好局面。
-
-標籤：班禅、达赖喇嘛、佛教、西藏
-
-
----
-### 碧桂园暂停偿付部分外债本息
-
-*2027-01-01 11:16｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F58716789a80b78c3c9891861649d00be6014b93488579b06645435196e2cbcc1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国房地产开发商碧桂园宣布，暂停偿付部分境外债务本息。图为碧桂园2024年2月仍在建造的上海住宅工程航拍图。 （路透社档案照）</em></p>
-
-中国房地产开发商碧桂园宣布，暂停偿付原始本金总金额超120亿美元（美元，下同，156亿新元）的部分境外债务本息。
-
-综合路透社、证券时报网和时代周刊报道，碧桂园星期四（2026年12月31日）发布公告，集团将自2026年12月30日起不再支付其境外融资债务项下已到期或将到期应付的本金、赎回款项及利息。
-
-2025年12月30日，碧桂园完成了境外债务重组，如今将暂停付款涉及上轮重组形成的三笔优先票据、四笔定期贷款及两笔强制性可转换债券。
-
-列出的债务包括原始本金为75亿元的零息有抵押担保强制性可转换债券，以及本金分别为26.5亿元、10.9亿元和10.4亿元、于2031年至2036年间到期的优先票据。公告还提及2025年12月、总额6.304亿元的贷款融资。
-
-碧桂园称，中国当前房地产市场仍处于深度调整期，预计市场恢复尚需时间。与此同时，集团境外融资环境仍然充满挑战，境外销售表现也未达预期，导致集团运营及流动资金继续面临重大挑战。为公平公正对待全体债权人及相关持份者，集团作出安排。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5250895a80983d8b685a28244167a52277fd75c18901ef948fbfc21f8c2dab1d&q=75"></div><p align="center"><em>受债务重组收益提振 碧桂园去年财报有望转亏为盈</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8194cff00c09714392b274c987a601178e038babeda6cdef72172f5c20ec939f&q=75"></div><p align="center"><em>中国据报收紧房企债务重组工具 碧桂园等或受影响</em></p>
-
-碧桂园表示，上述暂停付款可能导致部分债权人宣布款项提前到期、要求偿还或采取其他行动。集团正采取措施维持营运及保全资产价值，并积极就境外金融债务探索全面解决方案，并将与主要境外债权人沟通，探索可能的选项及架构。
-
-截至2026年6月30日，碧桂园报告的借款总额为1426.6亿元（人民币，下同，279亿新元），其中824亿元已违约或交叉违约。此外，公司在半年报中披露，其手头现金及现金等价物为57.4亿元。
-
-標籤：中国房地产、碧桂园、债务、财经看点
+標籤：火灾、火患
 
 
 ---
@@ -716,7 +724,7 @@
 
 *2027-01-01 14:19｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F744e3a393da847864b52aa8bf3c137cc0b77588d8f244237985d339cf192b03f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>印度克什米尔地区正遭遇半个多世纪以来最严重的冬季风暴。一个村落上周日遭遇雪崩，拯救队连日冒着大风雪搜救，至今仍有至少26人受困。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/744e3a393da847864b52aa8bf3c137cc0b77588d8f244237985d339cf192b03f?w=800&ssl=1&quality=75"></div><p align="center"><em>印度克什米尔地区正遭遇半个多世纪以来最严重的冬季风暴。一个村落上周日遭遇雪崩，拯救队连日冒着大风雪搜救，至今仍有至少26人受困。 （路透社）</em></p>
 
 印度政府星期五透露，在印度控制的克什米尔地区一个村庄在上周日（2026年12月27日）遭遇雪崩，紧急救援队连夜作业，已找到30具遗体，至少仍有26名当地居民被困。
 
@@ -728,7 +736,7 @@
 
 印度国防部说，空军、陆军和当地救援人员已部署至现场，“正在昼夜不停开展救援和清雪作业”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe6623b7196eab9c9e1519640be6fcb81189570ec92e26d4eaeef9552d39098e6&q=75"></div><p align="center"><em>应对AI网络威胁 印度央行促银行模拟黑客攻击</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e6623b7196eab9c9e1519640be6fcb81189570ec92e26d4eaeef9552d39098e6?w=800&ssl=1&quality=75"></div><p align="center"><em>应对AI网络威胁 印度央行促银行模拟黑客攻击</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F65a7bf5408d51dd7c1501826c54c4509a13b6841b359174cbfd549a76ad6be6e&q=75"></div><p align="center"><em>印控克什米尔地区发生雪崩致65人死亡</em></p>
 
@@ -746,7 +754,7 @@
 
 *2027-01-01 13:57｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbc0eea88887fb1cd3f8bb13ab73f2a665539617ccf0bfeff9758a9bf3599c631%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国环保署署长泽尔丁将兼任驻联合国代理大使。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bc0eea88887fb1cd3f8bb13ab73f2a665539617ccf0bfeff9758a9bf3599c631?w=800&ssl=1&quality=75"></div><p align="center"><em>美国环保署署长泽尔丁将兼任驻联合国代理大使。 （法新社）</em></p>
 
 美国总统特朗普委任环境保护署署长泽尔丁（Lee Zeldin）出任美国驻联合国代理大使，并继续兼任原有职位。
 
@@ -758,9 +766,9 @@
 
 据熟悉相关过程的联合国专家和外交官称，华盛顿的声音此前时而缺席，时而令其他安理会成员感到困惑；如今，要在各方之间找到折中人选，美国的立场至关重要。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa61e73b4d1f98c2146fb2fc7c7234437bde30c4aaaad89904ff4ade042039356&q=75"></div><p align="center"><em>美驻联合国大使暗示美国或循委内瑞拉模式干预古巴</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a61e73b4d1f98c2146fb2fc7c7234437bde30c4aaaad89904ff4ade042039356?w=800&ssl=1&quality=75"></div><p align="center"><em>美驻联合国大使暗示美国或循委内瑞拉模式干预古巴</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F92df5b4395070e513fc02babc21663d64f79ca11262bc587265b29fbc69fe33d&q=75"></div><p align="center"><em>特朗普指伊万卡或任美常驻联合国代表 本人否认</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/92df5b4395070e513fc02babc21663d64f79ca11262bc587265b29fbc69fe33d?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普指伊万卡或任美常驻联合国代表 本人否认</em></p>
 
 未来两个月，联合国的运作将由看守秘书长波拉德（Catherine Pollard）主掌。她长期在联合国任职，是预算和管理专家，曾协助联合国应对美国一系列预算削减，以及退出数十个联合国机构所带来的冲击。
 
@@ -900,15 +908,19 @@ AI红利的分配也不均衡，真正吃到AI红利的人，仅占社会一小�
 
 
 ---
-### 法国跨年营火爆炸20人受伤
+### 法国跨年营火爆炸23人受伤
 
 *2027-01-01 12:50｜联合早报*
 
-路透社星期五（1月1日）报道，法国北部在新年前夕一场新年营火活动发生爆炸，造成20人受伤，其中六人伤势严重。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc9e33471434362d9d5323235f1ac14e3b7180fa4321b5ac59ba2c5ad95aaad17%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
-法国瓦兹（Oise）省政府表示，爆炸发生在巴黎以北约70公里的蒙塔泰尔，震碎了运动场周边建筑物的窗户。“为营火堆放的物料留下了大量碎片”，伤势由“飞溅的玻璃或耳膜破裂”造成。
+法国北部在新年前夕一场新年营火活动发生爆炸，造成23人受伤，其中六人伤势严重。图为法国消防部门的紧急求助电话号码“18”。 （法新社）
 
-当局称，六名伤者因烧伤或创伤在里尔（Lille）和巴黎的医院接受治疗，“情况危急”，另有14人受轻伤。
+法国北部在新年前夕一场新年营火活动发生爆炸，造成23人受伤，其中六人伤势严重。
+
+路透社星期五（1月1日）报道，法国瓦兹（Oise）省政府表示，爆炸发生在巴黎以北约70公里的蒙塔泰尔，震碎了运动场周边建筑物的窗户。“为营火堆放的物料留下了大量碎片”，伤势由“飞溅的玻璃或耳膜破裂”造成。
+
+当局称，六名伤者因烧伤或创伤在里尔（Lille）和巴黎的医院接受治疗，“情况危急”，另有17人受轻伤。
 
 当地政治人物瓦贝尔（Oualid Ouabel ）告诉法新社，这场“极其猛烈的爆炸”使一些人“被火焰吞没”，并震碎了建筑物和车辆的窗户。
 
@@ -980,59 +992,91 @@ AI红利的分配也不均衡，真正吃到AI红利的人，仅占社会一小�
 
 
 ---
-### 人工智能投资带动 韩国2026年出口创53年来最佳
+### 原油领涨2026年大宗商品 贵金属价格重挫
 
-*2027-01-01 10:11｜联合早报*
+*2027-01-01 15:51｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0d854c56d4e175f20fa5d377d228386ed8489f6c27084ffe0b2a3fbc11f4c76b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>受AI投资推动晶片出口增长创记录，韩国12月出口同比增长逾一倍，推动全年增长以53年来最佳表现为2026年画下句点。图为釜山港口。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fa1a32ef6f7a7f05188e2d97c174a935a60d837b1612af40aaea1dc17bfd7aec?w=800&ssl=1&quality=75"></div><p align="center"><em>布伦特原油和美国西得州中质原油价格2026年分别上涨约48%和41%，均创下2021年来最大年度涨幅。 （路透社）</em></p>
 
-受人工智能（AI）投资推动晶片出口增长创记录，韩国12月出口同比增长逾一倍，超出市场预期，推动全年以53年来最佳表现为2026年画下句点。
+伊朗战争引发历史性的能源供应危机，原油成为2026年表现最佳的大宗商品。相比下，利率攀升及美元走强，导致贵金属价格大幅下跌。
 
-首尔星期五（2027年1月1日）公布的贸易数据显示，作为全球贸易风向标的亚洲第四大经济体在12月出口同比增长103.3%，达到1413亿美元（约1836亿新元），创下单月历史新高。
+人工智能（AI）投资热潮和供应中断推动铜价一度创下历史新高，破纪录的厄尔尼诺现象则影响农作物产量，推高天然橡胶、棉花、棕榈油、大豆和糖等农产品价格。
 
-这是韩国出口连续第19个月取得同比增长，也是自1974年1月以来的最大增幅，进一步超越11月的100.3%增幅，也超越路透社此前调查经济师的增长87.9%中位数预测。
+路透社报道，盛宝银行大宗商品策略主管汉森（Ole Hansen）说：“踏入2027年，美元处于数月高位，中东和平仍遥遥无期，厄尔尼诺现象异常强烈，各国政府也继续大举举债，仿佛那是别人的问题。”
 
-韩国2026年全年出口增长68.2%，至1.19万亿美元，为1973年以来的最大增幅，远超2025年的3.8%。韩国贸易部说，这有望使韩国在2026年成为全球第四大出口国，仅次于中国、美国和德国。
+他认为，2027年大宗商品市场可能再次经历剧烈波动。
 
-据贸易部数据，受AI基础设施投资需求及买家填补库存需求带动，上月的半导体出口激增258.5%，至744.5亿美元，创单月历史新高。
+展望2027年，分析师预计，能源供应改善将限制油价上涨空间，但地缘政治紧张局势和库存偏低，将为油价提供支撑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd41ef9f50741ea6fb456e72785988a2c8a92e2888125074f7362edfda52d77ac&q=75"></div><p align="center"><em>韩国国会批准扩大海军行动范围 靠近霍尔木兹海峡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc5ee822a4a4d89c9c6ec0dbb238e863c2e9bde5962b50e706f76f1a028f2eb10&q=75"></div><p align="center"><em>沙特设施遭袭 油价不升反跌约0.9%</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fefb00a516b67e2188cd8397d7af1d737872c5d9a4c64ad6e7d38cf3d571b6a6b&q=75"></div><p align="center"><em>韩国出入境网站遭攻击 近40万外国人资料恐泄露</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F71442aa0e352baea7b22cbba2522d6f18a0ba6cc4b8ce2ba8964713fd2b76a28&q=75"></div><p align="center"><em>沙特首都一度拉响警报 油价周四涨超2%</em></p>
 
-受AI服务器需求推动，计算机销售猛增421.9%；钢铁和机械出口也AI数据中心建设相关需求而上升。不过，由于存储晶片价格上涨抑制需求，显示面板和无线通信设备的出货量下滑。
+市场对AI投资热潮能否延续的疑虑加深，可能使工业金属价格承压。厄尔尼诺现象导致亚洲多地天气干旱，料进一步影响全球粮食产量，使农产品价格居高不下。
 
-韩国财政部上月预测，随着出口和投资保持强劲、内需逐步复苏，韩国今年的增速将达到六年来最快水平。
+布伦特原油和美国西得州中质原油价格2026年分别上涨约48%和41%，均创下2021年来最大年度涨幅。
 
-標籤：晶片、人工智能、出口、经济增长
+国际能源署（IEA）指出，原油库存可能要到2028年才能恢复，加上地缘政治局势依然紧张，料继续为油价提供支撑。
+
+印度新德里研究机构SS WealthStreet创办人萨赫德瓦（Sugandha Sachdeva）指出，开辟替代出口路线、供应逐步恢复、高油价抑制需求，以及库存随后回升，都有助于缓解市场对供应的担忧。她预计，2027年原油市场可能出现供应过剩。
+
+另一方面，战争推高通胀，迫使央行加息，也增加了持有不产生利息收入的贵金属的机会成本。美元走强则使持有其他货币的投资者购买贵金属的成本增加。
+
+衡量美元兑六种主要货币走势的美元指数2026年上涨9.32%，创2015年以来最大年度涨幅。
+
+受上述因素影响，金价较2026年1月创下的每安士5594.82美元历史高位回落约37%，料创下2013年以来最大年度跌幅。白银和钯金价格全年跌幅均约43%。
+
+不过，各国央行购金料继续为金价提供支撑。路透社10月进行的调查显示，分析师预计2027年平均金价为每安士4650美元，高于2026年预估的4495美元。
+
+基本金属方面，铜价2026年9月攀升至每公吨1万4875美元的历史新高，但市场担忧AI投资步伐可能放缓，导致铜价11月大跌15%，创15年来最大单月跌幅。
+
+铁矿石价格则受到中国需求疲弱和全球供应增加的双重打击。
+
+厄尔尼诺现象导致亚洲主要农作物产区天气干旱，加上伊朗战争推高燃料价格、造成化肥供应紧张，影响农作物收成，带动多种农产品价格上涨。
+
+天然橡胶价格2026年上涨超过41%，是涨幅最大的大宗商品之一，仅略逊于布伦特原油。棉花价格上涨30%，大豆涨约20%，棕榈油涨约18%，糖价涨13%。
+
+咖啡价格则从2025年的历史高位回落。天气条件有利，加上全球最大咖啡生产国巴西等地扩大种植面积，市场预计全球咖啡供应将出现过剩。
+
+2024年表现最佳的大宗商品可可，也因全球产量回升及巧克力需求疲弱而面对价格下行压力。
+
+標籤：油价、黄金、利率、美元
 
 
 ---
-### 特朗普政府重启1950年代反共法令对付古巴政府支持者
+### 吉宝：M1与星和合并有利集团 星和每涨0.1元可减少集团5500万元账面亏损
 
-*2027-01-01 10:10｜联合早报*
+*2027-01-01 14:58｜胡渊文*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb811a39d5f5daf12ab9b98e25cacb8cec49cb6178ba98be64dc93b7113b280de%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>特朗普周四宣布重新启用1950年代美国“红色恐慌”时期的反共法令，对付美国境内的古巴政府支持者。美国舆论担忧，他可能出于政治动机利用法令起诉反对他的左翼分子。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bfd5657f4fe38a250977a07c0aa6f1dd5cbbf70affaf10d990e1ee6b5ed3a889?w=800&ssl=1&quality=75"></div><p align="center"><em>卢振华强调，非核心资产变现产生的账面亏损，不会影响集团的普通股息。 （吉宝提供）</em></p>
 
-特朗普政府重新启用上世纪50年代美国“红色恐慌”（Red Scare）时期一部已有70年历史的反共立法，可能借此对付美国境内的古巴政府支持者。
+吉宝 （Keppel）认为， 第一通 （M1）与 星和 （StarHub）拟议合并是一项有利于集团的交易，而来自第一通和旧有钻油台的非现金亏损，不意味集团投资回报欠佳。
 
-法新社报道，白宫于星期四（2026年12月31日）公布的总统备忘录称，司法部长应与其他高级官员协商，“确定参与共产主义古巴政权活动的个人和组织是否可能依据《共产党控制法》（Communist Control Act）承担责任”。
+吉宝总裁 卢振华 星期五（1月1日）发表新年致辞时指出，通过把第一通脱售给星和，集团将把在竞争激烈的市场中持有的非上市投资，换取一家规模更大、更具效率的上市电信公司股权，同时不再把第一通纳入集团合并财务报表。
 
-备忘录并未具体说明哪些人可能成为打击对象，但最新动作可能加剧外界担忧，他或出于政治动机利用法令起诉反对他的左翼分子。
+他说，当本地电信市场整合为三家业者，星和竞争地位增强，带来的增长潜力也能让吉宝受益。这将提高星和对战略和财务投资者的吸引力，让吉宝有更多退出投资的选项，包括有序减持股权或以股代息（distribution in specie）派发给股东。
 
-《共产党控制法》于1954年冷战初期通过，宣布美国共产党为非法组织，并将加入“共产主义行动”组织的行为定为犯罪。有关法令的处罚机制与1950年《内安法令》挂钩，可判处最高五年监禁并处1万美元罚款。
+针对一些投资者担心第一通和旧有钻油台资产变现所产生的非现金亏损，意味着集团投资回报欠佳，卢振华强调，情况并非如此。
 
-特朗普同天在自家社媒贴文称，他签署这项命令是“为了防止在美国境内活动的极端主义或煽动叛乱的组织，包括具有外国背景的组织，与古巴共产主义政权进行非法勾结，或非法企图以共产主义推翻美国政府体制”。
+自2020年10月以来，吉宝通过非核心资产变现取得的累计收益约达41亿元，这已计入第一通与星和拟议合并交易预计产生的3亿7500万元账面亏损。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcc3be398e879c2000e234b145be1b1be1eb9013565bcd1a563ab2c9af13ef884&q=75"></div><p align="center"><em>美媒：特朗普与高层密商重新打击伊朗</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c0b88faf45bfda41a9ceb4f620687d0d372e02f07e2cc0e99026353f00c423fd?w=800&ssl=1&quality=75"></div><p align="center"><em>盘点2026年财经界大事件：在狂热与忧虑间摇摆</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F42d3857df750d8f3f080f988b11503a1e7ad5316c85acad30fd8b3657b83e8b4&q=75"></div><p align="center"><em>特朗普将加拿大汽车关税从25%调高至35%</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/12208fafc35eb7ae7119c3dc7a6c8c3d43abb3ab01ba6088a498d8707d034ee0?w=800&ssl=1&quality=75"></div><p align="center"><em>资媒局邀公众就星和与第一通合并计划提意见</em></p>
 
-美国媒体此前已报道，特朗普政府正考虑动用这部1954年的法律，以回应美国民主社会主义者组织（Democratic Socialists of America）的一份声明。声明将美军星期一（2026年12月28日）对古巴的空袭称为“非法的战争行为”，还将古巴政府誉为“替代美国资本主义、帝国主义和新殖民主义的一个范例”。
+这项交易的实际账面亏损，要等到今年上半年完成交易时才能确定。自合并消息公布以来，星和股价已显著上涨。星和股价每上涨0.1元，吉宝所持股权的价值就会增加约5500万元，相应减少账面亏损。
 
-美国民主社会主义者的成员中不乏知名政界人士和特朗普的批评者，包括纽约市长马姆达尼和民主党众议员亚历山奥卡西奥-科尔特斯。
+卢振华也强调，非核心资产变现产生的账面亏损，不会影响集团的普通股息。集团也会拨出已完成资产变现交易实际所得款项总额的10%至15%，用于派发特别股息。
 
-標籤：古巴、特朗普政府
+吉宝去年宣布的非核心资产变现交易总额约达41亿元，远超全年20亿元至30亿元的目标。集团将加快资产变现步伐，力争在2030年底前完成大部分非核心资产变现，以取得资金推动业务增长、减少债务及回馈股东。
+
+截至去年7月，集团的管理资产规模已达1060亿元，提前超越1000亿元的目标。截至去年10月新增的管理资产规模接近200亿元。集团将通过扩大后续基金的规模，以及可能收购具有互补优势的资产管理平台，加快实现2030年底管理资产规模达2000亿元的目标。
+
+此外，吉宝预计美国近期实施的半导体出口管制对集团影响有限。受影响市场中集团仅在新加坡有业务，目前正为西方超大规模云服务商开发两座新数据中心。
+
+吉宝星期四（12月31日）闭市收报8.84元，去年全年下滑14%；星和收报1.20元，全年上涨5%，在去年11月24日宣布收购第一通后，股价累计上涨19%。
+
+標籤：吉宝公司、第一通（M1）、电信业、星和、卢振华
 
 
 ---
@@ -1040,7 +1084,7 @@ AI红利的分配也不均衡，真正吃到AI红利的人，仅占社会一小�
 
 *2027-01-01 07:00｜胡渊文*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F661b81ae40ef162e5c4e99e81ec674a01582be3eb80955330621c3310828036b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>在地缘政治风险升温和融资成本居高不下的环境中，两家机构也看重基础设施和另类投资所带来的分散风险效益。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/661b81ae40ef162e5c4e99e81ec674a01582be3eb80955330621c3310828036b?w=800&ssl=1&quality=75"></div><p align="center"><em>在地缘政治风险升温和融资成本居高不下的环境中，两家机构也看重基础设施和另类投资所带来的分散风险效益。 （档案照片）</em></p>
 
 在 人工智能 （AI）投资热潮推动下， 淡马锡控股 和 新加坡政府投资公司 （GIC）过去一年参与的公开投资交易总额大增，分别是2025年的11.4倍和3.4倍，主要由美国两大人工智能公司 OpenAI 和 Anthropic 的巨额融资推高。
 
@@ -1048,21 +1092,21 @@ AI红利的分配也不均衡，真正吃到AI红利的人，仅占社会一小�
 
 根据彭博截至2026年12月23日收集的交易资料，淡马锡这一年共有54项公开投资，有披露数额的交易总值达3461亿元，高于前一年的304亿元。GIC共计35项投资，披露总额1464亿元，高于前一年的435亿元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffd086f5779c8b54d7a83186071eac39552c23b41322a96c60a55caaa63a90e9f&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fd086f5779c8b54d7a83186071eac39552c23b41322a96c60a55caaa63a90e9f?w=800&ssl=1&quality=75"></div>
 
 彭博数据包括尚未完成的交易，总额是各项交易的总金额，并非两家机构各自投入的资金。此外，两机构不公布所有投资项目。
 
 彭博数据显示，淡马锡和GIC各有17项投资归入科技领域，涉及的交易金额分别占各自交易总额的85%和95%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc0b88faf45bfda41a9ceb4f620687d0d372e02f07e2cc0e99026353f00c423fd&q=75"></div><p align="center"><em>盘点2026年财经界大事件：在狂热与忧虑间摇摆</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c0b88faf45bfda41a9ceb4f620687d0d372e02f07e2cc0e99026353f00c423fd?w=800&ssl=1&quality=75"></div><p align="center"><em>盘点2026年财经界大事件：在狂热与忧虑间摇摆</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F71675e0a1208368fce0cb026c3afe6efaa0138dcca1ce9bf3fc3d5e46fb985c6&q=75"></div><p align="center"><em>主权基金占全球百大资产所有者总额41.2%创新高 GIC“亚洲五强”中排第四</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/71675e0a1208368fce0cb026c3afe6efaa0138dcca1ce9bf3fc3d5e46fb985c6?w=800&ssl=1&quality=75"></div><p align="center"><em>主权基金占全球百大资产所有者总额41.2%创新高 GIC“亚洲五强”中排第四</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe4fc90f810ac3e103cd0678a314c6e4effe83e2ad114959e5793ee652a49c705&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e4fc90f810ac3e103cd0678a314c6e4effe83e2ad114959e5793ee652a49c705?w=800&ssl=1&quality=75"></div>
 
 其中，淡马锡参与OpenAI在2026年2月发起的融资，总融资额达1220亿美元（约1584亿新元）。GIC在2月和4月两次领投Anthropic，淡马锡也参与。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6bcb072404b9a37b9caedb1aa785344eb7fa3b4e02aba8a970cb5ca00b055da1&q=75"></div><p align="center"><em>GIC在今年2月和美国投资公司Coatue领投Anthropic总额300亿美元的融资。Anthropic今年11月在纳斯达克交易所上市。（路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6bcb072404b9a37b9caedb1aa785344eb7fa3b4e02aba8a970cb5ca00b055da1?w=800&ssl=1&quality=75"></div><p align="center"><em>GIC在今年2月和美国投资公司Coatue领投Anthropic总额300亿美元的融资。Anthropic今年11月在纳斯达克交易所上市。（路透社）</em></p>
 
 FSM Global研究及投资组合管理部研究分析员高苑惠接受《联合早报》访问时说，AI是淡马锡的重点投资领域，投资范围涵盖整个产业链，包括晶片、数据中心、能源基础设施、云服务供应商、基础模型，以及AI应用。
 
@@ -1094,13 +1138,13 @@ GIC在基础设施和房地产领域的投资，包括与巴西能源公司Neoen
 
 除了科技和基础设施，淡马锡和GIC也在消费领域寻找投资机会，投资对象从超级跑车制造商、高端运动鞋品牌，到日本生活用品零售集团和酒店。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5f70c185f5bd5183a432cadedc1fe14a251db5edb4b3eb3cbb280216a472afdb&q=75"></div><p align="center"><em>科尼赛克由瑞典汽车工程师克里斯蒂安·科尼赛克于1994年创办，是瑞典一家标志性的超级跑车制造商，总部位于恩厄尔霍尔姆（Ängelholm）。（取自Koenigsegg文告）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5f70c185f5bd5183a432cadedc1fe14a251db5edb4b3eb3cbb280216a472afdb?w=800&ssl=1&quality=75"></div><p align="center"><em>科尼赛克由瑞典汽车工程师克里斯蒂安·科尼赛克于1994年创办，是瑞典一家标志性的超级跑车制造商，总部位于恩厄尔霍尔姆（Ängelholm）。（取自Koenigsegg文告）</em></p>
 
 淡马锡旗下私募股权投资机构65 Equity Partners 入股瑞典超级跑车制造商科尼赛克（Koenigsegg） ，淡马锡也完成对意大利高端运动鞋品牌Golden Goose的投资，并加码印度乳制品品牌Country Delight。
 
 GIC则入股日本时尚及生活零售集团 Sazaby League ，集团经营的品牌包括Afternoon Tea和Ron Herman。此外，据媒体报道，GIC在2026年9月斥资约10亿元，收购分布在日本11个城市的16家酒店。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F386995556cfc8832688e6044d52b848939d81833641d5797eb1ea764c121e6f2&q=75"></div><p align="center"><em>日本时尚及生活零售集团Sazaby League旗下的品牌Afternoon Tea。（互联网）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/386995556cfc8832688e6044d52b848939d81833641d5797eb1ea764c121e6f2?w=800&ssl=1&quality=75"></div><p align="center"><em>日本时尚及生活零售集团Sazaby League旗下的品牌Afternoon Tea。（互联网）</em></p>
 
 展望2027年，罗梅拉认为，主权财富基金须关注三大挑战：AI企业收入能否支撑估值、电力供应能否跟上行业扩张；高利率推高私募市场资产的再融资成本，压低投资回报；关税和技术出口限制可能改变可投资的市场和行业。
 
@@ -1118,7 +1162,7 @@ GIC则入股日本时尚及生活零售集团 Sazaby League ，集团经营的�
 
 *2027-01-01 05:00｜甘田*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F49fc8f0b3c0b37771c1df9ed6924a719ec5f390ca9f5b90b6118e55794296e05%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>从本地放眼区域经济，新柔地铁预计2月通车，新加坡也将接任亚细安轮值主席国。往返新柔两地的生活方式和经贸合作，都有什么新的发展值得关注？ （海峡时报）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/49fc8f0b3c0b37771c1df9ed6924a719ec5f390ca9f5b90b6118e55794296e05?w=800&ssl=1&quality=75"></div><p align="center"><em>从本地放眼区域经济，新柔地铁预计2月通车，新加坡也将接任亚细安轮值主席国。往返新柔两地的生活方式和经贸合作，都有什么新的发展值得关注？ （海峡时报）</em></p>
 
 2026年，美联储重启加息，海指攀上新高后大幅回落。踏入2027年，手握股票的投资者能否等到股市回升？准备买房的人，又会面对怎样的房价和借贷成本？
 
@@ -1126,15 +1170,15 @@ GIC则入股日本时尚及生活零售集团 Sazaby League ，集团经营的�
 
 《联合早报》综合金融机构和受访者的分析，带你展望2027年五大财经看点：
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0e03aebb5e2dd9ec6c635b4c08ee4332d8e33ff26850bb779038de578021d5d7&q=75"></div><p align="center"><em>值得一提的是，银行的浮动利率房贷通常以复利SORA加上贷款利差计算，有房贷的读者还须留意实际房贷利率的变化。（档案图片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0e03aebb5e2dd9ec6c635b4c08ee4332d8e33ff26850bb779038de578021d5d7?w=800&ssl=1&quality=70"></div><p align="center"><em>值得一提的是，银行的浮动利率房贷通常以复利SORA加上贷款利差计算，有房贷的读者还须留意实际房贷利率的变化。（档案图片）</em></p>
 
 原本盼着利率下降的屋主，2027年可能还得为房贷开支多作打算。 美联储 在2026年9月和12月两度加息，把政策利率目标区间提高到4%至4.25%。
 
 2027年会加息几次？大华银行和华侨银行的研究团队都预测两次，每次0.25个百分点，但前者认为会在1月和3月，后者认为会在1月和4月。星展集团研究团队则预计第一季再加息一次后暂停。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5ae4ea1477ce27a8eed6878fc29b5b9bfb2bc5778341481c8d1f78429fce3a4b&q=75"></div><p align="center"><em>金价四年来首录年度跌幅 分析师看好明年回升至最高5000美元</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5ae4ea1477ce27a8eed6878fc29b5b9bfb2bc5778341481c8d1f78429fce3a4b?w=800&ssl=1&quality=75"></div><p align="center"><em>金价四年来首录年度跌幅 分析师看好明年回升至最高5000美元</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe524ff53a6fba3d24fb940f5106e442b4e80b701e7467d4b1c05ff3ac1e0a42a&q=75"></div><p align="center"><em>海指2027年能否再创新高？金融机构最高看至6200点</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e524ff53a6fba3d24fb940f5106e442b4e80b701e7467d4b1c05ff3ac1e0a42a?w=800&ssl=1&quality=75"></div><p align="center"><em>海指2027年能否再创新高？金融机构最高看至6200点</em></p>
 
 美国加息会影响全球资金和利率走势，新加坡利率也可能受到牵动。大华银行研究团队预计，三个月复利新元隔夜利率（SORA）将从2027年首季的1.56%，逐季升至第四季的1.70%。
 
@@ -1168,7 +1212,7 @@ GIC则入股日本时尚及生活零售集团 Sazaby League ，集团经营的�
 
 研究院院长钱文澜教授指出，新盘可能带动积压的购屋需求，但开盘价仍高，买家料会更谨慎地选择。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F098c7e699151d74bd0e0081e033ca30177a329b76f59a6a56f784f2ae57d51d8&q=75"></div><p align="center"><em>新柔地铁运营公司近期公布，往返两地的标准车资合计约12元，其中从新加坡到新山的单程车资为9新元，回程为9令吉（约2.8新元）。（海峡时报）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/098c7e699151d74bd0e0081e033ca30177a329b76f59a6a56f784f2ae57d51d8?w=800&ssl=1&quality=75"></div><p align="center"><em>新柔地铁运营公司近期公布，往返两地的标准车资合计约12元，其中从新加坡到新山的单程车资为9新元，回程为9令吉（约2.8新元）。（海峡时报）</em></p>
 
 2027年2月，新柔地铁（RTS Link）预计投入载客服务，该地铁连接兀兰北站（Woodlands North）和新山的武吉查卡站（Bukit Chagar）。
 
@@ -1406,89 +1450,33 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 
 ---
-### 周四美市盘前走低 聚焦星巴克“2027年食品计划”
+### 去年8月尼泊尔山洪 马来西亚两遇难者身份已确认
 
-*2026-12-31 17:57｜李可爱*
+*2027-01-01 14:53｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0f7e491ce2f27d9bf4ca8a6f273b27a5d124f4cbf7fa5a083fc296728b8f3764%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/357c38d7cfbdefc44f8a5bcdab68e3dc0bc3f20a8878bff0430af1fc5504e40e?w=800&ssl=1&quality=75"></div><p align="center"><em>尼泊尔与中国西藏接壤处的喜马拉雅山区去年8月26日爆发严重山洪，造成超过3900人死亡或失踪。当时，新加坡和邻国马来西亚都有多人到当地朝圣或旅游，不幸遇难。 （欧新社）</em></p>
 
-有关美国可能打击伊朗的报道，以及胡塞武装持续针对沙特阿拉伯发动袭击的消息，让地缘政治紧张局势持续，也导致布伦特原油和美国西德克萨斯中质原油（WTI）期货价格全面上涨超过4%，促使美国华尔街股市主要股指期货在2026年的最后一个交易日，星期四（12月31日）走低。
+2026年8月在 尼泊尔山洪灾难 中失踪的54名马来西亚人中，据报已有两人的遗骸通过DNA分析确认身份。
 
-在5时截稿时，反映大盘的标准与普尔500指数期货退低30.70点或0.42%，报7300.60点；以 科技股 为主的纳斯达克100指数期货跌了120.30点或0.44%，报27434.90点；重量级的道琼斯指数期货也走低205.70点，报49756.50点。
+马来西亚《星报》星期五（1月1日）报道，马国一个家庭援助组织，马来西亚团结希望家属组织（Malaysia Solidarity Families in Hope, Masfih）的联合创始人马尼万南（R. Manivannan）发表声明透露，在DNA比对成功后，马来西亚外交部已联系遇难者家属。
 
-在隔夜（星期三），美国股市也大幅下挫。隔夜美市有两个受关注的新闻。首先是 SpaceX 的工程师曾私下使用 Anthropic 的 人工智能 （AI）模型，另外就是美联储最新会议的纪要。
+声明说：“据Masfih了解，外交部已于1月1日联系了这两人的家属，向他们通报最新进展。“出于隐私和尊重考虑，目前暂不公布遇难者身份。”
 
-根据《纽约时报》报道， SpaceX的工程师曾使用Anthropic的AI模型来训练它的Grok聊天机器人 。在收到Anthropic的投诉后，SpaceX已在上个月切断了员工对这些模型的使用权限。这个新闻导致SpaceX股价在隔夜收盘时下跌2.3%；Anthropic股价则上涨了2%。
+马尼万南说：“根据初步信息，两名遇难者的遗体据信被埋在奇特旺（Chitwan）。“
 
-美联储隔夜发布的12月份货币政策会议纪要整体基调明显偏鹰派，核心结论是会继续加息，几乎所有官员都认为有必要进一步收紧货币政策，部分官员甚至不排除单次加息超过25个基点的可能。这个消息加剧了市场对“AI热潮”能否持续的疑虑。
+他还说：“外交部已告知相关家属，目前仍在等待后续程序的进一步消息，包括遗体挖掘、处理以及运回马来西亚等事宜。”
 
-这些消息导致标准与普尔500指数在隔夜下跌61.96点，闭市报7331.44点。道琼斯指数跌了493.43点，闭市报49962.51点。纳斯达克100指数也退低0.72%或200.59点，最后以27555.18点收市。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f68db519c4ba78b4533d06c9881934a79e8652981142f30029ab223346974155?w=800&ssl=1&quality=75"></div><p align="center"><em>尼泊尔8月严重洪灾致4627人死亡或失踪</em></p>
 
-美国股市隔夜的交易继续淡静，交易所的总成交量是150亿6000万股，比过去20天的181亿股平均成交量少。分析师普遍预计，在星期五（2027年1月1日）元旦假期到来之前，成交量仍将保持在较低水平。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7339996676f8befb56b8083942ac365abde10a35096043e7e91595f3f8e75327?w=800&ssl=1&quality=75"></div><p align="center"><em>尼泊尔完成首批泥石流遇难者DNA比对</em></p>
 
-在2026年，AI投资热潮席卷美股市场之际，曾在新冠疫情期间声名鹊起、随后又经历多年股价下跌的生物科技公司莫德纳（Moderna），全年股价涨幅竟高达781.25%，将众多科技巨头远远甩在身后。截至12月30日美股收盘，该股在标准与普尔500指数和纳斯达克100指数中，年涨幅名列第一；市值也从今年初的115亿美元攀升至超过1050亿美元。莫德纳与默克（Merck）双方联合开发的个性化mRNA癌症疫苗，也就是全球首款在3期临床试验中取得积极成果的mRNA癌症疗法，就是莫德纳的最大推动力。莫德纳股价今晚盘前继续走高1.74%，截稿时报264.40美元。
+去年8月26日，尼泊尔拉苏瓦（Rasuwa）地区发生冰川解体和岩石崩塌，引发巨大山洪和山体滑坡。这场灾难造成超过3900人死亡或失踪。
 
-搜索巨头谷歌披露两款Gemini模型的代码遭窃后，美国网络安全股在今晚盘前继续受追捧。在截稿时，CrowdStrike股价上涨2.73%，报279.52美元。CrowdStrike也曾在11月宣布，拟以全股票交易收购另一家云端网络安全公司Zscaler，交易总值439亿美元。目前该交易仍在等待监管的批准。其他网络安全股，如：SentinelOne也起2.51%，报40.40美元；Fortinet股价则升高2.41%，报220.00美元。
+马尼万南的姐妹科玛蒂（Komathi）据报也在失踪者之列。他指出，通过DNA确认两名遇难者身份，对涉事家属而言是一项重大进展。
 
-在比特币价格回升至5万1000美元的带动下，与加密货币相关的股票在今晚盘前普遍走强。在截稿时，Strategy股价上涨7.47%，报67.08美元；BitMine也上涨了5.50%，报13.24美元。
+他说：“我们希望外交部、相关机构与尼泊尔当局之间的协调工作继续高效推进，以厘清并完成两人遗骸运送回国所需的一切程序。遗体的挖掘、处理、移交和运送回国过程，必须以最大的秩序、尊重和体恤之心进行。同时，必须向家属提供清晰、定期的最新通报，包括流程进展和预计时间表。”
 
-星期四下文我们来看看全球最大的咖啡连锁集团 星巴克 （Starbucks）的“2027年食品计划”。今晚盘前该股退低0.47%，截稿时报106.86美元。
-
-盘前活跃股按序：Strategy Inc、 英伟达 （Nvidia）、BitMine Immersion Technologies、IREN Ltd和IonQ Inc。截稿时，这五只活跃股的股价起落参半。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6d4d72dc422b1d6b0dbe038c97dedfd26fda022abab0035e2783e1988da5c9db&q=75"></div><p align="center"><em>对于星巴克这次的新产品计划，一些分析师认为，能否让只买饮料的顾客也点食品，让门店在较清闲的时段多做几笔生意，都是值得关注的。投资者可把北美同店交易量、客单价和盈利率放在一起看。不过试卖过后能否扩大到更多门店，才是这轮食品策略真正考验的起点。（档案照片）</em></p>
-
-星巴克（Starbucks Corporation）
-
-全球最大的咖啡连锁集团星巴克现在想做大另一个生意，那就是除了让顾客早上买咖啡时顺手带走一份早餐之外，也在下午进店点一杯饮料，再加一份下午茶。星巴克在隔夜公布的2027年食品计划（Starbucks FY27 Food Strategy）中透露，集团最快会在明年1月试卖新品，包括比萨风味小食，并计划陆续测试新版早餐三明治和烘焙点心。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5775286a7ae36bd3af425d0b6acee298762afbafd567134dfc4d05b12aec9855&q=75"></div><p align="center"><em>科技股反弹 亚洲股市回升 市场对古巴局势担忧缓解</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fceeff4e0aaed322e742e7f5899ae96a6fefa8fa6aac8aa04d7c97a5963fed824&q=75"></div><p align="center"><em>新加坡瑞幸咖啡门店108家 赶超星巴克138家老大地位？</em></p>
-
-星巴克全球菜单体验高级副总裁佩利卡诺（Dana Pellicano）说，食品是集团最重要的业务增长来源之一，也是2027财年（截至2027年9月底的财年）的发展重点。她说，这个业务的规模大约是60亿美元，占美国直营门店销售额的四分之一左右，规模比2020年增加了一倍。单看美国早晨时段，食品已占销售额的将近三成。星巴克希望把早上卖出“咖啡加早餐”的经验，延伸到下午时段。
-
-新菜单会同时从两个方向着手。早餐方面，星巴克计划测试不同面包、肉类和素食搭配，并继续守着已争取到的现有客户群。午后则会尝试不同分量的咸点、小甜品和蘸酱，让顾客在两餐之间有更多选择。各项测试的地点和参与的门店数目会有所不同。星巴克将参考顾客和门店员工的反馈，再决定哪些产品值得扩大销售。
-
-这项策略推出之际，星巴克在美国的门店销售成绩已经开始有起色。在截至今年9月底的2026财年第四财季里，美国同店销售同比增长7.7%，其中平均客户账单总额增加了5.2%，交易量则增加2.4%。全球同店销售增长7.2%，超过分析师普遍预期的5.4%。
-
-虽然星巴克集团第四财季的营业额仍下降约4%至91亿美元，但是这主要是有中国零售业务转为授权合资方式经营造成的。它的第四财季调整后的每股盈利是0.80美元，也比市场预期的0.72美元出色。
-
-首席执行官尼科尔（Brian Niccol）在10月公布业绩时就说，“回归星巴克”（Back to Starbucks）起初是扭转业务的计划，如今已成为集团的增长计划。对门店来说，午后时段能否带来业绩增长，要看顾客是把原本就会买的点心换成新品，还是会因为有新选择或更多选择，而选择多买一份食物，甚至多来一次星巴克。新品卖得好，也要看增加的销售能否抵消备货、食材损耗和额外的员工工资，尤其是在午后客流较少的门店。
-
-星巴克高管们预计，2027财年北美同店销售的增长应该有大约4%，集团调整后的营运盈利率相信会介于13.5%至14%之间，调整后的每股盈利则介于3.15美元至3.25美元，比市场分析师平均预期的3.14美元高。高管们也预计，集团全年营业额仍将下滑约1%，但是这主要是反映中国业务经营模式的改变。
-
-另外，2027财年会有53周，比一般财年多出了一周，基于此，高管们估计这一周将为调整后的每股盈利贡献约0.10美元。
-
-標籤：今晚美市看什么、美国股市、美市、美股、星巴克
-
-
----
-### 富士印刷铝版股东下月表决 1.39亿元反向收购马可波罗造船业务
-
-*2026-12-31 17:17｜王阳发*
-
-富士印刷铝版（Fuji Offset Plates Manufacturing）星期四（12月31日）提交股东通知书，将在2027年1月22日召开特别 股东大会 ，表决以1亿3900万新元 反向收购马可波罗船厂业务的交易 。股东在大会前提交问题的截止日期是1月8日。
-
-新交所凯利板 上市公司 富士印刷铝版从事生产与销售铝版和化学品给印刷业客户的业务，于1988年售股上市。 收购 目标是新交所主板上市公司 马可波罗海业 （Marco Polo Marine）旗下两家经营船厂业务的全资子公司Marco Polo Shipyard和MP Marine公司。
-
-富士印刷铝版将完全以发行新股（共1亿9828万8158股）来完成这宗反向收购（也称倒置收购）交易，每股发行价0.701元。富士印刷铝版股票将于2027年1月26日停牌以进行拆细，每1股拆细成3股。交易预计在2027年2月10日完成，2月12日股票恢复交易。
-
-这宗反向收购交易，将使富士印刷铝版变身为船厂业者，改名MPSE公司，并成为马可波罗海业的上市子公司。马可波罗海业将持有MPSE公司超过70%股权，而MPSE将继续在新交所挂牌。
-
-马可波罗海业这个最近分拆出来的船厂业务是在2005年启业，目前是新加坡至峇淡岛市场中小型船厂中的佼佼者之一。这个船厂业务在印度尼西亚峇淡岛拥有四座干船坞，在峇淡自由贸易区有约30公顷滨海土地，已完成超过175个造船和超过1700个船只维修项目，手头上订单额达3亿2027万新元。船厂主要建造先进岸外及特种船舶，例如海上作业船（OSV）、锚作拖船（AHT）、锚作拖船兼供应船（AHTS）和调试服务运维船（CSOV）。新加坡总部提供工程和商务支援。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa70323d85c742197101eb0458191735a5fe1594b881a3e51d3abf65b5dbf7ee4&q=75"></div><p align="center"><em>马可波罗海业12月10日召开特大 表决船厂业务分拆上市交易</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe5f19a11d9fb59e5b3b9470dbdc6336a7a70221c10f360527acb6d510d430b53&q=75"></div><p align="center"><em>马可波罗推进分拆造船厂业务在凯利板上市交易</em></p>
-
-这个船厂业务在2026年首九个月营收已达7280万元，超越2025年全年的6100万元，并且从2025年的净亏250万元转为取得1060万元净利。
-
-股东通知书也提到，新加坡至峇淡岛这个船厂服务市场的规模将从2026年的8亿5560万元增长至2030年的11亿9000万元，复合年增长率（CAGR）为8.7%。在东南亚约1200艘海上作业船中，约43%的船龄已达15年或以上。此外，亚洲海上风电发展目标也带动了对海上风电运维船（CSOV）及维护服务的需求。
-
-富士印刷铝版星期四股价收平于0.59元，马可波罗海业股价收平于0.104元。
-
-標籤：收购、马可波罗海业、造船业、上市公司
+標籤：尼泊尔、洪水、土崩、喜马拉雅山
 
 
 ---
@@ -1496,7 +1484,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 *2027-01-01 12:11｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcc434bcdcad02c8fbd6d1df225b1d8ff7475b51f4c192cd20054fa895c3985a5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>马来西亚拉曼大学位于雪兰莪州双溪龙的校区星期四（12月31日）接获炸弹威胁，警方展开调查后证实是一起虚报炸弹案。 （取自拉曼大学脸书）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cc434bcdcad02c8fbd6d1df225b1d8ff7475b51f4c192cd20054fa895c3985a5?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚拉曼大学位于雪兰莪州双溪龙的校区星期四（12月31日）接获炸弹威胁，警方展开调查后证实是一起虚报炸弹案。 （取自拉曼大学脸书）</em></p>
 
 马来西亚拉曼大学接获炸弹恐吓，警方接获投报到场展开全面搜查，但未发现任何可疑物品，证实是一起虚报炸弹案。
 
@@ -1508,7 +1496,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 警方呼吁知情者提供线索，并警告民众勿在社交媒体散播可能引起恐慌的讯息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fba1eaa959f0848ad3cbddf939bb801bca2c9d36d81e9d25bda0e9e3592c8c951&q=75"></div><p align="center"><em>马国移民局2026年瓦解46个犯罪团伙</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ba1eaa959f0848ad3cbddf939bb801bca2c9d36d81e9d25bda0e9e3592c8c951?w=800&ssl=1&quality=75"></div><p align="center"><em>马国移民局2026年瓦解46个犯罪团伙</em></p>
 
 根据《东方日报》报道，事件源于脸书专页“UTAR Confessions 2026/2027”出现一则匿名贴文，声称将在12月31日午夜引爆炸弹，炸毁整座学校。贴文随后在网上流传，引起关注。
 
@@ -1532,9 +1520,9 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 他在星期五发表声明说：“死者中有两人在宝腾Exora车内，为一名成年男子和一名儿童，两人均在车内被烧死。另一名儿童也不幸身亡，但未被烧伤，另有一名女子受伤。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7dfc2da10cbc4703961ad5e329b85d9d9ead7dc8b367a2ef4fc80302d242a57c&q=75"></div><p align="center"><em>准证费上涨叠加新柔地铁竞争 新山跨境德士忧生计</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7dfc2da10cbc4703961ad5e329b85d9d9ead7dc8b367a2ef4fc80302d242a57c?w=800&ssl=1&quality=75"></div><p align="center"><em>准证费上涨叠加新柔地铁竞争 新山跨境德士忧生计</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0471c97d3e8bf078df898c7ad6c5965ae34447cfd8e1e93a53a14c8667e50465&q=75"></div><p align="center"><em>圣诞节从柔佛河大桥坠海后失踪 21岁马国男子浮尸德光岛外海</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0471c97d3e8bf078df898c7ad6c5965ae34447cfd8e1e93a53a14c8667e50465?w=800&ssl=1&quality=75"></div><p align="center"><em>圣诞节从柔佛河大桥坠海后失踪 21岁马国男子浮尸德光岛外海</em></p>
 
 阿希拉夫说，另一名死者是立胜SUV车内的一名成年男子，车内另有两名伤者。救援行动于凌晨3时结束。
 
@@ -1546,7 +1534,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 *2026-12-31 22:39｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd9d1f657ac18c93fd40ee39672e39d00c2ced7d5e1654f944589aa62043ecaa3%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>针对这起炸弹威胁事件，拉曼大学星期四（12月31日）发布文告指出，校方在察觉社交媒体流传可能的安全威胁后，已第一时间向马国警方报案以作进一步调查。 （取自X/马来西亚拉曼大学账号）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d9d1f657ac18c93fd40ee39672e39d00c2ced7d5e1654f944589aa62043ecaa3?w=800&ssl=1&quality=75"></div><p align="center"><em>针对这起炸弹威胁事件，拉曼大学星期四（12月31日）发布文告指出，校方在察觉社交媒体流传可能的安全威胁后，已第一时间向马国警方报案以作进一步调查。 （取自X/马来西亚拉曼大学账号）</em></p>
 
 马来西亚拉曼大学（UTAR）接获炸弹威胁，双溪龙及金宝两大校区星期四傍晚紧急清场，警方与相关单位随即介入展开调查及排查工作。
 
@@ -1558,9 +1546,9 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 贴文曝光后迅速在网上发酵，引起校方与公众的高度关注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1bc1f3c255687818a3aa16a6f625125eb0a13f83eb15dd18a527709c6e3665c8&q=75"></div><p align="center"><em>英国匈牙利及塞尔维亚数百所学校接“诈弹”恐吓</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1bc1f3c255687818a3aa16a6f625125eb0a13f83eb15dd18a527709c6e3665c8?w=800&ssl=1&quality=75"></div><p align="center"><em>英国匈牙利及塞尔维亚数百所学校接“诈弹”恐吓</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb29fb5cd2f5652967ecf8beafa1e2ecc846ea147db1fb3559c61594765c87af4&q=75"></div><p align="center"><em>欧洲民航与媒体连遭三波炸弹恐吓 战机护航客机改道引发混合战恐慌</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b29fb5cd2f5652967ecf8beafa1e2ecc846ea147db1fb3559c61594765c87af4?w=800&ssl=1&quality=75"></div><p align="center"><em>欧洲民航与媒体连遭三波炸弹恐吓 战机护航客机改道引发混合战恐慌</em></p>
 
 针对这起事件，拉曼大学随后发布官方文告指出，校方在察觉社交媒体流传可能的安全威胁后，已第一时间向马来西亚警方报案以作进一步调查。
 
@@ -1576,7 +1564,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 *2026-12-31 22:01｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F24501092a7be9a2f7f4ef905f42fec8bd6c6dabc76d458052c10d4fd9a77539b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>马来西亚首相安华说，团结政府内阁中的所有巫统部长都将继续履行各自的职责，但这不包括前副首相阿末扎希。11月17日，马来西亚首相安华在吉隆坡苏丹阿都沙末大厦前等待到访的法国总统马克龙。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/24501092a7be9a2f7f4ef905f42fec8bd6c6dabc76d458052c10d4fd9a77539b?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚首相安华说，团结政府内阁中的所有巫统部长都将继续履行各自的职责，但这不包括前副首相阿末扎希。11月17日，马来西亚首相安华在吉隆坡苏丹阿都沙末大厦前等待到访的法国总统马克龙。 （法新社）</em></p>
 
 马来西亚首相安华说，团结政府内阁中的所有巫统部长都将继续履行各自的职责，但这不包括前副首相阿末扎希。
 
@@ -1606,7 +1594,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 *2026-12-31 21:26｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F060f48a08660565cde2352b3c89c53c67b0005d531c9f916bc7f1ff5daa91dfd%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/060f48a08660565cde2352b3c89c53c67b0005d531c9f916bc7f1ff5daa91dfd?w=800&ssl=1&quality=75"></div>
 
 马来西亚移民局2026年共展开1万3000次执法行动，瓦解46个犯罪团伙，逮捕约8万2000名无证移民及2500名雇主。 （示意图）
 
@@ -1626,7 +1614,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 *2026-12-31 20:31｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Feb6044b0bc06c01b6a751ba46ec4bd013be0414f9aac14e62b0be2555c8375ec%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>马来西亚2027年首次内阁会议将于1月6日举行，由首相安华主持。马国政府首席秘书山苏阿兹里说，有四名巫统部长确认会出席内阁会议。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/eb6044b0bc06c01b6a751ba46ec4bd013be0414f9aac14e62b0be2555c8375ec?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚2027年首次内阁会议将于1月6日举行，由首相安华主持。马国政府首席秘书山苏阿兹里说，有四名巫统部长确认会出席内阁会议。 （路透社）</em></p>
 
 马来西亚政府首席秘书山苏阿兹里说，2027年首次内阁会议将于1月6日召开，有四名巫统部长已确认出席。
 
@@ -1640,7 +1628,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6fbf3f9c5ef8981312ddf975a69db137073cb4cc73c7592eaea2f9e46419992d&q=75"></div><p align="center"><em>指安华违反维持现状谕令 巫统最高理事会：内阁去留交特大决定</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbf1f0646a88a734355027e23f1be50671fddd0e834a69aebf9bfa84ca5b78c5d&q=75"></div><p align="center"><em>内阁去留未决先传分歧 佐哈里留任或削弱巫统筹码</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bf1f0646a88a734355027e23f1be50671fddd0e834a69aebf9bfa84ca5b78c5d?w=800&ssl=1&quality=75"></div><p align="center"><em>内阁去留未决先传分歧 佐哈里留任或削弱巫统筹码</em></p>
 
 较早前，人民公正党主席办公室秘书处高级政治秘书罗姆里透露，国阵八名正部长当中，至少五人愿意遵从国家元首的劝谕及内阁改组安排，重返内阁。他们分别是佐哈里、莫哈末卡立、莫哈末哈山、阿莎丽娜及亚瑟古律。
 
@@ -1654,7 +1642,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 *2026-12-31 19:08｜萧郡瑜*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F974d8c5da3564125db8bbe08be3edda935761b0cf133c89b6f17dac598bd63e5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>巫统将内阁去留问题延至2027年1月9日举行的特别代表大会定夺，但已有部长率先表态留任。分析认为，此举反映巫统内部出现分歧。 （彭博社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/974d8c5da3564125db8bbe08be3edda935761b0cf133c89b6f17dac598bd63e5?w=800&ssl=1&quality=75"></div><p align="center"><em>巫统将内阁去留问题延至2027年1月9日举行的特别代表大会定夺，但已有部长率先表态留任。分析认为，此举反映巫统内部出现分歧。 （彭博社）</em></p>
 
 马来西亚 巫统 将内阁去留问题延至特别代表大会定夺，但党副主席兼投资、贸易及工业部长佐哈里率先表态留任；首相 安华 的政治秘书也称，至少五名国民阵线部长愿重返内阁。分析认为，这凸显巫统内部对续留团结政府存在分歧，将进一步削弱党的集体谈判筹码。
 
@@ -1666,7 +1654,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 不过，除佐哈里外，其余四人尚未正式公开表态，五人也都未回应罗姆里的说法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcbb65bd9614d73bb3840062de3ff682e28f0bbb66682c8f16cca3ce984b32000&q=75"></div><p align="center"><em>巫统元老阿兹兹：阿末扎希若在体制外或更具威胁力</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cbb65bd9614d73bb3840062de3ff682e28f0bbb66682c8f16cca3ce984b32000?w=800&ssl=1&quality=75"></div><p align="center"><em>巫统元老阿兹兹：阿末扎希若在体制外或更具威胁力</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6fbf3f9c5ef8981312ddf975a69db137073cb4cc73c7592eaea2f9e46419992d&q=75"></div><p align="center"><em>指安华违反维持现状谕令 巫统最高理事会：内阁去留交特大决定</em></p>
 
@@ -1741,31 +1729,3 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 越南与古巴的友好关系可追溯至上世纪60年代，但越南如今也与昔日宿敌美国保持良好关系，两国在国防及教育等多个领域建立战略伙伴关系。美国总统特朗普本月早些时候也与越共总书记、越南国家主席苏林签署贸易协议。
 
 標籤：越南、美国、古巴、逮捕
-
-
----
-### 安华政治秘书：至少五名国阵部长愿留任内阁
-
-*2026-12-31 17:34｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6edb876b5f36e1602adbb4d1a5744d10873161211febd76a41464abd2c071298%3Fo%3Dzbimg%26oloc%3Dse&q=65"></div><p align="center"><em>马国首相安华的政党政治秘书罗姆里披露，目前至少已有五名国阵部长表明愿意重返内阁。 （取自脸书）</em></p>
-
-马来西亚人民公正党主席办公室秘书处高级政治秘书罗姆里透露，目前至少已有五名国阵部长表明愿意重返内阁，其中四人来自巫统，另一人是沙巴人民团结党主席亚瑟古律。
-
-《星洲日报》报道，罗姆里指这五名部长愿意配合国家元首苏丹依布拉欣劝谕，让联邦政府“维持现状”，并接受安华日前宣布的内阁小幅改组安排。
-
-他点名这四名巫统部长分别是投资、贸易及工业部长佐哈里、国防部长莫哈末卡立、外交部长莫哈末哈山，以及负责法律及体制改革的首相署部长阿莎丽娜。
-
-不过，除佐哈里外，上述四名被点名的国阵部长尚未公开表态，也未对罗姆里的说法作出回应。
-
-马国首相兼公正党主席安华星期二（29日）宣布内阁小幅改组时，撤换原任高教部长赞比里，并让原任副首相兼乡村及区域发展部长阿末扎希出任首相署部长，其余六名国阵部长的职位均获保留。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fba86406411db482c391c4a42e6982b5938447fde80ab562986e5107e03568098&q=75"></div><p align="center"><em>佐哈里率先表态遵从马国最高元首御令留任内阁</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6fbf3f9c5ef8981312ddf975a69db137073cb4cc73c7592eaea2f9e46419992d&q=75"></div><p align="center"><em>指安华违反维持现状谕令 巫统最高理事会：内阁去留交特大决定</em></p>
-
-安华也限定国阵正副部长须于12月31日前表明去留，否则视为弃职。
-
-巫统最高理事会星期三晚开会后指出，安华撤换原属巫统的副首相及高教部长，做法违背国家元首谕令，因此决定将去留问题交由2027年1月9日的特别代表大会定夺。
-
-標籤：马国政治、巫统、国民阵线

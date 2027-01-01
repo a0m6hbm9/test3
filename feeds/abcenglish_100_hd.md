@@ -1,4 +1,34 @@
-### Breaking: Person dead, major police response to 'serious incident' in WA town
+### India's heaviest snowfall in decades claims 65 lives in Kashmir
+
+*2027-01-01 07:47｜Libby Hogan and Bhat Burhan*
+
+At least 65 people have been killed by a massive avalanche in a remote village in Indian-administered Kashmir, after "too much snow" fell.
+
+標籤：Avalanches、Snow
+
+
+---
+### One dead, three serious after Great Ocean Road crash
+
+*2027-01-01 07:47*
+
+A car and truck collided on the tourist road on New Year's afternoon.
+
+標籤：Road Accidents and Incidents
+
+
+---
+### Former MP's 9/11 comments labelled 'absurd and offensive'
+
+*2027-01-01 06:53｜Sara Tomevska*
+
+Nick Minchin, a former finance minister and the former Australian consul-general in New York, has questioned whether American Airlines flight 77 flew into the Pentagon on September 11.
+
+標籤：Conspiracy Theories、Federal Government、Disinformation and Misinformation
+
+
+---
+### Person dead, major police response to 'serious incident' in WA town
 
 *2027-01-01 05:49*
 
@@ -213,33 +243,3 @@ The 31-year-old Hawthorn Football Club player died after his boat capsized on Mo
 At this community garden in WA, every carrot volunteers pull from the ground will end up on the plate of someone who needs it
 
 標籤：Gardening、Human Interest、Charities
-
-
----
-### Unsealed cabinet records show key NT issues from 30 years ago remain today
-
-*2026-12-31 23:18｜Jack Hislop*
-
-Newly released records from 1996 show the Country Liberal Party cabinet considered mandatory prison sentences for property offences and planned for Darwin to be Australia's Asian gateway.
-
-標籤：State and Territory Government、Crime、Prisons
-
-
----
-### This year, what if I decide not to improve myself?
-
-*2026-12-31 23:00｜Carlie Schofield*
-
-While there's nothing wrong with wanting to grow, I've started to wonder why so much of the messaging begins with the assumption that who I already am isn't quite enough.
-
-標籤：Wellbeing、Mental Wellbeing、Women
-
-
----
-### Ukraine says three people killed during new year truce with Russia
-
-*2026-12-31 22:40*
-
-Russia and Ukraine accuse each other of breaking their new year truce as another prisoner-of-war swap sees 700 people returned to their homelands.
-
-標籤：Unrest, Conflict and War、World Politics、Defence Forces

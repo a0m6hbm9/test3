@@ -178,7 +178,7 @@
 
 經濟下行、青年就業是2026年中國國內突出的挑戰。官方數據顯示，10月中國16至24歲青年失業率為17.2%，連續兩個月下降。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7498%2Flive%2F758e27a0-0592-11f0-9541-3d90994a77b1.jpg.webp&q=75"></div><p align="center"><em>藏傳佛教精神領袖達賴喇嘛於2022年7月28日在列城（Leh）主持講經法會時比出手勢。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2663%2Flive%2F16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp&q=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 美國紐約城市大學（The City University of New York）政治學教授夏明對BBC中文表示，雖然習近平提到中國各方面發展成績，但沒有回應社會正在發生的就業塌方、醫保空轉、老百姓就醫看病難等問題。
 
@@ -1174,7 +1174,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 這名男童於2015年5月出生，公開身份僅以阿勒坦納爾（A. Altannar）為人所知。他出生於美國，來自蒙古一個顯赫家族，是一對雙胞胎男孩的其中一人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7498%2Flive%2F758e27a0-0592-11f0-9541-3d90994a77b1.jpg.webp&q=75"></div><p align="center"><em>藏傳佛教精神領袖達賴喇嘛於2022年7月28日在列城（Leh）主持講經法會時比出手勢。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2663%2Flive%2F16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp&q=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 達賴喇嘛2016年訪問蒙古期間，首次認定他為第十世博格多格根活佛，但這項決定直到2023年才公開。
 
@@ -1730,7 +1730,7 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 8月23日，三名身穿紅色背心的男子抬走一台剛參加完1,500米賽跑的機械人。這一幕彷彿帶有預示未來的意味，令人思考人類與人形機械人的關係將走向何方。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7498%2Flive%2F758e27a0-0592-11f0-9541-3d90994a77b1.jpg.webp&q=75"></div><p align="center"><em>藏傳佛教精神領袖達賴喇嘛於2022年7月28日在列城（Leh）主持講經法會時比出手勢。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2663%2Flive%2F16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp&q=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 人類像處理醫療緊急情況般對待機器的畫面，令人聯想到維多利亞時代人們對描繪「兒童照顧玩偶」的畫作深感著迷，例如威廉·鮑威爾·弗里思（William Powell Frith）於1885年創作的 《生病的玩偶》（The Sick Doll） 。
 
@@ -3106,7 +3106,7 @@ NeeDoh英國分銷商Bigjigs Toys的營運總監薩姆·愛爾蘭（Sam Ireland�
 
 使用人工智能進行塔羅牌占卜，是否已過於偏離這項活動所依循的傳統，甚至構成對傳統的不敬？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6974%2Flive%2Faa0de720-f886-11f1-9640-53a78e398cb4.jpg.webp&q=75"></div><p align="center"><em>一組三張塔羅牌，中間一張名為“隱士”，清晰可見。它們擺放在一塊深色花紋布料上。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6974/live/aa0de720-f886-11f1-9640-53a78e398cb4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一組三張塔羅牌，中間一張名為“隱士”，清晰可見。它們擺放在一塊深色花紋布料上。</em></p>
 
 圖像加註文字， 使用塔羅牌進行占卜的做法可以追溯到18世紀末。
 
@@ -3120,7 +3120,7 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 
 我們訪問歷史學家與傳統塔羅師，詢問這是日益緊密的科技關係下可理解的反映，還是對塔羅悠久歷史的不敬。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f4e%2Flive%2Fe9e13130-f224-11f1-a094-5fdc692f3e33.jpg.webp&q=75"></div><p align="center"><em>一張由兩張照片拼接而成的影像。左邊是紅髮瓦娜，她正看著鏡頭，手裡拿著一張卡片。右邊是她手中卡片的特寫，卡片上畫著一個人和一條蛇。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5f4e/live/e9e13130-f224-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一張由兩張照片拼接而成的影像。左邊是紅髮瓦娜，她正看著鏡頭，手裡拿著一張卡片。右邊是她手中卡片的特寫，卡片上畫著一個人和一條蛇。</em></p>
 
 圖像加註文字， 金史密斯學院講師戈布洛特解釋，生活在充滿不確定性的時代會導致人們不惜一切代價尋找答案。
 
@@ -3140,7 +3140,7 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 
 但是，若談論到使用AI解牌，就不是人們通常願意談的事。因為，許多塔羅牌解牌師說AI解牌是較年輕塔羅師仍相當保密的事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F052f%2Flive%2F07db3a70-f886-11f1-a177-cdd300155b36.jpg.webp&q=75"></div><p align="center"><em>一張瑪雅的兩張照片拼接而成。左邊的照片中，她面前的小桌上擺放著一副塔羅牌，她正對著鏡頭展示其中一張。她有著深色的頭髮，穿著一件深紅色連身裙。右邊的照片中，她穿著一件綴滿華麗花朵的絲綢連身裙，雙手放在膝上，微笑著坐著。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/052f/live/07db3a70-f886-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一張瑪雅的兩張照片拼接而成。左邊的照片中，她面前的小桌上擺放著一副塔羅牌，她正對著鏡頭展示其中一張。她有著深色的頭髮，穿著一件深紅色連身裙。右邊的照片中，她穿著一件綴滿華麗花朵的絲綢連身裙，雙手放在膝上，微笑著坐著。</em></p>
 
 圖像加註文字， 塔羅牌占卜師巴亞特批評，使用 AI 工具解牌不尊重塔羅牌歷史。
 
@@ -3166,7 +3166,7 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 
 「有些人甚至會說，牌卡本身並不是真正重要的部分，而當你有自動化工具假裝抽牌並解讀時，你已移除了塔羅真正重要的唯一事物，」普利向BBC補充。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F15b7%2Flive%2Fc7c8fca0-f886-11f1-9640-53a78e398cb4.jpg.webp&q=75"></div><p align="center"><em>一副塔羅牌，攤開成一疊。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/15b7/live/c7c8fca0-f886-11f1-9640-53a78e398cb4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一副塔羅牌，攤開成一疊。</em></p>
 
 圖像加註文字， 戈布洛特的研究表明，當面對複雜或矛盾的解讀時，參與者會求助於人工智慧。
 

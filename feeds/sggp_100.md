@@ -300,45 +300,125 @@
 
 值2027年元旦及农历新年即将来临之际，为弘扬仁爱精神，关怀生活困难的年长画家，胡志明市美术协会于2026年12月31日晚在该会会址（春和坊巴斯德街218A号）举行第22届“仁爱”慈善画展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_31%2F1000075647-7742.jpg&q=75"></div><p align="center"><em>仁爱慈善画展开幕。图：心雨</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_31%2F1000075647-7742.jpg&q=75"></div><p align="center"><em>仁爱慈善画展开幕。图：心雨</em></p>
 
 这是市美术协会每年迎春期间定期举办的慈善活动，旨在动员会员发挥仁爱之心及团结互助精神，通过义卖画作筹集善款，作为关怀家境贫困及患病年长画家的基金，让他们感受到社会的关爱与温暖，共度一个欢乐、温馨的春节。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_31%2F1000075648-1484.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_31%2F1000075648-1484.jpg&q=75"></div>
 
 仁爱慈善画展开幕。图心雨
 
 本届画展共有139名画家参与，展出210幅作品。其中，华人画家踊跃参展，包括人民艺人张路、90多岁高龄的华人画家金陆，以及华人女画家何丽华、冯锦萍，陈嘉惠，还有年轻华人画家罗汉荣、张家俊等，充分体现华人画家积极参与社区公益活动、发挥仁爱精神的热忱。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_31%2F1000075641-551.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_31%2F1000075641-551.jpg&q=75"></div>
 
 人民艺人张路《北部乡情》画作。图：心雨
 
 市华人美术俱乐部副主任冯锦萍表示，“仁爱”慈善画展是一项非常有意义的活动，每年华人画家都积极响应，踊跃捐画参展。通过义卖画作筹得的款项，将用于帮助家境困难及患病的年长画家，让他们感受到社会的关怀，充分发挥团结互助、守望相助的精神。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_31%2F1000075640-7549.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_31%2F1000075640-7549.jpg&q=75"></div>
 
 年轻华人画家张家俊《金欧水乡》画作。图：心雨
 
 画展将持续开放至2027年1月6日，欢迎广大市民及艺术爱好者前往参观，支持慈善活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_31%2F1000075649-9312.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_31%2F1000075649-9312.jpg&q=75"></div>
 
 陆金的《静听泉声》画作。图：心雨
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_31%2F1000075642-8469.jpg&q=60"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_31%2F1000075642-8469.jpg&q=60"></div>
 
 冯锦萍《知秋》画作。图：心雨
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_31%2F1000075643-9736.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_31%2F1000075643-9736.jpg&q=75"></div>
 
 何丽华《高原早春》画作。图：心雨
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_31%2F1000075644-729.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_31%2F1000075644-729.jpg&q=75"></div>
 
 罗汉荣《富旺春》画作。图：心雨
 
 標籤：胡志明市美术协会、仁爱慈善画展、华人画家、市华人美术俱乐部、人民艺人张路、张家俊、冯锦萍、陆金、关怀年长画家、团结互助
+
+
+---
+### 2026年胡志明市模范年轻公民：智慧、本领与奉献的印记
+
+*2027-01-01 14:54｜锦雪-秋怀*
+
+2027年1月1日上午，共青团胡志明市市委举行2026年“胡志明市模范年轻公民”表彰仪式。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/1798774711191-414535983303502753-414535983303502753-d802ded5e4e1e0dcef793d3d517a58a1-9083jpg-9816.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>出席表彰仪式的代表与模范年轻公民榜样合影。图：越勇</em></p>
+
+胡志明市人委会主席黎国峰对2026年胡志明市模范年轻公民的成绩致以祝贺并表达钦佩。他表示，这一称号既是对年轻人努力与奉献的认可与推崇，同时提醒他们肩负的责任，更是激励他们朝着更高目标奋进、为本市和国家发展作出更大贡献的动力。
+
+胡志明市人委会主席强调，发现、培养和重用模范青年榜样及年轻人才，就是为本市建设长期战略资源。胡志明市不仅寄予期望，更有责任关照、支持并与年轻人同行。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/1798774711127-414535983303502753-414535983303502753-739d19e8882f7a31f172cdd1e5bd7c3f-8423jpg-872.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>guong-cong-dan-tre-tieu-bieu</em></p>
+
+﻿黎国峰主席发表讲话，向胡志明市模范年轻公民表示祝贺。图：越勇
+
+黎国峰主席建议本市各级党委、政府、各厅、部门、祖国阵线及各团体继续发扬责任精神，完善机制与政策，为年轻人发展、发挥才能创造最有利的条件。
+
+黎国峰主席强调：“本市将创造最有利的条件，让年轻公民获得研究、学习和创业资源；大胆给予机会，交付新的任务和艰巨的工作，让大家接受历练、不断成长。”
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/1798774711042-414535983303502753-414535983303502753-0b5a809a52af375296edbfbe236673c8-9689jpg-1516.jpg?w=800&ssl=1&quality=75"></div>
+
+﻿在仪式上接受表彰的“胡志明市模范年轻公民”。图：越勇
+
+与此同时，市政府将保持经常性对话，以负责任的态度倾听意见，使青年提出的可行倡议及早获得辅助并付诸实施；关心照顾贫困青少年，不让任何才能或腾飞渴望因缺乏条件而被错失。
+
+標籤：模范年轻公民、表彰仪式、年轻人、战略资源、青少年
+
+
+---
+### 再现阮朝时期颁历典礼
+
+*2027-01-01 14:44｜文胜*
+
+1月1日上午，2027年顺化文化节组委会在顺化皇城午门区域举行阮朝颁历典礼（即阮朝时期颁发新年历书仪式）再现活动，并公布2027年顺化文化节系列活动。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/tmxpcwvo/2027_01_01/1798767375994-4547983382803560180-g5236664714229968965-a0785b263cb73df020971577b80326c5-42jpg-5011.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>再现阮朝时期颁历典礼。</em></p>
+
+顺化古都遗迹保护中心主任黄越忠表示，阮朝时期的颁历典礼原本在太和殿前院举行。至1840年，明命皇帝下旨将这一仪式迁至午门举行。
+
+顺化古都遗迹保护中心以舞台化形式，在午门区域再现颁历典礼，旨在复原并向公众介绍阮朝一项独具特色的宫廷礼仪。
+
+活动中，通过向皇宫进呈历书、宣读颁历诏旨，以及向朝廷各级官员颁发历书等仪式环节，再现了传统宫廷礼仪的庄严场景。
+
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2027/tmxpcwvo/2027_01_01/1798767375987-4547983382803560180-g5236664714229968965-d0e4a742e90aab43f6d971d1167209b4-6429jpg-8886.jpg"></div>
+
+顺化古都遗迹保护中心以舞台化形式再现阮朝颁历典礼。
+
+活动期间，组委会公布了2027年顺化文化节安排。本届文化节以“文化遗产与融入、发展”为主题，贯穿2027年全年。
+
+2027年顺化文化节的亮点包括一系列具有品牌特色的文化活动和盛会，其中包括：梦幻皇宫节目（4月28日至5月1日）、顺化国际文化节周（6月6日至10日）、顺化国际灯光节（6月11日至13日），以及顺化国际音乐与文化遗产周（8月28日至9月1日）等。
+
+各项活动将按照“四季节庆”的方向举办，在2027年全年打造丰富多元的文化、艺术与遗产体验系列活动。
+
+標籤：阮朝、颁历、顺化文化节
+
+
+---
+### 2027年新年贺词：俄罗斯总统强调爱国情怀 推崇劳动者
+
+*2027-01-01 14:20｜越通社*
+
+俄罗斯总统弗拉基米尔·普京在克里姆林宫发表传统新年致辞，向全体俄罗斯人民致以新年祝贺。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/tmxpcwvo/2027_01_01/1128554398-16498123053101n-249.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯总统普京。图源：新华社</em></p>
+
+普京总统的新年贺词于当地时间12月31日午夜前在俄罗斯各地区播出，由于俄罗斯横跨11个时区，位于该国东部的堪察加和楚科奇地区与莫斯科相差9个小时，当地居民最先迎来2027年新年。
+
+在贺词中，俄罗斯领导人感谢民众的团结、从容应对时代挑战的能力以及坚定捍卫俄罗斯利益的决心。普京总统肯定，俄罗斯公民的个人愿望始终同总体计划、对国家安全及国家成功发展的关注紧密相连。俄罗斯领导人强调："爱国情怀、团结精神以及对祖国和先辈的自豪感，一直以来都是核心遗产、文化准则和国家主权的基础。"
+
+普京总统还谈及新旧年交替的神圣时刻，以及亲人之间的关怀与情感、俄罗斯人民代际团结的重要意义。俄罗斯国家元首发表的新年贺词时长为3分25秒。
+
+同日早些时候，俄罗斯总统弗拉基米尔·普京已签署总统令，宣布2027年为俄罗斯“劳动者年”。总统令指出：“为了提升劳动者及其贡献在确保国家竞争力方面的重要地位，发展职业技能，传承劳动世代，展示劳动集体的成就，并提高体力劳动职业在年轻人中的声望，我特此宣布2027年为俄罗斯联邦劳动者年。”
+
+根据该总统令，俄罗斯国家元首已成立负责委员会，委任俄罗斯副总理塔季扬娜·戈利科娃担任主席。
+
+標籤：俄罗斯、弗拉基米尔·普京、新年贺词、克里姆林宫、俄罗斯人民、堪察加、爱国情怀、团结精神、国家主权、劳动者年
 
 
 ---
@@ -348,7 +428,7 @@
 
 值第16团成立81周年（1946.1.1—2027.1.1）纪念之际，该团传统联络处举行聚会，重温单位传统，并向荣军、病兵、贫困家庭赠送礼物。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fban-lien-lac-trung-doan-16-tang-qua-dong-doi-8736jpg-4619.jpg&q=75"></div><p align="center"><em>第16团退伍军人参加聚会。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/ban-lien-lac-trung-doan-16-tang-qua-dong-doi-8736jpg-4619.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>第16团退伍军人参加聚会。</em></p>
 
 在聚会上，与会代表共同回顾了第16团历代干部、战士81年来建设、战斗和成长的历程，继续发挥“团结、坚强、忠勇、决胜”的传统。
 
@@ -426,39 +506,39 @@
 ---
 ### 交警彻夜值守疏导交通
 
-*2027-01-01 11:53｜阮新－锦雪*
+*2027-01-01 11:53｜更新：2027-01-01 14:28｜阮新－锦雪*
 
 随着越来越多的民众涌向阮惠步行街和市中心区域等候跨年，胡志明市公安厅交警与各单位也坚守岗位，开展交通疏导工作。忙碌的脚步、闪烁的信号灯和各方力量的默契配合，有助于确保道路安全畅通，让民众安心欢度佳节、迎接新年。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/csgt-trang-dem-phan-luong-dieu-tiet-phuong-tien-thoi-khac-giao-thua-6-3071jpg-4605.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fcsgt-trang-dem-phan-luong-dieu-tiet-phuong-tien-thoi-khac-giao-thua-6-3071jpg-4605.jpg&q=75"></div>
 
 交警科调动全部力量参与跨年夜交通疏导工作。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/csgt-trang-dem-phan-luong-dieu-tiet-phuong-tien-thoi-khac-giao-thua-9-3855jpg-862.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fcsgt-trang-dem-phan-luong-dieu-tiet-phuong-tien-thoi-khac-giao-thua-9-3855jpg-862.jpg&q=75"></div>
 
 ﻿交警干部在市中心区各交岔路口值守。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/csgt-trang-dem-phan-luong-dieu-tiet-phuong-tien-thoi-khac-giao-thua-12-7970jpg-9819.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fcsgt-trang-dem-phan-luong-dieu-tiet-phuong-tien-thoi-khac-giao-thua-12-7970jpg-9819.jpg&q=75"></div>
 
 ﻿胡志明市公安厅各单位所属协同力量也参与交通疏导工作。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/csgt-trang-dem-phan-luong-dieu-tiet-phuong-tien-thoi-khac-giao-thua-8-5773jpg-5072.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fcsgt-trang-dem-phan-luong-dieu-tiet-phuong-tien-thoi-khac-giao-thua-8-5773jpg-5072.jpg&q=75"></div>
 
 ﻿跨年夜，大量车辆涌向胡志明市中心区域。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/csgt-trang-dem-phan-luong-dieu-tiet-phuong-tien-thoi-khac-giao-thua-10-3076jpg-2363.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fcsgt-trang-dem-phan-luong-dieu-tiet-phuong-tien-thoi-khac-giao-thua-10-3076jpg-2363.jpg&q=75"></div>
 
 在孙德胜街上，交警进行交通疏导，指引民众按照路线图通行。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/csgt-trang-dem-phan-luong-dieu-tiet-phuong-tien-thoi-khac-giao-thua-11-3448jpg-1693.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fcsgt-trang-dem-phan-luong-dieu-tiet-phuong-tien-thoi-khac-giao-thua-11-3448jpg-1693.jpg&q=75"></div>
 
 ﻿车流和人流激增，各工作组仍坚守岗位，连续进行交通疏导。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/csgt-trang-dem-phan-luong-dieu-tiet-phuong-tien-thoi-khac-giao-thua-5-6857jpg-544.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fcsgt-trang-dem-phan-luong-dieu-tiet-phuong-tien-thoi-khac-giao-thua-5-6857jpg-544.jpg&q=75"></div>
 
 ﻿在孙德胜街，交警干部集中观察路况，引导车辆通行。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/csgt-trang-dem-phan-luong-dieu-tiet-phuong-tien-thoi-khac-giao-thua-7-744jpg-885.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fcsgt-trang-dem-phan-luong-dieu-tiet-phuong-tien-thoi-khac-giao-thua-7-744jpg-885.jpg&q=75"></div>
 
 交警从早开始坚守岗位，开展交通调节和疏导任务，直至1月1日凌晨。
 
@@ -491,56 +571,6 @@
 这场精彩纷呈的烟花表演不仅为当地民众和游客献上了一场视觉盛宴，也标志着多伦多在希望与活力中正式开启2027年的新篇章。
 
 標籤：#喜迎2027年
-
-
----
-### 伦敦烟花盛典点亮泰晤士河 英国迎来2027年新年
-
-*2027-01-01 11:20｜更新：2027-01-01 11:33｜中东*
-
-当地时间2027年1月1日零时（越南时间上午7时），随着午夜钟声敲响，英国与葡萄牙、爱尔兰、西班牙、冰岛等国一同正式迈入2027年。截至此时，全球已有超过150个国家和地区先后迎来了新年。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-11-05-07-118-4600.png&q=75"></div><p align="center"><em>伦敦烟花盛典点亮泰晤士河 英国迎来2027年新年</em></p>
-
-在英国首都伦敦，约10万名民众涌上泰晤士河两岸，共同观赏了一场持续12分钟的跨年烟花表演。组织方表示，这是欧洲规模最大的年度烟花盛典。
-
-据统计，这场耗费5个月筹备、由75名专业人员昼夜安装调试的表演规模空前： 共燃放超过12,000枚烟花，配合340多盏灯光与激光设备。 现场动用31吨设备、铺设18公里电缆与点火电路，包含5,000多个精准点火指令。由于观礼人潮汹涌，伦敦大都会警察局在午夜前夕出于安全考量，临时关闭了沃克斯豪尔桥（Vauxhall Bridge）的人行与车辆通道。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-11-04-22-814-6049.png&q=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_11-04-22-814.png</em></p>
-
-今年的伦敦烟花秀融入了丰富的文化、环保与体育元素。获格莱美提名的伦敦南区歌手雷伊（Raye）献声助阵；英国著名自然纪录片制作人大卫·爱登堡爵士（Sir David Attenborough）通过旁白向全球发出气候危机警示：“自然不仅美丽、迷人，更是我们生存的关键…只有活在当下的人才能构建未来。”
-
-表演还特别致敬了已故影坛传奇迈克尔·凯恩爵士（Sir Michael Caine），现场响起了他的经典台词，并穿插了麦当娜（Madonna）以及于2026年逝世的歌手邦妮·泰勒（Bonnie Tyler）和多莉·帕顿（Dolly Parton）等人的音乐作品。同时，演出回顾了2026年英国体坛的辉煌时刻，向短跑名将迪娜·阿舍-史密斯（Dina Asher-Smith）、艾米·亨特（Amy Hunt）、伦敦马拉松、英格兰男足以及金球奖得主哈里·凯恩（Harry Kane）致敬。
-
-伦敦市长萨迪克·汗（Sadiq Khan）盛赞这是“迄今为止最令人难以置信的跨年表演”，并表示演出向世界传递了“伦敦永远属于每一个人”的信念。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-11-06-19-684-4512.png&q=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_11-06-19-684.png</em></p>
-
-与此同时，苏格兰首府爱丁堡也举行了盛大的霍格莫内（Hogmanay）跨年庆典。在爱丁堡城堡上空，一场持续7分钟的绚烂烟花秀伴随着投射在城堡岩上的灯光与激光同步绽放。现场配乐选用了电子乐团Underworld的经典舞曲《Born Slippy (Nuxx)》，将古城夜空变成了一座沸腾的露天派对。
-
-在2027年到来之际，英国首相安迪·伯纳姆（Andy Burnham）发表了新年致辞。他呼吁全国上下在未来12个月中付诸行动，并强调：“我们已经说得够多了。现在，让我们把2027年变成实干之年（a year of doing）。”
-
-標籤：#2027年新年
-
-
----
-### 美国白宫宣布对加拿大乘用车加征关税
-
-*2027-01-01 11:11*
-
-据新华社报道，美国白宫12月31日发布由总统特朗普签署的公告，宣布对加拿大乘用车加征关税，税率将从目前的25%提高至35%，并对汽车核心零部件征收35%的关税。
-
-標籤：加拿大、特朗普、乘用车、汽车零部件、关税、加征关税、进口关税、关税税率、美墨加协定、优惠待遇
-
-
----
-### 法国发生新年篝火爆燃致20人受伤
-
-*2027-01-01 10:35*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_30%2Fscreenshot-2026-08-27-142833-9605-876-7364.jpeg&q=75"></div>
-
-標籤：法国、新年篝火、爆燃
 
 
 ---
@@ -754,29 +784,53 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 
 ---
-### 胡志明市投资逾1万6000亿元升级改造4个垃圾中转站
+### 伦敦烟花盛典点亮泰晤士河 英国迎来2027年新年
 
-*2026-12-30 12:13｜更新：2026-12-30 16:10｜清贤*
+*2027-01-01 11:20｜更新：2027-01-01 11:33｜中东*
 
-12月30日，胡志明市农业与环境厅举行4个固体废物中转站升级、改造及修缮项目动工仪式。上述项目由本市财政预算出资，投资总额近1万6150亿元，建成投运后日均总处理能力达1560吨。
+当地时间2027年1月1日零时（越南时间上午7时），随着午夜钟声敲响，英国与葡萄牙、爱尔兰、西班牙、冰岛等国一同正式迈入2027年。截至此时，全球已有超过150个国家和地区先后迎来了新年。
 
-这4个中转站分别是宗室说、富润、隆长和平政中转站，由胡志明市废物处理联合区管委会担任项目投资商。
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cadwpqrnd/2027_01_01/anh-viber-2027-01-01-11-05-07-118-4600.png?w=800&ssl=1&quality=75"></div><p align="center"><em>伦敦烟花盛典点亮泰晤士河 英国迎来2027年新年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2026_12_30%2Fkhoi-cong-h1-6136-9698.jpg&q=75"></div><p align="center"><em>12月30日上午举行的4个固体废物中转站升级、改造及修缮项目动工启动仪式。图：黄雄</em></p>
+在英国首都伦敦，约10万名民众涌上泰晤士河两岸，共同观赏了一场持续12分钟的跨年烟花表演。组织方表示，这是欧洲规模最大的年度烟花盛典。
 
-根据市建设厅签发的批准决定，上述4个项目将在2026年至2029年期间分步实施。投资核心目标在于对现有中转站进行全面升级改造，引入先进的垃圾接收与环保处理工艺技术，切实改善周边环境景观，充分满足全市固体废物中转站网络规划的运行要求。
+据统计，这场耗费5个月筹备、由75名专业人员昼夜安装调试的表演规模空前： 共燃放超过12,000枚烟花，配合340多盏灯光与激光设备。 现场动用31吨设备、铺设18公里电缆与点火电路，包含5,000多个精准点火指令。由于观礼人潮汹涌，伦敦大都会警察局在午夜前夕出于安全考量，临时关闭了沃克斯豪尔桥（Vauxhall Bridge）的人行与车辆通道。
 
-胡志明市农业与环境厅副厅长阮明政介绍，目前全市共有39家现有垃圾中转站，其中第一区域27个、第二区域4个、第三区域8个。
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cadwpqrnd/2027_01_01/anh-viber-2027-01-01-11-04-22-814-6049.png?w=800&ssl=1&quality=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_11-04-22-814.png</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2026_12_30%2Ftram-trun-chuyen-h3-6800jpg-9060.jpg&q=75"></div>
+今年的伦敦烟花秀融入了丰富的文化、环保与体育元素。获格莱美提名的伦敦南区歌手雷伊（Raye）献声助阵；英国著名自然纪录片制作人大卫·爱登堡爵士（Sir David Attenborough）通过旁白向全球发出气候危机警示：“自然不仅美丽、迷人，更是我们生存的关键…只有活在当下的人才能构建未来。”
 
-﻿4个固体废物中转站升级、改造及修缮项目动工仪式现场全景。图：黄雄
+表演还特别致敬了已故影坛传奇迈克尔·凯恩爵士（Sir Michael Caine），现场响起了他的经典台词，并穿插了麦当娜（Madonna）以及于2026年逝世的歌手邦妮·泰勒（Bonnie Tyler）和多莉·帕顿（Dolly Parton）等人的音乐作品。同时，演出回顾了2026年英国体坛的辉煌时刻，向短跑名将迪娜·阿舍-史密斯（Dina Asher-Smith）、艾米·亨特（Amy Hunt）、伦敦马拉松、英格兰男足以及金球奖得主哈里·凯恩（Harry Kane）致敬。
 
-根据至2050年规划导向，胡志明市将建成包含86个中转站的现代化收运网络，其中第一区域有48个、第二区域有21个、第三区域有17个。
+伦敦市长萨迪克·汗（Sadiq Khan）盛赞这是“迄今为止最令人难以置信的跨年表演”，并表示演出向世界传递了“伦敦永远属于每一个人”的信念。
 
-德润坊人委会主席阮氏清草表示，地方政府将密切配合、积极创造有利条件，确保项目按既定进度顺利推进。同时，该坊还将进一步加强宣传引导，全面公开项目的建设目标、规模及重要意义，认真倾听并及时协调解决辖区居民提出的各项意见和诉求。
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cadwpqrnd/2027_01_01/anh-viber-2027-01-01-11-06-19-684-4512.png?w=800&ssl=1&quality=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_11-06-19-684.png</em></p>
 
-標籤：胡志明市、市建设厅、市农业与环境厅、德润坊、固体废物中转站、市财政预算、宗室说中转站、富润中转站、隆长中转站、平政中转站
+与此同时，苏格兰首府爱丁堡也举行了盛大的霍格莫内（Hogmanay）跨年庆典。在爱丁堡城堡上空，一场持续7分钟的绚烂烟花秀伴随着投射在城堡岩上的灯光与激光同步绽放。现场配乐选用了电子乐团Underworld的经典舞曲《Born Slippy (Nuxx)》，将古城夜空变成了一座沸腾的露天派对。
+
+在2027年到来之际，英国首相安迪·伯纳姆（Andy Burnham）发表了新年致辞。他呼吁全国上下在未来12个月中付诸行动，并强调：“我们已经说得够多了。现在，让我们把2027年变成实干之年（a year of doing）。”
+
+標籤：#2027年新年
+
+
+---
+### 美国白宫宣布对加拿大乘用车加征关税
+
+*2027-01-01 11:11*
+
+据新华社报道，美国白宫12月31日发布由总统特朗普签署的公告，宣布对加拿大乘用车加征关税，税率将从目前的25%提高至35%，并对汽车核心零部件征收35%的关税。
+
+標籤：加拿大、特朗普、乘用车、汽车零部件、关税、加征关税、进口关税、关税税率、美墨加协定、优惠待遇
+
+
+---
+### 法国发生新年篝火爆燃致20人受伤
+
+*2027-01-01 10:35*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_30%2Fscreenshot-2026-08-27-142833-9605-876-7364.jpeg&q=75"></div>
+
+標籤：法国、新年篝火、爆燃
 
 
 ---
@@ -784,7 +838,7 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 *2027-01-01 10:23*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_01%2Fbanh-beo-vn-3959.jpg&q=75"></div><p align="center"><em>质朴的米糕彰显出风吹日晒的中部土地所蕴含的雅致艺术气质。图自：越南画报</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_01/banh-beo-vn-3959.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>质朴的米糕彰显出风吹日晒的中部土地所蕴含的雅致艺术气质。图自：越南画报</em></p>
 
 据越通社报道，从北部的清雅、中部的浓郁，到南部的豪放，越南美食以丰富多样的风味和文化内涵构成了一幅绚丽多彩的画卷。质朴的食材经由各地民众巧手烹制，化作一道道特色佳肴，充分体现了人与自然的紧密联系以及各地独特的文化风貌。
 
@@ -792,7 +846,7 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 来到中部，与当地民众生活息息相关的大无花果用于多种别具一格的菜肴。大无花果汤微涩回甘；大无花果拌虾肉则以大无花果的爽脆、虾肉的鲜甜、猪肉的香味与花生的醇香巧妙融合，风味独特。此外，小巧精致、口感和谐的虾松米糕也是这片土地的代表性美食。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FthxHeyXF0d0SHGLmA0ewc6BhzCol6VLInBqfPkKn6OqEwVLJ1gXqWCzQc8GAJXR7CvkeeINnbn7r_4H9V-YJxkJ2noTfQma-QYJD08hmWcE%2F06-mien-trung-va-tron-tom-thit20-16-38.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/thxHeyXF0d0SHGLmA0ewc6BhzCol6VLInBqfPkKn6OqEwVLJ1gXqWCzQc8GAJXR7CvkeeINnbn7r_4H9V-YJxkJ2noTfQma-QYJD08hmWcE/06-mien-trung-va-tron-tom-thit20-16-38.jpg.avif?w=800&ssl=1&quality=70"></div>
 
 色彩缤纷的虾仁拌无花果，滋味迷人。图自：越南画报
 
@@ -810,7 +864,7 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 据越通社报道，政府副总理阮文胜刚签署2026年12月31日第54号《决议》，关于延长成品油、成品油生产原料及航空燃油优惠进口税和环保税的适用期限。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fluong-tieu-thu-xang-e10-tai-cua-hang-dau-tien-cua-hai-phong-tang-8787370-7750.jpeg&q=75"></div><p align="center"><em>附图。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/luong-tieu-thu-xang-e10-tai-cua-hang-dau-tien-cua-hai-phong-tang-8787370-7750.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>附图。</em></p>
 
 *延长成品油及成品油生产原料优惠进口税适用期限
 
@@ -860,7 +914,7 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 为落实党中央政治局2026年7月13日颁布关于“在新发展阶段加强学习、效法胡志明思想、道德与作风” 的第07号《指示》，以及胡志明市市委常务处2026年8月22日颁布关于在新发展阶段继续建设并有效发挥胡志明文化空间作用的第21号《指示》，重点从追求数量转向注重实效、深化内涵和应用数字化转型，《西贡解放报》推出数据新闻项目，助力胡伯伯的遗产与思想更加贴近国内外公众。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_01%2Fkhong-gian-van-hoa-hcm-2562.jpg&q=75"></div><p align="center"><em>《西贡解放报》在数字平台推出“胡志明文化空间”专栏</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_01/khong-gian-van-hoa-hcm-2562.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>《西贡解放报》在数字平台推出“胡志明文化空间”专栏</em></p>
 
 2027年1月1日，《西贡解放报》在《西贡解放报》电子版推出“胡志明文化空间”专栏，网址： https://www.sggp.org.vn/khong-gian-van-hoa-hcm
 
@@ -870,49 +924,11 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 该专题页面设于“政治”栏目下的“胡志明文化空间”，并科学设置4个子栏目，根据内容及呈现方式进行分层编排。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_01%2Fkhong-gian-van-hoa-hcm-1-6839.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_01/khong-gian-van-hoa-hcm-1-6839.jpg?w=800&ssl=1&quality=75"></div>
 
 值此2027年新年伊始之际，《西贡解放报》电子版推出的“胡志明文化空间”，期待成为数字时代全国读者可信赖、内容丰富且生动的知识交流平台。
 
 標籤：西贡解放报、胡志明文化空间、胡志明思想、胡志明主席、胡伯伯、第07号指示、第21号指示、数据新闻
-
-
----
-### 特朗普任命环保署署长兼任美常驻联合国代理代表
-
-*2027-01-01 09:15*
-
-据新华社报道，美国总统特朗普2026年12月31日在社交媒体宣布，任命环境保护署署长李·泽尔丁兼任美国常驻联合国代理代表，接替即将离任的美国常驻联合国代表迈克尔·华尔兹。
-
-標籤：特朗普、环境保护署、李·泽尔丁、美国常驻联合国代理代表、联合国、迈克尔·华尔兹、白宫新闻秘书、纽约州、联邦众议员
-
-
----
-### 迎接2027年首批新生儿
-
-*2027-01-01 09:07*
-
-2027年伊始的最初几个小时，胡志明市慈裕医院迎来8名新生儿，包括4名男婴和4名女婴，其中5例为自然分娩、3例为剖腹产。新年交替之际响起的阵阵婴儿啼哭声，为各个家庭和医护人员带来欢乐与幸福。
-
-2027年1月1日零时整，胡志明市居民、30岁的阮琼英通过自然分娩迎来首个孩子——一名体重3.8公斤的男婴，成为慈裕医院2027年首位新生儿。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_01%2Fcong-dan-nhi-2027-4679.jpg&q=75"></div>
-
-2027年伊始在慈裕医院通过剖腹产出生的婴儿。（图：成安）
-
-几分钟后，产房里陆续传来新生儿的啼哭声。胡志明市居民、25岁的黎瑞蔷薇于零时01分幸福地迎来首个孩子，一名体重3.5公斤的男婴。黎瑞蔷薇的丈夫、25岁的武大才表示，他最大的心愿就是母子平安。得知母子俩都健康无恙后，他难掩喜悦，连连称赞并鼓励妻子。
-
-新年伊始的几个小时内，来自西宁省、26岁的陈氏美玲也迎来了第二个孩子，一名体重2.3公斤的男婴。她入院约5小时后顺利生产。目睹妻子成功分娩，27岁的丈夫黎明福激动地表示，看到孩子健康出生的幸福，实在难以用言语形容。
-
-零时05分，胡志明市居民、31岁的许小美与丈夫迎来首个孩子，一名体重3.2公斤的健康男婴。许小美的丈夫、现居胡志明市富定坊的28岁黎鸿山难掩激动之情。他表示，夫妻俩期待这一刻已久，孩子恰逢新年出生，是送给家庭的无价礼物。他也向慈裕医院医护人员致以谢意，感谢他们在迎接孩子的过程中给予夫妻俩悉心照顾与陪伴。
-
-在雄王医院，值班组组长黄氏清草医生表示，新年伊始的第一时间，医院迎来了4名新生儿。其中最早出生的是孕妇H.T.C.T.的孩子，于2027年1月1日零时整通过自然分娩出生。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_01%2Fcong-dan-nhi-2027-1-5896.jpg&q=75"></div>
-
-慈裕医院副院长、二级专科医生范清海与医疗团队向陈氏美玲一家赠送礼物。（图：成安）
-
-標籤：胡志明市、新生儿、慈裕医院、2027年新生儿、男婴、女婴、自然分娩、雄王医院
 
 
 ---
@@ -1594,6 +1610,34 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 
 ---
+### 迎接2027年首批新生儿
+
+*2027-01-01 09:07*
+
+2027年伊始的最初几个小时，胡志明市慈裕医院迎来8名新生儿，包括4名男婴和4名女婴，其中5例为自然分娩、3例为剖腹产。新年交替之际响起的阵阵婴儿啼哭声，为各个家庭和医护人员带来欢乐与幸福。
+
+2027年1月1日零时整，胡志明市居民、30岁的阮琼英通过自然分娩迎来首个孩子——一名体重3.8公斤的男婴，成为慈裕医院2027年首位新生儿。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_01/cong-dan-nhi-2027-4679.jpg?w=800&ssl=1&quality=75"></div>
+
+2027年伊始在慈裕医院通过剖腹产出生的婴儿。（图：成安）
+
+几分钟后，产房里陆续传来新生儿的啼哭声。胡志明市居民、25岁的黎瑞蔷薇于零时01分幸福地迎来首个孩子，一名体重3.5公斤的男婴。黎瑞蔷薇的丈夫、25岁的武大才表示，他最大的心愿就是母子平安。得知母子俩都健康无恙后，他难掩喜悦，连连称赞并鼓励妻子。
+
+新年伊始的几个小时内，来自西宁省、26岁的陈氏美玲也迎来了第二个孩子，一名体重2.3公斤的男婴。她入院约5小时后顺利生产。目睹妻子成功分娩，27岁的丈夫黎明福激动地表示，看到孩子健康出生的幸福，实在难以用言语形容。
+
+零时05分，胡志明市居民、31岁的许小美与丈夫迎来首个孩子，一名体重3.2公斤的健康男婴。许小美的丈夫、现居胡志明市富定坊的28岁黎鸿山难掩激动之情。他表示，夫妻俩期待这一刻已久，孩子恰逢新年出生，是送给家庭的无价礼物。他也向慈裕医院医护人员致以谢意，感谢他们在迎接孩子的过程中给予夫妻俩悉心照顾与陪伴。
+
+在雄王医院，值班组组长黄氏清草医生表示，新年伊始的第一时间，医院迎来了4名新生儿。其中最早出生的是孕妇H.T.C.T.的孩子，于2027年1月1日零时整通过自然分娩出生。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_01/cong-dan-nhi-2027-1-5896.jpg?w=800&ssl=1&quality=75"></div>
+
+慈裕医院副院长、二级专科医生范清海与医疗团队向陈氏美玲一家赠送礼物。（图：成安）
+
+標籤：胡志明市、新生儿、慈裕医院、2027年新生儿、男婴、女婴、自然分娩、雄王医院
+
+
+---
 ### 胡志明市4家大型医院第二、第三分院即将投入运行
 
 *2026-12-30 20:55｜成山*
@@ -1640,44 +1684,6 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 
 ---
-### 头顿海滨音乐盛宴点燃跨年夜
-
-*2027-01-01 08:28｜光武*
-
-12月31日晚上，“Coastal Countdown——唤醒黎明浪潮” 迎接新年艺术节目在三胜塔广场（胡志明市头顿坊）举行，在海边为观众献上音乐、灯光和烟花盛宴。活动为市民和游客打造迎接新年的相聚之地，也传递胡志明市充满活力、现代化、迈向广阔海洋的信息。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F1-3472.jpg&q=75"></div><p align="center"><em>“唤醒黎明浪潮”节目中的一项演出。</em></p>
-
-出席活动有党中央委员、胡志明市市委副书记、市越南祖国阵线委员会主席阮福禄，胡志明市市委副书记邓明通，以及众多国内外居民和游客。
-
-夜幕初降，节日气氛便已弥漫整个三胜塔广场。三层舞台配备现代化的LED屏幕、音响和灯光系统，在面朝大海的广场上营造规模宏大的演出空间。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F2-6919.jpg&q=75"></div><p align="center"><em>chuong-trinh-quy-tu-nhieu-nghe-si-noi-tieng</em></p>
-
-﻿节目汇聚了众多知名艺人。
-
-开场亮点是文艺节目《唤醒黎明浪潮》，重现从胡志明市中心区前往头顿海滨地区的旅程。通过音乐、舞蹈与舞台技术相结合的表演形式，生动展现了苏醒的大海、涌动的海浪以及冉冉升起的太阳。“浪友” 形象—青春、活力、热爱探索精神的象征，引领观众踏上贯穿整场晚会的艺术行程。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F3-8003.jpg&q=75"></div><p align="center"><em>cac-ban-tre-tham-gia-chuong-trinh</em></p>
-
-﻿年轻人参加节目。
-
-音乐之夜以“唤醒”（Awakening）、“享受”（Riding）和“闪耀”（Shining）三个章节为贯穿主题，汇聚了众多深受年轻人喜爱的艺人和乐队。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F4-7597.jpg&q=75"></div><p align="center"><em>hon-40000-nguoi-dan-dia-phuong-va-du-khach-da-hoa-cung-khong-khi-soi-dong-cua-chuong-trinh-chao-don-nam-moi</em></p>
-
-﻿超过4万名当地居民和游客共同融入迎接新年的热烈氛围。
-
-特别是，备受期待的新旧年交替时刻，有集体倒数和持续15分钟的艺术烟花表演，从2027年1月1日0时开始。数万名观众一同望向舞台，寄托对新年顺遂成功、开启更多美好新篇的期盼。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F5-7539.jpg&q=75"></div><p align="center"><em>phao-hoa-ruc-ro-tren-bien-vung-tauCho đến nay, cuộc hội thoại này có hữu ích với bạn không?</em></p>
-
-﻿头顿海滨烟花绚丽夺目。
-
-標籤：三胜塔广场、Coastal Countdown 2027、音乐盛宴、灯光、烟花、艺术节目、音乐、舞蹈
-
-
----
 ### 癌症反复复发 贫困家庭盼援助
 
 *2026-12-30 05:47｜本报社会慈善工作组*
@@ -1718,7 +1724,7 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 自2026年12月21日至2026年12月25日，本报社会慈善工作组收到以下热心读者捐赠给各单位与个人的善款如下 (恕不称呼):
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbwvvopqi%2F2026_03_02%2Ftrai-tim-tu-thien-3981-6970-894-8760-2532-3342-2627-7199-8218-6078.jpg&q=75"></div><p align="center"><em>捐赠善款传递爱心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbwvvopqi%2F2026_03_02%2Ftrai-tim-tu-thien-3981-6970-894-8760-2532-3342-2627-7199-8218-6078.jpg&q=75"></div><p align="center"><em>捐赠善款传递爱心</em></p>
 
 捐给阮氏波 : 许福麟 200万元；郭燕银、诗敏-诗意、宝珊 各100万元；伟成合家-福名氏、全兴隆、 梁普自 各 50万元；滴水、声电发 各40万元；Công ty Tân Vĩnh Lợi、李文丽、Kitty-定慧(回向已故先姐)、Thái Minh Hưng 30万元；陈坚强、宗惠琼、张汝慧-傅振兴、陈玉桂、陈彩虹、为善乐 各20万元；福名氏 (编号999)、迥向已故父母 各15 万元；标哥、福名氏 (编号1002)、梁宅、刘进喜、朱荣利、郑馨振、朱德志、仲玲、大梅姐、锺秀娴、陈宅 各10万元；合共1110万元。
 
@@ -2042,6 +2048,16 @@ quangcaohoavan09@gmail.com;
 
 
 ---
+### 特朗普任命环保署署长兼任美常驻联合国代理代表
+
+*2027-01-01 09:15*
+
+据新华社报道，美国总统特朗普2026年12月31日在社交媒体宣布，任命环境保护署署长李·泽尔丁兼任美国常驻联合国代理代表，接替即将离任的美国常驻联合国代表迈克尔·华尔兹。
+
+標籤：特朗普、环境保护署、李·泽尔丁、美国常驻联合国代理代表、联合国、迈克尔·华尔兹、白宫新闻秘书、纽约州、联邦众议员
+
+
+---
 ### 美国正式退出联合国教科文组织，留下逾7.57亿美元欠款
 
 *2026-12-31 20:56｜武黄/《新闻与民族报》*
@@ -2122,7 +2138,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 *2026-12-31 18:29*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2027/trncmxjwq/2026_12_19/logo-2911-299.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2027%2Ftrncmxjwq%2F2026_12_19%2Flogo-2911-299.jpg&q=75"></div>
 
 据越通社报道，12月31日，印度尼西亚东爪哇省近海发生强烈地震，造成多处建筑受损，并引发民众恐慌，纷纷跑出家门。
 
@@ -2142,7 +2158,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 据中新网报道，当地时间12月29日，朝鲜劳动党总书记、国务委员长金正恩表示，2027年要更加重视发展同中国的关系，使之成为更加健康、不断发展的国家间关系。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2027%2Fyqdxlbjwq%2F2026_12_31%2F1000021035-6470-5688jpg-9410.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2027/yqdxlbjwq/2026_12_31/1000021035-6470-5688jpg-9410.jpg?w=800&ssl=1&quality=75"></div>
 
 朝鲜第十五届最高人民会议第二次会议12月28日至29日在平壤举行。金正恩在会议期间发表施政演说时作出上述表态。
 
@@ -2162,7 +2178,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 12月30日交易日，国际油价下跌约3%，但全年涨幅仍有望创下2021年以来最高水平。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0037-4958.jpeg&q=75"></div><p align="center"><em>美国新泽西州林登市的一家炼油厂。新华社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0037-4958.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国新泽西州林登市的一家炼油厂。新华社</em></p>
 
 收盘时，布伦特原油价格下跌2.34美元（2.62%），至每桶87.03美元；美国西得克萨斯中质原油（WTI）价格下跌2.57美元（3.26%），至每桶76.36美元。全年布伦特原油价格上涨43%，美国原油价格上涨33%。
 
@@ -2188,7 +2204,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 白宫已正式向美国国会通报，美国军方根据总统唐纳德·特朗普本周初的命令，对古巴实施空袭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2027%2Fyqdxlbjwq%2F2026_12_31%2Fpotal-10-su-kien-the-gioi-noi-bat-nam-2026-do-binh-chon-su-kien-4-bau-cu-giua-nhiem-ky-lam-thay-doi-tuong-quan-quyen-luc-tai-my-9245312-9402.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2027/yqdxlbjwq/2026_12_31/potal-10-su-kien-the-gioi-noi-bat-nam-2026-do-binh-chon-su-kien-4-bau-cu-giua-nhiem-ky-lam-thay-doi-tuong-quan-quyen-luc-tai-my-9245312-9402.jpg?w=800&ssl=1&quality=75"></div>
 
 据美国媒体12月30日报道，这封致代理参议院议长查克·格拉斯利的信件日期为12月29日，并由特朗普总统签署。
 
@@ -2210,7 +2226,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 当地时间12月30日，俄罗斯总统弗拉基米尔·普京与美国总统唐纳德·特朗普通电话，讨论古巴局势及乌克兰冲突解决进程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0021-512.jpeg&q=75"></div><p align="center"><em>俄罗斯总统弗拉基米尔·普京在一次通话中。图片：Mikhail Metzel/TASS</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0021-512.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯总统弗拉基米尔·普京在一次通话中。图片：Mikhail Metzel/TASS</em></p>
 
 据塔斯社报道，俄罗斯总统助理尤里·乌沙科夫表示，普京阐述了莫斯科对美国空袭哈瓦那港口的立场，并向特朗普转交古巴国家主席米格尔·迪亚斯-卡内尔提出的建议，以防止美古紧张局势进一步升级。
 
@@ -2232,7 +2248,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 俄罗斯与乌克兰新年停火协议于12月31日上午生效。这项由美国斡旋达成的协议预计持续48小时。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0019-5606.jpeg&q=75"></div><p align="center"><em>俄罗斯士兵在前线。图片：俄罗斯国际文传电讯社（RIA NOVOSTI）</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0019-5606.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯士兵在前线。图片：俄罗斯国际文传电讯社（RIA NOVOSTI）</em></p>
 
 俄罗斯国防部当天发表声明，确认停火令自12月31日0时01分（俄罗斯时间）起至2027年1月2日0时01分止，适用于乌克兰特别军事行动地区。
 
@@ -2258,7 +2274,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 据中新社报道，三名知情人士透露，印度央行上周向各银行发出书面通知，要求模拟二十多种网络攻击及欺诈情形，以检验银行应对网络安全威胁的能力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_30%2Fscreenshot-2026-08-27-142833-9605-876-7364.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2027/cqjwqcadl/2026_12_30/screenshot-2026-08-27-142833-9605-876-7364.jpeg?w=800&ssl=1&quality=75"></div>
 
 据知情人士透露，测试内容涉及客户银行账户认证信息、一次性密码验证系统及重要支付系统等。各银行须在完成测试后10天内向印度央行提交结果。
 
@@ -2318,7 +2334,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 据新华社报道，《中华人民共和国人工智能法（草案）》12月28日提请十四届全国人大常委会第二十六次会议初次审议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_29%2Fimg-9809-6303.jpeg&q=75"></div><p align="center"><em>2026年11月11日，中国湖北省武汉市一处人形机器人创新中心内，人工智能训练师操作机器人收集数据。图片：新华社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_29/img-9809-6303.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年11月11日，中国湖北省武汉市一处人形机器人创新中心内，人工智能训练师操作机器人收集数据。图片：新华社</em></p>
 
 人工智能法是中国人工智能领域的基础性、综合性立法，立足人工智能发展形势、国内治理需求和全球治理能力建设，全面阐释自主创新、应用牵引、生态协同、开放共赢、安全可控的中国特色人工智能发展之路，保障人工智能以人为本、向上向善、造福人类，向全球贡献人工智能治理中国方案。
 
@@ -2344,7 +2360,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 当地时间12月28日，美国众议院民主党领袖哈基姆·杰弗里斯（Hakeem Jeffries）表示，新一届国会于2027年1月3日开始履职后，该党议员将推动通过一项决议，要求结束针对古巴的军事行动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2027%2Fbajokv%2F2026_12_29%2Fimg-9808-8834.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2027/bajokv/2026_12_29/img-9808-8834.png?w=800&ssl=1&quality=75"></div>
 
 这一声明是在美国当天对古巴发动军事袭击后作出的。据美国媒体报道，民主党还计划举行听证会，并设法阻止向未经国会授权的军事行动拨款。
 
@@ -2366,7 +2382,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 盘点2026年12月28日全球值得关注的经济资讯。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2026_12_29%2Fpotal-trung-quoc-phan-doi-my-han-che-deepseek-trong-cac-co-quan-lien-bang-9101693-1577.jpg&q=75"></div><p align="center"><em>智能手机上安装的深度求索（DeepSeek）应用程序。图：新华社 / 越通社播发</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2026_12_29/potal-trung-quoc-phan-doi-my-han-che-deepseek-trong-cac-co-quan-lien-bang-9101693-1577.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>智能手机上安装的深度求索（DeepSeek）应用程序。图：新华社 / 越通社播发</em></p>
 
 1. 人工智能（AI）助推亚洲新一轮网络攻击浪潮
 
@@ -2382,7 +2398,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 美国总统唐纳德·特朗普宣布，将不会签署颁布旨在收紧对中国AI芯片出口管制的法案，而是依据法定程序让该文本在10天后自动生效。这一推翻其此前承诺的决定，源于美方担忧过于严苛的限制措施将进一步恶化双边关系，并客观上倒逼中国加速实现科技自立自强。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2026_12_29%2Fpotal-tong-thong-my-thay-doi-lap-truong-ve-viec-ky-du-luat-kiem-soat-xuat-khau-chip-9249366-8395.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2026_12_29/potal-tong-thong-my-thay-doi-lap-truong-ve-viec-ky-du-luat-kiem-soat-xuat-khau-chip-9249366-8395.jpg?w=800&ssl=1&quality=75"></div>
 
 美国总统特朗普在华盛顿白宫发表讲话。图：新华社 / 越通社播发
 
@@ -2394,7 +2410,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 针对金融机构、零售商及支付系统的密集网络攻击，促使社会对实体现金的需求明显回升。英国、加拿大和新西兰政府均已向民众发出建议，呼吁储备至少可维持3天基本生活的现金与必需品，以防范数字系统突然中断带来的风险；而在澳大利亚，市面上流通的现金总量及来自企业的现金订单量均增长了10%以上。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2026_12_29%2Fpotal-nhat-ban-va-my-phoi-hop-ho-tro-dong-yen-sau-15-nam-8929286-9891.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2026_12_29/potal-nhat-ban-va-my-phoi-hop-ho-tro-dong-yen-sau-15-nam-8929286-9891.jpg?w=800&ssl=1&quality=75"></div>
 
 面值1万日元的日本纸币。图：新华社 / 越通社播发
 
@@ -2408,7 +2424,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 *2026-12-29 08:46*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_29%2Fimg-9807-4316.jpeg&q=75"></div><p align="center"><em>古巴哈瓦那一处军事设施遇袭现场。图片：新华社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_29/img-9807-4316.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴哈瓦那一处军事设施遇袭现场。图片：新华社</em></p>
 
 据新华社报道，美国12月28日军事打击古巴后，联合国安理会定于12月29日就古巴局势举行紧急会议。
 
@@ -2419,26 +2435,6 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 联合国秘书长古特雷斯12月28日谴责美国军事打击古巴，呼吁各方保持最大限度的克制。
 
 標籤：联合国、安理会、古巴、美国、俄罗斯、中国、紧急会议、军事打击、国际和平、国际安全
-
-
----
-### 美股走低 国际油价与金价同步下跌
-
-*2026-12-29 08:22｜更新：2026-12-29 08:22｜方南*
-
-在12月29日的交易时段内，全球金融市场呈现分化走势，投资者正密切评估美国针对古巴发动军事打击带来的影响，以及华盛顿与德黑兰之间开展对话的前景。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2026_12_29%2Fgia-dau-29-12-2130-6398.png&q=75"></div><p align="center"><em>2026年12月29日交易时段国际油价走势。图：OIL PRICE</em></p>
-
-据能源资讯网站《油价网》（Oil Price）报道，国际油价在短线快速冲高后再度回落。其中，布伦特原油期货报每桶90.15美元，下跌0.72%；美国西德克萨斯轻质原油（WTI）期货小幅反弹0.28%，升至每桶80.13美元，此前该品种一度下跌1.3%。
-
-今年以来，美国在海外开展的多起军事行动屡次引发全球能源市场剧烈震荡。不过，市场分析人士认为，此次针对古巴的军事打击对原油市场的实质影响相对有限，原因在于这个加勒比岛国并非主要石油供应国。
-
-股市方面，美国三大主要股指全线收跌。道琼斯工业平均指数(Dow Jones)下跌0.1%，标普(S&P )500指数下跌0.2%，纳斯达克综合指数(Nasdaq )下跌0.4%。亚洲市场方面，日本日经225指数、中国香港恒生指数以及韩国综合股价指数（Kospi）均悉数走低。与之相反，欧洲股市表现坚挺，欧洲斯托克600指数（STOXX 600）上涨0.4%；而明晟全球指数（MSCI）则微跌0.21%。
-
-贵金属市场方面，在12月29日的交易时段中，国际现货黄金价格盘中一度下跌1.1%，回落至每盎司3601.24美元水平。
-
-標籤：美国、股市、日本日经、中国香港恒生指数、韩国综合股价指数（Kospi）、道琼斯工业平均指数(Dow Jones)、标普(S&P )500指数、纳斯达克综合指数(Nasdaq )、贵金属市场、布伦特原油
 
 
 ---

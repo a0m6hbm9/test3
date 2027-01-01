@@ -16,7 +16,7 @@ Costs are going up by 26% but more than 20 million households will receive a one
 ---
 ### Storm Eric brings snow and strong winds with warnings issued for parts of UK on New Year's Day
 
-*2027-01-01 04:01*
+*2027-01-01 06:56*
 
 Some snow, ice and strong winds are in the forecast as people celebrate the new year.
 
@@ -46,19 +46,11 @@ The 23 contestants also include a political assistant, an A&E nurse, a bus drive
 
 
 ---
-### Trump raises US auto tariffs on Canada in trade war escalation
+### US raises tariffs on Canadian vehicles in trade war escalation
 
 *2027-01-01 04:10*
 
 Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.
-
-
----
-### At least 60 dead after avalanche buries Kashmir village
-
-*2027-01-01 01:43*
-
-The recovery of bodies "is proving difficult" because of extreme weather conditions, a minister has said.
 
 
 ---
@@ -78,11 +70,19 @@ The BBC spoke to a Cuban man, born the year of the revolution, about life on the
 
 
 ---
-### Stop young people being 'left behind', archbishop to say in new year speech
+### More than 30 dead and dozens missing in Kashmir avalanche that buried village
 
-*2027-01-01 00:23*
+*2027-01-01 07:50*
 
-Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.
+The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.
+
+
+---
+### 'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes
+
+*2027-01-01 06:13*
+
+President Trump accuses Iran of "misbehaving" after Tehran said it was "locked and loaded" to confront any new aggression.
 
 
 ---
@@ -94,11 +94,11 @@ How much attention did you pay to what happened in the world over the past seven
 
 
 ---
-### Businesses must now make it easier to cancel an unwanted subscription - here's how
+### Will shops open on New Year's Day and are trains running? Your festive guide
 
-*2027-01-01 00:15*
+*2026-12-30 02:22*
 
-Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.
+From trains and supermarkets to GPs and dentists, here's all you need to know about the New Year period.
 
 
 ---
@@ -120,7 +120,7 @@ Here is what you need to know about the payment that millions will receive from 
 ---
 ### The Papers: 'Eric the Dread' and '£1,100 rise in living costs'
 
-*2026-12-31 23:12*
+*2027-01-01 07:01*
 
 A cold snap and rising household bills are among the stories on the New Year's Day front pages.
 
@@ -134,17 +134,17 @@ Dr Andrew Scholey of the Alcohol Hangover Research Group advises what to eat aft
 
 
 ---
-### Will shops open on New Year's Day and are trains running? Your festive guide
+### Businesses must now make it easier to cancel an unwanted subscription - here's how
 
-*2026-12-30 02:22*
+*2027-01-01 00:15*
 
-From trains and supermarkets to GPs and dentists, here's all you need to know about the New Year period.
+Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.
 
 
 ---
 ### Woman has to wear stoma bag after developing E. coli following Egypt holiday
 
-*2026-12-31 22:07*
+*2027-01-01 07:05*
 
 Leanne Kennedy was on an all-inclusive holiday in Sharm el Sheikh when she developed symptoms.
 
@@ -155,6 +155,22 @@ Leanne Kennedy was on an all-inclusive holiday in Sharm el Sheikh when she devel
 *2027-01-01 02:52*
 
 Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.
+
+
+---
+### Stop young people being 'left behind', archbishop to say in new year speech
+
+*2027-01-01 00:23*
+
+Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.
+
+
+---
+### Who was Ian Charleson, the actor who inspired acclaimed film Elsinore?
+
+*2026-12-31 23:01*
+
+Andrew Scott is gaining Oscar-buzz for his performance as the Edinburgh-born actor who died from a complication of Aids in 1990.
 
 
 ---
@@ -176,7 +192,7 @@ The 48-hour truce appears to be largely holding despite claims of violations fro
 ---
 ### Trump says US working to get stranded Americans out of Cuba
 
-*2026-12-31 21:46*
+*2027-01-01 07:43*
 
 The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.
 
@@ -254,14 +270,6 @@ Espanyol have granted Everton permission to speak with striker Roberto Fernandez
 
 
 ---
-### Tribe could have lost some sight in right eye without Christmas operation
-
-*2026-12-31 06:23*
-
-England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.
-
-
----
 ### Sutton's predictions v singer-songwriter & Spurs fan Nippa
 
 *2026-12-31 15:32*
@@ -283,3 +291,11 @@ Steve Stacey, became the first footballer of African-American heritage to play i
 *2026-12-31 09:00*
 
 What better way to bring in 2027 than by testing your knowledge on all things sport in 2026?
+
+
+---
+### Arsenal to rival Chelsea for Scott - Friday's gossip
+
+*2026-12-31 20:39*
+
+Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform Liverpool of Rio Ngumoha interest, plus more.

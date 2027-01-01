@@ -86,7 +86,7 @@ LiveInternet counter /LiveInternet
 
 据报道，金正恩于12月30日（周三）视察了朝鲜一家主要军工企业。朝中社的报道中并未明确说明所指弹道导弹具体是哪些。报道指出，同一天，金正恩还视察了南浦造船厂，并了解了“一艘重要舰船”的建造进展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F09%2F0c%2F1061518551_0%3A50%3A1000%3A613_1920x0_80_0_0_3f596213cb347fc499f4f86858e7b9f8.jpg&q=75"></div><p align="center"><em>金正恩 - 俄罗斯卫星通讯社, 1920, 01.01.2027</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F09%2F0c%2F1061518551_0%3A50%3A1000%3A613_1920x0_80_0_0_6c7bf16b15cca608a825b80f704abb21.jpg.webp&q=75"></div><p align="center"><em>金正恩 - 俄罗斯卫星通讯社, 1920, 01.01.2027</em></p>
 
 据朝中社报道，朝鲜领导人金正恩宣布，朝鲜自主研发的防空系统成功摧毁了弹道导弹。
 

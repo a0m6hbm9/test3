@@ -1,8 +1,62 @@
+### 网络罪案法令今起生效 强化执法应对网络威胁
+
+*2027-01-01 06:58｜Siaw Yan*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/PIXX-20270101-BERNAMA-KETUAPOLISNEGARA-MOHDKHALIDISMAIL-01.jpg?w=800&ssl=1&quality=75"></div>
+
+（吉隆坡1日讯）2026年网络罪案法令（889法令）今日正式生效，进一步完善我国法律框架，强化执法机构打击网络犯罪的能力。
+
+全国警察总长丹斯里莫哈末卡立指出，随着网络犯罪日益复杂，这项法令也有助于增强公众对我国数码环境安全的信心。
+
+他说，新法令取代1997年电脑犯罪法令（563法令），不仅扩大网络犯罪的涵盖范围，也进一步加强预防、调查及执法机制。
+
+“这旨在应对各种网络威胁，包括网络诈骗、身份盗窃、人工智能（AI）技术滥用，以及针对国家关键资讯基础设施的威胁。”
+
+莫哈末卡立表示，新法令的落实体现政府在数码科技迅速发展的背景下，维护国家安全及保障人民权益的决心。
+
+他说，大马皇家警察将秉持专业与诚信原则落实新法令，同时加强与相关机构的战略合作，提升预防及打击网络犯罪的成效。
+
+他强调，警方将继续维护现实社会及网络空间的安全与公共秩序，保障人民福祉及国家利益。
+
+2026年网络罪案法令于去年12月1日获得国家元首苏丹依布拉欣陛下御准，并于12月11日颁布宪报，随后由首相拿督斯里安华定于2027年1月1日正式生效。
+
+
+---
+### 安华痛心国家资源遭滥用 强调廉政善治杜绝谋私
+
+*2027-01-01 06:30｜Siaw Yan*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-9.25.50-PM-1.jpeg?w=800&ssl=1&quality=75"></div>
+
+（布城1日讯）首相拿督斯里安华对少数人士辜负所托，滥用国家资源谋取个人利益的行为深表痛心。
+
+他强调，肩负国家行政重任的人士必须秉持诚信及良好治理原则，确保国家财富真正惠及人民。
+
+他说，国家资产与资源不应成为个人及家族敛财的工具，更不应被用于毒品走私等犯罪活动。
+
+“不要利用国家资产为自己和家人谋取财富，不要利用国家资产运输毒品或进行走私活动，更不要滥用机会与权力，掠夺国家财富。”
+
+“如果国家财富不断流失和遭到破坏，又有哪个国家能够长久维持下去？”
+
+安华日前在布城布特拉清真寺举行的2027年感恩活动（Gema Syukur 2027）上发表新年献词时，如是指出。
+
+安华提醒，应以昔日文明衰落的历史为鉴，因为贪婪、滥权及治理不善，足以摧毁一个曾经辉煌的国家。
+
+他强调，国家财富必须公平分配，并用于解决人民面对的生活成本问题，同时提升教育素质、医疗设施及基础设施建设。
+
+他也祈愿国家经济持续增长，让经济成果能够用于解决人民面对的问题。
+
+另一方面，安华提醒宗教宣教人士，应以知识、智慧及理性的方式传播伊斯兰教义，避免引发社会紧张。
+
+他强调，践行伊斯兰教义不应仅停留在宣教层面，更应通过实际行动体现，尤其是肩负受托责任的人士，更应以身作则。
+
+
+---
 ### SARA援金8日起发放 每月最高250令吉
 
 *2027-01-01 04:06｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20250123-BERNAMA-PASAR-ORANGAWAM.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/PIXX-20250123-BERNAMA-PASAR-ORANGAWAM.jpg?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡1日讯）约800万名符合资格的大马人民，将从2027年1月8日起陆续获得每月慈悯基本援助金（SARA），根据不同资格类别，每月可领取50至250令吉。
 
@@ -30,7 +84,7 @@
 
 *2027-01-01 03:51｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-35-1.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-35-1.png?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡1日讯）首相拿督斯里安华指出，尽管面对全球地缘政治动荡及能源危机，大马经济依然保持稳健，为2026年画下句点。
 
@@ -54,7 +108,7 @@
 
 *2027-01-01 03:39｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20270101-KUCHING-NADIMBOKHARI-AMBANG-TYT-PREMIER-01.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/PIXX-20270101-KUCHING-NADIMBOKHARI-AMBANG-TYT-PREMIER-01.jpg?w=800&ssl=1&quality=75"></div>
 
 （古晋1日讯）砂元首敦旺朱乃迪指出，多元种族、宗教与文化之间的团结与和谐，是砂拉越维持和平稳定、推动持续发展的重要基础。
 
@@ -77,6 +131,116 @@
 展望2027年，他呼吁全体砂拉越人民继续加强团结与合作，共同维护和平稳定。
 
 他希望，全民携手合作的精神能继续成为砂发展的基础，为当代及未来世代建设更加进步、繁荣与安宁的砂拉越。
+
+
+---
+### 罗克强承诺常年拨款 助十哩中公稳步发展
+
+*2026-12-31 10:43｜Mui Chin Tay*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-11.38.17-AM.jpeg&q=75"></div>
+
+（古晋31日讯）砂基本建设及港口发展部副部长（交通）拿督罗克强承诺，每年将拨出一笔款项，支持华小发展，为学生打造更舒适学习环境。
+
+他也肯定华小在推动多元教育方面所扮演的角色，尤其是教师们秉持有教无类的教育理念，让不同族群的学生都能获得平等学习机会。
+
+也是峇都吉当区议员的罗克强昨晚在十哩中华公学感恩联谊晚宴上致词时，针对校方提出设立冷气礼堂需求表示，由于刚上任，目前还未掌握可动用的拨款数额，但他承诺将与当地社区领袖配合，共同推动学校发展。
+
+“我很欣慰，我们有一位这么能干的校长，带领着一群优秀老师。当天出席毕业典礼时，我也曾提到，每年我都会拨出一笔款项，支持华小发展。”
+
+罗克强指出，十哩中公今年共有逾1300名学生，当中也包括非华裔学生。
+
+尽管学生来自不同族群，校方始终秉持有教无类的教育理念，一视同仁，确保每一名学生都能跟上学习进度。
+
+“十哩中公学生今年在学术及课外活动方面表现亮眼，在晋汉省华小中名列前茅，这些成绩都归功于校长及老师们的辛勤付出。”
+
+另外，罗克强也感谢峇都吉当区选民在本届砂选举中给予支持，以及砂总理拿督巴丁宜丹斯里阿邦佐哈里信任，委任他出任副部长。
+
+他承诺将不负所托，致力推动砂交通事务发展，交出亮眼成绩单。
+
+
+---
+### 安华向阿邦佐致谢 坚定支持昌明政府
+
+*2026-12-31 11:09｜Bong Yi Sien*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/991190986_1789404155874477_7978919033447219750_n.jpg?w=800&ssl=1&quality=75"></div>
+
+（布城31日讯）首相拿督斯里安华对砂总理拿督巴丁宜丹斯里阿邦佐哈里及砂领导层继续支持昌明政府的坚定立场，表达感谢。
+
+安华今日在布城首相官邸与阿邦佐哈里会面，双方也在会上讨论了当前局势发展，以及联邦政府与砂政府之间的合作。
+
+他稍后在脸书发文时指出，砂领导层持续给予支持，是建立在盟友精神上，旨在巩固国家稳定并保障人民福祉。
+
+安华说，这项紧密合作将继续得到加强，以确保发展成果能惠及砂人民，并为马来西亚繁荣作出贡献。
+
+
+---
+### Hakisan pantai Maludam, Semarang perlu tindakan segera
+
+*2026-12-31 11:08｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-6.32.01-PM.jpeg&q=75"></div>
+
+MALUDAM, 31 Dis: Isu hakisan pantai di Tanjung Riong Maludam dan Pantai Semarang menjadi tumpuan perbincangan dalam mesyuarat serta lawatan tapak bersama Jabatan Pengairan dan Saliran (JPS) Sarawak di kawasan Parlimen Batang Lupar.
+
+Mesyuarat yang berlangsung di Perpustakaan Desa Kampung Hulu Maludam semalam dihadiri Ahli Parlimen Batang Lupar, Mohamad Shafizan Kepli bagi membincangkan permohonan tindakan segera menerusi pelaksanaan kerja-kerja kecemasan bagi menangani masalah hakisan pantai di kedua-dua kawasan berkenaan.
+
+Turut hadir ialah Ahli Dewan Undangan Negeri (ADUN) Lingga yang juga Timbalan Menteri Pembangunan Usahawan, Dayang Noorazah Awang Sohor dan ADUN Beting Maro, Awang Nashfarini Awang Sarbini.
+
+Hadir sama Pengarah JPS Sarawak, Datu Ahmad Denney Ahmad Fauzi, Pegawai Daerah Pusa, Hamdan Katang dan Residen Bahagian Betong, Datu Richard Michael Abunawas.
+
+Menurut Mohamad Shafizan, isu hakisan pantai berkenaan memerlukan perhatian serius kerana berpotensi menjejaskan kawasan pesisir pantai, persekitaran serta keselamatan dan kehidupan penduduk setempat.
+
+“Lawatan tapak turut diadakan bagi meninjau keadaan semasa di kawasan terjejas, selain mengenal pasti keperluan dan langkah penyelesaian yang bersesuaian.
+
+“Perbincangan bersama JPS Sarawak dan agensi berkaitan diharap dapat mempercepat tindakan susulan, khususnya pelaksanaan langkah kecemasan bagi mengurangkan kesan hakisan pantai,” katanya.
+
+Beliau berkata, usaha berkenaan penting bagi memastikan keselamatan penduduk terus terpelihara, selain melindungi kelestarian kawasan pesisir pantai di Parlimen Batang Lupar.-TVS
+
+
+---
+### 王汇媛吁软硬体并重 学校发展兼顾教师福利
+
+*2026-12-31 11:05｜Mui Chin Tay*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-11.38.18-AM.jpeg&q=75"></div>
+
+（古晋31日讯）十哩中华公学校长王汇媛指出，学校发展必须软硬体并重，除了改善校园设施及教学环境，也应提升教学素质、加强团队合作及关注教职员福利。
+
+“教师是学校最重要资产之一，除了日常教学，也肩负各项校务工作，因此校方应尽可能照顾教职员福利与需求。”
+
+王汇媛昨晚在十哩中华公学感恩联谊晚宴上致词时表示，该校创效至今已有81年，随着时代发展，校园设施及教学资源仍有待提升，需要社会各界持续支持。
+
+她也希望新任砂基本建设及港口发展部副部长（交通）拿督罗克强，继续在校园建设、教学发展及教职员福利方面给予协助。
+
+王汇媛同时感谢校董会顾问团多年来的支持，尤其是连续两年赞助校刊印刷经费，减轻校方经济负担。
+
+她也对事业有成的校友不忘回馈母校感到欣慰，并期盼各方继续携手合作，为师生打造更优质学习及工作环境。
+
+
+---
+### Utamakan integriti dan keselamatan awam
+
+*2026-12-31 10:51｜TVS*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-18-3.png?w=800&ssl=1&quality=75"></div>
+
+KUCHING, 31 Dis: Seluruh warga Polis Diraja Malaysia (PDRM) Kontinjen Sarawak digesa agar terus menjunjung tinggi integriti, memperkukuh komitmen serta memberikan perkhidmatan terbaik demi memastikan keselamatan dan ketenteraman awam sentiasa terpelihara.
+
+Pesuruhjaya Polis Sarawak, CP Saifullizan Ishak berkata, aspek integriti dan komitmen perlu terus menjadi keutamaan setiap anggota dalam melaksanakan tanggungjawab sebagai pasukan keselamatan negara.
+
+Beliau bersama isterinya yang juga Pengerusi Persatuan Keluarga Polis (PERKEP) Kontinjen Sarawak, Faisha Ishak turut menyampaikan ucapan Selamat Menyambut Tahun Baharu 2027 kepada seluruh warga PDRM serta rakyat Malaysia, khususnya di Sarawak.
+
+Menurutnya, kehadiran tahun baharu diharap membawa lembaran baharu yang dipenuhi sinar harapan, kesejahteraan dan kejayaan berpanjangan kepada semua.
+
+“Kita berharap kedatangan 2027 membuka lembaran baharu yang membawa sinar harapan, kesejahteraan dan kejayaan berpanjangan kepada semua.
+
+“Saya juga mengajak seluruh masyarakat supaya terus memupuk semangat perpaduan serta mengekalkan keharmonian dalam kehidupan bermasyarakat,” katanya dalam kenyataan hari ini.
+
+Dalam pada itu, beliau menegaskan usaha berterusan mempertingkat mutu perkhidmatan kepolisan amat penting bagi memastikan masyarakat sentiasa mendapat perlindungan dan berasa selamat.
+
+“Saya berharap Sarawak terus kekal sebagai negeri yang aman, harmoni dan sejahtera, seiring dengan aspirasi Malaysia untuk terus maju, makmur dan bersatu pada tahun 2027,” ujarnya.-TVS
 
 
 ---
@@ -114,165 +278,11 @@
 
 
 ---
-### 安华向阿邦佐致谢 坚定支持昌明政府
-
-*2026-12-31 11:09｜Bong Yi Sien*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F991190986_1789404155874477_7978919033447219750_n.jpg&q=75"></div>
-
-（布城31日讯）首相拿督斯里安华对砂总理拿督巴丁宜丹斯里阿邦佐哈里及砂领导层继续支持昌明政府的坚定立场，表达感谢。
-
-安华今日在布城首相官邸与阿邦佐哈里会面，双方也在会上讨论了当前局势发展，以及联邦政府与砂政府之间的合作。
-
-他稍后在脸书发文时指出，砂领导层持续给予支持，是建立在盟友精神上，旨在巩固国家稳定并保障人民福祉。
-
-安华说，这项紧密合作将继续得到加强，以确保发展成果能惠及砂人民，并为马来西亚繁荣作出贡献。
-
-
----
-### 罗克强承诺常年拨款 助十哩中公稳步发展
-
-*2026-12-31 10:43｜Mui Chin Tay*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-11.38.17-AM.jpeg&q=75"></div>
-
-（古晋31日讯）砂基本建设及港口发展部副部长（交通）拿督罗克强承诺，每年将拨出一笔款项，支持华小发展，为学生打造更舒适学习环境。
-
-他也肯定华小在推动多元教育方面所扮演的角色，尤其是教师们秉持有教无类的教育理念，让不同族群的学生都能获得平等学习机会。
-
-也是峇都吉当区议员的罗克强昨晚在十哩中华公学感恩联谊晚宴上致词时，针对校方提出设立冷气礼堂需求表示，由于刚上任，目前还未掌握可动用的拨款数额，但他承诺将与当地社区领袖配合，共同推动学校发展。
-
-“我很欣慰，我们有一位这么能干的校长，带领着一群优秀老师。当天出席毕业典礼时，我也曾提到，每年我都会拨出一笔款项，支持华小发展。”
-
-罗克强指出，十哩中公今年共有逾1300名学生，当中也包括非华裔学生。
-
-尽管学生来自不同族群，校方始终秉持有教无类的教育理念，一视同仁，确保每一名学生都能跟上学习进度。
-
-“十哩中公学生今年在学术及课外活动方面表现亮眼，在晋汉省华小中名列前茅，这些成绩都归功于校长及老师们的辛勤付出。”
-
-另外，罗克强也感谢峇都吉当区选民在本届砂选举中给予支持，以及砂总理拿督巴丁宜丹斯里阿邦佐哈里信任，委任他出任副部长。
-
-他承诺将不负所托，致力推动砂交通事务发展，交出亮眼成绩单。
-
-
----
-### ASNB raih agihan pendapatan tertinggi dalam tempoh tujuh tahun
-
-*2026-12-31 07:25｜更新：2026-12-31 22:58｜Amirah Shawel*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F21Mrwkhn75M%2Fhqdefault.jpg&q=75"></div>
-
-KUCHING, 31 Dis: Amanah Saham Nasional Berhad (ASNB) mengumumkan pengagihan pendapatan sebanyak 6.00 sen seunit bagi Amanah Saham Bumiputera (ASB) untuk tahun kewangan berakhir 31 Disember 2026 (TK2026), sekali gus mencatatkan kadar tertinggi dalam tempoh tujuh tahun.
-
-Permodalan Nasional Berhad (PNB) memaklumkan kadar pengagihan pendapatan itu meningkat sebanyak 0.25 sen seunit berbanding tahun kewangan 2025, dengan jumlah pengagihan pendapatan dianggarkan sebanyak RM11.3 bilion kepada kira-kira 11.9 juta pemegang unit berbanding RM10.2 bilion pada tahun kewangan sebelumnya.
-
-Anggaran pengagihan pendapatan bersih bagi pemegang unit beragama Islam yang memilih kaedah Zakat al-Mustaghallat pula adalah sebanyak 5.85 sen seunit.
-
-Presiden dan Ketua Eksekutif PNB, Datuk Rizal Rickman Ramli berkata, ASB berjaya mencatatkan kadar pengagihan tersebut meskipun berdepan cabaran pasaran yang ketara.
-
-“Tumpuan kami kini adalah untuk membantu lebih ramai pemegang unit memanfaatkan pulangan ini bagi membina kekayaan yang berkekalan.
-
-“Dengan mengekalkan dan melabur semula pengagihan pendapatan yang diterima serta melabur secara konsisten, walaupun dalam jumlah kecil, pemegang unit dapat menikmati manfaat kuasa pengkompaunan dan semakin hampir dengan matlamat kewangan mereka,” menurut kenyataan.
-
-Jumlah pengagihan pendapatan dianggarkan sebanyak RM11.3 bilion, sekali gus memberi manfaat kepada kira-kira 11.9 juta pemegang unit berbanding RM10.2 bilion pada tahun kewangan sebelumnya.
-
-Pengagihan pendapatan tahun ini turut menjadikan jumlah terkumpul ASB mencecah RM217.9 bilion sejak dana itu diperkenalkan pada 1990.
-
-Pencapaian tersebut mengukuhkan sumbangan berterusan PNB dalam usaha membina kekayaan masyarakat Bumiputera.
-
-Justeru ASNB menyeru lebih ramai rakyat Sarawak membina masa hadapan kewangan yang lebih kukuh menerusi seruan ‘Juh Melabur, anak Sarawak’, yang telah dilancarkan timbalan perdana menteri, Datuk Amar Fadillah Yusof, di cawangan ASNB kuching pada 22 November lalu.
-
-Kempen ‘Juh, Melabur Menang Mas’ adalah khusus untuk pelabur Sarawak yang berlangsung dari 1 November hingga 31 Januari 2027.
-
-Menerusi kempen berkenaan, pelabur yang membuat dan mengekalkan pelaburan bersih terkumpul sekurang-kurangnya RM5,000.00 sepanjang tempoh kempen layak menerima satu penyertaan automatik dalam cabutan bertuah, tertakluk kepada terma dan syarat.
-
-Kempen berkenaan turut menawarkan hadiah termasuk emas 999 seberat 20 gram, motosikal Yamaha LC135 fi, pakej percutian ke Mulu Marriott, kad hadiah IKEA serta baucar AirAsia, dengan nilai keseluruhan hadiah hampir RM50,000.00.
-
-Orang ramai boleh menyertai kempen berkenaan melalui aplikasi myasnb atau hadir ke kaunter cawangan asnb atau ejen. Info lanjut di ASNB.COM.MY – TVS
-
-
----
-### Hakisan pantai Maludam, Semarang perlu tindakan segera
-
-*2026-12-31 11:08｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-6.32.01-PM.jpeg&q=75"></div>
-
-MALUDAM, 31 Dis: Isu hakisan pantai di Tanjung Riong Maludam dan Pantai Semarang menjadi tumpuan perbincangan dalam mesyuarat serta lawatan tapak bersama Jabatan Pengairan dan Saliran (JPS) Sarawak di kawasan Parlimen Batang Lupar.
-
-Mesyuarat yang berlangsung di Perpustakaan Desa Kampung Hulu Maludam semalam dihadiri Ahli Parlimen Batang Lupar, Mohamad Shafizan Kepli bagi membincangkan permohonan tindakan segera menerusi pelaksanaan kerja-kerja kecemasan bagi menangani masalah hakisan pantai di kedua-dua kawasan berkenaan.
-
-Turut hadir ialah Ahli Dewan Undangan Negeri (ADUN) Lingga yang juga Timbalan Menteri Pembangunan Usahawan, Dayang Noorazah Awang Sohor dan ADUN Beting Maro, Awang Nashfarini Awang Sarbini.
-
-Hadir sama Pengarah JPS Sarawak, Datu Ahmad Denney Ahmad Fauzi, Pegawai Daerah Pusa, Hamdan Katang dan Residen Bahagian Betong, Datu Richard Michael Abunawas.
-
-Menurut Mohamad Shafizan, isu hakisan pantai berkenaan memerlukan perhatian serius kerana berpotensi menjejaskan kawasan pesisir pantai, persekitaran serta keselamatan dan kehidupan penduduk setempat.
-
-“Lawatan tapak turut diadakan bagi meninjau keadaan semasa di kawasan terjejas, selain mengenal pasti keperluan dan langkah penyelesaian yang bersesuaian.
-
-“Perbincangan bersama JPS Sarawak dan agensi berkaitan diharap dapat mempercepat tindakan susulan, khususnya pelaksanaan langkah kecemasan bagi mengurangkan kesan hakisan pantai,” katanya.
-
-Beliau berkata, usaha berkenaan penting bagi memastikan keselamatan penduduk terus terpelihara, selain melindungi kelestarian kawasan pesisir pantai di Parlimen Batang Lupar.-TVS
-
-
----
-### AirBorneo rekod 687,000 penumpang tahun pertama operasi
-
-*2026-12-31 07:27｜Atikah Norman*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FIMG_0134.JPG.jpeg&q=75"></div>
-
-KUCHING, 31 Dis: AirBorneo Airways mencatatkan lebih 687,000 penumpang menerusi lebih 35,800 penerbangan sepanjang tahun pertama operasinya sejak mengambil alih perkhidmatan udara daripada MASwings pada 1 Januari 2026.
-
-Ketua Pegawai Eksekutif AirBorneo, Megat Ardian Aminuddin berkata, tahun pertama operasi menyaksikan syarikat penerbangan milik Sarawak itu memperluas rangkaiannya menerusi pelancaran perkhidmatan jet ke Kuala Lumpur, Singapura dan Jakarta.
-
-“Selepas tujuh bulan beroperasi, kami melancarkan perniagaan penerbangan jet komersial dan kini mengendalikan tiga laluan hanya dengan dua buah pesawat jet,” katanya dalam kenyataan hari ini.
-
-Beliau berkata, di sebalik perkembangan perkhidmatan jet, AirBorneo tetap komited memastikan hubungan udara masyarakat luar bandar di Sarawak dan Sabah terus terpelihara menerusi Perkhidmatan Udara Luar Bandar (RAS).
-
-Sepanjang 2026, AirBorneo turut merekodkan prestasi ketepatan masa penerbangan melebihi 90 peratus secara purata bagi keseluruhan rangkaiannya setakat 22 Disember lalu.
-
-Antara perkembangan penting lain termasuk tempahan lapan pesawat generasi baharu ATR -600 pada Februari, pelancaran aplikasi mudah alih AirBorneo pada April serta peluasan rangkaian kepada 24 destinasi.
-
-Terdahulu, perkhidmatan jet pertama laluan Kuching-Kuala Lumpur dilancarkan pada 20 Julai diikuti laluan antarabangsa pertama Kuching-Singapura pada 22 Julai, manakala penerbangan sulung Kuching-Jakarta bermula pada 13 November.
-
-Selain itu, AirBorneo turut memainkan peranan membawa kontinjen Sarawak ke temasya SUKMA XXII Selangor 2026 pada Ogos.
-
-Pada Disember pula, syarikat penerbangan itu bekerjasama dengan Lembaga Pelancongan Singapura menerusi kempen ‘Juh SG! Closer. More Fun.’ bagi mempromosikan penerbangan terus antara Kuching dan Singapura.
-
-Dalam perkembangan berkaitan, AirBorneo turut melancarkan filem jenama bertajuk ‘Belon Kita’ bersempena sambutan ulang tahun pertama operasinya.
-
-Bagi 2027, Megat berkata, AirBorneo berhasrat meningkatkan pengalaman penumpang, memperkukuh hubungan udara serantau serta mengembangkan operasinya secara mampan.
-
-Beliau turut merakamkan penghargaan kepada penumpang atas kepercayaan yang diberikan serta Kerajaan Sarawak dan Kerajaan Persekutuan atas sokongan terhadap syarikat penerbangan itu.-TVS
-
-
----
-### 王汇媛吁软硬体并重 学校发展兼顾教师福利
-
-*2026-12-31 11:05｜Mui Chin Tay*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-11.38.18-AM.jpeg&q=75"></div>
-
-（古晋31日讯）十哩中华公学校长王汇媛指出，学校发展必须软硬体并重，除了改善校园设施及教学环境，也应提升教学素质、加强团队合作及关注教职员福利。
-
-“教师是学校最重要资产之一，除了日常教学，也肩负各项校务工作，因此校方应尽可能照顾教职员福利与需求。”
-
-王汇媛昨晚在十哩中华公学感恩联谊晚宴上致词时表示，该校创效至今已有81年，随着时代发展，校园设施及教学资源仍有待提升，需要社会各界持续支持。
-
-她也希望新任砂基本建设及港口发展部副部长（交通）拿督罗克强，继续在校园建设、教学发展及教职员福利方面给予协助。
-
-王汇媛同时感谢校董会顾问团多年来的支持，尤其是连续两年赞助校刊印刷经费，减轻校方经济负担。
-
-她也对事业有成的校友不忘回馈母校感到欣慰，并期盼各方继续携手合作，为师生打造更优质学习及工作环境。
-
-
----
 ### 陈如飞吁凝聚各界力量 群策群力争取教育资源
 
 *2026-12-31 11:01｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-11.38.17-AM-2.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-11.38.17-AM-2.jpeg?w=800&ssl=1&quality=75"></div>
 
 （古晋31日讯）十哩中华公学校董会顾问天猛公拿督陈如飞表示，一所学校的成功，除了需要完善设施、校董会支持及家长配合，更重要的是拥有一群充满爱心、使命感及教育热忱的教师。
 
@@ -296,7 +306,7 @@ Beliau turut merakamkan penghargaan kepada penumpang atas kepercayaan yang diber
 
 *2026-12-31 10:57｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-11.38.16-AM.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-11.38.16-AM.jpeg?w=800&ssl=1&quality=75"></div>
 
 （古晋31日讯）十哩中华公学目前有逾1300名学生，其中约一半是非华裔土著学生，反映华文教育已跨越族群界限，成为促进各族交流与融合的重要平台。
 
@@ -322,7 +332,7 @@ Beliau turut merakamkan penghargaan kepada penumpang atas kepercayaan yang diber
 
 *2026-12-31 10:52｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-86.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-86.jpg?w=800&ssl=1&quality=75"></div>
 
 （布城31日讯）一名大马皇家空军中校涉嫌收取走私集团贿赂，以允许该集团利用空军资产，将包括毒品在内的各类物品从西马运往纳闽，今日起遭延扣6天，以协助大马反贪污委员会调查。
 
@@ -368,7 +378,7 @@ Beliau turut merakamkan penghargaan kepada penumpang atas kepercayaan yang diber
 
 *2026-12-31 10:07｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-1.44.47-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-1.44.47-PM.jpeg?w=800&ssl=1&quality=75"></div>
 
 （古晋31日讯）古晋省新闻从业员协会（KDJA）将于2027年1月初推出一站式数码会员管理系统，进一步推动协会行政管理现代化，提升会员服务效率，为协会未来发展奠定更稳固基础。
 
@@ -408,7 +418,7 @@ Beliau turut merakamkan penghargaan kepada penumpang atas kepercayaan yang diber
 
 *2026-12-31 09:47｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F07%2FWatermark-2026-07-15T171943.989-e1791777973350.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/07/Watermark-2026-07-15T171943.989-e1791777973350.jpg?w=800&ssl=1&quality=75"></div>
 
 （古晋31日讯）砂政府旗下的婆罗洲航空（AirBorneo）自2026年1月1日接管马航飞翼（MASwings）航空服务以来，首年营运累计执飞超过3万5800趟航班，载客量突破68万7000人次，航线网络也扩大至24个航点。
 
@@ -433,41 +443,3 @@ Beliau turut merakamkan penghargaan kepada penumpang atas kepercayaan yang diber
 展望2027年，梅格表示，婆罗洲航空将着重提升乘客体验、加强区域航空联系，并以可持续发展的方式进一步拓展营运业务。
 
 他也感谢乘客过去一年所给予的信任，以及砂政府和联邦政府对婆罗洲航空发展给予支持。
-
-
----
-### 黄鸿圣吁坚守服务初心 南市聚焦儿童乐龄福祉
-
-*2026-12-31 09:33｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-4.40.33-PM.jpeg&q=75"></div>
-
-（古晋31日讯）迈入2027年，古晋南市市长拿督黄鸿圣表示，南市市政局将继续以民众福祉为工作重点，尤其关注儿童及乐龄人士需求，同时完善公共设施、提升市政服务，致力打造一座安全、健康及包容的宜居城市。
-
-黄鸿圣在元旦献词中指出，古晋最珍贵地方在于人民。世世代代以来，各族人民和睦共处、共庆佳节、分享美食，并在邻里有需要时伸出援手。这不仅是古晋魅力所在，也是砂人民珍贵的精神特质，值得共同守护并传承给下一代。
-
-他坦言，南市市政局仍有许多工作有待落实，市政服务也有改善空间。无论是疏通堵塞沟渠，还是确保社区游乐设施安全，都是居民最基本且合理期望。
-
-“地方政府存在的根本宗旨就是为人民服务，而居民反馈、建议，甚至批评，有助于市政局发现不足、改善服务。”
-
-展望2027年，黄鸿圣表示，南市将持续推动儿童友好城市及乐龄友好城市建设，鼓励儿童参与城市发展、表达意见，同时让乐龄人士能有尊严、自主地安享晚年，并保持对社区的归属感。
-
-“如果一座城市能让孩子安心成长，让长者安享晚年，那么这座城市必然也会成为其他各年龄层居民更理想的生活家园。”
-
-作为健康城市，南市也将持续提升公共公园、休闲设施及公共空间，鼓励居民培养健康生活方式，促进社区交流与互动。
-
-黄鸿圣指出，作为马来西亚首个获联合国教科文组织认可的创意美食之都，古晋有责任传承珍贵饮食文化及传统烹饪技艺，为年轻一代创造谋生与创业机会，同时拓展国际经济及旅游发展商机。
-
-他也希望进一步深化与海外友好城市的合作，将城市之间的友好关系转化为实质经济效益。
-
-除了引进海外品牌，为本地居民创造商业及就业机会，他也期盼更多古晋本土品牌走向国际，为年轻创业者开拓海外市场。
-
-黄鸿圣强调，城市建设不能单靠市政局，更需要全体居民积极参与及配合，共同维护公共设施、环境卫生及社区福祉。
-
-他也感谢过去一年给予市政局支持与配合的各界人士，并向全体市议员及市政局员工，尤其是在佳节期间仍坚守岗位的前线人员致以谢意。
-
-他期盼，随着古晋不断发展与繁荣，人民依然能保有亲切待人、关怀邻里及扶助弱势群体的美好传统，不因城市发展而失去珍贵的人情味。
-
-“愿我们的餐桌上，永远能为多一位客人留个位置。”
-
-最后，黄鸿圣代表南市全体市议员、管理层及工作人员，祝愿全体居民及家人2027年新年快乐。

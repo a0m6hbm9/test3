@@ -1,3 +1,123 @@
+### 我国男乒迎新血 19岁小将加入国家队
+
+*2027-01-01 14:37｜8world*
+
+摘要：我国国家男子乒乓球队迎来新血，19岁本地小将Nicholas Tan今天（1日）起正式加入国家男子乒乓球队。
+
+Nicholas 去年在越南和马来西亚举行的两项成年组国际赛事中，分别夺得男单银牌。
+
+乒乓总会表示，Nicholas加入国家队让他有更多机会提升球技、累积国际赛事经验。这也体现了乒总致力于栽培本地人才、完善运动员培养体系，以及培育新一代国手代表我国征战国际赛场的承诺。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fnicholas_tan.png%3Fitok%3DyzI3xrhE&q=75"></div>
+
+19岁本地小将Nicholas Tan今天（1日）起正式加入国家队。(图：新加坡乒乓总会）
+
+我国国家男子乒乓球队迎来新血，去年在两项成年组国际赛事中夺得男单银牌的19岁本地小将Nicholas Tan，今天起正式加入国家队。
+
+新加坡乒乓总会今天（1日）发文告说，Nicholas Tan自幼加入乒总的少年发展队，之后在新加坡体育学校乒乓球学院接受训练，多年来稳步成长，并在国内外赛事中取得不俗的成绩。
+
+Nicholas Tan于2026年在成年组赛事中崭露头角，分别在越南举行的第34届金球拍乒乓球锦标赛，以及马来西亚举行的东南亚乒乓球锦标赛中，夺得男单银牌。
+
+乒总表示，他面对经验丰富的区域选手时表现亮眼，展现了作为我国年轻乒乓球员的潜力。
+
+Nicholas在青少年赛事中也屡获佳绩。2024年，他首次在世界乒乓球职业大联盟（WTT）系列赛事中站上领奖台，在捷克举行的WTT青少年常规挑战赛哈维若夫（Harirov）站17岁以下（U17）男子单打项目中，并列第三，获得铜牌。
+
+2025年，他在印度尼西亚雅加达举行的东南亚青少年乒乓球锦标赛中，夺得19岁以下（U19）男单铜牌，并在第28届茶阳杯全国少年十杰乒乓邀请赛中，赢得U19男单冠军。
+
+去年，他也在我国主办的东南亚少年乒乓球锦标赛中，帮助我国成功卫冕U19男团冠军。
+
+乒总表示，加入国家队是Nicholas运动生涯的重要里程碑，让他有更多机会提升球技、累积国际赛事经验，并参与更高水平的比赛。
+
+这也体现了乒总致力于栽培本土人才、完善运动员培养体系，以及培育新一代国手代表我国征战国际赛场的承诺。
+
+標籤：新加坡乒乓总会、Nicholas Tan
+
+
+---
+### 人工智能初创公司发生网安事故 部分用户资料遭未经授权访问
+
+*2027-01-01 14:54｜8world*
+
+摘要：人工智能初创公司Plaud发生网安事故，部分用户的录音、文字转录记录，以及由人工智能生成的摘要遭未经授权访问。
+
+Plaud表示，12月15日发现AWS部分云端储存空间疑似出现未经授权的活动后，已展开调查，并聘请独立网安专家协助调查。
+
+公司强调，用户的设备仍然安全，全球业务也未受影响。独立网络安全专家已确认，云端储存空间遭未经授权访问的问题也已解决。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_154242.png%3Fitok%3DEi-XmIJJ&q=75"></div>
+
+“检测到网络攻击”（Cyber​​ Attack Detected）字样及PHP代码。（图：路透社/Dado Ruvic）
+
+人工智能初创公司Plaud发生网安事故，部分用户的录音、文字转录记录，以及由人工智能生成的摘要遭未经授权访问。公司表示，已经联系受影响客户，目前没有证据显示相关资料遭滥用。
+
+Plaud答复《8视界新闻网》询问时表示，公司去年12月15日发现，亚马逊云服务（AWS）的部分云端储存空间疑似出现未经授权的活动。相关活动仅涉及一小部分存储空间。
+
+公司随即展开调查、切断未经授权的访问、通知执法部门，并聘请独立网络安全专家协助调查。公司也着手落实额外的安全措施，进一步保护系统和用户资料。
+
+Plaud强调，用户的设备仍然安全，全球业务也未受影响。独立网络安全专家已确认，云端储存空间遭未经授权访问的问题也已解决。
+
+Plaud在官网发声明指出，部分用户工作空间内的文件受到这起网安事故影响。
+
+根据目前的调查结果，未经授权的访问涉及部分用户的录音、文字转录记录和人工智能生成的摘要。每名用户受影响的资料各不相同。目前没有证据显示相关资料遭到滥用。
+
+Plaud表示，已通知相关用户这起网安事故起网安事故。公司也吁请用户查看电邮，确认自己的资料是否受到影响。未受影响的用户无需采取进一步行动。
+
+用户可登录公司网站，了解有关这起网安事故的更多详情。不过，目前还无法查询具体有哪些文件受到影响。
+
+公司正研究如何以安全的方式向用户提供受影响文件的详细资料，并将在掌握更多信息后更新网站内容。
+
+Plaud也就事件可能引起用户担忧致歉，并承诺继续提供最新进展。
+
+《8视界新闻网》已向个人资料保护委员会和新加坡网络安全局发出询问，以了解更多信息。
+
+標籤：网络安全事故、资料外泄、cybersecurity、data leak
+
+
+---
+### 赴泰旅游注意 泰警吁游客存下1155求助热线
+
+*2027-01-01 14:42｜8world*
+
+摘要：泰国旅游警察新年期间加强旅游景点和跨年活动场所安保。
+
+当局呼吁外国游客抵境后保存1155热线，以便紧急时求助。
+
+1155热线全天候提供8种语言服务，也受理游客投诉和口译援助。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fthai.jpg%3Fitok%3DY9pF7amz&q=75"></div>
+
+泰国旅游警察在曼谷素万那普国际机场巡视，加强新年期间的安保措施。（图: The Thaiger）
+
+泰国旅游警察将加强新年期间的安保措施，并呼吁抵境的外国游客将1155求助热线存入手机，以便在旅途中遇到紧急情况时及时获得援助。
+
+泰国媒体《The Thaiger》报道，泰国旅游警察局局长蓬暹（Pongsiam Meekhanthong）在星期三（12月30日），率领警员到曼谷素万那普国际机场巡视安保措施及游客服务设施。
+
+泰国旅游警察局推出新年安全宣传活动，重点加强旅游景点及跨年庆祝活动场所的安保、防范旅游诈骗及剥削行为，利用科技提升求助热线服务。
+
+有关热线号码为1155， 并全天候提供八种语言的服务。
+
+当局表示，警方希望外国游客抵境时就能感受到热情与安全，并在整个旅程中获得保障。
+
+泰国警方指出，1155热线除了协助游客处理在旅游景点遇到的问题，也受理不公平待遇的投诉及提供口译援助。
+
+游客如遇紧急情况，也可拨打警方紧急求助热线191、救护车热线1669，或拨打1441举报虚假酒店预订等网络诈骗。
+
+標籤：Thailand、外国游客、热线服务、hotline、紧急情况
+
+
+---
 ### 曾在新加坡任职 中国籍女律师发文否认涉间谍活动
 
 *2027-01-01 13:17｜8world*
@@ -106,6 +226,16 @@
 
 *2027-01-01 14:13｜8world*
 
+摘要：首尔弘大一家日式拉面店被指要求顾客用日语点餐，相关视频在网上引发热议。
+
+视频中，韩国顾客用韩语询问价格，店员以英语称不会韩语，并要求改用日语。
+
+报道指店主是日本人、韩语能力有限；网民对在韩国营业是否应提供基本韩语服务看法不一。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_131423.png%3Fitok%3Dtxbqh23E&q=75"></div>
 
 一对韩日夫妻在首尔弘大一家拉面店用韩语点餐时，被员工告知不会说韩语。（视频截图：X/@Boomcha8）
@@ -164,7 +294,7 @@
 
 两人认为，没有太大必要填写入境卡。不过，她们表示，今天的通关过程同平时一样顺利，也没有工作人员要求出示入境卡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fimg_6765.jpg%3Fitok%3Df7QEfLT5&q=75"></div><p align="center"><em>民众分享他们的通关体验。（图：麦当文）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2FIMG_6773.jpg%3Fitok%3DVcw-TAP7&q=75"></div><p align="center"><em>民众分享他们的通关体验。（图：麦当文）</em></p>
 
 26岁的陈泓珍今天一家三口到新山购买孩子的尿片、并吃饭和逛街。
 
@@ -440,66 +570,6 @@
 
 
 ---
-### 中国恒大地产集团被裁定破产
-
-*2027-01-01 12:37｜8world*
-
-摘要：广州人民法院昨天（31日）裁定恒大地产集团破产。
-
-公告指恒大地产无法清偿到期债务，资产也不足以清偿全部债务。
-
-无人提出重整或和解申请；广州法院此前受理当地银行的破产清算申请。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_123915.png%3Fitok%3DfmN1gFVW&q=75"></div>
-
-恒大地产集团被裁定破产。（图：香港01）
-
-中国昔日房地产业巨头恒大地产集团（Evergrande Group）被中国广州人民法院裁定破产。
-
-《香港电台》网站报道，根据中国最高人民法院设立的全国企业破产重整案件信息网公布的公告，法院是在昨天（31日）做出这项裁决。
-
-公告指出，根据专项审计及管理人员的实际清查情况，恒大地产无法清偿到期债务，而且资产不足以清偿全部债务，同时也无人提出重整或和解申请。
-
-中国法院去年8月判处恒大创始人许家印无期徒刑，广州法院随后受理当地银行对恒大地产的破产清算申请。
-
-標籤：China Evergrande Group、恒大地产、破产、bankrupt、中国 广州
-
-
----
-### 法国北部跨年篝火活动发生爆炸 20人受伤
-
-*2027-01-01 12:23｜8world*
-
-法国北部一场跨年篝火活动发生爆炸，造成20人受伤，其中六人伤势严重。当地政府告诉《法新社》，爆炸发生在巴黎以北约70公里的蒙塔泰尔镇（Montataire），有六人因烧伤或创伤被送往里尔和巴黎的医院接受治疗，他们情况危急。另外14人受轻伤。当地政界人士说，爆炸导致一些人瞬间成为“人型火球”，许多建筑物和汽车的玻璃窗被震碎。
-
-摘要：法国北部蒙塔泰尔镇跨年篝火活动发生爆炸，造成20人受伤。
-
-六人因烧伤或创伤情况危急，被送往里尔和巴黎医院；另14人受轻伤。
-
-爆炸震碎多栋建筑物和汽车玻璃，当地人士形容部分伤者瞬间被火焰吞噬。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_122410.png%3Fitok%3DEwzozEnu&q=75"></div>
-
-爆炸发生在巴黎以北约70公里的蒙塔泰尔镇。（图：X）
-
-法国北部一场跨年篝火活动发生爆炸，造成20人受伤，其中六人伤势严重。
-
-当地政府告诉《法新社》，爆炸发生在巴黎以北约70公里的蒙塔泰尔镇（Montataire），有六人因烧伤或创伤被送往里尔和巴黎的医院接受治疗，他们情况危急。另外14人受轻伤。
-
-当地政界人士说，爆炸导致一些人瞬间成为“人型火球”，许多建筑物和汽车的玻璃窗被震碎。
-
-標籤：explosion、大爆炸、死亡、法国
-
-
----
 ### 2027年将迎来两次超级月亮和一次蓝月亮
 
 *2027-01-01 11:48｜8world*
@@ -770,6 +840,10 @@
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F04%2F11%2Fcapture_0.png%3Fitok%3Debj0bxKP&q=75"></div>
+
+康盛人生集团（Cordlife Group Limited）近日发生网络安全事故，旗下一个业务应用程序遭未经授权访问，公司正在调查是否有数据外泄及受影响的范围。（图：TODAY）
+
 脐带血库公司康盛人生集团（Cordlife Group Limited）发生网络安全事故，公司的一个业务应用程序近日遭未经授权访问，公司正在调查是否有资料受到影响，以及受影响的程度。
 
 目前没有迹象显示集团的生物样本储存系统受到影响。
@@ -899,26 +973,6 @@
 遭受网络伤害的公众可通过互联网安全委员会网站（www.osc.gov.sg）了解举报及求助方式。
 
 標籤：互联网安全委员会、Online Safety Commission、网络伤害、online harms、黄永吉、Francis Ng
-
-
----
-### 百宝柜系统遭入侵 274笔包裹交易及送货司机记录受影响
-
-*2026-12-31 22:51｜8world*
-
-摘要：百宝柜发生网络安全事故，初步调查显示，224笔包裹交易记录和50笔送货司机记录遭未经授权访问，涉及手机号码和电邮地址，但没有付款资料或其他个人资料外泄。
-
-百宝柜的系统营运供应商在12月28日发现事故，公司随即停用受影响的门户网站，加强访问权限管控，并通报个人资料保护委员会。
-
-百宝柜正通知受影响的合作伙伴，并同资讯通信媒体发展局合作调查事件及加强网络安全措施。公司提醒用户保持警惕，提防可疑信息或来电。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-资讯通信媒体发展局全资子公司百宝柜（Pick! Network）发生网络安全事故，初步调查显示，共有224笔包裹交易记录和50笔送货司机记录遭未经授权访问。这些记录含有手机号码和电邮地址，但没有付款资料或其他个人资料外泄。 百宝柜今天（31日）发声明说，负责系统营运的供应商在12月28日发现公司整合系统遭未经授权访问。公司随即采取措施保障系统安全，包括停用受影响的门户网站，并加强访问权限管控。 公司已通报个人资料保护委员会（Personal Data Protection Commission，简称PDPC），目前正在通知受影响的合作伙伴。公司也正同资讯通信媒体发展局（Infocomm Media Development Authority，简称IMDA）合作，调查事件并加强网络安全措施。 公司表示，高度重视系统安全和个人资料保护，并对事件可能引起的担忧致歉，同时提醒用户保持警惕，提防可疑信息或来电。 百宝柜在全岛组屋区、民众俱乐部和交通枢纽等地点设有1000个包裹储物柜，为电商平台、商家和物流服务供应商提供服务。
-
-標籤：网络安全、百宝柜、新加坡资讯通信媒体发展局、IMDA
 
 
 ---
@@ -1248,43 +1302,49 @@
 
 
 ---
-### 印尼东爪哇南部海域发生6.8级地震 多地有感
+### 法国北部跨年篝火活动发生爆炸 20人受伤
 
-*2026-12-31 12:34｜8world*
+*2027-01-01 12:23｜8world*
 
-印度尼西亚东爪哇南部海域发生6.8级浅层地震，多个地区有强烈震感。《安塔拉通讯社》报道，印尼气象、气候和地球物理局表示，地震发生在当地时间今天（31日）早上9点16分，震中位于东爪哇特伦加莱（Trenggalek）东南方大约183公里处，震源深度为10公里。当局表示，地震不会引发海啸。当局早前指地震强度达6.8级，震源深度为10公里；过后下修到6.4级，震源深度则是71公里。东爪哇的特伦加莱、图隆阿贡、玛琅等地区都有明显震感，一些民众跑到户外避险。除了东爪哇，峇厘岛多个地区，包括登巴萨和库塔，也感受到震动。法新社报道，在靠近震央的一些城镇，有多个政府建筑物受损，但目前还没有传出伤亡报告。当局正在密切监测情况，并吁请民众保持镇定，并严防可能出现的余震。
+法国北部一场跨年篝火活动发生爆炸，造成20人受伤，其中六人伤势严重。当地政府告诉《法新社》，爆炸发生在巴黎以北约70公里的蒙塔泰尔镇（Montataire），有六人因烧伤或创伤被送往里尔和巴黎的医院接受治疗，他们情况危急。另外14人受轻伤。当地政界人士说，爆炸导致一些人瞬间成为“人型火球”，许多建筑物和汽车的玻璃窗被震碎。
 
-摘要：印度尼西亚东爪哇南部海域31日早上发生6.8级浅层地震，震源深度10公里。
+摘要：法国北部蒙塔泰尔镇跨年篝火活动发生爆炸，造成20人受伤。
 
-东爪哇多地和峇厘岛部分地区有震感，一些民众跑到户外避险。
+六人因烧伤或创伤情况危急，被送往里尔和巴黎医院；另14人受轻伤。
 
-当局表示地震不会引发海啸，损失仍待确认，并提醒民众防范余震。
+爆炸震碎多栋建筑物和汽车玻璃，当地人士形容部分伤者瞬间被火焰吞噬。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F19%2Fistock-2172629295.jpg%3Fitok%3Dg8vYhz5-&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_122410.png%3Fitok%3DEwzozEnu&q=75"></div>
 
-印度尼西亚东爪哇南部海域发生6.8级浅层地震，多个地区有强烈震感。
+爆炸发生在巴黎以北约70公里的蒙塔泰尔镇。（图：X）
 
-《安塔拉通讯社》报道，印尼气象、气候和地球物理局表示，地震发生在当地时间今天（31日）早上9点16分，震中位于东爪哇特伦加莱（Trenggalek）东南方大约183公里处，震源深度为10公里。当局表示，地震不会引发海啸。
+法国北部一场跨年篝火活动发生爆炸，造成20人受伤，其中六人伤势严重。
 
-当局早前指地震强度达6.8级，震源深度为10公里；过后下修到6.4级，震源深度则是71公里。
+当地政府告诉《法新社》，爆炸发生在巴黎以北约70公里的蒙塔泰尔镇（Montataire），有六人因烧伤或创伤被送往里尔和巴黎的医院接受治疗，他们情况危急。另外14人受轻伤。
 
-东爪哇的特伦加莱、图隆阿贡、玛琅等地区都有明显震感，一些民众跑到户外避险。
+当地政界人士说，爆炸导致一些人瞬间成为“人型火球”，许多建筑物和汽车的玻璃窗被震碎。
 
-除了东爪哇，峇厘岛多个地区，包括登巴萨和库塔，也感受到震动。
-
-法新社报道，在靠近震央的一些城镇，有多个政府建筑物受损，但目前还没有传出伤亡报告。当局正在密切监测情况，并吁请民众保持镇定，并严防可能出现的余震。
-
-標籤：印尼、地震、东爪哇、earthquake
+標籤：explosion、大爆炸、死亡、法国
 
 
 ---
 ### Gucci母公司首揭库存报废量 2025年丢弃逾15万件奢侈品
 
 *2027-01-01 12:10｜8world*
+
+摘要：开云集团披露2025年回收15万7000件未售奢侈品，包括手袋、鞋履和成衣。
+
+路透社估算这些商品零售总值约7850万美元；集团未评论价值。
+
+欧盟新规要求企业披露并限制销毁未售商品；开云称将改善预测和库存管理，把回收作为最后手段。
+
+本摘要由AI辅助生成，仅供参考
+
+---
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_120343.png%3Fitok%3D0z0vxaJg&q=75"></div>
 
@@ -1444,6 +1504,16 @@
 
 *2027-01-01 09:55｜8world*
 
+摘要：日本另类动物咖啡馆激增引发卫生、虐待和走私疑虑，环境省将于3月前收集数据，再考虑监管。
+
+2023年研究估计日本约有140家动物咖啡馆，饲养近4000只、逾400个物种，含数十种受威胁物种。
+
+研究发现部分场所饲养条件差、验出可传染大肠杆菌；专家建议审查动物来源并制定适合饲养物种清单。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_095121.png%3Fitok%3D1S7bwV1v&q=75"></div>
 
 日本东京开设的花栗鼠咖啡馆。（图：法新社/Rie Kikuchi）
@@ -1573,6 +1643,36 @@
 加拿大总理卡尼抨击美国实施这项举措毫无正当理由。他表明，一旦新关税生效，加拿大将采取适当行动，捍卫加拿大工人和企业的利益。
 
 標籤：特朗普、Donald Trump、tariffs、加征关税、美国、加拿大
+
+
+---
+### 中国恒大地产集团被裁定破产
+
+*2027-01-01 12:37｜8world*
+
+摘要：广州人民法院昨天（31日）裁定恒大地产集团破产。
+
+公告指恒大地产无法清偿到期债务，资产也不足以清偿全部债务。
+
+无人提出重整或和解申请；广州法院此前受理当地银行的破产清算申请。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_123915.png%3Fitok%3DfmN1gFVW&q=75"></div>
+
+恒大地产集团被裁定破产。（图：香港01）
+
+中国昔日房地产业巨头恒大地产集团（Evergrande Group）被中国广州人民法院裁定破产。
+
+《香港电台》网站报道，根据中国最高人民法院设立的全国企业破产重整案件信息网公布的公告，法院是在昨天（31日）做出这项裁决。
+
+公告指出，根据专项审计及管理人员的实际清查情况，恒大地产无法清偿到期债务，而且资产不足以清偿全部债务，同时也无人提出重整或和解申请。
+
+中国法院去年8月判处恒大创始人许家印无期徒刑，广州法院随后受理当地银行对恒大地产的破产清算申请。
+
+標籤：China Evergrande Group、恒大地产、破产、bankrupt、中国 广州
 
 
 ---
@@ -2512,34 +2612,6 @@
 
 
 ---
-### 皇马因姆巴佩涉华言论被封杀 西甲主席：有信心年底前解决
-
-*2026-12-18 18:49｜8world*
-
-摘要：西甲主席特巴斯有信心，皇马在中国的电视转播风波可在今年底前找到解决方案。
-
-皇马赛事自10月以来未在中国电视台播出；争议源于姆巴佩称毛泽东为“独裁者”。
-
-皇马代表已赴香港会见中国企业和北京政府代表，消息人士称相关讨论令关系有所改善。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F1812soccer.jpeg%3Fitok%3DobDFHkLp&q=75"></div>
-
-西甲联盟主席特巴斯（Javier Tebas）。（图：路透社）
-
-西甲联盟主席特巴斯（Javier Tebas）有信心皇家马德里在中国的电视转播风波，能在今年底之前找到解决方案，皇马也正寻求修复因法国球星姆巴佩（Kylian Mbappe）涉及中国前领导人毛泽东的争议言论而引发的商业关系裂痕。路透社报道，这场风波导致皇马赛事自10月以来未在中国电视台播出。特巴斯星期四（17日）指出，事件带来的影响可能危及不止一家球会的财务状况。他在西甲联盟位于马德里的总部向记者说，皇马的问题仍有待解决，联盟将继续努力，为皇马寻找解决方案。
-
-据皇马及西甲联盟消息人士透露，皇马代表团早前前往香港，与中国企业及北京政府代表会面，西班牙媒体《马卡报》（Marca）率先报道了这项行程。消息人士说，除了商业谈判，双方会谈也集中讨论如何缓和姆巴佩称毛泽东为“独裁者“所引发的紧张关系，并指有关讨论已让双方关系有所改善。这场风波也对姆巴佩的商业合作造成影响。中国饮料企业东鹏饮料，以及乳制品企业蒙牛和妙可蓝多，先后宣布终止与姆巴佩的商业合作，皇马也受到牵连。此后，皇马持续在亚洲展开外交接触，相关会面范围从多哈延伸至中国。
-
-特巴斯说，目前仍有一家中国付费电视运营商转播不涉及皇马的西甲赛事。他也预计，西甲联赛很快就能恢复在中国中央电视台（CCTV）的转播。他说：“我相信西甲很快就能重返央视，央视每周播出两场比赛。”不过，特巴斯强调，皇马的转播问题仍须另外解决。他也指出，若中国方面停止播出其他西甲赛事，或不愿支付相应的转播权费用，西甲联赛旗下的各支球队都将受到影响。这场风波源于姆巴佩早前谈及一张、将他的脸合成在中国前领导人毛泽东肖像上的网络梗图，并形容毛泽东为“独裁者“，有关言论在中国引发广泛争议。
-
-標籤：姆巴佩、皇家马德里队、西甲、中国、停播
-
-
----
 ### 滨海湾跨年倒数2027 4场烟花秀点亮夜空
 
 *2027-01-01 08:31｜吴淑慧*
@@ -2811,6 +2883,96 @@
 梅妈膝下育有两子两女，分别为长子梅启明、次子梅德明、三女梅爱芳及幼女歌后梅艳芳。次子与两名女儿均先后不敌癌魔病逝。2000年，身为歌手兼演员的三女梅爱芳率先因子宫颈癌病逝；仅仅3年后，红遍华人圈的传奇巨星、四女梅艳芳同样不敌子宫颈癌摧残，在40岁黄金年华香消玉殒，震撼整个演艺圈；到了2015年，次子梅德明也因喉癌撒手人寰。
 
 標籤：梅艳芳、Anita Mui、梅覃美金、覃美金、Tam Mei Kam
+
+
+---
+### 阿拉木图：平易近人的雪山胜地
+
+*2027-01-01 15:09｜黄匡宁*
+
+摘要：阿拉木图紧邻天山山系，冬游不必长途奔波；从市区出发，不到1小时就能进入雪山、云杉林与溪谷景观区。
+
+Otkeldi Gorge是亲近雪山的轻松选择，步道平稳，约1小时可达山中温泉区，体验雪水冷池与地下温泉热池。
+
+Ayusai Gorge设施较完善，设有游客中心、餐饮、住宿和户外活动；冬季步道较湿滑，瀑布步程虽短，实际行走更费时。
+
+Shymbulak距市区约半小时，是中亚大型滑雪胜地之一；即使不滑雪，也可从Medeu搭缆车逐站登高，直上海拔3200m赏雪景。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_01.jpg%3Fitok%3D-asaeVhO&q=35"></div><p align="center"><em>Otkeldi Gorge步道入口（图：黄匡宁）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_02.jpg%3Fitok%3DDYDgotxz&q=55"></div><p align="center"><em>沿着步道慢慢进山（图：黄匡宁）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_03.jpg%3Fitok%3DkrziGRKC&q=20"></div><p align="center"><em>满山白雪映入眼帘（图：黄匡宁）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_04.jpg%3Fitok%3DtsVucOHt&q=40"></div><p align="center"><em>步道沿着山间溪流延伸，水声滔滔（图：黄匡宁）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_05.jpg%3Fitok%3Dg7Sc-7kh&q=40"></div><p align="center"><em>海拔1807m（图：黄匡宁）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_06.jpg%3Fitok%3D32FQxlq-&q=15"></div><p align="center"><em>几个小池分为冷水池和热水池（图：黄匡宁）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_07.jpg%3Fitok%3D4xG0qnIG&q=55"></div><p align="center"><em>山中温泉区（图：黄匡宁）</em></p>
+
+冬游哈萨克斯坦， 阿拉木图 周边堪称最平易近人的雪山胜地。想象中山高路远的天山山脉，就在城市边缘。阿拉木图坐落在伊犁阿拉套山脉（Ile-Alatau）的北麓，这列山脉属于天山山系，山势从城市附近一路向南延伸，形成森林、溪谷、瀑布与高山雪峰交织的自然景观。
+
+距离市区不到一小时车程，便能走进云杉林，沿着山间溪流健行，甚至体验天然温泉。若想欣赏更高处的雪山风光，还可前往Shymbulak滑雪场，从山脚换乘缆车逐步登高，海拔3200m的塔尔加尔山口，轻松可达。
+
+Otkeldi Gorge（也称 Alma-Arasan）位于阿拉木图西南面，属于伊犁阿拉套山脉（ile-Alatau）北坡，是伊犁阿拉套国家公园内颇受欢迎的自然景区。
+
+从市区往南驶向山区，窗外出现社区公园与豪宅区，沿途可见不少别墅、俱乐部、舞厅。进山并不偏远，也有公共巴士可以抵达。虽然当天是周末，游客却不多。对于想亲近天山，又不打算长途跋涉的旅人来说，这里可说是相当轻松方便的入口。
+
+进山不久，窗外便开始出现雪景。抵达步道入口，海拔标示为1730m。满山白雪映入眼帘，忍不住拿起相机不停拍摄。步道沿着山间溪流延伸，泉水从高处流下来，水声滔滔。沿途铺设了带有防滑纹路的路面，也设有阶梯，走起来并不费力。
+
+走了大约1小时，来到山中温泉区，海拔1807m。步道旁边可以沿着阶梯直接走入泉水，也设置了几个小池。冷水池引入山上的雪水，温水池则使用地下温泉水。当地人的玩法是走入天然泉水中泡了冰水，再跳进热池，体验冷热交替的刺激。平台上也有设置了几间小木屋，供游客淋浴和更衣，热气从池子和屋内袅袅升起，在冬日山谷里显得格外有气氛。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_08.jpg%3Fitok%3D4sHPoeqv&q=50"></div><p align="center"><em>Ayusai意思是熊谷（图：黄匡宁）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_13.jpg%3Fitok%3DPRt3F0s5&q=60"></div><p align="center"><em>家庭游客不想走步道，可以在游客中心附近走动（图：黄匡宁）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_09.jpg%3Fitok%3DW3p7p0Zf&q=55"></div><p align="center"><em>雪地滑梯（图：黄匡宁）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_10.jpg%3Fitok%3DuVuuYvV-&q=55"></div><p align="center"><em>射箭场（图：黄匡宁）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_11.jpg%3Fitok%3DTAzt7Dwp&q=75"></div><p align="center"><em>温馨茶馆与毡房（图：黄匡宁）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_12.jpg%3Fitok%3DxuwYUMkP&q=35"></div><p align="center"><em>小木屋住宿（图：黄匡宁）</em></p>
+
+离开Otkeldi，山中驱车40分钟，来到下一处山谷：Ayusai Gorge。位于阿拉木图南面的伊犁阿拉套山脉，是大阿拉木图峡谷内的一条支谷，属于伊犁阿拉套国家公园。
+
+Ayusai在哈萨克语中意为“熊谷”，与Otkeldi Gorge相比，设施更完善，有游客中心，结合餐饮、住宿与户外活动，是阿拉木图近郊颇具规模的山间休闲景区。
+
+根据介绍，从游客中心步行到瀑布约需20分钟，原以为是一段轻松的短途步道，没想到沿途边走边看边拍照，实际花费的时间远远超过预期。
+
+冬天的步道覆盖着冰雪，路面湿滑，部分路段设有扶手。眼看时间不多，想加快脚步赶到瀑布拍照，路面倾斜湿滑，始终是心有余而力不足。小心翼翼走了好一阵子，终于远远看见瀑布，冬日里水流不大，远看只是山谷间一小道白色水流。心里暗忖：早知如此，还不如留在游客中心悠闲走走。
+
+不想走步道，其实可以在游客中心附近逛逛。这里有餐厅、礼品店，也有滑梯、射箭等活动，还可以和老鹰合照。雪地上散落着一栋栋小木屋，作为住宿设施；度假村里也有温馨的小茶馆和传统哈萨克毡房。若有时间，在这里住上一晚，享受山间的雪景与宁静，应该是不错的体验。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_14.jpg%3Fitok%3DAbSop8Bx&q=75"></div><p align="center"><em>Shymbulak缆车站。（图：黄匡宁）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_15.jpg%3Fitok%3Dls51vwPp&q=75"></div><p align="center"><em>滑雪基地是滑雪者和观光客的据点。（图：黄匡宁）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_16.jpg%3Fitok%3Dj8-_kzbI&q=75"></div><p align="center"><em>露天咖啡座坐拥山景。（图：黄匡宁）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_18.jpg%3Fitok%3DFyZFab4v&q=75"></div><p align="center"><em>雪山中段，海拔2850m。（图：黄匡宁）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_17.jpg%3Fitok%3DhnDLxU8v&q=70"></div><p align="center"><em>观光客比滑雪者多。（图：黄匡宁）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_19.jpg%3Fitok%3DVDiaYZSZ&q=75"></div><p align="center"><em>换乘缆车继续往上。（图：黄匡宁）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_20.jpg%3Fitok%3DVaZ4c1iH&q=75"></div><p align="center"><em>山顶最高点。（图：黄匡宁）</em></p>
+
+来到阿拉木图，当然不能错过近郊的滑雪胜地 Shymbulak。原以为上山路途遥远，没想到从市区驱车约半小时，便来到山脚的Medeu缆车站。这里是前往Shymbulak的缆车起点，乘缆车便可一路登上山间滑雪度假区。
+
+Shymbulak是中亚规模最大的滑雪胜地之一，也是价格相对亲民的滑雪地点。不只是滑雪场，更是一个设施完善的山间度假区。山上设有酒店、餐厅、咖啡馆、滑雪学校和装备租赁店，滑雪者可以学习滑雪或单板滑雪，也可以租借装备，在不同难度的雪道上活动。
+
+从山脚乘坐缆车上山，第一程约20分钟，抵达滑雪基地Base Station，也是滑雪和观光的据点，可以看到餐馆、咖啡座、初级滑雪区、滑雪学校、滑雪缆车和各项配套设施。比起以前到过的其他滑雪场，这里现场滑雪的人不算多，反而有不少游客在周围走动、拍照，坐在露天咖啡座里晒太阳，享受雪景。
+
+即使不滑雪，也能购买缆车观光票，一程程乘坐缆车登高，欣赏天山山脉的雪景，最后抵达海拔约3200m的最高一站。不过，山顶的景色相对单调，现场也几乎没有滑雪者，看来还不是滑雪旺季。放眼望去，白茫茫一片，真干净。
+
+標籤：阿拉木图、哈萨克斯坦、Almaty、Kazakhstan、Otkeldi Gorge、Ayusai Gorge、Shymbulak
 
 
 ---
@@ -3673,66 +3835,6 @@ vibes这次受邀试吃，先说结论：如果你喜欢粤菜那种“镬气+�
 38, Jalan Eko Botani 3/6, Taman Eko Botani, 79100 Gelang Patah, Johor. 🕥 10.30am-9pm（星期一至五）、 10.30am-9pm（周末）
 
 標籤：烧腊、Eco Botanic、柔佛新山
-
-
----
-### 快闪新山Sutera巡店 杨明2026年收获满满
-
-*2026-12-24 11:05｜李宛纹*
-
-摘要：杨明近年积极经营餐饮事业，参与创办的丰六道烧腊铺从八打灵再也SS2起步，现已拓展至Sunway Pyramid、沙巴亚庇和新山，并以联营模式进驻Sutera潮六鲜鸡煲牛肉火锅。
-
-杨明因喜爱香港烧腊，加上长期往返马来西亚，决定把港式风味带入当地；品牌主打现烤脆皮、黑胡椒烧味，也重视辣椒酱、姜蓉和药材汤等细节。
-
-杨明坦言叉烧是最爱，也承载入行初期拍戏吃盒饭的回忆。回顾2026年，他完成《爱回家开心速递》《超时空男臣2》工作，并与庄思明结婚，事业爱情双丰收。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming1a.jpg%3Fitok%3Dt9M7ZWFM&q=75"></div><p align="center"><em>2026年事业爱情丰收，杨明形容这是相当开心、收获丰富的一年。（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming2.jpg%3Fitok%3DdN-v8j02&q=75"></div><p align="center"><em>杨明目前在演艺工作与餐饮事业之间两边奔波。（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming3.jpg%3Fitok%3D3FP_c7fw&q=75"></div><p align="center"><em>杨明12月22日快闪新山Sutera巡店！（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming4.jpg%3Fitok%3D7rTI5cgX&q=75"></div><p align="center"><em>杨明在店里跟粉丝顾客合照、聊天。（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming5.jpg%3Fitok%3D7wuLgSDA&q=75"></div><p align="center"><em>杨明最喜欢吃叉烧，还说是叉烧养大他的！（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming6.jpg%3Fitok%3DJ43emN_k&q=75"></div><p align="center"><em>黑胡椒烧鸭（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming7.jpg%3Fitok%3DUE1wlJQ6&q=75"></div><p align="center"><em>双拼（烧鸡/白斩鸡）（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming8.jpg%3Fitok%3DT4JbA9Qn&q=75"></div><p align="center"><em>黯然销魂叉烧（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming9.jpg%3Fitok%3DjOkD2CL7&q=70"></div><p align="center"><em>丰六道进驻Sutera潮六鲜鸡煲牛肉火锅，以联营模式扩展烧腊供应。（图：李宛纹）</em></p>
-
-香港艺人杨明除了活跃于演艺圈，近年来也积极发展餐饮事业。由他参与创办的丰六道烧腊铺从吉隆坡起步后逐步拓展版图，如今更将香港风味烧腊带到新山，进驻Sutera潮六鲜鸡煲牛肉火锅，以联营模式扩展烧腊供应。
-
-杨明于12月22日特别快闪新山巡店，与粉丝见面。谈起为什么会投资烧腊店，杨明告诉记者，早在20年前第一次来马来西亚就很喜欢这里，几乎每年都会来。后来认识了马来西亚籍太太庄思明，更经常陪伴太太回马来西亚探亲。本身就是烧腊爱好者的他，尤其钟情叉烧、烧鹅和烧鸭，也因此萌生了一个想法：为什么马来西亚没有一间像香港这样的烧腊店？在香港，几乎每条街都能找到烧腊店，于是他便与吉隆坡的朋友聊起开店的可能性。不过，杨明强调，既然要做，味道一定要达到香港的水准，尤其必须先找到好的烧腊师傅。
-
-丰六道于2026年8月从八打灵再也SS2起步，以现烤脆皮及黑胡椒风味烧味作为特色。开业后获得街坊邻居支持，甚至有人不惜开车数小时专程前来品尝，让他更有信心继续拓展。目前品牌已陆续进驻Sunway Pyramid、沙巴亚庇，并进一步来到新山，杨明希望未来在不同地方都能看到丰六道的身影。
-
-问杨明最喜欢哪一种烧腊，他毫不犹豫选择叉烧。他说：“我从小到大最喜欢吃叉烧，总之看到叉烧，不管多饱都要吃！”
-
-其实，这份对叉烧的喜爱还与他的演艺生涯有关。杨明透露，自己28年前从训练班入行，刚开始拍戏并不是每天都有工开，而在外景拍摄时，剧组通常会准备盒饭，其中最常见的就是叉烧拼鸡或拼烧肉。每次拿盒饭，他都会特别挑选有叉烧的那一份。他笑说：“可以说是烧腊饭养大我的！”
-
-对当时刚入行的他而言，能够拿到盒饭就代表当天有工作、有演出机会，因此烧腊饭也成为那段日子里一种特别的精神支柱。
-
-对于丰六道的出品，杨明表示目前还没有找到自己觉得“不好吃”的食物，因为团队一直在根据顾客反馈调整和改良。除了烧味本身，他也特别重视搭配的酱料与汤品。例如太太庄思明特别喜欢吃烧鸡，而店里有一款自行调配的辣椒酱，就是专门搭配烧鸡享用。另外，姜蓉也是坚持由香港师傅带过来的配方，因为他发现不少地方的姜蓉只有姜，却少了葱花的香气。至于店里看起来颜色有点像酱油的汤，杨明笑指，那其实不是酱油，而是以多种药材熬煮的汤品，灵感来自婆婆家里的传统煲汤方式，每天需要花上约4小时慢慢熬制。这些看似不起眼的细节，正是他希望保留的香港烧腊风味。
-
-除了经营烧腊店，丰六道也与我来也合作推出联名肉干及盆菜，其中比较特别的是大胆尝试推出黑胡椒烧鸭肉干，希望在传统年货中加入不一样的风味。至于盆菜，则象征着丰足与圆满，也承载着新年一家人团聚的美好寓意。
-
-回顾2026年，杨明形容这是相当开心、收获丰富的一年。演艺事业方面，他参与了长达3年的《爱回家开心速递》，并迎来圆满大结局，《超时空男臣2》则刚在两周前杀青。感情生活同样迎来重要里程碑，他与庄思明自2016年相恋，携手走过10年，于2026年8月在吉隆坡举行婚礼，并在12月初于香港正式完成法律登记注册。除了结婚，他还跨足餐饮业，香港的拍摄结束后，他便赶回来看店，目前在演艺工作与餐饮事业之间两边奔波。
-
-谈到2027年的愿望，杨明希望新一年能够过得更加丰富，最重要的是少一些不开心的事情。他笑说，自己其实不喜欢不开心，即使遇到不愉快的事情，也会很快忘记，可能是因为记性比较差。他也希望大家面对生活中的不开心时，都能够尽快调整心情，开开心心走下去。
-
-“我们要继续往前看，一定会有开心的事情等着我们。”
-
-📍 丰六道烧腊铺/潮六鲜鸡煲牛肉火锅 66, Jalan Sutera Tanjung 8/4, Taman Sutera Utama, 81300 Johor Bahru, Johor.
-
-標籤：丰六道、杨明
 
 
 ---

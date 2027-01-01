@@ -1778,7 +1778,7 @@ Lafowak階層成員 Mayaw（楊金財）：「這不是我們Lafowak階層的辛
 
 各地方政府近期陸續完成新一屆首長及議會交接，花蓮縣議會也完成新任議員就職與正副議長選舉，由林宗昆以24票當選議長，順利完成議會龍頭交接。不過，鳳林鎮長當選人蕭文龍因羈押禁見，無法出席25日的就職典禮，後續鎮政將暫由代理鎮長接手。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FnI5zl7goQoU%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nI5zl7goQoU/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 這次議會正副議長選舉，國民黨成功整合多數無黨籍議員，林宗昆、徐子芳分別以24票取得正副議長職務。卸任議長張峻也將議長印信交給林宗昆，完成新舊任交接。
 

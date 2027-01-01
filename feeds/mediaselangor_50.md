@@ -1,3 +1,103 @@
+### 阿米鲁丁：煤炭山WTE计划须通过环评 才决定是否推进
+
+*2027-01-01 07:53｜Norrasyidah Arshad*
+
+雪兰莪州政府将在全面审阅煤炭山废料转能源厂（WTE）计划的完整环境影响评估报告后，才决定是否批准有关发展项目。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/9a8f99784ea15509e95e14cbf7053de0.png?w=800&ssl=1&quality=75"></div><p align="center"><em>阿米鲁丁：煤炭山WTE计划须通过环评 才决定是否推进</em></p>
+
+（莎阿南1日讯）雪兰莪州政府将在全面审阅煤炭山废料转能源厂（WTE）计划的完整环境影响评估（EIA）报告后，才决定是否批准有关发展项目。
+
+雪州大臣拿督斯里阿米鲁丁指出，若环评报告结果正面，项目可按照既定程序推进，同时考虑其潜在效益，包括减少垃圾填埋场所需的土地面积。
+
+不过，他表示，州政府也将展开更全面的后续讨论，包括与 反对这项发展 计划的各方交流意见。
+
+他说，瓜拉雪兰莪而揽现有的废料转能源厂 运作经验显示 ，这项技术能够良好运作，并符合环境局（JAS）所制定的标准。
+
+“我们在而揽设有一座废料转能源厂，目前运作非常良好。事实上，所记录的排放数据甚至优于环境局规定及设定的限值。
+
+“而揽废料转能源厂的环境局监测系统数据也持续显示绿色水平，证明其运作表现优于既定标准。”
+
+阿米鲁丁今日在莎阿南Aneka Walk出席 一项活动 时，向媒体这么表示。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/419cde3d334cf69fa4fac593373139a0.jpg?w=800&ssl=1&quality=75"></div>
+
+他说，而揽废料转能源厂也有助减少垃圾填埋场的土地需求，让相关土地能够转作其他用途，包括住宅、房屋发展及农业活动。
+
+建议中的煤炭山废料转能源厂厂址位于万挠与煤炭山交界附近。虽然项目地理位置实际上属于拉旺，但附近住宅区也涵盖 轰埠 。
+
+这项计划由达鲁益山垃圾管理公司（KDEB Waste Management）与杨忠礼电力国际有限公司合作发展，地点靠近数个住宅区，包括公主湖城（Bandar Tasik Puteri）、公主城（Kota Puteri）及甘榜煤炭山（Kampung Batu Arang），距离拟议地点约1至5公里。
+
+据报道，该设施距离现有住宅约500至600公尺，附近也有11所学校。
+
+上周四，来自26个当地社区组织及51个民间社会组织的77个团体，呼吁雪州政府暂缓所有与该项目有关的批准程序。
+
+有关团体提出这项诉求，是希望等待吉隆坡高庭于2027年2月17日，就申请准许针对该项目环评报告批准展开司法检讨一事作出裁决。
+
+標籤：煤炭山、WTE
+
+
+---
+### AI成网络诈骗催化剂 生成钓鱼电邮仅需5分钟
+
+*2027-01-01 07:41｜Nurdini Rosliza*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/898949574a4316ddd6b867e272f72fe5.png?w=800&ssl=1&quality=75"></div><p align="center"><em>AI成网络诈骗催化剂 生成钓鱼电邮仅需5分钟</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/308a65cd42302a15aa4d8d1e1536c5c4.jpg?w=800&ssl=1&quality=75"></div>
+
+（莎阿南1日讯）人工智能（AI）技术让网络犯罪分子制作具有说服力的钓鱼电邮（Phishing）变得更加迅速，所需时间从过去的16小时大幅缩短至仅5分钟。
+
+资讯科技（IT）工程师米奥莫哈末指出，这项能力已通过国际商业机器公司（IBM）旗下X-Force Red前首席黑客专家卡鲁瑟斯（Stephanie Carruthers）的研究获得证实。
+
+他说，AI能够将网络攻击的准备过程数码化，让犯罪分子大幅缩短发动攻击前所需的准备时间。
+
+“单是在这方面，犯罪分子就能节省约两天时间，更快展开攻击。”
+
+他说，AI让诈骗分子能够更快速地制作诈骗内容，包括编写结构更完整、说服力更强的讯息，诱骗受害者提供个人资料。
+
+根据IBM于2025年公布的数据，13%的机构曾遭遇与AI模型或应用程式有关的干扰，另有8%的机构不确定所面对的干扰是否与这项技术有关。
+
+在受到AI相关问题影响的机构当中，97%没有设置访问权限管控；60%的事件导致数据遭到泄露或入侵，另有31%造成机构运作受干扰。
+
+此外，机构面对的网络攻击当中，有16%涉及利用AI进行钓鱼或身份冒充，包括通过深度伪造（Deepfake）技术实施诈骗。
+
+米奥莫哈末进一步指出，AI也让网络犯罪分子能够扩大攻击规模，包括借助ChatGPT及Claude等生成式人工智能工具执行网络攻击。
+
+他说，长期存在的系统安全漏洞及人为疏忽，仍是网络犯罪分子得以乘虚而入的主要因素之一，而AI则让他们能够更迅速地利用这些弱点。
+
+“AI确实是推动网络犯罪活动的其中一项催化因素，但目前仍缺乏足够证据，证明AI是全球黑客攻击案件增加的主要原因。”
+
+標籤：人工智能、钓鱼、诈骗
+
+
+---
+### 陆兆福感谢民众配合 Rapid KL跨年夜载客量增至163万人次
+
+*2027-01-01 07:19｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i0.wp.com/selangorkini.my/wp-content/uploads/2025/01/0babbbc8-dcef-4342-90b5-5ed107f5854f.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>陆兆福感谢民众配合 Rapid KL跨年夜载客量增至163万人次</em></p>
+
+（布城1日讯）吉隆坡快捷通（Rapid KL）在2026年12月31日跨年夜，通过铁路及巴士服务共录得163万人次乘客出行，较去年同期的150万人次增加。
+
+交通部长陆兆福指出，铁路服务共录得137万人次乘客出行，较去年同期的129万人次增加6.2%。
+
+巴士服务则录得26万3000人次乘客出行。
+
+他说，鉴于仍有大批乘客在需要交通服务返家，Rapid KL也将营运时间延长30分钟，从原定凌晨2时结束服务，延至凌晨2时30分。
+
+陆兆福今日发表文告时，感谢民众在跨年庆祝期间保持秩序及耐心。
+
+“我要感谢公众展现纪律与耐心。大家有序排队、遵守工作人员指示，并互相体谅，有助于保障所有人的安全。
+
+“我也特别感谢数千名Rapid Rail及Rapid KL员工，他们一直工作至凌晨，以确保列车及巴士服务持续运作。”
+
+他说，当许多人与家人及朋友一同迎接新年时，相关工作人员仍坚守岗位，在车站、列车及巴士内、营运控制中心和幕后各个岗位工作，确保所有乘客安全返家。
+
+標籤：Rapid KL、陆兆福、跨年
+
+
+---
 ### 2027年迈入新一年！民众须知15项新政策
 
 *2027-01-01 06:55｜Suhaila Shahrul Annuar*
@@ -16,11 +116,11 @@
 
 1. 雪州快乐生活补助金3.0（BINGKAS 3.0）弱势群体援助计划开放申请
 
-2027年1月4日上午10时起，通过SELANGKAH应用程序开放申请。
+2027年1月4日 上午10时起，通过SELANGKAH应用程序开放申请。
 
 符合资格的弱势人士，每人可连续12个月，每月获得150令吉援助。
 
-政府将向全国523万名学生发放每人200令吉的开学援助金（BAP）。
+政府将向全国523万名学生发放每人200令吉的 开学援助金 （BAP）。
 
 A组学校将于1月10日开始发放，B组学校则于1月11日发放。
 
@@ -32,13 +132,13 @@ A组学校将于1月10日开始发放，B组学校则于1月11日发放。
 
 4. 2027年慈悯基本援助金（SARA）
 
-2027年慈悯基本援助金将从1月起陆续发放。
+2027年慈悯基本援助金将从 1月起陆续发放 。
 
 符合资格者每月可获得50至250令吉援助，具体金额视慈悯援助金（STR）受惠类别及是否列入电子贫穷资料库（eKasih）而定。
 
 5. 推出平价医疗保险计划MediAsas
 
-政府计划于2027年1月推出国家基本医疗及健康保险与伊斯兰保险计划MediAsas，为民众提供价格可负担的医疗保障。
+政府计划于2027年1月推出国家基本医疗及健康保险与伊斯兰保险计划MediAsas，为民众提供价格 可负担的医疗保障 。
 
 有关计划将根据疾病诊断及治疗类别制定医院收费标准。
 
@@ -50,21 +150,21 @@ A组学校将于1月10日开始发放，B组学校则于1月11日发放。
 
 每年不超过9万6000令吉的长者护理服务费用，则可获得全额服务税豁免。
 
-从2027年1月1日起，女性公务员在整个服务期间可享有的全薪产假总天数，将从360天增加至490天。
+从2027年1月1日起，女性公务员在整个服务期间可享有的 全薪产假 总天数，将从360天增加至490天。
 
 8. Touch 'n Go电子钱包征收0.5%商家手续费
 
-从2027年1月1日起，TNG Digital私人有限公司将针对通过Touch 'n Go电子钱包完成的交易，向商家征收0.5%的商家折扣率（MDR）。
+从2027年1月1日起，TNG Digital私人有限公司将针对通过Touch 'n Go电子钱包完成的交易，向商家征收0.5%的 商家折扣率 （MDR）。
 
-政府将从2027年1月1日起，分阶段落实多层次年龄验证机制（MLAV），确保社交媒体用户符合最低16岁的年龄要求。
+政府将从2027年1月1日起，分阶段落实多层次年龄验证机制（MLAV），确保社交媒体用户符合 最低16岁 的年龄要求。
 
 涉及的平台包括YouTube、脸书（Facebook）、Instagram及TikTok。
 
-卫生部将从2027年1月1日起，禁止销售瓶装电子烟烟油，以遏制不法分子利用电子烟装置吸食毒品及其他违禁物质的风险。
+卫生部将从2027年1月1日起， 禁止销售 瓶装电子烟烟油，以遏制不法分子利用电子烟装置吸食毒品及其他违禁物质的风险。
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/fe0c094f0413d40acfa618686bbdf9a6.png?w=800&ssl=1&quality=75"></div>
 
-地方政府发展部（KPKT）将从2027年1月1日起，全面推行电子房屋买卖合约（eSPA）。
+地方政府发展部（KPKT）将从2027年1月1日起，全面推行 电子房屋买卖 合约（eSPA）。
 
 这项措施依据1966年房屋发展（管制与执照）法令（118法令）执行，推动房地产交易全面数码化。
 
@@ -84,11 +184,11 @@ A组学校将于1月10日开始发放，B组学校则于1月11日发放。
 
 14. 雇主须通过MYFutureJobs申报职位空缺
 
-从2027年1月2日起，符合相关法律规定的雇主，必须通过MYFutureJobs平台，向社会保险机构（PERKESO）申报职位空缺。
+从2027年1月2日起，符合相关法律规定的雇主，必须通过MYFutureJobs平台，向社会保险机构（PERKESO） 申报职位空缺 。
 
 从2027年1月1日起，只有已注册为中介，并获得陆路交通局（JPJ）批准的个人或公司代表，才可在全国陆路交通局办事处及分局代客户办理事务。
 
-这项措施旨在加强对代办中介活动的监管，确保相关服务更加透明及规范。
+这项措施旨在 加强对代办中介活动的监管 ，确保相关服务更加透明及规范。
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/f3f6761b082f39dc4af2f80908bd068c.webp?w=800&ssl=1&quality=75"></div>
 
@@ -100,11 +200,11 @@ A组学校将于1月10日开始发放，B组学校则于1月11日发放。
 
 为5000名雪州 送餐及送货员 提供每月100令吉或每年1200令吉的购物券，同时提供技能培训及科技知识课程。
 
-目标是让5万名雪州人民免费使用Gemini人工智能工具一年，并提供线上及实体培训课程。
+目标是让5万名雪州人民免费使用Gemini 人工智能工具一年 ，并提供线上及实体培训课程。
 
 4. 雪州营养早餐计划（NutriSel）
 
-计划于2027年4月启动，目标是为10万名学生提供免费餐食。
+计划于2027年4月启动，目标是为10万名学生 提供免费餐食 。
 
 5. 我的雪兰莪笔电（Laptop Kita Selangor）
 
@@ -118,7 +218,7 @@ A组学校将于1月10日开始发放，B组学校则于1月11日发放。
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/a41a97f543cb51c4e5ceb84aed592f2d.jpg?w=800&ssl=1&quality=75"></div>
 
-政府计划于2027年6月，将全国最低月薪从1700令吉调高至2000令吉，预计超过400万名员工受惠。
+政府计划于2027年6月，将全国最低月薪从1700令吉 调高至2000令吉 ，预计超过400万名员工受惠。
 
 政府将个人所得税减免额上限提高至1万2000令吉，并扩大可扣税项目，包括人工智能工具订阅费及子女补习费等。
 
@@ -180,7 +280,7 @@ A组学校将于1月10日开始发放，B组学校则于1月11日发放。
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/0b027c799855198a26522e81ab0469b1.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2Fcf228facfb5102f07c4a1a00a493f5a7.jpg&q=70"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/cf228facfb5102f07c4a1a00a493f5a7.jpg?w=800&ssl=1&quality=70"></div>
 
 （莎阿南1日讯）配合2027年新年庆祝活动，“我们的雪州嘉年华”（Karnival Kita Selangor 2027）从昨日开始一连举行4天，为民众带来适合全家参与的活动，包括宗教、健身、健康检查及美食体验。
 
@@ -194,7 +294,7 @@ A组学校将于1月10日开始发放，B组学校则于1月11日发放。
 
 阿米鲁丁今日为清晨5公里跑步活动主持开幕后，向媒体这么表示。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2F419cde3d334cf69fa4fac593373139a0.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/419cde3d334cf69fa4fac593373139a0.jpg?w=800&ssl=1&quality=75"></div>
 
 另一方面，歌手兼演员阿里夫沙达指出，通过这类活动迎接2027年新年，让年轻人有机会以积极且有益的方式展开新一年。
 
@@ -262,13 +362,13 @@ A组学校将于1月10日开始发放，B组学校则于1月11日发放。
 
 *2027-01-01 04:18｜Adam Azman*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F76de28fa5391def54088441087b6311e.jpg&q=75"></div><p align="center"><em>莎阿南地标钟楼迎新生 变身永续发展目标中心</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/76de28fa5391def54088441087b6311e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>莎阿南地标钟楼迎新生 变身永续发展目标中心</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F46af793f7ede33d7b6914899e573e373.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/46af793f7ede33d7b6914899e573e373.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd3306502b0feb9fa7b44484c4ac499a6.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/d3306502b0feb9fa7b44484c4ac499a6.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff5905212554d5aa4220193622155ec2c.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f5905212554d5aa4220193622155ec2c.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南1日讯）拥有逾40年历史的莎阿南地标建筑钟楼（Menara Jam）即将迎来新面貌！
 
@@ -282,7 +382,7 @@ A组学校将于1月10日开始发放，B组学校则于1月11日发放。
 
 她是于上个月在莎阿南市政厅会展中心举行的雪兰莪地方政府大会上致词时，如是指出。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2f852aaca41f6e497ad83b5b9c46a5c1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2f852aaca41f6e497ad83b5b9c46a5c1.jpg?w=800&ssl=1&quality=75"></div>
 
 阿妮扎透露，目前改造工程已完成约95%，若工程顺利竣工，预计可于2027年2月正式开放。
 
@@ -296,7 +396,7 @@ A组学校将于1月10日开始发放，B组学校则于1月11日发放。
 
 她强调，实现永续发展目标不能单靠地方政府努力，更需要社区居民积极参与及配合。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F10%2F380bd4fefba92c9203ad5c6c1655680b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/10/380bd4fefba92c9203ad5c6c1655680b.jpg?w=800&ssl=1&quality=75"></div>
 
 阿妮扎指出，设立永续发展目标中心，也是莎阿南市政厅推动永续发展理念走入社区的重要举措之一。
 
@@ -318,7 +418,7 @@ A组学校将于1月10日开始发放，B组学校则于1月11日发放。
 
 *2027-01-01 03:57｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F7c3a60642e4c4729a10a2661d19b9f79.jpg&q=75"></div><p align="center"><em>阿米鲁丁感谢雪州人民支持 强调发展成果须转化民生福祉</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/7c3a60642e4c4729a10a2661d19b9f79.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>阿米鲁丁感谢雪州人民支持 强调发展成果须转化民生福祉</em></p>
 
 （莎阿南1日讯）雪兰莪州务大臣拿督斯里阿米鲁丁指出，尽管2026年国际局势动荡，霍尔木兹海峡危机推高全球油价，相关影响也波及雪州，但州政府仍持续推动经济发展，并加强人民福利保障。
 
@@ -352,11 +452,11 @@ A组学校将于1月10日开始发放，B组学校则于1月11日发放。
 
 *2027-01-01 03:39｜Norrasyidah Arshad*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2F419cde3d334cf69fa4fac593373139a0.jpg&q=75"></div><p align="center"><em>安华已呈雪州新大臣人选 阿米鲁丁：待苏丹御准</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/419cde3d334cf69fa4fac593373139a0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>安华已呈雪州新大臣人选 阿米鲁丁：待苏丹御准</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2Fcf228facfb5102f07c4a1a00a493f5a7.jpg&q=70"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/cf228facfb5102f07c4a1a00a493f5a7.jpg?w=800&ssl=1&quality=70"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2F63f1e07291ba6bce18e13e494a35ca7a.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/63f1e07291ba6bce18e13e494a35ca7a.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南1日讯）首相拿督斯里安华已向雪兰莪州苏丹沙拉夫丁提呈新任雪州大臣人选，等待殿下御准。
 
@@ -394,7 +494,7 @@ A组学校将于1月10日开始发放，B组学校则于1月11日发放。
 
 大马反贪污委员会（反贪会）再逮捕2名大马皇家空军（TUDM）军官，调查涉及滥用军事资产协助走私的案件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F91be2a19aa2eb5497ab68771339765b3.jpg&q=75"></div><p align="center"><em>反贪会再逮捕2名空军军官 涉嫌收贿协助走私毒品</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/91be2a19aa2eb5497ab68771339765b3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>反贪会再逮捕2名空军军官 涉嫌收贿协助走私毒品</em></p>
 
 （莎阿南31日讯）大马反贪污委员会（反贪会）再逮捕2名大马皇家空军（TUDM）军官，调查涉及协助走私的案件。
 
@@ -418,7 +518,7 @@ A组学校将于1月10日开始发放，B组学校则于1月11日发放。
 
 *2027-01-01 02:57｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2Fb4cc1d52d5cd00af32b0bac12e841ca0.jpg&q=75"></div><p align="center"><em>豪华车跨区更新路税省钱 陆交局起即日起罚款5倍</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/b4cc1d52d5cd00af32b0bac12e841ca0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>豪华车跨区更新路税省钱 陆交局起即日起罚款5倍</em></p>
 
 （吉隆坡1日讯）大马陆路交通局（JPJ）从今日起，对被发现跨区更新路税的豪华车车主，开出相等于实际路税价格5倍的罚款。
 
@@ -726,198 +826,6 @@ NINE应用程式可通过谷歌Play Store、华为AppGallery及Apple App Store�
 
 
 ---
-### 雪州2026年财政收入超标 投资表现强·助攻经济增长
-
-*2027-01-01 00:22｜Yasmin Ramlan*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fc3500825183d3c04f974b0911755dd93.jpg&q=75"></div><p align="center"><em>雪州2026年财政收入超标 投资表现强·助攻经济增长</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F4d57303c5a51acaa212fe7c07b191d34.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F095ff35277722adc3b5882add0afeade.jpg&q=75"></div>
-
-（莎阿南1日讯）雪兰莪州的经济表现截至今年底亮眼，不仅财政收入超越既定目标、投资势头持续强劲，更通过总额达33亿令吉的2027年财政预算案，为下一阶段的经济扩张做好准备。
-
-随着投资者信心不断增强，加上雪州持续扩大在数码基础设施、半导体制造业及国际贸易领域的布局，进一步巩固其作为马来西亚经济增长主要引擎的地位。
-
-雪州大臣拿督斯里阿米鲁丁曾指出，2026年的其中一项重要里程碑，是州政府的财政收入超越全年28亿令吉的目标，截至11月11日已达29亿5700万令吉。
-
-其中，税收收入达7亿6730万令吉，非税收收入为19亿1200万令吉，非收入性款项则达2亿7734万令吉。
-
-雪州也录得4亿2240万令吉的财政盈余，储备金亦增至51亿2100万令吉，反映雪州拥有稳健的财政状况及审慎的财务管理。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F24985295ccda19db432a00a07afaba59.jpg&q=75"></div>
-
-此外，雪州2026年对 国家国内生产总值 （GDP）的贡献预计将达到4890亿令吉，高于2025年的4601亿令吉；雪州在2025年占全国GDP的26.5%。
-
-强劲的财政表现，为雪州在涵盖2026年至2030年的第二雪州计划（RS-2）下推动下一阶段发展奠定稳固基础。
-
-此外，雪州继续保持全国主要投资目的地之一的地位，2026年上半年共吸引700亿令吉的获批投资额，涉及835项计划，较2025年同期的348亿令吉增加超过一倍。
-
-这项亮眼表现使雪州超越柔佛及吉隆坡，部分原因在于投资者对高附加值服务业及数码产业的兴趣日益浓厚，包括数据分析、云端运算、网络安全、金融科技及物联网（IoT）等领域。
-
-与此同时，半导体、 航空航天 、先进制造业及移动出行领域，也继续被列为雪州的战略投资重点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F8abc248a39ac2cc8aa74af6a38726c1e.jpg&q=75"></div>
-
-雪州之所以取得亮眼表现，部分归功于投资者对高附加值服务业及数码产业的兴趣日益浓厚，包括数据分析、云端运算、网络安全、金融科技及物联网（IoT）等领域。
-
-其中，数据中心已成为推动 投资增长的主要动力之一 ，反映雪州在支持数码经济发展，以及满足区域市场对云端运算和人工智能（AI）基础设施需求方面，扮演着愈发重要的角色。
-
-截至2026年7月，雪州共有10项数据中心计划获得联邦政府数据中心特别工作组批准，属于全国 27项获批计划 的一部分，而这些计划的总投资额预计达2259亿7000万令吉。
-
-除了积极吸引投资，雪州也致力于推动获批投资计划落实为实际经济活动，并取得进展。
-
-根据大马投资发展局（MIDA）的数据，2021年至2026年6月期间，雪州获批的制造业投资计划中，近88%已进入落实阶段。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F101039f2dc430547164b9c9dcfc58ca3.jpg&q=75"></div>
-
-雪州 积极拓展国际商业网络 的努力，也体现在2026年10月14日至17日于吉隆坡会议中心（KLCC）举行的 第10届雪州国际商务峰会 （SIBS）上。
-
-这场为期4天的活动创造了99亿6000万令吉的潜在交易额，比原定 80亿令吉的目标 高出近25%。
-
-该峰会共吸引4万5874名贸易及公众访客，以及366家参展商参与，并设有524个展位，同时吸引来自47个国家及地区的代表参与。
-
-这场峰会也为企业、投资者及业界人士提供平台，让他们探索工业发展、区域贸易、数码科技、医疗保健及新兴产业等领域的合作机会。
-
-雪州也首次通过国际商业峰会@东盟系列（SIBS@ASEAN），将SIBS带往印尼万隆，进一步 扩大区域市场布局 ，以加强贸易联系、促进商业合作，并开拓更广泛的东盟投资机会。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fae0eee18e664ea726fbecf35b9f2fd03.jpg&q=75"></div>
-
-2026年期间，雪州领导层也前往多个国家展开贸易访问，包括美国、法国、新加坡及印尼，以扩大雪州的国际商业网络、探索新的投资机会，并加强与主要市场的贸易关系。
-
-此外，雪州也持续巩固其作为大马国际贸易主要参与者的地位，在全国各州的出口及贸易表现方面始终名列前茅。
-
-另一方面，雪州政府于2026年11月13日提呈 总额达33亿令吉 的2027年财政预算案，展现雪州在维持经济增长的同时，兼顾发展及人民福祉等优先事项的决心。
-
-雪州预计2027年的财政收入将达到28亿5000万令吉，其中土地用途转换税（premium）预计贡献11亿1200万令吉，其次是地税，预计达6亿5382万令吉。
-
-作为第二雪州计划下的首份财政预算案，2027年预算案列出五大施政重点，分别是气候韧性与基础设施、人民福祉、人工智能（AI）与经济发展、教育与人才发展，以及公共服务交付。
-
-雪州放眼于2030年实现 6000亿令吉的经济产值 、累计3300亿令吉的获批投资额，以及平均每年6.1%的经济增长率。
-
-为实现上述目标，雪州将着重强化关键领域，包括电气与电子业（E&E）、航空航天、汽车制造业、数码经济及创意产业，同时创造更多高收入就业机会，并为本地企业开拓更多商机。
-
-標籤：RS-2、投资表现、雪州大臣、阿米鲁丁、2027年雪州财政预算案
-
-
----
-### 雪州狂扫194金创历史双冠王！ 2026马运会及马残运会称霸
-
-*2026-12-31 11:58｜FUAD HADINATA YAACOB*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F97b74cc818b705d98f9e314fcc9bbabd.jpg&q=75"></div><p align="center"><em>雪州狂扫194金创历史双冠王！ 2026马运会及马残运会称霸</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F3475929fb3949222881a8c0d7bf5b7e0.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F50ceb0b09b11d9d8ae6f80cb0ede10a6.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2Feeb0de9f51613c8e22afbaac397fefd0.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F2b5f46ac62859eac3af1b06cd0e70193.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F78f3e2112598c1928aada8931ad5d7a8.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F9dcf44fe9b81fd336a434d4a585c4145.png&q=75"></div><p align="center"><em>Sukma 2026</em></p>
-
-（莎阿南1日讯）雪兰莪州在2026年马来西亚运动会（SUKMA）及马来西亚残疾人运动会（Para SUKMA）创下历史，首次在同一届赛事中，双双夺得全场总冠军，写下雪州体育发展新里程碑！
-
-这项成就意义非凡，不仅让雪州结束长达10年的大马运动会冠军荒，更在全球经济充满挑战的情况下，成功肩负东道主重任，圆满举办两项全国体育盛会。
-
-从一度建议展延赛事，到最终以超越目标的金牌成绩称霸赛场，雪州在2026年交出亮眼成绩单。
-
-2024年7月18日，马运会最高委员会正式确认，由雪州承办2026年马运会。这也是雪州继1998年后，时隔28年再次成为东道主。
-
-第22届马运会于2026年8月15日至24日举行，而马残运会则于9月5日至10日举行。
-
-本届赛事的一大特色，是将开幕典礼移师莎阿南独立广场，以开放式形式举行，让民众也能参与盛会，共同感受体育赛事的热闹气氛。
-
-大马运动会闭幕典礼则在莎阿南第14区Aneka Walk举行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F5d04cca9930ad5220cd29c88c3d0f629.jpg&q=75"></div>
-
-2026年4月20日，雪州苏丹沙拉夫丁殿下鉴于西亚危机、当前经济形势及高昂的办赛成本，曾建议展延大马运动会。
-
-不过，殿下于4月23日接见首相拿督斯里安华后，御准赛事继续举行，但强调必须秉持审慎及节俭原则。
-
-有关决定也考虑到国内年轻运动员的发展需求，让他们有机会参与更高水平的竞技赛事。
-
-为此，主办方落实多项节省开销措施，包括：
-
-善用现有体育设施，不兴建新的体育基础设施。
-
-各州代表团自行安排住宿，主办方则为每名运动员提供每日100令吉住宿补贴。
-
-办赛预算从2亿5000万令吉减至1亿3700万令吉
-
-雪州青年及体育行政议员纳兹旺于11月17日在州议会指出，两项赛事的整体办赛预算，已从最初估计的2亿50​​00万令吉，削减至1亿3696万令吉。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F5520655369dc8348f7c99c6e7e684aff.jpg&q=75"></div>
-
-5197万令吉：用于马运会及残马运会秘书处的管理与运作。
-
-4804万令吉：用于体育基础设施及场馆的维修和提升工程。
-
-雪州政府没有兴建新的体育中心，而是着重提升现有设施，包括 雪州水上运动中心 、梳邦射击场及武吉丁宜篮球馆。
-
-不过，上述提升工程费用，并不包括地方政府、其他机构及私人界所承担的工程开销。
-
-2026年马运会共设37个运动项目，吸引来自15支代表团的逾1万3000名运动员及官员参与，包括汶莱代表团。
-
-根据11月提呈雪州议会的报告，本届赛事共使用53个比赛场地，分布于雪州9个县，以及森美兰州汝来的国家脚车馆。
-
-此外，约1万名志愿者也参与赛事筹办工作，为运动会顺利举行贡献力量。
-
-比赛场地遍布雪州各县，不仅让更多民众有机会近距离观赏全国级体育赛事，也让各地体育设施获得展示机会，为未来承办其他赛事奠定基础。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F102dc5071e6f4b6bf2d68835ccd414db.jpg&q=75"></div>
-
-雪州代表团在本届大马运动会表现出色，原定目标为80枚金牌，最终却一举摘下101金，超额完成目标，并第10次荣膺全场总冠军。
-
-这也是雪州继2016年后，时隔10年再次登上马运会冠军宝座。
-
-雪州残运会代表团同样传来捷报，原定争取60枚金牌，最终勇夺93金，首次成为马残运会全场总冠军。
-
-两项赛事合计，雪州共夺得194枚金牌，奖牌总数高达445枚，首次在同一届赛事中包办两项总冠军，创下历史纪录。
-
-游泳项目是雪州代表团的重要夺金来源之一。
-
-在马运动会中，雪州水上运动队共斩获23金、11银及15铜，成为主要奖牌贡献队伍之一。
-
-其中，年轻泳将 陈彦晴 （Shannon Tan Yang-Qing）表现抢眼，个人独得8枚金牌，并刷新赛会纪录，成为赛事焦点人物。
-
-残运会方面，雪州游泳队同样表现强势，共摘下34金、6银及20铜。
-
-残疾泳将莫哈末沙夫万凭着6金1铜的佳绩，以及打破两项全国纪录的表现，获选为最佳男子残疾运动员。
-
-另一名泳将阿丽莎阿丽安娜也成功夺金，并刷新全国纪录，为雪州增添荣耀。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fc9d6136b0400bc72387bde02aeb381e0.jpg&q=75"></div>
-
-雪州代表团缔造历史性佳绩，也获得雪州苏丹沙拉夫丁殿下及雪州苏丹后东姑诺阿希金祝贺。
-
-殿下赞扬两支代表团的出色表现 ，同时勉励运动员继续提升竞技水平，争取在全国及国际舞台取得更辉煌的成就。
-
-为表扬运动员及幕后功臣，雪州政府拨出约640万令吉奖励金，惠及夺牌运动员、团队管理人员及相关体育总会。
-
-其中，大马运动会奖励金达404万令吉，残运会奖励金则为235万令吉。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F86071ae8eb277b8186f7c12955869920.png&q=75"></div><p align="center"><em>Lightbox image 4</em></p>
-
-随着雪州在主场取得历史性双冠，州政府已将目光投向2028年在吉兰丹举行的马运会，积极部署卫冕之路。
-
-雪州计划于2027年举办雪州体育锦标赛（SUKSES），通过全州9个县的参与，发掘更多具有潜力的年轻运动员。
-
-同时，雪州体育理事会也成立专责单位，统筹残疾运动员的发展工作，包括发掘新秀及规划训练计划。
-
-州政府也正研究改善训练中心设施、提升教练水平，以及加强体育总会的管理，特别是针对2026年赛事中奖牌贡献较少的运动项目，寻求提升表现的方法。
-
-对雪州而言，接下来的挑战已不只是捍卫两项总冠军荣誉，更重要的是持续培养体育人才，确保2026年缔造的辉煌成绩，能够在未来的客场赛事中延续。
-
-標籤：Sukma 2026、马运会、总冠军
-
-
----
 ### 李霖泰：2027年应以安全为先 提升人民生活素质
 
 *2026-12-31 11:21｜雪兰莪媒体团队*
@@ -1158,55 +1066,195 @@ NINE应用程式可通过谷歌Play Store、华为AppGallery及Apple App Store�
 
 
 ---
-### 房地部拨6600万提升路灯 加强全国道路照明与城市安全
+### 雪州2026年财政收入超标 投资表现强·助攻经济增长
 
-*2026-12-31 08:26｜马新社*
+*2027-01-01 00:22｜Yasmin Ramlan*
 
-房屋及地方政府部今年发放6600万令吉拨款，安装4500个新太阳能LED路灯柱，并维修提升约1万盏LED路灯，加强全国道路照明与城市安全。
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/c3500825183d3c04f974b0911755dd93.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州2026年财政收入超标 投资表现强·助攻经济增长</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fae91a3efc025c1cd2da90e256353cef6.png&q=75"></div><p align="center"><em>房地部拨6600万提升路灯 加强全国道路照明与城市安全</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/4d57303c5a51acaa212fe7c07b191d34.jpg?w=800&ssl=1&quality=75"></div>
 
-（莎阿南31日讯）房屋及地方政府部今年发放6600万令吉拨款，通过安装新的发光二极管（LED）路灯，以及维修和提升现有路灯，加强全国道路照明。
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/095ff35277722adc3b5882add0afeade.jpg?w=800&ssl=1&quality=75"></div>
 
-房地部今天发文告说，其中3600万令吉用于安装4500个新的太阳能LED路灯柱，另外3000万令吉则用于维修、更换及提升约1万盏LED路灯，包括替换老旧的钠蒸气灯。
+（莎阿南1日讯）雪兰莪州的经济表现截至今年底亮眼，不仅财政收入超越既定目标、投资势头持续强劲，更通过总额达33亿令吉的2027年财政预算案，为下一阶段的经济扩张做好准备。
 
-“使用太阳能LED路灯可助地方政府节省电费，支持可持续发展目标（SDG），以及降低因电缆失窃及损坏而导致路灯故障的风险。”
+随着投资者信心不断增强，加上雪州持续扩大在数码基础设施、半导体制造业及国际贸易领域的布局，进一步巩固其作为马来西亚经济增长主要引擎的地位。
 
-“所提供的路灯也符合工程局电气材料批准清单（EMAL）的标准，即须提供5年保修。”
+雪州大臣拿督斯里阿米鲁丁曾指出，2026年的其中一项重要里程碑，是州政府的财政收入超越全年28亿令吉的目标，截至11月11日已达29亿5700万令吉。
 
-文告说，除了加强道路照明，房地部也着重提升城市安全。为此，通过城市与乡村规划局（PLANMalaysia）推行的安全城市计划今年获得1000万令吉拨款，涵盖21个地方政府管辖之下的35个罪案高风险区。
+其中，税收收入达7亿6730万令吉，非税收收入为19亿1200万令吉，非收入性款项则达2亿7734万令吉。
 
-它指出，该计划提供1822个安全基础设施，包括1280支道路防护柱、259盏灯、185个闭路电视、53个安全告示牌、25面安全反光镜，以及4支智能警报柱。
+雪州也录得4亿2240万令吉的财政盈余，储备金亦增至51亿2100万令吉，反映雪州拥有稳健的财政状况及审慎的财务管理。
 
-它也提到，于1月2日在吉隆坡柏威年广场前举行的“I LITE U 2.0”活动，也将展现加强照明及推动城市创新的努力。
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/24985295ccda19db432a00a07afaba59.jpg?w=800&ssl=1&quality=75"></div>
 
-標籤：房地部、路灯、太阳能、LED街灯
+此外，雪州2026年对 国家国内生产总值 （GDP）的贡献预计将达到4890亿令吉，高于2025年的4601亿令吉；雪州在2025年占全国GDP的26.5%。
+
+强劲的财政表现，为雪州在涵盖2026年至2030年的第二雪州计划（RS-2）下推动下一阶段发展奠定稳固基础。
+
+此外，雪州继续保持全国主要投资目的地之一的地位，2026年上半年共吸引700亿令吉的获批投资额，涉及835项计划，较2025年同期的348亿令吉增加超过一倍。
+
+这项亮眼表现使雪州超越柔佛及吉隆坡，部分原因在于投资者对高附加值服务业及数码产业的兴趣日益浓厚，包括数据分析、云端运算、网络安全、金融科技及物联网（IoT）等领域。
+
+与此同时，半导体、 航空航天 、先进制造业及移动出行领域，也继续被列为雪州的战略投资重点。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/8abc248a39ac2cc8aa74af6a38726c1e.jpg?w=800&ssl=1&quality=75"></div>
+
+雪州之所以取得亮眼表现，部分归功于投资者对高附加值服务业及数码产业的兴趣日益浓厚，包括数据分析、云端运算、网络安全、金融科技及物联网（IoT）等领域。
+
+其中，数据中心已成为推动 投资增长的主要动力之一 ，反映雪州在支持数码经济发展，以及满足区域市场对云端运算和人工智能（AI）基础设施需求方面，扮演着愈发重要的角色。
+
+截至2026年7月，雪州共有10项数据中心计划获得联邦政府数据中心特别工作组批准，属于全国 27项获批计划 的一部分，而这些计划的总投资额预计达2259亿7000万令吉。
+
+除了积极吸引投资，雪州也致力于推动获批投资计划落实为实际经济活动，并取得进展。
+
+根据大马投资发展局（MIDA）的数据，2021年至2026年6月期间，雪州获批的制造业投资计划中，近88%已进入落实阶段。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/101039f2dc430547164b9c9dcfc58ca3.jpg?w=800&ssl=1&quality=75"></div>
+
+雪州 积极拓展国际商业网络 的努力，也体现在2026年10月14日至17日于吉隆坡会议中心（KLCC）举行的 第10届雪州国际商务峰会 （SIBS）上。
+
+这场为期4天的活动创造了99亿6000万令吉的潜在交易额，比原定 80亿令吉的目标 高出近25%。
+
+该峰会共吸引4万5874名贸易及公众访客，以及366家参展商参与，并设有524个展位，同时吸引来自47个国家及地区的代表参与。
+
+这场峰会也为企业、投资者及业界人士提供平台，让他们探索工业发展、区域贸易、数码科技、医疗保健及新兴产业等领域的合作机会。
+
+雪州也首次通过国际商业峰会@东盟系列（SIBS@ASEAN），将SIBS带往印尼万隆，进一步 扩大区域市场布局 ，以加强贸易联系、促进商业合作，并开拓更广泛的东盟投资机会。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/ae0eee18e664ea726fbecf35b9f2fd03.jpg?w=800&ssl=1&quality=75"></div>
+
+2026年期间，雪州领导层也前往多个国家展开贸易访问，包括美国、法国、新加坡及印尼，以扩大雪州的国际商业网络、探索新的投资机会，并加强与主要市场的贸易关系。
+
+此外，雪州也持续巩固其作为大马国际贸易主要参与者的地位，在全国各州的出口及贸易表现方面始终名列前茅。
+
+另一方面，雪州政府于2026年11月13日提呈 总额达33亿令吉 的2027年财政预算案，展现雪州在维持经济增长的同时，兼顾发展及人民福祉等优先事项的决心。
+
+雪州预计2027年的财政收入将达到28亿5000万令吉，其中土地用途转换税（premium）预计贡献11亿1200万令吉，其次是地税，预计达6亿5382万令吉。
+
+作为第二雪州计划下的首份财政预算案，2027年预算案列出五大施政重点，分别是气候韧性与基础设施、人民福祉、人工智能（AI）与经济发展、教育与人才发展，以及公共服务交付。
+
+雪州放眼于2030年实现 6000亿令吉的经济产值 、累计3300亿令吉的获批投资额，以及平均每年6.1%的经济增长率。
+
+为实现上述目标，雪州将着重强化关键领域，包括电气与电子业（E&E）、航空航天、汽车制造业、数码经济及创意产业，同时创造更多高收入就业机会，并为本地企业开拓更多商机。
+
+標籤：RS-2、投资表现、雪州大臣、阿米鲁丁、2027年雪州财政预算案
 
 
 ---
-### 22岁男子认3项强奸亲妹罪 最高可判监90年鞭刑
+### 雪州狂扫194金创历史双冠王！ 2026马运会及马残运会称霸
 
-*2026-12-31 08:16｜雪兰莪媒体团队*
+*2026-12-31 11:58｜FUAD HADINATA YAACOB*
 
-22岁男子在爱极乐地庭承认3项强奸亲妹控状，最高可监90年及鞭刑；法庭不准保释，明年2月1日下判。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F97b74cc818b705d98f9e314fcc9bbabd.jpg&q=75"></div><p align="center"><em>雪州狂扫194金创历史双冠王！ 2026马运会及马残运会称霸</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F525eec751a64717272aed93fe925d6d3.png&q=75"></div><p align="center"><em>22岁男子认3项强奸亲妹罪 最高可判监90年鞭刑</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F3475929fb3949222881a8c0d7bf5b7e0.jpg&q=75"></div>
 
-（马六甲31日讯）一名22岁男子今日在爱极乐地庭承认3项强奸亲生妹妹的控状。若3项罪名皆成立，他最高可面对共90年监禁及鞭刑。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F50ceb0b09b11d9d8ae6f80cb0ede10a6.jpg&q=75"></div>
 
-被告今日在法官莫哈末卡米尔面前听取所有控状后，当庭认罪。不过，由于控方仍需提交完整案情，法庭将案件展延至明年2月1日判决。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2Feeb0de9f51613c8e22afbaac397fefd0.jpg&q=75"></div>
 
-据《大都会日报》报道，首项控状指被告于2025年5月，在吉里望潜艇博物馆附近草地，强奸当时只有16岁的受害者。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F2b5f46ac62859eac3af1b06cd0e70193.jpg&q=75"></div>
 
-被告也被控于去年8月及今年12月11日，在两人位于武吉南眉的住家内，另外两度强奸同一名受害者。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F78f3e2112598c1928aada8931ad5d7a8.jpg&q=75"></div>
 
-上述3项控状皆援引刑事法典第376(3)条文。根据该条文，每项罪名一旦成立，可被判8年至30年监禁，并至少鞭打10下。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F9dcf44fe9b81fd336a434d4a585c4145.png&q=75"></div><p align="center"><em>Sukma 2026</em></p>
 
-主控官莫哈末凯尤副检察司考虑到被告与受害者仍同住一屋檐下，加上担心类似事件重演，因此不建议批准被告保释。
+（莎阿南1日讯）雪兰莪州在2026年马来西亚运动会（SUKMA）及马来西亚残疾人运动会（Para SUKMA）创下历史，首次在同一届赛事中，双双夺得全场总冠军，写下雪州体育发展新里程碑！
 
-被告获准求情后表示不打算申请保释。法庭随后裁定，被告不准保释候审。
+这项成就意义非凡，不仅让雪州结束长达10年的大马运动会冠军荒，更在全球经济充满挑战的情况下，成功肩负东道主重任，圆满举办两项全国体育盛会。
 
-標籤：强奸案、哥哥、鞭刑
+从一度建议展延赛事，到最终以超越目标的金牌成绩称霸赛场，雪州在2026年交出亮眼成绩单。
+
+2024年7月18日，马运会最高委员会正式确认，由雪州承办2026年马运会。这也是雪州继1998年后，时隔28年再次成为东道主。
+
+第22届马运会于2026年8月15日至24日举行，而马残运会则于9月5日至10日举行。
+
+本届赛事的一大特色，是将开幕典礼移师莎阿南独立广场，以开放式形式举行，让民众也能参与盛会，共同感受体育赛事的热闹气氛。
+
+大马运动会闭幕典礼则在莎阿南第14区Aneka Walk举行。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F5d04cca9930ad5220cd29c88c3d0f629.jpg&q=75"></div>
+
+2026年4月20日，雪州苏丹沙拉夫丁殿下鉴于西亚危机、当前经济形势及高昂的办赛成本，曾建议展延大马运动会。
+
+不过，殿下于4月23日接见首相拿督斯里安华后，御准赛事继续举行，但强调必须秉持审慎及节俭原则。
+
+有关决定也考虑到国内年轻运动员的发展需求，让他们有机会参与更高水平的竞技赛事。
+
+为此，主办方落实多项节省开销措施，包括：
+
+善用现有体育设施，不兴建新的体育基础设施。
+
+各州代表团自行安排住宿，主办方则为每名运动员提供每日100令吉住宿补贴。
+
+办赛预算从2亿5000万令吉减至1亿3700万令吉
+
+雪州青年及体育行政议员纳兹旺于11月17日在州议会指出，两项赛事的整体办赛预算，已从最初估计的2亿50​​00万令吉，削减至1亿3696万令吉。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F5520655369dc8348f7c99c6e7e684aff.jpg&q=75"></div>
+
+5197万令吉：用于马运会及残马运会秘书处的管理与运作。
+
+4804万令吉：用于体育基础设施及场馆的维修和提升工程。
+
+雪州政府没有兴建新的体育中心，而是着重提升现有设施，包括 雪州水上运动中心 、梳邦射击场及武吉丁宜篮球馆。
+
+不过，上述提升工程费用，并不包括地方政府、其他机构及私人界所承担的工程开销。
+
+2026年马运会共设37个运动项目，吸引来自15支代表团的逾1万3000名运动员及官员参与，包括汶莱代表团。
+
+根据11月提呈雪州议会的报告，本届赛事共使用53个比赛场地，分布于雪州9个县，以及森美兰州汝来的国家脚车馆。
+
+此外，约1万名志愿者也参与赛事筹办工作，为运动会顺利举行贡献力量。
+
+比赛场地遍布雪州各县，不仅让更多民众有机会近距离观赏全国级体育赛事，也让各地体育设施获得展示机会，为未来承办其他赛事奠定基础。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F102dc5071e6f4b6bf2d68835ccd414db.jpg&q=75"></div>
+
+雪州代表团在本届大马运动会表现出色，原定目标为80枚金牌，最终却一举摘下101金，超额完成目标，并第10次荣膺全场总冠军。
+
+这也是雪州继2016年后，时隔10年再次登上马运会冠军宝座。
+
+雪州残运会代表团同样传来捷报，原定争取60枚金牌，最终勇夺93金，首次成为马残运会全场总冠军。
+
+两项赛事合计，雪州共夺得194枚金牌，奖牌总数高达445枚，首次在同一届赛事中包办两项总冠军，创下历史纪录。
+
+游泳项目是雪州代表团的重要夺金来源之一。
+
+在马运动会中，雪州水上运动队共斩获23金、11银及15铜，成为主要奖牌贡献队伍之一。
+
+其中，年轻泳将 陈彦晴 （Shannon Tan Yang-Qing）表现抢眼，个人独得8枚金牌，并刷新赛会纪录，成为赛事焦点人物。
+
+残运会方面，雪州游泳队同样表现强势，共摘下34金、6银及20铜。
+
+残疾泳将莫哈末沙夫万凭着6金1铜的佳绩，以及打破两项全国纪录的表现，获选为最佳男子残疾运动员。
+
+另一名泳将阿丽莎阿丽安娜也成功夺金，并刷新全国纪录，为雪州增添荣耀。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fc9d6136b0400bc72387bde02aeb381e0.jpg&q=75"></div>
+
+雪州代表团缔造历史性佳绩，也获得雪州苏丹沙拉夫丁殿下及雪州苏丹后东姑诺阿希金祝贺。
+
+殿下赞扬两支代表团的出色表现 ，同时勉励运动员继续提升竞技水平，争取在全国及国际舞台取得更辉煌的成就。
+
+为表扬运动员及幕后功臣，雪州政府拨出约640万令吉奖励金，惠及夺牌运动员、团队管理人员及相关体育总会。
+
+其中，大马运动会奖励金达404万令吉，残运会奖励金则为235万令吉。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F86071ae8eb277b8186f7c12955869920.png&q=75"></div><p align="center"><em>Lightbox image 4</em></p>
+
+随着雪州在主场取得历史性双冠，州政府已将目光投向2028年在吉兰丹举行的马运会，积极部署卫冕之路。
+
+雪州计划于2027年举办雪州体育锦标赛（SUKSES），通过全州9个县的参与，发掘更多具有潜力的年轻运动员。
+
+同时，雪州体育理事会也成立专责单位，统筹残疾运动员的发展工作，包括发掘新秀及规划训练计划。
+
+州政府也正研究改善训练中心设施、提升教练水平，以及加强体育总会的管理，特别是针对2026年赛事中奖牌贡献较少的运动项目，寻求提升表现的方法。
+
+对雪州而言，接下来的挑战已不只是捍卫两项总冠军荣誉，更重要的是持续培养体育人才，确保2026年缔造的辉煌成绩，能够在未来的客场赛事中延续。
+
+標籤：Sukma 2026、马运会、总冠军
 
 
 ---
@@ -1216,9 +1264,9 @@ NINE应用程式可通过谷歌Play Store、华为AppGallery及Apple App Store�
 
 加影市议会今年在甘榜双溪士莱非法垃圾场展开多项执法行动，共扣押30辆罗里，并通过特别行动指挥部加强巡逻监控，违例者最高罚款1000令吉。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2fe94ed7b2fa3418c7ea55746b39904a.png&q=75"></div><p align="center"><em>加影市会取缔非法垃圾场 今年扣押30辆罗里</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2fe94ed7b2fa3418c7ea55746b39904a.png?w=800&ssl=1&quality=75"></div><p align="center"><em>加影市会取缔非法垃圾场 今年扣押30辆罗里</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2ce6db47b6d4c7dbfd83d6e8c31d763d.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2ce6db47b6d4c7dbfd83d6e8c31d763d.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南31日讯）加影市议会（MPKj）今年在甘榜双溪士莱（Kampung Sungai Serai）的非法垃圾场展开多项执法行动，共扣押30辆罗里。
 
@@ -1244,7 +1292,7 @@ NINE应用程式可通过谷歌Play Store、华为AppGallery及Apple App Store�
 
 安邦再也市议会正制定管理框架，规范鹅唛－乌鲁冷岳地质公园辖区内逾70项活动，确保可持续发展，并拨款70万令吉兴建替代道路。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2022%2F07%2F220c6fcc425659d35edda9d109dc1e03.jpg&q=75"></div><p align="center"><em>安邦市会制定管理框架 规范GHL地质公园活动</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2022/07/220c6fcc425659d35edda9d109dc1e03.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>安邦市会制定管理框架 规范GHL地质公园活动</em></p>
 
 （莎阿南31日讯）安邦再也市议会（MPAJ）正制定一套管理框架，以规范鹅唛－乌鲁冷岳（GHL）地质公园辖区内的各项活动，确保当地可持续发展。
 
@@ -1254,7 +1302,7 @@ NINE应用程式可通过谷歌Play Store、华为AppGallery及Apple App Store�
 
 “这套框架正通过与相关利益方举行焦点小组讨论的方式制定。”他说。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fdd71d187073c518e37425abd7992f4c6.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/dd71d187073c518e37425abd7992f4c6.jpg?w=800&ssl=1&quality=75"></div>
 
 哈斯罗尼占说，目前地质公园内进行的活动包括登山、钓鱼、极限运动，以及涉及原住民社区的教育活动；未来考虑推行的活动，则包括导览活动及专门的交通接驳安排。
 
@@ -1659,42 +1707,6 @@ PLATS于2020年斋戒月期间首次推出，旨在完善雪州数码化议程�
 “LUAS亦针对受影响地区的相关场所，落实零排放政策（ZDP）的合规监管措施，以作为控制及预防措施，避免类似事件再次发生。”
 
 標籤：异味、士毛月河、Luas
-
-
----
-### SS16/1沟渠变窄引水灾隐忧 当局促发展商确保排水顺畅
-
-*2026-12-30 05:15｜雪兰莪媒体团队*
-
-梳邦再也SS 16/1路的建设工地旁的沟渠愈发窄小，引起当地居民担忧排水受阻而发生水灾，对此，有关当局已指示发展商，确保当地沟渠在施工期间排水顺畅，避免殃及居民。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe8c420a7011bbf724c0926c0cb710536.png&q=75"></div><p align="center"><em>SS16/1沟渠变窄引水灾隐忧 当局促发展商确保排水顺畅</em></p>
-
-（莎阿南30日讯）梳邦再也SS 16/1路的建设工地旁的沟渠愈发窄小，令当地居民担忧排水受阻引发水灾，对此，有关当局已指示发展商，确保当地沟渠在施工期间排水顺畅，避免殃及居民。
-
-梳邦再也区州议员黄美诗日前透过脸书发布视频指出，她于数日前透过社媒平台Threads，接获居民投诉，指SS 16/1路的工地旁的沟渠愈发窄小，恐引发水灾。
-
-对此，她于数日前联合梳邦再也市政厅（MBSJ）、市议员、发展商代表、顾问公司和其服务中心，亲自到场巡视并核实情况。
-
-”根据我们接获的资讯和居民拍摄的照片显示，沟渠内设有3条水管，旨在确保地下水顺畅流动。“
-
-她说，经了解后，发展商目前正在相关地区，按区段打桩，整个工程长度约600米至700米。
-
-”承包商将设置水管并铺土，然后在有关土地旁进行打桩工程。“
-
-她说，由于发展商拟在当地建设休闲林荫大道（boulevard），供民众休闲、种植树木及骑脚车，但顾及当地土质松软，加上未来地面将承受额外荷载，因此打桩工程尤为重要。
-
-”有关工程将继续进行挖掘和地下管道等相关工程，随后将陆续移至其他区段。“
-
-对此，她说，有关当局已审核顾问所提供的计算数据，并发现结算结果存在误差，因此已要求顾问重新检讨。
-
-”有关单位已要求顾问及发展商，确保当地沟渠在施工期间，排水容量必须维持原有水平或进一步提升，避免影响原有的排水功能。
-
-”同时，我们已给顾问公司一个星期的时间，以检讨有关条件，包括必须重新检视打桩方式及其他相关施工安排。“
-
-她提及，市政厅也会重新检视已核发的发展准证，确保基本设施受到维护，让居民得以安心。
-
-標籤：梳邦再也区州议员、黄美诗、沟渠、水灾
 
 
 ---
@@ -2172,7 +2184,7 @@ PLATS于2020年斋戒月期间首次推出，旨在完善雪州数码化议程�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fca8f95b4fdb68b7d79777c9d662675aa.png&q=75"></div><p align="center"><em>【驶向世界的巴生港1/3】政策、地理与效率齐发力 巴生港口驶向世界级舞台</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/3931e6b7f05bba6e983738bdf853113a.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F3931e6b7f05bba6e983738bdf853113a.png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F9d17bb6a570afe1b37bc281d259f9e5c.jpg&q=75"></div>
 

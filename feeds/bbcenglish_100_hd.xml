@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2027-01-01T06:39:10+00:00</updated>
+  <updated>2027-01-01T07:50:49+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -33,12 +33,12 @@
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo</id>
     <title>Storm Eric brings snow and strong winds with warnings issued for parts of UK on New Year's Day</title>
-    <updated>2027-01-01T04:01:24+00:00</updated>
+    <updated>2027-01-01T06:56:01+00:00</updated>
     <content type="html"><![CDATA[<p>Some snow, ice and strong winds are in the forecast as people celebrate the new year.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo"/>
     <summary>Some snow, ice and strong winds are in the forecast as people celebrate the new year.</summary>
-    <published>2027-01-01T04:01:24+00:00</published>
+    <published>2027-01-01T06:56:01+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o</id>
@@ -72,23 +72,13 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cxr556j571y1o</id>
-    <title>Trump raises US auto tariffs on Canada in trade war escalation</title>
+    <title>US raises tariffs on Canadian vehicles in trade war escalation</title>
     <updated>2027-01-01T04:10:27+00:00</updated>
     <content type="html"><![CDATA[<p>Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cxr556j571y1o"/>
     <summary>Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.</summary>
     <published>2027-01-01T04:10:27+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw0778394981o</id>
-    <title>At least 60 dead after avalanche buries Kashmir village</title>
-    <updated>2027-01-01T01:43:18+00:00</updated>
-    <content type="html"><![CDATA[<p>The recovery of bodies "is proving difficult" because of extreme weather conditions, a minister has said.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw0778394981o"/>
-    <summary>The recovery of bodies "is proving difficult" because of extreme weather conditions, a minister has said.</summary>
-    <published>2027-01-01T01:43:18+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo</id>
@@ -111,14 +101,24 @@
     <published>2027-01-01T02:05:31+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo</id>
-    <title>Stop young people being 'left behind', archbishop to say in new year speech</title>
-    <updated>2027-01-01T00:23:20+00:00</updated>
-    <content type="html"><![CDATA[<p>Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.
+    <id>https://www.bbc.co.uk/news/articles/cw0778394981o</id>
+    <title>More than 30 dead and dozens missing in Kashmir avalanche that buried village</title>
+    <updated>2027-01-01T07:50:49+00:00</updated>
+    <content type="html"><![CDATA[<p>The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo"/>
-    <summary>Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.</summary>
-    <published>2027-01-01T00:23:20+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cw0778394981o"/>
+    <summary>The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.</summary>
+    <published>2027-01-01T07:50:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o</id>
+    <title>'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes</title>
+    <updated>2027-01-01T06:13:43+00:00</updated>
+    <content type="html"><![CDATA[<p>President Trump accuses Iran of "misbehaving" after Tehran said it was "locked and loaded" to confront any new aggression.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o"/>
+    <summary>President Trump accuses Iran of "misbehaving" after Tehran said it was "locked and loaded" to confront any new aggression.</summary>
+    <published>2027-01-01T06:13:43+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqlyyw01jx87o</id>
@@ -131,14 +131,14 @@
     <published>2026-12-31T17:03:13+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq62p151y2exo</id>
-    <title>Businesses must now make it easier to cancel an unwanted subscription - here's how</title>
-    <updated>2027-01-01T00:15:13+00:00</updated>
-    <content type="html"><![CDATA[<p>Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.
+    <id>https://www.bbc.co.uk/news/articles/c6n839e57d0no</id>
+    <title>Will shops open on New Year's Day and are trains running? Your festive guide</title>
+    <updated>2026-12-30T02:22:06+00:00</updated>
+    <content type="html"><![CDATA[<p>From trains and supermarkets to GPs and dentists, here's all you need to know about the New Year period.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq62p151y2exo"/>
-    <summary>Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.</summary>
-    <published>2027-01-01T00:15:13+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6n839e57d0no"/>
+    <summary>From trains and supermarkets to GPs and dentists, here's all you need to know about the New Year period.</summary>
+    <published>2026-12-30T02:22:06+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/crm4rygl4m3o</id>
@@ -163,12 +163,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqj6683k0g8do</id>
     <title>The Papers: 'Eric the Dread' and '£1,100 rise in living costs'</title>
-    <updated>2026-12-31T23:12:11+00:00</updated>
+    <updated>2027-01-01T07:01:52+00:00</updated>
     <content type="html"><![CDATA[<p>A cold snap and rising household bills are among the stories on the New Year's Day front pages.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cqj6683k0g8do"/>
     <summary>A cold snap and rising household bills are among the stories on the New Year's Day front pages.</summary>
-    <published>2026-12-31T23:12:11+00:00</published>
+    <published>2027-01-01T07:01:52+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq23jm3lde5vo</id>
@@ -181,24 +181,24 @@
     <published>2027-01-01T01:43:13+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6n839e57d0no</id>
-    <title>Will shops open on New Year's Day and are trains running? Your festive guide</title>
-    <updated>2026-12-30T02:22:06+00:00</updated>
-    <content type="html"><![CDATA[<p>From trains and supermarkets to GPs and dentists, here's all you need to know about the New Year period.
+    <id>https://www.bbc.co.uk/news/articles/cq62p151y2exo</id>
+    <title>Businesses must now make it easier to cancel an unwanted subscription - here's how</title>
+    <updated>2027-01-01T00:15:13+00:00</updated>
+    <content type="html"><![CDATA[<p>Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6n839e57d0no"/>
-    <summary>From trains and supermarkets to GPs and dentists, here's all you need to know about the New Year period.</summary>
-    <published>2026-12-30T02:22:06+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cq62p151y2exo"/>
+    <summary>Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.</summary>
+    <published>2027-01-01T00:15:13+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmzxv22ky815o</id>
     <title>Woman has to wear stoma bag after developing E. coli following Egypt holiday</title>
-    <updated>2026-12-31T22:07:12+00:00</updated>
+    <updated>2027-01-01T07:05:31+00:00</updated>
     <content type="html"><![CDATA[<p>Leanne Kennedy was on an all-inclusive holiday in Sharm el Sheikh when she developed symptoms.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cmzxv22ky815o"/>
     <summary>Leanne Kennedy was on an all-inclusive holiday in Sharm el Sheikh when she developed symptoms.</summary>
-    <published>2026-12-31T22:07:12+00:00</published>
+    <published>2027-01-01T07:05:31+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw622g1xkmn2o</id>
@@ -209,6 +209,26 @@
     <link href="https://www.bbc.co.uk/news/articles/cw622g1xkmn2o"/>
     <summary>Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.</summary>
     <published>2027-01-01T02:52:11+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo</id>
+    <title>Stop young people being 'left behind', archbishop to say in new year speech</title>
+    <updated>2027-01-01T00:23:20+00:00</updated>
+    <content type="html"><![CDATA[<p>Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo"/>
+    <summary>Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.</summary>
+    <published>2027-01-01T00:23:20+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmrly355k56ko</id>
+    <title>Who was Ian Charleson, the actor who inspired acclaimed film Elsinore?</title>
+    <updated>2026-12-31T23:01:49+00:00</updated>
+    <content type="html"><![CDATA[<p>Andrew Scott is gaining Oscar-buzz for his performance as the Edinburgh-born actor who died from a complication of Aids in 1990.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmrly355k56ko"/>
+    <summary>Andrew Scott is gaining Oscar-buzz for his performance as the Edinburgh-born actor who died from a complication of Aids in 1990.</summary>
+    <published>2026-12-31T23:01:49+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo</id>
@@ -233,12 +253,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6d99l5721g3o</id>
     <title>Trump says US working to get stranded Americans out of Cuba</title>
-    <updated>2026-12-31T21:46:27+00:00</updated>
+    <updated>2027-01-01T07:43:07+00:00</updated>
     <content type="html"><![CDATA[<p>The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c6d99l5721g3o"/>
     <summary>The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.</summary>
-    <published>2026-12-31T21:46:27+00:00</published>
+    <published>2027-01-01T07:43:07+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c920x27re746o</id>
@@ -331,16 +351,6 @@
     <published>2026-12-31T20:03:49+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo</id>
-    <title>Tribe could have lost some sight in right eye without Christmas operation</title>
-    <updated>2026-12-31T06:23:35+00:00</updated>
-    <content type="html"><![CDATA[<p>England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo"/>
-    <summary>England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.</summary>
-    <published>2026-12-31T06:23:35+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do</id>
     <title><![CDATA[Sutton's predictions v singer-songwriter & Spurs fan Nippa]]></title>
     <updated>2026-12-31T15:32:45+00:00</updated>
@@ -369,5 +379,15 @@
     <link href="https://www.bbc.co.uk/sport/articles/c6jee25lejkwo"/>
     <summary>What better way to bring in 2027 than by testing your knowledge on all things sport in 2026?</summary>
     <published>2026-12-31T09:00:18+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/c65yygw78387o</id>
+    <title>Arsenal to rival Chelsea for Scott - Friday's gossip</title>
+    <updated>2026-12-31T20:39:11+00:00</updated>
+    <content type="html"><![CDATA[<p>Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform Liverpool of Rio Ngumoha interest, plus more.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c65yygw78387o"/>
+    <summary>Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform Liverpool of Rio Ngumoha interest, plus more.</summary>
+    <published>2026-12-31T20:39:11+00:00</published>
   </entry>
 </feed>

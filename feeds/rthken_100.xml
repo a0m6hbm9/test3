@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/en/</id>
   <title>RTHK English News (Hong Kong public broadcaster)</title>
-  <updated>2027-01-01T12:58:00+08:00</updated>
+  <updated>2027-01-01T15:32:00+08:00</updated>
   <author>
     <name>RTHK English News (Hong Kong public broadcaster)</name>
   </author>
@@ -10,6 +10,36 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>RTHK English News (Hong Kong public broadcaster) 自動轉載 ─ 授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾</subtitle>
+  <entry>
+    <id>https://news.rthk.hk/rthk/en/component/k2/1883685-20270101.htm</id>
+    <title>Visitor arrivals hit post-pandemic high in 2026</title>
+    <updated>2027-01-01T15:32:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883685_1_20270101151022.jpg&q=75"/>
+</p>
+<p>There were more than 55 million visitor arrivals in Hong Kong in 2026, hitting a post-pandemic high. Photo: RTHK
+</p>
+<p>Visitor arrivals in Hong Kong exceeded 55 million last year, hitting a post-pandemic high, according to figures from the Immigration Department. The department said that total passenger trips across immigration checkpoints surpassed 360 million, up more than nine percent year-on-year. Speaking at the Brands and Products Expo on Friday, Secretary for Culture, Sports and Tourism Rosanna Law said 2026 was a fruitful year for the tourism sector, with visitor arrivals beating estimates with an 11 percent rise year-on-year. She said both hotels and restaurants fared well over the Christmas and New Year festive period. "During the holiday period, the average hotel occupancy rate across Hong Kong reached 90 percent, with hotels in some core tourist districts recording occupancy rates of over 90 percent. The catering sector also generally reported strong business, expecting a 10 percent year-on-year increase in revenue in December," she said. Law stressed that the government will continue to promote the deep integration of culture, sports, and tourism to showcase Hong Kong’s charm and vibrancy - bringing joy to both visitors and residents, while creating more opportunities for the city's future. She added that the government and various sectors of the community will host a series of celebratory events throughout the year to mark the 30th anniversary of the establishment of the Hong Kong SAR.
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/en/component/k2/1883685-20270101.htm"/>
+    <summary>Visitor arrivals in Hong Kong exceeded 55 million last year, hitting a post-pandemic high, according to figures from the...</summary>
+    <published>2027-01-01T15:32:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/en/component/k2/1883678-20270101.htm</id>
+    <title>New Year gift as baby arrives at stroke of midnight</title>
+    <updated>2027-01-01T14:59:00+08:00</updated>
+    <content type="html"><![CDATA[<p>Hong Kong welcomed its first New Year’s baby at the stroke of midnight at CUHK Medical Centre. Weighing approximat...
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883678_1_20270101134904.jpg&q=75"/>
+</p>
+<p>The Chois are one bigger happy family with the arrival of the New Year. Photo: RTHK
+</p>
+<p>Hong Kong welcomed its first New Year’s baby at the stroke of midnight at CUHK Medical Centre. Weighing approximately 3.04 kg, the boy was originally due on January 21, according to his mother, Choi. She said the natural delivery took about four hours. "Much faster, about four hours of labour. [The original] due date was later in January so arriving at midnight on New Year's Day is a wonderful gift.," Choi said, He is the first boy in the family, with Choi and her husband having two daughters aged five and two. The father said he planned to set aside the government’s Newborn Baby Bonus of HK$30,000 for his children's education. Under the Newborn Baby Bonus, a higher tier of a one-off HK$30,000 payment for the second and each subsequent child came into effect in 2026. Choi urged the government to provide greater support to help ease the burden on parents. "I believe there are definitely many dual-income families in Hong Kong, and under these circumstances in particular, people are even less willing to have children," he said. "If the government could provide a bit more support, perhaps more childcare centres, it could help more families in this situation and ease their burden so that when parents are going to work, the children won't be left alone as a result." On his children's upbringing, Choi said he is mindful of a rapidly changing social landscape. "Actually, I feel the social environment is changing very fast right now, especially with artificial intelligence taking off over the past few years," he said. "So personally, I hope children can [develop], most importantly, lifelong learning. "As long as they have that interest, that is, continuous learning, I think they'll be able to handle all challenges."
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/en/component/k2/1883678-20270101.htm"/>
+    <summary>Hong Kong welcomed its first New Year’s baby at the stroke of midnight at CUHK Medical Centre. Weighing approximat...</summary>
+    <published>2027-01-01T14:59:00+08:00</published>
+  </entry>
   <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1883661-20270101.htm</id>
     <title>Projected New Year's Eve spending augurs recovery</title>
@@ -1451,36 +1481,5 @@
     <link href="https://news.rthk.hk/rthk/en/component/k2/1883224-20261229.htm"/>
     <summary>The Food and Environmental Hygiene Department will launch a territory-wide special enforcement operation from Friday, ta...</summary>
     <published>2026-12-29T12:18:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/en/component/k2/1883225-20261229.htm</id>
-    <title>Attacks on Cuba slammed as arbitrary use of force</title>
-    <updated>2026-12-30T00:10:38.102664+00:00</updated>
-    <author>
-      <name>Robert Yeap</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883225_1_20261229110306.jpg&q=75"/>
-</p>
-<p>Wang Yi says China supports Cuba in defending its national sovereignty and dignity. File photo: Reuters
-</p>
-<p>Foreign Minister Wang Yi condemned on Tuesday US military strikes against Cuba, calling them an arbitrary use of force and reiterating Beijing's position that it would support the Caribbean island in defending its sovereignty. "We oppose the arbitrary use of force by the United States against Cuba, condemn all actions that flagrantly violate international law, and support Cuba in defending its national sovereignty and dignity," he said at a seminar on Chinese diplomacy at the Diaoyutai state guesthouse in the capital. The Russian foreign ministry has accused Washington of "undermining stability and security in Latin America". "This is blatant aggression, entirely unprovoked," Kremlin foreign policy aide Yuri Ushakov told state media, adding that the attack could affect US-Russia relations. Brazil's President Luiz Inacio Lula da Silva said the attack was unacceptable and undermined "the preservation of Latin America and the Caribbean as a zone of peace". "This is yet another example of how the great powers distort reality to serve their interests," he wrote in an open letter to the permanent members of the UN Security Council. Iran's foreign ministry called the strikes a US "military act of aggression against Cuba" in violation of international law and emphasised Havana's "inherent right to defend its national sovereignty". American continental powers Brazil, Canada and Mexico urged the United States to refrain from "further military action" against Cuba and to respect the island's sovereignty and self-determination. "We call for restraint and de-escalation, and for avoiding any further military action, to advance and give space to diplomacy," the foreign ministries of Brazil, Canada and Mexico, the three largest economies in the Americas after the United States, said in a joint statement. French President Emmanuel Macron said the "military action against Cuba was carried out in breach of international law" and urged the United States to "exercise restraint". (AFP & Reuters)
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/en/component/k2/1883225-20261229.htm"/>
-    <summary>Foreign Minister Wang Yi condemned on Tuesday US military strikes against Cuba, calling them an arbitrary use of force a...</summary>
-    <published>2026-12-29T11:35:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/en/component/k2/1883223-20261229.htm</id>
-    <title>HK stocks rise amid hopes of end to latest US attacks</title>
-    <updated>2026-12-29T07:56:44.236408+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883223_1_20261229104347.jpg&q=75"/>
-</p>
-<p>The Hang Seng Index started trading 168 points, or 0.75 percent, higher at 22,552 in Hong Kong on Tuesday. File photo: RTHK
-</p>
-<p>Asian share markets edged higher on Tuesday on relief a US military strike on Cuba had not drawn any retaliation, holding out the hope the incident would be contained. In Hong Kong, the benchmark Hang Seng Index started trading for the day 168 points, or 0.75 percent, higher at 22,552 and was 236 points up at one stage in early trading. The tech index was 36 points, or 1.03 percent, up at 3,531 while the China Enterprises Index was 59 points, or 0.78 percent, up at 7,669. Up north, the Shanghai Composite Index inched up less than one point to open at 3,554. The Shenzhen Component Index was 15 points, or 0.15 percent, higher at 10,290 while the ChiNext Index was six points, or 0.3 percent, up at 2,201. In Tokyo, the Nikkei started close to 348 points, or 0.58 percent, higher at 60,295 and was 532 points up at one stage before noon, with all of the 223 benchmark's top five performers being tech shares and the sector being by far the best performer with a 0.9 percent advance. In Seoul, the Kospi started 42 points, or 0.82 percent, up at 5,181 and was 59 points higher at one stage before lunch as Samsung Electronics rose 1.18 percent while SK Hynix gained 2.91 percent. The gains came as sentiment in the tech sector was cautious after US President Donald Trump said he would allow a bill intended to restrict China's access to advanced AI chips to become law, even while warning that it would harm relations with Beijing. Traders were encouraged that Cuba had not retaliated as yet. "If it stays at one strike and a diplomatic rupture, I think attention will return quickly to earnings, inflation and growth," said Nigel Green, CEO of deVere Group. "Cruise lines are the most exposed because the region is central to their winter season, and passengers get nervous when they see military action near their route." The biggest US cruise operators were down between two percent and four percent on Monday, while airline stocks also slipped. Investors' focus during the holiday-shortened week will be on Wednesday's minutes of the US Federal Reserve's last meeting, when it raised rates and signalled more hikes in 2027. Money markets have priced in at least two more Fed hikes next year and this outlook has helped to drive the US dollar's eight percent gain in 2026, its largest annual increase since 2022. In bond markets, Treasuries got only a slight safety bid after a couple of debt auctions drew disappointing demand on Monday. Yields on 10-year notes were a fraction lower at 5.0256 percent, having risen over the past week or so as equities rebounded. (Agencies)
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/en/component/k2/1883223-20261229.htm"/>
-    <summary>Asian share markets edged higher on Tuesday on relief a US military strike on Cuba had not drawn any retaliation, holdin...</summary>
-    <published>2026-12-29T11:06:00+08:00</published>
   </entry>
 </feed>

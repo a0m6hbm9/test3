@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2027-01-01T05:49:12+00:00</updated>
+  <updated>2027-01-01T07:47:51+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,8 +11,50 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/indian-avalanche-worst-snowfall-kashmir-65-killed/107550254</id>
+    <title>India's heaviest snowfall in decades claims 65 lives in Kashmir</title>
+    <updated>2027-01-01T07:47:51+00:00</updated>
+    <author>
+      <name>Libby Hogan and Bhat Burhan</name>
+    </author>
+    <content type="html"><![CDATA[<p>At least 65 people have been killed by a massive avalanche in a remote village in Indian-administered Kashmir, after "too much snow" fell.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/indian-avalanche-worst-snowfall-kashmir-65-killed/107550254"/>
+    <summary>At least 65 people have been killed by a massive avalanche in a remote village in Indian-administered Kashmir, after "too much snow" fell.</summary>
+    <category term="Avalanches"/>
+    <category term="Snow"/>
+    <published>2027-01-01T07:47:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/vic-fatal-truck-car-crash-great-ocean-road/107550398</id>
+    <title>One dead, three serious after Great Ocean Road crash</title>
+    <updated>2027-01-01T07:47:44+00:00</updated>
+    <content type="html"><![CDATA[<p>A car and truck collided on the tourist road on New Year's afternoon.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/vic-fatal-truck-car-crash-great-ocean-road/107550398"/>
+    <summary>A car and truck collided on the tourist road on New Year's afternoon.</summary>
+    <category term="Road Accidents and Incidents"/>
+    <published>2027-01-01T07:47:44+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/victims-son-lashes-former-mp-minchin-conspiracy-theories/107550194</id>
+    <title>Former MP's 9/11 comments labelled 'absurd and offensive'</title>
+    <updated>2027-01-01T06:53:26+00:00</updated>
+    <author>
+      <name>Sara Tomevska</name>
+    </author>
+    <content type="html"><![CDATA[<p>Nick Minchin, a former finance minister and the former Australian consul-general in New York, has questioned whether American Airlines flight 77 flew into the Pentagon on September 11.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/victims-son-lashes-former-mp-minchin-conspiracy-theories/107550194"/>
+    <summary>Nick Minchin, a former finance minister and the former Australian consul-general in New York, has questioned whether American Airlines flight 77 flew into the Pentagon on September 11.</summary>
+    <category term="Conspiracy Theories"/>
+    <category term="Federal Government"/>
+    <category term="Disinformation and Misinformation"/>
+    <published>2027-01-01T06:53:26+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2027-01-01/police-respond-to-serious-incident-wagin-dumbleyung-/107550250</id>
-    <title>Breaking: Person dead, major police response to 'serious incident' in WA town</title>
+    <title>Person dead, major police response to 'serious incident' in WA town</title>
     <updated>2027-01-01T05:49:12+00:00</updated>
     <content type="html"><![CDATA[<p>Significant police resources are being sent to a "serious incident" in the Western Australian towns of Wagin and Dumbleyung, 230 kilometres south-east of Perth.
 </p>]]></content>
@@ -329,50 +371,5 @@
     <category term="Human Interest"/>
     <category term="Charities"/>
     <published>2027-01-01T00:01:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/nt-cabinet-records-1996-clp-mandatory-sentencing/107547134</id>
-    <title>Unsealed cabinet records show key NT issues from 30 years ago remain today</title>
-    <updated>2026-12-31T23:18:27+00:00</updated>
-    <author>
-      <name>Jack Hislop</name>
-    </author>
-    <content type="html"><![CDATA[<p>Newly released records from 1996 show the Country Liberal Party cabinet considered mandatory prison sentences for property offences and planned for Darwin to be Australia's Asian gateway.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/nt-cabinet-records-1996-clp-mandatory-sentencing/107547134"/>
-    <summary>Newly released records from 1996 show the Country Liberal Party cabinet considered mandatory prison sentences for property offences and planned for Darwin to be Australia's Asian gateway.</summary>
-    <category term="State and Territory Government"/>
-    <category term="Crime"/>
-    <category term="Prisons"/>
-    <published>2026-12-31T23:18:27+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/why-i-am-not-chasing-self-improvement-this-year/107420512</id>
-    <title>This year, what if I decide not to improve myself?</title>
-    <updated>2026-12-31T23:00:00+00:00</updated>
-    <author>
-      <name>Carlie Schofield</name>
-    </author>
-    <content type="html"><![CDATA[<p>While there's nothing wrong with wanting to grow, I've started to wonder why so much of the messaging begins with the assumption that who I already am isn't quite enough.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/why-i-am-not-chasing-self-improvement-this-year/107420512"/>
-    <summary>While there's nothing wrong with wanting to grow, I've started to wonder why so much of the messaging begins with the assumption that who I already am isn't quite enough.</summary>
-    <category term="Wellbeing"/>
-    <category term="Mental Wellbeing"/>
-    <category term="Women"/>
-    <published>2026-12-31T23:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294</id>
-    <title>Ukraine says three people killed during new year truce with Russia</title>
-    <updated>2026-12-31T22:40:07+00:00</updated>
-    <content type="html"><![CDATA[<p>Russia and Ukraine accuse each other of breaking their new year truce as another prisoner-of-war swap sees 700 people returned to their homelands.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"/>
-    <summary>Russia and Ukraine accuse each other of breaking their new year truce as another prisoner-of-war swap sees 700 people returned to their homelands.</summary>
-    <category term="Unrest, Conflict and War"/>
-    <category term="World Politics"/>
-    <category term="Defence Forces"/>
-    <published>2026-12-31T22:40:07+00:00</published>
   </entry>
 </feed>

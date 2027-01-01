@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.pts.org.tw/</id>
   <title>公視新聞網 PTS News</title>
-  <updated>2027-01-01T14:14:14+08:00</updated>
+  <updated>2027-01-01T15:06:59+08:00</updated>
   <author>
     <name>公視新聞網 PTS News</name>
   </author>
@@ -13,7 +13,7 @@
   <entry>
     <id>https://news.pts.org.tw/article/842646</id>
     <title>總統元旦肯定台灣經濟成長 強調台灣、中國製造勿混為一談</title>
-    <updated>2027-01-01T13:35:35+08:00</updated>
+    <updated>2027-01-01T05:35:35+00:00</updated>
     <author>
       <name>彭耀祖</name>
     </author>
@@ -42,7 +42,7 @@
   <entry>
     <id>https://news.pts.org.tw/article/842645</id>
     <title>藍綠共同出席總統府升旗典禮 賴總統與韓院長握手致意</title>
-    <updated>2027-01-01T13:35:05+08:00</updated>
+    <updated>2027-01-01T05:35:05+00:00</updated>
     <author>
       <name>陳昌維</name>
     </author>
@@ -71,7 +71,7 @@
   <entry>
     <id>https://news.pts.org.tw/article/842644</id>
     <title>睽違5年元旦日出再現 阿里山遊客清晨一睹曙光</title>
-    <updated>2027-01-01T13:34:34+08:00</updated>
+    <updated>2027-01-01T05:34:34+00:00</updated>
     <author>
       <name>孟昭權</name>
     </author>
@@ -102,7 +102,7 @@
   <entry>
     <id>https://news.pts.org.tw/article/842643</id>
     <title>連假首日國道車潮湧現 天氣偏冷下週一回溫</title>
-    <updated>2027-01-01T13:57:30+08:00</updated>
+    <updated>2027-01-01T05:57:30+00:00</updated>
     <author>
       <name>林敬倫</name>
     </author>
@@ -125,7 +125,7 @@
   <entry>
     <id>https://news.pts.org.tw/article/842641</id>
     <title>俄烏48小時新年停火 新一輪換俘700人</title>
-    <updated>2027-01-01T13:56:58+08:00</updated>
+    <updated>2027-01-01T05:56:58+00:00</updated>
     <author>
       <name>施慧中</name>
     </author>
@@ -158,13 +158,11 @@
   <entry>
     <id>https://news.pts.org.tw/article/842638</id>
     <title>倫敦眼煙火、凱旋門光雕秀 歐洲各地城市喜迎2027</title>
-    <updated>2027-01-01T14:14:14+08:00</updated>
+    <updated>2027-01-01T07:55:33.379479+00:00</updated>
     <author>
       <name>張淑芬</name>
     </author>
     <content type="html"><![CDATA[<p>歐洲各大城市陸續以璀璨煙火迎接2027年，從倫敦眼、巴黎凱旋門、柏林布蘭登堡門，到馬德里太陽門廣場、雅典衛城及羅馬競技場，跨年人潮在音樂、燈光與煙火中迎接新年到來。法國總統馬克宏也發表任內最後一次新年談話，而美國東岸的紐約將在台灣時間下午1時迎來跨年倒數。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306687%2Fconversions%2F4Lzjfj1F397ff7X5DlaEdC5ep4BpC0DR3outvIYl-cover_lg.webp&q=75"/>
 </p>
 <p>倫敦跨年晚會現場表示，「3、2、1，新年快樂。」
 </p>
@@ -185,6 +183,118 @@
     <link href="https://news.pts.org.tw/article/842638"/>
     <summary>歐洲各大城市陸續以璀璨煙火迎接2027年，從倫敦眼、巴黎凱旋門、柏林布蘭登堡門，到馬德里太陽門廣場、雅典衛城及羅馬競技場，跨年人潮在音樂、燈光與煙火中迎接新年到來。法國總統馬克宏也發表任內最後一次新年談話，而美國東岸的紐約將在台灣時間下午1時迎來跨年倒數。</summary>
     <published>2027-01-01T14:14:14+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.pts.org.tw/article/842637</id>
+    <title>竹山紫南宮元旦發羊年錢母 湧逾10萬人排隊長達7公里</title>
+    <updated>2027-01-01T14:42:16+08:00</updated>
+    <author>
+      <name>王龍韜</name>
+    </author>
+    <content type="html"><![CDATA[<p>今（1）日是2027年元旦，南投竹山紫南宮一早就湧入超過10萬人潮，排隊隊伍超過7公里，大家都要來領羊年招財錢母；另外在台中，新任市長何欣純也舉行上任後的首場元旦升旗典禮，吸引近2萬名民眾共襄盛舉。
+</p>
+<p>南投竹山紫南宮廟前，一早就排滿長長人龍，隊伍綿延看不到盡頭。雖然元旦清晨氣溫偏低，但為了能夠順利領到羊年招財錢母，不少民眾還是起了個大早，全身包緊緊來排隊等候。
+</p>
+<p>排隊民眾表示，「我們有帶廚具，我們野炊，大家一起玩遊戲，因為我們是整個家族，我們11個人。」、「都在外面呀，就備這個躺椅，背包有放禦寒衣物。」
+</p>
+<p>考量清晨氣溫偏低加上排隊人潮，廟方也提早開鑼發放，而今年羊年錢母，以三羊開泰為設計主題，造型相當吸睛，廟方估計排隊人數突破10萬人，隊伍大約超過7公里；而排在第1名的，是來自彰化秀水的張先生，他在12月31日凌晨5時就到場，這已經是他連續2年排在第1位。
+</p>
+<p>排首位民眾張先生表示，「媽媽身體有好一點點，因為媽媽畢竟也90幾歲了，現在在安養中心。」
+</p>
+<p>南投竹山紫南宮主委莊秋安說，「一桶金，我們就是讓我們的信徒拿到之後就自己裝，把它（聚寶盆）裝滿。」
+</p>
+<p>而在台中，台中市長何欣純一早也來到市府前廣場，和現場民眾一起參加2027年元旦升旗典禮，不少市民全家大小起了大早共襄盛舉，現場氣氛熱烈。
+</p>
+<p>台中市長何欣純指出，「第一任4年時間，我會每一次的行政院院會，會帶一疊（資料）去跟中央，拜託中央來支持台中市，所以請大家放心，第一次的行政院院會，我們有一些收穫。」
+</p>
+<p>這場升旗典禮是新任市長何欣純上任後，首場的元旦升旗，何欣純也強調，配合元旦起全面禁用廚餘養豬，考量業者轉型壓力，在中央補助廚餘機購置50%外再加碼10%，最高補助達60%；也感謝警消、清潔隊及1999話務人員付出，並已規劃延長約聘僱同仁契約3個月。
+</p>]]></content>
+    <link href="https://news.pts.org.tw/article/842637"/>
+    <summary>今（1）日是2027年元旦，南投竹山紫南宮一早就湧入超過10萬人潮，排隊隊伍超過7公里，大家都要來領羊年招財錢母；另外在台中，新任市長何欣純也舉行上任後的首場元旦升旗典禮，吸引近2萬名民眾共襄盛舉。</summary>
+    <published>2027-01-01T14:21:05+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.pts.org.tw/article/842636</id>
+    <title>全國多家醫院迎接元旦寶寶 2026新生兒估計跌破10萬人</title>
+    <updated>2027-01-01T15:03:25+08:00</updated>
+    <author>
+      <name>莊志成</name>
+    </author>
+    <content type="html"><![CDATA[<p>2027年第1日，全台多家醫院有元旦寶寶來報到，台安醫院上午就有1名元旦寶寶自然產，也是新手爸媽結婚10週年迎來的第1個孩子。不過台灣整體新生兒數量卻持續下探，有婦產科醫師憂心，少子女化危機持續惡化，去（2026）年整體新生兒人數恐怕跌破10萬人大關。
+</p>
+<p>現場聲音說，「這是我們家的迷你郭，他現在在那個保溫箱裡面。」
+</p>
+<p>站在嬰兒室前面，望著剛出生的寶貝兒子，40歲的郭先生藏不住心中的喜悅。因為他和太太結婚10年，一直想要生小孩，始終未能如願，還曾經一度想要放棄。沒想到去年太太自然受孕，原本預產期在今（2027）年1月下旬，結果孩子提前在元旦當日上午7時30分自然產出生，意外成了元旦寶寶，也為他們帶來滿滿的感動與驚喜。
+</p>
+<p>元旦寶寶新手爸爸郭先生表示，「撐了12月31日了，過了24小時他還不出來，然後等到今日早上的時候，才順利的順產。」
+</p>
+<p>元旦寶寶產婦曾小姐提到，「平安健康長大就好了。」
+</p>
+<p>2027年第1日，全台多家醫院陸續迎來元旦寶寶誕生，但是台灣整體新生兒數量卻持續下探。根據內政部公布的最新戶口統計資料，截至2026年11月底，台灣新生兒數量僅有約8.5萬人，與2017年同期相比減少約50%，且已連續71個月「生不如死」。
+</p>
+<p>婦產科醫師憂心，台灣少子女化危機持續惡化，2026年新生兒恐怕跌破10萬人大關。
+</p>
+<p>台安醫院婦產科醫師蔡可欣指出，「我想這原因應該是很多元的啦，不是只有單一的因素，包括說這個整體環境或是薪資，或者說是婦女對於自身權益的維護。」
+</p>
+<p>隨著晚婚晚育趨勢，醫師坦言，臨床發現產婦高齡化已相當普遍。根據衛福部國健署統計，2025年35歲以上產婦占比達33.51%，而為減少母嬰併發症與染色體異常，醫師呼籲想生育的女性，應把握34歲前儘早規劃懷孕，也可提高受孕機率。
+</p>]]></content>
+    <link href="https://news.pts.org.tw/article/842636"/>
+    <summary>2027年第1日，全台多家醫院有元旦寶寶來報到，台安醫院上午就有1名元旦寶寶自然產，也是新手爸媽結婚10週年迎來的第1個孩子。不過台灣整體新生兒數量卻持續下探，有婦產科醫師憂心，少子女化危機持續惡化，去（2026）年整體新生兒人數恐怕跌破10萬人大關。</summary>
+    <published>2027-01-01T14:51:16+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.pts.org.tw/article/842634</id>
+    <title>污染疑慮成為選舉攻防焦點 賴指示移走水庫光電板</title>
+    <updated>2027-01-01T15:02:58+08:00</updated>
+    <author>
+      <name>邱福財</name>
+    </author>
+    <content type="html"><![CDATA[<p>總統賴清德今（1）日的新年談話談到水庫光電板，這也成為九合一選舉最後攻防議題。他說已經指示行政院，研究把水庫光電板移到滯洪池或適合的地方。監督施政聯盟認為，民生水庫本來就不該裝設光電板；也有環保律師認為，這是在打壓綠能。
+</p>
+<p>烏山頭水庫裝設水域光電板，廣達11.5公頃，不過從清洗到光電板覆蓋水面，都出現污染水源的質疑聲浪，更在去（2026）年九合一地方選舉成了攻防。上午總統賴清德表示，雖然並無科學研究證明水庫光電板會污染水源，但民調顯示近40%民眾不安心，已指示研究移走水庫光電板。
+</p>
+<p>總統賴清德表示，「基於要避免杯弓蛇影的效果，我已經指示行政院應該要研究，把水庫上面的光電板移到滯洪池或適合的地方，讓民眾能夠安心。」
+</p>
+<p>經濟部水利署副署長王藝峰說明，「我們會依照總統指示的方向來研議，如何來終止、提前來撤除契約。當然民生用水的水庫是最優先的。」
+</p>
+<p>去年選前「七大太陽光電產業公協會」舉行記者會，澄清光電板絕無污染水庫水質，痛批抹黑者良心何在？而反核立場鮮明的環保律師詹順貴，認為總統此番言論恐怕是在屈從錯誤資訊、打壓再生能源，並否決蔡政府過去8年的政策方向。
+</p>
+<p>環保律師詹順貴指出，「等於是對於過去蔡政府8年積極發展再生能源的政策，直接給打了一個大叉，也許就是為了鋪陳他要重啟核能的這個政策去鋪路。」
+</p>
+<p>不過堅決反對民生用水水庫設置光電板的監督施政聯盟，則重申現在也沒有科學證據可以保證完全沒有風險。
+</p>
+<p>監督施政聯盟召集人陳椒華認為，「各國很少在飲用水水庫設置光電板，幾乎是寥寥可數。雖然沒有找到會污染的證明，但是大家都不設，為什麼台灣的飲用水水庫要設置光電板？」
+</p>
+<p>目前國內在嘉義、台南、高雄、金門共6座水庫設有水域光電，外加台中的馬鞍壩後池；其中民生用水庫有3座，包括烏山頭、阿公店與金湖。
+</p>]]></content>
+    <link href="https://news.pts.org.tw/article/842634"/>
+    <summary>總統賴清德今（1）日的新年談話談到水庫光電板，這也成為九合一選舉最後攻防議題。他說已經指示行政院，研究把水庫光電板移到滯洪池或適合的地方。監督施政聯盟認為，民生水庫本來就不該裝設光電板；也有環保律師認為，這是在打壓綠能。</summary>
+    <published>2027-01-01T14:58:58+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.pts.org.tw/article/842633</id>
+    <title>愛心卡限本人使用 違者須補票再付50倍違約金</title>
+    <updated>2027-01-01T15:24:53+08:00</updated>
+    <author>
+      <name>許家瑞</name>
+    </author>
+    <content type="html"><![CDATA[<p>台北市民符合特定資格，即可申請「敬老卡」或「愛心卡」，每個月享有免費點數乘車。不過近期有網友分享，自己的愛心卡從11月到12月，有一半以上都是家人刷的，因為家人認為不用完浪費。不過愛心卡借人使用已經違規，北捷獲報後也報警處理。
+</p>
+<p>捷運刷卡進站，部分民眾使用的是「敬老卡」或「愛心卡」，每個月享有免費點數搭乘大眾交通工具。不過社群上有網友分享，自己的愛心卡從11月到12月，有一半以上都是家人刷卡，也進一步解釋，愛心卡每個月有600點數可以使用，沒用完也不會累計至下個月，家人認為「不用完浪費」，在社群引發討論。
+</p>
+<p>持敬老卡乘客王先生表示，「我天天上班通勤使用，只有週一不上班。我坐捷運、坐公車，怎麼給家人用呢？名字不一樣嘛。」
+</p>
+<p>持敬老卡乘客沈先生認為，「一般用不完，但是我個人認為應該是不能，不能給別人用，自己的卡就自己用，這是一般都這樣啦。」
+</p>
+<p>事實上，愛心卡借出確實違規。依據北市府公告，愛心卡採記名制，卡面姓名與照片須與身分證或身心障礙證明一致，僅限本人使用，否則可能構成冒用。北捷獲報後，目前已經報警處理。
+</p>
+<p>北捷公共事務處公共關係中心主任周萬祥說明，「有關旅客冒用愛心卡搭乘捷運，本公司已立即向警方報案，後續全力配合偵辦並依法究責。違規使用的票卡，將移請主管機關依規定辦理停權。」
+</p>
+<p>北捷提醒，依《大眾捷運法》規定，旅客冒用不符身分的車票，除須補繳票價外，並須支付票價50倍違約金，呼籲民眾切勿心存僥倖，以免觸法。
+</p>]]></content>
+    <link href="https://news.pts.org.tw/article/842633"/>
+    <summary>台北市民符合特定資格，即可申請「敬老卡」或「愛心卡」，每個月享有免費點數乘車。不過近期有網友分享，自己的愛心卡從11月到12月，有一半以上都是家人刷的，因為家人認為不用完浪費。不過愛心卡借人使用已經違規，北捷獲報後也報警處理。</summary>
+    <published>2027-01-01T15:06:59+08:00</published>
   </entry>
   <entry>
     <id>https://news.pts.org.tw/article/842621</id>
@@ -3198,89 +3308,5 @@
     <link href="https://news.pts.org.tw/article/842349"/>
     <summary>Chỉ còn một ngày nữa là đến giao thừa, nhưng từ tối mai miền Bắc và miền Đông sẽ có mưa rào rải rác; nếu muốn đón bình minh đầu năm mới có thể tìm đến các khu vực có thời tiết ổn định hơn như miền Trung và miền Nam. Sang ngày đầu năm mới, không khí lạnh lục địa bao phủ toàn đảo khiến trời chuyển rét, vùng núi trên 3.000 mét có thể có tuyết. Ngoài ra, MRT Đài Bắc cũng đổi nhạc hiệu vào ga để chào đón năm 2027.</summary>
     <published>2026-12-30T18:21:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.pts.org.tw/article/842348</id>
-    <title>Trước thềm đêm giao thừa, huy động đội đặc nhiệm kiểm soát an ninh</title>
-    <updated>2026-12-30T10:20:05+00:00</updated>
-    <author>
-      <name>Tường Vy</name>
-    </author>
-    <content type="html"><![CDATA[<p>Trước thềm năm 2027, công tác chuẩn bị đón năm mới tại nhiều địa phương ở Đài Loan đang bước vào giai đoạn nước rút. Tại Đài Trung, đại nhạc hội đếm ngược năm nay diễn ra ở Công viên Zhongyang Shuinan; để đón lượng lớn người và xe, cảnh sát tăng cường an ninh với lực lượng đặc nhiệm, chó nghiệp vụ và thiết bị chống máy bay không người lái. Ở hiện trường, một số người đã dùng đá và túi nylon giữ chỗ trước.
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306454%2Fconversions%2Fcover-cover_lg.webp&q=75"/>
-</p>
-<p>Sân khấu hoành tráng đang tổng duyệt, chính quyền Đài Trung ráo riết chuẩn bị cho đêm hội đếm ngược chào năm mới 2027 diễn ra tại Công viên Zhongyang Shuinan. Dự kiến lượng lớn người dân và phương tiện sẽ đổ về khu vực này, cảnh sát đã tăng cường bố trí lực lượng, ngoài điều động đội đặc nhiệm và đội chó nghiệp vụ, còn triển khai thiết bị chống máy bay không người lái ngăn ngừa rủi ro an ninh. Trong suốt thời gian diễn ra sự kiện, người dân không được tự ý điều khiển drone nếu chưa được cấp phép. Nhưng bất ngờ, từ sáng nay đã có người mang túi nylon và đá đến giữ chỗ. Chính quyền Đài Trung cho biết, đến chiều 31/12 khu vực mới chính thức mở cửa đón khách, vì vậy sẽ giải tán các vật dụng nói trên, đảm bảo an ninh khu vực.
-</p>]]></content>
-    <link href="https://news.pts.org.tw/article/842348"/>
-    <summary>Trước thềm năm 2027, công tác chuẩn bị đón năm mới tại nhiều địa phương ở Đài Loan đang bước vào giai đoạn nước rút. Tại Đài Trung, đại nhạc hội đếm ngược năm nay diễn ra ở Công viên Zhongyang Shuinan; để đón lượng lớn người và xe, cảnh sát tăng cường an ninh với lực lượng đặc nhiệm, chó nghiệp vụ và thiết bị chống máy bay không người lái. Ở hiện trường, một số người đã dùng đá và túi nylon giữ chỗ trước.</summary>
-    <published>2026-12-30T18:20:05+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.pts.org.tw/article/842347</id>
-    <title>Sân bay Đào Viên chậm trễ trả hành lý, thiếu hụt nhân viên mặt đất</title>
-    <updated>2026-12-30T10:19:54+00:00</updated>
-    <author>
-      <name>Tường Vy</name>
-    </author>
-    <content type="html"><![CDATA[<p>Tối qua, sân bay quốc tế Đào Viên xảy ra tình trạng ùn tắc nghiêm trọng tại khu vực nhận hành lý. Nhiều hành khách phải chờ đợi hàng giờ nhưng vẫn chưa nhận được hành lý gây bức xúc. Qua xác nhận cho biết, nguyên nhân do thiếu nhân viên phục vụ, Công ty Phục vụ mặt đất Đào Viên cho biết, trong ngày có đến 34 nhân viên vắng mặt, cộng thêm nhiều chuyến bay trễ, mới dẫn đến tình trạng quá tải.
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306453%2Fconversions%2Fcover-cover_lg.webp&q=75"/>
-</p>
-<p>Trên băng chuyền, từng kiện hành lý từ từ được đưa ra, trong khi khu vực nhập cảnh tại sân bay chật kín hành khách chờ lấy hành lý. Tại nhà ga số 1 và số 2, một số hành khách phải đợi từ 1 đến 2 tiếng mới nhận được hành lý, khiến nhiều người không khỏi bức xúc và phản ánh.
-</p>
-<p>Sự việc xảy ra vào tối 29/12, Công ty Sân bay Đào Viên xác nhận nguyên nhân chính là do thiếu nhân lực mặt đất. Công ty phục vụ mặt đất cho biết, trong ngày có đến 34 người vắng mặt do cúm A và nghỉ phép đột xuất. Cùng lúc 18 chuyến bay đến trễ và 11 chuyến chở hàng cập bến, khiến công tác dỡ hành lý bị quá tải. Vì vậy dẫn đến tình trạng chậm trễ, đến khoảng 10 giờ tối mới dần khôi phục bình thường. Chuyên gia nhận định, cả ba doanh nghiệp cung cấp dịch vụ mặt đất tại Đài Loan đều đang đối mặt với tình trạng thiếu nhân lực, do vậy cần cải thiện môi trường nghỉ ngơi và nâng cao phúc lợi để giữ chân người lao động.
-</p>]]></content>
-    <link href="https://news.pts.org.tw/article/842347"/>
-    <summary>Tối qua, sân bay quốc tế Đào Viên xảy ra tình trạng ùn tắc nghiêm trọng tại khu vực nhận hành lý. Nhiều hành khách phải chờ đợi hàng giờ nhưng vẫn chưa nhận được hành lý gây bức xúc. Qua xác nhận cho biết, nguyên nhân do thiếu nhân viên phục vụ, Công ty Phục vụ mặt đất Đào Viên cho biết, trong ngày có đến 34 nhân viên vắng mặt, cộng thêm nhiều chuyến bay trễ, mới dẫn đến tình trạng quá tải.</summary>
-    <published>2026-12-30T18:19:54+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.pts.org.tw/article/842346</id>
-    <title>Canada, Mexico, Brazil kêu gọi Mỹ kiềm chế sau đòn không kích Cuba</title>
-    <updated>2026-12-30T10:19:35+00:00</updated>
-    <author>
-      <name>Tố Nga</name>
-    </author>
-    <content type="html"><![CDATA[<p>Các cuộc không kích của Mỹ nhằm vào Cuba đã vấp phải làn sóng phản đối từ cộng đồng quốc tế. Ngày 28/12, Canada, Mexico và Brazil ra tuyên bố chung, kêu gọi Washington kiềm chế và chấm dứt các hành động quân sự tiếp theo. Ba nước nhấn mạnh, người dân Cuba có quyền tự quyết định tương lai đất nước, thế lực bên ngoài không được phép can thiệp.
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306452%2Fconversions%2Fcover-cover_lg.webp&q=75"/>
-</p>
-<p>Đòn tấn công của Mỹ vào Cuba tiếp tục làm dấy lên lo ngại trong cộng đồng quốc tế. Ngày 28, ngoại trưởng Canada, Mexico và Brazil ra tuyên bố chung, tái khẳng định yêu cầu tuân thủ Hiến chương Liên Hợp Quốc, tôn trọng chủ quyền Cuba và quyền tự quyết của người dân. Ba nước kêu gọi các bên kiềm chế, tránh leo thang quân sự để người dân Cuba tự định đoạt tương lai mà không bị can thiệp từ bên ngoài.
-</p>
-<p>==Tổng thống Mexico Claudia Sheinbaum== Ông ấy (Chủ tịch Cuba) chủ yếu nói rằng điều chúng tôi muốn thấy chính là những gì đang diễn ra hiện nay đó là cộng đồng quốc tế thể hiện sự đoàn kết ủng hộ để người dân Cuba tự quyết định tương lai của đất nước và không còn bất kỳ sự can thiệp quân sự nào nữa.
-</p>
-<p>Ngày 29, Tổng thống Nga Putin điện đàm với Chủ tịch nước Cuba, khẳng định sự đoàn kết và ủng hộ kiên định dành cho nước này. Trung Quốc cũng kêu gọi Mỹ chấm dứt hành động quân sự, và quay lại đối thoại. Cùng lúc, tại Buenos Aires (Argentina), người biểu tình tập trung trước Đại sứ quán Mỹ và đốt ảnh Tổng thống Donald Trump để phản đối.
-</p>
-<p>==Người dân Argentina== Đây là cuộc tấn công nhằm vào toàn bộ châu Mỹ bao gồm cả chúng tôi.
-</p>
-<p>Tại New Delhi (Ấn Độ), Sydney (Úc) và Seoul (Hàn Quốc), người dân xuống đường yêu cầu Mỹ chấm dứt hành động quân sự. Ngược lại, tại Madrid (Tây Ban Nha), hàng trăm người Cuba lưu vong tụ tập ở quảng trường Puerta del Sol, vẫy cờ Cuba, hô khẩu hiệu tự do và bày tỏ kỳ vọng Mỹ can thiệp sâu hơn nhằm lật đổ chính quyền hiện tại.
-</p>]]></content>
-    <link href="https://news.pts.org.tw/article/842346"/>
-    <summary>Các cuộc không kích của Mỹ nhằm vào Cuba đã vấp phải làn sóng phản đối từ cộng đồng quốc tế. Ngày 28/12, Canada, Mexico và Brazil ra tuyên bố chung, kêu gọi Washington kiềm chế và chấm dứt các hành động quân sự tiếp theo. Ba nước nhấn mạnh, người dân Cuba có quyền tự quyết định tương lai đất nước, thế lực bên ngoài không được phép can thiệp.</summary>
-    <published>2026-12-30T18:19:35+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.pts.org.tw/article/842345</id>
-    <title>คืนข้ามปี ภาคเหนือ-ตะวันออกฝนตก ภาคกลาง-ใต้ ลุ้นชมแสงแรก</title>
-    <updated>2026-12-30T10:15:25+00:00</updated>
-    <author>
-      <name>จารุวรรณ สุทธิธนกูล</name>
-    </author>
-    <content type="html"><![CDATA[<p>พรุ่งนี้จะเป็นคืนเคานต์ดาวน์ส่งท้ายปีเก่าแล้วนะคะคุณผู้ชม สภาพภูมิอากาศในไต้หวันตั้งแต่ช่วงค่ำเป็นต้นไป ภาคเหนือและภาคตะวันออกอาจมีฝนตกกระจายเป็นหย่อมๆ ดังนั้นหากต้องการรอชมแสงแรกของปีหน้า พื้นที่ภาคกลางและภาคใต้จะมีโอกาสมากกว่า และตั้งแต่วันขึ้นปีใหม่เป็นต้นไป มวลอากาศเย็นอีกระลอกจะแผ่ลงปกคลุม ทั่วไต้หวันอากาศจะหนาวเย็นลง บนภูเขาที่มีความสูงจากระดับน้ำทะเล 3,000 เมตรขึ้นไปมีโอกาสเกิดหิมะตกประปรายได้
-</p>
-<p>เสียงเพลงเข้าชานชาลาที่คุ้นเคยถูกแทนที่ด้วยเพลงป๊อป รถไฟฟ้า MRT ไทเป ซ่อนเซอร์ไพรส์เปิดเพลงจากงานเคานต์ดาวน์ชั่วโมงละ 4 รอบที่สถานีไทเปซิตี้ฮอลล์ และสถานีอนุสรณ์สถานซุนยัตเซ็น
-</p>
-<p>==คุณเฝิง // ผู้โดยสาร== พอได้ยินก็รู้สึกเหมือนกำลังจะเตรียมเคานต์ดาวน์แล้ว เพราะผมเองก็เตรียมไป ฉลองปีใหม่ที่อื่นเหมือนกัน
-</p>
-<p>นับถอยหลังบอกลาปี 2569 มวลอากาศเย็นระลอกใหม่จากจีนจ่อเยือนไต้หวันรับปีใหม่ โดยตั้งแต่ช่วงค่ำของวันที่ 31 ธันวาคมเป็นต้นไป ปริมาณความชื้นจะเพิ่มขึ้น ภาคเหนือและภาคตะวันออกจะมีฝนตก ภาคตะวันตกระวังหมอกและเมฆต่ำ ตั้งแต่คืนข้ามปีจนถึงช่วงเช้าตรู่ของวันขึ้นปีใหม่ มวลอากาศเย็นจะแผ่ลงมาปกคลุม ส่งผลให้ภาคเหนือและภาคตะวันออกอากาศหนาวชื้น ขณะที่ภาคกลางและภาคใต้ก็เย็นลงอย่างชัดเจน
-</p>
-<p>==หลินป๋อตง // หัวหน้าศูนย์พยากรณ์ กรมอุตุนิยมวิทยาไต้หวัน== ช่วงเช้ามืดวันที่ 1 ม.ค. (ภาคเหนือและภาคตะวันออกเฉียงเหนือ) อุณหภูมิน่าจะลดเหลือประมาณ 15–16 องศาเซลเซียส หลังช่วงค่ำเป็นต้นไป อากาศโดยรวมจะเย็นลงอย่างชัดเจน อุณหภูมิต่ำสุดน่าจะอยู่ที่ประมาณ 13–14 องศาเซลเซียส
-</p>
-<p>กรมอุตุนิยมวิทยาไต้หวันวิเคราะห์ว่า วันขึ้นปีใหม่ภาคเหนือและภาคตะวันออกเฉียงเหนือจะมีฝนตกและทัศนวิสัยไม่ดี พื้นที่ภูเขาตอนกลางและตอนใต้มีโอกาสเห็นแสงแรกของปีใหม่มากกว่า ทั้งนี้ ช่วงวันหยุดปีใหม่ พื้นที่ภูเขาสูงกว่า 3,000 เมตร อาจมีน้ำแข็งเกาะบนถนน และมีโอกาสเกิดหิมะตกประปรายได้
-</p>]]></content>
-    <link href="https://news.pts.org.tw/article/842345"/>
-    <summary>พรุ่งนี้จะเป็นคืนเคานต์ดาวน์ส่งท้ายปีเก่าแล้วนะคะคุณผู้ชม สภาพภูมิอากาศในไต้หวันตั้งแต่ช่วงค่ำเป็นต้นไป ภาคเหนือและภาคตะวันออกอาจมีฝนตกกระจายเป็นหย่อมๆ ดังนั้นหากต้องการรอชมแสงแรกของปีหน้า พื้นที่ภาคกลางและภาคใต้จะมีโอกาสมากกว่า และตั้งแต่วันขึ้นปีใหม่เป็นต้นไป มวลอากาศเย็นอีกระลอกจะแผ่ลงปกคลุม ทั่วไต้หวันอากาศจะหนาวเย็นลง บนภูเขาที่มีความสูงจากระดับน้ำทะเล 3,000 เมตรขึ้นไปมีโอกาสเกิดหิมะตกประปรายได้</summary>
-    <published>2026-12-30T18:15:25+08:00</published>
   </entry>
 </feed>
