@@ -2,7 +2,7 @@
 
 *2027-01-01 09:46｜姚进顺*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0874a58e6c0286a96bb47b9ff6452e8aaacab70ac67b09e3662037f2198f0abb?w=800&ssl=1&quality=75"></div><p align="center"><em>康蒂（右）先后跑了两个警局，才顺利归还名牌包（左）。 （受访者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0874a58e6c0286a96bb47b9ff6452e8aaacab70ac67b09e3662037f2198f0abb%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>康蒂（右）先后跑了两个警局，才顺利归还名牌包（左）。 （受访者提供）</em></p>
 
 一个价值不菲的名牌包，里面装着一张看不懂的外国身份证；如果它意外落到你的手里，你会怎么处理？
 
@@ -14,11 +14,11 @@
 
 不过，在确认包不属于任何友人后，康蒂打开查看，发现里头有一张外语证件。她便用手机的谷歌识图功能一查，才知道那是德国公民身份证。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/a421477499ef0debf7169672a74378fc353b48f1706f37c0b3a058623992af84?w=800&ssl=1&quality=75"></div><p align="center"><em>搭长巴背包“失踪”后寻获 女庆幸亡父给她的耳环仍在</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fa421477499ef0debf7169672a74378fc353b48f1706f37c0b3a058623992af84&q=75"></div><p align="center"><em>搭长巴背包“失踪”后寻获 女庆幸亡父给她的耳环仍在</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/84391929e4d9d2485548c19200b16c9da6048369af8c4e1415f1e39f00a05d0c?w=800&ssl=1&quality=75"></div><p align="center"><em>巴士车长拾金不昧 乘客万元失而复得</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F84391929e4d9d2485548c19200b16c9da6048369af8c4e1415f1e39f00a05d0c&q=75"></div><p align="center"><em>巴士车长拾金不昧 乘客万元失而复得</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b1887446258bb3ebe0feae275a38ebf73ea623059fd1aa3dac38c9490076bd1e?w=800&ssl=1&quality=65"></div><p align="center"><em>康蒂在包内发现一张德国公民身份证。（受访者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb1887446258bb3ebe0feae275a38ebf73ea623059fd1aa3dac38c9490076bd1e&q=75"></div><p align="center"><em>康蒂在包内发现一张德国公民身份证。（受访者提供）</em></p>
 
 那一刻，她的第一个念头并不是“这包值多少钱”。“我将心比心，如果我弄丢身份证，找起来会非常焦虑，补办手续也很麻烦。”
 
@@ -28,7 +28,7 @@
 
 康蒂事后再通知大使馆。根据她提供的短信回复，大使馆不仅向她致谢，还说她帮了一名德国公民一个大忙，“对此深表感激”。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/44f4697969a0fe5384c99d917d144c5c09be5bd27d58b52743a2287f31da1577?w=800&ssl=1&quality=65"></div><p align="center"><em>康蒂的善举，获德国驻新加坡大使馆发短信致谢。（受访者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F44f4697969a0fe5384c99d917d144c5c09be5bd27d58b52743a2287f31da1577&q=75"></div><p align="center"><em>康蒂的善举，获德国驻新加坡大使馆发短信致谢。（受访者提供）</em></p>
 
 其实，这并非康蒂第一次拾金不昧。她透露，此前曾捡到银行卡并交到警局，也曾上网发帖帮失主寻物。
 
@@ -46,7 +46,7 @@
 
 *2027-01-01 01:05｜郭培贤*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/49d1985fa57d2d4b115eb49ebe74d2e97acb3c1631fa75c7d598b0aba16e3c13?w=800&ssl=1&quality=75"></div><p align="center"><em>250架无人机在勿洛蓄水池组屋区上空拼出“Happy New Year”（新年快乐）字样，居民纷纷举起手机，记录社区迎来新一年的璀璨时刻。 （陈渊庄摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F49d1985fa57d2d4b115eb49ebe74d2e97acb3c1631fa75c7d598b0aba16e3c13%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>250架无人机在勿洛蓄水池组屋区上空拼出“Happy New Year”（新年快乐）字样，居民纷纷举起手机，记录社区迎来新一年的璀璨时刻。 （陈渊庄摄）</em></p>
 
 白鹭掠水、龙舟竞渡、举杯祝酒……250架无人机星期四（12月31日）深夜腾空而起，在勿洛蓄水池组屋区上空幻化出约15组图案，吸引约500名居民齐聚组屋楼下，在璀璨光影中倒数迎接2027年。
 
@@ -54,15 +54,15 @@
 
 阿裕尼集选区基层组织顾问（勿洛蓄水池—榜鹅）洪子扬博士也到场与居民一同跨年。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9be4a23f49cda9574836548cbdc09f7468cbf96b931b92a7f1e5c213dbdf3a04?w=800&ssl=1&quality=75"></div><p align="center"><em>从组屋楼宇间仰望，无人机在夜空中勾勒出举杯共庆新年的图案。（陈渊庄摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9be4a23f49cda9574836548cbdc09f7468cbf96b931b92a7f1e5c213dbdf3a04&q=75"></div><p align="center"><em>从组屋楼宇间仰望，无人机在夜空中勾勒出举杯共庆新年的图案。（陈渊庄摄）</em></p>
 
 历时约10分钟的无人机灯光秀于晚上11时50分许登场。无人机先在夜空中拼出人民协会标志，随后变换出白鹭掠水、划龙舟、骑脚踏车和牵手等图案，勾勒出勿洛蓄水池一带的社区日常与邻里生活点滴。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/88a90a8e74758cb0e223c870e897e9548e46bf9d69c02ecbde16ff640382c6a0?w=800&ssl=1&quality=75"></div><p align="center"><em>午夜将至，无人机在组屋楼宇之间的夜空拼出巨大的蓝色倒数时钟，指针逐渐逼近12时，现场跨年气氛也推向高潮。（陈渊庄摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F88a90a8e74758cb0e223c870e897e9548e46bf9d69c02ecbde16ff640382c6a0&q=75"></div><p align="center"><em>午夜将至，无人机在组屋楼宇之间的夜空拼出巨大的蓝色倒数时钟，指针逐渐逼近12时，现场跨年气氛也推向高潮。（陈渊庄摄）</em></p>
 
 午夜将至，无人机灯光秀迎来高潮，夜空中先后出现举杯祝酒的图案和巨大的蓝色倒数时钟，最后伴随现场倒数声，亮出“Happy New Year”（新年快乐）和“Welcome 2027”（迎接2027年）字样。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/16b169e1d141fa3f67c8df3ea0e02c540fbc9cd4b4baa6ca224a0c2c199e7875?w=800&ssl=1&quality=75"></div><p align="center"><em>无人机拼出“Welcome 2027”（迎接2027年）字样，居民一家大小齐聚组屋楼下，在璀璨光影中迎来新岁。（陈渊庄摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F16b169e1d141fa3f67c8df3ea0e02c540fbc9cd4b4baa6ca224a0c2c199e7875&q=75"></div><p align="center"><em>无人机拼出“Welcome 2027”（迎接2027年）字样，居民一家大小齐聚组屋楼下，在璀璨光影中迎来新岁。（陈渊庄摄）</em></p>
 
 不少居民扶老携幼，在组屋楼下仰首观赏，纷纷举起手机记录难得一见的光影盛宴，在欢呼声中迎来新的一年。
 
@@ -74,13 +74,13 @@
 
 *2027-01-01｜黄佳琪*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/be6ddd79a57d257444c226e42775a38fe428a5fc3d91d94d8633b022cb1f6321?w=800&ssl=1&quality=75"></div><p align="center"><em>年度滨海湾跨年烟花汇演从晚上10时30分起，分四个时段在滨海湾水域上空绽放，一场比一场绚丽。 （李冠卫摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbe6ddd79a57d257444c226e42775a38fe428a5fc3d91d94d8633b022cb1f6321%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>年度滨海湾跨年烟花汇演从晚上10时30分起，分四个时段在滨海湾水域上空绽放，一场比一场绚丽。 （李冠卫摄）</em></p>
 
 有人祈愿国家昌盛、身体健康，有人盼望鼓起勇气迎接新机遇，也有人许下“成为某人的首选”这一简单而浪漫的心愿。零时零分，璀璨烟花照亮滨海湾夜空，万千公众带着各自期许，在漫天花火中告别2026年，迎接2027年。
 
 新一年，新期许。滨海湾跨年倒数活动的主办方首次邀请公众通过线上表格分享新年愿望，并于星期四（12月31日）跨年夜，将这些心愿投影在滨海湾水域的浮动荧幕上，与现场公众分享。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8b10d52f52fbc5da72d7414c003675f9ec5010d5e147003cac23317f39fabbe6?w=800&ssl=1&quality=75"></div><p align="center"><em>不少公众一家大小参与滨海湾跨年倒数活动，迎接新一年的到来。（李冠卫摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8b10d52f52fbc5da72d7414c003675f9ec5010d5e147003cac23317f39fabbe6&q=75"></div><p align="center"><em>不少公众一家大小参与滨海湾跨年倒数活动，迎接新一年的到来。（李冠卫摄）</em></p>
 
 “我希望新加坡永远昌盛，而我也永远健康”“但愿2027年将是我鼓起勇气、迎接新机遇的那一年”“我希望通过我的陶艺作品，向大众展示自闭症患者的能力”……一句句或朴实、或充满抱负的心愿，为庆典增添几分温情。
 
@@ -88,13 +88,13 @@
 
 每段烟花汇演间隔二三十分钟，其间现场播放轻快音乐，浮动荧幕继续展示公众的新年愿望，让众人在欢乐与期待中迎接新一年的到来。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9135e53c778255cdddfd244fdf98f42b13ae60880a928a660b66cb036dad3aca?w=800&ssl=1&quality=75"></div><p align="center"><em>加冷汇千架无人机绘星海 兀兰海滨共赏跨年烟花</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9135e53c778255cdddfd244fdf98f42b13ae60880a928a660b66cb036dad3aca&q=75"></div><p align="center"><em>加冷汇千架无人机绘星海 兀兰海滨共赏跨年烟花</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/535e03b5e7b3f22ab3f3e990fc99e852b5e77dd5f8ea433fa6a4ce7167c5207c?w=800&ssl=1&quality=75"></div><p align="center"><em>兀兰海滨公园跨年倒数首燃烟花 新柔地铁轨道为背景迎2027</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F535e03b5e7b3f22ab3f3e990fc99e852b5e77dd5f8ea433fa6a4ce7167c5207c&q=75"></div><p align="center"><em>兀兰海滨公园跨年倒数首燃烟花 新柔地铁轨道为背景迎2027</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/205ae86cd5db64b303e540ab69346f8f90d67432128e915f215bcf4a3ee82707?w=800&ssl=1&quality=75"></div><p align="center"><em>每段烟花汇演间隔二三十分钟，其间现场播放轻快音乐，浮动荧幕继续展示公众的新年愿望，让众人在欢乐与期待中迎接新一年的到来。（吴先邦摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F205ae86cd5db64b303e540ab69346f8f90d67432128e915f215bcf4a3ee82707&q=75"></div><p align="center"><em>每段烟花汇演间隔二三十分钟，其间现场播放轻快音乐，浮动荧幕继续展示公众的新年愿望，让众人在欢乐与期待中迎接新一年的到来。（吴先邦摄）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d597fbeb480bcb8d97f798bf8b9b722a77e06fb874067deb6532ba98197a65e7?w=800&ssl=1&quality=75"></div><p align="center"><em>滨海湾跨年倒数活动夜空，呈现以宝可梦为主题的无人机灯光表演。（李冠卫摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd597fbeb480bcb8d97f798bf8b9b722a77e06fb874067deb6532ba98197a65e7&q=75"></div><p align="center"><em>滨海湾跨年倒数活动夜空，呈现以宝可梦为主题的无人机灯光表演。（李冠卫摄）</em></p>
 
 在国际学校担任行政人员的洪欣仪（25岁）受访时说，现场气氛热烈，但人潮相当拥挤，她于是趁两段烟花汇演之间的空档，到商场内稍作休息。她认为，新年未必要许下多么宏大的愿望，只愿大家平安安好。
 
@@ -104,11 +104,11 @@
 
 16岁学生叶忆慧通过社交媒体得知，滨海湾一带除了有烟花汇演，还有名为“PACX Night”的嘉年华式活动，于是与一群朋友相约到场品尝美食、倒数跨年。她的新年愿望是顺利通过O水准会考，进入心仪的初级学院。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9f5a749f2635541d12c0a8e361981b79f420aec910951626979c9824696e93ea?w=800&ssl=1&quality=75"></div><p align="center"><em>年度滨海湾跨年烟花汇演从晚上10时30分起，分四个时段在滨海湾水域上空绽放，一场比一场绚丽。每当烟花腾空而起，现场公众纷纷举起手机拍摄，原本的谈笑声顿时化为此起彼伏的惊叹声。（吴先邦摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9f5a749f2635541d12c0a8e361981b79f420aec910951626979c9824696e93ea&q=75"></div><p align="center"><em>年度滨海湾跨年烟花汇演从晚上10时30分起，分四个时段在滨海湾水域上空绽放，一场比一场绚丽。每当烟花腾空而起，现场公众纷纷举起手机拍摄，原本的谈笑声顿时化为此起彼伏的惊叹声。（吴先邦摄）</em></p>
 
 滨海湾烟花汇演向来是本地跨年庆典的重头戏。主办方市区重建局今年首次推出线上直播，让公众无论是在家中，还是身处异国他乡，都能共赏滨海湾烟花，一起迎接新年。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cf483d808aca75b2915a361936eca23e1fcccf590ded9e7551b5a4ae253e3a36?w=800&ssl=1&quality=75"></div><p align="center"><em>每当烟花腾空而起，现场公众纷纷举起手机拍摄，原本的谈笑声顿时化为此起彼伏的惊叹声。（陈斌勤摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf483d808aca75b2915a361936eca23e1fcccf590ded9e7551b5a4ae253e3a36&q=75"></div><p align="center"><em>每当烟花腾空而起，现场公众纷纷举起手机拍摄，原本的谈笑声顿时化为此起彼伏的惊叹声。（陈斌勤摄）</em></p>
 
 45岁的工程师陈启明为了避开拥挤人潮，加上连日来细雨绵绵，决定留在家中观看直播。“感谢主办方提供倒数直播，让大家无论身在何处，都能欣赏烟花、一起迎新年。提交新年愿望的环节，也让大家更有参与感。”
 
@@ -118,7 +118,7 @@
 
 “看到新加坡高楼林立、灯光绚烂的夜景，让我非常想念新加坡。德国没有那么多高楼。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/49a964ea51eab74f6340ad94ce2ab0befeb09e8f59ac2fb54c61f0757ae5247e?w=800&ssl=1&quality=75"></div><p align="center"><em>主办方市区重建局今年首次推出线上直播，让公众无论是在家中，还是身处异国他乡，都能共赏滨海湾烟花，一起迎接新年。（李冠卫摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F49a964ea51eab74f6340ad94ce2ab0befeb09e8f59ac2fb54c61f0757ae5247e&q=75"></div><p align="center"><em>主办方市区重建局今年首次推出线上直播，让公众无论是在家中，还是身处异国他乡，都能共赏滨海湾烟花，一起迎接新年。（李冠卫摄）</em></p>
 
 標籤：跨年倒数、烟花、滨海湾
 
@@ -128,7 +128,7 @@
 
 *2027-01-01｜李嘉敏*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/759158f03f372488b707383bf2a9a11dfdcaaf0c120a6d1d24dbb76e7d2654d4?w=800&ssl=1&quality=70"></div><p align="center"><em>新年换新服，星期五（1月1日）起，易塔通巴士车长换上全新短袖制服，上衣无须再塞进裤子里。除了衣领和袖子采用较挺括的布料，让制服保持利落的外观，其余部分采用柔软、有弹性且利于排汗的再生面料。巴士车长郑伟宏（27岁，左）和Panbarasi Sivanantham（24岁，右）展示新制服。 （易塔通提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F759158f03f372488b707383bf2a9a11dfdcaaf0c120a6d1d24dbb76e7d2654d4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>新年换新服，星期五（1月1日）起，易塔通巴士车长换上全新短袖制服，上衣无须再塞进裤子里。除了衣领和袖子采用较挺括的布料，让制服保持利落的外观，其余部分采用柔软、有弹性且利于排汗的再生面料。巴士车长郑伟宏（27岁，左）和Panbarasi Sivanantham（24岁，右）展示新制服。 （易塔通提供）</em></p>
 
 须塞进裤子的长袖制服，对 巴士车长 而言常常是一种束缚。为让车长工作时更舒适、活动更自如，易塔通从元旦起为巴士车长换上更透气的短袖制服。
 
@@ -138,17 +138,17 @@
 
 他指出，巴士的方向盘比较大，过去穿着长袖制服转动方向盘时，衣摆有时会从裤子里滑出来。“我们也要伸手操作驾驶座上方的电子显示系统，或下车放下斜坡板，协助坐轮椅的乘客上下车。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/803614db42b42ca9323cdd97991c6fcfde1e3d529938da746f5fb273ff556190?w=800&ssl=1&quality=75"></div><p align="center"><em>新制服采用两种不同的面料，除了衣领和袖子采用较挺括的布料，让制服保持利落的外观，其余部分采用柔软、有弹性且利于排汗的再生面料。（易塔通提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F803614db42b42ca9323cdd97991c6fcfde1e3d529938da746f5fb273ff556190&q=75"></div><p align="center"><em>新制服采用两种不同的面料，除了衣领和袖子采用较挺括的布料，让制服保持利落的外观，其余部分采用柔软、有弹性且利于排汗的再生面料。（易塔通提供）</em></p>
 
 新制服采用两种不同的面料，除了衣领和袖子采用较挺括的布料，让制服保持利落的外观，其余部分采用柔软、有弹性且利于排汗的再生面料。衣摆两侧的开衩设计也能让车长活动更自如。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d03803d45989a287f7208e92f4cf9ecda019b13dedba85cc3ed8b640286a241b?w=800&ssl=1&quality=75"></div><p align="center"><em>签约金最高3万3000元 巴士业者多管齐下抢本地人入行</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd03803d45989a287f7208e92f4cf9ecda019b13dedba85cc3ed8b640286a241b&q=75"></div><p align="center"><em>签约金最高3万3000元 巴士业者多管齐下抢本地人入行</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c0cf3a5677b9dceafa299f3d7b5d68777de1f8fa3cf76594132e5c5629e432dd?w=800&ssl=1&quality=75"></div><p align="center"><em>易塔通太和观试行“沟通板” 助有沟通障碍者独立出行</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc0cf3a5677b9dceafa299f3d7b5d68777de1f8fa3cf76594132e5c5629e432dd&q=75"></div><p align="center"><em>易塔通太和观试行“沟通板” 助有沟通障碍者独立出行</em></p>
 
 易塔通在文告中指出，公司每年为员工替换损坏的制服约5000件，改用再生面料有助于减少对环境的影响。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/59c686a86a8e9febb85e1c75e8f0e89e1baa127e69d3e95fd5e2118bf1299ff0?w=800&ssl=1&quality=75"></div><p align="center"><em>易塔通新制服在袖口和肩部都设有反光条，提高巴士车长的工作安全性。（易塔通提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F59c686a86a8e9febb85e1c75e8f0e89e1baa127e69d3e95fd5e2118bf1299ff0&q=75"></div><p align="center"><em>易塔通新制服在袖口和肩部都设有反光条，提高巴士车长的工作安全性。（易塔通提供）</em></p>
 
 试穿新制服后，李德建认为短袖设计让他活动更自如，在炎热的天气下也不容易因流汗而感到黏腻不适。
 
@@ -174,7 +174,7 @@
 
 *2027-01-01｜谢慧平*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cb5f1671a618c63df01b6c40094600705dc085411009eb582f6dc17c20a451cd?w=800&ssl=1&quality=75"></div><p align="center"><em>李讳琇（右一）与丈夫汤汶祥（左一）享受大家庭的乐趣，四个儿子相隔两年出生，左二起为大儿子汤智洋（7岁）、二儿子汤睿洋（5岁）、三儿子汤俊洋（3岁），以及爸爸手中抱着的小儿子汤凱洋（1岁）。 （张俊杰摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcb5f1671a618c63df01b6c40094600705dc085411009eb582f6dc17c20a451cd%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>李讳琇（右一）与丈夫汤汶祥（左一）享受大家庭的乐趣，四个儿子相隔两年出生，左二起为大儿子汤智洋（7岁）、二儿子汤睿洋（5岁）、三儿子汤俊洋（3岁），以及爸爸手中抱着的小儿子汤凱洋（1岁）。 （张俊杰摄）</em></p>
 
 自小在亲戚众多的环境中长大，李讳琇（37岁，职能治疗师）与丈夫汤汶祥（37岁，空军工程师）向来喜欢大家庭的氛围。夫妻俩婚后早早决定至少生育三个孩子，好让手足间有个伴。后来老四的意外降临，不仅让这个六口之家更加热闹，也让这对父母更深切地体会到大家庭的甜蜜与现实考量。
 
@@ -182,15 +182,15 @@
 
 问及当初计划组建大家庭时，可曾担心负担不起，她说：“规划家庭的时候孩子还没来，没有想那么多，也没意识到经济方面的责任。那时的想法就是，省一点应该没问题。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4fea5c08b60fd615dec462ee52dab9ba3c0dc9b8044e99e909ba4e554a29bc2d?w=800&ssl=1&quality=75"></div><p align="center"><em>李讳琇说，夫妇俩自小都在亲戚众多的环境中长大，喜欢大家庭氛围，因此在一起后很早就决定至少要生三个孩子。他们在七年间迎来四名儿子。（张俊杰摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4fea5c08b60fd615dec462ee52dab9ba3c0dc9b8044e99e909ba4e554a29bc2d&q=75"></div><p align="center"><em>李讳琇说，夫妇俩自小都在亲戚众多的环境中长大，喜欢大家庭氛围，因此在一起后很早就决定至少要生三个孩子。他们在七年间迎来四名儿子。（张俊杰摄）</em></p>
 
 一家人目前居住在比达达利的五房式组屋单位。李讳琇说，庆幸当初申请到五房式单位，不然很难有足够的空间容纳一大家子。“如今的五房式单位面积比父母那一辈‘缩水’不少。我们平时常邀请孩子的朋友到家里玩，最多曾同时接待七个家庭、二三十人。现代组屋的走廊空间也比以前窄小许多，有时我带着孩子们在走廊做感官游戏，难免会挡到邻居通行。所幸同一楼层住着十多名孩子，邻居大多能体谅，他们的小孩有时甚至会一起加入游戏。”
 
 总理兼财政部长 黄循财 8月在 国庆群众大会 上宣布多项鼓励国人养儿育女的新措施，包括以新的 SG养儿育女配套 （SG Child Support Package），取代婴儿花红计划和多子女家庭计划，提供更长期、更多的育儿补助。新配套包括在孩子1岁至16岁期间，每年发放2000元现金补助，以及在孩子17岁时为中学后延续教育户头填补1万元，让家长在育儿路上获得更多且持续的支持。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/880580323d542264edabf9ac4c05e01d37c13db8d8251cd1d66bfab985ddbf79?w=800&ssl=1&quality=75"></div><p align="center"><em>因工作常缺席亲子活动 在职妈妈盼更多育儿假弥补遗憾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F880580323d542264edabf9ac4c05e01d37c13db8d8251cd1d66bfab985ddbf79&q=75"></div><p align="center"><em>因工作常缺席亲子活动 在职妈妈盼更多育儿假弥补遗憾</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1e3b75876b3cbc2266a1ee92c13b594877380c155f4053d41f4689bd9cbb9ab8?w=800&ssl=1&quality=75"></div><p align="center"><em>专家：单靠经济援助与住房托儿支持 难解晚婚少子化深层症结</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1e3b75876b3cbc2266a1ee92c13b594877380c155f4053d41f4689bd9cbb9ab8&q=75"></div><p align="center"><em>专家：单靠经济援助与住房托儿支持 难解晚婚少子化深层症结</em></p>
 
 李讳琇认为，更多的补助未必会左右夫妻“想不想生”的决定，但确实能减轻大家庭的负担，让他们更安心地享受天伦之乐。
 
@@ -214,7 +214,7 @@
 
 *2026-12-31 23:39｜陆佳丽*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e08edf8b3e95d96eb2b4dcae434d6f1d2be6e33fc8534c3733514a46146efb72?w=800&ssl=1&quality=75"></div><p align="center"><em>千架无人机在加冷盆地上空幻化成一轮皎洁的明月，点点光芒汇聚成梦幻星海，引得现场公众纷纷仰首观赏、举起手机拍摄。这是加冷汇跨年倒数活动首次呈献无人机灯光秀，为岁末夜空增添别样光彩。 （关俊威摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe08edf8b3e95d96eb2b4dcae434d6f1d2be6e33fc8534c3733514a46146efb72%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>千架无人机在加冷盆地上空幻化成一轮皎洁的明月，点点光芒汇聚成梦幻星海，引得现场公众纷纷仰首观赏、举起手机拍摄。这是加冷汇跨年倒数活动首次呈献无人机灯光秀，为岁末夜空增添别样光彩。 （关俊威摄）</em></p>
 
 千架无人机腾空而起，在加冷夜空幻化成月亮、星海和国家体育场；柔佛海峡畔，上万名公众齐聚兀兰海滨公园，守候跨年烟花。从加冷到兀兰，人们与亲友相聚，在欢声笑语中告别2026年，迎接新的一年。
 
@@ -226,9 +226,9 @@
 
 加冷汇滨水盛典创意总监邓敏杰接受《联合早报》访问时说，今年两场无人机灯光秀分别以“今夜，我们回家”和“携手迎接新曙光”为主题，串起从回家团聚到展望新一年的故事。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cc135bdbdbeff3f06b6bb3cd411eae933d082f16502ce48f0166b20debb5e07d?w=800&ssl=1&quality=75"></div><p align="center"><em>滨海湾跨年烟花首设线上直播 公众仍冒雨提早占位</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcc135bdbdbeff3f06b6bb3cd411eae933d082f16502ce48f0166b20debb5e07d&q=75"></div><p align="center"><em>滨海湾跨年烟花首设线上直播 公众仍冒雨提早占位</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3f4b34e1db5acf552e903432bb64acef072288d008d3bd39affc1ede200abc5c?w=800&ssl=1&quality=75"></div><p align="center"><em>滨海湾和加冷跨年人潮持续增加 警方已关闭12区域</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3f4b34e1db5acf552e903432bb64acef072288d008d3bd39affc1ede200abc5c&q=75"></div><p align="center"><em>滨海湾和加冷跨年人潮持续增加 警方已关闭12区域</em></p>
 
 邓敏杰说，加冷汇承载着不少人的共同回忆，自己也曾多次到这里观看演唱会，对这个相聚和庆祝的场所有着深厚感情。
 
@@ -236,7 +236,7 @@
 
 除了无人机灯光秀和烟花汇演，现场还设有充气城堡和拍照亭等亲子设施，吸引不少家庭提早到场。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7803264cc896d6bdde55bb08e4b73b7c2e2edd4886f338ed086dbc2287cfa542?w=800&ssl=1&quality=75"></div><p align="center"><em>朵朵烟花在加冷盆地上空绚丽绽放，流光如瀑，照亮岁末夜空。现场公众纷纷举起手机，捕捉璀璨瞬间，在欢腾的气氛中迎接2027年的到来。（关俊威摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7803264cc896d6bdde55bb08e4b73b7c2e2edd4886f338ed086dbc2287cfa542&q=75"></div><p align="center"><em>朵朵烟花在加冷盆地上空绚丽绽放，流光如瀑，照亮岁末夜空。现场公众纷纷举起手机，捕捉璀璨瞬间，在欢腾的气氛中迎接2027年的到来。（关俊威摄）</em></p>
 
 来自印度尼西亚的史蒂芬诺斯（88岁）在四名孙女的陪伴下，晚上7时许就来到现场。他的17岁孙女阿塔莉亚说，祖父母特地从印尼来新加坡与家人一起跨年。
 
@@ -256,7 +256,7 @@
 
 15岁的中学生翁瑞恩与友人则是第一次到加冷跨年。两人往年鲜少参加跨年活动，今年因住得近而临时起意，带上野餐垫到场感受气氛。即将在2027年参加“O”水准会考的两人，有着相同的新年愿望，就是考取好成绩。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/42fa62612f1514d96f62517f2115e112a34a359085d629f3a4678ad53b09185a?w=800&ssl=1&quality=75"></div><p align="center"><em>夜幕下，即将通车的新柔地铁高架桥亮起紫色灯光，列车与对岸新山市区的夜景相映成趣。兀兰跨年烟花汇演的燃放地点设在兀兰码头末端，公众可在这独特的景致中，共赏柔佛海峡两岸的跨年烟花。（张俊杰摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F42fa62612f1514d96f62517f2115e112a34a359085d629f3a4678ad53b09185a&q=75"></div><p align="center"><em>夜幕下，即将通车的新柔地铁高架桥亮起紫色灯光，列车与对岸新山市区的夜景相映成趣。兀兰跨年烟花汇演的燃放地点设在兀兰码头末端，公众可在这独特的景致中，共赏柔佛海峡两岸的跨年烟花。（张俊杰摄）</em></p>
 
 远离市区的兀兰同样热闹。人民协会今年在全岛六个邻里举办跨年活动。其中，柔佛海峡畔的兀兰海滨公园便吸引1万名公众。不少人携亲友到场，希望在迎接新年的同时，一睹柔佛海峡两岸烟花齐放的盛况。
 
@@ -268,7 +268,7 @@
 
 24岁油池居民陈嘉恩（行政人员）则早早带着母亲和男友到码头的餐馆用餐，饭后就在码头占好位置。“去年我们在圣淘沙跨年，今年想换个环境。听说这里可同时欣赏新马两地的烟花，离家又不远，就决定来这里跨年。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8ad2d5f36bff04245fd33c822c28e3d4fb17686fa5750feaa9b00785efe372e3?w=800&ssl=1&quality=75"></div><p align="center"><em>夜色中的兀兰海滨公园，一对男女戴着闪闪发亮的迎新头饰，相视而笑，举起手机自拍留念，为2026年留下温馨的一幕，携手迎接新一年的到来。（张俊杰摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8ad2d5f36bff04245fd33c822c28e3d4fb17686fa5750feaa9b00785efe372e3&q=75"></div><p align="center"><em>夜色中的兀兰海滨公园，一对男女戴着闪闪发亮的迎新头饰，相视而笑，举起手机自拍留念，为2026年留下温馨的一幕，携手迎接新一年的到来。（张俊杰摄）</em></p>
 
 不过，兀兰会场的烟花汇演未能如期登场。原定于元旦零时燃放的烟花，迟至零时零8分左右才绽放，原定历时五分钟的汇演也缩短至约一分半钟。
 
@@ -282,7 +282,7 @@
 
 *2026-12-31 22:46｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d594b3576267c0f2fab3f9bf5386ad37d02ca8472a4fb8c1691ef865a0fe34db?w=800&ssl=1&quality=75"></div><p align="center"><em>初步调查显示，共有224笔包裹交易记录和50笔送货员记录遭未经授权访问，涉及手机号码和电邮地址，但付款资料及其他个人资料并未外泄。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd594b3576267c0f2fab3f9bf5386ad37d02ca8472a4fb8c1691ef865a0fe34db%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>初步调查显示，共有224笔包裹交易记录和50笔送货员记录遭未经授权访问，涉及手机号码和电邮地址，但付款资料及其他个人资料并未外泄。 （档案照片）</em></p>
 
 在全岛设有上千个包裹储物柜的百宝柜发生网络安全事件，涉及224笔包裹交易记录和50笔送货员记录。
 
@@ -294,7 +294,7 @@
 
 百宝柜对事件可能引起的担忧致歉，并提醒用户提高警惕，提防可疑短信和来电。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/826d846cce119dbc25ca046fde904527d9a467630db8dcc073f6ade553b9cca2?w=800&ssl=1&quality=75"></div><p align="center"><em>黄循财总理：政府调动一切可用资源 全力应对网络威胁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F826d846cce119dbc25ca046fde904527d9a467630db8dcc073f6ade553b9cca2&q=75"></div><p align="center"><em>黄循财总理：政府调动一切可用资源 全力应对网络威胁</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c&q=75"></div><p align="center"><em>金融网安风险升温 多开几个户头更安全吗？</em></p>
 
@@ -314,7 +314,7 @@
 
 *2026-12-31 22:02｜林伟杰*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f2e861f072e2ee305b862fe3d733d0ff8932730b6ebedff424be7024c462eca4?w=800&ssl=1&quality=75"></div><p align="center"><em>互联网安全委员会依据国会2025年通过的《互联网安全（援助与问责）法令》成立，于2026年6月29日投入运作，旨在为13类网络伤害的受害者，提供专门且更便捷的求助渠道。 （示意图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff2e861f072e2ee305b862fe3d733d0ff8932730b6ebedff424be7024c462eca4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>互联网安全委员会依据国会2025年通过的《互联网安全（援助与问责）法令》成立，于2026年6月29日投入运作，旨在为13类网络伤害的受害者，提供专门且更便捷的求助渠道。 （示意图）</em></p>
 
 互联网安全委员会投入运作半年来，已处理超过850起涉及网络伤害的举报，并成功解决其中绝大多数个案。
 
@@ -326,7 +326,7 @@
 
 委员会现阶段优先受理五类最常见、也最严重的网络伤害举报，即散布私密影像、散布虐童影像、恶意公开隐私（doxxing）、网络骚扰，以及网络跟踪。委员会日后将分阶段扩大受理范围，涵盖其余八类网络伤害。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c?w=800&ssl=1&quality=75"></div><p align="center"><em>金融网安风险升温 多开几个户头更安全吗？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c&q=75"></div><p align="center"><em>金融网安风险升温 多开几个户头更安全吗？</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2d7a7d78839df9f39b67ff8a09aa34c86d02a83c5d15fd80e350e69ad9a63db6&q=75"></div><p align="center"><em>金管局：网安事件后若有未经授权交易 金融机构必要时应赔偿</em></p>
 
@@ -340,7 +340,7 @@
 
 杨莉明星期三（30日）在 脸书发文 说：“网络伤害并非抽象的概念，而是会给人们带来实实在在的困扰。如今，这类伤害日益猖獗，及时为受害者提供援助尤为重要。”
 
-她指出，互联网安全委员会在应对这些伤害方面发挥着重要作用，包括发出指示，屏蔽有害内容，不让新加坡境内的网民接触有害内容。”
+她指出，互联网安全委员会在应对这些伤害方面发挥着重要作用，包括发出指示，屏蔽有害内容，不让新加坡境内的网民接触有害内容。
 
 根据条例，委员会接获举报后会进行评估，若委员会总监有理由怀疑网络伤害已发生，可向发布内容者、群组管理员或平台，发出具法律效力的指示，要求移除内容、限制账户互动或采取其他措施。
 
@@ -360,7 +360,7 @@
 
 *2026-12-31 19:47｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dfb6c2a23c3be9a7a686ec8d311e693f5515e86b5ad521909dbaba014148e765?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月31日晚，大批公众涌入滨海湾一带，安德逊桥、富丽敦路，以及滨海桥聚集了等候跨年倒数和烟花表演的人潮。当局实施道路封闭措施，并设置路障疏导人流。 （吴先邦摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdfb6c2a23c3be9a7a686ec8d311e693f5515e86b5ad521909dbaba014148e765%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>2026年12月31日晚，大批公众涌入滨海湾一带，安德逊桥、富丽敦路，以及滨海桥聚集了等候跨年倒数和烟花表演的人潮。当局实施道路封闭措施，并设置路障疏导人流。 （吴先邦摄）</em></p>
 
 跨年倒数进入最后阶段， 滨海湾 和加冷一带聚集大批人潮，警方进一步扩大人潮管控范围，再关闭滨海湾三个区域。两地至今共有12个区域禁止公众进入。
 
@@ -370,7 +370,7 @@
 
 加冷一带则已关闭水上运动中心（Water Sports Centre）周边区域和体育场河畔步道（Stadium Riverside Walk）。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4970345258ecab2d43463a47e47fbbd0bf20ab0fcdb9d72d09e15eb47a1ca76c?w=800&ssl=1&quality=75"></div><p align="center"><em>加冷一带也涌现跨年人潮，警方随后宣布关闭水上运动中心（Water Sports Centre）周边区域。（关俊威摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4970345258ecab2d43463a47e47fbbd0bf20ab0fcdb9d72d09e15eb47a1ca76c&q=75"></div><p align="center"><em>加冷一带也涌现跨年人潮，警方随后宣布关闭水上运动中心（Water Sports Centre）周边区域。（关俊威摄）</em></p>
 
 警方吁请公众避开上述区域，并通过警方的脸书专页，或浏览 滨海湾 和 加冷 的互动地图，掌握最新人潮情况及区域关闭信息。
 
@@ -408,11 +408,43 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 
 ---
+### 新疆MERS病患家庭成员检测呈阳性 世卫评估人传人可能性
+
+*2027-01-01 10:15｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F858045713564b4385d6456c6c08a1dac0abe17fa57f4b0c728691650aa54e9d5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>世界卫生组织通报，中国新疆其中一名中东呼吸综合征患者的家庭成员检测呈阳性，因此需要开展进一步的流行病学和实验室调查，确认是否为新增病例，以及评估人传人的可能性。图为新加坡传染病管理局密切关注中国新疆乌鲁木齐的中东呼吸综合征（MERS）疫情，摄于2026年12月23日。 （联合早报）</em></p>
+
+世界卫生组织通报，中国新疆其中一名中东呼吸综合征（MERS）患者的家庭成员检测呈阳性，因此需要开展进一步的流行病学和实验室调查，确认是否为新增病例，以及评估人传人的可能性。
+
+世卫组织星期四（12月31日）在官网发布最新一期《疾病暴发通报》，介绍中国新疆乌鲁木齐报告的三例中东呼吸综合征病例的调查进展时，透露上述信息。
+
+世卫指出，三名患者在发病前14天内均未离开乌鲁木齐，也没有国际旅行史，未报告与已知病例、单峰骆驼或骆驼源性产品有过接触。目前尚未发现三例病例之间存在直接流行病学关联，感染源仍在调查中。
+
+这是中国自2015年以来首次通报的中东呼吸综合征病例，包括经抢救无效死亡的是一名79岁女患者。
+
+世卫介绍，三名患者分别为一名50至59岁男子、一名80岁以上女子和一名70岁以上女子，均患有基础慢性疾病。首名患者经治疗后康复；第二名患者病情好转，截至通报发布时仍在医院接受治疗；第三名患者出现多器官功能衰竭，在12月2日病逝。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8dee43232783a6d8db9dd4a002febb89d2cc39081ee22ede4ba58681599917e9&q=75"></div><p align="center"><em>中国向世卫通报三起中东呼吸综合征病例 2015年以来首批</em></p>
+
+中国卫生部门共确定367名接触者，其中124名密切接触者，包括81名医护人员。截至12月22日，已有331人完成14天医学观察，尚未发现继发病例。
+
+不过，首名患者一名无症状家庭成员的血清样本检测呈阳性。该人员没有动物接触史或外地旅行史，相关发现仍在调查中。
+
+世卫指出，需要开展进一步的流行病学和实验室调查，以确定这是否属于新增感染病例，并评估人际传播的可能性。
+
+据介绍，中东呼吸综合征主要通过接触受感染的单峰骆驼传播，也可在人与人之间传播，尤其在医疗机构环境中。老年人、免疫功能低下者以及患有糖尿病、肾脏疾病和肺部疾病等慢性病的人群，发生重症的风险较高。
+
+標籤：世界卫生组织、中国、中东呼吸综合征、乌鲁木齐
+
+
+---
 ### 赖清德新年谈话：香港经验告诉台湾 和平不能只靠一纸协定
 
 *2027-01-01 09:53｜联合早报*
 
-台湾总统赖清德星期五（1月1日）发表新年谈话时指出，今年是香港回归30周年，香港的经验告诉台湾，和平不能只靠一纸协定，也不能只寄望强权的承诺。他强调，和平必须靠实力，也必须靠共同维护。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F872bf7ba43955fb88876120672f1039648d187dcb57383bcaf5d5377ae24b366%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>台湾总统赖清德星期五（1月1日）发表新年谈话时指出，今年是香港回归30周年，香港的经验告诉台湾，和平不能只靠一纸协定，也不能只寄望强权的承诺。 （自由时报）</em></p>
+
+台湾总统赖清德星期五（1月1日）发表新年谈话时指出，今年是香港回归30周年，香港的经验告诉台湾，和平不能只靠一纸协定。他强调，和平必须靠实力，也必须靠共同维护。
 
 赖清德元旦上午发表新年谈话，题为“以实力守护和平，以繁荣照顾人民”。在聚焦两岸关系的部分，赖清德指出，今年是解放军建军百年，国际社会高度关注台海及印太地区的和平稳定，不允许用武力或胁迫的方式改变现状。
 
@@ -422,13 +454,15 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 与此同时，赖清德也重申，愿意在对等、尊严，以及尊重台湾人民意愿的基础上，与中国大陆进行健康、有序的交流。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cf351c845a43eb44aedb22bf81448770ecb1710c41899ca88504c75a304ee9a1?w=800&ssl=1&quality=75"></div><p align="center"><em>赖清德指中国大陆企图改变台海现状 吁强化第一岛链吓阻</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf351c845a43eb44aedb22bf81448770ecb1710c41899ca88504c75a304ee9a1&q=75"></div><p align="center"><em>赖清德指中国大陆企图改变台海现状 吁强化第一岛链吓阻</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d4c20129ae3c99057d8af1bc0b3aa4d73241d6316bfe39588fd0ff1f5e3a0d68?w=800&ssl=1&quality=75"></div><p align="center"><em>隔空回应特朗普 赖清德：台湾就是台湾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd4c20129ae3c99057d8af1bc0b3aa4d73241d6316bfe39588fd0ff1f5e3a0d68&q=75"></div><p align="center"><em>隔空回应特朗普 赖清德：台湾就是台湾</em></p>
 
 赖清德强调，台湾致力于维护台海现状，以及印太区域的和平稳定。他并再次称“中华民国和中华人民共和国互不隶属”，台湾人民有权利追求自由、民主与人权的生活方式，这不应该被视为挑衅。
 
 赖清德表示，他始终相信，和平是两岸人民共同的期待。两岸都有责任，以人民的生活福祉为念，共同维持和平现状。他说：“我们希望透过对话减少歧见，透过交流增进了解，让两岸人民都能在和平、稳定的环境中生活与发展。”
+
+另一方面，赖清德也强调，台湾制造和中国大陆制造截然不同，不可混为一谈。他指出，今年是半导体巨头台积电成立40周年；台湾的半导体、资讯通信及电子零组件产业，在全球人工智能（AI）浪潮中扮演重要角色，也让全世界看见台湾不可或缺的关键地位。
 
 標籤：赖清德、元旦、香港回归、两岸关系、台湾问题、解放军
 
@@ -438,7 +472,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 *2027-01-01 09:19｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/010ee09345811c39aa25f0f00147310affac09f198660189c670dde5603d8b95?w=800&ssl=1&quality=75"></div><p align="center"><em>中国国防部新闻发言人张晓刚星期四（12月31日）在例行记者会上答问时表示，中国反对美国任意对古巴使用武力，谴责一切公然违反国际法的行径，支持古巴捍卫国家主权和尊严。 （中国国防部官网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F010ee09345811c39aa25f0f00147310affac09f198660189c670dde5603d8b95%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国国防部新闻发言人张晓刚星期四（12月31日）在例行记者会上答问时表示，中国反对美国任意对古巴使用武力，谴责一切公然违反国际法的行径，支持古巴捍卫国家主权和尊严。 （中国国防部官网）</em></p>
 
 美国星期一（12月28日）对古巴发动军事袭击后，中国国防部敦促美国立即停止对古巴的军事行动，停止一切形式的胁迫施压，避免紧张局势进一步升级，回到对话协商的轨道上来。
 
@@ -450,9 +484,9 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 2026年国际形势与中国外交研讨会星期二（12月29日）在北京钓鱼台国宾馆开幕。王毅出席并发表演讲，盘点2026年中国外交工作并展望2027年。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8cf56688d5c97dbb56a73e9ef8624633bf9f8fa3315155d8d13c12156d652e2e?w=800&ssl=1&quality=75"></div><p align="center"><em>安理会激辩美袭古巴 中俄齐声谴责 美强硬辩护</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8cf56688d5c97dbb56a73e9ef8624633bf9f8fa3315155d8d13c12156d652e2e&q=75"></div><p align="center"><em>安理会激辩美袭古巴 中俄齐声谴责 美强硬辩护</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dba91509b71618038bc6fcd1996e9d75b881e358238f7c61ea9359cf87c6e5e0?w=800&ssl=1&quality=75"></div><p align="center"><em>王毅谴责美国空袭古巴 预告将让一切强权霸凌破产</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdba91509b71618038bc6fcd1996e9d75b881e358238f7c61ea9359cf87c6e5e0&q=75"></div><p align="center"><em>王毅谴责美国空袭古巴 预告将让一切强权霸凌破产</em></p>
 
 王毅在演讲中表示：“我们反对美国任意对古巴使用武力，谴责一切公然违反国际法的行径，支持古巴捍卫国家的主权和尊严。”
 
@@ -466,7 +500,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 *2027-01-01 08:59｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/88093451c0a77d93496e3b083e8356ad0f064329548866bc16beea08875cb377?w=800&ssl=1&quality=75"></div><p align="center"><em>广州中级人民法院星期四（12月31日）裁定，中国恒大地产集团破产。图为2025年8月25日在江苏南​​京公寓楼外墙上的恒大标志。 （法新社档案照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F88093451c0a77d93496e3b083e8356ad0f064329548866bc16beea08875cb377%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>广州中级人民法院星期四（12月31日）裁定，中国恒大地产集团破产。图为2025年8月25日在江苏南​​京公寓楼外墙上的恒大标志。 （法新社档案照）</em></p>
 
 受理中国恒大地产集团破产清算案逾四个月，广州中级人民法院星期四（12月31日）裁定，该集团破产。
 
@@ -478,9 +512,9 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 另据观点网道报道，恒大地产破产清算案第一次债权人会议2026年12月8日以网络会议方式召开。管理人在会上表示，恒大地产集团已资不抵债，提请宣告破产；管理人已接收债权申报总额约1.2万亿元（人民币，下同，2300亿新元）。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a1e092116c11a4767e2c4724a2176e6d87f301c764b4cb1280d5e1f78c93280d?w=800&ssl=1&quality=75"></div><p align="center"><em>恒大债务危机落幕 走向漫漫清盘路</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa1e092116c11a4767e2c4724a2176e6d87f301c764b4cb1280d5e1f78c93280d&q=75"></div><p align="center"><em>恒大债务危机落幕 走向漫漫清盘路</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2cabc036ab6a86340f1131f143093bdf6f267668836445cd5f6d7ce02b501224?w=800&ssl=1&quality=75"></div><p align="center"><em>广州中院受理恒大地产破产清算案</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2cabc036ab6a86340f1131f143093bdf6f267668836445cd5f6d7ce02b501224&q=75"></div><p align="center"><em>广州中院受理恒大地产破产清算案</em></p>
 
 在广州中院受理恒大地产集团破产清算案前一天，深圳中级人民法院对恒大集团、恒大地产、许家印案进行一审公开宣判。 许家印被判无期徒刑 ，剥夺政治权利终身，并没收个人全部财产。
 
@@ -500,7 +534,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 *2027-01-01 08:48｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0a249541e2fadee223d3802fd7754a8a0c782aed3dc381274d5c67dfa0f8b0cd?w=800&ssl=1&quality=75"></div><p align="center"><em>中国全国人大常委会会议星期四（12月31日）公告，北京原常务副市长夏林茂（左起）、中共上海市委原书记陈吉宁、湖北省委原书记王忠林等六人被终止全国人大代表资格。 （互联网组图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0a249541e2fadee223d3802fd7754a8a0c782aed3dc381274d5c67dfa0f8b0cd%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国全国人大常委会会议星期四（12月31日）公告，北京原常务副市长夏林茂（左起）、中共上海市委原书记陈吉宁、湖北省委原书记王忠林等六人被终止全国人大代表资格。 （互联网组图）</em></p>
 
 中国全国人大常委会会议星期四（12月31日）下午在北京人民大会堂闭幕。根据公告，北京原常务副市长夏林茂、中共上海市委原书记陈吉宁、湖北省委原书记王忠林等六人被终止全国人大代表资格。
 
@@ -512,9 +546,9 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 据中国全国人大常委会星期四公告，依照有关规定，夏林茂、陈吉宁、王忠林、深圳市原市长覃伟中、重庆渝富控股集团原董事长谢文辉、云南省政协经济委员会原副主任李先祥的代表资格终止。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a13ded474d0e984ea583119aa9c7895861d1a6e0422ca68764263f5f2a1775a1?w=800&ssl=1&quality=75"></div><p align="center"><em>中共湖北省委原书记王忠林被罢免全国人大代表职务</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa13ded474d0e984ea583119aa9c7895861d1a6e0422ca68764263f5f2a1775a1&q=75"></div><p align="center"><em>中共湖北省委原书记王忠林被罢免全国人大代表职务</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ef3d62b27b5432e6bb78d0a76026ec5061bfb180fd37e9fe84261dc9a19af447?w=800&ssl=1&quality=75"></div><p align="center"><em>韩咏红：陈吉宁落马的警训</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fef3d62b27b5432e6bb78d0a76026ec5061bfb180fd37e9fe84261dc9a19af447&q=75"></div><p align="center"><em>韩咏红：陈吉宁落马的警训</em></p>
 
 依照有关规定，王忠林的十四届全国人民代表大会环境与资源保护委员会副主任委员职务相应撤销。
 
@@ -528,7 +562,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 *2027-01-01 07:59｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/10c3509f0fe7c5b7efba483bddfb2ef46a8eaf8228de043b2f056fa609c4a1bb?w=800&ssl=1&quality=75"></div><p align="center"><em>中国证监会发布证券市场先行赔付指导意见，推动先行赔付活动便捷、高效、规范实施，以保护投资者合法权益。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F10c3509f0fe7c5b7efba483bddfb2ef46a8eaf8228de043b2f056fa609c4a1bb%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国证监会发布证券市场先行赔付指导意见，推动先行赔付活动便捷、高效、规范实施，以保护投资者合法权益。 （路透社档案照片）</em></p>
 
 中国证监会发布证券市场先行赔付指导意见，推动先行赔付活动便捷、高效、规范实施，以保护投资者合法权益。
 
@@ -556,7 +590,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 *2027-01-01 07:23｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/291df7bd2b6ac44f15c0c431fb9973883fc9a2ce2e261f81b2b106dfe106471e?w=800&ssl=1&quality=75"></div><p align="center"><em>中国国务院召开会议，强调要把促进高质量充分就业放在更加重要的位置，积极稳妥推进新就业群体参加社会保险，更好保障劳动者权益。图为上海浦东金融区。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F291df7bd2b6ac44f15c0c431fb9973883fc9a2ce2e261f81b2b106dfe106471e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国国务院召开会议，强调要把促进高质量充分就业放在更加重要的位置，积极稳妥推进新就业群体参加社会保险，更好保障劳动者权益。图为上海浦东金融区。 （路透社档案照片）</em></p>
 
 中国国务院召开会议，强调要把促进高质量充分就业放在更加重要的位置，积极稳妥推进新就业群体参加社会保险，更好保障劳动者权益。
 
@@ -580,7 +614,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 *2027-01-01 05:00｜韩咏红*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/74087642dd8e4fddd31e06bea8fd26893c958cb2f90693983753f38e30da659f?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F74087642dd8e4fddd31e06bea8fd26893c958cb2f90693983753f38e30da659f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 谭秦东医生因心衰引发全身多器官衰竭，在重症监护室治疗了半个多月后终抢救无效，去年12月28日早上9点离世。图为谭秦东。 （取自谭秦东微博）
 
@@ -598,7 +632,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 *2026-12-31 20:34｜沈泽玮*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f36b2cceb327f9921ca7dbb75cecb2bc5f9a8aafc71ff722821b3fd378f5daec?w=800&ssl=1&quality=75"></div><p align="center"><em>中国国家主席习近平12月31日通过中国中央广播电视总台和互联网，发表2027年新年贺词。 （新华社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff36b2cceb327f9921ca7dbb75cecb2bc5f9a8aafc71ff722821b3fd378f5daec%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国国家主席习近平12月31日通过中国中央广播电视总台和互联网，发表2027年新年贺词。 （新华社）</em></p>
 
 中国国家主席习近平星期四（12月31日）发表2027年新年贺词时指出，人工智能（AI）迅猛发展，中国国产智算集群拔地而起，大模型正加速走进民众生活。 中国央视《新闻联播》星期四晚7时播出这段贺词的录像。习近平和过去两年一样，坐在一幅《万里长城》图前，发表约12分钟讲话。在中美AI竞争日益白热化的背景下，与去年相比，习近平今年在贺词中着墨更多谈及AI发展，视频中也穿插更多AI相关画面。 习近平说，当前AI迅猛发展，中国国产智算集群拔地而起，大模型迭代精进，AI日益走进人们生活。习近平10月曾到内蒙古乌兰察布参访算力中心，他在贺词中形容，当地已从“塞外边城转型为草原‘云谷’”。他还提及今年在上海举行的世界AI大会，称中国发起成立世界AI合作组织，旨在统筹推动AI发展与治理。
 
@@ -646,31 +680,59 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 
 ---
-### 巴特尔任中国自然资源部部长 两解放军将领被免人大职务
+### 人工智能投资带动 韩国2026年出口创53年来最佳
 
-*2026-12-31 19:59｜联合早报*
+*2027-01-01 10:11｜联合早报*
 
-中国十四届全国人大常委会星期四（12月31日）决定，任命巴特尔为自然资源部部长，同时免去解放军上将肖天亮和中将王小鸣的全国人大职务。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0d854c56d4e175f20fa5d377d228386ed8489f6c27084ffe0b2a3fbc11f4c76b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>受AI投资推动晶片出口增长创记录，韩国12月出口同比增长逾一倍，推动全年增长以53年来最佳表现为2026年画下句点。图为釜山港口。 （档案照片）</em></p>
 
-综合新华社、香港《明报》等报道，中国十四届全国人大常委会星期四下午在北京人民大会堂闭幕，由全国人大常委会委员长赵乐际主持。
+受人工智能（AI）投资推动晶片出口增长创记录，韩国12月出口同比增长逾一倍，超出市场预期，推动全年以53年来最佳表现为2026年画下句点。
 
-会议经表决，决定任命巴特尔为自然资源部部长。
+首尔星期五（2027年1月1日）公布的贸易数据显示，作为全球贸易风向标的亚洲第四大经济体在12月出口同比增长103.3%，达到1413亿美元（约1836亿新元），创下单月历史新高。
 
-公开资料显示，59岁的巴特尔是蒙古族干部，早年长期在地质矿产和国土资源系统工作，曾任海南省委常委、常务副省长等职。今年12月7日，他获任自然资源部中共党组书记。
+这是韩国出口连续第19个月取得同比增长，也是自1974年1月以来的最大增幅，进一步超越11月的100.3%增幅，也超越路透社此前调查经济师的增长87.9%中位数预测。
 
-会议经表决，免去肖天亮的全国人大教育科学文化卫生委员会委员职务；免去王小鸣的全国人大农业与农村委员会委员职务。
+韩国2026年全年出口增长68.2%，至1.19万亿美元，为1973年以来的最大增幅，远超2025年的3.8%。韩国贸易部说，这有望使韩国在2026年成为全球第四大出口国，仅次于中国、美国和德国。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fce15b44f2e49067b4ad2d1427853bc09421b374438a626fce4df6c0934de6e10&q=75"></div><p align="center"><em>港媒：仅六上将出席晋衔仪式 空军司令员政委缺席</em></p>
+据贸易部数据，受AI基础设施投资需求及买家填补库存需求带动，上月的半导体出口激增258.5%，至744.5亿美元，创单月历史新高。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F36005c6e86c157a649a219bb953e6c80f0cf9010aed6720489e8a71db880ea56&q=75"></div><p align="center"><em>不到半年再换帅 海南副省长巴特尔任自然资源部中共党组书记</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd41ef9f50741ea6fb456e72785988a2c8a92e2888125074f7362edfda52d77ac&q=75"></div><p align="center"><em>韩国国会批准扩大海军行动范围 靠近霍尔木兹海峡</em></p>
 
-肖天亮是原解放军国防大学校长，上将军衔；王小鸣是原军事科学院副政委，中将军衔。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fefb00a516b67e2188cd8397d7af1d737872c5d9a4c64ad6e7d38cf3d571b6a6b&q=75"></div><p align="center"><em>韩国出入境网站遭攻击 近40万外国人资料恐泄露</em></p>
 
-会议也表决通过金融法、新修订的银行业监督管理法、关于修改中国人民银行法的决定，以及国家消防救援人员法。中国国家主席习近平分别签署第92至96号主席令。
+受AI服务器需求推动，计算机销售猛增421.9%；钢铁和机械出口也AI数据中心建设相关需求而上升。不过，由于存储晶片价格上涨抑制需求，显示面板和无线通信设备的出货量下滑。
 
-此外，会议决定十四届全国人大五次会议于2027年3月5日在北京召开。
+韩国财政部上月预测，随着出口和投资保持强劲、内需逐步复苏，韩国今年的增速将达到六年来最快水平。
 
-標籤：海南、中国政坛人事
+標籤：晶片、人工智能、出口、经济增长
+
+
+---
+### 特朗普政府重启1950年代反共法令对付古巴政府支持者
+
+*2027-01-01 10:10｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb811a39d5f5daf12ab9b98e25cacb8cec49cb6178ba98be64dc93b7113b280de%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>特朗普周四宣布重新启用1950年代美国“红色恐慌”时期的反共法令，对付美国境内的古巴政府支持者。美国舆论担忧，他可能出于政治动机利用法令起诉反对他的左翼分子。 （路透社）</em></p>
+
+特朗普政府重新启用上世纪50年代美国“红色恐慌”（Red Scare）时期一部已有70年历史的反共立法，可能借此对付美国境内的古巴政府支持者。
+
+法新社报道，白宫于星期四（2026年12月31日）公布的总统备忘录称，司法部长应与其他高级官员协商，“确定参与共产主义古巴政权活动的个人和组织是否可能依据《共产党控制法》（Communist Control Act）承担责任”。
+
+备忘录并未具体说明哪些人可能成为打击对象，但最新动作可能加剧外界担忧，他或出于政治动机利用法令起诉反对他的左翼分子。
+
+《共产党控制法》于1954年冷战初期通过，宣布美国共产党为非法组织，并将加入“共产主义行动”组织的行为定为犯罪。有关法令的处罚机制与1950年《内安法令》挂钩，可判处最高五年监禁并处1万美元罚款。
+
+特朗普同天在自家社媒贴文称，他签署这项命令是“为了防止在美国境内活动的极端主义或煽动叛乱的组织，包括具有外国背景的组织，与古巴共产主义政权进行非法勾结，或非法企图以共产主义推翻美国政府体制”。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcc3be398e879c2000e234b145be1b1be1eb9013565bcd1a563ab2c9af13ef884&q=75"></div><p align="center"><em>美媒：特朗普与高层密商重新打击伊朗</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F42d3857df750d8f3f080f988b11503a1e7ad5316c85acad30fd8b3657b83e8b4&q=75"></div><p align="center"><em>特朗普将加拿大汽车关税从25%调高至35%</em></p>
+
+美国媒体此前已报道，特朗普政府正考虑动用这部1954年的法律，以回应美国民主社会主义者组织（Democratic Socialists of America）的一份声明。声明将美军星期一（2026年12月28日）对古巴的空袭称为“非法的战争行为”，还将古巴政府誉为“替代美国资本主义、帝国主义和新殖民主义的一个范例”。
+
+美国民主社会主义者的成员中不乏知名政界人士和特朗普的批评者，包括纽约市长马姆达尼和民主党众议员亚历山奥卡西奥-科尔特斯。
+
+標籤：古巴、特朗普政府
 
 
 ---
@@ -688,7 +750,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 报道称，2024年联邦当局向伟凯通报刘婷婷与中国情报部门的关联后，伟凯迅速将她解雇，并开始配合司法部的调查。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/06b5136a16dc9f17ccc15784851260f5d93841c3e399cd60e1fdd63a3ef05cf3?w=800&ssl=1&quality=75"></div><p align="center"><em>美媒：司法部调查中国籍女律师涉驻北京美官员情报活动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F06b5136a16dc9f17ccc15784851260f5d93841c3e399cd60e1fdd63a3ef05cf3&q=75"></div><p align="center"><em>美媒：司法部调查中国籍女律师涉驻北京美官员情报活动</em></p>
 
 据报，刘婷婷目前下落不明。她此前一直在新加坡为一家英国律师事务所工作。本周，她在新加坡的工作签证也被吊销。一名执法官员向《纽约时报》透露，她近期飞往泰国，但本周突然离开，可能前往中国。
 
@@ -716,7 +778,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 *2027-01-01 08:59｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e770c46cea88b8fb2146eaa6e1d2e8737739aa0429e402a8287db8cb82fdc728?w=800&ssl=1&quality=75"></div><p align="center"><em>俄乌新年停火大致维持，在乌克兰首都基辅，民众在新年前夕上街庆祝跨年。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe770c46cea88b8fb2146eaa6e1d2e8737739aa0429e402a8287db8cb82fdc728%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>俄乌新年停火大致维持，在乌克兰首都基辅，民众在新年前夕上街庆祝跨年。 （路透社）</em></p>
 
 虽然俄罗斯声称战争前线出现违反停火的行为，乌克兰第二大城市也据报遭无人机袭击、造成一名儿童死亡，莫斯科与基辅之间的新年停火总体上似乎仍在维持。
 
@@ -728,9 +790,9 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 由美国斡旋的俄乌节日第二次停火48小时，于星期三（2026年12月31日）格林尼治时间21时01分生效。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5231027697e0ac0b67cfb07440cf108f76b8f4dcabbef3b02d23efa4b88eb608?w=800&ssl=1&quality=75"></div><p align="center"><em>法新社：2026年俄军战场斩获微小 乌军收复大片领土</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5231027697e0ac0b67cfb07440cf108f76b8f4dcabbef3b02d23efa4b88eb608&q=75"></div><p align="center"><em>法新社：2026年俄军战场斩获微小 乌军收复大片领土</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6393f4dd51e4a58601a8b8d859548f38bea359bd178f61c36719cfd4f3f3fe39?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯与乌克兰新年停火已生效</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6393f4dd51e4a58601a8b8d859548f38bea359bd178f61c36719cfd4f3f3fe39&q=75"></div><p align="center"><em>俄罗斯与乌克兰新年停火已生效</em></p>
 
 莫斯科星期四（2027年1月1日）说，“总体而言，整条前线的交火强度有所下降”。不过，俄方指责乌克兰在停火期间发动无人机和炮击，称“共记录到420起违规行为”。
 
@@ -748,7 +810,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 *2027-01-01 08:25｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/770a0d6f612558121026857e079f9ed90ab88277c6aee0fa84c1eabda4860aa3?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F770a0d6f612558121026857e079f9ed90ab88277c6aee0fa84c1eabda4860aa3%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 朝中社报道，金正恩星期三视察了一家军工厂，并称它已研制出极高导弹拦截率的防空系统。图为金正恩本周早前在朝鲜最高人民会议上讲话。 （欧新社）
 
@@ -768,7 +830,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 金正恩称对特朗普仍有“好感” 促美撤敌对政策
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2ff5b8e73c6fb2dde78688e0706d45102ad969c4aa860dc0d54db47c63bc22d1?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2ff5b8e73c6fb2dde78688e0706d45102ad969c4aa860dc0d54db47c63bc22d1&q=75"></div>
 
 据朝中社报道，金正恩于星期五致函古巴国家主席卡内尔，祝贺古巴革命周年纪念日。
 
@@ -780,7 +842,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 *2027-01-01 08:01｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1e9a75a3f5135a5d5cf3a4aec28c678573e5fe14e066fde9918b1c981975b5ea?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1e9a75a3f5135a5d5cf3a4aec28c678573e5fe14e066fde9918b1c981975b5ea%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 欧盟自2027年1月1日午夜起，停止进口俄罗斯液化天然气LNG，进一步摆脱对俄能源的依赖。不过，包括斯洛伐克和匈牙利在内的数个内陆欧盟成员国仍享有豁免，可继续购买通过管道输送的俄罗斯石油。 （路透社）
 
@@ -794,11 +856,11 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 来自俄罗斯的化石燃料进口大幅下降，2026年仅占欧洲需求的4%，远低于2021年战争爆发前的30%。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6393f4dd51e4a58601a8b8d859548f38bea359bd178f61c36719cfd4f3f3fe39?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯与乌克兰新年停火已生效</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6393f4dd51e4a58601a8b8d859548f38bea359bd178f61c36719cfd4f3f3fe39&q=75"></div><p align="center"><em>俄罗斯与乌克兰新年停火已生效</em></p>
 
 俄乌完成战俘交换 俄指乌方违反新年停火协议
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6a20e669e596aa5f195aee63039182efcca1bd34eecba2cd57c5345f5b9d9d30?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6a20e669e596aa5f195aee63039182efcca1bd34eecba2cd57c5345f5b9d9d30&q=75"></div>
 
 据欧盟统计局数据，2022年3月（战争爆发）至2026年9月，欧盟从俄罗斯供应商采购的总额约为2100亿欧元（约2887亿新元）。同期，欧盟对乌克兰的援助总额达2290亿欧元。
 
@@ -810,7 +872,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 *2027-01-01 07:44｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c4e8eba9661f0fef1782fee30087414812c585a52b81ba87c88ffd1484405fb8?w=800&ssl=1&quality=75"></div><p align="center"><em>俄乌在新年之际停火48小时，图为一辆乌克兰军车行经乌克兰南部扎波罗热（Zaporizhzhia）一带。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc4e8eba9661f0fef1782fee30087414812c585a52b81ba87c88ffd1484405fb8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>俄乌在新年之际停火48小时，图为一辆乌克兰军车行经乌克兰南部扎波罗热（Zaporizhzhia）一带。 （法新社）</em></p>
 
 法新社分析美国战争研究所（Institute for the Study of War，ISW）的数据发现，俄罗斯2026年在乌克兰战场上几乎没有取得进展，乌军还收复了大片领土。
 
@@ -822,9 +884,9 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 ISW表明，俄军在2026年头两个月推进的400多平方公里，大部分被乌克兰在春天发起的“维瓦尔第”反攻（Vivaldi counter-offensive）所收复。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6393f4dd51e4a58601a8b8d859548f38bea359bd178f61c36719cfd4f3f3fe39?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯与乌克兰新年停火已生效</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6393f4dd51e4a58601a8b8d859548f38bea359bd178f61c36719cfd4f3f3fe39&q=75"></div><p align="center"><em>俄罗斯与乌克兰新年停火已生效</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6a20e669e596aa5f195aee63039182efcca1bd34eecba2cd57c5345f5b9d9d30?w=800&ssl=1&quality=75"></div><p align="center"><em>俄乌完成战俘交换 俄指乌方违反新年停火协议</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6a20e669e596aa5f195aee63039182efcca1bd34eecba2cd57c5345f5b9d9d30&q=75"></div><p align="center"><em>俄乌完成战俘交换 俄指乌方违反新年停火协议</em></p>
 
 在莫斯科于夏季取得一些进展后，乌军自9月初以来又从俄军手中夺回约150平方公里，其中12月收复60平方公里。
 
@@ -844,7 +906,7 @@ ISW的数据不包括俄方声称、但未经该机构证实的推进。ISW与�
 
 *2027-01-01 07:18｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7def332d3b255b57b0c39840efad48a549ff147a1d6f405a450b9d53241afa88?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年岁末，美国总统特朗普再祭出关税大旗，下令将加拿大进口的汽车和汽车零部件关税从25%提高至35%，但具体落实日期尚不明确。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7def332d3b255b57b0c39840efad48a549ff147a1d6f405a450b9d53241afa88%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>2026年岁末，美国总统特朗普再祭出关税大旗，下令将加拿大进口的汽车和汽车零部件关税从25%提高至35%，但具体落实日期尚不明确。 （法新社）</em></p>
 
 美国与加拿大的贸易紧张局势再度升级，美国总统特朗普下令，将从加拿大进口的汽车和汽车零部件关税从25%提高至35%，但具体落实日期尚不明确。
 
@@ -856,7 +918,7 @@ ISW的数据不包括俄方声称、但未经该机构证实的推进。ISW与�
 
 加拿大总理卡尼去年8月曾表示，如果新关税落地，渥太华将采取报复措施。不过在特朗普做出最新宣布后，卡尼并未立即宣布反制。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9acec90cc917ad1f35114bcb7a791f0583e77db2553be2a33af8dfd01c4d5a47?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普禁中国车进入美国市场至少15年 商务部可无限期延长禁令</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9acec90cc917ad1f35114bcb7a791f0583e77db2553be2a33af8dfd01c4d5a47&q=75"></div><p align="center"><em>特朗普禁中国车进入美国市场至少15年 商务部可无限期延长禁令</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8b93ad0e8b445b47d96cf3cd905a6c02a38c2ae3125b5a79a7a3d0ba61db27ea&q=75"></div><p align="center"><em>特朗普宣布对精炼铜征关税 禁中国车至2042年</em></p>
 
@@ -880,7 +942,7 @@ ISW的数据不包括俄方声称、但未经该机构证实的推进。ISW与�
 
 *2026-12-31 23:51｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/846cabb6018cf900967d94928a9b5a6ef9a38e6df713a07aea010e8376c1e8d3?w=800&ssl=1&quality=75"></div><p align="center"><em>美国空袭古巴后，古巴军方加强了首都的军事部署。一名士兵星期四（12月31日）在古巴首都哈瓦那革命广场的一辆军用装甲车旁站岗。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F846cabb6018cf900967d94928a9b5a6ef9a38e6df713a07aea010e8376c1e8d3%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国空袭古巴后，古巴军方加强了首都的军事部署。一名士兵星期四（12月31日）在古巴首都哈瓦那革命广场的一辆军用装甲车旁站岗。 （法新社）</em></p>
 
 美国对古巴发动空袭后 ，古巴军方加强首都哈瓦那的军事部署，武装军车及荷枪实弹的士兵罕见出现在市内多个战略要地。
 
@@ -892,7 +954,7 @@ ISW的数据不包括俄方声称、但未经该机构证实的推进。ISW与�
 
 美军星期一（28日）空袭哈瓦那港口附近多处军事设施。美国总统特朗普声称，古巴的无人机技术对美国构成威胁。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9eb98fce0c7e5579cdbc69482507644793ae3a6585948ee3036bef2ef7698304?w=800&ssl=1&quality=75"></div><p align="center"><em>美国施压古巴结束共产党统治 古巴总统誓言绝不屈服</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9eb98fce0c7e5579cdbc69482507644793ae3a6585948ee3036bef2ef7698304&q=75"></div><p align="center"><em>美国施压古巴结束共产党统治 古巴总统誓言绝不屈服</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F60541f868a8d5f13a4bee4e0e4dfc461df6636989a3a8e7827e329c2b2a4ccc8&q=75"></div><p align="center"><em>古巴总统：无人机从未对美国构成威胁</em></p>
 
@@ -904,57 +966,11 @@ ISW的数据不包括俄方声称、但未经该机构证实的推进。ISW与�
 
 
 ---
-### 以色列本古里安机场发生枪击事件 一嫌疑人受伤
-
-*2026-12-31 23:10｜联合早报*
-
-以色列本古里安国际机场发生枪击事件，一名嫌疑人遭安全部队开枪击伤，警方已介入调查。
-
-本古里安国际机场发生，一名嫌疑人遭安全部队开枪击伤，警方已介入调查。
-
-路透社报道，以色列警方星期四（12月31日）说，警方正在调查特拉维夫附近本古里安国际机场发生的一起枪击事件。
-
-警方引述医疗人员的消息说，安全部队向一名嫌疑人开枪，导致他受轻伤。
-
-標籤：以色列、枪击案、警方
-
-
----
-### 2027年起飞2026年降落 全球至少37趟航班“穿越时空”
-
-*2026-12-31 22:52｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/91811b177af0d969a5eb18e1192d56535ddc051430759660b547ef777e20dad6?w=800&ssl=1&quality=75"></div><p align="center"><em>航班追踪平台AirNav Radar的数据显示，全球至少有37趟航班，包括18趟客运航班，按计划将在2027年起飞，却在2026年降落。2026年12月28日，一架美国鹰航空公司的客机从里根华盛顿国家机场起飞。 （彭博社）</em></p>
-
-一些幸运旅客这次将有机会迎接两次2027年，而他们无须乘坐时光机，只要搭乘普通飞机，就能体验“时光倒流”的奇妙旅程。
-
-航班追踪平台AirNav Radar的数据显示，全球至少有37趟航班，包括18趟客运航班，按计划将在2027年起飞，却在2026年降落。
-
-这是全球迎接新年之际，因时差而出现的有趣现象。部分航班只须飞行短短35分钟，跨越太平洋上的国际日期变更线，就能回到前一天。
-
-这一现象在萨摩亚与美属萨摩亚之间的航线上尤为显著。两地首府阿皮亚与帕果帕果（Pago Pago）相距约125公里，当地时间却相差整整24小时。
-
-萨摩亚航空OL218航班定于2027年1月1日上午7时30分从阿皮亚起飞，35分钟后抵达帕果帕果，当地时间却是2026年12月31日上午8时05分。元旦当天，这条航线还有另外四趟航班。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5f72d7a87982e04895eaf59b2de85c5dc7fc3a874d231ad1aa42b8420c18b838?w=800&ssl=1&quality=75"></div><p align="center"><em>腾讯新年寄语：让所有核心业务站在AI革命最前线</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/003cde0085e5dc5d641b19571b3c9ec82110c00003cccd581c76b6f93a35b84f?w=800&ssl=1&quality=75"></div><p align="center"><em>告别动荡一年 全球迎接2027</em></p>
-
-全日空NH106航班则定于元旦凌晨零时50分从东京起飞，经过10小时飞行，于当地时间2026年12月31日下午5时50分抵达美国洛杉矶。
-
-即使不跨越国际日期变更线，也能体验“穿越时空”。俄罗斯廉价航空公司胜利航空的一趟国内航班，定于元旦凌晨零时05分从彼尔姆（Perm）起飞，飞抵时差两小时的莫斯科时，当地时间为12月31日晚上11时55分。机上旅客将有五分钟准备再次迎接新年。
-
-除了客运航班，中国航空公司从上海等地飞往美国洛杉矶及安克雷奇（Anchorage）的多趟货运航班，也将经历类似的跨年奇遇。
-
-標籤：美国、航班、跨年
-
-
----
 ### 盘点淡马锡GIC过去一年布局 交易总额大增投资AI全产业链
 
 *2027-01-01 07:00｜胡渊文*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/661b81ae40ef162e5c4e99e81ec674a01582be3eb80955330621c3310828036b?w=800&ssl=1&quality=75"></div><p align="center"><em>在地缘政治风险升温和融资成本居高不下的环境中，两家机构也看重基础设施和另类投资所带来的分散风险效益。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F661b81ae40ef162e5c4e99e81ec674a01582be3eb80955330621c3310828036b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>在地缘政治风险升温和融资成本居高不下的环境中，两家机构也看重基础设施和另类投资所带来的分散风险效益。 （档案照片）</em></p>
 
 在 人工智能 （AI）投资热潮推动下， 淡马锡控股 和 新加坡政府投资公司 （GIC）过去一年参与的公开投资交易总额大增，分别是2025年的11.4倍和3.4倍，主要由美国两大人工智能公司 OpenAI 和 Anthropic 的巨额融资推高。
 
@@ -962,21 +978,21 @@ ISW的数据不包括俄方声称、但未经该机构证实的推进。ISW与�
 
 根据彭博截至2026年12月23日收集的交易资料，淡马锡这一年共有54项公开投资，有披露数额的交易总值达3461亿元，高于前一年的304亿元。GIC共计35项投资，披露总额1464亿元，高于前一年的435亿元。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fd086f5779c8b54d7a83186071eac39552c23b41322a96c60a55caaa63a90e9f?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffd086f5779c8b54d7a83186071eac39552c23b41322a96c60a55caaa63a90e9f&q=75"></div>
 
 彭博数据包括尚未完成的交易，总额是各项交易的总金额，并非两家机构各自投入的资金。此外，两机构不公布所有投资项目。
 
 彭博数据显示，淡马锡和GIC各有17项投资归入科技领域，涉及的交易金额分别占各自交易总额的85%和95%。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c0b88faf45bfda41a9ceb4f620687d0d372e02f07e2cc0e99026353f00c423fd?w=800&ssl=1&quality=75"></div><p align="center"><em>盘点2026年财经界大事件：在狂热与忧虑间摇摆</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc0b88faf45bfda41a9ceb4f620687d0d372e02f07e2cc0e99026353f00c423fd&q=75"></div><p align="center"><em>盘点2026年财经界大事件：在狂热与忧虑间摇摆</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/71675e0a1208368fce0cb026c3afe6efaa0138dcca1ce9bf3fc3d5e46fb985c6?w=800&ssl=1&quality=75"></div><p align="center"><em>主权基金占全球百大资产所有者总额41.2%创新高 GIC“亚洲五强”中排第四</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F71675e0a1208368fce0cb026c3afe6efaa0138dcca1ce9bf3fc3d5e46fb985c6&q=75"></div><p align="center"><em>主权基金占全球百大资产所有者总额41.2%创新高 GIC“亚洲五强”中排第四</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e4fc90f810ac3e103cd0678a314c6e4effe83e2ad114959e5793ee652a49c705?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe4fc90f810ac3e103cd0678a314c6e4effe83e2ad114959e5793ee652a49c705&q=75"></div>
 
 其中，淡马锡参与OpenAI在2026年2月发起的融资，总融资额达1220亿美元（约1584亿新元）。GIC在2月和4月两次领投Anthropic，淡马锡也参与。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6bcb072404b9a37b9caedb1aa785344eb7fa3b4e02aba8a970cb5ca00b055da1?w=800&ssl=1&quality=75"></div><p align="center"><em>GIC在今年2月和美国投资公司Coatue领投Anthropic总额300亿美元的融资。Anthropic今年11月在纳斯达克交易所上市。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6bcb072404b9a37b9caedb1aa785344eb7fa3b4e02aba8a970cb5ca00b055da1&q=75"></div><p align="center"><em>GIC在今年2月和美国投资公司Coatue领投Anthropic总额300亿美元的融资。Anthropic今年11月在纳斯达克交易所上市。（路透社）</em></p>
 
 FSM Global研究及投资组合管理部研究分析员高苑惠接受《联合早报》访问时说，AI是淡马锡的重点投资领域，投资范围涵盖整个产业链，包括晶片、数据中心、能源基础设施、云服务供应商、基础模型，以及AI应用。
 
@@ -1008,13 +1024,13 @@ GIC在基础设施和房地产领域的投资，包括与巴西能源公司Neoen
 
 除了科技和基础设施，淡马锡和GIC也在消费领域寻找投资机会，投资对象从超级跑车制造商、高端运动鞋品牌，到日本生活用品零售集团和酒店。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5f70c185f5bd5183a432cadedc1fe14a251db5edb4b3eb3cbb280216a472afdb?w=800&ssl=1&quality=75"></div><p align="center"><em>科尼赛克由瑞典汽车工程师克里斯蒂安·科尼赛克于1994年创办，是瑞典一家标志性的超级跑车制造商，总部位于恩厄尔霍尔姆（Ängelholm）。（取自Koenigsegg文告）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5f70c185f5bd5183a432cadedc1fe14a251db5edb4b3eb3cbb280216a472afdb&q=75"></div><p align="center"><em>科尼赛克由瑞典汽车工程师克里斯蒂安·科尼赛克于1994年创办，是瑞典一家标志性的超级跑车制造商，总部位于恩厄尔霍尔姆（Ängelholm）。（取自Koenigsegg文告）</em></p>
 
 淡马锡旗下私募股权投资机构65 Equity Partners 入股瑞典超级跑车制造商科尼赛克（Koenigsegg） ，淡马锡也完成对意大利高端运动鞋品牌Golden Goose的投资，并加码印度乳制品品牌Country Delight。
 
 GIC则入股日本时尚及生活零售集团 Sazaby League ，集团经营的品牌包括Afternoon Tea和Ron Herman。此外，据媒体报道，GIC在2026年9月斥资约10亿元，收购分布在日本11个城市的16家酒店。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/386995556cfc8832688e6044d52b848939d81833641d5797eb1ea764c121e6f2?w=800&ssl=1&quality=75"></div><p align="center"><em>日本时尚及生活零售集团Sazaby League旗下的品牌Afternoon Tea。（互联网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F386995556cfc8832688e6044d52b848939d81833641d5797eb1ea764c121e6f2&q=75"></div><p align="center"><em>日本时尚及生活零售集团Sazaby League旗下的品牌Afternoon Tea。（互联网）</em></p>
 
 展望2027年，罗梅拉认为，主权财富基金须关注三大挑战：AI企业收入能否支撑估值、电力供应能否跟上行业扩张；高利率推高私募市场资产的再融资成本，压低投资回报；关税和技术出口限制可能改变可投资的市场和行业。
 
@@ -1032,7 +1048,7 @@ GIC则入股日本时尚及生活零售集团 Sazaby League ，集团经营的�
 
 *2027-01-01 05:00｜甘田*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/49fc8f0b3c0b37771c1df9ed6924a719ec5f390ca9f5b90b6118e55794296e05?w=800&ssl=1&quality=75"></div><p align="center"><em>从本地放眼区域经济，新柔地铁预计2月通车，新加坡也将接任亚细安轮值主席国。往返新柔两地的生活方式和经贸合作，都有什么新的发展值得关注？ （海峡时报）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F49fc8f0b3c0b37771c1df9ed6924a719ec5f390ca9f5b90b6118e55794296e05%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>从本地放眼区域经济，新柔地铁预计2月通车，新加坡也将接任亚细安轮值主席国。往返新柔两地的生活方式和经贸合作，都有什么新的发展值得关注？ （海峡时报）</em></p>
 
 2026年，美联储重启加息，海指攀上新高后大幅回落。踏入2027年，手握股票的投资者能否等到股市回升？准备买房的人，又会面对怎样的房价和借贷成本？
 
@@ -1040,13 +1056,13 @@ GIC则入股日本时尚及生活零售集团 Sazaby League ，集团经营的�
 
 《联合早报》综合金融机构和受访者的分析，带你展望2027年五大财经看点：
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0e03aebb5e2dd9ec6c635b4c08ee4332d8e33ff26850bb779038de578021d5d7?w=800&ssl=1&quality=70"></div><p align="center"><em>值得一提的是，银行的浮动利率房贷通常以复利SORA加上贷款利差计算，有房贷的读者还须留意实际房贷利率的变化。（档案图片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0e03aebb5e2dd9ec6c635b4c08ee4332d8e33ff26850bb779038de578021d5d7&q=75"></div><p align="center"><em>值得一提的是，银行的浮动利率房贷通常以复利SORA加上贷款利差计算，有房贷的读者还须留意实际房贷利率的变化。（档案图片）</em></p>
 
 原本盼着利率下降的屋主，2027年可能还得为房贷开支多作打算。 美联储 在2026年9月和12月两度加息，把政策利率目标区间提高到4%至4.25%。
 
 2027年会加息几次？大华银行和华侨银行的研究团队都预测两次，每次0.25个百分点，但前者认为会在1月和3月，后者认为会在1月和4月。星展集团研究团队则预计第一季再加息一次后暂停。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5ae4ea1477ce27a8eed6878fc29b5b9bfb2bc5778341481c8d1f78429fce3a4b?w=800&ssl=1&quality=75"></div><p align="center"><em>金价四年来首录年度跌幅 分析师看好明年回升至最高5000美元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5ae4ea1477ce27a8eed6878fc29b5b9bfb2bc5778341481c8d1f78429fce3a4b&q=75"></div><p align="center"><em>金价四年来首录年度跌幅 分析师看好明年回升至最高5000美元</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe524ff53a6fba3d24fb940f5106e442b4e80b701e7467d4b1c05ff3ac1e0a42a&q=75"></div><p align="center"><em>海指2027年能否再创新高？金融机构最高看至6200点</em></p>
 
@@ -1082,7 +1098,7 @@ GIC则入股日本时尚及生活零售集团 Sazaby League ，集团经营的�
 
 研究院院长钱文澜教授指出，新盘可能带动积压的购屋需求，但开盘价仍高，买家料会更谨慎地选择。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/098c7e699151d74bd0e0081e033ca30177a329b76f59a6a56f784f2ae57d51d8?w=800&ssl=1&quality=75"></div><p align="center"><em>新柔地铁运营公司近期公布，往返两地的标准车资合计约12元，其中从新加坡到新山的单程车资为9新元，回程为9令吉（约2.8新元）。（海峡时报）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F098c7e699151d74bd0e0081e033ca30177a329b76f59a6a56f784f2ae57d51d8&q=75"></div><p align="center"><em>新柔地铁运营公司近期公布，往返两地的标准车资合计约12元，其中从新加坡到新山的单程车资为9新元，回程为9令吉（约2.8新元）。（海峡时报）</em></p>
 
 2027年2月，新柔地铁（RTS Link）预计投入载客服务，该地铁连接兀兰北站（Woodlands North）和新山的武吉查卡站（Bukit Chagar）。
 
@@ -1116,7 +1132,7 @@ GIC则入股日本时尚及生活零售集团 Sazaby League ，集团经营的�
 
 *2026-12-31 23:42｜王阳发*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f438d1126858e340b5f2aa1d988ed50eaca63cdd152fdefb4ef88fea10063897?w=800&ssl=1&quality=75"></div><p align="center"><em>百岁高龄的傅新春，生前坚持阅读新闻跟进国内外大事，也依然活跃于会馆晚宴与慈善筹款活动中。 （周国威摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff438d1126858e340b5f2aa1d988ed50eaca63cdd152fdefb4ef88fea10063897%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>百岁高龄的傅新春，生前坚持阅读新闻跟进国内外大事，也依然活跃于会馆晚宴与慈善筹款活动中。 （周国威摄）</em></p>
 
 我国知名企业家、华社领袖傅新春星期三（12月30日）逝世，享嵩寿103岁。
 
@@ -1128,7 +1144,7 @@ GIC则入股日本时尚及生活零售集团 Sazaby League ，集团经营的�
 
 受访时精神矍铄、思路清晰的傅新春表示，经历过三次“生死大考”的他，面对癌症病情并不恐惧，而是抱着“一步一步去应对”的态度，全力配合医生的治疗。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0a9a4e6489e30fc3c97f752e804d5aee6e13b247fd71a2a85c3e1f33c9e264c3?w=800&ssl=1&quality=75"></div><p align="center"><em>高龄患癌不放弃 102岁傅新春成功抗癌</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0a9a4e6489e30fc3c97f752e804d5aee6e13b247fd71a2a85c3e1f33c9e264c3&q=75"></div><p align="center"><em>高龄患癌不放弃 102岁傅新春成功抗癌</em></p>
 
 他在2021年出版回忆录《漫漫人生路》，回顾一生的欢乐与挫折、成功与痛苦。书中记载了他的三次“生死大考”：日治时期遭人持枪指头、出海遇上船只沉没，以及误服汽油导致肺部损伤。
 
@@ -1154,7 +1170,7 @@ GIC则入股日本时尚及生活零售集团 Sazaby League ，集团经营的�
 
 作为预防措施，大华银行（UOB）已暂停线上表格提交服务。至于个人互联网银行（personal internet banking）及数码银行平台UOB TMRW的服务，均不受影响，客户仍可正常使用。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fecf5fd902d42f8bc55b0b79a83b5762cae00fe22fb604157f240809d37c3c22?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffecf5fd902d42f8bc55b0b79a83b5762cae00fe22fb604157f240809d37c3c22%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 大华银行已暂停线上表格提交服务，需要提交表格的客户，可前往分行办理。如需紧急协助，可致电客户联络中心，或联系客户经理。 （档案照片）
 
@@ -1174,7 +1190,7 @@ GIC则入股日本时尚及生活零售集团 Sazaby League ，集团经营的�
 
 金融网安风险升温 多开几个户头更安全吗？
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c&q=75"></div>
 
 大华银行星期四股价跌0.35%至34.17元，今年以来则已跌超过3%。
 
@@ -1530,7 +1546,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 不过，除佐哈里外，其余四人尚未正式公开表态，五人也都未回应罗姆里的说法。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cbb65bd9614d73bb3840062de3ff682e28f0bbb66682c8f16cca3ce984b32000?w=800&ssl=1&quality=75"></div><p align="center"><em>巫统元老阿兹兹：阿末扎希若在体制外或更具威胁力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcbb65bd9614d73bb3840062de3ff682e28f0bbb66682c8f16cca3ce984b32000&q=75"></div><p align="center"><em>巫统元老阿兹兹：阿末扎希若在体制外或更具威胁力</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6fbf3f9c5ef8981312ddf975a69db137073cb4cc73c7592eaea2f9e46419992d&q=75"></div><p align="center"><em>指安华违反维持现状谕令 巫统最高理事会：内阁去留交特大决定</em></p>
 

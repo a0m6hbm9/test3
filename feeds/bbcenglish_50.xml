@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2027-01-01T01:43:18+00:00</updated>
+  <updated>2027-01-01T02:07:11+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -41,16 +41,6 @@
     <published>2027-01-01T01:43:18+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cxr556j571y1o</id>
-    <title>Trump raises US auto tariffs on Canada in trade war escalation</title>
-    <updated>2026-12-31T23:49:15+00:00</updated>
-    <content type="html"><![CDATA[<p>Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cxr556j571y1o"/>
-    <summary>Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.</summary>
-    <published>2026-12-31T23:49:15+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo</id>
     <title>Child killer Mary Bell has died</title>
     <updated>2026-12-31T21:54:34+00:00</updated>
@@ -71,14 +61,34 @@
     <published>2027-01-01T00:03:29+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/cqe882jrwwweo</id>
-    <title>'This is no way to live': Cubans call for change after US strikes</title>
-    <updated>2026-12-31T17:51:20+00:00</updated>
-    <content type="html"><![CDATA[<p>Cubans in Havana tell the BBC about what change they wish to see in their country.
+    <id>https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo</id>
+    <title>Poker player, pilot and part-time wrestler among new Traitors contestants</title>
+    <updated>2027-01-01T02:07:11+00:00</updated>
+    <content type="html"><![CDATA[<p>The 23 contestants also include a political assistant, an A&E nurse, a bus driver, a farmer and a primary school teacher.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cqe882jrwwweo"/>
-    <summary>Cubans in Havana tell the BBC about what change they wish to see in their country.</summary>
-    <published>2026-12-31T17:51:20+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo"/>
+    <summary><![CDATA[The 23 contestants also include a political assistant, an A&E nurse, a bus driver, a farmer and a primary school teacher.]]></summary>
+    <published>2027-01-01T02:07:11+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cxr556j571y1o</id>
+    <title>Trump raises US auto tariffs on Canada in trade war escalation</title>
+    <updated>2026-12-31T23:49:15+00:00</updated>
+    <content type="html"><![CDATA[<p>Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cxr556j571y1o"/>
+    <summary>Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.</summary>
+    <published>2026-12-31T23:49:15+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/c6j99epwepd4o</id>
+    <title>'They only want change' - One Cuban's hope for the future of the island</title>
+    <updated>2027-01-01T02:05:31+00:00</updated>
+    <content type="html"><![CDATA[<p>The BBC spoke to a Cuban man, born the year of the revolution, about life on the island nation, and what he hopes comes next after US strikes targeted the country in December.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/c6j99epwepd4o"/>
+    <summary>The BBC spoke to a Cuban man, born the year of the revolution, about life on the island nation, and what he hopes comes next after US strikes targeted the country in December.</summary>
+    <published>2027-01-01T02:05:31+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo</id>
@@ -99,16 +109,6 @@
     <link href="https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo"/>
     <summary>Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.</summary>
     <published>2026-12-31T12:34:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo</id>
-    <title>Stop young people being 'left behind', archbishop to say in new year speech</title>
-    <updated>2027-01-01T00:23:20+00:00</updated>
-    <content type="html"><![CDATA[<p>Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo"/>
-    <summary>Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.</summary>
-    <published>2027-01-01T00:23:20+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq8jje2vvj7xo</id>
@@ -251,6 +251,16 @@
     <published>2026-12-31T22:07:12+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo</id>
+    <title>Stop young people being 'left behind', archbishop to say in new year speech</title>
+    <updated>2027-01-01T00:23:20+00:00</updated>
+    <content type="html"><![CDATA[<p>Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo"/>
+    <summary>Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.</summary>
+    <published>2027-01-01T00:23:20+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo</id>
     <title>Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations</title>
     <updated>2026-12-31T20:15:31+00:00</updated>
@@ -279,36 +289,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c6d99l5721g3o"/>
     <summary>The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.</summary>
     <published>2026-12-31T21:46:27+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmx22y85enewo</id>
-    <title>Wildcats breed in England for first time in a century</title>
-    <updated>2026-12-31T16:30:59+00:00</updated>
-    <content type="html"><![CDATA[<p>The critically endangered species has been spotted after being released in Somerset in 2025.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmx22y85enewo"/>
-    <summary>The critically endangered species has been spotted after being released in Somerset in 2025.</summary>
-    <published>2026-12-31T16:30:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqvggpd251g3o</id>
-    <title>Mother found dead at Dulwich home helped women flee violence, family say</title>
-    <updated>2026-12-31T15:45:42+00:00</updated>
-    <content type="html"><![CDATA[<p>Melanie Carew's family say she "always believed in the best of people", after her death on Monday.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqvggpd251g3o"/>
-    <summary>Melanie Carew's family say she "always believed in the best of people", after her death on Monday.</summary>
-    <published>2026-12-31T15:45:42+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c39ww88kpjpro</id>
-    <title>UK woman trafficked to Epstein ranch, New Mexico investigation alleges</title>
-    <updated>2026-12-31T10:11:44+00:00</updated>
-    <content type="html"><![CDATA[<p>The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c39ww88kpjpro"/>
-    <summary>The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.</summary>
-    <published>2026-12-31T10:11:44+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c920x27re746o</id>

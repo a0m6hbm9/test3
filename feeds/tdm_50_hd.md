@@ -2,7 +2,7 @@
 
 *2027-01-01 09:02｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/b081d0a10147814e299ef83f0ef69993.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fb081d0a10147814e299ef83f0ef69993.jpg&q=75"></div>
 
 (澳門電台消息) 行政長官岑浩輝今（1）日表示，國家主席習近平發表的 2027年新年賀詞中，提到祖國是港澳長期繁榮穩定的堅實依託，充分彰顯了習主席及中央對澳門特區的關心和支持，對特區政府及全體澳門市民起着莫大的激勵和鼓舞作用，也給予澳門更強底氣，在主動對接國家“十五五”規劃，全力推進特區“三五”規劃的道路上，對奮發同行維護長期繁榮穩定，更好融入和服務國家發展大局充滿信心。岑浩輝代表特區政府和澳門社會各界，衷心感謝習主席和中央的重視與關愛。
 
@@ -18,7 +18,7 @@
 
 *2027-01-01 07:00｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/151c415ba5ec938995fce31ba60d6e84.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F151c415ba5ec938995fce31ba60d6e84.jpg&q=75"></div>
 
 (澳門電台消息) 踏入 2027年，本澳多項新法及措施元旦日起生效。其中出生津貼增至 8,000元，並實施階梯式育兒增補津貼，父母排序第 2的合資格幼兒，在現有每年 1.8萬元育兒津貼基礎上，每年增補 9,000元、排序第 3或之後的幼兒每年增補 1.8萬元；居於內地的澳門居民醫保津貼範圍擴至內地全境；長者公寓使用費調整至 75折；僱員法定年假日數元旦日起調升，在現有每年 6日年假基礎上，年資每滿 2年增加 1日，最多可享 12日年假。
 
@@ -42,11 +42,47 @@
 
 
 ---
+### 宋敏莉:以法治之力護澳門繁榮 以公正之心守萬家安寧
+
+*2027-01-01 10:16｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F304aed8f483dcefc02283be0ff7ce277.jpg&q=75"></div>
+
+(澳門電台消息) 辭舊迎新之際，國家主席習近平發表2027年新年賀詞，強調“祖國是港澳長期繁榮穩定的堅實依託”，飽含對港澳發展的深切關懷和堅定支持。
+
+中央港澳辦今日上午發表題為《“三十而立” 更加堅定自信》的文章，深刻總結香港回歸祖國三十年“一國兩制”的成功實踐經驗，指出要確保“一國兩制”實踐行穩致遠，必須將維護國家主權、安全、發展利益作為“一國兩制”方針的最高原則，必須堅持統籌發展和安全，必須堅持以民為本的施政理念。文章對澳門同樣具有重要啟示。
+
+終審法院院長宋敏莉表示，法治是“一國兩制”行穩致遠的重要保障。澳門特區法院對祖國堅實依託的最好回應，就是把中央的關懷與支持轉化為實實在在的司法公正與社會安定，讓廣大市民在穩定的法律預期中安居樂業。
+
+宋敏莉指出，特區法院將堅定履行憲制使命，嚴格依據憲法和基本法公正司法，堅決維護國家安全和特區憲制秩序，築牢“愛國者治澳”的法治根基。面對外部環境的不確定性，法院將以公正高效的司法裁判增強市場主體信心，在築牢安全底線的同時，為特區經濟適度多元發展、橫琴粵澳深度合作區建設和粵港澳大灣區高質量發展營造公平透明、可預期的法治環境。
+
+宋敏莉強調，澳門的獨特優勢，根在“一國兩制”，利在內聯外通。特區法院將深化與內地法院的司法交流協作，推動跨境民商事糾紛高效化解，助力澳門融入和服務國家發展大局；同時善用中葡雙語法律文化積澱，發揮連結中國與葡語國家司法機構的橋樑作用。
+
+宋敏莉表示，人民群眾對美好生活的嚮往，是司法工作的價值追求。澳門特區法院將堅持以民為本，努力辦好每一宗案件，不斷增強市民的獲得感、幸福感、安全感。法院將以穩健司法守護萬家燈火，為澳門長期繁榮穩定和中華民族偉大復興貢獻堅實力量！
+
+
+---
+### 張永春:夯實法治根基 確保“一國兩制”實踐行穩致遠
+
+*2027-01-01 10:02｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Ffdf17cd90aeca2003e749846c3b34961.jpg&q=75"></div>
+
+(澳門電台消息) 國家主席習近平發表二零二七年新年賀詞，回顧國家過去一年取得的驕人成績，指出祖國是港澳長期繁榮穩定的堅實依託，鼓勵全國各族人民在新時代勇擔歷史重任，不忘來路，堅守正路，走好新的長征路。
+
+立法會主席張永春指出，習近平主席的新年賀詞充滿溫度與力量，讓全國人民倍感鼓舞，也充分體現了對澳門的關懷與支持，澳門社會各界同全國人民一樣深受激勵，必將堅定信心、把握機遇，在行政長官的帶領下積極全面落實中央部署，保持澳門社會大局穩定，促進經濟適度多元發展。
+
+張永春表示，國務院港澳事務辦公室發表港澳平署名文章，總結香港回歸祖國三十年來實踐“一國兩制”事業的規律性認識，勉勵在“一國兩制”實踐的新階段不斷開創新局面、創造新輝煌。張永春指出，港澳平的署名文章也為澳門今後的工作指明了方向，立法會將堅定不移地堅持和維護行政主導原則，嚴格按照《澳門基本法》履行立法和監督職責，夯實“一國兩制”法治根基，確保澳門長期繁榮穩定。
+
+張永春強調，在新的一年立法會將認真學習貫徹習近平主席系列重要講話和指示精神，堅定維護國家主權、安全和發展利益，持續鞏固行政與立法良性互動的格局；將一如既往支持行政長官和特區政府依法施政，重點就維護國家安全、提升治理效能、促進經濟適度多元發展、加快澳琴規則銜接、機制對接等立法項目積極開展工作；推動議員深入社區調研，為特區政府全面落實“三五”規劃、加快橫琴合作區建設獻計獻策，充分發揮溝通政府和市民的橋樑作用；不斷加強自身建設，健全各項議事規則，優化會務流程，善用電子政務提升輔助部門的工作效能，加強同市民大眾的溝通。立法會將不斷提高政治站位，堅定維護國家主權、安全和發展利益，始終從國家與澳門整體利益出發做好參政議政工作，為推動澳門更好融入和服務國家發展大局，為“一國兩制”事業行穩致遠作出更大貢獻。
+
+
+---
 ### 美環保局長李修頓兼任駐聯合國代理大使
 
 *2027-01-01 09:27｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/612dbbd2826990eac20452117e1567be.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F612dbbd2826990eac20452117e1567be.jpg&q=75"></div>
 
 (澳門電台消息) 美國總統特朗普宣布，由環境保護局長李修頓兼任美國常駐聯合國代理大使，接替即將轉任白宮新聞秘書的華爾茲。
 
@@ -60,11 +96,11 @@
 
 *2027-01-01 08:42｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/d02e4c73a731ed3d191d6847b1da68c8.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fd02e4c73a731ed3d191d6847b1da68c8.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/202faf386346935ed7a0518d6cfeb1b8.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F202faf386346935ed7a0518d6cfeb1b8.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/aac7af55a64bab77d53786ec9c2906c0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Faac7af55a64bab77d53786ec9c2906c0.jpg&q=75"></div>
 
 (澳門電台消息) 北京天安門廣場舉行 2027年元旦升旗儀式。
 
@@ -76,7 +112,7 @@
 
 *2027-01-01 08:27｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/98f81d05e707699bf9bd22ad78363f25.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F98f81d05e707699bf9bd22ad78363f25.jpg&q=75"></div>
 
 (澳門電台消息) 古巴國家主席迪亞斯卡內爾表示，古巴堅信可通過相互尊重、嚴肅且負責任的對話，處理與美國的矛盾。
 
@@ -118,7 +154,7 @@
 
 *2027-01-01 07:52｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/1adc094bb1953269095cbcf7d4728626.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F1adc094bb1953269095cbcf7d4728626.jpg&q=75"></div>
 
 (澳門電台消息) 本澳受冬季季風影響，今日元旦 (1日) 早上天氣清涼。氣象局表示，截至今早 7時，大潭山氣象局站錄得最低溫 14.8℃，較昨日早上低約 4℃。
 
@@ -130,13 +166,13 @@
 
 *2027-01-01 06:56｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/358a4413856e8ab144613292124c16df.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F358a4413856e8ab144613292124c16df.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/5f191525d24562ee30a698715dbf0ced.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F5f191525d24562ee30a698715dbf0ced.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/cc7f1bac62517f0a5a8d3422f4d1e6eb.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fcc7f1bac62517f0a5a8d3422f4d1e6eb.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/17b12db2d05d41be75e46977b0a6c1a2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F17b12db2d05d41be75e46977b0a6c1a2.jpg&q=75"></div>
 
 (澳門電台消息) 亞洲各地舉行不同活動迎接 2027年。在北京，大鐘寺踏入凌晨零時敲響永樂大鐘 108下，對應 12個月、24節氣與 72物候的總和，寓意時序圓滿、一元復始；60多公里外的八達嶺長城同步擊響祈福鼓陣相呼應，以鐘鼓齊鳴迎新歲。
 
@@ -150,7 +186,7 @@
 
 *2027-01-01 06:23｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/2341d85ff46f582ee53b70809c02c59e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F2341d85ff46f582ee53b70809c02c59e.jpg&q=75"></div>
 
 (澳門電台消息) 治安警公布，除夕 (2026年12月31日) 全日，本澳各口岸共有約 72.6萬人次出入境，其中入境 37.9萬人次，出境 34.7萬人次。
 
@@ -162,47 +198,47 @@
 
 *2027-01-01 00:58｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/0507d054fed092061f56a718606a98c7.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F0507d054fed092061f56a718606a98c7.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/abd34b45e5b9692f3d56573c1f9b1cdf.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fabd34b45e5b9692f3d56573c1f9b1cdf.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/fc26285137f62bd802d4202cd9782af6.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Ffc26285137f62bd802d4202cd9782af6.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/fa57a69f804f91d1f91119b1ab39b50f.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Ffa57a69f804f91d1f91119b1ab39b50f.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/f1170172520d6e4f6262b89ed8716ef2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Ff1170172520d6e4f6262b89ed8716ef2.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/5f83af55feabfe810b81d2ab246b7663.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F5f83af55feabfe810b81d2ab246b7663.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/191fc2d6df47ee348e34e93ea965e3b0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F191fc2d6df47ee348e34e93ea965e3b0.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/1529ee447a4b6df59aa1941cc36d006f.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F1529ee447a4b6df59aa1941cc36d006f.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/4a2eb198866dcb99fbc8e5c334c866c2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F4a2eb198866dcb99fbc8e5c334c866c2.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/a85d9bc56fa52238082fd0bb4d01913b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fa85d9bc56fa52238082fd0bb4d01913b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/c3a2b05e579c73c5022e17ad0dc23e7d.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fc3a2b05e579c73c5022e17ad0dc23e7d.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/024eb4e3bfd6a3df3d87fa7a96690bf3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F024eb4e3bfd6a3df3d87fa7a96690bf3.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/3129f419b21eeb50970842226ea20e87.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F3129f419b21eeb50970842226ea20e87.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/1fcb538194bca24918ea7003249da62e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F1fcb538194bca24918ea7003249da62e.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/1aac12bc24679876658f4393f0ba2398.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F1aac12bc24679876658f4393f0ba2398.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/e35d6f858278fa4f73e6dfa1af73a307.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fe35d6f858278fa4f73e6dfa1af73a307.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/c60bdf9abb589645ea5864e7c7bd48b4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fc60bdf9abb589645ea5864e7c7bd48b4.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/00d9d80b2151db3b053b6fe088d1d765.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F00d9d80b2151db3b053b6fe088d1d765.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/38d3e21cd763b8553b1a39612c91f811.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F38d3e21cd763b8553b1a39612c91f811.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/d03d8c16dfdae1536743ae1844f2af68.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fd03d8c16dfdae1536743ae1844f2af68.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/98ea7c15c10897802fe16fb10c17d4cf.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F98ea7c15c10897802fe16fb10c17d4cf.jpg&q=75"></div>
 
 (澳門電台消息) 路氹城金光大道的跨年倒數活動吸引大批民眾參與，現場氣氛熱鬧。
 
@@ -404,7 +440,7 @@
 
 *2026-12-31 23:21｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/cb58999453a7c06bb92e1e956aef9367.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcb58999453a7c06bb92e1e956aef9367.jpg&q=75"></div>
 
 (澳門電台消息) 元旦臨近，內地多地有活動迎新年。在北京，隆福寺、南鑼鼓巷、西興隆街等各處特色街區，設有舞獅巡遊、非遺體驗，遊客穿梭於胡同院落之間，尋訪老北京的歷史記憶和新年體驗。
 
@@ -418,7 +454,7 @@
 
 *2026-12-31 23:13｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/fd4e34281617675ed7577b267ec8420d.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffd4e34281617675ed7577b267ec8420d.jpg&q=75"></div>
 
 (澳門電台消息) 全球陸續踏入 2027年，其中新西蘭和澳洲率先迎來新一年，亦為世界各地的跨年慶祝活動揭開序幕。
 
@@ -496,7 +532,7 @@
 
 *2026-12-31 22:36｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f33b0517f62ee7fdda82bca8c5b08db0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff33b0517f62ee7fdda82bca8c5b08db0.jpg&q=75"></div>
 
 (澳門電台消息) 明日 (2027年1月1日)出版的新一期《求是》雜誌，將發表中共中央總書記、國家主席、中央軍委主席習近平題為《深入學習貫徹黨二十屆五中全會精神》的文章，強調持之以恆推進全面從嚴治黨反映了全黨的共同意志和全國人民的共同期盼，是勢之必然的戰略抉擇，而決不是權宜之計。
 
@@ -510,35 +546,35 @@
 
 *2026-12-31 22:23｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b66c66ea2a6e7a75da1938de67979ca1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb66c66ea2a6e7a75da1938de67979ca1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/79079d3cd09d88f3cc230787f59e438c.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F79079d3cd09d88f3cc230787f59e438c.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f29a6947cff3777cbce89b9e63c44728.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff29a6947cff3777cbce89b9e63c44728.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b8e26cedeadd71af9c738f2cc0a9ae55.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb8e26cedeadd71af9c738f2cc0a9ae55.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b4f07fb0b4af378be97692e54e6d34f7.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb4f07fb0b4af378be97692e54e6d34f7.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ee3a42f5e5dad20c6e20c3ace152e77a.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fee3a42f5e5dad20c6e20c3ace152e77a.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3f283134983b99a2358f7eb8f227b7ed.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3f283134983b99a2358f7eb8f227b7ed.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/85b1b17bdacb10af74aa240076468547.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F85b1b17bdacb10af74aa240076468547.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a7fef3d751d618f177a262af6d74beef.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa7fef3d751d618f177a262af6d74beef.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d2e9288df0ad81afbc1e8d4de9031343.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd2e9288df0ad81afbc1e8d4de9031343.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1a8d17877ca7e871dc24ae96d198ea35.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1a8d17877ca7e871dc24ae96d198ea35.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/23982d9f86c47ae5ccd7caa3b3bf4f25.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F23982d9f86c47ae5ccd7caa3b3bf4f25.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d8dea98ff2eea2f9697077aa8e336161.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd8dea98ff2eea2f9697077aa8e336161.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1d9d1e060f2e82cb31ce4f3f2be70cd5.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1d9d1e060f2e82cb31ce4f3f2be70cd5.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/dca148b6a804b306c1b68ad758270eb8.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdca148b6a804b306c1b68ad758270eb8.jpg&q=75"></div>
 
 (澳門電台消息) 今日(31日)除夕夜，本澳多處舉辦倒數跨年活動，其中設在西灣湖廣場的“2026澳門除夕倒數演唱會”，有來自內地、香港及本澳的多名歌手和樂隊表演，以歌聲陪伴市民和旅客，一同倒數迎接2027年。
 
@@ -923,27 +959,3 @@
 習近平指出，2026年是 “十五五”開局之年。中國經濟穩健前行，動能向新、結構向優態勢更趨明顯，新質生產力引領帶動作用增強，改革開放不斷深化，民生保障力度加大，社會大局保持穩定，實現 “十五五”良好開局。他強調，1年來，人民政協認真貫徹落實中共中央決策部署，聚焦 “十五五”規劃編制實施開展政治協商、民主監督、參政議政，為黨和國家事業發展作出新貢獻。
 
 習近平指出，2027年，中國共產黨將召開第二十一次全國代表大會，這是黨和國家政治生活中的一件大事。要堅持穩中求進工作總基調，統籌推進“五位一體”總體佈局、協調推進“四個全面”戰略佈局，更好統籌國內國際兩個大局，更好統籌發展和安全，推動經濟持續向新向優向好發展，保持社會和諧穩定，以實際行動迎接中共二十一大勝利召開。(李美琪 黃彩嬋)
-
-
----
-### 全國兩會明年3月4日及5日北京召開
-
-*2026-12-31 17:35｜澳廣視 TDM（澳門廣播電視）*
-
-全國人大常委會會議決定，十四屆全國人大五次會議明年3月5日在北京召開。
-
-決定建議，十四屆全國人大五次會議的議程包括審議政府工作報告、審查2026年國民經濟和社會發展計劃執行情況與2027年國民經濟和社會發展計劃草案的報告、審議全國人大常委會關於提請審議《中華人民共和國澳門特別行政區選舉第十五屆全國人民代表大會代表的辦法（草案）》的議案等。
-
-另外，日前召開的政協全國委員會會議審議通過，全國政協十四屆五次會議明年3月4日北京舉行。
-
-
----
-### 美全面禁中國車15年　中方:將堅決維權
-
-*2026-12-31 17:34｜澳廣視 TDM（澳門廣播電視）*
-
-美國總統特朗普正式簽署《2026年網聯汽車安全法》，未來十五年禁止中國汽車在美國市場銷售，中方表示強烈不滿、堅決反對。
-
-外交部發言人毛寧:“美方違背市場經濟規律，泛化國家安全概念，將經貿問題政治化、武器化，中方對此強烈不滿、堅決反對。這種保護主義措施損害美國消費者利益，無助美國產業發展，破壞全球產供鏈穩定，中方將堅決維護自身的正當合法權益。”
-
-美國總統特朗普周三簽署法案，禁止中國網聯汽車及相關軟硬件在美國進口、生產及銷售，至少維持至2042年，法案同時授權美國商務部無限期延長禁令，並將對中國重型貨車及巴士的限制延長至2032年。

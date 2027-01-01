@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2027-01-01T01:23:38+00:00</updated>
+  <updated>2027-01-01T02:02:28+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,37 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/motorcyclist-allegedly-passes-police-car-at-double-speed-limit/107549612</id>
+    <title>'Bloody idiot' motorcyclist allegedly overtakes police at double the speed limit</title>
+    <updated>2027-01-01T02:02:28+00:00</updated>
+    <content type="html"><![CDATA[<p>Police charge a 72-year-old man who was filmed allegedly overtaking a police car in the Perth Hills while doing 70 kilometres per hour above the speed limit, as WA's road toll hits an 18-year high.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/motorcyclist-allegedly-passes-police-car-at-double-speed-limit/107549612"/>
+    <summary>Police charge a 72-year-old man who was filmed allegedly overtaking a police car in the Perth Hills while doing 70 kilometres per hour above the speed limit, as WA's road toll hits an 18-year high.</summary>
+    <category term="Crime"/>
+    <category term="Police"/>
+    <category term="Courts"/>
+    <published>2027-01-01T02:02:28+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/rural/2027-01-01/what-is-this-sorcery-the-working-dogs-making-life-easier/107522632</id>
+    <title>'Sorcery' of working dogs makes life easier for this Queensland cattlewoman</title>
+    <updated>2027-01-01T02:00:09+00:00</updated>
+    <author>
+      <name>Aimee Mitchell</name>
+    </author>
+    <content type="html"><![CDATA[<p>Meet Amanda Loader, the Central Queensland cattlewoman who is taking her passion for working dogs from the paddock to the TV screen as one of the contestants in the fifth season of ABC's Muster Dogs.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/rural/2027-01-01/what-is-this-sorcery-the-working-dogs-making-life-easier/107522632"/>
+    <summary>Meet Amanda Loader, the Central Queensland cattlewoman who is taking her passion for working dogs from the paddock to the TV screen as one of the contestants in the fifth season of ABC's Muster Dogs.</summary>
+    <category term="Reality TV"/>
+    <category term="Agriculture"/>
+    <category term="Livestock Farming"/>
+    <category term="Human Interest"/>
+    <category term="ABC"/>
+    <published>2027-01-01T02:00:09+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/police-renew-appeal-over-death-of-newcastle-teen-michael-swaczak/107549360</id>
     <title>Police renew plea for information over suspected 1990 gay hate murder</title>
@@ -283,12 +314,12 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/nbl-cairns-taipans-adam-forde-referee-new-zealand-breakers/107549118</id>
-    <title>Taipans coach to face NBL probe after expletive-laden tirade at referee</title>
+    <title>Taipans coach stood down as NBL probes expletive-laden tirade at referee</title>
     <updated>2026-12-31T20:41:23+00:00</updated>
-    <content type="html"><![CDATA[<p>Adam Forde's immediate future as Cairns Taipans coach is up in the air after he swore at an NBL referee during last night's game against the New Zealand Breakers.
+    <content type="html"><![CDATA[<p>Cairns Taipans coach Adam Forde is stood down by the club and referred to the NBL's game review panel after verbally abusing a referee.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2027-01-01/nbl-cairns-taipans-adam-forde-referee-new-zealand-breakers/107549118"/>
-    <summary>Adam Forde's immediate future as Cairns Taipans coach is up in the air after he swore at an NBL referee during last night's game against the New Zealand Breakers.</summary>
+    <summary>Cairns Taipans coach Adam Forde is stood down by the club and referred to the NBL's game review panel after verbally abusing a referee.</summary>
     <category term="NBL"/>
     <category term="Basketball"/>
     <category term="Sport"/>
@@ -350,36 +381,5 @@
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-31T19:50:41+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/nsw-from-now-program-accommodation-for-pregnant-women-in-custody/107489490</id>
-    <title>Post-custody program for women aims to tackle 'dirty little secret'</title>
-    <updated>2026-12-31T19:26:47+00:00</updated>
-    <author>
-      <name>Phoebe Pin</name>
-    </author>
-    <content type="html"><![CDATA[<p>Pregnant and in custody, Sydney mother Sarah wondered how she would build a positive future for her family without a permanent address.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/nsw-from-now-program-accommodation-for-pregnant-women-in-custody/107489490"/>
-    <summary>Pregnant and in custody, Sydney mother Sarah wondered how she would build a positive future for her family without a permanent address.</summary>
-    <category term="Support Services"/>
-    <category term="Women's Health"/>
-    <category term="Homelessness"/>
-    <published>2026-12-31T19:26:47+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/base-jumper-alters-will-with-video-day-before-he-died/107545140</id>
-    <title>Base jumper who suffered catastrophic injuries used video to change will</title>
-    <updated>2026-12-31T19:11:55+00:00</updated>
-    <author>
-      <name>Eva Blandis</name>
-    </author>
-    <content type="html"><![CDATA[<p>South Australia's Supreme Court has found that a man involved in a base jumping accident overseas successfully altered his will a day before he died from injuries that rendered him a quadriplegic.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/base-jumper-alters-will-with-video-day-before-he-died/107545140"/>
-    <summary>South Australia's Supreme Court has found that a man involved in a base jumping accident overseas successfully altered his will a day before he died from injuries that rendered him a quadriplegic.</summary>
-    <category term="Courts"/>
-    <category term="Death and Dying"/>
-    <published>2026-12-31T19:11:55+00:00</published>
   </entry>
 </feed>

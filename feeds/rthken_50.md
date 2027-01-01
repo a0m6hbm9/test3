@@ -1,3 +1,15 @@
+### Adventist Hospital hack worse than first reported
+
+*2027-01-01 10:04*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883649_1_20270101100407.jpg&q=75"></div>
+
+The Department of Health said it had been informed of the update on New Year's Eve. File photo: RTHK
+
+The Department of Health says the hacking of Hong Kong Adventist Hospital on Stubbs Road in early December is worse than initially reported. It said cybersecurity experts looking into the Stubbs Road hack had also found unauthorised access at the hospital's Tsuen Wan branch. The department said both hospitals had informed it of the update on New Year's Eve. It said the patient records system at the Stubbs Road branch and the patient records system of the Diagnostic Imaging Department at Adventist’s Tsuen Wan branch had been hit. The department said, as a result, the personal data and medical records of about 646,000 and 965,000 people were leaked, respectively. The department has told the hospitals to submit detailed investigation reports within four weeks. It said it may, if necessary, take action under the Private Healthcare Facilities Ordinance or the Code of Practice for Private Hospitals. As a precaution, the Health Bureau has suspended the connection of all Adventist healthcare institutions to the eHealth system. It suspended the Stubbs Road branch last month.
+
+
+---
 ### US stocks end tumultuous year on a low note
 
 *2027-01-01 08:20*
@@ -599,15 +611,3 @@ Shares in the struggling French luxury conglomerate Kering tumbled on Wednesday 
 Evening News on TV32 - Dec 30
 
 - Sources say a Japanese student has been arrested in connection with a security alert at Kowloon Tong MTR station. - Spanish tennis player Cristina Bucsa settles in Hong Kong under a talent scheme. - A new operator will take over the Kai Tak Cruise Terminal from mid-2028.
-
-
----
-### Taxi driver condemned over rough handling of suitcases
-
-*2026-12-30 18:44*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883420_1_20261231112838.jpg&q=75"></div>
-
-Taxi fleet Amigo says it has cut ties with the driver and will never hire him again. File photo: RTHK
-
-A taxi fleet operator has severed ties with a driver after an online video purportedly showed him hurling passengers’ suitcases onto the ground at the Hong Kong International Airport. The video, which began circulating online since Tuesday, was filmed at the airport's departure drop-off area. The two taxi passengers watched on as the driver removed suitcases from the trunk and slammed them to the ground. An airport staff member then approached the vehicle, but the cabbie drove away from the scene. Reeve Kwan, co-founder of Amigo, one of five taxi fleet licence holders in Hong Kong, said that the driver only joined a few months ago and had received basic training. He told RTHK that his company will not tolerate any behaviour that jeopardises passengers' safety or service quality. It is trying to reach out to the passengers to apologise and follow up. Kwan said the company has since stepped up driver training. "In particular on handling passengers and service quality, we hope that they will know better how to respond to different unexpected incidents in the coming training classes," he said. "We have again reminded them if they have any arguments with passengers or do not know how to handle the situation, they should call our customer service team right away so we can help the drivers to mediate." He believes the incident is an isolated case, as many of the fleet's 1,000 or so drivers have been praised by passengers for their service quality. The Transport Department said it has instructed the fleet operator to follow up on the incident and submit a written report, adding that the driver's behaviour was unacceptable. It has also ordered the operator to step up training for drivers.

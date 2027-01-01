@@ -1,3 +1,21 @@
+### 金正恩致电古巴国家主席 支持捍卫国家主权
+
+*2027-01-01 11:18｜边龙珠*
+
+韩联社首尔1月1日电 朝鲜中央广播电台1日报道称，朝鲜国务委员会委员长金正恩当天向古巴国家主席米格尔·迪亚斯-卡内尔·贝穆德斯致贺电，称希望古巴守护国家自主权。
+
+金正恩在贺电中表示，在古巴革命68周年到来之际，向您和古巴人民表示祝贺，希望面对敌对势力入侵威胁和施压，贵国能够坚定维护国家自主权和安全。
+
+分析指出，金正恩将近期美国空袭古巴定性为“入侵威胁”，对古巴表明支持立场，并强调有必要采取强硬措施予以应对。
+
+金正恩在上月29日举行的最高人民会议上发表施政演说时，严厉谴责美国空袭古巴，称美国再次越过了国际关系中不应逾越的红线。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2018%2F11%2F07%2FPYH2018110702310004200_P4.jpg&q=75"></div>
+
+资料图片：2018年11月6日，时任古巴国务委员会主席兼部长会议主席迪亚斯–卡内尔结束为期三天的访朝行程，启程回国。图为金正恩（左）在平壤机场为他送行。 韩联社/《劳动新闻》（图片仅限韩国国内使用，严禁转载复制）
+
+
+---
 ### 李在明新年贺词：消除两极分化 践行包容政治
 
 *2027-01-01 10:46｜刘羽安*
@@ -10,7 +28,7 @@
 
 与此同时，李在明还将“安全与生命”“公平与信任”“国家利益与和平”列为克服两极分化、夯实社会政策能力基础的三大支柱。李在明表示，将尽早收回战时作战指挥权，并通过围绕引进核动力潜艇开展韩美核燃料谈判等举措，夯实韩国主导半岛防卫的基础。将积极推动对告别停战体制、建立永久和平机制，以及实现韩半岛无核化等议题的深入讨论。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2027/01/01/ACK20270101000400881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2027%2F01%2F01%2FACK20270101000400881_01_i_P4.jpg&q=75"></div>
 
 资料图片：2026年12月31日，在青瓦台，李在明出席首席秘书和辅佐官会议。 韩联社
 
@@ -24,7 +42,7 @@
 
 李在明表示，完成扭转民生困境这一重大使命，是时代赋予政治家李在明的责任。在剩余的3年5个月任期内，我每天都会竭尽全力工作。将用实际成果证明自己，以民生和改革成效接受国民评判，并为此承担责任。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110400001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110400001300_P4.jpg&q=75"></div>
 
 资料图片：2026年12月31日，在青瓦台，李在明在首席秘书和辅佐官会议结束后向国民鞠躬致意。 韩联社
 
@@ -82,7 +100,7 @@ IU将于明年1月4日发行第六张正规专辑《Unknown Person》。（完�
 
 韩联社首尔12月31日电 韩国全国高校总学生会31日表示，若政界不对学生们提出的反对弹劾大法院（最高法院）院长曹喜大的意见作出回应，将于下月8日再次举行大规模集会。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123111090001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123111090001300_P4.jpg&q=75"></div>
 
 12月31日，在首尔东大门的韩国外国语大学，全国高校学生会联合组成的“维护民主宪政秩序全国高校学生会共同行动”代表们发布会议结果。 韩联社
 
@@ -96,7 +114,7 @@ IU将于明年1月4日发行第六张正规专辑《Unknown Person》。（完�
 
 截至当天下午3时，全国已有75所大学学生会通过谴责国会通过弹劾曹喜大的决议案。通过学生大会、全体学生投票等方式参与表决并赞成谴责决议的学生人数已超过10万人。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122324590001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122324590001300_P4.jpg&q=75"></div>
 
 12月23日，在国会前，大学生团体集会反对弹劾最高法院院长。 韩联社
 
@@ -154,7 +172,7 @@ IU将于明年1月4日发行第六张正规专辑《Unknown Person》。（完�
 
 今年8月26日，尼泊尔与中国接壤的喜马拉雅山区发生特大洪灾，位于尼泊尔中北部巴格马蒂省拉苏瓦地区上崔树里1号水电站施工现场遭遇洪水冲击，导致现场9名韩国工作人员失踪，其中包括6名斗山能源公司所属员工和3名韩国南东发电公司员工。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2026/09/09/56/PCM20260909000056990_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F09%2F09%2F56%2FPCM20260909000056990_P4.jpg&q=75"></div>
 
 资料图片：当地时间9月8日，在尼泊尔拉苏瓦地区，韩国应急救援队（KDRT)队员们与当地军人商讨搜寻方案。 韩联社/韩国应急救援队供图（图片严禁转载复制）
 
@@ -202,7 +220,7 @@ BTS于4月在京畿道高阳市举行“阿里郎”首站演唱会，之后在�
 
 该委员会此次重新审查了前身机构“广电通信委员会”于2024年2月7日作出的相关批准。此前，首尔行政法院去年11月就YTN员工持股会提起的撤销批准诉讼作出判决，认为当时广电通信委员会仅有5名委员中的2人参与表决，存在严重程序违法。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123017660001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123017660001300_P4.jpg&q=75"></div>
 
 12月30日，在中央政府果川办公大楼，广电媒体通信委员会委员长金钟铁出席第62次会议并发言。 韩联社
 
@@ -238,7 +256,7 @@ BTS于4月在京畿道高阳市举行“阿里郎”首站演唱会，之后在�
 
 光化门、明洞一带以及东大门设计广场（DDP）也将举办新年倒计时活动；中区政府还将在明洞乐天百货Young Plaza的巨型电子显示屏前举办“2027明洞广场跨年庆典”；首尔广场滑冰场当天将延长开放时间30分钟，营业至次日凌晨1时；光化门广场南侧的“光化门集市”也将营业至次日凌晨0时30分。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/01/01/PYH2026010100330001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F01%2F01%2FPYH2026010100330001300_P4.jpg&q=75"></div>
 
 资料图片：往年的普信阁跨年敲钟仪式 韩联社
 
@@ -246,7 +264,7 @@ BTS于4月在京畿道高阳市举行“阿里郎”首站演唱会，之后在�
 
 为方便深夜参加活动的市民返家，首尔市将延长地铁及途经活动场地周边的市内公交车运营时间，公交车延长运营至次日凌晨2时，地铁末班车则将确保于次日凌晨2时抵达终点站。此外，途经弘大入口站、江南站、钟路二街等11个主要站点的87条公交线路也将延长末班车运营时间。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122704790001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122704790001300_P4.jpg&q=75"></div>
 
 12月27日，在首尔普信阁，工作人员正在设置安全护栏。 韩联社
 
@@ -276,7 +294,7 @@ BTS于4月在京畿道高阳市举行“阿里郎”首站演唱会，之后在�
 
 金正恩指出，我本人和朝鲜政府将恪守《朝俄全面战略伙伴关系条约》，坚定不移地向你和俄罗斯人民提供坚定的政治支持和一切可能的援助。过去的2026年，是朝俄两国在实现各自理想和目标的征程上进一步深化友谊和战斗情谊，认真负责地展现真诚同盟关系的力量和生命力的意义深远的一年。在巩固当前朝俄关系的积极发展趋势并向新领域逐步加以扩大方面，我始终最重视同你的战略沟通。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2024/06/20/PYH2024062012040004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2024%2F06%2F20%2FPYH2024062012040004200_P4.jpg&q=75"></div>
 
 资料图片：2024年6月，在平壤，金正恩（右）与普京举行会晤。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -308,9 +326,9 @@ BTS于4月在京畿道高阳市举行“阿里郎”首站演唱会，之后在�
 
 2026年12月24日韩国主要报纸头条新闻
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2027/01/01/MYH20270101004700038_P1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F31%2FMYH20261231013200038_P1.jpg&q=75"></div>
 
-IU年末向6家机构捐款3亿韩元 今年累计捐出9亿韩元
+韩外交部：尼泊尔洪灾两名失踪公民遗体身份获确认
 
 2026年12月31日韩国主要报纸头条新闻
 
@@ -320,9 +338,9 @@ IU年末向6家机构捐款3亿韩元 今年累计捐出9亿韩元
 
 *2026-12-31 08:00｜边龙珠*
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122704710001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：首尔一家大型超市 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122704710001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：首尔一家大型超市 韩联社</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2027/01/01/MYH20270101004700038_P1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2027%2F01%2F01%2FMYH20270101004700038_P1.jpg&q=75"></div>
 
 IU年末向6家机构捐款3亿韩元 今年累计捐出9亿韩元
 
@@ -334,7 +352,7 @@ IU年末向6家机构捐款3亿韩元 今年累计捐出9亿韩元
 
 *2026-12-31 08:00｜边龙珠*
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122214710001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122214710001300_P4.jpg&q=75"></div>
 
 资料图片：在首尔一家大型超市，市民正在选购国产牛肉。 韩联社
 
@@ -375,24 +393,6 @@ IU年末向6家机构捐款3亿韩元 今年累计捐出9亿韩元
 2021年 韩国前总统朴槿惠被特赦获释。
 
 2024年 韩国总统尹锡悦因涉嫌带头发动内乱被批准拘留。这是韩国宪政史上司法机关首次对现任总统采取强制措施。
-
-
----
-### 韩统一部：朝对美政策与对特朗普态度有别 留对话余地
-
-*2026-12-30 21:38｜朴慧润*
-
-韩联社首尔12月30日电 韩国统一部30日就朝鲜最高人民会议结果评价称，朝鲜从国家层面坚持对美强硬政策，同时对美国总统特朗普本人“区别对待”，为附条件改善朝美关系保留了余地。
-
-统一部当天向媒体发布“朝鲜第十五届最高人民会议第二次会议分析资料”，并作出如上分析。统一部认为，朝鲜此次重申现行的对外政策路线，即与中俄保持更加紧密关系、有意附条件改善朝美关系，以及将韩国视为需要警惕、排斥的对象。
-
-对于朝美关系，朝鲜国务委员会委员长金正恩在最高人民会议上发表施政演说时表示，他对美国总统特朗普仍有好感，他们之间的私人关系非常良好。但金正恩同时指出，为了应对对朝敌对政策，朝鲜采取最强硬的对美政策，该政策路线将不会改变。
-
-统一部分析认为，朝鲜将对美政策与金正恩和特朗普的私人关系分开对待，继续为朝美对话的可能性留下空间。关于金正恩强调今年调遣洲际弹道导弹（ICBM）并将于明年新设ICBM部队等内容，统一部认为，此举意在对美炫耀战略核武能力，增加谈判筹码。（完）
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123005350004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
-
-据朝鲜中央电视台12月30日报道，朝鲜第十五届最高人民会议第二次会议于28日至29日在平壤议事堂举行，国务委员会委员长金正恩发表施政演说。 韩联社/朝鲜央视（图片仅限韩国国内使用，严禁转载复制）
 
 
 ---
@@ -488,15 +488,9 @@ IU年末向6家机构捐款3亿韩元 今年累计捐出9亿韩元
 
 另外，外交部在美国空袭古巴之后，已确认当地20余名韩国公民（不含外交官及其家属）均安全，且无一人有意离境。外交部向侨民告知可利用的航班和航班运营的具体信息。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/29/ACK20261229004000881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229004000881_01_i_P4.jpg&q=75"></div>
 
 12月29日，外交部领事安全局局长柳秉锡（左一）主持召开外交部与驻古巴大使馆的联合情况检查会。 韩联社/外交部供图（图片严禁转载复制）
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2027/01/01/PYH2027010104020088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年第一缕阳光</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
 
 
 ---
@@ -510,15 +504,9 @@ IU年末向6家机构捐款3亿韩元 今年累计捐出9亿韩元
 
 其中，清海部队派驻期限延长同意案还包括将部队任务执行范围扩大至阿曼南部海域，以及增派1架海上巡逻机、无人扫雷设备、排爆小组（EOD）等战力的内容。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122914610001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914610001300_P4.jpg&q=75"></div>
 
 12月29日，在首尔汝矣岛，韩国国会召开全体会议。 韩联社
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2027/01/01/PYH2027010104020088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年第一缕阳光</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
 
 
 ---
@@ -528,7 +516,7 @@ IU年末向6家机构捐款3亿韩元 今年累计捐出9亿韩元
 
 韩联社首尔12月29日电 古巴驻韩国大使克劳迪奥·蒙松29日在接受韩联社书面采访时就美国打击古巴一事表示，期待国际社会各成员依照国际法和《联合国宪章》，对美国实施的非法且毫无正当理由的军事侵略行为予以谴责。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/10/19/PYH2026101918190001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F19%2FPYH2026101918190001300_P4.jpg&q=75"></div>
 
 资料图片：古巴驻韩国大使克劳迪奥·蒙松 韩联社
 
@@ -539,6 +527,8 @@ IU年末向6家机构捐款3亿韩元 今年累计捐出9亿韩元
 美国总统特朗普在对古巴采取军事行动后提及与古巴谈判的可能性，蒙松就此重申对话意愿，但否认美方所谓“对话成行”的主张。他说，古巴未获取或研发旨在攻击美国领土的武器。古巴将竭尽全力防止军事紧张局势升级，但同时绝不会放弃行使自我防御的主权权利，并将毫不犹豫地采取一切正当措施维护该权利。
 
 韩国与古巴于2024年2月建立外交关系，去年两国在对方首都分别开设常驻大使馆。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122903370001300_P4.jpg&q=75"></div><p align="center"><em>古巴驻韩大使馆 韩联社</em></p>
 
 
 ---
@@ -554,13 +544,7 @@ IU年末向6家机构捐款3亿韩元 今年累计捐出9亿韩元
 
 借今年11月在深圳举行的韩中首脑会谈， 两国商务部门实质性完成了自贸协定第二阶段谈判 。中方承诺在电影和游戏等领域给予韩国“最惠国待遇”，并提升旅游、法律、建筑等领域的开放水平。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121518830001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：姜由桢 韩联社</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2027/01/01/PYH2027010104020088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年第一缕阳光</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F15%2FPYH2026121518830001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：姜由桢 韩联社</em></p>
 
 
 ---
@@ -576,15 +560,9 @@ IU年末向6家机构捐款3亿韩元 今年累计捐出9亿韩元
 
 据悉，韩美已就另行签署相关协议形成了共识。政府初步计划，在国内自主研制核反应堆，从美方仅获得铀锭，并自主研制燃料棒。国防部负责人表示，韩方将获得的燃料形态从技术上不宜用于研发武器，美方也已十分清楚韩方并无将燃料用于研发核武器的意图。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/05/26/PYH2026052614110001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F05%2F26%2FPYH2026052614110001300_P4.jpg&q=75"></div>
 
 资料图片：5月26日，在庆尚南道昌原市，韩国总统李在明出席未来国防战略委员会第一次会议，并听取有关核动力潜艇研发计划的报告。 韩联社
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2027/01/01/PYH2027010104020088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年第一缕阳光</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
 
 
 ---
@@ -594,7 +572,7 @@ IU年末向6家机构捐款3亿韩元 今年累计捐出9亿韩元
 
 韩联社首尔12月29日电 韩国海军29日在庆尚南道镇海海军基地为第一代国产护卫舰“釜山”号和“清州”号举行退役仪式。至此，韩国海军9艘蔚山级护卫舰全部退役，负责东、西、南部海域防务的各舰队主力舰均已换装新型护卫舰。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/29/ACK20261229001200881_03_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229001200881_03_i_P4.jpg&q=75"></div>
 
 “釜山”号护卫舰 海军供图（图片严禁转载复制）
 
@@ -616,15 +594,9 @@ IU年末向6家机构捐款3亿韩元 今年累计捐出9亿韩元
 
 外交部长任雄淳在前一天获悉美国空袭古巴后第一时间主持召开会议研讨对策，并启动海外公民保护工作组。当晚8时起，外交部上调赴古巴旅行警告级别至第三级（建议撤离）。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/29/ACK20261229000500881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229000500881_01_i_P4.jpg&q=75"></div>
 
 12月29日，外交部领事安全局局长柳秉锡（左一）主持召开外交部与驻古巴大使馆的联合情况检查会。 韩联社/外交部供图（图片严禁转载复制）
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2027/01/01/PYH2027010104020088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年第一缕阳光</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
 
 
 ---
@@ -638,15 +610,9 @@ IU年末向6家机构捐款3亿韩元 今年累计捐出9亿韩元
 
 千才玹表示，若曹喜大方面提出回避申请，宪院将再讨论后予以决定。一旦当事方申请法官回避，相关诉讼程序将被叫停。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/28/ACK20261228003300881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228003300881_01_i_P4.jpg&q=75"></div>
 
 12月28日，在宪法法院前，警力正在执勤。 韩联社
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2027/01/01/PYH2027010104020088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年第一缕阳光</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
 
 
 ---
@@ -658,21 +624,15 @@ IU年末向6家机构捐款3亿韩元 今年累计捐出9亿韩元
 
 推荐委当天向法务部长官李镕喆提交检察总长候选人名单，分别为现任代理检察总长李定炫、现任首尔中央地方公诉厅厅长朴哲宇（音）、法务法人同人所属律师吕运国、法务法人地平所属律师成昌益。李镕喆将在其中选出一人，并提请总统李在明予以提名。获李在明提名的检察总长人选将经国会人事听证后正式获得任命。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/28/ACK20261228003200881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228003200881_01_i_P4.jpg&q=75"></div>
 
 资料图片：检察总长候选人李定炫（左上起顺时针方向）、朴哲宇、吕运国、成昌益 韩联社
 
 前检察总长沈雨廷去年7月离任之后，该职位已空缺约1年5个月。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122813620001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F28%2FPYH2026122813620001300_P4.jpg&q=75"></div>
 
 12月28日，在中央政府果川办公楼，检察总长人选推荐委员会委员长文武一发言。 韩联社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123105950088100_P2.jpg&q=75"></div><p align="center"><em>海水部长官清理泄露重油</em></p>
 
 
 ---
@@ -682,7 +642,7 @@ IU年末向6家机构捐款3亿韩元 今年累计捐出9亿韩元
 
 韩联社首尔12月28日电 韩国外交部长官任雄淳28日下午会见美国驻韩国大使米歇尔·斯蒂尔，双方就“联合情况说明”（韩美领导人2025年会谈成果文件）落实方案等交换了意见。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/28/ACK20261228003000881_03_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228003000881_03_i_P4.jpg&q=75"></div>
 
 12月28日，任雄淳（右）会见美国驻韩大使米歇尔·斯蒂尔。 任雄淳社交平台X账号截图（图片严禁转载复制）
 
@@ -690,19 +650,13 @@ IU年末向6家机构捐款3亿韩元 今年累计捐出9亿韩元
 
 斯蒂尔当天下午1时53分许抵达位于首尔钟路区的外交部大楼，面对记者提问，其未作答。这是任雄淳就任外长之后，两人首次会面。任雄淳将于明年1月访问美国。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122809940001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F28%2FPYH2026122809940001300_P4.jpg&q=75"></div>
 
 12月28日，米歇尔·斯蒂尔步入外交部大楼。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/28/ACK20261228003000881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228003000881_01_i_P4.jpg&q=75"></div>
 
 12月28日，任雄淳（右）发文介绍与美国驻韩大使米歇尔·斯蒂尔会见情况。 任雄淳社交平台X账号截图（图片严禁转载复制）
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2027/01/01/PYH2027010104020088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年第一缕阳光</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
 
 
 ---
@@ -727,12 +681,6 @@ IU年末向6家机构捐款3亿韩元 今年累计捐出9亿韩元
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123001740004200_P4.jpg&q=75"></div>
 
 据朝中社12月30日报道，朝鲜第十五届最高人民会议第二次会议于28日至29日在平壤议事堂举行。图为最高人民会议常委会委员长朱昌日29日在会上致闭幕词。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2027/01/01/PYH2027010104020088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年第一缕阳光</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
 
 
 ---
@@ -766,12 +714,6 @@ IU年末向6家机构捐款3亿韩元 今年累计捐出9亿韩元
 
 据朝中社12月30日报道，朝鲜第十五届最高人民会议第二次会议于28日至29日在平壤议事堂举行，国务委员会委员长金正恩（中）发表施政演说。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123105950088100_P2.jpg&q=75"></div><p align="center"><em>海水部长官清理泄露重油</em></p>
-
 
 ---
 ### 韩综股指2026年收官报5177.8点 较去年末涨近23%
@@ -784,7 +726,7 @@ KOSPI当天低开1.49%（77.82点），报5160.62点，之后跌势持续，一�
 
 韩国创业板指数（KOSDAQ）收报779.11点，涨幅2.27%。今年KOSDAQ较去年底（925.47点）下跌15.8%。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123016700001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123016700001300_P4.jpg&q=75"></div>
 
 12月30日，KOSPI收报5177.8点。图为首尔中区韩亚银行交易厅内屏幕显示的收盘价。 韩联社
 
@@ -796,12 +738,6 @@ KOSPI当天低开1.49%（77.82点），报5160.62点，之后跌势持续，一�
 
 KOSDAQ收盘报779.11点，较前一交易日上升17.31点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2027/01/01/PYH2027010104020088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年第一缕阳光</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
-
 
 ---
 ### 股市收盘:KOSPI▼60.64
@@ -809,12 +745,6 @@ KOSDAQ收盘报779.11点，较前一交易日上升17.31点。
 *2026-12-30 15:31｜中文新闻组*
 
 KOSPI收盘报5177.80点，较前一交易日下跌60.64点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123105950088100_P2.jpg&q=75"></div><p align="center"><em>海水部长官清理泄露重油</em></p>
 
 
 ---
@@ -838,6 +768,8 @@ KOSPI收盘报5177.80点，较前一交易日下跌60.64点。
 
 另外，国家数据处曾初步研判第11循环周期的高峰期为2017年9月，此次对此加以修订，确定同年11月为高峰期。同时，确定第12循环周期的低谷阶段为2020年5月，与此前公布的内容一样。 （完）
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F25%2FPYH2026122501960001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：首尔明洞商业街 韩联社</em></p>
+
 
 ---
 ### 股市开盘:KOSPI▼77.82
@@ -845,12 +777,6 @@ KOSPI收盘报5177.80点，较前一交易日下跌60.64点。
 *2026-12-30 09:01｜中文新闻组*
 
 KOSPI开盘报5160.62点，较前一交易日下跌77.82点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123105950088100_P2.jpg&q=75"></div><p align="center"><em>海水部长官清理泄露重油</em></p>
 
 
 ---
@@ -860,12 +786,6 @@ KOSPI开盘报5160.62点，较前一交易日下跌77.82点。
 
 KOSDAQ开盘报758.84点，较前一交易日下跌2.96点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123105950088100_P2.jpg&q=75"></div><p align="center"><em>海水部长官清理泄露重油</em></p>
-
 
 ---
 ### 股市收盘：KOSDAQ▲24.10
@@ -874,12 +794,6 @@ KOSDAQ开盘报758.84点，较前一交易日下跌2.96点。
 
 KOSDAQ收盘报761.80点，较前一交易日上升24.10点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2027/01/01/PYH2027010104020088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年第一缕阳光</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
-
 
 ---
 ### 股市收盘：KOSPI▲99.35
@@ -887,12 +801,6 @@ KOSDAQ收盘报761.80点，较前一交易日上升24.10点。
 *2026-12-29 15:33｜中文新闻组*
 
 KOSPI收盘报5238.44点，较前一交易日上升99.35点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123105950088100_P2.jpg&q=75"></div><p align="center"><em>海水部长官清理泄露重油</em></p>
 
 
 ---
@@ -920,12 +828,6 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229002100881_02_i_P4.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123105950088100_P2.jpg&q=75"></div><p align="center"><em>海水部长官清理泄露重油</em></p>
-
 
 ---
 ### 韩企农心在上海虹桥祥源希尔顿打造辛拉面体验区
@@ -950,12 +852,6 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 KOSPI开盘报5181.18点，较前一交易日上升42.09点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123105950088100_P2.jpg&q=75"></div><p align="center"><em>海水部长官清理泄露重油</em></p>
-
 
 ---
 ### 股市开盘：KOSDAQ▲3.83
@@ -964,12 +860,6 @@ KOSPI开盘报5181.18点，较前一交易日上升42.09点。
 
 KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123105950088100_P2.jpg&q=75"></div><p align="center"><em>海水部长官清理泄露重油</em></p>
-
 
 ---
 ### 股市收盘：KOSDAQ▲0.47
@@ -977,12 +867,6 @@ KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 *2026-12-28 15:33｜中文新闻组*
 
 KOSDAQ收盘报737.70点，较前一交易日上升0.47点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123105950088100_P2.jpg&q=75"></div><p align="center"><em>海水部长官清理泄露重油</em></p>
 
 
 ---
@@ -1026,12 +910,6 @@ KOSDAQ收盘报737.70点，较前一交易日上升0.47点。
 
 据朝中社12月30日报道，朝鲜第十五届最高人民会议第二次会议于28日至29日在平壤议事堂举行，国务委员会委员长金正恩发表施政演说。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123105950088100_P2.jpg&q=75"></div><p align="center"><em>海水部长官清理泄露重油</em></p>
-
 
 ---
 ### 统计：韩国2025年女性就业率逾55%
@@ -1040,7 +918,7 @@ KOSDAQ收盘报737.70点，较前一交易日上升0.47点。
 
 韩联社首尔12月30日电 韩国性平等家庭部和雇佣劳动部30日发行了《2026年女性经济活动白皮书》。据《白皮书》，去年女性就业率为55.3%，较2015年上升5.2个百分点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/08/27/PYH2026082712720001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F08%2F27%2FPYH2026082712720001300_P4.jpg&q=75"></div>
 
 资料图片：2026首尔招聘博览会现场 韩联社
 
@@ -1052,15 +930,9 @@ KOSDAQ收盘报737.70点，较前一交易日上升0.47点。
 
 另外，去年领取育儿假工资的男性共6.72万人，同比增加60.7%，创下历史新高。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/30/ACK20261230001500881_03_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F30%2FACK20261230001500881_03_i_P4.jpg&q=75"></div>
 
 2025年男女平均时薪资料，紫色为男性，青绿色为女性。 《2026年女性经济活动白皮书》截图（图片严禁转载复制）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123105950088100_P2.jpg&q=75"></div><p align="center"><em>海水部长官清理泄露重油</em></p>
 
 
 ---
@@ -1091,12 +963,6 @@ KOSDAQ收盘报737.70点，较前一交易日上升0.47点。
 2026年12月23日韩国主要报纸头条新闻
 
 2026年12月22日韩国主要报纸头条新闻
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2027/01/01/PYH2027010104020088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年第一缕阳光</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
 
 2026年12月30日韩国主要报纸头条新闻
 
@@ -1142,12 +1008,6 @@ KOSDAQ收盘报737.70点，较前一交易日上升0.47点。
 
 2023年 朝鲜国务委员会委员长金正恩在劳动党第八届中央委员会第九次全体会议上宣布，将韩朝关系定性为“敌对的、交战中的两国关系”，并宣称永远都不能与韩国实现统一。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2027/01/01/PYH2027010104020088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年第一缕阳光</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
-
 
 ---
 ### 详讯：韩最高院长曹喜大弹劾审判首次庭前会议举行
@@ -1158,7 +1018,7 @@ KOSDAQ收盘报737.70点，较前一交易日上升0.47点。
 
 国会弹劾检控团和曹喜大的代理律师团当天3时出席在宪法裁判所（宪法法院）举行的庭前会议。这是控辩双方自弹劾审判程序启动以来首次碰面。检控团和律师团全部成员均出庭，检控委员和曹喜大本人则缺席。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/29/ACK20261229004300881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229004300881_02_i_P4.jpg&q=75"></div>
 
 12月29日，在首尔钟路区的宪法裁判所，曹喜大弹劾审判首次庭前会议举行。图为国会弹劾检控团（上）和曹喜大的法律代理人团出庭。 韩联社
 
@@ -1170,15 +1030,9 @@ KOSDAQ收盘报737.70点，较前一交易日上升0.47点。
 
 宪法法院将于下月12日下午再次举行庭前会议，就证据采纳和证人选定等进行讨论。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122915900001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122915900001300_P4.jpg&q=75"></div>
 
 12月29日，在首尔钟路区的宪法裁判所，曹喜大弹劾审判首次庭前会议举行。 韩联社/联合采访团
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2027/01/01/PYH2027010104020088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年第一缕阳光</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
 
 
 ---
@@ -1188,7 +1042,7 @@ KOSDAQ收盘报737.70点，较前一交易日上升0.47点。
 
 韩联社首尔12月29日电 韩国法务部出入境相关网页遭遇外部攻击，约39.8万条外国人个人信息外泄。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122407610001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F24%2FPYH2026122407610001300_P4.jpg&q=75"></div>
 
 资料图片：首尔景福宫附近，大批外国人前来旅游。 韩联社
 
@@ -1214,15 +1068,9 @@ KOSDAQ收盘报737.70点，较前一交易日上升0.47点。
 
 航铁委计划综合委托研究结果和事故原因分析结果，并听取包括遇难者家属在内的利害关系人和专家等各方意见，于明年上半年编制最终报告草案。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122911540005400_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122911540005400_P4.jpg&q=75"></div>
 
 12月29日，在全南光州务安机场，济州航空空难遇难者遗属举行追悼活动，要求严惩责任人员。 韩联社/全南光州摄影记者团
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2027/01/01/PYH2027010104020088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年第一缕阳光</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
 
 
 ---
@@ -1248,15 +1096,9 @@ KOSDAQ收盘报737.70点，较前一交易日上升0.47点。
 
 韩国国防部一名负责人29日表示，将与美方就尽早签署关于韩方出于军事目的使用核燃料的协议进行磋商。该负责人称，韩方需将核燃料用于核动力潜艇这一军事装备，因此韩美需要就此另行签署协议。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/29/ACK20261229003100881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229003100881_01_i_P4.jpg&q=75"></div>
 
 12月29日，在位于首尔市钟路区的宪法裁判所，韩国大法院院长曹喜大弹劾审判首次庭前会议举行。图为负责梳理弹劾案审理争点的“受命法官”郑亨植（右）和郑桂先出席会议。 韩联社/联合采访团
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2027/01/01/PYH2027010104020088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年第一缕阳光</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
 
 
 ---
@@ -1306,12 +1148,6 @@ KOSDAQ收盘报737.70点，较前一交易日上升0.47点。
 
 2024年12月29日，从泰国曼谷起飞的韩国济州航空7C2216号航班在务安机场降落时坠毁，造成179人遇难。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2027/01/01/PYH2027010104020088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年第一缕阳光</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
-
 
 ---
 ### 韩国49所高校学生通过决议谴责弹劾最高院长
@@ -1328,15 +1164,9 @@ KOSDAQ收盘报737.70点，较前一交易日上升0.47点。
 
 据介绍，全国高校学生会联合组织“共同行动”将于31日召开代表会议，商讨后续应对方案。该组织曾于23日在首尔新村举行集会，后行进至汝矣岛国会前。据主办方估算，约8500人参加国会前的集会。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122902030006200_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122902030006200_P4.jpg&q=75"></div>
 
 12月29日凌晨，江原大学学生大会在该校春川校区举行。 韩联社/江原大学供图（图片严禁转载复制）
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2027/01/01/PYH2027010104020088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年第一缕阳光</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
 
 
 ---
@@ -1456,7 +1286,7 @@ XTNS由9人组成，其中8名成员曾作为练习生团队SMTR25，在去年�
 
 NCT WISH将于1月14日至16日首次在高尺巨蛋开唱。少女时代成员泰妍将于1月15日至17日在KSPO巨蛋举办专场演出。男团ATEEZ将于1月22日至24日在仁川办演唱会，启动新一轮世界巡演。IVE将于1月29日至31日在KSPO巨蛋举办第二轮世巡的安可演唱会，ZEROBASEONE则将于2月5日至7日在高丽大学化汀体育场开启新一轮世巡。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/27/ACK20261227000500881_06_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F27%2FACK20261227000500881_06_i_P4.jpg&q=75"></div>
 
 Stray Kids（上）和魔力红乐队 JPY娱乐、Live Nation韩国公司供图（图片严禁转载复制）
 

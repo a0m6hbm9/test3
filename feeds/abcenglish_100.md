@@ -1,3 +1,23 @@
+### 'Bloody idiot' motorcyclist allegedly overtakes police at double the speed limit
+
+*2027-01-01 02:02*
+
+Police charge a 72-year-old man who was filmed allegedly overtaking a police car in the Perth Hills while doing 70 kilometres per hour above the speed limit, as WA's road toll hits an 18-year high.
+
+標籤：Crime、Police、Courts
+
+
+---
+### 'Sorcery' of working dogs makes life easier for this Queensland cattlewoman
+
+*2027-01-01 02:00｜Aimee Mitchell*
+
+Meet Amanda Loader, the Central Queensland cattlewoman who is taking her passion for working dogs from the paddock to the TV screen as one of the contestants in the fifth season of ABC's Muster Dogs.
+
+標籤：Reality TV、Agriculture、Livestock Farming、Human Interest、ABC
+
+
+---
 ### Police renew plea for information over suspected 1990 gay hate murder
 
 *2027-01-01 01:23｜Giselle Wakatama*
@@ -176,11 +196,11 @@ In Cuba's capital, Havana, radiographer Susana Morúa is filled with despair whe
 
 
 ---
-### Taipans coach to face NBL probe after expletive-laden tirade at referee
+### Taipans coach stood down as NBL probes expletive-laden tirade at referee
 
 *2026-12-31 20:41*
 
-Adam Forde's immediate future as Cairns Taipans coach is up in the air after he swore at an NBL referee during last night's game against the New Zealand Breakers.
+Cairns Taipans coach Adam Forde is stood down by the club and referred to the NBL's game review panel after verbally abusing a referee.
 
 標籤：NBL、Basketball、Sport
 
@@ -223,23 +243,3 @@ In a small studio north of Newcastle, young Aboriginal podcasters get to questio
 Ben Stokes's all-round genius lifts the Strikers to a 64-run trouncing of the Stars in front of a bumper crowd in Adelaide.
 
 標籤：Twenty20、Cricket、Sport
-
-
----
-### Post-custody program for women aims to tackle 'dirty little secret'
-
-*2026-12-31 19:26｜Phoebe Pin*
-
-Pregnant and in custody, Sydney mother Sarah wondered how she would build a positive future for her family without a permanent address.
-
-標籤：Support Services、Women's Health、Homelessness
-
-
----
-### Base jumper who suffered catastrophic injuries used video to change will
-
-*2026-12-31 19:11｜Eva Blandis*
-
-South Australia's Supreme Court has found that a man involved in a base jumping accident overseas successfully altered his will a day before he died from injuries that rendered him a quadriplegic.
-
-標籤：Courts、Death and Dying

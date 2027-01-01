@@ -86,9 +86,7 @@
 
 去年12月，瑞士卢塞恩州一位90岁的老太太给电信骗子好好上了一课。诈骗分子冒充银行工作人员致电老人，声称她的账户“出了大问题”，需要派专人亲自上门“代收”一笔现金。老太太不仅没被唬住，反而反手报了警。结果，那名22岁的乌克兰小伙满心欢喜地上门“提款”时，迎面撞上了恭候多时的警察叔叔。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75"></div>
 
 
 ---
@@ -149,8 +147,6 @@
 （法新社华盛顿30日电） 美国总统川普今天否决一项旨在加强保护美洲原住民遗址与农民的跨党派法案，此举凸显在民主党即将主导的新一届国会就职前夕，川普已做好准备与国会对手展开正面交锋。
 
 川普本月频繁行使否决权，今天再否决3项法案，其中包括近期通过的「跨党派美国可负担与就业法案」（BAAJA）所做的技术性调整。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 有关许可制度改革法案的修正案先前在参议院获得全体议员一致支持通过，在众议院也以口头表决过关。由此看来，民主党主导的国会极有可能在未来几周内再次通过这项法案，若川普再次行使否决权，国会议员也可能取得足够票数，推翻总统的否决。
 
@@ -225,8 +221,6 @@
 （法新社旧金山30日电） Snapchat今天与美国多州达成协议，成为最新一家透过和解方式解决青少年社群媒体成瘾诉讼的业者；根据协议，Snapchat将针对18岁以下用户祭出使用时间限制。
 
 这项协议仍须获得美国法院批准。在此之前，脸书（Facebook）和Instagram（IG）母公司Meta 8月宣布与美国多州达成一项规模庞大的和解协议，金额高达180亿美元（约新台币5953亿元）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 Meta同意大幅限制平台功能，以解决外界指控其刻意设计平台机制，让年轻用户沉迷其中的诉讼。
 
@@ -350,8 +344,6 @@ Snapchat母公司Snap Inc法务长布瑞尔斯（Zachary Briers）说：「今�
 
 Axios与纽约时报（The New York Times）指出，川普（Donald Trump）今天在佛罗里达州住所海湖俱乐部（Mar-a-Lago），与国家安全团队召开伊朗问题会议。前一天，副总统范斯（JD Vance）率领美国官员，在俄亥俄州与以色列国家安全代表团会面。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
-
 纽约时报报导，伊朗在荷莫兹海峡（Strait of Hormuz）发动攻击，德黑兰方面又迟未回应结束这场10个月冲突的谈判，美国政府官员近几周来愈来愈感到不满。
 
 Axios引述1名未具名美国官员说法指出：「总统正在权衡是否发动新一波打击，设法让伊朗人重返谈判桌…他尚未做出决定。」
@@ -370,7 +362,7 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 *2026-12-31 01:05｜更新：2026-12-31 01:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92616915.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92616915.jpg%3Fver%3D175f2cdf&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哈瓦那30日电） 古巴首都哈瓦那（Havana）遭空袭后，华府施压要求结束共产政权统治。古巴总统狄亚士-卡奈（Miguel Diaz-Canel）今天态度强硬，矢言绝不向美国「帝国屈膝」。
 
@@ -392,7 +384,7 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 *2026-12-30 20:50｜更新：2026-12-30 21:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92616676.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92616676.jpg%3Fver%3D46576906&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社耶路撒冷30日电） 以色列媒体报导，艾森科特（Gadi Eisenkot）虽然已取代尼坦雅胡出任总理，却尚未能正式入住总理官邸，被迫暂时栖身饭店。
 
@@ -416,7 +408,7 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 *2026-12-30 16:20｜更新：2026-12-30 16:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92615994.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92615994.jpg%3Fver%3D493dd70e&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社佛州西棕榈滩30日电） 美国总统川普今天表示，他相信俄罗斯总统普丁希望结束乌克兰战争。值此之际，乌克兰首都基辅一栋办公大楼发生爆炸，俄乌双方也互控对方发动新一波致命攻击。
 
@@ -446,7 +438,7 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 *2026-12-30 14:35｜更新：2026-12-30 15:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92615674.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92615674.jpg%3Fver%3D52dd6828&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哈瓦那30日电） 古巴总统狄亚士－卡奈今天表示，华府为合理化空袭哈瓦那所展示的照片中出现的无人机，从未对美国构成威胁。
 
@@ -468,7 +460,7 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 *2026-12-30 14:35｜更新：2026-12-30 15:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92615688.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92615688.jpg%3Fver%3Dbe9185ee&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社莫斯科30日电） 俄罗斯国防部宣布，与乌克兰今天再各交换350名战俘。这是美国斡旋下俄乌最大规模换俘行动的最新一轮；本月稍早，两国已交换共计约2000名战俘。
 
@@ -484,7 +476,7 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 *2026-12-30 13:20｜更新：2026-12-30 13:41｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92615286.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92615286.jpg%3Fver%3D55da49eb&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伦敦30日电） 英国外交大臣米勒班今天发布声明，表示对苏丹准军事组织「快速支援部队」（Rapid Support Forces, RSF）发动的攻击深感关切，并支持苏丹军方所称这波攻势是从衣索比亚境内发起的说法。
 
@@ -504,7 +496,7 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 *2026-12-30 12:35｜更新：2026-12-30 13:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92615050.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92615050.jpg%3Fver%3Df237edf4&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅30日电） 乌克兰总统泽伦斯基（Volodymyr Zelenskyy）今天表示，新年停火生效前数小时，俄军向乌克兰发射逾50枚飞弹及出动约350架无人机，猛烈攻击乌克兰关键基础设施。
 
@@ -518,7 +510,7 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 *2026-12-30 12:35｜更新：2026-12-30 13:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92615064.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92615064.jpg%3Fver%3Dcc111b02&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅30日电） 乌克兰地方当局今天表示，俄罗斯袭击乌克兰能源系统，导致中部城市克利福洛（Kryvyi Rig）全面停电，数百名矿工受困地底，当局已展开救援行动。
 
@@ -656,7 +648,7 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 在这种旅游偏好转变中，提供直飞亚洲航线的航空公司成为了主要受益者，例如瑞士国际航空(SWISS)、雪绒花航空(Edelweiss)、泰国航空和新加坡航空。对于许多旅客而言，避免在迪拜、多哈或阿布扎比中转已成为一个关键考量因素；他们甚至愿意支付更高的票价，以便直飞目的地。据业内人士分析，仅靠降低票价已不足以重新吸引游客，当务之急仍是恢复人们对航空旅行安全性和可靠性的信心。
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75"></div>
 
 
 ---

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2027-01-01T09:43:00+08:00</updated>
+  <updated>2027-01-01T10:14:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,37 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883650-20270101.htm</id>
+    <title>澳門擴大室外禁煙範圍涵蓋大三巴等　議員指長遠可減社會醫療負擔</title>
+    <updated>2027-01-01T10:14:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883650_1_20270101101453.jpg&q=60"/>
+</p>
+<p>澳門由今天開始醫院出入口十米範圍內的街道亦屬禁煙區，違規可被罰款1500澳門元。（鄭月明攝）
+</p>
+<p>澳門由今日起擴大室外禁煙範圍，涵蓋人流密集的關閘廣場和大三巴都設立禁煙區。市民普遍支持，煙民亦表示會學習適應和守法。 澳門立法會議員黃駿傑說，新規定可以進一步保障公眾，尤其可以從源頭遏止新型煙草在社區和青少年間擴散，長遠亦可減輕社會醫療負擔。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883650-20270101.htm"/>
+    <summary>澳門由今日起擴大室外禁煙範圍，涵蓋人流密集的關閘廣場和大三巴都設立禁煙區。市民普遍支持，煙民亦表示會學習適應和守法。 澳門立法會議員黃駿傑說，新規定可以進一步保障公眾，尤其可以從源頭遏止新型煙草在社區和青少年間擴散，長遠亦可減輕社會醫療負擔...</summary>
+    <published>2027-01-01T10:14:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883648-20270101.htm</id>
+    <title>歐洲和中東陸續踏入2027年</title>
+    <updated>2027-01-01T09:51:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883648_1_20270101095132.jpg&q=75"/>
+</p>
+<p>倫敦大笨鐘鐘聲響起迎接新一年。（路透社）
+</p>
+<p>歐洲踏入2027年，在英國倫敦，大笨鐘鐘聲響起迎接新一年。德國柏林的勃蘭登堡門被新年燈光照亮。 在中東，多哈著名地標盧賽爾廣場塔樓有煙花匯演，埃及首都開羅同樣有大型煙花表演。在巴基斯坦拉合爾，民眾聚集觀賞新年無人機表演。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883648-20270101.htm"/>
+    <summary>歐洲踏入2027年，在英國倫敦，大笨鐘鐘聲響起迎接新一年。德國柏林的勃蘭登堡門被新年燈光照亮。 在中東，多哈著名地標盧賽爾廣場塔樓有煙花匯演，埃及首都開羅同樣有大型煙花表演。在巴基斯坦拉合爾，民眾聚集觀賞新年無人機表演。 編輯：方潤南</summary>
+    <published>2027-01-01T09:51:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883647-20270101.htm</id>
     <title>【重溫】2027年1月1日《社評摘要》</title>
-    <updated>2027-01-01T09:43:00+08:00</updated>
+    <updated>2027-01-01T01:43:00+00:00</updated>
     <content type="html"><![CDATA[
 <p>匯集各大報章社論及評論精華，多角度呈現各方觀點。
 </p>]]></content>
@@ -24,7 +52,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883646-20270101.htm</id>
     <title>【重溫】2027年1月1日《報章摘要》</title>
-    <updated>2027-01-01T09:42:00+08:00</updated>
+    <updated>2027-01-01T01:42:00+00:00</updated>
     <content type="html"><![CDATA[
 <p>每日搜羅本港主要報章要聞，緊貼社會動態。
 </p>]]></content>
@@ -35,7 +63,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883645-20270101.htm</id>
     <title>李家超：感謝習近平對港澳關心支持　2027年對香港意義非凡</title>
-    <updated>2027-01-01T09:26:00+08:00</updated>
+    <updated>2027-01-01T01:26:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883645_1_20270101093125.jpg&q=75"/>
 </p>
 <p>李家超(左)感謝國家主席習近平振奮人心的新年賀詞，表達國家對港澳的關心和支持。（政府新聞處資料圖片）
@@ -49,7 +77,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883644-20270101.htm</id>
     <title>李家超：親自指示特區政府全力籌備回歸30周年慶祝活動</title>
-    <updated>2027-01-01T09:20:00+08:00</updated>
+    <updated>2027-01-01T01:20:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883644_1_20270101092608.jpg&q=75"/>
 </p>
 <p>李家超表示，三十而立的香港，必將更見光彩。（李家超社交專頁）
@@ -677,33 +705,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883592-20261231.htm"/>
     <summary>警方表示，一名被捕的46歲外籍男子羈留期間死亡，有組織罪案及三合會調查科跟進調查，完成調查後會向死因裁判官提交報告。 毒品調查科人員昨晚在元朗區一住宅單位外截查該名男子，其後在他居住單位檢獲共約34公斤懷疑可卡因，市值共約2300萬元，隨即...</summary>
     <published>2026-12-31T23:48:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883591-20261231.htm</id>
-    <title>日本和韓國踏入2027年　當地舉行敲鐘儀式</title>
-    <updated>2026-12-31T19:43:01.483907+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883591_1_20261231235252.jpg&q=75"/>
-</p>
-<p align="center"><em>首爾有建築物發放煙火。（路透社）</em>
-</p>
-<p>日本和韓國踏入2027年，當地舉行敲鐘儀式。 京都有寺廟敲鐘108下，象徵消除貪婪、憤怒等108種世俗煩惱。 首爾市政府在鐘路區普信閣舉辦跨年敲鐘儀式，市長吳世勳和市民代表共同敲響33次鐘聲，迎接2027年到來。敲鐘期間，普信閣外牆上演以象徵2027年丁未羊年的紅羊主題燈光秀。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883591-20261231.htm"/>
-    <summary>日本和韓國踏入2027年，當地舉行敲鐘儀式。 京都有寺廟敲鐘108下，象徵消除貪婪、憤怒等108種世俗煩惱。 首爾市政府在鐘路區普信閣舉辦跨年敲鐘儀式，市長吳世勳和市民代表共同敲響33次鐘聲，迎接2027年到來。敲鐘期間，普信閣外牆上演以象...</summary>
-    <published>2026-12-31T23:48:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883590-20261231.htm</id>
-    <title>港鐵尖沙咀站、尖東站及高鐵西九龍站部分出入口暫時關閉</title>
-    <updated>2026-12-31T16:57:38.304415+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883590_1_20270101004243.jpg&q=75"/>
-</p>
-<p>港鐵說，車站出入口安排會不時變動，以配合現場情況及最新客流管理安排。(港台圖片)
-</p>
-<p>港鐵表示，為配合警方的人潮管制措施，部分車站出入口暫時關閉，包括尖沙咀站H, R出入口；尖東站：J, L1, L3, L4, L5, L6, N3, P3 出入口及高鐵西九龍站：F, N, M 出入口。 港鐵說，車站出入口安排會不時變動，以配合現場情況及最新客流管理安排，呼籲乘客可留意港鐵應用程式 MTR Mobile 公布最新資訊。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883590-20261231.htm"/>
-    <summary>港鐵表示，為配合警方的人潮管制措施，部分車站出入口暫時關閉，包括尖沙咀站H, R出入口；尖東站：J, L1, L3, L4, L5, L6, N3, P3 出入口及高鐵西九龍站：F, N, M 出入口。 港鐵說，車站出入口安排會不時變動，以...</summary>
-    <published>2026-12-31T23:31:00+08:00</published>
   </entry>
 </feed>

@@ -268,7 +268,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 這位蘇格蘭歌手中風後奇蹟般康復，令她重獲新生，並對抱有遠大的抱負。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e654/live/80241e20-0506-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，留著及肩金髮與瀏海的蘇珊·波伊爾對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後是紀錄片《獨一無二的蘇珊·波伊爾》首映禮的佈景板（14/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe654%2Flive%2F80241e20-0506-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，留著及肩金髮與瀏海的蘇珊·波伊爾對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後是紀錄片《獨一無二的蘇珊·波伊爾》首映禮的佈景板（14/12/2026）</em></p>
 
 圖像加註文字， 有關蘇珊·波伊爾中風康復過程的BBC外包紀錄片在除夕夜播出。
 
@@ -280,7 +280,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 她的待辦事項包括了推出新專輯、舉行巡迴演唱會、嘗試舞曲音樂，甚至可能為詹姆斯·邦德（James Bond；詹士邦）電影演唱主題曲。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3860/live/05e1e240-0449-11f2-b2f2-99ab563de293.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一人透過手提電腦觀看蘇珊·波伊爾唱歌的影片。畫面從後方拍攝觀看者，電腦螢幕上正播放電視節目的片段。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3860%2Flive%2F05e1e240-0449-11f2-b2f2-99ab563de293.jpg.webp&q=75"></div><p align="center"><em>一人透過手提電腦觀看蘇珊·波伊爾唱歌的影片。畫面從後方拍攝觀看者，電腦螢幕上正播放電視節目的片段。</em></p>
 
 圖像加註文字， 2009年，蘇珊·波伊爾透過《英國達人秀》首次走進全球觀眾的視野。
 
@@ -296,7 +296,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 這部由Tern TV製作的節目，講述波伊爾如何從蘇格蘭西洛錫安小鎮布萊克本（Blackburn, West Lothian）一位寂寂無名的居民，在2009年參加《英國達人秀》（Britain's Got Talent；全英一叮）後，成為享譽全球的明星。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pwnc69.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 蘇珊·波伊爾：「我曾經擔心自己無法再唱歌。」（英文影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pwnc69.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 蘇珊·波伊爾：「我曾經擔心自己無法再唱歌。」（英文影片）</em></p>
 
 波伊爾當年在節目中演唱《我曾有夢》（I Dreamed A Dream），令評審大感震驚，表演片段隨即在網絡上瘋傳。
 
@@ -312,7 +312,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 「這確實有幫助，因為既然我能做到一次，我就能再做到一次。你明白嗎？」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/72ef/live/b75cd780-044b-11f2-843a-090f7c71d401.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名金髮人士戴着太陽眼鏡，身穿淺藍色上衣，雙手叉腰，面向鏡頭微笑。身後的山坡上可見著名的荷里活標誌，上方是晴朗的藍天。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F72ef%2Flive%2Fb75cd780-044b-11f2-843a-090f7c71d401.jpg.webp&q=75"></div><p align="center"><em>一名金髮人士戴着太陽眼鏡，身穿淺藍色上衣，雙手叉腰，面向鏡頭微笑。身後的山坡上可見著名的荷里活標誌，上方是晴朗的藍天。</em></p>
 
 圖像加註文字， 在新的紀錄片中，蘇珊·波伊爾前往洛杉磯，與一位傳奇的創作歌手合作。
 
@@ -330,7 +330,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 「他們有福了，因為我即將推出一張舞曲唱片。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/02da/live/d66828d0-044d-11f2-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名表演者身穿黑色外套，圍着鮮紅色圍巾，在戶外舞台上對着麥克風唱歌。身後一群身穿白色長袍的兒童合唱團成員正在歌唱，附近可見麥克風和觀眾。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F02da%2Flive%2Fd66828d0-044d-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>一名表演者身穿黑色外套，圍着鮮紅色圍巾，在戶外舞台上對着麥克風唱歌。身後一群身穿白色長袍的兒童合唱團成員正在歌唱，附近可見麥克風和觀眾。</em></p>
 
 圖像加註文字， 蘇珊·波伊爾一夜成名，登上多個美國電視節目，包括從紐約洛克菲勒中心（Rockefeller Center）直播、美國全國廣播公司（NBC）的早晨新聞節目《今日》。
 
@@ -372,7 +372,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc88b%2Flive%2Fb7871ee0-a42f-11f1-b109-879e35c24276.png.webp&q=75"></div><p align="center"><em>水平分隔線</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d050/live/a0393a20-050f-11f2-83aa-1be806eb3ef7.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>地圖：俄軍在烏克蘭控制區域</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd050%2Flive%2Fa0393a20-050f-11f2-83aa-1be806eb3ef7.png.webp&q=75"></div><p align="center"><em>地圖：俄軍在烏克蘭控制區域</em></p>
 
 軍事專家認為，2026年是烏克蘭在戰場上表現最好的一年，卻也是其後方局勢最嚴峻的一年。
 
@@ -494,7 +494,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 我們的大腦和腸道之間有著深刻的連結——那麼，正確的食物能否促進我們的心理健康呢？
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/82f0/live/cd032b00-0448-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一位女士在粉紅色和黃色的背景前吃著一碗酸奶，周圍擺放著藍莓、發酵食品罐、全麥麵包和糙米。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F82f0%2Flive%2Fcd032b00-0448-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>一位女士在粉紅色和黃色的背景前吃著一碗酸奶，周圍擺放著藍莓、發酵食品罐、全麥麵包和糙米。</em></p>
 
 圖像加註文字， 研究人員正揭開消化食物的腸道與大腦之間的深層連結。
 
@@ -510,7 +510,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 諸如「直覺（gut feeling，直譯為『腸胃感覺』）」之類的短語，顯示我們長久以來一直潛意識地知道腸道與大腦息息相關。但這種影響究竟有多深？所謂的「精神益生菌（psychobiotic）」飲食真的能透過食物改善我們的心理健康嗎？如果可以，我們又該吃些什麼？
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6d34/live/577f2220-0449-11f2-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一位金髮女子看著冰箱，裡面裝滿了色彩鮮豔的蔬菜，包括胡蘿蔔和綠花椰菜。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6d34%2Flive%2F577f2220-0449-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>一位金髮女子看著冰箱，裡面裝滿了色彩鮮豔的蔬菜，包括胡蘿蔔和綠花椰菜。</em></p>
 
 圖像加註文字， 富含膳食纖維的食物有助於緩解壓力嗎？
 
@@ -534,7 +534,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 此外，儘管仍是早期階段，倫敦國王學院（King's College London）的科學家兼前廚師艾米莉·利明博士（Dr Emily Leeming）建議考慮將以下食物加入你的「提升心情購物清單」：
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2a5b/live/a42c0a20-0449-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一個有著金色長髮的小女孩坐在桌旁吃西瓜，桌旁還有其他孩子，他們都拿著不同顏色的塑膠水杯。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2a5b%2Flive%2Fa42c0a20-0449-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>一個有著金色長髮的小女孩坐在桌旁吃西瓜，桌旁還有其他孩子，他們都拿著不同顏色的塑膠水杯。</em></p>
 
 圖像加註文字， 顏色鮮豔的食物可能富含多酚。
 
@@ -544,7 +544,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 她告訴BBC：「它們有點像纖維，滋養我們的腸道微生物，這些微生物隨後可以製造分子，不但有助守護腸道健康，也會遊走我們全身，遠及大腦。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9d4e/live/b42230d0-0449-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>廚房的木板上擺放著各種發酵蔬菜罐，如酸菜、青豆、甜菜、小黃瓜和泡菜。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9d4e%2Flive%2Fb42230d0-0449-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>廚房的木板上擺放著各種發酵蔬菜罐，如酸菜、青豆、甜菜、小黃瓜和泡菜。</em></p>
 
 圖像加註文字， 食用發酵食品可能會將新的有益微生物引入我們的腸道。
 
@@ -556,7 +556,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 利明表示，儘管該項試驗並未測量情緒變化，但「對部分人而言，發炎反應——尤其是在抑鬱症患者身上——可能是我們希望緩解的問題之一。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6464/live/d7c36fe0-0449-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一張特寫照片顯示，一個模糊的人拿著一塊塗有白色醬料的棕色籽麵包。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6464%2Flive%2Fd7c36fe0-0449-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一張特寫照片顯示，一個模糊的人拿著一塊塗有白色醬料的棕色籽麵包。</em></p>
 
 圖像加註文字， 吃全麥麵包有用嗎？
 
@@ -604,7 +604,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 「這種保護主義措施損害美國消費者的利益，無助於美國產業發展，破壞全球產供鏈穩定。中方將堅決維護自身的正當合法權益。」 美國國會通過該法案時，華盛頓中國駐美國大使館一名發言人向BBC評論說，禁令「是典型的保護主義和經濟脅迫」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0nhrcxt.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 中國政府近年大力推動與補助電動車，電動卡車也正加速跟上腳步——數據顯示，中國2025年卡車銷售有29%是使用新能源，這個數字在2024年是14%。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0nhrcxt.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 中國政府近年大力推動與補助電動車，電動卡車也正加速跟上腳步——數據顯示，中國2025年卡車銷售有29%是使用新能源，這個數字在2024年是14%。</em></p>
 
 另一方面，特朗普星期三（30日）還簽署公告，對進口銅徵收關稅，以「應對精煉銅進口對美國構成的國家安全威脅，並促進美國國內的精煉銅生產」。
 
@@ -638,7 +638,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 煙火透過精確控制時間的化學反應，產生繽紛色彩、圖案與聲響。但儘管人們對煙火懷有深厚情感，未來它們或許不會永遠在夜空中綻放。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/769f/live/8aa705d0-feba-11f1-b629-6b90790b66f4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>夜晚的海灘上空，數十朵紅色、橘色、紫色、藍色及綠色煙火綻放，絢麗的色彩倒映在下方水面上。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F769f%2Flive%2F8aa705d0-feba-11f1-b629-6b90790b66f4.jpg.webp&q=75"></div><p align="center"><em>夜晚的海灘上空，數十朵紅色、橘色、紫色、藍色及綠色煙火綻放，絢麗的色彩倒映在下方水面上。</em></p>
 
 圖像來源， Ras Al Khaimah Tourism Development Authority/Reuters
 
@@ -654,7 +654,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 煙火內部裝有許多顆粒狀的火藥球，稱為「星體」（stars），它們會產生我們在天空中看到的各種效果。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8e73/live/9eae9170-041d-11f2-857b-116d6e26972c.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>煙火彈置於發射筒內的結構示意圖。電子點火裝置引燃發射藥，將煙火彈射向空中，同時點燃延時引信。當煙火彈升至最高點時，引信點燃爆炸藥，使稱為「星體」的彩色火藥顆粒燃燒並向外散開。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8e73%2Flive%2F9eae9170-041d-11f2-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>煙火彈置於發射筒內的結構示意圖。電子點火裝置引燃發射藥，將煙火彈射向空中，同時點燃延時引信。當煙火彈升至最高點時，引信點燃爆炸藥，使稱為「星體」的彩色火藥顆粒燃燒並向外散開。</em></p>
 
 這些「星體」含有金屬及其鹽類，燃燒時會發出不同波長的光，因此我們能看到不同顏色。
 
@@ -666,7 +666,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 氧氣必須事先與燃料混合，因為化學反應發生得太快，無法及時從周圍空氣中取得足夠氧氣。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/264a/live/b8c43000-fe06-11f1-8035-77e944f4cbcf.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一枚裝在長桿上的火箭式煙火被點燃後，向下噴出大量金色火花。背景可見屋頂，以及紫色夜空中其他正在綻放的煙火。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F264a%2Flive%2Fb8c43000-fe06-11f1-8035-77e944f4cbcf.jpg.webp&q=75"></div><p align="center"><em>一枚裝在長桿上的火箭式煙火被點燃後，向下噴出大量金色火花。背景可見屋頂，以及紫色夜空中其他正在綻放的煙火。</em></p>
 
 圖像加註文字， 火箭式煙火中的火藥燃燒時，產生的氣體向下噴出，推動火箭升上天空。
 
@@ -690,7 +690,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 阿哈萬說：「希望它們在落到地面之前就已經燃燒完畢，這就是我們的計畫。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6b1c/live/bde4d540-041d-11f2-b462-6bbda1ac84cb.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖表顯示不同金屬如何產生煙火的各種顏色：鍶產生紅色、鋇產生綠色、銅產生藍色、鈉產生黃色、鍶與銅產生紫色、鍶與鈉或鈣產生橘色，而鎂、鋁、鈦或鋯則產生銀色或白色。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6b1c%2Flive%2Fbde4d540-041d-11f2-b462-6bbda1ac84cb.png.webp&q=75"></div><p align="center"><em>圖表顯示不同金屬如何產生煙火的各種顏色：鍶產生紅色、鋇產生綠色、銅產生藍色、鈉產生黃色、鍶與銅產生紫色、鍶與鈉或鈣產生橘色，而鎂、鋁、鈦或鋯則產生銀色或白色。</em></p>
 
 煙火的圖案與形狀，取決於星體在煙火彈內部的排列方式。
 
@@ -720,7 +720,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 兒童、老年人及原本患有疾病的人尤其容易受到影響。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9d36/live/ed4d25e0-fdff-11f1-b16b-6d56b4275ee4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年11月10日，印度新德里印度門前，一家人沿著兩旁設有路燈的空曠道路行走，朝向遠方一座大型紀念建築前進。濃厚的灰色霧霾使建築物幾乎無法辨認。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9d36%2Flive%2Fed4d25e0-fdff-11f1-b16b-6d56b4275ee4.jpg.webp&q=75"></div><p align="center"><em>2026年11月10日，印度新德里印度門前，一家人沿著兩旁設有路燈的空曠道路行走，朝向遠方一座大型紀念建築前進。濃厚的灰色霧霾使建築物幾乎無法辨認。</em></p>
 
 圖像加註文字， 煙火可能加劇德里等城市的空氣污染。今年排燈節期間，德里的空氣品質進一步惡化。
 
@@ -750,7 +750,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 為迎接2026年，他的團隊使用1,250架無人機，在巴西科帕卡班納海灘（Copacabana）上空，營造出基督救世主像從海中升起的視覺效果。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/11a9/live/290b1500-fe10-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>數百架發光無人機在海面上空排列成基督救世主像的形狀，海灘上聚集了大批觀眾。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F11a9%2Flive%2F290b1500-fe10-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>數百架發光無人機在海面上空排列成基督救世主像的形狀，海灘上聚集了大批觀眾。</em></p>
 
 圖像加註文字， 去年里約熱內盧跨年慶祝活動期間，Flyworks Drone Show使用1,250架無人機，在空中呈現這座城市著名的基督救世主像。
 
@@ -916,7 +916,7 @@ BBC美國合作夥伴哥倫比亞廣播公司（CBS）引述美國官員表示�
 
 醫生譚秦東離世引起中國社會廣泛關注，不少人感到婉惜，網民亦湧入曾涉事的鴻茅藥酒的電商平台評論區留言，當年警方跨省抓捕一事再次被重新討論。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c916/live/bff7f010-0418-11f2-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>譚秦東獲釋後在一處車站等候返家（胡定峰提供；4/2018）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc916%2Flive%2Fbff7f010-0418-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>譚秦東獲釋後在一處車站等候返家（胡定峰提供；4/2018）</em></p>
 
 圖像加註文字， 取保候審走出看守所後，譚秦東說自己一度被嚇得快要小便失禁。當時此事再次引發了對濫用警權的爭議。
 
@@ -928,7 +928,7 @@ BBC美國合作夥伴哥倫比亞廣播公司（CBS）引述美國官員表示�
 
 鴻茅藥酒的網站於譚秦東離世後疑被入侵， 以四種語言指控 鴻茅藥酒及內蒙凉城公安，「一個醫生被你們合伙毀掉」。 據中國媒體報導 ，鴻茅多個線上商店曾把產品短暫下架。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1c65/live/49bef370-0437-11f2-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>譚秦東妻子劉璇在微博發帖截屏（29/12/2026)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1c65%2Flive%2F49bef370-0437-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>譚秦東妻子劉璇在微博發帖截屏（29/12/2026)</em></p>
 
 圖像來源， Weibo/Dr Tan Qindong
 
@@ -962,7 +962,7 @@ BBC美國合作夥伴哥倫比亞廣播公司（CBS）引述美國官員表示�
 
 劉璇稱，譚秦東的自媒體帳號會由其助播接替直播，而直播收入是家庭目前重要的經濟來源。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c536/live/abe44cb0-042a-11f2-83aa-1be806eb3ef7.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>微博上不少中國網民留言表達對譚秦東的離世感到婉惜</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc536%2Flive%2Fabe44cb0-042a-11f2-83aa-1be806eb3ef7.png.webp&q=75"></div><p align="center"><em>微博上不少中國網民留言表達對譚秦東的離世感到婉惜</em></p>
 
 在譚秦東離世後，短短兩天內，不少人再次談論當年的「鴻茅藥酒事件」。 據一些中國媒體報導 ，鴻茅藥酒在多個電商平台的帳號遭到網民湧入評論區留言，鴻茅亦曾把產品短暫下架。
 
@@ -974,7 +974,7 @@ BBC美國合作夥伴哥倫比亞廣播公司（CBS）引述美國官員表示�
 
 「人們悼念譚秦東，也是在感慨自身命運的脆弱」，他寫道，「真正令人恐懼的，不是違法之後受到懲罰，而是一個人無法判斷，自己原本以為正常、合法的行為，究竟會給自己帶來怎樣的後果。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/74bf/live/15997a20-0419-11f2-a84e-25f0ef83c790.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>從一面放大鏡查看內蒙古鴻茅藥酒官網上的產品圖片（資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F74bf%2Flive%2F15997a20-0419-11f2-a84e-25f0ef83c790.jpg.webp&q=75"></div><p align="center"><em>從一面放大鏡查看內蒙古鴻茅藥酒官網上的產品圖片（資料圖片）</em></p>
 
 圖像加註文字， 產自內蒙古涼城縣鴻茅鎮的鴻茅藥酒號稱「包治百病」，成為當時事件的導火索。
 

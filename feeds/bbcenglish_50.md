@@ -22,14 +22,6 @@ The recovery of bodies "is proving difficult" because of extreme weather conditi
 
 
 ---
-### Trump raises US auto tariffs on Canada in trade war escalation
-
-*2026-12-31 23:49*
-
-Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.
-
-
----
 ### Child killer Mary Bell has died
 
 *2026-12-31 21:54*
@@ -46,11 +38,27 @@ Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco
 
 
 ---
-### 'This is no way to live': Cubans call for change after US strikes
+### Poker player, pilot and part-time wrestler among new Traitors contestants
 
-*2026-12-31 17:51*
+*2027-01-01 02:07*
 
-Cubans in Havana tell the BBC about what change they wish to see in their country.
+The 23 contestants also include a political assistant, an A&E nurse, a bus driver, a farmer and a primary school teacher.
+
+
+---
+### Trump raises US auto tariffs on Canada in trade war escalation
+
+*2026-12-31 23:49*
+
+Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.
+
+
+---
+### 'They only want change' - One Cuban's hope for the future of the island
+
+*2027-01-01 02:05*
+
+The BBC spoke to a Cuban man, born the year of the revolution, about life on the island nation, and what he hopes comes next after US strikes targeted the country in December.
 
 
 ---
@@ -67,14 +75,6 @@ Sutherland has previously denied the allegations, arguing he was acting in self-
 *2026-12-31 12:34*
 
 Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.
-
-
----
-### Stop young people being 'left behind', archbishop to say in new year speech
-
-*2027-01-01 00:23*
-
-Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.
 
 
 ---
@@ -190,6 +190,14 @@ Leanne Kennedy was on an all-inclusive holiday in Sharm el Sheikh when she devel
 
 
 ---
+### Stop young people being 'left behind', archbishop to say in new year speech
+
+*2027-01-01 00:23*
+
+Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.
+
+
+---
 ### Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations
 
 *2026-12-31 20:15*
@@ -211,30 +219,6 @@ George Anthony Richardson says images of Boobie Ike are "substantially" similar 
 *2026-12-31 21:46*
 
 The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.
-
-
----
-### Wildcats breed in England for first time in a century
-
-*2026-12-31 16:30*
-
-The critically endangered species has been spotted after being released in Somerset in 2025.
-
-
----
-### Mother found dead at Dulwich home helped women flee violence, family say
-
-*2026-12-31 15:45*
-
-Melanie Carew's family say she "always believed in the best of people", after her death on Monday.
-
-
----
-### UK woman trafficked to Epstein ranch, New Mexico investigation alleges
-
-*2026-12-31 10:11*
-
-The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.
 
 
 ---

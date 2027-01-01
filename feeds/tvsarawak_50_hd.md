@@ -134,7 +134,7 @@ Katanya, beliau bersama pasukannya akan terus mendengar maklum balas rakyat, men
 
 *2026-12-31 07:25｜更新：2026-12-31 22:58｜Amirah Shawel*
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/21Mrwkhn75M/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F21Mrwkhn75M%2Fhqdefault.jpg&q=75"></div>
 
 KUCHING, 31 Dis: Amanah Saham Nasional Berhad (ASNB) mengumumkan pengagihan pendapatan sebanyak 6.00 sen seunit bagi Amanah Saham Bumiputera (ASB) untuk tahun kewangan berakhir 31 Disember 2026 (TK2026), sekali gus mencatatkan kadar tertinggi dalam tempoh tujuh tahun.
 
@@ -196,7 +196,7 @@ Orang ramai boleh menyertai kempen berkenaan melalui aplikasi myasnb atau hadir 
 
 *2026-12-31 07:27｜Atikah Norman*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/11/IMG_0134.JPG.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FIMG_0134.JPG.jpeg&q=75"></div>
 
 KUCHING, 31 Dis: AirBorneo Airways mencatatkan lebih 687,000 penumpang menerusi lebih 35,800 penerbangan sepanjang tahun pertama operasinya sejak mengambil alih perkhidmatan udara daripada MASwings pada 1 Januari 2026.
 
@@ -228,7 +228,7 @@ Beliau turut merakamkan penghargaan kepada penumpang atas kepercayaan yang diber
 
 *2026-12-31 10:48｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-2.31.08-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-2.31.08-PM.jpeg&q=75"></div>
 
 （古来31日讯）地方政府与相关机构之间需要展开更全面合作，以便在全国范围扩大国家早期预警系统（MySIREN）使用。通讯部副部长张念群指出，大马通讯及多媒体委员会正积极加强向地方政府解说这项系统的功能与运作方式。
 
@@ -252,7 +252,7 @@ Beliau turut merakamkan penghargaan kepada penumpang atas kepercayaan yang diber
 
 *2026-12-31 10:07｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-1.44.47-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-1.44.47-PM.jpeg&q=75"></div>
 
 （古晋31日讯）古晋省新闻从业员协会（KDJA）将于2027年1月初推出一站式数码会员管理系统，进一步推动协会行政管理现代化，提升会员服务效率，为协会未来发展奠定更稳固基础。
 
@@ -292,7 +292,7 @@ Beliau turut merakamkan penghargaan kepada penumpang atas kepercayaan yang diber
 
 *2026-12-31 09:47｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/07/Watermark-2026-07-15T171943.989-e1791777973350.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F07%2FWatermark-2026-07-15T171943.989-e1791777973350.jpg&q=75"></div>
 
 （古晋31日讯）砂政府旗下的婆罗洲航空（AirBorneo）自2026年1月1日接管马航飞翼（MASwings）航空服务以来，首年营运累计执飞超过3万5800趟航班，载客量突破68万7000人次，航线网络也扩大至24个航点。
 
@@ -324,7 +324,7 @@ Beliau turut merakamkan penghargaan kepada penumpang atas kepercayaan yang diber
 
 *2026-12-31 09:33｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-4.40.33-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-4.40.33-PM.jpeg&q=75"></div>
 
 （古晋31日讯）迈入2027年，古晋南市市长拿督黄鸿圣表示，南市市政局将继续以民众福祉为工作重点，尤其关注儿童及乐龄人士需求，同时完善公共设施、提升市政服务，致力打造一座安全、健康及包容的宜居城市。
 
@@ -372,7 +372,7 @@ Beliau turut merakamkan penghargaan kepada penumpang atas kepercayaan yang diber
 
 经过前期勘察、测量及协调工作，有关木桥维修工程于今年12月初正式动工，并在诗巫水利灌溉局监督下顺利完成。
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-2.04.04-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-2.04.04-PM.jpeg&q=75"></div>
 
 刘可杰表示，随着木桥完成维修及整体抬高，桥梁结构与高度问题获得改善，桥下土沟的水流也能更加顺畅，有助于减少排水瓶颈，为当地居民带来更便利生活环境。
 
@@ -390,7 +390,7 @@ Beliau turut merakamkan penghargaan kepada penumpang atas kepercayaan yang diber
 
 *2026-12-31 08:47｜更新：2026-12-31 08:56｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-31T071108.199.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-31T071108.199.jpg&q=75"></div>
 
 （吉隆坡31日讯）巫统认为，首相拿督斯里安华日前宣布的小幅内阁改组，有违国家元首苏丹依布拉欣陛下谕令维持联邦政府现状的精神，并决定将是否继续留在内阁问题，交由明年1月9日召开的特别代表大会作出最终决定。
 
@@ -430,7 +430,7 @@ Beliau turut merakamkan penghargaan kepada penumpang atas kepercayaan yang diber
 
 *2026-12-31 08:37｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-12.19.32-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-12.19.32-PM.jpeg&q=75"></div>
 
 （昆明31日讯）古晋南市市长拿督黄鸿圣日前率团访问中国昆明少年儿童图书馆，深入了解当地如何通过公共设施规划与设计，为不同需求及能力的儿童打造安全、包容且无障碍学习环境，并借鉴其成功经验，进一步推动古晋南市儿童友好城市建设。
 
@@ -466,7 +466,7 @@ Beliau turut merakamkan penghargaan kepada penumpang atas kepercayaan yang diber
 
 *2026-12-31 08:20｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-26.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-26.png&q=75"></div>
 
 （吉隆坡31日讯）迈入2027年之际，副首相拿督阿玛法迪拉尤索夫强调，马来西亚必须持续巩固尊重各州多元性、权益及独特性的联邦精神，并通过公平与均衡发展、紧密合作及相互尊重，为国家团结、稳定与繁荣奠定坚实基础。
 
@@ -490,7 +490,7 @@ Beliau turut merakamkan penghargaan kepada penumpang atas kepercayaan yang diber
 
 *2026-12-31 08:13｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/985515418_1786964342785125_1890855220937923330_n.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F985515418_1786964342785125_1890855220937923330_n.jpg&q=75"></div>
 
 （吉隆坡31日讯）随着2026年即将画下句点，首相拿督斯里安华感谢全国人民一路以来的提醒与支持，让他时刻谨记，国家不能失去对人民的关爱，而手中权力，更必须始终以诚信来守护。
 
