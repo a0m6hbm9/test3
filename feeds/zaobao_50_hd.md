@@ -402,7 +402,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 *2027-01-01 07:59｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/10c3509f0fe7c5b7efba483bddfb2ef46a8eaf8228de043b2f056fa609c4a1bb?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国证监会发布证券市场先行赔付指导意见，推动先行赔付活动便捷、高效、规范实施，以保护投资者合法权益。 （路透社档案照片）</em></p>
 
 中国证监会发布证券市场先行赔付指导意见，推动先行赔付活动便捷、高效、规范实施，以保护投资者合法权益。
 
@@ -422,7 +422,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 负责人说，证监会接下来将持续支持相关主体主动先行赔付投资者损失，及时化解矛盾纠纷；支持中国证券投资者保护基金有限责任公司在先行赔付活动中做好受托服务，推动更多先行赔付案例落地，切实保护好投资者特别是中小投资者合法权益。
 
-標籤：中国证监会
+標籤：中国证监会、中国经济、财经看点、投资者
 
 
 ---
@@ -652,7 +652,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 
 ---
-### 习近平：2026年顺利完成经济社会发展主要目标任务
+### 习近平：预计2026年中国经济增长4.6%左右
 
 *2026-12-31 18:14｜联合早报*
 
@@ -675,6 +675,38 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 全国政协新年茶话会由中共政治局常委、全国政协主席王沪宁主持。中共政治局常委李强、赵乐际、王沪宁、蔡奇、丁薛祥、李希，以及国家副主席韩正出席。各民主党派中央、全国工商联负责人和无党派人士代表、中央和国家机关有关方面负责人，以及首都各族各界人士代表也出席茶话会。
 
 標籤：习近平、新年
+
+
+---
+### 金正恩视察军工厂 称已研制“极高拦截率”防空导弹系统
+
+*2027-01-01 08:25｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/770a0d6f612558121026857e079f9ed90ab88277c6aee0fa84c1eabda4860aa3?w=1200&ssl=1&quality=75"></div>
+
+朝中社报道，金正恩星期三视察了一家军工厂，并称它已研制出极高导弹拦截率的防空系统。图为金正恩本周早前在朝鲜最高人民会议上讲话。 （欧新社）
+
+据朝鲜中央社星期五（2027年1月1日）报道，朝鲜最高领导人金正恩于星期三（2026年12月31日）视察了一家军工厂，称它已研制出极高导弹拦截率的防空系统。
+
+金正恩在视察时说，军工厂所研制的一套防空导弹系统，已于2026年12月16日“成功拦截多种弹道导弹”，并展现出“极高的拦截率”，但未作进一步说明。
+
+金正恩称，拦截弹道导弹是一项“极为艰巨的任务”，而朝鲜已达到“尖端军事科技的极高水平”，但未提供具体细节。他也说，“敌人”对朝鲜当前的军事实力并无准确评估。
+
+金正恩强调，有必要将国防工业升级为“全新的、先进的智能化体系”，并表明朝鲜将每年新建工厂、研发新技术。
+
+金正恩在本周早前曾谴责美国对古巴的打击行动。但他同时对如果华盛顿放弃对平壤的“敌视政策”，两国领导人可以和睦相处。
+
+金正恩对美释放对话信号 扩大核武实战部署增强谈判筹码
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7cd8a7e614cbb06e3bb969f4bc0ba9ceae211dcf639960cfaed1f9d2993bd57f&q=75"></div>
+
+金正恩称对特朗普仍有“好感” 促美撤敌对政策
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2ff5b8e73c6fb2dde78688e0706d45102ad969c4aa860dc0d54db47c63bc22d1?w=1200&ssl=1&quality=75"></div>
+
+据朝中社报道，金正恩于星期五致函古巴国家主席卡内尔，祝贺古巴革命周年纪念日。
+
+標籤：朝鲜半岛、金正恩、导弹、美朝关系
 
 
 ---
@@ -760,7 +792,7 @@ ISW的数据不包括俄方声称、但未经该机构证实的推进。ISW与�
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9acec90cc917ad1f35114bcb7a791f0583e77db2553be2a33af8dfd01c4d5a47?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普禁中国车进入美国市场至少15年 商务部可无限期延长禁令</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8b93ad0e8b445b47d96cf3cd905a6c02a38c2ae3125b5a79a7a3d0ba61db27ea&q=75"></div><p align="center"><em>特朗普宣布对精炼铜征关税 禁中国车至2042年</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8b93ad0e8b445b47d96cf3cd905a6c02a38c2ae3125b5a79a7a3d0ba61db27ea?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普宣布对精炼铜征关税 禁中国车至2042年</em></p>
 
 他在星期四说，这些关税措施完全没有正当理由，直接违反了美国在USMCA下的义务。加拿大正在仔细审视美国这些新关税措施，如果美国付诸实施，加拿大将毫不犹豫地采取适当行动，保护加拿大的工人和企业。
 
@@ -782,7 +814,7 @@ ISW的数据不包括俄方声称、但未经该机构证实的推进。ISW与�
 
 *2026-12-31 23:51｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F846cabb6018cf900967d94928a9b5a6ef9a38e6df713a07aea010e8376c1e8d3%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国空袭古巴后，古巴军方加强了首都的军事部署。一名士兵星期四（12月31日）在古巴首都哈瓦那革命广场的一辆军用装甲车旁站岗。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/846cabb6018cf900967d94928a9b5a6ef9a38e6df713a07aea010e8376c1e8d3?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国空袭古巴后，古巴军方加强了首都的军事部署。一名士兵星期四（12月31日）在古巴首都哈瓦那革命广场的一辆军用装甲车旁站岗。 （法新社）</em></p>
 
 美国对古巴发动空袭后 ，古巴军方加强首都哈瓦那的军事部署，武装军车及荷枪实弹的士兵罕见出现在市内多个战略要地。
 
@@ -794,9 +826,9 @@ ISW的数据不包括俄方声称、但未经该机构证实的推进。ISW与�
 
 美军星期一（28日）空袭哈瓦那港口附近多处军事设施。美国总统特朗普声称，古巴的无人机技术对美国构成威胁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9eb98fce0c7e5579cdbc69482507644793ae3a6585948ee3036bef2ef7698304&q=75"></div><p align="center"><em>美国施压古巴结束共产党统治 古巴总统誓言绝不屈服</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9eb98fce0c7e5579cdbc69482507644793ae3a6585948ee3036bef2ef7698304?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国施压古巴结束共产党统治 古巴总统誓言绝不屈服</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F60541f868a8d5f13a4bee4e0e4dfc461df6636989a3a8e7827e329c2b2a4ccc8&q=75"></div><p align="center"><em>古巴总统：无人机从未对美国构成威胁</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/60541f868a8d5f13a4bee4e0e4dfc461df6636989a3a8e7827e329c2b2a4ccc8?w=1200&ssl=1&quality=75"></div><p align="center"><em>古巴总统：无人机从未对美国构成威胁</em></p>
 
 此次空袭标志着特朗普政府数月来旨在推翻古巴共产党政权的施压行动进一步升级，也是自1961年猪湾事件以来，美国对古巴领土最严重的已知军事干预。
 
@@ -826,7 +858,7 @@ ISW的数据不包括俄方声称、但未经该机构证实的推进。ISW与�
 
 *2026-12-31 22:52｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F91811b177af0d969a5eb18e1192d56535ddc051430759660b547ef777e20dad6%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>航班追踪平台AirNav Radar的数据显示，全球至少有37趟航班，包括18趟客运航班，按计划将在2027年起飞，却在2026年降落。2026年12月28日，一架美国鹰航空公司的客机从里根华盛顿国家机场起飞。 （彭博社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/91811b177af0d969a5eb18e1192d56535ddc051430759660b547ef777e20dad6?w=1200&ssl=1&quality=75"></div><p align="center"><em>航班追踪平台AirNav Radar的数据显示，全球至少有37趟航班，包括18趟客运航班，按计划将在2027年起飞，却在2026年降落。2026年12月28日，一架美国鹰航空公司的客机从里根华盛顿国家机场起飞。 （彭博社）</em></p>
 
 一些幸运旅客这次将有机会迎接两次2027年，而他们无须乘坐时光机，只要搭乘普通飞机，就能体验“时光倒流”的奇妙旅程。
 
@@ -840,7 +872,7 @@ ISW的数据不包括俄方声称、但未经该机构证实的推进。ISW与�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5f72d7a87982e04895eaf59b2de85c5dc7fc3a874d231ad1aa42b8420c18b838&q=75"></div><p align="center"><em>腾讯新年寄语：让所有核心业务站在AI革命最前线</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F003cde0085e5dc5d641b19571b3c9ec82110c00003cccd581c76b6f93a35b84f&q=75"></div><p align="center"><em>告别动荡一年 全球迎接2027</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/003cde0085e5dc5d641b19571b3c9ec82110c00003cccd581c76b6f93a35b84f?w=1200&ssl=1&quality=75"></div><p align="center"><em>告别动荡一年 全球迎接2027</em></p>
 
 全日空NH106航班则定于元旦凌晨零时50分从东京起飞，经过10小时飞行，于当地时间2026年12月31日下午5时50分抵达美国洛杉矶。
 
@@ -856,7 +888,7 @@ ISW的数据不包括俄方声称、但未经该机构证实的推进。ISW与�
 
 *2026-12-31 21:42｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd01330a5508b8e7e0bc65ee16c2bc2e8e2da1d811053737efd1013ad0b2e7c07%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>土耳其证实已放弃俄罗斯制造的S-400防空导弹系统，并将系统移出国境。2019年8月27日，一架载有S-400防空导弹系统部件的俄罗斯运输机，降落在土耳其首都安卡拉郊外的穆尔特德军用机场。 （美联社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d01330a5508b8e7e0bc65ee16c2bc2e8e2da1d811053737efd1013ad0b2e7c07?w=1200&ssl=1&quality=75"></div><p align="center"><em>土耳其证实已放弃俄罗斯制造的S-400防空导弹系统，并将系统移出国境。2019年8月27日，一架载有S-400防空导弹系统部件的俄罗斯运输机，降落在土耳其首都安卡拉郊外的穆尔特德军用机场。 （美联社）</em></p>
 
 土耳其 证实已放弃俄罗斯制造的S-400防空导弹系统，并将系统移出国境，为化解与美国持续多年的军购争端扫除关键障碍。土耳其国防部敦促美国尽快解除制裁，恢复向土耳其供应F-35战斗机。
 
@@ -868,9 +900,9 @@ ISW的数据不包括俄方声称、但未经该机构证实的推进。ISW与�
 
 华盛顿担心，土耳其将俄制系统纳入国防体系，可能导致F-35战机的敏感数据落入俄罗斯手中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5988f61110d89d266c6dc835617b22746191dc56a3092ea2853f8ec335f8a508&q=75"></div><p align="center"><em>印尼否认计划向土耳其购买S-400防空系统</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5988f61110d89d266c6dc835617b22746191dc56a3092ea2853f8ec335f8a508?w=1200&ssl=1&quality=75"></div><p align="center"><em>印尼否认计划向土耳其购买S-400防空系统</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F03aa2b1dcee64dca80a5aa2a05c4ebeb9dc32fb4597b0cf08977c6a8258e78f3&q=75"></div><p align="center"><em>加拿大与土耳其建立战略伙伴关系 减少对美国依赖</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/03aa2b1dcee64dca80a5aa2a05c4ebeb9dc32fb4597b0cf08977c6a8258e78f3?w=1200&ssl=1&quality=75"></div><p align="center"><em>加拿大与土耳其建立战略伙伴关系 减少对美国依赖</em></p>
 
 土耳其长期寻求摆脱这一备受争议的防空系统。土耳其国防部说，现阶段已可同步推进解除制裁及消除采购F-35战机的法律障碍。
 
@@ -890,7 +922,7 @@ ISW的数据不包括俄方声称、但未经该机构证实的推进。ISW与�
 
 *2026-12-31 20:47｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f75829b490ecbfb033520a6244e2aa545f60b3682e598b5d8e8a35c93617236%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普签署航空安全法案，要求客机配备可监测附近飞机位置的技术设备，并加强军民航空协调，以防止空中相撞事故重演。图为2025年10月，美国纽约市皇后区拉瓜迪亚机场的空中交通管制塔。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6f75829b490ecbfb033520a6244e2aa545f60b3682e598b5d8e8a35c93617236?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普签署航空安全法案，要求客机配备可监测附近飞机位置的技术设备，并加强军民航空协调，以防止空中相撞事故重演。图为2025年10月，美国纽约市皇后区拉瓜迪亚机场的空中交通管制塔。 （路透社）</em></p>
 
 美国总统 特朗普 签署航空安全法案，要求客机配备可监测附近飞机位置的技术设备，并加强军民航空协调，以防止空中相撞事故重演。
 
@@ -902,7 +934,7 @@ ISW的数据不包括俄方声称、但未经该机构证实的推进。ISW与�
 
 新法也规定，所有配备广播式自动相关监视发送系统（ADS-B Out）的飞机，必须具备接收相关信号的功能。这项规定适用于商用及军用飞机。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8b93ad0e8b445b47d96cf3cd905a6c02a38c2ae3125b5a79a7a3d0ba61db27ea&q=75"></div><p align="center"><em>特朗普宣布对精炼铜征关税 禁中国车至2042年</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8b93ad0e8b445b47d96cf3cd905a6c02a38c2ae3125b5a79a7a3d0ba61db27ea?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普宣布对精炼铜征关税 禁中国车至2042年</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fff03d956af9c418b0147101df260c4fea8fd20cb47af23352fdbed2f7223d26d&q=75"></div><p align="center"><em>特朗普称美古谈判极顺利 古巴驻新大使断然否认：毫无沟通</em></p>
 
@@ -915,38 +947,6 @@ ISW的数据不包括俄方声称、但未经该机构证实的推进。ISW与�
 美国交通部长达菲说，新法确立了防止未来事故、提升航空安全及恢复公众对飞行安全的信心所需的关键改革措施。
 
 標籤：美国、航空、空难、特朗普、法案
-
-
----
-### 冬季风暴元旦袭法国 多地列车服务将受影响
-
-*2026-12-31 19:33｜联合早报*
-
-冬季风暴埃里克（Eric）预计元旦凌晨登陆法国，带来强风及暴雨，影响民众新年假期出行。法国西部多个地区的列车服务将暂停或受干扰。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3873b0d7e926862abbaa010b417cd4d86403f69f3531f52f8d8046c3ded189f1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-冬季风暴埃里克（Eric）预计元旦凌晨登陆法国，带来强风及暴雨，法国西部多个地区的列车服务将暂停或受干扰。12月17日，一名携带行李箱的旅客站在法国首都巴黎的东站内。 （法新社）
-
-冬季埃里克（Eric）预计元旦凌晨登陆，带来强风及暴雨，影响民众新年假期出行。法国西部多个地区的列车服务将暂停或受干扰。
-
-路透社报道，法国内政部长努涅斯接受法国BFM电视台访问时说，这是一场伴随强风的大规模风暴，呼吁民众遵循地方当局的指示，避免非必要出行。
-
-法国气象局已针对西部的菲尼斯泰尔省、阿摩尔滨海省及芒什省发布元旦当天的强风橙色预警，并针对西南部的吉伦特省、多尔多涅省及科雷兹省发布暴雨及洪水橙色预警。
-
-气象局预测，元旦当天，法国内陆地区的最大阵风时速将达90至110公里，布列塔尼及诺曼底沿海地区则可达130公里。
-
-法国国家铁路公司说，风暴预计影响2027年1月1日的铁路服务，影响可能延续至2日，尤其是诺曼底、卢瓦尔河地区、上法兰西、法兰西岛及布列塔尼等地区，部分线路将暂停服务或实施限速措施。
-
-罕见风暴袭澳洲东海岸 悉尼料迎2007年来最冷圣诞
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a2cab28ead6e4b43d7145ca791ab08a9750fa711c4fa180f98d9d69d5fac29f&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F96c5d73a23f625ed11c0cdb28715e8d65cc0da92bf41cb8e988cb8364d3a3cdb&q=75"></div><p align="center"><em>跨年极端天气：北美迎风暴 南美陷酷暑</em></p>
-
-其中，诺曼底及布列塔尼地区的列车服务将从元旦中午起暂停运行。
-
-標籤：法国、风暴、交通、暴雨
 
 
 ---
@@ -968,7 +968,7 @@ ISW的数据不包括俄方声称、但未经该机构证实的推进。ISW与�
 
 彭博数据显示，淡马锡和GIC各有17项投资归入科技领域，涉及的交易金额分别占各自交易总额的85%和95%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc0b88faf45bfda41a9ceb4f620687d0d372e02f07e2cc0e99026353f00c423fd&q=75"></div><p align="center"><em>盘点2026年财经界大事件：在狂热与忧虑间摇摆</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c0b88faf45bfda41a9ceb4f620687d0d372e02f07e2cc0e99026353f00c423fd?w=1200&ssl=1&quality=75"></div><p align="center"><em>盘点2026年财经界大事件：在狂热与忧虑间摇摆</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/71675e0a1208368fce0cb026c3afe6efaa0138dcca1ce9bf3fc3d5e46fb985c6?w=1200&ssl=1&quality=75"></div><p align="center"><em>主权基金占全球百大资产所有者总额41.2%创新高 GIC“亚洲五强”中排第四</em></p>
 

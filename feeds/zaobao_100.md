@@ -402,7 +402,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 *2027-01-01 07:59｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/10c3509f0fe7c5b7efba483bddfb2ef46a8eaf8228de043b2f056fa609c4a1bb?w=800&ssl=1&quality=75"></div><p align="center"><em>中国证监会发布证券市场先行赔付指导意见，推动先行赔付活动便捷、高效、规范实施，以保护投资者合法权益。 （路透社档案照片）</em></p>
 
 中国证监会发布证券市场先行赔付指导意见，推动先行赔付活动便捷、高效、规范实施，以保护投资者合法权益。
 
@@ -422,7 +422,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 负责人说，证监会接下来将持续支持相关主体主动先行赔付投资者损失，及时化解矛盾纠纷；支持中国证券投资者保护基金有限责任公司在先行赔付活动中做好受托服务，推动更多先行赔付案例落地，切实保护好投资者特别是中小投资者合法权益。
 
-標籤：中国证监会
+標籤：中国证监会、中国经济、财经看点、投资者
 
 
 ---
@@ -652,7 +652,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 
 ---
-### 习近平：2026年顺利完成经济社会发展主要目标任务
+### 习近平：预计2026年中国经济增长4.6%左右
 
 *2026-12-31 18:14｜联合早报*
 
@@ -675,6 +675,38 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 全国政协新年茶话会由中共政治局常委、全国政协主席王沪宁主持。中共政治局常委李强、赵乐际、王沪宁、蔡奇、丁薛祥、李希，以及国家副主席韩正出席。各民主党派中央、全国工商联负责人和无党派人士代表、中央和国家机关有关方面负责人，以及首都各族各界人士代表也出席茶话会。
 
 標籤：习近平、新年
+
+
+---
+### 金正恩视察军工厂 称已研制“极高拦截率”防空导弹系统
+
+*2027-01-01 08:25｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/770a0d6f612558121026857e079f9ed90ab88277c6aee0fa84c1eabda4860aa3?w=800&ssl=1&quality=75"></div>
+
+朝中社报道，金正恩星期三视察了一家军工厂，并称它已研制出极高导弹拦截率的防空系统。图为金正恩本周早前在朝鲜最高人民会议上讲话。 （欧新社）
+
+据朝鲜中央社星期五（2027年1月1日）报道，朝鲜最高领导人金正恩于星期三（2026年12月31日）视察了一家军工厂，称它已研制出极高导弹拦截率的防空系统。
+
+金正恩在视察时说，军工厂所研制的一套防空导弹系统，已于2026年12月16日“成功拦截多种弹道导弹”，并展现出“极高的拦截率”，但未作进一步说明。
+
+金正恩称，拦截弹道导弹是一项“极为艰巨的任务”，而朝鲜已达到“尖端军事科技的极高水平”，但未提供具体细节。他也说，“敌人”对朝鲜当前的军事实力并无准确评估。
+
+金正恩强调，有必要将国防工业升级为“全新的、先进的智能化体系”，并表明朝鲜将每年新建工厂、研发新技术。
+
+金正恩在本周早前曾谴责美国对古巴的打击行动。但他同时对如果华盛顿放弃对平壤的“敌视政策”，两国领导人可以和睦相处。
+
+金正恩对美释放对话信号 扩大核武实战部署增强谈判筹码
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7cd8a7e614cbb06e3bb969f4bc0ba9ceae211dcf639960cfaed1f9d2993bd57f&q=75"></div>
+
+金正恩称对特朗普仍有“好感” 促美撤敌对政策
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2ff5b8e73c6fb2dde78688e0706d45102ad969c4aa860dc0d54db47c63bc22d1?w=800&ssl=1&quality=75"></div>
+
+据朝中社报道，金正恩于星期五致函古巴国家主席卡内尔，祝贺古巴革命周年纪念日。
+
+標籤：朝鲜半岛、金正恩、导弹、美朝关系
 
 
 ---
@@ -782,7 +814,7 @@ ISW的数据不包括俄方声称、但未经该机构证实的推进。ISW与�
 
 *2026-12-31 23:51｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F846cabb6018cf900967d94928a9b5a6ef9a38e6df713a07aea010e8376c1e8d3%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国空袭古巴后，古巴军方加强了首都的军事部署。一名士兵星期四（12月31日）在古巴首都哈瓦那革命广场的一辆军用装甲车旁站岗。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/846cabb6018cf900967d94928a9b5a6ef9a38e6df713a07aea010e8376c1e8d3?w=800&ssl=1&quality=75"></div><p align="center"><em>美国空袭古巴后，古巴军方加强了首都的军事部署。一名士兵星期四（12月31日）在古巴首都哈瓦那革命广场的一辆军用装甲车旁站岗。 （法新社）</em></p>
 
 美国对古巴发动空袭后 ，古巴军方加强首都哈瓦那的军事部署，武装军车及荷枪实弹的士兵罕见出现在市内多个战略要地。
 
@@ -794,9 +826,9 @@ ISW的数据不包括俄方声称、但未经该机构证实的推进。ISW与�
 
 美军星期一（28日）空袭哈瓦那港口附近多处军事设施。美国总统特朗普声称，古巴的无人机技术对美国构成威胁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9eb98fce0c7e5579cdbc69482507644793ae3a6585948ee3036bef2ef7698304&q=75"></div><p align="center"><em>美国施压古巴结束共产党统治 古巴总统誓言绝不屈服</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9eb98fce0c7e5579cdbc69482507644793ae3a6585948ee3036bef2ef7698304?w=800&ssl=1&quality=75"></div><p align="center"><em>美国施压古巴结束共产党统治 古巴总统誓言绝不屈服</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F60541f868a8d5f13a4bee4e0e4dfc461df6636989a3a8e7827e329c2b2a4ccc8&q=75"></div><p align="center"><em>古巴总统：无人机从未对美国构成威胁</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/60541f868a8d5f13a4bee4e0e4dfc461df6636989a3a8e7827e329c2b2a4ccc8?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴总统：无人机从未对美国构成威胁</em></p>
 
 此次空袭标志着特朗普政府数月来旨在推翻古巴共产党政权的施压行动进一步升级，也是自1961年猪湾事件以来，美国对古巴领土最严重的已知军事干预。
 
@@ -826,7 +858,7 @@ ISW的数据不包括俄方声称、但未经该机构证实的推进。ISW与�
 
 *2026-12-31 22:52｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F91811b177af0d969a5eb18e1192d56535ddc051430759660b547ef777e20dad6%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>航班追踪平台AirNav Radar的数据显示，全球至少有37趟航班，包括18趟客运航班，按计划将在2027年起飞，却在2026年降落。2026年12月28日，一架美国鹰航空公司的客机从里根华盛顿国家机场起飞。 （彭博社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/91811b177af0d969a5eb18e1192d56535ddc051430759660b547ef777e20dad6?w=800&ssl=1&quality=75"></div><p align="center"><em>航班追踪平台AirNav Radar的数据显示，全球至少有37趟航班，包括18趟客运航班，按计划将在2027年起飞，却在2026年降落。2026年12月28日，一架美国鹰航空公司的客机从里根华盛顿国家机场起飞。 （彭博社）</em></p>
 
 一些幸运旅客这次将有机会迎接两次2027年，而他们无须乘坐时光机，只要搭乘普通飞机，就能体验“时光倒流”的奇妙旅程。
 
@@ -840,7 +872,7 @@ ISW的数据不包括俄方声称、但未经该机构证实的推进。ISW与�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5f72d7a87982e04895eaf59b2de85c5dc7fc3a874d231ad1aa42b8420c18b838&q=75"></div><p align="center"><em>腾讯新年寄语：让所有核心业务站在AI革命最前线</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F003cde0085e5dc5d641b19571b3c9ec82110c00003cccd581c76b6f93a35b84f&q=75"></div><p align="center"><em>告别动荡一年 全球迎接2027</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/003cde0085e5dc5d641b19571b3c9ec82110c00003cccd581c76b6f93a35b84f?w=800&ssl=1&quality=75"></div><p align="center"><em>告别动荡一年 全球迎接2027</em></p>
 
 全日空NH106航班则定于元旦凌晨零时50分从东京起飞，经过10小时飞行，于当地时间2026年12月31日下午5时50分抵达美国洛杉矶。
 
@@ -856,7 +888,7 @@ ISW的数据不包括俄方声称、但未经该机构证实的推进。ISW与�
 
 *2026-12-31 21:42｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd01330a5508b8e7e0bc65ee16c2bc2e8e2da1d811053737efd1013ad0b2e7c07%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>土耳其证实已放弃俄罗斯制造的S-400防空导弹系统，并将系统移出国境。2019年8月27日，一架载有S-400防空导弹系统部件的俄罗斯运输机，降落在土耳其首都安卡拉郊外的穆尔特德军用机场。 （美联社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d01330a5508b8e7e0bc65ee16c2bc2e8e2da1d811053737efd1013ad0b2e7c07?w=800&ssl=1&quality=75"></div><p align="center"><em>土耳其证实已放弃俄罗斯制造的S-400防空导弹系统，并将系统移出国境。2019年8月27日，一架载有S-400防空导弹系统部件的俄罗斯运输机，降落在土耳其首都安卡拉郊外的穆尔特德军用机场。 （美联社）</em></p>
 
 土耳其 证实已放弃俄罗斯制造的S-400防空导弹系统，并将系统移出国境，为化解与美国持续多年的军购争端扫除关键障碍。土耳其国防部敦促美国尽快解除制裁，恢复向土耳其供应F-35战斗机。
 
@@ -868,9 +900,9 @@ ISW的数据不包括俄方声称、但未经该机构证实的推进。ISW与�
 
 华盛顿担心，土耳其将俄制系统纳入国防体系，可能导致F-35战机的敏感数据落入俄罗斯手中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5988f61110d89d266c6dc835617b22746191dc56a3092ea2853f8ec335f8a508&q=75"></div><p align="center"><em>印尼否认计划向土耳其购买S-400防空系统</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5988f61110d89d266c6dc835617b22746191dc56a3092ea2853f8ec335f8a508?w=800&ssl=1&quality=75"></div><p align="center"><em>印尼否认计划向土耳其购买S-400防空系统</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F03aa2b1dcee64dca80a5aa2a05c4ebeb9dc32fb4597b0cf08977c6a8258e78f3&q=75"></div><p align="center"><em>加拿大与土耳其建立战略伙伴关系 减少对美国依赖</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/03aa2b1dcee64dca80a5aa2a05c4ebeb9dc32fb4597b0cf08977c6a8258e78f3?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大与土耳其建立战略伙伴关系 减少对美国依赖</em></p>
 
 土耳其长期寻求摆脱这一备受争议的防空系统。土耳其国防部说，现阶段已可同步推进解除制裁及消除采购F-35战机的法律障碍。
 
@@ -890,7 +922,7 @@ ISW的数据不包括俄方声称、但未经该机构证实的推进。ISW与�
 
 *2026-12-31 20:47｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f75829b490ecbfb033520a6244e2aa545f60b3682e598b5d8e8a35c93617236%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普签署航空安全法案，要求客机配备可监测附近飞机位置的技术设备，并加强军民航空协调，以防止空中相撞事故重演。图为2025年10月，美国纽约市皇后区拉瓜迪亚机场的空中交通管制塔。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6f75829b490ecbfb033520a6244e2aa545f60b3682e598b5d8e8a35c93617236?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普签署航空安全法案，要求客机配备可监测附近飞机位置的技术设备，并加强军民航空协调，以防止空中相撞事故重演。图为2025年10月，美国纽约市皇后区拉瓜迪亚机场的空中交通管制塔。 （路透社）</em></p>
 
 美国总统 特朗普 签署航空安全法案，要求客机配备可监测附近飞机位置的技术设备，并加强军民航空协调，以防止空中相撞事故重演。
 
@@ -918,38 +950,6 @@ ISW的数据不包括俄方声称、但未经该机构证实的推进。ISW与�
 
 
 ---
-### 冬季风暴元旦袭法国 多地列车服务将受影响
-
-*2026-12-31 19:33｜联合早报*
-
-冬季风暴埃里克（Eric）预计元旦凌晨登陆法国，带来强风及暴雨，影响民众新年假期出行。法国西部多个地区的列车服务将暂停或受干扰。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3873b0d7e926862abbaa010b417cd4d86403f69f3531f52f8d8046c3ded189f1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-冬季风暴埃里克（Eric）预计元旦凌晨登陆法国，带来强风及暴雨，法国西部多个地区的列车服务将暂停或受干扰。12月17日，一名携带行李箱的旅客站在法国首都巴黎的东站内。 （法新社）
-
-冬季埃里克（Eric）预计元旦凌晨登陆，带来强风及暴雨，影响民众新年假期出行。法国西部多个地区的列车服务将暂停或受干扰。
-
-路透社报道，法国内政部长努涅斯接受法国BFM电视台访问时说，这是一场伴随强风的大规模风暴，呼吁民众遵循地方当局的指示，避免非必要出行。
-
-法国气象局已针对西部的菲尼斯泰尔省、阿摩尔滨海省及芒什省发布元旦当天的强风橙色预警，并针对西南部的吉伦特省、多尔多涅省及科雷兹省发布暴雨及洪水橙色预警。
-
-气象局预测，元旦当天，法国内陆地区的最大阵风时速将达90至110公里，布列塔尼及诺曼底沿海地区则可达130公里。
-
-法国国家铁路公司说，风暴预计影响2027年1月1日的铁路服务，影响可能延续至2日，尤其是诺曼底、卢瓦尔河地区、上法兰西、法兰西岛及布列塔尼等地区，部分线路将暂停服务或实施限速措施。
-
-罕见风暴袭澳洲东海岸 悉尼料迎2007年来最冷圣诞
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a2cab28ead6e4b43d7145ca791ab08a9750fa711c4fa180f98d9d69d5fac29f&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F96c5d73a23f625ed11c0cdb28715e8d65cc0da92bf41cb8e988cb8364d3a3cdb&q=75"></div><p align="center"><em>跨年极端天气：北美迎风暴 南美陷酷暑</em></p>
-
-其中，诺曼底及布列塔尼地区的列车服务将从元旦中午起暂停运行。
-
-標籤：法国、风暴、交通、暴雨
-
-
----
 ### 盘点淡马锡GIC过去一年布局 交易总额大增投资AI全产业链
 
 *2027-01-01 07:00｜胡渊文*
@@ -968,7 +968,7 @@ ISW的数据不包括俄方声称、但未经该机构证实的推进。ISW与�
 
 彭博数据显示，淡马锡和GIC各有17项投资归入科技领域，涉及的交易金额分别占各自交易总额的85%和95%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc0b88faf45bfda41a9ceb4f620687d0d372e02f07e2cc0e99026353f00c423fd&q=75"></div><p align="center"><em>盘点2026年财经界大事件：在狂热与忧虑间摇摆</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c0b88faf45bfda41a9ceb4f620687d0d372e02f07e2cc0e99026353f00c423fd?w=800&ssl=1&quality=75"></div><p align="center"><em>盘点2026年财经界大事件：在狂热与忧虑间摇摆</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/71675e0a1208368fce0cb026c3afe6efaa0138dcca1ce9bf3fc3d5e46fb985c6?w=800&ssl=1&quality=75"></div><p align="center"><em>主权基金占全球百大资产所有者总额41.2%创新高 GIC“亚洲五强”中排第四</em></p>
 
@@ -3016,11 +3016,43 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 
 ---
+### 冬季风暴元旦袭法国 多地列车服务将受影响
+
+*2026-12-31 19:33｜联合早报*
+
+冬季风暴埃里克（Eric）预计元旦凌晨登陆法国，带来强风及暴雨，影响民众新年假期出行。法国西部多个地区的列车服务将暂停或受干扰。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3873b0d7e926862abbaa010b417cd4d86403f69f3531f52f8d8046c3ded189f1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+
+冬季风暴埃里克（Eric）预计元旦凌晨登陆法国，带来强风及暴雨，法国西部多个地区的列车服务将暂停或受干扰。12月17日，一名携带行李箱的旅客站在法国首都巴黎的东站内。 （法新社）
+
+冬季埃里克（Eric）预计元旦凌晨登陆，带来强风及暴雨，影响民众新年假期出行。法国西部多个地区的列车服务将暂停或受干扰。
+
+路透社报道，法国内政部长努涅斯接受法国BFM电视台访问时说，这是一场伴随强风的大规模风暴，呼吁民众遵循地方当局的指示，避免非必要出行。
+
+法国气象局已针对西部的菲尼斯泰尔省、阿摩尔滨海省及芒什省发布元旦当天的强风橙色预警，并针对西南部的吉伦特省、多尔多涅省及科雷兹省发布暴雨及洪水橙色预警。
+
+气象局预测，元旦当天，法国内陆地区的最大阵风时速将达90至110公里，布列塔尼及诺曼底沿海地区则可达130公里。
+
+法国国家铁路公司说，风暴预计影响2027年1月1日的铁路服务，影响可能延续至2日，尤其是诺曼底、卢瓦尔河地区、上法兰西、法兰西岛及布列塔尼等地区，部分线路将暂停服务或实施限速措施。
+
+罕见风暴袭澳洲东海岸 悉尼料迎2007年来最冷圣诞
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a2cab28ead6e4b43d7145ca791ab08a9750fa711c4fa180f98d9d69d5fac29f&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F96c5d73a23f625ed11c0cdb28715e8d65cc0da92bf41cb8e988cb8364d3a3cdb&q=75"></div><p align="center"><em>跨年极端天气：北美迎风暴 南美陷酷暑</em></p>
+
+其中，诺曼底及布列塔尼地区的列车服务将从元旦中午起暂停运行。
+
+標籤：法国、风暴、交通、暴雨
+
+
+---
 ### 俄乌完成战俘交换 俄指乌方违反新年停火协议
 
 *2026-12-31 19:04｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/831b5979abf18160ba62bee07b7e6b0fb8a90f8cc8989c2d43c8c2a576c02f3b?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F831b5979abf18160ba62bee07b7e6b0fb8a90f8cc8989c2d43c8c2a576c02f3b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 12月30日，获释的乌克兰战俘抵达乌克兰切尔尼戈夫州一处未公开的地点。俄乌双方连续两天各释放350名战俘，于星期四（31日）完成最新一轮战俘交换行动。 （法新社）
 
@@ -3036,11 +3068,11 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 乌军警告AI无人机失控风险 俄新年停火前大举空袭乌克兰
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7cba7b71d9b24eb9d6ef0731108f2d0d9f82bbad7366b32538efd2661041633f?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7cba7b71d9b24eb9d6ef0731108f2d0d9f82bbad7366b32538efd2661041633f&q=75"></div>
 
 特朗普称已与普京通话 讨论换俘与乌克兰战争
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dd3b40463c9de30426bfb7dafa6c7ef50215390499929541291ca51a33287289?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdd3b40463c9de30426bfb7dafa6c7ef50215390499929541291ca51a33287289&q=75"></div>
 
 另一方面，与乌克兰接壤的俄罗斯别尔哥罗德州州长说，乌军过去24小时对当地发动的袭击造成五人死亡。目前尚不清楚这些袭击是否发生在停火协议生效之后，乌方也未立即回应有关说法。
 
@@ -3052,7 +3084,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 *2026-12-31 18:29｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2be2a867cdd84aaae576dfec24a7687741a9ef522a813352c0cb5fef629889db?w=800&ssl=1&quality=75"></div><p align="center"><em>美国空袭古巴首都哈瓦那后，哈瓦那街头大致保持平静，但警方加强了武装巡逻。当地民众对国家前景的看法不一，有人表明不会轻易屈服于美国，也有人坦言古巴确实需要改变。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2be2a867cdd84aaae576dfec24a7687741a9ef522a813352c0cb5fef629889db%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国空袭古巴首都哈瓦那后，哈瓦那街头大致保持平静，但警方加强了武装巡逻。当地民众对国家前景的看法不一，有人表明不会轻易屈服于美国，也有人坦言古巴确实需要改变。 （法新社）</em></p>
 
 美国空袭古巴首都哈瓦那后 ，继续向古巴政府施压，寻求结束古巴数十年的共产党统治。古巴总统迪亚斯－卡内尔誓言，古巴绝不会向美国屈膝投降。
 
@@ -3064,9 +3096,9 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 他指出，接受特朗普的要求，无异于将国家拱手交给一个会羞辱古巴民族、抹杀古巴所有成就及革命成果的强权。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d1d19bbbbdc1021e26e4d592080137f5816d10c01c707784cfa212cf4ceef934?w=800&ssl=1&quality=75"></div><p align="center"><em>美国官员：情报未显示古巴有能力以无人机袭美</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd1d19bbbbdc1021e26e4d592080137f5816d10c01c707784cfa212cf4ceef934&q=75"></div><p align="center"><em>美国官员：情报未显示古巴有能力以无人机袭美</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F60541f868a8d5f13a4bee4e0e4dfc461df6636989a3a8e7827e329c2b2a4ccc8&q=75"></div><p align="center"><em>古巴总统：无人机从未对美国构成威胁</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/60541f868a8d5f13a4bee4e0e4dfc461df6636989a3a8e7827e329c2b2a4ccc8?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴总统：无人机从未对美国构成威胁</em></p>
 
 迪亚斯-卡内尔当天也召集高级国防官员开会，强调古巴正处于重要的历史时刻，所有人都必须肩负起捍卫革命、抵御帝国主义侵略的责任。
 
@@ -3080,7 +3112,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 *2026-12-31 17:46｜李秈霓*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5f56851b8467dbe324a3b87e3de1a6308b80faac0a6cb88a5db622e59328cb2f?w=800&ssl=1&quality=75"></div><p align="center"><em>12月30日哈瓦那街头，沿路停放着美国制造的老爷车。在世界其他地方只有在博物馆里才能看到的这类老旧车款，却是古巴街头随处可见的日常交通工具。由于多年来受到美国制裁，古巴无法购买美国制造的新车或汽车零部件，满街老爷车，成了古巴独有的风景。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5f56851b8467dbe324a3b87e3de1a6308b80faac0a6cb88a5db622e59328cb2f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月30日哈瓦那街头，沿路停放着美国制造的老爷车。在世界其他地方只有在博物馆里才能看到的这类老旧车款，却是古巴街头随处可见的日常交通工具。由于多年来受到美国制裁，古巴无法购买美国制造的新车或汽车零部件，满街老爷车，成了古巴独有的风景。 （法新社）</em></p>
 
 （华盛顿综合电）美国情报机构评估，尽管 特朗普政府 过去一年多来加大对 古巴 的经济与军事施压力度，但古巴政权根基依然稳固；分析认为即使 美国 推进军事行动，也不太可能促使古巴政权更迭。
 
@@ -3094,7 +3126,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fec6b2e3e085385cd0553d781f24c247daeed0b94e463bb81e17ece3398fde43a&q=75"></div><p align="center"><em>美媒：空袭加剧美古谈判难度 鲁比奥外交阻力大</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e9010c349737910227ab68a86fe46713a7998294132850dceee2c63c03fbbf8d?w=800&ssl=1&quality=75"></div><p align="center"><em>盼脱困又恐美军空袭引发动荡 古巴人民深陷两难前路难测</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe9010c349737910227ab68a86fe46713a7998294132850dceee2c63c03fbbf8d&q=75"></div><p align="center"><em>盼脱困又恐美军空袭引发动荡 古巴人民深陷两难前路难测</em></p>
 
 华盛顿此前采取军事行动抓走委内瑞拉时任总统马杜罗，还扶植了临时总统人选，但古巴和委内瑞拉的情况不同，权力结构更具韧性。
 
@@ -3128,7 +3160,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 *2026-12-31 17:43｜蔡添成*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1b9e9facc490347ef6a7f30b776abff3166ee2c8f0839f9ee9d263f4bf51bd02?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普周三（12月30日）签署的法案，允许商务部无限期延长禁令。这或使中国车企在至少一代人的时间内，难以打入全球利润最高的美国汽车市场。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1b9e9facc490347ef6a7f30b776abff3166ee2c8f0839f9ee9d263f4bf51bd02%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普周三（12月30日）签署的法案，允许商务部无限期延长禁令。这或使中国车企在至少一代人的时间内，难以打入全球利润最高的美国汽车市场。 （法新社）</em></p>
 
 （华盛顿综合电）美国总统特朗普接连出手收紧贸易与产业政策，一方面在星期三（12月30日）签署法案，至少在2042年及以前 禁止中国汽车进入美国市场 ，另一方面签署公告对进口精炼铜，实施分阶段上调关税。
 
@@ -3140,9 +3172,9 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 美国国会议员认为，中国汽车制造商可能会夺取美国汽车市场的大量份额，迫使美国本土制造商关闭。同时，由于这些车辆会收集美国驾驶人的数据，还可能对美国国家安全构成威胁。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1c2815c83d1514d6a782dab21e426fe25c64e6472737d85e9b498ad6db9f4531?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普称已签无烟煤100%关税令 贸易伙伴设上限</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c2815c83d1514d6a782dab21e426fe25c64e6472737d85e9b498ad6db9f4531&q=75"></div><p align="center"><em>特朗普称已签无烟煤100%关税令 贸易伙伴设上限</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a35e5ca09bbf66f6afe39074e51622013b21007803fd765b86d143b1f9d63b77?w=800&ssl=1&quality=75"></div><p align="center"><em>中美贸易休战再延半年 晶片稀土角力未歇</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa35e5ca09bbf66f6afe39074e51622013b21007803fd765b86d143b1f9d63b77&q=75"></div><p align="center"><em>中美贸易休战再延半年 晶片稀土角力未歇</em></p>
 
 在特朗普签署法案后，法案发起人之一的共和党参议员莫雷诺说：“为了廉价的中国商品而牺牲美国产业的时代，已经正式终结”。
 
@@ -3276,7 +3308,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 *2026-12-31 16:33｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0637355671c737421f8ebe940ad0166f5319b552c52e07b34e025c9561648e10%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>视频画面显示，印度军方人员星期四（12月31日）在卡吉尔准备直升机，参与印控克什米尔班迪波拉县古雷兹山谷一座村庄遭雪崩掩埋后的救援行动。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0637355671c737421f8ebe940ad0166f5319b552c52e07b34e025c9561648e10?w=800&ssl=1&quality=75"></div><p align="center"><em>视频画面显示，印度军方人员星期四（12月31日）在卡吉尔准备直升机，参与印控克什米尔班迪波拉县古雷兹山谷一座村庄遭雪崩掩埋后的救援行动。 （法新社）</em></p>
 
 印控克什米尔地区一座偏远村庄星期四遭雪崩掩埋，已造成至少65人死亡，仍有多人失踪。
 
@@ -3340,7 +3372,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 *2026-12-31 15:54｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F60b1bc91403548a75826c5fc9d2b2072349bb68a606a616054694c9e5d8eafc4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>匈牙利警方发声明说，西部村庄扎洛圣鲍拉日（Zalaszentbalazs）星期三（12月30日）发生枪击案，一名56岁男子涉嫌枪杀女童。警方已逮捕嫌犯。 （档案示意图）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/60b1bc91403548a75826c5fc9d2b2072349bb68a606a616054694c9e5d8eafc4?w=800&ssl=1&quality=75"></div><p align="center"><em>匈牙利警方发声明说，西部村庄扎洛圣鲍拉日（Zalaszentbalazs）星期三（12月30日）发生枪击案，一名56岁男子涉嫌枪杀女童。警方已逮捕嫌犯。 （档案示意图）</em></p>
 
 匈牙利西部发生一起枪击案，一名9岁罗姆族（Roma）女童遇害。警方排除嫌犯的种族主义或宗教动机，指这起悲剧源于邻里关系恶化。
 
@@ -3352,9 +3384,9 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 警方此前未接获有关两户人家发生纠纷的通报。警员原本打算搜查嫌犯住所及扣押电子设备，但因未发现屋内有人活动的迹象，决定稍后再返回搜查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F16f84e47aa7aad7a988201a0e6c84b3d98c80a39722ce905b0deebab9e645f4d&q=75"></div><p align="center"><em>国际特稿：特朗普移民大门紧闭 跨过了还有枪口压力</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/16f84e47aa7aad7a988201a0e6c84b3d98c80a39722ce905b0deebab9e645f4d?w=800&ssl=1&quality=75"></div><p align="center"><em>国际特稿：特朗普移民大门紧闭 跨过了还有枪口压力</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0ff226d476f97518bcd0822e5ac9ca220e5f6f67dbdba1d7628491e26c16d05e&q=75"></div><p align="center"><em>佛州种族仇恨案 枪杀三黑人后一白人自轰死</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0ff226d476f97518bcd0822e5ac9ca220e5f6f67dbdba1d7628491e26c16d05e?w=800&ssl=1&quality=75"></div><p align="center"><em>佛州种族仇恨案 枪杀三黑人后一白人自轰死</em></p>
 
 安多尔说，嫌犯没有犯罪前科，也没有已知的组织背景。警方已向嫌犯录取口供，并对自己的行为表示悔恨。他声称并非蓄意瞄准女童。
 
@@ -3372,7 +3404,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 *2026-12-31 15:16｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff90fd763ee2c162685abaa852dd86c8286e85e96c08a7aab703dfcadbd20b504%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>伊朗官媒报道，自星期三晚间11时30分以来，已有七艘油轮在霍尔木兹海峡触雷起火。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f90fd763ee2c162685abaa852dd86c8286e85e96c08a7aab703dfcadbd20b504?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗官媒报道，自星期三晚间11时30分以来，已有七艘油轮在霍尔木兹海峡触雷起火。 （路透社）</em></p>
 
 路透社报道，伊朗官媒星期四（12月31日）引述军方消息称，自星期三（30日）晚间11时30分以来，已有七艘油轮在霍尔木兹海峡触雷起火。
 
@@ -3384,32 +3416,8 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcc3be398e879c2000e234b145be1b1be1eb9013565bcd1a563ab2c9af13ef884&q=75"></div><p align="center"><em>美媒：特朗普与高层密商重新打击伊朗</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd41ef9f50741ea6fb456e72785988a2c8a92e2888125074f7362edfda52d77ac&q=75"></div><p align="center"><em>韩国国会批准扩大海军行动范围 靠近霍尔木兹海峡</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d41ef9f50741ea6fb456e72785988a2c8a92e2888125074f7362edfda52d77ac?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国国会批准扩大海军行动范围 靠近霍尔木兹海峡</em></p>
 
 不过，特朗普尚未作出最终决定。他此前曾多次考虑恢复打击，随后又选择收手。五角大楼长期以来为总统准备了一系列方案，但特朗普目前所考虑的方案的具体规模和时机尚不清楚。
 
 標籤：美伊冲突
-
-
----
-### 路面结冰打滑 土耳其巴士坠谷致23人死亡
-
-*2026-12-31 14:58｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F92abc8c232d2cbadc459c5db71ecad350c1007e563d5e4098ca83abb6e4ea498%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>这起致命车祸发生在星期四凌晨，地点位于东北部城市埃尔祖鲁姆与更北面的小镇托尔图姆（Tortum）之间的公路上。 （法新社）</em></p>
-
-土耳其官方通报，一辆载着国内东部游客前往格鲁吉亚庆祝新年的大型巴士，于星期四（12月31日）凌晨在结冰路面上打滑冲出道路，造成23人死亡，25人受伤。
-
-土耳其内政部长奇夫特吉（Mustafa Ciftci）就这起事故在社媒X平台上写道：“不幸的是，已有23人失去生命，另有25人受伤。”
-
-土耳其埃尔祖鲁姆省（Erzurum）省长巴鲁什（Aydin Barus）告诉当地媒体，这起致命车祸发生在星期四凌晨，地点位于东北部城市埃尔祖鲁姆与更北面的小镇托尔图姆（Tortum）之间的公路上。巴士因路面结冰失控，冲下陡峭的路侧边坡，坠落约50米。
-
-巴鲁什说，车上共有45名乘客和三名工作人员。
-
-他说：“这其实并非单独行驶。据我们了解，同一家公司共有七辆大巴，一同从迪亚巴克尔前往格鲁吉亚首都第比利斯旅游。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F272df42e6caae1349593917dd883606850f1560e302faae04433d6ab958b3a70&q=35"></div><p align="center"><em>巴基斯坦接连发生两起巴士坠谷事故 至少36人死亡</em></p>
-
-土耳其当局调动约250名救援人员前往现场施救，其中包括警察、救护人员和灾害应急队伍。20人在现场被确认死亡，另有三人在医院不治身亡，伤者中有一人情况危急。
-
-標籤：车祸、土耳其

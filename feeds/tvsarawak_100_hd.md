@@ -198,21 +198,29 @@ Beliau turut merakamkan penghargaan kepada penumpang atas kepercayaan yang diber
 
 
 ---
-### Tuanku Muhriz tarik balik darjah kebesaran, pingat sembilan individu
+### 罗克强承诺常年拨款 助十哩中公稳步发展
 
-*2026-12-31 03:11｜更新：2026-12-31 03:12｜Bernama*
+*2026-12-31 10:43｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F04%2FFW1558011_NS05_23042026_DUN_NS.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-11.38.17-AM.jpeg?w=1200&ssl=1&quality=75"></div>
 
-SEREMBAN, 31 Dis: Yang Dipertuan Besar Negeri Sembilan Tuanku Muhriz Tuanku Munawir menitahkan penarikan balik darjah kebesaran dan pingat negeri yang dikurniakan kepada sembilan individu berkuat kuasa serta-merta.
+（古晋31日讯）砂基本建设及港口发展部副部长（交通）拿督罗克强承诺，每年将拨出一笔款项，支持华小发展，为学生打造更舒适学习环境。
 
-Antara individu terbabit ialah beberapa pemimpin adat Negeri Sembilan.
+他也肯定华小在推动多元教育方面所扮演的角色，尤其是教师们秉持有教无类的教育理念，让不同族群的学生都能获得平等学习机会。
 
-Pendaftar Darjah Datuk Mohd Zafir Ibrahim dalam kenyataan hari ini berkata ia melibatkan kurniaan Pingat Jasa Kebaktian (PJK), Pingat Khidmat Cemerlang Masyarakat (PMC), Ahli Setia Negeri Sembilan (ANS) dan Darjah Setia Negeri Sembilan (DNS) kepada Mohamad Azmi Abd Aziz, Rusli Abdullah (ANS) dan Amrus Alias (DNS).
+也是峇都吉当区议员的罗克强昨晚在十哩中华公学感恩联谊晚宴上致词时，针对校方提出设立冷气礼堂需求表示，由于刚上任，目前还未掌握可动用的拨款数额，但他承诺将与当地社区领袖配合，共同推动学校发展。
 
-Yang turut terlibat ialah Raja Izzuddin Raja Sirajuddin (ANS, DNS), Berahan Ujang (PJK), Zainul Ariffin Abd Aziz (PJK, PMC), Mahadi Muhamad Dom (PJK), Abdul Rahman Sabtu (PJK, PMC) dan Abdul Khalid Ujang (PJK, PMC, ANS).
+“我很欣慰，我们有一位这么能干的校长，带领着一群优秀老师。当天出席毕业典礼时，我也曾提到，每年我都会拨出一笔款项，支持华小发展。”
 
-Mohd Zafir berkata keputusan itu dibuat bagi memelihara kebesaran, kemuliaan dan kehormatan Institusi Diraja Negeri Sembilan. -TVS
+罗克强指出，十哩中公今年共有逾1300名学生，当中也包括非华裔学生。
+
+尽管学生来自不同族群，校方始终秉持有教无类的教育理念，一视同仁，确保每一名学生都能跟上学习进度。
+
+“十哩中公学生今年在学术及课外活动方面表现亮眼，在晋汉省华小中名列前茅，这些成绩都归功于校长及老师们的辛勤付出。”
+
+另外，罗克强也感谢峇都吉当区选民在本届砂选举中给予支持，以及砂总理拿督巴丁宜丹斯里阿邦佐哈里信任，委任他出任副部长。
+
+他承诺将不负所托，致力推动砂交通事务发展，交出亮眼成绩单。
 
 
 ---
@@ -237,32 +245,6 @@ Mohd Zafir berkata keputusan itu dibuat bagi memelihara kebesaran, kemuliaan dan
 国家早期预警系统是一项采用小区广播系统（CBS）技术的全国预警系统，能向受影响地区内的手机同步发送紧急通知。
 
 这项技术通过电讯网络传递警报，用户无需下载任何应用程式或连接互联网。有关系统可用于发布水灾、暴风雨、恶劣天气及其他需要立即采取安全行动的威胁警报。
-
-
----
-### 罗克强承诺常年拨款 助十哩中公稳步发展
-
-*2026-12-31 10:43｜Mui Chin Tay*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-11.38.17-AM.jpeg?w=1200&ssl=1&quality=75"></div>
-
-（古晋31日讯）砂基本建设及港口发展部副部长（交通）拿督罗克强承诺，每年将拨出一笔款项，支持华小发展，为学生打造更舒适学习环境。
-
-他也肯定华小在推动多元教育方面所扮演的角色，尤其是教师们秉持有教无类的教育理念，让不同族群的学生都能获得平等学习机会。
-
-也是峇都吉当区议员的罗克强昨晚在十哩中华公学感恩联谊晚宴上致词时，针对校方提出设立冷气礼堂需求表示，由于刚上任，目前还未掌握可动用的拨款数额，但他承诺将与当地社区领袖配合，共同推动学校发展。
-
-“我很欣慰，我们有一位这么能干的校长，带领着一群优秀老师。当天出席毕业典礼时，我也曾提到，每年我都会拨出一笔款项，支持华小发展。”
-
-罗克强指出，十哩中公今年共有逾1300名学生，当中也包括非华裔学生。
-
-尽管学生来自不同族群，校方始终秉持有教无类的教育理念，一视同仁，确保每一名学生都能跟上学习进度。
-
-“十哩中公学生今年在学术及课外活动方面表现亮眼，在晋汉省华小中名列前茅，这些成绩都归功于校长及老师们的辛勤付出。”
-
-另外，罗克强也感谢峇都吉当区选民在本届砂选举中给予支持，以及砂总理拿督巴丁宜丹斯里阿邦佐哈里信任，委任他出任副部长。
-
-他承诺将不负所托，致力推动砂交通事务发展，交出亮眼成绩单。
 
 
 ---

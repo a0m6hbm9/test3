@@ -1868,11 +1868,11 @@ VN-Index较2026年所创峰值回落超过18%
 
 据越通社报道，蜿蜒流淌于雄伟石灰岩山脉之间的河流、历经数百万年自然造化而成的神秘洞穴，以及一座拥有1000多年历史的古都遗迹，共同构成了华闾古都对法国游客的独特吸引力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_30%2Fpotal-ruc-ro-sac-do-hoa-gao-tren-vung-dat-co-do-ninh-binh-8659438-7397.jpg&q=75"></div><p align="center"><em>宁平省三祝寺。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2026_12_30%2Fpotal-ruc-ro-sac-do-hoa-gao-tren-vung-dat-co-do-ninh-binh-8659438-7397.jpg&q=75"></div><p align="center"><em>宁平省三祝寺。图自越通社</em></p>
 
 据越通社驻法国记者报道，法国TF1电视台最近播出的专题片《原始之美与历史印记：探索一个鲜为人知的越南之旅》中，带领观众走进宁平——这片被誉为“陆龙湾”的土地。这里的自然美景与悠久的历史文化价值交相辉映。游客乘坐的不是大型游船，而是传统的小船，穿行于石灰岩山脉之间蜿蜒曲折的河道，尽享宁静的环境，探索洞穴中神秘莫测的世界。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_30%2Fvna-potal-dua-di-san-truyen-thong-tro-thanh-diem-nhan-san-pham-cong-nghiep-van-hoa-8726946-4310.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2026_12_30%2Fvna-potal-dua-di-san-truyen-thong-tro-thanh-diem-nhan-san-pham-cong-nghiep-van-hoa-8726946-4310.jpg&q=75"></div>
 
 宁平省华闾庙会的迎水仪式。图自越通社
 
@@ -2264,7 +2264,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 据新华社报道，《中华人民共和国人工智能法（草案）》12月28日提请十四届全国人大常委会第二十六次会议初次审议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_29%2Fimg-9809-6303.jpeg&q=75"></div><p align="center"><em>2026年11月11日，中国湖北省武汉市一处人形机器人创新中心内，人工智能训练师操作机器人收集数据。图片：新华社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_29%2Fimg-9809-6303.jpeg&q=75"></div><p align="center"><em>2026年11月11日，中国湖北省武汉市一处人形机器人创新中心内，人工智能训练师操作机器人收集数据。图片：新华社</em></p>
 
 人工智能法是中国人工智能领域的基础性、综合性立法，立足人工智能发展形势、国内治理需求和全球治理能力建设，全面阐释自主创新、应用牵引、生态协同、开放共赢、安全可控的中国特色人工智能发展之路，保障人工智能以人为本、向上向善、造福人类，向全球贡献人工智能治理中国方案。
 
@@ -2786,23 +2786,49 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 
 ---
+### 南部以宜人天气迎接元旦
+
+*2027-01-01 07:10｜福厚*
+
+据南部气象水文台预报， 12月31日晚上，胡志明市和南部各省市少云无雨，天气条件有利于民众参加迎接2027年新年的各项活动。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_31/thoi-tiet-tet-2954jpg-4446.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图。</em></p>
+
+12月31日下午，南部气象水文台预报，2027年元旦3天假期期间，南部地区普遍少雨，白天晴朗、天气干燥。其中，1月1日最高气温普遍为32至35摄氏度，南部东区气温可能超过35摄氏度。
+
+自1月2日起，随着冷空气自北向南扩散，阳光将变得柔和，天气闷热程度也将下降。南部地区夜间和清晨最低气温普遍为22至25摄氏度。其中，胡志明市最低气温约为23至25摄氏度，本市北面地区可能降至23摄氏度以下。
+
+在北部地区，国家气象水文预报中心表示，冷空气已逼近北部边境，预计从12月31日晚上开始产生影响，并从1月2日起进一步增强。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_31/1kb5r6rrd-8s14a0-6814jpeg-8512.jpg?w=800&ssl=1&quality=75"></div>
+
+2026年最后一天，河内街头无雨，天气寒冷。图：福厚
+
+河内今晚天气寒冷，气温为16至17摄氏度，自1月2日夜间起将大幅降至12至14摄氏度。今晚河内的天气不会对迎接新年的活动造成阻碍。1月1日上午，小雨和冷空气可能对户外游玩活动造成影响；从中午至下午，降雨可能逐渐减少。
+
+自1月1日起，清化省至顺化市区域有雨或阵雨。从1月2日傍晚至1月3日，广治省至岘港市以及广义省东面区域出现降雨和中雨，局部地区有大雨。
+
+標籤：南部气象水文台、气温、冷空气、南部东区、河内、国家气象水文预报中心、小雨、阵雨、降雨
+
+
+---
 ### 为在广治省牺牲的40名烈士遗骸举行追悼及安葬仪式
 
 *2026-12-31 18:00｜文胜*
 
 12月31日上午，广治省兆丰乡党部、人民议会、人委会和越南祖国阵线委员会在兆丰烈士陵园举行40具烈士遗骸吊唁、追悼并安葬仪式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2F1-7880.jpg&q=75"></div><p align="center"><em>武装力量代表缅怀英雄烈士。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_31/1-7880.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>武装力量代表缅怀英雄烈士。</em></p>
 
 这些遗骸是广治省军事指挥部第二烈士遗骸搜与寻归集队的干部、战士在开展“推进寻找、归集和确认烈士遗骸500个昼夜战役”第二阶段期间寻获并归集。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2F2-9434.jpg&q=75"></div><p align="center"><em>anh-hung-liet-si</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_31/2-9434.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>anh-hung-liet-si</em></p>
 
 送别英雄烈士前往兆丰烈士陵园安息。
 
 兆丰乡人委会副主席陶氏明红在仪式上致悼词时强调，近期烈士遗骸搜寻与归集工作得到了地方党委、政府、历史见证者和民众的积极配合与辅助，同时也离不开第二烈士遗骸搜寻与归集队干部、战士的努力。每一具被寻获的烈士遗骸，都代表着一段人生、一个命运，以及一段为祖国英勇牺牲的故事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2F3-9318.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_31/3-9318.jpg?w=800&ssl=1&quality=75"></div>
 
 广治省领导送别各位英雄烈士前往兆丰烈士陵园安息。
 
@@ -2820,7 +2846,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 为确保2027年新年文艺演出及烟花表演期间交通秩序与安全，胡志明市公安厅交警科通报，将对市内多条道路实施交通管制。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0059-1599.jpg&q=75"></div><p align="center"><em>观众在2026年元旦期间，于阮惠步行街观看大型音乐会及跨年倒数活动。组委会提供</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0059-1599.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>观众在2026年元旦期间，于阮惠步行街观看大型音乐会及跨年倒数活动。组委会提供</em></p>
 
 在胡志明市中心区域，2026年12月31日下午2时起至2027年1月1日活动结束，阮惠街（黎圣宗街至孙德胜街路段）及黎利街（巴斯德街至崛起街路段）禁止所有车辆通行。
 
@@ -2848,13 +2874,13 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 12月31日上午，党中央委员、胡志明市市委常务副书记阮文得在胡志明市巴点乡，向巴点、春泰山、东盛和福门4个乡的贫困家庭及劳动者赠送200份礼物，迎接2027年丁未年春节。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0040-8695.jpeg&q=75"></div><p align="center"><em>市委常务副书记阮文得向贫困家庭及劳动者赠送礼物。越勇摄</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0040-8695.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>市委常务副书记阮文得向贫困家庭及劳动者赠送礼物。越勇摄</em></p>
 
 仪式上，市委常务副书记阮文得表示，2026年，在党中央的辅助、市领导的坚定决心，以及人民和企业的同心协力与支持下，本市经济社会发展取得多项积极成果。大多数指标均达到或超过计划目标，其中经济增长率达10.12%，财政收入超过1000万亿元，公共投资资金到位率达100%，社会保障工作继续受到重视和关怀。
 
 阮文得常务副书记强调，此次赠送的200份礼物，体现了市领导对一直以来支持胡志明市发展、为城市建设作出贡献的群众的关怀与感谢。阮文得同志希望群众继续努力克服困难，为城市发展作出贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0041-4899.jpeg&q=75"></div><p align="center"><em>Xa_hoi</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0041-4899.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Xa_hoi</em></p>
 
 市委常务副书记阮文得向人民赠送礼物。越勇摄
 
@@ -2870,7 +2896,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 据气象水文部门消息，此次冷空气湿度较高，将带来阴雨寒冷天气。冷空气从今晚（12月31日）傍晚开始影响北部，元旦当天北部天气转冷。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0022-950.jpeg&q=75"></div><p align="center"><em>连日来，河内清晨出现轻雾。据预报，河内今晚及明天将有小雨。福厚摄</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0022-950.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>连日来，河内清晨出现轻雾。据预报，河内今晚及明天将有小雨。福厚摄</em></p>
 
 据国家气象水文预报中心消息，今天（12月31日）上午，亚洲大陆中心地区的冷空气正向南移动。今晚傍晚至夜间，冷空气开始影响北部东区，随后于元旦（2027年1月1日）扩展至北部其他地区、中部北区及中部中区部分地区。
 
@@ -2902,7 +2928,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 据越通社报道，受冷空气增强影响，12月31日夜间起，北部和中部北面地区天气转冷，北部山区局地出现强冷、严寒天气。1月2日起，冷空气将进一步增强。北部地区最低气温普遍为11至14摄氏度，山区低于8摄氏度；中部北面地区为14至17摄氏度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_30%2Flang-son-nguoi-dan-vung-nui-cao-ung-pho-voi-ret-dam-ret-hai-9171.jpeg&q=75"></div><p align="center"><em>谅山省友连乡居民夜间在户外摆摊时生火取暖。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_30/lang-son-nguoi-dan-vung-nui-cao-ung-pho-voi-ret-dam-ret-hai-9171.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>谅山省友连乡居民夜间在户外摆摊时生火取暖。</em></p>
 
 据国家气象水文预报中心预测，12月31日夜间至2027年1月1日，冷空气将影响北部东面，随后扩展至北部其他地区、中部北面和中部中心部分地区。同期，北部地区有分散性降雨或小雨。1月1日起，北部和中部北面天气转冷；1月2日夜间起，北部山区和丘陵地区出现强冷、严寒天气。河内将有分散性降雨，最低气温为12至14摄氏度。
 
@@ -2928,7 +2954,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 12月30日下午，胡志明市人民议会2号代表小组举行第十一届胡志明市人民议会第八次会议结束后与富利坊选民接触。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_30%2F2aoborn7s10nnazly1nf5hgfiza9l2m16iwyaves-1830.jpg&q=75"></div><p align="center"><em>胡志明市人民议会主席武文明在富利坊选民接触会议上致辞。图：维陈</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_30/2aoborn7s10nnazly1nf5hgfiza9l2m16iwyaves-1830.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市人民议会主席武文明在富利坊选民接触会议上致辞。图：维陈</em></p>
 
 会上，富利坊选民及退休干部对胡志明市2026年取得的突出结果及成就表示欣喜，尤其是完成两位数经济增长目标。
 
@@ -2938,7 +2964,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 胡志明市人民议会主席武文明代表2号代表小组记录并采纳选民的意见与建议，同时要求地方和各职能部门认真研究、妥善解决选民提出的问题。胡志明市人民议会主席建议地方主动协助并解决属于职权范围内的问题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_30%2F2aoborn7sawnfcafwg3vnp3nsoo12frpchkklbve-7547.jpg&q=75"></div><p align="center"><em>hoi-nghi-tiep-xuc-cu-tri-phuong-phu-loi-chieu-30-12-anh-duy-tran</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_30/2aoborn7sawnfcafwg3vnp3nsoo12frpchkklbve-7547.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>hoi-nghi-tiep-xuc-cu-tri-phuong-phu-loi-chieu-30-12-anh-duy-tran</em></p>
 
 ﻿12月30日下午，富利坊选民接触会议现场。图：维陈
 
@@ -2954,13 +2980,13 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 据越通社报道，12月30日，公安部出入境管理局举行2026年出入境领域行政手续办理及航空安全保障工作对话会。出入境管理局局长高明玄少将主持会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_30%2F1000075595-4218.jpg&q=75"></div><p align="center"><em>税务与出入境数据实现互联互通：逾25万例暂缓出境措施获解除。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_30/1000075595-4218.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>税务与出入境数据实现互联互通：逾25万例暂缓出境措施获解除。图自越通社</em></p>
 
 在会上，出入境管理局通报了与税务局协同落实政府2026年12月25日签发的关于实施税收管理法相关规定特殊政策的第51/2026/NQ-CP号《决议》的情况，旨在为纳税人纾困解难。
 
 高明玄表示，针对欠税人员被限制出境问题引起社会舆论高度关注这一实际情况，该局已主动与税务局进行直接交流与工作对接。双方共同梳理、掌握了社会舆情以及各国际航空港的实际运行情况，重点聚焦内牌国际机场和新山一国际机场。越南政府已作出指示并颁布第51号《决议》，旨在为纳税人及公民办理出入境手续创造便利条件、纾困解难。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_30%2F1000075596-2986.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_30/1000075596-2986.jpg?w=800&ssl=1&quality=75"></div>
 
 出入境管理局局长高明玄少将主持会议。图自越通社
 
@@ -2990,29 +3016,29 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 乂安省公安厅最近在该省东城乡东山村人口密集居民区的房屋中，发现一起圈养老虎事件。至少2只老虎已被麻醉并移出现场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_30%2F1-435.jpg&q=75"></div><p align="center"><em>职能力量封锁圈养老虎事件现场。图：春萱</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_30/1-435.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>职能力量封锁圈养老虎事件现场。图：春萱</em></p>
 
 到12月30日中午，乂安省公安厅仍在对东城乡东山村的案发现场进行封锁和勘查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_30%2F2-6748.jpg&q=75"></div><p align="center"><em>luc-luong-chuc-nang-dua-ho-da-duoc-gay-me-len-xe-thung</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_30/2-6748.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>luc-luong-chuc-nang-dua-ho-da-duoc-gay-me-len-xe-thung</em></p>
 
 ﻿职能力量将已麻醉的老虎抬上厢式货车。图：春萱
 
 发现被圈养虎只的房屋位于人口稠密的居民区。职能力量已对至少2只老虎进行麻醉，并将其送上厢式货车，以服务于调查和处理工作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_30%2F3-9851.jpg&q=75"></div><p align="center"><em>mot-ca-the-ho-duoc-phat-hien-tai-can-nha-o-xom-dong-son</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_30/3-9851.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>mot-ca-the-ho-duoc-phat-hien-tai-can-nha-o-xom-dong-son</em></p>
 
 ﻿在东山村民宅内发现的一只老虎。图：春萱
 
 目前，各职能单位正在检查、核实被圈养老虎的来源、数量及体重。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_30%2F4-6549.jpg&q=75"></div><p align="center"><em>dong-dao-nguoi-dan-tap-trung-theo-doi-vu-viec</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_30/4-6549.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>dong-dao-nguoi-dan-tap-trung-theo-doi-vu-viec</em></p>
 
 民众聚集围观。图：春萱
 
 东城乡人委会领导表示，地方政府正与乂安省公安厅及相关单位配合处理此事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_30%2F5-1677.jpg&q=75"></div><p align="center"><em>luc-luong-chuc-nang-dua-mot-ca-the-ho-da-duoc-gay-me-ra-khoi-khu-vuc-nuoi-nhot</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_30/5-1677.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>luc-luong-chuc-nang-dua-mot-ca-the-ho-da-duoc-gay-me-ra-khoi-khu-vuc-nuoi-nhot</em></p>
 
 ﻿职能力量将一只已麻醉的老虎带离圈养区域。图：春萱
 
@@ -3028,7 +3054,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 清海边防哨所与林同省边防部队第2海队配合，在进城坊海域成功救起一艘发生故障并随波漂流的驳船上的3名船员。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2026_12_30%2Fnan-517jpg-6350.jpg&q=75"></div><p align="center"><em>职能力量为遇险获救船员进行健康检查。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2026_12_30/nan-517jpg-6350.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>职能力量为遇险获救船员进行健康检查。</em></p>
 
 12月30日，清海边防哨所就该起海上驳船遇险事故提交正式报告。
 
@@ -3043,41 +3069,3 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 目前，清海边防哨所正积极协同船主，并向林同省边防部队指挥处报告，抓紧部署打捞及事故处置方案，同时配合各有关职能力量全力防范海上溢油风险。
 
 標籤：林同省、驳船、海上搜救力量、清海边防哨所、林同省边防部队、第2海队、船员、抽砂管道、胡志明市芹盛、宁平省金山
-
-
----
-### 逾300工会会员在黎氏莲公园点烛缅怀英烈
-
-*2026-12-30 10:21｜孟胜*
-
-12月29日晚上，胡志明市劳动联团在胡志明市和兴坊黎氏莲文化公园隆重举行了向英雄烈士敬献鲜花、敬香及点烛致敬仪式，共吸引逾300名工会干部与会员参加。
-
-胡志明市祖国阵线及各团体党委专职副书记阮氏雪明出席仪式。胡志明市劳动联团副主席冯泰光担任代表团团长。
-
-在庄严肃穆、虔诚崇敬且怀着无限感恩之情的氛围中，全体代表敬献鲜花、点燃蜡烛，默哀1分钟，深切缅怀陈富总书记以及为祖国独立、自由英勇献身的各位英雄烈士。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2026_12_30%2F1-dsc-1753-8147-1059.jpg&q=75"></div>
-
-﻿与会代表点烛致敬并敬香缅怀陈富总书记。
-
-随后，代表团前往烈士英名碑亭、1968年戊申春节总进攻牺牲英雄烈士纪念碑，以及供奉英雄烈士黎氏莲与陈文矫的纪念场所敬香致意。在烈士遗骸安放灵堂前，各位代表虔诚敬香并献上一枝枝白菊，向在此地获搜寻并归集的英烈们表达深切感恩与崇高敬意。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2026_12_30%2F2-dsc-1836-5145-9020.jpg&q=75"></div>
-
-﻿与会代表敬献白菊向各位烈士表达感恩之情。
-
-截至12月29日，历经6个多月的持续搜寻，各有关力量已在黎氏莲公园区域累计归集1333具烈士遗骸。其中，731具烈士遗骸已隆重举行追悼与安葬仪式；第二批共归集602具烈士遗骸（仅12月29日当天便新搜寻发现5具遗骸）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2026_12_30%2F3-cac-luc-luong-thuc-hien-nhiem-vu-tim-kiem-quy-tap-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-ngay-29-12-5437.jpg&q=55"></div><p align="center"><em>3-Các lực lượng thực hiện nhiệm vụ tìm kiếm, quy tập hài cốt liệt sĩ tại Công viên Lê Thị Riêng, ngày 29-12.jpg</em></p>
-
-﻿12月29日，各有关力量在黎氏莲公园执行烈士遗骸搜寻与归集任务。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fvjwqcqjwp%2F2026_12_29%2Fdsc-1759-2999.jpg.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fvjwqcqjwp%2F2026_12_29%2Fdsc-1784-740.jpg.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fvjwqcqjwp%2F2026_12_29%2Fdsc-1826-6580.jpg.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fvjwqcqjwp%2F2026_12_29%2Fdsc-1847-1401.jpg.webp&q=75"></div>
-
-標籤：胡志明市、黎氏莲公园、烈士遗骸、追悼与安葬仪式、1968年戊申春节总进攻牺牲英雄烈士纪念碑、英雄烈士、黎氏莲、陈文矫、陈富总书记、胡志明市祖国阵线及各团体党委专职副书记

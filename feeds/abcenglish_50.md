@@ -1,3 +1,31 @@
+### Four men in custody over alleged New Year's assault at Devonport
+
+*2027-01-01 00:21｜Jano Gibson*
+
+Four men are in police custody after a man was allegedly assaulted in one of several incidents under investigation after a night of revelry on New Year's Eve.
+
+
+---
+### Breaking: Victorian authorities to investigate Jaman Impey's death on Murray River
+
+*2027-01-01 00:10*
+
+The 31-year-old Hawthorn Football Club player went missing after his boat capsized on Monday on the Murray River at Moama.
+
+標籤：Accidents and Emergency Incidents、AFL
+
+
+---
+### Community garden digs deep to ease cost-of-living pressures
+
+*2027-01-01 00:01｜Jacqueline Lynch*
+
+At this community garden in WA, every carrot volunteers pull from the ground will end up on the plate of someone who needs it
+
+標籤：Gardening、Human Interest、Charities、Cost of Living
+
+
+---
 ### 1996 cabinet records show NT grappling with same issues as today
 
 *2026-12-31 23:18｜Jack Hislop*
@@ -215,33 +243,3 @@ South Australia's Supreme Court has found that a man involved in a base jumping 
 Oil prices rose 6 per cent following news the US president was considering a return to military action.
 
 標籤：Unrest, Conflict and War
-
-
----
-### UK's 'generational' smoking ban amid a raft of new rules to ring in 2027
-
-*2026-12-31 18:59｜Patrick Martin*
-
-Countries around the world are introducing a range of new laws from today, from restrictions on social media to a ban on hidden car doorhandles.
-
-標籤：Government Policy、World Politics
-
-
----
-### Former number one starting quest for career grand slam in Brisbane
-
-*2026-12-31 18:45*
-
-Former world number one Iga Świątek will play the Brisbane International for the first time as she aims to add one elusive major title to her collection.
-
-標籤：Tennis、Sport
-
-
----
-### Why some countries are not waking up to 2027
-
-*2026-12-31 18:44｜Erin Handley*
-
-Humans are no strangers to tinkering with time. So what do alternative calendars tell us about power, religion and the future?
-
-標籤：Community and Society、Human Interest、Religion

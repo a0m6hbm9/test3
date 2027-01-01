@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-31T23:49:15+00:00</updated>
+  <updated>2027-01-01T00:23:20+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -19,6 +19,16 @@
     <link href="https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo"/>
     <summary>Asia, Middle East, Africa and large parts of Europe have welcomed 2027.</summary>
     <published>2026-12-31T22:01:34+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo</id>
+    <title>Energy bills rise for millions as new price cap kicks in</title>
+    <updated>2027-01-01T00:03:35+00:00</updated>
+    <content type="html"><![CDATA[<p>Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo"/>
+    <summary>Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.</summary>
+    <published>2027-01-01T00:03:35+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwlyy8dexke3o</id>
@@ -41,16 +51,6 @@
     <published>2026-12-31T23:49:15+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/cqe882jrwwweo</id>
-    <title>'This is no way to live': Cubans call for change after US strikes</title>
-    <updated>2026-12-31T17:51:20+00:00</updated>
-    <content type="html"><![CDATA[<p>Cubans in Havana tell the BBC about what change they wish to see in their country.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cqe882jrwwweo"/>
-    <summary>Cubans in Havana tell the BBC about what change they wish to see in their country.</summary>
-    <published>2026-12-31T17:51:20+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo</id>
     <title>Child killer Mary Bell has died</title>
     <updated>2026-12-31T21:54:34+00:00</updated>
@@ -61,6 +61,26 @@
     <published>2026-12-31T21:54:34+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo</id>
+    <title>Lifelong smoking ban for under-18s starts in UK</title>
+    <updated>2027-01-01T00:03:29+00:00</updated>
+    <content type="html"><![CDATA[<p>Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo"/>
+    <summary>Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.</summary>
+    <published>2027-01-01T00:03:29+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/cqe882jrwwweo</id>
+    <title>'This is no way to live': Cubans call for change after US strikes</title>
+    <updated>2026-12-31T17:51:20+00:00</updated>
+    <content type="html"><![CDATA[<p>Cubans in Havana tell the BBC about what change they wish to see in their country.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/cqe882jrwwweo"/>
+    <summary>Cubans in Havana tell the BBC about what change they wish to see in their country.</summary>
+    <published>2026-12-31T17:51:20+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo</id>
     <title>Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK</title>
     <updated>2026-12-31T12:34:04+00:00</updated>
@@ -69,6 +89,16 @@
     <link href="https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo"/>
     <summary>Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.</summary>
     <published>2026-12-31T12:34:04+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo</id>
+    <title>Stop young people being 'left behind', archbishop to say in new year speech</title>
+    <updated>2027-01-01T00:23:20+00:00</updated>
+    <content type="html"><![CDATA[<p>Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo"/>
+    <summary>Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.</summary>
+    <published>2027-01-01T00:23:20+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq8jje2vvj7xo</id>
@@ -89,36 +119,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go"/>
     <summary>George Anthony Richardson says images of Boobie Ike are "substantially" similar to his own likeness.</summary>
     <published>2026-12-31T17:09:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo</id>
-    <title>Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations</title>
-    <updated>2026-12-31T20:15:31+00:00</updated>
-    <content type="html"><![CDATA[<p>The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"/>
-    <summary>The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.</summary>
-    <published>2026-12-31T20:15:31+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6d99l5721g3o</id>
-    <title>Trump says US working to get stranded Americans out of Cuba</title>
-    <updated>2026-12-31T21:46:27+00:00</updated>
-    <content type="html"><![CDATA[<p>The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6d99l5721g3o"/>
-    <summary>The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.</summary>
-    <published>2026-12-31T21:46:27+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c39ww88kpjpro</id>
-    <title>UK woman trafficked to Epstein ranch, New Mexico investigation alleges</title>
-    <updated>2026-12-31T10:11:44+00:00</updated>
-    <content type="html"><![CDATA[<p>The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c39ww88kpjpro"/>
-    <summary>The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.</summary>
-    <published>2026-12-31T10:11:44+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqx22g7npx1go</id>
@@ -171,24 +171,24 @@
     <published>2026-12-30T22:33:01+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/credqd1jz2lxo</id>
-    <title>Claudia Winkleman on the 'total difference' between civilian and celebrity Traitors players</title>
-    <updated>2026-12-31T01:57:48+00:00</updated>
-    <content type="html"><![CDATA[<p>The show's host says the civilians' drive to win prize money on the TV show affects how they play the game.
+    <id>https://www.bbc.co.uk/news/articles/cqlyyw01jx87o</id>
+    <title>Weekly quiz: Which famous location does this puppy call his new home?</title>
+    <updated>2026-12-31T17:03:13+00:00</updated>
+    <content type="html"><![CDATA[<p>How much attention did you pay to what happened in the world over the past seven days?
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/credqd1jz2lxo"/>
-    <summary>The show's host says the civilians' drive to win prize money on the TV show affects how they play the game.</summary>
-    <published>2026-12-31T01:57:48+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cqlyyw01jx87o"/>
+    <summary>How much attention did you pay to what happened in the world over the past seven days?</summary>
+    <published>2026-12-31T17:03:13+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c8933pzyr930o</id>
-    <title>Susan Boyle: 'There's more to come - I want to sing the James Bond theme'</title>
-    <updated>2026-12-31T06:03:37+00:00</updated>
-    <content type="html"><![CDATA[<p>The Scottish singer's remarkable recovery from a stroke has given her a new lease of life and big ambitions.
+    <id>https://www.bbc.co.uk/news/articles/cq62p151y2exo</id>
+    <title>Businesses must now make it easier to cancel an unwanted subscription - here's how</title>
+    <updated>2027-01-01T00:15:13+00:00</updated>
+    <content type="html"><![CDATA[<p>Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c8933pzyr930o"/>
-    <summary>The Scottish singer's remarkable recovery from a stroke has given her a new lease of life and big ambitions.</summary>
-    <published>2026-12-31T06:03:37+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cq62p151y2exo"/>
+    <summary>Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.</summary>
+    <published>2027-01-01T00:15:13+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqj6683k0g8do</id>
@@ -201,16 +201,6 @@
     <published>2026-12-31T23:12:11+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o</id>
-    <title>Why has the US banned Chinese cars?</title>
-    <updated>2026-12-31T15:16:36+00:00</updated>
-    <content type="html"><![CDATA[<p>Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o"/>
-    <summary>Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?</summary>
-    <published>2026-12-31T15:16:36+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6n839e57d0no</id>
     <title>Will shops open on New Year's Day and are trains running? Your festive guide</title>
     <updated>2026-12-30T02:22:06+00:00</updated>
@@ -221,24 +211,44 @@
     <published>2026-12-30T02:22:06+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqvggpd251g3o</id>
-    <title>Mother found dead at Dulwich home helped women flee violence, family say</title>
-    <updated>2026-12-31T15:45:42+00:00</updated>
-    <content type="html"><![CDATA[<p>Melanie Carew's family say she "always believed in the best of people", after her death on Monday.
+    <id>https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o</id>
+    <title>Why has the US banned Chinese cars?</title>
+    <updated>2026-12-31T15:16:36+00:00</updated>
+    <content type="html"><![CDATA[<p>Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqvggpd251g3o"/>
-    <summary>Melanie Carew's family say she "always believed in the best of people", after her death on Monday.</summary>
-    <published>2026-12-31T15:45:42+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o"/>
+    <summary>Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?</summary>
+    <published>2026-12-31T15:16:36+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cxg55q0zp831o</id>
-    <title>Tour bus crashes in Turkey, killing 23 and injuring 25</title>
-    <updated>2026-12-31T11:08:35+00:00</updated>
-    <content type="html"><![CDATA[<p>The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.
+    <id>https://www.bbc.co.uk/news/articles/cmzxv22ky815o</id>
+    <title>Woman has to wear stoma bag after developing E. coli following Egypt holiday</title>
+    <updated>2026-12-31T22:07:12+00:00</updated>
+    <content type="html"><![CDATA[<p>Leanne Kennedy was on an all-inclusive holiday in Sharm el Sheikh when she developed symptoms.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cxg55q0zp831o"/>
-    <summary>The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.</summary>
-    <published>2026-12-31T11:08:35+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmzxv22ky815o"/>
+    <summary>Leanne Kennedy was on an all-inclusive holiday in Sharm el Sheikh when she developed symptoms.</summary>
+    <published>2026-12-31T22:07:12+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo</id>
+    <title>Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations</title>
+    <updated>2026-12-31T20:15:31+00:00</updated>
+    <content type="html"><![CDATA[<p>The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"/>
+    <summary>The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.</summary>
+    <published>2026-12-31T20:15:31+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6d99l5721g3o</id>
+    <title>Trump says US working to get stranded Americans out of Cuba</title>
+    <updated>2026-12-31T21:46:27+00:00</updated>
+    <content type="html"><![CDATA[<p>The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6d99l5721g3o"/>
+    <summary>The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.</summary>
+    <published>2026-12-31T21:46:27+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmx22y85enewo</id>
@@ -251,14 +261,24 @@
     <published>2026-12-31T16:30:59+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo</id>
-    <title>Teen dies and eight in hospital after Dudley car and bus crash</title>
-    <updated>2026-12-31T18:24:35+00:00</updated>
-    <content type="html"><![CDATA[<p>The 17-year-old driver died, while another teenager and five bus passengers were seriously injured.
+    <id>https://www.bbc.co.uk/news/articles/cqvggpd251g3o</id>
+    <title>Mother found dead at Dulwich home helped women flee violence, family say</title>
+    <updated>2026-12-31T15:45:42+00:00</updated>
+    <content type="html"><![CDATA[<p>Melanie Carew's family say she "always believed in the best of people", after her death on Monday.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo"/>
-    <summary>The 17-year-old driver died, while another teenager and five bus passengers were seriously injured.</summary>
-    <published>2026-12-31T18:24:35+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cqvggpd251g3o"/>
+    <summary>Melanie Carew's family say she "always believed in the best of people", after her death on Monday.</summary>
+    <published>2026-12-31T15:45:42+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c39ww88kpjpro</id>
+    <title>UK woman trafficked to Epstein ranch, New Mexico investigation alleges</title>
+    <updated>2026-12-31T10:11:44+00:00</updated>
+    <content type="html"><![CDATA[<p>The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c39ww88kpjpro"/>
+    <summary>The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.</summary>
+    <published>2026-12-31T10:11:44+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro</id>
@@ -269,26 +289,6 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro"/>
     <summary>Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.</summary>
     <published>2026-12-31T16:28:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c9rkkxjyr661o</id>
-    <title>Driver takes cocaine and drinks vodka on Facebook live stream before crashing</title>
-    <updated>2026-12-31T11:53:09+00:00</updated>
-    <content type="html"><![CDATA[<p>Social media users contacted the police after Clarke posted footage of himself driving erratically.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c9rkkxjyr661o"/>
-    <summary>Social media users contacted the police after Clarke posted footage of himself driving erratically.</summary>
-    <published>2026-12-31T11:53:09+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cky99v47yz55o</id>
-    <title>Crowd cheers as off-duty officer detains suspect</title>
-    <updated>2026-12-31T12:18:39+00:00</updated>
-    <content type="html"><![CDATA[<p>Police say the teenager was being chased by a beat officer on a bicycle.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cky99v47yz55o"/>
-    <summary>Police say the teenager was being chased by a beat officer on a bicycle.</summary>
-    <published>2026-12-31T12:18:39+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c920x27re746o</id>

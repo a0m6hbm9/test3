@@ -1010,13 +1010,13 @@
 
 他一年半没有回过家。他说：“没写信，不想让家里人难过，也不想自己难受。一直没有机会联系。他们大概还不知道我要回去了。最要紧的是人还活着。”
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS8534_rezultat8534-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS8534_rezultat8534-1.jpg&q=75"></div>
 
 此刻，即将团聚的喜悦压过了身体的虚弱和病痛。他有心脏瓣膜病。他说：“医生刚给了一粒药，量了脉搏。到这里以后，身体状态就慢慢恢复正常了。白俄罗斯一切平静，谢谢白俄罗斯的帮助。”
 
 他说：“交换的消息我等了一年零三个月，现在感觉很好，要回家了。今天这个日子，差不多就是新年了。我祝大家，乌克兰人、白俄罗斯人、俄罗斯人都能幸福、健康。我想祝愿战争结束，让所有人都回到家里，回到妻子、母亲、孩子身边，让一切都好起来，平平安安。”
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS8448_rezultat8448-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS8448_rezultat8448-1.jpg&q=75"></div>
 
 当天是白俄罗斯境内这场规模最大的战俘交换行动之一的第二天。两天行动的初步方案为双方各 700 名军人。
 
@@ -1034,11 +1034,11 @@
 
 家里有妻子、两个孩子、孙子和孙女在等他。他讲起自己的心情：“一年多没见了，13 个半月。和他们一直联系不上。真想抱抱他们。”
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS8534_rezultat8534-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS8534_rezultat8534-1.jpg&q=75"></div>
 
 尤里说：“今天白俄罗斯的土地热情地接待了我们。医生、吃的，一切都好。我以前来过白俄罗斯。你们这儿真是有秩序。老爹好样的。”
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS8448_rezultat8448-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS8448_rezultat8448-1.jpg&q=75"></div>
 
 谈到新年夜会许什么愿，他说：“愿和平降临！需要的只有和平。”
 

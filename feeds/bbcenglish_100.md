@@ -6,6 +6,14 @@ Asia, Middle East, Africa and large parts of Europe have welcomed 2027.
 
 
 ---
+### Energy bills rise for millions as new price cap kicks in
+
+*2027-01-01 00:03*
+
+Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.
+
+
+---
 ### At least 31 dead and dozens missing after avalanche buries Kashmir village
 
 *2026-12-31 17:53*
@@ -22,14 +30,6 @@ Experts say the levies could disrupt North America's automotive sector - the sec
 
 
 ---
-### 'This is no way to live': Cubans call for change after US strikes
-
-*2026-12-31 17:51*
-
-Cubans in Havana tell the BBC about what change they wish to see in their country.
-
-
----
 ### Child killer Mary Bell has died
 
 *2026-12-31 21:54*
@@ -38,11 +38,35 @@ Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in
 
 
 ---
+### Lifelong smoking ban for under-18s starts in UK
+
+*2027-01-01 00:03*
+
+Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.
+
+
+---
+### 'This is no way to live': Cubans call for change after US strikes
+
+*2026-12-31 17:51*
+
+Cubans in Havana tell the BBC about what change they wish to see in their country.
+
+
+---
 ### Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK
 
 *2026-12-31 12:34*
 
 Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.
+
+
+---
+### Stop young people being 'left behind', archbishop to say in new year speech
+
+*2027-01-01 00:23*
+
+Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.
 
 
 ---
@@ -59,30 +83,6 @@ The victim has been named as Jason Ellington. He was found with stab wounds in B
 *2026-12-31 17:09*
 
 George Anthony Richardson says images of Boobie Ike are "substantially" similar to his own likeness.
-
-
----
-### Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations
-
-*2026-12-31 20:15*
-
-The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.
-
-
----
-### Trump says US working to get stranded Americans out of Cuba
-
-*2026-12-31 21:46*
-
-The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.
-
-
----
-### UK woman trafficked to Epstein ranch, New Mexico investigation alleges
-
-*2026-12-31 10:11*
-
-The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.
 
 
 ---
@@ -126,19 +126,19 @@ How the New Year, King's Birthday, and other UK honours are decided and awarded.
 
 
 ---
-### Claudia Winkleman on the 'total difference' between civilian and celebrity Traitors players
+### Weekly quiz: Which famous location does this puppy call his new home?
 
-*2026-12-31 01:57*
+*2026-12-31 17:03*
 
-The show's host says the civilians' drive to win prize money on the TV show affects how they play the game.
+How much attention did you pay to what happened in the world over the past seven days?
 
 
 ---
-### Susan Boyle: 'There's more to come - I want to sing the James Bond theme'
+### Businesses must now make it easier to cancel an unwanted subscription - here's how
 
-*2026-12-31 06:03*
+*2027-01-01 00:15*
 
-The Scottish singer's remarkable recovery from a stroke has given her a new lease of life and big ambitions.
+Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.
 
 
 ---
@@ -150,14 +150,6 @@ A cold snap and rising household bills are among the stories on the New Year's D
 
 
 ---
-### Why has the US banned Chinese cars?
-
-*2026-12-31 15:16*
-
-Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?
-
-
----
 ### Will shops open on New Year's Day and are trains running? Your festive guide
 
 *2026-12-30 02:22*
@@ -166,19 +158,35 @@ From trains and supermarkets to GPs and dentists, here's all you need to know ab
 
 
 ---
-### Mother found dead at Dulwich home helped women flee violence, family say
+### Why has the US banned Chinese cars?
 
-*2026-12-31 15:45*
+*2026-12-31 15:16*
 
-Melanie Carew's family say she "always believed in the best of people", after her death on Monday.
+Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?
 
 
 ---
-### Tour bus crashes in Turkey, killing 23 and injuring 25
+### Woman has to wear stoma bag after developing E. coli following Egypt holiday
 
-*2026-12-31 11:08*
+*2026-12-31 22:07*
 
-The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.
+Leanne Kennedy was on an all-inclusive holiday in Sharm el Sheikh when she developed symptoms.
+
+
+---
+### Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations
+
+*2026-12-31 20:15*
+
+The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.
+
+
+---
+### Trump says US working to get stranded Americans out of Cuba
+
+*2026-12-31 21:46*
+
+The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.
 
 
 ---
@@ -190,11 +198,19 @@ The critically endangered species has been spotted after being released in Somer
 
 
 ---
-### Teen dies and eight in hospital after Dudley car and bus crash
+### Mother found dead at Dulwich home helped women flee violence, family say
 
-*2026-12-31 18:24*
+*2026-12-31 15:45*
 
-The 17-year-old driver died, while another teenager and five bus passengers were seriously injured.
+Melanie Carew's family say she "always believed in the best of people", after her death on Monday.
+
+
+---
+### UK woman trafficked to Epstein ranch, New Mexico investigation alleges
+
+*2026-12-31 10:11*
+
+The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.
 
 
 ---
@@ -203,22 +219,6 @@ The 17-year-old driver died, while another teenager and five bus passengers were
 *2026-12-31 16:28*
 
 Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.
-
-
----
-### Driver takes cocaine and drinks vodka on Facebook live stream before crashing
-
-*2026-12-31 11:53*
-
-Social media users contacted the police after Clarke posted footage of himself driving erratically.
-
-
----
-### Crowd cheers as off-duty officer detains suspect
-
-*2026-12-31 12:18*
-
-Police say the teenager was being chased by a beat officer on a bicycle.
 
 
 ---

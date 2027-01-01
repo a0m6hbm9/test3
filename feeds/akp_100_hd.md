@@ -162,7 +162,7 @@ Share to ៖​
 
 *2026-03-02*
 
-<div align="center"><img src="https://i0.wp.com/akp.gov.kh/fronts/img/akp-english.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fakp.gov.kh%2Ffronts%2Fimg%2Fakp-english.png&q=75"></div>
 
 Share to ៖​
 

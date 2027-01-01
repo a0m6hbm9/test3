@@ -276,9 +276,9 @@ BTS于4月在京畿道高阳市举行“阿里郎”首站演唱会，之后在�
 
 2026年12月24日韩国主要报纸头条新闻
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F31%2FMYH20261231013200038_P1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2027/01/01/MYH20270101004700038_P1.jpg?w=800&ssl=1&quality=75"></div>
 
-韩外交部：尼泊尔洪灾两名失踪公民遗体身份获确认
+IU年末向6家机构捐款3亿韩元 今年累计捐出9亿韩元
 
 2026年12月31日韩国主要报纸头条新闻
 
@@ -290,9 +290,9 @@ BTS于4月在京畿道高阳市举行“阿里郎”首站演唱会，之后在�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122704710001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：首尔一家大型超市 韩联社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F31%2FMYH20261231013200038_P1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2027/01/01/MYH20270101004700038_P1.jpg?w=800&ssl=1&quality=75"></div>
 
-韩外交部：尼泊尔洪灾两名失踪公民遗体身份获确认
+IU年末向6家机构捐款3亿韩元 今年累计捐出9亿韩元
 
 快讯：韩国2026年CPI同比上涨2.7%
 

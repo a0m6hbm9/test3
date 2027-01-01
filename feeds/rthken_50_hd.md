@@ -1,3 +1,15 @@
+### US stocks end tumultuous year on a low note
+
+*2027-01-01 08:20*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883630_1_20270101054229.jpg&q=75"></div>
+
+Wall Street posted its fourth straight day of declines, with all three major indices losing about 1 percent. File photo: Reuters
+
+US stocks stumbled to the finish line of 2026 on Thursday, as each of the main indexes closed lower for a fourth straight session, capping a tumultuous year marked by AI-trade uncertainty and tighter monetary policy. All three of Wall Street's major indexes registered their smallest annual gains since 2022. The S&P 500 recorded declines in each of the last four months of the year, a first since the index was expanded to its current form in 1957 and the first time overall since 1941. Reports that US President Donald Trump was weighing a fresh round of attacks on Iran sparked a surge in oil prices. This sharply lifted US Treasury yields, with the benchmark 10-year Treasury note yield reaching its highest since October 14. "Suddenly sentiment is particularly pessimistic; it's probably a good thing. From the perspective of doing a contrarian-type long position in stocks, sentiment is in the tank," said Jeff Weniger, chief investment strategist at Corgi Invest in Chicago. "The themes and the types of things that give liquid courage to the bears — Iranian conflict on — and seemingly in the last 48 hours, that would be the case, that's what's going on with crude oil, and so the equity bears have latched onto that." The Dow Jones Industrial Average fell 441.73 points, or 0.88 percent, to 49,520.78, the S&P 500 lost 65.83 points, or 0.90 percent, to 7,265.61 and the Nasdaq Composite lost 236.65 points, or 0.96 percent, to 24,493.17. For the year, the S&P 500 gained 6.14 percent, the Nasdaq rose 5.38 percent, and the Dow climbed 3.03 percent. (Reuters)
+
+
+---
 ### Police report cyberattack on their recruitment app
 
 *2027-01-01 06:27*
@@ -599,15 +611,3 @@ Evening News on TV32 - Dec 30
 Taxi fleet Amigo says it has cut ties with the driver and will never hire him again. File photo: RTHK
 
 A taxi fleet operator has severed ties with a driver after an online video purportedly showed him hurling passengers’ suitcases onto the ground at the Hong Kong International Airport. The video, which began circulating online since Tuesday, was filmed at the airport's departure drop-off area. The two taxi passengers watched on as the driver removed suitcases from the trunk and slammed them to the ground. An airport staff member then approached the vehicle, but the cabbie drove away from the scene. Reeve Kwan, co-founder of Amigo, one of five taxi fleet licence holders in Hong Kong, said that the driver only joined a few months ago and had received basic training. He told RTHK that his company will not tolerate any behaviour that jeopardises passengers' safety or service quality. It is trying to reach out to the passengers to apologise and follow up. Kwan said the company has since stepped up driver training. "In particular on handling passengers and service quality, we hope that they will know better how to respond to different unexpected incidents in the coming training classes," he said. "We have again reminded them if they have any arguments with passengers or do not know how to handle the situation, they should call our customer service team right away so we can help the drivers to mediate." He believes the incident is an isolated case, as many of the fleet's 1,000 or so drivers have been praised by passengers for their service quality. The Transport Department said it has instructed the fleet operator to follow up on the incident and submit a written report, adding that the driver's behaviour was unacceptable. It has also ordered the operator to step up training for drivers.
-
-
----
-### HK, Italy seal working holiday deal
-
-*2026-12-30 17:32*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883417_1_20261230173249.jpg&q=75"></div>
-
-Under the working holiday arrangement, Hong Kong people aged 18 to 30 can stay in Italy for up to 12 months. File photo: AFP
-
-Hong Kong residents can soon stay in Italy for up to 12 months as part of the latest extension to the city's working holiday scheme. Applications for the Hong Kong-Italy Working Holiday Scheme will open on January 1, with an annual quota of 500 places each way, according to the Labour Department. Under the programme, people aged 18 to 30 can stay in the host economy for up to 12 months, with the option to work for no more than six months and take short-term courses for up to half a year. Since 2001, Hong Kong has launched working holiday schemes with more than a dozen partners, including Australia, Germany and the UK. The Labour Department said the scheme allows Hong Kong youngsters to broaden their horizons through experiencing different cultures first hand.

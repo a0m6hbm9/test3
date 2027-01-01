@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-31T23:18:27+00:00</updated>
+  <updated>2027-01-01T00:21:12+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,48 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/tas-nye-assault-leaves-man-in-serious-condition-0101/107549376</id>
+    <title>Four men in custody over alleged New Year's assault at Devonport</title>
+    <updated>2027-01-01T00:21:12+00:00</updated>
+    <author>
+      <name>Jano Gibson</name>
+    </author>
+    <content type="html"><![CDATA[<p>Four men are in police custody after a man was allegedly assaulted in one of several incidents under investigation after a night of revelry on New Year's Eve.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/tas-nye-assault-leaves-man-in-serious-condition-0101/107549376"/>
+    <summary>Four men are in police custody after a man was allegedly assaulted in one of several incidents under investigation after a night of revelry on New Year's Eve.</summary>
+    <published>2027-01-01T00:21:12+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/victoria-police-to-lead-jarman-impey-investigation/107549460</id>
+    <title>Breaking: Victorian authorities to investigate Jaman Impey's death on Murray River</title>
+    <updated>2027-01-01T00:10:05+00:00</updated>
+    <content type="html"><![CDATA[<p>The 31-year-old Hawthorn Football Club player went missing after his boat capsized on Monday on the Murray River at Moama.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/victoria-police-to-lead-jarman-impey-investigation/107549460"/>
+    <summary>The 31-year-old Hawthorn Football Club player went missing after his boat capsized on Monday on the Murray River at Moama.</summary>
+    <category term="Accidents and Emergency Incidents"/>
+    <category term="AFL"/>
+    <published>2027-01-01T00:10:05+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/thommos-community-garden-helps-foodbank/107529924</id>
+    <title>Community garden digs deep to ease cost-of-living pressures</title>
+    <updated>2027-01-01T00:01:53+00:00</updated>
+    <author>
+      <name>Jacqueline Lynch</name>
+    </author>
+    <content type="html"><![CDATA[<p>At this community garden in WA, every carrot volunteers pull from the ground will end up on the plate of someone who needs it
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/thommos-community-garden-helps-foodbank/107529924"/>
+    <summary>At this community garden in WA, every carrot volunteers pull from the ground will end up on the plate of someone who needs it</summary>
+    <category term="Gardening"/>
+    <category term="Human Interest"/>
+    <category term="Charities"/>
+    <category term="Cost of Living"/>
+    <published>2027-01-01T00:01:53+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/nt-cabinet-records-1996-clp-mandatory-sentencing/107547134</id>
     <title>1996 cabinet records show NT grappling with same issues as today</title>
@@ -332,48 +374,5 @@
     <summary>Oil prices rose 6 per cent following news the US president was considering a return to military action.</summary>
     <category term="Unrest, Conflict and War"/>
     <published>2026-12-31T19:09:38+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/new-year-new-ai-social-media-wage-laws-in-force/107371486</id>
-    <title>UK's 'generational' smoking ban amid a raft of new rules to ring in 2027</title>
-    <updated>2026-12-31T18:59:40+00:00</updated>
-    <author>
-      <name>Patrick Martin</name>
-    </author>
-    <content type="html"><![CDATA[<p>Countries around the world are introducing a range of new laws from today, from restrictions on social media to a ban on hidden car doorhandles.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/new-year-new-ai-social-media-wage-laws-in-force/107371486"/>
-    <summary>Countries around the world are introducing a range of new laws from today, from restrictions on social media to a ban on hidden car doorhandles.</summary>
-    <category term="Government Policy"/>
-    <category term="World Politics"/>
-    <published>2026-12-31T18:59:40+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/iga-%C5%9Bwi%C4%85tek-begins-australian-open-preparation-brisbane/107548596</id>
-    <title>Former number one starting quest for career grand slam in Brisbane</title>
-    <updated>2026-12-31T18:45:45+00:00</updated>
-    <content type="html"><![CDATA[<p>Former world number one Iga Świątek will play the Brisbane International for the first time as she aims to add one elusive major title to her collection.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/iga-%C5%9Bwi%C4%85tek-begins-australian-open-preparation-brisbane/107548596"/>
-    <summary>Former world number one Iga Świątek will play the Brisbane International for the first time as she aims to add one elusive major title to her collection.</summary>
-    <category term="Tennis"/>
-    <category term="Sport"/>
-    <published>2026-12-31T18:45:45+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/new-year-alternative-calendars-thailand-2570-ethiopia-2019/107548276</id>
-    <title>Why some countries are not waking up to 2027</title>
-    <updated>2026-12-31T18:44:03+00:00</updated>
-    <author>
-      <name>Erin Handley</name>
-    </author>
-    <content type="html"><![CDATA[<p>Humans are no strangers to tinkering with time. So what do alternative calendars tell us about power, religion and the future?
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/new-year-alternative-calendars-thailand-2570-ethiopia-2019/107548276"/>
-    <summary>Humans are no strangers to tinkering with time. So what do alternative calendars tell us about power, religion and the future?</summary>
-    <category term="Community and Society"/>
-    <category term="Human Interest"/>
-    <category term="Religion"/>
-    <published>2026-12-31T18:44:03+00:00</published>
   </entry>
 </feed>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/en/</id>
   <title>RTHK English News (Hong Kong public broadcaster)</title>
-  <updated>2027-01-01T06:27:00+08:00</updated>
+  <updated>2027-01-01T08:20:00+08:00</updated>
   <author>
     <name>RTHK English News (Hong Kong public broadcaster)</name>
   </author>
@@ -10,6 +10,20 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>RTHK English News (Hong Kong public broadcaster) 自動轉載 ─ 授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾</subtitle>
+  <entry>
+    <id>https://news.rthk.hk/rthk/en/component/k2/1883630-20270101.htm</id>
+    <title>US stocks end tumultuous year on a low note</title>
+    <updated>2027-01-01T08:20:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883630_1_20270101054229.jpg&q=75"/>
+</p>
+<p>Wall Street posted its fourth straight day of declines, with all three major indices losing about 1 percent. File photo: Reuters
+</p>
+<p>US stocks stumbled to the finish line of 2026 on Thursday, as each of the main indexes closed lower for a fourth straight session, capping a tumultuous year marked by AI-trade uncertainty and tighter monetary policy. All three of Wall Street's major indexes registered their smallest annual gains since 2022. The S&P 500 recorded declines in each of the last four months of the year, a first since the index was expanded to its current form in 1957 and the first time overall since 1941. Reports that US President Donald Trump was weighing a fresh round of attacks on Iran sparked a surge in oil prices. This sharply lifted US Treasury yields, with the benchmark 10-year Treasury note yield reaching its highest since October 14. "Suddenly sentiment is particularly pessimistic; it's probably a good thing. From the perspective of doing a contrarian-type long position in stocks, sentiment is in the tank," said Jeff Weniger, chief investment strategist at Corgi Invest in Chicago. "The themes and the types of things that give liquid courage to the bears — Iranian conflict on — and seemingly in the last 48 hours, that would be the case, that's what's going on with crude oil, and so the equity bears have latched onto that." The Dow Jones Industrial Average fell 441.73 points, or 0.88 percent, to 49,520.78, the S&P 500 lost 65.83 points, or 0.90 percent, to 7,265.61 and the Nasdaq Composite lost 236.65 points, or 0.96 percent, to 24,493.17. For the year, the S&P 500 gained 6.14 percent, the Nasdaq rose 5.38 percent, and the Dow climbed 3.03 percent. (Reuters)
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/en/component/k2/1883630-20270101.htm"/>
+    <summary>US stocks stumbled to the finish line of 2026 on Thursday, as each of the main indexes closed lower for a fourth straigh...</summary>
+    <published>2027-01-01T08:20:00+08:00</published>
+  </entry>
   <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1883631-20270101.htm</id>
     <title>Police report cyberattack on their recruitment app</title>
@@ -732,19 +746,5 @@
     <link href="https://news.rthk.hk/rthk/en/component/k2/1883420-20261230.htm"/>
     <summary><![CDATA[A taxi fleet operator has severed ties with a driver after an online video purportedly showed him hurling passengers&rsq...]]></summary>
     <published>2026-12-30T18:44:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/en/component/k2/1883417-20261230.htm</id>
-    <title>HK, Italy seal working holiday deal</title>
-    <updated>2026-12-30T09:32:00+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883417_1_20261230173249.jpg&q=75"/>
-</p>
-<p>Under the working holiday arrangement, Hong Kong people aged 18 to 30 can stay in Italy for up to 12 months. File photo: AFP
-</p>
-<p>Hong Kong residents can soon stay in Italy for up to 12 months as part of the latest extension to the city's working holiday scheme. Applications for the Hong Kong-Italy Working Holiday Scheme will open on January 1, with an annual quota of 500 places each way, according to the Labour Department. Under the programme, people aged 18 to 30 can stay in the host economy for up to 12 months, with the option to work for no more than six months and take short-term courses for up to half a year. Since 2001, Hong Kong has launched working holiday schemes with more than a dozen partners, including Australia, Germany and the UK. The Labour Department said the scheme allows Hong Kong youngsters to broaden their horizons through experiencing different cultures first hand.
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/en/component/k2/1883417-20261230.htm"/>
-    <summary>Hong Kong residents can soon stay in Italy for up to 12 months as part of the latest extension to the city's workin...</summary>
-    <published>2026-12-30T17:32:00+08:00</published>
   </entry>
 </feed>
