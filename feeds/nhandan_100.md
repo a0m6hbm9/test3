@@ -2366,6 +2366,12 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 值此海地共和国独立223周年（1804年1月1日—2027年1月1日）之际， 12月31日，越南政府总理黎明兴向海地总理阿利克斯·迪迪埃·菲斯-艾梅（Alix Didier Fils-Aime）致贺电。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.nhandan.vn%2Fassets%2Fweb%2Fstyles%2Fimg%2Fshare_fb.jpg&q=75"></div>
+
+2027年01月01日星期五 10:20
+
+老挝驻越南大使坎葆·恩塔万表示，老挝与越南特殊关系正迈入新的发展阶段，其中，科技、数字化转型和网络安全正成为日益重要的合作领域。
+
 標籤：海地、贺电、'海地、贺电'
 
 

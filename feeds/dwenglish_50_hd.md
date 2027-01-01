@@ -1,3 +1,23 @@
+### Storm Eric disrupts New Year travel, cuts power across France
+
+*2027-01-01 20:04*
+
+Forecasters have warned of strong winds, heavy rain and snow in France. Train services ⁠have been severely disrupted, and hundreds of thousands of households were left without electricity.
+
+標籤：News
+
+
+---
+### Murder of 9-year-old Roma girl shocks Hungary
+
+*2027-01-01 20:03*
+
+The murder of a Roma girl in Hungary has brought back memories of a previous series of murders committed by right-wing terrorists. Prime Minister Peter Magyar is now addressing the issue of antiziganism.
+
+標籤：World
+
+
+---
 ### UN peacekeepers begin withdrawal from Lebanon amid security tensions
 
 *2027-01-01 18:44*
@@ -175,26 +195,6 @@ The bicentennial of Beethoven's passing will be marked by extraordinary concerts
 The synthesizer is a pop music mainstay that is being celebrated in Germany throughout 2027 for bringing people and cultures together. And anyone can play.
 
 標籤：Culture
-
-
----
-### Hungary: Man shoots dead 9-year-old Roma girl
-
-*2026-12-31 13:45*
-
-A man suspected of posting racist threats on social media shot and killed a 9-year-old Roma girl in western Hungary. Prime Minister Peter Magyar has described the ‌attack as "incomprehensible."
-
-標籤：News
-
-
----
-### Russia, Ukraine exchange 350 POWs each in latest swap
-
-*2026-12-31 12:27*
-
-Russia and Ukraine have completed the latest stage of a prisoner-of-war exchange, bringing the total number of personnel swapped this week to 1,400. A 48-hour ceasefire to mark the New Year also came into effect.
-
-標籤：News
 
 
 ---

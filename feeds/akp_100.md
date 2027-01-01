@@ -112,38 +112,6 @@ Share to ៖​
 
 
 ---
-### 柬埔寨重申致力于通过和平方式解决与泰国的边界争端
-
-*2026-12-30*
-
-柬新社 金边， 2026 年 12 月 30 日
-
-柬埔寨重申，将坚定不移地致力于通过和平方式解决与泰国之间的争端，并表示愿意在中国持续支持下，与邻国泰国携手合作，实现持久和平。
-
-据柬埔寨外交与国际合作部发布的新闻公报，柬埔寨首相洪玛奈亲王于12月28日在中国桂林与中国国务院总理李强和泰国总理阿努廷·参威拉军举行三方会晤时，重申了上述立场。
-
-此次三方会晤应中国国务院总理李强邀请，在第五届澜湄合作（MLC）领导人会议期间举行。会议重点讨论了巩固停火局势、重建柬埔寨与泰国之间的相互信任，以及维护地区和平与稳定等议题。
-
-三国领导人进行了坦诚、公开且富有建设性的讨论。洪玛奈亲王也分享了自己的观点，并向会议通报了柬泰边界争端的实际情况。
-
-柬埔寨首相再次呼吁，必须本着诚意，全面、有效并完整地落实2025年12月27日发表的《联合声明》。
-
-他强调，只有通过以国际法以及两国现有协议为坚实基础，寻求公正且持久的解决方案，两国人民才能和平共处，实现持久和平与共同繁荣。
-
-洪玛奈亲王对中国国家主席习近平为促进和巩固柬埔寨与泰国之间的停火、推动实现永久和平所展现的大胆领导力和亲自作出的努力，表示深切感谢。
-
-他同时感谢中国国务院总理李强主办此次会议，并感谢中国持续积极、建设性地参与和发挥领导作用，推动两国开展对话，支持通过和平方式解决双方争端。
-
-三方会晤结束后，洪玛奈亲王与泰国总理阿努廷·参威拉军举行了双边会谈。
-
-三国领导人在三方会晤结束时共同发表了《桂林共识》（Guilin Consensus）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F30%2FA_05.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F30%2FA_06.jpg&q=75"></div>
-
-
----
 ### “双赢政策”——柬埔寨和平、政治稳定与可持续发展的基石
 
 *2026-12-30*
@@ -350,7 +318,7 @@ Share to ៖​
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_26.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_27.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_27.jpg?w=800&ssl=1&quality=75"></div>
 
 柬埔寨首相 洪玛奈 于年4月1日上午在和平大厦会见亚洲基础设施投资银行（AIIB）行长兼董事会主席邹加怡，双方进行了礼节性拜会并就相关工作交换意见。
 

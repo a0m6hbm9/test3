@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2027-01-01T19:31:21+00:00</updated>
+  <updated>2027-01-01T20:38:39+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -71,6 +71,16 @@
     <published>2027-01-01T17:37:50+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6pww7dl7ldgo</id>
+    <title>Nigel Farage marries long-term partner Laure Ferrari</title>
+    <updated>2027-01-01T19:33:30+00:00</updated>
+    <content type="html"><![CDATA[<p>The couple have been in a relationship for a number of years but had not previously announced their engagement.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6pww7dl7ldgo"/>
+    <summary>The couple have been in a relationship for a number of years but had not previously announced their engagement.</summary>
+    <published>2027-01-01T19:33:30+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/ckq6692g1yg4o</id>
     <title>Russian attacks kill six in Ukraine during new year ceasefire, Kyiv says</title>
     <updated>2027-01-01T14:22:43+00:00</updated>
@@ -79,16 +89,6 @@
     <link href="https://www.bbc.co.uk/news/articles/ckq6692g1yg4o"/>
     <summary>The Ukrainian military says six civilians have been killed since the 48-hour truce began on Wednesday evening.</summary>
     <published>2027-01-01T14:22:43+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o</id>
-    <title>'Every step we take is a victory': One year on from deadly Swiss ski resort fire</title>
-    <updated>2027-01-01T15:21:46+00:00</updated>
-    <content type="html"><![CDATA[<p>As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o"/>
-    <summary>As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.</summary>
-    <published>2027-01-01T15:21:46+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cvzeeln1w4x8o</id>
@@ -103,12 +103,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o</id>
     <title>Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say</title>
-    <updated>2027-01-01T16:22:45+00:00</updated>
+    <updated>2027-01-01T20:09:27+00:00</updated>
     <content type="html"><![CDATA[<p>There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o"/>
     <summary>There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.</summary>
-    <published>2027-01-01T16:22:45+00:00</published>
+    <published>2027-01-01T20:09:27+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo</id>
@@ -119,16 +119,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo"/>
     <summary>Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.</summary>
     <published>2027-01-01T00:03:29+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o</id>
-    <title>Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73</title>
-    <updated>2027-01-01T13:48:33+00:00</updated>
-    <content type="html"><![CDATA[<p>His bandmates paid tribute, saying "there are no words to express the depth of our loss."
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o"/>
-    <summary>His bandmates paid tribute, saying "there are no words to express the depth of our loss."</summary>
-    <published>2027-01-01T13:48:33+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cwj0092nq370o</id>
@@ -151,14 +141,14 @@
     <published>2027-01-01T11:47:07+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq62p151y2exo</id>
-    <title>New consumer rules make it easier to cancel subscriptions</title>
-    <updated>2027-01-01T08:59:50+00:00</updated>
-    <content type="html"><![CDATA[<p>Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.
+    <id>https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o</id>
+    <title>'Every step we take is a victory': One year on from deadly Swiss ski resort fire</title>
+    <updated>2027-01-01T15:21:46+00:00</updated>
+    <content type="html"><![CDATA[<p>As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq62p151y2exo"/>
-    <summary>Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.</summary>
-    <published>2027-01-01T08:59:50+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o"/>
+    <summary>As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.</summary>
+    <published>2027-01-01T15:21:46+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqlyyw01jx87o</id>
@@ -183,12 +173,22 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ck3008qlzrg3o</id>
     <title>Truck explosion in New York City injures eight people</title>
-    <updated>2027-01-01T19:12:43+00:00</updated>
-    <content type="html"><![CDATA[<p>The blast happened in the East Village neighbourhood at midday and could be heard blocks away.
+    <updated>2027-01-01T20:38:39+00:00</updated>
+    <content type="html"><![CDATA[<p>The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/ck3008qlzrg3o"/>
-    <summary>The blast happened in the East Village neighbourhood at midday and could be heard blocks away.</summary>
-    <published>2027-01-01T19:12:43+00:00</published>
+    <summary>The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.</summary>
+    <published>2027-01-01T20:38:39+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o</id>
+    <title>Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73</title>
+    <updated>2027-01-01T13:48:33+00:00</updated>
+    <content type="html"><![CDATA[<p>His bandmates paid tribute, saying "there are no words to express the depth of our loss."
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o"/>
+    <summary>His bandmates paid tribute, saying "there are no words to express the depth of our loss."</summary>
+    <published>2027-01-01T13:48:33+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqdjj9d17wnlo</id>
@@ -199,16 +199,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cqdjj9d17wnlo"/>
     <summary>A man in his 30s is being questioned by detectives over the incident in the early hours in Stockport.</summary>
     <published>2027-01-01T15:33:11+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo</id>
-    <title>Poker player, pilot and part-time wrestler among new Traitors contestants</title>
-    <updated>2027-01-01T02:07:11+00:00</updated>
-    <content type="html"><![CDATA[<p>The 23 contestants also include a political assistant, an A&E nurse, a bus driver, a farmer and a primary school teacher.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo"/>
-    <summary><![CDATA[The 23 contestants also include a political assistant, an A&E nurse, a bus driver, a farmer and a primary school teacher.]]></summary>
-    <published>2027-01-01T02:07:11+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no</id>

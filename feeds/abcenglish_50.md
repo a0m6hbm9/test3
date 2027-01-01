@@ -1,3 +1,53 @@
+### Exotic macaw becomes caregiving mum's friend and avenue to step outside
+
+*2027-01-01 20:33｜Nikki Sorbello*
+
+With her companion animal on her shoulder, Sharmaine Hondow dares to step outside her home and caring responsibilities to explore life again.
+
+標籤：Carers、Birds、Human Interest
+
+
+---
+### Cuba says drones targeted in US strikes were for 'defensive' use
+
+*2027-01-01 20:32*
+
+Cuban authorities have led journalists through bombed-out military buildings near Havana's port, giving international media their first look at the targets of US strikes days earlier.
+
+標籤：World Politics
+
+
+---
+### Sewage discharge in flooded waterways stops oyster harvesting
+
+*2027-01-01 20:03｜Giselle Wakatama and Piper Duffy*
+
+Oyster harvesting operations have been shut down in flooded waterways north of Newcastle amid faecal contamination fears.
+
+標籤：Fishing and Aquaculture Industry、Food Safety、Floods、Recycling and Waste Management
+
+
+---
+### History of cinemas and theatres spared by 'demolition spree' unearthed
+
+*2027-01-01 20:02｜Shannon Corvo*
+
+Some heritage-listed buildings still functioning as entertainment hubs were once home to bustling markets, circus shows and office buildings.
+
+標籤：Arts, Culture and Entertainment、History、Architecture、Theatre、Photography
+
+
+---
+### Heat goes top of BBL as Hobart suffers injury blow
+
+*2027-01-01 19:51*
+
+Brisbane opener Hugh Weibgen makes his highest Big Bash League score in a big victory over winless Hobart on a night marred by injury to a T20 star.
+
+標籤：Twenty20、Sport、Cricket
+
+
+---
 ### Marco Rubio wanted to take Cuba long before Trump became president
 
 *2027-01-01 18:49｜Lucia Stein and Lachlan Bennett*
@@ -66,11 +116,11 @@ Australians with anxiety and depression are getting record-high supports, but hu
 
 
 ---
-### 'Like pulling teeth': The reality of buying furniture direct from China
+### Australians are flying to China to spend thousands furnishing their homes
 
 *2027-01-01 18:00｜Xiaoning Mo*
 
-It's cheap, customisable, and made thousands of kilometres away. Are there any drawbacks for Australians turning to China to furnish their homes?
+It is cheap, customisable, and made thousands of kilometres away. Are there any drawbacks for Australians turning to China to furnish their homes?
 
 標籤：Consumer Protection、Retail Industry、Travel and Tourism、Small Businesses、Design、Lifestyle and Leisure
 
@@ -166,13 +216,13 @@ Nick Minchin, a former finance minister and the former Australian consul-general
 
 
 ---
-### Man arrested after woman killed and another seriously injured in random WA attack
+### Man arrested after woman killed in random WA attack
 
 *2027-01-01 05:49*
 
-Tristan Archer, 37, was taken into custody in the Darkan area after a major manhunt in WA over a random attack on a remote road that left one woman dead and another seriously injured.
+Tristan Archer, 37, has been taken into custody in the Darkan area following a major manhunt, after a random attack left one woman dead and another seriously injured.
 
-標籤：Crime、Accidents and Emergency Incidents
+標籤：Crime、Accidents and Emergency Incidents、Police
 
 
 ---
@@ -190,56 +240,6 @@ Police are investigating whether homemade fireworks caused the man's death.
 
 *2027-01-01 04:42｜Lauren Smith and Nikki Bailey*
 
-Perth is in for its hottest day of this summer so far with a scorching 42 degrees Celsius forecast tomorrow, as a heatwave continues to sweep over the north of the state.
+Perth is in for its hottest day of this summer so far with a scorching 42 degrees Celsius forecast today, as a heatwave continues to sweep over the north of the state.
 
 標籤：Weather、Weather Warnings、Weather Forecasts、Community and Cultural Events
-
-
----
-### Aussie cricketers confirm spot in LA 2028 Olympic Games
-
-*2027-01-01 04:36*
-
-There was never much doubt that the men's and women's teams would feature as the sport returns to the Olympics after more than a century's absence, but they will nevertheless be pleased to have it confirmed.
-
-標籤：Cricket、Sport、Olympic Games
-
-
----
-### Death-in-custody arrest footage 'confronting', SA premier says
-
-*2027-01-01 04:25*
-
-Footage of an arrest in Adelaide's west in which an Aboriginal man died in custody on Saturday has been described by the SA premier as "confronting", with Peter Malinauskas saying the incident has to be the subject of a "completely independent examination".
-
-標籤：Black Deaths In Custody、Indigenous Australians、Police、State and Territory Government
-
-
----
-### Thousands without power as back-to-back storms wreak havoc in NSW
-
-*2027-01-01 04:17｜Samuel O'Brien, Emma Siossian, and Claire Simmonds*
-
-Residents on the NSW Mid North Coast were still cleaning up storm damage when another violent weather front lashed the area.
-
-標籤：Storms
-
-
----
-### Starc set to give away white-ball cricket with Tests his priority
-
-*2027-01-01 04:10*
-
-Mitchell Starc has declared he wants to play Test cricket into at least next summer, after the quick revealed plans to retire from ODIs after this year's World Cup.
-
-標籤：Cricket、Sport
-
-
----
-### Tropical low developing with heavy rainfall forecast for NT, Qld
-
-*2027-01-01 04:05｜Grace Atta*
-
-The BOM forecasts a tropical low will bring heavy rainfall and storms to the NT's north east Arnhem Land region, with a moderate chance the weather system will develop into a cyclone on Sunday.
-
-標籤：Weather Warnings、Cyclones

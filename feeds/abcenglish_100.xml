@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2027-01-01T18:49:16+00:00</updated>
+  <updated>2027-01-01T20:33:23+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,81 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-02/exotic-macaw-is-mums-best-friend-and-reason-to-leave-house/107473114</id>
+    <title>Exotic macaw becomes caregiving mum's friend and avenue to step outside</title>
+    <updated>2027-01-01T20:33:23+00:00</updated>
+    <author>
+      <name>Nikki Sorbello</name>
+    </author>
+    <content type="html"><![CDATA[<p>With her companion animal on her shoulder, Sharmaine Hondow dares to step outside her home and caring responsibilities to explore life again.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-02/exotic-macaw-is-mums-best-friend-and-reason-to-leave-house/107473114"/>
+    <summary>With her companion animal on her shoulder, Sharmaine Hondow dares to step outside her home and caring responsibilities to explore life again.</summary>
+    <category term="Carers"/>
+    <category term="Birds"/>
+    <category term="Human Interest"/>
+    <published>2027-01-01T20:33:23+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-02/cuba-says-drones-at-bombed-military-site-strictly-for-defence/107550990</id>
+    <title>Cuba says drones targeted in US strikes were for 'defensive' use</title>
+    <updated>2027-01-01T20:32:05+00:00</updated>
+    <content type="html"><![CDATA[<p>Cuban authorities have led journalists through bombed-out military buildings near Havana's port, giving international media their first look at the targets of US strikes days earlier.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-02/cuba-says-drones-at-bombed-military-site-strictly-for-defence/107550990"/>
+    <summary>Cuban authorities have led journalists through bombed-out military buildings near Havana's port, giving international media their first look at the targets of US strikes days earlier.</summary>
+    <category term="World Politics"/>
+    <published>2027-01-01T20:32:05+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-02/sewage-contaminates-oyster-leases/107549456</id>
+    <title>Sewage discharge in flooded waterways stops oyster harvesting</title>
+    <updated>2027-01-01T20:03:31+00:00</updated>
+    <author>
+      <name>Giselle Wakatama and Piper Duffy</name>
+    </author>
+    <content type="html"><![CDATA[<p>Oyster harvesting operations have been shut down in flooded waterways north of Newcastle amid faecal contamination fears.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-02/sewage-contaminates-oyster-leases/107549456"/>
+    <summary>Oyster harvesting operations have been shut down in flooded waterways north of Newcastle amid faecal contamination fears.</summary>
+    <category term="Fishing and Aquaculture Industry"/>
+    <category term="Food Safety"/>
+    <category term="Floods"/>
+    <category term="Recycling and Waste Management"/>
+    <published>2027-01-01T20:03:31+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-02/hidden-history-of-australian-heritage-cinemas-and-theatres/107447534</id>
+    <title>History of cinemas and theatres spared by 'demolition spree' unearthed</title>
+    <updated>2027-01-01T20:02:25+00:00</updated>
+    <author>
+      <name>Shannon Corvo</name>
+    </author>
+    <content type="html"><![CDATA[<p>Some heritage-listed buildings still functioning as entertainment hubs were once home to bustling markets, circus shows and office buildings.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-02/hidden-history-of-australian-heritage-cinemas-and-theatres/107447534"/>
+    <summary>Some heritage-listed buildings still functioning as entertainment hubs were once home to bustling markets, circus shows and office buildings.</summary>
+    <category term="Arts, Culture and Entertainment"/>
+    <category term="History"/>
+    <category term="Architecture"/>
+    <category term="Theatre"/>
+    <category term="Photography"/>
+    <published>2027-01-01T20:02:25+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-02/heat-goes-top-of-bbl-as-hobart-suffers-injury-blow/107550974</id>
+    <title>Heat goes top of BBL as Hobart suffers injury blow</title>
+    <updated>2027-01-01T19:51:52+00:00</updated>
+    <content type="html"><![CDATA[<p>Brisbane opener Hugh Weibgen makes his highest Big Bash League score in a big victory over winless Hobart on a night marred by injury to a T20 star.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-02/heat-goes-top-of-bbl-as-hobart-suffers-injury-blow/107550974"/>
+    <summary>Brisbane opener Hugh Weibgen makes his highest Big Bash League score in a big victory over winless Hobart on a night marred by injury to a T20 star.</summary>
+    <category term="Twenty20"/>
+    <category term="Sport"/>
+    <category term="Cricket"/>
+    <published>2027-01-01T19:51:52+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-02/rubio-career-aspiration-of-regime-change/107548574</id>
     <title>Marco Rubio wanted to take Cuba long before Trump became president</title>
@@ -117,15 +192,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-02/australians-turn-to-china-to-buy-furniture-direct/107443080</id>
-    <title>'Like pulling teeth': The reality of buying furniture direct from China</title>
+    <title>Australians are flying to China to spend thousands furnishing their homes</title>
     <updated>2027-01-01T18:00:00+00:00</updated>
     <author>
       <name>Xiaoning Mo</name>
     </author>
-    <content type="html"><![CDATA[<p>It's cheap, customisable, and made thousands of kilometres away. Are there any drawbacks for Australians turning to China to furnish their homes?
+    <content type="html"><![CDATA[<p>It is cheap, customisable, and made thousands of kilometres away. Are there any drawbacks for Australians turning to China to furnish their homes?
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2027-01-02/australians-turn-to-china-to-buy-furniture-direct/107443080"/>
-    <summary>It's cheap, customisable, and made thousands of kilometres away. Are there any drawbacks for Australians turning to China to furnish their homes?</summary>
+    <summary>It is cheap, customisable, and made thousands of kilometres away. Are there any drawbacks for Australians turning to China to furnish their homes?</summary>
     <category term="Consumer Protection"/>
     <category term="Retail Industry"/>
     <category term="Travel and Tourism"/>
@@ -251,14 +326,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/police-respond-to-serious-incident-wagin-dumbleyung-/107550250</id>
-    <title>Man arrested after woman killed and another seriously injured in random WA attack</title>
+    <title>Man arrested after woman killed in random WA attack</title>
     <updated>2027-01-01T05:49:12+00:00</updated>
-    <content type="html"><![CDATA[<p>Tristan Archer, 37, was taken into custody in the Darkan area after a major manhunt in WA over a random attack on a remote road that left one woman dead and another seriously injured.
+    <content type="html"><![CDATA[<p>Tristan Archer, 37, has been taken into custody in the Darkan area following a major manhunt, after a random attack left one woman dead and another seriously injured.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2027-01-01/police-respond-to-serious-incident-wagin-dumbleyung-/107550250"/>
-    <summary>Tristan Archer, 37, was taken into custody in the Darkan area after a major manhunt in WA over a random attack on a remote road that left one woman dead and another seriously injured.</summary>
+    <summary>Tristan Archer, 37, has been taken into custody in the Darkan area following a major manhunt, after a random attack left one woman dead and another seriously injured.</summary>
     <category term="Crime"/>
     <category term="Accidents and Emergency Incidents"/>
+    <category term="Police"/>
     <published>2027-01-01T05:49:12+00:00</published>
   </entry>
   <entry>
@@ -280,82 +356,14 @@
     <author>
       <name>Lauren Smith and Nikki Bailey</name>
     </author>
-    <content type="html"><![CDATA[<p>Perth is in for its hottest day of this summer so far with a scorching 42 degrees Celsius forecast tomorrow, as a heatwave continues to sweep over the north of the state.
+    <content type="html"><![CDATA[<p>Perth is in for its hottest day of this summer so far with a scorching 42 degrees Celsius forecast today, as a heatwave continues to sweep over the north of the state.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2027-01-01/perth-weather-wa-faces-hot-start-to-the-new-year/107549594"/>
-    <summary>Perth is in for its hottest day of this summer so far with a scorching 42 degrees Celsius forecast tomorrow, as a heatwave continues to sweep over the north of the state.</summary>
+    <summary>Perth is in for its hottest day of this summer so far with a scorching 42 degrees Celsius forecast today, as a heatwave continues to sweep over the north of the state.</summary>
     <category term="Weather"/>
     <category term="Weather Warnings"/>
     <category term="Weather Forecasts"/>
     <category term="Community and Cultural Events"/>
     <published>2027-01-01T04:42:15+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/australia-men-and-women-qualify-cricket-la-olympics/107550078</id>
-    <title>Aussie cricketers confirm spot in LA 2028 Olympic Games</title>
-    <updated>2027-01-01T04:36:02+00:00</updated>
-    <content type="html"><![CDATA[<p>There was never much doubt that the men's and women's teams would feature as the sport returns to the Olympics after more than a century's absence, but they will nevertheless be pleased to have it confirmed.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/australia-men-and-women-qualify-cricket-la-olympics/107550078"/>
-    <summary>There was never much doubt that the men's and women's teams would feature as the sport returns to the Olympics after more than a century's absence, but they will nevertheless be pleased to have it confirmed.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <category term="Olympic Games"/>
-    <published>2027-01-01T04:36:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/sa-premier-says-mile-end-death-in-custody-footage-confronting/107549548</id>
-    <title>Death-in-custody arrest footage 'confronting', SA premier says</title>
-    <updated>2027-01-01T04:25:17+00:00</updated>
-    <content type="html"><![CDATA[<p>Footage of an arrest in Adelaide's west in which an Aboriginal man died in custody on Saturday has been described by the SA premier as "confronting", with Peter Malinauskas saying the incident has to be the subject of a "completely independent examination".
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/sa-premier-says-mile-end-death-in-custody-footage-confronting/107549548"/>
-    <summary>Footage of an arrest in Adelaide's west in which an Aboriginal man died in custody on Saturday has been described by the SA premier as "confronting", with Peter Malinauskas saying the incident has to be the subject of a "completely independent examination".</summary>
-    <category term="Black Deaths In Custody"/>
-    <category term="Indigenous Australians"/>
-    <category term="Police"/>
-    <category term="State and Territory Government"/>
-    <published>2027-01-01T04:25:17+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/wingham-taree-storm-damage-leaves-many-without-power/107549518</id>
-    <title>Thousands without power as back-to-back storms wreak havoc in NSW</title>
-    <updated>2027-01-01T04:17:55+00:00</updated>
-    <author>
-      <name>Samuel O'Brien, Emma Siossian, and Claire Simmonds</name>
-    </author>
-    <content type="html"><![CDATA[<p>Residents on the NSW Mid North Coast were still cleaning up storm damage when another violent weather front lashed the area.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/wingham-taree-storm-damage-leaves-many-without-power/107549518"/>
-    <summary>Residents on the NSW Mid North Coast were still cleaning up storm damage when another violent weather front lashed the area.</summary>
-    <category term="Storms"/>
-    <published>2027-01-01T04:17:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/mitchell-starc-set-to-stop-playing-white-ball-cricket/107549976</id>
-    <title>Starc set to give away white-ball cricket with Tests his priority</title>
-    <updated>2027-01-01T04:10:05+00:00</updated>
-    <content type="html"><![CDATA[<p>Mitchell Starc has declared he wants to play Test cricket into at least next summer, after the quick revealed plans to retire from ODIs after this year's World Cup.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/mitchell-starc-set-to-stop-playing-white-ball-cricket/107549976"/>
-    <summary>Mitchell Starc has declared he wants to play Test cricket into at least next summer, after the quick revealed plans to retire from ODIs after this year's World Cup.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2027-01-01T04:10:05+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/nt-bom-tropical-low-moderate-chance-cyclone/107549724</id>
-    <title>Tropical low developing with heavy rainfall forecast for NT, Qld</title>
-    <updated>2027-01-01T04:05:45+00:00</updated>
-    <author>
-      <name>Grace Atta</name>
-    </author>
-    <content type="html"><![CDATA[<p>The BOM forecasts a tropical low will bring heavy rainfall and storms to the NT's north east Arnhem Land region, with a moderate chance the weather system will develop into a cyclone on Sunday.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/nt-bom-tropical-low-moderate-chance-cyclone/107549724"/>
-    <summary>The BOM forecasts a tropical low will bring heavy rainfall and storms to the NT's north east Arnhem Land region, with a moderate chance the weather system will develop into a cyclone on Sunday.</summary>
-    <category term="Weather Warnings"/>
-    <category term="Cyclones"/>
-    <published>2027-01-01T04:05:45+00:00</published>
   </entry>
 </feed>

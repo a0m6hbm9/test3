@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2027-01-01T18:44:00+00:00</updated>
+  <updated>2027-01-01T20:04:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/storm-eric-disrupts-new-year-travel-cuts-power-across-france/a-80332519?maca=en-rss-en-all-1573-rdf</id>
+    <title>Storm Eric disrupts New Year travel, cuts power across France</title>
+    <updated>2027-01-01T20:04:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Forecasters have warned of strong winds, heavy rain and snow in France. Train services ⁠have been severely disrupted, and hundreds of thousands of households were left without electricity.
+</p>]]></content>
+    <link href="https://www.dw.com/en/storm-eric-disrupts-new-year-travel-cuts-power-across-france/a-80332519?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Forecasters have warned of strong winds, heavy rain and snow in France. Train services ⁠have been severely disrupted, and hundreds of thousands of households were left without electricity.</summary>
+    <category term="News"/>
+    <published>2027-01-01T20:04:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/murder-of-9-year-old-roma-girl-shocks-hungary/a-80332706?maca=en-rss-en-all-1573-rdf</id>
+    <title>Murder of 9-year-old Roma girl shocks Hungary</title>
+    <updated>2027-01-01T20:03:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The murder of a Roma girl in Hungary has brought back memories of a previous series of murders committed by right-wing terrorists. Prime Minister Peter Magyar is now addressing the issue of antiziganism.
+</p>]]></content>
+    <link href="https://www.dw.com/en/murder-of-9-year-old-roma-girl-shocks-hungary/a-80332706?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The murder of a Roma girl in Hungary has brought back memories of a previous series of murders committed by right-wing terrorists. Prime Minister Peter Magyar is now addressing the issue of antiziganism.</summary>
+    <category term="World"/>
+    <published>2027-01-01T20:03:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/un-peacekeepers-begin-withdrawal-from-lebanon-amid-security-tensions/a-80332302?maca=en-rss-en-all-1573-rdf</id>
     <title>UN peacekeepers begin withdrawal from Lebanon amid security tensions</title>
@@ -207,28 +229,6 @@
     <summary>The synthesizer is a pop music mainstay that is being celebrated in Germany throughout 2027 for bringing people and cultures together. And anyone can play.</summary>
     <category term="Culture"/>
     <published>2026-12-31T14:45:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/hungary-man-shoots-dead-9-year-old-roma-girl/a-80326055?maca=en-rss-en-all-1573-rdf</id>
-    <title>Hungary: Man shoots dead 9-year-old Roma girl</title>
-    <updated>2026-12-31T13:45:00+00:00</updated>
-    <content type="html"><![CDATA[<p>A man suspected of posting racist threats on social media shot and killed a 9-year-old Roma girl in western Hungary. Prime Minister Peter Magyar has described the ‌attack as "incomprehensible."
-</p>]]></content>
-    <link href="https://www.dw.com/en/hungary-man-shoots-dead-9-year-old-roma-girl/a-80326055?maca=en-rss-en-all-1573-rdf"/>
-    <summary>A man suspected of posting racist threats on social media shot and killed a 9-year-old Roma girl in western Hungary. Prime Minister Peter Magyar has described the ‌attack as "incomprehensible."</summary>
-    <category term="News"/>
-    <published>2026-12-31T13:45:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-all-1573-rdf</id>
-    <title>Russia, Ukraine exchange 350 POWs each in latest swap</title>
-    <updated>2026-12-31T12:27:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Russia and Ukraine have completed the latest stage of a prisoner-of-war exchange, bringing the total number of personnel swapped this week to 1,400. A 48-hour ceasefire to mark the New Year also came into effect.
-</p>]]></content>
-    <link href="https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Russia and Ukraine have completed the latest stage of a prisoner-of-war exchange, bringing the total number of personnel swapped this week to 1,400. A 48-hour ceasefire to mark the New Year also came into effect.</summary>
-    <category term="News"/>
-    <published>2026-12-31T12:27:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/germany-s-bundeswehr-races-to-rearm-but-at-what-cost/a-80314143?maca=en-rss-en-all-1573-rdf</id>

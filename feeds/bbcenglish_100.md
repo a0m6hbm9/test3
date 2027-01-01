@@ -46,19 +46,19 @@ Local people were left to search for survivors on their own as mobile networks w
 
 
 ---
+### Nigel Farage marries long-term partner Laure Ferrari
+
+*2027-01-01 19:33*
+
+The couple have been in a relationship for a number of years but had not previously announced their engagement.
+
+
+---
 ### Russian attacks kill six in Ukraine during new year ceasefire, Kyiv says
 
 *2027-01-01 14:22*
 
 The Ukrainian military says six civilians have been killed since the 48-hour truce began on Wednesday evening.
-
-
----
-### 'Every step we take is a victory': One year on from deadly Swiss ski resort fire
-
-*2027-01-01 15:21*
-
-As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.
 
 
 ---
@@ -72,7 +72,7 @@ Police make five arrests in connection with the crash in the early hours of New 
 ---
 ### Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say
 
-*2027-01-01 16:22*
+*2027-01-01 20:09*
 
 There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.
 
@@ -83,14 +83,6 @@ There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot to
 *2027-01-01 00:03*
 
 Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.
-
-
----
-### Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73
-
-*2027-01-01 13:48*
-
-His bandmates paid tribute, saying "there are no words to express the depth of our loss."
 
 
 ---
@@ -110,11 +102,11 @@ People around the world ushered in 2027 with a riot of colour - see some of the 
 
 
 ---
-### New consumer rules make it easier to cancel subscriptions
+### 'Every step we take is a victory': One year on from deadly Swiss ski resort fire
 
-*2027-01-01 08:59*
+*2027-01-01 15:21*
 
-Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.
+As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.
 
 
 ---
@@ -136,9 +128,17 @@ The cost of entering marathons is going up. BBC Sport looks into whether those w
 ---
 ### Truck explosion in New York City injures eight people
 
-*2027-01-01 19:12*
+*2027-01-01 20:38*
 
-The blast happened in the East Village neighbourhood at midday and could be heard blocks away.
+The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.
+
+
+---
+### Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73
+
+*2027-01-01 13:48*
+
+His bandmates paid tribute, saying "there are no words to express the depth of our loss."
 
 
 ---
@@ -147,14 +147,6 @@ The blast happened in the East Village neighbourhood at midday and could be hear
 *2027-01-01 15:33*
 
 A man in his 30s is being questioned by detectives over the incident in the early hours in Stockport.
-
-
----
-### Poker player, pilot and part-time wrestler among new Traitors contestants
-
-*2027-01-01 02:07*
-
-The 23 contestants also include a political assistant, an A&E nurse, a bus driver, a farmer and a primary school teacher.
 
 
 ---
