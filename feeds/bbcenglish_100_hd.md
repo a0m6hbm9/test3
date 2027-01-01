@@ -22,11 +22,11 @@ The recovery of bodies "is proving difficult" because of extreme weather conditi
 
 
 ---
-### Child killer Mary Bell has died
+### 'They only want change' - One Cuban's hope for the future of the island
 
-*2026-12-31 21:54*
+*2027-01-01 02:05*
 
-Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.
+The BBC spoke to a Cuban man, born the year of the revolution, about life on the island nation, and what he hopes comes next after US strikes targeted the country in December.
 
 
 ---
@@ -54,19 +54,11 @@ Experts say the levies could disrupt North America's automotive sector - the sec
 
 
 ---
-### 'They only want change' - One Cuban's hope for the future of the island
+### Child killer Mary Bell has died
 
-*2027-01-01 02:05*
+*2026-12-31 21:54*
 
-The BBC spoke to a Cuban man, born the year of the revolution, about life on the island nation, and what he hopes comes next after US strikes targeted the country in December.
-
-
----
-### Actor Kiefer Sutherland facing charges in alleged assault on Uber driver
-
-*2027-01-01 01:08*
-
-Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.
+Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.
 
 
 ---
@@ -83,6 +75,14 @@ Some snow, ice and strong winds are in the forecast as people get ready to celeb
 *2026-12-31 21:08*
 
 The victim has been named as Jason Ellington. He was found with stab wounds in Battersea.
+
+
+---
+### Tornado hits LA as powerful storm upends California New Year celebrations
+
+*2027-01-01 02:52*
+
+Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.
 
 
 ---
@@ -190,6 +190,14 @@ Leanne Kennedy was on an all-inclusive holiday in Sharm el Sheikh when she devel
 
 
 ---
+### Actor Kiefer Sutherland facing charges in alleged assault on Uber driver
+
+*2027-01-01 01:08*
+
+Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.
+
+
+---
 ### Stop young people being 'left behind', archbishop to say in new year speech
 
 *2027-01-01 00:23*
@@ -203,14 +211,6 @@ Archbishop of Canterbury Dame Sarah Mullally will use her new year message to hi
 *2026-12-31 20:15*
 
 The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.
-
-
----
-### Actor sues over Grand Theft Auto 6 character's resemblance to him
-
-*2026-12-31 17:09*
-
-George Anthony Richardson says images of Boobie Ike are "substantially" similar to his own likeness.
 
 
 ---

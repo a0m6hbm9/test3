@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2027-01-01T02:07:11+00:00</updated>
+  <updated>2027-01-01T02:52:11+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -41,14 +41,14 @@
     <published>2027-01-01T01:43:18+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo</id>
-    <title>Child killer Mary Bell has died</title>
-    <updated>2026-12-31T21:54:34+00:00</updated>
-    <content type="html"><![CDATA[<p>Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.
+    <id>https://www.bbc.co.uk/news/videos/c6j99epwepd4o</id>
+    <title>'They only want change' - One Cuban's hope for the future of the island</title>
+    <updated>2027-01-01T02:05:31+00:00</updated>
+    <content type="html"><![CDATA[<p>The BBC spoke to a Cuban man, born the year of the revolution, about life on the island nation, and what he hopes comes next after US strikes targeted the country in December.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo"/>
-    <summary>Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.</summary>
-    <published>2026-12-31T21:54:34+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/c6j99epwepd4o"/>
+    <summary>The BBC spoke to a Cuban man, born the year of the revolution, about life on the island nation, and what he hopes comes next after US strikes targeted the country in December.</summary>
+    <published>2027-01-01T02:05:31+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo</id>
@@ -81,24 +81,14 @@
     <published>2026-12-31T23:49:15+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/c6j99epwepd4o</id>
-    <title>'They only want change' - One Cuban's hope for the future of the island</title>
-    <updated>2027-01-01T02:05:31+00:00</updated>
-    <content type="html"><![CDATA[<p>The BBC spoke to a Cuban man, born the year of the revolution, about life on the island nation, and what he hopes comes next after US strikes targeted the country in December.
+    <id>https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo</id>
+    <title>Child killer Mary Bell has died</title>
+    <updated>2026-12-31T21:54:34+00:00</updated>
+    <content type="html"><![CDATA[<p>Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c6j99epwepd4o"/>
-    <summary>The BBC spoke to a Cuban man, born the year of the revolution, about life on the island nation, and what he hopes comes next after US strikes targeted the country in December.</summary>
-    <published>2027-01-01T02:05:31+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo</id>
-    <title>Actor Kiefer Sutherland facing charges in alleged assault on Uber driver</title>
-    <updated>2027-01-01T01:08:55+00:00</updated>
-    <content type="html"><![CDATA[<p>Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo"/>
-    <summary>Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.</summary>
-    <published>2027-01-01T01:08:55+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo"/>
+    <summary>Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.</summary>
+    <published>2026-12-31T21:54:34+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo</id>
@@ -119,6 +109,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cq8jje2vvj7xo"/>
     <summary>The victim has been named as Jason Ellington. He was found with stab wounds in  Battersea.</summary>
     <published>2026-12-31T21:08:31+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cw622g1xkmn2o</id>
+    <title>Tornado hits LA as powerful storm upends California New Year celebrations</title>
+    <updated>2027-01-01T02:52:11+00:00</updated>
+    <content type="html"><![CDATA[<p>Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cw622g1xkmn2o"/>
+    <summary>Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.</summary>
+    <published>2027-01-01T02:52:11+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqx22g7npx1go</id>
@@ -251,6 +251,16 @@
     <published>2026-12-31T22:07:12+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo</id>
+    <title>Actor Kiefer Sutherland facing charges in alleged assault on Uber driver</title>
+    <updated>2027-01-01T01:08:55+00:00</updated>
+    <content type="html"><![CDATA[<p>Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo"/>
+    <summary>Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.</summary>
+    <published>2027-01-01T01:08:55+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo</id>
     <title>Stop young people being 'left behind', archbishop to say in new year speech</title>
     <updated>2027-01-01T00:23:20+00:00</updated>
@@ -269,16 +279,6 @@
     <link href="https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"/>
     <summary>The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.</summary>
     <published>2026-12-31T20:15:31+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go</id>
-    <title>Actor sues over Grand Theft Auto 6 character's resemblance to him</title>
-    <updated>2026-12-31T17:09:13+00:00</updated>
-    <content type="html"><![CDATA[<p>George Anthony Richardson says images of Boobie Ike are "substantially" similar to his own likeness.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go"/>
-    <summary>George Anthony Richardson says images of Boobie Ike are "substantially" similar to his own likeness.</summary>
-    <published>2026-12-31T17:09:13+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6d99l5721g3o</id>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cn.yna.co.kr/news</id>
   <title>韓聯社中文網 Yonhap News（韓國國家通訊社）</title>
-  <updated>2027-01-01T11:18:55+09:00</updated>
+  <updated>2027-01-01T11:48:50+09:00</updated>
   <author>
     <name>韓聯社中文網 Yonhap News（韓國國家通訊社）</name>
   </author>
@@ -11,9 +11,34 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcn.yna.co.kr.ico</icon>
   <subtitle>韓聯社中文網 Yonhap News（韓國國家通訊社） 自動轉載 ─ 授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有</subtitle>
   <entry>
+    <id>https://cn.yna.co.kr/view/ACK20270101000500881</id>
+    <title>韩2026年出口额达1.1931万亿美元创新高</title>
+    <updated>2027-01-01T11:48:50+09:00</updated>
+    <author>
+      <name>边龙珠</name>
+    </author>
+    <content type="html"><![CDATA[<p>韩联社首尔1月1日电 韩国产业通商部（产业部）1日披露的数据显示，韩国2026年出口额逼近1.2万亿美元，创下历史新高。去年12月出口额也刷新单月最高纪录。
+</p>
+<p>韩国去年出口额同比增长68.2%，达到1.1931万亿美元，远超2025年创下的最高纪录（7093亿美元）。世界贸易组织发布的去年1月至9月全球出口排行榜显示，韩国位居第5。考虑到去年10月至12月出口表现亮眼，主要国家出口增幅等因素，全年出口排名有望位居世界第4。
+</p>
+<p>出口强劲增长，半导体功不可没。半导体出口同比增长208.1%，为5342亿美元，在总出口中所占比重约达45%。计算机出口增长357.7%，为629亿美元，创下历史新高。在20种主力出口品目中，有17种出口额实现增加，其中化妆品（36%）、农水产品（7%）等9个品目出口刷新历史纪录。此外，船舶（8%）、钢铁（5%）出口也同比增长。汽车、汽车零部件、家电出口分别减少1%、3%和8%。石油产品出口增长54%，为701亿美元，石油化工产品出口增长12%，为475亿美元。
+</p>
+<p>在九大主要出口地区中，除中东和独联体外，对其余7个地区的出口均有所增加。对华出口额增长约100%，达2611亿美元；对美出口增长约92%，为2354亿美元；对东盟出口增长77%，为2170亿美元，刷新了最高纪录。
+</p>
+<p>韩国去年全年进口额同比增长24.7%，为7883亿美元。贸易收支实现4048亿美元顺差，较上年增加3274亿美元，远超2017年创下的952亿美元历史纪录。
+</p>
+<p>另外，去年12月出口额刷新单月最高纪录，从2025年6月起连续19个月保持同比增长。去年12月日均出口额同比增长103.3%，为58.9亿美元，同样刷新纪录。
+</p>
+<p>具体来看，半导体出口同比增长258.5%，为744.5亿美元。这是单一品目单月出口首次超过700亿美元。计算机出口首次突破100亿美元大关，为106.7亿美元。对华出口319.8亿美元，连续两个月超过300亿美元；对美出口324.4亿美元，同比增长163%。12月进口额同比增长39%，为797.2亿美元，贸易收支实现615.8亿美元顺差，首次突破600亿美元。（完）
+</p>]]></content>
+    <link href="https://cn.yna.co.kr/view/ACK20270101000500881"/>
+    <summary>韩联社首尔1月1日电 韩国产业通商部（产业部）1日披露的数据显示，韩国2026年出口额逼近1.2万亿美元，创下历史新高。去年12月出口额也刷新单月最高纪录。韩国去年出口额同比增长6...</summary>
+    <published>2027-01-01T11:48:50+09:00</published>
+  </entry>
+  <entry>
     <id>https://cn.yna.co.kr/view/ACK20270101000300881</id>
     <title>金正恩致电古巴国家主席 支持捍卫国家主权</title>
-    <updated>2027-01-01T11:18:55+09:00</updated>
+    <updated>2027-01-01T02:18:55+00:00</updated>
     <author>
       <name>边龙珠</name>
     </author>
@@ -397,7 +422,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261231000400881</id>
     <title>2026年12月31日韩国主要报纸头条新闻</title>
-    <updated>2027-01-01T02:31:37.733868+00:00</updated>
+    <updated>2027-01-01T03:06:10.995850+00:00</updated>
     <author>
       <name>边龙珠</name>
     </author>
@@ -421,9 +446,9 @@
 </p>
 <p>2026年12月24日韩国主要报纸头条新闻
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F31%2FMYH20261231013200038_P1.jpg&q=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2027%2F01%2F01%2FMYH20270101001200038_P1.jpg&q=75"/>
 </p>
-<p>韩外交部：尼泊尔洪灾两名失踪公民遗体身份获确认
+<p>韩国大学生团体预告再次大规模集会反对弹劾高院院长
 </p>
 <p>2026年12月31日韩国主要报纸头条新闻
 </p>]]></content>
@@ -434,7 +459,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261231000100881</id>
     <title>快讯：韩国2026年CPI同比上涨2.7%</title>
-    <updated>2027-01-01T02:31:37.733868+00:00</updated>
+    <updated>2027-01-01T03:06:10.995850+00:00</updated>
     <author>
       <name>边龙珠</name>
     </author>
@@ -442,9 +467,9 @@
 </p>
 <p align="center"><em>资料图片：首尔一家大型超市 韩联社</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2027%2F01%2F01%2FMYH20270101004700038_P1.jpg&q=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2027%2F01%2F01%2FMYH20270101001200038_P1.jpg&q=75"/>
 </p>
-<p>IU年末向6家机构捐款3亿韩元 今年累计捐出9亿韩元
+<p>韩国大学生团体预告再次大规模集会反对弹劾高院院长
 </p>
 <p>快讯：韩国2026年CPI同比上涨2.7%
 </p>]]></content>
@@ -464,49 +489,6 @@
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261231000200881"/>
     <published>2026-12-31T08:00:03+09:00</published>
-  </entry>
-  <entry>
-    <id>https://cn.yna.co.kr/view/ACK20261119004300881</id>
-    <title>2026年12月31日韩国历史上的今天</title>
-    <updated>2026-12-31T09:05:17.155570+00:00</updated>
-    <author>
-      <name>尹洪京</name>
-    </author>
-    <content type="html"><![CDATA[<p>1920年 朝鲜总督府禁止使用旧朝鲜王朝货币。1961年 韩国广播公司（KBS）电视频道开播。1967年 韩国国宝《乱中日记》被窃，后于翌年1月9日收回。1969年 LG集团创始人...
-</p>
-<p>1920年 朝鲜总督府禁止使用旧朝鲜王朝货币。
-</p>
-<p>1961年 韩国广播公司（KBS）电视频道开播。
-</p>
-<p>1967年 韩国国宝《乱中日记》被窃，后于翌年1月9日收回。
-</p>
-<p>1969年 LG集团创始人具仁会（1907—1969）去世。
-</p>
-<p>1980年 合同通信和东洋通信停业。两家通讯社后于1981年1月1日合并为“联合通信”，即现在的韩国联合通讯社（韩联社）。
-</p>
-<p>1989年 韩国前总统全斗焕出席国会第五共和国腐败问题调查特别委员会和光州真相特别委员会听证会作证。腐败问题调查特别委员会的成立旨在查明第五共和国（1981年3月至1988年2月）政府腐败案和五一八光州民主化运动的真相。
-</p>
-<p>1991年 韩朝签订《韩半岛无核化共同宣言》。宣言的具体内容包括：韩朝不试验、不制造、不生产、不接受、不拥有、不储藏、不部署、不使用核武器；韩朝和平利用核能；韩朝不拥有核再处理设施和铀浓缩设施。
-</p>
-<p>1995年 水仁线（水原市至仁川市）窄轨火车停运。
-</p>
-<p>2001年 曹溪宗宗正慧菴（1920—2001）圆寂。
-</p>
-<p>2002年 大韩航空会长赵亮镐、起亚集团前会长金善弘等122人获得特赦。
-</p>
-<p>2010年 广电通信委员会审议通过“综合频道、新闻频道运营商选定结果”。韩联社获得新闻频道经营权，《朝鲜日报》《中央日报》《东亚日报》《每日经济》分别获得综合频道经营权。
-</p>
-<p>2011年 朝鲜劳动党政治局会议决定推举劳动党中央军事委员会副委员长金正恩为朝军最高司令。
-</p>
-<p>2015年 韩中国防部直通电话正式开通，两国防长首次利用该热线进行通话。
-</p>
-<p>2021年 韩国前总统朴槿惠被特赦获释。
-</p>
-<p>2024年 韩国总统尹锡悦因涉嫌带头发动内乱被批准拘留。这是韩国宪政史上司法机关首次对现任总统采取强制措施。
-</p>]]></content>
-    <link href="https://cn.yna.co.kr/view/ACK20261119004300881"/>
-    <summary>1920年 朝鲜总督府禁止使用旧朝鲜王朝货币。1961年 韩国广播公司（KBS）电视频道开播。1967年 韩国国宝《乱中日记》被窃，后于翌年1月9日收回。1969年 LG集团创始人...</summary>
-    <published>2026-12-31T00:00:01+09:00</published>
   </entry>
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261230005600881?section=politics/index</id>
@@ -619,7 +601,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261229004000881?section=politics/index</id>
     <title>韩政府密切关注美国空袭古巴 暂不予评价</title>
-    <updated>2027-01-01T02:31:37.733868+00:00</updated>
+    <updated>2027-01-01T03:06:10.995850+00:00</updated>
     <author>
       <name>张黎莉</name>
     </author>
@@ -636,6 +618,14 @@
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229004000881_01_i_P4.jpg&q=75"/>
 </p>
 <p>12月29日，外交部领事安全局局长柳秉锡（左一）主持召开外交部与驻古巴大使馆的联合情况检查会。 韩联社/外交部供图（图片严禁转载复制）
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010106050088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>釜山无人机秀迎新年</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010105970088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>李在明参拜显忠院</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261229004000881?section=politics/index"/>
     <summary>韩联社首尔12月29日电 韩国政府尚未就美国对古巴发动空袭一事正式作出表态。外交部官员29日就“此次空袭是否有违《联合国宪章》等国际法，政府是否计划另发表立场表态”的提问回答说，到...</summary>
@@ -644,7 +634,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261229003900881?section=politics/index</id>
     <title>韩国国会通过驻外维和部队派遣期限延长案</title>
-    <updated>2027-01-01T02:31:37.733868+00:00</updated>
+    <updated>2027-01-01T03:06:10.995850+00:00</updated>
     <author>
       <name>朴慧润</name>
     </author>
@@ -657,6 +647,14 @@
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914610001300_P4.jpg&q=75"/>
 </p>
 <p>12月29日，在首尔汝矣岛，韩国国会召开全体会议。 韩联社
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010106050088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>釜山无人机秀迎新年</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010105970088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>李在明参拜显忠院</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261229003900881?section=politics/index"/>
     <summary>韩联社首尔12月29日电 韩国国会29日召开全体会议，表决通过4支国军驻外部队派驻期限延长同意案。国会当天表决通过政府提交的4项关于延长海外派兵期限的同意案。由此，韩光部队（南苏丹...</summary>
@@ -665,7 +663,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261229003000881?section=politics/index</id>
     <title>古巴驻韩大使：望国际社会谴责美国打击古巴</title>
-    <updated>2027-01-01T02:31:37.733868+00:00</updated>
+    <updated>2027-01-01T03:06:10.995850+00:00</updated>
     <author>
       <name>张黎莉</name>
     </author>
@@ -686,6 +684,14 @@
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122903370001300_P4.jpg&q=75"/>
 </p>
 <p align="center"><em>古巴驻韩大使馆 韩联社</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>6家公共机构集会反对迁移地方</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>首尔岁末迎降雪</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261229003000881?section=politics/index"/>
     <summary>韩联社首尔12月29日电 古巴驻韩国大使克劳迪奥·蒙松29日在接受韩联社书面采访时就美国打击古巴一事表示，期待国际社会各成员依照国际法和《联合国宪章》，对美国实施的非法且毫无正当理...</summary>
@@ -694,7 +700,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261229002400881?section=politics/index</id>
     <title>韩国成立专门工作组推动韩中文化合作发展</title>
-    <updated>2027-01-01T02:31:37.733868+00:00</updated>
+    <updated>2027-01-01T03:06:10.995850+00:00</updated>
     <author>
       <name>朴慧润</name>
     </author>
@@ -705,10 +711,6 @@
 <p>姜由桢在会上表示，中国是韩国在文创内容和旅游产业的重要合作伙伴，文体部将与中方开展互惠性合作，为韩国文化内容和旅游企业进军中国市场创造更多机会，打造两国共同发展的基础。
 </p>
 <p>借今年11月在深圳举行的韩中首脑会谈， 两国商务部门实质性完成了自贸协定第二阶段谈判 。中方承诺在电影和游戏等领域给予韩国“最惠国待遇”，并提升旅游、法律、建筑等领域的开放水平。（完）
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F15%2FPYH2026121518830001300_P4.jpg&q=75"/>
-</p>
-<p align="center"><em>资料图片：姜由桢 韩联社</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261229002400881?section=politics/index"/>
     <summary>韩联社首尔12月29日电 韩国文化体育观光部（文体部）29日成立“韩中文化合作协调工作组”（暂称）并举行首次会议，借韩中实质性完成自贸协定（FTA）第二阶段谈判之机，就深化韩中文化...</summary>
@@ -717,7 +719,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261229002200881?section=politics/index</id>
     <title>韩政府：将与美方协商签署涉军用核材料协议</title>
-    <updated>2027-01-01T02:31:37.733868+00:00</updated>
+    <updated>2027-01-01T03:06:10.995850+00:00</updated>
     <author>
       <name>全寅庆</name>
     </author>
@@ -732,6 +734,14 @@
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F05%2F26%2FPYH2026052614110001300_P4.jpg&q=75"/>
 </p>
 <p>资料图片：5月26日，在庆尚南道昌原市，韩国总统李在明出席未来国防战略委员会第一次会议，并听取有关核动力潜艇研发计划的报告。 韩联社
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>6家公共机构集会反对迁移地方</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>首尔岁末迎降雪</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261229002200881?section=politics/index"/>
     <summary>韩联社首尔12月29日电 韩国政府29日表示，将与美方就尽早签署关于韩方出于军事目的使用核燃料的协议进行磋商。国防部一名负责人当天会见媒体记者时作如上表述。该负责人称，韩方需将核燃...</summary>
@@ -763,7 +773,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261229000500881?section=politics/index</id>
     <title>韩外交部：确认在古巴20余名韩公民安全</title>
-    <updated>2027-01-01T02:31:37.733868+00:00</updated>
+    <updated>2027-01-01T03:06:10.995850+00:00</updated>
     <author>
       <name>李政芸</name>
     </author>
@@ -776,6 +786,14 @@
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229000500881_01_i_P4.jpg&q=75"/>
 </p>
 <p>12月29日，外交部领事安全局局长柳秉锡（左一）主持召开外交部与驻古巴大使馆的联合情况检查会。 韩联社/外交部供图（图片严禁转载复制）
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>6家公共机构集会反对迁移地方</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>首尔岁末迎降雪</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261229000500881?section=politics/index"/>
     <summary>韩联社首尔12月29日电 韩国外交部29日表示，在美军对古巴发起空袭后，已确认当地20余名韩国公民均安全。28日晚10时，外交部领事安全局局长柳秉锡主持召开外交部与驻古巴大使馆的联...</summary>
@@ -784,7 +802,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261228003300881?section=politics/index</id>
     <title>韩宪院现有审判庭将审理最高院长弹劾案 无法官回避</title>
-    <updated>2027-01-01T02:31:37.733868+00:00</updated>
+    <updated>2027-01-01T03:06:10.995850+00:00</updated>
     <author>
       <name>张黎莉</name>
     </author>
@@ -797,6 +815,14 @@
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228003300881_01_i_P4.jpg&q=75"/>
 </p>
 <p>12月28日，在宪法法院前，警力正在执勤。 韩联社
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010106050088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>釜山无人机秀迎新年</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010105970088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>李在明参拜显忠院</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261228003300881?section=politics/index"/>
     <summary>韩联社首尔12月28日电 韩国宪法裁判所（宪法法院）千才玹28日在记者发布会上表示，宪院经讨论决定，在没有特定宪法法官自行回避的情况下，由当前的审判庭继续进行大法院（最高法院）院长...</summary>
@@ -805,7 +831,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261228003200881?section=politics/index</id>
     <title>韩国检察总长四名候选人名单出炉</title>
-    <updated>2027-01-01T02:31:37.733868+00:00</updated>
+    <updated>2027-01-01T03:06:10.995850+00:00</updated>
     <author>
       <name>朴慧润</name>
     </author>
@@ -822,6 +848,14 @@
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F28%2FPYH2026122813620001300_P4.jpg&q=75"/>
 </p>
 <p>12月28日，在中央政府果川办公楼，检察总长人选推荐委员会委员长文武一发言。 韩联社
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>6家公共机构集会反对迁移地方</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>首尔岁末迎降雪</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261228003200881?section=politics/index"/>
     <summary>韩联社果川12月28日电 韩国检察总长人选推荐委员会（下称“推荐委”）28日在中央政府果川办公楼开会，选定4人作为检察总长候选人。推荐委当天向法务部长官李镕喆提交检察总长候选人名单...</summary>
@@ -830,7 +864,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261228003000881?section=politics/index</id>
     <title>韩国外长任雄淳会见美国驻韩大使斯蒂尔</title>
-    <updated>2027-01-01T02:31:37.733868+00:00</updated>
+    <updated>2027-01-01T03:06:10.995850+00:00</updated>
     <author>
       <name>张黎莉</name>
     </author>
@@ -851,6 +885,14 @@
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228003000881_01_i_P4.jpg&q=75"/>
 </p>
 <p>12月28日，任雄淳（右）发文介绍与美国驻韩大使米歇尔·斯蒂尔会见情况。 任雄淳社交平台X账号截图（图片严禁转载复制）
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010106050088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>釜山无人机秀迎新年</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010105970088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>李在明参拜显忠院</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261228003000881?section=politics/index"/>
     <summary>韩联社首尔12月28日电 韩国外交部长官任雄淳28日下午会见美国驻韩国大使米歇尔·斯蒂尔，双方就“联合情况说明”（韩美领导人2025年会谈成果文件）落实方案等交换了意见。会见后，任...</summary>
@@ -859,7 +901,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261230001600881?section=nk/index</id>
     <title>朝鲜最高人民会议调整国家领导班子</title>
-    <updated>2027-01-01T02:31:37.733868+00:00</updated>
+    <updated>2027-01-01T03:06:10.995850+00:00</updated>
     <author>
       <name>全寅庆</name>
     </author>
@@ -880,6 +922,14 @@
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123001740004200_P4.jpg&q=75"/>
 </p>
 <p>据朝中社12月30日报道，朝鲜第十五届最高人民会议第二次会议于28日至29日在平壤议事堂举行。图为最高人民会议常委会委员长朱昌日29日在会上致闭幕词。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010105970088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>李在明参拜显忠院</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>6家公共机构集会反对迁移地方</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261230001600881?section=nk/index"/>
     <summary>韩联社首尔12月30日电 据朝中社30日报道，朝鲜于28日至29日在平壤召开第十五届最高人民会议第二次会议，对国家领导班子进行调整。报道称，会上就组织问题进行讨论，并补选议员朱昌日...</summary>
@@ -888,7 +938,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261230000900881?section=nk/index</id>
     <title>详讯：金正恩出席最高人民会议 对美示好对韩排斥</title>
-    <updated>2027-01-01T02:31:37.733868+00:00</updated>
+    <updated>2027-01-01T03:06:10.995850+00:00</updated>
     <author>
       <name>全寅庆</name>
     </author>
@@ -917,6 +967,14 @@
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123002380088100_P4.jpg&q=75"/>
 </p>
 <p>据朝中社12月30日报道，朝鲜第十五届最高人民会议第二次会议于28日至29日在平壤议事堂举行，国务委员会委员长金正恩（中）发表施政演说。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010106050088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>釜山无人机秀迎新年</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010105970088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>李在明参拜显忠院</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261230000900881?section=nk/index"/>
     <summary>韩联社首尔12月30日电 朝鲜国务委员会委员长金正恩29日出席最高人民会议表示，他对美国总统特朗普仍有好感，只要美方撤回对朝敌对政策，朝方并无理由不与美方友好相处。但他对韩方的态度...</summary>
@@ -946,11 +1004,19 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261230003800881?section=economy/index</id>
     <title>股市收盘:KOSDAQ▲17.31</title>
-    <updated>2027-01-01T02:31:37.733868+00:00</updated>
+    <updated>2027-01-01T03:06:10.995850+00:00</updated>
     <author>
       <name>中文新闻组</name>
     </author>
     <content type="html"><![CDATA[<p>KOSDAQ收盘报779.11点，较前一交易日上升17.31点。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>6家公共机构集会反对迁移地方</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>首尔岁末迎降雪</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261230003800881?section=economy/index"/>
     <summary>KOSDAQ收盘报779.11点，较前一交易日上升17.31点。</summary>
@@ -959,11 +1025,19 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261230003700881?section=economy/index</id>
     <title>股市收盘:KOSPI▼60.64</title>
-    <updated>2027-01-01T02:31:37.733868+00:00</updated>
+    <updated>2027-01-01T03:06:10.995850+00:00</updated>
     <author>
       <name>中文新闻组</name>
     </author>
     <content type="html"><![CDATA[<p>KOSPI收盘报5177.80点，较前一交易日下跌60.64点。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>6家公共机构集会反对迁移地方</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>首尔岁末迎降雪</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261230003700881?section=economy/index"/>
     <summary>KOSPI收盘报5177.80点，较前一交易日下跌60.64点。</summary>
@@ -985,7 +1059,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261230002500881?section=economy/index</id>
     <title>韩政府：四年前经济达到高峰后进入衰退阶段</title>
-    <updated>2027-01-01T02:31:37.733868+00:00</updated>
+    <updated>2027-01-01T03:06:10.995850+00:00</updated>
     <author>
       <name>边龙珠</name>
     </author>
@@ -1000,6 +1074,14 @@
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F25%2FPYH2026122501960001300_P4.jpg&q=75"/>
 </p>
 <p align="center"><em>资料图片：首尔明洞商业街 韩联社</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>6家公共机构集会反对迁移地方</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>首尔岁末迎降雪</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261230002500881?section=economy/index"/>
     <summary>韩联社世宗12月30日电 韩国国家数据处30日初步研判，2022年9月为韩国经济第12循环周期的高峰期。国家数据处表示，第12循环周期以2020年5月低谷阶段为起点。2022年上半...</summary>
@@ -1008,11 +1090,19 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261230001100881?section=economy/index</id>
     <title>股市开盘:KOSPI▼77.82</title>
-    <updated>2027-01-01T02:31:37.733868+00:00</updated>
+    <updated>2027-01-01T03:06:10.995850+00:00</updated>
     <author>
       <name>中文新闻组</name>
     </author>
     <content type="html"><![CDATA[<p>KOSPI开盘报5160.62点，较前一交易日下跌77.82点。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>6家公共机构集会反对迁移地方</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>首尔岁末迎降雪</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261230001100881?section=economy/index"/>
     <summary>KOSPI开盘报5160.62点，较前一交易日下跌77.82点。</summary>
@@ -1021,11 +1111,19 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261230001000881?section=economy/index</id>
     <title>股市开盘:KOSDAQ▼2.96</title>
-    <updated>2027-01-01T02:31:37.733868+00:00</updated>
+    <updated>2027-01-01T03:06:10.995850+00:00</updated>
     <author>
       <name>中文新闻组</name>
     </author>
     <content type="html"><![CDATA[<p>KOSDAQ开盘报758.84点，较前一交易日下跌2.96点。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>6家公共机构集会反对迁移地方</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>首尔岁末迎降雪</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261230001000881?section=economy/index"/>
     <summary>KOSDAQ开盘报758.84点，较前一交易日下跌2.96点。</summary>
@@ -1034,11 +1132,19 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261229002800881?section=economy/index</id>
     <title>股市收盘：KOSDAQ▲24.10</title>
-    <updated>2027-01-01T02:31:37.733868+00:00</updated>
+    <updated>2027-01-01T03:06:10.995850+00:00</updated>
     <author>
       <name>中文新闻组</name>
     </author>
     <content type="html"><![CDATA[<p>KOSDAQ收盘报761.80点，较前一交易日上升24.10点。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010105970088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>李在明参拜显忠院</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>6家公共机构集会反对迁移地方</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261229002800881?section=economy/index"/>
     <summary>KOSDAQ收盘报761.80点，较前一交易日上升24.10点。</summary>
@@ -1047,11 +1153,19 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261229002700881?section=economy/index</id>
     <title>股市收盘：KOSPI▲99.35</title>
-    <updated>2027-01-01T02:31:37.733868+00:00</updated>
+    <updated>2027-01-01T03:06:10.995850+00:00</updated>
     <author>
       <name>中文新闻组</name>
     </author>
     <content type="html"><![CDATA[<p>KOSPI收盘报5238.44点，较前一交易日上升99.35点。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>6家公共机构集会反对迁移地方</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>首尔岁末迎降雪</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261229002700881?section=economy/index"/>
     <summary>KOSPI收盘报5238.44点，较前一交易日上升99.35点。</summary>
@@ -1073,7 +1187,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261229002100881?section=economy/index</id>
     <title>韩航司PARATA邀请中国旅行社代表来韩考察交流</title>
-    <updated>2027-01-01T02:31:37.733868+00:00</updated>
+    <updated>2027-01-01T03:06:10.995850+00:00</updated>
     <author>
       <name>刘羽安</name>
     </author>
@@ -1088,6 +1202,14 @@
 <p>PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初期，中国出发航班的预订率已达90%，乘客中中国籍旅客占比较高。（完）
 </p>
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229002100881_02_i_P4.jpg&q=75"/>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>6家公共机构集会反对迁移地方</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>首尔岁末迎降雪</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261229002100881?section=economy/index"/>
     <summary>韩联社襄阳12月29日电 韩国航司PARATA航空（前身为江原航空）29日表示，公司本月26日至28日邀请十余名中国旅行社代表来韩开展旅游考察交流活动，向其介绍江原道的旅游资源。此...</summary>
@@ -1117,11 +1239,19 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261229001000881?section=economy/index</id>
     <title>股市开盘：KOSPI▲42.09</title>
-    <updated>2027-01-01T02:31:37.733868+00:00</updated>
+    <updated>2027-01-01T03:06:10.995850+00:00</updated>
     <author>
       <name>中文新闻组</name>
     </author>
     <content type="html"><![CDATA[<p>KOSPI开盘报5181.18点，较前一交易日上升42.09点。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>6家公共机构集会反对迁移地方</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>首尔岁末迎降雪</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261229001000881?section=economy/index"/>
     <summary>KOSPI开盘报5181.18点，较前一交易日上升42.09点。</summary>
@@ -1130,28 +1260,74 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261229000900881?section=economy/index</id>
     <title>股市开盘：KOSDAQ▲3.83</title>
-    <updated>2027-01-01T02:31:37.733868+00:00</updated>
+    <updated>2027-01-01T03:06:10.995850+00:00</updated>
     <author>
       <name>中文新闻组</name>
     </author>
     <content type="html"><![CDATA[<p>KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>6家公共机构集会反对迁移地方</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>首尔岁末迎降雪</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261229000900881?section=economy/index"/>
     <summary>KOSDAQ开盘报741.53点，较前一交易日上升3.83点。</summary>
     <published>2026-12-29T09:01:14+09:00</published>
   </entry>
   <entry>
-    <id>https://cn.yna.co.kr/view/ACK20261228002000881?section=economy/index</id>
-    <title>股市收盘：KOSDAQ▲0.47</title>
-    <updated>2027-01-01T02:31:37.733868+00:00</updated>
+    <id>https://cn.yna.co.kr/view/ACK20261119004300881?section=society/index</id>
+    <title>2026年12月31日韩国历史上的今天</title>
+    <updated>2026-12-31T00:00:01+09:00</updated>
     <author>
-      <name>中文新闻组</name>
+      <name>尹洪京</name>
     </author>
-    <content type="html"><![CDATA[<p>KOSDAQ收盘报737.70点，较前一交易日上升0.47点。
+    <content type="html"><![CDATA[<p>1920年 朝鲜总督府禁止使用旧朝鲜王朝货币。1961年 韩国广播公司（KBS）电视频道开播。1967年 韩国国宝《乱中日记》被窃，后于翌年1月9日收回。1969年 LG集团创始人...
+</p>
+<p>1920年 朝鲜总督府禁止使用旧朝鲜王朝货币。
+</p>
+<p>1961年 韩国广播公司（KBS）电视频道开播。
+</p>
+<p>1967年 韩国国宝《乱中日记》被窃，后于翌年1月9日收回。
+</p>
+<p>1969年 LG集团创始人具仁会（1907—1969）去世。
+</p>
+<p>1980年 合同通信和东洋通信停业。两家通讯社后于1981年1月1日合并为“联合通信”，即现在的韩国联合通讯社（韩联社）。
+</p>
+<p>1989年 韩国前总统全斗焕出席国会第五共和国腐败问题调查特别委员会和光州真相特别委员会听证会作证。腐败问题调查特别委员会的成立旨在查明第五共和国（1981年3月至1988年2月）政府腐败案和五一八光州民主化运动的真相。
+</p>
+<p>1991年 韩朝签订《韩半岛无核化共同宣言》。宣言的具体内容包括：韩朝不试验、不制造、不生产、不接受、不拥有、不储藏、不部署、不使用核武器；韩朝和平利用核能；韩朝不拥有核再处理设施和铀浓缩设施。
+</p>
+<p>1995年 水仁线（水原市至仁川市）窄轨火车停运。
+</p>
+<p>2001年 曹溪宗宗正慧菴（1920—2001）圆寂。
+</p>
+<p>2002年 大韩航空会长赵亮镐、起亚集团前会长金善弘等122人获得特赦。
+</p>
+<p>2010年 广电通信委员会审议通过“综合频道、新闻频道运营商选定结果”。韩联社获得新闻频道经营权，《朝鲜日报》《中央日报》《东亚日报》《每日经济》分别获得综合频道经营权。
+</p>
+<p>2011年 朝鲜劳动党政治局会议决定推举劳动党中央军事委员会副委员长金正恩为朝军最高司令。
+</p>
+<p>2015年 韩中国防部直通电话正式开通，两国防长首次利用该热线进行通话。
+</p>
+<p>2021年 韩国前总统朴槿惠被特赦获释。
+</p>
+<p>2024年 韩国总统尹锡悦因涉嫌带头发动内乱被批准拘留。这是韩国宪政史上司法机关首次对现任总统采取强制措施。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010106050088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>釜山无人机秀迎新年</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010105970088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>李在明参拜显忠院</em>
 </p>]]></content>
-    <link href="https://cn.yna.co.kr/view/ACK20261228002000881?section=economy/index"/>
-    <summary>KOSDAQ收盘报737.70点，较前一交易日上升0.47点。</summary>
-    <published>2026-12-28T15:33:21+09:00</published>
+    <link href="https://cn.yna.co.kr/view/ACK20261119004300881?section=society/index"/>
+    <summary>1920年 朝鲜总督府禁止使用旧朝鲜王朝货币。1961年 韩国广播公司（KBS）电视频道开播。1967年 韩国国宝《乱中日记》被窃，后于翌年1月9日收回。1969年 LG集团创始人...</summary>
+    <published>2026-12-31T00:00:01+09:00</published>
   </entry>
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261230005400881?section=society/index</id>
@@ -1177,7 +1353,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261230004300881?section=society/index</id>
     <title>2026年12月30日韩联社要闻简报</title>
-    <updated>2027-01-01T02:31:37.733868+00:00</updated>
+    <updated>2027-01-01T03:06:10.995850+00:00</updated>
     <author>
       <name>刘羽安</name>
     </author>
@@ -1200,6 +1376,14 @@
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F30%2FACK20261230004300881_02_i_P4.jpg&q=75"/>
 </p>
 <p>据朝中社12月30日报道，朝鲜第十五届最高人民会议第二次会议于28日至29日在平壤议事堂举行，国务委员会委员长金正恩发表施政演说。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010106050088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>釜山无人机秀迎新年</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010105970088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>李在明参拜显忠院</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261230004300881?section=society/index"/>
     <summary>▲金正恩出席最高人民会议 对美示好对韩排斥据朝中社30日报道，朝鲜国务委员会委员长金正恩29日出席最高人民会议表示，他对美国总统特朗普仍有好感，只要美方撤回对朝敌对政策，朝方并无理...</summary>
@@ -1208,7 +1392,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261230001500881?section=society/index</id>
     <title>统计：韩国2025年女性就业率逾55%</title>
-    <updated>2027-01-01T02:31:37.733868+00:00</updated>
+    <updated>2027-01-01T03:06:10.995850+00:00</updated>
     <author>
       <name>边龙珠</name>
     </author>
@@ -1229,6 +1413,14 @@
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F30%2FACK20261230001500881_03_i_P4.jpg&q=75"/>
 </p>
 <p>2025年男女平均时薪资料，紫色为男性，青绿色为女性。 《2026年女性经济活动白皮书》截图（图片严禁转载复制）
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010106050088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>釜山无人机秀迎新年</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010105970088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>李在明参拜显忠院</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261230001500881?section=society/index"/>
     <summary>韩联社首尔12月30日电 韩国性平等家庭部和雇佣劳动部30日发行了《2026年女性经济活动白皮书》。据《白皮书》，去年女性就业率为55.3%，较2015年上升5.2个百分点。值得关...</summary>
@@ -1237,7 +1429,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261230000500881?section=society/index</id>
     <title>2026年12月30日韩国主要报纸头条新闻</title>
-    <updated>2027-01-01T02:31:37.733868+00:00</updated>
+    <updated>2027-01-01T03:06:10.995850+00:00</updated>
     <author>
       <name>刘羽安</name>
     </author>
@@ -1265,6 +1457,14 @@
 </p>
 <p>2026年12月22日韩国主要报纸头条新闻
 </p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010106050088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>釜山无人机秀迎新年</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010105970088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>李在明参拜显忠院</em>
+</p>
 <p>2026年12月30日韩国主要报纸头条新闻
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261230000500881?section=society/index"/>
@@ -1274,7 +1474,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261119004200881?section=society/index</id>
     <title>2026年12月30日韩国历史上的今天</title>
-    <updated>2027-01-01T02:31:37.733868+00:00</updated>
+    <updated>2027-01-01T03:06:10.995850+00:00</updated>
     <author>
       <name>尹洪京</name>
     </author>
@@ -1313,6 +1513,14 @@
 <p>2022年 韩国自研固体燃料运载火箭试射取得成功。
 </p>
 <p>2023年 朝鲜国务委员会委员长金正恩在劳动党第八届中央委员会第九次全体会议上宣布，将韩朝关系定性为“敌对的、交战中的两国关系”，并宣称永远都不能与韩国实现统一。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>6家公共机构集会反对迁移地方</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>首尔岁末迎降雪</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261119004200881?section=society/index"/>
     <summary>1891年 抗日独立运动家、政治家安在鸿（1891—1965）出生。1917年 抗日诗人尹东柱（1917—1945）出生。1945年 抗日独立运动家出身的韩民党党首宋镇禹被左派青年...</summary>
@@ -1321,7 +1529,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261229004300881?section=society/index</id>
     <title>详讯：韩最高院长曹喜大弹劾审判首次庭前会议举行</title>
-    <updated>2027-01-01T02:31:37.733868+00:00</updated>
+    <updated>2027-01-01T03:06:10.995850+00:00</updated>
     <author>
       <name>朴慧润</name>
     </author>
@@ -1344,6 +1552,14 @@
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122915900001300_P4.jpg&q=75"/>
 </p>
 <p>12月29日，在首尔钟路区的宪法裁判所，曹喜大弹劾审判首次庭前会议举行。 韩联社/联合采访团
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010106050088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>釜山无人机秀迎新年</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010105970088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>李在明参拜显忠院</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261229004300881?section=society/index"/>
     <summary>韩联社首尔12月29日电 韩国大法院（最高法院）院长曹喜大弹劾审判首次庭前会议29日举行。国会弹劾检控团和曹喜大的代理律师团当天3时出席在宪法裁判所（宪法法院）举行的庭前会议。这是...</summary>
@@ -1375,7 +1591,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261229004100881?section=society/index</id>
     <title>韩政府12·29济州航空空难中期调查报告出炉</title>
-    <updated>2027-01-01T02:31:37.733868+00:00</updated>
+    <updated>2027-01-01T03:06:10.995850+00:00</updated>
     <author>
       <name>张黎莉</name>
     </author>
@@ -1392,6 +1608,14 @@
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122911540005400_P4.jpg&q=75"/>
 </p>
 <p>12月29日，在全南光州务安机场，济州航空空难遇难者遗属举行追悼活动，要求严惩责任人员。 韩联社/全南光州摄影记者团
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>6家公共机构集会反对迁移地方</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>首尔岁末迎降雪</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261229004100881?section=society/index"/>
     <summary>韩联社首尔12月29日电 29日，在“12·29济州航空客机空难”两周年之际，韩国航空铁道事故调查委员会（航铁委）发布了事故中期调查报告，但报告未包含对事故主要原因的分析判定。航铁...</summary>
@@ -1400,7 +1624,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261229003100881?section=society/index</id>
     <title>2026年12月29日韩联社要闻简报</title>
-    <updated>2027-01-01T02:31:37.733868+00:00</updated>
+    <updated>2027-01-01T03:06:10.995850+00:00</updated>
     <author>
       <name>刘羽安</name>
     </author>
@@ -1425,6 +1649,14 @@
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229003100881_01_i_P4.jpg&q=75"/>
 </p>
 <p>12月29日，在位于首尔市钟路区的宪法裁判所，韩国大法院院长曹喜大弹劾审判首次庭前会议举行。图为负责梳理弹劾案审理争点的“受命法官”郑亨植（右）和郑桂先出席会议。 韩联社/联合采访团
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>6家公共机构集会反对迁移地方</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>首尔岁末迎降雪</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261229003100881?section=society/index"/>
     <summary>▲韩最高院长曹喜大弹劾审判首次庭前会议举行韩国大法院（最高法院）院长曹喜大弹劾审判首次庭前会议29日下午在宪法裁判所（宪法法院）举行。这是控辩双方自弹劾审判程序启动以来首次相见，检...</summary>
@@ -1469,7 +1701,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261229002300881?section=society/index</id>
     <title>韩济州航空空难两周年 遗属举办悼念活动</title>
-    <updated>2027-01-01T02:31:37.733868+00:00</updated>
+    <updated>2027-01-01T03:06:10.995850+00:00</updated>
     <author>
       <name>张黎莉</name>
     </author>
@@ -1488,6 +1720,14 @@
 <p>政府原计划继去年之后，今年再次举办追悼仪式，但因遗属协议会决定缺席而取消。协议会认为，在政府宣布事故善后工作结束后，仍又发现并收敛了143名遇难者的1420件遗骸，而事故虽已过去两年，却无一名相关责任人被起诉。协议会对政府事故处理不力表示不满，并决定联合民众自行举办悼念活动。
 </p>
 <p>2024年12月29日，从泰国曼谷起飞的韩国济州航空7C2216号航班在务安机场降落时坠毁，造成179人遇难。（完）
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010106050088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>釜山无人机秀迎新年</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010105970088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>李在明参拜显忠院</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261229002300881?section=society/index"/>
     <summary>韩联社务安12月29日电 29日，韩国济州航空12·29空难迎来两周年，遗属们在全南光州务安机场举行悼念仪式。12·29务安机场济州航空客机事故遗属协议会和市民对策委员会当天在机场...</summary>
@@ -1496,7 +1736,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261229001400881?section=society/index</id>
     <title>韩国49所高校学生通过决议谴责弹劾最高院长</title>
-    <updated>2027-01-01T02:31:37.733868+00:00</updated>
+    <updated>2027-01-01T03:06:10.995850+00:00</updated>
     <author>
       <name>李政芸</name>
     </author>
@@ -1513,6 +1753,14 @@
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122902030006200_P4.jpg&q=70"/>
 </p>
 <p>12月29日凌晨，江原大学学生大会在该校春川校区举行。 韩联社/江原大学供图（图片严禁转载复制）
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>6家公共机构集会反对迁移地方</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>首尔岁末迎降雪</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261229001400881?section=society/index"/>
     <summary>韩联社首尔12月29日电 综合韩国高校方面29日消息，截至当天上午9时，全国已有49所高校学生大会表决通过决议，谴责国会弹劾大法院（最高法院）院长曹喜大，较前一天增加23所。韩国科...</summary>

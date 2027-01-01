@@ -1,10 +1,50 @@
+### 陆交局：网红名人车主在列·豪车跨区更新路税将罚款5倍
+
+*2027-01-01 10:37｜BERNAMA*
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/85f556abc8d9c5232cc68a055e6724e56b37113f30626?w=1200&ssl=1&quality=75"></div>
+
+（吉隆坡1日马新社讯）从今日起，豪车车主一旦被发现跨区更新路税，陆路交通局将对他们处以应缴路税额5倍的罚款。
+
+陆交局执法高级主任拿督慕哈末基菲里说，当局采取这项严厉措施是基于半岛的豪车车主，转而在纳闽、沙巴、砂拉越及浮罗交怡更新路税，以获取明显更低的税费。
+
+他今日在跨年夜特别取缔行动后的记者会上说，当局在周五凌晨约2时查获首宗案件，涉及一辆在纳闽更新路税的凌志豪车。
+
+“这辆车在半岛应缴的路税为4300令吉，但车主在纳闽仅缴付1449令吉30仙，相差2850令吉70仙。
+
+“吉隆坡陆交局已拦截及扣押这辆车，直至车主按实际税费缴清路税为止。车主也须缴还原税费5倍的罚款。”
+
+在场者包括吉隆坡陆交局主任哈米迪及国家反毒机构吉隆坡主任东姑哈妮扎。
+
+慕哈末基菲里说，当局已锁定使用上述伎俩的1655辆豪车及其所在地点，一旦发现这些车上路，将立即采取逮捕行动。
+
+他说，根据陆交局掌握的名单，涉事车主来自不同群体，包括商人、网红及名人。
+
+他指出，他们惯用的伎俩是聘请跑腿代办，这些跑腿甚至愿意在同一天乘搭飞机往返纳闽，只为办理更新路税手续。
+
+“我们也已掌握涉事跑腿的身份，并将对他们采取行动。”
+
+他指出，根据规定，车主须根据车辆的实际所在地更新路税。
+
+此外，慕哈末基菲里说，陆交局也发现罗里业者及车主采用相同伎俩跨区更新路税的新趋势。
+
+他说，已查明81辆罗里在半岛以外地区缴还路税，其中41辆在沙巴、30辆在砂拉越、8辆在浮罗交怡及2辆在纳闽。
+
+“我们已锁定这81辆罗里，我也已下令出动全国陆交局所有执法队伍，以采取适当的执法行动。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ffcc136b919e0faa9caa9ffe476b3ef77696b04a521016-medium&q=75"></div>
+
+標籤：陆交局：网红名人车主在列·豪车跨区更新路税将罚款5倍、news malaysia
+
+
+---
 ### 安华与数十万民众迎接2027 · 马来西亚旅游年同步揭幕
 
 *2027-01-01 09:41｜BERNAMA*
 
 安华与数十万民众迎接2027 · 马来西亚
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4b70ab7b02fc1794ff050268ac74e0c6b3704248964a&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f4b70ab7b02fc1794ff050268ac74e0c6b3704248964a?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡1日马新社讯）首相拿督斯里安华在元旦前夕，于吉隆坡独立广场与数十万名民众一同迎接2027年，现场气氛热闹。
 
@@ -24,7 +64,9 @@
 
 午夜12时整，烟花在独立广场上空绽放，伴随着大马旅游年官方主题曲《Surreal Experiences》，现场欢呼声此起彼落，迎接2027年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdb753d872fc79b2f0c3aa50c8b4d75086b36080b640f3-medium&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/85f556abc8d9c5232cc68a055e6724e56b37113f30626-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ffcc136b919e0faa9caa9ffe476b3ef77696b04a521016-medium&q=75"></div>
 
 標籤：安华与数十万民众迎接2027 · 马来西亚旅游年同步揭幕、news malaysia
 
@@ -34,7 +76,7 @@
 
 *2027-01-01 09:06｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ffcc136b919e0faa9caa9ffe476b3ef77696b04a521016&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/fcc136b919e0faa9caa9ffe476b3ef77696b04a521016?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡31日马新社讯）若未经授权的网上银行交易导致资金损失，且证实这完全是源于银行安全系统的漏洞，用户有权获得银行赔偿。
 
@@ -52,7 +94,7 @@
 
 *2026-12-31 12:17｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2935875665fdf11a281effb6fbce184a6a38b65f876fa&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2935875665fdf11a281effb6fbce184a6a38b65f876fa?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡31日马新社讯）国民服务训练局重新调整2027年国民服务计划3.0的训练日期，原定的4期训练中有3批改期。
 
@@ -74,27 +116,9 @@
 
 “调整时间表是确保国民服务计划3.0有系统、有规划及有效落实的其中一项举措，以培养具备爱国精神、自我认同，以及团结和志愿服务精神的年轻一代。”
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/85f556abc8d9c5232cc68a055e6724e56b37113f30626-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：明年首3批国民服务训练改期、news malaysia
-
-
----
-### 森严端谕令撤9人勋衔·数传统领袖名列其中
-
-*2026-12-31 11:22｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6eba47308d63953e1c6b0fcddead9de469672aac20bb5&q=75"></div>
-
-（芙蓉31日马新社讯）森美兰最高统治者端姑慕力兹殿下谕令，即日起撤销颁赐予9人的州级勋衔及勋章，其中包括数名森州传统习俗领袖。
-
-勋衔注册官拿督莫哈末扎菲今日发文告说，殿下谕令撤销颁赐予莫哈末阿兹米的社会服务有功奖章（PJK）、社会服务优良奖章（PMC）、森州效忠成员勋章（ANS）和森州效忠勋章（DNS）。
-
-鲁斯里阿都拉获颁的ANS及阿姆鲁斯的DNS也一并收回。
-
-其他被撤销勋衔和奖章者分别是拉惹依祖丁（ANS、DNS）、柏拉汉乌江（PJK）、再努阿里芬（PJK、PMC）、马哈帝莫哈末（PJK）、阿都拉曼沙布杜（PJK、PMC），以及阿都卡立乌江（PJK、PMC、ANS）。
-
-莫哈末扎菲说，此举旨在维护森州王室的崇高地位、尊严及声誉。
-
-標籤：森严端谕令撤9人勋衔·数传统领袖名列其中、news malaysia
 
 
 ---
@@ -122,7 +146,9 @@
 
 “祝大家2027年新年快乐。若真主应允，我们将继续为马来西亚及全体人民努力工作。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdb753d872fc79b2f0c3aa50c8b4d75086b36080b640f3-medium&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/85f556abc8d9c5232cc68a055e6724e56b37113f30626-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ffcc136b919e0faa9caa9ffe476b3ef77696b04a521016-medium&q=75"></div>
 
 標籤：明年聚焦改善民生增收入 · 安华：致力完成体制改革、news malaysia
 
@@ -161,6 +187,8 @@
 张念群也是古来国会议员。她较早前说，其选区的教育领域共获拨近190万令吉。
 
 她指出，这笔拨款涵盖推行学校活动、落实基础设施项目、为食堂及课室添置桌椅，以及安装智能白板。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/85f556abc8d9c5232cc68a055e6724e56b37113f30626-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：社媒多层年龄验证明日生效·张念群：家长支持至关重要、news malaysia
 
@@ -220,6 +248,8 @@
 
 该集团疑似曾21次利用航班运送毒品，目的地包括纳闽、沙巴斗湖，以及印尼和菲律宾。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/85f556abc8d9c5232cc68a055e6724e56b37113f30626-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：空军运毒案：中校坐轮椅出庭延扣6天助查、news malaysia
 
 
@@ -251,6 +281,8 @@
 另一方面，国行吁请用户一旦发现可疑交易，立即启动各自银行提供的“一键冻结”（Kill Switch）功能，以阻止交易。
 
 若怀疑受骗，公众也受促立即通过官方客服热线联系各自的银行，并拨打997热线联系国家诈骗应对中心（NSRC）。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/85f556abc8d9c5232cc68a055e6724e56b37113f30626-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：国行促加强防范网络威胁·勿让AI代理操控银行户头、news malaysia
 
@@ -284,6 +316,8 @@
 
 法迪拉祝贺全马人民2027年新年快乐，并祈愿新的一年为大家带来福泽、健康、和平与繁荣。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/85f556abc8d9c5232cc68a055e6724e56b37113f30626-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：法迪拉：须以事实评估资讯·勿让科技沦为制造分裂工具、news malaysia
 
 
@@ -309,6 +343,8 @@
 它指出，该计划提供1822个安全基础设施，包括1280支道路防护柱、259盏灯、185个闭路电视、53个安全告示牌、25面安全反光镜，以及4支智能警报柱。
 
 它也提到，于1月2日在吉隆坡柏威年广场前举行的“I LITE U 2.0”活动，也将展现加强照明及推动城市创新的努力。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/85f556abc8d9c5232cc68a055e6724e56b37113f30626-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：房地部拨款6600万加强道路照明、news malaysia
 
@@ -348,6 +384,8 @@ I LITE U 2.0周六武吉免登引爆 · 周边道
 
 位于主舞台对面的升禧广场（The Starhill）也将呈献镭射灯光秀，让整个武吉免登商圈流光溢彩，洋溢浓厚的节庆气氛。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/85f556abc8d9c5232cc68a055e6724e56b37113f30626-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：I LITE U 2.0周六武吉免登引爆 · 周边道路下午5时至午夜暂封、news malaysia
 
 
@@ -379,6 +417,8 @@ PLUS今天发文告说，该工程涵盖从北马至南马的R&R休息站、天�
 PLUS指出，增设厕所隔间尤其是在女厕也获优先关注，以满足使用者的需求，特别是在佳节及学校假期期间。
 
 “增设坐式马桶则旨在为乐龄人士、孕妇及有健康问题的使用者，提供更舒适的环境。”
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/85f556abc8d9c5232cc68a055e6724e56b37113f30626-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：PLUS耗资逾五千万提升厕所 · 98地点厕所获五星评级、news malaysia
 
@@ -436,6 +476,8 @@ PLUS指出，增设厕所隔间尤其是在女厕也获优先关注，以满足�
 
 “我们理解此次服务中断为客户带来的不便与担忧，并向客户致歉。保障客户资金及资料安全，始终是银行的首要任务。”
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/85f556abc8d9c5232cc68a055e6724e56b37113f30626-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：马银行新加坡网络安全事故·138客户22.7万新元被转走、news malaysia
 
 
@@ -446,7 +488,7 @@ PLUS指出，增设厕所隔间尤其是在女厕也获优先关注，以满足�
 
 安华回顾2026年外交成果 · 大马在国际
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F41dea0de9f0efee85dfd49ac963cd5716ab2504475b13&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/41dea0de9f0efee85dfd49ac963cd5716ab2504475b13?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡21日马新社讯）回顾2026年，马来西亚继续巩固与各友好国家的友谊，探索及发掘新的经济合作领域，并在国际舞台上致力维护世界和平与公正。
 
@@ -465,6 +507,8 @@ PLUS指出，增设厕所隔间尤其是在女厕也获优先关注，以满足�
 同时，视频也展现我国与邻国的友好关系，包括黑木山至沙道的新道路通车仪式、第27届马汶年度领袖磋商会、第13届马新领导人非正式峰会，以及我国在国际层面致力于维护和平及人道精神的坚定立场，包括与缅甸总统敏昂莱展开的外交举措。
 
 安华说，马来西亚作为一个拥有主权、独立、坚持原则及具尊严的国家，将不断充满信心地阔步前行，并持续扮演积极角色，为世界塑造一个更公正和更具人道精神的未来。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/85f556abc8d9c5232cc68a055e6724e56b37113f30626-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：安华回顾2026年外交成果 · 大马在国际舞台发挥作用、news malaysia
 
@@ -524,6 +568,8 @@ PLUS指出，增设厕所隔间尤其是在女厕也获优先关注，以满足�
 
 截至9月30日，公积金局的投资资产达1兆5500亿令吉，其中38%投资于海外，而海外投资贡献136亿8000万令吉，占第3季投资收入的53%。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/85f556abc8d9c5232cc68a055e6724e56b37113f30626-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：满18岁自动登记公积金·每年增约50万年轻会员、news malaysia
 
 
@@ -564,6 +610,8 @@ NAPIC也强调利用有关数据对比特定地区现有房产库存、新供应
 
 “完善数据整合的目的是让发展商能够根据实际市场需求作出更明智的决定，而非主要依赖假设或个别市场评估。”
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/85f556abc8d9c5232cc68a055e6724e56b37113f30626-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：未售房产库存非等同供应过剩·成熟区仍吸引发展商开发住宅、news malaysia
 
 
@@ -589,6 +637,8 @@ NAPIC也强调利用有关数据对比特定地区现有房产库存、新供应
 看看 2027 年的斯洛文尼亚有哪些精彩在等着您
 
 SOURCE: Slovenian Tourist Board
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/85f556abc8d9c5232cc68a055e6724e56b37113f30626-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：盘点斯洛文尼亚 2026 年重大新闻、news malaysia
 
@@ -664,7 +714,29 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 本次嘉年华由保诚保险与砂拉越马来西亚大学（UNIMAS）联办，并获得瀚亚投资、国民信托基金公司（ASNB）、艾芬银行、砂拉越进步阵线（AZAM），及砂拉越经济发展机构（SEDC）的支持。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/85f556abc8d9c5232cc68a055e6724e56b37113f30626-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：携手UNIMAS办青年理财嘉年华 · 保诚：助年轻人提升理财能力、news malaysia
+
+
+---
+### 森严端谕令撤9人勋衔·数传统领袖名列其中
+
+*2026-12-31 11:22｜BERNAMA*
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/6eba47308d63953e1c6b0fcddead9de469672aac20bb5?w=1200&ssl=1&quality=75"></div>
+
+（芙蓉31日马新社讯）森美兰最高统治者端姑慕力兹殿下谕令，即日起撤销颁赐予9人的州级勋衔及勋章，其中包括数名森州传统习俗领袖。
+
+勋衔注册官拿督莫哈末扎菲今日发文告说，殿下谕令撤销颁赐予莫哈末阿兹米的社会服务有功奖章（PJK）、社会服务优良奖章（PMC）、森州效忠成员勋章（ANS）和森州效忠勋章（DNS）。
+
+鲁斯里阿都拉获颁的ANS及阿姆鲁斯的DNS也一并收回。
+
+其他被撤销勋衔和奖章者分别是拉惹依祖丁（ANS、DNS）、柏拉汉乌江（PJK）、再努阿里芬（PJK、PMC）、马哈帝莫哈末（PJK）、阿都拉曼沙布杜（PJK、PMC），以及阿都卡立乌江（PJK、PMC、ANS）。
+
+莫哈末扎菲说，此举旨在维护森州王室的崇高地位、尊严及声誉。
+
+標籤：森严端谕令撤9人勋衔·数传统领袖名列其中、news malaysia
 
 
 ---
@@ -672,7 +744,7 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 *2026-12-26 12:13｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0b7253be856a3384ba1dfae586de066e5e736337314ac&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/0b7253be856a3384ba1dfae586de066e5e736337314ac?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡26日马新社讯）国家银行强调，国内银行体系依然稳健，存放在各银行机构中的存款安全无虞。
 
@@ -696,6 +768,8 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 国行也劝请民众通过其官方渠道、政府机构、金融机构或支付服务供应商获取最新及可靠资讯，并时刻提防任何诈骗企图。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/85f556abc8d9c5232cc68a055e6724e56b37113f30626-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：国行：银行体系稳健存款安全·民众可通过多种渠道办理交易、news malaysia
 
 
@@ -704,7 +778,7 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 *2026-12-24 18:22｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdbf9ed27ff3078f59cfd399117c7a39f5fbf352ae10c2&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/dbf9ed27ff3078f59cfd399117c7a39f5fbf352ae10c2?w=1200&ssl=1&quality=75"></div>
 
 （赛城24日马新社讯）税务预先裁决（Ketetapan Awal）申请费从今日起须通过虚拟账号（VA）缴付，以取代原有使用银行汇票及支票的人工缴费方式。
 
@@ -724,7 +798,7 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 *2026-12-22 18:00｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd0ba9ab0005e4326a3503077c40c0a1e6b2a059e57360&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d0ba9ab0005e4326a3503077c40c0a1e6b2a059e57360?w=1200&ssl=1&quality=75"></div>
 
 （北根22日马新社讯）彭亨州务大臣拿督斯里旺罗斯迪宣布辞去全国企业家与中小微型企业发展理事会（MPUPK）特别顾问职，即日起生效。
 
@@ -746,13 +820,13 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 *2026-12-21 20:52｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fefcd81347d7b3453b50032adfc70fa0c6b292161edf2d&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/efcd81347d7b3453b50032adfc70fa0c6b292161edf2d?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbf76074d376405401f693cd57c3a7a456b291f39eb9ad&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/bf76074d376405401f693cd57c3a7a456b291f39eb9ad?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F819e2c3053fdc9a802916bcbba1c92036b292063bff75&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/819e2c3053fdc9a802916bcbba1c92036b292063bff75?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F06c686945db3af782cae7d5a28705c176b34b1497084a&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/06c686945db3af782cae7d5a28705c176b34b1497084a?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡21日马新社讯）ASG Advanced私人有限公司获委为特百惠（Tupperware）在马来西亚的唯一授权经销商，并于2027年1月8日起生效。
 
@@ -792,6 +866,8 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 “凭借25年的特百惠业务经验，以及连续13年创下大马最高销售额的纪录，我有信心，这项新商业模式将为各方创造更多机会。”
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/85f556abc8d9c5232cc68a055e6724e56b37113f30626-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：特百惠委任唯一经销商续留大马市场、news malaysia
 
 
@@ -802,7 +878,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 逾213亿令吉多缴税款已退还 · 允商家
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fad45d2e20a1416518da817e713455bf1671099ccbef20&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ad45d2e20a1416518da817e713455bf1671099ccbef20?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡21日马新社讯）国会上议院今日通过2026年税务征收、管理及执法措施法案，法案重点包括规定自明年1月1日起，境外电子商务平台须向内陆税收局注册，并开具电子发票（e-Invois）。
 
@@ -836,6 +912,8 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 他说，有关法案的修正本质上属于行政与执法层面的调整，并非推介新税或提高税率。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/85f556abc8d9c5232cc68a055e6724e56b37113f30626-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚、news malaysia
 
 
@@ -846,7 +924,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 石油收入占比降至15% · 财政逐步摆脱
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb6929ff9a104545b5db4318e625bf6bd67d111a265e9b&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/b6929ff9a104545b5db4318e625bf6bd67d111a265e9b?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡21日马新社讯）财政部副部长刘镇东指出，联邦政府2026年的石油相关收入总额预计将从去年的580亿令吉，降至540亿令吉。
 
@@ -879,6 +957,8 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 他说，政府继续致力于根据2023年公共财政及财政责任法令，循序渐进推进财政整顿，同时巩固收入、通过目标式补贴优化开销，以及优先落实高影响力的发展计划。
 
 政府也将加强债务管理，以及对负债和财政风险的监督，以提升国家财政韧性。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/85f556abc8d9c5232cc68a055e6724e56b37113f30626-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：石油收入占比降至15% · 财政逐步摆脱油价牵动、news malaysia
 
@@ -919,6 +999,8 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 本案主控官为沙巴州检控主任娜兹雅、副检察司沙里尔艾扎及莫哈末沙里尔，所有被告皆无律师代表。
 
 较早前，所有被告在抵达法庭范围及庭讯期间，均受到警方的严密控制。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/85f556abc8d9c5232cc68a055e6724e56b37113f30626-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓、news malaysia
 
@@ -968,23 +1050,15 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 苏尤迪说，涉案警员已被安置在特别拘留所等待纪律程序；两个集团的嫌犯则根据印尼毒品法令，面对包括死刑或终身监禁在内的刑罚，另外也可能被控洗黑钱罪名。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/85f556abc8d9c5232cc68a055e6724e56b37113f30626-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒、news malaysia
 
 
 ---
 ### 加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献
 
-*2026-12-14 16:23*
-
-|
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-国际
-
-14/12/2026 04:23 PM
+*2026-12-14 16:23｜BERNAMA*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4&q=75"></div>
 
@@ -998,51 +1072,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 安华肯定马丁在创立二十国集团（G20）的过程中起到关键作用，也是为全球最贫困国家争取债务减免的坚定倡导者。
 
-KEYWORDS
-
-50m ago
-
-48m ago
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Ficon_video.png&q=75"></div>
-
-1h ago
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fkerjaya.png&q=75"></div>
-
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
-
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
-
-PORTAL KERJAYA BERNAMA
-
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
-
-Close
-
-Para Pelanggan Yang Dihormati,
-
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
-
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
-
-Maklum balas yang diberikan adalah SULIT.
-
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
-
-Sila klik pautan berikut:
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fbnr-hubungi-kami.jpg&q=75"></div>
-
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
-
-Malaysian National News Agency
-
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
-
-[\[click here\]](https://bernama.com/man/news.php?id=2647927#) helpdesk\[at\]bernama.com
+標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
 
 
 ---
@@ -1088,7 +1118,51 @@ Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysi
 
 这是拉赫蒙第3次访马，他于2003年来马展开工作访问，并于2014年进行国事访问。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/85f556abc8d9c5232cc68a055e6724e56b37113f30626-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：拉赫蒙结束访问离马、news malaysia
+
+
+---
+### 安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽
+
+*2026-12-11 18:07｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750&q=75"></div>
+
+（布城11日马新社讯）马来西亚同意支持塔吉克斯坦的提议，以参与开发该国自由经济区内的工业园及贸易物流枢纽，并在杜尚别设立贸易商行，从而加强双边经济合作。
+
+首相拿督斯里安华说，这些举措将为大马企业创造机会，让它们拓展在塔吉克的业务，发掘当地的经济潜力，尤其是能源、矿产及水资源领域的商机。
+
+他今日与塔吉克总统拉赫蒙召开联合记者会时说，大马也欢迎塔吉克致力于加强两国的贸易、投资及商业合作，包括成立大马与塔吉克联合商业理事会。
+
+“我感受到他进一步加强贸易、投资及商业合作的诚意和坦率，并支持大马与塔吉克联合商业理事会。吁请两国外长尽快建立工作联系。
+
+“作为回应，我们支持塔吉克提出的建议，由大马参与开发其自由经济区内的工业园及贸易物流枢纽，并在杜尚别设立贸易商行。塔吉克在能源、矿产和水资源方面具有很大优势。”
+
+安华指出，两国应以长期建立的外交关系为基础，推动更具体的经济合作，尤其应鼓励私人领域更积极的参与其中，并为两国企业往来提供便利。
+
+此外，安华在面子书贴文说，大马很荣幸接待拉赫蒙到访，这体现两国加强双边关系，以及开拓战略合作新领域的共同决心。
+
+“我们在双边会谈中着重讨论如何扩大贸易、投资、工业发展、伊斯兰金融、数码经济、教育及互联互通领域的合作。”
+
+他说，双方也承诺加强两国机构与商界的合作，尤其是通过大马与塔吉克联合商业理事会提供助力，并确保立即采取具体行动，落实双方达成的各项共识。
+
+他指出，塔吉克在伊斯兰文明史上拥有独特地位，尤其是其丰富的科学与学术遗产，为世界文明增添内涵。
+
+另一方面，安华出席塔吉克-大马商业与投资论坛时表明，大马寻求加强与塔吉克在贸易、投资和旅游领域的关系，并扩大与整个中亚地区的经济往来，包括通过东盟平台深化合作。
+
+他说，两国在今日举行的双边会晤，讨论多个政府间合作领域，并同意由双方外交部长于2027年首季举行会晤，就关键议题展开磋商并作出决定。
+
+他强调，大马商界，包括各全国性和不同族群商会的代表，在加强两国经贸关系方面起到重要作用，部分代表已熟悉塔吉克和其他中亚共和国的情况。
+
+他也指出，大马秉持基于稳定、互信和互相尊重的外交方针，与东西方国家保持建设性关系，有助于加强与美国和中国等经济体的国际经济关系。
+
+此外，安华赞赏拉赫蒙的领导能力和丰富经验，带领塔吉克迈向和平与经济发展，并促进贸易和投资，并向在场的拉赫蒙保证，大马将继续加强与该国的友好关系与合作。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/85f556abc8d9c5232cc68a055e6724e56b37113f30626-medium?w=1200&ssl=1&quality=75"></div>
+
+標籤：安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽、news malaysia
 
 
 ---
@@ -1115,6 +1189,8 @@ Holafly B2B 直销销售负责人 Davide Ilardi 表示：“员工因公出国�
 员工在境外联网，不再意味着财务团队需要面对意外账单，也不意味着出差员工必须受到手机使用限制。对于 3,000 多家企业而言，如今飞机一落地，商务差旅便有可靠的移动数据连接相伴。
 
 本公告所附照片可通过以下链接获取： http://www.globenewswire.com/NewsRoom/AttachmentNg/d354770a-73be-4e46-9f41-59f9e4390a38
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/85f556abc8d9c5232cc68a055e6724e56b37113f30626-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：news malaysia
 
@@ -1164,6 +1240,8 @@ SOURCE: Pacific Union Seychelles Limited
 
 DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/85f556abc8d9c5232cc68a055e6724e56b37113f30626-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：波哥大居民携手为 Ciudad Bolívar 的 200 名儿童带去圣诞欢乐、news malaysia
 
 
@@ -1179,6 +1257,8 @@ YYForce (NASDAQ：YFOR) 完成高管团队组建
 新加坡, Dec 30 (Bernama) -- YYForce Inc. (NASDAQ：YFOR，以下简称“YYForce”或“公司”）是一家业务遍及亚洲和中东地区、AI 赋能的一线劳动力、机器人及设施解决方案提供商，今日宣布在 2027 财年到来之前完成核心高管领导团队组建。随着 Robin Leow 博士、Andrew Davison 与 Ren Diao 博士近期履新，分别出任首席运营官、首席战略官与首席架构官，YYForce 的关键领导岗位均已到位，以执行 2027 年增长计划，并推动公司迈向 2030 年长期愿景。
 
 过去一年，YYForce 系统性地加强了运营、战略、技术、财务和人力资本等领域的管理人才储备，以支持公司从区域领先企业向跨国企业 (MNC) 转型。新组建的高管团队汇聚了企业规模化发展、战略扩张、物理 AI 和云原生架构等领域的专业人才：
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/85f556abc8d9c5232cc68a055e6724e56b37113f30626-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：YYForce (NASDAQ：YFOR) 完成高管团队组建、为 2027 年全球扩张蓄势、news malaysia
 
@@ -1214,6 +1294,8 @@ HKC 是一家显示技术公司，专注于显示器及其他显示产品的研�
 
 SOURCE: HKC Corporation Limited
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/85f556abc8d9c5232cc68a055e6724e56b37113f30626-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：HKC、news malaysia
 
 
@@ -1247,6 +1329,8 @@ PU Prime 成立于 2015 年，是全球领先的金融科技公司，也是值�
 SOURCE: Pacific Union Seychelles Limited
 
 DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/85f556abc8d9c5232cc68a055e6724e56b37113f30626-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”、树立移动交易新标杆、news malaysia
 
@@ -1285,6 +1369,8 @@ YYForce Inc. (NASDAQ: YFOR) 是一家 AI 赋能的劳动力解决方案与综合
 此公告随附的照片可在以下网址查看： https://www.globenewswire.com/NewsRoom/AttachmentNg/b24cf63e-c7e2-45c5-8a42-897775291e33
 
 SOURCE: YYForce Inc.
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/85f556abc8d9c5232cc68a055e6724e56b37113f30626-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：全面加速集团 AI 转型、news malaysia
 
@@ -1339,5 +1425,7 @@ Parabilis Medicines (Nasdaq: PBLS) 是一家临床阶段生物制药公司，致
 投资者联系人 Kristen Kelleher investors@parabilismed.com
 
 SOURCE: Parabilis Medicines, Inc.
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/85f556abc8d9c5232cc68a055e6724e56b37113f30626-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：news malaysia

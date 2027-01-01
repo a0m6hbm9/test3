@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2027-01-01T02:02:28+00:00</updated>
+  <updated>2027-01-01T03:00:51+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,33 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/woman-faces-court-accused-of-defrauding-man-of-million-dollars/107548644</id>
+    <title>Woman accused of defrauding man of $1.1m over six years</title>
+    <updated>2027-01-01T03:00:51+00:00</updated>
+    <author>
+      <name>Lauren Pezet</name>
+    </author>
+    <content type="html"><![CDATA[<p>Police allege the pair had known each other for nearly 35 years, and that the woman had offered to help the man with his bills.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/woman-faces-court-accused-of-defrauding-man-of-million-dollars/107548644"/>
+    <summary>Police allege the pair had known each other for nearly 35 years, and that the woman had offered to help the man with his bills.</summary>
+    <category term="Courts"/>
+    <category term="Scams and Fraud"/>
+    <published>2027-01-01T03:00:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/first-baby-of-new-year-canberra-born-just-after-midnight-2027/107549344</id>
+    <title>Nazareth is Canberra's first baby of 2027</title>
+    <updated>2027-01-01T02:35:58+00:00</updated>
+    <content type="html"><![CDATA[<p>Canberra's first baby of 2027 was born just after midnight and was named after the Biblical city of Nazareth.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/first-baby-of-new-year-canberra-born-just-after-midnight-2027/107549344"/>
+    <summary>Canberra's first baby of 2027 was born just after midnight and was named after the Biblical city of Nazareth.</summary>
+    <category term="New Year"/>
+    <category term="Babies"/>
+    <published>2027-01-01T02:35:58+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/motorcyclist-allegedly-passes-police-car-at-double-speed-limit/107549612</id>
     <title>'Bloody idiot' motorcyclist allegedly overtakes police at double the speed limit</title>
@@ -88,7 +115,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/thommos-community-garden-helps-foodbank/107529924</id>
-    <title>Community garden digs deep to ease cost-of-living pressures</title>
+    <title>Volunteers love helping others as community garden produces $75k of food</title>
     <updated>2027-01-01T00:01:53+00:00</updated>
     <author>
       <name>Jacqueline Lynch</name>
@@ -104,7 +131,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/nt-cabinet-records-1996-clp-mandatory-sentencing/107547134</id>
-    <title>1996 cabinet records show NT grappling with same issues as today</title>
+    <title>Unsealed cabinet records show key NT issues from 30 years ago remain today</title>
     <updated>2026-12-31T23:18:27+00:00</updated>
     <author>
       <name>Jack Hislop</name>
@@ -351,35 +378,5 @@
     <category term="New Year"/>
     <category term="Crime"/>
     <published>2026-12-31T20:08:34+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/podcast-helps-young-indigenous-kids-find-their-voice/107509886</id>
-    <title>The youth podcast where interviewees range from sports stars to police</title>
-    <updated>2026-12-31T20:01:49+00:00</updated>
-    <author>
-      <name>Ben Clifford</name>
-    </author>
-    <content type="html"><![CDATA[<p>In a small studio north of Newcastle, young Aboriginal podcasters get to question everyone from sports stars to police officers.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/podcast-helps-young-indigenous-kids-find-their-voice/107509886"/>
-    <summary>In a small studio north of Newcastle, young Aboriginal podcasters get to question everyone from sports stars to police officers.</summary>
-    <category term="Indigenous Australians"/>
-    <category term="Young People"/>
-    <category term="Regional Communities"/>
-    <category term="Broadcasting"/>
-    <published>2026-12-31T20:01:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/bbl-adelaide-strikers-melbourne-stars-ben-stokes-new-years-eve/107549078</id>
-    <title>Stokes shines as Strikers smash Stars to claim BBL's top spot</title>
-    <updated>2026-12-31T19:50:41+00:00</updated>
-    <content type="html"><![CDATA[<p>Ben Stokes's all-round genius lifts the Strikers to a 64-run trouncing of the Stars in front of a bumper crowd in Adelaide.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/bbl-adelaide-strikers-melbourne-stars-ben-stokes-new-years-eve/107549078"/>
-    <summary>Ben Stokes's all-round genius lifts the Strikers to a 64-run trouncing of the Stars in front of a bumper crowd in Adelaide.</summary>
-    <category term="Twenty20"/>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-31T19:50:41+00:00</published>
   </entry>
 </feed>

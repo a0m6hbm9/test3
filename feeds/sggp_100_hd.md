@@ -310,6 +310,98 @@
 
 
 ---
+### 5000架无人机点亮中国香港夜空 展现“中华文化瑰宝”
+
+*2027-01-01 09:50｜李志华*
+
+12月30日晚，中国香港红磡新海滨上空上演的5000架无人机汇演点亮维多利亚港夜空。
+
+標籤：中国、香港、红磡、无人机汇演、维多利亚港、视觉盛宴
+
+
+---
+### 喜迎2027新年
+
+*2027-01-01 09:49｜小新－黄朝－阮享－顺安*
+
+从12月31日晚上7时30分起，"Tiger Remix 2027—City of Dreams"大型音乐会在阮惠步行街（胡志明市西贡坊）热烈举行，带来精彩纷呈、活力四射的表演节目。该音乐晚会拉开了市中心区系列迎新年活动的序幕。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/1-2143.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>"Tiger Remix 2027—City of Dreams"大型音乐会开幕。图：黄朝</em></p>
+
+"Tiger Remix 2027—City of Dreams"大型音乐会免费开放，迎来数万名市民和国内外游客。活动是全国规模较大的迎新年直播点之一，由越南电视台（VTV）现场直播。
+
+音乐会结束后，2027年1月1日零时至零时15分，胡志明市在8个地点举行艺术烟花表演。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/2-1634.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>ron-rang-chao-nam-moi-2027</em></p>
+
+﻿The Flob乐队演出。图：黄朝
+
+2026年12月31日和2027年1月1日两晚，胡志明市人委会办事处、Rex酒店和市立大戏院临街门面举行艺术灯光和3D图像投影表演。市中心区多条街道也装饰了艺术灯饰，喜迎新年。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/3-3724.jpg?w=1200&ssl=1&quality=75"></div>
+
+众多观众兴致勃勃地欣赏“Tiger Remix 2027 - City of Dreams” 大型音乐会。图：黄朝
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/4-1410.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>4.ron-rang-chao-nam-moi-2027</em></p>
+
+﻿民众聚集在胡志明市人委会办事处前游玩。图：黄朝
+
+同在12月31日晚上，在辞别2026年、迎接2027年之际，胡志明市美术协会举行第22届"仁爱"展览，展出223位作者的278幅绘画及陶瓷作品。售画所得将用于帮助年长、患病和贫困的会员，作为新春时节一份有意义的礼物。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/5-2795.jpg?w=1200&ssl=1&quality=75"></div>
+
+﻿第22届“仁爱”展览。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/6-6523.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>6.weron-rang-chao-nam-moi-2027bp</em></p>
+
+﻿"Ha Noi Countdown 2027"迎新年庆典于2026年12月31日20时开始。
+
+* 2027年1月1日零时整，河内还剑湖上空绽放五彩缤纷的烟花，标志着新旧年交替进入2027年的时刻。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/7-1550.jpg?w=1200&ssl=1&quality=75"></div>
+
+﻿2027年1月1日零时整，还剑湖上空烟花璀璨绽放。图：顺安
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/8-2800.jpg?w=1200&ssl=1&quality=75"></div>
+
+﻿还剑湖燃放1148枚高空烟花弹和60组低空烟花，持续15分钟。图：顺安
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/9-8400.jpg?w=1200&ssl=1&quality=75"></div>
+
+此外，河内还设有4个烟花燃放点，包括西湖、美亭F1赛车场、文馆湖及Mailand Hanoi City都市区，供民众观赏。图：顺安
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/10-4741.jpg?w=1200&ssl=1&quality=75"></div>
+
+﻿西湖上空高空与低空烟花交相辉映。
+
+標籤：迎接新年、大型音乐会、Tiger Remix、艺术烟花、灯光艺术、3D图像投影、美术协会、仁爱展览、绘画作品
+
+
+---
+### 《西贡解放报》在数字平台推出“胡志明文化空间”专栏
+
+*2027-01-01 09:39｜《西贡解放报》*
+
+为落实党中央政治局2026年7月13日颁布关于“在新发展阶段加强学习、效法胡志明思想、道德与作风” 的第07号《指示》，以及胡志明市市委常务处2026年8月22日颁布关于在新发展阶段继续建设并有效发挥胡志明文化空间作用的第21号《指示》，重点从追求数量转向注重实效、深化内涵和应用数字化转型，《西贡解放报》推出数据新闻项目，助力胡伯伯的遗产与思想更加贴近国内外公众。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_01/khong-gian-van-hoa-hcm-2562.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>《西贡解放报》在数字平台推出“胡志明文化空间”专栏</em></p>
+
+2027年1月1日，《西贡解放报》在《西贡解放报》电子版推出“胡志明文化空间”专栏，网址： https://www.sggp.org.vn/khong-gian-van-hoa-hcm
+
+“胡志明文化空间”不仅是一个普通的信息专栏，更定位为一项大型数据新闻项目，旨在保存并系统性整理相关文献、图片、音频、作品及新闻报道，尤其是《西贡解放报》刊登过的有关胡志明主席的资料与文章。所有数据均取自官方来源，其中包括《西贡解放报》丰富且独具特色的资料，并将定期更新。
+
+依托数字基础设施，该项目将进一步扩大传播范围。偏远地区读者、海外侨胞及国际友人均可便捷地了解胡志明主席的生平、事业与思想。对于干部、党员、武装力量、青年、共青团员及新闻工作者而言，这是开展政治活动、传统教育，以及推动学习和效法胡志明主席思想落到实处的直观资料来源。
+
+该专题页面设于“政治”栏目下的“胡志明文化空间”，并科学设置4个子栏目，根据内容及呈现方式进行分层编排。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_01/khong-gian-van-hoa-hcm-1-6839.jpg?w=1200&ssl=1&quality=75"></div>
+
+值此2027年新年伊始之际，《西贡解放报》电子版推出的“胡志明文化空间”，期待成为数字时代全国读者可信赖、内容丰富且生动的知识交流平台。
+
+標籤：西贡解放报、胡志明文化空间、胡志明思想、胡志明主席、胡伯伯、第07号指示、第21号指示、数据新闻
+
+
+---
 ### 特朗普任命环保署署长兼任美常驻联合国代理代表
 
 *2027-01-01 09:15*
@@ -328,7 +420,7 @@
 
 2027年1月1日零时整，胡志明市居民、30岁的阮琼英通过自然分娩迎来首个孩子——一名体重3.8公斤的男婴，成为慈裕医院2027年首位新生儿。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_01%2Fcong-dan-nhi-2027-4679.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_01/cong-dan-nhi-2027-4679.jpg?w=1200&ssl=1&quality=75"></div>
 
 2027年伊始在慈裕医院通过剖腹产出生的婴儿。（图：成安）
 
@@ -340,7 +432,7 @@
 
 在雄王医院，值班组组长黄氏清草医生表示，新年伊始的第一时间，医院迎来了4名新生儿。其中最早出生的是孕妇H.T.C.T.的孩子，于2027年1月1日零时整通过自然分娩出生。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_01%2Fcong-dan-nhi-2027-1-5896.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_01/cong-dan-nhi-2027-1-5896.jpg?w=1200&ssl=1&quality=75"></div>
 
 慈裕医院副院长、二级专科医生范清海与医疗团队向陈氏美玲一家赠送礼物。（图：成安）
 
@@ -354,7 +446,7 @@
 
 据南部气象水文台消息，1月1日上午，新年首日，南部地区及胡志明市普遍少雨、天气晴朗，有地方出现高温天气。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fimg-5408-8837jpeg-3072.jpg&q=75"></div><p align="center"><em>12月31日晚上，市民在胡志明市中心区游玩，等待迎接2027年新年。图：黄朝</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/img-5408-8837jpeg-3072.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月31日晚上，市民在胡志明市中心区游玩，等待迎接2027年新年。图：黄朝</em></p>
 
 最高气温约为32至35摄氏度，局部地区超过35摄氏度。傍晚和夜间无雨。
 
@@ -380,31 +472,31 @@
 
 12月31日晚上，“Coastal Countdown——唤醒黎明浪潮” 迎接新年艺术节目在三胜塔广场（胡志明市头顿坊）举行，在海边为观众献上音乐、灯光和烟花盛宴。活动为市民和游客打造迎接新年的相聚之地，也传递胡志明市充满活力、现代化、迈向广阔海洋的信息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F1-3472.jpg&q=75"></div><p align="center"><em>“唤醒黎明浪潮”节目中的一项演出。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/1-3472.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“唤醒黎明浪潮”节目中的一项演出。</em></p>
 
 出席活动有党中央委员、胡志明市市委副书记、市越南祖国阵线委员会主席阮福禄，胡志明市市委副书记邓明通，以及众多国内外居民和游客。
 
 夜幕初降，节日气氛便已弥漫整个三胜塔广场。三层舞台配备现代化的LED屏幕、音响和灯光系统，在面朝大海的广场上营造规模宏大的演出空间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F2-6919.jpg&q=75"></div><p align="center"><em>chuong-trinh-quy-tu-nhieu-nghe-si-noi-tieng</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/2-6919.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chuong-trinh-quy-tu-nhieu-nghe-si-noi-tieng</em></p>
 
 ﻿节目汇聚了众多知名艺人。
 
 开场亮点是文艺节目《唤醒黎明浪潮》，重现从胡志明市中心区前往头顿海滨地区的旅程。通过音乐、舞蹈与舞台技术相结合的表演形式，生动展现了苏醒的大海、涌动的海浪以及冉冉升起的太阳。“浪友” 形象—青春、活力、热爱探索精神的象征，引领观众踏上贯穿整场晚会的艺术行程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F3-8003.jpg&q=75"></div><p align="center"><em>cac-ban-tre-tham-gia-chuong-trinh</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/3-8003.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>cac-ban-tre-tham-gia-chuong-trinh</em></p>
 
 ﻿年轻人参加节目。
 
 音乐之夜以“唤醒”（Awakening）、“享受”（Riding）和“闪耀”（Shining）三个章节为贯穿主题，汇聚了众多深受年轻人喜爱的艺人和乐队。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F4-7597.jpg&q=75"></div><p align="center"><em>hon-40000-nguoi-dan-dia-phuong-va-du-khach-da-hoa-cung-khong-khi-soi-dong-cua-chuong-trinh-chao-don-nam-moi</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/4-7597.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>hon-40000-nguoi-dan-dia-phuong-va-du-khach-da-hoa-cung-khong-khi-soi-dong-cua-chuong-trinh-chao-don-nam-moi</em></p>
 
 ﻿超过4万名当地居民和游客共同融入迎接新年的热烈氛围。
 
 特别是，备受期待的新旧年交替时刻，有集体倒数和持续15分钟的艺术烟花表演，从2027年1月1日0时开始。数万名观众一同望向舞台，寄托对新年顺遂成功、开启更多美好新篇的期盼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F5-7539.jpg&q=75"></div><p align="center"><em>phao-hoa-ruc-ro-tren-bien-vung-tauCho đến nay, cuộc hội thoại này có hữu ích với bạn không?</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/5-7539.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>phao-hoa-ruc-ro-tren-bien-vung-tauCho đến nay, cuộc hội thoại này có hữu ích với bạn không?</em></p>
 
 ﻿头顿海滨烟花绚丽夺目。
 
@@ -426,7 +518,7 @@
 
 在北部地区，国家气象水文预报中心表示，冷空气已逼近北部边境，预计从12月31日晚上开始产生影响，并从1月2日起进一步增强。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2F1kb5r6rrd-8s14a0-6814jpeg-8512.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_31/1kb5r6rrd-8s14a0-6814jpeg-8512.jpg?w=1200&ssl=1&quality=75"></div>
 
 2026年最后一天，河内街头无雨，天气寒冷。图：福厚
 
@@ -435,94 +527,6 @@
 自1月1日起，清化省至顺化市区域有雨或阵雨。从1月2日傍晚至1月3日，广治省至岘港市以及广义省东面区域出现降雨和中雨，局部地区有大雨。
 
 標籤：南部气象水文台、气温、冷空气、南部东区、河内、国家气象水文预报中心、小雨、阵雨、降雨
-
-
----
-### 风牙-格邦入选2027年全球十大探险旅游目的地
-
-*2026-12-31 22:03*
-
-据越通社报道，12月31日，广治省风牙-格邦国家公园管委会领导代表表示，美国《福布斯》（Forbes）杂志日前刊登了由旅游公司PlanetaEXO评选的“2027年全球十大探险旅游目的地”榜单。在这份榜单中，风牙-格邦国家公园位列第10名，也是越南唯一入选的代表。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2Fpotal-unesco-vinh-danh-phong-nha-ke-bang-la-khu-du-tru-sinh-quyen-the-gioi-8808987-5552.jpeg&q=75"></div><p align="center"><em>韩松洞探险行程要求游客穿越丛林、涉过溪流，并在洞穴内部进行探索和露营。每年仅限约1000名游客参与这一行程。</em></p>
-
-该榜单基于对约5.85万篇评论、文章、视频及访谈的研究编制而成，涵盖20多种语言，并有来自61个国家的661名旅游内容创作者、旅行社及记者参与提供信息支持。
-
-在介绍风牙-格邦国家公园时，《福布斯》杂志特别强调了韩松洞（Sơn Đoòng）的独特魅力，包括其地下暗河系统、巨大的钟乳石柱以及洞内自然形成的原始森林。在地质、地貌、自然景观及独特生态系统方面的非凡价值，使其对热衷于探索、体验和探险旅游的游客产生了强大吸引力。
-
-韩松洞探险行程要求游客穿越丛林、涉过溪流，并在洞穴内部进行探索和露营。每年仅限约1000名游客参与这一行程。据《福布斯》杂志发布的信息，韩松洞探险游的价格为每人3000美元，且2027年和2028年两年间的名额均已订满。
-
-除了韩松洞之外，《福布斯》杂志还介绍了风牙-格邦国家公园内其他独特洞穴系统的探索行程，如巴洞（Hang Ba）、奥维尔洞（Hang Over）和皮格米洞（Hang Pygmy）。游客体验风牙-格邦探险旅游产品的最佳推荐时间为每年的2月至8月。
-
-位居榜单首位的是卢旺达和乌干达的森林地区。随后的名次依次归属巴西、阿曼、印度尼西亚、美国、新西兰、约旦和厄瓜多尔的旅游目的地。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2Fheaven-cave-9045.jpeg&q=75"></div>
-
-风牙-格邦的天堂洞。
-
-风牙-格邦国家公园是获联合国教科文组织（UNESCO）认定的世界自然遗产，在地质、地貌、生物多样性及生态系统方面具有突出价值。2026年，风牙-格邦国家公园继续在世界旅游奖（WTA）评选中荣膺“亚洲领先国家公园”和“越南领先自然目的地”称号。
-
-2026年，广治省全省预计接待游客1061万人次，较2025年增长10.52%，完成年度计划的100.47%。其中，国内游客预计达1009.2万人次，国际游客达51.8万人次，同比增长15.11%。旅游总收入预计达12.21万亿元，增长10.52%。仅风牙-格邦国家公园各景区景点就接待游客近104万人次，实现营收约3800亿元。
-
-风牙-格邦持续获得国际权威机构和媒体的推荐，有助于提升广治省的旅游地位、推广旅游品牌、拓展国际客源市场，为发展高质量旅游产品创造动力，同时保护和弘扬世界自然遗产价值。
-
-2027年，广治省将承办主题为“广治——璀璨奇观之境，神圣火土之乡”的国家旅游年。当地提出接待游客1200万至1350万人次的目标，其中包括国际游客100万至120万人次，旅游总收入达15.6万亿至17.5万亿元。自然探索、洞穴及探险旅游将继续被确定为主力产品集群之一，助力旅游业成为该省的支柱经济产业。
-
-標籤：风牙-格邦国家公园、原始森林、洞穴系统、世界自然遗产、联合国教科文组织、世界旅游奖、国际游客、韩松洞（Sơn Đoòng）、巴洞（Hang Ba）、奥维尔洞（Hang Over）
-
-
----
-### 2027年元旦：文化、艺术与旅游系列活动精彩纷呈
-
-*2026-12-31 21:07｜小新－诗红*
-
-胡志明市正为迎接2027年元旦的一系列文化、艺术和旅游活动做好准备。在关照民众精神生活的同时，这些活动也有助于推广文化特色，推动年初旅游业及服务活动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2Fdukhach-6117jpg-9151.jpg&q=75"></div><p align="center"><em>2026年年底，游客乘坐双层巴士游览胡志明市。图：黄朝</em></p>
-
-今年，胡志明市主要的跨年倒计时（Countdown）活动首次在海滨地区举行。据此，名为《Coastal Countdown——唤醒黎明浪潮》的艺术节目将于12月31日晚上在胡志明市头顿坊三胜广场举行。预计活动将吸引约4万名观众，现场设置一座三层海滨舞台，带来超过4小时的音乐演出以及15分钟的烟花表演等。
-
-胡志明市艺术中心主任黎鸿山表示：“该活动将有助于发挥海岸带优势和海洋文化特色，将文化、艺术和旅游与胡志明市整体发展空间相连接。组委会希望前来参加音乐盛会的游客能够延长停留时间，迎接日出，探索海滨地区的生活节奏。”
-
-“Coastal Countdown——晨光掀浪”包括三个篇章：《唤醒》、《享受》和《绽放》，届时将有多位年轻艺人参与演出，包括阮雄、刘贤贞、曾维新、HURRYKNG、JAYKII、高伯兴、尹孝、美美等。
-
-与此同时，在胡志明市西贡坊阮惠步行街，将举行以《Tiger Remix 2027——梦想之城》为主题的新年音乐盛会，众多年轻艺人将登台演出。2026年12月31日和2027年1月1日两个晚上，胡志明市人委会办事处、Rex酒店和市立大戏院的临街门面将上演艺术灯光秀和3D图像投影。
-
-另外，12月31日晚上，新城市中心公园（胡志明市平阳坊）也将举行迎新年特别艺术节目，多位不同年代的艺人将参加演出。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2Fdukhachtetduonglich-6109jpg-2560.jpg&q=75"></div>
-
-外国游客在元旦期间来到胡志明市。图：黄潮
-
-2027年元旦跨年夜将以胡志明市烟花表演落下帷幕。烟花将于2027年1月1日零时准时燃放，持续15分钟。其中，4个高空烟花燃放点分别位于西贡河隧道入口区域、新城市中心公园、三胜广场和古芝地道。4个低空烟花燃放点分别位于平泰坊莲潭文化公园、西贡坊Saigon Marina IFC 大厦、芽皮乡金龙别墅区以及濠庄乡The Grand 濠庄度假区。
-
-据各旅行单位消息，由于今年元旦假期较短，加之机票价格处于高位，许多民众选择在胡志明市及周边地区游玩，既节省开支、时间灵活，又能减少长途出行带来的疲劳。
-
-据西贡旅游公司（Saigontourist）、滨城旅游公司（BenThanh Tourist）、越南旅游公司（Vietravel）等旅游企业反映，此时段的旅程购买力相当稳定，其中近途线路受到游客青睐。多家单位经陆路前往九龙江平原、头顿海滨、西宁等地的短途旅程已经满额。
-
-在市区及周边地区，各传统旅游区也已做好迎客准备。前往仙泉文化旅游区（胡志明市曾仁坊）的游客，可乘坐滨城—仙泉地铁直达景区门口，无须担心堵车。景区将举办多场音乐节目、DJ水上音乐秀、艺术杂技和火舞杂技表演，并提供新年游玩套餐和抽奖活动。
-
-同样，莲潭水上公园也将在此次假期推出为期3天的系列音乐、杂技和综艺表演。特别是，该单位还推出可同时游览莲潭水上公园和莲潭文化公的套票。位于胡志明市富安坊的大南旅游区则继续在整个3天假期内实行免门票政策，并推出多项精彩娱乐活动。
-
-除了市中心各地区的大型活动之外，为服务郊区民众的精神生活，胡志明市还将在郊区各乡、坊组织多场流动文艺演出，地点包括油汀、平基、隆平、平庆、福门、芹耶和滨桔等地。
-
-此外，共青团胡志明市市委还与胡志明市出口加工区与工业区管委会配合，于2026年12月31日和2027年1月1日两晚，在青年文化宫、各所大学、高等院校、专业中专学校、宿舍、出口加工区及工业园区等地，为青年和工人举办文化、体育活动。
-
-標籤：2027年元旦、跨年倒计时、Coastal Countdown、三胜广场、阮惠步行街、烟花表演、旅游企业、近途线路、仙泉文化旅游区、莲潭水上公园
-
-
----
-### 越南领导人就古巴革命胜利66周年向古巴领导人致贺电
-
-*2026-12-31 21:02*
-
-据越通社报道，值此古巴革命胜利68周年（1959.1.1—2027.1.1）之际，2026年12月31日，党中央总书记、国家主席苏林向古巴共产党中央委员会第一书记、古巴共和国国家主席米格尔·迪亚斯-卡内尔·贝穆德斯致贺电。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2027%2Frgshuo%2F2026_12_30%2F1000075613-340.jpg&q=75"></div><p align="center"><em>党中央总书记、国家主席苏林和2027—2030年任期的越南驻外大使和首席代表合影。图自越通社</em></p>
-
-苏林总书记、国家主席向2027—2030年任期越南驻外大使和首席代表颁发任命书
-
-標籤：越南、古巴、古巴共产党、米格尔·迪亚斯-卡内尔·贝穆德斯、黎明兴、曼努埃尔·马雷罗·克鲁斯、陈青敏、全国人民政权代表大会、埃斯特万·拉索·埃尔南德斯、黎怀忠
 
 
 ---
@@ -728,6 +732,94 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 
 ---
+### 风牙-格邦入选2027年全球十大探险旅游目的地
+
+*2026-12-31 22:03*
+
+据越通社报道，12月31日，广治省风牙-格邦国家公园管委会领导代表表示，美国《福布斯》（Forbes）杂志日前刊登了由旅游公司PlanetaEXO评选的“2027年全球十大探险旅游目的地”榜单。在这份榜单中，风牙-格邦国家公园位列第10名，也是越南唯一入选的代表。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2Fpotal-unesco-vinh-danh-phong-nha-ke-bang-la-khu-du-tru-sinh-quyen-the-gioi-8808987-5552.jpeg&q=75"></div><p align="center"><em>韩松洞探险行程要求游客穿越丛林、涉过溪流，并在洞穴内部进行探索和露营。每年仅限约1000名游客参与这一行程。</em></p>
+
+该榜单基于对约5.85万篇评论、文章、视频及访谈的研究编制而成，涵盖20多种语言，并有来自61个国家的661名旅游内容创作者、旅行社及记者参与提供信息支持。
+
+在介绍风牙-格邦国家公园时，《福布斯》杂志特别强调了韩松洞（Sơn Đoòng）的独特魅力，包括其地下暗河系统、巨大的钟乳石柱以及洞内自然形成的原始森林。在地质、地貌、自然景观及独特生态系统方面的非凡价值，使其对热衷于探索、体验和探险旅游的游客产生了强大吸引力。
+
+韩松洞探险行程要求游客穿越丛林、涉过溪流，并在洞穴内部进行探索和露营。每年仅限约1000名游客参与这一行程。据《福布斯》杂志发布的信息，韩松洞探险游的价格为每人3000美元，且2027年和2028年两年间的名额均已订满。
+
+除了韩松洞之外，《福布斯》杂志还介绍了风牙-格邦国家公园内其他独特洞穴系统的探索行程，如巴洞（Hang Ba）、奥维尔洞（Hang Over）和皮格米洞（Hang Pygmy）。游客体验风牙-格邦探险旅游产品的最佳推荐时间为每年的2月至8月。
+
+位居榜单首位的是卢旺达和乌干达的森林地区。随后的名次依次归属巴西、阿曼、印度尼西亚、美国、新西兰、约旦和厄瓜多尔的旅游目的地。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2Fheaven-cave-9045.jpeg&q=75"></div>
+
+风牙-格邦的天堂洞。
+
+风牙-格邦国家公园是获联合国教科文组织（UNESCO）认定的世界自然遗产，在地质、地貌、生物多样性及生态系统方面具有突出价值。2026年，风牙-格邦国家公园继续在世界旅游奖（WTA）评选中荣膺“亚洲领先国家公园”和“越南领先自然目的地”称号。
+
+2026年，广治省全省预计接待游客1061万人次，较2025年增长10.52%，完成年度计划的100.47%。其中，国内游客预计达1009.2万人次，国际游客达51.8万人次，同比增长15.11%。旅游总收入预计达12.21万亿元，增长10.52%。仅风牙-格邦国家公园各景区景点就接待游客近104万人次，实现营收约3800亿元。
+
+风牙-格邦持续获得国际权威机构和媒体的推荐，有助于提升广治省的旅游地位、推广旅游品牌、拓展国际客源市场，为发展高质量旅游产品创造动力，同时保护和弘扬世界自然遗产价值。
+
+2027年，广治省将承办主题为“广治——璀璨奇观之境，神圣火土之乡”的国家旅游年。当地提出接待游客1200万至1350万人次的目标，其中包括国际游客100万至120万人次，旅游总收入达15.6万亿至17.5万亿元。自然探索、洞穴及探险旅游将继续被确定为主力产品集群之一，助力旅游业成为该省的支柱经济产业。
+
+標籤：风牙-格邦国家公园、原始森林、洞穴系统、世界自然遗产、联合国教科文组织、世界旅游奖、国际游客、韩松洞（Sơn Đoòng）、巴洞（Hang Ba）、奥维尔洞（Hang Over）
+
+
+---
+### 2027年元旦：文化、艺术与旅游系列活动精彩纷呈
+
+*2026-12-31 21:07｜小新－诗红*
+
+胡志明市正为迎接2027年元旦的一系列文化、艺术和旅游活动做好准备。在关照民众精神生活的同时，这些活动也有助于推广文化特色，推动年初旅游业及服务活动。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2Fdukhach-6117jpg-9151.jpg&q=75"></div><p align="center"><em>2026年年底，游客乘坐双层巴士游览胡志明市。图：黄朝</em></p>
+
+今年，胡志明市主要的跨年倒计时（Countdown）活动首次在海滨地区举行。据此，名为《Coastal Countdown——唤醒黎明浪潮》的艺术节目将于12月31日晚上在胡志明市头顿坊三胜广场举行。预计活动将吸引约4万名观众，现场设置一座三层海滨舞台，带来超过4小时的音乐演出以及15分钟的烟花表演等。
+
+胡志明市艺术中心主任黎鸿山表示：“该活动将有助于发挥海岸带优势和海洋文化特色，将文化、艺术和旅游与胡志明市整体发展空间相连接。组委会希望前来参加音乐盛会的游客能够延长停留时间，迎接日出，探索海滨地区的生活节奏。”
+
+“Coastal Countdown——晨光掀浪”包括三个篇章：《唤醒》、《享受》和《绽放》，届时将有多位年轻艺人参与演出，包括阮雄、刘贤贞、曾维新、HURRYKNG、JAYKII、高伯兴、尹孝、美美等。
+
+与此同时，在胡志明市西贡坊阮惠步行街，将举行以《Tiger Remix 2027——梦想之城》为主题的新年音乐盛会，众多年轻艺人将登台演出。2026年12月31日和2027年1月1日两个晚上，胡志明市人委会办事处、Rex酒店和市立大戏院的临街门面将上演艺术灯光秀和3D图像投影。
+
+另外，12月31日晚上，新城市中心公园（胡志明市平阳坊）也将举行迎新年特别艺术节目，多位不同年代的艺人将参加演出。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2Fdukhachtetduonglich-6109jpg-2560.jpg&q=75"></div>
+
+外国游客在元旦期间来到胡志明市。图：黄潮
+
+2027年元旦跨年夜将以胡志明市烟花表演落下帷幕。烟花将于2027年1月1日零时准时燃放，持续15分钟。其中，4个高空烟花燃放点分别位于西贡河隧道入口区域、新城市中心公园、三胜广场和古芝地道。4个低空烟花燃放点分别位于平泰坊莲潭文化公园、西贡坊Saigon Marina IFC 大厦、芽皮乡金龙别墅区以及濠庄乡The Grand 濠庄度假区。
+
+据各旅行单位消息，由于今年元旦假期较短，加之机票价格处于高位，许多民众选择在胡志明市及周边地区游玩，既节省开支、时间灵活，又能减少长途出行带来的疲劳。
+
+据西贡旅游公司（Saigontourist）、滨城旅游公司（BenThanh Tourist）、越南旅游公司（Vietravel）等旅游企业反映，此时段的旅程购买力相当稳定，其中近途线路受到游客青睐。多家单位经陆路前往九龙江平原、头顿海滨、西宁等地的短途旅程已经满额。
+
+在市区及周边地区，各传统旅游区也已做好迎客准备。前往仙泉文化旅游区（胡志明市曾仁坊）的游客，可乘坐滨城—仙泉地铁直达景区门口，无须担心堵车。景区将举办多场音乐节目、DJ水上音乐秀、艺术杂技和火舞杂技表演，并提供新年游玩套餐和抽奖活动。
+
+同样，莲潭水上公园也将在此次假期推出为期3天的系列音乐、杂技和综艺表演。特别是，该单位还推出可同时游览莲潭水上公园和莲潭文化公的套票。位于胡志明市富安坊的大南旅游区则继续在整个3天假期内实行免门票政策，并推出多项精彩娱乐活动。
+
+除了市中心各地区的大型活动之外，为服务郊区民众的精神生活，胡志明市还将在郊区各乡、坊组织多场流动文艺演出，地点包括油汀、平基、隆平、平庆、福门、芹耶和滨桔等地。
+
+此外，共青团胡志明市市委还与胡志明市出口加工区与工业区管委会配合，于2026年12月31日和2027年1月1日两晚，在青年文化宫、各所大学、高等院校、专业中专学校、宿舍、出口加工区及工业园区等地，为青年和工人举办文化、体育活动。
+
+標籤：2027年元旦、跨年倒计时、Coastal Countdown、三胜广场、阮惠步行街、烟花表演、旅游企业、近途线路、仙泉文化旅游区、莲潭水上公园
+
+
+---
+### 越南领导人就古巴革命胜利66周年向古巴领导人致贺电
+
+*2026-12-31 21:02*
+
+据越通社报道，值此古巴革命胜利68周年（1959.1.1—2027.1.1）之际，2026年12月31日，党中央总书记、国家主席苏林向古巴共产党中央委员会第一书记、古巴共和国国家主席米格尔·迪亚斯-卡内尔·贝穆德斯致贺电。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2027%2Frgshuo%2F2026_12_30%2F1000075613-340.jpg&q=75"></div><p align="center"><em>党中央总书记、国家主席苏林和2027—2030年任期的越南驻外大使和首席代表合影。图自越通社</em></p>
+
+苏林总书记、国家主席向2027—2030年任期越南驻外大使和首席代表颁发任命书
+
+標籤：越南、古巴、古巴共产党、米格尔·迪亚斯-卡内尔·贝穆德斯、黎明兴、曼努埃尔·马雷罗·克鲁斯、陈青敏、全国人民政权代表大会、埃斯特万·拉索·埃尔南德斯、黎怀忠
+
+
+---
 ### 美国正式退出联合国教科文组织，留下逾7.57亿美元欠款
 
 *2026-12-31 20:56｜武黄/《新闻与民族报》*
@@ -764,7 +856,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 截至2026年最后一个工作日，胡志明市财政预算收入突破1000万亿元大关，约占全国财政预算总收入的三分之一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fyqdxlbjwq%2F2026_12_31%2F4-5791-7344.jpg&q=75"></div><p align="center"><em>2026年胡志明市经济增长创纪录</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/yqdxlbjwq/2026_12_31/4-5791-7344.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年胡志明市经济增长创纪录</em></p>
 
 12月31日下午，胡志明市举行2026年国家财政预算收支结果报告宣传会议。党中央政治局委员、胡志明市市委书记陈留光，党中央委员、胡志明市市委副书记、市人委会主席黎国峰出席会议。
 
@@ -772,7 +864,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 在今年各项财政预算收入中，国内收入近729万6000亿元，超出中央下达预算24.2%，较2025年同期增长26.9%，占该市财政预算总收入的72.9%，占全国国内收入的27.3%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2F2-7943.jpg&q=75"></div><p align="center"><em>giam-doc-so-tai-chinh-tphcm-hoang-vu-thanh-bao-cao-tai-hoi-nghi</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_31/2-7943.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>giam-doc-so-tai-chinh-tphcm-hoang-vu-thanh-bao-cao-tai-hoi-nghi</em></p>
 
 胡志明市财政厅厅长黄武盛在会上汇报。图：黄雄
 
@@ -786,7 +878,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 胡志明市财政厅厅长强调："在认真落实中央、政府和财政部指导意见后，收入预算的完成结果彰显了胡志明市的火车头角色。"同时肯定，2027年，政府下达给胡志明市的财政收入预算为1046万亿元。本市决心按照市委书记和市人委会主席的指导，力争达到1100万亿元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2F3-748.jpg&q=75"></div><p align="center"><em>trao-bang-khen-tang-cac-tap-the</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_31/3-748.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>trao-bang-khen-tang-cac-tap-the</em></p>
 
 胡志明市市委书记陈留光向在2026年国家财政预算收缴指导和管理工作取得出色成绩的集体颁发奖状。图：黄雄
 
@@ -796,7 +888,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 黎国峰主席代表市领导感谢各地方、各单位同心协力，努力度过两级地方政府模式运行初期的困难，并感谢企业界努力保持增长，为本市发展作出积极贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fyqdxlbjwq%2F2026_12_31%2F1-6517-2286.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/yqdxlbjwq/2026_12_31/1-6517-2286.jpg?w=1200&ssl=1&quality=75"></div>
 
 胡志明市人委会主席黎国峰在会议上发表讲话。图：黄雄
 
@@ -816,7 +908,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 *2026-12-31 20:36*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2026_12_31%2Fimg-9923-9575.jpeg&q=75"></div><p align="center"><em>武胡大使向2026年作出积极贡献的咨询员颁发奖状予以表彰。图：越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2026_12_31/img-9923-9575.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>武胡大使向2026年作出积极贡献的咨询员颁发奖状予以表彰。图：越通社</em></p>
 
 据越通社报道，12月30日，越南驻韩国大使馆联合越南驻韩国劳动管理委员会和EPS劳务管理办公室举办2026年咨询员及社区代表研讨会，旨在加强各方沟通协作，分享基层工作经验，解决实际困难，提升对在韩越南劳动者的服务和权益保障水平。
 
@@ -864,59 +956,13 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 
 ---
-### 胡志明市民众纷纷涌向市中心 期待2027年跨年倒数盛会
-
-*2026-12-31 20:00｜小新、黄朝*
-
-数以千计的民众陆续涌向胡志明市中心各大娱乐场所及街道，等待迎接新年跨年倒数活动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0064-3685.png&q=75"></div><p align="center"><em>许多年轻人聚集在现场，等待欣赏Tiger Remix 2027—City of Dreams大型音乐会。黄朝摄</em></p>
-
-12月31日下午至晚上7时左右，来自各地的民众和游客陆续聚集在胡志明市中心，现场气氛热闹非凡。
-
-黎利街、崛起街、孙德胜街、李自重街、黎圣宗街、阮氏明开街、八月革命街、阮友景街等主要道路，摩托车和汽车排起长龙，交通十分拥挤。
-
-越靠近阮惠步行街及孙德胜街白藤公园一带，车流量越大。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0065-8465.png&q=75"></div><p align="center"><em>Xa_hoi</em></p>
-
-孙德胜街一带车流密集。黄朝摄
-
-西贡坊阮惠步行街是今晚民众和游客聚集的主要地点。这里将举行免费入场的Tiger Remix 2027—City of Dreams大型音乐会，演出阵容包括SOOBIN、发仙、竹仁、黄垂玲、光雄MasterD、(S)TRONG忠孝、裴功南、OSAD、炮等。
-
-音乐会结束后，紧接着将举行新年倒数活动。胡志明市人委会办公楼、Rex酒店及市立大剧院外墙也将呈现艺术灯光及3D投影表演。
-
-许多年轻人早早来到现场，寻找理想的观赏位置，准备欣赏音乐会，共同迎接激动人心的跨年倒数时刻。
-
-下午4时左右，音乐会观众区陆续坐满；至晚上6时左右，各活动观赏区几乎座无虚席。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0066-9721.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0067-4743.png&q=75"></div>
-
-年轻人等候欣赏Tiger Remix 2027—City of Dreams大型音乐会。黄朝摄
-
-居住在中美西坊的41岁民众黎英德表示，一家人下午便出发，将车辆停放在外围，再步行前往阮惠步行街，以避开交通拥堵。尽管市中心各条道路车辆拥挤，但大家仍兴致勃勃，耐心缓慢前行。
-
-黎英德说：“我的两个孩子非常喜欢阮惠步行街迎新年的热闹气氛，喜欢在这里欣赏音乐、拍照和观看3D灯光投影。今晚夫妻俩决定早点出门，让孩子与大家一起感受欢乐气氛。只希望2027年全家身体健康、平安幸福，城市不断发展，为市民提供更多休闲娱乐空间。”
-
-23岁的大学生阮秋贤与一群好友相约，下午5时多便来到现场，争取找到合适的位置欣赏Tiger Remix 2027大型音乐会。
-
-秋贤分享说：“感受现场气氛随着时间逐渐升温，也是一件很有趣的事。今年公布的演出阵容中有许多优秀歌手，如SOOBIN、光雄MasterD、发仙等，因此我们一群朋友决定一定要到场，尽情投入，直到跨年倒数时刻。人气歌手云集的盛大音乐会，绝对值得观众等待。”
-
-除了在市中心按惯例举行迎新活动外，胡志明市还将在其他乡、坊举办7场流动文艺演出。
-
-標籤：胡志明市、2027跨年、跨年倒数、阮惠步行街、西贡坊、Tiger Remix、新年庆典、大型音乐会、迎新活动、孙德胜街
-
-
----
 ### 维持货车司机肇事致14岁女学生死亡案初审判决
 
 *2026-12-31 19:31｜珠豪*
 
 12月31日，永隆省人民法院结束复审庭，驳回全部上诉，维持对被告阮文宝忠（34岁，寓居永隆省三义乡）的初审判决。被告阮文宝忠是一起交通事故的货车司机，该事故导致永隆省一名14岁女生N.N.B.T.死亡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2F9b10888f-bfc4-4cbe-93cf-812500d0bfbb-4774jpg-4467.jpg&q=75"></div><p align="center"><em>维持货车司机肇事致14岁女学生死亡案初审判决</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_31/9b10888f-bfc4-4cbe-93cf-812500d0bfbb-4774jpg-4467.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>维持货车司机肇事致14岁女学生死亡案初审判决</em></p>
 
 此前，10月15日，永隆省第四区域人民法院在初审庭上，对犯下“违反参加陆路交通规定” 罪名的被告阮文宝忠判处2年6个月有期徒刑。此外，审判委员会宣判被告向受害人家属赔偿逾2亿4600万元。
 
@@ -940,43 +986,13 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 
 ---
-### VN-Index在年末最后一个交易日连续第三个交易日上涨
-
-*2026-12-31 19:24｜绒阮*
-
-2026年收官之际，VN-Index以绿色收盘，报1579.95点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_31%2Fimg-5798-675png-8396.jpg&q=75"></div><p align="center"><em>2026年最后一个交易日，市场分化明显。</em></p>
-
-12月31日，2026年最后一个交易日的证券市场以绿色收市。在流动性有所改善的背景下，VN-Index连续第三个交易日上涨。
-
-市场走势明显分化，其中大型市值股票发挥了支撑指数的作用。具体而言，GEX涨停，VJC上涨6.76%、NAB上涨6.5%、VCB上涨2.03%、HDB上涨1.46%、LPS上涨5.26%等。
-
-相反，多只股票大幅下跌，其中GEE、NVL和KLB跌停；MCH下跌2.6%，GAS下跌2.1%……值得注意的是，坚龙商业股份银行（KienlongBank）的KLB股票由涨转跌并跌停，股价降至每股2万7300元，跌停卖单接近96万2000股，且没有买盘。这一走势终结了KLB连续25个交易日上涨的纪录，其中包括10个涨停交易日。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_31%2Fscreenshot-2026-12-31-at-153329-9704png-5494.jpg&q=75"></div>
-
-外资在胡志明市证券交易所连续第4个交易日净买入。
-
-外资在年末交易日延续买入势头，在胡志明市证券交易所（HOSE）连续第4个交易日净买入，金额近3160亿元。外资主要流入VCB、ACB和SSI股票。
-
-收盘时，VN-Index上涨5.49点（0.35%），至1579.95点。全市场共有239只股票上涨，233只下跌，79只持平。总成交额逾11万6000亿元，较前一交易日增加约1万2000亿元。
-
-VN-Index较2026年所创峰值回落超过18%
-
-综观2026年全年，VN-Index在最后一个交易日收盘下跌204.54点，跌幅为11.46%，较2025年底的1784.49点有所下降。年内，越南证券市场创下多个新里程碑，VN-Index于5月18日升至1927.94点，并在5月19日交易时段一度触及1933.11点的高位。与这一峰值相比，目前VN-Index已下跌353.16点，跌幅18.27%。
-
-標籤：VN-Index、证券市场、大型市值股票、股票、涨停、跌停、外资、胡志明市证券交易所、净买入、成交额
-
-
----
 ### Facebook账号“Tần Nguyễn”持有人被暂时拘押
 
 *2026-12-31 15:04｜阮新*
 
 胡志明市公安厅已暂时拘押脸书（Facebook）账号“Tần Nguyễn”持有人阮文秦（1974年出生），以调查其涉嫌非法提供或使用计算机网络、电信网络信息的行为。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0061-4.jpeg&q=75"></div><p align="center"><em>公安对阮文秦进行问话并录取口供。市公安厅供图</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0061-4.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>公安对阮文秦进行问话并录取口供。市公安厅供图</em></p>
 
 12月31日，胡志明市公安厅表示，刑警科正与网络安全科及相关业务单位配合调查，查明居住于胡志明市安庆坊的阮文秦发布损害越南社会主义共和国对外关系信息一事。
 
@@ -1006,23 +1022,53 @@ VN-Index较2026年所创峰值回落超过18%
 
 警方调动500多名干部、警员，分成10个工作组展开搜查，逮捕3人，分别为阮大义（1984年出生）、裴青龙（1969年出生）和阮氏桃（1967年出生，均居住在东山村），涉嫌“非法饲养老虎及藏匿濒危、珍贵、稀有野生动物制品”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0034-2381.jpeg&q=75"></div><p align="center"><em>Pluat</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0034-2381.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Pluat</em></p>
 
 老虎被关在昏暗的笼舍内。红幸摄
 
 现场，执法人员发现13只被关在笼舍中的老虎，以及51袋装有鳞片的蛇皮袋，总重量超过1.5吨，疑似穿山甲鳞片。扩大调查后，执法人员继续逮捕居住在东山村的胡士幸（1987年出生），涉嫌“非法买卖老虎”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0035-2485.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0035-2485.jpeg?w=1200&ssl=1&quality=75"></div>
 
 执法人员对老虎实施麻醉，以便将其移出非法饲养场所。红幸摄
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0036-8300.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0036-8300.jpeg?w=1200&ssl=1&quality=75"></div>
 
 执法人员将老虎运送至照料地点。红幸摄
 
 乂安省公安厅正完善案件卷宗，进一步扩大调查范围，依法处理涉案者。
 
 標籤：乂安省、东成乡、东山村、非法饲养、老虎、13只老虎、野生动物、穿山甲鳞片、非法买卖、乂安公安厅
+
+
+---
+### VN-Index在年末最后一个交易日连续第三个交易日上涨
+
+*2026-12-31 19:24｜绒阮*
+
+2026年收官之际，VN-Index以绿色收盘，报1579.95点。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_31/img-5798-675png-8396.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年最后一个交易日，市场分化明显。</em></p>
+
+12月31日，2026年最后一个交易日的证券市场以绿色收市。在流动性有所改善的背景下，VN-Index连续第三个交易日上涨。
+
+市场走势明显分化，其中大型市值股票发挥了支撑指数的作用。具体而言，GEX涨停，VJC上涨6.76%、NAB上涨6.5%、VCB上涨2.03%、HDB上涨1.46%、LPS上涨5.26%等。
+
+相反，多只股票大幅下跌，其中GEE、NVL和KLB跌停；MCH下跌2.6%，GAS下跌2.1%……值得注意的是，坚龙商业股份银行（KienlongBank）的KLB股票由涨转跌并跌停，股价降至每股2万7300元，跌停卖单接近96万2000股，且没有买盘。这一走势终结了KLB连续25个交易日上涨的纪录，其中包括10个涨停交易日。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_31/screenshot-2026-12-31-at-153329-9704png-5494.jpg?w=1200&ssl=1&quality=75"></div>
+
+外资在胡志明市证券交易所连续第4个交易日净买入。
+
+外资在年末交易日延续买入势头，在胡志明市证券交易所（HOSE）连续第4个交易日净买入，金额近3160亿元。外资主要流入VCB、ACB和SSI股票。
+
+收盘时，VN-Index上涨5.49点（0.35%），至1579.95点。全市场共有239只股票上涨，233只下跌，79只持平。总成交额逾11万6000亿元，较前一交易日增加约1万2000亿元。
+
+VN-Index较2026年所创峰值回落超过18%
+
+综观2026年全年，VN-Index在最后一个交易日收盘下跌204.54点，跌幅为11.46%，较2025年底的1784.49点有所下降。年内，越南证券市场创下多个新里程碑，VN-Index于5月18日升至1927.94点，并在5月19日交易时段一度触及1933.11点的高位。与这一峰值相比，目前VN-Index已下跌353.16点，跌幅18.27%。
+
+標籤：VN-Index、证券市场、大型市值股票、股票、涨停、跌停、外资、胡志明市证券交易所、净买入、成交额
 
 
 ---
@@ -1292,7 +1338,7 @@ VN-Index较2026年所创峰值回落超过18%
 
 本届国际自行车赛于12月18日至20日在老街省举行，为期三天。该赛事创办于2017年，今年是第七届。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVAQ1fyir6C69zqU6UlupzuGirQVSyNYFcp-d7Xv6iR1lJOZmQ0O10bfzmkzCZ_tEvIKaXk4XxuyPp13Y6DON-Zv_O3FlFFVvvqg79-rvNvtfi6U09JthB8g-GIQ6J0Sa_mUCamOTyUBrdzVEPhk_eGGPicOjOW6ENKo0UzV0ZMDAVK744Mi1mRWEasfFQYcR8lyynohtu2wBg5NgkP0A9EI%2Fvnanet_potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-1.jpg.avif&q=75"></div><p align="center"><em>颁奖典礼。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/oLEkzPrlN42noGehH_8OVAQ1fyir6C69zqU6UlupzuGirQVSyNYFcp-d7Xv6iR1lJOZmQ0O10bfzmkzCZ_tEvIKaXk4XxuyPp13Y6DON-Zv_O3FlFFVvvqg79-rvNvtfi6U09JthB8g-GIQ6J0Sa_mUCamOTyUBrdzVEPhk_eGGPicOjOW6ENKo0UzV0ZMDAVK744Mi1mRWEasfFQYcR8lyynohtu2wBg5NgkP0A9EI/vnanet_potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-1.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>颁奖典礼。图自越通社</em></p>
 
 本届赛事吸引了来自两国的近600名运动员参赛，其中包括254名越南运动员和339名中国运动员，共设两个竞赛项目。其中，山地越野自行车赛在老街坊和甘塘坊举行，设男、女个人赛及越中友谊团体赛，赛程25公里；公路自行车赛设男、女个人赛及越中友谊团体赛，总赛程80公里，其中越南老街赛段45公里，中国河口赛段35公里。
 
@@ -1492,7 +1538,7 @@ VN-Index较2026年所创峰值回落超过18%
 
 据越通社报道，在科技尤其是人工智能（AI）的有力支撑下，银行业现代化进程正步入加速阶段。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0043-1605.jpeg&q=75"></div><p align="center"><em>银行将人工智能用以打造“数字员工”。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0043-1605.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>银行将人工智能用以打造“数字员工”。图自越通社</em></p>
 
 在多家商业银行，AI正逐步组建起一支“数字员工”队伍，参与从数据分析、流程自动化到运营支持等各个环节。尽管如此，越南国家银行代表发出警告称，随着AI的参与度日益加深并被赋予自主决策权，治理风险也随之加大。
 
@@ -1504,7 +1550,7 @@ VN-Index较2026年所创峰值回落超过18%
 
 对于长期以来面临融资难的企业，特别是小微企业而言，银行应用技术为它们拓宽了融资渠道。过去，由于放贷成本高昂、风险较大，这一群体较少受到银行青睐；而如今，得益于技术的应用，放贷成本降低，同时风险也得到了有效控制。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0044-3082.jpeg&q=75"></div><p align="center"><em>Khoa_ho</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0044-3082.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Khoa_ho</em></p>
 
 客户体验银行科技应用。图自越通社
 
@@ -1540,7 +1586,7 @@ VN-Index较2026年所创峰值回落超过18%
 
 胡志明市卫生厅12月30日表示，从2027年初起，胡志明市将在远离市中心的地区投入运行各家大型医院的4个新分院，逐步缩小合并后各区域之间的诊疗质量差距。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_30%2F2aoborn8rfmij59piutrbjbdakmo6qqke7ajxaba-1595.jpg&q=75"></div><p align="center"><em>嘉定人民医院-富美分院将于2027年1月1日起投入运营。（图：医院提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_30/2aoborn8rfmij59piutrbjbdakmo6qqke7ajxaba-1595.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>嘉定人民医院-富美分院将于2027年1月1日起投入运营。（图：医院提供）</em></p>
 
 继慈裕医院在芹耶设立第二分院、嘉定人民医院在西贡全科医院设立第二分院之后，从2027年初起，胡志明市医疗部门将继续启用以下4个新分院，具体包括：
 
@@ -1564,7 +1610,7 @@ VN-Index较2026年所创峰值回落超过18%
 
 自2027年1月1日起，守德区域全科医院将在接收濠庄区域医疗中心全部资源的基础上，正式按照“一机构、两院区”模式运营。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2026_12_28%2Ftrung-tam-y-te-khu-vuc-ho-tram-1299.jpg&q=75"></div><p align="center"><em>濠庄区域医疗中心。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Ftrung-tam-y-te-khu-vuc-ho-tram-1299.jpg&q=75"></div><p align="center"><em>濠庄区域医疗中心。</em></p>
 
 胡志明市人委会近日颁布《决定》，将濠庄区域医疗中心并入隶属于胡志明市卫生厅的守德区域全科医院。
 
@@ -1980,7 +2026,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网报道，当地时间12月29日，朝鲜劳动党总书记、国务委员长金正恩表示，2027年要更加重视发展同中国的关系，使之成为更加健康、不断发展的国家间关系。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2027%2Fyqdxlbjwq%2F2026_12_31%2F1000021035-6470-5688jpg-9410.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2027/yqdxlbjwq/2026_12_31/1000021035-6470-5688jpg-9410.jpg?w=1200&ssl=1&quality=75"></div>
 
 朝鲜第十五届最高人民会议第二次会议12月28日至29日在平壤举行。金正恩在会议期间发表施政演说时作出上述表态。
 
@@ -2000,7 +2046,7 @@ quangcaohoavan09@gmail.com;
 
 12月30日交易日，国际油价下跌约3%，但全年涨幅仍有望创下2021年以来最高水平。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0037-4958.jpeg&q=75"></div><p align="center"><em>美国新泽西州林登市的一家炼油厂。新华社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0037-4958.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国新泽西州林登市的一家炼油厂。新华社</em></p>
 
 收盘时，布伦特原油价格下跌2.34美元（2.62%），至每桶87.03美元；美国西得克萨斯中质原油（WTI）价格下跌2.57美元（3.26%），至每桶76.36美元。全年布伦特原油价格上涨43%，美国原油价格上涨33%。
 
@@ -2026,7 +2072,7 @@ quangcaohoavan09@gmail.com;
 
 白宫已正式向美国国会通报，美国军方根据总统唐纳德·特朗普本周初的命令，对古巴实施空袭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2027%2Fyqdxlbjwq%2F2026_12_31%2Fpotal-10-su-kien-the-gioi-noi-bat-nam-2026-do-binh-chon-su-kien-4-bau-cu-giua-nhiem-ky-lam-thay-doi-tuong-quan-quyen-luc-tai-my-9245312-9402.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2027/yqdxlbjwq/2026_12_31/potal-10-su-kien-the-gioi-noi-bat-nam-2026-do-binh-chon-su-kien-4-bau-cu-giua-nhiem-ky-lam-thay-doi-tuong-quan-quyen-luc-tai-my-9245312-9402.jpg?w=1200&ssl=1&quality=75"></div>
 
 据美国媒体12月30日报道，这封致代理参议院议长查克·格拉斯利的信件日期为12月29日，并由特朗普总统签署。
 
@@ -2048,7 +2094,7 @@ quangcaohoavan09@gmail.com;
 
 当地时间12月30日，俄罗斯总统弗拉基米尔·普京与美国总统唐纳德·特朗普通电话，讨论古巴局势及乌克兰冲突解决进程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0021-512.jpeg&q=75"></div><p align="center"><em>俄罗斯总统弗拉基米尔·普京在一次通话中。图片：Mikhail Metzel/TASS</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0021-512.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯总统弗拉基米尔·普京在一次通话中。图片：Mikhail Metzel/TASS</em></p>
 
 据塔斯社报道，俄罗斯总统助理尤里·乌沙科夫表示，普京阐述了莫斯科对美国空袭哈瓦那港口的立场，并向特朗普转交古巴国家主席米格尔·迪亚斯-卡内尔提出的建议，以防止美古紧张局势进一步升级。
 
@@ -2070,7 +2116,7 @@ quangcaohoavan09@gmail.com;
 
 俄罗斯与乌克兰新年停火协议于12月31日上午生效。这项由美国斡旋达成的协议预计持续48小时。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0019-5606.jpeg&q=75"></div><p align="center"><em>俄罗斯士兵在前线。图片：俄罗斯国际文传电讯社（RIA NOVOSTI）</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0019-5606.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯士兵在前线。图片：俄罗斯国际文传电讯社（RIA NOVOSTI）</em></p>
 
 俄罗斯国防部当天发表声明，确认停火令自12月31日0时01分（俄罗斯时间）起至2027年1月2日0时01分止，适用于乌克兰特别军事行动地区。
 
@@ -2096,7 +2142,7 @@ quangcaohoavan09@gmail.com;
 
 据中新社报道，三名知情人士透露，印度央行上周向各银行发出书面通知，要求模拟二十多种网络攻击及欺诈情形，以检验银行应对网络安全威胁的能力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_30%2Fscreenshot-2026-08-27-142833-9605-876-7364.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2027/cqjwqcadl/2026_12_30/screenshot-2026-08-27-142833-9605-876-7364.jpeg?w=1200&ssl=1&quality=75"></div>
 
 据知情人士透露，测试内容涉及客户银行账户认证信息、一次性密码验证系统及重要支付系统等。各银行须在完成测试后10天内向印度央行提交结果。
 
@@ -2156,7 +2202,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 据新华社报道，《中华人民共和国人工智能法（草案）》12月28日提请十四届全国人大常委会第二十六次会议初次审议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_29%2Fimg-9809-6303.jpeg&q=75"></div><p align="center"><em>2026年11月11日，中国湖北省武汉市一处人形机器人创新中心内，人工智能训练师操作机器人收集数据。图片：新华社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_29/img-9809-6303.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年11月11日，中国湖北省武汉市一处人形机器人创新中心内，人工智能训练师操作机器人收集数据。图片：新华社</em></p>
 
 人工智能法是中国人工智能领域的基础性、综合性立法，立足人工智能发展形势、国内治理需求和全球治理能力建设，全面阐释自主创新、应用牵引、生态协同、开放共赢、安全可控的中国特色人工智能发展之路，保障人工智能以人为本、向上向善、造福人类，向全球贡献人工智能治理中国方案。
 
@@ -2182,7 +2228,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 当地时间12月28日，美国众议院民主党领袖哈基姆·杰弗里斯（Hakeem Jeffries）表示，新一届国会于2027年1月3日开始履职后，该党议员将推动通过一项决议，要求结束针对古巴的军事行动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2027%2Fbajokv%2F2026_12_29%2Fimg-9808-8834.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2027/bajokv/2026_12_29/img-9808-8834.png?w=1200&ssl=1&quality=75"></div>
 
 这一声明是在美国当天对古巴发动军事袭击后作出的。据美国媒体报道，民主党还计划举行听证会，并设法阻止向未经国会授权的军事行动拨款。
 
@@ -2204,7 +2250,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 盘点2026年12月28日全球值得关注的经济资讯。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2026_12_29%2Fpotal-trung-quoc-phan-doi-my-han-che-deepseek-trong-cac-co-quan-lien-bang-9101693-1577.jpg&q=75"></div><p align="center"><em>智能手机上安装的深度求索（DeepSeek）应用程序。图：新华社 / 越通社播发</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2026_12_29/potal-trung-quoc-phan-doi-my-han-che-deepseek-trong-cac-co-quan-lien-bang-9101693-1577.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>智能手机上安装的深度求索（DeepSeek）应用程序。图：新华社 / 越通社播发</em></p>
 
 1. 人工智能（AI）助推亚洲新一轮网络攻击浪潮
 
@@ -2220,7 +2266,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 美国总统唐纳德·特朗普宣布，将不会签署颁布旨在收紧对中国AI芯片出口管制的法案，而是依据法定程序让该文本在10天后自动生效。这一推翻其此前承诺的决定，源于美方担忧过于严苛的限制措施将进一步恶化双边关系，并客观上倒逼中国加速实现科技自立自强。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2026_12_29%2Fpotal-tong-thong-my-thay-doi-lap-truong-ve-viec-ky-du-luat-kiem-soat-xuat-khau-chip-9249366-8395.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2026_12_29/potal-tong-thong-my-thay-doi-lap-truong-ve-viec-ky-du-luat-kiem-soat-xuat-khau-chip-9249366-8395.jpg?w=1200&ssl=1&quality=75"></div>
 
 美国总统特朗普在华盛顿白宫发表讲话。图：新华社 / 越通社播发
 
@@ -2232,7 +2278,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 针对金融机构、零售商及支付系统的密集网络攻击，促使社会对实体现金的需求明显回升。英国、加拿大和新西兰政府均已向民众发出建议，呼吁储备至少可维持3天基本生活的现金与必需品，以防范数字系统突然中断带来的风险；而在澳大利亚，市面上流通的现金总量及来自企业的现金订单量均增长了10%以上。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2026_12_29%2Fpotal-nhat-ban-va-my-phoi-hop-ho-tro-dong-yen-sau-15-nam-8929286-9891.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2026_12_29/potal-nhat-ban-va-my-phoi-hop-ho-tro-dong-yen-sau-15-nam-8929286-9891.jpg?w=1200&ssl=1&quality=75"></div>
 
 面值1万日元的日本纸币。图：新华社 / 越通社播发
 
@@ -2246,7 +2292,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 *2026-12-29 08:46*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_29%2Fimg-9807-4316.jpeg&q=75"></div><p align="center"><em>古巴哈瓦那一处军事设施遇袭现场。图片：新华社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_29/img-9807-4316.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>古巴哈瓦那一处军事设施遇袭现场。图片：新华社</em></p>
 
 据新华社报道，美国12月28日军事打击古巴后，联合国安理会定于12月29日就古巴局势举行紧急会议。
 
@@ -2266,7 +2312,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 在12月29日的交易时段内，全球金融市场呈现分化走势，投资者正密切评估美国针对古巴发动军事打击带来的影响，以及华盛顿与德黑兰之间开展对话的前景。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2026_12_29%2Fgia-dau-29-12-2130-6398.png&q=75"></div><p align="center"><em>2026年12月29日交易时段国际油价走势。图：OIL PRICE</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_29%2Fgia-dau-29-12-2130-6398.png&q=75"></div><p align="center"><em>2026年12月29日交易时段国际油价走势。图：OIL PRICE</em></p>
 
 据能源资讯网站《油价网》（Oil Price）报道，国际油价在短线快速冲高后再度回落。其中，布伦特原油期货报每桶90.15美元，下跌0.72%；美国西德克萨斯轻质原油（WTI）期货小幅反弹0.28%，升至每桶80.13美元，此前该品种一度下跌1.3%。
 
@@ -2286,7 +2332,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 12月28日下午，数十万哈瓦那市民聚集在反帝广场，抗议美国当天凌晨袭击一处基础设施，并表达对革命的忠诚和誓死捍卫祖国的决心。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_29%2Fimg-9803-3457.jpeg&q=75"></div><p align="center"><em>古巴主席米格尔·迪亚斯-卡内尔在哈瓦那发表讲话。图片：新华社/越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_29/img-9803-3457.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>古巴主席米格尔·迪亚斯-卡内尔在哈瓦那发表讲话。图片：新华社/越通社</em></p>
 
 据越通社驻哈瓦那记者报道，古巴主席米格尔·迪亚斯-卡内尔（Miguel Díaz-Canel）在活动上表示：“任何侵略行径都无法分裂我们，每一次侵略只会让我们更加团结。”他谴责美国袭击人口稠密地区的一处设施，造成1人受伤，并重申，正如教皇方济各所说，哈瓦那是一座和平之都。2014年，该市曾主办宣布拉丁美洲和加勒比地区为和平区的活动。
 
@@ -2308,7 +2354,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 当地时间12月28日上午（美国东海岸时间），联合国秘书长安东尼奥·古特雷斯在纽约联合国总部发表声明，对美国针对古巴发动的袭击表示反对，同时呼吁各方保持最大限度克制，并立即采取措施缓和紧张局势。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftmxpcwvo%2F2026_12_29%2F1000045419-6474.png&q=75"></div><p align="center"><em>联合国秘书长安东尼奥·古特雷斯在美国纽约联合国总部举行的新闻发布会上发言。图片：共同社/越通社。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/tmxpcwvo/2026_12_29/1000045419-6474.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>联合国秘书长安东尼奥·古特雷斯在美国纽约联合国总部举行的新闻发布会上发言。图片：共同社/越通社。</em></p>
 
 据越通社驻纽约记者报道，联合国秘书长安东尼奥·古特雷斯在接受媒体采访时强调，美国对古巴发动军事袭击的行为违反国际法。他呼吁华盛顿和哈瓦那通过外交途径解决所有分歧，同时避免冲突进一步升级。
 
@@ -2338,13 +2384,13 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 12月28日，古巴外交部长布鲁诺·罗德里格斯·帕里利亚（Bruno Rodríguez Parrilla）宣布，古巴决定与美国断交。此前，古巴首都哈瓦那雷格拉区卡萨布兰卡地区一处隶属于古巴军事企业体系的设施遭到袭击。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftmxpcwvo%2F2026_12_28%2F1000045417-8820.png&q=75"></div><p align="center"><em>古巴外交部长布鲁诺·罗德里格斯·帕里利亚。（图片：越雄／越通社）</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/tmxpcwvo/2026_12_28/1000045417-8820.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>古巴外交部长布鲁诺·罗德里格斯·帕里利亚。（图片：越雄／越通社）</em></p>
 
 据越通社驻哈瓦那记者报道，罗德里格斯在接受媒体采访时表示，古巴将规定美国外交人员离境的期限，同时根据双方达成的移民协议，暂停遣返古巴移民的航班。
 
 同样在12月28日，多个国家纷纷发声，反对针对古巴的军事行动，同时呼吁有关各方保持克制，避免局势进一步紧张，并在尊重国际法和国家主权的基础上，通过对话解决分歧。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftmxpcwvo%2F2026_12_28%2F1000045415-9512.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/tmxpcwvo/2026_12_28/1000045415-9512.png?w=1200&ssl=1&quality=75"></div>
 
 2026年12月28日，古巴哈瓦那港附近一栋受损建筑。图片：新华社/越通社。
 
@@ -2398,7 +2444,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 据越通社报道，值出席湄公河—澜沧江合作第五次领导人会议之际，12月28日下午，越南政府总理黎明兴在中国广西壮族自治区桂林市，与中国国务院总理李强举行会谈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2026_12_28%2Fpotal-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-9250650-1-2778.jpg&q=75"></div><p align="center"><em>越南政府总理黎明兴与中国国务院总理李强。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2026_12_28/potal-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-9250650-1-2778.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴与中国国务院总理李强。图自越通社</em></p>
 
 会谈中，政府总理黎明兴表示，很高兴以政府总理身份首次访问中国，并与中国总理李强举行首次直接会谈。黎明兴总理祝贺中国成功举办湄澜合作第五次领导人会议，高度评价中国在落实第十五个五年社经发展规划开局之年取得的全面成就，肯定中国继续对全球发展、安全、文明和治理问题作出日益重要的贡献。
 
@@ -2406,7 +2452,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 在友好、真诚和开放气氛中，双方一致高度评价两国关系2026年取得的积极而全面的进展。其中最突出的是政治互信增强，高层战略交流密切；务实合作更加深入，亮点众多，越南首次成为中国的第三大贸易伙伴。两国民意基础得到巩固，2026—2027年越中旅游合作年深入广泛开展，多边协调日益紧密。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2026_12_28%2Fpotal-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-9250650-2-6280.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2026_12_28/potal-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-9250650-2-6280.jpg?w=1200&ssl=1&quality=75"></div>
 
 越南政府总理黎明兴与中国国务院总理李强举行会谈。图自越通社
 
@@ -2424,51 +2470,13 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 会谈中，双方还就共同关心的地区和国际问题交换了意见；一致同意密切配合，确保2027 APEC“越南年”成功举办；推动湄公河—澜沧江框架内合作。双方一致同意共同更好管控和处理分歧，为维护地区和平稳定、为各自国家发展创造有利环境作出贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2026_12_28%2Fpotal-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-9250650-3-2999.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2026_12_28/potal-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-9250650-3-2999.jpg?w=1200&ssl=1&quality=75"></div>
 
 同日傍晚，黎明兴总理和越南高级代表团离开两江机场启程回国，圆满结束赴中国出席湄公河—澜沧江合作第五次领导人会议之行。图自越通社
 
 这是黎明兴总理在中国最后一项活动。同日傍晚，黎明兴总理和越南高级代表团离开两江机场启程回国，圆满结束赴中国出席湄公河—澜沧江合作第五次领导人会议之行。
 
 標籤：越南、政府总理、黎明兴、中国国务院总理、李强、中国、2027 APEC“越南年”、湄公河—澜沧江合作第五次领导人会议、越中青年红色之旅计划、智慧口岸
-
-
----
-### 越南政府总理黎明兴：提升合作联动水平，共同创造价值、共享湄澜合作发展成果
-
-*2026-12-28 15:37*
-
-据越通社报道，12月28日上午，越南政府总理黎明兴率领越南高级代表团在中国广西壮族自治区桂林市出席湄公河—澜沧江合作（MLC）第五次领导人会议并发表讲话。会议由中国国务院总理李强和泰国总理阿努廷·参威拉军共同主持，柬埔寨首相洪玛奈、老挝总理沙伦塞·贡马西和缅甸总统敏昂莱出席会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2026_12_28%2Fthu-tuong-le-minh-hung-phat-bieu-tai-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-anh-ttxvn-3596.jpg&q=75"></div><p align="center"><em>越南政府总理黎明兴在会议上发表讲话。图自越通社</em></p>
-
-本次会议以“共启金色新十年，共绘合作新图景”为主题，是湄公河—澜沧江各国领导人共同评估过去十年合作成果、就未来十年的方向和战略愿景达成共识的重要契机。
-
-在讨论未来发展方向时，各国领导人强调，致力于建设湄公河—澜沧江各国和平繁荣的未来分享共同体，并坚持MLC合作的基本原则，即协商一致、自愿、平等、互利、共同贡献、共同受益，尊重国际法和各成员国法律。会议一致同意加强多领域合作，特别是注重以科学、技术和创新为基础培育新的增长动力，加强供应链互联互通，发展新兴产业，推动绿色转型，适应气候变化，加强灾害管理，提高执法能力，打击跨境犯罪，保障人民安全。
-
-各国领导人还就建设2.0版湄澜合作达成方向共识，提出五大特点：团结与和平、开放与共赢、绿色发展并以创新为动力、不同文明相互借鉴、和平与安宁。
-
-在会议上发表讲话时，越南政府总理黎明兴强调，在第一个十年里，六国已将MLC合作打造成为友好情谊和紧密邻里关系的生动象征，使其成为一个全面合作机制，在多个领域发挥引领作用，为次区域人民和企业带来切实利益，并推动东盟—中国战略伙伴关系发展。
-
-越南政府总理黎明兴强调，未来十年，湄澜合作需要实现重要转变：从开发现有潜力转向共同培育新的发展动力，从加强互联互通转向提升合作联动质量，从协调应对挑战转向主动提升次区域的韧性和承受力。为建设和平、稳定、自强、可持续和繁荣的湄公河—澜沧江区域，黎明兴总理提出三大战略方向：
-
-第一，共同打造以科学、技术和创新为基础，充满活力、联动发展且具有较强竞争力的经济发展空间，重点加强互联互通、掌握核心技术、实现生产能力现代化和提高劳动生产率，建设具有较强韧性的供应链，并打造与东盟各项互联互通计划相衔接的MLC经济发展带。黎明兴总理提出“湄澜优质农产品供应链”倡议，旨在推动从生产到加工各环节按照高标准实现联动，提高农产品附加值和人民收入。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2026_12_28%2Fthu-tuong-trung-quoc-ly-cuong-cung-thu-tuong-le-minh-hung-va-cac-truong-doan-tham-du-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-chup-anh-chung-anh-ttxvn-3659.jpg&q=75"></div>
-
-越南政府总理黎明兴同与会的各国领导人合影。图自越通社
-
-第二，共同建设安全、文明、和谐、紧密相连的社会，坚持以人民为中心，将人民作为合作的主体和目标，通过发展人力资源，加强教育、医疗卫生、文化、旅游领域合作，打击跨国犯罪，推动地方合作、民间交流和青年一代之间的联系。为推动这一努力，越南提出“湄澜互联互通之旅”倡议，为六国青年分享发展经验、培育年轻一代对整个流域共同未来的责任意识创造平台。
-
-第三，共同维护湄澜地区长期发展的基础，将水资源安全和可持续发展作为战略优先事项。黎明兴总理强调，MLC合作需要采取全面、跨部门的方式，保障水资源、能源和粮食安全，应对气候变化、自然灾害和疾病，并提高湄公河水资源可持续利用效率。
-
-在MLC合作共同主席职务交接仪式上发表讲话时，越南黎明兴总理祝贺泰国成功担任2024—2026年期间的共同主席，并表示越南荣幸首次承担这一重要职责，承诺与各成员国携手推动MLC合作不断取得更大成效、更加务实，为各国和地区的发展作出切实贡献。
-
-在担任2027—2028年MLC合作共同主席期间，黎明兴总理表示，越南希望与中国及其他国家重点推进三项优先事项：巩固政治互信基础；加强务实合作，特别是在科学技术、水资源可持续管理和基础设施互联互通领域的合作；以及培育紧密相连的共同体。黎明兴总理强调，应以提升联动水平、共同创造价值和共享发展成果为战略愿景，推动新十年的湄澜合作真正成为团结合作、共同建设和平繁荣共同未来的典范机制。
-
-会议结束时，各国领导人通过了《桂林宣言》、MLC 2.0合作概念文件，以及七项倡议和合作计划，涉及水资源管理、绿色转型和减少碳排放、清洁空气、基于人工智能的数字化转型、产业和供应链合作及营商环境改善、海外公民保护，以及打击跨境犯罪等领域。
-
-標籤：越南、政府总理、黎明兴、中国、广西壮族自治区、桂林市、湄公河—澜沧江合作（MLC）第五次领导人会议、中国国务院总理、李强、泰国
 
 
 ---
@@ -2522,7 +2530,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 12月9日上午，在也门胡塞武装威胁袭击沙特阿拉伯首都利雅得的王国中心大厦后，该大厦区域发生剧烈爆炸。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_09%2Fkingdom-centre-6663-2670-7520-3873.png&q=75"></div><p align="center"><em>沙特阿拉伯首都利雅得的王国中心大厦。图：王国中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_09%2Fkingdom-centre-6663-2670-7520-3873.png&q=75"></div><p align="center"><em>沙特阿拉伯首都利雅得的王国中心大厦。图：王国中心</em></p>
 
 据一些通讯社报道，一个疑似导弹的飞行物击中了大厦，导致浓烟升起，但工程外部照明系统似乎仍在正常运行。目前，尚无关于人员伤亡和损失程度的确认消息。
 
@@ -2590,7 +2598,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 10月28日上午，国际时事出现美国中期选举的最新动态。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_10_28%2Ftrump-8819-3006jpg-4817-8325.jpg&q=75"></div><p align="center"><em>美国总统唐纳德·特朗普于10月24日在佛罗里达州西棕榈滩投票。图：白宫</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_10_28%2Ftrump-8819-3006jpg-4817-8325.jpg&q=75"></div><p align="center"><em>美国总统唐纳德·特朗普于10月24日在佛罗里达州西棕榈滩投票。图：白宫</em></p>
 
 美国总统唐纳德·特朗普宣布，如果11月3日举行的中期选举是一场“诚实”的选举，他将尊重选举结果。上述讲话是在安德鲁斯联合基地发表的。
 
@@ -2608,7 +2616,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 据俄罗斯国际新闻通讯社（RIA Novosti）当地时间10月20日报道，俄罗斯外长谢尔盖·拉夫罗夫宣布，俄罗斯愿意与美国谈判，但不会作出政治让步。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_10_21%2Fnga-6951-8563-7773-3896.jpg&q=75"></div><p align="center"><em>俄罗斯外长谢尔盖·拉夫罗夫。图：RIA NOVOSTI</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_10_21%2Fnga-6951-8563-7773-3896.jpg&q=75"></div><p align="center"><em>俄罗斯外长谢尔盖·拉夫罗夫。图：RIA NOVOSTI</em></p>
 
 拉夫罗夫的表态是在美国总统特使史蒂夫·威特科夫和贾里德·库什纳正在乌克兰和俄罗斯之间进行穿梭外交背景下作出的。
 
@@ -2676,7 +2684,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 12月31日上午，胡志明市人委会举行2026年市人委会主席与青年对话会议，主题为“胡志明市青年在数字化转型与创新创意中发挥先锋作用”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2026_12_31%2Fthanh-nien-hien-ke-3872.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2026_12_31/thanh-nien-hien-ke-3872.jpg?w=1200&ssl=1&quality=75"></div>
 
 会议现场。图：黄朝
 
@@ -2688,7 +2696,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 因此，他建议胡志明市建设科学技术与创新博物馆，为青少年提供实践体验空间并激发创新灵感。该博物馆还可设立“绿色创意银行”，将青年创意与有相关需求的企业及地方联系起来。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2026_12_31%2Fthanh-nien-hien-ke-1-7196.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2026_12_31/thanh-nien-hien-ke-1-7196.jpg?w=1200&ssl=1&quality=75"></div>
 
 何明俊同志在会上发表意见。图：黄朝
 
@@ -2698,7 +2706,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 通过这一平台，国内外大学生及学员可主动寻找符合自身能力的研究和实习机会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2026_12_31%2Fthanh-nien-hien-ke-2-8935.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2026_12_31/thanh-nien-hien-ke-2-8935.jpg?w=1200&ssl=1&quality=75"></div>
 
 梁阮贤贞同学发表意见。图：黄朝
 
@@ -2712,7 +2720,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 他希望每一位青年都清楚认识到，在数字化转型与创新创意中发挥先锋作用，不仅是一种责任，也是自我发展、提升职业能力、寻找就业机会、开展交流与融入国际社会的机遇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2026_12_31%2Fthanh-nien-hien-ke-3-4420.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2026_12_31/thanh-nien-hien-ke-3-4420.jpg?w=1200&ssl=1&quality=75"></div>
 
 黎国峰同志作会议总结致词。图：黄朝
 
@@ -2726,7 +2734,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 他希望青年为本市出谋划策，共同解决各大领域的问题，包括缓解交通拥堵、治水防淹、改善环境以及建设无毒品城市。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2026_12_31%2Fthanh-nien-hien-ke-4-5379.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2026_12_31/thanh-nien-hien-ke-4-5379.jpg?w=1200&ssl=1&quality=75"></div>
 
 胡志明市人委会领导与出席对话会的青年合影。图：黄朝
 
@@ -2736,11 +2744,57 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 与此同时，各单位应主动提供有关本市当前需要青年力量共同参与和贡献的任务及领域的信息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2026_12_31%2Fthanh-nien-hien-ke-5-8336.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2026_12_31/thanh-nien-hien-ke-5-8336.jpg?w=1200&ssl=1&quality=75"></div>
 
 胡志明市人委会副主席阮孟强在会议上发表讲话。图：黄朝
 
 標籤：胡志明市、胡志明市人委会主席、黎国峰、与青年对话会议、数字化转型、创新创意、青年先锋作用、交通拥堵、治水防淹、环境改善
+
+
+---
+### 胡志明市民众纷纷涌向市中心 期待2027年跨年倒数盛会
+
+*2026-12-31 20:00｜小新、黄朝*
+
+数以千计的民众陆续涌向胡志明市中心各大娱乐场所及街道，等待迎接新年跨年倒数活动。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0064-3685.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>许多年轻人聚集在现场，等待欣赏Tiger Remix 2027—City of Dreams大型音乐会。黄朝摄</em></p>
+
+12月31日下午至晚上7时左右，来自各地的民众和游客陆续聚集在胡志明市中心，现场气氛热闹非凡。
+
+黎利街、崛起街、孙德胜街、李自重街、黎圣宗街、阮氏明开街、八月革命街、阮友景街等主要道路，摩托车和汽车排起长龙，交通十分拥挤。
+
+越靠近阮惠步行街及孙德胜街白藤公园一带，车流量越大。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0065-8465.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Xa_hoi</em></p>
+
+孙德胜街一带车流密集。黄朝摄
+
+西贡坊阮惠步行街是今晚民众和游客聚集的主要地点。这里将举行免费入场的Tiger Remix 2027—City of Dreams大型音乐会，演出阵容包括SOOBIN、发仙、竹仁、黄垂玲、光雄MasterD、(S)TRONG忠孝、裴功南、OSAD、炮等。
+
+音乐会结束后，紧接着将举行新年倒数活动。胡志明市人委会办公楼、Rex酒店及市立大剧院外墙也将呈现艺术灯光及3D投影表演。
+
+许多年轻人早早来到现场，寻找理想的观赏位置，准备欣赏音乐会，共同迎接激动人心的跨年倒数时刻。
+
+下午4时左右，音乐会观众区陆续坐满；至晚上6时左右，各活动观赏区几乎座无虚席。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0066-9721.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0067-4743.png?w=1200&ssl=1&quality=75"></div>
+
+年轻人等候欣赏Tiger Remix 2027—City of Dreams大型音乐会。黄朝摄
+
+居住在中美西坊的41岁民众黎英德表示，一家人下午便出发，将车辆停放在外围，再步行前往阮惠步行街，以避开交通拥堵。尽管市中心各条道路车辆拥挤，但大家仍兴致勃勃，耐心缓慢前行。
+
+黎英德说：“我的两个孩子非常喜欢阮惠步行街迎新年的热闹气氛，喜欢在这里欣赏音乐、拍照和观看3D灯光投影。今晚夫妻俩决定早点出门，让孩子与大家一起感受欢乐气氛。只希望2027年全家身体健康、平安幸福，城市不断发展，为市民提供更多休闲娱乐空间。”
+
+23岁的大学生阮秋贤与一群好友相约，下午5时多便来到现场，争取找到合适的位置欣赏Tiger Remix 2027大型音乐会。
+
+秋贤分享说：“感受现场气氛随着时间逐渐升温，也是一件很有趣的事。今年公布的演出阵容中有许多优秀歌手，如SOOBIN、光雄MasterD、发仙等，因此我们一群朋友决定一定要到场，尽情投入，直到跨年倒数时刻。人气歌手云集的盛大音乐会，绝对值得观众等待。”
+
+除了在市中心按惯例举行迎新活动外，胡志明市还将在其他乡、坊举办7场流动文艺演出。
+
+標籤：胡志明市、2027跨年、跨年倒数、阮惠步行街、西贡坊、Tiger Remix、新年庆典、大型音乐会、迎新活动、孙德胜街
 
 
 ---
@@ -2750,17 +2804,17 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 12月31日上午，广治省兆丰乡党部、人民议会、人委会和越南祖国阵线委员会在兆丰烈士陵园举行40具烈士遗骸吊唁、追悼并安葬仪式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2F1-7880.jpg&q=75"></div><p align="center"><em>武装力量代表缅怀英雄烈士。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_31/1-7880.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>武装力量代表缅怀英雄烈士。</em></p>
 
 这些遗骸是广治省军事指挥部第二烈士遗骸搜与寻归集队的干部、战士在开展“推进寻找、归集和确认烈士遗骸500个昼夜战役”第二阶段期间寻获并归集。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2F2-9434.jpg&q=75"></div><p align="center"><em>anh-hung-liet-si</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_31/2-9434.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anh-hung-liet-si</em></p>
 
 送别英雄烈士前往兆丰烈士陵园安息。
 
 兆丰乡人委会副主席陶氏明红在仪式上致悼词时强调，近期烈士遗骸搜寻与归集工作得到了地方党委、政府、历史见证者和民众的积极配合与辅助，同时也离不开第二烈士遗骸搜寻与归集队干部、战士的努力。每一具被寻获的烈士遗骸，都代表着一段人生、一个命运，以及一段为祖国英勇牺牲的故事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2F3-9318.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_31/3-9318.jpg?w=1200&ssl=1&quality=75"></div>
 
 广治省领导送别各位英雄烈士前往兆丰烈士陵园安息。
 
@@ -2778,13 +2832,13 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 12月31日上午，胡志明市第14竞赛组举行2026年竞赛、奖励工作总结会议，并部署2027年工作方向与任务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_31%2Fcum-thi-dua-14-8752.jpg&q=75"></div><p align="center"><em>富教乡人委会主席武海理在会议上发表讲话。图：阮明</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2026_12_31%2Fcum-thi-dua-14-8752.jpg&q=75"></div><p align="center"><em>富教乡人委会主席武海理在会议上发表讲话。图：阮明</em></p>
 
 2026年，竞赛组中各地方已同步开展爱国竞赛运动，成为推动社经发展的动力。
 
 多个乡取得令人瞩目的增长成果：油曳乡生产总值预计增长12.44%，富教乡财政预算总收入估计超过9740亿元（超出调整后预算目标20%，公共投资资金拨付超过6850亿元（达到调整后资金计划的100%）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_31%2Fcum-thi-dua-14-1-5301.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2026_12_31%2Fcum-thi-dua-14-1-5301.jpg&q=75"></div>
 
 第14竞赛组各乡代表出席会议。
 
@@ -2794,7 +2848,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 富教乡已向45个受影响民户中的44户支付场地回收补偿款项，总额1340亿元，并移环瓦溪（suối Vàm Vá）整饬项目超过90%场地。途经该乡的平阳1—真诚500千伏输电线项目，也通过动员工作完成100%场地面积移交，以服务工程施工。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_31%2Fcum-thi-dua-14-2-2055.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2026_12_31%2Fcum-thi-dua-14-2-2055.jpg&q=75"></div>
 
 第14竞赛组各乡代表出席会议。
 
@@ -2818,7 +2872,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 为确保2027年新年文艺演出及烟花表演期间交通秩序与安全，胡志明市公安厅交警科通报，将对市内多条道路实施交通管制。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0059-1599.jpg&q=75"></div><p align="center"><em>观众在2026年元旦期间，于阮惠步行街观看大型音乐会及跨年倒数活动。组委会提供</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0059-1599.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>观众在2026年元旦期间，于阮惠步行街观看大型音乐会及跨年倒数活动。组委会提供</em></p>
 
 在胡志明市中心区域，2026年12月31日下午2时起至2027年1月1日活动结束，阮惠街（黎圣宗街至孙德胜街路段）及黎利街（巴斯德街至崛起街路段）禁止所有车辆通行。
 
@@ -2846,13 +2900,13 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 12月31日上午，党中央委员、胡志明市市委常务副书记阮文得在胡志明市巴点乡，向巴点、春泰山、东盛和福门4个乡的贫困家庭及劳动者赠送200份礼物，迎接2027年丁未年春节。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0040-8695.jpeg&q=75"></div><p align="center"><em>市委常务副书记阮文得向贫困家庭及劳动者赠送礼物。越勇摄</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0040-8695.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>市委常务副书记阮文得向贫困家庭及劳动者赠送礼物。越勇摄</em></p>
 
 仪式上，市委常务副书记阮文得表示，2026年，在党中央的辅助、市领导的坚定决心，以及人民和企业的同心协力与支持下，本市经济社会发展取得多项积极成果。大多数指标均达到或超过计划目标，其中经济增长率达10.12%，财政收入超过1000万亿元，公共投资资金到位率达100%，社会保障工作继续受到重视和关怀。
 
 阮文得常务副书记强调，此次赠送的200份礼物，体现了市领导对一直以来支持胡志明市发展、为城市建设作出贡献的群众的关怀与感谢。阮文得同志希望群众继续努力克服困难，为城市发展作出贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0041-4899.jpeg&q=75"></div><p align="center"><em>Xa_hoi</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0041-4899.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Xa_hoi</em></p>
 
 市委常务副书记阮文得向人民赠送礼物。越勇摄
 
@@ -2868,7 +2922,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 据气象水文部门消息，此次冷空气湿度较高，将带来阴雨寒冷天气。冷空气从今晚（12月31日）傍晚开始影响北部，元旦当天北部天气转冷。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0022-950.jpeg&q=75"></div><p align="center"><em>连日来，河内清晨出现轻雾。据预报，河内今晚及明天将有小雨。福厚摄</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0022-950.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>连日来，河内清晨出现轻雾。据预报，河内今晚及明天将有小雨。福厚摄</em></p>
 
 据国家气象水文预报中心消息，今天（12月31日）上午，亚洲大陆中心地区的冷空气正向南移动。今晚傍晚至夜间，冷空气开始影响北部东区，随后于元旦（2027年1月1日）扩展至北部其他地区、中部北区及中部中区部分地区。
 
@@ -2900,7 +2954,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 据越通社报道，受冷空气增强影响，12月31日夜间起，北部和中部北面地区天气转冷，北部山区局地出现强冷、严寒天气。1月2日起，冷空气将进一步增强。北部地区最低气温普遍为11至14摄氏度，山区低于8摄氏度；中部北面地区为14至17摄氏度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_30%2Flang-son-nguoi-dan-vung-nui-cao-ung-pho-voi-ret-dam-ret-hai-9171.jpeg&q=75"></div><p align="center"><em>谅山省友连乡居民夜间在户外摆摊时生火取暖。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_30/lang-son-nguoi-dan-vung-nui-cao-ung-pho-voi-ret-dam-ret-hai-9171.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>谅山省友连乡居民夜间在户外摆摊时生火取暖。</em></p>
 
 据国家气象水文预报中心预测，12月31日夜间至2027年1月1日，冷空气将影响北部东面，随后扩展至北部其他地区、中部北面和中部中心部分地区。同期，北部地区有分散性降雨或小雨。1月1日起，北部和中部北面天气转冷；1月2日夜间起，北部山区和丘陵地区出现强冷、严寒天气。河内将有分散性降雨，最低气温为12至14摄氏度。
 
@@ -2926,7 +2980,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 12月30日下午，胡志明市人民议会2号代表小组举行第十一届胡志明市人民议会第八次会议结束后与富利坊选民接触。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_30%2F2aoborn7s10nnazly1nf5hgfiza9l2m16iwyaves-1830.jpg&q=75"></div><p align="center"><em>胡志明市人民议会主席武文明在富利坊选民接触会议上致辞。图：维陈</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_30/2aoborn7s10nnazly1nf5hgfiza9l2m16iwyaves-1830.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市人民议会主席武文明在富利坊选民接触会议上致辞。图：维陈</em></p>
 
 会上，富利坊选民及退休干部对胡志明市2026年取得的突出结果及成就表示欣喜，尤其是完成两位数经济增长目标。
 
@@ -2936,7 +2990,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 胡志明市人民议会主席武文明代表2号代表小组记录并采纳选民的意见与建议，同时要求地方和各职能部门认真研究、妥善解决选民提出的问题。胡志明市人民议会主席建议地方主动协助并解决属于职权范围内的问题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_30%2F2aoborn7sawnfcafwg3vnp3nsoo12frpchkklbve-7547.jpg&q=75"></div><p align="center"><em>hoi-nghi-tiep-xuc-cu-tri-phuong-phu-loi-chieu-30-12-anh-duy-tran</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_30/2aoborn7sawnfcafwg3vnp3nsoo12frpchkklbve-7547.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>hoi-nghi-tiep-xuc-cu-tri-phuong-phu-loi-chieu-30-12-anh-duy-tran</em></p>
 
 ﻿12月30日下午，富利坊选民接触会议现场。图：维陈
 
@@ -2952,13 +3006,13 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 据越通社报道，12月30日，公安部出入境管理局举行2026年出入境领域行政手续办理及航空安全保障工作对话会。出入境管理局局长高明玄少将主持会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_30%2F1000075595-4218.jpg&q=75"></div><p align="center"><em>税务与出入境数据实现互联互通：逾25万例暂缓出境措施获解除。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_30/1000075595-4218.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>税务与出入境数据实现互联互通：逾25万例暂缓出境措施获解除。图自越通社</em></p>
 
 在会上，出入境管理局通报了与税务局协同落实政府2026年12月25日签发的关于实施税收管理法相关规定特殊政策的第51/2026/NQ-CP号《决议》的情况，旨在为纳税人纾困解难。
 
 高明玄表示，针对欠税人员被限制出境问题引起社会舆论高度关注这一实际情况，该局已主动与税务局进行直接交流与工作对接。双方共同梳理、掌握了社会舆情以及各国际航空港的实际运行情况，重点聚焦内牌国际机场和新山一国际机场。越南政府已作出指示并颁布第51号《决议》，旨在为纳税人及公民办理出入境手续创造便利条件、纾困解难。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_30%2F1000075596-2986.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_30/1000075596-2986.jpg?w=1200&ssl=1&quality=75"></div>
 
 出入境管理局局长高明玄少将主持会议。图自越通社
 
@@ -2988,94 +3042,32 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 乂安省公安厅最近在该省东城乡东山村人口密集居民区的房屋中，发现一起圈养老虎事件。至少2只老虎已被麻醉并移出现场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_30%2F1-435.jpg&q=75"></div><p align="center"><em>职能力量封锁圈养老虎事件现场。图：春萱</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_30/1-435.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>职能力量封锁圈养老虎事件现场。图：春萱</em></p>
 
 到12月30日中午，乂安省公安厅仍在对东城乡东山村的案发现场进行封锁和勘查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_30%2F2-6748.jpg&q=75"></div><p align="center"><em>luc-luong-chuc-nang-dua-ho-da-duoc-gay-me-len-xe-thung</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_30/2-6748.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>luc-luong-chuc-nang-dua-ho-da-duoc-gay-me-len-xe-thung</em></p>
 
 ﻿职能力量将已麻醉的老虎抬上厢式货车。图：春萱
 
 发现被圈养虎只的房屋位于人口稠密的居民区。职能力量已对至少2只老虎进行麻醉，并将其送上厢式货车，以服务于调查和处理工作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_30%2F3-9851.jpg&q=75"></div><p align="center"><em>mot-ca-the-ho-duoc-phat-hien-tai-can-nha-o-xom-dong-son</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_30/3-9851.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>mot-ca-the-ho-duoc-phat-hien-tai-can-nha-o-xom-dong-son</em></p>
 
 ﻿在东山村民宅内发现的一只老虎。图：春萱
 
 目前，各职能单位正在检查、核实被圈养老虎的来源、数量及体重。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_30%2F4-6549.jpg&q=75"></div><p align="center"><em>dong-dao-nguoi-dan-tap-trung-theo-doi-vu-viec</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_30/4-6549.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>dong-dao-nguoi-dan-tap-trung-theo-doi-vu-viec</em></p>
 
 民众聚集围观。图：春萱
 
 东城乡人委会领导表示，地方政府正与乂安省公安厅及相关单位配合处理此事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_30%2F5-1677.jpg&q=75"></div><p align="center"><em>luc-luong-chuc-nang-dua-mot-ca-the-ho-da-duoc-gay-me-ra-khoi-khu-vuc-nuoi-nhot</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_30/5-1677.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>luc-luong-chuc-nang-dua-mot-ca-the-ho-da-duoc-gay-me-ra-khoi-khu-vuc-nuoi-nhot</em></p>
 
 ﻿职能力量将一只已麻醉的老虎带离圈养区域。图：春萱
 
 此前，2021年8月初，乂安省公安厅对都城乡（现为东城乡）2个民户进行突击检查，发现17只被非法圈养的成年老虎。在对这些老虎实施麻醉并将其从民宅转移后，8只死亡。
 
 標籤：老虎、圈养、居民区、民宅、麻醉、现场、职能力量、非法圈养、突击检查
-
-
----
-### 营救3名在林同省海域遇险船员
-
-*2026-12-30 11:16｜进胜*
-
-清海边防哨所与林同省边防部队第2海队配合，在进城坊海域成功救起一艘发生故障并随波漂流的驳船上的3名船员。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2026_12_30%2Fnan-517jpg-6350.jpg&q=75"></div><p align="center"><em>职能力量为遇险获救船员进行健康检查。</em></p>
-
-12月30日，清海边防哨所就该起海上驳船遇险事故提交正式报告。
-
-据初步核实信息，涉事编号PT-2116的机动驳船，载重吨位590吨，船长49.7米，隶属于光辉贸易股份公司，由范文宝（1991年出生，籍贯宁平省）驾驶，船上另载有2名船员。该驳船装载抽砂管道，原定航线是由胡志明市芹盛驶往宁平省金山。
-
-12月29日晚上7时左右，该驳船在航行途中遭遇大浪袭击，海水涌入机舱导致船只完全丧失动力。船员随即抛锚试图抢修排除故障，但驳船仍持续随海流漂移。
-
-所幸于12月30日凌晨零时47分，海上搜救力量已顺利抵近遇险驳船，将全部3名船员安全转移至公务快艇，并于同日凌晨1时30分平安抵达藩切港。经现场医疗检查，3名获救船员的身体状况与精神状态均稳定。
-
-至同日清晨6时左右，该遇险驳船在距离海岸线约80米处搁浅。此时机舱内积水水位已达约1米，船体面临沉没风险，且船上仍存有约2000公升柴油（DO）。
-
-目前，清海边防哨所正积极协同船主，并向林同省边防部队指挥处报告，抓紧部署打捞及事故处置方案，同时配合各有关职能力量全力防范海上溢油风险。
-
-標籤：林同省、驳船、海上搜救力量、清海边防哨所、林同省边防部队、第2海队、船员、抽砂管道、胡志明市芹盛、宁平省金山
-
-
----
-### 逾300工会会员在黎氏莲公园点烛缅怀英烈
-
-*2026-12-30 10:21｜孟胜*
-
-12月29日晚上，胡志明市劳动联团在胡志明市和兴坊黎氏莲文化公园隆重举行了向英雄烈士敬献鲜花、敬香及点烛致敬仪式，共吸引逾300名工会干部与会员参加。
-
-胡志明市祖国阵线及各团体党委专职副书记阮氏雪明出席仪式。胡志明市劳动联团副主席冯泰光担任代表团团长。
-
-在庄严肃穆、虔诚崇敬且怀着无限感恩之情的氛围中，全体代表敬献鲜花、点燃蜡烛，默哀1分钟，深切缅怀陈富总书记以及为祖国独立、自由英勇献身的各位英雄烈士。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2026_12_30%2F1-dsc-1753-8147-1059.jpg&q=75"></div>
-
-﻿与会代表点烛致敬并敬香缅怀陈富总书记。
-
-随后，代表团前往烈士英名碑亭、1968年戊申春节总进攻牺牲英雄烈士纪念碑，以及供奉英雄烈士黎氏莲与陈文矫的纪念场所敬香致意。在烈士遗骸安放灵堂前，各位代表虔诚敬香并献上一枝枝白菊，向在此地获搜寻并归集的英烈们表达深切感恩与崇高敬意。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2026_12_30%2F2-dsc-1836-5145-9020.jpg&q=75"></div>
-
-﻿与会代表敬献白菊向各位烈士表达感恩之情。
-
-截至12月29日，历经6个多月的持续搜寻，各有关力量已在黎氏莲公园区域累计归集1333具烈士遗骸。其中，731具烈士遗骸已隆重举行追悼与安葬仪式；第二批共归集602具烈士遗骸（仅12月29日当天便新搜寻发现5具遗骸）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2026_12_30%2F3-cac-luc-luong-thuc-hien-nhiem-vu-tim-kiem-quy-tap-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-ngay-29-12-5437.jpg&q=75"></div><p align="center"><em>3-Các lực lượng thực hiện nhiệm vụ tìm kiếm, quy tập hài cốt liệt sĩ tại Công viên Lê Thị Riêng, ngày 29-12.jpg</em></p>
-
-﻿12月29日，各有关力量在黎氏莲公园执行烈士遗骸搜寻与归集任务。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fvjwqcqjwp%2F2026_12_29%2Fdsc-1759-2999.jpg.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fvjwqcqjwp%2F2026_12_29%2Fdsc-1784-740.jpg.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fvjwqcqjwp%2F2026_12_29%2Fdsc-1826-6580.jpg.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fvjwqcqjwp%2F2026_12_29%2Fdsc-1847-1401.jpg.webp&q=75"></div>
-
-標籤：胡志明市、黎氏莲公园、烈士遗骸、追悼与安葬仪式、1968年戊申春节总进攻牺牲英雄烈士纪念碑、英雄烈士、黎氏莲、陈文矫、陈富总书记、胡志明市祖国阵线及各团体党委专职副书记

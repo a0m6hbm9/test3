@@ -1,3 +1,57 @@
+### 韩江灯火辉煌 迎接2027年新年【组图】
+
+*2027-01-01 08:01｜更新：2027-01-01 09:50｜Nhan Dan Online*
+
+新年伊始，韩江宛如一座灯光舞台，高空、低空绽放的烟花交相辉映。五彩缤纷的烟花与夜空交相辉映，倒映在水面上，为岘港成为直辖市30周年庆典留下了深刻的印象。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTzGS6SAoMnpj4aR2IR1DNWd%2F02-2428.jpg.avif&q=75"></div>
+
+“点亮韩江”5公里赛跑拉开了2026年12月31日晚韩江迎接2027年新年庆祝活动的序幕。许多家庭和孩子们兴致勃勃地在灯火辉煌的龙桥下奔跑。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTzOUtd5gFb_DjdmRfiYb_3M%2F03-7143.jpg.avif&q=75"></div>
+
+一群身着色彩鲜艳的服装的运动员手拉手跑过龙桥，为年底夜晚营造了充满活力的氛围。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTznAQE7SBImbJcDR3s5ajb7%2F04-2952.jpg.avif&q=75"></div>
+
+随着旧年与新年交接的临近，韩江水面上变得更加热闹，装饰着彩灯的游船和船只沿着江面驶向市中心。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTwnatsllqy_GY54z1l_0o40%2F05-8984.jpg.avif&q=75"></div>
+
+在关键时刻到来之前，一队队装饰着鲜花的船只同时聚集在韩江上，五彩缤纷的灯光倒映在水面上。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTzr0jRxdhRFqENAyspG1V3Z%2F06-1860.jpg.avif&q=75"></div>
+
+在桥上和韩江两岸，成群的当地居民和游客挤在视野开阔的地方，举着手机，等待着迎接2027年新年的到来。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTyHuPJM8yiClloJUmbHTvSE%2F07-7326.jpg.avif&q=75"></div>
+
+2027 年 1 月 1 日 零时整，一连串的烟花同时照亮了白藤步行街，与江上游轮的耀眼灯光交相辉映。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTyIWJi8uEZCupNYI3ocNS81%2F08-7318.jpg.avif&q=75"></div>
+
+在阮文追大桥的高空烟花表演点，成簇的绿色、紫色和黄色烟花摩天轮上空不断绽放。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTx3vattrE3uZ4TZQH9S5xHB%2F09-2485.jpg.avif&q=75"></div>
+
+烟花表演持续了约 10 分钟，但具有特殊的意义，它既迎接 2027 年的到来，也庆祝了岘港成为直辖市 30 周年（1997 .1 .1~ 2027 . 1 . 1 ）。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrNXndVCa6lUlANPM9FHHBsKE9gox_SjDma4hxU4Te9Av/10-5348.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+一群悬挂着国旗的船只在韩江中央同时燃放烟花，在水面上反射出耀眼的光柱。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrNXndVCa6lUlANPM9FHHBsIRbvVrCH2pJKYz_vVnKj-y/11-1368.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+2027 年新年伊始的时刻，紫色、白色、黄色和绿色的烟花继续在摩天轮周围绽放。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrNXndVCa6lUlANPM9FHHBsJkpO7TDRR6PxT9F2Vf6fH0/12.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+一簇簇高空烟花将韩江上空染成一片红色，为下方色彩鲜艳、装饰着鲜花的船只提供了绝佳的背景。
+
+標籤：韩江、岘港、烟花、'韩江、烟花'
+
+
+---
 ### 越共中央总书记、国家主席苏林关于越南主办2027年APEC领导人会议的寄语
 
 *2027-01-01 07:11｜更新：2027-01-01 07:43｜Nhan Dan Online*
@@ -78,7 +132,7 @@
 
 外国游客高兴地体验新年气氛以及河内市民在步行街上的热闹生活节奏。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iEF33h72agYeg0WRe-p5gTr6i8XGAg6_BoIxTfy4bBjwNjNGvLHoTm4iqV0DQ2f6sHA%2Fhoan-kiem-8914.png.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iEF33h72agYeg0WRe-p5gTr6i8XGAg6_BoIxTfy4bBjwNjNGvLHoTm4iqV0DQ2f6sHA/hoan-kiem-8914.png.avif?w=800&ssl=1&quality=1"></div>
 
 首都市民傍晚就来到还剑湖区域，享受迎接新年的热闹气氛。
 
@@ -86,7 +140,7 @@
 
 亲朋好友在街上合影、等候观看迎接2027新年的烟花。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iEF33h72agYeg0WRe-p5gTr4aki06jziIVdX19-V-b7p6jNGvLHoTm4iqV0DQ2f6sHA%2Fhoan-kiem-6034.png.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iEF33h72agYeg0WRe-p5gTr4aki06jziIVdX19-V-b7p6jNGvLHoTm4iqV0DQ2f6sHA/hoan-kiem-6034.png.avif?w=800&ssl=1&quality=1"></div>
 
 一对情侣相处的小瞬间。
 
@@ -94,11 +148,11 @@
 
 夜越深，还剑湖中心区域的气氛越热闹，涌向这里的人流越多。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iEF33h72agYeg0WRe-p5gTr6lkt_ukAcsHhNhvfVm3iptjNGvLHoTm4iqV0DQ2f6sHA%2Fhoan-kiem-8296.png.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iEF33h72agYeg0WRe-p5gTr6lkt_ukAcsHhNhvfVm3iptjNGvLHoTm4iqV0DQ2f6sHA/hoan-kiem-8296.png.avif?w=800&ssl=1&quality=1"></div>
 
 还剑湖周边的步行街成为市民和游客相聚、游玩之地。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iEF33h72agYeg0WRe-p5gTr5l699GtLHkywg6xVA0ondwjNGvLHoTm4iqV0DQ2f6sHA%2Fhoan-kiem-4347.png.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iEF33h72agYeg0WRe-p5gTr5l699GtLHkywg6xVA0ondwjNGvLHoTm4iqV0DQ2f6sHA/hoan-kiem-4347.png.avif?w=800&ssl=1&quality=1"></div>
 
 每个老年人、青年和小朋友都似乎在还剑湖畔找到迎接新年的喜悦。
 
@@ -361,62 +415,6 @@
 越南文化日在创办首年便展现出强大的影响力和传播力，有助于彰显文化和人在国家发展战略中的重要地位，同时提高民众在日常生活中保护和弘扬文化价值的意识。（完）
 
 標籤：越南文化日、2026年文化领域、河内还剑湖、'越南文化日、河内还剑湖'
-
-
----
-### 2026年全国新闻出版工作会议【组图】
-
-*2026-12-31 11:37｜Nhan Dan Online*
-
-12月30日下午，越共中央宣教部同文化体育与旅游部、越南新闻工作者协会和越南出版协会在河内召开2026年全国新闻出版工作会议。越共中央政治局委员、中央书记处书记、中央宣教部部长郑文决出席并主持会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmemtlozc-GdfBirxoYjBdoWdR4MNkuW5yKhx9mYhC_f2%2Fbaochi1.jpg.avif&q=75"></div>
-
-越共中央宣教部部长郑文决与各位代表参观会议图片展区。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmemtlozc-GdfBirxoYjBdoVHqvzGDqNvpyhF8Gx2K2nQ%2Fbaochi2.jpg.avif&q=75"></div>
-
-越共中央宣教部部长郑文决与各位代表参观会议数字化转型展区。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmemtlozc-GdfBirxoYjBdoX5QEISfieBXiq5L23KYtfR%2Fbaochi3.jpg.avif&q=75"></div>
-
-越共中央宣教部部长郑文决出席2026年全国新闻出版工作会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmemtlozc-GdfBirxoYjBdoVJOiQQCnsfnmwJ9nKblFXI%2Fbaochi4.jpg.avif&q=75"></div>
-
-出席2026年全国新闻出版工作会议的各位代表。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmemtlozc-GdfBirxoYjBdoUW_3GfD8dwl5QbOK2zNCCK%2Fbaochi5.jpg.avif&q=75"></div>
-
-会议主席团主持2026年全国新闻出版工作会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmemtlozc-GdfBirxoYjBdoUWljF9PpM7K4K651X8DHOO%2Fbaochi6.jpg.avif&q=75"></div>
-
-越共中央宣教部部长郑文决在会上发表指导性讲话。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmemtlozc-GdfBirxoYjBdoX_qzYL9h6UL94U_CzcH2aX%2Fbaochi7.jpg.avif&q=75"></div>
-
-越共中央宣教部副部长阮文战作了主题为“中央关于新闻出版工作的新指示、新规定的重点和核心内容”的专题发言。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmemtlozc-GdfBirxoYjBdoVSjHGqjmZiOAIpQHIFj0AC%2Fbaochi8.jpg.avif&q=75"></div>
-
-越共中央委员、越南《人民报》社总编辑、中央宣教部副部长、越南新闻工作者协会主席黎国明在开幕式上致辞。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmemtlozc-GdfBirxoYjBdoW_VUw3YAa_Pj6MRqDA1XQ_%2Fbaochi9.jpg.avif&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmemtlozc-GdfBirxoYjBdoVwSOZFRwWGmIkFLoK1oPth%2Fbaochi10.jpg.avif&q=75"></div>
-
-越南电视台台长、中央宣教部副部长阮青林在会上致辞。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmemtlozc-GdfBirxoYjBdoUXj2z5cZuwpDYNwh-4akUV%2Fbaochi11.jpg.avif&q=75"></div>
-
-越南之声广播电台台长、中央宣教部副部长杜进士在会上作交流发言。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmemtlozc-GdfBirxoYjBdoWDU0DXjJDsHytZBYSgVfB6%2Fbaochi12.jpg.avif&q=75"></div>
-
-越共中央宣教部部长郑文决向在新闻出版工作中取得优异成绩的集体颁发中央宣教部奖状。
-
-標籤：越共中央宣教部、新闻出版工作、全国新闻出版工作会议、'越共中央宣教部、全国新闻出版工作会议'
 
 
 ---

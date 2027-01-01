@@ -10,7 +10,7 @@
 
 Published 1 January 2027 12:08 pm
 
-Updated 25 min ago, 1:02 pm
+Updated 1 hr ago, 1:02 pm
 
 澳洲 Flinders University 一名心理學家表示，目標的規模、周詳的計劃及切合個人需要，是元旦煙花過後仍能堅持實踐新年目標的關鍵。
 
@@ -74,7 +74,7 @@ Flinders University 心理學家兼作家弗伯博士 (Dr Gareth Furber) 表示�
 
 Published 1 January 2027 10:45 am
 
-Updated 1 hr ago, 12:05 pm
+Updated 2 hrs ago, 12:05 pm
 
 美國政界人士早前就國家安全及就業問題敲響警鐘，美國總統特朗普 (Donald Trump) 於澳洲東部夏令時間周四簽署法案，禁止中國汽車進入美國市場至少至 2042 年。
 

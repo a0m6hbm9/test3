@@ -310,6 +310,98 @@
 
 
 ---
+### 5000架无人机点亮中国香港夜空 展现“中华文化瑰宝”
+
+*2027-01-01 09:50｜李志华*
+
+12月30日晚，中国香港红磡新海滨上空上演的5000架无人机汇演点亮维多利亚港夜空。
+
+標籤：中国、香港、红磡、无人机汇演、维多利亚港、视觉盛宴
+
+
+---
+### 喜迎2027新年
+
+*2027-01-01 09:49｜小新－黄朝－阮享－顺安*
+
+从12月31日晚上7时30分起，"Tiger Remix 2027—City of Dreams"大型音乐会在阮惠步行街（胡志明市西贡坊）热烈举行，带来精彩纷呈、活力四射的表演节目。该音乐晚会拉开了市中心区系列迎新年活动的序幕。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/1-2143.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>"Tiger Remix 2027—City of Dreams"大型音乐会开幕。图：黄朝</em></p>
+
+"Tiger Remix 2027—City of Dreams"大型音乐会免费开放，迎来数万名市民和国内外游客。活动是全国规模较大的迎新年直播点之一，由越南电视台（VTV）现场直播。
+
+音乐会结束后，2027年1月1日零时至零时15分，胡志明市在8个地点举行艺术烟花表演。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/2-1634.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>ron-rang-chao-nam-moi-2027</em></p>
+
+﻿The Flob乐队演出。图：黄朝
+
+2026年12月31日和2027年1月1日两晚，胡志明市人委会办事处、Rex酒店和市立大戏院临街门面举行艺术灯光和3D图像投影表演。市中心区多条街道也装饰了艺术灯饰，喜迎新年。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/3-3724.jpg?w=1200&ssl=1&quality=75"></div>
+
+众多观众兴致勃勃地欣赏“Tiger Remix 2027 - City of Dreams” 大型音乐会。图：黄朝
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/4-1410.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>4.ron-rang-chao-nam-moi-2027</em></p>
+
+﻿民众聚集在胡志明市人委会办事处前游玩。图：黄朝
+
+同在12月31日晚上，在辞别2026年、迎接2027年之际，胡志明市美术协会举行第22届"仁爱"展览，展出223位作者的278幅绘画及陶瓷作品。售画所得将用于帮助年长、患病和贫困的会员，作为新春时节一份有意义的礼物。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/5-2795.jpg?w=1200&ssl=1&quality=75"></div>
+
+﻿第22届“仁爱”展览。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/6-6523.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>6.weron-rang-chao-nam-moi-2027bp</em></p>
+
+﻿"Ha Noi Countdown 2027"迎新年庆典于2026年12月31日20时开始。
+
+* 2027年1月1日零时整，河内还剑湖上空绽放五彩缤纷的烟花，标志着新旧年交替进入2027年的时刻。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/7-1550.jpg?w=1200&ssl=1&quality=75"></div>
+
+﻿2027年1月1日零时整，还剑湖上空烟花璀璨绽放。图：顺安
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/8-2800.jpg?w=1200&ssl=1&quality=75"></div>
+
+﻿还剑湖燃放1148枚高空烟花弹和60组低空烟花，持续15分钟。图：顺安
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/9-8400.jpg?w=1200&ssl=1&quality=75"></div>
+
+此外，河内还设有4个烟花燃放点，包括西湖、美亭F1赛车场、文馆湖及Mailand Hanoi City都市区，供民众观赏。图：顺安
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/10-4741.jpg?w=1200&ssl=1&quality=75"></div>
+
+﻿西湖上空高空与低空烟花交相辉映。
+
+標籤：迎接新年、大型音乐会、Tiger Remix、艺术烟花、灯光艺术、3D图像投影、美术协会、仁爱展览、绘画作品
+
+
+---
+### 《西贡解放报》在数字平台推出“胡志明文化空间”专栏
+
+*2027-01-01 09:39｜《西贡解放报》*
+
+为落实党中央政治局2026年7月13日颁布关于“在新发展阶段加强学习、效法胡志明思想、道德与作风” 的第07号《指示》，以及胡志明市市委常务处2026年8月22日颁布关于在新发展阶段继续建设并有效发挥胡志明文化空间作用的第21号《指示》，重点从追求数量转向注重实效、深化内涵和应用数字化转型，《西贡解放报》推出数据新闻项目，助力胡伯伯的遗产与思想更加贴近国内外公众。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_01/khong-gian-van-hoa-hcm-2562.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>《西贡解放报》在数字平台推出“胡志明文化空间”专栏</em></p>
+
+2027年1月1日，《西贡解放报》在《西贡解放报》电子版推出“胡志明文化空间”专栏，网址： https://www.sggp.org.vn/khong-gian-van-hoa-hcm
+
+“胡志明文化空间”不仅是一个普通的信息专栏，更定位为一项大型数据新闻项目，旨在保存并系统性整理相关文献、图片、音频、作品及新闻报道，尤其是《西贡解放报》刊登过的有关胡志明主席的资料与文章。所有数据均取自官方来源，其中包括《西贡解放报》丰富且独具特色的资料，并将定期更新。
+
+依托数字基础设施，该项目将进一步扩大传播范围。偏远地区读者、海外侨胞及国际友人均可便捷地了解胡志明主席的生平、事业与思想。对于干部、党员、武装力量、青年、共青团员及新闻工作者而言，这是开展政治活动、传统教育，以及推动学习和效法胡志明主席思想落到实处的直观资料来源。
+
+该专题页面设于“政治”栏目下的“胡志明文化空间”，并科学设置4个子栏目，根据内容及呈现方式进行分层编排。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_01/khong-gian-van-hoa-hcm-1-6839.jpg?w=1200&ssl=1&quality=75"></div>
+
+值此2027年新年伊始之际，《西贡解放报》电子版推出的“胡志明文化空间”，期待成为数字时代全国读者可信赖、内容丰富且生动的知识交流平台。
+
+標籤：西贡解放报、胡志明文化空间、胡志明思想、胡志明主席、胡伯伯、第07号指示、第21号指示、数据新闻
+
+
+---
 ### 特朗普任命环保署署长兼任美常驻联合国代理代表
 
 *2027-01-01 09:15*
@@ -328,7 +420,7 @@
 
 2027年1月1日零时整，胡志明市居民、30岁的阮琼英通过自然分娩迎来首个孩子——一名体重3.8公斤的男婴，成为慈裕医院2027年首位新生儿。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_01%2Fcong-dan-nhi-2027-4679.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_01/cong-dan-nhi-2027-4679.jpg?w=1200&ssl=1&quality=75"></div>
 
 2027年伊始在慈裕医院通过剖腹产出生的婴儿。（图：成安）
 
@@ -340,7 +432,7 @@
 
 在雄王医院，值班组组长黄氏清草医生表示，新年伊始的第一时间，医院迎来了4名新生儿。其中最早出生的是孕妇H.T.C.T.的孩子，于2027年1月1日零时整通过自然分娩出生。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_01%2Fcong-dan-nhi-2027-1-5896.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_01/cong-dan-nhi-2027-1-5896.jpg?w=1200&ssl=1&quality=75"></div>
 
 慈裕医院副院长、二级专科医生范清海与医疗团队向陈氏美玲一家赠送礼物。（图：成安）
 
@@ -354,7 +446,7 @@
 
 据南部气象水文台消息，1月1日上午，新年首日，南部地区及胡志明市普遍少雨、天气晴朗，有地方出现高温天气。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fimg-5408-8837jpeg-3072.jpg&q=75"></div><p align="center"><em>12月31日晚上，市民在胡志明市中心区游玩，等待迎接2027年新年。图：黄朝</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/img-5408-8837jpeg-3072.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月31日晚上，市民在胡志明市中心区游玩，等待迎接2027年新年。图：黄朝</em></p>
 
 最高气温约为32至35摄氏度，局部地区超过35摄氏度。傍晚和夜间无雨。
 
@@ -380,31 +472,31 @@
 
 12月31日晚上，“Coastal Countdown——唤醒黎明浪潮” 迎接新年艺术节目在三胜塔广场（胡志明市头顿坊）举行，在海边为观众献上音乐、灯光和烟花盛宴。活动为市民和游客打造迎接新年的相聚之地，也传递胡志明市充满活力、现代化、迈向广阔海洋的信息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F1-3472.jpg&q=75"></div><p align="center"><em>“唤醒黎明浪潮”节目中的一项演出。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/1-3472.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“唤醒黎明浪潮”节目中的一项演出。</em></p>
 
 出席活动有党中央委员、胡志明市市委副书记、市越南祖国阵线委员会主席阮福禄，胡志明市市委副书记邓明通，以及众多国内外居民和游客。
 
 夜幕初降，节日气氛便已弥漫整个三胜塔广场。三层舞台配备现代化的LED屏幕、音响和灯光系统，在面朝大海的广场上营造规模宏大的演出空间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F2-6919.jpg&q=75"></div><p align="center"><em>chuong-trinh-quy-tu-nhieu-nghe-si-noi-tieng</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/2-6919.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chuong-trinh-quy-tu-nhieu-nghe-si-noi-tieng</em></p>
 
 ﻿节目汇聚了众多知名艺人。
 
 开场亮点是文艺节目《唤醒黎明浪潮》，重现从胡志明市中心区前往头顿海滨地区的旅程。通过音乐、舞蹈与舞台技术相结合的表演形式，生动展现了苏醒的大海、涌动的海浪以及冉冉升起的太阳。“浪友” 形象—青春、活力、热爱探索精神的象征，引领观众踏上贯穿整场晚会的艺术行程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F3-8003.jpg&q=75"></div><p align="center"><em>cac-ban-tre-tham-gia-chuong-trinh</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/3-8003.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>cac-ban-tre-tham-gia-chuong-trinh</em></p>
 
 ﻿年轻人参加节目。
 
 音乐之夜以“唤醒”（Awakening）、“享受”（Riding）和“闪耀”（Shining）三个章节为贯穿主题，汇聚了众多深受年轻人喜爱的艺人和乐队。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F4-7597.jpg&q=75"></div><p align="center"><em>hon-40000-nguoi-dan-dia-phuong-va-du-khach-da-hoa-cung-khong-khi-soi-dong-cua-chuong-trinh-chao-don-nam-moi</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/4-7597.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>hon-40000-nguoi-dan-dia-phuong-va-du-khach-da-hoa-cung-khong-khi-soi-dong-cua-chuong-trinh-chao-don-nam-moi</em></p>
 
 ﻿超过4万名当地居民和游客共同融入迎接新年的热烈氛围。
 
 特别是，备受期待的新旧年交替时刻，有集体倒数和持续15分钟的艺术烟花表演，从2027年1月1日0时开始。数万名观众一同望向舞台，寄托对新年顺遂成功、开启更多美好新篇的期盼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F5-7539.jpg&q=75"></div><p align="center"><em>phao-hoa-ruc-ro-tren-bien-vung-tauCho đến nay, cuộc hội thoại này có hữu ích với bạn không?</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/5-7539.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>phao-hoa-ruc-ro-tren-bien-vung-tauCho đến nay, cuộc hội thoại này có hữu ích với bạn không?</em></p>
 
 ﻿头顿海滨烟花绚丽夺目。
 
@@ -426,7 +518,7 @@
 
 在北部地区，国家气象水文预报中心表示，冷空气已逼近北部边境，预计从12月31日晚上开始产生影响，并从1月2日起进一步增强。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2F1kb5r6rrd-8s14a0-6814jpeg-8512.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_31/1kb5r6rrd-8s14a0-6814jpeg-8512.jpg?w=1200&ssl=1&quality=75"></div>
 
 2026年最后一天，河内街头无雨，天气寒冷。图：福厚
 
@@ -435,94 +527,6 @@
 自1月1日起，清化省至顺化市区域有雨或阵雨。从1月2日傍晚至1月3日，广治省至岘港市以及广义省东面区域出现降雨和中雨，局部地区有大雨。
 
 標籤：南部气象水文台、气温、冷空气、南部东区、河内、国家气象水文预报中心、小雨、阵雨、降雨
-
-
----
-### 风牙-格邦入选2027年全球十大探险旅游目的地
-
-*2026-12-31 22:03*
-
-据越通社报道，12月31日，广治省风牙-格邦国家公园管委会领导代表表示，美国《福布斯》（Forbes）杂志日前刊登了由旅游公司PlanetaEXO评选的“2027年全球十大探险旅游目的地”榜单。在这份榜单中，风牙-格邦国家公园位列第10名，也是越南唯一入选的代表。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2Fpotal-unesco-vinh-danh-phong-nha-ke-bang-la-khu-du-tru-sinh-quyen-the-gioi-8808987-5552.jpeg&q=75"></div><p align="center"><em>韩松洞探险行程要求游客穿越丛林、涉过溪流，并在洞穴内部进行探索和露营。每年仅限约1000名游客参与这一行程。</em></p>
-
-该榜单基于对约5.85万篇评论、文章、视频及访谈的研究编制而成，涵盖20多种语言，并有来自61个国家的661名旅游内容创作者、旅行社及记者参与提供信息支持。
-
-在介绍风牙-格邦国家公园时，《福布斯》杂志特别强调了韩松洞（Sơn Đoòng）的独特魅力，包括其地下暗河系统、巨大的钟乳石柱以及洞内自然形成的原始森林。在地质、地貌、自然景观及独特生态系统方面的非凡价值，使其对热衷于探索、体验和探险旅游的游客产生了强大吸引力。
-
-韩松洞探险行程要求游客穿越丛林、涉过溪流，并在洞穴内部进行探索和露营。每年仅限约1000名游客参与这一行程。据《福布斯》杂志发布的信息，韩松洞探险游的价格为每人3000美元，且2027年和2028年两年间的名额均已订满。
-
-除了韩松洞之外，《福布斯》杂志还介绍了风牙-格邦国家公园内其他独特洞穴系统的探索行程，如巴洞（Hang Ba）、奥维尔洞（Hang Over）和皮格米洞（Hang Pygmy）。游客体验风牙-格邦探险旅游产品的最佳推荐时间为每年的2月至8月。
-
-位居榜单首位的是卢旺达和乌干达的森林地区。随后的名次依次归属巴西、阿曼、印度尼西亚、美国、新西兰、约旦和厄瓜多尔的旅游目的地。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2Fheaven-cave-9045.jpeg&q=75"></div>
-
-风牙-格邦的天堂洞。
-
-风牙-格邦国家公园是获联合国教科文组织（UNESCO）认定的世界自然遗产，在地质、地貌、生物多样性及生态系统方面具有突出价值。2026年，风牙-格邦国家公园继续在世界旅游奖（WTA）评选中荣膺“亚洲领先国家公园”和“越南领先自然目的地”称号。
-
-2026年，广治省全省预计接待游客1061万人次，较2025年增长10.52%，完成年度计划的100.47%。其中，国内游客预计达1009.2万人次，国际游客达51.8万人次，同比增长15.11%。旅游总收入预计达12.21万亿元，增长10.52%。仅风牙-格邦国家公园各景区景点就接待游客近104万人次，实现营收约3800亿元。
-
-风牙-格邦持续获得国际权威机构和媒体的推荐，有助于提升广治省的旅游地位、推广旅游品牌、拓展国际客源市场，为发展高质量旅游产品创造动力，同时保护和弘扬世界自然遗产价值。
-
-2027年，广治省将承办主题为“广治——璀璨奇观之境，神圣火土之乡”的国家旅游年。当地提出接待游客1200万至1350万人次的目标，其中包括国际游客100万至120万人次，旅游总收入达15.6万亿至17.5万亿元。自然探索、洞穴及探险旅游将继续被确定为主力产品集群之一，助力旅游业成为该省的支柱经济产业。
-
-標籤：风牙-格邦国家公园、原始森林、洞穴系统、世界自然遗产、联合国教科文组织、世界旅游奖、国际游客、韩松洞（Sơn Đoòng）、巴洞（Hang Ba）、奥维尔洞（Hang Over）
-
-
----
-### 2027年元旦：文化、艺术与旅游系列活动精彩纷呈
-
-*2026-12-31 21:07｜小新－诗红*
-
-胡志明市正为迎接2027年元旦的一系列文化、艺术和旅游活动做好准备。在关照民众精神生活的同时，这些活动也有助于推广文化特色，推动年初旅游业及服务活动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2Fdukhach-6117jpg-9151.jpg&q=75"></div><p align="center"><em>2026年年底，游客乘坐双层巴士游览胡志明市。图：黄朝</em></p>
-
-今年，胡志明市主要的跨年倒计时（Countdown）活动首次在海滨地区举行。据此，名为《Coastal Countdown——唤醒黎明浪潮》的艺术节目将于12月31日晚上在胡志明市头顿坊三胜广场举行。预计活动将吸引约4万名观众，现场设置一座三层海滨舞台，带来超过4小时的音乐演出以及15分钟的烟花表演等。
-
-胡志明市艺术中心主任黎鸿山表示：“该活动将有助于发挥海岸带优势和海洋文化特色，将文化、艺术和旅游与胡志明市整体发展空间相连接。组委会希望前来参加音乐盛会的游客能够延长停留时间，迎接日出，探索海滨地区的生活节奏。”
-
-“Coastal Countdown——晨光掀浪”包括三个篇章：《唤醒》、《享受》和《绽放》，届时将有多位年轻艺人参与演出，包括阮雄、刘贤贞、曾维新、HURRYKNG、JAYKII、高伯兴、尹孝、美美等。
-
-与此同时，在胡志明市西贡坊阮惠步行街，将举行以《Tiger Remix 2027——梦想之城》为主题的新年音乐盛会，众多年轻艺人将登台演出。2026年12月31日和2027年1月1日两个晚上，胡志明市人委会办事处、Rex酒店和市立大戏院的临街门面将上演艺术灯光秀和3D图像投影。
-
-另外，12月31日晚上，新城市中心公园（胡志明市平阳坊）也将举行迎新年特别艺术节目，多位不同年代的艺人将参加演出。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2Fdukhachtetduonglich-6109jpg-2560.jpg&q=75"></div>
-
-外国游客在元旦期间来到胡志明市。图：黄潮
-
-2027年元旦跨年夜将以胡志明市烟花表演落下帷幕。烟花将于2027年1月1日零时准时燃放，持续15分钟。其中，4个高空烟花燃放点分别位于西贡河隧道入口区域、新城市中心公园、三胜广场和古芝地道。4个低空烟花燃放点分别位于平泰坊莲潭文化公园、西贡坊Saigon Marina IFC 大厦、芽皮乡金龙别墅区以及濠庄乡The Grand 濠庄度假区。
-
-据各旅行单位消息，由于今年元旦假期较短，加之机票价格处于高位，许多民众选择在胡志明市及周边地区游玩，既节省开支、时间灵活，又能减少长途出行带来的疲劳。
-
-据西贡旅游公司（Saigontourist）、滨城旅游公司（BenThanh Tourist）、越南旅游公司（Vietravel）等旅游企业反映，此时段的旅程购买力相当稳定，其中近途线路受到游客青睐。多家单位经陆路前往九龙江平原、头顿海滨、西宁等地的短途旅程已经满额。
-
-在市区及周边地区，各传统旅游区也已做好迎客准备。前往仙泉文化旅游区（胡志明市曾仁坊）的游客，可乘坐滨城—仙泉地铁直达景区门口，无须担心堵车。景区将举办多场音乐节目、DJ水上音乐秀、艺术杂技和火舞杂技表演，并提供新年游玩套餐和抽奖活动。
-
-同样，莲潭水上公园也将在此次假期推出为期3天的系列音乐、杂技和综艺表演。特别是，该单位还推出可同时游览莲潭水上公园和莲潭文化公的套票。位于胡志明市富安坊的大南旅游区则继续在整个3天假期内实行免门票政策，并推出多项精彩娱乐活动。
-
-除了市中心各地区的大型活动之外，为服务郊区民众的精神生活，胡志明市还将在郊区各乡、坊组织多场流动文艺演出，地点包括油汀、平基、隆平、平庆、福门、芹耶和滨桔等地。
-
-此外，共青团胡志明市市委还与胡志明市出口加工区与工业区管委会配合，于2026年12月31日和2027年1月1日两晚，在青年文化宫、各所大学、高等院校、专业中专学校、宿舍、出口加工区及工业园区等地，为青年和工人举办文化、体育活动。
-
-標籤：2027年元旦、跨年倒计时、Coastal Countdown、三胜广场、阮惠步行街、烟花表演、旅游企业、近途线路、仙泉文化旅游区、莲潭水上公园
-
-
----
-### 越南领导人就古巴革命胜利66周年向古巴领导人致贺电
-
-*2026-12-31 21:02*
-
-据越通社报道，值此古巴革命胜利68周年（1959.1.1—2027.1.1）之际，2026年12月31日，党中央总书记、国家主席苏林向古巴共产党中央委员会第一书记、古巴共和国国家主席米格尔·迪亚斯-卡内尔·贝穆德斯致贺电。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2027%2Frgshuo%2F2026_12_30%2F1000075613-340.jpg&q=75"></div><p align="center"><em>党中央总书记、国家主席苏林和2027—2030年任期的越南驻外大使和首席代表合影。图自越通社</em></p>
-
-苏林总书记、国家主席向2027—2030年任期越南驻外大使和首席代表颁发任命书
-
-標籤：越南、古巴、古巴共产党、米格尔·迪亚斯-卡内尔·贝穆德斯、黎明兴、曼努埃尔·马雷罗·克鲁斯、陈青敏、全国人民政权代表大会、埃斯特万·拉索·埃尔南德斯、黎怀忠
 
 
 ---
@@ -728,6 +732,94 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 
 ---
+### 风牙-格邦入选2027年全球十大探险旅游目的地
+
+*2026-12-31 22:03*
+
+据越通社报道，12月31日，广治省风牙-格邦国家公园管委会领导代表表示，美国《福布斯》（Forbes）杂志日前刊登了由旅游公司PlanetaEXO评选的“2027年全球十大探险旅游目的地”榜单。在这份榜单中，风牙-格邦国家公园位列第10名，也是越南唯一入选的代表。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2Fpotal-unesco-vinh-danh-phong-nha-ke-bang-la-khu-du-tru-sinh-quyen-the-gioi-8808987-5552.jpeg&q=75"></div><p align="center"><em>韩松洞探险行程要求游客穿越丛林、涉过溪流，并在洞穴内部进行探索和露营。每年仅限约1000名游客参与这一行程。</em></p>
+
+该榜单基于对约5.85万篇评论、文章、视频及访谈的研究编制而成，涵盖20多种语言，并有来自61个国家的661名旅游内容创作者、旅行社及记者参与提供信息支持。
+
+在介绍风牙-格邦国家公园时，《福布斯》杂志特别强调了韩松洞（Sơn Đoòng）的独特魅力，包括其地下暗河系统、巨大的钟乳石柱以及洞内自然形成的原始森林。在地质、地貌、自然景观及独特生态系统方面的非凡价值，使其对热衷于探索、体验和探险旅游的游客产生了强大吸引力。
+
+韩松洞探险行程要求游客穿越丛林、涉过溪流，并在洞穴内部进行探索和露营。每年仅限约1000名游客参与这一行程。据《福布斯》杂志发布的信息，韩松洞探险游的价格为每人3000美元，且2027年和2028年两年间的名额均已订满。
+
+除了韩松洞之外，《福布斯》杂志还介绍了风牙-格邦国家公园内其他独特洞穴系统的探索行程，如巴洞（Hang Ba）、奥维尔洞（Hang Over）和皮格米洞（Hang Pygmy）。游客体验风牙-格邦探险旅游产品的最佳推荐时间为每年的2月至8月。
+
+位居榜单首位的是卢旺达和乌干达的森林地区。随后的名次依次归属巴西、阿曼、印度尼西亚、美国、新西兰、约旦和厄瓜多尔的旅游目的地。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2Fheaven-cave-9045.jpeg&q=75"></div>
+
+风牙-格邦的天堂洞。
+
+风牙-格邦国家公园是获联合国教科文组织（UNESCO）认定的世界自然遗产，在地质、地貌、生物多样性及生态系统方面具有突出价值。2026年，风牙-格邦国家公园继续在世界旅游奖（WTA）评选中荣膺“亚洲领先国家公园”和“越南领先自然目的地”称号。
+
+2026年，广治省全省预计接待游客1061万人次，较2025年增长10.52%，完成年度计划的100.47%。其中，国内游客预计达1009.2万人次，国际游客达51.8万人次，同比增长15.11%。旅游总收入预计达12.21万亿元，增长10.52%。仅风牙-格邦国家公园各景区景点就接待游客近104万人次，实现营收约3800亿元。
+
+风牙-格邦持续获得国际权威机构和媒体的推荐，有助于提升广治省的旅游地位、推广旅游品牌、拓展国际客源市场，为发展高质量旅游产品创造动力，同时保护和弘扬世界自然遗产价值。
+
+2027年，广治省将承办主题为“广治——璀璨奇观之境，神圣火土之乡”的国家旅游年。当地提出接待游客1200万至1350万人次的目标，其中包括国际游客100万至120万人次，旅游总收入达15.6万亿至17.5万亿元。自然探索、洞穴及探险旅游将继续被确定为主力产品集群之一，助力旅游业成为该省的支柱经济产业。
+
+標籤：风牙-格邦国家公园、原始森林、洞穴系统、世界自然遗产、联合国教科文组织、世界旅游奖、国际游客、韩松洞（Sơn Đoòng）、巴洞（Hang Ba）、奥维尔洞（Hang Over）
+
+
+---
+### 2027年元旦：文化、艺术与旅游系列活动精彩纷呈
+
+*2026-12-31 21:07｜小新－诗红*
+
+胡志明市正为迎接2027年元旦的一系列文化、艺术和旅游活动做好准备。在关照民众精神生活的同时，这些活动也有助于推广文化特色，推动年初旅游业及服务活动。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2Fdukhach-6117jpg-9151.jpg&q=75"></div><p align="center"><em>2026年年底，游客乘坐双层巴士游览胡志明市。图：黄朝</em></p>
+
+今年，胡志明市主要的跨年倒计时（Countdown）活动首次在海滨地区举行。据此，名为《Coastal Countdown——唤醒黎明浪潮》的艺术节目将于12月31日晚上在胡志明市头顿坊三胜广场举行。预计活动将吸引约4万名观众，现场设置一座三层海滨舞台，带来超过4小时的音乐演出以及15分钟的烟花表演等。
+
+胡志明市艺术中心主任黎鸿山表示：“该活动将有助于发挥海岸带优势和海洋文化特色，将文化、艺术和旅游与胡志明市整体发展空间相连接。组委会希望前来参加音乐盛会的游客能够延长停留时间，迎接日出，探索海滨地区的生活节奏。”
+
+“Coastal Countdown——晨光掀浪”包括三个篇章：《唤醒》、《享受》和《绽放》，届时将有多位年轻艺人参与演出，包括阮雄、刘贤贞、曾维新、HURRYKNG、JAYKII、高伯兴、尹孝、美美等。
+
+与此同时，在胡志明市西贡坊阮惠步行街，将举行以《Tiger Remix 2027——梦想之城》为主题的新年音乐盛会，众多年轻艺人将登台演出。2026年12月31日和2027年1月1日两个晚上，胡志明市人委会办事处、Rex酒店和市立大戏院的临街门面将上演艺术灯光秀和3D图像投影。
+
+另外，12月31日晚上，新城市中心公园（胡志明市平阳坊）也将举行迎新年特别艺术节目，多位不同年代的艺人将参加演出。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2Fdukhachtetduonglich-6109jpg-2560.jpg&q=75"></div>
+
+外国游客在元旦期间来到胡志明市。图：黄潮
+
+2027年元旦跨年夜将以胡志明市烟花表演落下帷幕。烟花将于2027年1月1日零时准时燃放，持续15分钟。其中，4个高空烟花燃放点分别位于西贡河隧道入口区域、新城市中心公园、三胜广场和古芝地道。4个低空烟花燃放点分别位于平泰坊莲潭文化公园、西贡坊Saigon Marina IFC 大厦、芽皮乡金龙别墅区以及濠庄乡The Grand 濠庄度假区。
+
+据各旅行单位消息，由于今年元旦假期较短，加之机票价格处于高位，许多民众选择在胡志明市及周边地区游玩，既节省开支、时间灵活，又能减少长途出行带来的疲劳。
+
+据西贡旅游公司（Saigontourist）、滨城旅游公司（BenThanh Tourist）、越南旅游公司（Vietravel）等旅游企业反映，此时段的旅程购买力相当稳定，其中近途线路受到游客青睐。多家单位经陆路前往九龙江平原、头顿海滨、西宁等地的短途旅程已经满额。
+
+在市区及周边地区，各传统旅游区也已做好迎客准备。前往仙泉文化旅游区（胡志明市曾仁坊）的游客，可乘坐滨城—仙泉地铁直达景区门口，无须担心堵车。景区将举办多场音乐节目、DJ水上音乐秀、艺术杂技和火舞杂技表演，并提供新年游玩套餐和抽奖活动。
+
+同样，莲潭水上公园也将在此次假期推出为期3天的系列音乐、杂技和综艺表演。特别是，该单位还推出可同时游览莲潭水上公园和莲潭文化公的套票。位于胡志明市富安坊的大南旅游区则继续在整个3天假期内实行免门票政策，并推出多项精彩娱乐活动。
+
+除了市中心各地区的大型活动之外，为服务郊区民众的精神生活，胡志明市还将在郊区各乡、坊组织多场流动文艺演出，地点包括油汀、平基、隆平、平庆、福门、芹耶和滨桔等地。
+
+此外，共青团胡志明市市委还与胡志明市出口加工区与工业区管委会配合，于2026年12月31日和2027年1月1日两晚，在青年文化宫、各所大学、高等院校、专业中专学校、宿舍、出口加工区及工业园区等地，为青年和工人举办文化、体育活动。
+
+標籤：2027年元旦、跨年倒计时、Coastal Countdown、三胜广场、阮惠步行街、烟花表演、旅游企业、近途线路、仙泉文化旅游区、莲潭水上公园
+
+
+---
+### 越南领导人就古巴革命胜利66周年向古巴领导人致贺电
+
+*2026-12-31 21:02*
+
+据越通社报道，值此古巴革命胜利68周年（1959.1.1—2027.1.1）之际，2026年12月31日，党中央总书记、国家主席苏林向古巴共产党中央委员会第一书记、古巴共和国国家主席米格尔·迪亚斯-卡内尔·贝穆德斯致贺电。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2027%2Frgshuo%2F2026_12_30%2F1000075613-340.jpg&q=75"></div><p align="center"><em>党中央总书记、国家主席苏林和2027—2030年任期的越南驻外大使和首席代表合影。图自越通社</em></p>
+
+苏林总书记、国家主席向2027—2030年任期越南驻外大使和首席代表颁发任命书
+
+標籤：越南、古巴、古巴共产党、米格尔·迪亚斯-卡内尔·贝穆德斯、黎明兴、曼努埃尔·马雷罗·克鲁斯、陈青敏、全国人民政权代表大会、埃斯特万·拉索·埃尔南德斯、黎怀忠
+
+
+---
 ### 美国正式退出联合国教科文组织，留下逾7.57亿美元欠款
 
 *2026-12-31 20:56｜武黄/《新闻与民族报》*
@@ -764,7 +856,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 截至2026年最后一个工作日，胡志明市财政预算收入突破1000万亿元大关，约占全国财政预算总收入的三分之一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fyqdxlbjwq%2F2026_12_31%2F4-5791-7344.jpg&q=75"></div><p align="center"><em>2026年胡志明市经济增长创纪录</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/yqdxlbjwq/2026_12_31/4-5791-7344.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年胡志明市经济增长创纪录</em></p>
 
 12月31日下午，胡志明市举行2026年国家财政预算收支结果报告宣传会议。党中央政治局委员、胡志明市市委书记陈留光，党中央委员、胡志明市市委副书记、市人委会主席黎国峰出席会议。
 
@@ -772,7 +864,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 在今年各项财政预算收入中，国内收入近729万6000亿元，超出中央下达预算24.2%，较2025年同期增长26.9%，占该市财政预算总收入的72.9%，占全国国内收入的27.3%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2F2-7943.jpg&q=75"></div><p align="center"><em>giam-doc-so-tai-chinh-tphcm-hoang-vu-thanh-bao-cao-tai-hoi-nghi</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_31/2-7943.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>giam-doc-so-tai-chinh-tphcm-hoang-vu-thanh-bao-cao-tai-hoi-nghi</em></p>
 
 胡志明市财政厅厅长黄武盛在会上汇报。图：黄雄
 
@@ -786,7 +878,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 胡志明市财政厅厅长强调："在认真落实中央、政府和财政部指导意见后，收入预算的完成结果彰显了胡志明市的火车头角色。"同时肯定，2027年，政府下达给胡志明市的财政收入预算为1046万亿元。本市决心按照市委书记和市人委会主席的指导，力争达到1100万亿元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2F3-748.jpg&q=75"></div><p align="center"><em>trao-bang-khen-tang-cac-tap-the</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_31/3-748.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>trao-bang-khen-tang-cac-tap-the</em></p>
 
 胡志明市市委书记陈留光向在2026年国家财政预算收缴指导和管理工作取得出色成绩的集体颁发奖状。图：黄雄
 
@@ -796,7 +888,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 黎国峰主席代表市领导感谢各地方、各单位同心协力，努力度过两级地方政府模式运行初期的困难，并感谢企业界努力保持增长，为本市发展作出积极贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fyqdxlbjwq%2F2026_12_31%2F1-6517-2286.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/yqdxlbjwq/2026_12_31/1-6517-2286.jpg?w=1200&ssl=1&quality=75"></div>
 
 胡志明市人委会主席黎国峰在会议上发表讲话。图：黄雄
 
@@ -816,7 +908,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 *2026-12-31 20:36*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2026_12_31%2Fimg-9923-9575.jpeg&q=75"></div><p align="center"><em>武胡大使向2026年作出积极贡献的咨询员颁发奖状予以表彰。图：越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2026_12_31/img-9923-9575.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>武胡大使向2026年作出积极贡献的咨询员颁发奖状予以表彰。图：越通社</em></p>
 
 据越通社报道，12月30日，越南驻韩国大使馆联合越南驻韩国劳动管理委员会和EPS劳务管理办公室举办2026年咨询员及社区代表研讨会，旨在加强各方沟通协作，分享基层工作经验，解决实际困难，提升对在韩越南劳动者的服务和权益保障水平。
 
@@ -864,59 +956,13 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 
 ---
-### 胡志明市民众纷纷涌向市中心 期待2027年跨年倒数盛会
-
-*2026-12-31 20:00｜小新、黄朝*
-
-数以千计的民众陆续涌向胡志明市中心各大娱乐场所及街道，等待迎接新年跨年倒数活动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0064-3685.png&q=75"></div><p align="center"><em>许多年轻人聚集在现场，等待欣赏Tiger Remix 2027—City of Dreams大型音乐会。黄朝摄</em></p>
-
-12月31日下午至晚上7时左右，来自各地的民众和游客陆续聚集在胡志明市中心，现场气氛热闹非凡。
-
-黎利街、崛起街、孙德胜街、李自重街、黎圣宗街、阮氏明开街、八月革命街、阮友景街等主要道路，摩托车和汽车排起长龙，交通十分拥挤。
-
-越靠近阮惠步行街及孙德胜街白藤公园一带，车流量越大。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0065-8465.png&q=75"></div><p align="center"><em>Xa_hoi</em></p>
-
-孙德胜街一带车流密集。黄朝摄
-
-西贡坊阮惠步行街是今晚民众和游客聚集的主要地点。这里将举行免费入场的Tiger Remix 2027—City of Dreams大型音乐会，演出阵容包括SOOBIN、发仙、竹仁、黄垂玲、光雄MasterD、(S)TRONG忠孝、裴功南、OSAD、炮等。
-
-音乐会结束后，紧接着将举行新年倒数活动。胡志明市人委会办公楼、Rex酒店及市立大剧院外墙也将呈现艺术灯光及3D投影表演。
-
-许多年轻人早早来到现场，寻找理想的观赏位置，准备欣赏音乐会，共同迎接激动人心的跨年倒数时刻。
-
-下午4时左右，音乐会观众区陆续坐满；至晚上6时左右，各活动观赏区几乎座无虚席。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0066-9721.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0067-4743.png&q=75"></div>
-
-年轻人等候欣赏Tiger Remix 2027—City of Dreams大型音乐会。黄朝摄
-
-居住在中美西坊的41岁民众黎英德表示，一家人下午便出发，将车辆停放在外围，再步行前往阮惠步行街，以避开交通拥堵。尽管市中心各条道路车辆拥挤，但大家仍兴致勃勃，耐心缓慢前行。
-
-黎英德说：“我的两个孩子非常喜欢阮惠步行街迎新年的热闹气氛，喜欢在这里欣赏音乐、拍照和观看3D灯光投影。今晚夫妻俩决定早点出门，让孩子与大家一起感受欢乐气氛。只希望2027年全家身体健康、平安幸福，城市不断发展，为市民提供更多休闲娱乐空间。”
-
-23岁的大学生阮秋贤与一群好友相约，下午5时多便来到现场，争取找到合适的位置欣赏Tiger Remix 2027大型音乐会。
-
-秋贤分享说：“感受现场气氛随着时间逐渐升温，也是一件很有趣的事。今年公布的演出阵容中有许多优秀歌手，如SOOBIN、光雄MasterD、发仙等，因此我们一群朋友决定一定要到场，尽情投入，直到跨年倒数时刻。人气歌手云集的盛大音乐会，绝对值得观众等待。”
-
-除了在市中心按惯例举行迎新活动外，胡志明市还将在其他乡、坊举办7场流动文艺演出。
-
-標籤：胡志明市、2027跨年、跨年倒数、阮惠步行街、西贡坊、Tiger Remix、新年庆典、大型音乐会、迎新活动、孙德胜街
-
-
----
 ### 维持货车司机肇事致14岁女学生死亡案初审判决
 
 *2026-12-31 19:31｜珠豪*
 
 12月31日，永隆省人民法院结束复审庭，驳回全部上诉，维持对被告阮文宝忠（34岁，寓居永隆省三义乡）的初审判决。被告阮文宝忠是一起交通事故的货车司机，该事故导致永隆省一名14岁女生N.N.B.T.死亡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2F9b10888f-bfc4-4cbe-93cf-812500d0bfbb-4774jpg-4467.jpg&q=75"></div><p align="center"><em>维持货车司机肇事致14岁女学生死亡案初审判决</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_31/9b10888f-bfc4-4cbe-93cf-812500d0bfbb-4774jpg-4467.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>维持货车司机肇事致14岁女学生死亡案初审判决</em></p>
 
 此前，10月15日，永隆省第四区域人民法院在初审庭上，对犯下“违反参加陆路交通规定” 罪名的被告阮文宝忠判处2年6个月有期徒刑。此外，审判委员会宣判被告向受害人家属赔偿逾2亿4600万元。
 
@@ -940,43 +986,13 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 
 ---
-### VN-Index在年末最后一个交易日连续第三个交易日上涨
-
-*2026-12-31 19:24｜绒阮*
-
-2026年收官之际，VN-Index以绿色收盘，报1579.95点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_31%2Fimg-5798-675png-8396.jpg&q=75"></div><p align="center"><em>2026年最后一个交易日，市场分化明显。</em></p>
-
-12月31日，2026年最后一个交易日的证券市场以绿色收市。在流动性有所改善的背景下，VN-Index连续第三个交易日上涨。
-
-市场走势明显分化，其中大型市值股票发挥了支撑指数的作用。具体而言，GEX涨停，VJC上涨6.76%、NAB上涨6.5%、VCB上涨2.03%、HDB上涨1.46%、LPS上涨5.26%等。
-
-相反，多只股票大幅下跌，其中GEE、NVL和KLB跌停；MCH下跌2.6%，GAS下跌2.1%……值得注意的是，坚龙商业股份银行（KienlongBank）的KLB股票由涨转跌并跌停，股价降至每股2万7300元，跌停卖单接近96万2000股，且没有买盘。这一走势终结了KLB连续25个交易日上涨的纪录，其中包括10个涨停交易日。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_31%2Fscreenshot-2026-12-31-at-153329-9704png-5494.jpg&q=75"></div>
-
-外资在胡志明市证券交易所连续第4个交易日净买入。
-
-外资在年末交易日延续买入势头，在胡志明市证券交易所（HOSE）连续第4个交易日净买入，金额近3160亿元。外资主要流入VCB、ACB和SSI股票。
-
-收盘时，VN-Index上涨5.49点（0.35%），至1579.95点。全市场共有239只股票上涨，233只下跌，79只持平。总成交额逾11万6000亿元，较前一交易日增加约1万2000亿元。
-
-VN-Index较2026年所创峰值回落超过18%
-
-综观2026年全年，VN-Index在最后一个交易日收盘下跌204.54点，跌幅为11.46%，较2025年底的1784.49点有所下降。年内，越南证券市场创下多个新里程碑，VN-Index于5月18日升至1927.94点，并在5月19日交易时段一度触及1933.11点的高位。与这一峰值相比，目前VN-Index已下跌353.16点，跌幅18.27%。
-
-標籤：VN-Index、证券市场、大型市值股票、股票、涨停、跌停、外资、胡志明市证券交易所、净买入、成交额
-
-
----
 ### Facebook账号“Tần Nguyễn”持有人被暂时拘押
 
 *2026-12-31 15:04｜阮新*
 
 胡志明市公安厅已暂时拘押脸书（Facebook）账号“Tần Nguyễn”持有人阮文秦（1974年出生），以调查其涉嫌非法提供或使用计算机网络、电信网络信息的行为。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0061-4.jpeg&q=75"></div><p align="center"><em>公安对阮文秦进行问话并录取口供。市公安厅供图</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0061-4.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>公安对阮文秦进行问话并录取口供。市公安厅供图</em></p>
 
 12月31日，胡志明市公安厅表示，刑警科正与网络安全科及相关业务单位配合调查，查明居住于胡志明市安庆坊的阮文秦发布损害越南社会主义共和国对外关系信息一事。
 
@@ -1006,23 +1022,53 @@ VN-Index较2026年所创峰值回落超过18%
 
 警方调动500多名干部、警员，分成10个工作组展开搜查，逮捕3人，分别为阮大义（1984年出生）、裴青龙（1969年出生）和阮氏桃（1967年出生，均居住在东山村），涉嫌“非法饲养老虎及藏匿濒危、珍贵、稀有野生动物制品”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0034-2381.jpeg&q=75"></div><p align="center"><em>Pluat</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0034-2381.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Pluat</em></p>
 
 老虎被关在昏暗的笼舍内。红幸摄
 
 现场，执法人员发现13只被关在笼舍中的老虎，以及51袋装有鳞片的蛇皮袋，总重量超过1.5吨，疑似穿山甲鳞片。扩大调查后，执法人员继续逮捕居住在东山村的胡士幸（1987年出生），涉嫌“非法买卖老虎”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0035-2485.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0035-2485.jpeg?w=1200&ssl=1&quality=75"></div>
 
 执法人员对老虎实施麻醉，以便将其移出非法饲养场所。红幸摄
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0036-8300.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0036-8300.jpeg?w=1200&ssl=1&quality=75"></div>
 
 执法人员将老虎运送至照料地点。红幸摄
 
 乂安省公安厅正完善案件卷宗，进一步扩大调查范围，依法处理涉案者。
 
 標籤：乂安省、东成乡、东山村、非法饲养、老虎、13只老虎、野生动物、穿山甲鳞片、非法买卖、乂安公安厅
+
+
+---
+### VN-Index在年末最后一个交易日连续第三个交易日上涨
+
+*2026-12-31 19:24｜绒阮*
+
+2026年收官之际，VN-Index以绿色收盘，报1579.95点。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_31/img-5798-675png-8396.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年最后一个交易日，市场分化明显。</em></p>
+
+12月31日，2026年最后一个交易日的证券市场以绿色收市。在流动性有所改善的背景下，VN-Index连续第三个交易日上涨。
+
+市场走势明显分化，其中大型市值股票发挥了支撑指数的作用。具体而言，GEX涨停，VJC上涨6.76%、NAB上涨6.5%、VCB上涨2.03%、HDB上涨1.46%、LPS上涨5.26%等。
+
+相反，多只股票大幅下跌，其中GEE、NVL和KLB跌停；MCH下跌2.6%，GAS下跌2.1%……值得注意的是，坚龙商业股份银行（KienlongBank）的KLB股票由涨转跌并跌停，股价降至每股2万7300元，跌停卖单接近96万2000股，且没有买盘。这一走势终结了KLB连续25个交易日上涨的纪录，其中包括10个涨停交易日。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_31/screenshot-2026-12-31-at-153329-9704png-5494.jpg?w=1200&ssl=1&quality=75"></div>
+
+外资在胡志明市证券交易所连续第4个交易日净买入。
+
+外资在年末交易日延续买入势头，在胡志明市证券交易所（HOSE）连续第4个交易日净买入，金额近3160亿元。外资主要流入VCB、ACB和SSI股票。
+
+收盘时，VN-Index上涨5.49点（0.35%），至1579.95点。全市场共有239只股票上涨，233只下跌，79只持平。总成交额逾11万6000亿元，较前一交易日增加约1万2000亿元。
+
+VN-Index较2026年所创峰值回落超过18%
+
+综观2026年全年，VN-Index在最后一个交易日收盘下跌204.54点，跌幅为11.46%，较2025年底的1784.49点有所下降。年内，越南证券市场创下多个新里程碑，VN-Index于5月18日升至1927.94点，并在5月19日交易时段一度触及1933.11点的高位。与这一峰值相比，目前VN-Index已下跌353.16点，跌幅18.27%。
+
+標籤：VN-Index、证券市场、大型市值股票、股票、涨停、跌停、外资、胡志明市证券交易所、净买入、成交额
 
 
 ---
@@ -1292,7 +1338,7 @@ VN-Index较2026年所创峰值回落超过18%
 
 本届国际自行车赛于12月18日至20日在老街省举行，为期三天。该赛事创办于2017年，今年是第七届。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVAQ1fyir6C69zqU6UlupzuGirQVSyNYFcp-d7Xv6iR1lJOZmQ0O10bfzmkzCZ_tEvIKaXk4XxuyPp13Y6DON-Zv_O3FlFFVvvqg79-rvNvtfi6U09JthB8g-GIQ6J0Sa_mUCamOTyUBrdzVEPhk_eGGPicOjOW6ENKo0UzV0ZMDAVK744Mi1mRWEasfFQYcR8lyynohtu2wBg5NgkP0A9EI%2Fvnanet_potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-1.jpg.avif&q=75"></div><p align="center"><em>颁奖典礼。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/oLEkzPrlN42noGehH_8OVAQ1fyir6C69zqU6UlupzuGirQVSyNYFcp-d7Xv6iR1lJOZmQ0O10bfzmkzCZ_tEvIKaXk4XxuyPp13Y6DON-Zv_O3FlFFVvvqg79-rvNvtfi6U09JthB8g-GIQ6J0Sa_mUCamOTyUBrdzVEPhk_eGGPicOjOW6ENKo0UzV0ZMDAVK744Mi1mRWEasfFQYcR8lyynohtu2wBg5NgkP0A9EI/vnanet_potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-1.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>颁奖典礼。图自越通社</em></p>
 
 本届赛事吸引了来自两国的近600名运动员参赛，其中包括254名越南运动员和339名中国运动员，共设两个竞赛项目。其中，山地越野自行车赛在老街坊和甘塘坊举行，设男、女个人赛及越中友谊团体赛，赛程25公里；公路自行车赛设男、女个人赛及越中友谊团体赛，总赛程80公里，其中越南老街赛段45公里，中国河口赛段35公里。
 
@@ -1483,75 +1529,3 @@ VN-Index较2026年所创峰值回落超过18%
 在公交客运方案方面，自2026年7月1日至2027年6月30日，乘坐由市财政补贴的公共汽车（不含商业及旅游巴士）在一环区域内出行的乘客将享受免费乘坐政策。
 
 標籤：河内、试点低排放区、一环路、交通组织、公交、公共自行车、还剑湖、古街区、还剑坊、南门坊
-
-
----
-### 银行将人工智能用以打造“数字员工”：机遇巨大，风险亦不容小觑
-
-*2026-12-31 12:39*
-
-据越通社报道，在科技尤其是人工智能（AI）的有力支撑下，银行业现代化进程正步入加速阶段。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0043-1605.jpeg&q=75"></div><p align="center"><em>银行将人工智能用以打造“数字员工”。图自越通社</em></p>
-
-在多家商业银行，AI正逐步组建起一支“数字员工”队伍，参与从数据分析、流程自动化到运营支持等各个环节。尽管如此，越南国家银行代表发出警告称，随着AI的参与度日益加深并被赋予自主决策权，治理风险也随之加大。
-
-先锋商业股份银行（TPBank）总经理阮兴表示，技术的应用正大力帮助银行减轻工作负担。过去，信贷专员往往需要花费数周时间来收集企业数据、计算并分析各项财务指标，随后才能得出结论；而如今，AI仅需几分钟即可完成这些工作。
-
-据此，AI不仅能够从多个维度收集客户信息，还具备数据分类、分析评估、对比同等规模同一行业客户、审查历史授信案例以及评估不良贷款发生概率等功能，从而为审批专员提供参考建议。AI的这一辅助作用使信贷决策变得更加轻松、快捷。
-
-在系统运营方面，技术的应用不仅缩短了审批与放款流程，还帮助银行打通了从业务部门到总行集中审批及集中放款的所有环节，形成统一的运转机制。据此，所有流程均实现公开透明，使业务部门与总行都能对全过程进行有效监控，从而降低风险。
-
-对于长期以来面临融资难的企业，特别是小微企业而言，银行应用技术为它们拓宽了融资渠道。过去，由于放贷成本高昂、风险较大，这一群体较少受到银行青睐；而如今，得益于技术的应用，放贷成本降低，同时风险也得到了有效控制。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0044-3082.jpeg&q=75"></div><p align="center"><em>Khoa_ho</em></p>
-
-客户体验银行科技应用。图自越通社
-
-据专家介绍，银行业是越南应用人工智能（AI）最为强劲的行业之一，由此引发了从运营方式、产品与服务供给到治理模式的全面变革。换言之，银行业正从数字化时代迈向AI时代。在这一新阶段，数据质量与风险管理能力已成为决定成败的关键生命线。
-
-目前，银行业正在实施《继续推进银行体系现代化、处置薄弱信贷机构、提升企业尤其是中小企业融资可得性方案》。该方案提出的要求之一是，必须有控制地应用大数据与人工智能；将确保网络安全、数据安全以及业务恢复能力作为数字化转型中不可或缺的要求。
-
-银行业数字化转型进程的成功，将取决于能否和谐统筹四大核心要素：技术必须够强大、数据必须够优质、治理必须够严密、人员必须够胜任。
-
-为控制“数字员工”深度参与业务所带来的风险，监管机构与各信贷机构正同步完善法律框架和基础设施平台。
-
-在监管机构层面，专家表示，越南国家银行已颁布第53号《通知》，对银行业AI系统的安全、风险管理及部署条件作出规定，为安全、有效地应用该技术营造法律框架。
-
-国家银行通信技术局副局长段青海表示，从现在到2030年，银行业正聚焦于三大核心突破。
-
-第一，升级技术基础设施与技术应用。与此同时，需重点升级核心系统，注重关键系统的技术标准，并推动国际标准的采用。
-
-第二，提升数据治理与开发利用能力。国家银行通信技术局副局长段青海表示，数据已被确定为一种资产，但要使这一资产具备创收能力，数据必须满足“准确、完整、洁净、鲜活、统一、共享”的标准。
-
-第三，大力推进人工智能（AI）、大数据（Big Data）和云计算等新技术的应用。
-
-越南银行业协会副主席兼秘书长陶明秀表示，银行业现代化进程离不开确保整个体系的运营稳定与安全。
-
-除了在技术应用中强化风险管理外，越南银行业协会副主席兼秘书长陶明秀还认为，各商业银行必须改变治理思维，加强联动与数据共享，在技术开发与应用领域深化合作。
-
-標籤：人工智能、数字员工、越南银行、银行业、国家银行、TPBank、数据治理、风险管理、大数据、云计算
-
-
----
-### 胡志明市4家大型医院第二、第三分院即将投入运行
-
-*2026-12-30 20:55｜成山*
-
-胡志明市卫生厅12月30日表示，从2027年初起，胡志明市将在远离市中心的地区投入运行各家大型医院的4个新分院，逐步缩小合并后各区域之间的诊疗质量差距。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_30%2F2aoborn8rfmij59piutrbjbdakmo6qqke7ajxaba-1595.jpg&q=75"></div><p align="center"><em>嘉定人民医院-富美分院将于2027年1月1日起投入运营。（图：医院提供）</em></p>
-
-继慈裕医院在芹耶设立第二分院、嘉定人民医院在西贡全科医院设立第二分院之后，从2027年初起，胡志明市医疗部门将继续启用以下4个新分院，具体包括：
-
-范玉石医院—范友志分院：通过将范友志肺科医院合并入范玉石医院而设立，发展呼吸系统疾病和结核病的专深诊疗能力。
-
-嘉定人民医院—富美分院：通过将富美区域医疗中心合并入嘉定人民医院而设立，提升急诊、重症监护及多专科诊疗能力，满足居民以及工业区、海港劳动者的健康照料需求。
-
-115人民医院——昆岛分院：通过将昆岛军民医疗中心合并入115人民医院而设立，提高岛上的急诊、重症监护及治疗能力，逐步减少将患者转送至大陆治疗的情况。
-
-守德区域全科医院—濠庄分院： 通过将濠庄区域医疗中心合并入守德区域全科医院而设立，提高当地居民和游客的诊疗质量。
-
-曾志尚副教授、博士、医生表示，胡志明市卫生厅确定，将现有医疗单位合并入大型医院事宜，不仅是重组和健全组织架构，而是旨在提升专业和管理能力，共享高素质人力资源，并发挥地方投资资源的效果。
-
-標籤：医疗部门、医疗中心、肺科医院、呼吸系统疾病、结核病、急诊、重症监护、多专科诊疗、医疗资源、人力资源

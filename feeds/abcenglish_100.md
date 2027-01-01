@@ -1,3 +1,23 @@
+### Woman accused of defrauding man of $1.1m over six years
+
+*2027-01-01 03:00｜Lauren Pezet*
+
+Police allege the pair had known each other for nearly 35 years, and that the woman had offered to help the man with his bills.
+
+標籤：Courts、Scams and Fraud
+
+
+---
+### Nazareth is Canberra's first baby of 2027
+
+*2027-01-01 02:35*
+
+Canberra's first baby of 2027 was born just after midnight and was named after the Biblical city of Nazareth.
+
+標籤：New Year、Babies
+
+
+---
 ### 'Bloody idiot' motorcyclist allegedly overtakes police at double the speed limit
 
 *2027-01-01 02:02*
@@ -46,7 +66,7 @@ The 31-year-old Hawthorn Football Club player died after his boat capsized on Mo
 
 
 ---
-### Community garden digs deep to ease cost-of-living pressures
+### Volunteers love helping others as community garden produces $75k of food
 
 *2027-01-01 00:01｜Jacqueline Lynch*
 
@@ -56,7 +76,7 @@ At this community garden in WA, every carrot volunteers pull from the ground wil
 
 
 ---
-### 1996 cabinet records show NT grappling with same issues as today
+### Unsealed cabinet records show key NT issues from 30 years ago remain today
 
 *2026-12-31 23:18｜Jack Hislop*
 
@@ -223,23 +243,3 @@ From far-flung islands in the Pacific to some of the world's biggest metropolise
 A woman was seriously injured by illegal fireworks and police made more than 20 arrests, but crowds were generally well behaved.
 
 標籤：New Year、Crime
-
-
----
-### The youth podcast where interviewees range from sports stars to police
-
-*2026-12-31 20:01｜Ben Clifford*
-
-In a small studio north of Newcastle, young Aboriginal podcasters get to question everyone from sports stars to police officers.
-
-標籤：Indigenous Australians、Young People、Regional Communities、Broadcasting
-
-
----
-### Stokes shines as Strikers smash Stars to claim BBL's top spot
-
-*2026-12-31 19:50*
-
-Ben Stokes's all-round genius lifts the Strikers to a 64-run trouncing of the Stars in front of a bumper crowd in Adelaide.
-
-標籤：Twenty20、Cricket、Sport

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2027-01-01T02:08:50.489000+00:00</updated>
+  <updated>2027-01-01T02:33:42.717000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,24 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/2d3el32dnunzy</id>
+    <title>eNotice平台-新增採用電子通知之合作公司通知</title>
+    <updated>2027-01-01T02:33:42.717000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>集保eNotice平台新增採用電子通知之合作公司，請至以下連結查看所有合作公司清單。
+</p>
+<p>集保結算所 敬上
+</p>
+<p>*本信件為系統直接發送
+</p>]]></content>
+    <link href="https://cofacts.tw/article/2d3el32dnunzy"/>
+    <summary>eNotice平台-新增採用電子通知之合作公司通知</summary>
+    <published>2027-01-01T02:33:42.717000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/frjsng2gurfl</id>
     <title>🌍🌕 NASA 從 160 萬公里外拍下驚人畫面！月球竟然從地球正面緩緩掠過，而且這是真實的太空影像！</title>
@@ -2304,117 +2322,5 @@
     <link href="https://cofacts.tw/article/2jmqme7mg4ssy"/>
     <summary>AI 模式</summary>
     <published>2026-12-31T00:30:09.493000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/ljp3yaIBEY7yIwhp9Ugr</id>
-    <title>【資安警訊】</title>
-    <updated>2026-12-31T00:20:11.679000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>小心 LINE 惡意壓縮檔
-</p>
-<p>木馬攻擊!
-</p>
-<p>攻擊手法與風險
-</p>
-<p>LINE 近期流傳偽裝為「2027年最新稅務
-</p>
-<p>審查通告,請電腦查閱.zip」、「2026年
-</p>
-<p>違規違紀人員稽查名單公示,請在電腦端
-</p>
-<p>查閱.zip」等不明壓縮檔,實為木馬惡意程式。
-</p>
-<p>一旦下載執行,可能導致裝置中毒感染。
-</p>
-<p>2027年最新
-</p>
-<p>。 稅務審查通告,
-</p>
-<p>請電腦查閱.zip
-</p>
-<p>ZIP
-</p>
-<p>1.8 MB
-</p>
-<p>2026年違規違紀
-</p>
-<p>יוון
-</p>
-<p>A
-</p>
-<p>言人員稽查名單公示,
-</p>
-<p>ZIP
-</p>
-<p>請在電腦端查閱.zip
-</p>
-<p>2.1 MB
-</p>
-<p>8
-</p>
-<p>資安署三大防護建議
-</p>
-<p>01
-</p>
-<p>不隨意開啟
-</p>
-<p>不明檔案
-</p>
-<p>02
-</p>
-<p>留意檔案格式
-</p>
-<p>與系統警訊
-</p>
-<p>03
-</p>
-<p>誤開後立即
-</p>
-<p>斷網並處置
-</p>
-<p>若不慎點擊或執行,應:
-</p>
-<p>立即切斷網路
-</p>
-<p>.zip .exe
-</p>
-<p>☑ 登出 LINE 帳號
-</p>
-<p>ZIP
-</p>
-<p>使用安全裝置變更密碼 LINE
-</p>
-<p>收到來源不明的壓縮檔
-</p>
-<p>或執行檔應直接刪除或
-</p>
-<p>忽略。
-</p>
-<p>若檔名誘導「使用電腦查閱」,
-</p>
-<p>或副檔名為.zip、.exe 等
-</p>
-<p>可疑特徵,切勿點擊執行。
-</p>
-<p>M 執行全面掃毒
-</p>
-<p>並主動通知聯絡人
-</p>
-<p>勿開啟該檔案。
-</p>
-<p>日常防護
-</p>
-<p>定期更新作業系統與防毒軟體,對來路不明的訊息附件
-</p>
-<p>保持警覺,降低個資外洩與帳號遭盜用風險。
-</p>
-<p>數位發展部資通安全署/AI輔助製作
-</p>]]></content>
-    <link href="https://cofacts.tw/article/ljp3yaIBEY7yIwhp9Ugr"/>
-    <summary>【資安警訊】</summary>
-    <published>2026-12-31T00:20:11.679000+00:00</published>
   </entry>
 </feed>
