@@ -6,19 +6,19 @@ Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.
 
 
 ---
+### Storm Eric brings snow and strong wind warnings for parts of UK
+
+*2027-01-01 10:15*
+
+Drivers are being urged to consider whether their journeys are necessary before setting off.
+
+
+---
 ### Energy bills rise for millions as price cap jumps by 26%
 
 *2027-01-01 09:24*
 
 Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.
-
-
----
-### Storm Eric brings New Year's Day snow and wind warnings for parts of UK
-
-*2027-01-01 09:03*
-
-Some snow, ice and strong winds are in the forecast as people celebrate the new year.
 
 
 ---
@@ -86,6 +86,14 @@ Guitarist Pete Townshend said the rock band had signed a deal to release an albu
 
 
 ---
+### Why your hangover might feel especially bad - and food swaps to try today
+
+*2027-01-01 01:43*
+
+Dr Andrew Scholey of the Alcohol Hangover Research Group advises what to eat after a heavy night.
+
+
+---
 ### Weekly quiz: Which famous location does this puppy call his new home?
 
 *2026-12-31 17:03*
@@ -118,19 +126,11 @@ Here is what you need to know about the payment that millions will receive from 
 
 
 ---
-### The Papers: 'Eric the Dread' and '£1,100 rise in living costs'
+### The rising cost of running a marathon
 
-*2027-01-01 07:01*
+*2027-01-01 08:45*
 
-A cold snap and rising household bills are among the stories on the New Year's Day front pages.
-
-
----
-### Why your hangover might feel especially bad - and food swaps to try today
-
-*2027-01-01 01:43*
-
-Dr Andrew Scholey of the Alcohol Hangover Research Group advises what to eat after a heavy night.
+The cost of entering marathons is going up. BBC Sport looks into whether those who take part are being priced out of what is seen by many as a 'free sport'.
 
 
 ---
@@ -262,14 +262,6 @@ Across the Rugby World Cup's 10 tournaments, there have only been four different
 
 
 ---
-### The rising cost of running - are marathons worth it?
-
-*2027-01-01 08:45*
-
-The cost of entering marathons is going up. BBC Sport looks into whether those who take part are being priced out of what is seen by many as a 'free sport'.
-
-
----
 ### England face Ireland, France and Italy in World Cup warm-ups
 
 *2027-01-01 10:00*
@@ -286,7 +278,7 @@ Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on
 
 
 ---
-### Europe's overperformers - who will last the pace?
+### The surprise contenders in Europe's top leagues
 
 *2027-01-01 09:50*
 

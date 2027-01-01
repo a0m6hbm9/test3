@@ -22,7 +22,7 @@
 
 此外，共和黨的伯尼·莫雷諾（Bernie Moreno）與民主黨的埃莉莎·斯洛特金（Elissa Slotkin）是所謂《聯網汽車安全法》（Connected Vehicle Security Act）的作者之一，他們主張需要禁令保護美國汽車產業免受中國的「生存威脅」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F523b%2Flive%2F4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp&q=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8351%2Flive%2Fc7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp&q=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 他們稱中國國家的大量補貼使其他經濟體處於風險，並指控中國汽車功能如同「輪子上的監控器」，收集美國人與敏感地點的數據。
 
@@ -160,6 +160,8 @@
 
 中國國家主席習近平於12月31日發表2027年新年賀詞，談過去一年中國在國際外交上的「積極作用」；對台論述不再稱「統一大勢不可阻擋」，而是希望台灣同胞一同參與「和平發展大業」。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8351%2Flive%2Fc7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp&q=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+
 圖像加註文字， 新年前夕，中國國家主席習近平發表2026年新年賀詞。
 
 中國國家主席習近平於12月31日發表2027年新年賀詞，每年賀詞內容和措辭，都透露中國當局所關注的重點和未來走向。
@@ -177,8 +179,6 @@
 在社會民生方面，習近平特別提到自己「一直惦念」就業就學、醫療和養老托育問題，稱官方推出一系列助企紓困政策，「千方百計解決就業問題，織密兜牢社會保障網」。
 
 經濟下行、青年就業是2026年中國國內突出的挑戰。官方數據顯示，10月中國16至24歲青年失業率為17.2%，連續兩個月下降。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F523b%2Flive%2F4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp&q=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
 
 美國紐約城市大學（The City University of New York）政治學教授夏明對BBC中文表示，雖然習近平提到中國各方面發展成績，但沒有回應社會正在發生的就業塌方、醫保空轉、老百姓就醫看病難等問題。
 
@@ -400,7 +400,7 @@
 
 「我曾經擔心自己無法再說話或唱歌。但我獲得了第二次機會，對此我永遠心存感激。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F523b%2Flive%2F4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp&q=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8351%2Flive%2Fc7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp&q=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 「我以為一切到此為止，但我獲得了第二次機會。」
 
@@ -1188,7 +1188,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 這名男童於2015年5月出生，公開身份僅以阿勒坦納爾（A. Altannar）為人所知。他出生於美國，來自蒙古一個顯赫家族，是一對雙胞胎男孩的其中一人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F523b%2Flive%2F4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp&q=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8351%2Flive%2Fc7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp&q=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 達賴喇嘛2016年訪問蒙古期間，首次認定他為第十世博格多格根活佛，但這項決定直到2023年才公開。
 
@@ -1714,8 +1714,6 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 *2026-12-31 00:23｜凱利‧格羅威爾（Kelly Grovier）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F523b%2Flive%2F4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp&q=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
-
 藝術史學家帶你欣賞今年最引人注目的攝影作品，探索它們如何與昔日經典傑作遙相呼應。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd1a7%2Flive%2F831039b0-fef4-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一男一女坐在海灘上的太陽傘下，望著海灘水面。遠處，巨大的濃煙瀰漫天際。</em></p>
@@ -1739,6 +1737,8 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 今年夏天， 北京世界人形機器人運動會 的一張照片中，一個躺在藍色帆布擔架上的人形機械人，似乎展現出超越其機械零件總和的意義。
 
 8月23日，三名身穿紅色背心的男子抬走一台剛參加完1,500米賽跑的機械人。這一幕彷彿帶有預示未來的意味，令人思考人類與人形機械人的關係將走向何方。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8351%2Flive%2Fc7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp&q=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 人類像處理醫療緊急情況般對待機器的畫面，令人聯想到維多利亞時代人們對描繪「兒童照顧玩偶」的畫作深感著迷，例如威廉·鮑威爾·弗里思（William Powell Frith）於1885年創作的 《生病的玩偶》（The Sick Doll） 。
 
@@ -3121,6 +3121,8 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 解牌師認為，它可用來以另一種方式獲得新鮮視角，或只是一點樂趣。
 
 「我在 Instagram 看到一個迷因說，塔羅比心理治療便宜，我覺得這幾乎總結了一切，」倫敦大學金匠學院（Goldsmiths, University of London）媒體與傳播講師、塔羅與 AI 研究共同作者瓦娜·戈布洛特博士（Dr Vana Goblot）分析。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8351%2Flive%2Fc7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp&q=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 她向BBC解釋，新冠疫情帶來的不穩定，可能是態度轉向這些較非傳統實踐的部分原因。「我們活在非常不確定的時代——真相價值正在侵蝕的時代」。
 

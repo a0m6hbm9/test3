@@ -24,7 +24,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F523b%2Flive%2F4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp&q=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8351%2Flive%2Fc7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp&q=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 他們稱中國國家的大量補貼使其他經濟體處於風險，並指控中國汽車功能如同「輪子上的監控器」，收集美國人與敏感地點的數據。
 
@@ -126,6 +126,8 @@
 
 法院同時對恆大集團與恆大地產罰款合共158.2億元人民幣（23.52億美元；749.45億元新台幣）。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
 彭博社（Bloomberg）分析稱，頒令恆大地產清盤的裁決說明，在歷經多年的債務違約、資產遭凍結以及子公司破產後，恆大債權人所能獲得的剩餘資產已寥寥無幾。
@@ -164,6 +166,8 @@
 
 中國國家主席習近平於12月31日發表2027年新年賀詞，談過去一年中國在國際外交上的「積極作用」；對台論述不再稱「統一大勢不可阻擋」，而是希望台灣同胞一同參與「和平發展大業」。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8351%2Flive%2Fc7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp&q=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+
 圖像加註文字， 新年前夕，中國國家主席習近平發表2026年新年賀詞。
 
 中國國家主席習近平於12月31日發表2027年新年賀詞，每年賀詞內容和措辭，都透露中國當局所關注的重點和未來走向。
@@ -183,8 +187,6 @@
 經濟下行、青年就業是2026年中國國內突出的挑戰。官方數據顯示，10月中國16至24歲青年失業率為17.2%，連續兩個月下降。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F523b%2Flive%2F4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp&q=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
 
 美國紐約城市大學（The City University of New York）政治學教授夏明對BBC中文表示，雖然習近平提到中國各方面發展成績，但沒有回應社會正在發生的就業塌方、醫保空轉、老百姓就醫看病難等問題。
 
@@ -318,6 +320,8 @@
 
 喬治（George）表示同意：「制定這樣的法律實在有點奇怪。當我44歲、他43歲的時候，他理應已經足夠成熟，可以自己作決定了吧？」
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
 伊芙（Eve）說：「吸煙對國民保健署（NHS）造成沉重負擔，我認為阻止人們吸煙是好事。」
@@ -410,7 +414,7 @@
 
 「我曾經擔心自己無法再說話或唱歌。但我獲得了第二次機會，對此我永遠心存感激。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F523b%2Flive%2F4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp&q=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8351%2Flive%2Fc7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp&q=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 「我以為一切到此為止，但我獲得了第二次機會。」
 
@@ -509,6 +513,8 @@ Rockstar Games將布比·艾克描述為「罪惡都市（Vice City）的本土�
 該演員稱，他於2022年和2023年與Take 2 Productions簽署的合同，將他指定為「主要」表演者，同時也使用了「本地居民」這一稱謂。
 
 理查森表示，他參與了「與身體表演相關的程序、動作捕捉準備工作」以及其他掃描和錄製工作。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
@@ -1212,7 +1218,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F523b%2Flive%2F4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp&q=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8351%2Flive%2Fc7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp&q=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 達賴喇嘛2016年訪問蒙古期間，首次認定他為第十世博格多格根活佛，但這項決定直到2023年才公開。
 
@@ -1364,6 +1370,8 @@ BBC中文訪問研究中美關係及拉丁美洲事務專家，梳理中古兩�
 
 古巴距離美國佛羅里達州海岸僅約145公里，美國南方司令部（SOUTHCOM）、中央司令部（CENTCOM）及特種作戰司令部（SOCOM）總部均設於佛州。美國國務院在今年7月曾 發表報告 稱，中國「積極運作」古巴島上其中三個情報設施，又 引述報導 指中國及俄羅斯駐當地的情報人員倍增。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
 美國華府智庫「戰略與國際研究中心」（CSIS）美洲項目研究員亨利·齊默（Henry Ziemer）則指出，中國是古巴重要的貿易夥伴及外國投資來源，尤其在港口、電訊及能源領域。
@@ -1468,6 +1476,8 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 特朗普最新發言強調，中國原本準備大幅增加對美國農產品的採購，卻因為這項「充滿敵意」的立法而猶豫。這種說法把焦點從國家安全拉回經濟與農民利益。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
 許多評論認為，特朗普選擇「不簽也不否決」，既避開與國會正面衝突，又向北京釋出「這不是我的主張」的訊號。
@@ -1554,6 +1564,8 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 中國又表示，將「堅決採取措施予以反制」，維護自身利益。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
 特朗普星期日在其「真相社交」（TRUTH Social）帖文中，形容這項法案對中國「充滿敵意和侮辱性」。
@@ -1615,6 +1627,8 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 國會通過的法案包括三項立法，分別針對先進AI晶片、半導體製造設備及晶片流向監控。
 
 美國總統特朗普尚未表明會否簽署這項法案。BBC新聞網已就特朗普的簽署計劃聯絡白宮。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
@@ -1684,6 +1698,8 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 香港大學學者黃裕舜（Brian Wong）向BBC中文表示，特朗普在這次會晤中很可能重申了一些他相信能夠安撫習近平的說法，包括在台灣問題上的表態，以及強調自己與習近平的私人友誼。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
 不過，他認為這次會晤並未對美中關係帶來實質轉變。「兩國之間存在結構性競爭，而這種競爭在短期內不太可能得到妥善管控，也不太可能消失。」
@@ -1748,8 +1764,6 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 *2026-12-31 00:23｜凱利‧格羅威爾（Kelly Grovier）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F523b%2Flive%2F4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp&q=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
-
 藝術史學家帶你欣賞今年最引人注目的攝影作品，探索它們如何與昔日經典傑作遙相呼應。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd1a7%2Flive%2F831039b0-fef4-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一男一女坐在海灘上的太陽傘下，望著海灘水面。遠處，巨大的濃煙瀰漫天際。</em></p>
@@ -1774,7 +1788,11 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 8月23日，三名身穿紅色背心的男子抬走一台剛參加完1,500米賽跑的機械人。這一幕彷彿帶有預示未來的意味，令人思考人類與人形機械人的關係將走向何方。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8351%2Flive%2Fc7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp&q=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 人類像處理醫療緊急情況般對待機器的畫面，令人聯想到維多利亞時代人們對描繪「兒童照顧玩偶」的畫作深感著迷，例如威廉·鮑威爾·弗里思（William Powell Frith）於1885年創作的 《生病的玩偶》（The Sick Doll） 。
 
@@ -1952,6 +1970,8 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 2017年12月，他在網絡上發表的一篇文章，改變了他的人生。這篇題為《中國神酒「鴻毛藥酒」，來自天堂的毒藥》的文章，導致他在2018年1月被內蒙警方跨省抓捕，以「損害商品聲譽罪」為名刑事拘留，隨後檢察機關批准對其逮捕。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
 文章指稱，經常出現在電視廣告中的「鴻茅藥酒」（文中以「鴻毛」指稱），存在廣告誇大其詞等問題，稱「中國神酒，只要每天一瓶，離天堂更近一點」，並呼籲有高血壓、糖尿病的老年人注意不能飲酒。
@@ -2027,6 +2047,8 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 有人把新規定的文件交給沙波斯基，但在記者會開始前，他根本沒有時間仔細閱讀。
 
 記者會由東德電視台現場直播，消息迅速傳遍東西德。當有人問他，民眾何時可以開始申請前往西德時，他翻查手上的文件，隨即脫口而出：「Unverzüglich」——「立即」。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
@@ -2158,6 +2180,8 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 上述這些評論——以及盧比奧一再呼籲「自由的古巴」——讓部分分析人士認為，政府的最終目標可能是政權更迭。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
 特朗普過去也曾明確表示，他將拉丁美洲視為美國的勢力範圍，但美國總統在委內瑞拉取得的成果，可能難以在古巴複製。
@@ -2272,6 +2296,8 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 法院公開文件顯示，俄羅斯聯邦安全局（FSB）濱海邊疆區邊防部門在網絡監察期間發現影片，隨後將材料移交檢察機關。法院委託符拉迪沃斯托克國立大學的專家分析，認為影片傳播對俄羅斯人的負面刻板印象，並試圖透過歷史領土問題激發中國人的民族情緒。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
 男子在庭上承認違規並表示悔意，但強調自己只是引用歷史資料，並尊重俄羅斯法律。法院將其認錯及悔意列為從輕處罰因素。
@@ -2353,6 +2379,8 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 事實上，上海市自2016年起已明確規定，提供網約車服務的車輛及司機均須領取「車牌」和「人牌」。當時，上海要求車輛及司機亦須為「滬人滬車」——這一規定曾是中國各省市針對網約車中最嚴格的規定。
 
 不過，相關規定多年來未有嚴格執行。2018年有內地媒體 報導 ，當時記者假裝無證司機向網約車平台客服查詢登記流程，獲告知沒有證件也可以在平台接單，甚至有客服提醒司機避開機場、車站等有交通人員執法的地方。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
@@ -2498,6 +2526,8 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 數十個機構都受到波及，包括政府部門、公營機構、金融保險、大專院校、醫院、航空公司、網購平台、生活百貨等一一失守，涵蓋各個範疇。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
 香港創新科技及工業局局長孫東上月在記者會上表示，「全球網絡安全形勢急劇惡化，」而香港與全球一樣，正遭受到前所未有的瘋狂網絡攻擊，並形容這波網絡攻擊「來勢洶洶」。
@@ -2594,6 +2624,8 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 河南洛陽，有15名機關幹部「臥底」送餐，排查食品安全隱患，同時聽取外賣員的訴求。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
 浙江杭州一名區級街道幹部為了摸清騎手對休息驛站的實際需求，利用業餘時間當了60天外賣騎手。
@@ -2679,6 +2711,8 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 8月中旬，他到寧夏夜市拜票，有支持者自製以「洋流」為名的應援海報，這後來被轉化成競選主軸，支持者則以「小水滴」自稱。
 
 在激烈的台北選戰中，沈伯洋最終以66萬票、45.69%得票率，敗給蔣萬安的78萬票、53.72%得票率。不過，這已是民進黨自1998年陳水扁競逐連任失利以來，在台北市長選舉中的最佳成績。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
@@ -2846,6 +2880,8 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 「非洲年輕人正在全球尋找機會，而中國顯然已成為他們優先考慮的目的地之一。」
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
 伊奇科維茨補充說：「對於希望與非洲建立長期關係的國家而言，能否在競爭中贏得這一代人的信任，成為他們實現抱負的地方，至關重要。」
@@ -2941,6 +2977,8 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 早在1950年代，科學家已開始證實，社交生活的健康程度與身體健康息息相關，包括一個人患心臟病或阿茲海默症（Alzheimer's disease）的風險。
 
 多項研究發現，一個人感受到的社會連結是預測整體壽命的重要指標，其重要性與運動習慣和飲食方式不相上下。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
@@ -3049,6 +3087,8 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 在英國，最搶手的軟膠玩具需求殷切，導致供應短缺。部分玩具在網上被大幅抬價出售，市場上亦出現冒牌貨。
 
 英國邊境部隊（Border Force）今年已檢獲超過25,000件冒牌軟膠玩具，並警告這些產品可能帶來安全風險。與此同時，英國特許貿易標準協會（Chartered Trading Standards Institute，CTSI）表示，已阻止超過130萬件不安全或「不符合規定」的軟膠玩具進入英國。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
@@ -3180,6 +3220,8 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 
 「我在 Instagram 看到一個迷因說，塔羅比心理治療便宜，我覺得這幾乎總結了一切，」倫敦大學金匠學院（Goldsmiths, University of London）媒體與傳播講師、塔羅與 AI 研究共同作者瓦娜·戈布洛特博士（Dr Vana Goblot）分析。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
 她向BBC解釋，新冠疫情帶來的不穩定，可能是態度轉向這些較非傳統實踐的部分原因。「我們活在非常不確定的時代——真相價值正在侵蝕的時代」。
@@ -3289,6 +3331,8 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 「我們研究的那隻貓，是由一個當地家庭送到庇護中心的。他們最初把牠當作寵物飼養，後來才發現牠並不是一般的家貓。」
 
 不過，要確認蒂格里諾確實屬於一個科學界此前未知的物種，諾加萊斯－阿斯庫蘭茲必須將牠的 DNA 與其他現存的「虎貓」，以及博物館收藏的骨骼標本進行比較。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
@@ -3423,6 +3467,8 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 圖像加註文字， 「阿提米絲二號」的四名太空人：瑞德·懷斯曼（Reid Wiseman）、維克多·格洛弗（Victor Glover）、克里斯蒂娜·科赫和傑里米·漢森（Jeremy Hansen）。
 
 美國太空總署具有歷史意義的「阿提米絲二號」（Artemis II）任務，將四名太空人送往人類歷來距離地球最遠的地方。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2027-01-01T10:06:43+00:00</updated>
+  <updated>2027-01-01T10:15:18+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -21,6 +21,16 @@
     <published>2026-12-31T22:01:34+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo</id>
+    <title>Storm Eric brings snow and strong wind warnings for parts of UK</title>
+    <updated>2027-01-01T10:15:18+00:00</updated>
+    <content type="html"><![CDATA[<p>Drivers are being urged to consider whether their journeys are necessary before setting off.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo"/>
+    <summary>Drivers are being urged to consider whether their journeys are necessary before setting off.</summary>
+    <published>2027-01-01T10:15:18+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo</id>
     <title>Energy bills rise for millions as price cap jumps by 26%</title>
     <updated>2027-01-01T09:24:42+00:00</updated>
@@ -29,16 +39,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo"/>
     <summary>Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.</summary>
     <published>2027-01-01T09:24:42+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo</id>
-    <title>Storm Eric brings New Year's Day snow and wind warnings for parts of UK</title>
-    <updated>2027-01-01T09:03:55+00:00</updated>
-    <content type="html"><![CDATA[<p>Some snow, ice and strong winds are in the forecast as people celebrate the new year.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo"/>
-    <summary>Some snow, ice and strong winds are in the forecast as people celebrate the new year.</summary>
-    <published>2027-01-01T09:03:55+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo</id>
@@ -121,6 +121,16 @@
     <published>2027-01-01T09:40:46+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cq23jm3lde5vo</id>
+    <title>Why your hangover might feel especially bad - and food swaps to try today</title>
+    <updated>2027-01-01T01:43:13+00:00</updated>
+    <content type="html"><![CDATA[<p>Dr Andrew Scholey of the Alcohol Hangover Research Group advises what to eat after a heavy night.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cq23jm3lde5vo"/>
+    <summary>Dr Andrew Scholey of the Alcohol Hangover Research Group advises what to eat after a heavy night.</summary>
+    <published>2027-01-01T01:43:13+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cqlyyw01jx87o</id>
     <title>Weekly quiz: Which famous location does this puppy call his new home?</title>
     <updated>2026-12-31T17:03:13+00:00</updated>
@@ -161,24 +171,14 @@
     <published>2027-01-01T01:36:19+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqj6683k0g8do</id>
-    <title>The Papers: 'Eric the Dread' and '£1,100 rise in living costs'</title>
-    <updated>2027-01-01T07:01:52+00:00</updated>
-    <content type="html"><![CDATA[<p>A cold snap and rising household bills are among the stories on the New Year's Day front pages.
+    <id>https://www.bbc.co.uk/sport/athletics/articles/cm9q832ewq2qo</id>
+    <title>The rising cost of running a marathon</title>
+    <updated>2027-01-01T08:45:41+00:00</updated>
+    <content type="html"><![CDATA[<p>The cost of entering marathons is going up. BBC Sport looks into whether those who take part are being priced out of what is seen by many as a 'free sport'.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqj6683k0g8do"/>
-    <summary>A cold snap and rising household bills are among the stories on the New Year's Day front pages.</summary>
-    <published>2027-01-01T07:01:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq23jm3lde5vo</id>
-    <title>Why your hangover might feel especially bad - and food swaps to try today</title>
-    <updated>2027-01-01T01:43:13+00:00</updated>
-    <content type="html"><![CDATA[<p>Dr Andrew Scholey of the Alcohol Hangover Research Group advises what to eat after a heavy night.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq23jm3lde5vo"/>
-    <summary>Dr Andrew Scholey of the Alcohol Hangover Research Group advises what to eat after a heavy night.</summary>
-    <published>2027-01-01T01:43:13+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/athletics/articles/cm9q832ewq2qo"/>
+    <summary>The cost of entering marathons is going up. BBC Sport looks into whether those who take part are being priced out of what is seen by many as a 'free sport'.</summary>
+    <published>2027-01-01T08:45:41+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq62p151y2exo</id>
@@ -341,16 +341,6 @@
     <published>2027-01-01T08:54:41+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/athletics/articles/cm9q832ewq2qo</id>
-    <title>The rising cost of running - are marathons worth it?</title>
-    <updated>2027-01-01T08:45:41+00:00</updated>
-    <content type="html"><![CDATA[<p>The cost of entering marathons is going up. BBC Sport looks into whether those who take part are being priced out of what is seen by many as a 'free sport'.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/athletics/articles/cm9q832ewq2qo"/>
-    <summary>The cost of entering marathons is going up. BBC Sport looks into whether those who take part are being priced out of what is seen by many as a 'free sport'.</summary>
-    <published>2027-01-01T08:45:41+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/rugby-union/articles/cmdxxkl1kkwlo</id>
     <title>England face Ireland, France and Italy in World Cup warm-ups</title>
     <updated>2027-01-01T10:00:07+00:00</updated>
@@ -372,7 +362,7 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o</id>
-    <title>Europe's overperformers - who will last the pace?</title>
+    <title>The surprise contenders in Europe's top leagues</title>
     <updated>2027-01-01T09:50:10+00:00</updated>
     <content type="html"><![CDATA[<p>Lazio, Paris FC, Bayer Leverkusen and Sevilla are hunting titles or Champions League places, but some would say they are overperformers. Will they keep it going into 2027?
 </p>]]></content>

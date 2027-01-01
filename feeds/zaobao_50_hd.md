@@ -1,3 +1,69 @@
+### 武吉班让吸烟亭使用效果佳 今年拟再增设两特定吸烟区
+
+*2027-01-01 18:13｜傅丽云*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/400b060f964c67ec33fecc1bcf6d491c392a539e2dad7e400bbcb67e9198bb0e?w=1200&ssl=1&quality=75"></div><p align="center"><em>设在武吉班让万吉市场的吸烟亭启用约四个月以来，平日每天收集逾300个烟蒂，周末每天更超过700个。 （曾坤顺摄）</em></p>
+
+武吉班让首个吸烟亭自2026年9月启用以来，平日每天收集逾300个烟蒂，周末每天更超过700个。由于使用情况理想，武吉班让计划2027年再增设两个特定吸烟区。
+
+为减少二手烟对居民的困扰，一些市镇近年来陆续设立特定吸烟区（Designated Smoking Point），鼓励吸烟者集中在指定地点抽烟。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/16bca711800d478f3b4757b8fbf2c29e94cc58927ca8a57fe64c8f64e6c063cb?w=1200&ssl=1&quality=75"></div><p align="center"><em>武吉班让首个特定吸烟区设在万吉市场第259座的金山岭和德天咖啡店旁。受访居民认为，吸烟者有了固定的去处，食客用餐时也少受二手烟困扰。（曾坤顺摄）</em></p>
+
+特定吸烟区是由社区主导的举措。除了武吉班让，女皇镇也已试设首个吸烟亭。大巴窑两个吸烟区的使用率仍偏低，部分吸烟者依旧在组屋附近其他地方抽烟。至于较早推行这项措施的义顺南，则正考虑翻新现有设施。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/072dbf3033cf94fb5f73ae38b8a8768b0374ec2f0ddb90fdd10c2a2602b7d1dc?w=1200&ssl=1&quality=75"></div><p align="center"><em>万吉市场首个吸烟亭设在第259座的金山岭和德天咖啡店旁。第二个吸烟亭计划设在第257座的两家咖啡店附近，预计2027年下半年建成。（曾坤顺摄）</em></p>
+
+武吉班让议员 连荣华 告诉《联合早报》，2027年计划增设的两个吸烟区，一个设在法嘉购物中心旁，预计今年3月随购物中心的改建与增建工程一并竣工；另一个计划设在万吉市场第257座的两个咖啡店附近，目前仍在物色合适地点，预计今年下半年建成。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/415b76449a7ae8cd50fdaf8a09ba730b62576cb45e9650834dab5c0b7b8a43bb?w=1200&ssl=1&quality=75"></div><p align="center"><em>万吉市场的吸烟亭占地约9平方米，内设长凳、按需启动的送风风扇和烟蒂桶。外围设有隔板，减少烟雾飘散。（曾坤顺摄）</em></p>
+
+武吉班让现有的吸烟亭设在万吉市场第259座的金山岭和德天咖啡店旁，占地约9平方米，内设长凳、按需启动的送风风扇和烟蒂桶。外围装有隔板，以减少烟雾飘散。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/73e5b452b959234691f76880c1bca8864a565b2be3807244331e2b9a60208e14?w=1200&ssl=1&quality=75"></div><p align="center"><em>医院禁烟告示旁 大批烟客吞云吐雾</em></p>
+
+连荣华坦言，起初有些人不看好这项措施，质疑吸烟者是否愿意到亭内抽烟。不过，从每天收集到的烟蒂数量来看，吸烟亭的使用情况相当理想。
+
+“不论是食客还是吸烟者，都很欢迎这个设施。食客少受二手烟困扰，用餐环境更卫生，空气也更清新；吸烟者则有了固定的地方，可以坐下来抽烟，形成双赢的局面。”
+
+女皇镇2026年12月1日也试行启用区内首个吸烟亭，地点靠近ABC砖厂巴刹与熟食中心及周边组屋。
+
+女皇镇议员、律政部兼社会及家庭发展部高级政务次长 蔡瑞隆 答复询问时说，设立吸烟亭是市镇会主动采取的措施。选址主要考虑到这一带人流量大，也观察到附近有不少人吸烟。
+
+这是女皇镇目前唯一的特定吸烟区。由于启用不久，市镇会仍在评估成效和公众反应。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ee0fd8196ce8d7b0120f29b2d916b1c1d173df89e2aabe0b3d2db86ea5bf7ec1?w=1200&ssl=1&quality=75"></div><p align="center"><em>女皇镇首个特定吸烟区去年12月1日试行启用，设在人流量较大的ABC砖厂巴刹与熟食中心附近。（曾坤顺摄）</em></p>
+
+蔡瑞隆说，市镇会将继续观察吸烟亭的使用情况，收集居民和公众的反馈，并在评估过程中征询 国家环境局 的意见。日后是否增设吸烟点，将视试点成效而定。
+
+碧山—大巴窑集选区议员 蔡引舟 受询时指出，大巴窑目前有两个特定吸烟区，一个于2024年设在大巴窑4巷第92座和第93座组屋之间，另一个2026年设在大巴窑市镇中心。
+
+这两个吸烟区是“再创我们的家园”（Remaking Our Heartland）计划的一部分，应工作委员会的要求，在征询环境局意见后设立。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/61c8c2e2cf6f463b58d0085b979565db9fea694e1623848a38f77231e594d8ce?w=1200&ssl=1&quality=75"></div><p align="center"><em>大巴窑目前设有两个特定吸烟区，图为2024年设在大巴窑4巷第92座和第93座组屋之间的吸烟区。（曾坤顺摄）</em></p>
+
+蔡引舟说，他接到的居民反馈主要涉及住宅、走道和商店附近的二手烟问题。不过据观察，两个吸烟区的使用率仍偏低，一些吸烟者依旧在组屋附近其他地方抽烟，“目前没有增设吸烟区的计划”。
+
+他说：“吸烟区要有人用，才有意义。我明白二手烟给居民带来的困扰，也希望吸烟的朋友多使用特定吸烟区，为邻居着想。”
+
+义顺南早在2014年就试行设立特定吸烟区，2017年扩大推行这项措施时，区内已有约50个吸烟区。
+
+负责义顺南基层事务的义顺集选区议员 李蕙莹 说，当初设立特定吸烟区，旨在引导吸烟者到指定地点抽烟，减少二手烟对非吸烟者的影响。
+
+她说，社区至今仍致力于为居民，尤其是幼童和较脆弱的群体，营造无烟环境。
+
+“超过八成的特定吸烟区目前仍在使用。我们也会继续鼓励吸烟者配合，减少二手烟带来的健康风险。”
+
+她透露，义顺南正考虑为现有吸烟区进行简单翻新，目前已与社区各方展开初步讨论。
+
+永续发展与环境部长 傅海燕 2022年11月在国会书面答复连荣华的询问时指出，特定吸烟区由社区主导设立，当局并未统计这类设施的数量和使用率。她当时说，设立吸烟区有助将二手烟集中在公众较容易避开的地方，但在改变个人吸烟习惯及减少二手烟对非吸烟者的影响方面，成效仍有待进一步研究。
+
+她也指出，增设吸烟区须审慎考虑，以免无意中使吸烟行为正常化，尤其是在青少年当中。如果选址不当，也可能导致公众更多接触二手烟。
+
+標籤：吸烟、连荣华、武吉班让、女皇镇、大巴窑、蔡瑞隆、蔡引舟、李蕙莹、义顺南
+
+
+---
 ### 2元注册费无限租伞 仅存业者盼重新“撑”起共享雨伞
 
 *2027-01-01 18:00｜吴佳芸*
@@ -274,9 +340,9 @@ Plaud发言人星期五（1月1日）向《联合早报》证实发生上述网�
 
 此后公司便一直与独立的网络安全专家合作，仔细审查并确认受影响用户。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c40c5d08cec75126871483fbecf60f2e6ad15207917405a29fd87585c5015ce8?w=1200&ssl=1&quality=75"></div><p align="center"><em>百宝柜系统遭入侵 274笔包裹交易及送货员记录恐外泄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc40c5d08cec75126871483fbecf60f2e6ad15207917405a29fd87585c5015ce8&q=75"></div><p align="center"><em>百宝柜系统遭入侵 274笔包裹交易及送货员记录恐外泄</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cc866de7a34f4c8f572674474f029ccb7b559b83f163a93a7b31c09331b4e4c6?w=1200&ssl=1&quality=75"></div><p align="center"><em>职总保健六疗养院访客系统遭入侵 约4000笔个人资料恐外泄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcc866de7a34f4c8f572674474f029ccb7b559b83f163a93a7b31c09331b4e4c6&q=75"></div><p align="center"><em>职总保健六疗养院访客系统遭入侵 约4000笔个人资料恐外泄</em></p>
 
 公司针对事件专设了回应网页。网页显示，公司在发现异常后立即展开调查、关闭未经授权的访问渠道、通知执法机构，并聘请网安专家协助调查，同时积极落实额外的安全措施，进一步加强系统和用户数据的保护。
 
@@ -290,7 +356,7 @@ Plaud发言人星期五（1月1日）向《联合早报》证实发生上述网�
 
 
 ---
-### 涉在药物影响下开货车撞死五旬妇 56岁男子面控不获保释
+### 涉在药物影响下开货车撞死妇女 56岁男子面控不获保释
 
 *2027-01-01 14:40｜姚进顺*
 
@@ -306,9 +372,9 @@ Plaud发言人星期五（1月1日）向《联合早报》证实发生上述网�
 
 林志鹏面控后不获保释，案件展期至1月19日过堂，以便完成调查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2be73a2b4aef77b96d34a65e65da5bc95073881d97ae973b1c3afba2d32ebf14&q=75"></div><p align="center"><em>驳回新乌敏海鲜创办人减刑上诉 三司为疏忽致死罪设判刑框架</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2be73a2b4aef77b96d34a65e65da5bc95073881d97ae973b1c3afba2d32ebf14?w=1200&ssl=1&quality=75"></div><p align="center"><em>驳回新乌敏海鲜创办人减刑上诉 三司为疏忽致死罪设判刑框架</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Ff35752eb311e921317864bd7dca22d38b31c77029f66e320a8da4ab881e524e2&q=75"></div><p align="center"><em>兀兰垃圾车倒车酿祸 七旬骑车妇遭碾毙</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/f35752eb311e921317864bd7dca22d38b31c77029f66e320a8da4ab881e524e2?w=1200&ssl=1&quality=75"></div><p align="center"><em>兀兰垃圾车倒车酿祸 七旬骑车妇遭碾毙</em></p>
 
 据《新明日报》报道，记者星期四走访灵堂时，章依萍的女儿（20多岁）难掩悲痛地透露，事发时父母正一起外出，她接到父亲通知后赶到医院，才得知母亲出事。
 
@@ -326,49 +392,39 @@ Plaud发言人星期五（1月1日）向《联合早报》证实发生上述网�
 
 
 ---
-### 有居民瓶罐当垃圾扔 盼私宅区增设回收机
+### 恒大地产遭法院裁定破产 碧桂园暂停偿付境外债务
 
-*2027-01-01 14:15｜吴依瑾*
+*2027-01-01 18:11｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fa78353c02ebbfdea33ec6d100f252d5f2fc3f95d2a920f85bff0656fd616f548%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>有民众盼在私宅区增设饮料瓶罐回收机。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2bdb6c2ef05e26d9274e17ab130ae1b92bd9f626747b50a3a9babacb853ca103?w=1200&ssl=1&quality=75"></div><p align="center"><em>广州中级法院星期四（2026年12月31日）裁定，中国恒大地产集团破产。图为香港中国恒大中心，摄于2021年12月7日。 （路透社）</em></p>
 
-饮料瓶罐退费制逐渐普及，但部分私宅居民却因回收机距离住家太远，有的人开车找，有的则宁愿将空瓶罐当垃圾丢弃。受访居民多盼当局在私宅区增设回收机。
+（上海／班加罗尔综合讯）中国两大民营房企接连陷入财务困境，恒大地产被法院裁定破产，碧桂园则暂停偿付涉及原始本金超过120亿美元（约156亿新元）的境外债务。
 
-《新明日报》星期四（12月31日）报道 ，我国自今年4月1日推行饮料瓶罐退费制以来，已在全岛设立超过1070台回收机，至今累计回收超过2亿个饮料容器。
+综合路透社、《证券时报》等报道，恒大地产集团的破产清算程序于2026年8月21日获广州中级法院受理。恒大地产是恒大集团旗下重要的房地产开发主体。
 
-义顺集选区议员李蕙莹也积极推广计划，她受访时指出，回收超过2亿个饮料容器是令人鼓舞的开始，希望能鼓励更多居民，无论老少，都将回收融入日常生活习惯。
+管理人提交法院的资料显示，恒大地产已资不抵债，债权申报总额约1.2万亿元（人民币，下同，约2292亿新元），账面货币资金仅约3亿8000万元。由于公司无法清偿到期债务，且资产不足以清偿全部债务，也无人提出重整或和解申请，广州中院于星期四（12月31日）裁定恒大地产破产。
 
-不过，她透露，日前接获一些私宅居民反映，希望当局能在住家附近增设回收机，让他们更方便归还空瓶罐。
+恒大集团由创办人许家印于1996年在广州创立，曾是中国销售规模最大的房地产开发商之一，并通过大举借贷扩张业务，涉足物业管理、金融、汽车及足球等领域。
 
-《新明日报》记者采访不同地区的私宅居民发现，多数受访者认为，现有回收机距离住家太远，步行至少需10至15分钟，有者甚至得开车，令回收意愿大打折扣。
+随着中国房地产市场降温及融资环境收紧，恒大2021年出现债务违约，危机随后蔓延至整个集团。香港高等法院2024年1月下令恒大集团清盘，股票后来于2025年8月从港交所除牌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F04ea16faab2542701ab9484fa91e91373b42a98b67f3e1c302e9bdc3f75213e5&q=75"></div><p align="center"><em>樟宜机场三个搭客大厦过境区设饮料瓶罐回收机 方便出境旅客归还瓶罐</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8194cff00c09714392b274c987a601178e038babeda6cdef72172f5c20ec939f&q=75"></div><p align="center"><em>中国据报收紧房企债务重组工具 碧桂园等或受影响</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F46bfa14823be6ca67a7ac9e268838b1412f0e5271a67d67f74eb2f9a93ea0114&q=75"></div><p align="center"><em>饮料瓶罐退费制推近九个月 累计回收逾2亿个瓶罐</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/603d8c4696c1235fe648abb7729117dc9219c3b7f660015d4a19980bf7b1ccf7?w=1200&ssl=1&quality=75"></div><p align="center"><em>陈婧：许家印“全剧终”后的未完待续</em></p>
 
-住在三巴旺一带私宅的张女士（28岁，文员）指，离她家最近的回收机设在组屋区，步行不仅耗时，还得上下坡，她因此极少回收瓶罐。
+许家印也因恒大财务造假及多项金融犯罪 被判刑 。深圳市中级法院去年8月20日判处他无期徒刑，并没收个人全部财产；恒大集团及恒大地产分别被判处罚金88亿2000万元和70亿元。
 
-“我觉得当局可考虑在购物商场或加油站设置回收机，方便私宅居民使用。”
+另一家陷入债务困境的大型民营房企碧桂园则于星期四公告，自12月30日起，暂停支付境外融资安排下已到期或将到期应付的本金、赎回款项及利息。
 
-另一名住在武吉班让嘉林台一带私宅的雷先生（33岁，自雇人士）说，最近的回收机距离住家约750公尺，步行需15分钟，开车则约5分钟。
+碧桂园这次暂停偿付涉及至少九项境外债务工具。截至去年6月底，碧桂园总借款约1426亿6000万元，其中约824亿元已违约或构成交叉违约，现金及现金等价物约57亿4000万元。
 
-“由于不够方便，我和家人只能先储存空瓶罐，累积到一定数量后才一次过拿去归还，过程相当麻烦。”
+碧桂园称，中国房地产市场仍处于深度调整期，预计市场恢复尚需时间，加上境外融资环境充满挑战、境外销售表现不及预期，集团运营及流动性面临重大挑战。公司已委任中金及年利达律师事务所担任财务和法律顾问，准备与境外债权人协商全面债务解决方案。
 
-他认为，若在住家附近增设回收机，自己肯定会更积极参与回收计划。
+碧桂园于2025年12月30日完成境外债务重组，这次暂停偿付的债务包括上一轮重组形成的三笔优先票据、四笔贷款融资，以及两笔强制性可转换债券。
 
-住在武吉甘柏百比林圈私宅区的林先生（33岁）则坦言，因嫌回收麻烦，加上住家附近没有回收机，他通常直接把空瓶罐当作一般垃圾丢弃。
+彭博社去年9月引述知情者报道，中国证监会拒绝受理多批房企强制可转换债券的登记申请，可能影响碧桂园等房企已谈妥的境外债务重组方案，并增加它们被清盘的风险。
 
-“若附近设有回收机，我或许会更愿意参与计划。”
-
-议员李蕙莹说，目前正与BCRS团队合作，探讨如何改善回收机的覆盖范围与便利性，让更多居民更容易参与回收。
-
-她也指义顺南区推出新加坡首个零废一站式中心，旨在让居民更容易实践可持续生活方式。
-
-她强调：“每一个归还的饮料容器都算数。我们可以共同打造一个社区，让减少废弃物成为日常生活的一部分。”
-
-完整报道，请翻阅2027年1月1日的《新明日报》。
-
-標籤：民生民声、环保、饮料瓶罐退费制、私宅
+標籤：财经看点、恒大、恒大地产集团、碧桂园、中国房地产
 
 
 ---
@@ -640,37 +696,33 @@ Plaud发言人星期五（1月1日）向《联合早报》证实发生上述网�
 
 
 ---
-### 习近平新年贺词谈AI和二十一大 政协茶会提经济增长4.6%
+### 伊朗否认向古巴提供军事援助 驳斥美国空袭理由
 
-*2027-01-01 16:24｜沈泽玮*
+*2027-01-01 18:30｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff36b2cceb327f9921ca7dbb75cecb2bc5f9a8aafc71ff722821b3fd378f5daec%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国国家主席习近平2026年12月31日通过中国中央广播电视总台和互联网发表2027年新年贺词。 （新华社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4d7e7bfa55e5b49cd87da63400fad3bddc76242a9e588e0ee9d76a6a1afdf74b?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗坚决否认向古巴提供军事援助，驳斥美国有关伊朗向古巴提供无人机及派遣军事顾问的说法。2026年12月19日，一名女子手持伊朗国旗，站在伊朗首都德黑兰的街头。 （路透社）</em></p>
 
-中国国家主席习近平发表 2027年新年贺词 说，中国国产智算集群拔地而起，人工智能（AI）日益走进人们生活；他在全国政协新年茶话会上还透露，预计2026年 全年经济增长 4.6%左右。中共二十一大将在2027年下半年召开，习近平强调要“以实际行动迎接大会胜利召开”。
+伊朗坚决否认向古巴提供军事援助，驳斥美国有关伊朗向古巴提供无人机及派遣军事顾问的说法。美国此前援引相关指控，为空袭古巴辩护。
 
-中国央视《新闻联播》星期四（2026年12月31日）晚7时播出贺词录像。习近平一如过去两年，坐在一幅《万里长城》图前发表约12分钟讲话。在 中美AI竞争 白热化的背景下，他今年对AI着墨更多，视频中也穿插更多相关画面。
+法新社报道，伊朗外交部发言人巴加埃星期四（12月31日）晚接受电视台访问时说：“他们声称古巴从伊朗获得无人机及所谓的进攻性武器。这完全是谎言。”
 
-他说，当前AI迅猛发展，中国国产智算集群拔地而起，大模型迭代精进，AI日益走进人们生活。习近平2026年10月曾赴内蒙古 乌兰察布 参访算力中心。他形容乌兰察布从“塞外边城转型为草原‘云谷’”，并提及同年在上海举行的 世界人工智能大会 ，称中国发起成立世界人工智能合作组织，统筹推动AI发展与治理。
+美军星期一（28日）空袭古巴首都哈瓦那一座海军造船厂。 美国总统特朗普声称，这座造船厂内存放着威胁美国安全的无人机及鱼雷。
 
-回顾2026年时，他肯定“十五五”（2026年至2030年）规划开局良好，形容中国经济“在风浪中顶压前行，彰显出强大活力和韧性”，全年国内生产总值预计约148万亿元人民币（28.8万亿新元）。另据新华社报道，他在全国政协新年茶话会上说，预计全年经济增长4.6%左右；这一增幅符合政府工作报告设定的4.5%至5%目标。
+特朗普在空袭后说：“其中一些采用了新技术，我们正在调查这些技术的来源，可能来自伊朗。”
 
-习近平也在贺词中列举中国过去一年在科技、基建、能源与粮食等领域的成果。他说，科技创新与产业创新深度融合，关键核心技术接连突破，运载火箭海陆双双回收成功，“新新三样”擦亮中国名片； 平陆运河 通江达海， “六张网”建设 如火如荼；绿色低碳转型持续推进，油价物价基本稳定，粮食生产再获丰收。
+白宫也发表声明，援引相关报道，指伊朗可能提供攻击型无人机及派遣军事顾问，协助古巴发展无人机作战能力，引发美方担忧。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4c17d79fab2f11eb988fe94b38eaa761e620365b1beaff40020a17fcd1400619?w=1200&ssl=1&quality=75"></div><p align="center"><em>习近平2027年新年贺词聚焦AI发展 谈中俄美会晤与解放军建军百年</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d2c6ea44879cacc815f7d43aa3adc3cb61b77d33a26b4ac36b550a6bdb9e05ba?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗战事未了 美两党议员已警告勿对古巴开战</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b5b1eb8675e86f7297253f45ae2d78dd480c346592f88f657d1a50fe3bf8b350?w=1200&ssl=1&quality=75"></div><p align="center"><em>习近平驳斥从严治党妨碍发展论 强调反腐没有休止符</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cbd58f3fefdaa536e7e678ed66e0e3c15c9cedecae2c8a86f7e658839e45fe0c?w=1200&ssl=1&quality=75"></div><p align="center"><em>消息：特朗普去年听取以方简报 称伊朗向古巴提供可袭美无人机</em></p>
 
-在民生课题上，他说中国出台一系列助企纾困政策，“千方百计解决就业问题，织密兜牢社会保障网”。谈及文化软实力时，他形容“文艺创作百花齐放”，越来越多外国友人 喜欢上中式美学 。
+巴加埃断然否认伊朗参与其中，但强调任何国家都无权阻止或剥夺另一个国家获取自卫手段的权利。他也说，只要伊朗认为合适，就会与任何有意愿的国家开展防务合作。
 
-外交方面，中国2026年在深圳举办亚太经合组织（APEC）会议， 中俄美三国元首实现历史性会晤 并发表和平宣言。习近平称，这为全球稳定、安全与发展发挥积极作用；中国也在上合组织、金砖国家、G20等场合阐述主张，“国际上的新朋老友纷至沓来”。相比上一年，2026年主场外交的成功，让新年贺词展现更多战略自信。
+伊朗的无人机研发计划可追溯至上世纪80年代的两伊战争。此后，伊朗不断发展无人机技术，并在多场冲突中使用无人机，包括目前与以色列及美国的战争。
 
-2026年7月1日是中共建党105周年，中共也在10月底召开了 二十届五中全会 。习近平重申“打铁必须自身硬”和政绩观学习教育，强调“以如磐初心和坚定意志把党锻造得更加坚强有力”，“坚守正路，走好新的长征路”。
+乌克兰及多个西方国家也曾指责伊朗向俄罗斯提供无人机，用于俄乌战争。德黑兰承认在俄罗斯2022年入侵乌克兰前，曾向俄方提供少量无人机，但否认在战争爆发后继续供应。
 
-中国今年迎来换届之年，中共二十一大将在下半年召开。习近平呼吁团结一心、拼搏进取，扎实工作，“以实际行动迎接大会胜利召开”。他在全国政协新年茶话会上强调，“这是党和国家政治生活中的一件大事”；要更好统筹国内国际两个大局、发展和安全，推动经济持续向新向优向好发展，保持社会和谐稳定。
-
-中国解放军2027年也将迎来建军百年。习近平强调“推进国防和军队现代化，努力建设世界一流军队”。涉台方面，他呼吁“更多台湾同胞参与到两岸和平发展和祖国统一大业中来”，但并未像2025年和2026年贺词那样，强调统一大势不可阻挡。
-
-標籤：中国、习近平、新年、中共二十一大、台湾、解放军、AI、人工智能、经济
+標籤：古巴、伊朗、美国、无人机
 
 
 ---
@@ -760,7 +812,7 @@ Miru近年来积极拓展海外业务，在多个新兴民主国家取得高额�
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/30d655471f54353bef07ec13da777d8424cf46f8c346f3869cdb9d9ab1247f31?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩：明年要更加重视同中国的关系</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7cd8a7e614cbb06e3bb969f4bc0ba9ceae211dcf639960cfaed1f9d2993bd57f&q=75"></div><p align="center"><em>金正恩对美释放对话信号 扩大核武实战部署增强谈判筹码</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7cd8a7e614cbb06e3bb969f4bc0ba9ceae211dcf639960cfaed1f9d2993bd57f?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩对美释放对话信号 扩大核武实战部署增强谈判筹码</em></p>
 
 他指出，平壤此举也可能是向美国传递威慑信号，即朝鲜不同于古巴，具备一定的防空拦截能力，美军若对朝鲜发动空袭，将面临更大阻力。
 
@@ -796,7 +848,7 @@ Miru近年来积极拓展海外业务，在多个新兴民主国家取得高额�
 
 *2027-01-01 16:46｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0e505d19e386f3c32d627a0b0c010e7a63b696c3105b68b4b22178f7a3e323be?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌克兰军方星期四（12月31日）发布的照片显示，俄乌48小时新年停火期间，乌克兰军人出现在扎波罗热州前线城镇奥里希夫附近的一条道路上。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0e505d19e386f3c32d627a0b0c010e7a63b696c3105b68b4b22178f7a3e323be%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>乌克兰军方星期四（12月31日）发布的照片显示，俄乌48小时新年停火期间，乌克兰军人出现在扎波罗热州前线城镇奥里希夫附近的一条道路上。 （法新社）</em></p>
 
 俄乌双方互指对方违反 新年停火协议。 乌克兰军方称，自新年停火协议生效以来，俄罗斯军队发动的袭击已造成六名平民死亡、15人受伤。
 
@@ -808,7 +860,7 @@ Miru近年来积极拓展海外业务，在多个新兴民主国家取得高额�
 
 迄今为止，俄乌双方在美国斡旋下举行谈判所取得的实质成果，仅限于冬季节庆期间的三次短暂停火，以及俄乌战争爆发以来最大规模的战俘交换行动。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1d486c74cf86845530db7dbc6b2e5f7f8ff07718aaab408b7b1298e8488342be?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄乌战争以来首次 俄巡航导弹疑似入侵芬兰领空遭击落</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1d486c74cf86845530db7dbc6b2e5f7f8ff07718aaab408b7b1298e8488342be&q=75"></div><p align="center"><em>俄乌战争以来首次 俄巡航导弹疑似入侵芬兰领空遭击落</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6a20e669e596aa5f195aee63039182efcca1bd34eecba2cd57c5345f5b9d9d30&q=75"></div><p align="center"><em>俄乌完成战俘交换 俄指乌方违反新年停火协议</em></p>
 
@@ -824,7 +876,7 @@ Miru近年来积极拓展海外业务，在多个新兴民主国家取得高额�
 
 *2027-01-01 16:02｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fcc303cd19ef4634b86561628952d5199c15900d3261f632098fc90b6a1c9c2f?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜在平壤五一体育场举行大型新年庆祝活动，最高领导人金正恩（右）与妻女出席活动，女儿金珠爱（左）坐在观礼席中央位置，备受外界关注。 （朝中社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffcc303cd19ef4634b86561628952d5199c15900d3261f632098fc90b6a1c9c2f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>朝鲜在平壤五一体育场举行大型新年庆祝活动，最高领导人金正恩（右）与妻女出席活动，女儿金珠爱（左）坐在观礼席中央位置，备受外界关注。 （朝中社）</em></p>
 
 朝鲜 在平壤五一体育场举行大型新年庆祝活动，最高领导人 金正恩 与妻女出席活动，女儿金珠爱亮相观礼席中央，备受外界关注。
 
@@ -836,9 +888,9 @@ Miru近年来积极拓展海外业务，在多个新兴民主国家取得高额�
 
 朝鲜领导人金正恩去年公开露面172次，创12年来新高，其中逾三成活动与军事有关。他的女儿金珠爱去年陪同父亲出席39场公开活动，次数也创下历年新高。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/41a6c930aafddd23888ea309f0047238f10f7895ddf43fa10ff5a3e2550f0e2d?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩情报院：金正恩女儿金珠爱有一名弟妹 接班人地位更明确</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F41a6c930aafddd23888ea309f0047238f10f7895ddf43fa10ff5a3e2550f0e2d&q=75"></div><p align="center"><em>韩情报院：金正恩女儿金珠爱有一名弟妹 接班人地位更明确</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/721aeacaadfe504956395af3f457f1c59b41990a7e92a1e2dc1110c56c001bfd?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜滑雪度假村开业 金正恩赞劳动党革命建设成就</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F721aeacaadfe504956395af3f457f1c59b41990a7e92a1e2dc1110c56c001bfd&q=75"></div><p align="center"><em>朝鲜滑雪度假村开业 金正恩赞劳动党革命建设成就</em></p>
 
 韩联社根据朝鲜官方媒体报道的金正恩公开行程进行统计分析，发现随着金正恩本周视察一家重要军工厂，他2026年全年公开露面的次数达到172次。
 
@@ -882,9 +934,9 @@ Miru近年来积极拓展海外业务，在多个新兴民主国家取得高额�
 
 在日本东北部福岛县(Fukushima）的泉崎村（Izumizaki)，清晨5时刚过接报的一起火灾，烧毁了一栋两层木结构住宅。大火约两个半小时后被扑灭，废墟中发现两具遗体。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1d55477815d838d027fa1f8fa56d5ab0001d897d5f02556c02040b91bfd0a4f5?w=1200&ssl=1&quality=75"></div><p align="center"><em>访日游客创新高 日本旅游业陷严重人手荒</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1d55477815d838d027fa1f8fa56d5ab0001d897d5f02556c02040b91bfd0a4f5&q=75"></div><p align="center"><em>访日游客创新高 日本旅游业陷严重人手荒</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/57d710626ecef86930027c1b3b7d2729bc00c60de3711f8a81a8185f5514943c?w=1200&ssl=1&quality=75"></div><p align="center"><em>物价高涨 出游消费高 日本人七成“宅家过年”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F57d710626ecef86930027c1b3b7d2729bc00c60de3711f8a81a8185f5514943c&q=75"></div><p align="center"><em>物价高涨 出游消费高 日本人七成“宅家过年”</em></p>
 
 警方说，一名91岁男子安全逃生，但他80多岁的妻子和60多岁的女儿仍无法取得联系。警方正在核实两具遗体的身份。
 
@@ -898,7 +950,7 @@ Miru近年来积极拓展海外业务，在多个新兴民主国家取得高额�
 
 *2027-01-01 14:19｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/744e3a393da847864b52aa8bf3c137cc0b77588d8f244237985d339cf192b03f?w=1200&ssl=1&quality=75"></div><p align="center"><em>印度克什米尔地区正遭遇半个多世纪以来最严重的冬季风暴。一个村落上周日遭遇雪崩，拯救队连日冒着大风雪搜救，至今仍有至少26人受困。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F744e3a393da847864b52aa8bf3c137cc0b77588d8f244237985d339cf192b03f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>印度克什米尔地区正遭遇半个多世纪以来最严重的冬季风暴。一个村落上周日遭遇雪崩，拯救队连日冒着大风雪搜救，至今仍有至少26人受困。 （路透社）</em></p>
 
 印度政府星期五透露，在印度控制的克什米尔地区一个村庄在上周日（2026年12月27日）遭遇雪崩，紧急救援队连夜作业，已找到30具遗体，至少仍有26名当地居民被困。
 
@@ -910,9 +962,9 @@ Miru近年来积极拓展海外业务，在多个新兴民主国家取得高额�
 
 印度国防部说，空军、陆军和当地救援人员已部署至现场，“正在昼夜不停开展救援和清雪作业”。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e6623b7196eab9c9e1519640be6fcb81189570ec92e26d4eaeef9552d39098e6?w=1200&ssl=1&quality=75"></div><p align="center"><em>应对AI网络威胁 印度央行促银行模拟黑客攻击</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe6623b7196eab9c9e1519640be6fcb81189570ec92e26d4eaeef9552d39098e6&q=75"></div><p align="center"><em>应对AI网络威胁 印度央行促银行模拟黑客攻击</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/65a7bf5408d51dd7c1501826c54c4509a13b6841b359174cbfd549a76ad6be6e?w=1200&ssl=1&quality=75"></div><p align="center"><em>印控克什米尔地区发生雪崩致65人死亡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F65a7bf5408d51dd7c1501826c54c4509a13b6841b359174cbfd549a76ad6be6e&q=75"></div><p align="center"><em>印控克什米尔地区发生雪崩致65人死亡</em></p>
 
 陆军则表明，已调动专业雪崩救援队和医疗队。“由于天气恶劣、道路不通，救援纵队夜间徒步前进，成功打通了通往受灾村庄的道路。”
 
@@ -928,7 +980,7 @@ Miru近年来积极拓展海外业务，在多个新兴民主国家取得高额�
 
 *2027-01-01 13:57｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bc0eea88887fb1cd3f8bb13ab73f2a665539617ccf0bfeff9758a9bf3599c631?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国环保署署长泽尔丁将兼任驻联合国代理大使。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbc0eea88887fb1cd3f8bb13ab73f2a665539617ccf0bfeff9758a9bf3599c631%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国环保署署长泽尔丁将兼任驻联合国代理大使。 （法新社）</em></p>
 
 美国总统特朗普委任环境保护署署长泽尔丁（Lee Zeldin）出任美国驻联合国代理大使，并继续兼任原有职位。
 
@@ -940,43 +992,13 @@ Miru近年来积极拓展海外业务，在多个新兴民主国家取得高额�
 
 据熟悉相关过程的联合国专家和外交官称，华盛顿的声音此前时而缺席，时而令其他安理会成员感到困惑；如今，要在各方之间找到折中人选，美国的立场至关重要。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a61e73b4d1f98c2146fb2fc7c7234437bde30c4aaaad89904ff4ade042039356?w=1200&ssl=1&quality=75"></div><p align="center"><em>美驻联合国大使暗示美国或循委内瑞拉模式干预古巴</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa61e73b4d1f98c2146fb2fc7c7234437bde30c4aaaad89904ff4ade042039356&q=75"></div><p align="center"><em>美驻联合国大使暗示美国或循委内瑞拉模式干预古巴</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/92df5b4395070e513fc02babc21663d64f79ca11262bc587265b29fbc69fe33d?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普指伊万卡或任美常驻联合国代表 本人否认</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F92df5b4395070e513fc02babc21663d64f79ca11262bc587265b29fbc69fe33d&q=75"></div><p align="center"><em>特朗普指伊万卡或任美常驻联合国代表 本人否认</em></p>
 
 未来两个月，联合国的运作将由看守秘书长波拉德（Catherine Pollard）主掌。她长期在联合国任职，是预算和管理专家，曾协助联合国应对美国一系列预算削减，以及退出数十个联合国机构所带来的冲击。
 
 標籤：联合国
-
-
----
-### 特朗普：伊朗胡作非为 但美近期不会出手打击
-
-*2027-01-01 13:11｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/263ba9246162a5b3182e712b005e81808f496ace78c3f5e53595a1f127097dd3?w=1200&ssl=1&quality=75"></div>
-
-特朗普周四在海湖庄园举办须付费入场的跨年派对，据报门票收入可能为他赚进270万美元（约352万新元）。 （路透社）
-
-美国总统特朗普称，伊朗一直在“胡作非为”，但美国近期不会再次发动袭击。
-
-他星期四（2026年12月31日）抵达佛罗里达州海湖庄园参加跨年派对时对记者说：“我不会告诉你们我打算这么做。”
-
-当被问及有关伊朗霍尔木兹海峡附近在当天早前发生爆炸的报道时，特朗普表示不知情。
-
-他说：“他们在胡作非为”，但随后又重申“近期不会有行动”。
-
-在特朗普表态前数小时，一名美国官员回应法新社，在全球迎接新年之际，美国并未在12月31日夜间对伊朗发动袭击。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcc3be398e879c2000e234b145be1b1be1eb9013565bcd1a563ab2c9af13ef884&q=75"></div><p align="center"><em>美媒：特朗普与高层密商重新打击伊朗</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0c86bfb6e6bf4d1207ccd16feee15bab1f8d3365c5dbd458ee82f4bd9fc6dd40?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普：卡斯特罗家族成员应该会离开古巴</em></p>
-
-《纽约时报》、Axios和《华尔街日报》此前报道，特朗普正考虑对伊朗发动新一轮大规模空袭，并于12月30日在海湖庄园召集国家安全团队开会讨论伊朗问题。
-
-另据《纽约邮报》报道，特朗普在海湖庄园度过新年周末并举办需付费入场的派对，仅门票收入就可能为他带来270万美元（约352万新元）。
-
-標籤：美伊冲突、特朗普
 
 
 ---
@@ -1102,7 +1124,7 @@ FSM Global研究及投资组合管理部研究分析员潘哲川也认为，投�
 
 自2020年10月以来，吉宝通过非核心资产变现取得的累计收益约达41亿元，这已计入第一通与星和拟议合并交易预计产生的3亿7500万元账面亏损。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c0b88faf45bfda41a9ceb4f620687d0d372e02f07e2cc0e99026353f00c423fd?w=1200&ssl=1&quality=75"></div><p align="center"><em>盘点2026年财经界大事件：在狂热与忧虑间摇摆</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc0b88faf45bfda41a9ceb4f620687d0d372e02f07e2cc0e99026353f00c423fd&q=75"></div><p align="center"><em>盘点2026年财经界大事件：在狂热与忧虑间摇摆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F12208fafc35eb7ae7119c3dc7a6c8c3d43abb3ab01ba6088a498d8707d034ee0&q=75"></div><p align="center"><em>资媒局邀公众就星和与第一通合并计划提意见</em></p>
 
@@ -1140,7 +1162,7 @@ FSM Global研究及投资组合管理部研究分析员潘哲川也认为，投�
 
 彭博数据显示，淡马锡和GIC各有17项投资归入科技领域，涉及的交易金额分别占各自交易总额的85%和95%。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c0b88faf45bfda41a9ceb4f620687d0d372e02f07e2cc0e99026353f00c423fd?w=1200&ssl=1&quality=75"></div><p align="center"><em>盘点2026年财经界大事件：在狂热与忧虑间摇摆</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc0b88faf45bfda41a9ceb4f620687d0d372e02f07e2cc0e99026353f00c423fd&q=75"></div><p align="center"><em>盘点2026年财经界大事件：在狂热与忧虑间摇摆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F71675e0a1208368fce0cb026c3afe6efaa0138dcca1ce9bf3fc3d5e46fb985c6&q=75"></div><p align="center"><em>主权基金占全球百大资产所有者总额41.2%创新高 GIC“亚洲五强”中排第四</em></p>
 

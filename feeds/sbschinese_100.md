@@ -104,7 +104,7 @@ Intrepid 的預訂數據亦顯示，非傳統旅遊目的地日益受歡迎，�
 
 Published 1 January 2027 12:08 pm
 
-Updated 8 hrs ago, 1:02 pm
+Updated 9 hrs ago, 1:02 pm
 
 澳洲 Flinders University 一名心理學家表示，目標的規模、周詳的計劃及切合個人需要，是元旦煙花過後仍能堅持實踐新年目標的關鍵。
 

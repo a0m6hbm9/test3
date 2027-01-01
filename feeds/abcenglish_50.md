@@ -1,4 +1,4 @@
-### Strikes on home, vehicle kill 12 people in Gaza City
+### Woman and child among 12 killed in Gaza strikes, officials say
 
 *2027-01-01 09:58*
 
