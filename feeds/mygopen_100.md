@@ -24,6 +24,36 @@ MyGoPen 檢視網傳訊息貼文者，發現出自 Facebook 用戶「」，這�
 
 
 ---
+### 【易誤解】網傳1220遊行雇主團體比移工團體更早申請路權？與事實不符！申請時間相差約半個月
+
+*2027-01-01*
+
+原始謠傳版本： 主要在社群平台流傳這個影像： 查證解釋： 資料來源： 中央通訊社 - Facebook - SBIPT：、、 YouTube - YouTube - Facebook - 延伸閱讀：
+
+（1）移工團體於 2026 年 11 月即申請在台北車站東一門集會，並於 12 月 12 日更改為西三門。（2）雇主團體於 12 月 9 日申請在東三門斜對面集會，申請時間較移工團體晚約半個月。
+
+網傳「雇主協會更早申請路權」的影片及訊息，宣稱雇主團體比移工團體更早提出申請，卻只能在台北車站外圍定點集會，質疑官方雙標。經查證，由「台灣照顧勞動產業工會」（SBIPT）發起的移工遊行，早在 2026 年 11 月即向臺北市政府警察局中正第一分局辦理路權申請（原定東一門，12 月 12 日改至西三門集合）；而雇主團體則是 12 月 9 日才提出申請。兩者最初申請時間相差約半個月，網傳「雇主團體更早申請」的說法與事實不符。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEik1qhEK90sMQ-ttHJmVGkwPEtnyf7PTPkzgXgQQ91TGIx3B0PKkl5XSO64RrnS1EaV_ScczPj8RY0lj8IxV9b3G1XTAQBMW64eCu9xQAXc5d1O85wcchOoXwLWF-GmpLp-yHUYdX7QDJGHoirVrBTixlrDJ76sTU6wI7FCe3rxsZdbuqfR1DQWhRTeq3Y%2Fs1600%2Fsocial-cover-1798802260256.png&q=75"></div>
+
+雇主協會理事長與特聘顧問，比外勞團體更早前往申請集會路權。當時，我們被告知，依照台北車站的相關規定，不得在車站內集會遊行，因此，我們只能選擇在台北車站「外圍」的道路旁舉辦定點集會。身為守法的公民、愛台灣的人民，我們尊重規定，不阻礙交通、不妨礙公共秩序、不大聲喧鬧、不遊行擾民。即使冒著風雨與寒流，我們依然遵守規定。結果，外勞團體卻能敲著鼓，在新住民（男性陸配）的翻譯跟帶領下，在台北車站繞行一圈！在台灣，儼然變成：外勞行、台灣人不行！雇主哭、外勞笑！雙標台灣，只對付自己人，不敢管理外國人！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhbAvlUWXa-TWqQ7vMDbZHwMDWqE0ZA2La6DFbMyCJ5xo93YZ8zPVKoffy-bxiCO_Z-l9btLE0JM_nThcJLDxnQViwWXe8MwvZpS-vVsOpGKP5QNxLK0ychQlXWBqGwsCslMsuPRodA8wzzwxkmsato0PZeKMwZ_oVNRQa7bdj7UQ7daMhQTxs_v0EBH3o%2Fs1216%2Fimage2.jpg&q=75"></div><p align="center"><em>網傳雇主協會比移工團體更早申請路權的社群貼文截圖</em></p>
+
+MyGoPen 檢視網傳訊息所附影片，可以找到「社團法人台灣失能者家庭暨看護雇主國際協會（台灣雇主協會）」於 2026 年 12 月 22 日，內容提到雇主協會比外勞團體更早申請 12 月 20 日的路權，依規定在台北車站外圍集會，但移工團體卻能繞行台北車站一圈，質疑政府雙標。 根據報導，由印尼家庭看護工組成的「台灣照顧勞動產業工會」（SBIPT）與聲援團體逾百人，於 2026 年 12 月 20 日繞行台北車站 1 圈，並提出 5 大訴求，包括將家事移工納入《勞動基準法》保障、訂定明確的工時上限與休息時間、保障休假權並嚴懲阻撓休假者、實現合理且公平的薪資，以及將移工照顧者納入長照體系，並提供替代人力。 檢視「」的 Facebook 專頁，可以找到與 1220 遊行相關的內容，。 12 月 12 日的則以繁體中文呈現，提到工會自 11 月底即與轄區警察機關中正第一分局，討論本次行動的路線及活動規劃，原訂於台北車站東一門附近集合，後續則因情勢變化，將集合地點調整至台北車站西三門西南角，並附上當日集合與遊行的路線圖。12 月 16 日的印尼語，則搭配台北車站空拍畫面，發布更精確的遊行路線圖。 以「1220 遊行」等關鍵字進行搜索，可以找到的直播影片，大約 1：22：11 秒開始遊行，可以看到隊伍確實是從西三門側出發，沿台北車站外圍繞行一圈。 的直播畫面，確認隊伍在繞行 1 圈後，回到西三門集會地點，途中並沒有進入台北車站大廳。 上述可知，。 至於路權申請時間誰先誰後，根據的 Facebook 粉專發文，協會是在 12 月 9 日向中正第一分局辦理集會路權相關程序，申請地點是台北車站東三門斜對面；。 總結來說，1220 遊行當天，移工團體與雇主團體皆有合法申請台北車站外圍集會地點，不過，移工團體於 11 月即提出申請，雇主團體則是在 12 月 9 日提出申請，時間上相差近半個月，網傳「雇主團體比外勞團體更早申請集會路權」的說法，與實際情況不符。
+
+最早出現於 11 月 20 日的，海報上除了有兩大訴求：調整家事移工薪資、落實休假權保障，也有標註集會地點是台北車站，時間為上午 10 點
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgauXa_cIyHZhNyjZpRK2o0JpjzL-W5qlnyStMeDxNRqMNxC0i8QwW1sTSTvQeEzIj6joHbNR7E1y_ukfBw75_GklWQczqg83ln47LeyCAXitPWXuYwQvBys_kFWHzUwmc4v2ksHICCbBlU0XcahnDXvAX8pdT6BlIqyO2PAus6JmAjotXs1Im3atSD4-g%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202027-01-01%2520%25E6%2599%259A%25E4%25B8%258A7.19.31.png&q=75"></div>
+
+1220 移工集會遊行，活動全程都是在台北車站外進行，並沒有進入站內
+
+移工團體則是在 11 月時即申請集會遊行，不過在 12 月 12 日時，通知將集合地點，從東一門改往西三門，但按照時序來看，移工團體確實較早提出集會申請
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEi9wKkeMCMptFf44JzoZcrSZaK2poRuRk1KBMhOu0XbPY0bpDci5HAK25niMMZNAuuojXV4hPWb202Uhr02gL0opakN2h9ZLG9Vss9x5njLs4wn_4sOTcJM8TeeAAjJ13zyMDhtgReXHaLqmsmnBmZug6gZhVj7E74Pd_MvSpIw4DPxDMW0-DJ5-cEH6q8%2Fs1237%2Fimage1.jpg&q=75"></div><p align="center"><em>台北車站遊行路線與兩團體集會地點比較圖</em></p>
+
+
+---
 ### 【錯誤】英法通聯紀錄曝光？密謀拖延烏俄戰事到2029年？網傳通聯紀錄日文錯誤百出
 
 *2026-12-09*
@@ -3373,41 +3403,3 @@ MyGoPen 檢視網傳訊息所附連結，可以找到於 2026 年 10 月 28 日�
 臺北市刑事警察大隊「防制深偽假訊息權利保護宣導」
 
 面對來源不明、涉及重大指控的影音，應先查證，不因聲音相似、字幕點名或大量轉傳，就把內容當成事實
-
-
----
-### 【易誤解】越南有網站販售假死亡證明書？移工領9億死亡給付？文件有QR Code查驗機制無法輕易偽造
-
-*2026-10-29*
-
-原始謠傳版本： 主要在社群平台流傳這段影片： 查證解釋： 資料來源： 中央通訊社 - 勞動部 - Cục Thông tin và Truyền thông Chính phủ -自由時報 - 延伸閱讀：
-
-（1）越南政府規定死亡證明書須有 QR Code 查驗機制，並無法輕易偽造；台灣收取相關文件時，駐越南辦事處與勞保局也會嚴格審查。 （2）2025 年外籍移工請領 9 億多元死亡給付，包括藍領與白領移工，佔總請領數 5.66%，整體事故發生率並無異常或過高情況。
-
-網傳「越南網站販賣假死亡證明書」的影片及訊息，內容聲稱越南有網站在賣假的死亡證明書，不少外籍移工購買並騙取勞保死亡給付，2025 年就請領 9 億多元。經查證，越南自 2022 年 2 月起，規定電子戶籍文書須配置 QR Code 查驗機制，其中也包括死亡證明書，而台灣在收取證明文件時，駐外代表處與勞保局皆會嚴格審查，假的死亡證明書無法輕易通關。外籍移工於 2025 年確實請領 9 億多元的死亡給付，但這包括藍領移工與白領移工，且僅佔總請領數的 5.66%，整體事故發生率與台灣勞工相當，沒有出現異常或是過高的情況，網傳訊息容易造成民眾誤解。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjSsOyD1H0m8hwZb0xTm3DMgtukUpizWr1dneLujt-XGJPa27LtFPA3sN_frcM5LZWyV4lX1t_AhD8v6GRw43HlOwssQ8v1riuAojUb3R7McB0aFUcTzS3DzliFopbTjt414o4Es03on7jCZllhZJBDGRD0pULKgZI4e8-sboiy9JmlapxWAKk2LhoY2Jk%2Fs1600%2Fsocial-cover-1793282616774.png&q=75"></div>
-
-越南網站販賣假死亡證明書讓外勞領家屬死亡給付？
-
-臺聯黨主席周倪安指出越南網站販賣假死亡證明書，讓外勞能夠不實申請家屬補助津貼，造成巨額不當領取
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjQhLxmTBOalSp_HOXN4YyAJvIG0qErfrUBXVOJjrp8oR1fzONdloZPrwFKGeBIZXKhs5Qys02jrOLbytRdyhWEmKqRkgIHUowwKIvb3b8ccTvGat6TrDCDFNYRx-Y-4tZdve60OMFd5RpC7IhD9EYGtHam7Y2qZfa48uKCHyXaYJBPnS4qRwtYZD3XY9Q%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-29%2520%25E6%2599%259A%25E4%25B8%258A9.57.50.png&q=75"></div>
-
-MyGoPen 利用「越南、假死亡證明書」等關鍵字進行搜索，發現傳言於 2026 年 6 月中即有相關，內容聲稱有參加勞保的越南移工，利用假的死亡證明書騙取補助，光是 2025 年就有 1 萬多人申請家屬死亡給付，請領了 9 億多元，平均一個人領 9 萬 4 千多元。當時有發布新聞稿澄清，提到「現行外籍被保險人申請勞保家屬死亡給付，如出具外國證明文件時，勞保局皆依規定請我國駐外館處從嚴驗證，務必確認文件真偽，嚴防詐領。」勞保局也表示，，而我國駐越南辦事處在驗證文書時，也會運用越南政府的數位化查驗機制確認，如有異常情形，除依規定不予受理外，也會另通知勞工保險局進行列管，避免以假證件詐領給付。根據越南（Thông tư số 01/2022/TT-BTP），自 2022 年 2 月 18 日起，電子戶籍文書會配置 QR Code 查驗機制，這些文書也包括死亡證明，通函第 9 條第 2 款提到「所有透過全國電子戶籍系統產出的電子戶籍文書，版面上均強制配置專屬 QR Code」，即使是列印紙本版的死亡證明，同樣也會有 QR Code 供查驗。於 2026 年 5 月 16 日報導，勞保局統計，2025 年外籍被保險人申請的喪葬津貼給付中，共有 517 件不予給付，在這些不予給付的案件中，有 357 件是因為證件存在疑義而被退件。這些外籍被保險人申請案件，包含所有持外國身分證件的被保險人，除了藍領移工外，也包括白領外籍工作者及尚未取得身分證的外籍配偶。上述可知，。MyGoPen 於 2026 年 5 月 11 日發布的，提到 2025 年外籍被保險人數 72 萬餘人，申請家屬死亡給付件數為 10,101 件，事故發生率 1.39%；若是加入本國籍勞工，整體被保險人總人數 1,048 萬餘人，事故發生率 1.36%，顯示外籍勞工事故發生率並沒有異常增加的情況。 傳言還提到「外國籍請領 9 億多元的死亡給付」，勞保局表示，家屬死亡給付為勞保給付項目之一，2025 年的給付金額為 168 億 2 千萬餘元，占給付總金額 2.83%，其中本國籍為 158 億 7 千萬餘元（94.34%），外國籍為 9 億 5 千萬餘元（5.66%）。上述可知，雖然「請領 9 億多元」的說法大致正確，但這個金額在死亡給付請領比例中佔比並不大，僅佔 5.66%。總結來說，越南自 2022 年開始，規定死亡證明書上面須有 QR Code 供收件單位掃描查驗，無法輕易偽造；外籍人士出示相關證明文件時，也須通過外交部辦事處及勞保局審核。2025 年外籍移工申請死亡給付的比率，與台灣勞工相當，並無異常或是特別高的情況，網傳訊息容易造成民眾誤解。
-
-越南政府為了避免假證件問題，已建置數位化查驗機制，可透過掃描 QR Code
-
-《司法部第 01/2022/TT-BTP 號通函》
-
-雖然網路上確實能找到聲稱可以製作假死亡證明的網站，但越南的死亡證明都有 QR Code 可供查驗，並無法輕易偽造
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEifcKmbLfGGKXroX6RKfoN6Rp-qNRhZWb4Qd-95CozCCef13YG1FV9XzQVSXbfWKJfunGVm0AD1MrBsYDc5tZ8t0sYggY7QXGS2-UOT75gddSGtpNLjMIgDt8RByiT2kkJ1LVTd7_Y-YFdafJ8pJG8LwS_sjGfobQFMg_r9DmFV7ysbAP5TxfxF-fqC_zA%2Fs1600%2Fimage.jpeg&q=75"></div>
-
-越南網站疑賣假死亡證明供詐領勞保 勞保局：嚴審
-
-【聲明】有關媒體報導，移工請領家屬死亡給付相關議題，有越南網站聲稱能提供死亡證明，還保證政府蓋章、資料齊全，能夠以假亂真， 恐成為請領破口，勞保局回應
-
-Thông tư số 01/2022/TT-BTP của Bộ Tư pháp
-
-傳移工狂領50億家屬死亡給付？勞保局：去年查獲357件疑義退件、已修法強化把關

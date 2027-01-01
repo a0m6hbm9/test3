@@ -1,3 +1,13 @@
+### Switzerland remembers Crans-Montana bar fire victims 1 year on
+
+*2027-01-01 11:11*
+
+The 2026 New Year's disaster at a bar in Crans-Montana, Switzerland, claimed the lives of 41 people, with many of those injured having years of treatment ahead of them.
+
+標籤：News
+
+
+---
 ### US raises tariffs on Canadian vehicles, auto parts
 
 *2027-01-01 08:37*
@@ -183,16 +193,6 @@ More than 60 people have died after an avalanche buried a village in Kashmir's G
 *2026-12-31 08:31*
 
 A tour bus plunged some 50 meters into a ravine on the Erzurum-Tortum highway in northeastern Turkey.
-
-標籤：News
-
-
----
-### US: Trump signs bill banning Chinese cars until 2042
-
-*2026-12-31 08:22*
-
-The bill keeping Chinese cars out of the US market, supported by the US automotive industry, received large bipartisan support. China criticized the move and said it would defend its interests.
 
 標籤：News
 

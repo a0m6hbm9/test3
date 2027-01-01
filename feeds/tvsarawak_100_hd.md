@@ -1,3 +1,81 @@
+### 四大社媒今起落实年龄验证 16岁以下禁开账号
+
+*2027-01-01 10:40｜Siaw Yan*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-AFP-FACEBOOK-INSTAGRAM-YOUTUBE-TIKTOK.jpg?w=1200&ssl=1&quality=75"></div>
+
+（吉隆坡1日讯）脸书（Facebook）、Instagram、TikTok及YouTube今日起分阶段落实多层年龄验证措施（MLAV），确保只有年满16岁者，才能在大马注册或拥有个人社交媒体账号。
+
+大马通讯及多媒体委员会（MCMC）今日更新的常见问题（FAQ）指出，这项措施涵盖新注册及现有账号，现有账号的年龄验证工作预计于今年3月31日前完成。
+
+MCMC说明，从今日起，未满16岁的儿童不得在上述四个平台注册新账号。至于现有账号，平台将分阶段进行检查，识别可能未达到年龄要求的用户，并要求相关用户进行年龄验证。
+
+不过，现有未满16岁用户的账号不会在1月1日当天统一停用。
+
+平台将先评估现有账号，识别可能未满16岁的用户，再要求他们确认年龄。经核实属于未满16岁用户的账号，可能被限制使用或停用。
+
+MCMC指出，这项措施适用于在大马拥有至少800万名用户的持牌社交媒体服务平台，包括谷歌旗下的YouTube，以及Meta旗下的Facebook、Instagram和TikTok。
+
+在年龄验证方面，平台可要求新用户注册时申报年龄或出生日期，并通过额外审核识别可能未满16岁的用户。
+
+若平台无法通过初步审核确认用户年龄，相关用户可能需要进一步提供政府认可的身份证明文件，包括大马卡（MyKad）、护照、出生证明或其他官方文件。
+
+不过，并非所有用户都必须上传身份证明文件，只有在平台无法通过初步审核确认年龄时，才需要进行进一步验证。
+
+即使年满16岁，若平台审核结果显示用户可能未达到最低年龄要求，或无法确定其年龄，也可能被要求进一步验证。
+
+在个人资料保护方面，MCMC要求持牌社交媒体服务平台，只收集及处理年龄验证所需的资料，并依据现行法律，包括2010年个人资料保护法令，防止资料遭未经授权存取、滥用或泄露。
+
+MCMC提醒用户，只通过各平台应用程序内的官方渠道进行年龄验证，切勿通过可疑或无法确认真伪的链接提供个人资料。
+
+同时，使用他人的身份证明文件进行年龄验证，也不符合这项措施的目的，一旦发现滥用行为，相关账号可能受到限制或停用。
+
+MCMC指出，未满16岁的儿童仍可在平台允许的情况下，无需登录账号浏览公开影片及内容，但需要个人账号才能使用的功能或服务则可能受到限制。
+
+当局也提醒家长及监护人，不应让未满16岁的孩子使用自己的社交媒体账号，以免孩子接触不适合其年龄的内容、互动及平台功能。
+
+为确保措施落实，MCMC将每月检查执行进度，并审阅平台提交的合规报告。未遵守规定的持牌社交媒体服务平台，可能面对相应的监管行动。
+
+MCMC表示，这项年龄验证措施也是落实儿童保护守则（CPC）的整体工作之一，要求持牌平台加强儿童网络安全，包括提供更安全的隐私设置、家长控制功能、防范不必要的互动，以及减少儿童接触有害内容。
+
+
+---
+### 布城医院喜迎7名元旦宝宝
+
+*2027-01-01 10:34｜Siaw Yan*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/BER1575605_PTJ12_01012027_BAYI_2027-mpr.jpg?w=1200&ssl=1&quality=75"></div>
+
+（布城1日讯）2027年元旦迎来新生命！布城医院截至今午2时，共迎来7名新生儿，包括3名男婴及4名女婴，所有宝宝出生时体重均属正常。
+
+布城医院妇产科主任哈米达阿都嘉拉指出，其中4名婴儿通过自然分娩出生，另外3名则因胎儿窘迫及产程进展不理想，紧急接受剖腹生产。
+
+她说，布城医院2026年共记录约6750宗生产个案，每年平均接生约6700至6800名婴儿。
+
+她今日在探访元旦出生的新生儿后向媒体表示，越来越多准妈妈及产妇对怀孕期间及产后的健康护理有更深入的认识。
+
+她指出，越来越多产妇选择产后护理中心或聘请月嫂协助坐月子，同时也获得家人的支持。
+
+此外，产妇出院后，卫生诊所医护人员也会继续跟进健康状况，并通过上门探访提供护理服务。
+
+她说，当局尤其关注高风险产妇，包括患有高血压的女性，确保她们的健康得到妥善照顾。
+
+另一方面，考虑到我国出生率持续下降，她也鼓励夫妻考虑增加家庭成员，为家庭增添新生命。
+
+另一方面，38岁的莎丽法罗再妮等了11年，终于迎来第二个孩子，并在2027年第一天诞下一名女婴。
+
+更令人欣喜的是，这名名为汉娜玛丽雅莎哈的女婴，于今日上午8时13分在布城医院通过自然分娩出生，让她如愿凑成一对儿女。她的长子目前已11岁。
+
+来自登嘉楼龙运的她说，过去多年一直尝试怀上第二胎，期间也曾经历宫外孕，一度几乎放弃再添孩子的希望。
+
+直到她跟随在吉隆坡国际机场工作的丈夫搬到雪兰莪居住4个月后，终于迎来这份迟来的喜悦。
+
+她难掩兴奋地表示，等待了11年，如今终于如愿以偿，感谢上天赐予这个珍贵的孩子。
+
+“我真的非常开心，感谢真主。等了11年，真的很漫长。这就是妈妈最珍贵的宝贝。”
+
+
+---
 ### 古晋节邀中国四城参与 促进美食经贸交流
 
 *2027-01-01 10:28｜Bong Yi Sien*
@@ -64,7 +142,7 @@
 
 *2027-01-01 10:19｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-9.25.50-PM-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-9.25.50-PM-1.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （布城1日讯）首相拿督斯里安华指出，国家元首苏丹依布拉欣多次提醒昌明政府，必须加强国家治理，坚守诚信与问责原则。
 
@@ -77,6 +155,142 @@
 他也希望人民为政府领导层祈祷，赋予他们力量，坚定不移地提升为国家服务的素质。
 
 安华同时呼吁全民，不分种族与宗教，共同肩负起维护国家和平与和谐的责任。
+
+
+---
+### Anwar meriahkan sambutan ambang Tahun Baharu 2027 di Dataran Merdeka
+
+*2026-12-31 15:27｜Vivie Emirza*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Watermark-2026-12-31T232730.907.png?w=1200&ssl=1&quality=75"></div>
+
+KUALA LUMPUR, 31 Dis: Perdana Menteri, Datuk Seri Anwar Ibrahim hadir memeriahkan sambutan ambang Tahun Baharu 2027 di Dataran Merdeka, di sini, malam ini, yang menghimpunkan ribuan pengunjung bagi meraikan ketibaan tahun baharu.
+
+Ketibaan Anwar kira-kira jam 11 malam disambut pengunjung yang memenuhi kawasan festival, dengan beliau turut meluangkan masa menyantuni orang ramai yang ingin bersalaman dan bergambar bersama.
+
+Turut hadir Menteri Pelancongan, Seni dan Budaya, Datuk Seri Tiong King Sing; Menteri Pertanian dan Keterjaminan Makanan, Datuk Seri Mohamad Sabu; serta Menteri di Jabatan Perdana Menteri (Wilayah Persekutuan), Hannah Yeoh.
+
+Sambutan bertemakan “Semangat Malaysia” itu dianjurkan bersempena Festival Tahun Baharu 2027 yang berlangsung selama lima hari bermula 30 Disember hingga 3 Januari, dengan pelbagai pengisian termasuk persembahan artis tempatan, aktiviti kebudayaan, pameran seni dan pertunjukan dron.
+
+Festival itu menyasarkan kehadiran lebih 200,000 pengunjung sepanjang tempoh penganjurannya.
+
+Acara kemuncak malam ini menampilkan persembahan artis tempatan sebelum diteruskan dengan kiraan detik dan pertunjukan bunga api bagi meraikan ketibaan tahun 2027.
+
+Penganjuran festival itu antara usaha mengetengahkan keunikan seni, budaya dan warisan negara, selain menyokong kempen Melawat Malaysia 2026–2027. -TVS
+
+
+---
+### Sarawak terus pacu pembangunan menyeluruh pada 2027
+
+*2026-12-31 15:01｜Atikah Norman*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/09/PIXX2026-RK-2026-09-14T191736.842.png?w=1200&ssl=1&quality=75"></div>
+
+KUCHING, 31 Dis: Sarawak akan meneruskan agenda pembangunan menyeluruh pada 2027 dengan memberi tumpuan kepada pemerkasaan infrastruktur, pendidikan, bantuan kos sara hidup dan peluasan peluang pekerjaan bagi meningkatkan kesejahteraan rakyat.
+
+Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, pembangunan negeri akan terus berpandukan Strategi Pembangunan Pasca COVID-19 2030 (PCDS2030) menerusi perancangan yang tersusun dan matlamat yang jelas.
+
+Menurutnya, Bajet 2027 yang dibentangkan di Dewan Undangan Negeri (DUN) pada Oktober lalu memperincikan pelbagai program pembangunan negeri dengan peruntukan sebanyak RM14.85 bilion, antara yang tertinggi pernah disediakan.
+
+“Pembentangan Bajet 2027 di DUN pada bulan Oktober lepas menggariskan dengan teliti program pembangunan wilayah ini untuk 2027 dengan peruntukan kewangan sebanyak RM14.85 bilion, antara yang tertinggi setakat ini,” katanya.
+
+Beliau berkata demikian menerusi ucapan video sempena sambutan Tahun Baharu 2027 hari ini.
+
+Antara projek pembangunan utama yang sedang dilaksanakan ialah pembinaan 22 jambatan di seluruh Sarawak secara serentak bagi meningkatkan keselesaan rakyat, selain merancakkan pertumbuhan ekonomi negeri.
+
+Menurut Abang Johari, Sarawak juga memulakan ujian unit pertama Sistem Transit Aliran Autonomi (ART) berkuasa hidrogen di laluan khas Rembus, Kota Samarahan sebagai persediaan memperkenalkan sistem pengangkutan awam moden.
+
+“Saya yakin sistem ART ini nanti apabila sudah memulakan perkhidmatan akan memastikan pergerakan yang lebih lancar kepada pengguna jalan raya antara Samarahan dan bandar raya Kuching,” ujarnya.
+
+Dalam sektor pendidikan, beliau berkata, pelaksanaan Skim Pendidikan Tinggi Percuma Sarawak (FTES) yang bermula tahun ini membolehkan anak Sarawak yang layak melanjutkan pengajian tanpa perlu menanggung yuran pengajian, dengan anggaran perbelanjaan mencecah RM1 bilion sehingga 2030.
+
+Sementara itu, Kerajaan Sarawak turut memperuntukkan RM650 juta menerusi Belanjawan 2027 bagi pelaksanaan Sumbangan Keperluan Asas Sarawak (SKAS) sebagai langkah membantu meringankan beban kos sara hidup rakyat.
+
+Abang Johari menjelaskan, beliau berharap pertumbuhan ekonomi negeri yang berterusan dapat membuka lebih banyak peluang pekerjaan menjelang 2027, sekali gus membolehkan anak Sarawak membina masa depan dan kerjaya di negeri sendiri.
+
+Katanya, aspirasi itu selaras dengan dasar keterangkuman sosial di bawah PCDS2030 yang memastikan seluruh rakyat berpeluang menikmati kualiti hidup lebih baik tanpa mengira latar belakang.
+
+Dalam pada itu, beliau mengajak seluruh rakyat Sarawak agar terus bersyukur atas pencapaian yang diraih negeri ini serta bersama-sama meneruskan usaha pembangunan berlandaskan semangat Segulai Sejalai.
+
+Abang Johari turut mendoakan agar seluruh rakyat dikurniakan kesihatan yang baik, dimurahkan rezeki dan dilimpahi kebahagiaan sepanjang tahun 2027.-TVS
+
+
+---
+### Langit ibu negara bermandikan cahaya sambut ketibaan 2027
+
+*2026-12-31 16:25｜Vivie Emirza*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/IMG_2287.JPG.jpeg?w=1200&ssl=1&quality=75"></div>
+
+KUALA LUMPUR, 1 Jan: Laungan sorakan dan percikan bunga api mewarnai suasana sambutan ambang Tahun Baharu 2027 di ibu negara, ketika ribuan pengunjung berhimpun bagi meraikan detik peralihan tahun tepat jam 12 tengah malam.
+
+Keterujaan pengunjung jelas terpancar apabila mereka bersama-sama menyertai kiraan detik sebelum ruang udara dihiasi pertunjukan bunga api berwarna-warni, sekali gus menandakan bermulanya tahun 2027.
+
+Sambutan turut diserikan dengan persembahan cahaya dan formasi dron yang menarik perhatian orang ramai, selain persembahan artis tempatan termasuk Aina Abdul, Ernie Zakri, Belle Sisoski, Reshmonu, Bel Yu Tian, Marsha Milan dan Shiha Zikir.
+
+Persembahan turut dimeriahkan dengan kemunculan DJ Jakeman dan Skeletor, DJ Fuzz serta DJ Perry Kuan yang menghiburkan pengunjung sepanjang sambutan berlangsung.
+
+Turut mencuri perhatian, kehadiran Perdana Menteri, Datuk Seri Anwar Ibrahim yang menyertai ribuan pengunjung meraikan ketibaan Tahun Baharu 2027.
+
+Kehadiran beliau turut disertai Menteri Pelancongan, Seni dan Budaya, Datuk Seri Tiong King Sing; Menteri Pertanian dan Keterjaminan Makanan, Datuk Seri Mohamad Sabu; serta Menteri Belia dan Sukan, Hannah Yeoh.
+
+Mengangkat tema “Semangat Malaysia”, sambutan itu membawa mesej kebersamaan dan perpaduan, dengan kehadiran masyarakat daripada pelbagai kaum dan peringkat usia menyerlahkan kepelbagaian rakyat negara ini.
+
+Pelbagai pengisian turut disediakan sepanjang penganjuran sambutan itu, termasuk aktiviti kebudayaan dan pameran seni bagi mengetengahkan kekayaan budaya serta kreativiti tempatan.
+
+Sambutan di ibu negara bukan sahaja meraikan permulaan tahun baharu, malah menjadi ruang menghimpunkan masyarakat dalam suasana harmoni dan memperkukuh semangat perpaduan.- TVS
+
+
+---
+### Tiada lesen dan cukai jalan, penunggang motosikal bahayakan isteri, bayi
+
+*2026-12-31 23:27｜TVS*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/PIXX-20270101-PERAI-TVS-MOTOSIKAL-BAHAYA.jpg?w=1200&ssl=1&quality=75"></div>
+
+PERAI, 1 Jan: Hasrat pasangan suami isteri muda membawa bayi mereka meraikan ambang Tahun Baharu terbantut apabila motosikal dinaiki mereka disita Jabatan Pengangkutan Jalan (JPJ) dalam operasi di Plaza Tol Jambatan Pulau Pinang dekat sini malam tadi.
+
+Tindakan itu diambil selepas JPJ mendapati motosikal yang dinaiki mereka sejauh kira-kira 60 kilometer dari Gurun, Kedah berkenaan tiada cukai jalan dan insurans sejak dua tahun lalu, selain penunggangnya tidak mempunyai lesen memandu.
+
+Pengarah JPJ Pulau Pinang, Zulkifly Ismail berkata, tindakan penunggang lelaki berusia 20-an itu bukan sahaja membahayakan dirinya sendiri, malah keselamatan isteri dan bayi mereka yang berusia setahun.
+
+Menurutnya, lelaki terbabit tidak mempunyai lesen memandu kerana disenarai hitam berikutan kegagalannya menjelaskan saman tertunggak sebelum ini.
+
+“Mereka mendakwa mahu bersiar-siar di Pulau Pinang pada malam Tahun Baharu, namun perjalanan yang agak jauh dari Gurun dengan motosikal yang tiada cukai jalan dan perlindungan insurans, sambil membawa bayi kecil adalah tindakan yang berbahaya.
+
+“Kita telah menyita motosikal itu yang didakwa milik arwah bapanya berikutan cukai jalan telah tamat tempoh pada 2025,” katanya.
+
+Beliau berkata demikian kepada pemberita semasa meninjau pelaksanaan Ops Khas Motosikal Ambang Tahun Baharu 2027.
+
+Sementara itu, Zulkifly berkata, dalam operasi itu, pihaknya telah melakukan pemeriksaan ke atas 1,734 buah motosikal.
+
+“Sebanyak 524 buah motosikal diambil tindakan, dengan kesalahan paling tinggi ialah tiada lesen memandu iaitu 140 kes, tidak mempamerkan lesen percubaan (56), tiada cukai jalan (34) dan tiada perlindungan insurans (32).
+
+“Selain itu, 387 notis dikeluarkan, manakala empat penunggang ditahan Agensi Antidadah Kebangsaan (AADK) kerana disyaki positif dadah,” katanya. – TVS
+
+
+---
+### Pengurusan ternakan kerbau Maragang diperkemas, tingkat produktiviti
+
+*2026-12-31 11:49｜Tran Huy Dang*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/FB_IMG_1798716352418.jpg.jpeg?w=1200&ssl=1&quality=75"></div>
+
+LAWAS, 31 Dis: Operasi Stesen Penternakan Kerbau Maragang di Lawas terus diperkemas menerusi penambahbaikan pengurusan ladang, penjagaan kesihatan ternakan dan usaha meningkatkan pengeluaran hasil ternakan.
+
+Pengerusi Lembaga Pengarah Maragang GreenValley Dairy Sdn. Bhd. (MGVDSB), Datuk Dr Abdul Rahman Ismail berkata, beberapa aspek penting berkaitan operasi ladang dibincangkan dalam Mesyuarat Bersama Pasukan Pengurusan Ternakan Kerbau yang dipengerusikannya di stesen berkenaan, hari ini.
+
+Beliau yang juga Timbalan Menteri Kesihatan Awam dan Kerajaan Tempatan Sarawak (Kerajaan Tempatan) menjelaskan, mesyuarat itu memberi tumpuan kepada pembahagian tugas yang lebih jelas bagi memastikan pengurusan ladang berjalan lancar dan setiap kakitangan dapat melaksanakan tanggungjawab masing-masing dengan lebih berkesan.
+
+“Keutamaan turut diberikan kepada aspek kesihatan ternakan, kawalan penyakit serta penyediaan rumput dan bekalan makanan yang mencukupi bagi memastikan kebajikan dan produktiviti ternakan sentiasa terpelihara,” katanya ketika mengadakan lawatan ke stesen berkenaan.
+
+Menurutnya, keperluan infrastruktur dan kewangan, pengoptimuman penggunaan kawasan ladang serta strategi meningkatkan pengeluaran dan memperluas pasaran hasil ternakan turut menjadi antara perkara yang diberi perhatian.
+
+Katanya, bagi memperkukuh keupayaan operasi stesen berkenaan, proses pengambilan pekerja baharu dirancang dilaksanakan pada awal tahun depan, sebelum mereka memulakan tugas pada Februari 2027.
+
+“Selain aspek operasi, disiplin, integriti dan sikap bertanggungjawab turut ditekankan sebagai elemen penting bagi memastikan pengurusan ladang dilaksanakan secara lebih teratur dan berkesan,” ujarnya.
+
+Usaha penambahbaikan itu diharap dapat meningkatkan kecekapan pengurusan Stesen Penternakan Kerbau Maragang sekali gus memperkukuh produktiviti dan potensi industri penternakan di Lawas.-TVS
 
 
 ---
@@ -108,7 +322,7 @@
 
 *2027-01-01 08:17｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F07%2FPIXX-20250709-KUCHING-FAITULLAHMORNI-BANKNEGARAMALAYSIA-01.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2025/07/PIXX-20250709-KUCHING-FAITULLAHMORNI-BANKNEGARAMALAYSIA-01.jpg?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡1日讯）国家银行宣布，从今年7月1日起，个人实报实销型医疗保险及伊斯兰医疗保险的年度保费调整涨幅，将以过去3年的医疗索赔平均通胀率为上限。
 
@@ -131,116 +345,6 @@
 未参与计划的业者，从今年1月1日起不得承接相关个人医疗保险新业务，惟仍可继续提供其他医疗与健康保险产品，包括团体医疗保险。
 
 参与计划的业者也须根据既定资格条件及程序，协助现有投保人转换至MediAsas产品，或在不同的MediAsas产品之间进行转换。
-
-
----
-### 罗克强承诺常年拨款 助十哩中公稳步发展
-
-*2026-12-31 10:43｜Mui Chin Tay*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-11.38.17-AM.jpeg&q=75"></div>
-
-（古晋31日讯）砂基本建设及港口发展部副部长（交通）拿督罗克强承诺，每年将拨出一笔款项，支持华小发展，为学生打造更舒适学习环境。
-
-他也肯定华小在推动多元教育方面所扮演的角色，尤其是教师们秉持有教无类的教育理念，让不同族群的学生都能获得平等学习机会。
-
-也是峇都吉当区议员的罗克强昨晚在十哩中华公学感恩联谊晚宴上致词时，针对校方提出设立冷气礼堂需求表示，由于刚上任，目前还未掌握可动用的拨款数额，但他承诺将与当地社区领袖配合，共同推动学校发展。
-
-“我很欣慰，我们有一位这么能干的校长，带领着一群优秀老师。当天出席毕业典礼时，我也曾提到，每年我都会拨出一笔款项，支持华小发展。”
-
-罗克强指出，十哩中公今年共有逾1300名学生，当中也包括非华裔学生。
-
-尽管学生来自不同族群，校方始终秉持有教无类的教育理念，一视同仁，确保每一名学生都能跟上学习进度。
-
-“十哩中公学生今年在学术及课外活动方面表现亮眼，在晋汉省华小中名列前茅，这些成绩都归功于校长及老师们的辛勤付出。”
-
-另外，罗克强也感谢峇都吉当区选民在本届砂选举中给予支持，以及砂总理拿督巴丁宜丹斯里阿邦佐哈里信任，委任他出任副部长。
-
-他承诺将不负所托，致力推动砂交通事务发展，交出亮眼成绩单。
-
-
----
-### Hakisan pantai Maludam, Semarang perlu tindakan segera
-
-*2026-12-31 11:08｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-6.32.01-PM.jpeg&q=75"></div>
-
-MALUDAM, 31 Dis: Isu hakisan pantai di Tanjung Riong Maludam dan Pantai Semarang menjadi tumpuan perbincangan dalam mesyuarat serta lawatan tapak bersama Jabatan Pengairan dan Saliran (JPS) Sarawak di kawasan Parlimen Batang Lupar.
-
-Mesyuarat yang berlangsung di Perpustakaan Desa Kampung Hulu Maludam semalam dihadiri Ahli Parlimen Batang Lupar, Mohamad Shafizan Kepli bagi membincangkan permohonan tindakan segera menerusi pelaksanaan kerja-kerja kecemasan bagi menangani masalah hakisan pantai di kedua-dua kawasan berkenaan.
-
-Turut hadir ialah Ahli Dewan Undangan Negeri (ADUN) Lingga yang juga Timbalan Menteri Pembangunan Usahawan, Dayang Noorazah Awang Sohor dan ADUN Beting Maro, Awang Nashfarini Awang Sarbini.
-
-Hadir sama Pengarah JPS Sarawak, Datu Ahmad Denney Ahmad Fauzi, Pegawai Daerah Pusa, Hamdan Katang dan Residen Bahagian Betong, Datu Richard Michael Abunawas.
-
-Menurut Mohamad Shafizan, isu hakisan pantai berkenaan memerlukan perhatian serius kerana berpotensi menjejaskan kawasan pesisir pantai, persekitaran serta keselamatan dan kehidupan penduduk setempat.
-
-“Lawatan tapak turut diadakan bagi meninjau keadaan semasa di kawasan terjejas, selain mengenal pasti keperluan dan langkah penyelesaian yang bersesuaian.
-
-“Perbincangan bersama JPS Sarawak dan agensi berkaitan diharap dapat mempercepat tindakan susulan, khususnya pelaksanaan langkah kecemasan bagi mengurangkan kesan hakisan pantai,” katanya.
-
-Beliau berkata, usaha berkenaan penting bagi memastikan keselamatan penduduk terus terpelihara, selain melindungi kelestarian kawasan pesisir pantai di Parlimen Batang Lupar.-TVS
-
-
----
-### 安华向阿邦佐致谢 坚定支持昌明政府
-
-*2026-12-31 11:09｜Bong Yi Sien*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F991190986_1789404155874477_7978919033447219750_n.jpg&q=75"></div>
-
-（布城31日讯）首相拿督斯里安华对砂总理拿督巴丁宜丹斯里阿邦佐哈里及砂领导层继续支持昌明政府的坚定立场，表达感谢。
-
-安华今日在布城首相官邸与阿邦佐哈里会面，双方也在会上讨论了当前局势发展，以及联邦政府与砂政府之间的合作。
-
-他稍后在脸书发文时指出，砂领导层持续给予支持，是建立在盟友精神上，旨在巩固国家稳定并保障人民福祉。
-
-安华说，这项紧密合作将继续得到加强，以确保发展成果能惠及砂人民，并为马来西亚繁荣作出贡献。
-
-
----
-### 王汇媛吁软硬体并重 学校发展兼顾教师福利
-
-*2026-12-31 11:05｜Mui Chin Tay*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-11.38.18-AM.jpeg&q=75"></div>
-
-（古晋31日讯）十哩中华公学校长王汇媛指出，学校发展必须软硬体并重，除了改善校园设施及教学环境，也应提升教学素质、加强团队合作及关注教职员福利。
-
-“教师是学校最重要资产之一，除了日常教学，也肩负各项校务工作，因此校方应尽可能照顾教职员福利与需求。”
-
-王汇媛昨晚在十哩中华公学感恩联谊晚宴上致词时表示，该校创效至今已有81年，随着时代发展，校园设施及教学资源仍有待提升，需要社会各界持续支持。
-
-她也希望新任砂基本建设及港口发展部副部长（交通）拿督罗克强，继续在校园建设、教学发展及教职员福利方面给予协助。
-
-王汇媛同时感谢校董会顾问团多年来的支持，尤其是连续两年赞助校刊印刷经费，减轻校方经济负担。
-
-她也对事业有成的校友不忘回馈母校感到欣慰，并期盼各方继续携手合作，为师生打造更优质学习及工作环境。
-
-
----
-### Utamakan integriti dan keselamatan awam
-
-*2026-12-31 10:51｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-18-3.png&q=75"></div>
-
-KUCHING, 31 Dis: Seluruh warga Polis Diraja Malaysia (PDRM) Kontinjen Sarawak digesa agar terus menjunjung tinggi integriti, memperkukuh komitmen serta memberikan perkhidmatan terbaik demi memastikan keselamatan dan ketenteraman awam sentiasa terpelihara.
-
-Pesuruhjaya Polis Sarawak, CP Saifullizan Ishak berkata, aspek integriti dan komitmen perlu terus menjadi keutamaan setiap anggota dalam melaksanakan tanggungjawab sebagai pasukan keselamatan negara.
-
-Beliau bersama isterinya yang juga Pengerusi Persatuan Keluarga Polis (PERKEP) Kontinjen Sarawak, Faisha Ishak turut menyampaikan ucapan Selamat Menyambut Tahun Baharu 2027 kepada seluruh warga PDRM serta rakyat Malaysia, khususnya di Sarawak.
-
-Menurutnya, kehadiran tahun baharu diharap membawa lembaran baharu yang dipenuhi sinar harapan, kesejahteraan dan kejayaan berpanjangan kepada semua.
-
-“Kita berharap kedatangan 2027 membuka lembaran baharu yang membawa sinar harapan, kesejahteraan dan kejayaan berpanjangan kepada semua.
-
-“Saya juga mengajak seluruh masyarakat supaya terus memupuk semangat perpaduan serta mengekalkan keharmonian dalam kehidupan bermasyarakat,” katanya dalam kenyataan hari ini.
-
-Dalam pada itu, beliau menegaskan usaha berterusan mempertingkat mutu perkhidmatan kepolisan amat penting bagi memastikan masyarakat sentiasa mendapat perlindungan dan berasa selamat.
-
-“Saya berharap Sarawak terus kekal sebagai negeri yang aman, harmoni dan sejahtera, seiring dengan aspirasi Malaysia untuk terus maju, makmur dan bersatu pada tahun 2027,” ujarnya.-TVS
 
 
 ---
@@ -272,7 +376,7 @@ Dalam pada itu, beliau menegaskan usaha berterusan mempertingkat mutu perkhidmat
 
 *2027-01-01 06:30｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-9.25.50-PM-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-9.25.50-PM-1.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （布城1日讯）首相拿督斯里安华对少数人士辜负所托，滥用国家资源谋取个人利益的行为深表痛心。
 
@@ -302,7 +406,7 @@ Dalam pada itu, beliau menegaskan usaha berterusan mempertingkat mutu perkhidmat
 
 *2027-01-01 04:06｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20250123-BERNAMA-PASAR-ORANGAWAM.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/PIXX-20250123-BERNAMA-PASAR-ORANGAWAM.jpg?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡1日讯）约800万名符合资格的大马人民，将从2027年1月8日起陆续获得每月慈悯基本援助金（SARA），根据不同资格类别，每月可领取50至250令吉。
 
@@ -330,7 +434,7 @@ Dalam pada itu, beliau menegaskan usaha berterusan mempertingkat mutu perkhidmat
 
 *2027-01-01 03:51｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-35-1.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-35-1.png?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡1日讯）首相拿督斯里安华指出，尽管面对全球地缘政治动荡及能源危机，大马经济依然保持稳健，为2026年画下句点。
 
@@ -354,7 +458,7 @@ Dalam pada itu, beliau menegaskan usaha berterusan mempertingkat mutu perkhidmat
 
 *2027-01-01 03:39｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20270101-KUCHING-NADIMBOKHARI-AMBANG-TYT-PREMIER-01.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/PIXX-20270101-KUCHING-NADIMBOKHARI-AMBANG-TYT-PREMIER-01.jpg?w=1200&ssl=1&quality=75"></div>
 
 （古晋1日讯）砂元首敦旺朱乃迪指出，多元种族、宗教与文化之间的团结与和谐，是砂拉越维持和平稳定、推动持续发展的重要基础。
 
@@ -384,7 +488,7 @@ Dalam pada itu, beliau menegaskan usaha berterusan mempertingkat mutu perkhidmat
 
 *2027-01-01 03:34｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FScreenshot-2027-01-01-113303.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/Screenshot-2027-01-01-113303.jpg?w=1200&ssl=1&quality=75"></div>
 
 （古晋1日讯）砂拉越将在2027年持续推动全面发展，重点加强基础设施建设、教育、生活费援助及扩大就业机会，进一步提升人民福祉。
 
@@ -414,50 +518,36 @@ Dalam pada itu, beliau menegaskan usaha berterusan mempertingkat mutu perkhidmat
 
 
 ---
-### 陈如飞吁凝聚各界力量 群策群力争取教育资源
+### 安华向阿邦佐致谢 坚定支持昌明政府
 
-*2026-12-31 11:01｜Mui Chin Tay*
+*2026-12-31 11:09｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-11.38.17-AM-2.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/991190986_1789404155874477_7978919033447219750_n.jpg?w=1200&ssl=1&quality=75"></div>
 
-（古晋31日讯）十哩中华公学校董会顾问天猛公拿督陈如飞表示，一所学校的成功，除了需要完善设施、校董会支持及家长配合，更重要的是拥有一群充满爱心、使命感及教育热忱的教师。
+（布城31日讯）首相拿督斯里安华对砂总理拿督巴丁宜丹斯里阿邦佐哈里及砂领导层继续支持昌明政府的坚定立场，表达感谢。
 
-他指出，从课堂教学、课外活动、品格培养，到照顾学生身心发展，每一项工作都考验教师耐心与责任感。
+安华今日在布城首相官邸与阿邦佐哈里会面，双方也在会上讨论了当前局势发展，以及联邦政府与砂政府之间的合作。
 
-“老师的付出并不一定能马上看见成果，但今天学生所取得的进步，明天社会所拥有的人才，都离不开老师当年辛勤播下的种子。”
+他稍后在脸书发文时指出，砂领导层持续给予支持，是建立在盟友精神上，旨在巩固国家稳定并保障人民福祉。
 
-他希望，通过此次感恩联谊晚宴，除了向长期默默耕耘的教育工作者表达谢意，也进一步加强校董、校方及社会各界之间的联系，共同推动学校发展。
-
-陈如飞昨晚在十哩中华公学感恩联谊晚宴上致词时，如是表示。
-
-他也呼吁校董会继续与校方紧密合作，凝聚社会各界力量，为学校争取更多资源，改善教学环境，让学生在更好环境中学习与成长。
-
-他指出，支持华文教育不仅有助于为下一代保留文化根源，也能培养具备国际视野及竞争力的人才。
-
-“今天的孩子是明天社会栋梁，我们投资教育，就是投资国家未来。”
+安华说，这项紧密合作将继续得到加强，以确保发展成果能惠及砂人民，并为马来西亚繁荣作出贡献。
 
 
 ---
-### 十哩中公彰显多元特色 非华裔土著生占近半数
+### 王汇媛吁软硬体并重 学校发展兼顾教师福利
 
-*2026-12-31 10:57｜Mui Chin Tay*
+*2026-12-31 11:05｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-11.38.16-AM.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-11.38.18-AM.jpeg?w=1200&ssl=1&quality=75"></div>
 
-（古晋31日讯）十哩中华公学目前有逾1300名学生，其中约一半是非华裔土著学生，反映华文教育已跨越族群界限，成为促进各族交流与融合的重要平台。
+（古晋31日讯）十哩中华公学校长王汇媛指出，学校发展必须软硬体并重，除了改善校园设施及教学环境，也应提升教学素质、加强团队合作及关注教职员福利。
 
-该校校董会永久名誉顾问拿督斯里刘为强昨晚在十哩中华公学感恩联谊晚宴上致词时指出，他参与该校事务逾20年，见证学校一路成长，学生人数最高峰时更达到1600人。
+“教师是学校最重要资产之一，除了日常教学，也肩负各项校务工作，因此校方应尽可能照顾教职员福利与需求。”
 
-他认为，华小除了肩负传承华文教育与文化使命，也在多元社会中扮演促进族群团结的桥梁角色。
+王汇媛昨晚在十哩中华公学感恩联谊晚宴上致词时表示，该校创效至今已有81年，随着时代发展，校园设施及教学资源仍有待提升，需要社会各界持续支持。
 
-“这说明华文教育不仅惠及华人子弟，也让不同族群、不同背景的孩子有机会共同学习、共同成长。我认为这是件非常有意义的事，华校除了传承华文教育与中华文化，也能在多元社会中发挥桥梁作用，让不同背景的孩子在共同学习过程中，增进彼此了解与友谊。”
+她也希望新任砂基本建设及港口发展部副部长（交通）拿督罗克强，继续在校园建设、教学发展及教职员福利方面给予协助。
 
-刘为强也指出，一所学校能持续进步，有赖于校董、校长及教师们共同努力。
+王汇媛同时感谢校董会顾问团多年来的支持，尤其是连续两年赞助校刊印刷经费，减轻校方经济负担。
 
-“尤其是教师，除了传授知识，也肩负着塑造学生品格及培养正确价值观的重任。”
-
-另一方面，刘为强也关注该校礼堂设施不足问题，尤其是天气炎热时，影响小学生的学习舒适度。
-
-为此，他希望砂基本建设及港口发展部副部长拿督罗克强，能在2027年向砂政府争取更多拨款，协助校方打造设备完善的冷气礼堂，为学生提供更舒适学习环境。
-
-他表示，校董会顾问团将尽一份力，共同推动学校发展。
+她也对事业有成的校友不忘回馈母校感到欣慰，并期盼各方继续携手合作，为师生打造更优质学习及工作环境。

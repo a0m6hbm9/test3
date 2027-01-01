@@ -466,7 +466,7 @@ Nora Zainea（小玉） , 25.12.2026, 10:14
 
 XXX 据法新社报道，圭亚那外交官凯瑟琳·波拉德已被正式任命为联合国代理秘书长，任期自1月1日至2月28日，并 […]
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/Craciun-la-Darmanesti-foto-facebook-parohia-darmanesti.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日: 新闻</em></p>
+<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/Craciun-la-Darmanesti-foto-facebook-parohia-darmanesti.jpg?w=1200&ssl=1&quality=75"></div>
 
 Xuebin Burican (学斌) , 24.12.2026, 12:49
 
@@ -758,7 +758,7 @@ Roxana Ribu (洛河) , 08.12.2026, 16:23
 
 布加勒斯特 每年的12月6日基督徒们庆祝圣尼古拉斯节，他是最受欢迎的圣人之一，与他相关的还有给孩子们送礼物的传 […]
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/Sf-Iearh-Nicolae-foto-M-Chirita-RRI.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月6日：新闻</em></p>
+<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/Sf-Iearh-Nicolae-foto-M-Chirita-RRI.jpg?w=1200&ssl=1&quality=75"></div>
 
 Xuebin Burican (学斌) , 06.12.2026, 19:48
 

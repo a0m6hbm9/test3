@@ -28,7 +28,7 @@
 
 国家元首强调，供水在实施发展经济、建设新企业的计划中具有决定性意义。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F05%2F25%2F18%2F41%2FC92aF1pEtywApS6asifWrtNXX6vTtqsq_low.jpg&q=75"></div><p align="center"><em>考虑了有效利用水利用地和洪水资源的措施</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/05/25/18/41/C92aF1pEtywApS6asifWrtNXX6vTtqsq_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>考虑了有效利用水利用地和洪水资源的措施</em></p>
 
 
 ---
@@ -38,7 +38,7 @@
 
 沙夫卡特·米尔济约耶夫总统向最高会议和乌兹别克斯坦人民发表的咨文继续进行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F04%2F22%2F15%2F00%2F9nJJG4SET5HfbJTDstNybqHqJDAKxcO7_low.jpg&q=75"></div><p align="center"><em>到2027年将实施200个人工智能项目</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/04/22/15/00/9nJJG4SET5HfbJTDstNybqHqJDAKxcO7_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>到2027年将实施200个人工智能项目</em></p>
 
 
 ---
@@ -64,7 +64,7 @@
 
 即将结束的2026年以我国体育生活中难忘的事件、新胜利和纪录指标丰富而突出，而即将到来的2027年因成为新乌兹别克斯坦体育新成功阶段的起点而具有重要意义。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F07%2F23%2F04%2FFhKdqlV7yEWQA8JePdbKlGBcAcrXkO4g_low.jpg&q=75"></div><p align="center"><em>塔什干体育馆将揭晓新的亚洲举重冠军</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/08/07/23/04/FhKdqlV7yEWQA8JePdbKlGBcAcrXkO4g_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>塔什干体育馆将揭晓新的亚洲举重冠军</em></p>
 
 
 ---
@@ -106,7 +106,7 @@
 
 北约秘书长负责创新、混合威胁和网络安全的助理副手詹姆斯·阿帕图拉伊表示，他与大型公司负责人定期联系，敦促他们为冲突做好准备。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2023%2F06%2F27%2F04%2F31%2F3o7wgBpI6ZFyttSW0MFoQbulshykE2e5_low.png&q=75"></div><p align="center"><em>北约秘书长将会见土耳其、瑞典和芬兰官员</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2023/06/27/04/31/3o7wgBpI6ZFyttSW0MFoQbulshykE2e5_low.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>北约秘书长将会见土耳其、瑞典和芬兰官员</em></p>
 
 
 ---
@@ -124,7 +124,7 @@
 
 人工智能也为黑客创造了广泛机会：他们快速发现系统漏洞并简化网络攻击。因此对数字防护的需求增加。欧洲市场上德国、瑞士和瑞典的三家公司股价显著上涨。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F04%2F18%2F19%2F18%2FM1vYTaiw5sahCZCnsOh1qnBbzpJK400c_low.jpg&q=75"></div><p align="center"><em>人工智能的未来将在塔什干峰会上进行讨论</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/04/18/19/18/M1vYTaiw5sahCZCnsOh1qnBbzpJK400c_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>人工智能的未来将在塔什干峰会上进行讨论</em></p>
 
 
 ---
@@ -142,7 +142,7 @@
 
 《The Washington Post》写道，在支持前总理本雅明·内塔尼亚胡的抗议示威背景下，以色列社会日益加深的分裂正对国家构成“内战”威胁。该消息基于136名前部长和议会议员、包括两名前总理的言论。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F03%2F12%2F16%2F24%2FIDhS6iAMlSE9JA3qhIYdFPXYBM8eYn3M_low.jpg&q=75"></div><p align="center"><em>欧盟和英国要求停止对以色列的暴力行为</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/03/12/16/24/IDhS6iAMlSE9JA3qhIYdFPXYBM8eYn3M_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>欧盟和英国要求停止对以色列的暴力行为</em></p>
 
 
 ---
@@ -216,7 +216,7 @@
 
 印度煤矿爆炸后失踪矿工中陷入绝望的家属12月21日因对因洪水而中断的搜寻工作表示不满，冲破封锁救援地点的障碍物，并与警方发生冲突。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F08%2Ff5a234dad893d12bbb07f1462c50bb93_low.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/08/f5a234dad893d12bbb07f1462c50bb93_low.png?w=1200&ssl=1&quality=75"></div>
 
 巴基斯坦指责印度情报部门对俾路支省金矿和铜矿的袭击负责。
 
@@ -276,7 +276,7 @@
 
 6月1日夜间，俄罗斯战略航空兵的“奥列尼亚”（摩尔曼斯克州）、“别拉亚”（伊尔库茨克州）、“伊万诺沃”和“佳吉列沃”（梁赞）机场遭到大规模无人机袭击。据英国广播公司（BBC）乌克兰新闻社消息人士称，这是乌克兰安全部队（SFU）代号“Pautina”的特别行动，据初步统计，此次行动给俄罗斯造成了约20亿美元的损失。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F21%2F12%2F36%2FU1Q8y1MBDs9nV0Xb0XCgyNg4s0sUFZgE_low.jpg&q=75"></div><p align="center"><em>基辅是否加大了对莫斯科的攻势？</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/09/21/12/36/U1Q8y1MBDs9nV0Xb0XCgyNg4s0sUFZgE_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>基辅是否加大了对莫斯科的攻势？</em></p>
 
 
 ---
@@ -284,7 +284,7 @@
 
 *2026-09-06*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F25%2F54780cbd3aa19b009a35ff7c1faa30e0_low.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/25/54780cbd3aa19b009a35ff7c1faa30e0_low.jpg?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -294,7 +294,7 @@
 
 沙夫卡特·米尔济约耶夫向首任总统塑像敬献了花圈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F02%2F03%2F08%2F55%2F2FQPHJ480vIWGJJvbip8eGNCPs5J29ZK_low.jpg&q=75"></div><p align="center"><em>每周摘要</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2025/02/03/08/55/2FQPHJ480vIWGJJvbip8eGNCPs5J29ZK_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>每周摘要</em></p>
 
 
 ---
@@ -304,7 +304,7 @@
 
 独立为乌兹别克斯坦科学家融入世界科学、与外国科研中心建立联系、参与国际科研项目开辟了广阔的机遇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F25%2F15%2F53%2FoZI6JkhCeqG1DFzdbtsh6J13iFHCXQcq_low.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/10/25/15/53/oZI6JkhCeqG1DFzdbtsh6J13iFHCXQcq_low.jpg?w=1200&ssl=1&quality=75"></div>
 
 在日内瓦联合国总部，中亚的科学和精神遗产得到了展示。
 
@@ -316,7 +316,7 @@
 
 《国际新闻》节目详细介绍了世界信息领域的最新新闻。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F18%2F13%2F41%2F3ng5BXPadqqDLfgwfspf0DZskgMO4Gg0_low.png&q=75"></div><p align="center"><em>美国和日本计划建造世界上最深的海底矿井</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/08/18/13/41/3ng5BXPadqqDLfgwfspf0DZskgMO4Gg0_low.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国和日本计划建造世界上最深的海底矿井</em></p>
 
 
 ---
@@ -398,7 +398,7 @@
 
 乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫于12月24日接见了由伊朗伊斯兰共和国外交部长赛义德·阿巴斯·阿拉格齐率领的代表团。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2021%2F03%2F08%2F13%2F20%2FusVUxOnTBbmMgpqNSSmIy2N7G0GpoUeA_low.jpg&q=75"></div><p align="center"><em>乌兹别克斯坦副总理会见伊朗外交部长</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2021/03/08/13/20/usVUxOnTBbmMgpqNSSmIy2N7G0GpoUeA_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌兹别克斯坦副总理会见伊朗外交部长</em></p>
 
 
 ---
@@ -408,7 +408,7 @@
 
 12月24日，乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫与土库曼人民民族领袖、土库曼斯坦人民委员会主席古尔班古雷·别尔德穆哈梅多夫进行了电话交谈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F12%2F18%2F36%2Ffsaxl29lFcexVLDp2Jfjdi2iklCEsWcR_low.jpg&q=75"></div><p align="center"><em>乌兹别克斯坦和土库曼斯坦领导人通了电话</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/10/12/18/36/fsaxl29lFcexVLDp2Jfjdi2iklCEsWcR_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌兹别克斯坦和土库曼斯坦领导人通了电话</em></p>
 
 
 ---

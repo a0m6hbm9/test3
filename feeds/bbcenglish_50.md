@@ -1,3 +1,19 @@
+### Energy bills rise for millions as price cap jumps by 26%
+
+*2027-01-01 10:43*
+
+Regulator Ofgem's new price cap has now taken effect, pushing up the cost of domestic energy by 26% for those on variable tariffs in England, Scotland and Wales.
+
+
+---
+### Storm Eric brings snow and strong wind warnings for parts of UK
+
+*2027-01-01 10:15*
+
+The start of 2027 has seen snowfall for some in the UK, including the west of England, the Midlands and south Wales.
+
+
+---
 ### Watch: Fireworks, drones and bell tolling at new year celebrations across the world
 
 *2026-12-31 22:01*
@@ -6,19 +22,11 @@ Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.
 
 
 ---
-### Storm Eric brings snow and strong wind warnings for parts of UK
+### Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country
 
-*2027-01-01 10:15*
+*2027-01-01 10:41*
 
-Drivers are being urged to consider whether their journeys are necessary before setting off.
-
-
----
-### Energy bills rise for millions as price cap jumps by 26%
-
-*2027-01-01 09:24*
-
-Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.
+President Trump says he expects Castro family "would be leaving" Cuba and "all options" remain on the table.
 
 
 ---
@@ -30,14 +38,6 @@ Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco
 
 
 ---
-### Two arrested after man dies in Slough triple stabbing
-
-*2027-01-01 06:39*
-
-Another man is in hospital in a serious condition, while a woman suffered injuries to an arm, police say.
-
-
----
 ### Poker player, pilot and part-time wrestler among new Traitors contestants
 
 *2027-01-01 02:07*
@@ -46,27 +46,27 @@ The 23 contestants also include a political assistant, an A&E nurse, a bus drive
 
 
 ---
-### Trump raises US auto tariffs on Canada in trade war escalation
+### Israeli strikes kill 13 Palestinians in Gaza, rescuers say
 
-*2027-01-01 04:10*
+*2027-01-01 11:03*
 
-Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.
-
-
----
-### Child killer Mary Bell has died
-
-*2026-12-31 21:54*
-
-Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.
+There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.
 
 
 ---
-### 'They only want change' - One Cuban's hope for the future of the island
+### Two arrested after man dies in Slough triple stabbing
 
-*2027-01-01 02:05*
+*2027-01-01 06:39*
 
-The BBC spoke to a Cuban man, born the year of the revolution, about life on the island nation, and what he hopes comes next after US strikes targeted the country in December.
+Another man is in hospital in a serious condition, while a woman suffered injuries to an arm, police say.
+
+
+---
+### Lana Del Rey reveals release date for two new albums
+
+*2027-01-01 11:19*
+
+The US star has also shared the tracklists on what will be her first studio albums since 2023.
 
 
 ---
@@ -78,11 +78,11 @@ The death toll is expected to go up as rescue operations at the remote village i
 
 
 ---
-### The Who to return with first album in nearly eight years in 2027
+### Trump raises US auto tariffs on Canada in trade war escalation
 
-*2027-01-01 09:40*
+*2027-01-01 04:10*
 
-Guitarist Pete Townshend said the rock band had signed a deal to release an album in the spring.
+Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.
 
 
 ---
@@ -102,14 +102,6 @@ How much attention did you pay to what happened in the world over the past seven
 
 
 ---
-### Will shops open on New Year's Day and are trains running? Your festive guide
-
-*2026-12-30 02:22*
-
-From trains and supermarkets to GPs and dentists, here's all you need to know about the New Year period.
-
-
----
 ### Energy bills are soaring - here are four things you can do
 
 *2027-01-01 09:15*
@@ -126,7 +118,7 @@ Here is what you need to know about the payment that millions will receive from 
 
 
 ---
-### The rising cost of running a marathon
+### The rising cost of running - are marathons worth it?
 
 *2027-01-01 08:45*
 
@@ -134,7 +126,15 @@ The cost of entering marathons is going up. BBC Sport looks into whether those w
 
 
 ---
-### It's now easier to end a subscription - here's how to do it
+### Will shops open on New Year's Day and are trains running? Your festive guide
+
+*2026-12-30 02:22*
+
+From trains and supermarkets to GPs and dentists, here's all you need to know about the New Year period.
+
+
+---
+### All you need to know about cancelling subscriptions as new rules come into force
 
 *2027-01-01 08:59*
 
@@ -142,19 +142,11 @@ Firms must warn customers when an renewal payment is due, giving them time to de
 
 
 ---
-### Stop young people being 'left behind', archbishop to say in new year speech
+### The Who to return with first album in nearly eight years in 2027
 
-*2027-01-01 00:23*
+*2027-01-01 09:40*
 
-Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.
-
-
----
-### Tornado hits LA as powerful storm upends California New Year celebrations
-
-*2027-01-01 02:52*
-
-Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.
+Guitarist Pete Townshend said the rock band had signed a deal to release an album in the spring.
 
 
 ---
@@ -166,11 +158,27 @@ President Trump accuses Iran of "misbehaving" after Tehran said it was "locked a
 
 
 ---
-### Woman has to wear stoma bag after developing E. coli following Egypt holiday
+### Stop young people being 'left behind', archbishop to say in new year speech
 
-*2027-01-01 07:05*
+*2027-01-01 00:23*
 
-Leanne Kennedy was on an all-inclusive holiday in Sharm el Sheikh when she developed symptoms.
+Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.
+
+
+---
+### Child killer Mary Bell has died
+
+*2026-12-31 21:54*
+
+Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.
+
+
+---
+### 'They only want change' - One Cuban's hope for the future of the island
+
+*2027-01-01 02:05*
+
+The BBC spoke to a Cuban man, born the year of the revolution, about life on the island nation, and what he hopes comes next after US strikes targeted the country in December.
 
 
 ---
@@ -182,19 +190,11 @@ Andrew Scott is gaining Oscar-buzz for his performance as the Edinburgh-born act
 
 
 ---
-### Actor Kiefer Sutherland facing charges in alleged assault on Uber driver
+### Lee Rigby killer accused of prison officer attack
 
-*2027-01-01 01:08*
+*2027-01-01 09:57*
 
-Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.
-
-
----
-### Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations
-
-*2026-12-31 20:15*
-
-The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.
+Michael Adebolajo appears in court charged with attacking an officer at HMP Full Sutton, near York.
 
 
 ---
@@ -254,6 +254,14 @@ BBC Sport looks at some of the star men's footballers who could be on the move i
 
 
 ---
+### Cheltenham's New Year's Day meet abandoned after rain and snow
+
+*2027-01-01 11:01*
+
+Cheltenham's 46,000 sold-out meeting on New Year's Day has been abandoned because of waterlogging.
+
+
+---
 ### Will 2027 finally see a new name on the Rugby World Cup?
 
 *2027-01-01 08:54*
@@ -267,14 +275,6 @@ Across the Rugby World Cup's 10 tournaments, there have only been four different
 *2027-01-01 10:00*
 
 England will face Ireland, France and Italy as they prepare for the 2027 Rugby World Cup in Australia.
-
-
----
-### Real Madrid agree to sign Gabriel, 16, on three-year deal
-
-*2026-12-31 16:28*
-
-Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.
 
 
 ---

@@ -30,11 +30,15 @@
 
 
 ---
-### 岑浩輝網誌：願市民新一年平安喜樂
+### 岑浩輝：新的一年 好的開始 繼續前行
 
-*2027-01-01 16:26｜澳廣視 TDM（澳門廣播電視）*
+*2027-01-01 19:26｜澳廣視 TDM（澳門廣播電視）*
 
-行政長官岑浩輝在行政長官辦公室網站“澳門前行”專欄發表題為“新的一年，好的開始 繼續前行”的網誌，祝願所有澳門市民在新的一年身體健康、平安喜樂。
+行政長官岑浩輝在官方網站“澳門前行”專欄發表網誌，他祝願所有澳門市民新的一年身體健康，繼續並肩前行，向美好的明天進發。
+
+行政長官岑浩輝在“澳門前行”網誌專欄發表題為“新的一年 好的開始 繼續前行”文章。他提到對於政府施政工作和澳門總體發展，他衷心感謝每位市民過去一年付出和努力，相信大家一年下來總有順境時，也難免遇上須跨越的逆境或不暢，他指心態決定一切，要樂觀積極迎接未來，繼續並肩前行，向美好的明天進發。他祝願市民有個稱心如意2027年，將累積為更好的澳門。
+
+岑浩輝又提到，每年的第一天都特別關注在本澳醫院首名出生嬰兒的消息。元旦寶寶是“新”的最佳象徵，為父母帶來新快樂，豐富了家庭的意義。他祝願嬰兒健康成長，一家人幸福美滿。
 
 
 ---
@@ -52,7 +56,7 @@
 
 *2027-01-01 09:02｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fdd850a9f712288df42dc9aeba0c48588.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/dd850a9f712288df42dc9aeba0c48588.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 行政長官岑浩輝今（1）日表示，國家主席習近平發表的 2027年新年賀詞中，提到祖國是港澳長期繁榮穩定的堅實依託，充分彰顯了習主席及中央對澳門特區的關心和支持，對特區政府及全體澳門市民起着莫大的激勵和鼓舞作用，也給予澳門更強底氣，在主動對接國家“十五五”規劃，全力推進特區“三五”規劃的道路上，對奮發同行維護長期繁榮穩定，更好融入和服務國家發展大局充滿信心。岑浩輝代表特區政府和澳門社會各界，衷心感謝習主席和中央的重視與關愛。
 
@@ -68,7 +72,7 @@
 
 *2027-01-01 13:01｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F53f8bbe2caeb89fe330f7d778027a3f4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/53f8bbe2caeb89fe330f7d778027a3f4.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 博彩監察協調局公布，2026年全年博彩毛收入 2,475.8億元，按年升 0.1%。
 
@@ -80,11 +84,11 @@
 
 *2027-01-01 12:18｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fba3e1abbb6ab2db1494834c10de34473.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/ba3e1abbb6ab2db1494834c10de34473.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Faa547ece26c1ef0f6c6c3f6cf8128cdd.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/aa547ece26c1ef0f6c6c3f6cf8128cdd.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F13c7bcd7e2a379267e6de0025c6f6f66.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/13c7bcd7e2a379267e6de0025c6f6f66.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 踏入 2027年，山頂醫院和鏡湖醫院出生的首名元旦嬰兒分別為男嬰和女嬰。
 
@@ -100,7 +104,7 @@
 
 *2027-01-01 07:00｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F151c415ba5ec938995fce31ba60d6e84.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/151c415ba5ec938995fce31ba60d6e84.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 踏入 2027年，本澳多項新法及措施元旦日起生效。其中出生津貼增至 8,000元，並實施階梯式育兒增補津貼，父母排序第 2的合資格幼兒，在現有每年 1.8萬元育兒津貼基礎上，每年增補 9,000元、排序第 3或之後的幼兒每年增補 1.8萬元；居於內地的澳門居民醫保津貼範圍擴至內地全境；長者公寓使用費調整至 75折；僱員法定年假日數元旦日起調升，在現有每年 6日年假基礎上，年資每滿 2年增加 1日，最多可享 12日年假。
 
@@ -114,7 +118,7 @@
 
 *2026-12-28 15:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa873428e7feae8bb73e73180e74f83c4.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a873428e7feae8bb73e73180e74f83c4.png?w=800&ssl=1&quality=75"></div>
 
 【貪一時之“便”】灑三盞燈一地 為難了攤販？
 
@@ -143,6 +147,90 @@
 而泰國，馬來西亞及南美洲巴西等地，都有慶祝活動。
 
 在南半球的新西蘭及澳洲等，早前率先踏入2027年，其中悉尼上演歷來最大規模跨年煙花匯演。
+
+
+---
+### 兩院元旦嬰兒 一男一女成“好”字
+
+*2027-01-01 19:40｜澳廣視 TDM（澳門廣播電視）*
+
+踏入2027年，山頂醫院和鏡湖醫院先後有元旦嬰兒出生，分別是一男一女，湊成一個“好”字。
+
+踏入2027年，澳門首位出生的嬰兒是一名女嬰，重2.96公斤，乳名叫“蛋餅”。她是吳生、吳太的第一胎，預產期剛好是元旦，於凌晨零時22分鏡湖醫院順產出生。
+
+吳太太：“本身預產期就是1月1日，因為我是自身有妊娠期糖尿，醫生就建議準時出生，她真的在元旦出生，就會很開心。希望她可以健健康康長大。”
+
+吳先生：“和太太說她真的辛苦了，她昨天（31日）早上八時半就進了產房，到今天（1日）凌晨才出來，她真的很辛苦。寶寶健健康康、快高長大就可以了。”
+
+而山頂醫院首位元旦嬰兒則是一名男嬰，乳名叫“湯圓”，取自父母的姓氏及名字。原本預產期在平安夜，不過“湯圓”似乎更想做元旦寶寶，母親在經歷15小時的生產，“湯圓”最終在凌晨3時47分剖腹出生，重3.76公斤。
+
+湯太太：“爸爸姓湯，我的名字有個圓字，湯圓寓意較好和可愛。他開開心心、健康快樂就可以，對他沒有太多要求。”
+
+湯先生：“很高興、很緊張，後面要入手術室都很害怕，辛苦了太太。”
+
+仁伯爵綜合醫院院長戴華浩及醫院代表探望元旦寶寶及他們的家人，並送上紀念品及祝福。戴華浩表示，2026年山頂醫院和鏡湖醫院共有2,719名新生兒，較2025年2,871名有所下降。而元旦日起，《醫學輔助生殖補助計劃》補助範圍新增宮腔內人工授精服務，每對夫婦最多有三次政府資助。戴華浩期望新措施可支援不孕不育的家庭，提升本澳生育率。
+
+仁伯爵綜合醫院院長戴華浩：“這項措施是支援之前IVF（試管嬰兒）的措施，就會是一個更加容易做，更加可以初步、更加自然地幫助到不孕不育的孕婦生育的一項措施。這項措施我們希望幫到一些不孕不育的孕產婦。一般三次成功率是最高的，三次之後成功率就會更加低，我們希望這項措施可以幫助提升澳門生育率。”
+
+戴華浩又表示，為配合優生優育政策，當局計劃今年建立母乳庫，在鼓勵母乳餵哺的同時，亦協助早產及低體重等嬰兒。
+
+
+---
+### 張永春：不斷提高政治站位 宋敏莉：維護憲制秩序
+
+*2027-01-01 19:39｜澳廣視 TDM（澳門廣播電視）*
+
+國家主席習近平發表新年賀詞，指出祖國是港澳長期繁榮穩定的堅實依託。立法會主席張永春表示，立法會將不斷提高政治站位，始終從國家與澳門整體利益出發，做好參政議政工作；終審法院院長宋敏莉表示，特區法院將堅定履行憲制使命，堅決維護國家安全和特區憲制秩序。
+
+立法會主席張永春指出，習近平主席的新年賀詞充分體現對澳門的關懷與支持。立法會將一如既往，在維護國家安全、提升治理效能、促進經濟適度多元發展等立法項目積極開展工作，充分發揮議員作為政府和市民的橋樑作用。立法會將不斷提高政治站位，堅定維護國家主權、安全和發展利益，做好參政議政工作。
+
+終審法院院長宋敏莉表示，法治是“一國兩制”行穩致遠的重要保障，特區法院將堅定履行憲制使命，嚴格依據憲法和基本法公正司法，堅決維護國家安全和特區憲制秩序，築牢“愛國者治澳”的法治根基。面對外部環境的不確定性，法院將以公正高效的司法裁判增強市場主體信心，為特區經濟適度多元發展營造公平透明、可預期的法治環境。
+
+
+---
+### 特區政府堅定維護國家安全和憲制秩序
+
+*2027-01-01 19:04｜澳廣視 TDM（澳門廣播電視）*
+
+國家主席習近平在新年賀詞中提醒要堅守正路，走好新的長征路。特區政府主要官員表示，將堅定維護國家安全和特區憲制秩序，持續提升治理效能，推進經濟適度多元發展與澳琴一體化建設，更好融入和服務國家發展大局，確保“一國兩制”實踐行穩致遠。
+
+行政法務司司長黃少澤表示，行政法務範疇將以“依法提升治理效能”作為核心任務，堅持和完善行政主導，深化公共行政改革，圍繞簡政放權、放管結合，持續提升政府綜合治理效能，秉持“以民為本”提升市政管理品質，全面落實澳琴規則銜接、機制對接的“五張清單”工作，推進民生保障、生活創業。
+
+經濟財政司司長吳惠嫻表示，經濟財政司將以重點工程項目和政府引導基金為抓手，推進“1+4”經濟適度多元發展，促進科技創新與產業創新融合，深化澳琴一體化發展，推動橫琴粵澳深度合作區建設取得實質進展，發揮澳門內聯外通的獨特優勢，拓展對外經貿合作，更好融入和服務國家發展大局。
+
+保安司司長陳子勁表示，今年將完成反洗黑錢法及反恐法的立法修法，啟動《澳門特別行政區全民國家安全教育總體規劃（2027-2032）》的研究及編製工作，築牢國安防線，同時持續以科技賦能，推動公共安全治理向事前預防轉型，不斷升級口岸智能查驗系統，緊扣澳門長期繁榮穩定。
+
+社會文化司司長柯嵐表示，社文範疇將以創新驅動增強發展動能，以澳琴國際教育（大學）城建設為抓手，統籌教育、科技、人才發展，厚植文化根基，推進“文化澳門”建設，同時完善生育、養老、醫療及心理健康服務，健全覆蓋生命全周期保障，深化澳琴民生領域規則銜接與機制對接。
+
+運輸工務司司長譚偉文表示，運輸工務範疇將加快推進都市更新，致力活化和美化舊區，提升城市基礎設施韌性，盤活土地資源，並持續完善公共房屋與宜居環境建設，全力推進輕軌和珠江西岸國際航空運輸樞紐（港）建設，深化澳琴基礎設施“硬聯通”，讓澳門更好融入和服務國家發展大局。
+
+
+---
+### 日本現強風陸空交通受阻
+
+*2027-01-01 18:35｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/d5ba955e822ef7d7aa6884b9c576d114.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 日本出現強風，陸空交通受阻。
+
+東京首都圈多條 JR線路當地下午 4時過後，因強風陸續暫停營運，另外，東北、上越、北陸、山形及秋田等新幹線列車明日(2日)前可能延誤或取消。
+
+空中交通方面，全日空今日有 29個內陸航班或全數取消，明日可能會取消有更多航班。日本航空則最多有 22個航班受強風影響停飛，當中包括往返中國的航班。
+
+而持續受強勁冬季氣壓影響，日本北部到西部的日本海沿岸地區，預料週日(3日)起，有強風及大雪，部分地區可能出現暴風雪。 (鄭婉英 林智文)
+
+
+---
+### 避寒中心傍晚6時起開放
+
+*2027-01-01 18:21｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/707e36134955a731b7011583f200ad74.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 氣象局發出黃色低溫提示，社會工作局表示，位於青洲坊大廈的避寒中心今日 (1日)傍晚 6時至明日早上 8時對外開放，直至天氣回暖，中心備有棉被、食物及飲品供避寒人士使用。
+
+社工局呼籲市民關顧家中及獨居長者、長期病患者及體弱者的身體情況，採取適當措施預防寒冷天氣對健康造成影響。 (陳彩新 雷翠雲)
 
 
 ---
@@ -204,9 +292,9 @@
 
 *2027-01-01 16:40｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fc93e4e4caf96f64805b43a2898347dfb.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/c93e4e4caf96f64805b43a2898347dfb.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F9d35bdd78fdf82befdccda4b3fe6ab91.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/9d35bdd78fdf82befdccda4b3fe6ab91.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 歐美國家多項活動迎接 2027年。美國紐約時代廣場，當局早前估計有 100萬人聚集。法國、英國等歐洲國家有燈光秀及煙花迎接新年。
 
@@ -220,7 +308,7 @@
 
 *2027-01-01 16:32｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fb7f4b3ed06864fea775bb455f6f645b8.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/b7f4b3ed06864fea775bb455f6f645b8.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 議員顏奕恆提出書面質詢，關注閱讀推廣工作。他認為，政府應研究訂定中長期規劃框架，訂定包括人均借閱量、重點群體服務覆蓋情況等可量化成效指標，讓閱讀推廣由項目式推進轉為可持續檢視的制度。
 
@@ -244,7 +332,7 @@
 
 *2027-01-01 16:11｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fa92031a59740351912fa2ab5887c46f0.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/a92031a59740351912fa2ab5887c46f0.jpeg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 議員梁鴻細書面質詢指出，當局未公開針對人工智能取代風險的測算、受影響從業員人數估算等，質詢當局會否參照內地“完善人工智能應用就業監測預警和風險應對體系”的做法，建立涵蓋招聘空缺、薪酬水平、技能要求，以及被取代風險的本地監測指標，並定期向公眾通報。
 
@@ -256,13 +344,13 @@
 
 *2027-01-01 15:48｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fcba55f9ee934d1aa123bbe21b0a9d772.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/cba55f9ee934d1aa123bbe21b0a9d772.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F1620d84d099039c96ae06a539c2b8610.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/1620d84d099039c96ae06a539c2b8610.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F4abbaa56dac1ff4a532724c2236ae267.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/4abbaa56dac1ff4a532724c2236ae267.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F1a978880bee8989bc406e8c56d046ff2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/1a978880bee8989bc406e8c56d046ff2.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 朝鮮領袖金正恩稱，朝鮮已研發出攔截率極高的防空導彈系統。
 
@@ -302,7 +390,7 @@
 
 *2027-01-01 15:34｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F1fb506fbd0501914b5fd1893d09575d8.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/1fb506fbd0501914b5fd1893d09575d8.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 行政長官岑浩輝於元旦(2027年 1月 1日)在行政長官辦公室網站“澳門前行”專欄，發表題為“新的一年 好的開始 繼續前行”的網誌，他祝願所有澳門市民在新的一年身體健康、平安喜樂。
 
@@ -328,23 +416,13 @@
 
 
 ---
-### 西灣大橋貨車和旅遊巴碰撞 14人輕傷送院
-
-*2027-01-01 15:30｜澳廣視 TDM（澳門廣播電視）*
-
-中午約12時半，西灣大橋氹仔往澳門方向有貨車和旅遊巴發生碰撞，14人受輕傷，需送院治理。
-
-肇事的旅遊巴車頭擋風玻璃碎裂，現場是西灣大橋氹仔往澳門方向。消防表示，中午約12時半，一輛貨車與一輛旅遊巴發生碰撞，事件中有14人受輕傷，年齡介乎19至61歲，包括1名本地貨車男司機，以及13名旅遊巴乘客。傷者分別頭部、面部、腰部及四肢等部位挫傷、擦傷或裂傷，全部情況穩定，已送往山頂醫院治理。事件已通知旅遊局，並交由治安警跟進處理。
-
-
----
 ### 澳車北上4年 累計589萬輛次澳單牌車進出大橋口岸
 
 *2027-01-01 15:13｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F5bae27ad4806fcf877432c77f65c6243.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/5bae27ad4806fcf877432c77f65c6243.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fffcf293816e8ea79f27a7bb6bcaac21f.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/ffcf293816e8ea79f27a7bb6bcaac21f.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 拱北海關統計，澳車北上政策實施 4年以來，經港珠澳大橋珠海公路口岸進出的澳門單牌車累計達 589萬輛次；其中 2026年錄得 149.7萬輛次，較首年增長 33%。
 
@@ -358,7 +436,7 @@
 
 *2027-01-01 14:52｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Faf02a39cd1e731302df17ded901e5b1d.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/af02a39cd1e731302df17ded901e5b1d.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 美國總統特朗普簽署公告，將加拿大汽車及零件的關稅由 25%上調至 35%，並對精煉銅徵稅 15%。加拿大警告將會反制。
 
@@ -372,9 +450,9 @@
 
 *2027-01-01 14:52｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F3689232b55506779c06b1a69113b3de9.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/3689232b55506779c06b1a69113b3de9.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F0dfb338af17d358c811d04b602283cb4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/0dfb338af17d358c811d04b602283cb4.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 西灣大橋往澳門方向發生貨車與旅遊巴相撞事故，造成 14人輕傷送院，全部情況穩定。
 
@@ -390,21 +468,21 @@
 
 *2027-01-01 14:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fda12666851e2f6b93e349b086af32a8d.jpg&q=70"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/da12666851e2f6b93e349b086af32a8d.jpg?w=800&ssl=1&quality=65"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F31396b1227b6ff75431a32d245779511.jpg&q=65"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/31396b1227b6ff75431a32d245779511.jpg?w=800&ssl=1&quality=65"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F6631c294eba8a4a8bd01746c759eaf4a.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/6631c294eba8a4a8bd01746c759eaf4a.jpg?w=800&ssl=1&quality=70"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F0b46a57dfcf55dbdcd8bd3e5f64525d0.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/0b46a57dfcf55dbdcd8bd3e5f64525d0.jpg?w=800&ssl=1&quality=70"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F89eda301e4996d2a7eb2eb9a116f5e71.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/89eda301e4996d2a7eb2eb9a116f5e71.jpg?w=800&ssl=1&quality=70"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F6584e22f97410d96e48748ff73e137d2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/6584e22f97410d96e48748ff73e137d2.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F8e5b170234c5f00e6f716583a8c672b8.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/8e5b170234c5f00e6f716583a8c672b8.jpg?w=800&ssl=1&quality=70"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F29866562b1856656867d304d81a2d6de.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/29866562b1856656867d304d81a2d6de.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 世界龍獅日澳門站暨第 4屆澳門龍獅節在鄰近氹仔官也街的米也馬嘉禮前地舉行，匯聚本澳、珠海、香港等 19支大灣區龍獅團體來澳獻技，吸引不少市民旅客圍觀。
 
@@ -418,7 +496,7 @@
 
 *2027-01-01 14:27｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fbfe93bffce45d8b1de57a9aec01234ff.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/bfe93bffce45d8b1de57a9aec01234ff.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 美國總統特朗普簽署 《2026年網聯汽車安全法案》，禁止中國相關的機動車進入美國市場，至少維持 15年。在北京，商務部表示，中方堅決反對美方執意推動有關法案，將堅決採取反制措施，將適時公布。
 
@@ -450,11 +528,11 @@
 
 *2027-01-01 14:01｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fd6fb134a34fb140222945eb09db304df.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/d6fb134a34fb140222945eb09db304df.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fc8679bdd1932e8670af9f01792b106d4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/c8679bdd1932e8670af9f01792b106d4.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F0cc2efd17a7cbba96c5091ca256fe727.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/0cc2efd17a7cbba96c5091ca256fe727.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) NBA常規賽，聖安東尼奧馬刺作客 115:93擊敗夏洛特黃蜂，取得 7連勝。全場獨取 31分、13個籃板及 4次封阻的雲班亞馬連續 19場拿到至少 25分，打破隊史紀錄。克里夫蘭騎士主場 135:123撃敗洛杉磯快艇。
 
@@ -490,13 +568,13 @@
 
 *2027-01-01 13:49｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F39fc5ecd5c170a081198d66e24619afd.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/39fc5ecd5c170a081198d66e24619afd.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Faf4bddf34636b6a205dd8a967fe25deb.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/af4bddf34636b6a205dd8a967fe25deb.jpg?w=800&ssl=1&quality=70"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F5ab2a2c33bcf07a82adacdc0509d01d5.jpg&q=60"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/5ab2a2c33bcf07a82adacdc0509d01d5.jpg?w=800&ssl=1&quality=65"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fb2b95bb12c00158ed7704341923df77d.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/b2b95bb12c00158ed7704341923df77d.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 元旦叩鐘祈福法會在菩提禪院舉行，以莊嚴梵鐘迎接新歲，祈願祖國繁榮昌盛、世界和平，以及澳門社會祥和、市民安康幸福，逾 180人參與。
 
@@ -524,59 +602,11 @@
 
 
 ---
-### 兩院元旦嬰兒 一男一女成“好”字
-
-*2027-01-01 13:40｜澳廣視 TDM（澳門廣播電視）*
-
-踏入2027年，山頂醫院和鏡湖醫院先後有元旦嬰兒出生，分別是一男一女，湊成一個“好”字。
-
-踏入2027年，澳門首位出生的嬰兒是一名女嬰，重2.96公斤，乳名叫“蛋餅”。她是吳生、吳太的第一胎，預產期剛好是元旦，於凌晨零時22分鏡湖醫院順產出生。
-
-吳太太：“本身預產期就是1月1日，因為我是自身有妊娠期糖尿，醫生就建議準時出生。她真的在元旦出生，就會很開心，希望她可以健健康康長大。”
-
-吳先生：“和太太說她真的辛苦了，她昨天（31日）早上八時半就進了產房，到今天（1日）凌晨才出來，她真的很辛苦。寶寶健健康康，快高長大就可以了。”
-
-而山頂醫院首位元旦嬰兒則是一名男嬰，乳名叫“湯圓”，取自父母的姓氏及名字。原本預產期在平安夜，不過“湯圓”似乎更想做元旦寶寶，母親在經歷15小時的生產，“湯圓”最終在凌晨3時47分剖腹出生，重3.76公斤。
-
-湯太太：“爸爸姓湯，我的名字有個圓字，湯圓寓意較好和可愛，他開開心心、健康快樂就可以，對他沒有太多要求。”
-
-湯先生：“很高興、很緊張，後面要入手術室都很害怕，辛苦了太太。”
-
-仁伯爵綜合醫院院長戴華浩及醫院代表探望元旦寶寶及他們的家人，並送上紀念品及祝福。戴華浩表示，2026年山頂醫院和鏡湖醫院共有2,719名新生兒，較2025年2,871名有所下降。而元旦日起，《醫學輔助生殖補助計劃》補助範圍新增宮腔內人工授精服務，每對夫婦最多有三次政府資助。戴華浩期望新措施可支援不孕不育的家庭，提升本澳生育率。
-
-仁伯爵綜合醫院院長戴華浩：“這項措施是支援之前IVF（試管嬰兒）的措施，就會是一個更加容易做、更加可以初步、更加自然地幫助到不孕不育的孕婦生育的一項措施。這項措施我們希望幫到一些不孕不育的孕產婦，一般三次成功率是最高的，三次之後成功率就會更加低，我們希望這項措施可以幫助提升澳門生育率。”
-
-戴華浩又表示，為配合優生優育政策，當局計劃今年建立母乳庫，在鼓勵母乳餵哺的同時，亦協助早產及低體重等嬰兒。
-
-
----
-### 特區政府：堅定維護國家安全和憲制秩序
-
-*2027-01-01 13:39｜澳廣視 TDM（澳門廣播電視）*
-
-國家主席習近平發表新年賀詞，指出祖國是港澳長期繁榮穩定的堅實依託。特區政府主要官員表示，將堅定維護國家安全和特區憲制秩序，持續提升治理效能，推進經濟適度多元發展與澳琴一體化建設，更好融入和服務國家發展大局，確保“一國兩制”實踐行穩致遠。
-
-立法會主席張永春指出，習近平主席的新年賀詞充分體現對澳門的關懷與支持。立法會將一如既往，在維護國家安全、提升治理效能、促進經濟適度多元發展等立法項目積極開展工作，充分發揮議員作為政府和市民的橋樑作用。立法會將不斷提高政治站位，堅定維護國家主權、安全和發展利益，做好參政議政工作。
-
-終審法院院長宋敏莉表示，法治是“一國兩制”行穩致遠的重要保障，特區法院將堅定履行憲制使命，嚴格依據憲法和基本法公正司法，堅決維護國家安全和特區憲制秩序，築牢“愛國者治澳”的法治根基。面對外部環境的不確定性，法院將以公正高效的司法裁判增強市場主體信心，為特區經濟適度多元發展營造公平透明、可預期的法治環境。
-
-行政法務司司長黃少澤表示，行政法務範疇將以“依法提升治理效能”作為核心任務，堅持和完善行政主導，深化公共行政改革，圍繞簡政放權、放管結合，持續提升政府綜合治理效能，秉持“以民為本”提升市政管理品質，全面落實澳琴規則銜接、機制對接的“五張清單”工作，推進民生保障、生活創業。
-
-經濟財政司司長吳惠嫻表示，經濟財政司將以重點工程項目和政府引導基金為抓手，推進“1+4”經濟適度多元發展，促進科技創新與產業創新融合，深化澳琴一體化發展，推動橫琴粵澳深度合作區建設取得實質進展，發揮澳門內聯外通的獨特優勢，拓展對外經貿合作，更好融入和服務國家發展大局。
-
-保安司司長陳子勁表示，今年將完成反洗黑錢法及反恐法的立法修法，啟動《澳門特別行政區全民國家安全教育總體規劃（2027-2032）》的研究及編製工作，築牢國安防線，同時持續以科技賦能，推動公共安全治理向事前預防轉型，不斷升級口岸智能查驗系統，緊扣澳門長期繁榮穩定。
-
-社會文化司司長柯嵐表示，社文範疇將以創新驅動增強發展動能，以澳琴國際教育（大學）城建設為抓手，統籌教育、科技、人才發展，厚植文化根基，推進“文化澳門”建設，同時完善生育、養老、醫療及心理健康服務，健全覆蓋生命全周期保障，深化澳琴民生領域規則銜接與機制對接。
-
-運輸工務司司長譚偉文表示，運輸工務範疇將加快推進都市更新，致力活化和美化舊區，提升城市基礎設施韌性，盤活土地資源，並持續完善公共房屋與宜居環境建設，全力推進輕軌和珠江西岸國際航空運輸樞紐（港）建設，深化澳琴基礎設施“硬聯通”，讓澳門更好融入和服務國家發展大局。
-
-
----
 ### 譚偉文：依託祖國支持 提質建設城市
 
 *2027-01-01 13:19｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F55e64aacbf88c3b92784060dd6223fc9.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/55e64aacbf88c3b92784060dd6223fc9.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 運輸工務司司長辦公室消息，國家主席習近平在 2027 年新年賀詞中特別提及“中華兒女無論身在何方，血脈始終相連，祖國是港澳長期繁榮穩定的堅實依託”。中央港澳辦亦發表“港澳平”的文章，總結了香港實踐“一國兩制”取得的成就和經驗，寄語為強國建設、民族復興偉業作出新的更大貢獻。
 
@@ -592,7 +622,7 @@
 
 *2027-01-01 13:17｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F4c3f30c11c847586d33606afff952c67.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/4c3f30c11c847586d33606afff952c67.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 社會文化司司長辦公室消息，習近平主席的二〇二七年新年賀詞，回顧“十五五”開局之年的堅實步伐，描繪高質量發展和美好生活新圖景，字裡行間洋溢奮進力量、飽含民生溫度。賀詞強調“祖國是港澳長期繁榮穩定的堅實依託”，充分體現中央對澳門的關懷，為澳門的未來指明方向。中央港澳辦的評論文章，深刻闡釋“一國兩制”實踐的寶貴經驗和制度優勢，激發澳門在新征程上更加堅定自信，更好融入和服務國家發展大局，令社文範疇全體同事備受鼓舞。
 
@@ -622,7 +652,7 @@
 
 *2027-01-01 12:54｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F5a3aeecc8529e96ed16104a4fb7b4bbb.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/5a3aeecc8529e96ed16104a4fb7b4bbb.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 保安司司長辦公室消息，履端於始，國家主席習近平在新年賀詞中向全國人民致以美好祝福的同時，提醒要堅守正路，走好新的長征路，感召中華兒女無論身在何方，血脈始終相連，祖國是港澳長期繁榮穩定的堅實依託。及後，中央港澳辦亦發文強調習主席的寄語為港澳的發展指明了前進方向，勉勵特區要在“一國兩制”實踐的新階段不斷開創新局面、創造新輝煌，為強國建設、民族復興偉業作出新的更大貢獻。
 
@@ -638,7 +668,7 @@
 
 *2027-01-01 12:52｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fa3cbf0e3aca30373951d5b634c583e2b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/a3cbf0e3aca30373951d5b634c583e2b.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 經濟財政司司長辦公室，國家主席習近平發表 2027年新年賀詞，指出國家“十五五”規劃開局良好，經濟展現強大活力和韌性，高質量發展向新向優，並強調“祖國是港澳長期繁榮穩定的堅實依託”。中央港澳辦今(1)日上午發表題為《“三十而立” 更加堅定自信》的“港澳平”文章，總結香港回歸祖國30年實踐“一國兩制”的成就和經驗，強調發揮特區獨特優勢、統籌發展和安全、堅持以民為本，對澳門發展具有重要啟示。
 
@@ -670,7 +700,7 @@
 
 *2027-01-01 12:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F99869d59ec7100cc022f96eca61675bf.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/99869d59ec7100cc022f96eca61675bf.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 行政法務司司長辦公室，習近平主席發表二Ｏ二七年新年賀詞，回顧國家在“十五五＂規劃開局之年社會經濟發展取得的重要成就，對新一年推動高質量發展、保障改善民生等重點工作提出總體要求和規劃部署。主席指出，祖國是港澳長期繁榮穩定的堅實依託，充分體現中央對澳門的殷切關懷與堅定支持。
 
@@ -686,7 +716,7 @@
 
 *2027-01-01 12:40｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F82a9bde9f843a1296a8d39b5d5a0e4ef.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/82a9bde9f843a1296a8d39b5d5a0e4ef.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 美伊衝突陷入僵局，外界憂慮戰火重燃。美國總統特朗普受訪時表示，尚未決定是否再對伊朗發動大規模打擊；伊朗則稱已做好應戰準備，警告敵方勿發出威脅。
 
@@ -700,15 +730,15 @@
 
 *2027-01-01 12:27｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fc6906d78360364e272fc26a0f8c5f94c.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/c6906d78360364e272fc26a0f8c5f94c.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F28353c3a9527eb69f31e70aeaa8e8069.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/28353c3a9527eb69f31e70aeaa8e8069.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F899a9f017adf34f9acf73e72323166a2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/899a9f017adf34f9acf73e72323166a2.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F13c8c0fb25b96254394b17efcb952a59.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/13c8c0fb25b96254394b17efcb952a59.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fc6c321d9ca3fa58bba62291cd935926d.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/c6c321d9ca3fa58bba62291cd935926d.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 旅遊局繼續面向訪港國際旅客推出來澳跨境巴士車票優惠，旅客可在香港國際機場禁區內以優惠價格購買車票，經港珠澳大橋來澳門，優惠期至年底(2027年 12月 31日)。
 
@@ -722,7 +752,7 @@
 
 *2027-01-01 12:04｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fa9c55e8ed03e80e6e1cf0a0940a738c3.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/a9c55e8ed03e80e6e1cf0a0940a738c3.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 踏入 2027年，英國全面禁止向 2009年及之後出生人士售賣煙草產品，並將合法購買年齡由現時 18歲逐年提高。
 
@@ -750,9 +780,9 @@ FC費爾格拉斯在上一圈3比2擊敗另一支葡超球隊伊斯托里爾，�
 
 *2027-01-01 11:23｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F5b07331c7bf6427211e2210f642526af.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/5b07331c7bf6427211e2210f642526af.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F87fe33d5247426a39596570c51990832.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/87fe33d5247426a39596570c51990832.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 土耳其東北部發生嚴重車禍，造成 23人遇難、26人受傷，當中 3人重傷送院。
 
@@ -766,36 +796,8 @@ FC費爾格拉斯在上一圈3比2擊敗另一支葡超球隊伊斯托里爾，�
 
 *2027-01-01 11:21｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F965efabfeec64cc499875cbc9c230c75.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/965efabfeec64cc499875cbc9c230c75.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 今日 (2027年 1月 1日)是元旦，治安警公布，截至早上 11時，各口岸共錄得 21.7萬人次出入境，當中入境 11.5萬人次，出境 10.2萬人次。
 
 期內有 5.7萬人次旅客入境，主要行經關閘口岸及橫琴口岸；出境旅客則有 4.4萬人次。 (陳彩新 雷翠雲)
-
-
----
-### 露天茶座准照須1至2月辦本年度續期
-
-*2027-01-01 11:07｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F8f73e620dcd07f1f8d1624c6e3512f69.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F8eb2e9f4ad49e751e02b75c37f0840e0.jpg&q=75"></div>
-
-(澳門電台消息) 市政署提醒，持有 2026年度有效“長期占用公地准照”及“露天茶座准照”人士，須於本月至下月(1月至 2月)期間辦理 2027年度准照續期，逾期者須繳交相應附加費用，或甚至因准照逾期失效而須終止活動，呼籲准照持有人盡早辦理申請。
-
-市政署稱，持有“一戶通”人士可透過“商社通”辦理續期，或可於辦公時間內親臨綜合服務中心、北區市民服務中心、中區市民服務中心、離島區市民服務中心，以及石排灣分站辦理。 (陳彩新 雷翠雲)
-
-
----
-### 港澳平: 習主席新年賀詞飽含對港澳深切關懷支持
-
-*2027-01-01 10:52｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F3f575f4c2f26df9107bafbbd2c481d86.jpg&q=75"></div>
-
-(澳門電台消息) 國務院港澳事務辦公室發表署名“港澳平”的文章稱，國家主席習近平在 2027年新年賀詞中，提到祖國是港澳長期繁榮穩定的堅實依託，飽含對港澳的深切關懷和堅定支持。
-
-文章回顧香港回歸 30年成功實踐“一國兩制”的成就和經驗，指出要確保“一國兩制”實踐行穩致遠，必須將維護國家主權、安全、發展利益作為“一國兩制”方針的最高原則；必須堅持統籌發展和安全、落實“愛國者治港”原則，以及堅持以民為本的施政理念。維護國家安全貫穿“一國兩制”實踐全過程，絲毫不能松懈。
-
-文章稱，香港特區“三十而立”，有豐碩成果和成功經驗，定能以團結奮進，在“一國兩制”實踐的新階段不斷開創新局面、創造新輝煌，為強國建設、民族復興偉業作出新的更大貢獻。 (何嘉敏 雷翠雲)

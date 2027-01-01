@@ -1,3 +1,17 @@
+### South Korean exports boom on tech powerhouses
+
+*2027-01-01 18:40*
+
+South Korea's exports more than doubled year on year in December, capping their strongest annual performance in 53...
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883695_1_20270101173318.jpg&q=75"></div>
+
+SK Hynix's products are driving booms for South Korean exports and the AI sector. File photo: Reuters
+
+South Korea's exports more than doubled year on year in December, capping their strongest annual performance in 53 years, government data showed on Friday. The country is a tech powerhouse and home to Samsung Electronics and SK Hynix, two of the world's three biggest makers of memory chips that are key to driving the global artificial intelligence boom. Exports from South Korea spiked in December 103.3 percent year on year to US$141.3 billion, a record monthly value, official trade data showed. The figures came out after Seoul's central bank last month projected Asia's fourth-largest economy to expand 4.1 percent in 2027 owing to robust exports of AI-related chips. Exports jumped 68.2 percent to US$1.19 trillion in 2026, the fastest growth since 1973, after a 3.8 percent rise in 2025. That would likely make South Korea the world's fourth-largest exporter, behind China, the US and Germany, according to Seoul's trade ministry. President Lee Jae-myung said in his annual budget speech to parliament in November that US$16 billion would be allocated to chipmaking and AI, spanning data centres to robotics. The country will double spending on AI and semiconductors in 2027 to a record high, he added at the time, pledging to use the technology to turn the military into a "smart, elite force". In December, exports to the US jumped 163 percent year on year, followed by China at 147 percent, the ministry said. Shipments to Europe rose 62 percent, while those to the Middle East fell 15 percent, it added. Trade minister Kim Jung-kwan said export conditions for South Korea will likely remain challenging in 2027 amid growing protectionism, geopolitical uncertainty and intensifying industrial and technological rivalry. The government will focus "its policy efforts on addressing the remaining challenges for our exports, ensuring that the achievement of US$1 trillion in exports does not remain a one-time success", he said in a statement. (AFP)
+
+
+---
 ### China vows to retaliate over 'vile' US car sales ban
 
 *2027-01-01 17:59｜Robert Yeap*
@@ -264,8 +278,6 @@ The sole director of a company that owns a plot of land where a fatal industrial
 
 *2026-12-31 20:37*
 
-Evening News on TV32 - Dec 31
-
 - President Xi Jinping hails China's resilient economy as he delivers his New Year's message. - Around 20 people are evacuated as a warehouse catches fire near Fanling. - Crowds are growing either side of Victoria Harbour ahead of tonight's fireworks show.
 
 
@@ -437,8 +449,6 @@ A fire broke out at a warehouse in Fanling on Thursday morning, prompting police
 *2026-12-31 12:23*
 
 Hong Kong’s daily municipal solid waste disposal per person fell to its lowest level in a decade in 2025, while th...
-
-Per capita waste disposal hits 10-year low
 
 Hong Kong’s daily municipal solid waste disposal per person fell to its lowest level in a decade in 2025, while the recovery rate rose for the fifth year in a row, the Environmental Protection Department said on Thursday. Speaking on RTHK’s Backchat programme, Steve Wong, the department’s acting deputy director for waste reduction, said the proportion of municipal solid waste recovered rose for the fifth year in a row, from 34 percent in 2024 to 35 percent in 2025. The amount of food waste thrown away fell by 5.1 percent, while plastic waste disposal dropped by 3.1 percent. Wong attributed the declines in part to the expansion of community recycling outlets and food waste collection services. He said more than 140 companies had taken part in a government scheme to cut back on packaging. “Approximately 13,000 tons of packaging materials have been reduced in total, which is equivalent to the weight of about 900 double-decker buses,” he said. Wong said the government is also expanding recycling at pick-up points so customers could leave packaging there for collection. Meanwhile, the total amount of construction waste generated in 2025 increased 0.6 percent from 2024 to an average of about 50,826 metric tons per day. The amount sent to landfills rose 3.6 percent year over year, slightly lower than the approximately six percent rise recorded in 2024. He said more than 90 percent of construction waste was recovered, with suitable materials either reused or stored for future projects such as reclamation. Wong also pointed out that Hong Kong’s first waste-to-energy plant, I.PARK1, had treated about 480,000 tonnes of waste since trial operations began in December last year. Wong said the second plant is expected to come on stream in the early 2030s. He estimated that once both plants were fully operational, they could treat a combined 9,000 tonnes of municipal solid waste a day and help the city to meet its goal of ending its reliance on landfills by 2035.
 
@@ -735,8 +745,6 @@ Shares in the struggling French luxury conglomerate Kering tumbled on Wednesday 
 ### Evening News on TV32 - Dec 30
 
 *2026-12-30 20:35*
-
-Evening News on TV32 - Dec 30
 
 - Sources say a Japanese student has been arrested in connection with a security alert at Kowloon Tong MTR station. - Spanish tennis player Cristina Bucsa settles in Hong Kong under a talent scheme. - A new operator will take over the Kai Tak Cruise Terminal from mid-2028.
 
@@ -1108,8 +1116,6 @@ The Department of Health on Tuesday said Matilda International Hospital has repo
 
 *2026-12-29 20:32*
 
-Evening News on TV32 - Dec 29
-
 - A company director's arrested after an illegal worker was killed by falling mud and rocks. - Queen Mary Hospital says it's fixed the faulty lifts in its new clinical building. - China denounces America's military strikes on Cuba.
 
 
@@ -1221,15 +1227,3 @@ The government on Tuesday announced the establishment of a committee on the deve
 Standard Chartered says investigations so far have found the outage is not cybersecurity-related. File photo: Reuters
 
 Standard Chartered said on Tuesday it had restored online and mobile banking services across impacted markets on Monday night after technical difficulties disrupted access to its digital services in Hong Kong, other parts of Asia as well as Africa. The London-based lender said its investigations so far had found the issue was not cybersecurity-related. "Protecting our clients and maintaining the resilience of our banking services remain our priorities," the bank said in an emailed statement, adding that it apologised for the inconvenience caused and thanked clients for their patience. The outage was the lender's second disruption to online and mobile banking services this month. Cyber incidents and precautionary service curbs have disrupted parts of Asia's financial sector during the year-end holiday period, raising concerns over digital banking resilience and fraud. On Monday, Standard Chartered had said on its Malaysia Facebook page that it was experiencing service disruptions, with online and mobile banking unavailable. In Hong Kong, the bank said several affected banking services had been restored after technical issues disrupted access to some online and mobile banking services earlier in the day. The lender also said on its Singapore Facebook page that digital banking services had been restored across all channels in the Southeast Asian market, while confirming on X that online and mobile banking services had also resumed in Kenya. Singapore's central bank, the Monetary Authority of Singapore (MAS), said Standard Chartered Bank (Singapore) Ltd, or SCBSL, informed it on the afternoon of Monday of a disruption to its digital banking services. The authority noted that the bank had said the disruption was not cybersecurity-related and was unrelated to incidents the lender experienced in early December. The affected services have been restored, it added. "MAS is engaging SCBSL closely to establish the root causes and facts surrounding the service disruptions and the actions taken by the bank," an MAS spokesperson said. The bank temporarily suspended online and mobile banking services across several markets in Asia and Africa this month as a precaution while introducing additional security measures. (Reuters)
-
-
----
-### Wang Yi says Xi-Trump summits mark historic year
-
-*2026-12-29 13:14｜Robert Yeap*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883236_1_20261229123557.jpg&q=75"></div>
-
-Wang Yi addresses the Symposium on the International Situation and China's Foreign Relations in Beijing. Photo: Reuters
-
-Foreign Minister Wang Yi hailed on Tuesday a historic year in relations with the United States, even as he slammed Washington's strike on Cuba and Beijing weighs a response to looming chip export curbs. "This year stands as a historic and landmark period in the history of China-US relations," he said in a year-end speech in Beijing on foreign policy that references four summits between President Xi Jinping and his US counterpart Donald Trump. "From Beijing to Washington, and from Shenzhen to Miami, the two heads of state paid state visits to each other's countries and attended key bilateral meetings within the span of just six months, setting a new precedent for high-level engagement." The world's two largest economies have for over a year navigated a shaky truce to a trade war started by Trump after the beginning of his second term in January 2025. Last week, that arrangement was extended by six months until July 10, allowing further time for negotiations. However, Wang reiterated China's criticism of the US strike on Cuba. And Trump said on Sunday he would allow tough new curbs on chip exports to become law, despite reservations about the bill he called "misguided". China has repeatedly threatened "countermeasures" in response to the legislation, which was approved by US lawmakers in the wake of the Nvidia scandal. Wang also weighed in on Beijing's relationship with the European Union, which has been strained this year by several economic trade issues. "China and Europe have maintained close high-level exchanges, upheld the principles of multilateralism, reaffirmed their partnership, and committed to resolving economic and trade differences through dialogue and negotiation," he said. (AFP)

@@ -1,3 +1,107 @@
+### Pháo hoa phủ kín bầu trời Đài Loan chào đón năm mới 2027
+
+*2027-01-01 17:20｜Tố Nga*
+
+Kính chúc quý vị thật nhiều sức khỏe, may mắn và hạnh phúc. Bước sang thời khắc giao thừa, khắp nơi trên thế giới tưng bừng chào đón năm mới. Tại châu Á, Hồng Kông gây ấn tượng với màn pháo hoa dài nhất lịch sử, Bangkok rực rỡ với màn trình diễn ánh sáng drone, còn ngay tại Đài Loan, người dân hân hoan đón năm mới với màn pháo hoa hoành tráng tại tháp Taipei 101.
+
+Màn pháo hoa tại Taipei 101 đã thắp sáng bầu trời đêm Đài Bắc, mở màn cho đêm nhạc đếm ngược năm mới bằng chương "Khởi hành hướng tới tương lai". Bất chấp cơn mưa phùn, hơn 120.000 người vẫn đổ về khu vực Xinyi. Được đầu tư 30 triệu Đài tệ và kéo dài 6 phút, màn trình diễn kết hợp âm thanh – ánh sáng qua 5 chương dưới chủ đề "Cùng nhau thắp sáng tương lai" do diva A-Lin đảm nhận vai trò tổng cố vấn âm nhạc đã khép lại năm cũ và mở ra năm mới trong không khí thăng hoa, sâu lắng.
+
+Tại Cao Hùng, đêm nhạc chào năm mới 2027 diễn ra sôi động trên đại lộ Thời Đại, thu hút hơn 320.000 người tham dự. Khép lại chương trình, ban nhạc rock Nhật Bản FLOW đã trình diễn loạt ca khúc chủ đề anime kinh điển, đánh dấu lần đầu tiên nhóm góp mặt trên sân khấu giao thừa tại Đài Loan.
+
+Tại Đài Đông, không khí cũng bùng cháy trong đêm nhạc đón năm mới khi có đến 100.000 người tham dự. Sân khấu bùng nổ cảm xúc với màn nối tiếp của ban nhạc Accusefive và ca sĩ Wei-li-an, từ những bản ballad trữ tình đến giai điệu rock cuồng nhiệt, khép lại bằng liên khúc kéo dài gần 10 phút đầy hoài niệm.
+
+Bầu trời cảng Victoria tại Hồng Kông vỡ òa trong đại tiệc pháo hoa giao thừa lớn nhất lịch sử, kéo dài trọn vẹn 15 phút. Từ 23 sà lan dàn trải dọc 1,3 km mặt biển, hơn 50.000 quả pháo hoa được đồng loạt phóng lên không trung, tạo hình hoa tử kinh và công xòe đuôi 3D vô cùng mãn nhãn.
+
+Tại thủ đô Bangkok (Thái Lan), không khí đón giao thừa tập trung tại hai điểm nóng là sân khấu ven sông và khu trung tâm thương mại. Bên bờ Chao Phraya, khu phức hợp ICONSIAM thắp sáng mặt nước bằng màn trình diễn drone nghệ thuật hòa cùng pháo hoa rực rỡ. Ngay phía trên di tích chùa Bình Minh (Wat Arun), những chùm pháo hoa liên tiếp bung nở suốt 7 phút, tạo nên khung cảnh giao thừa khó quên.
+
+Từ Đài Loan đến Hồng Kông hay Bangkok (Thái Lan), người dân trên khắp thế giới đã đồng loạt chào đón năm mới trong ánh sáng pháo hoa rực rỡ, mang theo kỳ vọng về một khởi đầu tươi sáng.
+
+
+---
+### Lễ thượng cờ và thông điệp năm mới của Tổng thống Lại Thanh Đức
+
+*2027-01-01 17:19｜Tố Nga*
+
+Sáng nay, Tổng thống Lại Thanh Đức đã có bài phát biểu chúc mừng năm mới 2027 với chủ đề "lấy thực lực để bảo vệ hòa bình, lấy thịnh vượng nâng cao đời sống người dân", điểm lại những thành tựu về kinh tế của Đài Loan trong năm qua. Về quan hệ hai bờ eo biển, ông bày tỏ mong muốn tiếp tục duy trì giao lưu, đồng thời khẳng định quyết tâm bảo vệ chủ quyền Đài Loan. Cũng trong sáng nay, Lễ thượng cờ đã diễn ra trước Phủ Tổng thống. Dù thời tiết khá lạnh và mưa phùn, sự kiện vẫn thu hút đông đảo người dân tham gia.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306730%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Bất chấp thời tiết giá rét và mưa phùn rải rác, đông đảo người dân vẫn đổ về khu vực trước Phủ Tổng thống để tham dự Lễ thượng cờ đầu năm mới.
+
+Sau màn múa súng điêu luyện và phối hợp đội hình ăn ý của các quân nhân, Tổng thống Lại Thanh Đức đã có bài phát biểu đầu năm mới, nêu 6 định hướng phát triển quốc gia, đồng thời nhấn mạnh, tốc độ tăng trưởng kinh tế Đài Loan năm ngoái đạt 13,28%, kim ngạch xuất khẩu vượt mốc 900 tỷ USD, mức cao nhất trong lịch sử. Nhân dịp này, ông cũng thẳng thắn bác bỏ phát ngôn của ông Trump khi nói về ngành bán dẫn Đài Loan, nhấn mạnh cách gọi "Đài Loan chính là Trung Quốc" là không đúng sự thật.
+
+==Tổng thống Lại Thanh Đức== Trung Hoa Dân Quốc và Cộng hòa Nhân dân Trung Hoa không lệ thuộc lẫn nhau. Sản xuất tại Đài Loan và sản xuất tại Trung Quốc hoàn toàn khác biệt. Tuyệt đối không được đánh đồng.
+
+Đề cập đến quan hệ hai bờ eo biển, Tổng thống Lại Thanh Đức tái khẳng định, sẵn sàng đối thoại và giao lưu lành mạnh với Trung Quốc dựa trên sự bình đẳng, tôn trọng lẫn nhau. Tuy nhiên, ông cũng lưu ý gần đây các hành động quấy rối vùng xám nhắm vào Đài Loan từ phía Trung Quốc đã mở rộng sang vùng biển phía Đông.
+
+==Tổng thống Lại Thanh Đức== Mối đe dọa của Trung Quốc đối với Đài Loan quả thực đã từ phạm vi đơn thuần trên không và mặt biển trước đây mở rộng sâu hơn xuống dưới mặt nước và vùng biển xa mang tính chất đa chiều và thường xuyên hơn. Chúng tôi có lòng tin và cũng có năng lực để bảo vệ chủ quyền và an ninh quốc gia.
+
+Không khí lễ thượng cờ đầu năm càng thêm đáng chú ý khi lãnh đạo các chính đảng đồng loạt gửi đi thông điệp mềm dẻo. Tín hiệu hòa giải đã xuất hiện, nhưng liệu năm mới có thực sự giúp chính trường tháo gỡ bế tắc và chấm dứt đối đầu hay không, đang trở thành tâm điểm chú ý của dư luận.
+
+
+---
+### Hơn 10.000 du khách đổ về Alishan đón ánh bình minh đầu năm
+
+*2027-01-01 17:19｜Liên Hương*
+
+Hàng nghìn du khách đổ về Alishan để đón những tia nắng đầu tiên của năm 2027. Trong tiết trời quang đãng, đúng 7 giờ sáng nay, mặt trời dần ló dạng từ phía sau dãy núi Ngọc Sơn, mang đến khung cảnh bình minh rực rỡ trong ngày đầu năm mới.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306729%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Từ 6 giờ 30 phút sáng nay, trời đã dần hửng sáng. Đến 7 giờ 03 phút, ánh bình minh dần ló dạng từ phía sau dãy núi Ngọc Sơn. Hàng chục nghìn du khách tập trung tại đài ngắm bình minh Zhu-shan, Alishan, hân hoan đón những tia nắng đầu tiên của năm 2027. Thời tiết thuận lợi giúp du khách vừa thưởng thức âm nhạc, vừa ngắm bình minh trên vùng núi cao hơn 2.000 mét so với mực nước biển. Đáng chú ý, đây là lần đầu tiên sau 5 năm, Alishan mới lại được đón bình minh năm mới trong điều kiện thời tiết đẹp như vậy.
+
+
+---
+### Đài Loan đón trẻ sơ sinh đầu năm 2027 giữa nỗi lo tỷ lệ sinh chạm đáy
+
+*2027-01-01 17:18｜Tố Nga*
+
+Hôm nay, nhiều bệnh viện trên khắp Đài Loan đã chào đón những em bé đầu tiên của năm 2027. Tuy nhiên, tỷ lệ sinh tại Đài Loan vẫn tiếp tục sụt giảm. Giới bác sĩ sản khoa lo ngại số trẻ chào đời trong năm 2026, có thể lần đầu tiên xuống dưới ngưỡng 100.000 trẻ.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306728%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Đứng trước phòng sơ sinh ngắm con trai, anh Quách (40 tuổi) không giấu nổi niềm hạnh phúc. Kết hôn 10 năm nhưng chưa có con, hai vợ chồng từng có lúc muốn bỏ cuộc, trước khi vợ anh bất ngờ mang thai tự nhiên vào năm ngoái. Dù dự sinh vào cuối tháng 1, cậu bé đã chào đời sớm bằng phương pháp sinh thường lúc 7 giờ 30 sáng Tết Dương lịch, trở thành công dân nhí đầu tiên của năm mới.
+
+Trong ngày đầu năm 2027, dù nhiều bệnh viện khắp Đài Loan rộn ràng đón những sinh linh mới, nhưng tổng số trẻ sơ sinh vẫn tiếp tục chạm đáy. Theo Bộ Nội chính, tính đến hết tháng 11/2026, Đài Loan chỉ có khoảng 85.000 trẻ chào đời — giảm gần 50% so với cùng kỳ năm 2017 và đánh dấu tháng thứ 71 liên tiếp "số ca sinh ít hơn số ca tử vong". Giới bác sĩ sản phụ khoa lo ngại con số cả năm 2026 sẽ lần đầu rơi xuống dưới mốc 100.000 trẻ.
+
+==Bác sĩ Thái Khả Hân // Khoa Sản phụ, Bệnh viện Đài An== Tôi nghĩ nguyên nhân có lẽ rất đa dạng không chỉ có một yếu tố duy nhất bao gồm môi trường chung hay mức lương hoặc là việc phụ nữ bảo vệ quyền lợi của chính mình.
+
+Trước xu hướng kết hôn và sinh con muộn, các bác sĩ cho biết tình trạng sản phụ lớn tuổi đã trở nên khá phổ biến trong thực tế lâm sàng. Số liệu từ thống kê trong năm 2025, tỷ lệ sản phụ từ 35 tuổi trở lên đã chạm mức 33,51%. Để giảm thiểu biến chứng thai kỳ và nguy cơ bất thường nhiễm sắc thể, các bác sĩ khuyến cáo phụ nữ có kế hoạch sinh con nên chủ động mang thai trước tuổi 34 để nâng cao khả năng thụ thai tự nhiên.
+
+
+---
+### Hàng trăm người xếp hàng xin lộc đầu năm tại miếu Zinan
+
+*2027-01-01 17:18｜Liên Hương*
+
+Ngay từ sáng sớm nay, miếu Zǐ-nán ở Nam Đầu đã đón hơn 100.000 lượt người đổ về. Dòng người xếp hàng kéo dài hơn 7 km, tất cả đều mong nhận được đồng tiền phát lộc năm Mùi 2027, với hy vọng một năm mới may mắn bình an.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306727%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Trước sân Miếu Thổ địa Zǐ-nán nổi tiếng ở huyện Zhú-shan, Nam Đầu, từ sáng sớm đã có hàng dài người xếp hàng chờ để xin lộc đầu năm. Dù nhiệt độ lúc rạng sáng khá thấp, nhiều người vẫn dậy từ tinh mơ để mong nhận được đồng tiền may mắn cầu tài lộc năm Đinh Mùi. Trước lượng người đổ về quá đông, ban quản lý miếu đã quyết định phát tiền sớm hơn dự kiến. Ước tính năm nay có hơn 100.000 người xếp hàng, với dòng người kéo dài hơn 7 km. Người đầu tiên xếp hàng là ông Trương đến từ Chương Hóa. Ông đã có mặt từ 5 giờ sáng hôm trước và chờ suốt một ngày. Đây cũng là năm thứ hai liên tiếp ông giành vị trí đầu tiên.
+
+
+---
+### พลุฉลองปีใหม่ตระการตาทั่วไต้หวัน ต้อนรับอรุณรุ่งปีใหม่ 2027
+
+*2027-01-01 17:16｜กฤษณัย ไสยประภาสน์*
+
+บอกลาปี 2569 ต้อนรับปี 2570 อย่างคึกคักทั่วเอเชีย ด้วยพลุข้ามปีที่ยาวนานที่สุดในประวัติศาสตร์ของฮ่องกง การแสดงโดรนแปรอักษรสุดตระการตาในกรุงเทพฯ และการแสดงพลุของตึกไทเป 101 ทั่วโลกต่างร่วมฉลองปีใหม่อย่างยิ่งใหญ่ไปพร้อมกัน
+
+พลุอาคารไทเป 101 ท้องฟ้าไทเปตระการตาด้วยสีแสงสดใสจากพลุนาน 6 นาที ด้วยเม็ดเงินกว่า 30 ล้านเหรียญไต้หวัน เปิดฉากสู่อนาคตปีใหม่ ท่ามกลางสายฝนโปรยปราย ผู้คนกว่า 1.2 แสนคน ร่วมฉลองต้อนรับปีใหม่บริเวณย่านธุรกิจซิ่นอี้ กลางกรุงไทเป “ร่วมจุดประกายแห่งอนาคต” โดยมี อา - ลิน ราชินีนักร้องชื่อดังไต้หวันเป็นโต้โผใหญ่ นำพาผู้คนต้อนรับศักราชใหม่ท่ามกลางแสงสีพลุและดนตรีเร้าใจ
+
+วง FLOW (โฟลว์) เพลงร็อกชื่อดังจากญี่ปุ่นขึ้นเวทีด้วยบทเพลงหนังแอนิเมชันชื่อดังของญี่ปุ่น ก่อนนับถอยหลังสู่ปีใหม่ 2027 ที่นครเกาสงเป็นครั้งแรก ดึงดูดผู้คนกว่า 3.2 แสนคน
+
+เมืองไถตงทางตะวันออกของไต้หวันจัดงานเคานต์ดาวน์ “ล่องตะวันออก” ดึงดูดผู้คนจากทุกสารทิศนับแสน ท่ามกลางการขับกล่อมด้วยเพลงร็อกและเพลงรักหวาน ๆ จากวงวัยรุ่น “เก้าอู่เหริน” และนักร้องชื่อดัง “เว่ยลี่อัน” ผสานบทเพลงเมดเลย์แผ่นเสียงทองคำกว่า 10 นาที ปลุกความหลังของผู้คน
+
+จับภาพมาที่เอเชียกันบ้างครับ ที่ท่าเรือวิกตอเรีย ฮ่องกง พลุเคานต์ดาวน์ยิ่งใหญ่อลังการที่สุดเป็นประวัติการณ์ของฮ่องกงทั้งขนาดและเวลายิงพลุ นานกว่า 15 นาที ด้วยเรือ 23 ลำ ต่อกันยาวกว่า 1.3 กม. ด้วยพลุเกินกว่า 5 หมื่นดอก สวยงามด้วยพลุรูปดอกชงโค และนกยูงรำแพน สีสรรตระการตาทั่วท้องฟ้า
+
+เคานต์ดาวน์ที่กรุงเทพ ยิ่งใหญ่ 2 สถานที่สำคัญ ไอคอนสยาม และวันอรุณวราราม ประสานด้วยการแสดงแสงสีจากโดรนและพลุสว่างไสวทั่วท้องฟ้านาน 7 นาที
+
+จากทุกทิศทั่วไต้หวันสู่ฮ่องกงและกรุงเทพในเอเชีย ทั่วโลกต่างฉลองปีใหม่ด้วยพลุตระการตาเต็มท้องฟ้า
+
+
+---
 ### เชิญธงชาติขึ้นสู่ยอดเสา ปธน.ไล่ชิงเต๋ออวยพรปีใหม่
 
 *2027-01-01 17:15｜กฤษณัย ไสยประภาสน์*
@@ -194,9 +298,9 @@ Antrean sepanjang 7 km muncul di depan Kuil Zinan, Nantou. Suhu dingin tak menyu
 ---
 ### 睽違5年元旦日出再現 阿里山遊客清晨一睹曙光
 
-*2027-01-01 13:32｜更新：2027-01-01 13:34｜孟昭權*
+*2027-01-01 13:32｜更新：2027-01-01 18:38｜王龍韜*
 
-迎接2027年第一道曙光，屏東恆春、嘉義阿里山等景點都湧入遊客。阿里山今（2027）年天候穩定，清晨7時3分左右，天色變亮，曙光從玉山群峰出現，讓當地睽違5年後看到元旦日出，不過，恆春半島就沒這麼幸運，1日清晨5時許當地下大雨，加上雲層過厚，讓原本期待在本島平地最早日出地點迎接新年的遊客撲空。
+迎接2027年第一道曙光，屏東恆春、嘉義阿里山等景點都湧入遊客。阿里山今（2027）年天候穩定，清晨7時3分許，曙光從玉山群峰出現，讓當地睽違5年後看到元旦日出。南投竹山紫南宮同樣一早出現排隊人潮，超過10萬人沿著宮廟周邊，排隊領取羊年招財錢母，隊伍綿延超過7公里。
 
 1日清晨6時許過後天色逐漸變亮，到了7時3分遠方的玉山群峰出現曙光。
 
@@ -206,15 +310,23 @@ Antrean sepanjang 7 km muncul di depan Kuil Zinan, Nantou. Suhu dingin tak menyu
 
 嘉義縣長蔡易餘說，「大家都覺得很開心，因為我們就看到2027年的第一道曙光，而且就在這個非常晴空萬里、沒有任何的這一個雲霧的感覺之下。」
 
-元旦清晨嘉義阿里山天候穩定，遊客順利在海拔2000公尺以上的高山聽音樂賞日出，不過在恆春半島就沒有這麼幸運。
-
-元旦清晨5時，屏東恆春半島龍磐公園出現車潮，沒想到5點多，現場下起大雨還颳強風，讓等在現場的民眾相當狼狽，另一處景點佳樂水也有路跑活動，參與民眾打算一邊運動一邊欣賞日出，卻因為1日清晨，當地天候不佳、雲層厚重，原定清晨6時35分的日出時間，沒有出現曙光。
+不過在恆春半島就沒有這麼幸運，元旦清晨5時，屏東恆春半島龍磐公園出現車潮，沒想到5時許，現場下起大雨還颳強風，讓等在現場的民眾相當狼狽，另一處景點佳樂水也有路跑活動，參與民眾打算一邊運動一邊欣賞日出，卻因為1日清晨，當地天候不佳、雲層厚重，原定清晨6時35分的日出時間，沒有出現曙光。
 
 參與遊客表示，「這種天氣時常在變化，有可能會出太陽呀。」
 
-參與遊客說，「算是一種難得的體驗啦。今天看不到曙光沒關係、沒關係，每天都有曙光的。」
+另一名參與遊客說，「算是一種難得的體驗啦。今天看不到曙光沒關係，每天都有曙光的。」
 
-氣象署原先預估2027年本島平地第一道曙光有機會在屏東恆春出現，但今年天候差，讓來到佳樂水、龍磐周邊超過3000名跑者與遊客撲空，無法順利看到第一道曙光，但路跑民眾熱情不減，還是在小雨中完成賽事。
+邁向新年度，南投竹山紫南宮廟前，一早排滿長長人龍，隊伍綿延看不到盡頭。當地在元旦清晨氣溫偏低，但是為了順利領到羊年招財錢母，不少民眾起了個大早，全身包緊緊來排隊。
+
+排隊民眾說道，「我們有帶廚具，我們野炊，大家一起玩遊戲，因為我們是整個家族11個人。」
+
+另一位排隊民眾則表示，「都在外面，準備這個躺椅，背包有放禦寒衣物。」
+
+考量清晨氣溫偏低加上排隊人潮，廟方提早開鑼發放，今年羊年錢母，以三羊開泰為設計主題，造型相當吸睛，廟方估計排隊人數突破10萬人，隊伍大約超過7公里。
+
+南投竹山紫南宮主委莊秋安說明，「一桶金，我們就是讓我們的信徒拿到之後自己裝，把聚寶盆裝滿。」
+
+紫南宮準備約10萬份錢母發放，也提醒今年農曆年大年初一將不再舉辦現場錢母發放、民眾別撲空。
 
 
 ---
@@ -796,23 +908,33 @@ Antrean sepanjang 7 km muncul di depan Kuil Zinan, Nantou. Suhu dingin tak menyu
 
 
 ---
-### 全球跨年晚會規模升級 雪梨9公噸煙火、曼谷燈光秀
+### 全球接力迎接2027新年 紐約倒數成壓軸
 
-*2027-01-01 08:34｜更新：2027-01-01 09:07｜靳元慶*
+*2027-01-01 08:34｜更新：2027-01-01 18:29｜張淑芬*
 
-全球正式跨入2027年，由太平洋島國吉里巴斯率先揭開序幕後，這場橫跨時區的慶典，今年大打規格戰。澳洲雪梨祭出超過9公噸煙火吸引百萬人潮，香港維多利亞港更以史上最長15分鐘、超過5萬枚煙火刷新紀錄，日韓與泰國則結合無人機編隊，在科技與百年敲鐘傳統的交織下，帶領全球熱鬧迎新。
+迎接2027年，全球各大城市接力端出煙火與聲光表演，歡慶新年到來。從太平洋島國「吉里巴斯」迎接新年第一道曙光，到紐澳、亞洲、中東、歐洲及美洲，跨年慶典隨時區推進，接連點亮世界各地夜空。美國紐約時報廣場以經典水晶球倒數儀式，是全球跨年慶典的壓軸活動。
 
-在全球最東端時區的吉里巴斯聖誕島，率先迎接2027年第一道曙光後，紐西蘭奧克蘭天空塔成為全球首座迎新的主要大城，在海港大橋9萬盞LED燈光秀的輝映下施放3500發無落塵煙火，為南半球慶典打響第一炮。
+美國紐約時報廣場，超過百萬名跨年民眾齊聲倒數，送走2026年、迎接2027年。紐約市長曼達尼與夫人攜手按下水晶球按鈕啟動倒數，帶動現場氣氛嗨到最高點。多達1360公斤的彩色紙片從空中灑落，為跨年慶典增添歡樂氣息。
 
-重頭戲來到澳洲的雪梨，儘管現場不時飄起間歇性陣雨，仍澆不熄約百萬民眾的熱情。今年雪梨跨年創下歷年最大規模，在港灣大橋、歌劇院及多艘駁船，共設了270個施放點，消耗超過9公噸煙火跟1萬3500枚高空煙火彈。搭配致敬原住民文化的暖場秀與原創交響樂的震撼主秀，讓港灣夜空璀璨奪目。
+巴西里約熱內盧科帕卡巴納海灘，在煙火與無人機燈光秀中歡慶新年。多達250萬人湧入這項年度盛會，創下全球最大規模跨年慶典的金氏世界紀錄。
 
-鏡頭轉向亞洲，各地展現出傳統與現代交融的獨特魅力。香港維多利亞港舉辦史上規模最大、時長最長的跨年倒數，長達15分鐘，23艘船隻在1.3公里海面上，施放超過5萬枚煙火，接連綻放紫荊花、孔雀開屏等立體圖案。
+全球跨年慶典從太平洋島國吉里巴斯揭開序幕，接著紐西蘭奧克蘭天空塔施放璀璨煙火，澳洲雪梨則以歷年最大規模跨年秀登場。
 
-泰國曼谷則主打河岸與商圈雙主場，昭披耶河畔的暹羅天地，結合無人機燈光秀與絢麗煙火照亮河面，歷史地標黎明寺上空也有7分鐘煙火接力綻放。至於東北亞的南韓跟日本，則呈現一動一靜的對比。
+東南亞的泰國曼谷結合無人機燈光秀與大型煙火，在昭披耶河畔及歷史地標黎明寺上空接力綻放。
 
-南韓首爾最高地標樂天世界塔，外牆同步施放2萬8000發煙火，東大門設計廣場也推出巨型光影秀。日本各地則沉浸在肅靜的祈福氛圍中，淺草寺、增上寺等佛寺，在午夜敲響108鐘聲，為新的一年祈福。
+香港維多利亞港則在午夜倒數結束後，施放長達15分鐘的跨年煙火，創下歷年最長紀錄。
 
-跨年熱潮也向西推進到中東波斯灣地區，卡達跟巴林紛紛大量啟用無人機作為活動亮點，也展現出波斯灣夜空的科技與節慶魅力。
+南韓首爾樂天世界塔的煙火秀，搭配東大門設計廣場的光影演出。日本則延續傳統祈福習俗，各地寺廟在午夜敲響108下鐘聲，象徵洗滌煩惱，為新的一年祈求平安。
+
+波斯灣地區的跨年熱潮同樣精彩。卡達首都杜哈和巴林首都麥納瑪，結合煙火、無人機與雷射燈光秀，點亮西亞夜空。
+
+阿拉伯聯合大公國則以大型聲光演出吸引目光，拉斯海瑪更施放重達1500公斤的巨型煙火彈，形成直徑超過600公尺的巨大光球，刷新金氏世界紀錄。
+
+泰晤士河畔的倫敦眼摩天輪，在璀璨煙火的映照下熠熠生輝。巴黎香榭麗舍大道煙火綻放。透過凱旋門光雕投影、燈光與煙火，呈現「巴黎無限」的跨年主題。
+
+西班牙馬德里的太陽門廣場人潮滿滿，隨著午夜鐘聲響起，民眾依照習俗在1分鐘內吃下12顆葡萄，祈求新年好運連連。德國柏林布蘭登堡門上空煙火綻放，民眾在電子音樂節奏聲中歡慶新年到來。
+
+非洲奈及利亞首都阿布加，首度舉辦官方跨年煙火秀，30多分鐘的演出吸引大批民眾歡呼。
 
 
 ---
@@ -1229,103 +1351,3 @@ Google已經與美國聯邦調查局合作，追查幕後駭客。無獨有偶�
 台北市長蔣萬安回應，「身為家屬的後輩是尊重長輩的意見，也希望中央能夠以尊重歷史，而且尊重家屬的意見為原則，來妥善的處理。我想這部分也一定是需要家屬共同討論，形成共識。」
 
 內政部回應，整理相關資料後，會與國防部會商處理程序；國防部強調，有關總統身故安葬等事項，依《國葬法》辦理，將配合主責機關內政部研議。依規定相關機關得在2個月內，也就是2027年2月22日前具體回應。
-
-
----
-### 詐領助理費遭判7年 綠委林宜瑾宣布辭立委
-
-*2026-12-31 18:00｜更新：2026-12-31 18:45｜謝承恩*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306617%2Fconversions%2FhpMBP6kiKGVui0avvYU86z4sLWfkjRcQr7qlJF9x-cover_lg.webp&q=75"></div><p align="center"><em>民進黨籍立委林宜瑾31日表示，已經遞出辭呈辭去立委職務，要好好面對官司。（圖／Ｙ資料照）</em></p>
-
-民進黨籍立委林宜瑾因涉嫌以人頭詐領助理費1412萬餘元，在今（2026）年7月一審判刑7年、褫奪公權4年。今（31）日林宜瑾於社群宣布辭去立委職務，並強調「離開立法院後，會好好面對官司，並尊重最終的判決結果。」
-
-台南市第4選舉區民進黨籍立委林宜瑾，過去因涉嫌以人頭詐領助理費，在去（2025）年10月遭檢方起訴，儘管林宜瑾跟黃姓女助理在偵查時已坦承犯行，並自動繳回全部犯罪所得，。
-
-林宜瑾仍遭判判刑7年、褫奪公權4年；而黃女則判刑2年、緩刑5年
-
-林宜瑾31日晚間於社群發文宣布，，「辭職的決定就跟參選的初衷一樣，盼望地方和國家建設能夠永不停歇。」文中除感謝父老鄉親及立法院同僚們相伴，也表示「離開立法院後，會好好面對官司，並且尊重最終的判決結果。」
-
-根據檢方的調查指出，林宜瑾從2009年到2024年，擔任過台南縣議員、市議員及立委，涉嫌以不實助理名冊，詐領議會與立院助理費超過1412萬元，涉嫌詐領的方式分別以非公費助理虛報為公費助理，申請薪資、低薪高報與掛名助理等。
-
-
----
-### Triệt phá đường dây lao động di trú trộm gia cầm ở Vân Lâm
-
-*2027-01-01 10:30｜更新：2027-01-01 10:31｜Minh Hà*
-
-Thời gian gần đây, nhiều trang trại chăn nuôi gia cầm tại Vân Lâm liên tiếp bị mất cắp. Sau khi mở rộng điều tra, cảnh sát đã bắt giữ 7 nghi phạm, trong đó có 5 người Việt Nam là lao động di trú và di dân mới. Theo điều tra, các vụ trộm xảy ra tại 7 trang trại ở Vân Lâm và Chương Hóa, với tổng cộng 2.200 con gà, vịt bị đánh cắp. Cảnh sát cũng triệt phá mạng lưới tiêu thụ tài sản trộm cắp liên quan.
-
-Cảnh sát đưa các nghi phạm đến trang trại gia cầm để triển khai công tác điều tra. Các nghi phạm lao động di trú bị cáo buộc trộm gà và vịt sống, sau đó tìm cách bán hoặc tiêu thụ qua nhiều kênh khác nhau. Gần đây, 7 trang trại tại Vân Lâm và Chương Hóa liên tiếp bị mất trộm, với tổng cộng 2.200 con gà và vịt, với giá trị thị trường ước tính khoảng 880.000 Đài tệ.
-
-Cảnh sát đã bắt giữ 7 nghi phạm, gồm 2 người Đài Loan và 5 người Việt Nam. Trong đó, một lao động Việt bị đưa đi tạm giam do người này đang bị truy nã. Nhóm trộm cắp này chuyên nhắm vào các trang trại gia cầm ở vùng hẻo lánh hoặc không có camera giám sát. Khi gây án, thường sử dụng biển số xe trộm được để tránh bị phát hiện. Sau khi lấy trộm gà, vịt, nhóm này đưa đến các trang trại bỏ hoang để cất giấu tạm thời.
-
-==Công tố viên trưởng Thái Thắng Hạo Sở Kiểm sát huyện Vân Lâm== Sau khi thẩm vấn, đã nhận định 3 nghi phạm gồm người đàn ông họ Chiêm, họ Thái và phụ nữ họ Nguyễn bị nghi ngờ vi phạm Điều 320 Bộ luật Hình sự với tội trộm cắp và Điều 321 với tội kết nhóm trộm cắp đến ba người trở lên. Do có hiềm nghi lớn và đủ bằng chứng cho thấy họ có thể bỏ trốn hoặc thông đồng với đồng phạm, cũng có nhân chứng và nguy cơ tái phạm, nên yêu cầu Tòa án Vân Lâm tạm giam cấm tiếp xúc đối với 3 nghi phạm, đề nghị đã được tòa chấp thuận.
-
-Một số gà và vịt sau khi bị đánh cắp, các nghi phạm mang đi giết mổ rồi bán ra chợ, số còn lại được vận chuyển đến Đài Nam để bán với giá rẻ. Trung tâm kiểm soát dịch bệnh động vật cảnh báo, gia cầm không rõ nguồn gốc, thiếu giấy chứng nhận kiểm dịch, có thể tiềm ẩn nguy cơ lây lan dịch bệnh, người vi phạm sẽ bị phạt tối đa 1 triệu Đài tệ. Nếu xảy ra dịch bệnh, có thể phải đối mặt với mức án 3 năm tù giam.
-
-
----
-### THSR bán vé ghế tự do trên các chuyến tàu chỉ định
-
-*2027-01-01 10:30｜Minh Hà*
-
-Đường sắt cao tốc Đài Loan công bố phương án phục vụ vận tải dịp Tết Nguyên Đán. Vào ngày mùng 4 và mùng 5 Tết, tàu cao tốc lần đầu tiên cho áp dụng vé ghế tự do trên một số chuyến tàu chỉ định trong khung giờ cao điểm. Số chuyến, toa tàu và lượng vé được bán với số lượng giới hạn, dự kiến mở bán vé từ ngày 5/1.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306662%2Fcover.bmp&q=75"></div>
-
-Trong kỳ nghỉ Tết Trung thu vừa qua, lượng hành khách mua vé ghế tự do quá đông, tràn sang cả các toa thương gia. Có ngày, lượng khách đi tàu đạt mức kỷ lục 348.000 lượt. Sau tình trạng này, Đường sắt cao tốc Đài Loan đã triển khai nhiều biện pháp kiểm soát hành khách. Đối với kỳ nghỉ Tết Nguyên Đán 2027 sắp tới, THSR dự báo lượng khách trong hai ngày mùng 4 và mùng 5 Tết có thể lên đến 360.000 lượt mỗi ngày. Vì vậy, lần đầu tiên, đơn vị này triển khai hình thức vé ghế tự do trên các chuyến tàu chỉ định vào giờ cao điểm, với số lượng vé được giới hạn và bán trước theo hạn ngạch.
-
-==Giám đốc cấp cao Vương Vận Đình Phòng Kinh doanh Đường sắt Cao tốc== Bạn có thể thấy rằng trên các chuyến tàu được chỉ định toa tàu có chỗ ngồi đặt trước và chỗ tự do. Vì vậy, theo quy trình mua vé cơ bản giống như được áp dụng đối với chỗ ngồi đặt trước.
-
-Trong dịp Tết Nguyên đán, Đường sắt Cao tốc cũng sẽ áp dụng lịch chạy tàu linh hoạt, phân bổ đều các chuyến khởi hành. Mỗi chuyến tàu bố trí từ 5 đến 6 toa ghế tự do. Riêng ngày mùng 4 và mùng 5 Tết, vé ghế chỉ định trong giờ thấp điểm được giảm còn 77% giá vé. Đối với hình thức vé ghế tự do trên các chuyến tàu chỉ định vào giờ cao điểm, lần đầu được triển khai, thời gian áp dụng từ 12 giờ trưa đến 8 giờ tối trong hai ngày này. Hành khách phải lên đúng toa ghế tự do ghi trên vé và không bị giới hạn bởi quy định kiểm soát cổng soát vé như vé ghế tự do thông thường.
-
-Ngoài ra, Đường sắt Cao tốc cũng thông báo, lần đầu tiên sau 20 năm hoạt động sẽ điều chỉnh lịch chạy tàu, nhằm chuẩn bị cho việc đưa đoàn tàu mới vào khai thác từ tháng 7/2027. Lịch trình mới sẽ bắt đầu áp dụng từ ngày 15/3, đồng thời dự kiến tăng thêm 5 đợt chuyến khi đội tàu được mở rộng. Ngoài các tuyến như “chuyến chạy thẳng Vân Lâm – Gia Nghĩa” và “chuyến siêu tốc Bắc – Nam”, “chuyến chạy thẳng Đài Nam” cũng sẽ được đưa vào khai thác thường xuyên. Bên cạnh đó, nhằm đáp ứng nhu cầu đi lại quốc tế, thời gian dừng tại ga Đào Viên sẽ được kéo dài lên 3 phút.
-
-
----
-### Em vợ người Indonesia bay sang Đài Loan hiến gan cứu anh rể
-
-*2027-01-01 10:29｜Tường Vy*
-
-Theo thống kê, tại Đài Loan hiện có gần 1.000 bệnh nhân đang chờ ghép gan. Gần đây có một trường hợp rất may mắn, bệnh nhân họ Lưu, 65 tuổi, mắc ung thư gan, bệnh tình nhiều lần tái phát, theo bác sĩ giải pháp duy nhất để chữa bệnh là phải ghép gan. Nhưng vợ và con trai đều không thể hiến gan, không ngờ người em vợ từ Indonesia sẵn lòng bay sang Đài Loan hiến gan cứu anh rể.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306661%2Fcover.bmp&q=75"></div>
-
-==Bà Lưu-Người thân của bệnh nhân== Cũng rất cảm ơn mẹ của tôi, bà nói là ủng hộ em trai tôi hãy làm người có tấm lòng tốt giúp cho chồng tôi, cứu được một mạng người.
-
-Bệnh viện Đại học Y Cao Hùng vừa thực hiện thành công một ca ghép gan từ người hiến sống xuyên quốc gia. Ông Lưu, 65 tuổi, bệnh nhân mắc ung thư gan, dù đã nhiều lần điều trị, bệnh tình vẫn liên tục tái phát và ghép gan là hy vọng duy nhất để ông khỏi bệnh. Nhưng vợ ông không đủ sức khỏe hiến gan, trong khi con trai chưa đủ tuổi hiến gan theo quy định. Nào ngờ, người em vợ quốc tịch Indonesia đã không ngần ngại sang Đài Loan, hiến một phần gan để giành lại sự sống cho anh rể. Đằng sau ca phẫu thuật thành công là hàng loạt trở ngại về thủ tục, thẩm định y đức và ngôn ngữ. May mắn, hiện cả người hiến lẫn người nhận đều đang hồi phục rất tốt.
-
-
----
-### Ngô Quán Vĩ lập kỷ lục về độ cao đi dây chùng trên núi Tuyết Sơn
-
-*2027-01-01 10:29｜Minh Hà*
-
-Môn thể thao đi dây chùng (slackline) đang ngày càng phổ biến trên thế giới. Mới đây, vận động viên Đài Loan Ngô Quán Vĩ đã chinh phục thử thách đi trên sợi dây dài 280 mét, nối giữa hai đỉnh núi ở độ cao hơn 3.800 mét thuộc dãy núiTuyết Sơn, lập kỷ lục mới về độ cao trong bộ môn này tại Đài Loan. Anh hy vọng qua thử thách độc đáo này, đưa vẻ đẹp núi non hùng vĩ của Đài Loan đến với thế giới.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306660%2Fcover.bmp&q=75"></div>
-
-Ở độ cao hơn 3.800 mét trên đỉnh chính núi Tuyết Sơn, hình ảnh sợi dây thừng bản dẹt nối giữa hai đỉnh núi cực kỳ ngoạn mục giữa thung lũng hùng vĩ. Vận động viên Ngô Quán Vĩ dang hai tay giữ thăng bằng, vượt qua những cơn gió mạnh, chinh phục đoạn dây dài 280 mét từ đỉnh chính đến mũi Bắc Lăng Giác, lập kỷ lục mới về độ cao trong bộ môn đi dây chùng tại Đài Loan.
-
-==Người đi dây chùng trên cao Ngô Quán Vĩ== Cá nhân tôi cảm thấy như mình đang ở điểm cao nhất Đài Loan. với núi non hùng vĩ và biển cả trải dài đến tận chân trời, tạo ra một cảnh tượng thật sự độc đáo.
-
-Để thực hiện thử thách giữa núi cao, công tác chuẩn bị cũng không hề đơn giản. Ngô Quán Vĩ cho biết, ngoài việc thường xuyên căng dây để luyện tập, anh còn phải rèn thể lực và tập mang vác hành lý để thích nghi với địa hình núi cao. Anh nhấn mạnh, mục tiêu lần này không phải phá kỷ lục hay chinh phục ngọn núi, mà muốn dùng môn thể thao mới lạ này để giới thiệu vẻ đẹp hùng vĩ của núi rừng Đài Loan đến với thế giới.
-
-==Người đi dây chùng trên cao Ngô Quán Vĩ== Dựa vào những ngọn núi của Đài Loan làm yếu tố chính và nghệ thuật đi trên dây cao làm phương tiện, để sáng tạo một tác phẩm nghệ thuật cảnh quan trên đất liền biến nó thành một tấm danh thiếp, giúp mọi người trên thế giới càng biết được vẻ đẹp thực sự của những ngọn núi Đài Loan.
-
-Đài Loan sở hữu địa hình đa dạng, với hơn 260 ngọn núi cao trên 3.000 mét, tạo điều kiện lý tưởng cho môn thể thao đi dây chùng. Hiệp hội đi dây chùng cho biết, Đài Loan là vùng đất đầy tiềm năng cho bộ môn này. Tuy nhiên vì mới bắt đầu phổ biến, nên công tác hậu cần, nhân lực lắp đặt dây cũng như các hướng dẫn an toàn vẫn đang được hoàn thiện.
-
-Năm 2026 Bộ Thể thao Đài Loan đã đưa môn đi dây chùng vào danh sách các môn thể thao mới nổi. Trong tương lai, bộ môn này có thể được hỗ trợ kinh phí, hướng dẫn phát triển và tổ chức các giải đấu trên toàn quốc. Hiệp hội đi dây chùng cho biết, chính sách mở cửa núi rừng của chính phủ cũng mở ra cơ hội phát triển bộ môn này. Thông qua sức hút của cảnh đẹp núi non Đài Loan, kỳ vọng sẽ đưa môn thể thao mới lạ này đến gần hơn với công chúng.
-
-
----
-### Bão mùa đông hoành hành, giao thông nghỉ lễ bị ảnh hưởng
-
-*2027-01-01 10:29｜Tường Vy*
-
-Trong khi cả thế giới háo hức chào đón năm mới 2027, nhiều khu vực ở bờ Đông và bờ Tây nước Mỹ lại đang hứng chịu bão mùa đông và bão tuyết, khiến giao thông tê liệt. Tuy nhiên khu vực Quảng trường Times Square vẫn dự kiến đón khoảng một triệu người đến tham dự lễ đếm ngược, hàng nghìn cảnh sát đã được điều động tăng cường an ninh cho sự kiện.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306659%2Fcover.bmp&q=75"></div>
-
-Buổi tổng duyệt trước đêm giao thừa đã hoàn tất, quả cầu pha lê khổng lồ tại Quảng trường Times Square New York nước Mỹ được kết từ 5.280 viên pha lê, quả cầu sẽ cùng 180.000 điều ước trên những mảnh giấy màu rực rỡ, hứa hẹn sẽ tạo nên màn trình diễn đón năm mới 2027 vô cùng hoành tráng, dự kiến khu vực sẽ đón hơn một triệu người đến tham dự. Cảnh sát huy động hàng nghìn nhân viên cùng lực lượng chống máy bay không người lái để thắt chặt an ninh.Trong khi bão mùa đông và bão tuyết liên tiếp càn quét hai bờ Đông,Tây nước Mỹ, khiến nhiều tuyến đường bị phong tỏa, mất điện và giao thông tê liệt. Hơn 700 chuyến bay tại sân bay San Francisco bị ảnh hưởng, Los Angeles thậm chí phải hủy các hoạt động đón năm mới.

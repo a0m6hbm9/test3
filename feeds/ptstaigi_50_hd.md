@@ -148,7 +148,7 @@
 
 對2012年起，開發商佇馬崗大量收買土地，2018年開始告居民拆厝還地，在地居民驚祖先起的石頭厝就按呢無去，向新北市政府申請做歷史建築，但是2024年予地主告甲撤銷，2026年8月才閣重新登錄，到底石頭厝保會牢無，猶無人知影。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2Fmaxresdefault%2520%282%29.jpg&q=75"></div><p align="center"><em>公視台語台</em></p>
+<div align="center"><img src="https://i0.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/maxresdefault%20%282%29.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>公視台語台</em></p>
 
 秮仔的復育，是這幾年原住民傳統文化復興非常重要的代誌。1977年美國人Fogg博士，來台灣採集100種的秮仔，提轉去美國共冰起來，五十冬後，台灣的秮仔品種愈來愈少 ，咧欲消失，好佳哉閣有Fogg博士保留的秮仔，對美國坐飛行機轉來到台灣。
 

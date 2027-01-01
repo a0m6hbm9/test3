@@ -540,7 +540,7 @@ AIT官網上已經移除了武安妮的個人簡歷頁面；至截稿前AIT未�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F32f2ce65-d831-4e63-9d08-1384c3980860_w250_r1_s.jpg&q=75"></div><p align="center"><em>一名土耳其維吾爾社區的抗議者在伊斯坦布爾的巴耶濟德清真寺抗議中國外長王毅的來訪。 (2021年3月25日)</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-b8fe-08db7be0dac7_w250_r1.jpg&q=75"></div><p align="center"><em>北京的人身攻擊使流亡維吾爾活動人士更加大膽發聲</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-b8fe-08db7be0dac7_w250_r1.jpg&q=75"></div>
 
 站在國際社會批評北京在新疆的鎮壓政策最前沿的維吾爾族和哈薩克族女性活動人士表示，在中國官員試圖抹黑她們而公開詆毀她們的人格之後，她們不會退縮。
 
@@ -576,7 +576,7 @@ AIT官網上已經移除了武安妮的個人簡歷頁面；至截稿前AIT未�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F03990000-0aff-0242-bf96-08daadf5556d_cx0_cy17_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>北京海淀區四通橋2022年10月13日有抗議者懸掛要求習近平下台的標語橫幅。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F03990000-0aff-0242-bf96-08daadf5556d_w250_r1.jpg&q=75"></div><p align="center"><em>四通橋事件週年： 彭立發仍下落不明親屬個個受株連</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F03990000-0aff-0242-bf96-08daadf5556d_w250_r1.jpg&q=75"></div>
 
 10月13日，是彭立發（網名彭載舟）孤身一人在北京四通橋舉行震驚世界的倒習抗議事件1週年。彭立發被捕後，中共當局為封鎖與這位抗議者及其抗議事件相關的一切訊息，對其直系和旁系血親、姻親乃至鄉鄰實施嚴密管控噤聲。美國之音近日得悉，彭立發還活著，但目前無法確定關押地點，其妻女在北京遭嚴密監控，當局未公佈任何相關司法程序。
 
@@ -966,7 +966,7 @@ AIT官網上已經移除了武安妮的個人簡歷頁面；至截稿前AIT未�
 
 路透社星期三(3月12日)報導，台灣芯片公司台積電(TSMC)已向美國芯片設計公司英偉達(Nvidia)、超微(AMD)、博通(Broadcom)和高通(Qualcomm)提議，入股一家合資企業，該企業將運營英特爾的晶圓代工部門。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F3268bee5-f177-431b-8b28-45b1f92c6c57_w250_r1.jpg&q=75"></div><p align="center"><em>路透社：台積電向英偉達、超微和博通提議合資營運英特爾的代工部門</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F3268bee5-f177-431b-8b28-45b1f92c6c57_w250_r1.jpg&q=75"></div>
 
 據報導，消息人士表示，根據該提議，台積電將負責英特爾晶圓代工部門的運營，但其持股比例不會超過50%。然而，這些談判尚處於早期階段。 消息人士說，美國政府先前曾要求全球芯片代工龍頭台積電協助美國工業公司英特爾扭轉困境。 消息人士指出，由於華盛頓不希望英特爾公司或其代工部門完全由外國持股所有，任何最終協議都需要獲得特朗普政府的同意。受囿於談判並未公開，消息人士不願透露姓名。 英特爾、台積電、英偉達、超微和高通均拒絕置評。白宮和博通尚未回應路透社置評請求。 英特爾近年來業績欠佳，其股價去年已損失超過一半的價值。 英特爾的財務報告顯示2024年淨虧損188億美元，為1986年以來首見，主要由於其資產大規模減損。公司申報文件顯示，截至去年12月31日，英特爾晶圓代工部門的地產及廠房設備帳面價值為1,080億美元。 據指出，美國總統特朗普(Donald Trump)在推動美國先進製造業的發展之際，極希望能重振英特爾的命運。 消息人士表示，台積電在3月3日與特朗普一起宣佈未來美國投資千億美元與建造五座新晶圓廠之前，就已向潛在投資者推薦了該合資企業的計劃。 據指出，此後有關英特爾晶圓代工部門合資企業的談判持續進行，台積電希望找到不只一家晶片設計公司作為合作夥伴。 儘管多家公司表示有意收購英特爾的部份業務，但報道引述兩位消息人士表示，英特爾已拒絕將其芯片設計與代工部門分開出售的討論。 消息人士表示，高通早先已退出收購英特爾全部或部份股權的談判。 據指出，英特爾董事會成員曾支持一項交易，並與台積電進行了談判，但一些英特爾高層對此堅決反對。 英特爾的晶圓代工部門是前行政總裁帕特·基辛格(Pat Gelsinger)拯救公司努力的關鍵部分。去年12月，英特爾董事會迫使基辛格離職，任命兩位臨時聯席首席執行官，擱置即將推出的人工智能(AI)芯片。 台積電和英特爾這兩家歷史競爭對手之間的任何交易都將面臨重大挑戰，不僅成本高昂，也耗時費力。報告引述這兩家公司的消息人士透露，台積電和英特爾目前在其工廠中使用的製程、化學品和芯片製造工具的體制截然不同。 英特爾先前曾與台灣聯華電子(UMC)和以色列高塔半導體(Tower Semiconductor)建立製造合作關係，可能為台積電和英特爾合作提供先例。然而，在不洩漏製造的商業機密情況下，這種合作關係將如何運作？目前尚不清楚。 報導引述一位消息人士表示，台積電希望合資企業的潛在投資者也能成為英特爾先進製造領域的客戶。 據路透社上週報導，消息人士表示，英偉達和博通正與英特爾合作進行製造測試，採用英特爾最先進的生產技術18A。超微也在評估英特爾的18A過程是否符合其需求。 據指出，18A一直是英特爾與台積電談判的爭論焦點；在2月的談判中，英特爾高層曾向台積電錶示，其先進的18A製造技術優於台積電的2奈米製程製程。 (本文依據了路透社的報導。)
 
@@ -1150,7 +1150,7 @@ AIT官網上已經移除了武安妮的個人簡歷頁面；至截稿前AIT未�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6914beaa-7531-4d80-af24-818445725097_cx0_cy5_cw84_w250_r1_s.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6914beaa-7531-4d80-af24-818445725097_w250_r1.png&q=75"></div><p align="center"><em>特朗普實施“極限施壓”後中國與俄羅斯、伊朗進行三方會談</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6914beaa-7531-4d80-af24-818445725097_w250_r1.png&q=75"></div>
 
 在美國總統特朗普(Donald Trump)恢復對伊朗實施“極限施壓”之後，中國星期五(3月14日)在北京就伊朗核問題與俄羅斯、伊朗舉行三國副外長層級的會談。
 
@@ -1638,7 +1638,7 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8b67dffe-5e4a-4cfd-07a9-08dd5c8d307c_cx0_cy10_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>台積電董事長魏哲家在台灣總統賴清德陪同下說明加碼投資美國的緣由，並稱不會影響到台灣拓展產線的計畫。 (美國之音特約記者/李昕儒)</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8b67dffe-5e4a-4cfd-07a9-08dd5c8d307c_w250_r1.jpg&q=75"></div><p align="center"><em>台積電千億美元赴美投資 魏哲家澄清應對美國客戶需求“不會掏空台灣”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8b67dffe-5e4a-4cfd-07a9-08dd5c8d307c_w250_r1.jpg&q=75"></div>
 
 全球半導體芯片巨頭台積電(TSMC)宣布追加千億美元赴美投資，興建三座晶圓廠、兩座先進封裝廠和一個研發中心，引發台灣內部對產業外移及國家安全的擔憂。對此，台積電董事長魏哲家親上火線解釋：赴美擴廠是為了滿足顧客需求，台灣的擴廠計畫不受影響。
 
@@ -1702,7 +1702,7 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbc838044-b764-4509-9f3f-c7cdefceeb43_cx0_cy7_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>一名台灣軍人在金門古寧頭戰役75週年紀念儀式上為公共墓地的一座墳墓上香。 (2024年10月25日)</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbc838044-b764-4509-9f3f-c7cdefceeb43_w250_r1.jpg&q=75"></div><p align="center"><em>台灣退役軍官再爆洩密案中共滲透觸角延伸至低階軍官</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbc838044-b764-4509-9f3f-c7cdefceeb43_w250_r1.jpg&q=75"></div>
 
 台灣退役軍官遭中共吸收、刺探軍事情報的案件頻傳。台灣國防部3月12日發布新聞稿指出，前空軍少校史浚程假借美智庫人員身份，接觸現役軍人蒐集機密情報，遭官兵檢舉後，台灣司法機關已依據《國家安全法》和《國家機密保護法》等相關法規將其起訴。
 

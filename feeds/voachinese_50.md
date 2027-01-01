@@ -2,7 +2,7 @@
 
 *2027-01-01 08:00｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6d5dfd8a-5634-4b21-0e50-08df5c402d69_tv_b1_w250_r1.jpg&q=75"></div><p align="center"><em>特朗普总统签署《豪猪法案》加快对台军售审批程序</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6d5dfd8a-5634-4b21-0e50-08df5c402d69_tv_b1_w250_r1.jpg&q=75"></div>
 
 白宫星期三(12月30日)表示，特朗普总统签署了被称为《豪猪法案》的立法，加快美国对台军售审批程序，并为美国盟友向台湾转让美制军事装备提供便利，以增强台湾的自卫能力。台湾外交部星期四对此表示欢迎和感谢。
 
@@ -512,7 +512,7 @@ CSIS的坎西安和埃尔南德斯-罗伊认为，美国是否有后续行动应
 
 *2026-12-31 05:00｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F99a37e07-e03b-496f-2313-08df5c3da72b_tv_b1_w250_r1.jpg&q=75"></div><p align="center"><em>《古巴民主法》如何塑造美国对古巴的政策</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F99a37e07-e03b-496f-2313-08df5c3da72b_tv_b1_w250_r1.jpg&q=75"></div>
 
 60多年来，经济制裁一直是美国对古巴政策的核心内容，目的是推动古巴的政治变革和民主发展。塑造这个政策的主要法律之一是1992年的《古巴民主法》,它在收紧对哈瓦那经济限制的同时，也规定了华盛顿在何种条件下可以放宽这些限制。此外，该法案还包含向古巴人民提供人道主义援助及支持的相关条款。
 
@@ -550,7 +550,7 @@ CSIS的坎西安和埃尔南德斯-罗伊认为，美国是否有后续行动应
 
 *2026-12-31 00:48｜门多萨*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbee58a36-0ae1-46f8-8674-08df5c4514b2_tv_b1_w250_r1.jpg&q=75"></div><p align="center"><em>拉美领导人支持特朗普在古巴问题上的行动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbee58a36-0ae1-46f8-8674-08df5c4514b2_tv_b1_w250_r1.jpg&q=75"></div>
 
 美国对古巴发动军事打击一天后，“美洲之盾”峰会在佛罗里达州举行。与会的地区领导人表达了对美国针对古巴政府采取行动的支持。与此同时，多名与会者也表示支持通过外交途径解决争端。
 
@@ -748,7 +748,7 @@ CSIS的坎西安和埃尔南德斯-罗伊认为，美国是否有后续行动应
 
 *2026-12-30 21:26｜樊冬宁*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd434c645-23b1-4454-fea7-08df5c4820b1_tv_b1_w250_r1.jpg&q=75"></div><p align="center"><em>打击古巴为反共？余茂春：“政权更替”非美国国策 由人民决定自己命运</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd434c645-23b1-4454-fea7-08df5c4820b1_tv_b1_w250_r1.jpg&q=75"></div>
 
 美国对古巴实施军事打击，是否意味着特朗普政府正以反共为目标推动古巴政权更替？对中国的民主前景又有何启示？哈德逊研究所中国中心主任余茂春教授接受美国之音专访时表示，中国老百姓对中共政权早已伤心透顶，但他强调，政权更替并非美国国策，也不见得要由美国主导，而应由当地人民决定自己的命运。
 
@@ -794,7 +794,7 @@ CSIS的坎西安和埃尔南德斯-罗伊认为，美国是否有后续行动应
 
 *2026-12-30 20:46｜樊冬宁*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F2cddaad9-8e8a-4625-8666-08df5c4514b2_tv_b1_w250_r1.jpg&q=75"></div><p align="center"><em>余茂春：特朗普打击古巴是美中博弈非常重要的一步棋</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F2cddaad9-8e8a-4625-8666-08df5c4514b2_tv_b1_w250_r1.jpg&q=75"></div>
 
 从掌控巴拿马运河、抓捕委内瑞拉独裁者马杜罗，到对古巴实施精准打击，特朗普2.0正逐步铲除中共在美国后院的战略影响力，重塑西半球安全秩序。这一系列行动的背后是否剑指中共？哈德逊研究所中国中心主任余茂春教授接受美国之音专访时指出，必须从美中大国战略博弈的高度来看待这一系列行动，而美国对古巴的精准打击，正是这盘全球战略棋局中的一次关键落子。
 
@@ -808,7 +808,7 @@ CSIS的坎西安和埃尔南德斯-罗伊认为，美国是否有后续行动应
 
 *2026-12-30 19:43｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F2683a9b7-db28-417d-0e1d-08df5c402d69_tv_b1_w250_r1.jpg&q=75"></div><p align="center"><em>卡斯特罗之女敦促古巴政权接受失败并展开谈判</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F2683a9b7-db28-417d-0e1d-08df5c402d69_tv_b1_w250_r1.jpg&q=75"></div>
 
 美国星期一(12月28日)对古巴军事目标发动空袭后，古巴已故独裁者菲德尔·卡斯特罗流亡美国的女儿阿琳娜·费尔南德斯发声，呼吁古巴政权接受失败，与美国展开谈判。
 
@@ -1060,7 +1060,7 @@ CSIS的报告称，2026年5月获取的最新影像显示，自去年以来，�
 
 *2026-12-30 18:02｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc6f86612-a2d5-4118-865c-08df5c4514b2_tv_b1_w250_r1.jpg&q=75"></div><p align="center"><em>美国打击古巴引发各界不同反应</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc6f86612-a2d5-4118-865c-08df5c4514b2_tv_b1_w250_r1.jpg&q=75"></div>
 
 美国星期一凌晨对古巴发动袭击，引发全球各地古巴民众不同的反应。美国总统特朗普表示，打击的目标是古巴的导弹及无人机项目，这些项目对美国本土构成“直接威胁”。
 
@@ -1630,7 +1630,7 @@ F-16 Block 70或称F-16V型战机是美国洛克希德·马丁(Lockheed Martin)�
 
 *2026-12-18 01:44｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w250_r1.jpg&q=75"></div><p align="center"><em>菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w250_r1.jpg&q=75"></div>
 
 菲律宾参议员在弹劾审判中投票裁定副总统萨拉·杜特尔特积累来源不明财富的指控成立，将她免职，并终身禁止她担任任何公职。萨拉·杜特尔特是菲律宾前总统罗德里戈·杜特尔特的女儿，此前被视为2028年菲律宾总统选举的热门人选。
 
