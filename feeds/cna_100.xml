@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.cna.com.tw/</id>
   <title>中央社 CNA 全球書面語新聞</title>
-  <updated>2027-01-01T22:27:00+08:00</updated>
+  <updated>2027-01-01T22:59:00+08:00</updated>
   <author>
     <name>中央社 CNA 全球書面語新聞</name>
   </author>
@@ -13,7 +13,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/asoc/202701010223.aspx</id>
     <title>金山磺港漁港老翁落海亡 疑倒垃圾遭繫繩絆倒</title>
-    <updated>2027-01-01T22:36:00+08:00</updated>
+    <updated>2027-01-01T14:36:00+00:00</updated>
     <author>
       <name>王朝鈺</name>
     </author>
@@ -38,9 +38,30 @@
     <published>2027-01-01T22:22:00+08:00</published>
   </entry>
   <entry>
+    <id>https://www.cna.com.tw/news/acn/202701010226.aspx</id>
+    <title>中國2026年房市　百城新屋微漲、中古屋跌</title>
+    <updated>2027-01-01T22:59:00+08:00</updated>
+    <author>
+      <name>馮昭</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>（中央社台北1日電）中指研究院今天公布2026年全年中國百城平均房價，新建住宅價格微幅上漲，中古住宅價格則下跌逾6%。
+</p>
+<p>中新社報導，中國房地產資料分析與指數發布機構中指研究院發布的數據顯示，2026年12月百城新建住宅均價為每平方公尺人民幣1萬7372元（新台幣8萬6365元，每坪約28.5萬元），全年累計上漲1.69%，漲幅較2025年縮小0.89個百分點。
+</p>
+<p>中國百城中古屋2026年12月均價為每平方公尺1萬2219元，全年累計下跌6.12%，跌幅較2025年縮小2.24個百分點。（編輯：/楊昇儒）1160101
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/acn/202701010226.aspx"/>
+    <summary>中指研究院今天公布2026年全年中國百城平均房價，新建住宅價格微幅上漲，中古住宅價格則下跌逾6%。</summary>
+    <category term="房市"/>
+    <category term="中國"/>
+    <category term="中指研究院"/>
+    <published>2027-01-01T22:59:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.cna.com.tw/news/aopl/202701010225.aspx</id>
     <title>歐盟停止進口俄羅斯液化天然氣　禁令正式生效</title>
-    <updated>2027-01-01T22:27:00+08:00</updated>
+    <updated>2027-01-01T14:27:00+00:00</updated>
     <author>
       <name>陳彥鈞</name>
     </author>
@@ -59,13 +80,14 @@
 </p>]]></content>
     <link href="https://www.cna.com.tw/news/aopl/202701010225.aspx"/>
     <summary>俄羅斯全面侵略烏克蘭後，歐盟逐步擺脫對於俄方能源的依賴，並在今天終止進口俄國液化天然氣。</summary>
+    <category term="約根森"/>
     <category term="歐盟"/>
     <published>2027-01-01T22:27:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/acn/202701010224.aspx</id>
     <title>習近平駁反腐過頭質疑：要猛藥去疴、重典治亂</title>
-    <updated>2027-01-01T22:23:00+08:00</updated>
+    <updated>2027-01-01T14:23:00+00:00</updated>
     <author>
       <name>馮昭</name>
     </author>
@@ -98,7 +120,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/ait/202701010222.aspx</id>
     <title>美紐約州AI管控新法生效　重大安全事件須在72小時內通報</title>
-    <updated>2027-01-01T22:20:00+08:00</updated>
+    <updated>2027-01-01T14:20:00+00:00</updated>
     <author>
       <name>張正芊</name>
     </author>
@@ -134,7 +156,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/ahel/202701010221.aspx</id>
     <title>今彩539第116001期　頭獎槓龜</title>
-    <updated>2027-01-01T22:05:00+08:00</updated>
+    <updated>2027-01-01T14:05:00+00:00</updated>
     <content type="html"><![CDATA[
 <p>（中央社台北1日電）今彩539第116001期開獎，中獎號碼38、05、03、19、14；派彩結果，頭獎槓龜。
 </p>
@@ -157,7 +179,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/ahel/202701010220.aspx</id>
     <title>大樂透第116001期　頭獎槓龜</title>
-    <updated>2027-01-01T22:03:00+08:00</updated>
+    <updated>2027-01-01T14:03:00+00:00</updated>
     <content type="html"><![CDATA[
 <p>（中央社台北1日電）大樂透第116001期今晚開獎。中獎號碼為42、19、04、36、48、34，特別號23；派彩結果，頭獎槓龜。
 </p>
@@ -175,7 +197,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aopl/202701010219.aspx</id>
     <title>日本新年假期暴雪強風　逾百航班取消、北陸單日降雪恐100公分</title>
-    <updated>2027-01-01T22:40:00+08:00</updated>
+    <updated>2027-01-01T14:40:00+00:00</updated>
     <author>
       <name>戴雅真</name>
     </author>
@@ -216,39 +238,6 @@
     <published>2027-01-01T22:01:00+08:00</published>
   </entry>
   <entry>
-    <id>https://www.cna.com.tw/news/ahel/202701010218.aspx</id>
-    <title>禁廚餘養豬新制首日　聯合稽查揪3家違規</title>
-    <updated>2027-01-01T22:04:00+08:00</updated>
-    <author>
-      <name>汪淑芬</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20270101%2F901x1200_wmkn_0_C20270101000175.jpg&q=75"/>
-</p>
-<p align="center"><em>全面禁止廚餘養豬新制1日上路，環境部攜手農業部及地方政府，針對57家高風險養豬場展開為期3天的聯合稽查，首日發現3家違規。圖為稽查情形。（環境部提供）中央社記者汪淑芬傳真 116年1月1日</em>
-</p>
-<p>（中央社記者 汪淑芬 台北1日電）全面禁止廚餘養豬新制今天上路，環境部攜手農業部及地方政府，針對57家高風險養豬場展開為期3天的聯合稽查，首日查獲3家違規，其中1家為累犯，都依法告發。
-</p>
-<p>環境部發布新聞稿指出，今天聯合稽查共出動約80人次，稽查37家養豬場，查獲3家養豬場飼料槽內有廚餘，違反「飼料管理法」、「動物傳染病防治條例」規定；此外，其中1家養豬場收受的植物性廢渣中混有肉製品，與其事業廢棄物清理計畫書核准內容不符，違反「廢棄物清理法」第31條第1項第1款規定，現場均依法告發。
-</p>
-<p>非洲豬瘟中央災害應變中心發布新聞稿指出，被查獲違規的3家養豬場，2家在台中的大肚區及大雅區，另1家位於彰化縣，且是累犯，後續由地方政府依法查處。
-</p>
-<p>環境部環境管理署代理署長林健三表示，依廢清法規定，彰化養豬場違規案可處新台幣6000元以上、300萬元以下罰鍰。
-</p>
-<p>農業部動植物防疫檢疫署副署長傅學理說，台中市2家違規的養豬場均為廚餘再利用檢核場，都因違反飼料管理法，各可罰50萬元；彰化縣違規的養豬場，去年4月曾因違規使用廚餘遭查獲，這次又被查到違反動物傳染病防治條例、飼料管理法，依法各可罰100萬元。
-</p>
-<p>應變中心強調，今天起，原已通過廚餘再利用檢核的養豬場，也不得再將廚餘運入場內，廚餘即使經過蒸煮，仍不得用於餵豬。元旦連假後，各地方政府將持續對原廚餘養豬場及飼養199頭以下的養豬場，辦理定期及不定期稽查，以防範非洲豬瘟傳播，守護台灣養豬產業。（編輯：吳素柔）1160101
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/ahel/202701010218.aspx"/>
-    <summary>全面禁止廚餘養豬新制今天上路，環境部攜手農業部及地方政府，針對57家高風險養豬場展開為期3天的聯合稽查，首日查獲3家違規，其中1家為累犯，都依法告發。</summary>
-    <category term="環境部"/>
-    <category term="農業部"/>
-    <category term="非洲豬瘟"/>
-    <category term="彰化縣"/>
-    <category term="非洲豬瘟中央災害應變中心"/>
-    <category term="台中市"/>
-    <published>2027-01-01T21:43:00+08:00</published>
-  </entry>
-  <entry>
     <id>https://www.cna.com.tw/news/aipl/202701010215.aspx</id>
     <title>比利時台僑元旦升旗　謝志偉感謝心繫台灣齊祝福</title>
     <updated>2027-01-01T13:16:00+00:00</updated>
@@ -276,7 +265,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aipl/202701010217.aspx</id>
     <title>李雅萍離任前受訪　談台灣防衛借鏡以色列經驗</title>
-    <updated>2027-01-01T21:42:00+08:00</updated>
+    <updated>2027-01-01T13:42:00+00:00</updated>
     <author>
       <name>楊昇儒</name>
     </author>
@@ -564,13 +553,13 @@
   <entry>
     <id>https://www.cna.com.tw/news/aopl/202701010208.aspx</id>
     <title>「粉紅戰士」女駭客打擊偷拍網站　7.5萬部影片換成自己坐馬桶</title>
-    <updated>2027-01-01T12:34:00+00:00</updated>
+    <updated>2027-01-01T15:29:01.117578+00:00</updated>
     <author>
       <name>林尚縈</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20270101%2F2000x1333_wmkn_8129814478179_0.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20270101%2F2000x1294_wmkn_2767174160358_0.jpg&q=75"/>
 </p>
-<p align="center"><em>化名魯特的女駭客宣布成功攻陷一個販售女性偷拍影像的網站，並將網站中所有影片換成自己身穿粉紅戰士服裝坐在馬桶上的影片，還打趣說「祝你們看得開心」。（示意圖／圖取自Unsplash圖庫）</em>
+<p align="center"><em>化名魯特的女駭客宣布成功攻陷一個販售女性偷拍影像的網站，並將網站中所有影片換成自己身穿粉紅戰士服裝坐在馬桶上的影片，還打趣說「祝你們看得開心」。（圖取自x.com/BackTwoTheRoot）</em>
 </p>
 <p>（中央社記者 林尚縈 柏林1日專電）以「粉紅戰士」裝扮聞名的女駭客魯特近日在德國漢堡舉行的駭客年會上宣布，成功攻陷一個販售女性偷拍影像的網站，將逾7萬5000部影片換成自己坐在馬桶上的畫面，引來網友叫好，稱讚她為「傳奇」、「守護者」。
 </p>
@@ -1056,37 +1045,6 @@
     <category term="中國國務院"/>
     <category term="中國全國人大常委會"/>
     <published>2027-01-01T13:04:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/acn/202701010110.aspx</id>
-    <title>川普簽署法案禁售中國汽車至2042年　中：將採取反制措施</title>
-    <updated>2027-01-01T12:52:06.292810+00:00</updated>
-    <author>
-      <name>呂佳蓉</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261203%2F720x480_wmkn_273344270817_0.jpg&q=75"/>
-</p>
-<p align="center"><em>中國上海港口新車整齊排列。（China Daily via 路透社）</em>
-</p>
-<p>（中央社記者 呂佳蓉 台北1日電）美國總統川普簽署「聯網車安全法案」，未來15年內禁止中國製車商進入美國市場。中國商務部今天表示，注意到有關情況，將採取反制措施，捍衛中企權益。
-</p>
-<p>美國白宮發言人表示，總統川普去年12月30日簽署「聯網車安全法案」（Connected Vehicle Security Act），未來15年內禁止中國製車商進入美國市場。
-</p>
-<p>「華爾街日報」（The Wall Street Journal）報導，這項法律被廣泛認為是數十年來最具影響力的汽車業立法，此舉形同讓美國成為抵禦中國新興品牌快速擴張的全球最後堡壘。這些品牌正迅速擴張至拉丁美洲、歐洲，不久後也將進軍加拿大。
-</p>
-<p>中國商務部發言人今天表示，注意到有關情況。此前中方已多次充分表達對該法案的嚴正立場。
-</p>
-<p>中國商務部發言人說，美方做法是典型的單邊主義、保護主義措施，嚴重違反世貿組織最惠國待遇、國民待遇等基本原則，性質極其惡劣。將堅決採取反制措施，堅定維護國家主權、安全、發展利益，切實保護中國企業的正當權益。中方將適時公布反制措施。（編輯：朱建陵）1160101
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/acn/202701010110.aspx"/>
-    <summary>美國總統川普簽署「聯網車安全法案」，未來15年內禁止中國製車商進入美國市場。中國商務部今天表示，注意到有關情況，將採取反制措施，捍衛中企權益。</summary>
-    <category term="保護主義"/>
-    <category term="中國汽車"/>
-    <category term="美國"/>
-    <category term="川普"/>
-    <category term="世貿組織"/>
-    <category term="中國商務部"/>
-    <published>2027-01-01T12:44:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/afe/202701010192.aspx</id>
@@ -1954,11 +1912,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/ait/202612310013.aspx</id>
     <title>微軟人工智慧主管預測：2027年恐發生嚴重AI失控事件</title>
-    <updated>2027-01-01T12:52:06.292810+00:00</updated>
+    <updated>2027-01-01T15:29:01.117578+00:00</updated>
     <author>
       <name>陳正健</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261231%2F1200x796_wmkn_339139969573_0.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261231/1200x796_wmkn_339139969573_0.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>微軟公司AI部門執行長蘇雷曼。（路透社）</em>
 </p>
@@ -1991,6 +1949,39 @@
     <category term="美中"/>
     <category term="微軟公司"/>
     <published>2026-12-31T05:32:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cna.com.tw/news/ahel/202701010218.aspx</id>
+    <title>禁廚餘養豬新制首日　聯合稽查揪3家違規</title>
+    <updated>2027-01-01T14:04:00+00:00</updated>
+    <author>
+      <name>汪淑芬</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20270101%2F901x1200_wmkn_0_C20270101000175.jpg&q=75"/>
+</p>
+<p align="center"><em>全面禁止廚餘養豬新制1日上路，環境部攜手農業部及地方政府，針對57家高風險養豬場展開為期3天的聯合稽查，首日發現3家違規。圖為稽查情形。（環境部提供）中央社記者汪淑芬傳真 116年1月1日</em>
+</p>
+<p>（中央社記者 汪淑芬 台北1日電）全面禁止廚餘養豬新制今天上路，環境部攜手農業部及地方政府，針對57家高風險養豬場展開為期3天的聯合稽查，首日查獲3家違規，其中1家為累犯，都依法告發。
+</p>
+<p>環境部發布新聞稿指出，今天聯合稽查共出動約80人次，稽查37家養豬場，查獲3家養豬場飼料槽內有廚餘，違反「飼料管理法」、「動物傳染病防治條例」規定；此外，其中1家養豬場收受的植物性廢渣中混有肉製品，與其事業廢棄物清理計畫書核准內容不符，違反「廢棄物清理法」第31條第1項第1款規定，現場均依法告發。
+</p>
+<p>非洲豬瘟中央災害應變中心發布新聞稿指出，被查獲違規的3家養豬場，2家在台中的大肚區及大雅區，另1家位於彰化縣，且是累犯，後續由地方政府依法查處。
+</p>
+<p>環境部環境管理署代理署長林健三表示，依廢清法規定，彰化養豬場違規案可處新台幣6000元以上、300萬元以下罰鍰。
+</p>
+<p>農業部動植物防疫檢疫署副署長傅學理說，台中市2家違規的養豬場均為廚餘再利用檢核場，都因違反飼料管理法，各可罰50萬元；彰化縣違規的養豬場，去年4月曾因違規使用廚餘遭查獲，這次又被查到違反動物傳染病防治條例、飼料管理法，依法各可罰100萬元。
+</p>
+<p>應變中心強調，今天起，原已通過廚餘再利用檢核的養豬場，也不得再將廚餘運入場內，廚餘即使經過蒸煮，仍不得用於餵豬。元旦連假後，各地方政府將持續對原廚餘養豬場及飼養199頭以下的養豬場，辦理定期及不定期稽查，以防範非洲豬瘟傳播，守護台灣養豬產業。（編輯：吳素柔）1160101
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/ahel/202701010218.aspx"/>
+    <summary>全面禁止廚餘養豬新制今天上路，環境部攜手農業部及地方政府，針對57家高風險養豬場展開為期3天的聯合稽查，首日查獲3家違規，其中1家為累犯，都依法告發。</summary>
+    <category term="環境部"/>
+    <category term="農業部"/>
+    <category term="非洲豬瘟"/>
+    <category term="彰化縣"/>
+    <category term="非洲豬瘟中央災害應變中心"/>
+    <category term="台中市"/>
+    <published>2027-01-01T21:43:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/ahel/202701010213.aspx</id>

@@ -814,11 +814,73 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 
 ---
+### 联合国驻黎巴嫩维和部队启动撤离程序 预计年底完成
+
+*2027-01-01 23:27｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/342e2b0832457462b1deed8750b2f2f62cd646edf14055801be417e5822f737d?w=800&ssl=1&quality=75"></div><p align="center"><em>联合国驻黎巴嫩临时部队星期五（1月1日）宣布，已启动分阶段撤离黎巴嫩南部的程序，预计今年底完成撤离。2026年12月，联合国维和人员在黎巴嫩南部舍巴镇站岗。 （路透社）</em></p>
+
+联合国驻黎巴嫩临时部队星期五（1月1日）宣布，已启动分阶段撤离黎巴嫩南部的程序，预计今年底完成撤离。
+
+法新社报道，这支维和部队自1978年起部署在黎巴嫩南部，在以色列与黎巴嫩之间发挥缓冲作用。尽管维和任务授权已于去年底届满，但为避免仓促撤军引发新的安全风险，联合国已授权部队继续执行部分任务，直至2027年底。
+
+联合国驻黎巴嫩临时部队在社媒发文说，部队将安全有序地分阶段缩减规模，并按照联合国程序撤走或移交人员、装备及设施。
+
+部队正与黎巴嫩当局，尤其是黎巴嫩武装部队密切合作，协助黎政府扩大和巩固对境内地区的管控。
+
+撤离期间，维和部队将继续执行四项任务，包括协助黎巴嫩陆军排雷、支援黎巴嫩海军、向联合国安全理事会提供信息，以及维持黎以两国军方之间的联系在内，确保双方军事调动的安全。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bae92ea97e5d3d1935cbe055fba800c4721e85173e3442b41f20e3fdcf9619a6?w=800&ssl=1&quality=75"></div><p align="center"><em>联合国：以军空袭和疏散令 黎巴嫩70万人流离失所</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/af0605a2924e03a7157bfb004ab44ade71ce9878dcb92f1eaf3b025fc5685fe1?w=800&ssl=1&quality=75"></div><p align="center"><em>以色列空袭致大量黎巴嫩平民伤亡 联合国予以强烈谴责</em></p>
+
+随着人员及资源逐步减少，维和部队也将在能力范围内继续协助保护平民，并确保由民间机构主导的人道主义援助行动安全开展。
+
+联合国驻黎巴嫩临时部队目前约有7500名人员，自成立以来共有72个国家曾派员参与维和任务。
+
+以色列和美国此前要求这支维和部队撤离黎巴嫩，但法国积极争取将部分任务延长至2027年底，并于去年12月获得联合国安理会批准。
+
+標籤：联合国、黎巴嫩、撤离
+
+
+---
+### 瑞士酒吧大火一周年 调查仍未取得重大突破
+
+*2027-01-01 23:09｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ca2b994a7488b0c9ae4620ab2fc89627964270e52c6407487ecf253004baa067?w=800&ssl=1&quality=75"></div><p align="center"><em>瑞士西部滑雪胜地克莱恩蒙塔纳发生致命元旦火灾满一周年，民众于元旦当天在已关闭的星座酒吧外的临时纪念处献花，悼念遇难者。 （法新社）</em></p>
+
+瑞士滑雪胜地克莱恩蒙塔纳酒吧大火造成41人死亡 ，事隔一年，刑事调查仍未取得重大突破。瑞士联邦主席卡西斯承诺，遇难者家属和幸存者有权知道真相，并获得公道。
+
+法新社报道，瑞士星期五（1月1日）在克莱恩蒙塔纳附近的格罗讷村举行官方悼念仪式，约500人出席，包括幸存者、遇难者家属、救援人员、当地居民及多国外交官。
+
+卡西斯在仪式上说：“悲剧发生一年后，我们对你们的责任不应仅限于缅怀和表达慰问。”
+
+“你们有权知道当晚发生了什么、悲剧为何发生，以及谁应承担责任。你们有权知道真相，也有权获得公道。”
+
+去年元旦，克莱恩蒙塔纳的星座酒吧发生大火，造成41人死亡、115人受伤，死伤者大多是青少年和年轻人。约半数遇难者为外国公民，主要来自法国和意大利。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/673a3dafca211c2b21389905edbbe1d1d63cfc015387ce3fb6517a4a227f3e7e?w=800&ssl=1&quality=75"></div><p align="center"><em>瑞士制裁朝鲜儿童营 金与正扬言重新审视双边关系</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e0707d5dfd0b2c23cfa83c9691fe7e99b5b2d28ff4d9f328ed66df95a35ee62b?w=800&ssl=1&quality=75"></div><p align="center"><em>美国拟提高对瑞士商品关税 经济学家：冲击有限</em></p>
+
+检方认为，有人将插有烟花棒的香槟酒瓶举得太靠近酒吧地下室的天花板，导致隔音泡沫材料起火。
+
+调查主要围绕经营酒吧的法国籍莫雷蒂夫妇，以及地方当局是否存在疏忽展开。目前，包括莫雷蒂夫妇和克莱恩蒙塔纳镇长费罗在内的17人受到刑事调查，涉嫌过失致死、过失伤人及过失引发火灾。
+
+尽管司法当局已举行数次听证会，但在厘清事故责任方面仍未取得重大突破。
+
+卡西斯说，他理解每天承受悲剧后果的人们，会觉得司法程序进展缓慢。他强调，司法机关必须独立、严谨和勤勉地开展工作，但当局不应等到司法程序结束后，才向受害者及家属提供援助。
+
+標籤：瑞士、火灾、调查、酒吧
+
+
+---
 ### Anthropic接连披露隐私事件 将全面审查数据收集机制
 
 *2027-01-01 22:46｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2a386db53872a9b9268cf8a70cdcd811e019ee4f7f8aeb36263f239d885641d3%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>人工智能公司Anthropic星期四（12月31日）宣布，将审查其数据收集机制及与第三方服务供应商的合作关系。公司也将停止收集不必要的数据，增派人手并加大基础设施投入，以防止类似事件重演。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2a386db53872a9b9268cf8a70cdcd811e019ee4f7f8aeb36263f239d885641d3?w=800&ssl=1&quality=75"></div><p align="center"><em>人工智能公司Anthropic星期四（12月31日）宣布，将审查其数据收集机制及与第三方服务供应商的合作关系。公司也将停止收集不必要的数据，增派人手并加大基础设施投入，以防止类似事件重演。 （路透社）</em></p>
 
 美国人工智能（AI）公司 Anthropic 过去一周接连披露两起涉及用户隐私的事件，公司星期四宣布将审查其数据收集机制及与第三方服务供应商的合作关系。
 
@@ -830,9 +892,9 @@ Anthropic同天另发公告说，公司无意间将旗下人工智能服务Claud
 
 此外，对于曾授权Claude手机应用获取设备定位信息的用户，Sift在少数情况下可能也收集了他们的定位数据，涉及2025年9月至2026年7月间发布的应用版本。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa74ae07512acb850b0a09f86b0c53e56fcfa26176f9a8d7eb4e4d93ab0df7a87&q=75"></div><p align="center"><em>Anthropic推出Claude 5.6 加强安全防护</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a74ae07512acb850b0a09f86b0c53e56fcfa26176f9a8d7eb4e4d93ab0df7a87?w=800&ssl=1&quality=75"></div><p align="center"><em>Anthropic推出Claude 5.6 加强安全防护</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F966d07ca3a05897bb1d4f5cb12f5186ebec1ca24319f3126a107b31db8e83e3a&q=75"></div><p align="center"><em>马斯克：与Anthropic化解模型使用争议</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/966d07ca3a05897bb1d4f5cb12f5186ebec1ca24319f3126a107b31db8e83e3a?w=800&ssl=1&quality=75"></div><p align="center"><em>马斯克：与Anthropic化解模型使用争议</em></p>
 
 Anthropic说：“我们正在为所有用户修复这一问题，Sift也正与我们合作，尽快从其系统中删除相关数据。”
 
@@ -846,7 +908,7 @@ Anthropic说：“我们正在为所有用户修复这一问题，Sift也正与�
 
 *2027-01-01 21:58｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5841258292d11b9cf2337bac7c8e759e4e6c4a3d7b0877e3fd8f460f8314fa50%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>以色列外长拉皮德说，建设印中欧经济走廊，有望为以色列经济释放出巨大机遇。图为以色列主要城市特拉维夫。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5841258292d11b9cf2337bac7c8e759e4e6c4a3d7b0877e3fd8f460f8314fa50?w=800&ssl=1&quality=75"></div><p align="center"><em>以色列外长拉皮德说，建设印中欧经济走廊，有望为以色列经济释放出巨大机遇。图为以色列主要城市特拉维夫。 （路透社档案照片）</em></p>
 
 （特拉维夫路透电） 以色列 宣布计划推进长期搁置的印中欧经济走廊方案，将欧洲、中东与南亚之间的航运通道连接起来，扩大以色列的经济机遇。
 
@@ -858,9 +920,9 @@ Anthropic说：“我们正在为所有用户修复这一问题，Sift也正与�
 
 随着以色列新内阁上台，这项计划终于得以重启。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa3b96364cd22ad6c74c3db85bab392e7a56eb9a636feb2d4e77728fdff54ea49&q=75"></div><p align="center"><em>以色列新政府上台 欧盟代表：双方有机会改善关系</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a3b96364cd22ad6c74c3db85bab392e7a56eb9a636feb2d4e77728fdff54ea49?w=800&ssl=1&quality=75"></div><p align="center"><em>以色列新政府上台 欧盟代表：双方有机会改善关系</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F90b067c02da6b7abc8f98f7f03dfa859460b270cfd5176385ca8f717c405e361&q=75"></div><p align="center"><em>欧洲12国拟制裁与以色列约旦河西岸定居点的贸易</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/90b067c02da6b7abc8f98f7f03dfa859460b270cfd5176385ca8f717c405e361?w=800&ssl=1&quality=75"></div><p align="center"><em>欧洲12国拟制裁与以色列约旦河西岸定居点的贸易</em></p>
 
 以色列内阁定于来临星期天（1月3日）投票表决，成立一个部长级委员会，负责制定以色列融入印中欧经济走廊的全面工作方案。
 
@@ -880,7 +942,7 @@ Anthropic说：“我们正在为所有用户修复这一问题，Sift也正与�
 
 *2027-01-01 21:53｜符祝慧*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0e806207b1bd3eda6021f5d6d2f700836b9eaf079d4e7b8484de735754c12ac7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>日中经济协会、经团联及日本商工会议所三大经济团体，计划2027年3月下旬向北京派代表团，推动日中双方商业交流与互动。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0e806207b1bd3eda6021f5d6d2f700836b9eaf079d4e7b8484de735754c12ac7?w=800&ssl=1&quality=75"></div><p align="center"><em>日中经济协会、经团联及日本商工会议所三大经济团体，计划2027年3月下旬向北京派代表团，推动日中双方商业交流与互动。 （路透社）</em></p>
 
 以日本经济团体联合会（经团联）为首的三大经济团体新年伊始释放信号，计划2027年3月下旬向北京派代表团。此举被视为日本经济界无法“空等”政治管道，拟借2027年迎来中日邦交正常化55周年之际，以经贸的“民间”渠道扭转局势。
 
@@ -892,9 +954,9 @@ Anthropic说：“我们正在为所有用户修复这一问题，Sift也正与�
 
 2026年12月，关西地区的商界代表团曾与中国国务院副总理何立峰会面，并就促进稀土出口顺畅等问题提出诉求。日本经济三团体计划的3月访华，目的是继续开展经济对话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd6aae5c32a3ff1cc8a8cdaed2f7d9ecada0a7a49addd439080faf941493550fb&q=75"></div><p align="center"><em>连续四天进入钓鱼岛海域 中国海警警告驱离日本渔船</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d6aae5c32a3ff1cc8a8cdaed2f7d9ecada0a7a49addd439080faf941493550fb?w=800&ssl=1&quality=75"></div><p align="center"><em>连续四天进入钓鱼岛海域 中国海警警告驱离日本渔船</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F188d7e9c8634ab2863af284cbb9fa1607b243048a2aa7def950bd00c289783fc&q=75"></div><p align="center"><em>日本修订安保三文件 中国军事专家称谋求先发制人打击能力</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/188d7e9c8634ab2863af284cbb9fa1607b243048a2aa7def950bd00c289783fc?w=800&ssl=1&quality=75"></div><p align="center"><em>日本修订安保三文件 中国军事专家称谋求先发制人打击能力</em></p>
 
 关西经济界此前的访华被指是迈出重要一步。适逢2027年是中日邦交正常化55周年，日本三大经济团体希望借此契机，更积极地推动双方商业交流与互动。
 
@@ -922,7 +984,7 @@ Anthropic说：“我们正在为所有用户修复这一问题，Sift也正与�
 
 *2027-01-01 21:38｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4d4051fc5ccbe94100273dba56bd98fc86499090ba4532205e5484682ccaeb7f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>在加沙地带中部代尔拜拉赫的一家医院，一名巴勒斯坦男子于元旦（1月1日）当天悲伤送别在以军袭击中丧生的亲人。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4d4051fc5ccbe94100273dba56bd98fc86499090ba4532205e5484682ccaeb7f?w=800&ssl=1&quality=75"></div><p align="center"><em>在加沙地带中部代尔拜拉赫的一家医院，一名巴勒斯坦男子于元旦（1月1日）当天悲伤送别在以军袭击中丧生的亲人。 （法新社）</em></p>
 
 以色列军方元旦对加沙地带发动多起袭击，造成至少18人死亡，包括两名儿童。这是以色列新任总理艾森科特三周前上台以来，加沙单日死亡人数最多的一天。
 
@@ -934,9 +996,9 @@ Anthropic说：“我们正在为所有用户修复这一问题，Sift也正与�
 
 得知兄弟和侄儿遇难的哈利利哀伤地说：“我们失去了一个小男孩。他究竟做错了什么，要遭受这样的命运？”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6488e3c68b5717bfc96cc3c6d673e60b1bebf33484866523c71eb6429c21dad2&q=75"></div><p align="center"><em>土耳其数万人元旦集会 声援加沙吁结束暴力</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6488e3c68b5717bfc96cc3c6d673e60b1bebf33484866523c71eb6429c21dad2?w=800&ssl=1&quality=75"></div><p align="center"><em>土耳其数万人元旦集会 声援加沙吁结束暴力</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5b0fe2a600c0d475fa6ce230767a4350a5ce653cb53f5d094e2b928319f0c349&q=75"></div><p align="center"><em>加沙卫生部称战争死亡人数达7万5000人</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5b0fe2a600c0d475fa6ce230767a4350a5ce653cb53f5d094e2b928319f0c349?w=800&ssl=1&quality=75"></div><p align="center"><em>加沙卫生部称战争死亡人数达7万5000人</em></p>
 
 另一名遇难者家属说：“人们都在庆祝2027年的到来，我们却在鲜血中迎接新年。”
 
@@ -952,7 +1014,7 @@ Anthropic说：“我们正在为所有用户修复这一问题，Sift也正与�
 
 *2027-01-01 21:00｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F00ab0da23bd9a41c888206c24438064a87458f51d63bb5a4f5773b28f279d183%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>英国是欧洲首个禁止向2009年1月1日或之后出生的人出售香烟和烟草制品的国家。马尔地夫是首个实施基于年龄的禁烟令的国家。 （示意图/路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/00ab0da23bd9a41c888206c24438064a87458f51d63bb5a4f5773b28f279d183?w=800&ssl=1&quality=75"></div><p align="center"><em>英国是欧洲首个禁止向2009年1月1日或之后出生的人出售香烟和烟草制品的国家。马尔地夫是首个实施基于年龄的禁烟令的国家。 （示意图/路透社）</em></p>
 
 （伦敦法新电） 英国 旨在打造“无烟一代”的新法案正式生效。从星期五（1月1日）起，凡在2009年1月1日及之后出生者，都将无法在英国合法购买烟草。
 
@@ -964,9 +1026,9 @@ Anthropic说：“我们正在为所有用户修复这一问题，Sift也正与�
 
 由于英国合法烟草价格高昂，许多烟民转而购买走私烟、假烟，或自行卷烟。英国每年有7万5000人死于吸烟相关疾病，多数烟民从青少年时期就开始吸烟。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe4b8d71c136ea51064eb4c8f76ded97cc9485d15deb50c573e33c007287226d3&q=75"></div><p align="center"><em>欧盟同意大幅提高烟草税 电子烟及尼古丁袋首次纳税</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e4b8d71c136ea51064eb4c8f76ded97cc9485d15deb50c573e33c007287226d3?w=800&ssl=1&quality=75"></div><p align="center"><em>欧盟同意大幅提高烟草税 电子烟及尼古丁袋首次纳税</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff8bb903913f1e69919a921ccaa054b14dbddd77983a29e47fae52c94979b75af&q=75"></div><p align="center"><em>西班牙拟禁止在户外公共场所吸烟</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f8bb903913f1e69919a921ccaa054b14dbddd77983a29e47fae52c94979b75af?w=800&ssl=1&quality=75"></div><p align="center"><em>西班牙拟禁止在户外公共场所吸烟</em></p>
 
 英国国家统计局（ONS）的数据显示，2025年，英国约有490万名成年烟民，占成年人口近10%。
 
@@ -986,7 +1048,7 @@ Anthropic说：“我们正在为所有用户修复这一问题，Sift也正与�
 
 *2027-01-01 20:47｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F493569350174d6975ab21254f1db1c63475ee7d59ca2637c3f2ab0c5a5dec666%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美军空袭哈瓦那后，古巴武装部队加强戒备，以应对美国进一步施压。在首都哈瓦那革命广场，就有士兵和装甲车驻守。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/493569350174d6975ab21254f1db1c63475ee7d59ca2637c3f2ab0c5a5dec666?w=800&ssl=1&quality=75"></div><p align="center"><em>美军空袭哈瓦那后，古巴武装部队加强戒备，以应对美国进一步施压。在首都哈瓦那革命广场，就有士兵和装甲车驻守。 （法新社）</em></p>
 
 （华盛顿/哈瓦那综合电）美国总统 特朗普 称，曾接获以色列情报，指古巴无人机可能瞄准他位于佛罗里达州的海湖庄园。不过， 美国情报机构尚未发现证据 ，支持特朗普有关古巴正研发可攻击美国本土导弹的说法，令美军空袭古巴的理据再受质疑。
 
@@ -1024,7 +1086,7 @@ Anthropic说：“我们正在为所有用户修复这一问题，Sift也正与�
 
 *2027-01-01 20:42｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F03aa4fbae641af3d02d051df8a29d7411f6e986a62a9f85113e51d62f0d7f9d9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国近年来对古巴实施石油封锁，促使更多古巴民众使用太阳能。图为2026年12月10日，哈瓦那某街区两栋建筑房顶的太阳能板。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/03aa4fbae641af3d02d051df8a29d7411f6e986a62a9f85113e51d62f0d7f9d9?w=800&ssl=1&quality=75"></div><p align="center"><em>美国近年来对古巴实施石油封锁，促使更多古巴民众使用太阳能。图为2026年12月10日，哈瓦那某街区两栋建筑房顶的太阳能板。 （法新社）</em></p>
 
 （阿灵顿讯） 美伊冲突 持续影响霍尔木兹海峡航运之际，美国对古巴的袭击暴露了又一关键航道墨西哥湾的脆弱性，进一步放大航运风险。
 
@@ -1036,9 +1098,9 @@ Anthropic说：“我们正在为所有用户修复这一问题，Sift也正与�
 
 伊朗战争持续近一年来，供应商绕过处于冲突核心的霍尔木兹海峡，选择新航线。这虽然大幅拉低燃料价格，但上述风险仍然存在。如今美国打击古巴，则令人关注美国能源出口航道的潜在脆弱性。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9eb98fce0c7e5579cdbc69482507644793ae3a6585948ee3036bef2ef7698304&q=75"></div><p align="center"><em>美国施压古巴结束共产党统治 古巴总统誓言绝不屈服</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9eb98fce0c7e5579cdbc69482507644793ae3a6585948ee3036bef2ef7698304?w=800&ssl=1&quality=75"></div><p align="center"><em>美国施压古巴结束共产党统治 古巴总统誓言绝不屈服</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a1cc1260bbe9d256fd11881f6aee48478e12bd0baad6204ea3b37566caba384&q=75"></div><p align="center"><em>伊朗否认向古巴提供军事援助 驳斥美国空袭理由</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8a1cc1260bbe9d256fd11881f6aee48478e12bd0baad6204ea3b37566caba384?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗否认向古巴提供军事援助 驳斥美国空袭理由</em></p>
 
 诺伊说：“霍尔木兹海峡的经历已经证明，即便只是对重要航道构成轻微威胁，也可能在全球范围造成经济损失。”
 
@@ -1066,7 +1128,7 @@ Anthropic说：“我们正在为所有用户修复这一问题，Sift也正与�
 
 *2027-01-01 20:37｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f3ea8df06fe17ad0203336540be2c5815610cbb1c6a614a27a976f237089483%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>土耳其民众星期五（1月1日）手持土耳其和巴勒斯坦国旗，在伊斯坦布尔的加拉塔大桥参加集会，声援饱受加沙战事之苦的巴勒斯坦人民。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6f3ea8df06fe17ad0203336540be2c5815610cbb1c6a614a27a976f237089483?w=800&ssl=1&quality=75"></div><p align="center"><em>土耳其民众星期五（1月1日）手持土耳其和巴勒斯坦国旗，在伊斯坦布尔的加拉塔大桥参加集会，声援饱受加沙战事之苦的巴勒斯坦人民。 （法新社）</em></p>
 
 土耳其 数以万计的民众元旦清晨在伊斯坦布尔举行一年一度的声援加沙集会，呼吁结束加沙地带的暴力冲突。
 
@@ -1078,9 +1140,9 @@ Anthropic说：“我们正在为所有用户修复这一问题，Sift也正与�
 
 示威者高喊“世界保持沉默，加沙正在消亡”及“从河流到海洋，巴勒斯坦将获得自由”等口号。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F146444796cbe2ebe9091efc2f79a9c90effc235ca05b4d5260f669c02b629c67&q=75"></div><p align="center"><em>路面结冰打滑 土耳其巴士坠谷致23人死亡</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/146444796cbe2ebe9091efc2f79a9c90effc235ca05b4d5260f669c02b629c67?w=800&ssl=1&quality=75"></div><p align="center"><em>路面结冰打滑 土耳其巴士坠谷致23人死亡</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8075f875e83d6a8b2741489109cf8eba2127b438b1d2f22230e061d85df346f7&q=75"></div><p align="center"><em>土耳其弃用俄制防空系统 促美国解除制裁交付F-35战机</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8075f875e83d6a8b2741489109cf8eba2127b438b1d2f22230e061d85df346f7?w=800&ssl=1&quality=75"></div><p align="center"><em>土耳其弃用俄制防空系统 促美国解除制裁交付F-35战机</em></p>
 
 与主办方关系密切的土耳其总统埃尔多安幼子比拉尔，以及四名政府部长也出席集会。
 
@@ -1091,84 +1153,6 @@ Anthropic说：“我们正在为所有用户修复这一问题，Sift也正与�
 根据加沙卫生部门的数据，迄今已有超过7万5000名巴勒斯坦人在加沙战事中丧生，其中逾1800人是在停火协议宣布后遇难的。联合国认为加沙卫生部门的数据可信。
 
 標籤：土耳其、集会、冲突、暴力
-
-
----
-### 特朗普称暂无“迫在眉睫”打击伊朗计划 伊外长警告已备战
-
-*2027-01-01 19:31｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fba89f916c37eb35e3c3fd1430e18e8a9015a0c79a79d130170196ecd8c6c3544%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普星期四（12月31日）拒绝透露对伊朗的后续行动计划。 （法新社）</em></p>
-
-（华盛顿综合电）美国总统 特朗普 星期四（12月31日）晚称，伊朗“确实不守规矩”，但目前没有“迫在眉睫”的对伊打击计划。
-
-特朗普在佛州海湖庄园参加新年聚会前，对记者说：“如果我准备采取行动，我是不会提前告诉你们的……目前没有什么迫在眉睫的行动，但伊朗的行为确实不规矩。”
-
-当问及是否能在不派地面部队的情况下结束战争，特朗普说，他还没有作出任何承诺，拒绝透露后续行动计划。
-
-此前美媒报道称，特朗普星期三与国安团队在海湖庄园商讨对伊发动新一轮空袭；国际油价隔天应声上涨超过5%。
-
-伊朗外长阿拉格齐星期四警告美国， 伊朗已在备战，而且有着充分的准备。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcbd58f3fefdaa536e7e678ed66e0e3c15c9cedecae2c8a86f7e658839e45fe0c&q=75"></div><p align="center"><em>消息：特朗普去年听取以方简报 称伊朗向古巴提供可袭美无人机</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6fed97d73e123a359b8b8ed01977ae82290c9851a2a07b5d9bbb89c979b61a62&q=75"></div><p align="center"><em>伊朗官媒再发视频 模拟刺杀特朗普</em></p>
-
-针对达成协议结束战争的可能性，阿拉格齐说，他并未看到美方有任何诚意，并指特朗普考虑发动新一轮打击的报道是在破坏外交努力。
-
-伊朗也在展开外交行动，计划在星期天与卡塔尔、土耳其、沙特阿拉伯、埃及和巴基斯坦举行地区会谈。
-
-卡塔尔埃米尔塔米姆星期四与特朗普通话，寻求为地区局势降温。埃米尔办公室会后说，两名领导人讨论缓解紧张局势、遏制地区冲突及确保海上航行自由等相关努力。
-
-在以色列，因为担心美伊重燃战火，大特拉维夫地区拉马特甘、赫兹利亚和里雄莱锡安这三座城市，星期四向公众开放防空避难设施。
-
-以色列防长利伯曼同日称，以方已做好相关准备，但以方民防指导方针尚未改变。以媒报道，以总理艾森科特星期四晚召开了安全内阁会议。
-
-美国有线电视新闻网（CNN）报道，特朗普正在权衡是否再对伊朗发动袭击，选项之一是尚未受袭的镐山疑涉核设施。美方希望恢复打击，既可以削弱伊朗袭船能力，也可以借此施压伊朗谈判。
-
-但分析指出，特朗普面临民主党即将掌控国会，可以展开军事打击的时间已经不多了。
-
-国际危机组织的伊朗问题资深分析员阿齐兹说，尽管美军封锁已切断伊朗石油收入，让伊朗民生承压，但尚未引发预期中的大规模抗议。
-
-阿齐兹认为，美国策略的根本问题在于，伊方只有在认为自己处于强势谈判地位时，才更倾向于进行外交接触。
-
-“讽刺的是，在经历近11个月的战斗后，华盛顿仍在考虑使用此前已未能迫使伊朗作出让步的同一手段。与此同时，德黑兰在军事上已更愿意冒险。”
-
-伊朗近日加大袭击商船的力度。 由美国海军主导的联合海上信息中心发表安全报告指出，12月至少有22艘船只在霍尔木兹海峡遇袭。与此同时，途经这条重要国际航道的商船数量，较2025年同期大幅下降。
-
-標籤：美伊冲突、美国、伊朗、特朗普
-
-
----
-### 美国再度动武威胁未消 伊朗下周主办区域外长会议
-
-*2027-01-01 19:07｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc013814b37db95f0702b211d8f7f930762dd9a4e8823576abd947131f1c7e27f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-美国可能对伊朗发动新一轮军事打击之际，伊朗宣布下周主办区域六国外长会议。巴基斯坦、土耳其、埃及、沙特阿拉伯及卡塔尔的外长预计将前往德黑兰出席会议。 （路透社）
-
-在美国可能对伊朗发动新一轮军事打击之际，伊朗宣布下周主办区域六国外长会议，推动区域内部对话，共商安全威胁及挑战。
-
-伊朗官方通讯社星期五（1月1日）引述伊朗外交部发言人巴加埃说，伊朗一直积极推动区域国家增进互信及扩大合作，并将主办六国外长会议。
-
-巴基斯坦、土耳其、埃及、沙特阿拉伯及卡塔尔的外长预计将前往德黑兰出席会议。其中，卡塔尔和巴基斯坦一直参与斡旋伊朗战事。会议的具体日期尚未公布。
-
-美国总统特朗普星期四（12月31日）晚指责伊朗“行为不当”，但暗示美国暂时不会对伊朗发动新一轮袭击。美国多家媒体此前报道，特朗普正考虑再次对伊朗实施军事打击。
-
-针对美国可能再次发动袭击的报道，伊朗外交部长阿拉格齐星期四警告，伊朗已做好应战准备。
-
-伊朗否认向古巴提供军事援助 驳斥美国空袭理由
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a1cc1260bbe9d256fd11881f6aee48478e12bd0baad6204ea3b37566caba384&q=75"></div>
-
-伊朗警告美国若再发动袭击 将危及整个中东地区
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F99f3586ecd355698ce697cb83be5959b9dc8687746aea050d1e149af5acbcf4a&q=75"></div>
-
-他强调，美国若再次发动军事打击，威胁的不仅是伊朗，还有整个区域，也将破坏当前旨在通过对话结束战争的外交努力。
-
-標籤：伊朗、美国、巴基斯坦、沙特阿拉伯、卡塔尔、外交部
 
 
 ---
@@ -1385,6 +1369,8 @@ FSM Global研究及投资组合管理部研究分析员潘哲川也认为，投�
 陈达德指出，2027年AI叙事将从基础设施支出转向变现能力、盈利与资本回报率，投资者可拓展至医疗保健、工业自动化、网络安全、国防、印度内需与拉丁美洲部分市场，以及新加坡股息股。
 
 他指出，在2026年，标普500指数的大部分回报来自“其余490只股票”，因此建议投资者应仔细审视所持基金的底层资产，了解实际风险敞口。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5bafa4f6017e7c05d25aa12177d805a7d984af2a81e768ebd9cd6f2c8da84484?w=800&ssl=1&quality=75"></div>
 
 潘哲川建议比对各基金前10大持股以发现重叠度，并留意近期AI回档时组合亏损是否超出承受范围，同时可关注2027年盈利有望反弹的医疗保健股。
 
@@ -2574,7 +2560,7 @@ Plaud发言人星期五（1月1日）向《联合早报》证实发生上述网�
 
 
 ---
-### 涉在药物影响下开货车撞死妇女 56岁男子面控不获保释
+### 涉服药后驾驶撞死妇女 男货车司机面控不获保释
 
 *2027-01-01 14:40｜姚进顺*
 
@@ -3270,11 +3256,89 @@ Plaud发言人星期五（1月1日）向《联合早报》证实发生上述网�
 
 
 ---
+### 特朗普称暂无“迫在眉睫”打击伊朗计划 伊外长警告已备战
+
+*2027-01-01 19:31｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fba89f916c37eb35e3c3fd1430e18e8a9015a0c79a79d130170196ecd8c6c3544%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普星期四（12月31日）拒绝透露对伊朗的后续行动计划。 （法新社）</em></p>
+
+（华盛顿综合电）美国总统 特朗普 星期四（12月31日）晚称，伊朗“确实不守规矩”，但目前没有“迫在眉睫”的对伊打击计划。
+
+特朗普在佛州海湖庄园参加新年聚会前，对记者说：“如果我准备采取行动，我是不会提前告诉你们的……目前没有什么迫在眉睫的行动，但伊朗的行为确实不规矩。”
+
+当问及是否能在不派地面部队的情况下结束战争，特朗普说，他还没有作出任何承诺，拒绝透露后续行动计划。
+
+此前美媒报道称，特朗普星期三与国安团队在海湖庄园商讨对伊发动新一轮空袭；国际油价隔天应声上涨超过5%。
+
+伊朗外长阿拉格齐星期四警告美国， 伊朗已在备战，而且有着充分的准备。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cbd58f3fefdaa536e7e678ed66e0e3c15c9cedecae2c8a86f7e658839e45fe0c?w=800&ssl=1&quality=75"></div><p align="center"><em>消息：特朗普去年听取以方简报 称伊朗向古巴提供可袭美无人机</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6fed97d73e123a359b8b8ed01977ae82290c9851a2a07b5d9bbb89c979b61a62&q=75"></div><p align="center"><em>伊朗官媒再发视频 模拟刺杀特朗普</em></p>
+
+针对达成协议结束战争的可能性，阿拉格齐说，他并未看到美方有任何诚意，并指特朗普考虑发动新一轮打击的报道是在破坏外交努力。
+
+伊朗也在展开外交行动，计划在星期天与卡塔尔、土耳其、沙特阿拉伯、埃及和巴基斯坦举行地区会谈。
+
+卡塔尔埃米尔塔米姆星期四与特朗普通话，寻求为地区局势降温。埃米尔办公室会后说，两名领导人讨论缓解紧张局势、遏制地区冲突及确保海上航行自由等相关努力。
+
+在以色列，因为担心美伊重燃战火，大特拉维夫地区拉马特甘、赫兹利亚和里雄莱锡安这三座城市，星期四向公众开放防空避难设施。
+
+以色列防长利伯曼同日称，以方已做好相关准备，但以方民防指导方针尚未改变。以媒报道，以总理艾森科特星期四晚召开了安全内阁会议。
+
+美国有线电视新闻网（CNN）报道，特朗普正在权衡是否再对伊朗发动袭击，选项之一是尚未受袭的镐山疑涉核设施。美方希望恢复打击，既可以削弱伊朗袭船能力，也可以借此施压伊朗谈判。
+
+但分析指出，特朗普面临民主党即将掌控国会，可以展开军事打击的时间已经不多了。
+
+国际危机组织的伊朗问题资深分析员阿齐兹说，尽管美军封锁已切断伊朗石油收入，让伊朗民生承压，但尚未引发预期中的大规模抗议。
+
+阿齐兹认为，美国策略的根本问题在于，伊方只有在认为自己处于强势谈判地位时，才更倾向于进行外交接触。
+
+“讽刺的是，在经历近11个月的战斗后，华盛顿仍在考虑使用此前已未能迫使伊朗作出让步的同一手段。与此同时，德黑兰在军事上已更愿意冒险。”
+
+伊朗近日加大袭击商船的力度。 由美国海军主导的联合海上信息中心发表安全报告指出，12月至少有22艘船只在霍尔木兹海峡遇袭。与此同时，途经这条重要国际航道的商船数量，较2025年同期大幅下降。
+
+標籤：美伊冲突、美国、伊朗、特朗普
+
+
+---
+### 美国再度动武威胁未消 伊朗下周主办区域外长会议
+
+*2027-01-01 19:07｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc013814b37db95f0702b211d8f7f930762dd9a4e8823576abd947131f1c7e27f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+
+美国可能对伊朗发动新一轮军事打击之际，伊朗宣布下周主办区域六国外长会议。巴基斯坦、土耳其、埃及、沙特阿拉伯及卡塔尔的外长预计将前往德黑兰出席会议。 （路透社）
+
+在美国可能对伊朗发动新一轮军事打击之际，伊朗宣布下周主办区域六国外长会议，推动区域内部对话，共商安全威胁及挑战。
+
+伊朗官方通讯社星期五（1月1日）引述伊朗外交部发言人巴加埃说，伊朗一直积极推动区域国家增进互信及扩大合作，并将主办六国外长会议。
+
+巴基斯坦、土耳其、埃及、沙特阿拉伯及卡塔尔的外长预计将前往德黑兰出席会议。其中，卡塔尔和巴基斯坦一直参与斡旋伊朗战事。会议的具体日期尚未公布。
+
+美国总统特朗普星期四（12月31日）晚指责伊朗“行为不当”，但暗示美国暂时不会对伊朗发动新一轮袭击。美国多家媒体此前报道，特朗普正考虑再次对伊朗实施军事打击。
+
+针对美国可能再次发动袭击的报道，伊朗外交部长阿拉格齐星期四警告，伊朗已做好应战准备。
+
+伊朗否认向古巴提供军事援助 驳斥美国空袭理由
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8a1cc1260bbe9d256fd11881f6aee48478e12bd0baad6204ea3b37566caba384?w=800&ssl=1&quality=75"></div>
+
+伊朗警告美国若再发动袭击 将危及整个中东地区
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F99f3586ecd355698ce697cb83be5959b9dc8687746aea050d1e149af5acbcf4a&q=75"></div>
+
+他强调，美国若再次发动军事打击，威胁的不仅是伊朗，还有整个区域，也将破坏当前旨在通过对话结束战争的外交努力。
+
+標籤：伊朗、美国、巴基斯坦、沙特阿拉伯、卡塔尔、外交部
+
+
+---
 ### 伊朗否认向古巴提供军事援助 驳斥美国空袭理由
 
 *2027-01-01 18:30｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4d7e7bfa55e5b49cd87da63400fad3bddc76242a9e588e0ee9d76a6a1afdf74b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>伊朗坚决否认向古巴提供军事援助，驳斥美国有关伊朗向古巴提供无人机及派遣军事顾问的说法。2026年12月19日，一名女子手持伊朗国旗，站在伊朗首都德黑兰的街头。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4d7e7bfa55e5b49cd87da63400fad3bddc76242a9e588e0ee9d76a6a1afdf74b?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗坚决否认向古巴提供军事援助，驳斥美国有关伊朗向古巴提供无人机及派遣军事顾问的说法。2026年12月19日，一名女子手持伊朗国旗，站在伊朗首都德黑兰的街头。 （路透社）</em></p>
 
 伊朗坚决否认向古巴提供军事援助，驳斥美国有关伊朗向古巴提供无人机及派遣军事顾问的说法。美国此前援引相关指控，为空袭古巴辩护。
 
@@ -3286,9 +3350,9 @@ Plaud发言人星期五（1月1日）向《联合早报》证实发生上述网�
 
 白宫也发表声明，援引相关报道，指伊朗可能提供攻击型无人机及派遣军事顾问，协助古巴发展无人机作战能力，引发美方担忧。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd2c6ea44879cacc815f7d43aa3adc3cb61b77d33a26b4ac36b550a6bdb9e05ba&q=75"></div><p align="center"><em>伊朗战事未了 美两党议员已警告勿对古巴开战</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d2c6ea44879cacc815f7d43aa3adc3cb61b77d33a26b4ac36b550a6bdb9e05ba?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗战事未了 美两党议员已警告勿对古巴开战</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcbd58f3fefdaa536e7e678ed66e0e3c15c9cedecae2c8a86f7e658839e45fe0c&q=75"></div><p align="center"><em>消息：特朗普去年听取以方简报 称伊朗向古巴提供可袭美无人机</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cbd58f3fefdaa536e7e678ed66e0e3c15c9cedecae2c8a86f7e658839e45fe0c?w=800&ssl=1&quality=75"></div><p align="center"><em>消息：特朗普去年听取以方简报 称伊朗向古巴提供可袭美无人机</em></p>
 
 巴加埃断然否认伊朗参与其中，但强调任何国家都无权阻止或剥夺另一个国家获取自卫手段的权利。他也说，只要伊朗认为合适，就会与任何有意愿的国家开展防务合作。
 
@@ -3304,7 +3368,7 @@ Plaud发言人星期五（1月1日）向《联合早报》证实发生上述网�
 
 *2027-01-01 18:09｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9f927ac416f42b2e715faeea77b04cff0e1018b380c6ef3e340955401c8d22b0%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>韩国去年6月地方选举因选票短缺引发争议，当局随后对中央选举管理委员会展开调查，据悉业务遍及全球的韩国主要选举设备供应商Miru Systems也卷入调查。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9f927ac416f42b2e715faeea77b04cff0e1018b380c6ef3e340955401c8d22b0?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国去年6月地方选举因选票短缺引发争议，当局随后对中央选举管理委员会展开调查，据悉业务遍及全球的韩国主要选举设备供应商Miru Systems也卷入调查。 （法新社）</em></p>
 
 韩国去年6月地方选举因选票短缺引发争议 ，当局随后对中央选举管理委员会展开调查。媒体调查发现，业务遍及全球的韩国主要选举设备供应商Miru Systems也卷入调查，涉嫌行贿及违反采购合约。
 
@@ -3316,9 +3380,9 @@ Miru尚未面对任何刑事指控，也未回应媒体有关调查的询问。
 
 法新社通过比对检方披露的信息及大量采购合约，确认Miru是涉事企业，并发现这家公司在2013年至2026年间，从选举委员会获得总值至少4240万美元的免招标合约。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9a324517c34b2b630046ca6a4331dbda9ae16e33bb0c9d006d298a3d57c33523&q=75"></div><p align="center"><em>执政党横扫韩国地方选举 最大在野党守住首尔留复苏希望</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9a324517c34b2b630046ca6a4331dbda9ae16e33bb0c9d006d298a3d57c33523?w=800&ssl=1&quality=75"></div><p align="center"><em>执政党横扫韩国地方选举 最大在野党守住首尔留复苏希望</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffb30c0c8ca654efa58425be6cb6538a7a25c5abd7afaffb4c38dec2c77e00867&q=75"></div><p align="center"><em>吴世勋连任首尔市长 创五度当选纪录</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fb30c0c8ca654efa58425be6cb6538a7a25c5abd7afaffb4c38dec2c77e00867?w=800&ssl=1&quality=75"></div><p align="center"><em>吴世勋连任首尔市长 创五度当选纪录</em></p>
 
 根据韩国法律，这类绕过竞争性招标程序的合约，一般仅适用于紧急或特殊情况。
 
@@ -3338,7 +3402,7 @@ Miru近年来积极拓展海外业务，在多个新兴民主国家取得高额�
 
 *2027-01-01 18:02｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff8532288e733d06fc78f3509329ce95334ffe0f8c53a4d11cf4fdbe9ea967572%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月30日，行人走过美国佛罗里达州基韦斯特市悬挂古巴国旗的圣卡洛斯文化中心。这个距离古巴仅145公里的旅游胜地，并未因美军空袭古巴而明显受到影响。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f8532288e733d06fc78f3509329ce95334ffe0f8c53a4d11cf4fdbe9ea967572?w=800&ssl=1&quality=75"></div><p align="center"><em>12月30日，行人走过美国佛罗里达州基韦斯特市悬挂古巴国旗的圣卡洛斯文化中心。这个距离古巴仅145公里的旅游胜地，并未因美军空袭古巴而明显受到影响。 （法新社）</em></p>
 
 （华盛顿综合电）美国总统 特朗普 下令联邦机构重启冷战时期的反共法令，调查与古巴共产主义政权有关联的个人及组织。此举引发外界担忧，认为 白宫 可能借机打压国内左翼异议人士，进一步压缩言论自由空间。
 
@@ -3350,9 +3414,9 @@ Miru近年来积极拓展海外业务，在多个新兴民主国家取得高额�
 
 备忘录并未点名具体调查对象。但美国媒体此前披露，政府正考虑援引该法令，以回应左翼政治组织“美国民主社会主义者”谴责美军空袭古巴的声明。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F60541f868a8d5f13a4bee4e0e4dfc461df6636989a3a8e7827e329c2b2a4ccc8&q=75"></div><p align="center"><em>古巴总统：无人机从未对美国构成威胁</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/60541f868a8d5f13a4bee4e0e4dfc461df6636989a3a8e7827e329c2b2a4ccc8?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴总统：无人机从未对美国构成威胁</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9eb98fce0c7e5579cdbc69482507644793ae3a6585948ee3036bef2ef7698304&q=75"></div><p align="center"><em>美国施压古巴结束共产党统治 古巴总统誓言绝不屈服</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9eb98fce0c7e5579cdbc69482507644793ae3a6585948ee3036bef2ef7698304?w=800&ssl=1&quality=75"></div><p align="center"><em>美国施压古巴结束共产党统治 古巴总统誓言绝不屈服</em></p>
 
 这个组织不仅呼吁民众发起和平抗议，还将古巴视为有别于美国资本主义、帝国主义与新殖民主义的另一种发展模式。
 
@@ -3372,7 +3436,7 @@ Miru近年来积极拓展海外业务，在多个新兴民主国家取得高额�
 
 *2027-01-01 17:37｜姜贵瑛*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3b0c9f1b06ea33c0e9c935ca66dcd5a765fa7872540a8c55eb00cec0f201e138%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>朝鲜官方朝中社星期五（1月1日）发布的照片显示，朝鲜领导人金正恩（中）于星期三（12月30日）视察一处重要军需工厂。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3b0c9f1b06ea33c0e9c935ca66dcd5a765fa7872540a8c55eb00cec0f201e138?w=800&ssl=1&quality=75"></div><p align="center"><em>朝鲜官方朝中社星期五（1月1日）发布的照片显示，朝鲜领导人金正恩（中）于星期三（12月30日）视察一处重要军需工厂。 （法新社）</em></p>
 
 朝鲜新年伊始便公开领导人金正恩 视察重要军需工厂和造船厂 的消息，宣称已在弹道导弹拦截技术上取得重大突破。专家分析，平壤此举意在展示自主国防技术及武器量产能力，并向美国释放威慑信号，表明朝鲜具备抵御空袭的能力，不同于古巴。
 
@@ -3384,13 +3448,13 @@ Miru近年来积极拓展海外业务，在多个新兴民主国家取得高额�
 
 韩国统一研究院高级研究员洪珉分析，朝鲜详细公开导弹生产流程，意在凸显其已建立能够大规模生产防空导弹的现代化体系。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F30d655471f54353bef07ec13da777d8424cf46f8c346f3869cdb9d9ab1247f31&q=75"></div><p align="center"><em>金正恩：明年要更加重视同中国的关系</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/30d655471f54353bef07ec13da777d8424cf46f8c346f3869cdb9d9ab1247f31?w=800&ssl=1&quality=75"></div><p align="center"><em>金正恩：明年要更加重视同中国的关系</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7cd8a7e614cbb06e3bb969f4bc0ba9ceae211dcf639960cfaed1f9d2993bd57f&q=75"></div><p align="center"><em>金正恩对美释放对话信号 扩大核武实战部署增强谈判筹码</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7cd8a7e614cbb06e3bb969f4bc0ba9ceae211dcf639960cfaed1f9d2993bd57f?w=800&ssl=1&quality=75"></div><p align="center"><em>金正恩对美释放对话信号 扩大核武实战部署增强谈判筹码</em></p>
 
 他指出，平壤此举也可能是向美国传递威慑信号，即朝鲜不同于古巴，具备一定的防空拦截能力，美军若对朝鲜发动空袭，将面临更大阻力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F29c6be9659282b3cd565bebe4b7c9ec38be73128ebe4e66bae2afdba6096bb2d&q=75"></div><p align="center"><em>朝鲜官方朝中社星期五（1月1日）发布的照片显示，朝鲜领导人金正恩（前排中间）星期三（12月30日）也到南浦造船厂视察。（路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/29c6be9659282b3cd565bebe4b7c9ec38be73128ebe4e66bae2afdba6096bb2d?w=800&ssl=1&quality=75"></div><p align="center"><em>朝鲜官方朝中社星期五（1月1日）发布的照片显示，朝鲜领导人金正恩（前排中间）星期三（12月30日）也到南浦造船厂视察。（路透社）</em></p>
 
 金正恩还批评敌对势力惯于将朝鲜的国防技术进步归因于外部支持。这番言论被视为回应外界有关朝鲜通过向俄罗斯派兵换取先进武器技术的猜测。他警告，低估朝鲜军事实力可能导致重大误判。
 
@@ -3398,7 +3462,7 @@ Miru近年来积极拓展海外业务，在多个新兴民主国家取得高额�
 
 另据朝鲜《劳动新闻》报道 ，金正恩星期四（12月31日）携夫人李雪主和女儿金珠爱出席平壤五一体育场举行的新年庆祝演出。他在致辞中将过去一年的国家建设成果归功于民众，强调内部团结。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F255463db43bdc401827b1cceae8ade0de2fc2d08d63c47e8e6537605e4031829&q=75"></div><p align="center"><em>朝鲜领导人金正恩星期四（12月31日）携夫人李雪主（左一）和女儿金珠爱（左二）出席平壤五一体育场举行的新年庆祝演出。（路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/255463db43bdc401827b1cceae8ade0de2fc2d08d63c47e8e6537605e4031829?w=800&ssl=1&quality=75"></div><p align="center"><em>朝鲜领导人金正恩星期四（12月31日）携夫人李雪主（左一）和女儿金珠爱（左二）出席平壤五一体育场举行的新年庆祝演出。（路透社）</em></p>
 
 身穿与父亲同款皮衣的金珠爱坐在父母之间，演出结束后还随金正恩登台慰问演员，向民众致以新年问候。
 
@@ -3422,7 +3486,7 @@ Miru近年来积极拓展海外业务，在多个新兴民主国家取得高额�
 
 *2027-01-01 16:46｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0e505d19e386f3c32d627a0b0c010e7a63b696c3105b68b4b22178f7a3e323be%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>乌克兰军方星期四（12月31日）发布的照片显示，俄乌48小时新年停火期间，乌克兰军人出现在扎波罗热州前线城镇奥里希夫附近的一条道路上。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0e505d19e386f3c32d627a0b0c010e7a63b696c3105b68b4b22178f7a3e323be?w=800&ssl=1&quality=75"></div><p align="center"><em>乌克兰军方星期四（12月31日）发布的照片显示，俄乌48小时新年停火期间，乌克兰军人出现在扎波罗热州前线城镇奥里希夫附近的一条道路上。 （法新社）</em></p>
 
 俄乌双方互指对方违反 新年停火协议。 乌克兰军方称，自新年停火协议生效以来，俄罗斯军队发动的袭击已造成六名平民死亡、15人受伤。
 
@@ -3434,9 +3498,9 @@ Miru近年来积极拓展海外业务，在多个新兴民主国家取得高额�
 
 迄今为止，俄乌双方在美国斡旋下举行谈判所取得的实质成果，仅限于冬季节庆期间的三次短暂停火，以及俄乌战争爆发以来最大规模的战俘交换行动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1d486c74cf86845530db7dbc6b2e5f7f8ff07718aaab408b7b1298e8488342be&q=35"></div><p align="center"><em>俄乌战争以来首次 俄巡航导弹疑似入侵芬兰领空遭击落</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1d486c74cf86845530db7dbc6b2e5f7f8ff07718aaab408b7b1298e8488342be?w=800&ssl=1&quality=60"></div><p align="center"><em>俄乌战争以来首次 俄巡航导弹疑似入侵芬兰领空遭击落</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6a20e669e596aa5f195aee63039182efcca1bd34eecba2cd57c5345f5b9d9d30&q=75"></div><p align="center"><em>俄乌完成战俘交换 俄指乌方违反新年停火协议</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6a20e669e596aa5f195aee63039182efcca1bd34eecba2cd57c5345f5b9d9d30?w=800&ssl=1&quality=75"></div><p align="center"><em>俄乌完成战俘交换 俄指乌方违反新年停火协议</em></p>
 
 俄军在12月23日至25日的圣诞节停火协议生效前，以及新年停火协议生效前，均对乌克兰能源基础设施发动大规模袭击，导致乌克兰各地大范围停电，供水和供暖服务也受到影响。
 
@@ -3450,7 +3514,7 @@ Miru近年来积极拓展海外业务，在多个新兴民主国家取得高额�
 
 *2027-01-01 16:02｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffcc303cd19ef4634b86561628952d5199c15900d3261f632098fc90b6a1c9c2f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>朝鲜在平壤五一体育场举行大型新年庆祝活动，最高领导人金正恩（右）与妻女出席活动，女儿金珠爱（左）坐在观礼席中央位置，备受外界关注。 （朝中社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fcc303cd19ef4634b86561628952d5199c15900d3261f632098fc90b6a1c9c2f?w=800&ssl=1&quality=75"></div><p align="center"><em>朝鲜在平壤五一体育场举行大型新年庆祝活动，最高领导人金正恩（右）与妻女出席活动，女儿金珠爱（左）坐在观礼席中央位置，备受外界关注。 （朝中社）</em></p>
 
 朝鲜 在平壤五一体育场举行大型新年庆祝活动，最高领导人 金正恩 与妻女出席活动，女儿金珠爱亮相观礼席中央，备受外界关注。
 
@@ -3462,9 +3526,9 @@ Miru近年来积极拓展海外业务，在多个新兴民主国家取得高额�
 
 朝鲜领导人金正恩去年公开露面172次，创12年来新高，其中逾三成活动与军事有关。他的女儿金珠爱去年陪同父亲出席39场公开活动，次数也创下历年新高。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F41a6c930aafddd23888ea309f0047238f10f7895ddf43fa10ff5a3e2550f0e2d&q=75"></div><p align="center"><em>韩情报院：金正恩女儿金珠爱有一名弟妹 接班人地位更明确</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/41a6c930aafddd23888ea309f0047238f10f7895ddf43fa10ff5a3e2550f0e2d?w=800&ssl=1&quality=75"></div><p align="center"><em>韩情报院：金正恩女儿金珠爱有一名弟妹 接班人地位更明确</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F721aeacaadfe504956395af3f457f1c59b41990a7e92a1e2dc1110c56c001bfd&q=75"></div><p align="center"><em>朝鲜滑雪度假村开业 金正恩赞劳动党革命建设成就</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/721aeacaadfe504956395af3f457f1c59b41990a7e92a1e2dc1110c56c001bfd?w=800&ssl=1&quality=75"></div><p align="center"><em>朝鲜滑雪度假村开业 金正恩赞劳动党革命建设成就</em></p>
 
 韩联社根据朝鲜官方媒体报道的金正恩公开行程进行统计分析，发现随着金正恩本周视察一家重要军工厂，他2026年全年公开露面的次数达到172次。
 
@@ -3508,9 +3572,9 @@ Miru近年来积极拓展海外业务，在多个新兴民主国家取得高额�
 
 在日本东北部福岛县(Fukushima）的泉崎村（Izumizaki)，清晨5时刚过接报的一起火灾，烧毁了一栋两层木结构住宅。大火约两个半小时后被扑灭，废墟中发现两具遗体。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1d55477815d838d027fa1f8fa56d5ab0001d897d5f02556c02040b91bfd0a4f5&q=75"></div><p align="center"><em>访日游客创新高 日本旅游业陷严重人手荒</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1d55477815d838d027fa1f8fa56d5ab0001d897d5f02556c02040b91bfd0a4f5?w=800&ssl=1&quality=75"></div><p align="center"><em>访日游客创新高 日本旅游业陷严重人手荒</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F57d710626ecef86930027c1b3b7d2729bc00c60de3711f8a81a8185f5514943c&q=75"></div><p align="center"><em>物价高涨 出游消费高 日本人七成“宅家过年”</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/57d710626ecef86930027c1b3b7d2729bc00c60de3711f8a81a8185f5514943c?w=800&ssl=1&quality=75"></div><p align="center"><em>物价高涨 出游消费高 日本人七成“宅家过年”</em></p>
 
 警方说，一名91岁男子安全逃生，但他80多岁的妻子和60多岁的女儿仍无法取得联系。警方正在核实两具遗体的身份。
 
@@ -3524,7 +3588,7 @@ Miru近年来积极拓展海外业务，在多个新兴民主国家取得高额�
 
 *2027-01-01 14:19｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F744e3a393da847864b52aa8bf3c137cc0b77588d8f244237985d339cf192b03f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>印度克什米尔地区正遭遇半个多世纪以来最严重的冬季风暴。一个村落上周日遭遇雪崩，拯救队连日冒着大风雪搜救，至今仍有至少26人受困。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/744e3a393da847864b52aa8bf3c137cc0b77588d8f244237985d339cf192b03f?w=800&ssl=1&quality=75"></div><p align="center"><em>印度克什米尔地区正遭遇半个多世纪以来最严重的冬季风暴。一个村落上周日遭遇雪崩，拯救队连日冒着大风雪搜救，至今仍有至少26人受困。 （路透社）</em></p>
 
 印度政府星期五透露，在印度控制的克什米尔地区一个村庄在上周日（2026年12月27日）遭遇雪崩，紧急救援队连夜作业，已找到55具遗体。
 
@@ -3536,9 +3600,9 @@ Miru近年来积极拓展海外业务，在多个新兴民主国家取得高额�
 
 印度空军官员星期五说，已从高风险地区疏散81人，另有15名伤者送医。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe6623b7196eab9c9e1519640be6fcb81189570ec92e26d4eaeef9552d39098e6&q=75"></div><p align="center"><em>应对AI网络威胁 印度央行促银行模拟黑客攻击</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e6623b7196eab9c9e1519640be6fcb81189570ec92e26d4eaeef9552d39098e6?w=800&ssl=1&quality=75"></div><p align="center"><em>应对AI网络威胁 印度央行促银行模拟黑客攻击</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F65a7bf5408d51dd7c1501826c54c4509a13b6841b359174cbfd549a76ad6be6e&q=75"></div><p align="center"><em>印控克什米尔地区发生雪崩致65人死亡</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/65a7bf5408d51dd7c1501826c54c4509a13b6841b359174cbfd549a76ad6be6e?w=800&ssl=1&quality=75"></div><p align="center"><em>印控克什米尔地区发生雪崩致65人死亡</em></p>
 
 印度国防部说，空军、陆军和当地救援人员已部署至现场，“正在昼夜不停开展救援和清雪作业”。
 
@@ -3556,7 +3620,7 @@ Miru近年来积极拓展海外业务，在多个新兴民主国家取得高额�
 
 *2027-01-01 13:57｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbc0eea88887fb1cd3f8bb13ab73f2a665539617ccf0bfeff9758a9bf3599c631%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国环保署署长泽尔丁将兼任驻联合国代理大使。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bc0eea88887fb1cd3f8bb13ab73f2a665539617ccf0bfeff9758a9bf3599c631?w=800&ssl=1&quality=75"></div><p align="center"><em>美国环保署署长泽尔丁将兼任驻联合国代理大使。 （法新社）</em></p>
 
 美国总统特朗普委任环境保护署署长泽尔丁（Lee Zeldin）出任美国驻联合国代理大使，并继续兼任原有职位。
 
@@ -3568,70 +3632,10 @@ Miru近年来积极拓展海外业务，在多个新兴民主国家取得高额�
 
 据熟悉相关过程的联合国专家和外交官称，华盛顿的声音此前时而缺席，时而令其他安理会成员感到困惑；如今，要在各方之间找到折中人选，美国的立场至关重要。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa61e73b4d1f98c2146fb2fc7c7234437bde30c4aaaad89904ff4ade042039356&q=75"></div><p align="center"><em>美驻联合国大使暗示美国或循委内瑞拉模式干预古巴</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a61e73b4d1f98c2146fb2fc7c7234437bde30c4aaaad89904ff4ade042039356?w=800&ssl=1&quality=75"></div><p align="center"><em>美驻联合国大使暗示美国或循委内瑞拉模式干预古巴</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F92df5b4395070e513fc02babc21663d64f79ca11262bc587265b29fbc69fe33d&q=75"></div><p align="center"><em>特朗普指伊万卡或任美常驻联合国代表 本人否认</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/92df5b4395070e513fc02babc21663d64f79ca11262bc587265b29fbc69fe33d?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普指伊万卡或任美常驻联合国代表 本人否认</em></p>
 
 未来两个月，联合国的运作将由看守秘书长波拉德（Catherine Pollard）主掌。她长期在联合国任职，是预算和管理专家，曾协助联合国应对美国一系列预算削减，以及退出数十个联合国机构所带来的冲击。
 
 標籤：联合国
-
-
----
-### 特朗普：伊朗胡作非为 但美近期不会出手打击
-
-*2027-01-01 13:11｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F263ba9246162a5b3182e712b005e81808f496ace78c3f5e53595a1f127097dd3%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-特朗普周四在海湖庄园举办须付费入场的跨年派对，据报门票收入可能为他赚进270万美元（约352万新元）。 （路透社）
-
-美国总统特朗普称，伊朗一直在“胡作非为”，但美国近期不会再次发动袭击。
-
-他星期四（2026年12月31日）抵达佛罗里达州海湖庄园参加跨年派对时对记者说：“我不会告诉你们我打算这么做。”
-
-当被问及有关伊朗霍尔木兹海峡附近在当天早前发生爆炸的报道时，特朗普表示不知情。
-
-他说：“他们在胡作非为”，但随后又重申“近期不会有行动”。
-
-在特朗普表态前数小时，一名美国官员回应法新社，在全球迎接新年之际，美国并未在12月31日夜间对伊朗发动袭击。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcc3be398e879c2000e234b145be1b1be1eb9013565bcd1a563ab2c9af13ef884&q=75"></div><p align="center"><em>美媒：特朗普与高层密商重新打击伊朗</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0c86bfb6e6bf4d1207ccd16feee15bab1f8d3365c5dbd458ee82f4bd9fc6dd40&q=75"></div><p align="center"><em>特朗普：卡斯特罗家族成员应该会离开古巴</em></p>
-
-《纽约时报》、Axios和《华尔街日报》此前报道，特朗普正考虑对伊朗发动新一轮大规模空袭，并于12月30日在海湖庄园召集国家安全团队开会讨论伊朗问题。
-
-另据《纽约邮报》报道，特朗普在海湖庄园度过新年周末并举办需付费入场的派对，仅门票收入就可能为他带来270万美元（约352万新元）。
-
-標籤：美伊冲突、特朗普
-
-
----
-### 纽森为加州死刑重犯减刑请求 遭州最高法院驳回
-
-*2027-01-01 13:08｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F18ec9540bda0fdea99c554d730ab4e60d946d10f28d3e38fe482ab6b43013cb1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国加利福尼亚州州长纽森要为该州所有死刑重犯减刑的请求，被加州最高法院驳回。纽森将于1月4日结束州长任期。美国舆论普遍预测他过后将投入总统选战。 （路透社）</em></p>
-
-美国加利福尼亚州州长纽森要为该州所有死刑重犯减刑的请求，被加州最高法院驳回。
-
-法新社星期五（2027年1月1日）报道，加州最高法院首席大法官格雷罗（Patricia Guerrero）已致函纽森，驳回了后者的请求。
-
-纽森是在2026年11月宣称，将把加州所有死刑判决减为终身监禁，这使死刑问题再度成为美国舆论焦点。美国是少数仍保留死刑的富裕国家之一。纽森则指出，死刑与美国人口最多的这个州的价值观“不相容”。
-
-不过，纽森的请求只获得加州高院三名法官的支持，比所需的四票少一票。
-
-信函称，最高法院通常有七名大法官，但目前一个席位空缺，另有一名大法官回避此案。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf44a5f4ed417c27ea653a244747d300c6bdfffc07776bae8d60e08146163e7e&q=75"></div><p align="center"><em>特朗普签署航空安全法案 强制客机配备防撞监测系统</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faafeb60b76cb6064a9d7beb33132ec2f382d3a2944fbbd6b99fe6705705d8098&q=75"></div><p align="center"><em>社媒巨头阻挠失败 美国加州防儿童沉迷法将生效</em></p>
-
-首席大法官格雷罗写道：“对于请求中所列的二度被判重罪者，按加州宪法所要求，本院不接受州长减刑的建议。”
-
-根据加州宪法，州长可对此前无重罪定罪记录的死囚单方面减刑；但宽赦多次定罪记录者须经最高法院批准。《纽约时报》报道称，高院的裁决将影响加州死囚名单上547名囚犯中的约七成，但纽森仍可对其余囚犯减刑。
-
-纽森将于1月4日结束州长任期。美国舆论普遍预测他过后将投入总统选战。
-
-標籤：死刑、加利福尼亚州、美国总统选举

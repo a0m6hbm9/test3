@@ -1510,7 +1510,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F24%2F624-7-53-37.png&q=55"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2027%2F01%2F01%2Fpotal-ha-noi-cong-truong-mo-rong-quoc-lo-1a-thi-cong-3-ca-dip-cuoi-nam-92500741-16-28-44.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2027/01/01/potal-ha-noi-cong-truong-mo-rong-quoc-lo-1a-thi-cong-3-ca-dip-cuoi-nam-92500741-16-28-44.png?w=800&ssl=1&quality=1"></div>
 
 標籤：安江省：集中资源推进服务APEC 2027的项目
 

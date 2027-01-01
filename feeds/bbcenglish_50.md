@@ -54,19 +54,19 @@ Villagers say they were left to search for survivors on their own as mobile netw
 
 
 ---
+### Teen dies after car carrying seven people crashes
+
+*2027-01-01 12:26*
+
+Police make five arrests in connection with the crash in the early hours of New Year's Day.
+
+
+---
 ### Poker player, pilot and part-time wrestler among new Traitors contestants
 
 *2027-01-01 02:07*
 
 The 23 contestants also include a political assistant, an A&E nurse, a bus driver, a farmer and a primary school teacher.
-
-
----
-### Two arrested after man dies in Slough triple stabbing
-
-*2027-01-01 06:39*
-
-Another man is in hospital in a serious condition, while a woman suffered injuries to an arm, police say.
 
 
 ---
@@ -78,11 +78,11 @@ His bandmates paid tribute, saying "there are no words to express the depth of o
 
 
 ---
-### Teen dies after car carrying seven people crashes
+### Two arrested after man dies in Slough triple stabbing
 
-*2027-01-01 12:26*
+*2027-01-01 06:39*
 
-Police make five arrests in connection with the crash in the early hours of New Year's Day.
+Another man is in hospital in a serious condition, while a woman suffered injuries to an arm, police say.
 
 
 ---

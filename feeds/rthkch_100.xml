@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2027-01-01T22:37:00+08:00</updated>
+  <updated>2027-01-01T22:58:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,10 +11,26 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883713-20270101.htm</id>
+    <title>瑞士瓦萊州酒吧大火一周年　當地有悼念儀式</title>
+    <updated>2027-01-01T22:58:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883713_1_20270101225810.jpg&q=75"/>
+</p>
+<p>在發生火警的星座酒吧外，有民眾到場獻花。（路透社）
+</p>
+<p>瑞士瓦萊州去年元旦日發生滑雪勝地酒吧大火，造成41人喪生、過百人受傷，大火發生一周年，當地有悼念儀式。 在發生火警的星座酒吧外，有民眾到場獻花，現場亦展示遇難者的照片。酒吧所在的克朗蒙大拿鎮，鎮上的教堂在元旦日凌晨1時27分、即一年前火警發生的一刻，響起鐘聲。 瑞士新任聯邦主席卡西斯出席紀念儀式，他向大火倖存者及遇難者家屬表示，不會遺忘他們，說他們有權知道真相及獲得正義。 至於當局的火警調查工作仍在進行，十多名相關人士受查，包括酒吧東主。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883713-20270101.htm"/>
+    <summary>瑞士瓦萊州去年元旦日發生滑雪勝地酒吧大火，造成41人喪生、過百人受傷，大火發生一周年，當地有悼念儀式。 在發生火警的星座酒吧外，有民眾到場獻花，現場亦展示遇難者的照片。酒吧所在的克朗蒙大拿鎮，鎮上的教堂在元旦日凌晨1時27分、即一年前火警發...</summary>
+    <published>2027-01-01T22:58:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883712-20270101.htm</id>
     <title>兩名中國籍遊客在尼泊爾乘船墮湖　一人死亡另一人獲救</title>
-    <updated>2027-01-01T22:37:00+08:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883712_1_20270101223722.jpg&q=75"/>
+    <updated>2027-01-01T15:28:12.516934+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883712_2_20270101232746.jpg&q=75"/>
+</p>
+<p>事發在旅遊城市博克拉的費瓦湖。（法新社資料圖片）
 </p>
 <p>中國駐尼泊爾大使館表示，兩名中國籍遊客在旅遊城市博克拉乘船時墮湖，一人死亡、另一人獲救。 尼泊爾警方表示，兩名中國遊客當地1月1日凌晨，在費瓦湖乘船時意外墮湖，當局隨即展開搜救，將兩人救起。 其中28歲的中國籍男遊客獲救時失去意識，送院後證實不治，他同行的24歲中國籍女遊客獲救。 當地警方表示，事故原因仍在調查。
 </p>]]></content>
@@ -1361,16 +1377,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883581-20261231.htm"/>
     <summary>美國上星期新申領失業援助人數18.8萬人，低於市場預期的19萬人，按星期增加6千人。4星期平均值約18.6萬人，增加1750人。 截至12月19日，持續申領失業援助人數163.7萬人，少過預期，按星期減少1000人。 編輯：羅煒皓</summary>
     <published>2026-12-31T22:42:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883587-20261231.htm</id>
-    <title>香港警察招募App有帳戶遭未經授權登入　涉約540個帳戶</title>
-    <updated>2026-12-31T14:27:00+00:00</updated>
-    <content type="html"><![CDATA[
-<p>警務處昨日下午發現「香港警察招募App」有帳戶遭未經授權登入，已即時展開調查及採取相應的跟進措施。 初步調查顯示，是次事故涉及約540個帳戶。警方正逐一聯絡有關帳戶的用家，以核實帳戶的個人資料是否真實，並提醒他們提高警覺，慎防任何可疑電話或訊息。 為審慎起見，警方昨日已即時暫停「香港警察招募App」運作，目前未發現有其他系統受到影響。有意投考警隊的人士仍可透過公務員事務局互聯網站遞交申請。現有遴選程序亦會如常進行。 網絡安全及科技罪案調查科正就事件展開全面調查，包括追查事件起因及持續檢視系統的保安措施。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883587-20261231.htm"/>
-    <summary>警務處昨日下午發現「香港警察招募App」有帳戶遭未經授權登入，已即時展開調查及採取相應的跟進措施。 初步調查顯示，是次事故涉及約540個帳戶。警方正逐一聯絡有關帳戶的用家，以核實帳戶的個人資料是否真實，並提醒他們提高警覺，慎防任何可疑電話或...</summary>
-    <published>2026-12-31T22:27:00+08:00</published>
   </entry>
 </feed>

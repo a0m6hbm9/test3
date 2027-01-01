@@ -1,3 +1,45 @@
+### 中国发布《人工智能法》草案 域外管辖与AI安全成焦点
+
+*2027-01-01 15:17｜娜塔莎*
+
+据美联社报道，中国周五（1月1日）公布《中华人民共和国人工智能法（草案）》全文，并向社会公开征求意见。草案一方面要求人工智能开发者防范“自主逃逸”“操纵人类”等失控风险，确保AI始终处于人类控制之下；另一方面也提出支持基础模型、开源人工智能和相关产业发展。
+
+发表时间： 01/01/2027 - 16:17
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6bb567f0-05f6-11f2-89bb-b345180e84f4/w:1024/p:16x9/AP26321624149737.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片——2026年6月25日，在北京举行的中国国际供应链促进博览会上，一名男子在人工智能展位旁浏览手机。</em></p>
+
+资料图片——2026年6月25日，在北京举行的中国国际供应链促进博览会上，一名男子在人工智能展位旁浏览手机。 AP Photo/Andy Wong - Andy Wong
+
+这部中国首部人工智能综合性法律草案此前已于2026年12月28日提请全国人大常委会首次审议，后续仍需经过多轮审议和修改后才能正式成为法律。
+
+根据草案，人工智能开发者和提供者须履行安全义务，包括开展风险监测、记录系统安全日志、保护个人信息、建立可追溯机制，并加强生成式人工智能内容管理。
+
+草案禁止利用人工智能生成危害国家安全、宣扬恐怖主义、传播虚假信息以及侵犯他人合法权益等内容，并要求对AI生成内容依法进行标识。
+
+针对更高风险应用，草案要求企业采取措施防范“自主逃逸”“操纵人类”等人工智能失控风险，以及生物、化学、放射性和核领域扩散风险、高度自主网络攻击等“人工智能极端风险”。
+
+草案同时规定法律责任。未履行安全保障义务并造成严重后果的企业和相关责任人可能面临罚款；情节特别严重的，监管部门可责令删除数据、暂停业务、关闭网站或应用程序，并可要求关闭或销毁人工智能系统，吊销相关许可证或营业执照。
+
+在加强监管的同时，草案也强调推动人工智能产业发展，提出支持基础研究、算力基础设施、高质量数据集建设，并鼓励基础模型、行业模型、智能体和新一代智能终端发展。
+
+针对具有跨行业、基础性作用的“关键人工智能”，草案提出建立专门监管机制，要求相关提供者建立人类监督和干预机制，并在系统上线或重大升级前完成安全测试和影响评估。
+
+草案还对开源人工智能作出专门规定。根据第74条，开发者依据许可协议免费向公众开放AI模型或组件，并公开说明其功能及安全风险的，对于他人使用相关模型或组件造成的损害，可以免于承担侵权责任，但开发者存在故意或者重大过失的除外。
+
+布鲁金斯学会（Brookings Institution）研究员陈凯欣（Kyle Chan）表示，中国试图在强化人工智能安全监管的同时继续推动开源AI发展，并为符合条件的开源模型开发者提供有限责任豁免。
+
+草案扩大了法律适用范围。境外组织和个人向中国境内提供人工智能服务，同样适用本法；对于在境外开发、提供或使用人工智能，但危害中国国家安全、社会公共利益或损害境内组织、个人合法权益的，也将依法追究法律责任。
+
+新加坡管理大学教授高树超（Henry Gao）认为，这部法律可能成为2027年最具影响力的中国立法之一，其影响未必局限于中国。他指出，草案明确提出对部分境外AI活动行使管辖权，显示中国正建立具有域外适用特点的人工智能监管框架。
+
+高树超表示，虽然中国未必能够对所有境外企业或个人直接执法，但许多国际AI企业在中国拥有客户、合作伙伴或商业利益，因此可能需要调整产品设计和运营模式，例如针对中国市场推出不同版本的模型，或采用不同的内容审核规则。
+
+美联社指出，美国和中国正围绕先进人工智能模型展开竞争。随着中国不断缩小与美国在AI领域的差距，美国科技界近年来也持续呼吁加强人工智能监管，并警告先进AI未来可能脱离人类控制。
+
+標籤：中国、人工智能
+
+
+---
 ### 特朗普提升加拿大汽车关税至35% 美车企反受影响，中、韩、欧渔人得利
 
 *2027-01-01 14:26｜更新：2027-01-01 14:28｜加拿大特约记者 温晓平*
@@ -6,7 +48,7 @@
 
 发表时间： 01/01/2027 - 15:26 更改时间： 01/01/2027 - 15:28
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1659a6bc-0359-11f2-8bb1-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP26350685492834.jpg&q=75"></div><p align="center"><em>Le Premier ministre canadien, Mark Carney, lors d'une conférence de presse à Ottawa, le 16 décembre 2026.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1659a6bc-0359-11f2-8bb1-c96e65c7c051/w:1024/p:16x9/AP26350685492834.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Le Premier ministre canadien, Mark Carney, lors d'une conférence de presse à Ottawa, le 16 décembre 2026.</em></p>
 
 Le Premier ministre canadien, Mark Carney, lors d'une conférence de presse à Ottawa, le 16 décembre 2026. © Adrian Wyld/The Canadian Press via AP
 
@@ -28,15 +70,15 @@ Le Premier ministre canadien, Mark Carney, lors d'une conférence de presse à O
 ---
 ### 要闻解说 - 辞旧迎新之际，中美台三方互动寻找可能的平衡点
 
-*2027-01-01 14:59｜瑞迪*
+*2027-01-01 14:59｜更新：2027-01-01 15:41｜瑞迪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 01/01/2027 - 15:59
 
 世界告别2026年，迈进2027年之际，台海议题在节日庆典中重回中美台三方互动的中心。台海两岸领导人的新年贺词都不同程度谈及两岸关系，而美国总统特朗普近期将台湾与中国混为一谈的表述引发对美国对台政策出现调整的疑虑之际，白宫网站12月30日宣布，总统特朗普签署了被称作“豪猪法案”的文件，美国对台军售审批程序将因此而加快。中国国防部31日在例行记者会上特别就此做出回应，强调任何阻挠统一的图谋都不会得逞。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb5b1bf24-05f2-11f2-aa9c-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP27001079506171.jpg&q=75"></div><p align="center"><em>2026年12月31日，美国总统特朗普在佛罗里达州棕榈滩的海湖庄园的跨年晚会上。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b5b1bf24-05f2-11f2-aa9c-b345180e84f4/w:1024/p:16x9/AP27001079506171.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月31日，美国总统特朗普在佛罗里达州棕榈滩的海湖庄园的跨年晚会上。</em></p>
 
 2026年12月31日，美国总统特朗普在佛罗里达州棕榈滩的海湖庄园的跨年晚会上。 AP Photo/Alex Brandon - Alex Brandon
 
@@ -50,11 +92,11 @@ Le Premier ministre canadien, Mark Carney, lors d'une conférence de presse à O
 
 目前尚没有看到中国外交部的相关评论。但中国国防部31日下午通过发言人张晓刚在例行记者会上发布消息，重申中国立场，敦促美国恪守一个中国原则和中美三个联合公报，停止武装台湾。他并表示，“任何在台湾问题上的越线挑衅都将遭到坚决回应”。
 
-不过，中国国家主席习近平31日发表的新年贺词中并没有这种语气强硬的表述。新年贺词虽然提及台海，并没有出现此前诸如“统一是大势所趋“类的字眼，而是重点强调血脉关系，一方面表示所谓“祖国”是港澳长期繁荣稳定的依托，另一方面“希望更多台湾同胞参与到两岸和平发展和祖国统一大业中来”。在某种意义上似乎语气相较于以往有所缓和，只提到和平统一。但由此推断北京立场有所软化恐怕就有些异想天开了。
+不过，中国国家主席习近平31日发表的新年贺词中并没有这种语气强硬的表述。新年贺词虽然提及台海，并没有出现此前诸如“统一是大势所趋“类的字眼，而是重点强调血脉关系，一方面表示所谓“祖国”是港澳长期繁荣稳定的依托，另一方面“希望更多台湾同胞参与到两岸和平发展和祖国统一大业中来”。在某种意义上似乎语气相较于以往有所缓和，只提到和平统一，但由此推断北京立场有所软化恐怕就有些异想天开了。
 
-反观台湾中华民国总统赖清德的元旦讲话，其中则有很多关于两岸关系的论述。
+赖清德元旦讲话再强调：“台湾制造与中国制造截然不同 ”
 
-这篇讲话以“铭记历史，守护和平”为题，重申愿意在“对等、尊严、以及尊重台湾人民意愿”基础上，与对岸进行“健康、有序的交流”，并维护台海现状，但也特别重新强调“中华民国与中华人民共和国互不隶属”，也就是北京方面十分敏感的所谓“两国论”。 赖清德也在讲话中再次表示，“台湾就是台湾，中国就是中国”，似乎有意再次回应近日特朗普几次将台湾与中国混为一谈的表述……
+反观台湾中华民国总统赖清德的元旦讲话，其中则有很多关于两岸关系的论述，特别以“铭记历史，守护和平”为题，重申愿意在“对等、尊严、以及尊重台湾人民意愿”基础上，与对岸进行“健康、有序的交流”，并维护台海现状，但也特别重新强调“中华民国与中华人民共和国互不隶属”，也就是北京方面十分敏感的所谓“两国论”。 赖清德也在讲话中表示，“台湾制造与中国制造截然不同，千万不可混为一谈！”，显然有意呼应此前关于“台湾就是台湾，中国就是中国”的表述，再次回应近日特朗普的相关表述……
 
 新的一年到来，预计，美中台三方还将在坚持各自立场的基础上，针对不断变化的地缘政治格局，寻找可能的平衡点。
 
@@ -66,13 +108,13 @@ Le Premier ministre canadien, Mark Carney, lors d'une conférence de presse à O
 
 *2027-01-01 12:44｜华盛顿特约记者 陈米亚*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd1c43e8a-7000-11ed-9256-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25BE%258E%25E5%259B%25BD%25E4%25B8%2593%25E6%25A0%258F-actualiteamericaine.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d1c43e8a-7000-11ed-9256-005056a97e36/w:480/p:1x1/carre-3000-%E7%BE%8E%E5%9B%BD%E4%B8%93%E6%A0%8F-actualiteamericaine.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 01/01/2027 - 13:44
 
 民主党在2026年期中选举后取得国会参众两院控制权，预料将加强监督总统特朗普（Donald Trump）政府，从对华政策、移民执法到国防及外交决策，都可能成为两党角力焦点。国际方面，美中虽透过领导人会晤维持贸易休战，但人工智能（AI）、先进半导体、稀土供应及台湾问题上的竞争持续升高；特朗普与北约欧洲盟友的关系也因关税及安全政策出现裂痕，俄乌战争则看不到持久和平的明确迹象。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9159199a-05b8-11f2-b60b-59ec80bf33d0%2Fw%3A1024%2Fp%3A16x9%2F2027-01-01T052520Z-1809997285-RC2HJPAORJTZ-RTRMADP-3-NEW-YEAR-USA-NEW-YORK.jpg&q=75"></div><p align="center"><em>Fireworks explode and confetti drops after the button is pushed that signals the descent of the New Year's Eve Ball in Times Square in New York City, US, January 1, 2027.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9159199a-05b8-11f2-b60b-59ec80bf33d0/w:1024/p:16x9/2027-01-01T052520Z-1809997285-RC2HJPAORJTZ-RTRMADP-3-NEW-YEAR-USA-NEW-YORK.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Fireworks explode and confetti drops after the button is pushed that signals the descent of the New Year's Eve Ball in Times Square in New York City, US, January 1, 2027.</em></p>
 
 Fireworks explode and confetti drops after the button is pushed that signals the descent of the New Year's Eve Ball in Times Square in New York City, US, January 1, 2027. REUTERS - David Dee Delgado
 
@@ -120,7 +162,7 @@ AI风险也逐渐成为美国民众关注的问题。芝加哥全球事务委员
 
 发表时间： 01/01/2027 - 13:22 更改时间： 01/01/2027 - 13:22
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff1ed7196-05dd-11f2-98b0-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP24029155628067.jpg&q=75"></div><p align="center"><em>2024年1月29日星期一，在北京一家部分关闭的恒大商业大楼，一幅展示恒大房产分布的中国地图上，部分文字标注已不复存在。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/f1ed7196-05dd-11f2-98b0-c96e65c7c051/w:1024/p:16x9/AP24029155628067.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2024年1月29日星期一，在北京一家部分关闭的恒大商业大楼，一幅展示恒大房产分布的中国地图上，部分文字标注已不复存在。</em></p>
 
 2024年1月29日星期一，在北京一家部分关闭的恒大商业大楼，一幅展示恒大房产分布的中国地图上，部分文字标注已不复存在。 AP - Ng Han Guan
 
@@ -150,7 +192,7 @@ AI风险也逐渐成为美国民众关注的问题。芝加哥全球事务委员
 
 发表时间： 01/01/2027 - 12:44 更改时间： 01/01/2027 - 13:07
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb1d323da-05d8-11f2-bc51-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-31T182518Z-377904521-RC2XIPA48ND9-RTRMADP-3-UKRAINE-CRISIS-CEASEFIRE.jpg&q=75"></div><p align="center"><em>2026年12月31日，在俄罗斯对乌克兰发动进攻之际，乌克兰武装部队一名士兵在乌克兰扎波罗热州前线城镇奥里希夫附近的一条道路上奔跑。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b1d323da-05d8-11f2-bc51-b345180e84f4/w:1024/p:16x9/2026-12-31T182518Z-377904521-RC2XIPA48ND9-RTRMADP-3-UKRAINE-CRISIS-CEASEFIRE.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月31日，在俄罗斯对乌克兰发动进攻之际，乌克兰武装部队一名士兵在乌克兰扎波罗热州前线城镇奥里希夫附近的一条道路上奔跑。</em></p>
 
 2026年12月31日，在俄罗斯对乌克兰发动进攻之际，乌克兰武装部队一名士兵在乌克兰扎波罗热州前线城镇奥里希夫附近的一条道路上奔跑。 © via REUTERS - UKRAINIAN ARMED FORCES
 
@@ -210,7 +252,7 @@ SpaceX于12月24日表示，乌克兰从未获授权利用星链和星盾系统�
 
 发表时间： 01/01/2027 - 13:03
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbdc437dc-0502-11f2-b6ca-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-31T095947Z-1581180658-RC2XIPAUUDLF-RTRMADP-3-ASIA-WEATHER-INDIA.jpg&q=75"></div><p align="center"><em>印控克什米尔地区12月25日以来遭遇特大暴风雪天气，引发特大雪崩以及山体滑坡等灾难，数十人丧生。图为12月30日印度陆军在斯利那加国道附近协助救援人员运送受难者遗体。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/bdc437dc-0502-11f2-b6ca-dda51d11c6f2/w:1024/p:16x9/2026-12-31T095947Z-1581180658-RC2XIPAUUDLF-RTRMADP-3-ASIA-WEATHER-INDIA.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>印控克什米尔地区12月25日以来遭遇特大暴风雪天气，引发特大雪崩以及山体滑坡等灾难，数十人丧生。图为12月30日印度陆军在斯利那加国道附近协助救援人员运送受难者遗体。</em></p>
 
 印控克什米尔地区12月25日以来遭遇特大暴风雪天气，引发特大雪崩以及山体滑坡等灾难，数十人丧生。图为12月30日印度陆军在斯利那加国道附近协助救援人员运送受难者遗体。 via REUTERS - Indian Army
 
@@ -225,64 +267,6 @@ SpaceX于12月24日表示，乌克兰从未获授权利用星链和星盾系统�
 根据法新社1日发自斯利那加的报道，有些地区被近四米厚的积雪淹没。恶劣天气也引发山体滑坡，雪崩导致多个本就地处偏远的地区与外界失去联系。当地大部分地区仍然处于供电以及通讯中断状态。而在这次雪崩事件之前，当局已经通报至少有30人在自12月25日以来的恶劣天气中丧生。12月30日，当地最大城市斯利那加数十名居民曾集会抗议，指责当局对他们此前发出的恶劣天气警报以及撤离要求置之不理。
 
 標籤：印度、自然灾害、亚洲
-
-
----
-### 法国报纸摘要 - 习近平2026年的年终讲话，法媒从地缘政治与宏观经济的视角解读... ...
-
-*2027-01-01 10:25｜更新：2027-01-01 10:29｜夏榕*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div>
-
-发表时间： 01/01/2027 - 11:25
-
-大家好，新年快乐！2027元旦《费加罗报》国际版关注，中国国家主席习近平在12月31日的年终讲话中，盛赞了11月在中国举行的与美国总统特朗普和俄罗斯总统普京举行的“历史性”峰会的成果，也就是在峰会结束时发表了和平宣言。与此同时《回声报》的国际版则从习近平讲话中分析中国的经济前景。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F8cddb956-e462-11f1-ab74-13439ca2fe89%2Fw%3A1024%2Fp%3A16x9%2F2026-11-19T094729Z-1665231357-RC2WQOA5WZXV-RTRMADP-3-APEC-SUMMIT.jpg&q=75"></div><p align="center"><em>2026年11月19日，美国总统特朗普与中国国家主席习近平、俄罗斯总统普京在中国深圳麒麟山庄举行三方会晤时合影留念。</em></p>
-
-2026年11月19日，美国总统特朗普与中国国家主席习近平、俄罗斯总统普京在中国深圳麒麟山庄举行三方会晤时合影留念。 via REUTERS - Doug Mills
-
-习近平认为，与特朗普和普京在11月的“历史性”峰会加强了全球稳定
-
-首先来看《费加罗报》的报道，这篇报道注意到，习近平在年终讲话中表示： “中俄美三国领导人历史性会晤和和平宣言的发表，对促进全球稳定、安全与发展发挥了积极作用。”
-
-习近平表示，他将在2027 年与普京保持“ 密切交流”
-
-《费加罗报》表示，据中国官媒报道，中国国家主席习近平周四还向俄罗斯总统普京保证 ，希望在2027年“保持密切交流” 。官媒指出， 习近平强调，如此一来可使中俄关系继续朝着正确的方向稳步发展。
-
-“ 一场精心策划的赌博” ：中国经济增长势头强劲，但代价是日益依赖出口，这令世界其他国家感到不满。
-
-与此同时，《回声报》国际版刊登了一篇从习近平年终讲话来解析中国经济的文章。这篇文章写道，尽管面临贸易紧张局势和能源价格上涨，预计中国经济在2026年仍将增长4.6%。然而，这一增长高度依赖出口，而国内需求依然疲软。
-
-文章续称，在2026年的最后一天，世界第二人口大国和第二大经济体的领导人公布了2026年的GDP增长预测。中国国家主席习近平表示，预计2026年“年经济增长率将达到4.6%左右，这一增速仍将位居世界主要经济体前列”。而北京此前预测今年的年增长率为4.5%至5.0%，是几十年来最低的目标。
-
-习近平在年终讲话中表示：“尽管面临逆风和动荡，中国经济依然保持增长，展现出非凡的活力和韧性。”
-
-对于习近平的讲话，《回声报》认为的确如此！因为2026年美国和欧洲提高了对中国商品的关税，而且由于美以在伊朗的战争，油气价格也大幅上涨。中国是世界上最大的石油和天然气进口国。在此背景下，中国经济确实保持了稳定。然而，如果排除2020年和2022年，预计其经济增长将是1990年以来最弱的。
-
-另一方面，2026年房地产价格持续下跌，中国消费者情绪依然低迷。他们倾向于储蓄以备不时之需，这从2026年1月至11月零售额仅比上年同期增长1%便可见一斑。此外，家庭信贷规模也在下降。
-
-由于需求疲软，中国正经历近乎通货紧缩的局面。目前，中国完全依赖外部需求来销售其产品。因此，预计中国2026年将录得创纪录的贸易顺差，可能高达1.2万亿美元！
-
-2026年前十个月，中国产品海外销售额增长了20%。荣鼎集团的经济学家估计，2026年外贸对中国经济增长的贡献率达到40%。自2019年底以来，零售额仅增长了25%，而出口额则飙升了50%。
-
-文章指出，简而言之，中国的经济模式依然是抑制内需，以“中国制造”的产品充斥海外市场。尽管发达国家在今年的七国集团峰会上呼吁改变现状，但情况并未改变。特朗普的关税政策只会加剧这一问题：北京政府感到威胁日益加剧，正寻求提升自身的自主性。
-
-加上，中国消费者支出过低。要降低家庭储蓄，就必须重振消费者信心，然而这并非易事。某些行业的产能过剩意味着许多企业目前都在亏损运营，这已开始反映在投资放缓的趋势上。但由于青年失业率不断上升，重组这些企业难度很大。尤其是在中央政府鼓励各省扶持本省工厂的情况下，情况更是如此。
-
-迄今为止，不断增长的中国贸易顺差抵消了疲软的国内需求。但为了实现增长目标而不断增加出口，从长远来看只会加剧地缘政治紧张局势。
-
-文章不禁提问：北京想要避免的是什么？据播客节目“Sinica”的创始人郭怡广（Kaiser Kuo）在12月中旬于意大利奥斯塔大区（Val d'Aoste）举行的《Le Grand Continent》杂志峰会上宣称：“当今奉行重商主义的中国是地球上最后一个全球主义者。”
-
-事实上，欧洲已开始转变对北京的立场，而除了关税之外，美国还希望禁止向中国出口下一代人工智能芯片。这可能会在未来几周内引发北京的强烈反应。
-
-据法国外贸银行经济学家艾丽西亚·加西亚-埃雷罗 (Alicia Garcia-Herrero) 称，“北京优先考虑技术主权和短期稳定，而忽视了深层次的经济再平衡，这是一场经过深思熟虑的赌博。”
-
-全球三分之一的工业生产如今都集中在中国，这赋予了中国巨大的影响力。“价值链的断裂是不可能完全瓦解的”，渣打银行经济学家兼全球地缘政治分析主管菲利普·道巴·潘塔纳切（Philippe Dauba Pantanacce）对《回声报》表示，“市场可以选择性地关闭与中国的联系，但中国的地位仍然是不可替代的。”
-
-《回声报》最后提醒，然而，艾丽西亚·加西亚-埃雷罗则在一项研究中写道，北京面临风险：“随着旧的增长引擎动力不足，外部贸易摩擦加剧，选择依赖一次性刺激措施——而国内需求问题却悬而未决——会使中国经济面临来自内部或外部的冲击，这非常危险。”
-
-標籤：中国、俄罗斯、经济、法国报纸摘要
 
 
 ---
@@ -392,6 +376,64 @@ SpaceX于12月24日表示，乌克兰从未获授权利用星链和星盾系统�
 
 
 ---
+### 法国报纸摘要 - 习近平2026年的年终讲话，法媒从地缘政治与宏观经济的视角解读... ...
+
+*2027-01-01 10:25｜更新：2027-01-01 10:29｜夏榕*
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75"></div>
+
+发表时间： 01/01/2027 - 11:25
+
+大家好，新年快乐！2027元旦《费加罗报》国际版关注，中国国家主席习近平在12月31日的年终讲话中，盛赞了11月在中国举行的与美国总统特朗普和俄罗斯总统普京举行的“历史性”峰会的成果，也就是在峰会结束时发表了和平宣言。与此同时《回声报》的国际版则从习近平讲话中分析中国的经济前景。
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/8cddb956-e462-11f1-ab74-13439ca2fe89/w:1024/p:16x9/2026-11-19T094729Z-1665231357-RC2WQOA5WZXV-RTRMADP-3-APEC-SUMMIT.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年11月19日，美国总统特朗普与中国国家主席习近平、俄罗斯总统普京在中国深圳麒麟山庄举行三方会晤时合影留念。</em></p>
+
+2026年11月19日，美国总统特朗普与中国国家主席习近平、俄罗斯总统普京在中国深圳麒麟山庄举行三方会晤时合影留念。 via REUTERS - Doug Mills
+
+习近平认为，与特朗普和普京在11月的“历史性”峰会加强了全球稳定
+
+首先来看《费加罗报》的报道，这篇报道注意到，习近平在年终讲话中表示： “中俄美三国领导人历史性会晤和和平宣言的发表，对促进全球稳定、安全与发展发挥了积极作用。”
+
+习近平表示，他将在2027 年与普京保持“ 密切交流”
+
+《费加罗报》表示，据中国官媒报道，中国国家主席习近平周四还向俄罗斯总统普京保证 ，希望在2027年“保持密切交流” 。官媒指出， 习近平强调，如此一来可使中俄关系继续朝着正确的方向稳步发展。
+
+“ 一场精心策划的赌博” ：中国经济增长势头强劲，但代价是日益依赖出口，这令世界其他国家感到不满。
+
+与此同时，《回声报》国际版刊登了一篇从习近平年终讲话来解析中国经济的文章。这篇文章写道，尽管面临贸易紧张局势和能源价格上涨，预计中国经济在2026年仍将增长4.6%。然而，这一增长高度依赖出口，而国内需求依然疲软。
+
+文章续称，在2026年的最后一天，世界第二人口大国和第二大经济体的领导人公布了2026年的GDP增长预测。中国国家主席习近平表示，预计2026年“年经济增长率将达到4.6%左右，这一增速仍将位居世界主要经济体前列”。而北京此前预测今年的年增长率为4.5%至5.0%，是几十年来最低的目标。
+
+习近平在年终讲话中表示：“尽管面临逆风和动荡，中国经济依然保持增长，展现出非凡的活力和韧性。”
+
+对于习近平的讲话，《回声报》认为的确如此！因为2026年美国和欧洲提高了对中国商品的关税，而且由于美以在伊朗的战争，油气价格也大幅上涨。中国是世界上最大的石油和天然气进口国。在此背景下，中国经济确实保持了稳定。然而，如果排除2020年和2022年，预计其经济增长将是1990年以来最弱的。
+
+另一方面，2026年房地产价格持续下跌，中国消费者情绪依然低迷。他们倾向于储蓄以备不时之需，这从2026年1月至11月零售额仅比上年同期增长1%便可见一斑。此外，家庭信贷规模也在下降。
+
+由于需求疲软，中国正经历近乎通货紧缩的局面。目前，中国完全依赖外部需求来销售其产品。因此，预计中国2026年将录得创纪录的贸易顺差，可能高达1.2万亿美元！
+
+2026年前十个月，中国产品海外销售额增长了20%。荣鼎集团的经济学家估计，2026年外贸对中国经济增长的贡献率达到40%。自2019年底以来，零售额仅增长了25%，而出口额则飙升了50%。
+
+文章指出，简而言之，中国的经济模式依然是抑制内需，以“中国制造”的产品充斥海外市场。尽管发达国家在今年的七国集团峰会上呼吁改变现状，但情况并未改变。特朗普的关税政策只会加剧这一问题：北京政府感到威胁日益加剧，正寻求提升自身的自主性。
+
+加上，中国消费者支出过低。要降低家庭储蓄，就必须重振消费者信心，然而这并非易事。某些行业的产能过剩意味着许多企业目前都在亏损运营，这已开始反映在投资放缓的趋势上。但由于青年失业率不断上升，重组这些企业难度很大。尤其是在中央政府鼓励各省扶持本省工厂的情况下，情况更是如此。
+
+迄今为止，不断增长的中国贸易顺差抵消了疲软的国内需求。但为了实现增长目标而不断增加出口，从长远来看只会加剧地缘政治紧张局势。
+
+文章不禁提问：北京想要避免的是什么？据播客节目“Sinica”的创始人郭怡广（Kaiser Kuo）在12月中旬于意大利奥斯塔大区（Val d'Aoste）举行的《Le Grand Continent》杂志峰会上宣称：“当今奉行重商主义的中国是地球上最后一个全球主义者。”
+
+事实上，欧洲已开始转变对北京的立场，而除了关税之外，美国还希望禁止向中国出口下一代人工智能芯片。这可能会在未来几周内引发北京的强烈反应。
+
+据法国外贸银行经济学家艾丽西亚·加西亚-埃雷罗 (Alicia Garcia-Herrero) 称，“北京优先考虑技术主权和短期稳定，而忽视了深层次的经济再平衡，这是一场经过深思熟虑的赌博。”
+
+全球三分之一的工业生产如今都集中在中国，这赋予了中国巨大的影响力。“价值链的断裂是不可能完全瓦解的”，渣打银行经济学家兼全球地缘政治分析主管菲利普·道巴·潘塔纳切（Philippe Dauba Pantanacce）对《回声报》表示，“市场可以选择性地关闭与中国的联系，但中国的地位仍然是不可替代的。”
+
+《回声报》最后提醒，然而，艾丽西亚·加西亚-埃雷罗则在一项研究中写道，北京面临风险：“随着旧的增长引擎动力不足，外部贸易摩擦加剧，选择依赖一次性刺激措施——而国内需求问题却悬而未决——会使中国经济面临来自内部或外部的冲击，这非常危险。”
+
+標籤：中国、俄罗斯、经济、法国报纸摘要
+
+
+---
 ### 以军袭击加沙致15人死亡，包括两名儿童
 
 *2027-01-01 11:39｜娜塔莎*
@@ -400,7 +442,7 @@ SpaceX于12月24日表示，乌克兰从未获授权利用星链和星盾系统�
 
 发表时间： 01/01/2027 - 12:39
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcac3bd88-05c8-11f2-a767-595a5dbdf734%2Fw%3A1024%2Fp%3A16x9%2FAFP-20270101-AA-01012027-3105960-v1-MidRes-PalestiniansMournSevenKilledInIsrael.jpg&q=75"></div><p align="center"><em>2027年1月1日，在加沙市图法区哈利利家族的一处公寓遭以色列军队空袭致15人遇难（其中包括两名儿童）后，遇难者遗体被送往巴勒斯坦加沙的希法医院，巴勒斯坦民众为此哀悼。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/cac3bd88-05c8-11f2-a767-595a5dbdf734/w:1024/p:16x9/AFP-20270101-AA-01012027-3105960-v1-MidRes-PalestiniansMournSevenKilledInIsrael.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2027年1月1日，在加沙市图法区哈利利家族的一处公寓遭以色列军队空袭致15人遇难（其中包括两名儿童）后，遇难者遗体被送往巴勒斯坦加沙的希法医院，巴勒斯坦民众为此哀悼。</em></p>
 
 2027年1月1日，在加沙市图法区哈利利家族的一处公寓遭以色列军队空袭致15人遇难（其中包括两名儿童）后，遇难者遗体被送往巴勒斯坦加沙的希法医院，巴勒斯坦民众为此哀悼。 Anadolu via AFP - ALI JADALLAH
 
@@ -446,7 +488,7 @@ SpaceX于12月24日表示，乌克兰从未获授权利用星链和星盾系统�
 
 发表时间： 01/01/2027 - 10:08 更改时间： 01/01/2027 - 10:14
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe47a11a6-05c2-11f2-84ac-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2027-01-01T012843Z-1213507520-RC2CJPAOUI63-RTRMADP-3-NEW-YEAR-TAIWAN.jpg&q=75"></div><p align="center"><em>2027年1月1日，台湾总统赖清德在台湾台北的总统府发表新年致辞。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/e47a11a6-05c2-11f2-84ac-dda51d11c6f2/w:1024/p:16x9/2027-01-01T012843Z-1213507520-RC2CJPAOUI63-RTRMADP-3-NEW-YEAR-TAIWAN.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2027年1月1日，台湾总统赖清德在台湾台北的总统府发表新年致辞。</em></p>
 
 2027年1月1日，台湾总统赖清德在台湾台北的总统府发表新年致辞。 © Fabian Hamacher, Reuters
 
@@ -482,7 +524,7 @@ SpaceX于12月24日表示，乌克兰从未获授权利用星链和星盾系统�
 
 发表时间： 01/01/2027 - 08:46 更改时间： 01/01/2027 - 10:44
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2d4687f4-05b7-11f2-8ca4-59ec80bf33d0%2Fw%3A1024%2Fp%3A16x9%2F2027-01-01T063355Z-2146704088-RC2GJPA1XWR7-RTRMADP-3-NEW-YEAR-JAPAN.jpg&q=75"></div><p align="center"><em>People gather to pray on the first day of the new year at Sensoji temple in Tokyo, Japan, on January 1, 2027.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2d4687f4-05b7-11f2-8ca4-59ec80bf33d0/w:1024/p:16x9/2027-01-01T063355Z-2146704088-RC2GJPA1XWR7-RTRMADP-3-NEW-YEAR-JAPAN.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>People gather to pray on the first day of the new year at Sensoji temple in Tokyo, Japan, on January 1, 2027.</em></p>
 
 People gather to pray on the first day of the new year at Sensoji temple in Tokyo, Japan, on January 1, 2027. REUTERS - Manami Yamada
 
@@ -512,7 +554,7 @@ People gather to pray on the first day of the new year at Sensoji temple in Toky
 
 发表时间： 01/01/2027 - 08:38
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2df32668-05b6-11f2-856f-595a5dbdf734%2Fw%3A1024%2Fp%3A16x9%2F1-1-%25E6%25B8%25AF%25E4%25BA%25BA%25E5%259C%25A8%25E7%2583%259F%25E7%2581%25AB%25E4%25B8%25AD%25E5%25BA%2586%25E7%25A5%259D%25E6%2596%25B0%25E4%25B8%2580%25E5%25B9%25B4%25E6%259D%25A5%25E4%25B8%25B4-%25E5%2590%258C%25E6%2597%25B6%25E8%25A6%2581%25E9%259D%25A2%25E5%25AF%25B9%25E6%2596%25B0%25E4%25B8%2580%25E6%25B3%25A2%25E7%259A%2584%25E5%258A%25A0%25E8%25B4%25B9%25E6%25BD%25AE-%25E9%25BA%25A6%25E7%2587%2595%25E5%25BA%25AD%25E6%258F%2590%25E4%25BE%259B.jpg&q=75"></div><p align="center"><em>港人在烟火中庆祝新一年来临，同时要面对新一波的加费潮。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2df32668-05b6-11f2-856f-595a5dbdf734/w:1024/p:16x9/1-1-%E6%B8%AF%E4%BA%BA%E5%9C%A8%E7%83%9F%E7%81%AB%E4%B8%AD%E5%BA%86%E7%A5%9D%E6%96%B0%E4%B8%80%E5%B9%B4%E6%9D%A5%E4%B8%B4-%E5%90%8C%E6%97%B6%E8%A6%81%E9%9D%A2%E5%AF%B9%E6%96%B0%E4%B8%80%E6%B3%A2%E7%9A%84%E5%8A%A0%E8%B4%B9%E6%BD%AE-%E9%BA%A6%E7%87%95%E5%BA%AD%E6%8F%90%E4%BE%9B.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>港人在烟火中庆祝新一年来临，同时要面对新一波的加费潮。</em></p>
 
 港人在烟火中庆祝新一年来临，同时要面对新一波的加费潮。 © 麦燕庭提供
 
@@ -544,13 +586,13 @@ People gather to pray on the first day of the new year at Sensoji temple in Toky
 
 *2026-12-31 20:04｜更新：2026-12-31 20:13｜肖曼*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 31/12/2026 - 21:04
 
 有人形容中国老年人比中年和年轻人更加“生龙活虎”，甚至是“活蹦乱跳”。但这说的是部分生活优裕的退休中国老人而不是中国官场生态。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa2a1fbf8-20b5-11ea-b137-005056bff430%2Fw%3A1024%2Fp%3A16x9%2Fxi_jin_ping_.png&q=75"></div><p align="center"><em>习近平</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a2a1fbf8-20b5-11ea-b137-005056bff430/w:1024/p:16x9/xi_jin_ping_.png?w=800&ssl=1&quality=1"></div><p align="center"><em>习近平</em></p>
 
 习近平 网络照片
 
@@ -594,13 +636,13 @@ People gather to pray on the first day of the new year at Sensoji temple in Toky
 
 *2026-12-31 23:39｜阿曼亭*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 01/01/2027 - 00:39
 
 美国以中俄在古巴运营间谍基地为理由，为空袭古巴辩护。但法国世界报周四表示，这是缺乏确凿证据的。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb0f09814-0ec6-11ea-bdff-005056a9aa4d%2Fw%3A1024%2Fp%3A16x9%2Ffa_guo_shi_jie_bao_wb161923-rfi-cn-20150123_cartouche.jpg&q=75"></div><p align="center"><em>法国世界报</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b0f09814-0ec6-11ea-bdff-005056a9aa4d/w:1024/p:16x9/fa_guo_shi_jie_bao_wb161923-rfi-cn-20150123_cartouche.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>法国世界报</em></p>
 
 法国世界报 RFI
 
@@ -658,7 +700,7 @@ CSIS： 4处地点可能与中国的情报活动有关
 
 发表时间： 31/12/2026 - 21:29 更改时间： 31/12/2026 - 21:31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe03908de-0551-11f2-93a4-59ec80bf33d0%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261231-E3QW3R6-v1-HighRes-FrancePoliticsGovernmentParliamentMedia-1.jpg&q=75"></div><p align="center"><em>2026年12月31日，法国总统马克龙在爱丽舍宫向全国发表新年致辞；法新社总部控制室内的屏幕上呈现出他致辞的画面。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/e03908de-0551-11f2-93a4-59ec80bf33d0/w:1024/p:16x9/AFP-20261231-E3QW3R6-v1-HighRes-FrancePoliticsGovernmentParliamentMedia-1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月31日，法国总统马克龙在爱丽舍宫向全国发表新年致辞；法新社总部控制室内的屏幕上呈现出他致辞的画面。</em></p>
 
 2026年12月31日，法国总统马克龙在爱丽舍宫向全国发表新年致辞；法新社总部控制室内的屏幕上呈现出他致辞的画面。 © Blanca Cruz / AFP
 
@@ -684,7 +726,7 @@ CSIS： 4处地点可能与中国的情报活动有关
 
 发表时间： 01/01/2027 - 00:21
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6d354ad0-15e6-11ea-a375-005056a99247%2Fw%3A1024%2Fp%3A16x9%2Favigdor-liberman.jpg&q=75"></div><p align="center"><em>以色列新任国防部长利伯曼（Avigdor Liberman）</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6d354ad0-15e6-11ea-a375-005056a99247/w:1024/p:16x9/avigdor-liberman.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>以色列新任国防部长利伯曼（Avigdor Liberman）</em></p>
 
 以色列新任国防部长利伯曼（Avigdor Liberman） Foto: Profimedia
 
@@ -720,7 +762,7 @@ CSIS： 4处地点可能与中国的情报活动有关
 
 发表时间： 31/12/2026 - 23:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F8d8e5f4a-0537-11f2-9733-59ec80bf33d0%2Fw%3A1024%2Fp%3A16x9%2FAP26140641854121.jpg&q=75"></div><p align="center"><em>2025年5月1日，在哈瓦那革命广场，劳尔·卡斯特罗（右）与古巴国家主席米格尔·迪亚斯-卡内尔（左二）及其孙子劳尔·吉列尔莫·罗德里格斯·卡斯特罗（中）一同出席了“五一”游行。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/8d8e5f4a-0537-11f2-9733-59ec80bf33d0/w:1024/p:16x9/AP26140641854121.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2025年5月1日，在哈瓦那革命广场，劳尔·卡斯特罗（右）与古巴国家主席米格尔·迪亚斯-卡内尔（左二）及其孙子劳尔·吉列尔莫·罗德里格斯·卡斯特罗（中）一同出席了“五一”游行。</em></p>
 
 2025年5月1日，在哈瓦那革命广场，劳尔·卡斯特罗（右）与古巴国家主席米格尔·迪亚斯-卡内尔（左二）及其孙子劳尔·吉列尔莫·罗德里格斯·卡斯特罗（中）一同出席了“五一”游行。 AP Photo/Ramon Espinosa - Ramon Espinosa
 
@@ -742,7 +784,7 @@ CSIS： 4处地点可能与中国的情报活动有关
 
 发表时间： 31/12/2026 - 21:21
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fdc05cbda-0470-11f2-97f2-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-30T030259Z-662537310-RC20IPARSFON-RTRMADP-3-CUBA-CRISIS-TRUMP-SECURITY.jpg&q=75"></div><p align="center"><em>资料图片</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/dc05cbda-0470-11f2-97f2-c96e65c7c051/w:1024/p:16x9/2026-12-30T030259Z-662537310-RC20IPARSFON-RTRMADP-3-CUBA-CRISIS-TRUMP-SECURITY.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片</em></p>
 
 资料图片 © Eric Lee / Reuters
 
@@ -761,36 +803,6 @@ CSIS： 4处地点可能与中国的情报活动有关
 本月早些时候，美联储自9月以来第二次上调基准利率，并暗示明年可能进一步加息，以遏制近几个月持续恶化的通胀形势。虽然美联储并不直接决定住房抵押贷款利率，但其上调或下调短期利率的决定受到债券市场投资者密切关注，并可能最终影响房贷利率，尤其是在美联储释放未来将继续加息的信号时。目前，债券市场已在很大程度上消化了美联储进一步加息的预期。不过，房贷利率继续上涨的更大风险来自持续居高不下的通胀。顽固的通胀压力可能推动美国国债收益率进一步上升，进而推高住房贷款利率。
 
 標籤：美国、社会
-
-
----
-### 2026年的关键词：战争、气候灾害与AI，全球在不确定性中迎接2027年
-
-*2026-12-31 19:17｜更新：2026-12-31 21:31｜左依*
-
-全球各地陆续迎来2027年，澳大利亚和亚洲多国率先展开跨年庆祝活动。过去一年，全球依然冲突不断，此外，能源价格飙升、人工智能引发担忧，以及气候灾害肆虐。新的一年，既有希望，也充满了不确定性。
-
-发表时间： 31/12/2026 - 20:17 更改时间： 31/12/2026 - 22:31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2f8fa98a-0546-11f2-8f4a-59ec80bf33d0%2Fw%3A1024%2Fp%3A16x9%2FAP26365631089821.jpg&q=75"></div><p align="center"><em>2027年1月1日星期五，在泰国曼谷的新年庆祝活动中，烟花照亮了湄南河。</em></p>
-
-2027年1月1日星期五，在泰国曼谷的新年庆祝活动中，烟花照亮了湄南河。 © AP Photo / Sakchai Lalit
-
-澳大利亚率先迎接2027年。随后，香港、马尼拉、首尔、新加坡、台北和东京也陆续迎来2027年。在香港，绚丽的烟花照亮维多利亚港夜空。在日本，佛教寺庙敲响108下钟声，象征在新年到来之际净化世俗烦恼。而在欧洲更西部地区，一场强烈的大西洋风暴正逼近西欧，当局警告可能出现狂风和暴雨。
-
-此外，几家欢喜几家愁，世界仍有不少地方饱受战争的创痛。
-
-在乌克兰，周三晚间开始的48小时停火似乎总体得到遵守，让自俄罗斯发动全面入侵以来、饱受近五年战争之苦的平民获得短暂喘息。 目前来看，由美国斡旋的俄乌谈判，迄今几乎没有取得进展。生活在基辅的一名洗衣店员工在接受法新社采访时反问道：“生活在战争之中，还有什么节日可言？”
-
-而除了乌克兰战争外，美国总统特朗普领导的政府在过去一年以前所未有的方式展示军事力量。2026年伊始，美军便发动夜间突袭，抓获委内瑞拉总统马杜罗。目前，马杜罗仍被美国拘押。2月底，美国又对伊朗发动战争，引发具有重要战略意义的霍尔木兹海峡遭封锁，导致全球能源价格飙升。11月，美国选民在国会选举中对特朗普政府的政策表达了强烈不满，削弱了特朗普在剩余任期内推行政策的能力。尽管如此，特朗普仍在年底对古巴发动袭击，引发国际社会广泛谴责。至于饱受战争摧残的加沙，巴勒斯坦民众则希望2027年能够恢复和平与安宁，让因战争和流离失所而分离的家庭重新团聚。
-
-这一年除了战争外，气候变化使全球天气变得更加极端，也更加难以预测。世界气象组织（WMO）12月初宣布，2026年至2027年的厄尔尼诺事件，是自1950年开始现代气象观测以来强度最大的一次。特别是在尼泊尔，8月底靠近中国边境的山区发生山体和冰川崩塌，引发灾难性洪水，造成两国超过4000人死亡或失踪。欧洲则在夏季接连遭遇致命且破纪录的热浪。
-
-最后，人工智能在2026年进一步渗透人们的日常生活，与此同时，有关人工智能可能导致世界末日的警告也不断出现。 年末，全球范围内出现了一波网络攻击，多国政府网站遭袭，导致公民个人信息大范围泄露。 科技行业也爆出今年最受关注的丑闻之一。美国芯片巨头英伟达首席执行官黄仁勋的丑闻引发股市剧烈震荡。
-
-对于希望2027年更加平静的人而言，新的一年恐怕仍难以如愿。
-
-標籤：国际、政治
 
 
 ---
@@ -822,6 +834,36 @@ CSIS： 4处地点可能与中国的情报活动有关
 
 
 ---
+### 2026年的关键词：战争、气候灾害与AI，全球在不确定性中迎接2027年
+
+*2026-12-31 19:17｜更新：2026-12-31 21:31｜左依*
+
+全球各地陆续迎来2027年，澳大利亚和亚洲多国率先展开跨年庆祝活动。过去一年，全球依然冲突不断，此外，能源价格飙升、人工智能引发担忧，以及气候灾害肆虐。新的一年，既有希望，也充满了不确定性。
+
+发表时间： 31/12/2026 - 20:17 更改时间： 31/12/2026 - 22:31
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2f8fa98a-0546-11f2-8f4a-59ec80bf33d0/w:1024/p:16x9/AP26365631089821.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2027年1月1日星期五，在泰国曼谷的新年庆祝活动中，烟花照亮了湄南河。</em></p>
+
+2027年1月1日星期五，在泰国曼谷的新年庆祝活动中，烟花照亮了湄南河。 © AP Photo / Sakchai Lalit
+
+澳大利亚率先迎接2027年。随后，香港、马尼拉、首尔、新加坡、台北和东京也陆续迎来2027年。在香港，绚丽的烟花照亮维多利亚港夜空。在日本，佛教寺庙敲响108下钟声，象征在新年到来之际净化世俗烦恼。而在欧洲更西部地区，一场强烈的大西洋风暴正逼近西欧，当局警告可能出现狂风和暴雨。
+
+此外，几家欢喜几家愁，世界仍有不少地方饱受战争的创痛。
+
+在乌克兰，周三晚间开始的48小时停火似乎总体得到遵守，让自俄罗斯发动全面入侵以来、饱受近五年战争之苦的平民获得短暂喘息。 目前来看，由美国斡旋的俄乌谈判，迄今几乎没有取得进展。生活在基辅的一名洗衣店员工在接受法新社采访时反问道：“生活在战争之中，还有什么节日可言？”
+
+而除了乌克兰战争外，美国总统特朗普领导的政府在过去一年以前所未有的方式展示军事力量。2026年伊始，美军便发动夜间突袭，抓获委内瑞拉总统马杜罗。目前，马杜罗仍被美国拘押。2月底，美国又对伊朗发动战争，引发具有重要战略意义的霍尔木兹海峡遭封锁，导致全球能源价格飙升。11月，美国选民在国会选举中对特朗普政府的政策表达了强烈不满，削弱了特朗普在剩余任期内推行政策的能力。尽管如此，特朗普仍在年底对古巴发动袭击，引发国际社会广泛谴责。至于饱受战争摧残的加沙，巴勒斯坦民众则希望2027年能够恢复和平与安宁，让因战争和流离失所而分离的家庭重新团聚。
+
+这一年除了战争外，气候变化使全球天气变得更加极端，也更加难以预测。世界气象组织（WMO）12月初宣布，2026年至2027年的厄尔尼诺事件，是自1950年开始现代气象观测以来强度最大的一次。特别是在尼泊尔，8月底靠近中国边境的山区发生山体和冰川崩塌，引发灾难性洪水，造成两国超过4000人死亡或失踪。欧洲则在夏季接连遭遇致命且破纪录的热浪。
+
+最后，人工智能在2026年进一步渗透人们的日常生活，与此同时，有关人工智能可能导致世界末日的警告也不断出现。 年末，全球范围内出现了一波网络攻击，多国政府网站遭袭，导致公民个人信息大范围泄露。 科技行业也爆出今年最受关注的丑闻之一。美国芯片巨头英伟达首席执行官黄仁勋的丑闻引发股市剧烈震荡。
+
+对于希望2027年更加平静的人而言，新的一年恐怕仍难以如愿。
+
+標籤：国际、政治
+
+
+---
 ### 以数据说话 菲律宾政府劝戒民众避免新年爆竹伤害
 
 *2026-12-31 21:22*
@@ -830,7 +872,7 @@ CSIS： 4处地点可能与中国的情报活动有关
 
 发表时间： 31/12/2026 - 22:22
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F30fb4a8e-0557-11f2-bedd-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261231-latif-malaysia270101-npQpk-v1-HighRes-MalaysiaCelebratesNewYear202.jpg&q=75"></div><p align="center"><em>Des feux d'artifice près des tours Petronas lors des célébrations du Nouvel An à Kuala Lumpur, en Malaisie.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/30fb4a8e-0557-11f2-bedd-dda51d11c6f2/w:1024/p:16x9/AFP-20261231-latif-malaysia270101-npQpk-v1-HighRes-MalaysiaCelebratesNewYear202.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Des feux d'artifice près des tours Petronas lors des célébrations du Nouvel An à Kuala Lumpur, en Malaisie.</em></p>
 
 Des feux d'artifice près des tours Petronas lors des célébrations du Nouvel An à Kuala Lumpur, en Malaisie. © NurPhoto via AFP - MOHD FIRDAUS
 
@@ -866,7 +908,7 @@ Des feux d'artifice près des tours Petronas lors des célébrations du Nouvel A
 
 发表时间： 31/12/2026 - 19:30
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6371ee74-e4a9-11f1-88b8-ebb478925cf0%2Fw%3A1024%2Fp%3A16x9%2F20-11-%25E7%2589%25B9%25E6%259C%2597%25E6%2599%25AE-%25E5%25B7%25A6-%25E5%2592%258C%25E4%25B9%25A0%25E8%25BF%2591%25E5%25B9%25B3-%25E5%258F%25B3-%25E4%25BB%258A%25E5%25B9%25B4%25E4%25B8%2589%25E5%25BA%25A6%25E4%25BC%259A%25E9%259D%25A2-%25E4%25BD%2586%25E6%25B7%25B1%25E5%259C%25B3%25E4%25BC%259A%25E6%2599%25A4%25E5%2590%258E%25E6%259A%2582%25E6%259C%25AA%25E6%259C%2589%25E5%2585%25AC%25E5%25BC%2580%25E4%25BA%25A4%25E4%25BB%25A3-%25E6%259C%2589%25E5%2590%25A6%25E5%2586%258D%25E6%25AC%25A1%25E4%25BA%2589%25E5%258F%2596%25E9%2587%258A%25E6%2594%25BE%25E9%25BB%258E%25E6%2599%25BA%25E8%258B%25B1%25E7%259A%2584%25E9%2597%25AE%25E9%25A2%2598-%25E8%25B7%25AF%25E9%2580%258F%25E7%25A4%25BE%25E5%259B%25BE%25E7%2589%2587.jpg&q=75"></div><p align="center"><em>特朗普(左)和习近平(右)今年三度会面，但深圳会晤后暂未有公开交代，有否再次争取释放黎智英的问题。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6371ee74-e4a9-11f1-88b8-ebb478925cf0/w:1024/p:16x9/20-11-%E7%89%B9%E6%9C%97%E6%99%AE-%E5%B7%A6-%E5%92%8C%E4%B9%A0%E8%BF%91%E5%B9%B3-%E5%8F%B3-%E4%BB%8A%E5%B9%B4%E4%B8%89%E5%BA%A6%E4%BC%9A%E9%9D%A2-%E4%BD%86%E6%B7%B1%E5%9C%B3%E4%BC%9A%E6%99%A4%E5%90%8E%E6%9A%82%E6%9C%AA%E6%9C%89%E5%85%AC%E5%BC%80%E4%BA%A4%E4%BB%A3-%E6%9C%89%E5%90%A6%E5%86%8D%E6%AC%A1%E4%BA%89%E5%8F%96%E9%87%8A%E6%94%BE%E9%BB%8E%E6%99%BA%E8%8B%B1%E7%9A%84%E9%97%AE%E9%A2%98-%E8%B7%AF%E9%80%8F%E7%A4%BE%E5%9B%BE%E7%89%87.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普(左)和习近平(右)今年三度会面，但深圳会晤后暂未有公开交代，有否再次争取释放黎智英的问题。</em></p>
 
 特朗普(左)和习近平(右)今年三度会面，但深圳会晤后暂未有公开交代，有否再次争取释放黎智英的问题。 © 路透社图片
 
@@ -924,7 +966,7 @@ Des feux d'artifice près des tours Petronas lors des célébrations du Nouvel A
 
 发表时间： 31/12/2026 - 20:18
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9cf2cb48-030b-11f2-b9df-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T181344Z-273372000-RC2B8OA48ZDS-RTRMADP-3-NETHERLANDS-CYBERSECURITY-COURT.jpg&q=75"></div><p align="center"><em>这张截取于2026年10月22日的图片中，出现了“检测到网络攻击”（Cyber​​ Attack Detected）这一短语以及一些PHP代码。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9cf2cb48-030b-11f2-b9df-b345180e84f4/w:1024/p:16x9/2026-12-21T181344Z-273372000-RC2B8OA48ZDS-RTRMADP-3-NETHERLANDS-CYBERSECURITY-COURT.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>这张截取于2026年10月22日的图片中，出现了“检测到网络攻击”（Cyber​​ Attack Detected）这一短语以及一些PHP代码。</em></p>
 
 这张截取于2026年10月22日的图片中，出现了“检测到网络攻击”（Cyber​​ Attack Detected）这一短语以及一些PHP代码。 REUTERS - Dado Ruvic
 
@@ -958,7 +1000,7 @@ Des feux d'artifice près des tours Petronas lors des célébrations du Nouvel A
 
 发表时间： 31/12/2026 - 19:38
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5ad66234-046d-11f2-aa63-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP26364361089381.jpg&q=75"></div><p align="center"><em>2026 年 12 月 30 日星期三，路人经过俄罗斯导弹袭击留下的弹坑，这次袭击在一夜之间袭击了乌克兰基辅的一栋公寓楼。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/5ad66234-046d-11f2-aa63-b345180e84f4/w:1024/p:16x9/AP26364361089381.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026 年 12 月 30 日星期三，路人经过俄罗斯导弹袭击留下的弹坑，这次袭击在一夜之间袭击了乌克兰基辅的一栋公寓楼。</em></p>
 
 2026 年 12 月 30 日星期三，路人经过俄罗斯导弹袭击留下的弹坑，这次袭击在一夜之间袭击了乌克兰基辅的一栋公寓楼。 AP Photo/Efrem Lukatsky - Efrem Lukatsky
 
@@ -990,7 +1032,7 @@ Des feux d'artifice près des tours Petronas lors des célébrations du Nouvel A
 
 发表时间： 31/12/2026 - 19:14
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd4b05088-601c-11f1-83a0-005056bf30b7%2Fw%3A1024%2Fp%3A16x9%2FAP26154313530552.jpg&q=75"></div><p align="center"><em>德国总理墨茨</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d4b05088-601c-11f1-83a0-005056bf30b7/w:1024/p:16x9/AP26154313530552.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>德国总理墨茨</em></p>
 
 德国总理墨茨 AP Photo/Markus Schreiber - Markus Schreiber
 
@@ -1017,30 +1059,6 @@ Des feux d'artifice près des tours Petronas lors des célébrations du Nouvel A
 德国媒体对默茨的新年致辞评价也不高。柏林的《日报》表示：默茨的讲话显示，默茨是个不肯学习的人。他在新年致辞中并未寻求弥合分歧。对于工业岗位的流失以及民主的衰退，他也没有提出任何解决方案。
 
 標籤：德国、欧洲、选举、政治
-
-
----
-### 特朗普宣布对进口精炼铜征收15%关税，国际铜价一度飙升超9%，AI产业成本恐将继续上涨
-
-*2026-12-31 18:15｜左依*
-
-美国总统特朗普周三（12月30日）宣布，自2027年1月1日起对进口精炼铜征收15%的关税，推动国际铜价大幅上涨。根据这一决定，相关关税税率将在2028年进一步翻倍至30%。铜广泛用于制造电路，受到能源转型、国防开支增加，以及人工智能和数据中心蓬勃发展的共同推动，铜的需求正与日俱增。
-
-发表时间： 31/12/2026 - 19:15
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1be47bd0-051f-11f2-80aa-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-30T004947Z-760780938-RC20IPAY8KT1-RTRMADP-3-CUBA-CRISIS-TRUMP-SECURITY.jpg&q=75"></div><p align="center"><em>2026年12月29日，美国总统特朗普在美国佛罗里达州海湖庄园出席“美洲之盾”领导人活动。</em></p>
-
-2026年12月29日，美国总统特朗普在美国佛罗里达州海湖庄园出席“美洲之盾”领导人活动。 © Eric Lee / Reuters
-
-特朗普在白宫周三发布的声明中表示，此举旨在帮助美国国内精炼铜生产“满足美国需求，并减少对进口的依赖”。过去一年，美国的精炼铜进口量有所增加。
-
-全球最大铜生产国智利对此提出异议。智利的铜产量占全球供应量的近四分之一。智利政府认为，这项措施对国际贸易发展没有帮助。智利外交部在一份声明中表示：“相反，进一步加强贸易限制可能扰乱贸易流动、价值链整合以及国家间的经济合作。”专业分析人士则称，短期来看，这项措施可能“加剧全球铜市场本已严重的地域性失衡”。
-
-在伦敦金属交易所（LME），铜价一度飙升超过9%，达到每吨13088美元，随后回落。截至当天9时45分左右，铜价报每吨12319美元，涨幅约为2.42%。
-
-美国铜买家此前一直担忧政府可能出台类似关税措施，因此在过去一年大量囤积铜库存。分析人士称，目前全球三大期货交易所记录在案的约110万吨铜库存中，约95%储存在美国。另有分析指出，这项决定实际上将推高支撑美国科技发展的重要原材料之一的成本，尤其会推高人工智能领域的成本。此外，在半导体短缺、电力基础设施瓶颈，以及如今国内铜成本可能上涨的多重压力下，人工智能领域的超级投资周期正面临工业投入品成本不断攀升的挑战。
-
-標籤：美国、政治
 
 
 ---
@@ -1270,6 +1288,30 @@ Entretien avec Shen Yuan (II)
 
 
 ---
+### 特朗普宣布对进口精炼铜征收15%关税，国际铜价一度飙升超9%，AI产业成本恐将继续上涨
+
+*2026-12-31 18:15｜左依*
+
+美国总统特朗普周三（12月30日）宣布，自2027年1月1日起对进口精炼铜征收15%的关税，推动国际铜价大幅上涨。根据这一决定，相关关税税率将在2028年进一步翻倍至30%。铜广泛用于制造电路，受到能源转型、国防开支增加，以及人工智能和数据中心蓬勃发展的共同推动，铜的需求正与日俱增。
+
+发表时间： 31/12/2026 - 19:15
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1be47bd0-051f-11f2-80aa-b345180e84f4/w:1024/p:16x9/2026-12-30T004947Z-760780938-RC20IPAY8KT1-RTRMADP-3-CUBA-CRISIS-TRUMP-SECURITY.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月29日，美国总统特朗普在美国佛罗里达州海湖庄园出席“美洲之盾”领导人活动。</em></p>
+
+2026年12月29日，美国总统特朗普在美国佛罗里达州海湖庄园出席“美洲之盾”领导人活动。 © Eric Lee / Reuters
+
+特朗普在白宫周三发布的声明中表示，此举旨在帮助美国国内精炼铜生产“满足美国需求，并减少对进口的依赖”。过去一年，美国的精炼铜进口量有所增加。
+
+全球最大铜生产国智利对此提出异议。智利的铜产量占全球供应量的近四分之一。智利政府认为，这项措施对国际贸易发展没有帮助。智利外交部在一份声明中表示：“相反，进一步加强贸易限制可能扰乱贸易流动、价值链整合以及国家间的经济合作。”专业分析人士则称，短期来看，这项措施可能“加剧全球铜市场本已严重的地域性失衡”。
+
+在伦敦金属交易所（LME），铜价一度飙升超过9%，达到每吨13088美元，随后回落。截至当天9时45分左右，铜价报每吨12319美元，涨幅约为2.42%。
+
+美国铜买家此前一直担忧政府可能出台类似关税措施，因此在过去一年大量囤积铜库存。分析人士称，目前全球三大期货交易所记录在案的约110万吨铜库存中，约95%储存在美国。另有分析指出，这项决定实际上将推高支撑美国科技发展的重要原材料之一的成本，尤其会推高人工智能领域的成本。此外，在半导体短缺、电力基础设施瓶颈，以及如今国内铜成本可能上涨的多重压力下，人工智能领域的超级投资周期正面临工业投入品成本不断攀升的挑战。
+
+標籤：美国、政治
+
+
+---
 ### 法国跨年夜全国部署9.3万警力
 
 *2026-12-31 15:38｜娜塔莎*
@@ -1278,7 +1320,7 @@ Entretien avec Shen Yuan (II)
 
 发表时间： 31/12/2026 - 16:38
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd45b016e-fed7-11f1-bdb0-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-19T171047Z-1539207718-RC24BPAE2PWX-RTRMADP-3-FRANCE-PROTEST.jpg&q=75"></div><p align="center"><em>在巴黎圣诞假期首日，作为“黄背心”运动组织的新一轮全国性周六抗议活动的一部分，抗议高生活成本和紧缩政策的示威活动中，警方在协和广场与国民议会之间的协和桥（Pont de la Concorde）上维持秩序。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d45b016e-fed7-11f1-bdb0-216aed18483f/w:1024/p:16x9/2026-12-19T171047Z-1539207718-RC24BPAE2PWX-RTRMADP-3-FRANCE-PROTEST.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在巴黎圣诞假期首日，作为“黄背心”运动组织的新一轮全国性周六抗议活动的一部分，抗议高生活成本和紧缩政策的示威活动中，警方在协和广场与国民议会之间的协和桥（Pont de la Concorde）上维持秩序。</em></p>
 
 在巴黎圣诞假期首日，作为“黄背心”运动组织的新一轮全国性周六抗议活动的一部分，抗议高生活成本和紧缩政策的示威活动中，警方在协和广场与国民议会之间的协和桥（Pont de la Concorde）上维持秩序。 REUTERS - Stephanie Lecocq
 
@@ -1306,13 +1348,13 @@ Entretien avec Shen Yuan (II)
 
 *2026-12-31 11:17｜夏榕*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 31/12/2026 - 12:17
 
 大家好，法国主流日报头版在2026年的最后一天12月31日推出的议题各有千秋，例如《解放报》封面呼吁「别再扔了」！该报指出，尽管付出了努力，生活垃圾的总量减少得太慢，而且我们“灰色垃圾桶”中三分之二的物品本不该出现在那里。大家少买点，修一修，翻新一下吧……「乌克兰、伊朗、古巴… 2027年仍将笼罩在战争阴影下」则是《费加罗报》年终警句，该报认为，2026年的种种威胁将在新的一年里继续笼罩世界，而特朗普意图的不确定性以及普京针对北约的挑衅行为，都更将加剧这种局势。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F57631318-fedc-11f1-9d02-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP26351627103415.jpg&q=75"></div><p align="center"><em>2026年12月17日，在纽约时代广场举行的庆祝活动中，高逾两米的“2027”数字被点亮。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/57631318-fedc-11f1-9d02-b345180e84f4/w:1024/p:16x9/AP26351627103415.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月17日，在纽约时代广场举行的庆祝活动中，高逾两米的“2027”数字被点亮。</em></p>
 
 2026年12月17日，在纽约时代广场举行的庆祝活动中，高逾两米的“2027”数字被点亮。 © Yuki Iwamura / AP Photo
 
@@ -1368,7 +1410,7 @@ Entretien avec Shen Yuan (II)
 
 发表时间： 31/12/2026 - 16:46 更改时间： 31/12/2026 - 16:46
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4a2d56ee-0531-11f2-9675-595a5dbdf734%2Fw%3A1024%2Fp%3A16x9%2F2026-12-20T140642Z-59896970-RC2NBPADTWCY-RTRMADP-3-EUROPE-WEATHER-FRANCE.jpg&q=75"></div><p align="center"><em>2026年12月20日，在法国西部布列塔尼大区洛里昂附近的普洛默尔，飓风“黛安”肆虐期间，巨浪拍打着停泊船只后方的防波堤。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/4a2d56ee-0531-11f2-9675-595a5dbdf734/w:1024/p:16x9/2026-12-20T140642Z-59896970-RC2NBPADTWCY-RTRMADP-3-EUROPE-WEATHER-FRANCE.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月20日，在法国西部布列塔尼大区洛里昂附近的普洛默尔，飓风“黛安”肆虐期间，巨浪拍打着停泊船只后方的防波堤。</em></p>
 
 2026年12月20日，在法国西部布列塔尼大区洛里昂附近的普洛默尔，飓风“黛安”肆虐期间，巨浪拍打着停泊船只后方的防波堤。 © Stephane Mahe, Reuters
 
@@ -1414,7 +1456,7 @@ Entretien avec Shen Yuan (II)
 
 发表时间： 31/12/2026 - 15:19 更改时间： 31/12/2026 - 15:56
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fdb7a1c5a-c296-11f1-bbf1-c55799ef8309%2Fw%3A1024%2Fp%3A16x9%2F2026-09-10T140411Z-1315495157-RC2VFNAHQ2FY-RTRMADP-3-FRANCE-ECONOMY.jpg&q=75"></div><p align="center"><em>2026年9月9日，位于法国巴黎的法国经济与财政部大楼。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/db7a1c5a-c296-11f1-bbf1-c55799ef8309/w:1024/p:16x9/2026-09-10T140411Z-1315495157-RC2VFNAHQ2FY-RTRMADP-3-FRANCE-ECONOMY.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年9月9日，位于法国巴黎的法国经济与财政部大楼。</em></p>
 
 2026年9月9日，位于法国巴黎的法国经济与财政部大楼。 REUTERS - Abdul Saboor
 
@@ -1442,13 +1484,13 @@ Entretien avec Shen Yuan (II)
 
 *2026-12-31 15:28｜更新：2026-12-31 15:34｜瑞迪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 31/12/2026 - 16:28
 
 2026年正进入最后一天。世界各地陆续进入辞旧迎新的节日庆典之际，古巴人担心美国会发起新一轮打击行动，伊朗当局也就与美国可能战事再起发出警告，乌克兰与俄罗斯在彼此相互进行了杀伤性攻击之后宣布进入48小时节日休战，但是否确实风平浪静尚难预料；加沙走廊虽然早在数月前就在美国推动下达成某种停火，但战争并未真正停止。二战后试图建立起的以国际法为基础的国际秩序频繁面对挑战，联合国秘书长古特雷斯任期在12月31日结束之际，尚没有明确的替代人选则凸显出联合国所代表的多边协调机制面对这些挑战的无力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ffa37d6d8-045d-11f2-8b31-595a5dbdf734%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261230-AR-20261230155753-AP-30EAFF1A5B894FDD74-155752445-v1-HighRes-UsAtt.jpg&q=75"></div><p align="center"><em>Reunião de emergência do Conselho de Segurança da ONU. Nova Iorque, 29 de Dezembro de 2026</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/fa37d6d8-045d-11f2-8b31-595a5dbdf734/w:1024/p:16x9/AFP-20261230-AR-20261230155753-AP-30EAFF1A5B894FDD74-155752445-v1-HighRes-UsAtt.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Reunião de emergência do Conselho de Segurança da ONU. Nova Iorque, 29 de Dezembro de 2026</em></p>
 
 2026年12月29日，联合国安理会就美军日前针对古巴首都哈瓦那港口军事设施和一个造船厂发动的军事打击行动召开紧急会议。 The Yomiuri Shimbun via AFP - TAKANORI YAMAMOTO
 
@@ -1476,7 +1518,7 @@ Entretien avec Shen Yuan (II)
 
 发表时间： 31/12/2026 - 13:01 更改时间： 31/12/2026 - 13:12
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5bbd1de0-0513-11f2-910d-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26358508085185.jpg&q=75"></div><p align="center"><em>2026年12月24日星期四，在北京，一名男子驾驶着三轮车，另一名男子则骑着自行车。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/5bbd1de0-0513-11f2-910d-dda51d11c6f2/w:1024/p:16x9/AP26358508085185.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日星期四，在北京，一名男子驾驶着三轮车，另一名男子则骑着自行车。</em></p>
 
 2026年12月24日星期四，在北京，一名男子驾驶着三轮车，另一名男子则骑着自行车。 © Anupam Nath, AP
 
@@ -1506,7 +1548,7 @@ Entretien avec Shen Yuan (II)
 
 发表时间： 31/12/2026 - 13:16
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6c578764-04fd-11f2-9045-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-09T220129Z-856734005-RC2KDMAH7CS7-RTRMADP-3-USA-CHINA-CARS.jpg&q=75"></div><p align="center"><em>A drone view of new cars lining up at an export terminal at the port in Shanghai, China July 14, 2026. China Daily via REUTERS ATTENTION EDITORS - THIS IMAGE WAS PROVIDED BY A THIRD PARTY. CHINA OUT.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6c578764-04fd-11f2-9045-c96e65c7c051/w:1024/p:16x9/2026-12-09T220129Z-856734005-RC2KDMAH7CS7-RTRMADP-3-USA-CHINA-CARS.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A drone view of new cars lining up at an export terminal at the port in Shanghai, China July 14, 2026. China Daily via REUTERS ATTENTION EDITORS - THIS IMAGE WAS PROVIDED BY A THIRD PARTY. CHINA OUT.</em></p>
 
 资料图片：2026年12月30日，美国总统特朗普签署由国会朝野两党联合推动的《联网汽车安全法》，在未来至少15年内，禁止中国产汽车和联网软硬件进入美国市场。图为上海港口某出口码头待运汽车场景。摄于2026年7月14日。 via REUTERS - CHINA DAILY
 
@@ -1526,109 +1568,63 @@ Entretien avec Shen Yuan (II)
 
 
 ---
-### 2026年中国海警船到钓鱼岛毗邻区巡航天数创历史新高
+### 美国芯片出口限制下 中国AI企业加快采用华为芯片
 
-*2026-12-31 10:59｜更新：2026-12-31 12:01｜东京特约记者 楚良一*
+*2026-12-27 21:26｜安娜*
 
-中国海警船在钓鱼岛周边日本认为是“领海”外侧的毗连区内航行的天数达到全年358天，刷新了自2012年日本将钓岛国有化以来的最高纪录。这一数字超过了2025年的357天，再创历史新高。
+随着美国持续收紧对华先进芯片出口限制，深度求索（DeepSeek）、月之暗面（Moonshot）等中国人工智能企业正加强与国内芯片供应商的合作，加快采用华为芯片开展人工智能技术研发，以减少对美国芯片的依赖。不过，中国企业在芯片性能和生产规模方面与美国业界仍存在显著差距。
 
-发表时间： 31/12/2026 - 11:59 更改时间： 31/12/2026 - 13:01
+发表时间： 27/12/2026 - 22:26
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbfb80294-793e-11f1-a879-005056a90284%2Fw%3A1024%2Fp%3A16x9%2FJCG-Takuy%25C5%258D-HL-02.jpg&q=75"></div><p align="center"><em>日本海上保安厅拓洋測量船（2代）</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/28a0c45e-023c-11f2-b280-c96e65c7c051/w:1024/p:16x9/2026-12-18T052504Z-1884232556-RC2GFMAV79AK-RTRMADP-3-HUAWEI-CHIPS.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>World Artificial Intelligence Conference in Shanghai</em></p>
 
-日本海上保安厅拓洋測量船（2代） © Wikipédia
+World Artificial Intelligence Conference in Shanghai REUTERS - Go Nakamura
 
-自2012年日本将钓鱼岛国有化以来，中国公务船在钓鱼岛附近毗连区内的航行次数大幅增加，并逐渐常态化，经常发展为与日本海上保安厅巡逻船对峙，并驱赶日本在该海域捕鱼的渔民的状况，日本海上保安厅的巡逻船持续进行监视，并警告中国船只不要进入日本认为是“领海”的海域。
+据《日经亚洲》报道，DeepSeek于12月14日发布升级版人工智能模型V4.1 Flash时表示，这款模型同时采用美国英伟达和中国华为的芯片进行训练。此前，DeepSeek公开披露的华为芯片应用主要集中在模型推理环节，此次将国产芯片引入模型训练阶段，显示中国人工智能企业在推动芯片国产替代方面取得新的进展。
 
-日本和菲律宾之间签订的《互惠准入协定》于2025年9月11日生效，对此，围绕钓鱼岛及其附属岛屿和台湾岛以东海域，中国已建立起由海警主导、海事与军方协同的高频次轮换巡航与战备机制：海警全年无休轮换巡航。中国海警舰艇编队在钓鱼岛海域实行常态化轮换值守，除极端台风天气外几乎全年在岗。中国海警船常驻的天数和活动海域不断增加，地区紧张局势进一步加剧。加强了在钓鱼岛周边巡逻的力度，中国海警还宣布，在台湾东部海域实施了“例行执法巡逻”。
+不过，DeepSeek并未披露两家企业芯片在此次模型训练中各自所占的比重。
 
-此外，从6月上旬左右开始，中国公务船还断断续续地出现在宫古岛、石垣岛等先岛群岛以南的专属经济区（EEZ）内。中国方面主张其对该专属经济区拥有管辖权等。
+其他中国人工智能开发商也在逐步扩大国产芯片的使用范围。人工智能初创企业月之暗面22日表示，旗下最新人工智能模型已支持使用包括华为芯片在内的国产芯片进行推理运算。
 
-標籤：中国、日本、亚洲
+中国另一家人工智能企业稀宇科技（MiniMax）也表示，通过与华为合作，其人工智能模型的推理效率得到提升。
 
+在美国限制先进芯片对华出口的背景下，华为在中国人工智能芯片市场的份额不断扩大。据《中国经营报》10月援引美国市场研究机构IDC的数据，今年上半年，华为在中国人工智能数据中心芯片市场的份额达到28%，英伟达则为34%。
 
----
-### 恒大创始人许家印被判终身监禁
+然而，华为在中国国内市场份额的扩大，并不意味着其技术水平已接近英伟达。
 
-*2026-08-20 08:13｜古莉*
+美国人工智能研究机构Epoch AI今年9月发布的一份报告预计，华为2026年生产的人工智能芯片所能提供的理论总算力，将不足英伟达同期芯片产出的4%。该机构指出，华为在单颗芯片性能和生产规模方面均落后于英伟达。
 
-中国深圳法院周四判处房地产巨头恒大集团创始人无期徒刑，并对这家象征着房地产危机的企业集团处以相当于超过20亿欧元的罚款，该危机仍在持续拖累中国经济。
+与此同时，华为正试图进一步扩大芯片生产规模。华为轮值董事长徐直军本月在供应商大会上表示，今年昇腾系列芯片出货量已突破100万颗。据路透社报道，华为计划在2027年将出货量提高至200万颗以上。
 
-发表时间： 20/08/2026 - 10:13
+DeepSeek也已公开针对华为昇腾芯片进行优化的部分软件源代码，以降低中国其他人工智能开发商采用国产芯片的技术门槛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F46504356-5d82-11ee-9cd4-005056bf30b7%2Fw%3A1024%2Fp%3A16x9%2F2023-09-27T211504Z_1359548285_RC2RG3AUXJ2W_RTRMADP_3_GLOBAL-MARKETS-VIEW-ASIA.JPG&q=75"></div><p align="center"><em>资料图片 2017 年 3 月 28 日，中国恒大集团主席许家印在香港出席房地产开发商年度业绩新闻发布会。</em></p>
+尽管中国人工智能企业正在加快建立本土芯片及软件生态系统，但美国的技术出口限制、先进半导体制造能力不足以及关键零部件供应短缺，仍是中国人工智能产业面临的重要挑战。
 
-资料图片 2017 年 3 月 28 日，中国恒大集团主席许家印在香港出席房地产开发商年度业绩新闻发布会。 REUTERS - Bobby Yip
-
-法新社8月20日北京报道，恒大曾是中国最大的房地产开发商，得益于数十年来全国范围内的快速城镇化和生活水平的提高。
-
-旨在限制过度借贷的信贷条件收紧，导致该公司于2021年出现债务违约。
-
-恒大及其他同行业企业的倒闭，以及房地产市场的危机，继续阻碍着经济增长——而房地产行业曾长期是中国经济增长的重要引擎之一。
-
-据媒体报道，恒大创始人徐家印于2023年被捕，这位出身寒微的67岁商人，在陨落前曾是成功的化身。
-
-他曾被视为中国最富有的人之一，并担任中国人民政治协商会议委员——该机构是执政的共产党的咨询机构。
-
-深圳法院在社交媒体微信上表示，该法院在审理许家印与其他被告案件时，判处许家印无期徒刑，剥夺公民权利，并没收其全部财产。
-
-法院认定他对集团及其子公司的运营承担“全部责任”。法官指控他及恒达集团在2016年至2021年期间，“持续且大规模地伪造财务报表”、高估资产并隐瞒负债、进行欺诈性融资和证券发行、通过贿赂掌控金融机构，以及非法占有/挪用资金。
-
-法院提及了恒大崩盘所造成的深远影响。 法院指出，该集团及其创始人的行为“严重扰乱了社会主义市场经济秩序”，“涉案金额特别巨大，情节特别严重，造成了特别严重的经济损失和社会危害”。
-
-法院补充称，恒大集团被判处88.2亿元人民币（约合11.2亿欧元）的罚金；其子公司恒大地产被判处70亿元人民币（约合8.9亿欧元）的罚金。
-
-据法院透露，恒大集团的另外五名高管因不同罪名被判处6年至18年不等的有期徒刑。 据新华社报道，共有56人被判处有期徒刑。
-
-標籤：中国、经济、政治
+標籤：中国、华为、人工智能
 
 
 ---
-### 要闻分析 - 恒大：中共高官们共享的一桌房地产盛宴
+### 中国AI企业“月之暗面”推出新模型 称可适配国产芯片
 
-*2026-08-22 19:40｜更新：2026-08-22 19:41｜肖曼*
+*2026-12-22 17:03｜林兰*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75"></div>
+在美国国会通过重要法案、大幅收紧中国获取美国最先进半导体之际，中国人工智能初创企业月之暗面（Moonshot AI）周二发布其首款轻量级人工智能模型“Kimi K3.2 Flash”，称该模型可在中国国产芯片上运行。
 
-发表时间： 22/08/2026 - 21:40
+发表时间： 22/12/2026 - 18:03
 
-恒大集团和许家印被控集资诈骗等8宗罪，包括非法吸收公众存款、集资诈骗、违法发放贷款、违法运用资金、欺诈发行证券、违规披露重要信息、职务侵占、单位行贿。单说8宗罪里的“单位行贿”罪，也是“眼见他起高楼，眼见他楼塌了”，恒大曾是中共高官们共享的房地产盛宴，涉及到了一众高官。
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a723fcd8-8807-11f1-9b48-005056bfb2b6/w:1024/p:16x9/2026-07-24T055038Z-1330043159-RC25KMA2C4G2-RTRMADP-3-USA-CHINA-MOONSHOT.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>The logo of Chinese company Moonshot AI is displayed alongside its Kimi app on a mobile phone, in this illustration picture taken July 24, 2026.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F85962104-37df-11f1-bb47-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2F14-4-%25E8%25AE%25B8%25E5%25AE%25B6%25E5%258D%25B0-%25E5%25B7%25A6%25E4%25B8%258A%25E5%25B0%258F%25E5%259B%25BE-%25E6%258D%25AE%25E8%25AF%25B4%25E5%259C%25A8%25E6%2581%2592%25E5%25A4%25A7%25E6%25AC%25BA%25E8%25AF%2588%25E6%25A1%2588%25E4%25B8%25AD%25E8%25AE%25A4%25E7%25BD%25AA%25E6%2582%2594%25E7%25BD%25AA-%25E7%25BD%2591%25E4%25B8%258A%25E8%25B5%2584%25E6%2596%2599%25E5%259B%25BE%25E7%2589%2587%25E5%2590%2588%25E5%25B9%25B6.jpg&q=75"></div><p align="center"><em>许家印(左上小图)据说在恒大欺诈案中认罪悔罪。</em></p>
+The logo of Chinese company Moonshot AI is displayed alongside its Kimi app on a mobile phone, in this illustration picture taken July 24, 2026. REUTERS - Florence Lo
 
-许家印(左上小图)据说在恒大欺诈案中认罪悔罪。 © 网上资料图片合并，本文作者供图
+月之暗面表示，Kimi K3.2 Flash模型主要面向日常使用场景，在模型能力、运行速度和使用成本之间寻求最优平衡。公司在声明中指出，该模型“已经针对多种芯片进行适配和优化”，能够在使用华为、阿里巴巴等中国企业生产的先进芯片数据中心中运行。
 
-8宗罪内容复杂，这与许家印风光时官商一体的人设有关，他的头衔除了恆大集团的董事局主席和中共党委书记，还曾是广州足球俱乐部所有人，中国企业联合会副会长、中国房地产业协会副会长、广东省河南商会会长、广东省慈善总会名誉会长、广东省光彩事业促进会副会长等。
+该公司还表示，新模型能够充分利用“某些国产芯片的计算能力”高效运行，“且不会造成模型质量的任何下降“。
 
-许家印还担任母校武汉科技大学的特聘管理学教授、博士生导师，更是中共第十二届全国政协、第十三届全国政协常委。2021年中共党庆日，时任全国政协常委的许家印还登上天安门城楼观礼。
+法新社报道，总部位于北京的月之暗面今年夏季因推出其备受关注的“Kimi K3”模型而震动科技界，周二发布的是该模型的轻量版。
 
-许家印在2023年9月被警方带走“指定地点接受监视居住”。在这前后落马的多位高官有：前贵州省委书记孙志刚、前光大集团董事长李晓鹏、前中国银行行长刘连舸、前辽宁省长唐一军、前湖北省委书记蒋超良等多名高官落马，他们都曾经被大陆媒体揭露与许家印关系密切。
+美国国会周一通过一项重要法案，旨在进一步限制最先进计算芯片的出口，法案主要针对中国。这些芯片是全球AI竞争的关键，目前在这一领域处于领先的美国希望保持自身优势。而在中国方面，则针对美国国会周一通过新法案表示，“必将坚决采取措施予以反制“。
 
-香港《明报》曾经发文盘点过许家印案牵扯的部分高官名单，有的已经在许家印前倒台，比如当年违规批准海花岛建设的儋州市委书记张琦，张琦后来升任海南省委常委、海口市委书记，2020年因贪污被判无期徒刑。
-
-该报导也提到，原贵州省委书记孙志刚与许家印同为河南人，而且是武汉钢铁学院校友。2015年孙志刚主政贵州后，恒大在贵州推进所谓“帮扶”项目，投入逾75亿元资金，并在贵阳大规模拿地搞房地产。2024年孙志刚因受贿超8亿被判处死缓，罪状中就包括“为房地产开发提供帮助”。
-
-另据财新网报导，因受贿过亿被判无期徒刑前司法部长唐一军在担任辽宁省长的两年半期间，帮助许家印拿下盛京银行的控股权，盛京银行向恒大输血超过千亿，留下烂帐。
-
-深圳市前市长陈如桂出身广州城建系统，与许家印是老相识，2017年陈如桂任深圳市长，恒大总部也从广州迁至深圳，获多项政策支持。
-
-《明报》还指，被判死缓的原国家体育总局局长苟仲文在任期间推动“恆大国家队”模式，促成多名国脚转会到恆大足球俱乐部。
-
-除了省级政府官员外，负责金融领域的中信银行原行长孙德顺、招商银行原行长田惠宇、中国银行原行长刘连舸‌、光大银行原董事长李晓鹏，均涉嫌为恆大巨额贷款开绿灯。
-
-许家印的生意后台，一直是簇拥着一大群最光鲜亮丽的中共高官如曾庆红家族。《红色赌盘》一书的作者沈栋描述了2011年在欧洲的一场品酒购物的奢靡之旅，其中就有许家印和当时的中共政治局常委贾庆林之女及丈夫。
-
-除了前朝高官外，也有现任习家军官员。自由亚洲专栏作家高新曾撰文说，蒋超良担任湖北省委书记三年时间，至少与许家印有过三次“亲密互动”。而只在武汉市委书记位置上坐了1年2个月的陈一新，却至少两次热情邀请许家印造访武汉市。所谓的“长江新城”正是陈一新到任武汉市委书记后由他命名的，说是要对标上海浦东和河北雄安。而陈一新是习近平亲信，现任国安部部长。
-
-高新文章提到另一个与许家印交往密切的在任高官——习家军代表之一陈敏尔。另外，还有前正国级高官俞正声。2013年3月许家印从全国政协委员升任常委，当届全国政协主席是俞正声。官媒曾发文《俞正声这一年：曾亲自为许家印和贵州“做媒”》，显示当时俞正声亲自“点将”，找许家印谈扶贫。
-
-而中共中央政治局委员马兴瑞是在近日才被官宣落马的，根在广东的马兴瑞与许家印的关系，据当地饭局流传，许家印2023年9月失去自由后，向当局交代出一长串高官名单，当中包括马兴瑞。
-
-独立评论人士蔡慎坤曾对自由亚洲电台指出，中国房地产头部的国企和民企都与各级党政官员有非常密切的关系，否则根本拿不到土地、项目和资金。而许家印在胡温时代仍未坐大，而是在习近平执政10年坐大的。
-
-2018年中国房地产发展达到顶峰，也是恒大的顶峰时期。许家印不断进行各种政治投资。直到2023年时，前副总理刘鹤仍然极力主张保恒大，长达两年通过各路政府工作组指导，使恆大不至于完全倒下。因为分享许家印房地产发展成果的党政官员绝对不止一两个，当然是有一大批官员共享的中国房地产盛宴。”
-
-標籤：贪腐、经济、中国、司法、要闻分析
+標籤：中国、人工智能、芯片
 
 
 ---
@@ -1636,13 +1632,13 @@ Entretien avec Shen Yuan (II)
 
 *2026-12-30 23:48｜阿曼亭*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 31/12/2026 - 00:48
 
 欢迎收听法国世界报摘要节目，今天，主要摘播该报刊出的两篇和中国有关的经济类文章。 第一篇文章事关华为在法国的一座全新的工厂正在挂牌出售。第一篇文章讲的是，2026年底，中国汽车制造商的日子很不好过。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb0f09814-0ec6-11ea-bdff-005056a9aa4d%2Fw%3A1024%2Fp%3A16x9%2Ffa_guo_shi_jie_bao_wb161923-rfi-cn-20150123_cartouche.jpg&q=75"></div><p align="center"><em>法国世界报</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b0f09814-0ec6-11ea-bdff-005056a9aa4d/w:1024/p:16x9/fa_guo_shi_jie_bao_wb161923-rfi-cn-20150123_cartouche.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>法国世界报</em></p>
 
 法国世界报 RFI
 
@@ -1718,7 +1714,7 @@ WilmerHale本身亦曾与特朗普政府发生法律争议。特朗普第二个�
 
 *2026-12-30 19:54｜更新：2026-12-30 19:55*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 30/12/2026 - 20:54
 
@@ -1900,7 +1896,7 @@ MERS，即中东呼吸综合征，2012年首次在沙特阿拉伯和约旦被发
 
 *2026-12-30 10:56｜夏榕*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 30/12/2026 - 11:56
 
@@ -2082,7 +2078,7 @@ Chine © 网络
 
 *2026-12-29 11:43｜罗拉*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 29/12/2026 - 12:43
 
@@ -2204,13 +2200,13 @@ Chine © 网络
 
 *2026-12-28 23:19｜更新：2026-12-28 23:19｜阿曼亭*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 29/12/2026 - 00:19
 
 法国世界报周一刊出的社论，试图解释中国为什么对《沙丘3》和姆巴佩如此敏感？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb0f09814-0ec6-11ea-bdff-005056a9aa4d%2Fw%3A1024%2Fp%3A16x9%2Ffa_guo_shi_jie_bao_wb161923-rfi-cn-20150123_cartouche.jpg&q=75"></div><p align="center"><em>法国世界报</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b0f09814-0ec6-11ea-bdff-005056a9aa4d/w:1024/p:16x9/fa_guo_shi_jie_bao_wb161923-rfi-cn-20150123_cartouche.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>法国世界报</em></p>
 
 法国世界报 RFI
 
@@ -2348,53 +2344,17 @@ Engines assembled are pictured as they make their way through the assembly line 
 
 
 ---
-### 美国芯片出口限制下 中国AI企业加快采用华为芯片
-
-*2026-12-27 21:26｜安娜*
-
-随着美国持续收紧对华先进芯片出口限制，深度求索（DeepSeek）、月之暗面（Moonshot）等中国人工智能企业正加强与国内芯片供应商的合作，加快采用华为芯片开展人工智能技术研发，以减少对美国芯片的依赖。不过，中国企业在芯片性能和生产规模方面与美国业界仍存在显著差距。
-
-发表时间： 27/12/2026 - 22:26
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F28a0c45e-023c-11f2-b280-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T052504Z-1884232556-RC2GFMAV79AK-RTRMADP-3-HUAWEI-CHIPS.jpg&q=75"></div><p align="center"><em>World Artificial Intelligence Conference in Shanghai</em></p>
-
-World Artificial Intelligence Conference in Shanghai REUTERS - Go Nakamura
-
-据《日经亚洲》报道，DeepSeek于12月14日发布升级版人工智能模型V4.1 Flash时表示，这款模型同时采用美国英伟达和中国华为的芯片进行训练。此前，DeepSeek公开披露的华为芯片应用主要集中在模型推理环节，此次将国产芯片引入模型训练阶段，显示中国人工智能企业在推动芯片国产替代方面取得新的进展。
-
-不过，DeepSeek并未披露两家企业芯片在此次模型训练中各自所占的比重。
-
-其他中国人工智能开发商也在逐步扩大国产芯片的使用范围。人工智能初创企业月之暗面22日表示，旗下最新人工智能模型已支持使用包括华为芯片在内的国产芯片进行推理运算。
-
-中国另一家人工智能企业稀宇科技（MiniMax）也表示，通过与华为合作，其人工智能模型的推理效率得到提升。
-
-在美国限制先进芯片对华出口的背景下，华为在中国人工智能芯片市场的份额不断扩大。据《中国经营报》10月援引美国市场研究机构IDC的数据，今年上半年，华为在中国人工智能数据中心芯片市场的份额达到28%，英伟达则为34%。
-
-然而，华为在中国国内市场份额的扩大，并不意味着其技术水平已接近英伟达。
-
-美国人工智能研究机构Epoch AI今年9月发布的一份报告预计，华为2026年生产的人工智能芯片所能提供的理论总算力，将不足英伟达同期芯片产出的4%。该机构指出，华为在单颗芯片性能和生产规模方面均落后于英伟达。
-
-与此同时，华为正试图进一步扩大芯片生产规模。华为轮值董事长徐直军本月在供应商大会上表示，今年昇腾系列芯片出货量已突破100万颗。据路透社报道，华为计划在2027年将出货量提高至200万颗以上。
-
-DeepSeek也已公开针对华为昇腾芯片进行优化的部分软件源代码，以降低中国其他人工智能开发商采用国产芯片的技术门槛。
-
-尽管中国人工智能企业正在加快建立本土芯片及软件生态系统，但美国的技术出口限制、先进半导体制造能力不足以及关键零部件供应短缺，仍是中国人工智能产业面临的重要挑战。
-
-標籤：中国、华为、人工智能
-
-
----
 ### 法国世界报 - 中国消费为什么难以提振？
 
 *2026-12-27 14:04｜林兰*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 27/12/2026 - 15:04
 
 法国《世界报》周日刊出驻北京特约记者哈罗德·蒂博的文章，题为《中国未能提振其居民消费》，指尽管北京在每一次重大政治会议上，均反复提及要提高消费在经济增长中的比重，因为这不仅是推动经济增长、消化产能的需要，也是其贸易伙伴长期的要求，但现实却是：中国出口持续增长、工业产能不断增加，但居民消费意愿始终未能同步提升。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5a9667ca-0dac-11ea-8cdd-005056bfe576%2Fw%3A1024%2Fp%3A16x9%2F11_1_2.jpg&q=75"></div><p align="center"><em>中国消费为什么难以提振？</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/5a9667ca-0dac-11ea-8cdd-005056bfe576/w:1024/p:16x9/11_1_2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中国消费为什么难以提振？</em></p>
 
 报道首先给出了一组对比鲜明的数据：中国居民消费仅占国内生产总值的40%，而经合组织国家平均水平为53%，美国更高达68%；与此同时，中国生产仍在加速增长，出口的需求随之不断增加，今年前11个月中国贸易顺差达到1.16万亿美元，有望创下年度新纪录。与之形成反差的是，11月社会消费品零售总额同比仅增长0.5%，在人口2200万的北京，今年的零售额甚至下降2.7%。
 
@@ -2422,13 +2382,13 @@ DeepSeek也已公开针对华为昇腾芯片进行优化的部分软件源代码
 
 *2026-12-27 09:52｜艾娃*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 27/12/2026 - 10:52
 
 《以色列：政府渴望与过去决裂》是周二出版的法国世界报的头版头条，指出加迪·艾森科特政府上任仅数日，便发布了一系列与前任内塔尼亚胡政策截然不同的声明。周一，政府批准成立一个调查2023年10月7日哈马斯袭击以色列事件及后续冲突的j委员会，而这位前总理一直拒绝这样做。新任国家安全部长亚伊尔·戈兰希望将打击被占领的西岸地区的定居者暴力作为其工作重点之一。欧洲方面对这些初步声明表示欢迎，但仍希望保持压力，并且不打算撤回制裁威胁。而一群知识分子在《世界报》发表评论文章，呼吁在巴勒斯坦举行自由选举。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5508ebc6-eab2-11f1-bd22-77d069279b82%2Fw%3A1024%2Fp%3A16x9%2F2026-11-27T064049Z-1774773498-RC2JJ6AQ6YTD-RTRMADP-3-CHINA-POLITICS.jpg&q=75"></div><p align="center"><em>资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/5508ebc6-eab2-11f1-bd22-77d069279b82/w:1024/p:16x9/2026-11-27T064049Z-1774773498-RC2JJ6AQ6YTD-RTRMADP-3-CHINA-POLITICS.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。</em></p>
 
 资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。 REUTERS - Tingshu Wang
 
@@ -2460,7 +2420,7 @@ DeepSeek也已公开针对华为昇腾芯片进行优化的部分软件源代码
 
 发表时间： 27/12/2026 - 10:08 更改时间： 27/12/2026 - 10:18
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2eea108a-01d4-11f2-9ff2-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-11T074304Z-1370663693-RC2K8OACWEQM-RTRMADP-3-CYBERSECURITY-BORDER.jpg&q=75"></div><p align="center"><em>路透社黑客网络攻击图片</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2eea108a-01d4-11f2-9ff2-216aed18483f/w:1024/p:16x9/2026-12-11T074304Z-1370663693-RC2K8OACWEQM-RTRMADP-3-CYBERSECURITY-BORDER.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>路透社黑客网络攻击图片</em></p>
 
 路透社黑客网络攻击图片 REUTERS - Dado Ruvic
 
@@ -2478,36 +2438,6 @@ DeepSeek也已公开针对华为昇腾芯片进行优化的部分软件源代码
 
 
 ---
-### 毛泽东诞辰韶山人潮涌入中国青年高喊“革命无罪、造反有理”
-
-*2026-12-26 12:40｜古莉*
-
-中共已故领导人毛泽东诞辰133周年。据中央社消息，在其故乡湖南韶山，毛泽东广场昨晚人潮汹涌，大批民众挥舞红旗、合唱红歌及高喊“人民万岁”、“毛主席万岁”等口号；年轻人成为纪念毛诞主力，高喊“革命无罪，造反有理”。
-
-发表时间： 26/12/2026 - 13:40
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6f9eccde-0129-11f2-a250-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FHunanShaoshanPlMaoZedong-2026-12-26-133400.png&q=75"></div><p align="center"><em>X平台视频截图：湖南韶山毛泽东广场 2026年12月25日</em></p>
-
-X平台视频截图：湖南韶山毛泽东广场 2026年12月25日 © resoundnews
-
-据香港明报报导，毛广场12月25至27日采取实名预约制，加设验票闸口，核验身分证，严禁未经批准集会，但中国民众热情未减。
-
-毛广场入口两旁提供免费鲜花；周边多间文创商铺及新华书店推出优惠。当地铁路昨日和今日加开12班列车往返长沙南、韶山南及娄底南。
-
-昨天傍晚大批民众聚集在广场，有人挥舞写有“纪念伟大领袖毛泽东诞辰一三三周年”等字样红旗，前排民众并排举起多幅毛泽东不同时期的巨型画像，众人合唱「国际歌」，并高呼「人民万岁」、「毛主席万岁」、「毛爷爷生日快乐」。
-
-大批青年喊出「革命无罪，造反有理」的口号，人群中有人举起「将无产阶级革命事业进行到底」的旗帜。
-
-据极目新闻报导，连续33年专程赴韶山的74岁高女士，昨天和3名同伴到场缅怀，她称自己1952年生于上海，家中多名长辈曾参与革命工作；还有一名18岁男子说他从贵州遵义冒雨驾电单车3日赶赴韶山，称自己从小听外公讲毛泽东故事，「对毛主席满怀崇敬」。
-
-韶山当局本月初颁布「韶山革命纪念地保护利用若干规定」，严禁未经批准张挂标语及举行集会、游行、示威。稍早前，广场密集架设水马，惹议后被撤走，昨日毛泽东铜像前仍设有小量路障引导人流。
-
-据BBC中文网报导，中国年轻世代重新推崇毛泽东的现象日益显著，这股趋势不仅是历史怀旧，更反映了当代中国青年的现实焦虑、网路政治语境以及对不平等现状的情绪出口。
-
-標籤：中国、政治、社会
-
-
----
 ### 法国总理称遭遇前所未有网络攻击浪潮　加速强化政府资安防护
 
 *2026-12-30 12:22｜更新：2026-12-30 12:25｜娜塔莎*
@@ -2516,7 +2446,7 @@ X平台视频截图：湖南韶山毛泽东广场 2026年12月25日 © resoundne
 
 发表时间： 30/12/2026 - 13:22 更改时间： 30/12/2026 - 13:25
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Faccfcd40-044b-11f2-a268-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP26345388318143.jpg&q=75"></div><p align="center"><em>2026年12月11日星期五，在巴黎，法国总理勒科努在国民议会发表讲话后离场。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/accfcd40-044b-11f2-a268-c96e65c7c051/w:1024/p:16x9/AP26345388318143.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月11日星期五，在巴黎，法国总理勒科努在国民议会发表讲话后离场。</em></p>
 
 2026年12月11日星期五，在巴黎，法国总理勒科努在国民议会发表讲话后离场。 © Thibault Camus, AP
 
@@ -2546,7 +2476,7 @@ FrenchBreaches表示，法国近期接连遭遇多起网络攻击，包括国民
 
 发表时间： 30/12/2026 - 10:08
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fda8a86f6-042f-11f2-b094-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FBercy.jpg&q=75"></div><p align="center"><em>法国国民议会和立法选举网站在周二晚至周三凌晨遭到黑客攻击</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/da8a86f6-042f-11f2-b094-c96e65c7c051/w:1024/p:16x9/Bercy.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>法国国民议会和立法选举网站在周二晚至周三凌晨遭到黑客攻击</em></p>
 
 法国国民议会和立法选举网站在周二晚至周三凌晨遭到黑客攻击 © RFI
 
@@ -2578,7 +2508,7 @@ FrenchBreaches表示，法国近期接连遭遇多起网络攻击，包括国民
 
 发表时间： 29/12/2026 - 22:41
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F8ae4460a-03d0-11f2-80de-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F160447ckdwzbfw55b7h58d-png-thumb.png&q=75"></div><p align="center"><em>France</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/8ae4460a-03d0-11f2-80de-b345180e84f4/w:1024/p:16x9/160447ckdwzbfw55b7h58d-png-thumb.png?w=800&ssl=1&quality=75"></div><p align="center"><em>France</em></p>
 
 France © REUTERS - Alice Sacco
 
@@ -2612,7 +2542,7 @@ France © REUTERS - Alice Sacco
 
 发表时间： 28/12/2026 - 22:32
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fdd6950ba-02da-11f2-8564-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-28T133017Z-1075672266-RC20HPAO271Y-RTRMADP-3-CUBA-CRISIS-USA-REACTIONS.jpg&q=75"></div><p align="center"><em>Cubans gather outside Miami's Cafe Versailles after US attack on Havana</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/dd6950ba-02da-11f2-8564-dda51d11c6f2/w:1024/p:16x9/2026-12-28T133017Z-1075672266-RC20HPAO271Y-RTRMADP-3-CUBA-CRISIS-USA-REACTIONS.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Cubans gather outside Miami's Cafe Versailles after US attack on Havana</em></p>
 
 Cubans gather outside Miami's Cafe Versailles after US attack on Havana REUTERS - Marco Bello
 
@@ -2656,7 +2586,7 @@ Cubans gather outside Miami's Cafe Versailles after US attack on Havana REUTERS 
 
 发表时间： 28/12/2026 - 19:43 更改时间： 29/12/2026 - 00:24
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F302134d8-02e7-11f2-9bda-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26362465235142.jpg&q=75"></div><p align="center"><em>2026年12月28日星期一，在古巴哈瓦那，军方人员正在视察一座遭美军打击的海军造船厂的受损情况。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/302134d8-02e7-11f2-9bda-dda51d11c6f2/w:1024/p:16x9/AP26362465235142.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月28日星期一，在古巴哈瓦那，军方人员正在视察一座遭美军打击的海军造船厂的受损情况。</em></p>
 
 2026年12月28日星期一，在古巴哈瓦那，军方人员正在视察一座遭美军打击的海军造船厂的受损情况。 AP Photo/Ramon Espinosa - Ramon Espinosa
 
@@ -2700,7 +2630,7 @@ Cubans gather outside Miami's Cafe Versailles after US attack on Havana REUTERS 
 
 发表时间： 27/12/2026 - 22:23 更改时间： 27/12/2026 - 22:24
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc91efac8-023b-11f2-923e-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-02T192021Z-660597006-RC2VZOA8VCDC-RTRMADP-3-FRANCE-NETHERLANDS.jpg&q=75"></div><p align="center"><em>France's President Emmanuel Macron welcomes Dutch Prime Minister Rob Jetten at The Elysee Presidential Palace in Paris</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c91efac8-023b-11f2-923e-c96e65c7c051/w:1024/p:16x9/2026-12-02T192021Z-660597006-RC2VZOA8VCDC-RTRMADP-3-FRANCE-NETHERLANDS.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>France's President Emmanuel Macron welcomes Dutch Prime Minister Rob Jetten at The Elysee Presidential Palace in Paris</em></p>
 
 France's President Emmanuel Macron welcomes Dutch Prime Minister Rob Jetten at The Elysee Presidential Palace in Paris via REUTERS - LUDOVIC MARIN
 
@@ -2724,22 +2654,6 @@ Mistral已与法国政府建立非独家合作伙伴关系，推动人工智能�
 
 
 ---
-### 第二次播音 19:00 - 20:00（北京时间） - 法广2026年12月31日第二次播音 北京时间19-20点
-
-*2026-12-31 14:59｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc3968476-7000-11ed-8449-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25BA%258C%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-deuxiemediffusion.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd7349262-4505-11ea-860f-005056a917b9%2Fw%3A1024%2Fp%3A16x9%2Fdi_er_ci_bo_yin_wb19272-rfi-cn-20100414_cartouche.jpg&q=75"></div><p align="center"><em>第二次播音 北京时间 19:00-20:00</em></p>
-
-第二次播音 北京时间 19:00-20:00 RFI
-
-第二次播音 2026年12月25日 北京时间19点-20点
-
-標籤：第二次播音、首页、第二次播音 19:00 - 20:00（北京时间）
-
-
----
 ### 巴黎标志性百货商店BHV在营业170年后永久关门
 
 *2026-12-27 12:55｜古莉*
@@ -2748,7 +2662,7 @@ Mistral已与法国政府建立非独家合作伙伴关系，推动人工智能�
 
 发表时间： 27/12/2026 - 13:55
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7098f2ce-01bd-11f2-821a-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP25308540533663.jpg&q=75"></div><p align="center"><em>2025年11月4日，巴黎BHV百货公司（市政厅集市）的外景。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7098f2ce-01bd-11f2-821a-c96e65c7c051/w:1024/p:16x9/AP25308540533663.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2025年11月4日，巴黎BHV百货公司（市政厅集市）的外景。</em></p>
 
 2025年11月4日，巴黎BHV百货公司（市政厅集市）的外景。 © Aurelien Morissard / AP
 
@@ -2786,7 +2700,7 @@ BHV原本计划营业至2027年1月11日，届时巴黎经济事务法院将就�
 
 发表时间： 26/12/2026 - 16:45
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2a5cac80-0143-11f2-8f28-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FPantin-jumelles-2026-12-24.png&q=75"></div><p align="center"><em>L’homme suspecté d’avoir défenestré les jumelles de 3 mois à Pantin a été mis en examen pour meurtre et tentatives de meurtre, ce samedi 26 décembre.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2a5cac80-0143-11f2-8f28-216aed18483f/w:1024/p:16x9/Pantin-jumelles-2026-12-24.png?w=800&ssl=1&quality=75"></div><p align="center"><em>L’homme suspecté d’avoir défenestré les jumelles de 3 mois à Pantin a été mis en examen pour meurtre et tentatives de meurtre, ce samedi 26 décembre.</em></p>
 
 L’homme suspecté d’avoir défenestré les jumelles de 3 mois à Pantin a été mis en examen pour meurtre et tentatives de meurtre, ce samedi 26 décembre. © media_express
 
@@ -2820,7 +2734,7 @@ L’homme suspecté d’avoir défenestré les jumelles de 3 mois à Pantin a é
 
 发表时间： 24/12/2026 - 22:15 更改时间： 24/12/2026 - 22:26
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2b09ac06-ffdf-11f1-a596-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F6b2d4b3383945928749229.jpg&q=75"></div><p align="center"><em>Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 décembre 2026</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2b09ac06-ffdf-11f1-a596-93f4f5b28d02/w:1024/p:16x9/6b2d4b3383945928749229.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 décembre 2026</em></p>
 
 Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 décembre 2026 © NICOLAS GUYONNET / HANS LUCAS / AFP
 
@@ -2852,7 +2766,7 @@ Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 déc
 
 发表时间： 24/12/2026 - 21:59
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe8fb2148-ffdc-11f1-9753-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2Fbhv-marais-b8dda5-1-1x.jpeg&q=75"></div><p align="center"><em>BHV : en redressement judiciaire, le célèbre grand magasin parisien contraint de fermer ses portes le 27 décembre 2026</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/e8fb2148-ffdc-11f1-9753-c96e65c7c051/w:1024/p:16x9/bhv-marais-b8dda5-1-1x.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>BHV : en redressement judiciaire, le célèbre grand magasin parisien contraint de fermer ses portes le 27 décembre 2026</em></p>
 
 BHV : en redressement judiciaire, le célèbre grand magasin parisien contraint de fermer ses portes le 27 décembre 2026 AFP - MARTIN BUREAU
 
@@ -2878,7 +2792,7 @@ BHV : en redressement judiciaire, le célèbre grand magasin parisien contraint 
 
 发表时间： 24/12/2026 - 15:40 更改时间： 24/12/2026 - 15:40
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Febfac8e2-ffa7-11f1-a400-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FAP26287372665644.jpg&q=75"></div><p align="center"><em>2026年10月14日星期三，在法国蒙特勒伊多家超市遭遇网络攻击两天后，一名工作人员正在超市冷藏区补货。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ebfac8e2-ffa7-11f1-a400-216aed18483f/w:1024/p:16x9/AP26287372665644.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年10月14日星期三，在法国蒙特勒伊多家超市遭遇网络攻击两天后，一名工作人员正在超市冷藏区补货。</em></p>
 
 2026年10月14日星期三，在法国蒙特勒伊多家超市遭遇网络攻击两天后，一名工作人员正在超市冷藏区补货。 © AP Photo/Teresa Suarez
 
@@ -2910,7 +2824,7 @@ BHV : en redressement judiciaire, le célèbre grand magasin parisien contraint 
 
 发表时间： 23/12/2026 - 21:50
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7f0cdf26-ff12-11f1-b4ec-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FD74CQWLLKZHI7B5IWZMS7LXIKI.jpg&q=75"></div><p align="center"><em>Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au public prévue début 2030</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7f0cdf26-ff12-11f1-b4ec-dda51d11c6f2/w:1024/p:16x9/D74CQWLLKZHI7B5IWZMS7LXIKI.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au public prévue début 2030</em></p>
 
 Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au public prévue début 2030 © LP/ Philippe Lavieille
 
@@ -2934,7 +2848,7 @@ Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au
 
 发表时间： 23/12/2026 - 16:14 更改时间： 23/12/2026 - 16:22
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fca44d736-f3f1-11f1-b633-efe0e62d6892%2Fw%3A1024%2Fp%3A16x9%2F000-9W926E-Vue-Palais-Elysee.jpg&q=75"></div><p align="center"><em>巴黎爱丽舍宫总统官邸的景观，面向花园一侧。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ca44d736-f3f1-11f1-b633-efe0e62d6892/w:1024/p:16x9/000-9W926E-Vue-Palais-Elysee.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>巴黎爱丽舍宫总统官邸的景观，面向花园一侧。</em></p>
 
 巴黎爱丽舍宫总统官邸的景观，面向花园一侧。 © Eric Feferberg / AFP
 
@@ -2956,7 +2870,7 @@ Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au
 
 发表时间： 23/12/2026 - 13:17 更改时间： 23/12/2026 - 16:11
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F92a07c48-feca-11f1-a126-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T075627Z-1075363688-RC2A2DA9Q3MK-RTRMADP-3-STELLANTIS-DRIVERS-COMPENSATION.jpg&q=75"></div><p align="center"><em>2025年2月26日，法国巴黎郊区，斯泰兰蒂斯公司大楼上悬挂着其标志。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/92a07c48-feca-11f1-a126-c96e65c7c051/w:1024/p:16x9/2026-12-15T075627Z-1075363688-RC2A2DA9Q3MK-RTRMADP-3-STELLANTIS-DRIVERS-COMPENSATION.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2025年2月26日，法国巴黎郊区，斯泰兰蒂斯公司大楼上悬挂着其标志。</em></p>
 
 2025年2月26日，法国巴黎郊区，斯泰兰蒂斯公司大楼上悬挂着其标志。 REUTERS - Stephanie Lecocq
 
@@ -2980,7 +2894,7 @@ Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au
 
 发表时间： 22/12/2026 - 17:09
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5e8eddf0-fa29-11f1-acd5-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP26345373500669.jpg&q=75"></div><p align="center"><em>2026年12月11日星期五，在巴黎，法国总理动用特别措施，未经表决便强行通过了一项关键预算法案，法国政府面临不信任动议投票，这是国民议会的现场画面。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/5e8eddf0-fa29-11f1-acd5-b345180e84f4/w:1024/p:16x9/AP26345373500669.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月11日星期五，在巴黎，法国总理动用特别措施，未经表决便强行通过了一项关键预算法案，法国政府面临不信任动议投票，这是国民议会的现场画面。</em></p>
 
 2026年12月11日星期五，在巴黎，法国总理动用特别措施，未经表决便强行通过了一项关键预算法案，法国政府面临不信任动议投票，这是国民议会的现场画面。 © AP Photo/Thibault Camus - Thibault Camus
 
@@ -3004,7 +2918,7 @@ Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au
 
 发表时间： 22/12/2026 - 15:33 更改时间： 22/12/2026 - 16:29
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6b92b882-65a0-11f1-99e2-005056bf30b7%2Fw%3A1024%2Fp%3A16x9%2FAP21083410826922-3.jpg&q=75"></div><p align="center"><em>在这张由法国海军提供的照片中，一名士兵于2021年3月21日星期日，在“迪克斯穆德”号直升机航母上，检查了在几内亚近海查获的装有古柯碱的包裹。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6b92b882-65a0-11f1-99e2-005056bf30b7/w:1024/p:16x9/AP21083410826922-3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在这张由法国海军提供的照片中，一名士兵于2021年3月21日星期日，在“迪克斯穆德”号直升机航母上，检查了在几内亚近海查获的装有古柯碱的包裹。</em></p>
 
 在这张由法国海军提供的照片中，一名士兵于2021年3月21日星期日，在“迪克斯穆德”号直升机航母上，检查了在几内亚近海查获的装有古柯碱的包裹。 © Corentin Charles, AP
 
@@ -3030,7 +2944,7 @@ Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au
 
 发表时间： 21/12/2026 - 10:30 更改时间： 21/12/2026 - 10:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ffab8d9fe-fc83-11f1-9530-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAFP-20260218-97Z34X3-v2-HighRes-FrancePoliticsPartyKillingThreat.jpg&q=75"></div><p align="center"><em>警犬队的警员们站在法国左翼政党“不屈法国”（LFI）全国总部外。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/fab8d9fe-fc83-11f1-9530-dda51d11c6f2/w:1024/p:16x9/AFP-20260218-97Z34X3-v2-HighRes-FrancePoliticsPartyKillingThreat.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>警犬队的警员们站在法国左翼政党“不屈法国”（LFI）全国总部外。</em></p>
 
 警犬队的警员们站在法国左翼政党“不屈法国”（LFI）全国总部外。 © CHARLOTTE SIEMON, AFP
 
@@ -3056,7 +2970,7 @@ Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au
 
 发表时间： 21/12/2026 - 10:08 更改时间： 21/12/2026 - 10:10
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F76d8ca20-fd1b-11f1-9a43-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T084644Z-389441984-RC27CPATZ6O0-RTRMADP-3-ISRAEL-PALESTINIANS-FRANCE-FM-KEREM-SHALOM.jpg&q=75"></div><p align="center"><em>2026年12月21日，法国外交部长让-诺埃尔·巴罗在访问通往加沙地带南部的凯雷姆沙洛姆边境口岸以色列一侧时，指着一张加沙地带地图。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/76d8ca20-fd1b-11f1-9a43-dda51d11c6f2/w:1024/p:16x9/2026-12-21T084644Z-389441984-RC27CPATZ6O0-RTRMADP-3-ISRAEL-PALESTINIANS-FRANCE-FM-KEREM-SHALOM.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月21日，法国外交部长让-诺埃尔·巴罗在访问通往加沙地带南部的凯雷姆沙洛姆边境口岸以色列一侧时，指着一张加沙地带地图。</em></p>
 
 2026年12月21日，法国外交部长让-诺埃尔·巴罗在访问通往加沙地带南部的凯雷姆沙洛姆边境口岸以色列一侧时，指着一张加沙地带地图。 © Amir Cohen, Reuters
 
@@ -3080,7 +2994,7 @@ Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au
 
 发表时间： 20/12/2026 - 22:17 更改时间： 20/12/2026 - 22:18
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd053b7a6-fcba-11f1-a196-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-16T213359Z-1966089273-RC289PA1OH3A-RTRMADP-3-EU-SUMMIT.jpg&q=75"></div><p align="center"><em>EU leaders meet in Brussels</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d053b7a6-fcba-11f1-a196-216aed18483f/w:1024/p:16x9/2026-12-16T213359Z-1966089273-RC289PA1OH3A-RTRMADP-3-EU-SUMMIT.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>EU leaders meet in Brussels</em></p>
 
 EU leaders meet in Brussels REUTERS - Christian Hartmann
 
@@ -3122,7 +3036,7 @@ EU leaders meet in Brussels REUTERS - Christian Hartmann
 
 发表时间： 19/12/2026 - 22:22 更改时间： 19/12/2026 - 22:22
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F44303678-fbf2-11f1-a3c1-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-19T130503Z-1812216276-RC20BPAK3G8E-RTRMADP-3-FRANCE-PROTEST.jpg&q=75"></div><p align="center"><em>Protest against the high cost of living and austerity in France</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/44303678-fbf2-11f1-a3c1-dda51d11c6f2/w:1024/p:16x9/2026-12-19T130503Z-1812216276-RC20BPAK3G8E-RTRMADP-3-FRANCE-PROTEST.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Protest against the high cost of living and austerity in France</em></p>
 
 Protest against the high cost of living and austerity in France REUTERS - Stephanie Lecocq
 
@@ -3166,7 +3080,7 @@ Protest against the high cost of living and austerity in France REUTERS - Stepha
 
 发表时间： 19/12/2026 - 14:21
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6bbfdd90-5bbc-11ed-85df-005056a90284%2Fw%3A1024%2Fp%3A16x9%2F23802631lpw-23802637-article-grippe-covid19-vaccin-vaccination-pfizer-jpg_9129280_660x287.png&q=75"></div><p align="center"><em>一种基于mRNA的疫苗，可同时预防新冠肺炎和流感</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6bbfdd90-5bbc-11ed-85df-005056a90284/w:1024/p:16x9/23802631lpw-23802637-article-grippe-covid19-vaccin-vaccination-pfizer-jpg_9129280_660x287.png?w=800&ssl=1&quality=75"></div><p align="center"><em>一种基于mRNA的疫苗，可同时预防新冠肺炎和流感</em></p>
 
 一种基于mRNA的疫苗，可同时预防新冠肺炎和流感 © AFP
 
@@ -3202,7 +3116,7 @@ Protest against the high cost of living and austerity in France REUTERS - Stepha
 
 发表时间： 18/12/2026 - 22:39
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F771a06a8-fb2b-11f1-8c9c-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2Fexterior-bhv-marais-by.jpg&q=75"></div><p align="center"><em>France</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/771a06a8-fb2b-11f1-8c9c-dda51d11c6f2/w:1024/p:16x9/exterior-bhv-marais-by.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>France</em></p>
 
 France © 网络
 
@@ -3230,13 +3144,13 @@ BHV（Bazar de l'Hôtel de Ville），1856年开业，坐落于距离巴黎市�
 
 *2026-12-18 14:28｜艾米*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcbf8333e-e753-11f1-a540-1bac47ab2f5d%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E4%25BB%258A%25E6%2597%25A5%25E7%25BB%258F%25E6%25B5%258E-economie.jpg&q=75"></div><p align="center"><em>今日经济</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/cbf8333e-e753-11f1-a540-1bac47ab2f5d/w:480/p:1x1/carre-3000-%E4%BB%8A%E6%97%A5%E7%BB%8F%E6%B5%8E-economie.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>今日经济</em></p>
 
 发表时间： 18/12/2026 - 15:28
 
 在2027年总统选举年到来之际，年底不断出炉的一系列数据暗示法国经济前景不容乐观，各种因素或导致未来几个月经济复苏乏力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7103c136-151f-11ea-98a3-005056a99247%2Fw%3A1024%2Fp%3A16x9%2F000_Par8177795_0.jpg&q=75"></div><p align="center"><em>法国国家统计与经济研究所（INSEE）</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7103c136-151f-11ea-98a3-005056a99247/w:1024/p:16x9/000_Par8177795_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>法国国家统计与经济研究所（INSEE）</em></p>
 
 法国国家统计与经济研究所（INSEE） THOMAS SAMSON/AFP
 
@@ -3278,7 +3192,7 @@ BHV（Bazar de l'Hôtel de Ville），1856年开业，坐落于距离巴黎市�
 
 发表时间： 18/12/2026 - 00:42 更改时间： 18/12/2026 - 00:42
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa91b7da4-f3e6-11f1-bfbe-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAP26211606109110.jpg&q=75"></div><p align="center"><em>社交媒体</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a91b7da4-f3e6-11f1-bfbe-79671445f994/w:1024/p:16x9/AP26211606109110.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>社交媒体</em></p>
 
 社交媒体 AP Photo/undefined
 
@@ -3310,7 +3224,7 @@ BHV（Bazar de l'Hôtel de Ville），1856年开业，坐落于距离巴黎市�
 
 发表时间： 16/12/2026 - 22:47
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3678e2aa-f99a-11f1-abbb-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-12T133240Z-287432032-RC2B6PABAKLN-RTRMADP-3-FRANCE-CHINA-PANDAS.jpg&q=75"></div><p align="center"><em>France's Beauval Zoo bids final goodbye to giant panda twins</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3678e2aa-f99a-11f1-abbb-dda51d11c6f2/w:1024/p:16x9/2026-12-12T133240Z-287432032-RC2B6PABAKLN-RTRMADP-3-FRANCE-CHINA-PANDAS.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>France's Beauval Zoo bids final goodbye to giant panda twins</em></p>
 
 France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicholson
 
@@ -3382,6 +3296,10 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
 （法新社华盛顿22日电） 美国总统川普竞选阵营今天宣布，不再与律师鲍尔（Sidney Powell）合作。
 
 川普竞选阵营的律师朱利安尼（Rudy Giuliani）和艾里斯（Jenna Ellis）在声明中说：「鲍尔现在自行执行律师业务，她不是川普法律团队一员。」
@@ -3402,6 +3320,10 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 哥伦比亚一天两起攻击事件 至少13死2伤
 
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
 （法新社波哥大22日电） 有关当局今天表示，哥伦比亚不同地区发生两起屠杀事件，至少13人丧生。
 
 两场屠杀分别发生在西北部的安迪奥奎亚（Antioquia）和西南部的考卡（Cauca）。
@@ -3419,6 +3341,10 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 *2020-11-23 07:05｜RFI - 法国国际广播电台*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
 
 （法新社香港23日电） 前香港众志秘书长黄之锋、前主席林朗彦和成员周庭今天在法庭承认煽惑他人参加未经批准集结等罪，法官宣布12月2日判刑，各人还押监房看管。
 
@@ -3479,3 +3405,91 @@ WTO成员国目前尚未能达成协议，随着期限逼近，谈判人员9月�
 庞皮里则表示，法国政府还将立法增订一道「危害环境」罪名，让潜在犯罪者在实际犯下非法污染行为之前，就可能遭到处罚。
 
 杜邦-莫瑞提还说，法国司法体系将增强环境专业能力，包括赋予全新的特殊环境审判权，以改善法院对污染案件和民事诉讼的处理。
+
+
+---
+### 衣索比亚军方威胁发动围攻平定北方乱事 – 法国国际广播电台 - RFI
+
+*2020-11-22 16:20｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+发表时间： 22/11/2020 - 17:20
+
+（法新社阿迪斯阿贝巴22日电） 东非国家衣索比亚北方的泰格瑞省（Tigray）叛军与中央政府军缠斗。衣索比亚军方今天威胁将全面攻击泰格瑞省首府马凯勒（Mekele），警告平民把握时间逃亡。
+
+军方发言人德耶内（Dejene Tsegaye）今天告诉国营电视台，「下一场决定性战役将出动战车包围马凯勒」，并威胁发动围攻。
+
+他警告马凯勒50万居民：「你们要自救。当局已传达指示，要你们与这个军事集团脱钩，之后就会毫不留情。」
+
+衣索比亚总理阿比（Abiy Ahmed）是去年的诺贝尔和平奖得主。他4日对力量强大的区域政党「泰格瑞人民解放阵线」（TPLF）发起军事行动，指控该党部队攻击区内两座联邦军营，以及该党党员违抗并企图颠覆中央政府。
+
+这个区域通讯中断，使得冲突双方的说法难被验证，但据报已有数百人被杀、数万人为了躲避战斗逃进邻国苏丹。
+
+阿比政府近几天宣称已拿下多座城镇，包括古城阿克苏姆（Aksum），以及马凯勒北方100公里的艾德加哈姆斯（Edega Hamus）。
+
+政府机关「衣索比亚紧急状态事实查核」（Ethiopia State of Emergency Check）今天表示：「国防军已掌控从阿迪格拉特（Adigrat）前往马凯勒途中的艾德加哈姆斯市。」
+
+「国防军现正朝行动最后目标马凯勒市进军。」
+
+泰格瑞人民解放阵线昨天宣称衣索比亚国防军（EDF）「剧烈轰炸」阿迪格拉特镇时，有多名平民死亡。政府坚称未锁定平民。
+
+阿比不顾来自非洲联盟（African Union）、美国、联合国（UN）等呼吁和平的声音。非洲联盟计划几天内派出3名非洲国家前总统作为特使；联合国也警告一场人道灾难即将降临。
+
+阿比把泰格瑞人民解放阵线视为罪犯，且似乎有意赢得军事战斗而非协商。
+
+
+---
+### 沙国高官：沙乌地相信能与拜登维系友好关系 – 法国国际广播电台 - RFI
+
+*2020-11-22 15:50｜RFI - 法国国际广播电台*
+
+沙国高官：沙乌地相信能与拜登维系友好关系
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+发表时间： 22/11/2020 - 16:50
+
+（法新社利雅德22日电） 尽管美国总统大选胜选人拜登竞选时扬言，上任后要让沙乌地阿拉伯在国际上陷于孤立；但一名沙乌地高官表示，他们仍预期拜登上台后，沙国与美国关系不会有重大改变。
+
+身为石油输出国家组织（OPEC）最大成员国的沙乌地阿拉伯，是现任美国总统川普的紧密盟友。反观拜登（Joe Biden）曾针对沙乌地的人权缺失，承诺会对沙国采取严格立场，使得利雅德似乎对拜登抱持戒慎态度。
+
+不过，沙乌地阿拉伯外交国务大臣朱贝尔（Adel al-Jubeir）在周末播出的一段访问中，试图消除外界这番揣测。他告诉美国有线电视新闻网（CNN）：「我们对待美国总统的方式像是对待一位朋友，无论他是共和党人或民主党人。」
+
+他还表示：「总统当选人拜登在（美国）联邦参议院待过35年，他有十分丰富的经验。…我预期美国外交政策部分将不会有重大改变。」
+
+沙乌地阿拉伯本周末成为首个主办20国集团（G20）领袖峰会的阿拉伯国家。全球运动人士试图藉这个场合让外界关注沙国的人权纪录。
+
+川普和女婿库许纳（Jared Kushner）都与沙乌地实际领导人王储穆罕默德．沙尔曼（Mohammed bin Salman）有私交。川普任内，沙国也大致未受美国制裁。但川普连任失败，可能导致沙国最亲密西方盟国美国对穆罕默德．沙尔曼加以重新检视。
+
+由于沙乌地正遭遇经济挑战，使得穆罕默德．沙尔曼的改革计画岌岌可危；加上沙国还卷入邻国叶门的战事，国内也有好几个反对他统治的势力，因此他若与美国关系不睦，可能因此陷入孤立。（译者：张正芊/核稿：林治平）
+
+
+---
+### 世界最深潜水池在波兰开幕 深45.5公尺 – 法国国际广播电台 - RFI
+
+*2020-11-22 14:20｜RFI - 法国国际广播电台*
+
+世界最深潜水池在波兰开幕 深45.5公尺
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+发表时间： 22/11/2020 - 15:20
+
+（法新社波兰姆什乔努夫22日电） 全球最深潜水池Deepspot本周末在波兰首都华沙附近开幕。45.5 公尺的池水中有人造水下洞穴、马雅文明遗迹和一艘小小沉船，供水肺潜水和自由潜水客探索。
+
+Deepspot可容纳8000立方公尺的水，是一般25公尺泳池容量的20多倍。
+
+不同于一般游泳池，虽然波兰实施2019冠状病毒疾病（COVID-19）防疫限制，Deepspot还是可以开幕，因为它属于提供课程的训练中心。
+
+业者也计划开设饭店，让宾客能够从房间观察水深5公尺处的潜水者。
+
+47岁的Deepspot主管布拉什秦斯基（Michael Braszczynski）本身是潜水爱好者，昨天开幕时他告诉法新社：「这是全球最深的潜水池。」
+
+目前金氏世界纪录保持者为义大利蒙泰格罗托泰尔梅（Montegrotto Terme）一座42公尺深的水池。英国深达50公尺的「蓝渊」（Blue Abyss）水池则计划于2021年开幕。
+
+Deepspot开幕首日约有十多人光顾，包括8名经验丰富、想通过教练考试的潜水者。
+
+39岁潜水教练卡茨普札克（Przemyslaw Kacprzak）表示：「这里没有壮观的鱼群或珊瑚礁，所以无法取代海洋，但它当然是学习和训练在开放水域安全潜水的好地方。」
+
+「而且很有趣！它就好像是潜水者的幼稚园。」

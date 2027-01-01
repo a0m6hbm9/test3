@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2027-01-01T13:54:51.200000+00:00</updated>
+  <updated>2027-01-01T15:16:19.353000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,26 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/2f4oppgk4ia72</id>
+    <title>早安 ~2027新年好~</title>
+    <updated>2027-01-01T15:16:19.353000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>黃粱一夢並非空
+</p>
+<p>六祖舂米終繼统
+</p>
+<p>自性自渡無不破
+</p>
+<p>萬般皆下二六中
+</p>]]></content>
+    <link href="https://cofacts.tw/article/2f4oppgk4ia72"/>
+    <summary>早安 ~2027新年好~</summary>
+    <published>2027-01-01T15:16:19.353000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/3da9a41rzdywc</id>
     <title>特斯拉又火燒車了門打不開2童活活被燒死 😥</title>
@@ -1757,41 +1777,5 @@
     <link href="https://cofacts.tw/article/MjrZyqIBEY7yIwhpXEz-"/>
     <summary>LINE官方日前公告,帳號</summary>
     <published>2026-12-31T06:46:12.457000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/MDrZyqIBEY7yIwhpXEz9</id>
-    <title>可以依照以下步驟檢查</title>
-    <updated>2026-12-31T06:46:12.451000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>1. 開啟LINE主頁,點選右
-</p>
-<p>上角的「設定」。
-</p>
-<p>2. 進入「我的帳號」。
-</p>
-<p>3. 查看「電話號碼」欄
-</p>
-<p>位,若顯示為空白,代
-</p>
-<p>表尚未綁定,應立即輸
-</p>
-<p>入電話號碼並完成驗
-</p>
-<p>證。同時可以一併確認
-</p>
-<p>是否已設定電子郵件、
-</p>
-<p>Apple IDEGoogle+
-</p>
-<p>號,完善帳號綁定資
-</p>
-<p>料。
-</p>]]></content>
-    <link href="https://cofacts.tw/article/MDrZyqIBEY7yIwhpXEz9"/>
-    <summary>可以依照以下步驟檢查:</summary>
-    <published>2026-12-31T06:46:12.451000+00:00</published>
   </entry>
 </feed>

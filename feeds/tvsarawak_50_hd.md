@@ -158,42 +158,6 @@ MCMC表示，这项年龄验证措施也是落实儿童保护守则（CPC）的�
 
 
 ---
-### Sarawak terus pacu pembangunan menyeluruh pada 2027
-
-*2026-12-31 15:01｜Atikah Norman*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F09%2FPIXX2026-RK-2026-09-14T191736.842.png&q=75"></div>
-
-KUCHING, 31 Dis: Sarawak akan meneruskan agenda pembangunan menyeluruh pada 2027 dengan memberi tumpuan kepada pemerkasaan infrastruktur, pendidikan, bantuan kos sara hidup dan peluasan peluang pekerjaan bagi meningkatkan kesejahteraan rakyat.
-
-Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, pembangunan negeri akan terus berpandukan Strategi Pembangunan Pasca COVID-19 2030 (PCDS2030) menerusi perancangan yang tersusun dan matlamat yang jelas.
-
-Menurutnya, Bajet 2027 yang dibentangkan di Dewan Undangan Negeri (DUN) pada Oktober lalu memperincikan pelbagai program pembangunan negeri dengan peruntukan sebanyak RM14.85 bilion, antara yang tertinggi pernah disediakan.
-
-“Pembentangan Bajet 2027 di DUN pada bulan Oktober lepas menggariskan dengan teliti program pembangunan wilayah ini untuk 2027 dengan peruntukan kewangan sebanyak RM14.85 bilion, antara yang tertinggi setakat ini,” katanya.
-
-Beliau berkata demikian menerusi ucapan video sempena sambutan Tahun Baharu 2027 hari ini.
-
-Antara projek pembangunan utama yang sedang dilaksanakan ialah pembinaan 22 jambatan di seluruh Sarawak secara serentak bagi meningkatkan keselesaan rakyat, selain merancakkan pertumbuhan ekonomi negeri.
-
-Menurut Abang Johari, Sarawak juga memulakan ujian unit pertama Sistem Transit Aliran Autonomi (ART) berkuasa hidrogen di laluan khas Rembus, Kota Samarahan sebagai persediaan memperkenalkan sistem pengangkutan awam moden.
-
-“Saya yakin sistem ART ini nanti apabila sudah memulakan perkhidmatan akan memastikan pergerakan yang lebih lancar kepada pengguna jalan raya antara Samarahan dan bandar raya Kuching,” ujarnya.
-
-Dalam sektor pendidikan, beliau berkata, pelaksanaan Skim Pendidikan Tinggi Percuma Sarawak (FTES) yang bermula tahun ini membolehkan anak Sarawak yang layak melanjutkan pengajian tanpa perlu menanggung yuran pengajian, dengan anggaran perbelanjaan mencecah RM1 bilion sehingga 2030.
-
-Sementara itu, Kerajaan Sarawak turut memperuntukkan RM650 juta menerusi Belanjawan 2027 bagi pelaksanaan Sumbangan Keperluan Asas Sarawak (SKAS) sebagai langkah membantu meringankan beban kos sara hidup rakyat.
-
-Abang Johari menjelaskan, beliau berharap pertumbuhan ekonomi negeri yang berterusan dapat membuka lebih banyak peluang pekerjaan menjelang 2027, sekali gus membolehkan anak Sarawak membina masa depan dan kerjaya di negeri sendiri.
-
-Katanya, aspirasi itu selaras dengan dasar keterangkuman sosial di bawah PCDS2030 yang memastikan seluruh rakyat berpeluang menikmati kualiti hidup lebih baik tanpa mengira latar belakang.
-
-Dalam pada itu, beliau mengajak seluruh rakyat Sarawak agar terus bersyukur atas pencapaian yang diraih negeri ini serta bersama-sama meneruskan usaha pembangunan berlandaskan semangat Segulai Sejalai.
-
-Abang Johari turut mendoakan agar seluruh rakyat dikurniakan kesihatan yang baik, dimurahkan rezeki dan dilimpahi kebahagiaan sepanjang tahun 2027.-TVS
-
-
----
 ### Anwar meriahkan sambutan ambang Tahun Baharu 2027 di Dataran Merdeka
 
 *2026-12-31 15:27｜Vivie Emirza*
@@ -220,7 +184,7 @@ Penganjuran festival itu antara usaha mengetengahkan keunikan seni, budaya dan w
 
 *2026-12-31 23:27｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20270101-PERAI-TVS-MOTOSIKAL-BAHAYA.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/PIXX-20270101-PERAI-TVS-MOTOSIKAL-BAHAYA.jpg?w=1200&ssl=1&quality=75"></div>
 
 PERAI, 1 Jan: Hasrat pasangan suami isteri muda membawa bayi mereka meraikan ambang Tahun Baharu terbantut apabila motosikal dinaiki mereka disita Jabatan Pengangkutan Jalan (JPJ) dalam operasi di Plaza Tol Jambatan Pulau Pinang dekat sini malam tadi.
 
@@ -297,6 +261,34 @@ Sambutan di ibu negara bukan sahaja meraikan permulaan tahun baharu, malah menja
 展望2027年，他呼吁全体砂拉越人民继续加强团结与合作，共同维护和平稳定。
 
 他希望，全民携手合作的精神能继续成为砂发展的基础，为当代及未来世代建设更加进步、繁荣与安宁的砂拉越。
+
+
+---
+### SARA援金8日起发放 每月最高250令吉
+
+*2027-01-01 04:06｜Siaw Yan*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/PIXX-20250123-BERNAMA-PASAR-ORANGAWAM.jpg?w=1200&ssl=1&quality=75"></div>
+
+（吉隆坡1日讯）约800万名符合资格的大马人民，将从2027年1月8日起陆续获得每月慈悯基本援助金（SARA），根据不同资格类别，每月可领取50至250令吉。
+
+财政部今日发文告指出，2027年财政预算案下的这项援助金将分阶段发放：
+
+财政部指出，昌明政府已将2027年慈悯援助金（STR）及慈悯基本援助金（SARA）的总拨款，从2026年的150亿令吉提高至160亿令吉。
+
+财政部表示，每月SARA受惠者可获得50至150令吉援助，而在赤贫及贫困数据库（eKasih）登记的贫困与赤贫人士，每月可额外获得50或100令吉。
+
+这意味着，符合资格的家庭每月最高可获得250令吉，全年达3000令吉。
+
+财政部长丹斯里佐汉指出，这项措施符合首相拿督斯里安华提出的昌明经济框架，在推动国家经济增长的同时，也致力于提高人民生活水平。
+
+他说，政府了解人民面对日常生活开销的压力，因此除了提供援助，也扩大可购买商品及参与商家的范围，让人民更灵活地使用援助金。
+
+截至2026年12月30日，人民已使用近99亿令吉的SARA援助金购买基本生活用品，占100亿令吉总拨款的99%。
+
+其中，838万名每月SARA受惠者共使用78亿2000万令吉，另有2147万名国人通过全民SARA计划使用20亿8000万令吉。
+
+两项计划的受惠者使用率分别达98%及96%。
 
 
 ---
@@ -408,31 +400,39 @@ Sambutan di ibu negara bukan sahaja meraikan permulaan tahun baharu, malah menja
 
 
 ---
-### SARA援金8日起发放 每月最高250令吉
+### Sarawak terus pacu pembangunan menyeluruh pada 2027
 
-*2027-01-01 04:06｜Siaw Yan*
+*2026-12-31 15:01｜Atikah Norman*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20250123-BERNAMA-PASAR-ORANGAWAM.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F09%2FPIXX2026-RK-2026-09-14T191736.842.png&q=75"></div>
 
-（吉隆坡1日讯）约800万名符合资格的大马人民，将从2027年1月8日起陆续获得每月慈悯基本援助金（SARA），根据不同资格类别，每月可领取50至250令吉。
+KUCHING, 31 Dis: Sarawak akan meneruskan agenda pembangunan menyeluruh pada 2027 dengan memberi tumpuan kepada pemerkasaan infrastruktur, pendidikan, bantuan kos sara hidup dan peluasan peluang pekerjaan bagi meningkatkan kesejahteraan rakyat.
 
-财政部今日发文告指出，2027年财政预算案下的这项援助金将分阶段发放：
+Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, pembangunan negeri akan terus berpandukan Strategi Pembangunan Pasca COVID-19 2030 (PCDS2030) menerusi perancangan yang tersusun dan matlamat yang jelas.
 
-财政部指出，昌明政府已将2027年慈悯援助金（STR）及慈悯基本援助金（SARA）的总拨款，从2026年的150亿令吉提高至160亿令吉。
+Menurutnya, Bajet 2027 yang dibentangkan di Dewan Undangan Negeri (DUN) pada Oktober lalu memperincikan pelbagai program pembangunan negeri dengan peruntukan sebanyak RM14.85 bilion, antara yang tertinggi pernah disediakan.
 
-财政部表示，每月SARA受惠者可获得50至150令吉援助，而在赤贫及贫困数据库（eKasih）登记的贫困与赤贫人士，每月可额外获得50或100令吉。
+“Pembentangan Bajet 2027 di DUN pada bulan Oktober lepas menggariskan dengan teliti program pembangunan wilayah ini untuk 2027 dengan peruntukan kewangan sebanyak RM14.85 bilion, antara yang tertinggi setakat ini,” katanya.
 
-这意味着，符合资格的家庭每月最高可获得250令吉，全年达3000令吉。
+Beliau berkata demikian menerusi ucapan video sempena sambutan Tahun Baharu 2027 hari ini.
 
-财政部长丹斯里佐汉指出，这项措施符合首相拿督斯里安华提出的昌明经济框架，在推动国家经济增长的同时，也致力于提高人民生活水平。
+Antara projek pembangunan utama yang sedang dilaksanakan ialah pembinaan 22 jambatan di seluruh Sarawak secara serentak bagi meningkatkan keselesaan rakyat, selain merancakkan pertumbuhan ekonomi negeri.
 
-他说，政府了解人民面对日常生活开销的压力，因此除了提供援助，也扩大可购买商品及参与商家的范围，让人民更灵活地使用援助金。
+Menurut Abang Johari, Sarawak juga memulakan ujian unit pertama Sistem Transit Aliran Autonomi (ART) berkuasa hidrogen di laluan khas Rembus, Kota Samarahan sebagai persediaan memperkenalkan sistem pengangkutan awam moden.
 
-截至2026年12月30日，人民已使用近99亿令吉的SARA援助金购买基本生活用品，占100亿令吉总拨款的99%。
+“Saya yakin sistem ART ini nanti apabila sudah memulakan perkhidmatan akan memastikan pergerakan yang lebih lancar kepada pengguna jalan raya antara Samarahan dan bandar raya Kuching,” ujarnya.
 
-其中，838万名每月SARA受惠者共使用78亿2000万令吉，另有2147万名国人通过全民SARA计划使用20亿8000万令吉。
+Dalam sektor pendidikan, beliau berkata, pelaksanaan Skim Pendidikan Tinggi Percuma Sarawak (FTES) yang bermula tahun ini membolehkan anak Sarawak yang layak melanjutkan pengajian tanpa perlu menanggung yuran pengajian, dengan anggaran perbelanjaan mencecah RM1 bilion sehingga 2030.
 
-两项计划的受惠者使用率分别达98%及96%。
+Sementara itu, Kerajaan Sarawak turut memperuntukkan RM650 juta menerusi Belanjawan 2027 bagi pelaksanaan Sumbangan Keperluan Asas Sarawak (SKAS) sebagai langkah membantu meringankan beban kos sara hidup rakyat.
+
+Abang Johari menjelaskan, beliau berharap pertumbuhan ekonomi negeri yang berterusan dapat membuka lebih banyak peluang pekerjaan menjelang 2027, sekali gus membolehkan anak Sarawak membina masa depan dan kerjaya di negeri sendiri.
+
+Katanya, aspirasi itu selaras dengan dasar keterangkuman sosial di bawah PCDS2030 yang memastikan seluruh rakyat berpeluang menikmati kualiti hidup lebih baik tanpa mengira latar belakang.
+
+Dalam pada itu, beliau mengajak seluruh rakyat Sarawak agar terus bersyukur atas pencapaian yang diraih negeri ini serta bersama-sama meneruskan usaha pembangunan berlandaskan semangat Segulai Sejalai.
+
+Abang Johari turut mendoakan agar seluruh rakyat dikurniakan kesihatan yang baik, dimurahkan rezeki dan dilimpahi kebahagiaan sepanjang tahun 2027.-TVS
 
 
 ---
