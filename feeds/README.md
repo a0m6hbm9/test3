@@ -107,7 +107,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：Public domain（僅限 VOA 原創內容）及公眾
 - 轉載條件 Reuse terms：VOA 原創報導屬美國公共領域（public domain）；AP、路透社、AFP 等第三方通訊社素材除外，本轉載只轉文字。
 - 公帑資助聲明 Public-funding statement：VOA 由美國國會撥款（USAGM）資助、章程保障編輯獨立；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2027-01-01 20:43 UTC
+- 最新文章時間 Latest article：2027-01-01 21:14 UTC
 - 訂閱 Subscribe：[XML 50篇](voachinese_50.xml)｜[MD 50篇](voachinese_50.md)｜[XML 50篇高清 HD](voachinese_50_hd.xml)｜[MD 50篇高清 HD](voachinese_50_hd.md)｜[XML 100篇](voachinese_100.xml)｜[MD 100篇](voachinese_100.md)｜[XML 100篇高清 HD](voachinese_100_hd.xml)｜[MD 100篇高清 HD](voachinese_100_hd.md)
 
 ## <img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.voacantonese.com.ico" width="20" height="20"> 美国之音粤语网 VOA Cantonese
@@ -134,7 +134,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：UN 新聞資料轉載豁免（須註明引自「聯合國網站」）及公眾
 - 轉載條件 Reuse terms：文字新聞資料歡迎轉載，須註明引自聯合國網站並附原文連結；相片及影音屬 UN Media 獨立授權，本轉載只轉文字。
 - 公帑資助聲明 Public-funding statement：UN News 由聯合國成員國公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-31 18:52 UTC
+- 最新文章時間 Latest article：2027-01-01 10:00 UTC
 - 訂閱 Subscribe：[XML 50篇](unnews_50.xml)｜[MD 50篇](unnews_50.md)｜[XML 50篇高清 HD](unnews_50_hd.xml)｜[MD 50篇高清 HD](unnews_50_hd.md)｜[XML 100篇](unnews_100.xml)｜[MD 100篇](unnews_100.md)｜[XML 100篇高清 HD](unnews_100_hd.xml)｜[MD 100篇高清 HD](unnews_100_hd.md)
 
 ## <img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.inmediahk.net.ico" width="20" height="20"> 香港獨立媒體網 inmediahk.net
@@ -313,7 +313,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬澳洲廣播公司（ABC）及公眾
 - 轉載條件 Reuse terms：ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。
 - 公帑資助聲明 Public-funding statement：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2027-01-01 21:06 UTC
+- 最新文章時間 Latest article：2027-01-01 21:33 UTC
 - 訂閱 Subscribe：[XML 50篇](abcenglish_50.xml)｜[MD 50篇](abcenglish_50.md)｜[XML 50篇高清 HD](abcenglish_50_hd.xml)｜[MD 50篇高清 HD](abcenglish_50_hd.md)｜[XML 100篇](abcenglish_100.xml)｜[MD 100篇](abcenglish_100.md)｜[XML 100篇高清 HD](abcenglish_100_hd.xml)｜[MD 100篇高清 HD](abcenglish_100_hd.md)
 
 ## <img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcn.yna.co.kr.ico" width="20" height="20"> 韓聯社中文網 Yonhap News（韓國國家通訊社）
@@ -394,7 +394,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬越南人民報（Nhan Dan）所有
 - 轉載條件 Reuse terms：越南人民報為越共中央機關報（國家與黨政財政支持）；須註明出處 越南人民報網並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：越南人民報網由越南共產黨及國家財政支持；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2027-01-01 18:37 UTC
+- 最新文章時間 Latest article：2027-01-01 20:12 UTC
 - 訂閱 Subscribe：[XML 50篇](nhandan_50.xml)｜[MD 50篇](nhandan_50.md)｜[XML 50篇高清 HD](nhandan_50_hd.xml)｜[MD 50篇高清 HD](nhandan_50_hd.md)｜[XML 100篇](nhandan_100.xml)｜[MD 100篇](nhandan_100.md)｜[XML 100篇高清 HD](nhandan_100_hd.xml)｜[MD 100篇高清 HD](nhandan_100_hd.md)
 
 ## <img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcn.sggp.org.vn.ico" width="20" height="20"> 華文《西貢解放日報》Sai Gon Giai Phong（胡志明市市委機關報）
@@ -475,7 +475,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬白俄羅斯國家通訊社（BelTA）所有
 - 轉載條件 Reuse terms：BelTA 為白俄羅斯國家通訊社（國有）；須註明出處 白通社並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：白通社（BelTA）為白俄羅斯國家通訊社（國有公帑營運）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2027-01-01 17:19 UTC
+- 最新文章時間 Latest article：2027-01-01 21:41 UTC
 - 訂閱 Subscribe：[XML 50篇](belta_50.xml)｜[MD 50篇](belta_50.md)｜[XML 50篇高清 HD](belta_50_hd.xml)｜[MD 50篇高清 HD](belta_50_hd.md)｜[XML 100篇](belta_100.xml)｜[MD 100篇](belta_100.md)｜[XML 100篇高清 HD](belta_100_hd.xml)｜[MD 100篇高清 HD](belta_100_hd.md)
 
 ## <img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.trtzhongwen.com.ico" width="20" height="20"> TRT 中文（土耳其國家公共廣播電視公司）
@@ -529,7 +529,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬瑞士廣播電視集團（SRG SSR）所有
 - 轉載條件 Reuse terms：swissinfo.ch 屬 SRG SSR（收視費及聯邦政府撥款）；須註明出處 swissinfo.ch 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：瑞士資訊（swissinfo.ch）由瑞士公帑（收視費＋聯邦撥款）資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2027-01-01 09:20 UTC
+- 最新文章時間 Latest article：2027-01-01 19:35 UTC
 - 訂閱 Subscribe：[XML 50篇](swissinfo_50.xml)｜[MD 50篇](swissinfo_50.md)｜[XML 50篇高清 HD](swissinfo_50_hd.xml)｜[MD 50篇高清 HD](swissinfo_50_hd.md)｜[XML 100篇](swissinfo_100.xml)｜[MD 100篇](swissinfo_100.md)｜[XML 100篇高清 HD](swissinfo_100_hd.xml)｜[MD 100篇高清 HD](swissinfo_100_hd.md)
 
 ## <img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.deutschland.de.ico" width="20" height="20"> deutschland.de 中文版（德國聯邦外交部資助）
@@ -574,7 +574,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬中央廣播電臺及公眾
 - 轉載條件 Reuse terms：Rti 由台灣政府捐助成立，屬國家對外廣播電臺；須註明出處 中央廣播電臺並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：中央廣播電臺由台灣政府公帑捐助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2027-01-01 22:41 UTC
+- 最新文章時間 Latest article：2027-01-02 05:43 UTC
 - 訂閱 Subscribe：[XML 50篇](rtinews_50.xml)｜[MD 50篇](rtinews_50.md)｜[XML 50篇高清 HD](rtinews_50_hd.xml)｜[MD 50篇高清 HD](rtinews_50_hd.md)｜[XML 100篇](rtinews_100.xml)｜[MD 100篇](rtinews_100.md)｜[XML 100篇高清 HD](rtinews_100_hd.xml)｜[MD 100篇高清 HD](rtinews_100_hd.md)
 
 ## <img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.fhbs594.com.tw.ico" width="20" height="20"> 復興廣播電臺 FHBS（國防部政戰局）
@@ -691,7 +691,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬法國國際廣播電台（RFI）及公眾
 - 轉載條件 Reuse terms：RFI 華語屬法國國有公共廣播集團 France Médias Monde；須註明出處 法廣 RFI 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：RFI 由法國政府公帑（國有公共廣播集團）資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2027-01-01 20:32 UTC
+- 最新文章時間 Latest article：2027-01-01 21:50 UTC
 - 訂閱 Subscribe：[XML 50篇](rfichinese_50.xml)｜[MD 50篇](rfichinese_50.md)｜[XML 50篇高清 HD](rfichinese_50_hd.xml)｜[MD 50篇高清 HD](rfichinese_50_hd.md)｜[XML 100篇](rfichinese_100.xml)｜[MD 100篇](rfichinese_100.md)｜[XML 100篇高清 HD](rfichinese_100_hd.xml)｜[MD 100篇高清 HD](rfichinese_100_hd.md)
 
 ## <img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fici.radio-canada.ca.ico" width="20" height="20"> 加拿大國際廣播電臺 RCI 中文（CBC/Radio-Canada）

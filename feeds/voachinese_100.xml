@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.voachinese.com/</id>
   <title>美國之音中文網 VOA Chinese</title>
-  <updated>2027-01-01T20:43:04+00:00</updated>
+  <updated>2027-01-01T21:14:17+00:00</updated>
   <author>
     <name>美國之音中文網 VOA Chinese</name>
   </author>
@@ -10,6 +10,88 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.voachinese.com.ico</icon>
   <subtitle>美國之音中文網 VOA Chinese 自動轉載 ─ 授權：Public domain（僅限 VOA 原創內容）及公眾</subtitle>
+  <entry>
+    <id>https://www.voachinese.com/a/new-us-chip-curbs-expose-china-s-reliance-on-foreign-equipment-and-technical-expertise-20270101/8242808.html</id>
+    <title>美国芯片出口管制法生效，中国半导体产业面临外国设备维护难题</title>
+    <updated>2027-01-01T21:14:17+00:00</updated>
+    <author>
+      <name>林枫</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-ba66-08dbcfe4f6cc_cx0_cy8_cw0_w250_r1_s.jpg&q=75"/>
+</p>
+<p align="center"><em>资料照：全球重要的半导体设备生产商--荷兰公司阿斯麦(ASML)总部外景。(2018年8月30日)</em>
+</p>
+<p>美国一项全面加强技术出口管制的法案星期五(1月1日)生效，旨在进一步巩固美国在芯片供应链与核心技术上的主导地位、守住安全与产业优势；新法也给中国半导体产业的自主化带来考验：中国芯片制造商不仅得想办法用国产设备替换外国设备，还必须在外国设备、零部件及技术支持进一步受限的情况下，设法维持现有工厂正常运转。
+</p>
+<p>美国国会去年12月在没有反对票的情况下通过的《2026年出口管制现代化法案》(Export Controls Modernization Act of 2026)星期五在未经唐纳德·特朗普(Donald Trump)总统签署的情况下成为法律 。 特朗普去年12月27日表示，尽管他担心这项立法对美中关系造成影响，但他将允许法案成为法律。
+</p>
+<p>这部法案纳入了《硬件技术管制多边协调法案》(Multilateral Alignment of Technology Controls on Hardware Act，简称《MATCH法案》)的条款，旨在推动美国盟友与美国协调半导体制造设备出口管制措施，同时限制中国芯片工厂现有部分设备的维护服务。
+</p>
+<p>法案的支持者认为，这将有助于维护美国的技术领先优势，并应对中国获取先进算力技术可能给美国国家安全带来的风险。
+</p>
+<p>美国国会众议院中国问题特设委员会主席、共和党籍联邦众议员约翰·穆勒纳尔(John Moolenaar)去年12月21日在 一份声明 中说：“今天的立法是为了防止美国最尖端的技术落入中国共产党手中。”
+</p>
+<p>路透社2026年12月31日发表的一篇 调查报道 通过审查50多份中国企业文件，揭示了中国半导体产业在技术和设备维护方面对海外供应商的持续依赖。
+</p>
+<p>中国最大的芯片代工企业中芯国际集成电路制造有限公司(SMIC)去年2月向上海证券交易所提交的一份资产评估报告提供了一个具体例证。
+</p>
+<p>这份报告显示，中芯国际旗下北京工厂2021年投入使用的一台阿斯麦(ASML)NXT 1970型光刻机的原始账面价值约为5.16亿元人民币。截至2025年8月，评估人员估算这台设备的重置成本已升至约8.21亿元人民币，较原始账面价值高出约59%。
+</p>
+<p>评估报告指出，由于受到技术限制，评估人员无法直接向设备制造商询价。这份报告还指出，这类光刻设备的安装和调试仍需要原制造商提供协助。
+</p>
+<p>中国对外国设备的依赖并不局限于光刻设备。去年11月，上海积塔半导体有限公司将一项涉及晶圆制造过程中涂胶和显影设备的采购合同授予日本半导体设备制造商东京电子(Tokyo Electron)。
+</p>
+<p>路透社还报道说，中国一些独立的半导体设备维修服务商通过拆解二手设备来获取稀缺的零部件。
+</p>
+<p>光刻机是将复杂的电路图案投射到硅晶圆上的关键设备。尽管中国无法从荷兰阿斯麦公司获得最先进的极紫外(EUV)光刻设备，但一些中国芯片制造商已利用技术相对落后的深紫外(DUV)光刻设备制造先进芯片。
+</p>
+<p>总部位于华盛顿的科技与国家战略中心(Center for Technology & Statecraft)研究人员尼古拉斯·布朗(Nicholas Brown)和赛义夫·汗(Saif M. Khan)在去年9月发表的 一份研究报告 中估算，从2012年到2026年初，中资半导体制造厂从阿斯麦公司进口了约343台浸没式深紫外光刻机。他们警告说，如果中国继续进口这类设备，可能削弱美国及其盟友在人工智能(AI)芯片制造领域的领先优势。
+</p>
+<p>根据《MATCH法案》有关条款，美国商务部须在法案成为法律后150天内制定有关设备的管制规定。在符合特定条件的情况下，这一期限可以一次性延长，最长90天。华盛顿还将推动盟友中的设备供应国采取相应的管制措施，并可在符合法定条件的情况下，将美国的有关管制措施扩大至这些国家生产的设备。
+</p>
+<p>有关条款要求对特定设备的维修、校准和软件更新等技术服务实施许可管理。这并不意味着中国芯片工厂将从法案成为法律之日起立即失去所有外国设备的技术支持。
+</p>
+<p>日本国际问题研究所(The Japan Institute of International Affairs)研究员高山嘉显(Yoshiaki Takayama)去年12月23日在 一篇分析文章 中指出，与限制中国购买芯片成品相比，对半导体制造设备实施出口管制可能产生更为持久的影响，因为后者将制约中国本土生产芯片的能力。
+</p>
+<p>他指出，如果无法获得充分的设备维护服务，中国芯片工厂可能面临良率下降，也更难维持设备的正常利用率。独立维修服务商也可能难以完全替代原设备制造商提供的专业技术支持。
+</p>
+<p>“短期内的风险是产能扩张放缓和设备维护更加困难，而不是一夜之间停产，”市场研究机构Counterpoint Research高级分析师里查·阿格拉瓦尔(Richa Agrawal)在去年12月23日发表的 一篇分析文章 中说。
+</p>
+<p>虽然新的出口管制措施短期内可能制约中国半导体产能，但一些分析人士认为，这些措施也可能促使中国加快研发国产半导体制造设备。
+</p>
+<p>华盛顿咨询机构DGA集团(DGA Group)合伙人、科技政策专家保罗·特廖洛(Paul Triolo)在给美国之音(VOA)提供书面评论时说，美国新一轮管制措施正在推动中国企业构建完整的自主AI技术体系。
+</p>
+<p>“四年多来的美国出口管制已经激励中国本土半导体和AI产业加强创新、向价值链上游发展，并在全球范围内与美国企业展开竞争，”特廖洛说。
+</p>
+<p>他预计，2027年，中国企业将继续在先进芯片制造、高带宽存储器(HBM)以及相关软件技术方面取得进展。
+</p>
+<p>不过，实现国产替代设备的大规模商业化应用仍然是一项挑战。半导体行业研究机构SemiAnalysis去年12月援引业内消息估算，由于关键零部件短缺，中国2026年国产浸没式深紫外光刻机的产量可能仅为五台左右。该机构认为，中国仍需要多年时间才能缩小国产设备与阿斯麦产品之间的性能差距。
+</p>
+<p>阿斯麦公司去年12月22日在一份声明中也表示担忧，对其在中国开展的设备维护业务施加限制，可能给公司的知识产权和专业技术带来风险，并加速替代设备的研发。
+</p>
+<p>美国国会的这项立法也会给荷兰和日本的半导体设备制造商带来新的挑战。这些企业不仅可能失去部分销售收入，还可能因遵守美国更严格的出口管制措施而面临来自北京的压力。
+</p>
+<p>日本2023年开始对23类半导体制造设备实施出口管制。荷兰政府则于2024年9月扩大了先进深紫外光刻设备的出口许可管制范围。美国最新的立法可能推动这两个国家进一步收紧有关管制措施。
+</p>
+<p>中国商务部去年12月25日表示，中方坚决反对美国国会的有关立法，并将采取反制措施。据路透社星期五报道，北京一直在考虑对稀土出口实施更大范围的限制，不过，截至发稿时，中方尚未公布这类新措施。
+</p>
+<p>特廖洛对美国之音表示，美国进一步限制中国获取美国技术以及北京可能采取的反制措施，其影响可能不仅限于半导体制造商，还可能波及美国扩大AI基础设施建设所需要的关键原材料供应。
+</p>
+<p>特廖洛认为，自2022年以来，美国对华出口管制对中国研发新一代AI模型的限制作用相对有限，而相关政策所带来的代价不断增加。他警告说，如果双方在缺乏明确战略目标的情况下继续升级对抗，美中两国的AI技术生态体系可能加速分化。
+</p>
+<p>“危险在于，双方都认为自己在对抗升级中占据优势，从而推行给两国经济造成重大损害的政策，而华盛顿和北京都没有明确的降温途径，”特廖洛说。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe79ff7e1-1d27-462b-47a7-08de3cb97958_cx19_cy22_cw16_w66_r5.jpg&q=75"/>
+</p>
+<p align="center"><em>16x9 Image</em>
+</p>]]></content>
+    <link href="https://www.voachinese.com/a/new-us-chip-curbs-expose-china-s-reliance-on-foreign-equipment-and-technical-expertise-20270101/8242808.html"/>
+    <summary>美国一项全面加强技术出口管制的法案星期五(1月1日)生效，旨在进一步巩固美国在芯片供应链与核心技术上的主导地位、守住安全与产业优势；新法也给中国半导体产业的自主化带来考验：中国芯片制造商不仅得想办法用国产设备替换外国设备，还必须在外国设备、零部件及技术支持进一步受限的情况下，设法维持现有工厂正常运转。</summary>
+    <category term="科技"/>
+    <category term="美中经贸"/>
+    <category term="每日要闻"/>
+    <published>2027-01-01T21:14:17+00:00</published>
+  </entry>
   <entry>
     <id>https://www.voachinese.com/a/select-committee-releases-report-on-chinese-cellular-modules-in-critical-us-infrastructure-20270101/8242794.html</id>
     <title>众院中国问题特设委员会就关键基础设施使用中国蜂窝模块风险发布报告</title>
@@ -1153,22 +1235,6 @@
     <published>2026-12-31T04:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.voachinese.com/a/cuba-update-20261230/8242003.html</id>
-    <title>特朗普总统：卢比奥正与古巴政权保持频繁沟通，传达美方条件</title>
-    <updated>2026-12-31T02:00:00+00:00</updated>
-    <author>
-      <name>美国之音</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F58dadf44-1e1f-4764-230f-08df5c3da72b_tv_b1_w250_r1.jpg&q=75"/>
-</p>
-<p>美国总统特朗普12月29日晚上与“美洲之盾”国家的十四位领导人在海湖庄园举行会议，特朗普表示，美国希望看到一个自由的古巴，而在星期一对哈瓦那海军基地发动袭击后，他已指示国务卿卢比奥向古巴政权传递美国的条件，卢比奥与古巴政权每小时进行通话。
-</p>]]></content>
-    <link href="https://www.voachinese.com/a/cuba-update-20261230/8242003.html"/>
-    <summary>美国总统特朗普12月29日晚上与“美洲之盾”国家的十四位领导人在海湖庄园举行会议，特朗普表示，美国希望看到一个自由的古巴，而在星期一对哈瓦那海军基地发动袭击后，他已指示国务卿卢比奥向古巴政权传递美国的条件，卢比奥与古巴政权每小时进行通话。</summary>
-    <category term="每日视频新闻"/>
-    <published>2026-12-31T02:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.voachinese.com/a/fireworks-music-mark-celebrations-as-world-welcomes-2027-20261231/8242374.html</id>
     <title>全球各地陆续迎接2027年 烟花音乐同庆</title>
     <updated>2026-12-31T20:09:27+00:00</updated>
@@ -1245,46 +1311,6 @@
     <published>2026-12-31T00:22:53+00:00</published>
   </entry>
   <entry>
-    <id>https://www.voachinese.com/a/doj-reportedly-has-been-investigating-how-a-chinese-lawyer-attempted-to-use-sexual-enticement-to-compromise-us-diplomats-in-china-20261230/8241979.html</id>
-    <title>美司法部据报调查一名为美国律所工作的中国律师如何试图色诱腐蚀美驻华外交官</title>
-    <updated>2026-12-30T21:45:37+00:00</updated>
-    <author>
-      <name>美国之音</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2FFE59C58E-4396-467A-BA15-0F2C66E3EA1C_w250_r1_s.jpg&q=75"/>
-</p>
-<p align="center"><em>资料照片：一名保安人员站在美国驻中国大使馆签证处的指示牌旁。（2021年9月6日）</em>
-</p>
-<p>媒体报道说，美国司法部一直在调查曾为一家美国顶级律师事务所工作的一名中国籍律师如何在中国情报机构指示下，试图以建立两性关系的方式腐蚀驻北京的美国外交官。司法部拒绝证实或否认是否存在正在进行的调查。
-</p>
-<p>《纽约时报》(The New York Times)星期三(12月30日)最早披露了这一消息，《彭博法律》(Bloomberg Law)、《金融时报》(Financial Times)、《纽约邮报》(New York Post)等媒体也报道了此事。
-</p>
-<p>根据报道，联邦当局2024年警告著名律师事务所威尔默黑尔(WilmerHale)说，在其北京办事处工作的中国籍律师刘婷婷(音译，Tingting Liu)与中国情报机构有联系，而美国政府当时试图了解她对美国驻华大使馆构成的风险范围究竟有多大。
-</p>
-<p>根据威尔默黑尔自己的官网介绍，这是“一家领先的国际律师事务所，从事政府与商业交汇领域的工作，为从金融、生命科学到科技等一系列产业的客户提供支持”。
-</p>
-<p>《纽约时报》说，威尔默黑尔以闭门方式迅速采取措施，悄悄解聘了刘婷婷，并急忙评估是否有客户受到伤害，同时开始配合司法部的调查。
-</p>
-<p>《彭博法律》报道说，威尔默黑尔2024年关闭了其北京办事处。这则报道说，威尔默黑尔表示，根据审议以及与美国政府的沟通，该律师事务所判定，刘婷婷当时并不是针对该律师事务所或其客户，而是试图接近驻北京的美国政府官员。
-</p>
-<p>根据报道，刘婷婷受聘于威尔默黑尔超过10年，自2025年3月后，她受聘于英国律师事务所罗夏信(Stephenson Harwood)的新加坡分部。目前罗夏信有关刘婷婷的简历页面已无法读取。
-</p>
-<p>《纽约时报》援引一名美国执法官员的话说，她最近去过泰国，但是突然离开，可能是前往中国。
-</p>
-<p>司法部星期三在回复美国之音(VOA)置评请求时说：“作为总体政策，本部既不证实也不否认是否存在正在进行的调查。”
-</p>
-<p>在媒体报道这起涉及间谍疑云的调查之际，与美国芯片制造巨头英伟达(NVIDIA)首席执行官黄仁勋(Jensen Huang)有关的轩然大波仍未平息。黄仁勋被曝光与新加坡云计算公司Megaspeed的中国籍高管黄乐(Alice Huang)发生了婚外情，而黄乐据称有可能是中国的情报资产，同时有报道称，美国虽有限制措施，但英伟达先进芯片仍流入了中国，包括通过Megaspeed这样的公司把包含英伟达芯片的服务器转运至中国。
-</p>
-<p>英伟达风波促使参众两院赶在本届国会任期即将结束之际通过了《出口管制现代化法案》(Export Controls Modernization Act)，这部跨党派法案旨在加强对中国和其他受关注国家出口先进超级智能(通常称人工智能或AI)芯片的管控。唐纳德·特朗普(Donald Trump)总统星期日表示，他不会签署这部法案。他强调这一法案没有必要，而且还会严重损害美中关系，但是特朗普表示，他也不会行使否决权，而是让其在没有总统签字的情况下自动成为法律。
-</p>]]></content>
-    <link href="https://www.voachinese.com/a/doj-reportedly-has-been-investigating-how-a-chinese-lawyer-attempted-to-use-sexual-enticement-to-compromise-us-diplomats-in-china-20261230/8241979.html"/>
-    <summary>媒体报道说，美国司法部一直在调查曾为一家美国顶级律师事务所工作的一名中国籍律师如何在中国情报机构指示下，试图以建立两性关系的方式腐蚀驻北京的美国外交官。司法部拒绝证实或否认是否存在正在进行的调查。</summary>
-    <category term="法律"/>
-    <category term="美中关系"/>
-    <category term="每日要闻"/>
-    <published>2026-12-30T21:45:37+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.voachinese.com/a/8242410.html</id>
     <title>VOA今日焦点 (2026年12月31日) 特朗普总统就对古巴军事行动 向国会提交通知</title>
     <updated>2026-12-31T22:31:34+00:00</updated>
@@ -1342,6 +1368,22 @@
     <summary>中国总理李强签署国务院令，新版《反间谍法》实施细则将于2月1日施行。“敌对势力”定义模糊，仅表示接受任务、取得非机密资料，甚至与间谍无关的行为都可能受罚，被批为对付境外人士的“口袋罪”。台湾人与境外人士赴中风险大增。</summary>
     <category term="矢板明夫印太时事三分钟"/>
     <published>2026-12-31T13:57:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.voachinese.com/a/cuba-update-20261230/8242003.html</id>
+    <title>特朗普总统：卢比奥正与古巴政权保持频繁沟通，传达美方条件</title>
+    <updated>2026-12-31T02:00:00+00:00</updated>
+    <author>
+      <name>美国之音</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F58dadf44-1e1f-4764-230f-08df5c3da72b_tv_b1_w250_r1.jpg&q=75"/>
+</p>
+<p>美国总统特朗普12月29日晚上与“美洲之盾”国家的十四位领导人在海湖庄园举行会议，特朗普表示，美国希望看到一个自由的古巴，而在星期一对哈瓦那海军基地发动袭击后，他已指示国务卿卢比奥向古巴政权传递美国的条件，卢比奥与古巴政权每小时进行通话。
+</p>]]></content>
+    <link href="https://www.voachinese.com/a/cuba-update-20261230/8242003.html"/>
+    <summary>美国总统特朗普12月29日晚上与“美洲之盾”国家的十四位领导人在海湖庄园举行会议，特朗普表示，美国希望看到一个自由的古巴，而在星期一对哈瓦那海军基地发动袭击后，他已指示国务卿卢比奥向古巴政权传递美国的条件，卢比奥与古巴政权每小时进行通话。</summary>
+    <category term="每日视频新闻"/>
+    <published>2026-12-31T02:00:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.voachinese.com/a/latin-american-leaders-express-support-for-trump-over-actions-in-cuba-20261230/8242173.html</id>

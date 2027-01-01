@@ -1,3 +1,43 @@
+### Dual tropical systems form near Queensland as weekend storms expected
+
+*2027-01-01 21:33｜Hannah Walsh and Lachlan Ford*
+
+Cape York in Far North Queensland is flanked by two tropical systems that could develop into cyclones by Monday.
+
+標籤：Weather、Public Emergencies
+
+
+---
+### Canberra orchestra program connecting generations through music
+
+*2027-01-01 21:24｜Caitlin Maloney*
+
+The Canberra Symphony Orchestra's Future Pathways Program provides opportunities for students to develop their technical and performance skills, while being mentored by professional musicians.
+
+標籤：Orchestral Music、Music、Music Education
+
+
+---
+### Rainstorm postpones California's Rose Bowl game
+
+*2027-01-01 21:23*
+
+One of the most famous college American football games, the Rose Bowl, has been postponed for the first time in its history due to torrential rain in California.
+
+標籤：American Football、Sport
+
+
+---
+### Army beats navy in lesser-known Sydney Hobart competition
+
+*2027-01-01 21:15｜Ashleigh Barraclough*
+
+The Oggin Cup is a race within a race — it's the army versus the navy. And this year, the army came out on top.
+
+標籤：Sailing、Defence Forces、Sport
+
+
+---
 ### Brisbane International to carry on during Olympic redevelopment
 
 *2027-01-01 21:06｜Jessica Stewart*
@@ -203,43 +243,3 @@ SA Health says it has supplied items to police for forensic testing after an inc
 Dual-premiership winner Dean Rodney Ashman, known as Rod, has died aged 72.
 
 標籤：AFL、Sport、Australian Rules Football
-
-
----
-### Alex de Minaur begins 2027 against Argentine in Brisbane
-
-*2027-01-01 08:20*
-
-Alex de Minaur will launch his revamped Australian Open campaign against Argentina's Thiago Agustin Tirante at the Brisbane International.
-
-標籤：Tennis、Sport
-
-
----
-### India's heaviest snowfall in decades claims 72 lives in Kashmir
-
-*2027-01-01 07:47｜Libby Hogan and Bhat Burhan*
-
-At least 72 people have been killed by a massive avalanche in a remote village in Indian-administered Kashmir, after "too much snow" fell.
-
-標籤：Avalanches、Snow
-
-
----
-### One dead, three serious after Great Ocean Road crash
-
-*2027-01-01 07:47*
-
-A car and truck collided on the tourist road on New Year's afternoon.
-
-標籤：Road Accidents and Incidents
-
-
----
-### Former MP's 9/11 comments labelled 'absurd and offensive'
-
-*2027-01-01 06:53｜Sara Tomevska*
-
-Nick Minchin, a former finance minister and the former Australian consul-general in New York, has questioned whether American Airlines flight 77 flew into the Pentagon on September 11.
-
-標籤：Conspiracy Theories、Federal Government、Disinformation and Misinformation

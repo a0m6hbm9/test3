@@ -2438,6 +2438,8 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 米歇爾.朱諾-卡蘇亞曾經在九零年代擔任加拿大安全情報機構（CSIS）的亞太區主任，研究中國在加拿大的影響力超過三十年。
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/lai-ching-de-70319.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
+
 
 ---
 ### 俄羅斯入侵烏克蘭
@@ -2857,6 +2859,8 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 加拿大宣布追加撥款 1.17 億加元，以實施新的移民措施，歡迎來自烏克蘭的難民。
 
 這筆資金將被用于建立新的移民途徑，加快申請處理，并在新移民抵達加拿大后提供支持。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/lai-ching-de-70319.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
 
 
 ---
@@ -3444,6 +3448,8 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 Radio Canada International.
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/lai-ching-de-70319.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
+
 
 ---
 ### 加拿大礦業公司在美國空襲古巴后股價暴漲90%
@@ -3904,7 +3910,7 @@ PEQ項目曾于2025年11月被叫停，取而代之的是 技術工人甄選項�
 
 上周六，社區領袖、政界人士及大批民眾游行穿過布魯克林大橋（Brooklyn Bridge），呼吁為梁杰財伸張正義，他的部分家屬也參加了游行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fnew-york-jie-cai-manifestation-mamdani-violence.jpg&q=75"></div><p align="center"><em>民眾游行呼吁為梁杰財伸張正義。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/new-york-jie-cai-manifestation-mamdani-violence.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>民眾游行呼吁為梁杰財伸張正義。</em></p>
 
 上周六，大批民眾游行呼吁為梁杰財伸張正義，他的家屬也參加了游行。 照片：Getty Images / Ryan Murphy
 
@@ -4803,6 +4809,8 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 相較于漢坦病毒，五月在剛果民主共和國暴發的 伊波拉疫情 卻未有迅即受控，并演變為一場嚴重的人道主義危機。受限于當地脆弱的醫療設施與持續的武裝沖突，疫情迅速呈指數級擴散，成為有記錄以來規模第二大、擴散速度最快的伊波拉 疫情。截至12月底，剛果民主共和國全國累計確診病例已突破1.3萬例，死亡人數超過7000人，病死率高達約50%。
 
 Radio Canada International.
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/lai-ching-de-70319.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
 
 
 ---
@@ -5858,6 +5866,8 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Reuters / Ann Wang
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/lai-ching-de-70319.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
+
 
 ---
 ### 【評論】特朗普親自施壓，黃仁勛復職，對中國AI發展是利好消息？
@@ -6057,3 +6067,5 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。 照片：Radio-Canada / Yan Liang / RCI
 
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/lai-ching-de-70319.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>

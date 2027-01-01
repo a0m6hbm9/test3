@@ -152,7 +152,7 @@
 
 2026/12/31 13:05 / 武廷融 綜合報導 / 臺北市
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F57%2F70%2Fa0%2F47%2F5770a047f96d669288eb7caca60566c5.webp&q=75"></div><p align="center"><em>(圖/資料照片)</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/57/70/a0/47/5770a047f96d669288eb7caca60566c5.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
 
 有民眾在國發會公共政策網路參與平台提案「建請兩蔣遺體火化及安葬處置」，以終結國家資源的長期特權配置。該提案在短短8天內就達標，內政部今(31)日表示，將與國防部會商處理程序。而台北市長蔣萬安則表態，希望中央能以尊重歷史和家屬意見為原則。
 
@@ -196,7 +196,7 @@
 
 2026/12/30 15:46 / 林彥廷 綜合報導 / 高雄市
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fd3%2Fcc%2F63%2F0f%2Fd3cc630fc6154ba4ad2564dde0905e1b.webp&q=75"></div><p align="center"><em>圖 / 高雄市政府農業局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fd3%2Fcc%2F63%2F0f%2Fd3cc630fc6154ba4ad2564dde0905e1b.webp&q=75"></div><p align="center"><em>圖 / 高雄市政府農業局</em></p>
 
 高雄市政府農業局輔導內門區農會將於116年2月7日農曆大年初二，在內門南海紫竹寺舉辦「初二歡喜回娘家，喜氣洋洋呷辦桌」活動，預計席開300桌，每桌定價8,200元，邀請民眾攜家帶眷來內門，享受總舖師精心烹調的辦桌佳餚，感受熱鬧的新春團圓氣氛。 圖 / 高雄市政府農業局
 

@@ -2438,6 +2438,8 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 米歇爾.朱諾-卡蘇亞曾經在九零年代擔任加拿大安全情報機構（CSIS）的亞太區主任，研究中國在加拿大的影響力超過三十年。
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/lai-ching-de-70319.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
+
 
 ---
 ### 俄羅斯入侵烏克蘭
@@ -2857,6 +2859,8 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 加拿大宣布追加撥款 1.17 億加元，以實施新的移民措施，歡迎來自烏克蘭的難民。
 
 這筆資金將被用于建立新的移民途徑，加快申請處理，并在新移民抵達加拿大后提供支持。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/lai-ching-de-70319.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
 
 
 ---
@@ -3443,6 +3447,8 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 面對批評，卡尼本月表示，視中國為戰略伙伴而非停止對話， 可令加拿大對中國擁有一定”談判籌碼” 。
 
 Radio Canada International.
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/lai-ching-de-70319.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
 
 
 ---
@@ -4804,6 +4810,8 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 Radio Canada International.
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/lai-ching-de-70319.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
+
 
 ---
 ### 11歲男童成蒙古國藏傳佛教領袖
@@ -5858,6 +5866,8 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Reuters / Ann Wang
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/lai-ching-de-70319.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
+
 
 ---
 ### 【評論】特朗普親自施壓，黃仁勛復職，對中國AI發展是利好消息？
@@ -6057,6 +6067,8 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。 照片：Radio-Canada / Yan Liang / RCI
 
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/lai-ching-de-70319.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
 
 
 ---
@@ -6545,3 +6557,57 @@ Steven Neu （網名：老牛）是艾省卡爾加里某石油公司付總裁，
 他分析說，25%投票希望舉行獨立公投的選民中，有些人是希望能給聯邦政府發出明確的不滿信號 — 估計這個可能占到其中的一半。然后，也有一部分藏著一個心思，就是希望艾省獨立，并且加入美國。所以，從公投數字可以看出來，艾省獨立是不可能的。
 
 他還認為，75%的艾省人投了留在加拿大，很大一部分人有很直覺的愛國主義，對加拿大人身份的認同和自豪，理性的成分真可能比那25%的人少。
+
+
+---
+### 賴清德新年致辭：”臺灣制造“與”中國制造“截然不同；承諾維護臺海和平
+
+*2027-01-01 21:57*
+
+新年致辭中，習近平呼吁“和平統一”，而賴清德則稱，臺灣與中國互不隸屬，雙方都有責任維護臺海現狀。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/lai-ching-de-70319.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
+
+2027年1月1日，臺灣總統賴清德發表新年致辭。 照片：AP / Chiang Ying-ying
+
+2027年1月1日，臺灣總統賴清德發表新年致辭。
+
+照片：AP / Chiang Ying-ying
+
+新年第一天，臺灣領導人賴清德（Lai Ching-te）發表新年致辭，呼吁與中國大陸實現和平并維持現狀。
+
+他今年致辭的主題是 以實力守護和平，以繁榮照顧人民 。
+
+賴清德在講話中稱，臺灣人民有權追求一種基于自由、民主和人權的生活方式；這不應被視為挑釁。
+
+中國一直聲稱臺灣是其領土的一部分，但臺灣當局認為，中華民國與中華人民共和國互不隸屬。
+
+近年來，隨著中國頻繁派遣軍機和公務船只前往臺灣周邊，并多次舉行針對臺灣的軍事演習，兩岸緊張局勢不斷加劇。
+
+在新年前夕，中國國家主席習近平呼吁實現 和平統一 ，并敦促臺灣民眾參與到這一進程中來。
+
+賴清德講話中強調，臺灣追求和平，但也指出， 和平不能僅靠一紙協議 ， 和平需要實力 。臺灣必須具備自我防衛能力。
+
+他強調： 面對中國大陸日益增長的威脅，臺灣必須持續強化國防能力，提升全社會防衛韌性，完善國家安全法制，增強經濟韌性，并深化與民主國家的合作。
+
+臺灣是人工智能計算所需關鍵計算機芯片的主要供應地。
+
+他提到，今年恰逢臺積電（TSMC）成立40周年；該公司生產了全球超過90%的最尖端芯片。
+
+此外，他還針對美國當選總統唐納德·特朗普（Donald Trump）近期將臺灣與中國大陸混為一談的言論進行了反駁。
+
+雖然沒有點名特朗普，但賴清德表示： ‘臺灣制造’（Made in Taiwan）與‘中國制造’（Made in China）截然不同——千萬不可混為一談！
+
+在經濟方面，賴清德致辭中稱，預計2027年經濟增長率為6.51%，人均GDP超過五萬美元。
+
+他還強調，臺灣拓展國際貿易伙伴關系，與美國、日本等國簽署貿易協議。同時在國內，承諾加薪、減稅、增加福利等舉措。
+
+最后，他還提出推動「文化多元、世界臺灣」的新願景
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/nouvel-an-2027-taipei-taiwan.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>Des feux d’artifice éclatent autour de la tour Taipei 101.</em></p>
+
+2027年1月1日，臺北標志性建筑101大廈煙花迎接新一年。 照片：Reuters / Tsai Hsin-Han
+
+2027年1月1日，臺北標志性建筑101大廈煙花迎接新一年。
+
+照片：Reuters / Tsai Hsin-Han

@@ -2438,6 +2438,8 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 米歇爾.朱諾-卡蘇亞曾經在九零年代擔任加拿大安全情報機構（CSIS）的亞太區主任，研究中國在加拿大的影響力超過三十年。
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/lai-ching-de-70319.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
+
 
 ---
 ### 俄羅斯入侵烏克蘭
@@ -2857,6 +2859,8 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 加拿大宣布追加撥款 1.17 億加元，以實施新的移民措施，歡迎來自烏克蘭的難民。
 
 這筆資金將被用于建立新的移民途徑，加快申請處理，并在新移民抵達加拿大后提供支持。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/lai-ching-de-70319.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
 
 
 ---
@@ -3443,6 +3447,8 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 面對批評，卡尼本月表示，視中國為戰略伙伴而非停止對話， 可令加拿大對中國擁有一定”談判籌碼” 。
 
 Radio Canada International.
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/lai-ching-de-70319.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
 
 
 ---
@@ -4804,6 +4810,8 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 Radio Canada International.
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/lai-ching-de-70319.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
+
 
 ---
 ### 11歲男童成蒙古國藏傳佛教領袖
@@ -5858,6 +5866,8 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Reuters / Ann Wang
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/lai-ching-de-70319.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
+
 
 ---
 ### 【評論】特朗普親自施壓，黃仁勛復職，對中國AI發展是利好消息？
@@ -6057,3 +6067,5 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。 照片：Radio-Canada / Yan Liang / RCI
 
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/lai-ching-de-70319.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>

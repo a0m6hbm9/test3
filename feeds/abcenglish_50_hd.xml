@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2027-01-01T21:06:30+00:00</updated>
+  <updated>2027-01-01T21:33:22+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,65 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-02/two-potential-lows-forming-either-side-qld-cape-york/107549636</id>
+    <title>Dual tropical systems form near Queensland as weekend storms expected</title>
+    <updated>2027-01-01T21:33:22+00:00</updated>
+    <author>
+      <name>Hannah Walsh and Lachlan Ford</name>
+    </author>
+    <content type="html"><![CDATA[<p>Cape York in Far North Queensland is flanked by two tropical systems that could develop into cyclones by Monday.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-02/two-potential-lows-forming-either-side-qld-cape-york/107549636"/>
+    <summary>Cape York in Far North Queensland is flanked by two tropical systems that could develop into cyclones by Monday.</summary>
+    <category term="Weather"/>
+    <category term="Public Emergencies"/>
+    <published>2027-01-01T21:33:22+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-02/act-orchestra-program-connecting-generations-through-music/107526944</id>
+    <title>Canberra orchestra program connecting generations through music</title>
+    <updated>2027-01-01T21:24:11+00:00</updated>
+    <author>
+      <name>Caitlin Maloney</name>
+    </author>
+    <content type="html"><![CDATA[<p>The Canberra Symphony Orchestra's Future Pathways Program provides opportunities for students to develop their technical and performance skills, while being mentored by professional musicians.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-02/act-orchestra-program-connecting-generations-through-music/107526944"/>
+    <summary>The Canberra Symphony Orchestra's Future Pathways Program provides opportunities for students to develop their technical and performance skills, while being mentored by professional musicians.</summary>
+    <category term="Orchestral Music"/>
+    <category term="Music"/>
+    <category term="Music Education"/>
+    <published>2027-01-01T21:24:11+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-02/rose-bowl-football-postponed-rainstorm-southern-california/107551014</id>
+    <title>Rainstorm postpones California's Rose Bowl game</title>
+    <updated>2027-01-01T21:23:30+00:00</updated>
+    <content type="html"><![CDATA[<p>One of the most famous college American football games, the Rose Bowl, has been postponed for the first time in its history due to torrential rain in California.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-02/rose-bowl-football-postponed-rainstorm-southern-california/107551014"/>
+    <summary>One of the most famous college American football games, the Rose Bowl, has been postponed for the first time in its history due to torrential rain in California.</summary>
+    <category term="American Football"/>
+    <category term="Sport"/>
+    <published>2027-01-01T21:23:30+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-02/army-beats-navy-sydney-hobart-yacht-race/107550094</id>
+    <title>Army beats navy in lesser-known Sydney Hobart competition</title>
+    <updated>2027-01-01T21:15:33+00:00</updated>
+    <author>
+      <name>Ashleigh Barraclough</name>
+    </author>
+    <content type="html"><![CDATA[<p>The Oggin Cup is a race within a race — it's the army versus the navy. And this year, the army came out on top.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-02/army-beats-navy-sydney-hobart-yacht-race/107550094"/>
+    <summary>The Oggin Cup is a race within a race — it's the army versus the navy. And this year, the army came out on top.</summary>
+    <category term="Sailing"/>
+    <category term="Defence Forces"/>
+    <category term="Sport"/>
+    <published>2027-01-01T21:15:33+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-02/brisbane-international-olympic-redevelopments/107523946</id>
     <title>Brisbane International to carry on during Olympic redevelopment</title>
@@ -316,59 +375,5 @@
     <category term="Sport"/>
     <category term="Australian Rules Football"/>
     <published>2027-01-01T08:29:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/alex-de-minaur-begins-2027-against-argentine-in-brisbane/107550442</id>
-    <title>Alex de Minaur begins 2027 against Argentine in Brisbane</title>
-    <updated>2027-01-01T08:20:50+00:00</updated>
-    <content type="html"><![CDATA[<p>Alex de Minaur will launch his revamped Australian Open campaign against Argentina's Thiago Agustin Tirante at the Brisbane International.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/alex-de-minaur-begins-2027-against-argentine-in-brisbane/107550442"/>
-    <summary>Alex de Minaur will launch his revamped Australian Open campaign against Argentina's Thiago Agustin Tirante at the Brisbane International.</summary>
-    <category term="Tennis"/>
-    <category term="Sport"/>
-    <published>2027-01-01T08:20:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/indian-avalanche-worst-snowfall-kashmir-65-killed/107550254</id>
-    <title>India's heaviest snowfall in decades claims 72 lives in Kashmir</title>
-    <updated>2027-01-01T07:47:51+00:00</updated>
-    <author>
-      <name>Libby Hogan and Bhat Burhan</name>
-    </author>
-    <content type="html"><![CDATA[<p>At least 72 people have been killed by a massive avalanche in a remote village in Indian-administered Kashmir, after "too much snow" fell.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/indian-avalanche-worst-snowfall-kashmir-65-killed/107550254"/>
-    <summary>At least 72 people have been killed by a massive avalanche in a remote village in Indian-administered Kashmir, after "too much snow" fell.</summary>
-    <category term="Avalanches"/>
-    <category term="Snow"/>
-    <published>2027-01-01T07:47:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/vic-fatal-truck-car-crash-great-ocean-road/107550398</id>
-    <title>One dead, three serious after Great Ocean Road crash</title>
-    <updated>2027-01-01T07:47:44+00:00</updated>
-    <content type="html"><![CDATA[<p>A car and truck collided on the tourist road on New Year's afternoon.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/vic-fatal-truck-car-crash-great-ocean-road/107550398"/>
-    <summary>A car and truck collided on the tourist road on New Year's afternoon.</summary>
-    <category term="Road Accidents and Incidents"/>
-    <published>2027-01-01T07:47:44+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/victims-son-lashes-former-mp-minchin-conspiracy-theories/107550194</id>
-    <title>Former MP's 9/11 comments labelled 'absurd and offensive'</title>
-    <updated>2027-01-01T06:53:26+00:00</updated>
-    <author>
-      <name>Sara Tomevska</name>
-    </author>
-    <content type="html"><![CDATA[<p>Nick Minchin, a former finance minister and the former Australian consul-general in New York, has questioned whether American Airlines flight 77 flew into the Pentagon on September 11.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/victims-son-lashes-former-mp-minchin-conspiracy-theories/107550194"/>
-    <summary>Nick Minchin, a former finance minister and the former Australian consul-general in New York, has questioned whether American Airlines flight 77 flew into the Pentagon on September 11.</summary>
-    <category term="Conspiracy Theories"/>
-    <category term="Federal Government"/>
-    <category term="Disinformation and Misinformation"/>
-    <published>2027-01-01T06:53:26+00:00</published>
   </entry>
 </feed>
