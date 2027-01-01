@@ -1320,7 +1320,7 @@ Gwendal Poullennec指出，今年新增新北市、新竹縣及新竹市進入�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-13-dsc04987.webp&q=60"></div><p align="center"><em>苗栗公館出磺坑油井步道，自上而下俯瞰纜車軌道遺跡。李台源攝（資料照）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-05-file-1791195830.webp?w=800&ssl=1&quality=70"></div><p align="center"><em>古油井步道的園區最高點可見一座大型抽油設備。簡琬真攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-05-file-1791195830.webp&q=65"></div><p align="center"><em>古油井步道的園區最高點可見一座大型抽油設備。簡琬真攝</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-06-c0007332.webp&q=75"></div><p align="center"><em>導覽人員也針對後方地面的舊纜車軌道遺跡解釋，過去纜車需靠人員用望遠鏡確認才能載運乘客。簡琬真攝</em></p>
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2027-01-01T20:04:00+00:00</updated>
+  <updated>2027-01-01T20:48:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/cuba-marks-revolution-anniversary-amid-questions-over-us-strikes/a-80332345?maca=en-rss-en-all-1573-rdf</id>
+    <title>Cuba marks revolution anniversary amid questions over US strikes</title>
+    <updated>2027-01-01T20:48:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Cuban officials said a US-struck facility made drones for defense. A US intelligence assessment found Cuba received Chinese and Russian support for drone development but no evidence it was preparing to attack the US.
+</p>]]></content>
+    <link href="https://www.dw.com/en/cuba-marks-revolution-anniversary-amid-questions-over-us-strikes/a-80332345?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Cuban officials said a US-struck facility made drones for defense. A US intelligence assessment found Cuba received Chinese and Russian support for drone development but no evidence it was preparing to attack the US.</summary>
+    <category term="News"/>
+    <published>2027-01-01T20:48:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/storm-eric-disrupts-new-year-travel-cuts-power-across-france/a-80332519?maca=en-rss-en-all-1573-rdf</id>
     <title>Storm Eric disrupts New Year travel, cuts power across France</title>
@@ -548,16 +559,5 @@
     <summary>Being lonely is never easy, but it can be especially painful at Christmas. DW has been finding out how loneliness affects us, and what we can do about it.</summary>
     <category term="Germany"/>
     <published>2026-12-23T08:37:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-all-1573-rdf</id>
-    <title>Christmas comes early for Spain's El Gordo lottery winners</title>
-    <updated>2026-12-22T20:34:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Spain's centuries old Christmas lottery has handed out nearly €2.9 billion in prizes, with extravagant celebrations marking one of the country’s most cherished festive traditions.
-</p>]]></content>
-    <link href="https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Spain's centuries old Christmas lottery has handed out nearly €2.9 billion in prizes, with extravagant celebrations marking one of the country’s most cherished festive traditions.</summary>
-    <category term="News"/>
-    <published>2026-12-22T20:34:00+00:00</published>
   </entry>
 </feed>

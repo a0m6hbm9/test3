@@ -32,7 +32,7 @@ The head of the military complex said it housed up to 30 aerial and 50 naval dro
 ---
 ### Staff temporarily pulled out of UK embassy in Iran, says Foreign Office
 
-*2027-01-01 19:10*
+*2027-01-01 20:52*
 
 US President Donald Trump has said there was "nothing imminent" planned against Iran following reports he was considering renewed strikes against the country.
 
@@ -54,11 +54,11 @@ The couple have been in a relationship for a number of years but had not previou
 
 
 ---
-### Russian attacks kill six in Ukraine during new year ceasefire, Kyiv says
+### Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says
 
-*2027-01-01 14:22*
+*2027-01-01 21:01*
 
-The Ukrainian military says six civilians have been killed since the 48-hour truce began on Wednesday evening.
+Ukraine's military says six civilians were killed in Russian attacks during the 48-hour ceasefire, which ended on Friday.
 
 
 ---

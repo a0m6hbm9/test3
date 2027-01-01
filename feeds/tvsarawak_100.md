@@ -264,32 +264,6 @@ Wanita itu diberikan bantuan awal bagi menstabilkan keadaannya sebelum diserahka
 
 
 ---
-### Limbang, Lawas rekod jutaan ketibaan pengunjung
-
-*2027-01-01 03:05｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20270101-AFAZ-LIMBANG-ABDULRAHMANISMAIL-01.jpg&q=75"></div>
-
-LIMBANG, 1 Jan: Bahagian Limbang yang merangkumi daerah Limbang dan Lawas merekodkan jutaan ketibaan pengunjung menerusi empat pintu masuk sempadan sepanjang Januari hingga Oktober 2026.
-
-Timbalan Menteri Kesihatan Awam dan Kerajaan Tempatan Sarawak (Kerajaan Tempatan), Datuk Dr Abdul Rahman Ismail, berkata perkembangan itu memperlihatkan potensi besar bahagian berkenaan sebagai pintu masuk pelancongan dan perdagangan, berikutan kedudukannya yang bersempadan dengan Brunei Darussalam serta menjadi laluan perhubungan ke Sabah.
-
-“Ini menjadikan keseluruhan pergerakan keluar masuk di kedua-dua pintu masuk di Lawas sebanyak 2.8 juta orang,” katanya pada Sambutan Ambang Tahun Baharu 2027 di sini, malam tadi.
-
-Berdasarkan statistik Kompleks Imigresen, Kastam, Kuarantin dan Keselamatan (ICQS), daerah Lawas merekodkan 1.4 juta ketibaan menerusi ICQS Merapok dan Mengkalap, manakala 1.3 juta keberangkatan dicatatkan dalam tempoh sama.
-
-Sementara itu, daerah Limbang merekodkan 1.2 juta ketibaan menerusi ICQS Tedungan dan Pandaruan serta satu juta keberangkatan.
-
-Dr Abdul Rahman berkata, jumlah ketibaan pengunjung yang tinggi itu membuktikan kepentingan sektor pelancongan dalam merancakkan ekonomi tempatan, selain membuka lebih banyak peluang perniagaan kepada masyarakat.
-
-Katanya, penganjuran pelbagai pesta di Bahagian Limbang tidak seharusnya dianggap sebagai pembaziran kerana memberi manfaat ekonomi secara langsung kepada peniaga kecil.
-
-Beliau turut menegaskan usaha menarik lebih ramai pelancong ke Limbang dan Lawas perlu dipertingkatkan bagi merangsang pertumbuhan ekonomi setempat.
-
-“Pesta-pesta ini tidak membazir. Ia memberikan peluang dan pendapatan kepada peniaga-peniaga kecil kita. Kita akan meneruskan pesta ini pada 2027 di bawah jawatankuasa ini,” katanya.
-
-
----
 ### 古晋南市加强社区关怀 守护长者与教师健康
 
 *2027-01-01 09:33｜Bong Yi Sien*
@@ -395,6 +369,32 @@ Beliau turut menegaskan usaha menarik lebih ramai pelancong ke Limbang dan Lawas
 另一方面，安华提醒宗教宣教人士，应以知识、智慧及理性的方式传播伊斯兰教义，避免引发社会紧张。
 
 他强调，践行伊斯兰教义不应仅停留在宣教层面，更应通过实际行动体现，尤其是肩负受托责任的人士，更应以身作则。
+
+
+---
+### Limbang, Lawas rekod jutaan ketibaan pengunjung
+
+*2027-01-01 03:05｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20270101-AFAZ-LIMBANG-ABDULRAHMANISMAIL-01.jpg&q=75"></div>
+
+LIMBANG, 1 Jan: Bahagian Limbang yang merangkumi daerah Limbang dan Lawas merekodkan jutaan ketibaan pengunjung menerusi empat pintu masuk sempadan sepanjang Januari hingga Oktober 2026.
+
+Timbalan Menteri Kesihatan Awam dan Kerajaan Tempatan Sarawak (Kerajaan Tempatan), Datuk Dr Abdul Rahman Ismail, berkata perkembangan itu memperlihatkan potensi besar bahagian berkenaan sebagai pintu masuk pelancongan dan perdagangan, berikutan kedudukannya yang bersempadan dengan Brunei Darussalam serta menjadi laluan perhubungan ke Sabah.
+
+“Ini menjadikan keseluruhan pergerakan keluar masuk di kedua-dua pintu masuk di Lawas sebanyak 2.8 juta orang,” katanya pada Sambutan Ambang Tahun Baharu 2027 di sini, malam tadi.
+
+Berdasarkan statistik Kompleks Imigresen, Kastam, Kuarantin dan Keselamatan (ICQS), daerah Lawas merekodkan 1.4 juta ketibaan menerusi ICQS Merapok dan Mengkalap, manakala 1.3 juta keberangkatan dicatatkan dalam tempoh sama.
+
+Sementara itu, daerah Limbang merekodkan 1.2 juta ketibaan menerusi ICQS Tedungan dan Pandaruan serta satu juta keberangkatan.
+
+Dr Abdul Rahman berkata, jumlah ketibaan pengunjung yang tinggi itu membuktikan kepentingan sektor pelancongan dalam merancakkan ekonomi tempatan, selain membuka lebih banyak peluang perniagaan kepada masyarakat.
+
+Katanya, penganjuran pelbagai pesta di Bahagian Limbang tidak seharusnya dianggap sebagai pembaziran kerana memberi manfaat ekonomi secara langsung kepada peniaga kecil.
+
+Beliau turut menegaskan usaha menarik lebih ramai pelancong ke Limbang dan Lawas perlu dipertingkatkan bagi merangsang pertumbuhan ekonomi setempat.
+
+“Pesta-pesta ini tidak membazir. Ia memberikan peluang dan pendapatan kepada peniaga-peniaga kecil kita. Kita akan meneruskan pesta ini pada 2027 di bawah jawatankuasa ini,” katanya.
 
 
 ---

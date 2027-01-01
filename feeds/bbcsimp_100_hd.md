@@ -26,6 +26,8 @@
 
 賴清德還提到 台灣作家楊双子撰寫、金翎翻譯的《臺灣漫遊錄》 獲頒國際布克獎（International Booker Prize）等民間成就，並說：「我特別鼓勵台灣的年輕世代，要更勇敢地走向世界。」
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5c3c%2Flive%2F861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp&q=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
+
 在涉及兩岸關係的部分，賴清德說，2027年將適逢英國向中國移交香港30週年，「香港的經驗告訴我們，和平不能只靠一紙協定，也不能只寄望強權的承諾。和平必須靠實力，也必須靠共同維護。」
 
 他又同時重申「中華民國和中華人民共和國互不隸屬」，強調台灣人民有權利追求自由、民主與人權的生活方式，這不應被視為挑釁。
@@ -204,7 +206,7 @@
 
 法院同時對恆大集團與恆大地產罰款合共158.2億元人民幣（23.52億美元；749.45億元新台幣）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F58ba%2Flive%2Ff8910550-05e5-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>台灣總統賴清德在台北總統府發表新年講話（1/1/2027）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5c3c%2Flive%2F861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp&q=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
 
 彭博社（Bloomberg）分析稱，頒令恆大地產清盤的裁決說明，在歷經多年的債務違約、資產遭凍結以及子公司破產後，恆大債權人所能獲得的剩餘資產已寥寥無幾。
 
@@ -260,7 +262,7 @@
 
 此外，共和黨的伯尼·莫雷諾（Bernie Moreno）與民主黨的埃莉莎·斯洛特金（Elissa Slotkin）是所謂《聯網汽車安全法》（Connected Vehicle Security Act）的作者之一，他們主張需要禁令保護美國汽車產業免受中國的「生存威脅」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F58ba%2Flive%2Ff8910550-05e5-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>台灣總統賴清德在台北總統府發表新年講話（1/1/2027）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5c3c%2Flive%2F861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp&q=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
 
 他們稱中國國家的大量補貼使其他經濟體處於風險，並指控中國汽車功能如同「輪子上的監控器」，收集美國人與敏感地點的數據。
 
@@ -494,7 +496,7 @@
 
 「我曾經擔心自己無法再說話或唱歌。但我獲得了第二次機會，對此我永遠心存感激。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F58ba%2Flive%2Ff8910550-05e5-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>台灣總統賴清德在台北總統府發表新年講話（1/1/2027）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5c3c%2Flive%2F861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp&q=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
 
 「我以為一切到此為止，但我獲得了第二次機會。」
 
@@ -1086,6 +1088,8 @@ BBC新聞已聯繫Take-Two Interactive尋求進一步回應。
 
 *2026-12-30 03:29｜伊恩·莫瓦特—凱西（Ian Mowat-Casey）*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5c3c%2Flive%2F861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp&q=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
+
 圖像加註文字， 這名男童的父母最初拒絕接受達賴喇嘛認定他為第十世哲布尊丹巴呼圖克圖。
 
 一名在美國出生的11歲男童，在蒙古國首都烏蘭巴托一座寺院舉行的儀式後，成為蒙古地位最高的佛教領袖。
@@ -1103,8 +1107,6 @@ BBC新聞已聯繫Take-Two Interactive尋求進一步回應。
 北京星期二發出警告，敦促蒙古尊重中國的立場，並「抵制干涉」。
 
 這名男童於2015年5月出生，公開身份僅以阿勒坦納爾（A. Altannar）為人所知。他出生於美國，來自蒙古一個顯赫家族，是一對雙胞胎男孩的其中一人。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F58ba%2Flive%2Ff8910550-05e5-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>台灣總統賴清德在台北總統府發表新年講話（1/1/2027）</em></p>
 
 達賴喇嘛2016年訪問蒙古期間，首次認定他為第十世博格多格根活佛，但這項決定直到2023年才公開。
 

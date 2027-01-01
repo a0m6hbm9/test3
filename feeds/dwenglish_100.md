@@ -1,3 +1,13 @@
+### Cuba marks revolution anniversary amid questions over US strikes
+
+*2027-01-01 20:48*
+
+Cuban officials said a US-struck facility made drones for defense. A US intelligence assessment found Cuba received Chinese and Russian support for drone development but no evidence it was preparing to attack the US.
+
+標籤：News
+
+
+---
 ### Storm Eric disrupts New Year travel, cuts power across France
 
 *2027-01-01 20:04*
@@ -985,13 +995,3 @@ Inflation in the eurozone and the United States has remained high, forcing the E
 AI systems are now producing proposed proofs for some of mathematics' hardest problems. Fields Medal winner Peter Scholze says he has never typed a prompt. He explains why, and what he thinks the machines are missing.
 
 標籤：Science
-
-
----
-### Why music is good for the brain
-
-*2026-12-07 15:49*
-
-The "Notes and Neurons" concert series explores how music can support brain health, emotional connection and even prevent disease. Researchers hope to gain new insights with the help of audiences.
-
-標籤：Culture

@@ -1,3 +1,13 @@
+### Cuba marks revolution anniversary amid questions over US strikes
+
+*2027-01-01 20:48*
+
+Cuban officials said a US-struck facility made drones for defense. A US intelligence assessment found Cuba received Chinese and Russian support for drone development but no evidence it was preparing to attack the US.
+
+標籤：News
+
+
+---
 ### Storm Eric disrupts New Year travel, cuts power across France
 
 *2027-01-01 20:04*
@@ -485,13 +495,3 @@ A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Chr
 Being lonely is never easy, but it can be especially painful at Christmas. DW has been finding out how loneliness affects us, and what we can do about it.
 
 標籤：Germany
-
-
----
-### Christmas comes early for Spain's El Gordo lottery winners
-
-*2026-12-22 20:34*
-
-Spain's centuries old Christmas lottery has handed out nearly €2.9 billion in prizes, with extravagant celebrations marking one of the country’s most cherished festive traditions.
-
-標籤：News

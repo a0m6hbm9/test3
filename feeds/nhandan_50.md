@@ -1304,6 +1304,12 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 12月28日下午，越南政府总理黎明兴离开中国广西壮族自治区桂林市，结束出席湄公河—澜沧江合作第五次领导人会议之行。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo1isEihuq7s68KPm5ONcxA2HkO3i02eaoDnB-9VyY4dbg%2F01-9522.jpg.webp&q=75"></div>
+
+2027年01月01日星期五 11:49
+
+数万名当地居民和游客涌向顺化市文化体育广场，沉浸在跨年音乐会热闹非凡的氛围中，等待着2027年新年的到来。
+
 標籤：政府总理、黎明兴、湄公河—澜沧江合作第五次领导人会议、中国广西、'政府总理、中国广西'
 
 

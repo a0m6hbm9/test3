@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2027-01-01T20:33:23+00:00</updated>
+  <updated>2027-01-01T21:06:30+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,53 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-02/brisbane-international-olympic-redevelopments/107523946</id>
+    <title>Brisbane International to carry on during Olympic redevelopment</title>
+    <updated>2027-01-01T21:06:30+00:00</updated>
+    <author>
+      <name>Jessica Stewart</name>
+    </author>
+    <content type="html"><![CDATA[<p>The Queensland Tennis Centre is set for a significant transformation ahead of Brisbane 2032, including a new 3,000-seat show court arena and another 12 match courts.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-02/brisbane-international-olympic-redevelopments/107523946"/>
+    <summary>The Queensland Tennis Centre is set for a significant transformation ahead of Brisbane 2032, including a new 3,000-seat show court arena and another 12 match courts.</summary>
+    <category term="Tennis"/>
+    <published>2027-01-01T21:06:30+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-02/single-officer-police-station-victoria-birregurra/107402890</id>
+    <title>Life as a small town's only police officer</title>
+    <updated>2027-01-01T21:00:27+00:00</updated>
+    <author>
+      <name>Harrison Tippet</name>
+    </author>
+    <content type="html"><![CDATA[<p>Joshua Goonan is Birregurra's sole police officer. It's a job where he has to balance being an authority figure with being a community member.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-02/single-officer-police-station-victoria-birregurra/107402890"/>
+    <summary>Joshua Goonan is Birregurra's sole police officer. It's a job where he has to balance being an authority figure with being a community member.</summary>
+    <category term="Human Interest"/>
+    <category term="Police"/>
+    <category term="Regional Communities"/>
+    <published>2027-01-01T21:00:27+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-02/family-donates-ultrasound-to-adelaide-wildlife-clinic/107546902</id>
+    <title>Donated ultrasound a family legacy in action for Adelaide wildlife</title>
+    <updated>2027-01-01T20:43:36+00:00</updated>
+    <author>
+      <name>Matthew Ward Agius</name>
+    </author>
+    <content type="html"><![CDATA[<p>Pretzel is an orphaned koala joey with pneumonia, but his weekly check-ups are being boosted by having a state-of-the-art ultrasound available at an Adelaide wildlife clinic.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-02/family-donates-ultrasound-to-adelaide-wildlife-clinic/107546902"/>
+    <summary>Pretzel is an orphaned koala joey with pneumonia, but his weekly check-ups are being boosted by having a state-of-the-art ultrasound available at an Adelaide wildlife clinic.</summary>
+    <category term="Animals"/>
+    <category term="Veterinary Medicine"/>
+    <category term="Endangered and Protected Species"/>
+    <category term="Human Interest"/>
+    <published>2027-01-01T20:43:36+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-02/exotic-macaw-is-mums-best-friend-and-reason-to-leave-house/107473114</id>
     <title>Exotic macaw becomes caregiving mum's friend and avenue to step outside</title>
@@ -56,7 +103,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-02/hidden-history-of-australian-heritage-cinemas-and-theatres/107447534</id>
-    <title>History of cinemas and theatres spared by 'demolition spree' unearthed</title>
+    <title>Historical submarine engine and circus tank hidden beneath Sydney's theatres</title>
     <updated>2027-01-01T20:02:25+00:00</updated>
     <author>
       <name>Shannon Corvo</name>
@@ -101,7 +148,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-02/series-of-attacks-against-palestinians-raises-safety-fears/107545290</id>
-    <title>Attacks against Palestinians in Israel raise safety fears</title>
+    <title>Palestinians in Israel say they fear attack at 'any moment'</title>
     <updated>2027-01-01T18:48:09+00:00</updated>
     <author>
       <name>Caitlin Kelly</name>
@@ -148,22 +195,6 @@
     <published>2027-01-01T18:30:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2027-01-02/australian-milo-popularity-in-south-east-asia/107453832</id>
-    <title>How did Milo become a household name in South-East Asia?</title>
-    <updated>2027-01-01T18:30:00+00:00</updated>
-    <author>
-      <name>Erin Handley, Raffa Athallah, and Supattra Vimonsuknopparat</name>
-    </author>
-    <content type="html"><![CDATA[<p>It's a source of national pride in Australia, but Milo is ubiquitous in parts South-East Asia.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-02/australian-milo-popularity-in-south-east-asia/107453832"/>
-    <summary>It's a source of national pride in Australia, but Milo is ubiquitous in parts South-East Asia.</summary>
-    <category term="Food and Drink"/>
-    <category term="Human Interest"/>
-    <category term="Community and Society"/>
-    <published>2027-01-01T18:30:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.abc.net.au/news/2027-01-02/2027-quiz/107548320</id>
     <title>World Cup, new films and big birthdays: can you ace our 2027 quiz?</title>
     <updated>2027-01-01T18:30:00+00:00</updated>
@@ -171,6 +202,22 @@
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2027-01-02/2027-quiz/107548320"/>
     <summary>Australia is hosting which World Cup in October and November? And which big-name bands are due to tour?</summary>
+    <published>2027-01-01T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-02/australian-milo-popularity-in-south-east-asia/107453832</id>
+    <title>How Australian Milo became a household name in South-East Asia</title>
+    <updated>2027-01-01T18:30:00+00:00</updated>
+    <author>
+      <name>Erin Handley, Raffa Athallah, and Supattra Vimonsuknopparat</name>
+    </author>
+    <content type="html"><![CDATA[<p>It is a source of national pride in Australia, but Milo is ubiquitous in parts South-East Asia.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-02/australian-milo-popularity-in-south-east-asia/107453832"/>
+    <summary>It is a source of national pride in Australia, but Milo is ubiquitous in parts South-East Asia.</summary>
+    <category term="Food and Drink"/>
+    <category term="Human Interest"/>
+    <category term="Community and Society"/>
     <published>2027-01-01T18:30:00+00:00</published>
   </entry>
   <entry>
@@ -323,47 +370,5 @@
     <category term="Federal Government"/>
     <category term="Disinformation and Misinformation"/>
     <published>2027-01-01T06:53:26+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/police-respond-to-serious-incident-wagin-dumbleyung-/107550250</id>
-    <title>Man arrested after woman killed in random WA attack</title>
-    <updated>2027-01-01T05:49:12+00:00</updated>
-    <content type="html"><![CDATA[<p>Tristan Archer, 37, has been taken into custody in the Darkan area following a major manhunt, after a random attack left one woman dead and another seriously injured.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/police-respond-to-serious-incident-wagin-dumbleyung-/107550250"/>
-    <summary>Tristan Archer, 37, has been taken into custody in the Darkan area following a major manhunt, after a random attack left one woman dead and another seriously injured.</summary>
-    <category term="Crime"/>
-    <category term="Accidents and Emergency Incidents"/>
-    <category term="Police"/>
-    <published>2027-01-01T05:49:12+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/investigation-after-man-killed-by-suspected-homemade-firework/107549770</id>
-    <title>Man killed by suspected homemade firework on NYE</title>
-    <updated>2027-01-01T04:43:53+00:00</updated>
-    <content type="html"><![CDATA[<p>Police are investigating whether homemade fireworks caused the man's death.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/investigation-after-man-killed-by-suspected-homemade-firework/107549770"/>
-    <summary>Police are investigating whether homemade fireworks caused the man's death.</summary>
-    <category term="Explosions"/>
-    <category term="Police"/>
-    <published>2027-01-01T04:43:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/perth-weather-wa-faces-hot-start-to-the-new-year/107549594</id>
-    <title>Perth set to swelter through 42C on hottest summer day</title>
-    <updated>2027-01-01T04:42:15+00:00</updated>
-    <author>
-      <name>Lauren Smith and Nikki Bailey</name>
-    </author>
-    <content type="html"><![CDATA[<p>Perth is in for its hottest day of this summer so far with a scorching 42 degrees Celsius forecast today, as a heatwave continues to sweep over the north of the state.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/perth-weather-wa-faces-hot-start-to-the-new-year/107549594"/>
-    <summary>Perth is in for its hottest day of this summer so far with a scorching 42 degrees Celsius forecast today, as a heatwave continues to sweep over the north of the state.</summary>
-    <category term="Weather"/>
-    <category term="Weather Warnings"/>
-    <category term="Weather Forecasts"/>
-    <category term="Community and Cultural Events"/>
-    <published>2027-01-01T04:42:15+00:00</published>
   </entry>
 </feed>

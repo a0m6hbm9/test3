@@ -1,3 +1,33 @@
+### Brisbane International to carry on during Olympic redevelopment
+
+*2027-01-01 21:06｜Jessica Stewart*
+
+The Queensland Tennis Centre is set for a significant transformation ahead of Brisbane 2032, including a new 3,000-seat show court arena and another 12 match courts.
+
+標籤：Tennis
+
+
+---
+### Life as a small town's only police officer
+
+*2027-01-01 21:00｜Harrison Tippet*
+
+Joshua Goonan is Birregurra's sole police officer. It's a job where he has to balance being an authority figure with being a community member.
+
+標籤：Human Interest、Police、Regional Communities
+
+
+---
+### Donated ultrasound a family legacy in action for Adelaide wildlife
+
+*2027-01-01 20:43｜Matthew Ward Agius*
+
+Pretzel is an orphaned koala joey with pneumonia, but his weekly check-ups are being boosted by having a state-of-the-art ultrasound available at an Adelaide wildlife clinic.
+
+標籤：Animals、Veterinary Medicine、Endangered and Protected Species、Human Interest
+
+
+---
 ### Exotic macaw becomes caregiving mum's friend and avenue to step outside
 
 *2027-01-01 20:33｜Nikki Sorbello*
@@ -28,7 +58,7 @@ Oyster harvesting operations have been shut down in flooded waterways north of N
 
 
 ---
-### History of cinemas and theatres spared by 'demolition spree' unearthed
+### Historical submarine engine and circus tank hidden beneath Sydney's theatres
 
 *2027-01-01 20:02｜Shannon Corvo*
 
@@ -58,7 +88,7 @@ Marco Rubio dreams of regime change in Cuba but it might derail his presidential
 
 
 ---
-### Attacks against Palestinians in Israel raise safety fears
+### Palestinians in Israel say they fear attack at 'any moment'
 
 *2027-01-01 18:48｜Caitlin Kelly*
 
@@ -88,21 +118,21 @@ The sounds of Europe emanate from a working class Australian pub every Tuesday, 
 
 
 ---
-### How did Milo become a household name in South-East Asia?
-
-*2027-01-01 18:30｜Erin Handley, Raffa Athallah, and Supattra Vimonsuknopparat*
-
-It's a source of national pride in Australia, but Milo is ubiquitous in parts South-East Asia.
-
-標籤：Food and Drink、Human Interest、Community and Society
-
-
----
 ### World Cup, new films and big birthdays: can you ace our 2027 quiz?
 
 *2027-01-01 18:30*
 
 Australia is hosting which World Cup in October and November? And which big-name bands are due to tour?
+
+
+---
+### How Australian Milo became a household name in South-East Asia
+
+*2027-01-01 18:30｜Erin Handley, Raffa Athallah, and Supattra Vimonsuknopparat*
+
+It is a source of national pride in Australia, but Milo is ubiquitous in parts South-East Asia.
+
+標籤：Food and Drink、Human Interest、Community and Society
 
 
 ---
@@ -213,33 +243,3 @@ A car and truck collided on the tourist road on New Year's afternoon.
 Nick Minchin, a former finance minister and the former Australian consul-general in New York, has questioned whether American Airlines flight 77 flew into the Pentagon on September 11.
 
 標籤：Conspiracy Theories、Federal Government、Disinformation and Misinformation
-
-
----
-### Man arrested after woman killed in random WA attack
-
-*2027-01-01 05:49*
-
-Tristan Archer, 37, has been taken into custody in the Darkan area following a major manhunt, after a random attack left one woman dead and another seriously injured.
-
-標籤：Crime、Accidents and Emergency Incidents、Police
-
-
----
-### Man killed by suspected homemade firework on NYE
-
-*2027-01-01 04:43*
-
-Police are investigating whether homemade fireworks caused the man's death.
-
-標籤：Explosions、Police
-
-
----
-### Perth set to swelter through 42C on hottest summer day
-
-*2027-01-01 04:42｜Lauren Smith and Nikki Bailey*
-
-Perth is in for its hottest day of this summer so far with a scorching 42 degrees Celsius forecast today, as a heatwave continues to sweep over the north of the state.
-
-標籤：Weather、Weather Warnings、Weather Forecasts、Community and Cultural Events

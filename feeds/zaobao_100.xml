@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.zaobao.com.sg/</id>
   <title>聯合早報（新報業媒體信託 SPH Media）</title>
-  <updated>2027-01-02T00:12:52+08:00</updated>
+  <updated>2027-01-02T05:00:00+08:00</updated>
   <author>
     <name>聯合早報（新報業媒體信託 SPH Media）</name>
   </author>
@@ -606,6 +606,57 @@
     <published>2027-01-01T18:13:06+08:00</published>
   </entry>
   <entry>
+    <id>https://www.zaobao.com.sg/news/china/story20270102-10234371</id>
+    <title>刘柳：跨年钟声响不响？</title>
+    <updated>2027-01-02T05:00:00+08:00</updated>
+    <author>
+      <name>刘柳</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5731c6bb945015d35bb470cb3679160f259f76218eead454a58343a4fa24a622%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p>上万民众在2026年跨年夜齐聚在重庆解放碑步行街，聆听新年钟声。 （中新社）
+</p>
+<p>2026年最后一个晚上，重庆市区气温只有五六摄氏度，街头寒意袭人，但一拨拨涌向解放碑等待跨年钟声的年轻人，却给冬夜的山城带来热气与活力。
+</p>
+<p>晚上7时夜幕降临，手持荧光棒的俊男靓女簇拥在地标建筑附近的迎新灯饰下，排队打卡拍照；几名身着洛丽塔风格服饰、超短裙的年轻女孩，丝毫不惧严寒，在冷风中笑靥如花；不少餐馆门前大排长龙，食客们刷着手机等候入座。
+</p>
+<p>过去一年，中国经济承压、社会情绪低落，岁末街头这股久违的欢腾气息，不免让人感到几分振奋：即便现实有诸多不如意，年轻人依然向往着新一年的到来。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/china/story20270102-10234371"/>
+    <summary>2026年最后一个晚上，重庆市区气温只有五六摄氏度，街头寒意袭人，但一拨拨涌向解放碑等待跨年钟声的年轻人，却给冬夜的山城带来热气与活力。</summary>
+    <category term="跨年"/>
+    <category term="跨年倒数"/>
+    <category term="重庆"/>
+    <category term="安全问题"/>
+    <category term="新年"/>
+    <category term="中国早点"/>
+    <published>2027-01-02T05:00:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/news/china/story20270102-10230328</id>
+    <title>新闻人间：谭秦东与他未能走出的八年</title>
+    <updated>2027-01-02T05:00:00+08:00</updated>
+    <author>
+      <name>李政辉</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F733ecf3314b1ed9181395fc45990c3b54ed1f56559019d9788defd1f68d4621d%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p>“王老师，我这种就实话实说的，不会又把我抓回去吧？”
+</p>
+<p>2018年4月，因发文质疑由内蒙古鸿茅药业有限责任公司生产的中药药酒鸿茅药酒而遭跨省抓捕的医生谭秦东，重获自由后接受中国媒体人王志安专访。采访结束，两人互道谢意后，谭秦东突然冒出这么一句话。
+</p>
+<p>几分钟前，他还斩钉截铁地说不后悔写下那篇文章。“人一辈子要说两句真话，特别是作为一个医生。”
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/china/story20270102-10230328"/>
+    <summary>“王老师，我这种就实话实说的，不会又把我抓回去吧？”</summary>
+    <category term="中国"/>
+    <category term="维权"/>
+    <category term="医生"/>
+    <category term="中药"/>
+    <category term="新闻人间"/>
+    <published>2027-01-02T05:00:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.zaobao.com.sg/news/china/story20270101-10234905</id>
     <title>驳“反腐过头论” 习近平：如不重典治乱 中国境况难以想象</title>
     <updated>2027-01-01T14:52:31.243379+00:00</updated>
@@ -984,92 +1035,6 @@
     <category term="碧桂园"/>
     <category term="中国房地产"/>
     <published>2027-01-01T18:11:54+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/china/story20270101-10233883</id>
-    <title>赖清德回应台南杀警案改判无期：符合条件都会执行死刑</title>
-    <updated>2027-01-01T14:52:31.243379+00:00</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <content type="html"><![CDATA[<p>台南杀警夺枪案二审撤销死刑判决、改判无期徒刑，再度引发台湾社会对死刑存废的争论。台湾总统赖清德强调，台湾仍保留死刑，相信目前已判处死刑的案件，只要符合条件，应该都会依法执行。
-</p>
-<p>综合台湾《联合报》和知新闻报道，赖清德星期五（1月1日）发表元旦谈话后回答媒体提问时，对两名因公殉职的警员表示哀悼，并向殉职警员家属致以慰问。
-</p>
-<p>赖清德说，台湾高等检察署台南检察分署已就这起案件提起第三审上诉，主张判处极刑。“相信穷凶极恶的人，必定会受到应有的制裁。”
-</p>
-<p>赖清德指出，台湾的死刑政策历经不同政党执政时期。台湾2009年将两项国际人权公约纳入台湾的法律法规，希望减少死刑判决。宪法法庭2024年作出的判决则认定，死刑并未违宪。
-</p>
-<p>他说：“换句话说，现在死刑仍然存在。”无论是前总统马英九、蔡英文或他本人，任内都曾执行死刑。他相信，法务部对现有判处死刑的案件，只要符合前提要件，应该都会依法执行。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9d1c0487acc103f30a42682d730ada05326cde4354698642b7acc1d0b6456263&q=75"/>
-</p>
-<p align="center"><em>台南杀警案嫌犯改判无期 检方提上诉</em>
-</p>
-<p>台湾明德外役监逃犯林信吾2022年8月在台南持弹簧刀杀害两名追查失窃车辆的警员凃明诚和曹瑞杰，并抢走警枪。台南地方法院2023年11月一审以两项强盗杀人罪，分别判处林信吾死刑。
-</p>
-<p>不过，台湾高等法院台南分院去年12月18日撤销一审死刑判决，改判林信吾无期徒刑，褫夺公权终身。
-</p>
-<p>二审合议庭认定，林信吾杀害两名警员的犯罪情节均已达最严重程度，但强调犯罪情节最严重仅是判处死刑的必要条件，法院仍须考量被告的个人情况。
-</p>
-<p>合议庭指出，林信吾患有重度酒精使用障碍症，案发前大量饮酒也影响了他控制冲动的能力，加上他并非完全没有改过自新、重新融入社会的可能，因此改判无期徒刑。
-</p>
-<p>判决结果引发台湾社会强烈反弹。凃明诚的长姐当庭昏倒，二姐则质疑，法院既已认定犯罪情节达最严重程度，为何仍让被告免于一死？她批评：“这不是宽容，这是对于犯罪的变相纵容，甚至是无声的鼓励。”
-</p>
-<p>台湾内政部长刘世芳表态强烈支持检方上诉，民进党秘书长徐国勇也对判决理由表示遗憾和不满。总统府秘书长潘孟安则在立法院接受质询时表明，他个人无法接受这一判决，并承诺将向赖清德建议，尽快对已判死刑定谳的囚犯执行死刑。
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/china/story20270101-10233883"/>
-    <summary>台南杀警夺枪案二审撤销死刑判决、改判无期徒刑，再度引发台湾社会对死刑存废的争论。台湾总统赖清德强调，台湾仍保留死刑，相信目前已判处死刑的案件，只要符合条件，应该都会依法执行。</summary>
-    <category term="台南"/>
-    <category term="赖清德"/>
-    <category term="死刑"/>
-    <category term="台湾政治"/>
-    <published>2027-01-01T18:06:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/china/story20270101-10234733</id>
-    <title>被点名催报个税后 张欣晒与潘石屹合照贺新年</title>
-    <updated>2027-01-01T14:52:31.243379+00:00</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F67eb039fe809d12c360aaa4f0cdafc7dbca109bb928f9a1fbc287a5ff725d1a5%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
-</p>
-<p align="center"><em>SOHO中国联合创始人张欣（右）星期五（1月1日）在社交平台X晒出与丈夫潘石屹的合照，庆祝新年。两人身穿滑雪服，头戴滑雪头盔，在雪山前相拥而笑。 （张欣X账号）</em>
-</p>
-<p>被北京税务部门点名催报个税一周多后，中国房地产企业SOHO中国联合创始人张欣在社交媒体晒出与丈夫潘石屹的合照，向网民送上新年祝福，未提及税务问题。
-</p>
-<p>张欣星期五（1月1日）在社交平台X以中英文发文，中文部分写道：“感恩又一起走过了一年。祝大家新年快乐、心中有爱！”在随文附上的照片中，张欣和潘石屹以白雪覆盖的山峦为背景，相拥而笑。
-</p>
-<p>北京市税务部门2026年12月23日在官网发布《税务事项通知书》，点名提醒潘张欣（原名张欣）等五人及时办理离岸信托个人所得税申报事宜。
-</p>
-<p>通知书称，税务工作人员多次尝试联系潘张欣，但她既不接听税务机关来电，也未主动与税务机关联系。
-</p>
-<p>新华社报道，张欣此前将自己持有的SOHO中国股权和潘石屹赠予她的公司股权一并装入离岸信托，夫妻俩共同取得信托收益。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4efd18a110ef54fe65b058819618bf6bb5330757340758a2380d8ee71b5670bf&q=75"/>
-</p>
-<p align="center"><em>北京税务部门公告提醒潘石屹妻子等五人办理离岸信托个税申报</em>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F33e66390518ebb2681779434883ab4ad94992a080bd1054207a58227cbb5fe2e&q=75"/>
-</p>
-<p align="center"><em>中国地产大亨张欣进军纽约 在曼哈顿打造豪华公寓楼</em>
-</p>
-<p>中国财政部和国家税务总局去年7月24日联合发布公告，进一步明确离岸信托个人所得税征管规定，并给予纳税人90天过渡期。凡在过渡期内完成申报缴税，均不加收滞纳金。过渡期已于去年10月22日届满。
-</p>
-<p>税务部门指出，纳税人经通知后若仍拒不申报，税务机关将依法立案调查并予以处理处罚。
-</p>
-<p>张欣与潘石屹1995年共同创办SOHO中国。2022年9月，潘石屹辞去公司董事会主席职务，张欣也同时卸任首席执行官。
-</p>
-<p>张欣近年来积极拓展在美国的房地产业务。她创办的房地产公司Closer Properties于2025年斥资6250万美元（8145万新元），在纽约曼哈顿上东区购入五幅地皮，计划开发高档住宅项目。
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/china/story20270101-10234733"/>
-    <summary>被北京税务部门点名催报个税一周多后，中国房地产企业SOHO中国联合创始人张欣在社交媒体晒出与丈夫潘石屹的合照，向网民送上新年祝福，未提及税务问题。</summary>
-    <category term="中国楼市"/>
-    <category term="房地产"/>
-    <category term="中国"/>
-    <category term="所得税"/>
-    <published>2027-01-01T17:50:28+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20270101-10235632</id>
@@ -3849,6 +3814,92 @@
     <published>2027-01-01T12:00:00+08:00</published>
   </entry>
   <entry>
+    <id>https://www.zaobao.com.sg/news/china/story20270101-10233883</id>
+    <title>赖清德回应台南杀警案改判无期：符合条件都会执行死刑</title>
+    <updated>2027-01-01T14:52:31.243379+00:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p>台南杀警夺枪案二审撤销死刑判决、改判无期徒刑，再度引发台湾社会对死刑存废的争论。台湾总统赖清德强调，台湾仍保留死刑，相信目前已判处死刑的案件，只要符合条件，应该都会依法执行。
+</p>
+<p>综合台湾《联合报》和知新闻报道，赖清德星期五（1月1日）发表元旦谈话后回答媒体提问时，对两名因公殉职的警员表示哀悼，并向殉职警员家属致以慰问。
+</p>
+<p>赖清德说，台湾高等检察署台南检察分署已就这起案件提起第三审上诉，主张判处极刑。“相信穷凶极恶的人，必定会受到应有的制裁。”
+</p>
+<p>赖清德指出，台湾的死刑政策历经不同政党执政时期。台湾2009年将两项国际人权公约纳入台湾的法律法规，希望减少死刑判决。宪法法庭2024年作出的判决则认定，死刑并未违宪。
+</p>
+<p>他说：“换句话说，现在死刑仍然存在。”无论是前总统马英九、蔡英文或他本人，任内都曾执行死刑。他相信，法务部对现有判处死刑的案件，只要符合前提要件，应该都会依法执行。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9d1c0487acc103f30a42682d730ada05326cde4354698642b7acc1d0b6456263&q=75"/>
+</p>
+<p align="center"><em>台南杀警案嫌犯改判无期 检方提上诉</em>
+</p>
+<p>台湾明德外役监逃犯林信吾2022年8月在台南持弹簧刀杀害两名追查失窃车辆的警员凃明诚和曹瑞杰，并抢走警枪。台南地方法院2023年11月一审以两项强盗杀人罪，分别判处林信吾死刑。
+</p>
+<p>不过，台湾高等法院台南分院去年12月18日撤销一审死刑判决，改判林信吾无期徒刑，褫夺公权终身。
+</p>
+<p>二审合议庭认定，林信吾杀害两名警员的犯罪情节均已达最严重程度，但强调犯罪情节最严重仅是判处死刑的必要条件，法院仍须考量被告的个人情况。
+</p>
+<p>合议庭指出，林信吾患有重度酒精使用障碍症，案发前大量饮酒也影响了他控制冲动的能力，加上他并非完全没有改过自新、重新融入社会的可能，因此改判无期徒刑。
+</p>
+<p>判决结果引发台湾社会强烈反弹。凃明诚的长姐当庭昏倒，二姐则质疑，法院既已认定犯罪情节达最严重程度，为何仍让被告免于一死？她批评：“这不是宽容，这是对于犯罪的变相纵容，甚至是无声的鼓励。”
+</p>
+<p>台湾内政部长刘世芳表态强烈支持检方上诉，民进党秘书长徐国勇也对判决理由表示遗憾和不满。总统府秘书长潘孟安则在立法院接受质询时表明，他个人无法接受这一判决，并承诺将向赖清德建议，尽快对已判死刑定谳的囚犯执行死刑。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/china/story20270101-10233883"/>
+    <summary>台南杀警夺枪案二审撤销死刑判决、改判无期徒刑，再度引发台湾社会对死刑存废的争论。台湾总统赖清德强调，台湾仍保留死刑，相信目前已判处死刑的案件，只要符合条件，应该都会依法执行。</summary>
+    <category term="台南"/>
+    <category term="赖清德"/>
+    <category term="死刑"/>
+    <category term="台湾政治"/>
+    <published>2027-01-01T18:06:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/news/china/story20270101-10234733</id>
+    <title>被点名催报个税后 张欣晒与潘石屹合照贺新年</title>
+    <updated>2027-01-01T14:52:31.243379+00:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F67eb039fe809d12c360aaa4f0cdafc7dbca109bb928f9a1fbc287a5ff725d1a5%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p align="center"><em>SOHO中国联合创始人张欣（右）星期五（1月1日）在社交平台X晒出与丈夫潘石屹的合照，庆祝新年。两人身穿滑雪服，头戴滑雪头盔，在雪山前相拥而笑。 （张欣X账号）</em>
+</p>
+<p>被北京税务部门点名催报个税一周多后，中国房地产企业SOHO中国联合创始人张欣在社交媒体晒出与丈夫潘石屹的合照，向网民送上新年祝福，未提及税务问题。
+</p>
+<p>张欣星期五（1月1日）在社交平台X以中英文发文，中文部分写道：“感恩又一起走过了一年。祝大家新年快乐、心中有爱！”在随文附上的照片中，张欣和潘石屹以白雪覆盖的山峦为背景，相拥而笑。
+</p>
+<p>北京市税务部门2026年12月23日在官网发布《税务事项通知书》，点名提醒潘张欣（原名张欣）等五人及时办理离岸信托个人所得税申报事宜。
+</p>
+<p>通知书称，税务工作人员多次尝试联系潘张欣，但她既不接听税务机关来电，也未主动与税务机关联系。
+</p>
+<p>新华社报道，张欣此前将自己持有的SOHO中国股权和潘石屹赠予她的公司股权一并装入离岸信托，夫妻俩共同取得信托收益。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4efd18a110ef54fe65b058819618bf6bb5330757340758a2380d8ee71b5670bf&q=75"/>
+</p>
+<p align="center"><em>北京税务部门公告提醒潘石屹妻子等五人办理离岸信托个税申报</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F33e66390518ebb2681779434883ab4ad94992a080bd1054207a58227cbb5fe2e&q=75"/>
+</p>
+<p align="center"><em>中国地产大亨张欣进军纽约 在曼哈顿打造豪华公寓楼</em>
+</p>
+<p>中国财政部和国家税务总局去年7月24日联合发布公告，进一步明确离岸信托个人所得税征管规定，并给予纳税人90天过渡期。凡在过渡期内完成申报缴税，均不加收滞纳金。过渡期已于去年10月22日届满。
+</p>
+<p>税务部门指出，纳税人经通知后若仍拒不申报，税务机关将依法立案调查并予以处理处罚。
+</p>
+<p>张欣与潘石屹1995年共同创办SOHO中国。2022年9月，潘石屹辞去公司董事会主席职务，张欣也同时卸任首席执行官。
+</p>
+<p>张欣近年来积极拓展在美国的房地产业务。她创办的房地产公司Closer Properties于2025年斥资6250万美元（8145万新元），在纽约曼哈顿上东区购入五幅地皮，计划开发高档住宅项目。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/china/story20270101-10234733"/>
+    <summary>被北京税务部门点名催报个税一周多后，中国房地产企业SOHO中国联合创始人张欣在社交媒体晒出与丈夫潘石屹的合照，向网民送上新年祝福，未提及税务问题。</summary>
+    <category term="中国楼市"/>
+    <category term="房地产"/>
+    <category term="中国"/>
+    <category term="所得税"/>
+    <published>2027-01-01T17:50:28+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.zaobao.com.sg/news/china/story20270101-10234702</id>
     <title>好莱坞科幻电影《沙丘3》如期在华上映</title>
     <updated>2027-01-01T14:52:31.243379+00:00</updated>
@@ -4316,70 +4367,6 @@
     <category term="民进党"/>
     <category term="两岸关系"/>
     <published>2027-01-01T15:22:06+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/china/story20270101-10233831</id>
-    <title>澳门去年博彩收入增幅创疫情后新低</title>
-    <updated>2027-01-01T14:52:31.243379+00:00</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6c6e8d8c18a5f919d52273c8183a90802a247cea2905717bc4331f43806221df%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
-</p>
-<p>澳门博彩业复苏势头放缓，2026年全年博彩收入仅微增0.1%，增幅为冠病疫情结束以来最低。图为在澳门举行的亚洲国际博彩博览会上展出的轮盘赌装置。 （法新社档案照片）
-</p>
-<p>全球最大博彩中心澳门的博彩业复苏势头放缓，2026年全年博彩收入仅微增0.1%，增幅为冠病疫情结束以来最低。
-</p>
-<p>澳门博彩监察协调局星期五（1月1日）公布的数据显示，澳门去年博彩毛收入达2476亿澳门元（399亿新元）。
-</p>
-<p>据法新社报道，这是澳门在冠病疫情后重新开放边境以来录得的最低年度增幅。澳门博彩收入在2023年、2024年和2025年分别增长333.8%、23.9%和9.1%。
-</p>
-<p>澳门六家博彩运营商的博彩收入去年12月同比下滑4.2%，至200亿澳门元，为连续第七个月同比下降。
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/china/story20270101-10233831"/>
-    <summary>全球最大博彩中心澳门的博彩业复苏势头放缓，2026年全年博彩收入仅微增0.1%，增幅为冠病疫情结束以来最低。</summary>
-    <category term="澳门"/>
-    <category term="博彩"/>
-    <category term="博彩业"/>
-    <category term="财经看点"/>
-    <published>2027-01-01T15:06:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/china/story20270101-10233795</id>
-    <title>比亚迪电子执行董事江向荣被刑事拘留</title>
-    <updated>2027-01-01T14:52:31.243379+00:00</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8187c9e9b75ad98b9fc5d633fa4a6b6ebced693e19149d6ef041dc77dc2acb08%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
-</p>
-<p align="center"><em>中国电动车巨企比亚迪旗下子公司比亚迪电子执行董事江向荣被刑事拘留。图为比亚迪2026年10月在巴黎国际汽车展上的标志。 （路透社档案照）</em>
-</p>
-<p>中国电动车巨企比亚迪旗下子公司比亚迪电子通报，公司执行董事江向荣被刑事拘留。
-</p>
-<p>综合《中国基金报》、新黄河客户端和南方财经等报道，比亚迪电子星期四（2026年12月31日）晚间在港交所发布公告，董事会在星期三（2026年12月30日）获悉，公司执行董事、提名委员会成员、战略及可持续发展委员会成员江向荣目前被中国公安机关刑事拘留。董事会理解，有关当局正进行调查，江向荣将就该事宜寻求法律意见。
-</p>
-<p>公告指出，根据董事会目前掌握的资料，该事宜不涉及公司或其任何附属公司，也与集团运营、业务活动或财务事务无关。董事会预计该事宜不会对集团运营或财务状况产生任何重大不利影响。
-</p>
-<p>公告称，鉴于江向荣因刑事拘留无法履行职务，比亚迪电子董事会星期四决议暂停其作为公司执行董事及提名委员会、战略及可持续发展委员会成员的所有行政及执行职务与权力，即时生效，直至另行通知。
-</p>
-<p>公开信息显示，江向荣生于1977年，1999年毕业于复旦大学应用化学专业，同年7月加入深圳市比亚迪实业有限公司（后更名为比亚迪股份有限公司），历任工厂厂长、技术开发中心总经理、第一事业部总经理等职务，2019年6月获委任为比亚迪电子执行董事。
-</p>
-<p>比亚迪电子2025年年报显示，江向荣还兼任公司首席运营官、比亚迪副总裁，当年薪酬总额为910.3万元人民币（178万新元），较上年增长40.63%。
-</p>
-<p>比亚迪电子2007年12月20日在香港上市，控股股东为比亚迪股份有限公司，比亚迪电子已发展成为全球领先的高科技创新产品提供商。
-</p>
-<p>比亚迪电子业务涉及智能手机、电脑、新能源汽车、AI算力基础设施、智能家居、游戏硬件、无人机、3D打印机、物联网、机器人、通信设备等领域。
-</p>
-<p>截至2026年12月31日收盘，比亚迪电子股价报每股17.96港元（2.99新元），总市值为404.70亿港元。该股2026年累计下跌超46%。
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/china/story20270101-10233795"/>
-    <summary>中国电动车巨企比亚迪旗下子公司比亚迪电子通报，公司执行董事江向荣被刑事拘留。</summary>
-    <category term="财经看点"/>
-    <category term="比亚迪"/>
-    <category term="中国"/>
-    <category term="电动汽车"/>
-    <published>2027-01-01T14:45:15+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20270101-10234000</id>
