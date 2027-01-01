@@ -1,3 +1,13 @@
+### Police renew plea for information over suspected 1990 gay hate murder
+
+*2027-01-01 01:23｜Giselle Wakatama*
+
+It was on this day 37 years ago that 16-year-old Michael Swaczak went missing. His body was found in bushland two weeks later but his death has never been solved.
+
+標籤：Homicide、LGBTQIA+、Missing Person、Discrimination
+
+
+---
 ### Four men in custody over alleged New Year's assault at Devonport
 
 *2027-01-01 00:21｜Jano Gibson*
@@ -6,11 +16,11 @@ Four men are in police custody after a man was allegedly assaulted in one of sev
 
 
 ---
-### Breaking: Victorian authorities to investigate Jarman Impey's death on Murray River
+### Victorian authorities to investigate Jarman Impey's death on Murray River
 
 *2027-01-01 00:10｜Max Walden*
 
-The 31-year-old Hawthorn Football Club player went missing after his boat capsized on Monday on the Murray River at Moama.
+The 31-year-old Hawthorn Football Club player died after his boat capsized on Monday on the Murray River near Moama.
 
 標籤：AFL、Accidents and Emergency Incidents
 
@@ -22,7 +32,7 @@ The 31-year-old Hawthorn Football Club player went missing after his boat capsiz
 
 At this community garden in WA, every carrot volunteers pull from the ground will end up on the plate of someone who needs it
 
-標籤：Gardening、Human Interest、Charities、Cost of Living
+標籤：Gardening、Human Interest、Charities
 
 
 ---
@@ -126,7 +136,7 @@ Looking to escape addictive social media algorithms, Australians are increasingl
 
 
 ---
-### What these unsealed 1996 documents reveal about Queensland
+### The Queensland government decisions kept under wraps for 30 years
 
 *2026-12-31 21:14｜Alex Brewster*
 
@@ -232,14 +242,4 @@ Pregnant and in custody, Sydney mother Sarah wondered how she would build a posi
 
 South Australia's Supreme Court has found that a man involved in a base jumping accident overseas successfully altered his will a day before he died from injuries that rendered him a quadriplegic.
 
-標籤：Courts、Personal Finance、Death and Dying
-
-
----
-### Iran 'ready for war' as Trump weighs fresh military action
-
-*2026-12-31 19:09*
-
-Oil prices rose 6 per cent following news the US president was considering a return to military action.
-
-標籤：Unrest, Conflict and War
+標籤：Courts、Death and Dying

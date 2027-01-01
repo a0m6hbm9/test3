@@ -66,7 +66,7 @@ Fanny 拉著活動所派的鄒幸彤舊卡片，上面寫了一個「囚」字�
 
 判監 10 年的戴耀廷料五年後、2032 年 5 月獲釋，另涉 7.1 暴動案的鄒家成，料同年 11 月獲釋。而原定 2027 年 1 月獲釋的黃之鋒，因承認串謀勾結外國勢力判監 10 年、總刑期 14 年半，料 2036 年 11 月獲釋。他已就刑期提出上訴，待排期聆訊。另何桂藍等 11 人提出終極上訴，早前獲批許可，將排期 4 月 7 日聆訊。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261231172002im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/joshuamigitation.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261231172002im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fjoshuamigitation.jpeg&q=75"></div>
 
 原定今年 1 月獲釋的黃之鋒，因串謀勾結外國勢力罪被判囚 10 年，料 2036 年 11 月獲釋，他已就刑期提出上訴。（資料相片）
 
@@ -74,7 +74,7 @@ Fanny 拉著活動所派的鄒幸彤舊卡片，上面寫了一個「囚」字�
 
 支聯會案去年裁決、判刑，何俊仁、李卓人及鄒幸彤，分別料 2028 年 4 月、2029 年 9 月及 2030 年 1 月獲釋。判監 7 年及 7 年 3 個月的李卓人及鄒幸彤，已就定罪及判刑提出上訴，案件暫未排期聆訊。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261231172002im_/https:/thecollectivehk.com/wp-content/uploads/2026/08/20260828_8964Court_C-11.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261231172002im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F08%2F20260828_8964Court_C-11.jpeg&q=75"></div>
 
 支聯會案去年裁決，何俊仁、李卓人、鄒幸彤三人被判囚七年和七年三個月。李卓人、鄒幸彤已就定罪和刑期上訴。（資料相片）
 

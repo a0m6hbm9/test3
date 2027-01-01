@@ -668,7 +668,7 @@ TingTing Biao and her family's dream to live in Canada turned into a nightmare. 
 
 加拿大乃至全球都面臨經濟不確定性。道明銀行理財專業人士鄒亮：新移民需要熟悉加拿大金融體系，增長金融知識，避免焦慮，以長遠眼光看投資。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fnew-immigrant-with-canadian-flag.jpg&q=75"></div><p align="center"><em>A young new Canadian holds a flag as she takes part in a citizenship ceremony on Parliament Hill in Ottawa on Wednesday, April 17, 2019, to mark the 37th anniversary of the Canadian Charter of Rights and Freedoms. A report by the Royal Bank says a slowdown of immigration to Canada due to the COVID-19 pandemic threatens to derail what it says has been a major source of economic growth at least temporarily. THE CANADIAN PRESS/Sean Kilpatrick</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/new-immigrant-with-canadian-flag.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A young new Canadian holds a flag as she takes part in a citizenship ceremony on Parliament Hill in Ottawa on Wednesday, April 17, 2019, to mark the 37th anniversary of the Canadian Charter of Rights and Freedoms. A report by the Royal Bank says a slowdown of immigration to Canada due to the COVID-19 pandemic threatens to derail what it says has been a major source of economic growth at least temporarily. THE CANADIAN PRESS/Sean Kilpatrick</em></p>
 
 一名年輕新移民手拿楓葉旗，在加拿大首都渥太華舉行的新移民入籍儀式上。 照片：The Canadian Press / Sean Kilpatrick
 
@@ -3298,7 +3298,7 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 2026年1月14至17日，總理卡尼應邀對中國進行正式訪問，是上任以來首次訪華。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcanada-mark-carney-visite-chine-pekin.JPG&q=75"></div><p align="center"><em>總理卡尼應邀到中國。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/canada-mark-carney-visite-chine-pekin.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼應邀到中國。</em></p>
 
 2026年1月，總理卡尼應邀對中國進行正式訪問，是自2017年以來加拿大總理再次官式訪華。 照片：Reuters / Carlos Osorio
 
@@ -3352,7 +3352,7 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 三月，卡尼在訪問澳洲時再重申， 會與中國設定安全“護欄” ，在人工智能、關鍵礦產、國防等領域方面，不會與中國有深入合作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fus-president-donald-trump-and-prime-minister-mark-carney.png&q=75"></div><p align="center"><em>美國總統特朗普與總理卡尼。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/us-president-donald-trump-and-prime-minister-mark-carney.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國總統特朗普與總理卡尼。</em></p>
 
 美國總統特朗普與總理卡尼7月8日在土耳其安卡拉（Ankara）出席北約（NATO）領導人峰會期間合影。 照片：(Yves Herman/Reuters)
 
@@ -4262,7 +4262,7 @@ PEQ項目曾于2025年11月被叫停，取而代之的是 技術工人甄選項�
 
 國家家庭和幸存者圈（National Centre for Truth and Reconciliation）主席安德森-皮爾斯（Hilda Anderson-Pyrz）周一說，省長的言論使原住民寄宿學校幸存者以及所有受這歷史影響的人的情況 進一步惡化 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fhilda-anderson-pyrz-71429.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/hilda-anderson-pyrz-71429.png?w=1200&ssl=1&quality=75"></div>
 
 國家家庭和幸存者圈（National Centre for Truth and Reconciliation）主席安德森-皮爾斯（Hilda Anderson-Pyrz）。 照片：Radio-Canada / Jaison Empson
 
@@ -4870,7 +4870,7 @@ Radio Canada International.
 
 自從網上購物及不同的促銷活動、如 Cyber Monday 及 Black Friday 出現后，節禮日/拆禮物日（Boxing Day）爭相購物的人群已大減。不過，不少中小企仍然愿意努力經營節禮日。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjosee-primeau-viviane-leblanc-employees-spin-it.jpg&q=75"></div><p align="center"><em>蒙克頓的 Spin-It Records & Video 唱片店。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/josee-primeau-viviane-leblanc-employees-spin-it.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>蒙克頓的 Spin-It Records & Video 唱片店。</em></p>
 
 蒙克頓的 Spin-It Records & Video 唱片店，在圣誕后的周末仍來"涌進店"的客人。 照片：Radio-Canada / Emilie David
 
@@ -4898,7 +4898,7 @@ Radio Canada International.
 
 蒙克頓的 Spin-It Records & Video 唱片店的顧客拉巴里（Andry Rabary）解釋說： 我本來就想好了要在這里買東西，后來發現商場里的價格貴得多，所以決定來這里。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fandry-rabary-client-spin-it-moncton.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/andry-rabary-client-spin-it-moncton.jpg?w=1200&ssl=1&quality=75"></div>
 
 唱片店的顧客拉巴里（Andry Rabary）。 照片：Radio-Canada / Emilie David
 
@@ -4912,7 +4912,7 @@ Radio Canada International.
 
 勒珀蒂解釋道： 我們有常客……也有通過社交媒體和口碑發現我們的新客人。因此，我們不僅更新了客戶群，也結識了更多新朋友。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fstephane-lepetit-maison-saveurs.jpg&q=75"></div><p align="center"><em>蒙克頓市奶酪店 Maison des Saveurs店主勒珀蒂（Stéphane Lepetit）。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/stephane-lepetit-maison-saveurs.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>蒙克頓市奶酪店 Maison des Saveurs店主勒珀蒂（Stéphane Lepetit）。</em></p>
 
 蒙克頓市奶酪店 Maison des Saveurs店主勒珀蒂（Stéphane Lepetit）說，圣誕節是一年中最重要的時期。 照片：Radio-Canada / Emilie David
 
@@ -4940,7 +4940,7 @@ Radio Canada International.
 
 這項 令美國總統特朗普陷入兩難的法案 ，是為防止中國在內的外國對手獲取美國尖端技術。法案此前在國會獲得兩黨一致通過，因為議員對 英偉達（亦稱輝達，Nvidia）丑聞 、以及特朗普政府處理芯片流入中國的方式均感到憤怒。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fdonald-trump-xi-jinping-67969.JPG&q=75"></div><p align="center"><em>中國國家主席習近平與美國總統特朗普。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/donald-trump-xi-jinping-67969.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國國家主席習近平與美國總統特朗普。</em></p>
 
 美國總統特朗普一直致力與中國國家主席習近平保持良好關系。 照片：Reuters / Jonathan Ernst
 

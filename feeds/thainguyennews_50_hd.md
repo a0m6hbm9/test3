@@ -286,7 +286,7 @@
 
 今年， 甜瑞乡 收到公共投资资金的分摊为 249 0 亿越盾。截至目前，资金拨付率达 80% 以上 。 该 地方正在继续督促各投资业主、承包商，力整在年内完成资金拨付的计划。 太原省、甜瑞乡人委会副乡长 - 阮曰台先生，强调： 当各单位收到资金时就按每周、每月进行检查及评估进度，特别关注征地拆迁工作，为当地各项目服务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-11-03%2F4107bbda-443a-4b3c-99b5-f237867b11f4_ba-be-na-hang.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn.baothainguyen.vn/w2000/images/2026-11-03/4107bbda-443a-4b3c-99b5-f237867b11f4_ba-be-na-hang.jpg?w=1200&ssl=1&quality=75"></div>
 
 各省级机关单位及92个乡坊已有了资金拨付的保证书。
 

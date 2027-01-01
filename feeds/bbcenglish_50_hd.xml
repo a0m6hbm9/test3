@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2027-01-01T00:23:20+00:00</updated>
+  <updated>2027-01-01T01:43:18+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -31,14 +31,14 @@
     <published>2027-01-01T00:03:35+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cwlyy8dexke3o</id>
-    <title>At least 31 dead and dozens missing after avalanche buries Kashmir village</title>
-    <updated>2026-12-31T17:53:40+00:00</updated>
-    <content type="html"><![CDATA[<p>Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.
+    <id>https://www.bbc.co.uk/news/articles/cw0778394981o</id>
+    <title>At least 60 dead after avalanche buries Kashmir village</title>
+    <updated>2027-01-01T01:43:18+00:00</updated>
+    <content type="html"><![CDATA[<p>The recovery of bodies "is proving difficult" because of extreme weather conditions, a minister has said.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwlyy8dexke3o"/>
-    <summary>Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.</summary>
-    <published>2026-12-31T17:53:40+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cw0778394981o"/>
+    <summary>The recovery of bodies "is proving difficult" because of extreme weather conditions, a minister has said.</summary>
+    <published>2027-01-01T01:43:18+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cxr556j571y1o</id>
@@ -81,6 +81,16 @@
     <published>2026-12-31T17:51:20+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo</id>
+    <title>Actor Kiefer Sutherland facing charges in alleged assault on Uber driver</title>
+    <updated>2027-01-01T01:08:55+00:00</updated>
+    <content type="html"><![CDATA[<p>Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo"/>
+    <summary>Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.</summary>
+    <published>2027-01-01T01:08:55+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo</id>
     <title>Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK</title>
     <updated>2026-12-31T12:34:04+00:00</updated>
@@ -109,16 +119,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cq8jje2vvj7xo"/>
     <summary>The victim has been named as Jason Ellington. He was found with stab wounds in  Battersea.</summary>
     <published>2026-12-31T21:08:31+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go</id>
-    <title>Actor sues over Grand Theft Auto 6 character's resemblance to him</title>
-    <updated>2026-12-31T17:09:13+00:00</updated>
-    <content type="html"><![CDATA[<p>George Anthony Richardson says images of Boobie Ike are "substantially" similar to his own likeness.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go"/>
-    <summary>George Anthony Richardson says images of Boobie Ike are "substantially" similar to his own likeness.</summary>
-    <published>2026-12-31T17:09:13+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqx22g7npx1go</id>
@@ -191,6 +191,26 @@
     <published>2027-01-01T00:15:13+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/crm4rygl4m3o</id>
+    <title>Four things to consider as energy prices soar</title>
+    <updated>2027-01-01T01:34:37+00:00</updated>
+    <content type="html"><![CDATA[<p>Household energy bills are about to increase but there are ways to keep a lid on your expenditure.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/crm4rygl4m3o"/>
+    <summary>Household energy bills are about to increase but there are ways to keep a lid on your expenditure.</summary>
+    <published>2027-01-01T01:34:37+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c35yn8x748e9o</id>
+    <title>Will I get the £100 energy payment and when will I receive it?</title>
+    <updated>2027-01-01T01:36:19+00:00</updated>
+    <content type="html"><![CDATA[<p>Here is what you need to know about the payment that millions will receive from January.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c35yn8x748e9o"/>
+    <summary>Here is what you need to know about the payment that millions will receive from January.</summary>
+    <published>2027-01-01T01:36:19+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cqj6683k0g8do</id>
     <title>The Papers: 'Eric the Dread' and '£1,100 rise in living costs'</title>
     <updated>2026-12-31T23:12:11+00:00</updated>
@@ -201,6 +221,16 @@
     <published>2026-12-31T23:12:11+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cq23jm3lde5vo</id>
+    <title>Why your hangover might feel especially bad - and food swaps to try today</title>
+    <updated>2027-01-01T01:43:13+00:00</updated>
+    <content type="html"><![CDATA[<p>Dr Andrew Scholey of the Alcohol Hangover Research Group advises what to eat after a heavy night.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cq23jm3lde5vo"/>
+    <summary>Dr Andrew Scholey of the Alcohol Hangover Research Group advises what to eat after a heavy night.</summary>
+    <published>2027-01-01T01:43:13+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6n839e57d0no</id>
     <title>Will shops open on New Year's Day and are trains running? Your festive guide</title>
     <updated>2026-12-30T02:22:06+00:00</updated>
@@ -209,16 +239,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c6n839e57d0no"/>
     <summary>From trains and supermarkets to GPs and dentists, here's all you need to know about the New Year period.</summary>
     <published>2026-12-30T02:22:06+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o</id>
-    <title>Why has the US banned Chinese cars?</title>
-    <updated>2026-12-31T15:16:36+00:00</updated>
-    <content type="html"><![CDATA[<p>Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o"/>
-    <summary>Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?</summary>
-    <published>2026-12-31T15:16:36+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmzxv22ky815o</id>
@@ -239,6 +259,16 @@
     <link href="https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"/>
     <summary>The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.</summary>
     <published>2026-12-31T20:15:31+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go</id>
+    <title>Actor sues over Grand Theft Auto 6 character's resemblance to him</title>
+    <updated>2026-12-31T17:09:13+00:00</updated>
+    <content type="html"><![CDATA[<p>George Anthony Richardson says images of Boobie Ike are "substantially" similar to his own likeness.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go"/>
+    <summary>George Anthony Richardson says images of Boobie Ike are "substantially" similar to his own likeness.</summary>
+    <published>2026-12-31T17:09:13+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6d99l5721g3o</id>
@@ -279,16 +309,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c39ww88kpjpro"/>
     <summary>The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.</summary>
     <published>2026-12-31T10:11:44+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro</id>
-    <title>Real Madrid agree to sign Gabriel, 16, on three-year deal</title>
-    <updated>2026-12-31T16:28:02+00:00</updated>
-    <content type="html"><![CDATA[<p>Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro"/>
-    <summary>Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.</summary>
-    <published>2026-12-31T16:28:02+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c920x27re746o</id>
@@ -359,6 +379,16 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/cmrllk63201no"/>
     <summary>BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.</summary>
     <published>2026-12-31T19:07:30+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro</id>
+    <title>Real Madrid agree to sign Gabriel, 16, on three-year deal</title>
+    <updated>2026-12-31T16:28:02+00:00</updated>
+    <content type="html"><![CDATA[<p>Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro"/>
+    <summary>Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.</summary>
+    <published>2026-12-31T16:28:02+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o</id>

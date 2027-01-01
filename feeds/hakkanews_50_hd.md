@@ -728,7 +728,7 @@ X – World Health Organization (WHO) 衛福部疾病管制署 – 網傳「感�
 
 *2026-12-29 11:38｜洪藝晅*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-29-20262027-1.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-29-20262027-1.webp?w=1200&ssl=1&quality=75"></div>
 
 【生活中心／綜合報導】今（2026）年10月1日起，勞工法定婚假由8日正式延長至14日，且14日期間工資皆由雇主照給，多項「育兒友善新制」則從明年（2027年）1月1日上路，像是女性產假延長至14週、配偶陪產假延長至14日；育嬰留職停薪適用放寬至8歲以下；育兒假加倍至60天，期盼讓家長兼顧工作與育兒。
 
@@ -1062,7 +1062,7 @@ X – World Health Organization (WHO) 衛福部疾病管制署 – 網傳「感�
 
 【客庄中心／新竹報導】近期備受新竹縣民眾、網友關注的香氛洗沐露，一路從氣味 圖書 室紅到 竹北 公廁洗手台，隨著新科縣長 鄭朝方 就任迎來首個元旦，新竹縣政府以「美好新竹・星耀未來」為題推出限量紀念品，預計元旦上午6時20分起於縣府前廣場發號碼牌，每人限領1張，並於上午6時40分至8時30分開放兌換，邀請13鄉鎮市民眾共迎新年第一道曙光與美好未來。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-29-20262027-1.webp&q=75"></div><p align="center"><em>2027生養新制一次看 婚假、產假、陪產假、育兒假通通延長</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-29-20262027-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027生養新制一次看 婚假、產假、陪產假、育兒假通通延長</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-28-file-1798449112.webp&q=75"></div><p align="center"><em>生一胎至少領9萬！台東鹿野加碼生育補助 每年生日再領2萬</em></p>
 

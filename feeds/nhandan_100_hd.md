@@ -2476,7 +2476,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 *2026-12-30 19:39｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQlWp_laP2towV3GoOiSZE50f5qZE3xpdvBXEDcfet3xA%2Fphamgiatuc.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQlWp_laP2towV3GoOiSZE50f5qZE3xpdvBXEDcfet3xA/phamgiatuc.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越共中央总书记、国家主席苏林11月19日在中国深圳正式接任2027 APEC年东道主职责。担任2027年APEC东道主是彰显越南在区域合作中地位与责任日益提升的重要里程碑。本报刊登2027年APEC国家委员会主席、政府常务副总理范嘉足撰写的署名文章《越南与APEC共创共同繁荣的未来》的主要内容。
 

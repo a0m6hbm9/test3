@@ -1,8 +1,52 @@
+### 两度跑警局归还名牌包 菲籍帮佣获德大使馆致谢
+
+*2027-01-01 09:46｜姚进顺*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0874a58e6c0286a96bb47b9ff6452e8aaacab70ac67b09e3662037f2198f0abb?w=800&ssl=1&quality=75"></div><p align="center"><em>康蒂（右）先后跑了两个警局，才顺利归还名牌包（左）。 （受访者提供）</em></p>
+
+一个价值不菲的名牌包，里面装着一张看不懂的外国身份证；如果它意外落到你的手里，你会怎么处理？
+
+在新加坡工作13年的菲律宾籍帮佣康蒂（Candy，40多岁）不仅用手机查出证件来源，还因首个警局的投递箱太小，辗转跑了另一个警局，只为将失物完璧归赵。她的善举随后也获德国驻新加坡大使馆致谢。
+
+这起暖心事件发生在2026年12月27日。事发时，康蒂正与友人共乘德士前往三巴旺公园参加聚会。
+
+康蒂接受《联合早报》访问时忆述，抵达目的地后，由于自己最后下车，德士司机误以为车上一个Miu Miu名牌包属于她们，便交给了她。“我当时也以为是走在前头的朋友遗漏的，就先顺手拿了。”
+
+不过，在确认包不属于任何友人后，康蒂打开查看，发现里头有一张外语证件。她便用手机的谷歌识图功能一查，才知道那是德国公民身份证。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/a421477499ef0debf7169672a74378fc353b48f1706f37c0b3a058623992af84?w=800&ssl=1&quality=75"></div><p align="center"><em>搭长巴背包“失踪”后寻获 女庆幸亡父给她的耳环仍在</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/84391929e4d9d2485548c19200b16c9da6048369af8c4e1415f1e39f00a05d0c?w=800&ssl=1&quality=75"></div><p align="center"><em>巴士车长拾金不昧 乘客万元失而复得</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b1887446258bb3ebe0feae275a38ebf73ea623059fd1aa3dac38c9490076bd1e?w=800&ssl=1&quality=65"></div><p align="center"><em>康蒂在包内发现一张德国公民身份证。（受访者提供）</em></p>
+
+那一刻，她的第一个念头并不是“这包值多少钱”。“我将心比心，如果我弄丢身份证，找起来会非常焦虑，补办手续也很麻烦。”
+
+为了尽快找到失主，康蒂立刻查出德国驻新加坡大使馆的电话并致电通报。大使馆人员建议她将失物交给警方处理。由于当时下着雨，康蒂便先参加完活动，回家放下东西后，再去附近警局归还物品。
+
+然而，归还过程却颇费周折。康蒂先是前往直落布兰雅邻里警岗，却发现失物招领箱太小，放不下这个名牌包。她又辗转前往红山西邻里警局，亲手将包包交给警员，并报案处理。
+
+康蒂事后再通知大使馆。根据她提供的短信回复，大使馆不仅向她致谢，还说她帮了一名德国公民一个大忙，“对此深表感激”。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/44f4697969a0fe5384c99d917d144c5c09be5bd27d58b52743a2287f31da1577?w=800&ssl=1&quality=65"></div><p align="center"><em>康蒂的善举，获德国驻新加坡大使馆发短信致谢。（受访者提供）</em></p>
+
+其实，这并非康蒂第一次拾金不昧。她透露，此前曾捡到银行卡并交到警局，也曾上网发帖帮失主寻物。
+
+康蒂后来也将经历放上网，收获不少网民的赞美。不过，她受访时强调，初衷并非为了博取赞美，而是希望展现人性本善，并希望借此扭转外界对帮佣群体的刻板印象。
+
+“尽管帮佣界存在各种负面形象，但我们依然在努力维护良好的形象，像是休息日会抽空做义工、捐血回馈社会。”
+
+《联合早报》正在向德国驻新加坡大使馆了解更多详情。
+
+標籤：帮佣、菲律宾、民生民声、好人好事
+
+
+---
 ### 250架无人机点亮勿洛夜空 居民家门口倒数迎新
 
 *2027-01-01 01:05｜郭培贤*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F49d1985fa57d2d4b115eb49ebe74d2e97acb3c1631fa75c7d598b0aba16e3c13%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>250架无人机在勿洛蓄水池组屋区上空拼出“Happy New Year”（新年快乐）字样，居民纷纷举起手机，记录社区迎来新一年的璀璨时刻。 （陈渊庄摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/49d1985fa57d2d4b115eb49ebe74d2e97acb3c1631fa75c7d598b0aba16e3c13?w=800&ssl=1&quality=75"></div><p align="center"><em>250架无人机在勿洛蓄水池组屋区上空拼出“Happy New Year”（新年快乐）字样，居民纷纷举起手机，记录社区迎来新一年的璀璨时刻。 （陈渊庄摄）</em></p>
 
 白鹭掠水、龙舟竞渡、举杯祝酒……250架无人机星期四（12月31日）深夜腾空而起，在勿洛蓄水池组屋区上空幻化出约15组图案，吸引约500名居民齐聚组屋楼下，在璀璨光影中倒数迎接2027年。
 
@@ -10,15 +54,15 @@
 
 阿裕尼集选区基层组织顾问（勿洛蓄水池—榜鹅）洪子扬博士也到场与居民一同跨年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9be4a23f49cda9574836548cbdc09f7468cbf96b931b92a7f1e5c213dbdf3a04&q=75"></div><p align="center"><em>从组屋楼宇间仰望，无人机在夜空中勾勒出举杯共庆新年的图案。（陈渊庄摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9be4a23f49cda9574836548cbdc09f7468cbf96b931b92a7f1e5c213dbdf3a04?w=800&ssl=1&quality=75"></div><p align="center"><em>从组屋楼宇间仰望，无人机在夜空中勾勒出举杯共庆新年的图案。（陈渊庄摄）</em></p>
 
 历时约10分钟的无人机灯光秀于晚上11时50分许登场。无人机先在夜空中拼出人民协会标志，随后变换出白鹭掠水、划龙舟、骑脚踏车和牵手等图案，勾勒出勿洛蓄水池一带的社区日常与邻里生活点滴。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F88a90a8e74758cb0e223c870e897e9548e46bf9d69c02ecbde16ff640382c6a0&q=75"></div><p align="center"><em>午夜将至，无人机在组屋楼宇之间的夜空拼出巨大的蓝色倒数时钟，指针逐渐逼近12时，现场跨年气氛也推向高潮。（陈渊庄摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/88a90a8e74758cb0e223c870e897e9548e46bf9d69c02ecbde16ff640382c6a0?w=800&ssl=1&quality=75"></div><p align="center"><em>午夜将至，无人机在组屋楼宇之间的夜空拼出巨大的蓝色倒数时钟，指针逐渐逼近12时，现场跨年气氛也推向高潮。（陈渊庄摄）</em></p>
 
 午夜将至，无人机灯光秀迎来高潮，夜空中先后出现举杯祝酒的图案和巨大的蓝色倒数时钟，最后伴随现场倒数声，亮出“Happy New Year”（新年快乐）和“Welcome 2027”（迎接2027年）字样。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F16b169e1d141fa3f67c8df3ea0e02c540fbc9cd4b4baa6ca224a0c2c199e7875&q=75"></div><p align="center"><em>无人机拼出“Welcome 2027”（迎接2027年）字样，居民一家大小齐聚组屋楼下，在璀璨光影中迎来新岁。（陈渊庄摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/16b169e1d141fa3f67c8df3ea0e02c540fbc9cd4b4baa6ca224a0c2c199e7875?w=800&ssl=1&quality=75"></div><p align="center"><em>无人机拼出“Welcome 2027”（迎接2027年）字样，居民一家大小齐聚组屋楼下，在璀璨光影中迎来新岁。（陈渊庄摄）</em></p>
 
 不少居民扶老携幼，在组屋楼下仰首观赏，纷纷举起手机记录难得一见的光影盛宴，在欢呼声中迎来新的一年。
 
@@ -30,13 +74,13 @@
 
 *2027-01-01｜黄佳琪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbe6ddd79a57d257444c226e42775a38fe428a5fc3d91d94d8633b022cb1f6321%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>年度滨海湾跨年烟花汇演从晚上10时30分起，分四个时段在滨海湾水域上空绽放，一场比一场绚丽。 （李冠卫摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/be6ddd79a57d257444c226e42775a38fe428a5fc3d91d94d8633b022cb1f6321?w=800&ssl=1&quality=75"></div><p align="center"><em>年度滨海湾跨年烟花汇演从晚上10时30分起，分四个时段在滨海湾水域上空绽放，一场比一场绚丽。 （李冠卫摄）</em></p>
 
 有人祈愿国家昌盛、身体健康，有人盼望鼓起勇气迎接新机遇，也有人许下“成为某人的首选”这一简单而浪漫的心愿。零时零分，璀璨烟花照亮滨海湾夜空，万千公众带着各自期许，在漫天花火中告别2026年，迎接2027年。
 
 新一年，新期许。滨海湾跨年倒数活动的主办方首次邀请公众通过线上表格分享新年愿望，并于星期四（12月31日）跨年夜，将这些心愿投影在滨海湾水域的浮动荧幕上，与现场公众分享。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8b10d52f52fbc5da72d7414c003675f9ec5010d5e147003cac23317f39fabbe6&q=75"></div><p align="center"><em>不少公众一家大小参与滨海湾跨年倒数活动，迎接新一年的到来。（李冠卫摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8b10d52f52fbc5da72d7414c003675f9ec5010d5e147003cac23317f39fabbe6?w=800&ssl=1&quality=75"></div><p align="center"><em>不少公众一家大小参与滨海湾跨年倒数活动，迎接新一年的到来。（李冠卫摄）</em></p>
 
 “我希望新加坡永远昌盛，而我也永远健康”“但愿2027年将是我鼓起勇气、迎接新机遇的那一年”“我希望通过我的陶艺作品，向大众展示自闭症患者的能力”……一句句或朴实、或充满抱负的心愿，为庆典增添几分温情。
 
@@ -44,13 +88,13 @@
 
 每段烟花汇演间隔二三十分钟，其间现场播放轻快音乐，浮动荧幕继续展示公众的新年愿望，让众人在欢乐与期待中迎接新一年的到来。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9135e53c778255cdddfd244fdf98f42b13ae60880a928a660b66cb036dad3aca&q=75"></div><p align="center"><em>加冷汇千架无人机绘星海 兀兰海滨共赏跨年烟花</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9135e53c778255cdddfd244fdf98f42b13ae60880a928a660b66cb036dad3aca?w=800&ssl=1&quality=75"></div><p align="center"><em>加冷汇千架无人机绘星海 兀兰海滨共赏跨年烟花</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F535e03b5e7b3f22ab3f3e990fc99e852b5e77dd5f8ea433fa6a4ce7167c5207c&q=75"></div><p align="center"><em>兀兰海滨公园跨年倒数首燃烟花 新柔地铁轨道为背景迎2027</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/535e03b5e7b3f22ab3f3e990fc99e852b5e77dd5f8ea433fa6a4ce7167c5207c?w=800&ssl=1&quality=75"></div><p align="center"><em>兀兰海滨公园跨年倒数首燃烟花 新柔地铁轨道为背景迎2027</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F205ae86cd5db64b303e540ab69346f8f90d67432128e915f215bcf4a3ee82707&q=75"></div><p align="center"><em>每段烟花汇演间隔二三十分钟，其间现场播放轻快音乐，浮动荧幕继续展示公众的新年愿望，让众人在欢乐与期待中迎接新一年的到来。（吴先邦摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/205ae86cd5db64b303e540ab69346f8f90d67432128e915f215bcf4a3ee82707?w=800&ssl=1&quality=75"></div><p align="center"><em>每段烟花汇演间隔二三十分钟，其间现场播放轻快音乐，浮动荧幕继续展示公众的新年愿望，让众人在欢乐与期待中迎接新一年的到来。（吴先邦摄）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd597fbeb480bcb8d97f798bf8b9b722a77e06fb874067deb6532ba98197a65e7&q=75"></div><p align="center"><em>滨海湾跨年倒数活动夜空，呈现以宝可梦为主题的无人机灯光表演。（李冠卫摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d597fbeb480bcb8d97f798bf8b9b722a77e06fb874067deb6532ba98197a65e7?w=800&ssl=1&quality=75"></div><p align="center"><em>滨海湾跨年倒数活动夜空，呈现以宝可梦为主题的无人机灯光表演。（李冠卫摄）</em></p>
 
 在国际学校担任行政人员的洪欣仪（25岁）受访时说，现场气氛热烈，但人潮相当拥挤，她于是趁两段烟花汇演之间的空档，到商场内稍作休息。她认为，新年未必要许下多么宏大的愿望，只愿大家平安安好。
 
@@ -60,11 +104,11 @@
 
 16岁学生叶忆慧通过社交媒体得知，滨海湾一带除了有烟花汇演，还有名为“PACX Night”的嘉年华式活动，于是与一群朋友相约到场品尝美食、倒数跨年。她的新年愿望是顺利通过O水准会考，进入心仪的初级学院。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9f5a749f2635541d12c0a8e361981b79f420aec910951626979c9824696e93ea&q=75"></div><p align="center"><em>年度滨海湾跨年烟花汇演从晚上10时30分起，分四个时段在滨海湾水域上空绽放，一场比一场绚丽。每当烟花腾空而起，现场公众纷纷举起手机拍摄，原本的谈笑声顿时化为此起彼伏的惊叹声。（吴先邦摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9f5a749f2635541d12c0a8e361981b79f420aec910951626979c9824696e93ea?w=800&ssl=1&quality=75"></div><p align="center"><em>年度滨海湾跨年烟花汇演从晚上10时30分起，分四个时段在滨海湾水域上空绽放，一场比一场绚丽。每当烟花腾空而起，现场公众纷纷举起手机拍摄，原本的谈笑声顿时化为此起彼伏的惊叹声。（吴先邦摄）</em></p>
 
 滨海湾烟花汇演向来是本地跨年庆典的重头戏。主办方市区重建局今年首次推出线上直播，让公众无论是在家中，还是身处异国他乡，都能共赏滨海湾烟花，一起迎接新年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf483d808aca75b2915a361936eca23e1fcccf590ded9e7551b5a4ae253e3a36&q=75"></div><p align="center"><em>每当烟花腾空而起，现场公众纷纷举起手机拍摄，原本的谈笑声顿时化为此起彼伏的惊叹声。（陈斌勤摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cf483d808aca75b2915a361936eca23e1fcccf590ded9e7551b5a4ae253e3a36?w=800&ssl=1&quality=75"></div><p align="center"><em>每当烟花腾空而起，现场公众纷纷举起手机拍摄，原本的谈笑声顿时化为此起彼伏的惊叹声。（陈斌勤摄）</em></p>
 
 45岁的工程师陈启明为了避开拥挤人潮，加上连日来细雨绵绵，决定留在家中观看直播。“感谢主办方提供倒数直播，让大家无论身在何处，都能欣赏烟花、一起迎新年。提交新年愿望的环节，也让大家更有参与感。”
 
@@ -74,7 +118,7 @@
 
 “看到新加坡高楼林立、灯光绚烂的夜景，让我非常想念新加坡。德国没有那么多高楼。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F49a964ea51eab74f6340ad94ce2ab0befeb09e8f59ac2fb54c61f0757ae5247e&q=75"></div><p align="center"><em>主办方市区重建局今年首次推出线上直播，让公众无论是在家中，还是身处异国他乡，都能共赏滨海湾烟花，一起迎接新年。（李冠卫摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/49a964ea51eab74f6340ad94ce2ab0befeb09e8f59ac2fb54c61f0757ae5247e?w=800&ssl=1&quality=75"></div><p align="center"><em>主办方市区重建局今年首次推出线上直播，让公众无论是在家中，还是身处异国他乡，都能共赏滨海湾烟花，一起迎接新年。（李冠卫摄）</em></p>
 
 標籤：跨年倒数、烟花、滨海湾
 
@@ -84,7 +128,7 @@
 
 *2027-01-01｜李嘉敏*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F759158f03f372488b707383bf2a9a11dfdcaaf0c120a6d1d24dbb76e7d2654d4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>新年换新服，星期五（1月1日）起，易塔通巴士车长换上全新短袖制服，上衣无须再塞进裤子里。除了衣领和袖子采用较挺括的布料，让制服保持利落的外观，其余部分采用柔软、有弹性且利于排汗的再生面料。巴士车长郑伟宏（27岁，左）和Panbarasi Sivanantham（24岁，右）展示新制服。 （易塔通提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/759158f03f372488b707383bf2a9a11dfdcaaf0c120a6d1d24dbb76e7d2654d4?w=800&ssl=1&quality=70"></div><p align="center"><em>新年换新服，星期五（1月1日）起，易塔通巴士车长换上全新短袖制服，上衣无须再塞进裤子里。除了衣领和袖子采用较挺括的布料，让制服保持利落的外观，其余部分采用柔软、有弹性且利于排汗的再生面料。巴士车长郑伟宏（27岁，左）和Panbarasi Sivanantham（24岁，右）展示新制服。 （易塔通提供）</em></p>
 
 须塞进裤子的长袖制服，对 巴士车长 而言常常是一种束缚。为让车长工作时更舒适、活动更自如，易塔通从元旦起为巴士车长换上更透气的短袖制服。
 
@@ -94,17 +138,17 @@
 
 他指出，巴士的方向盘比较大，过去穿着长袖制服转动方向盘时，衣摆有时会从裤子里滑出来。“我们也要伸手操作驾驶座上方的电子显示系统，或下车放下斜坡板，协助坐轮椅的乘客上下车。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F803614db42b42ca9323cdd97991c6fcfde1e3d529938da746f5fb273ff556190&q=75"></div><p align="center"><em>新制服采用两种不同的面料，除了衣领和袖子采用较挺括的布料，让制服保持利落的外观，其余部分采用柔软、有弹性且利于排汗的再生面料。（易塔通提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/803614db42b42ca9323cdd97991c6fcfde1e3d529938da746f5fb273ff556190?w=800&ssl=1&quality=75"></div><p align="center"><em>新制服采用两种不同的面料，除了衣领和袖子采用较挺括的布料，让制服保持利落的外观，其余部分采用柔软、有弹性且利于排汗的再生面料。（易塔通提供）</em></p>
 
 新制服采用两种不同的面料，除了衣领和袖子采用较挺括的布料，让制服保持利落的外观，其余部分采用柔软、有弹性且利于排汗的再生面料。衣摆两侧的开衩设计也能让车长活动更自如。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd03803d45989a287f7208e92f4cf9ecda019b13dedba85cc3ed8b640286a241b&q=75"></div><p align="center"><em>签约金最高3万3000元 巴士业者多管齐下抢本地人入行</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d03803d45989a287f7208e92f4cf9ecda019b13dedba85cc3ed8b640286a241b?w=800&ssl=1&quality=75"></div><p align="center"><em>签约金最高3万3000元 巴士业者多管齐下抢本地人入行</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc0cf3a5677b9dceafa299f3d7b5d68777de1f8fa3cf76594132e5c5629e432dd&q=75"></div><p align="center"><em>易塔通太和观试行“沟通板” 助有沟通障碍者独立出行</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c0cf3a5677b9dceafa299f3d7b5d68777de1f8fa3cf76594132e5c5629e432dd?w=800&ssl=1&quality=75"></div><p align="center"><em>易塔通太和观试行“沟通板” 助有沟通障碍者独立出行</em></p>
 
 易塔通在文告中指出，公司每年为员工替换损坏的制服约5000件，改用再生面料有助于减少对环境的影响。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F59c686a86a8e9febb85e1c75e8f0e89e1baa127e69d3e95fd5e2118bf1299ff0&q=75"></div><p align="center"><em>易塔通新制服在袖口和肩部都设有反光条，提高巴士车长的工作安全性。（易塔通提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/59c686a86a8e9febb85e1c75e8f0e89e1baa127e69d3e95fd5e2118bf1299ff0?w=800&ssl=1&quality=75"></div><p align="center"><em>易塔通新制服在袖口和肩部都设有反光条，提高巴士车长的工作安全性。（易塔通提供）</em></p>
 
 试穿新制服后，李德建认为短袖设计让他活动更自如，在炎热的天气下也不容易因流汗而感到黏腻不适。
 
@@ -130,7 +174,7 @@
 
 *2027-01-01｜谢慧平*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcb5f1671a618c63df01b6c40094600705dc085411009eb582f6dc17c20a451cd%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>李讳琇（右一）与丈夫汤汶祥（左一）享受大家庭的乐趣，四个儿子相隔两年出生，左二起为大儿子汤智洋（7岁）、二儿子汤睿洋（5岁）、三儿子汤俊洋（3岁），以及爸爸手中抱着的小儿子汤凱洋（1岁）。 （张俊杰摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cb5f1671a618c63df01b6c40094600705dc085411009eb582f6dc17c20a451cd?w=800&ssl=1&quality=75"></div><p align="center"><em>李讳琇（右一）与丈夫汤汶祥（左一）享受大家庭的乐趣，四个儿子相隔两年出生，左二起为大儿子汤智洋（7岁）、二儿子汤睿洋（5岁）、三儿子汤俊洋（3岁），以及爸爸手中抱着的小儿子汤凱洋（1岁）。 （张俊杰摄）</em></p>
 
 自小在亲戚众多的环境中长大，李讳琇（37岁，职能治疗师）与丈夫汤汶祥（37岁，空军工程师）向来喜欢大家庭的氛围。夫妻俩婚后早早决定至少生育三个孩子，好让手足间有个伴。后来老四的意外降临，不仅让这个六口之家更加热闹，也让这对父母更深切地体会到大家庭的甜蜜与现实考量。
 
@@ -138,15 +182,15 @@
 
 问及当初计划组建大家庭时，可曾担心负担不起，她说：“规划家庭的时候孩子还没来，没有想那么多，也没意识到经济方面的责任。那时的想法就是，省一点应该没问题。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4fea5c08b60fd615dec462ee52dab9ba3c0dc9b8044e99e909ba4e554a29bc2d&q=75"></div><p align="center"><em>李讳琇说，夫妇俩自小都在亲戚众多的环境中长大，喜欢大家庭氛围，因此在一起后很早就决定至少要生三个孩子。他们在七年间迎来四名儿子。（张俊杰摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4fea5c08b60fd615dec462ee52dab9ba3c0dc9b8044e99e909ba4e554a29bc2d?w=800&ssl=1&quality=75"></div><p align="center"><em>李讳琇说，夫妇俩自小都在亲戚众多的环境中长大，喜欢大家庭氛围，因此在一起后很早就决定至少要生三个孩子。他们在七年间迎来四名儿子。（张俊杰摄）</em></p>
 
 一家人目前居住在比达达利的五房式组屋单位。李讳琇说，庆幸当初申请到五房式单位，不然很难有足够的空间容纳一大家子。“如今的五房式单位面积比父母那一辈‘缩水’不少。我们平时常邀请孩子的朋友到家里玩，最多曾同时接待七个家庭、二三十人。现代组屋的走廊空间也比以前窄小许多，有时我带着孩子们在走廊做感官游戏，难免会挡到邻居通行。所幸同一楼层住着十多名孩子，邻居大多能体谅，他们的小孩有时甚至会一起加入游戏。”
 
 总理兼财政部长 黄循财 8月在 国庆群众大会 上宣布多项鼓励国人养儿育女的新措施，包括以新的 SG养儿育女配套 （SG Child Support Package），取代婴儿花红计划和多子女家庭计划，提供更长期、更多的育儿补助。新配套包括在孩子1岁至16岁期间，每年发放2000元现金补助，以及在孩子17岁时为中学后延续教育户头填补1万元，让家长在育儿路上获得更多且持续的支持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F880580323d542264edabf9ac4c05e01d37c13db8d8251cd1d66bfab985ddbf79&q=75"></div><p align="center"><em>因工作常缺席亲子活动 在职妈妈盼更多育儿假弥补遗憾</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/880580323d542264edabf9ac4c05e01d37c13db8d8251cd1d66bfab985ddbf79?w=800&ssl=1&quality=75"></div><p align="center"><em>因工作常缺席亲子活动 在职妈妈盼更多育儿假弥补遗憾</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1e3b75876b3cbc2266a1ee92c13b594877380c155f4053d41f4689bd9cbb9ab8&q=75"></div><p align="center"><em>专家：单靠经济援助与住房托儿支持 难解晚婚少子化深层症结</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1e3b75876b3cbc2266a1ee92c13b594877380c155f4053d41f4689bd9cbb9ab8?w=800&ssl=1&quality=75"></div><p align="center"><em>专家：单靠经济援助与住房托儿支持 难解晚婚少子化深层症结</em></p>
 
 李讳琇认为，更多的补助未必会左右夫妻“想不想生”的决定，但确实能减轻大家庭的负担，让他们更安心地享受天伦之乐。
 
@@ -170,7 +214,7 @@
 
 *2026-12-31 23:39｜陆佳丽*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe08edf8b3e95d96eb2b4dcae434d6f1d2be6e33fc8534c3733514a46146efb72%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>千架无人机在加冷盆地上空幻化成一轮皎洁的明月，点点光芒汇聚成梦幻星海，引得现场公众纷纷仰首观赏、举起手机拍摄。这是加冷汇跨年倒数活动首次呈献无人机灯光秀，为岁末夜空增添别样光彩。 （关俊威摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e08edf8b3e95d96eb2b4dcae434d6f1d2be6e33fc8534c3733514a46146efb72?w=800&ssl=1&quality=75"></div><p align="center"><em>千架无人机在加冷盆地上空幻化成一轮皎洁的明月，点点光芒汇聚成梦幻星海，引得现场公众纷纷仰首观赏、举起手机拍摄。这是加冷汇跨年倒数活动首次呈献无人机灯光秀，为岁末夜空增添别样光彩。 （关俊威摄）</em></p>
 
 千架无人机腾空而起，在加冷夜空幻化成月亮、星海和国家体育场；柔佛海峡畔，上万名公众齐聚兀兰海滨公园，守候跨年烟花。从加冷到兀兰，人们与亲友相聚，在欢声笑语中告别2026年，迎接新的一年。
 
@@ -182,9 +226,9 @@
 
 加冷汇滨水盛典创意总监邓敏杰接受《联合早报》访问时说，今年两场无人机灯光秀分别以“今夜，我们回家”和“携手迎接新曙光”为主题，串起从回家团聚到展望新一年的故事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcc135bdbdbeff3f06b6bb3cd411eae933d082f16502ce48f0166b20debb5e07d&q=75"></div><p align="center"><em>滨海湾跨年烟花首设线上直播 公众仍冒雨提早占位</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cc135bdbdbeff3f06b6bb3cd411eae933d082f16502ce48f0166b20debb5e07d?w=800&ssl=1&quality=75"></div><p align="center"><em>滨海湾跨年烟花首设线上直播 公众仍冒雨提早占位</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3f4b34e1db5acf552e903432bb64acef072288d008d3bd39affc1ede200abc5c&q=75"></div><p align="center"><em>滨海湾和加冷跨年人潮持续增加 警方已关闭12区域</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3f4b34e1db5acf552e903432bb64acef072288d008d3bd39affc1ede200abc5c?w=800&ssl=1&quality=75"></div><p align="center"><em>滨海湾和加冷跨年人潮持续增加 警方已关闭12区域</em></p>
 
 邓敏杰说，加冷汇承载着不少人的共同回忆，自己也曾多次到这里观看演唱会，对这个相聚和庆祝的场所有着深厚感情。
 
@@ -192,7 +236,7 @@
 
 除了无人机灯光秀和烟花汇演，现场还设有充气城堡和拍照亭等亲子设施，吸引不少家庭提早到场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7803264cc896d6bdde55bb08e4b73b7c2e2edd4886f338ed086dbc2287cfa542&q=75"></div><p align="center"><em>朵朵烟花在加冷盆地上空绚丽绽放，流光如瀑，照亮岁末夜空。现场公众纷纷举起手机，捕捉璀璨瞬间，在欢腾的气氛中迎接2027年的到来。（关俊威摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7803264cc896d6bdde55bb08e4b73b7c2e2edd4886f338ed086dbc2287cfa542?w=800&ssl=1&quality=75"></div><p align="center"><em>朵朵烟花在加冷盆地上空绚丽绽放，流光如瀑，照亮岁末夜空。现场公众纷纷举起手机，捕捉璀璨瞬间，在欢腾的气氛中迎接2027年的到来。（关俊威摄）</em></p>
 
 来自印度尼西亚的史蒂芬诺斯（88岁）在四名孙女的陪伴下，晚上7时许就来到现场。他的17岁孙女阿塔莉亚说，祖父母特地从印尼来新加坡与家人一起跨年。
 
@@ -212,7 +256,7 @@
 
 15岁的中学生翁瑞恩与友人则是第一次到加冷跨年。两人往年鲜少参加跨年活动，今年因住得近而临时起意，带上野餐垫到场感受气氛。即将在2027年参加“O”水准会考的两人，有着相同的新年愿望，就是考取好成绩。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F42fa62612f1514d96f62517f2115e112a34a359085d629f3a4678ad53b09185a&q=75"></div><p align="center"><em>夜幕下，即将通车的新柔地铁高架桥亮起紫色灯光，列车与对岸新山市区的夜景相映成趣。兀兰跨年烟花汇演的燃放地点设在兀兰码头末端，公众可在这独特的景致中，共赏柔佛海峡两岸的跨年烟花。（张俊杰摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/42fa62612f1514d96f62517f2115e112a34a359085d629f3a4678ad53b09185a?w=800&ssl=1&quality=75"></div><p align="center"><em>夜幕下，即将通车的新柔地铁高架桥亮起紫色灯光，列车与对岸新山市区的夜景相映成趣。兀兰跨年烟花汇演的燃放地点设在兀兰码头末端，公众可在这独特的景致中，共赏柔佛海峡两岸的跨年烟花。（张俊杰摄）</em></p>
 
 远离市区的兀兰同样热闹。人民协会今年在全岛六个邻里举办跨年活动。其中，柔佛海峡畔的兀兰海滨公园便吸引1万名公众。不少人携亲友到场，希望在迎接新年的同时，一睹柔佛海峡两岸烟花齐放的盛况。
 
@@ -224,7 +268,7 @@
 
 24岁油池居民陈嘉恩（行政人员）则早早带着母亲和男友到码头的餐馆用餐，饭后就在码头占好位置。“去年我们在圣淘沙跨年，今年想换个环境。听说这里可同时欣赏新马两地的烟花，离家又不远，就决定来这里跨年。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8ad2d5f36bff04245fd33c822c28e3d4fb17686fa5750feaa9b00785efe372e3&q=75"></div><p align="center"><em>夜色中的兀兰海滨公园，一对男女戴着闪闪发亮的迎新头饰，相视而笑，举起手机自拍留念，为2026年留下温馨的一幕，携手迎接新一年的到来。（张俊杰摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8ad2d5f36bff04245fd33c822c28e3d4fb17686fa5750feaa9b00785efe372e3?w=800&ssl=1&quality=75"></div><p align="center"><em>夜色中的兀兰海滨公园，一对男女戴着闪闪发亮的迎新头饰，相视而笑，举起手机自拍留念，为2026年留下温馨的一幕，携手迎接新一年的到来。（张俊杰摄）</em></p>
 
 不过，兀兰会场的烟花汇演未能如期登场。原定于元旦零时燃放的烟花，迟至零时零8分左右才绽放，原定历时五分钟的汇演也缩短至约一分半钟。
 
@@ -238,7 +282,7 @@
 
 *2026-12-31 22:46｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd594b3576267c0f2fab3f9bf5386ad37d02ca8472a4fb8c1691ef865a0fe34db%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>初步调查显示，共有224笔包裹交易记录和50笔送货员记录遭未经授权访问，涉及手机号码和电邮地址，但付款资料及其他个人资料并未外泄。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d594b3576267c0f2fab3f9bf5386ad37d02ca8472a4fb8c1691ef865a0fe34db?w=800&ssl=1&quality=75"></div><p align="center"><em>初步调查显示，共有224笔包裹交易记录和50笔送货员记录遭未经授权访问，涉及手机号码和电邮地址，但付款资料及其他个人资料并未外泄。 （档案照片）</em></p>
 
 在全岛设有上千个包裹储物柜的百宝柜发生网络安全事件，涉及224笔包裹交易记录和50笔送货员记录。
 
@@ -250,7 +294,7 @@
 
 百宝柜对事件可能引起的担忧致歉，并提醒用户提高警惕，提防可疑短信和来电。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F826d846cce119dbc25ca046fde904527d9a467630db8dcc073f6ade553b9cca2&q=75"></div><p align="center"><em>黄循财总理：政府调动一切可用资源 全力应对网络威胁</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/826d846cce119dbc25ca046fde904527d9a467630db8dcc073f6ade553b9cca2?w=800&ssl=1&quality=75"></div><p align="center"><em>黄循财总理：政府调动一切可用资源 全力应对网络威胁</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c&q=75"></div><p align="center"><em>金融网安风险升温 多开几个户头更安全吗？</em></p>
 
@@ -270,7 +314,7 @@
 
 *2026-12-31 22:02｜林伟杰*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff2e861f072e2ee305b862fe3d733d0ff8932730b6ebedff424be7024c462eca4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>互联网安全委员会依据国会2025年通过的《互联网安全（援助与问责）法令》成立，于2026年6月29日投入运作，旨在为13类网络伤害的受害者，提供专门且更便捷的求助渠道。 （示意图）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f2e861f072e2ee305b862fe3d733d0ff8932730b6ebedff424be7024c462eca4?w=800&ssl=1&quality=75"></div><p align="center"><em>互联网安全委员会依据国会2025年通过的《互联网安全（援助与问责）法令》成立，于2026年6月29日投入运作，旨在为13类网络伤害的受害者，提供专门且更便捷的求助渠道。 （示意图）</em></p>
 
 互联网安全委员会投入运作半年来，已处理超过850起涉及网络伤害的举报，并成功解决其中绝大多数个案。
 
@@ -282,7 +326,7 @@
 
 委员会现阶段优先受理五类最常见、也最严重的网络伤害举报，即散布私密影像、散布虐童影像、恶意公开隐私（doxxing）、网络骚扰，以及网络跟踪。委员会日后将分阶段扩大受理范围，涵盖其余八类网络伤害。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c&q=75"></div><p align="center"><em>金融网安风险升温 多开几个户头更安全吗？</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c?w=800&ssl=1&quality=75"></div><p align="center"><em>金融网安风险升温 多开几个户头更安全吗？</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2d7a7d78839df9f39b67ff8a09aa34c86d02a83c5d15fd80e350e69ad9a63db6&q=75"></div><p align="center"><em>金管局：网安事件后若有未经授权交易 金融机构必要时应赔偿</em></p>
 
@@ -316,7 +360,7 @@
 
 *2026-12-31 19:47｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdfb6c2a23c3be9a7a686ec8d311e693f5515e86b5ad521909dbaba014148e765%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>2026年12月31日晚，大批公众涌入滨海湾一带，安德逊桥、富丽敦路，以及滨海桥聚集了等候跨年倒数和烟花表演的人潮。当局实施道路封闭措施，并设置路障疏导人流。 （吴先邦摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dfb6c2a23c3be9a7a686ec8d311e693f5515e86b5ad521909dbaba014148e765?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月31日晚，大批公众涌入滨海湾一带，安德逊桥、富丽敦路，以及滨海桥聚集了等候跨年倒数和烟花表演的人潮。当局实施道路封闭措施，并设置路障疏导人流。 （吴先邦摄）</em></p>
 
 跨年倒数进入最后阶段， 滨海湾 和加冷一带聚集大批人潮，警方进一步扩大人潮管控范围，再关闭滨海湾三个区域。两地至今共有12个区域禁止公众进入。
 
@@ -326,7 +370,7 @@
 
 加冷一带则已关闭水上运动中心（Water Sports Centre）周边区域和体育场河畔步道（Stadium Riverside Walk）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4970345258ecab2d43463a47e47fbbd0bf20ab0fcdb9d72d09e15eb47a1ca76c&q=75"></div><p align="center"><em>加冷一带也涌现跨年人潮，警方随后宣布关闭水上运动中心（Water Sports Centre）周边区域。（关俊威摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4970345258ecab2d43463a47e47fbbd0bf20ab0fcdb9d72d09e15eb47a1ca76c?w=800&ssl=1&quality=75"></div><p align="center"><em>加冷一带也涌现跨年人潮，警方随后宣布关闭水上运动中心（Water Sports Centre）周边区域。（关俊威摄）</em></p>
 
 警方吁请公众避开上述区域，并通过警方的脸书专页，或浏览 滨海湾 和 加冷 的互动地图，掌握最新人潮情况及区域关闭信息。
 
@@ -364,37 +408,57 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 
 ---
-### 新柔地铁完成系统工程 将进入监管审批阶段
+### 赖清德新年谈话：香港经验告诉台湾 和平不能只靠一纸协定
 
-*2026-12-31 18:58｜林伟杰*
+*2027-01-01 09:53｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc5edb7afe75cc9c0888d617cd02f448dc290fb317bd3f6178e6b06c87b362d59%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>联营公司接下来将与两国监管机构及相关各方密切合作，取得营运所需的各项认证和批准。 （档案照片）</em></p>
+台湾总统赖清德星期五（1月1日）发表新年谈话时指出，今年是香港回归30周年，香港的经验告诉台湾，和平不能只靠一纸协定，也不能只寄望强权的承诺。他强调，和平必须靠实力，也必须靠共同维护。
 
-新柔地铁 的列车测试、试运行和营运前准备工作已完成，接下来将进入监管审批阶段，待取得新马两国有关当局的营运和安全认证及相关许可后，即可正式载客。
+赖清德元旦上午发表新年谈话，题为“以实力守护和平，以繁荣照顾人民”。在聚焦两岸关系的部分，赖清德指出，今年是解放军建军百年，国际社会高度关注台海及印太地区的和平稳定，不允许用武力或胁迫的方式改变现状。
 
-负责营运新柔地铁的新马联营公司RTS Operations星期四（2026年12月31日）在 脸书发文 说，公司已完成特许经营协议规定的所有系统工程，距离正式载客又迈进一步。
+今年也是香港回归30周年。赖清德说：“香港的经验告诉我们，和平不能只靠一纸协定，也不能只寄望强权的承诺。和平必须靠实力，也必须靠共同维护。”
 
-“从列车交付、铁路系统整合，到跨境列车测试、营运准备演练和员工培训，这一成果凝聚了新马两国多年来的精心筹备、全力投入与密切协作。”
+赖清德称，面对中国大陆日益增强的威胁，台湾必须持续强化防务力量、推广全社会防卫韧性、完善国安法制、提升经济韧性，并深化与民主国家的合作，才能发挥吓阻力量，维护区域和平。
 
-联营公司接下来将与两国监管机构及相关各方密切合作，取得营运所需的各项认证和批准。
+与此同时，赖清德也重申，愿意在对等、尊严，以及尊重台湾人民意愿的基础上，与中国大陆进行健康、有序的交流。
 
-公司也感谢两国政府、监管机构、基础设施公司及项目合作伙伴等多年来给予的指导与支持，期待为乘客提供安全、可靠且高效的跨境铁路服务。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cf351c845a43eb44aedb22bf81448770ecb1710c41899ca88504c75a304ee9a1?w=800&ssl=1&quality=75"></div><p align="center"><em>赖清德指中国大陆企图改变台海现状 吁强化第一岛链吓阻</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7b20a0e046520152063312cc2dec1c83cda139377459eb8627006fda9359db40&q=75"></div><p align="center"><em>新加坡暂无计划推新柔地铁月票 将密切关注国人通勤情况</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d4c20129ae3c99057d8af1bc0b3aa4d73241d6316bfe39588fd0ff1f5e3a0d68?w=800&ssl=1&quality=75"></div><p align="center"><em>隔空回应特朗普 赖清德：台湾就是台湾</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0a83a58a45d804dce87173a3eede9080b08b23ffdc7c9bb52652d0039d35532d&q=75"></div><p align="center"><em>新柔地铁单程车资从新加坡出发9新元 从新山出发9令吉</em></p>
+赖清德强调，台湾致力于维护台海现状，以及印太区域的和平稳定。他并再次称“中华民国和中华人民共和国互不隶属”，台湾人民有权利追求自由、民主与人权的生活方式，这不应该被视为挑衅。
 
-新柔地铁原定2026年底通车，后来推迟至 2027年2月 。
+赖清德表示，他始终相信，和平是两岸人民共同的期待。两岸都有责任，以人民的生活福祉为念，共同维持和平现状。他说：“我们希望透过对话减少歧见，透过交流增进了解，让两岸人民都能在和平、稳定的环境中生活与发展。”
 
-我国 陆路交通管理局 和马来西亚交通部早前发表联合声明说，由于通车前的准备工作还需更多时间完成，联营公司预计在2026年12月31日前完成最后阶段的系统测试和试运行。
+標籤：赖清德、元旦、香港回归、两岸关系、台湾问题、解放军
 
-根据当时公布的安排，联营公司完成上述工作后，还须取得独立安全评估机构的安全认证。新马两国有关当局审核认证结果，确认符合要求后，方可批准新柔地铁投入载客服务。
 
-新柔地铁的标准单程票价从新加坡出发为9新元，从新山出发则为9令吉（约2.8新元）。
+---
+### 中国国防部吁美国立即停止对古巴的军事行动
 
-马国政府日前透露，正研究推出月票配套，让每天跨境通勤的马国公民受惠。我国 交通部 则表明，现阶段没有通过优惠票或通行证提供车资补贴的计划，但会密切留意新加坡公民的跨境通勤模式， 评估是否有必要提供针对性援助 。
+*2027-01-01 09:19｜联合早报*
 
-標籤：新柔地铁、新山
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/010ee09345811c39aa25f0f00147310affac09f198660189c670dde5603d8b95?w=800&ssl=1&quality=75"></div><p align="center"><em>中国国防部新闻发言人张晓刚星期四（12月31日）在例行记者会上答问时表示，中国反对美国任意对古巴使用武力，谴责一切公然违反国际法的行径，支持古巴捍卫国家主权和尊严。 （中国国防部官网）</em></p>
+
+美国星期一（12月28日）对古巴发动军事袭击后，中国国防部敦促美国立即停止对古巴的军事行动，停止一切形式的胁迫施压，避免紧张局势进一步升级，回到对话协商的轨道上来。
+
+中国国防部新闻发言人张晓刚星期四（12月31日）在例行记者会上答问时表示，中国反对美国任意对古巴使用武力，谴责一切公然违反国际法的行径，支持古巴捍卫国家主权和尊严。
+
+张晓刚并敦促美国立即停止对古巴的军事行动，停止一切形式的胁迫施压，避免紧张局势进一步升级，回到对话协商的正确轨道上来。
+
+截至目前公开反对美国对古巴动武的最高级别中国官员，是中国外长王毅。
+
+2026年国际形势与中国外交研讨会星期二（12月29日）在北京钓鱼台国宾馆开幕。王毅出席并发表演讲，盘点2026年中国外交工作并展望2027年。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8cf56688d5c97dbb56a73e9ef8624633bf9f8fa3315155d8d13c12156d652e2e?w=800&ssl=1&quality=75"></div><p align="center"><em>安理会激辩美袭古巴 中俄齐声谴责 美强硬辩护</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dba91509b71618038bc6fcd1996e9d75b881e358238f7c61ea9359cf87c6e5e0?w=800&ssl=1&quality=75"></div><p align="center"><em>王毅谴责美国空袭古巴 预告将让一切强权霸凌破产</em></p>
+
+王毅在演讲中表示：“我们反对美国任意对古巴使用武力，谴责一切公然违反国际法的行径，支持古巴捍卫国家的主权和尊严。”
+
+中国外交部发言人毛宁星期二在例行记者会上，则敦促美国立即停止对古巴的军事行动，停止一切形式的胁迫施压，避免将局势推向更加危险的境地，损害拉美和加勒比的和平区地位。
+
+標籤：中国国防部、美国、古巴、中国外交部、王毅
 
 
 ---
@@ -414,11 +478,19 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 另据观点网道报道，恒大地产破产清算案第一次债权人会议2026年12月8日以网络会议方式召开。管理人在会上表示，恒大地产集团已资不抵债，提请宣告破产；管理人已接收债权申报总额约1.2万亿元（人民币，下同，2300亿新元）。
 
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a1e092116c11a4767e2c4724a2176e6d87f301c764b4cb1280d5e1f78c93280d?w=800&ssl=1&quality=75"></div><p align="center"><em>恒大债务危机落幕 走向漫漫清盘路</em></p>
+
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2cabc036ab6a86340f1131f143093bdf6f267668836445cd5f6d7ce02b501224?w=800&ssl=1&quality=75"></div><p align="center"><em>广州中院受理恒大地产破产清算案</em></p>
 
 在广州中院受理恒大地产集团破产清算案前一天，深圳中级人民法院对恒大集团、恒大地产、许家印案进行一审公开宣判。 许家印被判无期徒刑 ，剥夺政治权利终身，并没收个人全部财产。
 
 法院也对恒大集团和恒大地产，分别判处罚金88.2亿元和70亿元。
+
+2024年1月，香港高等法院向中国恒大集团发出清盘令，让历时两年多的恒大债务危机尘埃落定。
+
+恒大在2021年底发生境外债务违约，2022年6月债权人向香港高院提出清盘申请后，恒大多次提交聆讯延期申请，导致聆讯接连延后七次。有消息称，恒大在上述聆讯前曾向债权人提交新的债务重组方案，但未能达成重组协议。
+
+恒大2023年补发的财报显示，截至2022年底，集团总负债额超过2.4万亿元，为全球负债最多的房地产开发商。
 
 標籤：恒大地产集团、破产、财经看点
 
@@ -508,7 +580,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 *2027-01-01 05:00｜韩咏红*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F74087642dd8e4fddd31e06bea8fd26893c958cb2f90693983753f38e30da659f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/74087642dd8e4fddd31e06bea8fd26893c958cb2f90693983753f38e30da659f?w=800&ssl=1&quality=75"></div>
 
 谭秦东医生因心衰引发全身多器官衰竭，在重症监护室治疗了半个多月后终抢救无效，去年12月28日早上9点离世。图为谭秦东。 （取自谭秦东微博）
 
@@ -526,7 +598,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 *2026-12-31 20:34｜沈泽玮*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff36b2cceb327f9921ca7dbb75cecb2bc5f9a8aafc71ff722821b3fd378f5daec%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国国家主席习近平12月31日通过中国中央广播电视总台和互联网，发表2027年新年贺词。 （新华社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f36b2cceb327f9921ca7dbb75cecb2bc5f9a8aafc71ff722821b3fd378f5daec?w=800&ssl=1&quality=75"></div><p align="center"><em>中国国家主席习近平12月31日通过中国中央广播电视总台和互联网，发表2027年新年贺词。 （新华社）</em></p>
 
 中国国家主席习近平星期四（12月31日）发表2027年新年贺词时指出，人工智能（AI）迅猛发展，中国国产智算集群拔地而起，大模型正加速走进民众生活。 中国央视《新闻联播》星期四晚7时播出这段贺词的录像。习近平和过去两年一样，坐在一幅《万里长城》图前，发表约12分钟讲话。在中美AI竞争日益白热化的背景下，与去年相比，习近平今年在贺词中着墨更多谈及AI发展，视频中也穿插更多AI相关画面。 习近平说，当前AI迅猛发展，中国国产智算集群拔地而起，大模型迭代精进，AI日益走进人们生活。习近平10月曾到内蒙古乌兰察布参访算力中心，他在贺词中形容，当地已从“塞外边城转型为草原‘云谷’”。他还提及今年在上海举行的世界AI大会，称中国发起成立世界AI合作组织，旨在统筹推动AI发展与治理。
 
@@ -556,7 +628,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 *2026-12-31 20:15｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
 
 韩国一对情侣2023年4月赴台旅游，李姓女子在回国前命丧高雄旅馆，金姓男友一审被判无罪，台湾高等法院星期四（12月31日）二审裁定金姓男子将女友打成重伤致死，改判七年半有期徒刑。
 
@@ -602,73 +674,41 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 
 ---
-### 两蒋遗体火化提案连署达标 蒋万安：盼尊重历史及家属意见
+### 疑似受美司法部调查中国籍女律师 否认涉及间谍活动
 
-*2026-12-31 19:01｜联合早报*
+*2027-01-01 09:23｜联合早报*
 
-台湾有民众发起提案，建议将前总统蒋中正和蒋经国的遗体火化并另行安葬，提案发起仅八天便达到连署门槛。台北市长蒋万安回应称，希望中央尊重历史及家属意见，妥善处理相关事宜。
+据报涉及针对美国驻北京官员情报活动的中国籍女律师刘婷婷坚称，自己不是间谍，也从未利用她在美国律师事务所北京办公室的职位，与美国官员发展恋情以搜集情报。
 
-综合台湾“ETtoday新闻云”、“今日新闻”等媒体报道，名为“建请两蒋遗体火化及安葬处置”的提案，日前在台湾发展委员会公共政策网络参与平台上发起。
+《纽约时报》星期四（2026年12月31日）报道，刘婷婷（Tingting Liu，音译）于当天在领英网页上贴文，否认涉及中美情报活动。她说：“至于我的个人生活，我曾有过的感情都是真诚的。”
 
-提案指出，蒋中正和蒋经国的遗体长期暂厝于桃园慈湖陵寝及大溪陵寝，建议由行政院统筹内政部、国防部及文化部等相关部门，启动遗体火化及安葬处置工作。
+刘婷婷说：“我对交往过的人怀有极大的尊重与欣赏。看到自己的私生活被如此阴暗地重新解读，令人极为痛苦。我从未试图通过私人关系从任何人那里获取敏感信息，也从未试图要挟或施压于任何人。”
 
-提案也主张，在兼顾基本尊重的前提下，结束长期配置资源的特殊待遇，并要求主管机关在2027年2月22日前提出具体回应。
+《纽约时报》12月30日报道，美国司法部正在调查曾在美国伟凯律师事务所（WilmerHale）任职的刘婷婷，是否受中国情报部门指使，利用她在该所的职位与美国驻北京外交官发展性关系，从而对他们进行要挟。
 
-台湾内政部政务次长董建宏星期四（12月31日）受访时说，所有公民提案都会依程序处理。由于涉及两名前总统的遗体，内政部近期将整理相关资料，再与国防部共同会商，讨论后续处理程序。
+报道称，2024年联邦当局向伟凯通报刘婷婷与中国情报部门的关联后，伟凯迅速将她解雇，并开始配合司法部的调查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2f0d0a49d491bfca332b11a190ba784e99a79ad8e9402cccf69ed47f3a2d9ca1&q=75"></div><p align="center"><em>国民党主席郑丽文拜谒两蒋父子 期许“国共进行和解”</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/06b5136a16dc9f17ccc15784851260f5d93841c3e399cd60e1fdd63a3ef05cf3?w=800&ssl=1&quality=75"></div><p align="center"><em>美媒：司法部调查中国籍女律师涉驻北京美官员情报活动</em></p>
 
-蒋万安同日接受媒体访问时说，他的立场始终一致，也已表达得非常清楚。
+据报，刘婷婷目前下落不明。她此前一直在新加坡为一家英国律师事务所工作。本周，她在新加坡的工作签证也被吊销。一名执法官员向《纽约时报》透露，她近期飞往泰国，但本周突然离开，可能前往中国。
 
-蒋万安说：“身为家属的后辈，尊重长辈意见，也希望中央能以尊重历史和家属意见为原则，妥善处理。这部分需要家属共同讨论并形成共识。”
+在领英的帖文中，刘婷婷没有谈及自己的行踪，但对有关她涉嫌为中国情报部门工作的报道予以强烈反驳。
 
-標籤：蒋介石、蒋万安、蒋经国、国民党
+她说：“尤其令我心碎的是，中国职业女性的私生活竟可以如此轻易地被性化和政治化。”
 
+刘婷婷呼吁外界给予她“一点公平、一点同情，以及被推定无罪应有的尊严”。
 
----
-### 特朗普签署《豪猪法案》　简化对台军售程序
+她说：“一个女人可以用半生时间求学、打拼事业、赢得同行的尊重，却几乎在一夜之间发现，她所有努力换来的一切，都被简化为一种极具侮辱性的刻板印象。”
 
-*2026-12-31 18:35｜吕爱丽*
+刘婷婷此前任职的新加坡罗夏信律师事务所（Stephenson Harwood）的同事，曾在领英帖文中标注她的个人页面，其中一些帖文还附有刘婷婷出席工作活动的照片。领英页面还显示，她曾点赞最早可追溯至七年前的帖文。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd7754fde7aaba108b6f39487798b60103fb46f970b3f3444484422bec0729b60%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普近期两次在谈论晶片问题时，公开指“台湾是中国一部分”，引发关注。图为特朗普（左）12月28日在佛罗里达州海湖庄园召开记者会，战争部长赫格塞斯在旁聆听。 （路透社）</em></p>
+刘婷婷在最新贴文中说：“一名中国女性肯定可以拥有成功的事业，对国际事务抱有知识上的兴趣，并爱上来自另一个国家的人，而这三者并不构成一场精心策划的情报行动。”
 
-美国总统特朗普签署加速对台军售的《豪猪法案》，简化部分审批程序，并缩短国会审查期限，台湾今后在相关军售程序上将享有与“北约+”国家相同的待遇。
+她说：“我理解国家安全的重要性。我也希望，在两国关系日益紧张之际，我们能够记得，还有一些普通人，他们的生活、事业和家庭可能因这类指控而受到不可挽回的影响。”
 
-受访学者认为， 尽管特朗普近期涉台言论释放出不利于台湾的信号 ，但法案的通过及签署显示，华盛顿对台政策的主流方向并未改变。台湾虽与美国没有正式邦交，也未签订共同防御条约，却能在军售程序上获得与美国盟国相同的待遇，具有指标性意义。不过，法案未必能立即缓解 台湾军购交付延宕 的问题。
+美国司法部尚未宣布对刘婷婷提出任何指控。
 
-美国白宫星期三（12月30日）发声明说，特朗普签署了国会通过的103项法案，包括《豪猪法案》（PORCUPINE Act）。法案修订美国《武器出口管制法》，缩短对台军售的国会审查期限，并简化第三方向台湾移转美制国防装备的程序。
-
-这项法案有效期为七年，并明确规定，任何内容均不得被解释为改变美国《台湾关系法》所规定的对台政策。
-
-法案将美国国会对重大对台军售案的审查期限从30天缩短至15天，主要国防装备须正式通报国会的金额门槛从1400万元（美元，下同，1823万新元）提高至2500万元，国防物资及服务的通报门槛则从5000万元提高至1亿元。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3e045f3f9de90eef60db33d11ffa8fbea69509cbe333a30947db408b87b7e96e&q=75"></div><p align="center"><em>沈泽玮：台北菜市场竖起中共全会周年纪念背景板</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1cb6ad24a0d34a5fcb3392982e43464837d631ad1657c64a3bf0d4905e0e0c37&q=75"></div><p align="center"><em>国台办回应特朗普涉台言论 称民进党“倚外谋独”痴心妄想</em></p>
-
-法案也放宽第三方向台湾移转美制国防装备的限制，符合特定条件的移转项目无须事先取得美国总统同意。此外，法案要求美国国务院评估加速盟友及伙伴国家向台湾移转军备的可行性。
-
-台湾外交部长林佳龙星期四（31日）对此表示欢迎，并感谢美国行政部门及国会跨党派议员持续通过具体行动，展现对台湾安全的坚定支持。
-
-台湾外交部指出，《豪猪法案》完成立法，有助于提升美国对台军售的行政效率，强化台湾自我防卫能力及威慑力量，对维护台海及印太区域和平稳定具有重要意义。
-
-特朗普近期两次在谈论晶片问题时， 公开指“台湾是中国一部分” 。
-
-台湾国防安全研究院战略与资源研究所所长苏紫云接受《联合早报》采访时指出，从法案获得美国国会通过、最终由特朗普签署来看，华盛顿对台政策的主流方向并未改变。
-
-不过，他认为，法案的政治意义大于军事意义。尽管国会审查程序简化了，但是否同意对台军售的决定权仍掌握在美国总统手中。“（美国）总统如果没有说‘yes’的话，国会那些程序也就无用武之地了。”
-
-他指出，即使军售案顺利获批，美国军工企业能否及时生产及交付军事装备，则是另一回事。
-
-淡江大学国际事务与战略研究所兼任副教授沈明室分析，即使特朗普个人并不那么重视台湾，但特朗普已成为“跛脚总统”，没有必要否决一项在国会获得高度共识的法案，进一步恶化与国会的关系。
-
-沈明室指出，台湾能在军售程序上获得与日韩等美国盟国相同待遇，具有指标性意义。
-
-他认为，法案另一重要意义，在于为第一岛链的军备移转合作创造更多空间。随着日本调整军备出口政策，“美国、日本、台湾、菲律宾之间，因为作战需求所产生的这种军备移转，可能性是不是会更大？我觉得可能性是存在的。”
-
-但沈明室也说，台湾军购交付延宕主要受限于美国军工产业的产能，以及美国自身的军事需求，并非简化军售审批程序就能加速。
-
-標籤：特朗普、对台军售
+標籤：中美关系、间谍、情报
 
 
 ---
@@ -896,7 +936,7 @@ ISW的数据不包括俄方声称、但未经该机构证实的推进。ISW与�
 
 萨摩亚航空OL218航班定于2027年1月1日上午7时30分从阿皮亚起飞，35分钟后抵达帕果帕果，当地时间却是2026年12月31日上午8时05分。元旦当天，这条航线还有另外四趟航班。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5f72d7a87982e04895eaf59b2de85c5dc7fc3a874d231ad1aa42b8420c18b838&q=75"></div><p align="center"><em>腾讯新年寄语：让所有核心业务站在AI革命最前线</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5f72d7a87982e04895eaf59b2de85c5dc7fc3a874d231ad1aa42b8420c18b838?w=800&ssl=1&quality=75"></div><p align="center"><em>腾讯新年寄语：让所有核心业务站在AI革命最前线</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/003cde0085e5dc5d641b19571b3c9ec82110c00003cccd581c76b6f93a35b84f?w=800&ssl=1&quality=75"></div><p align="center"><em>告别动荡一年 全球迎接2027</em></p>
 
@@ -907,40 +947,6 @@ ISW的数据不包括俄方声称、但未经该机构证实的推进。ISW与�
 除了客运航班，中国航空公司从上海等地飞往美国洛杉矶及安克雷奇（Anchorage）的多趟货运航班，也将经历类似的跨年奇遇。
 
 標籤：美国、航班、跨年
-
-
----
-### 土耳其弃用俄制防空系统 促美国解除制裁交付F-35战机
-
-*2026-12-31 21:42｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d01330a5508b8e7e0bc65ee16c2bc2e8e2da1d811053737efd1013ad0b2e7c07?w=800&ssl=1&quality=75"></div><p align="center"><em>土耳其证实已放弃俄罗斯制造的S-400防空导弹系统，并将系统移出国境。2019年8月27日，一架载有S-400防空导弹系统部件的俄罗斯运输机，降落在土耳其首都安卡拉郊外的穆尔特德军用机场。 （美联社）</em></p>
-
-土耳其 证实已放弃俄罗斯制造的S-400防空导弹系统，并将系统移出国境，为化解与美国持续多年的军购争端扫除关键障碍。土耳其国防部敦促美国尽快解除制裁，恢复向土耳其供应F-35战斗机。
-
-法新社报道， 土耳其星期三（12月30日）宣布不再拥有S-400系统 ，美国对此表示欢迎。
-
-土耳其国防部星期四发表声明说：“我们期待盟友美国尽快完成必要的法律及行政程序，并采取具体措施，解除对我国实施的限制。”
-
-土耳其2017年购买俄罗斯S-400防空系统，引起美国强烈不满。美国随后叫停向土耳其交付六架F-35战机，将土耳其逐出F-35战机项目，并援引《以制裁反击美国敌人法》对土耳其实施制裁。
-
-华盛顿担心，土耳其将俄制系统纳入国防体系，可能导致F-35战机的敏感数据落入俄罗斯手中。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5988f61110d89d266c6dc835617b22746191dc56a3092ea2853f8ec335f8a508?w=800&ssl=1&quality=75"></div><p align="center"><em>印尼否认计划向土耳其购买S-400防空系统</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/03aa2b1dcee64dca80a5aa2a05c4ebeb9dc32fb4597b0cf08977c6a8258e78f3?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大与土耳其建立战略伙伴关系 减少对美国依赖</em></p>
-
-土耳其长期寻求摆脱这一备受争议的防空系统。土耳其国防部说，现阶段已可同步推进解除制裁及消除采购F-35战机的法律障碍。
-
-美国驻土耳其大使巴拉克在社媒发文，欢迎北约盟友土耳其采取这一举措，并肯定美国总统特朗普和土耳其总统埃尔多安为此作出的努力。
-
-巴拉克说，美方接下来将核实S-400系统是否已撤离土耳其。根据美国法律，解除制裁及恢复土耳其采购F-35战机的资格须分别履行不同程序，两者均涉及美国国会。
-
-智库卡内基欧洲中心高级研究员于尔根指出，美国国务院接下来有90天时间向国会确认土耳其已满足相关条件，为交付战机铺路。
-
-不过，他提醒，战机交付仍可能延迟，因为曾接受F-35战机驾驶训练的土耳其飞行员已失去相关资格，须重新接受数月训练。
-
-標籤：土耳其、美国、制裁
 
 
 ---
@@ -1168,7 +1174,7 @@ GIC则入股日本时尚及生活零售集团 Sazaby League ，集团经营的�
 
 金融网安风险升温 多开几个户头更安全吗？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c?w=800&ssl=1&quality=75"></div>
 
 大华银行星期四股价跌0.35%至34.17元，今年以来则已跌超过3%。
 
@@ -1524,7 +1530,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 不过，除佐哈里外，其余四人尚未正式公开表态，五人也都未回应罗姆里的说法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcbb65bd9614d73bb3840062de3ff682e28f0bbb66682c8f16cca3ce984b32000&q=75"></div><p align="center"><em>巫统元老阿兹兹：阿末扎希若在体制外或更具威胁力</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cbb65bd9614d73bb3840062de3ff682e28f0bbb66682c8f16cca3ce984b32000?w=800&ssl=1&quality=75"></div><p align="center"><em>巫统元老阿兹兹：阿末扎希若在体制外或更具威胁力</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6fbf3f9c5ef8981312ddf975a69db137073cb4cc73c7592eaea2f9e46419992d&q=75"></div><p align="center"><em>指安华违反维持现状谕令 巫统最高理事会：内阁去留交特大决定</em></p>
 
@@ -2080,6 +2086,40 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 
 ---
+### 新柔地铁完成系统工程 将进入监管审批阶段
+
+*2026-12-31 18:58｜林伟杰*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc5edb7afe75cc9c0888d617cd02f448dc290fb317bd3f6178e6b06c87b362d59%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>联营公司接下来将与两国监管机构及相关各方密切合作，取得营运所需的各项认证和批准。 （档案照片）</em></p>
+
+新柔地铁 的列车测试、试运行和营运前准备工作已完成，接下来将进入监管审批阶段，待取得新马两国有关当局的营运和安全认证及相关许可后，即可正式载客。
+
+负责营运新柔地铁的新马联营公司RTS Operations星期四（2026年12月31日）在 脸书发文 说，公司已完成特许经营协议规定的所有系统工程，距离正式载客又迈进一步。
+
+“从列车交付、铁路系统整合，到跨境列车测试、营运准备演练和员工培训，这一成果凝聚了新马两国多年来的精心筹备、全力投入与密切协作。”
+
+联营公司接下来将与两国监管机构及相关各方密切合作，取得营运所需的各项认证和批准。
+
+公司也感谢两国政府、监管机构、基础设施公司及项目合作伙伴等多年来给予的指导与支持，期待为乘客提供安全、可靠且高效的跨境铁路服务。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7b20a0e046520152063312cc2dec1c83cda139377459eb8627006fda9359db40&q=75"></div><p align="center"><em>新加坡暂无计划推新柔地铁月票 将密切关注国人通勤情况</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0a83a58a45d804dce87173a3eede9080b08b23ffdc7c9bb52652d0039d35532d&q=75"></div><p align="center"><em>新柔地铁单程车资从新加坡出发9新元 从新山出发9令吉</em></p>
+
+新柔地铁原定2026年底通车，后来推迟至 2027年2月 。
+
+我国 陆路交通管理局 和马来西亚交通部早前发表联合声明说，由于通车前的准备工作还需更多时间完成，联营公司预计在2026年12月31日前完成最后阶段的系统测试和试运行。
+
+根据当时公布的安排，联营公司完成上述工作后，还须取得独立安全评估机构的安全认证。新马两国有关当局审核认证结果，确认符合要求后，方可批准新柔地铁投入载客服务。
+
+新柔地铁的标准单程票价从新加坡出发为9新元，从新山出发则为9令吉（约2.8新元）。
+
+马国政府日前透露，正研究推出月票配套，让每天跨境通勤的马国公民受惠。我国 交通部 则表明，现阶段没有通过优惠票或通行证提供车资补贴的计划，但会密切留意新加坡公民的跨境通勤模式， 评估是否有必要提供针对性援助 。
+
+標籤：新柔地铁、新山
+
+
+---
 ### 滨海湾跨年烟花首设线上直播 公众仍冒雨提早占位
 
 *2026-12-31 18:52｜黄佳琪*
@@ -2098,9 +2138,9 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 72岁的退休人士莫哈莫拉扎里（Mohammad Razali）首次到现场观赏跨年烟花。他受访时说，女儿今年第一次从印度尼西亚来新加坡陪他跨年，他希望留下美好的回忆，因此特地提早到场占位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F535e03b5e7b3f22ab3f3e990fc99e852b5e77dd5f8ea433fa6a4ce7167c5207c&q=75"></div><p align="center"><em>兀兰海滨公园跨年倒数首燃烟花 新柔地铁轨道为背景迎2027</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/535e03b5e7b3f22ab3f3e990fc99e852b5e77dd5f8ea433fa6a4ce7167c5207c?w=800&ssl=1&quality=75"></div><p align="center"><em>兀兰海滨公园跨年倒数首燃烟花 新柔地铁轨道为背景迎2027</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0015f6336adb12b8daa85aff7be1f968ae27867b3a1676d93047aa2d8a1175d5&q=75"></div><p align="center"><em>烟花秀韩团加千架无人机 加冷汇跨年倒数吸引海内外公众</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0015f6336adb12b8daa85aff7be1f968ae27867b3a1676d93047aa2d8a1175d5?w=800&ssl=1&quality=75"></div><p align="center"><em>烟花秀韩团加千架无人机 加冷汇跨年倒数吸引海内外公众</em></p>
 
 “我年纪大了，只希望新一年里，一家人身体健康、开开心心。”
 
@@ -2132,7 +2172,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 *2026-12-31 18:47｜陆佳丽*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffbb2ccf61425374f2e9660e20c514fd0baae783dc8c53f7ff183403c6b5001ee%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>来自菲律宾的奥佩拉里奥（左）和丈夫带着两名孩子来新探望姐姐，也在此跨年。 （关俊威摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fbb2ccf61425374f2e9660e20c514fd0baae783dc8c53f7ff183403c6b5001ee?w=800&ssl=1&quality=75"></div><p align="center"><em>来自菲律宾的奥佩拉里奥（左）和丈夫带着两名孩子来新探望姐姐，也在此跨年。 （关俊威摄）</em></p>
 
 岁末倒数迎接2027年，加冷汇倒数活动在星期四（12月31日）晚上7时开场，下午时分细雨纷飞，但仍有公众提前打着伞前来寻找绝佳观赏烟花的地点，也有韩国组合Highlight的粉丝提早到场，只为在演唱会自由站区霸个好位子。
 
@@ -2144,13 +2184,13 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 她也告诉记者一个来自西班牙的跨年传统，就是在凌晨零时钟声响起时吃12颗葡萄并同时许愿，希望愿望成真，所以和另外两名朋友一同前来，买好了葡萄带到现场准备这么做。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcc135bdbdbeff3f06b6bb3cd411eae933d082f16502ce48f0166b20debb5e07d&q=75"></div><p align="center"><em>滨海湾跨年烟花首设线上直播 公众仍冒雨提早占位</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cc135bdbdbeff3f06b6bb3cd411eae933d082f16502ce48f0166b20debb5e07d?w=800&ssl=1&quality=75"></div><p align="center"><em>滨海湾跨年烟花首设线上直播 公众仍冒雨提早占位</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F535e03b5e7b3f22ab3f3e990fc99e852b5e77dd5f8ea433fa6a4ce7167c5207c&q=75"></div><p align="center"><em>兀兰海滨公园跨年倒数首燃烟花 新柔地铁轨道为背景迎2027</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/535e03b5e7b3f22ab3f3e990fc99e852b5e77dd5f8ea433fa6a4ce7167c5207c?w=800&ssl=1&quality=75"></div><p align="center"><em>兀兰海滨公园跨年倒数首燃烟花 新柔地铁轨道为背景迎2027</em></p>
 
 另外一些公众则是特地为了倒数演唱会Stadium Roar而来，演出阵容包括韩国流行音乐组合HIGHLIGHT、本地创作组合插班生，以及拉贾（YUNG RAJA）等本地艺人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F34d82724e2e704f8e56e6aa89891b11137c8f6a7616c0cc211a459c2c99ad6c0&q=75"></div><p align="center"><em>下午的一场雨并没有浇熄公众的热情，不少公众提早前来霸位观赏烟花和演唱会中偶像的风采。（关俊威摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/34d82724e2e704f8e56e6aa89891b11137c8f6a7616c0cc211a459c2c99ad6c0?w=800&ssl=1&quality=75"></div><p align="center"><em>下午的一场雨并没有浇熄公众的热情，不少公众提早前来霸位观赏烟花和演唱会中偶像的风采。（关俊威摄）</em></p>
 
 江雪丽（39岁，内容创作者）和两名朋友是HIGHLIGHT的粉丝，特地从马来西亚前来跨年支持偶像，虽然她们必须等到7点半才能入场，但还是早在下午3时许到场，准备查看排队情况，希望第一分钟入场占个好位子。
 
@@ -2168,7 +2208,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 *2026-12-31 18:27｜姚进顺*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F50605a05ae7d5c189dd05d89bdafd2d69c4a29fa8002e9ea5c342fa3298afc13%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>事发时使用的玻璃油灯杯，杯口边缘可见明显的熏黑及烧灼痕迹。 （受访者提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/50605a05ae7d5c189dd05d89bdafd2d69c4a29fa8002e9ea5c342fa3298afc13?w=800&ssl=1&quality=75"></div><p align="center"><em>事发时使用的玻璃油灯杯，杯口边缘可见明显的熏黑及烧灼痕迹。 （受访者提供）</em></p>
 
 “如果没有安娣的帮忙，我想我和母亲可能会被困在屋内，葬身火海。”
 
@@ -2180,9 +2220,9 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 岂料母亲首次使用便出事，吴女士说，母亲点燃油灯芯后很快察觉火焰有异，与平日拜祭时的模样不同，火苗沿着油灯杯口边缘一圈圈旋转蔓延，越烧越大。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F27ebe2486959db5a8354631a18118a9f09fb623764e75b3237bd746082729637&q=75"></div><p align="center"><em>废电池惹祸 资源回收车在榜鹅组屋起火</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/27ebe2486959db5a8354631a18118a9f09fb623764e75b3237bd746082729637?w=800&ssl=1&quality=75"></div><p align="center"><em>废电池惹祸 资源回收车在榜鹅组屋起火</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F91e4cbaa744c33cb69e611d0bc4606fa8bcceedd2b0f57c643bfb2b47a2a7390&q=75"></div><p align="center"><em>菜市路组屋火患 一人自行逃出后拒绝送院</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/91e4cbaa744c33cb69e611d0bc4606fa8bcceedd2b0f57c643bfb2b47a2a7390?w=800&ssl=1&quality=75"></div><p align="center"><em>菜市路组屋火患 一人自行逃出后拒绝送院</em></p>
 
 吴女士随即大喊失火，冲到隔壁邻居家门口大声呼救。危急关头，一名热心女邻居毫不迟疑地冲入屋内，把燃烧着的油灯杯捧到屋外走廊，将油倒掉后用一大桶水将火扑灭。
 
@@ -2194,7 +2234,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 据了解，水晶油的主要成分是高度精炼的液体石蜡油（liquid paraffin），与一般常用的植物性祭祀油（如花生油、棕榈油）不同。它通常须搭配专用的玻璃灯杯及灯芯使用，不能与其他油品或水混合点燃，以免引发火患。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd8cc74eff01866ff6a40025c3cea6bdc00c9dfc932183e66dedd674cdcb06150&q=75"></div><p align="center"><em>经历火患后，吴女士一家已改用电池式LED蜡烛。（受访者提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d8cc74eff01866ff6a40025c3cea6bdc00c9dfc932183e66dedd674cdcb06150?w=800&ssl=1&quality=75"></div><p align="center"><em>经历火患后，吴女士一家已改用电池式LED蜡烛。（受访者提供）</em></p>
 
 吴女士事后将这段经历放上社媒平台，指一家人为了安全起见，决定改用电池式LED蜡烛。她受访时强调，自己无意抹黑任何水晶油品牌，只是希望公众购买前先仔细阅读说明。“我发文的初衷，是为了确保大家的安全，避免发生火灾，危及人命。”
 
@@ -2210,7 +2250,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 *2026-12-31 18:27｜邝瑜慧*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F38e30f6889c3e0e2c711964e382a9ef169a18770e8023667ec3b08ffe4ae9505%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>活动筹委会主席洪禄坤受访时说，烟花表演设置在兀兰码头尾端，也是为了庆祝2月即将通车的新柔地铁落成。 （张俊杰摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/38e30f6889c3e0e2c711964e382a9ef169a18770e8023667ec3b08ffe4ae9505?w=800&ssl=1&quality=75"></div><p align="center"><em>活动筹委会主席洪禄坤受访时说，烟花表演设置在兀兰码头尾端，也是为了庆祝2月即将通车的新柔地铁落成。 （张俊杰摄）</em></p>
 
 璀璨烟花在夜空中绽放，背景是即将在2月开通的 新柔地铁 轨道，让人对新的一年充满期待。兀兰海滨公园连续第二年举行邻里跨年倒数活动，并将首次燃放烟花，热闹迎接2027年的到来。
 
@@ -2224,7 +2264,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F445c51fe5f9d887f64d422a6e05a70b11de91b57e99ce1c96997e28e12e05929&q=75"></div><p align="center"><em>跨年倒数迎接2027年 全岛多处放烟花庆新年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0015f6336adb12b8daa85aff7be1f968ae27867b3a1676d93047aa2d8a1175d5&q=75"></div><p align="center"><em>烟花秀韩团加千架无人机 加冷汇跨年倒数吸引海内外公众</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0015f6336adb12b8daa85aff7be1f968ae27867b3a1676d93047aa2d8a1175d5?w=800&ssl=1&quality=75"></div><p align="center"><em>烟花秀韩团加千架无人机 加冷汇跨年倒数吸引海内外公众</em></p>
 
 其中一名舞者何敏怡（58岁）居住在兀兰区30年。她接触尊巴运动已有四年，很开心能以自己平日的运动，结合嘻哈风格的舞步来呈献舞蹈表演，为各年龄层的居民增添不一样的活力演出。
 
@@ -2252,13 +2292,13 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 *2026-12-31 18:00｜许翔宇*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F01f2c34b3494ae7924c2d4f0c6d29a36e4e3ca0911160095a2319500b0276427%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>近期本地接连发生多起网安事件，医疗保健、金融、航空、旅游及零售等领域的多家机构受波及；警方两项电子服务平台日前也遭未经授权访问。 （示意图）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/01f2c34b3494ae7924c2d4f0c6d29a36e4e3ca0911160095a2319500b0276427?w=800&ssl=1&quality=75"></div><p align="center"><em>近期本地接连发生多起网安事件，医疗保健、金融、航空、旅游及零售等领域的多家机构受波及；警方两项电子服务平台日前也遭未经授权访问。 （示意图）</em></p>
 
 政府正调动一切可用资源，全力应对日益严峻的网络威胁。 黄循财 总理说，有关人员正日以继夜地加强我国关键基础设施的网络防御，政府也同本地各家企业和机构合作，协助它们尽快找出并消除自身系统中的安全隐患。
 
 近期本地接连发生多起网安事件，医疗保健、金融、航空、旅游及零售等领域的多家机构受波及；警方两项电子服务平台日前也遭未经授权访问。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4c2c38490e685af8d18dbd8e2fa24bd5cfdf00e0ddbb47a64481af61e649e0fc&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4c2c38490e685af8d18dbd8e2fa24bd5cfdf00e0ddbb47a64481af61e649e0fc?w=800&ssl=1&quality=75"></div>
 
 黄总理在星期四元旦前夕（12月31日）发表的新年献词时强调， 网络安全 是政府非常重视的一项工作。
 
@@ -2266,7 +2306,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 黄总理指出，到目前为止，不少网络攻击事件涉及个人资料被窃取。这本身就已令人担忧，但国人不能以为黑客只会针对个资下手。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1e4537bd0222756899874f2e88477a14e5cf320cf941e27c8491b6d43587ed24&q=75"></div><p align="center"><em>黄循财总理：新加坡连续三年增长至少5% 动荡时局中巩固优势彰显价值</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1e4537bd0222756899874f2e88477a14e5cf320cf941e27c8491b6d43587ed24?w=800&ssl=1&quality=75"></div><p align="center"><em>黄循财总理：新加坡连续三年增长至少5% 动荡时局中巩固优势彰显价值</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc8af012f72b4f4ad554f0482699ab3517c331df3876ff91a1a7077b6aa770266&q=75"></div><p align="center"><em>尚达曼总统新年献词：放慢脚步认识彼此 唯有团结才能强大</em></p>
 
@@ -2292,7 +2332,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 *2026-12-31 18:00｜许翔宇*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F23e6fe3cad84f4b981e660396ac3b6018b0aa6c31fd8ac5c595de559facab830%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>黄循财总理在星期四（12月31日）发表的2027新年献词中说，政府除了推动经济发展，也将持续巩固社会契约，让国人过上更充实、更安稳的生活。 （数码发展及新闻部提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/23e6fe3cad84f4b981e660396ac3b6018b0aa6c31fd8ac5c595de559facab830?w=800&ssl=1&quality=75"></div><p align="center"><em>黄循财总理在星期四（12月31日）发表的2027新年献词中说，政府除了推动经济发展，也将持续巩固社会契约，让国人过上更充实、更安稳的生活。 （数码发展及新闻部提供）</em></p>
 
 面对地缘政治紧张、能源价格升高及美国关税措施冲击等诸多挑战，新加坡经济表现仍超出预期，连续三年取得至少5%的增长。然而， 黄循财总理 提醒，全球局势仍充满变数，国人不能指望经济一直保持这样的增长步伐。
 
@@ -2306,7 +2346,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc8af012f72b4f4ad554f0482699ab3517c331df3876ff91a1a7077b6aa770266&q=75"></div><p align="center"><em>尚达曼总统新年献词：放慢脚步认识彼此 唯有团结才能强大</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fefd6200b7e3a7fc1a1e3adf65eea417923bba00500c3adb6dca9668e8e7d1067&q=75"></div><p align="center"><em>黄循财总理：经济连续三年优于预期 预算案将加大民生援助</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/efd6200b7e3a7fc1a1e3adf65eea417923bba00500c3adb6dca9668e8e7d1067?w=800&ssl=1&quality=75"></div><p align="center"><em>黄循财总理：经济连续三年优于预期 预算案将加大民生援助</em></p>
 
 对于美国的新关税措施和半导体出口管制，黄总理坦言，这些变化让本地企业面对更多不确定性。“我们将继续与美国政府保持建设性沟通，以维护我国的经济利益，同时维持国际社会对新加坡营商环境的信任。”
 
@@ -2352,7 +2392,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 *2026-12-31 17:41｜姚进顺*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe98a9c94da53872ad6fe33b1e2eff64ce3d9d4df5daf4b56fd482fb01e1f11ef%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>加入中央肃毒局约15年的驻署警长阿齐姆（左）指出，面对青年嗜毒者时，自己的立场必须坚定，同时要有同理心。 （邬福梁摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e98a9c94da53872ad6fe33b1e2eff64ce3d9d4df5daf4b56fd482fb01e1f11ef?w=800&ssl=1&quality=75"></div><p align="center"><em>加入中央肃毒局约15年的驻署警长阿齐姆（左）指出，面对青年嗜毒者时，自己的立场必须坚定，同时要有同理心。 （邬福梁摄）</em></p>
 
 吸毒者一般对辅导避之不及，一名19岁青年嗜毒者却在完成指定辅导期后，主动要求“加课”。他不是对辅导“上瘾”，而是比其他人更清醒，担心脱离监管后抵受不住诱惑走回头路，希望能有更多支援帮自己坚持下去。
 
@@ -2364,9 +2404,9 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 肃毒员往往给人铁面无私的印象，但面对戒心重、不把毒品当回事的青年，光靠严厉说教往往难以奏效。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa6dc422a5aa0cd274f260de2e6abfccdf644b185fedcbd5f92eb9d647e7d55ec&q=75"></div><p align="center"><em>我国主导跨国执法行动 联手英泰起获1.27公吨大麻</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a6dc422a5aa0cd274f260de2e6abfccdf644b185fedcbd5f92eb9d647e7d55ec?w=800&ssl=1&quality=75"></div><p align="center"><em>我国主导跨国执法行动 联手英泰起获1.27公吨大麻</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc63af152ec68307f09f97c986a12a4d73809d3bf4449b2a0ba74e0448e4bd680&q=75"></div><p align="center"><em>年少叛逆入歧途 男子戒毒重生盼助他人</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c63af152ec68307f09f97c986a12a4d73809d3bf4449b2a0ba74e0448e4bd680?w=800&ssl=1&quality=75"></div><p align="center"><em>年少叛逆入歧途 男子戒毒重生盼助他人</em></p>
 
 阿齐姆指出，与这群年轻人建立信任是一大挑战。他说：“一些青年起初对此不以为意，但我们有责任引导他们。在这个过程中，我们必须立场坚定，同时也要富有同理心。”
 
@@ -2376,7 +2416,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 最近，就有一名由他监管的青年特地发短信致谢，称阿齐姆是自己远离毒品的动力和原因之一。回忆这一幕，阿齐姆笑道：“虽然只是简单几行字，但对我来说带来了莫大的满足感。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd6635edf450b90975952c874d57db63ae0580a3703d86079081337aae9f98158&q=75"></div><p align="center"><em>阿齐姆提醒家长，与孩子建立信任，营造开放的沟通环境，才能更有效地与孩子交流，让他们了解吸毒的后果。（邬福梁摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d6635edf450b90975952c874d57db63ae0580a3703d86079081337aae9f98158?w=800&ssl=1&quality=75"></div><p align="center"><em>阿齐姆提醒家长，与孩子建立信任，营造开放的沟通环境，才能更有效地与孩子交流，让他们了解吸毒的后果。（邬福梁摄）</em></p>
 
 要拉迷途青年一把，除了监管员的耐心引导，家人的陪伴同样不可或缺。
 
@@ -2618,57 +2658,73 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 
 ---
-### 人工耳蜗津贴门槛降低 预计每年受惠者增加10%
+### 两蒋遗体火化提案连署达标 蒋万安：盼尊重历史及家属意见
 
-*2026-12-31 16:00｜郭跃男*
+*2026-12-31 19:01｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4f1c5fdd26ce69dd9bbf35bbe9401e9a5f704fd818c5e1b61bd4fafd3f98e0d6%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>5岁的洪恩杰（左三）接受新生儿听力筛查时确诊听力有问题，20个月大时接受双耳蜗植入手术。图为恩杰的父母亲带他到竹脚妇幼医院复诊，接受听力科主任林詠胜资深听力师（左一）和耳鼻喉科资深顾问医生陈静仪临床助理教授（左二）的检查。 （白艳琳摄）</em></p>
+台湾有民众发起提案，建议将前总统蒋中正和蒋经国的遗体火化并另行安葬，提案发起仅八天便达到连署门槛。台北市长蒋万安回应称，希望中央尊重历史及家属意见，妥善处理相关事宜。
 
-保健卫生部 放宽人工耳蜗的津贴评估标准，取消儿童植入第二侧耳蜗须在6岁前完成才可得津贴的限制，并将言语识别能力等功能性听力障碍纳入评估考量。评估标准修改后，预计每年受惠的听障病患将增加约10%。
+综合台湾“ETtoday新闻云”、“今日新闻”等媒体报道，名为“建请两蒋遗体火化及安葬处置”的提案，日前在台湾发展委员会公共政策网络参与平台上发起。
 
-健卫部旗下护理效能评估中心（Agency for Care Effectiveness）8月7日发布涉及人工耳蜗的医疗技术指导原则的更新版；主要修改有两点，即18岁以下人群若要分期植入第二侧人工耳蜗，不再须得在6岁前完成才可获得津贴的限制；评估标准增添“功能性听力评估”这一新项。
+提案指出，蒋中正和蒋经国的遗体长期暂厝于桃园慈湖陵寝及大溪陵寝，建议由行政院统筹内政部、国防部及文化部等相关部门，启动遗体火化及安葬处置工作。
 
-当局答复《联合早报》问询时说，本地每年约有50名至70名成人与儿童获得人工耳蜗植入补贴。补贴标准修订后将有更多患者受益，预计可增加约10%。
+提案也主张，在兼顾基本尊重的前提下，结束长期配置资源的特殊待遇，并要求主管机关在2027年2月22日前提出具体回应。
 
-“健卫部不时检讨补贴标准，以确保符合患者需求与不断演变的临床实践。检讨会综合考量最新的临床证据及医生看法，确保患者可获得临床证实有效且具有成本效益的治疗。”
+台湾内政部政务次长董建宏星期四（12月31日）受访时说，所有公民提案都会依程序处理。由于涉及两名前总统的遗体，内政部近期将整理相关资料，再与国防部共同会商，讨论后续处理程序。
 
-过去，已植入单侧人工耳蜗的儿童如果要植入另一侧，一般必须在6岁前完成才可获得津贴。如今，这项年龄限制已取消，让过了6岁才需要第二侧植入的孩子也可受惠。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2f0d0a49d491bfca332b11a190ba784e99a79ad8e9402cccf69ed47f3a2d9ca1&q=75"></div><p align="center"><em>国民党主席郑丽文拜谒两蒋父子 期许“国共进行和解”</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9c87c8829e7cb963d0eac4dad134b14e9fffba36f936663979d3a5329d7ac09d&q=75"></div><p align="center"><em>让卧床重症病童及早动起来 有助加速康复更早出院</em></p>
+蒋万安同日接受媒体访问时说，他的立场始终一致，也已表达得非常清楚。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb4161be13c2b91f53d74be8dac4966cf96ba6b215e807cfded3b8f6d05f7d5c3&q=75"></div><p align="center"><em>明年3月起 一型糖尿病患者可获补贴购买胰岛素输注系统</em></p>
+蒋万安说：“身为家属的后辈，尊重长辈意见，也希望中央能以尊重历史和家属意见为原则，妥善处理。这部分需要家属共同讨论并形成共识。”
 
-竹脚妇幼医院耳鼻喉科资深顾问医生陈静仪临床助理教授受访时指出，津贴标准放宽反映医学界日益形成的一个共识，就是双耳聆听远优于单耳，而且对孩子的成长至关重要。
+標籤：蒋介石、蒋万安、蒋经国、国民党
 
-她解释说，双耳聆听可同时刺激左右脑，避免大脑听觉中枢出现“偏侧”发育，这对于在嘈杂教室环境中学习语言与社交的学龄儿童尤为关键。
 
-她指出，许多孩子的听力需求会随着年龄增长而变化，听力也可能随时间推移而退化。取消年龄上限减轻了家庭必须赶在孩子6岁前完成两侧耳蜗植入术的压力。
+---
+### 特朗普签署《豪猪法案》　简化对台军售程序
 
-听力科主任林詠胜资深听力师补充，6岁后进入中小学阶段的学习环境更为复杂，双耳植入能显著提升声源定位与抗噪能力，减轻聆听疲劳。“这些能力在校园环境中尤其重要，因为大部分学习都靠接收口头信息。”
+*2026-12-31 18:35｜吕爱丽*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1589fec81e51e2a31f02a1c2104e127e676fbd8e97bf3d0166c1744f2df43976&q=75"></div><p align="center"><em>医生指出，听力功能和听力需求可能随着年龄改变，当局取消6岁前完成耳蜗植入手术才可获得津贴的限制，有助于减轻很多家庭的压力。（白艳琳摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd7754fde7aaba108b6f39487798b60103fb46f970b3f3444484422bec0729b60%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普近期两次在谈论晶片问题时，公开指“台湾是中国一部分”，引发关注。图为特朗普（左）12月28日在佛罗里达州海湖庄园召开记者会，战争部长赫格塞斯在旁聆听。 （路透社）</em></p>
 
-在听力评估标准方面，过去主要是根据听力测试的分贝结果，判定是否属重度至极重度听损；如今，即使这个判定没达到重度至极重度听损，但患儿若在日常生活中难以听清或难以习得清晰语言、严重影响沟通、存在重度功能性听力障碍，就可申请津贴。
+美国总统特朗普签署加速对台军售的《豪猪法案》，简化部分审批程序，并缩短国会审查期限，台湾今后在相关军售程序上将享有与“北约+”国家相同的待遇。
 
-新加坡中央医院听力与耳植入中心主任吴佳慧说，许多患者其实能听到足够响亮的声音，但却无法清楚分辨言语。
+受访学者认为， 尽管特朗普近期涉台言论释放出不利于台湾的信号 ，但法案的通过及签署显示，华盛顿对台政策的主流方向并未改变。台湾虽与美国没有正式邦交，也未签订共同防御条约，却能在军售程序上获得与美国盟国相同的待遇，具有指标性意义。不过，法案未必能立即缓解 台湾军购交付延宕 的问题。
 
-“听力损失是一种隐形残疾。补贴标准扩大可及时地提醒人们关注听觉功能，而不仅仅关注听力损失。”
+美国白宫星期三（12月30日）发声明说，特朗普签署了国会通过的103项法案，包括《豪猪法案》（PORCUPINE Act）。法案修订美国《武器出口管制法》，缩短对台军售的国会审查期限，并简化第三方向台湾移转美制国防装备的程序。
 
-中央医院属下听力学服务主管、高级首席听力学家陈柄铭说，这个评估更新能帮助到听力阈值不在重度至极重度范围，但日常沟通有障碍的患者。
+这项法案有效期为七年，并明确规定，任何内容均不得被解释为改变美国《台湾关系法》所规定的对台政策。
 
-“我们正在更新临床方案，以主动识别这群患者，尽早与患者和家属讨论是否植入人工耳蜗。”
+法案将美国国会对重大对台军售案的审查期限从30天缩短至15天，主要国防装备须正式通报国会的金额门槛从1400万元（美元，下同，1823万新元）提高至2500万元，国防物资及服务的通报门槛则从5000万元提高至1亿元。
 
-他指出，在临床上，等到听力降到重度至极重度受损才提供解决方案绝不是理想做法。对于年长患者来说，听力损失未获及时治疗是导致认知衰退和失智症的主要风险因素之一。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3e045f3f9de90eef60db33d11ffa8fbea69509cbe333a30947db408b87b7e96e&q=75"></div><p align="center"><em>沈泽玮：台北菜市场竖起中共全会周年纪念背景板</em></p>
 
-5岁的洪恩杰接受新生儿听力筛查时确诊听力有问题。他20个月大时在竹脚妇幼医院接受双耳蜗植入手术，津贴后手术费用仍需至少2万5000元。他术后持续接受听觉口语治疗，对他的早期介入计划已完成，他如今十分健谈，表达能力强。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1cb6ad24a0d34a5fcb3392982e43464837d631ad1657c64a3bf0d4905e0e0c37&q=75"></div><p align="center"><em>国台办回应特朗普涉台言论 称民进党“倚外谋独”痴心妄想</em></p>
 
-他的父亲洪哲恒（40岁，工程师）说，“人工耳蜗科技不断进步，我们希望津贴也能随着扩大，协助承担恩杰日后可能需要的设备升级费用。我们也希望配件和替换零件的价格能更低一些，因为这些都是人工耳蜗使用者长期必须定期更换的必需品。”
+法案也放宽第三方向台湾移转美制国防装备的限制，符合特定条件的移转项目无须事先取得美国总统同意。此外，法案要求美国国务院评估加速盟友及伙伴国家向台湾移转军备的可行性。
 
-人工耳蜗制造商科利耳（Cochlear Limited）的亚洲增长区域总经理郑沛然说，当局的津贴标准不再只靠纯音测评估，而是加入言语功能这一考量，这是推广人工耳蜗可及性的重要一步。
+台湾外交部长林佳龙星期四（31日）对此表示欢迎，并感谢美国行政部门及国会跨党派议员持续通过具体行动，展现对台湾安全的坚定支持。
 
-她也说，科利耳智能植入体近期也被列上植入医疗装置补贴清单，使更多患者负担得起并使用这一创新技术。“这些是扩大听力解决方案可及性的有意义的进展，可帮助更多人与所处的世界连接起来。”
+台湾外交部指出，《豪猪法案》完成立法，有助于提升美国对台军售的行政效率，强化台湾自我防卫能力及威慑力量，对维护台海及印太区域和平稳定具有重要意义。
 
-標籤：儿童、健康、保健卫生部
+特朗普近期两次在谈论晶片问题时， 公开指“台湾是中国一部分” 。
+
+台湾国防安全研究院战略与资源研究所所长苏紫云接受《联合早报》采访时指出，从法案获得美国国会通过、最终由特朗普签署来看，华盛顿对台政策的主流方向并未改变。
+
+不过，他认为，法案的政治意义大于军事意义。尽管国会审查程序简化了，但是否同意对台军售的决定权仍掌握在美国总统手中。“（美国）总统如果没有说‘yes’的话，国会那些程序也就无用武之地了。”
+
+他指出，即使军售案顺利获批，美国军工企业能否及时生产及交付军事装备，则是另一回事。
+
+淡江大学国际事务与战略研究所兼任副教授沈明室分析，即使特朗普个人并不那么重视台湾，但特朗普已成为“跛脚总统”，没有必要否决一项在国会获得高度共识的法案，进一步恶化与国会的关系。
+
+沈明室指出，台湾能在军售程序上获得与日韩等美国盟国相同待遇，具有指标性意义。
+
+他认为，法案另一重要意义，在于为第一岛链的军备移转合作创造更多空间。随着日本调整军备出口政策，“美国、日本、台湾、菲律宾之间，因为作战需求所产生的这种军备移转，可能性是不是会更大？我觉得可能性是存在的。”
+
+但沈明室也说，台湾军购交付延宕主要受限于美国军工产业的产能，以及美国自身的军事需求，并非简化军售审批程序就能加速。
+
+標籤：特朗普、对台军售
 
 
 ---
@@ -2710,7 +2766,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 *2026-12-31 18:14｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
 
 中国国家主席习近平说，中国2026年顺利完成经济社会发展主要目标任务，经济稳健前行，实现“十五五”（2026年至2030年）良好开局。
 
@@ -2898,7 +2954,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 *2026-12-31 16:48｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
 
 台湾的国民党籍宜兰前县长林姿妙卷入信大水泥弊案，上周被裁定羁押禁见两个月，她过后不服抗告被驳回。与她同案的两个儿子则被撤销原交保裁定。
 
@@ -2950,7 +3006,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 *2026-12-31 16:12｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
 
 官方公告，中国科技企业镭神技术在科创板首次公开招股（IPO）获受理，拟募资逾20亿人民币（3.9亿新元）。
 
@@ -2964,53 +3020,37 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 
 ---
-### 台达电创办人郑崇华逝世享年92岁
+### 土耳其弃用俄制防空系统 促美国解除制裁交付F-35战机
 
-*2026-12-31 16:02｜联合早报*
+*2026-12-31 21:42｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F57a7bdf57262b70f056c37812a69e045ab8152627c8d54c561436aabd4d24a81%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>台湾电源供应器龙头台达电创办人郑崇华星期三（12月30日）逝世，享年92岁。 （自由时报档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d01330a5508b8e7e0bc65ee16c2bc2e8e2da1d811053737efd1013ad0b2e7c07?w=800&ssl=1&quality=75"></div><p align="center"><em>土耳其证实已放弃俄罗斯制造的S-400防空导弹系统，并将系统移出国境。2019年8月27日，一架载有S-400防空导弹系统部件的俄罗斯运输机，降落在土耳其首都安卡拉郊外的穆尔特德军用机场。 （美联社）</em></p>
 
-台湾电源供应器龙头台达电创办人郑崇华星期三（12月30日）逝世，享年92岁。
+土耳其 证实已放弃俄罗斯制造的S-400防空导弹系统，并将系统移出国境，为化解与美国持续多年的军购争端扫除关键障碍。土耳其国防部敦促美国尽快解除制裁，恢复向土耳其供应F-35战斗机。
 
-台达电星期四（31日）在官网公布，郑崇华在亲人陪伴下安详辞世，并说公司将遵照创办人遗愿，不发讣闻、不办公祭，恳辞各界挽联、花篮。
+法新社报道， 土耳其星期三（12月30日）宣布不再拥有S-400系统 ，美国对此表示欢迎。
 
-台达电也说，公司全体同仁“怀着深切的感念与不舍，悼念敬爱的郑创办人”，“他的远见、理念与精神传承，将持续启发并激励一代又一代的台达人”。
+土耳其国防部星期四发表声明说：“我们期待盟友美国尽快完成必要的法律及行政程序，并采取具体措施，解除对我国实施的限制。”
 
-综合台湾ETtoday财经云和中时新闻网报道，郑崇华出生于福建建瓯，少年时因战乱与父母分离，赴台后靠打工、奖学金及师长亲友接济完成学业。
+土耳其2017年购买俄罗斯S-400防空系统，引起美国强烈不满。美国随后叫停向土耳其交付六架F-35战机，将土耳其逐出F-35战机项目，并援引《以制裁反击美国敌人法》对土耳其实施制裁。
 
-郑崇华毕业于成功大学电机系，早年曾任职台湾的亚洲航空与美商精密电子（TRW），1971年在台北县新庄（今新北市新庄区）创立台达电，从电视机线圈起家。1980年代个人电脑兴起后，率队切入交换式电源供应器市场，1988年推动公司上市，2002年跃居全球交换式电源供应器龙头。
+华盛顿担心，土耳其将俄制系统纳入国防体系，可能导致F-35战机的敏感数据落入俄罗斯手中。
 
-郑崇华2012卸任董事长，转任荣誉董事长。在公益与传承方面，他在1990年成立台达电子文教基金会，推广节能教育与气候倡议；2006年启用的台南厂，成为台湾首座获认证的绿建筑厂房。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5988f61110d89d266c6dc835617b22746191dc56a3092ea2853f8ec335f8a508?w=800&ssl=1&quality=75"></div><p align="center"><em>印尼否认计划向土耳其购买S-400防空系统</em></p>
 
-標籤：逝世
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/03aa2b1dcee64dca80a5aa2a05c4ebeb9dc32fb4597b0cf08977c6a8258e78f3?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大与土耳其建立战略伙伴关系 减少对美国依赖</em></p>
 
+土耳其长期寻求摆脱这一备受争议的防空系统。土耳其国防部说，现阶段已可同步推进解除制裁及消除采购F-35战机的法律障碍。
 
----
-### 腾讯新年寄语：让所有核心业务站在AI革命最前线
+美国驻土耳其大使巴拉克在社媒发文，欢迎北约盟友土耳其采取这一举措，并肯定美国总统特朗普和土耳其总统埃尔多安为此作出的努力。
 
-*2026-12-31 15:48｜联合早报*
+巴拉克说，美方接下来将核实S-400系统是否已撤离土耳其。根据美国法律，解除制裁及恢复土耳其采购F-35战机的资格须分别履行不同程序，两者均涉及美国国会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc3179f96be6d09ae5826d1072209472632cb95f5fd3af7f8f9cc2588878a986c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国科技巨企腾讯管理层发布新年寄语，提出让所有核心业务站在人工智能（AI）革命最前线。图为2025年中国国际服务贸易交易会9月在北京举行，腾讯在交易会展位的公司标志。 （路透社档案照）</em></p>
+智库卡内基欧洲中心高级研究员于尔根指出，美国国务院接下来有90天时间向国会确认土耳其已满足相关条件，为交付战机铺路。
 
-中国科技巨企腾讯管理层发布新年寄语，提出让所有核心业务站在人工智能（AI）革命最前线，开启新一轮创业。
+不过，他提醒，战机交付仍可能延迟，因为曾接受F-35战机驾驶训练的土耳其飞行员已失去相关资格，须重新接受数月训练。
 
-综合中国澎湃新闻和IT之家报道，腾讯首席执行官马化腾、总裁刘炽平及腾讯总办星期四（12月31日）发布全员邮件，回顾了2026年业务并展望2027年AI战略。
-
-邮件提到，2026年，AI以前所未有的速度和深度重塑着世界，腾讯也经受了来自市场与竞争的多重考验，AI新业务更是在艰难的创业中突围而出，在技术与产品上赢得关键性突破。
-
-在各大分支业务方面，邮件提及，微信平台健康发展、视频号快速增长；游戏深耕AI创新；广告借助AI打开增量空间，收入涨超行业大盘；腾讯云在国内和海外市场提速，在AI浪潮中获得新的增长动能。
-
-邮件介绍，在AI新业务方面，Hy模型进入中国国内第一梯队，Token调用量跃升至每天100T以上；WorkBuddy打造AIToB办公新范式，成为行业第一；小微融入微信生态，元宝产品体验和留存持续提升。
-
-展望2027年，腾讯提出三大方向：一是坚定发展AI新业务，让智能造福更多的人；二是让所有核心业务站在AI革命最前线，开启新一轮创业；三是以联合作战凝聚整体优势，让整个腾讯在AI时代获得新生。
-
-邮件提出，要做“以人为本的AI”，有温度、值得信赖、能激发人的判断力与创造力，而不是让人放弃独立思考、沉迷于算法的世界。
-
-邮件指出，AI不是新业务独有的机会，不能仅满足于用新技术把过去的事情做得更好、更快，更要敢于重新想象业务、发现新需求、开辟新市场。
-
-邮件明确，腾讯发展AI不是为了在内部再造一家AI公司，而是为了让整个腾讯成为 AI时代更具创造力的公司。核心业务与AI新业务彼此赋能、共同进化，而非各自奔跑、单打独斗。
-
-標籤：腾讯、中国科技企业、财经看点、人工智能
+標籤：土耳其、美国、制裁
 
 
 ---
@@ -3018,7 +3058,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 *2026-12-31 20:47｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f75829b490ecbfb033520a6244e2aa545f60b3682e598b5d8e8a35c93617236%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普签署航空安全法案，要求客机配备可监测附近飞机位置的技术设备，并加强军民航空协调，以防止空中相撞事故重演。图为2025年10月，美国纽约市皇后区拉瓜迪亚机场的空中交通管制塔。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6f75829b490ecbfb033520a6244e2aa545f60b3682e598b5d8e8a35c93617236?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普签署航空安全法案，要求客机配备可监测附近飞机位置的技术设备，并加强军民航空协调，以防止空中相撞事故重演。图为2025年10月，美国纽约市皇后区拉瓜迪亚机场的空中交通管制塔。 （路透社）</em></p>
 
 美国总统 特朗普 签署航空安全法案，要求客机配备可监测附近飞机位置的技术设备，并加强军民航空协调，以防止空中相撞事故重演。
 
@@ -3052,7 +3092,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 冬季风暴埃里克（Eric）预计元旦凌晨登陆法国，带来强风及暴雨，影响民众新年假期出行。法国西部多个地区的列车服务将暂停或受干扰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3873b0d7e926862abbaa010b417cd4d86403f69f3531f52f8d8046c3ded189f1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3873b0d7e926862abbaa010b417cd4d86403f69f3531f52f8d8046c3ded189f1?w=800&ssl=1&quality=75"></div>
 
 冬季风暴埃里克（Eric）预计元旦凌晨登陆法国，带来强风及暴雨，法国西部多个地区的列车服务将暂停或受干扰。12月17日，一名携带行李箱的旅客站在法国首都巴黎的东站内。 （法新社）
 
@@ -3068,9 +3108,9 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 罕见风暴袭澳洲东海岸 悉尼料迎2007年来最冷圣诞
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a2cab28ead6e4b43d7145ca791ab08a9750fa711c4fa180f98d9d69d5fac29f&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8a2cab28ead6e4b43d7145ca791ab08a9750fa711c4fa180f98d9d69d5fac29f?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F96c5d73a23f625ed11c0cdb28715e8d65cc0da92bf41cb8e988cb8364d3a3cdb&q=75"></div><p align="center"><em>跨年极端天气：北美迎风暴 南美陷酷暑</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/96c5d73a23f625ed11c0cdb28715e8d65cc0da92bf41cb8e988cb8364d3a3cdb?w=800&ssl=1&quality=75"></div><p align="center"><em>跨年极端天气：北美迎风暴 南美陷酷暑</em></p>
 
 其中，诺曼底及布列塔尼地区的列车服务将从元旦中午起暂停运行。
 
@@ -3082,7 +3122,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 *2026-12-31 19:04｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F831b5979abf18160ba62bee07b7e6b0fb8a90f8cc8989c2d43c8c2a576c02f3b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/831b5979abf18160ba62bee07b7e6b0fb8a90f8cc8989c2d43c8c2a576c02f3b?w=800&ssl=1&quality=75"></div>
 
 12月30日，获释的乌克兰战俘抵达乌克兰切尔尼戈夫州一处未公开的地点。俄乌双方连续两天各释放350名战俘，于星期四（31日）完成最新一轮战俘交换行动。 （法新社）
 
@@ -3098,11 +3138,11 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 乌军警告AI无人机失控风险 俄新年停火前大举空袭乌克兰
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7cba7b71d9b24eb9d6ef0731108f2d0d9f82bbad7366b32538efd2661041633f&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7cba7b71d9b24eb9d6ef0731108f2d0d9f82bbad7366b32538efd2661041633f?w=800&ssl=1&quality=75"></div>
 
 特朗普称已与普京通话 讨论换俘与乌克兰战争
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdd3b40463c9de30426bfb7dafa6c7ef50215390499929541291ca51a33287289&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dd3b40463c9de30426bfb7dafa6c7ef50215390499929541291ca51a33287289?w=800&ssl=1&quality=75"></div>
 
 另一方面，与乌克兰接壤的俄罗斯别尔哥罗德州州长说，乌军过去24小时对当地发动的袭击造成五人死亡。目前尚不清楚这些袭击是否发生在停火协议生效之后，乌方也未立即回应有关说法。
 
@@ -3114,7 +3154,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 *2026-12-31 18:29｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2be2a867cdd84aaae576dfec24a7687741a9ef522a813352c0cb5fef629889db%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国空袭古巴首都哈瓦那后，哈瓦那街头大致保持平静，但警方加强了武装巡逻。当地民众对国家前景的看法不一，有人表明不会轻易屈服于美国，也有人坦言古巴确实需要改变。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2be2a867cdd84aaae576dfec24a7687741a9ef522a813352c0cb5fef629889db?w=800&ssl=1&quality=75"></div><p align="center"><em>美国空袭古巴首都哈瓦那后，哈瓦那街头大致保持平静，但警方加强了武装巡逻。当地民众对国家前景的看法不一，有人表明不会轻易屈服于美国，也有人坦言古巴确实需要改变。 （法新社）</em></p>
 
 美国空袭古巴首都哈瓦那后 ，继续向古巴政府施压，寻求结束古巴数十年的共产党统治。古巴总统迪亚斯－卡内尔誓言，古巴绝不会向美国屈膝投降。
 
@@ -3126,7 +3166,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 他指出，接受特朗普的要求，无异于将国家拱手交给一个会羞辱古巴民族、抹杀古巴所有成就及革命成果的强权。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd1d19bbbbdc1021e26e4d592080137f5816d10c01c707784cfa212cf4ceef934&q=75"></div><p align="center"><em>美国官员：情报未显示古巴有能力以无人机袭美</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d1d19bbbbdc1021e26e4d592080137f5816d10c01c707784cfa212cf4ceef934?w=800&ssl=1&quality=75"></div><p align="center"><em>美国官员：情报未显示古巴有能力以无人机袭美</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F60541f868a8d5f13a4bee4e0e4dfc461df6636989a3a8e7827e329c2b2a4ccc8&q=75"></div><p align="center"><em>古巴总统：无人机从未对美国构成威胁</em></p>
 
@@ -3142,7 +3182,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 *2026-12-31 17:46｜李秈霓*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5f56851b8467dbe324a3b87e3de1a6308b80faac0a6cb88a5db622e59328cb2f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月30日哈瓦那街头，沿路停放着美国制造的老爷车。在世界其他地方只有在博物馆里才能看到的这类老旧车款，却是古巴街头随处可见的日常交通工具。由于多年来受到美国制裁，古巴无法购买美国制造的新车或汽车零部件，满街老爷车，成了古巴独有的风景。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5f56851b8467dbe324a3b87e3de1a6308b80faac0a6cb88a5db622e59328cb2f?w=800&ssl=1&quality=75"></div><p align="center"><em>12月30日哈瓦那街头，沿路停放着美国制造的老爷车。在世界其他地方只有在博物馆里才能看到的这类老旧车款，却是古巴街头随处可见的日常交通工具。由于多年来受到美国制裁，古巴无法购买美国制造的新车或汽车零部件，满街老爷车，成了古巴独有的风景。 （法新社）</em></p>
 
 （华盛顿综合电）美国情报机构评估，尽管 特朗普政府 过去一年多来加大对 古巴 的经济与军事施压力度，但古巴政权根基依然稳固；分析认为即使 美国 推进军事行动，也不太可能促使古巴政权更迭。
 
@@ -3154,7 +3194,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 部分美国官员和专家甚至认为，就算美国采取持续轰炸等更激进的军事行动，包括抓拿古巴高级领导人在内，也难以实现特朗普政府预想中的政权更迭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fec6b2e3e085385cd0553d781f24c247daeed0b94e463bb81e17ece3398fde43a&q=75"></div><p align="center"><em>美媒：空袭加剧美古谈判难度 鲁比奥外交阻力大</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ec6b2e3e085385cd0553d781f24c247daeed0b94e463bb81e17ece3398fde43a?w=800&ssl=1&quality=75"></div><p align="center"><em>美媒：空袭加剧美古谈判难度 鲁比奥外交阻力大</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe9010c349737910227ab68a86fe46713a7998294132850dceee2c63c03fbbf8d&q=75"></div><p align="center"><em>盼脱困又恐美军空袭引发动荡 古巴人民深陷两难前路难测</em></p>
 
@@ -3190,7 +3230,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 *2026-12-31 17:43｜蔡添成*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1b9e9facc490347ef6a7f30b776abff3166ee2c8f0839f9ee9d263f4bf51bd02%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普周三（12月30日）签署的法案，允许商务部无限期延长禁令。这或使中国车企在至少一代人的时间内，难以打入全球利润最高的美国汽车市场。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1b9e9facc490347ef6a7f30b776abff3166ee2c8f0839f9ee9d263f4bf51bd02?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普周三（12月30日）签署的法案，允许商务部无限期延长禁令。这或使中国车企在至少一代人的时间内，难以打入全球利润最高的美国汽车市场。 （法新社）</em></p>
 
 （华盛顿综合电）美国总统特朗普接连出手收紧贸易与产业政策，一方面在星期三（12月30日）签署法案，至少在2042年及以前 禁止中国汽车进入美国市场 ，另一方面签署公告对进口精炼铜，实施分阶段上调关税。
 
@@ -3202,9 +3242,9 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 美国国会议员认为，中国汽车制造商可能会夺取美国汽车市场的大量份额，迫使美国本土制造商关闭。同时，由于这些车辆会收集美国驾驶人的数据，还可能对美国国家安全构成威胁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c2815c83d1514d6a782dab21e426fe25c64e6472737d85e9b498ad6db9f4531&q=75"></div><p align="center"><em>特朗普称已签无烟煤100%关税令 贸易伙伴设上限</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1c2815c83d1514d6a782dab21e426fe25c64e6472737d85e9b498ad6db9f4531?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普称已签无烟煤100%关税令 贸易伙伴设上限</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa35e5ca09bbf66f6afe39074e51622013b21007803fd765b86d143b1f9d63b77&q=75"></div><p align="center"><em>中美贸易休战再延半年 晶片稀土角力未歇</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a35e5ca09bbf66f6afe39074e51622013b21007803fd765b86d143b1f9d63b77?w=800&ssl=1&quality=75"></div><p align="center"><em>中美贸易休战再延半年 晶片稀土角力未歇</em></p>
 
 在特朗普签署法案后，法案发起人之一的共和党参议员莫雷诺说：“为了廉价的中国商品而牺牲美国产业的时代，已经正式终结”。
 
@@ -3236,7 +3276,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 *2026-12-31 17:36｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9c568831d237d309577fba62297b2efe17e0e6228a061b5354481e43ad3ec0c3%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国国家安全局首次点名一批易受AI辅助破解技术攻击的加密算法，建议各机构改而采用更稳妥的加密法。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9c568831d237d309577fba62297b2efe17e0e6228a061b5354481e43ad3ec0c3?w=800&ssl=1&quality=75"></div><p align="center"><em>美国国家安全局首次点名一批易受AI辅助破解技术攻击的加密算法，建议各机构改而采用更稳妥的加密法。 （路透社）</em></p>
 
 （华盛顿综合电） 美国国家安全局 首次公开点名一批易受新型 人工智能 （AI） 辅助破解技术攻击的加密算法，敦促各机构尽快淘汰这些算法，转而采用更稳固的新加密方案。
 
@@ -3248,9 +3288,9 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 基于椭圆曲线配对的密码技术也不常见，但仍用于验证部分 加密货币 交易。声明指这三种算法最易受攻击，并建议立即更换或采取其他保护措施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8698ac1711e6a56e86145ac2e9d59205be512660ccaed6d605ef5a087abb3f9c&q=75"></div><p align="center"><em>人工智能2026：助解百年难题却难掌控 涉网袭引忧</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8698ac1711e6a56e86145ac2e9d59205be512660ccaed6d605ef5a087abb3f9c?w=800&ssl=1&quality=75"></div><p align="center"><em>人工智能2026：助解百年难题却难掌控 涉网袭引忧</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F79a7952862909ef47f992311cc75debe9695b5972dc1a204a194294012568c86&q=75"></div><p align="center"><em>美国国家安全局拟限制AI密码学研究</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/79a7952862909ef47f992311cc75debe9695b5972dc1a204a194294012568c86?w=800&ssl=1&quality=75"></div><p align="center"><em>美国国家安全局拟限制AI密码学研究</em></p>
 
 国安局此前于12月2日发声明说，几家领先的AI公司发现了一些问题，并指这些问题对保护敏感信息的加密系统构成重大威胁，但没有透露细节。
 
@@ -3272,7 +3312,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 *2026-12-31 17:15｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb9184f7e3ea2959ddbc8a120738d6e2f151f557ad66ca3e7f0eb6d4d56e5bc27%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>伊朗外长阿拉格齐星期四（12月31日）警告，美国若再次对伊朗发动袭击，不仅会破坏结束战争的努力，还将危及整个中东地区。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b9184f7e3ea2959ddbc8a120738d6e2f151f557ad66ca3e7f0eb6d4d56e5bc27?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗外长阿拉格齐星期四（12月31日）警告，美国若再次对伊朗发动袭击，不仅会破坏结束战争的努力，还将危及整个中东地区。 （路透社档案照片）</em></p>
 
 伊朗外长阿拉格齐警告， 美国 若再次对 伊朗 发动袭击，不仅会破坏结束战争的努力，还将危及整个中东地区。
 
@@ -3286,7 +3326,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcc3be398e879c2000e234b145be1b1be1eb9013565bcd1a563ab2c9af13ef884&q=75"></div><p align="center"><em>美媒：特朗普与高层密商重新打击伊朗</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F585b8162a5628af1a52d28f1e77fb513c7588139e65399cf7517e64535bf9bed&q=75"></div><p align="center"><em>伊朗否认未回应美国会谈邀请 指美方开出苛刻条件</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/585b8162a5628af1a52d28f1e77fb513c7588139e65399cf7517e64535bf9bed?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗否认未回应美国会谈邀请 指美方开出苛刻条件</em></p>
 
 他说：“我们强大的武装部队已做好充分准备，迎击任何新的侵略行动。”
 
@@ -3304,7 +3344,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 *2026-12-31 17:13｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6661c0951f77a9de86b67515737d2ea1d35192e785d87a5eb920691d564b8ae6%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>2026年12月30日，美国纽约时报广场为31日的跨年庆祝活动做准备。图为倒数活动上将用到的水晶球。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6661c0951f77a9de86b67515737d2ea1d35192e785d87a5eb920691d564b8ae6?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月30日，美国纽约时报广场为31日的跨年庆祝活动做准备。图为倒数活动上将用到的水晶球。 （路透社）</em></p>
 
 （悉尼综合电）全球各地民众星期四（12月31日）挥别2026年。回顾过去一年，中东战火推高能源价格，气候灾害影响数百万人， 人工智能 （AI）渗入生活的方方面面。在冲突与阴霾头条频传之下，不少人盼望新的一年能带来转机。
 
@@ -3316,9 +3356,9 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 纽约市警察局长蒂施星期三（12月30日）说，当局未发现任何具体、可信的威胁，但安保措施将更严密。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F142338eeb6ea951557dccbbf96ee77d4e511685e64164fc203eb72562d54e8c3&q=75"></div><p align="center"><em>习近平向普京致新年贺电：愿继续保持密切交往</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/142338eeb6ea951557dccbbf96ee77d4e511685e64164fc203eb72562d54e8c3?w=800&ssl=1&quality=75"></div><p align="center"><em>习近平向普京致新年贺电：愿继续保持密切交往</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5f72d7a87982e04895eaf59b2de85c5dc7fc3a874d231ad1aa42b8420c18b838&q=75"></div><p align="center"><em>腾讯新年寄语：让所有核心业务站在AI革命最前线</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5f72d7a87982e04895eaf59b2de85c5dc7fc3a874d231ad1aa42b8420c18b838?w=800&ssl=1&quality=75"></div><p align="center"><em>腾讯新年寄语：让所有核心业务站在AI革命最前线</em></p>
 
 纽约如临大敌的安保，正是过去一年全球地缘政治动荡的缩影。2026年初， 美伊开战 引发中东动荡、霍尔木兹海峡封锁及油价飙升，年末美国又因 空袭古巴 遭 全球谴责 。
 
@@ -3338,7 +3378,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 *2026-12-31 16:33｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0637355671c737421f8ebe940ad0166f5319b552c52e07b34e025c9561648e10%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>视频画面显示，印度军方人员星期四（12月31日）在卡吉尔准备直升机，参与印控克什米尔班迪波拉县古雷兹山谷一座村庄遭雪崩掩埋后的救援行动。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0637355671c737421f8ebe940ad0166f5319b552c52e07b34e025c9561648e10?w=800&ssl=1&quality=75"></div><p align="center"><em>视频画面显示，印度军方人员星期四（12月31日）在卡吉尔准备直升机，参与印控克什米尔班迪波拉县古雷兹山谷一座村庄遭雪崩掩埋后的救援行动。 （法新社）</em></p>
 
 印控克什米尔地区一座偏远村庄星期四遭雪崩掩埋，已造成至少65人死亡，仍有多人失踪。
 
@@ -3350,9 +3390,9 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 事发村庄海拔约2400米，四周群山白雪覆盖，距离克什米尔最大城市斯利那加近200公里，车程约六小时。当地冬季经常因降雪而与外界隔绝。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe4612718f21549f55c912c384d7a56eece2a4478398fdeacb9c1651625898239&q=75"></div><p align="center"><em>智利安第斯山脉雪崩 造成三死四伤</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e4612718f21549f55c912c384d7a56eece2a4478398fdeacb9c1651625898239?w=800&ssl=1&quality=75"></div><p align="center"><em>智利安第斯山脉雪崩 造成三死四伤</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F00cf97e70f93039e5c80aa10801aa6cd897dec754412ac4a667201e353c6faf3&q=75"></div><p align="center"><em>印控克什米尔雪崩 四士兵遇难</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/00cf97e70f93039e5c80aa10801aa6cd897dec754412ac4a667201e353c6faf3?w=800&ssl=1&quality=75"></div><p align="center"><em>印控克什米尔雪崩 四士兵遇难</em></p>
 
 印度军方及国家和地方灾害应急部队已展开救援行动，但恶劣天气严重阻碍救援进度。
 
@@ -3368,7 +3408,7 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 *2026-12-31 16:20｜符祝慧*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcd3a73e51e902d79176b5fa203ee80c505f761d8ce3228c0a7c3df2b2b6c73fa%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>旅游业已成为日本仅次于汽车产业的第二大外汇收入来源。图为新潟县南鱼沼市的滑雪场，此前因降雪不足而推迟开放，如今终于开放运营后迎来大批滑雪者。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cd3a73e51e902d79176b5fa203ee80c505f761d8ce3228c0a7c3df2b2b6c73fa?w=800&ssl=1&quality=75"></div><p align="center"><em>旅游业已成为日本仅次于汽车产业的第二大外汇收入来源。图为新潟县南鱼沼市的滑雪场，此前因降雪不足而推迟开放，如今终于开放运营后迎来大批滑雪者。 （法新社）</em></p>
 
 近年来，随着日元贬值，访日游客数量大幅增加，被视为当地旅游业30年来难得一见的盛况。然而，繁荣背后却暗藏严峻的人手问题。调查显示，受 老龄化 和语言人才短缺影响， 日本 旅游业到2035年将面临200多万人的劳动力缺口。
 
@@ -3380,9 +3420,9 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 
 他说：“酒店属于劳动密集型产业，目前前台接待、客房清洁、烹饪、餐饮服务、设施维护等环节仍高度依赖人力。客房入住率越高，员工的工作量就越大，离职人数也随之攀升。在外国游客增加、住宿需求高企的当下，人手不足已明显成为酒店运营的瓶颈。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F57d710626ecef86930027c1b3b7d2729bc00c60de3711f8a81a8185f5514943c&q=75"></div><p align="center"><em>物价高涨 出游消费高 日本人七成“宅家过年”</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/57d710626ecef86930027c1b3b7d2729bc00c60de3711f8a81a8185f5514943c?w=800&ssl=1&quality=75"></div><p align="center"><em>物价高涨 出游消费高 日本人七成“宅家过年”</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F042fcaa1004c07b98a76a2b33c4dfd193f1d3d3b269b364195a9a1e2de95802c&q=65"></div><p align="center"><em>厄尔尼诺带来暖冬 日本滑雪场苦盼降雪</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/042fcaa1004c07b98a76a2b33c4dfd193f1d3d3b269b364195a9a1e2de95802c?w=800&ssl=1&quality=70"></div><p align="center"><em>厄尔尼诺带来暖冬 日本滑雪场苦盼降雪</em></p>
 
 服务与旅游产业的工会指出，酒店员工待遇改善滞后，是行业招工难的一大短板。住宿业和餐饮服务业的月平均薪酬为27.72万日元，这与建筑业的36.63万日元和制造业的33万日元相比差距显著。工会宣布，2027年将争取提高基本工资和定期加薪，要求涨薪幅度至少达到6%。
 
@@ -3395,35 +3435,3 @@ PMI高于50意味着行业景气扩张，低于50则代表行业景气收缩。
 帝国数据银行统计，三大都市圈与地方酒店在改革上落差明显。在无法解决人手问题、经营难以为继的情况下，2025年共有178家企业退出了酒店业市场。
 
 標籤：日本、旅游业、人力资源、人口老龄化、外汇、劳动力、酒店
-
-
----
-### 匈牙利罗姆族女童遭枪杀 警方排除种族主义动机
-
-*2026-12-31 15:54｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F60b1bc91403548a75826c5fc9d2b2072349bb68a606a616054694c9e5d8eafc4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>匈牙利警方发声明说，西部村庄扎洛圣鲍拉日（Zalaszentbalazs）星期三（12月30日）发生枪击案，一名56岁男子涉嫌枪杀女童。警方已逮捕嫌犯。 （档案示意图）</em></p>
-
-匈牙利西部发生一起枪击案，一名9岁罗姆族（Roma）女童遇害。警方排除嫌犯的种族主义或宗教动机，指这起悲剧源于邻里关系恶化。
-
-匈牙利警方发声明说，西部村庄扎洛圣鲍拉日（Zalaszentbalazs）星期三（12月30日）发生枪击案，一名56岁男子因涉嫌枪杀女童被捕。
-
-综合新华社和路透社报道，当地警方星期四召开记者会说，调查至今未发现任何证据显示嫌犯的作案动机与意识形态有关。
-
-扎洛州警方负责刑事调查的代理副警长安多尔透露，遇害女童家中一名19岁成员曾于12月29日报案，指邻居涉嫌在社交媒体发表辱骂性言论，警方随即展开骚扰案调查。
-
-警方此前未接获有关两户人家发生纠纷的通报。警员原本打算搜查嫌犯住所及扣押电子设备，但因未发现屋内有人活动的迹象，决定稍后再返回搜查。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F16f84e47aa7aad7a988201a0e6c84b3d98c80a39722ce905b0deebab9e645f4d&q=75"></div><p align="center"><em>国际特稿：特朗普移民大门紧闭 跨过了还有枪口压力</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0ff226d476f97518bcd0822e5ac9ca220e5f6f67dbdba1d7628491e26c16d05e&q=75"></div><p align="center"><em>佛州种族仇恨案 枪杀三黑人后一白人自轰死</em></p>
-
-安多尔说，嫌犯没有犯罪前科，也没有已知的组织背景。警方已向嫌犯录取口供，并对自己的行为表示悔恨。他声称并非蓄意瞄准女童。
-
-匈牙利总理马扎尔此前曾提出案件可能涉及种族主义或族群仇恨。他星期四（31日）中断休假，前往事发村庄慰问遇害女童家属，并承诺政府将提供全力援助。
-
-马扎尔在警方召开记者会后发表声明，重申将彻查案件及追究任何可能的失职行为。政府也将视需要改革执法程序及修订法律，以保障公共安全。
-
-他说：“为确保这类令人震惊的罪行不再发生，匈牙利全国人民必须团结一致，抵制煽动仇恨及挑起政治仇恨的行为。”
-
-標籤：匈牙利、枪击案、警方、总理

@@ -166,11 +166,37 @@ Orang ramai boleh menyertai kempen berkenaan melalui aplikasi myasnb atau hadir 
 
 
 ---
+### 罗克强承诺常年拨款 助十哩中公稳步发展
+
+*2026-12-31 10:43｜Mui Chin Tay*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-11.38.17-AM.jpeg&q=75"></div>
+
+（古晋31日讯）砂基本建设及港口发展部副部长（交通）拿督罗克强承诺，每年将拨出一笔款项，支持华小发展，为学生打造更舒适学习环境。
+
+他也肯定华小在推动多元教育方面所扮演的角色，尤其是教师们秉持有教无类的教育理念，让不同族群的学生都能获得平等学习机会。
+
+也是峇都吉当区议员的罗克强昨晚在十哩中华公学感恩联谊晚宴上致词时，针对校方提出设立冷气礼堂需求表示，由于刚上任，目前还未掌握可动用的拨款数额，但他承诺将与当地社区领袖配合，共同推动学校发展。
+
+“我很欣慰，我们有一位这么能干的校长，带领着一群优秀老师。当天出席毕业典礼时，我也曾提到，每年我都会拨出一笔款项，支持华小发展。”
+
+罗克强指出，十哩中公今年共有逾1300名学生，当中也包括非华裔学生。
+
+尽管学生来自不同族群，校方始终秉持有教无类的教育理念，一视同仁，确保每一名学生都能跟上学习进度。
+
+“十哩中公学生今年在学术及课外活动方面表现亮眼，在晋汉省华小中名列前茅，这些成绩都归功于校长及老师们的辛勤付出。”
+
+另外，罗克强也感谢峇都吉当区选民在本届砂选举中给予支持，以及砂总理拿督巴丁宜丹斯里阿邦佐哈里信任，委任他出任副部长。
+
+他承诺将不负所托，致力推动砂交通事务发展，交出亮眼成绩单。
+
+
+---
 ### AirBorneo rekod 687,000 penumpang tahun pertama operasi
 
 *2026-12-31 07:27｜Atikah Norman*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FIMG_0134.JPG.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/11/IMG_0134.JPG.jpeg?w=1200&ssl=1&quality=75"></div>
 
 KUCHING, 31 Dis: AirBorneo Airways mencatatkan lebih 687,000 penumpang menerusi lebih 35,800 penerbangan sepanjang tahun pertama operasinya sejak mengambil alih perkhidmatan udara daripada MASwings pada 1 Januari 2026.
 
@@ -195,32 +221,6 @@ Dalam perkembangan berkaitan, AirBorneo turut melancarkan filem jenama bertajuk 
 Bagi 2027, Megat berkata, AirBorneo berhasrat meningkatkan pengalaman penumpang, memperkukuh hubungan udara serantau serta mengembangkan operasinya secara mampan.
 
 Beliau turut merakamkan penghargaan kepada penumpang atas kepercayaan yang diberikan serta Kerajaan Sarawak dan Kerajaan Persekutuan atas sokongan terhadap syarikat penerbangan itu.-TVS
-
-
----
-### 罗克强承诺常年拨款 助十哩中公稳步发展
-
-*2026-12-31 10:43｜Mui Chin Tay*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-11.38.17-AM.jpeg?w=1200&ssl=1&quality=75"></div>
-
-（古晋31日讯）砂基本建设及港口发展部副部长（交通）拿督罗克强承诺，每年将拨出一笔款项，支持华小发展，为学生打造更舒适学习环境。
-
-他也肯定华小在推动多元教育方面所扮演的角色，尤其是教师们秉持有教无类的教育理念，让不同族群的学生都能获得平等学习机会。
-
-也是峇都吉当区议员的罗克强昨晚在十哩中华公学感恩联谊晚宴上致词时，针对校方提出设立冷气礼堂需求表示，由于刚上任，目前还未掌握可动用的拨款数额，但他承诺将与当地社区领袖配合，共同推动学校发展。
-
-“我很欣慰，我们有一位这么能干的校长，带领着一群优秀老师。当天出席毕业典礼时，我也曾提到，每年我都会拨出一笔款项，支持华小发展。”
-
-罗克强指出，十哩中公今年共有逾1300名学生，当中也包括非华裔学生。
-
-尽管学生来自不同族群，校方始终秉持有教无类的教育理念，一视同仁，确保每一名学生都能跟上学习进度。
-
-“十哩中公学生今年在学术及课外活动方面表现亮眼，在晋汉省华小中名列前茅，这些成绩都归功于校长及老师们的辛勤付出。”
-
-另外，罗克强也感谢峇都吉当区选民在本届砂选举中给予支持，以及砂总理拿督巴丁宜丹斯里阿邦佐哈里信任，委任他出任副部长。
-
-他承诺将不负所托，致力推动砂交通事务发展，交出亮眼成绩单。
 
 
 ---

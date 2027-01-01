@@ -14,11 +14,11 @@ Costs are going up by 26% but more than 20 million households will receive a one
 
 
 ---
-### At least 31 dead and dozens missing after avalanche buries Kashmir village
+### At least 60 dead after avalanche buries Kashmir village
 
-*2026-12-31 17:53*
+*2027-01-01 01:43*
 
-Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.
+The recovery of bodies "is proving difficult" because of extreme weather conditions, a minister has said.
 
 
 ---
@@ -54,6 +54,14 @@ Cubans in Havana tell the BBC about what change they wish to see in their countr
 
 
 ---
+### Actor Kiefer Sutherland facing charges in alleged assault on Uber driver
+
+*2027-01-01 01:08*
+
+Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.
+
+
+---
 ### Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK
 
 *2026-12-31 12:34*
@@ -75,14 +83,6 @@ Archbishop of Canterbury Dame Sarah Mullally will use her new year message to hi
 *2026-12-31 21:08*
 
 The victim has been named as Jason Ellington. He was found with stab wounds in Battersea.
-
-
----
-### Actor sues over Grand Theft Auto 6 character's resemblance to him
-
-*2026-12-31 17:09*
-
-George Anthony Richardson says images of Boobie Ike are "substantially" similar to his own likeness.
 
 
 ---
@@ -142,6 +142,22 @@ Firms must warn customers when an renewal payment is due, giving them time to de
 
 
 ---
+### Four things to consider as energy prices soar
+
+*2027-01-01 01:34*
+
+Household energy bills are about to increase but there are ways to keep a lid on your expenditure.
+
+
+---
+### Will I get the £100 energy payment and when will I receive it?
+
+*2027-01-01 01:36*
+
+Here is what you need to know about the payment that millions will receive from January.
+
+
+---
 ### The Papers: 'Eric the Dread' and '£1,100 rise in living costs'
 
 *2026-12-31 23:12*
@@ -150,19 +166,19 @@ A cold snap and rising household bills are among the stories on the New Year's D
 
 
 ---
+### Why your hangover might feel especially bad - and food swaps to try today
+
+*2027-01-01 01:43*
+
+Dr Andrew Scholey of the Alcohol Hangover Research Group advises what to eat after a heavy night.
+
+
+---
 ### Will shops open on New Year's Day and are trains running? Your festive guide
 
 *2026-12-30 02:22*
 
 From trains and supermarkets to GPs and dentists, here's all you need to know about the New Year period.
-
-
----
-### Why has the US banned Chinese cars?
-
-*2026-12-31 15:16*
-
-Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?
 
 
 ---
@@ -179,6 +195,14 @@ Leanne Kennedy was on an all-inclusive holiday in Sharm el Sheikh when she devel
 *2026-12-31 20:15*
 
 The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.
+
+
+---
+### Actor sues over Grand Theft Auto 6 character's resemblance to him
+
+*2026-12-31 17:09*
+
+George Anthony Richardson says images of Boobie Ike are "substantially" similar to his own likeness.
 
 
 ---
@@ -211,14 +235,6 @@ Melanie Carew's family say she "always believed in the best of people", after he
 *2026-12-31 10:11*
 
 The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.
-
-
----
-### Real Madrid agree to sign Gabriel, 16, on three-year deal
-
-*2026-12-31 16:28*
-
-Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.
 
 
 ---
@@ -275,6 +291,14 @@ A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome
 *2026-12-31 19:07*
 
 BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.
+
+
+---
+### Real Madrid agree to sign Gabriel, 16, on three-year deal
+
+*2026-12-31 16:28*
+
+Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.
 
 
 ---

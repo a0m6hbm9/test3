@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2027-01-01T00:21:12+00:00</updated>
+  <updated>2027-01-01T01:23:38+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,23 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/police-renew-appeal-over-death-of-newcastle-teen-michael-swaczak/107549360</id>
+    <title>Police renew plea for information over suspected 1990 gay hate murder</title>
+    <updated>2027-01-01T01:23:38+00:00</updated>
+    <author>
+      <name>Giselle Wakatama</name>
+    </author>
+    <content type="html"><![CDATA[<p>It was on this day 37 years ago that 16-year-old Michael Swaczak went missing. His body was found in bushland two weeks later but his death has never been solved.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/police-renew-appeal-over-death-of-newcastle-teen-michael-swaczak/107549360"/>
+    <summary>It was on this day 37 years ago that 16-year-old Michael Swaczak went missing. His body was found in bushland two weeks later but his death has never been solved.</summary>
+    <category term="Homicide"/>
+    <category term="LGBTQIA+"/>
+    <category term="Missing Person"/>
+    <category term="Discrimination"/>
+    <published>2027-01-01T01:23:38+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/tas-nye-assault-leaves-man-in-serious-condition-0101/107549376</id>
     <title>Four men in custody over alleged New Year's assault at Devonport</title>
@@ -25,15 +42,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/victoria-police-to-lead-jarman-impey-investigation/107549460</id>
-    <title>Breaking: Victorian authorities to investigate Jarman Impey's death on Murray River</title>
+    <title>Victorian authorities to investigate Jarman Impey's death on Murray River</title>
     <updated>2027-01-01T00:10:05+00:00</updated>
     <author>
       <name>Max Walden</name>
     </author>
-    <content type="html"><![CDATA[<p>The 31-year-old Hawthorn Football Club player went missing after his boat capsized on Monday on the Murray River at Moama.
+    <content type="html"><![CDATA[<p>The 31-year-old Hawthorn Football Club player died after his boat capsized on Monday on the Murray River near Moama.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2027-01-01/victoria-police-to-lead-jarman-impey-investigation/107549460"/>
-    <summary>The 31-year-old Hawthorn Football Club player went missing after his boat capsized on Monday on the Murray River at Moama.</summary>
+    <summary>The 31-year-old Hawthorn Football Club player died after his boat capsized on Monday on the Murray River near Moama.</summary>
     <category term="AFL"/>
     <category term="Accidents and Emergency Incidents"/>
     <published>2027-01-01T00:10:05+00:00</published>
@@ -52,7 +69,6 @@
     <category term="Gardening"/>
     <category term="Human Interest"/>
     <category term="Charities"/>
-    <category term="Cost of Living"/>
     <published>2027-01-01T00:01:53+00:00</published>
   </entry>
   <entry>
@@ -205,7 +221,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/queensland-rob-borbidge-cabinet-documents-1996/107533388</id>
-    <title>What these unsealed 1996 documents reveal about Queensland</title>
+    <title>The Queensland government decisions kept under wraps for 30 years</title>
     <updated>2026-12-31T21:14:00+00:00</updated>
     <author>
       <name>Alex Brewster</name>
@@ -363,19 +379,7 @@
     <link href="https://www.abc.net.au/news/2027-01-01/base-jumper-alters-will-with-video-day-before-he-died/107545140"/>
     <summary>South Australia's Supreme Court has found that a man involved in a base jumping accident overseas successfully altered his will a day before he died from injuries that rendered him a quadriplegic.</summary>
     <category term="Courts"/>
-    <category term="Personal Finance"/>
     <category term="Death and Dying"/>
     <published>2026-12-31T19:11:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/iran-ready-for-war-trump-strikes/107548990</id>
-    <title>Iran 'ready for war' as Trump weighs fresh military action</title>
-    <updated>2026-12-31T19:09:38+00:00</updated>
-    <content type="html"><![CDATA[<p>Oil prices rose 6 per cent following news the US president was considering a return to military action.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/iran-ready-for-war-trump-strikes/107548990"/>
-    <summary>Oil prices rose 6 per cent following news the US president was considering a return to military action.</summary>
-    <category term="Unrest, Conflict and War"/>
-    <published>2026-12-31T19:09:38+00:00</published>
   </entry>
 </feed>

@@ -940,7 +940,7 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 仪式开始前，在典礼现场及陈仁宗佛皇塑像周围，与会代表、共青团员、青年和游客手持国旗，一面面鲜艳的红旗格外醒目。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTViFsMl43w-fShXWTqNWBT0pN0Bj9HjYns21KSwPBGoecTiu4mFV4_cgITw3Q_IDw%2Fimg-4964-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTViFsMl43w-fShXWTqNWBT0pN0Bj9HjYns21KSwPBGoecTiu4mFV4_cgITw3Q_IDw/img-4964-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXamcvBKEiEr_jrejPEsLALvh5qsrNUG3ve5id-gjz8tcaNfFQ_jkzfRVvOBIfUn2CD5adXE5-jKbNyYBgnJLnH92v5CBviVYdf1DDUHViore%2F936722254-1534786525224488-6292704441835507895-n-11zon.jpg.avif&q=75"></div>
 
@@ -1022,7 +1022,7 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 河林煤矿的立井系统和地面生产区，也是矿工们开启征服深层煤炭征程的地方。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXXHBoaERc3uuGy2JFVcnk527Q9CI378su4QRG7O-yjta%2F8-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXHBoaERc3uuGy2JFVcnk527Q9CI378su4QRG7O-yjta/8-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 上岗前，矿工们坚定决心、凝聚合力，让“纪律与同心”精神熠熠生辉。
 

@@ -8,6 +8,8 @@
 
 习近平在年终谈话中指出：「中、俄、美三国领导人之间的历史性会晤，以及和平宣言的发布，对于促进全球稳定、安全与发展，发挥了正面作用。」
 
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 习近平按惯例在今天发表新年贺词，内容提到中国经济「在风浪中顶压前行，彰显出强大活力和韧性」，并提到当前人工智慧（AI）迅猛发展，他到内蒙古乌兰察布看了算力中心，塞外边城转型为草原云谷。
 
 关于2027年，他表示中共21大将召开，要团结一心，拚搏进取，扎实做好各项工作；军队还将迎来百年华诞，要推进国防和军队现代化，努力建设世界一流军队。
@@ -23,6 +25,8 @@
 （法新社基辅31日电） 俄罗斯与乌克兰今天表示，两国今天各交换350名战俘（POW）。这是美国斡旋下俄乌最大规模换俘行动的最新一轮。
 
 俄罗斯国防部表示：「350名俄罗斯军人已从乌克兰控制的领土返回」，「作为交换，我方移交了350名乌克兰武装部队战俘」。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 乌克兰总统泽伦斯基（Volodymyr Zelenskyy）在社群媒体张贴获释人员的照片，补充说他「谢谢」美国「协助促成这些协议」。
 
@@ -41,6 +45,8 @@
 （法新社印度斯利那加31日电） 印度控制的克什米尔地区首长今天表示，当地一个地处偏远的村庄遭雪崩掩埋，恐怕已有60多人罹难。
 
 查摩与克什米尔行政首长阿布杜拉（Omar Abdullah）在社群平台X发文说：「古雷兹谷（Gurez Valley）传来噩耗。谷恩谷村（Gund Gul）雪崩造成的死亡人数尚待确认，但迹象显示将超过60人。」
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 这场雪崩据信于27日晚间袭击该村，但由于通讯中断，灾情延迟传达给当局。
 
@@ -86,7 +92,9 @@
 
 去年12月，瑞士卢塞恩州一位90岁的老太太给电信骗子好好上了一课。诈骗分子冒充银行工作人员致电老人，声称她的账户“出了大问题”，需要派专人亲自上门“代收”一笔现金。老太太不仅没被唬住，反而反手报了警。结果，那名22岁的乌克兰小伙满心欢喜地上门“提款”时，迎面撞上了恭候多时的警察叔叔。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -99,6 +107,8 @@
 （法新社日内瓦30日电） 联合国（UN）今天表示，自今年1月以来，全球6条主要海上移民路线已通报至少4400人死亡或失踪。
 
 这个数字相当于每周将近90人死亡或失踪。地中海中部仍是全球最致命的海上移民路线，2026年迄今获报1133人死亡或失踪。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 联合国难民署（UNHCR）发表声明说，尽管海上移民人数减少，但部分路线的死亡人数续增，同时警告说这项数据仅根据已通报案例得出最低估计值，实际数字可能更高。
 
@@ -118,6 +128,8 @@
 
 根据俄乌两国军方说法，这波停火于今天格林威治时间2101（台湾时间31日清晨5时1分）开始，持续至1月1日同一时间。
 
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 这波停火前数小时，俄乌双方各交换350名战俘。乌克兰谈判代表阿拉哈米亚（David Arakhamia）表示，双方同意将于1月7日前后再各换500人。
 
 
@@ -131,6 +143,8 @@
 （法新社昆卡31日电） 厄瓜多国防部表示，一架轻型军机今天在南部降落时坠毁，造成至少2人死亡，受伤人数不明。
 
 民航主管机关表示，这架豪客比奇（Beechcraft）King Air 350i小型飞机上有5名机组人员。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 当地媒体播出的监视器画面显示，这架飞机在安地斯山区城市昆卡（Cuenca）的一座机场偏离跑道，撞破机场围墙后冲入商业区，撞击引发一栋建筑物大火。
 
@@ -147,6 +161,8 @@
 （法新社华盛顿30日电） 美国总统川普今天否决一项旨在加强保护美洲原住民遗址与农民的跨党派法案，此举凸显在民主党即将主导的新一届国会就职前夕，川普已做好准备与国会对手展开正面交锋。
 
 川普本月频繁行使否决权，今天再否决3项法案，其中包括近期通过的「跨党派美国可负担与就业法案」（BAAJA）所做的技术性调整。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 有关许可制度改革法案的修正案先前在参议院获得全体议员一致支持通过，在众议院也以口头表决过关。由此看来，民主党主导的国会极有可能在未来几周内再次通过这项法案，若川普再次行使否决权，国会议员也可能取得足够票数，推翻总统的否决。
 
@@ -170,6 +186,8 @@
 
 鄂夏柯夫告诉媒体，美国总统川普一再强调自己有意尽快终结俄乌战争，并说「美国正就此事与欧洲及乌克兰方面密切联系」。
 
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 鄂夏柯夫表示，美国特使魏科夫（Steve Witkoff）与川普女婿库许纳（Jared Kushner）将持续推动相关工作，包括争取最快于明年1月在阿布达比举行新一轮谈判。
 
 俄乌双方上次在阿布达比举行谈判是在11月，但未能取得突破。俄罗斯不愿放弃强硬的政治与领土要求，乌克兰与盟邦批评这些要求形同迫使乌克兰投降。
@@ -186,6 +204,8 @@
 
 奇夫奇在社群平台X发文表示：「不幸的是，艾斯伦省（Erzurum）托尔图姆（Tortum）地区发生交通事故，造成23人丧生、25人受伤。」
 
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 根据土耳其媒体报导，这辆游览车隶属一支由7辆车组成的旅游车队，从迪亚巴克尔（Diyarbakir）前往乔治亚城市巴统（Batumi）与特比利西（Tbilisi）。游览车在凌晨2时30分左右因路面结冰失控，翻落约50公尺深的路堤。
 
 奇夫奇表示，事故发生后「所有相关救援队伍迅速赶赴现场」，伤者已送医治疗。
@@ -201,6 +221,8 @@
 （法新社印尼多隆亚公31日电） 印尼国家灾害应变总署（BNPB）说，印尼东爪哇省（East Java）外海今天发生强震，造成多栋建筑物受损，但未传出人员伤亡消息。
 
 印尼气象气候暨地球物理局（BMKG）通报地震发生于当地时间上午9时16分（台湾时间上午10时16分），龙目岛（Lombok）与Q里岛（Bali）也感受到轻微摇晃。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 根据法新社记者说法，热门观光胜地日惹（Yogyakarta）也有强烈震感。
 
@@ -221,6 +243,8 @@
 （法新社旧金山30日电） Snapchat今天与美国多州达成协议，成为最新一家透过和解方式解决青少年社群媒体成瘾诉讼的业者；根据协议，Snapchat将针对18岁以下用户祭出使用时间限制。
 
 这项协议仍须获得美国法院批准。在此之前，脸书（Facebook）和Instagram（IG）母公司Meta 8月宣布与美国多州达成一项规模庞大的和解协议，金额高达180亿美元（约新台币5953亿元）。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 Meta同意大幅限制平台功能，以解决外界指控其刻意设计平台机制，让年轻用户沉迷其中的诉讼。
 
@@ -251,6 +275,8 @@ Snapchat母公司Snap Inc法务长布瑞尔斯（Zachary Briers）说：「今�
 （法新社雪梨31日电） 2026年即将落幕，全球在中东战火、能源价格飙涨、人工智慧（AI）快速发展及极端气候灾害等冲击下迎接新年。从雪梨到杜拜哈里发塔的跨年烟火，世界各地民众将告别动荡一年，但战争、科技风险与气候危机仍为2027年蒙上阴影。
 
 澳洲雪梨（Sydney）自称「世界跨年之都」，将成为全球最早迎接2027年的主要城市之一，预计超过100万名观众将挤满雪梨各处观赏跨年活动，午夜钟声响起时，总重量达9公吨的烟火将在夜空绽放。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 稍晚，阿拉伯联合大公国杜拜（Dubai）也将在全球最高建筑－哈里发塔（Burj Khalifa）施放烟火，迎接2027年的到来。对许多人而言，能够告别充满全球冲突与阴郁新闻的一年，无疑令人欣慰。
 
@@ -312,6 +338,8 @@ Snapchat母公司Snap Inc法务长布瑞尔斯（Zachary Briers）说：「今�
 
 根据USGS说法，震央位于东爪哇省博约兰古（Boyolangu）以南约146公里处，震源深度72公里。
 
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 东爪哇省一名39岁居民说：「我当时坐在客厅喝咖啡，突然感觉到一阵摇晃，接着愈摇愈厉害，最后所有人都跑出屋外。」
 
 根据法新社记者报导，目前未立即传出灾损或伤亡消息，但日惹（Yogyakarta）震感强烈。
@@ -328,6 +356,8 @@ Snapchat母公司Snap Inc法务长布瑞尔斯（Zachary Briers）说：「今�
 
 伊朗国营媒体20日曾报导马拉德郡（Malard County）发生爆炸，当时报导中未指明罹难者身分，也未指出是何人所为。伊朗媒体后来确认，其中一名罹难者是工程师沙拉比法拉尼（Reza Shahrabi-Farahni），并称他也是科学家。
 
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 美国新闻网站Axios曾报导，沙拉比法拉尼参与伊朗的化学武器计画，但德黑兰否认这项指控。
 
 伊朗长期指控以色列暗杀伊朗科学家，当中许多人参与伊朗遭严厉制裁的核子计画。2020年，核子物理学家法克里札德（Mohsen Fakhrizadeh）在德黑兰附近因车队遇袭身亡，德黑兰当时也将此归咎于以色列。
@@ -343,6 +373,8 @@ Snapchat母公司Snap Inc法务长布瑞尔斯（Zachary Briers）说：「今�
 （法新社棕榈滩30日电） 美国新闻网站Axios与「纽约时报」今天报导，美国总统川普正考虑对伊朗发动新一波军事攻击。就在数天前，川普才下令攻击古巴的一处军事设施。
 
 Axios与纽约时报（The New York Times）指出，川普（Donald Trump）今天在佛罗里达州住所海湖俱乐部（Mar-a-Lago），与国家安全团队召开伊朗问题会议。前一天，副总统范斯（JD Vance）率领美国官员，在俄亥俄州与以色列国家安全代表团会面。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 纽约时报报导，伊朗在荷莫兹海峡（Strait of Hormuz）发动攻击，德黑兰方面又迟未回应结束这场10个月冲突的谈判，美国政府官员近几周来愈来愈感到不满。
 
@@ -362,11 +394,13 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 *2026-12-31 01:05｜更新：2026-12-31 01:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92616915.jpg%3Fver%3D175f2cdf&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92616915.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哈瓦那30日电） 古巴首都哈瓦那（Havana）遭空袭后，华府施压要求结束共产政权统治。古巴总统狄亚士-卡奈（Miguel Diaz-Canel）今天态度强硬，矢言绝不向美国「帝国屈膝」。
 
 美国总统川普（Donald Trump）表示，美方28日轰炸哈瓦那一座海军造船厂后，他的政府正与这个加勒比海岛国的领导阶层谈判。川普声称，这座造船厂存放的无人机与鱼雷对美国构成国安威胁。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 川普坚称，古巴在这座造船厂生产「威力非常强大」的武器，并说：「有些采用新技术，我们正在调查技术来源，可能来自伊朗。」
 
@@ -384,11 +418,13 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 *2026-12-30 20:50｜更新：2026-12-30 21:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92616676.jpg%3Fver%3D46576906&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92616676.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社耶路撒冷30日电） 以色列媒体报导，艾森科特（Gadi Eisenkot）虽然已取代尼坦雅胡出任总理，却尚未能正式入住总理官邸，被迫暂时栖身饭店。
 
 尼坦雅胡（Benjamin Netanyahu）在卸下政府首长职务数周后，仍拒绝搬离这处国有官邸。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 身为以色列在任时间最长的总理，尼坦雅胡原本表示会在艾森科特就职满一个月的明年1月10日搬离。
 
@@ -408,11 +444,13 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 *2026-12-30 16:20｜更新：2026-12-30 16:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92615994.jpg%3Fver%3D493dd70e&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92615994.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社佛州西棕榈滩30日电） 美国总统川普今天表示，他相信俄罗斯总统普丁希望结束乌克兰战争。值此之际，乌克兰首都基辅一栋办公大楼发生爆炸，俄乌双方也互控对方发动新一波致命攻击。
 
 川普（Donald Trump）在自家社群平台「真实社群」（Truth Social）发文表示：「我有强烈的感觉，普丁（Vladimir Putin）总统希望结束战争，看见和平！」
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 自俄罗斯2022年2月全面入侵乌克兰以来，两国持续交战，这是欧洲自第2次世界大战以来最血腥的冲突。
 
@@ -438,11 +476,13 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 *2026-12-30 14:35｜更新：2026-12-30 15:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92615674.jpg%3Fver%3D52dd6828&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92615674.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哈瓦那30日电） 古巴总统狄亚士－卡奈今天表示，华府为合理化空袭哈瓦那所展示的照片中出现的无人机，从未对美国构成威胁。
 
 狄亚士－卡奈（Miguel Diaz-Canel）接受广播专访时指出：「那些无人机中有许多是商用机型…就重量、特性、尺寸与航程而言，从未构成威胁。」
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 狄亚士－卡奈称本月28日黎明前发生的袭击「根本荒谬」，并表示部分遇袭设施其实是生产厨房家电与其他家庭用品的组装厂。
 
@@ -460,11 +500,13 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 *2026-12-30 14:35｜更新：2026-12-30 15:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92615688.jpg%3Fver%3Dbe9185ee&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92615688.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社莫斯科30日电） 俄罗斯国防部宣布，与乌克兰今天再各交换350名战俘。这是美国斡旋下俄乌最大规模换俘行动的最新一轮；本月稍早，两国已交换共计约2000名战俘。
 
 俄罗斯国防部在官方支持的社群平台Max上指出，350名俄罗斯军人已从乌克兰控制区返回，「作为交换，我方移交了350名乌克兰武装部队战俘」。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 此外，另有2004名俄乌战俘已于本月中旬完成交换。
 
@@ -476,11 +518,13 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 *2026-12-30 13:20｜更新：2026-12-30 13:41｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92615286.jpg%3Fver%3D55da49eb&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92615286.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伦敦30日电） 英国外交大臣米勒班今天发布声明，表示对苏丹准军事组织「快速支援部队」（Rapid Support Forces, RSF）发动的攻击深感关切，并支持苏丹军方所称这波攻势是从衣索比亚境内发起的说法。
 
 米勒班（Ed Miliband）在社群平台X发文指出：「我对RSF目前从衣索比亚境内攻入苏丹加达里夫州（Gedaref）的攻势深感担忧。」
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 他补充：「尽管（衣索比亚）总理阿迈德（Abiy Ahmed）曾承诺，不会让任何针对苏丹的攻击从衣索比亚境内发起，这样的攻击仍然发生。」
 
@@ -496,11 +540,13 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 *2026-12-30 12:35｜更新：2026-12-30 13:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92615050.jpg%3Fver%3Df237edf4&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92615050.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅30日电） 乌克兰总统泽伦斯基（Volodymyr Zelenskyy）今天表示，新年停火生效前数小时，俄军向乌克兰发射逾50枚飞弹及出动约350架无人机，猛烈攻击乌克兰关键基础设施。
 
 泽伦斯基在社群媒体发文表示：「俄军动用15枚弹道飞弹，其中包括一枚匕首（Kinzhal）空射弹道飞弹，以及多达40枚巡弋飞弹，并出动约350架攻击无人机，这些无人机大多由喷射引擎提供动力。」
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 泽伦斯基指出，「俄军这波攻击的主要目标是能源、供暖与供水基础设施」。
 
@@ -510,11 +556,13 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 *2026-12-30 12:35｜更新：2026-12-30 13:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92615064.jpg%3Fver%3Dcc111b02&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92615064.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅30日电） 乌克兰地方当局今天表示，俄罗斯袭击乌克兰能源系统，导致中部城市克利福洛（Kryvyi Rig）全面停电，数百名矿工受困地底，当局已展开救援行动。
 
 克利福洛是泽伦斯基的家乡，位于乌克兰中部第聂伯罗彼得罗夫斯克州（Dnipropetrovsk），距离前线约60公里，经常成为俄军无人机与飞弹的攻击目标。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 克利福洛军事行政首长维库尔（Oleksandr Vilkul）在通讯软体Telegram表示：「敌军袭击乌克兰能源系统，导致全市陷入全面停电。所有系统正尽可能切换至备用电源。」
 
@@ -534,6 +582,8 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 土耳其当局长期以来一直寻求脱手这套俄制飞弹防御系统。安卡拉当局2017年采购该系统激怒华府，美方随即将土耳其逐出F-35计画，并祭出严厉制裁作为报复。
 
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 土耳其国防部透过声明指出：「S-400长程防空与飞弹防御系统已撤出我国，国防部长也已就此事致函美国防长。」
 
 华府当时强烈反弹，是因为担心若将S-400整合进土耳其防空系统，可能导致F-35机密资料外泄给俄罗斯。
@@ -551,6 +601,8 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 （法新社梵蒂冈30日电） 罗马天主教教宗良十四世（Pope Leo XIV）今天呼吁美国与古巴进行「真诚且具建设性对话」，并谴责「一切形式的暴力」，并表示应尊重「国家主权」。
 
 教宗在每周公开接见活动中表示：「古巴人民的福祉必须成为每一项考量的核心，并引导每一项决定。」
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 美国28日对古巴发动空袭，引发国际谴责。美国与古巴的主教呼吁双方展开对话。
 
@@ -574,6 +626,8 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 这栋位于列佛库森（Leverkusen）的建筑于本月28日凌晨约3时30分发生爆炸后倒塌。
 
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 消防官员表示，尽管目前所有失踪者都已确认下落，但仍会继续在瓦砾堆中搜寻是否还有其他可能受困的罹难者。
 
 邻近城市科隆（Cologne）的警方昨天已对该大楼一名56岁住户展开调查；他在倒塌事故中受重伤住院，至今仍无法接受讯问。
@@ -589,6 +643,8 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 （法新社东京30日电） 日本动物咖啡厅近年来蔚为风潮，但是卫生、动物遭不当对待、走私等疑虑出现，日本政府决定着手稽查。
 
 动物咖啡厅最初主要提供顾客与猫、狗互动的空间，后来动物种类扩大到更多外来物种。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 近年来这类咖啡厅的数量不断攀升，并吸引游客前往抚摸与喂食这些动物，然而日本政府并不知道这些店家的数量、饲养的物种，以及动物的环境，因此日本环境省计划在明年3月前搜集相关资料，再评估是否制订规范与后续措施。
 
@@ -648,7 +704,9 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 在这种旅游偏好转变中，提供直飞亚洲航线的航空公司成为了主要受益者，例如瑞士国际航空(SWISS)、雪绒花航空(Edelweiss)、泰国航空和新加坡航空。对于许多旅客而言，避免在迪拜、多哈或阿布扎比中转已成为一个关键考量因素；他们甚至愿意支付更高的票价，以便直飞目的地。据业内人士分析，仅靠降低票价已不足以重新吸引游客，当务之急仍是恢复人们对航空旅行安全性和可靠性的信心。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -661,6 +719,8 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 （法新社华盛顿29日电） 美国总统川普下令空袭古巴，国务卿卢比欧公开力挺，副总统范斯则未现身，这不仅反映两人在外交立场上的明显差异，也让共和党2028年总统大选接班之争提前升温。
 
 美军战机昨天空袭古巴首都哈瓦那一处军事设施和海军造船厂，川普在佛州海湖俱乐部（Mar-a-Lago）为这场军事行动辩护时，卢比欧（Marco Rubio）站在他身边，而范斯（JD Vance）人在俄亥俄州。在共和党内酝酿接班之争的背景下，这个画面格外耐人寻味。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 卢比欧和范斯目前都未宣布角逐2028年总统大选，卢比欧过去曾表示，不会与范斯竞争。
 
@@ -706,6 +766,8 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 国际强权今天警告美国，不应再对古巴发动进一步攻击，但美国总统川普政府坚称，美军空袭这个由共产党执政的岛国具有正当理由。
 
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 美国政府声称，古巴对美国构成军事威胁，但古巴否认这项说法。
 
 联合国安理会在纽约召开紧急会议，中国、俄罗斯率先谴责美军空袭古巴，呼吁停止军事活动并展开对话，两国也藉此批评华府对古巴实施经济封锁，将古巴人道危机日益恶化归咎于美国。
@@ -740,6 +802,8 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 「英国海事贸易行动办公室」（UKMTO）表示，这项通报来自经查证的消息来源，目前未发现对环境造成影响。
 
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 这座炼油厂属于沙乌地阿美石油公司（Saudi Aramco），位于红海（Red Sea）沿岸的吉赞（Jazan），每天可处理40万桶原油。
 
 叶门亲伊朗的青年运动（Houthis）宣称对沙国发动4起攻击，目标包括3处能源设施，以及艾卜哈国际机场（Abha International Airport）。
@@ -755,6 +819,8 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 （法新社基辅29日电） 俄罗斯今天在俄乌新年停火前夕以飞弹攻击乌克兰首都基辅，市中心传出多起爆炸声，时值乌克兰总统泽伦斯基持续警告俄军即将发动攻势之际。
 
 午夜时分，乌克兰空军警告弹道飞弹来袭，几分钟后防空警报大作，随即传出至少4起巨响。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 基辅市长克里契科（Vitali Klitschko）表示，第聂伯河（Dnipro River）东岸两处地点遭击中。
 
@@ -779,6 +845,8 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 （法新社卡萨布兰加29日电） 美国空袭古巴后，当地民众陷入不安与恐惧。面对停电、粮食短缺、物价飙涨等长期困境，许多人渴望国家改变，却又担心美国军事行动引发更大规模的政治动荡与战争，让原本艰难的生活雪上加霜。
 
 美军轰炸后的那一晚，李维罗（Amada Rivero）与家中另外4名成员，挤在哈瓦那（Havana）港口附近卡萨布兰卡（Casablanca）郊区一张床上过夜。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 她们住在一栋简陋的木造房屋，屋顶铺着锌板，不幸的是，住宅紧邻一处军事设施，而这处设施正是美军28日空袭的主要目标之一。
 
@@ -820,6 +888,8 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 47岁的卡图尔西（Mouez Kattoursi）原因贩毒罪名服刑12年，但他提出上诉期间保释声请后，巴黎法院错过法定裁定期限。这项疏失导致继续羁押他成为非法行为，法官别无选择，只能在本月稍早下令将他释放。
 
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 卡图尔西获释后接受司法监管并配戴电子脚镣，仅获准于上午8时至中午离开位于巴黎郊区的住处。
 
 但消息人士指出，他于12月23日及24日违反相关规定，接着在耶诞节当天未向警方报到，此后便不再接听电话，促使当局对他发布逮捕令。
@@ -837,6 +907,8 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 （法新社吉尔吉斯首都比许凯克29日电） 吉尔吉斯一处民宅日前被发现有22名代理孕母所生的婴儿，这起丑闻引发全国关注，国会今天着手推动一项旨在收紧代孕法规的法案。
 
 吉尔吉斯媒体流传的影片显示，这些婴儿年龄介于出生几天到5个月大之间，躺在保温箱内，每个保温箱上都标有编号。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 当局并未说明这栋位于首都比许凯克（Bishkek）的民宅屋主是谁，也未揭露发现这些婴儿的具体经过。
 
@@ -858,6 +930,8 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 
 川普在佛罗里达州海湖俱乐部（Mar-a-Lago）款待拉丁美洲领袖时表示，古巴裔的美国国务卿卢比欧（Marco Rubio）已与哈瓦那未具名人士进行了「极为顺利的谈判」。
 
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 川普未透露卢比欧的对话对象及美方提出的条件，但「纽约时报」（The New York Times）报导，卢比欧曾与古巴前领导人劳尔．卡斯楚（Raul Castro）的孙子劳尔．季勒摩．罗德里格斯．卡斯楚（Raul Guillermo Rodriguez Castro）对话。
 
 这场空袭引发联合国安理会内中国、俄罗斯，以及英国等部分美国盟友的批评。
@@ -875,6 +949,8 @@ Axios引述1名未具名美国官员说法指出：「总统正在权衡是否�
 （法新社首尔30日电） 根据北韩中央通信社（KCNA）今天报导，北韩领导人金正恩虽严词批评美国攻击古巴，称此举严重侵犯主权，但他同时也强调，自己与美国总统川普（Donald Trump）的私人关系依然「极佳」。
 
 北韩中央通信社指出，金正恩在昨天的演说中表示：「我们以最强烈的措辞，谴责美国对古巴发动军事攻击…这是最恶劣的主权侵犯行为。」
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 自1960年建立外交关系以来，古巴与北韩始终保持紧密往来，两国因共产主义渊源及长期反美立场而关系密切。
 

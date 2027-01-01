@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://voh.mnd.gov.tw/tw/News/ugC_News.aspx?CID=1</id>
   <title>漢聲廣播電臺 VOH（國防部）</title>
-  <updated>2026-12-31T00:00:00+00:00</updated>
+  <updated>2027-01-01T00:00:00+00:00</updated>
   <author>
     <name>漢聲廣播電臺 VOH（國防部）</name>
   </author>
@@ -30,6 +30,27 @@
     <category term="臺灣"/>
     <category term="經典回放"/>
     <published>2026-12-30T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://voh.mnd.gov.tw/tw/News/ugC_News_Detail.aspx?CID=1&ID=14950&P=1]]></id>
+    <title>今日中共機艦襲擾動態</title>
+    <updated>2027-01-01T00:00:00+00:00</updated>
+    <author>
+      <name>本網站由〔uGear 優吉兒網頁設計〕設計與製作</name>
+    </author>
+    <content type="html"><![CDATA[<p>中華民國115年12月31日(星期三)0600時至116年1月1日(星期四)0600時止。迄0600時止，偵獲共艦5艘，持續在臺海周邊活動。國軍運用任務機、艦岸及置飛彈系統嚴密佈控監控與應處。
+</p>]]></content>
+    <link href="https://voh.mnd.gov.tw/tw/News/ugC_News_Detail.aspx?CID=1&amp;ID=14950&amp;P=1"/>
+    <summary>中華民國115年12月31日(星期三)0600時至116年1月1日(星期四)0600時止。迄0600時止，偵獲共艦5艘，持續在臺海周邊活動。國軍運用任務機、艦岸及置飛彈系統嚴密佈控監控與應處。</summary>
+    <category term="漢聲廣播電臺"/>
+    <category term="漢聲"/>
+    <category term="電臺"/>
+    <category term="國防部新聞"/>
+    <category term="廣播"/>
+    <category term="臺灣國軍媒體"/>
+    <category term="臺灣"/>
+    <category term="經典回放"/>
+    <published>2027-01-01T00:00:00+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://voh.mnd.gov.tw/tw/News/ugC_News_Detail.aspx?CID=1&ID=14949&P=1]]></id>
@@ -819,27 +840,6 @@
 </p>]]></content>
     <link href="https://voh.mnd.gov.tw/tw/News/ugC_News_Detail.aspx?CID=1&amp;ID=14908&amp;P=1"/>
     <summary>（記者 黃萱/綜合報導）為及早發現直升機結構部件潛在缺陷，陸軍航空基地勤務廠系統翻修工場日前執行Ｏ型機主旋翼轂非破壞性檢查，官兵運用螢光滲透劑、顯影劑及螢光磁粉，篩查表面有無裂隙，以作為後續判定部件狀況之依據。場長杜中校表示，直升機的升力與飛行操控仰賴主旋翼、尾旋翼及傳動系統穩定運作，因此，非破壞性檢測是航空維保不可或缺的一環，官兵須依技令落實定期檢查、仔細判讀檢測結果，在缺陷擴大前及早發現並處置，以確保裝備妥善與飛航安全。（供稿/陸軍航空基地勤務廠系統翻修工場）</summary>
-    <category term="漢聲廣播電臺"/>
-    <category term="漢聲"/>
-    <category term="電臺"/>
-    <category term="國防部新聞"/>
-    <category term="廣播"/>
-    <category term="臺灣國軍媒體"/>
-    <category term="臺灣"/>
-    <category term="經典回放"/>
-    <published>2026-12-23T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://voh.mnd.gov.tw/tw/News/ugC_News_Detail.aspx?CID=1&ID=14907&P=1]]></id>
-    <title>陸軍高雄市後備旅反偵視（聽）檢查 強化營區安全</title>
-    <updated>2026-12-23T00:00:00+00:00</updated>
-    <author>
-      <name>本網站由〔uGear 優吉兒網頁設計〕設計與製作</name>
-    </author>
-    <content type="html"><![CDATA[<p>（記者 黃萱/綜合報導）為強化營區安全防護，落實保密防諜工作，陸軍高雄市後備旅22日協請國防部軍事安全總隊高雄工作組，針對營區內機敏處所實施「反偵視（聽）檢查」，防範機敏資訊外洩。旅長李上校表示，營區安全是維繫部隊戰力的重要基礎。隨著科技發展日新月異，攝錄影及竊聽設備日趨多樣，且隱蔽性高、不易察覺，對營區安全構成潛在威脅；唯有主動實施安全檢查，及早發掘風險、消弭危安因素，方能構築安全無虞的營區環境，確保部隊戰力完整。（供稿/陸軍高雄市後備旅）
-</p>]]></content>
-    <link href="https://voh.mnd.gov.tw/tw/News/ugC_News_Detail.aspx?CID=1&amp;ID=14907&amp;P=1"/>
-    <summary>（記者 黃萱/綜合報導）為強化營區安全防護，落實保密防諜工作，陸軍高雄市後備旅22日協請國防部軍事安全總隊高雄工作組，針對營區內機敏處所實施「反偵視（聽）檢查」，防範機敏資訊外洩。旅長李上校表示，營區安全是維繫部隊戰力的重要基礎。隨著科技發展日新月異，攝錄影及竊聽設備日趨多樣，且隱蔽性高、不易察覺，對營區安全構成潛在威脅；唯有主動實施安全檢查，及早發掘風險、消弭危安因素，方能構築安全無虞的營區環境，確保部隊戰力完整。（供稿/陸軍高雄市後備旅）</summary>
     <category term="漢聲廣播電臺"/>
     <category term="漢聲"/>
     <category term="電臺"/>
