@@ -17,7 +17,7 @@ from urllib.parse import parse_qs, quote, unquote, urljoin, urlparse
 _ATTR_RE = re.compile(r"src=[\"']([^\"']*)[\"']")
 _TAG_RE = re.compile(r"<[^>]+>")
 _TAGLIKE_RE = re.compile(r"</?[A-Za-z][A-Za-z0-9]*(?:\s[^<>]*)?>")
-_BLOCK_RE = re.compile(r"<p\b[^>]*>.*?</p\s*>|<h[1-6]\b[^>]*>.*?</h[1-6]\s*>|<img\b[^>]*/?>", re.S)
+_BLOCK_RE = re.compile(r"<p\b[^>]*>.*?</p\s*>|<h[1-6]\b[^>]*>.*?</h[1-6]\s*>|<pre\b[^>]*>.*?</pre\s*>|<img\b[^>]*/?>", re.S)
 _WSRV_HOSTS = ("wsrv.nl", "images.weserv.nl")
 _SRC_ATTR_RE = re.compile(r"(src\s*=\s*[\"'])([^\"']*)([\"'])", re.I)
 _DOUBLE_SCHEME_RE = re.compile(r"^https?://[^/\s\"']+?(https?://\S+)$")
@@ -26,6 +26,8 @@ _PORT_80_RE = re.compile(r"^https://([^/\s\"']+):80(/.*)$")
 _IDENT_RTHK_RE = re.compile(r"_(?:L|M|S)_(?=\d{10,}\.)", re.I)
 _IDENT_RTHK_END_RE = re.compile(r"_(?:L|M|S)(\.[a-z0-9]+)$", re.I)
 _IDENT_WP_SIZE_RE = re.compile(r"-\d{2,5}x\d{2,5}(\.[a-z]+)$", re.I)
+_MD_URL_RESIDUE_RE = re.compile(r"\]\(https?:/+[^)\s]*\)\s*$")
+_WSRV_QUERY_URL_RE = re.compile(r"([?&](?:url|u)=)([^&#]+)", re.I)
 
 
 def _is_wsrv(src):
@@ -35,12 +37,25 @@ def _is_wsrv(src):
 def repair_malformed_url(url):
     """修復來源 HTML 入面嘅畸形絕對 URL。
 
-    實測兩類：雙 scheme 黐連（``https://akp.gov.khhttps://cloud...``，來源站
-    自己啲 HTML 已經壞咗）、scheme 同 port 對調（``http://host:443/...``）。
+    實測三類：雙 scheme 黐連（``https://akp.gov.khhttps://cloud...``，來源站
+    自己啲 HTML 已經壞咗）、scheme 同 port 對調（``http://host:443/...``）、
+    Markdown 圖片殘留後綴（wsrv url= 內層 Flickr URL 尾黐 ``](https://...)``）。
     只喺 host 之後直黐第二個 scheme 先當畸形，正常 path 含 ``https://``
-    （如 wsrv.nl 嘅 url= 參數）唔會誤傷。
+    （如 wsrv.nl 嘅 url= 參數）唔會誤傷；wsrv url= 內層畸形都會一併修復。
     """
     u = (url or "").strip()
+    if _is_wsrv(u) and ("?" in u):
+        def _fix_wsrv_param(m):
+            raw = m.group(2)
+            dec = unquote(raw)
+            if not dec.startswith(("http://", "https://")):
+                return m.group(0)
+            fixed = repair_malformed_url(dec)
+            if fixed == dec:
+                return m.group(0)
+            return m.group(1) + quote(fixed, safe="")
+        u = _WSRV_QUERY_URL_RE.sub(_fix_wsrv_param, u)
+    u = _MD_URL_RESIDUE_RE.sub("", u).strip()
     for _ in range(2):
         m = _DOUBLE_SCHEME_RE.match(u)
         if m:
@@ -55,7 +70,7 @@ def repair_malformed_url(url):
             u = "http://" + m.group(1) + m.group(2)
             continue
         break
-    return u
+    return _MD_URL_RESIDUE_RE.sub("", u).strip()
 
 
 _LEGACY_PHOTON_RE = re.compile(r"^https?://i3\.wp\.com/([^/?#]+)(/[^?#]*)?(?:\?[^#]*)?(?:#.*)?$", re.I)

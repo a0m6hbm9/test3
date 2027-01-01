@@ -156,6 +156,7 @@ def _crossdup_texts(slug, articles):
     return frozenset(
         text for text, n in counts.items()
         if n >= threshold
+        and text != "本摘要由AI辅助生成，仅供参考"  # 8world AI 摘要標籤係刻意顯示，唔當樣板剔
     )
 
 
@@ -792,6 +793,11 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset(), all_tit
             out.append(line)
         else:
             stripped = line.strip()
+            if stripped == "---":
+                # 文章內獨立分隔線（對應 XML <hr/>，例如 8world AI 摘要與正文之間）保留；
+                # 文章與文章之間嘅分隔線喺 _clean_markdown 解析時已剝走、輸出時統一補返。
+                out.append("---")
+                continue
             if re.match(r"^標籤\s*[:：]", stripped):
                 # 我們生成嘅 MD 標籤 metadata 必須保留（global junk 有 ^標籤 規則，要先行捕獲）
                 _pending_tags = stripped
@@ -1032,11 +1038,22 @@ def _clean_markdown(slug, path):
     while i < len(lines) and _title_text(lines[i]) is None:
         header.append(lines[i])
         i += 1
+
+    def _drop_trailing_sep(ls):
+        while ls and not ls[-1].strip():
+            ls.pop()
+        if ls and ls[-1].strip() == "---":
+            ls.pop()
+            while ls and not ls[-1].strip():
+                ls.pop()
+        return ls
+
     articles = []
     cur = None
     for line in lines[i:]:
         if _title_text(line) is not None:
             if cur is not None:
+                cur["lines"] = _drop_trailing_sep(cur["lines"])
                 articles.append(cur)
             cur = {"head": [], "lines": [line]}
         elif cur is None:
@@ -1044,6 +1061,7 @@ def _clean_markdown(slug, path):
         else:
             cur["lines"].append(line)
     if cur is not None:
+        cur["lines"] = _drop_trailing_sep(cur["lines"])
         articles.append(cur)
     articles = _drop_bad_articles(articles)
     all_titles = [_title_text(a["lines"][0]) for a in articles if a["lines"]]
@@ -1052,6 +1070,7 @@ def _clean_markdown(slug, path):
     drop_tail_texts = tail_duplicate_texts_lines(slug, [a["lines"] for a in articles])
     out = list(header)
     _cleaned_dropped = 0
+    _kept_articles = []
     for art in articles:
         _cleaned_lines = _clean_article_lines(
             slug, [_fix_meta(l) for l in art["lines"]], drop_srcs, drop_texts,
@@ -1061,6 +1080,11 @@ def _clean_markdown(slug, path):
         if not _article_has_substance(_cleaned_lines):
             _cleaned_dropped += 1
             continue
+        _kept_articles.append(_cleaned_lines)
+    for _idx, _cleaned_lines in enumerate(_kept_articles):
+        if _idx:
+            # 文章分隔線（同 build_markdown 一致：tags 之後兩個空行、---、即刻下一標題）
+            out.extend(["", "---"])
         out.extend(_cleaned_lines)
     if _cleaned_dropped:
         print(f"  dropped {_cleaned_dropped} empty articles after clean")

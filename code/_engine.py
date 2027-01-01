@@ -25,7 +25,7 @@ from feedgen.feed import FeedGenerator
 
 from feed_clean import (absolutize_url, atom_cdata_normalize, atomic_write_text, clean_article_html,
                         clean_text_line, clean_title, dedup_items, dedupe_by_link, dedupe_by_title_date,
-                        filter_substance, img_identity, md_url_encode, og_text, parse_date,
+                        filter_substance, img_identity, md_url_encode, norm_title_key, og_text, parse_date,
                         plaintext_html, plaintext_md_text, plaintext_text, unescape_text_deep,
                         _dedupe_alt_and_captions as _dedupe_alt)
 from rss_imageopt import (favicon_url, normalize_original_url, optimize_image_quality,
@@ -1352,13 +1352,14 @@ def _expand_html_blocks(html_text):
     return "\n".join(l.rstrip() for l in lines)
 
 
-def _xml_img_captions(body):
+def _xml_img_captions(body, title=""):
     # Atom content 入面嘅圖有 alt 嗰陣加可見圖說行（同 MD build_markdown 同一跨平台 HTML 寫法）；
     # 淨喺 build_feed 序列化嗰刻做，content_html 本身唔變（MD 唔會出兩次圖說、entry hash 唔變）
     if not body or "<img" not in body:
         return body
     soup = BeautifulSoup(body, "lxml")
     seen_alts = set()
+    title_key = norm_title_key(title)
     existing_texts = {" ".join(p.get_text(" ", strip=True).split()) for p in soup.find_all("p")}
     for img in list(soup.find_all("img")):
         src = (img.get("src") or "").strip()
@@ -1378,6 +1379,10 @@ def _xml_img_captions(body):
             node.wrap(div)
             host = div
         alt = " ".join((img.get("alt") or "").split())
+        # 圖說等於文章標題：重複標題唔顯示，連 alt 一齊剔走
+        if title_key and norm_title_key(alt) == title_key:
+            img.attrs.pop("alt", None)
+            continue
         if alt and '"' in alt and "'" in alt:
             # 同時含單雙引號嘅屬性值冇辦法完全唔轉義，改為純圖說（rthken 實證）；
             # feed_clean 已經喺清理階段做過，呢度係防禦式補漏
@@ -1462,7 +1467,7 @@ def build_feed(ctx, items, hd=False):
         # 係正文一部分保留喺文末，授權資料只留喺 feed 級 description 同 README 索引
         # plaintext 化：內容入面嘅 &quot; &#x27; &amp;（尤其圖片 URL query）還原做原文，
         # 只留 HTML 合法性必需嘅轉義（用戶 2026-12-16 要求）
-        fe.content(_expand_html_blocks(plaintext_html(_xml_img_captions(body))), type="html")
+        fe.content(_expand_html_blocks(plaintext_html(_xml_img_captions(body, it["title"]))), type="html")
         if it["summary"]:
             fe.summary(_dedupe_alt(it["summary"]))
     return fg
@@ -1501,50 +1506,104 @@ def build_markdown(ctx, items, hd=False):
         if body:
             soup = BeautifulSoup(body, "lxml")
             _seen_caption_alts = set()
+            _title_key = norm_title_key(it["title"])
             _body_para_texts = {" ".join(el.get_text(" ", strip=True).split()) for el in soup.find_all("p")}
+            _special_container_names = ("p", "h1", "h2", "h3", "h4", "h5", "h6", "pre")
+
+            def _emit_img(el):
+                img_src = (el.get("src") or el.get("data-src") or "").strip()
+                if img_src.startswith("//"):
+                    img_src = "https:" + img_src
+                if not img_src.startswith("http"):
+                    return
+                alt_txt = " ".join(re.sub(r"[\[\]]", "", (el.get("alt") or "").strip()).split())
+                # 圖說等於文章標題：重複標題唔顯示，連 alt 一齊剔走
+                if alt_txt and _title_key and norm_title_key(alt_txt) == _title_key:
+                    alt_txt = ""
+                lines.append("")
+                if alt_txt:
+                    _will_emit_caption = alt_txt not in _seen_caption_alts and alt_txt not in _body_para_texts
+                    if _will_emit_caption:
+                        # 可見 <em> 圖說會顯示 alt 內容，img 上不再重複 alt（避免 alt 文字
+                        # 印兩次：圖片 alt 屬性 + 可見圖說 <em> 內容逐字相同）；只保留可見圖說。
+                        _seen_caption_alts.add(alt_txt)
+                        _img_html = ('<div align="center"><img src="' + md_url_encode(img_src)
+                                     + '"></div>')
+                        _img_html += '<p align="center"><em>' + html_mod.escape(alt_txt) + "</em></p>"
+                    else:
+                        # 不印可見圖說（內容已在正文出現或重複）：保留 alt 屬性供破圖／無障礙用
+                        if '"' in alt_txt and "'" in alt_txt:
+                            # 屬性值冇合法裸引號寫法，焗住 &quot;：改為純圖說，唔出 alt
+                            _img_html = ('<div align="center"><img src="' + md_url_encode(img_src)
+                                         + '"></div>')
+                        else:
+                            _img_html = ('<div align="center"><img src="' + md_url_encode(img_src)
+                                         + '" alt="' + _escape_alt_attr(alt_txt) + '"></div>')
+                    lines.append(plaintext_html(_img_html))
+                else:
+                    # 冇 alt 就唔好加字：用同一跨平台 HTML 置中出圖（唔加 alt 屬性、
+                    # 唔加圖說），唔好 invent「圖片」呢類假替代文字（I2，2026-12-14）
+                    lines.append(plaintext_html('<div align="center"><img src="' + md_url_encode(img_src) + '"></div>'))
+
+            def _emit_text(text):
+                text = clean_text_line(text)
+                if not text or is_junk_text(text):
+                    return
+                if _title_key and norm_title_key(text) == _title_key:
+                    return
+                if text.startswith("#"):
+                    text = "\\" + text  # 正文行開頭 # 要跳脫，唔好變假標題（TITV 相關行實例）
+                lines.append("")
+                lines.append(text)
+
             emitted = 0
-            for el in soup.find_all(["p", "img", "hr"]):
-                emitted += 1
-                if getattr(el, "name", "") == "hr":
+            for el in soup.find_all(["p", "img", "hr", "h1", "h2", "h3", "h4", "h5", "h6", "pre"]):
+                name = getattr(el, "name", "")
+                if name == "img":
+                    # 段落內圖片由段落一次過按 doc order 輸出，唔好重複處理
+                    if el.find_parent(list(_special_container_names)) is not None:
+                        continue
+                    emitted += 1
+                    _emit_img(el)
+                    continue
+                if name == "hr":
+                    emitted += 1
                     lines.append("")
                     lines.append("---")
-                elif getattr(el, "name", "") == "img":
-                    img_src = (el.get("src") or el.get("data-src") or "").strip()
-                    if img_src.startswith("//"):
-                        img_src = "https:" + img_src
-                    if img_src.startswith("http"):
-                        alt_txt = " ".join(re.sub(r"[\[\]]", "", (el.get("alt") or "").strip()).split())
-                        lines.append("")
-                        if alt_txt:
-                            _will_emit_caption = alt_txt not in _seen_caption_alts and alt_txt not in _body_para_texts
-                            if _will_emit_caption:
-                                # 可見 <em> 圖說會顯示 alt 內容，img 上不再重複 alt（避免 alt 文字
-                                # 印兩次：圖片 alt 屬性 + 可見圖說 <em> 內容逐字相同）；只保留可見圖說。
-                                _seen_caption_alts.add(alt_txt)
-                                _img_html = ('<div align="center"><img src="' + md_url_encode(img_src)
-                                             + '"></div>')
-                                _img_html += '<p align="center"><em>' + html_mod.escape(alt_txt) + "</em></p>"
-                            else:
-                                # 不印可見圖說（內容已在正文出現或重複）：保留 alt 屬性供破圖／無障礙用
-                                if '"' in alt_txt and "'" in alt_txt:
-                                    # 屬性值冇合法裸引號寫法，焗住 &quot;：改為純圖說，唔出 alt
-                                    _img_html = ('<div align="center"><img src="' + md_url_encode(img_src)
-                                                 + '"></div>')
-                                else:
-                                    _img_html = ('<div align="center"><img src="' + md_url_encode(img_src)
-                                                 + '" alt="' + _escape_alt_attr(alt_txt) + '"></div>')
-                            lines.append(plaintext_html(_img_html))
-                        else:
-                            # 冇 alt 就唔好加字：用同一跨平台 HTML 置中出圖（唔加 alt 屬性、
-                            # 唔加圖說），唔好 invent「圖片」呢類假替代文字（I2，2026-12-14）
-                            lines.append(plaintext_html('<div align="center"><img src="' + md_url_encode(img_src) + '"></div>'))
-                else:
+                    continue
+                if name in ("h1", "h2", "h3", "h4", "h5", "h6", "pre"):
+                    emitted += 1
                     text = clean_text_line(el.get_text(" ", strip=True))
-                    if text and not is_junk_text(text):
-                        if text.startswith("#"):
-                            text = "\\" + text  # 正文行開頭 # 要跳脫，唔好變假標題（TITV 相關行實例）
+                    if not text or (_title_key and norm_title_key(text) == _title_key):
+                        continue
+                    raw = re.sub(r"\s*\n\s*", " ", str(el)).strip()
+                    lines.append("")
+                    lines.append(plaintext_html(raw))
+                    continue
+                # <p>：有圖嘅混合段落按 XML token 次序輸出 img → caption → 其餘文字
+                emitted += 1
+                imgs = el.find_all("img")
+                if imgs:
+                    for im in imgs:
+                        _emit_img(im)
+                    for em in el.find_all("em"):
+                        cap = clean_text_line(em.get_text(" ", strip=True))
+                        if not cap or is_junk_text(cap):
+                            continue
+                        if _title_key and norm_title_key(cap) == _title_key:
+                            continue
+                        if cap in _seen_caption_alts:
+                            continue
+                        _seen_caption_alts.add(cap)
                         lines.append("")
-                        lines.append(text)
+                        lines.append(plaintext_html(
+                            '<p align="center"><em>' + html_mod.escape(cap, quote=False) + "</em></p>"))
+                    rest_soup = BeautifulSoup(str(el), "lxml")
+                    for kill in rest_soup.find_all(["img", "em"]):
+                        kill.decompose()
+                    _emit_text(rest_soup.get_text(" ", strip=True))
+                else:
+                    _emit_text(el.get_text(" ", strip=True))
             if not emitted:
                 # 正文冇 <p>/<img>/<hr>（例如只有 <br/> 分行嘅裸文字）→ 直接出文字行，唔好丟失
                 bare = clean_text_line(soup.get_text(" "))
