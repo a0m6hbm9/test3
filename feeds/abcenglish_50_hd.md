@@ -1,3 +1,23 @@
+### Mental health presentations hit record highs, but complex needs unmet
+
+*2027-01-01 18:00｜Sara Tomevska*
+
+Australians with anxiety and depression are getting record-high supports, but huge gap remains for complex mental illness.
+
+標籤：Mental Health、Federal Government、Government and Politics、Federal Parliament
+
+
+---
+### 'Like pulling teeth': The reality of buying furniture direct from China
+
+*2027-01-01 18:00｜Xiaoning Mo*
+
+It's cheap, customisable, and made thousands of kilometres away. Are there any drawbacks for Australians turning to China to furnish their homes?
+
+標籤：Consumer Protection、Retail Industry、Travel and Tourism、Small Businesses、Design、Lifestyle and Leisure
+
+
+---
 ### Taiwan urges peace as Xi pushes reunification in New Year address
 
 *2027-01-01 15:48*
@@ -223,23 +243,3 @@ For thousands of years, the traditional owners of south-east South Australia hav
 New Year's Eve revellers at Glenelg were left hanging at midnight after the fireworks failed to start on time.
 
 標籤：Police、Community and Cultural Events、New Year
-
-
----
-### Woman accused of defrauding 73yo man of $1.1m over six years
-
-*2027-01-01 03:00｜Lauren Pezet*
-
-Police allege the pair had known each other for nearly 35 years, and that the woman had offered to help the man with his bills.
-
-標籤：Courts、Scams and Fraud
-
-
----
-### Nazareth is Canberra's first baby of 2027
-
-*2027-01-01 02:35*
-
-Canberra's first baby of 2027 was born just after midnight and was named after the biblical city of Nazareth.
-
-標籤：New Year、Babies

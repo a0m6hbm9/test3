@@ -244,6 +244,26 @@ Sementara itu, Zulkifly berkata, dalam operasi itu, pihaknya telah melakukan pem
 
 
 ---
+### Wanita cedera kereta terbabas, terbalik di Sibu
+
+*2027-01-01 08:07｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FNOOOOO-WATERMARK-2027-01-01T155453.174.jpg&q=75"></div>
+
+SIBU, 1 Jan: Seorang wanita berusia 59 tahun cedera selepas kereta dipandunya terbabas ke kawasan semak sebelum terbalik di bahu Jalan Kuari, di sini, petang tadi.
+
+Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak dalam kenyataan memaklumkan tujuh anggota dari Balai Bomba dan Penyelamat (BBP) Sungai Merah digerakkan ke lokasi selepas menerima panggilan kecemasan pada jam 2.47 petang.
+
+“Pasukan bomba tiba di lokasi lapan minit kemudian dan mendapati sebuah kereta terbabas ke kawasan semak di bahu jalan dalam keadaan terbalik.
+
+“Pasukan operasi menjalankan penilaian awal sebelum mengeluarkan mangsa dari kenderaan,” menurut kenyataan itu.
+
+Mangsa ditemukan dalam keadaan separa sedar dengan kecederaan serta pendarahan di bahagian muka.
+
+Wanita itu diberikan bantuan awal bagi menstabilkan keadaannya sebelum diserahkan kepada pasukan ambulans Kementerian Kesihatan Malaysia (KKM) untuk rawatan lanjut.
+
+
+---
 ### Limbang, Lawas rekod jutaan ketibaan pengunjung
 
 *2027-01-01 03:05｜TVS*
@@ -267,26 +287,6 @@ Katanya, penganjuran pelbagai pesta di Bahagian Limbang tidak seharusnya diangga
 Beliau turut menegaskan usaha menarik lebih ramai pelancong ke Limbang dan Lawas perlu dipertingkatkan bagi merangsang pertumbuhan ekonomi setempat.
 
 “Pesta-pesta ini tidak membazir. Ia memberikan peluang dan pendapatan kepada peniaga-peniaga kecil kita. Kita akan meneruskan pesta ini pada 2027 di bawah jawatankuasa ini,” katanya.
-
-
----
-### Wanita cedera kereta terbabas, terbalik di Sibu
-
-*2027-01-01 08:07｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FNOOOOO-WATERMARK-2027-01-01T155453.174.jpg&q=75"></div>
-
-SIBU, 1 Jan: Seorang wanita berusia 59 tahun cedera selepas kereta dipandunya terbabas ke kawasan semak sebelum terbalik di bahu Jalan Kuari, di sini, petang tadi.
-
-Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak dalam kenyataan memaklumkan tujuh anggota dari Balai Bomba dan Penyelamat (BBP) Sungai Merah digerakkan ke lokasi selepas menerima panggilan kecemasan pada jam 2.47 petang.
-
-“Pasukan bomba tiba di lokasi lapan minit kemudian dan mendapati sebuah kereta terbabas ke kawasan semak di bahu jalan dalam keadaan terbalik.
-
-“Pasukan operasi menjalankan penilaian awal sebelum mengeluarkan mangsa dari kenderaan,” menurut kenyataan itu.
-
-Mangsa ditemukan dalam keadaan separa sedar dengan kecederaan serta pendarahan di bahagian muka.
-
-Wanita itu diberikan bantuan awal bagi menstabilkan keadaannya sebelum diserahkan kepada pasukan ambulans Kementerian Kesihatan Malaysia (KKM) untuk rawatan lanjut.
 
 
 ---

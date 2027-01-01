@@ -6,27 +6,19 @@ Regulator Ofgem's new price cap has now taken effect, pushing up the cost of dom
 
 
 ---
-### In pictures: World rings in new year with spectacular celebrations
+### Inside the Havana shipyard targeted by US strikes
 
-*2027-01-01 11:47*
+*2027-01-01 17:12*
 
-People around the world ushered in 2027 with a riot of colour - see some of the best pictures.
+BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.
 
 
 ---
 ### Kashmir villagers tell BBC they dug for avalanche survivors for days
 
-*2027-01-01 13:10*
+*2027-01-01 17:37*
 
 Local people were left to search for survivors on their own as mobile networks were down and roads blocked.
-
-
----
-### Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country
-
-*2027-01-01 10:41*
-
-President Trump says he expects the Castro family "would be leaving" Cuba and "all options" remain on the table.
 
 
 ---
@@ -46,11 +38,11 @@ As Crans-Montana remembers the 41 people killed, those left with life-changing i
 
 
 ---
-### Teen dies after car carrying seven people crashes
+### In pictures: World rings in new year with spectacular celebrations
 
-*2027-01-01 12:26*
+*2027-01-01 11:47*
 
-Police make five arrests in connection with the crash in the early hours of New Year's Day.
+People around the world ushered in 2027 with a riot of colour - see some of the best pictures.
 
 
 ---
@@ -62,11 +54,11 @@ There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot to
 
 
 ---
-### Poker player, pilot and part-time wrestler among new Traitors contestants
+### Teen dies after car carrying seven people crashes
 
-*2027-01-01 02:07*
+*2027-01-01 12:26*
 
-The 23 contestants also include a political assistant, an A&E nurse, a bus driver, a farmer and a primary school teacher.
+Police make five arrests in connection with the crash in the early hours of New Year's Day.
 
 
 ---
@@ -75,6 +67,14 @@ The 23 contestants also include a political assistant, an A&E nurse, a bus drive
 *2027-01-01 00:03*
 
 Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.
+
+
+---
+### Man arrested over attempted rape of girl, 14
+
+*2027-01-01 15:33*
+
+A man in his 30s is being questioned by detectives over the incident in the early hours in Stockport.
 
 
 ---
@@ -94,11 +94,11 @@ The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on th
 
 
 ---
-### Why your hangover might feel especially bad - and food swaps to try today
+### New consumer rules make it easier to cancel subscriptions
 
-*2027-01-01 01:43*
+*2027-01-01 08:59*
 
-Dr Andrew Scholey of the Alcohol Hangover Research Group advises what to eat after a heavy night.
+Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.
 
 
 ---
@@ -107,14 +107,6 @@ Dr Andrew Scholey of the Alcohol Hangover Research Group advises what to eat aft
 *2026-12-31 17:03*
 
 How much attention did you pay to what happened in the world over the past seven days?
-
-
----
-### Energy bills are soaring - here are four things you can do
-
-*2027-01-01 09:15*
-
-Household energy bills are about to increase but there are ways to keep a lid on your expenditure.
 
 
 ---
@@ -134,11 +126,19 @@ The cost of entering marathons is going up. BBC Sport looks into whether those w
 
 
 ---
-### All you need to know about cancelling subscriptions as new rules come into force
+### Truck explosion in New York City injures at least three
 
-*2027-01-01 08:59*
+*2027-01-01 17:52*
 
-Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.
+The blast happened in the East Village nighbourhood at midday and could be heard blocks away.
+
+
+---
+### Poker player, pilot and part-time wrestler among new Traitors contestants
+
+*2027-01-01 02:07*
+
+The 23 contestants also include a political assistant, an A&E nurse, a bus driver, a farmer and a primary school teacher.
 
 
 ---
@@ -150,11 +150,11 @@ The US star has also shared the tracklists on what will be her first studio albu
 
 
 ---
-### Man arrested over attempted rape of girl, 14
+### Brazilian footballer dies after suffering head injury in training
 
-*2027-01-01 15:33*
+*2027-01-01 17:25*
 
-A man in his 30s is being questioned by detectives over the incident in the early hours in Stockport.
+Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.
 
 
 ---
@@ -174,27 +174,11 @@ Marching bands, samba dancers and the Teletubbies parade through central London 
 
 
 ---
-### Stop young people being 'left behind', archbishop says in new year speech
-
-*2027-01-01 12:40*
-
-Archbishop of Canterbury Dame Sarah Mullally used her new year message to highlight problems facing young people, including loneliness and unemployment.
-
-
----
 ### 'Christmas ruined' after woman's car locked in car park
 
 *2027-01-01 07:26*
 
 A woman was unable to visit her mother on Christmas Day after her car was trapped in a car park.
-
-
----
-### Lee Rigby killer accused of prison officer attack
-
-*2027-01-01 09:57*
-
-Michael Adebolajo appears in court charged with attacking an officer at HMP Full Sutton, near York.
 
 
 ---
@@ -262,24 +246,8 @@ Ross Smith produces a superb display to beat Gary Anderson and make his first Wo
 
 
 ---
-### Cheltenham's New Year's Day meet abandoned after rain and snow
-
-*2027-01-01 14:19*
-
-Cheltenham's 46,000 sold-out meeting on New Year's Day has been abandoned because of waterlogging.
-
-
----
 ### Patterson-White can handle decider - Atkinson
 
 *2027-01-01 12:36*
 
 Liam Patterson-White can handle the prospect of making his Test debut in England’s series decider against South Africa, says Gus Atkinson.
-
-
----
-### We discussed following legends - Maresca on Moyes chat
-
-*2027-01-01 12:50*
-
-Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is "very difficult to do better" than predecessor Pep Guardiola.

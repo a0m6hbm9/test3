@@ -48,7 +48,7 @@
 
 2027/01/01 21:20 / 綜合報導 / 美國
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202701%2F202701013118319.jpg&q=75"></div><p align="center"><em>川普不回應台灣議題提問 僅重提與中關係良好</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202701/202701013118319.jpg"></div><p align="center"><em>川普不回應台灣議題提問 僅重提與中關係良好</em></p>
 
 美國總統川普和第一夫人梅蘭妮亞週四(12月31日)在佛州海湖莊園舉行跨年派對，而在進入會場前就被媒體提問，是否認為台灣屬於中國時，他沒有正面回應，僅重申自己與中國國家主席習近平關係良好。
 
@@ -196,7 +196,7 @@
 
 2026/12/30 15:46 / 林彥廷 綜合報導 / 高雄市
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fd3%2Fcc%2F63%2F0f%2Fd3cc630fc6154ba4ad2564dde0905e1b.webp&q=75"></div><p align="center"><em>圖 / 高雄市政府農業局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fd3%2Fcc%2F63%2F0f%2Fd3cc630fc6154ba4ad2564dde0905e1b.webp&q=75"></div><p align="center"><em>圖 / 高雄市政府農業局</em></p>
 
 高雄市政府農業局輔導內門區農會將於116年2月7日農曆大年初二，在內門南海紫竹寺舉辦「初二歡喜回娘家，喜氣洋洋呷辦桌」活動，預計席開300桌，每桌定價8,200元，邀請民眾攜家帶眷來內門，享受總舖師精心烹調的辦桌佳餚，感受熱鬧的新春團圓氣氛。 圖 / 高雄市政府農業局
 
