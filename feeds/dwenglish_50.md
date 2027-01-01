@@ -1,3 +1,43 @@
+### Trump revives anti-communist Cold War law to
+
+*2027-01-01 06:10*
+
+US President Trump's revival of a rarely used anti-communist law has raised concerns over potential curbs on US political dissent. What critics called an attack on free speech, he said is a national security issue.
+
+標籤：News
+
+
+---
+### Turkey: LGBTQ+ community under pressure expects worse in 2027
+
+*2027-01-01 06:00*
+
+This year has been tough for Turkey's LGBTQ+ people. Activists fear the situation will deteriorate in 2027, but they are braced for resistance.
+
+標籤：World
+
+
+---
+### Germany's foreign policy bets on Ukraine and new alliances
+
+*2027-01-01 05:35*
+
+Despite a few glimmers of hope, the German government continues to face major foreign policy challenges. Meanwhile, Germans are growing weary of war and crises.
+
+標籤：Germany
+
+
+---
+### India news: Race to find 34 people missing under snow in Kashmir
+
+*2027-01-01 05:22*
+
+A massive avalanche struck Gund Gul Sheikh village in Kashmir's Gurez valley, with as many as 65 people feared killed. Rescue efforts are being hampered by heavy snowfall and poor visibility.
+
+標籤：News
+
+
+---
 ### Pakistan: Dozens killed as Baloch rebels target army post
 
 *2026-12-31 21:01*
@@ -168,16 +208,6 @@ It's worth reducing sugar intake during pregnancy and feeding your infant only s
 
 
 ---
-### California storm forces historic Rose Parade postponement
-
-*2026-12-31 06:20*
-
-A powerful storm bringing heavy rain, strong winds and flood risks has forced organisers to postpone the iconic New Year's Day parade for the first time in its history.
-
-標籤：News
-
-
----
 ### Germany 2027: A fateful year for Chancellor Merz?
 
 *2026-12-31 05:52*
@@ -235,16 +265,6 @@ Miray-Selin Kutlu is one of only a few women who referee men's football matches 
 January 1 marks 20 years since Bulgaria and Romania joined the European Union, only 17 years after abandoning communism. How have the neighbors fared over the past two decades, and what has EU membership brought?
 
 標籤：World
-
-
----
-### Man charged with murder over Leverkusen building collapse
-
-*2026-12-30 07:18*
-
-Eight people were killed when an apartment building in Leverkusen, north of Cologne, collapsed this week. One of the tenants now faces multiple charges of murder and attempted murder.
-
-標籤：News
 
 
 ---
@@ -475,23 +495,3 @@ Christians in Berlin celebrate the birth of Jesus at Christmas in three dozen la
 Once victorious in Europe, 1. FC Magdeburg are dreaming of a first-ever Bundesliga promotion. Off the pitch, fans are protesting AfD austerity cuts, which threaten the club's fan project and local social work.
 
 標籤：Sports
-
-
----
-### How AI is raising cybersecurity risks for digital banking
-
-*2026-12-22 09:04*
-
-Rapid advances in artificial intelligence are exposing vulnerabilities in online banking and cryptocurrencies, raising concerns about the security of financial systems and encryption methods.
-
-標籤：Business
-
-
----
-### Germany news: Merz rejects joint working group on AfD ban
-
-*2026-12-22 08:12*
-
-Chancellor Merz has ruled out federal involvement in a working group to examine a possible ban of the far-right AfD. Police have arrested 27 people near a notorious Berlin squat. DW has more.
-
-標籤：News

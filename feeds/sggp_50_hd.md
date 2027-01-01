@@ -300,45 +300,65 @@
 
 值2027年元旦及农历新年即将来临之际，为弘扬仁爱精神，关怀生活困难的年长画家，胡志明市美术协会于2026年12月31日晚在该会会址（春和坊巴斯德街218A号）举行第22届“仁爱”慈善画展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_31%2F1000075647-7742.jpg&q=75"></div><p align="center"><em>仁爱慈善画展开幕。图：心雨</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_31%2F1000075647-7742.jpg&q=75"></div><p align="center"><em>仁爱慈善画展开幕。图：心雨</em></p>
 
 这是市美术协会每年迎春期间定期举办的慈善活动，旨在动员会员发挥仁爱之心及团结互助精神，通过义卖画作筹集善款，作为关怀家境贫困及患病年长画家的基金，让他们感受到社会的关爱与温暖，共度一个欢乐、温馨的春节。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_31%2F1000075648-1484.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_31%2F1000075648-1484.jpg&q=75"></div>
 
 仁爱慈善画展开幕。图心雨
 
 本届画展共有139名画家参与，展出210幅作品。其中，华人画家踊跃参展，包括人民艺人张路、90多岁高龄的华人画家金陆，以及华人女画家何丽华、冯锦萍，陈嘉惠，还有年轻华人画家罗汉荣、张家俊等，充分体现华人画家积极参与社区公益活动、发挥仁爱精神的热忱。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_31%2F1000075641-551.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_31%2F1000075641-551.jpg&q=75"></div>
 
 人民艺人张路《北部乡情》画作。图：心雨
 
 市华人美术俱乐部副主任冯锦萍表示，“仁爱”慈善画展是一项非常有意义的活动，每年华人画家都积极响应，踊跃捐画参展。通过义卖画作筹得的款项，将用于帮助家境困难及患病的年长画家，让他们感受到社会的关怀，充分发挥团结互助、守望相助的精神。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_31%2F1000075640-7549.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_31%2F1000075640-7549.jpg&q=75"></div>
 
 年轻华人画家张家俊《金欧水乡》画作。图：心雨
 
 画展将持续开放至2027年1月6日，欢迎广大市民及艺术爱好者前往参观，支持慈善活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_31%2F1000075649-9312.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_31%2F1000075649-9312.jpg&q=75"></div>
 
 陆金的《静听泉声》画作。图：心雨
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_31%2F1000075642-8469.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_31%2F1000075642-8469.jpg&q=75"></div>
 
 冯锦萍《知秋》画作。图：心雨
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_31%2F1000075643-9736.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_31%2F1000075643-9736.jpg&q=75"></div>
 
 何丽华《高原早春》画作。图：心雨
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_31%2F1000075644-729.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_31%2F1000075644-729.jpg&q=75"></div>
 
 罗汉荣《富旺春》画作。图：心雨
 
 標籤：胡志明市美术协会、仁爱慈善画展、华人画家、市华人美术俱乐部、人民艺人张路、张家俊、冯锦萍、陆金、关怀年长画家、团结互助
+
+
+---
+### 第16团传统联络处弘扬战友情谊
+
+*2027-01-01 13:41｜阮新*
+
+值第16团成立81周年（1946.1.1—2027.1.1）纪念之际，该团传统联络处举行聚会，重温单位传统，并向荣军、病兵、贫困家庭赠送礼物。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fban-lien-lac-trung-doan-16-tang-qua-dong-doi-8736jpg-4619.jpg&q=75"></div><p align="center"><em>第16团退伍军人参加聚会。</em></p>
+
+在聚会上，与会代表共同回顾了第16团历代干部、战士81年来建设、战斗和成长的历程，继续发挥“团结、坚强、忠勇、决胜”的传统。
+
+组委会在会上向荣军、病兵、感染橙剂的抗战人员以及贫困退伍军人赠送65份礼物，每份价值为50万元。
+
+2026年，联络处有效地与各地方、单位、会团和热心人士保持联系，以开展报恩答义活动。许多生活特别困难的荣军、病兵和烈士家属获推荐，并及时得到帮助。
+
+2027年，第16团传统联络处确定将继续拓展社会化资源，提高优抚关怀活动质量，为弘扬战友情谊、保持单位传统作出贡献。
+
+標籤：第16团、传统联络处、聚会、干部、战士、荣军、病兵、贫困家庭、退伍军人、烈士家属
 
 
 ---
@@ -410,35 +430,35 @@
 
 随着越来越多的民众涌向阮惠步行街和市中心区域等候跨年，胡志明市公安厅交警与各单位也坚守岗位，开展交通疏导工作。忙碌的脚步、闪烁的信号灯和各方力量的默契配合，有助于确保道路安全畅通，让民众安心欢度佳节、迎接新年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fcsgt-trang-dem-phan-luong-dieu-tiet-phuong-tien-thoi-khac-giao-thua-6-3071jpg-4605.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/csgt-trang-dem-phan-luong-dieu-tiet-phuong-tien-thoi-khac-giao-thua-6-3071jpg-4605.jpg?w=1200&ssl=1&quality=75"></div>
 
 交警科调动全部力量参与跨年夜交通疏导工作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fcsgt-trang-dem-phan-luong-dieu-tiet-phuong-tien-thoi-khac-giao-thua-9-3855jpg-862.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/csgt-trang-dem-phan-luong-dieu-tiet-phuong-tien-thoi-khac-giao-thua-9-3855jpg-862.jpg?w=1200&ssl=1&quality=75"></div>
 
 ﻿交警干部在市中心区各交岔路口值守。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fcsgt-trang-dem-phan-luong-dieu-tiet-phuong-tien-thoi-khac-giao-thua-12-7970jpg-9819.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/csgt-trang-dem-phan-luong-dieu-tiet-phuong-tien-thoi-khac-giao-thua-12-7970jpg-9819.jpg?w=1200&ssl=1&quality=75"></div>
 
 ﻿胡志明市公安厅各单位所属协同力量也参与交通疏导工作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fcsgt-trang-dem-phan-luong-dieu-tiet-phuong-tien-thoi-khac-giao-thua-8-5773jpg-5072.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/csgt-trang-dem-phan-luong-dieu-tiet-phuong-tien-thoi-khac-giao-thua-8-5773jpg-5072.jpg?w=1200&ssl=1&quality=75"></div>
 
 ﻿跨年夜，大量车辆涌向胡志明市中心区域。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fcsgt-trang-dem-phan-luong-dieu-tiet-phuong-tien-thoi-khac-giao-thua-10-3076jpg-2363.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/csgt-trang-dem-phan-luong-dieu-tiet-phuong-tien-thoi-khac-giao-thua-10-3076jpg-2363.jpg?w=1200&ssl=1&quality=75"></div>
 
 在孙德胜街上，交警进行交通疏导，指引民众按照路线图通行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fcsgt-trang-dem-phan-luong-dieu-tiet-phuong-tien-thoi-khac-giao-thua-11-3448jpg-1693.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/csgt-trang-dem-phan-luong-dieu-tiet-phuong-tien-thoi-khac-giao-thua-11-3448jpg-1693.jpg?w=1200&ssl=1&quality=75"></div>
 
 ﻿车流和人流激增，各工作组仍坚守岗位，连续进行交通疏导。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fcsgt-trang-dem-phan-luong-dieu-tiet-phuong-tien-thoi-khac-giao-thua-5-6857jpg-544.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/csgt-trang-dem-phan-luong-dieu-tiet-phuong-tien-thoi-khac-giao-thua-5-6857jpg-544.jpg?w=1200&ssl=1&quality=75"></div>
 
 ﻿在孙德胜街，交警干部集中观察路况，引导车辆通行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fcsgt-trang-dem-phan-luong-dieu-tiet-phuong-tien-thoi-khac-giao-thua-7-744jpg-885.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/csgt-trang-dem-phan-luong-dieu-tiet-phuong-tien-thoi-khac-giao-thua-7-744jpg-885.jpg?w=1200&ssl=1&quality=75"></div>
 
 交警从早开始坚守岗位，开展交通调节和疏导任务，直至1月1日凌晨。
 
@@ -524,33 +544,9 @@
 
 
 ---
-### 越南三大特色美食
-
-*2027-01-01 10:23*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_01%2Fbanh-beo-vn-3959.jpg&q=75"></div><p align="center"><em>质朴的米糕彰显出风吹日晒的中部土地所蕴含的雅致艺术气质。图自：越南画报</em></p>
-
-据越通社报道，从北部的清雅、中部的浓郁，到南部的豪放，越南美食以丰富多样的风味和文化内涵构成了一幅绚丽多彩的画卷。质朴的食材经由各地民众巧手烹制，化作一道道特色佳肴，充分体现了人与自然的紧密联系以及各地独特的文化风貌。
-
-在北部，田蟹酸汤火锅是一道深受人们喜爱的传统乡土美食。汤底融合了田蟹的天然鲜甜与番茄的清爽酸味，搭配各种新鲜蔬菜同食。热气腾腾的火锅不仅以清鲜爽口的滋味令人垂涎，也让人联想到家人朋友聚餐的温馨氛围。
-
-来到中部，与当地民众生活息息相关的大无花果用于多种别具一格的菜肴。大无花果汤微涩回甘；大无花果拌虾肉则以大无花果的爽脆、虾肉的鲜甜、猪肉的香味与花生的醇香巧妙融合，风味独特。此外，小巧精致、口感和谐的虾松米糕也是这片土地的代表性美食。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FthxHeyXF0d0SHGLmA0ewc6BhzCol6VLInBqfPkKn6OqEwVLJ1gXqWCzQc8GAJXR7CvkeeINnbn7r_4H9V-YJxkJ2noTfQma-QYJD08hmWcE%2F06-mien-trung-va-tron-tom-thit20-16-38.jpg.avif&q=75"></div>
-
-色彩缤纷的虾仁拌无花果，滋味迷人。图自：越南画报
-
-在九龙江平原，砂锅红烧胡鲶是一道充满水乡风味的菜肴。肥美鲜嫩的鱼块放入陶锅中，加入鱼露、白糖和胡椒，以小火慢火炖煮，呈现出诱人的红褐色，咸甜交融。搭配热气腾腾的白米饭一同享用，食客能够真正感受到南部饮食文化中豪爽、质朴的独特韵味。
-
-从朴素的田蟹酸汤火锅，独具匠心的大无花果菜肴到滋味浓郁的砂锅红烧鱼，每一片土地都以各自的方式透过美食讲述文化故事。这种丰富多彩的饮食文化，进一步彰显了越南美食的独特魅力，使其更加受到国际友人的青睐。
-
-標籤：越南、越南特色美食、文化内涵、田蟹酸汤火锅、大无花果菜肴、砂锅红烧鱼、越南美食、水乡风味、大无花果汤、虾松米糕
-
-
----
 ### 1月1日天气预报：南部夜间凉爽 白天晴朗
 
-*2027-01-01 08:56｜更新：2027-01-01 11:41｜福文*
+*2027-01-01 08:56｜更新：2027-01-01 12:45｜福文*
 
 据南部气象水文台消息，1月1日上午，新年首日，南部地区及胡志明市普遍少雨、天气晴朗，有地方出现高温天气。
 
@@ -784,6 +780,30 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 
 ---
+### 越南三大特色美食
+
+*2027-01-01 10:23*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_01%2Fbanh-beo-vn-3959.jpg&q=75"></div><p align="center"><em>质朴的米糕彰显出风吹日晒的中部土地所蕴含的雅致艺术气质。图自：越南画报</em></p>
+
+据越通社报道，从北部的清雅、中部的浓郁，到南部的豪放，越南美食以丰富多样的风味和文化内涵构成了一幅绚丽多彩的画卷。质朴的食材经由各地民众巧手烹制，化作一道道特色佳肴，充分体现了人与自然的紧密联系以及各地独特的文化风貌。
+
+在北部，田蟹酸汤火锅是一道深受人们喜爱的传统乡土美食。汤底融合了田蟹的天然鲜甜与番茄的清爽酸味，搭配各种新鲜蔬菜同食。热气腾腾的火锅不仅以清鲜爽口的滋味令人垂涎，也让人联想到家人朋友聚餐的温馨氛围。
+
+来到中部，与当地民众生活息息相关的大无花果用于多种别具一格的菜肴。大无花果汤微涩回甘；大无花果拌虾肉则以大无花果的爽脆、虾肉的鲜甜、猪肉的香味与花生的醇香巧妙融合，风味独特。此外，小巧精致、口感和谐的虾松米糕也是这片土地的代表性美食。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FthxHeyXF0d0SHGLmA0ewc6BhzCol6VLInBqfPkKn6OqEwVLJ1gXqWCzQc8GAJXR7CvkeeINnbn7r_4H9V-YJxkJ2noTfQma-QYJD08hmWcE%2F06-mien-trung-va-tron-tom-thit20-16-38.jpg.avif&q=75"></div>
+
+色彩缤纷的虾仁拌无花果，滋味迷人。图自：越南画报
+
+在九龙江平原，砂锅红烧胡鲶是一道充满水乡风味的菜肴。肥美鲜嫩的鱼块放入陶锅中，加入鱼露、白糖和胡椒，以小火慢火炖煮，呈现出诱人的红褐色，咸甜交融。搭配热气腾腾的白米饭一同享用，食客能够真正感受到南部饮食文化中豪爽、质朴的独特韵味。
+
+从朴素的田蟹酸汤火锅，独具匠心的大无花果菜肴到滋味浓郁的砂锅红烧鱼，每一片土地都以各自的方式透过美食讲述文化故事。这种丰富多彩的饮食文化，进一步彰显了越南美食的独特魅力，使其更加受到国际友人的青睐。
+
+標籤：越南、越南特色美食、文化内涵、田蟹酸汤火锅、大无花果菜肴、砂锅红烧鱼、越南美食、水乡风味、大无花果汤、虾松米糕
+
+
+---
 ### 越南自2027年1月1日起继续免征成品油环保税及部分进口税
 
 *2027-01-01 10:06*
@@ -893,44 +913,6 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 慈裕医院副院长、二级专科医生范清海与医疗团队向陈氏美玲一家赠送礼物。（图：成安）
 
 標籤：胡志明市、新生儿、慈裕医院、2027年新生儿、男婴、女婴、自然分娩、雄王医院
-
-
----
-### 头顿海滨音乐盛宴点燃跨年夜
-
-*2027-01-01 08:28｜光武*
-
-12月31日晚上，“Coastal Countdown——唤醒黎明浪潮” 迎接新年艺术节目在三胜塔广场（胡志明市头顿坊）举行，在海边为观众献上音乐、灯光和烟花盛宴。活动为市民和游客打造迎接新年的相聚之地，也传递胡志明市充满活力、现代化、迈向广阔海洋的信息。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F1-3472.jpg&q=75"></div><p align="center"><em>“唤醒黎明浪潮”节目中的一项演出。</em></p>
-
-出席活动有党中央委员、胡志明市市委副书记、市越南祖国阵线委员会主席阮福禄，胡志明市市委副书记邓明通，以及众多国内外居民和游客。
-
-夜幕初降，节日气氛便已弥漫整个三胜塔广场。三层舞台配备现代化的LED屏幕、音响和灯光系统，在面朝大海的广场上营造规模宏大的演出空间。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F2-6919.jpg&q=75"></div><p align="center"><em>chuong-trinh-quy-tu-nhieu-nghe-si-noi-tieng</em></p>
-
-﻿节目汇聚了众多知名艺人。
-
-开场亮点是文艺节目《唤醒黎明浪潮》，重现从胡志明市中心区前往头顿海滨地区的旅程。通过音乐、舞蹈与舞台技术相结合的表演形式，生动展现了苏醒的大海、涌动的海浪以及冉冉升起的太阳。“浪友” 形象—青春、活力、热爱探索精神的象征，引领观众踏上贯穿整场晚会的艺术行程。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F3-8003.jpg&q=75"></div><p align="center"><em>cac-ban-tre-tham-gia-chuong-trinh</em></p>
-
-﻿年轻人参加节目。
-
-音乐之夜以“唤醒”（Awakening）、“享受”（Riding）和“闪耀”（Shining）三个章节为贯穿主题，汇聚了众多深受年轻人喜爱的艺人和乐队。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F4-7597.jpg&q=75"></div><p align="center"><em>hon-40000-nguoi-dan-dia-phuong-va-du-khach-da-hoa-cung-khong-khi-soi-dong-cua-chuong-trinh-chao-don-nam-moi</em></p>
-
-﻿超过4万名当地居民和游客共同融入迎接新年的热烈氛围。
-
-特别是，备受期待的新旧年交替时刻，有集体倒数和持续15分钟的艺术烟花表演，从2027年1月1日0时开始。数万名观众一同望向舞台，寄托对新年顺遂成功、开启更多美好新篇的期盼。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F5-7539.jpg&q=75"></div><p align="center"><em>phao-hoa-ruc-ro-tren-bien-vung-tauCho đến nay, cuộc hội thoại này có hữu ích với bạn không?</em></p>
-
-﻿头顿海滨烟花绚丽夺目。
-
-標籤：三胜塔广场、Coastal Countdown 2027、音乐盛宴、灯光、烟花、艺术节目、音乐、舞蹈
 
 
 ---

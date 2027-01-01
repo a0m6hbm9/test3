@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2027-01-01T02:33:42.717000+00:00</updated>
+  <updated>2027-01-01T05:14:38.871000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,62 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/1aksbbtssbdr7</id>
+    <title>手機卡在「系統更新」，進度跑到99%又從0開始，LINE卻照樣響？先別等，錢可能正在被人轉走。</title>
+    <updated>2027-01-01T05:14:38.871000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>■ 新聞案例
+</p>
+<p>2026年12月底，有手機維修業者在網路上分享：客人的手機卡在更新畫面，放了兩天，後來才發現好幾家網銀的錢都被轉光。業者在手機裡找到一個不明程式，懷疑就是它造成的（這是業者的說法，怎麼裝進去的還不清楚）。
+</p>
+<p>■ 刑事局公布的類似手法
+</p>
+<p>1. 從來路不明的連結下載假的追劇程式（App）
+</p>
+<p>2. 跳出假的「Google Play更新」，要你同意不明的VPN連線
+</p>
+<p>3. 一直教你打開「無障礙」（有的手機叫「協助工具」）權限
+</p>
+<p>4. 木馬用假畫面蓋住手機，歹徒就能遠端看螢幕、記密碼、操作網銀轉帳
+</p>
+<p>2026年9月到11月21日，165受理超過100件網銀盜轉，損失超過1742萬元。警方在部分被害人的手機裡，查到的是Android惡意程式。
+</p>
+<p>■ 更新怎麼分真假
+</p>
+<p>不要按跳出來的視窗，自己打開「設定」找「軟體更新」。
+</p>
+<p>・Android：設定 → 系統 → 軟體更新（各家手機的位置和名稱不太一樣）
+</p>
+<p>・iPhone：設定 → 一般 → 軟體更新
+</p>
+<p>■ 更新進度一直重來、按不動，訊息卻照樣響，怎麼辦
+</p>
+<p>1. 斷網：馬上關機（按出電源選單就放開，再點「關機」；一直按住可能變成重新開機，按鍵各家不同），或開飛航模式、關掉Wi-Fi。關不掉，或又自己開機，就拔出門號卡（SIM卡，雙卡都要拔），再關掉Wi-Fi分享器的電源。eSIM拔不出來，就馬上做下一步
+</p>
+<p>2. 用另一支電話打給銀行，暫停網路銀行和行動銀行
+</p>
+<p>3. 打165報案，或就近找警察。手機保持原狀，不要自己刪程式、恢復原廠設定，警方還要採證
+</p>
+<p>你的手機更新是自己按，還是讓它自動跑？留言告訴我！
+</p>
+<p>畫面裡的手機螢幕都是我們自己做的示意圖。
+</p>
+<p>資料來源：內政部警政署新聞稿（2026/11/26）、中央社、ETtoday、TVBS、中時新聞網、NOWnews、Google 說明、Apple 支援、Android Developers
+</p>
+<p>圖片來源：
+</p>
+<p>・刑事警察局〈盜轉手法及防範說明〉（內政部網站，政府網站資料開放宣告）
+</p>
+<p>・Tony Webster〈Insert SIM Card - Android LG Nexus 5X - Project Fi〉，CC BY 2.0
+</p>]]></content>
+    <link href="https://cofacts.tw/article/1aksbbtssbdr7"/>
+    <summary>手機卡在「系統更新」，進度跑到99%又從0開始，LINE卻照樣響？先別等，錢可能正在被人轉走。</summary>
+    <published>2027-01-01T05:14:38.871000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/2d3el32dnunzy</id>
     <title>eNotice平台-新增採用電子通知之合作公司通知</title>
@@ -2192,51 +2248,5 @@
     <link href="https://cofacts.tw/article/4utznlysouuv"/>
     <summary>今天要把賴綁手機號碼 不然帳號會刪掉 大家都綁了嗎 https://tw.news.yahoo.com/share/c3df34e9-5669-3a4c-a67e-7790e49279b0</summary>
     <published>2026-12-31T03:00:09.577000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/3apwktqi2mfu0</id>
-    <title>([)資訊安全宣導(])</title>
-    <updated>2026-12-31T02:30:48.757000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>數位發展部資通安全署指出，通訊軟體LINE近來出現可疑壓縮檔四處流竄，檔名假冒為「2027年最新稅務審查通告，請電腦查閱.zip」以及「2026年違規違紀人員稽查名單公示，請在電腦端查閱.zip」。
-</p>
-<p>經查，這類檔案內部其實藏有木馬程式，只要下載並點開執行，電腦或個人裝置就可能中毒，甚至讓駭客從遠端操控、盜走通訊軟體帳號。
-</p>
-<p>‼️注意‼️因有朋友已被盜用，並傳上述檔案。請大家能多加留意，切勿點開不明檔案，以防中毒或被盜用。
-</p>]]></content>
-    <link href="https://cofacts.tw/article/3apwktqi2mfu0"/>
-    <summary>([)資訊安全宣導(])</summary>
-    <published>2026-12-31T02:30:48.757000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/31vcrzxngop7f</id>
-    <title>🌟是的，生木薯（又稱樹薯）全株有毒，尤其是未經處理的塊根與外皮，必須經過正確處理與徹底煮熟才能安全食用。</title>
-    <updated>2026-12-31T01:35:57.142000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>毒性來源與中毒症狀
-</p>
-<p>• 有毒成分。 新鮮木薯含有「亞麻苦苷」與「百脈根苷」等氰苷類物質，吃下肚經酵素水解後會產生劇毒的氰化氫（氫氰酸）。
-</p>
-<p>• 中毒症狀。 氰化物會阻礙細胞正常利用氧氣。輕微中毒會出現噁心、嘔吐、腹瀉、頭暈；嚴重則會呼吸困難、心跳加速、神智不清，甚至休克或呼吸衰竭死亡。
-</p>
-<p>如何安全食用木薯？
-</p>
-<p>• 徹底去皮與浸泡。 外皮的毒素含量最高，料理前務必削去厚皮、切成小塊，並用清水充分浸泡（期間可換水）以溶出毒素。
-</p>
-<p>• 開蓋徹底煮熟。 高溫烹煮能破壞酵素並讓易揮發的氫氰酸散失，煮的時候建議打開鍋蓋，讓毒素隨蒸氣揮發。
-</p>
-<p>• 分辨品種。 木薯分為「甜木薯」與「苦木薯」，甜木薯毒性較低，去皮煮熟即可食用；苦木薯毒素極高，需經過磨碎、長時間發酵浸泡與多次水煮等繁複加工才能食用。
-</p>
-<p>• 市售加工品可安心吃。 台灣常見的樹薯粉（木薯粉）、珍珠粉圓、肉圓、水晶餃等加工食品，在製造過程中已歷經浸水、壓榨、加熱與乾燥，毒素早已被去除，可放心食用。
-</p>]]></content>
-    <link href="https://cofacts.tw/article/31vcrzxngop7f"/>
-    <summary>🌟是的，生木薯（又稱樹薯）全株有毒，尤其是未經處理的塊根與外皮，必須經過正確處理與徹底煮熟才能安全食用。</summary>
-    <published>2026-12-31T01:35:57.142000+00:00</published>
   </entry>
 </feed>

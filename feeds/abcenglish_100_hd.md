@@ -1,3 +1,13 @@
+### Breaking: Person dead, major police response to 'serious incident' in WA town
+
+*2027-01-01 05:49*
+
+Significant police resources are being sent to a "serious incident" in the Western Australian towns of Wagin and Dumbleyung, 230 kilometres south-east of Perth.
+
+標籤：Crime、Accidents and Emergency Incidents
+
+
+---
 ### Man killed by suspected homemade firework on NYE
 
 *2027-01-01 04:43*
@@ -8,7 +18,7 @@ Police are investigating whether homemade fireworks caused the man's death.
 
 
 ---
-### Perth's hottest day this summer forecast as West Aussies welcome 2027
+### Perth set to swelter through 42C on hottest summer day
 
 *2027-01-01 04:42｜Lauren Smith and Nikki Bailey*
 
@@ -58,7 +68,7 @@ Mitchell Starc has declared he wants to play Test cricket into at least next sum
 
 
 ---
-### Tropical low developing over NT with heavy rainfall forecast
+### Tropical low developing with heavy rainfall forecast for NT, Qld
 
 *2027-01-01 04:05｜Grace Atta*
 
@@ -78,11 +88,11 @@ More than 500 people entered the raffle to win one of the first 100 coins presse
 
 
 ---
-### Customer data stolen from Peter Alexander, Smiggle in latest cyber breach
+### Data stolen from mycar, Peter Alexander and Smiggle in latest cyber breaches
 
 *2027-01-01 04:01｜Andrew Thorpe*
 
-The retail chains, both owned by billionaire investor Solomon Lew, said first names and email addresses were among the data stolen, but payment details were not accessed.
+mycar says partial credit card information for customers who booked services online may have been accessed, while Peter Alexander and Smiggle say the breach of their systems was limited to names, email addresses and some telephone numbers.
 
 標籤：Cyber Security、Cyber Crime、Retail Industry
 
@@ -233,13 +243,3 @@ While there's nothing wrong with wanting to grow, I've started to wonder why so 
 Russia and Ukraine accuse each other of breaking their new year truce as another prisoner-of-war swap sees 700 people returned to their homelands.
 
 標籤：Unrest, Conflict and War、World Politics、Defence Forces
-
-
----
-### Woman makes history as first Yolŋu mental health first aid instructor
-
-*2026-12-31 21:53｜Tilda Colling*
-
-As the Northern Territory grapples with high mental illness and suicide rates, the East Arnhem region is embracing Yolŋu-led solutions.
-
-標籤：Mental Health

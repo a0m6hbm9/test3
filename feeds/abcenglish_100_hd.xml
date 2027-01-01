@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2027-01-01T04:43:53+00:00</updated>
+  <updated>2027-01-01T05:49:12+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,18 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/police-respond-to-serious-incident-wagin-dumbleyung-/107550250</id>
+    <title>Breaking: Person dead, major police response to 'serious incident' in WA town</title>
+    <updated>2027-01-01T05:49:12+00:00</updated>
+    <content type="html"><![CDATA[<p>Significant police resources are being sent to a "serious incident" in the Western Australian towns of Wagin and Dumbleyung, 230 kilometres south-east of Perth.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/police-respond-to-serious-incident-wagin-dumbleyung-/107550250"/>
+    <summary>Significant police resources are being sent to a "serious incident" in the Western Australian towns of Wagin and Dumbleyung, 230 kilometres south-east of Perth.</summary>
+    <category term="Crime"/>
+    <category term="Accidents and Emergency Incidents"/>
+    <published>2027-01-01T05:49:12+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/investigation-after-man-killed-by-suspected-homemade-firework/107549770</id>
     <title>Man killed by suspected homemade firework on NYE</title>
@@ -24,7 +36,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/perth-weather-wa-faces-hot-start-to-the-new-year/107549594</id>
-    <title>Perth's hottest day this summer forecast as West Aussies welcome 2027</title>
+    <title>Perth set to swelter through 42C on hottest summer day</title>
     <updated>2027-01-01T04:42:15+00:00</updated>
     <author>
       <name>Lauren Smith and Nikki Bailey</name>
@@ -94,7 +106,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/nt-bom-tropical-low-moderate-chance-cyclone/107549724</id>
-    <title>Tropical low developing over NT with heavy rainfall forecast</title>
+    <title>Tropical low developing with heavy rainfall forecast for NT, Qld</title>
     <updated>2027-01-01T04:05:45+00:00</updated>
     <author>
       <name>Grace Atta</name>
@@ -123,15 +135,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/smiggle-peter-alexander-hacks-customer-data-taken/107549748</id>
-    <title>Customer data stolen from Peter Alexander, Smiggle in latest cyber breach</title>
+    <title>Data stolen from mycar, Peter Alexander and Smiggle in latest cyber breaches</title>
     <updated>2027-01-01T04:01:08+00:00</updated>
     <author>
       <name>Andrew Thorpe</name>
     </author>
-    <content type="html"><![CDATA[<p>The retail chains, both owned by billionaire investor Solomon Lew, said first names and email addresses were among the data stolen, but payment details were not accessed.
+    <content type="html"><![CDATA[<p>mycar says partial credit card information for customers who booked services online may have been accessed, while Peter Alexander and Smiggle say the breach of their systems was limited to names, email addresses and some telephone numbers.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2027-01-01/smiggle-peter-alexander-hacks-customer-data-taken/107549748"/>
-    <summary>The retail chains, both owned by billionaire investor Solomon Lew, said first names and email addresses were among the data stolen, but payment details were not accessed.</summary>
+    <summary>mycar says partial credit card information for customers who booked services online may have been accessed, while Peter Alexander and Smiggle say the breach of their systems was limited to names, email addresses and some telephone numbers.</summary>
     <category term="Cyber Security"/>
     <category term="Cyber Crime"/>
     <category term="Retail Industry"/>
@@ -362,19 +374,5 @@
     <category term="World Politics"/>
     <category term="Defence Forces"/>
     <published>2026-12-31T22:40:07+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/east-arnhem-nt-yolngu-aboriginal-mental-health-solutions/107537732</id>
-    <title>Woman makes history as first Yolŋu mental health first aid instructor</title>
-    <updated>2026-12-31T21:53:31+00:00</updated>
-    <author>
-      <name>Tilda Colling</name>
-    </author>
-    <content type="html"><![CDATA[<p>As the Northern Territory grapples with high mental illness and suicide rates, the East Arnhem region is embracing Yolŋu-led solutions.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/east-arnhem-nt-yolngu-aboriginal-mental-health-solutions/107537732"/>
-    <summary>As the Northern Territory grapples with high mental illness and suicide rates, the East Arnhem region is embracing Yolŋu-led solutions.</summary>
-    <category term="Mental Health"/>
-    <published>2026-12-31T21:53:31+00:00</published>
   </entry>
 </feed>

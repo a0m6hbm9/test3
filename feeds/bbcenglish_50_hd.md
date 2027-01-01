@@ -2,7 +2,7 @@
 
 *2026-12-31 22:01*
 
-Asia, Middle East, Africa and large parts of Europe have welcomed 2027.
+Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.
 
 
 ---
@@ -14,19 +14,19 @@ Costs are going up by 26% but more than 20 million households will receive a one
 
 
 ---
-### At least 60 dead after avalanche buries Kashmir village
+### Storm Eric brings snow and strong winds with warnings issued for parts of UK on New Year's Day
 
-*2027-01-01 01:43*
+*2027-01-01 04:01*
 
-The recovery of bodies "is proving difficult" because of extreme weather conditions, a minister has said.
+Some snow, ice and strong winds are in the forecast as people celebrate the new year.
 
 
 ---
-### 'They only want change' - One Cuban's hope for the future of the island
+### Two arrested after man dies in Slough triple stabbing
 
-*2027-01-01 02:05*
+*2027-01-01 06:39*
 
-The BBC spoke to a Cuban man, born the year of the revolution, about life on the island nation, and what he hopes comes next after US strikes targeted the country in December.
+Another man is in hospital in a serious condition, while a woman suffered injuries to an arm, police say.
 
 
 ---
@@ -54,6 +54,14 @@ Experts say the levies could disrupt North America's automotive sector - the sec
 
 
 ---
+### At least 60 dead after avalanche buries Kashmir village
+
+*2027-01-01 01:43*
+
+The recovery of bodies "is proving difficult" because of extreme weather conditions, a minister has said.
+
+
+---
 ### Child killer Mary Bell has died
 
 *2026-12-31 21:54*
@@ -62,27 +70,19 @@ Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in
 
 
 ---
-### Storm Eric to bring snow and strong winds as warnings issued for parts of UK on New Year's Day
+### 'They only want change' - One Cuban's hope for the future of the island
 
-*2027-01-01 04:01*
+*2027-01-01 02:05*
 
-Some snow, ice and strong winds are in the forecast as people celebrate the new year.
-
-
----
-### Murder arrest as Battersea stab victim named
-
-*2026-12-31 21:08*
-
-The victim has been named as Jason Ellington. He was found with stab wounds in Battersea.
+The BBC spoke to a Cuban man, born the year of the revolution, about life on the island nation, and what he hopes comes next after US strikes targeted the country in December.
 
 
 ---
-### Tornado hits LA as powerful storm upends California New Year celebrations
+### Stop young people being 'left behind', archbishop to say in new year speech
 
-*2027-01-01 02:52*
+*2027-01-01 00:23*
 
-Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.
+Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.
 
 
 ---
@@ -150,19 +150,19 @@ Leanne Kennedy was on an all-inclusive holiday in Sharm el Sheikh when she devel
 
 
 ---
+### Tornado hits LA as powerful storm upends California New Year celebrations
+
+*2027-01-01 02:52*
+
+Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.
+
+
+---
 ### Actor Kiefer Sutherland facing charges in alleged assault on Uber driver
 
 *2027-01-01 01:08*
 
 Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.
-
-
----
-### Stop young people being 'left behind', archbishop to say in new year speech
-
-*2027-01-01 00:23*
-
-Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.
 
 
 ---

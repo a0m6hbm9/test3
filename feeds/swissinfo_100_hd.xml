@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.swissinfo.ch/chi</id>
   <title>瑞士資訊 SWI swissinfo.ch 中文（SRG SSR）</title>
-  <updated>2027-01-01T04:35:04+00:00</updated>
+  <updated>2027-01-01T05:05:02+00:00</updated>
   <author>
     <name>瑞士資訊 SWI swissinfo.ch 中文（SRG SSR）</name>
   </author>
@@ -11,13 +11,32 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.swissinfo.ch.ico</icon>
   <subtitle>瑞士資訊 SWI swissinfo.ch 中文（SRG SSR） 自動轉載 ─ 授權：版權屬瑞士廣播電視集團（SRG SSR）所有</subtitle>
   <entry>
-    <id>https://www.swissinfo.ch/chi/%e6%b3%95%e5%9b%bd%e4%b8%a4%e5%a4%84%e6%95%99%e5%a0%82%e5%8f%91%e7%94%9f%e6%9c%89%e4%ba%ba%e5%96%8a%e3%80%8c%e7%9c%9f%e4%b8%bb%e8%87%b3%e5%a4%a7%e3%80%8d%e3%80%80%e5%bc%95%e5%8f%91%e6%81%90%e6%85%8c/92620716</id>
-    <title>法国两处教堂发生有人喊「真主至大」　引发恐慌</title>
-    <updated>2027-01-01T05:11:03+00:00</updated>
+    <id>https://www.swissinfo.ch/chi/%e6%b3%bd%e4%bc%a6%e6%96%af%e5%9f%ba%e6%96%b0%e5%b9%b4%e8%b0%88%e8%af%9d%e5%b0%86%e4%b9%8c%e5%85%8b%e5%85%b0%e6%af%94%e5%96%bb%e4%b8%ba%e3%80%8c%e5%8f%97%e4%bc%a4%e6%af%8d%e7%8b%ae%e3%80%8d%e3%80%80%e7%a7%b0%e7%bb%88%e5%b0%86%e8%8e%b7%e8%83%9c/92620758</id>
+    <title>泽伦斯基新年谈话将乌克兰比喻为「受伤母狮」　称终将获胜</title>
+    <updated>2027-01-01T05:35:51+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2027%2F01%2Fnull-92620703.jpg%3Fver%3D7c18e1f6&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2027/01/null-92620745.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>afp_tickers</em>
+</p>
+<p>（法新社基辅31日电） 乌克兰总统泽伦斯基（Volodymyr Zelenskyy）今天在新年谈话中，呼吁乌克兰人民继续抵抗俄罗斯入侵，并将国家比喻为一头「受伤的母狮」。
+</p>
+<p>俄乌战争即将届满5周年，两国在脆弱的节日停火协议期间迎接新年。泽伦斯基表示：「母狮受了伤，承受着痛苦，但…它仍在战斗、反击，而且终将获胜。」
+</p>]]></content>
+    <link href="https://www.swissinfo.ch/chi/%e6%b3%bd%e4%bc%a6%e6%96%af%e5%9f%ba%e6%96%b0%e5%b9%b4%e8%b0%88%e8%af%9d%e5%b0%86%e4%b9%8c%e5%85%8b%e5%85%b0%e6%af%94%e5%96%bb%e4%b8%ba%e3%80%8c%e5%8f%97%e4%bc%a4%e6%af%8d%e7%8b%ae%e3%80%8d%e3%80%80%e7%a7%b0%e7%bb%88%e5%b0%86%e8%8e%b7%e8%83%9c/92620758"/>
+    <summary>（法新社基辅31日电）  乌克兰总统泽伦斯基（Volodymyr Zelenskyy）今天在新年谈话中，呼吁乌克兰人民继续抵抗俄罗斯入侵，并将国家比喻为一头「受伤的母狮」。</summary>
+    <published>2027-01-01T05:05:02+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.swissinfo.ch/chi/%e6%b3%95%e5%9b%bd%e4%b8%a4%e5%a4%84%e6%95%99%e5%a0%82%e5%8f%91%e7%94%9f%e6%9c%89%e4%ba%ba%e5%96%8a%e3%80%8c%e7%9c%9f%e4%b8%bb%e8%87%b3%e5%a4%a7%e3%80%8d%e3%80%80%e5%bc%95%e5%8f%91%e6%81%90%e6%85%8c/92620716</id>
+    <title>法国两处教堂发生有人喊「真主至大」　引发恐慌</title>
+    <updated>2027-01-01T07:02:19.568217+00:00</updated>
+    <author>
+      <name>SWI swissinfo.ch</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2027/01/null-92620703.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -46,11 +65,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e6%b3%95%e5%9b%bd%e8%b7%a8%e5%b9%b4%e7%af%9d%e7%81%ab%e6%b4%bb%e5%8a%a8%e5%8f%91%e7%94%9f%e7%88%86%e7%82%b8%e9%85%bf20%e4%bc%a4%e3%80%806%e4%ba%ba%e4%bc%a4%e5%8a%bf%e4%b8%a5%e9%87%8d/92620702</id>
     <title>法国跨年篝火活动发生爆炸酿20伤　6人伤势严重</title>
-    <updated>2027-01-01T05:10:53+00:00</updated>
+    <updated>2027-01-01T07:02:19.568217+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2027%2F01%2Fnull-92620689.jpg%3Fver%3D2eddf392&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2027/01/null-92620689.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -73,11 +92,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e5%8f%b0%e6%b9%be%e9%a2%86%e5%af%bc%e4%ba%ba%ef%bc%9a%e5%8f%b0%e7%be%8e%e5%85%b3%e7%b3%bb%e6%8c%81%e7%bb%ad%e5%bc%ba%e9%9f%a7/92620658</id>
     <title>台湾领导人：台美关系持续强韧</title>
-    <updated>2027-01-01T04:36:03+00:00</updated>
+    <updated>2027-01-01T07:02:19.568217+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2027%2F01%2Fnull-92620645.jpg%3Fver%3D1dc15f1e&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2027/01/null-92620645.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -104,11 +123,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e5%b7%9d%e6%99%ae%e8%b0%88%e5%8f%a4%e5%b7%b4%e5%b1%80%e5%8a%bf%e3%80%80%e9%a2%84%e6%9c%9f%e5%8d%a1%e6%96%af%e6%a5%9a%e5%ae%b6%e6%97%8f%e5%b0%86%e7%a6%bb%e5%a2%83/92620644</id>
     <title>川普谈古巴局势　预期卡斯楚家族将离境</title>
-    <updated>2027-01-01T04:35:51+00:00</updated>
+    <updated>2027-01-01T07:02:19.568217+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2027%2F01%2Fnull-92620631.jpg%3Fver%3D79f86e3c&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2027/01/null-92620631.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -123,11 +142,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e5%b8%a6%e7%9d%80%e5%b8%8c%e6%9c%9b%e4%b8%8e%e7%9c%81%e6%80%9d%e3%80%80%e4%b8%96%e7%95%8c%e8%bf%8e%e6%8e%a52027%e5%b9%b4/92620672</id>
     <title>带着希望与省思　世界迎接2027年</title>
-    <updated>2027-01-01T04:36:12+00:00</updated>
+    <updated>2027-01-01T07:02:19.568217+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2027%2F01%2Fnull-92620659.jpg%3Fver%3D08f3056d&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2027/01/null-92620659.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -188,11 +207,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e5%b7%9d%e6%99%ae%e8%ad%a6%e5%91%8a%e5%a3%b0%e4%b8%ad%e3%80%80%e5%8f%a4%e5%b7%b4%e4%ba%ba%e8%b7%a8%e5%b9%b4%e8%bf%8e2027/92620616</id>
     <title>川普警告声中　古巴人跨年迎2027</title>
-    <updated>2027-01-01T04:05:50+00:00</updated>
+    <updated>2027-01-01T07:02:19.568217+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2027%2F01%2Fnull-92620603.jpg%3Fver%3D3a5a4fc4&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2027/01/null-92620603.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -253,11 +272,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e8%b5%b6%e5%9c%a8%e6%b0%91%e4%b8%bb%e5%85%9a%e4%b8%bb%e6%8e%8c%e5%9b%bd%e4%bc%9a%e5%89%8d%e3%80%80%e5%b7%9d%e6%99%ae%e5%8d%8e%e5%ba%9c%e9%ab%98%e5%b0%94%e5%a4%ab%e7%90%83%e5%9c%ba%e6%94%b9%e5%bb%ba%e6%a1%88%e8%8e%b7%e5%87%86/92620584</id>
     <title>赶在民主党主掌国会前　川普华府高尔夫球场改建案获准</title>
-    <updated>2027-01-01T03:35:53+00:00</updated>
+    <updated>2027-01-01T07:02:19.568217+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2027%2F01%2Fnull-92620571.jpg%3Fver%3Df915d2fa&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2027/01/null-92620571.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -292,11 +311,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e5%b7%9d%e6%99%ae%e4%bb%bb%e5%91%bd%e7%8e%af%e4%bf%9d%e7%bd%b2%e9%95%bf%e6%b3%bd%e5%b0%94%e4%b8%81%e3%80%80%e5%85%bc%e4%bb%bb%e7%be%8e%e5%9b%bd%e9%a9%bb%e8%81%94%e5%90%88%e5%9b%bd%e4%bb%a3%e7%90%86%e5%a4%a7%e4%bd%bf/92620550</id>
     <title>川普任命环保署长泽尔丁　兼任美国驻联合国代理大使</title>
-    <updated>2027-01-01T05:21:50.170101+00:00</updated>
+    <updated>2027-01-01T07:02:19.568217+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2027%2F01%2Fnull-92620537.jpg%3Fver%3D1f8bd8bd&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2027/01/null-92620537.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -323,11 +342,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e5%8a%a0%e6%80%bb%e7%90%86%e6%89%b9%e7%be%8e%e6%8f%90%e9%ab%98%e6%b1%bd%e8%bd%a6%e5%85%b3%e7%a8%8e%e3%80%8c%e6%af%ab%e6%97%a0%e6%ad%a3%e5%bd%93%e7%90%86%e7%94%b1%e3%80%8d%e3%80%80%e6%89%ac%e8%a8%80%e5%8f%8d%e5%88%b6/92620519</id>
     <title>加总理批美提高汽车关税「毫无正当理由」　扬言反制</title>
-    <updated>2027-01-01T05:21:50.170101+00:00</updated>
+    <updated>2027-01-01T07:02:19.568217+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2027%2F01%2Fnull-92620506.jpg%3Fver%3Dddbe8dc5&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2027/01/null-92620506.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -344,11 +363,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e4%b9%a0%e8%bf%91%e5%b9%b3%ef%bc%9a%e7%be%8e%e4%b8%ad%e4%bf%84%e5%85%83%e9%a6%96%e4%bc%9a%e9%9d%a2%e5%85%b7%e6%9c%89%e6%ad%a3%e9%9d%a2%e6%84%8f%e4%b9%89/92619090</id>
     <title>习近平：美中俄元首会面具有正面意义</title>
-    <updated>2027-01-01T05:21:50.170101+00:00</updated>
+    <updated>2027-01-01T07:02:19.568217+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92619077.jpg%3Fver%3D6e72fcfe&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92619077.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -367,11 +386,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e4%bf%84%e4%b9%8c%e5%ae%8c%e6%88%90%e6%96%b0%e4%b8%80%e8%bd%ae%e6%8d%a2%e4%bf%98%e3%80%80%e4%b8%a4%e5%9b%bd%e5%90%84%e7%a7%bb%e4%ba%a4350%e4%ba%ba/92618958</id>
     <title>俄乌完成新一轮换俘　两国各移交350人</title>
-    <updated>2027-01-01T05:21:50.170101+00:00</updated>
+    <updated>2027-01-01T07:02:19.568217+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92618945.jpg%3Fver%3Da9d7f33f&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92618945.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -392,11 +411,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e5%8d%b0%e5%ba%a6%e5%85%8b%e4%bb%80%e7%b1%b3%e5%b0%94%e5%81%8f%e8%bf%9c%e6%9d%91%e5%ba%84%e9%81%ad%e9%9b%aa%e5%b4%a9%e6%8e%a9%e5%9f%8b%e3%80%80%e6%81%90%e9%80%be60%e6%ad%bb/92618444</id>
     <title>印度克什米尔偏远村庄遭雪崩掩埋　恐逾60死</title>
-    <updated>2027-01-01T05:21:50.170101+00:00</updated>
+    <updated>2027-01-01T07:02:19.568217+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92618431.jpg%3Fver%3D8907b547&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92618431.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -417,13 +436,13 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/various/2026%e5%b9%b4%e7%91%9e%e5%a3%ab%e8%ad%a6%e7%95%8c%e5%a5%87%e8%91%a9%e4%ba%8b%e4%bb%b6%e5%a4%a7%e7%9b%98%e7%82%b9/92613426</id>
     <title>2026年瑞士警界奇葩事件大盘点</title>
-    <updated>2027-01-01T05:21:50.170101+00:00</updated>
+    <updated>2027-01-01T07:02:19.568217+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
     <content type="html"><![CDATA[<p>在 瑞士 ， 警察 接到报警，往往意味着出了什么乱子：犯罪、事故、火灾…… 但偶尔，他们也会接到一些出人意料、甚至有些令人啼笑皆非的求助。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F667d7cee56d8355f05ef016b2833665ea69a73ce-92598662.jpg%3Fver%3D482a2959&q=75"/>
+<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/667d7cee56d8355f05ef016b2833665ea69a73ce-92598662.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>2026年，瑞士警察叔叔们遇到了不少让人哭笑不得的出警事件。</em>
 </p>
@@ -433,7 +452,7 @@
 </p>
 <p>今年1月，苏黎世第三区有路人报警称，一所学校附近发生了激烈斗殴。市警察局巡逻人员立即赶到现场，却发现所谓的“斗殴者”原来是两名击剑爱好者。显然，这两位觉得在俱乐部里训练还不够过瘾，索性把训练场搬到了室外，在人行道上展开了一场“决斗”。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fkeystone-highres-369826407.jpg%3Fver%3D37719b3e&q=75"/>
+<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/keystone-highres-369826407.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>“勃艮第火锅”把肉放在热油里炸，而“中国火锅”则用高汤涮煮。前者用切成方块的牛肉，后者用的是切成薄片的畜肉或禽肉。</em>
 </p>
@@ -457,7 +476,7 @@
 </p>
 <p>去年12月，瑞士卢塞恩州一位90岁的老太太给电信骗子好好上了一课。诈骗分子冒充银行工作人员致电老人，声称她的账户“出了大问题”，需要派专人亲自上门“代收”一笔现金。老太太不仅没被唬住，反而反手报了警。结果，那名22岁的乌克兰小伙满心欢喜地上门“提款”时，迎面撞上了恭候多时的警察叔叔。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75"/>
+<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75"/>
 </p>]]></content>
     <link href="https://www.swissinfo.ch/chi/various/2026%e5%b9%b4%e7%91%9e%e5%a3%ab%e8%ad%a6%e7%95%8c%e5%a5%87%e8%91%a9%e4%ba%8b%e4%bb%b6%e5%a4%a7%e7%9b%98%e7%82%b9/92613426"/>
     <summary>在 瑞士 ， 警察 接到报警，往往意味着出了什么乱子：犯罪、事故、火灾…… 但偶尔，他们也会接到一些出人意料、甚至有些令人啼笑皆非的求助。</summary>
@@ -466,11 +485,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e8%81%94%e5%90%88%e5%9b%bd%ef%bc%9a2026%e5%b9%b4%e5%85%a8%e7%90%83%e6%b5%b7%e4%b8%8a%e7%a7%bb%e6%b0%91%e8%8e%b7%e6%8a%a5%e8%87%b3%e5%b0%914400%e4%ba%ba%e6%ad%bb%e4%ba%a1%e6%88%96%e5%a4%b1%e8%b8%aa/92617743</id>
     <title>联合国：2026年全球海上移民获报至少4400人死亡或失踪</title>
-    <updated>2027-01-01T05:21:50.170101+00:00</updated>
+    <updated>2027-01-01T07:02:19.568217+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92617730.jpg%3Fver%3D76a570e2&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92617730.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -491,11 +510,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e4%bf%84%e4%b9%8c%e8%b7%a8%e5%b9%b4%e5%81%9c%e7%81%ab%e7%94%9f%e6%95%88%e3%80%80%e4%b8%ba%e6%9c%9f48%e5%b0%8f%e6%97%b6/92617614</id>
     <title>俄乌跨年停火生效　为期48小时</title>
-    <updated>2027-01-01T05:21:50.170101+00:00</updated>
+    <updated>2027-01-01T07:02:19.568217+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92617601.jpg%3Fver%3D20956e9e&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92617601.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -512,11 +531,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e5%8e%84%e7%93%9c%e5%a4%9a%e5%86%9b%e6%9c%ba%e9%99%8d%e8%90%bd%e5%86%b2%e5%87%ba%e8%b7%91%e9%81%93%e3%80%80%e8%87%b3%e5%b0%912%e6%ad%bb/92617628</id>
     <title>厄瓜多军机降落冲出跑道　至少2死</title>
-    <updated>2027-01-01T05:21:50.170101+00:00</updated>
+    <updated>2027-01-01T07:02:19.568217+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92617615.jpg%3Fver%3D77e90163&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92617615.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -535,11 +554,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e6%96%b0%e5%9b%bd%e4%bc%9a%e4%b8%8a%e4%bb%bb%e5%89%8d%e3%80%80%e5%b7%9d%e6%99%ae%e5%90%a6%e5%86%b3%e8%b7%a8%e5%85%9a%e6%b4%be%e8%ae%b8%e5%8f%af%e6%94%b9%e9%9d%a9%e6%b3%95%e6%a1%88/92617457</id>
     <title>新国会上任前　川普否决跨党派许可改革法案</title>
-    <updated>2027-01-01T05:21:50.170101+00:00</updated>
+    <updated>2027-01-01T07:02:19.568217+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92617444.jpg%3Fver%3D0e9a40fb&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92617444.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -564,11 +583,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e7%be%8e%e6%96%a1%e6%97%8b%e4%bf%84%e4%b9%8c%e8%b0%88%e5%88%a4%e3%80%80%e5%85%8b%e9%87%8c%e5%a7%86%e6%9e%97%e5%ae%ab%ef%bc%9a%e6%9c%80%e5%bf%ab%e5%8f%af%e8%83%bd1%e6%9c%88%e9%87%8d%e8%bf%94%e9%98%bf%e5%b8%83%e8%be%be%e6%af%94/92617642</id>
     <title>美斡旋俄乌谈判　克里姆林宫：最快可能1月重返阿布达比</title>
-    <updated>2027-01-01T05:21:50.170101+00:00</updated>
+    <updated>2027-01-01T07:02:19.568217+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92617629.jpg%3Fver%3D35beb88b&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92617629.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -587,11 +606,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e5%9c%9f%e8%80%b3%e5%85%b6%e4%b8%9c%e9%83%a8%e6%b8%b8%e8%a7%88%e8%bd%a6%e7%bf%bb%e8%a6%86%e3%80%80%e8%87%b3%e5%b0%9123%e6%ad%bb25%e4%bc%a4/92617471</id>
     <title>土耳其东部游览车翻覆　至少23死25伤</title>
-    <updated>2027-01-01T05:21:50.170101+00:00</updated>
+    <updated>2027-01-01T07:02:19.568217+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92617458.jpg%3Fver%3Db0f7f119&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92617458.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -610,11 +629,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e5%8d%b0%e5%b0%bc%e7%88%aa%e5%93%87%e5%b2%9b%e5%a4%96%e6%b5%b7%e8%a7%84%e6%a8%a16%e5%bc%ba%e9%9c%87%e3%80%80%e5%bb%ba%e7%ad%91%e5%8f%97%e6%8d%9f%e6%9a%82%e6%9c%aa%e4%bc%a0%e4%bc%a4%e4%ba%a1/92617485</id>
     <title>印尼爪哇岛外海规模6强震　建筑受损暂未传伤亡</title>
-    <updated>2027-01-01T05:21:50.170101+00:00</updated>
+    <updated>2027-01-01T07:02:19.568217+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92617472.jpg%3Fver%3D79b7b1ab&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92617472.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -637,11 +656,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/snapchat%e4%b8%8e%e7%be%8e%e5%a4%9a%e5%b7%9e%e8%be%be%e5%8d%8f%e8%ae%ae%e3%80%80%e5%92%8c%e8%a7%a3%e9%87%91%e4%b8%8a%e7%9c%8b165%e4%ba%bf/92617343</id>
     <title>Snapchat与美多州达协议　和解金上看165亿</title>
-    <updated>2027-01-01T05:21:50.170101+00:00</updated>
+    <updated>2027-01-01T07:02:19.568217+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92617330.jpg%3Fver%3D0bb205ab&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92617330.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -674,11 +693,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e6%88%98%e7%81%ab%e3%80%81ai%e5%a8%81%e8%83%81%e4%b8%8e%e6%b0%94%e5%80%99%e7%81%be%e9%9a%be%e4%ba%a4%e7%bb%87%e3%80%80%e5%85%a8%e7%90%83%e5%91%8a%e5%88%ab%e5%8a%a8%e8%8d%a12026%e5%b9%b4/92617231</id>
     <title>战火、AI威胁与气候灾难交织　全球告别动荡2026年</title>
-    <updated>2027-01-01T05:21:50.170101+00:00</updated>
+    <updated>2027-01-01T07:02:19.568217+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92617218.jpg%3Fver%3D00cceb7b&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92617218.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -741,11 +760,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e5%8d%b0%e5%b0%bc%e7%88%aa%e5%93%87%e5%b2%9b%e5%a4%96%e6%b5%b7%e5%9c%b0%e9%9c%87%e3%80%80usgs%ef%bc%9a%e8%a7%84%e6%a8%a16%2e1/92617131</id>
     <title>印尼爪哇岛外海地震　USGS：规模6.1</title>
-    <updated>2027-01-01T05:21:50.170101+00:00</updated>
+    <updated>2027-01-01T07:02:19.568217+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92617118.jpg%3Fver%3D08351f94&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92617118.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -764,11 +783,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e4%bc%8a%e6%9c%97%e5%ae%98%e5%aa%92%ef%bc%9a%e4%bb%a5%e8%89%b2%e5%88%97%e6%98%af%e5%be%b7%e9%bb%91%e5%85%b0%e8%bf%91%e9%83%8a%e7%a7%91%e5%ad%a6%e5%ae%b6%e6%9a%97%e6%9d%80%e6%a1%88%e4%b8%bb%e8%b0%8b/92617084</id>
     <title>伊朗官媒：以色列是德黑兰近郊科学家暗杀案主谋</title>
-    <updated>2027-01-01T05:21:50.170101+00:00</updated>
+    <updated>2027-01-01T07:02:19.568217+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92617071.jpg%3Fver%3D414c0089&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92617071.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -787,11 +806,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/axios%e4%b8%8e%e7%ba%bd%e6%97%b6%ef%bc%9a%e5%b7%9d%e6%99%ae%e6%ad%a3%e8%80%83%e8%99%91%e5%af%b9%e4%bc%8a%e6%9c%97%e5%8f%91%e5%8a%a8%e6%96%b0%e4%b8%80%e6%b3%a2%e6%94%bb%e5%87%bb/92616972</id>
     <title>Axios与纽时：川普正考虑对伊朗发动新一波攻击</title>
-    <updated>2027-01-01T05:21:50.170101+00:00</updated>
+    <updated>2027-01-01T07:02:19.568217+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92616959.jpg%3Fver%3D929afd51&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92616959.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -818,11 +837,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e7%be%8e%e7%a9%ba%e8%a2%ad%e4%bf%83%e7%bb%88%e7%bb%93%e5%85%b1%e4%ba%a7%e7%bb%9f%e6%b2%bb%e3%80%80%e5%8f%a4%e5%b7%b4%e6%80%bb%e7%bb%9f%e8%aa%93%e4%b8%8d%e5%b1%88%e8%86%9d/92616928</id>
     <title>美空袭促终结共产统治　古巴总统誓不屈膝</title>
-    <updated>2027-01-01T05:21:50.170101+00:00</updated>
+    <updated>2027-01-01T07:02:19.568217+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92616915.jpg%3Fver%3D175f2cdf&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92616915.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -847,11 +866,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e5%b0%bc%e5%9d%a6%e9%9b%85%e8%83%a1%e6%8b%92%e8%bf%81%e5%87%ba%e6%80%bb%e7%90%86%e5%ae%98%e9%82%b8-%e4%bb%a5%e8%89%b2%e5%88%97%e6%96%b0%e6%80%bb%e7%90%86%e8%a2%ab%e8%bf%ab%e4%bd%8f%e9%a5%ad%e5%ba%97/92616689</id>
     <title>尼坦雅胡拒迁出总理官邸 以色列新总理被迫住饭店</title>
-    <updated>2027-01-01T05:21:50.170101+00:00</updated>
+    <updated>2027-01-01T07:02:19.568217+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92616676.jpg%3Fver%3D46576906&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92616676.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -878,11 +897,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e5%b7%9d%e6%99%ae%ef%bc%9a%e7%9b%b8%e4%bf%a1%e6%99%ae%e4%b8%81%e5%b8%8c%e6%9c%9b%e7%bb%93%e6%9d%9f%e4%b9%8c%e5%85%8b%e5%85%b0%e6%88%98%e4%ba%89/92616007</id>
     <title>川普：相信普丁希望结束乌克兰战争</title>
-    <updated>2027-01-01T05:21:50.170101+00:00</updated>
+    <updated>2027-01-01T07:02:19.568217+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92615994.jpg%3Fver%3D493dd70e&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92615994.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -915,11 +934,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e5%8f%a4%e5%b7%b4%e6%80%bb%e7%bb%9f%e9%a9%b3%e6%96%a5%e5%b7%9d%e6%99%ae%e8%af%b4%e6%b3%95%e3%80%80%e7%a7%b0%e6%97%a0%e4%ba%ba%e6%9c%ba%e4%bb%8e%e6%9c%aa%e5%a8%81%e8%83%81%e7%be%8e%e5%9b%bd/92615687</id>
     <title>古巴总统驳斥川普说法　称无人机从未威胁美国</title>
-    <updated>2027-01-01T05:21:50.170101+00:00</updated>
+    <updated>2027-01-01T07:02:19.568217+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92615674.jpg%3Fver%3D52dd6828&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92615674.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -944,11 +963,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e8%8e%ab%e6%96%af%e7%a7%91%ef%bc%9a%e4%bf%84%e4%b9%8c%e7%be%8e%e5%9b%bd%e6%96%a1%e6%97%8b%e4%b8%8b%e5%86%8d%e5%90%84%e6%8d%a2350%e5%90%8d%e6%88%98%e4%bf%98/92615701</id>
     <title>莫斯科：俄乌美国斡旋下再各换350名战俘</title>
-    <updated>2027-01-01T05:21:50.170101+00:00</updated>
+    <updated>2027-01-01T07:02:19.568217+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92615688.jpg%3Fver%3Dbe9185ee&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92615688.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -967,11 +986,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e5%87%86%e5%86%9b%e4%ba%8b%e7%bb%84%e7%bb%87%e4%bb%8e%e8%a1%a3%e7%b4%a2%e6%af%94%e4%ba%9a%e6%94%bb%e5%85%a5%e8%8b%8f%e4%b8%b9%e3%80%80%e8%8b%b1%e5%9b%bd%e8%a1%a8%e8%be%be%e5%85%b3%e5%88%87/92615299</id>
     <title>准军事组织从衣索比亚攻入苏丹　英国表达关切</title>
-    <updated>2027-01-01T05:21:50.170101+00:00</updated>
+    <updated>2027-01-01T07:02:19.568217+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92615286.jpg%3Fver%3D55da49eb&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92615286.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -994,11 +1013,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e6%b3%bd%e4%bc%a6%e6%96%af%e5%9f%ba%ef%bc%9a%e6%96%b0%e5%b9%b4%e5%81%9c%e7%81%ab%e7%94%9f%e6%95%88%e5%89%8d%e3%80%80%e4%bf%84%e5%86%9b%e5%8f%91%e5%b0%84%e9%80%be50%e6%9e%9a%e9%a3%9e%e5%bc%b9%e6%94%bb%e4%b9%8c/92615063</id>
     <title>泽伦斯基：新年停火生效前　俄军发射逾50枚飞弹攻乌</title>
-    <updated>2027-01-01T05:21:50.170101+00:00</updated>
+    <updated>2027-01-01T07:02:19.568217+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92615050.jpg%3Fver%3Df237edf4&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92615050.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -1015,11 +1034,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e4%bf%84%e5%86%9b%e8%a2%ad%e5%87%bb%e4%b9%8c%e5%85%8b%e5%85%b0%e8%83%bd%e6%ba%90%e7%b3%bb%e7%bb%9f%e3%80%80%e5%85%8b%e5%88%a9%e7%a6%8f%e6%b4%9b%e5%81%9c%e7%94%b5%e6%95%b0%e7%99%be%e7%9f%bf%e5%b7%a5%e5%8f%97%e5%9b%b0/92615077</id>
     <title>俄军袭击乌克兰能源系统　克利福洛停电数百矿工受困</title>
-    <updated>2027-01-01T05:21:50.170101+00:00</updated>
+    <updated>2027-01-01T07:02:19.568217+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92615064.jpg%3Fver%3Dcc111b02&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92615064.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -1040,11 +1059,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e5%9c%9f%e8%80%b3%e5%85%b6%e5%b0%86%e4%bf%84%e5%88%b6%e9%98%b2%e7%a9%ba%e7%b3%bb%e7%bb%9f%e6%92%a4%e5%87%ba%e5%a2%83%e5%86%85/92614924</id>
     <title>土耳其将俄制防空系统撤出境内</title>
-    <updated>2027-01-01T05:21:50.170101+00:00</updated>
+    <updated>2027-01-01T07:02:19.568217+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92614911.jpg%3Fver%3D5464f8f4&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92614911.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -1065,11 +1084,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e7%be%8e%e5%9b%bd%e6%94%bb%e5%87%bb%e5%8f%a4%e5%b7%b4%e5%9b%bd%e9%99%85%e8%b0%b4%e8%b4%a3%e3%80%80%e6%95%99%e5%ae%97%e5%90%81%e5%8f%8c%e6%96%b9%e5%b1%95%e5%bc%80%e5%bb%ba%e8%ae%be%e6%80%a7%e5%af%b9%e8%af%9d/92614601</id>
     <title>美国攻击古巴国际谴责　教宗吁双方展开建设性对话</title>
-    <updated>2027-01-01T05:21:50.170101+00:00</updated>
+    <updated>2027-01-01T07:02:19.568217+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92614588.jpg%3Fver%3Df68b99b6&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92614588.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -1094,11 +1113,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e5%be%b7%e5%9b%bd%e5%a4%a7%e6%a5%bc%e5%80%92%e5%a1%8c%e4%ba%8b%e6%95%85%e6%ad%bb%e4%ba%a1%e4%ba%ba%e6%95%b0%e5%8d%87%e8%87%b38%e4%ba%ba/92614448</id>
     <title>德国大楼倒塌事故死亡人数升至8人</title>
-    <updated>2027-01-01T05:21:50.170101+00:00</updated>
+    <updated>2027-01-01T07:02:19.568217+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92614435.jpg%3Fver%3Db5110f04&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92614435.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -1117,11 +1136,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e8%b5%b0%e7%a7%81%e3%80%81%e5%8d%ab%e7%94%9f%e3%80%81%e5%8a%a8%e4%bf%9d%e7%96%91%e8%99%91-%e6%97%a5%e6%9c%ac%e7%a8%bd%e6%9f%a5%e5%8a%a8%e7%89%a9%e5%92%96%e5%95%a1%e5%8e%85/92613872</id>
     <title>走私、卫生、动保疑虑 日本稽查动物咖啡厅</title>
-    <updated>2027-01-01T05:21:50.170101+00:00</updated>
+    <updated>2027-01-01T07:02:19.568217+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92613859.jpg%3Fver%3D782f6d35&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92613859.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -1172,13 +1191,13 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e6%97%85%e6%b8%b8%e8%b6%8b%e5%8a%bf/%e4%bc%8a%e6%9c%97%e6%88%98%e4%ba%89%e6%94%b9%e5%8f%98%e4%ba%86%e7%91%9e%e5%a3%ab%e4%ba%ba%e7%9a%84%e5%87%ba%e8%a1%8c%e6%a8%a1%e5%bc%8f/92608794</id>
     <title>伊朗战争改变了瑞士人的出行模式</title>
-    <updated>2027-01-01T05:21:50.170101+00:00</updated>
+    <updated>2027-01-01T07:02:19.568217+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
     <content type="html"><![CDATA[<p>伊朗战争正改变瑞士人的旅游选择。海湾国家旅游需求骤降，亚洲长途航班预订也曾受到冲击。越来越多瑞士旅客倾向选择直飞航班，宁愿支付更高票价，也不愿在迪拜、多哈等地转机。旅游业能否复苏，关键在于重建安全与信任。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F3c7d11dc6e134e263b53d48e3a19e4c7de74bc2a-92585565.jpg%3Fver%3D1a34ceae&q=75"/>
+<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/3c7d11dc6e134e263b53d48e3a19e4c7de74bc2a-92585565.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>2026年，瑞士人的旅行模式发生了很大的变化，伊朗战争在其中起了一定作用。</em>
 </p>
@@ -1194,7 +1213,7 @@
 </p>
 <p>在这种旅游偏好转变中，提供直飞亚洲航线的航空公司成为了主要受益者，例如瑞士国际航空(SWISS)、雪绒花航空(Edelweiss)、泰国航空和新加坡航空。对于许多旅客而言，避免在迪拜、多哈或阿布扎比中转已成为一个关键考量因素；他们甚至愿意支付更高的票价，以便直飞目的地。据业内人士分析，仅靠降低票价已不足以重新吸引游客，当务之急仍是恢复人们对航空旅行安全性和可靠性的信心。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75"/>
+<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75"/>
 </p>]]></content>
     <link href="https://www.swissinfo.ch/chi/%e6%97%85%e6%b8%b8%e8%b6%8b%e5%8a%bf/%e4%bc%8a%e6%9c%97%e6%88%98%e4%ba%89%e6%94%b9%e5%8f%98%e4%ba%86%e7%91%9e%e5%a3%ab%e4%ba%ba%e7%9a%84%e5%87%ba%e8%a1%8c%e6%a8%a1%e5%bc%8f/92608794"/>
     <summary>伊朗战争正改变瑞士人的旅游选择。海湾国家旅游需求骤降，亚洲长途航班预订也曾受到冲击。越来越多瑞士旅客倾向选择直飞航班，宁愿支付更高票价，也不愿在迪拜、多哈等地转机。旅游业能否复苏，关键在于重建安全与信任。</summary>
@@ -1203,11 +1222,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e7%be%8e%e7%a9%ba%e8%a2%ad%e5%8f%a4%e5%b7%b4%e3%80%80%e7%89%b5%e5%8a%a8%e5%85%b1%e5%92%8c%e5%85%9a2028%e6%8e%a5%e7%8f%ad%e5%b8%83%e5%b1%80/92613337</id>
     <title>美空袭古巴　牵动共和党2028接班布局</title>
-    <updated>2027-01-01T05:21:50.170101+00:00</updated>
+    <updated>2027-01-01T07:02:19.568217+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92613324.jpg%3Fver%3D4f918d70&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92613324.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -1254,11 +1273,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e7%be%8e%e7%a9%ba%e8%a2%ad%e5%8f%a4%e5%b7%b4%e5%bc%95%e5%9b%bd%e9%99%85%e5%8f%8d%e5%bc%b9%e3%80%80%e7%9b%9f%e5%8f%8b%e8%8b%b1%e6%b3%95%e4%b9%9f%e4%b8%8d%e6%8c%ba/92613323</id>
     <title>美空袭古巴引国际反弹　盟友英法也不挺</title>
-    <updated>2027-01-01T05:21:50.170101+00:00</updated>
+    <updated>2027-01-01T07:02:19.568217+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92613310.jpg%3Fver%3Dfbfacf6a&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92613310.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -1295,11 +1314,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e8%8b%b1%e5%9b%bd%e6%b5%b7%e4%ba%8b%e6%9c%ba%e6%9e%84%ef%bc%9a%e6%b2%99%e5%9b%bd%e7%82%bc%e6%b2%b9%e5%8e%82%e6%b2%b9%e8%bd%ae%e9%81%ad%e9%a3%9e%e5%b0%84%e7%89%a9%e5%87%bb%e4%b8%ad/92613193</id>
     <title>英国海事机构：沙国炼油厂油轮遭飞射物击中</title>
-    <updated>2027-01-01T05:21:50.170101+00:00</updated>
+    <updated>2027-01-01T07:02:19.568217+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92613180.jpg%3Fver%3De11fa8a8&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92613180.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -1314,83 +1333,5 @@
     <link href="https://www.swissinfo.ch/chi/%e8%8b%b1%e5%9b%bd%e6%b5%b7%e4%ba%8b%e6%9c%ba%e6%9e%84%ef%bc%9a%e6%b2%99%e5%9b%bd%e7%82%bc%e6%b2%b9%e5%8e%82%e6%b2%b9%e8%bd%ae%e9%81%ad%e9%a3%9e%e5%b0%84%e7%89%a9%e5%87%bb%e4%b8%ad/92613193"/>
     <summary>（法新社开罗30日电）  英国海事机构今天表示，一艘停靠沙乌地阿拉伯吉赞炼油厂的油轮遭不明飞射物击中，船员均安。沙国民防当局稍早曾对吉赞发布警报。</summary>
     <published>2026-12-30T07:20:03+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.swissinfo.ch/chi/%e8%b7%a8%e5%b9%b448%e5%b0%8f%e6%97%b6%e5%81%9c%e7%81%ab%e5%89%8d%e5%a4%95%e3%80%80%e4%bf%84%e7%bd%97%e6%96%af%e9%a3%9e%e5%bc%b9%e5%86%8d%e8%a2%ad%e4%b9%8c%e5%85%8b%e5%85%b0%e9%a6%96%e9%83%bd%e5%9f%ba%e8%be%85/92612983</id>
-    <title>跨年48小时停火前夕　俄罗斯飞弹再袭乌克兰首都基辅</title>
-    <updated>2027-01-01T05:21:50.170101+00:00</updated>
-    <author>
-      <name>SWI swissinfo.ch</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92612970.jpg%3Fver%3D14e41921&q=75"/>
-</p>
-<p align="center"><em>afp_tickers</em>
-</p>
-<p>（法新社基辅29日电）    俄罗斯今天在俄乌新年停火前夕以飞弹攻击乌克兰首都基辅，市中心传出多起爆炸声，时值乌克兰总统泽伦斯基持续警告俄军即将发动攻势之际。
-</p>
-<p>午夜时分，乌克兰空军警告弹道飞弹来袭，几分钟后防空警报大作，随即传出至少4起巨响。
-</p>
-<p>基辅市长克里契科（Vitali Klitschko）表示，第聂伯河（Dnipro River）东岸两处地点遭击中。
-</p>
-<p>俄罗斯与乌克兰即将进入由美国斡旋的48小时停火，这是耶诞与新年停火协议中的第2阶段，预定格林威治时间30日21时01分（台湾时间31日凌晨5时01分）生效。
-</p>
-<p>尽管双方同意暂时停止攻击，但针对长期停火或结束战争，协议仍没有任何进展。
-</p>
-<p>这是第二次世界大战以来欧洲最血腥的战事，泽伦斯基（Volodymyr Zelenskyy）连日警告，俄罗斯将在停火前对乌克兰发动大规模攻击，与耶诞停火前相同。
-</p>
-<p>基辅当局今天稍早已建议民众储备至少3天饮用水，同时泽伦斯基指出，莫斯科已准备好70枚飞弹随时发射。
-</p>
-<p>泽伦斯基在社群媒体表示：「俄罗斯正准备对我们的城市与社区发动另一波大规模袭击，就在新年与第2阶段停火前夕。」
-</p>]]></content>
-    <link href="https://www.swissinfo.ch/chi/%e8%b7%a8%e5%b9%b448%e5%b0%8f%e6%97%b6%e5%81%9c%e7%81%ab%e5%89%8d%e5%a4%95%e3%80%80%e4%bf%84%e7%bd%97%e6%96%af%e9%a3%9e%e5%bc%b9%e5%86%8d%e8%a2%ad%e4%b9%8c%e5%85%8b%e5%85%b0%e9%a6%96%e9%83%bd%e5%9f%ba%e8%be%85/92612983"/>
-    <summary>（法新社基辅29日电）  俄罗斯今天在俄乌新年停火前夕以飞弹攻击乌克兰首都基辅，市中心传出多起爆炸声，时值乌克兰总统泽伦斯基持续警告俄军即将发动攻势之际。</summary>
-    <published>2026-12-30T06:20:03+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.swissinfo.ch/chi/%e7%be%8e%e5%9b%bd%e7%a9%ba%e8%a2%ad%e5%8f%a4%e5%b7%b4%e5%bc%95%e5%8f%91%e6%b0%91%e4%bc%97%e6%81%90%e6%85%8c%e3%80%80%e6%b8%b4%e6%9c%9b%e6%94%b9%e5%8f%98%e5%8d%b4%e5%ae%b3%e6%80%95%e6%88%98%e7%81%ab%e6%89%a9%e5%a4%a7/92612924</id>
-    <title>美国空袭古巴引发民众恐慌　渴望改变却害怕战火扩大</title>
-    <updated>2027-01-01T05:21:50.170101+00:00</updated>
-    <author>
-      <name>SWI swissinfo.ch</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92612911.jpg%3Fver%3Da1f71b93&q=75"/>
-</p>
-<p align="center"><em>afp_tickers</em>
-</p>
-<p>（法新社卡萨布兰加29日电）    美国空袭古巴后，当地民众陷入不安与恐惧。面对停电、粮食短缺、物价飙涨等长期困境，许多人渴望国家改变，却又担心美国军事行动引发更大规模的政治动荡与战争，让原本艰难的生活雪上加霜。
-</p>
-<p>美军轰炸后的那一晚，李维罗（Amada Rivero）与家中另外4名成员，挤在哈瓦那（Havana）港口附近卡萨布兰卡（Casablanca）郊区一张床上过夜。
-</p>
-<p>她们住在一栋简陋的木造房屋，屋顶铺着锌板，不幸的是，住宅紧邻一处军事设施，而这处设施正是美军28日空袭的主要目标之一。
-</p>
-<p>如今，任何细微声响都会让李维罗受到惊吓，夜幕降临更让她担心是否会有下一波空袭。
-</p>
-<p>这名66岁的家庭主妇告诉法新社：「我只要一走上街，大家就说美国还会再攻击。这个国家有谁能这样生活？没有人！」
-</p>
-<p>她强忍泪水，一边与姊妹整理家务，表示「我们甚至连安安稳稳吃一片面包都办不到」。
-</p>
-<p>这波空袭为古巴民众带来艰困一年的再一次打击。古巴人口估计约800万至1000万人，但由于大规模人口外移，实际人数难以确定。
-</p>
-<p>美国长达一年的石油封锁，导致古巴似乎永无止境的停电、粮食与药品短缺，以及公共服务体系日益崩坏。
-</p>
-<p>白宫对于轰炸古巴的原因，以及是否会发动更多攻击，释出的讯息相互矛盾。美国总统川普形容，这次轰炸是一次「精准」打击，目的是消除古巴无人机计画所构成的威胁。
-</p>
-<p>同时，川普也谈到要结束古巴共产党在哈瓦那长达70年的执政。
-</p>
-<p>对67岁的耶南德兹（Anais Hernandez）而言，担心美军再次发动攻击的恐惧，与日常生活困境带来的疲惫交织在一起。她表示：「如果真的有事情要发生，那就让它发生吧，因为这种局面必须得到解决。」
-</p>
-<p>她说：「我担心美国人会再次攻击，但同样可怕的是，我们不知道还要在这个国家继续挣扎多久，这种不确定性令人难以忍受。」
-</p>
-<p>空袭隔天，卡车正忙着将一处遭轰炸军事设施的瓦砾运走。一名男子经过时大骂：「美国佬都是混蛋！」
-</p>
-<p>72岁的教师阿科斯塔（Onelia Margarita Acosta）正试图让生活恢复一点正常。她将刚洗好的衣服晾在自家屋顶。她身后，一处军事仓库的墙面仍清楚可见遭轰炸后留下的痕迹。
-</p>
-<p>她表示，邻近一些80多岁的长者在空袭后，已逃往其他地方投靠亲戚，因为受到惊吓而不敢回到家中。
-</p>
-<p>不过，她相信不会再有下一波攻击，即使真的再次遭到攻击，「我们也已经做好警戒」。（编译：徐睿承）
-</p>]]></content>
-    <link href="https://www.swissinfo.ch/chi/%e7%be%8e%e5%9b%bd%e7%a9%ba%e8%a2%ad%e5%8f%a4%e5%b7%b4%e5%bc%95%e5%8f%91%e6%b0%91%e4%bc%97%e6%81%90%e6%85%8c%e3%80%80%e6%b8%b4%e6%9c%9b%e6%94%b9%e5%8f%98%e5%8d%b4%e5%ae%b3%e6%80%95%e6%88%98%e7%81%ab%e6%89%a9%e5%a4%a7/92612924"/>
-    <summary>（法新社卡萨布兰加29日电）  美国空袭古巴后，当地民众陷入不安与恐惧。面对停电、粮食短缺、物价飙涨等长期困境，许多人渴望国家改变，却又担心美国军事行动引发更大规模的政治动荡与战争，让原本艰难的生活雪上加霜。</summary>
-    <published>2026-12-30T05:50:02+00:00</published>
   </entry>
 </feed>

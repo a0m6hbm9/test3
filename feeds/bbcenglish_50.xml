@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2027-01-01T04:10:27+00:00</updated>
+  <updated>2027-01-01T06:39:10+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -14,10 +14,10 @@
     <id>https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo</id>
     <title>Watch: Fireworks, drones and bell tolling at new year celebrations across the world</title>
     <updated>2026-12-31T22:01:34+00:00</updated>
-    <content type="html"><![CDATA[<p>Asia, Middle East, Africa and large parts of Europe have welcomed 2027.
+    <content type="html"><![CDATA[<p>Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo"/>
-    <summary>Asia, Middle East, Africa and large parts of Europe have welcomed 2027.</summary>
+    <summary>Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.</summary>
     <published>2026-12-31T22:01:34+00:00</published>
   </entry>
   <entry>
@@ -31,24 +31,24 @@
     <published>2027-01-01T00:03:35+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw0778394981o</id>
-    <title>At least 60 dead after avalanche buries Kashmir village</title>
-    <updated>2027-01-01T01:43:18+00:00</updated>
-    <content type="html"><![CDATA[<p>The recovery of bodies "is proving difficult" because of extreme weather conditions, a minister has said.
+    <id>https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo</id>
+    <title>Storm Eric brings snow and strong winds with warnings issued for parts of UK on New Year's Day</title>
+    <updated>2027-01-01T04:01:24+00:00</updated>
+    <content type="html"><![CDATA[<p>Some snow, ice and strong winds are in the forecast as people celebrate the new year.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw0778394981o"/>
-    <summary>The recovery of bodies "is proving difficult" because of extreme weather conditions, a minister has said.</summary>
-    <published>2027-01-01T01:43:18+00:00</published>
+    <link href="https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo"/>
+    <summary>Some snow, ice and strong winds are in the forecast as people celebrate the new year.</summary>
+    <published>2027-01-01T04:01:24+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/c6j99epwepd4o</id>
-    <title>'They only want change' - One Cuban's hope for the future of the island</title>
-    <updated>2027-01-01T02:05:31+00:00</updated>
-    <content type="html"><![CDATA[<p>The BBC spoke to a Cuban man, born the year of the revolution, about life on the island nation, and what he hopes comes next after US strikes targeted the country in December.
+    <id>https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o</id>
+    <title>Two arrested after man dies in Slough triple stabbing</title>
+    <updated>2027-01-01T06:39:10+00:00</updated>
+    <content type="html"><![CDATA[<p>Another man is in hospital in a serious condition, while a woman suffered injuries to an arm, police say.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c6j99epwepd4o"/>
-    <summary>The BBC spoke to a Cuban man, born the year of the revolution, about life on the island nation, and what he hopes comes next after US strikes targeted the country in December.</summary>
-    <published>2027-01-01T02:05:31+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o"/>
+    <summary>Another man is in hospital in a serious condition, while a woman suffered injuries to an arm, police say.</summary>
+    <published>2027-01-01T06:39:10+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo</id>
@@ -81,6 +81,16 @@
     <published>2027-01-01T04:10:27+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cw0778394981o</id>
+    <title>At least 60 dead after avalanche buries Kashmir village</title>
+    <updated>2027-01-01T01:43:18+00:00</updated>
+    <content type="html"><![CDATA[<p>The recovery of bodies "is proving difficult" because of extreme weather conditions, a minister has said.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cw0778394981o"/>
+    <summary>The recovery of bodies "is proving difficult" because of extreme weather conditions, a minister has said.</summary>
+    <published>2027-01-01T01:43:18+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo</id>
     <title>Child killer Mary Bell has died</title>
     <updated>2026-12-31T21:54:34+00:00</updated>
@@ -91,34 +101,24 @@
     <published>2026-12-31T21:54:34+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo</id>
-    <title>Storm Eric to bring snow and strong winds as warnings issued for parts of UK on New Year's Day</title>
-    <updated>2027-01-01T04:01:24+00:00</updated>
-    <content type="html"><![CDATA[<p>Some snow, ice and strong winds are in the forecast as people celebrate the new year.
+    <id>https://www.bbc.co.uk/news/videos/c6j99epwepd4o</id>
+    <title>'They only want change' - One Cuban's hope for the future of the island</title>
+    <updated>2027-01-01T02:05:31+00:00</updated>
+    <content type="html"><![CDATA[<p>The BBC spoke to a Cuban man, born the year of the revolution, about life on the island nation, and what he hopes comes next after US strikes targeted the country in December.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo"/>
-    <summary>Some snow, ice and strong winds are in the forecast as people celebrate the new year.</summary>
-    <published>2027-01-01T04:01:24+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/c6j99epwepd4o"/>
+    <summary>The BBC spoke to a Cuban man, born the year of the revolution, about life on the island nation, and what he hopes comes next after US strikes targeted the country in December.</summary>
+    <published>2027-01-01T02:05:31+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq8jje2vvj7xo</id>
-    <title>Murder arrest as Battersea stab victim named</title>
-    <updated>2026-12-31T21:08:31+00:00</updated>
-    <content type="html"><![CDATA[<p>The victim has been named as Jason Ellington. He was found with stab wounds in  Battersea.
+    <id>https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo</id>
+    <title>Stop young people being 'left behind', archbishop to say in new year speech</title>
+    <updated>2027-01-01T00:23:20+00:00</updated>
+    <content type="html"><![CDATA[<p>Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq8jje2vvj7xo"/>
-    <summary>The victim has been named as Jason Ellington. He was found with stab wounds in  Battersea.</summary>
-    <published>2026-12-31T21:08:31+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw622g1xkmn2o</id>
-    <title>Tornado hits LA as powerful storm upends California New Year celebrations</title>
-    <updated>2027-01-01T02:52:11+00:00</updated>
-    <content type="html"><![CDATA[<p>Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw622g1xkmn2o"/>
-    <summary>Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.</summary>
-    <published>2027-01-01T02:52:11+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo"/>
+    <summary>Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.</summary>
+    <published>2027-01-01T00:23:20+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqlyyw01jx87o</id>
@@ -201,6 +201,16 @@
     <published>2026-12-31T22:07:12+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cw622g1xkmn2o</id>
+    <title>Tornado hits LA as powerful storm upends California New Year celebrations</title>
+    <updated>2027-01-01T02:52:11+00:00</updated>
+    <content type="html"><![CDATA[<p>Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cw622g1xkmn2o"/>
+    <summary>Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.</summary>
+    <published>2027-01-01T02:52:11+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo</id>
     <title>Actor Kiefer Sutherland facing charges in alleged assault on Uber driver</title>
     <updated>2027-01-01T01:08:55+00:00</updated>
@@ -209,16 +219,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo"/>
     <summary>Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.</summary>
     <published>2027-01-01T01:08:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo</id>
-    <title>Stop young people being 'left behind', archbishop to say in new year speech</title>
-    <updated>2027-01-01T00:23:20+00:00</updated>
-    <content type="html"><![CDATA[<p>Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo"/>
-    <summary>Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.</summary>
-    <published>2027-01-01T00:23:20+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo</id>

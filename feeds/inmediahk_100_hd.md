@@ -1,3 +1,147 @@
+### 平權低潮期的日常 2026年Ｇ點想告訴你的12個觀察與嘗試
+
+*2026-12-31 15:30｜G點電視*
+
+<div align="center"><img src="https://www.inmediahk.net/files/column_images/2026Recap_0.jpg"></div>
+
+製圖：Ｇ點電視 編輯：Mo
+
+2026年快要過去了。這一年，香港的平權運動經歷了不少低潮：立法會否決同性伴侶關係登記條例草案、同志遊行繼續停辦、一些熟悉的同志空間悄然結業……面對種種挫折，我們有時也會感到無力。但Ｇ點電視的成員們，依然在日常生活中，堅持著微小而重要的嘗試。
+
+這篇文章整理了2026年Ｇ點的12個觀察與嘗試。這些觀察來自我們的採訪、活動與日常對話；這些嘗試，則是我們在低潮期中，仍然選擇繼續前行的證明。願這些文字，能陪伴你在歲末回顧時，找到一點力量。
+
+1. 替代框架下的同性伴侶關係登記草案，最終被否決
+
+2026年，政府提出《同性伴侶關係登記條例草案》，以「替代框架」回應終審法院在岑子杰案中的裁決。草案建議設立登記機制，讓同性伴侶在醫療、身後事等範疇獲得有限權利。然而，草案在立法會二讀時被否決，政府隨後表示不會再提出新方案。
+
+Ｇ點電視曾訪問多位同志社群成員及法律學者，探討草案的不足與意義。有人認為，草案雖然不完美，但至少是踏出第一步；也有人批評，替代框架本身就是歧視，將同性伴侶置於次等地位。草案被否決後，許多同志感到失望與憤怒，但也有聲音提醒：平權的路從來不是一條直線，挫折之後，我們更需要彼此扶持，繼續發聲。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdottv.com%2Fmain%2Fwp-content%2Fuploads%2F2026%2F12%2F%25E5%259C%2596%25E7%2589%2587-9.png&q=75"></div><p align="center"><em>Ｇ點電視圖片</em></p>
+
+2. 同志家庭的故事，依然在日常中發生
+
+儘管制度未有進展，同志家庭的日常依然在香港各處發生。Ｇ點電視今年製作了 《我們這一家》系列影片 ，記錄三個同志家庭的生活：有育有子女的女同志伴侶，有跨代同住的男同志家庭，也有正在計劃生育的伴侶。
+
+這些故事提醒我們：家庭的定義，從來不應由制度壟斷。愛、照顧與承諾，才是家庭的核心。當我們看見同志家庭在日常中互相扶持、共同面對挑戰，我們便知道，平權不只是法律條文，更是每一個家庭的幸福。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdottv.com%2Fmain%2Fwp-content%2Fuploads%2F2026%2F12%2F%25E5%259C%2596%25E7%2589%2587-10.png&q=75"></div>
+
+3. 意見書資料庫，讓公眾聲音被看見
+
+在同性伴侶關係登記草案諮詢期間，Ｇ點電視設立了 意見書資料庫 ，收集市民提交的意見書，並將支持與反對的聲音整理公開。我們希望透過這個資料庫，讓公眾看見：支持平權的聲音，其實比想像中更多、更多元。
+
+資料庫收錄了來自不同背景的意見：有同志當事人分享親身經歷，有家長表達對子女的支持，也有專業人士從法律、醫療角度分析草案。這些聲音，構成了香港社會對平權議題的真實圖像。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdottv.com%2Fmain%2Fwp-content%2Fuploads%2F2026%2F12%2F%25E5%259C%2596%25E7%2589%2587-11.png&q=75"></div>
+
+4. 電影中的同志身影，依然動人
+
+2026年，多部同志題材電影在香港上映，包括 《超風》 、 《金馬影展同志電影專題》 等。Ｇ點電視的影評人為這些作品撰寫評論，探討電影如何呈現同志的愛、慾望與身份認同。
+
+電影是重要的文化載體。當同志故事在大銀幕上被看見、被討論，社會對同志的理解也會逐漸改變。我們相信，好的故事能跨越偏見，觸動人心。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdottv.com%2Fmain%2Fwp-content%2Fuploads%2F2026%2F12%2F%25E5%259C%2596%25E7%2589%2587-12.png&q=75"></div>
+
+5. 文學與藝術，記錄時代的情感
+
+今年，Ｇ點電視介紹了多部同志文學與藝術作品，包括 《觀自在》 、 《靛藍》 等。這些作品以文字與圖像，記錄了同志社群在不同時代的情感與掙扎。
+
+在 何韻詩 的音樂中，我們聽見堅持；在同志作家的文字中，我們看見自己。藝術讓我們在低潮期中，依然能感受到美與力量。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdottv.com%2Fmain%2Fwp-content%2Fuploads%2F2026%2F12%2F%25E5%259C%2596%25E7%2589%2587-13.png&q=75"></div>
+
+6. 社商共融指數，企業平權的進展與不足
+
+Ｇ點電視今年繼續關注 社商共融指數 ，探討企業在同志共融方面的表現。指數顯示，越來越多企業設立同志友善政策，但中小企的參與仍然不足，職場歧視問題依然存在。
+
+我們訪問了多位在職同志，了解他們在工作場所的處境。有人因為公司友善政策而敢於出櫃，也有人仍然需要隱藏身份。企業平權的路，仍然漫長。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdottv.com%2Fmain%2Fwp-content%2Fuploads%2F2026%2F12%2F%25E5%259C%2596%25E7%2589%2587-14.png&q=75"></div>
+
+7. 同志空間的消失與新生
+
+2026年，香港一些熟悉的同志空間相繼結業，包括 自己人 書店等。這些空間曾是同志社群聚會、交流的重要場所，它們的消失讓許多人感到惋惜。
+
+但與此同時，新的空間也在萌芽：有同志友善的咖啡店、共享工作空間，也有線上社群平台。Ｇ點電視記錄了這些變化，也訪問了空間經營者，了解他們在租金壓力與社會環境下的掙扎與堅持。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdottv.com%2Fmain%2Fwp-content%2Fuploads%2F2026%2F12%2F%25E5%259C%2596%25E7%2589%2587-15.png&q=75"></div>
+
+8. Pink Dot與同志遊行，形式在變，精神不變
+
+香港同志遊行自2020年起停辦，2026年依然未能復辦。然而， Pink Dot一點粉紅 活動繼續舉行，以嘉年華形式慶祝多元與包容。Ｇ點電視成員參與了今年的Pink Dot，記錄現場的歡樂與感動。
+
+雖然大型遊行未能舉行，但同志社群依然以不同形式現身：有小型聚會、藝術展覽、社區活動。我們相信，只要我們還在，驕傲的精神就不會消失。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdottv.com%2Fmain%2Fwp-content%2Fuploads%2F2026%2F12%2F%25E5%259C%2596%25E7%2589%2587-16.png&q=75"></div>
+
+9. 國際不再恐同日，連結全球同志運動
+
+每年5月17日是國際不再恐同日（IDAHO）。2026年，Ｇ點電視製作了專題，介紹世界各地同志運動的進展與挑戰，並訪問了在港的國際同志組織代表。
+
+全球同志運動的經驗告訴我們：平權的路雖然漫長，但只要堅持，改變終會發生。香港的同志社群並不孤單，我們與世界各地的朋友站在一起。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdottv.com%2Fmain%2Fwp-content%2Fuploads%2F2026%2F12%2F%25E5%259C%2596%25E7%2589%2587-17.png&q=75"></div>
+
+10. 移工嬌傲日，看見多重身份的交織
+
+今年11月，Ｇ點成員參與了 移工嬌傲日 ，與移工姊妹一起跳舞、唱歌。我們在活動中看見：移工女性同時面對種族、階級與性別的多重壓迫，而性小眾移工的處境更為複雜。
+
+這次參與提醒我們：平權運動不能只關注單一身份。當我們與移工社群站在一起，我們也在學習如何成為更好的盟友。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdottv.com%2Fmain%2Fwp-content%2Fuploads%2F2026%2F12%2F%25E5%259C%2596%25E7%2589%2587-18.png&q=75"></div>
+
+11. Ｇ點電視的工作坊與社區活動
+
+2026年，Ｇ點電視舉辦了多場工作坊，包括影像製作、寫作、性別議題討論等。我們走進社區，與不同背景的朋友交流，分享同志故事與平權理念。
+
+在工作坊中，我們看見年輕一代對性別議題的熱情與創意。他們用影像、文字、藝術，表達自己對多元與包容的想像。這讓我們相信，未來依然充滿希望。
+
+Ｇ點成員在工作坊中分享影像製作經驗。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdottv.com%2Fmain%2Fwp-content%2Fuploads%2F2026%2F12%2F%25E5%259C%2596%25E7%2589%2587-19.png&q=75"></div>
+
+12. 新聞速報與國際視野
+
+Ｇ點電視今年繼續製作 新聞速報 ，追蹤本地及國際同志新聞。我們報道了台灣同志婚姻的最新發展、檳城同志活動、世界盃中的同志議題等，讓讀者了解全球平權動態。
+
+我們也關注了 新亞研究所 的性別研究、 Pornhub 的同志內容政策等議題，探討性別與科技、學術的交織。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdottv.com%2Fmain%2Fwp-content%2Fuploads%2F2026%2F12%2F%25E5%259C%2596%25E7%2589%2587-20.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdottv.com%2Fmain%2Fwp-content%2Fuploads%2F2026%2F12%2F%25E5%259C%2596%25E7%2589%2587-21.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdottv.com%2Fmain%2Fwp-content%2Fuploads%2F2026%2F12%2F%25E5%259C%2596%25E7%2589%2587-22.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdottv.com%2Fmain%2Fwp-content%2Fuploads%2F2026%2F12%2F%25E5%259C%2596%25E7%2589%2587-23.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdottv.com%2Fmain%2Fwp-content%2Fuploads%2F2026%2F12%2F%25E5%259C%2596%25E7%2589%2587-24.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdottv.com%2Fmain%2Fwp-content%2Fuploads%2F2026%2F12%2F%25E5%259C%2596%25E7%2589%2587-25.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdottv.com%2Fmain%2Fwp-content%2Fuploads%2F2026%2F12%2F%25E5%259C%2596%25E7%2589%2587-26.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdottv.com%2Fmain%2Fwp-content%2Fuploads%2F2026%2F12%2F%25E5%259C%2596%25E7%2589%2587-27.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdottv.com%2Fmain%2Fwp-content%2Fuploads%2F2026%2F12%2F%25E5%259C%2596%25E7%2589%2587-28.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdottv.com%2Fmain%2Fwp-content%2Fuploads%2F2026%2F12%2F%25E5%259C%2596%25E7%2589%2587-29.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdottv.com%2Fmain%2Fwp-content%2Fuploads%2F2026%2F12%2F%25E5%259C%2596%25E7%2589%2587-30.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdottv.com%2Fmain%2Fwp-content%2Fuploads%2F2026%2F12%2F%25E5%259C%2596%25E7%2589%2587-31.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdottv.com%2Fmain%2Fwp-content%2Fuploads%2F2026%2F12%2F%25E5%259C%2596%25E7%2589%2587-32.png&q=75"></div>
+
+結語：在低潮期中，繼續日常的堅持
+
+2026年是平權運動的低潮期，但也是我們學習堅持的一年。12個觀察與嘗試，記錄了我們在挫折中依然選擇前行的足跡。
+
+願2027年，我們能繼續在日常生活中，實踐平權、傳播愛與包容。無論制度如何變化，我們的日常堅持，都是改變的種子。
+
+本文原刊於 Ｇ點電視 ，經作者授權轉載。文章內容僅代表作者個人觀點，不代表本網立場。
+
+
+---
 ### 西班牙網球女將布沙獲批「優才」 成為香港居民
 
 *2026-12-30 03:54｜獨媒報導*
@@ -1089,33 +1233,3 @@ DSE熱線接160通電話 平均5至6分鐘
 Pureverse聯合創辦人兼主席莊婉華表示，AI熱線旨在聆聽及陪伴，並不會提供感情意見或診斷。陳偉良則指，求助需要勇氣，部分人士未準備面對真人，或涉及敏感話題可即時向AI熱線求助。
 
 被問到DSE升學AI熱線平均僅約5分鐘通話時間，以及與真人服務的分別。陳偉良指5至6分鐘通話大致可協助服務對象梳理問題，有初步理解後再向社工尋求幫忙。他強調AI只是小助理，有助減省前線工作壓力，但真人輔導中的眼神、身體接觸、說話語氣，成效及溫度較大，故無法取代真人。
-
-
----
-### 民政事務總署招聘洩求職者電郵 私隱專員公署指屬人為錯誤涉1,800人
-
-*2026-12-23 08:57｜獨媒報導*
-
-<div align="center"><img src="https://www.inmediahk.net/files/column_images/20261223mlnbvgghfc_0.png"></div>
-
-【獨媒報導】民政事務總署昨日發送招聘確認電郵時，人員未有使用密件副本，使用副本發送，導致顯示其他收件人的電郵地址。私隱專員公署回覆《獨媒》查詢時表示，事故或影響約1,800人的電郵地址，事故起因為人為錯誤。公署同指民政事務總署會減少招聘群發電郵的收件人數目，實施雙人覆核機制，並提醒員工妥善處理個人資料及重溫相關指引。
-
-有網民昨晚在社交平台Threads表示，接獲民政事務總署的電郵，指署方第三科人員周二早上11時31分發送招聘確認電郵時，不當地顯示其他收件人的電郵地址，並就事件向其致歉。
-
-Threads圖片
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55724024756_46f6f96916_b.jpg&q=75"></div>
-
-民政事務總署：電郵無包含申請人任何其他資料 就事件致歉
-
-民政事務總署回覆傳媒查詢時承認事件，稱已就事故向個人資料私隱專員公署通報，並就涉事人員按紀律程序嚴肅跟進。署方稱正招聘非公務員合約制行政助理，協助招聘工作的人員在12月22日早上向申請者發出申請書覆函時，發出予部分申請人的電郵不當地顯示其他收件人的電郵地址，有關電郵並無包含相關申請人的任何其他資料。
-
-另外，民政事務總署表示已即日知會涉及的收件人，為事件由衷致歉，並已於同日就事件通報個人資料私隱專員公署。
-
-民政事務總署強調，部門高度重視保障個人資料，已即時檢視發送電郵的內部程序及加強員工指導，除了會按既定機制處理是次事件，亦會就涉事人員按紀律程序嚴肅跟進；署方同時已提醒所有同事必須謹慎處理涉及個人資料的檔案及通訊，防止同類事件再次發生。
-
-私隱專員公署指事故起因為人為錯誤 已實施雙人覆核機制
-
-私隱專員公署今日回覆《獨媒》查詢時表示，昨日接獲民政事務總署的資料外洩事故通報。公署指初步資料顯示，有關事故可能影響約1,800名人士的電郵地址，事故起因為人為錯誤。
-
-公署同指民政事務總署已通知所有受影響人士並採取預防措施，包括減少招聘群發電郵的收件人數目，實施雙人覆核機制，並提醒員工妥善處理個人資料及重溫相關指引。另外，私隱專員公署已根據既定機制就事故展開循規審查。
