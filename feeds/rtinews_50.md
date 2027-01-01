@@ -1,10 +1,22 @@
+### 新北捷運跨年夜破16萬人次 2026總運量也創新高
+
+*2027-01-01 12:25｜王育偉*
+
+[Rti央廣新聞] 昨天(31日)跨年夜，新北捷運4條路線連續營運42小時不打烊，運量突破16萬人次。新北捷運公司也公布202...
+
+昨天(31日)跨年夜，新北捷運4條路線連續營運42小時不打烊，運量突破16萬人次。新北捷運公司也公布2026年營運成果，4路線全年總運量逾3828萬人次，雙雙刷新公司成立以來最高紀錄。 迎接2027年，昨天跨年夜新北捷運4條路線包括環狀線、三鶯線、淡海及安坑輕軌共疏運16萬533人次，較前一年增加逾2萬人次，其中環狀線9萬7178人次、淡海輕軌2萬9593人次、安坑輕軌9409人次，首次加入跨年疏運的三鶯線也達2萬4353人次。 新北捷運公司總經理李政安昨天下午特別前往淡海輕軌機廠、行控中心及紅樹林站視察，了解跨年期間列車整備、車輛調度及人力部署情形，並慰勞第一線值勤人員。 李政安表示，新北捷運自通車以來，累積運量已達1億2401萬7457人次。隨捷運路網逐步完善，2026年12月平均每天約12.3萬人次搭乘。 新北捷運公司進一步指出，2026年4條路線全年總運量達3828萬4045人次，較2025年增加逾816萬人次，成長27.11%，日均運量首度突破10萬人次。 其中環狀線持續發揮串聯大台北地區捷運及鐵道路網轉乘效益，全年突破2500萬人次；淡海輕軌全年運量逾650萬人次；安坑輕軌透過十四張站銜接環狀線，全年運量約230萬人次，3條既有路線整體運量較前一年成長約13%。 值得注意的是，去年6月30日通車的三鶯線，短短半年就突破420萬人次，除了讓三峽、鶯歌地區居民通勤、就學更加便利，也讓民眾搭捷運就能走訪鶯歌陶瓷老街、三峽老街等特色景點，串聯在地生活圈及觀光商圈。
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
 ### 新就業群體規模擴大 中國國務院：推進參加社保
 
 *2027-01-01 12:19｜沈鎮江*
 
 [Rti央廣新聞] 中國國務院常務會議指出，新就業群體規模不斷擴大，研究推進參加社會保險有關工作，更好地保障勞動者權...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/c846c0db-10a3-4f87-9047-ce35054245d1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國國務院常務會議指出，新就業群體規模不斷擴大，研究推進參加社會保險有關工作，更好地保障勞動者權益。圖為在北京送餐的外送員。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2Fc846c0db-10a3-4f87-9047-ce35054245d1.jpg&q=75"></div><p align="center"><em>中國國務院常務會議指出，新就業群體規模不斷擴大，研究推進參加社會保險有關工作，更好地保障勞動者權益。圖為在北京送餐的外送員。</em></p>
 
 中國國務院常務會議指出，新就業群體規模不斷擴大，研究推進參加社會保險有關工作，更好地保障勞動者權益。中國社會常見的新就業群體包括外送員、網約車駕駛等從業人員。
 
@@ -30,7 +42,7 @@
 
 [Rti央廣新聞] 法國國際廣播電台（RFI）中文網報導，有人形容中國老年人比中年和年輕人更加「生龍活虎」，這說的是部...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/ebf4386c-c6ed-4bd3-98b0-55ea7337d356.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>外界預期，習近平在今年的21大仍會謀求連任。已經邁入74歲的習近平，21大結束後將為79歲。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2Febf4386c-c6ed-4bd3-98b0-55ea7337d356.jpg&q=75"></div><p align="center"><em>外界預期，習近平在今年的21大仍會謀求連任。已經邁入74歲的習近平，21大結束後將為79歲。</em></p>
 
 法國國際廣播電台（RFI）中文網報導，有人形容中國老年人比中年和年輕人更加「生龍活虎」，這說的是部分生活優裕的退休中國老人而不是中國官場生態。只不過，越來越多跡象顯示，中國官場生態也是如此。
 
@@ -80,7 +92,7 @@
 
 [Rti央廣新聞] 美國總統川普(Donald Trump)31日提及古巴未來的關鍵議題，表示他預期卡斯楚(Castro)家族將會離開古巴。...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/b73e4de7-41b9-431d-a6c9-fe16741955d1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴外交部副部長德柯西奧(Carlos Fernandez de Cossio)表示，與美國「仍可能進行具建設性、認真且負責任的對話」。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2Fb73e4de7-41b9-431d-a6c9-fe16741955d1.jpg&q=75"></div><p align="center"><em>古巴外交部副部長德柯西奧(Carlos Fernandez de Cossio)表示，與美國「仍可能進行具建設性、認真且負責任的對話」。</em></p>
 
 美國總統川普(Donald Trump)31日提及古巴未來的關鍵議題，表示他預期卡斯楚(Castro)家族將會離開古巴。美國幾天前才剛發動轟炸攻勢，加劇了華盛頓的施壓要讓這個共產主義政府下台。
 
@@ -93,36 +105,6 @@
 德柯西奧發表這番談話之際，正值古巴31日增加在哈瓦那的軍力部署─儘管規模有限。士兵們在街道巡邏，軍車也駐守在革命博物館(Museum of the Revolution)與革命廣場(Revolution Square)等主要地點，除了閱兵以外，這種情況在古巴並不尋常。
 
 美國28日升高對古巴施壓，對哈瓦那的一處海軍造船廠發動黎明前空襲，造成1人受傷。川普在未提出證據下聲稱，古巴的飛彈與無人機計畫對美國本土構成了「直接威脅」。
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
-### AI帶動韓國2026年出口首破1兆美元 估躍全球第4
-
-*2027-01-01 11:25｜沈鎮江*
-
-[Rti央廣新聞] 韓國產業通商部今天（1日）發表2026年進出口動向，受惠於AI相關需求強勁，帶動半導體出口大幅成長，...
-
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/f0043027-d556-473b-abb7-baf11e9c44f0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韓國受惠於AI相關需求強勁，帶動半導體出口大幅成長，全年出口額年增68.2%，史上首次突破1兆美元，預估躍居全球第4大出口國，僅次於中國、美國及德國。</em></p>
-
-韓國產業通商部今天（1日）發表2026年進出口動向，受惠於AI相關需求強勁，帶動半導體出口大幅成長，全年出口額年增68.2%，史上首次突破1兆美元，預估躍居全球第4大出口國，僅次於中國、美國及德國。
-
-產業通商部表示，去年全年出口額較前一年增加68.2%，達1兆1931億美元；進口額增加24.7%，達7883億美元。貿易順差為4048億美元，刷新歷史最高紀錄，遠超過2017年創下的952億美元紀錄。
-
-根據世界貿易組織（WTO）統計，韓國2026年1月至9月出口額排名全球第5，不過考量韓國10月至12月亮眼的出口表現，以及主要國家的出口成長率等因素，預估全年出口額將史上首次躍居全球第4，僅次於中國、美國及德國（過去最高紀錄為2024年的第6名）。
-
-2026年20大主要出口品項中，有17項出口呈現成長，其中9項創下歷史最高紀錄。半導體（5342億美元、+208%）及電腦（629億美元、+358%）出口，受惠於AI相關需求擴大，帶動記憶體合約價上漲，呈現3位數的高成長率，雙雙刷新歷史最高紀錄，成為帶動全年出口成長的主要動力。
-
-另外，隨著韓國美妝（K-Beauty）、韓國食品（K-Food）等形象提升，化妝品（156億美元、+36%）及農漁食品（132億美元、+7%）出口雙雙刷新歷史最高紀錄。5大具發展潛力的消費品（化妝品、農漁食品、醫藥品、生活用品、時尚及服飾）出口額也史上首次突破500億美元。
-
-產業通商部長金正官表示，2026年即使面臨全球貿易保護主義蔓延及通商環境的不確定性，韓國企業仍透過不斷挑戰與創新，取得出口額突破1兆美元這項具有重要意義的成果。
-
-展望2027年，金正官表示，主要國家擴大貿易保護措施、全球供應鏈重組、地緣政治不確定性，及主要國家間產業與技術競爭加劇等，韓國出口面臨的外部環境預料仍相當嚴峻。
-
-不過他強調，政府將集中政策能量，致力解決韓國出口仍面臨的各項課題，確保出口突破1兆美元不僅是一次性成果，而能進一步帶動永續成長。
-
-金正官特別指出，在維持半導體產業遙遙領先的競爭優勢之際，也將強化汽車、造船等主力產業的競爭力，培育韓國消費品（K-消費品）等新的出口成長動能，降低出口過度集中於特定品項的情況，同時透過與主要貿易夥伴的產業、投資及通商合作，積極開拓新的出口市場。
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -1008,7 +990,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 政府個人化資料自主運用平台(MyData)遭駭客入侵，引發民眾擔心金融帳戶安全。金管會今天(31日)表示，目...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/f1d2b37d-9e8f-4025-900d-8e0c158f93f8.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>針對MyData 遭駭事件， 金管會表示，民眾若換身分證字號， 金融服務衝擊較大。資料照片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Ff1d2b37d-9e8f-4025-900d-8e0c158f93f8.jpg&q=75"></div><p align="center"><em>針對MyData 遭駭事件， 金管會表示，民眾若換身分證字號， 金融服務衝擊較大。資料照片。</em></p>
 
 政府個人化資料自主運用平台(MyData)遭駭客入侵，引發民眾擔心金融帳戶安全。 金管會 今天(31日)表示，目前並沒有金融機構系統受影響，也沒有銀行資料外洩，未接獲金融機構重大偶發事件通報。不過，若有民眾因保險起見更換身分證字號，對後續金融服務衝擊較大。
 
@@ -1034,7 +1016,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 普發現金時程出爐，財政部今天(23日)表示，明年1月20日至1月24日開放登記網站預登記，依身分證字號及居...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/77207d3e-6c55-4b1d-8116-e2cf22a7d34f.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2027年度「AI紅利全民共享」普發現金新台幣1萬元時程，1月20日起預登記、1月26日首批入帳，ATM與郵局領現則於2月中旬後陸續開放。(財政部提供)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F77207d3e-6c55-4b1d-8116-e2cf22a7d34f.jpg&q=75"></div><p align="center"><em>2027年度「AI紅利全民共享」普發現金新台幣1萬元時程，1月20日起預登記、1月26日首批入帳，ATM與郵局領現則於2月中旬後陸續開放。(財政部提供)</em></p>
 
 普發現金時程出爐，財政部今天(23日)表示，明年1月20日至1月24日開放登記網站預登記，依身分證字號及居留證號尾數分流，1月25日起全面開放「登記入帳」，1月26日為首批入帳日；ATM領現與郵局領現分別在2月15日及2月22日陸續開放，民眾可依意願選擇管道。
 
@@ -1062,7 +1044,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 2026-12-21 13:45(12-21 13:47更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261130000015.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261130000015.jpg&q=75"></div>
 
 台股21日終場上漲1083點，收在39520點，連續第4個交易日收紅。資料照片。
 
@@ -1078,7 +1060,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 2027年即將到來，金管會今天(29日)公布保險業六大新制，將陸續上路。涵蓋「數位資安防護、保單資訊揭露...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/a2517282-b08c-4551-873f-ebbad53bfba2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>金管會29日公布保險業6大新制。圖為保險局副局長蔡火炎。資料照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fa2517282-b08c-4551-873f-ebbad53bfba2.jpg&q=75"></div><p align="center"><em>金管會29日公布保險業6大新制。圖為保險局副局長蔡火炎。資料照。</em></p>
 
 2027年即將到來，金管會今天(29日)公布保險業六大新制，將陸續上路。涵蓋「數位資安防護、保單資訊揭露、弱勢借款紓困、機車駕訓獎勵」等四大民眾有感措施，以及「放寬創投持股限制、新增專案投資事業」2項引導保險資金挹注實體經濟的法規鬆綁，全面強化保戶權益與資金運用效率。
 
@@ -1102,7 +1084,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 為降低勞工從屋頂墜落、施工架倒塌等重大職災發生的風險，勞動部今天(22日)公告，明年元旦起，雇主在安...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/264c5ded-c0be-4c86-b332-ff55a19c5571.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>勞動部表示，明年元旦起，雇主在安排勞工從事法定危險作業前，必須先完成風險評估、做好安全防護，並向勞動檢查機構通報。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F264c5ded-c0be-4c86-b332-ff55a19c5571.jpg&q=75"></div><p align="center"><em>勞動部表示，明年元旦起，雇主在安排勞工從事法定危險作業前，必須先完成風險評估、做好安全防護，並向勞動檢查機構通報。</em></p>
 
 為降低勞工從屋頂墜落、施工架倒塌等重大職災發生的風險，勞動部今天(22日)公告，明年元旦起，雇主在安排勞工從事法定危險作業前，必須先完成風險評估、做好安全防護，並向勞動檢查機構通報。新制上路初期將有3個月的宣導及輔導期。
 
@@ -1128,7 +1110,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 美國總統川普24日表示，很快將簽署晶片出口管制法案。分析師指出，對台積電等以美系客戶為主的業者直接...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/5f19ffba-460d-4b54-a030-3fc85712f17e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>川普將簽晶片管制法，分析師指出，對台積電等以美系客戶為主的業者直接影響有限。示意圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F5f19ffba-460d-4b54-a030-3fc85712f17e.jpg&q=75"></div><p align="center"><em>川普將簽晶片管制法，分析師指出，對台積電等以美系客戶為主的業者直接影響有限。示意圖。</em></p>
 
 美國總統川普24日表示，很快將簽署晶片出口管制法案。分析師指出，對台積電等以美系客戶為主的業者直接影響有限，應關注中國與東南亞客戶及高階產品占比較高的台廠，且合規成本主要影響營業利益率而非毛利率。 外媒報導，美國這項針對人工智慧(AI)晶片與晶片製造設備的新出口限制一旦簽署生效，預料將加劇華府與北京之間的緊張關係。中國政府正在考慮，若這項法案成為法律，將對稀土出口實施廣泛的新限制，包括可能全面禁止出口。
 
@@ -1150,7 +1132,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 2026-12-31 18:31(12-31 18:33更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/9da541a9-b290-42a9-97df-3c0df77ec28a.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F9da541a9-b290-42a9-97df-3c0df77ec28a.jpg&q=75"></div>
 
 台灣中油31日表示，2027年1月民生、工業用戶天然氣價格不予調整。(圖：台灣中油臉書)
 

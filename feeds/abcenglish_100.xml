@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2027-01-01T04:25:17+00:00</updated>
+  <updated>2027-01-01T04:43:53+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,48 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/investigation-after-man-killed-by-suspected-homemade-firework/107549770</id>
+    <title>Man killed by suspected homemade firework on NYE</title>
+    <updated>2027-01-01T04:43:53+00:00</updated>
+    <content type="html"><![CDATA[<p>Police are investigating whether homemade fireworks caused the man's death.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/investigation-after-man-killed-by-suspected-homemade-firework/107549770"/>
+    <summary>Police are investigating whether homemade fireworks caused the man's death.</summary>
+    <category term="Explosions"/>
+    <category term="Police"/>
+    <published>2027-01-01T04:43:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/perth-weather-wa-faces-hot-start-to-the-new-year/107549594</id>
+    <title>Perth's hottest day this summer forecast as West Aussies welcome 2027</title>
+    <updated>2027-01-01T04:42:15+00:00</updated>
+    <author>
+      <name>Lauren Smith and Nikki Bailey</name>
+    </author>
+    <content type="html"><![CDATA[<p>Perth is in for its hottest day of this summer so far with a scorching 42 degrees Celsius forecast tomorrow, as a heatwave continues to sweep over the north of the state.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/perth-weather-wa-faces-hot-start-to-the-new-year/107549594"/>
+    <summary>Perth is in for its hottest day of this summer so far with a scorching 42 degrees Celsius forecast tomorrow, as a heatwave continues to sweep over the north of the state.</summary>
+    <category term="Weather"/>
+    <category term="Weather Warnings"/>
+    <category term="Weather Forecasts"/>
+    <category term="Community and Cultural Events"/>
+    <published>2027-01-01T04:42:15+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/australia-men-and-women-qualify-cricket-la-olympics/107550078</id>
+    <title>Aussie cricketers confirm spot in LA 2028 Olympic Games</title>
+    <updated>2027-01-01T04:36:02+00:00</updated>
+    <content type="html"><![CDATA[<p>There was never much doubt that the men's and women's teams would feature as the sport returns to the Olympics after more than a century's absence, but they will nevertheless be pleased to have it confirmed.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/australia-men-and-women-qualify-cricket-la-olympics/107550078"/>
+    <summary>There was never much doubt that the men's and women's teams would feature as the sport returns to the Olympics after more than a century's absence, but they will nevertheless be pleased to have it confirmed.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <category term="Olympic Games"/>
+    <published>2027-01-01T04:36:02+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/sa-premier-says-mile-end-death-in-custody-footage-confronting/107549548</id>
     <title>Death-in-custody arrest footage 'confronting', SA premier says</title>
@@ -52,7 +94,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/nt-bom-tropical-low-moderate-chance-cyclone/107549724</id>
-    <title>Moderate chance of cyclone developing in NT's Gulf of Carpentaria</title>
+    <title>Tropical low developing over NT with heavy rainfall forecast</title>
     <updated>2027-01-01T04:05:45+00:00</updated>
     <author>
       <name>Grace Atta</name>
@@ -67,7 +109,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/sydney-mum-and-son-mint-australias-first-coin-for-2027/107549128</id>
-    <title>Sydney mum and son mint Australia's first coin for 2027</title>
+    <title>First coins of 2027 celebrate pollinators of Australia</title>
     <updated>2027-01-01T04:05:18+00:00</updated>
     <author>
       <name>Caitlin Maloney</name>
@@ -159,7 +201,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/woman-faces-court-accused-of-defrauding-man-of-million-dollars/107548644</id>
-    <title>Woman accused of defrauding man of $1.1m over six years</title>
+    <title>Woman accused of defrauding 73yo man of $1.1m over six years</title>
     <updated>2027-01-01T03:00:51+00:00</updated>
     <author>
       <name>Lauren Pezet</name>
@@ -234,15 +276,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/tas-nye-assault-leaves-man-in-serious-condition-0101/107549376</id>
-    <title>Four men in custody over alleged New Year's assault at Devonport</title>
+    <title>Man charged over alleged New Year's assault at Devonport</title>
     <updated>2027-01-01T00:21:12+00:00</updated>
     <author>
       <name>Jano Gibson</name>
     </author>
-    <content type="html"><![CDATA[<p>Four men are in police custody after a man was allegedly assaulted in one of several incidents under investigation after a night of revelry on New Year's Eve.
+    <content type="html"><![CDATA[<p>A man has been charged after another man was allegedly assaulted in one of several incidents under investigation after a night of revelry on New Year's Eve.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2027-01-01/tas-nye-assault-leaves-man-in-serious-condition-0101/107549376"/>
-    <summary>Four men are in police custody after a man was allegedly assaulted in one of several incidents under investigation after a night of revelry on New Year's Eve.</summary>
+    <summary>A man has been charged after another man was allegedly assaulted in one of several incidents under investigation after a night of revelry on New Year's Eve.</summary>
     <published>2027-01-01T00:21:12+00:00</published>
   </entry>
   <entry>
@@ -334,46 +376,5 @@
     <summary>As the Northern Territory grapples with high mental illness and suicide rates, the East Arnhem region is embracing Yolŋu-led solutions.</summary>
     <category term="Mental Health"/>
     <published>2026-12-31T21:53:31+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/wnbl-basketball-bendigo-spirit-townsville-fire/107549190</id>
-    <title>Spirit overcomes injury to clinch WNBL thriller against Fire</title>
-    <updated>2026-12-31T21:34:51+00:00</updated>
-    <content type="html"><![CDATA[<p>The Bendigo Spirit sends a warning shot to its WNBL rivals by ending Townsville Fire's 12-game winning streak.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/wnbl-basketball-bendigo-spirit-townsville-fire/107549190"/>
-    <summary>The Bendigo Spirit sends a warning shot to its WNBL rivals by ending Townsville Fire's 12-game winning streak.</summary>
-    <category term="WNBL"/>
-    <category term="Basketball"/>
-    <category term="Sport"/>
-    <published>2026-12-31T21:34:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/calls-for-road-safety-reset-after-2026-worst-road-deaths/107545490</id>
-    <title>After grim 2026, SA road safety advocates call for strategy rethink</title>
-    <updated>2026-12-31T21:31:44+00:00</updated>
-    <author>
-      <name>Thomas Kelsall</name>
-    </author>
-    <content type="html"><![CDATA[<p>Ninety-eight people lost their lives on South Australian roads last year, prompting calls for a "reset" in road safety strategy.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/calls-for-road-safety-reset-after-2026-worst-road-deaths/107545490"/>
-    <summary>Ninety-eight people lost their lives on South Australian roads last year, prompting calls for a "reset" in road safety strategy.</summary>
-    <category term="Road Accidents and Incidents"/>
-    <published>2026-12-31T21:31:44+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/north-stradbroke-island-weather-man-baz-brown-best-job-in-world/107489836</id>
-    <title>Baz's workday in paradise is over by 10am, but he never gets a day off</title>
-    <updated>2026-12-31T21:20:37+00:00</updated>
-    <author>
-      <name>Lucy Loram and Kirrin McKechnie</name>
-    </author>
-    <content type="html"><![CDATA[<p>Every day, without fail, Baz Brown sets off at 9am and follows a well-trodden path to collect rainfall, temperature and surf data for the Bureau of Meteorology. There are no sleep-ins or holidays, but he wouldn't change a thing.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/north-stradbroke-island-weather-man-baz-brown-best-job-in-world/107489836"/>
-    <summary>Every day, without fail, Baz Brown sets off at 9am and follows a well-trodden path to collect rainfall, temperature and surf data for the Bureau of Meteorology. There are no sleep-ins or holidays, but he wouldn't change a thing.</summary>
-    <category term="Weather"/>
-    <published>2026-12-31T21:20:37+00:00</published>
   </entry>
 </feed>

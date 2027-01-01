@@ -252,6 +252,40 @@ CSIS： 4处地点可能与中国的情报活动有关
 
 
 ---
+### 赶在民主党主掌国会前　川普华府高尔夫球场改建案获准
+
+*2027-01-01 03:32｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+（法新社华盛顿31日电） 美国总统川普盟友掌握多数席次的国家首都规划委员会，今天批准将华府一座历史悠久的公共高尔夫球场改建为可举办「锦标赛等级」球场。不过，这项计画引发法律争议，反对团体质疑改建将牺牲现有自行车道及步道。
+
+发表时间： 01/01/2027 - 04:32
+
+美国国家首都规划委员会（National Capital Planning Commission，NCPC）以7票对4票通过，允许川普翻新东波多马克高尔夫球场（East Potomac Golf Links）。这座公共球场收费相对低廉，改建后将具备举办大型职业高尔夫赛事的能力。
+
+这项计画是NCPC在除夕特别会议议程中，多项川普总统个人力推的建设计画之一。这场会议透过网路直播。
+
+其他列入议程的项目，还包括林肯纪念堂（Lincoln Memorial）前方的步道广场，以及重新粉刷位于白宫旁、具有历史价值的艾森豪行政办公大楼（Eisenhower Executive Office Building）。
+
+NCPC主席、白宫律师保莱塔（Mark Paoletta）表示，召开这场会议，是为了赶在1月3日国会控制权转变、川普盟友失去委员会多数席次之前，让这些建设计画获得批准。
+
+NCPC目前由川普盟友占据多数席次，过去也曾快速批准这位共和党籍总统提出的其他建设计画，包括在白宫兴建宴会厅，以及在首都兴建一座大型凯旋门。
+
+不过，随着新一届由民主党掌控的国会就职，两名民主党人士将取代委员会中的两名共和党成员，NCPC组成将随之改变。
+
+这场NCPC会议预料将持续到周末。每项建设计画都安排最多5小时讨论时间，另有数百人登记准备发表公开意见。
+
+川普试图在华府留下个人印记的作为已面临多起法律挑战。其中，原定兴建高约76公尺的凯旋门工程，已遭两名联邦法官下令暂停动工。
+
+东波多马克高尔夫球场的翻新计画也已进入司法程序。反对这项计画的团体，反对依规划移除目前环绕水岸高尔夫球场的自行车道与步道。
+
+至于白宫宴会厅的兴建工程，目前已取得相当进展。川普在法庭上援引国家安全为理由，争取这项工程获得批准。
+
+白宫发言人说，「没有任何一位总统比川普总统更致力于美化我们国家首都核心区域」，表示川普将继续以「极快的速度」推动相关工作。（编译：徐睿承）
+
+
+---
 ### 川普任命环保署长泽尔丁　兼任美国驻联合国代理大使
 
 *2027-01-01 02:32｜RFI - 法国国际广播电台*
@@ -282,7 +316,7 @@ CSIS： 4处地点可能与中国的情报活动有关
 
 *2027-01-01 02:06｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 （法新社蒙特娄31日电） 美国与加拿大贸易摩擦再度升高。加拿大总理卡尼今天抨击美国对加拿大制汽车和零组件提高关税，称「完全没有正当理由」，并指控此举违反「美墨加贸易协定」，警告若新关税实施，加拿大将采取「适当行动」反制。
 
@@ -329,24 +363,6 @@ CSIS： 4处地点可能与中国的情报活动有关
 法兰克福股市今天休市，DAX指数全年上涨8.6%。
 
 巴黎CAC 40指数下跌0.3%，收报8377.92点，全年仅上涨2.8%。
-
-
----
-### 英法股市2026年封关日　开盘走势不一
-
-*2026-12-31 13:02｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-（法新社伦敦31日电） 过去1年，全球金融市场历经人工智慧（AI）投资热潮、地缘政治危机及全球主要央行纷纷升息造成的震荡，英法股市在今天2026年最后一个交易日开盘走势不一。
-
-将 RFI 添加到 Google 收藏夹中
-
-以便在搜索结果中优先显示 RFI 的内容。
-
-伦敦FTSE 100指数开盘大致持平，开在10947.51点，2026年迄今累计涨幅约10%。
-
-巴黎CAC 40指数下跌0.6%，开在8352.65点。
 
 
 ---
@@ -3270,7 +3286,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 *2020-11-23 07:50｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 发表时间： 23/11/2020 - 08:50
 
@@ -3298,7 +3314,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 *2020-11-23 07:20｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 （法新社华盛顿22日电） 美国总统川普竞选阵营今天宣布，不再与律师鲍尔（Sidney Powell）合作。
 
@@ -3316,7 +3332,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 *2020-11-23 07:05｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 哥伦比亚一天两起攻击事件 至少13死2伤
 
@@ -3336,7 +3352,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 *2020-11-23 07:05｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 将 RFI 添加到 Google 收藏夹中
 
@@ -3356,7 +3372,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 磋商期限逼近 WTO努力催生渔业补贴禁令
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 发表时间： 23/11/2020 - 07:35
 
@@ -3382,7 +3398,7 @@ WTO成员国目前尚未能达成协议，随着期限逼近，谈判人员9月�
 
 *2020-11-22 16:20｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 发表时间： 22/11/2020 - 17:20
 
@@ -3408,7 +3424,7 @@ WTO成员国目前尚未能达成协议，随着期限逼近，谈判人员9月�
 
 *2020-11-22 16:20｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 发表时间： 22/11/2020 - 17:20
 
@@ -3442,7 +3458,7 @@ WTO成员国目前尚未能达成协议，随着期限逼近，谈判人员9月�
 
 沙国高官：沙乌地相信能与拜登维系友好关系
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 发表时间： 22/11/2020 - 16:50
 

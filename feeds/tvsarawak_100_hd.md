@@ -2,7 +2,7 @@
 
 *2027-01-01 04:06｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/PIXX-20250123-BERNAMA-PASAR-ORANGAWAM.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20250123-BERNAMA-PASAR-ORANGAWAM.jpg&q=75"></div>
 
 （吉隆坡1日讯）约800万名符合资格的大马人民，将从2027年1月8日起陆续获得每月慈悯基本援助金（SARA），根据不同资格类别，每月可领取50至250令吉。
 
@@ -30,7 +30,7 @@
 
 *2027-01-01 03:51｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-35-1.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-35-1.png&q=75"></div>
 
 （吉隆坡1日讯）首相拿督斯里安华指出，尽管面对全球地缘政治动荡及能源危机，大马经济依然保持稳健，为2026年画下句点。
 
@@ -54,7 +54,7 @@
 
 *2027-01-01 03:39｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/PIXX-20270101-KUCHING-NADIMBOKHARI-AMBANG-TYT-PREMIER-01.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20270101-KUCHING-NADIMBOKHARI-AMBANG-TYT-PREMIER-01.jpg&q=75"></div>
 
 （古晋1日讯）砂元首敦旺朱乃迪指出，多元种族、宗教与文化之间的团结与和谐，是砂拉越维持和平稳定、推动持续发展的重要基础。
 
@@ -84,7 +84,7 @@
 
 *2027-01-01 03:34｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/Screenshot-2027-01-01-113303.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FScreenshot-2027-01-01-113303.jpg&q=75"></div>
 
 （古晋1日讯）砂拉越将在2027年持续推动全面发展，重点加强基础设施建设、教育、生活费援助及扩大就业机会，进一步提升人民福祉。
 
@@ -134,7 +134,7 @@
 
 *2026-12-31 10:43｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-11.38.17-AM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-11.38.17-AM.jpeg&q=75"></div>
 
 （古晋31日讯）砂基本建设及港口发展部副部长（交通）拿督罗克强承诺，每年将拨出一笔款项，支持华小发展，为学生打造更舒适学习环境。
 
@@ -192,6 +192,30 @@ Orang ramai boleh menyertai kempen berkenaan melalui aplikasi myasnb atau hadir 
 
 
 ---
+### Hakisan pantai Maludam, Semarang perlu tindakan segera
+
+*2026-12-31 11:08｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-6.32.01-PM.jpeg&q=75"></div>
+
+MALUDAM, 31 Dis: Isu hakisan pantai di Tanjung Riong Maludam dan Pantai Semarang menjadi tumpuan perbincangan dalam mesyuarat serta lawatan tapak bersama Jabatan Pengairan dan Saliran (JPS) Sarawak di kawasan Parlimen Batang Lupar.
+
+Mesyuarat yang berlangsung di Perpustakaan Desa Kampung Hulu Maludam semalam dihadiri Ahli Parlimen Batang Lupar, Mohamad Shafizan Kepli bagi membincangkan permohonan tindakan segera menerusi pelaksanaan kerja-kerja kecemasan bagi menangani masalah hakisan pantai di kedua-dua kawasan berkenaan.
+
+Turut hadir ialah Ahli Dewan Undangan Negeri (ADUN) Lingga yang juga Timbalan Menteri Pembangunan Usahawan, Dayang Noorazah Awang Sohor dan ADUN Beting Maro, Awang Nashfarini Awang Sarbini.
+
+Hadir sama Pengarah JPS Sarawak, Datu Ahmad Denney Ahmad Fauzi, Pegawai Daerah Pusa, Hamdan Katang dan Residen Bahagian Betong, Datu Richard Michael Abunawas.
+
+Menurut Mohamad Shafizan, isu hakisan pantai berkenaan memerlukan perhatian serius kerana berpotensi menjejaskan kawasan pesisir pantai, persekitaran serta keselamatan dan kehidupan penduduk setempat.
+
+“Lawatan tapak turut diadakan bagi meninjau keadaan semasa di kawasan terjejas, selain mengenal pasti keperluan dan langkah penyelesaian yang bersesuaian.
+
+“Perbincangan bersama JPS Sarawak dan agensi berkaitan diharap dapat mempercepat tindakan susulan, khususnya pelaksanaan langkah kecemasan bagi mengurangkan kesan hakisan pantai,” katanya.
+
+Beliau berkata, usaha berkenaan penting bagi memastikan keselamatan penduduk terus terpelihara, selain melindungi kelestarian kawasan pesisir pantai di Parlimen Batang Lupar.-TVS
+
+
+---
 ### AirBorneo rekod 687,000 penumpang tahun pertama operasi
 
 *2026-12-31 07:27｜Atikah Norman*
@@ -224,27 +248,23 @@ Beliau turut merakamkan penghargaan kepada penumpang atas kepercayaan yang diber
 
 
 ---
-### Hakisan pantai Maludam, Semarang perlu tindakan segera
+### 王汇媛吁软硬体并重 学校发展兼顾教师福利
 
-*2026-12-31 11:08｜TVS*
+*2026-12-31 11:05｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-6.32.01-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-11.38.18-AM.jpeg&q=75"></div>
 
-MALUDAM, 31 Dis: Isu hakisan pantai di Tanjung Riong Maludam dan Pantai Semarang menjadi tumpuan perbincangan dalam mesyuarat serta lawatan tapak bersama Jabatan Pengairan dan Saliran (JPS) Sarawak di kawasan Parlimen Batang Lupar.
+（古晋31日讯）十哩中华公学校长王汇媛指出，学校发展必须软硬体并重，除了改善校园设施及教学环境，也应提升教学素质、加强团队合作及关注教职员福利。
 
-Mesyuarat yang berlangsung di Perpustakaan Desa Kampung Hulu Maludam semalam dihadiri Ahli Parlimen Batang Lupar, Mohamad Shafizan Kepli bagi membincangkan permohonan tindakan segera menerusi pelaksanaan kerja-kerja kecemasan bagi menangani masalah hakisan pantai di kedua-dua kawasan berkenaan.
+“教师是学校最重要资产之一，除了日常教学，也肩负各项校务工作，因此校方应尽可能照顾教职员福利与需求。”
 
-Turut hadir ialah Ahli Dewan Undangan Negeri (ADUN) Lingga yang juga Timbalan Menteri Pembangunan Usahawan, Dayang Noorazah Awang Sohor dan ADUN Beting Maro, Awang Nashfarini Awang Sarbini.
+王汇媛昨晚在十哩中华公学感恩联谊晚宴上致词时表示，该校创效至今已有81年，随着时代发展，校园设施及教学资源仍有待提升，需要社会各界持续支持。
 
-Hadir sama Pengarah JPS Sarawak, Datu Ahmad Denney Ahmad Fauzi, Pegawai Daerah Pusa, Hamdan Katang dan Residen Bahagian Betong, Datu Richard Michael Abunawas.
+她也希望新任砂基本建设及港口发展部副部长（交通）拿督罗克强，继续在校园建设、教学发展及教职员福利方面给予协助。
 
-Menurut Mohamad Shafizan, isu hakisan pantai berkenaan memerlukan perhatian serius kerana berpotensi menjejaskan kawasan pesisir pantai, persekitaran serta keselamatan dan kehidupan penduduk setempat.
+王汇媛同时感谢校董会顾问团多年来的支持，尤其是连续两年赞助校刊印刷经费，减轻校方经济负担。
 
-“Lawatan tapak turut diadakan bagi meninjau keadaan semasa di kawasan terjejas, selain mengenal pasti keperluan dan langkah penyelesaian yang bersesuaian.
-
-“Perbincangan bersama JPS Sarawak dan agensi berkaitan diharap dapat mempercepat tindakan susulan, khususnya pelaksanaan langkah kecemasan bagi mengurangkan kesan hakisan pantai,” katanya.
-
-Beliau berkata, usaha berkenaan penting bagi memastikan keselamatan penduduk terus terpelihara, selain melindungi kelestarian kawasan pesisir pantai di Parlimen Batang Lupar.-TVS
+她也对事业有成的校友不忘回馈母校感到欣慰，并期盼各方继续携手合作，为师生打造更优质学习及工作环境。
 
 
 ---
@@ -341,30 +361,6 @@ Beliau berkata, usaha berkenaan penting bagi memastikan keselamatan penduduk ter
 国家早期预警系统是一项采用小区广播系统（CBS）技术的全国预警系统，能向受影响地区内的手机同步发送紧急通知。
 
 这项技术通过电讯网络传递警报，用户无需下载任何应用程式或连接互联网。有关系统可用于发布水灾、暴风雨、恶劣天气及其他需要立即采取安全行动的威胁警报。
-
-
----
-### Jambatan kayu siap dibaik pulih, bantu lancarkan aliran air
-
-*2026-12-31 04:18｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-82.jpg&q=75"></div>
-
-SIBU, 31 Dis: Kerja-kerja membaik pulih sebuah jambatan kayu di kawasan Bawang Assan telah siap dilaksanakan bagi menangani masalah struktur jambatan serta menambah baik sistem perparitan di kawasan berkenaan.
-
-Ahli Dewan Undangan Negeri (ADUN) Bawang Assan Kevin Lau Kor Jie berkata, kerja pembaikan tersebut dilaksanakan di bawah seliaan Jabatan Pengairan dan Saliran (JPS) Sibu susulan aduan penduduk setempat mengenai keadaan jambatan berkenaan.
-
-Menurutnya, beliau bersama pasukannya sebelum ini telah membawa jurutera JPS meninjau keadaan jambatan tersebut selepas menerima maklum balas daripada penduduk.
-
-“Jambatan berkenaan mengalami mendapan sejak sekian lama menyebabkan kedudukannya menjadi rendah dan mudah ditenggelami air.
-
-“Saya gembira melihat kerja-kerja pembaikan telah selesai dan kedudukan jambatan tersebut kini ditinggikan,” katanya kepada pemberita ketika ditemui pada Rabu.
-
-Lau berkata, pembaikan itu bukan sahaja menangani masalah struktur jambatan, malah membolehkan aliran air melalui parit tanah menjadi lebih lancar, sekali gus mengurangkan halangan aliran air dan menambah baik sistem perparitan setempat.
-
-Beliau turut merakamkan penghargaan kepada JPS Sibu atas kerjasama erat dan komitmen yang diberikan dalam menangani permasalahan dibangkitkan penduduk.
-
-Katanya, beliau bersama pasukannya akan terus mendengar maklum balas rakyat, mengambil tindakan susulan serta bekerjasama rapat dengan agensi kerajaan berkaitan bagi menambah baik persekitaran kehidupan masyarakat setempat.
 
 
 ---
@@ -503,43 +499,3 @@ Katanya, beliau bersama pasukannya akan terus mendengar maklum balas rakyat, men
 刘可杰强调，解决地方民生问题，有赖于社区领袖、居民代表、服务团队及政府部门之间的紧密配合，唯有加强沟通与合作，才能有效推动各项改善措施落实。
 
 他表示，其服务团队将继续秉持服务社区的初心，积极倾听居民心声，持续跟进地方民生需求，并与相关政府部门保持紧密联系，为峇旺阿山区居民争取更完善基础设施，进一步改善生活环境。
-
-
----
-### 巫统质疑安华改组 内阁去留交特大决定
-
-*2026-12-31 08:47｜更新：2026-12-31 08:56｜Mui Chin Tay*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-31T071108.199.jpg&q=75"></div>
-
-（吉隆坡31日讯）巫统认为，首相拿督斯里安华日前宣布的小幅内阁改组，有违国家元首苏丹依布拉欣陛下谕令维持联邦政府现状的精神，并决定将是否继续留在内阁问题，交由明年1月9日召开的特别代表大会作出最终决定。
-
-巫统宣传主任拿督斯里阿莎丽娜昨晚在巫统最高理事会特别会议结束后发表文告，重申该党上述立场。
-
-“维持现状的意思非常明确，就是所有部长及副部长回到原有岗位，继续履行各自职责，延续政府在任期初宣誓就职时所确定的施政重点。”
-
-她指出，取消其中一个副首相职位及撤换高等教育部长的安排，同样不符合巫统所理解的维持现状原则，也有违小幅改组内阁精神。
-
-阿莎丽娜表示，根据巫统党章第8条文，代表大会是制定党内政策的最高决策机构。因此，有关内阁改组及该党接下来的立场，将交由明年1月9日召开的特别代表大会作出最终决定。
-
-她说，特别代表大会的通知已依据上届巫统代表大会代表名单，发给全国191个区部。
-
-“巫统也欢迎全国各区部妇女组、巫青团及女青团成员，以观察员身份出席大会。”
-
-回顾事件发展，国阵于本月21日以对首相安华失去信心为由，宣布撤回对团结政府的支持，旗下正副部长也相继辞职。
-
-国家元首随后于本月24日谕令正副部长继续留在联邦政府服务，以维护国家政治稳定及确保行政运作顺畅。
-
-国阵兼巫统主席拿督斯里阿末扎希于本月27日宣布，国阵将遵从国家元首谕令，旗下正副部长将重返联邦政府，继续履行职责。
-
-国家王宫于本月28日发表文告，宣布国家元首御准所有正副部长重返工作岗位，并同意首相提出的小幅内阁改组建议。
-
-不过，安华于本月29日宣布内阁小幅改组，阿末扎希不再担任副首相，转而获献议出任首相署部长，负责特别事务。
-
-安华解释，阿末扎希此前已辞去副首相职务，而有关辞呈也已获得国家元首御准。
-
-随着此次内阁人事调整，拿督阿玛法迪拉成为唯一副首相，而原任高等教育部长拿督斯里赞比里也卸下职务，由拿督鲁卡尼斯曼接任。
-
-同时，安华给予阿末扎希及其他获献议留任的巫统正副部长期限，要求他们最迟于今日（12月31日）明确表态，否则将被视为放弃有关职位。
-
-然而，随着巫统最高理事会决定将最终决定延至明年1月9日的特别代表大会，巫统正副部长在内阁的去留问题，仍有待进一步明朗化。

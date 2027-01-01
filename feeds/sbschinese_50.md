@@ -4,13 +4,13 @@
 
 從東帝汶到吉爾吉斯，最新旅遊數據顯示，澳洲人在選擇度假目的地方面越來越具冒險精神。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/b4/4a/d82f3733436eac114f20c07e4552/gettyimages-2239674420.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>A group of horses walking alongside mountains and a river.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fb4%2F4a%2Fd82f3733436eac114f20c07e4552%2Fgettyimages-2239674420.jpg&q=70"></div><p align="center"><em>A group of horses walking alongside mountains and a river.</em></p>
 
 澳洲人正計劃於 2027 年前往吉爾吉斯旅遊，當地是眾多備受澳洲人關注、自然景觀豐富的新興旅遊目的地之一。 Source: Getty / Twenty47studio
 
 Published 1 January 2027 2:59 pm
 
-Updated 31 min ago, 3:05 pm
+Updated 1 hr ago, 3:05 pm
 
 澳洲人仍然計劃前往峇里島及東京等熱門旅遊勝地，但旅遊公司表示，2027 年澳洲人對一些遠離傳統旅遊路線的目的地，興趣增長最為迅速。
 
@@ -20,7 +20,7 @@ Updated 31 min ago, 3:05 pm
 
 以下是澳洲人 2027 年的新興旅遊熱點。
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/b7/0b/91ff6a064f92a84594f44a116e0b/lesser-knowns-gaining-popularity.png?w=800&ssl=1&quality=75"></div><p align="center"><em>A table showing Skyscanner's trending travel destinations.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fb7%2F0b%2F91ff6a064f92a84594f44a116e0b%2Flesser-knowns-gaining-popularity.png&q=75"></div><p align="center"><em>A table showing Skyscanner's trending travel destinations.</em></p>
 
 旅遊搜尋平台 Skyscanner 表示，吉爾吉斯首都比什凱克 (Bishkek) 是澳洲人搜尋量增長最快的旅遊目的地，按年急升 877%。 Source: SBS
 
@@ -32,7 +32,7 @@ Skyscanner 指，這個中亞旅遊目的地以山間步道、騎馬遠足及高
 
 該公司亦錄得法國馬賽 (Marseille) 搜尋量增長 98%、菲律賓伊洛伊洛 (Iloilo) 增長 96%、澳洲本土豪勳爵島 (Lord Howe Island) 增長 95%，以及越南峴港 (Da Nang) 增長 81%。
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/6f/7a/384e94b24f93ae13222960b9bef5/expedia-best-value-destinations-3.png?w=800&ssl=1&quality=75"></div><p align="center"><em>A table showing travel data from Intrepid.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F6f%2F7a%2F384e94b24f93ae13222960b9bef5%2Fexpedia-best-value-destinations-3.png&q=75"></div><p align="center"><em>A table showing travel data from Intrepid.</em></p>
 
 Intrepid Travel 的越南旅行團錄得最多預訂，但東帝汶 (Timor-Leste) 及法羅群島 (Faroe Islands) 等地的 2027 年預訂量百分比增幅最大。 Source: SBS
 
@@ -44,7 +44,7 @@ Expedia 的住宿需求數據則呈現略為不同的情況。中國首都北京
 
 Skyscanner 的排名以搜尋活動為基礎，Expedia 則以住宿需求為依據，而 Intrepid 的數據來自旗下小型旅行團的預訂量。部份旅遊目的地原有的基數相對較小，因此可能錄得較大的百分比增幅。
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/26/b2/83f905eb426b9f97269ee3bfa7c3/destinations-gaining-popularity-1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>A graph showing Expedia's trending travel destinations.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F26%2Fb2%2F83f905eb426b9f97269ee3bfa7c3%2Fdestinations-gaining-popularity-1.png&q=75"></div><p align="center"><em>A graph showing Expedia's trending travel destinations.</em></p>
 
 北京位居 Expedia 的 2027 年澳洲人新興旅遊熱點榜首，住宿需求按年增長 105%。 Source: SBS
 
@@ -80,7 +80,7 @@ Skyscanner 增長最快的旅遊目的地亦反映類似趨勢。該公司指，
 
 Expedia 數據顯示，2027 年最受澳洲人歡迎的海外旅遊目的地仍是峇里島、東京、新加坡、倫敦及紐約。巴黎、大阪、曼谷及首爾亦是澳洲旅客需求最高的旅遊目的地之一。
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/0a/2a/8bc36d8e4b94b646e5bb6ebaa92f/destinations-most-populawr.png?w=800&ssl=1&quality=75"></div><p align="center"><em>A table showing the most popular travel destinations for Australians in 2027.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F0a%2F2a%2F8bc36d8e4b94b646e5bb6ebaa92f%2Fdestinations-most-populawr.png&q=75"></div><p align="center"><em>A table showing the most popular travel destinations for Australians in 2027.</em></p>
 
 峇里島、東京及新加坡仍位居 Expedia 的 2027 年澳洲人最熱門旅遊目的地排行榜前列。 Source: SBS
 
@@ -98,7 +98,7 @@ Intrepid 的預訂數據亦顯示，非傳統旅遊目的地日益受歡迎，�
 
 一些容易被忽略的簡單步驟，有助提高實現新年目標的機會。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/55/50/c5cf544e4782998b9409f1aa6a9b/gfx-311226-new-years-resolutions-header.png?w=800&ssl=1&quality=75"></div><p align="center"><em>artwork of a small open notebook with 2027 GOALS written in large letters above line-drawn pictures including a house, a pair of shoes, love hearts, dollar signs and gym weights. A pair of hands is holding the notebook open and the right hand has a pencil in it.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F55%2F50%2Fc5cf544e4782998b9409f1aa6a9b%2Fgfx-311226-new-years-resolutions-header.png&q=75"></div><p align="center"><em>artwork of a small open notebook with 2027 GOALS written in large letters above line-drawn pictures including a house, a pair of shoes, love hearts, dollar signs and gym weights. A pair of hands is holding the notebook open and the right hand has a pencil in it.</em></p>
 
 心理學家弗伯博士認為，審視自己希望日常生活出現哪些改變，是堅持實踐新年目標的關鍵。 Source: SBS, Getty / Issa Issyoku/ PrathanChorruangsak / Ayaulym Shakerimova
 
@@ -128,7 +128,7 @@ Flinders University 心理學家兼作家弗伯博士 (Dr Gareth Furber) 表示�
 
 他說：「或許你希望自己更有活力、與他人建立更多聯繫，或有更多時間進行戶外活動。了解甚麼對自己最重要，有助確保目標具有實際意義，而非僅僅成為待辦事項清單上的另一個項目。」
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/f0/9f/164a8ed04b4bb9a9724de65972fa/dr-gareth-furber-flinders-university.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>a man with a beard and a black tee shirt poses for a photo in a chair</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Ff0%2F9f%2F164a8ed04b4bb9a9724de65972fa%2Fdr-gareth-furber-flinders-university.jpg&q=75"></div><p align="center"><em>a man with a beard and a black tee shirt poses for a photo in a chair</em></p>
 
 弗伯博士教授及撰寫有關身心健康與行為改變的課題。 Credit: Flinders University
 
@@ -162,7 +162,7 @@ Flinders University 心理學家兼作家弗伯博士 (Dr Gareth Furber) 表示�
 
 美國政界人士表示，這項法例對美國汽車業的未來至關重要。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/fe/b7/d1d23e92422787a7abdd0095f1d9/china-cars-vehicles-trump.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>Cars and trucks parked at a port</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Ffe%2Fb7%2Fd1d23e92422787a7abdd0095f1d9%2Fchina-cars-vehicles-trump.jpg&q=70"></div><p align="center"><em>Cars and trucks parked at a port</em></p>
 
 中國電動車目前已面對美國超過 100% 的關稅。 Source: AP / Chinatopix
 
@@ -210,7 +210,7 @@ Updated 4 hrs ago, 12:05 pm
 
 兩名領袖展望 2027 年，均讚揚澳洲民眾對國家成功的貢獻。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/76/4c/8dd557af49b2ad535863622eb7ad/compo.png?w=800&ssl=1&quality=75"></div><p align="center"><em>A composite image of two middle-aged white men in suits, smiling</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F76%2F4c%2F8dd557af49b2ad535863622eb7ad%2Fcompo.png&q=75"></div><p align="center"><em>A composite image of two middle-aged white men in suits, smiling</em></p>
 
 艾巴尼斯 (左) 形容澳洲是「全球最好的國家」，泰勒 (右) 則形容澳洲人民「非同凡響」。 Source: AAP / Mick Tsikas
 
@@ -334,7 +334,7 @@ Published 31 December 2026 12:20 pm
 
 聯邦政府已對部份中國進口焊接鋼網，徵收反傾銷稅，調查認定的傾銷幅度介乎 28.5% 至 45.4%，以保護澳洲本地製造業，免受不公平價格競爭影響。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/92/09/3cd3fd5a483aba312411c39e122c/steel-mesh20210505001539835706-original.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>ABS BUILDING APPROVAL FIGURES</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F92%2F09%2F3cd3fd5a483aba312411c39e122c%2Fsteel-mesh20210505001539835706-original.jpg&q=75"></div><p align="center"><em>ABS BUILDING APPROVAL FIGURES</em></p>
 
 今次反傾銷措施涉及的焊接鋼網，廣泛用於住宅與建築工程，包括混凝土加固等。 Credit: AAPIMAGE
 
@@ -568,7 +568,7 @@ ABC 取得文件顯示，國際投資爭端解決中心已正式受理案件，�
 
 一名男子被指為中國政府從事間諜活動，包括監視澳洲官員和香港民主活動人士，因涉嫌外國干預罪行被捕。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/cb/2a/3722033a4825b3931cc1edaeb73d/spy-presser.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A police officer speaks at a press conference. The Australian Federal Police logo is behind her.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fcb%2F2a%2F3722033a4825b3931cc1edaeb73d%2Fspy-presser.jpg&q=75"></div><p align="center"><em>A police officer speaks at a press conference. The Australian Federal Police logo is behind her.</em></p>
 
 聯邦警察負責國家安全的副警務處長西雷克。 Source: AAP / Mick Tsikas
 
@@ -1204,7 +1204,7 @@ Updated 2 days ago, 6:56 pm
 
 Published 30 December 2026 3:05 pm
 
-Updated 2 days ago, 3:50 pm
+Updated 30 December 2026 3:50 pm
 
 世界各地不同社群，有各自的傳統習俗，相信透過特定儀式，能為新一年帶來好運、財富及新機遇。SBS 多種語言節目製作人，分享不同社群別具特色的新年慶祝方式。
 

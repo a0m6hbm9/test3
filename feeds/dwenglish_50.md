@@ -118,11 +118,11 @@ Drinking alcohol is part of everyday life in the Czech Republic. But given the t
 
 
 ---
-### India news: Scores feared dead after avalanche buries Kashmir village
+### India news: Dozens dead after avalanche buries Kashmir village
 
 *2026-12-31 09:38*
 
-More than 60 people are feared dead after an avalanche buried a village in Kashmir's Gurez valley. Heavy snowfall has disrupted rescue operations and stranded people across the Himalayan region.
+More than 60 people have died after an avalanche buried a village in Kashmir's Gurez Valley, a government minister said. Heavy snowfall has disrupted rescue operations and stranded people across the Himalayan region.
 
 標籤：News
 

@@ -1,3 +1,33 @@
+### Man killed by suspected homemade firework on NYE
+
+*2027-01-01 04:43*
+
+Police are investigating whether homemade fireworks caused the man's death.
+
+標籤：Explosions、Police
+
+
+---
+### Perth's hottest day this summer forecast as West Aussies welcome 2027
+
+*2027-01-01 04:42｜Lauren Smith and Nikki Bailey*
+
+Perth is in for its hottest day of this summer so far with a scorching 42 degrees Celsius forecast tomorrow, as a heatwave continues to sweep over the north of the state.
+
+標籤：Weather、Weather Warnings、Weather Forecasts、Community and Cultural Events
+
+
+---
+### Aussie cricketers confirm spot in LA 2028 Olympic Games
+
+*2027-01-01 04:36*
+
+There was never much doubt that the men's and women's teams would feature as the sport returns to the Olympics after more than a century's absence, but they will nevertheless be pleased to have it confirmed.
+
+標籤：Cricket、Sport、Olympic Games
+
+
+---
 ### Death-in-custody arrest footage 'confronting', SA premier says
 
 *2027-01-01 04:25*
@@ -28,7 +58,7 @@ Mitchell Starc has declared he wants to play Test cricket into at least next sum
 
 
 ---
-### Moderate chance of cyclone developing in NT's Gulf of Carpentaria
+### Tropical low developing over NT with heavy rainfall forecast
 
 *2027-01-01 04:05｜Grace Atta*
 
@@ -38,7 +68,7 @@ The BOM forecasts a tropical low will bring heavy rainfall and storms to the NT'
 
 
 ---
-### Sydney mum and son mint Australia's first coin for 2027
+### First coins of 2027 celebrate pollinators of Australia
 
 *2027-01-01 04:05｜Caitlin Maloney*
 
@@ -98,7 +128,7 @@ New Year's Eve revellers at Glenelg were left hanging at midnight after the fire
 
 
 ---
-### Woman accused of defrauding man of $1.1m over six years
+### Woman accused of defrauding 73yo man of $1.1m over six years
 
 *2027-01-01 03:00｜Lauren Pezet*
 
@@ -148,11 +178,11 @@ It was on this day, 37 years ago, that 16-year-old Michael Swaczak went missing.
 
 
 ---
-### Four men in custody over alleged New Year's assault at Devonport
+### Man charged over alleged New Year's assault at Devonport
 
 *2027-01-01 00:21｜Jano Gibson*
 
-Four men are in police custody after a man was allegedly assaulted in one of several incidents under investigation after a night of revelry on New Year's Eve.
+A man has been charged after another man was allegedly assaulted in one of several incidents under investigation after a night of revelry on New Year's Eve.
 
 
 ---
@@ -213,33 +243,3 @@ Russia and Ukraine accuse each other of breaking their new year truce as another
 As the Northern Territory grapples with high mental illness and suicide rates, the East Arnhem region is embracing Yolŋu-led solutions.
 
 標籤：Mental Health
-
-
----
-### Spirit overcomes injury to clinch WNBL thriller against Fire
-
-*2026-12-31 21:34*
-
-The Bendigo Spirit sends a warning shot to its WNBL rivals by ending Townsville Fire's 12-game winning streak.
-
-標籤：WNBL、Basketball、Sport
-
-
----
-### After grim 2026, SA road safety advocates call for strategy rethink
-
-*2026-12-31 21:31｜Thomas Kelsall*
-
-Ninety-eight people lost their lives on South Australian roads last year, prompting calls for a "reset" in road safety strategy.
-
-標籤：Road Accidents and Incidents
-
-
----
-### Baz's workday in paradise is over by 10am, but he never gets a day off
-
-*2026-12-31 21:20｜Lucy Loram and Kirrin McKechnie*
-
-Every day, without fail, Baz Brown sets off at 9am and follows a well-trodden path to collect rainfall, temperature and surf data for the Bureau of Meteorology. There are no sleep-ins or holidays, but he wouldn't change a thing.
-
-標籤：Weather

@@ -1,10 +1,22 @@
+### 新北捷運跨年夜破16萬人次 2026總運量也創新高
+
+*2027-01-01 12:25｜王育偉*
+
+[Rti央廣新聞] 昨天(31日)跨年夜，新北捷運4條路線連續營運42小時不打烊，運量突破16萬人次。新北捷運公司也公布202...
+
+昨天(31日)跨年夜，新北捷運4條路線連續營運42小時不打烊，運量突破16萬人次。新北捷運公司也公布2026年營運成果，4路線全年總運量逾3828萬人次，雙雙刷新公司成立以來最高紀錄。 迎接2027年，昨天跨年夜新北捷運4條路線包括環狀線、三鶯線、淡海及安坑輕軌共疏運16萬533人次，較前一年增加逾2萬人次，其中環狀線9萬7178人次、淡海輕軌2萬9593人次、安坑輕軌9409人次，首次加入跨年疏運的三鶯線也達2萬4353人次。 新北捷運公司總經理李政安昨天下午特別前往淡海輕軌機廠、行控中心及紅樹林站視察，了解跨年期間列車整備、車輛調度及人力部署情形，並慰勞第一線值勤人員。 李政安表示，新北捷運自通車以來，累積運量已達1億2401萬7457人次。隨捷運路網逐步完善，2026年12月平均每天約12.3萬人次搭乘。 新北捷運公司進一步指出，2026年4條路線全年總運量達3828萬4045人次，較2025年增加逾816萬人次，成長27.11%，日均運量首度突破10萬人次。 其中環狀線持續發揮串聯大台北地區捷運及鐵道路網轉乘效益，全年突破2500萬人次；淡海輕軌全年運量逾650萬人次；安坑輕軌透過十四張站銜接環狀線，全年運量約230萬人次，3條既有路線整體運量較前一年成長約13%。 值得注意的是，去年6月30日通車的三鶯線，短短半年就突破420萬人次，除了讓三峽、鶯歌地區居民通勤、就學更加便利，也讓民眾搭捷運就能走訪鶯歌陶瓷老街、三峽老街等特色景點，串聯在地生活圈及觀光商圈。
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
 ### 新就業群體規模擴大 中國國務院：推進參加社保
 
 *2027-01-01 12:19｜沈鎮江*
 
 [Rti央廣新聞] 中國國務院常務會議指出，新就業群體規模不斷擴大，研究推進參加社會保險有關工作，更好地保障勞動者權...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/c846c0db-10a3-4f87-9047-ce35054245d1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國國務院常務會議指出，新就業群體規模不斷擴大，研究推進參加社會保險有關工作，更好地保障勞動者權益。圖為在北京送餐的外送員。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2Fc846c0db-10a3-4f87-9047-ce35054245d1.jpg&q=75"></div><p align="center"><em>中國國務院常務會議指出，新就業群體規模不斷擴大，研究推進參加社會保險有關工作，更好地保障勞動者權益。圖為在北京送餐的外送員。</em></p>
 
 中國國務院常務會議指出，新就業群體規模不斷擴大，研究推進參加社會保險有關工作，更好地保障勞動者權益。中國社會常見的新就業群體包括外送員、網約車駕駛等從業人員。
 
@@ -30,7 +42,7 @@
 
 [Rti央廣新聞] 法國國際廣播電台（RFI）中文網報導，有人形容中國老年人比中年和年輕人更加「生龍活虎」，這說的是部...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/ebf4386c-c6ed-4bd3-98b0-55ea7337d356.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>外界預期，習近平在今年的21大仍會謀求連任。已經邁入74歲的習近平，21大結束後將為79歲。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2Febf4386c-c6ed-4bd3-98b0-55ea7337d356.jpg&q=75"></div><p align="center"><em>外界預期，習近平在今年的21大仍會謀求連任。已經邁入74歲的習近平，21大結束後將為79歲。</em></p>
 
 法國國際廣播電台（RFI）中文網報導，有人形容中國老年人比中年和年輕人更加「生龍活虎」，這說的是部分生活優裕的退休中國老人而不是中國官場生態。只不過，越來越多跡象顯示，中國官場生態也是如此。
 
@@ -80,7 +92,7 @@
 
 [Rti央廣新聞] 美國總統川普(Donald Trump)31日提及古巴未來的關鍵議題，表示他預期卡斯楚(Castro)家族將會離開古巴。...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/b73e4de7-41b9-431d-a6c9-fe16741955d1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴外交部副部長德柯西奧(Carlos Fernandez de Cossio)表示，與美國「仍可能進行具建設性、認真且負責任的對話」。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2Fb73e4de7-41b9-431d-a6c9-fe16741955d1.jpg&q=75"></div><p align="center"><em>古巴外交部副部長德柯西奧(Carlos Fernandez de Cossio)表示，與美國「仍可能進行具建設性、認真且負責任的對話」。</em></p>
 
 美國總統川普(Donald Trump)31日提及古巴未來的關鍵議題，表示他預期卡斯楚(Castro)家族將會離開古巴。美國幾天前才剛發動轟炸攻勢，加劇了華盛頓的施壓要讓這個共產主義政府下台。
 
@@ -93,36 +105,6 @@
 德柯西奧發表這番談話之際，正值古巴31日增加在哈瓦那的軍力部署─儘管規模有限。士兵們在街道巡邏，軍車也駐守在革命博物館(Museum of the Revolution)與革命廣場(Revolution Square)等主要地點，除了閱兵以外，這種情況在古巴並不尋常。
 
 美國28日升高對古巴施壓，對哈瓦那的一處海軍造船廠發動黎明前空襲，造成1人受傷。川普在未提出證據下聲稱，古巴的飛彈與無人機計畫對美國本土構成了「直接威脅」。
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
-### AI帶動韓國2026年出口首破1兆美元 估躍全球第4
-
-*2027-01-01 11:25｜沈鎮江*
-
-[Rti央廣新聞] 韓國產業通商部今天（1日）發表2026年進出口動向，受惠於AI相關需求強勁，帶動半導體出口大幅成長，...
-
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/f0043027-d556-473b-abb7-baf11e9c44f0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韓國受惠於AI相關需求強勁，帶動半導體出口大幅成長，全年出口額年增68.2%，史上首次突破1兆美元，預估躍居全球第4大出口國，僅次於中國、美國及德國。</em></p>
-
-韓國產業通商部今天（1日）發表2026年進出口動向，受惠於AI相關需求強勁，帶動半導體出口大幅成長，全年出口額年增68.2%，史上首次突破1兆美元，預估躍居全球第4大出口國，僅次於中國、美國及德國。
-
-產業通商部表示，去年全年出口額較前一年增加68.2%，達1兆1931億美元；進口額增加24.7%，達7883億美元。貿易順差為4048億美元，刷新歷史最高紀錄，遠超過2017年創下的952億美元紀錄。
-
-根據世界貿易組織（WTO）統計，韓國2026年1月至9月出口額排名全球第5，不過考量韓國10月至12月亮眼的出口表現，以及主要國家的出口成長率等因素，預估全年出口額將史上首次躍居全球第4，僅次於中國、美國及德國（過去最高紀錄為2024年的第6名）。
-
-2026年20大主要出口品項中，有17項出口呈現成長，其中9項創下歷史最高紀錄。半導體（5342億美元、+208%）及電腦（629億美元、+358%）出口，受惠於AI相關需求擴大，帶動記憶體合約價上漲，呈現3位數的高成長率，雙雙刷新歷史最高紀錄，成為帶動全年出口成長的主要動力。
-
-另外，隨著韓國美妝（K-Beauty）、韓國食品（K-Food）等形象提升，化妝品（156億美元、+36%）及農漁食品（132億美元、+7%）出口雙雙刷新歷史最高紀錄。5大具發展潛力的消費品（化妝品、農漁食品、醫藥品、生活用品、時尚及服飾）出口額也史上首次突破500億美元。
-
-產業通商部長金正官表示，2026年即使面臨全球貿易保護主義蔓延及通商環境的不確定性，韓國企業仍透過不斷挑戰與創新，取得出口額突破1兆美元這項具有重要意義的成果。
-
-展望2027年，金正官表示，主要國家擴大貿易保護措施、全球供應鏈重組、地緣政治不確定性，及主要國家間產業與技術競爭加劇等，韓國出口面臨的外部環境預料仍相當嚴峻。
-
-不過他強調，政府將集中政策能量，致力解決韓國出口仍面臨的各項課題，確保出口突破1兆美元不僅是一次性成果，而能進一步帶動永續成長。
-
-金正官特別指出，在維持半導體產業遙遙領先的競爭優勢之際，也將強化汽車、造船等主力產業的競爭力，培育韓國消費品（K-消費品）等新的出口成長動能，降低出口過度集中於特定品項的情況，同時透過與主要貿易夥伴的產業、投資及通商合作，積極開拓新的出口市場。
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -1008,7 +990,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 政府個人化資料自主運用平台(MyData)遭駭客入侵，引發民眾擔心金融帳戶安全。金管會今天(31日)表示，目...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/f1d2b37d-9e8f-4025-900d-8e0c158f93f8.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>針對MyData 遭駭事件， 金管會表示，民眾若換身分證字號， 金融服務衝擊較大。資料照片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Ff1d2b37d-9e8f-4025-900d-8e0c158f93f8.jpg&q=75"></div><p align="center"><em>針對MyData 遭駭事件， 金管會表示，民眾若換身分證字號， 金融服務衝擊較大。資料照片。</em></p>
 
 政府個人化資料自主運用平台(MyData)遭駭客入侵，引發民眾擔心金融帳戶安全。 金管會 今天(31日)表示，目前並沒有金融機構系統受影響，也沒有銀行資料外洩，未接獲金融機構重大偶發事件通報。不過，若有民眾因保險起見更換身分證字號，對後續金融服務衝擊較大。
 
@@ -1034,7 +1016,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 普發現金時程出爐，財政部今天(23日)表示，明年1月20日至1月24日開放登記網站預登記，依身分證字號及居...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/77207d3e-6c55-4b1d-8116-e2cf22a7d34f.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2027年度「AI紅利全民共享」普發現金新台幣1萬元時程，1月20日起預登記、1月26日首批入帳，ATM與郵局領現則於2月中旬後陸續開放。(財政部提供)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F77207d3e-6c55-4b1d-8116-e2cf22a7d34f.jpg&q=75"></div><p align="center"><em>2027年度「AI紅利全民共享」普發現金新台幣1萬元時程，1月20日起預登記、1月26日首批入帳，ATM與郵局領現則於2月中旬後陸續開放。(財政部提供)</em></p>
 
 普發現金時程出爐，財政部今天(23日)表示，明年1月20日至1月24日開放登記網站預登記，依身分證字號及居留證號尾數分流，1月25日起全面開放「登記入帳」，1月26日為首批入帳日；ATM領現與郵局領現分別在2月15日及2月22日陸續開放，民眾可依意願選擇管道。
 
@@ -1062,7 +1044,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 2026-12-21 13:45(12-21 13:47更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261130000015.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261130000015.jpg&q=75"></div>
 
 台股21日終場上漲1083點，收在39520點，連續第4個交易日收紅。資料照片。
 
@@ -1078,7 +1060,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 2027年即將到來，金管會今天(29日)公布保險業六大新制，將陸續上路。涵蓋「數位資安防護、保單資訊揭露...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/a2517282-b08c-4551-873f-ebbad53bfba2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>金管會29日公布保險業6大新制。圖為保險局副局長蔡火炎。資料照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fa2517282-b08c-4551-873f-ebbad53bfba2.jpg&q=75"></div><p align="center"><em>金管會29日公布保險業6大新制。圖為保險局副局長蔡火炎。資料照。</em></p>
 
 2027年即將到來，金管會今天(29日)公布保險業六大新制，將陸續上路。涵蓋「數位資安防護、保單資訊揭露、弱勢借款紓困、機車駕訓獎勵」等四大民眾有感措施，以及「放寬創投持股限制、新增專案投資事業」2項引導保險資金挹注實體經濟的法規鬆綁，全面強化保戶權益與資金運用效率。
 
@@ -1102,7 +1084,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 為降低勞工從屋頂墜落、施工架倒塌等重大職災發生的風險，勞動部今天(22日)公告，明年元旦起，雇主在安...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/264c5ded-c0be-4c86-b332-ff55a19c5571.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>勞動部表示，明年元旦起，雇主在安排勞工從事法定危險作業前，必須先完成風險評估、做好安全防護，並向勞動檢查機構通報。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F264c5ded-c0be-4c86-b332-ff55a19c5571.jpg&q=75"></div><p align="center"><em>勞動部表示，明年元旦起，雇主在安排勞工從事法定危險作業前，必須先完成風險評估、做好安全防護，並向勞動檢查機構通報。</em></p>
 
 為降低勞工從屋頂墜落、施工架倒塌等重大職災發生的風險，勞動部今天(22日)公告，明年元旦起，雇主在安排勞工從事法定危險作業前，必須先完成風險評估、做好安全防護，並向勞動檢查機構通報。新制上路初期將有3個月的宣導及輔導期。
 
@@ -1128,7 +1110,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 美國總統川普24日表示，很快將簽署晶片出口管制法案。分析師指出，對台積電等以美系客戶為主的業者直接...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/5f19ffba-460d-4b54-a030-3fc85712f17e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>川普將簽晶片管制法，分析師指出，對台積電等以美系客戶為主的業者直接影響有限。示意圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F5f19ffba-460d-4b54-a030-3fc85712f17e.jpg&q=75"></div><p align="center"><em>川普將簽晶片管制法，分析師指出，對台積電等以美系客戶為主的業者直接影響有限。示意圖。</em></p>
 
 美國總統川普24日表示，很快將簽署晶片出口管制法案。分析師指出，對台積電等以美系客戶為主的業者直接影響有限，應關注中國與東南亞客戶及高階產品占比較高的台廠，且合規成本主要影響營業利益率而非毛利率。 外媒報導，美國這項針對人工智慧(AI)晶片與晶片製造設備的新出口限制一旦簽署生效，預料將加劇華府與北京之間的緊張關係。中國政府正在考慮，若這項法案成為法律，將對稀土出口實施廣泛的新限制，包括可能全面禁止出口。
 
@@ -1150,7 +1132,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 2026-12-31 18:31(12-31 18:33更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/9da541a9-b290-42a9-97df-3c0df77ec28a.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F9da541a9-b290-42a9-97df-3c0df77ec28a.jpg&q=75"></div>
 
 台灣中油31日表示，2027年1月民生、工業用戶天然氣價格不予調整。(圖：台灣中油臉書)
 
@@ -1596,7 +1578,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 中華經濟研究院30日舉辦「台灣採購經理人營運展望研討會」，2026年下半年製造業營運狀況擴散指數由上半...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/139bd9f5-39ca-4eb5-9052-19e1a531a502.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年下半年製造業營運狀況擴散指數由上半年的64.1%降至61.0%，採購價格及平均銷售價格擴散指數分別為78.9%及65.4%。示意圖。(AI生成)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F139bd9f5-39ca-4eb5-9052-19e1a531a502.jpg&q=75"></div><p align="center"><em>2026年下半年製造業營運狀況擴散指數由上半年的64.1%降至61.0%，採購價格及平均銷售價格擴散指數分別為78.9%及65.4%。示意圖。(AI生成)</em></p>
 
 中華經濟研究院30日舉辦「台灣採購經理人營運展望研討會」，2026年下半年製造業營運狀況擴散指數由上半年的64.1%降至61.0%，採購價格及平均銷售價格擴散指數分別為78.9%及65.4%。採購價格平均上漲7.8%，售價僅調漲3.5%，兩者漲幅相差4.3個百分點，利潤率擴散指數也由52.0%降至50.6%，接近持平。
 
@@ -1626,7 +1608,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 經濟部投資審議會30日召開第38次會議，共通過11件重大投資案，其中，美商輝達(NVIDIA)以新台幣15億元增...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261130000052.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>經濟部投審會通過輝達15億元增資案，用於取得商辦大樓用地的地上權及開發。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261130000052.jpg&q=75"></div><p align="center"><em>經濟部投審會通過輝達15億元增資案，用於取得商辦大樓用地的地上權及開發。</em></p>
 
 經濟部投資審議會30日召開第38次會議，共通過11件重大投資案，其中，美商輝達(NVIDIA)以新台幣15億元增資台灣輝達經典股份有限公司，用於取得商辦大樓用地的地上權及開發。
 
@@ -1666,7 +1648,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 美國擴大晶片及算力管制，市場對AI投資回報的疑慮也逐漸升高。中經院表示，預估明年台灣經濟仍有不錯表...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/b7ad6442-6753-4a50-ba0c-354d9e96e9fe.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中經院院長連賢明表示，受惠於AI產業蓬勃發展，台灣今年經濟成長表現超乎預期，預估明年仍可維持不錯的成長力道。示意圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fb7ad6442-6753-4a50-ba0c-354d9e96e9fe.jpg&q=75"></div><p align="center"><em>中經院院長連賢明表示，受惠於AI產業蓬勃發展，台灣今年經濟成長表現超乎預期，預估明年仍可維持不錯的成長力道。示意圖。</em></p>
 
 美國擴大晶片及算力管制，市場對AI投資回報的疑慮也逐漸升高。中經院表示，預估明年台灣經濟仍有不錯表現，後續須觀察第一季美國出口管制細節，以及第二季雲端大廠是否下修資本支出，屆時明年景氣走勢將更為明朗。
 
@@ -1698,7 +1680,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 2026-12-30 13:57(12-30 13:58更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/2b0bb011-a72d-4fcd-a2dd-2fc2922ed353.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F2b0bb011-a72d-4fcd-a2dd-2fc2922ed353.jpg&q=75"></div>
 
 台北股市30日盤中一度下挫逾400點，終場加權指數收在39075.91點，上漲301.47點。資料照。
 
@@ -1714,7 +1696,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 根據財政部統計，截至今年11月底，累計貿易順差突破2,000億美元，達到2,045億美元。儘管台灣貿易出超創...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/2633f04c-46e1-4e36-9e90-ed7e82259ab7.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>國泰世華銀行首席經濟學家林啟超(左二)30日出席「AI熱潮下資本配置」論壇時，以實證模型角度分析新台幣匯率走勢。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F2633f04c-46e1-4e36-9e90-ed7e82259ab7.jpg&q=75"></div><p align="center"><em>國泰世華銀行首席經濟學家林啟超(左二)30日出席「AI熱潮下資本配置」論壇時，以實證模型角度分析新台幣匯率走勢。</em></p>
 
 根據財政部統計，截至今年11月底，累計貿易順差突破2,000億美元，達到2,045億美元。儘管台灣貿易出超創新高，但新台幣兌美元匯價卻走貶。中研院、中央廣播電臺以及台灣經濟學會今天(30日)連袂舉辦「AI熱潮下資本配置」論壇，與會的經濟學家也分析，以今年來看，外資動向與企業海外布局是影響新台幣匯價走勢的主因。
 
@@ -1736,7 +1718,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 中研院經濟所、中央廣播電臺等單位今天(30日)共同舉辦論壇，探討AI熱潮下的資本配置。合作金庫首席經濟...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/5af0bd1c-3e8a-4704-a73f-6fe817a3548c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>合庫金控首席經濟學家暨投顧董事長徐千婷表示，AI熱潮下，台灣缺的不是錢，而是應創造讓企業投資台灣的條件。(謝佳興 攝)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F5af0bd1c-3e8a-4704-a73f-6fe817a3548c.jpg&q=75"></div><p align="center"><em>合庫金控首席經濟學家暨投顧董事長徐千婷表示，AI熱潮下，台灣缺的不是錢，而是應創造讓企業投資台灣的條件。(謝佳興 攝)</em></p>
 
 中研院經濟所、中央廣播電臺等單位今天(30日)共同舉辦論壇，探討AI熱潮下的資本配置。合作金庫首席經濟學家徐千婷表示，在AI需求驅動下，企業獲利屢創新高，資本支出卻落在海外，其關鍵因素為資金配置考量。不過她認為海外投資不見得會削弱台灣經濟，應聚焦該布局能否帶動國內更高附加價值的活動；且台灣缺的不是錢，而是應創造讓企業投資台灣的條件。
 
@@ -1752,7 +1734,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 國泰世華銀行首席經濟學家林啟超指出，企業海外布局帶動的國內投資，牽動台灣未來競爭力。(謝佳興 攝)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/RTI/content/38ef3a72-43d4-4d0c-bc38-776b2969d7c2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2FRTI%2Fcontent%2F38ef3a72-43d4-4d0c-bc38-776b2969d7c2.jpg&q=75"></div>
 
 國泰世華銀行首席經濟學家林啟超也提到，全球AI投資熱潮能否延續，將影響台灣未來出口成長，而企業的海外布局能否帶動國內投資，也將決定AI紅利能否持續為台灣累積生產力及競爭力。
 
@@ -1766,7 +1748,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 在國科會支持下，成大研究團隊開發固碳再生混凝土及超高性能混凝土(UHPC)技術，除了將廢棄混凝土轉化為...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/0c8f499f-5050-43d6-bb65-5db3ad2bcea1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在國科會支持下，成大研究團隊開發固碳再生混凝土及超高性能混凝土(UHPC)技術，將廢棄混凝土轉化為再生材料。(蔡芃敏 攝)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F0c8f499f-5050-43d6-bb65-5db3ad2bcea1.jpg&q=75"></div><p align="center"><em>在國科會支持下，成大研究團隊開發固碳再生混凝土及超高性能混凝土(UHPC)技術，將廢棄混凝土轉化為再生材料。(蔡芃敏 攝)</em></p>
 
 在國科會支持下，成大研究團隊開發固碳再生混凝土及超高性能混凝土(UHPC)技術，除了將廢棄混凝土轉化為再生材料，也提升混凝土性能，降低基礎設施的維護成本。團隊說明，此材料已從私人工程逐步推廣至公共工程，未來國道7號及國道1號的新建橋梁工程也將導入。
 
@@ -1826,7 +1808,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 渣打銀行日前公告修改《開戶總約定書》，將新增「帳戶管理費」，從2027年2月15日起生效。一般帳戶若月...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/957231f5-6e65-457a-a05a-82e42312842d.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>渣打銀行擬新增分級帳戶管理費，一般帳戶月均資產未達50萬元者月收100元，引發討論後改口尚無收費時程。資料照</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F957231f5-6e65-457a-a05a-82e42312842d.jpg&q=75"></div><p align="center"><em>渣打銀行擬新增分級帳戶管理費，一般帳戶月均資產未達50萬元者月收100元，引發討論後改口尚無收費時程。資料照</em></p>
 
 渣打銀行日前公告修改《開戶總約定書》，將新增「帳戶管理費」，從2027年2月15日起生效。一般帳戶若月均資產未達新台幣50萬元，擬每月收取100元，引發熱議。金管會今天(29日)在回覆媒體提問時表示，會設兩條件把關，避免渣打銀違反公平待客原則。
 
@@ -1848,7 +1830,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 近期有民眾在通訊軟體LINE收到「2027年最新稅務審查通告，請電腦查閱.zip」的不明壓縮檔，數發部資安署...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/9ddd418c-778e-491d-b822-11f09dc1328e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>近期LINE流傳「2027年最新稅務審查通告，請電腦查閱.zip」及「2026年違規違紀人員稽查名單公示，請在電腦端查閱.zip」等不明壓縮檔，資安署提醒民眾切勿任意下載或開啟。示意圖。(圖：翻攝LINE官網)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F9ddd418c-778e-491d-b822-11f09dc1328e.jpg&q=75"></div><p align="center"><em>近期LINE流傳「2027年最新稅務審查通告，請電腦查閱.zip」及「2026年違規違紀人員稽查名單公示，請在電腦端查閱.zip」等不明壓縮檔，資安署提醒民眾切勿任意下載或開啟。示意圖。(圖：翻攝LINE官網)</em></p>
 
 近期有民眾在通訊軟體LINE收到「2027年最新稅務審查通告，請電腦查閱.zip」的不明壓縮檔，數發部資安署今天(29日)表示，這類檔案暗藏惡意程式，提醒民眾切勿任意下載或開啟陌生人透過LINE傳送的壓縮檔，即便是親友傳送的檔案，也應保持查證習慣，以免誤觸資安陷阱。
 
@@ -1872,7 +1854,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 日本明天(26日)起將迎接入冬以來最強寒流，就連東京都心也有機會飄雪。根據預測，明天下午至入夜不久，...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/9a8ad994-c271-4e08-ad94-865f75d215c4.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>東京淺草寺細雪紛飛。攝於2026年12月21日。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F9a8ad994-c271-4e08-ad94-865f75d215c4.jpg&q=70"></div><p align="center"><em>東京淺草寺細雪紛飛。攝於2026年12月21日。</em></p>
 
 日本明天(26日)起將迎接入冬以來最強寒流，就連東京都心也有機會飄雪。 根據預測，明天下午至入夜不久，關東南部部分平地可能下雪或降霰。日本海沿岸則將迎來大雪，部分地區48小時降雪量恐達100公分，為年末返鄉及出遊交通增添變數。 日本氣象資訊網站tenki.jp報導，明天至後天(27日)，日本將受到強烈的冬季型氣壓配置影響，北日本及西日本的日本海沿岸地區，上空約1500公尺處將有攝氏零下12度以下的冷空氣流入，是今年入冬以來最強的一波寒流。 關東及東海地區明後2天主要在山區降雪，不過，明天下午關東南部的平地也可能下雪或降霰，東京都心也有機會見到雪花。 這波平地降雪預計從午後持續至入夜不久，時間不長、雪量也不多，但內陸部分地區到了晚間可能覆上一層薄雪，開車出門的民眾須留意路況變化及路面結冰。 相較下，日本海沿岸的雪勢將更為猛烈。北陸、近畿北部及山陰地區受到「日本海寒帶氣團輻合帶」(JPCZ)影響，雪勢可能在短時間內迅速增強，積雪厚度也會快速增加，預計截至27日下午6時的48小時降雪量，部分地區可能達到100公分左右，恐發生車輛受困、交通中斷等情況。 所謂「日本海寒帶氣團輻合帶」，是指來自西伯利亞的冷空氣受到朝鮮半島北部長白山脈阻擋，分成兩股氣流後，在日本海上空重新匯合，使雪雲更容易發展。當這些雪雲接連移入陸地，往往會在短時間內帶來驚人的降雪量。 此外，平時較少下雪的近畿南部、山陽及四國地區，這次也可能出現積雪。北海道及東北地區從今天起不僅雪勢增強，風勢也將逐漸加大，恐因暴風雪導致能見度下降，對交通的影響可能持續至27日。 由於這波寒流正好碰上日本年末返鄉及出遊高峰，專家提醒，民眾出門前除了掌握最新天氣預報，也別忘了確認道路及交通資訊，必要時可考慮調整出發時間或變更路線，避免行程受到大雪影響。
 
@@ -1888,7 +1870,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 2026-12-23 11:41(12-23 11:54更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/7fddec5d-55d7-43f2-b181-1c111cfdb532.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F7fddec5d-55d7-43f2-b181-1c111cfdb532.jpg&q=75"></div>
 
 美國老牌影星與導演克林伊斯威特(Clint Eastwood)辭世，享耆壽96歲。
 
@@ -1908,7 +1890,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 伊拉克勢力龐大的親伊朗武裝團體「真主黨旅」（Kataib Hezbollah）今天（26日）發布聲明，警告巴格達美...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/7fae4430-d6d7-4f4f-b30e-b3af35a7fa86.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>伊拉克勢力龐大的親伊朗武裝團體「真主黨旅」26日發布聲明，警告巴格達美國大使館附近居民撤離。圖為駐守巴格達美國大使館的美軍士兵。 (圖：美國國防部)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F7fae4430-d6d7-4f4f-b30e-b3af35a7fa86.jpg&q=75"></div><p align="center"><em>伊拉克勢力龐大的親伊朗武裝團體「真主黨旅」26日發布聲明，警告巴格達美國大使館附近居民撤離。圖為駐守巴格達美國大使館的美軍士兵。 (圖：美國國防部)</em></p>
 
 伊拉克勢力龐大的親伊朗武裝團體「真主黨旅」（Kataib Hezbollah）今天（26日）發布聲明，警告巴格達美國大使館附近居民撤離，並威脅獲美國支持的總理柴迪（Ali al-Zaidi）的商業夥伴。
 
@@ -1934,7 +1916,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 在孟加拉前總理哈希納（Sheikh Hasina）即將結束流亡返國之際，當地警方表示，哈希納的上萬名支持者今...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/b1b34d60-3fbf-4298-b2fa-98ec888f977e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>孟加拉前總理哈希納(Sheikh Hasina)即將結束流亡返國。(路透社/達志影像)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fb1b34d60-3fbf-4298-b2fa-98ec888f977e.jpg&q=75"></div><p align="center"><em>孟加拉前總理哈希納(Sheikh Hasina)即將結束流亡返國。(路透社/達志影像)</em></p>
 
 在孟加拉前總理哈希納（Sheikh Hasina）即將結束流亡返國之際，當地警方表示，哈希納的上萬名支持者今天（26日）上街聲援她，部分人士投擲汽油彈。
 
@@ -1958,7 +1940,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 美國有線電視新聞網(CNN)24日報導，風強浪急、海水冰冷刺骨的白令海(Bering Sea)，是美國漁獲量最大的...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/d5910868-ed65-4f70-bf43-49d990f201fb.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>白令海酸化嚴重，科學家警告，恐腐蝕帝王蟹等生物外殼。圖為在遷徙季節，一大群短尾水薙鳥聚集在阿拉斯加白令海島嶼附近的水面上。資料照片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fd5910868-ed65-4f70-bf43-49d990f201fb.jpg&q=75"></div><p align="center"><em>白令海酸化嚴重，科學家警告，恐腐蝕帝王蟹等生物外殼。圖為在遷徙季節，一大群短尾水薙鳥聚集在阿拉斯加白令海島嶼附近的水面上。資料照片。</em></p>
 
 美國有線電視新聞網(CNN)24日報導，風強浪急、海水冰冷刺骨的白令海(Bering Sea)，是美國漁獲量最大的漁場，盛產如紅帝王蟹(red king crab)和雪蟹(snow crab)等高經濟價值的物種。然而，該地區正浮現一項新危機，威脅到這些珍貴物種的繁殖、骨骼與外殼建構、以及生長發育的能力。
 
@@ -1986,13 +1968,43 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 
 ---
+### AI帶動韓國2026年出口首破1兆美元 估躍全球第4
+
+*2027-01-01 11:25｜沈鎮江*
+
+[Rti央廣新聞] 韓國產業通商部今天（1日）發表2026年進出口動向，受惠於AI相關需求強勁，帶動半導體出口大幅成長，...
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2Ff0043027-d556-473b-abb7-baf11e9c44f0.jpg&q=75"></div><p align="center"><em>韓國受惠於AI相關需求強勁，帶動半導體出口大幅成長，全年出口額年增68.2%，史上首次突破1兆美元，預估躍居全球第4大出口國，僅次於中國、美國及德國。</em></p>
+
+韓國產業通商部今天（1日）發表2026年進出口動向，受惠於AI相關需求強勁，帶動半導體出口大幅成長，全年出口額年增68.2%，史上首次突破1兆美元，預估躍居全球第4大出口國，僅次於中國、美國及德國。
+
+產業通商部表示，去年全年出口額較前一年增加68.2%，達1兆1931億美元；進口額增加24.7%，達7883億美元。貿易順差為4048億美元，刷新歷史最高紀錄，遠超過2017年創下的952億美元紀錄。
+
+根據世界貿易組織（WTO）統計，韓國2026年1月至9月出口額排名全球第5，不過考量韓國10月至12月亮眼的出口表現，以及主要國家的出口成長率等因素，預估全年出口額將史上首次躍居全球第4，僅次於中國、美國及德國（過去最高紀錄為2024年的第6名）。
+
+2026年20大主要出口品項中，有17項出口呈現成長，其中9項創下歷史最高紀錄。半導體（5342億美元、+208%）及電腦（629億美元、+358%）出口，受惠於AI相關需求擴大，帶動記憶體合約價上漲，呈現3位數的高成長率，雙雙刷新歷史最高紀錄，成為帶動全年出口成長的主要動力。
+
+另外，隨著韓國美妝（K-Beauty）、韓國食品（K-Food）等形象提升，化妝品（156億美元、+36%）及農漁食品（132億美元、+7%）出口雙雙刷新歷史最高紀錄。5大具發展潛力的消費品（化妝品、農漁食品、醫藥品、生活用品、時尚及服飾）出口額也史上首次突破500億美元。
+
+產業通商部長金正官表示，2026年即使面臨全球貿易保護主義蔓延及通商環境的不確定性，韓國企業仍透過不斷挑戰與創新，取得出口額突破1兆美元這項具有重要意義的成果。
+
+展望2027年，金正官表示，主要國家擴大貿易保護措施、全球供應鏈重組、地緣政治不確定性，及主要國家間產業與技術競爭加劇等，韓國出口面臨的外部環境預料仍相當嚴峻。
+
+不過他強調，政府將集中政策能量，致力解決韓國出口仍面臨的各項課題，確保出口突破1兆美元不僅是一次性成果，而能進一步帶動永續成長。
+
+金正官特別指出，在維持半導體產業遙遙領先的競爭優勢之際，也將強化汽車、造船等主力產業的競爭力，培育韓國消費品（K-消費品）等新的出口成長動能，降低出口過度集中於特定品項的情況，同時透過與主要貿易夥伴的產業、投資及通商合作，積極開拓新的出口市場。
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
 ### 李在明新年談話 誓言推動兩韓對話與核動力潛艦計畫
 
 *2027-01-01 10:52｜吳寧康*
 
 [Rti央廣新聞] 南韓總統李在明(Lee Jae Myung)今天(1日)誓言持續推動恢復與北韓對話，並表示南韓已著手推動核動力潛艦...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/ad65d476-e804-4646-871d-7978d804f22f.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>南韓總統李在明1日誓言持續推動恢復與北韓對話，並表示南韓已著手推動核動力潛艦計畫，正與美國針對取得所需燃料進行會談。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2Fad65d476-e804-4646-871d-7978d804f22f.jpg&q=75"></div><p align="center"><em>南韓總統李在明1日誓言持續推動恢復與北韓對話，並表示南韓已著手推動核動力潛艦計畫，正與美國針對取得所需燃料進行會談。</em></p>
 
 南韓總統李在明(Lee Jae Myung)今天(1日)誓言持續推動恢復與北韓對話，並表示南韓已著手推動核動力潛艦計畫，正與美國針對取得所需燃料進行會談。
 
@@ -2022,7 +2034,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 2027-01-01 10:16(01-01 10:18更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/1921450e-2032-433f-be44-67b4e02f050d.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F1921450e-2032-433f-be44-67b4e02f050d.jpg&q=75"></div>
 
 加拿大總理卡尼31日抨擊美國對加拿大製汽車和零組件提高關稅，稱「完全沒有正當理由」，並指控此舉違反「美墨加貿易協定」。
 
@@ -2046,7 +2058,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 法新社今天(1日)報導，根據對美國智庫戰爭研究所(Institute for the Study of War,ISW)的資料分析顯示...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/8918e0f7-9bdd-448e-889b-03d11648044e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>根據對美國智庫戰爭研究所的資料分析顯示，俄羅斯2026年在烏克蘭幾乎沒有任何推進，而烏克蘭部隊則收復了大片領土。(示意圖/max pixel)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F8918e0f7-9bdd-448e-889b-03d11648044e.jpg&q=75"></div><p align="center"><em>根據對美國智庫戰爭研究所的資料分析顯示，俄羅斯2026年在烏克蘭幾乎沒有任何推進，而烏克蘭部隊則收復了大片領土。(示意圖/max pixel)</em></p>
 
 法新社今天(1日)報導，根據對美國智庫戰爭研究所(Institute for the Study of War,ISW)的資料分析顯示，俄羅斯2026年在烏克蘭幾乎沒有任何推進，而烏克蘭部隊則收復了大片領土。
 
@@ -2082,7 +2094,7 @@ ISW的數據並未納入俄羅斯聲稱佔領、但未經ISW確認的推進。IS
 
 [Rti央廣新聞] 2027年是東協成立六十周年，也是俗稱的一甲子。這一年也是新加坡接手菲律賓成為東協輪值主席國的一年，...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/cc791093-4c7b-4ff1-9594-1dc68bdc0d07.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>東南亞國協明年將邁入六十年，隨著美中激烈競爭，東協過往在地緣政治中主打中立戰略也受到挑戰。圖為2026年5月在菲律賓宿霧舉行的第48屆東協高峰會。(AFP)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fcc791093-4c7b-4ff1-9594-1dc68bdc0d07.jpg&q=75"></div><p align="center"><em>東南亞國協明年將邁入六十年，隨著美中激烈競爭，東協過往在地緣政治中主打中立戰略也受到挑戰。圖為2026年5月在菲律賓宿霧舉行的第48屆東協高峰會。(AFP)</em></p>
 
 2027年是東協成立六十周年，也是俗稱的一甲子。這一年也是新加坡接手菲律賓成為東協輪值主席國的一年，其年度主軸為「深化區域整合，拓展夥伴關係」意味著「維持中立路線」以及「不選邊站」仍然是東協的主旋律，但在近年來全球地緣政治及進入高度碎片化與美中高強度的博弈之下，「中立」似乎在明顯收窄當中，東協的政經分離慣性似乎也開始變得無法完整施展，這也讓東協各國必須從「被動中立」轉而為「多元結盟的功能取向整合」，換言之，中立不是終極目標，而是與域外國家多元結盟的起跑點。
 
@@ -2108,7 +2120,7 @@ ISW的數據並未納入俄羅斯聲稱佔領、但未經ISW確認的推進。IS
 
 [Rti央廣新聞] 美國公債殖利率在2026年最後一個交易日大幅攀升至少10個基點，投資人擔憂通膨壓力加劇，美國2年期公債...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/764f3fc7-c0e7-499f-b1ac-e75bb4a7d780.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國公債殖利率在2026年最後一個交易日大幅攀升至少10個基點。(示意圖/Pixabay)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F764f3fc7-c0e7-499f-b1ac-e75bb4a7d780.jpg&q=75"></div><p align="center"><em>美國公債殖利率在2026年最後一個交易日大幅攀升至少10個基點。(示意圖/Pixabay)</em></p>
 
 美國公債殖利率在2026年最後一個交易日大幅攀升至少10個基點，投資人擔憂通膨壓力加劇，美國2年期公債殖利率創下2024年5月以來最高水準。
 
@@ -2132,7 +2144,7 @@ ISW的數據並未納入俄羅斯聲稱佔領、但未經ISW確認的推進。IS
 
 [Rti央廣新聞] 美國總統川普(Donald Trump)31日將加拿大的乘用車和汽車零組件關稅從25%調高至35%，重燃起兩國之間暗潮...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/2d94fefb-a52a-4d28-833a-06a3acefd6d7.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國總統川普12月31日將加拿大的乘用車和汽車零組件關稅從25%調高至35%，重燃起兩國之間暗潮洶湧的貿易戰火。資料照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F2d94fefb-a52a-4d28-833a-06a3acefd6d7.jpg&q=75"></div><p align="center"><em>美國總統川普12月31日將加拿大的乘用車和汽車零組件關稅從25%調高至35%，重燃起兩國之間暗潮洶湧的貿易戰火。資料照。</em></p>
 
 美國總統川普(Donald Trump)31日將加拿大的乘用車和汽車零組件關稅從25%調高至35%，重燃起兩國之間暗潮洶湧的貿易戰火，但川普並未如先前的威脅那樣將關稅翻倍。
 
@@ -2156,7 +2168,7 @@ ISW的數據並未納入俄羅斯聲稱佔領、但未經ISW確認的推進。IS
 
 [Rti央廣新聞] 美國總統川普自1月1日起對進口精煉銅課徵15%關稅，此舉推升全球銅價大幅上漲，隨著銅大量囤積在美國...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/8622afce-0be4-4eeb-b685-781731a35864.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國總統川普自1月1日起對進口精煉銅課徵15%關稅，此舉推升全球銅價大幅上漲。(示意圖/magnific)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F8622afce-0be4-4eeb-b685-781731a35864.jpg&q=75"></div><p align="center"><em>美國總統川普自1月1日起對進口精煉銅課徵15%關稅，此舉推升全球銅價大幅上漲。(示意圖/magnific)</em></p>
 
 美國總統川普自1月1日起對進口精煉銅課徵15%關稅，此舉推升全球銅價大幅上漲，隨著銅大量囤積在美國，中國及其他市場的短缺情況可能會進一步加劇。
 
@@ -2186,7 +2198,7 @@ ISW的數據並未納入俄羅斯聲稱佔領、但未經ISW確認的推進。IS
 
 [Rti央廣新聞] 俄羅斯與烏克蘭31日看來大致維持了一項新年停火協議，儘管莫斯科聲稱前線有違規情事，而在烏克蘭第二大...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/c179adef-a4d9-4663-bbef-46fd353a140e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>烏克蘭第二大城哈爾科夫(Kharkiv)傳出無人機攻擊造成孩童喪生。(資料照/IG@zelenskyy_official)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2Fc179adef-a4d9-4663-bbef-46fd353a140e.jpg&q=75"></div><p align="center"><em>烏克蘭第二大城哈爾科夫(Kharkiv)傳出無人機攻擊造成孩童喪生。(資料照/IG@zelenskyy_official)</em></p>
 
 俄羅斯與烏克蘭31日看來大致維持了一項新年停火協議，儘管莫斯科聲稱前線有違規情事，而在烏克蘭第二大城哈爾科夫(Kharkiv)則傳出無人機攻擊造成孩童喪生。
 
@@ -2214,7 +2226,7 @@ ISW的數據並未納入俄羅斯聲稱佔領、但未經ISW確認的推進。IS
 
 [Rti央廣新聞] 美國政府31日公布最新推估，2027年元旦全美人口約3億4247萬人。官方用來模擬人口增減的「人口時鐘」...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/6be65d63-72a6-414a-9c2d-d4fd9a89e7e9.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國人口調查與統計局官網上用來模擬人口增減的「人口時鐘」，新年起將罕見地倒著走，1月平均每154秒減少1人。(示意圖/unsplash)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F6be65d63-72a6-414a-9c2d-d4fd9a89e7e9.jpg&q=75"></div><p align="center"><em>美國人口調查與統計局官網上用來模擬人口增減的「人口時鐘」，新年起將罕見地倒著走，1月平均每154秒減少1人。(示意圖/unsplash)</em></p>
 
 美國政府31日公布最新推估，2027年元旦全美人口約3億4247萬人。官方用來模擬人口增減的「人口時鐘」，新年起將罕見地倒著走，1月平均每154秒減少1人。
 
@@ -2248,7 +2260,7 @@ ISW的數據並未納入俄羅斯聲稱佔領、但未經ISW確認的推進。IS
 
 [Rti央廣新聞] 法國總統馬克宏(Emmanuel Macron)在31日除夕夜發表任內最後一次新年演說，呼籲民眾在明年的總統大選傳...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/ce290720-cfff-45ea-8fb2-62abbef904fe.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>法國統總馬克宏12月31日發表任內最後一次新年演說，呼籲民眾在明年的總統大選傳達出他們的聲音，表示投票是一種「抵抗行動」。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2Fce290720-cfff-45ea-8fb2-62abbef904fe.jpg&q=75"></div><p align="center"><em>法國統總馬克宏12月31日發表任內最後一次新年演說，呼籲民眾在明年的總統大選傳達出他們的聲音，表示投票是一種「抵抗行動」。</em></p>
 
 法國總統馬克宏(Emmanuel Macron)在31日除夕夜發表任內最後一次新年演說，呼籲民眾在明年的總統大選傳達出他們的聲音，表示投票是一種「抵抗行動」。
 
@@ -2284,7 +2296,7 @@ ISW的數據並未納入俄羅斯聲稱佔領、但未經ISW確認的推進。IS
 
 2027-01-01 07:31(01-01 07:34更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/dca8417a-d2b6-4a5b-bf94-80cbd3ff429f.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2Fdca8417a-d2b6-4a5b-bf94-80cbd3ff429f.jpg&q=75"></div>
 
 美國將對自加拿大進口的汽車及汽車零組件加徵關稅，稅率從目前的25%調高至35%。
 
@@ -2312,7 +2324,7 @@ ISW的數據並未納入俄羅斯聲稱佔領、但未經ISW確認的推進。IS
 
 2027-01-01 06:54(01-01 06:56更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/d6a7e0de-6ca5-4418-8dd6-8567eac6cc83.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2Fd6a7e0de-6ca5-4418-8dd6-8567eac6cc83.jpg&q=75"></div>
 
 美國環保署署長澤爾丁(Lee Zeldin)將兼任美國駐聯合國代理大使。
 
@@ -2334,7 +2346,7 @@ ISW的數據並未納入俄羅斯聲稱佔領、但未經ISW確認的推進。IS
 
 [Rti央廣新聞] 美股主要指數31日再度收跌。華爾街股市雖在2026年最後一週連4黑，全年仍以上漲作收。標準普爾500指數全...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/aa339cf4-8f3f-4ad1-babc-4b9824f9b65a.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2Faa339cf4-8f3f-4ad1-babc-4b9824f9b65a.jpg&q=75"></div>
 
 華爾街股市雖在2026年最後一週連4黑，全年仍以上漲作收。圖為華爾街路標。( 資料照)
 
@@ -2350,7 +2362,7 @@ ISW的數據並未納入俄羅斯聲稱佔領、但未經ISW確認的推進。IS
 
 [Rti央廣新聞] 美國總統川普的高階國安官員開會討論伊朗戰爭的下一步行動後，國際油價31日大漲。在此之前，葉門叛軍「...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/6a4f9eff-ac0a-4d83-a668-78f110666669.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>布倫特原油全年上漲約48%，西德州中級原油則上漲41%，主因美國與以色列2月對伊朗開戰後，油價大幅飆升。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F6a4f9eff-ac0a-4d83-a668-78f110666669.jpg&q=75"></div><p align="center"><em>布倫特原油全年上漲約48%，西德州中級原油則上漲41%，主因美國與以色列2月對伊朗開戰後，油價大幅飆升。</em></p>
 
 美國總統川普的高階國安官員開會討論伊朗戰爭的下一步行動後，國際油價31日大漲。在此之前，葉門叛軍「青年運動」襲擊沙烏地阿拉伯，也為油價帶來上漲壓力。 路透社報導，全球基準布倫特原油期貨31日上漲6.01美元，漲幅7.1%，每桶報90.33美元；美國西德州中級原油期貨上漲4.51美元，漲幅5.9%，每桶報80.87美元。 布倫特原油全年上漲約48%，西德州中級原油則上漲41%，主因美國與以色列2月對伊朗開戰後，油價大幅飆升。兩大基準原油均創下2021年以來最大年度漲幅，且石油可望成為今年漲幅最大的大宗商品。 盛寶銀行（Saxo Bank）大宗商品策略主管韓森（Ole Hansen）表示：「我們很可能在地緣政治充滿不確定性的情況下開啟2027年，這可能為油價提供支撐。」
 
@@ -2366,7 +2378,7 @@ ISW的數據並未納入俄羅斯聲稱佔領、但未經ISW確認的推進。IS
 
 [Rti央廣新聞] 馬來西亞民眾12月31日晚間準備迎接2027年之際，拉曼大學（UTAR）卻因社群媒體出現炸彈恐嚇貼文，緊急疏...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/ba9db6ff-8009-452f-98a9-6556a289fbed.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬來西亞拉曼大學（UTAR）因社群媒體出現炸彈恐嚇貼文，緊急疏散雙溪龍及金寶校區師生及教職員，警方搜查後未發現可疑物品。(圖：維基百科)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2Fba9db6ff-8009-452f-98a9-6556a289fbed.jpg&q=75"></div><p align="center"><em>馬來西亞拉曼大學（UTAR）因社群媒體出現炸彈恐嚇貼文，緊急疏散雙溪龍及金寶校區師生及教職員，警方搜查後未發現可疑物品。(圖：維基百科)</em></p>
 
 馬來西亞民眾12月31日晚間準備迎接2027年之際，拉曼大學（UTAR）卻因社群媒體出現炸彈恐嚇貼文，緊急疏散雙溪龍及金寶校區師生及教職員，警方搜查後未發現可疑物品，校方深夜宣布兩校區已確認安全。 自由今日大馬（Free Malaysia Today）、東方日報等媒體報導，這起校園炸彈恐嚇事件源於31日社群媒體臉書（Facebook）匿名貼文，聲稱已在拉曼大學校園放置炸彈，引發校方及社會關注。 由於貼文未明確指出涉及哪一所校區，校方隨即向警方報案，並啟動緊急安全應變機制，在警方建議下，疏散雙溪龍及金寶兩校區師生及教職員。 警方隨後會同消防救援人員、拆彈小組及警犬隊，對兩校區展開安全檢查。 根據加影警區主任納茲隆（Naazron Abdul Yusof）發布聲明，警方接獲保全人員報案，隨即進行調查，經全面搜查未發現任何可疑物品，校內師生及教職員已獲准恢復正常活動。 拉曼大學31日晚間11時左右透過官方臉書發布最新安全通報，證實警方完成兩校區的安全檢查，確認沒有安全威脅。 警方目前依「刑事法典」第507條及「1998年通訊及多媒體法令」第233條展開調查，並警告民眾切勿透過社群媒體發布足以引發社會恐慌及不安的訊息。
 
@@ -2380,7 +2392,7 @@ ISW的數據並未納入俄羅斯聲稱佔領、但未經ISW確認的推進。IS
 
 [Rti央廣新聞] 隨著2027年到來，在新加坡跨年夜倒數歸零的那一刻，知名景點濱海灣夜空綻放盛大的煙火秀，點燃全場民眾...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/20270101000025.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>新加坡2027年跨年煙火秀，吸引萬人齊聚，迎接新年。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F20270101000025.jpg&q=75"></div><p align="center"><em>新加坡2027年跨年煙火秀，吸引萬人齊聚，迎接新年。</em></p>
 
 隨著2027年到來，在新加坡跨年夜倒數歸零的那一刻，知名景點濱海灣夜空綻放盛大的煙火秀，點燃全場民眾與各國遊客的熱情，歡呼聲此起彼落。 告別2026年、邁入2027年之際，新加坡全島多地同步舉行迎新活動，從濱海灣、前體育城一帶的加冷匯（The Kallang）、聖淘沙，到烏節路與克拉碼頭，處處洋溢著節慶氣氛。 向來是全球跨年焦點之一的新加坡濱海灣煙火秀，當晚吸引數十萬人潮聚集周邊。為避免推擠或踩踏意外，當地警方與維安人員進駐，嚴格執行人流管制，並透過廣播持續提醒民眾注意安全。 中央社記者在濱海灣與金沙酒店周邊觀察到，自跨年當天下午起便有大批年輕人與外籍遊客陸續卡位，包括金沙活動廣場、富麗敦酒店、金禧橋、濱海藝術中心以及魚尾獅等熱門景點，處處擠滿了搶占最佳拍攝角度的人群。 午夜將至，全場民眾齊聲倒數。零時一到，長達數十分鐘的煙火隨即劃破天際，將夜空點綴成一幅絢麗的巨型畫布，民眾紛紛舉起手機捕捉精彩瞬間，驚嘆與掌聲不斷。 來自美國舊金山的遊客喬治（George）受訪表示，他在航運產業工作，知道新加坡是全球主要航空與海運樞紐、航空航線連接上百個城市；這次特地帶家人前來感受濱海灣的跨年氛圍，在現場音樂與煙火的伴隨下迎接新年，讓他感到非常難忘。 另一位加拿大多倫多遊客大衛（David）則透露，他前2年曾來觀賞一級方程式（F1）新加坡大獎賽，這次是第三度造訪獅城。他笑稱，歐美此時正值寒冬，在東南亞能感受溫暖的熱帶氣候，跨年的感覺截然不同。 每逢節慶檔期，新加坡旅宿市場熱度升溫，市中心與濱海灣周邊飯店儘管房價水漲船高，仍往往一房難求。除了跨年夜煙火秀這樣的年度盛事，以F1賽事期間為例，經濟師估算約可帶來新幣1.3億元（逾新台幣33億元）的額外觀光收入。
 
@@ -2394,7 +2406,7 @@ ISW的數據並未納入俄羅斯聲稱佔領、但未經ISW確認的推進。IS
 
 [Rti央廣新聞] 印度控制的克什米爾部分地區位在喜馬拉雅山區深處1座偏遠村莊發生大規模雪崩，印度官員31日表示至少有...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/fa65b77e-3311-4b14-b4f7-d5cf5c58ca78.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>印度控制的克什米爾部分地區位在喜馬拉雅山區深處1座偏遠村莊發生大規模雪崩，造成至少65人死亡。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2Ffa65b77e-3311-4b14-b4f7-d5cf5c58ca78.jpg&q=75"></div><p align="center"><em>印度控制的克什米爾部分地區位在喜馬拉雅山區深處1座偏遠村莊發生大規模雪崩，造成至少65人死亡。</em></p>
 
 印度控制的克什米爾部分地區位在喜馬拉雅山區深處1座偏遠村莊發生大規模雪崩，印度官員31日表示至少有65人死亡。這可能會是印度多年來奪走最多人命的雪崩災難之一。 路透社報導，遭雪崩掩埋的村莊是位於古雷茲谷地（Gurez Valley）的GG謝赫（GG Sheikh），距離印控克什米爾（Kashmir）最大城斯利那加（Srinagar）接近200公里遠，開車約需6小時。當地海拔約2400公尺，四周由覆雪群山圍繞，冬季容易數月對外交通中斷。 GG謝赫因遭遇數十年來最強降雪，對外聯繫已完全中斷長達1週，直到31日有雪崩生還者終於到達有通訊訊號的地方求援，災情才傳出。印度總理莫迪（Narendra Modi）已表達哀悼。 印度國務部長辛赫（Jitendra Singh）告訴印度的亞洲國際新聞社（ANI），雪崩可能發生在2、3天前，直到一些村民成功爬下山抵達有訊號地區才得以通報，目前仍有多人失蹤，並已有至少65人喪生，且遺體挖掘工作證實困難。 印控克什米爾本月遭遇極端降雪，當地國會議員阿瑪德汗（Nazir Ahmad Khan）告訴路透社，山區已發生多起雪崩，造成數座村莊過去1週對外隔絕，目前還不清楚有多少人受困。
 
@@ -2408,7 +2420,7 @@ ISW的數據並未納入俄羅斯聲稱佔領、但未經ISW確認的推進。IS
 
 [Rti央廣新聞] 白宮31日宣布，總統川普30日已簽署「美國國家航空暨太空總署（NASA）授權法案」，法案內容包括強化與台...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/0c5613db-728f-41da-8b5e-24f67beaf3ad.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國總統總統川普30日簽署「美國國家航空暨太空總署（NASA）授權法案」。資料照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F0c5613db-728f-41da-8b5e-24f67beaf3ad.jpg&q=75"></div><p align="center"><em>美國總統總統川普30日簽署「美國國家航空暨太空總署（NASA）授權法案」。資料照。</em></p>
 
 白宮31日宣布，總統川普30日已簽署「美國國家航空暨太空總署（NASA）授權法案」，法案內容包括強化與台灣進行大氣研究、衛星計畫、科學教育等4大範圍合作，預料將進一步推進雙方太空及先進製造技術交流，與人才互動。 白宮31日發布聲明指出，總統川普（Donald Trump）30日簽署7項國會通過的法案，當中包括H.R. 7273「美國國家航空暨太空總署（NASA）授權法案」。法案要求美國相關機構對台擴大民用太空領域合作。 美國聯邦眾議院與參議院分別於12月16日及18日通過「2026年美國國家航空暨太空總署授權法案」（NASA Authorization Act of 2026），法案納入「台美太空援助法案」（Taiwan and American Space Assistance Act，TASA Act）條文。 法案第715章節指出，生效後90天內，國家航空暨太空總署須與國家海洋暨大氣總署（NOAA）及國務卿協調，尋求與台灣擴大民用太空合作事務接觸，範圍包括大氣研究、衛星計畫、科學教育與其他互惠性太空研究與應用。 美台合作須符合美國現行法律規定，包括台灣關係法及出口管制法。國家航空暨太空總署、國家海洋暨大氣總署及國務院，在法案生效後270天內及之後每兩年一次，為期共6年，須向4個相關國會委員會進行簡報。 台灣在全球氣象預測、大氣科學研究及衛星技術等項目長期與美國合作，NASA授權法案將進一步推進雙方合作關係，台灣在先進製造技術與人才上，也可強化美國太空產業發展。
 
@@ -2422,7 +2434,7 @@ ISW的數據並未納入俄羅斯聲稱佔領、但未經ISW確認的推進。IS
 
 [Rti央廣新聞] 隨著跨年倒數聲結束，璀璨煙火點亮馬來西亞首都吉隆坡夜空，國油雙峰塔周邊歡呼聲四起，民眾共同歡慶2...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/20270101000028.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬來西亞吉隆坡歡慶2027年到來，璀璨煙火點亮夜空，無人機也在國油雙峰塔前排列出馬來西亞國旗圖案，現場歡呼聲四起。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F20270101000028.jpg&q=75"></div><p align="center"><em>馬來西亞吉隆坡歡慶2027年到來，璀璨煙火點亮夜空，無人機也在國油雙峰塔前排列出馬來西亞國旗圖案，現場歡呼聲四起。</em></p>
 
 隨著跨年倒數聲結束，璀璨煙火點亮馬來西亞首都吉隆坡夜空，國油雙峰塔周邊歡呼聲四起，民眾共同歡慶2027年到來，並許下新年新希望。 吉隆坡及周邊地區31日晚間舉行多場跨年慶祝活動，包括獨立廣場、國油雙峰塔旁的城中城公園、吉隆坡塔、敦拉薩國際貿易中心等地；武吉免登等購物商圈也湧現跨年人潮。 跨年活動各具特色，除了音樂演出及美食市集，也有無人機、煙火及光雕投影等聲光表演，吸引民眾及國際觀光客齊聚。 吉隆坡知名地標國油雙峰塔是歷年跨年活動的重要據點，31日晚間在城中城公園舉辦的跨年晚會，邀請多名歌手登台演出，並安排結合音樂、燈光的水舞表演，現場洋溢歡樂氣氛。 隨著跨年倒數時刻逼近，現場氣氛愈加熱烈。午夜過後，煙火接連在夜空綻放，無人機也在雙峰塔前排列出馬來西亞國旗等圖案，民眾紛紛高舉手機捕捉精彩瞬間，陣陣驚呼及歡呼聲將跨年晚會推向高潮。 除了雙峰塔，具有歷史意義的獨立廣場也是這次跨年慶祝活動的重要地點。適逢「2026-2027馬來西亞觀光年」，大馬觀光局從2026年12月30日至2027年1月3日在獨立廣場舉辦新年慶典，特別以「馬來西亞精神」為主題，展現多元文化及觀光魅力。 獨立廣場新年慶典結合音樂、美食及文化藝術活動，並安排在具有百年歷史的蘇丹阿都沙末大廈外牆進行投影。 大批民眾從31日下午起陸續前往獨立廣場，入夜後人潮更加聚集，許多民眾偕同親友，等待跨年倒數時刻到來。 前往獨立廣場參與跨年倒數的妮爾（Nell）接受中央社記者訪問表示，跨年一年只有一次，不確定明年是否還有機會參與，也不想錯過無人機表演，因此選擇到現場跨年。 她說，現場人潮眾多，也有許多美食攤位，相當喜歡這樣的跨年氣氛。 大馬觀光局預估，獨立廣場新年慶典期間將吸引逾20萬人次參與，活動免費開放民眾參加。
 
@@ -2436,26 +2448,10 @@ ISW的數據並未納入俄羅斯聲稱佔領、但未經ISW確認的推進。IS
 
 [Rti央廣新聞] 全球各地陸續迎來2027年，韓國首爾普信閣稍早舉行33響敲鐘儀式迎接新年。日本各地寺院則敲鐘108響，...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/4dc3c487-9895-4f47-98f2-a4d15c2f8cb1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>全球各地陸續迎來2027年，日本各地佛寺依循傳統儀式敲鐘108下。民眾也前往神社參拜祈福，家家戶戶團聚享用傳統年糕與蕎麥麵。(示意圖/magnific)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F4dc3c487-9895-4f47-98f2-a4d15c2f8cb1.jpg&q=75"></div><p align="center"><em>全球各地陸續迎來2027年，日本各地佛寺依循傳統儀式敲鐘108下。民眾也前往神社參拜祈福，家家戶戶團聚享用傳統年糕與蕎麥麵。(示意圖/magnific)</em></p>
 
 全球各地陸續迎來2027年，韓國首爾普信閣稍早舉行33響敲鐘儀式迎接新年。日本各地寺院則敲鐘108響，民眾依循傳統跨年習俗，與家人共享年糕與蕎麥麵。 美聯社報導，數以千計韓國民眾擠在首爾市政府附近寒冷的街道上迎接新年。這場持續數小時、結合K-pop與傳統音樂的跨年倒數活動，在傳統敲鐘儀式中達到高潮。 午夜時分，首爾市長吳世勳、藝人、體壇明星及獲選民眾代表，在普信閣敲響歷史悠久的大鐘，現場民眾忙著拍照，並揮動手機燈光。 當局部署數千名警力來維護普信閣及其他跨年倒數場地的安全，包括樓高123層的樂天世界塔，以及由知名女建築師札哈．哈蒂（Zaha Hadid）設計的東大門設計廣場。 日本各地佛寺依循傳統儀式敲鐘108下，藉此滌除被認為是人類苦難根源的世俗慾望。民眾也前往神社參拜祈福，家家戶戶團聚享用傳統年糕與蕎麥麵。 一些人希望新的一年更加和平，曾任銀行員的黑田千惠子（Chieko Kuroda，音譯）在東京與親友聚餐時說：「以前在日本，總覺得戰爭離我們很遙遠，但現在覺得愈來愈近。我很害怕，我想日本每個人都感到憂心。」
 
 東京因下雨及強風，取消原定結合無人機表演的跨年倒數活動，但日本各地其他慶祝活動仍照常舉行。
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
-### 法國身分證處理網站遭駭下線　駭客稱竊餘億筆資料
-
-*2027-01-01 05:35｜吳寧康*
-
-[Rti央廣新聞] 法國內政部表示，負責處理身分證、護照及駕照的國家安全憑證局（ANTS）網站31日遭駭，資料被竊，網站已...
-
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/345a4aa6-a9a0-4ff1-9cf1-849a969aad9c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>法國負責處理身分證、護照及駕照的國家安全憑證局（ANTS）網站31日遭駭，網站已暫停運作。</em></p>
-
-法國內政部表示，負責處理身分證、護照及駕照的國家安全憑證局（ANTS）網站31日遭駭，資料被竊，網站已暫停運作。 法新社報導，內政部表示，作為「預防性措施」，網站已下線，相關服務暫時停止。 法國總理勒克努（Sebastien Lecornu）30日警告，法國正面臨「前所未見的一波」由人工智慧（AI）推動的網路攻擊。在那之前，法國國會的網站曾遭駭客癱瘓。 內政部31日表示：「上午接近中午時，已確認發生資料外洩事件，國家安全憑證局線上服務的個人資料疑似外洩。」
-
-根據資料外洩警示網站FrenchBreaches，一名駭客聲稱已「從駕照管理系統竊取1億2040萬筆資料」，並宣稱「握有7萬份國民身分證及護照掃描檔」。 同一網站4月也曾被駭，約1200萬人的資料遭竊。 巴黎檢察官貝庫歐（Laure Beccuau）當時表示：「一名代號『breach3d』的駭客在網路犯罪論壇兜售1200萬至1800萬筆資料。」 同月，一名被懷疑是那名駭客的15歲少年被捕並遭羈押。
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
