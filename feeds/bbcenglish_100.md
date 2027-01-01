@@ -14,11 +14,11 @@ People around the world ushered in 2027 with a riot of colour - see some of the 
 
 
 ---
-### News of Kashmir avalanche did not reach outside world for days, locals tell
+### Kashmir villagers tell BBC they dug for avalanche survivors for days
 
 *2027-01-01 13:10*
 
-Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.
+Local people were left to search for survivors on their own as mobile networks were down and roads blocked.
 
 
 ---
@@ -54,6 +54,14 @@ Police make five arrests in connection with the crash in the early hours of New 
 
 
 ---
+### Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say
+
+*2027-01-01 16:22*
+
+There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.
+
+
+---
 ### Poker player, pilot and part-time wrestler among new Traitors contestants
 
 *2027-01-01 02:07*
@@ -75,14 +83,6 @@ Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco
 *2027-01-01 13:48*
 
 His bandmates paid tribute, saying "there are no words to express the depth of our loss."
-
-
----
-### Two arrested after man dies in Slough triple stabbing
-
-*2027-01-01 06:39*
-
-Another man is in hospital in a serious condition, while a woman suffered injuries to an arm, police say.
 
 
 ---
@@ -126,7 +126,7 @@ Here is what you need to know about the payment that millions will receive from 
 
 
 ---
-### The rising cost of running - are marathons worth it?
+### The rising cost of running a marathon
 
 *2027-01-01 08:45*
 
@@ -150,11 +150,27 @@ The US star has also shared the tracklists on what will be her first studio albu
 
 
 ---
-### Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say
+### Man arrested over attempted rape of girl, 14
 
-*2027-01-01 16:22*
+*2027-01-01 15:33*
 
-There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.
+A man in his 30s is being questioned by detectives over the incident in the early hours in Stockport.
+
+
+---
+### Two arrested after man dies in Slough triple stabbing
+
+*2027-01-01 06:39*
+
+Another man is in hospital in a serious condition, while a woman suffered injuries to an arm, police say.
+
+
+---
+### New Year's Day parade brings colour to London
+
+*2027-01-01 15:23*
+
+Marching bands, samba dancers and the Teletubbies parade through central London on New Year's Day.
 
 
 ---
@@ -166,27 +182,11 @@ Archbishop of Canterbury Dame Sarah Mullally used her new year message to highli
 
 
 ---
-### The Who to return with first album in nearly eight years in 2027
-
-*2027-01-01 09:40*
-
-Guitarist Pete Townshend said the rock band had signed a deal to release an album in the spring.
-
-
----
 ### 'Christmas ruined' after woman's car locked in car park
 
 *2027-01-01 07:26*
 
 A woman was unable to visit her mother on Christmas Day after her car was trapped in a car park.
-
-
----
-### 'They only want change' - One Cuban's hope for the future of the island
-
-*2027-01-01 02:05*
-
-The BBC spoke to a Cuban man, born the year of the revolution, about life on the island nation, and what he hopes comes next after US strikes targeted the country in December.
 
 
 ---

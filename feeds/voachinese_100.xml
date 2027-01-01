@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.voachinese.com/</id>
   <title>美國之音中文網 VOA Chinese</title>
-  <updated>2027-01-01T16:05:58+00:00</updated>
+  <updated>2027-01-01T16:58:01+00:00</updated>
   <author>
     <name>美國之音中文網 VOA Chinese</name>
   </author>
@@ -10,6 +10,48 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.voachinese.com.ico</icon>
   <subtitle>美國之音中文網 VOA Chinese 自動轉載 ─ 授權：Public domain（僅限 VOA 原創內容）及公眾</subtitle>
+  <entry>
+    <id>https://www.voachinese.com/a/president-trump-says-all-options-are-open-on-cuba-20270101/8242688.html</id>
+    <title>特朗普总统：对古巴问题“不排除所有选项”</title>
+    <updated>2027-01-01T16:58:01+00:00</updated>
+    <author>
+      <name>美国之音</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F2db91c79-e7ac-4b14-a50d-084110ad26e9_w250_r1_s.jpg&q=75"/>
+</p>
+<p align="center"><em>美国总统唐纳德·特朗普在抵达佛罗里达州棕榈滩的海湖庄园参加跨年派对时对媒体讲话。(2026年12月31日)</em>
+</p>
+<p>美国总统唐纳德·特朗普(Donald Trump)星期四(12月31日)对记者讲话时，拒绝排除向古巴派遣地面部队的可能性；星期一，美国对哈瓦那的一处军事设施实施打击，特朗普目前正在权衡下一步行动。
+</p>
+<p>当被问及是否能在不部署美军的情况下“实现古巴自由”时，特朗普说，“我不想把话说死。不排除所有选项。”
+</p>
+<p>特朗普在抵达其佛罗里达州的海湖庄园(Mar-a-Largo)参加新年活动时做出如上表述。
+</p>
+<p>他说，曾统治这座共产主义岛国几十年的菲德尔·卡斯特罗(Fidel Castro)的在世亲属将会离开这个国家。他说，“我想他们会离开的，没错，”但他未说明具体时间。
+</p>
+<p>古巴总统米格尔·迪亚斯-卡内尔(Miguel Díaz-Canel)表示，愿意通过对话解决与美国之间的冲突。
+</p>
+<p>星期四，古巴总统府发布了前领导人劳尔·卡斯特罗(Raul Castro)的新年致辞，未提及星期一美国发动的袭击，也未说明其家人是否准备离开古巴。
+</p>
+<p>美国说，古巴一直在囤积包括无人机和导弹在内的尖端武器，对美国本土及海上航运构成了“直接威胁”。
+</p>
+<p>古巴否认对美国构成任何威胁，并表示并未获取或研发针对美国的武器。哈瓦那在遭到打击之后与美国断绝了外交关系。
+</p>
+<p>特朗普总统说，国务卿马尔科·卢比奥(Marco Rubio)一直在与古巴领导人磋商；特朗普星期一警告，如果古巴领导层不能“给出正确的答案”，美国“可能会采取彻底的行动”。古巴政府官员说，双方之间存在“沟通”。
+</p>
+<p>古巴总统米格尔·迪亚斯-卡内尔星期四在X上发文说，“我们坚信，与美国之间的矛盾可以通过相互尊重、严肃且负责任的对话来解决，这种对话应基于国际法，且不干涉古巴内政、不设任何前提条件，并在平等的基础上进行。”
+</p>
+<p>卢比奥这个星期表示，美国希望看到一个由古巴人民选举产生自身领导人的古巴。
+</p>]]></content>
+    <link href="https://www.voachinese.com/a/president-trump-says-all-options-are-open-on-cuba-20270101/8242688.html"/>
+    <summary>美国总统唐纳德·特朗普(Donald Trump)星期四(12月31日)对记者讲话时，拒绝排除向古巴派遣地面部队的可能性；星期一，美国对哈瓦那的一处军事设施实施打击，特朗普目前正在权衡下一步行动。</summary>
+    <category term="美洲"/>
+    <category term="美国"/>
+    <category term="军事"/>
+    <category term="每日要闻"/>
+    <category term="2026 Cuba US Strike"/>
+    <published>2027-01-01T16:58:01+00:00</published>
+  </entry>
   <entry>
     <id>https://www.voachinese.com/a/trump-administration-probes-supporters-of-cuban-government-citing-controversial-anti-communist-law-20270101/8242667.html</id>
     <title>特朗普总统指示利用冷战时反共法律，对古巴政府的支持者展开调查</title>
@@ -95,7 +137,7 @@
 </p>
 <p>菲德尔·卡斯特罗身居美国的女儿阿琳娜·费尔南德斯(Alina Fernandez)在星期一凌晨美国打击了古巴军事目标后，呼吁古巴政权接受失败并进行谈判。她本人批评古巴的共产党专制。
 </p>
-<p>特朗普总统在跨年夜晚会前拒绝回答他是否再次将对古巴实施军事打击以及古巴政权对美国做出了什么回应的问题。有记者问，他是否相信不派地面部队也能够解放古巴？对此，特朗普回答说：“不排除所有选项。”
+<p>特朗普总统在跨年夜晚会前拒绝回答他是否再次将对古巴实施军事打击以及古巴政权对美国做出了什么回应的问题。有记者问，他是否相信不派地面部队也能够实现古巴自由？对此，特朗普回答说：“不排除所有选项。”
 </p>]]></content>
     <link href="https://www.voachinese.com/a/president-trump-expects-the-castros-to-leave-cuba-20270101/8242660.html"/>
     <summary>唐纳德·特朗普总统在出席一次跨年夜晚宴前说，他认为长期统治古巴的卡斯特罗家族成员将离开古巴。他还表示，在古巴问题上，美国保持“所有选项”。</summary>
@@ -1028,45 +1070,6 @@
     <category term="每日视频新闻"/>
     <category term="2026 Cuba US Strike"/>
     <published>2026-12-30T21:26:05+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.voachinese.com/a/google-s-cutting-edge-ai-models-hacked-over-christmas-holiday-20261230/8241956.html</id>
-    <title>谷歌两款超级智能模型在圣诞期间遭黑客入侵</title>
-    <updated>2026-12-30T21:05:17+00:00</updated>
-    <author>
-      <name>美国之音</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb8070089-f2f2-4816-af99-85f910303615_w250_r1_s.jpg&q=75"/>
-</p>
-<p align="center"><em>资料照片：谷歌(Google)的标志出现在该公司位于纽约的总部外墙上。(2026年1月22日)</em>
-</p>
-<p>总部位于美国的全球高科技公司谷歌(Google)宣布，其两款尖端的Gemini超级智能(通常称为“人工智能”，AI)模型遭到了黑客攻击。
-</p>
-<p>该公司在星期二(12月29日)发布的一篇博文中，将这些事件描述为“测试环境中未经授权的数据外泄”。
-</p>
-<p>数据外泄是指未经授权将信息从系统中转移出去。
-</p>
-<p>该公司在对外公布这一事件的几天前，已于12月24日向美国证券交易委员会(SEC)作了报告。
-</p>
-<p>美国法律规定，上市公司必须提交所谓的“即时报告”，以披露股东应当知悉的重大事项。该报告通常须在相关事项发生后的四个工作日内提交。
-</p>
-<p>在提交给美国证券交易委员会的文件及公开声明中，谷歌表示，黑客事件发生于12月24日和12月25日，“一个托管Gemini模型的独立云测试环境遭到了网络入侵”。
-</p>
-<p>谷歌表示，此次攻击利用了一个涉及员工凭据的漏洞，从而获取了其近期发布的两款超级智能模型的代码副本。
-</p>
-<p>这两款模型分别被称为今年11月发布的“Gemini 4 氢”和“Gemini 4 碳”。
-</p>
-<p>谷歌将Gemini 碳 (gemini-4-碳)归类为其前沿模型之一，并称其为公司“推理能力最强的模型”，专为复杂软件工程、数学与科学问题求解、高事实准确性、自主多步智能体以及支持长达 100万个代币(token)的长序列解码而打造。
-</p>
-<p>谷歌在发布氢模型之时， 将其描述为基于默认的“高阶思维”模式下，在“人工智能分析智能指数”(Artificial Analysis Intelligence Index)中超越了此前的模型，它完成任务的速度往往比同类模型更快。
-</p>
-<p>谷歌表示，其安全团队已阻断攻击者对测试环境的访问，而且目前没有迹象表明模型遭到篡改，也未发现针对客户数据、用户数据或训练数据的未经授权访问。该公司还称，没有迹象显示攻击者访问了公司的其它模型，包括尚未发布的下一代模型产品。
-</p>]]></content>
-    <link href="https://www.voachinese.com/a/google-s-cutting-edge-ai-models-hacked-over-christmas-holiday-20261230/8241956.html"/>
-    <summary>总部位于美国的全球高科技公司谷歌(Google)宣布，其两款尖端的 Gemini 超级智能(通常称为“人工智能”，AI)模型遭到了黑客攻击。</summary>
-    <category term="科技"/>
-    <category term="每日要闻"/>
-    <published>2026-12-30T21:05:17+00:00</published>
   </entry>
   <entry>
     <id>https://www.voachinese.com/a/fireworks-music-mark-celebrations-as-world-welcomes-2027-20261231/8242374.html</id>

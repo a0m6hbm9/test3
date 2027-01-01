@@ -1,3 +1,121 @@
+### 白宮計劃將加拿大部分汽車關稅提升至35%，卡尼強烈回擊：將采取措施
+
+*2027-01-01 16:40*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fmark-carney-tariffs.JPG&q=75"></div><p align="center"><em>Mark Carney</em></p>
+
+加拿大總理卡尼強烈譴責美國新增汽車關稅的計劃，稱其嚴重違反了《加美墨貿易協定》。 照片：La Presse canadienne / Adrian Wyld
+
+加拿大總理卡尼強烈譴責美國新增汽車關稅的計劃，稱其嚴重違反了《加美墨貿易協定》。
+
+照片：La Presse canadienne / Adrian Wyld
+
+新年伊始，美國總統唐納德·特朗普宣布，他打算在未來某個時間點將加拿大產客用車的關稅從25%提高至35%，并將這一關稅范圍擴大至汽車零部件。
+
+這令過去兩年里一直困擾加拿大產業界的貿易戰進一步升級。
+
+這一計劃遭到加拿大總理馬克·卡尼（Mark Carney）的猛烈抨擊，稱其 完全毫無根據 ；但一些行業領袖和分析人士則認為，這不過是美方最新的 談判施壓策略 。
+
+新年宣布的稅率低于特朗普在8月份貿易戰加劇時所威脅的50%水平。
+
+加拿大和美國的業內人士此前曾警告稱，將現有關稅水平翻倍將帶來 災難性 后果。
+
+目前尚不清楚特朗普計劃何時實施這一加稅措施，美國商務部也尚未在《聯邦公報》（Federal Register）上發布關于此項變更的正式通知。
+
+加拿大政府的一位高級消息人士周四晚間向加拿大廣播公司法語頻道（Radio-Canada）透露，這種延遲 為雙方進一步磋商留出了一定空間 。
+
+根據該消息人士從美方獲得的信息，此次關稅調整預計 很可能在兩周內生效 。
+
+特朗普早在8月份就曾威脅要進一步提高從加拿大進口汽車關稅，因為當時，卡尼拒絕接受美國提議的要求加拿大讓步的貿易協議條款。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fworkers-assemble-vehicles-at-hondas-auto-plant-in-alliston.png&q=75"></div><p align="center"><em>Workers assemble vehicles at Honda's auto plant in Alliston, Ont., in November. U.S. President Donald Trump has announced plans to raise tariffs on Canadian passenger vehicles to 35 per cent and extend that rate to auto parts.</em></p>
+
+11月，加拿大汽車工人們在位于安大略省阿利斯頓（Alliston）的本田汽車工廠內組裝車輛。美國總統唐納德·特朗普剛宣布，計劃將加拿大乘用車的關稅提高至35%，并將該稅率擴大至汽車零部件。 照片：(Sammy Kogan/The Canadian Press)
+
+11月，加拿大汽車工人們在位于安大略省阿利斯頓（Alliston）的本田汽車工廠內組裝車輛。美國總統唐納德·特朗普剛宣布，計劃將加拿大乘用車的關稅提高至35%，并將該稅率擴大至汽車零部件。
+
+照片：(Sammy Kogan/The Canadian Press)
+
+白宮發言人馬修·米德爾頓（Matthew Middleton）在給加拿大廣播公司（CBC）新聞部的一份聲明中表示： 加拿大沒有接受那項協議，反而采取了毫無意義的報復行動，這使得加美關系變得更加不公平、更加失衡。
+
+郵件中還稱，今天宣布將針對加拿大客用車及汽車零部件的關稅提高至35%，釋放出一個明確的信號：特朗普總統致力于捍衛美國汽車產業，并將美國工人的利益放在首位。”
+
+周四晚些時候，當特朗普抵達他在佛羅里達州棕櫚灘的俱樂部參加跨年派對時表示，提高關稅是合理的， 因為多年來——幾十年，甚至更久——加拿大一直在占美國的便宜。我們現在所做的，本應在很久以前就該做了。不過，我們或許最終還是會與加拿大達成協議。但他們確實占了我們的便宜。
+
+在此次關稅上調中，加拿大制造的車輛中所含的美國產零部件將繼續獲得豁免。此外，重型卡車也不在關稅調整范圍內。
+
+特朗普還宣布，自1月1日起對精煉銅征收15%的關稅。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ftrump-31848.jpg&q=75"></div><p align="center"><em>Donald Trump</em></p>
+
+美國總統特朗普周四晚參加新年派對時稱，將對加拿大汽車增加關稅，并稱”加拿大一直占我們的便宜“。 照片：ap photo/alex brandon / Alex Brandon
+
+美國總統特朗普周四晚參加新年派對時稱，將對加拿大汽車增加關稅，并稱”加拿大一直占我們的便宜“。
+
+照片：ap photo/alex brandon / Alex Brandon
+
+卡尼譴責關稅，福特敦促采取報復措施 卡尼在聲明中表示，如果這些新關稅生效，將損害整個北美汽車行業，并削弱其競爭力。
+
+加美兩國汽車公司和專家都警告稱，關稅會增加制造成本——這些成本由進口企業承擔，而非政府——但特朗普仍繼續征收和威脅征收關稅，希望以此提振美國工業生產和就業。
+
+另一位加拿大高級官員告訴加拿大廣播公司（CBC）新聞，這一事態發展并不出乎意料。
+
+這位消息人士未獲授權公開談論此事，但被允許匿名討論敏感問題。
+
+他暗示說，加美官員在假期期間保持聯系，但解決貿易分歧的努力陷入僵局，美國方面談判人員已經拖延了幾星期。
+
+美國汽車行業和加拿大人一樣，對特朗普新提議的 災難性 關稅感到擔憂
+
+安大略省省長道格·福特表示，該省的汽車工人和企業已遭受關稅重創，加拿大聯邦政府應采取反制措施，同樣提高關稅。
+
+他在社交媒體上寫道，升級這場毫無意義的對加貿易戰，只會增加美國消費者的成本，并危及美國的汽車行業就業崗位。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fdoug-ford-ontario-premier-ministre-10219.JPG&q=75"></div><p align="center"><em>Doug Ford</em></p>
+
+加拿大汽車工業重鎮安大略省省長福特呼吁，聯邦政府對美國汽車業采取同樣的關稅反制政策。 照片：La Presse canadienne / Chris Young
+
+加拿大汽車工業重鎮安大略省省長福特呼吁，聯邦政府對美國汽車業采取同樣的關稅反制政策。
+
+照片：La Presse canadienne / Chris Young
+
+談判施壓策略 加拿大全球汽車制造商協會（Global Automakers of Canada）代表了在加拿大設廠的海外汽車公司。
+
+其首席執行官盧卡斯·馬利諾夫斯基（Lucas Malinowski）表示，由于此次關稅上調尚無明確的時間表，所以，可能更多是一種 談判施壓策略 。
+
+他指出，自特朗普于2025年4月首次征收25%的關稅以來，制造商們一直試圖自行消化這些關稅成本；但如果新的關稅稅率生效，企業將不得不把這些成本轉嫁給消費者。
+
+他還對CBC表示，許多美國制造工廠都依賴加拿大生產的零部件，如果對這些零部件也加征關稅，將損害美國制造業。這與美國政府聲稱想要實現和支持的目標完全背道而馳。
+
+曾為安大略省和BC省政府就北美自由貿易協定提供咨詢的貿易律師巴里·阿普爾頓（Barry Appleton）認為，周四的公告是特朗普總統的一種 施壓策略 ；他仍在試圖達成迄今為止尚未實現的協議。
+
+他告訴CBC新聞，這實際上是在告訴我們，如果我們不滿足美國的要求，將會發生什么。
+
+他提醒加拿大談判代表，在未來可能達成的任何協議中，務必警惕 付出過高代價 。
+
+阿普爾頓指出，取消部分汽車零部件的關稅豁免，實際上是關稅范圍的 大幅擴張 。此舉將波及發動機、變速箱和車軸等產品，而這些產品所在的制造業領域高度一體化——在組裝過程中，零部件往往會多次往返于加拿大、美國和墨西哥三國之間。
+
+特朗普在他的第二個總統任期內，對美加之間數十年來自由流動的汽車及零部件貿易嗤之以鼻，并多次聲稱 我們不需要他們的汽車 。
+
+他的商務部長霍華德·盧特尼克長期以來一直對這種跨境汽車產業合作持否定態度；據稱，去年夏天美加貿易談判之所以破裂，盧特尼克在其中扮演了關鍵角色。
+
+在宣布加征關稅的總統公告中，特朗普重申了他的論調，稱加拿大 多年來一直在占我們的便宜 。
+
+聲明中寫道： 他們想要達成協議，我們也正接近達成一項對美國非常有利的協議。但如果取消對加拿大的關稅，他們就不會再有興趣留在‘談判桌’前了，而且會像過去幾十年那樣，把我們當成‘傻瓜’。
+
+在發布針對加拿大產品加征關稅的公告的同時，白宮周四還指示盧特尼克制定一項激勵計劃，支持美國新建或擴建汽車制造工廠—— 希望進一步將制造從加拿大等國轉移出來。
+
+代表數萬名加拿大汽車工人的工會組織Unifor表示，最新的關稅威脅違反了《美墨加協定》（CUSMA）。
+
+他們敦促加拿大政府采取 一切途徑 來解決這一爭端，包括做好準備，對美國實施同等幅度的關稅反制。
+
+Unifor工會主席拉娜·佩恩（Lana Payne）周四發表的聲明稱，特朗普政府繼續向高度一體化的汽車行業施壓勒索，試圖在正在進行的貿易談判中獲取籌碼，盡管此舉已使加拿大和美國數十萬個工作崗位面臨風險。
+
+據總部位于密歇根州的安德森經濟集團（Anderson Economic Group）統計，截至去年10月，美國汽車行業已累計繳納了1030億美元的進口關稅。
+
+該集團負責人帕特里克·安德森（Patrick Anderson）在一封電子郵件中寫道：事態升級只會讓局面陷入更深的困境。
+
+
+---
 ### 【報道】遭跨省追捕醫生譚秦東病逝：為何引發全網悼念浪潮？
 
 *2026-12-30 20:48*
@@ -101,8 +219,6 @@
 2018年，當時處在輿論漩渦中的鴻茅藥酒董事長鮑洪升還獲得了 內蒙古十大經濟人物 的稱號。
 
 在跨省抓捕譚秦東事件之后，該公司照常經營。根據鳳凰網報道，2024年，該公司的總資產為7.46億元。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2Fsports%2F16x9%2Fmarie-philip-poulin-ordre-canada.JPG&q=75"></div><p align="center"><em>普蘭曾隨國家女子冰球隊奪得五枚奧運獎牌，其中三次擔任隊長。</em></p>
 
 
 ---
@@ -334,6 +450,8 @@
 
 *2026-12-31 15:04*
 
+去年的新年賀詞中，習近平曾表示« 祖國統一的歷史大勢不可阻擋！ »
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fxi-jinping-president-chine-nouvel-an-2027.jpg&q=75"></div><p align="center"><em>屏幕上播放中國國家主席習近平發表賀詞。</em></p>
 
 2026年12月31日，北京一家餐館的屏幕上正在播放中國國家主席習近平發表的2027年新年賀詞。 照片：Getty Images / ADEK BERRY/ AFP
@@ -444,64 +562,6 @@ CBC News 早于2025年7月已采訪過阿拉，此后他已推遲入學。
 
 
 ---
-### 網絡攻擊癱瘓預約系統，加拿大血液服務局緊急呼吁民眾獻血
-
-*2026-12-30 16:09*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fdons-sang-terre-neuve.jpeg&q=75"></div><p align="center"><em>獻血。</em></p>
-
-加拿大血液服務局（Canadian Blood Services）的網站被網絡攻擊導致網上預約獻血方式關閉。該機構呼吁大眾前往捐血。 照片：CBC/ Mike Simms
-
-加拿大血液服務局（Canadian Blood Services）的網站被網絡攻擊導致網上預約獻血方式關閉。該機構呼吁大眾前往捐血。
-
-加拿大血液服務局（Canadian Blood Services）的網站早前被網絡攻擊，導致網上預約獻血方式關閉，該機構呼吁大眾毋須預約，直接前往捐血。
-
-血液服務局周一晚向符合條件的獻血者發出緊急呼吁。該機構在12月21日發現了網絡 可疑活動 ，遂迅速切斷系統的外部訪問。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fsociete-canadienne-du-sang.jpg&q=75"></div><p align="center"><em>加拿大血液服務局（Canadian Blood Services）。</em></p>
-
-加拿大血液服務局（Canadian Blood Services）收集到的血液，會被視為國家資源并進行公平分配，血液制品會被送往最需要的地方。 照片：La Presse canadienne / Jeff McIntosh
-
-加拿大血液服務局（Canadian Blood Services）收集到的血液，會被視為國家資源并進行公平分配，血液制品會被送往最需要的地方。
-
-照片：La Presse canadienne / Jeff McIntosh
-
-雖然風險被控制住，但這導致獻血者招募系統癱瘓。
-
-血液服務局的獻血者參與及企業聲譽副總裁韋齊納（Ron Vézina）表示，機構現時無法查看已預約名額、即將收到的血型以及需要填補的缺口： 目前我們看不到這些信息，相當于在‘盲飛’。
-
-獻血中心和流動獻血活動仍保持開放，他呼吁大眾卷起袖子獻血。
-
-韋齊納補充說，他們需要所有血型，尤其是O型血。
-
-我們希望大家不用預約就能直接前來。一年中的這個時候本身就很難引起人們的注意，因為大家的生活習慣會發生變化，而獻血者往往是習慣性獻血的 ，他說。
-
-韋齊納指出，捐獻的血液會被視為國家資源并進行公平分配，血液制品會被送往最需要的地方。他希望呼吁能帶來獻血人數的激增： 我們已經聽說加拿大各地的一些獻血點出現了排隊等候的情況，這是個好消息。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fdons-sang-terre-neuve-48859.jpeg&q=75"></div><p align="center"><em>圣約翰斯（St. John's）的注冊護士鮑爾（Lisa Power）獻血。</em></p>
-
-圣約翰斯（St. John's）的注冊護士鮑爾（Lisa Power）周二得知加拿大血液服務局（Canadian Blood Services）的網站被網絡攻擊后便前來獻血。 照片：CBC/ Mike Simms
-
-圣約翰斯（St. John's）的注冊護士鮑爾（Lisa Power）周二得知加拿大血液服務局（Canadian Blood Services）的網站被網絡攻擊后便前來獻血。
-
-周二下午，圣約翰斯（St. John's）獻血中心開門后，注冊護士鮑爾（Lisa Power）便前來獻血。她說這是自己近年來第10次獻血。
-
-想到有人可能因為無法獲得急需的血液制品而面臨非常嚴重的后果……我覺得本周來獻血真的很重要 ，她坐在獻血椅上說。
-
-作為護士，鮑爾深知為患者等待血液制品是什么滋味。她說，血液和血液制品在醫療領域有多種用途，從癌癥患者到車禍傷者以及手術治療都需要它們。 需求實在是太多了。
-
-韋齊納說，血液采集后約可保存42天，但他們采集的大部分血液，會在10天內送往醫院。
-
-我們不可能說‘9月份多采點，留著12月以備不時之需’。它需要每天和每周的獻血來維持供應。這是一種生物制品，沒有替代品，所以它一直有所需求。
-
-加拿大血液服務局紐芬蘭與拉布拉多省社區發展經理斯基芬頓（Gordon Skiffington）表示， 我們一年中的每一天都需要所有血型。
-
-他表示，雖然目前的本地庫存能夠滿足患者的需求，但他們需要此前已預約的獻血者按時赴約，同時也需要更多免預約的獻血者前來。
-
-找尋就近的捐血中心及開放時間： https://at.blood.ca/updates/ （新窗口）
-
-
----
 ### 2026年大事回顧
 
 *2024-12-27 18:29*
@@ -555,10 +615,6 @@ CBC News 早于2025年7月已采訪過阿拉，此后他已推遲入學。
 從渥太華街頭到議會大廳，再到艾伯塔省和魁北克省的投票站，2026年的新聞中，不少均與加拿大原住民相關。
 
 歷史性原住民峰會、《印第安人法》修訂討論、抵制大型經濟項目的浪潮，以及省級政治轉向——第一民族（First Nations）在各個戰線上捍衛自身權利，并爭取更大自治權。以下是2026年五個重大事件的回顧。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-tariffs.JPG&q=75"></div><p align="center"><em>Mark Carney</em></p>
-
-目前尚未確定這一調整何時正式實施。卡尼稱，這一措施”毫無根據“...一旦生效，將毫不猶豫采取適當行動，保護加拿大工人利益。
 
 
 ---
@@ -1013,10 +1069,6 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 伊朗發生因通貨膨脹經濟惡化而引發的民眾抗議，已造成6人死亡。
 
 伊朗經濟困境引發的示威活動周四蔓延至邊遠省份，當局稱，至少有六人喪生，這是此次示威活動首次出現死亡事件。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-tariffs.JPG&q=75"></div><p align="center"><em>Mark Carney</em></p>
-
-目前尚未確定這一調整何時正式實施。卡尼稱，這一措施”毫無根據“...一旦生效，將毫不猶豫采取適當行動，保護加拿大工人利益。
 
 
 ---
@@ -3012,10 +3064,6 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 無聲之聲團隊賽場外留影。左一，郭大年（Frank Guo)，王樂瑄（Austin Wang）（中）、Evan Liu（右二）、以及Thai Tran（右一）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-tariffs.JPG&q=75"></div><p align="center"><em>Mark Carney</em></p>
-
-目前尚未確定這一調整何時正式實施。卡尼稱，這一措施”毫無根據“...一旦生效，將毫不猶豫采取適當行動，保護加拿大工人利益。
-
 
 ---
 ### 【評論】夏明：聲援梁杰財，爭取普世價值，避免“族裔中心”思維
@@ -3201,10 +3249,6 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 集會人群中的Nancy告訴加廣記者，自己感到非常悲哀，所以，今天是為Jacky而來。
 
 Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新投入自己的學習、工作和生活。作為少數族裔，我們既有為社會作出貢獻的責任，也有獲得平等、尊嚴與安全的權利。這些權利并不取決于我們的學歷、職業或社會地位。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-tariffs.JPG&q=75"></div><p align="center"><em>Mark Carney</em></p>
-
-目前尚未確定這一調整何時正式實施。卡尼稱，這一措施”毫無根據“...一旦生效，將毫不猶豫采取適當行動，保護加拿大工人利益。
 
 
 ---
@@ -3456,59 +3500,61 @@ Radio Canada International.
 
 
 ---
-### 節日期間，新冠與流感病例上升
+### 網絡攻擊癱瘓預約系統，加拿大血液服務局緊急呼吁民眾獻血
 
-*2026-12-22 17:13*
+*2026-12-30 16:09*
 
-魁省有關當局呼吁市民采取措施防止呼吸道病毒傳播，并善用其他醫療資源，如非必要，避免到急診室。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fdons-sang-terre-neuve.jpeg&q=75"></div><p align="center"><em>獻血。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2Ftransit%2F16x9%2Fsalle-dattente-de-lurgence-de-lhopital-charles-lemoyne-la-salle-etait-tres-achalandee-ce-matin-sur-la-photo-urgence-attente-811-8-1-1-priorite-triage-patients-patient-photo-prise-a-lhopital-char-31187.jpg&q=75"></div><p align="center"><em>急診室。</em></p>
+加拿大血液服務局（Canadian Blood Services）的網站被網絡攻擊導致網上預約獻血方式關閉。該機構呼吁大眾前往捐血。 照片：CBC/ Mike Simms
 
-魁北克省和艾伯塔省的新冠肺炎和流感病例正在上升，令急診室面臨壓力。 照片：Radio-Canada / Ivanoh Demers
+加拿大血液服務局（Canadian Blood Services）的網站被網絡攻擊導致網上預約獻血方式關閉。該機構呼吁大眾前往捐血。
 
-魁北克省和艾伯塔省的新冠肺炎和流感病例正在上升，令急診室面臨壓力。
+加拿大血液服務局（Canadian Blood Services）的網站早前被網絡攻擊，導致網上預約獻血方式關閉，該機構呼吁大眾毋須預約，直接前往捐血。
 
-照片：Radio-Canada / Ivanoh Demers
+血液服務局周一晚向符合條件的獻血者發出緊急呼吁。該機構在12月21日發現了網絡 可疑活動 ，遂迅速切斷系統的外部訪問。
 
-隨著假日臨近，魁北克省的新冠肺炎和流感病例正在上升，令該省急診室面臨壓力。艾伯塔省的新冠病毒檢測陽性率，亦達到兩年來最高水平。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fsociete-canadienne-du-sang.jpg&q=75"></div><p align="center"><em>加拿大血液服務局（Canadian Blood Services）。</em></p>
 
-魁北克衛生局（Santé Québec）急診及初級醫療服務協調總經理威爾遜（Véronique Wilson）指出，過去三周全省急診室平均每日接待逾萬人次，高于去年同期的9920人。
+加拿大血液服務局（Canadian Blood Services）收集到的血液，會被視為國家資源并進行公平分配，血液制品會被送往最需要的地方。 照片：La Presse canadienne / Jeff McIntosh
 
-蒙特利爾大學醫療中心（CHUM）魁北克衛生局急診臨床行政協調員博塞（Karell Bossé）表示，醫院要周轉流暢，全賴患者家屬配合： 當患者獲準從急診室或住院部出院時，我們非常希望親屬們能夠協助患者盡快回家。 她說，每騰出一張病床，都能讓下一位患者及時獲得可能挽救生命的醫療照護。
+加拿大血液服務局（Canadian Blood Services）收集到的血液，會被視為國家資源并進行公平分配，血液制品會被送往最需要的地方。
 
-博塞還又表示，若經初步分流護士評估為情況不緊急，她鼓勵前往急診室病人接受建議，分流至其他醫療資源，以讓醫護人員集中精力處理更緊迫病例。
+照片：La Presse canadienne / Jeff McIntosh
 
-魁北克衛生局提醒市民除急診室外，還可利用其他醫療服務，包括811健康與社會咨詢熱線（Info-Santé et Info-Social）、藥劑師，以及面向無家庭醫生人士的初級醫療服務入口 （Guichet d’accès à la première ligne, GAP）。
+雖然風險被控制住，但這導致獻血者招募系統癱瘓。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2Ftransit%2F16x9%2Fvaccination-grippe-influenza-covid-19-conference-de-presse-sante-publique-img2937.jpeg&q=75"></div><p align="center"><em>接種疫苗</em></p>
+血液服務局的獻血者參與及企業聲譽副總裁韋齊納（Ron Vézina）表示，機構現時無法查看已預約名額、即將收到的血型以及需要填補的缺口： 目前我們看不到這些信息，相當于在‘盲飛’。
 
-省衛生部國家公共衛生主任郭-清（Caroline Quach-Thanh）表示，接種疫苗仍是降低脆弱人群并發癥和住院風險最有效的方法。 照片：Radio-Canada / Jean-Luc Blanchet
+獻血中心和流動獻血活動仍保持開放，他呼吁大眾卷起袖子獻血。
 
-省衛生部國家公共衛生主任郭-清（Caroline Quach-Thanh）表示，接種疫苗仍是降低脆弱人群并發癥和住院風險最有效的方法。
+韋齊納補充說，他們需要所有血型，尤其是O型血。
 
-照片：Radio-Canada / Jean-Luc Blanchet
+我們希望大家不用預約就能直接前來。一年中的這個時候本身就很難引起人們的注意，因為大家的生活習慣會發生變化，而獻血者往往是習慣性獻血的 ，他說。
 
-省衛生部國家公共衛生主任郭-清（Caroline Quach-Thanh）表示，盡管新冠肺炎和流感病例有所增加，因此前往急癥室的病人也在上升，但目前兩病毒的傳播度仍處于中等水平。
+韋齊納指出，捐獻的血液會被視為國家資源并進行公平分配，血液制品會被送往最需要的地方。他希望呼吁能帶來獻血人數的激增： 我們已經聽說加拿大各地的一些獻血點出現了排隊等候的情況，這是個好消息。
 
-郭-清預測病癥高峰期會在節日期間到來，她提醒大眾，若發燒應留在家中休息；若出現呼吸道癥狀且需與他人接觸，應佩戴口罩。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fdons-sang-terre-neuve-48859.jpeg&q=75"></div><p align="center"><em>圣約翰斯（St. John's）的注冊護士鮑爾（Lisa Power）獻血。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2Ftransit%2F16x9%2Fphoto-radio-canada-ivanoh-demers-cp-du-directeur-national-de-sante-publique-par-interim-luc-boileau-accompagne-de-la-conseillere-medicale-strategique-senior-de-la-direction-generale-de-la-sante-publiq-91234.jpg&q=75"></div>
+圣約翰斯（St. John's）的注冊護士鮑爾（Lisa Power）周二得知加拿大血液服務局（Canadian Blood Services）的網站被網絡攻擊后便前來獻血。 照片：CBC/ Mike Simms
 
-魁北克省衛生部國家公共衛生主任郭-清（Caroline Quach-Thanh）。 照片：Radio-Canada / Ivanoh Demers
+圣約翰斯（St. John's）的注冊護士鮑爾（Lisa Power）周二得知加拿大血液服務局（Canadian Blood Services）的網站被網絡攻擊后便前來獻血。
 
-魁北克省衛生部國家公共衛生主任郭-清（Caroline Quach-Thanh）。
+周二下午，圣約翰斯（St. John's）獻血中心開門后，注冊護士鮑爾（Lisa Power）便前來獻血。她說這是自己近年來第10次獻血。
 
-她同時呼吁大眾接種疫苗，指出患有慢性病的成年人面臨更高的并發癥風險，但目前只有不到三分一人接種了新冠或流感疫苗。
+想到有人可能因為無法獲得急需的血液制品而面臨非常嚴重的后果……我覺得本周來獻血真的很重要 ，她坐在獻血椅上說。
 
-郭-清表示，合資格人士現在仍可免費接種疫苗。她還提醒，在呼吸道合胞病毒（Respiratory syncytial virus, RSV）流行季出生的新生兒及其他符合條件的嬰兒，均可獲得預防性治療。
+作為護士，鮑爾深知為患者等待血液制品是什么滋味。她說，血液和血液制品在醫療領域有多種用途，從癌癥患者到車禍傷者以及手術治療都需要它們。 需求實在是太多了。
 
-艾伯塔省級公共衛生數據顯示，自11月初以來，新冠肺炎的病毒一直在艾省迅速傳播。
+韋齊納說，血液采集后約可保存42天，但他們采集的大部分血液，會在10天內送往醫院。
 
-艾省在12月6日當周，新冠病毒（SARS-CoV-2）的檢測陽性率達到12.1%，為兩年來的最高水平。
+我們不可能說‘9月份多采點，留著12月以備不時之需’。它需要每天和每周的獻血來維持供應。這是一種生物制品，沒有替代品，所以它一直有所需求。
 
-自八月底呼吸道病毒流行季開始以來，艾省已有32人死于新冠病毒，住院和重癥監護室的入院人數已連續數周上升。
+加拿大血液服務局紐芬蘭與拉布拉多省社區發展經理斯基芬頓（Gordon Skiffington）表示， 我們一年中的每一天都需要所有血型。
 
-現時年滿六個月的艾省居民均可接種新冠疫苗。部分省民如老年人、有基礎疾病者、孕婦和醫護人員，可以免費接種該疫苗。
+他表示，雖然目前的本地庫存能夠滿足患者的需求，但他們需要此前已預約的獻血者按時赴約，同時也需要更多免預約的獻血者前來。
+
+找尋就近的捐血中心及開放時間： https://at.blood.ca/updates/ （新窗口）
 
 
 ---
@@ -5252,60 +5298,6 @@ Radio Canada International.
 
 
 ---
-### 芬蘭領空被懷疑俄羅斯巡航導彈闖入，卡尼與北約譴責
-
-*2026-12-25 22:39*
-
-卡尼譴責俄羅斯發射了一枚"極可能"是巡航導彈的物體闖入芬蘭領空。他在聲明中贊揚芬蘭軍隊擊落導彈，并稱此次入侵事件是俄羅斯的最新挑釁，警示加拿大及其盟友在俄羅斯入侵烏克蘭數年后仍面臨持續威脅。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Frussia-ukraine-war-32231.png&q=75"></div><p align="center"><em>戰斗機攔截一個疑似巡航導彈的物體。</em></p>
-
-由戰斗機飛行員拍攝的照片顯示，12月23日，芬蘭空軍在芬蘭中部哈武卡邁基（Havukkamäki）地區攔截一個疑似巡航導彈的物體。 照片： (llmavoimat/The Associated Press)
-
-由戰斗機飛行員拍攝的照片顯示，12月23日，芬蘭空軍在芬蘭中部哈武卡邁基（Havukkamäki）地區攔截一個疑似巡航導彈的物體。
-
-照片： (llmavoimat/The Associated Press)
-
-芬蘭戰斗機周三在該國上空擊落一個常見於俄羅斯對烏克蘭襲擊的巡航導彈，芬蘭總統稱事件“非常嚴重且非比尋常”。加拿大總理卡尼與北約及歐盟發聲譴責。
-
-卡尼譴責俄羅斯發射了一枚 極可能 是巡航導彈的物體闖入芬蘭領空。他在聲明中贊揚芬蘭軍隊擊落導彈，并稱此次入侵事件是俄羅斯的最新挑釁，警示加拿大及其盟友在俄羅斯入侵烏克蘭數年后仍面臨持續威脅。
-
-加拿大對芬蘭、烏克蘭以及我們北大西洋公約組織（NATO）盟友的支持永遠不會動搖 ，卡尼在聲明中說。
-
-芬蘭空軍表示，在該導彈接近并越過芬蘭東部邊境時，開始對其追蹤。戰斗機在周三中午前，于芬蘭中部哈武卡邁基（Havukkamäki）地區一片對平民風險最小的區域將其擊落。
-
-周五，芬蘭總統斯圖布（Alexander Stubb）確認該巡航導彈為Kh-101，這是一種由戰略轟炸機發射、低空飛行以躲避探測的噴氣動力武器。該導彈可攜帶450公斤彈頭，并被俄羅斯廣泛應用在襲擊烏克蘭城市和能源基礎設施行動上。
-
-斯圖布表示，事件仍在調查中， 至少到目前為止，沒有理由相信 事件是 針對芬蘭的蓄意直接行為 。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Falexander-stubb-mark-carney.jpg&q=75"></div><p align="center"><em>芬蘭總統斯圖布（Alexander Stubb）與總理卡尼會面。</em></p>
-
-今年四月，芬蘭總統斯圖布（Alexander Stubb）到訪渥太華，與總理卡尼會面。 照片：La Presse canadienne / Sean Kilpatrick
-
-今年四月，芬蘭總統斯圖布（Alexander Stubb）到訪渥太華，與總理卡尼會面。
-
-照片：La Presse canadienne / Sean Kilpatrick
-
-芬蘭外交部已召見俄羅斯大使 要求俄羅斯當局作出解釋 。
-
-芬蘭空軍司令赫拉寧（Timo Herranen）周三表示，這是芬蘭自二戰以來，首次在境內向敵對目標開火。芬蘭與俄羅斯有長達1340公里的共同邊界，自莫斯科于2022年對烏克蘭發動全面入侵以來，一直對俄羅斯可能發動的混合戰爭或常規襲擊保持警惕。
-
-芬蘭在經歷了數十年軍事不結盟政策后，于2023年加入北約。
-
-北約秘書長呂特（Mark Rutte）在社交媒體上表示： 這是俄羅斯對烏克蘭戰爭導致的又一起危險事件。
-
-北約與我們的盟友芬蘭完全團結一致。在推動和平的同時，我們將繼續加強東翼的防御，并繼續支持烏克蘭。
-
-烏克蘭方面，則提出幫助芬蘭加強防空能力。外交部長瑟比加（Andrii Sybiha）在社交媒體上寫道： 必須以團結、決心和堅定的回應來面對俄羅斯蓄意升級局勢、侵犯領空以及企圖恐嚇鄰國的行為。
-
-上個月，就在歐洲軍隊舉行軍事演習之際，三枚俄羅斯導彈擊中波蘭領土，波蘭隨后敦促北約盟友考慮擊落威脅北約領土的導彈和無人機。
-
-不過，烏克蘭無人機也曾出現偏航。近幾個月，除了在芬蘭邊境附近飛行并墜毀在該國外，基輔的無人機還撞擊了愛沙尼亞一家發電廠的煙囪，擊中拉脫維亞的空燃料罐，并被駐扎在立陶宛的羅馬尼亞戰斗機擊落。
-
-烏克蘭對此表示歉意，稱這些無人機當時正在瞄準俄羅斯境內的軍事目標，但受俄羅斯的電子干擾而偏離航線
-
-
----
 ### 【報道】經濟下行，加拿大藝術家如何面對沖擊？
 
 *2026-12-08 22:08*
@@ -5379,10 +5371,6 @@ Radio Canada International.
 而龍燧洋淡然地說，作為藝術家個人，其實沒有什么其他辦法，很多藝術家也兼做其他職業謀生，包括他自己。
 
 他希望，未來五年，自己的畫廊可以保持 小而精 的狀態，不盲目擴張，繼續踏實做有意義的展覽。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-tariffs.JPG&q=75"></div><p align="center"><em>Mark Carney</em></p>
-
-目前尚未確定這一調整何時正式實施。卡尼稱，這一措施”毫無根據“...一旦生效，將毫不猶豫采取適當行動，保護加拿大工人利益。
 
 
 ---
@@ -5498,18 +5486,6 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 
 恩典食物銀行顧問、北約恩典福音堂英文堂主任牧師譚紹南就以撿海星的故事，為各種社區支援的努力作出最佳比喻。
 
-溫哥華 ： 中僑互助會 S.U.C.C.E.S.S. （新窗口）
-
-多倫多： 家和專業輔導中心 Community Family Services of Ontario （新窗口）
-
-渥太華： 渥太華華人社區服務中心 Ottawa Chinese Community Service Centre （新窗口）
-
-卡加利： 卡城華人社區服務中心 Diversecities （新窗口）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-tariffs.JPG&q=75"></div><p align="center"><em>Mark Carney</em></p>
-
-目前尚未確定這一調整何時正式實施。卡尼稱，這一措施”毫無根據“...一旦生效，將毫不猶豫采取適當行動，保護加拿大工人利益。
-
 
 ---
 ### 【評論】傳染病學家王培忠：對錯誤及虛假信息要始終保持警惕
@@ -5599,10 +5575,6 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 他表示，今年，北美華人健康中心得到了加拿大公共衛生署和約克郡的支持，繼續就華裔老人健康狀況等做出調查和建議。
 
 不過，我們沒有政府固定的資助，需要不斷就具體項目進行申請，希望為社區健康做更多的事情。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-tariffs.JPG&q=75"></div><p align="center"><em>Mark Carney</em></p>
-
-目前尚未確定這一調整何時正式實施。卡尼稱，這一措施”毫無根據“...一旦生效，將毫不猶豫采取適當行動，保護加拿大工人利益。
 
 
 ---
@@ -5796,10 +5768,6 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Radio Canada International / Samir Bendjafer
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-tariffs.JPG&q=75"></div><p align="center"><em>Mark Carney</em></p>
-
-目前尚未確定這一調整何時正式實施。卡尼稱，這一措施”毫無根據“...一旦生效，將毫不猶豫采取適當行動，保護加拿大工人利益。
-
 
 ---
 ### 【評論】臺北市長選舉吸睛堪比總統大選，專家：鹿死誰手難以預料
@@ -5977,3 +5945,115 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 夏明教授認為，希望華裔在社交媒體上留意一下，是否有人刻意帶風向，動用水軍把一個國家安全，全球AI競爭的嚴肅問題，變成一個私人道德，甚至歸咎于種族的討論。
 
 他最后表示，我希望人們能看清這件事情的本質，我們移居美國，做為新移民，該如何理解這個國家，該如何以美國利益為核心，而不要讓一些舊有的觀點來傷害破壞這個國家的法律體系。
+
+
+---
+### 【報道】CARI圣勞倫移民中心：為新移民提供安居的第一站
+
+*2026-11-21 00:32*
+
+副總監舒納德：希望新移民們可以了解，當你遇到各類困難時，我們在你們身后，這是一場雙向奔赴，就像一個大家庭。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/ran-yiqiao-wang-li.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>two people</em></p>
+
+CARI圣勞倫移民中心兩位融入顧問，冉夷僑（左）和王麗。 照片：Radio-Canada / Yan Liang / RCI
+
+CARI圣勞倫移民中心兩位融入顧問，冉夷僑（左）和王麗。
+
+照片：Radio-Canada / Yan Liang / RCI
+
+成立于1989年的圣勞倫移民接待中心（CARI St-Laurent，全稱：圣勞倫移民接待及社會經濟轉介中心）是加拿大法語城市蒙特利爾最大型的新移民協助中心之一。
+
+它擁有近80名富有經驗的員工，提供十幾種語言服務，協助來到魁北克新移民—— 包括永久居民、臨時居民、和留學生—— 安居以及融入。
+
+服務從新移民抵埠后申請醫療卡，銀行開戶，考駕照，法語學習，到尋找工作、報稅、家庭/親子關系等一系列內容，而且，為新移民提供法語課程，以及各類專題講座與活動。
+
+本周三，加廣中文記者應邀采訪了這間移民中心。
+
+該中心歡迎部的融入顧問（Integration Counselor）冉夷僑帶著記者參觀了整座大樓中的各個部門。
+
+有需要的新移民預約來到中心，每一位移民都會有一位負責他個案的融入顧問。
+
+大樓中間部分布置成為色彩絢爛的兒童樂園，幾個孩子正在那里做游戲，是該中心為新移民提供的托幼服務。
+
+CARI中心很大一部分是與魁北克移民部合作，為新移民提供全日和兼職法語、英語課程。
+
+冉夷僑告訴記者，除了歡迎部門，他們的活動部門也是日程滿滿，舉辦面向女性、青少年、LGBTQ等的協助融入項目。
+
+他表示，我們負責新移民的定居和融入，在這個過程中，無論你遇到什么樣的困難，都可能來這里尋找幫助。
+
+另一位融入顧問王麗（LiXin Wang）已經在中心工作了十幾年。
+
+她告訴記者，互聯網時代，各式各樣聳動的消息滿天飛，如何找到真實的、專業的信息解決問題？他們可以信任我們這樣的機構，把它作為安居的第一站。
+
+倆人介紹說，每一位融入顧問的專長是不一樣的，遇到個案，大家會相互協助，以達到最好的協助新移民效果。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/jocelyn-chouinard.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>a man</em></p>
+
+圣勞倫移民服務中心副總監喬斯林·舒納德( Jocelyn Chouinard) 。 照片：Radio-Canada / Yan Liang / RCI
+
+圣勞倫移民服務中心副總監喬斯林·舒納德( Jocelyn Chouinard) 。
+
+我們是雙向奔赴 圣勞倫移民服務中心副總監喬斯林·舒納德( Jocelyn Chouinard) 接受加廣采訪時表示，這一中心最初設立是為協助八零年代末來到本地的東南亞 船民 –— 那是中心迎來的第一波移民潮，直到今天，船民背景的移民中仍有一些居住在這里。
+
+在之后的幾十年里，他們協助了來自敘利亞、黎巴嫩和中東地區、海地、尼日利亞，以及烏克蘭的難民。
+
+他強調說，作為七國集團（G7）成員國，歷史上，每次發生國際性災難，加拿大都會被請求作為難民接收中心。而當加拿大挺身而出時，就意味著多倫多、溫哥華和蒙特利爾，包括CARI，要承擔相應的份額。
+
+他也不諱言，每當遇到經濟或者社會危機時，就會聽到更多對移民不友善的言論。而不同的政黨，因各種因素，導致移民方針策略上的不斷變化。
+
+他舉例說，比如，2020年新冠疫情的時候，很多尋求庇護者，被視為 守護天使 ，因為他們是真正沖在一線，在醫院和養老院里照顧病患和老人的。但那之后，他們卻變成了被指責 搶占他人公寓 或 學校學位 的人。
+
+他介紹說，當初，把接待新移民融入作為自己的事業方向，契機正是因為自己非常深入地關注了移民議題，對這項工作產生的使命感。
+
+他希望人們了解，事實上，加拿大就像美國和歐洲國家一樣，自身都面臨嚴重的人口結構問題，所以，正處于一場爭奪不同背景人才的競爭中。不僅如此，移民更是一個關乎整個社會的長遠規劃，接納移民時，（政府/政客）應該擁有更長遠的眼光，而不是每年把數字變來變去。
+
+喬斯林.舒納德相信，如果我們希望保持人口增長，我們就永遠需要移民。唯一的問題在于，我們將接收什么樣的人。移民將永遠是加拿大和魁北克的一部分——它一直是構成我們社會的基礎，而且，未來也將繼續如此。
+
+他從2012年開始擔任CARI中心副總監，一直在不斷擴展CARI的規模。
+
+2011年，中心搬進了現在這棟大樓，并在 2019 年買下了它，現在他們幾乎使用了整棟大樓。
+
+目前，他們每年大約接待 8,000 人。
+
+他稱，CARI圣勞倫的獨特之處在于，從創立之初，他們就意識到，不能向所有人提供 一刀切 單一服務，因為各種不同背景的人群有他們不同的實際需求。而且，中心必須踐行現在常說的 公平、多元與包容 （EDI）理念。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/cari-st-laurent.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>building</em></p>
+
+蒙特利爾最大的新移民服務中心之一，CARI圣勞倫移民接待中心。 照片：Radio-Canada / Yan Liang / RCI
+
+蒙特利爾最大的新移民服務中心之一，CARI圣勞倫移民接待中心。
+
+用愛發電 冉夷僑此前是執牌移民顧問，對他而言，在事務所擔任執牌移民顧問，是一個有特定目標對象的工作。然而，在旨在幫助新移民、難民的非盈利組織工作，是向所有類型的移民、難民張開懷抱，可以更有針對性地幫助到更大范圍的人。
+
+十幾年前，一個偶然的機會，曾在法國留學的心理學博士王麗（Lixin Wang)經朋友介紹，加入了圣勞倫移民協助中心。
+
+她表示，一路都有很多人覺得以她的資歷，做新移民服務 可惜了 ，但她卻感覺：
+
+僅僅在今年，冉夷僑已經接待了近650位新移民。
+
+他告訴加廣，能夠在一些人的人生關鍵節點為他們提供幫助，令自己非常感慨。
+
+比如，一位難民遲遲沒收到申請通過的信件，冉夷僑以自己的經驗分析后認為，他應該是收到了。于是，敦促對方一定與律師確認，最終發現，是律師忘記了 —— 這令該人士可以處理后續事情。
+
+他表示，你會發現，人在關鍵節點的時候，真的是需要別的力量去給予他一些信息、一些幫助，會帶來莫大鼓舞。所以，對那個瞬間，他記憶特別深刻。
+
+王麗則是回憶起，一位以難民身份尋求幫助的人，后來申請家庭團聚時，因不了解程序而出了差錯，他的妻子沒有拿到 CSQ（魁北克甄選證明）。她立即協助向移民部聯系申請。
+
+再后來，他的妻兒抵達加拿大后，王麗還繼續為他們提供了很多后續幫助。
+
+她表示，很多時候，覺得就像是家人了。有時候，客人們遇到離婚、家庭變故，也會來我們這里 —— 我也會認真傾聽 —— 傾聽也是一種幫助。
+
+多年來，王麗還在中心舉行報稅課堂，免費為新移民報稅。在報稅季，常常要工作到很晚。
+
+她表示，很多新移民不了解如何報稅，而且這個事情會讓人緊張，我就幫他們一把。
+
+冉夷僑則表示，明年他會開始為新移民做免費的“與律師面對面”活動，邀請不同法律部門的資深律師、舉辦包括勞工法、房屋租賃法、AI法律在內的分享會，讓更多的人受益。。
+
+能夠幫助別人，從中得到快樂和滿足，冉夷僑笑稱，這可能就是網路上說的 用愛發電 吧。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/siiq-2026-88686.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>SIIG2026</em></p>
+
+2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。 照片：Radio-Canada / Yan Liang / RCI
+
+2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。

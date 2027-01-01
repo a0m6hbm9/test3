@@ -270,25 +270,23 @@ Beliau turut menegaskan usaha menarik lebih ramai pelancong ke Limbang dan Lawas
 
 
 ---
-### Tun Wan Junaidi, Abang Johari meriahkan 'Sarawak Countdown 2027'
+### Wanita cedera kereta terbabas, terbalik di Sibu
 
-*2027-01-01 00:20｜更新：2027-01-01 00:44｜Izzah Kamilah Yunus*
+*2027-01-01 08:07｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20270101-KUCHING-NADIMBOKHARI-AMBANG-TYT-PREMIER-01.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FNOOOOO-WATERMARK-2027-01-01T155453.174.jpg&q=75"></div>
 
-KUCHING, 1 Jan: Yang di-Pertua Negeri Sarawak, Tun Pehin Sri Dr Wan Junaidi Tuanku Jaafar bersama isteri, Toh Puan Datuk Patinggi Fauziah Mohd Sanusi, memeriahkan ‘Sarawak Countdown 2027’ di Tebingan Kuching di sini, malam tadi.
+SIBU, 1 Jan: Seorang wanita berusia 59 tahun cedera selepas kereta dipandunya terbabas ke kawasan semak sebelum terbalik di bahu Jalan Kuari, di sini, petang tadi.
 
-Turut hadir Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg bersama anaknya, Dayang Norjihan.
+Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak dalam kenyataan memaklumkan tujuh anggota dari Balai Bomba dan Penyelamat (BBP) Sungai Merah digerakkan ke lokasi selepas menerima panggilan kecemasan pada jam 2.47 petang.
 
-Tun Wan Junaidi dan isteri tiba pada jam 10.40 malam, diiringi Abang Johari serta Menteri Bertanggungjawab bagi Sarawak Countdown 2027, Dato Sri Abdul Karim Rahman Hamzah.
+“Pasukan bomba tiba di lokasi lapan minit kemudian dan mendapati sebuah kereta terbabas ke kawasan semak di bahu jalan dalam keadaan terbalik.
 
-Sambutan itu diserikan dengan persembahan artis antaranya Adira Suhaimi dan Hael Husaini, selain pertunjukan 1,000 dron yang memaparkan pelbagai agenda serta pencapaian pembangunan Sarawak.
+“Pasukan operasi menjalankan penilaian awal sebelum mengeluarkan mangsa dari kenderaan,” menurut kenyataan itu.
 
-Pertunjukan dron itu turut menampilkan potret Tun Wan Junaidi dan Abang Johari di ruang udara.
+Mangsa ditemukan dalam keadaan separa sedar dengan kecederaan serta pendarahan di bahagian muka.
 
-Sambutan mencapai kemuncaknya dengan pertunjukan bunga api selama 10 minit bagi menandakan ketibaan Tahun Baharu 2027.
-
-Tun Wan Junaidi turut beramah mesra dengan orang ramai sebelum meninggalkan lokasi sambutan pada kira-kira jam 12.15 tengah malam. – TVS
+Wanita itu diberikan bantuan awal bagi menstabilkan keadaannya sebelum diserahkan kepada pasukan ambulans Kementerian Kesihatan Malaysia (KKM) untuk rawatan lanjut.
 
 
 ---
@@ -397,32 +395,6 @@ Tun Wan Junaidi turut beramah mesra dengan orang ramai sebelum meninggalkan loka
 另一方面，安华提醒宗教宣教人士，应以知识、智慧及理性的方式传播伊斯兰教义，避免引发社会紧张。
 
 他强调，践行伊斯兰教义不应仅停留在宣教层面，更应通过实际行动体现，尤其是肩负受托责任的人士，更应以身作则。
-
-
----
-### Langit ibu negara bermandikan cahaya sambut ketibaan 2027
-
-*2026-12-31 16:25｜Vivie Emirza*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FIMG_2287.JPG.jpeg&q=75"></div>
-
-KUALA LUMPUR, 1 Jan: Laungan sorakan dan percikan bunga api mewarnai suasana sambutan ambang Tahun Baharu 2027 di ibu negara, ketika ribuan pengunjung berhimpun bagi meraikan detik peralihan tahun tepat jam 12 tengah malam.
-
-Keterujaan pengunjung jelas terpancar apabila mereka bersama-sama menyertai kiraan detik sebelum ruang udara dihiasi pertunjukan bunga api berwarna-warni, sekali gus menandakan bermulanya tahun 2027.
-
-Sambutan turut diserikan dengan persembahan cahaya dan formasi dron yang menarik perhatian orang ramai, selain persembahan artis tempatan termasuk Aina Abdul, Ernie Zakri, Belle Sisoski, Reshmonu, Bel Yu Tian, Marsha Milan dan Shiha Zikir.
-
-Persembahan turut dimeriahkan dengan kemunculan DJ Jakeman dan Skeletor, DJ Fuzz serta DJ Perry Kuan yang menghiburkan pengunjung sepanjang sambutan berlangsung.
-
-Turut mencuri perhatian, kehadiran Perdana Menteri, Datuk Seri Anwar Ibrahim yang menyertai ribuan pengunjung meraikan ketibaan Tahun Baharu 2027.
-
-Kehadiran beliau turut disertai Menteri Pelancongan, Seni dan Budaya, Datuk Seri Tiong King Sing; Menteri Pertanian dan Keterjaminan Makanan, Datuk Seri Mohamad Sabu; serta Menteri Belia dan Sukan, Hannah Yeoh.
-
-Mengangkat tema “Semangat Malaysia”, sambutan itu membawa mesej kebersamaan dan perpaduan, dengan kehadiran masyarakat daripada pelbagai kaum dan peringkat usia menyerlahkan kepelbagaian rakyat negara ini.
-
-Pelbagai pengisian turut disediakan sepanjang penganjuran sambutan itu, termasuk aktiviti kebudayaan dan pameran seni bagi mengetengahkan kekayaan budaya serta kreativiti tempatan.
-
-Sambutan di ibu negara bukan sahaja meraikan permulaan tahun baharu, malah menjadi ruang menghimpunkan masyarakat dalam suasana harmoni dan memperkukuh semangat perpaduan.- TVS
 
 
 ---

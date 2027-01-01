@@ -32,12 +32,12 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmx22q790zl6o</id>
-    <title>News of Kashmir avalanche did not reach outside world for days, locals tell</title>
+    <title>Kashmir villagers tell BBC they dug for avalanche survivors for days</title>
     <updated>2027-01-01T13:10:09+00:00</updated>
-    <content type="html"><![CDATA[<p>Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.
+    <content type="html"><![CDATA[<p>Local people were left to search for survivors on their own as mobile networks were down and roads blocked.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cmx22q790zl6o"/>
-    <summary>Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.</summary>
+    <summary>Local people were left to search for survivors on their own as mobile networks were down and roads blocked.</summary>
     <published>2027-01-01T13:10:09+00:00</published>
   </entry>
   <entry>
@@ -81,6 +81,16 @@
     <published>2027-01-01T12:26:53+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o</id>
+    <title>Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say</title>
+    <updated>2027-01-01T16:22:45+00:00</updated>
+    <content type="html"><![CDATA[<p>There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o"/>
+    <summary>There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.</summary>
+    <published>2027-01-01T16:22:45+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo</id>
     <title>Poker player, pilot and part-time wrestler among new Traitors contestants</title>
     <updated>2027-01-01T02:07:11+00:00</updated>
@@ -109,16 +119,6 @@
     <link href="https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o"/>
     <summary>His bandmates paid tribute, saying "there are no words to express the depth of our loss."</summary>
     <published>2027-01-01T13:48:33+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o</id>
-    <title>Two arrested after man dies in Slough triple stabbing</title>
-    <updated>2027-01-01T06:39:10+00:00</updated>
-    <content type="html"><![CDATA[<p>Another man is in hospital in a serious condition, while a woman suffered injuries to an arm, police say.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o"/>
-    <summary>Another man is in hospital in a serious condition, while a woman suffered injuries to an arm, police say.</summary>
-    <published>2027-01-01T06:39:10+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cwj0092nq370o</id>
@@ -172,7 +172,7 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/athletics/articles/cm9q832ewq2qo</id>
-    <title>The rising cost of running - are marathons worth it?</title>
+    <title>The rising cost of running a marathon</title>
     <updated>2027-01-01T08:45:41+00:00</updated>
     <content type="html"><![CDATA[<p>The cost of entering marathons is going up. BBC Sport looks into whether those who take part are being priced out of what is seen by many as a 'free sport'.
 </p>]]></content>
@@ -201,14 +201,34 @@
     <published>2027-01-01T11:19:42+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o</id>
-    <title>Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say</title>
-    <updated>2027-01-01T16:22:45+00:00</updated>
-    <content type="html"><![CDATA[<p>There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.
+    <id>https://www.bbc.co.uk/news/articles/cqdjj9d17wnlo</id>
+    <title>Man arrested over attempted rape of girl, 14</title>
+    <updated>2027-01-01T15:33:11+00:00</updated>
+    <content type="html"><![CDATA[<p>A man in his 30s is being questioned by detectives over the incident in the early hours in Stockport.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o"/>
-    <summary>There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.</summary>
-    <published>2027-01-01T16:22:45+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cqdjj9d17wnlo"/>
+    <summary>A man in his 30s is being questioned by detectives over the incident in the early hours in Stockport.</summary>
+    <published>2027-01-01T15:33:11+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o</id>
+    <title>Two arrested after man dies in Slough triple stabbing</title>
+    <updated>2027-01-01T06:39:10+00:00</updated>
+    <content type="html"><![CDATA[<p>Another man is in hospital in a serious condition, while a woman suffered injuries to an arm, police say.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o"/>
+    <summary>Another man is in hospital in a serious condition, while a woman suffered injuries to an arm, police say.</summary>
+    <published>2027-01-01T06:39:10+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c3dxxkr5780ro</id>
+    <title>New Year's Day parade brings colour to London</title>
+    <updated>2027-01-01T15:23:04+00:00</updated>
+    <content type="html"><![CDATA[<p>Marching bands, samba dancers and the Teletubbies parade through central London on New Year's Day.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c3dxxkr5780ro"/>
+    <summary>Marching bands, samba dancers and the Teletubbies parade through central London on New Year's Day.</summary>
+    <published>2027-01-01T15:23:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo</id>
@@ -221,16 +241,6 @@
     <published>2027-01-01T12:40:49+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmqll2v049xvo</id>
-    <title>The Who to return with first album in nearly eight years in 2027</title>
-    <updated>2027-01-01T09:40:46+00:00</updated>
-    <content type="html"><![CDATA[<p>Guitarist Pete Townshend said the rock band had signed a deal to release an album in the spring.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmqll2v049xvo"/>
-    <summary>Guitarist Pete Townshend said the rock band had signed a deal to release an album in the spring.</summary>
-    <published>2027-01-01T09:40:46+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c9144xpyk8rjo</id>
     <title>'Christmas ruined' after woman's car locked in car park</title>
     <updated>2027-01-01T07:26:56+00:00</updated>
@@ -239,16 +249,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c9144xpyk8rjo"/>
     <summary>A woman was unable to visit her mother on Christmas Day after her car was trapped in a car park.</summary>
     <published>2027-01-01T07:26:56+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/videos/c6j99epwepd4o</id>
-    <title>'They only want change' - One Cuban's hope for the future of the island</title>
-    <updated>2027-01-01T02:05:31+00:00</updated>
-    <content type="html"><![CDATA[<p>The BBC spoke to a Cuban man, born the year of the revolution, about life on the island nation, and what he hopes comes next after US strikes targeted the country in December.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c6j99epwepd4o"/>
-    <summary>The BBC spoke to a Cuban man, born the year of the revolution, about life on the island nation, and what he hopes comes next after US strikes targeted the country in December.</summary>
-    <published>2027-01-01T02:05:31+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm177rljkx1qo</id>
