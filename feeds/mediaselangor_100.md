@@ -2120,11 +2120,11 @@ NINE应用程式可通过谷歌Play Store、华为AppGallery及Apple App Store�
 
 *2025-12-10 00:30｜张语萱*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/3931e6b7f05bba6e983738bdf853113a.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F3931e6b7f05bba6e983738bdf853113a.png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fcf9cdfe959502f18b4b701f7ab0102b2.jpg&q=55"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/ca8f95b4fdb68b7d79777c9d662675aa.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fca8f95b4fdb68b7d79777c9d662675aa.png&q=75"></div>
 
 （莎阿南10日讯） 巴生港口成功跻身全球十大最繁忙港口，但业界提醒，真正的挑战才刚开始；政府必须在人才、基建与规划三方面同步发力，才能稳住领先地位。
 
@@ -4702,7 +4702,7 @@ Siham街是村里的独特风景。过去，许多村民在家门前剥蚶，蚶
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2Ff62b09ff964ee8399919cb3e6eec7d02.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/7102f2d9fed9f0d46fa427081849f786.jpg?w=800&ssl=1&quality=55"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F7102f2d9fed9f0d46fa427081849f786.jpg&q=45"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F5efc42a5026bf7d05dbad61798b3c1c0.jpg&q=75"></div>
 

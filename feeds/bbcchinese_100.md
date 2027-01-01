@@ -494,7 +494,7 @@
 
 「我曾經擔心自己無法再說話或唱歌。但我獲得了第二次機會，對此我永遠心存感激。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F523b%2Flive%2F4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp&q=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8351%2Flive%2Fc7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp&q=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 「我以為一切到此為止，但我獲得了第二次機會。」
 
@@ -1104,7 +1104,7 @@ BBC新聞已聯繫Take-Two Interactive尋求進一步回應。
 
 這名男童於2015年5月出生，公開身份僅以阿勒坦納爾（A. Altannar）為人所知。他出生於美國，來自蒙古一個顯赫家族，是一對雙胞胎男孩的其中一人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F523b%2Flive%2F4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp&q=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8351%2Flive%2Fc7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp&q=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 達賴喇嘛2016年訪問蒙古期間，首次認定他為第十世博格多格根活佛，但這項決定直到2023年才公開。
 

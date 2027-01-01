@@ -158,28 +158,6 @@ MCMC表示，这项年龄验证措施也是落实儿童保护守则（CPC）的�
 
 
 ---
-### Anwar meriahkan sambutan ambang Tahun Baharu 2027 di Dataran Merdeka
-
-*2026-12-31 15:27｜Vivie Emirza*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-2026-12-31T232730.907.png&q=75"></div>
-
-KUALA LUMPUR, 31 Dis: Perdana Menteri, Datuk Seri Anwar Ibrahim hadir memeriahkan sambutan ambang Tahun Baharu 2027 di Dataran Merdeka, di sini, malam ini, yang menghimpunkan ribuan pengunjung bagi meraikan ketibaan tahun baharu.
-
-Ketibaan Anwar kira-kira jam 11 malam disambut pengunjung yang memenuhi kawasan festival, dengan beliau turut meluangkan masa menyantuni orang ramai yang ingin bersalaman dan bergambar bersama.
-
-Turut hadir Menteri Pelancongan, Seni dan Budaya, Datuk Seri Tiong King Sing; Menteri Pertanian dan Keterjaminan Makanan, Datuk Seri Mohamad Sabu; serta Menteri di Jabatan Perdana Menteri (Wilayah Persekutuan), Hannah Yeoh.
-
-Sambutan bertemakan “Semangat Malaysia” itu dianjurkan bersempena Festival Tahun Baharu 2027 yang berlangsung selama lima hari bermula 30 Disember hingga 3 Januari, dengan pelbagai pengisian termasuk persembahan artis tempatan, aktiviti kebudayaan, pameran seni dan pertunjukan dron.
-
-Festival itu menyasarkan kehadiran lebih 200,000 pengunjung sepanjang tempoh penganjurannya.
-
-Acara kemuncak malam ini menampilkan persembahan artis tempatan sebelum diteruskan dengan kiraan detik dan pertunjukan bunga api bagi meraikan ketibaan tahun 2027.
-
-Penganjuran festival itu antara usaha mengetengahkan keunikan seni, budaya dan warisan negara, selain menyokong kempen Melawat Malaysia 2026–2027. -TVS
-
-
----
 ### Tiada lesen dan cukai jalan, penunggang motosikal bahayakan isteri, bayi
 
 *2026-12-31 23:27｜TVS*
@@ -212,7 +190,7 @@ Sementara itu, Zulkifly berkata, dalam operasi itu, pihaknya telah melakukan pem
 
 *2026-12-31 16:25｜Vivie Emirza*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FIMG_2287.JPG.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/IMG_2287.JPG.jpeg?w=800&ssl=1&quality=75"></div>
 
 KUALA LUMPUR, 1 Jan: Laungan sorakan dan percikan bunga api mewarnai suasana sambutan ambang Tahun Baharu 2027 di ibu negara, ketika ribuan pengunjung berhimpun bagi meraikan detik peralihan tahun tepat jam 12 tengah malam.
 
@@ -238,7 +216,7 @@ Sambutan di ibu negara bukan sahaja meraikan permulaan tahun baharu, malah menja
 
 *2027-01-01 03:39｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20270101-KUCHING-NADIMBOKHARI-AMBANG-TYT-PREMIER-01.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/PIXX-20270101-KUCHING-NADIMBOKHARI-AMBANG-TYT-PREMIER-01.jpg?w=800&ssl=1&quality=75"></div>
 
 （古晋1日讯）砂元首敦旺朱乃迪指出，多元种族、宗教与文化之间的团结与和谐，是砂拉越维持和平稳定、推动持续发展的重要基础。
 
@@ -289,6 +267,32 @@ Sambutan di ibu negara bukan sahaja meraikan permulaan tahun baharu, malah menja
 其中，838万名每月SARA受惠者共使用78亿2000万令吉，另有2147万名国人通过全民SARA计划使用20亿8000万令吉。
 
 两项计划的受惠者使用率分别达98%及96%。
+
+
+---
+### Limbang, Lawas rekod jutaan ketibaan pengunjung
+
+*2027-01-01 03:05｜TVS*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/PIXX-20270101-AFAZ-LIMBANG-ABDULRAHMANISMAIL-01.jpg?w=800&ssl=1&quality=65"></div>
+
+LIMBANG, 1 Jan: Bahagian Limbang yang merangkumi daerah Limbang dan Lawas merekodkan jutaan ketibaan pengunjung menerusi empat pintu masuk sempadan sepanjang Januari hingga Oktober 2026.
+
+Timbalan Menteri Kesihatan Awam dan Kerajaan Tempatan Sarawak (Kerajaan Tempatan), Datuk Dr Abdul Rahman Ismail, berkata perkembangan itu memperlihatkan potensi besar bahagian berkenaan sebagai pintu masuk pelancongan dan perdagangan, berikutan kedudukannya yang bersempadan dengan Brunei Darussalam serta menjadi laluan perhubungan ke Sabah.
+
+“Ini menjadikan keseluruhan pergerakan keluar masuk di kedua-dua pintu masuk di Lawas sebanyak 2.8 juta orang,” katanya pada Sambutan Ambang Tahun Baharu 2027 di sini, malam tadi.
+
+Berdasarkan statistik Kompleks Imigresen, Kastam, Kuarantin dan Keselamatan (ICQS), daerah Lawas merekodkan 1.4 juta ketibaan menerusi ICQS Merapok dan Mengkalap, manakala 1.3 juta keberangkatan dicatatkan dalam tempoh sama.
+
+Sementara itu, daerah Limbang merekodkan 1.2 juta ketibaan menerusi ICQS Tedungan dan Pandaruan serta satu juta keberangkatan.
+
+Dr Abdul Rahman berkata, jumlah ketibaan pengunjung yang tinggi itu membuktikan kepentingan sektor pelancongan dalam merancakkan ekonomi tempatan, selain membuka lebih banyak peluang perniagaan kepada masyarakat.
+
+Katanya, penganjuran pelbagai pesta di Bahagian Limbang tidak seharusnya dianggap sebagai pembaziran kerana memberi manfaat ekonomi secara langsung kepada peniaga kecil.
+
+Beliau turut menegaskan usaha menarik lebih ramai pelancong ke Limbang dan Lawas perlu dipertingkatkan bagi merangsang pertumbuhan ekonomi setempat.
+
+“Pesta-pesta ini tidak membazir. Ia memberikan peluang dan pendapatan kepada peniaga-peniaga kecil kita. Kita akan meneruskan pesta ini pada 2027 di bawah jawatankuasa ini,” katanya.
 
 
 ---
@@ -400,47 +404,11 @@ Sambutan di ibu negara bukan sahaja meraikan permulaan tahun baharu, malah menja
 
 
 ---
-### Sarawak terus pacu pembangunan menyeluruh pada 2027
-
-*2026-12-31 15:01｜Atikah Norman*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F09%2FPIXX2026-RK-2026-09-14T191736.842.png&q=75"></div>
-
-KUCHING, 31 Dis: Sarawak akan meneruskan agenda pembangunan menyeluruh pada 2027 dengan memberi tumpuan kepada pemerkasaan infrastruktur, pendidikan, bantuan kos sara hidup dan peluasan peluang pekerjaan bagi meningkatkan kesejahteraan rakyat.
-
-Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, pembangunan negeri akan terus berpandukan Strategi Pembangunan Pasca COVID-19 2030 (PCDS2030) menerusi perancangan yang tersusun dan matlamat yang jelas.
-
-Menurutnya, Bajet 2027 yang dibentangkan di Dewan Undangan Negeri (DUN) pada Oktober lalu memperincikan pelbagai program pembangunan negeri dengan peruntukan sebanyak RM14.85 bilion, antara yang tertinggi pernah disediakan.
-
-“Pembentangan Bajet 2027 di DUN pada bulan Oktober lepas menggariskan dengan teliti program pembangunan wilayah ini untuk 2027 dengan peruntukan kewangan sebanyak RM14.85 bilion, antara yang tertinggi setakat ini,” katanya.
-
-Beliau berkata demikian menerusi ucapan video sempena sambutan Tahun Baharu 2027 hari ini.
-
-Antara projek pembangunan utama yang sedang dilaksanakan ialah pembinaan 22 jambatan di seluruh Sarawak secara serentak bagi meningkatkan keselesaan rakyat, selain merancakkan pertumbuhan ekonomi negeri.
-
-Menurut Abang Johari, Sarawak juga memulakan ujian unit pertama Sistem Transit Aliran Autonomi (ART) berkuasa hidrogen di laluan khas Rembus, Kota Samarahan sebagai persediaan memperkenalkan sistem pengangkutan awam moden.
-
-“Saya yakin sistem ART ini nanti apabila sudah memulakan perkhidmatan akan memastikan pergerakan yang lebih lancar kepada pengguna jalan raya antara Samarahan dan bandar raya Kuching,” ujarnya.
-
-Dalam sektor pendidikan, beliau berkata, pelaksanaan Skim Pendidikan Tinggi Percuma Sarawak (FTES) yang bermula tahun ini membolehkan anak Sarawak yang layak melanjutkan pengajian tanpa perlu menanggung yuran pengajian, dengan anggaran perbelanjaan mencecah RM1 bilion sehingga 2030.
-
-Sementara itu, Kerajaan Sarawak turut memperuntukkan RM650 juta menerusi Belanjawan 2027 bagi pelaksanaan Sumbangan Keperluan Asas Sarawak (SKAS) sebagai langkah membantu meringankan beban kos sara hidup rakyat.
-
-Abang Johari menjelaskan, beliau berharap pertumbuhan ekonomi negeri yang berterusan dapat membuka lebih banyak peluang pekerjaan menjelang 2027, sekali gus membolehkan anak Sarawak membina masa depan dan kerjaya di negeri sendiri.
-
-Katanya, aspirasi itu selaras dengan dasar keterangkuman sosial di bawah PCDS2030 yang memastikan seluruh rakyat berpeluang menikmati kualiti hidup lebih baik tanpa mengira latar belakang.
-
-Dalam pada itu, beliau mengajak seluruh rakyat Sarawak agar terus bersyukur atas pencapaian yang diraih negeri ini serta bersama-sama meneruskan usaha pembangunan berlandaskan semangat Segulai Sejalai.
-
-Abang Johari turut mendoakan agar seluruh rakyat dikurniakan kesihatan yang baik, dimurahkan rezeki dan dilimpahi kebahagiaan sepanjang tahun 2027.-TVS
-
-
----
 ### 安华：无惧全球动荡 大马以稳健经济告别2026
 
 *2027-01-01 03:51｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-35-1.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-35-1.png?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡1日讯）首相拿督斯里安华指出，尽管面对全球地缘政治动荡及能源危机，大马经济依然保持稳健，为2026年画下句点。
 
@@ -464,7 +432,7 @@ Abang Johari turut mendoakan agar seluruh rakyat dikurniakan kesihatan yang baik
 
 *2027-01-01 03:34｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FScreenshot-2027-01-01-113303.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/Screenshot-2027-01-01-113303.jpg?w=800&ssl=1&quality=75"></div>
 
 （古晋1日讯）砂拉越将在2027年持续推动全面发展，重点加强基础设施建设、教育、生活费援助及扩大就业机会，进一步提升人民福祉。
 
@@ -498,7 +466,7 @@ Abang Johari turut mendoakan agar seluruh rakyat dikurniakan kesihatan yang baik
 
 *2026-12-31 11:09｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F991190986_1789404155874477_7978919033447219750_n.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/991190986_1789404155874477_7978919033447219750_n.jpg?w=800&ssl=1&quality=75"></div>
 
 （布城31日讯）首相拿督斯里安华对砂总理拿督巴丁宜丹斯里阿邦佐哈里及砂领导层继续支持昌明政府的坚定立场，表达感谢。
 
@@ -514,7 +482,7 @@ Abang Johari turut mendoakan agar seluruh rakyat dikurniakan kesihatan yang baik
 
 *2026-12-31 11:05｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-11.38.18-AM.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-11.38.18-AM.jpeg?w=800&ssl=1&quality=75"></div>
 
 （古晋31日讯）十哩中华公学校长王汇媛指出，学校发展必须软硬体并重，除了改善校园设施及教学环境，也应提升教学素质、加强团队合作及关注教职员福利。
 

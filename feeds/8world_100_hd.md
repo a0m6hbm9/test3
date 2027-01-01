@@ -2,6 +2,16 @@
 
 *2027-01-01 23:12｜8world*
 
+摘要：俄乌48小时元旦停火生效后，双方互指对方违规。
+
+乌克兰称停火以来6名平民死于炮火；俄方称乌军违规4000多次，包括导弹和无人机袭击。
+
+哈尔科夫停火后仍遭无人机袭击，1名孩童死亡、2人受伤；停火将在当地星期五到期。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
 俄罗斯和乌克兰之间的48小时元旦停火协议生效后，双方再互指对方违规。乌克兰指停火生效以来，已有六个平民命丧炮火中。俄方则指乌军违规4000多次，包括发动导弹和无人机袭击。
 
 乌克兰第二大城市哈尔科夫在元旦停火协议生效后，仍遭俄军无人机袭击，一辆民用车子遭击中，一名孩童丧命另外两人受伤。
@@ -618,6 +628,44 @@ MHC至今未发现相关资料在暗网或公开网站流传的证据。公司�
 
 
 ---
+### 本地房地产经纪人数十年来首次下跌 分析：与注册规定收紧有关
+
+*2027-01-01 17:36｜8world*
+
+摘要：本地的房地产经纪人数十年来首次下跌。截至今年1月1日，本地的房地产经纪人数同比下跌约3.5%。
+
+合登集团的报告显示，注册房地产经纪人数自2017年跌至低点后开始逐年增加，并在2026年1月时达到3万6835的高位。
+
+分析认为，房地产经纪人数下跌是多重因素所致，包括刚生效的从业活跃度要求。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+本地的房地产经纪人数十年来首次下跌。截至今年1月1日，本地的房地产经纪人数同比下跌约3.5%。分析认为，这可能与房地产经纪的注册规定收紧有关。
+
+根据合登集团（Huttons Group）的报告，本地的注册房地产经纪人数自2017年跌至2万8397人的低点后开始逐年增加，并在2026年1月时达到3万6835人的高位。不过到了2027年1月1日时，注册房地产经纪人数滑落至3万5549人，同比下降3.5%。
+
+合登集团首席执行长叶润明（Mark Yip）认为，房地产经纪人数下滑是多重因素所致。
+
+"首先，为提升行业专业水平，房地产代理理事会于2023年5月宣布，持续专业发展（Continuing Professional Development）培训要求，2026年1月起，从6学分提高至16小时。其次是2027年1月1日生效的专业时效要求（Currency Requirement）。所有注册房地产经纪必须在三年内完成至少三宗交易或是得通过一项复习考试（Refresher Examination）才能更新注册。其三，一些注册房地产经纪选择退休，有些兼职的则选择将注意力放在主业。”
+
+与2023年宣布调整持续专业发展培训要求时相比，2027年1月的注册房地产经纪人数，实际上仍增加3.3%。合登的分析认为，这或许意味着，从业活跃度要求是导致注册房地产经纪人数下降的关键原因。
+
+虽然注册房地产经纪人数下降，但叶润明认为，这对行业而言是好事。
+
+叶润明指出，越来越多注册房地产经纪全职从事房地产业务，有助于提升行业的专业水平和生产力。
+
+至于未来走势，叶润明预计，房地产经纪行业或在2029年迎来下一波整合。届时，可能会有更多未能完成至少三宗交易的房地产经纪退出行业。
+
+另外截至2027年1月1日，本地有909家房地产经纪公司，比去年少了89家。
+
+拥有最多房地产经纪人数的公司是博纳产业（PropNex Realty），经纪人数为1万4226人。ERA产业和合登集团则以8093名和5331名经纪人数，分别排在第二和第三位。
+
+標籤：房地产经纪、房地产经纪公司、CEA、Council for Estate Agencies、房地产代理理事会
+
+
+---
 ### 云顶同路段九年两起致命意外 两辆翻覆旅巴车牌竟相同
 
 *2027-01-01 21:39｜8world*
@@ -632,7 +680,7 @@ MHC至今未发现相关资料在暗网或公开网站流传的证据。公司�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fweb_4.png%3Fitok%3D6u5pnydL&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/web_4.png?w=1200&ssl=1&quality=75"></div>
 
 一辆载有27人的旅游巴士从马来西亚云顶高原下山途中失控翻覆。（图：东方日报）
 
@@ -672,7 +720,7 @@ MHC至今未发现相关资料在暗网或公开网站流传的证据。公司�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fselangor_uniform_shop.jpg%3Fitok%3DTCvDgmlx&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/selangor_uniform_shop.jpg?w=1200&ssl=1&quality=75"></div>
 
 华族店主20年前让一名马来族父亲赊账购买校服，如今只象征性收取1令吉还清旧债。（图：Threads/brokendam__my）
 
@@ -714,7 +762,7 @@ MHC至今未发现相关资料在暗网或公开网站流传的证据。公司�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fniise_reponse_to_mdac.jpg%3Fitok%3D85G44fRH&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/niise_reponse_to_mdac.jpg?w=1200&ssl=1&quality=75"></div>
 
 马国当局宣布，系统过渡期间，旅客仍可通过原有网站和旧版应用程序提交数码入境卡。（图：facebook/NIISe）
 
@@ -752,7 +800,7 @@ MHC至今未发现相关资料在暗网或公开网站流传的证据。公司�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fweb_1.png%3Fitok%3D_oD0HWp8&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/web_1.png?w=1200&ssl=1&quality=75"></div>
 
 一辆载有27人的旅游巴士在马来西亚云顶高原下山途中失控翻覆。（图：中国报）
 
@@ -788,7 +836,7 @@ MHC至今未发现相关资料在暗网或公开网站流传的证据。公司�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Ftranstar_cross_border_bus_2.jpg%3Fitok%3Dx3l-1DwK&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/transtar_cross_border_bus_2.jpg?w=1200&ssl=1&quality=75"></div>
 
 TS3跨境巴士服务今天（1日）启用，每天提供六趟往返蔡厝港和新山的班次。（图：facebook/Transtar Travel）
 
@@ -820,7 +868,7 @@ TS3跨境巴士服务今天（1日）启用，每天提供六趟往返蔡厝港�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fweb.png%3Fitok%3DHt70EHqT&q=75"></div><p align="center"><em>新柔地铁。（图：马新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/web.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁。（图：马新社）</em></p>
 
 新柔地铁（ RTS Link ）预计于 2027 年 2 月投入运作，随着新马跨境交通即将迎来新选择，部分跨境德士业者担心乘客流失，但巴士业者认为，铁路与巴士服务可满足不同乘客需求，未必会形成直接竞争。
 
@@ -906,7 +954,7 @@ TS3跨境巴士服务今天（1日）启用，每天提供六趟往返蔡厝港�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_151737_0.png%3Fitok%3DBxXJ2C0B&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/screenshot_2027-01-01_151737_0.png?w=1200&ssl=1&quality=75"></div>
 
 慕斯达法耶谷是资深政治人物，长期担任巫统元老俱乐部秘书。（图：阳光日报）
 
@@ -940,7 +988,7 @@ TS3跨境巴士服务今天（1日）启用，每天提供六趟往返蔡厝港�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fimg_6745.jpg%3Fitok%3DErxXf8IN&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/img_6745.jpg?w=1200&ssl=1&quality=75"></div>
 
 新山中央车站巴士上车地点。（图：陈筠惠）
 
@@ -964,7 +1012,7 @@ TS3跨境巴士服务今天（1日）启用，每天提供六趟往返蔡厝港�
 
 他表示，自己找了约五分钟，仍未找到要搭的巴士。不过，他相信乘客习惯新安排后，情况会有所改善。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fimg_6747.jpg%3Fitok%3D47AmNF77&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/img_6747.jpg?w=1200&ssl=1&quality=75"></div>
 
 新山中央车站的巴士上车地点正式迁至仁贵二路。（图：陈筠惠）
 
@@ -998,7 +1046,7 @@ TS3跨境巴士服务今天（1日）启用，每天提供六趟往返蔡厝港�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fthai.jpg%3Fitok%3DY9pF7amz&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/thai.jpg?w=1200&ssl=1&quality=75"></div>
 
 泰国旅游警察在曼谷素万那普国际机场巡视，加强新年期间的安保措施。（图: The Thaiger）
 
@@ -1076,7 +1124,7 @@ TS3跨境巴士服务今天（1日）启用，每天提供六趟往返蔡厝港�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F05%2Fapple.png%3Fitok%3Do_17ragg&q=75"></div><p align="center"><em>美国科技公司苹果。（图：路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/05/apple.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国科技公司苹果。（图：路透社）</em></p>
 
 苹果手机操作系统（iOS）近期被发现存在两个安全漏洞，全球多达3亿5000万部苹果手机可能面临安全风险。用户即使没有点击链接或下载文件，手机也可能遭入侵。
 
@@ -1232,7 +1280,7 @@ iVerify估计，全球约三分之一的苹果手机尚未更新至最新的iOS 
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_122410.png%3Fitok%3DEwzozEnu&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/screenshot_2027-01-01_122410.png?w=1200&ssl=1&quality=75"></div>
 
 爆炸发生在巴黎以北约70公里的蒙塔泰尔镇。（图：X）
 
@@ -1260,7 +1308,7 @@ iVerify估计，全球约三分之一的苹果手机尚未更新至最新的iOS 
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_120343.png%3Fitok%3D0z0vxaJg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/screenshot_2027-01-01_120343.png?w=1200&ssl=1&quality=75"></div>
 
 意大利时尚品牌古驰（Gucci）。（图：路透社）
 
@@ -1272,7 +1320,7 @@ iVerify估计，全球约三分之一的苹果手机尚未更新至最新的iOS 
 
 开云集团不愿评论这些商品的价值。路透社按每件平均零售价500美元估算，总值约7850万美元（约1亿新元）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_120125.png%3Fitok%3DO8NfZ7na&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/screenshot_2027-01-01_120125.png?w=1200&ssl=1&quality=75"></div>
 
 意大利罗马市中心，一名女子手持古驰的购物袋。（图：彭博社/ARLY MCADOREY）
 
@@ -1330,7 +1378,7 @@ iVerify估计，全球约三分之一的苹果手机尚未更新至最新的iOS 
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fcambodia.jpg%3Fitok%3Dksr8S16k&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/cambodia.jpg?w=1200&ssl=1&quality=75"></div>
 
 一名25岁朝鲜籍男子涉嫌在柬埔寨从事网络诈骗及洗钱活动，遭法院下令羁押。（图：高棉时报）
 
@@ -1407,64 +1455,6 @@ iVerify估计，全球约三分之一的苹果手机尚未更新至最新的iOS 
 玫瑰花车游行自1890年代开始举行以来，从未改期，但在第二次世界大战和冠病疫情期间，曾取消四次。
 
 標籤：厄尔尼诺现象、El Niño、下雨、洪水、美国
-
-
----
-### 日本另类动物咖啡馆受欢迎 卫生及动物福利引关注
-
-*2027-01-01 09:55｜8world*
-
-摘要：日本另类动物咖啡馆激增引发卫生、虐待和走私疑虑，环境省将于3月前收集数据，再考虑监管。
-
-2023年研究估计日本约有140家动物咖啡馆，饲养近4000只、逾400个物种，含数十种受威胁物种。
-
-研究发现部分场所饲养条件差、验出可传染大肠杆菌；专家建议审查动物来源并制定适合饲养物种清单。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_095121.png%3Fitok%3D1S7bwV1v&q=75"></div>
-
-日本东京开设的花栗鼠咖啡馆。（图：法新社/Rie Kikuchi）
-
-从猫头鹰到水豚，日本的另类动物（exotic animals）咖啡馆多年来广受欢迎，吸引当地和外国游客前来抚摸和喂食动物。但近年咖啡馆数量激增，卫生、虐待甚至走私的疑虑随之而来，促使政府展开调查。
-
-法新社报道，日本政府目前不清楚这类咖啡馆的数量、饲养的物种和饲养方式。日本环境省计划在今年3月前收集相关数据，再考虑是否制定规定或采取进一步行动。
-
-环境省官员Takuya Ishikawa说，这些馆场所饲养的动物，多数不属于猫和狗等常见宠物，有必要确保它们得到妥善照顾。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_095153.png%3Fitok%3DE94e-pnu&q=75"></div>
-
-花栗鼠咖啡馆；客人只能让花栗鼠站在张开手掌上观赏，不能抚摸。（图：法新社/Rie Kikuchi）
-
-一项2023年发表的研究显示，日本有约140家动物咖啡馆，共养有近4000只动物，来自逾400个物种，大多是鸟类和爬行动物，包括雪鸮（snowy owl）和饼干龟（pancake tortoise）等数十种受威胁物种，并形容日本的野生动物贸易监管不善。
-
-另一项2025年的研究则分析了部分咖啡馆所饲养的水獭DNA样本，结果显示，它们可能是从泰国野外非法捕获。
-
-研究人员也发现，部分咖啡馆把动物关在狭小的笼中，猫头鹰被锁链拴在栖木上，夜行动物则暴露在强光下。部分场所也验出可传染的大肠杆菌。
-
-香港大学保育生物学家蒂莫西·卡尔顿·邦布雷克（Timothy Carlton Bonebrake）说，即使动物来源合法，咖啡馆也可能刺激人们对另类宠物（exotic pets）的需求，增加野生动物走私的风险。他认为，部分咖啡馆可能通过非法或可疑的途径取得动物，政府应一并检视动物来源。
-
-世界自然基金会日本分会的Yoko Asakawa说，日本应从根本上重新思考如何展示动物和让人们与动物互动，但目前相关讨论不足。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_095026.png%3Fitok%3DKkOairb9&q=75"></div>
-
-花栗鼠咖啡馆；店长在打扫，确保店内保持清洁。（图：法新社/Rie Kikuchi）
-
-当地不少业者对官方和媒体的审视并不欢迎，数家业者拒绝了法新社的置评要求。不过，仍有业者希望借这项调查，证明合乎道德的动物咖啡馆是可行的。
-
-2020年在东京开设花栗鼠（chipmunk）咖啡馆的Takahiro Sakai说，他的店严格执行卫生规定，确保店内自然阳光充沛，客人进门前须先消毒鞋底，并只能让花栗鼠站在张开手掌上观赏，不能抚摸。
-
-他也指出，经营不善的店正因顾客不再光顾而陆续关门。
-
-不过，提供与另类动物近距离互动的咖啡馆依然受欢迎。
-
-一名25岁的德国游客说，“跟水豚互动很酷”，所以她在日本的首要行程是到原宿的网红水豚咖啡馆。
-
-保育生物学家邦布雷克建议，日本应订立明确的规则，包括列出适合咖啡馆饲养的绿色物种名单（green list）。他说，让人们接触动物可以很有价值，目前的问题是场馆监管不足。
-
-標籤：日本、动物咖啡馆、Japan、animals cafe
 
 
 ---
@@ -2093,42 +2083,6 @@ iVerify估计，全球约三分之一的苹果手机尚未更新至最新的iOS 
 交易员说，晶片类股上扬带动股市走高，其中，晶片巨头英伟达的股价上扬4.4%。不过，最新的通货膨胀数据进一步强化了市场对联邦储备局明年将进一步收紧货币政策的预期，导致股市走势反复。
 
 標籤：全球股市、华尔街股市、stock market、America wall street stock
-
-
----
-### 标普下调英伟达信用评级 股价收跌4.6%
-
-*2026-12-23 07:35｜8world*
-
-国际信评机构标普全球（S&P Global）下调晶片巨头英伟达的信用评级。标普全球表示，英伟达首席执行官黄仁勋的婚外情丑闻暴露了公司的治理缺失。这起风波也让外界重新关注英伟达先进晶片被走私到中国的问题，并引发对公司高层监督、管理层问责及风险管理方面存在不足的质疑。机构因此将英伟达的长期发行人信用评级从“AA”下调到“AA-”，评级展望为负面。机构指出，负面展望反映了近期的事态发展，如果后续的评估、调查结果或相关揭露的资讯，显示英伟达的声誉及业务前景已受到重大损害，公司便可能面临进一步降级的风险。标普全球是首家下调英伟达信用评级的主要评级机构。机构上个月底曾以英伟达管理层存在“弱点”为由，将公司列入负面信用观察名单。消息公布后，之前已受晶片出口管制法案打击的英伟达股价一度大幅下挫，随后收复部分失地，闭市时下跌4.6%。
-
-摘要：标普全球下调英伟达长期发行人信用评级，从“AA”降至“AA-”，展望为负面。
-
-标普指黄仁勋婚外情丑闻暴露治理缺失，并重新引发外界关注英伟达先进晶片被走私到中国的问题。
-
-标普称若后续调查显示声誉和业务前景受重大损害，英伟达可能再遭降级；消息后股价收跌4.6%。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F0712nvidia.jpg%3Fitok%3DWeMg-_KU&q=75"></div>
-
-纽约州检察长将对英伟达展开调查。（图：法新社）
-
-国际信评机构标普全球（S&P Global）下调晶片巨头英伟达的信用评级。
-
-标普全球表示，英伟达首席执行官黄仁勋的婚外情丑闻暴露了公司的治理缺失。这起风波也让外界重新关注英伟达先进晶片被走私到中国的问题，并引发对公司高层监督、管理层问责及风险管理方面存在不足的质疑。
-
-机构因此将英伟达的长期发行人信用评级从“AA”下调到“AA-”，评级展望为负面。
-
-机构指出，负面展望反映了近期的事态发展，如果后续的评估、调查结果或相关揭露的资讯，显示英伟达的声誉及业务前景已受到重大损害，公司便可能面临进一步降级的风险。
-
-标普全球是首家下调英伟达信用评级的主要评级机构。机构上个月底曾以英伟达管理层存在“弱点”为由，将公司列入负面信用观察名单。
-
-消息公布后，之前已受晶片出口管制法案打击的英伟达股价一度大幅下挫，随后收复部分失地，闭市时下跌4.6%。
-
-標籤：黄仁勋、Jensen Huang、英伟达、NVIDIA、S&P Global、标普全球、信用评级
 
 
 ---
@@ -2762,19 +2716,19 @@ Shymbulak距市区约半小时，是中亚大型滑雪胜地之一；即使不�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_almaty_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Otkeldi Gorge步道入口（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_01.jpg%3Fitok%3D-asaeVhO&q=75"></div><p align="center"><em>Otkeldi Gorge步道入口（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_almaty_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>沿着步道慢慢进山（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_02.jpg%3Fitok%3DDYDgotxz&q=75"></div><p align="center"><em>沿着步道慢慢进山（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_almaty_03.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>满山白雪映入眼帘（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_03.jpg%3Fitok%3DkrziGRKC&q=75"></div><p align="center"><em>满山白雪映入眼帘（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_almaty_04.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>步道沿着山间溪流延伸，水声滔滔（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_04.jpg%3Fitok%3DtsVucOHt&q=75"></div><p align="center"><em>步道沿着山间溪流延伸，水声滔滔（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_almaty_05.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>海拔1807m（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_05.jpg%3Fitok%3Dg7Sc-7kh&q=75"></div><p align="center"><em>海拔1807m（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_almaty_06.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>几个小池分为冷水池和热水池（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_06.jpg%3Fitok%3D32FQxlq-&q=75"></div><p align="center"><em>几个小池分为冷水池和热水池（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_almaty_07.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>山中温泉区（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_07.jpg%3Fitok%3D4xG0qnIG&q=75"></div><p align="center"><em>山中温泉区（图：黄匡宁）</em></p>
 
 冬游哈萨克斯坦， 阿拉木图 周边堪称最平易近人的雪山胜地。想象中山高路远的天山山脉，就在城市边缘。阿拉木图坐落在伊犁阿拉套山脉（Ile-Alatau）的北麓，这列山脉属于天山山系，山势从城市附近一路向南延伸，形成森林、溪谷、瀑布与高山雪峰交织的自然景观。
 
@@ -2788,17 +2742,17 @@ Otkeldi Gorge（也称 Alma-Arasan）位于阿拉木图西南面，属于伊犁�
 
 走了大约1小时，来到山中温泉区，海拔1807m。步道旁边可以沿着阶梯直接走入泉水，也设置了几个小池。冷水池引入山上的雪水，温水池则使用地下温泉水。当地人的玩法是走入天然泉水中泡了冰水，再跳进热池，体验冷热交替的刺激。平台上也有设置了几间小木屋，供游客淋浴和更衣，热气从池子和屋内袅袅升起，在冬日山谷里显得格外有气氛。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_almaty_08.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Ayusai意思是熊谷（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_08.jpg%3Fitok%3D4sHPoeqv&q=75"></div><p align="center"><em>Ayusai意思是熊谷（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_almaty_13.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>家庭游客不想走步道，可以在游客中心附近走动（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_13.jpg%3Fitok%3DPRt3F0s5&q=75"></div><p align="center"><em>家庭游客不想走步道，可以在游客中心附近走动（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_almaty_09.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪地滑梯（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_09.jpg%3Fitok%3DW3p7p0Zf&q=75"></div><p align="center"><em>雪地滑梯（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_almaty_10.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>射箭场（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_10.jpg%3Fitok%3DuVuuYvV-&q=75"></div><p align="center"><em>射箭场（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_almaty_11.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>温馨茶馆与毡房（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_11.jpg%3Fitok%3DTAzt7Dwp&q=75"></div><p align="center"><em>温馨茶馆与毡房（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_almaty_12.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>小木屋住宿（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_12.jpg%3Fitok%3DxuwYUMkP&q=75"></div><p align="center"><em>小木屋住宿（图：黄匡宁）</em></p>
 
 离开Otkeldi，山中驱车40分钟，来到下一处山谷：Ayusai Gorge。位于阿拉木图南面的伊犁阿拉套山脉，是大阿拉木图峡谷内的一条支谷，属于伊犁阿拉套国家公园。
 
@@ -2810,19 +2764,19 @@ Ayusai在哈萨克语中意为“熊谷”，与Otkeldi Gorge相比，设施更�
 
 不想走步道，其实可以在游客中心附近逛逛。这里有餐厅、礼品店，也有滑梯、射箭等活动，还可以和老鹰合照。雪地上散落着一栋栋小木屋，作为住宿设施；度假村里也有温馨的小茶馆和传统哈萨克毡房。若有时间，在这里住上一晚，享受山间的雪景与宁静，应该是不错的体验。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_almaty_14.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Shymbulak缆车站。（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_14.jpg%3Fitok%3DAbSop8Bx&q=75"></div><p align="center"><em>Shymbulak缆车站。（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_almaty_15.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>滑雪基地是滑雪者和观光客的据点。（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_15.jpg%3Fitok%3Dls51vwPp&q=75"></div><p align="center"><em>滑雪基地是滑雪者和观光客的据点。（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_almaty_16.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>露天咖啡座坐拥山景。（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_16.jpg%3Fitok%3Dj8-_kzbI&q=75"></div><p align="center"><em>露天咖啡座坐拥山景。（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_almaty_18.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪山中段，海拔2850m。（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_18.jpg%3Fitok%3DFyZFab4v&q=75"></div><p align="center"><em>雪山中段，海拔2850m。（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_almaty_17.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>观光客比滑雪者多。（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_17.jpg%3Fitok%3DhnDLxU8v&q=75"></div><p align="center"><em>观光客比滑雪者多。（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_almaty_19.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>换乘缆车继续往上。（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_19.jpg%3Fitok%3DVDiaYZSZ&q=75"></div><p align="center"><em>换乘缆车继续往上。（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_almaty_20.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>山顶最高点。（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_20.jpg%3Fitok%3DVaZ4c1iH&q=75"></div><p align="center"><em>山顶最高点。（图：黄匡宁）</em></p>
 
 来到阿拉木图，当然不能错过近郊的滑雪胜地 Shymbulak。原以为上山路途遥远，没想到从市区驱车约半小时，便来到山脚的Medeu缆车站。这里是前往Shymbulak的缆车起点，乘缆车便可一路登上山间滑雪度假区。
 
@@ -2852,7 +2806,7 @@ Shymbulak是中亚规模最大的滑雪胜地之一，也是价格相对亲民�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_rucochan_01.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_rucochan_01.jpeg%3Fitok%3Di4D3TcPh&q=75"></div>
 
 一档AI记忆问答游戏节目正在TVB热播中，而主持人，正是在新加坡观众群里人气很高、曾在《城寨英雄》、《铁拳英雄》、《逆天奇案I、II》等剧集里贡献过精彩演技的三地（香港、新加坡、马来西亚）视帝陈展鹏。 无线电视艺员训练班出身的他，在转投亚洲电视期间就曾当过旅游、资讯和声音主持，重返无线电视后，拍剧之余也当过节目群像主持，甚至接过《2023香港小姐竞选决赛》、《善心满载仁爱堂》等大型晚会的主持棒。
 
@@ -2860,7 +2814,7 @@ Shymbulak是中亚规模最大的滑雪胜地之一，也是价格相对亲民�
 
 被问及担任此节目主持人所面临的难度，陈展鹏表示，难就难在自己需重新找回以前做综艺时的感觉。因这次是一个临场游戏节目，节目的整体感觉和节奏，都需要由他自己来掌控，跟以往他所参与过的综艺有所不同，“这也可以说是一个属于我自己的节目。”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_rucochan_02.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_rucochan_02.png%3Fitok%3DyjgQOSKK&q=75"></div>
 
 因节目邀请很多的明星嘉宾，对于他而言，要记住大家的名字、了解每个人的一些过往经历、甚至是艺人们各自的风格，都是需要自己认真对待的功课。“也不能说一定要非常熟悉（明星嘉宾），但至少要了解，这一点跟拍戏时需演绎不同的角色上很相似”。他希望在节目中能够突显每一位嘉宾的特色，同时也能尽快与大家建立友好的关系，轻松自在地一起玩游戏。
 
@@ -2874,7 +2828,7 @@ Shymbulak是中亚规模最大的滑雪胜地之一，也是价格相对亲民�
 
 “你可以说他比较独断独行，因为他有着这样的家庭背景和实力。这本就是一个优势，为什么要隐藏起来呢？那我就去做自己想做的事情。无需太过顾虑家里的生意，或因为家族有头有脸，所以做任何事情都要格外小心。应该怎么样，就怎么样。我又不做违法的事，为何不去尝试一下呢？” 陈展鹏如是描述自己所诠释的“何家俊”。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_rucochan_03.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_rucochan_03.jpg%3Fitok%3DNiphGMu3&q=75"></div>
 
 《玫瑰故事》讲述的是娱乐圈女明星的故事，当被问道若以男性旁观者的身份来看这部“女人戏”，它反映出了什么？陈展鹏的回答亦坦荡。
 
@@ -2902,35 +2856,35 @@ HIGHLIGHT压轴登场，从11.40pm唱到12.30am，献唱6首经典歌曲，并�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_the-kallang_main.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_the-kallang_main.png%3Fitok%3DTU7bo3Xr&q=75"></div>
 
 （图：HIGHLIGHT官方IG、陈宝珠）
 
 看烟花、追K-pop、海滨趴，跨年想怎么玩？小孩子才做选择！The Kallang Countdown 2027一次集齐3种玩法。除了累计长达35分钟的烟花秀，这次还首次加入1000架无人机表演，更邀来K-pop二代男团HIGHLIGHT压轴陪大家倒数迎新年。这一夜又燃又暖又Chill，快乐一次到位。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_the-kallang_highlight.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：陈宝珠）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_the-kallang_highlight.jpg%3Fitok%3DE2uoOUVg&q=75"></div><p align="center"><em>（图：陈宝珠）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_the-kallang_highlight01.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_the-kallang_highlight01.jpg%3Fitok%3D-yGwjc36&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_the-kallang_highlight02.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_the-kallang_highlight02.jpg%3Fitok%3DS2OkgzkN&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_the-kallang_highlight04.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_the-kallang_highlight04.jpg%3Fitok%3D2rki9HSS&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_the-kallang_highlight05.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_the-kallang_highlight05.jpg%3Fitok%3D9Ar4LrAC&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_the-kallang_highlight03.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_the-kallang_highlight03.jpg%3Fitok%3DxHG6SpI_&q=75"></div>
 
 跨年要有气氛，音乐绝对是灵魂。整晚最让资深K-pop粉期待的，莫过于压轴登场的HIGHLIGHT。谁的青春歌单里没循环过BEAST的经典？从BEAST到HIGHLIGHT，成军17年的他们陪着无数粉丝走过少女时代。这回把“Beautiful”、“Shadow”、“Shock”、“Fiction”等青春BGM搬上狮城跨年舞台，前奏一响，全场瞬间陷入回忆杀。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_the-kallang_highlight-drone.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_the-kallang_highlight-drone.png%3Fitok%3DFv3Kx4-1&q=75"></div>
 
 全晚最有震撼力的必须是“Shock”！千架无人机配合“Shadow”与“Shock”的节奏在夜空变换阵型，加上绚丽灯光，地上有男神，天上有大秀，眼睛根本忙不过来。主唱梁耀燮（Yang Yo-seop）高音依旧稳如CD，4人一跳起“Fiction”的招牌舞步，台下也忍不住跟着原地滑步。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_the-kallang_highlight-fan-service.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_the-kallang_highlight-fan-service.png%3Fitok%3DVqEyQe90&q=75"></div>
 
 4子频频走上延伸舞台与粉丝近距离互动，花几十元就能解锁这种神仙福利，CP值爆表。HIGHLIGHT从11.40pm唱到12.30am，前后献唱6首歌，中途还陪大家一起倒数赏烟花，真正从2026年唱进2027年。最后以“Plz Don't Be Sad”画下句点，把不开心留在2026年，新的一年要快乐！
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_freshman.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_freshman.jpeg%3Fitok%3DJiIyudej&q=75"></div>
 
 （图：Fresh Produce Studio）
 
@@ -2940,33 +2894,33 @@ HIGHLIGHT压轴登场，从11.40pm唱到12.30am，献唱6首经典歌曲，并�
 
 在HIGHLIGHT之前登场的马来西亚歌手MIMIFLY，舞台表现同样抢眼。她在2026年马来西亚音乐工业奖（AIM25）横扫5奖，向来擅长把传统音乐元素玩出潮流新意。当晚演出阵容多元，本地独立乐团SOBS、饶舌歌手Yung Raja也轮番上阵。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_beach-club_0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_beach-club_0.jpg%3Fitok%3Dn-ajJgMU&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_kallang-activities_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：The Kallang）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_kallang-activities_02.jpg%3Fitok%3Dm1ElLVQD&q=75"></div><p align="center"><em>（图：The Kallang）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_kallang-activities_01.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_kallang-activities_01.jpg%3Fitok%3D81E0urWQ&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_kallang-activities_03.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_kallang-activities_03.jpg%3Fitok%3DHHbJbPHK&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_kallang-activities_05.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_kallang-activities_05.jpg%3Fitok%3DKN1cN4h1&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_kallang-activities_06.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_kallang-activities_06.jpg%3Fitok%3DvQOthh55&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_kallang-drone_01.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_kallang-drone_01.jpg%3Fitok%3D7MMYustx&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_kallang-drone_03.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_kallang-drone_03.jpg%3Fitok%3DTerV-GMS&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_kallang-drone_02.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_kallang-drone_02.jpg%3Fitok%3D2nHf4_lL&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_kallang-fireworks_01.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_kallang-fireworks_01.jpg%3Fitok%3DZ1MA_ssk&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_kallang-drone_04.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_kallang-drone_04.jpg%3Fitok%3DqMXIu5Bo&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_kallang-fireworks_02.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_kallang-fireworks_02.jpg%3Fitok%3DgzDfc59-&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_kallang-fireworks_03.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_kallang-fireworks_03.jpg%3Fitok%3DlqGohZXp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_kallang-fireworks_04.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_kallang-fireworks_04.jpg%3Fitok%3DZJbjbn4u&q=75"></div>
 
 不必苦熬到午夜，9pm就能抢先看烟花！The Kallang这次端出本地历时最长的跨年烟花秀，4轮累计长达35分钟，更首度融合中国与日本的烟花美学，跟着音乐节奏在夜空绽放。最大的烟花在约200m高空炸开，比新加坡摩天观景轮还要高，搭配两场无人机表演，视觉效果拉满。
 
@@ -3022,7 +2976,7 @@ HIGHLIGHT压轴登场，从11.40pm唱到12.30am，献唱6首经典歌曲，并�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_eu-yan-sang-2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：商家提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_eu-yan-sang-2.jpg%3Fitok%3DfJFa4dv2&q=75"></div><p align="center"><em>（图：商家提供）</em></p>
 
 羊年将至，余仁生新加坡以“花开纳福”（Blessings in Full Bloom）为主题，推出2027农历新年系列。这次灵感来自新加坡国花卓锦万代兰（Vanda Miss Joaquim），把兰花的坚韧与美丽，比作需要时间、心思和关怀滋养的珍贵关系。从兰花主题包装、金色羊年图案，到礼篮和创意礼品，系列都带着浓浓的新加坡味。
 
@@ -3030,11 +2984,11 @@ HIGHLIGHT压轴登场，从11.40pm唱到12.30am，献唱6首经典歌曲，并�
 
 礼篮方面，余仁生推出19款新年礼篮，价格从$138到$8888，涵盖鲍鱼、燕窝、人参和传统保健品，也有素食和清真（halal-friendly）选项。EuRewards会员可享5%折扣、免费送货和指定赠品。今年每个礼篮还附一张“Scratch & Redeem Sure-Win”刮刮卡，总奖值$316,888，奖品来自余仁生、Dyson和OSIM，兑换期从2027年2月7日至4月30日，提醒收礼人趁新鲜打开礼篮。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_eu-yan-sang-3.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_eu-yan-sang-3.png%3Fitok%3D_41FaM7_&q=75"></div>
 
 创意礼品方面，有 $198 的 “Auspicious Harmony Gift Set” ，附一个复古唱片机造型蓝牙音箱； $288 的 “Abundance Blessings Gift Set” 用木框提篮装着节庆珍品；还有 $138 的 “Prosperity in Bloom” 、 $168 的 “Golden Blessings” 和 $528 的 “Fortune Chest” 宝箱礼盒，内含干邑和滋补品。系列也有燕窝、鸡精、鱼形礼盒和“Bucket of Gold”等选择。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_eu-yan-sang-4.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_eu-yan-sang-4.png%3Fitok%3DAQTml5rB&q=75"></div>
 
 消费满$168送价值$18.80的限量三宝礼盒（Limited Edition Triple Prosperity Gift Set）；消费满$398送价值$69.90的50g花旗参片；消费满$728送价值$89.90的鲍鱼海鲜汤三罐；消费满$1288送价值$189.90的燕窝和1.2ℓ电子炖锅。另外，附限量版国花与羊年红包封套。
 
@@ -3194,7 +3148,7 @@ Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jh.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3DB9wr63MJ&q=75"></div><p align="center"><em>（摄影：林家豪）</em></p>
 
@@ -3288,7 +3242,7 @@ Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jh.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_hazelleteo_01.jpg%3Fitok%3Dod3bibr2&q=75"></div><p align="center"><em>（图：张颖双提供）</em></p>
 
@@ -3630,45 +3584,45 @@ vibes这次受邀试吃，先说结论：如果你喜欢粤菜那种“镬气+�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_marina-bay-countdown-2027-_1.jpg%3Fitok%3DZAN6Ijxp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_marina-bay-countdown-2027-_2.jpg%3Fitok%3Dq9eZ5eaz&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_marina-bay-countdown-2027-_3.jpg%3Fitok%3D7fV8qQ5B&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_marina-bay-countdown-2027-_4.jpg%3Fitok%3Dw3BKDIoY&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_5.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_marina-bay-countdown-2027-_5.jpg%3Fitok%3DFqP5ow0t&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_7.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_marina-bay-countdown-2027-_7.jpg%3Fitok%3DGKw4N-vK&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_6.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_marina-bay-countdown-2027-_6.jpg%3Fitok%3Dsx_t-LsK&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_8.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_marina-bay-countdown-2027-_8.jpg%3Fitok%3DO11eEeDv&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_9.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_marina-bay-countdown-2027-_9.jpg%3Fitok%3DVsQ_un-A&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_11.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_marina-bay-countdown-2027-_11.jpg%3Fitok%3DwSuF3cIO&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_12.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_marina-bay-countdown-2027-_12.jpg%3Fitok%3DGkfKMlyC&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_10.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_marina-bay-countdown-2027-_10.jpg%3Fitok%3DbbdTvJE2&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_13.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_marina-bay-countdown-2027-_13.jpg%3Fitok%3DndBAgH1K&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_14.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_marina-bay-countdown-2027-_14.jpg%3Fitok%3DwBtX37jQ&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_15.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_marina-bay-countdown-2027-_15.jpg%3Fitok%3DTVS4g7Ae&q=75"></div>
 
 2027年元旦凌晨，滨海湾夜空被一场绚丽的烟花秀点亮。市区重建局（URA）主办的 “滨海湾新加坡跨年倒数2027” （Marina Bay Singapore Countdown 2027） 圆满举行，配合今年主题“Resonance”，烟花秀分4章展开，从10.30pm开始分段上演，一直延续到2027年，配乐由新加坡DJ MYRNE操刀。今年的烟花还从海湾内的弧形浮台发射辅助烟火，为水岸增添层层光影与色彩。
 
 从主办方发布的照片可以看到，滨海湾金沙、艺术科学博物馆和富丽敦酒店一带的夜空被红、金、蓝、粉等色彩照亮，烟花在水面映出倒影，整个海湾挤满跨年人潮。今年主办方也首次推出环境声直播，让新加坡和世界各地的观众同步感受烟花与现场气氛。滨海湾周边还设置新的“Story Beacons”，展示公众，包括海外人士提交的2027年愿望。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-pacx-2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_marina-bay-countdown-2027-pacx-2.jpg%3Fitok%3DhEeRED8h&q=75"></div>
 
 （图：Urban Redevelopment Authority）
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-pacx-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_marina-bay-countdown-2027-pacx-1.jpg%3Fitok%3DNuCFDZKT&q=75"></div>
 
 跨年前几周，富丽敦酒店外墙从2026年12月26日至31日每晚亮起“点亮生命”灯光投影，展示十位残障艺术家的原创作品；Bayfront Event Space首次迎来PACX Nights，带来美食、音乐和粉丝文化；滨海艺术中心的Come Together免费演出也为跨年气氛加温。烟花、灯光、音乐和人潮，把2026年的最后一夜定格在滨海湾。
 
@@ -3692,9 +3646,9 @@ vibes这次受邀试吃，先说结论：如果你喜欢粤菜那种“镬气+�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jh.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261231_ent_boonhuilu_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（摄影：林家豪）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_boonhuilu_01.jpeg%3Fitok%3D4rqKYs-Z&q=75"></div><p align="center"><em>（摄影：林家豪）</em></p>
 
 定居台湾的本地歌手文慧如成为独立歌手后，勇于突破过去的框架，除了想在造型上展现更性感的一面，未来也想挑战唱跳。
 
@@ -3708,7 +3662,7 @@ vibes这次受邀试吃，先说结论：如果你喜欢粤菜那种“镬气+�
 
 是否有信心挑战唱跳，成为下一个 蔡依林 ？她笑言：“蔡依林是没办法啦，但是我心目中自己的蔡依林是可以的，达到我自己的标准就可以了。”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261231_ent_boonhuilu_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：文慧如FB）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_boonhuilu_02.jpg%3Fitok%3Degr-OJoD&q=75"></div><p align="center"><em>（图：文慧如FB）</em></p>
 
 文慧如早前推出新歌《万人迷》，希望借此鼓励大家找回自我价值，不必依赖他人的喜爱和肯定，成为自己最忠实的歌迷和影迷。
 
@@ -3720,7 +3674,7 @@ vibes这次受邀试吃，先说结论：如果你喜欢粤菜那种“镬气+�
 
 现阶段，文慧如给自己定下尽量每个月推出一首新歌的目标，希望持续以作品与歌迷保持联系。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261231_ent_boonhuilu_03.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_boonhuilu_03.jpg%3Fitok%3D59qEi245&q=75"></div>
 
 与音乐制作人老公张暐弘从大学时期就相识，文慧如坦言，婚前婚后的生活模式和习惯并没有太大改变，笑称两人的相处“十年如一日”。
 
@@ -3732,7 +3686,7 @@ vibes这次受邀试吃，先说结论：如果你喜欢粤菜那种“镬气+�
 
 不过，台湾定时收垃圾的方式仍让她感到不便，工作时一旦错过垃圾车，就得再等上一两天。十分怕冷的她，每逢冬天也格外向往新加坡温暖的天气。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261231_ent_boonhuilu_04.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_boonhuilu_04.jpg%3Fitok%3D8QFL4DoL&q=75"></div>
 
 曾尝试跨界演戏的文慧如，亲身体验过演员与歌手截然不同的工作节奏。
 
@@ -3745,3 +3699,61 @@ vibes这次受邀试吃，先说结论：如果你喜欢粤菜那种“镬气+�
 文慧如对戏剧发展仍持开放态度。“如果有好的剧本，或者是我自己很喜欢、想尝试的角色，我也不排斥去演戏。”
 
 標籤：文慧如、Boon Hui Lu
+
+
+---
+### 歌手艾薇想当打女，霸气喊话：钱少没关系，我一定接！
+
+*2026-12-18 10:46｜林家豪*
+
+摘要：艾薇在音乐上已尝试多种风格，现阶段想跨界拍戏，尤其想挑战卧底、杀手或警察等动作角色，直言即使片酬不高也愿意接演。
+
+艾薇希望有机会与王识贤合作，饰演对方女儿，连台语剧也愿意尝试，继续朝武打女星梦迈进。
+
+艾薇与小3岁的吳霏感情稳定，并组成“iF”一起发展音乐；两人经历磨合后合作更顺，也暂时不急着结婚。
+
+谈到老板邱锋泽，艾薇形容对方私下比荧幕上更放得开，像哥哥般没有距离感，也很愿意支持和倾听旗下艺人。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jh.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_01.jpg%3Fitok%3D1pqCqEQu&q=75"></div><p align="center"><em>（图：艾薇IG）</em></p>
+
+在台湾发展演艺事业的马来西亚女歌手艾薇，不只拥有爆发力十足的唱功，还有一个武打女星梦！她自认身手不凡，渴望跨界挑战动作戏。
+
+艾薇接受vibes专访时透露，从R&B、抒情歌曲到摇滚及唱跳，她已尝试过多种音乐风格，现阶段更希望在音乐之外寻求突破，尤其钟情动作戏，想挑战卧底、杀手或警察等角色。
+
+艾薇对自己的身手相当有信心，更迫不及待想一圆武打女星梦，直言只要有机会出演动作戏，即使片酬不高也愿意接演。她更主动向影视圈喊话：“钱少没关系，我一定接！有人要找我拍戏吗？我很厉害打的哦！”
+
+艾薇还有一个演戏心愿，就是与台湾演员王识贤合作，饰演对方的女儿，甚至不介意挑战台语剧。王识贤早前担任她的演唱会嘉宾，两人曾在台上演出一小段戏，让她过足戏瘾。
+
+“这样就圆了我自己的梦，也圆了我爸爸的梦。但我相信吸引力法则，我一直想、一直想，我觉得有一天一定会成功的。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_02.jpg%3Fitok%3DZQAEkbyW&q=75"></div>
+
+艾薇与小3岁的男友吳霏交往多年，感情始终甜蜜，两人更从情侣变成音乐搭档，组成双人组合“iF”，携手在音乐路上探索更多可能性。
+
+艾薇透露，他和吳霏都是射手座，性格直接又有主见，早在组成组合之前，平时就难免发生争执。
+
+两人没有固定由谁先让步，而是视情况而定。“看那个事情谁错，如果我错的话，我就说对不起；他错的话，他就说对不起。但我比较少错，哈哈！”
+
+虽然交往多年，但艾薇笑称两人还没有“老夫老妻”的感觉，成为工作伙伴后，反而发现彼此还有不少需要磨合的地方。
+
+艾薇坦言，两人在组合成立初期经历了一个月的磨合期，尤其在工作节奏和沟通方式上有所不同。
+
+她自认个性较急，想到什么就会立即提出，希望对方尽快执行，吳霏则需要一些时间消化和思考。为了让合作更加顺利，两人都愿意为对方作出调整，而这段磨合过程也让彼此的感情进一步升温。
+
+尽管感情稳定，两人现阶段并不急于步入人生的下一阶段。艾薇透露，成家可能还需要等上几年，笑言：“因为吳霏小我3岁啦，他还很年轻，是千禧年出生的。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_03.jpg%3Fitok%3D7JLpgcQK&q=75"></div>
+
+艾薇与身为老板的本地歌手邱锋泽私交甚笃。她形容，尽管对方是乐坛大前辈，却从未让她感到有距离感。“其实我们跟锋泽哥的相处不像跟老板的相处，比较像是一个哥哥。”
+
+她更爆料：“他私底下比在荧幕上疯很多，是一个很疯狂的人，但可能一般人看不出来。他要跟你非常熟悉、关系很亲近，才会展现自己幼稚的一面。”
+
+艾薇也大赞邱锋泽是个十分支持旗下艺人的老板，不仅给予艺人支持，也愿意认真聆听大家的想法和需求。
+
+標籤：艾薇、Ivy Lee

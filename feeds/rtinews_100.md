@@ -1576,7 +1576,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 2026-12-31 14:34(12-31 14:37更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/570cee73-7a52-47e9-ad1a-e5fa442e91fa.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F570cee73-7a52-47e9-ad1a-e5fa442e91fa.jpg&q=75"></div>
 
 台達電創辦人暨榮譽董事長鄭崇華30日逝世，享壽92歲。(圖：維基百科)
 

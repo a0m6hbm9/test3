@@ -556,8 +556,6 @@ CBC News 早于2025年7月已采訪過阿拉，此后他已推遲入學。
 
 歷史性原住民峰會、《印第安人法》修訂討論、抵制大型經濟項目的浪潮，以及省級政治轉向——第一民族（First Nations）在各個戰線上捍衛自身權利，并爭取更大自治權。以下是2026年五個重大事件的回顧。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Ftan-qindong.jpg&q=75"></div><p align="center"><em>one man</em></p>
-
 
 ---
 ### 歡迎來到加拿大！

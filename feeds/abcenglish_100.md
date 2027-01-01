@@ -1,3 +1,11 @@
+### Taiwan urges peace as Xi pushes reunification in New Year address
+
+*2027-01-01 15:48*
+
+Taiwan president's plea to maintain the status quo comes after Chinese President Xi Jinping called for peaceful reunification and for Taiwanese people to join the cause.
+
+
+---
 ### Woman and child among 18 killed in Gaza strikes, officials say
 
 *2027-01-01 09:58*
@@ -235,13 +243,3 @@ Police allege the pair had known each other for nearly 35 years, and that the wo
 Canberra's first baby of 2027 was born just after midnight and was named after the biblical city of Nazareth.
 
 標籤：New Year、Babies
-
-
----
-### 'Bloody idiot' motorcyclist allegedly overtakes police at double the speed limit
-
-*2027-01-01 02:02*
-
-Police charge a 72-year-old man who was filmed allegedly overtaking a police car in the Perth Hills while doing 70 kilometres per hour above the speed limit, as WA's road toll hits an 18-year high.
-
-標籤：Police、Crime、Courts

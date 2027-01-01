@@ -318,7 +318,7 @@ SpaceX于12月24日表示，乌克兰从未获授权利用星链和星盾系统�
 
 *2027-01-01 08:02｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
 
 （法新社基辅31日电） 尽管俄罗斯声称战场前线出现违反协议的情况，且据报乌克兰第2大城哈尔科夫（Kharkiv）遭到无人机袭击，莫斯科与基辅之间的跨年停火协议今天似乎仍大致维持着。
 

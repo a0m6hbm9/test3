@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2027-01-01T14:39:55+00:00</updated>
+  <updated>2027-01-01T15:44:39+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -31,6 +31,16 @@
     <published>2027-01-01T11:47:07+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmx22q790zl6o</id>
+    <title>News of Kashmir avalanche did not reach outside world for days, locals tell</title>
+    <updated>2027-01-01T13:10:09+00:00</updated>
+    <content type="html"><![CDATA[<p>Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmx22q790zl6o"/>
+    <summary>Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.</summary>
+    <published>2027-01-01T13:10:09+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6d99l5721g3o</id>
     <title>Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country</title>
     <updated>2027-01-01T10:41:37+00:00</updated>
@@ -51,16 +61,6 @@
     <published>2027-01-01T14:22:43+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo</id>
-    <title>Lifelong smoking ban for under-18s starts in UK</title>
-    <updated>2027-01-01T00:03:29+00:00</updated>
-    <content type="html"><![CDATA[<p>Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo"/>
-    <summary>Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.</summary>
-    <published>2027-01-01T00:03:29+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/videos/cmlyygv2xp23o</id>
     <title>'A flood of emotions' - One year on from deadly Swiss ski resort fire</title>
     <updated>2027-01-01T12:16:53+00:00</updated>
@@ -69,16 +69,6 @@
     <link href="https://www.bbc.co.uk/news/videos/cmlyygv2xp23o"/>
     <summary>Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations.</summary>
     <published>2027-01-01T12:16:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmx22q790zl6o</id>
-    <title>News of Kashmir avalanche did not reach outside world for days, locals tell</title>
-    <updated>2027-01-01T13:10:09+00:00</updated>
-    <content type="html"><![CDATA[<p>Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmx22q790zl6o"/>
-    <summary>Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.</summary>
-    <published>2027-01-01T13:10:09+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cvzeeln1w4x8o</id>
@@ -99,6 +89,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo"/>
     <summary><![CDATA[The 23 contestants also include a political assistant, an A&E nurse, a bus driver, a farmer and a primary school teacher.]]></summary>
     <published>2027-01-01T02:07:11+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo</id>
+    <title>Lifelong smoking ban for under-18s starts in UK</title>
+    <updated>2027-01-01T00:03:29+00:00</updated>
+    <content type="html"><![CDATA[<p>Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo"/>
+    <summary>Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.</summary>
+    <published>2027-01-01T00:03:29+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o</id>
@@ -202,13 +202,13 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o</id>
-    <title>Israeli strikes kill 13 Palestinians in Gaza, rescuers say</title>
-    <updated>2027-01-01T11:03:29+00:00</updated>
+    <title>Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say</title>
+    <updated>2027-01-01T15:39:51+00:00</updated>
     <content type="html"><![CDATA[<p>There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o"/>
     <summary>There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.</summary>
-    <published>2027-01-01T11:03:29+00:00</published>
+    <published>2027-01-01T15:39:51+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo</id>
@@ -323,12 +323,12 @@
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo</id>
     <title>Now not the time for Shaw and Maguire contract talks - Pochettino</title>
-    <updated>2027-01-01T14:09:28+00:00</updated>
+    <updated>2027-01-01T15:44:39+00:00</updated>
     <content type="html"><![CDATA[<p>Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo"/>
     <summary>Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.</summary>
-    <published>2027-01-01T14:09:28+00:00</published>
+    <published>2027-01-01T15:44:39+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o</id>

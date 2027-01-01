@@ -14,6 +14,14 @@ People around the world ushered in 2027 with a riot of colour - see some of the 
 
 
 ---
+### News of Kashmir avalanche did not reach outside world for days, locals tell
+
+*2027-01-01 13:10*
+
+Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.
+
+
+---
 ### Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country
 
 *2027-01-01 10:41*
@@ -30,27 +38,11 @@ The Ukrainian military says six civilians have been killed since the 48-hour tru
 
 
 ---
-### Lifelong smoking ban for under-18s starts in UK
-
-*2027-01-01 00:03*
-
-Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.
-
-
----
 ### 'A flood of emotions' - One year on from deadly Swiss ski resort fire
 
 *2027-01-01 12:16*
 
 Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations.
-
-
----
-### News of Kashmir avalanche did not reach outside world for days, locals tell
-
-*2027-01-01 13:10*
-
-Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.
 
 
 ---
@@ -67,6 +59,14 @@ Police make five arrests in connection with the crash in the early hours of New 
 *2027-01-01 02:07*
 
 The 23 contestants also include a political assistant, an A&E nurse, a bus driver, a farmer and a primary school teacher.
+
+
+---
+### Lifelong smoking ban for under-18s starts in UK
+
+*2027-01-01 00:03*
+
+Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.
 
 
 ---
@@ -150,9 +150,9 @@ The US star has also shared the tracklists on what will be her first studio albu
 
 
 ---
-### Israeli strikes kill 13 Palestinians in Gaza, rescuers say
+### Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say
 
-*2027-01-01 11:03*
+*2027-01-01 15:39*
 
 There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.
 
@@ -248,7 +248,7 @@ A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome
 ---
 ### Now not the time for Shaw and Maguire contract talks - Pochettino
 
-*2027-01-01 14:09*
+*2027-01-01 15:44*
 
 Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.
 

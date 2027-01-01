@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2027-01-01T09:58:48+00:00</updated>
+  <updated>2027-01-01T15:48:22+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-02/taiwan-president-calls-for-peace-as-china-urges-reunification/107550894</id>
+    <title>Taiwan urges peace as Xi pushes reunification in New Year address</title>
+    <updated>2027-01-01T15:48:22+00:00</updated>
+    <content type="html"><![CDATA[<p>Taiwan president's plea to maintain the status quo comes after Chinese President Xi Jinping called for peaceful reunification and for Taiwanese people to join the cause.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-02/taiwan-president-calls-for-peace-as-china-urges-reunification/107550894"/>
+    <summary>Taiwan president's plea to maintain the status quo comes after Chinese President Xi Jinping called for peaceful reunification and for Taiwanese people to join the cause.</summary>
+    <published>2027-01-01T15:48:22+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/fresh-strikes-in-gaza-city-12-killed/107550508</id>
     <title>Woman and child among 18 killed in Gaza strikes, officials say</title>
@@ -341,18 +351,5 @@
     <category term="New Year"/>
     <category term="Babies"/>
     <published>2027-01-01T02:35:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/motorcyclist-allegedly-passes-police-car-at-double-speed-limit/107549612</id>
-    <title>'Bloody idiot' motorcyclist allegedly overtakes police at double the speed limit</title>
-    <updated>2027-01-01T02:02:28+00:00</updated>
-    <content type="html"><![CDATA[<p>Police charge a 72-year-old man who was filmed allegedly overtaking a police car in the Perth Hills while doing 70 kilometres per hour above the speed limit, as WA's road toll hits an 18-year high.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/motorcyclist-allegedly-passes-police-car-at-double-speed-limit/107549612"/>
-    <summary>Police charge a 72-year-old man who was filmed allegedly overtaking a police car in the Perth Hills while doing 70 kilometres per hour above the speed limit, as WA's road toll hits an 18-year high.</summary>
-    <category term="Police"/>
-    <category term="Crime"/>
-    <category term="Courts"/>
-    <published>2027-01-01T02:02:28+00:00</published>
   </entry>
 </feed>

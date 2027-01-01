@@ -2,6 +2,16 @@
 
 *2027-01-01 23:12｜8world*
 
+摘要：俄乌48小时元旦停火生效后，双方互指对方违规。
+
+乌克兰称停火以来6名平民死于炮火；俄方称乌军违规4000多次，包括导弹和无人机袭击。
+
+哈尔科夫停火后仍遭无人机袭击，1名孩童死亡、2人受伤；停火将在当地星期五到期。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
 俄罗斯和乌克兰之间的48小时元旦停火协议生效后，双方再互指对方违规。乌克兰指停火生效以来，已有六个平民命丧炮火中。俄方则指乌军违规4000多次，包括发动导弹和无人机袭击。
 
 乌克兰第二大城市哈尔科夫在元旦停火协议生效后，仍遭俄军无人机袭击，一辆民用车子遭击中，一名孩童丧命另外两人受伤。
@@ -618,6 +628,44 @@ MHC至今未发现相关资料在暗网或公开网站流传的证据。公司�
 
 
 ---
+### 本地房地产经纪人数十年来首次下跌 分析：与注册规定收紧有关
+
+*2027-01-01 17:36｜8world*
+
+摘要：本地的房地产经纪人数十年来首次下跌。截至今年1月1日，本地的房地产经纪人数同比下跌约3.5%。
+
+合登集团的报告显示，注册房地产经纪人数自2017年跌至低点后开始逐年增加，并在2026年1月时达到3万6835的高位。
+
+分析认为，房地产经纪人数下跌是多重因素所致，包括刚生效的从业活跃度要求。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+本地的房地产经纪人数十年来首次下跌。截至今年1月1日，本地的房地产经纪人数同比下跌约3.5%。分析认为，这可能与房地产经纪的注册规定收紧有关。
+
+根据合登集团（Huttons Group）的报告，本地的注册房地产经纪人数自2017年跌至2万8397人的低点后开始逐年增加，并在2026年1月时达到3万6835人的高位。不过到了2027年1月1日时，注册房地产经纪人数滑落至3万5549人，同比下降3.5%。
+
+合登集团首席执行长叶润明（Mark Yip）认为，房地产经纪人数下滑是多重因素所致。
+
+"首先，为提升行业专业水平，房地产代理理事会于2023年5月宣布，持续专业发展（Continuing Professional Development）培训要求，2026年1月起，从6学分提高至16小时。其次是2027年1月1日生效的专业时效要求（Currency Requirement）。所有注册房地产经纪必须在三年内完成至少三宗交易或是得通过一项复习考试（Refresher Examination）才能更新注册。其三，一些注册房地产经纪选择退休，有些兼职的则选择将注意力放在主业。”
+
+与2023年宣布调整持续专业发展培训要求时相比，2027年1月的注册房地产经纪人数，实际上仍增加3.3%。合登的分析认为，这或许意味着，从业活跃度要求是导致注册房地产经纪人数下降的关键原因。
+
+虽然注册房地产经纪人数下降，但叶润明认为，这对行业而言是好事。
+
+叶润明指出，越来越多注册房地产经纪全职从事房地产业务，有助于提升行业的专业水平和生产力。
+
+至于未来走势，叶润明预计，房地产经纪行业或在2029年迎来下一波整合。届时，可能会有更多未能完成至少三宗交易的房地产经纪退出行业。
+
+另外截至2027年1月1日，本地有909家房地产经纪公司，比去年少了89家。
+
+拥有最多房地产经纪人数的公司是博纳产业（PropNex Realty），经纪人数为1万4226人。ERA产业和合登集团则以8093名和5331名经纪人数，分别排在第二和第三位。
+
+標籤：房地产经纪、房地产经纪公司、CEA、Council for Estate Agencies、房地产代理理事会
+
+
+---
 ### 云顶同路段九年两起致命意外 两辆翻覆旅巴车牌竟相同
 
 *2027-01-01 21:39｜8world*
@@ -632,7 +680,7 @@ MHC至今未发现相关资料在暗网或公开网站流传的证据。公司�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fweb_4.png%3Fitok%3D6u5pnydL&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/web_4.png?w=1200&ssl=1&quality=75"></div>
 
 一辆载有27人的旅游巴士从马来西亚云顶高原下山途中失控翻覆。（图：东方日报）
 
@@ -672,7 +720,7 @@ MHC至今未发现相关资料在暗网或公开网站流传的证据。公司�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fselangor_uniform_shop.jpg%3Fitok%3DTCvDgmlx&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/selangor_uniform_shop.jpg?w=1200&ssl=1&quality=75"></div>
 
 华族店主20年前让一名马来族父亲赊账购买校服，如今只象征性收取1令吉还清旧债。（图：Threads/brokendam__my）
 
@@ -714,7 +762,7 @@ MHC至今未发现相关资料在暗网或公开网站流传的证据。公司�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fniise_reponse_to_mdac.jpg%3Fitok%3D85G44fRH&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/niise_reponse_to_mdac.jpg?w=1200&ssl=1&quality=75"></div>
 
 马国当局宣布，系统过渡期间，旅客仍可通过原有网站和旧版应用程序提交数码入境卡。（图：facebook/NIISe）
 
@@ -752,7 +800,7 @@ MHC至今未发现相关资料在暗网或公开网站流传的证据。公司�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fweb_1.png%3Fitok%3D_oD0HWp8&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/web_1.png?w=1200&ssl=1&quality=75"></div>
 
 一辆载有27人的旅游巴士在马来西亚云顶高原下山途中失控翻覆。（图：中国报）
 
@@ -788,7 +836,7 @@ MHC至今未发现相关资料在暗网或公开网站流传的证据。公司�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Ftranstar_cross_border_bus_2.jpg%3Fitok%3Dx3l-1DwK&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/transtar_cross_border_bus_2.jpg?w=1200&ssl=1&quality=75"></div>
 
 TS3跨境巴士服务今天（1日）启用，每天提供六趟往返蔡厝港和新山的班次。（图：facebook/Transtar Travel）
 
@@ -820,7 +868,7 @@ TS3跨境巴士服务今天（1日）启用，每天提供六趟往返蔡厝港�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fweb.png%3Fitok%3DHt70EHqT&q=75"></div><p align="center"><em>新柔地铁。（图：马新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/web.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁。（图：马新社）</em></p>
 
 新柔地铁（ RTS Link ）预计于 2027 年 2 月投入运作，随着新马跨境交通即将迎来新选择，部分跨境德士业者担心乘客流失，但巴士业者认为，铁路与巴士服务可满足不同乘客需求，未必会形成直接竞争。
 
@@ -906,7 +954,7 @@ TS3跨境巴士服务今天（1日）启用，每天提供六趟往返蔡厝港�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_151737_0.png%3Fitok%3DBxXJ2C0B&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/screenshot_2027-01-01_151737_0.png?w=1200&ssl=1&quality=75"></div>
 
 慕斯达法耶谷是资深政治人物，长期担任巫统元老俱乐部秘书。（图：阳光日报）
 
@@ -940,7 +988,7 @@ TS3跨境巴士服务今天（1日）启用，每天提供六趟往返蔡厝港�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fimg_6745.jpg%3Fitok%3DErxXf8IN&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/img_6745.jpg?w=1200&ssl=1&quality=75"></div>
 
 新山中央车站巴士上车地点。（图：陈筠惠）
 
@@ -964,7 +1012,7 @@ TS3跨境巴士服务今天（1日）启用，每天提供六趟往返蔡厝港�
 
 他表示，自己找了约五分钟，仍未找到要搭的巴士。不过，他相信乘客习惯新安排后，情况会有所改善。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fimg_6747.jpg%3Fitok%3D47AmNF77&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/img_6747.jpg?w=1200&ssl=1&quality=75"></div>
 
 新山中央车站的巴士上车地点正式迁至仁贵二路。（图：陈筠惠）
 
@@ -998,7 +1046,7 @@ TS3跨境巴士服务今天（1日）启用，每天提供六趟往返蔡厝港�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fthai.jpg%3Fitok%3DY9pF7amz&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/thai.jpg?w=1200&ssl=1&quality=75"></div>
 
 泰国旅游警察在曼谷素万那普国际机场巡视，加强新年期间的安保措施。（图: The Thaiger）
 
@@ -1076,7 +1124,7 @@ TS3跨境巴士服务今天（1日）启用，每天提供六趟往返蔡厝港�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F05%2Fapple.png%3Fitok%3Do_17ragg&q=75"></div><p align="center"><em>美国科技公司苹果。（图：路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/05/apple.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国科技公司苹果。（图：路透社）</em></p>
 
 苹果手机操作系统（iOS）近期被发现存在两个安全漏洞，全球多达3亿5000万部苹果手机可能面临安全风险。用户即使没有点击链接或下载文件，手机也可能遭入侵。
 
@@ -1232,7 +1280,7 @@ iVerify估计，全球约三分之一的苹果手机尚未更新至最新的iOS 
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_122410.png%3Fitok%3DEwzozEnu&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/screenshot_2027-01-01_122410.png?w=1200&ssl=1&quality=75"></div>
 
 爆炸发生在巴黎以北约70公里的蒙塔泰尔镇。（图：X）
 
@@ -1260,7 +1308,7 @@ iVerify估计，全球约三分之一的苹果手机尚未更新至最新的iOS 
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_120343.png%3Fitok%3D0z0vxaJg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/screenshot_2027-01-01_120343.png?w=1200&ssl=1&quality=75"></div>
 
 意大利时尚品牌古驰（Gucci）。（图：路透社）
 
@@ -1272,7 +1320,7 @@ iVerify估计，全球约三分之一的苹果手机尚未更新至最新的iOS 
 
 开云集团不愿评论这些商品的价值。路透社按每件平均零售价500美元估算，总值约7850万美元（约1亿新元）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_120125.png%3Fitok%3DO8NfZ7na&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/screenshot_2027-01-01_120125.png?w=1200&ssl=1&quality=75"></div>
 
 意大利罗马市中心，一名女子手持古驰的购物袋。（图：彭博社/ARLY MCADOREY）
 
@@ -1330,7 +1378,7 @@ iVerify估计，全球约三分之一的苹果手机尚未更新至最新的iOS 
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fcambodia.jpg%3Fitok%3Dksr8S16k&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/cambodia.jpg?w=1200&ssl=1&quality=75"></div>
 
 一名25岁朝鲜籍男子涉嫌在柬埔寨从事网络诈骗及洗钱活动，遭法院下令羁押。（图：高棉时报）
 
@@ -1407,64 +1455,6 @@ iVerify估计，全球约三分之一的苹果手机尚未更新至最新的iOS 
 玫瑰花车游行自1890年代开始举行以来，从未改期，但在第二次世界大战和冠病疫情期间，曾取消四次。
 
 標籤：厄尔尼诺现象、El Niño、下雨、洪水、美国
-
-
----
-### 日本另类动物咖啡馆受欢迎 卫生及动物福利引关注
-
-*2027-01-01 09:55｜8world*
-
-摘要：日本另类动物咖啡馆激增引发卫生、虐待和走私疑虑，环境省将于3月前收集数据，再考虑监管。
-
-2023年研究估计日本约有140家动物咖啡馆，饲养近4000只、逾400个物种，含数十种受威胁物种。
-
-研究发现部分场所饲养条件差、验出可传染大肠杆菌；专家建议审查动物来源并制定适合饲养物种清单。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_095121.png%3Fitok%3D1S7bwV1v&q=75"></div>
-
-日本东京开设的花栗鼠咖啡馆。（图：法新社/Rie Kikuchi）
-
-从猫头鹰到水豚，日本的另类动物（exotic animals）咖啡馆多年来广受欢迎，吸引当地和外国游客前来抚摸和喂食动物。但近年咖啡馆数量激增，卫生、虐待甚至走私的疑虑随之而来，促使政府展开调查。
-
-法新社报道，日本政府目前不清楚这类咖啡馆的数量、饲养的物种和饲养方式。日本环境省计划在今年3月前收集相关数据，再考虑是否制定规定或采取进一步行动。
-
-环境省官员Takuya Ishikawa说，这些馆场所饲养的动物，多数不属于猫和狗等常见宠物，有必要确保它们得到妥善照顾。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_095153.png%3Fitok%3DE94e-pnu&q=75"></div>
-
-花栗鼠咖啡馆；客人只能让花栗鼠站在张开手掌上观赏，不能抚摸。（图：法新社/Rie Kikuchi）
-
-一项2023年发表的研究显示，日本有约140家动物咖啡馆，共养有近4000只动物，来自逾400个物种，大多是鸟类和爬行动物，包括雪鸮（snowy owl）和饼干龟（pancake tortoise）等数十种受威胁物种，并形容日本的野生动物贸易监管不善。
-
-另一项2025年的研究则分析了部分咖啡馆所饲养的水獭DNA样本，结果显示，它们可能是从泰国野外非法捕获。
-
-研究人员也发现，部分咖啡馆把动物关在狭小的笼中，猫头鹰被锁链拴在栖木上，夜行动物则暴露在强光下。部分场所也验出可传染的大肠杆菌。
-
-香港大学保育生物学家蒂莫西·卡尔顿·邦布雷克（Timothy Carlton Bonebrake）说，即使动物来源合法，咖啡馆也可能刺激人们对另类宠物（exotic pets）的需求，增加野生动物走私的风险。他认为，部分咖啡馆可能通过非法或可疑的途径取得动物，政府应一并检视动物来源。
-
-世界自然基金会日本分会的Yoko Asakawa说，日本应从根本上重新思考如何展示动物和让人们与动物互动，但目前相关讨论不足。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_095026.png%3Fitok%3DKkOairb9&q=75"></div>
-
-花栗鼠咖啡馆；店长在打扫，确保店内保持清洁。（图：法新社/Rie Kikuchi）
-
-当地不少业者对官方和媒体的审视并不欢迎，数家业者拒绝了法新社的置评要求。不过，仍有业者希望借这项调查，证明合乎道德的动物咖啡馆是可行的。
-
-2020年在东京开设花栗鼠（chipmunk）咖啡馆的Takahiro Sakai说，他的店严格执行卫生规定，确保店内自然阳光充沛，客人进门前须先消毒鞋底，并只能让花栗鼠站在张开手掌上观赏，不能抚摸。
-
-他也指出，经营不善的店正因顾客不再光顾而陆续关门。
-
-不过，提供与另类动物近距离互动的咖啡馆依然受欢迎。
-
-一名25岁的德国游客说，“跟水豚互动很酷”，所以她在日本的首要行程是到原宿的网红水豚咖啡馆。
-
-保育生物学家邦布雷克建议，日本应订立明确的规则，包括列出适合咖啡馆饲养的绿色物种名单（green list）。他说，让人们接触动物可以很有价值，目前的问题是场馆监管不足。
-
-標籤：日本、动物咖啡馆、Japan、animals cafe
 
 
 ---
