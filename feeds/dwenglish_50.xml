@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2027-01-01T12:00:00+00:00</updated>
+  <updated>2027-01-01T12:49:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-rdf</id>
+    <title>Family killed as Israeli strikes on Gaza continue</title>
+    <updated>2027-01-01T12:49:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Israeli strikes killed at least 14 people in Gaza, including seven from one family and a 4-year-old, health officials have said. A protest for Gaza took place in Istanbul with tens of thousands in attendance.
+</p>]]></content>
+    <link href="https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Israeli strikes killed at least 14 people in Gaza, including seven from one family and a 4-year-old, health officials have said. A protest for Gaza took place in Istanbul with tens of thousands in attendance.</summary>
+    <category term="News"/>
+    <published>2027-01-01T12:49:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/can-japan-break-china-s-grip-on-rare-earths/a-80330758?maca=en-rss-en-all-1573-rdf</id>
     <title>Can Japan break China's grip on rare earths?</title>
@@ -548,16 +559,5 @@
     <summary>Christians in Berlin celebrate the birth of Jesus at Christmas in three dozen languages. One church has to find time for 37 Christmas baptisms and a concert.</summary>
     <category term="Germany"/>
     <published>2026-12-22T18:17:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/football-in-magdeburg-fan-protests-afd-cuts-and-a-bundesliga-dream/a-80269994?maca=en-rss-en-all-1573-rdf</id>
-    <title>Football in Magdeburg: Fan protests, AfD cuts and a Bundesliga dream</title>
-    <updated>2026-12-22T09:55:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Once victorious in Europe, 1. FC Magdeburg are dreaming of a first-ever Bundesliga promotion. Off the pitch, fans are protesting AfD austerity cuts, which threaten the club's fan project and local social work.
-</p>]]></content>
-    <link href="https://www.dw.com/en/football-in-magdeburg-fan-protests-afd-cuts-and-a-bundesliga-dream/a-80269994?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Once victorious in Europe, 1. FC Magdeburg are dreaming of a first-ever Bundesliga promotion. Off the pitch, fans are protesting AfD austerity cuts, which threaten the club's fan project and local social work.</summary>
-    <category term="Sports"/>
-    <published>2026-12-22T09:55:00+00:00</published>
   </entry>
 </feed>

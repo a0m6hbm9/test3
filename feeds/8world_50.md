@@ -1,3 +1,33 @@
+### 外交部：广西涉传销活动被扣留 19名新加坡人获释
+
+*2027-01-01 21:03｜8world*
+
+摘要：涉嫌传销及相关罪行在广西被扣留的52名新加坡人中，19人已获释。
+
+中国当局完成对这19人的调查后释放他们；他们履行相关法律及监管要求后可离开中国。
+
+新加坡外交部将继续为其余被扣留者及家属提供领事援助。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/05/istock-915806412.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+
+因涉嫌从事传销活动及相关罪行，自去年7月在中国广西被扣留的52名新加坡人当中，已有19人获释。
+
+我国外交部发言人今天（1日）答复媒体询问时说，外交部接获中国当局通知，指19名新加坡人已获释。
+
+中国当局是在按照相关法律程序，完成对这19人的调查后，将他们释放。 他们可在履行相关法律及监管要求后，获准离开中国。
+
+我国外交部表示，将继续为其余仍被扣留的新加坡人及其家属提供领事援助和支持。
+
+52新加坡人在广西涉传销被捕，相信是国人在海外单次执法行动中被捕人数最多的一次。
+
+標籤：广西、广西南宁、金字塔骗局、Guangxi、南宁、pyramid scheme
+
+
+---
 ### 中国将反制美汽车禁令 批美方做法“性质极其恶劣”
 
 *2027-01-01 20:13｜8world*
@@ -506,7 +536,7 @@ Mindlistic已在去年12月30日向个人资料保护委员会（PDPC）及警�
 
 今年的羊年生肖纪念币系列以俗称“小桂林”的武吉巴督市镇公园为设计背景，共推出10款纪念币和四款特别组合套装， 其中以面值5元的花形纯银彩色纪念币最为畅销。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fgfx_sg_mint_2.jpeg%3Fitok%3DcyjA9IpS&q=75"></div><p align="center"><em>新加坡造币厂的新春展销会。</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/gfx_sg_mint_2.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>新加坡造币厂的新春展销会。</em></p>
 
 《8视界新闻网》记者走访新加坡造币厂的新春展销会，发现不少顾客多年来都有收藏生肖纪念币的习惯。
 
@@ -540,7 +570,7 @@ Mindlistic已在去年12月30日向个人资料保护委员会（PDPC）及警�
 
 她预计，随着假期结束和农历新年临近，本月前来购买生肖纪念币的顾客将逐渐增加。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fgfx_sg_mint.jpeg%3Fitok%3DXtuXu_qZ&q=75"></div><p align="center"><em>Minty的机器人购物助手。</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/gfx_sg_mint.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Minty的机器人购物助手。</em></p>
 
 为了协助顾客选购纪念币，今年的新春展销会也引入名为Minty的机器人购物助手。
 
@@ -691,58 +721,6 @@ Mindlistic已在去年12月30日向个人资料保护委员会（PDPC）及警�
 伊丽莎白诺维娜医院（Mount Elizabeth Novena）、安微尼亚山医院（Mount Alvernia Hospital）和竹脚妇幼医院分别在凌晨12点31分、12点54分和2点迎来元旦宝宝；康盛医疗中心也在凌晨4点27分迎来第二名男婴。
 
 標籤：元旦宝宝、new year baby
-
-
----
-### 储蓄银行迎150周年推800万元回馈 佘林发：人民的银行
-
-*2027-01-01 16:20｜8world*
-
-摘要：储蓄银行今天（1日）迎来150岁生日，昨天刚卸任星展集团主席的佘林发形容储蓄银行是“人民的银行”，并分享家族三代人与银行的渊源。
-
-储蓄银行推出总值约800万元的优惠、福利和赠品，符合条件的元旦宝宝可获赠纪念金条。
-
-周年优惠涵盖餐饮、购物、交通和旅游，包括万态七个园区半价门票，以及最高150元的新航机票折扣。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_162829.png%3Fitok%3DYvFrBvhy&q=75"></div>
-
-储蓄银行迎来150周年，并在Facebook上载的视频中分享银行昔日的照片。（图：Facebook/POSB）
-
-陪伴几代新加坡人成长的储蓄银行（POSB）今天（1日）迎来150周年。昨天刚卸任星展集团主席的佘林发形容，储蓄银行是“人民的银行”，在新加坡家家户户心中都占有一席之地。
-
-在储蓄银行今天上载到Facebook的视频中，佘林发忆述小时候收集储蓄邮票的经历，也谈起自己的子女和孙辈与这家银行的渊源。
-
-储蓄银行于1877年成立，第一年仅有211名储户。银行在1998年同星展银行合并，如今拥有超过400万名客户。
-
-配合成立150周年，星展集团星期三（12月30日）发文告宣布，储蓄银行将一连150天举办庆祝和回馈活动，推出总值约800万元的优惠、福利和赠品。
-
-1月1日出生的宝宝，只要父母为他们开设储蓄银行儿童培育户头（Child Development Account，简称CDA），就可获赠纪念金条。
-
-储蓄银行也同本地品牌Beyond The Vines联名推出限量版饺子包。即日起至5月31日，为孩子开设儿童培育户头的家长可免费获得饺子包，每月限首800个符合条件的新开户头。
-
-今年首五个月，使用储蓄银行“智能伙伴”（POSB Smart Buddy）服务的学生，每月完成三笔符合条件的交易后，可获得与储蓄金额等额的奖励，每月最多三元，五个月合计最多15元。
-
-目前，这项服务涵盖全岛335所学校，涉及超过40万名学生。
-
-储蓄银行持卡人今年全年可享有万态野生动物世界旗下七个园区的半价门票优惠。
-
-即日起至5月31日，每逢星期五和星期六，顾客可用1.50元购买面包物语的指定面包，或在土司工坊购买咖啡或茶。
-
-持卡人购物和出行也有优惠，包括每逢星期五在Lazada、Shopee和TikTok Shop消费满100元，可获15元折扣。通过康福德高Zig应用程序召车，则可享有1.50元的车资折扣。
-
-旅游方面，通过Klook预订新山旅游项目，或通过Trip.com预订新山酒店，可享有15%的折扣，折扣上限为30元。Agoda也从本月15日起推出同样的酒店优惠。从当天起，购买从新加坡出发的新航机票，可享有最高150元的折扣。
-
-此外，未满18岁的DBS PayLah!用户，在指定商家使用PayLah!进行符合条件的消费，可获1.50元的即时现金回扣。
-
-银行将从3月起推出第二轮优惠，包括以1.50元购买指定日常必需品，更多详情将在稍后公布。所有优惠须符合相关条款和条件。
-
-储蓄银行也将在2月2日于富丽敦酒店举行纪念晚宴。酒店所在地原为邮政总局，也是储蓄银行的发源地。
-
-標籤：储蓄银行、星展集团、元旦宝宝、金条、POSB
 
 
 ---
@@ -1172,7 +1150,7 @@ TS3跨境巴士服务今天（1日）启用，每天提供六趟往返蔡厝港�
 
 当时正值冷战时期，这项宣言反映成员国希望减少外部势力对区域事务的干预，并通过合作维护东南亚的和平与稳定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fasean20-milestone-2.png%3Fitok%3DzOxLS-l2&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/asean20-milestone-2.png?w=800&ssl=1&quality=75"></div>
 
 亚细安成立后，各成员国开始进一步建立合作机制。1976年，五个创始成员国在印尼峇厘岛举行首届亚细安峰会，并签署《东南亚友好合作条约》（Treaty of Amity and Cooperation in Southeast Asia）。
 

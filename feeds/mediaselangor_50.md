@@ -2064,7 +2064,7 @@ NINE应用程式可通过谷歌Play Store、华为AppGallery及Apple App Store�
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/9a382160cf62cbf11f2309e8902b88d0.png?w=800&ssl=1&quality=65"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/c35bbff52fb50f2b0946d2b1d8dd1c16.png?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/c35bbff52fb50f2b0946d2b1d8dd1c16.png?w=800&ssl=1&quality=65"></div>
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/495738d47a71929dfe645099d24c5a84.png?w=800&ssl=1&quality=75"></div>
 

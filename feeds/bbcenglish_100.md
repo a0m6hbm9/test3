@@ -6,14 +6,6 @@ Regulator Ofgem's new price cap has now taken effect, pushing up the cost of dom
 
 
 ---
-### Storm Eric brings snow and ice warnings for parts of UK
-
-*2027-01-01 12:47*
-
-New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.
-
-
----
 ### In pictures: World rings in new year with spectacular celebrations
 
 *2027-01-01 11:47*
@@ -54,6 +46,14 @@ Survivors and bereaved families gather in Crans-Montana, a year after a blaze wh
 
 
 ---
+### News of Kashmir avalanche did not reach outside world for days, locals tell
+
+*2027-01-01 13:10*
+
+Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.
+
+
+---
 ### Poker player, pilot and part-time wrestler among new Traitors contestants
 
 *2027-01-01 02:07*
@@ -83,14 +83,6 @@ Another man is in hospital in a serious condition, while a woman suffered injuri
 *2027-01-01 11:19*
 
 The US star has also shared the tracklists on what will be her first studio albums since 2023.
-
-
----
-### Trump raises US auto tariffs on Canada in trade war escalation
-
-*2027-01-01 04:10*
-
-Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.
 
 
 ---
@@ -150,14 +142,6 @@ Firms must warn customers when an renewal payment is due, giving them time to de
 
 
 ---
-### More than 40 dead and dozens missing in Kashmir avalanche that buried village
-
-*2027-01-01 11:53*
-
-The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.
-
-
----
 ### Stop young people being 'left behind', archbishop says in new year speech
 
 *2027-01-01 12:40*
@@ -166,11 +150,11 @@ Archbishop of Canterbury Dame Sarah Mullally used her new year message to highli
 
 
 ---
-### 'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes
+### Trump raises US auto tariffs on Canada in trade war escalation
 
-*2027-01-01 06:13*
+*2027-01-01 04:10*
 
-President Trump accuses Iran of "misbehaving" after Tehran said it was "locked and loaded" to confront any new aggression.
+Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.
 
 
 ---
@@ -179,6 +163,14 @@ President Trump accuses Iran of "misbehaving" after Tehran said it was "locked a
 *2027-01-01 09:40*
 
 Guitarist Pete Townshend said the rock band had signed a deal to release an album in the spring.
+
+
+---
+### 'Christmas ruined' after woman's car locked in car park
+
+*2027-01-01 07:26*
+
+A woman was unable to visit her mother on Christmas Day after her car was trapped in a car park.
 
 
 ---
@@ -270,11 +262,11 @@ Liam Patterson-White can handle the prospect of making his Test debut in England
 
 
 ---
-### The men's footballers who could be on the move in January
+### We discussed following legends - Maresca on Moyes chat
 
-*2026-12-31 19:07*
+*2027-01-01 12:50*
 
-BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.
+Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is "very difficult to do better" than predecessor Pep Guardiola.
 
 
 ---

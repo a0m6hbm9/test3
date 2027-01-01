@@ -1,3 +1,13 @@
+### Family killed as Israeli strikes on Gaza continue
+
+*2027-01-01 12:49*
+
+Israeli strikes killed at least 14 people in Gaza, including seven from one family and a 4-year-old, health officials have said. A protest for Gaza took place in Istanbul with tens of thousands in attendance.
+
+標籤：News
+
+
+---
 ### Can Japan break China's grip on rare earths?
 
 *2027-01-01 12:00*
@@ -485,13 +495,3 @@ Spain's centuries old Christmas lottery has handed out nearly €2.9 billion in 
 Christians in Berlin celebrate the birth of Jesus at Christmas in three dozen languages. One church has to find time for 37 Christmas baptisms and a concert.
 
 標籤：Germany
-
-
----
-### Football in Magdeburg: Fan protests, AfD cuts and a Bundesliga dream
-
-*2026-12-22 09:55*
-
-Once victorious in Europe, 1. FC Magdeburg are dreaming of a first-ever Bundesliga promotion. Off the pitch, fans are protesting AfD austerity cuts, which threaten the club's fan project and local social work.
-
-標籤：Sports

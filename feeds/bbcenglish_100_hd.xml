@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2027-01-01T12:47:33+00:00</updated>
+  <updated>2027-01-01T13:10:09+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -19,16 +19,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo"/>
     <summary>Regulator Ofgem's new price cap has now taken effect, pushing up the cost of domestic energy by 26% for those on variable tariffs in England, Scotland and Wales.</summary>
     <published>2027-01-01T10:43:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo</id>
-    <title>Storm Eric brings snow and ice warnings for parts of UK</title>
-    <updated>2027-01-01T12:47:33+00:00</updated>
-    <content type="html"><![CDATA[<p>New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo"/>
-    <summary>New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.</summary>
-    <published>2027-01-01T12:47:33+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/crgjj845g0ewo</id>
@@ -81,6 +71,16 @@
     <published>2027-01-01T12:16:53+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmx22q790zl6o</id>
+    <title>News of Kashmir avalanche did not reach outside world for days, locals tell</title>
+    <updated>2027-01-01T13:10:09+00:00</updated>
+    <content type="html"><![CDATA[<p>Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmx22q790zl6o"/>
+    <summary>Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.</summary>
+    <published>2027-01-01T13:10:09+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo</id>
     <title>Poker player, pilot and part-time wrestler among new Traitors contestants</title>
     <updated>2027-01-01T02:07:11+00:00</updated>
@@ -119,16 +119,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c86229g1n7deo"/>
     <summary>The US star has also shared the tracklists on what will be her first studio albums since 2023.</summary>
     <published>2027-01-01T11:19:42+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cxr556j571y1o</id>
-    <title>Trump raises US auto tariffs on Canada in trade war escalation</title>
-    <updated>2027-01-01T04:10:27+00:00</updated>
-    <content type="html"><![CDATA[<p>Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cxr556j571y1o"/>
-    <summary>Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.</summary>
-    <published>2027-01-01T04:10:27+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq23jm3lde5vo</id>
@@ -201,16 +191,6 @@
     <published>2027-01-01T08:59:50+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw0778394981o</id>
-    <title>More than 40 dead and dozens missing in Kashmir avalanche that buried village</title>
-    <updated>2027-01-01T11:53:42+00:00</updated>
-    <content type="html"><![CDATA[<p>The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw0778394981o"/>
-    <summary>The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.</summary>
-    <published>2027-01-01T11:53:42+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo</id>
     <title>Stop young people being 'left behind', archbishop says in new year speech</title>
     <updated>2027-01-01T12:40:49+00:00</updated>
@@ -221,14 +201,14 @@
     <published>2027-01-01T12:40:49+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o</id>
-    <title>'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes</title>
-    <updated>2027-01-01T06:13:43+00:00</updated>
-    <content type="html"><![CDATA[<p>President Trump accuses Iran of "misbehaving" after Tehran said it was "locked and loaded" to confront any new aggression.
+    <id>https://www.bbc.co.uk/news/articles/cxr556j571y1o</id>
+    <title>Trump raises US auto tariffs on Canada in trade war escalation</title>
+    <updated>2027-01-01T04:10:27+00:00</updated>
+    <content type="html"><![CDATA[<p>Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o"/>
-    <summary>President Trump accuses Iran of "misbehaving" after Tehran said it was "locked and loaded" to confront any new aggression.</summary>
-    <published>2027-01-01T06:13:43+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cxr556j571y1o"/>
+    <summary>Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.</summary>
+    <published>2027-01-01T04:10:27+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmqll2v049xvo</id>
@@ -239,6 +219,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cmqll2v049xvo"/>
     <summary>Guitarist Pete Townshend said the rock band had signed a deal to release an album in the spring.</summary>
     <published>2027-01-01T09:40:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c9144xpyk8rjo</id>
+    <title>'Christmas ruined' after woman's car locked in car park</title>
+    <updated>2027-01-01T07:26:56+00:00</updated>
+    <content type="html"><![CDATA[<p>A woman was unable to visit her mother on Christmas Day after her car was trapped in a car park.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c9144xpyk8rjo"/>
+    <summary>A woman was unable to visit her mother on Christmas Day after her car was trapped in a car park.</summary>
+    <published>2027-01-01T07:26:56+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/c6j99epwepd4o</id>
@@ -351,14 +341,14 @@
     <published>2027-01-01T12:36:19+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cmrllk63201no</id>
-    <title>The men's footballers who could be on the move in January</title>
-    <updated>2026-12-31T19:07:30+00:00</updated>
-    <content type="html"><![CDATA[<p>BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.
+    <id>https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o</id>
+    <title>We discussed following legends - Maresca on Moyes chat</title>
+    <updated>2027-01-01T12:50:54+00:00</updated>
+    <content type="html"><![CDATA[<p>Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is "very difficult to do better" than predecessor Pep Guardiola.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cmrllk63201no"/>
-    <summary>BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.</summary>
-    <published>2026-12-31T19:07:30+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o"/>
+    <summary>Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is "very difficult to do better" than predecessor Pep Guardiola.</summary>
+    <published>2027-01-01T12:50:54+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/rugby-union/articles/cmdeen25j8wno</id>

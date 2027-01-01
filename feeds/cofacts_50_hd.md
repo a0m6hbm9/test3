@@ -1,3 +1,11 @@
+### http://www.ntdgamers.com/article.php?id=181396;112&ps=1&fbclid=IwVERTSAWkf_9leHR…
+
+*2027-01-01 13:27｜Cofacts 真的假的（社群查核資料）*
+
+http://www.ntdgamers.com/article.php?id=181396;112&ps=1&fbclid=IwVERTSAWkf_9leHRuA2FlbQIxMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHxw2nn6xxo1KQmmVzGKwo2_jM_rM5i3pO8TmVC3OI98vBYgrK9QCDoPOkj-8_aem_og
+
+
+---
 ### https://tw.news.yahoo.com/%E6%AF%8F%E5%A4%A91%E6%9D%AF%E6%81%90%E5%82%B7%E7%9C%B…
 
 *2027-01-01 11:36｜Cofacts 真的假的（社群查核資料）*
@@ -1401,31 +1409,3 @@ Apple IDEGoogle+
 號,完善帳號綁定資
 
 料。
-
-
----
-### LINE官方部落格公告指
-
-*2026-12-31 06:46｜Cofacts 真的假的（社群查核資料）*
-
-出,如果LINE帳號「只連
-
-結Facebook,且尚未設定
-
-電話號碼」,務必在台灣時
-
-間2026年12月31日23時
-
-59分前完成電話號碼設
-
-定。超過期限後,帳號將
-
-被系統刪除,不僅無法再
-
-透過Facebook登入,帳號
-
-內的貼圖、代幣、購買只
-
-目及重要聊天紀錄,也都
-
-將無法恢復與使用。

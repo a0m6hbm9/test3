@@ -142,7 +142,7 @@ MCMC表示，这项年龄验证措施也是落实儿童保护守则（CPC）的�
 
 *2027-01-01 10:19｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-9.25.50-PM-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-9.25.50-PM-1.jpeg?w=800&ssl=1&quality=75"></div>
 
 （布城1日讯）首相拿督斯里安华指出，国家元首苏丹依布拉欣多次提醒昌明政府，必须加强国家治理，坚守诚信与问责原则。
 
@@ -216,37 +216,11 @@ Abang Johari turut mendoakan agar seluruh rakyat dikurniakan kesihatan yang baik
 
 
 ---
-### Langit ibu negara bermandikan cahaya sambut ketibaan 2027
-
-*2026-12-31 16:25｜Vivie Emirza*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FIMG_2287.JPG.jpeg&q=75"></div>
-
-KUALA LUMPUR, 1 Jan: Laungan sorakan dan percikan bunga api mewarnai suasana sambutan ambang Tahun Baharu 2027 di ibu negara, ketika ribuan pengunjung berhimpun bagi meraikan detik peralihan tahun tepat jam 12 tengah malam.
-
-Keterujaan pengunjung jelas terpancar apabila mereka bersama-sama menyertai kiraan detik sebelum ruang udara dihiasi pertunjukan bunga api berwarna-warni, sekali gus menandakan bermulanya tahun 2027.
-
-Sambutan turut diserikan dengan persembahan cahaya dan formasi dron yang menarik perhatian orang ramai, selain persembahan artis tempatan termasuk Aina Abdul, Ernie Zakri, Belle Sisoski, Reshmonu, Bel Yu Tian, Marsha Milan dan Shiha Zikir.
-
-Persembahan turut dimeriahkan dengan kemunculan DJ Jakeman dan Skeletor, DJ Fuzz serta DJ Perry Kuan yang menghiburkan pengunjung sepanjang sambutan berlangsung.
-
-Turut mencuri perhatian, kehadiran Perdana Menteri, Datuk Seri Anwar Ibrahim yang menyertai ribuan pengunjung meraikan ketibaan Tahun Baharu 2027.
-
-Kehadiran beliau turut disertai Menteri Pelancongan, Seni dan Budaya, Datuk Seri Tiong King Sing; Menteri Pertanian dan Keterjaminan Makanan, Datuk Seri Mohamad Sabu; serta Menteri Belia dan Sukan, Hannah Yeoh.
-
-Mengangkat tema “Semangat Malaysia”, sambutan itu membawa mesej kebersamaan dan perpaduan, dengan kehadiran masyarakat daripada pelbagai kaum dan peringkat usia menyerlahkan kepelbagaian rakyat negara ini.
-
-Pelbagai pengisian turut disediakan sepanjang penganjuran sambutan itu, termasuk aktiviti kebudayaan dan pameran seni bagi mengetengahkan kekayaan budaya serta kreativiti tempatan.
-
-Sambutan di ibu negara bukan sahaja meraikan permulaan tahun baharu, malah menjadi ruang menghimpunkan masyarakat dalam suasana harmoni dan memperkukuh semangat perpaduan.- TVS
-
-
----
 ### Tiada lesen dan cukai jalan, penunggang motosikal bahayakan isteri, bayi
 
 *2026-12-31 23:27｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20270101-PERAI-TVS-MOTOSIKAL-BAHAYA.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/PIXX-20270101-PERAI-TVS-MOTOSIKAL-BAHAYA.jpg?w=800&ssl=1&quality=75"></div>
 
 PERAI, 1 Jan: Hasrat pasangan suami isteri muda membawa bayi mereka meraikan ambang Tahun Baharu terbantut apabila motosikal dinaiki mereka disita Jabatan Pengangkutan Jalan (JPJ) dalam operasi di Plaza Tol Jambatan Pulau Pinang dekat sini malam tadi.
 
@@ -267,6 +241,32 @@ Sementara itu, Zulkifly berkata, dalam operasi itu, pihaknya telah melakukan pem
 “Sebanyak 524 buah motosikal diambil tindakan, dengan kesalahan paling tinggi ialah tiada lesen memandu iaitu 140 kes, tidak mempamerkan lesen percubaan (56), tiada cukai jalan (34) dan tiada perlindungan insurans (32).
 
 “Selain itu, 387 notis dikeluarkan, manakala empat penunggang ditahan Agensi Antidadah Kebangsaan (AADK) kerana disyaki positif dadah,” katanya. – TVS
+
+
+---
+### Langit ibu negara bermandikan cahaya sambut ketibaan 2027
+
+*2026-12-31 16:25｜Vivie Emirza*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/IMG_2287.JPG.jpeg?w=800&ssl=1&quality=75"></div>
+
+KUALA LUMPUR, 1 Jan: Laungan sorakan dan percikan bunga api mewarnai suasana sambutan ambang Tahun Baharu 2027 di ibu negara, ketika ribuan pengunjung berhimpun bagi meraikan detik peralihan tahun tepat jam 12 tengah malam.
+
+Keterujaan pengunjung jelas terpancar apabila mereka bersama-sama menyertai kiraan detik sebelum ruang udara dihiasi pertunjukan bunga api berwarna-warni, sekali gus menandakan bermulanya tahun 2027.
+
+Sambutan turut diserikan dengan persembahan cahaya dan formasi dron yang menarik perhatian orang ramai, selain persembahan artis tempatan termasuk Aina Abdul, Ernie Zakri, Belle Sisoski, Reshmonu, Bel Yu Tian, Marsha Milan dan Shiha Zikir.
+
+Persembahan turut dimeriahkan dengan kemunculan DJ Jakeman dan Skeletor, DJ Fuzz serta DJ Perry Kuan yang menghiburkan pengunjung sepanjang sambutan berlangsung.
+
+Turut mencuri perhatian, kehadiran Perdana Menteri, Datuk Seri Anwar Ibrahim yang menyertai ribuan pengunjung meraikan ketibaan Tahun Baharu 2027.
+
+Kehadiran beliau turut disertai Menteri Pelancongan, Seni dan Budaya, Datuk Seri Tiong King Sing; Menteri Pertanian dan Keterjaminan Makanan, Datuk Seri Mohamad Sabu; serta Menteri Belia dan Sukan, Hannah Yeoh.
+
+Mengangkat tema “Semangat Malaysia”, sambutan itu membawa mesej kebersamaan dan perpaduan, dengan kehadiran masyarakat daripada pelbagai kaum dan peringkat usia menyerlahkan kepelbagaian rakyat negara ini.
+
+Pelbagai pengisian turut disediakan sepanjang penganjuran sambutan itu, termasuk aktiviti kebudayaan dan pameran seni bagi mengetengahkan kekayaan budaya serta kreativiti tempatan.
+
+Sambutan di ibu negara bukan sahaja meraikan permulaan tahun baharu, malah menjadi ruang menghimpunkan masyarakat dalam suasana harmoni dan memperkukuh semangat perpaduan.- TVS
 
 
 ---

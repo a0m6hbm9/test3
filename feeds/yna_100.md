@@ -702,11 +702,11 @@ BTS于4月在京畿道高阳市举行“阿里郎”首站演唱会，之后在�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122704710001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：首尔一家大型超市 韩联社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010108570088100_P2.jpg&q=75"></div><p align="center"><em>朝鲜放烟花迎新年</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2027/01/01/PYH2027010108570088100_P2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>朝鲜放烟花迎新年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010106050088100_P2.jpg&q=75"></div><p align="center"><em>釜山无人机秀迎新年</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2027/01/01/PYH2027010106050088100_P2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>釜山无人机秀迎新年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010105970088100_P2.jpg&q=75"></div><p align="center"><em>李在明参拜显忠院</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2027/01/01/PYH2027010105970088100_P2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>李在明参拜显忠院</em></p>
 
 
 ---

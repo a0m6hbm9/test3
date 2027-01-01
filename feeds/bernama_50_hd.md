@@ -90,6 +90,8 @@ Little Caliphs于2003年投入营运，目前在全马拥有537家分行，并�
 
 在509个注册特许人中，315个或61.89%为本地特许人，其中32个品牌已成功打入国际市场，并在海外设有营业场所。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdcad056cb7b18393e40c5c0826adf6bc695b3338bd691-medium&q=75"></div>
+
 標籤：32本地品牌海外设营业据点·内贸部助特许经营走向国际、news malaysia
 
 
@@ -128,6 +130,8 @@ Little Caliphs于2003年投入营运，目前在全马拥有537家分行，并�
 
 “我们已锁定这81辆罗里，我也已下令出动全国陆交局所有执法队伍，以采取适当的执法行动。”
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdcad056cb7b18393e40c5c0826adf6bc695b3338bd691-medium&q=75"></div>
+
 標籤：陆交局：网红名人车主在列·豪车跨区更新路税将罚款5倍、news malaysia
 
 
@@ -157,6 +161,8 @@ Little Caliphs于2003年投入营运，目前在全马拥有537家分行，并�
 现场也有多名本地艺人表演助兴，包括歌手演员艾娜阿都、歌手演员兼主持人喜哈、创作歌手兼音乐制作人史黛西阿南、印裔男唱作人桑特什、马来乐坛小天后尔妮扎卡里及DJ Fuzz。
 
 午夜12时整，烟花在独立广场上空绽放，伴随着大马旅游年官方主题曲《Surreal Experiences》，现场欢呼声此起彼落，迎接2027年。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdcad056cb7b18393e40c5c0826adf6bc695b3338bd691-medium&q=75"></div>
 
 標籤：安华与数十万民众迎接2027 · 马来西亚旅游年同步揭幕、news malaysia
 
@@ -196,6 +202,8 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 “这些校服由通过国家资讯传播中心（NADI）倡议接受培训的裁缝师制作，再通过采购方式购买。”
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdcad056cb7b18393e40c5c0826adf6bc695b3338bd691-medium&q=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F97919d9af7e26f865b3f88da1d4c553b5ed60c4c5fc14-medium&q=75"></div>
 
 標籤：AI发展加剧网络诈骗威胁 · 张念群：跨部门加强打击、news malaysia
@@ -226,7 +234,9 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 教育部财务组秘书雅耶阿都干尼周二说，A组州属的学校须从1月10日起向家长发放开学援金，B组州属的学校则从1月11日起发放，发放期限直至2月28日。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F97919d9af7e26f865b3f88da1d4c553b5ed60c4c5fc14-medium&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdcad056cb7b18393e40c5c0826adf6bc695b3338bd691-medium&q=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/97919d9af7e26f865b3f88da1d4c553b5ed60c4c5fc14-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：开学倒数两天：首相提醒家长检查书包健康卫生、news malaysia
 
@@ -261,6 +271,8 @@ AI发展加剧网络诈骗威胁 · 张念群：
 他说，该警区仅协助警方在多个不同地点展开逮捕行动，包括昨天早上9时至晚上7时30分，在联邦土地发展局乌玛斯垦殖区（Felda Umas）展开的行动。
 
 较早前，有3名人士，包括2名皇家空军人员，因涉及同一宗案件而被延扣。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdcad056cb7b18393e40c5c0826adf6bc695b3338bd691-medium&q=75"></div>
 
 標籤：空军基地运毒案：再有2军官涉嫌收贿延扣5天、news malaysia
 
@@ -312,6 +324,8 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 他补充，连续两年举办大马旅游年，让我国有机会进一步向国际社会展示丰富的文化遗产、独特的美食及多元化的旅游产品。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdcad056cb7b18393e40c5c0826adf6bc695b3338bd691-medium&q=75"></div>
+
 標籤：大马拟推动教育与医疗旅游·增强业界韧性应对全球变局、news malaysia
 
 
@@ -356,6 +370,8 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 他认为此事严重，因为这危及乘客和其他道路使用者的安全。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdcad056cb7b18393e40c5c0826adf6bc695b3338bd691-medium&q=75"></div>
+
 標籤：陆交局取缔非法赛车逾两个月·全国查获172宗吉隆坡占46宗、news malaysia
 
 
@@ -383,6 +399,8 @@ AI发展加剧网络诈骗威胁 · 张念群：
 “迈入本届政府任期的最后一年，我和昌明团队决心竭尽所能履行委托，为下一代留下一个更加公平、繁荣及具尊严的马来西亚。我们将继续高瞻远瞩，稳打稳扎。
 
 “祝大家2027年新年快乐。若真主应允，我们将继续为马来西亚及全体人民努力工作。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdcad056cb7b18393e40c5c0826adf6bc695b3338bd691-medium&q=75"></div>
 
 標籤：明年聚焦改善民生增收入 · 安华：致力完成体制改革、news malaysia
 
@@ -418,6 +436,8 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 “因此，各位同胞和大马之子，奋起吧！团结一致、巩固共识、齐心协力。我们只有一个祖国，那就是马来西亚。”
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdcad056cb7b18393e40c5c0826adf6bc695b3338bd691-medium&q=75"></div>
+
 標籤：大马迎来独立70周年 · 安华吁各族团结一心、news malaysia
 
 
@@ -443,6 +463,8 @@ AI发展加剧网络诈骗威胁 · 张念群：
 它指出，该计划提供1822个安全基础设施，包括1280支道路防护柱、259盏灯、185个闭路电视、53个安全告示牌、25面安全反光镜，以及4支智能警报柱。
 
 它也提到，于1月2日在吉隆坡柏威年广场前举行的“I LITE U 2.0”活动，也将展现加强照明及推动城市创新的努力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdcad056cb7b18393e40c5c0826adf6bc695b3338bd691-medium&q=75"></div>
 
 標籤：房地部拨款6600万加强道路照明、news malaysia
 
@@ -482,6 +504,8 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 她指出，这笔拨款涵盖推行学校活动、落实基础设施项目、为食堂及课室添置桌椅，以及安装智能白板。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdcad056cb7b18393e40c5c0826adf6bc695b3338bd691-medium&q=75"></div>
+
 標籤：社媒多层年龄验证明日生效·张念群：家长支持至关重要、news malaysia
 
 
@@ -515,6 +539,8 @@ AI发展加剧网络诈骗威胁 · 张念群：
 玛尼瓦南也是在这起事故中，同样被列为失踪者的珂玛蒂雷蒂南的兄长。他说，其他仍在等待挚亲下落的家属，也应继续获得同等的关注与协助。
 
 “MASFIH认为，这项进展是为受影响家属带来明确消息的重要一步。只要仍有家属在等待，MASFIH就会继续努力寻求真相、捍卫家属权益，并协助将他们挚爱的人带回家。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdcad056cb7b18393e40c5c0826adf6bc695b3338bd691-medium&q=75"></div>
 
 標籤：尼泊尔山洪： 2失踪大马人身份经DNA比对确认、news malaysia
 
@@ -572,6 +598,8 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 “我们理解此次服务中断为客户带来的不便与担忧，并向客户致歉。保障客户资金及资料安全，始终是银行的首要任务。”
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdcad056cb7b18393e40c5c0826adf6bc695b3338bd691-medium&q=75"></div>
+
 標籤：马银行新加坡网络安全事故·138客户22.7万新元被转走、news malaysia
 
 
@@ -603,6 +631,8 @@ AI发展加剧网络诈骗威胁 · 张念群：
 另一方面，国行吁请用户一旦发现可疑交易，立即启动各自银行提供的“一键冻结”（Kill Switch）功能，以阻止交易。
 
 若怀疑受骗，公众也受促立即通过官方客服热线联系各自的银行，并拨打997热线联系国家诈骗应对中心（NSRC）。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdcad056cb7b18393e40c5c0826adf6bc695b3338bd691-medium&q=75"></div>
 
 標籤：国行促加强防范网络威胁·勿让AI代理操控银行户头、news malaysia
 
@@ -662,6 +692,8 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 截至9月30日，公积金局的投资资产达1兆5500亿令吉，其中38%投资于海外，而海外投资贡献136亿8000万令吉，占第3季投资收入的53%。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdcad056cb7b18393e40c5c0826adf6bc695b3338bd691-medium&q=75"></div>
+
 標籤：满18岁自动登记公积金·每年增约50万年轻会员、news malaysia
 
 
@@ -701,6 +733,8 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 “保诚希望鼓励年轻人及早建立理财基础，让他们更有信心地管理当下的财务，同时为自己和所爱的人逐步实现理想的未来。”
 
 本次嘉年华由保诚保险与砂拉越马来西亚大学（UNIMAS）联办，并获得瀚亚投资、国民信托基金公司（ASNB）、艾芬银行、砂拉越进步阵线（AZAM），及砂拉越经济发展机构（SEDC）的支持。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdcad056cb7b18393e40c5c0826adf6bc695b3338bd691-medium&q=75"></div>
 
 標籤：携手UNIMAS办青年理财嘉年华 · 保诚：助年轻人提升理财能力、news malaysia
 
@@ -742,6 +776,8 @@ NAPIC也强调利用有关数据对比特定地区现有房产库存、新供应
 
 “完善数据整合的目的是让发展商能够根据实际市场需求作出更明智的决定，而非主要依赖假设或个别市场评估。”
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdcad056cb7b18393e40c5c0826adf6bc695b3338bd691-medium&q=75"></div>
+
 標籤：未售房产库存非等同供应过剩·成熟区仍吸引发展商开发住宅、news malaysia
 
 
@@ -773,6 +809,8 @@ NAPIC也强调利用有关数据对比特定地区现有房产库存、新供应
 “与此同时，国行将继续采取适当措施，加强国家金融体系的安全与韧性。”
 
 国行也劝请民众通过其官方渠道、政府机构、金融机构或支付服务供应商获取最新及可靠资讯，并时刻提防任何诈骗企图。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdcad056cb7b18393e40c5c0826adf6bc695b3338bd691-medium&q=75"></div>
 
 標籤：国行：银行体系稳健存款安全·民众可通过多种渠道办理交易、news malaysia
 
@@ -870,6 +908,8 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 “凭借25年的特百惠业务经验，以及连续13年创下大马最高销售额的纪录，我有信心，这项新商业模式将为各方创造更多机会。”
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdcad056cb7b18393e40c5c0826adf6bc695b3338bd691-medium&q=75"></div>
+
 標籤：特百惠委任唯一经销商续留大马市场、news malaysia
 
 
@@ -913,6 +953,8 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 谈及税务申报义务的执法工作，刘镇东指出，将罚款额定在2万至10万令吉，旨在加强税务合规和透明度。
 
 他说，有关法案的修正本质上属于行政与执法层面的调整，并非推介新税或提高税率。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdcad056cb7b18393e40c5c0826adf6bc695b3338bd691-medium&q=75"></div>
 
 標籤：逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚、news malaysia
 
@@ -958,6 +1000,8 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 政府也将加强债务管理，以及对负债和财政风险的监督，以提升国家财政韧性。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdcad056cb7b18393e40c5c0826adf6bc695b3338bd691-medium&q=75"></div>
+
 標籤：石油收入占比降至15% · 财政逐步摆脱油价牵动、news malaysia
 
 
@@ -987,6 +1031,8 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 同时，视频也展现我国与邻国的友好关系，包括黑木山至沙道的新道路通车仪式、第27届马汶年度领袖磋商会、第13届马新领导人非正式峰会，以及我国在国际层面致力于维护和平及人道精神的坚定立场，包括与缅甸总统敏昂莱展开的外交举措。
 
 安华说，马来西亚作为一个拥有主权、独立、坚持原则及具尊严的国家，将不断充满信心地阔步前行，并持续扮演积极角色，为世界塑造一个更公正和更具人道精神的未来。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdcad056cb7b18393e40c5c0826adf6bc695b3338bd691-medium&q=75"></div>
 
 標籤：安华回顾2026年外交成果 · 大马在国际舞台发挥作用、news malaysia
 
@@ -1027,6 +1073,8 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 本案主控官为沙巴州检控主任娜兹雅、副检察司沙里尔艾扎及莫哈末沙里尔，所有被告皆无律师代表。
 
 较早前，所有被告在抵达法庭范围及庭讯期间，均受到警方的严密控制。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdcad056cb7b18393e40c5c0826adf6bc695b3338bd691-medium&q=75"></div>
 
 標籤：7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓、news malaysia
 
@@ -1075,6 +1123,8 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 调查也显示，警方人员可能涉及泄露执法行动计划、协助毒品运送，以及在监狱内进行毒品分销活动。
 
 苏尤迪说，涉案警员已被安置在特别拘留所等待纪律程序；两个集团的嫌犯则根据印尼毒品法令，面对包括死刑或终身监禁在内的刑罚，另外也可能被控洗黑钱罪名。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdcad056cb7b18393e40c5c0826adf6bc695b3338bd691-medium&q=75"></div>
 
 標籤：印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒、news malaysia
 
@@ -1142,6 +1192,8 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 这是拉赫蒙第3次访马，他于2003年来马展开工作访问，并于2014年进行国事访问。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdcad056cb7b18393e40c5c0826adf6bc695b3338bd691-medium&q=75"></div>
+
 標籤：拉赫蒙结束访问离马、news malaysia
 
 
@@ -1167,6 +1219,8 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 看看 2027 年的斯洛文尼亚有哪些精彩在等着您
 
 SOURCE: Slovenian Tourist Board
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdcad056cb7b18393e40c5c0826adf6bc695b3338bd691-medium&q=75"></div>
 
 標籤：盘点斯洛文尼亚 2026 年重大新闻、news malaysia
 
@@ -1230,6 +1284,8 @@ Holafly B2B 直销销售负责人 Davide Ilardi 表示：“员工因公出国�
 
 本公告所附照片可通过以下链接获取： http://www.globenewswire.com/NewsRoom/AttachmentNg/d354770a-73be-4e46-9f41-59f9e4390a38
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdcad056cb7b18393e40c5c0826adf6bc695b3338bd691-medium&q=75"></div>
+
 標籤：news malaysia
 
 
@@ -1278,6 +1334,8 @@ SOURCE: Pacific Union Seychelles Limited
 
 DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdcad056cb7b18393e40c5c0826adf6bc695b3338bd691-medium&q=75"></div>
+
 標籤：波哥大居民携手为 Ciudad Bolívar 的 200 名儿童带去圣诞欢乐、news malaysia
 
 
@@ -1293,6 +1351,8 @@ YYForce (NASDAQ：YFOR) 完成高管团队组建
 新加坡, Dec 30 (Bernama) -- YYForce Inc. (NASDAQ：YFOR，以下简称“YYForce”或“公司”）是一家业务遍及亚洲和中东地区、AI 赋能的一线劳动力、机器人及设施解决方案提供商，今日宣布在 2027 财年到来之前完成核心高管领导团队组建。随着 Robin Leow 博士、Andrew Davison 与 Ren Diao 博士近期履新，分别出任首席运营官、首席战略官与首席架构官，YYForce 的关键领导岗位均已到位，以执行 2027 年增长计划，并推动公司迈向 2030 年长期愿景。
 
 过去一年，YYForce 系统性地加强了运营、战略、技术、财务和人力资本等领域的管理人才储备，以支持公司从区域领先企业向跨国企业 (MNC) 转型。新组建的高管团队汇聚了企业规模化发展、战略扩张、物理 AI 和云原生架构等领域的专业人才：
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdcad056cb7b18393e40c5c0826adf6bc695b3338bd691-medium&q=75"></div>
 
 標籤：YYForce (NASDAQ：YFOR) 完成高管团队组建、为 2027 年全球扩张蓄势、news malaysia
 
@@ -1328,6 +1388,8 @@ HKC 是一家显示技术公司，专注于显示器及其他显示产品的研�
 
 SOURCE: HKC Corporation Limited
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdcad056cb7b18393e40c5c0826adf6bc695b3338bd691-medium&q=75"></div>
+
 標籤：HKC、news malaysia
 
 
@@ -1361,6 +1423,8 @@ PU Prime 成立于 2015 年，是全球领先的金融科技公司，也是值�
 SOURCE: Pacific Union Seychelles Limited
 
 DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdcad056cb7b18393e40c5c0826adf6bc695b3338bd691-medium&q=75"></div>
 
 標籤：PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”、树立移动交易新标杆、news malaysia
 
@@ -1399,6 +1463,8 @@ YYForce Inc. (NASDAQ: YFOR) 是一家 AI 赋能的劳动力解决方案与综合
 此公告随附的照片可在以下网址查看： https://www.globenewswire.com/NewsRoom/AttachmentNg/b24cf63e-c7e2-45c5-8a42-897775291e33
 
 SOURCE: YYForce Inc.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdcad056cb7b18393e40c5c0826adf6bc695b3338bd691-medium&q=75"></div>
 
 標籤：全面加速集团 AI 转型、news malaysia
 
@@ -1453,5 +1519,7 @@ Parabilis Medicines (Nasdaq: PBLS) 是一家临床阶段生物制药公司，致
 投资者联系人 Kristen Kelleher investors@parabilismed.com
 
 SOURCE: Parabilis Medicines, Inc.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdcad056cb7b18393e40c5c0826adf6bc695b3338bd691-medium&q=75"></div>
 
 標籤：news malaysia

@@ -1,3 +1,11 @@
+### http://www.ntdgamers.com/article.php?id=181396;112&ps=1&fbclid=IwVERTSAWkf_9leHR…
+
+*2027-01-01 13:27｜Cofacts 真的假的（社群查核資料）*
+
+http://www.ntdgamers.com/article.php?id=181396;112&ps=1&fbclid=IwVERTSAWkf_9leHRuA2FlbQIxMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHxw2nn6xxo1KQmmVzGKwo2_jM_rM5i3pO8TmVC3OI98vBYgrK9QCDoPOkj-8_aem_og
+
+
+---
 ### https://tw.news.yahoo.com/%E6%AF%8F%E5%A4%A91%E6%9D%AF%E6%81%90%E5%82%B7%E7%9C%B…
 
 *2027-01-01 11:36｜Cofacts 真的假的（社群查核資料）*

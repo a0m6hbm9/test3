@@ -1,3 +1,13 @@
+### Family killed as Israeli strikes on Gaza continue
+
+*2027-01-01 12:49*
+
+Israeli strikes killed at least 14 people in Gaza, including seven from one family and a 4-year-old, health officials have said. A protest for Gaza took place in Istanbul with tens of thousands in attendance.
+
+標籤：News
+
+
+---
 ### Can Japan break China's grip on rare earths?
 
 *2027-01-01 12:00*
@@ -785,16 +795,6 @@ Since its inception, the Indian Premier League (IPL) has been the preferred dest
 Germany's car industry risks being left behind in the shift to electric mobility, despite record EV registrations. The challenge is to secure a place in the automotive value chain — but where?
 
 標籤：Business
-
-
----
-### Cocaine consumption on the rise in Europe, US, Australia
-
-*2026-12-16 07:08*
-
-Never before has so much cocaine been produced, consumed and seized worldwide. Europe's major cities face rising trafficking and drug abuse on the streets. Policymakers are struggling to find solutions.
-
-標籤：World
 
 
 ---

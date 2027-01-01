@@ -1,3 +1,33 @@
+### 外交部：广西涉传销活动被扣留 19名新加坡人获释
+
+*2027-01-01 21:03｜8world*
+
+摘要：涉嫌传销及相关罪行在广西被扣留的52名新加坡人中，19人已获释。
+
+中国当局完成对这19人的调查后释放他们；他们履行相关法律及监管要求后可离开中国。
+
+新加坡外交部将继续为其余被扣留者及家属提供领事援助。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/05/istock-915806412.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+
+因涉嫌从事传销活动及相关罪行，自去年7月在中国广西被扣留的52名新加坡人当中，已有19人获释。
+
+我国外交部发言人今天（1日）答复媒体询问时说，外交部接获中国当局通知，指19名新加坡人已获释。
+
+中国当局是在按照相关法律程序，完成对这19人的调查后，将他们释放。 他们可在履行相关法律及监管要求后，获准离开中国。
+
+我国外交部表示，将继续为其余仍被扣留的新加坡人及其家属提供领事援助和支持。
+
+52新加坡人在广西涉传销被捕，相信是国人在海外单次执法行动中被捕人数最多的一次。
+
+標籤：广西、广西南宁、金字塔骗局、Guangxi、南宁、pyramid scheme
+
+
+---
 ### 中国将反制美汽车禁令 批美方做法“性质极其恶劣”
 
 *2027-01-01 20:13｜8world*
@@ -412,7 +442,7 @@ MHC至今未发现相关资料在暗网或公开网站流传的证据。公司�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F11%2Fwhatsapp_image_2026-08-11_at_08.59.02.jpeg%3Fitok%3Dk99a4Uiz&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/11/whatsapp_image_2026-08-11_at_08.59.02.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 本地的房地产经纪人数十年来首次下跌。截至今年1月1日，本地的房地产经纪人数同比下跌约3.5%。分析认为，这可能与房地产经纪的注册规定收紧有关。
 
@@ -498,7 +528,7 @@ Mindlistic已在去年12月30日向个人资料保护委员会（PDPC）及警�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Ffffffff.jpeg%3Fitok%3D9KvRNE5g&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/fffffff.jpeg?w=1200&ssl=1&quality=75"></div>
 
 新加坡造币厂今天（1日）正式发售羊年生肖纪念币。
 
@@ -506,7 +536,7 @@ Mindlistic已在去年12月30日向个人资料保护委员会（PDPC）及警�
 
 今年的羊年生肖纪念币系列以俗称“小桂林”的武吉巴督市镇公园为设计背景，共推出10款纪念币和四款特别组合套装， 其中以面值5元的花形纯银彩色纪念币最为畅销。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fgfx_sg_mint_2.jpeg%3Fitok%3DcyjA9IpS&q=75"></div><p align="center"><em>新加坡造币厂的新春展销会。</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/gfx_sg_mint_2.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新加坡造币厂的新春展销会。</em></p>
 
 《8视界新闻网》记者走访新加坡造币厂的新春展销会，发现不少顾客多年来都有收藏生肖纪念币的习惯。
 
@@ -520,7 +550,7 @@ Mindlistic已在去年12月30日向个人资料保护委员会（PDPC）及警�
 
 一名顾客说：“每年都会买，如果那个生肖刚好家里成员有同个生肖，就会买来送给他们。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fgfx_sg_mint1.jpeg%3Fitok%3D9mIo1BZT&q=75"></div><p align="center"><em>面值200元，重5金衡安士的纪念币。</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/gfx_sg_mint1.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>面值200元，重5金衡安士的纪念币。</em></p>
 
 受贵金属价格波动和整体生产成本变化影响，今年部分生肖纪念币的售价有所上涨。
 
@@ -540,7 +570,7 @@ Mindlistic已在去年12月30日向个人资料保护委员会（PDPC）及警�
 
 她预计，随着假期结束和农历新年临近，本月前来购买生肖纪念币的顾客将逐渐增加。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fgfx_sg_mint.jpeg%3Fitok%3DXtuXu_qZ&q=75"></div><p align="center"><em>Minty的机器人购物助手。</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/gfx_sg_mint.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Minty的机器人购物助手。</em></p>
 
 为了协助顾客选购纪念币，今年的新春展销会也引入名为Minty的机器人购物助手。
 
@@ -694,58 +724,6 @@ Mindlistic已在去年12月30日向个人资料保护委员会（PDPC）及警�
 
 
 ---
-### 储蓄银行迎150周年推800万元回馈 佘林发：人民的银行
-
-*2027-01-01 16:20｜8world*
-
-摘要：储蓄银行今天（1日）迎来150岁生日，昨天刚卸任星展集团主席的佘林发形容储蓄银行是“人民的银行”，并分享家族三代人与银行的渊源。
-
-储蓄银行推出总值约800万元的优惠、福利和赠品，符合条件的元旦宝宝可获赠纪念金条。
-
-周年优惠涵盖餐饮、购物、交通和旅游，包括万态七个园区半价门票，以及最高150元的新航机票折扣。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_162829.png%3Fitok%3DYvFrBvhy&q=75"></div>
-
-储蓄银行迎来150周年，并在Facebook上载的视频中分享银行昔日的照片。（图：Facebook/POSB）
-
-陪伴几代新加坡人成长的储蓄银行（POSB）今天（1日）迎来150周年。昨天刚卸任星展集团主席的佘林发形容，储蓄银行是“人民的银行”，在新加坡家家户户心中都占有一席之地。
-
-在储蓄银行今天上载到Facebook的视频中，佘林发忆述小时候收集储蓄邮票的经历，也谈起自己的子女和孙辈与这家银行的渊源。
-
-储蓄银行于1877年成立，第一年仅有211名储户。银行在1998年同星展银行合并，如今拥有超过400万名客户。
-
-配合成立150周年，星展集团星期三（12月30日）发文告宣布，储蓄银行将一连150天举办庆祝和回馈活动，推出总值约800万元的优惠、福利和赠品。
-
-1月1日出生的宝宝，只要父母为他们开设储蓄银行儿童培育户头（Child Development Account，简称CDA），就可获赠纪念金条。
-
-储蓄银行也同本地品牌Beyond The Vines联名推出限量版饺子包。即日起至5月31日，为孩子开设儿童培育户头的家长可免费获得饺子包，每月限首800个符合条件的新开户头。
-
-今年首五个月，使用储蓄银行“智能伙伴”（POSB Smart Buddy）服务的学生，每月完成三笔符合条件的交易后，可获得与储蓄金额等额的奖励，每月最多三元，五个月合计最多15元。
-
-目前，这项服务涵盖全岛335所学校，涉及超过40万名学生。
-
-储蓄银行持卡人今年全年可享有万态野生动物世界旗下七个园区的半价门票优惠。
-
-即日起至5月31日，每逢星期五和星期六，顾客可用1.50元购买面包物语的指定面包，或在土司工坊购买咖啡或茶。
-
-持卡人购物和出行也有优惠，包括每逢星期五在Lazada、Shopee和TikTok Shop消费满100元，可获15元折扣。通过康福德高Zig应用程序召车，则可享有1.50元的车资折扣。
-
-旅游方面，通过Klook预订新山旅游项目，或通过Trip.com预订新山酒店，可享有15%的折扣，折扣上限为30元。Agoda也从本月15日起推出同样的酒店优惠。从当天起，购买从新加坡出发的新航机票，可享有最高150元的折扣。
-
-此外，未满18岁的DBS PayLah!用户，在指定商家使用PayLah!进行符合条件的消费，可获1.50元的即时现金回扣。
-
-银行将从3月起推出第二轮优惠，包括以1.50元购买指定日常必需品，更多详情将在稍后公布。所有优惠须符合相关条款和条件。
-
-储蓄银行也将在2月2日于富丽敦酒店举行纪念晚宴。酒店所在地原为邮政总局，也是储蓄银行的发源地。
-
-標籤：储蓄银行、星展集团、元旦宝宝、金条、POSB
-
-
----
 ### 马国数码入境卡申报遇阻 旅客仍可通过其他渠道申报
 
 *2027-01-01 17:53｜8world*
@@ -798,7 +776,7 @@ Mindlistic已在去年12月30日向个人资料保护委员会（PDPC）及警�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fweb_1.png%3Fitok%3D_oD0HWp8&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/web_1.png?w=1200&ssl=1&quality=75"></div>
 
 一辆载有27人的旅游巴士在马来西亚云顶高原下山途中失控翻覆。（图：中国报）
 
@@ -1454,7 +1432,7 @@ iVerify估计，全球约三分之一的苹果手机尚未更新至最新的iOS 
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_122410.png%3Fitok%3DEwzozEnu&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/screenshot_2027-01-01_122410.png?w=1200&ssl=1&quality=75"></div>
 
 爆炸发生在巴黎以北约70公里的蒙塔泰尔镇。（图：X）
 
@@ -2636,6 +2614,38 @@ Nicholas在青少年赛事中也屡获佳绩。2024年，他首次在世界乒�
 
 
 ---
+### 包勋评求婚成功 易佳憓点头嫁
+
+*2027-01-01 21:13｜吴淑慧*
+
+摘要：36岁包勋评今天（2027年1月1日）在IG分享求婚视频，宣布向27岁易佳憓求婚成功，两人正式订婚。
+
+视频显示，包勋评在湖畔、富士山景前精心安排求婚，单膝下跪递上戒指，易佳憓惊喜点头，两人随后拥抱亲吻。
+
+贴文公开后，圈中好友和粉丝纷纷留言祝贺；婚礼日期及更多安排，目前双方仍未透露。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_shane-pow-and-valnice-yek-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+滨海湾跨年倒数2027 4场烟花秀点亮夜空
+
+1月韩剧：吸血女王VS禁欲系神父！Suzy美得要命，李浚赫帅到救命
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
+
+36岁本地艺人包勋评今天（2027年1月1日）在IG晒出向27岁易佳憓求婚成功的视频，正式宣布两人订婚！视频里记录了求婚的甜蜜瞬间，包勋评在文案中写着：“To many more adventures together 💍”，简单一句话，藏不住喜悦。
+
+从视频可以看到，包勋评用心安排了求婚场面，两人背对镜头站在一处宁静的湖畔，远方背景是云雾缭绕的富士山。包勋评随后转身牵起易佳憓的手并单膝下跪，打开戒指盒求婚。易佳憓在镜头前又惊又喜，最后点头答应，两人拥抱并亲吻庆祝。贴文一出，不少圈中好友和粉丝纷纷留言恭喜，祝福这对新人接下来一起展开更多人生冒险。
+
+至于婚礼日期和细节，两人目前还没有进一步透露，大家就先送上祝福，等他们慢慢分享吧。
+
+標籤：包勋评、Shane Pow、易佳憓、Valnice Yek
+
+
+---
 ### 滨海湾跨年倒数2027 4场烟花秀点亮夜空
 
 *2027-01-01 08:31｜吴淑慧*
@@ -2652,45 +2662,49 @@ Nicholas在青少年赛事中也屡获佳绩。2024年，他首次在世界乒�
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_shane-pow-and-valnice-yek-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>包勋评求婚成功 易佳憓点头嫁</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_marina-bay-countdown-2027-_2.jpg%3Fitok%3Dq9eZ5eaz&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_marina-bay-countdown-2027-_3.jpg%3Fitok%3D7fV8qQ5B&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_2.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_marina-bay-countdown-2027-_4.jpg%3Fitok%3Dw3BKDIoY&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_3.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_marina-bay-countdown-2027-_5.jpg%3Fitok%3DFqP5ow0t&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_4.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_marina-bay-countdown-2027-_7.jpg%3Fitok%3DGKw4N-vK&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_5.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_marina-bay-countdown-2027-_6.jpg%3Fitok%3Dsx_t-LsK&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_7.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_marina-bay-countdown-2027-_8.jpg%3Fitok%3DO11eEeDv&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_6.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_marina-bay-countdown-2027-_9.jpg%3Fitok%3DVsQ_un-A&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_8.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_marina-bay-countdown-2027-_11.jpg%3Fitok%3DwSuF3cIO&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_9.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_marina-bay-countdown-2027-_12.jpg%3Fitok%3DGkfKMlyC&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_11.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_marina-bay-countdown-2027-_10.jpg%3Fitok%3DbbdTvJE2&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_12.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_marina-bay-countdown-2027-_13.jpg%3Fitok%3DndBAgH1K&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_10.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_marina-bay-countdown-2027-_14.jpg%3Fitok%3DwBtX37jQ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_13.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_marina-bay-countdown-2027-_15.jpg%3Fitok%3DTVS4g7Ae&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_14.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_15.jpg?w=1200&ssl=1&quality=75"></div>
 
 2027年元旦凌晨，滨海湾夜空被一场绚丽的烟花秀点亮。市区重建局（URA）主办的 “滨海湾新加坡跨年倒数2027” （Marina Bay Singapore Countdown 2027） 圆满举行，配合今年主题“Resonance”，烟花秀分4章展开，从10.30pm开始分段上演，一直延续到2027年，配乐由新加坡DJ MYRNE操刀。今年的烟花还从海湾内的弧形浮台发射辅助烟火，为水岸增添层层光影与色彩。
 
 从主办方发布的照片可以看到，滨海湾金沙、艺术科学博物馆和富丽敦酒店一带的夜空被红、金、蓝、粉等色彩照亮，烟花在水面映出倒影，整个海湾挤满跨年人潮。今年主办方也首次推出环境声直播，让新加坡和世界各地的观众同步感受烟花与现场气氛。滨海湾周边还设置新的“Story Beacons”，展示公众，包括海外人士提交的2027年愿望。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_marina-bay-countdown-2027-pacx-2.jpg%3Fitok%3DhEeRED8h&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-pacx-2.jpg?w=1200&ssl=1&quality=75"></div>
 
 （图：Urban Redevelopment Authority）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_marina-bay-countdown-2027-pacx-1.jpg%3Fitok%3DNuCFDZKT&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-pacx-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 跨年前几周，富丽敦酒店外墙从2026年12月26日至31日每晚亮起“点亮生命”灯光投影，展示十位残障艺术家的原创作品；Bayfront Event Space首次迎来PACX Nights，带来美食、音乐和粉丝文化；滨海艺术中心的Come Together免费演出也为跨年气氛加温。烟花、灯光、音乐和人潮，把2026年的最后一夜定格在滨海湾。
 
@@ -2714,87 +2728,61 @@ Nicholas在青少年赛事中也屡获佳绩。2024年，他首次在世界乒�
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_shane-pow-and-valnice-yek-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>包勋评求婚成功 易佳憓点头嫁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20270101_ent_jan-kdrama_main.png?w=1200&ssl=1&quality=75"></div>
+
 2027年韩剧开局就上演神鬼大对决！Suzy化身绝美吸血鬼，李浚赫变身禁欲系驱魔神父，金宣虎前脚被吸血鬼迷倒，后脚又撞鬼。还有跨世代特工bromance及更年期罗曼史，新年追剧清单已爆满。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20270101_ent_jan-kdrama_retired.jpg%3Fitok%3DODjyVfRJ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20270101_ent_jan-kdrama_retired.jpg?w=1200&ssl=1&quality=75"></div>
 
 播出日期：1月4日(tvN) 主演：车胜元、金度勋 HBO Max于1月4日上线，星期一及二更新
 
 才在《梦响年代》当完鬼才作曲家，车胜元转眼就变成了洗车场老板。他饰演昔日叱咤风云的国家情报院秘密特工，退休后过着平凡大叔的生活。金度勋则饰演能力超群却不讨上司欢心的王牌特工，惨遭降职被发配到退休要员管理组。两人联手追查潜伏长达25年的神秘内鬼。这对X世代与Z世代的特工bromance，光看两人相爱相杀就够有戏了。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20270101_ent_jan-kdrama_hometown.jpg%3Fitok%3DS-PuwJZC&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20270101_ent_jan-kdrama_hometown.jpg?w=1200&ssl=1&quality=75"></div>
 
 播出日期：1月 4日(TV朝鲜） 主演：金志勋、朴柱炫 Viu于1月4日上线，星期一及二更新
 
 演惯狠角色的金志勋，这回要下乡谈恋爱了。他饰演凡事向钱看的追债律师，因继承乡下一栋破旧建筑，阴差阳错当上传统市场的商家协会会长。昔日专帮人讨债，如今却要为街坊排忧解难，还跟朴柱炫饰演的肉贩斗嘴斗出感情。想念《海岸村恰恰恰》那股乡村人情味的剧迷，可以锁定这部。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20270101_ent_jan-kdrama_portrait.jpg%3Fitok%3DxMChKHgQ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20270101_ent_jan-kdrama_portrait.jpg?w=1200&ssl=1&quality=75"></div>
 
 播出日期：1月6日(Disney+) 主演：Suzy秀智、金宣虎 Disney+于1月6日上线，星期三更新
 
 当年看“Start-Up”意难平的剧迷，终于等到Suzy与金宣虎二搭了。该剧改编自同名人气网漫，故事设定在1935年的京城。金宣虎饰演穷画家，受托为一名年逾70岁的神秘女子绘制肖像，没想到对方竟拥有不老容颜。Suzy这次以俐落短发亮相，露出獠牙的吸血鬼扮相更是美得摄魂。老戏骨许峻豪则化身吸血鬼猎人。当年没能修成正果的CP，这回谈起禁忌之恋反而更让人期待。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20270101_ent_jan-kdrama_touch.jpeg%3Fitok%3D_g5Pl_fc&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20270101_ent_jan-kdrama_touch.jpeg?w=1200&ssl=1&quality=75"></div>
 
 播出日期：1月7日(Channel A) 主演：安宰贤、徐河正
 
 近年忙着上综艺的安宰贤，时隔4年回归韩剧，挑战一段越靠近越危险的奇幻罗曼史。他饰演建筑公司的王牌员工，相信缘分却不相信命运，偏偏遇上徐河正饰演的命定冤家。两人因纠缠了500年的孽缘而不能轻易有身体接触。别的CP忙着撒糖，这对CP却连牵个手都可能出事。就看两人如何逆天改命，把孽缘变良缘。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20270101_ent_jan-kdrama_excitatio.jpg%3Fitok%3DCeWrtcVG&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20270101_ent_jan-kdrama_excitatio.jpg?w=1200&ssl=1&quality=75"></div>
 
 播出日期：1月15日(SBS) 主演：李浚赫、吴礼珠、尹世雅
 
 《我的完美秘书》里的暖男欧巴李浚赫，这回化身禁欲系神父帅到犯规！剧中一群学生为了提高成绩服用神秘觉醒剂，没想到成绩还没起飞，竟先解锁了听见亡灵声音的恐怖能力。眼看校园沦为恶灵的游乐场，李浚赫饰演的驱魔神父奉命到校调查，不惜赌上自己的灵魂拯救学生。该剧将韩国畸形的升学文化融入驱魔题材，把升学地狱拍成了真正的地狱。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20270101_ent_jan-kdrama_ghost.jpg%3Fitok%3Dbds7EXPB&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20270101_ent_jan-kdrama_ghost.jpg?w=1200&ssl=1&quality=75"></div>
 
 播出日期：1月16日(tvN) 主演：金伦奭、金宣虎 Netflix于1月16日上线，星期六及日更新
 
 金宣虎1月有点忙，前脚遇上吸血鬼，后脚又撞鬼了。该剧改编自同名人气网络小说，青龙奖影帝金伦奭饰演当过6届国会议员的政坛大佬，离奇身亡后化为幽灵回到10年前。金宣虎饰演对政治一窍不通的菜鸟公务员，也是唯一能看见鬼议员的人。政治老狐狸就这样找上政治小白。有鬼当军师，这场政坛逆袭战恐怕比宫斗剧还精彩。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20270101_ent_jan-kdrama_gold.jpg%3Fitok%3DGZklqxE4&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20270101_ent_jan-kdrama_gold.jpg?w=1200&ssl=1&quality=75"></div>
 
 播出日期：1月23日(JTBC) 主演：金喜爱、鲁尚炫
 
 当年在《夫妻的世界》惨遭老公背叛，金喜爱这回谈起姐弟恋又可能遇上爱情骗子？该剧翻拍自同名英剧，金喜爱饰演气场全开的女强人，离婚后与鲁尚炫饰演的型男设计师坠入爱河。她的3名成年子女怀疑这个突然冒出来的年轻男人另有所图，暗中调查他的背景。究竟是看上她的人，还是看上她的钱？上次斗小三，这次防爱情骗子，金喜爱又拿到了地狱级恋爱剧本。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20270101_ent_jan-kdrama_romance.png%3Fitok%3D1TgbsKY2&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20270101_ent_jan-kdrama_romance.png?w=1200&ssl=1&quality=75"></div>
 
 播出日期：1月25日(ENA) 主演：郑敬淏、全余赟
 
 更年期也能迎来恋爱脑？郑敬淏饰演电视台的招牌主播，因提早进入更年期而频频情绪失控。全余赟则饰演为了冲收视率什么猛料都敢挖的节目编剧。这对职场冤家为了抢救收视率垫底的节目《主播出动24小时》被迫联手。没想到收视率还没回春，两人沉睡已久的恋爱细胞倒先苏醒了。谁说撒糖是年轻人的专利？熟男熟女谈起恋爱也能甜度超标。
 
 標籤：金喜爱、郑敬淏、Synaptic Romance、Gold Digger、金宣虎、My Ghostly Running Mate、李浚赫、Excitatio、安宰贤、Touch Me Not
-
-
----
-### 白西装、宽檐帽、遮面网纱 张凌赫摘下面纱那一刻，跨年名场面诞生！
-
-*2027-01-01 07:19｜vibes by 8world*
-
-2026年，张凌赫在不少人心里走了1年。2027年，他要转1年了！白西装、宽檐礼帽、遮面白色网纱……站在复古麦克风前，张凌赫开口唱《玻璃》。唱到一半，他抬手摘下面纱，露出正脸，那一刻，网络直接炸了。张凌赫昨天（2026年12月31日）登上湖南卫视跨年演唱会，他这身白马王子造型，加上摘面罩的瞬间，让这个舞台成了迎接新年的名场面，相关视频一度登上微博热搜。
-
-摘要：张凌赫于2026年12月31日登上湖南卫视跨年演唱会，身穿白色西装、头戴宽檐礼帽演唱《玻璃》，中途摘下面纱的设计成为热议焦点。
-
-凭借《云之羽》、《逐玉》等剧走红的张凌赫，这次舞台造型与现场表现带动相关视频登上微博热搜，成为跨年夜高关注片段。
-
-张凌赫过去曾坦言对唱歌“非常焦虑”，歌声也一度被调侃；此次演出发挥稳定，被不少观众视为唱功进步的惊喜表现。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-2026年，张凌赫在不少人心里走了1年。 2027年，他要转1年了！
-
-白西装、宽檐礼帽、遮面白色网纱……站在复古麦克风前，张凌赫开口唱《玻璃》。唱到一半，他抬手摘下面纱，露出正脸，那一刻，网络直接炸了。张凌赫昨天（2026年12月31日）登上湖南卫视跨年演唱会，他这身白马王子造型，加上摘面罩的瞬间，让这个舞台成了迎接新年的名场面，相关视频一度登上微博热搜。
-
-张凌赫凭借《云之羽》、《逐玉》等剧爆红，帅气形象加上高挑身材，成为不少观众心目中新一代男神。这回他穿着白色双排扣西装、搭配宽檐礼帽以及遮面白色网纱现身，站在复古麦克风前演唱《玻璃》，过程中突然摘下面纱露出正脸，帅气的瞬间让不少网友直呼“天神降临”。
-
-表演曝光后，立刻引起外界热议，还有其他网友看到后，纷纷大赞：“摘面罩都美成啥了，又被凌赫震撼了”、“是谁对着电视机发疯，是我，帅疯了”、“360度无死角的帅，歌也唱得好好听”、“又一跨年名场面诞生了，2025年是走秀”、“张凌赫一出场屏幕都清晰了，他帅得跟前后出场的都不是一个次元”。
-
-事实上，张凌赫的歌声曾被揶揄“水牛音”，他曾在 生日直播 时，坦言 对唱歌“非常焦虑” ，更自嘲希望大家听完“就当跨年助兴”。没想到这次他在现场稳定的表演，不仅让外界看见其进步的唱功，也成为跨年夜令人意外的惊喜。
-
-標籤：张凌赫、Zhang Linghe
 
 
 ---
@@ -2813,6 +2801,8 @@ Nicholas在青少年赛事中也屡获佳绩。2024年，他首次在世界乒�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_shane-pow-and-valnice-yek-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>包勋评求婚成功 易佳憓点头嫁</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_twices-tzuyu-1.jpg%3Fitok%3DCXfXCdbh&q=75"></div>
 
@@ -2845,6 +2835,8 @@ Nicholas在青少年赛事中也屡获佳绩。2024年，他首次在世界乒�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_shane-pow-and-valnice-yek-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>包勋评求婚成功 易佳憓点头嫁</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -2894,6 +2886,8 @@ Nicholas在青少年赛事中也屡获佳绩。2024年，他首次在世界乒�
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_shane-pow-and-valnice-yek-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>包勋评求婚成功 易佳憓点头嫁</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_anita-mui-tam-mei-kam-2.jpg%3Fitok%3DdL8EORKq&q=75"></div>
 
 （综合讯）2026年12月30日，梅艳芳逝世23周年。梅艳芳国际歌迷会会长苏笑贞及前经理人王敏慧联同数十歌迷到省善真堂拜祭，现场摆满鲜花和祭品，包括多束粉紫色和黄色玫瑰，祭桌上堆满港式奶茶、可乐、蛋挞、点心、水果、糕点，甚至还有歌迷亲手折叠的整袋纸扎金元宝。有人细心展示多张梅艳芳生前的经典舞台剧照，包括她最后演唱会中身穿白色婚纱登上长梯的经典背影；也有歌迷在卡片上写着：“留下只有思念，我们的梅艳芳”、“1230 永远怀念你，我们一直都在你身边”。但提到梅艳芳的骨灰，苏笑贞坦言至今仍感失落，透露警方调查暂无新进展。
@@ -2925,6 +2919,8 @@ Nicholas在青少年赛事中也屡获佳绩。2024年，他首次在世界乒�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_shane-pow-and-valnice-yek-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>包勋评求婚成功 易佳憓点头嫁</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_anhui-television-3.jpg%3Fitok%3DkMiOi5Un&q=75"></div><p align="center"><em>（图：互联网）</em></p>
 
@@ -2966,6 +2962,8 @@ JYP娱乐表示将以留真休养与康复为首要考量，并按医疗团队�
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_shane-pow-and-valnice-yek-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>包勋评求婚成功 易佳憓点头嫁</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_itzys-ryujin-1.jpg%3Fitok%3DMhGvlMc2&q=75"></div>
 
 （综合讯）2027年第一天，ITZY成员留真（Ryujin）就惊传发生交通事故。所属经纪公司JYP娱乐今天（2027年1月1日）证实，留真早上在前往工作地点途中，搭乘的车辆发生碰撞事故，所幸她与同车工作人员均未受到严重伤害，目前已前往医院，将接受详细检查及治疗，原订出席的电影活动也确定取消。
@@ -2995,6 +2993,8 @@ Sidney Kimmel制作或资助约75部电影，作品包括“Crazy Rich Asians”
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_shane-pow-and-valnice-yek-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>包勋评求婚成功 易佳憓点头嫁</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_sidney-kimmel-1.jpg%3Fitok%3DjdZ6Bp2o&q=75"></div>
 
@@ -3029,6 +3029,8 @@ Shymbulak距市区约半小时，是中亚大型滑雪胜地之一；即使不�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_shane-pow-and-valnice-yek-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>包勋评求婚成功 易佳憓点头嫁</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_01.jpg%3Fitok%3D-asaeVhO&q=75"></div><p align="center"><em>Otkeldi Gorge步道入口（图：黄匡宁）</em></p>
 
@@ -3120,6 +3122,8 @@ Shymbulak是中亚规模最大的滑雪胜地之一，也是价格相对亲民�
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_shane-pow-and-valnice-yek-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>包勋评求婚成功 易佳憓点头嫁</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_rucochan_01.jpeg%3Fitok%3Di4D3TcPh&q=75"></div>
 
 一档AI记忆问答游戏节目正在TVB热播中，而主持人，正是在新加坡观众群里人气很高、曾在《城寨英雄》、《铁拳英雄》、《逆天奇案I、II》等剧集里贡献过精彩演技的三地（香港、新加坡、马来西亚）视帝陈展鹏。 无线电视艺员训练班出身的他，在转投亚洲电视期间就曾当过旅游、资讯和声音主持，重返无线电视后，拍剧之余也当过节目群像主持，甚至接过《2023香港小姐竞选决赛》、《善心满载仁爱堂》等大型晚会的主持棒。
@@ -3169,6 +3173,8 @@ HIGHLIGHT压轴登场，从11.40pm唱到12.30am，献唱6首经典歌曲，并�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_shane-pow-and-valnice-yek-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>包勋评求婚成功 易佳憓点头嫁</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_the-kallang_main.png%3Fitok%3DTU7bo3Xr&q=75"></div>
 
@@ -3260,6 +3266,8 @@ HIGHLIGHT压轴登场，从11.40pm唱到12.30am，献唱6首经典歌曲，并�
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_shane-pow-and-valnice-yek-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>包勋评求婚成功 易佳憓点头嫁</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_mcdonalds-1.png%3Fitok%3Dyfn-Tz7M&q=75"></div><p align="center"><em>（图：商家提供）</em></p>
@@ -3288,6 +3296,8 @@ HIGHLIGHT压轴登场，从11.40pm唱到12.30am，献唱6首经典歌曲，并�
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_shane-pow-and-valnice-yek-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>包勋评求婚成功 易佳憓点头嫁</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_eu-yan-sang-2.jpg%3Fitok%3DfJFa4dv2&q=75"></div><p align="center"><em>（图：商家提供）</em></p>
@@ -3312,36 +3322,6 @@ HIGHLIGHT压轴登场，从11.40pm唱到12.30am，献唱6首经典歌曲，并�
 
 
 ---
-### 跨年夜等来惊喜 ！配合2027年Pokémon世界锦标赛，无人机秀点亮滨海湾
-
-*2027-01-01 10:56｜吴淑慧*
-
-摘要：滨海湾跨年夜除了烟花，还惊喜上演Pokémon主题无人机秀，Pikachu和Solgaleo现身夜空，成为不少民众的跨年亮点。
-
-2027 Pokémon World Championships将首次落户新加坡，定于2027年8月13日至15日举行，主场设在新加坡博览中心。
-
-压轴“Championship Sunday”将在新加坡室内体育馆举行；赛事涵盖Pokémon集换式卡牌游戏、VGC和Pokémon GO，门票及周边详情未公布。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_pokemon-1.jpg%3Fitok%3DTGRab48e&q=75"></div>
-
-跨年夜，在滨海湾等了4小时 烟花 ，结果收获意外惊喜！有网民在社交媒体分享，元旦的滨海湾夜空除了跨年烟花，还出现一场Pokémon主题无人机秀，Pikachu和Solgaleo等Pokémon在夜空中亮起，让现场大朋友、小朋友兴奋不已，直呼是跨年夜的亮点。
-
-这场无人机秀相信为2027年的Pokémon热潮暖场。一年一度的Pokémon World Championships确定将在 2027年首次来到新加坡 ，全球顶尖训练家届时齐聚狮城一较高下。赛事将于2027年8月13日至15日在新加坡博览中心举行，压轴的“Championship Sunday”则移师新加坡室内体育馆。
-
-消息是在美国时间8月30日、于旧金山举行的2026 Pokémon World Championships闭幕礼上宣布的。这不仅是世界级Pokémon赛事首度来到新加坡，也是新加坡第一次担任这项年度大赛的东道主。比赛项目包括Pokémon集换式卡牌游戏、Pokémon电子游戏锦标赛（VGC）和Pokémon GO，不论你是卡牌玩家、电玩高手，还是每天拿着手机抓宝的玩家，2027年8月都有理由先把这几天空下来。
-
-至于活动会不会有特别周边、粉丝体验活动、入场及售票安排，主办方目前尚未公布，详情有待日后揭晓。从跨年夜的无人机秀到8月的世界锦标赛，2027年对新加坡Pokémon迷来说，看来会是热闹的一年。
-
-標籤：2027 Pokémon World Championships、Pokémon
-
-
----
 ### 肖战穿TOD'S羊年限定系列，米白配红太可以！
 
 *2027-01-01 09:57｜吴淑慧*
@@ -3360,19 +3340,21 @@ TOD'S表示，该系列已在全球指定TOD'S精品店及官网tods.com发售�
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_shane-pow-and-valnice-yek-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>包勋评求婚成功 易佳憓点头嫁</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_xiao-zhan-tods-1.jpg%3Fitok%3DM3Krhkce&q=75"></div><p align="center"><em>（图：商家提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_xiao-zhan-tods-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：商家提供）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_tods-_6.jpg%3Fitok%3DjScaPo0c&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_tods-_6.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_tods-_3.jpg%3Fitok%3D1wTqjfOp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_tods-_3.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_tods-_10.jpg%3Fitok%3DdYQpu_0Y&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_tods-_10.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_tods-_13.jpg%3Fitok%3DtmSso_vY&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_tods-_13.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_tods-_7.jpg%3Fitok%3D-n6U4Rxo&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_tods-_7.jpg?w=1200&ssl=1&quality=75"></div>
 
 系列中最吸睛的是米白色运动鞋（Tod’s lace-up sneakers），红色缝线沿鞋身和鞋带点缀，经典廓形融合复古与都市感，日常穿搭或节日出行都合适。丝巾（silk scarf）以米色铺陈，红色线条勾勒出灵巧的羊首图案，呼应新岁吉祥寓意，也为新春造型添一抹轻盈趣味。
 
@@ -3402,13 +3384,15 @@ TOD'S这一系列把从容优雅与精湛工艺放在一起，用别致格调和
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_this-city-never-sleeps_04.jpg%3Fitok%3DLBj9yIUK&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_shane-pow-and-valnice-yek-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>包勋评求婚成功 易佳憓点头嫁</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_this-city-never-sleeps_02.jpg%3Fitok%3DdWjTo1sg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_this-city-never-sleeps_04.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_this-city-never-sleeps_03.jpg%3Fitok%3D_ierLlkC&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_this-city-never-sleeps_02.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_this-city-never-sleeps_01.jpg%3Fitok%3DYaAnDebO&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_this-city-never-sleeps_03.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_this-city-never-sleeps_01.jpg?w=1200&ssl=1&quality=75"></div>
 
 2026年的TVB台庆剧之一《璀璨之城》，经历了停拍、易角、播出时闹出靠女演员的裸露戏份博眼球、主演被批矮化女演员之间的比较行为等风波后，依旧成为自2025年以来首播首周收视最高的剧集。
 
@@ -3438,7 +3422,9 @@ TOD'S这一系列把从容优雅与精湛工艺放在一起，用别致格调和
 
 Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心碎与禁忌迷恋的神秘故事即将揭开序幕！由秀智、金宣虎主演的血色唯美韩剧“Portraits of Delusion”，邀请观众踏入一个眼见未必为凭的诡谲世界。剧情讲述受到当局追捕的画家尹以浩，为了逃离京城的重重危机，躲进南门宾馆，并受托替宾馆隐居的主人绘制肖像。这间地处偏僻、与世隔绝的宾馆，长年笼罩在离奇死亡、骇人警告与难以言喻的诡异传闻之中。然而，当以浩初次见到宾馆主人美丽而神秘的孙女时，逃亡的念头便顿时被抛诸脑后。这名年轻画家深深为她的魅力所迷惑，同时试图揭开她过往的身世谜团，全然不知道自己将卷入一场关于吸血鬼的古老战争。1月4日，星期一，Disney+上线。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_tvhighlights_01_0.jpg%3Fitok%3Dnk2K5Yw2&q=75"></div><p align="center"><em>（图：Disney+）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_shane-pow-and-valnice-yek-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>包勋评求婚成功 易佳憓点头嫁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261231_ent_tvhighlights_01_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：Disney+）</em></p>
 
 寒冬将至，长夜渐深，一段交织着谜团、心碎与禁忌迷恋的神秘故事即将揭开序幕！由秀智、金宣虎主演的血色唯美韩剧“Portraits of Delusion”，邀请观众踏入一个眼见未必为凭的诡谲世界。
 
@@ -3448,7 +3434,7 @@ Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心�
 
 这名年轻画家深深为她的魅力所迷惑，同时试图揭开她过往的身世谜团，全然不知道自己将卷入一场关于吸血鬼的古老战争。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_tvhighlights_02.jpg%3Fitok%3DC-7E-Bwc&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261231_ent_tvhighlights_02.jpg?w=1200&ssl=1&quality=75"></div>
 
 8频道新剧《早知道》由田铭耀、蔡琦慧、郭亮、胡煜诗、黃振隆、谢俊峰及卓芳娴主演。
 
@@ -3458,7 +3444,7 @@ Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心�
 
 1月5日起，星期二， mewatch 上线。1月7日起，每逢星期一至五，9pm，8频道播出。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_tvhighlights_03.jpg%3Fitok%3Dw4SkqyFX&q=75"></div><p align="center"><em>（图：星期二特写）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261231_ent_tvhighlights_03.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：星期二特写）</em></p>
 
 岛是一个很有意思的字。一只鸟停在一座山上，飞越海洋时，它需要一个落脚的地方。停下来，歇一歇，再继续出发。人与岛的关系，或许也是如此。
 
@@ -3468,7 +3454,7 @@ Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心�
 
 1月5日起，每逢星期二，8.30pm，8频道和 mewatch 上线。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_tvhighlights_04.jpg%3Fitok%3Ds-JJ1xZZ&q=75"></div><p align="center"><em>（图：Netflix）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261231_ent_tvhighlights_04.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：Netflix）</em></p>
 
 韩国料理竞赛节目“Culinary Class Wars”第3季将首度不再由主厨个人单打独斗，而是改由餐厅作为参赛单位，展开“餐厅对决餐厅”的全新竞赛。由4位目前任职于同一家餐厅的主厨组队，将以餐厅之名出战，让过去展现个人实力的舞台，升级为团队共同捍卫荣誉、奋力求胜的生存之战。
 
@@ -3492,9 +3478,11 @@ Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_shane-pow-and-valnice-yek-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>包勋评求婚成功 易佳憓点头嫁</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3DB9wr63MJ&q=75"></div><p align="center"><em>（摄影：林家豪）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jh.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/29/20261229_ent_singaporetv_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（摄影：林家豪）</em></p>
 
 新加坡华族文化中心与新传媒携手打造的“闪耀四方：新加坡电视剧特展”开放至2027年1月26日，让观众重温新加坡电视剧的黄金年代。若能选一部本地经典剧翻拍，阿姐郑惠玉、向云、陈丽贞及黄炯耀各自的首选是哪部剧？
 
@@ -3504,7 +3492,7 @@ Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心�
 
 若有机会参与经典剧翻拍，郑惠玉认为《三》围绕3名女孩各自的发展，似乎没有适合自己的角色。相较之下，她倒是有兴趣在《双天至尊》中客串，饰演挑战主角赌艺的高手。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_02.jpeg%3Fitok%3DyaACI-ya&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/29/20261229_ent_singaporetv_02.jpeg?w=1200&ssl=1&quality=75"></div>
 
 向云则希望1987年播出的《戏班》能再度搬上荧幕。当年一人分饰母女两角的她，至今仍对这部作品念念不忘。
 
@@ -3514,7 +3502,7 @@ Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心�
 
 “我一定要演戏班里的一员，不管演什么角色都可以。因为这部剧讲述一个戏班的兴衰，还有花旦、小生之间的感情和爱恨纠葛。其实这真的是一部很好很好的电视剧。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_03.jpeg%3Fitok%3DciJQhuqu&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/29/20261229_ent_singaporetv_03.jpeg?w=1200&ssl=1&quality=75"></div>
 
 陈丽贞同样对《双》情有独钟，当年未能参与演出，至今仍留有遗憾。
 
@@ -3522,7 +3510,7 @@ Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心�
 
 至于心仪的角色，陈丽贞毫不犹豫地说：“我就是要演赌后！”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_04.jpeg%3Fitok%3Dgjt84DrJ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/29/20261229_ent_singaporetv_04.jpeg?w=1200&ssl=1&quality=75"></div>
 
 黄炯耀不假思索地表示，自己最想翻拍的经典剧是《雾锁南洋》。
 
@@ -3552,9 +3540,11 @@ Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_shane-pow-and-valnice-yek-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>包勋评求婚成功 易佳憓点头嫁</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_music_joey-wee-original-song-to-feature-at-jiangsu-spring-festival-gala-and-hong_kong-show-on-feb-8.jpeg%3Fitok%3Dy3HX-9PT&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_km.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_music_joey-wee-original-song-to-feature-at-jiangsu-spring-festival-gala-and-hong_kong-show-on-feb-8.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
 
 本地歌手黄绣惠迎来演艺事业新喜讯！她昨天（30日）在社媒上难掩兴奋地宣布：“我要上春晚啦！”
 
@@ -3586,9 +3576,11 @@ Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_shane-pow-and-valnice-yek-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>包勋评求婚成功 易佳憓点头嫁</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_hazelleteo_01.jpg%3Fitok%3Dod3bibr2&q=75"></div><p align="center"><em>（图：张颖双提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jh.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/29/20261229_ent_hazelleteo_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：张颖双提供）</em></p>
 
 继《SING A 龙 Dance A 龙》、《哎哟大过年的你 不要那么 LAZY》、《马马不虎虎》后， YES 933 DJ张颖双推出第4首原创羊年贺岁歌曲“G.O.A.T”，首次邀来马来西亚音乐创作人许佳麟作曲，自己则负责填词及演唱。她希望为传统节庆注入年轻元素，让更多年轻人感受到华语音乐及中华文化的魅力。
 
@@ -3604,7 +3596,7 @@ Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心�
 
 歌曲也融入两首儿童歌谣“Baa Baa Black Sheep”及“Mary Had a Little Lamb”的旋律，并邀来亲友及小朋友献声，让张颖双倍感意义非凡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_hazelleteo_02.jpg%3Fitok%3DNZgEwvnT&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/29/20261229_ent_hazelleteo_02.jpg?w=1200&ssl=1&quality=75"></div>
 
 在2026年6月结婚的张颖双，即将首次以人妻身份迎接农历新年，张颖双相当期待派红包，更放话小朋友若在街上遇见她，只要唱上两句“G.O.A.T“，就能获得红包。
 
@@ -3638,7 +3630,9 @@ Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_jaychou_amit_amei.jpg%3Fitok%3D3WadVqKm&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_shane-pow-and-valnice-yek-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>包勋评求婚成功 易佳憓点头嫁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ent_jaychou_amit_amei.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
 
 （综合讯）2026年即将结束，华语乐坛迎来两大惊喜！
 
@@ -3692,53 +3686,55 @@ Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心�
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_shane-pow-and-valnice-yek-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>包勋评求婚成功 易佳憓点头嫁</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-interior-_5.jpg%3Fitok%3DuPdaiG7S&q=75"></div><p align="center"><em>（图：商家提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-interior-_5.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：商家提供）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-_1.jpg%3Fitok%3DDcx-jhOg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-_1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-_2.jpg%3Fitok%3DixRNAB6q&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-_2.jpg?w=1200&ssl=1&quality=75"></div>
 
 广东顺德近年爆红的“干蒸”料理，终于来到新加坡啦！全新粤菜餐馆蒸顺（Zhen Shun）进驻VivoCity，标榜是本地第一间开在购物商场里的顺德干蒸专门店。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-1.jpg%3Fitok%3D3aCF9Y66&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 所谓干蒸，不是用水蒸，而是在密封铁锅里用约300°C的高温把食材“火蒸”熟，不加水，让食材靠自身汁水煮熟，吃起来外皮带点焦香、里面嫩滑多汁，还有镬气。餐馆超过30道菜，价格从$6.80起，全部现点现蒸，上桌时铁锅还滋滋作响。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-2.jpg%3Fitok%3DmKoDftWo&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-2.jpg?w=1200&ssl=1&quality=75"></div>
 
 vibes这次受邀试吃，先说结论：如果你喜欢粤菜那种“镬气+鲜味+重口味”，这间值得专程去VivoCity一趟。试吃菜单里最惊艳的是 豉汁黄鳝（Eel in Fermented Black Bean Sauce，$16.80） ，黄鳝肉弹牙，豉汁是餐馆自制的发酵豆豉酱，咸香浓郁又不会死咸，锅底那层焦脆的“锅巴”记得铲起来吃。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-3.jpg%3Fitok%3D8NuiKqIs&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-3.jpg?w=1200&ssl=1&quality=75"></div>
 
 干蒸黄花鱼配香辣黄灯笼椒（Yellow Croaker with Yellow Chilli Sauce，$36.80） 也很特别，鱼肉嫩滑，黄灯笼椒的酸辣把鲜味提得很亮，爱吃辣的人会一口接一口。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-4.jpg%3Fitok%3DRrB9z3TB&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-4.jpg?w=1200&ssl=1&quality=75"></div>
 
 窝蛋梅菜肉饼（Pork Patty with Mei Cai & Egg，$8.80） 是家常菜的升级版，肉饼蒸得松软多汁，梅菜咸香，中间那颗蛋半熟，戳破后蛋液混进肉汁里，非常下饭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-5.jpeg%3Fitok%3DAuXMspg6&q=75"></div><p align="center"><em>（摄影：吴淑慧）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-5.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（摄影：吴淑慧）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-6.jpg%3Fitok%3DciwZjoFB&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-6.jpg?w=1200&ssl=1&quality=75"></div>
 
 干香猪颈肉（Pork Jowl with Ginger & Scallion，$12.80） 边缘微焦，咬下去爽脆带油脂香； 豉香排骨（Pork Ribs with Fermented Black Beans，$8.50） 入味又不柴，豉香和排骨的肉甜平衡得刚好。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-7.jpg%3Fitok%3DfUFiHZSu&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-7.jpg?w=1200&ssl=1&quality=75"></div>
 
 粤式酸甜炸蛋（ Canto Sweet & Sour Fried Eggs，$9.80 ）是四颗蛋一起炸，外皮酥脆、里面还是流心，酸甜酱汁开胃，视觉和口感都很有记忆点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-8.jpg%3Fitok%3DEzB6tHJP&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-8.jpg?w=1200&ssl=1&quality=75"></div>
 
 烤鸭伊面（Roast Duck Yee Fu Noodles，$24.80） 用的熟成烤鸭经过最多10天干式熟成，鸭味更浓、肉质更嫩，伊面吸满微甜酱汁，是整桌人都会想夹的一道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-interior-_1.jpg%3Fitok%3DSaKeBGYo&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-interior-_1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-interior-_2.jpg%3Fitok%3D-kJpgCKz&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-interior-_2.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-interior-_3.jpg%3Fitok%3DnMSFmG6d&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-interior-_3.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-interior-_4.jpg%3Fitok%3DboSGrjjM&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-interior-_4.jpg?w=1200&ssl=1&quality=75"></div>
 
 蒸顺落地窗望出去就是圣淘沙，室内以深蓝、沙色、木饰面和藤背椅为主，还有岭南“满洲窗”灵感的彩色玻璃。开放式厨房让你可以看到师傅在铁锅前现蒸，圆桌和卡座都适合家庭聚餐。想吃顺德干蒸又不想飞广东，这间可以先记下来。
 
@@ -3764,9 +3760,11 @@ vibes这次受邀试吃，先说结论：如果你喜欢粤菜那种“镬气+�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_shane-pow-and-valnice-yek-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>包勋评求婚成功 易佳憓点头嫁</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ls_lifetips_internet-trolls_01.jpg%3Fitok%3DLywFPPGF&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_km.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ls_lifetips_internet-trolls_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：Pexels）</em></p>
 
 在这个人人都能发言的网络时代，表达变得前所未有的容易，但也滋生了一个令人忧虑的族群——网络酸民（Internet Trolls）。
 
@@ -3778,7 +3776,7 @@ vibes这次受邀试吃，先说结论：如果你喜欢粤菜那种“镬气+�
 
 这种典型的“损人不利己”，究竟图的是什么？他们哪来的底气？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ls_lifetips_internet-trolls_02.jpg%3Fitok%3Devm-9bbr&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ls_lifetips_internet-trolls_02.jpg?w=1200&ssl=1&quality=75"></div>
 
 在现实生活中，恶言相向需要顾忌形象、承担人际或社会评价的代价。但到了网络世界，一个头像、一串昵称就成了“安全掩体”。在责任感极度松动的匿名环境里，平时受到约束的情绪、偏见与攻击性少了阻力，便一股脑儿地释放出来。然而，匿名不代表无责，隐藏身份也不意味着可以任意践踏他人。
 
@@ -3790,7 +3788,7 @@ vibes这次受邀试吃，先说结论：如果你喜欢粤菜那种“镬气+�
 
 面对面说话时，对方的表情与语气能提醒我们言辞的分寸。但在屏幕前，活生生的人被简化成了一个头像和一段文字，共情能力随之断崖式下降。随手敲下的一句恶毒评论，可能毁掉别人一整天，甚至造成长期的心理创伤。当人不再把对方当成真实的人，残忍便变得轻率。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ls_lifetips_internet-trolls_03.jpg%3Fitok%3DKvX4-oGt&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ls_lifetips_internet-trolls_03.jpg?w=1200&ssl=1&quality=75"></div>
 
 社会当然需要批评，不同的声音也不应一概被贴上“酸民”的标签。但批评必须建立在事实与理据之上。言论自由保障的是表达的空间，而不是免除责任的护身符；若只顾着散播不实言论、恶意诋毁，却拒绝核实与道歉，自由便沦为了伤人的工具。
 
@@ -3818,7 +3816,9 @@ vibes这次受邀试吃，先说结论：如果你喜欢粤菜那种“镬气+�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ls_bodysos_avoid-drinking-5-types-of-tea_01.jpg%3Fitok%3DCJNopnfE&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_shane-pow-and-valnice-yek-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>包勋评求婚成功 易佳憓点头嫁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ls_bodysos_avoid-drinking-5-types-of-tea_01.jpg?w=1200&ssl=1&quality=75"></div>
 
 忙碌之余泡上一杯清茶，是许多人生活中惬意又养生的习惯。然而，茶虽好喝，却并非随时随地、来者不拒。
 
@@ -3826,7 +3826,7 @@ vibes这次受邀试吃，先说结论：如果你喜欢粤菜那种“镬气+�
 
 从现代营养学和食品安全的角度来看，以下这5种茶各有不同的隐患，日常饮用时一定要多留个心眼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ls_bodysos_avoid-drinking-5-types-of-tea_02.jpg%3Fitok%3DpdwgPqV-&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ls_bodysos_avoid-drinking-5-types-of-tea_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：Pexels）</em></p>
 
 “滚烫”的定义以高于65°C为准。世界卫生组织旗下的国际癌症研究机构已将65°C以上的热饮列为2A类致癌物。滚烫的茶水会反复烫伤食道黏膜，日积月累，便增加了食道癌的风险。
 
@@ -3858,7 +3858,9 @@ vibes这次受邀试吃，先说结论：如果你喜欢粤菜那种“镬气+�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ls_sco.jpg%3Fitok%3DbnOF6Cv1&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_shane-pow-and-valnice-yek-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>包勋评求婚成功 易佳憓点头嫁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/29/20261229_ls_sco.jpg?w=1200&ssl=1&quality=75"></div>
 
 位于新加坡大会堂（Singapore Conference Hall）的新加坡华乐团音乐厅将于2026年12月31日起暂时关闭，以进行翻新工程，预计于2031年重新开放。
 
@@ -3880,6 +3882,38 @@ vibes这次受邀试吃，先说结论：如果你喜欢粤菜那种“镬气+�
 
 
 ---
+### 跨年夜等来惊喜 ！配合2027年Pokémon世界锦标赛，无人机秀点亮滨海湾
+
+*2027-01-01 10:56｜吴淑慧*
+
+摘要：滨海湾跨年夜除了烟花，还惊喜上演Pokémon主题无人机秀，Pikachu和Solgaleo现身夜空，成为不少民众的跨年亮点。
+
+2027 Pokémon World Championships将首次落户新加坡，定于2027年8月13日至15日举行，主场设在新加坡博览中心。
+
+压轴“Championship Sunday”将在新加坡室内体育馆举行；赛事涵盖Pokémon集换式卡牌游戏、VGC和Pokémon GO，门票及周边详情未公布。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_shane-pow-and-valnice-yek-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>包勋评求婚成功 易佳憓点头嫁</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_pokemon-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+跨年夜，在滨海湾等了4小时 烟花 ，结果收获意外惊喜！有网民在社交媒体分享，元旦的滨海湾夜空除了跨年烟花，还出现一场Pokémon主题无人机秀，Pikachu和Solgaleo等Pokémon在夜空中亮起，让现场大朋友、小朋友兴奋不已，直呼是跨年夜的亮点。
+
+这场无人机秀相信为2027年的Pokémon热潮暖场。一年一度的Pokémon World Championships确定将在 2027年首次来到新加坡 ，全球顶尖训练家届时齐聚狮城一较高下。赛事将于2027年8月13日至15日在新加坡博览中心举行，压轴的“Championship Sunday”则移师新加坡室内体育馆。
+
+消息是在美国时间8月30日、于旧金山举行的2026 Pokémon World Championships闭幕礼上宣布的。这不仅是世界级Pokémon赛事首度来到新加坡，也是新加坡第一次担任这项年度大赛的东道主。比赛项目包括Pokémon集换式卡牌游戏、Pokémon电子游戏锦标赛（VGC）和Pokémon GO，不论你是卡牌玩家、电玩高手，还是每天拿着手机抓宝的玩家，2027年8月都有理由先把这几天空下来。
+
+至于活动会不会有特别周边、粉丝体验活动、入场及售票安排，主办方目前尚未公布，详情有待日后揭晓。从跨年夜的无人机秀到8月的世界锦标赛，2027年对新加坡Pokémon迷来说，看来会是热闹的一年。
+
+標籤：2027 Pokémon World Championships、Pokémon
+
+
+---
 ### Eco Botanic新开烧腊店 百日鸡有什么特别？
 
 *2026-12-31 19:52｜李宛纹*
@@ -3893,6 +3927,8 @@ vibes这次受邀试吃，先说结论：如果你喜欢粤菜那种“镬气+�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_shane-pow-and-valnice-yek-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>包勋评求婚成功 易佳憓点头嫁</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_liang01.jpg%3Fitok%3DbK8teSB8&q=75"></div><p align="center"><em>阿德师傅在柏伶一家人咖啡店开档长达12年，后来创立了德记鸡饭。（图：李宛纹）</em></p>
 
@@ -3948,7 +3984,9 @@ vibes这次受邀试吃，先说结论：如果你喜欢粤菜那种“镬气+�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_shane-pow-and-valnice-yek-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>包勋评求婚成功 易佳憓点头嫁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jh.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_boonhuilu_01.jpeg%3Fitok%3D4rqKYs-Z&q=75"></div><p align="center"><em>（摄影：林家豪）</em></p>
 
@@ -4020,7 +4058,9 @@ vibes这次受邀试吃，先说结论：如果你喜欢粤菜那种“镬气+�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_shane-pow-and-valnice-yek-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>包勋评求婚成功 易佳憓点头嫁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jh.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_01.jpg%3Fitok%3D1pqCqEQu&q=75"></div><p align="center"><em>（图：艾薇IG）</em></p>
 
