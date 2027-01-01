@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-31T23:12:11+00:00</updated>
+  <updated>2026-12-31T23:49:15+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -14,10 +14,10 @@
     <id>https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo</id>
     <title>Watch: Fireworks, drones and bell tolling at new year celebrations across the world</title>
     <updated>2026-12-31T22:01:34+00:00</updated>
-    <content type="html"><![CDATA[<p>Large parts of Asia and the Middle East, including the United Arab Emirates, have welcomed 2027.
+    <content type="html"><![CDATA[<p>Asia, Middle East, Africa and large parts of Europe have welcomed 2027.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo"/>
-    <summary>Large parts of Asia and the Middle East, including the United Arab Emirates, have welcomed 2027.</summary>
+    <summary>Asia, Middle East, Africa and large parts of Europe have welcomed 2027.</summary>
     <published>2026-12-31T22:01:34+00:00</published>
   </entry>
   <entry>
@@ -29,6 +29,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cwlyy8dexke3o"/>
     <summary>Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.</summary>
     <published>2026-12-31T17:53:40+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cxr556j571y1o</id>
+    <title>Trump raises US auto tariffs on Canada in trade war escalation</title>
+    <updated>2026-12-31T23:49:15+00:00</updated>
+    <content type="html"><![CDATA[<p>Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cxr556j571y1o"/>
+    <summary>Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.</summary>
+    <published>2026-12-31T23:49:15+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cqe882jrwwweo</id>
@@ -51,16 +61,6 @@
     <published>2026-12-31T21:54:34+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c39ww88kpjpro</id>
-    <title>UK woman trafficked to Epstein ranch, New Mexico investigation alleges</title>
-    <updated>2026-12-31T10:11:44+00:00</updated>
-    <content type="html"><![CDATA[<p>The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c39ww88kpjpro"/>
-    <summary>The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.</summary>
-    <published>2026-12-31T10:11:44+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo</id>
     <title>Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK</title>
     <updated>2026-12-31T12:34:04+00:00</updated>
@@ -81,16 +81,6 @@
     <published>2026-12-31T21:08:31+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6d99l5721g3o</id>
-    <title>Trump says US working to get stranded Americans out of Cuba</title>
-    <updated>2026-12-31T21:46:27+00:00</updated>
-    <content type="html"><![CDATA[<p>The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6d99l5721g3o"/>
-    <summary>The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.</summary>
-    <published>2026-12-31T21:46:27+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go</id>
     <title>Actor sues over Grand Theft Auto 6 character's resemblance to him</title>
     <updated>2026-12-31T17:09:13+00:00</updated>
@@ -101,16 +91,6 @@
     <published>2026-12-31T17:09:13+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko</id>
-    <title>Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes</title>
-    <updated>2026-12-31T12:33:17+00:00</updated>
-    <content type="html"><![CDATA[<p>Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko"/>
-    <summary>Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.</summary>
-    <published>2026-12-31T12:33:17+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo</id>
     <title>Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations</title>
     <updated>2026-12-31T20:15:31+00:00</updated>
@@ -119,6 +99,26 @@
     <link href="https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"/>
     <summary>The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.</summary>
     <published>2026-12-31T20:15:31+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6d99l5721g3o</id>
+    <title>Trump says US working to get stranded Americans out of Cuba</title>
+    <updated>2026-12-31T21:46:27+00:00</updated>
+    <content type="html"><![CDATA[<p>The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6d99l5721g3o"/>
+    <summary>The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.</summary>
+    <published>2026-12-31T21:46:27+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c39ww88kpjpro</id>
+    <title>UK woman trafficked to Epstein ranch, New Mexico investigation alleges</title>
+    <updated>2026-12-31T10:11:44+00:00</updated>
+    <content type="html"><![CDATA[<p>The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c39ww88kpjpro"/>
+    <summary>The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.</summary>
+    <published>2026-12-31T10:11:44+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqx22g7npx1go</id>
@@ -381,14 +381,14 @@
     <published>2026-12-31T06:23:35+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/articles/c6jee25lejkwo</id>
-    <title>Can you beat BBC Sport's bumper sports quiz of 2026?</title>
-    <updated>2026-12-31T09:00:18+00:00</updated>
-    <content type="html"><![CDATA[<p>What better way to bring in 2027 than by testing your knowledge on all things sport in 2026?
+    <id>https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do</id>
+    <title><![CDATA[Sutton's predictions v singer-songwriter & Spurs fan Nippa]]></title>
+    <updated>2026-12-31T15:32:45+00:00</updated>
+    <content type="html"><![CDATA[<p>BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/articles/c6jee25lejkwo"/>
-    <summary>What better way to bring in 2027 than by testing your knowledge on all things sport in 2026?</summary>
-    <published>2026-12-31T09:00:18+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do"/>
+    <summary>BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.</summary>
+    <published>2026-12-31T15:32:45+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo</id>
@@ -401,13 +401,13 @@
     <published>2026-12-31T19:48:17+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do</id>
-    <title><![CDATA[Sutton's predictions v singer-songwriter & Spurs fan Nippa]]></title>
-    <updated>2026-12-31T15:32:45+00:00</updated>
-    <content type="html"><![CDATA[<p>BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.
+    <id>https://www.bbc.co.uk/sport/articles/c6jee25lejkwo</id>
+    <title>Can you beat BBC Sport's bumper sports quiz of 2026?</title>
+    <updated>2026-12-31T09:00:18+00:00</updated>
+    <content type="html"><![CDATA[<p>What better way to bring in 2027 than by testing your knowledge on all things sport in 2026?
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do"/>
-    <summary>BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.</summary>
-    <published>2026-12-31T15:32:45+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/articles/c6jee25lejkwo"/>
+    <summary>What better way to bring in 2027 than by testing your knowledge on all things sport in 2026?</summary>
+    <published>2026-12-31T09:00:18+00:00</published>
   </entry>
 </feed>

@@ -1,3 +1,33 @@
+### 越共中央总书记、国家主席苏林关于越南主办2027年APEC领导人会议的寄语
+
+*2027-01-01 07:00｜vietnam.vnanet.vn*
+
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/31/tong-bi-thu-chu-tich-nuoc-to-lam-131-19-29-57.jpg?w=800&ssl=1&quality=75"></div>
+
+《越南画报》谨向读者介绍越共中央总书记、国家主席苏林关于越南主办2027 APEC领导人会议的寄语全文：
+
+一、2027年，越南第三次担任亚太经济合作组织（APEC）领导人会议东道主。这是国际融入进程的重要里程碑，体现各成员对越南参与该论坛近三十年来地位、信誉和贡献的信任。地位提升也意味着更大责任。越南不仅为APEC作贡献，还与各成员共同开创地区和世界发展新路程。
+
+2027年APEC领导人会议在越南进入新发展纪元、决心实现两个百年战略目标之际举行。越南推进科学技术、创新创造、数字化转型和发展模式革新，以提高生产率、拓展市场并更深度参与全球价值链。这也是APEC各经济体的共同关注。
+
+二、在世界深刻变化的背景下，要求不仅是融入、适应能力和抗风险能力，还在于主动将变化转化为发展动力。
+
+本着对APEC价值和使命的信任，越南提出2027年APEC领导人会议主题：“共建自立自强、创新创意和共同繁荣的新纪元”。自立自强是面对变动站稳脚跟的基础，创新创意是开辟新发展空间的动力，合作是方式，共同繁荣是目标，使合作成果惠及新纪元所有民众和企业。
+
+三、越南确定三大合作优先：第一，提高经济生产率；第二，促进地区贸易和投资；第三，提高经济韧性和活跃度，改善民众生活质量。
+
+上述三大合作优先相互联系、相互补充。更高生产率开辟新增长动力。开放贸易和投资创造更多市场和参与价值链机会。韧性和活跃度帮助各经济体不仅更好应对变动，还主动转型、把握机会。
+
+四、对越南而言，担任东道主是荣誉，也是重大责任。越南承诺合作、倾听以巩固共识，连接以扩大合作，与各成员共同创造具有长远意义成果。2027年APEC领导人会议的成功不仅是越南的成功，还必须是一切成员的共同成果，为亚太地区和世界更美好生活贡献力量。
+
+2027 APEC“越南年”活动将在多地方举行，政府、企业和民众共同参与。特别是，在富国举行的领导人会议周——这里基础设施、服务和国际对接能力正强劲发展——将是向国际友人介绍一个活跃、友好、好客且富有文化特色的越南的机会。我相信越南各地方、企业和民众将携手创造一次成功且难忘的2027 APEC“越南年”。
+
+五、越南热烈欢迎各位领导人、代表、企业界和国际友人。越南将竭尽全力与APEC其他20个成员经济体共同建设新发展纪元，为了一个开放、活跃、自强与和平的亚太地区，致力于今世后代人民的繁荣。（完）
+
+標籤：越共中央总书记、国家主席苏林关于越南主办2027年APEC领导人会议的寄语
+
+
+---
 ### 河内迎接2027倒计时：跨年之夜的音乐盛宴
 
 *2027-01-01 12:27｜vietnam.vnanet.vn*
@@ -6,27 +36,27 @@
 
 2026年12月31日晚，河内还剑湖步行街广场举行的“河内迎接2027倒计时”艺术活动（Ha Noi Countdown 2027）以精彩纷呈的音乐与灯光盛宴，吸引众多市民和游客参与。活动不仅带来一场视听盛宴，也搭建起社区交流与联结的平台，让市民和游客共同分享欢乐，寄托对新年的美好期待。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2027%2F01%2F01%2Fpotal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-9257271-51-0-21-25.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2027/01/01/potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-9257271-51-0-21-25.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2027%2F01%2F01%2Fpotal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-9257271-11-0-21-24.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2027/01/01/potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-9257271-11-0-21-24.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2027%2F01%2F01%2Fpotal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-9257271-81-0-21-21.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2027/01/01/potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-9257271-81-0-21-21.png?w=800&ssl=1&quality=75"></div>
 
 “河内迎接2027倒计时”活动舞台以LED屏幕、灯光及现代化演出特效为亮点。图自越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F31%2Fvna-potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-925727531-23-26-54.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/31/vna-potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-925727531-23-26-54.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2027%2F01%2F01%2Fpotal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-9257271-91-0-23-44.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2027/01/01/potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-9257271-91-0-23-44.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2027%2F01%2F01%2Fpotal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-9257271-41-0-23-39.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2027/01/01/potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-9257271-41-0-23-39.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2027%2F01%2F01%2Fpotal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-9257271-71-0-23-37.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2027/01/01/potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-9257271-71-0-23-37.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2027%2F01%2F01%2Fpotal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-9257271-61-0-23-35.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2027/01/01/potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-9257271-61-0-23-35.png?w=800&ssl=1&quality=75"></div>
 
 众多河内市民和游客来到还剑湖步行街打卡留念,在迎接2027年新年之际记录美好瞬间。图自越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F31%2F631-8-13-23.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/31/631-8-13-23.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：河内迎接2027倒计时：跨年之夜的音乐盛宴
 
@@ -40,7 +70,7 @@
 
 《越南画报》谨此向读者介绍越共中央总书记、国家主席苏林赠送的2027年新年贺卡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F31%2F1798730857910-89521193263388461-g8996597615024295625-7d4aca46350c6245d9c999c4ca74bf5d31-22-36-56.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/31/1798730857910-89521193263388461-g8996597615024295625-7d4aca46350c6245d9c999c4ca74bf5d31-22-36-56.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：越共中央总书记、国家主席苏林赠送的2027年新年贺卡
 
@@ -52,31 +82,31 @@
 
 40年来，越南实施革新事业（1986-2026年），实现了从粮食短缺国家向全球主要农产品出口国之一的转变。联合国粮食及农业组织（FAO）驻越南首席代表维诺德·阿胡贾博士表示，这一成就还体现在民众生计状况和营养水平的改善上。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F09%2F019-15-10-6.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/09/019-15-10-6.jpg?w=800&ssl=1&quality=75"></div>
 
 回顾越南农业的发展历程，维诺德·阿胡贾博士评价道：“一个粮食短缺国家转变为世界主要大米出口国之一，是越南革新事业取得的突出成就。赋予农民更大生产自主权的政策，加上对水利、科研、基础设施建设和市场拓展的持续投入，为农业的蓬勃发展奠定了坚实基础。尤其是越南农民的勤劳务实、不懈努力与创新精神，更是铸就这一成功的关键因素”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F09%2F079-15-12-53.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/09/079-15-12-53.jpg?w=800&ssl=1&quality=75"></div>
 
 在他看来，粮食安全不能仅以粮食总产量来衡量。农业增长为数百万农村家庭创造了稳定收入与就业机会，而其他经济领域的发展也帮助民众提高了获取食物的能力。然而，当前面临的挑战已不再只是生产足够的粮食，更重要的是确保每个家庭都有能力获得安全、多样且营养丰富的食物。
 
 面对气候变化日益加剧的影响，维诺德·阿胡贾博士认为，越南需要继续创新生产方式，朝着高价值、低排放的农业发展方向迈进。他高度评价“100万公顷优质低排放水稻发展项目”，指出这是越南提升稻米价值的重要契机，有助于通过高效水资源管理、减少用种量、科学施肥以及加强秸秆综合利用实现提质增效。同时，运用数字技术及时提供气象预警、病虫害监测及市场行情等信息，也将助力农民作出更加精准的生产决策。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F09%2F089-15-39-10.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/09/089-15-39-10.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F09%2F099-15-16-9.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/09/099-15-16-9.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F09%2F109-15-16-12.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/09/109-15-16-12.jpg?w=800&ssl=1&quality=75"></div>
 
 转型过程中如何切实保障小农户的利益，是他尤为关注的问题。对此，合作社及各类生产者组织发挥着重要的桥梁纽带作用，帮助农民实现产销对接、获取生产性服务并增强市场议价能力。此外，适当的信贷支持、可靠的技术咨询以及公平的合同，将为农民创造更多发展机会。只有让农民获得与其贡献相匹配的收益，转型过程才能真正实现可持续发展。
 
 在评价越南在国际市场上的作用时，FAO驻越南首席代表认为，越南的贡献不仅体现在出口规模上，更体现在 于 产品质量和可持续生产方式。越南在水稻种植、水产养殖及现代农业发展方面积累的宝贵经验，完全可以为国际农业合作提供有益借鉴。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F09%2F039-15-18-39.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/09/039-15-18-39.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F09%2F029-15-20-38.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/09/029-15-20-38.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F09%2F049-15-26-10.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/09/049-15-26-10.jpg?w=800&ssl=1&quality=75"></div>
 
 多年来，FAO一直与越南保持密切合作，在气候适应型农业、土地和水资源可持续管理、食品安全、营养改善以及农村生计改善等领域提供支持。
 
@@ -322,72 +352,6 @@
 
 
 ---
-### 越南政府总理黎明兴会见中国广西壮族自治区党委书记陈刚
-
-*2026-12-27 07:42｜vietnam.vnanet.vn*
-
-越通社驻中国记者报道，12月27日，出席在中国广西壮族自治区桂林市举行的湄澜合作第五次领导人会议期间，越南政府总理黎明兴会见了中共中央委员、广西壮族自治区党委书记陈刚。
-
-会见中，黎明兴总理对广西经济社会发展成就表示祝贺，相信广西落实好中国党和国家提出的战略定位，早日建成繁荣富裕、美丽和谐的社会主义现代化自治区。 广西壮族自治区党委书记陈刚对出席湄澜合作第五次领导人会议期间首次迎来越南政府总理黎明兴访问广西感到高兴与荣幸。陈刚强调，越南是广西亲密相连的近邻和首要重要战略伙伴，并重申广西壮族自治区党委和政府高度重视并始终将发展同越南各地方的友好交流与全面合作放在优先位置；广西将继续走在前列，全面、有效贯彻落实两党两国最高领导人达成的重要共识，为越中关系发展作出贡献。 双方共同回顾了近年来合作成果，同时强调广西与越南各地方的合作正处于极其有利的时期，越南政府总理黎明兴建议双方努力打造“五个典范”，即落实高层重要共识的典范；基础设施互联互通与跨境经济发展的典范；科技创新合作的典范；人文交流与友好纽带的典范；建设和平、友好、合作、发展边界线的典范。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5iV2TpwkIHnldQEj-Uj515dP8f9sG5ouRyWOCe65FqCWL_q1kQ_ku1UF0DQ8vkQQz9vjeGTh7q8zmBmlDSY9vnPboIwTVFzqAdgdni0TvyK2khp6fIR11FPUkEZxUwvMig%2Fvnanet_potal-thu-tuong-le-minh-hung-tiep-bi-thu-khu-uy-quang-tay-9248523.jpg.avif&q=75"></div>
-
-会议现场。图自越通社
-
-政府总理黎明兴建议双方各地方提升合作机制的质量与效能，加快交通基础设施互联互通，协同构建多式联运体系，提高通关效率，为越南农林水产品对华出口创造便利条件；将智慧口岸模式尽早投入运行并推进跨境经济合作区建设；拓展高质量投资合作，鼓励广西大型企业在绿色农业、清洁能源、可再生能源及高科技加工等领域赴越投资等。 黎明兴总理还建议双方密切协作、管好陆地边界，主动妥善处理遗留与新发问题，联合打击跨境犯罪；扎实开展边境民间交往与青年交流活动。
-
-广西壮族自治区党委书记陈刚重申，广西将继续同越南各部委及地方密切配合、发挥合作与交流机制效能，推动落实高层重要共识。陈刚希望推动双方经贸合作可持续发展，尤其是农产品贸易；重申广西愿为扩大进口越南优质农产品创造便利条件，并加强检验检疫合作。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5j84rM442Z4Ubj372ZXUWO3eA7vluUvzKcPTNbHpGSE9CkbXDChpmXIshUfxuSHP4f9Yly5KcIsTB9UuAGyS2W721IRE0ug_np32_vZMAeSo%2Fpotal-thu-tuong-le-minh-hung-tiep-bi-thu-khu-uy-quang-tay-5223.jpg.avif&q=75"></div>
-
-越南政府总理黎明兴与广西壮族自治区党委书记陈刚见证河内市与广西签署加强数字化转型合作谅解备忘录。图自越通社
-
-陈刚建议双方加强基础设施同步、高效互通，特别是广西与越南之间的多式联运交通基础设施，加快推进智慧口岸和跨境经济合作区等新对接项目；拓展高科技领域合作，尤其是人工智能在农业、教育、医疗中的应用；深化文化、旅游、教育、民间交往及两国青年交流合作；妥善保护好广西境内胡志明主席及越南革命历史遗迹；认真落实两国陆地边界管理法律文件，进一步增进广西与越南各地方之间的友好情谊与相互理解。（完）
-
-標籤：越南政府总理黎明兴会见中国广西壮族自治区党委书记陈刚
-
-
----
-### 第10号决议：以投资优惠政策吸引外商直接投资
-
-*2026-12-29 11:23｜vietnam.vnanet.vn*
-
-谅山省凭借国际贸易门户的区位优势、日益完善的交通基础设施、不断扩大的工业用地规模以及投资扶持政策，正逐步从进出口货物中转地向生产、加工制造和物流业发展转型，增强对外国直接投资（FDI）的吸引力。
-
-谅山与中国接壤边境线长231多公里，是越南、东盟与中国市场之间的重要陆路贸易门户。凭借友谊国际口岸、同登国际铁路站以及面积达3.94万公顷的同登-谅山口岸经济区，该省具备发展贸易、服务业和物流业的诸多有利条件。
-
-2026年，经谅山省各类口岸通道进出口的货物总额预计达1320亿美元，比2025年增长40%，约占全国进出口总额的11%。进出口活动带来的财政收入预计达22.3万亿越盾，增长83%。
-
-根据政府总理于2026年9月25日签发关于批准《同登-谅山口岸经济区至2045年总体规划调整方案》的第1855/QĐ-TTg号决定，该经济区将被建设成为越南北部山区与丘陵地区的贸易、服务、旅游和工业中心，同时成为连接越南、东盟与中国的战略枢纽。
-
-在发展口岸经济的同时，谅山省注重扩大工业用地规模。根据规划，到2030年，该省计划发展8个工业园区，总面积约2,253公顷；建设28个产业集群，总面积超过2283公顷。其中，同彭工业园区和VSIP谅山工业园区已获批成立，为吸引入园投资者奠定了基础。
-
-在各工业园区中，VSIP谅山工业园区有望成为吸引外商直接投资的亮点。该工业园区占地近600公顷，重点吸引电子、机械制造、配套工业以及高附加值加工制造等行业。目前，已有9家企业登记投资，总用地面积约43公顷，其中4个项目已获颁投资登记证书。
-
-新加坡胜科发展有限公司总经理兼VSIP Group理事会主席李沃文（Lee Ark Boon）表示，VSIP(谅山)项目是该集团在越南北部山区和丘陵地区投资开发的首个项目。该项目具有门户区位优势，能够连接越南北部与中国南部的供应链生态体系，有望吸引高科技投资者，创造就业机会，培养当地技能型人才。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FthxHeyXF0d0SHGLmA0ewc-o2uBtfaUhmwiw_pR2Byh3c7WWESuSw26kYmj-r-Zboxt3VDUv71B8MrCeaIPTKy8ffv-omZe1BIzbEZYJ_LPX_iidJeoOFzj1hvRBOBieJ%2Fvnanet_potal-lang-son-xay-dung-ha-tang-logistics-hien-dai-8803785.jpg.avif&q=75"></div>
-
-位于同登-谅山口岸经济区内Viettel谅山物流园区物流基础设施实现同步投资建设。图片：越通社
-
-目前，谅山省有18个外商直接投资项目正在运营，注册资本总额超过4.1亿美元，投资者主要来自中国、韩国和新加坡。这为该省进一步扩大外资规模、提升外资质量奠定了基础。
-
-凭借区位和基础设施优势，谅山省注重落实投资、税收、土地和土地租金等方面的法律优惠政策；同时大力推进行政手续改革，实行“一站式”联动服务机制，缩短审批时间，并在项目实施过程中为投资者提供支持。
-
-劳动力资源也是谅山的一项优势。目前，全省劳动力约54.7万人，受过培训的劳动者占67%。值得注意的是，约有12万名谅山籍劳动者正在省外工业园区和工业集群就业。这些劳动者拥有一定工作经验，在当地出现合适就业机会时，有望返乡就业。
-
-WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山一号产业集群投资者吴文德表示，企业在项目实施过程中得到了地方政府和有关职能部门的指导与支持。企业希望该省继续完善基础设施，支持招聘和劳动力供应，为企业稳定、长期开展生产经营创造条件。
-
-据谅山省人民委员会介绍，目前该省正重点招商引资，推动一批重点项目建设，包括占地1650公顷的谅山保税区-内陆港-城市-国际货物仓储中心综合体，以及新清、那阳、同登等工业园区和内陆港。优先招商领域包括物流、口岸服务、加工制造业、配套工业、农林产品深加工和可再生能源。
-
-谅山省人民委员会副主席段青山表示，该省将继续改善投资环境，缩短行政手续办理时间，做好基础设施、土地资源和人力资源准备，同时积极与企业同行，及时解决企业在项目实施过程中遇到的困难和问题。
-
-谅山省本着发挥口岸优势，推动工业和物流业发展，并持续改善投资环境的方向，有望吸引更多拥有先进技术、现代化管理能力和高附加值的外商直接投资项目，为推动当地经济结构转型作出贡献。（完）
-
-標籤：第10号决议：以投资优惠政策吸引外商直接投资
-
-
----
 ### 胡志明市吸收100亿美元侨汇
 
 *2027-01-01 12:33｜vietnam.vnanet.vn*
@@ -396,7 +360,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 据越南国家银行第二区域分行估算数据，2026年通过各信贷机构和经济组织汇入胡志明市的侨汇总额约达99.9亿美元，相当于2025年的96.6%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F31%2F631-16-39-11.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/31/631-16-39-11.jpg?w=800&ssl=1&quality=75"></div>
 
 尽管未能维持上一年103.4亿美元的历史纪录，但这一结果表明，在经历了上半年的下滑之后，汇入该市的侨资已实现显著复苏。仅2026年第四季度，侨汇预计达31.2亿美元，环比增长10%，同比增长31.3%。 年末第四季度的积极走势，得益于侨胞在节假日、元旦及筹备春节期间汇款需求的增加。此外，汇率变动、韩元币值表现以及各信贷机构和侨汇公司采取的发展服务、拓展合作网络、推出汇款手续费及汇率优惠等举措，也有力推动了资金流向该市。 亚洲继续成为推动侨汇资金流复苏的重要动力。2026年第三季度，通过各经济组织从该地区汇入的侨汇规模大幅增长，从第二季度的6.905亿美元升至逾14亿美元。 信贷机构和经济组织累计数据显示，第三季度来自亚洲的侨汇总额超过16.7亿美元，占胡志明市侨汇收入总额的59.1%。这一结果表明，亚洲地区在侨汇来源结构中的地位日益凸显，同时有力弥补其他市场波动带来的影响。 据越南国家银行第二区分行副行长陈氏玉莲表示，尽管受全球经济形势、汇率波动以及部分国家移民和劳务政策调整的影响，2026年上半年侨汇同比下降22.8%，但后两个季度的复苏态势助力降幅收窄；预计2026年全年侨汇总额仅较2025年下降3.4%。 未来一段时间，侨汇前景仍将受到汇率、就业市场以及越南侨民聚居国家和地区劳务政策等因素的影响。因此，保持正规汇款渠道的稳定性和吸引力发挥着重要作用。（完）
 
@@ -412,7 +376,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 胡国勇发表总结讲话时对2026年取得的各项成果，特别是完善体制机制、疏通科技、创新与数字化转型发展资源等方面给予认可。在半导体产业领域中，越南已有86家芯片设计企业，超额完成2026年提出的75家企业目标；芯片制造、封装和测试基础设施正逐步形成。 胡国勇要求2027年必须实现实质性转变，进一步凸显科技、创新与数字化转型对国家增长模式作出的贡献。各项科研任务必须从国家重大课题出发，紧贴实际需求，以企业为中心。 为避免科研成果浪费，胡国勇责成科学技术部梳理已完成但尚未实现商业化的方案和项目，遴选具备潜力的成果，提议政府制定资金补充机制，推动产品走向市场。 科学技术部同财政部着力解决知识产权评估、产品试验、检验认证以及技术产品订购、采购机制等方面的障碍；共同审查并调整相关政策，增加对创新型企业的优惠，优先扶持本土企业发展。 胡国勇要求科学技术部加紧促进风险投资基金投入运行，财政部研究并提出设立初创企业和创新型企业专板证券交易所的方案。 在战略技术方面，胡国勇强调：“2027年必须拿出具体产品”，同时要求科学技术部抓紧制定路线图，明确各项产品的完成时间节点并向政府总理报告。 针对半导体产业，胡国勇要求加大专用芯片的生产和供应力度，服务于承担任务的企业，优先保障本土企业需求。在数字化转型领域，2027年须完成12个国家重要数据库、104个专业数据库和79个共享平台的对接与互联互通。 胡国勇要求科学技术部和财政部于2027年2月前完成全部资金分配工作，推动科技资金拨付取得实质性进展，提高资源使用效益。 此前，科学技术部副部长黎春定在会上作报告时表示，自2026年8月成立以来，科技、创新与战略技术发展工作组重点推进跨部门协调，督促实施战略技术任务，促进院校与企业之间的对接。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FsdbOU5XlTcfm_3vSOhU2tLDqxTqswxd_QVFrPr9-HaSV862sQQNzEBaObh9DwqF3%2Fvnanet-khoa-hoc2.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/sdbOU5XlTcfm_3vSOhU2tLDqxTqswxd_QVFrPr9-HaSV862sQQNzEBaObh9DwqF3/vnanet-khoa-hoc2.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 科学技术部副部长黎春定在会上作了报告。图自越通社
 
@@ -644,7 +608,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 对于出境前检测结果未呈阴性的人员：从入境口岸到居住地的过程中，尽可能减少沿途停车；避免与周围的人密切接触。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F31%2F631-16-39-11.jpg&q=75"></div><p align="center"><em>胡志明市吸收100亿美元侨汇</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/31/631-16-39-11.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市吸收100亿美元侨汇</em></p>
 
 2026年胡志明市吸收侨汇预计达99.9亿美元，较2025年的历史纪录小幅下降3.4%。值得注意的是，侨资在下半年明显复苏，主要增长动力来自亚洲地区。
 
@@ -664,7 +628,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 到2030年，胡志明市力争建设成为一座文明、现代、充满活力与创新精神的大都市，跻身东南亚领先的经济、金融、文化、科技、物流和国际交流中心行列。到2045年，胡志明市力争发展成为亚洲具有国际影响力的经济、金融和创新中心，成为绿色、可持续、气候适应能力强、宜居宜业的城市。到2075年及更远的未来，胡志明市将以建设现代化、智慧化全球城市为目标，跻身世界发达城市行列。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F28%2Fok-2026-0526-vn-hcm-kn-moi-muctieu-v2-b1-h84-b1-h84.jpg&q=35"></div>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/28/ok-2026-0526-vn-hcm-kn-moi-muctieu-v2-b1-h84-b1-h84.jpg?w=800&ssl=1&quality=25"></div>
 
 具体经济指标包括：到2030年，地区生产总值（GRDP）年均增长至少10.5%，经济总量达2000亿至2250亿美元，人均GRDP至少1.45万美元；到2035年，经济总量达4000亿至4500亿美元，人均GRDP达2.5万美元；到2045年，经济总量达1.3万亿至1.7万亿美元，人均GRDP至少7.5万美元。2046—2075年阶段，GRDP年均增长至少6%，人均GRDP至少达10万美元。
 
@@ -672,11 +636,11 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 城市空间采用地面、地下及高空三维立体布局，以铁路和大运量公共交通为连接主轴，注重推行公共交通导向型开发（TOD）模式，以增强互联互通并提高土地利用效率。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F10%2F36.jpg&q=65"></div>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/10/36.jpg?w=800&ssl=1&quality=70"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F10%2F35.jpg&q=75"></div><p align="center"><em>Đến năm 2045, Thành phố hướng tới trung tâm kinh tế, tài chính quốc tế và đổi mới sáng tạo của châu Á, xanh, bền vững, thích ứng biến đổi khí hậu, chất lượng sống cao.. TTXVN</em></p>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/10/35.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Đến năm 2045, Thành phố hướng tới trung tâm kinh tế, tài chính quốc tế và đổi mới sáng tạo của châu Á, xanh, bền vững, thích ứng biến đổi khí hậu, chất lượng sống cao.. TTXVN</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F10%2F23.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/10/23.jpg?w=800&ssl=1&quality=75"></div>
 
 铁路和大运量公共交通成为城市连接主轴。图自越通社
 
@@ -684,13 +648,13 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 在2026年11月23日举行的《2025—2050年胡志明市总体规划及百年愿景》公布会议上，越南国会主席陈青敏评价称，该规划为胡志明市开辟了新的发展空间与动能，同时为东南部地区、南部重点经济区及全国注入了强劲动力。他强调，胡志明市具有特别重要的地位，是全国经济、文化、教育培训、科技中心以及国际交流与融入枢纽，同时也是本地区和全国具有强大辐射带动作用的“火车头”和增长引擎。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F12%2Fchu-tich-quoc-hoi-du-hoi-nghi-cong-bo-quy-hoach-tong-the-thanh-pho-ho-chi-minh-9173279.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/12/chu-tich-quoc-hoi-du-hoi-nghi-cong-bo-quy-hoach-tong-the-thanh-pho-ho-chi-minh-9173279.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F12%2Fchu-tich-quoc-hoi-du-hoi-nghi-cong-bo-quy-hoach-tong-the-thanh-pho-ho-chi-minh-9173284.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/12/chu-tich-quoc-hoi-du-hoi-nghi-cong-bo-quy-hoach-tong-the-thanh-pho-ho-chi-minh-9173284.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/12/chu-tich-quoc-hoi-du-hoi-nghi-cong-bo-quy-hoach-tong-the-thanh-pho-ho-chi-minh-9173380.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F12%2Fchu-tich-quoc-hoi-du-hoi-nghi-cong-bo-quy-hoach-tong-the-thanh-pho-ho-chi-minh-9173417.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/12/chu-tich-quoc-hoi-du-hoi-nghi-cong-bo-quy-hoach-tong-the-thanh-pho-ho-chi-minh-9173417.jpg?w=800&ssl=1&quality=75"></div>
 
 2026年11月23日上午，越南国会主席陈青敏在胡志明市出席《2025—2050年胡志明市总体规划及百年愿景》公布会议。图自越通社
 
@@ -704,21 +668,21 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 胡志明市需充分利用特殊政策机制调动资源，吸引投资者参与国际金融中心、芹耶国际中转港、高科技与创新园区等引领项目；破解跨区域交通瓶颈，积极应对气候变化、内涝及环境污染等问题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F10%2F3.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/10/3.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F10%2F21.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/10/21.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F10%2F29.jpg&q=60"></div>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/10/29.jpg?w=800&ssl=1&quality=70"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F10%2F38.jpg&q=45"></div>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/10/38.jpg?w=800&ssl=1&quality=65"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F10%2F40.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/10/40.jpg?w=800&ssl=1&quality=75"></div>
 
 到2045年，胡志明市力争成为亚洲绿色、可持续、适应气候变化且生活质量高的国际经济、金融与创新中心。图自越通社
 
 同时，胡志明市还需提升国家治理效能和人力资源质量，推进行政审批制度改革、数字化转型及人工智能应用，建设现代、廉洁、服务型政府，严格落实土地、投资、招投标及公共资产领域的反腐败、反浪费工作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F11%2Fchu-tich-quoc-hoi-tran-thanh-man-du-hoi-nghi-cong-bo-quy-hoach-tong-the-thanh-pho-ho-chi-minh-9173122.jpg&q=75"></div><p align="center"><em>Chủ tịch UBND Thành phố Lê Quốc Phong__ TTXVN</em></p>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/11/chu-tich-quoc-hoi-tran-thanh-man-du-hoi-nghi-cong-bo-quy-hoach-tong-the-thanh-pho-ho-chi-minh-9173122.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Chủ tịch UBND Thành phố Lê Quốc Phong__ TTXVN</em></p>
 
 胡志明市人民委员会主席黎国峰。图自越通社
 
@@ -738,7 +702,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 旅游业继续成为顺化市经济社会发展中的一大亮点。2026年前11个月，该市预计接待游客728万人次，同比增长24.6%；其中国际游客约225万人次，增长28.3%。旅游收入达18.47万亿越盾，增长57.3%，表明旅游资源开发效能不断提升，旅游业的经济效益也呈现积极增长态势。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F14%2Fhue-mien-tinh-lang-cua-du-lich-viet-8735137-1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/14/hue-mien-tinh-lang-cua-du-lich-viet-8735137-1.jpg?w=800&ssl=1&quality=75"></div>
 
 2026年前11个月，该市预计接待游客728万人次，同比增长24.6%。图：越通社发
 
@@ -746,15 +710,15 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 顺化的魅力源自其丰厚的遗产底蕴，涵盖古都遗迹群、宫廷雅乐、顺化传统歌唱、特色美食、传统手工艺村以及从山峦、平原、泻湖到海滨的多元地貌。历史价值、社区文化与自然景观的交融塑造了独特魅力，为开发有深度的旅游产品提供了优势。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F04%2F20%281%29.jpg&q=75"></div><p align="center"><em>20(1).jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/04/20%281%29.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>20(1).jpg</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F04%2F202.jpg&q=75"></div><p align="center"><em>Festival Huế bốn mùa cùng nhiều chương trình nghệ thuật, trải nghiệm mới góp phần đưa di sản đến gần hơn với khách quốc tế và thế hệ trẻ.</em></p>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/04/202.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Festival Huế bốn mùa cùng nhiều chương trình nghệ thuật, trải nghiệm mới góp phần đưa di sản đến gần hơn với khách quốc tế và thế hệ trẻ.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F04%2F60.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/04/60.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F04%2F27.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/04/27.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F03%2F46.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/03/46.jpg?w=800&ssl=1&quality=75"></div>
 
 四季顺化文化节以及多项全新艺术演出和体验活动，推动了遗产进一步贴近国际游客与年轻一代。图自越通社
 
@@ -764,7 +728,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 为保持增长势头并提升竞争力，顺化需高效开发资源、丰富产品供给、拓展客源市场并提升服务质量。越南国家旅游局局长阮重庆强调，要加强与国内主要中心城市及国际市场的航空联通；发挥遗产旅游和会奖旅游（MICE）优势，开发专题产品，打造相互衔接的旅游体验线路，旨在吸引更多游客并延长游客停留时间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F08%2Fhoi-nghi-toan-quoc-ve-xuc-tien-du-lich-nam-2026-9047046.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/08/hoi-nghi-toan-quoc-ve-xuc-tien-du-lich-nam-2026-9047046.jpg?w=800&ssl=1&quality=75"></div>
 
 越南国家旅游局局长阮重庆。图自越通社
 
@@ -774,11 +738,11 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 这一方向要求深入研究各市场尤其是国际客源的需求与特点，打造契合细分市场的产品，提升旅游人力资源质量，同时为企业和社区共同参与创造条件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F23%2F21088adddf1349ee8b2d6d4ca4ad180e.jpg&q=45"></div>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/23/21088adddf1349ee8b2d6d4ca4ad180e.jpg?w=800&ssl=1&quality=35"></div>
 
 宣传推广需突出重点，紧扣产品和目标市场，运用数据评估宣传推广成效，推进数字化转型与遗产数字化，以拓宽公众接触和体验顺化文化的渠道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F04%2Favar-thanh.png&q=75"></div><p align="center"><em>avar thanh</em></p>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/04/avar-thanh.png?w=800&ssl=1&quality=75"></div><p align="center"><em>avar thanh</em></p>
 
 顺化需加快从注重数量向提升质量转变，着力吸引停留时间长、消费水平高的优质客群。
 
@@ -786,17 +750,17 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 美食是得到顺化政府重视的特色优势。顺化正准备申报2027年联合国教科文组织创意城市网络，申报领域为美食。此外，活态美食博物馆、顺化集市与厨房探索之旅、顺化府邸饮食、素食及禅文化等创意构想，有望打造出独具特色的体验。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F07%2Fdu-lich-viet-nam-dac-sac-ngay-hoi-hue-kinh-do-am-thuc-6082632.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/07/du-lich-viet-nam-dac-sac-ngay-hoi-hue-kinh-do-am-thuc-6082632.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F07%2Fvna-potal-khai-mac-chuong-trinh-hue-kinh-do-am-thuc-8004485.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/07/vna-potal-khai-mac-chuong-trinh-hue-kinh-do-am-thuc-8004485.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F07%2Fvna-potal-festival-hue-2024-le-hoi-am-thuc-chay-7421756.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/07/vna-potal-festival-hue-2024-le-hoi-am-thuc-chay-7421756.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F07%2Fvna-potal-festival-hue-2024-le-hoi-am-thuc-chay-7421757.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/07/vna-potal-festival-hue-2024-le-hoi-am-thuc-chay-7421757.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F07%2Fvna-potal-ton-vinh-thuong-hieu-bun-bo-hue-8907924.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/07/vna-potal-ton-vinh-thuong-hieu-bun-bo-hue-8907924.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F07%2Ffestival-hue-2024-le-hoi-am-thuc-chay-7421761.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/07/festival-hue-2024-le-hoi-am-thuc-chay-7421761.jpg?w=800&ssl=1&quality=75"></div>
 
 美食是顺化市重点发展的旅游优势。图自越通社
 
@@ -808,27 +772,27 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 越南国家旅游局重点支持顺化推进跨区域旅游联动、打造专题产品、遴选重点市场并加强地方协作，其中重点是协同推进陵姑—景阳国家旅游区开发，力争按照《2021—2030年时期及2045年愿景越南旅游系统规划》获得认定，同时协助制作多媒体宣传内容及联动推广项目。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F14%2Fvnanet_dai_noi_hue_net_co_kinh_ben_dong_song_huong_7972756.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/14/vnanet_dai_noi_hue_net_co_kinh_ben_dong_song_huong_7972756.jpg?w=800&ssl=1&quality=75"></div>
 
 顺化的魅力源自其丰厚的遗产底蕴，涵盖古都遗迹群、宫廷雅乐、顺化传统歌唱、特色美食、传统手工艺村以及从山峦、平原、泻湖到海滨的多元地貌。图自越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F08%2F16.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/08/16.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F08%2F30.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/08/30.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F08%2F41.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/08/41.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F08%2F40.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/08/40.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F08%2Fvnanet-201.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/08/vnanet-201.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F08%2Fvnenet.jpg&q=75"></div><p align="center"><em>Về phía thành phố, định hướng xuyên suốt là xây dựng Huế thành đô thị văn hóa, di sản, xanh, thông minh và bền vững; gắn bảo tồn bản sắc với phát triển đô thị, du lịch, dịch vụ và nâng cao chất lượng cuộc sống-TTXVN</em></p>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/08/vnenet.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Về phía thành phố, định hướng xuyên suốt là xây dựng Huế thành đô thị văn hóa, di sản, xanh, thông minh và bền vững; gắn bảo tồn bản sắc với phát triển đô thị, du lịch, dịch vụ và nâng cao chất lượng cuộc sống-TTXVN</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F08%2Fvna-potal-gin-giu-dong-tranh-dan-gian-noi-tieng-xu-hue-8741801.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/08/vna-potal-gin-giu-dong-tranh-dan-gian-noi-tieng-xu-hue-8741801.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F08%2F29.jpg&q=45"></div>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/08/29.jpg?w=800&ssl=1&quality=60"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F08%2F54.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/08/54.jpg?w=800&ssl=1&quality=75"></div>
 
 顺化市始终坚持将本市建设成为文化、遗产、绿色、智慧且可持续的城市，将文化特色保护与城市发展、旅游业、服务业发展及生活质量提升紧密结合。该市将继续发展文化产业与创意经济，提升顺化文化节（Festival Huế）品牌影响力，举办国家级和国际级文化、体育活动，并将“越南文化日”打造成年度活动。
 
@@ -846,71 +810,71 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 自1986年越南共产党第六次全国代表大会提出革新事业路线以来，四十年间，越南经济社会发展和城市面貌发生了深刻变化。河内、北宁、岘港、胡志明市和芹苴是其中具有代表性的地区，展现了全国发展空间不断拓展、基础设施日益现代化、人民生活质量持续提升的进程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F22%2F1-222-12-8-20.png&q=55"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/22/1-222-12-8-20.png?w=800&ssl=1&quality=30"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F22%2F2-222-12-8-22.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/22/2-222-12-8-22.png?w=800&ssl=1&quality=65"></div>
 
 与全国一道，河内逐步实现了从集中计划、包干机制向社会主义定向市场经济体制的转变。从昔日基础设施和资源条件受限的城市，首都不断拓展都市发展空间，创新管理方式，发展高附加值产业，同时进一步彰显其作为国家政治、行政中心和全国重要增长极的地位。
 
 革新开放40年来，河内经济规模持续扩大，经济结构朝着现代化方向转型，其中服务业发挥主导作用。2025年，河内地区生产总值（GRDP）增长8.16%。根据政府更新后的增长情景预测，2026年河内GRDP需实现11%的增长，为全国实现两位数经济增长目标作出贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F14%2Fhn2514-11-23-9.jpg&q=60"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/14/hn2514-11-23-9.jpg?w=800&ssl=1&quality=65"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F14%2Fhn514-11-18-45.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/14/hn514-11-18-45.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F14%2Fhn1514-11-18-12.jpg&q=55"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/14/hn1514-11-18-12.jpg?w=800&ssl=1&quality=60"></div>
 
 城市面貌日新月异，环城公路、放射状交通干线以及吉灵-河东、仁-河内火车站等城市轨道交通线路相继建成。在加大基础设施投资的同时，数字化转型、科技发展和创新活动也为经济增长开辟了新的空间。在现代化进程中，千年文化遗产得到持续保护和弘扬，成为旅游业和文化产业发展的重要资源。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F14%2Fhn1214-11-32-38.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/14/hn1214-11-32-38.jpg?w=800&ssl=1&quality=75"></div>
 
 在首都区域的发展空间中，北宁凭借持续推进的工业化进程和高新技术投资吸引力脱颖而出。从一个以农业为主要经济支柱的省份，北宁已发展成为全国重要的工业中心之一。2025年，北宁与北江合并后，新北宁省GRDP突破522万亿越盾，增长10.27%，位居全国第五。三星、安靠科技、富士康和佳能等集团在当地投资布局，助力其更加深入地融入全球生产和供应链。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F14%2Fvna-potal-bac-giang-cac-khu-cong-nghiep-nhon-nhip-tro-lai-556336314-11-29-37.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/14/vna-potal-bac-giang-cac-khu-cong-nghiep-nhon-nhip-tro-lai-556336314-11-29-37.jpeg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F14%2Fvna-potal-bac-giang-cac-khu-cong-nghiep-nhon-nhip-tro-lai-556336214-11-30-15.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/14/vna-potal-bac-giang-cac-khu-cong-nghiep-nhon-nhip-tro-lai-556336214-11-30-15.jpeg?w=800&ssl=1&quality=75"></div>
 
 在推动工业发展的同时，北宁高度重视保护和弘扬京北地区传统的文化价值和手工艺村。北宁官贺民歌被联合国教科文组织列入《人类非物质文化遗产代表作名录》；东湖民间画制作技艺被列入《急需保护的非物质文化遗产名录》。扶朗陶瓷、大拜铜铸、同骑木雕工艺、春来竹藤编织等传统手工艺村继续为当地增添独特的文化魅力。现代化工业园区与传统文化空间相互交融，共同构成这片土地独具特色的发展风貌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F14%2Fbn214-11-30-46.jpg&q=70"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/14/bn214-11-30-46.jpg?w=800&ssl=1&quality=70"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F22%2F3-322-12-8-23.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/22/3-322-12-8-23.png?w=800&ssl=1&quality=50"></div>
 
 在越南中部，战争结束后的最初几年，岘港曾面临基础设施薄弱、发展资源匮乏等诸多困难。随着全国革新开放事业不断推进，这座韩江之畔的城市逐步发挥地理位置的优势，改善基础设施并拓展城市空间。自1997年1月1日起，岘港成为中央直辖市，为地方主动制定发展战略、确立中部地区经济社会中心地位创造了有利条件。
 
 岘港大力推进城市整治和改造，完善基础设施，积极吸引投资。韩江两岸逐步开展城市改造，沿江道路、公园及新的城市公共空间相继建成。1998年动工、2000年通车的韩江大桥与陈氏理桥、龙桥、顺福桥等一批桥梁，进一步加强了韩江两岸连通，为城市向东扩展、面向大海发展创造了条件。在山茶半岛及沿海滩区，旅游和服务业基础设施逐步得到投资建设，推动岘港成为越南中部地区的热门旅游目的地。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F14%2F1814-11-44-14.jpg&q=60"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/14/1814-11-44-14.jpg?w=800&ssl=1&quality=65"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F14%2F5714-11-44-11.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/14/5714-11-44-11.jpg?w=800&ssl=1&quality=75"></div>
 
 2025年，岘港与广南省合并后，城市发展空间进一步扩大，推动中心城区与具有旅游、工业和海洋经济发展潜力的地区实现更紧密的联动。经济结构不断优化，服务业、旅游业和工业的比重逐步提高。海洋经济、信息技术、半导体产业和创新创业等领域日益受到重视，旨在提升经济增长质量和竞争力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F22%2F522-12-19-14.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/22/522-12-19-14.jpg?w=800&ssl=1&quality=75"></div>
 
 早在1986年越共六大召开之前，胡志明市便是积极探索、大胆试验以破除集中、包干管理机制障碍的先行地方之一。从生产和生活实践出发，当地在稻谷收购流通、商品分配以及扩大企业生产经营自主权等方面的创新做法，为党研究、总结实践经验和制定革新开放路线提供了现实依据。
 
 如今，胡志明市继续发挥着全国经济、金融、贸易、服务、工业和创新中心的作用。富美兴等新城区以及滨城-仙泉地铁1号线等基础设施工程，展现了城市现代化进程。2025年与平阳省、巴地头顿省合并后，胡志明市形成了更为广阔、相互联动的发展空间，将工业实力、海港体系和海洋经济与中心区域的金融、贸易及服务业优势紧密结合。这为该市大力发展数字经济、高新技术、现代物流以及加强与区域生产贸易中心联动奠定了坚实基础。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F14%2F3014-11-47-50.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/14/3014-11-47-50.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F14%2Fvna-potal-metro-so-1-ben-thanh-suoi-tien-mien-ve-ngay-quoc-khanh-29-824783314-11-47-45.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/14/vna-potal-metro-so-1-ben-thanh-suoi-tien-mien-ve-ngay-quoc-khanh-29-824783314-11-47-45.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F14%2F2714-11-47-3.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/14/2714-11-47-3.jpg?w=800&ssl=1&quality=75"></div>
 
 与胡志明市一样，芹苴也是九龙江平原地区的重要中心城市和商贸、服务及区域互联互通枢纽。自2025年7月1日与朔庄省、后江省合并以来，新芹苴市的发展空间进一步扩大，实现了中心城区与农业生产区、加工工业区及海洋经济区域的连接，为该市发挥中心辐射作用、推动全区域联动发展创造了有利条件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F14%2F26-can-tho-tphcm-can-tho14-11-50-16.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/14/26-can-tho-tphcm-can-tho14-11-50-16.jpg?w=800&ssl=1&quality=75"></div>
 
 农业和水乡文化继续构成芹苴的独特底蕴。当地多种水稻生产模式正逐步向规模化转型，广泛应用机械化设备、无人机、电子生产日志以及减排耕作方式。此外，水乡旅游在保护和传承西部地区独特文化价值的同时，也通过各类体验活动和旅游服务，为当地居民创造更多就业和生计机会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F14%2F11-can-tho-tphcm-can-tho14-11-50-54.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/14/11-can-tho-tphcm-can-tho14-11-50-54.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F14%2F22-can-tho-tphcm-can-tho14-11-51-13.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/14/22-can-tho-tphcm-can-tho14-11-51-13.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F14%2F03-can-tho-tphcm-can-tho14-11-51-55.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/14/03-can-tho-tphcm-can-tho14-11-51-55.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F14%2F23-can-tho-tphcm-can-tho14-11-51-53.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/14/23-can-tho-tphcm-can-tho14-11-51-53.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：改革开放40年：焕发新貌的土地
 
@@ -920,7 +884,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 *2026-12-21 07:28｜vietnam.vnanet.vn*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F17%2F217-14-24-42.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/17/217-14-24-42.jpg?w=800&ssl=1&quality=75"></div>
 
 在宣光省连绵起伏的石山之间，陇八亚麻布织造村以赫蒙族独具特色的传统手工艺吸引八方来客。从质朴的亚麻纤维，经当地妇女的巧手加工，化作一件件精美别致、民族特色浓郁的手工艺品，为这座村庄增添了独特的魅力。
 
@@ -928,15 +892,15 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 对于赫蒙族同胞而言，亚麻布不仅是制衣材料，更与日常生活、文化习俗和宗教信仰息息相关。织布技艺世代相传，充分体现了赫蒙族妇女的心灵手巧、坚韧品格和创智慧。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F17%2F117-14-51-2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/17/117-14-51-2.jpg?w=800&ssl=1&quality=70"></div>
 
 制作一幅完整的亚麻布，需经过约41道工序，大部分均由手工完成。从山地种植的亚麻开始，村民将其收割、晾晒、剥皮，再将纤维连接、捻制成细长的亚麻线。随后，亚麻线经过处理和软化，再放上织布机织成布匹。每一道工序都十分讲究，不仅要求精细的手工技艺，更离不开多年积累的实践经验。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F17%2F517-14-26-18.jpg&q=55"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/17/517-14-26-18.jpg?w=800&ssl=1&quality=45"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F17%2F417-14-26-14.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/17/417-14-26-14.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F17%2F317-14-26-9.jpg&q=65"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/17/317-14-26-9.jpg?w=800&ssl=1&quality=65"></div>
 
 蜂蜡绘纹与靛蓝染色相结合，是陇八亚麻制品独创的传统工艺。当地妇女凭借灵巧的双手描绘出各种线条和图案，不仅提升了产品的审美价值，也展现了赫蒙族同胞的文化观念和精神生活。
 
@@ -944,37 +908,37 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 据合作社主任黄氏梅介绍，过去，各家各户织造亚麻布主要是为了满足日常生活所需。合作社的成立为当地村民集中生产、推广和销售产品创造了条件，推动传统织造技艺向商品化方向发展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F17%2F717-14-39-52.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/17/717-14-39-52.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F17%2F817-14-40-26.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/17/817-14-40-26.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F17%2F917-14-40-30.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/17/917-14-40-30.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F17%2F1017-14-40-35.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/17/1017-14-40-35.jpg?w=800&ssl=1&quality=75"></div>
 
 如今，陇八亚麻织造合作社不仅是手工艺品的生产基地，也已成为吸引国内外游客前来参观、体验当地文化的旅游目的地。位于连接官坝与安明的交通线上，地处联合国教科文组织世界地质公园——同文岩石高原区域内，陇八亚麻布织造村是游客探索宣光高山地区时值得驻足体验的一站。
 
 来到这里，游客可亲眼目睹一幅亚麻布的制作全过程，从纤维处理、织布到蜂蜡绘纹和靛蓝染色等环节。在当地手工艺人的指导下，游客还有机会亲自尝试捻线、织布，或进行一些简单的装饰操作。这些体验让游客更加深入地了解每一件手工艺品所凝聚的心血、耐心与精湛技艺。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F17%2F1917-14-44-7.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/17/1917-14-44-7.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F17%2F2017-14-44-12.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/17/2017-14-44-12.jpg?w=800&ssl=1&quality=70"></div>
 
 合作社内陈列着琳琅满目的手工制品，如围巾、手提包、钱包、服装、被褥、枕头和纪念品等。游客可以选购这些手工艺品作为礼物，在感受当地传统文化魅力的同时，也为改善当地妇女的生计、保护和传承传统手工艺贡献一份力量。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F17%2F1217-14-46-18.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/17/1217-14-46-18.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F17%2F1317-14-46-24.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/17/1317-14-46-24.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F17%2F1417-14-46-29.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/17/1417-14-46-29.jpg?w=800&ssl=1&quality=75"></div>
 
 除了参观手工艺村，游客还可漫步村寨，欣赏赫蒙族传统民居，领略独具特色的石山风光。每年9月至次年4月，通常是到当地参观游览、体验民俗文化的适宜时节。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F17%2F1817-14-48-20.jpg&q=30"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/17/1817-14-48-20.jpg?w=800&ssl=1&quality=30"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F17%2F1617-14-48-10.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/17/1617-14-48-10.jpg?w=800&ssl=1&quality=70"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F17%2F1717-14-48-15.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/17/1717-14-48-15.jpg?w=800&ssl=1&quality=75"></div>
 
 在现代生活的节奏中，陇八村的织布机声依然有条不紊地响起。从服务于日常生活所需的传统手工艺品，到如今颇具吸引力的文化旅游产品，亚麻织造业正在焕发新的生机。每一幅布料、每一条围巾或每一件纪念品，不仅凝聚着手工艺人的精湛技艺与匠心，更承载着岩石高原上赫蒙族社区的文化特色、传统底蕴和蓬勃生命力。
 
@@ -990,7 +954,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 12月31日晚，“迎接2027新年倒计时”文艺晚会将在顺化市文化体育广场举行，主题为“百声问候迎新春，万般情谊紧相连”。晚会融合大型音乐演出与电子舞曲（EDM），以越南春节走亲访友的传统习俗为灵感，将顺化文化特色与现代音乐、舞台艺术相结合，展现亲情、代际交流和邻里守望的温暖情谊，为市民和游客带来一场充满青春活力的迎新盛会。 2027年1月1日，顺化艺术节组委会将在顺化皇城午门举行2027顺化艺术节发布仪式，并重现阮朝颁朔礼，即颁发新年历书的宫廷仪式，让公众和游客近距离感受阮朝宫廷文化的独特魅力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F31%2F831-8-13-48.jpg&q=45"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/31/831-8-13-48.jpg?w=800&ssl=1&quality=60"></div>
 
 顺化艺术节2027将继续采用“四季节庆”模式，全年推出各具特色的文化艺术活动，让市民和游客在不同季节感受古都的文化魅力与遗产价值。 春季艺术节以“古都之春”为主题，于1月至3月举行，重点展示宫廷礼仪、传统节庆和特色民俗活动；夏季艺术节以“皇城璀璨”为主题，于4月至6月举行，主要活动包括“梦幻皇宫”、2027年越南传统手工艺精华节、顺化国际艺术节周和顺化国际灯光节。 秋季艺术节以“顺化秋韵”为主题，于7月至9月举行，将推出文化、艺术、体育和遗产体验活动，包括顺化国际音乐与遗产周、“顺化奥黛”周、顺化体育节和顺化国际武术节。 冬季艺术节以“顺化之冬”为主题，于10月至12月举行，主要活动包括庆祝越南文化日、越南文化遗产日系列活动以及顺化国际茶叶节。 此外，2027年1月1日至3日，顺化市还将在安旧坊光中皇帝纪念碑区举办“槟山——西山豪气”主题活动，纪念阮惠登基称帝、率军北伐并大败清军238周年。 槟山是阮惠登基称帝、改元光中并率军北伐的重要历史地点。1789年己酉年春，阮惠率军取得玉回—栋多大捷。此次活动旨在缅怀民族英雄光中皇帝，弘扬爱国传统，激发民族自豪感，同时保护和弘扬历史文化遗产，推动当地文化旅游发展。 顺化市希望借助年初系列活动，营造喜庆热烈的迎新氛围，让市民和游客在欢度新年的同时，进一步感受古都深厚的历史底蕴和独特的文化魅力。（完）
 
@@ -1006,7 +970,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 据越通社驻法国记者报道，法国TF1电视台在12月23日播出的专题片《原始之美与历史印记：探索一个鲜为人知的越南之旅》中，带领观众走进宁平——这片被誉为“陆龙湾”的土地。这里的自然美景与悠久的历史文化价值交相辉映。游客乘坐的不是大型游船，而是传统的小船，穿行于石灰岩山脉之间蜿蜒曲折的河道，尽享宁静的环境，探索洞穴中神秘莫测的世界。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbatF0rPNPY1PA_721uD3-xeF2SyeAGEy5Q6tAAdbPxfc6GbXwwmZLUkoyNHnVbSoT7YS5VbEHkJ0x61V3ziq3erMs28pDD0gXkTea4pBJPsAVYRNeupoDzAsEdQYWhIsIcF_tP1WIiSBLwXm6i0LISiQ%2Fvnanet_vna-potal-dua-di-san-truyen-thong-tro-thanh-diem-nhan-san-pham-cong-nghiep-van-hoa-8726946.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbatF0rPNPY1PA_721uD3-xeF2SyeAGEy5Q6tAAdbPxfc6GbXwwmZLUkoyNHnVbSoT7YS5VbEHkJ0x61V3ziq3erMs28pDD0gXkTea4pBJPsAVYRNeupoDzAsEdQYWhIsIcF_tP1WIiSBLwXm6i0LISiQ/vnanet_vna-potal-dua-di-san-truyen-thong-tro-thanh-diem-nhan-san-pham-cong-nghiep-van-hoa-8726946.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 宁平省华闾庙会的迎水仪式。图自越通社
 
@@ -1024,7 +988,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 越南天堂（Paradise Vietnam）集团销售总监阮国维介绍，2026年底至2027年初国际游客数量同比增长约8%至10%，人均消费水平增长约10%至15%。这反映出国际游客倾向于优先选择高端住宿设施和豪华游轮的趋势。 除了欧洲这一高端游轮市场的传统客源地外，印度、中东、俄罗斯和澳大利亚等市场正凭借多元化的体验需求和较长的停留时间，带来众多开发机遇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F30%2F330-8-2-40.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/30/330-8-2-40.jpeg?w=800&ssl=1&quality=75"></div>
 
 在清化省岑山（Sầm Sơn），2026年FLC岑山度假区接待游客近30万人次，其中国际游客近1万人次，是上年的3倍。韩国、中国和日本是前三大客源市场，约占国际游客总数的61%。 除国际游客外，会奖旅游（MICE）正成为备受重视的发展方向，以降低滨海旅游的季节性波动。由于受天气因素影响较小，这一细分市场能够在淡季创造客源，并吸引国际会议和研讨会团队。 在东南亚各旅游目的地竞争加剧的背景下，开发具有地方特色的产品、丰富游客体验以及提升服务质量已成为迫切要求。 阮国维表示，企业不再局限于单纯的观光航程，而是在游轮上深度融合本土文化元素、演艺活动、特色美食和夜间娱乐项目，让游客感受遗产的生动与独特。此外，开发连接下龙湾与兰夏湾的长线航程，并将游轮度假与陆地酒店住宿相结合，也是延长游客停留时间、提高消费水平的有效解决方案。 与此同时，FLC岑山度假区总经理桑尼·盖（Sunny Ghaiee）表示，高尔夫、水疗（SPA）及康养度假产品具备全年开发潜力，即使在夏季以外也同样具有吸引力。
 
@@ -1058,7 +1022,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 胡志明市旅游局局长范辉平指出，在旅游发展空间不断扩大的背景下，发掘和推广具有代表性的模式、产品和服务，对于连接资源、拓展市场以及提升旅游经济价值具有切实意义。此外，胡志明市拥有突出的优势，具备多元化的旅游生态体系，涵盖现代化都市、文化遗产、特色美食、自然风光和海岛资源。这为该市扩大旅游产品种类、提升竞争力以及开拓高价值国际游客市场奠定了基础。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbatbPnZdRPVwUbHUXxMuMaVDDQwH67KjntpXf9WKYSbDK%2Fvnanet-vung-tau.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbatbPnZdRPVwUbHUXxMuMaVDDQwH67KjntpXf9WKYSbDK/vnanet-vung-tau.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 在胡志明市头顿坊三胜塔广场区域，水上体育活动精彩纷呈。图：越通社发
 
@@ -1144,7 +1108,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 广宁市人民委员会主席裴文康要求各厅局、行业和地方密切掌握生产经营动态，全面排查规划、征地拆迁、原材料供应及投资进度等方面的瓶颈，并妥善处理2026年遗留问题。各项任务落实必须确保“明确责任人、明确任务内容、明确完成时间、明确产出成果、明确责任划分和明确权力范围”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F25%2F725-7-41-29.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/25/725-7-41-29.png?w=800&ssl=1&quality=75"></div>
 
 紧扣2026年“实现经济增长突破、提升城市品质，早日达到中央直辖市标准”的工作主题，该市着力破除投资和营商壁垒，坚持以人民和企业为中心，优化服务。
 
@@ -1170,11 +1134,11 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 该礼品套装的一大亮点是溪山咖啡遗产网站（网址：https://disancaphekhesanh.vn），该网站上线后即吸引了众多关注者的目光。 12月22日，溪山乡人民委员会主席蔡氏娥表示，建设咖啡遗产网站被视为一种新做法，旨在保护、促进数字化并传播与溪山土地上的咖啡树紧密相连的历史与文化价值。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F24%2F924-8-0-30.png&q=65"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/24/924-8-0-30.png?w=800&ssl=1&quality=70"></div>
 
 据历史资料记载，1926年，法国植物学家欧仁·普瓦兰（Eugène Poilane）将利比里卡（Liberica）咖啡品种引入溪山种植，逐步在这片土地上形成了最早的咖啡种植园。历经整整100年的形成与发展，咖啡树已成为当地居民经济和文化生活的重要组成部分，同时也造就了带有溪山品牌的特色产品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5ppAc-bXM2acVHKVziQdjrUWiW5-7pTyl-gxhzo1yZDY%2Fca-phe-3047.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5ppAc-bXM2acVHKVziQdjrUWiW5-7pTyl-gxhzo1yZDY/ca-phe-3047.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 广治省通过数字平台推广溪山百年咖啡遗产。图自人民报
 
@@ -1190,59 +1154,59 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 坐落于底江之畔的河内市青威乡钟村，素以传统制笠技艺闻名遐迩。经过工匠们的精心制作，一顶顶斗笠不仅承载着越南文化之美，还在款式设计上不断推陈出新，为这一手工艺村在现代生活中开辟了新的发展空间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F13%2F113-11-26-59.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/113-11-26-59.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F13%2F213-11-27-30.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/213-11-27-30.jpg?w=800&ssl=1&quality=75"></div>
 
 每逢农历初四、初十、十四、二十、二十四和二十八的集市日，来到钟村的游客都能感受到村亭广场上的热闹非凡的氛围。清晨5时，一担担洁白光亮的棕榈叶、一摞摞削制光滑的竹圈，以及数千顶成品斗笠便陆续摆满集市，构成传统手工艺村的熟悉景象。
 
 钟村制笠技艺已有数百年历史。据当地长者讲述，早在公元8世纪，村民便开始制作各式各样的斗笠，如扁平顶斗笠、凸顶笠、锥形斗笠等。钟村斗笠以结实耐用、造型轻巧和做工精致而闻名。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F13%2F0313-11-29-52.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/0313-11-29-52.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F13%2F613-11-31-23.jpg&q=55"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/613-11-31-23.jpg?w=800&ssl=1&quality=40"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F13%2F913-11-31-25.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/913-11-31-25.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F13%2F413-11-31-20.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/413-11-31-20.jpg?w=800&ssl=1&quality=75"></div>
 
 制作一顶斗笠，工匠需经过多道繁复工序，包括挑选棕榈叶、揉搓、晾晒、将叶片熨平、削制竹圈、缝制笠面和装上笠带等。为了保证斗笠的品质，通常会挑选老叶。尤为讲究的是，斗笠由16道竹篾精心削制、均匀排列并巧妙衔接而成的笠圈支撑，使成品既坚固耐用，又不失柔美轻盈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F13%2F813-11-32-37.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/813-11-32-37.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F13%2F1013-11-35-10.jpg&q=65"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/1013-11-35-10.jpg?w=800&ssl=1&quality=50"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F13%2F713-11-35-7.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/713-11-35-7.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F13%2F1113-11-35-13.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/1113-11-35-13.jpg?w=800&ssl=1&quality=75"></div>
 
 多年来一直坚守传统制笠技艺的黎文绥艺人，至今仍孜孜不倦地制作竹圈、加工叶片。他家是当地率先将斗笠生产与体验旅游相结合的家庭之一。目前，他个人已有5款产品获得河内市四星级“OCOP”（一乡一品）认证。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F13%2F1413-11-37-5.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/1413-11-37-5.jpg?w=800&ssl=1&quality=70"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F13%2F1313-11-37-2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/1313-11-37-2.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F13%2F1513-11-37-8.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/1513-11-37-8.jpg?w=800&ssl=1&quality=75"></div>
 
 在传承传统斗笠款式的同时，钟村村民还不断创新设计，推出融入花草图案及根据客户要求定制装饰图案的多种款式，进一步提升产品价值。因此，一顶手工斗笠既满足日常使用需求，也成为承载越南文化特色的纪念品。
 
 如今，钟村斗笠不仅畅销河内、会安、顺化等国内知名旅游目的地，还通过国际游客走进日本、韩国、法国和美国等市场。这些产品的广泛传播，进一步推动越南传统手工艺品走近世界各地的消费者。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F13%2F1213-11-39-15.jpg&q=30"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/1213-11-39-15.jpg?w=800&ssl=1&quality=30"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F13%2F1713-11-39-18.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/1713-11-39-18.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F13%2F1913-11-39-21.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/1913-11-39-21.jpg?w=800&ssl=1&quality=75"></div>
 
 在不断拓展市场的同时，钟村也逐渐成为深受国内外游客和摄影师青睐的体验旅游目的地。在这里，游客不仅可以了解手工艺村的悠久历史，还能近距离观看斗笠制作的各道工序，聆听手工艺人讲述传统技艺背后的故事，并亲手尝试部分制作环节，完成属于自己的手工作品。
 
 黎文绥艺人介绍，年初至今，他家已接待逾1万人次国内外游客前来参观、了解和体验斗笠制作。每人只需5万越盾即可了解斗制作流程，并亲自参与部分制笠工序。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F13%2F2013-11-40-35.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/2013-11-40-35.jpg?w=800&ssl=1&quality=55"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F13%2F2213-11-40-40.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/2213-11-40-40.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F13%2F2113-11-40-37.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/2113-11-40-37.jpg?w=800&ssl=1&quality=75"></div>
 
 据竹藤斗笠合作社董事会主席谢秋香艺人介绍，当地制笠户正积极与各旅游机构对接，吸引游客来到村里，亲身体验斗笠制作过程。这一举措既有助于弘扬传统手工艺，也为村民创造了额外收入。
 
@@ -1262,7 +1226,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 汽车专家、Otofun论坛管理员成黎表示，2026年市场主要有三大看点：消费规模持续扩大、品牌间竞争愈发激烈以及产品结构向绿色节能方向转型。值得关注的是，中国汽车品牌的深度参与正对长期在越南占据优势地位的日系、韩系和美系车企形成更大压力。特别是2026年，一家中国汽车品牌在越南投资建设的首座汽车制造厂正式竣工，体现出中国车企在越布局从进口分销向投资生产延伸的趋势。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F17%2F317-22-55-0.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/17/317-22-55-0.png?w=800&ssl=1&quality=75"></div>
 
 越南汽车市场电动化车型渐成主流。图自越通社
 
@@ -1292,7 +1256,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 该研究基于三大类标准：2022—2026年期间入选越南最大企业500强榜单（VNR500）企业的集聚程度；2026年投资环境及吸引外资能力；对国家经济增长的贡献度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F17%2F317-7-53-51.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/17/317-7-53-51.png?w=800&ssl=1&quality=75"></div>
 
 据越南评估报告股份公司报告，2026年是2026—2030年经济社会发展阶段的开局之年，年均国内生产总值（GDP）增长目标设定为10%以上。世界银行预测，2026年越南GDP增速有望达9.2%，创近三十年来新高。2026年前9个月，外资企业出口额增长29.3%，而国内企业仅增长7.3%。这一差距凸显出激发内生动力的迫切要求，其中大型企业在培育供应商网络和推动创新方面发挥核心引领作用。
 
@@ -1316,7 +1280,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 在湄澜合作机制成立与发展的十周年之际接受越通社驻京记者的采访时，北京外国语大学东南亚研究中心主任米良教授指出，越南是湄澜合作从初创走向成熟的核心推动力量之一。 米良教授表示，越南自机制启动之初便深度参与全流程建设。越南始终以“积极、负责任的流域沿岸国”身份参与湄澜合作，秉持自身奉行的独立、自主、多边化、多样化外交路线，既深度融入湄澜合作整体进程，又充分结合自身区位优势与发展需求，推动湄澜合作与其他湄公河次区域合作框架形成协同互补，在平衡区域利益、兼顾多元诉求方面发挥了不可替代的协调作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F26%2F526-10-9-17.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/26/526-10-9-17.png?w=800&ssl=1&quality=75"></div>
 
 谈到越南的具体贡献与实践行动时，米良教授表示，在湄澜合作机制正式启动前的筹备期，越南是核心参与方之一，主动围绕合作基本原则、组织架构设计、优先合作领域提出系统性方案，其中关于水资源协同管理、跨境经济互联互通的具体建议，得到其他成员国的广泛认同并最终落地。 米良教授表示，自该机制启动之初，越南便以积极、负责任的沿岸国家身份深度参与了整个建设进程。基于独立自主、全方位和多边化的外交路线，越南既主动参与共同合作进程，又结合自身地理优势与发展需求，推动湄公河—澜沧江合作机制同其他大湄公河次区域合作框架之间的协调与互补。他认为，越南实现区域内各国利益平衡和关系协调，从而有助于保持该机制的开放性与包容性，并推动互利共赢的合作。 越南围绕合作原则、组织架构以及优先领域提出的各项建议，特别是关于加强水资源联合管理与深化跨境经济互联互通的倡议，为该机制的建立奠定了重要基础。 在互联互通领域，越南积极推动跨境公路、铁路、口岸升级等基础设施项目落地，打通越南—东盟—中国的跨境物流通道，大幅提升次区域供应链流通效率。 在民生领域，米良教授认为，湄澜合作专项基金在越南全国范围内落地了近百个项目，覆盖智慧农业、农村基建、教育医疗、清洁供水等多个领域，切实改善了越南多地基层民众的生活福利，助力地方经济发展。 米良教授还强调了越南作用的独特价值。越南地处湄澜流域下游，是湄公河三角洲的核心所在，其深度参与湄澜合作，让全流域从上游到下游的发展诉求得到更充分的兼顾，有效提升了湄澜合作的包容性与代表性。 越南在数字经济、跨境物流、现代农业等领域的发展经验，也通过湄澜合作平台向其他成员国分享，丰富了次区域合作的经验储备，为湄澜合作打造多元包容的2.0版本提供了重要支撑。 米良教授指出，作为奉行独立自主外交路线的负责任成员国，越南的参与也让湄澜合作的多边属性更加凸显，进一步强化了机制“六国共商、共建、共享”的核心底色，助力湄澜合作始终沿着平等协商、互利共赢的方向持续推进。（完）
 
@@ -1332,13 +1296,13 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 在赴中国出席2026年APEC领导人会议周并开展双边活动期间，越共中央总书记、国家主席苏林会见中共中央政治局委员、广东省委书记黄坤明，建议双方继续有效发挥广东省与越南各部委和地方之间的合作机制。越通社社长武越庄表示，此次工作会谈是落实越共中央总书记、国家主席苏林指示的一项举措；此次越通社与广东省委宣传部的工作会谈，以及越通社与南方传媒集团建立合作关系，将有助于加强宣传推广两国的发展潜力和优势。 特别是在广东省深圳市刚刚成功举办2026年APEC领导人非正式会议周、越南将担任2027年APEC东道主的背景下，越通社社长武越庄高度评价建立“从深圳到富国”APEC媒体传播合作计划框架的建议。这不仅是两个APEC举办地之间的旅程，也是落实各成员经济体共同承诺的旅程。 会谈中，双方就今后的媒体合作方向和内容进行了交流，重点围绕分享APEC信息组织工作经验、加强对越南举办的2027年APEC相关活动及各举办地的宣传推广等方面展开。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbajfD7TmANvUD_YnNfRv-WXgwZO6DMrD70DNfT6RHbQEPL84FOkzSl5arNDCi6At82armmIQ1fRExi-sxrUlLJ-5W_t1C1t8ajOw8K3GsmUG6cQoKcPJEd2lkKBikOkrx7tvGt8eny-KLmUBqyXQvBRGfXBPUc5G3T5R-GZy427qp%2Fvnanet_potal-thong-tan-xa-viet-nam-lam-viec-voi-ban-tuyen-truyen-tinh-uy-quang-dong-trung-quoc-9239539.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbajfD7TmANvUD_YnNfRv-WXgwZO6DMrD70DNfT6RHbQEPL84FOkzSl5arNDCi6At82armmIQ1fRExi-sxrUlLJ-5W_t1C1t8ajOw8K3GsmUG6cQoKcPJEd2lkKBikOkrx7tvGt8eny-KLmUBqyXQvBRGfXBPUc5G3T5R-GZy427qp/vnanet_potal-thong-tan-xa-viet-nam-lam-viec-voi-ban-tuyen-truyen-tinh-uy-quang-dong-trung-quoc-9239539.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 越通社编辑秘书与对外关系部代表和南方国际传播中心代表签署合作协议。图自越通社
 
 值此机会，越通社领导、广东省委宣传部和南方传媒集团代表共同举行“从深圳到富国”APEC媒体传播合作计划启动仪式。越通社编辑秘书与对外关系部代表和南方国际传播中心代表签署了合作协议。 在越南宣传推广广东文化和旅游 同日下午，2026年广东文化旅游推广活动在河内中国文化中心举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbajfD7TmANvUD_YnNfRv-WXiRgbU_yIVL7ZiJSja4HZ-BUPkNxL-WpMKG2-imgGktHjswqsIP_LEp82kUO0APDQUSDqSf9HjZ75vd0ZdB7mjTVAiBO1TqADKoo1SgT8mrr6FwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-chuong-trinh-quang-ba-van-hoa-va-du-lich-quang-dong-tai-viet-nam-9239216.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbajfD7TmANvUD_YnNfRv-WXiRgbU_yIVL7ZiJSja4HZ-BUPkNxL-WpMKG2-imgGktHjswqsIP_LEp82kUO0APDQUSDqSf9HjZ75vd0ZdB7mjTVAiBO1TqADKoo1SgT8mrr6FwXBnJYLgzc2pvtOMH7yc/vnanet_potal-chuong-trinh-quang-ba-van-hoa-va-du-lich-quang-dong-tai-viet-nam-9239216.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 双方企业在2026年广东文化旅游推广活动框架内签署合作协议。图自越通社
 
@@ -1356,7 +1320,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 老街省文化、体育与旅游厅领导代表在闭幕式上表示，本届赛事留下的不仅是成绩、奖牌和名次，更是越南老街与中国红河两地运动员、体育代表团及人民之间结下的深厚情谊与互助精神。赛事有助于促进老街省与红河州在体育、文化和旅游领域的交流，进一步深化双方友好合作，为建设和平、友好、稳定与发展的边境地区作出积极贡献。 本届国际自行车赛于12月18日至20日在老街省举行，为期三天。该赛事创办于2017年，今年是第七届。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVAQ1fyir6C69zqU6UlupzuGirQVSyNYFcp-d7Xv6iR1lJOZmQ0O10bfzmkzCZ_tEvIKaXk4XxuyPp13Y6DON-Zv_O3FlFFVvvqg79-rvNvtfi6U09JthB8g-GIQ6J0Sa_mUCamOTyUBrdzVEPhk_eGGPicOjOW6ENKo0UzV0ZMDAVK744Mi1mRWEasfFQYcR8lyynohtu2wBg5NgkP0A9EI%2Fvnanet_potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-1.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/oLEkzPrlN42noGehH_8OVAQ1fyir6C69zqU6UlupzuGirQVSyNYFcp-d7Xv6iR1lJOZmQ0O10bfzmkzCZ_tEvIKaXk4XxuyPp13Y6DON-Zv_O3FlFFVvvqg79-rvNvtfi6U09JthB8g-GIQ6J0Sa_mUCamOTyUBrdzVEPhk_eGGPicOjOW6ENKo0UzV0ZMDAVK744Mi1mRWEasfFQYcR8lyynohtu2wBg5NgkP0A9EI/vnanet_potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-1.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 颁奖典礼。图自越通社
 
@@ -1414,61 +1378,13 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 安江省将筹备APEC 2027领导人会议视为国家一项极其重要的政治外交任务，也是为富国岛完善基础设施结构、提升城区面貌、开辟突破性发展机遇的战略契机。为此，该省集中资源，对整个建设区域内的各项项目进行同步指导和管理，严格遵循“三不”原则，加紧管控进度，提高公共投资拨付效率，以坚决推进在富国特区服务APEC 2027领导人会议的重点工程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F24%2F624-7-53-37.png&q=55"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/24/624-7-53-37.png?w=800&ssl=1&quality=45"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F31%2F631-16-39-11.jpg&q=75"></div><p align="center"><em>胡志明市吸收100亿美元侨汇</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/31/631-16-39-11.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市吸收100亿美元侨汇</em></p>
 
 2026年胡志明市吸收侨汇预计达99.9亿美元，较2025年的历史纪录小幅下降3.4%。值得注意的是，侨资在下半年明显复苏，主要增长动力来自亚洲地区。
 
 標籤：安江省：集中资源推进服务APEC 2027的项目
-
-
----
-### 富国——2027年APEC前夕的世界之约
-
-*2026-12-21 07:28｜vietnam.vnanet.vn*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F17%2F117-9-14-15.jpg&q=75"></div>
-
-2026年岁末，从高空航拍镜头俯瞰，安江省富国特区宛如一幅绚丽多彩、令人自豪的画卷。这里，自然之美与现代生活交相辉映，展现出这座国际旅游目的地日益焕发的活力与现代风貌。
-
-距离越南于2027年11月主办亚太经济合作组织（APEC）领导人会议周恰好还有一年，安江省富国特区正以崭新的面貌迎接这一国际盛会。这座面积逾570平方公里、人口近18万的“玉岛”，将旖旎的自然风光、独具特色的海岛文化与现代都市生活节奏和谐融为一体。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F17%2F217-9-17-29.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F17%2F317-9-18-45.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F17%2F417-9-28-18.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F17%2F517-9-30-40.jpg&q=75"></div>
-
-从高空俯瞰，具有地中海建筑风格的商业街区、蜿蜒曲折的运河以及造型别致的桥梁，共同构成了充满活力的旅游景观。规模宏大的娱乐休闲综合体及别具一格的建筑工程不断提升海岛的吸引力，使富国成为集多种旅游体验于一体、深受国际游客青睐的旅游目的地。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F17%2F617-9-32-37.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F17%2F717-9-34-32.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F17%2F817-9-36-44.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F17%2F917-9-37-50.jpg&q=75"></div>
-
-在现代都市生活之外，白沙滩、长滩和柯姆海滩等沙滩以洁白细腻的沙质与高端度假设施，为游客提供了高品质的休闲度假体验。与此同时，传统渔村、水产养殖活动以及富有地方特色的社区文化依然得到保护和传承，共同彰显出“玉岛”独特的魅力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F17%2F1017-9-39-43.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F17%2F1217-9-40-59.jpg&q=70"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F17%2F1317-9-42-31.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F17%2F1417-9-43-52.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F17%2F1517-9-46-4.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F17%2F1617-9-47-35.jpg&q=75"></div>
-
-为了迎接2027年APEC，富国正集中力量完善基础设施，提升服务质量和国际大型活动承办能力。自然、文化与现代元素的交融，不仅造就了这座旅游目的地的吸引力，更为富国向世界推广活跃、友善且深度融入国际社会的越南形象开辟了重要机遇。
-
-標籤：富国——2027年APEC前夕的世界之约
 
 
 ---
@@ -1502,13 +1418,13 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 越南数字经济继续保持积极增长势头，人工智能（AI）应用在日常生活和商业活动中的日益普及，正成为推动经济增长的重要动力。据谷歌（Google）、淡马锡（Temasek）和贝恩公司（Bain & Company）联合发布的《2026东南亚电子经济》报告（e-Conomy SEA 2026），预计2026年越南数字经济商品交易总额（GMV）将达490亿美元，同比增长20%，使越南跻身东南亚数字经济增长最快的国家行列，与马来西亚并列。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F15%2F115-23-28-28.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/15/115-23-28-28.jpg?w=800&ssl=1&quality=75"></div>
 
 电子商务、在线旅游、在线媒体、网约车和外卖服务等四大核心领域均保持两位数增长。
 
 对越南数字经济做出评估时，美国Teradata集团亚太及日本地区副总裁乔希·阿博特（Josh Abbott）认为，越南市场的发展速度“令人惊叹”。增长不仅体现在高科技制造业，还扩展至银行业、其他经济领域以及公共部门。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCFC6k9u4sUWlUS47M5adfxlj_xyubXb809b7XMWCqzB-FJt_M0PxrWfBD7vEvdlGy2a_vXapHLa0A4rfYMAsB1UKARGKTARmYFzZPKhy-BeA0TylJ0m32oLqxmNEq761f3JuijzbPg2T_haRUZrFUXw62M3HGlSozd4jCY9nLGoZSmPSAkYuxploQ8i5u5va_Oh6AxFZnC4ccmvE8uFFMg%2Fvnanet_potal-vietnam-post-day-manh-ung-dung-cong-nghe-hien-dai-theo-nghi-quyet-57-nang-tam-logistics-va-thuc-day-kinh-te-so-8650941.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CFC6k9u4sUWlUS47M5adfxlj_xyubXb809b7XMWCqzB-FJt_M0PxrWfBD7vEvdlGy2a_vXapHLa0A4rfYMAsB1UKARGKTARmYFzZPKhy-BeA0TylJ0m32oLqxmNEq761f3JuijzbPg2T_haRUZrFUXw62M3HGlSozd4jCY9nLGoZSmPSAkYuxploQ8i5u5va_Oh6AxFZnC4ccmvE8uFFMg/vnanet_potal-vietnam-post-day-manh-ung-dung-cong-nghe-hien-dai-theo-nghi-quyet-57-nang-tam-logistics-va-thuc-day-kinh-te-so-8650941.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 越南邮政总公司（Vietnam Post）加快邮政行业数字化转型，主动将科技应用于生产经营活动。图自越通社
 
@@ -1532,11 +1448,11 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 越南政府副总理胡国勇出席仪式并发表指导性讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F11%2F111-21-56-6.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/11/111-21-56-6.jpg?w=800&ssl=1&quality=75"></div>
 
 越南科学技术部科学技术战略学院副院长陈明新表示，在首次正式参加《2026年世界数字竞争力及人工智能排名》评估中，越南在70个经济体中排名第37位，得分78.09分，跻身全球前50大经济体之列。在东南亚地区，在接受评估的6个经济体（新加坡、马来西亚、泰国、越南、印度尼西亚和菲律宾）中，越南排名第3。这一积极成果体现了越南在落实越共中央政治局关于推进科技、创新和国家数字化转型突破发展的第57-NQ/TW号决议过程中取得的进展，尤其是在推进数字基础设施建设发展、数字化转型、技术成果转化以及治理方式转变等方面所作出的努力。 除综合排名外，越南在各分项指标中也取得了值得关注的成绩，其中，人工智能应用排名第13位，数字与人工智能治理排名第15位，效能排名第21位。这些成果表明，与其他参评经济体相比，越南在数字技术、人工智能应用和数字治理方面具有一定优势。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCFC6k9u4sUWlUS47M5adf8-mJs8xl986tqYwOzrqiD8kIbsCL8sunD1PCa1m-t2C%2Fvnanet_dpm-dung.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CFC6k9u4sUWlUS47M5adf8-mJs8xl986tqYwOzrqiD8kIbsCL8sunD1PCa1m-t2C/vnanet_dpm-dung.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 越南政府副总理胡国勇出席仪式。图自越通社
 
@@ -1554,7 +1470,7 @@ IMD世界竞争力中心主任阿图罗·布里斯(Arturo Bris)教授指出，�
 
 据悉，8月22日至11月26日，K72队干部和战士在柬埔寨执行任务期间，已克服困难，积极开展搜寻和归集工作，共找到117具烈士遗骸。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F28%2Fpotal-dong-nai-don-hai-cot-liet-si-quan-tinh-nguyen-va-chuyen-gia-viet-nam-hy-sinh-tai-campuchia-918257828-22-39-26.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/28/potal-dong-nai-don-hai-cot-liet-si-quan-tinh-nguyen-va-chuyen-gia-viet-nam-hy-sinh-tai-campuchia-918257828-22-39-26.png?w=800&ssl=1&quality=75"></div>
 
 迎接在柬埔寨牺牲的越南志愿军和专家烈士遗骸归国。图自越通社
 
@@ -1572,25 +1488,25 @@ IMD世界竞争力中心主任阿图罗·布里斯(Arturo Bris)教授指出，�
 
 *2026-11-28 10:58｜vietnam.vnanet.vn*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F08%2F06%2Fghep-1-6-10-55-5.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/08/06/ghep-1-6-10-55-5.jpg?w=800&ssl=1&quality=75"></div>
 
 父亲启程南下执行特殊任务半个多世纪以来，林玉山老人至今未能亲手在林通烈士墓前上一炷香，也不知父亲曾战斗和牺牲于何处。直到在国家第三档案馆接过“赴B干部”（赴南方工作干部）档案副本，全家人历时56年的寻父之路才终于迎来珍贵线索。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F08%2F06%2F96-10-44-41.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/08/06/96-10-44-41.jpg?w=800&ssl=1&quality=75"></div>
 
 值此七月感恩月之际，林玉山致信国家第三档案馆，获赠这份珍藏了半个多世纪的档案副本。对这个家庭而言，这些行政文书正是无价的纪念物，留存着一去不复返的父亲为数不多的人生印记。 林玉山动情地说道：“有的离别只有几天、几个月或几年，但也有长达半个多世纪的离别。我们一家人寻找父亲整整56年了。如今，我们这些儿女都已六十多岁，却依然不知道父亲曾在哪个战场战斗、在何种情形下牺牲、长眠于何处，至今也没能找回战后失散的父家亲人。” 一家人分享这段故事，希望能借此重逢父亲当年的老战友，或找回战后失去联系的父系亲属后代。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F08%2F06%2F16-10-45-27.jpg&q=60"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/08/06/16-10-45-27.jpg?w=800&ssl=1&quality=50"></div>
 
 一页页档案诉说“赴B干部”的一生 这份档案共包含赴B干部证、个人简历、工作调动决定及党组织关系材料等11份文件，完整再现了林通烈士的革命生涯。 1970年12月6日签发的“赴B”干部证清晰记载：林通（化名阮善）， 生于1925年3月2日，籍贯西贡多高（今属胡志明市），精通法语。
 
 他是教师林文心与阮氏瑞之子，有两位兄长林俊达、林晋事，妹妹林玉英（自1945年起失联），以及5位同父异母的弟妹（林晋位、林晋景、林晋春、林晋生和林翠柳）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F08%2F06%2F26-10-46-4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/08/06/26-10-46-4.jpg?w=800&ssl=1&quality=70"></div>
 
 他自1945年八月革命之初便投身革命，在1954年集结北上前曾在南部多个单位工作。据档案记载，自1945年8月25日起，他成为西贡—堤岸市先锋青年团成员；同年9月2日，任西贡新闻宣传与报刊审查科干部；1945年9月30日至1948年，志愿参军，编入平川联支第2支队第2连。1948年至1949年，任南部K7密务科研究干部、无线电台台长；1949年至1954年，先后担任东南部多高中央司令部无线电台台长，以及首边、龙洲沙省队参谋小组组长。1954年10月，他在同塔梅联合区（100天集结区）集结北上。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F08%2F06%2F36-10-47-4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/08/06/36-10-47-4.jpg?w=800&ssl=1&quality=75"></div>
 
 1954年至1959年，他担任330师658团参谋小组组长。1959年12月27日，他转业，任太原钢铁区机械施工团计划科科长；1959年至1961年，负责重工业部设计院初级技术学校工作；1962年至1963年，赴河内进修企业管理。1964年至1965年，他任鸿基煤港行政综合科科长；1966年至1969年，任迪奈煤矿财务会计科科长；自1969年10月15日起，担任锦普汽车运输企业财务会计科科长。
 
@@ -1598,21 +1514,21 @@ IMD世界竞争力中心主任阿图罗·布里斯(Arturo Bris)教授指出，�
 
 林玉山讲述道：“我母亲从未责怪过父亲。她明白，当年父亲这么做，是为了保护妻子和孩子。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F08%2F06%2F86-10-50-24.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/08/06/86-10-50-24.jpg?w=800&ssl=1&quality=75"></div>
 
 他至今铭记母亲讲起的最后一次告别——那时他才6岁。那天，父亲躺在吊床上抱着两岁的小女儿，默默流泪。妻子问：“你怎么了？”他只是温和地笑着说：“眼里进灰了。”随后握住妻子的手嘱咐道：“这次出差可能会去很久，你在家辛苦照顾好孩子们。”谁也没想到，那竟成了永别。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F08%2F06%2F46-10-47-45.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/08/06/46-10-47-45.jpg?w=800&ssl=1&quality=75"></div>
 
 1990年2月22日，部长会议主席签署第20/CT-KT号决定，向原籍胡志明市第一郡多高街区、1970年牺牲的林通烈士追授“祖国记功”证书。 半个多世纪的漫漫寻父路 国家统一后，林玉山的母亲回到丈夫生前工作过的广宁省各单位打听，却杳无音讯，只好前往政府统一委员会查询。 1977年，后方管理处处长潘裘受理此事时深感意外，因为档案中写着林通尚未成家。1977年4月16日，政府统一委员会签发公文证实其家庭困境，提请地方为烈士妻儿安排工作，原文写道：“河内市慈廉县忠文乡冯光村范氏审女士目前正抚养照料两名子女——1965年出生的林玉山和1969年出生的林氏清明，系林通同志亲生子女。林通同志原籍胡志明市第一郡，生前任职于广宁省锦普汽车企业，1970年赴B工作，目前下落不明。范氏审女士家庭抚养两孩目前十分困难，特提请当地政府与群众团体予以关心帮扶，为其解决就业问题，以保障范氏审女士及林玉山、林氏清明两名孩子的基本生活。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F08%2F06%2F56-10-48-22.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/08/06/56-10-48-22.jpg?w=800&ssl=1&quality=75"></div>
 
 顺着履历表上的联络人信息，一家人找到了伯母范氏幸（居住在河内湖畔发电厂集体宿舍区）及堂亲黄晋杰。林玉山回忆道：“见到我们时，伯母一把抱住父亲的孩子，激动地说：‘天哪，长得太像阿通了！他怎么能说自己从未有过妻儿呢！’”一家人领回了父亲留下的统一牌自行车和行李箱，但此后范氏幸搬迁，双方再次失去联系。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F08%2F06%2F66-10-48-55.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/08/06/66-10-48-55.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F08%2F06%2F76-10-49-39.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/08/06/76-10-49-39.jpg?w=800&ssl=1&quality=75"></div>
 
 林玉山的母亲带着孩子重返南方谋生，在渺茫的希望中继续苦苦寻找。1982年她再回河内时，政府统一委员会已撤销，最后的线索也逐渐中断。
 
@@ -1620,10 +1536,44 @@ IMD世界竞争力中心主任阿图罗·布里斯(Arturo Bris)教授指出，�
 
 一家人殷切期盼能获得关于范氏幸女士、黄晋杰先生后人、林氏宗亲，或曾在越共中央组织部、330师658团、东南部司令部、龙洲沙省队与林通烈士（化名阮善）共事过的人员，以及1970年同批“赴B”战友的相关信息。如有知情者，敬请联系林玉山先生，联系电话：0986.710.984或0768.944.168。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F08%2F06%2F106-10-51-6.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/08/06/106-10-51-6.jpg?w=800&ssl=1&quality=75"></div>
 
 对许多人来说，那或许只是一段微不足道的往事；但对林玉山一家而言，却是补齐记忆的最后一块拼图，能让这段跨越半个多世纪的寻父历程画上圆满句号。
 
 文/越南画报 功达 国家第三档案馆 陈氏环
 
 標籤：跨越半个多世纪的寻父之路
+
+
+---
+### 越美加强档案资料研究协作 服务越南烈士遗骸搜寻工作
+
+*2026-11-17 07:06｜vietnam.vnanet.vn*
+
+11月15日，得克萨斯理工大学（TTU）与越南国家烈士遗骸搜寻、归集及身份鉴定指导委员会（515国家指导委员会）在越南驻美国华盛顿特区大使馆联合举办专题研讨会，围绕档案资料研究方法、美国国家档案馆（NARA）档案调阅流程，以及应用新型研究工具等内容展开交流，以服务于搜寻工作，查明越南战争期间失踪人员的相关信息。
+
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/16/potal-viet-nam-my-tang-cuong-phoi-hop-nghien-cuu-ho-so-tu-lieu-phuc-vu-tim-kiem-hai-cot-liet-si-viet-nam-915647616-21-27-7.png?w=800&ssl=1&quality=75"></div>
+
+此次研讨会为得克萨斯理工大学越南战争失踪人员搜寻与身份鉴定倡议（TTU–VWAI）的研究人员与515国家指导委员会代表团提供了交流方法、分析实际调查案例的机会，并共同探讨切实措施，以提高联合研究效率。研讨会还旨在加强双方在档案资料研究、历史调查以及编制基于证据的报告等方面的务实合作，从而支持越南搜寻并查明战争期间失踪人员的相关信息。 在研讨会开幕式上，越南驻美国大使阮国勇强调，搜寻、归集和鉴定烈士遗骸身份始终是越南党、国家和人民的首要任务。越美两国专家共同核对资料、重建实际案例，不仅具有科学价值，更是一项崇高的人道主义行动，体现了对历史的尊重以及对两国人民的责任。双方在战后遗留问题处理方面的合作也将继续为巩固互信、深化两国关系作出贡献。 为进一步将档案资料研究成果转化为实地调查能力，阮国勇大使建议双方合作伙伴着眼于未来四个战略合作方向，包括：建立双向核查机制；实现成果产出的标准化和专业化；突破性应用数字技术和人工智能（AI）；以及充分发挥外交支持和资源保障作用。 在研讨会上，515国家指导委员会工作代表团团长黎文山大校表示，战后遗留问题处理合作，特别是在搜寻、归集烈士遗骸领域的合作，已成为越美关系的重要支柱。这项工作多年来持续开展，并不断得到巩固和扩大，为弥合战争创伤、建立互信以及推动双边关系可持续发展作出了贡献。 黎文山表示，通过两国高层领导人会晤以及在美国和越南举行的交流、工作活动，美方有关组织和个人向越方提供了大量与越南战争期间牺牲、失踪的越南军人有关的文件、遗物和纪念物。目前，越方正在对这些资料进行检查、比对和核实，以服务于烈士遗骸搜寻、归集及身份鉴定工作。 黎文山表示，此次515国家指导委员会办公室代表团出访的主要目标是研究和接收与越南战争期间牺牲、失联及失踪的越南军人有关的档案、文件和纪念物，特别是越方此前已移交给美方合作伙伴的52份烈士集体墓地档案清单。 为进一步提高双方在搜寻、归集和鉴定越南战争期间牺牲、失联及失踪的越南军人遗骸方面的合作成效，黎文山建议美方合作伙伴继续加强交流、分享并提供相关文件、遗物和纪念物信息，特别是从美国军方越南战争时期的档案和数据中搜集相关资料，其中包括越方已提供的52份烈士集体墓地档案清单。
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbapzbZ95qP7wSFHcfzondWsLWlYvHMGDkBJxczpICmrQGmw7OZ_-i9pkNyUAFbPaOX7m97Pn2OIdfPWChn_oL92XIp20UxGrLS-_IAOjbvQUkY40fU11llr3AaWbt_q0sRe5E43ZyBwvHBkw6lH-qQBDiZOb2dOCgFewG9cPBm1qTQnaehN9CZr5BgkPTyGZZwQ/vnanet_potal-viet-nam-my-tang-cuong-phoi-hop-nghien-cuu-ho-so-tu-lieu-phuc-vu-tim-kiem-hai-cot-liet-si-viet-nam-9156477.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+TTU–VWAI代表向515国家指导委员会代表团移交了与烈士埋葬地点有关部分档案，以及该项目专家在开展越南烈士遗骸搜寻、归集和身份鉴定合作活动过程中收集、研究的纪念物。图自越通社
+
+在研讨会上，TTU–VWAI代表分享了研究美国国家档案馆（NARA）馆藏档案及其他历史资料来源的方法，并通过实例说明如何综合利用缴获文件、美国军事档案、埋葬示意图和历史地图，重建战争事件、确定可能的埋葬地点，并编制基于证据的调查报告。专家还介绍了TTU–VWAI在人工智能辅助工具方面的初步探索，这些工具可用于搜寻、处理档案资料，并与其他军事和历史资料进行交叉比对。 在研讨会间隙接受越通社记者采访时，得克萨斯理工大学越南中心与山姆·约翰逊档案馆副教授武泰廷表示，该项目旨在依据历史资料及所有能够收集到的信息开展研究，寻找牺牲者的遗骸或相关纪念物，随后将其交还给家属。他认为，对于这些家庭而言，这能够带来一定的慰藉，帮助他们了解亲人的处境以及亲人所经历的一切。 研讨会结束时，TTU–VWAI代表向515国家指导委员会代表团移交了与烈士埋葬地点有关部分档案，以及该项目专家在开展越南烈士遗骸搜寻、归集和身份鉴定合作活动过程中收集、研究的纪念物。（完）
+
+標籤：越美加强档案资料研究协作 服务越南烈士遗骸搜寻工作
+
+
+---
+### 促进创新教育 建设人力资源服务可持续发展
+
+*2017-03-30 01:42｜vietnam.vnanet.vn*
+
+关于创新教育和建设人力资源服务可持续发展的亚欧会议3月30日和31日在顺化市举行。本次会议是由越南倡议，芬兰、印度、印度尼西亚、日本、韩国共同协办。建设服务可持续发展的人力资源是越南经济社会发展战略的重点内容之一。通过倡议举办本次会议，越南希望交流两大洲的经验和实践，服务融入国际与可持续发展目标。 这是在亚欧会议框架内、越南今年承办的最重要跨地区会议，以落实各国政府总理在第11届亚欧首脑会议上通过的倡议，该倡议也是亚欧会议有关第3个十年教育和人力资源开发的首个倡议。 会议是在各国推动创新教育，发展21世纪技能，以建设高质量人力资源，满足第四次工业革命新需求的背景下召开的。会议有助于推动亚欧合作解决教育、劳动、就业等有关问题，提出亚欧会议教育和人力资源开发愿景、亚欧会议新技能计划，为2030年可持续发展议程的开展做出有效贡献。 教育和人力资源在数字和信息技术纪元发挥的作用 越南融入国际进程正深广推进并取得无可置疑的巨大成就。在教育培训领域，除了帮助越南新科技和先进管理技能，融入国际进程还有助于越南培训专业和管理技能兼备的高水平人才队伍。 但融入国际也给教育带来巨大压力，即不断提高培训质量，以建设具有强大竞争力的人力资源。在培训标准符合国际和地区共同标准的背景下，接受培训的越南劳动力不仅能参与国外劳动市场竞争，也能参与国内竞争。 原越南教育培训部副部长陈文绒表示：“在融入国际的目前背景下，全球公民需要两个技能，即英语和信息技术。这是时代性工具。信息技术融入了我国社会生活的方方面面。尽管越南平均收入不高，但目前计算机的普及、应用和一些公司着手开发并向国外销售软件是可喜迹象”。 认识到这一点，近年来，越南出台了多项涉及提高人力资源质量，满足融入国际要求的政策。 越南教育科学院高等与职业教育研究中心主任黎东方强调：“政府颁布了全国和各部门、各地方人力资源开发规划。上述规划的目的是如何使我国教育培训系统与新阶段人力需求相适应。此外，教育培训部也积极向政府制定教育发展战略提出建议。国会也颁布《高等教育法》，其中强调要投资、提高教育培训质量，达到国际标准”。 加强人力资源开发国际合作 参考并借鉴亚洲和欧洲发达国家及亚欧两大洲在推动创新教育和发展高质量人力资源，特别是在信息技术应用领域的合作典范的实践经验、跨国教育、职业培训、高校自主办学等成为越南的优先方向，以服务提高人力资源质量目标。因此，通过承办本次会议，越南希望传递关于主动、积极融入国际，参与制定亚欧会议在教育和发展人力资源方面的合作方向，同时争取成员国的支持和协助，推动实施越南关心的革新、创新、教育与发展人力资源等领域主张的信息。（来源：越南之声）
+
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/31/631-16-39-11.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市吸收100亿美元侨汇</em></p>
+
+2026年胡志明市吸收侨汇预计达99.9亿美元，较2025年的历史纪录小幅下降3.4%。值得注意的是，侨资在下半年明显复苏，主要增长动力来自亚洲地区。
+
+標籤：促进创新教育 建设人力资源服务可持续发展

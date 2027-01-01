@@ -398,11 +398,39 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 
 ---
+### 中国证监会发布先行赔付指导意见 加强投资者权益保护
+
+*2027-01-01 07:59｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+
+中国证监会发布证券市场先行赔付指导意见，推动先行赔付活动便捷、高效、规范实施，以保护投资者合法权益。
+
+据中新社报道，中国证监会星期四（12月31日）发布《证券市场先行赔付指导意见》（下称《指导意见》），自公布之日起施行。
+
+证监会有关部门负责人说，先行赔付是证券法规定的证券矛盾纠纷多元化解机制之一，旨在鼓励市场主体通过自愿赔付、自主和解的方式化解群体性纠纷。随着个案实践不断丰富，该制度原则性较强、实操指引不足的问题逐步显现。
+
+制定《指导意见》旨在贯彻落实证券法规定的证券市场先行赔付制度，推动先行赔付活动便捷、高效、规范实施，切实保护投资者合法权益。
+
+《指导意见》共21条，主要内容包括三个方面：一是明确先行赔付的适用主体和基本定位，规范先行赔付的主要实施程序。
+
+其中，《指导意见》明确，先行赔付主体应当参照有关司法解释规定妥善制定先行赔付方案，载明必要内容，醒目提示接受先行赔付的法律后果等，并在先行赔付方案发布前将赔付资金足额划入专项基金账户。
+
+二是明确投资者保护机构受托服务方式和范围，以及先行赔付过程中相关单位的协同机制。
+
+三是明确支持、鼓励实施先行赔付，中国证监会可以依法依规将先行赔付相关情况作为行政许可审查、行政处罚裁量、证券期货市场诚信监督管理等的考量因素。
+
+负责人说，证监会接下来将持续支持相关主体主动先行赔付投资者损失，及时化解矛盾纠纷；支持中国证券投资者保护基金有限责任公司在先行赔付活动中做好受托服务，推动更多先行赔付案例落地，切实保护好投资者特别是中小投资者合法权益。
+
+標籤：中国证监会
+
+
+---
 ### 中国强调落实就业优先战略 扩大新就业群体社保覆盖面
 
 *2027-01-01 07:23｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/291df7bd2b6ac44f15c0c431fb9973883fc9a2ce2e261f81b2b106dfe106471e?w=800&ssl=1&quality=75"></div><p align="center"><em>中国国务院召开会议，强调要把促进高质量充分就业放在更加重要的位置，积极稳妥推进新就业群体参加社会保险，更好保障劳动者权益。图为上海浦东金融区。 （路透社档案照片）</em></p>
 
 中国国务院召开会议，强调要把促进高质量充分就业放在更加重要的位置，积极稳妥推进新就业群体参加社会保险，更好保障劳动者权益。
 
@@ -506,9 +534,9 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 会议经表决，免去肖天亮的全国人大教育科学文化卫生委员会委员职务；免去王小鸣的全国人大农业与农村委员会委员职务。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ce15b44f2e49067b4ad2d1427853bc09421b374438a626fce4df6c0934de6e10?w=800&ssl=1&quality=75"></div><p align="center"><em>港媒：仅六上将出席晋衔仪式 空军司令员政委缺席</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fce15b44f2e49067b4ad2d1427853bc09421b374438a626fce4df6c0934de6e10&q=75"></div><p align="center"><em>港媒：仅六上将出席晋衔仪式 空军司令员政委缺席</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/36005c6e86c157a649a219bb953e6c80f0cf9010aed6720489e8a71db880ea56?w=800&ssl=1&quality=75"></div><p align="center"><em>不到半年再换帅 海南副省长巴特尔任自然资源部中共党组书记</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F36005c6e86c157a649a219bb953e6c80f0cf9010aed6720489e8a71db880ea56&q=75"></div><p align="center"><em>不到半年再换帅 海南副省长巴特尔任自然资源部中共党组书记</em></p>
 
 肖天亮是原解放军国防大学校长，上将军衔；王小鸣是原军事科学院副政委，中将军衔。
 
@@ -534,7 +562,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 台湾内政部政务次长董建宏星期四（12月31日）受访时说，所有公民提案都会依程序处理。由于涉及两名前总统的遗体，内政部近期将整理相关资料，再与国防部共同会商，讨论后续处理程序。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2f0d0a49d491bfca332b11a190ba784e99a79ad8e9402cccf69ed47f3a2d9ca1?w=800&ssl=1&quality=75"></div><p align="center"><em>国民党主席郑丽文拜谒两蒋父子 期许“国共进行和解”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2f0d0a49d491bfca332b11a190ba784e99a79ad8e9402cccf69ed47f3a2d9ca1&q=75"></div><p align="center"><em>国民党主席郑丽文拜谒两蒋父子 期许“国共进行和解”</em></p>
 
 蒋万安同日接受媒体访问时说，他的立场始终一致，也已表达得非常清楚。
 
@@ -548,7 +576,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 *2026-12-31 18:35｜吕爱丽*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d7754fde7aaba108b6f39487798b60103fb46f970b3f3444484422bec0729b60?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普近期两次在谈论晶片问题时，公开指“台湾是中国一部分”，引发关注。图为特朗普（左）12月28日在佛罗里达州海湖庄园召开记者会，战争部长赫格塞斯在旁聆听。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd7754fde7aaba108b6f39487798b60103fb46f970b3f3444484422bec0729b60%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普近期两次在谈论晶片问题时，公开指“台湾是中国一部分”，引发关注。图为特朗普（左）12月28日在佛罗里达州海湖庄园召开记者会，战争部长赫格塞斯在旁聆听。 （路透社）</em></p>
 
 美国总统特朗普签署加速对台军售的《豪猪法案》，简化部分审批程序，并缩短国会审查期限，台湾今后在相关军售程序上将享有与“北约+”国家相同的待遇。
 
@@ -560,9 +588,9 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 法案将美国国会对重大对台军售案的审查期限从30天缩短至15天，主要国防装备须正式通报国会的金额门槛从1400万元（美元，下同，1823万新元）提高至2500万元，国防物资及服务的通报门槛则从5000万元提高至1亿元。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3e045f3f9de90eef60db33d11ffa8fbea69509cbe333a30947db408b87b7e96e?w=800&ssl=1&quality=75"></div><p align="center"><em>沈泽玮：台北菜市场竖起中共全会周年纪念背景板</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3e045f3f9de90eef60db33d11ffa8fbea69509cbe333a30947db408b87b7e96e&q=75"></div><p align="center"><em>沈泽玮：台北菜市场竖起中共全会周年纪念背景板</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1cb6ad24a0d34a5fcb3392982e43464837d631ad1657c64a3bf0d4905e0e0c37?w=800&ssl=1&quality=75"></div><p align="center"><em>国台办回应特朗普涉台言论 称民进党“倚外谋独”痴心妄想</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1cb6ad24a0d34a5fcb3392982e43464837d631ad1657c64a3bf0d4905e0e0c37&q=75"></div><p align="center"><em>国台办回应特朗普涉台言论 称民进党“倚外谋独”痴心妄想</em></p>
 
 法案也放宽第三方向台湾移转美制国防装备的限制，符合特定条件的移转项目无须事先取得美国总统同意。此外，法案要求美国国务院评估加速盟友及伙伴国家向台湾移转军备的可行性。
 
@@ -594,7 +622,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 *2026-12-31 18:18｜戴庆成*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4b21f0e0e7e6e7b69a36eb9520f1b2a0a0e7ebcf28c6fc91a766b6a9df1f83e9?w=800&ssl=1&quality=75"></div><p align="center"><em>深受旅客欢迎的维港渡轮“天星小轮”，将从1月25日起调高两条专营航线票价，平日成人单程票上限升至6元（港元，约1新元），周末及公众假期最高8.3元，月票则维持190元不变。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4b21f0e0e7e6e7b69a36eb9520f1b2a0a0e7ebcf28c6fc91a766b6a9df1f83e9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>深受旅客欢迎的维港渡轮“天星小轮”，将从1月25日起调高两条专营航线票价，平日成人单程票上限升至6元（港元，约1新元），周末及公众假期最高8.3元，月票则维持190元不变。 （法新社）</em></p>
 
 踏入2027年，香港“加风”四起，电力、公屋停车场、专营巴士等多项民生公共服务陆续加价，市民生活成本面临新一轮压力。受访区议员认为加价须有理有据，当局也应同步支援基层市民纾困解忧。
 
@@ -606,7 +634,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 公共交通方面，专营巴士将从1月3日起加价，九龙巴士加7.3%、城巴加9%、新大屿山巴士加8.5%。港府指逾九成通勤路线加幅低于1元，但部分边境口岸及过海线升幅显著，例如往返皇岗口岸的B15线加价17.42%至18.2元。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6f6387eff150f487f669de0c4e2b60168bcad6f1a7518d0dd335c7a40b19d63a?w=800&ssl=1&quality=75"></div><p align="center"><em>戴庆成：亮丽数据背后的香港“K型经济”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f6387eff150f487f669de0c4e2b60168bcad6f1a7518d0dd335c7a40b19d63a&q=75"></div><p align="center"><em>戴庆成：亮丽数据背后的香港“K型经济”</em></p>
 
 此外，深受旅客欢迎的维港渡轮“天星小轮”，也将从1月25日起调高两条专营航线票价，平日成人单程票上限升至6元，周末及公众假期最高8.3元，月票则维持190元不变。
 
@@ -650,31 +678,67 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 
 ---
-### 珠海区属国企正方集团信托贷款违约 资产负债率近九成
+### 欧盟2027年正式停止进口俄罗斯天然气
 
-*2026-12-31 18:07｜联合早报*
+*2027-01-01 08:01｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/050266b38df273cf605c8c2dff4303dacd6883b9b9f8acb89c4bc699e87275f0?w=800&ssl=1&quality=75"></div><p align="center"><em>中国广东省珠海市香洲区属国企正方集团出现多笔信托贷款本息逾期，债权人已要求相关贷款提前到期。图为正方集团旗下公司开发的正方·南湾首府住宅项目。 （互联网）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1e9a75a3f5135a5d5cf3a4aec28c678573e5fe14e066fde9918b1c981975b5ea?w=800&ssl=1&quality=75"></div>
 
-中国广东省珠海市香洲区属国企正方集团出现多笔信托贷款本息逾期，债权人已要求相关贷款提前到期。截至今年9月底，公司资产负债率已接近九成。
+欧盟自2027年1月1日午夜起，停止进口俄罗斯液化天然气LNG，进一步摆脱对俄能源的依赖。不过，包括斯洛伐克和匈牙利在内的数个内陆欧盟成员国仍享有豁免，可继续购买通过管道输送的俄罗斯石油。 （路透社）
 
-一份近日在市场流传的厦门国际信托有限公司临时公告显示，正方集团未能按期支付一笔金额为7874万元（人民币，下同，1528亿新元）信托贷款的季度利息。两名珠海国资系统人士星期三（12月30日）向财新网证实了这份公告的真实性。
+欧盟自星期四（2027年1月1日）午夜起，停止进口俄罗斯液化天然气LNG，进一步摆脱对俄能源的依赖。
 
-这笔贷款来自厦门信托发行的“嘉禾筼泽2602号资产管理信托产品”。产品于2026年1月23日成立，期限12个月，募集资金约3.15亿元，其中约四分之一用于向正方集团发放贷款。
+据法新社报道，欧盟委员会在前一天确认，液化天然气禁令将按计划生效，但俄罗斯天然气仍可通过管道输往欧盟，直至2027年底。包括斯洛伐克和匈牙利在内的数个内陆欧盟成员国仍享有豁免，可继续购买通过管道输送的俄罗斯石油。
 
-厦门信托两度发函催收后宣布相关贷款提前到期，要求正方集团偿还。此外，正方集团还有其他信托贷款本息逾期，涉及的信托产品数量及贷款本金总额尚未公开披露。
+自俄罗斯2022年2月入侵乌克兰以来，欧盟已采取重大举措，减少长期以来对俄罗斯天然气的依赖，并削弱莫斯科的战争资金来源。
 
-正方集团的财务状况也面临压力。观点网根据集团披露的2026年三季度财务报表报道，截至去年9月底，集团合并口径总资产约467.96亿元，负债约418.42亿元，资产负债率约89.4%。
+2026年，俄罗斯液化天然气约占欧盟进口量的12%，是仅次于美国的第二大来源。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/af7b33a838d41cc54bc8926d7df94c6f62123da9552c43ffb5231621bf069f1c?w=800&ssl=1&quality=75"></div><p align="center"><em>下午察：从“特区长子”珠海华发，看地方政府债务压力</em></p>
+来自俄罗斯的化石燃料进口大幅下降，2026年仅占欧洲需求的4%，远低于2021年战争爆发前的30%。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a98724a1e02fdf4b28ff5de4bb279a77025d210f8bc0f226f252fb6f6d5c5c4d?w=800&ssl=1&quality=75"></div><p align="center"><em>珠海华发陷偿债困境 中国上百笔债券发行计划取消</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6393f4dd51e4a58601a8b8d859548f38bea359bd178f61c36719cfd4f3f3fe39?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯与乌克兰新年停火已生效</em></p>
 
-集团2026年前三季度净亏损9.64亿元，较上年同期的9.24亿元进一步扩大；2025年全年则净亏损约24.67亿元。两年累计亏损约34.31亿元。
+俄乌完成战俘交换 俄指乌方违反新年停火协议
 
-正方集团成立于1996年，前身为珠海市香洲区资产经营有限公司，实际控制人为珠海市香洲区国有资产管理办公室，是香洲区属国有企业。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6a20e669e596aa5f195aee63039182efcca1bd34eecba2cd57c5345f5b9d9d30?w=800&ssl=1&quality=75"></div>
 
-標籤：国有企业、珠海
+据欧盟统计局数据，2022年3月（战争爆发）至2026年9月，欧盟从俄罗斯供应商采购的总额约为2100亿欧元（约2887亿新元）。同期，欧盟对乌克兰的援助总额达2290亿欧元。
+
+標籤：欧盟、俄乌战争
+
+
+---
+### 法新社：2026年俄军战场斩获微小 乌军收复大片领土
+
+*2027-01-01 07:44｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c4e8eba9661f0fef1782fee30087414812c585a52b81ba87c88ffd1484405fb8?w=800&ssl=1&quality=75"></div><p align="center"><em>俄乌在新年之际停火48小时，图为一辆乌克兰军车行经乌克兰南部扎波罗热（Zaporizhzhia）一带。 （法新社）</em></p>
+
+法新社分析美国战争研究所（Institute for the Study of War，ISW）的数据发现，俄罗斯2026年在乌克兰战场上几乎没有取得进展，乌军还收复了大片领土。
+
+根据ISW截至12月30日的数据，俄军全年在乌克兰推进的面积不足70平方公里，大致相当于基辅一个区的平均面积。
+
+这是自2022年俄乌战争爆发以来，俄军年度推进面积最小的一年。双方在这一年的不同阶段取得的领土进展都相对有限，最终，战线几乎处于静止状态。
+
+此前在2025年，俄军占领了逾4800平方公里土地，超过2024年和2023年的总和。
+
+ISW表明，俄军在2026年头两个月推进的400多平方公里，大部分被乌克兰在春天发起的“维瓦尔第”反攻（Vivaldi counter-offensive）所收复。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6393f4dd51e4a58601a8b8d859548f38bea359bd178f61c36719cfd4f3f3fe39?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯与乌克兰新年停火已生效</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6a20e669e596aa5f195aee63039182efcca1bd34eecba2cd57c5345f5b9d9d30?w=800&ssl=1&quality=75"></div><p align="center"><em>俄乌完成战俘交换 俄指乌方违反新年停火协议</em></p>
+
+在莫斯科于夏季取得一些进展后，乌军自9月初以来又从俄军手中夺回约150平方公里，其中12月收复60平方公里。
+
+ISW在12月22日发布的报告中说，“维瓦尔第”反攻是这一年作战影响最大的行动，“挫败了俄方完成夺取顿涅茨克地区的战役企图”。
+
+不过，在乌克兰收复的大部分区域，仍有俄军驻留。莫斯科还加大了对乌克兰能源和物流基础设施的打击力度。
+
+自发动入侵以来，俄罗斯已占领乌克兰约19%的领土。当中约7%是克里米亚以及顿巴斯部分地区，这些区域在2022年2月之前就已处于俄罗斯或亲俄分离势力控制之下。俄方取得的大部分地区都是在冲突最初几周攻占的。
+
+ISW的数据不包括俄方声称、但未经该机构证实的推进。ISW与美国企业研究所（American Enterprise Institute）属下的“关键威胁项目”(Critical Threats Project)合作开展研究。
+
+標籤：俄乌战争
 
 
 ---
@@ -718,7 +782,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 *2026-12-31 23:51｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/846cabb6018cf900967d94928a9b5a6ef9a38e6df713a07aea010e8376c1e8d3?w=800&ssl=1&quality=75"></div><p align="center"><em>美国空袭古巴后，古巴军方加强了首都的军事部署。一名士兵星期四（12月31日）在古巴首都哈瓦那革命广场的一辆军用装甲车旁站岗。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F846cabb6018cf900967d94928a9b5a6ef9a38e6df713a07aea010e8376c1e8d3%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国空袭古巴后，古巴军方加强了首都的军事部署。一名士兵星期四（12月31日）在古巴首都哈瓦那革命广场的一辆军用装甲车旁站岗。 （法新社）</em></p>
 
 美国对古巴发动空袭后 ，古巴军方加强首都哈瓦那的军事部署，武装军车及荷枪实弹的士兵罕见出现在市内多个战略要地。
 
@@ -730,7 +794,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 美军星期一（28日）空袭哈瓦那港口附近多处军事设施。美国总统特朗普声称，古巴的无人机技术对美国构成威胁。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9eb98fce0c7e5579cdbc69482507644793ae3a6585948ee3036bef2ef7698304?w=800&ssl=1&quality=75"></div><p align="center"><em>美国施压古巴结束共产党统治 古巴总统誓言绝不屈服</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9eb98fce0c7e5579cdbc69482507644793ae3a6585948ee3036bef2ef7698304&q=75"></div><p align="center"><em>美国施压古巴结束共产党统治 古巴总统誓言绝不屈服</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F60541f868a8d5f13a4bee4e0e4dfc461df6636989a3a8e7827e329c2b2a4ccc8&q=75"></div><p align="center"><em>古巴总统：无人机从未对美国构成威胁</em></p>
 
@@ -762,7 +826,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 *2026-12-31 22:52｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/91811b177af0d969a5eb18e1192d56535ddc051430759660b547ef777e20dad6?w=800&ssl=1&quality=75"></div><p align="center"><em>航班追踪平台AirNav Radar的数据显示，全球至少有37趟航班，包括18趟客运航班，按计划将在2027年起飞，却在2026年降落。2026年12月28日，一架美国鹰航空公司的客机从里根华盛顿国家机场起飞。 （彭博社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F91811b177af0d969a5eb18e1192d56535ddc051430759660b547ef777e20dad6%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>航班追踪平台AirNav Radar的数据显示，全球至少有37趟航班，包括18趟客运航班，按计划将在2027年起飞，却在2026年降落。2026年12月28日，一架美国鹰航空公司的客机从里根华盛顿国家机场起飞。 （彭博社）</em></p>
 
 一些幸运旅客这次将有机会迎接两次2027年，而他们无须乘坐时光机，只要搭乘普通飞机，就能体验“时光倒流”的奇妙旅程。
 
@@ -776,7 +840,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5f72d7a87982e04895eaf59b2de85c5dc7fc3a874d231ad1aa42b8420c18b838&q=75"></div><p align="center"><em>腾讯新年寄语：让所有核心业务站在AI革命最前线</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/003cde0085e5dc5d641b19571b3c9ec82110c00003cccd581c76b6f93a35b84f?w=800&ssl=1&quality=75"></div><p align="center"><em>告别动荡一年 全球迎接2027</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F003cde0085e5dc5d641b19571b3c9ec82110c00003cccd581c76b6f93a35b84f&q=75"></div><p align="center"><em>告别动荡一年 全球迎接2027</em></p>
 
 全日空NH106航班则定于元旦凌晨零时50分从东京起飞，经过10小时飞行，于当地时间2026年12月31日下午5时50分抵达美国洛杉矶。
 
@@ -792,7 +856,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 *2026-12-31 21:42｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d01330a5508b8e7e0bc65ee16c2bc2e8e2da1d811053737efd1013ad0b2e7c07?w=800&ssl=1&quality=75"></div><p align="center"><em>土耳其证实已放弃俄罗斯制造的S-400防空导弹系统，并将系统移出国境。2019年8月27日，一架载有S-400防空导弹系统部件的俄罗斯运输机，降落在土耳其首都安卡拉郊外的穆尔特德军用机场。 （美联社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd01330a5508b8e7e0bc65ee16c2bc2e8e2da1d811053737efd1013ad0b2e7c07%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>土耳其证实已放弃俄罗斯制造的S-400防空导弹系统，并将系统移出国境。2019年8月27日，一架载有S-400防空导弹系统部件的俄罗斯运输机，降落在土耳其首都安卡拉郊外的穆尔特德军用机场。 （美联社）</em></p>
 
 土耳其 证实已放弃俄罗斯制造的S-400防空导弹系统，并将系统移出国境，为化解与美国持续多年的军购争端扫除关键障碍。土耳其国防部敦促美国尽快解除制裁，恢复向土耳其供应F-35战斗机。
 
@@ -804,9 +868,9 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 华盛顿担心，土耳其将俄制系统纳入国防体系，可能导致F-35战机的敏感数据落入俄罗斯手中。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5988f61110d89d266c6dc835617b22746191dc56a3092ea2853f8ec335f8a508?w=800&ssl=1&quality=75"></div><p align="center"><em>印尼否认计划向土耳其购买S-400防空系统</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5988f61110d89d266c6dc835617b22746191dc56a3092ea2853f8ec335f8a508&q=75"></div><p align="center"><em>印尼否认计划向土耳其购买S-400防空系统</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/03aa2b1dcee64dca80a5aa2a05c4ebeb9dc32fb4597b0cf08977c6a8258e78f3?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大与土耳其建立战略伙伴关系 减少对美国依赖</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F03aa2b1dcee64dca80a5aa2a05c4ebeb9dc32fb4597b0cf08977c6a8258e78f3&q=75"></div><p align="center"><em>加拿大与土耳其建立战略伙伴关系 减少对美国依赖</em></p>
 
 土耳其长期寻求摆脱这一备受争议的防空系统。土耳其国防部说，现阶段已可同步推进解除制裁及消除采购F-35战机的法律障碍。
 
@@ -826,7 +890,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 *2026-12-31 20:47｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6f75829b490ecbfb033520a6244e2aa545f60b3682e598b5d8e8a35c93617236?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普签署航空安全法案，要求客机配备可监测附近飞机位置的技术设备，并加强军民航空协调，以防止空中相撞事故重演。图为2025年10月，美国纽约市皇后区拉瓜迪亚机场的空中交通管制塔。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f75829b490ecbfb033520a6244e2aa545f60b3682e598b5d8e8a35c93617236%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普签署航空安全法案，要求客机配备可监测附近飞机位置的技术设备，并加强军民航空协调，以防止空中相撞事故重演。图为2025年10月，美国纽约市皇后区拉瓜迪亚机场的空中交通管制塔。 （路透社）</em></p>
 
 美国总统 特朗普 签署航空安全法案，要求客机配备可监测附近飞机位置的技术设备，并加强军民航空协调，以防止空中相撞事故重演。
 
@@ -860,7 +924,7 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 冬季风暴埃里克（Eric）预计元旦凌晨登陆法国，带来强风及暴雨，影响民众新年假期出行。法国西部多个地区的列车服务将暂停或受干扰。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3873b0d7e926862abbaa010b417cd4d86403f69f3531f52f8d8046c3ded189f1?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3873b0d7e926862abbaa010b417cd4d86403f69f3531f52f8d8046c3ded189f1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 冬季风暴埃里克（Eric）预计元旦凌晨登陆法国，带来强风及暴雨，法国西部多个地区的列车服务将暂停或受干扰。12月17日，一名携带行李箱的旅客站在法国首都巴黎的东站内。 （法新社）
 
@@ -876,73 +940,13 @@ MHC发通告说，事件涉及部分用于管理医疗福利的行政系统。�
 
 罕见风暴袭澳洲东海岸 悉尼料迎2007年来最冷圣诞
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8a2cab28ead6e4b43d7145ca791ab08a9750fa711c4fa180f98d9d69d5fac29f?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a2cab28ead6e4b43d7145ca791ab08a9750fa711c4fa180f98d9d69d5fac29f&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/96c5d73a23f625ed11c0cdb28715e8d65cc0da92bf41cb8e988cb8364d3a3cdb?w=800&ssl=1&quality=75"></div><p align="center"><em>跨年极端天气：北美迎风暴 南美陷酷暑</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F96c5d73a23f625ed11c0cdb28715e8d65cc0da92bf41cb8e988cb8364d3a3cdb&q=75"></div><p align="center"><em>跨年极端天气：北美迎风暴 南美陷酷暑</em></p>
 
 其中，诺曼底及布列塔尼地区的列车服务将从元旦中午起暂停运行。
 
 標籤：法国、风暴、交通、暴雨
-
-
----
-### 俄乌完成战俘交换 俄指乌方违反新年停火协议
-
-*2026-12-31 19:04｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/831b5979abf18160ba62bee07b7e6b0fb8a90f8cc8989c2d43c8c2a576c02f3b?w=800&ssl=1&quality=75"></div>
-
-12月30日，获释的乌克兰战俘抵达乌克兰切尔尼戈夫州一处未公开的地点。俄乌双方连续两天各释放350名战俘，于星期四（31日）完成最新一轮战俘交换行动。 （法新社）
-
-俄罗斯与乌克兰完成新一轮战俘交换行动，双方星期四各释放350名被俘军人。不过，俄方指责乌方违反同天生效的新年停火协议，乌方暂未回应。
-
-路透社报道，在美国及阿联酋斡旋下，俄乌星期四（12月31日）各释放350名被俘军人，加上星期三（30日）释放的战俘，双方连续两天共交换1400名战俘。
-
-俄乌此前同意从12月31日至明年1月2日，并于1月6日至8日再次停火，以庆祝东正教圣诞节。
-
-俄罗斯国防部星期四说，俄军严格遵守新年停火协议，但乌军自停火生效以来已420次违反协议，包括对俄军阵地发动无人机袭击及炮击。乌方尚未就俄方指控作出回应。
-
-不过，据俄罗斯国防部旗下的红星电视台报道，俄国防部指出，整条前线的交火强度总体有所下降。
-
-乌军警告AI无人机失控风险 俄新年停火前大举空袭乌克兰
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7cba7b71d9b24eb9d6ef0731108f2d0d9f82bbad7366b32538efd2661041633f&q=75"></div>
-
-特朗普称已与普京通话 讨论换俘与乌克兰战争
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdd3b40463c9de30426bfb7dafa6c7ef50215390499929541291ca51a33287289&q=75"></div>
-
-另一方面，与乌克兰接壤的俄罗斯别尔哥罗德州州长说，乌军过去24小时对当地发动的袭击造成五人死亡。目前尚不清楚这些袭击是否发生在停火协议生效之后，乌方也未立即回应有关说法。
-
-標籤：俄乌战争、乌克兰、俄罗斯、军人、停火
-
-
----
-### 美国施压古巴结束共产党统治 古巴总统誓言绝不屈服
-
-*2026-12-31 18:29｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2be2a867cdd84aaae576dfec24a7687741a9ef522a813352c0cb5fef629889db?w=800&ssl=1&quality=75"></div><p align="center"><em>美国空袭古巴首都哈瓦那后，哈瓦那街头大致保持平静，但警方加强了武装巡逻。当地民众对国家前景的看法不一，有人表明不会轻易屈服于美国，也有人坦言古巴确实需要改变。 （法新社）</em></p>
-
-美国空袭古巴首都哈瓦那后 ，继续向古巴政府施压，寻求结束古巴数十年的共产党统治。古巴总统迪亚斯－卡内尔誓言，古巴绝不会向美国屈膝投降。
-
-法新社报道，美军星期一（12月28日）空袭哈瓦那一座海军造船厂后，美国总统特朗普透露，美国政府已同古巴领导层展开接触。特朗普虽未具体说明美方提出什么要求，但警告可能发动更多袭击，并明确表明希望结束古巴共产党统治。美国政府也建议在古巴的美国公民考虑离境。
-
-迪亚斯－卡内尔星期三（30日）接受古巴国营电台访问时，否认古巴的武器对美国构成威胁，并誓言捍卫已故古巴领导人卡斯特罗1959年领导的革命成果。
-
-他说：“我们不愿被视为懦夫，更不会投降，向帝国屈膝。”
-
-他指出，接受特朗普的要求，无异于将国家拱手交给一个会羞辱古巴民族、抹杀古巴所有成就及革命成果的强权。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d1d19bbbbdc1021e26e4d592080137f5816d10c01c707784cfa212cf4ceef934?w=800&ssl=1&quality=75"></div><p align="center"><em>美国官员：情报未显示古巴有能力以无人机袭美</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F60541f868a8d5f13a4bee4e0e4dfc461df6636989a3a8e7827e329c2b2a4ccc8&q=75"></div><p align="center"><em>古巴总统：无人机从未对美国构成威胁</em></p>
-
-迪亚斯-卡内尔当天也召集高级国防官员开会，强调古巴正处于重要的历史时刻，所有人都必须肩负起捍卫革命、抵御帝国主义侵略的责任。
-
-特朗普一再声称，古巴在遭空袭的造船厂生产威力强大的武器，可能还采用了伊朗的技术。然而，美国有线电视新闻网（CNN）及哥伦比亚广播公司（CBS）引述消息人士报道，美国中央情报局的评估显示，古巴自行生产的无人机无法飞抵美国。
-
-標籤：古巴、美国、特朗普、空袭
 
 
 ---

@@ -4,6 +4,8 @@
 
 [Rti央廣新聞] 法國總統馬克宏(Emmanuel Macron)在31日除夕夜發表任內最後一次新年演說，呼籲民眾在明年的總統大選傳...
 
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/ce290720-cfff-45ea-8fb2-62abbef904fe.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>法國統總馬克宏12月31日發表任內最後一次新年演說，呼籲民眾在明年的總統大選傳達出他們的聲音，表示投票是一種「抵抗行動」。</em></p>
+
 法國總統馬克宏(Emmanuel Macron)在31日除夕夜發表任內最後一次新年演說，呼籲民眾在明年的總統大選傳達出他們的聲音，表示投票是一種「抵抗行動」。
 
 身為歐元區第二大經濟體的法國，將在2027年4月選出接替馬克宏的新總統。2017年上台的馬克宏在2022年勝選連任，他因為法律限制無法再次尋求連任。
@@ -532,7 +534,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 「想想論壇」30日發布「2026中國觀測報告」，作者之一、台灣大學政治學系副教授陶儀芬接受央廣訪問時指...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261230000054.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台大政治學系副教授陶儀芬指出，中國唯有放棄習近平「十五五規劃」重國安、輕民生的政策，才可能避免陷入長期停滯。資料照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261230000054.jpg&q=75"></div><p align="center"><em>台大政治學系副教授陶儀芬指出，中國唯有放棄習近平「十五五規劃」重國安、輕民生的政策，才可能避免陷入長期停滯。資料照。</em></p>
 
 「想想論壇」 30 日發布「 2026 中國觀測報告」，作者之一、台灣大學政治學系副教授陶儀芬接受央廣訪問時指出，中國憑藉著高儲蓄率及中央集權制度，在房市泡沫化後仍保有韌性，但這樣的體制卻可能導致其經濟逐漸失去自我修復能力，唯有放棄習近平「十五五規劃」重國安、輕民生的政策，才可能避免陷入長期停滯。
 

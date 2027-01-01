@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.zaobao.com.sg/</id>
   <title>聯合早報（新報業媒體信託 SPH Media）</title>
-  <updated>2027-01-01T07:23:03+08:00</updated>
+  <updated>2027-01-01T08:01:59+08:00</updated>
   <author>
     <name>聯合早報（新報業媒體信託 SPH Media）</name>
   </author>
@@ -564,13 +564,47 @@
     <published>2026-12-31T18:58:51+08:00</published>
   </entry>
   <entry>
-    <id>https://www.zaobao.com.sg/news/china/story20270101-10232490</id>
-    <title>中国强调落实就业优先战略 扩大新就业群体社保覆盖面</title>
-    <updated>2027-01-01T07:23:03+08:00</updated>
+    <id>https://www.zaobao.com.sg/news/china/story20270101-10232529</id>
+    <title>中国证监会发布先行赔付指导意见 加强投资者权益保护</title>
+    <updated>2027-01-01T07:59:34+08:00</updated>
     <author>
       <name>联合早报</name>
     </author>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"/>
+</p>
+<p>中国证监会发布证券市场先行赔付指导意见，推动先行赔付活动便捷、高效、规范实施，以保护投资者合法权益。
+</p>
+<p>据中新社报道，中国证监会星期四（12月31日）发布《证券市场先行赔付指导意见》（下称《指导意见》），自公布之日起施行。
+</p>
+<p>证监会有关部门负责人说，先行赔付是证券法规定的证券矛盾纠纷多元化解机制之一，旨在鼓励市场主体通过自愿赔付、自主和解的方式化解群体性纠纷。随着个案实践不断丰富，该制度原则性较强、实操指引不足的问题逐步显现。
+</p>
+<p>制定《指导意见》旨在贯彻落实证券法规定的证券市场先行赔付制度，推动先行赔付活动便捷、高效、规范实施，切实保护投资者合法权益。
+</p>
+<p>《指导意见》共21条，主要内容包括三个方面：一是明确先行赔付的适用主体和基本定位，规范先行赔付的主要实施程序。
+</p>
+<p>其中，《指导意见》明确，先行赔付主体应当参照有关司法解释规定妥善制定先行赔付方案，载明必要内容，醒目提示接受先行赔付的法律后果等，并在先行赔付方案发布前将赔付资金足额划入专项基金账户。
+</p>
+<p>二是明确投资者保护机构受托服务方式和范围，以及先行赔付过程中相关单位的协同机制。
+</p>
+<p>三是明确支持、鼓励实施先行赔付，中国证监会可以依法依规将先行赔付相关情况作为行政许可审查、行政处罚裁量、证券期货市场诚信监督管理等的考量因素。
+</p>
+<p>负责人说，证监会接下来将持续支持相关主体主动先行赔付投资者损失，及时化解矛盾纠纷；支持中国证券投资者保护基金有限责任公司在先行赔付活动中做好受托服务，推动更多先行赔付案例落地，切实保护好投资者特别是中小投资者合法权益。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/china/story20270101-10232529"/>
+    <summary>中国证监会发布证券市场先行赔付指导意见，推动先行赔付活动便捷、高效、规范实施，以保护投资者合法权益。</summary>
+    <category term="中国证监会"/>
+    <published>2027-01-01T07:59:34+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/news/china/story20270101-10232490</id>
+    <title>中国强调落实就业优先战略 扩大新就业群体社保覆盖面</title>
+    <updated>2027-01-01T00:04:58.013364+00:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/291df7bd2b6ac44f15c0c431fb9973883fc9a2ce2e261f81b2b106dfe106471e?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>中国国务院召开会议，强调要把促进高质量充分就业放在更加重要的位置，积极稳妥推进新就业群体参加社会保险，更好保障劳动者权益。图为上海浦东金融区。 （路透社档案照片）</em>
 </p>
 <p>中国国务院召开会议，强调要把促进高质量充分就业放在更加重要的位置，积极稳妥推进新就业群体参加社会保险，更好保障劳动者权益。
 </p>
@@ -687,7 +721,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261231-10231820</id>
     <title>巴特尔任中国自然资源部部长 两解放军将领被免人大职务</title>
-    <updated>2026-12-31T23:27:21.980109+00:00</updated>
+    <updated>2027-01-01T00:04:58.013364+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -701,11 +735,11 @@
 </p>
 <p>会议经表决，免去肖天亮的全国人大教育科学文化卫生委员会委员职务；免去王小鸣的全国人大农业与农村委员会委员职务。
 </p>
-<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ce15b44f2e49067b4ad2d1427853bc09421b374438a626fce4df6c0934de6e10?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fce15b44f2e49067b4ad2d1427853bc09421b374438a626fce4df6c0934de6e10&q=75"/>
 </p>
 <p align="center"><em>港媒：仅六上将出席晋衔仪式 空军司令员政委缺席</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/36005c6e86c157a649a219bb953e6c80f0cf9010aed6720489e8a71db880ea56?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F36005c6e86c157a649a219bb953e6c80f0cf9010aed6720489e8a71db880ea56&q=75"/>
 </p>
 <p align="center"><em>不到半年再换帅 海南副省长巴特尔任自然资源部中共党组书记</em>
 </p>
@@ -724,7 +758,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261231-10230110</id>
     <title>两蒋遗体火化提案连署达标 蒋万安：盼尊重历史及家属意见</title>
-    <updated>2026-12-31T23:27:21.980109+00:00</updated>
+    <updated>2027-01-01T00:04:58.013364+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -738,7 +772,7 @@
 </p>
 <p>台湾内政部政务次长董建宏星期四（12月31日）受访时说，所有公民提案都会依程序处理。由于涉及两名前总统的遗体，内政部近期将整理相关资料，再与国防部共同会商，讨论后续处理程序。
 </p>
-<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2f0d0a49d491bfca332b11a190ba784e99a79ad8e9402cccf69ed47f3a2d9ca1?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2f0d0a49d491bfca332b11a190ba784e99a79ad8e9402cccf69ed47f3a2d9ca1&q=75"/>
 </p>
 <p align="center"><em>国民党主席郑丽文拜谒两蒋父子 期许“国共进行和解”</em>
 </p>
@@ -757,11 +791,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261231-10230825</id>
     <title>特朗普签署《豪猪法案》　简化对台军售程序</title>
-    <updated>2026-12-31T23:27:21.980109+00:00</updated>
+    <updated>2027-01-01T00:04:58.013364+00:00</updated>
     <author>
       <name>吕爱丽</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d7754fde7aaba108b6f39487798b60103fb46f970b3f3444484422bec0729b60?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd7754fde7aaba108b6f39487798b60103fb46f970b3f3444484422bec0729b60%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
 <p align="center"><em>美国总统特朗普近期两次在谈论晶片问题时，公开指“台湾是中国一部分”，引发关注。图为特朗普（左）12月28日在佛罗里达州海湖庄园召开记者会，战争部长赫格塞斯在旁聆听。 （路透社）</em>
 </p>
@@ -775,11 +809,11 @@
 </p>
 <p>法案将美国国会对重大对台军售案的审查期限从30天缩短至15天，主要国防装备须正式通报国会的金额门槛从1400万元（美元，下同，1823万新元）提高至2500万元，国防物资及服务的通报门槛则从5000万元提高至1亿元。
 </p>
-<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3e045f3f9de90eef60db33d11ffa8fbea69509cbe333a30947db408b87b7e96e?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3e045f3f9de90eef60db33d11ffa8fbea69509cbe333a30947db408b87b7e96e&q=75"/>
 </p>
 <p align="center"><em>沈泽玮：台北菜市场竖起中共全会周年纪念背景板</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1cb6ad24a0d34a5fcb3392982e43464837d631ad1657c64a3bf0d4905e0e0c37?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1cb6ad24a0d34a5fcb3392982e43464837d631ad1657c64a3bf0d4905e0e0c37&q=75"/>
 </p>
 <p align="center"><em>国台办回应特朗普涉台言论 称民进党“倚外谋独”痴心妄想</em>
 </p>
@@ -814,11 +848,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261231-10230321</id>
     <title>香港“加风”四起 市民生活成本面临新一轮压力</title>
-    <updated>2026-12-31T23:27:21.980109+00:00</updated>
+    <updated>2027-01-01T00:04:58.013364+00:00</updated>
     <author>
       <name>戴庆成</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4b21f0e0e7e6e7b69a36eb9520f1b2a0a0e7ebcf28c6fc91a766b6a9df1f83e9?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4b21f0e0e7e6e7b69a36eb9520f1b2a0a0e7ebcf28c6fc91a766b6a9df1f83e9%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
 <p align="center"><em>深受旅客欢迎的维港渡轮“天星小轮”，将从1月25日起调高两条专营航线票价，平日成人单程票上限升至6元（港元，约1新元），周末及公众假期最高8.3元，月票则维持190元不变。 （法新社）</em>
 </p>
@@ -832,7 +866,7 @@
 </p>
 <p>公共交通方面，专营巴士将从1月3日起加价，九龙巴士加7.3%、城巴加9%、新大屿山巴士加8.5%。港府指逾九成通勤路线加幅低于1元，但部分边境口岸及过海线升幅显著，例如往返皇岗口岸的B15线加价17.42%至18.2元。
 </p>
-<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6f6387eff150f487f669de0c4e2b60168bcad6f1a7518d0dd335c7a40b19d63a?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f6387eff150f487f669de0c4e2b60168bcad6f1a7518d0dd335c7a40b19d63a&q=75"/>
 </p>
 <p align="center"><em>戴庆成：亮丽数据背后的香港“K型经济”</em>
 </p>
@@ -886,48 +920,90 @@
     <published>2026-12-31T18:14:30+08:00</published>
   </entry>
   <entry>
-    <id>https://www.zaobao.com.sg/news/china/story20261231-10230299</id>
-    <title>珠海区属国企正方集团信托贷款违约 资产负债率近九成</title>
-    <updated>2026-12-31T23:27:21.980109+00:00</updated>
+    <id>https://www.zaobao.com.sg/news/world/story20270101-10232524</id>
+    <title>欧盟2027年正式停止进口俄罗斯天然气</title>
+    <updated>2027-01-01T08:01:59+08:00</updated>
     <author>
       <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/050266b38df273cf605c8c2dff4303dacd6883b9b9f8acb89c4bc699e87275f0?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1e9a75a3f5135a5d5cf3a4aec28c678573e5fe14e066fde9918b1c981975b5ea?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><em>中国广东省珠海市香洲区属国企正方集团出现多笔信托贷款本息逾期，债权人已要求相关贷款提前到期。图为正方集团旗下公司开发的正方·南湾首府住宅项目。 （互联网）</em>
+<p>欧盟自2027年1月1日午夜起，停止进口俄罗斯液化天然气LNG，进一步摆脱对俄能源的依赖。不过，包括斯洛伐克和匈牙利在内的数个内陆欧盟成员国仍享有豁免，可继续购买通过管道输送的俄罗斯石油。 （路透社）
 </p>
-<p>中国广东省珠海市香洲区属国企正方集团出现多笔信托贷款本息逾期，债权人已要求相关贷款提前到期。截至今年9月底，公司资产负债率已接近九成。
+<p>欧盟自星期四（2027年1月1日）午夜起，停止进口俄罗斯液化天然气LNG，进一步摆脱对俄能源的依赖。
 </p>
-<p>一份近日在市场流传的厦门国际信托有限公司临时公告显示，正方集团未能按期支付一笔金额为7874万元（人民币，下同，1528亿新元）信托贷款的季度利息。两名珠海国资系统人士星期三（12月30日）向财新网证实了这份公告的真实性。
+<p>据法新社报道，欧盟委员会在前一天确认，液化天然气禁令将按计划生效，但俄罗斯天然气仍可通过管道输往欧盟，直至2027年底。包括斯洛伐克和匈牙利在内的数个内陆欧盟成员国仍享有豁免，可继续购买通过管道输送的俄罗斯石油。
 </p>
-<p>这笔贷款来自厦门信托发行的“嘉禾筼泽2602号资产管理信托产品”。产品于2026年1月23日成立，期限12个月，募集资金约3.15亿元，其中约四分之一用于向正方集团发放贷款。
+<p>自俄罗斯2022年2月入侵乌克兰以来，欧盟已采取重大举措，减少长期以来对俄罗斯天然气的依赖，并削弱莫斯科的战争资金来源。
 </p>
-<p>厦门信托两度发函催收后宣布相关贷款提前到期，要求正方集团偿还。此外，正方集团还有其他信托贷款本息逾期，涉及的信托产品数量及贷款本金总额尚未公开披露。
+<p>2026年，俄罗斯液化天然气约占欧盟进口量的12%，是仅次于美国的第二大来源。
 </p>
-<p>正方集团的财务状况也面临压力。观点网根据集团披露的2026年三季度财务报表报道，截至去年9月底，集团合并口径总资产约467.96亿元，负债约418.42亿元，资产负债率约89.4%。
+<p>来自俄罗斯的化石燃料进口大幅下降，2026年仅占欧洲需求的4%，远低于2021年战争爆发前的30%。
 </p>
-<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/af7b33a838d41cc54bc8926d7df94c6f62123da9552c43ffb5231621bf069f1c?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6393f4dd51e4a58601a8b8d859548f38bea359bd178f61c36719cfd4f3f3fe39?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><em>下午察：从“特区长子”珠海华发，看地方政府债务压力</em>
+<p align="center"><em>俄罗斯与乌克兰新年停火已生效</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a98724a1e02fdf4b28ff5de4bb279a77025d210f8bc0f226f252fb6f6d5c5c4d?w=1200&ssl=1&quality=75"/>
+<p>俄乌完成战俘交换 俄指乌方违反新年停火协议
 </p>
-<p align="center"><em>珠海华发陷偿债困境 中国上百笔债券发行计划取消</em>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6a20e669e596aa5f195aee63039182efcca1bd34eecba2cd57c5345f5b9d9d30?w=1200&ssl=1&quality=75"/>
 </p>
-<p>集团2026年前三季度净亏损9.64亿元，较上年同期的9.24亿元进一步扩大；2025年全年则净亏损约24.67亿元。两年累计亏损约34.31亿元。
-</p>
-<p>正方集团成立于1996年，前身为珠海市香洲区资产经营有限公司，实际控制人为珠海市香洲区国有资产管理办公室，是香洲区属国有企业。
+<p>据欧盟统计局数据，2022年3月（战争爆发）至2026年9月，欧盟从俄罗斯供应商采购的总额约为2100亿欧元（约2887亿新元）。同期，欧盟对乌克兰的援助总额达2290亿欧元。
 </p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/china/story20261231-10230299"/>
-    <summary>中国广东省珠海市香洲区属国企正方集团出现多笔信托贷款本息逾期，债权人已要求相关贷款提前到期。截至今年9月底，公司资产负债率已接近九成。</summary>
-    <category term="国有企业"/>
-    <category term="珠海"/>
-    <published>2026-12-31T18:07:00+08:00</published>
+    <link href="https://www.zaobao.com.sg/news/world/story20270101-10232524"/>
+    <summary>欧盟自星期四（2027年1月1日）午夜起，停止进口俄罗斯液化天然气LNG，进一步摆脱对俄能源的依赖。</summary>
+    <category term="欧盟"/>
+    <category term="俄乌战争"/>
+    <published>2027-01-01T08:01:59+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/news/world/story20270101-10232501</id>
+    <title>法新社：2026年俄军战场斩获微小 乌军收复大片领土</title>
+    <updated>2027-01-01T07:44:13+08:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c4e8eba9661f0fef1782fee30087414812c585a52b81ba87c88ffd1484405fb8?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>俄乌在新年之际停火48小时，图为一辆乌克兰军车行经乌克兰南部扎波罗热（Zaporizhzhia）一带。 （法新社）</em>
+</p>
+<p>法新社分析美国战争研究所（Institute for the Study of War，ISW）的数据发现，俄罗斯2026年在乌克兰战场上几乎没有取得进展，乌军还收复了大片领土。
+</p>
+<p>根据ISW截至12月30日的数据，俄军全年在乌克兰推进的面积不足70平方公里，大致相当于基辅一个区的平均面积。
+</p>
+<p>这是自2022年俄乌战争爆发以来，俄军年度推进面积最小的一年。双方在这一年的不同阶段取得的领土进展都相对有限，最终，战线几乎处于静止状态。
+</p>
+<p>此前在2025年，俄军占领了逾4800平方公里土地，超过2024年和2023年的总和。
+</p>
+<p>ISW表明，俄军在2026年头两个月推进的400多平方公里，大部分被乌克兰在春天发起的“维瓦尔第”反攻（Vivaldi counter-offensive）所收复。
+</p>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6393f4dd51e4a58601a8b8d859548f38bea359bd178f61c36719cfd4f3f3fe39?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>俄罗斯与乌克兰新年停火已生效</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6a20e669e596aa5f195aee63039182efcca1bd34eecba2cd57c5345f5b9d9d30?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>俄乌完成战俘交换 俄指乌方违反新年停火协议</em>
+</p>
+<p>在莫斯科于夏季取得一些进展后，乌军自9月初以来又从俄军手中夺回约150平方公里，其中12月收复60平方公里。
+</p>
+<p>ISW在12月22日发布的报告中说，“维瓦尔第”反攻是这一年作战影响最大的行动，“挫败了俄方完成夺取顿涅茨克地区的战役企图”。
+</p>
+<p>不过，在乌克兰收复的大部分区域，仍有俄军驻留。莫斯科还加大了对乌克兰能源和物流基础设施的打击力度。
+</p>
+<p>自发动入侵以来，俄罗斯已占领乌克兰约19%的领土。当中约7%是克里米亚以及顿巴斯部分地区，这些区域在2022年2月之前就已处于俄罗斯或亲俄分离势力控制之下。俄方取得的大部分地区都是在冲突最初几周攻占的。
+</p>
+<p>ISW的数据不包括俄方声称、但未经该机构证实的推进。ISW与美国企业研究所（American Enterprise Institute）属下的“关键威胁项目”(Critical Threats Project)合作开展研究。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/world/story20270101-10232501"/>
+    <summary>法新社分析美国战争研究所（Institute for the Study of War，ISW）的数据发现，俄罗斯2026年在乌克兰战场上几乎没有取得进展，乌军还收复了大片领土。</summary>
+    <category term="俄乌战争"/>
+    <published>2027-01-01T07:44:13+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20270101-10232476</id>
     <title>特朗普将加拿大汽车关税从25%调高至35%</title>
-    <updated>2027-01-01T07:18:45+08:00</updated>
+    <updated>2026-12-31T23:18:45+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -965,7 +1041,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20270101-10232437</id>
     <title>【图集】全球各地火树银花喜迎2027年</title>
-    <updated>2027-01-01T06:57:25+08:00</updated>
+    <updated>2026-12-31T22:57:25+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -980,11 +1056,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261231-10232167</id>
     <title>古巴加强哈瓦那军事部署 武装士兵及军车现身街头</title>
-    <updated>2026-12-31T23:27:21.980109+00:00</updated>
+    <updated>2027-01-01T00:04:58.013364+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/846cabb6018cf900967d94928a9b5a6ef9a38e6df713a07aea010e8376c1e8d3?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F846cabb6018cf900967d94928a9b5a6ef9a38e6df713a07aea010e8376c1e8d3%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
 <p align="center"><em>美国空袭古巴后，古巴军方加强了首都的军事部署。一名士兵星期四（12月31日）在古巴首都哈瓦那革命广场的一辆军用装甲车旁站岗。 （法新社）</em>
 </p>
@@ -998,7 +1074,7 @@
 </p>
 <p>美军星期一（28日）空袭哈瓦那港口附近多处军事设施。美国总统特朗普声称，古巴的无人机技术对美国构成威胁。
 </p>
-<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9eb98fce0c7e5579cdbc69482507644793ae3a6585948ee3036bef2ef7698304?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9eb98fce0c7e5579cdbc69482507644793ae3a6585948ee3036bef2ef7698304&q=75"/>
 </p>
 <p align="center"><em>美国施压古巴结束共产党统治 古巴总统誓言绝不屈服</em>
 </p>
@@ -1044,11 +1120,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261231-10232067</id>
     <title>2027年起飞2026年降落 全球至少37趟航班“穿越时空”</title>
-    <updated>2026-12-31T23:27:21.980109+00:00</updated>
+    <updated>2027-01-01T00:04:58.013364+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/91811b177af0d969a5eb18e1192d56535ddc051430759660b547ef777e20dad6?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F91811b177af0d969a5eb18e1192d56535ddc051430759660b547ef777e20dad6%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
 <p align="center"><em>航班追踪平台AirNav Radar的数据显示，全球至少有37趟航班，包括18趟客运航班，按计划将在2027年起飞，却在2026年降落。2026年12月28日，一架美国鹰航空公司的客机从里根华盛顿国家机场起飞。 （彭博社）</em>
 </p>
@@ -1066,7 +1142,7 @@
 </p>
 <p align="center"><em>腾讯新年寄语：让所有核心业务站在AI革命最前线</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/003cde0085e5dc5d641b19571b3c9ec82110c00003cccd581c76b6f93a35b84f?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F003cde0085e5dc5d641b19571b3c9ec82110c00003cccd581c76b6f93a35b84f&q=75"/>
 </p>
 <p align="center"><em>告别动荡一年 全球迎接2027</em>
 </p>
@@ -1086,11 +1162,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261231-10231970</id>
     <title>土耳其弃用俄制防空系统 促美国解除制裁交付F-35战机</title>
-    <updated>2026-12-31T23:27:21.980109+00:00</updated>
+    <updated>2027-01-01T00:04:58.013364+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d01330a5508b8e7e0bc65ee16c2bc2e8e2da1d811053737efd1013ad0b2e7c07?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd01330a5508b8e7e0bc65ee16c2bc2e8e2da1d811053737efd1013ad0b2e7c07%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
 <p align="center"><em>土耳其证实已放弃俄罗斯制造的S-400防空导弹系统，并将系统移出国境。2019年8月27日，一架载有S-400防空导弹系统部件的俄罗斯运输机，降落在土耳其首都安卡拉郊外的穆尔特德军用机场。 （美联社）</em>
 </p>
@@ -1104,11 +1180,11 @@
 </p>
 <p>华盛顿担心，土耳其将俄制系统纳入国防体系，可能导致F-35战机的敏感数据落入俄罗斯手中。
 </p>
-<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5988f61110d89d266c6dc835617b22746191dc56a3092ea2853f8ec335f8a508?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5988f61110d89d266c6dc835617b22746191dc56a3092ea2853f8ec335f8a508&q=75"/>
 </p>
 <p align="center"><em>印尼否认计划向土耳其购买S-400防空系统</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/03aa2b1dcee64dca80a5aa2a05c4ebeb9dc32fb4597b0cf08977c6a8258e78f3?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F03aa2b1dcee64dca80a5aa2a05c4ebeb9dc32fb4597b0cf08977c6a8258e78f3&q=75"/>
 </p>
 <p align="center"><em>加拿大与土耳其建立战略伙伴关系 减少对美国依赖</em>
 </p>
@@ -1132,11 +1208,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261231-10231873</id>
     <title>特朗普签署航空安全法案 强制客机配备防撞监测系统</title>
-    <updated>2026-12-31T23:27:21.980109+00:00</updated>
+    <updated>2027-01-01T00:04:58.013364+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6f75829b490ecbfb033520a6244e2aa545f60b3682e598b5d8e8a35c93617236?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f75829b490ecbfb033520a6244e2aa545f60b3682e598b5d8e8a35c93617236%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
 <p align="center"><em>美国总统特朗普签署航空安全法案，要求客机配备可监测附近飞机位置的技术设备，并加强军民航空协调，以防止空中相撞事故重演。图为2025年10月，美国纽约市皇后区拉瓜迪亚机场的空中交通管制塔。 （路透社）</em>
 </p>
@@ -1178,13 +1254,13 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261231-10231740</id>
     <title>冬季风暴元旦袭法国 多地列车服务将受影响</title>
-    <updated>2026-12-31T23:27:21.980109+00:00</updated>
+    <updated>2027-01-01T00:04:58.013364+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
     <content type="html"><![CDATA[<p>冬季风暴埃里克（Eric）预计元旦凌晨登陆法国，带来强风及暴雨，影响民众新年假期出行。法国西部多个地区的列车服务将暂停或受干扰。
 </p>
-<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3873b0d7e926862abbaa010b417cd4d86403f69f3531f52f8d8046c3ded189f1?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3873b0d7e926862abbaa010b417cd4d86403f69f3531f52f8d8046c3ded189f1%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
 <p>冬季风暴埃里克（Eric）预计元旦凌晨登陆法国，带来强风及暴雨，法国西部多个地区的列车服务将暂停或受干扰。12月17日，一名携带行李箱的旅客站在法国首都巴黎的东站内。 （法新社）
 </p>
@@ -1200,9 +1276,9 @@
 </p>
 <p>罕见风暴袭澳洲东海岸 悉尼料迎2007年来最冷圣诞
 </p>
-<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8a2cab28ead6e4b43d7145ca791ab08a9750fa711c4fa180f98d9d69d5fac29f?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a2cab28ead6e4b43d7145ca791ab08a9750fa711c4fa180f98d9d69d5fac29f&q=75"/>
 </p>
-<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/96c5d73a23f625ed11c0cdb28715e8d65cc0da92bf41cb8e988cb8364d3a3cdb?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F96c5d73a23f625ed11c0cdb28715e8d65cc0da92bf41cb8e988cb8364d3a3cdb&q=75"/>
 </p>
 <p align="center"><em>跨年极端天气：北美迎风暴 南美陷酷暑</em>
 </p>
@@ -1217,90 +1293,9 @@
     <published>2026-12-31T19:33:32+08:00</published>
   </entry>
   <entry>
-    <id>https://www.zaobao.com.sg/news/world/story20261231-10231653</id>
-    <title>俄乌完成战俘交换 俄指乌方违反新年停火协议</title>
-    <updated>2026-12-31T23:27:21.980109+00:00</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/831b5979abf18160ba62bee07b7e6b0fb8a90f8cc8989c2d43c8c2a576c02f3b?w=1200&ssl=1&quality=75"/>
-</p>
-<p>12月30日，获释的乌克兰战俘抵达乌克兰切尔尼戈夫州一处未公开的地点。俄乌双方连续两天各释放350名战俘，于星期四（31日）完成最新一轮战俘交换行动。 （法新社）
-</p>
-<p>俄罗斯与乌克兰完成新一轮战俘交换行动，双方星期四各释放350名被俘军人。不过，俄方指责乌方违反同天生效的新年停火协议，乌方暂未回应。
-</p>
-<p>路透社报道，在美国及阿联酋斡旋下，俄乌星期四（12月31日）各释放350名被俘军人，加上星期三（30日）释放的战俘，双方连续两天共交换1400名战俘。
-</p>
-<p>俄乌此前同意从12月31日至明年1月2日，并于1月6日至8日再次停火，以庆祝东正教圣诞节。
-</p>
-<p>俄罗斯国防部星期四说，俄军严格遵守新年停火协议，但乌军自停火生效以来已420次违反协议，包括对俄军阵地发动无人机袭击及炮击。乌方尚未就俄方指控作出回应。
-</p>
-<p>不过，据俄罗斯国防部旗下的红星电视台报道，俄国防部指出，整条前线的交火强度总体有所下降。
-</p>
-<p>乌军警告AI无人机失控风险 俄新年停火前大举空袭乌克兰
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7cba7b71d9b24eb9d6ef0731108f2d0d9f82bbad7366b32538efd2661041633f&q=75"/>
-</p>
-<p>特朗普称已与普京通话 讨论换俘与乌克兰战争
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdd3b40463c9de30426bfb7dafa6c7ef50215390499929541291ca51a33287289&q=75"/>
-</p>
-<p>另一方面，与乌克兰接壤的俄罗斯别尔哥罗德州州长说，乌军过去24小时对当地发动的袭击造成五人死亡。目前尚不清楚这些袭击是否发生在停火协议生效之后，乌方也未立即回应有关说法。
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/world/story20261231-10231653"/>
-    <summary>俄罗斯与乌克兰完成新一轮战俘交换行动，双方星期四各释放350名被俘军人。不过，俄方指责乌方违反同天生效的新年停火协议，乌方暂未回应。</summary>
-    <category term="俄乌战争"/>
-    <category term="乌克兰"/>
-    <category term="俄罗斯"/>
-    <category term="军人"/>
-    <category term="停火"/>
-    <published>2026-12-31T19:04:52+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/world/story20261231-10231560</id>
-    <title>美国施压古巴结束共产党统治 古巴总统誓言绝不屈服</title>
-    <updated>2026-12-31T23:27:21.980109+00:00</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2be2a867cdd84aaae576dfec24a7687741a9ef522a813352c0cb5fef629889db?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>美国空袭古巴首都哈瓦那后，哈瓦那街头大致保持平静，但警方加强了武装巡逻。当地民众对国家前景的看法不一，有人表明不会轻易屈服于美国，也有人坦言古巴确实需要改变。 （法新社）</em>
-</p>
-<p>美国空袭古巴首都哈瓦那后 ，继续向古巴政府施压，寻求结束古巴数十年的共产党统治。古巴总统迪亚斯－卡内尔誓言，古巴绝不会向美国屈膝投降。
-</p>
-<p>法新社报道，美军星期一（12月28日）空袭哈瓦那一座海军造船厂后，美国总统特朗普透露，美国政府已同古巴领导层展开接触。特朗普虽未具体说明美方提出什么要求，但警告可能发动更多袭击，并明确表明希望结束古巴共产党统治。美国政府也建议在古巴的美国公民考虑离境。
-</p>
-<p>迪亚斯－卡内尔星期三（30日）接受古巴国营电台访问时，否认古巴的武器对美国构成威胁，并誓言捍卫已故古巴领导人卡斯特罗1959年领导的革命成果。
-</p>
-<p>他说：“我们不愿被视为懦夫，更不会投降，向帝国屈膝。”
-</p>
-<p>他指出，接受特朗普的要求，无异于将国家拱手交给一个会羞辱古巴民族、抹杀古巴所有成就及革命成果的强权。
-</p>
-<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d1d19bbbbdc1021e26e4d592080137f5816d10c01c707784cfa212cf4ceef934?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>美国官员：情报未显示古巴有能力以无人机袭美</em>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F60541f868a8d5f13a4bee4e0e4dfc461df6636989a3a8e7827e329c2b2a4ccc8&q=75"/>
-</p>
-<p align="center"><em>古巴总统：无人机从未对美国构成威胁</em>
-</p>
-<p>迪亚斯-卡内尔当天也召集高级国防官员开会，强调古巴正处于重要的历史时刻，所有人都必须肩负起捍卫革命、抵御帝国主义侵略的责任。
-</p>
-<p>特朗普一再声称，古巴在遭空袭的造船厂生产威力强大的武器，可能还采用了伊朗的技术。然而，美国有线电视新闻网（CNN）及哥伦比亚广播公司（CBS）引述消息人士报道，美国中央情报局的评估显示，古巴自行生产的无人机无法飞抵美国。
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/world/story20261231-10231560"/>
-    <summary>美国空袭古巴首都哈瓦那后，继续向古巴政府施压，寻求结束古巴数十年的共产党统治。古巴总统迪亚斯－卡内尔誓言，古巴绝不会向美国屈膝投降。</summary>
-    <category term="古巴"/>
-    <category term="美国"/>
-    <category term="特朗普"/>
-    <category term="空袭"/>
-    <published>2026-12-31T18:29:10+08:00</published>
-  </entry>
-  <entry>
     <id>https://www.zaobao.com.sg/finance/singapore/story20270101-10206225</id>
     <title>盘点淡马锡GIC过去一年布局 交易总额大增投资AI全产业链</title>
-    <updated>2027-01-01T07:00:00+08:00</updated>
+    <updated>2026-12-31T23:00:00+00:00</updated>
     <author>
       <name>胡渊文</name>
     </author>
@@ -3593,6 +3588,45 @@
     <published>2026-12-31T16:00:45+08:00</published>
   </entry>
   <entry>
+    <id>https://www.zaobao.com.sg/news/china/story20261231-10230299</id>
+    <title>珠海区属国企正方集团信托贷款违约 资产负债率近九成</title>
+    <updated>2027-01-01T00:04:58.013364+00:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F050266b38df273cf605c8c2dff4303dacd6883b9b9f8acb89c4bc699e87275f0%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p align="center"><em>中国广东省珠海市香洲区属国企正方集团出现多笔信托贷款本息逾期，债权人已要求相关贷款提前到期。图为正方集团旗下公司开发的正方·南湾首府住宅项目。 （互联网）</em>
+</p>
+<p>中国广东省珠海市香洲区属国企正方集团出现多笔信托贷款本息逾期，债权人已要求相关贷款提前到期。截至今年9月底，公司资产负债率已接近九成。
+</p>
+<p>一份近日在市场流传的厦门国际信托有限公司临时公告显示，正方集团未能按期支付一笔金额为7874万元（人民币，下同，1528亿新元）信托贷款的季度利息。两名珠海国资系统人士星期三（12月30日）向财新网证实了这份公告的真实性。
+</p>
+<p>这笔贷款来自厦门信托发行的“嘉禾筼泽2602号资产管理信托产品”。产品于2026年1月23日成立，期限12个月，募集资金约3.15亿元，其中约四分之一用于向正方集团发放贷款。
+</p>
+<p>厦门信托两度发函催收后宣布相关贷款提前到期，要求正方集团偿还。此外，正方集团还有其他信托贷款本息逾期，涉及的信托产品数量及贷款本金总额尚未公开披露。
+</p>
+<p>正方集团的财务状况也面临压力。观点网根据集团披露的2026年三季度财务报表报道，截至去年9月底，集团合并口径总资产约467.96亿元，负债约418.42亿元，资产负债率约89.4%。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faf7b33a838d41cc54bc8926d7df94c6f62123da9552c43ffb5231621bf069f1c&q=75"/>
+</p>
+<p align="center"><em>下午察：从“特区长子”珠海华发，看地方政府债务压力</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa98724a1e02fdf4b28ff5de4bb279a77025d210f8bc0f226f252fb6f6d5c5c4d&q=75"/>
+</p>
+<p align="center"><em>珠海华发陷偿债困境 中国上百笔债券发行计划取消</em>
+</p>
+<p>集团2026年前三季度净亏损9.64亿元，较上年同期的9.24亿元进一步扩大；2025年全年则净亏损约24.67亿元。两年累计亏损约34.31亿元。
+</p>
+<p>正方集团成立于1996年，前身为珠海市香洲区资产经营有限公司，实际控制人为珠海市香洲区国有资产管理办公室，是香洲区属国有企业。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/china/story20261231-10230299"/>
+    <summary>中国广东省珠海市香洲区属国企正方集团出现多笔信托贷款本息逾期，债权人已要求相关贷款提前到期。截至今年9月底，公司资产负债率已接近九成。</summary>
+    <category term="国有企业"/>
+    <category term="珠海"/>
+    <published>2026-12-31T18:07:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261231-10230741</id>
     <title>下午察：中共年轻干部频被“敲打”</title>
     <updated>2026-12-31T09:41:01+00:00</updated>
@@ -3894,11 +3928,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261231-10230616</id>
     <title>腾讯新年寄语：让所有核心业务站在AI革命最前线</title>
-    <updated>2026-12-31T23:27:21.980109+00:00</updated>
+    <updated>2027-01-01T00:04:58.013364+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c3179f96be6d09ae5826d1072209472632cb95f5fd3af7f8f9cc2588878a986c?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc3179f96be6d09ae5826d1072209472632cb95f5fd3af7f8f9cc2588878a986c%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
 <p align="center"><em>中国科技巨企腾讯管理层发布新年寄语，提出让所有核心业务站在人工智能（AI）革命最前线。图为2025年中国国际服务贸易交易会9月在北京举行，腾讯在交易会展位的公司标志。 （路透社档案照）</em>
 </p>
@@ -3931,11 +3965,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261231-10230615</id>
     <title>习近平驳斥从严治党妨碍发展论 强调反腐没有休止符</title>
-    <updated>2026-12-31T23:27:21.980109+00:00</updated>
+    <updated>2027-01-01T00:04:58.013364+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/39455e133c75c7a7de4d821fad4b31098cec640ae142720584b10db800bcddbd?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F39455e133c75c7a7de4d821fad4b31098cec640ae142720584b10db800bcddbd%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
 <p align="center"><em>中共总书记习近平在中共机关刊物《求是》发表署名文章，驳斥全面从严治党挫伤干部积极性、妨碍经济社会发展的说法，强调反腐败斗争没有休止符。图为习近平12月24日至25日主持中共中央政治局召开民主生活会并发表讲话。 （新华社）</em>
 </p>
@@ -3998,44 +4032,94 @@
     <published>2026-12-31T15:16:00+08:00</published>
   </entry>
   <entry>
-    <id>https://www.zaobao.com.sg/news/china/story20261231-10230239</id>
-    <title>中国媒体：第三方支付加紧防范AI攻击 多地收到监管风险提示</title>
-    <updated>2026-12-31T18:47:29.146846+00:00</updated>
+    <id>https://www.zaobao.com.sg/news/world/story20261231-10231653</id>
+    <title>俄乌完成战俘交换 俄指乌方违反新年停火协议</title>
+    <updated>2027-01-01T00:04:58.013364+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<p>中国媒体报道，第三方支付机构加紧防范人工智能（AI）攻击，多地密集收到监管风险提示，有跨境支付机构曾遭网络攻击。
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/831b5979abf18160ba62bee07b7e6b0fb8a90f8cc8989c2d43c8c2a576c02f3b?w=1200&ssl=1&quality=75"/>
 </p>
-<p>财联社报道，从华北、华东、华南地区多家支付机构获悉，支付机构近期密集收到不同部门的网络安全风险提醒。其中，部分地区已通知辖内机构召开相关会议，有跨境支付机构人士称，在收到的通知中明确提示关注AI风险。
+<p>12月30日，获释的乌克兰战俘抵达乌克兰切尔尼戈夫州一处未公开的地点。俄乌双方连续两天各释放350名战俘，于星期四（31日）完成最新一轮战俘交换行动。 （法新社）
 </p>
-<p>根据财联社星期四（12月31日）发布的这份报道，从机构应对情况来看，已有支付机构向全体员工下发安全通知，同步向企业客户发布风险提示，明确提出严禁无人值守自动签名、不得无条件使用U盾等要求。另有机构要求员工限期修改财务系统密码。
+<p>俄罗斯与乌克兰完成新一轮战俘交换行动，双方星期四各释放350名被俘军人。不过，俄方指责乌方违反同天生效的新年停火协议，乌方暂未回应。
 </p>
-<p>与此同时，有跨境支付机构人士告诉财联社记者，近期确实遭遇了一些网络攻击，不过这个现象并非近期才存在，目前尚未造成损失。
+<p>路透社报道，在美国及阿联酋斡旋下，俄乌星期四（12月31日）各释放350名被俘军人，加上星期三（30日）释放的战俘，双方连续两天共交换1400名战俘。
 </p>
-<p>一名华南地区支付机构人士告诉财联社记者，近期收到的风险提醒中，来自公安部门的较多。
+<p>俄乌此前同意从12月31日至明年1月2日，并于1月6日至8日再次停火，以庆祝东正教圣诞节。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffe8a82cd50131682e4d522860761974a62659ef7ea79e2dea45c7e787cfb97e7&q=75"/>
+<p>俄罗斯国防部星期四说，俄军严格遵守新年停火协议，但乌军自停火生效以来已420次违反协议，包括对俄军阵地发动无人机袭击及炮击。乌方尚未就俄方指控作出回应。
 </p>
-<p align="center"><em>消息：黑客用AI攻击逾50家中国第三方支付机构</em>
+<p>不过，据俄罗斯国防部旗下的红星电视台报道，俄国防部指出，整条前线的交火强度总体有所下降。
 </p>
-<p>一名华东地区支付机构人士则说，近期监管方面已有相关风险提醒，网安部门则通知机构参加相关会议。据这名人员了解，目前各地结合实际情况开展工作，这名人员所在机构暂未收到全国统一的书面通知。
+<p>乌军警告AI无人机失控风险 俄新年停火前大举空袭乌克兰
 </p>
-<p>中国媒体早前引述业内人士报道，黑客利用人工智能，攻击中国50多家第三方支付机构的结算账户，其中一家公司被盗划数百万元（人民币，100万人民币约为19万3000新元）。
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7cba7b71d9b24eb9d6ef0731108f2d0d9f82bbad7366b32538efd2661041633f?w=1200&ssl=1&quality=75"/>
+</p>
+<p>特朗普称已与普京通话 讨论换俘与乌克兰战争
+</p>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dd3b40463c9de30426bfb7dafa6c7ef50215390499929541291ca51a33287289?w=1200&ssl=1&quality=75"/>
+</p>
+<p>另一方面，与乌克兰接壤的俄罗斯别尔哥罗德州州长说，乌军过去24小时对当地发动的袭击造成五人死亡。目前尚不清楚这些袭击是否发生在停火协议生效之后，乌方也未立即回应有关说法。
 </p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/china/story20261231-10230239"/>
-    <summary>中国媒体报道，第三方支付机构加紧防范人工智能（AI）攻击，多地密集收到监管风险提示，有跨境支付机构曾遭网络攻击。</summary>
-    <category term="人工智能"/>
-    <category term="AI"/>
-    <published>2026-12-31T15:05:00+08:00</published>
+    <link href="https://www.zaobao.com.sg/news/world/story20261231-10231653"/>
+    <summary>俄罗斯与乌克兰完成新一轮战俘交换行动，双方星期四各释放350名被俘军人。不过，俄方指责乌方违反同天生效的新年停火协议，乌方暂未回应。</summary>
+    <category term="俄乌战争"/>
+    <category term="乌克兰"/>
+    <category term="俄罗斯"/>
+    <category term="军人"/>
+    <category term="停火"/>
+    <published>2026-12-31T19:04:52+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/news/world/story20261231-10231560</id>
+    <title>美国施压古巴结束共产党统治 古巴总统誓言绝不屈服</title>
+    <updated>2026-12-31T23:27:21.980109+00:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2be2a867cdd84aaae576dfec24a7687741a9ef522a813352c0cb5fef629889db?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>美国空袭古巴首都哈瓦那后，哈瓦那街头大致保持平静，但警方加强了武装巡逻。当地民众对国家前景的看法不一，有人表明不会轻易屈服于美国，也有人坦言古巴确实需要改变。 （法新社）</em>
+</p>
+<p>美国空袭古巴首都哈瓦那后 ，继续向古巴政府施压，寻求结束古巴数十年的共产党统治。古巴总统迪亚斯－卡内尔誓言，古巴绝不会向美国屈膝投降。
+</p>
+<p>法新社报道，美军星期一（12月28日）空袭哈瓦那一座海军造船厂后，美国总统特朗普透露，美国政府已同古巴领导层展开接触。特朗普虽未具体说明美方提出什么要求，但警告可能发动更多袭击，并明确表明希望结束古巴共产党统治。美国政府也建议在古巴的美国公民考虑离境。
+</p>
+<p>迪亚斯－卡内尔星期三（30日）接受古巴国营电台访问时，否认古巴的武器对美国构成威胁，并誓言捍卫已故古巴领导人卡斯特罗1959年领导的革命成果。
+</p>
+<p>他说：“我们不愿被视为懦夫，更不会投降，向帝国屈膝。”
+</p>
+<p>他指出，接受特朗普的要求，无异于将国家拱手交给一个会羞辱古巴民族、抹杀古巴所有成就及革命成果的强权。
+</p>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d1d19bbbbdc1021e26e4d592080137f5816d10c01c707784cfa212cf4ceef934?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>美国官员：情报未显示古巴有能力以无人机袭美</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F60541f868a8d5f13a4bee4e0e4dfc461df6636989a3a8e7827e329c2b2a4ccc8&q=75"/>
+</p>
+<p align="center"><em>古巴总统：无人机从未对美国构成威胁</em>
+</p>
+<p>迪亚斯-卡内尔当天也召集高级国防官员开会，强调古巴正处于重要的历史时刻，所有人都必须肩负起捍卫革命、抵御帝国主义侵略的责任。
+</p>
+<p>特朗普一再声称，古巴在遭空袭的造船厂生产威力强大的武器，可能还采用了伊朗的技术。然而，美国有线电视新闻网（CNN）及哥伦比亚广播公司（CBS）引述消息人士报道，美国中央情报局的评估显示，古巴自行生产的无人机无法飞抵美国。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/world/story20261231-10231560"/>
+    <summary>美国空袭古巴首都哈瓦那后，继续向古巴政府施压，寻求结束古巴数十年的共产党统治。古巴总统迪亚斯－卡内尔誓言，古巴绝不会向美国屈膝投降。</summary>
+    <category term="古巴"/>
+    <category term="美国"/>
+    <category term="特朗普"/>
+    <category term="空袭"/>
+    <published>2026-12-31T18:29:10+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261231-10230359</id>
     <title>美情报评估：特朗普虽加大施压 古巴政权仍稳固</title>
-    <updated>2026-12-31T16:28:02.200450+00:00</updated>
+    <updated>2027-01-01T00:04:58.013364+00:00</updated>
     <author>
       <name>李秈霓</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5f56851b8467dbe324a3b87e3de1a6308b80faac0a6cb88a5db622e59328cb2f%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5f56851b8467dbe324a3b87e3de1a6308b80faac0a6cb88a5db622e59328cb2f?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>12月30日哈瓦那街头，沿路停放着美国制造的老爷车。在世界其他地方只有在博物馆里才能看到的这类老旧车款，却是古巴街头随处可见的日常交通工具。由于多年来受到美国制裁，古巴无法购买美国制造的新车或汽车零部件，满街老爷车，成了古巴独有的风景。 （法新社）</em>
 </p>
@@ -4053,7 +4137,7 @@
 </p>
 <p align="center"><em>美媒：空袭加剧美古谈判难度 鲁比奥外交阻力大</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe9010c349737910227ab68a86fe46713a7998294132850dceee2c63c03fbbf8d&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e9010c349737910227ab68a86fe46713a7998294132850dceee2c63c03fbbf8d?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>盼脱困又恐美军空袭引发动荡 古巴人民深陷两难前路难测</em>
 </p>
@@ -4091,11 +4175,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261231-10230885</id>
     <title>特朗普禁中国车进入美国市场至少15年 商务部可无限期延长禁令</title>
-    <updated>2026-12-31T16:06:00.847721+00:00</updated>
+    <updated>2027-01-01T00:04:58.013364+00:00</updated>
     <author>
       <name>蔡添成</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1b9e9facc490347ef6a7f30b776abff3166ee2c8f0839f9ee9d263f4bf51bd02%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1b9e9facc490347ef6a7f30b776abff3166ee2c8f0839f9ee9d263f4bf51bd02?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>美国总统特朗普周三（12月30日）签署的法案，允许商务部无限期延长禁令。这或使中国车企在至少一代人的时间内，难以打入全球利润最高的美国汽车市场。 （法新社）</em>
 </p>
@@ -4109,11 +4193,11 @@
 </p>
 <p>美国国会议员认为，中国汽车制造商可能会夺取美国汽车市场的大量份额，迫使美国本土制造商关闭。同时，由于这些车辆会收集美国驾驶人的数据，还可能对美国国家安全构成威胁。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c2815c83d1514d6a782dab21e426fe25c64e6472737d85e9b498ad6db9f4531&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1c2815c83d1514d6a782dab21e426fe25c64e6472737d85e9b498ad6db9f4531?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>特朗普称已签无烟煤100%关税令 贸易伙伴设上限</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa35e5ca09bbf66f6afe39074e51622013b21007803fd765b86d143b1f9d63b77&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a35e5ca09bbf66f6afe39074e51622013b21007803fd765b86d143b1f9d63b77?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>中美贸易休战再延半年 晶片稀土角力未歇</em>
 </p>
@@ -4493,82 +4577,5 @@
     <category term="车祸"/>
     <category term="土耳其"/>
     <published>2026-12-31T14:58:51+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/world/story20261231-10229670</id>
-    <title>跨年极端天气：北美迎风暴 南美陷酷暑</title>
-    <updated>2026-12-31T23:27:21.980109+00:00</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6f22d4223e7f46cb7e5eaa0eaad2f7ff1041d2a8726f2b1af7bc2421b40d9150?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>受厄尔尼诺现象影响，巴拉圭亚松森的巴拉圭河12月30日暴涨淹及社区民宅，并逼近垃圾填埋场渗滤液池，当地已发布环境警报。 （法新社）</em>
-</p>
-<p>（洛杉矶综合电）受厄尔尼诺现象助推的“大气河”（atmospheric river）风暴席卷美国加利福尼亚州，多地发布洪水与雪崩警报。洛杉矶取消主要除夕庆祝活动，北加州各大滑雪场暂停营运，优胜美地国家公园也关闭至元旦上午。
-</p>
-<p>在洛杉矶附近举行的帕萨迪纳玫瑰花车游行主办方宣布延后原定元旦举行的游行，拟改期至1月2日。这项始于1891年的活动此前从未延期，历史上仅取消过四次。
-</p>
-<p>美国国家气象局警告，从旧金山湾区到洛杉矶都会区恐出现致命的山洪暴发与大范围淹水，山区与峡谷须严防泥石流及落石。内华达山脉雪崩中心也警告，山区雪崩风险极高。圣莫尼卡至马里布一带已发布疏散预警。马林县此前已下令撤离，旧金山国际机场另有数百架次航班延误及数十架次取消。
-</p>
-<p>另一边的南半球则陷入酷暑。巴西里约热内卢受极端热浪与冷气用电激增影响，电网瘫痪导致约3万人受影响，除夕大型活动与商家大受冲击。圣保罗则创下历来最热圣诞节纪录，气温达摄氏36.6度。
-</p>
-<p>阿根廷西北部两省圣诞期间至少37人死于酷热，部分地区气温录得高达摄氏55度。巴拉圭首都亚松森也传出灾情，巴拉圭河暴涨淹没民宅并逼近垃圾填埋场渗滤液池，当地已发布环境警报。
-</p>
-<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8e12a9972b807756532a7507d547b3298e31d55725e2b7c49a3ae112aae1f922?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>厄尔尼诺现象引发玻利维亚热浪 已致13人死亡</em>
-</p>
-<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1652c712f2be63c7401a9f3971fff8260c3dfda8373db0c253b7a7d6459da139?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>澳洲极端高温加剧林火风险 多地或面临断电</em>
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/world/story20261231-10229670"/>
-    <summary>（洛杉矶综合电）受厄尔尼诺现象助推的“大气河”（atmospheric river）风暴席卷美国加利福尼亚州，多地发布洪水与雪崩警报。洛杉矶取消主要除夕庆祝活动，北加州各大滑雪场暂停营运，优胜美地国家公园也关闭至元旦上午。</summary>
-    <category term="极端气候"/>
-    <category term="跨年"/>
-    <category term="加利福尼亚州"/>
-    <category term="里约热内卢"/>
-    <category term="阿根廷"/>
-    <published>2026-12-31T14:45:55+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/world/story20261231-10230182</id>
-    <title>遭网络攻击 澳洲最大连锁超市惨亏逾8亿新元</title>
-    <updated>2026-12-31T23:27:21.980109+00:00</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0c5086b4270fc48a6ee253dc46b1cc6ffed9865a164f0d3d337f513c37139d51?w=1200&ssl=1&quality=75"/>
-</p>
-<p>澳洲最大超市集团伍尔沃斯12月初遭网络攻击，导致供应链和网上购物系统瘫痪，碰上年底佳节购物旺季，因而蒙受10亿澳元的巨额亏损。 （法新社）
-</p>
-<p>澳大利亚最大连锁超市伍尔沃斯（Woolworths）周四表示，2026年12月8日至30日期间的网络攻击导致它的销售额损失约10亿澳元（约8亿4500万新元），公司预计将在1月底前恢复澳洲的线上购物服务。
-</p>
-<p>伍尔沃斯在12月初透露，黑客获取了1400万名客户的数据，约占澳洲人口的一半。此后，由于再次出现疑似入侵事件，伍尔沃斯关闭了在线购物和会员积分服务。
-</p>
-<p>公司表示，销售额受到的冲击在圣诞节前一周最为严重，因为食品杂货、礼品和送货上门的需求通常在这一时期达到高峰。
-</p>
-<p>在10亿澳元的销售损失中，约8.6亿澳元来自营收规模最大的澳洲食品业务板块。
-</p>
-<p>Woolworths在声明中表示：“库存管理正在逐步改善，所有核心零售系统在完成修复和加固后，预计将于1月底前恢复运行。”
-</p>
-<p>澳洲内政部遭网攻 零售与政务系统连环承压
-</p>
-<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a2d473dc15a60160aa1a1ee56eeaa03adf378985f515bdcb1c47f32682a51499?w=1200&ssl=1&quality=75"/>
-</p>
-<p>澳洲超市遭网袭导致顾客资料外泄 商品供应连带受影响
-</p>
-<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/61ee759a49aff7b92616e47229dcbdd77f15e6fbe96c0f9e519222c8524045fd?w=1200&ssl=1&quality=75"/>
-</p>
-<p>公司预计它的整体系统将在本财年第三季度（2027年1月至3月）全面恢复，但在网络风险加剧的背景下，系统加固工作仍将持续推进。
-</p>
-<p>消息：美情报不支持古巴正研制可打击美国导弹
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/world/story20261231-10230182"/>
-    <summary>澳大利亚最大连锁超市伍尔沃斯（Woolworths）周四表示，2026年12月8日至30日期间的网络攻击导致它的销售额损失约10亿澳元（约8亿4500万新元），公司预计将在1月底前恢复澳洲的线上购物服务。</summary>
-    <category term="网络攻击"/>
-    <category term="黑客"/>
-    <published>2026-12-31T14:43:58+08:00</published>
   </entry>
 </feed>

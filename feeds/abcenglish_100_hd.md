@@ -138,7 +138,7 @@ In Cuba's capital, Havana, radiographer Susana Morúa is filled with despair whe
 
 
 ---
-### Taipans coach launches expletive-laden tirade at NBL referee
+### Taipans coach to face NBL probe after expletive-laden tirade at referee
 
 *2026-12-31 20:41*
 
@@ -202,7 +202,7 @@ Pregnant and in custody, Sydney mother Sarah wondered how she would build a posi
 
 *2026-12-31 19:11｜Eva Blandis*
 
-South Australia's Supreme Court has found that a man involved in a base jumping accident overseas successfully altered his will a day before he died from injuries which rendered him a quadriplegic.
+South Australia's Supreme Court has found that a man involved in a base jumping accident overseas successfully altered his will a day before he died from injuries that rendered him a quadriplegic.
 
 標籤：Courts、Personal Finance、Death and Dying
 

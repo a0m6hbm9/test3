@@ -130,38 +130,6 @@ Katanya, beliau bersama pasukannya akan terus mendengar maklum balas rakyat, men
 
 
 ---
-### AirBorneo rekod 687,000 penumpang tahun pertama operasi
-
-*2026-12-31 07:27｜Atikah Norman*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/11/IMG_0134.JPG.jpeg?w=800&ssl=1&quality=75"></div>
-
-KUCHING, 31 Dis: AirBorneo Airways mencatatkan lebih 687,000 penumpang menerusi lebih 35,800 penerbangan sepanjang tahun pertama operasinya sejak mengambil alih perkhidmatan udara daripada MASwings pada 1 Januari 2026.
-
-Ketua Pegawai Eksekutif AirBorneo, Megat Ardian Aminuddin berkata, tahun pertama operasi menyaksikan syarikat penerbangan milik Sarawak itu memperluas rangkaiannya menerusi pelancaran perkhidmatan jet ke Kuala Lumpur, Singapura dan Jakarta.
-
-“Selepas tujuh bulan beroperasi, kami melancarkan perniagaan penerbangan jet komersial dan kini mengendalikan tiga laluan hanya dengan dua buah pesawat jet,” katanya dalam kenyataan hari ini.
-
-Beliau berkata, di sebalik perkembangan perkhidmatan jet, AirBorneo tetap komited memastikan hubungan udara masyarakat luar bandar di Sarawak dan Sabah terus terpelihara menerusi Perkhidmatan Udara Luar Bandar (RAS).
-
-Sepanjang 2026, AirBorneo turut merekodkan prestasi ketepatan masa penerbangan melebihi 90 peratus secara purata bagi keseluruhan rangkaiannya setakat 22 Disember lalu.
-
-Antara perkembangan penting lain termasuk tempahan lapan pesawat generasi baharu ATR -600 pada Februari, pelancaran aplikasi mudah alih AirBorneo pada April serta peluasan rangkaian kepada 24 destinasi.
-
-Terdahulu, perkhidmatan jet pertama laluan Kuching-Kuala Lumpur dilancarkan pada 20 Julai diikuti laluan antarabangsa pertama Kuching-Singapura pada 22 Julai, manakala penerbangan sulung Kuching-Jakarta bermula pada 13 November.
-
-Selain itu, AirBorneo turut memainkan peranan membawa kontinjen Sarawak ke temasya SUKMA XXII Selangor 2026 pada Ogos.
-
-Pada Disember pula, syarikat penerbangan itu bekerjasama dengan Lembaga Pelancongan Singapura menerusi kempen ‘Juh SG! Closer. More Fun.’ bagi mempromosikan penerbangan terus antara Kuching dan Singapura.
-
-Dalam perkembangan berkaitan, AirBorneo turut melancarkan filem jenama bertajuk ‘Belon Kita’ bersempena sambutan ulang tahun pertama operasinya.
-
-Bagi 2027, Megat berkata, AirBorneo berhasrat meningkatkan pengalaman penumpang, memperkukuh hubungan udara serantau serta mengembangkan operasinya secara mampan.
-
-Beliau turut merakamkan penghargaan kepada penumpang atas kepercayaan yang diberikan serta Kerajaan Sarawak dan Kerajaan Persekutuan atas sokongan terhadap syarikat penerbangan itu.-TVS
-
-
----
 ### ASNB raih agihan pendapatan tertinggi dalam tempoh tujuh tahun
 
 *2026-12-31 07:25｜更新：2026-12-31 22:58｜Amirah Shawel*
@@ -195,6 +163,38 @@ Menerusi kempen berkenaan, pelabur yang membuat dan mengekalkan pelaburan bersih
 Kempen berkenaan turut menawarkan hadiah termasuk emas 999 seberat 20 gram, motosikal Yamaha LC135 fi, pakej percutian ke Mulu Marriott, kad hadiah IKEA serta baucar AirAsia, dengan nilai keseluruhan hadiah hampir RM50,000.00.
 
 Orang ramai boleh menyertai kempen berkenaan melalui aplikasi myasnb atau hadir ke kaunter cawangan asnb atau ejen. Info lanjut di ASNB.COM.MY – TVS
+
+
+---
+### AirBorneo rekod 687,000 penumpang tahun pertama operasi
+
+*2026-12-31 07:27｜Atikah Norman*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FIMG_0134.JPG.jpeg&q=75"></div>
+
+KUCHING, 31 Dis: AirBorneo Airways mencatatkan lebih 687,000 penumpang menerusi lebih 35,800 penerbangan sepanjang tahun pertama operasinya sejak mengambil alih perkhidmatan udara daripada MASwings pada 1 Januari 2026.
+
+Ketua Pegawai Eksekutif AirBorneo, Megat Ardian Aminuddin berkata, tahun pertama operasi menyaksikan syarikat penerbangan milik Sarawak itu memperluas rangkaiannya menerusi pelancaran perkhidmatan jet ke Kuala Lumpur, Singapura dan Jakarta.
+
+“Selepas tujuh bulan beroperasi, kami melancarkan perniagaan penerbangan jet komersial dan kini mengendalikan tiga laluan hanya dengan dua buah pesawat jet,” katanya dalam kenyataan hari ini.
+
+Beliau berkata, di sebalik perkembangan perkhidmatan jet, AirBorneo tetap komited memastikan hubungan udara masyarakat luar bandar di Sarawak dan Sabah terus terpelihara menerusi Perkhidmatan Udara Luar Bandar (RAS).
+
+Sepanjang 2026, AirBorneo turut merekodkan prestasi ketepatan masa penerbangan melebihi 90 peratus secara purata bagi keseluruhan rangkaiannya setakat 22 Disember lalu.
+
+Antara perkembangan penting lain termasuk tempahan lapan pesawat generasi baharu ATR -600 pada Februari, pelancaran aplikasi mudah alih AirBorneo pada April serta peluasan rangkaian kepada 24 destinasi.
+
+Terdahulu, perkhidmatan jet pertama laluan Kuching-Kuala Lumpur dilancarkan pada 20 Julai diikuti laluan antarabangsa pertama Kuching-Singapura pada 22 Julai, manakala penerbangan sulung Kuching-Jakarta bermula pada 13 November.
+
+Selain itu, AirBorneo turut memainkan peranan membawa kontinjen Sarawak ke temasya SUKMA XXII Selangor 2026 pada Ogos.
+
+Pada Disember pula, syarikat penerbangan itu bekerjasama dengan Lembaga Pelancongan Singapura menerusi kempen ‘Juh SG! Closer. More Fun.’ bagi mempromosikan penerbangan terus antara Kuching dan Singapura.
+
+Dalam perkembangan berkaitan, AirBorneo turut melancarkan filem jenama bertajuk ‘Belon Kita’ bersempena sambutan ulang tahun pertama operasinya.
+
+Bagi 2027, Megat berkata, AirBorneo berhasrat meningkatkan pengalaman penumpang, memperkukuh hubungan udara serantau serta mengembangkan operasinya secara mampan.
+
+Beliau turut merakamkan penghargaan kepada penumpang atas kepercayaan yang diberikan serta Kerajaan Sarawak dan Kerajaan Persekutuan atas sokongan terhadap syarikat penerbangan itu.-TVS
 
 
 ---
@@ -376,44 +376,6 @@ Mohd Zafir berkata keputusan itu dibuat bagi memelihara kebesaran, kemuliaan dan
 
 
 ---
-### Penyudah tumpul punca Kuching City gagal raih kemenangan
-
-*2026-12-30 23:15｜更新：2026-12-31 02:17｜Zai Fradaus*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FPvBgCcoWKTM%2Fhqdefault.jpg&q=75"></div>
-
-KUCHING, 31 Dis: Ketumpulan penyudah dikenal pasti sebagai punca Kuching City FC (KCFC) gagal meraih kemenangan ketika melayan kunjungan Penang FC dalam aksi Liga Super yang berkesudahan seri tanpa jaringan, malam tadi.
-
-Ketua Jurulatih KCFC, Aidil Sharin Sahak berkata, pasukannya sepatutnya mampu menjaringkan sekurang-kurangnya satu atau dua gol pada separuh masa pertama berdasarkan peluang yang dicipta.
-
-“Pada separuh masa pertama, kami sepatutnya menyudahkan sekurang-kurangnya satu atau dua peluang, tetapi kami tidak cukup tajam di hadapan gol,” katanya pada sidang media selepas perlawanan di Stadium Taha Ariffin, di sini, malam tadi.
-
-Menurutnya, tugas memburu jaringan menjadi lebih sukar pada separuh masa kedua apabila Penang FC memperketatkan benteng pertahanan, sekali gus mengehadkan ruang serangan tuan rumah.
-
-Bagaimanapun, Aidil berpuas hati dengan disiplin dan komitmen ditampilkan pemainnya sehingga berjaya menamatkan perlawanan tanpa dibolosi.
-
-“Saya menghargai usaha mereka. Bukan sahaja penjaga gol dan pemain pertahanan, tetapi keseluruhan pasukan bertahan dengan baik.
-
-“Mereka yang diturunkan turut mengikuti perancangan permainan dan itu antara perkara positif yang boleh kita lihat,” katanya.
-
-Mengulas persiapan menghadapi Kuala Lumpur pada 9 Januari depan, Aidil berkata tempoh rehat akan dimanfaatkan untuk memulihkan kecergasan pemain sebelum kembali menjalani latihan.
-
-Beliau turut memberi penekanan terhadap aspek keserasian dan semangat berpasukan dalam menghadapi baki saingan liga.
-
-Sementara itu, Ketua Jurulatih Penang FC, Victor Andrag menyifatkan keputusan seri berkenaan sebagai satu mata berharga selepas pasukannya gagal mengutip sebarang mata dalam tiga perlawanan terdahulu di laman sendiri.
-
-“Disiplin pemain dalam menangani asakan lawan membolehkan kami pulang dengan satu mata.
-
-“Selepas tiga perlawanan di laman sendiri yang menyaksikan kami gagal mengutip mata, bukan mudah untuk bangkit, namun saya bersyukur pemain menunjukkan komitmen yang tinggi hari ini,” katanya.
-
-Victor berkata, strategi menutup ruang di bahagian tengah berjaya mengekang gerakan serangan KCFC, namun mengakui kelemahan penyudah masih perlu diperbaiki.
-
-Beliau turut memaklumkan pihaknya sedang meneliti kemungkinan membawa masuk pemain baharu, khususnya di bahagian serangan, dalam usaha mencapai sasaran menamatkan saingan liga dalam kelompok 10 terbaik.
-
-“Berdasarkan perlawanan tadi (malam tadi), penyudah sememangnya antara kelemahan kami, namun, saya menghargai komitmen pemain dalam mencipta ruang dan menjalankan tugasan masing-masing,” katanya. – TVS
-
-
----
 ### 诗巫西岸木桥维修竣工 居民通行排水同步改善
 
 *2026-12-31 09:14｜Jeeridyne*
@@ -428,7 +390,7 @@ Beliau turut memaklumkan pihaknya sedang meneliti kemungkinan membawa masuk pema
 
 经过前期勘察、测量及协调工作，有关木桥维修工程于今年12月初正式动工，并在诗巫水利灌溉局监督下顺利完成。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-2.04.04-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-2.04.04-PM.jpeg?w=800&ssl=1&quality=75"></div>
 
 刘可杰表示，随着木桥完成维修及整体抬高，桥梁结构与高度问题获得改善，桥下土沟的水流也能更加顺畅，有助于减少排水瓶颈，为当地居民带来更便利生活环境。
 
@@ -446,7 +408,7 @@ Beliau turut memaklumkan pihaknya sedang meneliti kemungkinan membawa masuk pema
 
 *2026-12-31 08:47｜更新：2026-12-31 08:56｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-31T071108.199.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-31T071108.199.jpg?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡31日讯）巫统认为，首相拿督斯里安华日前宣布的小幅内阁改组，有违国家元首苏丹依布拉欣陛下谕令维持联邦政府现状的精神，并决定将是否继续留在内阁问题，交由明年1月9日召开的特别代表大会作出最终决定。
 
@@ -486,7 +448,7 @@ Beliau turut memaklumkan pihaknya sedang meneliti kemungkinan membawa masuk pema
 
 *2026-12-31 08:37｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-12.19.32-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-12.19.32-PM.jpeg?w=800&ssl=1&quality=75"></div>
 
 （昆明31日讯）古晋南市市长拿督黄鸿圣日前率团访问中国昆明少年儿童图书馆，深入了解当地如何通过公共设施规划与设计，为不同需求及能力的儿童打造安全、包容且无障碍学习环境，并借鉴其成功经验，进一步推动古晋南市儿童友好城市建设。
 
@@ -522,7 +484,7 @@ Beliau turut memaklumkan pihaknya sedang meneliti kemungkinan membawa masuk pema
 
 *2026-12-31 08:20｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-26.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-26.png?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡31日讯）迈入2027年之际，副首相拿督阿玛法迪拉尤索夫强调，马来西亚必须持续巩固尊重各州多元性、权益及独特性的联邦精神，并通过公平与均衡发展、紧密合作及相互尊重，为国家团结、稳定与繁荣奠定坚实基础。
 
@@ -546,7 +508,7 @@ Beliau turut memaklumkan pihaknya sedang meneliti kemungkinan membawa masuk pema
 
 *2026-12-31 08:13｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F985515418_1786964342785125_1890855220937923330_n.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/985515418_1786964342785125_1890855220937923330_n.jpg?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡31日讯）随着2026年即将画下句点，首相拿督斯里安华感谢全国人民一路以来的提醒与支持，让他时刻谨记，国家不能失去对人民的关爱，而手中权力，更必须始终以诚信来守护。
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-31T20:21:57.813000+00:00</updated>
+  <updated>2026-12-31T23:28:07.680000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,38 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/qjpuzqIBEY7yIwhpplIE</id>
+    <title>秋刀魚沒有胃。</title>
+    <updated>2026-12-31T23:28:07.680000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>真的，食物從嘴巴進來，直接就進腸子。
+</p>
+<p>別的魚：有胃。沒消化完的餌留在胃裡，會腥，所以常常要先清肚子。
+</p>
+<p>秋刀魚不用，日本人撒上鹽，整條連內臟一起烤。
+</p>
+<p>那肚子裡不會髒嗎？
+</p>
+<p>日本學者真的去秤過，太陽下山時肚子最飽，整個晚上越來越空，天亮時剩最少。
+</p>
+<p>漁船偏偏多半是晚上出動，開燈把魚引過來，撈上來的正好是肚子在清空的魚。
+</p>
+<p>剩下那股苦味，日本茨城縣的食譜直接寫，對愛喝酒的人是極品下酒菜。
+</p>
+<p>真正要挑掉的是喉嚨附近青綠色小片，那是魚鱗，還有，要新鮮，要烤熟。
+</p>
+<p>只是這種魚正一年一年離日本越來越遠。
+</p>
+<p>秋刀魚的肚子，吃掉還是挑掉？
+</p>]]></content>
+    <link href="https://cofacts.tw/article/qjpuzqIBEY7yIwhpplIE"/>
+    <summary>秋刀魚沒有胃。</summary>
+    <published>2026-12-31T23:28:07.680000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/v7alcoihzi7u</id>
     <title>近日歐美地區報導，且巖重警告消费者，勿輕易買健康食品，尤其是對身体部份都說很有效果，如膠原蛋白、修復體內的各種不同疾病的預防....等等，故我覺得得妳常買類似產…</title>

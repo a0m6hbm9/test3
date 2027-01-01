@@ -2,7 +2,7 @@
 
 *2026-12-31 22:01*
 
-Large parts of Asia and the Middle East, including the United Arab Emirates, have welcomed 2027.
+Asia, Middle East, Africa and large parts of Europe have welcomed 2027.
 
 
 ---
@@ -11,6 +11,14 @@ Large parts of Asia and the Middle East, including the United Arab Emirates, hav
 *2026-12-31 17:53*
 
 Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.
+
+
+---
+### Trump raises US auto tariffs on Canada in trade war escalation
+
+*2026-12-31 23:49*
+
+Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.
 
 
 ---
@@ -30,14 +38,6 @@ Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in
 
 
 ---
-### UK woman trafficked to Epstein ranch, New Mexico investigation alleges
-
-*2026-12-31 10:11*
-
-The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.
-
-
----
 ### Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK
 
 *2026-12-31 12:34*
@@ -54,14 +54,6 @@ The victim has been named as Jason Ellington. He was found with stab wounds in B
 
 
 ---
-### Trump says US working to get stranded Americans out of Cuba
-
-*2026-12-31 21:46*
-
-The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.
-
-
----
 ### Actor sues over Grand Theft Auto 6 character's resemblance to him
 
 *2026-12-31 17:09*
@@ -70,19 +62,27 @@ George Anthony Richardson says images of Boobie Ike are "substantially" similar 
 
 
 ---
-### Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes
-
-*2026-12-31 12:33*
-
-Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.
-
-
----
 ### Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations
 
 *2026-12-31 20:15*
 
 The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.
+
+
+---
+### Trump says US working to get stranded Americans out of Cuba
+
+*2026-12-31 21:46*
+
+The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.
+
+
+---
+### UK woman trafficked to Epstein ranch, New Mexico investigation alleges
+
+*2026-12-31 10:11*
+
+The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.
 
 
 ---
@@ -294,11 +294,11 @@ England batter Asa Tribe reveals he could have lost some sight in his right eye 
 
 
 ---
-### Can you beat BBC Sport's bumper sports quiz of 2026?
+### Sutton's predictions v singer-songwriter & Spurs fan Nippa
 
-*2026-12-31 09:00*
+*2026-12-31 15:32*
 
-What better way to bring in 2027 than by testing your knowledge on all things sport in 2026?
+BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.
 
 
 ---
@@ -310,8 +310,8 @@ Steve Stacey, became the first footballer of African-American heritage to play i
 
 
 ---
-### Sutton's predictions v singer-songwriter & Spurs fan Nippa
+### Can you beat BBC Sport's bumper sports quiz of 2026?
 
-*2026-12-31 15:32*
+*2026-12-31 09:00*
 
-BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.
+What better way to bring in 2027 than by testing your knowledge on all things sport in 2026?
