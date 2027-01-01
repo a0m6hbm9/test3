@@ -270,27 +270,35 @@ Sementara itu, Zulkifly berkata, dalam operasi itu, pihaknya telah melakukan pem
 
 
 ---
-### Pengurusan ternakan kerbau Maragang diperkemas, tingkat produktiviti
+### Perpaduan kekuatan utama kemajuan Sarawak
 
-*2026-12-31 11:49｜Tran Huy Dang*
+*2026-12-31 15:01｜Atikah Norman*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/FB_IMG_1798716352418.jpg.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/09/wan.png?w=1200&ssl=1&quality=75"></div>
 
-LAWAS, 31 Dis: Operasi Stesen Penternakan Kerbau Maragang di Lawas terus diperkemas menerusi penambahbaikan pengurusan ladang, penjagaan kesihatan ternakan dan usaha meningkatkan pengeluaran hasil ternakan.
+KUCHING, 31 Dis: Perpaduan dan keharmonian masyarakat berbilang kaum, agama serta budaya terus menjadi kekuatan utama Sarawak dalam mengekalkan kestabilan negeri, sekali gus memastikan agenda pembangunan dapat dilaksanakan secara berterusan.
 
-Pengerusi Lembaga Pengarah Maragang GreenValley Dairy Sdn. Bhd. (MGVDSB), Datuk Dr Abdul Rahman Ismail berkata, beberapa aspek penting berkaitan operasi ladang dibincangkan dalam Mesyuarat Bersama Pasukan Pengurusan Ternakan Kerbau yang dipengerusikannya di stesen berkenaan, hari ini.
+Yang di-Pertua Negeri Sarawak, Tun Pehin Sri Dr Wan Junaidi Tuanku Jaafar berkata, semangat Segulai Sejalai perlu terus dipelihara sebagai pegangan bersama bagi memastikan Sarawak kekal maju, makmur dan sejahtera.
 
-Beliau yang juga Timbalan Menteri Kesihatan Awam dan Kerajaan Tempatan Sarawak (Kerajaan Tempatan) menjelaskan, mesyuarat itu memberi tumpuan kepada pembahagian tugas yang lebih jelas bagi memastikan pengurusan ladang berjalan lancar dan setiap kakitangan dapat melaksanakan tanggungjawab masing-masing dengan lebih berkesan.
+“Perhimpunan rakyat daripada pelbagai kaum, agama dan budaya seperti yang kita saksikan pada malam ini mencerminkan keindahan kehidupan masyarakat Sarawak yang berteraskan keharmonian, semangat saling menghormati dan perpaduan yang utuh,” katanya.
 
-“Keutamaan turut diberikan kepada aspek kesihatan ternakan, kawalan penyakit serta penyediaan rumput dan bekalan makanan yang mencukupi bagi memastikan kebajikan dan produktiviti ternakan sentiasa terpelihara,” katanya ketika mengadakan lawatan ke stesen berkenaan.
+Beliau berkata demikian menerusi perutusan sempena sambutan Countdown Tahun Baharu 2027 di sini, malam ini.
 
-Menurutnya, keperluan infrastruktur dan kewangan, pengoptimuman penggunaan kawasan ladang serta strategi meningkatkan pengeluaran dan memperluas pasaran hasil ternakan turut menjadi antara perkara yang diberi perhatian.
+Menurutnya, Sarawak mencatat pelbagai kemajuan sepanjang 2026 meliputi pembangunan ekonomi, sosial, infrastruktur serta transformasi digital.
 
-Katanya, bagi memperkukuh keupayaan operasi stesen berkenaan, proses pengambilan pekerja baharu dirancang dilaksanakan pada awal tahun depan, sebelum mereka memulakan tugas pada Februari 2027.
+Katanya, segala kejayaan dan pencapaian itu merupakan hasil muafakat, dedikasi serta kerjasama erat seluruh rakyat tanpa mengira kaum, agama dan latar belakang.
 
-“Selain aspek operasi, disiplin, integriti dan sikap bertanggungjawab turut ditekankan sebagai elemen penting bagi memastikan pengurusan ladang dilaksanakan secara lebih teratur dan berkesan,” ujarnya.
+“Saya ingin merakamkan setinggi-tinggi penghargaan kepada semua pihak yang telah memberikan sumbangan, sama ada secara langsung mahupun tidak langsung, dalam membangunkan Sarawak serta memelihara keamanan, kestabilan dan kesejahteraan rakyatnya,” ujarnya.
 
-Usaha penambahbaikan itu diharap dapat meningkatkan kecekapan pengurusan Stesen Penternakan Kerbau Maragang sekali gus memperkukuh produktiviti dan potensi industri penternakan di Lawas.-TVS
+Dalam pada itu, pelaksanaan pelbagai inisiatif strategik dalam bidang tenaga boleh diperbaharui, ekonomi hijau, inovasi dan pendigitalan turut memperkukuh asas pertumbuhan ekonomi negeri, selain membuka peluang baharu kepada rakyat.
+
+Bagaimanapun, beliau mengingatkan agar manfaat pembangunan dapat dinikmati secara adil dan saksama oleh seluruh lapisan masyarakat, termasuk penduduk di kawasan bandar dan luar bandar.
+
+“Kita harus sentiasa ingat bahawa kemajuan sesebuah wilayah bukan sahaja diukur berdasarkan pencapaian ekonomi dan pembangunan fizikal, tetapi juga melalui keupayaannya membina sebuah masyarakat yang bersatu padu, berilmu, berintegriti, saling menghormati dan prihatin terhadap kesejahteraan sesama insan,” jelasnya.
+
+Sehubungan itu, Tun Wan Junaidi menyeru seluruh rakyat Sarawak agar terus memperkukuh semangat perpaduan dan muafakat serta bersama-sama memelihara keamanan dan kestabilan negeri.
+
+Beliau berharap semangat kebersamaan itu akan terus menjadi asas dalam membina masa depan Sarawak yang lebih maju, makmur dan sejahtera demi kepentingan generasi hari ini dan akan datang.-TVS
 
 
 ---
@@ -427,6 +435,30 @@ Usaha penambahbaikan itu diharap dapat meningkatkan kecekapan pengurusan Stesen 
 其中，838万名每月SARA受惠者共使用78亿2000万令吉，另有2147万名国人通过全民SARA计划使用20亿8000万令吉。
 
 两项计划的受惠者使用率分别达98%及96%。
+
+
+---
+### Pengurusan ternakan kerbau Maragang diperkemas, tingkat produktiviti
+
+*2026-12-31 11:49｜Tran Huy Dang*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/FB_IMG_1798716352418.jpg.jpeg?w=1200&ssl=1&quality=75"></div>
+
+LAWAS, 31 Dis: Operasi Stesen Penternakan Kerbau Maragang di Lawas terus diperkemas menerusi penambahbaikan pengurusan ladang, penjagaan kesihatan ternakan dan usaha meningkatkan pengeluaran hasil ternakan.
+
+Pengerusi Lembaga Pengarah Maragang GreenValley Dairy Sdn. Bhd. (MGVDSB), Datuk Dr Abdul Rahman Ismail berkata, beberapa aspek penting berkaitan operasi ladang dibincangkan dalam Mesyuarat Bersama Pasukan Pengurusan Ternakan Kerbau yang dipengerusikannya di stesen berkenaan, hari ini.
+
+Beliau yang juga Timbalan Menteri Kesihatan Awam dan Kerajaan Tempatan Sarawak (Kerajaan Tempatan) menjelaskan, mesyuarat itu memberi tumpuan kepada pembahagian tugas yang lebih jelas bagi memastikan pengurusan ladang berjalan lancar dan setiap kakitangan dapat melaksanakan tanggungjawab masing-masing dengan lebih berkesan.
+
+“Keutamaan turut diberikan kepada aspek kesihatan ternakan, kawalan penyakit serta penyediaan rumput dan bekalan makanan yang mencukupi bagi memastikan kebajikan dan produktiviti ternakan sentiasa terpelihara,” katanya ketika mengadakan lawatan ke stesen berkenaan.
+
+Menurutnya, keperluan infrastruktur dan kewangan, pengoptimuman penggunaan kawasan ladang serta strategi meningkatkan pengeluaran dan memperluas pasaran hasil ternakan turut menjadi antara perkara yang diberi perhatian.
+
+Katanya, bagi memperkukuh keupayaan operasi stesen berkenaan, proses pengambilan pekerja baharu dirancang dilaksanakan pada awal tahun depan, sebelum mereka memulakan tugas pada Februari 2027.
+
+“Selain aspek operasi, disiplin, integriti dan sikap bertanggungjawab turut ditekankan sebagai elemen penting bagi memastikan pengurusan ladang dilaksanakan secara lebih teratur dan berkesan,” ujarnya.
+
+Usaha penambahbaikan itu diharap dapat meningkatkan kecekapan pengurusan Stesen Penternakan Kerbau Maragang sekali gus memperkukuh produktiviti dan potensi industri penternakan di Lawas.-TVS
 
 
 ---

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2027-01-01T11:11:00+00:00</updated>
+  <updated>2027-01-01T12:00:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/can-japan-break-china-s-grip-on-rare-earths/a-80330758?maca=en-rss-en-all-1573-rdf</id>
+    <title>Can Japan break China's grip on rare earths?</title>
+    <updated>2027-01-01T12:00:00+00:00</updated>
+    <content type="html"><![CDATA[<p>With Beijing taking a hard line on Tokyo over territorial and security issues, Japan is taking steps to develop its own rare earths supply chain for domestic industry.
+</p>]]></content>
+    <link href="https://www.dw.com/en/can-japan-break-china-s-grip-on-rare-earths/a-80330758?maca=en-rss-en-all-1573-rdf"/>
+    <summary>With Beijing taking a hard line on Tokyo over territorial and security issues, Japan is taking steps to develop its own rare earths supply chain for domestic industry.</summary>
+    <category term="World"/>
+    <published>2027-01-01T12:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/new-year-s-eve-how-the-world-ushered-in-2027/live-80324032?maca=en-rss-en-all-1573-rdf</id>
+    <title>New Year's Eve: How the world ushered in 2027</title>
+    <updated>2027-01-01T11:43:00+00:00</updated>
+    <content type="html"><![CDATA[<p>From the Pacific islands to New York's Times Square, people around the world bid farewell to 2026 and welcomed 2027. Look back at the celebrations as they unfolded with DW's coverage from around the globe.
+</p>]]></content>
+    <link href="https://www.dw.com/en/new-year-s-eve-how-the-world-ushered-in-2027/live-80324032?maca=en-rss-en-all-1573-rdf"/>
+    <summary>From the Pacific islands to New York's Times Square, people around the world bid farewell to 2026 and welcomed 2027. Look back at the celebrations as they unfolded with DW's coverage from around the globe.</summary>
+    <category term="News"/>
+    <published>2027-01-01T11:43:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/switzerland-remembers-crans-montana-bar-fire-victims-1-year-on/a-80330454?maca=en-rss-en-all-1573-rdf</id>
     <title>Switzerland remembers Crans-Montana bar fire victims 1 year on</title>
@@ -207,28 +229,6 @@
     <summary>Drinking alcohol is part of everyday life in the Czech Republic. But given the thousands of annual alcohol-related deaths, the government wants to restrict nighttime alcohol sales. Not everyone in government agrees.</summary>
     <category term="World"/>
     <published>2026-12-31T09:48:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/india-news-dozens-dead-after-avalanche-buries-kashmir-village/live-80323748?maca=en-rss-en-all-1573-rdf</id>
-    <title>India news: Dozens dead after avalanche buries Kashmir village</title>
-    <updated>2026-12-31T09:38:00+00:00</updated>
-    <content type="html"><![CDATA[<p>More than 60 people have died after an avalanche buried a village in Kashmir's Gurez Valley, a government minister said. Heavy snowfall has disrupted rescue operations and stranded people across the Himalayan region.
-</p>]]></content>
-    <link href="https://www.dw.com/en/india-news-dozens-dead-after-avalanche-buries-kashmir-village/live-80323748?maca=en-rss-en-all-1573-rdf"/>
-    <summary>More than 60 people have died after an avalanche buried a village in Kashmir's Gurez Valley, a government minister said. Heavy snowfall has disrupted rescue operations and stranded people across the Himalayan region.</summary>
-    <category term="News"/>
-    <published>2026-12-31T09:38:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/turkey-bus-crash-kills-more-than-20-on-new-year-s-tour-to-georgia/a-80324203?maca=en-rss-en-all-1573-rdf</id>
-    <title>Turkey bus crash kills more than 20 on New Year's tour to Georgia</title>
-    <updated>2026-12-31T08:31:00+00:00</updated>
-    <content type="html"><![CDATA[<p>A tour bus plunged some 50 meters into a ravine on the Erzurum-Tortum highway in northeastern Turkey.
-</p>]]></content>
-    <link href="https://www.dw.com/en/turkey-bus-crash-kills-more-than-20-on-new-year-s-tour-to-georgia/a-80324203?maca=en-rss-en-all-1573-rdf"/>
-    <summary>A tour bus plunged some 50 meters into a ravine on the Erzurum-Tortum highway in northeastern Turkey.</summary>
-    <category term="News"/>
-    <published>2026-12-31T08:31:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/less-sugar-at-an-early-age-reduces-risk-of-cancer/a-80263498?maca=en-rss-en-all-1573-rdf</id>

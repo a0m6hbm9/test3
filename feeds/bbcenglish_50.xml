@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2027-01-01T11:19:42+00:00</updated>
+  <updated>2027-01-01T11:53:42+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -103,12 +103,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw0778394981o</id>
     <title>More than 40 dead and dozens missing in Kashmir avalanche that buried village</title>
-    <updated>2027-01-01T10:06:43+00:00</updated>
-    <content type="html"><![CDATA[<p>The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.
+    <updated>2027-01-01T11:53:42+00:00</updated>
+    <content type="html"><![CDATA[<p>The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cw0778394981o"/>
-    <summary>The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.</summary>
-    <published>2027-01-01T10:06:43+00:00</published>
+    <summary>The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.</summary>
+    <published>2027-01-01T11:53:42+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cxr556j571y1o</id>
@@ -191,14 +191,14 @@
     <published>2027-01-01T08:59:50+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmqll2v049xvo</id>
-    <title>The Who to return with first album in nearly eight years in 2027</title>
-    <updated>2027-01-01T09:40:46+00:00</updated>
-    <content type="html"><![CDATA[<p>Guitarist Pete Townshend said the rock band had signed a deal to release an album in the spring.
+    <id>https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo</id>
+    <title>Stop young people being 'left behind', archbishop to say in new year speech</title>
+    <updated>2027-01-01T00:23:20+00:00</updated>
+    <content type="html"><![CDATA[<p>Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmqll2v049xvo"/>
-    <summary>Guitarist Pete Townshend said the rock band had signed a deal to release an album in the spring.</summary>
-    <published>2027-01-01T09:40:46+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo"/>
+    <summary>Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.</summary>
+    <published>2027-01-01T00:23:20+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o</id>
@@ -211,14 +211,14 @@
     <published>2027-01-01T06:13:43+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo</id>
-    <title>Stop young people being 'left behind', archbishop to say in new year speech</title>
-    <updated>2027-01-01T00:23:20+00:00</updated>
-    <content type="html"><![CDATA[<p>Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.
+    <id>https://www.bbc.co.uk/news/articles/cmqll2v049xvo</id>
+    <title>The Who to return with first album in nearly eight years in 2027</title>
+    <updated>2027-01-01T09:40:46+00:00</updated>
+    <content type="html"><![CDATA[<p>Guitarist Pete Townshend said the rock band had signed a deal to release an album in the spring.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo"/>
-    <summary>Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.</summary>
-    <published>2027-01-01T00:23:20+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmqll2v049xvo"/>
+    <summary>Guitarist Pete Townshend said the rock band had signed a deal to release an album in the spring.</summary>
+    <published>2027-01-01T09:40:46+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo</id>

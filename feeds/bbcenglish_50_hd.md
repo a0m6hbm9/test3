@@ -72,9 +72,9 @@ The US star has also shared the tracklists on what will be her first studio albu
 ---
 ### More than 40 dead and dozens missing in Kashmir avalanche that buried village
 
-*2027-01-01 10:06*
+*2027-01-01 11:53*
 
-The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.
+The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.
 
 
 ---
@@ -142,11 +142,11 @@ Firms must warn customers when an renewal payment is due, giving them time to de
 
 
 ---
-### The Who to return with first album in nearly eight years in 2027
+### Stop young people being 'left behind', archbishop to say in new year speech
 
-*2027-01-01 09:40*
+*2027-01-01 00:23*
 
-Guitarist Pete Townshend said the rock band had signed a deal to release an album in the spring.
+Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.
 
 
 ---
@@ -158,11 +158,11 @@ President Trump accuses Iran of "misbehaving" after Tehran said it was "locked a
 
 
 ---
-### Stop young people being 'left behind', archbishop to say in new year speech
+### The Who to return with first album in nearly eight years in 2027
 
-*2027-01-01 00:23*
+*2027-01-01 09:40*
 
-Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.
+Guitarist Pete Townshend said the rock band had signed a deal to release an album in the spring.
 
 
 ---

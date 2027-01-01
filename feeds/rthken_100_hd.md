@@ -1,3 +1,15 @@
+### Chinese astronauts send New Year greetings from space
+
+*2027-01-01 19:44｜Azam Khan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883706_1_20270101194424.jpg&q=75"></div>
+
+Tang Hongbo, Wu Yi and Zhu Yangzhu shared their wishes for the new year from Tianggong space station. Photo: Screengrab from CCTV
+
+The three astronauts aboard the orbiting Tiangong space station -- Tang Hongbo, Wu Yi and Zhu Yangzhu -- released a New Year greeting video on Friday, sending their wishes to people across the country. "Here aboard the space station, we are nearly 400 kilometers from the motherland, yet our hearts are just a stone's throw away," said Tang, who is celebrating the New Year in space for the second time. Wu, a spaceflight engineer on his first mission, said spending the New Year aboard Tiangong is a precious memory. "We have carefully inspected the platform equipment and steadily carried out in-orbit experiments." Zhu, who recently set a new record for the longest continuous stay in orbit by a Chinese astronaut, said, "Now we are sending our best wishes from space back to the motherland and to people across the country." As the new year begins, the three astronauts will continue with the routine operations of the space station, scientific experiments and technical tests. Last November, Chinese astronauts Tang Hongbo and Wu Yi and Pakistani astronaut Muhammad Zeeshan Ali were launched aboard the Shenzhou-24 manned spacecraft and entered the space station. After completing a short-term joint flight, Ali returned to Earth aboard the Shenzhou-23 spacecraft alongside two Shenzhou-23 crew members. Zhu, commander of the Shenzhou-23 mission, continued to stay in orbit to carry out China's first year-long space residency experiment. (Xinhua)
+
+
+---
 ### South Korean exports boom on tech powerhouses
 
 *2027-01-01 18:40*
@@ -632,7 +644,7 @@ Gadi Eisenkot may have ousted Benjamin Netanyahu from office, but he has yet to 
 
 *2026-12-31 07:10*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883450_1_20261231012250.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883450_1_20261231012250.jpg?w=1200&ssl=1&quality=75"></div>
 
 The four-storey building collapsed in Leverkusen, north of Cologne, after a pre-dawn explosion on Monday. Photo: Reuters
 
@@ -682,7 +694,7 @@ A New Year ceasefire between Russia and Ukraine due to last till the night of Ja
 
 *2026-12-31 06:49*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883465_1_20261231064912.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883465_1_20261231064912.jpg?w=1200&ssl=1&quality=75"></div>
 
 Cuban President Miguel Diaz-Canel said it was "ridiculous" to claim that Cuba's drones posed a threat to the United States. File photo: Reuters
 
@@ -696,7 +708,7 @@ A defiant Cuban President Miguel Diaz-Canel vowed on Wednesday that his country 
 
 *2026-12-31 06:35*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883464_1_20261231063538.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883464_1_20261231063538.jpg?w=1200&ssl=1&quality=75"></div>
 
 Minutes from the US Federal Reserve's December meeting showed policymakers were concerned about broader based inflation. File photo: Reuters
 
@@ -720,7 +732,7 @@ US stocks tumbled on Wednesday, as uncertainty surrounding the durability of the
 
 *2026-12-30 22:44*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883439_1_20261230224401.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883439_1_20261230224401.jpg?w=1200&ssl=1&quality=75"></div>
 
 The prisoners of war being released by Russia were seen on a bus in Belarus. Photo courtesy of Russian Defence Ministry
 
@@ -732,7 +744,7 @@ Russia and Ukraine on Wednesday swapped 350 prisoners of war each, Moscow and Ky
 
 *2026-12-30 21:26*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883434_1_20261230212626.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883434_1_20261230212626.jpg?w=1200&ssl=1&quality=75"></div>
 
 Kering CEO Luca de Meo says customers "must have some kind of illness" to spend so much every year. File photo: AFP
 
@@ -754,7 +766,7 @@ Shares in the struggling French luxury conglomerate Kering tumbled on Wednesday 
 
 *2026-12-30 18:44*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883420_1_20261231112838.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883420_1_20261231112838.jpg?w=1200&ssl=1&quality=75"></div>
 
 Taxi fleet Amigo says it has cut ties with the driver and will never hire him again. File photo: RTHK
 
@@ -766,7 +778,7 @@ A taxi fleet operator has severed ties with a driver after an online video purpo
 
 *2026-12-30 17:32*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883417_1_20261230173249.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883417_1_20261230173249.jpg?w=1200&ssl=1&quality=75"></div>
 
 Under the working holiday arrangement, Hong Kong people aged 18 to 30 can stay in Italy for up to 12 months. File photo: AFP
 
@@ -778,7 +790,7 @@ Hong Kong residents can soon stay in Italy for up to 12 months as part of the la
 
 *2026-12-30 17:30*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883414_1_20261230172012.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883414_1_20261230172012.jpg?w=1200&ssl=1&quality=75"></div>
 
 The MTR temporarily closed exits A1, A2 and E, which reopened shortly after 1pm. Photo: RTHK
 
@@ -790,7 +802,7 @@ Police have arrested a 28-year-old Japanese student after suspicious luggage fou
 
 *2026-12-30 16:59*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883402_1_20261230162935.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883402_1_20261230162935.jpg?w=1200&ssl=1&quality=75"></div>
 
 Chief Executive John Lee and Myanmar President Min Aung Hlaing at Government House. Photo courtesy of Information Services Department
 
@@ -814,7 +826,7 @@ The government will roll out a new visa category, allowing non-locals to come he
 
 *2026-12-30 16:34*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883405_1_20261230163450.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883405_1_20261230163450.jpg?w=1200&ssl=1&quality=75"></div>
 
 The Hang Seng Index gained one percent with trading volume down due to the holiday period and investor caution over the AI trade and rate hikes. File photo: RTHK
 
@@ -826,7 +838,7 @@ Asian markets mostly rose on Wednesday as 2026 comes to an end, with technology 
 
 *2026-12-30 15:53*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883393_1_20261230155322.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883393_1_20261230155322.jpg?w=1200&ssl=1&quality=75"></div>
 
 Police say the syndicate stole expensive alcoholic beverages worth around HK$40,000. Photo: RTHK
 
@@ -846,7 +858,7 @@ The government has granted Hong Kong Cruise Terminal Management Company Limited 
 
 *2026-12-30 12:37*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883378_2_20261230123704.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883378_2_20261230123704.jpg?w=1200&ssl=1&quality=75"></div>
 
 The MTR said entrances A1, A2 and E were temporarily closed as bomb disposal teams dealt with the situation. Photo: RTHK
 
@@ -858,7 +870,7 @@ Police were called to Kowloon Tong MTR Station on Wednesday morning after a susp
 
 *2026-12-30 11:58*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883370_1_20261230113435.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883370_1_20261230113435.jpg?w=1200&ssl=1&quality=75"></div>
 
 Cristina Bucsa is currently ranked 11th in the world in women’s doubles and 47th in women’s singles. File photo: AFP
 
@@ -870,7 +882,7 @@ Tennis player Cristina Bucsa has become the latest athlete to settle in Hong Kon
 
 *2026-12-30 11:50*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883367_1_20261230112123.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883367_1_20261230112123.jpg?w=1200&ssl=1&quality=75"></div>
 
 Chief Secretary Eric Chan at the first Myanmar-Hong Kong Special Administrative Region Business Dialogue. Photo courtesy of Information Services Department
 
@@ -882,7 +894,7 @@ Chief Secretary Eric Chan on Wednesday said Hong Kong and Myanmar had strong eco
 
 *2026-12-30 11:29*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883361_1_20261230102353.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883361_1_20261230102353.jpg?w=1200&ssl=1&quality=75"></div>
 
 A 50-year-old suspected illegal worker died after mud and rocks collapsed on him at a works site on a slope at Fu Yung Pei village on Fei Ngo Shan Road. Photo: RTHK
 
@@ -894,7 +906,7 @@ The Hong Kong Construction Industry General Union has condemned the use of illeg
 
 *2026-12-30 11:25*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883368_1_20261230112529.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883368_1_20261230112529.jpg?w=1200&ssl=1&quality=75"></div>
 
 Donald Trump and Marco Rubio attend the Shield of the Americas Leaders’ Dinner at Mar-a-Lago in Florida. Photo: Reuters
 
@@ -906,7 +918,7 @@ US President Donald Trump on Tuesday hailed "extremely good talks" with Cuba fol
 
 *2026-12-30 11:12*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883365_1_20261230111246.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883365_1_20261230111246.jpg?w=1200&ssl=1&quality=75"></div>
 
 Local stocks started the day lower with activity in the market subdued going into the New Year holidays. File photo: Reuters
 
@@ -918,7 +930,7 @@ Asian markets diverged on Wednesday as technology firms continued to fluctuate a
 
 *2026-12-30 08:17*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883343_1_20261230081730.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883343_1_20261230081730.jpg?w=1200&ssl=1&quality=75"></div>
 
 Google did not detail the scope of the theft, fuelling concerns that model weights – the prized end product of expensive training to build the AI models – may have been compromised. Image: Reuters
 
@@ -932,7 +944,7 @@ An unidentified hacker accessed and copied the code from two of Google's AI mode
 
 England's batsmen were blown away as South Africa levelled the series with a 191-run win on the fourth day of the s...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883308_1_20261230003427.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883308_1_20261230003427.jpg?w=1200&ssl=1&quality=75"></div>
 
 Handshakes all round after the South Africans levelled the Test series at one apiece. Photo: Reuters
 
@@ -944,7 +956,7 @@ England's batsmen were blown away as South Africa levelled the series with a 191
 
 *2026-12-30 07:52*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883332_1_20261230075201.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883332_1_20261230075201.jpg?w=1200&ssl=1&quality=75"></div>
 
 Davis was first acquired by Washington from the Dallas Mavericks in February. File photo: Reuters
 
@@ -956,11 +968,11 @@ Washington Wizards star Anthony Davis is heading to the Golden State Warriors in
 
 *2026-12-30 07:44*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883331_1_20261230070916.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883331_1_20261230070916.jpg?w=1200&ssl=1&quality=75"></div>
 
 Manchester City squandered the chance to close to within one point of Premier League leaders Arsenal in their 0-0 draw against Everton. Photo: Reuters
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883331_2_20261230070916.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883331_2_20261230070916.jpg?w=1200&ssl=1&quality=75"></div>
 
 Brighton remain third on 34 points after drawing 1-1 at Tottenham Hotspur. Photo: Reuters
 
@@ -974,7 +986,7 @@ Manchester City blew the chance to apply pressure to Arsenal in the Premier Leag
 
 Spain's King Felipe VI on Tuesday asked the leader of the mainstream conservative Popular Party (PP), Alberto Nunez...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883310_1_20261230004350.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883310_1_20261230004350.jpg?w=1200&ssl=1&quality=75"></div>
 
 Spain's King Felipe receives the leader of the Spanish People's Party (PP) Alberto Núñez Feijóo. Photo: Reuters
 
@@ -986,7 +998,7 @@ Spain's King Felipe VI on Tuesday asked the leader of the mainstream conservativ
 
 *2026-12-30 07:35*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883314_1_20261230014504.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883314_1_20261230014504.jpg?w=1200&ssl=1&quality=75"></div>
 
 Rescuers are continuing their search for six missing people, after two others were confirmed dead. Photo: Reuters
 
@@ -998,7 +1010,7 @@ German police suspect that a resident may have triggered a deadly explosion and 
 
 *2026-12-30 07:33*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883316_1_20261230022932.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883316_1_20261230022932.jpg?w=1200&ssl=1&quality=75"></div>
 
 It was third time lucky for Nasa's Anil Menon and Joshua Kutryk of the Canadian Space Agency on Tuesday. File photo: AFP
 
@@ -1010,7 +1022,7 @@ Two space-walking astronauts successfully completed the installation on Tuesday 
 
 *2026-12-30 07:31*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883312_1_20261230013549.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883312_1_20261230013549.jpg?w=1200&ssl=1&quality=75"></div>
 
 US Democrats are pushing to regulate artificial intelligence amid growing alarm about the risks posed by AI. File photo: Reuters
 
@@ -1024,7 +1036,7 @@ Elon Musk, Sam Altman and Dario Amodei are among the CEOs of leading US AI compa
 
 *2026-12-30 07:22*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883334_1_20261230072208.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883334_1_20261230072208.jpg?w=1200&ssl=1&quality=75"></div>
 
 A US judge said Truth API fees of up to US$100,000 a month likely violate plaintiffs' equal-access rights. File photo: Reuters
 
@@ -1038,7 +1050,7 @@ A US judge ruled against US President Donald Trump on Tuesday, finding that paid
 
 Democratic People's Republic of Korea (DPRK) leader Kim Jong Un said in his speech at the Supreme People's Ass...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883333_1_20261230071325.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883333_1_20261230071325.jpg?w=1200&ssl=1&quality=75"></div>
 
 DPRK leader Kim Jong Un also condemned the US attack on Cuba, calling it the most severe violation of its sovereignty. Photo: KCNA via Reuters
 
@@ -1050,7 +1062,7 @@ Democratic People's Republic of Korea (DPRK) leader Kim Jong Un said in his spee
 
 *2026-12-30 07:04*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883324_1_20261230055341.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883324_1_20261230055341.jpg?w=1200&ssl=1&quality=75"></div>
 
 Investors are questioning whether or not they will ever see a return on the massive amounts of money pumped into the AI trade. File photo: Reuters
 
@@ -1062,7 +1074,7 @@ US stocks closed lower on Tuesday, as worries over the AI trade weighed on tech 
 
 *2026-12-30 06:57*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883330_1_20261230065723.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883330_1_20261230065723.jpg?w=1200&ssl=1&quality=75"></div>
 
 The US Federal Aviation Administration had earlier banned American commercial flights over most of Cuba, but is now scaling back the airspace restrictions. Photo: Reuters
 
@@ -1074,11 +1086,11 @@ The US Federal Aviation Administration scaled back its ban on US airlines flying
 
 *2026-12-30 06:44*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883326_1_20261230064454.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883326_1_20261230064454.jpg?w=1200&ssl=1&quality=75"></div>
 
 China and Russia condemned the US attacks while the UK and France both broke with Washington over its Cuba strikes. Photo: Reuters
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883326_2_20261230064454.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883326_2_20261230064454.jpg?w=1200&ssl=1&quality=75"></div>
 
 China's UN representative Fu Cong said Washington's claim that Cuba was hosting major military and intelligence sites from China and Russia were "utterly groundless". Photo: Reuters
 
@@ -1092,7 +1104,7 @@ The United States faced broad criticism on Tuesday at an emergency UN Security C
 
 Britain cannot support the United States' strike on Cuba because it has not seen any evidence that would have justi...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883301_1_20261229221240.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883301_1_20261229221240.jpg?w=1200&ssl=1&quality=75"></div>
 
 Andy Burnham says the focus is on "de-escalation and diplomacy" after the strike on Cuba. File photo: Reuters
 
@@ -1104,7 +1116,7 @@ Britain cannot support the United States' strike on Cuba because it has not seen
 
 *2026-12-29 21:40*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883298_1_20261229211705.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883298_1_20261229211705.jpg?w=1200&ssl=1&quality=75"></div>
 
 Personal data on the hospital's website was accessed without authorisation on Sunday. Photo courtesy of Matilda International Hospital's website
 
@@ -1124,7 +1136,7 @@ The Department of Health on Tuesday said Matilda International Hospital has repo
 
 *2026-12-29 19:49*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883284_1_20261229191126.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883284_1_20261229191126.jpg?w=1200&ssl=1&quality=75"></div>
 
 Police said the employer allegedly failed to take any safety measures at the site. Photo: RTHK
 
@@ -1136,7 +1148,7 @@ Police on Tuesday said 17 people were arrested following a fatal industrial acci
 
 *2026-12-29 18:37｜Robert Yeap*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883278_1_20261229181626.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883278_1_20261229181626.jpg?w=1200&ssl=1&quality=75"></div>
 
 The Ministry of Public Security says criminals often strike during weekends, holidays or at night. Image: Reuters
 
@@ -1148,7 +1160,7 @@ China urged companies on Tuesday to step up cybersecurity measures, following a 
 
 *2026-12-29 18:09｜Robert Yeap*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883276_1_20261229175521.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883276_1_20261229175521.jpg?w=1200&ssl=1&quality=75"></div>
 
 Hong Kong is set to see an influx of tourists from the mainland for a number of events during the New Year break. File photo: RTHK
 
@@ -1160,7 +1172,7 @@ China is expected to see an average of 2.36 million cross-border passenger trips
 
 *2026-12-29 17:26*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883269_1_20261229172646.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883269_1_20261229172646.jpg?w=1200&ssl=1&quality=75"></div>
 
 The helipad will, upon entering service, bring speedy treatment for patients on remote islands. Photo: RTHK
 
@@ -1174,7 +1186,7 @@ A rooftop helipad, dedicated cardiology and neurology floors and expanded emerge
 
 *2026-12-29 17:19*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883270_1_20261229171154.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883270_1_20261229171154.jpg?w=1200&ssl=1&quality=75"></div>
 
 The hospital says it would introduce different lift control and diversion measures to ensure patient services are not affected. Photo: RTHK
 
@@ -1186,7 +1198,7 @@ Queen Mary Hospital on Tuesday said all lifts in its new clinical building have 
 
 *2026-12-29 16:55*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883267_1_20261229164040.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883267_1_20261229164040.jpg?w=1200&ssl=1&quality=75"></div>
 
 The Hang Seng Index ended trading for the day up 112 points, or 0.5 percent, at 22,496 in Hong Kong on Tuesday. File photo: RTHK
 
@@ -1198,7 +1210,7 @@ Mainland and Hong Kong stocks closed up on Tuesday as technology shares rebounde
 
 *2026-12-29 16:32*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883250_2_20261229163238.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883250_2_20261229163238.jpg?w=1200&ssl=1&quality=75"></div>
 
 Liu Ai-Qun, with his research team, shows the housing for one of the quantum communication chips. Photo: RTHK.
 
@@ -1210,20 +1222,8 @@ Hong Kong Polytechnic University announced on Tuesday it has set up a 150-kilome
 
 *2026-12-29 16:27*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883252_1_20261229152001.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883252_1_20261229152001.jpg?w=1200&ssl=1&quality=75"></div>
 
 Chief Secretary Eric Chan will chair the newly established committee on university town development. File photo: RTHK
 
 The government on Tuesday announced the establishment of a committee on the development of the university town in the Northern Metropolis. The Committee on Construction and Development of the University Town, chaired by Chief Secretary Eric Chan, was upgraded from a working group. In a statement, the government said the committee comprises officials from relevant bureaus and departments, as well as ex-officio members representing the Hong Kong-Shenzhen Innovation and Technology Park Limited, the Hung Shui Kiu Industry Park Company Limited and the San Tin Technopole Company Limited – the three organisations related to the Northern Metropolis development. The government said the inclusion of members from the three organisations would further enhance the coordinated development of the university town and surrounding technology and industry projects. This would also promote the integration of education, research and industry, while ensuring that the development strategy of the university town closely aligns with the industrial layout and innovation and technology ecosystem of the Northern Metropolis, it added. The government went on to say that an expert group would be set up under the committee, with participants including academics, representatives of the University Grants Committee-funded universities, as well as industry leaders and experts from the legal, financial, engineering and innovation and technology sectors. "With members from diverse backgrounds, the expert group will provide independent, professional and forward-looking advice from multiple perspectives on key issues such as the long-term positioning, development strategy, land use layout, attraction of institutions and research organisations, deep industry-academia-research integration, and sustainable operating models of the [university town]," it said. Chan said the establishment of the committee marks a new milestone for the university town in the Northern Metropolis, as the work has advanced from planning to construction and development. He said the committee would coordinate resources from all parties and accelerate the implementation of key projects. The government said the committee would hold meetings, and continue to report work progress to a committee on Northern Metropolis development led by the chief executive.
-
-
----
-### StanChart restores online services after latest outage
-
-*2026-12-29 13:20*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883239_1_20261229125931.jpg&q=75"></div>
-
-Standard Chartered says investigations so far have found the outage is not cybersecurity-related. File photo: Reuters
-
-Standard Chartered said on Tuesday it had restored online and mobile banking services across impacted markets on Monday night after technical difficulties disrupted access to its digital services in Hong Kong, other parts of Asia as well as Africa. The London-based lender said its investigations so far had found the issue was not cybersecurity-related. "Protecting our clients and maintaining the resilience of our banking services remain our priorities," the bank said in an emailed statement, adding that it apologised for the inconvenience caused and thanked clients for their patience. The outage was the lender's second disruption to online and mobile banking services this month. Cyber incidents and precautionary service curbs have disrupted parts of Asia's financial sector during the year-end holiday period, raising concerns over digital banking resilience and fraud. On Monday, Standard Chartered had said on its Malaysia Facebook page that it was experiencing service disruptions, with online and mobile banking unavailable. In Hong Kong, the bank said several affected banking services had been restored after technical issues disrupted access to some online and mobile banking services earlier in the day. The lender also said on its Singapore Facebook page that digital banking services had been restored across all channels in the Southeast Asian market, while confirming on X that online and mobile banking services had also resumed in Kenya. Singapore's central bank, the Monetary Authority of Singapore (MAS), said Standard Chartered Bank (Singapore) Ltd, or SCBSL, informed it on the afternoon of Monday of a disruption to its digital banking services. The authority noted that the bank had said the disruption was not cybersecurity-related and was unrelated to incidents the lender experienced in early December. The affected services have been restored, it added. "MAS is engaging SCBSL closely to establish the root causes and facts surrounding the service disruptions and the actions taken by the bank," an MAS spokesperson said. The bank temporarily suspended online and mobile banking services across several markets in Asia and Africa this month as a precaution while introducing additional security measures. (Reuters)

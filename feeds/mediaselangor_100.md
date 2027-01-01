@@ -1,3 +1,63 @@
+### 雨季未影响雪州住宿需求 度假村民宿预订持续畅旺
+
+*2027-01-01 12:00｜Suhaila Shahrul Annuar*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/90c9cfcffe9f8207a45d77945a54c4f6.webp?w=800&ssl=1&quality=60"></div>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/c1e0c0b4d8c9b841cf6b5090e3622787.jpg?w=800&ssl=1&quality=75"></div>
+
+（莎阿南28日讯）尽管季候风期间天气不稳定，降雨及水灾风险增加，雪州多家旅游住宿业者表示，相关因素目前未对住宿需求造成明显影响，预订情况依然理想，部分住宿单位的订单更已排至明年初。
+
+包括度假木屋、度假村及民宿在内的各类住宿设施，尤其在周末、公共假期及学校假期期间，持续获得游客青睐。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0590c31190d67d9838af34157548967f.webp?w=800&ssl=1&quality=55"></div>
+
+位于龙邦的The Nahara度假屋助理经理艾娜艾兹丽娜指出，迄今为止，天气因素并未对度假村的住宿需求造成显著影响。
+
+她说，度假村已制定标准作业程序（SOP），并设有警报系统，以应对突发水灾风险。一旦下雨或水位上升，工作人员便会指示游客离开河流区域。
+
+她指出，度假村提供的凉亭日租设施及度假木屋住宿都非常受欢迎，顾客甚至需要提前两个月预订。
+
+“至于按日出租的凉亭，我们建议顾客提前两个月预订，因为这些设施很快就会订满。
+
+“1月份的周末度假木屋已经全部订满，2月份的预订也接近爆满。”
+
+她接受《雪兰莪媒体》访问时说，该度假村共有10间度假木屋，每晚租金介于150至300令吉，另外也提供豪华露营（Glamping）、宿舍及别墅住宿选择。
+
+谈及州政府今年初开始落实的 住宿永续费 ，艾娜艾兹丽娜认为，这项措施通过相关机构官方网站宣传住宿设施，为业者带来一定帮助。
+
+她说，每间住宿单位每晚征收5令吉的永续费，也会在顾客预订时事先告知，目前游客普遍能够接受。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a814eb9af40cd867493d907125f689e0.webp?w=800&ssl=1&quality=75"></div>
+
+另一方面，位于沙白安南的Laman Bendang民宿业主莫哈末舒益指出，尽管天气变化不定，民宿周末预订依然畅旺，顾客通常会提前5至6个月预订。
+
+他说，该民宿共有4间住宿单位，整间民宿最多可容纳35人，也提供婚礼及团体活动场地。
+
+民宿收费为每晚2500令吉，入住两晚则为3500令吉；婚礼配套收费介于1万至1万3000令吉，包括三天两夜住宿及相关婚礼设施。
+
+“除了普通游客，我们也接获政府机构及希望体验乡村生活的顾客预订，其中一些人还会带海外宾客前来。”
+
+莫哈末舒益也建议，政府在落实民宿执照及永续费征收措施时，应根据住宿单位数量及经营规模作出分类。
+
+他说，只有一至两间住宿单位的小型民宿业者，在财务能力及收入方面与大型度假村或拥有更多住宿单位的经营者存在差异，不应一律采用相同收费标准。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/011b5fc38285f5a4327dac654c669406.jpg?w=800&ssl=1&quality=75"></div>
+
+此外，位于丹绒士拔甘榜拉当峇都（Kampung Ladang Batu）的Tapakku民宿经理诺丽莎指出，该民宿截至今年12月31日的住宿单位已经全部订满，主要受惠于年终、学校假期及公共假期带动的需求。
+
+她说，大部分顾客选择在周末入住，但学校假期接近尾声时，平日预订也相当理想。
+
+她指出，Tapakku 民宿提供两间住宿单位，分别为Rumah Bapak及Rumah Mak，各设有3间卧室及独立设施。
+
+两间住宿单位的平日租金均为每晚350令吉，周末及公共假期则为每晚380令吉。
+
+她说：“尽管我的民宿距离海边只有约7分钟车程，但目前天气不稳定的情况，尚未影响住宿预订。”
+
+標籤：旅游、民宿、季候风、雨季
+
+
+---
 ### 新年酒驾取缔行动 巴生4男女落网
 
 *2027-01-01 11:47｜雪兰莪媒体团队*
@@ -1714,42 +1774,6 @@ NINE应用程式可通过谷歌Play Store、华为AppGallery及Apple App Store�
 
 
 ---
-### 雪州治水4年见成效 水灾黑区减少40.5%
-
-*2026-12-31 02:48｜雪兰莪媒体团队*
-
-雪州自2022年起减少158个水灾风险区，降幅约40.5%；州政府锁定65个高风险地点，应对东北季候风。
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4d9dcea5c4a9d909766ed1a297623b94.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/642391f5ea9ba23f6d1a63e07e5b057c.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/bc0814592da455f1a0ffdff66f747d0e.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/9346af75ec5b505007a09d3f37543cbf.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/06/ce8dd5dd5aa6c21e0e2766c129b0bf48.jpg?w=800&ssl=1&quality=75"></div>
-
-（莎阿南31日讯）雪兰莪自2022年起落实多项缓解措施，州内水灾风险区已减少158个，从390个降至232个，降幅约40.5%。
-
-雪州政府秘书办公室今日在脸书发文告说，州内水灾风险区数量于2025年减至290个，截至今年11月则进一步下降至232个。不过，剩余地点仍有水灾反复发生的风险，因此有必要持续推行缓解措施并加强监测。
-
-文告引述：“要解决这项延续数十年的水灾问题，并非短时间内能够完成。不过，每一项取得的进展，都将成为我们继续前进的基础。”
-
-“迈入2027年，雪州政府将持续加大努力并履行承诺，处理有关问题，为所有人民建设一个更安全、更具韧性和更繁荣的州属。”
-
-与此同时，雪州政府目前正重点关注东北季候风期间的65个水灾高风险地点。有关季候风预计将持续至明年3月。
-
-这些重点地点分布在7个县，包括八打灵、巴生、雪邦、鹅唛、瓜拉冷岳、乌鲁冷岳以及瓜拉雪兰莪。
-
-文告指出，州政府将持续强化缓解措施及监测工作，以降低水灾风险并提升州属的抗灾能力。
-
-本月初，雪州政府秘书办公室管理服务组秘书莫 哈末哈尼夫 也表示，由于东北季候风期间天气变化难以预测，所有相关机构已加强戒备，以应对水灾可能反复发生的风险。
-
-標籤：水灾、治水、黑区
-
-
----
 ### 我们的雪州救护车 为B40群开出的生命之车
 
 *2025-12-04 00:30｜雪兰莪媒体团队*
@@ -2036,7 +2060,7 @@ NINE应用程式可通过谷歌Play Store、华为AppGallery及Apple App Store�
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/9a382160cf62cbf11f2309e8902b88d0.png?w=800&ssl=1&quality=65"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/c35bbff52fb50f2b0946d2b1d8dd1c16.png?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/c35bbff52fb50f2b0946d2b1d8dd1c16.png?w=800&ssl=1&quality=70"></div>
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/495738d47a71929dfe645099d24c5a84.png?w=800&ssl=1&quality=75"></div>
 
@@ -4638,7 +4662,7 @@ klang_tourism_19&20：
 
 “双溪由是我们的家乡，也是我们的根。我们希望更多年轻人回流，共同创造更多的就业机会。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/be84d6fded21547e089ca09224e4fd69.jpg?w=800&ssl=1&quality=60"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/be84d6fded21547e089ca09224e4fd69.jpg?w=800&ssl=1&quality=65"></div>
 
 Siham街是村里的独特风景。过去，许多村民在家门前剥蚶，蚶壳则自然堆积在家门口的空隙，长年累月下就形成了这条长长的Siham路，成为全村的集体记忆和外地游客的打卡胜地。
 

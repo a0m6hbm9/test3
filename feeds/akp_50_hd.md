@@ -288,7 +288,7 @@ Share to ៖​
 
 汪文斌大使祝贺柬埔寨排雷事业取得显著成效。他强调，排雷合作是柬中务实合作的重要优先领域。中方将继续支持柬埔寨排雷事业，助力拯救生命、改善人民生活条件。双方并计划于2026年开展联合实地考察，推进相关项目落实。
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/12/1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cloud.vdootech.com/cn/February/12/1.jpg"></div>
 
 <div align="center"><img src="https://cloud.vdootech.com/cn/February/12/2.jpg"></div>
 
@@ -338,19 +338,19 @@ Share to ៖​
 
 柬新社金边，2026年4月1日——
 
-<div align="center"><img src="https://cloud.vdootech.com/cn/2026/Aprial/1/M_21.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_21.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://cloud.vdootech.com/cn/2026/Aprial/1/M_22.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_22.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://cloud.vdootech.com/cn/2026/Aprial/1/M_23.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_23.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_24.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_24.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://cloud.vdootech.com/cn/2026/Aprial/1/M_25.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_25.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://cloud.vdootech.com/cn/2026/Aprial/1/M_26.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_26.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://cloud.vdootech.com/cn/2026/Aprial/1/M_27.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_27.jpg?w=1200&ssl=1&quality=75"></div>
 
 柬埔寨首相 洪玛奈 于年4月1日上午在和平大厦会见亚洲基础设施投资银行（AIIB）行长兼董事会主席邹加怡，双方进行了礼节性拜会并就相关工作交换意见。
 
@@ -370,23 +370,23 @@ Share to ៖​
 
 柬新社菩萨省2026年3月27日 --
 
-<div align="center"><img src="https://cloud.vdootech.com/cn/February/27/f_5_1.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/27/f_5_1.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/27/f_5_2.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/27/f_5_3.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/27/f_5_3.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://cloud.vdootech.com/cn/February/27/f_5_4.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/27/f_5_4.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/27/f_5_5.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://cloud.vdootech.com/cn/February/27/f_5_6.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/27/f_5_6.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://cloud.vdootech.com/cn/February/27/f_5_7.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/27/f_5_7.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/27/f_5_8.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://cloud.vdootech.com/cn/February/27/f_5_9.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/27/f_5_9.jpg?w=1200&ssl=1&quality=75"></div>
 
 驻柬埔寨的各国大使及多个国际组织代表于3月27日前往菩萨省威荣县特摩达乡，实地视察泰军侵犯柬埔寨主权的行为。该视察活动由柬埔寨副首相兼外交与国际合作部部长巴速坤率团出席。
 
@@ -438,13 +438,13 @@ Share to ៖​
 
 <div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_5.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://cloud.vdootech.com/cn/2026/March/2/M_6.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_6.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://cloud.vdootech.com/cn/2026/March/2/M_7.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_7.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_8.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_9.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_9.jpg?w=800&ssl=1&quality=75"></div>
 
 今日上午，柬埔寨代国家元首洪森亲王在金边团结大楼会见法语国家国际组织（OIF）秘书长路易丝·穆希基瓦博（Louise Mushikiwabo）女士，双方进行了礼节性拜会并就相关工作交换意见。
 
@@ -474,17 +474,17 @@ Share to ៖​
 
 柬新社华盛顿，2026年2月20日 --
 
-<div align="center"><img src="https://cloud.vdootech.com/cn/February/20/f_8_1.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/20/f_8_1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://cloud.vdootech.com/cn/February/20/f_8_2.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/20/f_8_2.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://cloud.vdootech.com/cn/February/20/f_8_3.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/20/f_8_3.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://cloud.vdootech.com/cn/February/20/f_8_4.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/20/f_8_4.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://cloud.vdootech.com/cn/February/20/f_8_5.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/20/f_8_5.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://cloud.vdootech.com/cn/February/20/f_8_6.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/20/f_8_6.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/20/f_8_7.jpg?w=1200&ssl=1&quality=75"></div>
 

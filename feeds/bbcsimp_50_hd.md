@@ -24,13 +24,13 @@
 
 此外，共和黨的伯尼·莫雷諾（Bernie Moreno）與民主黨的埃莉莎·斯洛特金（Elissa Slotkin）是所謂《聯網汽車安全法》（Connected Vehicle Security Act）的作者之一，他們主張需要禁令保護美國汽車產業免受中國的「生存威脅」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
-
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2f4c/live/5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/523b/live/4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8351/live/c7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5b34/live/dee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/523b/live/4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
 
 他們稱中國國家的大量補貼使其他經濟體處於風險，並指控中國汽車功能如同「輪子上的監控器」，收集美國人與敏感地點的數據。
 
@@ -134,9 +134,9 @@
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
-
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2f4c/live/5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/523b/live/4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
 
@@ -198,11 +198,11 @@
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
-
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2f4c/live/5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/523b/live/4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5b34/live/dee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
 
 美國紐約城市大學（The City University of New York）政治學教授夏明對BBC中文表示，雖然習近平提到中國各方面發展成績，但沒有回應社會正在發生的就業塌方、醫保空轉、老百姓就醫看病難等問題。
 
@@ -294,11 +294,11 @@
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
-
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2f4c/live/5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/523b/live/4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5b34/live/dee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
 
 地方當局最早於星期四接獲雪崩通報，但尚未確定雪崩發生的確切時間。雪崩亦導致通訊中斷。
 
@@ -344,11 +344,11 @@
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
-
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2f4c/live/5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/523b/live/4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5b34/live/dee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
 
 伊芙（Eve）說：「吸煙對國民保健署（NHS）造成沉重負擔，我認為阻止人們吸煙是好事。」
 
@@ -444,9 +444,9 @@
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/523b/live/4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5b34/live/dee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8351/live/c7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/523b/live/4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
 
 「我以為一切到此為止，但我獲得了第二次機會。」
 
@@ -548,11 +548,11 @@ Rockstar Games將布比·艾克描述為「罪惡都市（Vice City）的本土�
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
-
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2f4c/live/5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/523b/live/4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5b34/live/dee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
 
 他聲稱，與他本人「相對應的」身體特徵「被融入或複製到了布比·艾克這一角色及部分相關宣傳圖像中」，且旁人也曾評論過這種相似之處。
 
@@ -604,11 +604,11 @@ BBC新聞已聯繫Take-Two Interactive尋求進一步回應。
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
-
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2f4c/live/5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/523b/live/4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5b34/live/dee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
 
 危機傳訊策略顧問林楚佩（Cho Pei Lin）指出，德梅奧的言論「令人質疑」Gucci 與最忠實顧客之間的關係是否真誠。
 
@@ -714,11 +714,11 @@ BBC 已就事件聯絡 Lululemon要求置評。
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
-
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2f4c/live/5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/523b/live/4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5b34/live/dee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
 
 如果你曾懷疑「好細菌」的重要性，人類母乳含有嬰兒無法消化但可滋養某些細菌物種的物質。
 
@@ -804,11 +804,11 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
-
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2f4c/live/5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/523b/live/4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5b34/live/dee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
 
 此外，俄羅斯全面入侵烏克蘭至今已近五年，一些學者也指出，核戰爭的威脅仍然存在。今年5月，俄羅斯舉行了一系列核軍事演習，包括試射導彈。
 
@@ -994,11 +994,11 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
-
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2f4c/live/5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/523b/live/4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5b34/live/dee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/fa32/live/52017240-ff02-11f1-9fa6-cf13276c3d88.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名烏克蘭士兵在克拉馬托爾斯克的廢墟中巡邏。該市是頓涅茨克州仍由烏克蘭控制的最後兩座主要城市之一（29/11/2026）</em></p>
 
@@ -1136,11 +1136,11 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
-
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2f4c/live/5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/523b/live/4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5b34/live/dee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
 
 英國克蘭菲爾德大學（Cranfield University）國防化學教授傑姬·阿哈萬（Prof Jackie Akhavan）在BBC播客節目《Curious Cases》中表示：「當你施加某種啟動因素，例如熱、光或火花，化學反應就會開始。」
 
@@ -1288,9 +1288,9 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2f4c/live/5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/523b/live/4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5b34/live/dee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8351/live/c7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/523b/live/4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
 
 達賴喇嘛2016年訪問蒙古期間，首次認定他為第十世博格多格根活佛，但這項決定直到2023年才公開。
 
@@ -1444,11 +1444,11 @@ BBC中文訪問研究中美關係及拉丁美洲事務專家，梳理中古兩�
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
-
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2f4c/live/5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/523b/live/4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5b34/live/dee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
 
 美國華府智庫「戰略與國際研究中心」（CSIS）美洲項目研究員亨利·齊默（Henry Ziemer）則指出，中國是古巴重要的貿易夥伴及外國投資來源，尤其在港口、電訊及能源領域。
 
@@ -1554,11 +1554,11 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
-
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2f4c/live/5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/523b/live/4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5b34/live/dee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
 
 許多評論認為，特朗普選擇「不簽也不否決」，既避開與國會正面衝突，又向北京釋出「這不是我的主張」的訊號。
 
@@ -1646,11 +1646,11 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
-
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2f4c/live/5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/523b/live/4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5b34/live/dee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
 
 特朗普星期日在其「真相社交」（TRUTH Social）帖文中，形容這項法案對中國「充滿敵意和侮辱性」。
 
@@ -1714,11 +1714,11 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
-
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2f4c/live/5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/523b/live/4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5b34/live/dee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
 
 《AI監管法案》（AI Overwatch Act）旨在限制向中國等受關注國家出口先進AI晶片，包括輝達（Nvidia；英偉達）Blackwell級別的晶片，並加強國會對相關出口許可決定的監督。
 
@@ -1788,11 +1788,11 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
-
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2f4c/live/5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/523b/live/4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5b34/live/dee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
 
 不過，他認為這次會晤並未對美中關係帶來實質轉變。「兩國之間存在結構性競爭，而這種競爭在短期內不太可能得到妥善管控，也不太可能消失。」
 
@@ -1884,11 +1884,11 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
-
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2f4c/live/5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8351/live/c7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5b34/live/dee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
 
 人類像處理醫療緊急情況般對待機器的畫面，令人聯想到維多利亞時代人們對描繪「兒童照顧玩偶」的畫作深感著迷，例如威廉·鮑威爾·弗里思（William Powell Frith）於1885年創作的 《生病的玩偶》（The Sick Doll） 。
 
@@ -2068,11 +2068,11 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
-
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2f4c/live/5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/523b/live/4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5b34/live/dee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
 
 文章指稱，經常出現在電視廣告中的「鴻茅藥酒」（文中以「鴻毛」指稱），存在廣告誇大其詞等問題，稱「中國神酒，只要每天一瓶，離天堂更近一點」，並呼籲有高血壓、糖尿病的老年人注意不能飲酒。
 
@@ -2150,11 +2150,11 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
-
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2f4c/live/5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/523b/live/4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5b34/live/dee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
 
 不久後，數以千計東德居民開始湧向邊境檢查站。
 
@@ -2286,11 +2286,11 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
-
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2f4c/live/5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/523b/live/4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5b34/live/dee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
 
 特朗普過去也曾明確表示，他將拉丁美洲視為美國的勢力範圍，但美國總統在委內瑞拉取得的成果，可能難以在古巴複製。
 
@@ -2406,11 +2406,11 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
-
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2f4c/live/5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/523b/live/4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5b34/live/dee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
 
 男子在庭上承認違規並表示悔意，但強調自己只是引用歷史資料，並尊重俄羅斯法律。法院將其認錯及悔意列為從輕處罰因素。
 
@@ -2494,11 +2494,11 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
-
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2f4c/live/5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/523b/live/4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5b34/live/dee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
 
 近年隨着就業市場變化，網約車行業及司機數量持續增加，市場供需失衡的問題亦逐漸浮現。大眾交通董事長楊國平2025年提交的人大建議中提到，上海網約車車輛運輸證達8.9萬張，但每日均實際營運車輛約11.3萬輛，相差約2.4萬輛。
 
@@ -2644,11 +2644,11 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
-
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2f4c/live/5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/523b/live/4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5b34/live/dee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
 
 香港創新科技及工業局局長孫東上月在記者會上表示，「全球網絡安全形勢急劇惡化，」而香港與全球一樣，正遭受到前所未有的瘋狂網絡攻擊，並形容這波網絡攻擊「來勢洶洶」。
 
@@ -2746,11 +2746,11 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
-
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2f4c/live/5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/523b/live/4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5b34/live/dee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
 
 浙江杭州一名區級街道幹部為了摸清騎手對休息驛站的實際需求，利用業餘時間當了60天外賣騎手。
 
@@ -2838,11 +2838,11 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
-
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2f4c/live/5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/523b/live/4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5b34/live/dee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pqhx4z.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 觀看：台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？</em></p>
 
@@ -3010,11 +3010,11 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
-
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2f4c/live/5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/523b/live/4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5b34/live/dee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
 
 伊奇科維茨補充說：「對於希望與非洲建立長期關係的國家而言，能否在競爭中贏得這一代人的信任，成為他們實現抱負的地方，至關重要。」
 
@@ -3112,11 +3112,11 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
-
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2f4c/live/5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/523b/live/4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5b34/live/dee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
 
 社交生活可能透過多種方式影響健康。身邊有一群親近的人，可以為我們提供人際支援網絡，令照顧子女等日常生活中的實際挑戰變得較容易應付，減少壓力。另一方面，感到被社會排斥，本身也會帶來壓力。
 
@@ -3226,11 +3226,11 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
-
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2f4c/live/5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/523b/live/4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5b34/live/dee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
 
 但這些技術簡單的玩具，究竟有甚麼魅力，令孩子、家長以至成年愛好者都如此渴望入手？
 
@@ -3362,11 +3362,11 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
-
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2f4c/live/5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/523b/live/4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5b34/live/dee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
 
 她向BBC解釋，新冠疫情帶來的不穩定，可能是態度轉向這些較非傳統實踐的部分原因。「我們活在非常不確定的時代——真相價值正在侵蝕的時代」。
 
@@ -3478,11 +3478,11 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
-
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2f4c/live/5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/523b/live/4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5b34/live/dee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
 
 她說：「這些證據足以證明，牠們是不同的物種，擁有另一條獨立的演化分支。」
 
@@ -3618,11 +3618,11 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
-
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2f4c/live/5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/523b/live/4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年8月12日，西班牙特魯埃爾（Teruel）附近的阿爾科斯德拉斯薩利納斯（Arcos de las Salinas），在日全食期間，太陽呈現為一個光環。前景中，一群觀看者聚在一起，形成剪影</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5b34/live/dee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
 
 今年4月，四人乘坐一艘大小相當於小型巴士的太空艙，在為期九天的旅程中飛越月球背面，再返回地球。
 

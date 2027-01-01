@@ -1,3 +1,33 @@
+### 伊朗否認向古巴提供無人機及進攻性武器
+
+*2027-01-01 19:48*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883707_1_20270101194838.jpg&q=75"></div>
+
+伊朗否認向古巴提供無人機及進攻性武器，批評相關指控是謊言。 路透社早前報道，美國總統特朗普去年接獲以色列方面的情報，顯示伊朗向古巴運送無人機，這些無人機可能被用來攻擊美國。 伊朗外交部發言人巴加埃回應說，以色列向美國散布虛假信息，美方並以這些謊言作為襲擊古巴的藉口，批評說法毫無國際法依據，只是為其侵略行徑和罪行辯護。 巴加埃又批評部分歐洲國家對美國襲擊古巴的行為袖手旁觀，說古巴長期遭受嚴厲制裁，古巴人民追求的，是自主決定政治和經濟制度的權利。
+
+
+---
+### 美股實施23小時交易　券商指未見資金由港股大規模分流
+
+*2027-01-01 19:44*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883705_1_20270101194414.jpg&q=75"></div>
+
+盈立證券李建翰認為，延長交易吸引部分新客在香港日間投資美股，但未見資金由港股大規模分流。（新華社資料圖片）
+
+美股實施23小時交易近1個月，香港投資者可以在美股的夜市交易時段，按美國冬令時間即是香港早上10時至下午5時，以場內方式買賣美股。納斯達克數據顯示，首15隻成交額最活躍股份佔名義總成交額63%；當中9隻ETF，主要與半導體、AI、納斯達克100指數相關。至於流動性最高的股份包括Nvidia、美光、Sandisk、Anthropic。 數據顯示，延長交易時段實施略多於一星期，同一時段成交股數增長90%，成交額則增長26%。新增時段佔整體日均成交股數約2%。成交額首1000隻股份，99%時間有買賣雙邊報價，所有股份則平均77%時間有雙邊報價。31%股份在新增時段錄得交投。10美元以下的細價股，佔新增時段成交股數72%，佔成交額4%。 盈立證券執行董事李建翰認為，延長交易吸引部分新客在香港日間投資美股，但未見資金由港股大規模分流。他說，散戶較多參與新增時段買賣，但流動性不足，買賣差價可能擴大；機構投資者則擔心大額成交會影響價格，未有積極參與。 除了美國，近年其他交易所亦探討或實施延長交易時段。港交所就發表討論文件探討，每日交易時間最長增加至15.5小時。 李建翰認為，港股若增設晚間時段，與歐美市場重疊，會有更大吸引力，要視乎當中的套利空間。他相信，部分券商要配合系統及夜班人手，但未必會將成本轉嫁投資者。
+
+
+---
+### 【重溫】2027年1月1日新聞天地
+
+*2027-01-01 19:32*
+
+詳盡報道本地時事、大中華消息、國際局勢等新聞，緊貼最新熱話。
+
+
+---
 ### 中大醫院一男嬰在元旦零時零分出生
 
 *2027-01-01 19:29*
@@ -370,7 +400,7 @@
 
 *2027-01-01 10:59*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883657_1_20270101110210.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883657_1_20270101110210.jpg?w=800&ssl=1&quality=75"></div>
 
 警方調查灣仔發生的致命交通意外，一名34歲內地女子死亡。64歲的士司機涉嫌危險駕駛引致他人死亡被捕，被扣留調查。 警方說，凌晨3時許，涉事的士沿告士打道西行，駛至菲林明道對開懷疑撞倒走出馬路的女子。事主頭部及四肢嚴重受傷，昏迷送往律敦治醫院搶救後不治。港島總區交通部特別調查隊正跟進調查案件。
 
@@ -412,7 +442,7 @@
 
 *2027-01-01 10:14*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883650_1_20270101101453.jpg&q=60"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883650_1_20270101101453.jpg?w=800&ssl=1&quality=65"></div>
 
 澳門由今天開始醫院出入口十米範圍內的街道亦屬禁煙區，違規可被罰款1500澳門元。（鄭月明攝）
 
@@ -460,7 +490,7 @@
 
 *2027-01-01 09:20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883644_1_20270101092608.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883644_1_20270101092608.jpg?w=800&ssl=1&quality=75"></div>
 
 李家超表示，三十而立的香港，必將更見光彩。（李家超社交專頁）
 
@@ -496,7 +526,7 @@
 
 *2027-01-01 08:38*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883641_1_20270101083807.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883641_1_20270101083807.jpg?w=800&ssl=1&quality=75"></div>
 
 特朗普將從加拿大進口的汽車和汽車零部件關稅從25%提高至35%。（法新社資料圖片）
 
@@ -544,7 +574,7 @@
 
 *2027-01-01 07:18*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883637_1_20270101071852.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883637_1_20270101071852.jpg?w=800&ssl=1&quality=75"></div>
 
 剛滿17歲的杜文與阿仙奴簽下職業生涯首份職業球員合約。（路透社資料圖片）
 
@@ -556,7 +586,7 @@
 
 *2027-01-01 07:16*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883636_1_20270101071659.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883636_1_20270101071659.jpg?w=800&ssl=1&quality=75"></div>
 
 曼聯小將JJ加比爾簽約皇馬三年。（路透社資料圖片）
 
@@ -592,7 +622,7 @@
 
 *2027-01-01 06:26*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883633_1_20270101070759.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883633_1_20270101070759.jpg?w=800&ssl=1&quality=75"></div>
 
 美股3大指數2026年分別累計上升逾3%至逾6%。（路透圖片）
 
@@ -604,7 +634,7 @@
 
 *2027-01-01 06:18*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883634_1_20270101061814.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883634_1_20270101061814.jpg?w=800&ssl=1&quality=75"></div>
 
 特朗普宣布，任命李修頓出任美國常駐聯合國代理代表。（法新社資料圖片）
 
@@ -640,7 +670,7 @@
 
 *2027-01-01 05:29*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883627_1_20270101052919.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883627_1_20270101052919.jpg?w=800&ssl=1&quality=75"></div>
 
 古巴首都哈瓦那有武裝軍車戒備。（路透社）
 
@@ -652,7 +682,7 @@
 
 *2027-01-01 05:25*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883625_1_20270101051630.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883625_1_20270101051630.jpg?w=800&ssl=1&quality=75"></div>
 
 外電測算紐約期油及布蘭特期油2026年累計升逾40%，成升幅最大的大宗商品。（法新社資料圖片）
 
@@ -664,7 +694,7 @@
 
 *2027-01-01 05:24*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883624_1_20270101050059.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883624_1_20270101050059.jpg?w=800&ssl=1&quality=75"></div>
 
 倫敦富時100指數於2026年最後交易日升11點，全年升逾10%。（法新社資料圖片）
 
@@ -676,7 +706,7 @@
 
 *2027-01-01 05:24*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883626_1_20270101052439.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883626_1_20270101052439.jpg?w=800&ssl=1&quality=75"></div>
 
 與冷鋒相關的冬季季候風正影響華南，本港今早多處地區氣溫較昨日低三至四度。 天文台預測今日氣溫徘徊在17度左右，明日天氣清涼，風勢較大，星期日早上市區最低氣溫在13度左右，新界普遍寒冷，隨後一兩日早晚相當清涼。 而冬季季候風的補充會在下周中後期，帶來寒冷及乾燥的天氣。
 
@@ -686,7 +716,7 @@
 
 *2027-01-01 04:46*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883623_1_20270101044639.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883623_1_20270101044639.jpg?w=800&ssl=1&quality=75"></div>
 
 特朗普說，華府正致力協助被困古巴的美國人撤離。(路透社資料圖片)
 
@@ -698,7 +728,7 @@
 
 *2027-01-01 04:13*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883622_1_20270101041343.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883622_1_20270101041343.jpg?w=800&ssl=1&quality=75"></div>
 
 阿巴斯發表聲明，承諾巴勒斯坦將於2027年舉行總統選舉和立法委員會選舉。(法新社資料圖片)
 
@@ -710,7 +740,7 @@
 
 *2027-01-01 03:50*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883620_1_20270101035022.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883620_1_20270101035022.jpg?w=800&ssl=1&quality=75"></div>
 
 天文台在凌晨3時45分發出強烈季候風信號，預料本港吹偏北強風，平均風速每小時超過40公里，陣風間中達烈風程度。
 
@@ -720,7 +750,7 @@
 
 *2027-01-01 03:27*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883619_1_20270101032701.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883619_1_20270101032701.jpg?w=800&ssl=1&quality=75"></div>
 
 普京說，只有齊心協力，才能夠把規劃變為現實。(路透社資料圖片)
 
@@ -732,7 +762,7 @@
 
 *2027-01-01 02:51*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883617_1_20270101025145.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883617_1_20270101025145.jpg?w=800&ssl=1&quality=75"></div>
 
 美國官員透露，特朗普正考慮日內對伊朗發動新的軍事行動。（路透社資料圖片）
 
@@ -744,7 +774,7 @@
 
 *2027-01-01 02:27*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883616_1_20270101023257.jpg&q=75"></div><p align="center"><em>有維港觀光船餐廳推出海上煙花套餐。</em></p>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883616_1_20270101023257.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>有維港觀光船餐廳推出海上煙花套餐。</em></p>
 
 除夕夜跨年倒數煙花匯演午夜在維港上演，首次延長至15分鐘，吸引大批市民及遊客在維港兩岸觀賞。 有維港觀光船餐廳推出海上煙花套餐，人均價格由1580元至2380元不等，三艘船客量共約900人，預約早已爆滿。營運總監葉定國表示，以往以內地客為主，今年的訂位趨勢轉變，昨晚外國客佔7成，主要來自歐美國家，亦有以往較少接待來自土耳其及俄羅斯的遊客。 葉定國表示，本港舉辦不少活動及盛事，吸引訪港旅客，期望節慶氣氛延續至農曆新年，目前已在籌劃中，雖然對銷情有信心，但會持觀望態度，留意鄰近東南亞國家是否推出新旅遊產品。 香港餐飲聯業協會會長楊振年表示，除夕夜不少位於海濱的食肆，訂座率也達九成或以上，以西餐為主。
 
@@ -754,7 +784,7 @@
 
 *2027-01-01 02:12*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883615_1_20270101024443.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883615_1_20270101024443.jpg?w=800&ssl=1&quality=75"></div>
 
 24小時通關的皇崗口岸，凌晨1時起人流逐漸增加。(林漢山攝)
 
@@ -766,7 +796,7 @@
 
 *2027-01-01 02:12*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883614_1_20270101021220.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883614_1_20270101021220.jpg?w=800&ssl=1&quality=75"></div>
 
 在北京，跨年夜舉行兩地鐘鼓齊鳴，八達嶺長城有擊鼓祈福儀式，敲響起運鼓。(路透社)
 
@@ -778,7 +808,7 @@
 
 *2027-01-01 02:07*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883613_1_20270101030720.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883613_1_20270101030720.jpg?w=800&ssl=1&quality=75"></div>
 
 伊利沙伯醫院在零時10分及零時15分，先後有一名女嬰及一名男嬰出生。(港台圖片)
 
@@ -790,7 +820,7 @@
 
 *2027-01-01 02:03*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883612_1_20270101025726.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883612_1_20270101025726.jpg?w=800&ssl=1&quality=75"></div>
 
 較早時暫時關閉的車站出入口，已重新開放。(港台圖片)
 
@@ -802,7 +832,7 @@
 
 *2027-01-01 01:31*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883610_1_20270101013102.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883610_1_20270101013102.jpg?w=800&ssl=1&quality=75"></div>
 
 在革命廣場，可以見到至少一輛武裝軍車及部署的防空砲。（路透社）
 
@@ -822,7 +852,7 @@
 
 *2027-01-01 01:18*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883608_1_20270101031041.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883608_1_20270101031041.jpg?w=800&ssl=1&quality=75"></div>
 
 李慧琼說，新一年，立法會議員會繼續深入社區，聆聽不同階層的意見。（港台圖片）
 
@@ -834,7 +864,7 @@
 
 *2027-01-01 01:18*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883607_1_20270101011803.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883607_1_20270101011803.jpg?w=800&ssl=1&quality=75"></div>
 
 一名女嬰在凌晨零時零七分在東區醫院順產出生。(港台圖片)
 
@@ -846,7 +876,7 @@
 
 *2027-01-01 01:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883606_1_20270101013643.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883606_1_20270101013643.jpg?w=800&ssl=1&quality=75"></div>
 
 觀塘對開海面晚上11時許有船起火，網上片段所見，起火的船隻火光熊熊，船上14人全部獲救，其中一人報稱不適。 警方表示，收到報警人稱船隻引擎起火，水警趕往現場，救出船上全部14人，涉及7男7女，其中3名男子是船員，其餘4男7女是乘客，當時準備舉行跨年倒數活動。 消防派出救護車在觀塘碼頭戒備。
 
@@ -856,7 +886,7 @@
 
 *2027-01-01 00:50*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883604_1_20270101013729.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883604_1_20270101013729.jpg?w=800&ssl=1&quality=75"></div>
 
 兩間電力公司今日起按年加電費。（港台圖片）
 
@@ -868,7 +898,7 @@
 
 *2027-01-01 00:48*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883603_1_20270101013627.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883603_1_20270101013627.jpg?w=800&ssl=1&quality=75"></div>
 
 港鐵表示，為配合警方的人潮管制措施，部分車站出入口暫時關閉。（港台圖片）
 
@@ -880,7 +910,7 @@
 
 *2027-01-01 00:39*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883601_1_20270101003929.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883601_1_20270101003929.jpg?w=800&ssl=1&quality=75"></div>
 
 世衛表示，新增陽性患者沒有出現症狀，亦沒有報告動物接觸史，或前往當地以外地區的旅遊史。(法新社資料圖片)
 
@@ -892,7 +922,7 @@
 
 *2027-01-01 00:27*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883599_1_20270101002801.jpg&q=75"></div><p align="center"><em>本迪博拉地區發生大規模雪崩。(路透社)</em></p>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883599_1_20270101002801.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>本迪博拉地區發生大規模雪崩。(路透社)</em></p>
 
 印控克什米爾北部本迪博拉地區發生大規模雪崩，印度國務部長辛格表示，增至超過65人死亡。 辛格說，雪崩可能在兩三日前發生，本迪博拉地區的一條村莊，有多幢房屋被大雪掩埋。由於當地通信中斷，直至部分村民落山，抵達有手機信號的地方之後，災情才得以上報。 辛格又說，惡劣天氣為直升機救援和遇難者遺體搜尋工作帶來困難，具體死亡人數有待核實，相關搜救工作正在展開，武裝部隊正協助地方部門搜救。 印度傳媒報道，事發村莊位處高海拔山區，距離印控克什米爾首府斯利那加大約200公里。雪崩發生時，大量積雪從村莊周圍山坡傾瀉而下，掩埋多間民房，強降雪令事發地區交通受阻，從斯利那加通往事發村莊的道路無法通行，救援人員和物資運輸面臨困難。 總理莫迪向遇難者致哀，並宣布向受害者家屬提供經濟援助。 受強降雪影響，印控克什米爾地區古雷茲、索納馬格等地，近日接連發生雪崩，造成多人死亡。 報道指，冬季期間，連場大雪往往會導致山谷對外交通中斷長達幾個月，因此居民必須在冬季來臨前預先儲備糧食、燃料及其他生活必需品。
 
@@ -902,7 +932,7 @@
 
 *2027-01-01 00:24*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883598_1_20270101002449.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883598_1_20270101002449.jpg?w=800&ssl=1&quality=75"></div>
 
 中大醫院祝願小朋友身體健康。（港台圖片）
 
@@ -914,7 +944,7 @@
 
 *2027-01-01 00:14*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883597_1_20270101001425.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883597_1_20270101001425.jpg?w=800&ssl=1&quality=75"></div>
 
 阿拉格齊說，任何國家都無法通過危害其他國家的安全，來實現自身持久安全。（路透社資料圖片）
 
@@ -926,7 +956,7 @@
 
 *2027-01-01 00:02*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883596_1_20270101001453.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883596_1_20270101001453.jpg?w=800&ssl=1&quality=75"></div>
 
 觀塘對開海面晚上近11時半有船起火，網上片段所見，起火的船隻火光熊熊。 警方表示，收到報警人稱自己的船引擎過熱起火，水警趕往現場，救出船上全部14人，暫時未知有無人受傷。 消防派出救護車在觀塘碼頭戒備。
 
@@ -936,7 +966,7 @@
 
 *2026-12-31 23:50*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883595_1_20270101001556.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883595_1_20270101001556.jpg?w=800&ssl=1&quality=75"></div>
 
 衞生署已要求醫院於四星期內向署方提交詳細調查報告。（港台圖片）
 
@@ -948,15 +978,15 @@
 
 *2026-12-31 23:50*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883594_2_20270101023117.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883594_2_20270101023117.jpg?w=800&ssl=1&quality=75"></div>
 
 李家超與在場的小朋友合照。(李家超社交平台)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883594_3_20270101023117.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883594_3_20270101023117.jpg?w=800&ssl=1&quality=75"></div>
 
 李家超與在場旅客交流。(李家超社交平台)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883594_4_20270101023117.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883594_4_20270101023117.jpg?w=800&ssl=1&quality=75"></div>
 
 李家超與夫人為跨年煙花匯演主禮。(李家超社交平台)
 
@@ -968,7 +998,7 @@
 
 *2026-12-31 23:49*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883593_1_20270101001649.jpg&q=75"></div><p align="center"><em>部分車站出入口暫時關閉。（港台圖片）</em></p>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883593_1_20270101001649.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>部分車站出入口暫時關閉。（港台圖片）</em></p>
 
 港鐵表示，為配合警方的人潮管制措施，部分車站出入口暫時關閉。 包括尖沙咀站H, R出入口；尖東站：J, L1, L3, L4, L5, L6, N3, P3 出入口；柯士甸站：D1, D4及高鐵西九龍站：F, N, M 出入口。 港鐵說，車站出入口安排會不時變動，以配合現場情況及最新客流管理安排，呼籲乘客可留意港鐵應用程式 MTR Mobile 公布最新資訊。
 
@@ -978,7 +1008,7 @@
 
 *2026-12-31 23:48*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883592_1_20270101004205.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883592_1_20270101004205.jpg?w=800&ssl=1&quality=75"></div>
 
 警方表示，一名被捕的46歲外籍男子羈留期間死亡，有組織罪案及三合會調查科跟進調查，完成調查後會向死因裁判官提交報告。 毒品調查科人員昨晚在元朗區一住宅單位外截查該名男子，其後在他居住單位檢獲共約34公斤懷疑可卡因，市值共約2300萬元，隨即涉嫌「販運危險藥物」被捕。 被捕男子其後被帶返警察總部接受調查，期間被發現暈倒昏迷，人員隨即為他急救及安排救護車送往律敦治醫院救治，延至今日凌晨3時16分證實不治。
 
@@ -988,7 +1018,7 @@
 
 *2026-12-31 23:48*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883591_1_20261231235252.jpg&q=75"></div><p align="center"><em>首爾有建築物發放煙火。（路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883591_1_20261231235252.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>首爾有建築物發放煙火。（路透社）</em></p>
 
 日本和韓國踏入2027年，當地舉行敲鐘儀式。 京都有寺廟敲鐘108下，象徵消除貪婪、憤怒等108種世俗煩惱。 首爾市政府在鐘路區普信閣舉辦跨年敲鐘儀式，市長吳世勳和市民代表共同敲響33次鐘聲，迎接2027年到來。敲鐘期間，普信閣外牆上演以象徵2027年丁未羊年的紅羊主題燈光秀。
 
@@ -998,7 +1028,7 @@
 
 *2026-12-31 23:31*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883590_1_20270101004243.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883590_1_20270101004243.jpg?w=800&ssl=1&quality=75"></div>
 
 港鐵說，車站出入口安排會不時變動，以配合現場情況及最新客流管理安排。(港台圖片)
 
@@ -1010,7 +1040,7 @@
 
 *2026-12-31 23:22*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883589_1_20261231232242.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883589_1_20261231232242.jpg?w=800&ssl=1&quality=75"></div>
 
 警方在社交平台表示，鑑於現時於西九龍文化區一帶已經有大量市民，呼籲市民前往啟徳空中花園或茶果嶺及觀塘海濱長廊一帶。
 
@@ -1020,7 +1050,7 @@
 
 *2026-12-31 22:43*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883588_1_20261231224309.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883588_1_20261231224309.jpg?w=800&ssl=1&quality=75"></div>
 
 道瓊斯指數較早時報49684點，跌278點，跌幅0.56%。（新華社資料圖片）
 
@@ -1032,7 +1062,7 @@
 
 *2026-12-31 22:42*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883581_1_20261231214357.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883581_1_20261231214357.jpg?w=800&ssl=1&quality=75"></div>
 
 美國上星期新申領失業援助人數18.8萬人，低於市場預期的19萬人，按星期增加6千人。（新華社資料圖片）
 
@@ -1052,7 +1082,7 @@
 
 *2026-12-31 22:21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883585_1_20261231230352.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883585_1_20261231230352.jpg?w=800&ssl=1&quality=75"></div>
 
 醫務衞生局表示，高度關注港安醫院網絡安全事故。(港台圖片)
 
@@ -1072,7 +1102,7 @@
 
 *2026-12-31 21:41*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883580_1_20261231214112.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883580_1_20261231214112.jpg?w=800&ssl=1&quality=75"></div>
 
 天文台表示，一道冷鋒正逐漸橫過廣東沿岸地區，本港今晚部分地區能見度頗低，亦會有一兩陣微雨，預料晚間北風會逐漸增強，氣溫開始顯著下降，雲量較多，空曠地方及高地風勢頗大，提醒計劃外出活動的人留意天氣變化。
 
@@ -1082,48 +1112,6 @@
 
 *2026-12-31 21:35*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883579_1_20261231213512.jpg&q=75"></div><p align="center"><em>獲釋的俄羅斯士兵。（路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883579_1_20261231213512.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>獲釋的俄羅斯士兵。（路透社）</em></p>
 
 俄羅斯和烏克蘭在白俄羅斯戈梅利州「新古塔」檢查站，完成新一輪換俘行動，一共交換1400名戰俘。 今輪交換戰俘行動從星期三開始，持續兩日。俄烏在星期三各自向對方移交350名被俘虜人員；雙方星期四再次向對方移交350名被俘人員。 烏克蘭議會人權事務專員盧比涅茨在換俘行動結束後表示，各方已就2027年1月7日舉行下一輪「500對500」的換俘行動，初步達成共識。
-
-
----
-### 有學生與家人到尖沙咀看煙花　有東莞旅客趁年輕來港感受跨年氣氛
-
-*2026-12-31 21:22*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883578_2_20261231214306.jpg&q=75"></div>
-
-尖沙咀海旁晚上有大批市民旅客等待午夜跨年倒數煙火匯演。(黃貝紋攝).jpg
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883578_1_20261231212232.jpg&q=75"></div><p align="center"><em>警方實施人潮管制。 (鄧穎琳攝)</em></p>
-
-除夕夜跨年倒數煙花匯演午夜將在維港上演，首次延長至15分鐘，不少市民及遊客都提早在港九兩岸「霸位」觀賞。 現時在尖沙咀海傍、香港文化中心一帶人山人海，警方實施人流管制，現場亦有廣播呼籲在場人士遵守秩序。 有小五學生下午5時半與家人到尖沙咀等候觀賞煙花，指已準備零食、紙巾、水，認為現場人多更能感受跨年氣氛，期望新一年考好呈分試，入讀好中學，家人身體健康。 首次在香港倒數的東莞旅客表示，趁仍年輕來港感受跨年氣氛，避免之後年紀大再到擠迫的地方，又指與其他人一同看煙花氣氛熱鬧。亦有內地旅客表示，特意過來香港觀賞煙花，認為香港整個氣氛很好，會互相祝福新年快樂。
-
-
----
-### 港安醫院系統遭未授權存取涉逾64萬人　荃灣港安影響逾96萬人
-
-*2026-12-31 21:12*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883577_1_20261231212921.jpg&q=75"></div>
-
-院方昨日確認，司徒拔道及荃灣兩所分院的系統均曾遭未經授權存取。（港台圖片）
-
-位於司徒拔道的香港港安醫院在上月18日發現一宗資料安全事件，整合相關調查報告後，院方昨日確認，影響範圍較早前掌握的情況更廣泛，司徒拔道及荃灣兩所分院的系統均曾遭未經授權存取，對此深表歉意。 司徒拔道分院的病人記錄系統遭未經授權存取，涉及約64萬6000人。受影響資料包括但不限於，在上月18日前求診者的臨床病歷、醫療報告、姓名、出生日期、香港身份證號碼、護照號碼及信用卡號碼最後四位數字。 荃灣分院的診斷影像部病人記錄系統亦遭未經授權存取，涉及約96萬5000人。受影響資料包括但不限於，在昨日之前求診者的影像診斷報告、姓名、出生日期、性別、香港身份證號碼，至於其他部門病人記錄系統並沒有受到影響。 院方高度重視是次事件，已即時採取措施，堵截相關網絡連接，並成立跨部門應對小組，全面跟進事件，亦已就最新調查結果向衞生署、個人資料私隱專員公署、警方及電子健康紀錄統籌處通報，並全力配合相關調查及後續跟進工作，將陸續通知受影響人士，呼籲公眾提高警覺，並持續檢視及加強資訊保安措施。
-
-
----
-### 新西蘭、澳洲和多個太平洋島國率先踏入2027年
-
-*2026-12-31 21:10*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883576_1_20261231211056.jpg&q=75"></div>
-
-澳洲悉尼上演歷來最大規模跨年煙花匯演。(路透社)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883576_2_20261231211056.jpg&q=75"></div>
-
-新西蘭奧克蘭著名地標「天空塔」燃放500公斤煙花。(路透社)
-
-新西蘭、澳洲和多個太平洋島國，率先踏入2027年。 新西蘭奧克蘭是全球首個迎接新一年的主要城市，為世界各地的跨年慶祝活動揭開序幕。著名地標「天空塔」燃放500公斤煙花，吸引大批民眾和遊客到場欣賞。 澳洲悉尼上演歷來最大規模跨年煙花匯演，以宇宙與銀河系為主題，超過9公噸煙花從港灣大橋、歌劇院、其他市內地標與水上駁船發放，歷時約12分鐘。為了搶佔觀賞位置，部分民眾星期三晚已經在海傍紮營守候。為防襲擊事件，現場部署了全副武裝的警力。 另外，根據航班追蹤平台資料，全球至少37班航班，包括18班客運航班，預計會在2027年起飛，但由於跨越太平洋上的國際換日線，旅客會在2026年抵達目的地，有機會慶祝兩次新年。

@@ -1,3 +1,23 @@
+### Can Japan break China's grip on rare earths?
+
+*2027-01-01 12:00*
+
+With Beijing taking a hard line on Tokyo over territorial and security issues, Japan is taking steps to develop its own rare earths supply chain for domestic industry.
+
+標籤：World
+
+
+---
+### New Year's Eve: How the world ushered in 2027
+
+*2027-01-01 11:43*
+
+From the Pacific islands to New York's Times Square, people around the world bid farewell to 2026 and welcomed 2027. Look back at the celebrations as they unfolded with DW's coverage from around the globe.
+
+標籤：News
+
+
+---
 ### Switzerland remembers Crans-Montana bar fire victims 1 year on
 
 *2027-01-01 11:11*
@@ -175,26 +195,6 @@ Germany's armed forces will have more money than ever in 2027. But the record bu
 Drinking alcohol is part of everyday life in the Czech Republic. But given the thousands of annual alcohol-related deaths, the government wants to restrict nighttime alcohol sales. Not everyone in government agrees.
 
 標籤：World
-
-
----
-### India news: Dozens dead after avalanche buries Kashmir village
-
-*2026-12-31 09:38*
-
-More than 60 people have died after an avalanche buried a village in Kashmir's Gurez Valley, a government minister said. Heavy snowfall has disrupted rescue operations and stranded people across the Himalayan region.
-
-標籤：News
-
-
----
-### Turkey bus crash kills more than 20 on New Year's tour to Georgia
-
-*2026-12-31 08:31*
-
-A tour bus plunged some 50 meters into a ravine on the Erzurum-Tortum highway in northeastern Turkey.
-
-標籤：News
 
 
 ---

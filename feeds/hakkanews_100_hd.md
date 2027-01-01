@@ -1324,36 +1324,6 @@ X – World Health Organization (WHO) 衛福部疾病管制署 – 網傳「感�
 
 
 ---
-### 桃竹苗4千公頃金黃花海　油菜、向日葵接力迎新春
-
-*2026-12-23 14:14｜廖文琪*
-
-<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/ny-A_plate.png?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
-
-<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>講客廣播電臺</em></p>
-
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-4-1.webp?w=1200&ssl=1&quality=75"></div>
-
-【生活中心／綜合報導】 桃竹苗 地區二期稻作後的農田，即將在12月底至1月迎來盛開的金黃 花海 ，農糧署北區分署免費提供油菜、向日葵等 綠肥 種子，在 新屋 、 楊梅 、 新豐 、 湖口 、 苑裡 、 通霄 、 後龍 等約4000公頃休耕田栽種，除增加土壤有機質、蜜蜂冬季優質蜜源，也美化農村帶動觀光，創造多贏效益。
-
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-2026-35ai-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>桃園草莓季開跑！35家草莓農場地圖AI即時看果況</em></p>
-
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-2026-1-0.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>記錄人物故事與產業變遷 新竹縣《細說峨眉》等3本新書亮相</em></p>
-
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-file-1797996938.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>農業部農糧署鼓勵農民善用冬季農田休耕期間栽培綠肥作物，目前北部桃竹苗地區種植的向日葵陸續形成金黃色花海，成為冬季農田美景。農糧署提供</em></p>
-
-農業部農糧署為鼓勵農民善用冬季農田休耕期間栽培綠肥作物，每年免費提供種子，目前北部桃竹苗地區種植的向日葵、油菜等綠肥陸續形成金黃色花海，成為冬季農田美景；農民可至鄉（鎮、市）農會免費領取，種類包括油菜、埃及三葉草、苕子、向日葵及蕎麥等。
-
-北區分署長林傳琦表示，今年11月底至12月初，已推廣農民撒播綠肥種子，預估推廣面積達4000公頃，包括桃園市新屋、楊梅，新竹縣新豐、湖口，以及苗栗縣苑裡、通霄、後龍等地區，均有較大面積種植，花期自12月底至明年1月，油菜及向日葵將陸續盛開，形成大片金黃色花海，串聯桃竹苗農村景觀，展現冬季農田繽紛新風貌。
-
-農糧署表示，冬季栽培綠肥具有多重效益，可增加土壤有機質含量，並藉由生物固氮作用補充土壤養分，減少下期作化學肥料使用量，維護農田永續生產力；油菜等綠肥作物也可提供蜜蜂冬季蜜源，營造優質蜜源植物環境，提升養蜂產業價值，大面積黃色花海，可美化農村環境，提升田園景觀特色，有助於地方休閒觀光產業發展。
-
-標籤：休耕、免費、北區分署、向日葵、固氮作用、埃及三葉草、有機質、永續農業、油菜、綠肥
-
-
----
 ### 何欣純延攬謝子涵掌台中客委會　「別讓阿公阿婆的話慢慢消失」
 
 *2026-12-28 20:13｜更新：2026-12-28 21:10｜簡琬真*
@@ -1395,6 +1365,36 @@ X – World Health Organization (WHO) 衛福部疾病管制署 – 網傳「感�
 何欣純寫道，38年前的今天，客家前輩走上街頭喊出「還我母語」，希望孩子能大聲說自己的母語，別讓阿公阿婆的話，在下一代慢慢消失，「如果家裡有長輩會說客家話，今天就陪他們聊聊天，學一句也很好。」她並向歷任主委、在地客家前輩、客語老師、志工及市府同仁致謝，因為有他們長年的陪伴，客家文化才能在台中好好傳下來。
 
 標籤：主委、何欣純、全國客家日、台中、台中市政府、大埔、女力、客委會、客家、客庄
+
+
+---
+### 桃竹苗4千公頃金黃花海　油菜、向日葵接力迎新春
+
+*2026-12-23 14:14｜廖文琪*
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/ny-A_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>講客廣播電臺</em></p>
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-4-1.webp?w=1200&ssl=1&quality=75"></div>
+
+【生活中心／綜合報導】 桃竹苗 地區二期稻作後的農田，即將在12月底至1月迎來盛開的金黃 花海 ，農糧署北區分署免費提供油菜、向日葵等 綠肥 種子，在 新屋 、 楊梅 、 新豐 、 湖口 、 苑裡 、 通霄 、 後龍 等約4000公頃休耕田栽種，除增加土壤有機質、蜜蜂冬季優質蜜源，也美化農村帶動觀光，創造多贏效益。
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-2026-35ai-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>桃園草莓季開跑！35家草莓農場地圖AI即時看果況</em></p>
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-2026-1-0.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>記錄人物故事與產業變遷 新竹縣《細說峨眉》等3本新書亮相</em></p>
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-file-1797996938.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>農業部農糧署鼓勵農民善用冬季農田休耕期間栽培綠肥作物，目前北部桃竹苗地區種植的向日葵陸續形成金黃色花海，成為冬季農田美景。農糧署提供</em></p>
+
+農業部農糧署為鼓勵農民善用冬季農田休耕期間栽培綠肥作物，每年免費提供種子，目前北部桃竹苗地區種植的向日葵、油菜等綠肥陸續形成金黃色花海，成為冬季農田美景；農民可至鄉（鎮、市）農會免費領取，種類包括油菜、埃及三葉草、苕子、向日葵及蕎麥等。
+
+北區分署長林傳琦表示，今年11月底至12月初，已推廣農民撒播綠肥種子，預估推廣面積達4000公頃，包括桃園市新屋、楊梅，新竹縣新豐、湖口，以及苗栗縣苑裡、通霄、後龍等地區，均有較大面積種植，花期自12月底至明年1月，油菜及向日葵將陸續盛開，形成大片金黃色花海，串聯桃竹苗農村景觀，展現冬季農田繽紛新風貌。
+
+農糧署表示，冬季栽培綠肥具有多重效益，可增加土壤有機質含量，並藉由生物固氮作用補充土壤養分，減少下期作化學肥料使用量，維護農田永續生產力；油菜等綠肥作物也可提供蜜蜂冬季蜜源，營造優質蜜源植物環境，提升養蜂產業價值，大面積黃色花海，可美化農村環境，提升田園景觀特色，有助於地方休閒觀光產業發展。
+
+標籤：休耕、免費、北區分署、向日葵、固氮作用、埃及三葉草、有機質、永續農業、油菜、綠肥
 
 
 ---

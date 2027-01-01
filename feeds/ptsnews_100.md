@@ -1358,7 +1358,7 @@ Google已經與美國聯邦調查局合作，追查幕後駭客。無獨有偶�
 
 *2026-12-31 18:00｜更新：2026-12-31 18:45｜謝承恩*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306617%2Fconversions%2FhpMBP6kiKGVui0avvYU86z4sLWfkjRcQr7qlJF9x-cover_lg.webp&q=75"></div><p align="center"><em>民進黨籍立委林宜瑾31日表示，已經遞出辭呈辭去立委職務，要好好面對官司。（圖／Ｙ資料照）</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306617/conversions/hpMBP6kiKGVui0avvYU86z4sLWfkjRcQr7qlJF9x-cover_lg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>民進黨籍立委林宜瑾31日表示，已經遞出辭呈辭去立委職務，要好好面對官司。（圖／Ｙ資料照）</em></p>
 
 民進黨籍立委林宜瑾因涉嫌以人頭詐領助理費1412萬餘元，在今（2026）年7月一審判刑7年、褫奪公權4年。今（31）日林宜瑾於社群宣布辭去立委職務，並強調「離開立法院後，會好好面對官司，並尊重最終的判決結果。」
 

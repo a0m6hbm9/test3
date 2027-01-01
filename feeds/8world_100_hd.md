@@ -1050,7 +1050,7 @@ TS3跨境巴士服务今天（1日）启用，每天提供六趟往返蔡厝港�
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/IMG_6773.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>民众分享他们的通关体验。（图：麦当文）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/fa921331-b5b5-429e-a2bd-b53200af4d8f/image.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/fa921331-b5b5-429e-a2bd-b53200af4d8f/image.jpg?t=1798799948&size=Medium"></div>
 
 马来西亚从今天（1日）起，规定包括新加坡护照持有者在内的外国旅客，入境前必须填写数码入境卡（MDAC）。不过，《8视界新闻网》记者今天在新山采访发现，部分新加坡旅客使用MyNIISe应用程序时遇到技术问题，甚至有旅客因无法完成申报而放弃填写，却仍顺利通关。
 
@@ -1491,10 +1491,6 @@ iVerify估计，全球约三分之一的苹果手机尚未更新至最新的iOS 
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F2027-01-01t020235z_541231257_rc2djpajs7s1_rtrmadp_3_usa-trump.jpg%3Fitok%3D5pyuEu-2&q=75"></div>
-
-特朗普指伊朗“不听话”，但美国暂时不会再次对伊朗发动袭击。（图：路透社）
 
 美国总统特朗普指伊朗“不听话”，但美国暂时不会再次对伊朗发动袭击。
 
