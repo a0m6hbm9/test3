@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2027-01-01T16:24:00+00:00</updated>
+  <updated>2027-01-01T18:44:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/un-peacekeepers-begin-withdrawal-from-lebanon-amid-security-tensions/a-80332302?maca=en-rss-en-all-1573-rdf</id>
+    <title>UN peacekeepers begin withdrawal from Lebanon amid security tensions</title>
+    <updated>2027-01-01T18:44:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The United Nations peacekeeping force in Lebanon has begun its phased withdrawal after nearly five decades. Some operations will continue until the end of 2027 to prevent an abrupt security transition.
+</p>]]></content>
+    <link href="https://www.dw.com/en/un-peacekeepers-begin-withdrawal-from-lebanon-amid-security-tensions/a-80332302?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The United Nations peacekeeping force in Lebanon has begun its phased withdrawal after nearly five decades. Some operations will continue until the end of 2027 to prevent an abrupt security transition.</summary>
+    <category term="News"/>
+    <published>2027-01-01T18:44:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/pope-leo-calls-for-peace-and-salvation-in-new-year-s-message/a-80332013?maca=en-rss-en-all-1573-rdf</id>
     <title>Pope Leo calls for peace and salvation in New Year's message</title>
@@ -218,17 +229,6 @@
     <summary>Russia and Ukraine have completed the latest stage of a prisoner-of-war exchange, bringing the total number of personnel swapped this week to 1,400. A 48-hour ceasefire to mark the New Year also came into effect.</summary>
     <category term="News"/>
     <published>2026-12-31T12:27:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/germany-news-revelers-welcome-the-new-year/live-80324353?maca=en-rss-en-all-1573-rdf</id>
-    <title>Germany news: Revelers welcome the new year</title>
-    <updated>2026-12-31T10:48:00+00:00</updated>
-    <content type="html"><![CDATA[<p>While millions of people in Germany partied their way into 2027, some animals took shelter in local airports. In Berlin, the police and fire departments summed up a night of celebrations. Follow DW for more.
-</p>]]></content>
-    <link href="https://www.dw.com/en/germany-news-revelers-welcome-the-new-year/live-80324353?maca=en-rss-en-all-1573-rdf"/>
-    <summary>While millions of people in Germany partied their way into 2027, some animals took shelter in local airports. In Berlin, the police and fire departments summed up a night of celebrations. Follow DW for more.</summary>
-    <category term="News"/>
-    <published>2026-12-31T10:48:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/germany-s-bundeswehr-races-to-rearm-but-at-what-cost/a-80314143?maca=en-rss-en-all-1573-rdf</id>

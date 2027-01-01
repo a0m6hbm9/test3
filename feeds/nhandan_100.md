@@ -22,6 +22,10 @@
 
 *2027-01-01 18:24｜更新：2027-01-01 19:24｜Nhan Dan Online*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUJThj2DTjuPQAUmANxV7hi7Nvm0Fcs-a5A4ZvTyxfJc14NiAT-p6AdZjl25tORrMoT5pmO3daYDRD8IGJkYIGl_JCbsXDho6qnEWRuiQZ2rsJ11cZnRh5sOBIMr2nH0lBzxcbx8JKZUqCEow_0szO7N%2F1798781376601-501529654402372315-g2699144655400431963-bffc3debc90dc5ccb16d8b9b00e007b1.jpg.webp&q=75"></div>
+
+2027年01月01日星期五 18:24
+
 1月1日，在越南民族文化旅游村（河内市兑方乡）举行的“山区集市——迎接2027新年”活动，在新年伊始为游客呈现了特色文化、美食与艺术空间。
 
 標籤：山区集市、越南民族文化旅游村、民族特色、文化产业、第80号决议、'山区集市、第80号决议'

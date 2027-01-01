@@ -1,3 +1,61 @@
+### Marco Rubio wanted to take Cuba long before Trump became president
+
+*2027-01-01 18:49｜Lucia Stein and Lachlan Bennett*
+
+Marco Rubio dreams of regime change in Cuba but it might derail his presidential bid.
+
+標籤：World Politics
+
+
+---
+### Attacks against Palestinians in Israel raise safety fears
+
+*2027-01-01 18:48｜Caitlin Kelly*
+
+A spate of violence targeting Palestinians in Israel has left some fearing for their safety.
+
+標籤：Protests and Demonstrations、Crime、World Politics
+
+
+---
+### The TV episode that had Dr Karl down on his knee
+
+*2027-01-01 18:30｜Georgia Hitch*
+
+From going behind the scenes on a cruise ship to wielding a fire hose solo, Dr Karl shares what he learnt on his new How Things Work series and what he'd like to explore next.
+
+標籤：Television、Human Interest、Scientific Research
+
+
+---
+### At a gritty Melbourne pub, Georgian folk music has found an unlikely home
+
+*2027-01-01 18:30｜Ethan Seiderman*
+
+The sounds of Europe emanate from a working class Australian pub every Tuesday, as locals use foreign rhythms and harmony to escape the chaos of daily life.
+
+標籤：Communities、Choral Music、Folk Music
+
+
+---
+### How did Milo become a household name in South-East Asia?
+
+*2027-01-01 18:30｜Erin Handley, Raffa Athallah, and Supattra Vimonsuknopparat*
+
+It's a source of national pride in Australia, but Milo is ubiquitous in parts South-East Asia.
+
+標籤：Food and Drink、Human Interest、Community and Society
+
+
+---
+### World Cup, new films and big birthdays: can you ace our 2027 quiz?
+
+*2027-01-01 18:30*
+
+Australia is hosting which World Cup in October and November? And which big-name bands are due to tour?
+
+
+---
 ### Mental health presentations hit record highs, but complex needs unmet
 
 *2027-01-01 18:00｜Sara Tomevska*
@@ -183,63 +241,3 @@ Mitchell Starc has declared he wants to play Test cricket into at least next sum
 The BOM forecasts a tropical low will bring heavy rainfall and storms to the NT's north east Arnhem Land region, with a moderate chance the weather system will develop into a cyclone on Sunday.
 
 標籤：Weather Warnings、Cyclones
-
-
----
-### First coins of 2027 celebrate pollinators of Australia
-
-*2027-01-01 04:05｜Caitlin Maloney*
-
-More than 500 people entered the raffle to win one of the first 100 coins pressed at the mint.
-
-標籤：Currency
-
-
----
-### Data stolen as cyber breaches impact mycar, Peter Alexander and Smiggle
-
-*2027-01-01 04:01｜Andrew Thorpe*
-
-mycar says partial credit card information for customers who booked services online may have been accessed, while Peter Alexander and Smiggle say the breach of their systems was limited to names, email addresses and some telephone numbers.
-
-標籤：Cyber Security、Cyber Crime、Retail Industry
-
-
----
-### Being snubbed by AFLW draft put player on path to LA Olympics
-
-*2027-01-01 03:57*
-
-Amelie Prosser-Shaw is one of Australia's brightest stars in flag football, leading the country's push to qualify for the Olympics.
-
-標籤：Sport、American Football、Olympic Games
-
-
----
-### Taxpayers set to lose millions through ore stockpile sale
-
-*2027-01-01 03:53｜Emily Smith*
-
-The Tasmanian government loaned the now-failed Liberty Bell Bay smelter $20 million, most of which was used to buy a shipment of manganese ore that was never used.
-
-標籤：Mining and Metals Industry、State and Territory Government
-
-
----
-### Secrets of seasonal shifts revealed using AI – Aboriginal intelligence
-
-*2027-01-01 03:32｜Sam Bradbrook*
-
-For thousands of years, the traditional owners of south-east South Australia have used seaweed and other coastal treasurers to signal the change in seasons.
-
-標籤：Indigenous Culture、Oceans、Indigenous Australians、Conservation、Indigenous Peoples
-
-
----
-### Medical episode delayed midnight fireworks, police say
-
-*2027-01-01 03:18｜George Yankovich*
-
-New Year's Eve revellers at Glenelg were left hanging at midnight after the fireworks failed to start on time.
-
-標籤：Police、Community and Cultural Events、New Year

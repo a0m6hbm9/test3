@@ -244,6 +244,16 @@
 
 
 ---
+### 汪文斌大使向2108户流离失所家庭提供援助物资
+
+*2026-04-12｜Agence Kampuchea Presse - AKP*
+
+中国驻柬埔寨大使汪文斌于4月12日前往卜迭棉芷省与奥多棉芷省临时安置点，慰问当地流离失所民众，并向共计2108户家庭提供人道主义援助物资。其中，卜迭棉芷省共计1700户，奥多棉芷省408户。
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
 ### 洪玛奈首相会见亚投行行长兼董事会主席
 
 *2026-04-01｜Agence Kampuchea Presse - AKP*
@@ -274,7 +284,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260906143632im_%2Fhttps%3A%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_8.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906143632im_/https:/cloud.vdootech.com/cn/February/27/f_5_9.jpg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260906143632im_%2Fhttps%3A%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_9.jpg&q=75"></div>
 
 驻柬埔寨的各国大使及多个国际组织代表于3月27日前往菩萨省威荣县特摩达乡，实地视察泰军侵犯柬埔寨主权的行为。该视察活动由柬埔寨副首相兼外交与国际合作部部长巴速坤率团出席。
 

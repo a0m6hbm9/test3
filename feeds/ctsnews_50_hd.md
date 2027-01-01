@@ -152,7 +152,7 @@
 
 2026/12/31 13:05 / 武廷融 綜合報導 / 臺北市
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/57/70/a0/47/5770a047f96d669288eb7caca60566c5.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F57%2F70%2Fa0%2F47%2F5770a047f96d669288eb7caca60566c5.webp&q=75"></div><p align="center"><em>(圖/資料照片)</em></p>
 
 有民眾在國發會公共政策網路參與平台提案「建請兩蔣遺體火化及安葬處置」，以終結國家資源的長期特權配置。該提案在短短8天內就達標，內政部今(31)日表示，將與國防部會商處理程序。而台北市長蔣萬安則表態，希望中央能以尊重歷史和家屬意見為原則。
 

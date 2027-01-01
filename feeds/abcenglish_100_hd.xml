@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2027-01-01T18:00:00+00:00</updated>
+  <updated>2027-01-01T18:49:16+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,94 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-02/rubio-career-aspiration-of-regime-change/107548574</id>
+    <title>Marco Rubio wanted to take Cuba long before Trump became president</title>
+    <updated>2027-01-01T18:49:16+00:00</updated>
+    <author>
+      <name>Lucia Stein and Lachlan Bennett</name>
+    </author>
+    <content type="html"><![CDATA[<p>Marco Rubio dreams of regime change in Cuba but it might derail his presidential bid.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-02/rubio-career-aspiration-of-regime-change/107548574"/>
+    <summary>Marco Rubio dreams of regime change in Cuba but it might derail his presidential bid.</summary>
+    <category term="World Politics"/>
+    <published>2027-01-01T18:49:16+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-02/series-of-attacks-against-palestinians-raises-safety-fears/107545290</id>
+    <title>Attacks against Palestinians in Israel raise safety fears</title>
+    <updated>2027-01-01T18:48:09+00:00</updated>
+    <author>
+      <name>Caitlin Kelly</name>
+    </author>
+    <content type="html"><![CDATA[<p>A spate of violence targeting Palestinians in Israel has left some fearing for their safety.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-02/series-of-attacks-against-palestinians-raises-safety-fears/107545290"/>
+    <summary>A spate of violence targeting Palestinians in Israel has left some fearing for their safety.</summary>
+    <category term="Protests and Demonstrations"/>
+    <category term="Crime"/>
+    <category term="World Politics"/>
+    <published>2027-01-01T18:48:09+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-02/dr-karl-how-things-work-surprises-testing-four-wheel-drives/107500840</id>
+    <title>The TV episode that had Dr Karl down on his knee</title>
+    <updated>2027-01-01T18:30:00+00:00</updated>
+    <author>
+      <name>Georgia Hitch</name>
+    </author>
+    <content type="html"><![CDATA[<p>From going behind the scenes on a cruise ship to wielding a fire hose solo, Dr Karl shares what he learnt on his new How Things Work series and what he'd like to explore next.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-02/dr-karl-how-things-work-surprises-testing-four-wheel-drives/107500840"/>
+    <summary>From going behind the scenes on a cruise ship to wielding a fire hose solo, Dr Karl shares what he learnt on his new How Things Work series and what he'd like to explore next.</summary>
+    <category term="Television"/>
+    <category term="Human Interest"/>
+    <category term="Scientific Research"/>
+    <published>2027-01-01T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-02/georgian-folk-musics-unlikely-home-at-footscray-hotel/107497052</id>
+    <title>At a gritty Melbourne pub, Georgian folk music has found an unlikely home</title>
+    <updated>2027-01-01T18:30:00+00:00</updated>
+    <author>
+      <name>Ethan Seiderman</name>
+    </author>
+    <content type="html"><![CDATA[<p>The sounds of Europe emanate from a working class Australian pub every Tuesday, as locals use foreign rhythms and harmony to escape the chaos of daily life.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-02/georgian-folk-musics-unlikely-home-at-footscray-hotel/107497052"/>
+    <summary>The sounds of Europe emanate from a working class Australian pub every Tuesday, as locals use foreign rhythms and harmony to escape the chaos of daily life.</summary>
+    <category term="Communities"/>
+    <category term="Choral Music"/>
+    <category term="Folk Music"/>
+    <published>2027-01-01T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-02/australian-milo-popularity-in-south-east-asia/107453832</id>
+    <title>How did Milo become a household name in South-East Asia?</title>
+    <updated>2027-01-01T18:30:00+00:00</updated>
+    <author>
+      <name>Erin Handley, Raffa Athallah, and Supattra Vimonsuknopparat</name>
+    </author>
+    <content type="html"><![CDATA[<p>It's a source of national pride in Australia, but Milo is ubiquitous in parts South-East Asia.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-02/australian-milo-popularity-in-south-east-asia/107453832"/>
+    <summary>It's a source of national pride in Australia, but Milo is ubiquitous in parts South-East Asia.</summary>
+    <category term="Food and Drink"/>
+    <category term="Human Interest"/>
+    <category term="Community and Society"/>
+    <published>2027-01-01T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-02/2027-quiz/107548320</id>
+    <title>World Cup, new films and big birthdays: can you ace our 2027 quiz?</title>
+    <updated>2027-01-01T18:30:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Australia is hosting which World Cup in October and November? And which big-name bands are due to tour?
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-02/2027-quiz/107548320"/>
+    <summary>Australia is hosting which World Cup in October and November? And which big-name bands are due to tour?</summary>
+    <published>2027-01-01T18:30:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-02/record-number-australians-seek-mental-health-support/107528846</id>
     <title>Mental health presentations hit record highs, but complex needs unmet</title>
@@ -268,97 +356,5 @@
     <category term="Weather Warnings"/>
     <category term="Cyclones"/>
     <published>2027-01-01T04:05:45+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/sydney-mum-and-son-mint-australias-first-coin-for-2027/107549128</id>
-    <title>First coins of 2027 celebrate pollinators of Australia</title>
-    <updated>2027-01-01T04:05:18+00:00</updated>
-    <author>
-      <name>Caitlin Maloney</name>
-    </author>
-    <content type="html"><![CDATA[<p>More than 500 people entered the raffle to win one of the first 100 coins pressed at the mint.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/sydney-mum-and-son-mint-australias-first-coin-for-2027/107549128"/>
-    <summary>More than 500 people entered the raffle to win one of the first 100 coins pressed at the mint.</summary>
-    <category term="Currency"/>
-    <published>2027-01-01T04:05:18+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/smiggle-peter-alexander-hacks-customer-data-taken/107549748</id>
-    <title>Data stolen as cyber breaches impact mycar, Peter Alexander and Smiggle</title>
-    <updated>2027-01-01T04:01:08+00:00</updated>
-    <author>
-      <name>Andrew Thorpe</name>
-    </author>
-    <content type="html"><![CDATA[<p>mycar says partial credit card information for customers who booked services online may have been accessed, while Peter Alexander and Smiggle say the breach of their systems was limited to names, email addresses and some telephone numbers.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/smiggle-peter-alexander-hacks-customer-data-taken/107549748"/>
-    <summary>mycar says partial credit card information for customers who booked services online may have been accessed, while Peter Alexander and Smiggle say the breach of their systems was limited to names, email addresses and some telephone numbers.</summary>
-    <category term="Cyber Security"/>
-    <category term="Cyber Crime"/>
-    <category term="Retail Industry"/>
-    <published>2027-01-01T04:01:08+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/amelie-prosser-shaw-la-olympic-flag-football-push/107549678</id>
-    <title>Being snubbed by AFLW draft put player on path to LA Olympics</title>
-    <updated>2027-01-01T03:57:46+00:00</updated>
-    <content type="html"><![CDATA[<p>Amelie Prosser-Shaw is one of Australia's brightest stars in flag football, leading the country's push to qualify for the Olympics.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/amelie-prosser-shaw-la-olympic-flag-football-push/107549678"/>
-    <summary>Amelie Prosser-Shaw is one of Australia's brightest stars in flag football, leading the country's push to qualify for the Olympics.</summary>
-    <category term="Sport"/>
-    <category term="American Football"/>
-    <category term="Olympic Games"/>
-    <published>2027-01-01T03:57:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/liberty-bell-bay-manganese-ore-stockpile-sale/107549834</id>
-    <title>Taxpayers set to lose millions through ore stockpile sale</title>
-    <updated>2027-01-01T03:53:50+00:00</updated>
-    <author>
-      <name>Emily Smith</name>
-    </author>
-    <content type="html"><![CDATA[<p>The Tasmanian government loaned the now-failed Liberty Bell Bay smelter $20 million, most of which was used to buy a shipment of manganese ore that was never used.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/liberty-bell-bay-manganese-ore-stockpile-sale/107549834"/>
-    <summary>The Tasmanian government loaned the now-failed Liberty Bell Bay smelter $20 million, most of which was used to buy a shipment of manganese ore that was never used.</summary>
-    <category term="Mining and Metals Industry"/>
-    <category term="State and Territory Government"/>
-    <published>2027-01-01T03:53:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/first-nations-seasons-limestone-coast-seaweed-change/107522876</id>
-    <title>Secrets of seasonal shifts revealed using AI – Aboriginal intelligence</title>
-    <updated>2027-01-01T03:32:22+00:00</updated>
-    <author>
-      <name>Sam Bradbrook</name>
-    </author>
-    <content type="html"><![CDATA[<p>For thousands of years, the traditional owners of south-east South Australia have used seaweed and other coastal treasurers to signal the change in seasons.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/first-nations-seasons-limestone-coast-seaweed-change/107522876"/>
-    <summary>For thousands of years, the traditional owners of south-east South Australia have used seaweed and other coastal treasurers to signal the change in seasons.</summary>
-    <category term="Indigenous Culture"/>
-    <category term="Oceans"/>
-    <category term="Indigenous Australians"/>
-    <category term="Conservation"/>
-    <category term="Indigenous Peoples"/>
-    <published>2027-01-01T03:32:22+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/sa-new-years-eve-police-arrests/107549402</id>
-    <title>Medical episode delayed midnight fireworks, police say</title>
-    <updated>2027-01-01T03:18:15+00:00</updated>
-    <author>
-      <name>George Yankovich</name>
-    </author>
-    <content type="html"><![CDATA[<p>New Year's Eve revellers at Glenelg were left hanging at midnight after the fireworks failed to start on time.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/sa-new-years-eve-police-arrests/107549402"/>
-    <summary>New Year's Eve revellers at Glenelg were left hanging at midnight after the fireworks failed to start on time.</summary>
-    <category term="Police"/>
-    <category term="Community and Cultural Events"/>
-    <category term="New Year"/>
-    <published>2027-01-01T03:18:15+00:00</published>
   </entry>
 </feed>

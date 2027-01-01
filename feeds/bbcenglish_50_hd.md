@@ -238,14 +238,6 @@ Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, 
 
 
 ---
-### Superb Smith dismantles Anderson to book Joyce semi-final
-
-*2027-01-01 16:12*
-
-Ross Smith produces a superb display to beat Gary Anderson and make his first World Darts Championship semi-final, where he will face Ryan Joyce.
-
-
----
 ### Patterson-White can handle decider - Atkinson
 
 *2027-01-01 12:36*

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2027-01-02T01:39:00+08:00</updated>
+  <updated>2027-01-02T02:26:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,23 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883721-20270102.htm</id>
+    <title>印控克什米爾山區村莊被雪崩掩埋　增至72死至少10人仍失蹤</title>
+    <updated>2027-01-02T02:26:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883721_1_20270102022615.jpg&q=75"/>
+</p>
+<p>軍方出動直升機把災區人士撤離。(路透社)
+</p>
+<p>印度警方表示，印控克什米爾山區村莊被雪崩掩埋事件，死亡人數增至72人，至少10人仍然失蹤。 喜馬拉雅地區自上星期以來出現暴雪和大雨，地方官員形容，今次恐怕是自1990年以來降雪量最大的一次，完全沒預料到傷亡人數如此慘重。 警方表示，救援人員在喀什米爾古雷茲和圖萊爾地區五處地點尋獲遇難者遺體，他們正冒著極端惡劣的天氣，設法搜索倖存者。 印度國防部表示，已調派部隊加入搜救，空軍派出直升機及定翼機支援。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883721-20270102.htm"/>
+    <summary>印度警方表示，印控克什米爾山區村莊被雪崩掩埋事件，死亡人數增至72人，至少10人仍然失蹤。 喜馬拉雅地區自上星期以來出現暴雪和大雨，地方官員形容，今次恐怕是自1990年以來降雪量最大的一次，完全沒預料到傷亡人數如此慘重。 警方表示，救援人員...</summary>
+    <published>2027-01-02T02:26:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883720-20270102.htm</id>
     <title>美情報機構稱古巴去年更積極研發無人機　並依靠中俄協助</title>
-    <updated>2027-01-02T01:39:00+08:00</updated>
+    <updated>2027-01-01T17:39:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883720_1_20270102013922.jpg&q=75"/>
 </p>
 <p>美國情報機構表示，古巴近年一直發展無人機系統，但過去一年更積極研發無人機，防範美國可能採取的軍事行動。（路透社）
@@ -27,7 +41,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883719-20270102.htm</id>
     <title>古巴證實製造無人機建築物被毀　惟無人機純用於防禦</title>
-    <updated>2027-01-02T01:20:00+08:00</updated>
+    <updated>2027-01-01T17:20:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883719_1_20270102012044.jpg&q=75"/>
 </p>
 <p>古巴當局星期五帶領記者參觀哈瓦那港口附近、被轟炸的軍事建築。（路透社）
@@ -1364,28 +1378,6 @@
 </p>]]></content>
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883595-20261231.htm"/>
     <summary>衞生署表示，香港港安醫院司徒拔道分院以及港安醫院荃灣分院網絡安全事件影響範圍較原先通報遠為廣泛。衞生署高度關注，隨即展開調查，亦已要求醫院於四星期內向署方提交詳細調查報告。 根據港安醫院司徒拔道分院最新提供的資料，院方聘請的獨立網絡安全專家...</summary>
-    <published>2026-12-31T23:50:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883594-20261231.htm</id>
-    <title>李家超到尖沙咀觀賞跨年煙花匯演　祝市民新一年一切順利</title>
-    <updated>2027-01-01T12:51:08.859497+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883594_2_20270101023117.jpg&q=75"/>
-</p>
-<p>李家超與在場的小朋友合照。(李家超社交平台)
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883594_3_20270101023117.jpg&q=75"/>
-</p>
-<p>李家超與在場旅客交流。(李家超社交平台)
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883594_4_20270101023117.jpg&q=75"/>
-</p>
-<p>李家超與夫人為跨年煙花匯演主禮。(李家超社交平台)
-</p>
-<p>跨年倒數煙花音樂匯演在維港上演。 擔任主禮嘉賓的行政長官李家超到達尖沙咀海旁會場時表示，祝大家2027年一切順順利利、身體健康、心想事成、工作順利、學業進步，做生意財源滾滾而來，他沒有回應是否希望連任。 李家超到場後與部分旅客和市民交流和握手，問及現場氣氛以及對匯演的期望等。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883594-20261231.htm"/>
-    <summary>跨年倒數煙花音樂匯演在維港上演。 擔任主禮嘉賓的行政長官李家超到達尖沙咀海旁會場時表示，祝大家2027年一切順順利利、身體健康、心想事成、工作順利、學業進步，做生意財源滾滾而來，他沒有回應是否希望連任。 李家超到場後與部分旅客和市民交流和握...</summary>
     <published>2026-12-31T23:50:00+08:00</published>
   </entry>
 </feed>

@@ -1,3 +1,13 @@
+### UN peacekeepers begin withdrawal from Lebanon amid security tensions
+
+*2027-01-01 18:44*
+
+The United Nations peacekeeping force in Lebanon has begun its phased withdrawal after nearly five decades. Some operations will continue until the end of 2027 to prevent an abrupt security transition.
+
+標籤：News
+
+
+---
 ### Pope Leo calls for peace and salvation in New Year's message
 
 *2027-01-01 16:24*
@@ -183,16 +193,6 @@ A man suspected of posting racist threats on social media shot and killed a 9-ye
 *2026-12-31 12:27*
 
 Russia and Ukraine have completed the latest stage of a prisoner-of-war exchange, bringing the total number of personnel swapped this week to 1,400. A 48-hour ceasefire to mark the New Year also came into effect.
-
-標籤：News
-
-
----
-### Germany news: Revelers welcome the new year
-
-*2026-12-31 10:48*
-
-While millions of people in Germany partied their way into 2027, some animals took shelter in local airports. In Berlin, the police and fire departments summed up a night of celebrations. Follow DW for more.
 
 標籤：News
 
