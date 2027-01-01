@@ -1,3 +1,23 @@
+### Iran: Explosions hit Tehran, Mashhad — state media
+
+*2027-01-01 22:46*
+
+Blasts have been reported in Iran's capital and second-largest city. The explosions come amid rising tensions between the US and Iran.
+
+標籤：News
+
+
+---
+### Severe storm washes out New Year celebrations across California
+
+*2027-01-01 22:38*
+
+A powerful storm battered California, triggering flash floods, mudslides, power outages and heavy snowfall. The extreme weather has also forced the unprecedented postponement of the Rose Bowl Game and its annual parade.
+
+標籤：News
+
+
+---
 ### Cuba marks revolution anniversary amid questions over US strikes
 
 *2027-01-01 20:48*
@@ -175,16 +195,6 @@ A growing start-up sector and rising investment have yet to make India a major f
 The aviation safety bill is a direct response to a midair collision over the Potomac River near Washington in 2025 that killed all 67 people aboard the two aircraft.
 
 標籤：News
-
-
----
-### After US airstrikes, an uneasy calm in Havana
-
-*2026-12-31 15:46*
-
-The markets are open, cafes are busy, and Havana appears calm. But after US airstrikes, fear hangs over Cuba's capital. Will Trump strike again, or can diplomacy prevent further escalation?
-
-標籤：World
 
 
 ---
@@ -985,13 +995,3 @@ Steeplechaser Frehiwot Gesese has died at the age of 20 with her husband a suspe
 Inflation in the eurozone and the United States has remained high, forcing the European Central Bank and the Federal Reserve to balance efforts to bring it back to target without slowing economic growth.
 
 標籤：Business
-
-
----
-### Why Fields Medal winner Peter Scholze refuses to use AI
-
-*2026-12-08 07:40*
-
-AI systems are now producing proposed proofs for some of mathematics' hardest problems. Fields Medal winner Peter Scholze says he has never typed a prompt. He explains why, and what he thinks the machines are missing.
-
-標籤：Science

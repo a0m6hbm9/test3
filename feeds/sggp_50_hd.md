@@ -88,6 +88,52 @@
 
 
 ---
+### 推动越老特殊关系迈入数字时代
+
+*2027-01-02 06:00*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_01%2Fdai-su-lao-tai-viet-nam-3634.jpg&q=75"></div><p align="center"><em>老挝驻越南大使坎葆·恩塔万。</em></p>
+
+据越通社报道，老挝驻越南大使坎葆·恩塔万表示，老挝与越南特殊关系正迈入新的发展阶段，其中，科技、数字化转型和网络安全正成为日益重要的合作领域。
+
+在接受越通社记者采访时，坎葆大使表示，2026年两国党和国家领导人之间开展的多次互访和高层交流，进一步巩固了政治互信，加强了战略协调，推动了双边全面合作。
+
+值得注意的是，数字化转型和网络安全已成为双边关系中的重要支柱，体现了两国在推动现代化、国家发展以及建设安全、可持续数字社会方面的共同承诺。
+
+坎葆认为，在第四次工业革命背景下，数字化转型已不再仅仅是一种技术选择，而是推动经济增长、提高公共行政管理效率和增强国家竞争力的必要动力。对老挝而言，与越南开展合作为其借鉴越南在数字基础设施、电子政务、人口管理和在线公共服务提供等领域的经验和成果创造了宝贵机会。
+
+这一领域的一项重要成果是越南协助老挝建设国家人口管理和公民身份识别系统。该项目根据两党、两国高层领导人达成的协议，于2024年7月启动。2025年7月30日，老挝公安部为公民身份证生产系统举行了竣工仪式。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbap01zKvq8u78ghJEVeP9FCWnojHcENOrb7j_eEPQrJ2E51fNhOmrhF42d5okK11SAMXFEdp8XW_vBJI_JMIA-uN9d4ARdERghEarG2IvtcTR4DpKorPH-hWlUIk5dxbK7b2Y_X52wqZ_B4BCaGjSNUH1dGqwM7bUZzWSaqcKQbFd595RKK2E6VtD3XBgl1TrImQuQgeIwS-DZTjkoSNEzWzeXb1nz9La5s844EVjbnN8%2Fvnanet-thu-tuong-le-minh-hung-va-thu-tuong-lao-saleumxay-kommasith-thuc-hien-nghi-thuc-ban-giao-he-thong-quan-ly-dan-cu-va-can-cuoc-cong-dan-tai-lao-anh-ttxvn.jpg.avif&q=75"></div>
+
+越南政府总理黎明兴（左五）与老挝总理沙伦塞·贡马西（左六）同两国代按下按钮，共同启动老挝建设国家人口管理和公民身份识别系统（LAeID）。图自越通社
+
+2026年10月8日，两国总理共同见证越南正式向老挝移交人口管理和公民身份识别系统，这是一个重要里程碑。该项目已协助发放40多万张电子身份识别卡，同时投入使用LAeID移动应用程式，为提供数字身份识别服务创造便利条件。
+
+除提供技术和设备支持外，坎葆还强调，继续开展技术培训、知识转让和机构能力建设合作具有重要意义。培养老挝高水平技术人才队伍将发挥关键作用，确保该国有关职能机构能够自主运行、维护和升级系统。
+
+在两国面临网络犯罪、网络诈骗、数据泄露及其他高科技犯罪风险日益增加的背景下，网络安全也成为优先合作事项。
+
+在这一领域，越南公安部与老挝技术与通信部于2026年10月8日交换的网络安全合作谅解备忘录，为双边合作建立了重要框架。
+
+这些倡议表明，老挝与越南的合作正从国防、安全和经济发展等传统领域，拓展至科学、技术、创新和数字治理领域。这种合作不仅有助于提升老挝的体制和技术能力，也为区域数字互联互通、网络安全和可持续发展作出贡献。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbap01zKvq8u78ghJEVeP9FCWVGYLpzhJgQvF_egioGNn25T_qZG7ltQ4ZxIN6hhJRotCROGJXQ_hqMVIUeJM4QDF7daS21iRoYWasQCz1V_E2PmB9hcdc8ywGxZ6xdBbVI-x_HmagFN320BTv1rWmP1vE1coPMsZ82Y_QK-Y7SggzQGP-2I32_iN-TgY55-hZKyU1JNTYA2GUkZPEwIB6g_AYlJwuFamv8HIW3O5Fnk_L3lN75Zb-PTAAS8l64KGi1W5utLcJENL2Iupg1nqHOEzP8ZTLl6LD-ZclZq1KK3N2%2Fvnanet-toi-2612026-tai-ha-noi-tong-bi-thu-to-lam-va-phu-nhan-chu-tri-tiec-chieu-dai-trong-the-chao-mung-tong-bi-thu-chu-tich-nuoc-lao-thongloun-sisoulith-va-phu-nhan-tham-cap-nha-nuoc-toi-viet-nam-anh-vna.jpg.avif&q=75"></div>
+
+2026年1月26日晚，越南党中央总书记苏林及夫人在河内主持宴会，欢迎老挝人民革命党中央总书记、国家主席通伦·西苏里及夫人对越南进行国事访问。图自越通社
+
+今后，两国应进一步重视教育、科学、技术、数字化转型和人力资源开发。双方可以扩大各类奖学金项目，加强大学和研究机构之间的合作，推动数字政府建设，培养高素质人才，以满足各自国家的发展需求。
+
+2027年对两国关系具有特殊意义，届时将迎来两国建立外交关系65周年（1962年9月5日—2027年9月5日）和签署《友好合作条约》50周年（1977年7月18日—2027年7月18日）。两国将协调举办2027年老越团结友好年活动。
+
+坎葆认为，这不仅是颂扬两国特殊关系历史传统的契机，也是加强务实合作、为后代创造更多新成果的机会。
+
+坎葆对双边关系的未来充满信心，认为2027年的各项纪念活动将成为开启新阶段的起点，推动两国开展更加活跃、务实和面向未来的合作，为两国人民带来切实利益，同时为地区和平、稳定与发展作出贡献。
+
+標籤：越南老挝、越老特殊关系、数字时代、老挝驻越南大使、坎葆·恩塔万、第四次工业革命、人口管理和公民身份识别系统、网络安全合作谅解备忘录、越老建交65周年、2027年越老团结友好年
+
+
+---
 ### 期待胡志明市实现突破 提升民众生活质量
 
 *2027-01-01 22:00*
@@ -379,52 +425,6 @@
 五、越南热烈欢迎各位领导人、代表、企业界和国际友人。越南将竭尽全力与APEC其他20个成员经济体共同建设新发展纪元，为了一个开放、活跃、自强与和平的亚太地区，致力于今世后代人民的繁荣。
 
 標籤：APEC领导人会议东道主、2027 APEC、越南党中央总书记、国家主席、苏林、国际融入、新发展纪元、百年战略目标、科学技术、数字化转型
-
-
----
-### 2027年新年伊始，游客纷至胡志明市“开年”
-
-*2027-01-01 11:39｜诗红-黄雄*
-
-众多国内外游客抵达胡志明市新山一机场和昆岛机场，喜迎2027年新年，开启新年之旅。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fkhach-nhan-qua-200tr-5516jpg-1-3951.jpg&q=75"></div><p align="center"><em>胡志明市文体与旅游厅厅长裴佐黄宇向获得价值2亿元特别奖的琳达·麦克唐纳献花祝贺。图：黄雄</em></p>
-
-1月1日上午，胡志明市文体与旅游厅在新山一国际机场T2航站楼为乘坐越南航空公司从英国伦敦起飞、于上午6时10分抵达新山一国际机场的VN50航班的2027年首批游客举行欢迎仪式。
-
-胡志明市文体与旅游厅厅长裴佐黄宇，以及各厅、部门、航空公司和旅游企业代表出席仪式。
-
-今年的欢迎仪式以"一声问候，一份体验"为主题，安排了民族乐器演奏、扇面书法、捏面塑、品尝咖啡和茶点等多项活动，并设有旅游信息服务台，推介明信片、美食护照等。
-
-值此，组委会向首批游客赠送了象征2027年的2027份礼物。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fkhach-hao-huc-xem-nan-to-he-11-9229jpg-3489.jpg&q=75"></div>
-
-﻿游客兴致勃勃地观看艺人捏面塑。图：黄雄
-
-此外，VN50航班上的5名幸运乘客还获得特别旅游体验套餐，奖品总价值高达5亿6000万元。
-
-琳达·麦克唐纳女士对机场内的周到接待和礼物感到惊喜和欣喜。她表示，越南传统文化活动为新年伊始带来了令人印象深刻的体验。而友善与好客正是胡志明市独特的魅力所在。她希望能有更多时间品尝美食，探索这座城市的文化和景点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fdon-khach-11-7938jpg-3263.jpg&q=75"></div>
-
-﻿2027年首批为胡志明市"开年"的国际游客。图：黄雄
-
-胡志明市旅游促进中心主任阮锦秀表示，在两个航空门户同时举行迎宾仪式，是本市推介新发展空间内旅游产品的契机。2027年，旅游业将加大与企连接力度，进一步丰富都市旅游、文化、历史、美食和海岛度假游等体验，从而延长游客停留时间，刺激旅游消费需求。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fso-vhttdl-chuc-mung-5409jpg-1749.jpg&q=75"></div>
-
-﻿胡志明市文体与旅游厅副厅长范辉平向获得越南航空公司礼物的幸运游客献花祝贺。图：黄雄
-
-同在1月1日上午，昆岛机场也举行新年首批游客迎接活动，欢迎乘坐从胡志明市起飞的0V8051航班抵达昆岛的游客，该航班于上午6时05分降落。首批10名乘客及机组人员获赠鲜花和纪念品；所有乘客均获品尝当地特色OCOP产品。在两个航空门户同时举办活动，旨在宣传充满活力的国际都市与富有保护价值的绿色海岛目的地之间的对接。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fcon-dao-5714jpg-3332.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fdon-khach-1771jpg-8396.jpg&q=75"></div>
-
-﻿2027年首批游客抵达昆岛机场欢迎仪式。
-
-標籤：新山一国际机场、昆岛机场、越南航空公司、旅游体验、民族乐器、传统文化、旅游信息、美食、旅游产品、海岛度假
 
 
 ---
@@ -1320,6 +1320,52 @@
 
 
 ---
+### 2027年新年伊始，游客纷至胡志明市“开年”
+
+*2027-01-01 11:39｜诗红-黄雄*
+
+众多国内外游客抵达胡志明市新山一机场和昆岛机场，喜迎2027年新年，开启新年之旅。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fkhach-nhan-qua-200tr-5516jpg-1-3951.jpg&q=75"></div><p align="center"><em>胡志明市文体与旅游厅厅长裴佐黄宇向获得价值2亿元特别奖的琳达·麦克唐纳献花祝贺。图：黄雄</em></p>
+
+1月1日上午，胡志明市文体与旅游厅在新山一国际机场T2航站楼为乘坐越南航空公司从英国伦敦起飞、于上午6时10分抵达新山一国际机场的VN50航班的2027年首批游客举行欢迎仪式。
+
+胡志明市文体与旅游厅厅长裴佐黄宇，以及各厅、部门、航空公司和旅游企业代表出席仪式。
+
+今年的欢迎仪式以"一声问候，一份体验"为主题，安排了民族乐器演奏、扇面书法、捏面塑、品尝咖啡和茶点等多项活动，并设有旅游信息服务台，推介明信片、美食护照等。
+
+值此，组委会向首批游客赠送了象征2027年的2027份礼物。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fkhach-hao-huc-xem-nan-to-he-11-9229jpg-3489.jpg&q=75"></div>
+
+﻿游客兴致勃勃地观看艺人捏面塑。图：黄雄
+
+此外，VN50航班上的5名幸运乘客还获得特别旅游体验套餐，奖品总价值高达5亿6000万元。
+
+琳达·麦克唐纳女士对机场内的周到接待和礼物感到惊喜和欣喜。她表示，越南传统文化活动为新年伊始带来了令人印象深刻的体验。而友善与好客正是胡志明市独特的魅力所在。她希望能有更多时间品尝美食，探索这座城市的文化和景点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fdon-khach-11-7938jpg-3263.jpg&q=75"></div>
+
+﻿2027年首批为胡志明市"开年"的国际游客。图：黄雄
+
+胡志明市旅游促进中心主任阮锦秀表示，在两个航空门户同时举行迎宾仪式，是本市推介新发展空间内旅游产品的契机。2027年，旅游业将加大与企连接力度，进一步丰富都市旅游、文化、历史、美食和海岛度假游等体验，从而延长游客停留时间，刺激旅游消费需求。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fso-vhttdl-chuc-mung-5409jpg-1749.jpg&q=75"></div>
+
+﻿胡志明市文体与旅游厅副厅长范辉平向获得越南航空公司礼物的幸运游客献花祝贺。图：黄雄
+
+同在1月1日上午，昆岛机场也举行新年首批游客迎接活动，欢迎乘坐从胡志明市起飞的0V8051航班抵达昆岛的游客，该航班于上午6时05分降落。首批10名乘客及机组人员获赠鲜花和纪念品；所有乘客均获品尝当地特色OCOP产品。在两个航空门户同时举办活动，旨在宣传充满活力的国际都市与富有保护价值的绿色海岛目的地之间的对接。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fcon-dao-5714jpg-3332.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fdon-khach-1771jpg-8396.jpg&q=75"></div>
+
+﻿2027年首批游客抵达昆岛机场欢迎仪式。
+
+標籤：新山一国际机场、昆岛机场、越南航空公司、旅游体验、民族乐器、传统文化、旅游信息、美食、旅游产品、海岛度假
+
+
+---
 ### The Reverie Saigon 以 "精华荟萃" 礼盒敬献团圆佳节与富贵新春祝福
 
 *2026-12-28 15:04*
@@ -1855,31 +1901,3 @@
 除了在技术应用中强化风险管理外，越南银行业协会副主席兼秘书长陶明秀还认为，各商业银行必须改变治理思维，加强联动与数据共享，在技术开发与应用领域深化合作。
 
 標籤：人工智能、数字员工、越南银行、银行业、国家银行、TPBank、数据治理、风险管理、大数据、云计算
-
-
----
-### 迎接2027年首批新生儿
-
-*2027-01-01 09:07*
-
-2027年伊始的最初几个小时，胡志明市慈裕医院迎来8名新生儿，包括4名男婴和4名女婴，其中5例为自然分娩、3例为剖腹产。新年交替之际响起的阵阵婴儿啼哭声，为各个家庭和医护人员带来欢乐与幸福。
-
-2027年1月1日零时整，胡志明市居民、30岁的阮琼英通过自然分娩迎来首个孩子——一名体重3.8公斤的男婴，成为慈裕医院2027年首位新生儿。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_01%2Fcong-dan-nhi-2027-4679.jpg&q=75"></div>
-
-2027年伊始在慈裕医院通过剖腹产出生的婴儿。（图：成安）
-
-几分钟后，产房里陆续传来新生儿的啼哭声。胡志明市居民、25岁的黎瑞蔷薇于零时01分幸福地迎来首个孩子，一名体重3.5公斤的男婴。黎瑞蔷薇的丈夫、25岁的武大才表示，他最大的心愿就是母子平安。得知母子俩都健康无恙后，他难掩喜悦，连连称赞并鼓励妻子。
-
-新年伊始的几个小时内，来自西宁省、26岁的陈氏美玲也迎来了第二个孩子，一名体重2.3公斤的男婴。她入院约5小时后顺利生产。目睹妻子成功分娩，27岁的丈夫黎明福激动地表示，看到孩子健康出生的幸福，实在难以用言语形容。
-
-零时05分，胡志明市居民、31岁的许小美与丈夫迎来首个孩子，一名体重3.2公斤的健康男婴。许小美的丈夫、现居胡志明市富定坊的28岁黎鸿山难掩激动之情。他表示，夫妻俩期待这一刻已久，孩子恰逢新年出生，是送给家庭的无价礼物。他也向慈裕医院医护人员致以谢意，感谢他们在迎接孩子的过程中给予夫妻俩悉心照顾与陪伴。
-
-在雄王医院，值班组组长黄氏清草医生表示，新年伊始的第一时间，医院迎来了4名新生儿。其中最早出生的是孕妇H.T.C.T.的孩子，于2027年1月1日零时整通过自然分娩出生。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_01%2Fcong-dan-nhi-2027-1-5896.jpg&q=75"></div>
-
-慈裕医院副院长、二级专科医生范清海与医疗团队向陈氏美玲一家赠送礼物。（图：成安）
-
-標籤：胡志明市、新生儿、慈裕医院、2027年新生儿、男婴、女婴、自然分娩、雄王医院

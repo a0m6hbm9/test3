@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2027-01-01T22:20:53+00:00</updated>
+  <updated>2027-01-01T23:06:33+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cv4gg681zw37o</id>
+    <title>Staff temporarily pulled out of UK embassy in Iran, says Foreign Office</title>
+    <updated>2027-01-01T23:06:33+00:00</updated>
+    <content type="html"><![CDATA[<p>The move came before reports in Iran of explosions in cities across the country on Friday night.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cv4gg681zw37o"/>
+    <summary>The move came before reports in Iran of explosions in cities across the country on Friday night.</summary>
+    <published>2027-01-01T23:06:33+00:00</published>
+  </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo</id>
     <title>Storm Eric brings snow and ice for parts of the UK</title>
@@ -49,16 +59,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c94ggked2rzjo"/>
     <summary>The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.</summary>
     <published>2027-01-01T18:18:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cv4gg681zw37o</id>
-    <title>Staff temporarily pulled out of UK embassy in Iran, says Foreign Office</title>
-    <updated>2027-01-01T20:52:08+00:00</updated>
-    <content type="html"><![CDATA[<p>US President Donald Trump has said there was "nothing imminent" planned against Iran following reports he was considering renewed strikes against the country.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cv4gg681zw37o"/>
-    <summary>US President Donald Trump has said there was "nothing imminent" planned against Iran following reports he was considering renewed strikes against the country.</summary>
-    <published>2027-01-01T20:52:08+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmx22q790zl6o</id>
@@ -109,16 +109,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o"/>
     <summary>There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.</summary>
     <published>2027-01-01T22:20:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo</id>
-    <title>Lifelong smoking ban for under-18s starts in UK</title>
-    <updated>2027-01-01T00:03:29+00:00</updated>
-    <content type="html"><![CDATA[<p>Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo"/>
-    <summary>Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.</summary>
-    <published>2027-01-01T00:03:29+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cwj0092nq370o</id>
@@ -181,6 +171,16 @@
     <published>2027-01-01T20:38:39+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cvwy0dr4rrwko</id>
+    <title>Five-year-old boy dies in parents' arms after developing sepsis</title>
+    <updated>2027-01-01T21:48:58+00:00</updated>
+    <content type="html"><![CDATA[<p>Archer Silver, from Wrexham, was diagnosed with sepsis and type 1 diabetes after having a mild fever.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cvwy0dr4rrwko"/>
+    <summary>Archer Silver, from Wrexham, was diagnosed with sepsis and type 1 diabetes after having a mild fever.</summary>
+    <published>2027-01-01T21:48:58+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o</id>
     <title>Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73</title>
     <updated>2027-01-01T13:48:33+00:00</updated>
@@ -229,16 +229,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c3dxxkr5780ro"/>
     <summary>Marching bands, samba dancers and the Teletubbies parade through central London on New Year's Day.</summary>
     <published>2027-01-01T15:23:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c9144xpyk8rjo</id>
-    <title>'Christmas ruined' after woman's car locked in car park</title>
-    <updated>2027-01-01T07:26:56+00:00</updated>
-    <content type="html"><![CDATA[<p>A woman was unable to visit her mother on Christmas Day after her car was trapped in a car park.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c9144xpyk8rjo"/>
-    <summary>A woman was unable to visit her mother on Christmas Day after her car was trapped in a car park.</summary>
-    <published>2027-01-01T07:26:56+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c920x27re746o</id>
@@ -299,6 +289,36 @@
     <link href="https://www.bbc.co.uk/iplayer/episode/m00359jb"/>
     <summary>A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome’s glory</summary>
     <published>2026-12-11T23:18:20+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no</id>
+    <title>My family received death threats - Calvert-Lewin</title>
+    <updated>2027-01-01T23:00:55+00:00</updated>
+    <content type="html"><![CDATA[<p>Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no"/>
+    <summary>Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.</summary>
+    <published>2027-01-01T23:00:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o</id>
+    <title>Littler to face Humphries in huge semi-final clash</title>
+    <updated>2027-01-01T22:49:28+00:00</updated>
+    <content type="html"><![CDATA[<p>Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o"/>
+    <summary>Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.</summary>
+    <published>2027-01-01T22:49:28+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o</id>
+    <title>Leeds beat struggling Everton to jump into top four</title>
+    <updated>2027-01-01T22:39:12+00:00</updated>
+    <content type="html"><![CDATA[<p>Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o"/>
+    <summary>Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes.</summary>
+    <published>2027-01-01T22:39:12+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo</id>

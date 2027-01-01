@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2027-01-01T20:48:00+00:00</updated>
+  <updated>2027-01-01T22:46:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/iran-explosions-hit-tehran-mashhad-state-media/a-80333203?maca=en-rss-en-all-1573-rdf</id>
+    <title>Iran: Explosions hit Tehran, Mashhad — state media</title>
+    <updated>2027-01-01T22:46:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Blasts have been reported in Iran's capital and second-largest city. The explosions come amid rising tensions between the US and Iran.
+</p>]]></content>
+    <link href="https://www.dw.com/en/iran-explosions-hit-tehran-mashhad-state-media/a-80333203?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Blasts have been reported in Iran's capital and second-largest city. The explosions come amid rising tensions between the US and Iran.</summary>
+    <category term="News"/>
+    <published>2027-01-01T22:46:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/severe-storm-washes-out-new-year-celebrations-across-california/a-80333176?maca=en-rss-en-all-1573-rdf</id>
+    <title>Severe storm washes out New Year celebrations across California</title>
+    <updated>2027-01-01T22:38:00+00:00</updated>
+    <content type="html"><![CDATA[<p>A powerful storm battered California, triggering flash floods, mudslides, power outages and heavy snowfall. The extreme weather has also forced the unprecedented postponement of the Rose Bowl Game and its annual parade.
+</p>]]></content>
+    <link href="https://www.dw.com/en/severe-storm-washes-out-new-year-celebrations-across-california/a-80333176?maca=en-rss-en-all-1573-rdf"/>
+    <summary>A powerful storm battered California, triggering flash floods, mudslides, power outages and heavy snowfall. The extreme weather has also forced the unprecedented postponement of the Rose Bowl Game and its annual parade.</summary>
+    <category term="News"/>
+    <published>2027-01-01T22:38:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/cuba-marks-revolution-anniversary-amid-questions-over-us-strikes/a-80332345?maca=en-rss-en-all-1573-rdf</id>
     <title>Cuba marks revolution anniversary amid questions over US strikes</title>
@@ -207,17 +229,6 @@
     <summary>The aviation safety bill is a direct response to a midair collision over the Potomac River near Washington in 2025 that killed all 67 people aboard the two aircraft.</summary>
     <category term="News"/>
     <published>2026-12-31T16:18:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-all-1573-rdf</id>
-    <title>After US airstrikes, an uneasy calm in Havana</title>
-    <updated>2026-12-31T15:46:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The markets are open, cafes are busy, and Havana appears calm. But after US airstrikes, fear hangs over Cuba's capital. Will Trump strike again, or can diplomacy prevent further escalation?
-</p>]]></content>
-    <link href="https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The markets are open, cafes are busy, and Havana appears calm. But after US airstrikes, fear hangs over Cuba's capital. Will Trump strike again, or can diplomacy prevent further escalation?</summary>
-    <category term="World"/>
-    <published>2026-12-31T15:46:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/the-world-celebrates-beethoven-s-bicentennial/a-80278947?maca=en-rss-en-all-1573-rdf</id>
@@ -1098,16 +1109,5 @@
     <summary>Inflation in the eurozone and the United States has remained high, forcing the European Central Bank and the Federal Reserve to balance efforts to bring it back to target without slowing economic growth.</summary>
     <category term="Business"/>
     <published>2026-12-08T10:52:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/why-fields-medal-winner-peter-scholze-refuses-to-use-ai/a-80061029?maca=en-rss-en-all-1573-rdf</id>
-    <title>Why Fields Medal winner Peter Scholze refuses to use AI</title>
-    <updated>2026-12-08T07:40:00+00:00</updated>
-    <content type="html"><![CDATA[<p>AI systems are now producing proposed proofs for some of mathematics' hardest problems. Fields Medal winner Peter Scholze says he has never typed a prompt. He explains why, and what he thinks the machines are missing.
-</p>]]></content>
-    <link href="https://www.dw.com/en/why-fields-medal-winner-peter-scholze-refuses-to-use-ai/a-80061029?maca=en-rss-en-all-1573-rdf"/>
-    <summary>AI systems are now producing proposed proofs for some of mathematics' hardest problems. Fields Medal winner Peter Scholze says he has never typed a prompt. He explains why, and what he thinks the machines are missing.</summary>
-    <category term="Science"/>
-    <published>2026-12-08T07:40:00+00:00</published>
   </entry>
 </feed>

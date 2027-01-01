@@ -1,3 +1,63 @@
+### These kelpies and their owners are training for success
+
+*2027-01-01 23:00｜Emily Doak*
+
+On the vast pastoral stations of the New South Wales Riverina, good working dogs are vital, as are staff who can use them.
+
+標籤：Livestock Farming、Dogs
+
+
+---
+### Fake reviews can sound more human than human. Here's how to spot them
+
+*2027-01-01 23:00*
+
+Generative AI models can produce persuasive reviews in seconds. They can add enthusiasm, everyday language and even spelling mistakes. The familiar signs of a human voice no longer guarantee that it is based on a human experience.
+
+標籤：Internet Culture、Science and Technology、Internet
+
+
+---
+### Alcaraz 'feeling ready' to defend Australian Open crown
+
+*2027-01-01 22:46*
+
+Carlos Alcaraz plays down concerns over a right-knee ailment and believes his Australian Open defence is right on course.
+
+標籤：Tennis、Sport
+
+
+---
+### UK enacts groundbreaking law to create smoke-free generation
+
+*2027-01-01 22:43*
+
+The UK has rung in the new year with a law to snuff out smoking for an entire generation and those who follow. It is only the second country to introduce such a ban.
+
+標籤：Smoking、Health Policy
+
+
+---
+### Why Adelaide 36ers' shock coaching call is paying dividends
+
+*2027-01-01 22:40｜Sophie Holder*
+
+Adelaide has managed four wins from four under new coach Marko Marinović. With 11 games left, the 36ers are in a race against the clock to prove sacking Trevor Gleeson was the right call.
+
+標籤：NBL、Basketball、Sports Coaching
+
+
+---
+### Unlikely friends with a pigeon 'obsession' hope to get club off the ground
+
+*2027-01-01 22:38｜Fia Walsh*
+
+While the number of pigeon fanciers is dwindling across the nation, two unlikely friends are hoping to establish an official club in the Northern Territory to spread the good word about the birds.
+
+標籤：Birds、Human Interest、Lifestyle and Leisure、Hobbies
+
+
+---
 ### Dual tropical systems form near Queensland as weekend storms expected
 
 *2027-01-01 21:33｜Hannah Walsh and Lachlan Ford*
@@ -8,7 +68,7 @@ Cape York in Far North Queensland is flanked by two tropical systems that could 
 
 
 ---
-### Canberra orchestra program connecting generations through music
+### Orchestra mentoring program helping aspiring soloist 'realise her dream'
 
 *2027-01-01 21:24｜Caitlin Maloney*
 
@@ -38,7 +98,7 @@ The Oggin Cup is a race within a race — it's the army versus the navy. And thi
 
 
 ---
-### Brisbane International to carry on during Olympic redevelopment
+### Brisbane International 'knocking on the door' to level up
 
 *2027-01-01 21:06｜Jessica Stewart*
 
@@ -180,66 +240,6 @@ From going behind the scenes on a cruise ship to wielding a fire hose solo, Dr K
 
 *2027-01-01 18:00｜Sara Tomevska*
 
-Australians with anxiety and depression are getting record-high supports, but huge gap remains for complex mental illness.
+Australians with anxiety and depression are getting record-high supports, but a huge gap remains for complex mental illness.
 
 標籤：Mental Health、Federal Government、Government and Politics、Federal Parliament
-
-
----
-### Australians are flying to China to spend thousands furnishing their homes
-
-*2027-01-01 18:00｜Xiaoning Mo*
-
-It is cheap, customisable, and made thousands of kilometres away. Are there any drawbacks for Australians turning to China to furnish their homes?
-
-標籤：Consumer Protection、Retail Industry、Travel and Tourism、Small Businesses、Design、Lifestyle and Leisure
-
-
----
-### Taiwan urges peace as Xi pushes reunification in new year address
-
-*2027-01-01 15:48*
-
-Taiwan president's plea to maintain the status quo comes after Chinese President Xi Jinping called for peaceful reunification and for Taiwanese people to join the cause.
-
-標籤：World Politics
-
-
----
-### Woman and child among 18 killed in Gaza strikes, officials say
-
-*2027-01-01 09:58*
-
-Near-daily Israeli attacks in Gaza have continued ​since Israeli Prime Minister Gadi Eisenkot took office on December 10.
-
-標籤：Unrest, Conflict and War
-
-
----
-### PM praises 'terrific' Pat Cummins for 68-minute sandpaper press conference
-
-*2027-01-01 08:50*
-
-Anthony Albanese has praised Pat Cummins's handling of the ball-tampering furore, with the prime minister labelling his 68-minute press conference as "extraordinary" and his leadership "terrific".
-
-標籤：Cricket、Sport
-
-
----
-### Police investigate hospital 'incident' that left nine staff members unwell
-
-*2027-01-01 08:30｜Thomas Kelsall*
-
-SA Health says it has supplied items to police for forensic testing after an incident at Mount Barker Hospital last month left nine staff members unwell.
-
-標籤：Health
-
-
----
-### Carlton legend Rod Ashman dies aged 72
-
-*2027-01-01 08:29*
-
-Dual-premiership winner Dean Rodney Ashman, known as Rod, has died aged 72.
-
-標籤：AFL、Sport、Australian Rules Football

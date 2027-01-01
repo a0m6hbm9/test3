@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2027-01-01T21:33:22+00:00</updated>
+  <updated>2027-01-01T23:00:32+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,91 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-02/stock-dog-apprentice-program-builds-skills-and-social-connection/107442604</id>
+    <title>These kelpies and their owners are training for success</title>
+    <updated>2027-01-01T23:00:32+00:00</updated>
+    <author>
+      <name>Emily Doak</name>
+    </author>
+    <content type="html"><![CDATA[<p>On the vast pastoral stations of the New South Wales Riverina, good working dogs are vital, as are staff who can use them.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-02/stock-dog-apprentice-program-builds-skills-and-social-connection/107442604"/>
+    <summary>On the vast pastoral stations of the New South Wales Riverina, good working dogs are vital, as are staff who can use them.</summary>
+    <category term="Livestock Farming"/>
+    <category term="Dogs"/>
+    <published>2027-01-01T23:00:32+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-02/bots-are-writing-5-star-reviews-how-to-spot-the-fakes/107547752</id>
+    <title>Fake reviews can sound more human than human. Here's how to spot them</title>
+    <updated>2027-01-01T23:00:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Generative AI models can produce persuasive reviews in seconds. They can add enthusiasm, everyday language and even spelling mistakes. The familiar signs of a human voice no longer guarantee that it is based on a human experience.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-02/bots-are-writing-5-star-reviews-how-to-spot-the-fakes/107547752"/>
+    <summary>Generative AI models can produce persuasive reviews in seconds. They can add enthusiasm, everyday language and even spelling mistakes. The familiar signs of a human voice no longer guarantee that it is based on a human experience.</summary>
+    <category term="Internet Culture"/>
+    <category term="Science and Technology"/>
+    <category term="Internet"/>
+    <published>2027-01-01T23:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-02/carlos-alcaraz-feeling-ready-to-defend-open-crown/107551050</id>
+    <title>Alcaraz 'feeling ready' to defend Australian Open crown</title>
+    <updated>2027-01-01T22:46:40+00:00</updated>
+    <content type="html"><![CDATA[<p>Carlos Alcaraz plays down concerns over a right-knee ailment and believes his Australian Open defence is right on course.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-02/carlos-alcaraz-feeling-ready-to-defend-open-crown/107551050"/>
+    <summary>Carlos Alcaraz plays down concerns over a right-knee ailment and believes his Australian Open defence is right on course.</summary>
+    <category term="Tennis"/>
+    <category term="Sport"/>
+    <published>2027-01-01T22:46:40+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-02/uk-generational-tobacco-cigarette-smoking-ban-explained/107551084</id>
+    <title>UK enacts groundbreaking law to create smoke-free generation</title>
+    <updated>2027-01-01T22:43:14+00:00</updated>
+    <content type="html"><![CDATA[<p>The UK has rung in the new year with a law to snuff out smoking for an entire generation and those who follow. It is only the second country to introduce such a ban.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-02/uk-generational-tobacco-cigarette-smoking-ban-explained/107551084"/>
+    <summary>The UK has rung in the new year with a law to snuff out smoking for an entire generation and those who follow. It is only the second country to introduce such a ban.</summary>
+    <category term="Smoking"/>
+    <category term="Health Policy"/>
+    <published>2027-01-01T22:43:14+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-02/adelaide-36ers-under-new-coach-marko-marinovic/107547916</id>
+    <title>Why Adelaide 36ers' shock coaching call is paying dividends</title>
+    <updated>2027-01-01T22:40:58+00:00</updated>
+    <author>
+      <name>Sophie Holder</name>
+    </author>
+    <content type="html"><![CDATA[<p>Adelaide has managed four wins from four under new coach Marko Marinović. With 11 games left, the 36ers are in a race against the clock to prove sacking Trevor Gleeson was the right call.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-02/adelaide-36ers-under-new-coach-marko-marinovic/107547916"/>
+    <summary>Adelaide has managed four wins from four under new coach Marko Marinović. With 11 games left, the 36ers are in a race against the clock to prove sacking Trevor Gleeson was the right call.</summary>
+    <category term="NBL"/>
+    <category term="Basketball"/>
+    <category term="Sports Coaching"/>
+    <published>2027-01-01T22:40:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-02/nt-pigeon-racing-enthusiasts-hope-to-establish-official-club/107543802</id>
+    <title>Unlikely friends with a pigeon 'obsession' hope to get club off the ground</title>
+    <updated>2027-01-01T22:38:03+00:00</updated>
+    <author>
+      <name>Fia Walsh</name>
+    </author>
+    <content type="html"><![CDATA[<p>While the number of pigeon fanciers is dwindling across the nation, two unlikely friends are hoping to establish an official club in the Northern Territory to spread the good word about the birds.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-02/nt-pigeon-racing-enthusiasts-hope-to-establish-official-club/107543802"/>
+    <summary>While the number of pigeon fanciers is dwindling across the nation, two unlikely friends are hoping to establish an official club in the Northern Territory to spread the good word about the birds.</summary>
+    <category term="Birds"/>
+    <category term="Human Interest"/>
+    <category term="Lifestyle and Leisure"/>
+    <category term="Hobbies"/>
+    <published>2027-01-01T22:38:03+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-02/two-potential-lows-forming-either-side-qld-cape-york/107549636</id>
     <title>Dual tropical systems form near Queensland as weekend storms expected</title>
@@ -27,7 +112,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-02/act-orchestra-program-connecting-generations-through-music/107526944</id>
-    <title>Canberra orchestra program connecting generations through music</title>
+    <title>Orchestra mentoring program helping aspiring soloist 'realise her dream'</title>
     <updated>2027-01-01T21:24:11+00:00</updated>
     <author>
       <name>Caitlin Maloney</name>
@@ -71,7 +156,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-02/brisbane-international-olympic-redevelopments/107523946</id>
-    <title>Brisbane International to carry on during Olympic redevelopment</title>
+    <title>Brisbane International 'knocking on the door' to level up</title>
     <updated>2027-01-01T21:06:30+00:00</updated>
     <author>
       <name>Jessica Stewart</name>
@@ -286,94 +371,14 @@
     <author>
       <name>Sara Tomevska</name>
     </author>
-    <content type="html"><![CDATA[<p>Australians with anxiety and depression are getting record-high supports, but huge gap remains for complex mental illness.
+    <content type="html"><![CDATA[<p>Australians with anxiety and depression are getting record-high supports, but a huge gap remains for complex mental illness.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2027-01-02/record-number-australians-seek-mental-health-support/107528846"/>
-    <summary>Australians with anxiety and depression are getting record-high supports, but huge gap remains for complex mental illness.</summary>
+    <summary>Australians with anxiety and depression are getting record-high supports, but a huge gap remains for complex mental illness.</summary>
     <category term="Mental Health"/>
     <category term="Federal Government"/>
     <category term="Government and Politics"/>
     <category term="Federal Parliament"/>
     <published>2027-01-01T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-02/australians-turn-to-china-to-buy-furniture-direct/107443080</id>
-    <title>Australians are flying to China to spend thousands furnishing their homes</title>
-    <updated>2027-01-01T18:00:00+00:00</updated>
-    <author>
-      <name>Xiaoning Mo</name>
-    </author>
-    <content type="html"><![CDATA[<p>It is cheap, customisable, and made thousands of kilometres away. Are there any drawbacks for Australians turning to China to furnish their homes?
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-02/australians-turn-to-china-to-buy-furniture-direct/107443080"/>
-    <summary>It is cheap, customisable, and made thousands of kilometres away. Are there any drawbacks for Australians turning to China to furnish their homes?</summary>
-    <category term="Consumer Protection"/>
-    <category term="Retail Industry"/>
-    <category term="Travel and Tourism"/>
-    <category term="Small Businesses"/>
-    <category term="Design"/>
-    <category term="Lifestyle and Leisure"/>
-    <published>2027-01-01T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-02/taiwan-president-calls-for-peace-as-china-urges-reunification/107550894</id>
-    <title>Taiwan urges peace as Xi pushes reunification in new year address</title>
-    <updated>2027-01-01T15:48:22+00:00</updated>
-    <content type="html"><![CDATA[<p>Taiwan president's plea to maintain the status quo comes after Chinese President Xi Jinping called for peaceful reunification and for Taiwanese people to join the cause.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-02/taiwan-president-calls-for-peace-as-china-urges-reunification/107550894"/>
-    <summary>Taiwan president's plea to maintain the status quo comes after Chinese President Xi Jinping called for peaceful reunification and for Taiwanese people to join the cause.</summary>
-    <category term="World Politics"/>
-    <published>2027-01-01T15:48:22+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/fresh-strikes-in-gaza-city-12-killed/107550508</id>
-    <title>Woman and child among 18 killed in Gaza strikes, officials say</title>
-    <updated>2027-01-01T09:58:48+00:00</updated>
-    <content type="html"><![CDATA[<p>Near-daily Israeli attacks in Gaza have continued ​since Israeli Prime Minister Gadi Eisenkot took office on December 10.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/fresh-strikes-in-gaza-city-12-killed/107550508"/>
-    <summary>Near-daily Israeli attacks in Gaza have continued ​since Israeli Prime Minister Gadi Eisenkot took office on December 10.</summary>
-    <category term="Unrest, Conflict and War"/>
-    <published>2027-01-01T09:58:48+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/anthony-albanese-praises-terrific-pat-cummins/107550476</id>
-    <title>PM praises 'terrific' Pat Cummins for 68-minute sandpaper press conference</title>
-    <updated>2027-01-01T08:50:55+00:00</updated>
-    <content type="html"><![CDATA[<p>Anthony Albanese has praised Pat Cummins's handling of the ball-tampering furore, with the prime minister labelling his 68-minute press conference as "extraordinary" and his leadership "terrific".
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/anthony-albanese-praises-terrific-pat-cummins/107550476"/>
-    <summary>Anthony Albanese has praised Pat Cummins's handling of the ball-tampering furore, with the prime minister labelling his 68-minute press conference as "extraordinary" and his leadership "terrific".</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2027-01-01T08:50:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/mount-barker-hospital-incident-staff-ill/107550440</id>
-    <title>Police investigate hospital 'incident' that left nine staff members unwell</title>
-    <updated>2027-01-01T08:30:58+00:00</updated>
-    <author>
-      <name>Thomas Kelsall</name>
-    </author>
-    <content type="html"><![CDATA[<p>SA Health says it has supplied items to police for forensic testing after an incident at Mount Barker Hospital last month left nine staff members unwell.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/mount-barker-hospital-incident-staff-ill/107550440"/>
-    <summary>SA Health says it has supplied items to police for forensic testing after an incident at Mount Barker Hospital last month left nine staff members unwell.</summary>
-    <category term="Health"/>
-    <published>2027-01-01T08:30:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/carlton-legend-rod-ashman-dies-aged-72/107550460</id>
-    <title>Carlton legend Rod Ashman dies aged 72</title>
-    <updated>2027-01-01T08:29:13+00:00</updated>
-    <content type="html"><![CDATA[<p>Dual-premiership winner Dean Rodney Ashman, known as Rod, has died aged 72.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/carlton-legend-rod-ashman-dies-aged-72/107550460"/>
-    <summary>Dual-premiership winner Dean Rodney Ashman, known as Rod, has died aged 72.</summary>
-    <category term="AFL"/>
-    <category term="Sport"/>
-    <category term="Australian Rules Football"/>
-    <published>2027-01-01T08:29:13+00:00</published>
   </entry>
 </feed>

@@ -1,3 +1,23 @@
+### Iran: Explosions hit Tehran, Mashhad — state media
+
+*2027-01-01 22:46*
+
+Blasts have been reported in Iran's capital and second-largest city. The explosions come amid rising tensions between the US and Iran.
+
+標籤：News
+
+
+---
+### Severe storm washes out New Year celebrations across California
+
+*2027-01-01 22:38*
+
+A powerful storm battered California, triggering flash floods, mudslides, power outages and heavy snowfall. The extreme weather has also forced the unprecedented postponement of the Rose Bowl Game and its annual parade.
+
+標籤：News
+
+
+---
 ### Cuba marks revolution anniversary amid questions over US strikes
 
 *2027-01-01 20:48*
@@ -175,16 +195,6 @@ A growing start-up sector and rising investment have yet to make India a major f
 The aviation safety bill is a direct response to a midair collision over the Potomac River near Washington in 2025 that killed all 67 people aboard the two aircraft.
 
 標籤：News
-
-
----
-### After US airstrikes, an uneasy calm in Havana
-
-*2026-12-31 15:46*
-
-The markets are open, cafes are busy, and Havana appears calm. But after US airstrikes, fear hangs over Cuba's capital. Will Trump strike again, or can diplomacy prevent further escalation?
-
-標籤：World
 
 
 ---
@@ -485,13 +495,3 @@ Many German state governments have large budget deficits, and they are raising t
 A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.
 
 標籤：World
-
-
----
-### Spending Christmas alone: How loneliness affects us
-
-*2026-12-23 08:37*
-
-Being lonely is never easy, but it can be especially painful at Christmas. DW has been finding out how loneliness affects us, and what we can do about it.
-
-標籤：Germany

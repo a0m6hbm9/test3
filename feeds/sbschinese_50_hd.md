@@ -10,7 +10,7 @@
 
 Published 1 January 2027 2:59 pm
 
-Updated 18 hrs ago, 3:05 pm
+Updated 19 hrs ago, 3:05 pm
 
 澳洲人仍然計劃前往峇里島及東京等熱門旅遊勝地，但旅遊公司表示，2027 年澳洲人對一些遠離傳統旅遊路線的目的地，興趣增長最為迅速。
 
@@ -104,7 +104,7 @@ Intrepid 的預訂數據亦顯示，非傳統旅遊目的地日益受歡迎，�
 
 Published 1 January 2027 12:08 pm
 
-Updated 20 hrs ago, 1:02 pm
+Updated 21 hrs ago, 1:02 pm
 
 澳洲 Flinders University 一名心理學家表示，目標的規模、周詳的計劃及切合個人需要，是元旦煙花過後仍能堅持實踐新年目標的關鍵。
 
@@ -168,7 +168,7 @@ Flinders University 心理學家兼作家弗伯博士 (Dr Gareth Furber) 表示�
 
 Published 1 January 2027 10:45 am
 
-Updated 21 hrs ago, 12:05 pm
+Updated 22 hrs ago, 12:05 pm
 
 美國政界人士早前就國家安全及就業問題敲響警鐘，美國總統特朗普 (Donald Trump) 於澳洲東部夏令時間周四簽署法案，禁止中國汽車進入美國市場至少至 2042 年。
 
@@ -595,6 +595,32 @@ Published 8 December 2026 5:26 pm
 中國外交部發言人毛寧在當天的例行記者會，回應澳廣提問時表示不了解相關情況，但「中方一貫反對以間諜活動為由抹黑中國」。
 
 自 2018 年以來，澳洲聯邦警察已對八人提出外國干預罪名起訴，其中兩人被定罪，四人仍在候審，一人刑滿獲釋。
+
+
+---
+### Chemist Warehouse 遭网络攻击网站关闭
+
+*2027-01-02 09:23*
+
+澳大利亚大型连锁药房Chemist Warehouse确认，在最新一起针对澳大利亚商家的网络黑客攻击事件中，约有4300名顾客的个人信息遭到非法获取。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2Fchemist-2415294_960_720_0.jpeg&q=75"></div><p align="center"><em>Chemist</em></p>
+
+Chemist Source: Pixabay
+
+Published 2 January 2027 9:23 am
+
+Updated 38 min ago, 9:33 am
+
+睡衣品牌Peter Alexander、文具及配饰品牌Smiggle，以及汽车轮胎和维修服务企业MyCar Tyre and Auto，近几天也相继报告发生了数据泄露事件。
+
+有关方面建议企业减少储存的客户个人信息，这样一旦遭遇网络攻击，需要保护的数据也就相应减少。
+
+此前影响澳大利亚零售巨头Woolworths的网络安全事件，已导致这家大型超市集团损失约10亿澳元的销售额。
+
+营销专家马迪根（Dee Madigan）在接受九频道电视台采访时表示，现在商家在完成一笔购物交易时，往往要求顾客提供过多的个人信息。
+
+“很显然，如果是网上送货，你需要知道顾客的地址。但除此之外，你们需要从顾客那里获取那么多的信息吗？我们可能会看到商家开始要求顾客提供更少的个人信息，因为这样他们需要负责保护的信息也就减少了。”
 
 
 ---

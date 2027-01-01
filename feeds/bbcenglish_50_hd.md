@@ -1,3 +1,11 @@
+### Staff temporarily pulled out of UK embassy in Iran, says Foreign Office
+
+*2027-01-01 23:06*
+
+The move came before reports in Iran of explosions in cities across the country on Friday night.
+
+
+---
 ### Storm Eric brings snow and ice for parts of the UK
 
 *2027-01-01 19:31*
@@ -27,14 +35,6 @@ BBC correspondent Will Grant sees inside the destroyed Cuban military facility a
 *2027-01-01 18:18*
 
 The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.
-
-
----
-### Staff temporarily pulled out of UK embassy in Iran, says Foreign Office
-
-*2027-01-01 20:52*
-
-US President Donald Trump has said there was "nothing imminent" planned against Iran following reports he was considering renewed strikes against the country.
 
 
 ---
@@ -75,14 +75,6 @@ Police make five arrests in connection with the crash in the early hours of New 
 *2027-01-01 22:20*
 
 There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.
-
-
----
-### Lifelong smoking ban for under-18s starts in UK
-
-*2027-01-01 00:03*
-
-Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.
 
 
 ---
@@ -134,6 +126,14 @@ The blast, which appears to be accidental according to authorities, happened in 
 
 
 ---
+### Five-year-old boy dies in parents' arms after developing sepsis
+
+*2027-01-01 21:48*
+
+Archer Silver, from Wrexham, was diagnosed with sepsis and type 1 diabetes after having a mild fever.
+
+
+---
 ### Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73
 
 *2027-01-01 13:48*
@@ -171,14 +171,6 @@ Another man is in hospital in a serious condition, while a woman suffered injuri
 *2027-01-01 15:23*
 
 Marching bands, samba dancers and the Teletubbies parade through central London on New Year's Day.
-
-
----
-### 'Christmas ruined' after woman's car locked in car park
-
-*2027-01-01 07:26*
-
-A woman was unable to visit her mother on Christmas Day after her car was trapped in a car park.
 
 
 ---
@@ -227,6 +219,30 @@ It’s a showstopper! Spectacular performances and a previously unseen treat fro
 *2026-12-11 23:18*
 
 A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome’s glory
+
+
+---
+### My family received death threats - Calvert-Lewin
+
+*2027-01-01 23:00*
+
+Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.
+
+
+---
+### Littler to face Humphries in huge semi-final clash
+
+*2027-01-01 22:49*
+
+Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.
+
+
+---
+### Leeds beat struggling Everton to jump into top four
+
+*2027-01-01 22:39*
+
+Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes.
 
 
 ---

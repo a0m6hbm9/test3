@@ -186,34 +186,6 @@ MCMC表示，这项年龄验证措施也是落实儿童保护守则（CPC）的�
 
 
 ---
-### Tiada lesen dan cukai jalan, penunggang motosikal bahayakan isteri, bayi
-
-*2026-12-31 23:27｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20270101-PERAI-TVS-MOTOSIKAL-BAHAYA.jpg&q=75"></div>
-
-PERAI, 1 Jan: Hasrat pasangan suami isteri muda membawa bayi mereka meraikan ambang Tahun Baharu terbantut apabila motosikal dinaiki mereka disita Jabatan Pengangkutan Jalan (JPJ) dalam operasi di Plaza Tol Jambatan Pulau Pinang dekat sini malam tadi.
-
-Tindakan itu diambil selepas JPJ mendapati motosikal yang dinaiki mereka sejauh kira-kira 60 kilometer dari Gurun, Kedah berkenaan tiada cukai jalan dan insurans sejak dua tahun lalu, selain penunggangnya tidak mempunyai lesen memandu.
-
-Pengarah JPJ Pulau Pinang, Zulkifly Ismail berkata, tindakan penunggang lelaki berusia 20-an itu bukan sahaja membahayakan dirinya sendiri, malah keselamatan isteri dan bayi mereka yang berusia setahun.
-
-Menurutnya, lelaki terbabit tidak mempunyai lesen memandu kerana disenarai hitam berikutan kegagalannya menjelaskan saman tertunggak sebelum ini.
-
-“Mereka mendakwa mahu bersiar-siar di Pulau Pinang pada malam Tahun Baharu, namun perjalanan yang agak jauh dari Gurun dengan motosikal yang tiada cukai jalan dan perlindungan insurans, sambil membawa bayi kecil adalah tindakan yang berbahaya.
-
-“Kita telah menyita motosikal itu yang didakwa milik arwah bapanya berikutan cukai jalan telah tamat tempoh pada 2025,” katanya.
-
-Beliau berkata demikian kepada pemberita semasa meninjau pelaksanaan Ops Khas Motosikal Ambang Tahun Baharu 2027.
-
-Sementara itu, Zulkifly berkata, dalam operasi itu, pihaknya telah melakukan pemeriksaan ke atas 1,734 buah motosikal.
-
-“Sebanyak 524 buah motosikal diambil tindakan, dengan kesalahan paling tinggi ialah tiada lesen memandu iaitu 140 kes, tidak mempamerkan lesen percubaan (56), tiada cukai jalan (34) dan tiada perlindungan insurans (32).
-
-“Selain itu, 387 notis dikeluarkan, manakala empat penunggang ditahan Agensi Antidadah Kebangsaan (AADK) kerana disyaki positif dadah,” katanya. – TVS
-
-
----
 ### 砂元首吁珍惜多元优势 共筑砂美好未来
 
 *2027-01-01 03:39｜Siaw Yan*
@@ -241,6 +213,34 @@ Sementara itu, Zulkifly berkata, dalam operasi itu, pihaknya telah melakukan pem
 展望2027年，他呼吁全体砂拉越人民继续加强团结与合作，共同维护和平稳定。
 
 他希望，全民携手合作的精神能继续成为砂发展的基础，为当代及未来世代建设更加进步、繁荣与安宁的砂拉越。
+
+
+---
+### Tiada lesen dan cukai jalan, penunggang motosikal bahayakan isteri, bayi
+
+*2026-12-31 23:27｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20270101-PERAI-TVS-MOTOSIKAL-BAHAYA.jpg&q=75"></div>
+
+PERAI, 1 Jan: Hasrat pasangan suami isteri muda membawa bayi mereka meraikan ambang Tahun Baharu terbantut apabila motosikal dinaiki mereka disita Jabatan Pengangkutan Jalan (JPJ) dalam operasi di Plaza Tol Jambatan Pulau Pinang dekat sini malam tadi.
+
+Tindakan itu diambil selepas JPJ mendapati motosikal yang dinaiki mereka sejauh kira-kira 60 kilometer dari Gurun, Kedah berkenaan tiada cukai jalan dan insurans sejak dua tahun lalu, selain penunggangnya tidak mempunyai lesen memandu.
+
+Pengarah JPJ Pulau Pinang, Zulkifly Ismail berkata, tindakan penunggang lelaki berusia 20-an itu bukan sahaja membahayakan dirinya sendiri, malah keselamatan isteri dan bayi mereka yang berusia setahun.
+
+Menurutnya, lelaki terbabit tidak mempunyai lesen memandu kerana disenarai hitam berikutan kegagalannya menjelaskan saman tertunggak sebelum ini.
+
+“Mereka mendakwa mahu bersiar-siar di Pulau Pinang pada malam Tahun Baharu, namun perjalanan yang agak jauh dari Gurun dengan motosikal yang tiada cukai jalan dan perlindungan insurans, sambil membawa bayi kecil adalah tindakan yang berbahaya.
+
+“Kita telah menyita motosikal itu yang didakwa milik arwah bapanya berikutan cukai jalan telah tamat tempoh pada 2025,” katanya.
+
+Beliau berkata demikian kepada pemberita semasa meninjau pelaksanaan Ops Khas Motosikal Ambang Tahun Baharu 2027.
+
+Sementara itu, Zulkifly berkata, dalam operasi itu, pihaknya telah melakukan pemeriksaan ke atas 1,734 buah motosikal.
+
+“Sebanyak 524 buah motosikal diambil tindakan, dengan kesalahan paling tinggi ialah tiada lesen memandu iaitu 140 kes, tidak mempamerkan lesen percubaan (56), tiada cukai jalan (34) dan tiada perlindungan insurans (32).
+
+“Selain itu, 387 notis dikeluarkan, manakala empat penunggang ditahan Agensi Antidadah Kebangsaan (AADK) kerana disyaki positif dadah,” katanya. – TVS
 
 
 ---
@@ -369,32 +369,6 @@ Wanita itu diberikan bantuan awal bagi menstabilkan keadaannya sebelum diserahka
 另一方面，安华提醒宗教宣教人士，应以知识、智慧及理性的方式传播伊斯兰教义，避免引发社会紧张。
 
 他强调，践行伊斯兰教义不应仅停留在宣教层面，更应通过实际行动体现，尤其是肩负受托责任的人士，更应以身作则。
-
-
----
-### Limbang, Lawas rekod jutaan ketibaan pengunjung
-
-*2027-01-01 03:05｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20270101-AFAZ-LIMBANG-ABDULRAHMANISMAIL-01.jpg&q=75"></div>
-
-LIMBANG, 1 Jan: Bahagian Limbang yang merangkumi daerah Limbang dan Lawas merekodkan jutaan ketibaan pengunjung menerusi empat pintu masuk sempadan sepanjang Januari hingga Oktober 2026.
-
-Timbalan Menteri Kesihatan Awam dan Kerajaan Tempatan Sarawak (Kerajaan Tempatan), Datuk Dr Abdul Rahman Ismail, berkata perkembangan itu memperlihatkan potensi besar bahagian berkenaan sebagai pintu masuk pelancongan dan perdagangan, berikutan kedudukannya yang bersempadan dengan Brunei Darussalam serta menjadi laluan perhubungan ke Sabah.
-
-“Ini menjadikan keseluruhan pergerakan keluar masuk di kedua-dua pintu masuk di Lawas sebanyak 2.8 juta orang,” katanya pada Sambutan Ambang Tahun Baharu 2027 di sini, malam tadi.
-
-Berdasarkan statistik Kompleks Imigresen, Kastam, Kuarantin dan Keselamatan (ICQS), daerah Lawas merekodkan 1.4 juta ketibaan menerusi ICQS Merapok dan Mengkalap, manakala 1.3 juta keberangkatan dicatatkan dalam tempoh sama.
-
-Sementara itu, daerah Limbang merekodkan 1.2 juta ketibaan menerusi ICQS Tedungan dan Pandaruan serta satu juta keberangkatan.
-
-Dr Abdul Rahman berkata, jumlah ketibaan pengunjung yang tinggi itu membuktikan kepentingan sektor pelancongan dalam merancakkan ekonomi tempatan, selain membuka lebih banyak peluang perniagaan kepada masyarakat.
-
-Katanya, penganjuran pelbagai pesta di Bahagian Limbang tidak seharusnya dianggap sebagai pembaziran kerana memberi manfaat ekonomi secara langsung kepada peniaga kecil.
-
-Beliau turut menegaskan usaha menarik lebih ramai pelancong ke Limbang dan Lawas perlu dipertingkatkan bagi merangsang pertumbuhan ekonomi setempat.
-
-“Pesta-pesta ini tidak membazir. Ia memberikan peluang dan pendapatan kepada peniaga-peniaga kecil kita. Kita akan meneruskan pesta ini pada 2027 di bawah jawatankuasa ini,” katanya.
 
 
 ---
