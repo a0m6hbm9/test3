@@ -1,3 +1,15 @@
+### Trump restarts Canada trade war by upping auto tariffs
+
+*2027-01-01 11:38*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883651_1_20270101103008.jpg&q=75"></div>
+
+Donald Trump and Mark Carney share a rare moment of levity in December in what many see as a fractious trade relationship between their countries. File photo: Reuters
+
+US President Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35 percent from 25 percent, the White House said, reigniting a simmering trade war with Canada, but stopping short of the doubling of tariffs he had previously threatened. Canadian core automobile parts will face a 35 percent ad valorem tariff, and for Canadian passenger vehicles and core automobile parts that qualify for preferential treatment under the US-Mexico-Canada Agreement (USMCA) on trade, the tariff will apply only to the value of non-US content in the vehicle or part, the White House said. In a fact sheet, the White House said the move came in reaction to "actions taken by Canada that undermine the national security of the American automotive industry". A separate proclamation issued by the White House described Canada as "one of the worst abusers" of US trade policies before Trump implemented a swathe of duties early in his second term, noting that many other countries had since signed trade deals with Washington while Canada had increased its own tariffs. Canadian Prime Minister Mark Carney said the increase broke the trade pact and that Ottawa would consider a response. "These tariff actions are entirely unjustified and directly violate U.S. obligations under [USMCA]," he said on X. "Canada is carefully reviewing these new US tariffs and, if they are implemented, we will not hesitate to take appropriate actions to protect Canadian workers and businesses." (Reuters)
+
+
+---
 ### Adventist Hospital hack worse than first reported
 
 *2027-01-01 10:04*
@@ -601,13 +613,3 @@ Kering CEO Luca de Meo says customers "must have some kind of illness" to spend 
 Jamie Clarke reports
 
 Shares in the struggling French luxury conglomerate Kering tumbled on Wednesday after its chief executive reportedly said top-spending clients had an "illness" and likened them to cows. The Financial Times on Tuesday quoted CEO Luca de Meo at a recent Gucci company meeting in Italy, citing employees in attendance, some of whom recorded the comments. "The VICs are crazies who are able to spend 20,000, 30,000, 50,000 or 100,000 euros per year, I mean you must have some kind of illness to do something like this," the paper quoted de Meo as saying, referring to very important clients. "But we like them a lot and we milk them like cows," he said. De Meo apologised on Wednesday, saying his comments were "wrong". "We have often taken our most loyal clients for granted and given too little back. This has to change," he said on a video posted on his Linkedin profile. The FT also quoted Gucci's chief executive, Francesca Bellettini, telling employees at the same gathering that "We screwed customers" with a new handbag whose price was raised even as leather costs fell. Bellettini apologised in an interview with Italy's Corriere della Sera newspaper published on Wednesday, saying "I used an expression that is not fair" to either clients or employees. "Words count, even in internal discussions, and we should have chosen them more carefully. We regret not doing so," she said. Kering shares were down around three percent at 145.46 euros in early Paris trading, leading declines among blue-chip stocks. They have fallen nearly 52 percent since the start of the year, and are now at their lowest since July 2016. Kering is controlled by the family of chairman François-Henri Pinault, one of France's richest people, which owns 42 percent. A spokesman for the family said on Wednesday that "Luca de Meo has the confidence of the Pinault family", declining to comment further. The revelations are likely to further weigh on de Meo's efforts to reverse years of slumping sales at Kering, in particular for Gucci, by far its biggest profit source. He was poached from French automaker Renault in 2025, and has since been cutting jobs and overseeing the replacement of several top designers, most recently at Saint Laurent, Balenciaga and McQueen. Since riding a post-Covid rebound to record 20 billion euros (US$21.2 billion) in 2022, sales have fallen steadily to 14.7 billion euros last year. (AFP & Reuters)
-
-
----
-### Evening News on TV32 - Dec 30
-
-*2026-12-30 20:35*
-
-Evening News on TV32 - Dec 30
-
-- Sources say a Japanese student has been arrested in connection with a security alert at Kowloon Tong MTR station. - Spanish tennis player Cristina Bucsa settles in Hong Kong under a talent scheme. - A new operator will take over the Kai Tak Cruise Terminal from mid-2028.

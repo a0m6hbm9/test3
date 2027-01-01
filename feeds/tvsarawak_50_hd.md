@@ -1,3 +1,91 @@
+### 安华：无惧全球动荡 大马以稳健经济告别2026
+
+*2027-01-01 03:51｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-35-1.png&q=75"></div>
+
+（吉隆坡1日讯）首相拿督斯里安华指出，尽管面对全球地缘政治动荡及能源危机，大马经济依然保持稳健，为2026年画下句点。
+
+他说，经过3年奠定基础及落实改革，政府在2026年得以将更多经济增长成果及国家节省的开支回馈人民。
+
+“迈入2027年及未来，我们必须拥有更远大的目标。除了减轻人民负担，我们也要提升人民生活水平、增加家庭收入，并确保每一名大马子民都有机会创造更美好的未来。”
+
+安华通过社交媒体发表新年献词时，如是指出。
+
+安华表示，昌明政府将继续协助面对生活费压力的家庭，为劳动者争取更合理的薪资，同时扩大年轻人在教育、就业及创业方面的机会。
+
+与此同时，他强调，政府必须完成已启动的体制改革，并以更坚定的态度打击贪污、资源流失及滥权行为，确保国家资源真正用于造福人民。
+
+安华指出，随着政府迈入本届执政任期的最后一年，他与昌明政府团队将竭力履行职责，为下一代留下一个更加公平、繁荣及有尊严的马来西亚。
+
+“我们将继续仰望高远目标，同时脚踏实地。2027年新年快乐！我们将继续为大马及全体人民努力奋斗。”
+
+
+---
+### 砂元首吁珍惜多元优势 共筑砂美好未来
+
+*2027-01-01 03:39｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20270101-KUCHING-NADIMBOKHARI-AMBANG-TYT-PREMIER-01.jpg&q=75"></div>
+
+（古晋1日讯）砂元首敦旺朱乃迪指出，多元种族、宗教与文化之间的团结与和谐，是砂拉越维持和平稳定、推动持续发展的重要基础。
+
+他呼吁各族人民继续秉持“同心同行”精神，携手推动砂迈向进步、繁荣与安宁。
+
+“今晚，来自不同种族、宗教及文化背景的民众欢聚一堂，充分展现砂社会和谐共处、相互尊重及紧密团结的美好面貌。”
+
+他昨晚在古晋举行的2027年跨年倒数庆典上通过视频发表献词时，如是指出。
+
+旺朱乃迪指出，砂在2026年于经济、社会、基础设施建设及数码转型等领域取得多项进展，有赖于各族人民的共同努力与紧密合作。
+
+他也感谢所有直接或间接为砂发展作出贡献，以及维护砂和平、稳定与人民福祉的各界人士。
+
+此外，砂在再生能源、绿色经济、创新及数码化领域落实多项战略举措，进一步巩固经济增长基础，并为人民创造新机遇。
+
+不过，他强调，发展成果必须公平惠及各阶层人民，包括城市及乡区居民。
+
+旺朱乃迪指出，衡量一个地区的发展成就，不应仅着眼于经济表现及基础设施建设，更应重视能否建立一个团结、有知识、有诚信、相互尊重及关怀他人的社会。
+
+展望2027年，他呼吁全体砂拉越人民继续加强团结与合作，共同维护和平稳定。
+
+他希望，全民携手合作的精神能继续成为砂发展的基础，为当代及未来世代建设更加进步、繁荣与安宁的砂拉越。
+
+
+---
+### 砂2027年续推发展议程 提升人民生活水平
+
+*2027-01-01 03:34｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FScreenshot-2027-01-01-113303.jpg&q=75"></div>
+
+（古晋1日讯）砂拉越将在2027年持续推动全面发展，重点加强基础设施建设、教育、生活费援助及扩大就业机会，进一步提升人民福祉。
+
+砂总理拿督巴丁宜丹斯里阿邦佐哈里表示，砂将继续以2030年后冠病发展策略为指导，通过有序规划及明确目标，稳步推进各项发展计划。
+
+他指出，今年10月在砂议会提呈的2027年财政预算案，拨款高达148亿5000万令吉，涵盖多项发展计划，是砂历来拨款额最高的预算案之一。
+
+他昨晚在古晋河滨公园跨年倒数活动上，通过视频发表2027年新年献词时，如是表示。
+
+阿邦佐哈里指出，目前落实的重点发展项目，包括在砂各地同步兴建22座桥梁，以改善人民出行便利，同时带动经济增长。
+
+砂拉越也已在哥打三马拉汉冷布斯（Rembus）的专用路段，展开首辆氢能智轨列车的测试工作，为引进现代化公共交通系统做好准备。
+
+“我相信，一旦智轨系统正式投入服务，将使往返三马拉汉与古晋市的交通更加顺畅。”
+
+教育方面，他指出，砂免费高等教育计划（FTES）让符合资格的砂子民无需承担学费即可继续深造，预计截至2030年的总开销将达10亿令吉。
+
+与此同时，砂政府也通过2027年财政预算案拨款6亿5000万令吉，落实砂基本生活援助金计划（SKAS），以减轻人民的生活费负担。
+
+阿邦佐哈里希望，随着砂经济持续增长，2027年能够创造更多就业机会，让砂子民在家乡发展事业、开创未来。
+
+他说，这符合2030年后冠病发展策略下的社会包容政策，确保不同背景的人民都有机会享有更优质的生活。
+
+展望新的一年，他呼吁全体砂拉越人民珍惜现有发展成果，继续秉持“同心同行”（Segulai Sejalai）精神，携手推动砂拉越发展。
+
+他也祝愿全体人民在2027年身体健康、生活富足、幸福美满。
+
+
+---
 ### 安华向阿邦佐致谢 坚定支持昌明政府
 
 *2026-12-31 11:09｜Bong Yi Sien*
@@ -31,6 +119,124 @@
 王汇媛同时感谢校董会顾问团多年来的支持，尤其是连续两年赞助校刊印刷经费，减轻校方经济负担。
 
 她也对事业有成的校友不忘回馈母校感到欣慰，并期盼各方继续携手合作，为师生打造更优质学习及工作环境。
+
+
+---
+### Jambatan kayu siap dibaik pulih, bantu lancarkan aliran air
+
+*2026-12-31 04:18｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-82.jpg&q=75"></div>
+
+SIBU, 31 Dis: Kerja-kerja membaik pulih sebuah jambatan kayu di kawasan Bawang Assan telah siap dilaksanakan bagi menangani masalah struktur jambatan serta menambah baik sistem perparitan di kawasan berkenaan.
+
+Ahli Dewan Undangan Negeri (ADUN) Bawang Assan Kevin Lau Kor Jie berkata, kerja pembaikan tersebut dilaksanakan di bawah seliaan Jabatan Pengairan dan Saliran (JPS) Sibu susulan aduan penduduk setempat mengenai keadaan jambatan berkenaan.
+
+Menurutnya, beliau bersama pasukannya sebelum ini telah membawa jurutera JPS meninjau keadaan jambatan tersebut selepas menerima maklum balas daripada penduduk.
+
+“Jambatan berkenaan mengalami mendapan sejak sekian lama menyebabkan kedudukannya menjadi rendah dan mudah ditenggelami air.
+
+“Saya gembira melihat kerja-kerja pembaikan telah selesai dan kedudukan jambatan tersebut kini ditinggikan,” katanya kepada pemberita ketika ditemui pada Rabu.
+
+Lau berkata, pembaikan itu bukan sahaja menangani masalah struktur jambatan, malah membolehkan aliran air melalui parit tanah menjadi lebih lancar, sekali gus mengurangkan halangan aliran air dan menambah baik sistem perparitan setempat.
+
+Beliau turut merakamkan penghargaan kepada JPS Sibu atas kerjasama erat dan komitmen yang diberikan dalam menangani permasalahan dibangkitkan penduduk.
+
+Katanya, beliau bersama pasukannya akan terus mendengar maklum balas rakyat, mengambil tindakan susulan serta bekerjasama rapat dengan agensi kerajaan berkaitan bagi menambah baik persekitaran kehidupan masyarakat setempat.
+
+
+---
+### 罗克强承诺常年拨款 助十哩中公稳步发展
+
+*2026-12-31 10:43｜Mui Chin Tay*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-11.38.17-AM.jpeg&q=75"></div>
+
+（古晋31日讯）砂基本建设及港口发展部副部长（交通）拿督罗克强承诺，每年将拨出一笔款项，支持华小发展，为学生打造更舒适学习环境。
+
+他也肯定华小在推动多元教育方面所扮演的角色，尤其是教师们秉持有教无类的教育理念，让不同族群的学生都能获得平等学习机会。
+
+也是峇都吉当区议员的罗克强昨晚在十哩中华公学感恩联谊晚宴上致词时，针对校方提出设立冷气礼堂需求表示，由于刚上任，目前还未掌握可动用的拨款数额，但他承诺将与当地社区领袖配合，共同推动学校发展。
+
+“我很欣慰，我们有一位这么能干的校长，带领着一群优秀老师。当天出席毕业典礼时，我也曾提到，每年我都会拨出一笔款项，支持华小发展。”
+
+罗克强指出，十哩中公今年共有逾1300名学生，当中也包括非华裔学生。
+
+尽管学生来自不同族群，校方始终秉持有教无类的教育理念，一视同仁，确保每一名学生都能跟上学习进度。
+
+“十哩中公学生今年在学术及课外活动方面表现亮眼，在晋汉省华小中名列前茅，这些成绩都归功于校长及老师们的辛勤付出。”
+
+另外，罗克强也感谢峇都吉当区选民在本届砂选举中给予支持，以及砂总理拿督巴丁宜丹斯里阿邦佐哈里信任，委任他出任副部长。
+
+他承诺将不负所托，致力推动砂交通事务发展，交出亮眼成绩单。
+
+
+---
+### ASNB raih agihan pendapatan tertinggi dalam tempoh tujuh tahun
+
+*2026-12-31 07:25｜更新：2026-12-31 22:58｜Amirah Shawel*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F21Mrwkhn75M%2Fhqdefault.jpg&q=75"></div>
+
+KUCHING, 31 Dis: Amanah Saham Nasional Berhad (ASNB) mengumumkan pengagihan pendapatan sebanyak 6.00 sen seunit bagi Amanah Saham Bumiputera (ASB) untuk tahun kewangan berakhir 31 Disember 2026 (TK2026), sekali gus mencatatkan kadar tertinggi dalam tempoh tujuh tahun.
+
+Permodalan Nasional Berhad (PNB) memaklumkan kadar pengagihan pendapatan itu meningkat sebanyak 0.25 sen seunit berbanding tahun kewangan 2025, dengan jumlah pengagihan pendapatan dianggarkan sebanyak RM11.3 bilion kepada kira-kira 11.9 juta pemegang unit berbanding RM10.2 bilion pada tahun kewangan sebelumnya.
+
+Anggaran pengagihan pendapatan bersih bagi pemegang unit beragama Islam yang memilih kaedah Zakat al-Mustaghallat pula adalah sebanyak 5.85 sen seunit.
+
+Presiden dan Ketua Eksekutif PNB, Datuk Rizal Rickman Ramli berkata, ASB berjaya mencatatkan kadar pengagihan tersebut meskipun berdepan cabaran pasaran yang ketara.
+
+“Tumpuan kami kini adalah untuk membantu lebih ramai pemegang unit memanfaatkan pulangan ini bagi membina kekayaan yang berkekalan.
+
+“Dengan mengekalkan dan melabur semula pengagihan pendapatan yang diterima serta melabur secara konsisten, walaupun dalam jumlah kecil, pemegang unit dapat menikmati manfaat kuasa pengkompaunan dan semakin hampir dengan matlamat kewangan mereka,” menurut kenyataan.
+
+Jumlah pengagihan pendapatan dianggarkan sebanyak RM11.3 bilion, sekali gus memberi manfaat kepada kira-kira 11.9 juta pemegang unit berbanding RM10.2 bilion pada tahun kewangan sebelumnya.
+
+Pengagihan pendapatan tahun ini turut menjadikan jumlah terkumpul ASB mencecah RM217.9 bilion sejak dana itu diperkenalkan pada 1990.
+
+Pencapaian tersebut mengukuhkan sumbangan berterusan PNB dalam usaha membina kekayaan masyarakat Bumiputera.
+
+Justeru ASNB menyeru lebih ramai rakyat Sarawak membina masa hadapan kewangan yang lebih kukuh menerusi seruan ‘Juh Melabur, anak Sarawak’, yang telah dilancarkan timbalan perdana menteri, Datuk Amar Fadillah Yusof, di cawangan ASNB kuching pada 22 November lalu.
+
+Kempen ‘Juh, Melabur Menang Mas’ adalah khusus untuk pelabur Sarawak yang berlangsung dari 1 November hingga 31 Januari 2027.
+
+Menerusi kempen berkenaan, pelabur yang membuat dan mengekalkan pelaburan bersih terkumpul sekurang-kurangnya RM5,000.00 sepanjang tempoh kempen layak menerima satu penyertaan automatik dalam cabutan bertuah, tertakluk kepada terma dan syarat.
+
+Kempen berkenaan turut menawarkan hadiah termasuk emas 999 seberat 20 gram, motosikal Yamaha LC135 fi, pakej percutian ke Mulu Marriott, kad hadiah IKEA serta baucar AirAsia, dengan nilai keseluruhan hadiah hampir RM50,000.00.
+
+Orang ramai boleh menyertai kempen berkenaan melalui aplikasi myasnb atau hadir ke kaunter cawangan asnb atau ejen. Info lanjut di ASNB.COM.MY – TVS
+
+
+---
+### AirBorneo rekod 687,000 penumpang tahun pertama operasi
+
+*2026-12-31 07:27｜Atikah Norman*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FIMG_0134.JPG.jpeg&q=75"></div>
+
+KUCHING, 31 Dis: AirBorneo Airways mencatatkan lebih 687,000 penumpang menerusi lebih 35,800 penerbangan sepanjang tahun pertama operasinya sejak mengambil alih perkhidmatan udara daripada MASwings pada 1 Januari 2026.
+
+Ketua Pegawai Eksekutif AirBorneo, Megat Ardian Aminuddin berkata, tahun pertama operasi menyaksikan syarikat penerbangan milik Sarawak itu memperluas rangkaiannya menerusi pelancaran perkhidmatan jet ke Kuala Lumpur, Singapura dan Jakarta.
+
+“Selepas tujuh bulan beroperasi, kami melancarkan perniagaan penerbangan jet komersial dan kini mengendalikan tiga laluan hanya dengan dua buah pesawat jet,” katanya dalam kenyataan hari ini.
+
+Beliau berkata, di sebalik perkembangan perkhidmatan jet, AirBorneo tetap komited memastikan hubungan udara masyarakat luar bandar di Sarawak dan Sabah terus terpelihara menerusi Perkhidmatan Udara Luar Bandar (RAS).
+
+Sepanjang 2026, AirBorneo turut merekodkan prestasi ketepatan masa penerbangan melebihi 90 peratus secara purata bagi keseluruhan rangkaiannya setakat 22 Disember lalu.
+
+Antara perkembangan penting lain termasuk tempahan lapan pesawat generasi baharu ATR -600 pada Februari, pelancaran aplikasi mudah alih AirBorneo pada April serta peluasan rangkaian kepada 24 destinasi.
+
+Terdahulu, perkhidmatan jet pertama laluan Kuching-Kuala Lumpur dilancarkan pada 20 Julai diikuti laluan antarabangsa pertama Kuching-Singapura pada 22 Julai, manakala penerbangan sulung Kuching-Jakarta bermula pada 13 November.
+
+Selain itu, AirBorneo turut memainkan peranan membawa kontinjen Sarawak ke temasya SUKMA XXII Selangor 2026 pada Ogos.
+
+Pada Disember pula, syarikat penerbangan itu bekerjasama dengan Lembaga Pelancongan Singapura menerusi kempen ‘Juh SG! Closer. More Fun.’ bagi mempromosikan penerbangan terus antara Kuching dan Singapura.
+
+Dalam perkembangan berkaitan, AirBorneo turut melancarkan filem jenama bertajuk ‘Belon Kita’ bersempena sambutan ulang tahun pertama operasinya.
+
+Bagi 2027, Megat berkata, AirBorneo berhasrat meningkatkan pengalaman penumpang, memperkukuh hubungan udara serantau serta mengembangkan operasinya secara mampan.
+
+Beliau turut merakamkan penghargaan kepada penumpang atas kepercayaan yang diberikan serta Kerajaan Sarawak dan Kerajaan Persekutuan atas sokongan terhadap syarikat penerbangan itu.-TVS
 
 
 ---
@@ -103,124 +309,6 @@
 嫌犯被怀疑于2020年至2022年期间涉及有关非法活动，并涉嫌收取走私集团贿赂，作为允许该集团利用空军资产运输违禁物品的回报。
 
 据悉，有关走私集团相信已通过航班进行21宗毒品走私交易，涉及目的地包括纳闽、沙巴斗湖，以及印尼和菲律宾。
-
-
----
-### Jambatan kayu siap dibaik pulih, bantu lancarkan aliran air
-
-*2026-12-31 04:18｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-82.jpg&q=75"></div>
-
-SIBU, 31 Dis: Kerja-kerja membaik pulih sebuah jambatan kayu di kawasan Bawang Assan telah siap dilaksanakan bagi menangani masalah struktur jambatan serta menambah baik sistem perparitan di kawasan berkenaan.
-
-Ahli Dewan Undangan Negeri (ADUN) Bawang Assan Kevin Lau Kor Jie berkata, kerja pembaikan tersebut dilaksanakan di bawah seliaan Jabatan Pengairan dan Saliran (JPS) Sibu susulan aduan penduduk setempat mengenai keadaan jambatan berkenaan.
-
-Menurutnya, beliau bersama pasukannya sebelum ini telah membawa jurutera JPS meninjau keadaan jambatan tersebut selepas menerima maklum balas daripada penduduk.
-
-“Jambatan berkenaan mengalami mendapan sejak sekian lama menyebabkan kedudukannya menjadi rendah dan mudah ditenggelami air.
-
-“Saya gembira melihat kerja-kerja pembaikan telah selesai dan kedudukan jambatan tersebut kini ditinggikan,” katanya kepada pemberita ketika ditemui pada Rabu.
-
-Lau berkata, pembaikan itu bukan sahaja menangani masalah struktur jambatan, malah membolehkan aliran air melalui parit tanah menjadi lebih lancar, sekali gus mengurangkan halangan aliran air dan menambah baik sistem perparitan setempat.
-
-Beliau turut merakamkan penghargaan kepada JPS Sibu atas kerjasama erat dan komitmen yang diberikan dalam menangani permasalahan dibangkitkan penduduk.
-
-Katanya, beliau bersama pasukannya akan terus mendengar maklum balas rakyat, mengambil tindakan susulan serta bekerjasama rapat dengan agensi kerajaan berkaitan bagi menambah baik persekitaran kehidupan masyarakat setempat.
-
-
----
-### ASNB raih agihan pendapatan tertinggi dalam tempoh tujuh tahun
-
-*2026-12-31 07:25｜更新：2026-12-31 22:58｜Amirah Shawel*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F21Mrwkhn75M%2Fhqdefault.jpg&q=75"></div>
-
-KUCHING, 31 Dis: Amanah Saham Nasional Berhad (ASNB) mengumumkan pengagihan pendapatan sebanyak 6.00 sen seunit bagi Amanah Saham Bumiputera (ASB) untuk tahun kewangan berakhir 31 Disember 2026 (TK2026), sekali gus mencatatkan kadar tertinggi dalam tempoh tujuh tahun.
-
-Permodalan Nasional Berhad (PNB) memaklumkan kadar pengagihan pendapatan itu meningkat sebanyak 0.25 sen seunit berbanding tahun kewangan 2025, dengan jumlah pengagihan pendapatan dianggarkan sebanyak RM11.3 bilion kepada kira-kira 11.9 juta pemegang unit berbanding RM10.2 bilion pada tahun kewangan sebelumnya.
-
-Anggaran pengagihan pendapatan bersih bagi pemegang unit beragama Islam yang memilih kaedah Zakat al-Mustaghallat pula adalah sebanyak 5.85 sen seunit.
-
-Presiden dan Ketua Eksekutif PNB, Datuk Rizal Rickman Ramli berkata, ASB berjaya mencatatkan kadar pengagihan tersebut meskipun berdepan cabaran pasaran yang ketara.
-
-“Tumpuan kami kini adalah untuk membantu lebih ramai pemegang unit memanfaatkan pulangan ini bagi membina kekayaan yang berkekalan.
-
-“Dengan mengekalkan dan melabur semula pengagihan pendapatan yang diterima serta melabur secara konsisten, walaupun dalam jumlah kecil, pemegang unit dapat menikmati manfaat kuasa pengkompaunan dan semakin hampir dengan matlamat kewangan mereka,” menurut kenyataan.
-
-Jumlah pengagihan pendapatan dianggarkan sebanyak RM11.3 bilion, sekali gus memberi manfaat kepada kira-kira 11.9 juta pemegang unit berbanding RM10.2 bilion pada tahun kewangan sebelumnya.
-
-Pengagihan pendapatan tahun ini turut menjadikan jumlah terkumpul ASB mencecah RM217.9 bilion sejak dana itu diperkenalkan pada 1990.
-
-Pencapaian tersebut mengukuhkan sumbangan berterusan PNB dalam usaha membina kekayaan masyarakat Bumiputera.
-
-Justeru ASNB menyeru lebih ramai rakyat Sarawak membina masa hadapan kewangan yang lebih kukuh menerusi seruan ‘Juh Melabur, anak Sarawak’, yang telah dilancarkan timbalan perdana menteri, Datuk Amar Fadillah Yusof, di cawangan ASNB kuching pada 22 November lalu.
-
-Kempen ‘Juh, Melabur Menang Mas’ adalah khusus untuk pelabur Sarawak yang berlangsung dari 1 November hingga 31 Januari 2027.
-
-Menerusi kempen berkenaan, pelabur yang membuat dan mengekalkan pelaburan bersih terkumpul sekurang-kurangnya RM5,000.00 sepanjang tempoh kempen layak menerima satu penyertaan automatik dalam cabutan bertuah, tertakluk kepada terma dan syarat.
-
-Kempen berkenaan turut menawarkan hadiah termasuk emas 999 seberat 20 gram, motosikal Yamaha LC135 fi, pakej percutian ke Mulu Marriott, kad hadiah IKEA serta baucar AirAsia, dengan nilai keseluruhan hadiah hampir RM50,000.00.
-
-Orang ramai boleh menyertai kempen berkenaan melalui aplikasi myasnb atau hadir ke kaunter cawangan asnb atau ejen. Info lanjut di ASNB.COM.MY – TVS
-
-
----
-### 罗克强承诺常年拨款 助十哩中公稳步发展
-
-*2026-12-31 10:43｜Mui Chin Tay*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-11.38.17-AM.jpeg&q=75"></div>
-
-（古晋31日讯）砂基本建设及港口发展部副部长（交通）拿督罗克强承诺，每年将拨出一笔款项，支持华小发展，为学生打造更舒适学习环境。
-
-他也肯定华小在推动多元教育方面所扮演的角色，尤其是教师们秉持有教无类的教育理念，让不同族群的学生都能获得平等学习机会。
-
-也是峇都吉当区议员的罗克强昨晚在十哩中华公学感恩联谊晚宴上致词时，针对校方提出设立冷气礼堂需求表示，由于刚上任，目前还未掌握可动用的拨款数额，但他承诺将与当地社区领袖配合，共同推动学校发展。
-
-“我很欣慰，我们有一位这么能干的校长，带领着一群优秀老师。当天出席毕业典礼时，我也曾提到，每年我都会拨出一笔款项，支持华小发展。”
-
-罗克强指出，十哩中公今年共有逾1300名学生，当中也包括非华裔学生。
-
-尽管学生来自不同族群，校方始终秉持有教无类的教育理念，一视同仁，确保每一名学生都能跟上学习进度。
-
-“十哩中公学生今年在学术及课外活动方面表现亮眼，在晋汉省华小中名列前茅，这些成绩都归功于校长及老师们的辛勤付出。”
-
-另外，罗克强也感谢峇都吉当区选民在本届砂选举中给予支持，以及砂总理拿督巴丁宜丹斯里阿邦佐哈里信任，委任他出任副部长。
-
-他承诺将不负所托，致力推动砂交通事务发展，交出亮眼成绩单。
-
-
----
-### AirBorneo rekod 687,000 penumpang tahun pertama operasi
-
-*2026-12-31 07:27｜Atikah Norman*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FIMG_0134.JPG.jpeg&q=75"></div>
-
-KUCHING, 31 Dis: AirBorneo Airways mencatatkan lebih 687,000 penumpang menerusi lebih 35,800 penerbangan sepanjang tahun pertama operasinya sejak mengambil alih perkhidmatan udara daripada MASwings pada 1 Januari 2026.
-
-Ketua Pegawai Eksekutif AirBorneo, Megat Ardian Aminuddin berkata, tahun pertama operasi menyaksikan syarikat penerbangan milik Sarawak itu memperluas rangkaiannya menerusi pelancaran perkhidmatan jet ke Kuala Lumpur, Singapura dan Jakarta.
-
-“Selepas tujuh bulan beroperasi, kami melancarkan perniagaan penerbangan jet komersial dan kini mengendalikan tiga laluan hanya dengan dua buah pesawat jet,” katanya dalam kenyataan hari ini.
-
-Beliau berkata, di sebalik perkembangan perkhidmatan jet, AirBorneo tetap komited memastikan hubungan udara masyarakat luar bandar di Sarawak dan Sabah terus terpelihara menerusi Perkhidmatan Udara Luar Bandar (RAS).
-
-Sepanjang 2026, AirBorneo turut merekodkan prestasi ketepatan masa penerbangan melebihi 90 peratus secara purata bagi keseluruhan rangkaiannya setakat 22 Disember lalu.
-
-Antara perkembangan penting lain termasuk tempahan lapan pesawat generasi baharu ATR -600 pada Februari, pelancaran aplikasi mudah alih AirBorneo pada April serta peluasan rangkaian kepada 24 destinasi.
-
-Terdahulu, perkhidmatan jet pertama laluan Kuching-Kuala Lumpur dilancarkan pada 20 Julai diikuti laluan antarabangsa pertama Kuching-Singapura pada 22 Julai, manakala penerbangan sulung Kuching-Jakarta bermula pada 13 November.
-
-Selain itu, AirBorneo turut memainkan peranan membawa kontinjen Sarawak ke temasya SUKMA XXII Selangor 2026 pada Ogos.
-
-Pada Disember pula, syarikat penerbangan itu bekerjasama dengan Lembaga Pelancongan Singapura menerusi kempen ‘Juh SG! Closer. More Fun.’ bagi mempromosikan penerbangan terus antara Kuching dan Singapura.
-
-Dalam perkembangan berkaitan, AirBorneo turut melancarkan filem jenama bertajuk ‘Belon Kita’ bersempena sambutan ulang tahun pertama operasinya.
-
-Bagi 2027, Megat berkata, AirBorneo berhasrat meningkatkan pengalaman penumpang, memperkukuh hubungan udara serantau serta mengembangkan operasinya secara mampan.
-
-Beliau turut merakamkan penghargaan kepada penumpang atas kepercayaan yang diberikan serta Kerajaan Sarawak dan Kerajaan Persekutuan atas sokongan terhadap syarikat penerbangan itu.-TVS
 
 
 ---
@@ -423,87 +511,3 @@ Beliau turut merakamkan penghargaan kepada penumpang atas kepercayaan yang diber
 同时，安华给予阿末扎希及其他获献议留任的巫统正副部长期限，要求他们最迟于今日（12月31日）明确表态，否则将被视为放弃有关职位。
 
 然而，随着巫统最高理事会决定将最终决定延至明年1月9日的特别代表大会，巫统正副部长在内阁的去留问题，仍有待进一步明朗化。
-
-
----
-### 黄鸿圣考察昆明少儿馆 借鉴儿童友好城市经验
-
-*2026-12-31 08:37｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-12.19.32-PM.jpeg&q=75"></div>
-
-（昆明31日讯）古晋南市市长拿督黄鸿圣日前率团访问中国昆明少年儿童图书馆，深入了解当地如何通过公共设施规划与设计，为不同需求及能力的儿童打造安全、包容且无障碍学习环境，并借鉴其成功经验，进一步推动古晋南市儿童友好城市建设。
-
-随行人员包括南市市议员兼儿童友好城市倡议（CFCI）主席郑神彬，以及南市市政局高级助理秘书刘丽莲。
-
-访问期间，昆明少年儿童图书馆以儿童需求为核心的建设理念，尤其让黄鸿圣留下深刻印象。
-
-该图书馆除了提供种类丰富的阅读资源，也特别为视障人士准备盲文书籍，确保不同需求及能力的儿童都能平等享有获取知识与学习机会，充分体现“不让任何人掉队”的包容理念。
-
-此外，图书馆的室内设计也充分考虑儿童及学生的安全与舒适度，从空间布局、家具选用到阅读区域规划，均以儿童实际需求为出发点，致力营造安全、舒适且友善阅读环境。
-
-昆明市于2023年4月成功入选中国第二批国家儿童友好城市建设名单，成为云南省首个入选城市。
-
-配合中国国家发展规划，昆明市政府近年来积极推进儿童友好城市建设，涵盖儿童参与、城市规划、公共空间、教育、医疗保健、儿童权益保护及社区服务等多个领域。
-
-其中，重点发展方向包括建设儿童友好公园及社区、鼓励儿童参与城市发展、完善公共设施，以及加强儿童发展领域的国际交流与合作。
-
-此次考察对古晋南市市政局而言尤具参考价值，因为古晋南市是马来西亚第二个，同时也是砂及婆罗洲首个获得儿童友好城市倡议（CFCI）候选城市资格的城市。
-
-随着南市市政局持续提升辖区内公共公园、社区图书馆及其他社区设施，昆明在儿童友好城市建设方面的经验，尤其是如何将儿童需求、安全及无障碍理念融入公共设施规划与设计，值得南市借鉴。
-
-同时，辉盛社区中心及图书馆的设立，也是南市市政局推动社区设施贴近居民生活的重要举措之一，旨在为儿童提供安全、温馨的公共空间，让他们能在这里阅读、学习、玩乐，并与不同年龄层的社区居民互动交流。
-
-黄鸿圣强调，城市发展必须学会从儿童视角出发。建设儿童友好城市，不仅是增设儿童游乐场或休闲设施，更重要的是在公共设施与服务规划、设计及落实过程中，充分考虑儿童实际需求。
-
-他表示，南市市政局将继续借鉴其他城市的成功经验与良好实践，致力打造一座安全、包容且对儿童友好城市，确保每一名儿童都能享有平等成长与发展机会，不让任何人掉队。
-
-中方接待人员包括昆明少年儿童图书馆馆长黄琦，以及昆明市妇联四级调研员许玉文。
-
-
----
-### 法迪拉吁巩固联邦精神 团结稳定和谐不容牺牲
-
-*2026-12-31 08:20｜Bong Yi Sien*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-26.png&q=75"></div>
-
-（吉隆坡31日讯）迈入2027年之际，副首相拿督阿玛法迪拉尤索夫强调，马来西亚必须持续巩固尊重各州多元性、权益及独特性的联邦精神，并通过公平与均衡发展、紧密合作及相互尊重，为国家团结、稳定与繁荣奠定坚实基础。
-
-法迪拉在元旦献词中指出，社会存在不同意见是民主制度常态，但国家团结、稳定与和谐，绝不能因此受到牺牲。
-
-他强调，全民必须继续捍卫《联邦宪法》、尊重法治精神，并维护国家体制。
-
-“同时，尊重各州多元性、权益及独特性的联邦精神，必须继续加强。公平均衡发展、紧密合作以及互相尊重态度，将使马来西亚更加稳固与繁荣。”
-
-法迪拉指出，面对全球经济不确定性、生活成本上升及政治局势变化等诸多挑战，人民与国家利益必须始终摆在首位。
-
-他强调，衡量国家进步的真正标准，不仅在于经济成就或科技发展，更在于发展成果能否惠及社会各阶层，让全民共享国家发展红利。
-
-展望2027年，法迪拉呼吁全国人民秉持开放心态，坚持中庸原则，以理性和智慧应对各种挑战，并进一步加强彼此之间的合作与互信。
-
-他期盼全民携手前行，共同维护国家团结与稳定，增进人民福祉，推动马来西亚迈向更繁荣未来。
-
-
----
-### 安华回顾年度点滴 感谢人民一路相伴
-
-*2026-12-31 08:13｜Bong Yi Sien*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F985515418_1786964342785125_1890855220937923330_n.jpg&q=75"></div>
-
-（吉隆坡31日讯）随着2026年即将画下句点，首相拿督斯里安华感谢全国人民一路以来的提醒与支持，让他时刻谨记，国家不能失去对人民的关爱，而手中权力，更必须始终以诚信来守护。
-
-安华今日在脸书发表年终感言时指出，2026年所经历的点点滴滴，即将成为回忆，并载入历史。
-
-他也随帖附上一段长达2分24秒视频，并以美国摇滚乐团My Chemical Romance歌曲《Famous Last Words》作为背景音乐，记录他过去一年与人民互动的温馨时刻，包括与年长者亲切交谈，以及与小朋友交流的画面。
-
-安华也在贴文中引用古罗马哲学家马可奥勒留在《沉思录》中的名言，提醒人们铭记身边人的善意，这也是让内心感到愉悦的方式之一。
-
-他说，支撑人生不断前行的力量，往往蕴藏在生活中平凡点滴，包括朋友之间的欢笑与关怀、陌生人一句亲切问候，以及始终陪伴在身边人所给予的关爱。
-
-他形容，岁末不仅是回顾过往、学会释怀时刻，也是从身边值得学习的人身上汲取力量，继续迈向新旅程契机。
-
-“这就是2026年的故事。生命中一部分将成为回忆，而你们当中一些人，将继续陪伴我走过这段漫长旅程。”
-
-在辞旧迎新之际，安华也向全体马来西亚人民送上新年祝福，祝愿大家2027年新年快乐！

@@ -1,3 +1,101 @@
+### 特朗普指伊朗“不听话” 但暂不发动袭击
+
+*2027-01-01 11:29｜8world*
+
+美国总统特朗普指伊朗“不听话”，但美国暂时不会再次对伊朗发动袭击。特朗普抵达位于佛罗里达州的海湖庄园出席元旦前夕派对时，向记者表示这点。早前，《纽约时报》、新闻网站Axios和《华尔街日报》都有报道，指特朗普星期三在海湖庄园同国家安全团队开会，考虑对伊朗展开新一轮的较大规模空袭行动。美国官员在特朗普发言前几个小时告诉法新社，美方不会在元旦前夕攻击伊朗。
+
+摘要：特朗普表示，美国暂时不会再次袭击伊朗。
+
+多家媒体早前报道，特朗普曾同国家安全团队讨论对伊朗展开新一轮较大规模空袭。
+
+美国官员也告诉法新社，美方不会在元旦前夕攻击伊朗。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F2027-01-01t020235z_541231257_rc2djpajs7s1_rtrmadp_3_usa-trump.jpg%3Fitok%3D5pyuEu-2&q=75"></div>
+
+特朗普指伊朗“不听话”，但美国暂时不会再次对伊朗发动袭击。（图：路透社）
+
+美国总统特朗普指伊朗“不听话”，但美国暂时不会再次对伊朗发动袭击。
+
+特朗普抵达位于佛罗里达州的海湖庄园出席元旦前夕派对时，向记者表示这点。
+
+早前，《纽约时报》、新闻网站Axios和《华尔街日报》都有报道，指特朗普星期三在海湖庄园同国家安全团队开会，考虑对伊朗展开新一轮的较大规模空袭行动。
+
+美国官员在特朗普发言前几个小时告诉法新社，美方不会在元旦前夕攻击伊朗。
+
+標籤：伊朗遇袭、Attack on Iran、特朗普、Donald Trump、美国、伊朗
+
+
+---
+### 印度克什米尔发生大规模雪崩 至少65人死亡
+
+*2027-01-01 11:01｜8world*
+
+印度克什米尔地区一个偏远村落发生大规模雪崩，造成至少65人死亡，多人失踪。这可能是近年来印度最严重的雪崩事故。《路透社》引述印度国务部长吉滕德兰·辛格（Jitendra Singh）的话报道，这场雪崩应该是在两、三天前发生，但是直到昨天（31日），有生还者探测到通讯网络信号并求救后，当局才接到通报发生雪崩的村落位于喜马拉雅山脉的古雷兹山谷（Gurez Valley），这个村落早前迎来数十年来最大的降雪量，出事前已经与世隔绝一个星期。
+
+摘要：印度克什米尔古雷兹山谷一偏远村落发生大规模雪崩，至少65人死亡，多人失踪。
+
+这可能是印度近年来最严重的雪崩事故。
+
+村落早前遭遇数十年来最大降雪并与外界隔绝一周；当局昨天（31日）才在生还者求救后接获通报。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_110047.png%3Fitok%3DF7nGZHKU&q=75"></div><p align="center"><em>克什米尔地区遭遇暴雪。（图：路透社）</em></p>
+
+印度克什米尔地区一个偏远村落发生大规模雪崩，造成至少65人死亡，多人失踪。
+
+《路透社》引述印度国务部长吉滕德兰·辛格（Jitendra Singh）的话报道，这场雪崩应该是在两、三天前发生，但是直到昨天（31日），有生还者探测到通讯网络信号并求救后，当局才接到通报
+
+发生雪崩的村落位于喜马拉雅山脉的古雷兹山谷（Gurez Valley），这个村落早前迎来数十年来最大的降雪量，出事前已经与世隔绝一个星期。
+
+標籤：Avalanche、雪崩、snow、Kashmir、印度
+
+
+---
+### 朝鲜男子涉巨额加密货币诈骗案 在柬埔寨遭羁押
+
+*2027-01-01 09:57｜8world*
+
+摘要：25岁朝鲜籍男子涉嫌在柬埔寨从事网络诈骗和洗钱，被金边市法院下令羁押。
+
+案件涉及约12亿1000万美元比特币交易，持续逾19个月、逾1150笔，交易量近1万2900枚比特币。
+
+当局查获逾76万8000美元现金和两辆豪华车；嫌犯据称通过5个犯罪团伙诈骗美加公民贷款。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fcambodia.jpg%3Fitok%3Dksr8S16k&q=75"></div>
+
+一名25岁朝鲜籍男子涉嫌在柬埔寨从事网络诈骗及洗钱活动，遭法院下令羁押。（图：高棉时报）
+
+一名25岁朝鲜籍男子涉嫌在柬埔寨从事网络诈骗及洗钱活动，涉及总值约12亿1000万美元（约15亿4900万新元）的比特币交易，遭金边市法院下令羁押。
+
+柬埔寨媒体《高棉时报》（Khmer Times）报道，当局在调查过程中查获超过76万8000美元（约98万3000新元）的现金，以及两辆豪华汽车，分别为2024年款丰田Alphard及2025年款腾势D9。
+
+金边市法院发言人星期三（12月30日）发表声明指出，这起案件由柬埔寨打击科技诈骗委员会秘书处揭发。
+
+调查显示，嫌犯名为Tong Kang Ryok，持有朝鲜护照，据称曾使用一本以Xayyasone Phoumek为名的伪造老挝护照。
+
+嫌犯涉嫌通过五个有组织的犯罪团伙，诱骗美国及加拿大公民向银行申请贷款。
+
+调查人员发现，相关比特币交易持续超过19个月，涉及逾1150笔交易，交易总量近1万2900枚比特币。
+
+金边市法院调查法官在审查证据、供词及相关文件后，于星期三上午下令暂时羁押嫌犯，并冻结其资产，待完成法律程序后充公。
+
+柬埔寨官员表示，为瓦解科技诈骗犯罪集团的金融网络，当局从2025年7月初至2026年11月30日，已冻结银行账户内超过3亿美元（约3亿8400万新元）的资金。
+
+標籤：韩国、cambodia、internet scam、加密货币、洗钱
+
+
+---
 ### 83岁老翁逝世 警方寻找死者亲属
 
 *2027-01-01 10:47｜8world*
@@ -413,100 +511,6 @@
 他说，古巴相信，能以国际法为基础，通过相互尊重、严肃和负责任的对话，在美方不介入古巴内政、平等及不预设条件的前提下，同美国解决分歧。
 
 標籤：美国对古巴动武
-
-
----
-### 法国检方怀疑年底四起网攻事件 幕后黑手为同一人
-
-*2027-01-01 08:24｜8world*
-
-法国检察官怀疑，年终佳节期间当地发生的四起网络袭击事件，幕后黑手都是同一个。巴黎检察官贝屈奥（Laure Beccuau）的办公室说，当局怀疑法国议会和房地产登记网站遭受的网络攻击，都是代号“OxRuby”的黑客干下的。当地的检察机关也已经把另外两起新的网络攻击事件，纳入同一起案件调查。其中一起是昨天（31日）法国身份证相关网站遭受的攻击，另一起是同法国大学招生平台Parcoursup有关的网站袭击的事件。根据法国一个数据外泄警报网站（FrenchBreaches），一名黑客宣称从驾驶执照管理系统窃取了超过1亿2000万行的数据，而且掌握了7万张法国身份证和护照的扫描图片。法国总理勒科尔尼星期三（30日）警告，法国正面临一波“前所未有”的、由人工智能驱动的网络攻击。近期遭殃的包括：议会网站、房地产登记网站、记者证签发机构、连锁零售店等。
-
-摘要：法国检察官怀疑，年终佳节期间4起网络袭击同属代号“OxRuby”的黑客所为。
-
-调查涵盖法国议会、房地产登记、身份证相关网站，以及大学招生平台Parcoursup相关网站遭袭。
-
-有黑客声称窃取驾驶执照系统逾1亿2000万行数据；法国总理警告法国正面对“前所未有”的AI驱动网络攻击。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_082725.png%3Fitok%3Dzskxht-H&q=75"></div>
-
-法国检方怀疑最近发生的网攻事件是代号“OxRuby”的黑客所为。（图：The National News）
-
-法国检察官怀疑，年终佳节期间当地发生的四起网络袭击事件，幕后黑手都是同一个。
-
-巴黎检察官贝屈奥（Laure Beccuau）的办公室说，当局怀疑法国议会和房地产登记网站遭受的网络攻击，都是代号“OxRuby”的黑客干下的。
-
-当地的检察机关也已经把另外两起新的网络攻击事件，纳入同一起案件调查。其中一起是昨天（31日）法国身份证相关网站遭受的攻击，另一起是同法国大学招生平台Parcoursup有关的网站袭击的事件。
-
-根据法国一个数据外泄警报网站（FrenchBreaches），一名黑客宣称从驾驶执照管理系统窃取了超过1亿2000万行的数据，而且掌握了7万张法国身份证和护照的扫描图片。
-
-法国总理勒科尔尼星期三（30日）警告，法国正面临一波“前所未有”的、由人工智能驱动的网络攻击。近期遭殃的包括：议会网站、房地产登记网站、记者证签发机构、连锁零售店等。
-
-標籤：cyberattack、网络攻击、黑客、个人资料外泄、法国
-
-
----
-### 2026年最后一个交易日 美股全面下滑
-
-*2027-01-01 08:05｜8world*
-
-股市动态：美国华尔街股市在2026年最后一个交易日全面下滑。道琼斯工商指数下跌441点，报4万9520点；标准与普尔500指数退低65点，报7265点；反映科技股走势的纳斯达克指数下滑236点，报2万4493点。这三大指数去年全年的涨幅都是2022年以来最小的。其中，标普500指数去年最后四个月都是下跌的，这是1941年来首次出现的情况。
-
-摘要：美国华尔街股市在2026年最后一个交易日全面下滑。
-
-道指跌441点，标普500指数跌65点，纳斯达克指数跌236点。
-
-三大指数全年涨幅为2022年以来最小；标普500指数连续4个月下跌，为1941年来首次。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fap26358557084229.jpg%3Fitok%3DgIEL9b8w&q=75"></div>
-
-美国华尔街股市在2026年最后一个交易日全面下滑。（图：美联社）
-
-美国华尔街股市在2026年最后一个交易日全面下滑。
-
-道琼斯工商指数下跌441点，报4万9520点；标准与普尔500指数退低65点，报7265点；反映科技股走势的纳斯达克指数下滑236点，报2万4493点。
-
-这三大指数去年全年的涨幅都是2022年以来最小的。其中，标普500指数去年最后四个月都是下跌的，这是1941年来首次出现的情况。
-
-標籤：华尔街股市、America wall street stock、US 股市、美国
-
-
----
-### 美加再爆贸易战 特朗普将加拿大汽车关税提高至35%
-
-*2027-01-01 07:55｜8world*
-
-美国和加拿大爆发新一轮贸易战。美国总统特朗普下令，把加拿大输美汽车和汽车零部件的关税，从25%提高到35%。他在白宫昨天（31日）发布的公告中，指加拿大多年来一直在占美国的便宜。美国当局将根据《贸易扩展法》第232条加征关税。新税率将在美国《联邦公报》刊登相关通知后生效，但公告未明确列出具体日期。加拿大总理卡尼抨击美国实施这项举措毫无正当理由。他表明，一旦新关税生效，加拿大将采取适当行动，捍卫加拿大工人和企业的利益。
-
-摘要：美国总统特朗普下令把加拿大输美汽车和零部件关税从25%调高至35%。
-
-新税率将依据《贸易扩展法》第232条实施，待刊登《联邦公报》通知后生效，日期未明。
-
-加拿大总理卡尼批评措施毫无正当理由，称新关税生效后将采取适当行动反制。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_075948.png%3Fitok%3Dgl_ai_GN&q=75"></div>
-
-美国调高加拿大汽车和零件关税。（图：路透社）
-
-美国总统特朗普下令，把加拿大输美汽车和汽车零部件的关税，从25%提高到35%。他在白宫昨天（31日）发布的公告中，指加拿大多年来一直在占美国的便宜。
-
-美国当局将根据《贸易扩展法》第232条加征关税。新税率将在美国《联邦公报》刊登相关通知后生效，但公告未明确列出具体日期。
-
-加拿大总理卡尼抨击美国实施这项举措毫无正当理由。他表明，一旦新关税生效，加拿大将采取适当行动，捍卫加拿大工人和企业的利益。
-
-標籤：特朗普、Donald Trump、tariffs、加征关税、美国、加拿大
 
 
 ---
@@ -1220,6 +1224,70 @@ MHC和合作伙伴正通过电邮通知可能受影响的会员，说明涉及�
 
 
 ---
+### 法国检方怀疑年底四起网攻事件 幕后黑手为同一人
+
+*2027-01-01 08:24｜8world*
+
+法国检察官怀疑，年终佳节期间当地发生的四起网络袭击事件，幕后黑手都是同一个。巴黎检察官贝屈奥（Laure Beccuau）的办公室说，当局怀疑法国议会和房地产登记网站遭受的网络攻击，都是代号“OxRuby”的黑客干下的。当地的检察机关也已经把另外两起新的网络攻击事件，纳入同一起案件调查。其中一起是昨天（31日）法国身份证相关网站遭受的攻击，另一起是同法国大学招生平台Parcoursup有关的网站袭击的事件。根据法国一个数据外泄警报网站（FrenchBreaches），一名黑客宣称从驾驶执照管理系统窃取了超过1亿2000万行的数据，而且掌握了7万张法国身份证和护照的扫描图片。法国总理勒科尔尼星期三（30日）警告，法国正面临一波“前所未有”的、由人工智能驱动的网络攻击。近期遭殃的包括：议会网站、房地产登记网站、记者证签发机构、连锁零售店等。
+
+摘要：法国检察官怀疑，年终佳节期间4起网络袭击同属代号“OxRuby”的黑客所为。
+
+调查涵盖法国议会、房地产登记、身份证相关网站，以及大学招生平台Parcoursup相关网站遭袭。
+
+有黑客声称窃取驾驶执照系统逾1亿2000万行数据；法国总理警告法国正面对“前所未有”的AI驱动网络攻击。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_082725.png%3Fitok%3Dzskxht-H&q=75"></div>
+
+法国检方怀疑最近发生的网攻事件是代号“OxRuby”的黑客所为。（图：The National News）
+
+法国检察官怀疑，年终佳节期间当地发生的四起网络袭击事件，幕后黑手都是同一个。
+
+巴黎检察官贝屈奥（Laure Beccuau）的办公室说，当局怀疑法国议会和房地产登记网站遭受的网络攻击，都是代号“OxRuby”的黑客干下的。
+
+当地的检察机关也已经把另外两起新的网络攻击事件，纳入同一起案件调查。其中一起是昨天（31日）法国身份证相关网站遭受的攻击，另一起是同法国大学招生平台Parcoursup有关的网站袭击的事件。
+
+根据法国一个数据外泄警报网站（FrenchBreaches），一名黑客宣称从驾驶执照管理系统窃取了超过1亿2000万行的数据，而且掌握了7万张法国身份证和护照的扫描图片。
+
+法国总理勒科尔尼星期三（30日）警告，法国正面临一波“前所未有”的、由人工智能驱动的网络攻击。近期遭殃的包括：议会网站、房地产登记网站、记者证签发机构、连锁零售店等。
+
+標籤：cyberattack、网络攻击、黑客、个人资料外泄、法国
+
+
+---
+### 美加再爆贸易战 特朗普将加拿大汽车关税提高至35%
+
+*2027-01-01 07:55｜8world*
+
+美国和加拿大爆发新一轮贸易战。美国总统特朗普下令，把加拿大输美汽车和汽车零部件的关税，从25%提高到35%。他在白宫昨天（31日）发布的公告中，指加拿大多年来一直在占美国的便宜。美国当局将根据《贸易扩展法》第232条加征关税。新税率将在美国《联邦公报》刊登相关通知后生效，但公告未明确列出具体日期。加拿大总理卡尼抨击美国实施这项举措毫无正当理由。他表明，一旦新关税生效，加拿大将采取适当行动，捍卫加拿大工人和企业的利益。
+
+摘要：美国总统特朗普下令把加拿大输美汽车和零部件关税从25%调高至35%。
+
+新税率将依据《贸易扩展法》第232条实施，待刊登《联邦公报》通知后生效，日期未明。
+
+加拿大总理卡尼批评措施毫无正当理由，称新关税生效后将采取适当行动反制。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_075948.png%3Fitok%3Dgl_ai_GN&q=75"></div>
+
+美国调高加拿大汽车和零件关税。（图：路透社）
+
+美国总统特朗普下令，把加拿大输美汽车和汽车零部件的关税，从25%提高到35%。他在白宫昨天（31日）发布的公告中，指加拿大多年来一直在占美国的便宜。
+
+美国当局将根据《贸易扩展法》第232条加征关税。新税率将在美国《联邦公报》刊登相关通知后生效，但公告未明确列出具体日期。
+
+加拿大总理卡尼抨击美国实施这项举措毫无正当理由。他表明，一旦新关税生效，加拿大将采取适当行动，捍卫加拿大工人和企业的利益。
+
+標籤：特朗普、Donald Trump、tariffs、加征关税、美国、加拿大
+
+
+---
 ### 美国加征15%进口精炼铜关税 铜价应声飙升
 
 *2027-01-01 07:32｜8world*
@@ -1405,102 +1473,6 @@ MHC和合作伙伴正通过电邮通知可能受影响的会员，说明涉及�
 伊朗也多次声称，进入这个关键海域的船只触雷。不过，专家分析后认为，伊朗实际上可能是使用无人机和导弹攻击这些船只。
 
 標籤：伊朗遇袭、Attack on Iran、霍尔木兹海峡
-
-
----
-### 日本新潟致命交通事故 港人三死一重伤
-
-*2026-12-31 19:16｜8world*
-
-日本新潟发生致命交通事故，造成四名香港人三死一伤。日本媒体报道，事故发生在当地时间昨晚（30日）9点左右，地点是新潟市秋叶区。事故涉及三辆车，其中一辆汽车载有四名香港人，当中三人死亡，包括一名四岁女童和两名年龄分别为67岁和73岁的年长者；另有一名38岁男子受重伤。警方相信车上四人是亲属关系。另外两辆涉事汽车的司机都没有受伤。据了解，事发时，周边道路有结冰。警方正在调查事发原因。
-
-摘要：日本新潟市30日晚上发生三车相撞事故，四名香港人三死一重伤。
-
-死者包括一名4岁女童及67岁、73岁年长者；38岁男子重伤，警方相信四人是亲属。
-
-事发时周边道路结冰，警方正调查事故原因；另两辆车司机无伤。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fscreenshot_2026-12-31_191601.png%3Fitok%3DXwLa881c&q=75"></div>
-
-据了解，事发时，周边道路有结冰。（图：日本放送协会）
-
-日本新潟发生致命交通事故，造成四名香港人三死一伤。
-
-日本媒体报道，事故发生在当地时间昨晚（30日）9点左右，地点是新潟市秋叶区。
-
-事故涉及三辆车，其中一辆汽车载有四名香港人，当中三人死亡，包括一名四岁女童和两名年龄分别为67岁和73岁的年长者；另有一名38岁男子受重伤。警方相信车上四人是亲属关系。
-
-据了解，事发时，周边道路有结冰。警方正在调查事发原因。
-
-標籤：致命交通事故、日本新潟县
-
-
----
-### 不足月便被接生贩卖 印度13名婴儿获救一医生被捕
-
-*2026-12-31 18:54｜8world*
-
-摘要：印度警方在卡纳塔克邦涉嫌婴儿贩卖案中再救出9名婴儿，获救总数增至13名。
-
-警方逮捕一名私立医院客座医生，指她涉嫌参与全部13名婴儿接生；婴儿疑被提前剖腹产后贩卖。
-
-此前已有四人被捕；警方继续追查贩卖网络范围和其他涉案人员。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fweb_2.png%3Fitok%3DJHbPw8W_&q=75"></div>
-
-印度警方逮捕一名涉嫌参与婴儿贩卖案的客座医生瓦苏达·雷迪。（图：新德里电视台）
-
-印度警方在一起涉嫌婴儿贩卖案件中救九名婴儿，并逮捕一名私立医院的客座医生，使在这起案件中获救的婴儿总数达到 13 名。
-
-印度新德里电视台（ NDTV ）报道，这起案件发生在卡纳塔克邦（ Karnataka ）贝拉里（ Ballari ）。
-
-据报道，当地警方上个月救出四名婴儿，并在进一步调查后发现，有另外九名婴儿疑似被卖至泰米尔纳德邦（ Tamil Nadu ）不同地区的家庭。
-
-警方相信，刚被逮捕的客座医生瓦苏达 · 雷迪（ Vasudha Reddy ）涉嫌参与全部 13 名婴儿的接生工作。警方指，这些婴儿在尚未足月的情况下，通过剖腹产手术提前出生，随后被贩卖。
-
-报道也指，此前已有四人被逮捕，其中包括两名贾亚纳加拉医学科学研究所（ Vijayanagara Institute of Medical Sciences ）的工作人员。
-
-当地警方正继续调查，以查明该贩卖网络的完整范围，并找出其他涉案人员。
-
-標籤：印度、India、警方、police、婴儿贩卖
-
-
----
-### 澳洲最大连锁超市遭网袭关闭网购服务 销售额损失约10亿澳元
-
-*2026-12-31 18:12｜8world*
-
-摘要：澳大利亚最大连锁超市Woolworths遭网络袭击，被迫关闭网购服务，本月销售额损失约10亿澳元。
-
-集团称，网袭导致1400万名客户资料外泄，约占澳洲全国一半人口。
-
-由于这段期间正值圣诞销售旺季，对集团业务的影响更为严重。集团预计核心零售系统下月底前恢复运作。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F2026-12-16t062551z_672629067_rc2s8paoy9h5_rtrmadp_3_australia-cyber-woolworths.jpg%3Fitok%3Dmkr9hM5K&q=75"></div>
-
-澳大利亚最大连锁超市伍尔沃斯（Woolworths）。（图：路透社）
-
-澳大利亚最大连锁超市伍尔沃斯（Woolworths）早前因为发生网络袭击而被迫关闭网购服务，导致集团这个月蒙受大约10亿澳元或约相等于8亿4500万新元的销售额损失。
-
-集团说，这个月初发生的网袭事件导致1400万名客户的资料外泄，约占澳洲全国一半人口。为避免系统进一步遭黑客入侵，集团暂时关闭网上购物和忠诚客户服务。
-
-集团表示，从这个月8日到昨天为止，公司共蒙受大约10亿澳元的营业亏损。当中，旗下营收最大的食品业务，亏损额达到大约8600万澳元。由于这段期间正值圣诞销售旺季，对集团业务的影响更为严重。
-
-集团说，库存管理系统正逐步改善，并预计所有的核心零售系统会在下个月底之前恢复运作。
-
-標籤：伍尔沃斯、Woolworths、网络袭击、澳大利亚
 
 
 ---
@@ -1919,6 +1891,36 @@ MHC和合作伙伴正通过电邮通知可能受影响的会员，说明涉及�
 据报道，这是中国国家互联网信息办公室及国家市场监督管理总局联合发布的《网络测评活动规范》实施以来，首起宣判的虚假测评刑事案件。
 
 標籤：小米、xiaomi SUV7、测试、判监禁、中国
+
+
+---
+### 2026年最后一个交易日 美股全面下滑
+
+*2027-01-01 08:05｜8world*
+
+股市动态：美国华尔街股市在2026年最后一个交易日全面下滑。道琼斯工商指数下跌441点，报4万9520点；标准与普尔500指数退低65点，报7265点；反映科技股走势的纳斯达克指数下滑236点，报2万4493点。这三大指数去年全年的涨幅都是2022年以来最小的。其中，标普500指数去年最后四个月都是下跌的，这是1941年来首次出现的情况。
+
+摘要：美国华尔街股市在2026年最后一个交易日全面下滑。
+
+道指跌441点，标普500指数跌65点，纳斯达克指数跌236点。
+
+三大指数全年涨幅为2022年以来最小；标普500指数连续4个月下跌，为1941年来首次。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fap26358557084229.jpg%3Fitok%3DgIEL9b8w&q=75"></div>
+
+美国华尔街股市在2026年最后一个交易日全面下滑。（图：美联社）
+
+美国华尔街股市在2026年最后一个交易日全面下滑。
+
+道琼斯工商指数下跌441点，报4万9520点；标准与普尔500指数退低65点，报7265点；反映科技股走势的纳斯达克指数下滑236点，报2万4493点。
+
+这三大指数去年全年的涨幅都是2022年以来最小的。其中，标普500指数去年最后四个月都是下跌的，这是1941年来首次出现的情况。
+
+標籤：华尔街股市、America wall street stock、US 股市、美国
 
 
 ---
@@ -2755,6 +2757,36 @@ MHC和合作伙伴正通过电邮通知可能受影响的会员，说明涉及�
 梅妈膝下育有两子两女，分别为长子梅启明、次子梅德明、三女梅爱芳及幼女歌后梅艳芳。次子与两名女儿均先后不敌癌魔病逝。2000年，身为歌手兼演员的三女梅爱芳率先因子宫颈癌病逝；仅仅3年后，红遍华人圈的传奇巨星、四女梅艳芳同样不敌子宫颈癌摧残，在40岁黄金年华香消玉殒，震撼整个演艺圈；到了2015年，次子梅德明也因喉癌撒手人寰。
 
 標籤：梅艳芳、Anita Mui、梅覃美金、覃美金、Tam Mei Kam
+
+
+---
+### 跨年夜等来惊喜 ！配合2027年Pokémon世界锦标赛，无人机秀点亮滨海湾
+
+*2027-01-01 10:56｜吴淑慧*
+
+摘要：滨海湾跨年夜除了烟花，还惊喜上演Pokémon主题无人机秀，Pikachu和Solgaleo现身夜空，成为不少民众的跨年亮点。
+
+2027 Pokémon World Championships将首次落户新加坡，定于2027年8月13日至15日举行，主场设在新加坡博览中心。
+
+压轴“Championship Sunday”将在新加坡室内体育馆举行；赛事涵盖Pokémon集换式卡牌游戏、VGC和Pokémon GO，门票及周边详情未公布。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_pokemon-1.jpg%3Fitok%3DTGRab48e&q=75"></div>
+
+跨年夜，在滨海湾等了4小时 烟花 ，结果收获意外惊喜！有网民在社交媒体分享，元旦的滨海湾夜空除了跨年烟花，还出现一场Pokémon主题无人机秀，Pikachu和Solgaleo等Pokémon在夜空中亮起，让现场大朋友、小朋友兴奋不已，直呼是跨年夜的亮点。
+
+这场无人机秀相信为2027年的Pokémon热潮暖场。一年一度的Pokémon World Championships确定将在 2027年首次来到新加坡 ，全球顶尖训练家届时齐聚狮城一较高下。赛事将于2027年8月13日至15日在新加坡博览中心举行，压轴的“Championship Sunday”则移师新加坡室内体育馆。
+
+消息是在美国时间8月30日、于旧金山举行的2026 Pokémon World Championships闭幕礼上宣布的。这不仅是世界级Pokémon赛事首度来到新加坡，也是新加坡第一次担任这项年度大赛的东道主。比赛项目包括Pokémon集换式卡牌游戏、Pokémon电子游戏锦标赛（VGC）和Pokémon GO，不论你是卡牌玩家、电玩高手，还是每天拿着手机抓宝的玩家，2027年8月都有理由先把这几天空下来。
+
+至于活动会不会有特别周边、粉丝体验活动、入场及售票安排，主办方目前尚未公布，详情有待日后揭晓。从跨年夜的无人机秀到8月的世界锦标赛，2027年对新加坡Pokémon迷来说，看来会是热闹的一年。
+
+標籤：2027 Pokémon World Championships、Pokémon
 
 
 ---
@@ -3733,86 +3765,6 @@ Simon Says的菜单并不局限于海南菜，还备有深受本地人喜爱的�
 📍 丰六道烧腊铺/潮六鲜鸡煲牛肉火锅 66, Jalan Sutera Tanjung 8/4, Taman Sutera Utama, 81300 Johor Bahru, Johor.
 
 標籤：丰六道、杨明
-
-
----
-### 【JB吃喝玩乐】新山圣诞跨年新去处 Sunway Puteri Hills悠闲趴趴走
-
-*2026-12-24 10:42｜李宛纹*
-
-摘要：Sunway City Iskandar Puteri推出“HAPIDANBUI圣诞音乐节”，活动至12月27日；Sunway Big Box设有Sanrio圣诞打卡屋、小市集和亮灯仪式，消费满RM350（约S$109）可换限定徽章。
-
-HAPIDANBUI是Sanrio于2020年推出的6人男子偶像企划组合，成员包括Pochacco、Tuxedosam、Kerokerokeroppi、Bad Badtz-Maru、Hangyodon和Ahiru no Pekkle。
-
-Sunway Puteri Hills主打户外体验，可看海边灯饰、扭蛋屋，集齐3个印章可免费兑换Gelato冰淇淋；这里也是今年8月开放的新山休闲新地标。
-
-12月31日5pm至12am，Sunway Puteri Hills将办跨年活动，包含Live Band、市集、拍照赠礼、10家餐厅深夜营业，以及Circuit Dynamic Area烟花秀。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox03.jpg%3Fitok%3DNeGeNRwS&q=35"></div><p align="center"><em>圣诞亮灯仪式邀请了网络人气歌手Bell玲惠来演唱（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox06.jpg%3Fitok%3DxBO0RDUH&q=75"></div><p align="center"><em>Sunway Big Box消费满RM350可兑换限定徽章。（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox01.jpg%3Fitok%3Dcrp_1-cS&q=65"></div><p align="center"><em>这里是HAPIDANBUI圣诞音乐节的必来打卡点（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox02.jpg%3Fitok%3Di27hJ2Iz&q=75"></div><p align="center"><em>小小圣诞市集，主要售卖面包、小饼干、冰淇淋和宠物零食（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox04.jpg%3Fitok%3D9B1lISmm&q=75"></div><p align="center"><em>HAPIDANBUI带来不一样的圣诞气氛（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox05.jpg%3Fitok%3DWr2fJHs4&q=75"></div><p align="center"><em>HAPIDANBUI是三丽鸥（Sanrio）于2020年 推出的六人男子偶像企划组合，主打用轻松治愈的氛围给粉丝打气（图：李宛纹）</em></p>
-
-这个圣诞节，Sunway City Iskandar Puteri把HAPIDANBUI Sanrio 6大角色带来新山了！这次的主题是HAPIDANBUI圣诞音乐节，是那种很不一样的圣诞气氛，活动到12月27日。
-
-这里有个特别打造的Sanrio圣诞打卡屋，全部设计到很精致，还有小小圣诞市集，圣诞亮灯仪式还邀请了网络人气歌手Bell玲惠来演唱。在这里消费满RM350（约S$109）可兑换限定徽章。
-
-HAPIDANBUI是Sanrio于2020年推出的6人男子偶像企划组合，主打用轻松治愈的氛围给粉丝打气。成员包括：帕恰狗（Pochacco）、山姆企鹅（Tuxedosam）、大眼蛙（Kerokerokeroppi）、酷企鹅（Bad Badtz-Maru）、人鱼汉顿（Hangyodon）、贝克鸭（Ahiru no Pekkle）。
-
-来这里看HAPIDANBUI海边灯饰和可爱的扭蛋屋，白天和晚上景观大不同。集齐3个印章，可以免费换取Gelato冰淇淋，也有限量周边可以兑换。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills03.jpg%3Fitok%3DzZMZdwcq&q=75"></div><p align="center"><em>这里的餐厅都是独栋山坡式设计（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills04.jpg%3Fitok%3DlrwDSCWx&q=75"></div><p align="center"><em>大家熟悉的连锁南洋餐厅福气安康“升级”为Makan Makan by Hock Kee（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills05.jpg%3Fitok%3Dl1QH9BoM&q=70"></div><p align="center"><em>来这里有一种远离城市繁忙节奏的感觉（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills06.jpg%3Fitok%3DYKygQ83q&q=75"></div><p align="center"><em>小小跨年市集，摊位不多但是有特色（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills08.jpg%3Fitok%3DsuslO6xy&q=70"></div><p align="center"><em>随便逛会出其不意看到圣诞惊喜摆设（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills07.jpg%3Fitok%3DtK4kq89h&q=75"></div><p align="center"><em>领取免费固本可以到Photobooth拍即时照片（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills09.jpg%3Fitok%3DcYdDOmim&q=75"></div><p align="center"><em>不喜欢太热闹，可以考虑来这里跨年倒数和看烟花（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills10.jpg%3Fitok%3D0qkaL5uV&q=75"></div><p align="center"><em>HAPIDANBUI圣诞音乐节活动到12月27日（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills11.jpg%3Fitok%3DG3THhGOU&q=75"></div><p align="center"><em>可爱的扭蛋屋（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills12.jpg%3Fitok%3Dgx70Me46&q=75"></div><p align="center"><em>来这里看HAPIDANBUI海边灯饰（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills13.jpg%3Fitok%3DFQ4DqaYW&q=75"></div><p align="center"><em>集齐3个印章，可以免费换取Gelato冰淇淋（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills01.jpg%3Fitok%3D9C0Uli4E&q=75"></div><p align="center"><em>Sunway Puteri Hills今年8月才正式开放（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills02.jpg%3Fitok%3DTzD34EMf&q=75"></div><p align="center"><em>这家泰国餐厅的最大特色就是在店外停放了一辆可爱古董车（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261224_ls_puterihills14.png%3Fitok%3DN5TDvled&q=75"></div><p align="center"><em>Sunway Puteri Hills能看到Jeffrey Cheah Circuit 赛车场景观。（图：李宛纹）</em></p>
-
-今年8月才正式开放的 Sunway Puteri Hills，最近成为新山值得探索的休闲新地标。这里与一般购物商场很不一样，占地超过10英亩，采用独栋山坡式设计，集合餐厅、咖啡馆及休闲空间。这里最大的特色，就是一边可以眺望柔佛海峡及对岸新加坡方向的海景，另一边则能俯瞰 Jeffrey Cheah Circuit 赛车场景观。无论是吃饭、喝咖啡，还是沿着山坡散步，都有一种远离城市繁忙节奏的感觉。
-
-12月31日，Sunway Puteri Hills 将举办跨年活动，从下午5pm一直持续至凌晨12am，让大家可以在比较轻松的环境中享受美食、音乐与烟花。
-
-在The Viewpoint（Reef Seafood后方），可以欣赏海边现场乐队、萨克斯风演奏，也能点歌+留下自己的故事。现场设有市集摊位，可以寻找饮料、特色小吃及本地特色商品，边逛边吃，为跨年增添热闹气氛。
-
-这里有不少值得拍照的角落，结合山坡建筑、海景、夕阳及赛车场景观，喜欢拍照的朋友可以慢慢探索。活动期间还准备了免费小礼物，包括即时照片及活动限定钥匙扣。
-
-Cheval Café Bar & Bistro、Made on Monday、a’rest Cafe、Kaetsu、Makan Makan by Hock Kee、Reef Seafood、Khunya Thai Signature、Padi Malaya、Padi House 及 Classico Gelato。无论想吃海鲜、泰餐、日料还是甜品，都有不同选择。
-
-重头戏当然是午夜倒数！大家可以在 Circuit Dynamic Area 欣赏独特赛车场景下的烟花秀，一起倒数迎接2027年。相比人挤人的大型跨年场地，Sunway Puteri Hills 多了一份山海景观与休闲氛围。想找一个可以吃美食、听音乐、逛市集，又能看烟花的跨年地点，这里或许是不错的选择。
-
-標籤：Sunway Puteri Hills、Sunway City Iskandar Puteri、HAPIDANBUI、Sanrio、圣诞2026
 
 
 ---

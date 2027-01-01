@@ -60,7 +60,7 @@
 
 以科技进步、创新创造和数字化转型驱动增长
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/O5BReVH7NCsaZPGDEgQwp5_QM6UuJRgZ16K_e-ERa-AsA0ktIsFZ222WIjGOkmsWitQkWFXgsnzdkDSTsJE7t668QqEvrmjj5FSWu6iHekfgLycZ8LzbybBX5DVzhPdX/vnanet_potal-gia-lai-mo-hanh-lang-logistics-dong-tay-88499771.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwp5_QM6UuJRgZ16K_e-ERa-AsA0ktIsFZ222WIjGOkmsWitQkWFXgsnzdkDSTsJE7t668QqEvrmjj5FSWu6iHekfgLycZ8LzbybBX5DVzhPdX%2Fvnanet_potal-gia-lai-mo-hanh-lang-logistics-dong-tay-88499771.jpg.avif&q=75"></div>
 
 集装箱船进出归仁港。该港是西原地区货物进出口的重要门户，也是嘉莱省物流体系的重要枢纽。图：越通社
 
@@ -78,7 +78,7 @@
 
 一个真正自主的经济体，必须具备保障粮食安全和能源安全的能力，并能够在国际市场出现波动时维持生产、保障就业。我们掌握的核心技术越多，拥有的可靠合作伙伴越多，就越能把握发展主动权，减少对外依赖。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/O5BReVH7NCsaZPGDEgQwp48r-5yxKVkzsBlfXX-OUiuuekrZpQWYEu3t0sz818iEkaNjKiOWtnyXujKBtkBna-Iz0O4QynrxZX1Pusi3P_GhcFwZyWC4M3Nqb7TjB-8n/vnanet-bieu-dien-nghe-thuat-tai-chuong-trinh-anh-ttxvn.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwp48r-5yxKVkzsBlfXX-OUiuuekrZpQWYEu3t0sz818iEkaNjKiOWtnyXujKBtkBna-Iz0O4QynrxZX1Pusi3P_GhcFwZyWC4M3Nqb7TjB-8n%2Fvnanet-bieu-dien-nghe-thuat-tai-chuong-trinh-anh-ttxvn.jpg.avif&q=75"></div>
 
 2026年11月1日晚，越南文化数字地图平台（CMAP）在河内文庙—国子监国家特别遗迹区正式发布。图为发布仪式上的文艺表演。图：越通社
 
@@ -162,7 +162,7 @@
 
 *2026-10-06 16:54｜更新：2026-10-06 17:04*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8hkP-ohjOupSjZF8BRC5l0IzPRfvjPlKsLffPzeJmwPn1wT1HORt0-UfhmcuNu6qQ/vnanet-laos.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8hkP-ohjOupSjZF8BRC5l0IzPRfvjPlKsLffPzeJmwPn1wT1HORt0-UfhmcuNu6qQ%2Fvnanet-laos.jpg.webp&q=75"></div>
 
 越通社河内——应老挝总理沙伦赛·贡玛西的邀请，越南政府总理黎明兴将于2026年10月8日至9日率越南高级代表团对老挝人民民主共和国进行正式访问。值此机会，老挝驻越南大使坎葆·恩塔万（Khamphao Ernthavanh）就此次访问及两国合作关系接受了越通社记者的采访。 坎葆·恩塔万大使强调，黎明兴总理此次对老挝进行正式访问对两国特殊关系具有极其重要的意义，旨在进一步加强越老伟大友谊、特殊团结、全面合作与战略对接关系。此访重申了落实两党、两国最高领导人近期达成的各项协议与共识的坚定决心。这也是两党分别成功举行全国代表大会后的传统性互访，同时是黎明兴同志就任越南政府总理后首次对老挝进行访问。此次访问有助于推动各项合作计划与项目的落实，特别是最近第48届越老政府间联合委员会会议所达成的共识。 关于双边经贸合作，坎葆·恩塔万大使表示，两国将继续努力推动经贸合作与政治关系相匹配，着力促进贸易与投资增长。2025年双边贸易额达近30亿美元；2026年前八个月达约16.5亿美元。越南目前是老挝的主要投资来源地之一，投资项目不断增加，特别是在能源、矿产、农业、服务业等领域的优质项目。未来一段时间，双方合作将继续拓展至数字经济、电子商务、创新创业、能源、农业及高质量人力资源开发等领域；同时为两国企业开展实地考察、了解彼此能力创造便利条件，共同落实各项合作协议。 为深化“战略对接”内涵，老挝驻越南大使坎葆·恩塔万（Khamphao Ernthavanh）认为应重点抓好以下四大核心内容。第一，经济与基础设施互联互通。这是拥有2000多公里共同边境线的两国实现对接的重中之重。建设交通、物流、能源、边境口岸及数字基础设施具有至关重要的作用。 第二，人力资源开发。从长远来看，这是具有最深远意义的领域。双方一致同意将老挝赴越留学奖学金名额增加至每年1300多名；维持面向老挝领导干部的年度交流与专题研究项目，旨在提升其科技与管理能力； 同时在老挝筹建老越友好大学。 第三，科技发展与数字化转型。两国需加强经验交流，深化在数据、电子商务、创新、网络安全和数字基础设施领域的合作，更好地服务于民生和企业经营。 第四，加强地方间合作与民心相通。推进两国各省市间的交流合作，为青年一代交流学习创造条件，使其更深刻地理解两国特殊关系，继承和发扬老一辈精心培育的传统友谊。 在评估交通基础设施、物流、能源及边境贸易连接时，坎葆·恩塔万大使认为，交通与物流连接是帮助老挝实现从内陆国家转变为连接区域与国际的国家的最重要环节。两国领导人已同意优先推进河内—万象高速公路和老越铁路项目等重大项目，为扩大过境越南领土的海运物流创造条件。相关连接线路于2030年建成时，老挝货物海运时间与成本将有所减少，交货时间缩短，产品质量得以保证。 除运输外，老方希望越方继续给予更多关注并加大对电力行业的投资，特别是大型风电项目。关于边境贸易，2000多公里的共同边界线是边境贸易日益发展的有利条件，便利边境地区人民开展贸易与商业合作。交通基础设施、能源、贸易与数字化转型的成功对接，将为加强战略衔接、提升合作质量奠定重要基础，为两国人民带来最高利益，并加强在区域及国际论坛上的协调配合。 坎葆·恩塔万大使总结道，老越伟大友谊、特殊团结、全面合作与战略对接关系是最重要的基石，让当今青年一代有责任继承、发扬并成功实现未来的各项目标。（完）
 
@@ -198,7 +198,7 @@
 
 越南工贸部副部长阮越山表示，本次产品周展示的每一件产品不仅具有商业价值，也承载着两国各自土地、人民和文化的故事。因此，让产品更加贴近消费者，也是增进两国人民相互了解的一种方式。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/oLEkzPrlN42noGehH_8OVLtRyfECZcyYDuySdy4BJ12toX9QLsQFWuRYosCJKXLU/vietlao.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVLtRyfECZcyYDuySdy4BJ12toX9QLsQFWuRYosCJKXLU%2Fvietlao.jpg.avif&q=75"></div>
 
 越南工贸部副部长阮越山发表讲话。图自Vietnam+
 
@@ -1718,7 +1718,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 *2026-12-31 08:44｜更新：2026-12-31 08:49*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt_mhWASJPNiviajqIsf7uXPSmEjAhO8r7vUnirpkuWJl/b.png.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_mhWASJPNiviajqIsf7uXPSmEjAhO8r7vUnirpkuWJl%2Fb.png.webp&q=75"></div>
 
 越通社胡志明市——越南胡志明市国际金融中心（VIFC-HCMC）计划于2027年通过国际信贷、投资基金与并购（M&A）、市政债券、大宗商品交易和金融科技（Fintech）五大渠道，推动6项融资、投资及并购交易，总额超过6亿美元。 此举标志着金融中心建设从搭建基础平台转向推动实际资金流动，为满足胡志明市日益增长的基础设施建设和经济发展融资需求提供支持。 根据计划，国际信贷渠道预计开展3笔交易，总额约2.205亿美元。其中，2027年第一季度将实施EQuest Capital有限公司获得2050万美元贷款以及Techcombank International从新加坡大华银行（UOB）获得1亿美元贷款并转贷给国内基础设施项目两项交易。EQuest Capital还计划后续再获得1亿美元贷款。 在投资基金、资产管理和并购领域，金融中心计划成立自主管理投资公司（CIF），从外国投资者处募集约2.75亿美元；同时推进两项投资及并购交易，总额约1.16亿至1.3亿美元。 在市政债券和项目债券方面，VIFC-HCMC正与有关部门协调完善发行方案，预计提交胡志明市人民议会审议。2027年第一季度拟开展首期试点发行，规模约1.946万亿越盾（约7500万美元），资金预计用于翁布大桥下游排水系统项目。 在大宗商品交易领域，金融中心的三家成员单位正完善申请设立商品交易所的相关条件，初期重点交易东南部地区和湄公河三角洲具有优势的农产品。在金融科技领域，金融中心计划于2027年第一季度首次发放受监管沙盒试点许可证，重点支持面向国际游客的支付产品。 然而，相关交易的推进仍取决于资本账户管理、外汇管理、外币出资手续、税收政策及监管机制等问题的解决。金融中心共用信息技术系统的审批手续也有待完成。 2027年第一季度，VIFC-HCMC运营机构将优先支持两家成员银行尽早开业并启动首批交易，完善债券发行文件，出台职权范围内的相关指导性文件。金融中心建议胡志明市人民委员会与政府协调，尽快修订和补充第329/2025/NĐ-CP号议定；同时建议财政部就税收问题提供指导，并配合完善监管机构模式。 经过首年运营，VIFC-HCMC已拥有24家成员单位，注册资本总额约2.0197亿美元（不包括银行）。预计到2030年，金融中心融资和投资规模将达到约92亿美元。首批两家成员银行MB Global和Techcombank International已获得经营许可。 2027年被视为检验VIFC-HCMC实际运营能力的关键阶段。五大融资渠道能否顺利投入运营，将直接影响金融中心对胡志明市经济社会发展融资需求的支持力度。（完）
 

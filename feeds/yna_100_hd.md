@@ -474,10 +474,6 @@ BTS于4月在京畿道高阳市举行“阿里郎”首站演唱会，之后在�
 
 12月29日，外交部领事安全局局长柳秉锡（左一）主持召开外交部与驻古巴大使馆的联合情况检查会。 韩联社/外交部供图（图片严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010106050088100_P2.jpg&q=75"></div><p align="center"><em>釜山无人机秀迎新年</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010105970088100_P2.jpg&q=75"></div><p align="center"><em>李在明参拜显忠院</em></p>
-
 
 ---
 ### 韩国国会通过驻外维和部队派遣期限延长案
@@ -493,10 +489,6 @@ BTS于4月在京畿道高阳市举行“阿里郎”首站演唱会，之后在�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914610001300_P4.jpg&q=75"></div>
 
 12月29日，在首尔汝矣岛，韩国国会召开全体会议。 韩联社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010106050088100_P2.jpg&q=75"></div><p align="center"><em>釜山无人机秀迎新年</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010105970088100_P2.jpg&q=75"></div><p align="center"><em>李在明参拜显忠院</em></p>
 
 
 ---
@@ -517,12 +509,6 @@ BTS于4月在京畿道高阳市举行“阿里郎”首站演唱会，之后在�
 美国总统特朗普在对古巴采取军事行动后提及与古巴谈判的可能性，蒙松就此重申对话意愿，但否认美方所谓“对话成行”的主张。他说，古巴未获取或研发旨在攻击美国领土的武器。古巴将竭尽全力防止军事紧张局势升级，但同时绝不会放弃行使自我防御的主权权利，并将毫不犹豫地采取一切正当措施维护该权利。
 
 韩国与古巴于2024年2月建立外交关系，去年两国在对方首都分别开设常驻大使馆。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122903370001300_P4.jpg&q=75"></div><p align="center"><em>古巴驻韩大使馆 韩联社</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
 
 
 ---
@@ -555,10 +541,6 @@ BTS于4月在京畿道高阳市举行“阿里郎”首站演唱会，之后在�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F05%2F26%2FPYH2026052614110001300_P4.jpg&q=75"></div>
 
 资料图片：5月26日，在庆尚南道昌原市，韩国总统李在明出席未来国防战略委员会第一次会议，并听取有关核动力潜艇研发计划的报告。 韩联社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
 
 
 ---
@@ -594,10 +576,6 @@ BTS于4月在京畿道高阳市举行“阿里郎”首站演唱会，之后在�
 
 12月29日，外交部领事安全局局长柳秉锡（左一）主持召开外交部与驻古巴大使馆的联合情况检查会。 韩联社/外交部供图（图片严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
-
 
 ---
 ### 韩宪院现有审判庭将审理最高院长弹劾案 无法官回避
@@ -613,10 +591,6 @@ BTS于4月在京畿道高阳市举行“阿里郎”首站演唱会，之后在�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228003300881_01_i_P4.jpg&q=75"></div>
 
 12月28日，在宪法法院前，警力正在执勤。 韩联社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010106050088100_P2.jpg&q=75"></div><p align="center"><em>釜山无人机秀迎新年</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010105970088100_P2.jpg&q=75"></div><p align="center"><em>李在明参拜显忠院</em></p>
 
 
 ---
@@ -637,10 +611,6 @@ BTS于4月在京畿道高阳市举行“阿里郎”首站演唱会，之后在�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F28%2FPYH2026122813620001300_P4.jpg&q=75"></div>
 
 12月28日，在中央政府果川办公楼，检察总长人选推荐委员会委员长文武一发言。 韩联社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
 
 
 ---
@@ -666,10 +636,6 @@ BTS于4月在京畿道高阳市举行“阿里郎”首站演唱会，之后在�
 
 12月28日，任雄淳（右）发文介绍与美国驻韩大使米歇尔·斯蒂尔会见情况。 任雄淳社交平台X账号截图（图片严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010106050088100_P2.jpg&q=75"></div><p align="center"><em>釜山无人机秀迎新年</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010105970088100_P2.jpg&q=75"></div><p align="center"><em>李在明参拜显忠院</em></p>
-
 
 ---
 ### 朝鲜最高人民会议调整国家领导班子
@@ -693,10 +659,6 @@ BTS于4月在京畿道高阳市举行“阿里郎”首站演唱会，之后在�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123001740004200_P4.jpg&q=75"></div>
 
 据朝中社12月30日报道，朝鲜第十五届最高人民会议第二次会议于28日至29日在平壤议事堂举行。图为最高人民会议常委会委员长朱昌日29日在会上致闭幕词。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010105970088100_P2.jpg&q=75"></div><p align="center"><em>李在明参拜显忠院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
 
 
 ---
@@ -730,10 +692,6 @@ BTS于4月在京畿道高阳市举行“阿里郎”首站演唱会，之后在�
 
 据朝中社12月30日报道，朝鲜第十五届最高人民会议第二次会议于28日至29日在平壤议事堂举行，国务委员会委员长金正恩（中）发表施政演说。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010106050088100_P2.jpg&q=75"></div><p align="center"><em>釜山无人机秀迎新年</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010105970088100_P2.jpg&q=75"></div><p align="center"><em>李在明参拜显忠院</em></p>
-
 
 ---
 ### 韩综股指2026年收官报5177.8点 较去年末涨近23%
@@ -758,10 +716,6 @@ KOSPI当天低开1.49%（77.82点），报5160.62点，之后跌势持续，一�
 
 KOSDAQ收盘报779.11点，较前一交易日上升17.31点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
-
 
 ---
 ### 股市收盘:KOSPI▼60.64
@@ -769,10 +723,6 @@ KOSDAQ收盘报779.11点，较前一交易日上升17.31点。
 *2026-12-30 15:31｜中文新闻组*
 
 KOSPI收盘报5177.80点，较前一交易日下跌60.64点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
 
 
 ---
@@ -796,12 +746,6 @@ KOSPI收盘报5177.80点，较前一交易日下跌60.64点。
 
 另外，国家数据处曾初步研判第11循环周期的高峰期为2017年9月，此次对此加以修订，确定同年11月为高峰期。同时，确定第12循环周期的低谷阶段为2020年5月，与此前公布的内容一样。 （完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F25%2FPYH2026122501960001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：首尔明洞商业街 韩联社</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
-
 
 ---
 ### 股市开盘:KOSPI▼77.82
@@ -809,10 +753,6 @@ KOSPI收盘报5177.80点，较前一交易日下跌60.64点。
 *2026-12-30 09:01｜中文新闻组*
 
 KOSPI开盘报5160.62点，较前一交易日下跌77.82点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
 
 
 ---
@@ -822,10 +762,6 @@ KOSPI开盘报5160.62点，较前一交易日下跌77.82点。
 
 KOSDAQ开盘报758.84点，较前一交易日下跌2.96点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
-
 
 ---
 ### 股市收盘：KOSDAQ▲24.10
@@ -834,10 +770,6 @@ KOSDAQ开盘报758.84点，较前一交易日下跌2.96点。
 
 KOSDAQ收盘报761.80点，较前一交易日上升24.10点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010105970088100_P2.jpg&q=75"></div><p align="center"><em>李在明参拜显忠院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
 
 ---
 ### 股市收盘：KOSPI▲99.35
@@ -845,10 +777,6 @@ KOSDAQ收盘报761.80点，较前一交易日上升24.10点。
 *2026-12-29 15:33｜中文新闻组*
 
 KOSPI收盘报5238.44点，较前一交易日上升99.35点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
 
 
 ---
@@ -876,10 +804,6 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229002100881_02_i_P4.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
-
 
 ---
 ### 韩企农心在上海虹桥祥源希尔顿打造辛拉面体验区
@@ -904,10 +828,6 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 KOSPI开盘报5181.18点，较前一交易日上升42.09点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
-
 
 ---
 ### 股市开盘：KOSDAQ▲3.83
@@ -915,10 +835,6 @@ KOSPI开盘报5181.18点，较前一交易日上升42.09点。
 *2026-12-29 09:01｜中文新闻组*
 
 KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
 
 
 ---
@@ -957,10 +873,6 @@ KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 2021年 韩国前总统朴槿惠被特赦获释。
 
 2024年 韩国总统尹锡悦因涉嫌带头发动内乱被批准拘留。这是韩国宪政史上司法机关首次对现任总统采取强制措施。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010106050088100_P2.jpg&q=75"></div><p align="center"><em>釜山无人机秀迎新年</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010105970088100_P2.jpg&q=75"></div><p align="center"><em>李在明参拜显忠院</em></p>
 
 
 ---
@@ -1004,10 +916,6 @@ KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 
 据朝中社12月30日报道，朝鲜第十五届最高人民会议第二次会议于28日至29日在平壤议事堂举行，国务委员会委员长金正恩发表施政演说。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010106050088100_P2.jpg&q=75"></div><p align="center"><em>釜山无人机秀迎新年</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010105970088100_P2.jpg&q=75"></div><p align="center"><em>李在明参拜显忠院</em></p>
-
 
 ---
 ### 统计：韩国2025年女性就业率逾55%
@@ -1031,10 +939,6 @@ KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F30%2FACK20261230001500881_03_i_P4.jpg&q=75"></div>
 
 2025年男女平均时薪资料，紫色为男性，青绿色为女性。 《2026年女性经济活动白皮书》截图（图片严禁转载复制）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010106050088100_P2.jpg&q=75"></div><p align="center"><em>釜山无人机秀迎新年</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010105970088100_P2.jpg&q=75"></div><p align="center"><em>李在明参拜显忠院</em></p>
 
 
 ---
@@ -1065,10 +969,6 @@ KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 2026年12月23日韩国主要报纸头条新闻
 
 2026年12月22日韩国主要报纸头条新闻
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010106050088100_P2.jpg&q=75"></div><p align="center"><em>釜山无人机秀迎新年</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010105970088100_P2.jpg&q=75"></div><p align="center"><em>李在明参拜显忠院</em></p>
 
 2026年12月30日韩国主要报纸头条新闻
 
@@ -1114,10 +1014,6 @@ KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 
 2023年 朝鲜国务委员会委员长金正恩在劳动党第八届中央委员会第九次全体会议上宣布，将韩朝关系定性为“敌对的、交战中的两国关系”，并宣称永远都不能与韩国实现统一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
-
 
 ---
 ### 详讯：韩最高院长曹喜大弹劾审判首次庭前会议举行
@@ -1143,10 +1039,6 @@ KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122915900001300_P4.jpg&q=75"></div>
 
 12月29日，在首尔钟路区的宪法裁判所，曹喜大弹劾审判首次庭前会议举行。 韩联社/联合采访团
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010106050088100_P2.jpg&q=75"></div><p align="center"><em>釜山无人机秀迎新年</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010105970088100_P2.jpg&q=75"></div><p align="center"><em>李在明参拜显忠院</em></p>
 
 
 ---
@@ -1186,10 +1078,6 @@ KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 
 12月29日，在全南光州务安机场，济州航空空难遇难者遗属举行追悼活动，要求严惩责任人员。 韩联社/全南光州摄影记者团
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
-
 
 ---
 ### 2026年12月29日韩联社要闻简报
@@ -1217,10 +1105,6 @@ KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229003100881_01_i_P4.jpg&q=75"></div>
 
 12月29日，在位于首尔市钟路区的宪法裁判所，韩国大法院院长曹喜大弹劾审判首次庭前会议举行。图为负责梳理弹劾案审理争点的“受命法官”郑亨植（右）和郑桂先出席会议。 韩联社/联合采访团
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
 
 
 ---
@@ -1270,10 +1154,6 @@ KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 
 2024年12月29日，从泰国曼谷起飞的韩国济州航空7C2216号航班在务安机场降落时坠毁，造成179人遇难。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010106050088100_P2.jpg&q=75"></div><p align="center"><em>釜山无人机秀迎新年</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010105970088100_P2.jpg&q=75"></div><p align="center"><em>李在明参拜显忠院</em></p>
-
 
 ---
 ### 韩国49所高校学生通过决议谴责弹劾最高院长
@@ -1293,10 +1173,6 @@ KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122902030006200_P4.jpg&q=75"></div>
 
 12月29日凌晨，江原大学学生大会在该校春川校区举行。 韩联社/江原大学供图（图片严禁转载复制）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110440088100_P2.jpg&q=75"></div><p align="center"><em>6家公共机构集会反对迁移地方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110420088100_P2.jpg&q=75"></div><p align="center"><em>首尔岁末迎降雪</em></p>
 
 
 ---

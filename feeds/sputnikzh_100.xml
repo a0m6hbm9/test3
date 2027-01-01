@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://sputniknews.cn/</id>
   <title>俄羅斯衛星通訊社 Sputnik 中文（Rossiya Segodnya）</title>
-  <updated>2027-01-01T10:46:00+08:00</updated>
+  <updated>2027-01-01T11:22:00+08:00</updated>
   <author>
     <name>俄羅斯衛星通訊社 Sputnik 中文（Rossiya Segodnya）</name>
   </author>
@@ -130,7 +130,7 @@
 </p>
 <p>据报道，金正恩于12月30日（周三）视察了朝鲜一家主要军工企业。朝中社的报道中并未明确说明所指弹道导弹具体是哪些。报道指出，同一天，金正恩还视察了南浦造船厂，并了解了“一艘重要舰船”的建造进展。
 </p>
-<p align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/09/0c/1061518551_0:50:1000:613_1920x0_80_0_0_3f596213cb347fc499f4f86858e7b9f8.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F09%2F0c%2F1061518551_0%3A50%3A1000%3A613_1920x0_80_0_0_3f596213cb347fc499f4f86858e7b9f8.jpg&q=75"/>
 </p>
 <p align="center"><em>金正恩 - 俄罗斯卫星通讯社, 1920, 01.01.2027</em>
 </p>
@@ -1189,6 +1189,28 @@
     <published>2026-12-31T16:37:00+08:00</published>
   </entry>
   <entry>
+    <id>https://sputniknews.cn/20261231/1074905001.html</id>
+    <title>专家：美国对华芯片限制或加速中国自主人工智能产业发展</title>
+    <updated>2026-12-31T16:58:00+08:00</updated>
+    <author>
+      <name>俄罗斯卫星通讯社</name>
+    </author>
+    <content type="html"><![CDATA[<p>俄罗斯东方学家弗拉基米尔·扎哈罗夫在接受俄罗斯卫星通讯社采访时表示，美国收紧对华人工智能芯片出口管制，反而可能加快中国自主人工智能产业的发展步伐。
+</p>
+<p>美国国会此前通过《Match法案》，旨在加强对出口到中国及其他一些国家的先进人工智能芯片的管控。该法案规定，国会将有权参与打击走私的监管，并收紧对其他国家向中国供应芯片生产设备的限制。
+</p>
+<p>指出：“限制对华供应，他们面临着为中方自主发展人工智能产业提供额外动力的风险，同时也会损害依赖全球市场收入的美国关键创新企业的经济利益。”
+</p>
+<p>这位专家还指出，对那些将人工智能视为关键基础设施核心要素和国防工业基础支柱的美国政府人士来说，取得对主要竞争对手中国的优势至关重要。
+</p>]]></content>
+    <link href="https://sputniknews.cn/20261231/1074905001.html"/>
+    <summary>俄罗斯东方学家弗拉基米尔·扎哈罗夫在接受俄罗斯卫星通讯社采访时表示，美国收紧对华人工智能芯片出口管制，反而可能加快中国自主人工智能产业的发展步伐。</summary>
+    <category term="美国"/>
+    <category term="芯片"/>
+    <category term="中国"/>
+    <published>2026-12-31T16:57:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://sputniknews.cn/20261231/1074904893.html</id>
     <title>中国国防部：任何阻挠中国实现统一的图谋都不会得逞</title>
     <updated>2026-12-31T16:55:00+08:00</updated>
@@ -1217,61 +1239,26 @@
     <published>2026-12-31T16:55:00+08:00</published>
   </entry>
   <entry>
-    <id>https://sputniknews.cn/20261231/1074905001.html</id>
-    <title>专家：美国对华芯片限制或加速中国自主人工智能产业发展</title>
-    <updated>2026-12-31T16:58:00+08:00</updated>
+    <id>https://sputniknews.cn/20270101/1074907751.html</id>
+    <title>英媒：中国智能手机制造商因存储芯片价格上涨而在欧洲失去阵地</title>
+    <updated>2027-01-01T02:49:00+08:00</updated>
     <author>
       <name>俄罗斯卫星通讯社</name>
     </author>
-    <content type="html"><![CDATA[<p>俄罗斯东方学家弗拉基米尔·扎哈罗夫在接受俄罗斯卫星通讯社采访时表示，美国收紧对华人工智能芯片出口管制，反而可能加快中国自主人工智能产业的发展步伐。
+    <content type="html"><![CDATA[<p>俄罗斯卫星通讯社布鲁塞尔12月31日电 据英国《金融时报》援引英国FDM CCS Insight公司的研究报道，由于数据中心所需的存储芯片价格上涨，中国智能手机制造商正在欧洲市场失去阵地。
 </p>
-<p>美国国会此前通过《Match法案》，旨在加强对出口到中国及其他一些国家的先进人工智能芯片的管控。该法案规定，国会将有权参与打击走私的监管，并收紧对其他国家向中国供应芯片生产设备的限制。
+<p>该报写道：“中国智能手机制造商正在欧洲市场失去阵地，因为人工智能数据中心的发展导致存储价格上涨，这使它们难以与苹果和三星等竞争对手竞争。”
 </p>
-<p>指出：“限制对华供应，他们面临着为中方自主发展人工智能产业提供额外动力的风险，同时也会损害依赖全球市场收入的美国关键创新企业的经济利益。”
+<p>文章指出，2026年中国制造商在欧洲智能手机市场的份额从一年前的25%降至19%。同时，在英国这一指标从16%降至12%。
 </p>
-<p>这位专家还指出，对那些将人工智能视为关键基础设施核心要素和国防工业基础支柱的美国政府人士来说，取得对主要竞争对手中国的优势至关重要。
+<p>FDM CCS Insight公司预计，在存储芯片价格进一步上涨的背景下，2027年中国制造商在欧洲智能手机市场的份额将降至18%。
 </p>]]></content>
-    <link href="https://sputniknews.cn/20261231/1074905001.html"/>
-    <summary>俄罗斯东方学家弗拉基米尔·扎哈罗夫在接受俄罗斯卫星通讯社采访时表示，美国收紧对华人工智能芯片出口管制，反而可能加快中国自主人工智能产业的发展步伐。</summary>
-    <category term="美国"/>
+    <link href="https://sputniknews.cn/20270101/1074907751.html"/>
+    <summary>俄罗斯卫星通讯社布鲁塞尔12月31日电 据英国《金融时报》援引英国FDM CCS Insight公司的研究报道，由于数据中心所需的存储芯片价格上涨，中国智能手机制造商正在欧洲市场失去阵地。</summary>
+    <category term="英国"/>
+    <category term="中国"/>
     <category term="芯片"/>
-    <category term="中国"/>
-    <published>2026-12-31T16:57:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://sputniknews.cn/20261231/1074902486.html</id>
-    <title>中俄两国元首互致新年贺电</title>
-    <updated>2026-12-31T11:22:00+08:00</updated>
-    <author>
-      <name>俄罗斯卫星通讯社</name>
-    </author>
-    <content type="html"><![CDATA[<p>据央视新闻报道，2026年12月31日，中国国家主席习近平和俄罗斯总统普京互致新年贺电。
-</p>
-<p>习近平代表中国政府和中国人民，向普京总统和俄罗斯人民致以诚挚祝贺和美好祝愿。习近平指出：
-</p>
-<p>“2026年是战略协作伙伴关系建立30周年和《中俄睦邻友好合作条约》签署25周年，两国关系继往开来，取得新的重要发展。这一年，中俄双边贸易额再创历史新高，能源合作稳步推进，新兴领域合作动能持续释放，‘教育年’活动如火如荼，人员往来更加便利，中俄世代友好的社会基础和民意基础日益巩固。”
-</p>
-<p>习近平强调，2027年，我愿同普京总统继续保持密切交往，引领中俄关系始终沿着正确方向开拓进取、稳步前行，为增进两国人民福祉、促进世界发展进步作出新的贡献。
-</p>
-<p>普京总统向习近平主席致以衷心的节日祝贺，祝中国人民幸福安康。普京表示：
-</p>
-<p>“即将过去的一年，俄中关系取得丰硕成果。两国隆重庆祝《俄中睦邻友好合作条约》签署25周年和俄中战略协作伙伴关系建立30周年。我同习近平主席多次会晤，为两国重点领域合作指明新方向。俄中贸易额再创新高。‘俄中’顺利启动，有效增进两国人文交流。俄方将继续同中方一道，坚定不移持续巩固俄中全面战略协作伙伴关系。我期待同习近平主席以各种形式保持联系。”
-</p>
-<p>同日，中国国务院总理李强同俄罗斯总理米舒斯京互致新年贺电。李强表示，在习近平主席和普京总统战略引领下，中俄关系进入更有作为、更快发展的新阶段。中方愿同俄方一道落实好两国元首达成的重要共识，推动中俄关系与合作持续向前发展，更好惠及两国人民。米舒斯京表示，在双方共同努力下，俄中双边贸易额再创历史新高，重大合作项目取得丰硕成果，相信两国合作将迈上更高水平。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F0c%2F1069760318_0%3A405%3A3094%3A1643_1920x0_80_0_0_fb7b9ea96ef81995f6c7149766033559.jpg&q=75"/>
-</p>
-<p align="center"><em>克宫：普京总统向特朗普总统致圣诞贺电 - 俄罗斯卫星通讯社, 1920, 26.12.2026</em>
-</p>]]></content>
-    <link href="https://sputniknews.cn/20261231/1074902486.html"/>
-    <summary>据央视新闻报道，2026年12月31日，中国国家主席习近平和俄罗斯总统普京互致新年贺电。</summary>
-    <category term="普京"/>
-    <category term="习近平"/>
-    <category term="新年"/>
-    <category term="贺电"/>
-    <category term="中国"/>
-    <category term="俄罗斯"/>
-    <published>2026-12-31T11:22:00+08:00</published>
+    <published>2027-01-01T02:49:00+08:00</published>
   </entry>
   <entry>
     <id>https://sputniknews.cn/20261231/1074899147.html</id>
@@ -1641,7 +1628,7 @@
     </author>
     <content type="html"><![CDATA[<p>世卫组织表示，专家在包括一例死亡的中国出现的三例中东呼吸综合征冠状病毒（MERS-CoV）感染病例之间未发现关联。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimages%2Fsharing%2Farticle%2Fchn%2F1074908298.jpg%3F10341355791798747203&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/images/sharing/article/chn/1074908298.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>世卫组织表示：“迄今为止尚未发现这三例确诊感染病例之间存在流行病学关联。”根据世卫组织的资料显示，在与感染者有过接触并已接受医学监测的人员中未发现新增病例。一名与其中一名感染者居住在一起的人员身上发现了MERS冠状病毒抗体，他身上没有出现任何症状。世卫组织表示，这三名患者在出现症状前两周都在乌鲁木齐市，并且没有离开过乌鲁木齐。去年12月中旬中国确诊了三例中东呼吸综合征冠状病毒（MERS-CoV）感染病例，其中一名患者死亡。俄罗斯联邦消费者权益保护和公益监督局 （Rospotrebnadzor）已向中国发出请求，要求提供有关已确诊感染病例的信息以便进行风险评估。据悉，俄罗斯境内尚未发现病例，并且俄罗斯拥有足够的可以有效检测中东呼吸综合征冠状病毒（MERS-CoV）的检测试剂盒。
 </p>]]></content>
@@ -1651,28 +1638,6 @@
     <category term="冠状病毒"/>
     <category term="中国"/>
     <published>2027-01-01T04:00:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://sputniknews.cn/20270101/1074907751.html</id>
-    <title>英媒：中国智能手机制造商因存储芯片价格上涨而在欧洲失去阵地</title>
-    <updated>2027-01-01T02:49:00+08:00</updated>
-    <author>
-      <name>俄罗斯卫星通讯社</name>
-    </author>
-    <content type="html"><![CDATA[<p>俄罗斯卫星通讯社布鲁塞尔12月31日电 据英国《金融时报》援引英国FDM CCS Insight公司的研究报道，由于数据中心所需的存储芯片价格上涨，中国智能手机制造商正在欧洲市场失去阵地。
-</p>
-<p>该报写道：“中国智能手机制造商正在欧洲市场失去阵地，因为人工智能数据中心的发展导致存储价格上涨，这使它们难以与苹果和三星等竞争对手竞争。”
-</p>
-<p>文章指出，2026年中国制造商在欧洲智能手机市场的份额从一年前的25%降至19%。同时，在英国这一指标从16%降至12%。
-</p>
-<p>FDM CCS Insight公司预计，在存储芯片价格进一步上涨的背景下，2027年中国制造商在欧洲智能手机市场的份额将降至18%。
-</p>]]></content>
-    <link href="https://sputniknews.cn/20270101/1074907751.html"/>
-    <summary>俄罗斯卫星通讯社布鲁塞尔12月31日电 据英国《金融时报》援引英国FDM CCS Insight公司的研究报道，由于数据中心所需的存储芯片价格上涨，中国智能手机制造商正在欧洲市场失去阵地。</summary>
-    <category term="英国"/>
-    <category term="中国"/>
-    <category term="芯片"/>
-    <published>2027-01-01T02:49:00+08:00</published>
   </entry>
   <entry>
     <id>https://sputniknews.cn/20261231/1074906091.html</id>
@@ -1750,6 +1715,41 @@
     <category term="加拿大"/>
     <category term="关税"/>
     <published>2026-12-31T12:07:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://sputniknews.cn/20261231/1074902486.html</id>
+    <title>中俄两国元首互致新年贺电</title>
+    <updated>2026-12-31T11:22:00+08:00</updated>
+    <author>
+      <name>俄罗斯卫星通讯社</name>
+    </author>
+    <content type="html"><![CDATA[<p>据央视新闻报道，2026年12月31日，中国国家主席习近平和俄罗斯总统普京互致新年贺电。
+</p>
+<p>习近平代表中国政府和中国人民，向普京总统和俄罗斯人民致以诚挚祝贺和美好祝愿。习近平指出：
+</p>
+<p>“2026年是战略协作伙伴关系建立30周年和《中俄睦邻友好合作条约》签署25周年，两国关系继往开来，取得新的重要发展。这一年，中俄双边贸易额再创历史新高，能源合作稳步推进，新兴领域合作动能持续释放，‘教育年’活动如火如荼，人员往来更加便利，中俄世代友好的社会基础和民意基础日益巩固。”
+</p>
+<p>习近平强调，2027年，我愿同普京总统继续保持密切交往，引领中俄关系始终沿着正确方向开拓进取、稳步前行，为增进两国人民福祉、促进世界发展进步作出新的贡献。
+</p>
+<p>普京总统向习近平主席致以衷心的节日祝贺，祝中国人民幸福安康。普京表示：
+</p>
+<p>“即将过去的一年，俄中关系取得丰硕成果。两国隆重庆祝《俄中睦邻友好合作条约》签署25周年和俄中战略协作伙伴关系建立30周年。我同习近平主席多次会晤，为两国重点领域合作指明新方向。俄中贸易额再创新高。‘俄中’顺利启动，有效增进两国人文交流。俄方将继续同中方一道，坚定不移持续巩固俄中全面战略协作伙伴关系。我期待同习近平主席以各种形式保持联系。”
+</p>
+<p>同日，中国国务院总理李强同俄罗斯总理米舒斯京互致新年贺电。李强表示，在习近平主席和普京总统战略引领下，中俄关系进入更有作为、更快发展的新阶段。中方愿同俄方一道落实好两国元首达成的重要共识，推动中俄关系与合作持续向前发展，更好惠及两国人民。米舒斯京表示，在双方共同努力下，俄中双边贸易额再创历史新高，重大合作项目取得丰硕成果，相信两国合作将迈上更高水平。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F0c%2F1069760318_0%3A405%3A3094%3A1643_1920x0_80_0_0_fb7b9ea96ef81995f6c7149766033559.jpg&q=75"/>
+</p>
+<p align="center"><em>克宫：普京总统向特朗普总统致圣诞贺电 - 俄罗斯卫星通讯社, 1920, 26.12.2026</em>
+</p>]]></content>
+    <link href="https://sputniknews.cn/20261231/1074902486.html"/>
+    <summary>据央视新闻报道，2026年12月31日，中国国家主席习近平和俄罗斯总统普京互致新年贺电。</summary>
+    <category term="普京"/>
+    <category term="习近平"/>
+    <category term="新年"/>
+    <category term="贺电"/>
+    <category term="中国"/>
+    <category term="俄罗斯"/>
+    <published>2026-12-31T11:22:00+08:00</published>
   </entry>
   <entry>
     <id>https://sputniknews.cn/20261231/1074901145.html</id>
@@ -2729,6 +2729,36 @@
     <published>2026-12-24T20:36:00+08:00</published>
   </entry>
   <entry>
+    <id>https://sputniknews.cn/20270101/1074909798.html</id>
+    <title>特朗普：希望与民主党人合作</title>
+    <updated>2027-01-01T11:22:00+08:00</updated>
+    <author>
+      <name>俄罗斯卫星通讯社</name>
+    </author>
+    <content type="html"><![CDATA[<p>LiveInternet counter /LiveInternet
+</p>
+<p>美国总统唐纳德·特朗普在佛罗里达州海湖庄园举行的新年招待会上表示，希望与在国会选举中获胜的民主党人合作。 2027年1月1日, 俄罗斯卫星通讯社
+</p>
+<p>2027-01-01T11:22+0800
+</p>
+<p>“或者我们可以斗上两年。这大概不是理想的选择，”美国总统补充道。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F03%2F05%2F1064369394_0%3A100%3A1920%3A1180_1920x0_80_0_0_57d24d3c30fb0e5627a489f8756d616f.jpg.webp&q=75"/>
+</p>
+<p align="center"><em>特朗普：希望与民主党人合作 - 俄罗斯卫星通讯社, 1920, 01.01.2027</em>
+</p>
+<p>美国总统唐纳德·特朗普在佛罗里达州海湖庄园举行的新年招待会上表示，希望与在国会选举中获胜的民主党人合作。
+</p>
+<p>“我们将有真正的机会与民主党人合作，在移民问题、医疗保健问题以及许多问题上取得成果。”
+</p>]]></content>
+    <link href="https://sputniknews.cn/20270101/1074909798.html"/>
+    <summary>美国总统唐纳德·特朗普在佛罗里达州海湖庄园举行的新年招待会上表示，希望与在国会选举中获胜的民主党人合作。</summary>
+    <category term="国际"/>
+    <category term="美国"/>
+    <category term="特朗普"/>
+    <published>2027-01-01T11:22:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://sputniknews.cn/20270101/1074909550.html</id>
     <title>阿曼湾一艘油轮遭到不明炮弹袭击</title>
     <updated>2027-01-01T09:56:00+08:00</updated>
@@ -2745,7 +2775,7 @@
 </p>
 <p>© Sputnik / Kostis Ntantamis
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F0b%2F11%2F1045574579_0%3A25%3A1397%3A811_1920x0_80_0_0_2ced0cdad0d1ecb8fc6bba0c9dabf322.jpg&q=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F0b%2F11%2F1045574579_0%3A25%3A1397%3A811_1920x0_80_0_0_77e328d692f894042e485945baf55899.jpg.webp&q=75"/>
 </p>
 <p align="center"><em>阿曼湾一艘油轮遭到不明炮弹袭击 - 俄罗斯卫星通讯社, 1920, 01.01.2027</em>
 </p>
@@ -2898,7 +2928,7 @@
 </p>
 <p>俄罗斯外交部强烈谴责美国对古巴动用武力，称此举完全是无端且非法的。该部指出，莫斯科愿在国际法基础上协助寻求和平解决局势。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102447%2F35%2F1024473562_0%3A319%3A2965%3A1505_1920x0_80_0_0_13289269105b5f359dcaaad121b75d6f.jpg.webp&q=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102447%2F35%2F1024473562_0%3A319%3A2965%3A1505_1920x0_80_0_0_8151eb46f1df1d3cac543548161a2cd8.jpg&q=75"/>
 </p>
 <p align="center"><em>美媒：中情局承认古巴无人机不构成威胁 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em>
 </p>]]></content>
@@ -2928,7 +2958,7 @@
 </p>
 <p>俄罗斯外交部坚决谴责美国对古巴使用武力，称其完全没有理由且非法。俄外交部指出，俄方愿在国际法的基础上，协助寻求局势的和平解决。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1e%2F1074892248_0%3A423%3A3003%3A1624_1920x0_80_0_0_ded5e84fd423314b43c21b6887d46596.jpg&q=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1e%2F1074892248_0%3A423%3A3003%3A1624_1920x0_80_0_0_4a980e469753484e53d0ec193d91d9ca.jpg.webp&q=75"/>
 </p>
 <p align="center"><em>美媒：美国在打击古巴后陷入外交孤立 - 俄罗斯卫星通讯社, 1920, 30.12.2026</em>
 </p>]]></content>
@@ -3015,7 +3045,7 @@
 </p>
 <p>联合国现任秘书长古特雷斯的任期于12月31日期满。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F0a%2F18%2F1062265496_0%3A2%3A3102%3A1243_1920x0_80_0_0_65822d8e86733c7586655205499cc485.jpg&q=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F0a%2F18%2F1062265496_0%3A2%3A3102%3A1243_1920x0_80_0_0_5843ba477fb5c37343b0c236e6f42ff4.jpg.webp&q=75"/>
 </p>
 <p align="center"><em>联合国秘书长古特雷斯告别纽约联合国总部 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em>
 </p>]]></content>
@@ -3158,28 +3188,5 @@
     <category term="特朗普"/>
     <category term="乌克兰冲突"/>
     <published>2026-12-31T08:01:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://sputniknews.cn/20261231/1074900495.html</id>
-    <title>特朗普签署法律禁止对军事行动进行投注</title>
-    <updated>2026-12-31T07:55:00+08:00</updated>
-    <author>
-      <name>俄罗斯卫星通讯社</name>
-    </author>
-    <content type="html"><![CDATA[<p>白宫表示，美国总统唐纳德·特朗普签署了禁止对军事行动进行投注的法案。
-</p>
-<p>政府新闻处在社交平台X上指出，经总统签署成为法律的是国会批准的禁止"死亡投注"的规范。这意味着禁止与、杀戮或恐怖主义相关的赌注。
-</p>
-<p>此前，美国联邦立法赋予当局封锁涉及这些主题的合同的权力。新法律则完全禁止了相关投注。
-</p>
-<p>今年3月，西方媒体报道称，在以色列和美国袭击伊朗之前，美国在线预测平台Polymarket上出现了几笔大型可疑投注，用户从中赚取了约33万美元。本周，有报道称，该网站上出现了数十个可疑的新账户，在美国对古巴发动打击前不久对美古军事冲突进行了投注。
-</p>]]></content>
-    <link href="https://sputniknews.cn/20261231/1074900495.html"/>
-    <summary>白宫表示，美国总统唐纳德·特朗普签署了禁止对军事行动进行投注的法案。</summary>
-    <category term="美国"/>
-    <category term="国际"/>
-    <category term="特朗普"/>
-    <category term="军事"/>
-    <published>2026-12-31T07:55:00+08:00</published>
   </entry>
 </feed>

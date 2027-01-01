@@ -1,3 +1,23 @@
+### Secrets of seasonal shifts revealed using AI – Aboriginal intelligence
+
+*2027-01-01 03:32｜Sam Bradbrook*
+
+For thousands of years, the traditional owners of south-east South Australia have used seaweed and other coastal treasurers to signal the change in seasons.
+
+標籤：Indigenous Culture、Oceans、Indigenous Australians、Conservation、Indigenous Peoples
+
+
+---
+### Medical episode delayed midnight fireworks, police say
+
+*2027-01-01 03:18｜George Yankovich*
+
+New Year's Eve revellers at Glenelg were left hanging at midnight after the fireworks failed to start on time.
+
+標籤：Police、Community and Cultural Events、New Year
+
+
+---
 ### Woman accused of defrauding man of $1.1m over six years
 
 *2027-01-01 03:00｜Lauren Pezet*
@@ -12,7 +32,7 @@ Police allege the pair had known each other for nearly 35 years, and that the wo
 
 *2027-01-01 02:35*
 
-Canberra's first baby of 2027 was born just after midnight and was named after the Biblical city of Nazareth.
+Canberra's first baby of 2027 was born just after midnight and was named after the biblical city of Nazareth.
 
 標籤：New Year、Babies
 
@@ -24,7 +44,7 @@ Canberra's first baby of 2027 was born just after midnight and was named after t
 
 Police charge a 72-year-old man who was filmed allegedly overtaking a police car in the Perth Hills while doing 70 kilometres per hour above the speed limit, as WA's road toll hits an 18-year high.
 
-標籤：Crime、Police、Courts
+標籤：Police、Crime、Courts
 
 
 ---
@@ -42,7 +62,7 @@ Meet Amanda Loader, the Central Queensland cattlewoman who is taking her passion
 
 *2027-01-01 01:23｜Giselle Wakatama*
 
-It was on this day 37 years ago that 16-year-old Michael Swaczak went missing. His body was found in bushland two weeks later but his death has never been solved.
+It was on this day, 37 years ago, that 16-year-old Michael Swaczak went missing. His body was found in bushland two weeks later, but his death has never been solved.
 
 標籤：Homicide、LGBTQIA+、Missing Person、Discrimination
 
@@ -223,23 +243,3 @@ In Cuba's capital, Havana, radiographer Susana Morúa is filled with despair whe
 Cairns Taipans coach Adam Forde is stood down by the club and referred to the NBL's game review panel after verbally abusing a referee.
 
 標籤：NBL、Basketball、Sport
-
-
----
-### The world welcomes in 2027 with fireworks and celebrations
-
-*2026-12-31 20:26｜Thomas Morgan and Scout Wallen*
-
-From far-flung islands in the Pacific to some of the world's biggest metropolises, revellers farewelled 2026 and celebrated the start of a new year.
-
-標籤：New Year、Community and Cultural Events
-
-
----
-### Police generally happy with Victorian New Year's Eve revellers
-
-*2026-12-31 20:08*
-
-A woman was seriously injured by illegal fireworks and police made more than 20 arrests, but crowds were generally well behaved.
-
-標籤：New Year、Crime

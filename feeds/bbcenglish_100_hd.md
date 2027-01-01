@@ -86,46 +86,6 @@ Southern California is bracing for continued excessive rainfall, high winds, and
 
 
 ---
-### Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list
-
-*2026-12-31 18:12*
-
-Also being recognised are Winter Olympians, comedian Sarah Millican, musician Goldie and footballer Fara Williams.
-
-
----
-### 'I started a petition as a worried mum' - honours for social media campaigners
-
-*2026-12-30 22:32*
-
-Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety.
-
-
----
-### Tabby Stoecker and Matt Weston among the sport recipients
-
-*2026-12-30 22:31*
-
-Winter Olympic gold medallists Matt Weston and Tabby Stoecker plus Formula One driver Lando Norris are awarded MBEs in the New Year Honours list.
-
-
----
-### Swimmer Archie Goodburn says MBE for brain cancer advocacy is 'bittersweet'
-
-*2026-12-31 11:04*
-
-The Commonwealth athlete was diagnosed with inoperable brain tumours at the age of 22 and recently made a powerful plea for more research funding.
-
-
----
-### How does the UK honours system work?
-
-*2026-12-30 22:33*
-
-How the New Year, King's Birthday, and other UK honours are decided and awarded.
-
-
----
 ### Weekly quiz: Which famous location does this puppy call his new home?
 
 *2026-12-31 17:03*

@@ -4,51 +4,105 @@
 
 新年伊始，韩江宛如一座灯光舞台，高空、低空绽放的烟花交相辉映。五彩缤纷的烟花与夜空交相辉映，倒映在水面上，为岘港成为直辖市30周年庆典留下了深刻的印象。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTzGS6SAoMnpj4aR2IR1DNWd/02-2428.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTzGS6SAoMnpj4aR2IR1DNWd%2F02-2428.jpg.avif&q=75"></div>
 
 “点亮韩江”5公里赛跑拉开了2026年12月31日晚韩江迎接2027年新年庆祝活动的序幕。许多家庭和孩子们兴致勃勃地在灯火辉煌的龙桥下奔跑。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTzOUtd5gFb_DjdmRfiYb_3M/03-7143.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTzOUtd5gFb_DjdmRfiYb_3M%2F03-7143.jpg.avif&q=75"></div>
 
 一群身着色彩鲜艳的服装的运动员手拉手跑过龙桥，为年底夜晚营造了充满活力的氛围。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTznAQE7SBImbJcDR3s5ajb7/04-2952.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTznAQE7SBImbJcDR3s5ajb7%2F04-2952.jpg.avif&q=75"></div>
 
 随着旧年与新年交接的临近，韩江水面上变得更加热闹，装饰着彩灯的游船和船只沿着江面驶向市中心。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTwnatsllqy_GY54z1l_0o40/05-8984.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTwnatsllqy_GY54z1l_0o40%2F05-8984.jpg.avif&q=75"></div>
 
 在关键时刻到来之前，一队队装饰着鲜花的船只同时聚集在韩江上，五彩缤纷的灯光倒映在水面上。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTzr0jRxdhRFqENAyspG1V3Z/06-1860.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTzr0jRxdhRFqENAyspG1V3Z%2F06-1860.jpg.avif&q=75"></div>
 
 在桥上和韩江两岸，成群的当地居民和游客挤在视野开阔的地方，举着手机，等待着迎接2027年新年的到来。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTyHuPJM8yiClloJUmbHTvSE/07-7326.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTyHuPJM8yiClloJUmbHTvSE%2F07-7326.jpg.avif&q=75"></div>
 
 2027 年 1 月 1 日 零时整，一连串的烟花同时照亮了白藤步行街，与江上游轮的耀眼灯光交相辉映。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTyIWJi8uEZCupNYI3ocNS81/08-7318.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTyIWJi8uEZCupNYI3ocNS81%2F08-7318.jpg.avif&q=75"></div>
 
 在阮文追大桥的高空烟花表演点，成簇的绿色、紫色和黄色烟花摩天轮上空不断绽放。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTx3vattrE3uZ4TZQH9S5xHB/09-2485.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTx3vattrE3uZ4TZQH9S5xHB%2F09-2485.jpg.avif&q=75"></div>
 
 烟花表演持续了约 10 分钟，但具有特殊的意义，它既迎接 2027 年的到来，也庆祝了岘港成为直辖市 30 周年（1997 .1 .1~ 2027 . 1 . 1 ）。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrNXndVCa6lUlANPM9FHHBsKE9gox_SjDma4hxU4Te9Av/10-5348.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrNXndVCa6lUlANPM9FHHBsKE9gox_SjDma4hxU4Te9Av%2F10-5348.jpg.avif&q=75"></div>
 
 一群悬挂着国旗的船只在韩江中央同时燃放烟花，在水面上反射出耀眼的光柱。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrNXndVCa6lUlANPM9FHHBsIRbvVrCH2pJKYz_vVnKj-y/11-1368.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrNXndVCa6lUlANPM9FHHBsIRbvVrCH2pJKYz_vVnKj-y%2F11-1368.jpg.avif&q=75"></div>
 
 2027 年新年伊始的时刻，紫色、白色、黄色和绿色的烟花继续在摩天轮周围绽放。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrNXndVCa6lUlANPM9FHHBsJkpO7TDRR6PxT9F2Vf6fH0/12.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrNXndVCa6lUlANPM9FHHBsJkpO7TDRR6PxT9F2Vf6fH0%2F12.jpg.avif&q=75"></div>
 
 一簇簇高空烟花将韩江上空染成一片红色，为下方色彩鲜艳、装饰着鲜花的船只提供了绝佳的背景。
 
 標籤：韩江、岘港、烟花、'韩江、烟花'
+
+
+---
+### 胡志明市洋溢着迎接2027年新年的热闹气氛【组图】
+
+*2027-01-01 07:35｜更新：2027-01-01 10:22｜Nhan Dan Online*
+
+12月31日晚，众多当地居民和游客聚集在胡志明市中心，沉浸在节日气氛中，等待2027年新年的到来。胡志明市组织了各项艺术、娱乐活动和烟花表演，营造出热闹非凡的氛围。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTxkpO7TDRR6PxT9F2Vf6fH0%2F02.jpg.avif&q=75"></div>
+
+大批当地居民和游客聚集在阮惠步行街，等待新年到来。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTxsrt8-TLMTbAeDPYM-cMI-%2F03.jpg.avif&q=75"></div>
+
+人们在西贡河畔公园里选择好位子欣赏烟花。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTxusMX3bwEXvvBiB3Pa6ytL%2F04.jpg.avif&q=75"></div>
+
+白藤码头的气氛十分热闹。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTyx2FQK_DtZ-1ROPZ6611jV%2F05.jpg.avif&q=75"></div>
+
+迎接2027年新年的倒计时艺术节目 吸引了大量民众。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTxhd1LK2UN6OalP0WdfKXe3%2F06.jpg.avif&q=75"></div>
+
+胡志明市灯火辉煌，五彩缤纷，迎接2027年的到来。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTxnwqcPFn_BjXMwCowAGzrc%2F07.jpg.avif&q=75"></div>
+
+2027 年新年倒计时艺术活动吸引了大量当地居民和游客。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTxgRW6XxgZLU7evsopCpqMK%2F08.jpg.avif&q=75"></div>
+
+2027 年 1 月 1 日 零时整，胡志明市上空绽放出壮观的烟花，迎接 2027 年的到来。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTwDtA8fUJSR4x6jt0xjMAwL%2F09.jpg.avif&q=75"></div>
+
+在艺术灯光的映衬下，胡志明市中心的标志性建筑更加引人注目。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrNXndVCa6lUlANPM9FHHBsJ1ol5tXFHffP6QafuEkaQB%2F10.jpg.avif&q=75"></div>
+
+当地居民和游客拍下了胡志明市上空烟花绽放的精彩瞬间。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrNXndVCa6lUlANPM9FHHBsJcq6Pv3esbPzkxLvT8dBWs%2F11.jpg.avif&q=75"></div>
+
+艺术灯光为胡志明市营造出璀璨夺目的景象。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrNXndVCa6lUlANPM9FHHBsJsrt8-TLMTbAeDPYM-cMI-%2F13.jpg.avif&q=75"></div>
+
+在旧年与新年交接的夜晚，胡志明市的景观璀璨夺目，令人陶醉。
+
+標籤：胡志明市、2027年新年、艺术、烟花、'胡志明市、烟花'
 
 
 ---
@@ -104,55 +158,55 @@
 
 2027元旦越临近，向核还剑湖中心区域集中的人流越多。人们一起漫步并留下难忘的瞬间，等待送旧迎新的时刻。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iEF33h72agYeg0WRe-p5gTr5xMpzBQsD9ftYH0AorOMfZjNGvLHoTm4iqV0DQ2f6sHA/hoan-kiem-7393.png.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iEF33h72agYeg0WRe-p5gTr5xMpzBQsD9ftYH0AorOMfZjNGvLHoTm4iqV0DQ2f6sHA%2Fhoan-kiem-7393.png.avif&q=75"></div>
 
 12月31日晚，还剑湖区域成为吸引众多市民和外国游客的目的地，人们在此渡过2026年的最后一夜。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iEF33h72agYeg0WRe-p5gTr7H3kuE3JYM1VAzbZ376mcFjNGvLHoTm4iqV0DQ2f6sHA/hoan-kiem-9122.png.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iEF33h72agYeg0WRe-p5gTr7H3kuE3JYM1VAzbZ376mcFjNGvLHoTm4iqV0DQ2f6sHA%2Fhoan-kiem-9122.png.avif&q=75"></div>
 
 还剑湖周边各条街道上人流绵延不绝，营造出首都中心喜迎新年的热闹气氛。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iEF33h72agYeg0WRe-p5gTr6pP0c3r96S4RKTmXq2KqbPjNGvLHoTm4iqV0DQ2f6sHA/hoan-kiem-3227.png.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iEF33h72agYeg0WRe-p5gTr6pP0c3r96S4RKTmXq2KqbPjNGvLHoTm4iqV0DQ2f6sHA%2Fhoan-kiem-3227.png.avif&q=75"></div>
 
 许多家庭一同绕湖漫步，在灯火璀璨的街道上享受2026年的最后时光。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iEF33h72agYeg0WRe-p5gTr5aex_YdtfphsnfYvizmpwFjNGvLHoTm4iqV0DQ2f6sHA/hoan-kiem-3203.png.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iEF33h72agYeg0WRe-p5gTr5aex_YdtfphsnfYvizmpwFjNGvLHoTm4iqV0DQ2f6sHA%2Fhoan-kiem-3203.png.avif&q=75"></div>
 
 许多外国游客与首都市民一同融入迎接新年的氛围，探索河内市夜晚的生动风貌。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iEF33h72agYeg0WRe-p5gTr6xfpU29ZVjHuVbZ4uWu7kNpCk1RNfCdzf9gd5gFU7d6Q/hoan-kiem-0.png.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iEF33h72agYeg0WRe-p5gTr6xfpU29ZVjHuVbZ4uWu7kNpCk1RNfCdzf9gd5gFU7d6Q%2Fhoan-kiem-0.png.avif&q=75"></div>
 
 外国游客在2026年最后一夜游览河内，兴致勃勃地拍下书法家在还剑湖畔写字的瞬间。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iEF33h72agYeg0WRe-p5gTr4a4ah4J54i14790Jy2hsf4jNGvLHoTm4iqV0DQ2f6sHA/hoan-kiem-1262.png.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iEF33h72agYeg0WRe-p5gTr4a4ah4J54i14790Jy2hsf4jNGvLHoTm4iqV0DQ2f6sHA%2Fhoan-kiem-1262.png.avif&q=75"></div>
 
 许多青年拍下还剑湖畔在2026年最后一夜的瞬间。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iEF33h72agYeg0WRe-p5gTr6McMozwwdTfBvFzUR73cCTjNGvLHoTm4iqV0DQ2f6sHA/hoan-kiem-9438.png.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iEF33h72agYeg0WRe-p5gTr6McMozwwdTfBvFzUR73cCTjNGvLHoTm4iqV0DQ2f6sHA%2Fhoan-kiem-9438.png.avif&q=75"></div>
 
 外国游客高兴地体验新年气氛以及河内市民在步行街上的热闹生活节奏。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iEF33h72agYeg0WRe-p5gTr6i8XGAg6_BoIxTfy4bBjwNjNGvLHoTm4iqV0DQ2f6sHA/hoan-kiem-8914.png.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iEF33h72agYeg0WRe-p5gTr6i8XGAg6_BoIxTfy4bBjwNjNGvLHoTm4iqV0DQ2f6sHA%2Fhoan-kiem-8914.png.avif&q=75"></div>
 
 首都市民傍晚就来到还剑湖区域，享受迎接新年的热闹气氛。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iEF33h72agYeg0WRe-p5gTr4izp9eeU3z5we1ImEiAWhXjNGvLHoTm4iqV0DQ2f6sHA/hoan-kiem-1248.png.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iEF33h72agYeg0WRe-p5gTr4izp9eeU3z5we1ImEiAWhXjNGvLHoTm4iqV0DQ2f6sHA%2Fhoan-kiem-1248.png.avif&q=75"></div>
 
 亲朋好友在街上合影、等候观看迎接2027新年的烟花。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iEF33h72agYeg0WRe-p5gTr4aki06jziIVdX19-V-b7p6jNGvLHoTm4iqV0DQ2f6sHA/hoan-kiem-6034.png.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iEF33h72agYeg0WRe-p5gTr4aki06jziIVdX19-V-b7p6jNGvLHoTm4iqV0DQ2f6sHA%2Fhoan-kiem-6034.png.avif&q=75"></div>
 
 一对情侣相处的小瞬间。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iEF33h72agYeg0WRe-p5gTr6i7gu3xcoyorPlA0zjzPfPjNGvLHoTm4iqV0DQ2f6sHA/hoan-kiem-8909.png.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iEF33h72agYeg0WRe-p5gTr6i7gu3xcoyorPlA0zjzPfPjNGvLHoTm4iqV0DQ2f6sHA%2Fhoan-kiem-8909.png.avif&q=75"></div>
 
 夜越深，还剑湖中心区域的气氛越热闹，涌向这里的人流越多。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iEF33h72agYeg0WRe-p5gTr6lkt_ukAcsHhNhvfVm3iptjNGvLHoTm4iqV0DQ2f6sHA/hoan-kiem-8296.png.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iEF33h72agYeg0WRe-p5gTr6lkt_ukAcsHhNhvfVm3iptjNGvLHoTm4iqV0DQ2f6sHA%2Fhoan-kiem-8296.png.avif&q=75"></div>
 
 还剑湖周边的步行街成为市民和游客相聚、游玩之地。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iEF33h72agYeg0WRe-p5gTr5l699GtLHkywg6xVA0ondwjNGvLHoTm4iqV0DQ2f6sHA/hoan-kiem-4347.png.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iEF33h72agYeg0WRe-p5gTr5l699GtLHkywg6xVA0ondwjNGvLHoTm4iqV0DQ2f6sHA%2Fhoan-kiem-4347.png.avif&q=75"></div>
 
 每个老年人、青年和小朋友都似乎在还剑湖畔找到迎接新年的喜悦。
 
@@ -166,23 +220,23 @@
 
 2026年12月31日晚，河内还剑湖步行街广场举行的“河内迎接2027倒计时”艺术活动（Ha Noi Countdown 2027）以精彩纷呈的音乐与灯光盛宴，吸引众多市民和游客参与。活动不仅带来一场视听盛宴，也搭建起社区交流与联结的平台，让市民和游客共同分享欢乐，寄托对新年的美好期待。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/X7MaPctyLQ2pHD5XKxhdsBlYoWxBM7TXGVa-8wVVDJo1d7QbAW_bZKpRn_vi-E14_b46x9pIP1bbD9ztv_C-FsCnNWzanLCViWWX4SD5pGW7QMS90qTHzbfC9QPYsoAcLs3vWXFHVJOoQS7BsOWHgQ/vnanet-potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-6999.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>“河内迎接2027倒计时”活动舞台以LED屏幕、灯光及现代化演出特效为亮点。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FX7MaPctyLQ2pHD5XKxhdsBlYoWxBM7TXGVa-8wVVDJo1d7QbAW_bZKpRn_vi-E14_b46x9pIP1bbD9ztv_C-FsCnNWzanLCViWWX4SD5pGW7QMS90qTHzbfC9QPYsoAcLs3vWXFHVJOoQS7BsOWHgQ%2Fvnanet-potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-6999.jpg.avif&q=75"></div><p align="center"><em>“河内迎接2027倒计时”活动舞台以LED屏幕、灯光及现代化演出特效为亮点。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/X7MaPctyLQ2pHD5XKxhdsBlYoWxBM7TXGVa-8wVVDJo1d7QbAW_bZKpRn_vi-E14_b46x9pIP1bbD9ztv_C-FsCnNWzanLCViWWX4SD5pGW7QMS90qTHzbfC9QPYsoAcAn62ngTY0fKLbp32aWzd9w/vnanet-potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FX7MaPctyLQ2pHD5XKxhdsBlYoWxBM7TXGVa-8wVVDJo1d7QbAW_bZKpRn_vi-E14_b46x9pIP1bbD9ztv_C-FsCnNWzanLCViWWX4SD5pGW7QMS90qTHzbfC9QPYsoAcAn62ngTY0fKLbp32aWzd9w%2Fvnanet-potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/X7MaPctyLQ2pHD5XKxhdsBlYoWxBM7TXGVa-8wVVDJo1d7QbAW_bZKpRn_vi-E14_b46x9pIP1bbD9ztv_C-FsCnNWzanLCViWWX4SD5pGW7QMS90qTHzbfC9QPYsoAct0FJ6YBBDWGFLBqDQLuxhQ/vnanet-potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-7499.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FX7MaPctyLQ2pHD5XKxhdsBlYoWxBM7TXGVa-8wVVDJo1d7QbAW_bZKpRn_vi-E14_b46x9pIP1bbD9ztv_C-FsCnNWzanLCViWWX4SD5pGW7QMS90qTHzbfC9QPYsoAct0FJ6YBBDWGFLBqDQLuxhQ%2Fvnanet-potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-7499.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/X7MaPctyLQ2pHD5XKxhdsBlYoWxBM7TXGVa-8wVVDJo1d7QbAW_bZKpRn_vi-E14_b46x9pIP1bbD9ztv_C-FsCnNWzanLCViWWX4SD5pGW7QMS90qTHzbfC9QPYsoAcEj2MmcHnuJi3JMzdS4LaEA/vnanet-potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-806.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FX7MaPctyLQ2pHD5XKxhdsBlYoWxBM7TXGVa-8wVVDJo1d7QbAW_bZKpRn_vi-E14_b46x9pIP1bbD9ztv_C-FsCnNWzanLCViWWX4SD5pGW7QMS90qTHzbfC9QPYsoAcEj2MmcHnuJi3JMzdS4LaEA%2Fvnanet-potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-806.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/X7MaPctyLQ2pHD5XKxhdsBlYoWxBM7TXGVa-8wVVDJo1d7QbAW_bZKpRn_vi-E14_b46x9pIP1bbD9ztv_C-FsCnNWzanLCViWWX4SD5pGW7QMS90qTHzbfC9QPYsoAcR9VOmMIuNJK86O1KjTz31Q/vnanet-potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-3144.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>众多河内市民和游客来到还剑湖步行街打卡留念，在迎接2027年新年之际记录美好瞬间。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FX7MaPctyLQ2pHD5XKxhdsBlYoWxBM7TXGVa-8wVVDJo1d7QbAW_bZKpRn_vi-E14_b46x9pIP1bbD9ztv_C-FsCnNWzanLCViWWX4SD5pGW7QMS90qTHzbfC9QPYsoAcR9VOmMIuNJK86O1KjTz31Q%2Fvnanet-potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-3144.jpg.avif&q=75"></div><p align="center"><em>众多河内市民和游客来到还剑湖步行街打卡留念，在迎接2027年新年之际记录美好瞬间。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/X7MaPctyLQ2pHD5XKxhdsBlYoWxBM7TXGVa-8wVVDJo1d7QbAW_bZKpRn_vi-E14_b46x9pIP1bbD9ztv_C-FsCnNWzanLCViWWX4SD5pGW7QMS90qTHzbfC9QPYsoAc1-kgjA58V-de_o-t3c1mdA/vnanet-potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-5086.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FX7MaPctyLQ2pHD5XKxhdsBlYoWxBM7TXGVa-8wVVDJo1d7QbAW_bZKpRn_vi-E14_b46x9pIP1bbD9ztv_C-FsCnNWzanLCViWWX4SD5pGW7QMS90qTHzbfC9QPYsoAc1-kgjA58V-de_o-t3c1mdA%2Fvnanet-potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-5086.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/X7MaPctyLQ2pHD5XKxhdsBlYoWxBM7TXGVa-8wVVDJo1d7QbAW_bZKpRn_vi-E14_b46x9pIP1bbD9ztv_C-FsCnNWzanLCViWWX4SD5pGW7QMS90qTHzbfC9QPYsoAc7RGpb7mfAanC4YS5G5DnmQ/vnanet-potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-8552.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>外国游客来到还剑湖步行街打卡留念，在迎接2027年新年之际记录美好瞬间。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FX7MaPctyLQ2pHD5XKxhdsBlYoWxBM7TXGVa-8wVVDJo1d7QbAW_bZKpRn_vi-E14_b46x9pIP1bbD9ztv_C-FsCnNWzanLCViWWX4SD5pGW7QMS90qTHzbfC9QPYsoAc7RGpb7mfAanC4YS5G5DnmQ%2Fvnanet-potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-8552.jpg.avif&q=75"></div><p align="center"><em>外国游客来到还剑湖步行街打卡留念，在迎接2027年新年之际记录美好瞬间。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/X7MaPctyLQ2pHD5XKxhdsBlYoWxBM7TXGVa-8wVVDJo1d7QbAW_bZKpRn_vi-E14_b46x9pIP1bbD9ztv_C-FsCnNWzanLCViWWX4SD5pGW7QMS90qTHzbfC9QPYsoAcAUxSuWX7RSeisaYqp79csg/vnanet-potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-7153.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FX7MaPctyLQ2pHD5XKxhdsBlYoWxBM7TXGVa-8wVVDJo1d7QbAW_bZKpRn_vi-E14_b46x9pIP1bbD9ztv_C-FsCnNWzanLCViWWX4SD5pGW7QMS90qTHzbfC9QPYsoAcAUxSuWX7RSeisaYqp79csg%2Fvnanet-potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-7153.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/X7MaPctyLQ2pHD5XKxhdsBlYoWxBM7TXGVa-8wVVDJo1d7QbAW_bZKpRn_vi-E14_b46x9pIP1bbD9ztv_C-FsCnNWzanLCViWWX4SD5pGW7QMS90qTHzbfC9QPYsoAcktvGDVJro8vTDTzraacP-w/vnanet-potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-6647.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FX7MaPctyLQ2pHD5XKxhdsBlYoWxBM7TXGVa-8wVVDJo1d7QbAW_bZKpRn_vi-E14_b46x9pIP1bbD9ztv_C-FsCnNWzanLCViWWX4SD5pGW7QMS90qTHzbfC9QPYsoAcktvGDVJro8vTDTzraacP-w%2Fvnanet-potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-6647.jpg.avif&q=75"></div>
 
 標籤：新年、越南、'新年、越南'
 
@@ -194,19 +248,19 @@
 
 越共中央总书记、国家主席苏林12月31日下午在河内出席全国2026年宣教工作总结暨2027年任务部署会议。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iEISCzqkns_MtZoKQO2deF_fxJXgbeZ--31siLB3Xa4esTQYsoa1Ihw2WY6ccnJlopA/261231-tbt2-5805.png.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iEISCzqkns_MtZoKQO2deF_fxJXgbeZ--31siLB3Xa4esTQYsoa1Ihw2WY6ccnJlopA%2F261231-tbt2-5805.png.avif&q=75"></div>
 
 苏林总书记、国家主席出席全国2026年宣教工作总结暨2027年任务部署会议。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iEISCzqkns_MtZoKQO2deF_c9oyxl9KK_As4kDKrCDWxgFdaVLAKdl3t5UQFue-cXJQ/261231-tbt2-222.png.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iEISCzqkns_MtZoKQO2deF_c9oyxl9KK_As4kDKrCDWxgFdaVLAKdl3t5UQFue-cXJQ%2F261231-tbt2-222.png.avif&q=75"></div>
 
 苏林总书记、国家主席在会上发表指导性讲话。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iEISCzqkns_MtZoKQO2deF_dRlutOFqNsMsZT1jfB07hzs5x9kiTb43z8nSBqA6xsJA/261231-tbt2-8124.png.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iEISCzqkns_MtZoKQO2deF_dRlutOFqNsMsZT1jfB07hzs5x9kiTb43z8nSBqA6xsJA%2F261231-tbt2-8124.png.avif&q=75"></div>
 
 各位代表出席会议。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iEISCzqkns_MtZoKQO2deF_fN0zTAev5G0A1aukGhPxAYOS6F1UhFiQNZ2GDe9Klc9A/261231-tbt2-8631.png.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iEISCzqkns_MtZoKQO2deF_fN0zTAev5G0A1aukGhPxAYOS6F1UhFiQNZ2GDe9Klc9A%2F261231-tbt2-8631.png.avif&q=75"></div>
 
 苏林总书记、国家主席在会上发表指导性讲话。
 
@@ -214,19 +268,19 @@
 
 越共中央政治局委员、中央书记处书记、中央宣教部部长郑文决在会上发表讲话。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iEISCzqkns_MtZoKQO2deF_dRkJ3_Lk8XJAVc2VeKVFbTI-OKBSGSeNEz1f7-zVHY-Q/261231-tbt2-7928.png.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iEISCzqkns_MtZoKQO2deF_dRkJ3_Lk8XJAVc2VeKVFbTI-OKBSGSeNEz1f7-zVHY-Q%2F261231-tbt2-7928.png.avif&q=75"></div>
 
 越共中央委员、文化体育与旅游部部长林氏芳青在会上作报告。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iEISCzqkns_MtZoKQO2deF_e4En-lkS_SlhydzNJ3Llfw-FZlShRRYZAGLNuDHOZOTQ/261231-tbt2-3210.png.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iEISCzqkns_MtZoKQO2deF_e4En-lkS_SlhydzNJ3Llfw-FZlShRRYZAGLNuDHOZOTQ%2F261231-tbt2-3210.png.avif&q=75"></div>
 
 河内市委副书记阮文峰在会上作报告。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iEISCzqkns_MtZoKQO2deF_dMBygpHU3pVT_4Gco9VUscI-OKBSGSeNEz1f7-zVHY-Q/261231-tbt2-4368.png.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iEISCzqkns_MtZoKQO2deF_dMBygpHU3pVT_4Gco9VUscI-OKBSGSeNEz1f7-zVHY-Q%2F261231-tbt2-4368.png.avif&q=75"></div>
 
 越共中央委员、越南人民军总政治局副主任张天苏在会上作报告。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iEISCzqkns_MtZoKQO2deF_fo9kP_J_LHNssW864SNs6m8KKOsJEpSGFPL0hrzqmb-w/261231-tbt2-9.png.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iEISCzqkns_MtZoKQO2deF_fo9kP_J_LHNssW864SNs6m8KKOsJEpSGFPL0hrzqmb-w%2F261231-tbt2-9.png.avif&q=75"></div>
 
 全国2026年宣教工作总结暨2027年任务部署会议现场。
 
@@ -375,46 +429,6 @@
 当文化自然融入日常生活，群众不仅能够享受文化成果，也能为丰富社区文化生活贡献力量。这正是谅山省发挥当地文化和人的价值、将其转化为可持续发展内生动力的重要基础。（完）
 
 標籤：谅山省、文化、文化空间、'谅山省、文化空间'
-
-
----
-### 越南文化日——2026年文化领域的一大亮点
-
-*2026-12-31 11:38｜Nhan Dan Online*
-
-2026年文化领域的一大亮点，是越南文化日首次在全国范围内大规模举办，开展了丰富多彩、以人民为中心的各项活动。
-
-据越南文化体育与旅游部统计，在越南文化日创办首年，全国各省市共举办了43888项响应活动，其中43175项在乡、坊、特区和居民区举行，占98.4%。仅在有统计数据的28个地方，直接参与活动的民众就超过945万人次。
-
-各项活动在广场、公园、步行街、学校、企业和居民区广泛开展，内容丰富多彩，包括文艺演出、电影放映、展览、社区交流、体育活动、民间游戏、阅读文化活动以及文化遗产体验等。
-
-重点活动与纪念第一次全国文化会议召开80周年相结合。在剑湖剧院举行的纪念活动彰显了文化在培育人才、推动国家发展中的重要作用。在美亭国家体育场举行的“多彩越南：文化引路——山河共鸣”节目吸引约5万名观众现场观看，并通过越南电视台VTV1频道进行现场直播。
-
-在表演艺术领域，9家剧院和艺术单位共举办36场艺术演出和剧目展演，为公众提供文化服务。各地方将响应活动与文化遗产、传统手工艺村、美食、手工艺品、“一乡一品”（OCOP）产品及旅游目的地的推介相结合，为促进文化与旅游及市场的对接创造更多机会。
-
-在海外，越南驻外代表机构、设在法国和老挝的越南文化中心以及各社团组织联合举办文艺演出、展览，开展越南奥黛、武术、美食和越南语推崇活动，为保护民族文化特色、加强海外越南侨胞之间的联系以及向国际友人推广越南文化作出了积极贡献。
-
-在许多居民区，民众直接参与活动场地布置、文艺节目排练、美食和传统手工艺推介以及节庆活动的组织工作。一些社区还将文化活动与环境保护、关爱困难家庭、保护历史文化遗迹以及建设服务民生的设施相结合。
-
-民间艺人、有威望人士、各类俱乐部和群众文艺队伍直接参与文化展示和文化实践指导。在少数民族聚居地区，民族服饰、乐器、手工艺、传统仪式和民间游戏等展示活动，为保护文化特色、加强文化交流以及向年轻一代传承文化遗产创造了有利条件。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKAZKW93YPevQFxeVW34C4Y4n7EJNbLrk5ZwbQXs-Q1-G%2F2911thudo.jpg.avif&q=75"></div>
-
-河内越南文化日系列活动吸引了众多市民的关注。
-
-在河内还剑湖周边以及越南各民族文化旅游村，传统文化体验、巡游和文化遗产展示等活动吸引了广大民众，尤其是年轻人的积极参与。
-
-越南国会文化与社会委员会委员裴怀山副教授、博士认为，只有当民众不再仅仅是观众，而是真正成为各项活动的中心时，文化活动才能焕发出持久的生命力。各地方应结合自身文化特色组织活动，为偏远地区民众以及在享受文化成果方面仍面临困难的群体创造更多接触文化的机会。
-
-在11月18日至24日的集中活动周期间，各类文化机构和设施扩大了现场服务和流动服务的范围。通过减免相关费用和门票费用、延长服务时间以及增加服务地点，为民众接触文化、参与文化活动和享受文化成果创造了更多有利条件。11月22日至24日，电影放映活动在31个省市的33家影院和放映点共安排了133场免费放映。
-
-据越南文化体育与旅游部评价，越南文化日不仅扩大了民众享受文化成果的机会，还充分发挥了民众在组织基层文化生活中的主动性和创造性。
-
-在活动组织过程中形成的文化空间、文化遗产传承活动、文化体验产品、相关资料和数字化数据将继续发挥作用，为文化教育、宣传和推广工作提供支持。
-
-越南文化日在创办首年便展现出强大的影响力和传播力，有助于彰显文化和人在国家发展战略中的重要地位，同时提高民众在日常生活中保护和弘扬文化价值的意识。（完）
-
-標籤：越南文化日、2026年文化领域、河内还剑湖、'越南文化日、河内还剑湖'
 
 
 ---
@@ -691,6 +705,46 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 阮文全先生表示：“在全球贸易形势持续变化的背景下，越南企业能否把握机遇取决于其能否主动提升生产能力、确保原产地信息透明并提高本土增加值。这也是推动越美贸易投资关系稳定发展，为下一阶段经济增长作出更大贡献的重要基础。” （完）
 
 標籤：ART、越美合作、经贸关系、供应链、'ART、供应链'
+
+
+---
+### 越南文化日——2026年文化领域的一大亮点
+
+*2026-12-31 11:38｜Nhan Dan Online*
+
+2026年文化领域的一大亮点，是越南文化日首次在全国范围内大规模举办，开展了丰富多彩、以人民为中心的各项活动。
+
+据越南文化体育与旅游部统计，在越南文化日创办首年，全国各省市共举办了43888项响应活动，其中43175项在乡、坊、特区和居民区举行，占98.4%。仅在有统计数据的28个地方，直接参与活动的民众就超过945万人次。
+
+各项活动在广场、公园、步行街、学校、企业和居民区广泛开展，内容丰富多彩，包括文艺演出、电影放映、展览、社区交流、体育活动、民间游戏、阅读文化活动以及文化遗产体验等。
+
+重点活动与纪念第一次全国文化会议召开80周年相结合。在剑湖剧院举行的纪念活动彰显了文化在培育人才、推动国家发展中的重要作用。在美亭国家体育场举行的“多彩越南：文化引路——山河共鸣”节目吸引约5万名观众现场观看，并通过越南电视台VTV1频道进行现场直播。
+
+在表演艺术领域，9家剧院和艺术单位共举办36场艺术演出和剧目展演，为公众提供文化服务。各地方将响应活动与文化遗产、传统手工艺村、美食、手工艺品、“一乡一品”（OCOP）产品及旅游目的地的推介相结合，为促进文化与旅游及市场的对接创造更多机会。
+
+在海外，越南驻外代表机构、设在法国和老挝的越南文化中心以及各社团组织联合举办文艺演出、展览，开展越南奥黛、武术、美食和越南语推崇活动，为保护民族文化特色、加强海外越南侨胞之间的联系以及向国际友人推广越南文化作出了积极贡献。
+
+在许多居民区，民众直接参与活动场地布置、文艺节目排练、美食和传统手工艺推介以及节庆活动的组织工作。一些社区还将文化活动与环境保护、关爱困难家庭、保护历史文化遗迹以及建设服务民生的设施相结合。
+
+民间艺人、有威望人士、各类俱乐部和群众文艺队伍直接参与文化展示和文化实践指导。在少数民族聚居地区，民族服饰、乐器、手工艺、传统仪式和民间游戏等展示活动，为保护文化特色、加强文化交流以及向年轻一代传承文化遗产创造了有利条件。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKAZKW93YPevQFxeVW34C4Y4n7EJNbLrk5ZwbQXs-Q1-G%2F2911thudo.jpg.avif&q=75"></div>
+
+河内越南文化日系列活动吸引了众多市民的关注。
+
+在河内还剑湖周边以及越南各民族文化旅游村，传统文化体验、巡游和文化遗产展示等活动吸引了广大民众，尤其是年轻人的积极参与。
+
+越南国会文化与社会委员会委员裴怀山副教授、博士认为，只有当民众不再仅仅是观众，而是真正成为各项活动的中心时，文化活动才能焕发出持久的生命力。各地方应结合自身文化特色组织活动，为偏远地区民众以及在享受文化成果方面仍面临困难的群体创造更多接触文化的机会。
+
+在11月18日至24日的集中活动周期间，各类文化机构和设施扩大了现场服务和流动服务的范围。通过减免相关费用和门票费用、延长服务时间以及增加服务地点，为民众接触文化、参与文化活动和享受文化成果创造了更多有利条件。11月22日至24日，电影放映活动在31个省市的33家影院和放映点共安排了133场免费放映。
+
+据越南文化体育与旅游部评价，越南文化日不仅扩大了民众享受文化成果的机会，还充分发挥了民众在组织基层文化生活中的主动性和创造性。
+
+在活动组织过程中形成的文化空间、文化遗产传承活动、文化体验产品、相关资料和数字化数据将继续发挥作用，为文化教育、宣传和推广工作提供支持。
+
+越南文化日在创办首年便展现出强大的影响力和传播力，有助于彰显文化和人在国家发展战略中的重要地位，同时提高民众在日常生活中保护和弘扬文化价值的意识。（完）
+
+標籤：越南文化日、2026年文化领域、河内还剑湖、'越南文化日、河内还剑湖'
 
 
 ---
@@ -1386,7 +1440,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 在祖国边陲，海浪日夜轻拍着洁白的沙滩，沿海居民的生活与这片土地的历史沧桑紧密相连。每逢春天来临，人们总会不约而同地走向一处已有数百年历史的神圣之地。那就是广宁市芒街二坊的万宁古亭，一座承载着祖国边陲世代居民记忆、信仰与文化特色的古老建筑。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/dKaI-aTn3OQ-53S3BhdByVjN2hAHEYl2o7n9j93sP36vqbVrnjKQq6BOmn8lyT7V/720.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FdKaI-aTn3OQ-53S3BhdByVjN2hAHEYl2o7n9j93sP36vqbVrnjKQq6BOmn8lyT7V%2F720.jpg.avif&q=75"></div>
 
 每年初春，当节庆彩旗将整个村庄装点得一片火红时，万宁村民便齐聚村亭，共同参加万宁亭传统庙会。这是一项具有浓郁东北沿海文化特色的传统节庆活动。
 
@@ -3437,53 +3491,3 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 活动上，嘉宾们一同参观，了解从平原到高原各类河粉背后的故事及其在食材、烹制方法上的独特之处，并通过品尝河内河粉、南定河粉、西贡河粉、鸡肉河粉、玉米河粉和河粉卷，感受不同风味。（完）
 
 標籤：越南、泰国、文化、美食街、'越南、美食街'
-
-
----
-### 年轻一代越南侨胞促进越捷文化交流交融
-
-*2026-12-23 19:02｜Nhan Dan Online*
-
-12月19日，第二届“连心圣诞”活动在捷克共和国布拉格12区举行，吸引近400人参加。该活动由Olymp School教育中心与捷越友好协会和Paddy协会联合举办，免费向公众开放。
-
-近400名人参加了活动，其中众多越南和捷克儿童及家庭齐聚首都布拉格，在温馨的文化交流氛围中共迎圣诞佳节。活动不仅为参与者带来了丰富的节日体验，也进一步拉近了两个社群之间的距离，传播海外年轻一代越南人对民族文化的热爱，鼓励他们在融入当地社会的同时，不忘民族文化根脉。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtagkd-EpbJLxq20guGmYGt-In-oJDRa8DENpxTrjPgc-6%2F3.jpg.avif&q=75"></div><p align="center"><em>组委会负责人范英舒女士（身穿红色上衣）与捷克越南人协会联合会副主席黄晋平（左）及捷越友好协会副主席米洛什·库西（Miloš Kusý）合影。（主办方供图）</em></p>
-
-在年末喜庆热闹的节日氛围中，越南和捷克家庭共同参加了多项两国文化特色的体验活动。孩子们通过装饰姜饼、倒蜡占卜、按照传统方式切苹果等活动，了解捷克人的圣诞习俗。此外，孩子们还有机会进一步感受越南文化，了解即将到来的越南农历新年及其文化内涵。
-
-活动现场安排了丰富多彩的创意活动、互动游戏、文艺表演和美食品尝。组委会还为到场儿童准备了数百份圣诞礼物。
-
-活动的意义不仅在于丰富多彩的娱乐项目，更在于越南和捷克儿童之间自然而融洽的交流互动。孩子们一起参与游戏、体验不同的文化、分享节日的欢乐，彼此之间在语言、习俗和生活环境方面的差异也因此逐渐缩小。
-
-参与活动的阮海燕小朋友表示，她喜欢所有活动，尤其是儿童游戏。她认为，此次活动为越南和捷克儿童创造了相聚交流的机会，让他们相互了解捷克的圣诞节文化和越南文化。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FjlPS-3Jkkj99Rrn0wfWCeF_Ksr8-i4gQkgBauu9hxNDxcbx8JKZUqCEow_0szO7N%2F6.jpg.avif&q=75"></div><p align="center"><em>越南儿童在文艺演出中展示才艺。（主办方 供图）</em></p>
-
-Phương Phan Spa企业代表潘氏明芳女士也表达了相同的感受。她认为，活动营造了亲切友好的氛围，儿童与成年人、越南人与捷克人之间没有隔阂，是一项适合不同年龄群体参与、具有积极意义的交流活动。
-
-旅捷越南人和越裔捷克人社群是布拉格乃至捷克社会的重要组成部分，为当地文化多样性作出了积极贡献。随着越来越多年轻一代在捷克出生并长大，如何营造良好的教育环境，让他们既能融入当地社会，又能传承越南语和民族文化，显得愈发重要。
-
-Olymp School校长兼创始人范英舒（Angela Collins）表示，组委会希望帮助在越南和捷克两种文化环境中成长的孩子们正确认识两种文化的交融，将其视为自身的优势和骄傲。
-
-她指出，孩子们可以与捷克朋友一起欢度圣诞节，同时也能自信地向他们介绍越南春节及传统习俗。融入当地社会并不意味着放弃自身文化特色。通过一系列交流活动，越南和捷克两国的家庭也有了更多相聚、增进了解的机会，并携手为孩子们营造更加良好的成长环境。
-
-这也是捷克越南人协会联合会副主席黄晋平特别关注的问题。他认为，在捷克出生和长大的越裔年轻一代在融入当地社会方面具有诸多优势，但仍需鼓励他们学习和保护越南语及民族文化。
-
-捷方代表、捷越友好协会副主席米洛什·库西（Miloš Kusý）高度评价越南和捷克儿童在活动中的积极参与和互动。他认为，越南儿童融入捷克社会的进程正在取得积极进展，“连心圣诞”等活动有助于进一步巩固两国人民之间的友好关系。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtaus01JSlTE8XlXBsn6VXX0An-oJDRa8DENpxTrjPgc-6%2F9.jpg.avif&q=75"></div><p align="center"><em>孩子们兴致勃勃地参与交流，体验丰富多彩的文化活动。（主办方 供图）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtatXRAuiGtukPZ7EVZhVJVTkn-oJDRa8DENpxTrjPgc-6%2F4.jpg.avif&q=75"></div><p align="center"><em>第二届“连心圣诞”活动吸引众多嘉宾参加。（主办方 供图）</em></p>
-
-捷克特殊教育教师达利博尔·兹多宾斯基（Dalibor Zdobinský）则认为，越南文化在一定程度上已成为捷克文化的一部分。两种文化能够在多元、开放的环境中和谐共存、相互补充、共同发展。
-
-以打造越南和捷克家庭年度文化交流平台为目标，“连心圣诞”活动不仅是一项迎接节日的庆祝活动，也传递了增进理解、尊重文化差异、加强社群联系的积极理念。
-
-Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语为学生提供学业辅导和教育咨询服务，服务对象涵盖从幼儿园到大学各个阶段的学生。除教学培训外，该机构还注重培养学生的各项技能、传承文化特色，并帮助越南年轻一代在多元文化环境中健康成长。
-
-对于海外越南年轻一代而言，在多元文化环境中成长，既有助于开阔视野、提升融入能力，也使他们有机会成为连接越南与居住国的桥梁。在这一过程中，越南语、传统习俗和民族文化价值始终是维系他们与故乡和民族根脉之间联系的重要纽带。
-
-通过圣诞节期间一系列简单而温馨的活动，孩子们对自身越南血脉和文化根源的自豪感得到进一步增强。同时，活动也鼓励他们自信融入当地社会，成为具有开放视野、良好素养和社会责任感的公民。（完）
-
-標籤：侨胞、连心圣诞、捷克、民族文化、'侨胞、民族文化'

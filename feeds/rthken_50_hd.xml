@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/en/</id>
   <title>RTHK English News (Hong Kong public broadcaster)</title>
-  <updated>2027-01-01T10:04:00+08:00</updated>
+  <updated>2027-01-01T11:38:00+08:00</updated>
   <author>
     <name>RTHK English News (Hong Kong public broadcaster)</name>
   </author>
@@ -10,6 +10,20 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>RTHK English News (Hong Kong public broadcaster) 自動轉載 ─ 授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾</subtitle>
+  <entry>
+    <id>https://news.rthk.hk/rthk/en/component/k2/1883651-20270101.htm</id>
+    <title>Trump restarts Canada trade war by upping auto tariffs</title>
+    <updated>2027-01-01T11:38:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883651_1_20270101103008.jpg&q=75"/>
+</p>
+<p>Donald Trump and Mark Carney share a rare moment of levity in December in what many see as a fractious trade relationship between their countries. File photo: Reuters
+</p>
+<p>US President Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35 percent from 25 percent, the White House said, reigniting a simmering trade war with Canada, but stopping short of the doubling of tariffs he had previously threatened. Canadian core automobile parts will face a 35 percent ad valorem tariff, and for Canadian passenger vehicles and core automobile parts that qualify for preferential treatment under the US-Mexico-Canada Agreement (USMCA) on trade, the tariff will apply only to the value of non-US content in the vehicle or part, the White House said. In a fact sheet, the White House said the move came in reaction to "actions taken by Canada that undermine the national security of the American automotive industry". A separate proclamation issued by the White House described Canada as "one of the worst abusers" of US trade policies before Trump implemented a swathe of duties early in his second term, noting that many other countries had since signed trade deals with Washington while Canada had increased its own tariffs. Canadian Prime Minister Mark Carney said the increase broke the trade pact and that Ottawa would consider a response. "These tariff actions are entirely unjustified and directly violate U.S. obligations under [USMCA]," he said on X. "Canada is carefully reviewing these new US tariffs and, if they are implemented, we will not hesitate to take appropriate actions to protect Canadian workers and businesses." (Reuters)
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/en/component/k2/1883651-20270101.htm"/>
+    <summary>US President Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35 percent from 25 p...</summary>
+    <published>2027-01-01T11:38:00+08:00</published>
+  </entry>
   <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1883649-20270101.htm</id>
     <title>Adventist Hospital hack worse than first reported</title>
@@ -733,18 +747,5 @@
     <link href="https://news.rthk.hk/rthk/en/component/k2/1883434-20261230.htm"/>
     <summary>Shares in the struggling French luxury conglomerate Kering tumbled on Wednesday after its chief executive reportedly sai...</summary>
     <published>2026-12-30T21:26:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/en/component/k2/1883422-20261230.htm</id>
-    <title>Evening News on TV32 - Dec 30</title>
-    <updated>2026-12-30T12:35:00+00:00</updated>
-    <content type="html"><![CDATA[
-<p>Evening News on TV32 - Dec 30
-</p>
-<p>- Sources say a Japanese student has been arrested in connection with a security alert at Kowloon Tong MTR station. - Spanish tennis player Cristina Bucsa settles in Hong Kong under a talent scheme. - A new operator will take over the Kai Tak Cruise Terminal from mid-2028.
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/en/component/k2/1883422-20261230.htm"/>
-    <summary><![CDATA[<font style="font-size:110%" my="my"><b>Top stories for Wednesday, Dec 30, 2026</b>...]]></summary>
-    <published>2026-12-30T20:35:00+08:00</published>
   </entry>
 </feed>

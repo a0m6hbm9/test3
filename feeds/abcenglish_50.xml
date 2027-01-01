@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2027-01-01T03:00:51+00:00</updated>
+  <updated>2027-01-01T03:32:22+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,40 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/first-nations-seasons-limestone-coast-seaweed-change/107522876</id>
+    <title>Secrets of seasonal shifts revealed using AI – Aboriginal intelligence</title>
+    <updated>2027-01-01T03:32:22+00:00</updated>
+    <author>
+      <name>Sam Bradbrook</name>
+    </author>
+    <content type="html"><![CDATA[<p>For thousands of years, the traditional owners of south-east South Australia have used seaweed and other coastal treasurers to signal the change in seasons.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/first-nations-seasons-limestone-coast-seaweed-change/107522876"/>
+    <summary>For thousands of years, the traditional owners of south-east South Australia have used seaweed and other coastal treasurers to signal the change in seasons.</summary>
+    <category term="Indigenous Culture"/>
+    <category term="Oceans"/>
+    <category term="Indigenous Australians"/>
+    <category term="Conservation"/>
+    <category term="Indigenous Peoples"/>
+    <published>2027-01-01T03:32:22+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/sa-new-years-eve-police-arrests/107549402</id>
+    <title>Medical episode delayed midnight fireworks, police say</title>
+    <updated>2027-01-01T03:18:15+00:00</updated>
+    <author>
+      <name>George Yankovich</name>
+    </author>
+    <content type="html"><![CDATA[<p>New Year's Eve revellers at Glenelg were left hanging at midnight after the fireworks failed to start on time.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/sa-new-years-eve-police-arrests/107549402"/>
+    <summary>New Year's Eve revellers at Glenelg were left hanging at midnight after the fireworks failed to start on time.</summary>
+    <category term="Police"/>
+    <category term="Community and Cultural Events"/>
+    <category term="New Year"/>
+    <published>2027-01-01T03:18:15+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/woman-faces-court-accused-of-defrauding-man-of-million-dollars/107548644</id>
     <title>Woman accused of defrauding man of $1.1m over six years</title>
@@ -29,10 +63,10 @@
     <id>https://www.abc.net.au/news/2027-01-01/first-baby-of-new-year-canberra-born-just-after-midnight-2027/107549344</id>
     <title>Nazareth is Canberra's first baby of 2027</title>
     <updated>2027-01-01T02:35:58+00:00</updated>
-    <content type="html"><![CDATA[<p>Canberra's first baby of 2027 was born just after midnight and was named after the Biblical city of Nazareth.
+    <content type="html"><![CDATA[<p>Canberra's first baby of 2027 was born just after midnight and was named after the biblical city of Nazareth.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2027-01-01/first-baby-of-new-year-canberra-born-just-after-midnight-2027/107549344"/>
-    <summary>Canberra's first baby of 2027 was born just after midnight and was named after the Biblical city of Nazareth.</summary>
+    <summary>Canberra's first baby of 2027 was born just after midnight and was named after the biblical city of Nazareth.</summary>
     <category term="New Year"/>
     <category term="Babies"/>
     <published>2027-01-01T02:35:58+00:00</published>
@@ -45,8 +79,8 @@
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2027-01-01/motorcyclist-allegedly-passes-police-car-at-double-speed-limit/107549612"/>
     <summary>Police charge a 72-year-old man who was filmed allegedly overtaking a police car in the Perth Hills while doing 70 kilometres per hour above the speed limit, as WA's road toll hits an 18-year high.</summary>
-    <category term="Crime"/>
     <category term="Police"/>
+    <category term="Crime"/>
     <category term="Courts"/>
     <published>2027-01-01T02:02:28+00:00</published>
   </entry>
@@ -75,10 +109,10 @@
     <author>
       <name>Giselle Wakatama</name>
     </author>
-    <content type="html"><![CDATA[<p>It was on this day 37 years ago that 16-year-old Michael Swaczak went missing. His body was found in bushland two weeks later but his death has never been solved.
+    <content type="html"><![CDATA[<p>It was on this day, 37 years ago, that 16-year-old Michael Swaczak went missing. His body was found in bushland two weeks later, but his death has never been solved.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2027-01-01/police-renew-appeal-over-death-of-newcastle-teen-michael-swaczak/107549360"/>
-    <summary>It was on this day 37 years ago that 16-year-old Michael Swaczak went missing. His body was found in bushland two weeks later but his death has never been solved.</summary>
+    <summary>It was on this day, 37 years ago, that 16-year-old Michael Swaczak went missing. His body was found in bushland two weeks later, but his death has never been solved.</summary>
     <category term="Homicide"/>
     <category term="LGBTQIA+"/>
     <category term="Missing Person"/>
@@ -351,32 +385,5 @@
     <category term="Basketball"/>
     <category term="Sport"/>
     <published>2026-12-31T20:41:23+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/how-the-world-welcomed-2027/107548846</id>
-    <title>The world welcomes in 2027 with fireworks and celebrations</title>
-    <updated>2026-12-31T20:26:05+00:00</updated>
-    <author>
-      <name>Thomas Morgan and Scout Wallen</name>
-    </author>
-    <content type="html"><![CDATA[<p>From far-flung islands in the Pacific to some of the world's biggest metropolises, revellers farewelled 2026 and celebrated the start of a new year.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/how-the-world-welcomed-2027/107548846"/>
-    <summary>From far-flung islands in the Pacific to some of the world's biggest metropolises, revellers farewelled 2026 and celebrated the start of a new year.</summary>
-    <category term="New Year"/>
-    <category term="Community and Cultural Events"/>
-    <published>2026-12-31T20:26:05+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/new-years-eve-police-victoria-arrests/107549054</id>
-    <title>Police generally happy with Victorian New Year's Eve revellers</title>
-    <updated>2026-12-31T20:08:34+00:00</updated>
-    <content type="html"><![CDATA[<p>A woman was seriously injured by illegal fireworks and police made more than 20 arrests, but crowds were generally well behaved.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/new-years-eve-police-victoria-arrests/107549054"/>
-    <summary>A woman was seriously injured by illegal fireworks and police made more than 20 arrests, but crowds were generally well behaved.</summary>
-    <category term="New Year"/>
-    <category term="Crime"/>
-    <published>2026-12-31T20:08:34+00:00</published>
   </entry>
 </feed>
