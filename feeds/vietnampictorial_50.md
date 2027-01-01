@@ -362,7 +362,7 @@
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/10/4710-14-13-40.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/10/14-110-14-14-3.jpg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/10/14-110-14-14-3.jpg?w=800&ssl=1&quality=70"></div>
 
 40年革新开放实践留下了诸多宝贵经验：坚定发展目标、持续革新思维、充分发挥人民的主体作用与创造精神、坚持独立自主与主动融入国际社会相结合。所取得的成就进一步增强了越南的经济实力、国际地位和声誉，为国家在新阶段持续发展奠定了坚实基础。
 

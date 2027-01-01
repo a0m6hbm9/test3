@@ -2,7 +2,7 @@
 
 *2027-01-01 10:40｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-AFP-FACEBOOK-INSTAGRAM-YOUTUBE-TIKTOK.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-AFP-FACEBOOK-INSTAGRAM-YOUTUBE-TIKTOK.jpg&q=75"></div>
 
 （吉隆坡1日讯）脸书（Facebook）、Instagram、TikTok及YouTube今日起分阶段落实多层年龄验证措施（MLAV），确保只有年满16岁者，才能在大马注册或拥有个人社交媒体账号。
 
@@ -44,7 +44,7 @@ MCMC表示，这项年龄验证措施也是落实儿童保护守则（CPC）的�
 
 *2027-01-01 10:34｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/BER1575605_PTJ12_01012027_BAYI_2027-mpr.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FBER1575605_PTJ12_01012027_BAYI_2027-mpr.jpg&q=75"></div>
 
 （布城1日讯）2027年元旦迎来新生命！布城医院截至今午2时，共迎来7名新生儿，包括3名男婴及4名女婴，所有宝宝出生时体重均属正常。
 
@@ -80,7 +80,7 @@ MCMC表示，这项年龄验证措施也是落实儿童保护守则（CPC）的�
 
 *2027-01-01 10:28｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/WATERMARK-TVS-DO-NOT-DELETE-92.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FWATERMARK-TVS-DO-NOT-DELETE-92.jpg&q=75"></div>
 
 （古晋1日讯）2027年的古晋节将融入更多国际美食元素，除了鼓励本地业者以砂拉越食材研发创新料理，也将邀请中国郑州、泉州、镇江及昆明，四个城市参与。古晋南市市政局希望通过城市间的合作，促进饮食文和与经贸交流，为本地企业创造更多发展商机。
 
@@ -114,7 +114,7 @@ MCMC表示，这项年龄验证措施也是落实儿童保护守则（CPC）的�
 
 *2027-01-01 10:24｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/WATERMARK-TVS-DO-NOT-DELETE-89.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FWATERMARK-TVS-DO-NOT-DELETE-89.jpg&q=75"></div>
 
 （布城1日讯）尽管巫统尚未决定是否继续留在联邦政府，首相拿督斯里安华证实，国阵部长将如常履行职务，惟巫统主席拿督斯里阿末扎希除外。
 
@@ -142,7 +142,7 @@ MCMC表示，这项年龄验证措施也是落实儿童保护守则（CPC）的�
 
 *2027-01-01 10:19｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-9.25.50-PM-1.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-9.25.50-PM-1.jpeg&q=75"></div>
 
 （布城1日讯）首相拿督斯里安华指出，国家元首苏丹依布拉欣多次提醒昌明政府，必须加强国家治理，坚守诚信与问责原则。
 
@@ -162,7 +162,7 @@ MCMC表示，这项年龄验证措施也是落实儿童保护守则（CPC）的�
 
 *2026-12-31 15:27｜Vivie Emirza*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Watermark-2026-12-31T232730.907.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-2026-12-31T232730.907.png&q=75"></div>
 
 KUALA LUMPUR, 31 Dis: Perdana Menteri, Datuk Seri Anwar Ibrahim hadir memeriahkan sambutan ambang Tahun Baharu 2027 di Dataran Merdeka, di sini, malam ini, yang menghimpunkan ribuan pengunjung bagi meraikan ketibaan tahun baharu.
 
@@ -184,7 +184,7 @@ Penganjuran festival itu antara usaha mengetengahkan keunikan seni, budaya dan w
 
 *2026-12-31 15:01｜Atikah Norman*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/09/PIXX2026-RK-2026-09-14T191736.842.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F09%2FPIXX2026-RK-2026-09-14T191736.842.png&q=75"></div>
 
 KUCHING, 31 Dis: Sarawak akan meneruskan agenda pembangunan menyeluruh pada 2027 dengan memberi tumpuan kepada pemerkasaan infrastruktur, pendidikan, bantuan kos sara hidup dan peluasan peluang pekerjaan bagi meningkatkan kesejahteraan rakyat.
 
@@ -220,7 +220,7 @@ Abang Johari turut mendoakan agar seluruh rakyat dikurniakan kesihatan yang baik
 
 *2026-12-31 16:25｜Vivie Emirza*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/IMG_2287.JPG.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FIMG_2287.JPG.jpeg&q=75"></div>
 
 KUALA LUMPUR, 1 Jan: Laungan sorakan dan percikan bunga api mewarnai suasana sambutan ambang Tahun Baharu 2027 di ibu negara, ketika ribuan pengunjung berhimpun bagi meraikan detik peralihan tahun tepat jam 12 tengah malam.
 
@@ -246,7 +246,7 @@ Sambutan di ibu negara bukan sahaja meraikan permulaan tahun baharu, malah menja
 
 *2026-12-31 23:27｜TVS*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/PIXX-20270101-PERAI-TVS-MOTOSIKAL-BAHAYA.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20270101-PERAI-TVS-MOTOSIKAL-BAHAYA.jpg&q=75"></div>
 
 PERAI, 1 Jan: Hasrat pasangan suami isteri muda membawa bayi mereka meraikan ambang Tahun Baharu terbantut apabila motosikal dinaiki mereka disita Jabatan Pengangkutan Jalan (JPJ) dalam operasi di Plaza Tol Jambatan Pulau Pinang dekat sini malam tadi.
 
@@ -274,7 +274,7 @@ Sementara itu, Zulkifly berkata, dalam operasi itu, pihaknya telah melakukan pem
 
 *2026-12-31 15:01｜Atikah Norman*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/09/wan.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F09%2Fwan.png&q=75"></div>
 
 KUCHING, 31 Dis: Perpaduan dan keharmonian masyarakat berbilang kaum, agama serta budaya terus menjadi kekuatan utama Sarawak dalam mengekalkan kestabilan negeri, sekali gus memastikan agenda pembangunan dapat dilaksanakan secara berterusan.
 
@@ -306,7 +306,7 @@ Beliau berharap semangat kebersamaan itu akan terus menjadi asas dalam membina m
 
 *2027-01-01 09:33｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/WATERMARK-TVS-DO-NOT-DELETE-93.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FWATERMARK-TVS-DO-NOT-DELETE-93.jpg&q=75"></div>
 
 （古晋1日讯）古晋南市市政局将持续推动社区关怀计划，为贫困及年长群体提供健康检查，让有需要的民众获得适当的医疗照护。此外，市政局也将关注教师的健康状况，以肯定他们长期以来对教育事业的付出与贡献。
 
@@ -330,7 +330,7 @@ Beliau berharap semangat kebersamaan itu akan terus menjadi asas dalam membina m
 
 *2027-01-01 08:17｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2025/07/PIXX-20250709-KUCHING-FAITULLAHMORNI-BANKNEGARAMALAYSIA-01.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F07%2FPIXX-20250709-KUCHING-FAITULLAHMORNI-BANKNEGARAMALAYSIA-01.jpg&q=75"></div>
 
 （吉隆坡1日讯）国家银行宣布，从今年7月1日起，个人实报实销型医疗保险及伊斯兰医疗保险的年度保费调整涨幅，将以过去3年的医疗索赔平均通胀率为上限。
 
@@ -360,7 +360,7 @@ Beliau berharap semangat kebersamaan itu akan terus menjadi asas dalam membina m
 
 *2027-01-01 06:58｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/PIXX-20270101-BERNAMA-KETUAPOLISNEGARA-MOHDKHALIDISMAIL-01.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20270101-BERNAMA-KETUAPOLISNEGARA-MOHDKHALIDISMAIL-01.jpg&q=75"></div>
 
 （吉隆坡1日讯）2026年网络罪案法令（889法令）今日正式生效，进一步完善我国法律框架，强化执法机构打击网络犯罪的能力。
 
@@ -384,7 +384,7 @@ Beliau berharap semangat kebersamaan itu akan terus menjadi asas dalam membina m
 
 *2027-01-01 06:30｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-9.25.50-PM-1.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-9.25.50-PM-1.jpeg&q=75"></div>
 
 （布城1日讯）首相拿督斯里安华对少数人士辜负所托，滥用国家资源谋取个人利益的行为深表痛心。
 
@@ -414,7 +414,7 @@ Beliau berharap semangat kebersamaan itu akan terus menjadi asas dalam membina m
 
 *2027-01-01 04:06｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/PIXX-20250123-BERNAMA-PASAR-ORANGAWAM.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20250123-BERNAMA-PASAR-ORANGAWAM.jpg&q=75"></div>
 
 （吉隆坡1日讯）约800万名符合资格的大马人民，将从2027年1月8日起陆续获得每月慈悯基本援助金（SARA），根据不同资格类别，每月可领取50至250令吉。
 
@@ -438,35 +438,11 @@ Beliau berharap semangat kebersamaan itu akan terus menjadi asas dalam membina m
 
 
 ---
-### Pengurusan ternakan kerbau Maragang diperkemas, tingkat produktiviti
-
-*2026-12-31 11:49｜Tran Huy Dang*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/FB_IMG_1798716352418.jpg.jpeg?w=800&ssl=1&quality=75"></div>
-
-LAWAS, 31 Dis: Operasi Stesen Penternakan Kerbau Maragang di Lawas terus diperkemas menerusi penambahbaikan pengurusan ladang, penjagaan kesihatan ternakan dan usaha meningkatkan pengeluaran hasil ternakan.
-
-Pengerusi Lembaga Pengarah Maragang GreenValley Dairy Sdn. Bhd. (MGVDSB), Datuk Dr Abdul Rahman Ismail berkata, beberapa aspek penting berkaitan operasi ladang dibincangkan dalam Mesyuarat Bersama Pasukan Pengurusan Ternakan Kerbau yang dipengerusikannya di stesen berkenaan, hari ini.
-
-Beliau yang juga Timbalan Menteri Kesihatan Awam dan Kerajaan Tempatan Sarawak (Kerajaan Tempatan) menjelaskan, mesyuarat itu memberi tumpuan kepada pembahagian tugas yang lebih jelas bagi memastikan pengurusan ladang berjalan lancar dan setiap kakitangan dapat melaksanakan tanggungjawab masing-masing dengan lebih berkesan.
-
-“Keutamaan turut diberikan kepada aspek kesihatan ternakan, kawalan penyakit serta penyediaan rumput dan bekalan makanan yang mencukupi bagi memastikan kebajikan dan produktiviti ternakan sentiasa terpelihara,” katanya ketika mengadakan lawatan ke stesen berkenaan.
-
-Menurutnya, keperluan infrastruktur dan kewangan, pengoptimuman penggunaan kawasan ladang serta strategi meningkatkan pengeluaran dan memperluas pasaran hasil ternakan turut menjadi antara perkara yang diberi perhatian.
-
-Katanya, bagi memperkukuh keupayaan operasi stesen berkenaan, proses pengambilan pekerja baharu dirancang dilaksanakan pada awal tahun depan, sebelum mereka memulakan tugas pada Februari 2027.
-
-“Selain aspek operasi, disiplin, integriti dan sikap bertanggungjawab turut ditekankan sebagai elemen penting bagi memastikan pengurusan ladang dilaksanakan secara lebih teratur dan berkesan,” ujarnya.
-
-Usaha penambahbaikan itu diharap dapat meningkatkan kecekapan pengurusan Stesen Penternakan Kerbau Maragang sekali gus memperkukuh produktiviti dan potensi industri penternakan di Lawas.-TVS
-
-
----
 ### 安华：无惧全球动荡 大马以稳健经济告别2026
 
 *2027-01-01 03:51｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-35-1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-35-1.png&q=75"></div>
 
 （吉隆坡1日讯）首相拿督斯里安华指出，尽管面对全球地缘政治动荡及能源危机，大马经济依然保持稳健，为2026年画下句点。
 
@@ -490,7 +466,7 @@ Usaha penambahbaikan itu diharap dapat meningkatkan kecekapan pengurusan Stesen 
 
 *2027-01-01 03:39｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/PIXX-20270101-KUCHING-NADIMBOKHARI-AMBANG-TYT-PREMIER-01.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20270101-KUCHING-NADIMBOKHARI-AMBANG-TYT-PREMIER-01.jpg&q=75"></div>
 
 （古晋1日讯）砂元首敦旺朱乃迪指出，多元种族、宗教与文化之间的团结与和谐，是砂拉越维持和平稳定、推动持续发展的重要基础。
 
@@ -520,7 +496,7 @@ Usaha penambahbaikan itu diharap dapat meningkatkan kecekapan pengurusan Stesen 
 
 *2027-01-01 03:34｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/Screenshot-2027-01-01-113303.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FScreenshot-2027-01-01-113303.jpg&q=75"></div>
 
 （古晋1日讯）砂拉越将在2027年持续推动全面发展，重点加强基础设施建设、教育、生活费援助及扩大就业机会，进一步提升人民福祉。
 
@@ -554,7 +530,7 @@ Usaha penambahbaikan itu diharap dapat meningkatkan kecekapan pengurusan Stesen 
 
 *2026-12-31 11:09｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/991190986_1789404155874477_7978919033447219750_n.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F991190986_1789404155874477_7978919033447219750_n.jpg&q=75"></div>
 
 （布城31日讯）首相拿督斯里安华对砂总理拿督巴丁宜丹斯里阿邦佐哈里及砂领导层继续支持昌明政府的坚定立场，表达感谢。
 
@@ -570,7 +546,7 @@ Usaha penambahbaikan itu diharap dapat meningkatkan kecekapan pengurusan Stesen 
 
 *2026-12-31 11:05｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-11.38.18-AM.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-11.38.18-AM.jpeg&q=75"></div>
 
 （古晋31日讯）十哩中华公学校长王汇媛指出，学校发展必须软硬体并重，除了改善校园设施及教学环境，也应提升教学素质、加强团队合作及关注教职员福利。
 

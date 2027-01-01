@@ -1,3 +1,11 @@
+### Evening News on TV32 - Jan 01
+
+*2027-01-01 20:40*
+
+- Hong Kong's visitor numbers hit a post-pandemic high last year, surpassing 55 million. - The SAR welcomes its first baby this year at the stroke of midnight. - Large crowds gather in Beijing for the New Year flag-raising ceremony.
+
+
+---
 ### Chinese astronauts send New Year greetings from space
 
 *2027-01-01 19:44｜Azam Khan*
@@ -597,15 +605,3 @@ UN Secretary-General Antonio Guterres bade farewell to UN staff and diplomats in
 Lorenzo Musetti earned a US$6m payday by defeating Novak Djokovic to win the Six Kings Slam. Photo: Reuters
 
 Lorenzo Musetti won the Six Kings Slam exhibition tournament in Riyadh on Wednesday, beating Novak Djokovic in the final to pocket US$6 million in prize money. At the end of the four-day event in the Saudi capital, the 24-year-old Musetti prevailed 6-2, 5-7, 7-6 (7/4) in a final lasting almost three hours against the 39-year-old Serbian veteran. In the third-place play-off, world number three Carlos Alcaraz cruised past top-ranked Alexander Zverev 6-3, 6-1 in just 49 minutes. Originally scheduled for late October, the tournament was postponed by two months following attacks on Saudi Arabia by Yemen's Houthis. Former world number one Jannik Sinner, who won the first two editions in 2024 and 2025, had considered making his comeback in Riyadh but eventually withdrew from the six-player field. The Italian has not played since retaining his Wimbledon crown in July because of a knee injury. Sinner underwent surgery at the end of November and will also miss the first Grand Slam of the 2027 season, the Australian Open, which takes place in Melbourne from January 17-31. (AFP)
-
-
----
-### Irish adoption rights pioneer Philomena Lee dies at 93
-
-*2026-12-31 07:31*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883445_1_20261231004145.jpg&q=75"></div>
-
-Lee launched a campaign in 2014 calling for access to 60,000 adoption records held by the state, private adoption agencies and the Catholic Church. File photo: Reuters
-
-Irish adoption rights activist Philomena Lee has died, Ireland's deputy prime minister, Simon Harris, said on social media platform X late on Tuesday. Lee, whose decades-long search for the son she was forced to give up as an unmarried teenager in Catholic Ireland inspired the Oscar-nominated film bearing her name, died on Tuesday aged 93. "Deeply saddened to learn of the passing of Philomena Lee," Harris wrote. "Our country owes her an enormous debt of gratitude. She helped Ireland confront a very dark chapter in its history and gave voice to so many who had been silenced for far too long." Lee's son, Anthony, was taken from her when he was 3 and died before they could be reunited. Given up for adoption to an American couple, Anthony was renamed Michael Hess and went on to become a senior lawyer advising leading US Republicans, including presidents Ronald Reagan and George Bush Sr, the BBC reported. He died in 1995. In 2014, an 80-year-old Lee launched the Philomena Project, a campaign calling for access to 60,000 adoption records held by the state, private adoption agencies and the Catholic Church. British actress Judi Dench, who portrayed Lee in the 2013 movie "Philomena", paid tribute to "remarkable" Irish adoption rights campaigner. Dench, who received an Oscar nomination for the role, described Lee as a "remarkable person" and praised her "courage and determination". She told the BBC that Lee had "never given up her conviction that she would change something and things wouldn't be quite the same again". (Agencies)

@@ -4,7 +4,7 @@
 
 寒冬來襲，氣溫逐漸下降，花蓮好人會館發起冬衣送暖活動，免費提供外套及保暖衣物，讓有需要的移工及民眾前來領取。這份來自社會各界的愛心，也讓遠在異鄉工作的移工，在寒冬中感受到台灣的溫暖。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uXM4Jhuk5pQ/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FuXM4Jhuk5pQ%2Fhqdefault.jpg&q=75"></div>
 
 在台灣生活八年的看護工，因為最近天氣轉冷，前往花蓮好人會館，挑選衣服送給朋友，因為來自印尼氣候炎熱，來台灣後才逐漸適應冬季寒冷，對離鄉背井的移工來說，免費冬衣不僅減輕生活開銷，也是一份溫暖的心意。
 
@@ -28,7 +28,7 @@
 
 氣象署12/31公布115年度天氣與地震回顧，並宣布推出細緻化全台22縣市氣候預報，及「報地震」Instagram新服務，強化即時的防災與天氣資訊。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rQMz0fbWiOk/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrQMz0fbWiOk%2Fhqdefault.jpg&q=75"></div>
 
 根據氣象署統計115年天氣與地震變化，截至2026年12月29日，全台6個百年測站平均氣溫，創下1897年有紀錄以來第3高，全年降雨日數則創1951年以來第5少；颱風方面，受到超強聖嬰現象影響，今年共有31個颱風生成，其中10個為強烈颱風，創近30年來第2多的紀錄。同時氣象署也宣布，正式推出涵蓋本島及離島地區，全臺22縣市的細緻化氣候預報，提供更完整的在地天氣資訊。
 
@@ -50,7 +50,7 @@
 
 南投埔里暨大附中，今年度在多元領域教學學習成果相當豐碩，全國及全縣各項競賽中，榮獲一項全國特優，全縣冠軍11項，合計拿下12金、5銀、3銅的亮眼表現，其中在族語朗讀獲全國特優，在蹈賽部分學生以原舞表演，拿到了南投全縣特優，另外在演說、藝術創作、音樂合奏，再到籃球、游泳及跆拳道等運動競技，也有學生榮獲多項佳績為校爭光，因此學校在期末的時候，也再次地表揚這些學生，鼓勵他們再接再厲。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/TBG1sH7dty0/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FTBG1sH7dty0%2Fhqdefault.jpg&q=75"></div>
 
 全國語文競賽，不管是原民族族語、客語以及台語，暨大附中學生表現優異，其中賽德克族語朗讀，高一學生林秉妍，榮獲全國特優，原青社的學生，歷年都有不錯成績，今年也以原民舞蹈榮獲南投全縣特優。
 
@@ -78,7 +78,7 @@
 
 婦女救援基金會阿嬤家和平與女性人權館推出特展「壓不垮的蘆葦」，展期從即日起到明年6月30日，從二戰慰安婦生命故事出發，延伸看見當代戰爭下的性別暴力與生命韌性。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/7mLYgGl6vRU/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F7mLYgGl6vRU%2Fhqdefault.jpg&q=75"></div>
 
 阿嬤家和平與女性人權館2026年12月31日起展出「壓不垮的蘆葦：從二戰到當代戰爭下的韌性」，展場將常設展與特展整合在同一空間呈現，讓觀眾從二戰慰安婦阿嬤在極端困境中的求生記憶，一路延伸到冷戰時期金馬民防與烏克蘭、加薩等戰區日常。
 
@@ -100,7 +100,7 @@
 
 家中有未成年子女的家長，明年（116）元旦起，政府又將送上育兒大禮包。新上路的0到18歲兒少成長津貼，每人每月補助5千元，其中未滿6歲的兒童全額發放現金，滿6歲後則有一半存入專戶，等到孩子成年後就可領取，政府預估全台超過300萬名兒少因此受惠。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Pz1oR_lMprE/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FPz1oR_lMprE%2Fhqdefault.jpg&q=75"></div>
 
 為了減輕家庭育兒負擔，政府116年起推出0到18歲兒少成長津貼，每人每月補助5,000元。其中未滿6歲的兒童，全額發放現金，還能與托育補助併領。而從滿6歲開始，則改成每月領取2,500元現金，另外2,500元則由政府存入專戶進行儲蓄及投資，等到孩子成年後再一次領取。
 
@@ -122,7 +122,7 @@
 
 花蓮縣月眉部落因地形狹長，過去長期分為上、中、下三個區域，並自民國81年實施雙頭目制度。隨著今年傳統領袖四年任期屆滿，部落族人透過公開投票，決定回歸單一頭目制度，希望整合部落意見，強化Dawlik（月眉）部落自主治理。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/fQODRm-9TW8/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FfQODRm-9TW8%2Fhqdefault.jpg&q=75"></div>
 
 Dawlik（月眉）部落舉辦狩獵祭，同時進行傳統領袖選舉，經過公開投票，最後由邱財章獲得55票當選，成為部落單一傳統領袖。
 
@@ -144,7 +144,7 @@ Dawlik（月眉）部落新任傳統領袖 Lasang futing（邱財章）：「我
 
 台東金崙溪擁有豐富的天然溫泉資源，但前陣子台東縣府因工程因素，禁止車輛進入金崙溪床，引發爭議，網路上甚至出現抵制金崙溫泉產業及周邊店家的聲浪。有旅宿業者表示，目前營運暫未受到影響，但也有店家擔心地方觀光產業受到波及。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/ULlSsaSJRRc/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FULlSsaSJRRc%2Fhqdefault.jpg&q=75"></div>
 
 天氣冷颼颼，原本吸引大批泡湯客的金崙野溪溫泉，如今卻不見遊客身影。日前縣府禁止車輛進入溪床及勸離民眾，被部分民眾解讀為全面禁止泡湯，網路上甚至傳出縣府施工破壞溫泉水脈的消息，對此縣府也出面澄清。
 
@@ -174,7 +174,7 @@ Dawlik（月眉）部落新任傳統領袖 Lasang futing（邱財章）：「我
 
 立法院12/31初審通過災害防救法修正草案，不過，國民黨立委鄭天財認為，堰塞湖雖然納入法定天然災害，但相關防治措施卻沒有一併入法。另外，民進黨立委伍麗華提案將部落生活、文化及傳統生計納入災後重建項目，也未獲採納，兩項訴求最後都以附帶決議的方式處理。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/e8llv7cnkRs/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fe8llv7cnkRs%2Fhqdefault.jpg&q=75"></div>
 
 民進黨立法委員 李柏毅：「災害防救法部分條文修正草案，均已審查完竣，擬具審查報告，提報院會討論。」
 
@@ -202,7 +202,7 @@ Dawlik（月眉）部落新任傳統領袖 Lasang futing（邱財章）：「我
 
 2026年最後一天，新北烏來12/31晚間舉辦「山谷發光・閃亮烏來」跨年晚會，邀請多組原住民族樂舞團體、歌手及樂團登臺，更由歌手葉瑋庭壓軸演唱。除了精彩表演，現場也準備了機車、iPhone等摸彩大獎，邀請族人和遊客一起迎接2027年。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/esBdo9UBdgA/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FesBdo9UBdgA%2Fhqdefault.jpg&q=75"></div>
 
 歌手們在舞臺上邊唱邊跳，認真彩排，為晚間的演出暖身。新北市烏來區跨年晚會，2026年12月31日晚間六點在烏來立體停車場周邊登場，邀請族人和遊客一起迎接新的一年。
 
@@ -232,7 +232,7 @@ Dawlik（月眉）部落新任傳統領袖 Lasang futing（邱財章）：「我
 
 今晚（31）就是跨年夜，而台東跨年晚會的魅力，現在也吸引海外粉絲！昨天（30）下午，一架從首度從馬來西亞新山直飛台東的包機，載著150名旅客抵達台東，他們這趟五天四夜的旅程，除了要體驗在地山海風光，最期待的就是朝聖「2027台東跨年晚會」。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/9CSKTiTP6IQ/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F9CSKTiTP6IQ%2Fhqdefault.jpg&q=75"></div>
 
 班機緩緩滑行，通過消防車噴灑的「水門禮」，2026年12月30日下午1點半，由馬來西亞新山直飛台東的峇迪航空包機順利降落豐年機場，150名國際旅客，帶著滿臉笑容走進航廈，迎接他們的是熱情的原住民花環與台東熱氣球。
 
@@ -258,7 +258,7 @@ Dawlik（月眉）部落新任傳統領袖 Lasang futing（邱財章）：「我
 
 為了迎接2027年，新北烏來跨年晚會在晚間六點熱鬧登場，邀請多組原住民族樂舞團體、歌手輪番演出，現場除了精彩表演，也準備摸彩大獎、跨年煙火。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/JR9Xeryss_Q/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FJR9Xeryss_Q%2Fhqdefault.jpg&q=75"></div>
 
 記者 Pisaw Iying：「好的主播、各位觀眾，記者Pisaw所在的位置，就是新北市烏來跨年晚會的現場，我們可以看到演出正陸續展開，隨著跨年倒數的時間越來越近，也陸續有民眾、族人帶著家人朋友來到會場，帶您看一段現場畫面。」
 
@@ -276,7 +276,7 @@ Dawlik（月眉）部落新任傳統領袖 Lasang futing（邱財章）：「我
 
 傳統織布技藝如何走進數位時代，開創文化傳承的新可能。原民會日前舉辦染織工藝培力課程，邀請國寶工藝師尤瑪・達陸帶領學員，從認識傳統染織知識系統，到學習數位工具跟AI應用，讓傳統工藝不只延續過去的技術，也能透過科技拓展文化保存、創作跟產業發展的可能。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QOegxo3sSmU/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FQOegxo3sSmU%2Fhqdefault.jpg&q=75"></div>
 
 傳統織布與染織工藝，蘊含族群長久累積的生活智慧。這是原民會辦理的「原住民族智慧織藝與永續設計課程結業式」，為期五天的課程，除了傳授傳統染織技術，也帶領學員認識如何運用數位工具整理及保存工藝知識，逐步探索傳統文化與科技結合的可能。
 
@@ -304,7 +304,7 @@ Dawlik（月眉）部落新任傳統領袖 Lasang futing（邱財章）：「我
 
 南投仁愛鄉萬豐部落近年調查舊部落遺址，採集到不少珍貴歷史文物，但這些物件至今卻只能用紙箱、塑膠袋裝著，堆在閒置的曲冰文物館裡，地方期盼透過座談，替文物與館舍找回活化出路。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/JOduRs4W__U/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FJOduRs4W__U%2Fhqdefault.jpg&q=75"></div>
 
 在112年至114年期間，仁愛鄉萬豐部落進行一系列，舊部落遺址調查及維護工作，期間也在這些舊部落，採集不少先人留下的一些物件，因此大家希望能將這些歷史文物，能夠展示出來，讓更多人了解舊部落以前的生活樣貌。
 
@@ -326,7 +326,7 @@ Dawlik（月眉）部落新任傳統領袖 Lasang futing（邱財章）：「我
 
 *2026-12-31 04:33｜Nxy/數位編輯*
 
-<div align="center"><img src="https://i0.wp.com/titv-images.tellustek.com/2026/12/%E3%80%8A%E6%88%91%E7%A8%AE%E4%BA%86%E4%B8%80%E5%80%8B%E5%AE%B6%E3%80%8B%E9%A6%96%E6%98%A0-%E8%A8%98%E9%8C%84%E5%B8%AB%E7%94%9F%E7%AF%89%E9%9B%86%E6%9C%83%E6%89%80%E6%AD%B7%E7%A8%8B.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftitv-images.tellustek.com%2F2026%2F12%2F%E3%80%8A%E6%88%91%E7%A8%AE%E4%BA%86%E4%B8%80%E5%80%8B%E5%AE%B6%E3%80%8B%E9%A6%96%E6%98%A0-%E8%A8%98%E9%8C%84%E5%B8%AB%E7%94%9F%E7%AF%89%E9%9B%86%E6%9C%83%E6%89%80%E6%AD%B7%E7%A8%8B.jpg&q=75"></div>
 
 由原文會出品製作的紀錄片《我種了一個家》，日前在基隆八斗高中原住民文化園區舉辦首映會，記錄原住民實驗班師生改建集會所的歷程 。
 
@@ -358,7 +358,7 @@ Dawlik（月眉）部落新任傳統領袖 Lasang futing（邱財章）：「我
 
 台東大學人文創新與社會實踐中心，深耕南迴部落長達7年，透過與在地族人共同合作，從傳統地名、飲食文化、歌謠傳承到地方產業發展，累積豐富成果。在台東大學舉辦《疊與展》成果展，除了呈現部落珍貴的文化記憶，也希望透過學術資源與地方知識結合，讓部落文化持續傳承及發展。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Aiw9e30vfHQ/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FAiw9e30vfHQ%2Fhqdefault.jpg&q=75"></div>
 
 部落長輩吟唱著歌謠，透過熟悉的旋律，傳遞部落的生活記憶。台東大學人社中心，2019年開始深入南迴地區，台坂、啦里吧、土坂及大鳥等4個排灣族部落共同合作，歷經7年的田野調查、訪談跟文化記錄，將累積的成果，透過《疊與展》呈現在民眾眼前。其中大鳥部落透過菸草、傳統料理跟歌謠的記錄，保存族人過去的生活智慧 。
 
@@ -384,7 +384,7 @@ Dawlik（月眉）部落新任傳統領袖 Lasang futing（邱財章）：「我
 
 來自全臺各縣市超過30位滿懷熱忱的教師與教育夥伴，齊聚花蓮縣玉里鎮，參與《吉娃斯愛科學》在地文化地質走讀暨科學推廣研習，展開從戶外踏查到室內實作的沉浸式學習。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/35uwUeFg_2k/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F35uwUeFg_2k%2Fhqdefault.jpg&q=75"></div>
 
 清華大學原住民族科學發展中心《吉娃斯愛科學》在地文化地質走讀暨科學推廣研習，部落領袖特別以傳統儀式舉行祈福 。
 
@@ -412,7 +412,7 @@ Dawlik（月眉）部落新任傳統領袖 Lasang futing（邱財章）：「我
 
 *2026-12-31 04:13｜更新：2026-12-31 13:09｜Nxy/數位編輯*
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/pk8gqQirw9M/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fpk8gqQirw9M%2Fhqdefault.jpg&q=75"></div>
 
 總統 賴清德：「統計顯示原住民族與全體國人的平均餘命，存在7.5歲的落差，這不僅凸顯健康平權仍有努力的空間，也提醒我們必須加快腳步，強化原住民朋友的健康照護。」
 
@@ -444,7 +444,7 @@ Atomo部落自救會發起人 Halo：「我們支持共同建立災後的安全�
 
 第八屆富里稻草藝術季盛大開幕，透過充滿童趣的稻草萌犬造型，象徵守護家園、守望農村，邀請全國民眾走進花東縱谷，感受富里的自然風光、人文藝術與農村魅力。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/yUNnMdPtNgo/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FyUNnMdPtNgo%2Fhqdefault.jpg&q=75"></div>
 
 富里稻草藝術季今年以《稻陣來旺・汪事如意》為主題，透過充滿童趣的稻草萌犬造型藝術，象徵守護家園、守望農村、百業興旺及幸福如意 。
 
@@ -472,7 +472,7 @@ Atomo部落自救會發起人 Halo：「我們支持共同建立災後的安全�
 
 九合一選舉落幕，不過在臺東市豐谷北路附近的高麗菜田，最近被發現插滿了不同的選舉旗幟，其中又以立委陳瑩的最多。原來是農民看準旗幟色彩鮮豔、隨風飄動，正好可以嚇阻小鳥，避免高麗菜嫩葉遭啃食，也讓選後的競選旗幟找到新用途。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/RBdL0pHkiq0/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRBdL0pHkiq0%2Fhqdefault.jpg&q=75"></div>
 
 一顆顆高麗菜在陽光襯托下更顯翠綠，不過抬頭一望，菜園卻插滿了五顏六色的競選旗幟，看起來就像是選舉還沒結束，原來這是農友為了保護剛種下的菜苗，利用旗幟的顏色跟上面的人像來驅趕小鳥 。
 
@@ -498,7 +498,7 @@ Atomo部落自救會發起人 Halo：「我們支持共同建立災後的安全�
 
 台東鹿野鄉日前舉辦一場別開生面的部落婚禮。一名28歲現役海陸弟兄，為了給另一半留下難忘的回憶，特別在婚宴上，找來6位軍中同袍助陣，一行人霸氣扛著橡皮艇，把新娘「抬」進場，現場更加碼演出蛙人操，把氣氛炒到最高點，畫面曝光後，也立刻引起網友熱烈討論。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/RI1gSwDIJ6w/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRI1gSwDIJ6w%2Fhqdefault.jpg&q=75"></div>
 
 婚禮主持人 張小萍：「請你的掌聲不要斷，掌聲、拍手、來。」
 
@@ -528,7 +528,7 @@ Atomo部落自救會發起人 Halo：「我們支持共同建立災後的安全�
 
 13歲到22歲的青少年注意了，明(116)年元旦起，1200點文化幣繼續發放。而住在離島或山區原鄉的青少年，更有機會再多領1200點，等於最高可以拿到2400點。文化部希望透過加碼補助，彌補偏鄉交通不便與消費據點較少的問題，讓每位年輕族人都能輕鬆看電影、買書、體驗藝文生活。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/-WkPgnnAWuE/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F-WkPgnnAWuE%2Fhqdefault.jpg&q=75"></div>
 
 以「青春無界 幣with you」為主題，文化部宣布新年度文化幣正式啟動。2027年將持續發放1200點文化幣，提供給13到22歲的青少年使用；此外，針對離島、山地原鄉，以及交通與文化資源相對不足的80個指定地區，將首度推出「文化平權加碼」，每個人再多發1200點，合計可領2400點，希望彌補交通不便與在地藝文消費據點較少的落差，讓所有青少年都能平等享受藝文體驗。
 
@@ -556,7 +556,7 @@ si Aitan(邱依婷)/許家榮 台北市
 
 為了讓學生從小扎根傳統文化，實施賽德克民族實驗教育的南投仁愛鄉南豐國小，攜手靜宜大學賽德克族知識研究中心，12/30在校內舉辦「Smratuc年祭」，透過完整復刻傳統祭儀，讓師生與部落耆老共同傳承歲時文化。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/2QTRHD7fhpU/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F2QTRHD7fhpU%2Fhqdefault.jpg&q=75"></div>
 
 傳統上，賽德克族舉辦的Smratuc年祭，是舊年與新年的分水嶺，年祭過後，象徵新一年的開始，也代表過去一年的不愉快、犯錯或厄運就此斷開，所有族人都將迎向未來、重新出發。
 
@@ -582,7 +582,7 @@ si Aitan(邱依婷)/許家榮 台北市
 
 尋求七連霸的政治大學，這個賽季開打至今已經拿下11連勝，跨季更是豪取85連勝。尤其在12/22對上義守大學的比賽，政大單場狂轟155分，一口氣寫下多項大會新紀錄。而球隊陣中兩名來自宜蘭南澳的泰雅族球員徐得祈和林恩宇，也有相當亮眼的表現。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kbKIFmRvugE/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FkbKIFmRvugE%2Fhqdefault.jpg&q=75"></div>
 
 熱血沸騰的UBA大專籃球聯賽每年從10月底陸續開打，今年有一支球隊被外界視為奪冠熱門，這支隊伍就是來自新竹竹東的東泰高中——啊，是政治大學 。過去已經完成六連霸的政大，今年持續挑戰七連霸，從目前的戰績來看，整支球隊的攻守表現依舊相當強勢 。
 
@@ -608,7 +608,7 @@ si Aitan(邱依婷)/許家榮 台北市
 
 任職陸軍六軍團206旅的王姓女中尉，今年10/1被發現身穿軍服在營區墜樓身亡，不過第六軍團第一時間否認涉及軍中霸凌或不當管教，還規劃幫王女申請因病撫卹，讓家屬無法接受，質疑她疑似在軍中遭霸凌，決定提告追究責任。六軍團今(30)天證實有部隊管理疏失，時任旅長跟政戰主任都被懲處，已經調離現職。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/0m6P6v8rAK0/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F0m6P6v8rAK0%2Fhqdefault.jpg&q=75"></div>
 
 家屬難掩哀痛情緒，因為中秋連假才一起出去玩的女兒，卻在幾天後天人永隔。生前任職陸軍六軍團206旅的王姓女中尉，今年8月調任旅部文書官，疑似因業務壓力不適應提出調整職務，部隊曾協助安排關懷輔導跟就醫，王女卻在10/1身穿軍服墜樓，送醫不治。事發後，家屬在女兒的手機發現疑似涉及軍中霸凌的錄音檔，一名負責交接業務的男軍官對王女破口大罵。
 
@@ -632,7 +632,7 @@ si Aitan(邱依婷)/許家榮 台北市
 
 立法院12/30召開災害防救法修法公聽會，有原鄉首長擔心修法後會增加公所人力負擔，也有原民立委呼籲保障部落參與災後重建的權利。對此，消防署表示，明(116)年將優先在65個易致災的鄉鎮市區試辦替代役進駐，原民會也強調，災後重建仍應依法落實部落諮商同意程序。而這次公聽會的內容也將作為後續修法的參考。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Gnt_AP1J2Q0/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FGnt_AP1J2Q0%2Fhqdefault.jpg&q=75"></div>
 
 為了改善過去防救災制度的不足，立法院12/30針對「災害防救法」修正草案召開公聽會。而這次修法除了要求公所設置專職防災人員，也將透過防災協作中心整合替代役及民間救災人力。不過，對於行政、人力有限的原鄉，恐怕沒那麼容易。
 
@@ -658,7 +658,7 @@ si Aitan(邱依婷)/許家榮 台北市
 
 台9線馬太鞍溪橋北上線如期完成，12/30舉行通車前的祈福儀式，預計12/31中午12點，正式開放雙向通車。從去年9月23日堰塞湖溢流沖斷舊橋，到溪底涵管便道、鋼便橋，再到永久橋北上線通車，歷時1年3個月，花東交通命脈一步步接回來；交通部次長陳彥伯也強調，南下線將持續趕工，目標明年7月全橋啟用通車。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/tiHAsKTSNjE/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FtiHAsKTSNjE%2Fhqdefault.jpg&q=75"></div>
 
 923堰塞湖洪災將馬太鞍溪橋沖斷後，歷經4百多天的時間，馬太鞍溪橋復建工程的北上線，終於迎來通車典禮，將馬太鞍溪南北岸再度連接起來。
 
@@ -684,7 +684,7 @@ si Aitan(邱依婷)/許家榮 台北市
 
 為了讓歷史文化回到部落，花蓮縣文化局明年將針對縣內列冊考古遺址七腳川社展開試掘工作，這次計畫特別邀請部落青年共同參與，希望透過實際的考古行動，讓族人能以自己的視角，重新認識並詮釋土地的歷史。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/DyTr0mEn4GQ/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FDyTr0mEn4GQ%2Fhqdefault.jpg&q=75"></div>
 
 花蓮縣目前有15處列冊考古遺址，七腳川社就是其中之一。花蓮縣文化局明(116)年將進行考古遺址試掘工作，並舉辦說明會，這次計畫除了考古試掘，也將結合田野調查、文史蒐集及口述訪談，並邀請部落青年共同參與，讓考古成果回到部落，由族人自主詮釋歷史文化。
 
@@ -710,7 +710,7 @@ si Aitan(邱依婷)/許家榮 台北市
 
 一塊牛樟木，經過藝術家的巧手雕琢，展現不同的生命樣貌！台灣原住民族文化園區推出「成為之間－樟香存續‧原力轉生」牛樟木駐地創作特展，邀請10位原住民族藝術家，以牛樟木為創作媒材，呈現山林與文化的對話，同時也正式啟動園區40周年系列活動，預告明年將有一連串文化藝術展演。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/_CpVF9726c8/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_CpVF9726c8%2Fhqdefault.jpg&q=75"></div>
 
 古謠歌聲揭開活動序幕，臺灣原住民族文化園區迎接成立40周年，率先以牛樟木藝術創作特展，展現原住民族文化與當代藝術的融合。
 
@@ -738,7 +738,7 @@ si Aitan(邱依婷)/許家榮 台北市
 
 讓設計成為文化傳承的媒介。台中市大甲高中美工科學生，將排灣族語言與文化融入畢業專題，設計族語點讀卡牌及購物桌遊，讓孩子透過遊戲認識族語。為了讓作品符合文化內涵，學生不只向專業單位請益，也走進台東部落參與祭典、訪問族人，經過一年籌備，作品獲得全國高中職設計競賽視覺設計類金獎，及文化行銷組銅獎肯定。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Tn6eVABWraw/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FTn6eVABWraw%2Fhqdefault.jpg&q=75"></div>
 
 以「如果世界慢一點」為主題，大甲高中美工科畢業展，展出學生三年來的專業學習成果。其中，名為「VAQU」的族語教具，在排灣族語中意為「小米」，由四名美工科學生共同設計。作品包含基礎單字卡牌及蔬果購物桌遊，透過圖像與遊戲，讓族語學習融入日常生活。而團隊發想的起點，則來自排灣族學生陳芷綺對族語學習的觀察。
 
@@ -764,7 +764,7 @@ si Aitan(邱依婷)/許家榮 台北市
 
 為了減少城鄉差距，讓偏鄉學子能安心求學，台北市八個扶輪社共同合作，捐助南投仁愛鄉全鄉國中小學，成績優異及經濟弱勢學生，每人一年一萬兩千元的獎助學金，今年邁入第五年，這次共有80位學生獲得這項獎助學金。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/SoRkiHlvdqA/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSoRkiHlvdqA%2Fhqdefault.jpg&q=75"></div>
 
 受贈獎助學金的學生，帶來精彩的原民舞蹈，獻給來自台北市八個扶輪社的社友，感謝他們再度捐贈仁愛鄉國中小學成績優異及經濟弱勢學生，每人一年12,000元獎助學金，而這筆將助金也會在學校及家長的管理下，讓學生用於求學所需，並培養理財觀念。
 
@@ -794,7 +794,7 @@ si Aitan(邱依婷)/許家榮 台北市
 
 HBL高中籃球甲級聯賽，12月14號到20號在新竹縣體育館展開複賽，賽況相當激烈。握有地主優勢的新竹縣東泰高中，五場比賽以平均56分的領先差距擊敗對手，五戰全勝強勢挺進八強，也成為本屆複賽唯一保持全勝的球隊。今年東泰高中來勢洶洶，隊中有哪些值得關注的原住民族球員？複賽又有什麼亮眼表現？
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/zGq0p12D6H0/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FzGq0p12D6H0%2Fhqdefault.jpg&q=75"></div>
 
 熱血沸騰的HBL高中籃球甲級聯賽每年從10月底陸續開打，今年有一支球隊被外界視為奪冠熱門，這支隊伍就是來自新竹竹東的東泰高中 。布農族教練高丁國柱從103年接手東泰高中籃球隊後，多次帶領球隊挺進八強，也讓東泰逐漸在HBL賽場上站穩腳步 。112學年度和114學年度，東泰都拿下季軍，追平隊史最佳成績 。高丁國柱更以「懸命一擊」作為球隊的核心精神，要求隊員把場上的每一次攻防、每一顆球都當成最後一次機會，全力以赴 。
 
@@ -820,7 +820,7 @@ HBL高中籃球甲級聯賽，12月14號到20號在新竹縣體育館展開複�
 
 回顧115年，原住民族政策在身分認定、文化傳承及權益保障上，都有新的進展。從西拉雅族正式取得法定原住民族群身分，到獵槍制度調整、族語AI技術發展，以及原住民選民投票權益的討論，今年有哪些政策突破，又有哪些制度問題仍待解決，帶您一起回顧。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/qMk6ID6UyBg/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FqMk6ID6UyBg%2Fhqdefault.jpg&q=75"></div>
 
 西拉雅族耆老 萬正雄：「今天（7/30）開始，我們西拉雅正式是台灣原住民族，我要恭喜我們西拉雅族正名成功。」
 
@@ -858,7 +858,7 @@ HBL高中籃球甲級聯賽，12月14號到20號在新竹縣體育館展開複�
 
 宜蘭縣大同鄉樂水部落，過去不少族人都會種植紅肉李，但隨著人口外流、產業轉變，種植面積逐漸減少。今年6月，花蓮農改場也走進部落開辦紅肉李加工課程，協助族人開發多元產品。部落則希望明年成立產銷班，從種植、加工到行銷，讓紅肉李重新成為部落的特色產業。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/ORpd5vF1--8/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FORpd5vF1--8%2Fhqdefault.jpg&q=75"></div>
 
 拿起剪刀，仔細修剪枝條，雖然現在還沒到紅肉李的產季，農民已經開始為下一季的收成做準備。
 
@@ -888,7 +888,7 @@ HBL高中籃球甲級聯賽，12月14號到20號在新竹縣體育館展開複�
 
 從「2026語言復振展」看見族語的重生。過去國語政策與禁說方言，曾讓原住民族語面臨嚴重的世代斷層；直到解嚴與「原住民族語言發展法」通過，族語才正式成為國家語言。如今政府也透過多元復振計畫，全力找回流失的母語。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YPnF2LsEAxI/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FYPnF2LsEAxI%2Fhqdefault.jpg&q=75"></div>
 
 族語是一個文化的根，但族語的傳承目前正面臨嚴重的斷層。現在帶大家透過歷史脈絡了解族語流失的由來，也看看這些年政府為了復振語言做了哪些努力。
 
@@ -908,7 +908,7 @@ HBL高中籃球甲級聯賽，12月14號到20號在新竹縣體育館展開複�
 
 「台北最High新年城」跨年晚會31日晚間登場，台北市警方今年將投入超過千名警民力，並增加防踩踏小組及防車輛衝撞部署。晚會周邊道路也將從晚間7點起，分三階段實施交通管制。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/luZGQTug6BQ/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FluZGQTug6BQ%2Fhqdefault.jpg&q=75"></div>
 
 低著頭仔細嗅聞，偵爆犬在市府大廳來回搜尋，示範如何找出爆裂物。為了迎接31號晚間的跨年盛會，警方也提前展示各項維安裝備。
 
@@ -932,7 +932,7 @@ HBL高中籃球甲級聯賽，12月14號到20號在新竹縣體育館展開複�
 
 臺灣後天、也就是2027年元旦開始全面禁止廚餘養豬，非洲豬瘟應變中心今天召開會議，宣布元旦連假期間，檢警、環保和農業單位將啟動聯合稽查，首波直接鎖定57家高風險養豬場。未來只要被抓到偷運或偷餵廚餘，初犯最高就重罰100萬元。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/0ytsBa9zzpY/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F0ytsBa9zzpY%2Fhqdefault.jpg&q=75"></div>
 
 距離全面禁止廚餘養豬只剩3天，非洲豬瘟中央災害應變中心12/29邀集各縣市政府盤點最後整備工作。農業部長陳駿季也重申，明年元旦起政策將全面落實。
 
@@ -958,7 +958,7 @@ HBL高中籃球甲級聯賽，12月14號到20號在新竹縣體育館展開複�
 
 歷經4年重建，花蓮南區重要交通橋梁崙天大橋，終於恢復通行！自2022年0918強震受損封閉後，居民長期仰賴河床便道往返，遇上豪雨、溪水暴漲更添不便。如今新橋完工正式通車，讓地方居民通勤、農產運輸有了更安全便利的道路。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/C0miUaAZInY/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FC0miUaAZInY%2Fhqdefault.jpg&q=75"></div>
 
 崙天大橋位於花78鄉道，是串聯卓溪、富里兩鄉的重要交通路線。2022年0918強震造成橋墩受損、結構毀壞，封橋歷經4年重建，花蓮南區重要交通橋梁「崙天大橋」終於恢復通行！23日花蓮縣政府特別隆重舉行通車典禮。
 
@@ -982,7 +982,7 @@ HBL高中籃球甲級聯賽，12月14號到20號在新竹縣體育館展開複�
 
 馬太鞍溪流跨部落域青年聯盟舉辦重建論壇，邀請關心堰塞湖重建延伸議題的各界人士一同討論、對話，後續也會把相關內容彙整記錄，並且提供政府機關作為參考資料，跨部落聯盟強調未來也會召開其他場次，探討更多部落迫切的議題。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3RTDmYjYg-k/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F3RTDmYjYg-k%2Fhqdefault.jpg&q=75"></div>
 
 回顧今年9月21日，來自馬太鞍溪流域各部落族人來到行政院陳情，要求政府重視在地心聲，讓部落能夠參與討論。青年也提到，災後一年過去了，中央與地方依然各做各的，因此希望政府也要整合分工，別讓族人在不同機關之間疲於奔命。
 
@@ -1008,7 +1008,7 @@ HBL高中籃球甲級聯賽，12月14號到20號在新竹縣體育館展開複�
 
 為了讓原住民族傳統狩獵文化與現代管理制度接軌，花蓮縣太魯閣族獵人協會推動行政契約，從民國110年開始籌備，歷經多年協商，相關條文在今年10月完成協商，預計116年與中央主管機關及花蓮縣政府簽訂行政契約，建立傳統狩獵文化與山林管理的新合作機制。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Z_mLNtMYKQ8/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FZ_mLNtMYKQ8%2Fhqdefault.jpg&q=75"></div>
 
 太魯閣族獵人協會目前已有452位成員取得獵人證，透過理監事會議討論契約推動及配套措施，未來也將把傳統狩獵知識、狩獵倫理及安全教育納入培訓，從法規認識、安全操作到風險辨識與緊急應變，強化獵人的專業知識與安全觀念。
 
@@ -1030,7 +1030,7 @@ HBL高中籃球甲級聯賽，12月14號到20號在新竹縣體育館展開複�
 
 原住民自製獵槍安全使用訓練今天進入實彈射擊課程，經過兩天總共16小時的訓練，這次參訓的45名學員全數通過考核。原民會也表示，未來將依照實際訓練情況適時調整課程內容。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/_9addpM0dA4/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_9addpM0dA4%2Fhqdefault.jpg&q=75"></div>
 
 槍聲接連響起，原住民自製獵槍安全使用訓練12/29進入第二天實彈課程，而對於有狩獵經驗的族人來說，甲式獵槍的使用手感也大不相同。
 
@@ -1062,7 +1062,7 @@ HBL高中籃球甲級聯賽，12月14號到20號在新竹縣體育館展開複�
 
 阿美族導演阿洛．卡力亭．巴奇辣再傳捷報。她所執導的節目《你的島嶼我的家－大航海：紐西蘭篇》，在美國洛杉磯原住民影展一舉抱回《最佳長片》與《最佳導演》雙料大獎。面對國際肯定，阿洛表示這份榮耀給了她莫大信心，未來也將持續用鏡頭，把更多台灣原住民族的故事推向國際。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/ngKMiUV0tHY/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FngKMiUV0tHY%2Fhqdefault.jpg&q=75"></div>
 
 由導演阿洛執導的《你的島嶼我的家－大航海：紐西蘭篇》在今年不只入圍金鐘獎，更在致力於推廣全球原住民影像創作的美國洛杉磯原住民影展獲得《最佳長片》及《最佳導演獎》雙料肯定 。
 
@@ -1084,7 +1084,7 @@ HBL高中籃球甲級聯賽，12月14號到20號在新竹縣體育館展開複�
 
 115學年度高中木棒聯賽將在明年1月2日正式開打，運動部12/28舉行開賽記者會，全國40支高中勁旅蓄勢待發。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Cohv0wvQ7gA/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FCohv0wvQ7gA%2Fhqdefault.jpg&q=75"></div>
 
 115學年度高中棒球硬式木棒組聯賽即將登場，第一階段將在高雄與屏東8座球場率先開戰，今年以《勇往直球》為年度口號，各校球員也喊出奪勝決心 。
 
@@ -1114,7 +1114,7 @@ HBL高中籃球甲級聯賽，12月14號到20號在新竹縣體育館展開複�
 
 首屆《2026語言復振影展》圓滿落幕，閉幕論壇特別邀請阿美族歌手阿洛，以及導演張吉安等跨界與談人，從不同族群與世代經驗剖析母語在日常生活中式微的原因，並分享如何透過生活中的行為，讓說母語變成自然而然的日常。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/6a2yYmir08g/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F6a2yYmir08g%2Fhqdefault.jpg&q=75"></div>
 
 客家委員會舉辦《2026語言復振影展》閉幕論壇，邀請到阿美族創作歌手阿洛‧卡力亭‧巴奇辣等各界影視及文化領域人士出席與談，現場吸引多方關心語言議題的民眾前來參與 。
 
@@ -1142,7 +1142,7 @@ HBL高中籃球甲級聯賽，12月14號到20號在新竹縣體育館展開複�
 
 隨著現代生活型態改變，泰雅族口簧琴的製作、吹奏技藝及文化意涵，面臨傳承斷層。為延續傳統文化，宜蘭縣政府推動口簧琴保存維護計畫，長期投入文化傳承的江明清，也透過部落說明會，分享口簧琴目前的保存及推廣現況，盼讓更多族人認識這項傳統技藝。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/twqBOWwqvWM/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FtwqBOWwqvWM%2Fhqdefault.jpg&q=75"></div>
 
 透過泰雅族樂器吹奏及歌詞吟唱，為活動祈福，也為口簧琴保存維護計畫部落說明會揭開序幕。無形文化資產保存者江明清，長期投入泰雅族口簧琴文化保存與傳承，希望透過推廣，讓更多人重新看見口簧琴的文化價值。
 
@@ -1168,7 +1168,7 @@ HBL高中籃球甲級聯賽，12月14號到20號在新竹縣體育館展開複�
 
 一頂頭飾不只是裝飾，更承載族群身分、階級象徵與家族記憶。屏東縣三地門鄉公所，推出三地門鄉排灣族與魯凱族頭飾特展，透過珍貴文物及傳統工藝展示，帶領民眾認識頭飾背後的文化故事。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/dd57LdKGLck/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fdd57LdKGLck%2Fhqdefault.jpg&q=75"></div>
 
 走進三地門文化館，擺滿了排灣與魯凱族各式各樣的頭飾，從材質、色彩到裝飾細節，每一頂頭飾都有不同意涵。三地門鄉公所推出「視：『飾』（識）」三地門鄉排灣族與魯凱族頭飾特展」，從觀看、工藝及文化認同三個面向，呈現排灣族與魯凱族頭飾所代表的身分、階級及生命階段，讓民眾透過一件件珍貴文物，認識傳統社會的文化規範與生活智慧。
 
@@ -1194,7 +1194,7 @@ HBL高中籃球甲級聯賽，12月14號到20號在新竹縣體育館展開複�
 
 新竹縣五峰鄉山與光系列活動12/20持續登場，現場特別把伸展臺搬到清泉吊橋上，規劃原民傳統服飾走秀，展現多元的族群文化美學。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/yk9oDFtnTaI/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fyk9oDFtnTaI%2Fhqdefault.jpg&q=75"></div>
 
 五峰鄉山與光系列活動第二天，原住民族傳統服飾走秀在清泉吊橋與五峰頭目廣場登場，在雲霧繚繞的山谷景致中，展現不同族群的服裝特色。
 
@@ -1220,7 +1220,7 @@ HBL高中籃球甲級聯賽，12月14號到20號在新竹縣體育館展開複�
 
 即將要跨年，迎接新的一年了，大家有想好要去哪裡跨年了嗎？苗栗縣泰安鄉司馬限部落青年會舉辦部落跨年活動邁入17屆，今年以「織起 t'aring Maylahuy」為主題，迎接新年，尤其明年他們多年盼望的永久屋即將落成完工，也讓今年的跨年別具意義，只是今年適逢選舉年，也讓族人在爭取經費與贊助支持上，受到影響，他們也透過設計毛巾，爭取民眾小額贊助支持，並邀請對泰雅族文化有興趣的民眾，今年跨年可以前往司馬限部落，一起迎接新年。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/w1w8C0iC0-k/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fw1w8C0iC0-k%2Fhqdefault.jpg&q=75"></div>
 
 藍金配色的運動毛巾，上面織紋印著泰雅祖靈之眼，金三角圍繞火炬，象徵族人團聚，這是司馬限部落青年會舉辦跨年活動前，推出的五百元小額贊助送毛巾活動，由部落青年自主舉辦的跨年活動已經邁入第十七屆。
 
@@ -1250,7 +1250,7 @@ HBL高中籃球甲級聯賽，12月14號到20號在新竹縣體育館展開複�
 
 迎接聖誕節與跨年假期，彰化中興莊眷村文化園區推出冬季限定活動，除了打造聖誕主題裝置，也安排人造雪體驗，吸引不少民眾前來感受節慶氣氛。活動同時結合在地青年市集及原住民族文創品牌，透過不同創作者與店家的參與，串聯地方產業，讓民眾在感受節慶氛圍之餘，也能認識原住民族文化創作。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uQiaoje6opI/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FuQiaoje6opI%2Fhqdefault.jpg&q=75"></div>
 
 現場聚集不少民眾，大家抬頭張望，等待人造雪降下的時刻。隨著雪花緩緩飄落，現場氣氛瞬間熱絡，不少人露出驚喜表情，拿起手機自拍，記錄難得的飄雪體驗。這是彰化中興莊眷村文化園區推出冬季限定活動，迎接聖誕節與跨年假期。
 
@@ -1278,7 +1278,7 @@ isuz原住民文創 Isuztanapima（田益芸）：「它有集合就是12位比�
 
 交通部12/28召開道安記者會，統計今年度1到10月整體交通死亡人數，較112年同期減少了246人，但國道死亡人數增加15人，高公局提醒防範二次事故。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Oqq25BzEVcI/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FOqq25BzEVcI%2Fhqdefault.jpg&q=75"></div>
 
 根據交通部統計，今年1到10月交通死亡人數為2,269人，相較於112年同期降低近一成，其中機車、酒駕、行人與兒少皆為下降，而兒少死亡人數減幅最高，以人口換算，整體每十萬人死亡以嘉義縣、屏東縣、臺東縣偏高，不過國道死亡人數仍然增加了15人。行人則以花蓮縣、新竹縣、宜蘭縣居前三。
 
@@ -1300,7 +1300,7 @@ isuz原住民文創 Isuztanapima（田益芸）：「它有集合就是12位比�
 
 花蓮縣長游淑貞上任後第一個上班日，12/28上午在縣府舉行新任局處主管布達典禮，公布第一波小內閣人事布局，共有7位主管就任新職。游淑貞強調，縣政推動需要專業與執行力，期盼透過老幹新枝的團隊配置，延續施政基礎，提升行政效能。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/c_KnpyGRbP4/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fc_KnpyGRbP4%2Fhqdefault.jpg&q=75"></div>
 
 花蓮縣長 游淑貞：「那今天是我們第一波的小內閣，也希望未來我們可以一起，群聚共利共好來做團結的執行，相信過去我們花蓮縣政府，在任何的一個工作上面，大家都是非常地認真，執行力也非常地強，所以也榮獲了這個五星團隊的榮耀，那淑貞也希望在這裡能夠拜託大家，我們未來攜手共進，一起共創美好。」
 

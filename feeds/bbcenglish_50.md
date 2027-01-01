@@ -6,11 +6,19 @@ Regulator Ofgem's new price cap has now taken effect, pushing up the cost of dom
 
 
 ---
-### Storm Eric brings snow and strong wind warnings for parts of UK
+### Storm Eric brings snow and ice warnings for parts of UK
 
-*2027-01-01 10:15*
+*2027-01-01 12:47*
 
-The start of 2027 has seen snowfall for some in the UK, including the west of England, the Midlands and south Wales.
+New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.
+
+
+---
+### In pictures: World rings in new year with spectacular celebrations
+
+*2027-01-01 11:47*
+
+People around the world ushered in 2027 with a riot of colour - see some of the best pictures.
 
 
 ---
@@ -35,6 +43,14 @@ President Trump says he expects Castro family "would be leaving" Cuba and "all o
 *2027-01-01 00:03*
 
 Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.
+
+
+---
+### 'A flood of emotions' - One year on from deadly Swiss ski resort fire
+
+*2027-01-01 12:16*
+
+Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations.
 
 
 ---
@@ -67,14 +83,6 @@ Another man is in hospital in a serious condition, while a woman suffered injuri
 *2027-01-01 11:19*
 
 The US star has also shared the tracklists on what will be her first studio albums since 2023.
-
-
----
-### More than 40 dead and dozens missing in Kashmir avalanche that buried village
-
-*2027-01-01 11:53*
-
-The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.
 
 
 ---
@@ -142,11 +150,19 @@ Firms must warn customers when an renewal payment is due, giving them time to de
 
 
 ---
-### Stop young people being 'left behind', archbishop to say in new year speech
+### More than 40 dead and dozens missing in Kashmir avalanche that buried village
 
-*2027-01-01 00:23*
+*2027-01-01 11:53*
 
-Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.
+The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.
+
+
+---
+### Stop young people being 'left behind', archbishop says in new year speech
+
+*2027-01-01 12:40*
+
+Archbishop of Canterbury Dame Sarah Mullally used her new year message to highlight problems facing young people, including loneliness and unemployment.
 
 
 ---
@@ -163,14 +179,6 @@ President Trump accuses Iran of "misbehaving" after Tehran said it was "locked a
 *2027-01-01 09:40*
 
 Guitarist Pete Townshend said the rock band had signed a deal to release an album in the spring.
-
-
----
-### Child killer Mary Bell has died
-
-*2026-12-31 21:54*
-
-Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.
 
 
 ---
@@ -246,19 +254,27 @@ A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome
 
 
 ---
-### The men's footballers who could be on the move in January
-
-*2026-12-31 19:07*
-
-BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.
-
-
----
 ### Cheltenham's New Year's Day meet abandoned after rain and snow
 
 *2027-01-01 11:01*
 
 Cheltenham's 46,000 sold-out meeting on New Year's Day has been abandoned because of waterlogging.
+
+
+---
+### Patterson-White can handle decider - Atkinson
+
+*2027-01-01 12:36*
+
+Liam Patterson-White can handle the prospect of making his Test debut in England’s series decider against South Africa, says Gus Atkinson.
+
+
+---
+### The men's footballers who could be on the move in January
+
+*2026-12-31 19:07*
+
+BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.
 
 
 ---
@@ -270,24 +286,8 @@ Across the Rugby World Cup's 10 tournaments, there have only been four different
 
 
 ---
-### England face Ireland, France and Italy in World Cup warm-ups
-
-*2027-01-01 10:00*
-
-England will face Ireland, France and Italy as they prepare for the 2027 Rugby World Cup in Australia.
-
-
----
 ### The surprise contenders in Europe's top leagues
 
 *2027-01-01 09:50*
 
 Lazio, Paris FC, Bayer Leverkusen and Sevilla are hunting titles or Champions League places, but some would say they are overperformers. Will they keep it going into 2027?
-
-
----
-### Sutton's predictions v singer-songwriter & Spurs fan Nippa
-
-*2026-12-31 15:32*
-
-BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.

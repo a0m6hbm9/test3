@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2027-01-01T11:53:42+00:00</updated>
+  <updated>2027-01-01T12:47:33+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -22,13 +22,23 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo</id>
-    <title>Storm Eric brings snow and strong wind warnings for parts of UK</title>
-    <updated>2027-01-01T10:15:18+00:00</updated>
-    <content type="html"><![CDATA[<p>The start of 2027 has seen snowfall for some in the UK, including the west of England, the Midlands and south Wales.
+    <title>Storm Eric brings snow and ice warnings for parts of UK</title>
+    <updated>2027-01-01T12:47:33+00:00</updated>
+    <content type="html"><![CDATA[<p>New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo"/>
-    <summary>The start of 2027 has seen snowfall for some in the UK, including the west of England, the Midlands and south Wales.</summary>
-    <published>2027-01-01T10:15:18+00:00</published>
+    <summary>New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.</summary>
+    <published>2027-01-01T12:47:33+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/crgjj845g0ewo</id>
+    <title>In pictures: World rings in new year with spectacular celebrations</title>
+    <updated>2027-01-01T11:47:07+00:00</updated>
+    <content type="html"><![CDATA[<p>People around the world ushered in 2027 with a riot of colour - see some of the best pictures.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/crgjj845g0ewo"/>
+    <summary>People around the world ushered in 2027 with a riot of colour - see some of the best pictures.</summary>
+    <published>2027-01-01T11:47:07+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo</id>
@@ -59,6 +69,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo"/>
     <summary>Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.</summary>
     <published>2027-01-01T00:03:29+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/cmlyygv2xp23o</id>
+    <title>'A flood of emotions' - One year on from deadly Swiss ski resort fire</title>
+    <updated>2027-01-01T12:16:53+00:00</updated>
+    <content type="html"><![CDATA[<p>Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/cmlyygv2xp23o"/>
+    <summary>Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations.</summary>
+    <published>2027-01-01T12:16:53+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo</id>
@@ -99,16 +119,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c86229g1n7deo"/>
     <summary>The US star has also shared the tracklists on what will be her first studio albums since 2023.</summary>
     <published>2027-01-01T11:19:42+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw0778394981o</id>
-    <title>More than 40 dead and dozens missing in Kashmir avalanche that buried village</title>
-    <updated>2027-01-01T11:53:42+00:00</updated>
-    <content type="html"><![CDATA[<p>The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw0778394981o"/>
-    <summary>The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.</summary>
-    <published>2027-01-01T11:53:42+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cxr556j571y1o</id>
@@ -191,14 +201,24 @@
     <published>2027-01-01T08:59:50+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cw0778394981o</id>
+    <title>More than 40 dead and dozens missing in Kashmir avalanche that buried village</title>
+    <updated>2027-01-01T11:53:42+00:00</updated>
+    <content type="html"><![CDATA[<p>The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cw0778394981o"/>
+    <summary>The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.</summary>
+    <published>2027-01-01T11:53:42+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo</id>
-    <title>Stop young people being 'left behind', archbishop to say in new year speech</title>
-    <updated>2027-01-01T00:23:20+00:00</updated>
-    <content type="html"><![CDATA[<p>Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.
+    <title>Stop young people being 'left behind', archbishop says in new year speech</title>
+    <updated>2027-01-01T12:40:49+00:00</updated>
+    <content type="html"><![CDATA[<p>Archbishop of Canterbury Dame Sarah Mullally used her new year message to highlight problems facing young people, including loneliness and unemployment.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo"/>
-    <summary>Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.</summary>
-    <published>2027-01-01T00:23:20+00:00</published>
+    <summary>Archbishop of Canterbury Dame Sarah Mullally used her new year message to highlight problems facing young people, including loneliness and unemployment.</summary>
+    <published>2027-01-01T12:40:49+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o</id>
@@ -219,16 +239,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cmqll2v049xvo"/>
     <summary>Guitarist Pete Townshend said the rock band had signed a deal to release an album in the spring.</summary>
     <published>2027-01-01T09:40:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo</id>
-    <title>Child killer Mary Bell has died</title>
-    <updated>2026-12-31T21:54:34+00:00</updated>
-    <content type="html"><![CDATA[<p>Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo"/>
-    <summary>Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.</summary>
-    <published>2026-12-31T21:54:34+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/c6j99epwepd4o</id>
@@ -321,16 +331,6 @@
     <published>2026-12-11T23:18:20+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cmrllk63201no</id>
-    <title>The men's footballers who could be on the move in January</title>
-    <updated>2026-12-31T19:07:30+00:00</updated>
-    <content type="html"><![CDATA[<p>BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cmrllk63201no"/>
-    <summary>BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.</summary>
-    <published>2026-12-31T19:07:30+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o</id>
     <title>Cheltenham's New Year's Day meet abandoned after rain and snow</title>
     <updated>2027-01-01T11:01:11+00:00</updated>
@@ -339,6 +339,26 @@
     <link href="https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o"/>
     <summary>Cheltenham's 46,000 sold-out meeting on New Year's Day has been abandoned because of waterlogging.</summary>
     <published>2027-01-01T11:01:11+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/cricket/articles/cqz00drllv9ro</id>
+    <title>Patterson-White can handle decider - Atkinson</title>
+    <updated>2027-01-01T12:36:19+00:00</updated>
+    <content type="html"><![CDATA[<p>Liam Patterson-White can handle the prospect of making his Test debut in England’s series decider against South Africa, says Gus Atkinson.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/cqz00drllv9ro"/>
+    <summary>Liam Patterson-White can handle the prospect of making his Test debut in England’s series decider against South Africa, says Gus Atkinson.</summary>
+    <published>2027-01-01T12:36:19+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cmrllk63201no</id>
+    <title>The men's footballers who could be on the move in January</title>
+    <updated>2026-12-31T19:07:30+00:00</updated>
+    <content type="html"><![CDATA[<p>BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cmrllk63201no"/>
+    <summary>BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.</summary>
+    <published>2026-12-31T19:07:30+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/rugby-union/articles/cmdeen25j8wno</id>
@@ -351,16 +371,6 @@
     <published>2027-01-01T08:54:41+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/rugby-union/articles/cmdxxkl1kkwlo</id>
-    <title>England face Ireland, France and Italy in World Cup warm-ups</title>
-    <updated>2027-01-01T10:00:07+00:00</updated>
-    <content type="html"><![CDATA[<p>England will face Ireland, France and Italy as they prepare for the 2027 Rugby World Cup in Australia.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/rugby-union/articles/cmdxxkl1kkwlo"/>
-    <summary>England will face Ireland, France and Italy as they prepare for the 2027 Rugby World Cup in Australia.</summary>
-    <published>2027-01-01T10:00:07+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o</id>
     <title>The surprise contenders in Europe's top leagues</title>
     <updated>2027-01-01T09:50:10+00:00</updated>
@@ -369,15 +379,5 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o"/>
     <summary>Lazio, Paris FC, Bayer Leverkusen and Sevilla are hunting titles or Champions League places, but some would say they are overperformers. Will they keep it going into 2027?</summary>
     <published>2027-01-01T09:50:10+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do</id>
-    <title><![CDATA[Sutton's predictions v singer-songwriter & Spurs fan Nippa]]></title>
-    <updated>2026-12-31T15:32:45+00:00</updated>
-    <content type="html"><![CDATA[<p>BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do"/>
-    <summary>BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.</summary>
-    <published>2026-12-31T15:32:45+00:00</published>
   </entry>
 </feed>

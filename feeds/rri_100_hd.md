@@ -4,8 +4,6 @@
 
 据布加勒斯特工商会5月30日的声明，工商会在《卡罗一世》大厅举行了中国国际进口博览会推介会。为世界上最大的多行业进口展览会的中国国际进口博览会（CIIE）将从今年11月5日到10日在上海举行。
 
-<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/eveniment-promovare-ciie-iuliu-stocklosa.jpg"></div>
-
 Serban Toader (谢芦宾) , 30.05.2023, 17:29
 
 布加勒斯特的活动是由中国国际进口博览局、中国驻罗马尼亚大使馆、上海的国家会展中心、罗马尼亚出口理事会、中国-罗马尼亚国际贸易经济促进会（AFPICE）以及布加勒斯特工商会联合举办的，并且获得了中国银行（布加勒斯特 – 中东欧分行）的支持。
@@ -37,8 +35,6 @@ Serban Toader (谢芦宾) , 30.05.2023, 17:29
 *2020-01-23 10:33｜România Internațional*
 
 罗马尼亚国际广播电台汉语编辑部驻海内外的中国朋友们：春节快乐、身体健康、万事如意！！！
-
-<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/img-6529.jpg"></div>
 
 
 ---
@@ -96,8 +92,6 @@ Su Yan (苏燕) , 20.12.2019, 13:44
 
 中国人民大学出版社代表团参加罗马尼亚参加高迪亚姆斯国际书展 为庆祝新中国成立七十周年罗 […]
 
-<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/ro-cn.jpg"></div>
-
 Su Yan (苏燕) , 28.11.2019, 10:59
 
 为庆祝新中国成立七十周年罗中建交七十周年，中国人民大学出版社11月20-25日在罗马尼亚布加勒斯特参加第26届高迪亚姆斯国际书展。
@@ -117,8 +111,6 @@ Su Yan (苏燕) , 28.11.2019, 10:59
 *2019-11-14 10:42｜Serban Toader (谢芦宾)*
 
 亲爱的听众朋友们，大家好！我是主持人谢芦宾。欢迎大家收听新的一期《友谊纽带》专题节目！
-
-<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/ro-cn.jpg"></div>
 
 Serban Toader (谢芦宾) , 14.11.2019, 12:42
 
@@ -166,8 +158,6 @@ Milescu在离开了中国以后写了3本书：《西伯利亚路线》、《国
 
 各位听众朋友，今年是罗中 两国关系上不同寻常的一年，恰逢中国国庆70周年、罗中建交70周年和建立全面友好合作伙伴关系15周年。
 
-<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/su.jpg"></div>
-
 Su Yan (苏燕) , 09.11.2019, 11:22
 
 金秋时节，为庆祝罗中建交70周年，10月19日，在布加勒斯特议会宫举行了2019“汉字之美汉字创意设计“一带一路交流展罗马尼亚站的开幕式。驻罗大使姜瑜、著名汉学家萨安娜女士，布加勒斯特大学孔子学院中外方院长李立、白罗米，北京师范大学文化创新与传播研究院院长、“汉字之美发起人于丹教授，北京师范大学、中国书法院与罗马尼亚文化界、汉语学生及媒体代表100多人出席活动。
@@ -198,8 +188,6 @@ Su Yan (苏燕) , 09.11.2019, 11:22
 
 同往年一样， 10月锡比乌举行题为《阿斯特拉》的国际纪录片电影节（ASTRA FILM FESTIVAL），今年举行了第26届，是10月14日拉开帷幕的， 20日闭幕。来自世界各地的导演跟专家参加了此次电影节。
 
-<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/zhang-yang-2019.jpg"></div>
-
 在电影节期间共有46部纪录片参加了4个竞赛项目，其中一个叫做《中东欧纪录片竞赛》。今年，来自中国的导演张杨也参加了锡比乌电影节评审团。在本届电影节举行授奖仪式后我们采访了这位来自北京的导演。下面让我们听一听访谈内容。
 
 
@@ -209,8 +197,6 @@ Su Yan (苏燕) , 09.11.2019, 11:22
 *2019-10-18 11:16｜Serban Toader (谢芦宾)*
 
 星期四是在锡比乌市举行的第26届题为《阿斯特拉》国际纪录片电影节（AFF）的第五天，该电影节于10月19日授予奖项，20日星期日闭幕。来自国内外的纪录片制片人跟专家参加本届电影节。共有数百个活动将在锡比乌古城里的9个放映厅举行。
-
-<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/confucian-dream-2.jpeg"></div>
 
 Serban Toader (谢芦宾) , 18.10.2019, 14:16
 
@@ -244,8 +230,6 @@ ASTRA电影节是1993年成立的，以民族学纪录片为主题。目前为�
 
 各位听众朋友，初秋的布加勒斯特绚丽多采，炎热已过，天高气爽，在这美好的季节，旅罗华侨华人社团9月14日在布加勒斯特少年宫联合举办了庆祝新中国成立暨中罗建交70周年的文艺晚会。中华人民共和国驻罗大使姜瑜，公使衔参赞屠江，罗营商环境、贸易和创业部、青年和体育部等政府部门领导、罗中之家等友华组织以及华侨华人、中资机构、留学生代表、新闻机构代表等800余人到场观看演出。
 
-<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/su-70.jpg"></div>
-
 Su Yan (苏燕) , 21.09.2019, 11:00
 
 姜瑜大使在致辞中以节日问候和良好祝愿向旅罗侨胞致意，感谢他们长期以来为中罗关系发展作出的积极贡献，并赞扬他们爱国爱乡的中国情怀。她指出今年是新中国成立70周年，在这期间，中国从封闭落后走向改革开放，从积贫积弱走向繁荣富强，从一穷二白、百废待兴走向各项事业不断创造伟大奇迹，实现了从站起来、富起来到强起来的历史性飞跃。中国特色社会主义进入新时代，中国正前所未有地走近世界舞台中央，中华民族伟大复兴展现光明前景。姜大使还表示，今年也是中罗建交70周年和建立全面友好合作伙伴关系15周年，这对两国关系具有承前启后的里程碑意义。回顾历史，两国深厚的传统友谊历久弥新。展望未来，两国关系的未来发展前景广阔。中罗双方将百尺竿头、更进一步，让中罗友好代代相传，中罗合作永续发展。
@@ -272,8 +256,6 @@ Su Yan (苏燕) , 21.09.2019, 11:00
 
 今年 10月份罗马尼亚与中国庆祝建交 70周年。罗马尼亚国际广播电台的汉语编辑部也庆贺成立 20周年，我们是 1999年10月1日成立的。
 
-<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/ro-cn.jpg"></div>
-
 Serban Toader (谢芦宾) , 19.09.2019, 13:19
 
 罗马尼亚华侨华人社团为庆祝新中国成立及中-罗建交70周年发表了以罗马尼亚古老建筑跟风光为主题的一套明信片，共包括10张。
@@ -289,8 +271,6 @@ Serban Toader (谢芦宾) , 19.09.2019, 13:19
 *2019-09-16 08:40｜Serban Toader (谢芦宾)*
 
 亲爱的听众朋友们，大家好！我是主持人谢芦宾。欢迎大家收听新的一期《友谊纽带》专题节目！
-
-<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/ro-cn.jpg"></div>
 
 Serban Toader (谢芦宾) , 16.09.2019, 11:40
 
@@ -326,8 +306,6 @@ Serban Toader (谢芦宾) , 16.09.2019, 11:40
 
 《欧洲时报》驻罗马尼亚办事处9月7日（周六）于罗首都布加勒斯特成立。中华人民共和国驻我国大使姜瑜女士出席了揭牌仪式活动及座谈会。
 
-<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/ro-cn.jpg"></div>
-
 参加揭牌仪式人士还包括《欧洲时报》文化媒体集团张晓贝总裁、《欧洲时报》中东欧分社王敢总经理、《欧洲时报》驻罗马尼亚办事处代表曾旭东先生以及旅罗华侨华人社团负责人、中资华企、布大孔院中方院长李立教授、罗马尼亚华文媒体等。（谢芦宾报道）
 
 
@@ -338,7 +316,7 @@ Serban Toader (谢芦宾) , 16.09.2019, 11:40
 
 XXX 值此罗马尼亚加入欧盟20周年之际，欧盟委员会主席乌尔苏拉·冯德莱恩于周三发布了一段视频致辞。她在致辞中 […]
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/Enlargement-still-on-the-agenda-photo-Graphic-Compressor-Shutterstock.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Enlargement still on the agenda (photo Graphic Compressor Shutterstock)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2FEnlargement-still-on-the-agenda-photo-Graphic-Compressor-Shutterstock.jpg&q=75"></div><p align="center"><em>Enlargement still on the agenda (photo Graphic Compressor Shutterstock)</em></p>
 
 Xuebin Burican (学斌) , 01.01.2027, 11:39
 
@@ -378,7 +356,7 @@ Xuebin Burican (学斌) , 31.12.2026, 11:42
 
 XXX 罗马尼亚国家银行董事会成员克里斯蒂安·波帕在领英上宣布，罗马尼亚的100列伊纸币在国际纸币协会举办的全 […]
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/brad-Craciun-Annie-Spratt-unsplash-com.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Foto: Annie Spratt / unsplash.com</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2Fbrad-Craciun-Annie-Spratt-unsplash-com.jpg&q=75"></div><p align="center"><em>Foto: Annie Spratt / unsplash.com</em></p>
 
 Xuebin Burican (学斌) , 30.12.2026, 16:09
 
@@ -452,7 +430,7 @@ Nora Zainea（小玉） , 27.12.2026, 12:16
 
 布加勒斯特 罗马尼亚经济有望于2027年复苏，民众生活水平或将随之改善。如果不出现新的重大冲击，例如石油价格突 […]
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/Dan-Neculaescu-CAE-dec2026-mae-ro.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Dan Neculăescu / Foto: mae.ro</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2FDan-Neculaescu-CAE-dec2026-mae-ro.jpg&q=75"></div><p align="center"><em>Dan Neculăescu / Foto: mae.ro</em></p>
 
 Nora Zainea（小玉） , 26.12.2026, 11:48
 
@@ -470,7 +448,7 @@ Nora Zainea（小玉） , 26.12.2026, 11:48
 
 罗马尼亚总理卢卡·尼库列斯库在圣诞节致辞中表示：“罗马尼亚领导层有责任重新唤起罗马尼亚人民的信心，让他们相信自己能够在祖国建设美好的未来。”
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/Luca-Niculescu-copii-PV-gov-ro.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Premierul Niculescu, alături de un un grup de copii, la Plataul Victoria / Foto: gov.ro</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2FLuca-Niculescu-copii-PV-gov-ro.jpg&q=75"></div><p align="center"><em>Premierul Niculescu, alături de un un grup de copii, la Plataul Victoria / Foto: gov.ro</em></p>
 
 Nora Zainea（小玉） , 25.12.2026, 10:14
 
@@ -488,7 +466,7 @@ Nora Zainea（小玉） , 25.12.2026, 10:14
 
 XXX 据法新社报道，圭亚那外交官凯瑟琳·波拉德已被正式任命为联合国代理秘书长，任期自1月1日至2月28日，并 […]
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/Craciun-la-Darmanesti-foto-facebook-parohia-darmanesti.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2FCraciun-la-Darmanesti-foto-facebook-parohia-darmanesti.jpg&q=75"></div>
 
 Xuebin Burican (学斌) , 24.12.2026, 12:49
 
@@ -798,7 +776,7 @@ Xuebin Burican (学斌) , 06.12.2026, 19:48
 
 布加勒斯特 据罗马尼亚国家统计局公布的数据显示，罗马尼亚零售业已连续15个月下滑。下滑始于去年8月，当时政府为 […]
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/Gaudeamus-Bucuresti-foto-gaudeamus-facebook.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2FGaudeamus-Bucuresti-foto-gaudeamus-facebook.jpg&q=75"></div>
 
 Xuebin Burican (学斌) , 05.12.2026, 14:52
 
@@ -956,7 +934,7 @@ Xuebin Burican (学斌) , 31.12.2026, 14:43
 
 罗马尼亚已制定2027年预算，相关法律由国家元首颁布并在官方公报上公布。罗马尼亚总统尼库索尔·丹颁布了2027年国家预算法，该预算法随后在官方公报上公布。此前，罗马尼亚宪法法院驳回了民粹主义政党——罗马尼亚统一联盟的申诉。罗马尼亚统一联盟质疑该预算文件的通过程序，即政府在重新统一的议会全体会议上承担责任的做法。罗马尼亚统一联盟认为，政府取消辩论和议会投票，侵犯了立法机关的权力，违反了国家权力分立原则。上周，由左翼社会民主党主导的布加勒斯特政府在议会重新召开的全体会议上，正式承担了2027年全部预算的责任，其中包括国家预算法、国家社会保险预算法和财政预算上限法。罗马尼亚总理卢卡·尼古列斯库在议会发表讲话时表示，政府之所以启动责任承担程序，是为了确保预算方案能够迅速生效，自2027年1月1日起即可生效。同时，他还指出，国家预算有三大优先事项：重振经济、保障购买力和维护经济稳定。从宏观经济角度来看，政府提出的预算数据体现了一种循序渐进的财政调整，旨在不阻碍投资，并刺激经济复苏。明年的预算是基于1.9%的稳健经济增长预期。 2027年预算赤字目标设定为GDP的5.3%，并有望在2028年降至4.4%。公共债务上限设定为GDP的63%，这一阈值受到金融市场和欧盟委员会的密切监控。超过110亿列伊（约合20亿欧元）的资金被分配给刺激国内生产、创新和创造就业。与此同时，政府并未将通过征收新税费获得的额外资金纳入预算。另一方面，以自由党和拯救罗马尼亚联盟为代表的中右翼反对派提交了多项预算修正案，特别是增加教育、卫生和国防的拨款。其中，政府采纳了总额超过6亿列伊（约合9300万欧元）的修正案。在执政之前，罗马尼亚统一联盟曾试图收集签名，发起对尼库列斯库政府的不信任动议，但最终未能成功。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/buget-2027-foto-AGERPRES-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>фото: Agerpres</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2Fbuget-2027-foto-AGERPRES-1.jpg&q=75"></div><p align="center"><em>фото: Agerpres</em></p>
 
 Xuebin Burican (学斌) , 30.12.2026, 16:10
 
@@ -994,7 +972,7 @@ Nora Zainea（小玉） , 28.12.2026, 12:24
 
 面对时间紧迫的局面，布加勒斯特政府在议会重新召开的全体会议上承担了2027年全部预算的责任。由社会民主党（左翼）主导的布加勒斯特政府在议会重新召开的全体会议上承担了2027年全部预算的责任，其中包括国家预算法、国家社会保险预算法和财政预算上限法。总理卢卡·尼库列斯库在议会发表讲话时宣布，国家预算有三大优先事项：重振经济、保障购买力和稳定。总理还谈到了重建信任。罗马尼亚总理卢卡·尼库列斯库指出：“我们希望通过这份预算重建信任。重建罗马尼亚人民对国家保障其生活水平能力的信任，重建企业家、投资者和国际伙伴的信任。”从宏观经济角度来看，政府公布的数据表明，财政调整将循序渐进，旨在不阻碍投资，并刺激经济复苏。明年的预算基于1.9%的稳健经济增长预期。2027年预算赤字目标设定为GDP的5.3%，并有望在2028年降至4.4%。公共债务上限设定为GDP的63%，这一阈值受到金融市场和欧盟委员会的密切监控。超过110亿列伊（约合20亿欧元）的资金将用于刺激国内生产、创新和创造就业机会。与此同时，政府并未将通过征收新税费获得的额外资金纳入预算。卢卡·尼库列斯库再次表示：“我们对公民和商业环境最重要的承诺之一就是不征收新税费。此外，我们将彻底取消最低营业额税和医疗领域的团结税。”另一方面，总理解释说，行政部门已启动责任承担程序，绕过议会辩论，以便预算方案能够迅速生效，甚至从2027年1月1日起即可生效。在承担责任之前，以自由党和拯救罗马尼亚联盟党为代表的中右翼反对派提交了多项预算草案修正案，特别是增加教育、卫生和国防的拨款。政府已将这些修正案纳入预算，总额超过6亿列伊（约合9300万欧元）。与此同时，民粹主义民族主义政党罗马尼亚统一联盟试图收集签名，发起对尼库列斯库政府的不信任动议，但未获成功。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/buget-2027-foto-AGERPRES-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>фото: Agerpres</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2Fbuget-2027-foto-AGERPRES-1.jpg&q=75"></div><p align="center"><em>фото: Agerpres</em></p>
 
 Xuebin Burican (学斌) , 24.12.2026, 12:51
 

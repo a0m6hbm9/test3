@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/en/</id>
   <title>RTHK English News (Hong Kong public broadcaster)</title>
-  <updated>2027-01-01T19:44:00+08:00</updated>
+  <updated>2027-01-01T20:40:00+08:00</updated>
   <author>
     <name>RTHK English News (Hong Kong public broadcaster)</name>
   </author>
@@ -11,9 +11,22 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>RTHK English News (Hong Kong public broadcaster) 自動轉載 ─ 授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/en/component/k2/1883710-20270101.htm</id>
+    <title>Evening News on TV32 - Jan 01</title>
+    <updated>2027-01-01T20:40:00+08:00</updated>
+    <content type="html"><![CDATA[
+<p>Evening News on TV32 - Jan 01
+</p>
+<p>- Hong Kong's visitor numbers hit a post-pandemic high last year, surpassing 55 million. - The SAR welcomes its first baby this year at the stroke of midnight. - Large crowds gather in Beijing for the New Year flag-raising ceremony.
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/en/component/k2/1883710-20270101.htm"/>
+    <summary><![CDATA[<font style="font-size:110%" my="my"><b>Top stories for Friday, Jan 01, 2027</b>&l...]]></summary>
+    <published>2027-01-01T20:40:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1883706-20270101.htm</id>
     <title>Chinese astronauts send New Year greetings from space</title>
-    <updated>2027-01-01T19:44:00+08:00</updated>
+    <updated>2027-01-01T11:44:00+00:00</updated>
     <author>
       <name>Azam Khan</name>
     </author>
@@ -739,19 +752,5 @@
     <link href="https://news.rthk.hk/rthk/en/component/k2/1883470-20261231.htm"/>
     <summary>Lorenzo Musetti won the Six Kings Slam exhibition tournament in Riyadh on Wednesday, beating Novak Djokovic in the final...</summary>
     <published>2026-12-31T07:34:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/en/component/k2/1883445-20261231.htm</id>
-    <title>Irish adoption rights pioneer Philomena Lee dies at 93</title>
-    <updated>2026-12-31T04:55:06.088126+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883445_1_20261231004145.jpg&q=75"/>
-</p>
-<p>Lee launched a campaign in 2014 calling for access to 60,000 adoption records held by the state, private adoption agencies and the Catholic Church. File photo: Reuters
-</p>
-<p>Irish adoption rights activist Philomena Lee has died, Ireland's deputy prime minister, Simon Harris, said on social media platform X late on Tuesday. Lee, whose decades-long search for the son she was forced to give up as an unmarried teenager in Catholic Ireland inspired the Oscar-nominated film bearing her name, died on Tuesday aged 93. "Deeply saddened to learn of the passing of Philomena Lee," Harris wrote. "Our country owes her an enormous debt of gratitude. She helped Ireland confront a very dark chapter in its history and gave voice to so many who had been silenced for far too long." Lee's son, Anthony, was taken from her when he was 3 and died before they could be reunited. Given up for adoption to an American couple, Anthony was renamed Michael Hess and went on to become a senior lawyer advising leading US Republicans, including presidents Ronald Reagan and George Bush Sr, the BBC reported. He died in 1995. In 2014, an 80-year-old Lee launched the Philomena Project, a campaign calling for access to 60,000 adoption records held by the state, private adoption agencies and the Catholic Church. British actress Judi Dench, who portrayed Lee in the 2013 movie "Philomena", paid tribute to "remarkable" Irish adoption rights campaigner. Dench, who received an Oscar nomination for the role, described Lee as a "remarkable person" and praised her "courage and determination". She told the BBC that Lee had "never given up her conviction that she would change something and things wouldn't be quite the same again". (Agencies)
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/en/component/k2/1883445-20261231.htm"/>
-    <summary>Irish adoption rights activist Philomena Lee has died, Ireland's deputy prime minister, Simon Harris, said on socia...</summary>
-    <published>2026-12-31T07:31:00+08:00</published>
   </entry>
 </feed>

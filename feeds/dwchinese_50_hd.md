@@ -4,7 +4,7 @@
 
 2027新年來到，中國國家主席習近平發表賀詞呼籲「更多台灣同胞參與到兩岸和平發展和祖國統一大業」，對台措辭相較去年轉趨柔和；台灣總統賴清德則重申兩岸互不隸屬，追求民主不應被視為挑釁，並強調台灣製造與中國製造「千萬不可混為一談」。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80329579_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為2026年12月31日，中國國家主席習近平透過電視與網路發表新年賀詞。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80329579_605.jpg&q=75"></div><p align="center"><em>圖為2026年12月31日，中國國家主席習近平透過電視與網路發表新年賀詞。</em></p>
 
 每年兩岸領導人各自的新年賀詞，字裡行間釋放的政治訊號，往往是外界觀察的兩岸關係走向重要窗口。 圖片來源： Yan Yan/Xinhua/picture alliance
 
@@ -22,7 +22,7 @@
 
 賴清德元旦在總統府發表新年談話，提及兩岸關係時則從歷史與紀念談起。他也提到2027年是中國人民解放軍建軍百年，國際社會高度關注台海及印太地區的和平穩定，不允許用武力或脅迫的方式改變現狀；今年也是香港回歸30週年，「香港的經驗告訴我們，和平不能只靠一紙協定，也不能只寄望強權的承諾」、「和平必須靠實力」。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80329534_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為2027年1月1日，台灣總統賴清德在總統府發表新年談話。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80329534_605.jpg&q=75"></div><p align="center"><em>圖為2027年1月1日，台灣總統賴清德在總統府發表新年談話。</em></p>
 
 這是賴清德擔任台灣總統以來，第三次發表新年談話，也是他首次在新年談話中使用「中華民國」字眼。 圖片來源： Wang Yu Ching/Office of the President, ROC (Taiwan)
 
@@ -64,7 +64,7 @@
 
 儘管面臨國內外政策挑戰，德國總理梅爾茨對2027年充滿信心。他在新年講話中為他的政府進行了辯護，呼籲人們保持耐心，對未來保持樂觀。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80320848_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名男子在講話</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80320848_605.jpg&q=75"></div><p align="center"><em>一名男子在講話</em></p>
 
 德國總理梅爾茨做新年致辭 圖片來源： Markus Schreiber/AP Photo/picture alliance
 
@@ -96,7 +96,7 @@
 
 即將卸任的德國總統施泰因邁爾在任內最後一次聖誕致辭中警告，仇恨和憤怒正在毒化社會氣氛。不過，他對德國民主依然充滿信心。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80287758_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>德國柏林，2026年 | 德國聯邦總統施泰因邁爾在錄製聖誕致辭後</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80287758_605.jpg&q=75"></div><p align="center"><em>德國柏林，2026年 | 德國聯邦總統施泰因邁爾在錄製聖誕致辭後</em></p>
 
 國家元首施泰因邁爾：「多樣性並非負擔，而是我們的力量。」 圖片來源： John Macdougall/AFP/dpa/picture alliance
 
@@ -120,7 +120,7 @@
 
 「真正心懷感恩的人，也會感到自己有責任做些什麼。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80287733_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>德國柏林，2026年 | 德國總統弗蘭克-瓦爾特‧施泰因邁爾在聖誕樹上點燃蠟燭</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80287733_605.jpg&q=75"></div><p align="center"><em>德國柏林，2026年 | 德國總統弗蘭克-瓦爾特‧施泰因邁爾在聖誕樹上點燃蠟燭</em></p>
 
 聯邦總統施泰因邁爾身處裝飾一新的官邸中：「難得的休憩」 圖片來源： John Macdougall/AFP/dpa/picture alliance
 
@@ -136,13 +136,165 @@
 
 
 ---
+### 網路攻擊頻發 亞洲金融業重啟人工審核
+
+*2026-12-31 11:04｜德才*
+
+面對日益嚴峻的網路安全威脅，中國及東南亞部分金融機構重新啟用人工審核、電話交易，並限制網上轉賬。專家警告，人工智慧不僅讓網路犯罪更加猖獗，也可能推高金融機構的營運成本。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F70976660_605.jpg&q=75"></div><p align="center"><em>代表人工智慧的示意圖；筆記型電腦鍵盤</em></p>
+
+當駭客憑借AI如虎添翼 金融機構就成了重災區（資料圖片） 圖片來源： Piero Nigro/aal.photo/IMAGO
+
+（德國之聲中文網）習慣了在手機上即時轉賬、買賣股票的亞洲消費者，可能不得不重新適應電話下單、人工審核甚至填寫紙質表格的交易方式。
+
+面對近期不斷升級的網路安全威脅，亞洲多家金融機構正在收緊數字金融服務，以降低資金被盜和客戶信任受損的風險。路透社12月31日發表的分析報導指出，隨著 人工智慧 讓網路攻擊變得更加複雜，金融機構正在安全與效率之間作出艱難取捨。
+
+科技研究機構Omdia首席分析師蘇廉節（Lian Jye Su）對路透社表示，亞洲金融機構面臨的網路安全形勢嚴峻，安全團隊的工作量已經達到平時的數倍。
+
+據路透社周三（12月30日）引述知情人士報導，在上周發生多家企業資金遭盜轉的事件後，中國大型銀行本周重新啟用了企業付款的人工審核程序，並加強對第三方系統的 安全審查。
+
+此前，中國財經媒體財新報導， 超過50家第三方支付機構相關的企業結算賬戶遭到駭客攻擊 ，部分企業損失數百萬元人民幣。知情人士稱，攻擊者使用了人工智慧技術，但路透社尚無法獨立證實AI在這些攻擊中所發揮的具體作用。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F64801048_605.jpg&q=75"></div><p align="center"><em>北京中國央行總部外景</em></p>
+
+中國監管機構已經要求各大銀行加強網路安全管理 圖片來源： Koki Kataoka/Yomiuri Shimbun/AP/picture alliance
+
+在馬來西亞，當局提高全國網路安全威脅警戒級別後，該國券商成功證券（Berjaya Securities）在聖誕節假期暫停了部分電子交易平台，客戶只能通過證券經紀人以電話方式下單。該公司強調，暫停服務屬於預防性措施，並非因為自身交易系統已經遭到入侵。
+
+馬來西亞國家支付網路營運商PayNet也臨時將部分電子支付服務的單筆交易上限設為1萬林吉特（約合2400美元）。柬埔寨中央銀行則自12月25日起，對部分跨行轉賬和電子支付實施為期兩周的限額措施，單筆上限為200萬瑞爾（約合500美元）。
+
+馬來亞銀行（Maybank）新加坡分行12月27日公佈，約1160名客戶受到異常賬戶活動影響，其中138名客戶的賬戶發生未經授權的轉賬，涉及金額共計22.7萬新加坡元（約合17.4萬美元）。
+
+該行在12月30日發布的最新公告中表示，已向核實遭受資金損失的客戶作出賠償，並修復了網上銀行身份驗證環節存在的安全漏洞。不過，相關網上銀行服務仍處於暫停狀態，部分營業網點已增加人手，並延長營業時間。
+
+此外，據路透社報導，印度中央銀行也要求銀行通過模擬網路攻擊，檢驗自身金融系統的防禦能力。
+
+限制網上交易雖然可以降低部分風險，但重新依賴人工服務並不意味著金融機構就能高枕無憂。
+
+馬來亞大學教授諾爾‧巴德魯爾‧安努爾（Nor Badrul Anuar Juma'at）對路透社表示，人工智慧已經讓身份冒用和盜用賬戶登錄訊息的行為變得更加迅速，攻擊規模也隨之擴大。
+
+「熟悉的聲音已不再是證明身份的依據，因為聲音可以被克隆。」他說。
+
+隨著金融機構越來越依賴共同的雲計算平台、支付網路和技術服務商，風險也可能從單家企業蔓延至整個金融系統。如果多家機構遭遇的網路安全事件源於同一個軟體漏洞或技術服務商，所造成的影響可能遠比單個事件嚴重。
+
+亞洲近年來迅速普及即時支付，對共同數字基礎設施的依賴也日益加深。受訪專家認為，這使得亞洲金融業尤其容易受到此類風險的影響。
+
+馬來西亞網路安全公司LGMS董事經理馮宗福（Fong Choong Fook）指出，恢復人工審核和電話交易需要投入更多人力，既會增加營運成本，也可能增加人為失誤的風險。
+
+交易延遲還可能降低客戶轉賬和投資的意願，進而影響金融機構的交易收入和客戶信任。
+
+馬來西亞券商TA Securities周四發布的一份研究報告指出，2027年銀行的網路安全支出可能進一步增加，抵消部分數字化和人工智慧原本帶來的效率提升。
+
+科技研究機構Omdia首席分析師蘇廉節預計，銀行今後可能繼續增加人工審核，同時投資於利用人工智慧檢測異常交易和加強身份驗證的技術。在網路安全威脅居高不下的情況下，數字支付和交易效率受到影響的局面或將持續。
+
+「網路攻擊短期內不太可能減少，金融機構需要利用AI來對抗AI。」他說。
+
+
+---
+### 中國汽車至少15年進不了美國？川普签署禁令，北京「強烈不滿」
+
+*2026-12-31 11:05｜德正*
+
+川普签署法案，禁止中國汽車進入美國市場，至少到2042年，商務部還可延長。支持者說，此舉事關國家安全和汽車業就業；批評者說，美國消費者將買不到價廉質優的電動車。中國外交部表示「強烈不滿、堅決反對」。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80123302_605.jpg&q=75"></div><p align="center"><em>2019年11月5日，在內華達州拉斯維加斯會議中心舉行的2019年SEMA改裝車展（SEMA Show）上，展出一輛由LGE-CTS Motorsports設計的2020款福特翼虎（Ford Escape）SEL AWD"Urban"特別版。</em></p>
+
+2019年11月5日，在拉斯維加斯舉行的SEMA車展（SEMA Show）上，展出一輛2020款福特翼虎（Ford Escape）SEL AWD"Urban"特別版。 圖片來源： James Atoa/UPI Photo/Newscom/picture alliance
+
+（德國之聲中文網）美國總統川普周三（12月30日）簽署法案，禁止中國汽車進入美國市場，至少到2042年。此前，美國國會議員警告說， 中國汽車會威脅國家安全和就業 。
+
+這是華盛頓幾十年來在汽車領域採取的最重大舉措之一。法案允許美國商務部無限期延長禁令，可能使中國汽車在至少一代人的時間裡無法進入美國市場，而美國是全球汽車銷售利潤最高的市場。法案也限制中國重型卡車和巴士，其中在美國生產和銷售的禁令推遲到2032年底生效。
+
+這項法案名為《2026年網聯汽車安全法案》（Connected Vehicle Security Act of 2026）， 12月16日獲參議院一致同意通過 ，次日在眾議院以405票對7票通過。除中國外，法案也適用於俄羅斯、伊朗和北韓的汽車及相關軟硬體。
+
+議員們認為，中國車企可能在美國汽車市場奪得可觀的份額，迫使工廠關閉；這些汽車還會收集美國駕駛者的數據，危及美國國家安全。
+
+法案起草人之一、共和黨參議員莫雷諾（Bernie Moreno）在川普签署後說：「為了廉價的中國商品而出賣美國工業的時代，正式結束了。」
+
+批評者說，在美國公司紛紛砍掉電動車車型之際，這項法案會把價廉質優的電動車擋在門外。
+
+法案招致中國強烈反對。中國國內經濟乏力，北京把汽車出口視為經濟增長的重要支柱。中方認為，這項措施不公平，會使美國消費者買不到高品質的汽車。
+
+中國外交部發言人毛寧周四（12月31日）表示，美方違背市場經濟規律，泛化國家安全概念，將經貿問題政治化、武器化，中方對此「強烈不滿、堅決反對」。她說，這種保護主義措施「損害美國消費者的利益，無助於美國產業發展，破壞全球產供鏈穩定」。
+
+中國商務部不久前就這項禁令約談了通用汽車等車企，提醒有關企業「不要做有損中美經貿關係穩定的事」。這些車企支持禁令。
+
+中國汽車在歐洲、墨西哥等市場的份額大幅上升，美國車企對此發出警告，並大力游說國會禁止中國汽車。
+
+汽車創新聯盟（Alliance for Automotive Innovation）代表通用、豐田、大眾、現代等主要車企。國會本月通過禁令後，該聯盟說，國會發出了一個訊息：「美國汽車市場不會成為中國稱霸全球汽車業的黃金門票。」該聯盟認為，禁令讓「美國汽車業有機會保持全球競爭力，同時保護數百萬汽車業從業者的生計」。
+
+中國是全球最大的汽車市場，也是競爭最激烈的市場，各家車企在價格和技術上競相超越對手。
+
+前總統拜登的政府2025年初出台規定，以中國車企可能把敏感的駕駛者數據傳回中國為由，實際上禁止了大多數中國車企在美國銷售或生產乘用車。中國電動車還面臨超過100%的美國關稅。
+
+法案在審議期間作了一項修改，提高了中國投資者持有少數股權觸發限制的門檻，使梅賽德斯-賓士免受可能的影響，也為法案通過掃清了障礙。
+
+川普9月曾說， 他不反對中國車企在美國建廠造車 ，儘管美國議員和車企普遍反對。
+
+
+---
+### 美空襲古巴後惹爭議：川普所稱導彈威脅未獲情報證實
+
+*2026-12-31 12:07｜德正*
+
+川普以古巴正在研發威脅美國的導彈為由，下令對古巴發動空襲。然而，據路透社援引三名知情人士的消息報導，美國情報機構的評估並不支持這一說法。專家也表示，衛星圖像中沒有發現類似導彈生產設施的地點。川普政府發動空襲的理由因此受到進一步質疑。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80309943_605.jpg&q=75"></div><p align="center"><em>圖為舉著標語的西班牙抗議民眾</em></p>
+
+西班牙馬德里的當地居民聚集在西班牙外交部外舉行抗議，聲援古巴。此前美軍對古巴首都哈瓦那的軍事設施實施了打擊 圖片來源： Juan Barbosa/REUTERS
+
+（德國之聲中文網）三名因消息敏感而要求匿名的知情人士向路透社表示，美國情報機構的評估並不支持 川普 本周的說法，即 古巴 正在研發能夠打擊美國的導彈。
+
+川普周一在 美軍凌晨空襲哈瓦那軍事設施 後向記者表示，他下令 採取軍事行動 ，是為了摧毀一個秘密武器研發項目。該項目正在製造、研發和測試威脅美國安全的「空中無人機、導彈及無人水下攻擊系統」。
+
+其他可信來源也顯示，相關指控缺乏證據。國際戰略研究所（IISS）每年發布的全球軍事力量評估報告《軍事力量對比》（The Military Balance）列出了 古巴 武器庫中的蘇制導彈，其服役時間介於20世紀50年代末至80年代中期。
+
+非營利研究機構CNA的獨立專家埃弗萊思（Decker Eveleth）研究了古巴的商業衛星圖像後表示，未發現任何類似導彈生產設施的地點。
+
+比如北韓和伊朗導彈生產基地的特徵。這類設施通常設有一種名為「澆鑄坑」的結構，用於將推進劑漿料注入導彈發動機殼體，並使其硬化。其他明顯的特徵還包括用於控制意外爆炸的防爆牆、裝配廠房以及發動機試驗台。
+
+埃弗萊思查看了古巴主要軍事炸藥和彈藥設施的衛星圖像，但沒有任何東西讓他聯想到「大型導彈」。他說：「他們或許能在國內製造各種炸藥和推進劑，用於輕武器和某些火箭。但大型澆鑄設施？我沒看到。」
+
+古巴駐聯合國大使古斯曼（Ernesto Soberon Guzman）在發給路透社的書面聲明中，強烈否認了華盛頓方面的指控：「古巴沒有獲得或研發用於攻擊美國領土的進攻性武器，未來也不會這樣做。但古巴不會放棄其主權防衛權，也不會放棄採取一切合法措施進行自衛的權利。」
+
+周三，古巴總統迪亞斯-卡內爾（Miguel Díaz-Canel）同樣 駁斥了美方指控 ，稱其「荒謬「」完全是誹謗和謊言」。
+
+白宮和美國國家情報總監辦公室均未回應路透社的置評請求，也未就埃弗萊斯的相關說法發表評論。。
+
+路透社評論缺乏情報證據支撐古巴導彈研發項目的存在，可能進一步引發外界對 川普空襲理由 的質疑。而此前川普有關古巴無人機威脅的說法就已遭到廣泛質疑。
+
+即將在明年1月掌控國會的民主黨人承諾，將審查川普政府襲擊古巴的理由。
+
+就在一年前，美國曾對委內瑞拉發動突襲行動，抓捕馬杜羅。如今美國再次對拉美鄰國採取軍事行動， 引發新的爭議 。
+
+周一，四架美國F-35戰鬥機襲擊了哈瓦那一處海軍造船廠。
+
+數小時後，川普向記者表示，若無人機和導彈被部署在「距離美國本土近在咫尺、隨時可以發動打擊」的位置，這種情況「完全無法容忍」。
+
+為支持上述指控，川普及其高級助手公佈了空中無人機和一種魚雷狀武器的照片。川普称後者是一種無人水下攻擊系統。
+
+五名獨立專家檢查這些照片後表示，圖中的無人機看起來製造工藝相當粗糙。
+
+專家對這些無人機的殺傷能力和航程提出質疑，並認為那件魚雷狀武器似乎仍處於原型階段。
+
+史丹佛大學研究學者、國防問題專家傑弗裡‧劉易斯（Jeffrey Lewis）表示，古巴現有武器庫主要由過時的蘇制反裝甲導彈和防空導彈組成，古巴「並沒有在研發能夠打擊美國的進攻性導彈」。
+
+劉易斯說：「這個問題在1962年就已經解決了。」他指的是古巴導彈危機。當時，前蘇聯承諾不在古巴部署核武器，以結束這場危機。
+
+他補充說：「他們現在擁有的所有武器，都無法打擊古巴境內或周邊以外的任何目標。」
+
+儘管目前看來證據十分有限，但一些專家提醒，仍有可能存在能夠證明古巴擁有更先進武器的機密情報或照片。路透社無法確認，美國政府是否公佈了所有其掌握的、認為能夠對美國構成威脅的武器照片。
+
+
+---
 ### 陳吉寧、王忠林等6人被罷免全國人大代表職務，陳吉寧曾被視為政治局常委人選
 
 *2026-12-31 15:18｜德正*
 
 中國全國人大常委會12月31日發布公告，宣佈前上海市委書記陳吉寧、前湖北省委書記王忠林等6人的全國人大代表資格終止。陳吉寧曾被視為有望晉升中共政治局常委的人選之一，今年11月被宣佈接受調查。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80159674_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>幾名男子端坐在會議座位上</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80159674_605.jpg&q=75"></div><p align="center"><em>幾名男子端坐在會議座位上</em></p>
 
 前上海市委書記陳吉寧（中）2026年3月在人大會議期間 圖片來源： Maxim Shemetov/REUTERS
 
@@ -174,7 +326,7 @@
 
 中國自2023年實施新版《反間諜法》，「間諜行為」的定義較2014年的舊版更為擴大；如今又推出《反間諜法實施條例》，首次包含使用AI、無人機且被視為「危害國安」的情況。人權團體擔憂，「危害國安」的範圍恐怕遭過度擴張。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80028808_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為中國國旗。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80028808_605.jpg&q=75"></div><p align="center"><em>圖為中國國旗。</em></p>
 
 中國的《反間諜法實施條例》遭質疑過度擴大「危害國安」行為。 圖片來源： Greg Baker/AFP
 
@@ -208,13 +360,45 @@ DW實際對照《反間諜法》和 《實施條例》 內容，可以發現後�
 
 
 ---
+### AI自主逃逸、操縱人類怎麼辦？中國立法草案：企業要負責
+
+*2027-01-01 12:22｜德聞*
+
+中國公佈人工智慧法草案並公開徵求意見。草案要求企業防範AI失控，包括自主逃逸和操縱人類，違者可能被罰款；極端情況下，政府可下令關閉或銷毀AI。草案同時表示支持AI創新。草案還要經過多次審議，可能修改。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79733926_605.jpg&q=75"></div><p align="center"><em>Code 資料圖片</em></p>
+
+中國周四（12月31日）公佈人工智慧法草案，向社會公開徵求意見。草案規定，違法情節特別嚴重的，主管部門可以責令「關閉或者銷毀人工智慧」。 資料圖片 圖片來源： Dado Ruvic/REUTERS
+
+（德國之聲中文網）中國周四（12月31日）公佈人工智慧法草案，向社會公開徵求意見。這部綜合性法律對人工智慧（AI）提供者規定了法律責任和罰款，要求他們 控制好自己的模型 ，同時推動 AI發展 ，並促進AI融入政府和社會。
+
+草案12月底提請全國人大常委會初次審議，此後還要經過多次審議，並可能作出修改，才能成為法律。
+
+美中兩國正在前沿AI模型的研發上激烈競爭。中國在AI領域迅速追趕，美國則力圖保持領先。與此同時，美國科技界領袖公開警告， AI可能擺脫人類控制 ，公眾要求監管AI的呼聲也越來越高。
+
+草案要求AI開發者、提供者「採取嚴格措施」防控極端風險，第一項就是「自主逃逸、操縱人類等失控風險」。境外企業向中國境內提供AI，同樣適用這部法律。企業和個人如果違反規定，可能受到包括罰款在內的處罰：情節特別嚴重的，企業最高可罰1000萬元人民幣，直接責任人員最高可罰100萬元。
+
+草案一方面規定了對濫用AI的處罰，要求「確保人工智慧始終處於人類控制之下」，另一方面也表示支持AI發展。草案第二十一條規定：「國家支持人工智慧新業態、新模式發展，提供全鏈條創新創業支持。」
+
+安全條款：「關鍵人工智慧」由中央部門監管
+
+草案有多個部分涉及安全問題，並對「關鍵人工智慧」作出特別規定。其中，通用性關鍵人工智慧是指「具有顯著基礎性，能夠執行多個行業、領域任務」的系統，由國家網信部門等監管； 行業性關鍵人工智慧由國家有關行業主管部門等監管。
+
+草案規定，違法情節特別嚴重的，主管部門可以責令「關閉或者銷毀人工智慧」。
+
+草案第七十一條還規定，任何國家、地區或國際組織如果違反國際法和國際關係基本準則，在人工智慧領域對中國「採取歧視性禁止、限制或者其他類似措施」，危害中國的主權、安全和發展利益，或者損害中國公民和組織的合法權益，中國有關部門可以依法「採取阻斷、反制、限制等措施」。
+
+草案目前處於公開徵求意見階段，專家可以提交修改意見，截止日期為1月29日。在正式通過之前，草案可能還要再修改幾輪。
+
+
+---
 ### 烏魯木齊MERS患者家屬抗體呈陽性，是否人傳人？世衛：仍在調查
 
 *2027-01-01 10:44｜德聞*
 
 世界衞生組織說，新疆烏魯木齊一名中東呼吸綜合征（MERS）確診患者的家屬，抗體檢測呈陽性。這名家屬沒有症狀，也沒有動物接觸史。是否屬於新增感染、是否存在人傳人，仍待調查。中國12月確認三例病例，其中一人死亡。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/77919585_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（示意圖）一名女科學家手持培養皿的特寫。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F77919585_605.jpg&q=75"></div><p align="center"><em>（示意圖）一名女科學家手持培養皿的特寫。</em></p>
 
 中國12月確認烏魯木齊出現三例MERS病例，其中一名老年女性死亡。 資料圖片 圖片來源： YAY Images/IMAGO
 
@@ -226,7 +410,7 @@ DW實際對照《反間諜法》和 《實施條例》 內容，可以發現後�
 
 世衛組織指出，需要進一步開展流行病學和實驗室調查，才能確定這是否屬於新增感染，並評估是否可能存在人傳人。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80095598_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年8月20日，澳洲伊普斯威奇（Ipswich）Summer Land Camels農場的牧場上站著一群駱駝。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80095598_605.jpg&q=75"></div><p align="center"><em>2026年8月20日，澳洲伊普斯威奇（Ipswich）Summer Land Camels農場的牧場上站著一群駱駝。</em></p>
 
 MERS是由一種冠狀病毒引起的呼吸道疾病，雖然罕見，但很危險。病毒主要由受感染的單峰駱駝傳給人，也可以在人與人之間傳播。 資料圖片 圖片來源： Carola Frentzen/dpa/picture alliance
 
@@ -244,7 +428,7 @@ MERS是由一種冠狀病毒引起的呼吸道疾病 ，雖然罕見，但很危
 
 中國的普通家庭會將很大一部分資產用於購房，因此房地產危機嚴重影響他們的生活，消費疲軟是後果之一。2026年的最後一天，中國房地產領域又傳出壞消息。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/68090614_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>恆大高樓</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F68090614_605.jpg&q=75"></div><p align="center"><em>恆大高樓</em></p>
 
 恆大地產破產了 圖片來源： picture alliance / CFOTO
 
@@ -272,7 +456,7 @@ MERS是由一種冠狀病毒引起的呼吸道疾病 ，雖然罕見，但很危
 
 從中東戰火、俄烏衝突，到極端天氣和人工智慧帶來的安全隱憂，2026年在人們的諸多不安中落下帷幕。迎接2027年之際，世界各地的人們期待和平，也希望新的一年能讓生活重歸平靜。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80183765_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>積木搭成2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80183765_605.jpg&q=75"></div><p align="center"><em>積木搭成2026</em></p>
 
 別了，2026！ 圖片來源： Colourbox
 
@@ -322,7 +506,7 @@ MERS是由一種冠狀病毒引起的呼吸道疾病 ，雖然罕見，但很危
 
 美國司法部正在調查一名曾供職於美國頂級律所的中國籍女律師。她被指受中國情報機構指使，與美國駐北京外交官發展關係。她發文否認，說自己從未試圖通過私人關係獲取敏感訊息。目前沒有公開的刑事指控，中國外交部說「不瞭解有關情況」。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/68863812_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>間諜案資料圖片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F68863812_605.jpg&q=75"></div><p align="center"><em>間諜案資料圖片</em></p>
 
 「美人計」如今依然被視為獲取情報的重要手段？資料圖片 圖片來源： Burkhard Schubert/Geisler-Fotopress/picture alliance
 
@@ -340,7 +524,7 @@ MERS是由一種冠狀病毒引起的呼吸道疾病 ，雖然罕見，但很危
 
 知情人士對《紐約時報》說，劉姓律師曾受邀出席美國大使館的活動，受邀的還有其他為美國企業和律所工作的人；她也在使館外與美國官員會面，並至少與一名美國外交官發展了戀愛關係。她是否還接近過其他人、背後是哪個中國機構，目前都不清楚。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79933740_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年5月22日，黃樂（Alice Huang）出席由英偉達（Nvidia）首席執行官黃仁勳（Jensen Huang）舉辦的晚宴</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79933740_605.jpg&q=75"></div><p align="center"><em>2025年5月22日，黃樂（Alice Huang）出席由英偉達（Nvidia）首席執行官黃仁勳（Jensen Huang）舉辦的晚宴</em></p>
 
 美國媒體報導，英偉達首席執行官黃仁勳與新加坡公司Megaspeed中國籍女高管黃樂（Alice Huang）有婚外情，而美國情報官員認為，這名高管與中國國家安全部有聯繫。2025年5月22日，黃樂出席由英偉達（Nvidia）首席執行官黃仁勳（Jensen Huang）舉辦的晚宴 圖片來源： TVBS/dpa/picture alliance
 
@@ -368,7 +552,7 @@ MERS是由一種冠狀病毒引起的呼吸道疾病 ，雖然罕見，但很危
 
 美國總統川普签署「豪豬法案」，簡化對台軍售程序，使台灣在部分軍售審批中享有與北約成員國同等的待遇。不過，這並不意味著川普已經批准擱置數月、價值約140億美元的新一批對台軍售。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/63123314_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台灣的國軍</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F63123314_605.jpg&q=75"></div><p align="center"><em>台灣的國軍</em></p>
 
 美國向台灣提供軍事支援非常重要 圖片來源： Ann Wang/REUTERS
 
@@ -416,67 +600,13 @@ MERS是由一種冠狀病毒引起的呼吸道疾病 ，雖然罕見，但很危
 
 
 ---
-### 美空襲古巴後惹爭議：川普所稱導彈威脅未獲情報證實
-
-*2026-12-31 12:07｜德正*
-
-川普以古巴正在研發威脅美國的導彈為由，下令對古巴發動空襲。然而，據路透社援引三名知情人士的消息報導，美國情報機構的評估並不支持這一說法。專家也表示，衛星圖像中沒有發現類似導彈生產設施的地點。川普政府發動空襲的理由因此受到進一步質疑。
-
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80309943_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為舉著標語的西班牙抗議民眾</em></p>
-
-西班牙馬德里的當地居民聚集在西班牙外交部外舉行抗議，聲援古巴。此前美軍對古巴首都哈瓦那的軍事設施實施了打擊 圖片來源： Juan Barbosa/REUTERS
-
-（德國之聲中文網）三名因消息敏感而要求匿名的知情人士向路透社表示，美國情報機構的評估並不支持 川普 本周的說法，即 古巴 正在研發能夠打擊美國的導彈。
-
-川普周一在 美軍凌晨空襲哈瓦那軍事設施 後向記者表示，他下令 採取軍事行動 ，是為了摧毀一個秘密武器研發項目。該項目正在製造、研發和測試威脅美國安全的「空中無人機、導彈及無人水下攻擊系統」。
-
-其他可信來源也顯示，相關指控缺乏證據。國際戰略研究所（IISS）每年發布的全球軍事力量評估報告《軍事力量對比》（The Military Balance）列出了 古巴 武器庫中的蘇制導彈，其服役時間介於20世紀50年代末至80年代中期。
-
-非營利研究機構CNA的獨立專家埃弗萊思（Decker Eveleth）研究了古巴的商業衛星圖像後表示，未發現任何類似導彈生產設施的地點。
-
-比如北韓和伊朗導彈生產基地的特徵。這類設施通常設有一種名為「澆鑄坑」的結構，用於將推進劑漿料注入導彈發動機殼體，並使其硬化。其他明顯的特徵還包括用於控制意外爆炸的防爆牆、裝配廠房以及發動機試驗台。
-
-埃弗萊思查看了古巴主要軍事炸藥和彈藥設施的衛星圖像，但沒有任何東西讓他聯想到「大型導彈」。他說：「他們或許能在國內製造各種炸藥和推進劑，用於輕武器和某些火箭。但大型澆鑄設施？我沒看到。」
-
-古巴駐聯合國大使古斯曼（Ernesto Soberon Guzman）在發給路透社的書面聲明中，強烈否認了華盛頓方面的指控：「古巴沒有獲得或研發用於攻擊美國領土的進攻性武器，未來也不會這樣做。但古巴不會放棄其主權防衛權，也不會放棄採取一切合法措施進行自衛的權利。」
-
-周三，古巴總統迪亞斯-卡內爾（Miguel Díaz-Canel）同樣 駁斥了美方指控 ，稱其「荒謬「」完全是誹謗和謊言」。
-
-白宮和美國國家情報總監辦公室均未回應路透社的置評請求，也未就埃弗萊斯的相關說法發表評論。。
-
-路透社評論缺乏情報證據支撐古巴導彈研發項目的存在，可能進一步引發外界對 川普空襲理由 的質疑。而此前川普有關古巴無人機威脅的說法就已遭到廣泛質疑。
-
-即將在明年1月掌控國會的民主黨人承諾，將審查川普政府襲擊古巴的理由。
-
-就在一年前，美國曾對委內瑞拉發動突襲行動，抓捕馬杜羅。如今美國再次對拉美鄰國採取軍事行動， 引發新的爭議 。
-
-周一，四架美國F-35戰鬥機襲擊了哈瓦那一處海軍造船廠。
-
-數小時後，川普向記者表示，若無人機和導彈被部署在「距離美國本土近在咫尺、隨時可以發動打擊」的位置，這種情況「完全無法容忍」。
-
-為支持上述指控，川普及其高級助手公佈了空中無人機和一種魚雷狀武器的照片。川普称後者是一種無人水下攻擊系統。
-
-五名獨立專家檢查這些照片後表示，圖中的無人機看起來製造工藝相當粗糙。
-
-專家對這些無人機的殺傷能力和航程提出質疑，並認為那件魚雷狀武器似乎仍處於原型階段。
-
-史丹佛大學研究學者、國防問題專家傑弗裡‧劉易斯（Jeffrey Lewis）表示，古巴現有武器庫主要由過時的蘇制反裝甲導彈和防空導彈組成，古巴「並沒有在研發能夠打擊美國的進攻性導彈」。
-
-劉易斯說：「這個問題在1962年就已經解決了。」他指的是古巴導彈危機。當時，前蘇聯承諾不在古巴部署核武器，以結束這場危機。
-
-他補充說：「他們現在擁有的所有武器，都無法打擊古巴境內或周邊以外的任何目標。」
-
-儘管目前看來證據十分有限，但一些專家提醒，仍有可能存在能夠證明古巴擁有更先進武器的機密情報或照片。路透社無法確認，美國政府是否公佈了所有其掌握的、認為能夠對美國構成威脅的武器照片。
-
-
----
 ### 中國老年人口已佔23% 但養老院床位數卻連年減少
 
 *2026-12-30 14:57｜德聞*
 
 據中國研究者測算，2026年上半年，平均每天就有五家養老院關門。其中一個不可忽視的原因是，許多老年人無法支付養老院的價格。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78383298_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為2024年拍攝於安徽阜陽的一個公園，許多老年人正坐著休息</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78383298_605.jpg&q=75"></div><p align="center"><em>圖為2024年拍攝於安徽阜陽的一個公園，許多老年人正坐著休息</em></p>
 
 近九成中國老年人希望居家養老，而即便有意願入住養老院的老年人中，僅不到16%能承受每月3000元及以上的入住費用 圖片來源： CFOTO/picture alliance
 
@@ -502,7 +632,7 @@ MERS是由一種冠狀病毒引起的呼吸道疾病 ，雖然罕見，但很危
 
 美軍空襲哈瓦那，讓深陷數十年來最嚴重危機的古巴經濟雪上加霜。古巴政府預計，今年經濟將萎縮12%，近四分之三的飯店已經關閉。美國的燃料封鎖加劇了長期積弊，停電、缺藥和物價飛漲成為日常。經濟學家警告，沒有立竿見影的解決辦法。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/77214773_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年5月18日，哈瓦那街頭，一名身穿美國國旗圖案T恤的小販在等候顧客。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F77214773_605.jpg&q=75"></div><p align="center"><em>2026年5月18日，哈瓦那街頭，一名身穿美國國旗圖案T恤的小販在等候顧客。</em></p>
 
 2026年5月18日，哈瓦那街頭，一名身穿美國國旗圖案T恤的小販在等候顧客。美國的燃料封鎖加劇了古巴的長期積弊，停電、缺藥和物價飛漲成為日常。 圖片來源： Yamil Lage/AFP
 
@@ -544,7 +674,7 @@ MERS是由一種冠狀病毒引起的呼吸道疾病 ，雖然罕見，但很危
 
 此外，數以千計的醫生和護士移居國外，導致醫院人手不足。整個經濟的情況也類似，自2021年以來，已有100多萬古巴人移居海外。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80311092_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月28日，古巴國家主席迪亞斯-卡內爾（Miguel Diaz-Canel）在哈瓦那帶領民眾遊行前往美國大使館，抗議美國的軍事打擊。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80311092_605.jpg&q=75"></div><p align="center"><em>2026年12月28日，古巴國家主席迪亞斯-卡內爾（Miguel Diaz-Canel）在哈瓦那帶領民眾遊行前往美國大使館，抗議美國的軍事打擊。</em></p>
 
 古巴國家主席迪亞斯-卡內爾（Miguel Diaz-Canel）表示，古巴不會放棄自我防衛的主權權利，將採取一切合法措施。他說，古巴軍隊「已完全做好作戰準備，防禦任何侵略行為」。圖為2026年12月28日，迪亞斯-卡內爾在哈瓦那帶領民眾遊行前往美國大使館，抗議美國的軍事打擊。 圖片來源： Yamil Lage/AFP/AP Photo/picture alliance
 
@@ -570,7 +700,7 @@ MERS是由一種冠狀病毒引起的呼吸道疾病 ，雖然罕見，但很危
 
 在1871年德國統一、德意志帝國誕生之前，這片土地上有著幾百個說德語的小國。直到今天，實施聯邦制的德國還能看到昔日的影子。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80190085_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名男子揮起斧頭砍向邊界的路障</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80190085_605.jpg&q=75"></div><p align="center"><em>一名男子揮起斧頭砍向邊界的路障</em></p>
 
 1834年的一幅漫畫：沖破小國間的邊界 圖片來源： akg-images/picture alliance
 
@@ -580,7 +710,7 @@ MERS是由一種冠狀病毒引起的呼吸道疾病 ，雖然罕見，但很危
 
 歌德所言實際上還不是今天意義上的「出國旅行」，但各種障礙在家門口就開始了，現代意義上的德國，在當時還不存在。在「德國」的版圖上，那時還都是一些王國、公國、侯國和自由城市。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80190068_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>十九世紀中期的一幅畫：貴族乘坐馬車抵達目的地</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80190068_605.jpg&q=75"></div><p align="center"><em>十九世紀中期的一幅畫：貴族乘坐馬車抵達目的地</em></p>
 
 十九世紀出行很艱辛，絕非浪漫 圖片來源： Scherl/SZ Photo/picture alliance
 
@@ -590,7 +720,7 @@ MERS是由一種冠狀病毒引起的呼吸道疾病 ，雖然罕見，但很危
 
 在三十年戰爭（1618-1648）中， 天主教 徒和新教徒兵戎相見，屠城、廝殺了三十年，德意志地區的人口減少了三成以上，而這場曠日持久的衝突絕不僅僅是宗教之爭。從18世紀開始，普魯士崛起，這個新興的軍事強國開始與奧地利爭奪帝國的霸權。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80181878_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名男子半身像</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80181878_605.jpg&q=75"></div><p align="center"><em>一名男子半身像</em></p>
 
 美因茨大學的歷史學家施內特格爾（Matthias Schnettger） 圖片來源： L.L. Schott-Storch de Gracia
 
@@ -598,7 +728,7 @@ MERS是由一種冠狀病毒引起的呼吸道疾病 ，雖然罕見，但很危
 
 那時，許多小邦被並入更大的國家而從地圖上消失。「那些在1806年成立的主權國家，非常重視保住自己的統治地位，」施內特格爾說道。儘管他們在1815年聯合組成了 德意志邦聯 （der Deutsche Bund），但沒有一位諸侯君主願意為建立統一的民族國家而放棄自己的邦權，「對他們來說，自身的利益比帝國的統一更為重要。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/75803749_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>拿破侖騎馬翻越阿爾卑斯山的著名油畫</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F75803749_605.jpg&q=75"></div><p align="center"><em>拿破侖騎馬翻越阿爾卑斯山的著名油畫</em></p>
 
 拿破侖橫掃歐洲的封建秩序，許多小國並入大國 圖片來源： Granger Historical Picture Archive/IMAGO
 
@@ -606,7 +736,7 @@ MERS是由一種冠狀病毒引起的呼吸道疾病 ，雖然罕見，但很危
 
 歌德還負責徵收關稅。「當時的稅負比現在低得多，」施內特格爾解釋說，「關稅雖是重要的收入來源，但它們也是經濟發展的一大障礙。僅萊茵河沿岸就有幾十個海關站，因為每個沿岸國家都想分一杯羹。」據估計，1790年前後，德意志境內約有1800個海關邊境，這對任何商人來說都是一場噩夢。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80190146_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>油畫：旅遊者在邊境處</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80190146_605.jpg&q=75"></div><p align="center"><em>油畫：旅遊者在邊境處</em></p>
 
 在小國邊境，貨幣和計量單位不同帶來很大的麻煩 圖片來源： akg-images/picture alliance
 
@@ -616,7 +746,7 @@ MERS是由一種冠狀病毒引起的呼吸道疾病 ，雖然罕見，但很危
 
 雇傭士兵的生意也是非常有利可圖。黑森-卡塞爾的諸侯是這方面的行家：他們以高價向外國提供軍隊，成千上萬的黑森士兵參加了美國獨立戰爭，為英國賣命。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/70059069_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>歌德頭像</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F70059069_605.jpg&q=75"></div><p align="center"><em>歌德頭像</em></p>
 
 歌德 圖片來源： H.-D. Falkenstein/imageBROKER/picture alliance
 
@@ -626,7 +756,7 @@ MERS是由一種冠狀病毒引起的呼吸道疾病 ，雖然罕見，但很危
 
 「當時，德意志帝國的愛國主義是有的，人們將法國人、義大利人或英國人的文化特徵分的很清楚，」施內特格爾補充道，「但對許多人來說，他們的民族歸屬並不很重要，遠不如他們所屬的邦國或宗教信仰。」不過，精英階層另當別論，他們會效力不同的統治者，這也往往改變他們的地域歸屬。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/73014054_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>德國德勒斯登的Zwinger</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73014054_605.jpg&q=75"></div><p align="center"><em>德國德勒斯登的Zwinger</em></p>
 
 薩克森宣帝侯奧古斯特大帝下令修建這座華美建築 圖片來源： Bildagentur-online/Exss/picture alliance
 
@@ -634,7 +764,7 @@ MERS是由一種冠狀病毒引起的呼吸道疾病 ，雖然罕見，但很危
 
 施內特格爾認為，小國當然也有優勢，不必由遙遠的中央政府決定一切，「我們歐洲人不是有時也會抱怨歐盟事無巨細地干預一切嗎。」此外，統治者與被統治者之間的地理距離因為小，便於因地制宜地解決當地問題，「這使得找到合適的解決方案成為可能。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80183333_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>德意志帝國在凡爾賽宮宣告成立</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80183333_605.jpg&q=75"></div><p align="center"><em>德意志帝國在凡爾賽宮宣告成立</em></p>
 
 1871年1月18日，法國凡爾賽宮鏡廳：德意志帝國宣告成立。畫中穿白衣者是俾斯麥 圖片來源： akg-images/picture alliance
 
@@ -654,7 +784,7 @@ MERS是由一種冠狀病毒引起的呼吸道疾病 ，雖然罕見，但很危
 
 二戰結束以來，德國首次出現由極右翼政黨執掌聯邦州政府的局面。在薩克森-安哈爾特州，選擇黨政府凍結對多個民間組織的資助，面對政治環境的變化，獨立媒體、教會和地方民間組織如何抵抗威權化傾向，守住民主空間？
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80164706_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為薩克森-安哈爾特州州長選舉期間的抗議活動</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80164706_605.jpg&q=75"></div><p align="center"><em>圖為薩克森-安哈爾特州州長選舉期間的抗議活動</em></p>
 
 西格蒙德所屬的「德國選擇黨」（AfD）在9月的州選舉中取得了歷史性勝利，西格蒙德於12月8日當選州長，這是二戰結束以來，德國首次由極右翼政黨人士出任州長。 圖片來源： Christian Mang/REUTERS
 
@@ -730,7 +860,7 @@ Radio Corax還與匈牙利獨立廣播電台交流，瞭解它們在歐爾班擔
 
 台灣近日有網紅前往中國旅遊、穿藏服擺拍，引發「文化挪用」等爭議。DW 採訪多名海外藏人以及台灣學者，試圖理解怎樣才算「文化挪用」？藏人怎麼看待自己的文化困境？
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/72113583_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為遊客參加中國官方組織的旅行團走訪西藏自治區，攝於2025年。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F72113583_605.jpg&q=75"></div><p align="center"><em>圖為遊客參加中國官方組織的旅行團走訪西藏自治區，攝於2025年。</em></p>
 
 中國西藏自治區及周邊「藏區」興起「藏服旅拍」行程，數小時包辦服裝、道具、妝髮，卻引發「文化挪用」爭議。圖為遊客參加中國官方組織的旅行團走訪西藏自治區，攝於2025年。 圖片來源： Go Nakamura/REUTERS
 
@@ -748,7 +878,7 @@ Radio Corax還與匈牙利獨立廣播電台交流，瞭解它們在歐爾班擔
 
 然而輿論仍在激辯，文化挪用該如何定義？又從哪裡劃下界線？
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/56082508_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為西藏自治區阿裡地區普蘭縣，一群女子身當地傳統服飾。攝於2020年。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F56082508_605.jpg&q=75"></div><p align="center"><em>圖為西藏自治區阿裡地區普蘭縣，一群女子身當地傳統服飾。攝於2020年。</em></p>
 
 台灣網紅12月發佈藏服體驗照，卻被質疑將藏族傳統文化元素當成擺拍打卡素材，涉及「文化挪用」（cultural appropriation）。然而輿論仍在激辯，文化挪用該如何定義？又從哪裡劃下界線？ 圖為西藏自治區阿裡地區普蘭縣，一群女子身當地傳統服飾。攝於2020年。 圖片來源： Zhan Yan/Xinhua News Agency/picture alliance
 
@@ -766,7 +896,7 @@ Radio Corax還與匈牙利獨立廣播電台交流，瞭解它們在歐爾班擔
 
 台灣國立陽明交通大學人文社會學系教授潘美玲則向DW表示，核心爭議在於前往西藏旅遊、穿著藏服的遊客，是否意識到藏人在中國所處的不對等權力關係。「如果我們沒有意識，很可能就會做出被視為文化挪用的行為。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/72113736_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為坐在拉薩一間寺廟周邊的藏人，攝於2025年。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F72113736_605.jpg&q=75"></div><p align="center"><em>圖為坐在拉薩一間寺廟周邊的藏人，攝於2025年。</em></p>
 
 學者認為，藏服體驗是否涉及文化挪用，需檢視產業是否存在剝削情況，爭議也關乎遊客是否意識到藏人在中國所處的不對等權力關係。圖為坐在拉薩一間寺廟周邊的藏人，攝於2025年。 圖片來源： Go Nakamura/REUTERS
 
@@ -816,7 +946,7 @@ Radio Corax還與匈牙利獨立廣播電台交流，瞭解它們在歐爾班擔
 
 2026年行將落幕，台海安全卻再添變數。德國《焦點》周刊認為，川普为了美國自身利益而犧牲台灣，卻又不希望台海爆發戰爭。瑞士媒體則指出，美國對古巴動武可能削弱華盛頓在台灣問題上的可信度，加劇台海局勢的不確定性。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80147696_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國總統川普在在亞利桑那州鳳凰城出席台積電（TSMC）晶片工廠奠基儀式上揮鍬鏟土</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80147696_605.jpg&q=75"></div><p align="center"><em>美國總統川普在在亞利桑那州鳳凰城出席台積電（TSMC）晶片工廠奠基儀式上揮鍬鏟土</em></p>
 
 2026年12月4日，川普出席台積電鳳凰城園區擴廠動土儀式。 圖片來源： Julia Demaree Nikhinson/AP Photo/dpa/picture alliance
 
@@ -864,7 +994,7 @@ Radio Corax還與匈牙利獨立廣播電台交流，瞭解它們在歐爾班擔
 
 川普政府周一對古巴首都哈瓦那扔下32顆炸彈後，德語媒體從各個角度關注了這個事件。人們擔心古巴政治真空帶來混亂，批評美國毫不掩飾帝國外交，以及揭示中國在華盛頓的後花園進行地緣政治投資。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80311653_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>古巴國旗</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80311653_605.jpg&q=75"></div><p align="center"><em>古巴國旗</em></p>
 
 古巴尚缺乏強大的反對派以及公民社會 圖片來源： John Macdougall/AFP
 
@@ -878,7 +1008,7 @@ Radio Corax還與匈牙利獨立廣播電台交流，瞭解它們在歐爾班擔
 
 這回，一切只關乎強權和霸道。本屆美國政府的官方文件和各類講話中，充斥著新帝國主義世界觀，且毫無顧忌。幾周前，國務卿盧比奧在與保守派法學學者的對話中，宣稱他相信「帝國的命運」。在他看來，國際法和海牙國際刑事法院等機構是對美國主權的 不可接受的限制 。按照盧比奧的邏輯，法律不應約束美國擴張權力的野心，而應服從於這種野心。他甚至借用羅馬帝國的將軍龐培（Pompeius）的話，後者曾對拒絕向他臣服的城市公民說：「不要對拿著利劍的人講法律「。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80186059_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名男子在演講</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80186059_605.jpg&q=75"></div><p align="center"><em>一名男子在演講</em></p>
 
 古巴裔的美國國務卿盧比奧相信「帝國的命運」 圖片來源： Andrew Harnik/Getty Images/AFP
 
@@ -898,7 +1028,7 @@ Radio Corax還與匈牙利獨立廣播電台交流，瞭解它們在歐爾班擔
 
 德國工業聯合會駐華代表在《商報》撰文指出，歐洲不能僅靠貿易保護應對中國的競爭。《焦點》雜誌分析稱，中國車企利潤大幅下滑，反而可能加劇德國車企面臨的競爭壓力。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/72656408_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為停在中轉站內的貨櫃</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F72656408_605.jpg&q=75"></div><p align="center"><em>圖為停在中轉站內的貨櫃</em></p>
 
 在德國工業聯合會（BDI）駐北京首席代表霍爾哈格（Elisa Hörhager）指出：中國工業產能長期超出本國市場的需求，僅靠關稅和進口限制，歐洲無法消除這種結構性失衡 圖片來源： Wolfilser/IMAGO
 
@@ -930,7 +1060,7 @@ Radio Corax還與匈牙利獨立廣播電台交流，瞭解它們在歐爾班擔
 
 1128選舉之後，國民黨內圍繞2028年組隊權的衝突已表面化。有評論指出，鄭麗文能給北京鮮明的統一敘事，藍白合則能把反民進黨情緒變成選票。北京兩者兼得固然理想，但取捨的窗口只在2027年第一季。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/76587607_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>國民黨主席鄭麗文</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F76587607_605.jpg&q=75"></div><p align="center"><em>國民黨主席鄭麗文</em></p>
 
 1128地方選舉之後，國民黨內圍繞2028年組隊權的衝突已經表面化。 圖片來源： Ann Wang/REUTERS
 
@@ -960,7 +1090,7 @@ Radio Corax還與匈牙利獨立廣播電台交流，瞭解它們在歐爾班擔
 
 中國「漢語盤點」選出「智」與「人」，《人民日報》宣告中國「自信站在世界舞台中央」。時事評論作家長平指出，舞台背後的中國，是網民寫一句「習慣了」就被封號的國家。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79991902_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年11月19日，美國總統川普、中國國家主席習近平和俄羅斯總統普丁在深圳麒麟別墅舉行三方會談</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79991902_605.jpg&q=75"></div><p align="center"><em>2026年11月19日，美國總統川普、中國國家主席習近平和俄羅斯總統普丁在深圳麒麟別墅舉行三方會談</em></p>
 
 一名網友在微博寫下「習慣了近來平平淡淡的日子」，帳號被永久封禁。圖為2026年11月19日，美國總統川普、中國國家主席習近平和俄羅斯總統普丁在深圳麒麟別墅舉行三方會談 圖片來源： Doug Mills/The New York Times/AP Photo/dpa/picture alliance
 
@@ -1010,7 +1140,7 @@ Radio Corax還與匈牙利獨立廣播電台交流，瞭解它們在歐爾班擔
 
 《新蘇黎世報》評論指出，技術官僚曾是中國經濟快速發展的重要推手，但習近平曠日持久的政治清洗運動，卻令黨政官員膽戰心驚，已大都不敢作為。這對疲軟的國民經濟來說，無疑是一針毒劑。《商報》評論稱，一些西方企業高管對中國經濟模式贊不絕口之際，中國企業家們卻怨聲載道。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80034136_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>前中共上海市委書記陳吉寧</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80034136_605.jpg&q=75"></div><p align="center"><em>前中共上海市委書記陳吉寧</em></p>
 
 德語媒體：政治清洗癱瘓了中國經濟 圖片來源： Ng Han Guan/AP Photo/picture alliance
 
@@ -1024,7 +1154,7 @@ Radio Corax還與匈牙利獨立廣播電台交流，瞭解它們在歐爾班擔
 
 馬興瑞和陳吉寧都是由24人組成的中共中央政治局的成員。去年一月和十月， 習近平 就已經罷免了另外兩名政治局委員。政治局出現四個空缺的情形，此前只有在1976年文革末期的動蕩時期出現過。這也說明了當前政治氣氛的緊張程度。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/70905002_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2023年3月，新一屆中央軍委宣誓就職。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F70905002_605.jpg&q=75"></div><p align="center"><em>2023年3月，新一屆中央軍委宣誓就職。</em></p>
 
 新蘇黎世報：政治局中出現四個空缺的情況文革後從未有過。 圖片來源： Yue YueweiXinhua//picture alliance
 
@@ -1046,7 +1176,7 @@ Radio Corax還與匈牙利獨立廣播電台交流，瞭解它們在歐爾班擔
 
 這種說法本身並沒有錯， 中國 按照計畫打造關鍵產業的能力確實令人贊嘆。然而，這一模式也暴露出了其嚴重的弊端。僅汽車行業，目前就有上百家企業在相互競爭。殘酷無情的價格戰不僅吞噬了利潤，也將嚴重的過剩產能推向了世界市場。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80236377_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>等待裝船出口的中國商品。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80236377_605.jpg&q=75"></div><p align="center"><em>等待裝船出口的中國商品。</em></p>
 
 商報：中國企業家只能想方設法進入利潤更多的市場 圖片來源： DW
 
@@ -1062,7 +1192,7 @@ Radio Corax還與匈牙利獨立廣播電台交流，瞭解它們在歐爾班擔
 
 中國選手陳霖在深圳100跑山賽百公里組第一個沖過女子組終點，卻因充電寶沒有配充電線被取消成績。她認為中文規則沒有提到充電線，已提出申訴。組委會堅持判罰有據，但事後被發現在中文裝備清單中補上了充電線。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/50988935_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2019年10月23日，第七屆世界軍人運動會定向越野女子接力決賽在湖北省會武漢舉行</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F50988935_605.jpg&q=75"></div><p align="center"><em>2019年10月23日，第七屆世界軍人運動會定向越野女子接力決賽在湖北省會武漢舉行</em></p>
 
 中國越野跑選手陳霖因充電寶沒有配充電線，被取消了深圳100跑山賽百公里女子組的冠軍。陳霖周日（12月27日）發布影片，表示不接受判罰。資料圖片：2019年10月23日，第七屆世界軍人運動會定向越野女子接力決賽在湖北省會武漢舉行 圖片來源： picture-alliance/dpa/Photoshot/C. Yehua
 
@@ -1094,7 +1224,7 @@ Radio Corax還與匈牙利獨立廣播電台交流，瞭解它們在歐爾班擔
 
 因緊抱紅毛猩猩玩偶而萌翻全球的日本小獼猴Punch，12月11日不幸病逝，年僅1歲多。從出生後遭母猴遺棄，到逐漸融入猴群，Punchi的成長故事牽動著無數網友的心。如今，曾給予它溫暖與安全感的玩偶「媽媽」，也陪伴它走完了生命的最後一程。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80199086_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本小獼猴Punch與猩猩玩偶</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80199086_605.jpg&q=75"></div><p align="center"><em>日本小獼猴Punch與猩猩玩偶</em></p>
 
 日本小獼猴Punch被母親遺棄後抱著玩偶長大，虜獲了全球粉絲的心 圖片來源： JIJI PRESS/AFP
 
@@ -1106,7 +1236,7 @@ Radio Corax還與匈牙利獨立廣播電台交流，瞭解它們在歐爾班擔
 
 田中甲表示：「那個一直扮演Punch母親角色的絨毛玩偶，被輕輕地放在它的遺體旁。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80199219_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>飼育員與Punch</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80199219_605.jpg&q=75"></div><p align="center"><em>飼育員與Punch</em></p>
 
 Punch出生後遭到母猴遺棄，由飼育員以人工方式喂養 圖片來源： Kim Kyung-Hoon/REUTERS
 
@@ -1114,7 +1244,7 @@ Punch於2025年7月出生後遭母親遺棄，由園方人工照料。為了訓�
 
 今年2月，園方開始在社群網站發布Punchi努力融入猴群的影片。它緊抱玩偶的模樣及成長故事打動全球無數網友，也吸引大批海內外遊客前往動物園。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80199100_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大批遊客參觀動物園</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80199100_605.jpg&q=75"></div><p align="center"><em>大批遊客參觀動物園</em></p>
 
 Punch的故事打動許多民眾，吸引大批遊客前往動物園 圖片來源： Hiro Komae/AP Photo/dpa/picture alliance
 
@@ -1340,7 +1470,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 蒙古一名11歲男童周二坐床，成為第十世哲布尊丹巴，即蒙古藏傳佛教領袖。他由達賴喇嘛認定，北京敦促蒙方抵禦「達賴集團插手干預」。轉世靈童怎樣尋訪，由誰批准？這場典禮讓外界再度關注達賴喇嘛的繼承之爭。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80313441_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月29日，新坐床的第十世哲布尊丹巴呼圖克圖（Jebtsundamba Khutuktu），又稱博格多格根，在烏蘭巴托甘丹寺（Gandantegchinlen Monastery）的典禮上就座，成為蒙古地位最高的佛教精神領袖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80313441_605.jpg&q=75"></div><p align="center"><em>2026年12月29日，新坐床的第十世哲布尊丹巴呼圖克圖（Jebtsundamba Khutuktu），又稱博格多格根，在烏蘭巴托甘丹寺（Gandantegchinlen Monastery）的典禮上就座，成為蒙古地位最高的佛教精神領袖。</em></p>
 
 2026年12月29日，新坐床的第十世哲布尊丹巴呼圖克圖（Jebtsundamba Khutuktu），又稱博格多格根，在烏蘭巴托甘丹寺（Gandantegchinlen Monastery）的典禮上就座，成為蒙古地位最高的佛教精神領袖。他由達賴喇嘛認定，北京敦促蒙方抵禦「達賴集團插手干預」。 圖片來源： Byambasuren Byamba-Ochir/AFP
 
@@ -1352,7 +1482,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 轉世靈童究竟怎麼找，又由誰說了算？這兩個問題，也是未來達賴喇嘛繼承之爭的核心。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80313410_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月29日，新坐床的第十世哲布尊丹巴呼圖克圖（Jebtsundamba Khutuktu），又稱博格多格根，在烏蘭巴托甘丹寺（Gandantegchinlen Monastery）出席典禮，成為蒙古地位最高的佛教精神領袖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80313410_605.jpg&q=75"></div><p align="center"><em>2026年12月29日，新坐床的第十世哲布尊丹巴呼圖克圖（Jebtsundamba Khutuktu），又稱博格多格根，在烏蘭巴托甘丹寺（Gandantegchinlen Monastery）出席典禮，成為蒙古地位最高的佛教精神領袖。</em></p>
 
 2026年12月29日，新坐床的第十世哲布尊丹巴呼圖克圖（Jebtsundamba Khutuktu），又稱博格多格根，在烏蘭巴托甘丹寺（Gandantegchinlen Monastery）出席典禮。男童在典禮上對公眾說：「我會努力不辜負大家的信任，勤奮修學佛法，為佛教和一切眾生的福祉奉獻自己。」 圖片來源： Byambasuren Byamba-Ochir/AFP
 
@@ -1364,7 +1494,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 典禮當天是 蒙古 的獨立紀念日，也是第八世哲布尊丹巴登基115周年。博格多格根的傳承始於1639年，第一世是成吉思汗的後裔扎那巴扎爾（Zanabazar）。1911年蒙古脫離清帝國時，第八世成為獨立蒙古的統治者。這一職位如今已不具政治性質，但選在這一天仍凸顯了典禮的政治意義。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80312234_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月29日，被認定為第十世哲布尊丹巴呼圖克圖（Jebtsundamba Khutuktu）、又稱博格多格根（Bogd Gegeen）的11歲男童A.阿勒坦納爾（A. Altannar），抵達烏蘭巴托甘丹寺（Gandantegchinlen Monastery）出席典禮。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80312234_605.jpg&q=75"></div><p align="center"><em>2026年12月29日，被認定為第十世哲布尊丹巴呼圖克圖（Jebtsundamba Khutuktu）、又稱博格多格根（Bogd Gegeen）的11歲男童A.阿勒坦納爾（A. Altannar），抵達烏蘭巴托甘丹寺（Gandantegchinlen Monastery）出席典禮。</em></p>
 
 2026年12月29日，被認定為第十世哲布尊丹巴呼圖克圖（Jebtsundamba Khutuktu）、又稱博格多格根（Bogd Gegeen）的11歲男童A.阿勒坦納爾（A. Altannar），抵達烏蘭巴托甘丹寺（Gandantegchinlen Monastery）出席典禮。典禮當天是蒙古的獨立紀念日，也是第八世哲布尊丹巴登基115周年。 圖片來源： AP Photo/dpa/picture alliance
 
@@ -1374,7 +1504,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 2016年，這些孩子被帶到甘丹寺接受秘密測試。桌上擺著宗教器物，也放了糖果來分散注意力。有的孩子去拿糖，一名年幼的男童卻挑出一串念珠戴在脖子上，又搖響了冥想用的鈴，還頑皮地爬到一名僧人的腿上。念珠和鈴都是第九世的遺物，那名僧人曾是第九世的助手。在場觀察的宗教學者巴塔‧米謝吉什（Bataa Mishigish）說：「這些都是非常特殊的跡象。我們只是互相看了一眼，什麼也沒說。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80312208_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月29日，藏傳佛教僧侶抵達烏蘭巴托甘丹寺（Gandantegchinlen Monastery），出席歡迎11歲男童A.阿勒坦納爾（A. Altannar）的典禮。他被認定為第十世哲布尊丹巴呼圖克圖（Jebtsundamba Khutuktu），又稱博格多格根（Bogd Gegeen）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80312208_605.jpg&q=75"></div><p align="center"><em>2026年12月29日，藏傳佛教僧侶抵達烏蘭巴托甘丹寺（Gandantegchinlen Monastery），出席歡迎11歲男童A.阿勒坦納爾（A. Altannar）的典禮。他被認定為第十世哲布尊丹巴呼圖克圖（Jebtsundamba Khutuktu），又稱博格多格根（Bogd Gegeen）。</em></p>
 
 2026年12月29日，藏傳佛教僧侶抵達烏蘭巴托甘丹寺（Gandantegchinlen Monastery），出席11歲男童A.阿勒坦納爾（A. Altannar）的坐床典禮。他被認定為第十世哲布尊丹巴呼圖克圖（Jebtsundamba Khutuktu），又稱博格多格根（Bogd Gegeen）。藏傳佛教是蒙古的主要宗教，但沒有政府官員或政界人士出席，可能是為了避免觸怒北京。 圖片來源： AP Photo/dpa/picture alliance
 
@@ -1386,7 +1516,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 如果合適的人選不止一個，還可以在佛像前用「糌粑團」佔卜：把寫有名字的紙條包進面團，再轉動容器，看哪一個先跳出來。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80312163_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月29日，民眾聚集在烏蘭巴托甘丹寺（Gandantegchinlen Monastery），觀看歡迎11歲男童A.阿勒坦納爾（A. Altannar）的典禮。他被認為是第十世哲布尊丹巴呼圖克圖（Jebtsundamba Khutuktu），又稱博格多格根（Bogd Gegeen）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80312163_605.jpg&q=75"></div><p align="center"><em>2026年12月29日，民眾聚集在烏蘭巴托甘丹寺（Gandantegchinlen Monastery），觀看歡迎11歲男童A.阿勒坦納爾（A. Altannar）的典禮。他被認為是第十世哲布尊丹巴呼圖克圖（Jebtsundamba Khutuktu），又稱博格多格根（Bogd Gegeen）。</em></p>
 
 2026年12月29日，民眾聚集在烏蘭巴托甘丹寺（Gandantegchinlen Monastery），觀看歡迎11歲男童A.阿勒坦納爾（A. Altannar）的典禮。他被認為是第十世哲布尊丹巴呼圖克圖（Jebtsundamba Khutuktu），又稱博格多格根（Bogd Gegeen）。現場人潮擁擠，典禮向全國直播。 圖片來源： AP Photo/picture alliance
 
@@ -1398,7 +1528,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 中國國家宗教事務局2007年公佈《藏傳佛教活佛轉世管理辦法》，規定活佛轉世須先提出申請，再逐級審批，「有特別重大影響的，報國務院批准」。歷史上經金瓶掣簽認定的活佛，轉世時仍要掣簽，請求免簽也須獲得批准。辦法還規定，活佛轉世「不受境外任何組織、個人的干涉和支配」。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78273559_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年5月7日，藏傳佛教精神領袖達賴喇嘛在印度麥克洛甘吉（McLeod Ganj）的大昭寺出席祈禱法會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78273559_605.jpg&q=75"></div><p align="center"><em>2025年5月7日，藏傳佛教精神領袖達賴喇嘛在印度麥克洛甘吉（McLeod Ganj）的大昭寺出席祈禱法會。</em></p>
 
 藏傳佛教精神領袖第十四世達賴喇嘛達賴喇嘛2025年7月宣佈，達賴喇嘛制度將會延續，他創立的甘丹頗章基金會（Gaden Phodrang Trust）是唯一有權認定其轉世的機構，「其他任何人都無權干涉」。他還曾在書中寫道，新的達賴喇嘛將出生在「自由世界」。圖為2025年5月7日，達賴喇嘛在印度麥克洛甘吉（McLeod Ganj）的大昭寺出席祈禱法會。 圖片來源： AFP
 
@@ -1422,7 +1552,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 美國總統川普28日稱美軍發動精準打擊，摧毀哈瓦那港「直接威脅美國」的軍備。古巴總統早前表示，不會向侵略行動投降，美方則稱任何報復行動都會招致反擊。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80303308_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖右為美國總統川普，圖左為古巴總統亞士-卡奈。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80303308_605.jpg&q=75"></div><p align="center"><em>圖右為美國總統川普，圖左為古巴總統亞士-卡奈。</em></p>
 
 美國總統川普近來暗示考慮對古巴發動軍事干預，古巴總統亞士-卡奈26日回應，古巴不會向侵略行動投降。 圖片來源： Adalberto Roque, D.A. Varela/AFP
 
@@ -1440,7 +1570,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 此前在26日，法新社曾報導，美國調派了22架空中加油機，前往與古巴一海之隔的佛羅裡達州。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80299391_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美軍艦艇「赫舍爾．伍迪．威廉斯號」（Hershel "Woody" Williams）24日被民眾目擊出現在古巴科瓦魯比亞斯海灘（Playa Covarrubias）約12公里處。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80299391_605.jpg&q=75"></div><p align="center"><em>美軍艦艇「赫舍爾．伍迪．威廉斯號」（Hershel "Woody" Williams）24日被民眾目擊出現在古巴科瓦魯比亞斯海灘（Playa Covarrubias）約12公里處。</em></p>
 
 耶誕節期間，美國海軍「赫舍爾‧伍迪‧威廉斯」號軍艦被發現出現在古巴附近海域。 圖片來源： Scott Sanfilippo/ScottsCruises.com/AFP
 
@@ -1460,7 +1590,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 幾個月來，美國與古巴的關係日趨緊張。川普政府不斷加大對古巴的經濟制裁力度，並威脅採取軍事行動。古巴總統迪亞斯-卡內爾表示，古巴已做好應對軍事攻擊的準備，絕不會投降。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/77536249_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>古巴總統米格爾‧迪亞斯-卡內爾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F77536249_605.jpg&q=75"></div><p align="center"><em>古巴總統米格爾‧迪亞斯-卡內爾</em></p>
 
 古巴總統迪亞斯-卡內爾警告美國不要對古巴發動軍事攻擊。（資料圖片，2025年6月27日） 圖片來源： Sergei Bobylev/TASS/ZUMA/picture alliance
 
@@ -1474,7 +1604,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 美國總統川普此前 預言 ，古巴將發生「非常重大而積極的變化」。他周四（12月24日）表示， 將在「未來幾周內」決定是否有必要對古巴採取軍事行動。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80297302_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，美國海軍「赫舍爾‧伍迪‧威廉姆斯」號軍艦航行在古巴附近海域。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80297302_605.jpg&q=75"></div><p align="center"><em>2026年12月24日，美國海軍「赫舍爾‧伍迪‧威廉姆斯」號軍艦航行在古巴附近海域。</em></p>
 
 聖誕節期間，美國海軍「赫舍爾‧伍迪‧威廉姆斯」號軍艦也被發現出現在古巴附近海域。 圖片來源： Scott Sanfilippo/ScottsCruises.com/REUTERS
 
@@ -1496,7 +1626,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 20日至21日，美國參眾兩院先後無異議通過了更嚴格的出口管制新法案，內容關切了晶片遠端存取和非法轉運至中國等問題，並尋求美國盟友也配合設備出口的管制。中國商務部22日批評美方「長臂管轄」，敦促其「立即停止錯誤做法」，否則中國將會反制。歐盟則希望能對其網開一面。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/74722890_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為輝達公司在加州聖塔克拉拉的總部外觀。（資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74722890_605.jpg&q=75"></div><p align="center"><em>圖為輝達公司在加州聖塔克拉拉的總部外觀。（資料照）</em></p>
 
 輝達（NVIDIA，又稱英偉達）執行長黃仁勳跟被美國情報機構認定為中國間諜的女子黃樂爆發婚外情，在美國掀起一系列國安爭議。 圖片來源： Justin Sullivan/Getty Images/AFP
 
@@ -1510,7 +1640,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 美國商務部長盧特尼克（Howard Lutnick）是否對企業「放水」，也面臨質疑。盧特尼克上週出席參院銀行委員聽證會，會議上兩黨議員都批評他太晚把涉嫌走私、非法轉運輝達晶片的新加坡公司Megaspeed納入實體清單。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80260281_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為12月17日，美國商務部長盧特尼克出席參院銀行委員會聽證會。（資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80260281_605.jpg&q=75"></div><p align="center"><em>圖為12月17日，美國商務部長盧特尼克出席參院銀行委員會聽證會。（資料照）</em></p>
 
 美國參議員班克斯（Jim Banks）認為，美國商務部長盧特尼克（圖中站立者）本可阻止美國高階晶片流入中國，但他卻太晚把Megaspeed公司列入實體清單。 圖片來源： Win McNamee/AP Photo/Getty Images/dpa/picture alliance
 
@@ -1534,7 +1664,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 在輝達與Megaspeed的爭議之中，最受質疑的問題之一就是海外資料中心。過去幾年，美國政府主要管控半導體設備和高階AI晶片出口，為的是防止中國將之用於解放軍發展，不利於美國國安。儘管如此，還是時有媒體消息稱中企透過各種管道取得發展AI所需的資源，例如在東南亞租用資料中心，藉此獲取美國先進AI算力。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80136336_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為12月3日，輝達執行長黃仁勳出席參院聽證會。（資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80136336_605.jpg&q=75"></div><p align="center"><em>圖為12月3日，輝達執行長黃仁勳出席參院聽證會。（資料照）</em></p>
 
 12月以來，黃仁勳多次赴華府參加國會聽證會，但許多議員認為他對敏感提問都表現出不知情、不瞭解的態度，因此對他是否足夠坦白，打上問號。 圖片來源： Michael Brochstein/Sipa USA/picture alliance
 
@@ -1562,7 +1692,7 @@ MATCH法案是《2026年出口管制現代化法案》的一部分，主要目�
 
 韓國國會請願網站上的一項呼籲終止對中國人免簽政策的倡議，已徵集到超過5萬人聯署。請願者提出這一要求的理由是保障韓國社會的安全。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/65288237_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首爾仁川機場大廳</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F65288237_605.jpg&q=75"></div><p align="center"><em>首爾仁川機場大廳</em></p>
 
 請願者認為，韓國外國人數量增加導致民眾對治安的擔憂升高 圖片來源： Kim Jae-Hwan/ZUMA Wire/imago images
 
@@ -1584,7 +1714,7 @@ MATCH法案是《2026年出口管制現代化法案》的一部分，主要目�
 
 相關請願認為，韓國有必要重新評估中國團體遊客免簽政策，並加強外國人在入境前的身份及犯罪風險審查，並進一步加強國際犯罪訊息共享合作。對於有犯罪記錄的外國人，應進一步收緊入境管理措施。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/74223300_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>掛有中文招牌的店鋪</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74223300_605.jpg&q=75"></div><p align="center"><em>掛有中文招牌的店鋪</em></p>
 
 在濟州隨處可見專為中國遊客開設的商鋪 圖片來源： Don Huh/DW
 
@@ -1606,7 +1736,7 @@ MATCH法案是《2026年出口管制現代化法案》的一部分，主要目�
 
 知名藝術家艾未未在中國曾被秘密拘押81天。但在德國電視一台一檔時政脫口秀節目中，他表示，自己希望回到中國生活。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/66843606_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>艾未未</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F66843606_605.jpg&q=75"></div><p align="center"><em>艾未未</em></p>
 
 （資料圖片）艾未未：「是的，我想念中國，即使我在那裡受到如此糟糕的對待。」 圖片來源： :Justin Ng/Avalon/Photoshot/picture alliance / Photoshot
 
@@ -1628,7 +1758,7 @@ MATCH法案是《2026年出口管制現代化法案》的一部分，主要目�
 
 以為在拍電影，沒想到是親身上戰場！煙火連天、紅旗漫卷，法新社記者在貴州婁山關體驗一次「沉浸式」長征戰役，到底有多震撼？
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78255431_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國西南部貴州省的婁山關革命游，遊客可以親身感受昔日戰場氛圍，畫面上可以看到大人小孩手裡揮舞革命紅旗。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78255431_605.jpg&q=75"></div><p align="center"><em>中國西南部貴州省的婁山關革命游，遊客可以親身感受昔日戰場氛圍，畫面上可以看到大人小孩手裡揮舞革命紅旗。</em></p>
 
 中國西南部貴州省的婁山關「紅色旅遊景點」再現昔日戰場 圖片來源： Jade Gao/AFP
 
@@ -1652,7 +1782,7 @@ MATCH法案是《2026年出口管制現代化法案》的一部分，主要目�
 
 根據美國人口普查局（U.S. Census Bureau）官方網頁公佈的貿易數據，今年前十個月，美國從台灣進口的貨物商品總額已經超過2480億美元，同期從中國進口的貨物商品總額超過2470億美元。台灣對美貿易順差已累計超過1980億美元。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/65802874_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台美貿易</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F65802874_605.jpg&q=75"></div><p align="center"><em>台美貿易</em></p>
 
 今年前十個月，美國從台灣的進口額已經超過去年全年的2013.69億美元。 圖片來源： Daniel Ceng Shou-Yi/ZUMA Press/picture alliance
 
@@ -1678,111 +1808,13 @@ AI郵報在一篇分析文章中指出，如果華盛頓以貿易逆差規模來
 
 
 ---
-### 中國汽車至少15年進不了美國？川普签署禁令，北京「強烈不滿」
-
-*2026-12-31 11:05｜德正*
-
-川普签署法案，禁止中國汽車進入美國市場，至少到2042年，商務部還可延長。支持者說，此舉事關國家安全和汽車業就業；批評者說，美國消費者將買不到價廉質優的電動車。中國外交部表示「強烈不滿、堅決反對」。
-
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80123302_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2019年11月5日，在內華達州拉斯維加斯會議中心舉行的2019年SEMA改裝車展（SEMA Show）上，展出一輛由LGE-CTS Motorsports設計的2020款福特翼虎（Ford Escape）SEL AWD"Urban"特別版。</em></p>
-
-2019年11月5日，在拉斯維加斯舉行的SEMA車展（SEMA Show）上，展出一輛2020款福特翼虎（Ford Escape）SEL AWD"Urban"特別版。 圖片來源： James Atoa/UPI Photo/Newscom/picture alliance
-
-（德國之聲中文網）美國總統川普周三（12月30日）簽署法案，禁止中國汽車進入美國市場，至少到2042年。此前，美國國會議員警告說， 中國汽車會威脅國家安全和就業 。
-
-這是華盛頓幾十年來在汽車領域採取的最重大舉措之一。法案允許美國商務部無限期延長禁令，可能使中國汽車在至少一代人的時間裡無法進入美國市場，而美國是全球汽車銷售利潤最高的市場。法案也限制中國重型卡車和巴士，其中在美國生產和銷售的禁令推遲到2032年底生效。
-
-這項法案名為《2026年網聯汽車安全法案》（Connected Vehicle Security Act of 2026）， 12月16日獲參議院一致同意通過 ，次日在眾議院以405票對7票通過。除中國外，法案也適用於俄羅斯、伊朗和北韓的汽車及相關軟硬體。
-
-議員們認為，中國車企可能在美國汽車市場奪得可觀的份額，迫使工廠關閉；這些汽車還會收集美國駕駛者的數據，危及美國國家安全。
-
-法案起草人之一、共和黨參議員莫雷諾（Bernie Moreno）在川普签署後說：「為了廉價的中國商品而出賣美國工業的時代，正式結束了。」
-
-批評者說，在美國公司紛紛砍掉電動車車型之際，這項法案會把價廉質優的電動車擋在門外。
-
-法案招致中國強烈反對。中國國內經濟乏力，北京把汽車出口視為經濟增長的重要支柱。中方認為，這項措施不公平，會使美國消費者買不到高品質的汽車。
-
-中國外交部發言人毛寧周四（12月31日）表示，美方違背市場經濟規律，泛化國家安全概念，將經貿問題政治化、武器化，中方對此「強烈不滿、堅決反對」。她說，這種保護主義措施「損害美國消費者的利益，無助於美國產業發展，破壞全球產供鏈穩定」。
-
-中國商務部不久前就這項禁令約談了通用汽車等車企，提醒有關企業「不要做有損中美經貿關係穩定的事」。這些車企支持禁令。
-
-中國汽車在歐洲、墨西哥等市場的份額大幅上升，美國車企對此發出警告，並大力游說國會禁止中國汽車。
-
-汽車創新聯盟（Alliance for Automotive Innovation）代表通用、豐田、大眾、現代等主要車企。國會本月通過禁令後，該聯盟說，國會發出了一個訊息：「美國汽車市場不會成為中國稱霸全球汽車業的黃金門票。」該聯盟認為，禁令讓「美國汽車業有機會保持全球競爭力，同時保護數百萬汽車業從業者的生計」。
-
-中國是全球最大的汽車市場，也是競爭最激烈的市場，各家車企在價格和技術上競相超越對手。
-
-前總統拜登的政府2025年初出台規定，以中國車企可能把敏感的駕駛者數據傳回中國為由，實際上禁止了大多數中國車企在美國銷售或生產乘用車。中國電動車還面臨超過100%的美國關稅。
-
-法案在審議期間作了一項修改，提高了中國投資者持有少數股權觸發限制的門檻，使梅賽德斯-賓士免受可能的影響，也為法案通過掃清了障礙。
-
-川普9月曾說， 他不反對中國車企在美國建廠造車 ，儘管美國議員和車企普遍反對。
-
-
----
-### 網路攻擊頻發 亞洲金融業重啟人工審核
-
-*2026-12-31 11:04｜德才*
-
-面對日益嚴峻的網路安全威脅，中國及東南亞部分金融機構重新啟用人工審核、電話交易，並限制網上轉賬。專家警告，人工智慧不僅讓網路犯罪更加猖獗，也可能推高金融機構的營運成本。
-
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/70976660_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>代表人工智慧的示意圖；筆記型電腦鍵盤</em></p>
-
-當駭客憑借AI如虎添翼 金融機構就成了重災區（資料圖片） 圖片來源： Piero Nigro/aal.photo/IMAGO
-
-（德國之聲中文網）習慣了在手機上即時轉賬、買賣股票的亞洲消費者，可能不得不重新適應電話下單、人工審核甚至填寫紙質表格的交易方式。
-
-面對近期不斷升級的網路安全威脅，亞洲多家金融機構正在收緊數字金融服務，以降低資金被盜和客戶信任受損的風險。路透社12月31日發表的分析報導指出，隨著 人工智慧 讓網路攻擊變得更加複雜，金融機構正在安全與效率之間作出艱難取捨。
-
-科技研究機構Omdia首席分析師蘇廉節（Lian Jye Su）對路透社表示，亞洲金融機構面臨的網路安全形勢嚴峻，安全團隊的工作量已經達到平時的數倍。
-
-據路透社周三（12月30日）引述知情人士報導，在上周發生多家企業資金遭盜轉的事件後，中國大型銀行本周重新啟用了企業付款的人工審核程序，並加強對第三方系統的 安全審查。
-
-此前，中國財經媒體財新報導， 超過50家第三方支付機構相關的企業結算賬戶遭到駭客攻擊 ，部分企業損失數百萬元人民幣。知情人士稱，攻擊者使用了人工智慧技術，但路透社尚無法獨立證實AI在這些攻擊中所發揮的具體作用。
-
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/64801048_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>北京中國央行總部外景</em></p>
-
-中國監管機構已經要求各大銀行加強網路安全管理 圖片來源： Koki Kataoka/Yomiuri Shimbun/AP/picture alliance
-
-在馬來西亞，當局提高全國網路安全威脅警戒級別後，該國券商成功證券（Berjaya Securities）在聖誕節假期暫停了部分電子交易平台，客戶只能通過證券經紀人以電話方式下單。該公司強調，暫停服務屬於預防性措施，並非因為自身交易系統已經遭到入侵。
-
-馬來西亞國家支付網路營運商PayNet也臨時將部分電子支付服務的單筆交易上限設為1萬林吉特（約合2400美元）。柬埔寨中央銀行則自12月25日起，對部分跨行轉賬和電子支付實施為期兩周的限額措施，單筆上限為200萬瑞爾（約合500美元）。
-
-馬來亞銀行（Maybank）新加坡分行12月27日公佈，約1160名客戶受到異常賬戶活動影響，其中138名客戶的賬戶發生未經授權的轉賬，涉及金額共計22.7萬新加坡元（約合17.4萬美元）。
-
-該行在12月30日發布的最新公告中表示，已向核實遭受資金損失的客戶作出賠償，並修復了網上銀行身份驗證環節存在的安全漏洞。不過，相關網上銀行服務仍處於暫停狀態，部分營業網點已增加人手，並延長營業時間。
-
-此外，據路透社報導，印度中央銀行也要求銀行通過模擬網路攻擊，檢驗自身金融系統的防禦能力。
-
-限制網上交易雖然可以降低部分風險，但重新依賴人工服務並不意味著金融機構就能高枕無憂。
-
-馬來亞大學教授諾爾‧巴德魯爾‧安努爾（Nor Badrul Anuar Juma'at）對路透社表示，人工智慧已經讓身份冒用和盜用賬戶登錄訊息的行為變得更加迅速，攻擊規模也隨之擴大。
-
-「熟悉的聲音已不再是證明身份的依據，因為聲音可以被克隆。」他說。
-
-隨著金融機構越來越依賴共同的雲計算平台、支付網路和技術服務商，風險也可能從單家企業蔓延至整個金融系統。如果多家機構遭遇的網路安全事件源於同一個軟體漏洞或技術服務商，所造成的影響可能遠比單個事件嚴重。
-
-亞洲近年來迅速普及即時支付，對共同數字基礎設施的依賴也日益加深。受訪專家認為，這使得亞洲金融業尤其容易受到此類風險的影響。
-
-馬來西亞網路安全公司LGMS董事經理馮宗福（Fong Choong Fook）指出，恢復人工審核和電話交易需要投入更多人力，既會增加營運成本，也可能增加人為失誤的風險。
-
-交易延遲還可能降低客戶轉賬和投資的意願，進而影響金融機構的交易收入和客戶信任。
-
-馬來西亞券商TA Securities周四發布的一份研究報告指出，2027年銀行的網路安全支出可能進一步增加，抵消部分數字化和人工智慧原本帶來的效率提升。
-
-科技研究機構Omdia首席分析師蘇廉節預計，銀行今後可能繼續增加人工審核，同時投資於利用人工智慧檢測異常交易和加強身份驗證的技術。在網路安全威脅居高不下的情況下，數字支付和交易效率受到影響的局面或將持續。
-
-「網路攻擊短期內不太可能減少，金融機構需要利用AI來對抗AI。」他說。
-
-
----
 ### AI駭客攻破50多家支付機構銀企直連賬戶後 中國公安部要求企業設置轉賬白名單、雙重驗證
 
 *2026-12-29 14:59｜德才*
 
 上周六《財新網》報導了中國首樁金融系統遭遇AI網路攻破的案例，本周二，中國公安部發布聲明提出7項提升網路安全的措施。業內人士認為，中國的銀行使用的是國產作業系統以及專用的計算機網路，遭受AI攻擊的風險低於國外同行。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/57590423_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名工人正在中國建行的招牌下</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F57590423_605.jpg&q=75"></div><p align="center"><em>一名工人正在中國建行的招牌下</em></p>
 
 中國的大型國有銀行正在增加網路安全的預算 圖片來源： Nicolas Asfouri/Getty Images/AFP
 
@@ -1802,7 +1834,7 @@ AI郵報在一篇分析文章中指出，如果華盛頓以貿易逆差規模來
 
 中國財經媒體《財新網》上周六（12月26日） 報導 稱，50多家第三方支付機構的銀企直連結算賬戶，遭到駭客利用AI工具發起的網路攻擊，至少一家企業的賬戶被攻破。自今年9月底以來，全球金融系統頻繁遭遇借助AI發起的網路攻擊。這是此番攻擊潮中首個在中國大陸曝光的案例。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79568088_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名路人經過DeepSeek家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79568088_605.jpg&q=75"></div><p align="center"><em>一名路人經過DeepSeek家</em></p>
 
 中國國有銀行的員工被要求不要使用外國的AI模型 圖片來源： CFOTO/picture alliance
 
@@ -1820,7 +1852,7 @@ AI郵報在一篇分析文章中指出，如果華盛頓以貿易逆差規模來
 
 位於新加坡的Megaspeed公司受到指控，非法轉運價值超過1.6億美元的使用英偉達晶片的伺服器。這是該公司首次因涉嫌向中國走私晶片而受到刑事指控。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79909063_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為2026年11月拍攝的Megaspeed公司在新加坡的辦公地點</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79909063_605.jpg&q=75"></div><p align="center"><em>圖為2026年11月拍攝的Megaspeed公司在新加坡的辦公地點</em></p>
 
 位於新加坡的Megaspeed公司受到起訴 圖片來源： Taryn Ng/AFP
 
@@ -1864,7 +1896,7 @@ Megaspeed於11月表示，公司「極其認真地」履行美國出口管製法
 
 德國汽車業正經歷轉型陣痛。在向電動汽車轉型的過程中，不少車企面臨人員過剩的問題。為了讓更多員工自願離職，許多企業開出了優厚的補償條件。這究竟意味著什麼？
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80083423_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>BdTD | Deutschland Wolfsburg 2026 | Neufahrzeuge in den Autotürmen der VW-Autostadt</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80083423_605.jpg&q=75"></div><p align="center"><em>BdTD | Deutschland Wolfsburg 2026 | Neufahrzeuge in den Autotürmen der VW-Autostadt</em></p>
 
 圖片來源： Julian Stratenschulte/dpa/picture alliance
 
@@ -1910,13 +1942,95 @@ Megaspeed於11月表示，公司「極其認真地」履行美國出口管製法
 
 
 ---
+### AI晶片市場新變局？英特爾借英偉達受挫之機，中國客戶承諾採購逾200萬顆Crescent Island晶片
+
+*2026-12-27 08:19｜德才*
+
+美國晶片巨頭英偉達在中國市場接連受挫，競爭對手英特爾迎來新商機。據路透社獨家報導，字節跳動、阿里巴巴和騰訊等中國科技巨頭已承諾採購超過200萬顆英特爾AI晶片，潛在交易金額高達220億美元。不過，雙方尚未簽訂正式訂單，美國對華晶片出口管制也可能成為英特爾拓展中國市場的障礙。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F70236061_605.jpg&q=75"></div><p align="center"><em>USA Logo des Chipherstellers Intel</em></p>
+
+圖片來源： Andrej Sokolow/dpa/picture alliance
+
+（德國之聲中文網）路透社援引三名知情人士透露的消息報導，英特爾已在中國獲得其新款人工智慧晶片的大規模採購承諾。競爭對手 英偉達 在中國面臨的困境不斷加深之際，英特爾藉機搶佔市場。
+
+多年來，英特爾一直難以在人工智慧領域挑戰英偉達的地位。如今隨著英偉達捲入的走私醜聞持續發酵，加之美國 出口管制措施 的影響，在中國這個利潤豐厚的市場重塑之際，英特爾迎來了新的機會。
+
+兩名知情人士表示，中國主要雲服務商已下單Crescent Island晶片。其中一人稱，字節跳動、阿里巴巴和騰訊等客戶已承諾採購總計超過200萬顆英特爾Crescent Island晶片，潛在價值可能超過200億美元，不過目前尚未形成正式訂單。
+
+兩名消息人士稱，英特爾銷售人員正與中國客戶進行非公開會談，推介這款晶片作為英偉達RTX Pro 5500的替代產品。RTX Pro 5500本是一款符合美國出口管制要求的產品，但由於外界對英偉達是否嚴格遵守美國出口管制的審查日益加強，該產品目前已暫停向中國供貨。
+
+僅僅兩個月前，這款性能較低的英偉達晶片還受到中國科技巨頭的 熱烈追捧 。如今，隨著中國市場極度缺乏AI算力，且尚無成熟的本土替代產品，這為英特爾打開了市場缺口。
+
+不過，英特爾的機會仍存在不確定性。此前阻礙英偉達在中國發展的 美國監管措施 ，同樣可能打壓英特爾在中國的雄心。
+
+英特爾在回復路透社的電子郵件聲明中表示，不便討論尚未同意公開身份的客戶，但強調公司致力於「在嚴格遵守相關法律法規的前提下，為全球客戶提供服務」。
+
+這一業務擴張還可能重新引發美國政界對 英特爾首席執行官陳立武 與中國關係的審視。去年8月，路透社報導陳立武投資多家中國企業，其中一些企業與軍方存在關聯。 川普随後要求陳立武辭職 。此後，美國政府取得了 英特爾9.9%的股權 。截至發稿，英偉達、字節跳動、阿里巴巴和騰訊均未回應置評請求。
+
+考慮到中國AI晶片市場的規模，這一機會意義重大。英偉達首席執行官黃仁勳估計，中國AI晶片市場規模每年約為500億美元。
+
+除RTX Pro 5500外，英偉達還叫停了H200的銷售，而該產品已於今年1月獲批銷售中國。
+
+路透社10月曾報導，三家中國科技巨頭訂購了超過300萬張英偉達RTX Pro 5500顯卡，總標價超過350億美元。
+
+一名消息人士稱，英特爾在英偉達暫停RTX Pro 5500對華發貨之前，就已開始推廣Crescent Island晶片。
+
+英特爾為這款晶片設定的單顆售價為8000至11000美元，低於路透社此前報導的英偉達約11400美元的售價。按此計算，中國客戶的採購承諾總額估值約為160億至220億美元。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73570586_605.jpg&q=75"></div><p align="center"><em>USA 2025 | Intel-CEO Lip-Bu Tan bei einem Konzern-Event</em></p>
+
+英特爾CEO陳立武（Lip-Bu Tan） 圖片來源： Andrej Sokolow/dpa/picture alliance
+
+兩名知情人士稱，英特爾已告知客戶，公司每年能夠供應超過50萬顆Crescent Island晶片，並計畫將年產量提升至100萬顆。預計該晶片將於2027年第二季度開始大規模出貨。他們還表示，Crescent Island具備大容量記憶體。該晶片能夠與公司旗下的中央處理器（CPU）緊密協同工作。CPU是一種通用晶片，廣泛應用於個人電腦和數據中心伺服器。
+
+英特爾CEO陳立武上個月表示，一家客戶已承諾下達近22億美元的訂單，預計另一家超大規模數據中心客戶也將跟進。但他未透露客戶身份。
+
+英特爾的主營業務仍然是CPU，中國市場貢獻了英特爾超過20%的營收，阿里巴巴和騰訊均為其客戶。
+
+人工智慧需求推動了英特爾伺服器CPU銷量增長，但據瑞銀（UBS）的數字，英特爾在全球伺服器CPU市場的份額已從2019年的90%以上降至2025年的約60%。
+
+
+---
+### 立陶宛總統表示台灣投資低於預期 台灣方面回應人均投資排名印太第三
+
+*2026-12-22 12:53｜德正*
+
+立陶宛總統日前表示，台灣對該國的投資低於預期。台灣予以回應，表示人均來看，台灣對立陶宛的投資排名印太第三。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F59893000_605.jpg&q=75"></div><p align="center"><em>圖為2021年11月28日拍攝的駐立陶宛台灣代表處</em></p>
+
+2021年11月，駐立陶宛台灣代表處開館 圖片來源： Petras Malukas/AFP/Getty Images
+
+（德國之聲中文網） 「駐立陶宛台灣代表處」 於2021年11月開館，是歐盟唯一以「台灣」命名的代表處。德國媒體平台Table.Media近日引述立陶宛媒體平台Delfi稱，立陶宛政府提出對該代表處進行更名：總理辛克維丘斯（Mindaugas Sinkevičius）甚至表示可能單方面撤銷其法律地位；總統瑙塞達（Gitanas Nausėda）則強調， 與中國關係正常化 不應損害與台灣的關係。
+
+不過，在Delfi這篇報導中，瑙塞達也表示，台灣對立陶宛的投資「數年裡500萬歐元」，「顯然太少了，顯然太低，可以有明顯更多（的投資）」。
+
+瑙塞達的相關表態引發台灣方面的回應。據中央社12月22日報導，駐立陶宛台灣代表處21日於臉書發文指出，針對10個主要印太國家在立陶宛的「人均外國直接投資」進行比較，台灣已連續10個季度位居第三，僅次於新加坡與泰國。若排除新加坡與泰國，台灣連10季穩居第一；此外，若比較台灣、日本、南韓與中國的數據，台灣在立陶宛的「人均外國直接投資」顯著高於3國。
+
+駐立陶宛台灣代表處表示，僅比較外國直接投資（FDI）總額可能會產生誤導。舉例來說，中國人口約為台灣的61倍；若兩國在立陶宛的FDI總額相同，考慮到台灣人口規模遠小於中國，台灣的投資表現顯然更為亮眼。
+
+中央社報導稱，台灣外交部歐洲司長黃鈞耀12月22日在例行記者會表示，駐立陶宛台灣代表處引用「人均外國直接投資」的相關數據，意在使立陶宛各界瞭解台立經濟合作的現況；並期盼立方盡快通過避免雙重課稅協定，為台企赴立國投資營造更好、更有利環境。
+
+Table.Media報導稱，2022年，台灣宣佈設立超過2億美元的面向中東歐的投資基金以及10億美元的信貸額度。維爾紐斯政策分析研究所所長考亞拉（Linas Kojala）向Table.Media表示，部分經濟與技術合作的承諾沒有兌現。目前，台灣對立陶宛的直接投資為543萬歐元，是2021年的10倍。「的確有進步，但仍是相對較低的數額」，考亞拉說道。
+
+向北京靠近的立場在立陶宛國內不無爭議。12月初，跨政黨的28名立陶宛議員表示，反對犧牲台灣以改善對華關係。他們呼籲立陶宛政府以及總統，與台灣共同尋找解決途徑。
+
+Table.Media引述立陶宛前外長蘭茨貝爾吉斯（Gabrielius Landsbergis）稱，駐立陶宛台灣代表處開館後，北京採取的 制裁措施 對立陶宛的經濟後果有限。出口商將木材、食品等轉向日本、馬來西亞、澳洲和台灣。但這一事件顯示，沒有哪個國家可以免於北京施加的經濟壓力。「明天或許輪到德國」，蘭茨貝爾吉斯說道。
+
+2027年上半年，立陶宛將成為歐盟理事會輪值主席國。Table.Media指出，根據立陶宛推出的計畫方案，其重點將是歐盟的經濟安全。維爾紐斯政策分析研究所所長考亞拉預期，對華關係並非該任期內的主要議題。歐盟2028年-2034年的財政框架以及防禦政策將是首要重點。蘭茨貝爾吉斯則表示，歐洲須更明確定義其對華政策。「我們需要一場誠實的辯論：中國究竟是什麼，這個國家進行的是怎樣的地緣政治和經濟活動。」
+
+（來源：Table.Media、中央社等）
+
+
+---
 ### 川普向《華爾街日報》表示：晶片市場正在崩盤，對華晶片管控應只針對Blackwell等高端產品
 
 *2026-12-23 13:15｜德正*
 
 《華爾街日報》報導稱，美國總統川普认為限制晶片對華出口的法案可能引發貿易戰，他提出僅限制高端晶片出口。路透社引述消息人士稱，中國正在考慮對稀土元素實施更廣泛的新貿易限制，甚至可能全面禁止出口。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80229011_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>川普和習近平在邁阿密G20峰會上</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80229011_605.jpg&q=75"></div><p align="center"><em>川普和習近平在邁阿密G20峰會上</em></p>
 
 川普：」我們要保持強硬，但同時也應尊重中國。「 圖片來源： Julia Demaree Nikhinson/AP Photo/dpa/picture alliance
 
@@ -1952,7 +2066,7 @@ Megaspeed於11月表示，公司「極其認真地」履行美國出口管製法
 
 中國投入巨資發展人工智慧，但回報不足，同時需要防範可能來自美國的衝擊。北京方面推行的「低成本」人工智慧戰略，能否經受住這兩重考驗？
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79568114_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>展會上的阿里巴巴展台</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79568114_605.jpg&q=75"></div><p align="center"><em>展會上的阿里巴巴展台</em></p>
 
 儘管股市遭遇重挫，中國仍持續大量注資人工智慧領域 圖片來源： Long Wei/Utuku/Feature China/Avalon/Photoshot/picture alliance
 
@@ -1972,7 +2086,7 @@ Megaspeed於11月表示，公司「極其認真地」履行美國出口管製法
 
 9月，中國工業和訊息化部設定了目標，計畫到2030年將AI算力提升至現有水準的四倍以上。與此同時，騰訊和阿里巴巴等中國科技巨頭也在繼續投入數十億美元，用於建設新的數據中心。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/77473765_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>廣州一座在建的數據中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F77473765_605.jpg&q=75"></div><p align="center"><em>廣州一座在建的數據中心</em></p>
 
 據 SemiAnalysis 統計，中國擁有超過一千座數據中心 圖片來源： CFOTO/picture alliance
 
@@ -1998,7 +2112,7 @@ Megaspeed於11月表示，公司「極其認真地」履行美國出口管製法
 
 與美國同行一樣，中國的AI企業也面臨著盈利難題。它們中的大多數以「開放權重」（open weights）的形式發布模型，允許任何人免費下載並運行。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79709489_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>騰訊雲開發者工程師們在杭州為市民免費安裝了開源人工智慧智慧型助手OpenClaw</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79709489_605.jpg&q=75"></div><p align="center"><em>騰訊雲開發者工程師們在杭州為市民免費安裝了開源人工智慧智慧型助手OpenClaw</em></p>
 
 根據中國網路络訊息中心的數據，中國約有7億人——相當於美國人口的兩倍——使用人工智慧 圖片來源： CFOTO/picture alliance
 
@@ -2030,7 +2144,7 @@ Megaspeed於11月表示，公司「極其認真地」履行美國出口管製法
 
 印度擁有豐富的稀土礦產資源，但缺乏像中國那樣的加工能力。新德里正在行動起來，開發本國資源的同時，也尋求與國外建立合作夥伴關係。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/73142834_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黑土礦產和器械</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73142834_605.jpg&q=75"></div><p align="center"><em>黑土礦產和器械</em></p>
 
 中國的一處稀土礦。目前中國主導稀土產業 圖片來源： Xinhua/imago images
 
@@ -2088,45 +2202,13 @@ Megaspeed於11月表示，公司「極其認真地」履行美國出口管製法
 
 
 ---
-### 立陶宛總統表示台灣投資低於預期 台灣方面回應人均投資排名印太第三
-
-*2026-12-22 12:53｜德正*
-
-立陶宛總統日前表示，台灣對該國的投資低於預期。台灣予以回應，表示人均來看，台灣對立陶宛的投資排名印太第三。
-
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/59893000_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為2021年11月28日拍攝的駐立陶宛台灣代表處</em></p>
-
-2021年11月，駐立陶宛台灣代表處開館 圖片來源： Petras Malukas/AFP/Getty Images
-
-（德國之聲中文網） 「駐立陶宛台灣代表處」 於2021年11月開館，是歐盟唯一以「台灣」命名的代表處。德國媒體平台Table.Media近日引述立陶宛媒體平台Delfi稱，立陶宛政府提出對該代表處進行更名：總理辛克維丘斯（Mindaugas Sinkevičius）甚至表示可能單方面撤銷其法律地位；總統瑙塞達（Gitanas Nausėda）則強調， 與中國關係正常化 不應損害與台灣的關係。
-
-不過，在Delfi這篇報導中，瑙塞達也表示，台灣對立陶宛的投資「數年裡500萬歐元」，「顯然太少了，顯然太低，可以有明顯更多（的投資）」。
-
-瑙塞達的相關表態引發台灣方面的回應。據中央社12月22日報導，駐立陶宛台灣代表處21日於臉書發文指出，針對10個主要印太國家在立陶宛的「人均外國直接投資」進行比較，台灣已連續10個季度位居第三，僅次於新加坡與泰國。若排除新加坡與泰國，台灣連10季穩居第一；此外，若比較台灣、日本、南韓與中國的數據，台灣在立陶宛的「人均外國直接投資」顯著高於3國。
-
-駐立陶宛台灣代表處表示，僅比較外國直接投資（FDI）總額可能會產生誤導。舉例來說，中國人口約為台灣的61倍；若兩國在立陶宛的FDI總額相同，考慮到台灣人口規模遠小於中國，台灣的投資表現顯然更為亮眼。
-
-中央社報導稱，台灣外交部歐洲司長黃鈞耀12月22日在例行記者會表示，駐立陶宛台灣代表處引用「人均外國直接投資」的相關數據，意在使立陶宛各界瞭解台立經濟合作的現況；並期盼立方盡快通過避免雙重課稅協定，為台企赴立國投資營造更好、更有利環境。
-
-Table.Media報導稱，2022年，台灣宣佈設立超過2億美元的面向中東歐的投資基金以及10億美元的信貸額度。維爾紐斯政策分析研究所所長考亞拉（Linas Kojala）向Table.Media表示，部分經濟與技術合作的承諾沒有兌現。目前，台灣對立陶宛的直接投資為543萬歐元，是2021年的10倍。「的確有進步，但仍是相對較低的數額」，考亞拉說道。
-
-向北京靠近的立場在立陶宛國內不無爭議。12月初，跨政黨的28名立陶宛議員表示，反對犧牲台灣以改善對華關係。他們呼籲立陶宛政府以及總統，與台灣共同尋找解決途徑。
-
-Table.Media引述立陶宛前外長蘭茨貝爾吉斯（Gabrielius Landsbergis）稱，駐立陶宛台灣代表處開館後，北京採取的 制裁措施 對立陶宛的經濟後果有限。出口商將木材、食品等轉向日本、馬來西亞、澳洲和台灣。但這一事件顯示，沒有哪個國家可以免於北京施加的經濟壓力。「明天或許輪到德國」，蘭茨貝爾吉斯說道。
-
-2027年上半年，立陶宛將成為歐盟理事會輪值主席國。Table.Media指出，根據立陶宛推出的計畫方案，其重點將是歐盟的經濟安全。維爾紐斯政策分析研究所所長考亞拉預期，對華關係並非該任期內的主要議題。歐盟2028年-2034年的財政框架以及防禦政策將是首要重點。蘭茨貝爾吉斯則表示，歐洲須更明確定義其對華政策。「我們需要一場誠實的辯論：中國究竟是什麼，這個國家進行的是怎樣的地緣政治和經濟活動。」
-
-（來源：Table.Media、中央社等）
-
-
----
 ### 大眾汽車高層在是否將中國開發的低成本軟體引入歐洲的問題上存在分歧。這凸顯了該公司在竭力削減成本之際，其技術戰略在內部所出現的裂痕。
 
 *2026-12-08 13:47｜德才*
 
 路透社引述據兩位知情人士的消息稱，大眾汽車高層在是否將中國開發的低成本軟體引入歐洲的問題上存在分歧。這凸顯了該公司在竭力削減成本之際，其技術戰略在內部所出現的裂痕。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/65368230_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大眾上海</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F65368230_605.jpg&q=75"></div><p align="center"><em>大眾上海</em></p>
 
 大眾汽車董事會內部引發了一場「權力鬥爭」。 圖片來源： Aly Song/REUTERS
 
@@ -2140,7 +2222,7 @@ Table.Media引述立陶宛前外長蘭茨貝爾吉斯（Gabrielius Landsbergis�
 
 這場爭論發生之際，這家全球第二大汽車製造商正競相追趕以技術見長的中國競爭對手，同時還在歐洲推進大規模裁員及其他削減成本的措施。軟體是大眾汽車降低下一代電動汽車成本的關鍵所在。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79775093_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>施泰因邁爾訪華</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79775093_605.jpg&q=75"></div><p align="center"><em>施泰因邁爾訪華</em></p>
 
 2026年10月，德國聯邦總統施泰因邁爾（右二）訪問了大眾汽車集團中國的一處設施，並在那裡參觀了中國電子架構實驗室中的各項技術。 圖片來源： Katharina Kausche/dpa/picture alliance
 
@@ -2168,7 +2250,7 @@ Table.Media引述立陶宛前外長蘭茨貝爾吉斯（Gabrielius Landsbergis�
 
 對在華德企而言，在中國的意義早已遠超那裡的市場份額。德企希望從中國的科技創新中受益，以便保持國際競爭力。德國在華商會發布了一份最新商業氛圍調查。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/70936866_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為德國在華商會的標誌</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F70936866_605.jpg&q=75"></div><p align="center"><em>圖為德國在華商會的標誌</em></p>
 
 德國在華商會調查：64%的受訪企業稱價格壓力為最大的問題，53%的德企則稱需求疲弱是最大的問題 圖片來源： Johannes Neudecker/dpa/picture alliance
 
@@ -2196,7 +2278,7 @@ Table.Media引述立陶宛前外長蘭茨貝爾吉斯（Gabrielius Landsbergis�
 
 Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告並致歉，但中國網民並不買賬。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/65717377_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Swatch商店</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F65717377_605.jpg&q=75"></div><p align="center"><em>Swatch商店</em></p>
 
 中國是 Swatch 集團的主要市場之一 圖片來源： ingimage/IMAGO
 
@@ -2216,7 +2298,7 @@ Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告�
 
 繼《沙丘：第三部》在中國的首映式被取消後，音樂劇《漢密爾頓》（Hamilton）成為又一部在中國遭遇困境的美國文化產品。該劇原定明年在上海、北京和香港舉行的巡演未獲中國官方批准。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/62539069_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>亞歷山大‧漢密爾頓畫像</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F62539069_605.jpg&q=75"></div><p align="center"><em>亞歷山大‧漢密爾頓畫像</em></p>
 
 亞歷山大‧漢密爾頓（Alexander Hamilton）是美國憲法起草人之一，被視為美國「國父」之一 圖片來源： Heritage Art/Heritage Images/picture alliance
 
@@ -2244,7 +2326,7 @@ Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告�
 
 《沙丘3》的服裝設計師透露有靈感來自達賴喇嘛後，中國取消了該片的首映日，目前不清楚它還能不能公映。許多網友一頭霧水，急問「這衣服咋了？」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80254884_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>沙丘3廣告</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80254884_605.jpg&q=75"></div><p align="center"><em>沙丘3廣告</em></p>
 
 廣告上的那身衣服惹禍了？ 圖片來源： picture alliance / AP Photo/Chris Pizzello
 
@@ -2252,7 +2334,7 @@ Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告�
 
 該用戶寫道，微博上出現了關於《沙丘3》「辱華」的討論，但「涉及達賴喇嘛的圖片都掛了，也沒人敢直說究竟提到了誰、說了什麼」。結果，許多網友看得一頭霧水，評論區成了大型猜謎現場：「到底說了啥？……這衣服咋了？」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80266325_605.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>兩名男子，其中一位身穿咖啡色長袍</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80266325_605.jpeg&q=75"></div><p align="center"><em>兩名男子，其中一位身穿咖啡色長袍</em></p>
 
 《沙丘3》劇照：主人公厄崔迪這身衣服的靈感來源於達賴喇嘛的服裝 圖片來源： Warner Bros/Everett Collection/picture alliance
 
@@ -2264,7 +2346,7 @@ Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告�
 
 率先報導此事的《 好萊塢 報導》援引匿名消息人士的話稱，北京方面表示，韋斯特的言論觸及了「紅線」。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/71359310_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名男子在說話</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F71359310_605.jpg&q=75"></div><p align="center"><em>一名男子在說話</em></p>
 
 中國外交部發言人郭嘉昆：達賴喇嘛長期披著宗教外衣，從事反華分裂活動 圖片來源： Johannes Neudecker/dpa/picture alliance
 
@@ -2274,7 +2356,7 @@ Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告�
 
 不過法新社的報導也指出，現在網上仍可購買12月31日在中國正式上映之後場次的《沙丘3》電影票。目前尚不清楚，影片能否如期在中國公映。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80266318_605.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名男子和一名修女</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80266318_605.jpeg&q=75"></div><p align="center"><em>一名男子和一名修女</em></p>
 
 《沙丘3》劇照：主人公厄崔迪同一名修女 圖片來源： Niko Tavernise/Warner Bros/Everett Collection/picture alliance
 
@@ -2283,123 +2365,3 @@ Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告�
 該貼表示，達賴喇嘛「致力於在全人類之間尋求和平」，希望服裝設計師韋斯特「不要道歉，也不要因為其言論而退縮」。
 
 中國官媒《環球時報》則在周日發表的一篇評論中說，「這場風波已經『炸』出了一堆『鬼』。跳得最高的是美國國會眾議院『中國問題特別委員會』 」 。這篇評論也稱，「對於《沙丘3》來說，片方如果珍惜中國市場、珍惜影迷，裝聾作啞是無法矇混過關的」。
-
-
----
-### 德國是歐洲少數禁止循環死亡後器官捐獻的國家，醫生：解禁可增加捐獻者
-
-*2026-12-20 08:17｜Julia Vergin*
-
-德國聯邦議院剛通過器官捐獻「默認同意」制度，但只有腦死亡者才能捐獻器官的規定沒有改變。柏林夏裡特醫院心臟中心拍攝紀錄片，呼籲允許循環死亡（心臟死亡）後捐獻。法國、西班牙等國早已允許，捐獻率遠高於德國。
-
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80201321_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2019年3月20日，德國薩克森州萊比錫大學附屬醫院移植中心正在為受者進行腎髒移植手術（資料圖）。</em></p>
-
-德國禁止循環死亡後的器官捐獻（DCD），這在歐洲是個例外，因此歐洲其他國家的器官捐獻率遠高於德國。 資料圖片 圖片來源： Waltraud Grubitzsch/dpa/picture alliance
-
-（德國之聲中文網）今年4月，拉爾夫‧耶施克（Ralf Jeschke）被空運至柏林夏裡特醫院（Charite）。他突發嚴重腦出血，很快便確定，這位73歲的老人如果沒有維持生命的措施，將無法存活。
-
-耶施克不願在嚴重腦損傷、只能靠人工呼吸維持生命的狀態下毫無意識地活著。他事先立好了預立醫療指示，其中明確寫著，他希望死後捐獻器官。但他未能如願，因為他不符合必要的條件：在德國，只有腦死亡的人才能捐獻器官。
-
-耶施克的故事是紀錄片《器官捐獻：缺了什麼》（Organspende. Was fehlt）的主題。夏裡特醫院的心臟中心——德國心臟中心夏裡特（DHZC）拍攝了這部紀錄片，希望讓公眾瞭解一種在德國仍被禁止的器官捐獻方式，即循環死亡後的 器官捐獻 。
-
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80215158_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年1月21日，在德國柏林，馬爾他救援服務機構（Malteser）的一名工作人員將裝有捐獻器官的冷藏箱搬上運輸車（示範動作）。</em></p>
-
-德國聯邦議院上周三（12月9日）以355票贊成、211票反對、14票棄權，通過了引入「默認同意」制度的法案。 資料圖片 圖片來源： Sebastian Gollnow/dpa/picture alliance
-
-「幾千年來，人們所說的死亡就是循環死亡。」德國心臟中心夏裡特的心臟病專家、重症監護醫生舍恩拉特（Felix Schönrath）說。他負責該院的晚期心力衰竭與移植項目，密切參與器官捐獻前後的病人護理。
-
-死亡的傳統定義是心臟停止跳動。但借助現代醫學，這種死亡如今可以被阻止。生命維持措施和設備可以讓病人的心臟繼續跳動，為器官供氧，就像耶施克的情況一樣。他的大腦嚴重受損，但某些反射功能仍在。
-
-根據耶施克的預立醫療指示，醫生關掉了呼吸機。他的心臟停止跳動；隨後，由於大腦不再得到氧氣供應，他最後的反射功能也消失了。由於腦死亡發生在心臟死亡之後，耶施克的死亡被正式歸類為循環死亡。
-
-舍恩拉特說，腦死亡「是現代醫學的一個概念，是我們醫生設想出來的，用於在重症監護病房裡，當腦功能完全停止時確認死亡已經發生」。這指的是那些同樣在重症監護病房、依賴生命維持措施的病人，但他們的大腦在設備關閉之前就已經不再有任何活動。
-
-腦死亡的診斷是一套嚴格規範的醫療程序，必須由至少兩名專科醫生分別獨立進行。舍恩拉特說：「德國對腦死亡的判定標準規定得非常嚴格，以排除任何濫用的可能。這當然是非常值得歡迎的。」
-
-問題在於，腦死亡很少見。更常見的是像耶施克這樣的情況：預立醫療指示可以要求關閉生命維持措施。這最終當然也會導致腦死亡，但卻排除了器官捐獻的可能。
-
-德國禁止循環死亡後的器官捐獻（DCD），這在歐洲是個例外 。例如在法國、義大利、西班牙和英國，循環死亡後捐獻都是允許的，因此這些國家的器官捐獻率遠高於德國。
-
-據德國器官移植基金會（DSO）統計，去年年底，德國有8202人在等待一個或多個捐獻器官：主要是腎髒，也有肺、心臟、肝髒和胰腺。
-
-去年德國只有985人捐獻了器官，相當於每百萬人中只有11.8名器官捐獻者。
-
-相比之下，法國2024年每百萬居民中有28.6名捐獻者。西班牙在歐洲遙遙領先，每百萬居民中有53.93名捐獻者。當年西班牙一半以上的捐獻器官來自循環死亡者。
-
-瑞士去年的器官捐獻中，近一半是循環死亡後捐獻。自2011年瑞士引入這種捐獻方式以來，捐獻總量增加了50%。
-
-舍恩拉特說，這些國家都有嚴格的規程，在考慮器官捐獻之前必須遵守。「在大多數國家，關閉生命維持措施後必須等待五分鐘。」
-
-舍恩拉特說，這是為了排除心臟自行恢復跳動的任何可能。最多兩分鐘後，就可以確定這個人已經死亡，「所以我們等待的時間是這個的兩倍多」。他補充說，義大利要等20分鐘。
-
-舍恩拉特說，確認循環死亡還有多種不同的診斷程序：測量血壓、檢查呼吸、做心臟超聲和測量心電活動，「以絕對確保血液循環確實已經停止」。
-
-舍恩拉特確信，解除對循環死亡後器官捐獻的禁令，再加上將於2030年1月生效的「默認同意」制度，會讓德國的捐獻者人數增加。
-
-德國聯邦議院上周三（12月9日）以355票贊成、211票反對、14票棄權， 通過了引入「默認同意」制度的法案。 根據新規，凡是生前沒有明確表示反對的成年人，死後都將被視為器官捐獻者；而目前，只有明確表示同意的人才能捐獻器官。法案還需聯邦參議院同意才能生效；聯邦參議院此前已提出過內容相同的法案。在2030年生效之前，政府將開展大規模宣傳。不過，這項改革沒有涉及循環死亡後的器官捐獻，在德國，腦死亡仍是捐獻器官的前提。
-
-但還有另一個問題。這位心臟病專家解釋說：「重症監護病房裡必須有一個團隊來啟動器官捐獻流程。」如果沒有這樣的團隊，就無法捐獻器官。然而，許多重症監護病房已經人手短缺。
-
-德國現行的器官捐獻規定也加劇了捐獻者短缺。
-
-舍恩拉特說：「這意味著一些較小的醫院有時多年都沒有一例器官捐獻。在那裡接受培訓的醫生，從來沒有見過器官捐獻的流程。」
-
-舍恩拉特說，訓練有素的人員不夠，經驗也不夠，這也是醫生在關鍵時刻很難想到器官捐獻、並啟動這一複雜流程的另一個原因。
-
-
----
-### 美國H-1B簽證門檻提高、向高薪人才傾斜 中國留學生求職難上加難
-
-*2026-12-14 09:39｜李媚玲*
-
-2025年以來，美國持續收緊高技能移民政策，H-1B簽證規則接連調整。移民法專家對德國之聲表示，最新調整可能使應屆畢業生和職場新人處於更加不利的地位。面對就業機會減少和留美門檻提高，有受訪者表示，部分留學生已選擇前往加拿大或返回中國尋找機會。
-
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/74110028_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為護照和H-1B簽證申請表</em></p>
-
-面對就業機會減少和留美門檻提高，華人留學生和科技人才將如何規劃自己的職業發展和身份路徑？ 圖片來源： Dado Ruvic/Reuters
-
-（德國之聲中文網）「目前是中國科技類留學生以及初級技術員最灰暗的時刻。」美國社區基督教學院（CCC）院長顧穎瓊博士對德國之聲表示，「因為 美國持續收緊移民政策， 首當其沖的是想在美國找工作的留學生。」
-
-顧穎瓊博士分析稱，目前，計算機行業就業市場緊縮，中國留學生很難得到就業機會，從而申請H1B。「基本沒有入門程序員的機會，科技公司出現大量裁員。西雅圖的幾個高科技公司，包括微軟，亞馬遜，谷歌，以及 Meta 已經收緊了招聘年輕程序員的政策。」他說。
-
-據顧穎瓊觀察，很多中國留學生為此選擇離開 美國 去加拿大工作。「因為加拿大承認美國學歷和工作機會，拿加拿大綠卡比較容易。 回國的也比較多， 但是國內機會也很少，主要原因還是經濟原因，畢竟在美國的學費這麼貴，要想回本其實很難。」他說。
-
-美國勞工部於12月11日公佈最終規則，提高僱主為外籍員工支付的最低薪水標準，尤其是初級職位的薪水門檻上調較為明顯。新規將於2027年2月9日生效，預計將增加企業聘用外國人才的成本，促使僱主重新評估招聘和簽證擔保計畫。
-
-與此同時，美國已經將H-1B抽簽從原來的隨機選擇改為薪水加權機制。職位對應的薪水等級越高，獲得抽簽的權重越大；薪資較低的初級職位則相對處於劣勢。這意味著，美國H-1B制度正在從過去的隨機抽簽，轉向更加優先考慮高薪職位和資深人才的選擇方式。
-
-俄亥俄州立大學法學院移民法教授 César Cuauhtémoc García Hernández 對德國之聲分析稱，通過給予高薪群體優待，川普政府釋放出一個明確的訊號： 它將高收入置於一切之上。這 使得所有希望赴美從事薪資較低工作的人，無論其技能、學歷或能力如何，都處於不利地位。與大型跨國公司中資歷較深的員工相比，年輕勞動者、在大學或其他非營利機構工作的人員，以及那些願意投身初創企業的創業型人才，很可能會處於劣勢。
-
-García Hernández 認為， 川普政府 修改H-1B簽證的獲取與使用規則，其意圖顯而易見：削弱該簽證對美國企業的吸引力；而最終結果是，美國對於那些積極進取的勞動者而言，將不再是一個理想的目的地。這些調整，無論是單獨實施還是綜合起來，都使得通過H-1B簽證赴美變得更加困難，且在獲得簽證後想要留美也變得愈發不易。
-
-「持有H-1B簽證的人群通常受過良好教育、足智多謀且具備很強的就業競爭力。他們中的大多數人之所以來到美國，是因為這裡提供了促進其職業發展和改善生活的良好機遇。如果這一前提不再成立，許多人很可能會另尋他處，去往那些既能接納他們作為個體，又高度重視他們作為勞動者價值的地方。」 García Hernández 說。
-
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78537990_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為川普在簽署行政命令</em></p>
-
-移民法專家指出，川普政府修改H-1B簽證的規則、向高薪人才傾斜，使得希望赴美從事薪資較低工作的人，無論其技能、學歷或能力如何，都處於不利地位。 圖片來源： Jim Watson/AFP
-
-美國政府不僅提高了薪水標準，還加強了對僱主招聘和裁員情況的審查。符合特定條件的大型僱主已經需要繳納額外4000美元的H-1B生物識別出入境系統費用。此外，政府還提出對部分H-1B申請額外收取103,265美元行政成本回收費，目前尚未成為最終規則。這些措施疊加，可能使企業在招聘外國員工時更加謹慎，尤其增加初創企業和中小企業提供H-1B擔保的難度。
-
-曾在美國司法部工作約20年的賓夕法尼亞州立大學迪金森法學院助理教授 Patrick J. Glen 對德國之聲分析稱，目前已「生效」的變更是「按薪資加權的抽簽機制」和提高現行薪水標準要求的規則；其他變更則處於規則制定流程的不同階段，有的僅處於擬議規則階段，相關機構仍在徵求公眾意見。
-
-從宏觀層面來看，政府已轉向更符合程序規範的途徑來推行這些變更，並試圖以此規避某些司法挑戰。此前，政府曾嘗試推行其中幾項變更，包括提高申請費用和調整現行薪水標準要求，但被法院認定為違法，部分原因在於這些嘗試繞過了行政法所要求的程序規範。
-
-從法律角度而言，行政部門在構建H-1B項目方面擁有較大的自由裁量權，並依據法律所賦予的各項授權來推行這些規則或變更。例如，「60天寬限期」以及對「此前已獲批申請給予尊重（deference）」的原則，均由相關行政機構設立，因此該機構也有權將其取消。特別是「尊重既往獲批申請」這一原則，自設立以來歷經多次變動，包括設立、取消、通過政策備忘錄恢復，以及如今川普政府所提出的、經由「公告與徵求意見」程序進行的修訂。
-
-從法定授權的角度來看，提高H-1B申請費用可能面臨最大的法律風險——此前，法院曾以缺乏法定授權為由，否決了當時試圖徵收10萬美元費用的舉措；這一法理邏輯在當前情況下似乎依然適用。
-
-在程序上，政府目前正遵循「公告與徵求意見」的規則制定流程進行操作；此前法院之所以認定之前的費用上調違法，部分原因正是因為當時缺乏這一程序環節。因此，政府目前的做法在程序上是合法的；但即便如此，其新政策仍須經過充分的解釋與論證，不得顯得武斷或反復無常，且必須對所收到的數以萬計的公眾意見給予公平的回應與處理。其直接意圖顯然是將H-1B計畫的重心轉向更高級別的職位，並大幅提高招聘初級至中級職位的成本，使其變得「得不償失」。
-
-與此同時，美國政府正在大力調查涉嫌欺詐的行為，以及在通過H-1B計畫尋求外籍員工之前，未能充分在本土勞動力市場進行招聘嘗試的情況。因此，從某種程度上講，其目的是將重心拉回至美國本土勞動力市場的中低端崗位，同時將H-1B計畫聚焦於薪資更高、經驗更豐富的專業人才。
-
-Glen認為，基於上述意圖，這些變革將使應屆畢業生及處於職業生涯起步階段的人群更難獲得H-1B簽證。整個制度環境將變得對他們不利；如果相關費用確實上調且經受住了法律挑戰，企業恐怕將不願為初級員工承擔這些額外支出。對於目前已持有H-1B簽證的人員，在簽證有效期內尚可維持現狀，但在續簽時可能會遇到困難，因為政策已轉向不再對既往獲批記錄給予「默認認可」（即不再沿用以往的審批慣例）。
-
-至於職業晉升，問題則更為複雜，這些變革可能會對企業的正常營運造成阻礙。以往，企業可以通過H-1B簽證（及後續續簽）引進並培養有潛力的應屆畢業生或新員工，進而幫助他們實現職業晉升，最終甚至可能通過EB-1等途徑獲得永久居留權（綠卡）；而新政策則傾向於僅針對已具備資深經驗的專業人士引進外籍人才。這不僅會影響企業的營運模式，更重要的是，可能會削弱美國對於H-1B計畫所針對的那類專業人才的吸引力。如果美國為企業引進此類人才設置過多的障礙與壁壘，那麼在科技領域，美國恐將面臨落後的風險。
-
-美國政府提出取消H-1B員工失業後的最多60天寬限期，以及取消移民局對既往獲批申請給予的原則性尊重。這意味著，如果相關提案最終實施，員工失業後尋找新僱主的時間可能受到限制，申請H-1B延期時也可能面臨更加嚴格的重新審查。不過，這兩項目前都還沒有正式生效，現行60天寬限期和既往審批規則仍然有效。
-
-對此，康奈爾大學已退休的移民法教授 Stephen Yale-Loehr 對德國之聲分析稱，這些針對H-1B簽證的各項調整綜合在一起，對僱主和雇員都造成了不利影響。許多僱主無力承擔由此產生的新費用以及「現行薪水標準」（prevailing wage）要求；而雇員則擔心，一旦想要跳槽，會變得非常困難。此外，由於這些調整正面臨法律訴訟，局勢存在很大不確定性，這使得僱主在招聘新的H-1B員工時變得十分謹慎。
-
-Stephen表示，跨國公司或許能夠安排員工在海外工作，但規模較小的公司則不具備這種靈活性，因此，這對初創企業造成了嚴重打擊。目前，許多公司都在縮減對H-1B簽證的贊助。
-
-「對於應屆畢業生和職場新人而言，求職前景最為嚴峻。如果公司已經為某位資深專業人士啟動了綠卡申請流程，該員工很可能會選擇留在原公司；但這一過程往往需要數年時間，在此期間，他們很難輕易更換工作。」他說。

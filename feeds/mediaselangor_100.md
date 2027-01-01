@@ -1,3 +1,35 @@
+### 尼泊尔山洪： 2失踪大马人身份经DNA比对确认
+
+*2027-01-01 12:32｜马新社*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/e976fb0b22473355f311a30808afca72.jpg?w=800&ssl=1&quality=75"></div>
+
+（吉隆坡1日马新社讯）去年8月在 尼泊尔山洪灾难 中失踪的 54名大马人 当中，其中两人在事故发生129天后通过脱氧核糖核酸（DNA）比对而确认身份。
+
+马来西亚希望家属团结组织（MASFIH）联合创办人兼发言人玛尼瓦南医生说，据了解，外交部今早已联系2名遇难者的家属，并告知最新进展。
+
+他今日发文告说，尽管如此，为了保护隐私及尊重家属的感受，目前不会公布2名遇难者的身份。
+
+“根据初步向家属传达的讯息，两人的遗体相信已安葬在尼泊尔奇特旺县（Chitwan），不过，家属被告知，外交部仍在等待有关后续程序的进一步消息。
+
+“这包括重新挖掘并处理遗体、移交及运返马来西亚等事宜。”
+
+有鉴于此，玛尼瓦南希望外交部、相关机构及尼泊尔当局继续迅速协调，以厘清及落实所需安排，将上述遗体运回国。
+
+他说，整个过程必须以谨慎、尊重及体恤的态度进行，同时也应定期向家属提供明确及最新的资讯，包括处理进展及预计所需时间。
+
+“保持持续沟通至关重要，以免家属继续忐忑不安，或在毫无确定消息的情况下苦等。
+
+“对家属而言，这不仅是文件处理或遗体运返事宜，而是将他们挚爱的人带回家，致以最后敬意，并在适当的支持与陪伴下，面对这沉痛的事实。”
+
+玛尼瓦南也是在这起事故中，同样被列为失踪者的珂玛蒂雷蒂南的兄长。他说，其他仍在等待挚亲下落的家属，也应继续获得同等的关注与协助。
+
+“MASFIH认为，这项进展是为受影响家属带来明确消息的重要一步。只要仍有家属在等待，MASFIH就会继续努力寻求真相、捍卫家属权益，并协助将他们挚爱的人带回家。”
+
+標籤：尼泊尔、DNA、失踪者
+
+
+---
 ### 雨季未影响雪州住宿需求 度假村民宿预订持续畅旺
 
 *2027-01-01 12:00｜Suhaila Shahrul Annuar*
@@ -1103,34 +1135,6 @@ A组学校将于1月10日开始发放，B组学校则于1月11日发放。
 “我们已经掌握这81辆罗里的资料，并指示全国各地陆交局执法队伍展开行动，采取适当的执法措施。”
 
 標籤：JPJ、路税、豪车
-
-
----
-### 明年聚焦改善民生增收入 安华：致力完成体制改革
-
-*2027-01-01 02:38｜马新社*
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f2af64e478653bedbaf3662ea661b54b.jpg?w=800&ssl=1&quality=75"></div>
-
-（吉隆坡31日讯）首相拿督斯里安华指出，提升人民的生活水平、增加人民收入，以及完成体制改革议程，将成为昌明政府在明年及往后的首要任务之一。
-
-他在脸书发文说，政府将继续协助面对生活成本压力的家庭，为雇员争取更合理的薪酬，以及为年轻人开拓教育、就业和创业机会。
-
-他说：“这依然成为我和整个行政机关的首要任务。迈入2027年及往后的日子，我们的志向必须更加远大。
-
-“除了减轻负担，我们也希望提升人民的生活水平、增加家庭收入，并确保每一名大马人拥有机会创造更美好的未来。”
-
-安华提到，必须完成已启动的体制改革，同时以更严厉和果断的手段打击贪污、纰漏及滥权行为，以确保国家财富真正用于造福人民。
-
-回顾2026年的发展，安华说，尽管面对地缘政治动荡及全球能源危机，但我国仍以稳健的经济表现结束这一年。
-
-他指出，经过3年打造基础和推行改革，政府今年得以把更多经济增长带来的收益，以及国家节省下来的资金回馈人民。
-
-“迈入本届政府任期的最后一年，我和昌明团队决心竭尽所能履行委托，为下一代留下一个更加公平、繁荣及具尊严的马来西亚。我们将继续高瞻远瞩，稳打稳扎。
-
-“祝大家2027年新年快乐。若真主应允，我们将继续为马来西亚及全体人民努力工作。”
-
-標籤：安华、2027年、体制改革
 
 
 ---
@@ -3788,7 +3792,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 <div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_02.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_04.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_04-500x333.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_05.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -4188,13 +4192,13 @@ klang_tourism_19&20：
 
 <div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-22.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-20.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-20-500x333.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-19.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-23.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-25.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-25-500x333.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/S_TOURISMRAWANG-24.jpg?w=800&ssl=1&quality=70"></div>
 

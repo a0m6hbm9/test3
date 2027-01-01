@@ -900,7 +900,7 @@ Pin和阿水的死訊傳出後，引起港人關注與哀悼。但同一時間�
 
 阿占說自己也是這樣：「咩都做咗先囉，雖然好多時都做唔到。以前完全唔想做，但而家會試咗先。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55694552236_904a664e2a_b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55694552236_904a664e2a_b.jpg?w=1200&ssl=1&quality=75"></div>
 
 
 ---

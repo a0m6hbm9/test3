@@ -1,8 +1,72 @@
+### 交警三天执法行动 开出近160张罚单逮捕三人
+
+*2027-01-01 20:23｜黄俊贤*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb8d38a4d5eb4201ee1de08d005f22cd45f03d0b5106a72ce6b262dd90ffef141%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>交警在快速公路上展开三天执法行动，图为警员正在检查一辆被停下的电单车。 （新加坡警察部队提供）</em></p>
+
+交通警局继续严厉执法，在去年12月展开的三天执法行动中检查超过180辆车，开出159张罚单，并逮捕三人。
+
+新加坡警察部队 星期五（1月1日）发文告说， 交警 于2026年12月21日至23日在全岛快速公路上展开三天执法行动。行动中，当局共拦下182辆汽车、电单车等车辆接受检查。
+
+经检查，三名年龄介于22岁至30岁的驾车者因涉嫌不同罪名被捕：一人涉嫌酒后驾驶，一人涉嫌未按时出庭，另一人则涉嫌无照驾驶及驾驶未购买保险的车辆。
+
+当局也在 超速驾驶 等罪名下开出159张罚单，但警方没有透露这些罚单是开给多少名驾车者。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F55719a1d2b24166dd182e0db904a5c1c03626268490262e05b5c89013ec631a7&q=75"></div><p align="center"><em>交警近几个月来固定执法，确保道路上的安全。（新加坡警察部队提供）</em></p>
+
+根据公路交通法令， 酒驾 罪成可被判罚款2000元至1万元、监禁最长12个月，或两者兼施；重犯者可被判罚款5000元至2万元，以及监禁最长两年。违例者还可能被吊销各类别驾照。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F349066282efc9675e6cc4f36eb1c89e9ddbd3157202fd0afe7962c7d23199ea6&q=75"></div><p align="center"><em>交警展开酒驾取缔行动 一晚逮捕两名男驾驶者</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc9956ab84325c563802bf7afccf9be643c058400d282cc374f68aa2568ccf955&q=75"></div><p align="center"><em>超速闯红灯酿淡滨尼夺命车祸 肇事男子判监12年9个月</em></p>
+
+未持有效驾照开车一旦罪成，可被判罚款最高1万元、监禁长达三年，或两者兼施；重犯者可被判罚款最高2万元、监禁最长六年，或两者兼施。涉案车辆也可能被充公。
+
+至于驾驶没有保险的车辆，罪成可被罚款达1000元、监禁最长三个月，或两者兼施。
+
+警方在文告中强调，所有道路使用者都有责任共同维护道路安全。“驾车者在与其他道路使用者共用道路时，必须遵守交通法规，并养成安全驾驶的习惯。”
+
+交警严厉看待一切违反交通法规、危及其他道路使用者安全的行为，并将毫不犹豫地对违例者采取行动。
+
+標籤：民生民声、新加坡警察部队、交警、超速驾驶、酒驾
+
+
+---
+### 新加坡与南共市四创始成员国 全面落实自贸协定
+
+*2027-01-01 20:18｜林伟杰*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8f10854da1583c5d80048bbef235a5780afa0f6b2258f7f349dfb30a07c90560%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>阿根廷、巴西、巴拉圭和乌拉圭于1991年3月签署《亚松森条约》，成立南方共同市场，旨在逐步取消成员国之间的关税壁垒，实现商品、服务、资本和劳动力的自由流动，并制定统一的对外关税。 （档案照片）</em></p>
+
+随着南方共同市场—新加坡自由贸易协定于2027年1月1日在阿根廷正式生效，这项自贸协定已在南方共同市场的四个创始成员国全面落实。
+
+副总理兼能源、贸易及工业部部长（贸易） 颜金勇 星期五（1月1日）在 脸书发文 指出，这是南方共同市场—新加坡自由贸易协定的一个新里程碑。
+
+阿根廷、巴西、巴拉圭和乌拉圭于1991年3月签署《亚松森条约》，成立南方共同市场（MERCOSUR），旨在逐步取消成员国之间的 关税 壁垒，实现商品、服务、资本和劳动力的自由流动，并制定统一的对外关税。
+
+新加坡与这四个经济体在2023年签订自贸协定。自贸协定分别于去年2月1日、3月1日和8月1日，在巴拉圭、乌拉圭和巴西生效，过后只剩下阿根廷未完成核准程序。
+
+颜金勇在贴文中说：“南方共同市场—新加坡自贸协定将加强贸易与投资联系、改善市场准入，并为寻求区域内机遇的企业提供更大的确定性。在全球经济形势日益充满不确定性的背景下，维持开放且值得信赖的经济伙伴关系，对于新加坡的增长与韧性依然至关重要。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F36f7d8e1d2f1baa49b4e89b307d5b4e184c202fd38b9e50d3df547da38ba4eb6&q=75"></div><p align="center"><em>南方共同市场—新加坡自由贸易协定对阿根廷正式生效</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F29870cc5cf4f9d69b9457e1ab7aad98dff8be44d2f9fbf1cd32c2dfee6261f47&q=75"></div><p align="center"><em>新加坡与巴西落实南共市—新加坡自贸协定 降关税促贸易</em></p>
+
+他对这个新里程碑表示欢迎，并期待新加坡与南方共同市场创始成员国之间的联系能进一步加强。
+
+根据贸工部（能源贸工部前身）过往发布的文告，这项自贸协定旨在通过降低关税、建立透明和可预测的投资环境，以及在贸易便利化、政府采购、创业、数码化、可持续发展、粮食供应安全和中小企业发展等领域的合作，深化我国与南美四个经济体的经贸联系。
+
+这项协定是南方共同市场与东南亚国家签署的首份自贸协定。根据协定，南方共同市场成员国将在15年内，逐步取消对新加坡约96%产品的进口关税，其中超过25%的税目会在协定生效后立即取消。此外，协定也将加强双方在卫生检疫及非关税措施方面的合作，进一步提升市场准入。
+
+標籤：自由贸易协定、南美洲、阿根廷、巴西、巴拉圭、乌拉圭、新加坡、颜金勇、能源贸工部、国际贸易
+
+
+---
 ### 人工智能改写职场分工 专家：企业莫忽略初级人才培育
 
 *2027-01-01 20:06｜陆佳丽*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/44302703d63fed9078eb44380b32721a7680dec5c4d9a4798824be48a0887087?w=800&ssl=1&quality=75"></div><p align="center"><em>受访专家说，员工未来除了具备专业知识并善用科技，还须拥有判断与承担责任的能力；企业若只着眼于自动化与裁减人手，忽略初级员工培训，长远来说恐面临资深人才断层。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F44302703d63fed9078eb44380b32721a7680dec5c4d9a4798824be48a0887087%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>受访专家说，员工未来除了具备专业知识并善用科技，还须拥有判断与承担责任的能力；企业若只着眼于自动化与裁减人手，忽略初级员工培训，长远来说恐面临资深人才断层。 （档案照片）</em></p>
 
 人工智能不仅改变了工作由谁来做，也在改写企业招聘与培养人才的方式。受访专家指出，在人工智能普及的时代，员工除了具备专业知识，也须能做出判断和承担责任；而企业若只着眼于自动化，忽略初级员工培训，恐怕未来将缺乏可监督人工智能的资深专业人员。
 
@@ -14,15 +78,15 @@
 
 人力部调查也显示，采用人工智能的企业比率从2026年第一季的21.1%增至第三季的26.6%，人工智能对企业人力安排的影响也日益明显。在采用人工智能的企业中，23.5%重新设计工作岗位，高于第一季的18.9%；19.9%减少招聘，16.1%削减员工人数，分别高于第一季的8.5%和6.2%。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2c2d7bceba09e96cb823651569ccd55fe3de0f357a3660f65fce11241d1b4195?w=800&ssl=1&quality=75"></div><p align="center"><em>本地AI采纳率攀升 企业拟减招聘缩人手</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2c2d7bceba09e96cb823651569ccd55fe3de0f357a3660f65fce11241d1b4195&q=75"></div><p align="center"><em>本地AI采纳率攀升 企业拟减招聘缩人手</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1a112e3e262fbac3418a876354da38a8a2baf58db531406a4b6de406c0f60521?w=800&ssl=1&quality=75"></div><p align="center"><em>裁员人数连增五季 白领空缺半年减近6000</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1a112e3e262fbac3418a876354da38a8a2baf58db531406a4b6de406c0f60521&q=75"></div><p align="center"><em>裁员人数连增五季 白领空缺半年减近6000</em></p>
 
 人力资源公司仁立国际执行董事梁昌国博士受访时说，在人工智能可处理重复性工作、资料分析和知识检索的当下，专业人员的价值更取决于他们能否判断资料是否可靠、如何应用这些资料，以及为决定承担责任。
 
 他认为，企业不能一方面要求毕业生入职后立即具备工作能力，另一方面却不让他们累积所需的初级工作经验。他强调，企业应让某些工作自动化，而不是将人才培养的过程也自动化，否则未来可能缺乏能够监督人工智能应用的资深专业人员。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0982bc75854da41fd3b0f2b0a9cafecd8607f58f078395257b124659135637ce?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0982bc75854da41fd3b0f2b0a9cafecd8607f58f078395257b124659135637ce&q=75"></div>
 
 陈志强注意到，初级专业人员、经理、执行人员及技师职位空缺持续减少，从2024年12月的3万4600个，降至2025年12月的3万2500个，再减至2026年9月的3万个，不到两年减少约13%。
 
@@ -40,7 +104,7 @@
 
 *2027-01-01 19:49｜李国豪*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1ee3c9666bdc5ba57d7e5a349af801aa67a12fedc57672b34fd708c6a064319e?w=800&ssl=1&quality=75"></div><p align="center"><em>近年来，新加坡人的社交圈子有逐渐缩小的趋势。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1ee3c9666bdc5ba57d7e5a349af801aa67a12fedc57672b34fd708c6a064319e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>近年来，新加坡人的社交圈子有逐渐缩小的趋势。 （档案照片）</em></p>
 
 总统 尚达曼 元旦前夕在2027 新年献词 中，呼吁新加坡人“放慢脚步”，多和有不同人生阅历、走过不同道路的人结识，通过扩大社交圈子，拼凑出更完整的自己，让社会更凝聚团结。
 
@@ -52,9 +116,9 @@
 
 全国青年理事会的调查数据也显示，自认“没有亲密朋友”的青年比率，从2013年的4%翻倍至2022年的8%，并在2025年继续维持在这一水平。拥有超过五名挚友的青年比率，也从26%跌至16%。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c8af012f72b4f4ad554f0482699ab3517c331df3876ff91a1a7077b6aa770266?w=800&ssl=1&quality=75"></div><p align="center"><em>尚达曼总统新年献词：放慢脚步认识彼此 唯有团结才能强大</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc8af012f72b4f4ad554f0482699ab3517c331df3876ff91a1a7077b6aa770266&q=75"></div><p align="center"><em>尚达曼总统新年献词：放慢脚步认识彼此 唯有团结才能强大</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d2c9f8a99ad1f59bf47ece24881e9d2abc0d28faf6396fcba0941b244cd67da7?w=800&ssl=1&quality=75"></div><p align="center"><em>【红蚂蚁】2027年可能“超级诡异” 但新加坡也见过不少风浪</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd2c9f8a99ad1f59bf47ece24881e9d2abc0d28faf6396fcba0941b244cd67da7&q=75"></div><p align="center"><em>【红蚂蚁】2027年可能“超级诡异” 但新加坡也见过不少风浪</em></p>
 
 尽管一个人有没有朋友，朋友多不多，看似是非常个人的事，但实际上与整体社会的发展、凝聚力、团结程度，乃至韧性息息相关。
 
@@ -68,7 +132,7 @@
 
 倘若有更多人愿意踏出第一步，主动结识不同背景的人，对新加坡这个多元社会而言，才会有更多消弭无形隔阂，为社会团结注入力量的契机。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d2c9efa532c52f92d7a2963a03d0e054af7e86cc74ebcfbd333659ed82ea35c9?w=800&ssl=1&quality=70"></div><p align="center"><em>尚达曼在新年献词中呼吁国人扩大社交圈子。（视频截图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd2c9efa532c52f92d7a2963a03d0e054af7e86cc74ebcfbd333659ed82ea35c9&q=75"></div><p align="center"><em>尚达曼在新年献词中呼吁国人扩大社交圈子。（视频截图）</em></p>
 
 多交朋友除了对社会发展有正向意义，对促进个人身心健康同样不可或缺。
 
@@ -82,7 +146,7 @@
 
 杜克—新加坡国立大学医学院 的一项研究也点出，独居年长者出现抑郁症状的比例较高。由于他们没有与家人同住，因此更需要相对完整的社交网络，如朋友、前同事，以及邻居的日常支持来弥补这一空缺。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8e9f160b7444902178f33956f1d793d4f879ac2f7120cdd8a2bea3cc1cc4e099?w=800&ssl=1&quality=75"></div><p align="center"><em>年长者保持社交活跃，有助于降低失智风险。（档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8e9f160b7444902178f33956f1d793d4f879ac2f7120cdd8a2bea3cc1cc4e099&q=75"></div><p align="center"><em>年长者保持社交活跃，有助于降低失智风险。（档案照片）</em></p>
 
 如此看来，无论是血气方刚的年轻人，抑或是安享晚年的年长者，人际连结都是身心健康的重要支撑。
 
@@ -98,7 +162,7 @@
 
 *2027-01-01 19:34｜李嘉敏*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fb80fe624505c957e49aee9f39d94e96ea0a47cf0478614fe7cd2dcff54fb631?w=800&ssl=1&quality=75"></div><p align="center"><em>戴利娅星期五（1月1日）零时零分在国大医院诞下男婴扎比尔，重2.733公斤。这是她与丈夫祖尔凯里的第一个孩子。 （邝启聪摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffb80fe624505c957e49aee9f39d94e96ea0a47cf0478614fe7cd2dcff54fb631%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>戴利娅星期五（1月1日）零时零分在国大医院诞下男婴扎比尔，重2.733公斤。这是她与丈夫祖尔凯里的第一个孩子。 （邝启聪摄）</em></p>
 
 2027年新年钟声一响，元旦宝宝在国立大学医院呱呱落地。原本计划与亲友一起跨年的夫妻，没想到最终在产房迎接新年。
 
@@ -110,9 +174,9 @@
 
 性格开朗的夫妻俩受访时有说有笑，初为人父的祖尔凯里抱起刚出生的儿子颇为娴熟。原来，他正通过职业转换计划（Career Conversion Programme），在新加坡国立大学修读护理学士课程，预计今年8月毕业。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/89d8e648a79ab3b2ba8ff4bf7156379c1233acb8c7fd9e4d638f7c9445b98ef2?w=800&ssl=1&quality=75"></div><p align="center"><em>跨年夜喜迎二胎 骆建佑晒照报喜</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F89d8e648a79ab3b2ba8ff4bf7156379c1233acb8c7fd9e4d638f7c9445b98ef2&q=75"></div><p align="center"><em>跨年夜喜迎二胎 骆建佑晒照报喜</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/445c51fe5f9d887f64d422a6e05a70b11de91b57e99ce1c96997e28e12e05929?w=800&ssl=1&quality=75"></div><p align="center"><em>跨年倒数迎接2027年 全岛多处放烟花庆新年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F445c51fe5f9d887f64d422a6e05a70b11de91b57e99ce1c96997e28e12e05929&q=75"></div><p align="center"><em>跨年倒数迎接2027年 全岛多处放烟花庆新年</em></p>
 
 祖尔凯里说：“巧合的是，我不久前刚修完有关妇女与儿童健康的课程，正好能把学校学到的理论付诸实践。”
 
@@ -126,7 +190,7 @@
 
 康生医院的首名元旦宝宝薛毅安比预产期迟了八天，才于元旦凌晨1时52分通过自然分娩出生，重3.34公斤。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/43104c69441ae1654c4b2a09fec18718782bc5e4839da7479223229e2f86f730?w=800&ssl=1&quality=75"></div><p align="center"><em>康生医院的首名元旦宝宝薛毅安比预产期迟了八天，才于元旦凌晨1时52分自然分娩出生，重3.34公斤。林凯薇与薛理煌原本计划与儿子庆祝圣诞，没想到最终在新年的第一天迎来家庭新成员。（邝启聪摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F43104c69441ae1654c4b2a09fec18718782bc5e4839da7479223229e2f86f730&q=75"></div><p align="center"><em>康生医院的首名元旦宝宝薛毅安比预产期迟了八天，才于元旦凌晨1时52分自然分娩出生，重3.34公斤。林凯薇与薛理煌原本计划与儿子庆祝圣诞，没想到最终在新年的第一天迎来家庭新成员。（邝启聪摄）</em></p>
 
 同为34岁的公务员林凯薇与市场研究员薛理煌相恋15年，约两年前结婚，薛毅安是他们的第一个孩子。
 
@@ -158,7 +222,7 @@
 
 *2027-01-01 18:53｜黄俊贤*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e31a397423a46c15754cc8d6f9b8bcf3372700f931911d5dc943ae9b2d98a720?w=800&ssl=1&quality=75"></div><p align="center"><em>政府开源科技部产品经理郑博鸿（左）和 产品设计师陈菲希望通过Scam Vaccine计划，让公众更早熟悉新型诈骗手法，从而对诈骗“免疫”。 （唐家鸿摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe31a397423a46c15754cc8d6f9b8bcf3372700f931911d5dc943ae9b2d98a720%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>政府开源科技部产品经理郑博鸿（左）和 产品设计师陈菲希望通过Scam Vaccine计划，让公众更早熟悉新型诈骗手法，从而对诈骗“免疫”。 （唐家鸿摄）</em></p>
 
 如果接到自称银行职员或警员的电话，声称你的银行户头涉及诈骗案件，要求你配合调查，你会如何应对？面对对方不断追问个人资料，甚至施压要求采取行动，你能否及时识破骗局？
 
@@ -170,9 +234,9 @@
 
 计划的产品设计师陈菲解释说，在上述马拉松期间，团队曾测试一项假冒政府官员诈骗情境。当时，参与者先接到一通自称银行职员的来电，随后再通过WhatsApp与一名假冒新加坡警察部队的警员互动。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/12b27267341c3a6183d81b049165f7fa0a6d9b433327db86bd3fde4979901f26?w=800&ssl=1&quality=75"></div><p align="center"><em>警方来电划一为6000 0999 助公众辨真伪防诈骗</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F12b27267341c3a6183d81b049165f7fa0a6d9b433327db86bd3fde4979901f26&q=75"></div><p align="center"><em>警方来电划一为6000 0999 助公众辨真伪防诈骗</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2f8819c1038d9a9b27d07936f153902f347b333def8b15ddd4b150fd43a690a0?w=800&ssl=1&quality=75"></div><p align="center"><em>在线平台须加强反诈措施 包括落实更严格用户验证</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2f8819c1038d9a9b27d07936f153902f347b333def8b15ddd4b150fd43a690a0&q=75"></div><p align="center"><em>在线平台须加强反诈措施 包括落实更严格用户验证</em></p>
 
 “共有21名年龄介于23至67岁的人士参与试验。13人几乎立即停止互动，七人继续与骗子交流，但最终没有上当。至于最后一人则是‘上当’，按照对方要求，点击模拟链接。所有参与者都表示，愿意再次参加类似体验。”
 
@@ -180,9 +244,9 @@
 
 这两项体验设有互动限制，对话最多进行12次回复或三分钟，参与者也可以随时结束。团队提醒公众不要使用真实个人资料，遇到对方询问姓名、身份证号码或银行资料时，可使用虚构资料回应。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a5870d78de2594cb8582c9158138c6851a7e87d9f9755f2f163184d3696a9ea8?w=800&ssl=1&quality=75"></div><p align="center"><em>团队在网站模拟冒充银行职员骗子打来的电话，让公众了解骗子话术。（ScamVaccine网站截图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa5870d78de2594cb8582c9158138c6851a7e87d9f9755f2f163184d3696a9ea8&q=75"></div><p align="center"><em>团队在网站模拟冒充银行职员骗子打来的电话，让公众了解骗子话术。（ScamVaccine网站截图）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/589a69c68e4c38cc51778f313ef44353a7f45251bcb075d070b517ceef9d35d1?w=800&ssl=1&quality=75"></div><p align="center"><em>现有的模拟场景可让公众尝试与假警员通过文字对话，学习如何应付他们的招数。（ScamVaccine网站截图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F589a69c68e4c38cc51778f313ef44353a7f45251bcb075d070b517ceef9d35d1&q=75"></div><p align="center"><em>现有的模拟场景可让公众尝试与假警员通过文字对话，学习如何应付他们的招数。（ScamVaccine网站截图）</em></p>
 
 陈菲也说，公众若登记参与正式计划，不会事先获知模拟诈骗何时发生、通过什么渠道进行，以及会遇到哪一种诈骗情境。“一切都将尽可能还原真实场景，让参与者体验最真实的‘诈骗’，从而看他们如何反应。”
 
@@ -202,23 +266,23 @@
 
 *2027-01-01 18:13｜傅丽云*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/400b060f964c67ec33fecc1bcf6d491c392a539e2dad7e400bbcb67e9198bb0e?w=800&ssl=1&quality=75"></div><p align="center"><em>设在武吉班让万吉市场的吸烟亭启用约四个月以来，平日每天收集逾300个烟蒂，周末每天更超过700个。 （曾坤顺摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F400b060f964c67ec33fecc1bcf6d491c392a539e2dad7e400bbcb67e9198bb0e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>设在武吉班让万吉市场的吸烟亭启用约四个月以来，平日每天收集逾300个烟蒂，周末每天更超过700个。 （曾坤顺摄）</em></p>
 
 武吉班让首个吸烟亭自2026年9月启用以来，平日每天收集逾300个烟蒂，周末每天更超过700个。由于使用情况理想，武吉班让计划2027年再增设两个特定吸烟区。
 
 为减少二手烟对居民的困扰，一些市镇近年来陆续设立特定吸烟区（Designated Smoking Point），鼓励吸烟者集中在指定地点抽烟。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/16bca711800d478f3b4757b8fbf2c29e94cc58927ca8a57fe64c8f64e6c063cb?w=800&ssl=1&quality=75"></div><p align="center"><em>武吉班让首个特定吸烟区设在万吉市场第259座的金山岭和德天咖啡店旁。受访居民认为，吸烟者有了固定的去处，食客用餐时也少受二手烟困扰。（曾坤顺摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F16bca711800d478f3b4757b8fbf2c29e94cc58927ca8a57fe64c8f64e6c063cb&q=75"></div><p align="center"><em>武吉班让首个特定吸烟区设在万吉市场第259座的金山岭和德天咖啡店旁。受访居民认为，吸烟者有了固定的去处，食客用餐时也少受二手烟困扰。（曾坤顺摄）</em></p>
 
 特定吸烟区是由社区主导的举措。除了武吉班让，女皇镇也已试设首个吸烟亭。大巴窑两个吸烟区的使用率仍偏低，部分吸烟者依旧在组屋附近其他地方抽烟。至于较早推行这项措施的义顺南，则正考虑翻新现有设施。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/072dbf3033cf94fb5f73ae38b8a8768b0374ec2f0ddb90fdd10c2a2602b7d1dc?w=800&ssl=1&quality=75"></div><p align="center"><em>万吉市场首个吸烟亭设在第259座的金山岭和德天咖啡店旁。第二个吸烟亭计划设在第257座的两家咖啡店附近，预计2027年下半年建成。（曾坤顺摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F072dbf3033cf94fb5f73ae38b8a8768b0374ec2f0ddb90fdd10c2a2602b7d1dc&q=75"></div><p align="center"><em>万吉市场首个吸烟亭设在第259座的金山岭和德天咖啡店旁。第二个吸烟亭计划设在第257座的两家咖啡店附近，预计2027年下半年建成。（曾坤顺摄）</em></p>
 
 武吉班让议员 连荣华 告诉《联合早报》，2027年计划增设的两个吸烟区，一个设在法嘉购物中心旁，预计今年3月随购物中心的改建与增建工程一并竣工；另一个计划设在万吉市场第257座的两个咖啡店附近，目前仍在物色合适地点，预计今年下半年建成。
 
 武吉班让现有的吸烟亭设在万吉市场第259座的金山岭和德天咖啡店旁，占地约9平方米，内设长凳、按需启动的送风风扇和烟蒂桶。外围装有隔板，以减少烟雾飘散。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/73e5b452b959234691f76880c1bca8864a565b2be3807244331e2b9a60208e14?w=800&ssl=1&quality=75"></div><p align="center"><em>医院禁烟告示旁 大批烟客吞云吐雾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F73e5b452b959234691f76880c1bca8864a565b2be3807244331e2b9a60208e14&q=75"></div><p align="center"><em>医院禁烟告示旁 大批烟客吞云吐雾</em></p>
 
 连荣华坦言，起初有些人不看好这项措施，质疑吸烟者是否愿意到亭内抽烟。不过，从每天收集到的烟蒂数量来看，吸烟亭的使用情况相当理想。
 
@@ -230,7 +294,7 @@
 
 这是女皇镇目前唯一的特定吸烟区。由于启用不久，市镇会仍在评估成效和公众反应。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8c6b487fe1f16b6092028c40cdedcfdfbab6bcd8e3224f22d5de2619b4b696c2?w=800&ssl=1&quality=50"></div><p align="center"><em>女皇镇首个特定吸烟区去年12月1日试行启用，设在人流量较大的ABC砖厂巴刹与熟食中心附近。（曾坤顺摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8c6b487fe1f16b6092028c40cdedcfdfbab6bcd8e3224f22d5de2619b4b696c2&q=65"></div><p align="center"><em>女皇镇首个特定吸烟区去年12月1日试行启用，设在人流量较大的ABC砖厂巴刹与熟食中心附近。（曾坤顺摄）</em></p>
 
 蔡瑞隆说，市镇会将继续观察吸烟亭的使用情况，收集居民和公众的反馈，并在评估过程中征询 国家环境局 的意见。日后是否增设吸烟点，将视试点成效而定。
 
@@ -238,7 +302,7 @@
 
 这两个吸烟区是“再创我们的家园”（Remaking Our Heartland）计划的一部分，应工作委员会的要求，在征询环境局意见后设立。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/61c8c2e2cf6f463b58d0085b979565db9fea694e1623848a38f77231e594d8ce?w=800&ssl=1&quality=50"></div><p align="center"><em>大巴窑目前设有两个特定吸烟区，图为2024年设在大巴窑4巷第92座和第93座组屋之间的吸烟区。（曾坤顺摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F61c8c2e2cf6f463b58d0085b979565db9fea694e1623848a38f77231e594d8ce&q=35"></div><p align="center"><em>大巴窑目前设有两个特定吸烟区，图为2024年设在大巴窑4巷第92座和第93座组屋之间的吸烟区。（曾坤顺摄）</em></p>
 
 蔡引舟说，他接到的居民反馈主要涉及住宅、走道和商店附近的二手烟问题。不过据观察，两个吸烟区的使用率仍偏低，一些吸烟者依旧在组屋附近其他地方抽烟，“目前没有增设吸烟区的计划”。
 
@@ -258,7 +322,7 @@
 
 她也指出，增设吸烟区须审慎考虑，以免无意中使吸烟行为正常化，尤其是在青少年当中。如果选址不当，也可能导致公众更多接触二手烟。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/08f0fcb1cec04118361c74ea7f51ec881a3a7953f068f40f5762580367964de0?w=800&ssl=1&quality=75"></div><p align="center"><em>万吉市场的吸烟亭占地约9平方米，内设长凳、按需启动的送风风扇和烟蒂桶。外围设有隔板，减少烟雾飘散。（曾坤顺摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F08f0fcb1cec04118361c74ea7f51ec881a3a7953f068f40f5762580367964de0&q=75"></div><p align="center"><em>万吉市场的吸烟亭占地约9平方米，内设长凳、按需启动的送风风扇和烟蒂桶。外围设有隔板，减少烟雾飘散。（曾坤顺摄）</em></p>
 
 每天早上，82岁的赖清利都会到武吉班让万吉市场的德天咖啡店与朋友喝咖啡。过去，烟瘾一来，他就得找个露天的地方抽烟，还得留意是否身处禁烟区，免得一不小心触法。
 
@@ -286,7 +350,7 @@
 
 *2027-01-01 18:00｜吴佳芸*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/29a4244f8b02ebda3fa40266fbbf07b1f452e4811a95ce26f26d61389df9be7c?w=800&ssl=1&quality=75"></div><p align="center"><em>44岁的刘锦发（左）2019年创办ShareLah，如今是本地仅存的共享雨伞服务商。2026年中，他找来有创业经验的黄依祈（右）加入团队出任首席执行官，期许借着小小的租伞点，撑起大大的“共享”。 （唐家鸿摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F29a4244f8b02ebda3fa40266fbbf07b1f452e4811a95ce26f26d61389df9be7c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>44岁的刘锦发（左）2019年创办ShareLah，如今是本地仅存的共享雨伞服务商。2026年中，他找来有创业经验的黄依祈（右）加入团队出任首席执行官，期许借着小小的租伞点，撑起大大的“共享”。 （唐家鸿摄）</em></p>
 
 “新加坡人不是不愿意还伞，而是伞架还不够多。”
 
@@ -298,15 +362,15 @@
 
 同一时期，共和理工学院学生策划的共享雨伞计划“Sharella”，2017年首次在三巴旺推出，随后扩展至全岛多地。然而，这项计划过后却频频传出借伞人不归还、基层组织掏钱补伞的新闻。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/51bf01549a69be34197c3c2503e8bcb62406ffaf814107ef914e7fb6f5d4bc09?w=800&ssl=1&quality=75"></div><p align="center"><em>巴士司机大雨中帮乘客撑伞浑身湿透 公众赞暖心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F51bf01549a69be34197c3c2503e8bcb62406ffaf814107ef914e7fb6f5d4bc09&q=75"></div><p align="center"><em>巴士司机大雨中帮乘客撑伞浑身湿透 公众赞暖心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fbbea76944d008cea2b5ee1827c75e4a1df731dd6b6d245429c0deb9f7d4aee1?w=800&ssl=1&quality=75"></div><p align="center"><em>温伟中：让更多共享体验凝聚“我们”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffbbea76944d008cea2b5ee1827c75e4a1df731dd6b6d245429c0deb9f7d4aee1&q=75"></div><p align="center"><em>温伟中：让更多共享体验凝聚“我们”</em></p>
 
 刘锦发希望低价出租能改变现状。“网上的留言说，新加坡人不愿意还伞，不像日本人有素养。但换个角度想，把伞带回家后，下回出门如果没下雨，很少人会特地带着伞回到指定地点归还。”
 
 他相信，只要归还点够多，且靠近住家和公司，人们就会更积极还伞。“不过，总会有人想贪小便宜。所以要收费，让大家知道不还伞就会被罚款。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b583b14277a0b8272f8c85d72703eb0603549345de88a34809c390dc4ec0a951?w=800&ssl=1&quality=75"></div><p align="center"><em>36岁的黄依祈（左）加入ShareLah出任首席执行官，首个项目是研发新的租伞机（两人中间），让未来的注册用户无须下载应用，可按次付费租借雨伞。创办人刘锦发（右）希望在2027年将规模扩大至全岛100个租伞点。（唐家鸿摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb583b14277a0b8272f8c85d72703eb0603549345de88a34809c390dc4ec0a951&q=75"></div><p align="center"><em>36岁的黄依祈（左）加入ShareLah出任首席执行官，首个项目是研发新的租伞机（两人中间），让未来的注册用户无须下载应用，可按次付费租借雨伞。创办人刘锦发（右）希望在2027年将规模扩大至全岛100个租伞点。（唐家鸿摄）</em></p>
 
 经历多次摸索，刘锦发决定只收取2元注册费，48小时后可付2元续租三天。若逾期不还，则扣除15元押金，归还后可退款。“定价不能太高，雨伞毕竟是低价商品，罚金只是为了鼓励按期归还。”
 
@@ -320,7 +384,7 @@
 
 黄依祈说：“租伞机并不纯粹是个摆放雨伞的机器，更是一个空间，未来可以提供充电宝等其他共享服务。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/068d7bbf90201be5e54ed354f26dff7f474d705d21008e7f115393970769bc16?w=800&ssl=1&quality=75"></div><p align="center"><em>ShareLah去年与公共交通业者新捷运达成合作协议，滨海市区线武吉班让站的三个出口处都有租伞点。（吴佳芸摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F068d7bbf90201be5e54ed354f26dff7f474d705d21008e7f115393970769bc16&q=75"></div><p align="center"><em>ShareLah去年与公共交通业者新捷运达成合作协议，滨海市区线武吉班让站的三个出口处都有租伞点。（吴佳芸摄）</em></p>
 
 《联合早报》记者在12月中旬一个雨天走访武吉班让地铁站出口处，在ShareLah租伞点待了30分钟无人问津。但客观来看，服务正逐渐起步，这家公司目前已累积5000多名用户，有半数是过去一年新增的。
 
@@ -332,11 +396,11 @@
 
 社区层面， 惹兰加由居民联系网约四个月前在两个巴士站提供雨伞 ，记者12月底走访时，只见两个空伞架。住附近的两名女佣说，已有一段时间没看到伞架里有伞。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c8ebf8369f508198d090b9e891d295923a13aca34fda4b066734297c283fa96d?w=800&ssl=1&quality=75"></div><p align="center"><em>惹兰加由区去年9月间在区内两个巴士站各摆放一个伞架推行共享雨伞计划（左）。议员黄志明（总理公署部长）在脸书发文，说社区落实了居民的好主意，让大家共同“风雨无阻”，并呼吁居民“用后归还”，“也欢迎贡献出家里多出的伞与邻居共享”。记者12月底走访同个地点（右），只剩下空架子，附近居民也说已久未见伞架里有伞。（取自黄志明脸书／吴佳芸摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc8ebf8369f508198d090b9e891d295923a13aca34fda4b066734297c283fa96d&q=75"></div><p align="center"><em>惹兰加由区去年9月间在区内两个巴士站各摆放一个伞架推行共享雨伞计划（左）。议员黄志明（总理公署部长）在脸书发文，说社区落实了居民的好主意，让大家共同“风雨无阻”，并呼吁居民“用后归还”，“也欢迎贡献出家里多出的伞与邻居共享”。记者12月底走访同个地点（右），只剩下空架子，附近居民也说已久未见伞架里有伞。（取自黄志明脸书／吴佳芸摄）</em></p>
 
 吉丰（Keat Hong）居民联系网2022年在蔡厝港第483座组屋底层试行共享雨伞 ，如今空铁架仍在原地，公告已撤，旁边的废弃花瓶里还摆着一把坏伞。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0c612311834b2f4418f9f1a4a44d7411c786f78b2f6a14b079085d6a71c0dcbc?w=800&ssl=1&quality=75"></div><p align="center"><em>蔡厝港区吉丰第九区居民联系网2022年在第483座组屋底层添加雨伞架和共享雨伞。时隔四年，原本满是两眼红色雨伞的铁架（左），如今空空如也（右），“共享雨伞”公告已撤走，旁边还多出一个废弃花瓶和坏掉的伞。（取自吉丰第九区居民联系网脸书／吴佳芸摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0c612311834b2f4418f9f1a4a44d7411c786f78b2f6a14b079085d6a71c0dcbc&q=75"></div><p align="center"><em>蔡厝港区吉丰第九区居民联系网2022年在第483座组屋底层添加雨伞架和共享雨伞。时隔四年，原本满是两眼红色雨伞的铁架（左），如今空空如也（右），“共享雨伞”公告已撤走，旁边还多出一个废弃花瓶和坏掉的伞。（取自吉丰第九区居民联系网脸书／吴佳芸摄）</em></p>
 
 蔡厝港居民颜春花（77岁，退休者）感叹：“有人心善放伞出来，别人拿了却不还。即使收费也有人钻空子，比如说伞坏了要退钱，最后还不归还......这种事情还是要看人心。”
 
@@ -348,7 +412,7 @@
 
 *2027-01-01 17:03｜王辉雯*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/06b892c5abb5fa3d35322840d2305aa8fbff1d9a767212713f325f0065521139?w=800&ssl=1&quality=75"></div><p align="center"><em>Live Nation宣布，位于乌节路、可容纳3000人的新场馆“Grange House”将于2027年年中开业。 （Live Nation提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F06b892c5abb5fa3d35322840d2305aa8fbff1d9a767212713f325f0065521139%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>Live Nation宣布，位于乌节路、可容纳3000人的新场馆“Grange House”将于2027年年中开业。 （Live Nation提供）</em></p>
 
 随着亚洲区域尤其是东南亚可供举办大型活动的地点，如泰国首都曼谷、菲律宾首都马尼拉不断加建 演唱会 场馆或给予主办方各种优惠补贴，各大城市抢夺全球顶级IP和盛事活动主办权的竞争已日趋白热化。
 
@@ -358,13 +422,13 @@
 
 郭特伊直言，新加坡拥有国际一流的机场和航线衔接、可靠的专业场地与本地执行团队，加上完善的餐饮住宿与零售配套，以及举办大型国际演出的丰富经验等，但毕竟本土人口仅约600万，市场规模也有限，因此在向国际主办方推介时，必须将新加坡清楚定位为“东南亚的跳板与枢纽”。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6c7626430d700b95ac68a39608498eb7af892a40fc3a2d4adf0da0ed60298d6f?w=800&ssl=1&quality=75"></div><p align="center"><em>Live Nation宣布，位于乌节路、可容纳3000人的新场馆“Grange House”将于2027年年中开业。（Live Nation提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6c7626430d700b95ac68a39608498eb7af892a40fc3a2d4adf0da0ed60298d6f&q=75"></div><p align="center"><em>Live Nation宣布，位于乌节路、可容纳3000人的新场馆“Grange House”将于2027年年中开业。（Live Nation提供）</em></p>
 
 为保持竞争力，新加坡正在加速补齐硬件上的缺口。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3b904ae16429c409a650626a362ac98dc7d62a3f16e6bd3b69760fbc6a474a7f?w=800&ssl=1&quality=75"></div><p align="center"><em>旅游局成功打造“全城狂欢”模式 新加坡未来演出收益离不开营造“现场感”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3b904ae16429c409a650626a362ac98dc7d62a3f16e6bd3b69760fbc6a474a7f&q=75"></div><p align="center"><em>旅游局成功打造“全城狂欢”模式 新加坡未来演出收益离不开营造“现场感”</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d24a7ba343649443d8556a4609c80d94f6efe17298b308e81429e79657b4f99f?w=800&ssl=1&quality=75"></div><p align="center"><em>BTS演唱会掀人潮嘉龙威餐饮一位难求 歌迷热情不减席地用餐换纪念品</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd24a7ba343649443d8556a4609c80d94f6efe17298b308e81429e79657b4f99f&q=75"></div><p align="center"><em>BTS演唱会掀人潮嘉龙威餐饮一位难求 歌迷热情不减席地用餐换纪念品</em></p>
 
 除了现有的 国家体育场 与室内体育馆，未来几年将陆续迎来三座新场馆：
 
@@ -382,7 +446,7 @@
 
 *2027-01-01 16:51｜王辉雯*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a2d2ca25e1b5fd58721cbe65ffb920471e61929c4089f183ba11431e1325bf34?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国天团BTS在国家体育场连开四场、创下除韩日外亚洲最长一站的纪录，吸引海外购票量逾10万张。 （郑一鸣摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa2d2ca25e1b5fd58721cbe65ffb920471e61929c4089f183ba11431e1325bf34%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>韩国天团BTS在国家体育场连开四场、创下除韩日外亚洲最长一站的纪录，吸引海外购票量逾10万张。 （郑一鸣摄）</em></p>
 
 从圣淘沙的粉丝路跑、夜店Zouk的主题派对，到国家美术馆的艺术步道，2026年12月的新加坡，几乎到处都能看到 防弹少年团 （BTS）的印记。
 
@@ -394,9 +458,9 @@
 
 郭特伊说，2024年 泰勒丝 演唱会带来的“独家效应”曾为新加坡创造旅游高峰，也让外界频频追问：新加坡能否复制下一个巨星神话？
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b11a75552329acb286b45f6a740f6ca6f719d504b92c282f14599c1368de367c?w=800&ssl=1&quality=75"></div><p align="center"><em>全球城市抢夺顶级品牌方和盛事主办权 狮城将添三新场馆补齐硬件缺口</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb11a75552329acb286b45f6a740f6ca6f719d504b92c282f14599c1368de367c&q=75"></div><p align="center"><em>全球城市抢夺顶级品牌方和盛事主办权 狮城将添三新场馆补齐硬件缺口</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/9399d8af1a6f04bfa89ec0a08d812ebd4a9a2a34b1589fea02ec18e8d5b346ff?w=800&ssl=1&quality=75"></div><p align="center"><em>BTS光顾过的商家 粉丝跟风消费</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F9399d8af1a6f04bfa89ec0a08d812ebd4a9a2a34b1589fea02ec18e8d5b346ff&q=75"></div><p align="center"><em>BTS光顾过的商家 粉丝跟风消费</em></p>
 
 她认为，全球顶级巨星数量有限，且消费者喜好高度分化，“我们不能把所有鸡蛋放在同一个篮子里，关键永远在于多元化”。
 
@@ -422,83 +486,11 @@
 
 
 ---
-### 强厄尔尼诺未致本地骨痛热症暴发 2026年病例跌8% 创七年最低纪录
-
-*2027-01-01 16:30｜周岳翔*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b2577bf0f83770430ef31442a0806e5a8501b73a019c7387c3b1fabedf3f290b?w=800&ssl=1&quality=75"></div><p align="center"><em>受访专家认为，在强厄尔尼诺现象下，本地骨痛热症病例2026年仍维持低位，这主要归功于伊蚊绝育计划。 （档案照片）</em></p>
-
-新加坡 骨痛热症 病例2026年共有3701起，比前一年减少8%，连续第二年下跌，并创下七年来最低纪录。
-
-受访专家认为，去年病例下跌属于正常波动；更值得注意的是，在强 厄尔尼诺现象 下，本地病例仍维持低位，这主要归功于伊蚊绝育计划（Project Wolbachia）。
-
-国家环境局 星期五（1月1日）公布骨痛热症2026年全年数据。本地病例近年起伏剧烈：最近一次大规模暴发是在2022年，当年病例达3万2255起，隔年骤降69%至9949起；2024年回升37%至1万3652起，2025年又大跌70%至4036起。
-
-新加坡国立大学苏瑞福公共卫生学院副院长（全球健康）古阿烈（Alex Cook）教授接受《联合早报》采访时说，在这样的波动幅度下，2026年的跌幅并不显著。“或许更值得注意的是，尽管2026年出现厄尔尼诺现象，病例却没有上升。”
-
-2026年确认出现厄尔尼诺现象，世界气象组织说，本轮厄尔尼诺现象是1950年有现代观测记录以来最强的一次。厄尔尼诺现象是指太平洋海面温度周期性升高的现象，它会改变全球天气模式，通常导致气温升高。外界担忧气温升高会缩短伊蚊繁殖周期和加快病毒在蚊体内的繁殖，导致5月至10月这一骨痛热症传统高峰期的传播加剧。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4471fc11d2ff692d389db4aa060f564ffd365b377b58d1f42d7191c99d1e1983?w=800&ssl=1&quality=75"></div><p align="center"><em>本地骨痛热症病例连升三周 上周通报123起</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e9619b2521e61ed494f0ee415b24b8b6783c08d46f5eeaf2aeb9cb15dcb3617d?w=800&ssl=1&quality=75"></div><p align="center"><em>伊蚊绝育计划10周年覆盖过半家庭 当局评估数据制定下一步策略</em></p>
-
-古阿烈判断，2026年病例持续保持低位，很大程度上要归因于伊蚊绝育计划，这项计划覆盖范围现已占全国约半数人口的居住区，当局研究也证实能有效降低骨痛热症风险。
-
-我国自2016年推出伊蚊绝育计划，环境局在计划下释放带有沃尔巴克氏菌的雄性埃及伊蚊，它们与雌蚊交配后产下的卵无法孵化，从而抑制伊蚊繁衍。计划2026年迎来10周年，覆盖范围扩大至超过84万户家庭，占全国住户的53%。
-
-环境局2022年至2024年开展的多地点实地研究发现，释放地点的骨痛热症感染风险降低超过70%。
-
-杜克—新加坡国立大学医学院新发传染病重点研究项目的黄英勇教授认为，尽管面对厄尔尼诺现象，但本地灭蚊措施的成效、民众经历上一次暴发后获得的免疫力，以及目前流行的病毒株等因素，共同压低了病例数。
-
-他受访时也指出，本地大规模暴发之间的间隔多为七年至九年，距2022年仅四年，目前出现暴发仍属过早。
-
-同一项目创始主任兼荣休教授、骨痛热症专家咨询小组主席杜安·古柏勒（Duane Gubler）则认为，厄尔尼诺现象不一定伴随传播增加，仍取决于本地具体情况。他表示目前难以预测2027年的传播活动，会留意年初是否出现传播加剧迹象，并监测引起骨痛热症的病毒主要血清型。
-
-古阿烈建议密切关注两项指标：全国每周病例数的变化，以及病例集中区的地理分布。他说，伊蚊绝育计划释放点内仍会出现零星病例，因为“居民可能在外出或出国期间受感染，但释放点内形成病例集中区的情况迄今极为罕见”。
-
-他提醒，低传播期持续越久，日后暴发的风险就越高；不过随着伊蚊绝育计划逐年扩大，能够形成病例集中区的地带也在逐年缩小。
-
-標籤：骨痛热症、国家环境局、厄尔尼诺现象、伊蚊
-
-
----
-### 唐城坊羊年纪念币发售 财神机器人边跳舞边卖金币
-
-*2027-01-01 16:00｜张凯倩*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4b1fe75894174a2a721fe8cefc1063b159e13215b0301624223c0fc37597fddf?w=800&ssl=1&quality=75"></div><p align="center"><em>唐城坊羊年纪念币展销会迎来财神爷造型机器人助阵。 （张凯倩摄）</em></p>
-
-2027新加坡羊年纪念币元旦日发售，吸引不少许多钱币收藏者，现场也首次引入互动型“小财神爷”机器人，可爱舞姿娱乐大众之余也为买家解疑答惑。
-
-由新加坡金融管理局推出的2027年新加坡羊年纪念币星期五（1月1日）早上发售。
-
-星期五起，新加坡造币厂在唐城坊一楼举行为期10天的展销会。有别于往年，今年是造币厂首次在展销会上引入财神爷造型的中英双语互动机器人。
-
-新加坡造币厂项目管理副总裁郑慧彬接受《新明日报》访问时说，近年顾客群呈现年轻化趋势，团队一直探讨如何进一步加强与顾客互动，因此安排机器人亮相。
-
-机器人目前仍处于初步阶段，采用财神爷造型来增添节庆气氛，除了为访客送上新年祝贺外，机器人也能“导购”。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/438b7e54f026ee2261300f4776cec753713c0c821ac80efd0fcbeb47dc6f3f8f?w=800&ssl=1&quality=75"></div><p align="center"><em>10套新邮政“文化遗产系列”邮票和明信片送早报VIP</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9fc8225f7661c3b69d41c0126063b26ab91150ebe146d448d17874037aeeb2b3?w=800&ssl=1&quality=75"></div><p align="center"><em>UFM100.3推新年歌《羊羊咩问题》 众DJ拍MV遭真羊围攻</em></p>
-
-“比如客人可以询问200元预算可以买哪些商品，机器人就会作出介绍，也会说明展销会的优惠。”
-
-谈及今年的羊年纪念币系列，郑慧彬说，通常销路最火热的是29元镍镀锌仿精致纪念币。收藏者则倾向于999纯银精制纪念币。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2eae0c47bd37aef3fe203e7e5a7e59a96fcabb0336104c46c8a0318799c8c820?w=800&ssl=1&quality=75"></div><p align="center"><em>纯金普制纪念币是热门选择之一。（张凯倩摄）</em></p>
-
-她也说，由于当前黄金价格仍偏高，连带推高金制品售价，部分民众逐渐倾向改买具有纪念意义的小规格金币。
-
-標籤：纪念、唐城坊、财神爷、农历新年、民生民声、早年味
-
-
----
 ### 下午察：官媒驳反腐“妨碍发展论”，民间忧“水清无鱼”
 
 *2027-01-01 20:08｜察客*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4f3d3a21c54219c10f4e431c7e5550b76ecbe4b1b46d940ea0bb27ea3f76384e?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4f3d3a21c54219c10f4e431c7e5550b76ecbe4b1b46d940ea0bb27ea3f76384e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 在经济下行压力加大的当下，企业对地方官员行事作风的变化，感受愈发强烈。图为今年8月29日，顾客在 （新华社）
 
@@ -516,7 +508,7 @@
 
 *2027-01-01 19:45｜吕爱丽*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5aeedf230edb59d397dcae53c89e4677c277499914df286fc22ba6b6397b0ed1?w=800&ssl=1&quality=75"></div><p align="center"><em>台湾总统赖清德星期五（1月1日）以“以实力守护和平，以繁荣照顾人民”为题发表新年谈话，提出经济创新、全民共享经济成果、守护和平等六大发展方向。 （取自自由时报网站）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5aeedf230edb59d397dcae53c89e4677c277499914df286fc22ba6b6397b0ed1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>台湾总统赖清德星期五（1月1日）以“以实力守护和平，以繁荣照顾人民”为题发表新年谈话，提出经济创新、全民共享经济成果、守护和平等六大发展方向。 （取自自由时报网站）</em></p>
 
 美国总统特朗普近期涉台言论 引发外界对台美关系是否生变的关注。台湾总统赖清德强调，台美关系“持续强韧”，但也指出，特朗普对台湾半导体产业的描述不符合事实，称“台湾就是台湾，中国就是中国”。
 
@@ -528,9 +520,9 @@
 
 不过，他也表明，台湾仍秉持当年开放探亲的人道关怀初衷，愿在对等、尊严及尊重台湾人民意愿的基础上，与中国大陆进行健康、有序的交流。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1cb6ad24a0d34a5fcb3392982e43464837d631ad1657c64a3bf0d4905e0e0c37?w=800&ssl=1&quality=75"></div><p align="center"><em>国台办回应特朗普涉台言论 称民进党“倚外谋独”痴心妄想</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1cb6ad24a0d34a5fcb3392982e43464837d631ad1657c64a3bf0d4905e0e0c37&q=75"></div><p align="center"><em>国台办回应特朗普涉台言论 称民进党“倚外谋独”痴心妄想</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d4c20129ae3c99057d8af1bc0b3aa4d73241d6316bfe39588fd0ff1f5e3a0d68?w=800&ssl=1&quality=75"></div><p align="center"><em>隔空回应特朗普 赖清德：台湾就是台湾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd4c20129ae3c99057d8af1bc0b3aa4d73241d6316bfe39588fd0ff1f5e3a0d68&q=75"></div><p align="center"><em>隔空回应特朗普 赖清德：台湾就是台湾</em></p>
 
 赖清德强调，台湾人民有权追求自由、民主与人权的生活方式，这不应被视为挑衅。他也呼吁两岸共同维护和平现状，通过对话减少歧见，通过交流增进了解。
 
@@ -566,7 +558,7 @@
 
 *2027-01-01 19:17｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e228132587384806b43f08398a061b36fe7dd7c438acda7f939d893b09b8ef8e?w=800&ssl=1&quality=75"></div><p align="center"><em>中国大陆海警三门舰编队星期三（12月30日）在台湾以东海域开展常态化执法巡查。 （中国大陆海警微信视频截图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe228132587384806b43f08398a061b36fe7dd7c438acda7f939d893b09b8ef8e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国大陆海警三门舰编队星期三（12月30日）在台湾以东海域开展常态化执法巡查。 （中国大陆海警微信视频截图）</em></p>
 
 欧洲联盟警告，中国大陆近期在台湾以东海域的活动给区域稳定和国际航运安全带来风险，并重申反对以武力或胁迫手段单方面改变台海现状。
 
@@ -578,9 +570,9 @@
 
 中国大陆海警局去年12月30日宣布，海警三门舰编队在台湾以东海域依法开展常态化执法巡查。台湾海巡署当天回应称，已派遣桃园舰、台东舰等舰艇全程监控。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f605f7ab55d90101d087ec0ddcfa32204c8f1240a71355f8f67cda330dec6b6b?w=800&ssl=1&quality=75"></div><p align="center"><em>大陆海警三门舰编队在台湾以东海域开展执法巡查</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff605f7ab55d90101d087ec0ddcfa32204c8f1240a71355f8f67cda330dec6b6b&q=75"></div><p align="center"><em>大陆海警三门舰编队在台湾以东海域开展执法巡查</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/005112b454ba3aec0d49fac1548d6f565d8185513aa830ba19436ac61e4dbceb?w=800&ssl=1&quality=75"></div><p align="center"><em>台湾海巡署拟增配低致命性武器 反制大陆海上民兵船</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F005112b454ba3aec0d49fac1548d6f565d8185513aa830ba19436ac61e4dbceb&q=75"></div><p align="center"><em>台湾海巡署拟增配低致命性武器 反制大陆海上民兵船</em></p>
 
 在此之前，大陆交通运输部去年12月23日至26日在台湾以东海域开展第二次海上交通专项执法，并举行海上救援演练。
 
@@ -598,7 +590,7 @@
 
 *2027-01-01 19:06｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7f611f0fa646e1199206acde024e929a2b28d22c15e5236317eec9f3793312d2?w=800&ssl=1&quality=75"></div><p align="center"><em>确诊渐冻症七年多的京东集团前副总裁蔡磊，已完全丧失说话能力，目前仍借助眼控仪操作电脑，推动渐冻症研究。 （中国中央广播电视总台视频截图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7f611f0fa646e1199206acde024e929a2b28d22c15e5236317eec9f3793312d2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>确诊渐冻症七年多的京东集团前副总裁蔡磊，已完全丧失说话能力，目前仍借助眼控仪操作电脑，推动渐冻症研究。 （中国中央广播电视总台视频截图）</em></p>
 
 确诊渐冻症七年多的中国电商巨头京东集团前副总裁蔡磊透露，他近三年来几乎没有离开过卧室，已完全丧失说话能力，但仍坚持推动渐冻症研究，并计划今年全面借助人工智能（AI）加速药物研发。
 
@@ -610,9 +602,9 @@
 
 蔡磊说，披露这些经历是为了替早已失声的晚期病友发声。绝大多数晚期患者除了进入加护病房抢救，根本无法前往医院，医学专家也因此难以了解和研究他们在生命最后阶段所承受的痛苦。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8aaeb8da2bb9d850bfec6a5bbc16b1d97c69f6936eeaaea07c1fe2fc167c02d5?w=800&ssl=1&quality=75"></div><p align="center"><em>全身仅剩眼球可动 蔡磊真人出镜发布《倒计时》演讲</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8aaeb8da2bb9d850bfec6a5bbc16b1d97c69f6936eeaaea07c1fe2fc167c02d5&q=75"></div><p align="center"><em>全身仅剩眼球可动 蔡磊真人出镜发布《倒计时》演讲</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5ef188cf7a1eba965b2b01316a5fd7a72ba1e26b1af7401cbe93dba86f9c22bd?w=800&ssl=1&quality=75"></div><p align="center"><em>下午察：中国渐冻人殷盼新年第一缕曙光</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5ef188cf7a1eba965b2b01316a5fd7a72ba1e26b1af7401cbe93dba86f9c22bd&q=75"></div><p align="center"><em>下午察：中国渐冻人殷盼新年第一缕曙光</em></p>
 
 尽管病情持续恶化，蔡磊仍借助眼控仪操作电脑，投入渐冻症研究。据他估算，过去七年里，他每年的工作时长是常人的近三倍，累计相当于工作了约20年。
 
@@ -632,7 +624,7 @@
 
 *2027-01-01 18:11｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2bdb6c2ef05e26d9274e17ab130ae1b92bd9f626747b50a3a9babacb853ca103?w=800&ssl=1&quality=75"></div><p align="center"><em>广州中级法院星期四（2026年12月31日）裁定，中国恒大地产集团破产。图为香港中国恒大中心，摄于2021年12月7日。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2bdb6c2ef05e26d9274e17ab130ae1b92bd9f626747b50a3a9babacb853ca103%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>广州中级法院星期四（2026年12月31日）裁定，中国恒大地产集团破产。图为香港中国恒大中心，摄于2021年12月7日。 （路透社）</em></p>
 
 （上海／班加罗尔综合讯）中国两大民营房企接连陷入财务困境，恒大地产被法院裁定破产，碧桂园则暂停偿付涉及原始本金超过120亿美元（约156亿新元）的境外债务。
 
@@ -644,9 +636,9 @@
 
 随着中国房地产市场降温及融资环境收紧，恒大2021年出现债务违约，危机随后蔓延至整个集团。香港高等法院2024年1月下令恒大集团清盘，股票后来于2025年8月从港交所除牌。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8194cff00c09714392b274c987a601178e038babeda6cdef72172f5c20ec939f?w=800&ssl=1&quality=75"></div><p align="center"><em>中国据报收紧房企债务重组工具 碧桂园等或受影响</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8194cff00c09714392b274c987a601178e038babeda6cdef72172f5c20ec939f&q=75"></div><p align="center"><em>中国据报收紧房企债务重组工具 碧桂园等或受影响</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/603d8c4696c1235fe648abb7729117dc9219c3b7f660015d4a19980bf7b1ccf7?w=800&ssl=1&quality=75"></div><p align="center"><em>陈婧：许家印“全剧终”后的未完待续</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F603d8c4696c1235fe648abb7729117dc9219c3b7f660015d4a19980bf7b1ccf7&q=75"></div><p align="center"><em>陈婧：许家印“全剧终”后的未完待续</em></p>
 
 许家印也因恒大财务造假及多项金融犯罪 被判刑 。深圳市中级法院去年8月20日判处他无期徒刑，并没收个人全部财产；恒大集团及恒大地产分别被判处罚金88亿2000万元和70亿元。
 
@@ -678,7 +670,7 @@
 
 他说：“换句话说，现在死刑仍然存在。”无论是前总统马英九、蔡英文或他本人，任内都曾执行死刑。他相信，法务部对现有判处死刑的案件，只要符合前提要件，应该都会依法执行。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9d1c0487acc103f30a42682d730ada05326cde4354698642b7acc1d0b6456263?w=800&ssl=1&quality=75"></div><p align="center"><em>台南杀警案嫌犯改判无期 检方提上诉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9d1c0487acc103f30a42682d730ada05326cde4354698642b7acc1d0b6456263&q=75"></div><p align="center"><em>台南杀警案嫌犯改判无期 检方提上诉</em></p>
 
 台湾明德外役监逃犯林信吾2022年8月在台南持弹簧刀杀害两名追查失窃车辆的警员凃明诚和曹瑞杰，并抢走警枪。台南地方法院2023年11月一审以两项强盗杀人罪，分别判处林信吾死刑。
 
@@ -700,7 +692,7 @@
 
 *2027-01-01 17:50｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/67eb039fe809d12c360aaa4f0cdafc7dbca109bb928f9a1fbc287a5ff725d1a5?w=800&ssl=1&quality=75"></div><p align="center"><em>SOHO中国联合创始人张欣（右）星期五（1月1日）在社交平台X晒出与丈夫潘石屹的合照，庆祝新年。两人身穿滑雪服，头戴滑雪头盔，在雪山前相拥而笑。 （张欣X账号）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F67eb039fe809d12c360aaa4f0cdafc7dbca109bb928f9a1fbc287a5ff725d1a5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>SOHO中国联合创始人张欣（右）星期五（1月1日）在社交平台X晒出与丈夫潘石屹的合照，庆祝新年。两人身穿滑雪服，头戴滑雪头盔，在雪山前相拥而笑。 （张欣X账号）</em></p>
 
 被北京税务部门点名催报个税一周多后，中国房地产企业SOHO中国联合创始人张欣在社交媒体晒出与丈夫潘石屹的合照，向网民送上新年祝福，未提及税务问题。
 
@@ -712,9 +704,9 @@
 
 新华社报道，张欣此前将自己持有的SOHO中国股权和潘石屹赠予她的公司股权一并装入离岸信托，夫妻俩共同取得信托收益。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4efd18a110ef54fe65b058819618bf6bb5330757340758a2380d8ee71b5670bf?w=800&ssl=1&quality=75"></div><p align="center"><em>北京税务部门公告提醒潘石屹妻子等五人办理离岸信托个税申报</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4efd18a110ef54fe65b058819618bf6bb5330757340758a2380d8ee71b5670bf&q=75"></div><p align="center"><em>北京税务部门公告提醒潘石屹妻子等五人办理离岸信托个税申报</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/33e66390518ebb2681779434883ab4ad94992a080bd1054207a58227cbb5fe2e?w=800&ssl=1&quality=75"></div><p align="center"><em>中国地产大亨张欣进军纽约 在曼哈顿打造豪华公寓楼</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F33e66390518ebb2681779434883ab4ad94992a080bd1054207a58227cbb5fe2e&q=75"></div><p align="center"><em>中国地产大亨张欣进军纽约 在曼哈顿打造豪华公寓楼</em></p>
 
 中国财政部和国家税务总局去年7月24日联合发布公告，进一步明确离岸信托个人所得税征管规定，并给予纳税人90天过渡期。凡在过渡期内完成申报缴税，均不加收滞纳金。过渡期已于去年10月22日届满。
 
@@ -732,7 +724,7 @@
 
 *2027-01-01 17:43｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/27d2d8255f02daac2a1af96f05de7c629f6b02bacca9c5e4ff026a4f0916e456?w=800&ssl=1&quality=75"></div><p align="center"><em>好莱坞科幻电影《沙丘3》星期四（2026年12月31日）如期在华上映。图为北京市一家戏院入口处展示着这部电影的广告看板。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F27d2d8255f02daac2a1af96f05de7c629f6b02bacca9c5e4ff026a4f0916e456%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>好莱坞科幻电影《沙丘3》星期四（2026年12月31日）如期在华上映。图为北京市一家戏院入口处展示着这部电影的广告看板。 （路透社）</em></p>
 
 在中国大陆的首映礼和多场点映活动相继取消后，好莱坞科幻电影《沙丘3》（Dune: Part Three）星期四（2026年12月31日）如期在华上映。
 
@@ -744,9 +736,9 @@
 
 路透社记者星期四到戏院观影后称，男主角所穿的长袍在中国上映版本中十分醒目，似乎未作修改。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e0897299387297571a51ff12cb8ce109a988b243eb7b540783d53c16cb25b814?w=800&ssl=1&quality=75"></div><p align="center"><em>疑因片中服饰设计灵感与达赖有关 好莱坞大片《沙丘3》中国首映礼取消</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe0897299387297571a51ff12cb8ce109a988b243eb7b540783d53c16cb25b814&q=75"></div><p align="center"><em>疑因片中服饰设计灵感与达赖有关 好莱坞大片《沙丘3》中国首映礼取消</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/10edcc0d0e51a0bd35b5cd23eae62c082d056594e928aa5ec354d896277ebc3d?w=800&ssl=1&quality=75"></div><p align="center"><em>中国官方电影平台预告《沙丘3》将如期上映</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F10edcc0d0e51a0bd35b5cd23eae62c082d056594e928aa5ec354d896277ebc3d&q=75"></div><p align="center"><em>中国官方电影平台预告《沙丘3》将如期上映</em></p>
 
 报道引述一名在北京房地产公司任职的32岁牛姓观众说，“我觉得（这部电影）终于在年底12月31日上映是好消息。”
 
@@ -766,7 +758,7 @@
 
 *2027-01-01 17:31｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
 
 日本媒体报道，中国去年2月在距离东海中日油气田共同开发区域仅约两公里处试采天然气，是迄今发现的中国钻探地点中，最靠近共同开发区的一处。
 
@@ -796,7 +788,7 @@
 
 *2027-01-01 17:30｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0b0dd53ce69fb1889fd13984f20e13709b5a93dace23eda4ee3993ef2b5a4901?w=800&ssl=1&quality=75"></div><p align="center"><em>中共上海市委经济工作会议星期三（12月30日）下午举行，由市委书记张国清主持，总结2026年经济工作，分析当前形势，部署2027年经济工作。 （上海发布）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0b0dd53ce69fb1889fd13984f20e13709b5a93dace23eda4ee3993ef2b5a4901%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中共上海市委经济工作会议星期三（12月30日）下午举行，由市委书记张国清主持，总结2026年经济工作，分析当前形势，部署2027年经济工作。 （上海发布）</em></p>
 
 中共上海市委书记张国清本周主持市委经济工作会议，要求保持经济平稳健康发展，持续用好上海在产业基础、腹地纵深、改革开放、创新发展等方面优势，更好赢得发展主动。
 
@@ -808,9 +800,9 @@
 
 会议并指出，上海经济新动能持续增长、转型升级持续推进、质量效益持续提高的发展大势不会改变，循环畅通、韧性发展的总体态势不会改变。要坚定信心、保持定力，持续用好上海在产业基础、腹地纵深、改革开放、创新发展等方面优势，更好赢得发展主动。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/04005812f7d1e1f5bfb28f5e61a9754dee229a6e1bb95f3e6f87c882c1b3a5bd?w=800&ssl=1&quality=75"></div><p align="center"><em>张国清：严格规范“一把手”履职用权 让铁规矩长出铁牙齿</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F04005812f7d1e1f5bfb28f5e61a9754dee229a6e1bb95f3e6f87c882c1b3a5bd&q=75"></div><p align="center"><em>张国清：严格规范“一把手”履职用权 让铁规矩长出铁牙齿</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/94bdece39ab55890797bf5e812fdd596e28dba2dfc3234e52ccfa1698acaac78?w=800&ssl=1&quality=75"></div><p align="center"><em>上海市委要求释放从严治党“越往后越严”信号</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F94bdece39ab55890797bf5e812fdd596e28dba2dfc3234e52ccfa1698acaac78&q=75"></div><p align="center"><em>上海市委要求释放从严治党“越往后越严”信号</em></p>
 
 对于2027年经济工作，会议强调，要坚持稳中求进工作总基调，更好统筹国内国际两个大局，更好统筹发展和安全，把实施扩大内需战略和就业优先战略摆在突出位置，以科技创新为引领、以改革开放为动力、以国家重大战略为牵引、以城市治理现代化为保障。
 
@@ -838,11 +830,123 @@
 
 
 ---
+### 特朗普称海湖庄园受威胁 美情报机构未见古巴导弹
+
+*2027-01-01 20:47｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F493569350174d6975ab21254f1db1c63475ee7d59ca2637c3f2ab0c5a5dec666%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美军空袭哈瓦那后，古巴武装部队加强戒备，以应对美国进一步施压。在首都哈瓦那革命广场，就有士兵和装甲车驻守。 （法新社）</em></p>
+
+（华盛顿/哈瓦那综合电）美国总统 特朗普 称，曾接获以色列情报，指古巴无人机可能瞄准他位于佛罗里达州的海湖庄园。不过， 美国情报机构尚未发现证据 ，支持特朗普有关古巴正研发可攻击美国本土导弹的说法，令美军空袭古巴的理据再受质疑。
+
+特朗普星期四（12月31日）接受美国全国广播公司（NBC）访问时，证实早前有关以色列向美方提供情报的报道。他说，美方事先掌握情资，且具备强大防御能力，因此并未构成危险。但特朗普没有透露听取情报汇报的详情。
+
+路透社此前引述三名知情人士报道，以色列情报显示，伊朗向古巴提供可能用于攻击美国的无人机；其中两人透露，海湖庄园或是潜在目标之一。
+
+伊朗外交部发言人巴加埃星期四驳斥伊朗向古巴提供无人机及进攻性武器的说法，斥之为“彻头彻尾的谎言”，并强调任何国家都无权剥夺他国获取防御装备的权利。
+
+特朗普此前宣称，美军空袭哈瓦那旨在摧毁古巴秘密研发、威胁美国安全的武器计划。不过，三名熟悉美情报评估的人士透露，美情报机构尚未认定古巴正在研发、测试或生产能够打击美国本土的导弹。
+
+美方公布的照片未显示任何导弹，独立军事专家检视古巴的商业卫星图像后，同样未发现疑似导弹生产设施。不过，部分专家不排除美方掌握尚未公开的机密情报。
+
+美中央情报局发言人称，中情局已就古巴研发无人系统所构成的威胁，向国会议员和决策者提交多份情报报告，但未直接回应古巴是否拥有导弹研发计划。
+
+特朗普星期四在海湖庄园出席跨年活动时还说， 预计长期处于古巴权力核心的卡斯特罗家族将离开古巴。 古巴前领导人劳尔·卡斯特罗同日发表致全国人民的信，呼吁民众团结一致，克服一切障碍。
+
+古巴国家主席迪亚斯-卡内尔则重申，愿在相互尊重、不干涉内政、不设先决条件及平等的基础上与美方对话。不过，古巴目前仍处于高度戒备状态，据报哈瓦那多个战略要地有武装军车和士兵驻守。
+
+分析指出，从近一年前美方抓捕委内瑞拉领导人马杜罗，到如今空袭古巴，特朗普政府接连在拉丁美洲动武，折射出特朗普意图重塑一个由少数超级大国划分势力范围的世界秩序。
+
+特朗普星期一（12月28日）在记者会上谈及古巴时直言：“归根结底，他们会按我们说的做。”白宫幕僚长米勒隔天也将拉丁美洲形容为美国的“后院”。
+
+特朗普政府近年来倡导“唐罗主义”，即19世纪旨在阻止欧洲列强干预西半球事务的“门罗主义”的升级版，意在重新确立美国在西半球的主导地位。
+
+美国智库大西洋理事会专家博兹莫斯基警告，此举的危险在于，其他大国也可能效仿美国。
+
+不过，美国要将军事优势转化为经济主导权并非易事。尽管美国与墨西哥、中美洲及加勒比地区保持密切经贸联系，但中国过去数十年持续扩大在拉丁美洲的投资与商业影响力，如今已成为南美洲最大的贸易伙伴。
+
+標籤：美国、古巴、特朗普、无人机、以色列
+
+
+---
+### 美国打击古巴凸显墨西哥湾航运风险
+
+*2027-01-01 20:42｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F03aa4fbae641af3d02d051df8a29d7411f6e986a62a9f85113e51d62f0d7f9d9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国近年来对古巴实施石油封锁，促使更多古巴民众使用太阳能。图为2026年12月10日，哈瓦那某街区两栋建筑房顶的太阳能板。 （法新社）</em></p>
+
+（阿灵顿讯） 美伊冲突 持续影响霍尔木兹海峡航运之际，美国对古巴的袭击暴露了又一关键航道墨西哥湾的脆弱性，进一步放大航运风险。
+
+美国总统特朗普12月28日宣布美军对邻国古巴发动精准袭击 ，此举加剧美古关系紧张。
+
+政治新闻网站Politico星期四（12月31日）报道，美国发动打击后，美国墨西哥湾沿岸地区作为全球能源供应方的地位日益重要；外界也因此担忧，源自当地的能源供应可能会对美国盟友变得更加昂贵。
+
+律师事务所霍兰德奈特的石油行业律师诺伊说，无论是实际袭击还是市场对危机的担忧，只要关键航道面临威胁，都可能引发市场动荡，导致欧洲和亚洲等地的天然气成本飙升。
+
+伊朗战争持续近一年来，供应商绕过处于冲突核心的霍尔木兹海峡，选择新航线。这虽然大幅拉低燃料价格，但上述风险仍然存在。如今美国打击古巴，则令人关注美国能源出口航道的潜在脆弱性。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9eb98fce0c7e5579cdbc69482507644793ae3a6585948ee3036bef2ef7698304&q=75"></div><p align="center"><em>美国施压古巴结束共产党统治 古巴总统誓言绝不屈服</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a1cc1260bbe9d256fd11881f6aee48478e12bd0baad6204ea3b37566caba384&q=75"></div><p align="center"><em>伊朗否认向古巴提供军事援助 驳斥美国空袭理由</em></p>
+
+诺伊说：“霍尔木兹海峡的经历已经证明，即便只是对重要航道构成轻微威胁，也可能在全球范围造成经济损失。”
+
+大宗商品分析公司克普勒的数据显示，2026年经由古巴两侧水域运输的原油、燃料和液化天然气总量达到5亿公吨，超过经由霍尔木兹海峡的运输量。
+
+与霍尔木兹海峡相比，美国墨西哥湾地区的地理环境为油轮提供更大的回旋余地。
+
+克普勒公司政策与地缘政治风险负责人布鲁哈德说：“霍尔木兹海峡是一条紧邻敌对海岸线的狭窄水道，而美国在古巴两侧拥有两个宽阔的出海口。”
+
+她指出，美古若发生武装冲突，佛罗里达海峡和尤卡坦海峡的安全形势可能恶化。一旦冲突扩大，航运保险费率势必上升；从得克萨斯州和路易斯安那州等地，经古巴附近海域运输的石油和天然气价格也会被推高。
+
+特朗普政府的军事打击引起国内和国际质疑。美国官员指出，美国多达94%的液化天然气出口源自墨西哥湾沿岸，而墨西哥湾通往海上的两条航线都经过古巴海岸线。
+
+批评人士认为，特朗普政府声称要维护能源安全，但打击古巴的举动反而可能削弱这种安全。
+
+白宫则强调，特朗普对古巴采取的行动加强了美国国家安全。即将担任白宫新闻秘书的沃尔兹（Mike Waltz）说，特朗普绝不允许古巴政权变成“加勒比海地区的‘胡塞武装’”。
+
+不过，分析认为，古巴尚无能力像也门胡塞武装那样对周边海域发动袭击；它在燃料供应上也日益依赖美国，因此不愿出手扰乱地区航运。
+
+標籤：美国、古巴、石油、能源、特朗普
+
+
+---
+### 土耳其数万人元旦集会 声援加沙吁结束暴力
+
+*2027-01-01 20:37｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f3ea8df06fe17ad0203336540be2c5815610cbb1c6a614a27a976f237089483%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>土耳其民众星期五（1月1日）手持土耳其和巴勒斯坦国旗，在伊斯坦布尔的加拉塔大桥参加集会，声援饱受加沙战事之苦的巴勒斯坦人民。 （法新社）</em></p>
+
+土耳其 数以万计的民众元旦清晨在伊斯坦布尔举行一年一度的声援加沙集会，呼吁结束加沙地带的暴力冲突。
+
+法新社报道，这场星期五（1月1日）举行的集会，以“我们不会保持沉默，我们在加拉塔为巴勒斯坦发声”为口号。
+
+据土耳其媒体报道，主办方、亲政府的保守派青年组织土耳其青年基金会称，集会吸引67万人参加。不过，从加拉塔大桥的无人机航拍画面来看，参与人数约为数万人。
+
+示威者在完成晨祷后游行至加拉塔大桥，桥上悬挂着巨幅土耳其和巴勒斯坦旗帜。附近码头还竖立着一个高18米的充气卡通人物“汉达拉”（Handala），这个赤脚的巴勒斯坦难民儿童形象，经常出现在政治街头艺术作品中。
+
+示威者高喊“世界保持沉默，加沙正在消亡”及“从河流到海洋，巴勒斯坦将获得自由”等口号。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F146444796cbe2ebe9091efc2f79a9c90effc235ca05b4d5260f669c02b629c67&q=75"></div><p align="center"><em>路面结冰打滑 土耳其巴士坠谷致23人死亡</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8075f875e83d6a8b2741489109cf8eba2127b438b1d2f22230e061d85df346f7&q=75"></div><p align="center"><em>土耳其弃用俄制防空系统 促美国解除制裁交付F-35战机</em></p>
+
+与主办方关系密切的土耳其总统埃尔多安幼子比拉尔，以及四名政府部长也出席集会。
+
+土耳其是最强烈谴责以色列在加沙发动战争的国家之一，并曾参与斡旋促成2025年10月的加沙停火协议。协议生效后，以军对加沙的袭击有所减少，但并未停止。
+
+根据法新社援引以色列官方数据所作的统计，巴勒斯坦武装组织哈马斯2023年10月7日突袭以色列，造成1221人死亡。
+
+根据加沙卫生部门的数据，迄今已有超过7万5000名巴勒斯坦人在加沙战事中丧生，其中逾1800人是在停火协议宣布后遇难的。联合国认为加沙卫生部门的数据可信。
+
+標籤：土耳其、集会、冲突、暴力
+
+
+---
 ### 特朗普称暂无“迫在眉睫”打击伊朗计划 伊外长警告已备战
 
 *2027-01-01 19:31｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ba89f916c37eb35e3c3fd1430e18e8a9015a0c79a79d130170196ecd8c6c3544?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普星期四（12月31日）拒绝透露对伊朗的后续行动计划。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fba89f916c37eb35e3c3fd1430e18e8a9015a0c79a79d130170196ecd8c6c3544%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普星期四（12月31日）拒绝透露对伊朗的后续行动计划。 （法新社）</em></p>
 
 （华盛顿综合电）美国总统 特朗普 星期四（12月31日）晚称，伊朗“确实不守规矩”，但目前没有“迫在眉睫”的对伊打击计划。
 
@@ -854,9 +958,9 @@
 
 伊朗外长阿拉格齐星期四警告美国， 伊朗已在备战，而且有着充分的准备。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cbd58f3fefdaa536e7e678ed66e0e3c15c9cedecae2c8a86f7e658839e45fe0c?w=800&ssl=1&quality=75"></div><p align="center"><em>消息：特朗普去年听取以方简报 称伊朗向古巴提供可袭美无人机</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcbd58f3fefdaa536e7e678ed66e0e3c15c9cedecae2c8a86f7e658839e45fe0c&q=75"></div><p align="center"><em>消息：特朗普去年听取以方简报 称伊朗向古巴提供可袭美无人机</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6fed97d73e123a359b8b8ed01977ae82290c9851a2a07b5d9bbb89c979b61a62?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗官媒再发视频 模拟刺杀特朗普</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6fed97d73e123a359b8b8ed01977ae82290c9851a2a07b5d9bbb89c979b61a62&q=75"></div><p align="center"><em>伊朗官媒再发视频 模拟刺杀特朗普</em></p>
 
 针对达成协议结束战争的可能性，阿拉格齐说，他并未看到美方有任何诚意，并指特朗普考虑发动新一轮打击的报道是在破坏外交努力。
 
@@ -888,7 +992,7 @@
 
 *2027-01-01 19:07｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c013814b37db95f0702b211d8f7f930762dd9a4e8823576abd947131f1c7e27f?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc013814b37db95f0702b211d8f7f930762dd9a4e8823576abd947131f1c7e27f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 美国可能对伊朗发动新一轮军事打击之际，伊朗宣布下周主办区域六国外长会议。巴基斯坦、土耳其、埃及、沙特阿拉伯及卡塔尔的外长预计将前往德黑兰出席会议。 （路透社）
 
@@ -904,11 +1008,11 @@
 
 伊朗否认向古巴提供军事援助 驳斥美国空袭理由
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8a1cc1260bbe9d256fd11881f6aee48478e12bd0baad6204ea3b37566caba384?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a1cc1260bbe9d256fd11881f6aee48478e12bd0baad6204ea3b37566caba384&q=75"></div>
 
 伊朗警告美国若再发动袭击 将危及整个中东地区
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/99f3586ecd355698ce697cb83be5959b9dc8687746aea050d1e149af5acbcf4a?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F99f3586ecd355698ce697cb83be5959b9dc8687746aea050d1e149af5acbcf4a&q=75"></div>
 
 他强调，美国若再次发动军事打击，威胁的不仅是伊朗，还有整个区域，也将破坏当前旨在通过对话结束战争的外交努力。
 
@@ -920,7 +1024,7 @@
 
 *2027-01-01 18:30｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4d7e7bfa55e5b49cd87da63400fad3bddc76242a9e588e0ee9d76a6a1afdf74b?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗坚决否认向古巴提供军事援助，驳斥美国有关伊朗向古巴提供无人机及派遣军事顾问的说法。2026年12月19日，一名女子手持伊朗国旗，站在伊朗首都德黑兰的街头。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4d7e7bfa55e5b49cd87da63400fad3bddc76242a9e588e0ee9d76a6a1afdf74b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>伊朗坚决否认向古巴提供军事援助，驳斥美国有关伊朗向古巴提供无人机及派遣军事顾问的说法。2026年12月19日，一名女子手持伊朗国旗，站在伊朗首都德黑兰的街头。 （路透社）</em></p>
 
 伊朗坚决否认向古巴提供军事援助，驳斥美国有关伊朗向古巴提供无人机及派遣军事顾问的说法。美国此前援引相关指控，为空袭古巴辩护。
 
@@ -932,9 +1036,9 @@
 
 白宫也发表声明，援引相关报道，指伊朗可能提供攻击型无人机及派遣军事顾问，协助古巴发展无人机作战能力，引发美方担忧。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d2c6ea44879cacc815f7d43aa3adc3cb61b77d33a26b4ac36b550a6bdb9e05ba?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗战事未了 美两党议员已警告勿对古巴开战</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd2c6ea44879cacc815f7d43aa3adc3cb61b77d33a26b4ac36b550a6bdb9e05ba&q=75"></div><p align="center"><em>伊朗战事未了 美两党议员已警告勿对古巴开战</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cbd58f3fefdaa536e7e678ed66e0e3c15c9cedecae2c8a86f7e658839e45fe0c?w=800&ssl=1&quality=75"></div><p align="center"><em>消息：特朗普去年听取以方简报 称伊朗向古巴提供可袭美无人机</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcbd58f3fefdaa536e7e678ed66e0e3c15c9cedecae2c8a86f7e658839e45fe0c&q=75"></div><p align="center"><em>消息：特朗普去年听取以方简报 称伊朗向古巴提供可袭美无人机</em></p>
 
 巴加埃断然否认伊朗参与其中，但强调任何国家都无权阻止或剥夺另一个国家获取自卫手段的权利。他也说，只要伊朗认为合适，就会与任何有意愿的国家开展防务合作。
 
@@ -950,7 +1054,7 @@
 
 *2027-01-01 18:09｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9f927ac416f42b2e715faeea77b04cff0e1018b380c6ef3e340955401c8d22b0?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国去年6月地方选举因选票短缺引发争议，当局随后对中央选举管理委员会展开调查，据悉业务遍及全球的韩国主要选举设备供应商Miru Systems也卷入调查。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9f927ac416f42b2e715faeea77b04cff0e1018b380c6ef3e340955401c8d22b0%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>韩国去年6月地方选举因选票短缺引发争议，当局随后对中央选举管理委员会展开调查，据悉业务遍及全球的韩国主要选举设备供应商Miru Systems也卷入调查。 （法新社）</em></p>
 
 韩国去年6月地方选举因选票短缺引发争议 ，当局随后对中央选举管理委员会展开调查。媒体调查发现，业务遍及全球的韩国主要选举设备供应商Miru Systems也卷入调查，涉嫌行贿及违反采购合约。
 
@@ -962,9 +1066,9 @@ Miru尚未面对任何刑事指控，也未回应媒体有关调查的询问。
 
 法新社通过比对检方披露的信息及大量采购合约，确认Miru是涉事企业，并发现这家公司在2013年至2026年间，从选举委员会获得总值至少4240万美元的免招标合约。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9a324517c34b2b630046ca6a4331dbda9ae16e33bb0c9d006d298a3d57c33523?w=800&ssl=1&quality=75"></div><p align="center"><em>执政党横扫韩国地方选举 最大在野党守住首尔留复苏希望</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9a324517c34b2b630046ca6a4331dbda9ae16e33bb0c9d006d298a3d57c33523&q=75"></div><p align="center"><em>执政党横扫韩国地方选举 最大在野党守住首尔留复苏希望</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fb30c0c8ca654efa58425be6cb6538a7a25c5abd7afaffb4c38dec2c77e00867?w=800&ssl=1&quality=75"></div><p align="center"><em>吴世勋连任首尔市长 创五度当选纪录</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffb30c0c8ca654efa58425be6cb6538a7a25c5abd7afaffb4c38dec2c77e00867&q=75"></div><p align="center"><em>吴世勋连任首尔市长 创五度当选纪录</em></p>
 
 根据韩国法律，这类绕过竞争性招标程序的合约，一般仅适用于紧急或特殊情况。
 
@@ -984,7 +1088,7 @@ Miru近年来积极拓展海外业务，在多个新兴民主国家取得高额�
 
 *2027-01-01 18:02｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f8532288e733d06fc78f3509329ce95334ffe0f8c53a4d11cf4fdbe9ea967572?w=800&ssl=1&quality=75"></div><p align="center"><em>12月30日，行人走过美国佛罗里达州基韦斯特市悬挂古巴国旗的圣卡洛斯文化中心。这个距离古巴仅145公里的旅游胜地，并未因美军空袭古巴而明显受到影响。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff8532288e733d06fc78f3509329ce95334ffe0f8c53a4d11cf4fdbe9ea967572%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月30日，行人走过美国佛罗里达州基韦斯特市悬挂古巴国旗的圣卡洛斯文化中心。这个距离古巴仅145公里的旅游胜地，并未因美军空袭古巴而明显受到影响。 （法新社）</em></p>
 
 （华盛顿综合电）美国总统 特朗普 下令联邦机构重启冷战时期的反共法令，调查与古巴共产主义政权有关联的个人及组织。此举引发外界担忧，认为 白宫 可能借机打压国内左翼异议人士，进一步压缩言论自由空间。
 
@@ -996,9 +1100,9 @@ Miru近年来积极拓展海外业务，在多个新兴民主国家取得高额�
 
 备忘录并未点名具体调查对象。但美国媒体此前披露，政府正考虑援引该法令，以回应左翼政治组织“美国民主社会主义者”谴责美军空袭古巴的声明。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/60541f868a8d5f13a4bee4e0e4dfc461df6636989a3a8e7827e329c2b2a4ccc8?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴总统：无人机从未对美国构成威胁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F60541f868a8d5f13a4bee4e0e4dfc461df6636989a3a8e7827e329c2b2a4ccc8&q=75"></div><p align="center"><em>古巴总统：无人机从未对美国构成威胁</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9eb98fce0c7e5579cdbc69482507644793ae3a6585948ee3036bef2ef7698304?w=800&ssl=1&quality=75"></div><p align="center"><em>美国施压古巴结束共产党统治 古巴总统誓言绝不屈服</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9eb98fce0c7e5579cdbc69482507644793ae3a6585948ee3036bef2ef7698304&q=75"></div><p align="center"><em>美国施压古巴结束共产党统治 古巴总统誓言绝不屈服</em></p>
 
 这个组织不仅呼吁民众发起和平抗议，还将古巴视为有别于美国资本主义、帝国主义与新殖民主义的另一种发展模式。
 
@@ -1018,7 +1122,7 @@ Miru近年来积极拓展海外业务，在多个新兴民主国家取得高额�
 
 *2027-01-01 17:37｜姜贵瑛*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3b0c9f1b06ea33c0e9c935ca66dcd5a765fa7872540a8c55eb00cec0f201e138?w=800&ssl=1&quality=75"></div><p align="center"><em>朝鲜官方朝中社星期五（1月1日）发布的照片显示，朝鲜领导人金正恩（中）于星期三（12月30日）视察一处重要军需工厂。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3b0c9f1b06ea33c0e9c935ca66dcd5a765fa7872540a8c55eb00cec0f201e138%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>朝鲜官方朝中社星期五（1月1日）发布的照片显示，朝鲜领导人金正恩（中）于星期三（12月30日）视察一处重要军需工厂。 （法新社）</em></p>
 
 朝鲜新年伊始便公开领导人金正恩 视察重要军需工厂和造船厂 的消息，宣称已在弹道导弹拦截技术上取得重大突破。专家分析，平壤此举意在展示自主国防技术及武器量产能力，并向美国释放威慑信号，表明朝鲜具备抵御空袭的能力，不同于古巴。
 
@@ -1030,13 +1134,13 @@ Miru近年来积极拓展海外业务，在多个新兴民主国家取得高额�
 
 韩国统一研究院高级研究员洪珉分析，朝鲜详细公开导弹生产流程，意在凸显其已建立能够大规模生产防空导弹的现代化体系。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/30d655471f54353bef07ec13da777d8424cf46f8c346f3869cdb9d9ab1247f31?w=800&ssl=1&quality=75"></div><p align="center"><em>金正恩：明年要更加重视同中国的关系</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F30d655471f54353bef07ec13da777d8424cf46f8c346f3869cdb9d9ab1247f31&q=75"></div><p align="center"><em>金正恩：明年要更加重视同中国的关系</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7cd8a7e614cbb06e3bb969f4bc0ba9ceae211dcf639960cfaed1f9d2993bd57f?w=800&ssl=1&quality=75"></div><p align="center"><em>金正恩对美释放对话信号 扩大核武实战部署增强谈判筹码</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7cd8a7e614cbb06e3bb969f4bc0ba9ceae211dcf639960cfaed1f9d2993bd57f&q=75"></div><p align="center"><em>金正恩对美释放对话信号 扩大核武实战部署增强谈判筹码</em></p>
 
 他指出，平壤此举也可能是向美国传递威慑信号，即朝鲜不同于古巴，具备一定的防空拦截能力，美军若对朝鲜发动空袭，将面临更大阻力。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/29c6be9659282b3cd565bebe4b7c9ec38be73128ebe4e66bae2afdba6096bb2d?w=800&ssl=1&quality=75"></div><p align="center"><em>朝鲜官方朝中社星期五（1月1日）发布的照片显示，朝鲜领导人金正恩（前排中间）星期三（12月30日）也到南浦造船厂视察。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F29c6be9659282b3cd565bebe4b7c9ec38be73128ebe4e66bae2afdba6096bb2d&q=75"></div><p align="center"><em>朝鲜官方朝中社星期五（1月1日）发布的照片显示，朝鲜领导人金正恩（前排中间）星期三（12月30日）也到南浦造船厂视察。（路透社）</em></p>
 
 金正恩还批评敌对势力惯于将朝鲜的国防技术进步归因于外部支持。这番言论被视为回应外界有关朝鲜通过向俄罗斯派兵换取先进武器技术的猜测。他警告，低估朝鲜军事实力可能导致重大误判。
 
@@ -1044,7 +1148,7 @@ Miru近年来积极拓展海外业务，在多个新兴民主国家取得高额�
 
 另据朝鲜《劳动新闻》报道 ，金正恩星期四（12月31日）携夫人李雪主和女儿金珠爱出席平壤五一体育场举行的新年庆祝演出。他在致辞中将过去一年的国家建设成果归功于民众，强调内部团结。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/255463db43bdc401827b1cceae8ade0de2fc2d08d63c47e8e6537605e4031829?w=800&ssl=1&quality=75"></div><p align="center"><em>朝鲜领导人金正恩星期四（12月31日）携夫人李雪主（左一）和女儿金珠爱（左二）出席平壤五一体育场举行的新年庆祝演出。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F255463db43bdc401827b1cceae8ade0de2fc2d08d63c47e8e6537605e4031829&q=75"></div><p align="center"><em>朝鲜领导人金正恩星期四（12月31日）携夫人李雪主（左一）和女儿金珠爱（左二）出席平壤五一体育场举行的新年庆祝演出。（路透社）</em></p>
 
 身穿与父亲同款皮衣的金珠爱坐在父母之间，演出结束后还随金正恩登台慰问演员，向民众致以新年问候。
 
@@ -1068,7 +1172,7 @@ Miru近年来积极拓展海外业务，在多个新兴民主国家取得高额�
 
 *2027-01-01 16:46｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0e505d19e386f3c32d627a0b0c010e7a63b696c3105b68b4b22178f7a3e323be?w=800&ssl=1&quality=75"></div><p align="center"><em>乌克兰军方星期四（12月31日）发布的照片显示，俄乌48小时新年停火期间，乌克兰军人出现在扎波罗热州前线城镇奥里希夫附近的一条道路上。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0e505d19e386f3c32d627a0b0c010e7a63b696c3105b68b4b22178f7a3e323be%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>乌克兰军方星期四（12月31日）发布的照片显示，俄乌48小时新年停火期间，乌克兰军人出现在扎波罗热州前线城镇奥里希夫附近的一条道路上。 （法新社）</em></p>
 
 俄乌双方互指对方违反 新年停火协议。 乌克兰军方称，自新年停火协议生效以来，俄罗斯军队发动的袭击已造成六名平民死亡、15人受伤。
 
@@ -1080,9 +1184,9 @@ Miru近年来积极拓展海外业务，在多个新兴民主国家取得高额�
 
 迄今为止，俄乌双方在美国斡旋下举行谈判所取得的实质成果，仅限于冬季节庆期间的三次短暂停火，以及俄乌战争爆发以来最大规模的战俘交换行动。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1d486c74cf86845530db7dbc6b2e5f7f8ff07718aaab408b7b1298e8488342be?w=800&ssl=1&quality=60"></div><p align="center"><em>俄乌战争以来首次 俄巡航导弹疑似入侵芬兰领空遭击落</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1d486c74cf86845530db7dbc6b2e5f7f8ff07718aaab408b7b1298e8488342be&q=35"></div><p align="center"><em>俄乌战争以来首次 俄巡航导弹疑似入侵芬兰领空遭击落</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6a20e669e596aa5f195aee63039182efcca1bd34eecba2cd57c5345f5b9d9d30?w=800&ssl=1&quality=75"></div><p align="center"><em>俄乌完成战俘交换 俄指乌方违反新年停火协议</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6a20e669e596aa5f195aee63039182efcca1bd34eecba2cd57c5345f5b9d9d30&q=75"></div><p align="center"><em>俄乌完成战俘交换 俄指乌方违反新年停火协议</em></p>
 
 俄军在12月23日至25日的圣诞节停火协议生效前，以及新年停火协议生效前，均对乌克兰能源基础设施发动大规模袭击，导致乌克兰各地大范围停电，供水和供暖服务也受到影响。
 
@@ -1092,11 +1196,2067 @@ Miru近年来积极拓展海外业务，在多个新兴民主国家取得高额�
 
 
 ---
+### 币安钱包和Crypto.com第三方服务商连发网安事件
+
+*2027-01-01 20:31｜张仕婷*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb6f4e2e4ab92d67a8124fcb9ff816dc07e36a6ea81c44d72ebd89e16d516516d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+
+币安钱包和总部在新加坡的加密货币交易所Crypto.com的第三方服务商发生安全事故。 （示意图）
+
+加密货币业再传网络安全事件，币安钱包（Binance Wallet）和总部在新加坡的加密货币交易所Crypto.com的第三方服务商都发生安全事故。
+
+币安钱包星期五（1月1日）在X贴文说，第三方跨链服务供应商Relay Protocol发生安全事故，平台已暂停接入这家供应商的服务，恢复时间暂未确定。
+
+币安钱包调查发现，这起事件的损失涉及Relay Protocol所管理的资金，目前未发现币安钱包用户蒙受资产损失。
+
+为安全起见，平台也提醒用户自行检查授权管理，并撤销授予这家服务商的操作权限。
+
+另一方面，Crypto.com星期四（12月31日）发文说，第三方服务供应商之一ScyllaDB发生网络安全事件，交易所部分客户的交易数据或受到影响。Crypto.com已联系所有可能受影响的客户，也强调客户资金安全，未曾面临风险。
+
+標籤：加密货币、网络安全
+
+
+---
+### 仲量联行：地缘冲突推升供应链风险 新加坡建筑成本料长期居高不下
+
+*2027-01-01 19:03｜黄丽芳*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F16ce5b9289a588d8d1103840be1d85545a290295d2bcd89f0f3bd29619e93453%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>仲量联行发布的《2026年全球建筑成本指数》报告指出，2026年上半年，新加坡基础建材成本较2025年均值激增7.43%，领跑仲量联行统计的所有亚太市场。 （档案照片）</em></p>
+
+新加坡建筑工程招标价格自2021年以来累计上涨超过三成，涨幅远超同期整体通胀水平。尽管2027年建筑成本涨势料略微放缓，但受地缘政治冲突、技术工人短缺及土地资源紧缺等因素影响，本地建筑业短期内仍难摆脱高成本环境。
+
+全球房地产咨询公司仲量联行（JLL）发布的《2026年全球建筑成本指数》报告指出，新加坡2026年建筑成本预计上涨2.5%至3.5%，2027年涨幅料收窄至2.3%至3.3%，低于亚太地区的3.8%至4.7%。
+
+不过，自2021年以来，新加坡建筑工程招标价格指数已累计上涨30.2%，远高于同期消费者价格指数17.7%的涨幅。两者相差12.5个百分点，新加坡与澳大利亚并列为亚太地区建筑成本涨幅与整体通胀率差距最大的市场。
+
+放眼全球，亚太地区2027年的建筑工程招标价格涨幅预计与北美（3.2%至4.2%）相当，但明显高于欧洲（2.2%至3.5%）。
+
+报告分析，亚太地区建筑市场虽然远离中东冲突中心，但由于高度依赖中东能源供应和原材料贸易枢纽，加上供应链漫长且复杂，受到的冲击比欧美市场更为明显。钢铁、铝材及水泥等高耗能建材价格持续走高，推高了整体项目开支。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F97cb9d898f56a9da535478256e54bca5f15bb5022c0ed9af3db1cc0e22432b8d&q=75"></div><p align="center"><em>金管局经济师调查：2027年经济增长预测从3.1%升至3.8%</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F11be1df53e824364f0e488ef8c7784a889beec340fb4e64dc28ab56347f4f92a&q=75"></div><p align="center"><em>建材钢筋价格虽下跌 新房售价不会更便宜</em></p>
+
+供应链受冲击的问题，在高度依赖进口的新加坡尤为突出。2026年上半年，新加坡基础建材成本较2025年均值激增7.43%，领跑仲量联行统计的所有亚太市场；同期钢铁价格虽微跌1.45%，但2026年下半年估计反弹10.34%。
+
+仲量联行亚太区项目与开发服务部成本咨询主管丹尼尔·马拉基尼（Daniel Malacchini）说：“地缘政治动荡、供应链脆弱，以及对人工智能驱动的技术设施需求激增，将使新加坡建筑业在未来12个月持续面临成本挑战。开发商面临明确的选择：采取更灵活的风险和供应链管理方式，确保项目按计划推进，否则就会落后。”
+
+除外部供应链压力外，行业内部的资源短缺也是成本攀升的主因。一方面，亚太核心市场技术劳工严重供不应求，2020年至2026年间行业薪酬涨幅达8%至35%。
+
+新加坡虽得益于客工管理政策使2026年人工成本增幅相对可控，但在预购组屋、商业综合体及人工智能数据中心等多方争抢技术工人的背景下，用工成本仍呈结构性上涨。
+
+另一方面，严苛的土地限制导致门户城市溢价凸显，彻底打破工业与物流地产的全球低成本常态，新加坡2026年仓储物流建造成本预计达每平方米1324美元至1702美元（约1698新元至2182新元），2027年更将升至1366美元至1756美元，上限已突破全球均价基准（1010美元至1560美元），而数据中心等机电密集型项目的造价压力则更加显著。
+
+新加坡各类建筑成本大幅攀升，丹尼尔建议业主主动提前规划，而不是乐观等待。
+
+他说：“在亚太地区，能够持续创造回报的业主，都是从第一天起就根据实时成本数据评估项目可行性，在设计和采购的每个关键节点重新确认，并考虑改造和重新定位，因为这要比从零建起更具成本、速度和碳排放效益。”
+
+標籤：建筑、亚太地区、通胀、能源
+
+
+---
+### 高利率环境延续 2027年投资什么？
+
+*2027-01-01 17:14｜黄丽芳*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3aa7c19c9438da488e6b20d3f29dd7f245dd9168c533a687bb99c5d31cdd0949%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>辉立资本首席股票经纪刘伟雄指出，部分银行预测2027年底美元兑新元或下跌，投资者更应重视新元计价固定收益资产以免汇损侵蚀收益。 （档案照片）</em></p>
+
+随着 通胀 压力重现及 美国联邦储备局 预计在2027年初维持较高利率，新加坡散户须调整投资策略，在锁定优质固定收益票息的同时，严控新元汇率风险，并摆脱追逐单一热门题材的惯性。
+
+多名金融机构财富管理与投资策略专家近日接受《联合早报》访问时指出，2027年投资环境不再是盲目押注过去赢家或依赖超低息时代的市场，投资者应聚焦实际回报、多元分散与流动性管理。
+
+东方汇理财富管理亚洲首席策略师陈达德预计，美联储将在2027年3月加息25个基点，把联邦基金利率上限推高至4.50%，并在2027年大部分时间维持该水平，直到2028年才开始货币宽松。
+
+他说：“我敦促投资者摆脱利率必将重返疫情前10年极低水平的假设。”
+
+FSM Global研究及投资组合管理部研究分析员潘哲川也认为，投资美国市场的散户应做好利率较长时间维持高位的准备，核心通胀料仍稳固，且柴油价格虽自高位回落但按年仍高出约44%，运输与运费成本仍存传导至消费价格的风险。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0035a9ff2b17fd5d46a349ff059913f8a30fcd897c571d878605d72929e4f06e&q=75"></div><p align="center"><em>加息预期与AI融资风险夹击 三大银行股跌近4%至5%</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F11aac0b385aea0db49545b8ffe24f7e6a353b12f3c71e80746e458972df04cc7&q=75"></div><p align="center"><em>黄丽芳：银行避风港为何也难挡外部寒流？</em></p>
+
+陈达德建议将优质政府债券与投资级企业债重新纳入组合，区分美国货币政策与新加坡汇率政策，并关注扣除通胀后的实际回报。
+
+潘哲川偏好三至五年期投资级债券并倾向较短久期，同时指出若10年期美国国债收益率接近5%，投资期限较长者可逐步小幅配置七至10年期政府债券以享较高票息缓冲，但对逾10年期债券维持审慎。
+
+他也提醒，在现金与短债收益已具吸引力的情况下， 黄金 在组合中更多扮演分散工具而非核心押注。
+
+华侨银行财富咨询部总经理哲安卜提醒，如有短期开支需求，最好先把钱放在新元定存或国库券确保稳妥；至于债券，则建议挑年期较短、信誉较好的投资级债券，风险较可控。
+
+大华银行存款与财富管理主管凯赛尔看好平均存续期约四至五年的发达与新兴市场投资级债券，并强调保留充裕现金以应对波动。
+
+辉立资本首席股票经纪刘伟雄指出，美欧政府债务攀升与债券供应增加令长期收益率承压，加上部分银行预测2027年底美元兑新元或跌至1.26，散户应更重视新元计价固定收益资产以免汇损侵蚀收益。
+
+他说：“如果美元兑新元贬值3%，一项年回报率4.5%的美元投资，以新元计算每年回报仅约1.4%。”
+
+针对 人工智能 （AI）投资热潮，专家认为散户不能只看基金名称而误以为已经分散风险，因为标普500指数前10大成份股权重已占约三分之一，多个股票或科技基金可能高度重叠相同的AI巨头。
+
+陈达德指出，2027年AI叙事将从基础设施支出转向变现能力、盈利与资本回报率，投资者可拓展至医疗保健、工业自动化、网络安全、国防、印度内需与拉丁美洲部分市场，以及新加坡股息股。
+
+他指出，在2026年，标普500指数的大部分回报来自“其余490只股票”，因此建议投资者应仔细审视所持基金的底层资产，了解实际风险敞口。
+
+潘哲川建议比对各基金前10大持股以发现重叠度，并留意近期AI回档时组合亏损是否超出承受范围，同时可关注2027年盈利有望反弹的医疗保健股。
+
+他说：“新加坡是另一个值得考虑的市场。投资银行、电信和工业企业，既可布局受不同因素驱动的行业，也可获得颇具吸引力的股息率。”
+
+整体资产方面，陈达德提醒，新加坡散户若已持有本地住宅房产、公积金储蓄与挂钩本地经济的收入，金融投资组合正是拓展国际多元化的重要窗口。
+
+凯赛尔则指出，高利率推高企业借贷成本并考验远期盈利估值，散户应避免频密炒作消息、盲目把股价回跌视为买点或过度执着预测市场转折，而是保留“干火药”并专注现金流稳健与资产负债表强健的优质企业。
+
+刘伟雄也提醒，庞大政府发债与AI基建融资将加剧全球资本竞争，投资重点应放在盈利、现金流、债务水平与估值合理性，并评估自身是否真的需要承担那么高的风险。
+
+標籤：美国联邦储备局、投资、投资者、新元、汇率、加息
+
+
+---
+### 原油领涨2026年大宗商品 贵金属价格重挫
+
+*2027-01-01 15:51｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffa1a32ef6f7a7f05188e2d97c174a935a60d837b1612af40aaea1dc17bfd7aec%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>布伦特原油和美国西得州中质原油价格2026年分别上涨约48%和41%，均创下2021年来最大年度涨幅。 （路透社）</em></p>
+
+伊朗战争引发历史性的能源供应危机，原油成为2026年表现最佳的大宗商品。相比下，利率攀升及美元走强，导致贵金属价格大幅下跌。
+
+人工智能（AI）投资热潮和供应中断推动铜价一度创下历史新高，破纪录的厄尔尼诺现象则影响农作物产量，推高天然橡胶、棉花、棕榈油、大豆和糖等农产品价格。
+
+路透社报道，盛宝银行大宗商品策略主管汉森（Ole Hansen）说：“踏入2027年，美元处于数月高位，中东和平仍遥遥无期，厄尔尼诺现象异常强烈，各国政府也继续大举举债，仿佛那是别人的问题。”
+
+他认为，2027年大宗商品市场可能再次经历剧烈波动。
+
+展望2027年，分析师预计，能源供应改善将限制油价上涨空间，但地缘政治紧张局势和库存偏低，将为油价提供支撑。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc5ee822a4a4d89c9c6ec0dbb238e863c2e9bde5962b50e706f76f1a028f2eb10&q=75"></div><p align="center"><em>沙特设施遭袭 油价不升反跌约0.9%</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F71442aa0e352baea7b22cbba2522d6f18a0ba6cc4b8ce2ba8964713fd2b76a28&q=75"></div><p align="center"><em>沙特首都一度拉响警报 油价周四涨超2%</em></p>
+
+市场对AI投资热潮能否延续的疑虑加深，可能使工业金属价格承压。厄尔尼诺现象导致亚洲多地天气干旱，料进一步影响全球粮食产量，使农产品价格居高不下。
+
+布伦特原油和美国西得州中质原油价格2026年分别上涨约48%和41%，均创下2021年来最大年度涨幅。
+
+国际能源署（IEA）指出，原油库存可能要到2028年才能恢复，加上地缘政治局势依然紧张，料继续为油价提供支撑。
+
+印度新德里研究机构SS WealthStreet创办人萨赫德瓦（Sugandha Sachdeva）指出，开辟替代出口路线、供应逐步恢复、高油价抑制需求，以及库存随后回升，都有助于缓解市场对供应的担忧。她预计，2027年原油市场可能出现供应过剩。
+
+另一方面，战争推高通胀，迫使央行加息，也增加了持有不产生利息收入的贵金属的机会成本。美元走强则使持有其他货币的投资者购买贵金属的成本增加。
+
+衡量美元兑六种主要货币走势的美元指数2026年上涨9.32%，创2015年以来最大年度涨幅。
+
+受上述因素影响，金价较2026年1月创下的每安士5594.82美元历史高位回落约37%，料创下2013年以来最大年度跌幅。白银和钯金价格全年跌幅均约43%。
+
+不过，各国央行购金料继续为金价提供支撑。路透社10月进行的调查显示，分析师预计2027年平均金价为每安士4650美元，高于2026年预估的4495美元。
+
+基本金属方面，铜价2026年9月攀升至每公吨1万4875美元的历史新高，但市场担忧AI投资步伐可能放缓，导致铜价11月大跌15%，创15年来最大单月跌幅。
+
+铁矿石价格则受到中国需求疲弱和全球供应增加的双重打击。
+
+厄尔尼诺现象导致亚洲主要农作物产区天气干旱，加上伊朗战争推高燃料价格、造成化肥供应紧张，影响农作物收成，带动多种农产品价格上涨。
+
+天然橡胶价格2026年上涨超过41%，是涨幅最大的大宗商品之一，仅略逊于布伦特原油。棉花价格上涨30%，大豆涨约20%，棕榈油涨约18%，糖价涨13%。
+
+咖啡价格则从2025年的历史高位回落。天气条件有利，加上全球最大咖啡生产国巴西等地扩大种植面积，市场预计全球咖啡供应将出现过剩。
+
+2024年表现最佳的大宗商品可可，也因全球产量回升及巧克力需求疲弱而面对价格下行压力。
+
+標籤：油价、黄金、利率、美元
+
+
+---
+### 吉宝：M1与星和合并有利集团 星和每涨0.1元可减少吉宝5500万元账面亏损
+
+*2027-01-01 14:58｜胡渊文*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbfd5657f4fe38a250977a07c0aa6f1dd5cbbf70affaf10d990e1ee6b5ed3a889%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>卢振华强调，非核心资产变现产生的账面亏损，不会影响集团的普通股息。 （吉宝提供）</em></p>
+
+吉宝 （Keppel）认为， 第一通 （M1）与 星和 （StarHub）拟议合并是一项有利于集团的交易，而来自第一通和旧有钻油台的非现金亏损，不意味集团投资回报欠佳。
+
+吉宝总裁 卢振华 星期五（1月1日）发表新年致辞时指出，通过把第一通脱售给星和，集团将以竞争激烈的市场中持有的非上市投资，换取一家规模更大、更具效率的上市电信公司股权，同时不再把第一通纳入集团合并财务报表。
+
+他说，当本地电信市场整合为三家业者，星和竞争地位增强，带来的增长潜力也能让吉宝受益。这将提高星和对战略和财务投资者的吸引力，让吉宝有更多退出投资的选项，包括有序减持股权或以股代息（distribution in specie）派发给股东。
+
+针对一些投资者担心第一通和旧有钻油台资产变现所产生的非现金亏损，意味着集团投资回报欠佳，卢振华强调，情况并非如此。
+
+自2020年10月以来，吉宝通过非核心资产变现取得的累计收益约达41亿元，这已计入第一通与星和拟议合并交易预计产生的3亿7500万元账面亏损。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc0b88faf45bfda41a9ceb4f620687d0d372e02f07e2cc0e99026353f00c423fd&q=75"></div><p align="center"><em>盘点2026年财经界大事件：在狂热与忧虑间摇摆</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F12208fafc35eb7ae7119c3dc7a6c8c3d43abb3ab01ba6088a498d8707d034ee0&q=75"></div><p align="center"><em>资媒局邀公众就星和与第一通合并计划提意见</em></p>
+
+这项交易的实际账面亏损，要等到今年上半年完成交易时才能确定。自合并消息公布以来，星和股价已显著上涨。星和股价每上涨0.1元，吉宝所持股权的价值就会增加约5500万元，相应减少账面亏损。
+
+卢振华也强调，非核心资产变现产生的账面亏损，不会影响集团的普通股息。集团也会拨出已完成资产变现交易实际所得款项总额的10%至15%，用于派发特别股息。
+
+吉宝去年宣布的非核心资产变现交易总额约达41亿元，远超全年20亿元至30亿元的目标。集团将加快资产变现步伐，力争在2030年底前完成大部分非核心资产变现，以取得资金推动业务增长、减少债务及回馈股东。
+
+截至去年7月，集团的管理资产规模已达1060亿元，提前超越1000亿元的目标。截至去年10月新增的管理资产规模接近200亿元。集团将通过扩大后续基金的规模，以及可能收购具有互补优势的资产管理平台，加快实现2030年底管理资产规模达2000亿元的目标。
+
+此外，吉宝预计美国近期实施的半导体出口管制对集团影响有限。受影响市场中集团仅在新加坡有业务，目前正为西方超大规模云服务商开发两座新数据中心。
+
+吉宝星期四（12月31日）闭市收报8.84元，去年全年下滑14%；星和收报1.20元，全年上涨5%，在去年11月24日宣布收购第一通后，股价累计上涨19%。
+
+標籤：吉宝公司、第一通（M1）、电信业、星和、卢振华
+
+
+---
+### 盘点淡马锡GIC过去一年布局 交易总额大增投资AI全产业链
+
+*2027-01-01 07:00｜胡渊文*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F661b81ae40ef162e5c4e99e81ec674a01582be3eb80955330621c3310828036b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>在地缘政治风险升温和融资成本居高不下的环境中，两家机构也看重基础设施和另类投资所带来的分散风险效益。 （档案照片）</em></p>
+
+在 人工智能 （AI）投资热潮推动下， 淡马锡控股 和 新加坡政府投资公司 （GIC）过去一年参与的公开投资交易总额大增，分别是2025年的11.4倍和3.4倍，主要由美国两大人工智能公司 OpenAI 和 Anthropic 的巨额融资推高。
+
+受访分析师指出，两家机构积极布局AI产业链，但投资机会不限于开发大型模型的科技企业，也涵盖晶片、数据中心、电力基础设施，以及将AI应用于不同领域的企业。在地缘政治风险升温和融资成本居高不下的环境中，两家机构也看重基础设施和另类投资所带来的分散风险效益。
+
+根据彭博截至2026年12月23日收集的交易资料，淡马锡这一年共有54项公开投资，有披露数额的交易总值达3461亿元，高于前一年的304亿元。GIC共计35项投资，披露总额1464亿元，高于前一年的435亿元。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffd086f5779c8b54d7a83186071eac39552c23b41322a96c60a55caaa63a90e9f&q=75"></div>
+
+彭博数据包括尚未完成的交易，总额是各项交易的总金额，并非两家机构各自投入的资金。此外，两机构不公布所有投资项目。
+
+彭博数据显示，淡马锡和GIC各有17项投资归入科技领域，涉及的交易金额分别占各自交易总额的85%和95%。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc0b88faf45bfda41a9ceb4f620687d0d372e02f07e2cc0e99026353f00c423fd&q=75"></div><p align="center"><em>盘点2026年财经界大事件：在狂热与忧虑间摇摆</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F71675e0a1208368fce0cb026c3afe6efaa0138dcca1ce9bf3fc3d5e46fb985c6&q=75"></div><p align="center"><em>主权基金占全球百大资产所有者总额41.2%创新高 GIC“亚洲五强”中排第四</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe4fc90f810ac3e103cd0678a314c6e4effe83e2ad114959e5793ee652a49c705&q=75"></div>
+
+其中，淡马锡参与OpenAI在2026年2月发起的融资，总融资额达1220亿美元（约1584亿新元）。GIC在2月和4月两次领投Anthropic，淡马锡也参与。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6bcb072404b9a37b9caedb1aa785344eb7fa3b4e02aba8a970cb5ca00b055da1&q=75"></div><p align="center"><em>GIC在今年2月和美国投资公司Coatue领投Anthropic总额300亿美元的融资。Anthropic今年11月在纳斯达克交易所上市。（路透社）</em></p>
+
+FSM Global研究及投资组合管理部研究分析员高苑惠接受《联合早报》访问时说，AI是淡马锡的重点投资领域，投资范围涵盖整个产业链，包括晶片、数据中心、能源基础设施、云服务供应商、基础模型，以及AI应用。
+
+截至2026年3月底，AI相关投资占淡马锡投资组合价值的6%， 公司希望到2031年把这一比率提高至最高15%。 美国将是这一战略的核心市场。
+
+从这一年投资案例看，淡马锡对AI在不同行业的应用也颇感兴趣。
+
+例如，淡马锡2026年2月参与美国自动驾驶公司Waymo总额160亿美元的融资，也先后参与英国AI药物研发公司Isomorphic Labs的两轮融资。后者利用AI设计和开发新药物，两轮融资总额超过71亿美元。
+
+在晶片领域，淡马锡2026年6月参与领投荷兰半导体设备公司Nearfield Instruments的新一轮融资。这家公司专门开发用于先进晶片制造的精密测量和检测技术。
+
+GIC的AI投资同样涉及不同应用领域，包括为律师和企业法律部门提供AI工具的美国公司Harvey，以及数据和软件开发平台Supabase。
+
+自2026年11月以来，AI股遭到抛售，反映市场担忧巨额AI投资能否兑现成现金流。淡马锡新加坡投资组合管理公司总裁方静仪12月9日在伦敦举行的彭博大会上说，近期美国AI股票遭到抛售，为加大该领域投资提供机会，淡马锡对AI领域的敞口仅占整体投资组合的约8%，仍处于相当低的水平。
+
+她认为，开发AI技术的企业和应用AI技术的企业，都存在投资机会。
+
+高苑惠指出，除了AI，淡马锡计划在未来五年扩大核心增值型基础设施和私募信贷的投资，将两者占投资组合价值的比率，分别从目前的约1%和2%，提高至5%。
+
+这反映淡马锡看好长期需求增长所带来的机遇，包括电网现代化、再生能源、储能和传统银行贷款以外的融资方案。
+
+GIC在基础设施和房地产领域的投资，包括与巴西能源公司Neoenergia扩大在输电资产方面的合作，以及携手房地产投资管理公司安博（Prologis），成立规模达16亿美元的合资公司，在美国主要市场发展和持有物流设施。
+
+此外， GIC计划未来三年额外投入300亿美元于对冲基金 ，重点关注环球宏观、量化及多策略基金，以进一步分散投资风险。
+
+研究主权财富基金的西班牙IE商学院教授罗梅拉（Manuel Romera Robles）受访时指出，中东冲突推高能源价格，加剧通胀压力，也抬高融资成本，主权财富基金必须重新评估交易的风险和潜在回报。
+
+他说，主权财富基金因此更审慎挑选投资项目，也更关注基础设施和私募信贷。部分基础设施项目能带来相对可预测的收入，私募信贷投资者则可直接与借款方商定融资条件。
+
+除了科技和基础设施，淡马锡和GIC也在消费领域寻找投资机会，投资对象从超级跑车制造商、高端运动鞋品牌，到日本生活用品零售集团和酒店。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5f70c185f5bd5183a432cadedc1fe14a251db5edb4b3eb3cbb280216a472afdb&q=75"></div><p align="center"><em>科尼赛克由瑞典汽车工程师克里斯蒂安·科尼赛克于1994年创办，是瑞典一家标志性的超级跑车制造商，总部位于恩厄尔霍尔姆（Ängelholm）。（取自Koenigsegg文告）</em></p>
+
+淡马锡旗下私募股权投资机构65 Equity Partners 入股瑞典超级跑车制造商科尼赛克（Koenigsegg） ，淡马锡也完成对意大利高端运动鞋品牌Golden Goose的投资，并加码印度乳制品品牌Country Delight。
+
+GIC则入股日本时尚及生活零售集团 Sazaby League ，集团经营的品牌包括Afternoon Tea和Ron Herman。此外，据媒体报道，GIC在2026年9月斥资约10亿元，收购分布在日本11个城市的16家酒店。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F386995556cfc8832688e6044d52b848939d81833641d5797eb1ea764c121e6f2&q=75"></div><p align="center"><em>日本时尚及生活零售集团Sazaby League旗下的品牌Afternoon Tea。（互联网）</em></p>
+
+展望2027年，罗梅拉认为，主权财富基金须关注三大挑战：AI企业收入能否支撑估值、电力供应能否跟上行业扩张；高利率推高私募市场资产的再融资成本，压低投资回报；关税和技术出口限制可能改变可投资的市场和行业。
+
+他说：“如果借钱更贵、收入到账更晚、退出时间也推迟，这笔投资还能赚钱吗？”
+
+高苑惠对2027年的投资前景审慎乐观。尽管市场预料仍会波动，AI供应链需求依然强劲。她看好韩国和台湾的半导体股，对估值偏高的美国股市则较为审慎。
+
+她认为，散户可借鉴两家机构分散投资的原则，而非跟进个别交易。AI投资机会不限于晶片制造商和科技平台，也包括数据中心、电力基础设施，以及利用AI提高营运效率的企业。投资者应注重企业估值、盈利基本面和现金流，而非盲目追逐市场热点。
+
+標籤：淡马锡、GIC、新加坡政府投资公司、投资、人工智能、AI
+
+
+---
+### 房贷会更贵？股市能回升？我的钱还安全吗？2027年五大财经看点
+
+*2027-01-01 05:00｜甘田*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F49fc8f0b3c0b37771c1df9ed6924a719ec5f390ca9f5b90b6118e55794296e05%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>从本地放眼区域经济，新柔地铁预计2月通车，新加坡也将接任亚细安轮值主席国。往返新柔两地的生活方式和经贸合作，都有什么新的发展值得关注？ （海峡时报）</em></p>
+
+2026年，美联储重启加息，海指攀上新高后大幅回落。踏入2027年，手握股票的投资者能否等到股市回升？准备买房的人，又会面对怎样的房价和借贷成本？
+
+从本地放眼区域经济， 新柔地铁 预计2月通车，新加坡也将接任亚细安轮值主席国。往返新柔两地的生活方式和经贸合作，会迎来什么变化？
+
+《联合早报》综合金融机构和受访者的分析，带你展望2027年五大财经看点：
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0e03aebb5e2dd9ec6c635b4c08ee4332d8e33ff26850bb779038de578021d5d7&q=75"></div><p align="center"><em>值得一提的是，银行的浮动利率房贷通常以复利SORA加上贷款利差计算，有房贷的读者还须留意实际房贷利率的变化。（档案图片）</em></p>
+
+原本盼着利率下降的屋主，2027年可能还得为房贷开支多作打算。 美联储 在2026年9月和12月两度加息，把政策利率目标区间提高到4%至4.25%。
+
+2027年会加息几次？大华银行和华侨银行的研究团队都预测两次，每次0.25个百分点，但前者认为会在1月和3月，后者认为会在1月和4月。星展集团研究团队则预计第一季再加息一次后暂停。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5ae4ea1477ce27a8eed6878fc29b5b9bfb2bc5778341481c8d1f78429fce3a4b&q=75"></div><p align="center"><em>金价四年来首录年度跌幅 分析师看好明年回升至最高5000美元</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe524ff53a6fba3d24fb940f5106e442b4e80b701e7467d4b1c05ff3ac1e0a42a&q=75"></div><p align="center"><em>海指2027年能否再创新高？金融机构最高看至6200点</em></p>
+
+美国加息会影响全球资金和利率走势，新加坡利率也可能受到牵动。大华银行研究团队预计，三个月复利新元隔夜利率（SORA）将从2027年首季的1.56%，逐季升至第四季的1.70%。
+
+华侨银行汇率及利率策略主管张淑娴也预计，隔夜SORA到2027年底将在1.7%左右波动。
+
+屋主看来要做好准备迎接较高利率，但目前看来不会回到2023年至2024年的高利率时代，当时三个月SORA最高超过3.7%，房贷利率可高达4.5%至4.6%。
+
+2026年9月， 海指 一度突破5800点，随后大幅回落。经历这一轮起伏， 投资者在2027年还有机会看到海指再创新高吗？ 多家金融机构对后市仍持乐观看法。
+
+摩根大通分析师团队把海指2027年的基本情境目标定在6000点，乐观情况下可达6200点。
+
+星展集团研究团队预计海指2027年底可达5550点，花旗研究团队则给出5325点的目标，对2027年上半年的新加坡股市的态度趋于谨慎。
+
+占海指逾半权重的三大 银行股 能否重拾涨势，是市场关注的焦点。华侨银行高级股票分析师王德清看好财富管理等业务继续支撑银行盈利，花旗分析师团队则担心净利息收益率收窄和融资成本上升。
+
+多家金融机构认为，2027年新加坡股市的投资机会将不局限于银行股，具备盈利增长潜力和稳定派息能力的企业也值得关注。辉立证券首席股票经纪谭莹莹也预计，随着 人工智能 （AI）投资增速放缓，部分资金可能转向能源、公用事业、电信和制造业等传统行业。
+
+市场分析公司LSEG旗下富时罗素全球投资研究部资深经理张若芃接受《联合早报》采访时说，新加坡股市在2026年能源冲击和科技股抛售期间相对抗跌。
+
+她认为，股息率较高、估值合理，仍是2027年新加坡股市的优势。
+
+准备在2027年买房的人，料有更多新盘可选，但房价和每月须偿还多少贷款，仍是两笔要算清楚的账。博纳产业（PropNex）研究与内容主管黄秀莹估计，不包括执行共管公寓（EC），新加坡2027年可能推出约27个私宅项目、约1万2400个单位。
+
+她预计发展商全年可售出约1万1000至1万2000个 私宅 单位（不包括EC）。
+
+尽管新盘供应略高于2026年，分析师仍预计房价会上涨。合登集团（Huttons）预计，若无意外情况，2027年整体私宅价格可能较2026年上涨2%至5%。
+
+黄秀莹指出，较高的购地和建筑成本可能影响新盘定价。借贷成本上升则会增加买家的每月还款额。
+
+不过，业界对短期行情更谨慎。新加坡国立大学城市与房地产研究院（IREUS）12月22日公布的调查显示，房地产业者对接下来半年的市场前景由乐观转为悲观。约88%的受访者把通胀和利率上升列为未来六个月的主要风险，高于上一季的81.8%。
+
+研究院院长钱文澜教授指出，新盘可能带动积压的购屋需求，但开盘价仍高，买家料会更谨慎地选择。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F098c7e699151d74bd0e0081e033ca30177a329b76f59a6a56f784f2ae57d51d8&q=75"></div><p align="center"><em>新柔地铁运营公司近期公布，往返两地的标准车资合计约12元，其中从新加坡到新山的单程车资为9新元，回程为9令吉（约2.8新元）。（海峡时报）</em></p>
+
+2027年2月，新柔地铁（RTS Link）预计投入载客服务，该地铁连接兀兰北站（Woodlands North）和新山的武吉查卡站（Bukit Chagar）。
+
+两站列车车程约五分钟，高峰时段每小时单向可接载多达1万人次。乘客在出发站完成两国通关手续。
+
+运营新柔地铁的新马联营公司RTS Operations（简称RTSO）上星期公布标准单程票价：从新加坡出发的单程车资为9新元，从新山出发则为9令吉（约2.8新元）。马国交通部计划推出月票配套，新加坡暂无月票计划。
+
+新加坡工商联合总会的一份研究报告预计，新柔地铁通车后，更多新加坡人料到马来西亚柔佛州新山消费，当地零售餐饮收益预计增加10亿5000万元，比新山人在新加坡新增消费7亿5600万元多近四成。不过报告指出，如果马来西亚政府为当地居民提供车资补贴，或吸引更多新山消费者来新。
+
+全国商联总会秘书长李庆文则认为， 邻里商店 有便利和价格合理的优势，居民日常消费习惯不会轻易改变。
+
+在电商和“零元包邮”促销的冲击下，邻里商店已经面临重重挑战，新柔地铁通车会进一步加剧竞争，还是能吸引更多马来西亚游客前来消费，仍有待观察。
+
+2026年尾，新加坡金融机构接连遭遇网络攻击，涉及证券交易、资产管理、支付和个人理财等业务，引发人们对存款和投资资产安全的担忧。
+
+马来亚银行（新加坡）网银平台遭网络攻击，138名客户的户头被转走共22万7000元。至今的调查显示，银行个人网银平台的身份验证程序存在漏洞。新加坡其他主要银行经检查后，并未发现它们的网上银行和手机银行应用存在类似漏洞。
+
+随着人工智能降低网络犯罪的技术门槛，不法分子能更迅速、更大规模地发动攻击。即使客户资产当下没受损，外泄的个人资料、投资持仓和交易记录，也可能在数月甚至数年后被用来实施更具针对性的诈骗。
+
+新加坡金融管理局已要求金融机构保持高度戒备，加强安全监测和系统防御能力，并做好业务中断的应变准备。新加坡银行公会说，银行已大幅加大力度强化网络防御，并可能会采取额外的预防措施以保护客户，若因银行自身或外包服务提供商的 网络安全 防线被攻破而导致客户账户受损，银行将予以赔偿。
+
+对普通消费者而言，除了提高防骗意识，也应善用银行的资金锁定功能、开启交易通知，以及避免在不同平台使用相同密码。
+
+如何在交易便利与资金安全之间取得平衡，将是新一年金融业和消费者共同面对的课题。
+
+標籤：美国联邦储备局、房贷、利率、海峡时报指数、银行股、私宅
+
+
+---
+### 傅长春储运集团联合创办人傅新春逝世 享嵩寿103岁
+
+*2026-12-31 23:42｜王阳发*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff438d1126858e340b5f2aa1d988ed50eaca63cdd152fdefb4ef88fea10063897%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>百岁高龄的傅新春生前坚持阅读新闻，跟进国内外大事，也依然活跃于会馆晚宴与慈善筹款活动。 （周国威摄）</em></p>
+
+我国知名企业家、华社领袖傅新春星期三（12月30日）晚上逝世，享嵩寿103岁。
+
+傅新春是傅长春储运集团（Poh Tiong Choon Logistics Group）联合创办人，生前积极生活，直到一个多月前还接受《联合早报》采访，畅谈自己高龄抗癌的经历。
+
+直到今年，他仍然每周四天到公司报到，并坚持阅读新闻跟进国内外大事，也依然活跃于会馆晚宴与慈善筹款活动。
+
+根据早报2026年11月中的报道，傅新春在约10年前、92岁高龄时确诊晚期肾癌。他积极配合治疗，最终抗癌成功。
+
+受访时精神矍铄、思路清晰的傅新春表示，经历过三次“生死大考”的他，面对癌症病情并不恐惧，而是抱着“一步一步去应对”的态度，全力配合医生的治疗。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0a9a4e6489e30fc3c97f752e804d5aee6e13b247fd71a2a85c3e1f33c9e264c3&q=75"></div><p align="center"><em>高龄患癌不放弃 102岁傅新春成功抗癌</em></p>
+
+他在2021年出版回忆录《漫漫人生路》，回顾一生的欢乐与挫折、成功与痛苦。书中记载了他的三次“生死大考”：日治时期遭人持枪指头、出海遇上船只沉没，以及误服汽油导致肺部损伤。
+
+他日前受访谈到自己面对困难的态度时说：“面对困难一定要尽力去拼。我的性格是一辈子做生意养成的，遇到任何问题都要正面面对，绝不躲避。”
+
+傅新春生前也是新加坡傅氏公会永久荣誉会长、会务顾问、产业信托人和前会长。
+
+根据新加坡傅氏公会在脸书发布的讣告，傅新春祖籍福建安溪，生长于新加坡。他一生勤恳豁达，乐善好施，15岁辍学割胶务农，二十余岁与弟弟创办傅长春储运集团。
+
+1950年，傅新春与二弟傅春火联合创办傅长春储运集团，傅春安后来也于1964年加入公司。
+
+公司取名“傅长春”，是因为兄弟的名字都带个“春”字，而老家当年开设的杂货店“新成春”，也有个“春”字。傅家兄弟认为，“长春”寓意甚佳，作为公司字号很吉祥。
+
+傅长春储运集团后来茁壮发展，成为本地一家知名企业，也曾在新加坡交易所上市。
+
+傅新春长期热心宗族事务与社会公益，从商之余也服务社区。他心系教育事业，曾担任平仪中学赞助人多年、建国中学董事，以及培同小学顾问。他在1999年获颁公共服务奖章（PBM），2023年再获颁公共服务星章（BBM）。
+
+傅新春在家中排行老大，有六弟一妹，年逾90岁的幼弟傅春安，以及胞妹傅秋菊仍健在。
+
+傅新春育有四男五女，妻子李腰、长子及一名女儿已先他离世，遗下三子四女及多名孙辈、曾孙辈。
+
+傅新春的治丧处设在光明山弯（Bright Hill Crescent）17B，出殡仪式定于来临星期二（1月5日）上午10时40分，之后遗体送往万礼火化场火化。
+
+標籤：企业、华社、逝世、抗癌
+
+
+---
+### 作为预防措施 大华银行暂停线上表格提交服务
+
+*2026-12-31 21:47｜萧维旸*
+
+作为预防措施，大华银行（UOB）已暂停线上表格提交服务。至于个人互联网银行（personal internet banking）及数码银行平台UOB TMRW的服务，均不受影响，客户仍可正常使用。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffecf5fd902d42f8bc55b0b79a83b5762cae00fe22fb604157f240809d37c3c22%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+
+大华银行已暂停线上表格提交服务，需要提交表格的客户，可前往分行办理。如需紧急协助，可致电客户联络中心，或联系客户经理。 （档案照片）
+
+作为预防措施，（UOB）已暂停线上表格提交服务。至于个人互联网银行（personal internet banking）及数码银行平台UOB TMRW的服务，均不受影响，客户仍可正常使用。
+
+大华银行星期四（12月31日）在银行网站发出“暂停网上表格提交服务”的通知，并提醒需要提交表格的客户可前往银行分行办理。如需紧急协助，可拨打客户服务热线，或联系客户经理。
+
+银行在通知中说，银行正努力尽快恢复受影响的服务。在持续加强安全措施的过程中，客户在使用银行服务时，也可能须接受额外验证。
+
+银行说：“对于所带来的不便，我们深表歉意，并感谢客户的耐心与理解。”
+
+大华银行提醒所有客户保持警惕，避免点击可疑链接，切勿向任何人透露银行户头登录凭证或一次性密码（OTP）。
+
+金管局：网安事件后若有未经授权交易 金融机构必要时应赔偿
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2d7a7d78839df9f39b67ff8a09aa34c86d02a83c5d15fd80e350e69ad9a63db6&q=75"></div>
+
+金融网安风险升温 多开几个户头更安全吗？
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c&q=75"></div>
+
+大华银行星期四股价跌0.35%至34.17元，今年以来则已跌超过3%。
+
+標籤：大华银行
+
+
+---
+### 网络威胁加剧 部分亚洲金融机构收紧数码服务回归电话与人工审核
+
+*2026-12-31 19:56｜王阳发*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F74f0b2317260a31d94725da8f36c718596d8eef98d10c5624aa4ed4ed12b2e1c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>随着人工智能使网络攻击手段愈发复杂，一些金融机构开始回归电话下单和人工审核模式，宁可牺牲效率，也要防范潜在的欺诈损失。 （路透社）</em></p>
+
+网络安全 专家指出，亚洲 金融机构 正面对成本上升和交易速度放缓的局面。为应对日益增长的网络威胁，这些机构不得不收紧它们的数码服务，以免这类威胁可能导致经济损失并削弱客户信心。
+
+路透社星期四（12月31日）发自香港和北京的报道说，随着 人工智能 使网络攻击手段愈发复杂，一些金融机构开始回归电话下单和人工审核模式，宁可牺牲效率，也要防范潜在的欺诈损失。
+
+科技研究公司Omdia的首席分析师苏廉节说：“亚洲各地金融机构正面对严峻的网络威胁，安全团队的工作量已达到平时的数倍。”
+
+这些限制措施凸显了全球银行业所面对的一个日益严峻的困境：在推广即时支付和数码交易的同时，银行却愈发依赖共享云基础设施、支付网络以及各类技术服务供应商。
+
+网络安全专家指出，亚洲地区因快速普及即时支付，且日益依赖共享云平台、支付系统及市场数据系统，因而面对着更高的风险敞口。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c7f7905b2b26a6203b641e40052dc8c356480099003d5c67f5d24b6e566e352&q=75"></div><p align="center"><em>康盛人生集团遭网络入侵 业务应用系统遭未经授权访问</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbceb63ed4192e396d241727981f73d2cebb908de44a7942842542f4e4f53180a&q=75"></div><p align="center"><em>医疗服务商系统遭入侵 英康和MSIG保户资料恐外泄</em></p>
+
+全球金融监管机构已发出警告，针对金融机构或关键技术服务供应商的网络攻击，可能会跨越国界和市场蔓延，从而威胁到金融稳定。
+
+根据企业声明以及金融和网络安全领域高管的说法，在部分亚洲市场，顾客如今不得不通过电话联系银行工作人员或经纪人来办理业务，而无法使用手机应用。此外，一些场外交易现在也需要签署纸质表格。
+
+在马来西亚，券商成功证券（Berjaya Securities）于12月25日至27日假期期间，临时暂停其交易平台服务。这是在马来西亚政府上调网络威胁等级后采取的预防措施。成功证券执行董事李婷婷（译音，Lee Teng Teng）向路透社透露，客户可以通过电话联系交易代表进行下单。
+
+她说，此举旨在“最大限度地降低长假期间可能面对的网络安全风险”，并补充说，这并非由任何已发生的网络安全事件所引发。
+
+交易员在通过公司系统将订单发送至马来西亚交易所（Bursa Malaysia）之前，会先核实客户的姓名与代码。
+
+成功证券于星期一（28日）恢复了交易员的交易系统，但其网上和手机应用仍处于暂停状态，直至另行通知。
+
+在马来西亚将国家网络威胁等级从“中等”上调至“警惕”级别后，马国国家支付网络运营商PayNet针对部分数码支付方式实施了每笔交易不超过1万令吉（约3120新元）的临时限额。
+
+PayNet指出，这属于预防性措施，并非由已确认的安全漏洞所致。用户仍可通过银行间转账系统（Interbank GIRO）进行大额支付，或在现有每日限额内通过多次转账完成支付。
+
+PayNet发言人称，这一临时限额旨在“增加操作门槛”，从而降低发生大额未经授权转账的风险。
+
+本星期，中国多家大型银行重新启用人工对企业支付业务进行审核，并加强对第三方系统的监管。此前曾有黑客从部分企业户头中窃取了数百万元人民币的资金。
+
+在亚洲其他地区，柬埔寨中央银行将两周期间银行间转账限额设定为200万瑞尔（约640新元）。马来亚银行（新加坡）（Maybank Singapore）则在发生总额达22万7000新元的未经授权转账后，暂停了某些网上银行服务。
+
+马来亚银行星期四称 ，经核实在网络安全事件中损失存款的用户已获赔偿。它已向一些分行增派人手并延长营业时间。
+
+这些限制措施凸显了保护数码服务所带来的财务成本。银行为了更严密的防护，不得不牺牲自动化交易的速度与效率，转而采用更依赖人工的保障方式。
+
+马来西亚券商达证券（TA Securities）在星期四发布的一份研究报告中指出，到2027年，网络安全方面的支出可能会加剧银行的成本压力，进而抵消数码化和人工智能所带来的部分效率提升。
+
+苏廉节表示，银行很可能会继续增加人工审核环节，并加大对人工智能检测和身份验证机制的投入。这意味着，只要网络威胁持续处于高水平，数码支付和交易就可能继续面对一定程度的阻碍。
+
+他指出：“鉴于网络攻击在短期内不太可能减少，金融机构必须‘以人工智能对抗人工智能’。”
+
+標籤：网络安全、金融机构、人工智能
+
+
+---
+### 泰国预警AI假新闻激增 经济与社会稳定面临挑战
+
+*2027-01-01 20:33｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff4aa3990aab3795ca54bb385ce02f95d17bc68f37b62e0492dfd183abcdea217%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>泰国反假新闻中心去年首11个月监测了近4500万条网络消息，其中超过778万条须核实，8494条转交相关部门联合调查。 （示意图/路透社）</em></p>
+
+（曼谷讯） 泰国 当局提醒，受到人工智能技术发展的推动，2027年预计会出现更多更尖锐、更复杂的虚假信息浪潮。同时，贸易摩擦、人工智能投资放缓及不断上升的网络安全威胁，可能在新一年里拖累泰国的经济表现。
+
+《民族报》星期五（1月1日）报道，泰国反假新闻中心去年首11个月监测了近4500万条网络消息，其中超过778万条须核实，8494条转交相关部门联合调查。
+
+在受调查的信息中，有1260条或约29%确认为假新闻。当中针对政府政策的假新闻最为普遍，占所有移交联合调查案件的约68%。
+
+去年最受泰国民众关注的假新闻主要涉及环境污染、天气和政府政策，包括曼谷市政府取消多个蓄水工程导致严重水灾，以及工厂排放废水导致河水变黑等不实消息。
+
+当局预计，2027年有四种虚假信息传播手法将日益普遍，包括利用 人工智能 （AI） 深伪技术冒充公众人物或亲友诈骗、针对不同群体的喜好和观念批量生成假新闻、利用虚假账号跨平台传播误导性短视频，以及对真实照片、报道或数据断章取义，误导公众。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8f1adbbc6dc2f9d182d3827ea6eaac9a9b50ad85330e149f0f7289ef7318eec5&q=75"></div><p align="center"><em>泰国政府揭示新年施政重点 加速经济转型布局未来产业</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8e23c5573567996a6d3a9938321f93e838eaba81fe8e7673f89dedb5b1a2f091&q=75"></div><p align="center"><em>AI与电动车投资带动外贸激增 泰国拟扩建林查班港</em></p>
+
+对此，泰国国家经济与社会发展委员会秘书长达努差提醒，虚假信息的影响力日益扩大，加上民众容易轻信未经核实的消息，是容易被忽视的风险。
+
+他说：“如果我们继续轻信各种信息、不理性判断，一直停留在信息茧房（回音室）里，对一切持负面看法，忽视身边的美好事物，并把这种心态传递给下一代，社会就会越来越分裂。这种分裂将影响国家稳定。”
+
+除了虚假信息对社会的冲击，达努差也警告，AI领域的投资和安全风险可能影响泰国经济表现。
+
+他说，全球利率持续高企，过去为扩张业务而大举借贷的科技企业面对沉重的偿债压力，可能拖慢AI投资步伐。
+
+此外，美国对先进晶片的出口限制，可能导致泰国数据中心和电子产业供应链的投资增长放缓。
+
+贸易摩擦升级也是一大风险，尤其泰美关税谈判若未能取得有利结果，泰国出口商可能受到冲击。
+
+国内方面，生产力下降已使泰国潜在经济增长率从过去的4%至5%，降至目前的2.7%至2.8%。人口老龄化和家庭债务居高不下也给经济增长带来挑战。
+
+泰国国家经济与社会发展委员会估计，泰国今年经济增长介于2%至3%。
+
+標籤：泰国、人工智能、AI、假新闻、经济
+
+
+---
+### 旅客使用MyNIISe遇阻 马国准续用网站及旧应用提交入境卡
+
+*2027-01-01 19:02｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8996b8d9e9c2c3ec1d0ae9d18b2f0e57f11a63d96f9f41df6c3c00ef3159076f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>马国国家综合移民系统（NIISe）星期五（1月1日）发文告指出，因部分旅客使用MyNIISe 2.0遇阻，当局允许旅客通过其他管道提交电子入境卡。 （取自NIISe脸书）</em></p>
+
+因部分入境马来西亚的旅客在转用全新的MyNIISe 2.0手机应用期间遇阻，马国当局宣布，过渡期间仍允许旅客通过网站或旧版应用提交电子入境卡。
+
+马国边境管制与保护机构早前宣布，从2027年1月1日起，包括新加坡护照持有者在内的外国旅客须在入境前三天内完成申报，经新山苏丹依斯干达大厦等指定关卡入境者也不例外。
+
+不过，新措施在星期五（1月1日）落实后，有不少新加坡公民申诉无法通过手机应用完成申报。一些旅客使用MyNIISe应用时，遇到无法选择入境日期、扫描护照时应用突然关闭等问题。
+
+对此，马国国家综合移民系统（NIISe）脸书专页发文告说：“我们理解旅客，尤其是新加坡公民，在过渡至全新的MyNIISe应用期间所面对的不便。”
+
+文告指出，过渡期间，旅客除了通过NIISe官网，也可通过现有的移民局门户网站提交电子入境卡；仍在使用旧版应用的用户，亦可继续通过该应用提交马国电子入境卡（Malaysia Digital Arrival Card，简称MDAC）。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F158509a6a9172d123f65c77bc74ce6db9f2d351d484b106e6f53760cc77cb604&q=75"></div><p align="center"><em>马国关卡通关系统疑故障 大批旅客排长龙通关兀兰关卡出境拥堵</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7dfc2da10cbc4703961ad5e329b85d9d9ead7dc8b367a2ef4fc80302d242a57c&q=75"></div><p align="center"><em>准证费上涨叠加新柔地铁竞争 新山跨境德士忧生计</em></p>
+
+文告也感谢旅客在当局持续改善服务、致力提供更顺畅出行体验期间，保持耐心，并给予理解与配合。
+
+標籤：马来西亚、入境、新加坡
+
+
+---
+### 马国网络犯罪法令生效 严打AI诈骗与数码威胁
+
+*2027-01-01 17:55｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fed6aa55b1d844920cb2e1f6eef8a9cb6eb6e1539a1963a8da4dfb7a96916bce4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>马来西亚《2026年网络犯罪法令》星期五（1月1日）正式生效，以应对网络诈骗、身份盗窃及滥用AI技术等网络犯罪。 （法新社）</em></p>
+
+（吉隆坡综合讯） 马来西亚 《2026年网络犯罪法令》正式生效，将人工智能诈骗等数码威胁明确纳为刑事罪，以应对日益复杂的网络犯罪。
+
+马国警察总长莫哈末卡立星期五（1月1日）发文告说，新法令是强化国家网络安全及保障人民权益的重要举措，让执法机构将能更全面有效地打击网络犯罪，增强民众对国家数码环境安全的信心。
+
+他指出，新法令扩大刑事罪行范围，并加强预防、调查及执法机制，以应对网络诈骗、身份盗窃、滥用人工智能（AI）技术，以及针对国家关键资讯基础设施的网络攻击等威胁。
+
+莫哈末卡立强调，警方将以专业及廉正态度执法，加强与相关政府机构的战略合作，确保预防及打击网络犯罪取得成效。
+
+新法令2027年1月1日生效 ，取代此前的《1997年电脑犯罪法令》，进一步扩大网络犯罪涵盖范围。其中，任何人通过电脑系统传送、散播、发布、出售或以其他方式提供他人的私密影像，一旦罪成，可被判处最高五年监禁、罚款30万令吉（约9万3000新元），或两者兼施。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c&q=75"></div><p align="center"><em>应对网络威胁 马来亚银行与联昌银行调低海外转账限额</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff13e44f9c2a0c814efd959887faf882bc2f9200b08d5a6f370b72f46c3c50a1c&q=75"></div><p align="center"><em>马国上调网络安全威胁级别 多家银行限制海外登入</em></p>
+
+若有关内容模仿真实人物、物件、地点、实体或事件，足以令人信以为真，且发布者意图借此犯罪或协助他人犯法，一旦罪成，可被判处最高七年监禁、罚款最高50万令吉，或两者兼施。这项条文不局限于特定AI工具，还涵盖通过电脑系统生成或修改的视听内容。
+
+新法令也禁止任何人未经授权或没有合法目的，就非法获取、买卖、散播或持有用于网络犯罪的设备、电脑程序及他人的登入凭证。
+
+新法令生效后，马国网络安全专家呼吁企业定期评估安全风险、从严核验文件并加强员工培训，防范黑客入侵与造假。
+
+网安专家冯宗福对《星报》分析，企业须加强网络风险管理，尤其是新法令纳入了企业法律责任的相关条文。
+
+他说，遭黑客攻击不代表公司董事自动承担责任，但若企业涉及违法行为，董事仍可能须负个人责任，除非符合法定抗辩条件。
+
+標籤：马来西亚、网络诈骗、人工智能、AI
+
+
+---
+### 印尼中苏拉威西省暴发山洪 五人死亡12人失踪
+
+*2027-01-01 17:16｜联合早报*
+
+印度尼西亚中苏拉威西省暴发山洪，多个村庄被淹，造成至少五人死亡、12人失踪。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4b4aaf1ffa54f30db1c8cd4343daaa20080a4efe7ca867133d1c5019ffd01d53%3Fo%3Dzbimg%26oloc%3Dse&q=55"></div>
+
+1月1日，印度尼西亚中苏拉威西省帕里吉莫乌通县的搜救人员抬走一名山洪遇难者的遗体。 （路透社）
+
+中苏拉威西省暴发山洪，多个村庄被淹，造成至少五人死亡、12人失踪。
+
+综合路透社和新华社报道，印尼减灾机构星期五（1月1日）发表声明说，中苏拉威西省星期四（12月31日）遭遇强降雨，导致帕里吉莫乌通县（Parigi Moutong）暴发山洪，桥梁、民宅及农田受损。
+
+当地搜救局负责人里扎尔说，搜救人员星期四寻获一具遗体，星期五上午再寻获四具遗体。
+
+根据当地减灾部门的初步统计，洪水造成八座桥梁和一所医疗设施受损，两栋民宅被冲毁，农田受损，部分灾区交通中断。
+
+搜救人员正设法进入因洪水而与外界隔绝的河流上游村庄，以确认是否还有其他遇难者。
+
+標籤：印度尼西亚、洪灾、死亡、失踪
+
+
+---
+### 旅游年延长至2027年底 马国放眼迎4700万游客
+
+*2027-01-01 17:05｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5219f73406968ba6f1844c08ce27d3e2036261970c5a24bffe31115f959a34eb%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>配合马来西亚旅游年，砂拉越古晋国际机场入境处为2027年首日抵达的游客举行迎宾仪式。这项迎宾活动也在马国12个主要机场同步举行。 （马新社）</em></p>
+
+（雪邦综合讯） 马来西亚 2026年游客人数超越目标，旅游部放眼在2027年迎来4700万人次外国游客，进一步延续 旅游业 的增长势头。
+
+马国旅游、艺术及文化部秘书长沙哈鲁丁星期五（1月1日）在吉隆坡国际机场第一航站楼主持旅游年迎宾仪式后说，马国决定将2026年旅游年延长至2027年底后，已定下吸引4700万人次外国游客的新目标。2026年的阶段性目标为4300万人次。
+
+他引述数据说，截至2026年11月，马国共接待3950万人次的游客，较2025年同期的3830万人次增长3.28％，超越早前设定的阶段性目标。
+
+他预计，2026年全年游客人数可突破4000万人次，甚至有望达到4300万人次，最终数据预计在未来一两周公布。
+
+沙哈鲁丁补充说，旅游部今年将举办超过300项涵盖艺术、文化、遗产及生态旅游的活动，重点项目包括马国缤纷色彩文化节、雨浪水上音乐节、浮罗交怡国际海事与航空展、烟花节及热气球节等。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff4c53666241bf7e85152efdec4b4b39dc9aa7d436013c09b21fcdfcd327410b6&q=75"></div><p align="center"><em>中国市场青睐马国榴梿 今年首九个月进口量激增330%</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8e1dc5156706f0915cbf6b9473d1dab76081f1293b487825781e8eec5ba9a405&q=75"></div><p align="center"><em>推高浮罗交怡国际知名度 马哈迪获吉打最高旅游奖</em></p>
+
+马国内阁早前决定将“马来西亚旅游年”延长至2027年12月31日，让业者能有更多时间消化霍尔木兹海峡和航空航线改道，以及区域烟霾对旅游业所造成的损失。
+
+旅游部副秘书长蔡春华告诉媒体，马国计划重点发展教育与医疗旅游、第二家园计划，以及潜水、登山等主题旅游，以增强旅游业应对全球局势不明朗及地缘政治紧张的韧性。
+
+他说，即使国际局势不明朗，人们对医疗保健及教育服务的需求依然存在。马国希望化困境为机遇，将自身打造成安全且具吸引力的长期居留目的地。旅游部也将加强在亚细安以外地区的宣传，以推动客源市场多元化。
+
+標籤：马来西亚、旅游业、经济、游客
+
+
+---
+### 越南今年主办APEC会议 三大优先事项促进区域合作繁荣
+
+*2027-01-01 16:58｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6c180c42261f631f97ef7219356e4d97cb76bf38e3b66c7ad875007932aab60c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>越南是2027年亚太经济合作组织领导人非正式会议的东道主，这是越南加入这个区域组织近30年来第三次担任东道主。图为河内一名女子在迎接2027年的新年装饰前拍照留念。 （法新社）</em></p>
+
+（河内综合电） 越南 2027年将第三次担任亚太经济合作组织领导人非正式会议东道主。越共中央总书记苏林说，越南已确定了三大合作优先事项，希望与各成员共同开创地区和世界发展新路程。
+
+苏林也是越南国家主席。他星期五（1月1日）就越南主办2027年 亚太经济合作组织 （APEC）领导人非正式会议发表特别致辞时说，越南在区域经济合作方面的三大优先事项分别是提高经济生产率、促进地区贸易和投资，以及提高经济韧性与活力，改善民众生活质量。
+
+据越通社报道，越南以“共建自立自强、创新创意和共同繁荣的新纪元”作为2027年APEC会议主题。
+
+苏林解释说，自立自强是在变局中站稳脚跟的基础，创新创意是开辟新发展空间的动力，而合作是路径，共同繁荣是最终目标。
+
+他也说，对越南而言，担任东道主是荣誉，也是重大责任。越南承诺会用心倾听以巩固APEC所有21个成员经济体的共识、促进对接以扩大合作，共同创造具有长远意义的成果。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa1b0d8460ceea2db28a1551a99510d33177d7f4c324a5041d81c70825f4c86ae&q=75"></div><p align="center"><em>越南首个加密货币交易所下周启动 发展数码资产市场</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff27ef985b443fa74c794285eae0296b174f91ab7f81b0648ec07020eb543f5b3&q=75"></div><p align="center"><em>黄循财总理周三抵深圳 与越南智利秘鲁领导人双边会晤</em></p>
+
+越南各地2027年全年都会举行与APEC相关的系列活动，其中，最核心的APEC领导人非正式会议周定于11月在南部富国岛举行。
+
+越南于1998年加入APEC，并曾于2006年和2017年主办APEC领导人非正式会议。
+
+標籤：越南、苏林、亚太经济合作组织
+
+
+---
+### 泰国人躺棺祈福 象征重获新生迎新年
+
+*2027-01-01 16:32｜联合早报*
+
+泰国部分民众相信，在一年的最后一天和新年的第一天到寺庙躺棺材能祈福转运，通过象征性的“死亡与重生”，把过去一年的霉运留在棺中，在新的一年迎接新生。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F89cdead7d7176ece9864de0714cfea13225cd7d1915ae2d5d33689901e68410f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+
+部分民众相信，在一年的最后一天和的第一天到寺庙躺棺材能祈福转运，通过象征性的“死亡与重生”，把过去一年的霉运留在棺中，在新的一年迎接新生。
+
+图为邻近首都曼谷约半小时车程、位于暖武里府的塔金寺，信众在2027年1月1日到寺里参加躺棺材祈福仪式。
+
+参与者手持鲜花躺入棺材里，由僧侣为他们披上红布，并诵经消灾。红布掀开后，他们再起身，象征告别厄运、重获新生，迎接新年新气象。（路透社）
+
+標籤：泰国、新年习俗、庙宇
+
+
+---
+### 泰国政府揭示新年施政重点 加速经济转型布局未来产业
+
+*2027-01-01 16:12｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F830196c2be4e1385541ad20c4b91c32debba8360f98144595b0b8369e1ebc5af%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>泰国首相阿努廷星期五（1月1日）公布2027年施政方向，承诺加强国家稳定、加快经济转型及投资未来产业，同时改善公共服务和民众生活质量。2026年11月18日，阿努廷在中国深圳出席亚太经济合作组织工商领导人峰会。 （路透社）</em></p>
+
+泰国首相 阿努廷 公布2027年施政方向，承诺加强国家稳定、加快经济转型及投资未来产业，同时改善公共服务和民众生活质量。
+
+泰国《曼谷邮报》报道，兼任内政部长的阿努廷星期五（1月1日）发表新年献词时说，泰国去年面对国际冲突、经济波动、科技变革及自然灾害等诸多挑战，也蒙受重大损失，但同时取得多项有助于提升国际地位的成就。
+
+这包括 去年10月主办国际货币基金组织（IMF）和世界银行年会 、信用评级获上调，以及加入经济合作与发展组织（OECD）的进程取得进展在内。
+
+阿努廷指出，泰国的外来投资、出口，以及大米、木薯、橡胶和甘蔗等主要农产品价格均呈现积极势头，国内生产总值（GDP）增幅也超出预期。泰国传统服饰去年12月也成功列入联合国教科文组织非物质文化遗产名录。
+
+展望2027年，阿努廷说，政府将聚焦三大施政重点，即巩固国家稳定、加速经济转型及投资未来。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F516a31ae59679f6bde5a5cbb0eda2961e118a3810ab26937311829a90a4ebf37&q=75"></div><p align="center"><em>阿努廷：中泰柬下周商讨如何实现泰柬边境持久和平</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa3a3cf0345cec4675ca56bf6b565ae57266a4f7cba63802f7dfc542ad7ffd10e&q=75"></div><p align="center"><em>仅13.5%民众满意政府表现 阿努廷淡看支持率下滑</em></p>
+
+具体措施包括推动经济结构改革和能源转型、提升劳动人口的技能以适应新兴就业市场、投资新兴产业，以及推动政府行政体系现代化等，使公共服务更能满足民众需求。
+
+不过，阿努廷的新年献词并未具体触及工业及危险废弃物管理、长期环境问题，以及泰国容易遭受洪灾等自然灾害的隐忧。
+
+对于 人工智能 （AI） 日益普及可能冲击就业市场的问题，阿努廷也未提出具体应对措施，包括如何加强对受科技变革影响的劳动者的保障在内。政府将如何完善社会福利、社会保障基金及公共服务，同样有待进一步阐明。
+
+標籤：泰国、阿努廷、政治、经济
+
+
+---
+### 去年8月尼泊尔山洪 马来西亚两遇难者身份已确认
+
+*2027-01-01 14:53｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F357c38d7cfbdefc44f8a5bcdab68e3dc0bc3f20a8878bff0430af1fc5504e40e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>尼泊尔与中国西藏接壤处的喜马拉雅山区去年8月26日爆发严重山洪，造成超过3900人死亡或失踪。当时，新加坡和邻国马来西亚都有多人到当地朝圣或旅游，不幸遇难。 （欧新社）</em></p>
+
+2026年8月在 尼泊尔山洪灾难 中失踪的54名马来西亚人中，据报已有两人的遗骸通过DNA分析确认身份。
+
+马来西亚《星报》星期五（1月1日）报道，马国一个家庭援助组织，马来西亚团结希望家属组织（Malaysia Solidarity Families in Hope, Masfih）的联合创始人马尼万南（R. Manivannan）发表声明透露，在DNA比对成功后，马来西亚外交部已联系遇难者家属。
+
+声明说：“据Masfih了解，外交部已于1月1日联系了这两人的家属，向他们通报最新进展。“出于隐私和尊重考虑，目前暂不公布遇难者身份。”
+
+马尼万南说：“根据初步信息，两名遇难者的遗体据信被埋在奇特旺（Chitwan）。“
+
+他还说：“外交部已告知相关家属，目前仍在等待后续程序的进一步消息，包括遗体挖掘、处理以及运回马来西亚等事宜。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff68db519c4ba78b4533d06c9881934a79e8652981142f30029ab223346974155&q=75"></div><p align="center"><em>尼泊尔8月严重洪灾致4627人死亡或失踪</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7339996676f8befb56b8083942ac365abde10a35096043e7e91595f3f8e75327&q=75"></div><p align="center"><em>尼泊尔完成首批泥石流遇难者DNA比对</em></p>
+
+去年8月26日，尼泊尔拉苏瓦（Rasuwa）地区发生冰川解体和岩石崩塌，引发巨大山洪和山体滑坡。这场灾难造成超过3900人死亡或失踪。
+
+马尼万南的姐妹科玛蒂（Komathi）据报也在失踪者之列。他指出，通过DNA确认两名遇难者身份，对涉事家属而言是一项重大进展。
+
+他说：“我们希望外交部、相关机构与尼泊尔当局之间的协调工作继续高效推进，以厘清并完成两人遗骸运送回国所需的一切程序。遗体的挖掘、处理、移交和运送回国过程，必须以最大的秩序、尊重和体恤之心进行。同时，必须向家属提供清晰、定期的最新通报，包括流程进展和预计时间表。”
+
+標籤：尼泊尔、洪水、土崩、喜马拉雅山
+
+
+---
+### 马国拉曼大学接炸弹威胁 警方搜查后证实属虚报
+
+*2027-01-01 12:11｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcc434bcdcad02c8fbd6d1df225b1d8ff7475b51f4c192cd20054fa895c3985a5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>马来西亚拉曼大学位于雪兰莪州双溪龙的校区星期四（12月31日）接获炸弹威胁，警方展开调查后证实是一起虚报炸弹案。 （取自拉曼大学脸书）</em></p>
+
+马来西亚拉曼大学接获炸弹恐吓，警方接获投报到场展开全面搜查，但未发现任何可疑物品，证实是一起虚报炸弹案。
+
+《星洲日报》报道，雪兰莪州加影警区主任纳兹荣助理总监星期四（12月31日）晚发文告说，警方当天下午约4时27分，接获拉曼大学双溪龙校区的一名保安报案，指有人通过社交媒体发布炸弹威胁信息，发布者身份不明。
+
+警方迅速采取行动，在拆弹小组及警犬组协助下，对校园建筑物展开全面检查，最终未发现任何可疑物品，确认建筑物安全，校内人员随后获准恢复日常活动。
+
+纳兹荣说，警方援引刑事法典第507条文（刑事恐吓）及《1998年通讯及多媒体法令》第233条文展开调查。在刑事恐吓罪名下，一旦罪成，可被判处最高两年监禁；抵触通讯及多媒体法令，则可被判罚款最高50万令吉或监禁最高两年，或两者兼施。
+
+警方呼吁知情者提供线索，并警告民众勿在社交媒体散播可能引起恐慌的讯息。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fba1eaa959f0848ad3cbddf939bb801bca2c9d36d81e9d25bda0e9e3592c8c951&q=75"></div><p align="center"><em>马国移民局2026年瓦解46个犯罪团伙</em></p>
+
+根据《东方日报》报道，事件源于脸书专页“UTAR Confessions 2026/2027”出现一则匿名贴文，声称将在12月31日午夜引爆炸弹，炸毁整座学校。贴文随后在网上流传，引起关注。
+
+拉曼大学随后发表文告指出，校方发现社交媒体流传安全威胁信息后，已第一时间向警方报案，以便展开进一步调查。
+
+標籤：马来西亚、大学、炸弹恐吓
+
+
+---
+### 19岁乒乓球小将陈尼克晋升新加坡国家队
+
+*2027-01-01 19:49｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7f8f4e36066fd3856ebb8ccd4beaab4073789e9dae27ee5f6a89277001e159e4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>陈尼克凭借近期亮眼的表现，升上新加坡乒乓球国家队。 （新加坡乒乓球总会提供）</em></p>
+
+新加坡乒乓球总会星期五（1月1日）通过社交媒体宣布，19岁小将陈尼克正式升上国家队，成为新加坡男队的新成员。
+
+陈尼克自小便加入乒总青少年发展队，随后在新加坡体育学校乒乓球学院接受系统训练，逐步累积本地及国际赛事经验，并凭借近年的稳定表现获得国家队征召。
+
+他在2024年首次登上世界乒乓球职业大联盟（WTT）青少年巡回赛领奖台，在捷克举行的哈维若夫青少年挑战赛中，夺得男子17岁以下单打并列铜牌。2025年，他在东南亚青少年乒乓球锦标赛中，获得男子19岁以下单打铜牌。
+
+进入2026年，陈尼克继续取得突破，协助新加坡在主场举行的东南亚青少年乒乓球锦标赛中，成功卫冕男子19岁以下团体冠军。
+
+除了青少年赛事，他也开始在成年组赛事中崭露头角，先后在越南举行的第34届“金拍杯”乒乓球赛（Golden Racket）及马来西亚举行的2026年东南亚乒乓球锦标赛中，夺得男子单打银牌，展现与区域资深球员竞争的实力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff44fb8762c97e0dd2e00fe978718f17e6694f959038f445b9b241d95d85272f5&q=75"></div><p align="center"><em>新加坡男女单再收一银一铜 东南亚乒乓球锦标赛六奖牌结束征程</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9c31adf52a7af86227a06630e29f604ee5593da44e5641a2aeff9390676e49db&q=75"></div><p align="center"><em>黎明映泪水之下有狠劲 成新加坡乒队混团世界杯最大收获</em></p>
+
+升上国家队是陈尼克运动生涯的重要里程碑，这将让他有更多机会提升球技、累积国际大赛经验，并在更高水平的舞台上接受考验。
+
+乒总指出，陈尼克的晋升体现了总会持续培养本土人才、完善运动员发展体系，以及栽培新一代国家队球员的努力，并期待继续支持他成长，未来代表新加坡在国际赛场争取佳绩。
+
+標籤：乒乓球、新加坡团队
+
+
+---
+### 曼联新年英超首战做客布赖顿 两连胜后迎重大考验
+
+*2027-01-01 17:50｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1b50c422f382a5e9bac5374c021bb03e92e0f13952f440aa41ac39b263147770%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>曼联斩获本赛季英超首次连胜，进一步逃离降级区，但球队下轮将挑战高居第三的布赖顿，前景不容乐观。 （法新社）</em></p>
+
+（曼彻斯特综合电）尽管取得两连胜并借此脱离英超降级区，但 英超 落难豪门 曼联 （Manchester United）还是不能松懈。他们星期六（1月2日）将客战排名第三的布赖顿（Brighton），迎来重大挑战。
+
+在波切蒂诺（Pochettino）执教的首八场各项赛事中，曼联仅赢下一场（二平五负），一度在英超积分榜垫底。然而，曼联在圣诞节后先后击败诺丁汉森林（Nottingham Forest）和桑德兰（Sunderland），实现了本赛季首次连胜。
+
+凭借这两连胜，曼联在英超积分榜上升至第15位，领先降级区四分。其中，拉什福德（Rashford）是曼联近期复苏的核心人物，这位英格兰边锋本赛季饱受髋部伤势困扰，如今已连续两场比赛取得进球，表现令人鼓舞。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbf9423590f47d023dc13b450128e4627dd4edec4c0f4a81bc9ad4fb3bd015e5d&q=75"></div><p align="center"><em>曼联取得二连胜后逃出英超降级区，让主帅波切蒂诺（图）暂时喘一口气。（路透社）</em></p>
+
+曼联中场迈努（Mainoo）谈及球队近期状态时也说：“感觉太棒了，这正是我们所急需的。进入新的一年，我们必须在此基础上继续前行。我认为一切都对上了，主教练想要传达给我们的理念，现在大家都领会了。”
+
+“过去两周没有周中比赛，我们在训练场上有更多时间磨合，现在感觉一切都渐入佳境。我们必须保持这种势头，我们的任务还没完成呢！”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F630c040203e617f0235933ce1eab42090698014999b96fbace969a75d002592a&q=75"></div><p align="center"><em>获阿特塔盛赞宛如梅西 阿申纳新星道曼17岁生日签首份职业合约</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8694ac9b15855046b2f1086a49b6c8459ea56e576beb43b0597f6fbd4dc376e1&q=75"></div><p align="center"><em>利兹英超排名高居第五 主帅法尔克获续约至2029年</em></p>
+
+此外，曼联防守端的改善也显而易见，球队此前在各项赛事连续19场比赛失球，在本赛季的前16轮英超也场场丢球，但如今已经连续两场保持零封。
+
+如今的问题是，这种防守端的复苏究竟是昙花一现，还是真正的进步？特别是在面对本赛季已攻入37个英超进球（并列联赛最多）的布赖顿时，曼联的防线将面临巨大挑战。此外，曼联糟糕的客场战绩也令人担忧。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffeb73de8928d9fa0bd20234a4071cb49fd98b06337f200d7808ae8cdd01036f0&q=75"></div><p align="center"><em>拉门斯（绿衣）把守的曼联龙门近两场保持零封，但面对布赖顿能否延续下去，有待观察。（法新社）</em></p>
+
+波切蒂诺的球队是本赛季英超中，唯一一支尚未取得客场胜利的队伍。在客场积分榜上，曼联仅积三分（总计27分可争夺）排名垫底，最近五个英超客场更是全部告负，且每场比赛的失球数均不止一个。
+
+这样的客场战绩无疑会给布赖顿增添信心。本赛季，布赖顿在主场进行的八场英超赛中赢下了六场（一平一负），近期已将联赛不败纪录延续至六场（三胜三平），目前在英超积分榜上排名第三，仅落后第二名的曼市（Manchester City）一分。
+
+除了进攻端表现优异外，布赖顿还拥有英超最稳固的防线。球队至今仅失12球为联赛最少，且零封场次也比英超其他任何球队都多至少三场。
+
+尽管如此，布赖顿主帅许尔策勒（Hurzeler）仍谦虚地认为，曼联真实实力远不止于此。“从他们的比赛风格、球员质量以及各项数据来看，他们的排名理应更高。在英超中，你有时需要一点运气，而他们此前显然运气不佳。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F770c8c142723406501d71f64191dcb317e28a2ae2c562d5f8419d11395f08b48&q=75"></div><p align="center"><em>尽管布赖顿当前状况更胜一筹，但球队主帅许尔策勒仍不敢轻视曼联。（路透社）</em></p>
+
+虽然曼联在近期的比赛中似乎找回了一些状态，但做客挑战进攻火力十足的布赖顿，防线将面临严峻考验。凭借出色的主场表现，布赖顿有望在这场较量中胜出，继续向曼市和领头羊阿申纳（Arsenal）施压。
+
+標籤：足球、英超、曼联
+
+
+---
+### 文班亚马破马刺队史 率队擒黄蜂取七连胜迎新年
+
+*2027-01-01 17:48｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb9c047dc3ea5c5fafab7c1ae67a7b6ca45437c31bd718f169a80029e8c50c5b9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>法国球星文班亚马（左）不仅率领马刺打出全联盟最佳战绩，也是本季最有价值球员（MVP）的热门人选。 （法新社）</em></p>
+
+（华盛顿法新电）法国球星 文班亚马 （Wembanyama）于当地时间星期四（12月31日）以一场破纪录的精彩发挥告别2026年，独砍31分率领圣安东尼奥马刺（San Antonio Spurs）在美国职业篮球赛（NBA）中，以115比93轻取夏洛特黄蜂（Charlotte Hornets）。
+
+文班亚马此役还贡献14个篮板和四次盖帽，带领马刺豪取七连胜，以30胜6负的战绩继续领跑全联盟。
+
+他在篮下威力十足，全场轰进六记灌篮，其中包括隔着黄蜂的法国同胞萨隆（Salaun）完成一记双手暴扣。扣篮得手后，文班亚马还指着倒地的萨隆盯视一番。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff8191296d6a5abae14cb6376d0016f504abf77d21f158c75b798c6593bc6d01b&q=75"></div><p align="center"><em>文班亚马（右）对于同胞萨隆（中）毫不手软，以一记暴扣在后者头上得分。（路透社）</em></p>
+
+正是这记进球，让文班亚马将个人连续得分达25分或以上的场次增加至19场，打破马刺名宿乔治·格文（George Gervin）的纪录，写下队史新猷。
+
+在此前的18场比赛中，文班亚马场均交出33.8分、13.2个篮板和3.4次盖帽；而绰号“冰人”的名人堂名宿格文，曾在1979-80赛季连续18场至少砍下25分，其间场均得到36.8分、4.7个篮板和2.7次助攻。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbb62a09dd16d72abf3dde7d66a486605f1ece5ec41037b1b54af63a4a0ef85d0&q=75"></div><p align="center"><em>詹姆斯42岁生日前夕砍三双 助76人NBA狂胜大王43分</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff4f5f3418564a65a29317367a72cb9a60aec8cd45cf3ce74dfa5af6a2cf3258b&q=75"></div><p align="center"><em>凯尔特人NBA擒公牛豪取13连胜 12月不败平队史纪录</em></p>
+
+谈及超越格文，文班亚马说：“感觉很棒，真的很棒。我当然为此感到自豪，也一直在努力打破这项纪录和创造其他的纪录。”
+
+马刺主帅米奇·约翰逊（Mitch Johnson）认为，22岁的文班亚马能够打破格文的纪录，印证了他在球技上的诸多进步：“他越来越清楚自己在场上的进攻点，也更懂得如何掌控比赛节奏。”
+
+在文班亚马的统治级表现带动下，马刺也在队史上首次于元旦前拿下30场胜利。
+
+带着五连胜造访的黄蜂没有轻易束手就擒，在前三节多的较量中给马刺制造不小麻烦，双方全场共21次交换领先权。不过在战成68平后，马刺在第三节末段打出一波14比2的攻势，就此掌控局面。
+
+卡斯尔（Castle）全场攻下28分，其中11分来自末节，另有14次助攻；马刺此役共有五人得分上双。
+
+在另一场火药味十足的西部强强对话中，穆雷（Murray）砍下全场最高的32分，率领丹佛金块（Denver Nuggets）以123比114力克明尼苏达灰狼（Minnesota Timberwolves）。
+
+比赛第二节，金块后卫邓恩（Dunn）与灰狼中锋戈贝尔（Gobert）发生口角，前者因抓住戈贝尔的下巴并推搡对方，被吹罚恶意犯规。到了第四节，戈贝尔也因用肩膀撞倒巴格利三世（Bagley III）而领到恶意犯规，后者起身后冲向戈贝尔，同样吃下技术犯规。
+
+Nuggets-Timberwolves got chippy 😳 Kris Dunn and Rudy Gobert were both assessed Flagrant 1 fouls and Marvin Bagley was assessed a technical foul. pic.twitter.com/92XROEYLYk
+
+金块阵中的卡梅伦·约翰逊（Cameron Johnson）添上27分，受困于犯规麻烦的约基奇（Jokic）则交出19分和10个篮板的两双成绩。灰狼方面，拉梅洛·鲍尔（LaMelo Ball）拿下全队最高的23分，戈贝尔得到20分和16个篮板，连续七场斩获两双。
+
+其他场次方面，克利夫兰骑士（Cleveland Cavaliers）凭借米切尔（Mitchell）轰下的个人赛季新高42分，主场以135比123击败洛杉矶快艇（LA Clippers）。
+
+在NBA得分榜领跑的东契奇（Doncic）则交出36分、11次助攻和八个篮板的准三双数据，加上里夫斯（Reaves）贡献33分，协助洛杉矶湖人（LA Lakers）客场以116比111险胜新奥尔良鹈鹕（New Orleans Pelicans），战绩提升至联盟第二佳的26胜8负。
+
+连续两届当选NBA最有价值球员的亚历山大（Alexander）轰下40分，包括最后26秒内的一记进球和两记罚球，率领俄克拉荷马城雷霆（Oklahoma City Thunder）主场以114比109力挫迈阿密热浪（Miami Heat）。热浪主将安特托孔波（Antetokounmpo）空砍27分、13个篮板和八次助攻，此役过后两队战绩同为20胜14负。
+
+至于卫冕冠军纽约尼克斯（New York Knicks），虽然布伦森（Brunson）得到24分，唐斯（Towns）也砍下24分和20个篮板，但仍难阻攻下37分的布克（Booker）所率领的菲尼克斯太阳（Phoenix Suns），最终客场以102比121吞败。
+
+標籤：NBA、美国职业篮球赛、文班亚马
+
+
+---
+### 皇马与曼联达成协议 签下16岁小将JJ加布里埃尔
+
+*2027-01-01 16:34｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb377d3c7630f8362b316aa0b68aa12bc6e051a3db1fa58923e51f60d9ec5f8ef%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>JJ加布里埃尔（中）在去年5月的英格兰足总青年杯为曼联披甲，但球队最终在决赛不敌曼市，无缘夺冠。 （档案照片）</em></p>
+
+（马德里综合电）西甲劲旅 皇家马德里 （Real Madrid）星期四（12月31日）宣布，已与英超老牌豪门 曼联 （Manchester United）达成协议，签下其16岁英格兰新星JJ加布里埃尔（JJ Gabriel）。
+
+加布里埃尔被视为英格兰足坛最具潜力的新星之一，他在2020年加入曼联青训营之前，曾先后接受 切尔西 （Chelsea）、 阿申纳 （Arsenal）和西哈姆（West Ham）的青训培养。
+
+他在2026至2027赛季曾代表曼联青训队出场三次，并先后在英超二级联赛和欧足联青年联赛中上阵。不过，这名小将去年9月提出离队申请，决定结束在曼联的青训生涯，并随家人一同移居西班牙寻求新的发展。
+
+在去年11月与皇马达成口头协议后，加布里埃尔曾在个人社交媒体上发布一段时长50秒的精彩集锦视频。视频中一个个高光时刻，不仅记录他在曼联青训时期的表现，也成为他向这家培养自己多年的俱乐部道别的最后方式。
+
+皇马星期四在声明中说：“基于与曼联之间良好的关系，双方已达成协议，允许球员JJ加布里埃尔加入皇马青训营。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F89f0586dd75ea10400dd42b20977d70e6641b0cbcf20e74ba49ea21026b70d68&q=75"></div><p align="center"><em>本赛季首次英超两连胜 曼联胜桑德兰进一步逃离降级区</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4bb216bae5537a79cc1601cf8349a83902a0451e93efa426d2b53868f3882d82&q=75"></div><p align="center"><em>维尼修斯：敬佩詹姆斯和哈密尔顿 坚持对抗体坛种族歧视</em></p>
+
+虽然皇马并未披露交易细节，但据西班牙媒体报道，皇马支付36万欧元（约49万新元）作为“培养补偿金”，双方签署的协议有效期至2029年。英国媒体则报道称，协议还包含二次转会分成条款，若加布里埃尔未来再次转会，曼联可从中获得收益。
+
+曼联随后证实，加布里埃尔已同意转会，目前尚待国际转会许可及注册手续完成。俱乐部在声明中写道：“JJ的个人福祉始终是俱乐部的重中之重。曼联全体成员祝愿他在职业生涯的下一阶段一切顺利。”
+
+加布里埃尔也在社交媒体上表达对加盟皇马的喜悦。他写道：“能与皇马签约，我深感荣幸。我深知这枚队徽所代表的意义，也了解它背后的历史。现在，轮到我为你们倾尽全力了。”
+
+据悉，加布里埃尔决定离开曼联，是因为他认为自己在一线队缺乏出场机会，但曼联并未就他离队的原因作出回应。加布里埃尔预计将加入皇马预备队，征战西班牙第三级别联赛。
+
+標籤：足球、皇家马德里、曼联、西甲、英超
+
+
+---
+### 最终协议已签署 163亿元收购NBA湖人交易近敲定
+
+*2027-01-01 16:09｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F606ec6e3311bd38a4581472886cb7a3cdae6331d27a5f887773cff08ef4b8f08%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>艾格（左）和库什纳（中）距离成为湖人新老板又近一步。 （路透社）</em></p>
+
+（洛杉矶法新电）美国职业篮球赛（NBA）球队 洛杉矶湖人 （LA Lakers）星期四（12月31日）宣布，买家乔什·库什纳（Josh Kushner）和鲍勃·艾格（Bob Iger）已签署最终收购协议，令这笔总值125亿美元（约163亿新元）的球队收购案接近拍板。
+
+湖人在文告中说：“由乔什·库什纳和鲍勃·艾格领衔的财团，今天已就收购洛杉矶湖人达成最终协议。我们期待在新的一年进入NBA的审核程序。”
+
+这笔破纪录的收购案早于2026年8月公布，但随后因面临诉讼威胁而一度停滞。
+
+据ESPN报道，现任球队控股老板珍妮·巴斯（Jeanie Buss）早前兴讼，反对家族脱售所持的湖人股份，但她如今计划撤诉，为交易扫除一大障碍。
+
+2025年，亿万富豪马克·沃尔特（Mark Walter）以当时创纪录的100亿美元买下湖人时，巴斯家族六名兄弟姐妹保留球队17.8%的股份，珍妮·巴斯也留任控股老板。她自2013年父亲杰里·巴斯（Jerry Buss）去世后，便一直担任这一职务。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbb62a09dd16d72abf3dde7d66a486605f1ece5ec41037b1b54af63a4a0ef85d0&q=75"></div><p align="center"><em>詹姆斯42岁生日前夕砍三双 助76人NBA狂胜大王43分</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe6322168d2b1ac702d8d0fe3dccdc84bdda433d0ab9a40d6169a8fc385c558f9&q=75"></div><p align="center"><em>巴斯兄弟姐妹望售NBA湖人股份 控股老板珍妮公开反对</em></p>
+
+巴斯家族的另外五名兄弟姐妹——吉米（Jimmy）、约翰尼（Johnny）、詹妮（Janie）、乔伊（Joey）和杰西（Jessie）向ESPN发表联合声明，表明很高兴“就湖人股权问题达成解决方案，既公平对待所有受益人，也符合湖人的最佳利益”。
+
+珍妮的律师告诉ESPN，这项协议意味着她如今能“与新合作伙伴携手，在父亲的成功基业上更上一层楼”。
+
+据报道，根据收购条款，美国总统 特朗普 女婿贾里德·库什纳（Jared Kushner）的弟弟乔什·库什纳，将接任湖人控股老板一职。迪士尼前首席执行官艾格则负责球队的日常营运。
+
+这笔交易仍有待NBA董事会批准，董事会可能于1月就此表决。
+
+与此同时，湖人也正卷入一场转播权官司。美国家庭宽带供应商特许通讯（Charter Communications）近期宣布，将退出旗下Spectrum SportsNet频道转播湖人赛事的合约；这项协议原本每年价值2亿美元，有效期到2031至32赛季。
+
+Josh Kushner has taken a critical step toward finalizing his $12 billion-plus purchase of the Los Angeles Lakers, according to sources familiar with the transaction. The deal, initially agreed to in August, has been bogged down by complex tax issues, threats of litigation and a… pic.twitter.com/iy5aYnqQYn
+
+標籤：NBA、美国职业篮球赛、篮球、洛杉矶湖人
+
+
+---
+### 利兹英超排名高居第五 主帅法尔克获续约至2029年
+
+*2027-01-01 15:50｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F37f58a209d3e75826e798ad1b81500497fd5d3cc6bbd40d8b0b15a317012ace0%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>利兹与主帅法尔克续约至2029年。 （路透社）</em></p>
+
+（伦敦综合电）利兹（Leeds）上赛季刚升级 英超 ，本季联赛目前的排名高居第五，球会老板肯定笑得合不拢嘴，在2026年的最后一天给主帅法尔克（Farke）送上续约合同。
+
+利兹星期四（12月31日）宣布与法尔克签下新合同，后者将执教至2029年。
+
+这名50岁的德国籍教练原有合同将在本赛季结束后到期，但由于球队本赛季开局表现出色，利兹决定以新合同予以肯定。
+
+利兹目前在英超积分榜上排名第五，仅落后排名第四的 利物浦 （Liverpool）三分，并在星期二（29日）以5比0大胜赫尔市（Hull City）。
+
+法尔克上赛季率领利兹升上英超后，在联赛中排名第14，并闯入英格兰足总杯半决赛。本季联赛，他们在18轮后取得八胜六和四负积30分，其中4比1大胜 纽卡斯尔 （Newcastle）和 切尔西 （Chelsea），无疑最让人惊艳。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F630c040203e617f0235933ce1eab42090698014999b96fbace969a75d002592a&q=75"></div><p align="center"><em>获阿特塔盛赞宛如梅西 阿申纳新星道曼17岁生日签首份职业合约</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F03d531a005779ad99151854f85134d6fa0943978be4ca8acd052abb5d0b6ecfd&q=75"></div><p align="center"><em>红军五球完胜少一人维拉 英超积分榜升至第四</em></p>
+
+对于获得续约，法尔克说：“我非常高兴，也心怀感激，能够继续为利兹这样一家伟大而出色的球会效力和贡献。
+
+“我感谢球会主要管理层对我的信任，包括球队所有者49人企业、主席马拉泰（Marathe），以及董事总经理埃文斯（Evans）。我们已经取得不少好成绩，也希望继续向前迈进。这是一份莫大的荣誉，在这样的时刻，我更感到谦卑。”
+
+曾执教诺里奇（Norwich）的法尔克于2023年加盟利兹，此前他也曾执教德甲球队门希格拉德巴赫（Monchengladbach），但因率队仅取得联赛第10名而遭解雇。
+
+2025年，法尔克率领利兹以创球会纪录的100分赢得英冠冠军，成功升上英超。
+
+马拉泰则代表利兹全体成员说：“我们非常高兴看到丹尼尔·法尔克签下多年期新合同。
+
+“法尔克在执教球会的三年半里，交出非常出色的成绩。”
+
+標籤：英超、足球
+
+
+---
+### 获阿特塔盛赞宛如梅西 阿申纳新星道曼17岁生日签首份职业合约
+
+*2027-01-01 14:59｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fabfe5e5599d4bd32d71e9795a7c71ee8a79f44fb742dbc5b92b160a7455eb58a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>道曼虽然刚满17岁，却已在阿申纳一线队留下深刻印象，并在此过程中打破多项纪录。 （路透社档案照片）</em></p>
+
+（伦敦法新电）星期四（12月31日）是 阿申纳 （Arsenal）新星道曼（Dowman）的生日，就在他庆祝17岁的这一天，他与这支英超冠军球队签下个人首份职业合同。
+
+据报道，这份合同将持续至2029年，并附带延长两年的续约选项。
+
+阿申纳在声明中说：“尽管马克斯（道曼）今天才刚满17岁，但他已经在一线队让人留下深刻印象，并在此过程中打破多项纪录。”
+
+道曼星期三（30日）在阿申纳客场以2比1战胜富勒姆（Fulham）的英超联赛中替补登场。他曾在3月对阵埃弗顿（Everton）的联赛中取得进球，成为 英超 史上最年轻的进球者。
+
+此外，他上赛季也成为首名在欧冠赛场亮相的15岁球员。去年11月，他更取代贝林厄姆（Bellingham），成为英格兰21岁以下国家队史上最年轻的出场球员和进球者。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F29cdf64c3a9e8d4b8771a5582143483f865c7ff5b1e80710531f102a3f504dcd&q=75"></div><p align="center"><em>切尔西四球大胜为2026年收官 阿隆索深受鼓舞大赞球队表现</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcd016161101ef57ec1efc45422961b1a2b6d12e9f28a481ab08bb9202fb0342a&q=75"></div><p align="center"><em>门将拉亚神级手抛球 助炮兵逆转富勒姆以六分优势迎新年</em></p>
+
+道曼说：“过去这一年多的经历实在太不可思议了，我很感激球队给予我的机会，也迫不及待希望继续与球会创造更多历史。”
+
+他补充道：“我现阶段的目标是巩固自己在队中的位置，但最重要的，还是与球队一起创造历史。希望我能在这里效力很长一段时间，未来能有更多像上赛季那样的时刻，并与队友一起尽可能赢得更多奖杯，回馈球迷。”
+
+这名少年本赛季至今仅在英超首发过一次，但在各项赛事中已出场12次。他在本赛季首次亮相时便梅开二度，协助阿申纳在去年9月的联赛杯赛中以4比2击败伊普斯维奇（Ipswich）。
+
+阿申纳主帅阿特塔（Arteta）去年早些时候曾指出，自8岁便加入阿申纳青训体系的道曼，让他想起八届金球奖得主 梅西 （Messi）。
+
+当被问及道曼在他见过的青训球员中处于什么水平时，这名西班牙籍主帅说：“毫无疑问，他绝对是其中最出色的球员之一。
+
+“他在我们队中所展现的一切，就我个人而言，是我以前从未见过的。只有一名曾经在巴塞罗那（Barcelona）踢球的球员让我有过类似的感觉——但甚至未必能与之相比。”
+
+阿特塔在球员时代与梅西同时出身于 巴塞罗那 的青训体系。
+
+標籤：阿申纳、英超、梅西、英超联赛
+
+
+---
+### 跨年夜喜迎二胎 骆建佑晒照报喜
+
+*2027-01-01 13:32｜卓舒畅*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F202767b6e6699ca4e417d65378d180233dfaff877d1a4179ed0c7690d9d5f5ce%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>我国羽毛球名将骆建佑在跨年夜晒出宝宝小脚丫的照片，宣布喜迎二胎。 （取自骆建佑Instagram）</em></p>
+
+正逢全国上下准备欢庆跨年之际，我国羽毛球名将 骆建佑 与家人则迎来另一个值得庆祝的里程碑。
+
+这名29岁新加坡羽毛球“一哥”星期四（12月31日）晚上约10时在社交媒体Instagram发文，宣布第二个孩子顺利降生，并晒出宝宝小脚丫的照片。
+
+他在贴文中附上金牌和礼物的符号，写道：“我的奥运奖牌和圣诞礼物。”
+
+他也用华文对妻子说：“老婆，辛苦了”，并配上一颗爱心符号。
+
+骆建佑并未透露宝宝的性别与出生日期，但其中一张照片可见新生儿身穿带有蝴蝶结设计的红色婴儿服，让不少网民认为是女儿。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8eccab5d0099cdbc586101aa5be40d219893d97223a3ae8ab3bfc4b2cd4c3d76&q=75"></div><p align="center"><em>新加坡队出战亚洲羽球混合团体赛 适应15分制与备战2027年东运会</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F15a5dda62593acd9f1fc169be549050af40106cab5586abad1b70a3750bcae3b&q=75"></div><p align="center"><em>新加坡羽将骆建佑社媒宣布将升格为二宝爸</em></p>
+
+他的好友、已退役的丹麦前世界第一安赛龙随后留言祝贺：“现在你才要真正体会到有两个小孩在家的生活了。恭喜你们，朋友。”
+
+骆建佑随即开玩笑回应：“请把生存指南发给我。谢谢你，兄弟！”
+
+在2024年巴黎奥运会上，骆建佑首次闯入男单淘汰赛，但在复赛不敌后来夺冠的安赛龙。
+
+骆建佑夫妇早在12月24日平安夜当天，便已在Instagram预告二宝即将到来。这名目前世界排名第12的我国男单当时晒出一个看似是性别揭晓蛋糕的照片，并提问“粉色还是蓝色？”，并在限时动态发起投票，让粉丝猜测“二宝”的性别。
+
+两人于2024年7月迎来长子，当时骆建佑正在丹麦集训备战巴黎奥运会。
+
+2026年见证了骆建佑职业生涯的数个重要节点，其中分量最重的一笔，当属9月在爱知—名古屋亚运会摘下的银牌。凭借这一战绩，他成功打破纪录，成为新加坡首位在亚运会羽毛球项目夺牌的男将，他最终在决赛中惜败于泰国好手昆拉武特。 赛场之外，伤病却在下半年打乱了他的参赛节奏。自6月腹部受伤后，同一伤患在亚运会结束后再次找上门来，迫使他暂时挂起免战牌专心调养。直到11月的香港羽毛球公开赛他才迎来了最近一次出赛，但在复赛输给印度选手叻斯亚·森后，未能闯入四强。
+
+標籤：骆建佑、羽毛球
+
+
+---
+### 凯尔特人NBA擒公牛豪取13连胜 12月不败平队史纪录
+
+*2026-12-31 14:58｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F102707e902f5b5cdf6d8f00008dceee5f6fdb397b6b8ce28e1c56e873a45f926%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>塔图姆在第三节火力全开，单节攻下18分，全场贡献24分，帮助凯尔特人逐渐掌控战局。 （法新社）</em></p>
+
+（洛杉矶综合电）波士顿凯尔特人（Boston Celtics）在新加坡时间星期四（12月31日）举行的 美国职业篮球赛 （NBA）以115比100击败芝加哥公牛（Chicago Bulls），以12月全胜的完美战绩结束2026年，同时将常规赛连胜纪录延续至13场。
+
+这是这支NBA传统劲旅队史第二次在一个完整月份保持全胜，距离上一次已相隔67年。当时由比尔·拉塞尔（Bill Russell）领军的凯尔特人，在1959年12月取得15战全胜，并最终赢得当季总冠军。
+
+自11月30日客场战胜达拉斯小牛（Dallas Mavericks）以来，凯尔特人在12月的常规赛中再添12场胜利。此外，球队也在NBA杯决赛中击败圣安东尼奥马刺（San Antonio Spurs），但这场胜利并不计入常规赛连胜纪录。
+
+谈到球队的连胜势头，乔治（George）说：“我们不会因此沾沾自喜，也不会想着还能把连胜纪录延续到多少场。我们每次只专注于一场比赛，以正确的态度迎接每一次挑战。”
+
+塔图姆（Tatum）在第三节火力全开，单节攻下18分，全场贡献24分，帮助凯尔特人逐渐掌控战局。公牛虽然上半场一度落后多达17分，却在第三节中段反超比分，展现顽强斗志。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbb62a09dd16d72abf3dde7d66a486605f1ece5ec41037b1b54af63a4a0ef85d0&q=75"></div><p align="center"><em>詹姆斯42岁生日前夕砍三双 助76人NBA狂胜大王43分</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F23f27b0a75bd418f8cba05c0c955193583b1a971685cd57090543302b5ad8e9d&q=75"></div><p align="center"><em>普里查德轰七记三分扮奇兵 凯尔特人擒骑士取12连胜</em></p>
+
+塔图姆再添六个篮板和10次助攻，乔治则贡献25分。
+
+不过，全场得分最高的是替补出场的普里查德（Pritchard），他攻下27分，再次带领凯尔特人替补阵容打出关键表现，协助东部榜首球队将战绩提升至25胜8负。
+
+公牛方面，鲍威尔（Powell）和布泽利斯（Buzelis）各得16分，但全队投篮命中率仅有34.8%，最终无力扭转败局。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F92101fd1be09fa9f486f629cd77ebceace51dc84b48ff0758c806ff336308ccf&q=75"></div><p align="center"><em>布克（投篮者）在比赛最后阶段命中关键三分，助太阳击败76人的同时，也获得36分。这是他本月第10次单场得分突破30分。（法新社）</em></p>
+
+费城76人（Philadelphia 76ers）则在 詹姆斯 （James）和恩比德（Embiid）两名大将的轮休后，遭菲尼克斯太阳（Phoenix Suns）以123比117灼伤，结束三连胜。
+
+76人的马克西（Maxey）在上半场砍下24分，助球队在第二节一度以九分领先太阳，但太阳在布克（Booker）与布里奇斯（Bridges）的带领下逐渐反超比分。双方最后阶段紧咬比分缠斗，但随着吉莱斯皮（Gillespie）与布克在最后一分钟连中关键三分球，太阳最终成功收下两连胜。
+
+三分球的出色表现是太阳能够获胜的关键因素之一。他们40次三分出手命中21球，命中率高达52.5%；费城76人则36投仅中12球，命中率为33.3%。
+
+值得一提的是，布克全场攻下36分，这是他本月第10次单场得分突破30分。
+
+標籤：NBA、美国职业篮球赛
+
+
+---
+### 击败土耳其18岁小将居雷尔 卡尔森卫冕超快棋世锦赛冠军
+
+*2026-12-31 14:42｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F23ed0fa98fd409844fe6ea5b99bd6be6df730fc6953e138e775810d2fdee8421%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>这是36岁的卡尔森今年进账的另一个重要冠军，他本赛季还赢得自由式国际象棋世锦赛和电竞世界杯国际象棋项目冠军。 （取自FIDE官方Instagram）</em></p>
+
+（伊斯坦布尔路透电）挪威棋王卡尔森（Carlsen）星期三（12月30日）在伊斯坦布尔举行的世界国际象棋超快棋锦标赛决赛中，以2.5比0.5击败土耳其18岁特级大师居雷尔（Gurel），第10次夺得世界超快棋冠军并完成五连冠。
+
+18岁的居雷尔在首局一度给世界排名第一的卡尔森制造压力，但最终因超时落败。
+
+卡尔森随后在第二局抓住对手的一次失误取胜，只需在第三局取得和棋便能锁定冠军。他最终顺利达成目标。
+
+这是36岁的卡尔森今年进账的另一个重要冠军，他本赛季还赢得自由式国际象棋世锦赛和电竞世界杯国际象棋项目冠军。
+
+卡尔森说：“感觉非常棒，这次夺冠确实来之不易。我觉得自己在快棋赛的表现更好，但当时没有把握住机会。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6d21a69200978c7e03a166adb1644956bf50edd6a1f59ae5667f913e6389e112&q=75"></div><p align="center"><em>力压卫冕冠军卡尔森 印度文卡特什夺世界快棋冠军</em></p>
+
+卡尔森数日前在快棋赛不敌印度20岁小将文卡特什（Venkatesh）无缘卫冕。
+
+女子组方面，中国特级大师朱锦尔以3比1击败11岁的英国神童博德哈娜·西瓦南丹（Bodhana Sivanandan），成功摘冠。
+
+博德哈娜本届赛事表现亮眼，先后击败多位名将晋级决赛。不过这场决赛也引起争议，24岁的朱锦尔走了一步Qf4，随后以局面三次重复为由申请和棋，裁判当场同意。
+
+国际棋联的赛事直播评论员随后质疑，这项裁决是否符合规则。
+
+国际棋联技术代表特列古博夫（Tregubov）后来告诉路透社，朱锦尔的申请其实不应获接受，但由于当时没人提出抗议或上诉，比赛结果维持不变。
+
+他说：“调查仍在进行中。虽然棋盘上确实出现三次重复局面，但棋手提出申请的顺序不正确，因此裁判不应该接受这项申请。
+
+“不过，对手当时没有提出异议，也没有人提交上诉，因此比赛结果维持裁判最初的判决。”
+
+標籤：象棋、挪威
+
+
+---
+### 强厄尔尼诺未致本地骨痛热症暴发 2026年病例跌8% 创七年最低纪录
+
+*2027-01-01 16:30｜周岳翔*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb2577bf0f83770430ef31442a0806e5a8501b73a019c7387c3b1fabedf3f290b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>受访专家认为，在强厄尔尼诺现象下，本地骨痛热症病例2026年仍维持低位，这主要归功于伊蚊绝育计划。 （档案照片）</em></p>
+
+新加坡 骨痛热症 病例2026年共有3701起，比前一年减少8%，连续第二年下跌，并创下七年来最低纪录。
+
+受访专家认为，去年病例下跌属于正常波动；更值得注意的是，在强 厄尔尼诺现象 下，本地病例仍维持低位，这主要归功于伊蚊绝育计划（Project Wolbachia）。
+
+国家环境局 星期五（1月1日）公布骨痛热症2026年全年数据。本地病例近年起伏剧烈：最近一次大规模暴发是在2022年，当年病例达3万2255起，隔年骤降69%至9949起；2024年回升37%至1万3652起，2025年又大跌70%至4036起。
+
+新加坡国立大学苏瑞福公共卫生学院副院长（全球健康）古阿烈（Alex Cook）教授接受《联合早报》采访时说，在这样的波动幅度下，2026年的跌幅并不显著。“或许更值得注意的是，尽管2026年出现厄尔尼诺现象，病例却没有上升。”
+
+2026年确认出现厄尔尼诺现象，世界气象组织说，本轮厄尔尼诺现象是1950年有现代观测记录以来最强的一次。厄尔尼诺现象是指太平洋海面温度周期性升高的现象，它会改变全球天气模式，通常导致气温升高。外界担忧气温升高会缩短伊蚊繁殖周期和加快病毒在蚊体内的繁殖，导致5月至10月这一骨痛热症传统高峰期的传播加剧。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4471fc11d2ff692d389db4aa060f564ffd365b377b58d1f42d7191c99d1e1983&q=75"></div><p align="center"><em>本地骨痛热症病例连升三周 上周通报123起</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe9619b2521e61ed494f0ee415b24b8b6783c08d46f5eeaf2aeb9cb15dcb3617d&q=75"></div><p align="center"><em>伊蚊绝育计划10周年覆盖过半家庭 当局评估数据制定下一步策略</em></p>
+
+古阿烈判断，2026年病例持续保持低位，很大程度上要归因于伊蚊绝育计划，这项计划覆盖范围现已占全国约半数人口的居住区，当局研究也证实能有效降低骨痛热症风险。
+
+我国自2016年推出伊蚊绝育计划，环境局在计划下释放带有沃尔巴克氏菌的雄性埃及伊蚊，它们与雌蚊交配后产下的卵无法孵化，从而抑制伊蚊繁衍。计划2026年迎来10周年，覆盖范围扩大至超过84万户家庭，占全国住户的53%。
+
+环境局2022年至2024年开展的多地点实地研究发现，释放地点的骨痛热症感染风险降低超过70%。
+
+杜克—新加坡国立大学医学院新发传染病重点研究项目的黄英勇教授认为，尽管面对厄尔尼诺现象，但本地灭蚊措施的成效、民众经历上一次暴发后获得的免疫力，以及目前流行的病毒株等因素，共同压低了病例数。
+
+他受访时也指出，本地大规模暴发之间的间隔多为七年至九年，距2022年仅四年，目前出现暴发仍属过早。
+
+同一项目创始主任兼荣休教授、骨痛热症专家咨询小组主席杜安·古柏勒（Duane Gubler）则认为，厄尔尼诺现象不一定伴随传播增加，仍取决于本地具体情况。他表示目前难以预测2027年的传播活动，会留意年初是否出现传播加剧迹象，并监测引起骨痛热症的病毒主要血清型。
+
+古阿烈建议密切关注两项指标：全国每周病例数的变化，以及病例集中区的地理分布。他说，伊蚊绝育计划释放点内仍会出现零星病例，因为“居民可能在外出或出国期间受感染，但释放点内形成病例集中区的情况迄今极为罕见”。
+
+他提醒，低传播期持续越久，日后暴发的风险就越高；不过随着伊蚊绝育计划逐年扩大，能够形成病例集中区的地带也在逐年缩小。
+
+標籤：骨痛热症、国家环境局、厄尔尼诺现象、伊蚊
+
+
+---
+### 唐城坊羊年纪念币发售 财神机器人边跳舞边卖金币
+
+*2027-01-01 16:00｜张凯倩*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4b1fe75894174a2a721fe8cefc1063b159e13215b0301624223c0fc37597fddf%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>唐城坊羊年纪念币展销会迎来财神爷造型机器人助阵。 （张凯倩摄）</em></p>
+
+2027新加坡羊年纪念币元旦日发售，吸引不少许多钱币收藏者，现场也首次引入互动型“小财神爷”机器人，可爱舞姿娱乐大众之余也为买家解疑答惑。
+
+由新加坡金融管理局推出的2027年新加坡羊年纪念币星期五（1月1日）早上发售。
+
+星期五起，新加坡造币厂在唐城坊一楼举行为期10天的展销会。有别于往年，今年是造币厂首次在展销会上引入财神爷造型的中英双语互动机器人。
+
+新加坡造币厂项目管理副总裁郑慧彬接受《新明日报》访问时说，近年顾客群呈现年轻化趋势，团队一直探讨如何进一步加强与顾客互动，因此安排机器人亮相。
+
+机器人目前仍处于初步阶段，采用财神爷造型来增添节庆气氛，除了为访客送上新年祝贺外，机器人也能“导购”。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F438b7e54f026ee2261300f4776cec753713c0c821ac80efd0fcbeb47dc6f3f8f&q=75"></div><p align="center"><em>10套新邮政“文化遗产系列”邮票和明信片送早报VIP</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9fc8225f7661c3b69d41c0126063b26ab91150ebe146d448d17874037aeeb2b3&q=75"></div><p align="center"><em>UFM100.3推新年歌《羊羊咩问题》 众DJ拍MV遭真羊围攻</em></p>
+
+“比如客人可以询问200元预算可以买哪些商品，机器人就会作出介绍，也会说明展销会的优惠。”
+
+谈及今年的羊年纪念币系列，郑慧彬说，通常销路最火热的是29元镍镀锌仿精致纪念币。收藏者则倾向于999纯银精制纪念币。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2eae0c47bd37aef3fe203e7e5a7e59a96fcabb0336104c46c8a0318799c8c820&q=75"></div><p align="center"><em>纯金普制纪念币是热门选择之一。（张凯倩摄）</em></p>
+
+她也说，由于当前黄金价格仍偏高，连带推高金制品售价，部分民众逐渐倾向改买具有纪念意义的小规格金币。
+
+標籤：纪念、唐城坊、财神爷、农历新年、民生民声、早年味
+
+
+---
+### 跑马埔路组屋走廊火患烧毁20衣物
+
+*2027-01-01 15:58｜黄慧君*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb8a6ad2594b0a7e0bb1d8eb897c27e3fbe9cfcf1b027d4e6731581b0b6b9fafc%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+
+组屋走廊的天花板和外墙被严重熏黑，空气中也有烧焦味。 （庄耿闻摄）
+
+跑马埔路组屋发生火患，20件在走廊晾晒的衣服离奇烧毁，警方介入调查。
+
+这起火患是于12月29日晚上约11时发生，地点在跑马埔路第681座组屋。
+
+屋主胡赛（59岁，旅行业者）说，他在事发前半小时回到家，当时太太正在吃饭，不久后就看到外面走廊的灯开始闪烁并灭掉，过后太太看到外面突然起火而尖叫起来。他指当时火势不小，挂在外面的大约20件衣服都全部被烧毁。“警方一直调查至凌晨2时，市镇会人员隔天早上也有过来。”
+
+胡赛透露，警方有询问他是否曾和邻居结怨，但他们在这里居住20年，邻居也是年长者，彼此一直都保持良好关系。不过他指出，组屋几乎每天都有人在楼梯间喝酒抽烟，但并不清楚那些人是不是居民，因此他也要求警方安装电眼。
+
+新加坡民防部队受询时指出，火势涉及八楼走廊的衣物。民众在民防部队抵达前，使用水桶装水将火扑灭。过程中无人受伤，失火原因在调查中。新加坡警察部队受询时证实接获投报，目前正进行调查。
+
+標籤：组屋、火患、民生民声
+
+
+---
+### 榜鹅组屋窗外晾衣架摆六盆栽 居民忧坠落砸人
+
+*2027-01-01 15:55｜管雅凡*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F024d09988c7031079b37f13e7d97aea5064ed094cef80f48b09227ffd94f9180%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>刘先生担心一旦刮风下雨，盆栽会掉落砸人。右图为数个盆栽被放在窗外的晾衣架上。 （庄耿闻摄）</em></p>
+
+男子申诉，有居民将数个盆栽放在窗外晾衣架上，担心一旦刮风下雨，盆栽掉落砸人。
+
+两年前搬入榜鹅北岸通道第438C座组屋的刘先生（68岁，退休人士）向《新明日报》申诉，一个月前看到同座组屋的邻居，将好几个盆栽摆放在窗外的晾衣架上，令他觉得十分危险。
+
+“平时会有行人从楼下经过，如果风一吹，掉下来砸到人，后果不堪设想。”
+
+他随后将此事向当局反映，但问题似乎没有什么改善。“之前确实有更多盆栽，现在还有六个，不知道当局是否有采取行动。”
+
+《新明日报》记者日前走访，看到晾衣架上确实摆放着盆栽，不过看不出是否被固定在晾衣架上。记者上门时，单位无人应门。附近居民都说，并没有注意到晾衣架上的盆栽。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F2e1a37b33e37e1a89c909b8a6af423b395330651587370e335d58cdce0646ff2&q=75"></div><p align="center"><em>20楼扔鞋抛脚踏车 男子反锁与警对峙六小时</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe25901979ad727e657a5ffc571a7ccc60806f5063eceb56a44dd1d63e309864b&q=75"></div><p align="center"><em>义顺组屋区惊现垃圾虫 尿袋砸车咖喱污衣</em></p>
+
+陈女士（41岁，家庭主妇）说，她平时会走有盖走道，因此不会担心。“如果有人抄近路，可能会有危险，我觉得不应该摆放在那里。”
+
+有居民则说，自己平时也有种盆栽的习惯，偶尔也会摆放在走廊。“不过如果太高，高过走廊的墙檐，那么就应该固定住。万一刮风下雨，盆栽真的掉下楼，那就糟糕了。”
+
+榜鹅市镇理事会回应《新明日报》时指出，已知悉此事，目前正与相关住户跟进，以解决所提出的安全隐患。
+
+“我们也提醒所有住户切勿在窗外摆放盆栽或其他物品，若物品从高空坠下，可能会对公众构成严重的安全风险。”
+
+標籤：榜鹅、植物、高楼抛物、邻里、民生民声
+
+
+---
+### Plaud部分用户云端资料遭未经授权访问 公司称暂未发现数据遭滥用
+
+*2027-01-01 15:15｜邝瑜慧*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c0ef875aa6eddfcb94f81c83c185076990d57b758c2fe10a1193ce98c91696c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>公司于去年12月15日在其亚马逊云科技云端存储系统的有限部分，发现可能存在未经授权的访问活动。 （档案照片）</em></p>
+
+人工智能（AI）笔记公司Plaud有部分用户的云端工作区的特定文件遭网络入侵，成为近期一系列网络安全事件的最新受害者。
+
+截至目前为止，公司表示未发现受影响数据有被滥用的迹象。
+
+Plaud是一家具有中资背景的初创公司，总部设在美国旧金山，自2023年推出首款卡片式AI录音设备以来，产品已销往全球170个国家。主要业务包括穿戴式录音设备，以及相搭配的AI软件，每年签订费约为130元到350元。
+
+Plaud发言人星期五（1月1日）向《联合早报》证实发生上述网络安全事件。公司于去年12月15日在其亚马逊云科技（AWS）云端存储系统的有限部分，发现可能存在未经授权的访问活动。
+
+此后公司便一直与独立的网络安全专家合作，仔细审查并确认受影响用户。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc40c5d08cec75126871483fbecf60f2e6ad15207917405a29fd87585c5015ce8&q=75"></div><p align="center"><em>百宝柜系统遭入侵 274笔包裹交易及送货员记录恐外泄</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcc866de7a34f4c8f572674474f029ccb7b559b83f163a93a7b31c09331b4e4c6&q=75"></div><p align="center"><em>职总保健六疗养院访客系统遭入侵 约4000笔个人资料恐外泄</em></p>
+
+公司针对事件专设了回应网页。网页显示，公司在发现异常后立即展开调查、关闭未经授权的访问渠道、通知执法机构，并聘请网安专家协助调查，同时积极落实额外的安全措施，进一步加强系统和用户数据的保护。
+
+公司于2026年12月31日确认有部分用户的云端工作空间里的特定文件因网安事件被影响，随即从当天开始通知用户。
+
+发言人指出，此次审查对于准确厘清受影响的用户和信息资料是有必要的，因此需要一定时间来完成。至于有多少用户受影响，发言人并没有说明。
+
+发言人说：“保障公司系统和数据是首要任务，公司已和事件中受影响用户直接沟通。”
+
+標籤：人工智能、网络安全、网络袭击、AI、资料外泄
+
+
+---
+### 涉在药物影响下开货车撞死妇女 56岁男子面控不获保释
+
+*2027-01-01 14:40｜姚进顺*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9d25f7b1858f20c4a52a4f285965a45cbd73b5c84a8e230bc16b5db0b4713c67%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>55岁女行人章依萍在巴西立遭一辆失控货车撞倒后不治。图为章依萍的灵堂。 （新明日报）</em></p>
+
+“不过现在，再也无法带她去旅行了。”55岁女行人章依萍在巴西立遭一辆失控货车撞倒后不治。涉案的56岁新加坡籍男司机因涉嫌在药物影响下驾驶货车，已被控上法庭。
+
+这起致命事故发生在2026年12月30日下午约4时，地点是巴西立6通道朝巴西立11街方向，靠近第453座组屋、过了巴西立41街的T字形路口一带。死者是55岁的章依萍。
+
+涉案司机是56岁的林志鹏（译音，Lim Chee Beng）。他于星期四（12月31日）被控一项 危险驾驶 导致他人死亡，以及一项在药物影响下驾驶的罪名。
+
+根据控状，林志鹏被指在事发当天，在药物影响下驾驶一辆货车，途经事发地点时失控冲上路中央分界堤，撞倒章依萍后冲入反方向车道，再与一辆电单车相撞，导致章依萍后来伤重不治。控状并未透露他受何种药物影响。
+
+林志鹏面控后不获保释，案件展期至1月19日过堂，以便完成调查。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2be73a2b4aef77b96d34a65e65da5bc95073881d97ae973b1c3afba2d32ebf14&q=75"></div><p align="center"><em>驳回新乌敏海鲜创办人减刑上诉 三司为疏忽致死罪设判刑框架</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Ff35752eb311e921317864bd7dca22d38b31c77029f66e320a8da4ab881e524e2&q=65"></div><p align="center"><em>兀兰垃圾车倒车酿祸 七旬骑车妇遭碾毙</em></p>
+
+据《新明日报》报道，记者星期四走访灵堂时，章依萍的女儿（20多岁）难掩悲痛地透露，事发时父母正一起外出，她接到父亲通知后赶到医院，才得知母亲出事。
+
+女儿遗憾指出，一家人原在新的一年有不少计划，“不过现在，再也无法带她去旅行了”。说到这里，她忍不住落泪。她形容，生前当厨师的母亲厨艺精湛，性格友善开朗、乐于助人，与邻里关系融洽。
+
+根据法律，危险驾驶导致他人死亡若罪成，违例者可坐牢最长八年，也可被吊销各级驾照。在药物影响下驾驶一旦罪成，则可被判罚款最高1万元，或坐牢最长一年，或两者兼施。
+
+据早前报道， 我国多项公路交通法修订条文已于2026年12月1日生效 。危险驾驶导致他人重伤的刑罚加重。初犯最高监刑延长至七年，重犯最高可判监13年。
+
+受酒精或毒品影响而危险或疏忽驾驶的严重违规者，在基础刑罚之上额外增加的刑期加重至最高18个月；酒驾或毒驾重犯者，额外加重的刑期最高可增至三年又六个月。
+
+新条文增设“蓄意伤害他人”罪状：驾驶者若以车子为武器蓄意危害他人生命或安全，导致他人死亡或重伤，可判监最长15年，也可外加罚款或鞭刑，或两者兼施。驾照也将终身吊销，除非法庭有特殊理由改判吊销驾照至少10年。涉案车子也将被充公。
+
+標籤：民生民声、法庭新闻、巴西立、致命车祸、危险驾驶、车祸
+
+
+---
+### 有居民瓶罐当垃圾扔 盼私宅区增设回收机
+
+*2027-01-01 14:15｜吴依瑾*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fa78353c02ebbfdea33ec6d100f252d5f2fc3f95d2a920f85bff0656fd616f548%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>有民众盼在私宅区增设饮料瓶罐回收机。 （档案照片）</em></p>
+
+饮料瓶罐退费制逐渐普及，但部分私宅居民却因回收机距离住家太远，有的人开车找，有的则宁愿将空瓶罐当垃圾丢弃。受访居民多盼当局在私宅区增设回收机。
+
+《新明日报》星期四（12月31日）报道 ，我国自今年4月1日推行饮料瓶罐退费制以来，已在全岛设立超过1070台回收机，至今累计回收超过2亿个饮料容器。
+
+义顺集选区议员李蕙莹也积极推广计划，她受访时指出，回收超过2亿个饮料容器是令人鼓舞的开始，希望能鼓励更多居民，无论老少，都将回收融入日常生活习惯。
+
+不过，她透露，日前接获一些私宅居民反映，希望当局能在住家附近增设回收机，让他们更方便归还空瓶罐。
+
+《新明日报》记者采访不同地区的私宅居民发现，多数受访者认为，现有回收机距离住家太远，步行至少需10至15分钟，有者甚至得开车，令回收意愿大打折扣。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F04ea16faab2542701ab9484fa91e91373b42a98b67f3e1c302e9bdc3f75213e5&q=75"></div><p align="center"><em>樟宜机场三个搭客大厦过境区设饮料瓶罐回收机 方便出境旅客归还瓶罐</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F46bfa14823be6ca67a7ac9e268838b1412f0e5271a67d67f74eb2f9a93ea0114&q=75"></div><p align="center"><em>饮料瓶罐退费制推近九个月 累计回收逾2亿个瓶罐</em></p>
+
+住在三巴旺一带私宅的张女士（28岁，文员）指，离她家最近的回收机设在组屋区，步行不仅耗时，还得上下坡，她因此极少回收瓶罐。
+
+“我觉得当局可考虑在购物商场或加油站设置回收机，方便私宅居民使用。”
+
+另一名住在武吉班让嘉林台一带私宅的雷先生（33岁，自雇人士）说，最近的回收机距离住家约750公尺，步行需15分钟，开车则约5分钟。
+
+“由于不够方便，我和家人只能先储存空瓶罐，累积到一定数量后才一次过拿去归还，过程相当麻烦。”
+
+他认为，若在住家附近增设回收机，自己肯定会更积极参与回收计划。
+
+住在武吉甘柏百比林圈私宅区的林先生（33岁）则坦言，因嫌回收麻烦，加上住家附近没有回收机，他通常直接把空瓶罐当作一般垃圾丢弃。
+
+“若附近设有回收机，我或许会更愿意参与计划。”
+
+议员李蕙莹说，目前正与BCRS团队合作，探讨如何改善回收机的覆盖范围与便利性，让更多居民更容易参与回收。
+
+她也指义顺南区推出新加坡首个零废一站式中心，旨在让居民更容易实践可持续生活方式。
+
+她强调：“每一个归还的饮料容器都算数。我们可以共同打造一个社区，让减少废弃物成为日常生活的一部分。”
+
+完整报道，请翻阅2027年1月1日的《新明日报》。
+
+標籤：民生民声、环保、饮料瓶罐退费制、私宅
+
+
+---
+### 担心自己犯法 男子介绍舅舅当钱骡还抽佣
+
+*2027-01-01 14:11｜李耀文*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F400554d527cea6f1e22fb716adcb1d118a003bcb124468c5af87bc4f2baba2a0%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>被告当起“中介”，介绍亲舅舅当诈骗集团跑腿。 （示意图）</em></p>
+
+男子想赚外快，但又怀疑工作涉及非法活动，竟将钱骡“工作”介绍给舅舅，从中抽佣赚6000元“中介费”，最终被判坐牢33个月、罚款6000元。
+
+据《新明日报》报道，被告刘永俊（25岁）面对四项包括失信、妨碍司法公正，以及贪污、贩毒和严重罪案法令的控状，他承认其中两项，余项待法官下判时一并考虑。
+
+判词显示，被告在2025年7月被加进一个能赚“快钱”的Telegram群组里。一名叫“黑地斯”（Hades）的人告诉被告，如果他接下运送现金的工作，可抽取3%的佣金。
+
+被告怀疑工作涉及犯罪活动，拒绝为“黑地斯”工作，不过被告知道46岁的舅舅吴庆川缺钱，而且还欠他钱，于是将舅舅推荐给“黑地斯”。
+
+舅舅随后接下工作，并被雇用为“送货员”。被告和舅舅也被加入一个Telegram群组里，“黑地斯”的伙伴会调派舅舅向不同人士收款，赚取2.5%佣金，被告则赚取剩余的0.5%佣金。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7d6172eadecea1c6de6c94185214d24093cb0de0f9a390e3fa3eb0a207c47aa5&q=75"></div><p align="center"><em>239人涉欺诈或当钱骡被查 涉骗款约330万元</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3ace870741a4fd3dabd5cbb7fe9ffda86564852df820fe54b5bdea9dff30d913&q=75"></div><p align="center"><em>涉当钱骡收现金珠宝 23岁马国女子押回现场重组案情</em></p>
+
+由于被告也在群组里，能阅读舅舅所收到的所有指示。“黑地斯”的伙伴会提供被告的舅舅一个伪造的工作证、收据，以及交易协议。舅舅在与受害者见面时，双方会出示一张本地钞票的照片确认彼此身份。
+
+被告的舅舅在2025年8月至12月间，27次进入新加坡，向40至50名受害者收取黄金或现金，事后将它们交给在本地或马来西亚的“钱币兑换商”。
+
+舅舅从中赚取3万至4万元的佣金，被告也有约6000元入袋。（人名译音）
+
+完整报道，请翻阅2027年1月1日的《新明日报》。
+
+標籤：民生民声、钱骡、诈骗、法庭新闻
+
+
+---
+### 狮城客指早上赴马无须填电子入境卡 官员称“系统故障”放行
+
+*2027-01-01 14:10｜曾薪机*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F1fef33c9901b4ed2e3f3a669d4488a458b57b0aec7d7507449ba3ac96cc06cfb%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>有民众尝试登录申报，结果扫描护照失败，无法继续下一步。 （取自脸书）</em></p>
+
+入境马国须填新版电子入境卡 的新措施星期五（1月1日）开跑，有国人申诉通过MyNIISe 2.0手机应用扫描护照失败导致无法填写，但他星期五早上通关马国时，官员以“系统故障”为由放行。
+
+马国边境管制与保护机构早前宣布，从今年1月1日起，外国旅客须在入境前三天内完成申报，经新山苏丹依斯干达大厦等指定关卡入境的旅客也不例外。
+
+新版电子入境卡涵盖行程资料及健康状况，旅客可通过MyNIISe手机应用或国家综合移民系统（NIISe）官网提交资料。
+
+但星期五在新措施落实后，却有不少国人申诉无法通过手机应用申请，有者则是干脆在没有申报的情况下如常通关，也没有遭到官员询问。
+
+其中一名狮城客黄新坤（53岁，企业家）受访时说，他星期五早上与太太和女儿入境，由于之前尝试扫描护照但不成功，导致无法填写电子入境卡。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fce0b2721c2925947a686f510d98bdc838de44c15a1994078383015ab4b35ac5d&q=75"></div><p align="center"><em>明年1月起 新加坡和外国旅客入境马国前须填电子入境卡</em></p>
+
+“我们今天（指1月1日）走人工通道，官员也没有询问，是我主动和他提起说我没有填到电子入境卡，官员就告知说系统故障，然后就放行。”
+
+他也称太太和女儿在通关时，马国官员也同样没有询问。既然对方说是系统问题，所以他也不会担忧过后出境时会面对问题。
+
+前往马国的蔡先生（40岁）也有类似遭遇，他向《海峡时报》透露，自己过境时并没有填申报表格，但马国官员并没有询问。
+
+另一名狮城客阿兹曼则说，他与五名友人于凌晨约1时30分驾车进入新山，过程中没有官员向他们索要表格。
+
+“我知道从1月1日起须填报MDAC，但不确定他们是否会马上开始执法。目前看来一切顺利。”
+
+另一方面，多名网民在脸书申诉，称尝试通过手机应用登录填写，结果在扫描护照时就卡住。
+
+其中一名张姓女网民就指出，她尝试了一天，结果还是不成功。也有网民称太多人尝试登录，才导致系统故障，建议大家凌晨人少时再尝试。
+
+恰逢长周末，兀兰关卡从星期四（12月31日）中午开始严重堵塞，有民众花了近六个小时才抵达新山。
+
+根据网上的贴文，拥堵的情况一直持续至晚上约7时后才开始舒缓。
+
+《新明日报》辗转找苦主张小姐（化名），她称星期四原定前往新山闲逛，由于担心傍晚之后会很塞，于是就特意选在中午12时许出门，结果一直等到傍晚6时才抵达新山。
+
+她说，当时她前往克兰芝，花了40分钟才到关卡，过后就一直塞。
+
+她透露，当抵达兀兰关卡后就看到非常多人在排队，人潮甚至排到大厦外，导致她花了三个小时才得以扫描护照，结果出境后在楼下等巴士时，又继续排长龙，最终花了六个小时才通关。
+
+另一方面，根据移民与关卡局的脸书贴文，星期四傍晚5时47分，有一辆从新山入境兀兰的罗厘在长堤发生故障，导致巴士和罗厘车道受阻，令塞车情况加剧，直到傍晚约6时30分后恢复顺畅。
+
+完整报道，请翻阅2027年1月1日的《新明日报》。
+
+標籤：民生民声、旅游、新马关卡
+
+
+---
+### 疑有聋哑女兜售钥匙扣 公众拍下放上网引议
+
+*2027-01-01 14:07｜王丝绮*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F6cff16576a25b03723ab6567d00040ffd1d4292223515fc9fd241a0183a8b7ba%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>女子在熟食中心售卖钥匙扣，并展示牌子，自称是聋哑人士。 （取自脸书）</em></p>
+
+疑有聋哑女出现在熟食中心兜售钥匙扣，被公众拍下后放上网，再次引起热议。
+
+有公众在脸书群组发贴文，指在雅柏熟食中心看到一名女子到处兜售钥匙扣，认为十分不妥当。
+
+根据贴文的照片显示，一名穿着黑衣的女子手上挂着数个五颜六色的绒毛玩具钥匙扣，走到不同桌子，向食客示意兜售。
+
+贴文上传后，引起许多人热议。有人指出，其实公众可以选择不购买，并没有太大影响。
+
+“其实也没有人逼迫，就好像那些卖纸巾的人，不想买就不要支持。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F96748367c5af3ae14d59e6eb55cff867226787643ce58e5816d63027a98f5bc8&q=75"></div><p align="center"><em>食客：男子疑冒充聋人 小贩中心卖钥匙扣</em></p>
+
+不过，也有公众指出，若遇上类似事件，可以向当局举报或投诉。
+
+记者根据线索走访时，有男摊贩受访时说，从去年开始就看到图片中的女子在熟食中心售卖钥匙扣。
+
+“她不会找我们摊贩，但她身上拿着牌子，指自己是聋哑人士。”
+
+根据他观察，女子所售卖的钥匙扣一个价格10元，也曾经看到有食客购买。不过，他已有几个星期没看到上述女子。“她是不固定时间来的，而且不是每一天。”
+
+另一名饮料摊摊贩陈女士（70岁）受访时指，大约半年前，她还看到有人到处售卖钥匙扣。
+
+“相比以前，现在在熟食中心售卖钥匙扣的人越来越少，毕竟并不妥当。”
+
+记者沿着四马路一带询问，另有咖啡店员工指出，之前看到这名女子兜售钥匙扣，也确认对方向人展示聋哑人士的牌子。“我认得她，已经有两三个月没看到她了。”
+
+根据之前报道，新加坡聋人协会早前指出，协会不认同也不鼓励任何人，无论是聋人或听力正常人士，以这种方式向公众兜售钥匙扣或其他商品。有关人士不代表协会，协会也没有参与这些活动。
+
+发言人说，协会致力于协助聋人及听障人士获得合法且可持续的就业机会，实现独立生活并回馈社会。发言人指出，若协会为服务对象提供平台售卖艺术品或手工制品，通常会在协会主办或参与的活动上进行，并有清楚标示。
+
+协会也欢迎有就业需求的聋人及听障人士联系，团队将协助求职者与雇主配对工作、融入职场，并提供聋人意识培训，以创造长远的就业机会。
+
+协会呼吁公众，不要让冒充者或诈骗者损害整个聋人群体的声誉。若怀疑有关行为涉及诈骗或非法活动，应直接向警方举报。协会虽非执法机构，但若发现有人冒充协会或未经授权代表协会，也会向当局举报。
+
+標籤：民生民声、聋哑人士
+
+
+---
+### 邻里伙伴计划丰富退休生活 乐龄居民捐积分助低收入家庭学生
+
+*2027-01-01 12:00｜李嘉敏*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa3357ae24940b772910fa0741b21494c3ca02db8ebe3b8be25d044de03de24b7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>61岁的赖宝清（左一）和71岁的余东泉（右一）9月开始参加白沙西区的“邻里伙伴计划”，丰富退休生活。 （人民协会提供）</em></p>
+
+通过邻里伙伴计划丰富退休生活，三名年长者不仅结交新朋友，也找到回馈社区的途径，他们捐出完成邻里任务所获取的积分，帮助来自较低收入家庭的学生。
+
+白沙西区约25名邻里伙伴不久前自发推出“邻里伙伴回馈行动”（Kakis Give Back），捐出价值近1000元的积分，为30名来自较低收入家庭的学生购买大众书局购物券，让这些学生为新学年做准备。
+
+“邻里伙伴计划”（Neighbourhood Kakis）于2024年在10个地区试行，旨在鼓励60岁及以上年长者，以及50岁至59岁的壮龄者参与社区活动。参与者可灵活选择简单、能在一小时内完成的“邻里任务”，每完成一项任务可获价值2元的积分。目前全岛各区均已启动这项计划。
+
+六年前退休的余东泉（71岁），过去除了出门运动，鲜少参与其他活动，一度难以适应无所事事的退休生活。大约四个月前，他收到介绍邻里伙伴计划的手机短信，决定报名参加。
+
+由于参与计划的居民以女性居多，余东泉起初担心他难以融入，后来发现顾虑是多余的。“大家都接纳我，我们一起合作，也不分年龄大小，每个人都是平等的。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2b99b97e40b34a0423a87fb3161b47ccbdc7673180eb229f96d50bb496956f9f&q=75"></div><p align="center"><em>政府拨款助民间公益 政民合作提案今年增近四成达2200份</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F210ff994e67e5021746d73991b88ade23a3a5d6cb6d3a06be90386ed9d172588&q=75"></div><p align="center"><em>邻里伙伴计划年底扩大至全岛 年长者完成任务可赚2元</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F762ed600c2a3e2343c939636e8a4dffade4c2a3feb21dbfe196a2589cdecf679&q=75"></div><p align="center"><em>赖宝清（左一）和余东泉（右一）在早前烟霾恶化期间，帮忙分装口罩。（人民协会提供）</em></p>
+
+如今，他平均每周参与三至四次邻里任务，不知不觉间已完成54项任务。早前在烟霾恶化期间，他还跟街坊一起帮忙分装口罩。
+
+余东泉通过完成任务获得价值108元的积分，他捐出其中的100元。他说，公积金终身入息计划的每月入息已足以应付日常开销，参与社区任务主要是为了让退休生活更充实，而非赚取积分。
+
+“对我来说，这只是一点小小的心意。既然自己花费不多，不妨用在有意义的地方。”
+
+61岁的退休者赖宝清过去经常到住家附近的咖啡角落与居民聊天。加入邻里伙伴计划后，她开始主动报名参与各类社区任务，服务范围也从她居住的邻里扩大至整个白沙西区。
+
+赖宝清说：“我交到很多朋友，出来外面走走，好过没事做，在家里坐着。跟大家一起做任务、聊天、开玩笑，时间很容易过。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fde2f2514db147d95852971f50aab96d44f9485f3f647b3ce09d336e126342490&q=75"></div><p align="center"><em>赖宝清协助年长者使用智能手机。（人民协会提供）</em></p>
+
+赖宝清22岁时从马来西亚来到新加坡。她小时候家境贫困，小学毕业后便出外打工赚钱补贴家用。这次，她捐出价值50元的积分。
+
+“现在的社会就是需要读书，不然就会被淘汰，所以我很开心可以帮到这些来自较低收入家庭的学生。”
+
+白沙西区邻里伙伴计划自2026年9月启动至今，短短四个月内已吸引近140名年满50岁的居民参与。
+
+随着越来越多居民加入计划，社区任务也变得抢手。赖宝清笑说：“刚开始时比较常参加，现在点进去那个应用，名额常常已经满了，那我就到咖啡角落跟别人聊聊天。”
+
+退休约一年的黄本蓉（63岁）则说，参与计划让她有机会认识来自不同背景的居民，大家在执行任务之余，也会互相分享不同世代的人生经历和知识。
+
+在黄本蓉看来，邻里伙伴之间的互动也体现 甘榜精神 。“大家各展所长、互相配合，有时还有人自带音箱，让大家随着音乐一起唱歌。”
+
+她认为，邻里伙伴自发捐出积分，是邻里互助精神的自然延伸。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F84074ad3c5fbb797d6f36f3a61b259071619adceabe2338292f3d39d1acfc96f&q=75"></div><p align="center"><em>黄本蓉到大众书局，用积分为低收入家庭的学生兑换购物券。（人民协会提供）</em></p>
+
+黄本蓉说：“我们在社区里受到很好的照顾，得知还有其他人需要帮助，自然也会想要尽一分力。”
+
+標籤：邻里、低收入家庭、乐龄人士、退休、学生、白沙
+
+
+---
+### 马国男来新工作坠网贷陷阱 遭恐吓掳至柬埔寨卖器官
+
+*2027-01-01 10:56｜姚进顺*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf27050866fd9a9c360d29cfdb40d92c3666abfd79ae2a23f59ae28cc9691900%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>在新加坡工作的马国男子傅志明（右三）在记者会上，揭露遭大耳窿泼漆、骚扰雇主及恐吓绑架至柬埔寨的经过。 （东方日报）</em></p>
+
+一名在新加坡工作的马来西亚籍技术人员因创业失败背负债务，误信脸书广告坠入非法网贷陷阱。尽管他事后偿还4000新元，仍遭他人上门泼漆，雇主也被骚扰，导致他丢掉工作，更被对方威胁纵火及绑架至柬埔寨贩卖器官。
+
+已前后转账4000新元，住家仍被人上门泼漆，雇主也被骚扰到把他开除；更令他心惊的是，对方扬言“柬埔寨正缺人”，恐吓将他拐到当地贩卖器官。
+
+综合马来西亚媒体报道，事主傅志明（28岁）星期三（12月30日）在父亲傅官信及马来西亚关公文化推广中心总会长孙橹华陪同下召开记者会，揭露受骗经过，并希望 非法放贷 者停止骚扰家人。
+
+傅志明说，他与朋友创业失败后须偿还银行贷款。为免连累家人，他12月13日在脸书看到一家新加坡合法贷款公司的广告后，申请贷款1万新元，并提交个人资料和银行账单。
+
+12月20日，对方以“测试”为由汇入700新元，却要求他在七天内偿还1000新元。他致电公司查证后，才惊觉对方是冒名行事。“我表明要取消贷款，但对方不愿意，还不断以言语恐吓威胁我。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd29d9a7ac5854280ed2307703e1c96581becfe48cd193f261dc84d2a2f458db8&q=75"></div><p align="center"><em>借出账户或提款卡助非法放贷 119人受查 年龄横跨20岁至79岁</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9e5bfc772b09b66b7d16b06a1177eba00d758635aa12868ad24d70f7da4de1a1&q=75"></div><p align="center"><em>境外大耳窿盯上新加坡人 两新加坡男峇厘岛遣返抵境被捕</em></p>
+
+傅志明透露，自己前后转账4000新元，对方仍于同月26日凌晨派人到他的新山住家泼漆。他随后在新马两地报警。
+
+对方在银行户头遭冻结后，竟反过来要他承担损失。傅志明说：“他们一天内叫了七组Lalamove外送员上门，以确认我是否在屋内；还致电我的老板，导致我被公司开除。”
+
+更令傅志明担忧的是，对方事发前一天联系他的父亲，扬言四处寻找他的下落，并声称“柬埔寨正缺人”，恐吓将他拐到当地贩卖器官。他还收到两段纵火视频，对方威胁烧毁他位于新马两地的住家，并派人到门口拍照施压。
+
+孙橹华指出，马国警方目前援引刑事法典第427条文（蓄意破坏）及1951年借贷法令第5（2）条文调查。
+
+他强调，这起案件涉及跨境勒索、纵火及绑架恐吓，已危及社会治安与生命安全；他呼吁马新两国加强跨境执法，同时要求社媒平台加强监管，遏止非法借贷广告。
+
+標籤：马来西亚、恐吓、骚扰、民生民声、非法放贷、脸书
+
+
+---
+### 两度跑警局归还名牌包 菲籍帮佣获德大使馆致谢
+
+*2027-01-01 09:46｜姚进顺*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0874a58e6c0286a96bb47b9ff6452e8aaacab70ac67b09e3662037f2198f0abb%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>康蒂（右）先后跑了两个警局，才顺利归还名牌包（左）。 （受访者提供）</em></p>
+
+一个价值不菲的名牌包，里面装着一张看不懂的外国身份证；如果它意外落到你的手里，你会怎么处理？
+
+在新加坡工作13年的菲律宾籍帮佣康蒂（Candy，40多岁）不仅用手机查出证件来源，还因首个警局的投递箱太小，辗转跑了另一个警局，只为将失物完璧归赵。她的善举随后也获德国驻新加坡大使馆致谢。
+
+这起暖心事件发生在2026年12月27日。事发时，康蒂正与友人共乘德士前往三巴旺公园参加聚会。
+
+康蒂接受《联合早报》访问时忆述，抵达目的地后，由于自己最后下车，德士司机误以为车上一个Miu Miu名牌包属于她们，便交给了她。“我当时也以为是走在前头的朋友遗漏的，就先顺手拿了。”
+
+不过，在确认包不属于任何友人后，康蒂打开查看，发现里头有一张外语证件。她便用手机的谷歌识图功能一查，才知道那是德国公民身份证。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fa421477499ef0debf7169672a74378fc353b48f1706f37c0b3a058623992af84&q=75"></div><p align="center"><em>搭长巴背包“失踪”后寻获 女庆幸亡父给她的耳环仍在</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F84391929e4d9d2485548c19200b16c9da6048369af8c4e1415f1e39f00a05d0c&q=75"></div><p align="center"><em>巴士车长拾金不昧 乘客万元失而复得</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb1887446258bb3ebe0feae275a38ebf73ea623059fd1aa3dac38c9490076bd1e&q=75"></div><p align="center"><em>康蒂在包内发现一张德国公民身份证。（受访者提供）</em></p>
+
+那一刻，她的第一个念头并不是“这包值多少钱”。“我将心比心，如果我弄丢身份证，找起来会非常焦虑，补办手续也很麻烦。”
+
+为了尽快找到失主，康蒂立刻查出德国驻新加坡大使馆的电话并致电通报。大使馆人员建议她将失物交给警方处理。由于当时下着雨，康蒂便先参加完活动，回家放下东西后，再去附近警局归还物品。
+
+然而，归还过程却颇费周折。康蒂先是前往直落布兰雅邻里警岗，却发现失物招领箱太小，放不下这个名牌包。她又辗转前往红山西邻里警局，亲手将包包交给警员，并报案处理。
+
+康蒂事后再通知大使馆。根据她提供的短信回复，大使馆不仅向她致谢，还说她帮了一名德国公民一个大忙，“对此深表感激”。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F44f4697969a0fe5384c99d917d144c5c09be5bd27d58b52743a2287f31da1577&q=75"></div><p align="center"><em>康蒂的善举，获德国驻新加坡大使馆发短信致谢。（受访者提供）</em></p>
+
+其实，这并非康蒂第一次拾金不昧。她透露，此前曾捡到银行卡并交到警局，也曾上网发帖帮失主寻物。
+
+康蒂后来也将经历放上网，收获不少网民的赞美。不过，她受访时强调，初衷并非为了博取赞美，而是希望展现人性本善，并希望借此扭转外界对帮佣群体的刻板印象。
+
+“尽管帮佣界存在各种负面形象，但我们依然在努力维护良好的形象，像是休息日会抽空做义工、捐血回馈社会。”
+
+《联合早报》正在向德国驻新加坡大使馆了解更多详情。
+
+標籤：帮佣、菲律宾、民生民声、好人好事
+
+
+---
+### 250架无人机点亮勿洛夜空 居民家门口倒数迎新
+
+*2027-01-01 01:05｜郭培贤*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F49d1985fa57d2d4b115eb49ebe74d2e97acb3c1631fa75c7d598b0aba16e3c13%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>250架无人机在勿洛蓄水池组屋区上空拼出“Happy New Year”（新年快乐）字样，居民纷纷举起手机，记录社区迎来新一年的璀璨时刻。 （陈渊庄摄）</em></p>
+
+白鹭掠水、龙舟竞渡、举杯祝酒……250架无人机星期四（12月31日）深夜腾空而起，在勿洛蓄水池组屋区上空幻化出约15组图案，吸引约500名居民齐聚组屋楼下，在璀璨光影中倒数迎接2027年。
+
+这场“勿洛蓄水池无人机灯光秀”由勿洛蓄水池—榜鹅公民咨询委员会主办、本地公司MIRS Innovate呈献，在勿洛蓄水池路第716座和第717座组屋附近的足球场上空举行。
+
+阿裕尼集选区基层组织顾问（勿洛蓄水池—榜鹅）洪子扬博士也到场与居民一同跨年。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9be4a23f49cda9574836548cbdc09f7468cbf96b931b92a7f1e5c213dbdf3a04&q=75"></div><p align="center"><em>从组屋楼宇间仰望，无人机在夜空中勾勒出举杯共庆新年的图案。（陈渊庄摄）</em></p>
+
+历时约10分钟的无人机灯光秀于晚上11时50分许登场。无人机先在夜空中拼出人民协会标志，随后变换出白鹭掠水、划龙舟、骑脚踏车和牵手等图案，勾勒出勿洛蓄水池一带的社区日常与邻里生活点滴。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F88a90a8e74758cb0e223c870e897e9548e46bf9d69c02ecbde16ff640382c6a0&q=75"></div><p align="center"><em>午夜将至，无人机在组屋楼宇之间的夜空拼出巨大的蓝色倒数时钟，指针逐渐逼近12时，现场跨年气氛也推向高潮。（陈渊庄摄）</em></p>
+
+午夜将至，无人机灯光秀迎来高潮，夜空中先后出现举杯祝酒的图案和巨大的蓝色倒数时钟，最后伴随现场倒数声，亮出“Happy New Year”（新年快乐）和“Welcome 2027”（迎接2027年）字样。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F16b169e1d141fa3f67c8df3ea0e02c540fbc9cd4b4baa6ca224a0c2c199e7875&q=75"></div><p align="center"><em>无人机拼出“Welcome 2027”（迎接2027年）字样，居民一家大小齐聚组屋楼下，在璀璨光影中迎来新岁。（陈渊庄摄）</em></p>
+
+不少居民扶老携幼，在组屋楼下仰首观赏，纷纷举起手机记录难得一见的光影盛宴，在欢呼声中迎来新的一年。
+
+標籤：跨年、跨年倒数、勿洛蓄水池、勿洛、无人机
+
+
+---
+### 去年金门小三通旅客近230万人次 超越疫前高峰
+
+*2027-01-01 17:18｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F75cebe2f15ed8b1eb01b1da9c686f8980d064a9d86805b3186ea53c5ed2e0f8c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>台湾金门县政府统计，2026年经金门往返厦门、泉州的小三通旅客累计逾228万人次，首次突破200万人次大关。图为泉州边检站工作人员2026年12月22日在泉州石井口岸保障“八方”轮出入境旅客出行。 （中新社）</em></p>
+
+台湾金门县政府统计，2026年经金门往返厦门、泉州的小三通旅客累计逾228万人次，首次突破200万人次大关，较2019年冠病疫情前约196万人次的历史高峰增长约17%，创下通航以来新纪录。
+
+综合台湾《联合报》和TVBS新闻网等报道，金门县政府观光处星期五（1月1日）公布的数据显示，2026年金厦泉小三通旅客人次较2025年全年的184万余人次，增长逾两成。
+
+从全年客流变化来看，2026年上半年旅客累计突破108万人次，同比增长逾25%；下半年随着暑期旅游旺季及节庆活动带动，旅客量在11月底就突破200万人次，显示两岸民间交流与跨境旅游需求持续升温，小三通已逐步走出疫情冲击，恢复往日热络。
+
+航线方面，金厦航线全年累计216万9315人次，占94.7%；金泉航线累计11万8922人次，占5.2%。旅客以台湾籍为主，占78.8%，大陆及港澳旅客占19.9%，外籍旅客占1.3%。
+
+观光处指出，2026年持旅游签至金门的中国大陆旅客累计19万3322人次，其中自由行18万1333人次，占93.8%；团体旅客1万1989人次，占6.2%。金门旅游市场已由疫情前的团客主导，转型为深度旅游与自主规划的自由行市场。
+
+观光处说，客流成长也带来运能压力，目前金门小三通航线每天维持28班次，其中厦门航线24班次、泉州航线四班次，金厦航线经常满载，假日船票更是一票难求。金门县政府今年将继续向中央政府争取常态化增班及简化通关程序，让往来更加便利。
+
+随着两岸经贸及观光往来需求增加，金泉航线及上海旅客经福建赴金门的团体旅游市场，也被视为下一阶段的拓展重点。
+
+金门县长陈玉珍说，县政府将持续结合文化创意、生态旅游及当地产业，推动自由行与团体旅游同步发展，提升金门跨境旅游竞争力，力争让今年陆客观光人次再创新高，巩固金门作为两岸最稳定民间交流节点地位。
+
+標籤：金门、小三通、两岸关系、厦门、台海局势
+
+
+---
+### 宝马奔驰丰田拟在华召回逾90万辆存在安全隐患汽车
+
+*2027-01-01 17:05｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F322da75d324b7dc0adc47c79f4ae45ded94d72e1f9ecb042c56d411916c6c331%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国官方公告，两家德国车企宝马和奔驰，以及日本车企丰田将在中国召回存在安全隐患的逾90万辆汽车，其中宝马汽车占了近70万辆。 （路透社）</em></p>
+
+中国官方公告，两家德国车企宝马和奔驰，以及日本车企丰田将在中国召回存在安全隐患的逾90万辆汽车，其中宝马汽车占了近70万辆。
+
+中国国家市场监督管理总局星期四（2026年12月31日）在官网公告上述消息。
+
+根据公告，华晨宝马汽车有限公司、宝马（中国）汽车贸易有限公司将从2027年6月30日起，召回总计68万7952辆汽车，其中49万9555辆是在2011年1月19日至2017年4月14日期间生产的部分国产3系、5系、X1汽车，其余18万8397辆则是2011年8月17日至2019年5月15日期间生产的部分进口3系、4系、5系、X1、X3、X4、X5、X6、Z4汽车。
+
+由于上述宝马汽车电动冷却液泵连接器的材质及设计问题，长期使用后，连接器壳体可能脆化开裂，造成水汽渗入电动冷却液泵内部，引发电气短路，增加车辆起火风险。
+
+中国市场监管总局同日也公告，梅赛德斯-奔驰（中国）汽车销售有限公司和一汽丰田汽车有限公司将分别召回8万多辆和14万多辆汽车。
+
+奔驰将从2027年2月24日起，召回在2022年3月24日至2024年11月28日期间生产的部分进口S级汽车，共计8万4331辆。这些车辆左前轮或右前轮的制动软管可能不满足耐久性要求而产生裂纹，导致相应制动回路的制动液泄漏，影响制动性能。
+
+奔驰这次召回属于2025年3月28日发布召回活动的扩大召回。
+
+一汽丰田自即日（星期四）起，召回2023年2月27日至2025年6月4日期间生产的部分bZ3纯电动汽车，共计8万8896辆。这些车辆，由于转向管柱喇叭接地导电路径设计不充分，影响喇叭正常鸣响。
+
+与此同时，一汽丰田也从即日（星期四）起，召回2023年2月27日至2024年7月18日期间生产的部分bZ3纯电动汽车，共计5万7959辆。这些车辆由于驱动电机线束压接部的位置设计不合理，长期使用后，可能导致压接部电线腐蚀断线，可能造成车辆行驶中动力中断。
+
+標籤：财经看点、中国市场、宝马、奔驰、丰田、德国、日本
+
+
+---
+### 香港去年接待逾5500万人次旅客 创疫后新高
+
+*2027-01-01 16:37｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F81c6c477e26de43f04ae2b55afddf45a0d82b0b2a5787f1a15ce53791ce0e81e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+
+香港官方数据显示，2026年访港旅客超过5500万人次，创冠病疫情以来新高。图为位于深港边境的皇岗口岸经重建后启用，跨境人士通过自助通关闸机进入香港，摄于2026年10月12日。 （路透社）
+
+香港官方数据显示，2026年访港旅客超过5500万人次，创冠病疫情以来新高。
+
+综合香港电台网和《星岛日报》报道，香港入境事务处星期五（1月1日）公布上述数据。冠病疫情暴发前，香港2019年和2018年分别接待5591万和6500万人次旅客。
+
+数据还显示，香港去年各海、陆、空管制站共录得逾3.6亿出入境人次，同比增长超过9%，创历史新高。
+
+香港入境处说，面对全年各口岸持续高企的人流，有赖全体职员紧守岗位、齐心协力，确保各管制站运作顺畅有序。展望2027年，入境处将继续善用创新科技，为香港居民及访港旅客提供更高效、便捷的出入境服务。
+
+標籤：香港、旅客、旅游业
+
+
+---
+### 宁夏固原市原州区发生4.1级地震 暂无伤亡通报
+
+*2027-01-01 16:36｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fddbcfd60411f509cd79f0692c0987e90f7fe21cd9f912370fb0d1d76cd35bbee%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+
+中国宁夏固原市原州区星期五（1月1日）凌晨发生4.1级地震，当地启动级别最低的地震四级应急响应，截至目前未接到人员伤亡通报。 （中国地震台网）
+
+中国宁夏固原市原州区星期五（1月1日）凌晨发生4.1级地震，当地启动级别最低的地震四级应急响应，截至目前未接到人员伤亡通报。
+
+据中国地震台网正式测定，宁夏固原市原州区星期五凌晨3时21分发生4.1级地震，震源深度8公里，初估震中烈度约5度，距宁夏回族自治区政府所在地278公里。
+
+原州区星期五凌晨4时起启动地震四级应急响应。固原市消防救援支队则调派27辆车和153名救援人员，前往原州区等地排查。截至清晨6时，未接到人员报警及伤亡通报。
+
+中国地震台网速报目录显示，此次地震震中周边200公里内、近五年来发生3级以上地震共25次，最大地震是2026年12月14日在甘肃省白银市会宁县发生的5.8级地震（距离本次震中67公里）。
+
+標籤：宁夏、地震
+
+
+---
+### 习近平新年贺词谈AI和二十一大 政协茶会提经济增长4.6%
+
+*2027-01-01 16:24｜沈泽玮*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff36b2cceb327f9921ca7dbb75cecb2bc5f9a8aafc71ff722821b3fd378f5daec%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国国家主席习近平2026年12月31日通过中国中央广播电视总台和互联网发表2027年新年贺词。 （新华社）</em></p>
+
+中国国家主席习近平发表 2027年新年贺词 说，中国国产智算集群拔地而起，人工智能（AI）日益走进人们生活；他在全国政协新年茶话会上还透露，预计2026年 全年经济增长 4.6%左右。中共二十一大将在2027年下半年召开，习近平强调要“以实际行动迎接大会胜利召开”。
+
+中国央视《新闻联播》星期四（2026年12月31日）晚7时播出贺词录像。习近平一如过去两年，坐在一幅《万里长城》图前发表约12分钟讲话。在 中美AI竞争 白热化的背景下，他今年对AI着墨更多，视频中也穿插更多相关画面。
+
+他说，当前AI迅猛发展，中国国产智算集群拔地而起，大模型迭代精进，AI日益走进人们生活。习近平2026年10月曾赴内蒙古 乌兰察布 参访算力中心。他形容乌兰察布从“塞外边城转型为草原‘云谷’”，并提及同年在上海举行的 世界人工智能大会 ，称中国发起成立世界人工智能合作组织，统筹推动AI发展与治理。
+
+回顾2026年时，他肯定“十五五”（2026年至2030年）规划开局良好，形容中国经济“在风浪中顶压前行，彰显出强大活力和韧性”，全年国内生产总值预计约148万亿元人民币（28.8万亿新元）。另据新华社报道，他在全国政协新年茶话会上说，预计全年经济增长4.6%左右；这一增幅符合政府工作报告设定的4.5%至5%目标。
+
+习近平也在贺词中列举中国过去一年在科技、基建、能源与粮食等领域的成果。他说，科技创新与产业创新深度融合，关键核心技术接连突破，运载火箭海陆双双回收成功，“新新三样”擦亮中国名片； 平陆运河 通江达海， “六张网”建设 如火如荼；绿色低碳转型持续推进，油价物价基本稳定，粮食生产再获丰收。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4c17d79fab2f11eb988fe94b38eaa761e620365b1beaff40020a17fcd1400619&q=75"></div><p align="center"><em>习近平2027年新年贺词聚焦AI发展 谈中俄美会晤与解放军建军百年</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb5b1eb8675e86f7297253f45ae2d78dd480c346592f88f657d1a50fe3bf8b350&q=75"></div><p align="center"><em>习近平驳斥从严治党妨碍发展论 强调反腐没有休止符</em></p>
+
+在民生课题上，他说中国出台一系列助企纾困政策，“千方百计解决就业问题，织密兜牢社会保障网”。谈及文化软实力时，他形容“文艺创作百花齐放”，越来越多外国友人 喜欢上中式美学 。
+
+外交方面，中国2026年在深圳举办亚太经合组织（APEC）会议， 中俄美三国元首实现历史性会晤 并发表和平宣言。习近平称，这为全球稳定、安全与发展发挥积极作用；中国也在上合组织、金砖国家、G20等场合阐述主张，“国际上的新朋老友纷至沓来”。相比上一年，2026年主场外交的成功，让新年贺词展现更多战略自信。
+
+2026年7月1日是中共建党105周年，中共也在10月底召开了 二十届五中全会 。习近平重申“打铁必须自身硬”和政绩观学习教育，强调“以如磐初心和坚定意志把党锻造得更加坚强有力”，“坚守正路，走好新的长征路”。
+
+中国今年迎来换届之年，中共二十一大将在下半年召开。习近平呼吁团结一心、拼搏进取，扎实工作，“以实际行动迎接大会胜利召开”。他在全国政协新年茶话会上强调，“这是党和国家政治生活中的一件大事”；要更好统筹国内国际两个大局、发展和安全，推动经济持续向新向优向好发展，保持社会和谐稳定。
+
+中国解放军2027年也将迎来建军百年。习近平强调“推进国防和军队现代化，努力建设世界一流军队”。涉台方面，他呼吁“更多台湾同胞参与到两岸和平发展和祖国统一大业中来”，但并未像2025年和2026年贺词那样，强调统一大势不可阻挡。
+
+標籤：中国、习近平、新年、中共二十一大、台湾、解放军、AI、人工智能、经济
+
+
+---
+### 中国显示晶片龙头集创北方再闯科创板IPO
+
+*2027-01-01 16:16｜联合早报*
+
+时隔四年，中国显示晶片龙头集创北方再闯科创板首次公开募股（IPO），寻求募资50亿人民币（9.78亿新元）。
+
+综合上海证券报、中国科技新媒体芯智讯、第一财经等报道，上海证交所星期四（2026年12月31日）公告，正式受理北京集创北方科技股份有限公司（简称集创北方）二次冲刺科创板上市申请，拟募集资金50亿元人民币，保荐机构为中信建投证券。
+
+集创北方这次拟公开发行不超过7607.03万股，占发行后总股本的比例不低于10%、不超过15%。所募集资金主要用于人工智能（AI） SoC晶片、OLED显示驱动、车载显示晶片及下一代显示晶片研发与产业化项目。
+
+这是集创北方继2023年撤回科创板IPO申请后，再度向资本市场发起冲击。
+
+招股书显示，集创北方成立于2008年，专注于显示晶片的设计研发与销售，主要产品包括面板显示驱动晶片、LED显示驱动晶片及控制晶片、电源管理晶片、AI SoC晶片等，广泛用于智能手机、电视机、笔记本电脑、平板电脑、显示器、可穿戴设备、汽车及各类户内外LED显示屏。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff64600cada0149127be70a54b3addf01935744eeefbf68c007b1527dc98dfecd&q=75"></div><p align="center"><em>上市财报需更新 长江存储科创板IPO中止审核</em></p>
+
+集创北方曾在2022年申报科创板，后受消费电子周期下行影响，在2023年主动撤回上市申请。
+
+標籤：中国科技企业、上市、科创板、财经看点
+
+
+---
+### 中国大陆2026年电影总票房逾341亿人民币 同比下降逾三成
+
+*2027-01-01 16:05｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcbce97729f3a85267a64e7790f7badeb023bd25119a2ecbe96fa056a8dd1cc4a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国官方公布数据显示，2026年中国大陆电影总票房为341.1亿元（人民币，下同，65.2亿新元），城市院线观影人次为8.69亿，相比2025年分别下降34%和30%。图为观众去年10月6日在江苏省海安市一家电影院入口处观看电影海报。 （新华社）</em></p>
+
+中国官方公布数据显示，2026年中国大陆电影总票房为341.1亿元（人民币，下同，65.2亿新元），城市院线观影人次为8.69亿，相比2025年分别下降34%和30%。
+
+据中新社报道，中国国家电影局星期五（1月1日）公布上述数据；其中，国产影片票房为254.16亿元，占比为74.51%。平均票价39.25元，为2021年以来最低票价。全年票房过亿元影片共45部，其中国产影片29部。全年共生产故事影片452部，影片总产量为699部。
+
+中国国家电影局2026年1月1日公布数据显示，2025年中国大陆年度总票房为518.32亿元，观影人次为12.38亿。相比之下，2026年票房仅达到2025年的66%，2026年观影人次仅达到2025年的70%。联合新闻网指出，查看近年票房，2026年还创下2022年以来、五年当中最低的纪录。
+
+《财新周刊》指出，2026年中国大陆影视行业在年初遭遇人工智能（AI）带来的严峻挑战，在年底直面市场萎缩。
+
+报道指出，因供给疲软，院线电影票房在春节、清明、端午、十一等节假日同比下滑，甚至部分重点档期票房体量倒退回10年前的水平。当时就有多名从业者预计，2026年总票房可能会以350亿元以下的水平收官，处于近五年低位。2027年春节过后，电影市场很可能因持续缺少商业大片而增长乏力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F59890b51976c9d5940c2da09d9369cf011d47b964af4fdee3306c0194755857b&q=75"></div><p align="center"><em>中国电影国庆档收官 票房大降国产片占比近八成</em></p>
+
+中国国家电影局星期五公布的2026年数据也显示，中国大陆全年城市院线净增银幕数2886块，银幕总数达到9万6073块。全国共有开展电影公益放映的农村数字电影院线263条，放映队4.7万个。全年开展电影公益放映784万场，其中故事影片放映493万场，科教影片放映286万场；观影人次约3.33亿。
+
+2026年年度票房前五名分别为《飞驰人生3》《欢迎来龙餐馆》《功夫女足》《八仙！》《给阿嬷的情书》，票房均在20亿元以上。
+
+票房榜前十名的影片中，国产片占据八席，进口片占据两席。其中，《功夫女足》和《给阿嬷的情书》在华南地区表现亮眼，票房占比都在20%以上，也带动了华南地区年度票房占比达到近六年最高。
+
+標籤：中国电影、中国消费市场
+
+
+---
+### 重庆汽车坠崖致二死三伤
+
+*2027-01-01 15:29｜联合早报*
+
+中国重庆市官方通报，当地发生一起汽车坠崖事故，造成两人遇难、三人受伤。
+
+新华社星期五（2027年1月1日）引述重庆市巫溪县相关部门报道，巫溪县宁厂镇当天上午8时许发生一起小轿车坠崖事故，已致两人死亡，三人受伤。伤员救治、事故调查等工作目前正在进行中。
+
+中国浙江省杭州市星期一（2026年12月28日）发生交通事故，一辆私家车在闹市区全速冲向正在过马路的人群，造成多人受伤，肇事司机已被控制。
+
+杭州交警当天通报，目前伤员在全力救治中，其中两人伤势较重。肇事车辆司机是一名25岁男子，已被警方控制，排除酒驾嫌疑，事故原因在进一步调查中。
+
+標籤：重庆、汽车
+
+
+---
+### 元旦升旗典礼与赖清德零互动 郑丽文：愿再伸友善橄榄枝
+
+*2027-01-01 15:22｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F368a7b05e118da07be85ae0b881b5b80f12cd83af7905af27e9074105f8bb0a9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>台湾在野的中国国民党主席郑丽文（中）星期五（1月1日）在国民党中央党部前参加元旦升旗典礼，致词时许下八个新年愿望。 （自由时报）</em></p>
+
+台湾总统赖清德星期五（1月1日）出席在总统府举行的元旦升旗典礼，期间与在野的中国国民党主席郑丽文零互动。郑丽文则说，自上任以来多次公开向赖清德传达意愿盼能对话，她并愿再次伸出最友善的橄榄枝，张开双手，共同承担起台湾的未来。
+
+据联合新闻网报道，赖清德、台湾行政院长卓荣泰、立法院长韩国瑜、郑丽文等人共同出席元旦升旗典礼。赖清德到场后与韩国瑜握手寒暄，而由于郑丽文所处位置较远，两人现场零互动。
+
+郑丽文同日在国民党中央党部前参加元旦升旗典礼，致词时则许下八个新年愿望。第一，盼在台湾，法律之前人人平等。司法应超然、独立，守护公理、正义，而不是沦为执政者的打手，检调没有选择性办案，不带政党色彩，还给台湾公平、干净的参政空间。
+
+她指出，过去这一年，司法对在野力量的追杀、打击、压迫，已到了毫不遮掩的粗暴程度。盼民主的最后一道防线，在法律之前，每一个人都受到平等的保障。
+
+第二，盼正义不再辜负为台湾牺牲的人。郑丽文提到台南杀警案，指凶手到二审改判无期徒刑，家属悲痛无语问苍天。她问，这两条人命，到底在司法的天平上有多少重量？
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdecc28fd8cfc0da3e1df9cf79c5e0ff38463738eb9a0d4c738477cd3924825c9&q=75"></div><p align="center"><em>赖清德：特朗普签署《豪猪法案》证明台美关系持续强韧</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcb1fadde7d587c70e2c5342f6aa700b6b2083a7a9b49ac301c68a9e9661023a8&q=75"></div><p align="center"><em>赖清德新年谈话：香港经验告诉台湾 和平不能只靠一纸协定</em></p>
+
+郑丽文并盼能保护警察，照顾遗属，重视被害者的人权。当要求警察在危险面前，不顾自己的生命保护人民时，政府也要在他们牺牲时，站在他们的背后，成为最大支柱，而不是忘了他们。
+
+第三，郑丽文表示愿朝野共同守护“中华民国宪法”，并指这才是团结台湾最大的共识跟基石。她称，执政党在过去这一年，11次对立法院所通过三读的法案不予副署，严重破坏宪政秩序。盼回归宪法，巩固台湾得来不易的民主成就，不要掏空台湾的民主。
+
+第四，郑丽文表示希望台湾用电无虞，迈向零碳家园，将水库里头的光电板通通拆干净，还安全、放心的饮水环境。
+
+第五，郑丽文表示希望在台湾，媒体守护真相，做人民的耳目，千万不要沦为统治者的传声筒，成为特定人士的放话工具，沦为抹黑、造谣在野势力的工具。
+
+第六，郑丽文指出，今年是两岸开放探亲40年，愿两岸在今年能恢复正常的交流往来，台湾的观光服务业也能重新振兴。
+
+她还希望今年两岸能够赶快恢复还没有复航的客运航点，让旅行团双向自由往来，赶紧重新开放两岸的观光、各项的交流，为台湾奄奄一息的服务业注入活水，让很多人已丢掉的饭碗，能够重新捧起来变成金饭碗。
+
+第七，郑丽文表示希望朝野和解、放下成见，为台湾的未来团结努力。她指出，自上任以来，多次公开诚挚向赖清德传达，希望能见面、交流、对话。
+
+郑丽文认为，长期累积的敌意、对立，已让台湾民主内耗，建设发展裹足不前，累积非常多恶意，这些对台湾未来没有帮助。
+
+郑丽文说，相信这是台湾人共同愿望：停止恶斗、停止内耗，理性对话、善意交流，化解歧见。不管是从台湾安全、经济发展、教育、人工智能（AI）时代考验，还是青年未来等，种种问题都有待朝野合作努力，台湾不能原地踏步、实质倒退。
+
+她并表示再次伸出最友善的橄榄枝，张开双手，共同承担起台湾的未来。希望能共同为台湾种种艰困的挑战，提出跨党派、跨世代的解决方案。
+
+第八，郑丽文表示希望台海长久和平，希望世界不再有战争。
+
+標籤：郑丽文、国民党、赖清德、民进党、两岸关系
+
+
+---
+### 澳门去年博彩收入增幅创疫情后新低
+
+*2027-01-01 15:06｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6c6e8d8c18a5f919d52273c8183a90802a247cea2905717bc4331f43806221df%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+
+澳门博彩业复苏势头放缓，2026年全年博彩收入仅微增0.1%，增幅为冠病疫情结束以来最低。图为在澳门举行的亚洲国际博彩博览会上展出的轮盘赌装置。 （法新社档案照片）
+
+全球最大博彩中心澳门的博彩业复苏势头放缓，2026年全年博彩收入仅微增0.1%，增幅为冠病疫情结束以来最低。
+
+澳门博彩监察协调局星期五（1月1日）公布的数据显示，澳门去年博彩毛收入达2476亿澳门元（399亿新元）。
+
+据法新社报道，这是澳门在冠病疫情后重新开放边境以来录得的最低年度增幅。澳门博彩收入在2023年、2024年和2025年分别增长333.8%、23.9%和9.1%。
+
+澳门六家博彩运营商的博彩收入去年12月同比下滑4.2%，至200亿澳门元，为连续第七个月同比下降。
+
+標籤：澳门、博彩、博彩业、财经看点
+
+
+---
+### 比亚迪电子执行董事江向荣被刑事拘留
+
+*2027-01-01 14:45｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8187c9e9b75ad98b9fc5d633fa4a6b6ebced693e19149d6ef041dc77dc2acb08%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国电动车巨企比亚迪旗下子公司比亚迪电子执行董事江向荣被刑事拘留。图为比亚迪2026年10月在巴黎国际汽车展上的标志。 （路透社档案照）</em></p>
+
+中国电动车巨企比亚迪旗下子公司比亚迪电子通报，公司执行董事江向荣被刑事拘留。
+
+综合《中国基金报》、新黄河客户端和南方财经等报道，比亚迪电子星期四（2026年12月31日）晚间在港交所发布公告，董事会在星期三（2026年12月30日）获悉，公司执行董事、提名委员会成员、战略及可持续发展委员会成员江向荣目前被中国公安机关刑事拘留。董事会理解，有关当局正进行调查，江向荣将就该事宜寻求法律意见。
+
+公告指出，根据董事会目前掌握的资料，该事宜不涉及公司或其任何附属公司，也与集团运营、业务活动或财务事务无关。董事会预计该事宜不会对集团运营或财务状况产生任何重大不利影响。
+
+公告称，鉴于江向荣因刑事拘留无法履行职务，比亚迪电子董事会星期四决议暂停其作为公司执行董事及提名委员会、战略及可持续发展委员会成员的所有行政及执行职务与权力，即时生效，直至另行通知。
+
+公开信息显示，江向荣生于1977年，1999年毕业于复旦大学应用化学专业，同年7月加入深圳市比亚迪实业有限公司（后更名为比亚迪股份有限公司），历任工厂厂长、技术开发中心总经理、第一事业部总经理等职务，2019年6月获委任为比亚迪电子执行董事。
+
+比亚迪电子2025年年报显示，江向荣还兼任公司首席运营官、比亚迪副总裁，当年薪酬总额为910.3万元人民币（178万新元），较上年增长40.63%。
+
+比亚迪电子2007年12月20日在香港上市，控股股东为比亚迪股份有限公司，比亚迪电子已发展成为全球领先的高科技创新产品提供商。
+
+比亚迪电子业务涉及智能手机、电脑、新能源汽车、AI算力基础设施、智能家居、游戏硬件、无人机、3D打印机、物联网、机器人、通信设备等领域。
+
+截至2026年12月31日收盘，比亚迪电子股价报每股17.96港元（2.99新元），总市值为404.70亿港元。该股2026年累计下跌超46%。
+
+標籤：财经看点、比亚迪、中国、电动汽车
+
+
+---
+### 上市财报需更新 长江存储科创板IPO中止审核
+
+*2027-01-01 14:00｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F26f20c0ae4eb3969efdcc0f5376085af92472ed7c1d479cf3e2536fbb45ff288%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>由于上市财报有效期已过需更新，中国最大闪存制造商长江存储科创板首次公开募股（IPO）中止审核。图为长江存储（YMTC）标志。 （路透社档案照）</em></p>
+
+由于上市财报有效期已过需更新，中国最大闪存制造商长江存储科创板首次公开募股（IPO）中止审核。
+
+综合中国证券报和中国科技新媒体芯智讯报道，上海证交所官网星期四（2026年12月31日）晚间信息显示，长江存储控股股份有限公司首次公开发行股票并在科创板上市的审核状态已变更为“中止”，原因是发行上市申请文件中记载的财务资料已过有效期，需要补充提交。
+
+业内人士称，IPO审核中因财务资料有效期届满而引发的审核状态更新，属于注册制为保障信息披露时效性而设置的程序性安排，与审核终止存在本质区别，属于常规操作。企业完成最新财务资料的补充更新并再次报送后，审核流程将随之恢复。
+
+根据中国证监会《首次公开发行股票注册管理办法》相关规定，招股说明书引用的经审计财务报表有效期为六个月，特殊情况下可适当延长，但至多不超过三个月。
+
+长江存储此前提交的招股说明书中，最近一期经审计财务报表的截止日为2026年3月31日。因此，即便按照最长九个月的有效期计算，其财务资料也将于2026年12月31日到期。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3315c0881d663f9bb463dd7b7c286ebdbb3ec71900b0fa1b670ae4c17292267d&q=75"></div><p align="center"><em>报告：长江存储市占率首次跻身全球前三</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff64600cada0149127be70a54b3addf01935744eeefbf68c007b1527dc98dfecd&q=75"></div><p align="center"><em>长江存储据报仍推进上市 最早明年首季登陆科创板</em></p>
+
+根据上交所《股票发行上市审核规则》，因财务资料过期而中止审核的企业，应在中止审核后三个月内补充提交有效文件，经上交所审核确认后，即可恢复发行上市审核。
+
+2026年5月19日，长江存储正式启动上市辅导，8月19日辅导状态变更为“辅导验收”。8月21日，其科创板IPO申请正式获得上交所受理，随后在9月3日进入问询阶段，拟募资330亿元人民币（64亿新元），联席保荐机构为中信证券和中信建投。
+
+標籤：中国科技企业、科创板、上市、财经看点
+
+
+---
+### 赖重申两岸互不隶属 赵少康：台湾无追求独立的必要与权利
+
+*2027-01-01 13:34｜联合早报*
+
+台湾总统赖清德在新年谈话中重申“中华民国和中华人民共和国互不隶属”后，国民党籍资深媒体人赵少康认为，“互不隶属”有挑衅和独立的意味，并称台湾人民有权追求自由、民主与人权，但没有追求独立的必要与权利。
+
+赖清德星期五（1月1日）发表新年谈话时，重申“中华民国和中华人民共和国互不隶属”，并称台湾人民有权利追求自由、民主与人权的生活方式，这不应该被视为挑衅。
+
+综合台湾《联合报》和ETtoday新闻云报道，赵少康同日受访时说，这是赖清德新年谈话中最重要的一段话，但“互不隶属”有挑衅和独立的意味，不如改称：“孙中山先生历经艰难创立的中华民国比中华人民共和国早了38年，中国大陆应该正视、尊重中华民国存在的事实。”
+
+赵少康认为，这样的表述比“互不隶属”更好，也是北京无法否认的事实。他说，“中华民国本来就是亚洲第一个独立的民主共和国”，台湾人民当然有权利追求自由、民主与人权的生活方式，但没有追求独立的必要与权利。
+
+赵少康指出，追求台湾独立只会带来战争与毁灭，并批评民进党借此煽动民粹、骗取选票，是最没有道德、最可恶，也最不负责任的做法。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcb1fadde7d587c70e2c5342f6aa700b6b2083a7a9b49ac301c68a9e9661023a8&q=75"></div><p align="center"><em>赖清德新年谈话：香港经验告诉台湾 和平不能只靠一纸协定</em></p>
+
+赵少康也批评国民党内有一小群“脑筋不清”的人，“就是莫名其妙的混球；接受中共统治就是消灭中华民国，就是孙中山的叛徒”。他还说：“捍卫中华民国主权是我们的DNA，我们的使命。”
+
+標籤：台湾政治、赖清德、赵少康、国民党、民进党
+
+
+---
+### 李家超：香港将总结回归30年来“一国两制”宝贵经验
+
+*2027-01-01 13:03｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5526010e03b5d7e030d7ebe60342f54b8a55cc7bff2c214a0bd6434d3edcb0ba%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>香港特首李家超在新年贺词中说，今年是香港特别行政区成立30周年，港府将借此机会回顾和总结香港回归以来“一国两制”下的成就与宝贵经验，“向世界讲好香港故事”。图为李家超去年12月21日赴北京述职时见媒体。 （中新社）</em></p>
+
+香港特首李家超在新年贺词中说，今年是香港特别行政区成立30周年，港府将借此机会回顾和总结香港回归以来“一国两制”下的成就与宝贵经验，“向世界讲好香港故事”。
+
+据香港政府新闻网，李家超星期四（12月31日）发表视频致辞时说，香港经济稳步向好，受惠于人工智能相关投资与贸易，首三季实质经济同比增长5.1%，为五年来同期最快，全年经济增长预测达4.8%。
+
+民生方面，随着公屋加快兴建及简约公屋供应充足，公屋综合轮候时间降至4.4年，创10年新低。宏福苑火灾发生后，港府全力支援受影响居民，并协助居民陆续迁入新居。
+
+李家超说，香港在历经考验中积累经验、不断成长，未来将更有信心与决心向前迈进。港府将把握香港回归30周年这一具有重大意义的时刻，总结“一国两制”实践经验，同时推进香港第一个五年规划各项目标落实到位。
+
+李家超星期五（1月1日）在脸书发文说，中国国家主席习近平发表新年贺词，称“祖国是港澳长期繁荣稳定的坚实依托”。李家超说，习近平的新年贺词表达了国家对港澳的关心和支持，激励香港继续努力奋进，让他深受鼓舞。
+
+他指出，回归30年来，“一国两制”在香港的实践取得举世公认的成功。香港国际金融、航运、贸易中心和国际航空枢纽地位巩固提升，法治环境和营商环境持续优化，国际影响力进一步扩大。
+
+李家超说，2027年对香港而言意义非凡，不仅是香港回归30周年，也是本届特区政府任期的收官之年，更是全面推进香港第一个五年规划、更好对接国家“十五五”规划的关键之年。
+
+他强调，“一国两制”是香港保持长期繁荣稳定的最佳制度安排，过去的宝贵实践经验，更加增强推动“一国两制”行稳致远的自信。港府将继续坚定不移贯彻“一国两制”方针，统筹发展与安全，落实“爱国者治港”原则，同时发挥香港独特优势，持续深化改革，让市民共享发展红利。
+
+李家超还说，港府将携手社会各界筹办一系列庆祝香港回归30周年的活动，并加强爱国主义教育，让市民在欢庆回归的同时，加深对国家和香港历史与发展的认识。港府也将持续向国际社会讲好国家故事和香港故事，展现“一国两制”成功实践的成就，以及香港在国家“十五五”规划下的庞大发展机遇。
+
+標籤：香港、李家超
+
+
+---
 ### 金正恩观看新年演出 女儿亮相观礼席中央
 
 *2027-01-01 16:02｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fcc303cd19ef4634b86561628952d5199c15900d3261f632098fc90b6a1c9c2f?w=800&ssl=1&quality=75"></div><p align="center"><em>朝鲜在平壤五一体育场举行大型新年庆祝活动，最高领导人金正恩（右）与妻女出席活动，女儿金珠爱（左）坐在观礼席中央位置，备受外界关注。 （朝中社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffcc303cd19ef4634b86561628952d5199c15900d3261f632098fc90b6a1c9c2f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>朝鲜在平壤五一体育场举行大型新年庆祝活动，最高领导人金正恩（右）与妻女出席活动，女儿金珠爱（左）坐在观礼席中央位置，备受外界关注。 （朝中社）</em></p>
 
 朝鲜 在平壤五一体育场举行大型新年庆祝活动，最高领导人 金正恩 与妻女出席活动，女儿金珠爱亮相观礼席中央，备受外界关注。
 
@@ -1108,9 +3268,9 @@ Miru近年来积极拓展海外业务，在多个新兴民主国家取得高额�
 
 朝鲜领导人金正恩去年公开露面172次，创12年来新高，其中逾三成活动与军事有关。他的女儿金珠爱去年陪同父亲出席39场公开活动，次数也创下历年新高。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/41a6c930aafddd23888ea309f0047238f10f7895ddf43fa10ff5a3e2550f0e2d?w=800&ssl=1&quality=75"></div><p align="center"><em>韩情报院：金正恩女儿金珠爱有一名弟妹 接班人地位更明确</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F41a6c930aafddd23888ea309f0047238f10f7895ddf43fa10ff5a3e2550f0e2d&q=75"></div><p align="center"><em>韩情报院：金正恩女儿金珠爱有一名弟妹 接班人地位更明确</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/721aeacaadfe504956395af3f457f1c59b41990a7e92a1e2dc1110c56c001bfd?w=800&ssl=1&quality=75"></div><p align="center"><em>朝鲜滑雪度假村开业 金正恩赞劳动党革命建设成就</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F721aeacaadfe504956395af3f457f1c59b41990a7e92a1e2dc1110c56c001bfd&q=75"></div><p align="center"><em>朝鲜滑雪度假村开业 金正恩赞劳动党革命建设成就</em></p>
 
 韩联社根据朝鲜官方媒体报道的金正恩公开行程进行统计分析，发现随着金正恩本周视察一家重要军工厂，他2026年全年公开露面的次数达到172次。
 
@@ -1154,9 +3314,9 @@ Miru近年来积极拓展海外业务，在多个新兴民主国家取得高额�
 
 在日本东北部福岛县(Fukushima）的泉崎村（Izumizaki)，清晨5时刚过接报的一起火灾，烧毁了一栋两层木结构住宅。大火约两个半小时后被扑灭，废墟中发现两具遗体。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1d55477815d838d027fa1f8fa56d5ab0001d897d5f02556c02040b91bfd0a4f5?w=800&ssl=1&quality=75"></div><p align="center"><em>访日游客创新高 日本旅游业陷严重人手荒</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1d55477815d838d027fa1f8fa56d5ab0001d897d5f02556c02040b91bfd0a4f5&q=75"></div><p align="center"><em>访日游客创新高 日本旅游业陷严重人手荒</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/57d710626ecef86930027c1b3b7d2729bc00c60de3711f8a81a8185f5514943c?w=800&ssl=1&quality=75"></div><p align="center"><em>物价高涨 出游消费高 日本人七成“宅家过年”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F57d710626ecef86930027c1b3b7d2729bc00c60de3711f8a81a8185f5514943c&q=75"></div><p align="center"><em>物价高涨 出游消费高 日本人七成“宅家过年”</em></p>
 
 警方说，一名91岁男子安全逃生，但他80多岁的妻子和60多岁的女儿仍无法取得联系。警方正在核实两具遗体的身份。
 
@@ -1166,2101 +3326,11 @@ Miru近年来积极拓展海外业务，在多个新兴民主国家取得高额�
 
 
 ---
-### 仲量联行：地缘冲突推升供应链风险 新加坡建筑成本料长期居高不下
-
-*2027-01-01 19:03｜黄丽芳*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/16ce5b9289a588d8d1103840be1d85545a290295d2bcd89f0f3bd29619e93453?w=800&ssl=1&quality=75"></div><p align="center"><em>仲量联行发布的《2026年全球建筑成本指数》报告指出，2026年上半年，新加坡基础建材成本较2025年均值激增7.43%，领跑仲量联行统计的所有亚太市场。 （档案照片）</em></p>
-
-新加坡建筑工程招标价格自2021年以来累计上涨超过三成，涨幅远超同期整体通胀水平。尽管2027年建筑成本涨势料略微放缓，但受地缘政治冲突、技术工人短缺及土地资源紧缺等因素影响，本地建筑业短期内仍难摆脱高成本环境。
-
-全球房地产咨询公司仲量联行（JLL）发布的《2026年全球建筑成本指数》报告指出，新加坡2026年建筑成本预计上涨2.5%至3.5%，2027年涨幅料收窄至2.3%至3.3%，低于亚太地区的3.8%至4.7%。
-
-不过，自2021年以来，新加坡建筑工程招标价格指数已累计上涨30.2%，远高于同期消费者价格指数17.7%的涨幅。两者相差12.5个百分点，新加坡与澳大利亚并列为亚太地区建筑成本涨幅与整体通胀率差距最大的市场。
-
-放眼全球，亚太地区2027年的建筑工程招标价格涨幅预计与北美（3.2%至4.2%）相当，但明显高于欧洲（2.2%至3.5%）。
-
-报告分析，亚太地区建筑市场虽然远离中东冲突中心，但由于高度依赖中东能源供应和原材料贸易枢纽，加上供应链漫长且复杂，受到的冲击比欧美市场更为明显。钢铁、铝材及水泥等高耗能建材价格持续走高，推高了整体项目开支。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/97cb9d898f56a9da535478256e54bca5f15bb5022c0ed9af3db1cc0e22432b8d?w=800&ssl=1&quality=75"></div><p align="center"><em>金管局经济师调查：2027年经济增长预测从3.1%升至3.8%</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/11be1df53e824364f0e488ef8c7784a889beec340fb4e64dc28ab56347f4f92a?w=800&ssl=1&quality=75"></div><p align="center"><em>建材钢筋价格虽下跌 新房售价不会更便宜</em></p>
-
-供应链受冲击的问题，在高度依赖进口的新加坡尤为突出。2026年上半年，新加坡基础建材成本较2025年均值激增7.43%，领跑仲量联行统计的所有亚太市场；同期钢铁价格虽微跌1.45%，但2026年下半年估计反弹10.34%。
-
-仲量联行亚太区项目与开发服务部成本咨询主管丹尼尔·马拉基尼（Daniel Malacchini）说：“地缘政治动荡、供应链脆弱，以及对人工智能驱动的技术设施需求激增，将使新加坡建筑业在未来12个月持续面临成本挑战。开发商面临明确的选择：采取更灵活的风险和供应链管理方式，确保项目按计划推进，否则就会落后。”
-
-除外部供应链压力外，行业内部的资源短缺也是成本攀升的主因。一方面，亚太核心市场技术劳工严重供不应求，2020年至2026年间行业薪酬涨幅达8%至35%。
-
-新加坡虽得益于客工管理政策使2026年人工成本增幅相对可控，但在预购组屋、商业综合体及人工智能数据中心等多方争抢技术工人的背景下，用工成本仍呈结构性上涨。
-
-另一方面，严苛的土地限制导致门户城市溢价凸显，彻底打破工业与物流地产的全球低成本常态，新加坡2026年仓储物流建造成本预计达每平方米1324美元至1702美元（约1698新元至2182新元），2027年更将升至1366美元至1756美元，上限已突破全球均价基准（1010美元至1560美元），而数据中心等机电密集型项目的造价压力则更加显著。
-
-新加坡各类建筑成本大幅攀升，丹尼尔建议业主主动提前规划，而不是乐观等待。
-
-他说：“在亚太地区，能够持续创造回报的业主，都是从第一天起就根据实时成本数据评估项目可行性，在设计和采购的每个关键节点重新确认，并考虑改造和重新定位，因为这要比从零建起更具成本、速度和碳排放效益。”
-
-標籤：建筑、亚太地区、通胀、能源
-
-
----
-### 高利率环境延续 2027年投资什么？
-
-*2027-01-01 17:14｜黄丽芳*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3aa7c19c9438da488e6b20d3f29dd7f245dd9168c533a687bb99c5d31cdd0949?w=800&ssl=1&quality=75"></div><p align="center"><em>辉立资本首席股票经纪刘伟雄指出，部分银行预测2027年底美元兑新元或下跌，投资者更应重视新元计价固定收益资产以免汇损侵蚀收益。 （档案照片）</em></p>
-
-随着 通胀 压力重现及 美国联邦储备局 预计在2027年初维持较高利率，新加坡散户须调整投资策略，在锁定优质固定收益票息的同时，严控新元汇率风险，并摆脱追逐单一热门题材的惯性。
-
-多名金融机构财富管理与投资策略专家近日接受《联合早报》访问时指出，2027年投资环境不再是盲目押注过去赢家或依赖超低息时代的市场，投资者应聚焦实际回报、多元分散与流动性管理。
-
-东方汇理财富管理亚洲首席策略师陈达德预计，美联储将在2027年3月加息25个基点，把联邦基金利率上限推高至4.50%，并在2027年大部分时间维持该水平，直到2028年才开始货币宽松。
-
-他说：“我敦促投资者摆脱利率必将重返疫情前10年极低水平的假设。”
-
-FSM Global研究及投资组合管理部研究分析员潘哲川也认为，投资美国市场的散户应做好利率较长时间维持高位的准备，核心通胀料仍稳固，且柴油价格虽自高位回落但按年仍高出约44%，运输与运费成本仍存传导至消费价格的风险。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0035a9ff2b17fd5d46a349ff059913f8a30fcd897c571d878605d72929e4f06e?w=800&ssl=1&quality=75"></div><p align="center"><em>加息预期与AI融资风险夹击 三大银行股跌近4%至5%</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/11aac0b385aea0db49545b8ffe24f7e6a353b12f3c71e80746e458972df04cc7?w=800&ssl=1&quality=75"></div><p align="center"><em>黄丽芳：银行避风港为何也难挡外部寒流？</em></p>
-
-陈达德建议将优质政府债券与投资级企业债重新纳入组合，区分美国货币政策与新加坡汇率政策，并关注扣除通胀后的实际回报。
-
-潘哲川偏好三至五年期投资级债券并倾向较短久期，同时指出若10年期美国国债收益率接近5%，投资期限较长者可逐步小幅配置七至10年期政府债券以享较高票息缓冲，但对逾10年期债券维持审慎。
-
-他也提醒，在现金与短债收益已具吸引力的情况下， 黄金 在组合中更多扮演分散工具而非核心押注。
-
-华侨银行财富咨询部总经理哲安卜提醒，如有短期开支需求，最好先把钱放在新元定存或国库券确保稳妥；至于债券，则建议挑年期较短、信誉较好的投资级债券，风险较可控。
-
-大华银行存款与财富管理主管凯赛尔看好平均存续期约四至五年的发达与新兴市场投资级债券，并强调保留充裕现金以应对波动。
-
-辉立资本首席股票经纪刘伟雄指出，美欧政府债务攀升与债券供应增加令长期收益率承压，加上部分银行预测2027年底美元兑新元或跌至1.26，散户应更重视新元计价固定收益资产以免汇损侵蚀收益。
-
-他说：“如果美元兑新元贬值3%，一项年回报率4.5%的美元投资，以新元计算每年回报仅约1.4%。”
-
-针对 人工智能 （AI）投资热潮，专家认为散户不能只看基金名称而误以为已经分散风险，因为标普500指数前10大成份股权重已占约三分之一，多个股票或科技基金可能高度重叠相同的AI巨头。
-
-陈达德指出，2027年AI叙事将从基础设施支出转向变现能力、盈利与资本回报率，投资者可拓展至医疗保健、工业自动化、网络安全、国防、印度内需与拉丁美洲部分市场，以及新加坡股息股。
-
-他指出，在2026年，标普500指数的大部分回报来自“其余490只股票”，因此建议投资者应仔细审视所持基金的底层资产，了解实际风险敞口。
-
-潘哲川建议比对各基金前10大持股以发现重叠度，并留意近期AI回档时组合亏损是否超出承受范围，同时可关注2027年盈利有望反弹的医疗保健股。
-
-他说：“新加坡是另一个值得考虑的市场。投资银行、电信和工业企业，既可布局受不同因素驱动的行业，也可获得颇具吸引力的股息率。”
-
-整体资产方面，陈达德提醒，新加坡散户若已持有本地住宅房产、公积金储蓄与挂钩本地经济的收入，金融投资组合正是拓展国际多元化的重要窗口。
-
-凯赛尔则指出，高利率推高企业借贷成本并考验远期盈利估值，散户应避免频密炒作消息、盲目把股价回跌视为买点或过度执着预测市场转折，而是保留“干火药”并专注现金流稳健与资产负债表强健的优质企业。
-
-刘伟雄也提醒，庞大政府发债与AI基建融资将加剧全球资本竞争，投资重点应放在盈利、现金流、债务水平与估值合理性，并评估自身是否真的需要承担那么高的风险。
-
-標籤：美国联邦储备局、投资、投资者、新元、汇率、加息
-
-
----
-### 原油领涨2026年大宗商品 贵金属价格重挫
-
-*2027-01-01 15:51｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fa1a32ef6f7a7f05188e2d97c174a935a60d837b1612af40aaea1dc17bfd7aec?w=800&ssl=1&quality=75"></div><p align="center"><em>布伦特原油和美国西得州中质原油价格2026年分别上涨约48%和41%，均创下2021年来最大年度涨幅。 （路透社）</em></p>
-
-伊朗战争引发历史性的能源供应危机，原油成为2026年表现最佳的大宗商品。相比下，利率攀升及美元走强，导致贵金属价格大幅下跌。
-
-人工智能（AI）投资热潮和供应中断推动铜价一度创下历史新高，破纪录的厄尔尼诺现象则影响农作物产量，推高天然橡胶、棉花、棕榈油、大豆和糖等农产品价格。
-
-路透社报道，盛宝银行大宗商品策略主管汉森（Ole Hansen）说：“踏入2027年，美元处于数月高位，中东和平仍遥遥无期，厄尔尼诺现象异常强烈，各国政府也继续大举举债，仿佛那是别人的问题。”
-
-他认为，2027年大宗商品市场可能再次经历剧烈波动。
-
-展望2027年，分析师预计，能源供应改善将限制油价上涨空间，但地缘政治紧张局势和库存偏低，将为油价提供支撑。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c5ee822a4a4d89c9c6ec0dbb238e863c2e9bde5962b50e706f76f1a028f2eb10?w=800&ssl=1&quality=75"></div><p align="center"><em>沙特设施遭袭 油价不升反跌约0.9%</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/71442aa0e352baea7b22cbba2522d6f18a0ba6cc4b8ce2ba8964713fd2b76a28?w=800&ssl=1&quality=75"></div><p align="center"><em>沙特首都一度拉响警报 油价周四涨超2%</em></p>
-
-市场对AI投资热潮能否延续的疑虑加深，可能使工业金属价格承压。厄尔尼诺现象导致亚洲多地天气干旱，料进一步影响全球粮食产量，使农产品价格居高不下。
-
-布伦特原油和美国西得州中质原油价格2026年分别上涨约48%和41%，均创下2021年来最大年度涨幅。
-
-国际能源署（IEA）指出，原油库存可能要到2028年才能恢复，加上地缘政治局势依然紧张，料继续为油价提供支撑。
-
-印度新德里研究机构SS WealthStreet创办人萨赫德瓦（Sugandha Sachdeva）指出，开辟替代出口路线、供应逐步恢复、高油价抑制需求，以及库存随后回升，都有助于缓解市场对供应的担忧。她预计，2027年原油市场可能出现供应过剩。
-
-另一方面，战争推高通胀，迫使央行加息，也增加了持有不产生利息收入的贵金属的机会成本。美元走强则使持有其他货币的投资者购买贵金属的成本增加。
-
-衡量美元兑六种主要货币走势的美元指数2026年上涨9.32%，创2015年以来最大年度涨幅。
-
-受上述因素影响，金价较2026年1月创下的每安士5594.82美元历史高位回落约37%，料创下2013年以来最大年度跌幅。白银和钯金价格全年跌幅均约43%。
-
-不过，各国央行购金料继续为金价提供支撑。路透社10月进行的调查显示，分析师预计2027年平均金价为每安士4650美元，高于2026年预估的4495美元。
-
-基本金属方面，铜价2026年9月攀升至每公吨1万4875美元的历史新高，但市场担忧AI投资步伐可能放缓，导致铜价11月大跌15%，创15年来最大单月跌幅。
-
-铁矿石价格则受到中国需求疲弱和全球供应增加的双重打击。
-
-厄尔尼诺现象导致亚洲主要农作物产区天气干旱，加上伊朗战争推高燃料价格、造成化肥供应紧张，影响农作物收成，带动多种农产品价格上涨。
-
-天然橡胶价格2026年上涨超过41%，是涨幅最大的大宗商品之一，仅略逊于布伦特原油。棉花价格上涨30%，大豆涨约20%，棕榈油涨约18%，糖价涨13%。
-
-咖啡价格则从2025年的历史高位回落。天气条件有利，加上全球最大咖啡生产国巴西等地扩大种植面积，市场预计全球咖啡供应将出现过剩。
-
-2024年表现最佳的大宗商品可可，也因全球产量回升及巧克力需求疲弱而面对价格下行压力。
-
-標籤：油价、黄金、利率、美元
-
-
----
-### 吉宝：M1与星和合并有利集团 星和每涨0.1元可减少集团5500万元账面亏损
-
-*2027-01-01 14:58｜胡渊文*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bfd5657f4fe38a250977a07c0aa6f1dd5cbbf70affaf10d990e1ee6b5ed3a889?w=800&ssl=1&quality=75"></div><p align="center"><em>卢振华强调，非核心资产变现产生的账面亏损，不会影响集团的普通股息。 （吉宝提供）</em></p>
-
-吉宝 （Keppel）认为， 第一通 （M1）与 星和 （StarHub）拟议合并是一项有利于集团的交易，而来自第一通和旧有钻油台的非现金亏损，不意味集团投资回报欠佳。
-
-吉宝总裁 卢振华 星期五（1月1日）发表新年致辞时指出，通过把第一通脱售给星和，集团将把在竞争激烈的市场中持有的非上市投资，换取一家规模更大、更具效率的上市电信公司股权，同时不再把第一通纳入集团合并财务报表。
-
-他说，当本地电信市场整合为三家业者，星和竞争地位增强，带来的增长潜力也能让吉宝受益。这将提高星和对战略和财务投资者的吸引力，让吉宝有更多退出投资的选项，包括有序减持股权或以股代息（distribution in specie）派发给股东。
-
-针对一些投资者担心第一通和旧有钻油台资产变现所产生的非现金亏损，意味着集团投资回报欠佳，卢振华强调，情况并非如此。
-
-自2020年10月以来，吉宝通过非核心资产变现取得的累计收益约达41亿元，这已计入第一通与星和拟议合并交易预计产生的3亿7500万元账面亏损。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c0b88faf45bfda41a9ceb4f620687d0d372e02f07e2cc0e99026353f00c423fd?w=800&ssl=1&quality=75"></div><p align="center"><em>盘点2026年财经界大事件：在狂热与忧虑间摇摆</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/12208fafc35eb7ae7119c3dc7a6c8c3d43abb3ab01ba6088a498d8707d034ee0?w=800&ssl=1&quality=75"></div><p align="center"><em>资媒局邀公众就星和与第一通合并计划提意见</em></p>
-
-这项交易的实际账面亏损，要等到今年上半年完成交易时才能确定。自合并消息公布以来，星和股价已显著上涨。星和股价每上涨0.1元，吉宝所持股权的价值就会增加约5500万元，相应减少账面亏损。
-
-卢振华也强调，非核心资产变现产生的账面亏损，不会影响集团的普通股息。集团也会拨出已完成资产变现交易实际所得款项总额的10%至15%，用于派发特别股息。
-
-吉宝去年宣布的非核心资产变现交易总额约达41亿元，远超全年20亿元至30亿元的目标。集团将加快资产变现步伐，力争在2030年底前完成大部分非核心资产变现，以取得资金推动业务增长、减少债务及回馈股东。
-
-截至去年7月，集团的管理资产规模已达1060亿元，提前超越1000亿元的目标。截至去年10月新增的管理资产规模接近200亿元。集团将通过扩大后续基金的规模，以及可能收购具有互补优势的资产管理平台，加快实现2030年底管理资产规模达2000亿元的目标。
-
-此外，吉宝预计美国近期实施的半导体出口管制对集团影响有限。受影响市场中集团仅在新加坡有业务，目前正为西方超大规模云服务商开发两座新数据中心。
-
-吉宝星期四（12月31日）闭市收报8.84元，去年全年下滑14%；星和收报1.20元，全年上涨5%，在去年11月24日宣布收购第一通后，股价累计上涨19%。
-
-標籤：吉宝公司、第一通（M1）、电信业、星和、卢振华
-
-
----
-### 盘点淡马锡GIC过去一年布局 交易总额大增投资AI全产业链
-
-*2027-01-01 07:00｜胡渊文*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/661b81ae40ef162e5c4e99e81ec674a01582be3eb80955330621c3310828036b?w=800&ssl=1&quality=75"></div><p align="center"><em>在地缘政治风险升温和融资成本居高不下的环境中，两家机构也看重基础设施和另类投资所带来的分散风险效益。 （档案照片）</em></p>
-
-在 人工智能 （AI）投资热潮推动下， 淡马锡控股 和 新加坡政府投资公司 （GIC）过去一年参与的公开投资交易总额大增，分别是2025年的11.4倍和3.4倍，主要由美国两大人工智能公司 OpenAI 和 Anthropic 的巨额融资推高。
-
-受访分析师指出，两家机构积极布局AI产业链，但投资机会不限于开发大型模型的科技企业，也涵盖晶片、数据中心、电力基础设施，以及将AI应用于不同领域的企业。在地缘政治风险升温和融资成本居高不下的环境中，两家机构也看重基础设施和另类投资所带来的分散风险效益。
-
-根据彭博截至2026年12月23日收集的交易资料，淡马锡这一年共有54项公开投资，有披露数额的交易总值达3461亿元，高于前一年的304亿元。GIC共计35项投资，披露总额1464亿元，高于前一年的435亿元。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fd086f5779c8b54d7a83186071eac39552c23b41322a96c60a55caaa63a90e9f?w=800&ssl=1&quality=75"></div>
-
-彭博数据包括尚未完成的交易，总额是各项交易的总金额，并非两家机构各自投入的资金。此外，两机构不公布所有投资项目。
-
-彭博数据显示，淡马锡和GIC各有17项投资归入科技领域，涉及的交易金额分别占各自交易总额的85%和95%。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c0b88faf45bfda41a9ceb4f620687d0d372e02f07e2cc0e99026353f00c423fd?w=800&ssl=1&quality=75"></div><p align="center"><em>盘点2026年财经界大事件：在狂热与忧虑间摇摆</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/71675e0a1208368fce0cb026c3afe6efaa0138dcca1ce9bf3fc3d5e46fb985c6?w=800&ssl=1&quality=75"></div><p align="center"><em>主权基金占全球百大资产所有者总额41.2%创新高 GIC“亚洲五强”中排第四</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e4fc90f810ac3e103cd0678a314c6e4effe83e2ad114959e5793ee652a49c705?w=800&ssl=1&quality=75"></div>
-
-其中，淡马锡参与OpenAI在2026年2月发起的融资，总融资额达1220亿美元（约1584亿新元）。GIC在2月和4月两次领投Anthropic，淡马锡也参与。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6bcb072404b9a37b9caedb1aa785344eb7fa3b4e02aba8a970cb5ca00b055da1?w=800&ssl=1&quality=75"></div><p align="center"><em>GIC在今年2月和美国投资公司Coatue领投Anthropic总额300亿美元的融资。Anthropic今年11月在纳斯达克交易所上市。（路透社）</em></p>
-
-FSM Global研究及投资组合管理部研究分析员高苑惠接受《联合早报》访问时说，AI是淡马锡的重点投资领域，投资范围涵盖整个产业链，包括晶片、数据中心、能源基础设施、云服务供应商、基础模型，以及AI应用。
-
-截至2026年3月底，AI相关投资占淡马锡投资组合价值的6%， 公司希望到2031年把这一比率提高至最高15%。 美国将是这一战略的核心市场。
-
-从这一年投资案例看，淡马锡对AI在不同行业的应用也颇感兴趣。
-
-例如，淡马锡2026年2月参与美国自动驾驶公司Waymo总额160亿美元的融资，也先后参与英国AI药物研发公司Isomorphic Labs的两轮融资。后者利用AI设计和开发新药物，两轮融资总额超过71亿美元。
-
-在晶片领域，淡马锡2026年6月参与领投荷兰半导体设备公司Nearfield Instruments的新一轮融资。这家公司专门开发用于先进晶片制造的精密测量和检测技术。
-
-GIC的AI投资同样涉及不同应用领域，包括为律师和企业法律部门提供AI工具的美国公司Harvey，以及数据和软件开发平台Supabase。
-
-自2026年11月以来，AI股遭到抛售，反映市场担忧巨额AI投资能否兑现成现金流。淡马锡新加坡投资组合管理公司总裁方静仪12月9日在伦敦举行的彭博大会上说，近期美国AI股票遭到抛售，为加大该领域投资提供机会，淡马锡对AI领域的敞口仅占整体投资组合的约8%，仍处于相当低的水平。
-
-她认为，开发AI技术的企业和应用AI技术的企业，都存在投资机会。
-
-高苑惠指出，除了AI，淡马锡计划在未来五年扩大核心增值型基础设施和私募信贷的投资，将两者占投资组合价值的比率，分别从目前的约1%和2%，提高至5%。
-
-这反映淡马锡看好长期需求增长所带来的机遇，包括电网现代化、再生能源、储能和传统银行贷款以外的融资方案。
-
-GIC在基础设施和房地产领域的投资，包括与巴西能源公司Neoenergia扩大在输电资产方面的合作，以及携手房地产投资管理公司安博（Prologis），成立规模达16亿美元的合资公司，在美国主要市场发展和持有物流设施。
-
-此外， GIC计划未来三年额外投入300亿美元于对冲基金 ，重点关注环球宏观、量化及多策略基金，以进一步分散投资风险。
-
-研究主权财富基金的西班牙IE商学院教授罗梅拉（Manuel Romera Robles）受访时指出，中东冲突推高能源价格，加剧通胀压力，也抬高融资成本，主权财富基金必须重新评估交易的风险和潜在回报。
-
-他说，主权财富基金因此更审慎挑选投资项目，也更关注基础设施和私募信贷。部分基础设施项目能带来相对可预测的收入，私募信贷投资者则可直接与借款方商定融资条件。
-
-除了科技和基础设施，淡马锡和GIC也在消费领域寻找投资机会，投资对象从超级跑车制造商、高端运动鞋品牌，到日本生活用品零售集团和酒店。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5f70c185f5bd5183a432cadedc1fe14a251db5edb4b3eb3cbb280216a472afdb?w=800&ssl=1&quality=75"></div><p align="center"><em>科尼赛克由瑞典汽车工程师克里斯蒂安·科尼赛克于1994年创办，是瑞典一家标志性的超级跑车制造商，总部位于恩厄尔霍尔姆（Ängelholm）。（取自Koenigsegg文告）</em></p>
-
-淡马锡旗下私募股权投资机构65 Equity Partners 入股瑞典超级跑车制造商科尼赛克（Koenigsegg） ，淡马锡也完成对意大利高端运动鞋品牌Golden Goose的投资，并加码印度乳制品品牌Country Delight。
-
-GIC则入股日本时尚及生活零售集团 Sazaby League ，集团经营的品牌包括Afternoon Tea和Ron Herman。此外，据媒体报道，GIC在2026年9月斥资约10亿元，收购分布在日本11个城市的16家酒店。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/386995556cfc8832688e6044d52b848939d81833641d5797eb1ea764c121e6f2?w=800&ssl=1&quality=75"></div><p align="center"><em>日本时尚及生活零售集团Sazaby League旗下的品牌Afternoon Tea。（互联网）</em></p>
-
-展望2027年，罗梅拉认为，主权财富基金须关注三大挑战：AI企业收入能否支撑估值、电力供应能否跟上行业扩张；高利率推高私募市场资产的再融资成本，压低投资回报；关税和技术出口限制可能改变可投资的市场和行业。
-
-他说：“如果借钱更贵、收入到账更晚、退出时间也推迟，这笔投资还能赚钱吗？”
-
-高苑惠对2027年的投资前景审慎乐观。尽管市场预料仍会波动，AI供应链需求依然强劲。她看好韩国和台湾的半导体股，对估值偏高的美国股市则较为审慎。
-
-她认为，散户可借鉴两家机构分散投资的原则，而非跟进个别交易。AI投资机会不限于晶片制造商和科技平台，也包括数据中心、电力基础设施，以及利用AI提高营运效率的企业。投资者应注重企业估值、盈利基本面和现金流，而非盲目追逐市场热点。
-
-標籤：淡马锡、GIC、新加坡政府投资公司、投资、人工智能、AI
-
-
----
-### 房贷会更贵？股市能回升？我的钱还安全吗？2027年五大财经看点
-
-*2027-01-01 05:00｜甘田*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/49fc8f0b3c0b37771c1df9ed6924a719ec5f390ca9f5b90b6118e55794296e05?w=800&ssl=1&quality=75"></div><p align="center"><em>从本地放眼区域经济，新柔地铁预计2月通车，新加坡也将接任亚细安轮值主席国。往返新柔两地的生活方式和经贸合作，都有什么新的发展值得关注？ （海峡时报）</em></p>
-
-2026年，美联储重启加息，海指攀上新高后大幅回落。踏入2027年，手握股票的投资者能否等到股市回升？准备买房的人，又会面对怎样的房价和借贷成本？
-
-从本地放眼区域经济， 新柔地铁 预计2月通车，新加坡也将接任亚细安轮值主席国。往返新柔两地的生活方式和经贸合作，会迎来什么变化？
-
-《联合早报》综合金融机构和受访者的分析，带你展望2027年五大财经看点：
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0e03aebb5e2dd9ec6c635b4c08ee4332d8e33ff26850bb779038de578021d5d7?w=800&ssl=1&quality=70"></div><p align="center"><em>值得一提的是，银行的浮动利率房贷通常以复利SORA加上贷款利差计算，有房贷的读者还须留意实际房贷利率的变化。（档案图片）</em></p>
-
-原本盼着利率下降的屋主，2027年可能还得为房贷开支多作打算。 美联储 在2026年9月和12月两度加息，把政策利率目标区间提高到4%至4.25%。
-
-2027年会加息几次？大华银行和华侨银行的研究团队都预测两次，每次0.25个百分点，但前者认为会在1月和3月，后者认为会在1月和4月。星展集团研究团队则预计第一季再加息一次后暂停。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5ae4ea1477ce27a8eed6878fc29b5b9bfb2bc5778341481c8d1f78429fce3a4b?w=800&ssl=1&quality=75"></div><p align="center"><em>金价四年来首录年度跌幅 分析师看好明年回升至最高5000美元</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e524ff53a6fba3d24fb940f5106e442b4e80b701e7467d4b1c05ff3ac1e0a42a?w=800&ssl=1&quality=75"></div><p align="center"><em>海指2027年能否再创新高？金融机构最高看至6200点</em></p>
-
-美国加息会影响全球资金和利率走势，新加坡利率也可能受到牵动。大华银行研究团队预计，三个月复利新元隔夜利率（SORA）将从2027年首季的1.56%，逐季升至第四季的1.70%。
-
-华侨银行汇率及利率策略主管张淑娴也预计，隔夜SORA到2027年底将在1.7%左右波动。
-
-屋主看来要做好准备迎接较高利率，但目前看来不会回到2023年至2024年的高利率时代，当时三个月SORA最高超过3.7%，房贷利率可高达4.5%至4.6%。
-
-2026年9月， 海指 一度突破5800点，随后大幅回落。经历这一轮起伏， 投资者在2027年还有机会看到海指再创新高吗？ 多家金融机构对后市仍持乐观看法。
-
-摩根大通分析师团队把海指2027年的基本情境目标定在6000点，乐观情况下可达6200点。
-
-星展集团研究团队预计海指2027年底可达5550点，花旗研究团队则给出5325点的目标，对2027年上半年的新加坡股市的态度趋于谨慎。
-
-占海指逾半权重的三大 银行股 能否重拾涨势，是市场关注的焦点。华侨银行高级股票分析师王德清看好财富管理等业务继续支撑银行盈利，花旗分析师团队则担心净利息收益率收窄和融资成本上升。
-
-多家金融机构认为，2027年新加坡股市的投资机会将不局限于银行股，具备盈利增长潜力和稳定派息能力的企业也值得关注。辉立证券首席股票经纪谭莹莹也预计，随着 人工智能 （AI）投资增速放缓，部分资金可能转向能源、公用事业、电信和制造业等传统行业。
-
-市场分析公司LSEG旗下富时罗素全球投资研究部资深经理张若芃接受《联合早报》采访时说，新加坡股市在2026年能源冲击和科技股抛售期间相对抗跌。
-
-她认为，股息率较高、估值合理，仍是2027年新加坡股市的优势。
-
-准备在2027年买房的人，料有更多新盘可选，但房价和每月须偿还多少贷款，仍是两笔要算清楚的账。博纳产业（PropNex）研究与内容主管黄秀莹估计，不包括执行共管公寓（EC），新加坡2027年可能推出约27个私宅项目、约1万2400个单位。
-
-她预计发展商全年可售出约1万1000至1万2000个 私宅 单位（不包括EC）。
-
-尽管新盘供应略高于2026年，分析师仍预计房价会上涨。合登集团（Huttons）预计，若无意外情况，2027年整体私宅价格可能较2026年上涨2%至5%。
-
-黄秀莹指出，较高的购地和建筑成本可能影响新盘定价。借贷成本上升则会增加买家的每月还款额。
-
-不过，业界对短期行情更谨慎。新加坡国立大学城市与房地产研究院（IREUS）12月22日公布的调查显示，房地产业者对接下来半年的市场前景由乐观转为悲观。约88%的受访者把通胀和利率上升列为未来六个月的主要风险，高于上一季的81.8%。
-
-研究院院长钱文澜教授指出，新盘可能带动积压的购屋需求，但开盘价仍高，买家料会更谨慎地选择。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/098c7e699151d74bd0e0081e033ca30177a329b76f59a6a56f784f2ae57d51d8?w=800&ssl=1&quality=75"></div><p align="center"><em>新柔地铁运营公司近期公布，往返两地的标准车资合计约12元，其中从新加坡到新山的单程车资为9新元，回程为9令吉（约2.8新元）。（海峡时报）</em></p>
-
-2027年2月，新柔地铁（RTS Link）预计投入载客服务，该地铁连接兀兰北站（Woodlands North）和新山的武吉查卡站（Bukit Chagar）。
-
-两站列车车程约五分钟，高峰时段每小时单向可接载多达1万人次。乘客在出发站完成两国通关手续。
-
-运营新柔地铁的新马联营公司RTS Operations（简称RTSO）上星期公布标准单程票价：从新加坡出发的单程车资为9新元，从新山出发则为9令吉（约2.8新元）。马国交通部计划推出月票配套，新加坡暂无月票计划。
-
-新加坡工商联合总会的一份研究报告预计，新柔地铁通车后，更多新加坡人料到马来西亚柔佛州新山消费，当地零售餐饮收益预计增加10亿5000万元，比新山人在新加坡新增消费7亿5600万元多近四成。不过报告指出，如果马来西亚政府为当地居民提供车资补贴，或吸引更多新山消费者来新。
-
-全国商联总会秘书长李庆文则认为， 邻里商店 有便利和价格合理的优势，居民日常消费习惯不会轻易改变。
-
-在电商和“零元包邮”促销的冲击下，邻里商店已经面临重重挑战，新柔地铁通车会进一步加剧竞争，还是能吸引更多马来西亚游客前来消费，仍有待观察。
-
-2026年尾，新加坡金融机构接连遭遇网络攻击，涉及证券交易、资产管理、支付和个人理财等业务，引发人们对存款和投资资产安全的担忧。
-
-马来亚银行（新加坡）网银平台遭网络攻击，138名客户的户头被转走共22万7000元。至今的调查显示，银行个人网银平台的身份验证程序存在漏洞。新加坡其他主要银行经检查后，并未发现它们的网上银行和手机银行应用存在类似漏洞。
-
-随着人工智能降低网络犯罪的技术门槛，不法分子能更迅速、更大规模地发动攻击。即使客户资产当下没受损，外泄的个人资料、投资持仓和交易记录，也可能在数月甚至数年后被用来实施更具针对性的诈骗。
-
-新加坡金融管理局已要求金融机构保持高度戒备，加强安全监测和系统防御能力，并做好业务中断的应变准备。新加坡银行公会说，银行已大幅加大力度强化网络防御，并可能会采取额外的预防措施以保护客户，若因银行自身或外包服务提供商的 网络安全 防线被攻破而导致客户账户受损，银行将予以赔偿。
-
-对普通消费者而言，除了提高防骗意识，也应善用银行的资金锁定功能、开启交易通知，以及避免在不同平台使用相同密码。
-
-如何在交易便利与资金安全之间取得平衡，将是新一年金融业和消费者共同面对的课题。
-
-標籤：美国联邦储备局、房贷、利率、海峡时报指数、银行股、私宅
-
-
----
-### 傅长春储运集团联合创办人傅新春逝世 享嵩寿103岁
-
-*2026-12-31 23:42｜王阳发*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f438d1126858e340b5f2aa1d988ed50eaca63cdd152fdefb4ef88fea10063897?w=800&ssl=1&quality=75"></div><p align="center"><em>百岁高龄的傅新春生前坚持阅读新闻，跟进国内外大事，也依然活跃于会馆晚宴与慈善筹款活动。 （周国威摄）</em></p>
-
-我国知名企业家、华社领袖傅新春星期三（12月30日）晚上逝世，享嵩寿103岁。
-
-傅新春是傅长春储运集团（Poh Tiong Choon Logistics Group）联合创办人，生前积极生活，直到一个多月前还接受《联合早报》采访，畅谈自己高龄抗癌的经历。
-
-直到今年，他仍然每周四天到公司报到，并坚持阅读新闻跟进国内外大事，也依然活跃于会馆晚宴与慈善筹款活动。
-
-根据早报2026年11月中的报道，傅新春在约10年前、92岁高龄时确诊晚期肾癌。他积极配合治疗，最终抗癌成功。
-
-受访时精神矍铄、思路清晰的傅新春表示，经历过三次“生死大考”的他，面对癌症病情并不恐惧，而是抱着“一步一步去应对”的态度，全力配合医生的治疗。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0a9a4e6489e30fc3c97f752e804d5aee6e13b247fd71a2a85c3e1f33c9e264c3?w=800&ssl=1&quality=75"></div><p align="center"><em>高龄患癌不放弃 102岁傅新春成功抗癌</em></p>
-
-他在2021年出版回忆录《漫漫人生路》，回顾一生的欢乐与挫折、成功与痛苦。书中记载了他的三次“生死大考”：日治时期遭人持枪指头、出海遇上船只沉没，以及误服汽油导致肺部损伤。
-
-他日前受访谈到自己面对困难的态度时说：“面对困难一定要尽力去拼。我的性格是一辈子做生意养成的，遇到任何问题都要正面面对，绝不躲避。”
-
-傅新春生前也是新加坡傅氏公会永久荣誉会长、会务顾问、产业信托人和前会长。
-
-根据新加坡傅氏公会在脸书发布的讣告，傅新春祖籍福建安溪，生长于新加坡。他一生勤恳豁达，乐善好施，15岁辍学割胶务农，二十余岁与弟弟创办傅长春储运集团。
-
-1950年，傅新春与二弟傅春火联合创办傅长春储运集团，傅春安后来也于1964年加入公司。
-
-公司取名“傅长春”，是因为兄弟的名字都带个“春”字，而老家当年开设的杂货店“新成春”，也有个“春”字。傅家兄弟认为，“长春”寓意甚佳，作为公司字号很吉祥。
-
-傅长春储运集团后来茁壮发展，成为本地一家知名企业，也曾在新加坡交易所上市。
-
-傅新春长期热心宗族事务与社会公益，从商之余也服务社区。他心系教育事业，曾担任平仪中学赞助人多年、建国中学董事，以及培同小学顾问。他在1999年获颁公共服务奖章（PBM），2023年再获颁公共服务星章（BBM）。
-
-傅新春在家中排行老大，有六弟一妹，年逾90岁的幼弟傅春安，以及胞妹傅秋菊仍健在。
-
-傅新春育有四男五女，妻子李腰、长子及一名女儿已先他离世，遗下三子四女及多名孙辈、曾孙辈。
-
-傅新春的治丧处设在光明山弯（Bright Hill Crescent）17B，出殡仪式定于来临星期二（1月5日）上午10时40分，之后遗体送往万礼火化场火化。
-
-標籤：企业、华社、逝世、抗癌
-
-
----
-### 作为预防措施 大华银行暂停线上表格提交服务
-
-*2026-12-31 21:47｜萧维旸*
-
-作为预防措施，大华银行（UOB）已暂停线上表格提交服务。至于个人互联网银行（personal internet banking）及数码银行平台UOB TMRW的服务，均不受影响，客户仍可正常使用。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fecf5fd902d42f8bc55b0b79a83b5762cae00fe22fb604157f240809d37c3c22?w=800&ssl=1&quality=75"></div>
-
-大华银行已暂停线上表格提交服务，需要提交表格的客户，可前往分行办理。如需紧急协助，可致电客户联络中心，或联系客户经理。 （档案照片）
-
-作为预防措施，（UOB）已暂停线上表格提交服务。至于个人互联网银行（personal internet banking）及数码银行平台UOB TMRW的服务，均不受影响，客户仍可正常使用。
-
-大华银行星期四（12月31日）在银行网站发出“暂停网上表格提交服务”的通知，并提醒需要提交表格的客户可前往银行分行办理。如需紧急协助，可拨打客户服务热线，或联系客户经理。
-
-银行在通知中说，银行正努力尽快恢复受影响的服务。在持续加强安全措施的过程中，客户在使用银行服务时，也可能须接受额外验证。
-
-银行说：“对于所带来的不便，我们深表歉意，并感谢客户的耐心与理解。”
-
-大华银行提醒所有客户保持警惕，避免点击可疑链接，切勿向任何人透露银行户头登录凭证或一次性密码（OTP）。
-
-金管局：网安事件后若有未经授权交易 金融机构必要时应赔偿
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2d7a7d78839df9f39b67ff8a09aa34c86d02a83c5d15fd80e350e69ad9a63db6?w=800&ssl=1&quality=75"></div>
-
-金融网安风险升温 多开几个户头更安全吗？
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c?w=800&ssl=1&quality=75"></div>
-
-大华银行星期四股价跌0.35%至34.17元，今年以来则已跌超过3%。
-
-標籤：大华银行
-
-
----
-### 网络威胁加剧 部分亚洲金融机构收紧数码服务回归电话与人工审核
-
-*2026-12-31 19:56｜王阳发*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/74f0b2317260a31d94725da8f36c718596d8eef98d10c5624aa4ed4ed12b2e1c?w=800&ssl=1&quality=75"></div><p align="center"><em>随着人工智能使网络攻击手段愈发复杂，一些金融机构开始回归电话下单和人工审核模式，宁可牺牲效率，也要防范潜在的欺诈损失。 （路透社）</em></p>
-
-网络安全 专家指出，亚洲 金融机构 正面对成本上升和交易速度放缓的局面。为应对日益增长的网络威胁，这些机构不得不收紧它们的数码服务，以免这类威胁可能导致经济损失并削弱客户信心。
-
-路透社星期四（12月31日）发自香港和北京的报道说，随着 人工智能 使网络攻击手段愈发复杂，一些金融机构开始回归电话下单和人工审核模式，宁可牺牲效率，也要防范潜在的欺诈损失。
-
-科技研究公司Omdia的首席分析师苏廉节说：“亚洲各地金融机构正面对严峻的网络威胁，安全团队的工作量已达到平时的数倍。”
-
-这些限制措施凸显了全球银行业所面对的一个日益严峻的困境：在推广即时支付和数码交易的同时，银行却愈发依赖共享云基础设施、支付网络以及各类技术服务供应商。
-
-网络安全专家指出，亚洲地区因快速普及即时支付，且日益依赖共享云平台、支付系统及市场数据系统，因而面对着更高的风险敞口。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1c7f7905b2b26a6203b641e40052dc8c356480099003d5c67f5d24b6e566e352?w=800&ssl=1&quality=75"></div><p align="center"><em>康盛人生集团遭网络入侵 业务应用系统遭未经授权访问</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bceb63ed4192e396d241727981f73d2cebb908de44a7942842542f4e4f53180a?w=800&ssl=1&quality=75"></div><p align="center"><em>医疗服务商系统遭入侵 英康和MSIG保户资料恐外泄</em></p>
-
-全球金融监管机构已发出警告，针对金融机构或关键技术服务供应商的网络攻击，可能会跨越国界和市场蔓延，从而威胁到金融稳定。
-
-根据企业声明以及金融和网络安全领域高管的说法，在部分亚洲市场，顾客如今不得不通过电话联系银行工作人员或经纪人来办理业务，而无法使用手机应用。此外，一些场外交易现在也需要签署纸质表格。
-
-在马来西亚，券商成功证券（Berjaya Securities）于12月25日至27日假期期间，临时暂停其交易平台服务。这是在马来西亚政府上调网络威胁等级后采取的预防措施。成功证券执行董事李婷婷（译音，Lee Teng Teng）向路透社透露，客户可以通过电话联系交易代表进行下单。
-
-她说，此举旨在“最大限度地降低长假期间可能面对的网络安全风险”，并补充说，这并非由任何已发生的网络安全事件所引发。
-
-交易员在通过公司系统将订单发送至马来西亚交易所（Bursa Malaysia）之前，会先核实客户的姓名与代码。
-
-成功证券于星期一（28日）恢复了交易员的交易系统，但其网上和手机应用仍处于暂停状态，直至另行通知。
-
-在马来西亚将国家网络威胁等级从“中等”上调至“警惕”级别后，马国国家支付网络运营商PayNet针对部分数码支付方式实施了每笔交易不超过1万令吉（约3120新元）的临时限额。
-
-PayNet指出，这属于预防性措施，并非由已确认的安全漏洞所致。用户仍可通过银行间转账系统（Interbank GIRO）进行大额支付，或在现有每日限额内通过多次转账完成支付。
-
-PayNet发言人称，这一临时限额旨在“增加操作门槛”，从而降低发生大额未经授权转账的风险。
-
-本星期，中国多家大型银行重新启用人工对企业支付业务进行审核，并加强对第三方系统的监管。此前曾有黑客从部分企业户头中窃取了数百万元人民币的资金。
-
-在亚洲其他地区，柬埔寨中央银行将两周期间银行间转账限额设定为200万瑞尔（约640新元）。马来亚银行（新加坡）（Maybank Singapore）则在发生总额达22万7000新元的未经授权转账后，暂停了某些网上银行服务。
-
-马来亚银行星期四称 ，经核实在网络安全事件中损失存款的用户已获赔偿。它已向一些分行增派人手并延长营业时间。
-
-这些限制措施凸显了保护数码服务所带来的财务成本。银行为了更严密的防护，不得不牺牲自动化交易的速度与效率，转而采用更依赖人工的保障方式。
-
-马来西亚券商达证券（TA Securities）在星期四发布的一份研究报告中指出，到2027年，网络安全方面的支出可能会加剧银行的成本压力，进而抵消数码化和人工智能所带来的部分效率提升。
-
-苏廉节表示，银行很可能会继续增加人工审核环节，并加大对人工智能检测和身份验证机制的投入。这意味着，只要网络威胁持续处于高水平，数码支付和交易就可能继续面对一定程度的阻碍。
-
-他指出：“鉴于网络攻击在短期内不太可能减少，金融机构必须‘以人工智能对抗人工智能’。”
-
-標籤：网络安全、金融机构、人工智能
-
-
----
-### 新交所非执行独立董事加入星展董事会技术委员会
-
-*2026-12-31 19:32｜萧维旸*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/71b1cbf3a42b3d05d7960bc44fef3967e8557ed8449f01cf57f5987e27fdab0d?w=800&ssl=1&quality=75"></div>
-
-将在2027年1月1日起担任星展集团控股董事会技术委员会非董事成员的林慧如，在金融科技、运营、风险管理和创业方面，一共拥有近30年的经验。 （档案照片）
-
-星展集团控股（DBS）董事会技术委员会（Board Technology Committee）迎来新成员。曾在金融科技和风险投资等领域任职的林慧如（Lin Huey Ru，音译），将从2027年1月起担任委员会的非董事成员。
-
-星展星期四（12月31日）在新加坡交易所发文件指出，林慧如在金融科技、运营、风险管理和创业方面，拥有近30年的经验。
-
-林慧如目前是新交所非执行独立董事，也是动物蛋白及乳制品贸易公司Bassett & Walker International董事会成员。
-
-此外，林慧如是风险投资工作室及早期投资机构Built Different Ventures的联合创始人，也担任过多家资产管理公司及科技企业的顾问。
-
-星展星期四股价收报61.63元，下跌0.15%，今年以来则上涨超过9%。
-
-標籤：星展集团
-
-
----
-### 旅客使用MyNIISe遇阻 马国准续用网站及旧应用提交入境卡
-
-*2027-01-01 19:02｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8996b8d9e9c2c3ec1d0ae9d18b2f0e57f11a63d96f9f41df6c3c00ef3159076f?w=800&ssl=1&quality=55"></div><p align="center"><em>马国国家综合移民系统（NIISe）星期五（1月1日）发文告指出，因部分旅客使用MyNIISe 2.0遇阻，当局允许旅客通过其他管道提交电子入境卡。 （取自NIISe脸书）</em></p>
-
-因部分入境马来西亚的旅客在转用全新的MyNIISe 2.0手机应用期间遇阻，马国当局宣布，过渡期间仍允许旅客通过网站或旧版应用提交电子入境卡。
-
-马国边境管制与保护机构早前宣布，从2027年1月1日起，包括新加坡护照持有者在内的外国旅客须在入境前三天内完成申报，经新山苏丹依斯干达大厦等指定关卡入境者也不例外。
-
-不过，新措施在星期五（1月1日）落实后，有不少新加坡公民申诉无法通过手机应用完成申报。一些旅客使用MyNIISe应用时，遇到无法选择入境日期、扫描护照时应用突然关闭等问题。
-
-对此，马国国家综合移民系统（NIISe）脸书专页发文告说：“我们理解旅客，尤其是新加坡公民，在过渡至全新的MyNIISe应用期间所面对的不便。”
-
-文告指出，过渡期间，旅客除了通过NIISe官网，也可通过现有的移民局门户网站提交电子入境卡；仍在使用旧版应用的用户，亦可继续通过该应用提交马国电子入境卡（Malaysia Digital Arrival Card，简称MDAC）。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/158509a6a9172d123f65c77bc74ce6db9f2d351d484b106e6f53760cc77cb604?w=800&ssl=1&quality=75"></div><p align="center"><em>马国关卡通关系统疑故障 大批旅客排长龙通关兀兰关卡出境拥堵</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7dfc2da10cbc4703961ad5e329b85d9d9ead7dc8b367a2ef4fc80302d242a57c?w=800&ssl=1&quality=75"></div><p align="center"><em>准证费上涨叠加新柔地铁竞争 新山跨境德士忧生计</em></p>
-
-文告也感谢旅客在当局持续改善服务、致力提供更顺畅出行体验期间，保持耐心，并给予理解与配合。
-
-標籤：马来西亚、入境、新加坡
-
-
----
-### 马国网络犯罪法令生效 严打AI诈骗与数码威胁
-
-*2027-01-01 17:55｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ed6aa55b1d844920cb2e1f6eef8a9cb6eb6e1539a1963a8da4dfb7a96916bce4?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚《2026年网络犯罪法令》星期五（1月1日）正式生效，以应对网络诈骗、身份盗窃及滥用AI技术等网络犯罪。 （法新社）</em></p>
-
-（吉隆坡综合讯） 马来西亚 《2026年网络犯罪法令》正式生效，将人工智能诈骗等数码威胁明确纳为刑事罪，以应对日益复杂的网络犯罪。
-
-马国警察总长莫哈末卡立星期五（1月1日）发文告说，新法令是强化国家网络安全及保障人民权益的重要举措，让执法机构将能更全面有效地打击网络犯罪，增强民众对国家数码环境安全的信心。
-
-他指出，新法令扩大刑事罪行范围，并加强预防、调查及执法机制，以应对网络诈骗、身份盗窃、滥用人工智能（AI）技术，以及针对国家关键资讯基础设施的网络攻击等威胁。
-
-莫哈末卡立强调，警方将以专业及廉正态度执法，加强与相关政府机构的战略合作，确保预防及打击网络犯罪取得成效。
-
-新法令2027年1月1日生效 ，取代此前的《1997年电脑犯罪法令》，进一步扩大网络犯罪涵盖范围。其中，任何人通过电脑系统传送、散播、发布、出售或以其他方式提供他人的私密影像，一旦罪成，可被判处最高五年监禁、罚款30万令吉（约9万3000新元），或两者兼施。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c?w=800&ssl=1&quality=75"></div><p align="center"><em>应对网络威胁 马来亚银行与联昌银行调低海外转账限额</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f13e44f9c2a0c814efd959887faf882bc2f9200b08d5a6f370b72f46c3c50a1c?w=800&ssl=1&quality=75"></div><p align="center"><em>马国上调网络安全威胁级别 多家银行限制海外登入</em></p>
-
-若有关内容模仿真实人物、物件、地点、实体或事件，足以令人信以为真，且发布者意图借此犯罪或协助他人犯法，一旦罪成，可被判处最高七年监禁、罚款最高50万令吉，或两者兼施。这项条文不局限于特定AI工具，还涵盖通过电脑系统生成或修改的视听内容。
-
-新法令也禁止任何人未经授权或没有合法目的，就非法获取、买卖、散播或持有用于网络犯罪的设备、电脑程序及他人的登入凭证。
-
-新法令生效后，马国网络安全专家呼吁企业定期评估安全风险、从严核验文件并加强员工培训，防范黑客入侵与造假。
-
-网安专家冯宗福对《星报》分析，企业须加强网络风险管理，尤其是新法令纳入了企业法律责任的相关条文。
-
-他说，遭黑客攻击不代表公司董事自动承担责任，但若企业涉及违法行为，董事仍可能须负个人责任，除非符合法定抗辩条件。
-
-標籤：马来西亚、网络诈骗、人工智能、AI
-
-
----
-### 印尼中苏拉威西省暴发山洪 五人死亡12人失踪
-
-*2027-01-01 17:16｜联合早报*
-
-印度尼西亚中苏拉威西省暴发山洪，多个村庄被淹，造成至少五人死亡、12人失踪。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4b4aaf1ffa54f30db1c8cd4343daaa20080a4efe7ca867133d1c5019ffd01d53?w=800&ssl=1&quality=65"></div>
-
-1月1日，印度尼西亚中苏拉威西省帕里吉莫乌通县的搜救人员抬走一名山洪遇难者的遗体。 （路透社）
-
-中苏拉威西省暴发山洪，多个村庄被淹，造成至少五人死亡、12人失踪。
-
-综合路透社和新华社报道，印尼减灾机构星期五（1月1日）发表声明说，中苏拉威西省星期四（12月31日）遭遇强降雨，导致帕里吉莫乌通县（Parigi Moutong）暴发山洪，桥梁、民宅及农田受损。
-
-当地搜救局负责人里扎尔说，搜救人员星期四寻获一具遗体，星期五上午再寻获四具遗体。
-
-根据当地减灾部门的初步统计，洪水造成八座桥梁和一所医疗设施受损，两栋民宅被冲毁，农田受损，部分灾区交通中断。
-
-搜救人员正设法进入因洪水而与外界隔绝的河流上游村庄，以确认是否还有其他遇难者。
-
-標籤：印度尼西亚、洪灾、死亡、失踪
-
-
----
-### 旅游年延长至2027年底 马国放眼迎4700万游客
-
-*2027-01-01 17:05｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5219f73406968ba6f1844c08ce27d3e2036261970c5a24bffe31115f959a34eb?w=800&ssl=1&quality=75"></div><p align="center"><em>配合马来西亚旅游年，砂拉越古晋国际机场入境处为2027年首日抵达的游客举行迎宾仪式。这项迎宾活动也在马国12个主要机场同步举行。 （马新社）</em></p>
-
-（雪邦综合讯） 马来西亚 2026年游客人数超越目标，旅游部放眼在2027年迎来4700万人次外国游客，进一步延续 旅游业 的增长势头。
-
-马国旅游、艺术及文化部秘书长沙哈鲁丁星期五（1月1日）在吉隆坡国际机场第一航站楼主持旅游年迎宾仪式后说，马国决定将2026年旅游年延长至2027年底后，已定下吸引4700万人次外国游客的新目标。2026年的阶段性目标为4300万人次。
-
-他引述数据说，截至2026年11月，马国共接待3950万人次的游客，较2025年同期的3830万人次增长3.28％，超越早前设定的阶段性目标。
-
-他预计，2026年全年游客人数可突破4000万人次，甚至有望达到4300万人次，最终数据预计在未来一两周公布。
-
-沙哈鲁丁补充说，旅游部今年将举办超过300项涵盖艺术、文化、遗产及生态旅游的活动，重点项目包括马国缤纷色彩文化节、雨浪水上音乐节、浮罗交怡国际海事与航空展、烟花节及热气球节等。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f4c53666241bf7e85152efdec4b4b39dc9aa7d436013c09b21fcdfcd327410b6?w=800&ssl=1&quality=75"></div><p align="center"><em>中国市场青睐马国榴梿 今年首九个月进口量激增330%</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8e1dc5156706f0915cbf6b9473d1dab76081f1293b487825781e8eec5ba9a405?w=800&ssl=1&quality=75"></div><p align="center"><em>推高浮罗交怡国际知名度 马哈迪获吉打最高旅游奖</em></p>
-
-马国内阁早前决定将“马来西亚旅游年”延长至2027年12月31日，让业者能有更多时间消化霍尔木兹海峡和航空航线改道，以及区域烟霾对旅游业所造成的损失。
-
-旅游部副秘书长蔡春华告诉媒体，马国计划重点发展教育与医疗旅游、第二家园计划，以及潜水、登山等主题旅游，以增强旅游业应对全球局势不明朗及地缘政治紧张的韧性。
-
-他说，即使国际局势不明朗，人们对医疗保健及教育服务的需求依然存在。马国希望化困境为机遇，将自身打造成安全且具吸引力的长期居留目的地。旅游部也将加强在亚细安以外地区的宣传，以推动客源市场多元化。
-
-標籤：马来西亚、旅游业、经济、游客
-
-
----
-### 越南今年主办APEC会议 三大优先事项促进区域合作繁荣
-
-*2027-01-01 16:58｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6c180c42261f631f97ef7219356e4d97cb76bf38e3b66c7ad875007932aab60c?w=800&ssl=1&quality=75"></div><p align="center"><em>越南是2027年亚太经济合作组织领导人非正式会议的东道主，这是越南加入这个区域组织近30年来第三次担任东道主。图为河内一名女子在迎接2027年的新年装饰前拍照留念。 （法新社）</em></p>
-
-（河内综合电） 越南 2027年将第三次担任亚太经济合作组织领导人非正式会议东道主。越共中央总书记苏林说，越南已确定了三大合作优先事项，希望与各成员共同开创地区和世界发展新路程。
-
-苏林也是越南国家主席。他星期五（1月1日）就越南主办2027年 亚太经济合作组织 （APEC）领导人非正式会议发表特别致辞时说，越南在区域经济合作方面的三大优先事项分别是提高经济生产率、促进地区贸易和投资，以及提高经济韧性与活力，改善民众生活质量。
-
-据越通社报道，越南以“共建自立自强、创新创意和共同繁荣的新纪元”作为2027年APEC会议主题。
-
-苏林解释说，自立自强是在变局中站稳脚跟的基础，创新创意是开辟新发展空间的动力，而合作是路径，共同繁荣是最终目标。
-
-他也说，对越南而言，担任东道主是荣誉，也是重大责任。越南承诺会用心倾听以巩固APEC所有21个成员经济体的共识、促进对接以扩大合作，共同创造具有长远意义的成果。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a1b0d8460ceea2db28a1551a99510d33177d7f4c324a5041d81c70825f4c86ae?w=800&ssl=1&quality=75"></div><p align="center"><em>越南首个加密货币交易所下周启动 发展数码资产市场</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f27ef985b443fa74c794285eae0296b174f91ab7f81b0648ec07020eb543f5b3?w=800&ssl=1&quality=75"></div><p align="center"><em>黄循财总理周三抵深圳 与越南智利秘鲁领导人双边会晤</em></p>
-
-越南各地2027年全年都会举行与APEC相关的系列活动，其中，最核心的APEC领导人非正式会议周定于11月在南部富国岛举行。
-
-越南于1998年加入APEC，并曾于2006年和2017年主办APEC领导人非正式会议。
-
-標籤：越南、苏林、亚太经济合作组织
-
-
----
-### 泰国人躺棺祈福 象征重获新生迎新年
-
-*2027-01-01 16:32｜联合早报*
-
-泰国部分民众相信，在一年的最后一天和新年的第一天到寺庙躺棺材能祈福转运，通过象征性的“死亡与重生”，把过去一年的霉运留在棺中，在新的一年迎接新生。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/89cdead7d7176ece9864de0714cfea13225cd7d1915ae2d5d33689901e68410f?w=800&ssl=1&quality=75"></div>
-
-部分民众相信，在一年的最后一天和的第一天到寺庙躺棺材能祈福转运，通过象征性的“死亡与重生”，把过去一年的霉运留在棺中，在新的一年迎接新生。
-
-图为邻近首都曼谷约半小时车程、位于暖武里府的塔金寺，信众在2027年1月1日到寺里参加躺棺材祈福仪式。
-
-参与者手持鲜花躺入棺材里，由僧侣为他们披上红布，并诵经消灾。红布掀开后，他们再起身，象征告别厄运、重获新生，迎接新年新气象。（路透社）
-
-標籤：泰国、新年习俗、庙宇
-
-
----
-### 泰国政府揭示新年施政重点 加速经济转型布局未来产业
-
-*2027-01-01 16:12｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/830196c2be4e1385541ad20c4b91c32debba8360f98144595b0b8369e1ebc5af?w=800&ssl=1&quality=75"></div><p align="center"><em>泰国首相阿努廷星期五（1月1日）公布2027年施政方向，承诺加强国家稳定、加快经济转型及投资未来产业，同时改善公共服务和民众生活质量。2026年11月18日，阿努廷在中国深圳出席亚太经济合作组织工商领导人峰会。 （路透社）</em></p>
-
-泰国首相 阿努廷 公布2027年施政方向，承诺加强国家稳定、加快经济转型及投资未来产业，同时改善公共服务和民众生活质量。
-
-泰国《曼谷邮报》报道，兼任内政部长的阿努廷星期五（1月1日）发表新年献词时说，泰国去年面对国际冲突、经济波动、科技变革及自然灾害等诸多挑战，也蒙受重大损失，但同时取得多项有助于提升国际地位的成就。
-
-这包括 去年10月主办国际货币基金组织（IMF）和世界银行年会 、信用评级获上调，以及加入经济合作与发展组织（OECD）的进程取得进展在内。
-
-阿努廷指出，泰国的外来投资、出口，以及大米、木薯、橡胶和甘蔗等主要农产品价格均呈现积极势头，国内生产总值（GDP）增幅也超出预期。泰国传统服饰去年12月也成功列入联合国教科文组织非物质文化遗产名录。
-
-展望2027年，阿努廷说，政府将聚焦三大施政重点，即巩固国家稳定、加速经济转型及投资未来。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/516a31ae59679f6bde5a5cbb0eda2961e118a3810ab26937311829a90a4ebf37?w=800&ssl=1&quality=75"></div><p align="center"><em>阿努廷：中泰柬下周商讨如何实现泰柬边境持久和平</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a3a3cf0345cec4675ca56bf6b565ae57266a4f7cba63802f7dfc542ad7ffd10e?w=800&ssl=1&quality=75"></div><p align="center"><em>仅13.5%民众满意政府表现 阿努廷淡看支持率下滑</em></p>
-
-具体措施包括推动经济结构改革和能源转型、提升劳动人口的技能以适应新兴就业市场、投资新兴产业，以及推动政府行政体系现代化等，使公共服务更能满足民众需求。
-
-不过，阿努廷的新年献词并未具体触及工业及危险废弃物管理、长期环境问题，以及泰国容易遭受洪灾等自然灾害的隐忧。
-
-对于 人工智能 （AI） 日益普及可能冲击就业市场的问题，阿努廷也未提出具体应对措施，包括如何加强对受科技变革影响的劳动者的保障在内。政府将如何完善社会福利、社会保障基金及公共服务，同样有待进一步阐明。
-
-標籤：泰国、阿努廷、政治、经济
-
-
----
-### 去年8月尼泊尔山洪 马来西亚两遇难者身份已确认
-
-*2027-01-01 14:53｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/357c38d7cfbdefc44f8a5bcdab68e3dc0bc3f20a8878bff0430af1fc5504e40e?w=800&ssl=1&quality=75"></div><p align="center"><em>尼泊尔与中国西藏接壤处的喜马拉雅山区去年8月26日爆发严重山洪，造成超过3900人死亡或失踪。当时，新加坡和邻国马来西亚都有多人到当地朝圣或旅游，不幸遇难。 （欧新社）</em></p>
-
-2026年8月在 尼泊尔山洪灾难 中失踪的54名马来西亚人中，据报已有两人的遗骸通过DNA分析确认身份。
-
-马来西亚《星报》星期五（1月1日）报道，马国一个家庭援助组织，马来西亚团结希望家属组织（Malaysia Solidarity Families in Hope, Masfih）的联合创始人马尼万南（R. Manivannan）发表声明透露，在DNA比对成功后，马来西亚外交部已联系遇难者家属。
-
-声明说：“据Masfih了解，外交部已于1月1日联系了这两人的家属，向他们通报最新进展。“出于隐私和尊重考虑，目前暂不公布遇难者身份。”
-
-马尼万南说：“根据初步信息，两名遇难者的遗体据信被埋在奇特旺（Chitwan）。“
-
-他还说：“外交部已告知相关家属，目前仍在等待后续程序的进一步消息，包括遗体挖掘、处理以及运回马来西亚等事宜。”
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f68db519c4ba78b4533d06c9881934a79e8652981142f30029ab223346974155?w=800&ssl=1&quality=75"></div><p align="center"><em>尼泊尔8月严重洪灾致4627人死亡或失踪</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7339996676f8befb56b8083942ac365abde10a35096043e7e91595f3f8e75327?w=800&ssl=1&quality=75"></div><p align="center"><em>尼泊尔完成首批泥石流遇难者DNA比对</em></p>
-
-去年8月26日，尼泊尔拉苏瓦（Rasuwa）地区发生冰川解体和岩石崩塌，引发巨大山洪和山体滑坡。这场灾难造成超过3900人死亡或失踪。
-
-马尼万南的姐妹科玛蒂（Komathi）据报也在失踪者之列。他指出，通过DNA确认两名遇难者身份，对涉事家属而言是一项重大进展。
-
-他说：“我们希望外交部、相关机构与尼泊尔当局之间的协调工作继续高效推进，以厘清并完成两人遗骸运送回国所需的一切程序。遗体的挖掘、处理、移交和运送回国过程，必须以最大的秩序、尊重和体恤之心进行。同时，必须向家属提供清晰、定期的最新通报，包括流程进展和预计时间表。”
-
-標籤：尼泊尔、洪水、土崩、喜马拉雅山
-
-
----
-### 马国拉曼大学接炸弹威胁 警方搜查后证实属虚报
-
-*2027-01-01 12:11｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cc434bcdcad02c8fbd6d1df225b1d8ff7475b51f4c192cd20054fa895c3985a5?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚拉曼大学位于雪兰莪州双溪龙的校区星期四（12月31日）接获炸弹威胁，警方展开调查后证实是一起虚报炸弹案。 （取自拉曼大学脸书）</em></p>
-
-马来西亚拉曼大学接获炸弹恐吓，警方接获投报到场展开全面搜查，但未发现任何可疑物品，证实是一起虚报炸弹案。
-
-《星洲日报》报道，雪兰莪州加影警区主任纳兹荣助理总监星期四（12月31日）晚发文告说，警方当天下午约4时27分，接获拉曼大学双溪龙校区的一名保安报案，指有人通过社交媒体发布炸弹威胁信息，发布者身份不明。
-
-警方迅速采取行动，在拆弹小组及警犬组协助下，对校园建筑物展开全面检查，最终未发现任何可疑物品，确认建筑物安全，校内人员随后获准恢复日常活动。
-
-纳兹荣说，警方援引刑事法典第507条文（刑事恐吓）及《1998年通讯及多媒体法令》第233条文展开调查。在刑事恐吓罪名下，一旦罪成，可被判处最高两年监禁；抵触通讯及多媒体法令，则可被判罚款最高50万令吉或监禁最高两年，或两者兼施。
-
-警方呼吁知情者提供线索，并警告民众勿在社交媒体散播可能引起恐慌的讯息。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ba1eaa959f0848ad3cbddf939bb801bca2c9d36d81e9d25bda0e9e3592c8c951?w=800&ssl=1&quality=75"></div><p align="center"><em>马国移民局2026年瓦解46个犯罪团伙</em></p>
-
-根据《东方日报》报道，事件源于脸书专页“UTAR Confessions 2026/2027”出现一则匿名贴文，声称将在12月31日午夜引爆炸弹，炸毁整座学校。贴文随后在网上流传，引起关注。
-
-拉曼大学随后发表文告指出，校方发现社交媒体流传安全威胁信息后，已第一时间向警方报案，以便展开进一步调查。
-
-標籤：马来西亚、大学、炸弹恐吓
-
-
----
-### 柔佛州永平元旦前夕发生车祸致4死3伤
-
-*2027-01-01 11:50｜联合早报*
-
-马来西亚柔佛州永平于新年前夕（2026年12月31日）发生三车相撞事故，造成四人死亡，其中包括两名儿童。
-
-据马新社星期五（2027年1月1日）报道，永平消防局高级行动指挥官阿希拉夫（Asyraf Nur Mohd Yusoff）于晚上11时32分接获有关事故的紧急求助电话，随后调派来自永平、帆加兰（Penggaram） 及拉美士（Labis）消防局的17名人员赶赴现场。
-
-他说，救援队抵达后发现，事故涉及三辆车，即一辆立胜（Lexus） 运动型多用途车（SUV）、一辆第二国产车（Perodua）Bezza，以及一辆宝腾（Proton）Exora，后者已被大火烧毁90%。
-
-事故共涉及七人，其中四人确认死亡，三人受伤。
-
-他在星期五发表声明说：“死者中有两人在宝腾Exora车内，为一名成年男子和一名儿童，两人均在车内被烧死。另一名儿童也不幸身亡，但未被烧伤，另有一名女子受伤。”
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7dfc2da10cbc4703961ad5e329b85d9d9ead7dc8b367a2ef4fc80302d242a57c?w=800&ssl=1&quality=75"></div><p align="center"><em>准证费上涨叠加新柔地铁竞争 新山跨境德士忧生计</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0471c97d3e8bf078df898c7ad6c5965ae34447cfd8e1e93a53a14c8667e50465?w=800&ssl=1&quality=75"></div><p align="center"><em>圣诞节从柔佛河大桥坠海后失踪 21岁马国男子浮尸德光岛外海</em></p>
-
-阿希拉夫说，另一名死者是立胜SUV车内的一名成年男子，车内另有两名伤者。救援行动于凌晨3时结束。
-
-標籤：车祸、柔佛
-
-
----
-### 19岁乒乓球小将陈尼克晋升新加坡国家队
-
-*2027-01-01 19:49｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7f8f4e36066fd3856ebb8ccd4beaab4073789e9dae27ee5f6a89277001e159e4?w=800&ssl=1&quality=75"></div><p align="center"><em>陈尼克凭借近期亮眼的表现，升上新加坡乒乓球国家队。 （新加坡乒乓球总会提供）</em></p>
-
-新加坡乒乓球总会星期五（1月1日）通过社交媒体宣布，19岁小将陈尼克正式升上国家队，成为新加坡男队的新成员。
-
-陈尼克自小便加入乒总青少年发展队，随后在新加坡体育学校乒乓球学院接受系统训练，逐步累积本地及国际赛事经验，并凭借近年的稳定表现获得国家队征召。
-
-他在2024年首次登上世界乒乓球职业大联盟（WTT）青少年巡回赛领奖台，在捷克举行的哈维若夫青少年挑战赛中，夺得男子17岁以下单打并列铜牌。2025年，他在东南亚青少年乒乓球锦标赛中，获得男子19岁以下单打铜牌。
-
-进入2026年，陈尼克继续取得突破，协助新加坡在主场举行的东南亚青少年乒乓球锦标赛中，成功卫冕男子19岁以下团体冠军。
-
-除了青少年赛事，他也开始在成年组赛事中崭露头角，先后在越南举行的第34届“金拍杯”乒乓球赛（Golden Racket）及马来西亚举行的2026年东南亚乒乓球锦标赛中，夺得男子单打银牌，展现与区域资深球员竞争的实力。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f44fb8762c97e0dd2e00fe978718f17e6694f959038f445b9b241d95d85272f5?w=800&ssl=1&quality=75"></div><p align="center"><em>新加坡男女单再收一银一铜 东南亚乒乓球锦标赛六奖牌结束征程</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9c31adf52a7af86227a06630e29f604ee5593da44e5641a2aeff9390676e49db?w=800&ssl=1&quality=75"></div><p align="center"><em>黎明映泪水之下有狠劲 成新加坡乒队混团世界杯最大收获</em></p>
-
-升上国家队是陈尼克运动生涯的重要里程碑，这将让他有更多机会提升球技、累积国际大赛经验，并在更高水平的舞台上接受考验。
-
-乒总指出，陈尼克的晋升体现了总会持续培养本土人才、完善运动员发展体系，以及栽培新一代国家队球员的努力，并期待继续支持他成长，未来代表新加坡在国际赛场争取佳绩。
-
-標籤：乒乓球、新加坡团队
-
-
----
-### 曼联新年英超首战做客布赖顿 两连胜后迎重大考验
-
-*2027-01-01 17:50｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1b50c422f382a5e9bac5374c021bb03e92e0f13952f440aa41ac39b263147770?w=800&ssl=1&quality=75"></div><p align="center"><em>曼联斩获本赛季英超首次连胜，进一步逃离降级区，但球队下轮将挑战高居第三的布赖顿，前景不容乐观。 （法新社）</em></p>
-
-（曼彻斯特综合电）尽管取得两连胜并借此脱离英超降级区，但 英超 落难豪门 曼联 （Manchester United）还是不能松懈。他们星期六（1月2日）将客战排名第三的布赖顿（Brighton），迎来重大挑战。
-
-在波切蒂诺（Pochettino）执教的首八场各项赛事中，曼联仅赢下一场（二平五负），一度在英超积分榜垫底。然而，曼联在圣诞节后先后击败诺丁汉森林（Nottingham Forest）和桑德兰（Sunderland），实现了本赛季首次连胜。
-
-凭借这两连胜，曼联在英超积分榜上升至第15位，领先降级区四分。其中，拉什福德（Rashford）是曼联近期复苏的核心人物，这位英格兰边锋本赛季饱受髋部伤势困扰，如今已连续两场比赛取得进球，表现令人鼓舞。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bf9423590f47d023dc13b450128e4627dd4edec4c0f4a81bc9ad4fb3bd015e5d?w=800&ssl=1&quality=75"></div><p align="center"><em>曼联取得二连胜后逃出英超降级区，让主帅波切蒂诺（图）暂时喘一口气。（路透社）</em></p>
-
-曼联中场迈努（Mainoo）谈及球队近期状态时也说：“感觉太棒了，这正是我们所急需的。进入新的一年，我们必须在此基础上继续前行。我认为一切都对上了，主教练想要传达给我们的理念，现在大家都领会了。”
-
-“过去两周没有周中比赛，我们在训练场上有更多时间磨合，现在感觉一切都渐入佳境。我们必须保持这种势头，我们的任务还没完成呢！”
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/630c040203e617f0235933ce1eab42090698014999b96fbace969a75d002592a?w=800&ssl=1&quality=75"></div><p align="center"><em>获阿特塔盛赞宛如梅西 阿申纳新星道曼17岁生日签首份职业合约</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8694ac9b15855046b2f1086a49b6c8459ea56e576beb43b0597f6fbd4dc376e1?w=800&ssl=1&quality=75"></div><p align="center"><em>利兹英超排名高居第五 主帅法尔克获续约至2029年</em></p>
-
-此外，曼联防守端的改善也显而易见，球队此前在各项赛事连续19场比赛失球，在本赛季的前16轮英超也场场丢球，但如今已经连续两场保持零封。
-
-如今的问题是，这种防守端的复苏究竟是昙花一现，还是真正的进步？特别是在面对本赛季已攻入37个英超进球（并列联赛最多）的布赖顿时，曼联的防线将面临巨大挑战。此外，曼联糟糕的客场战绩也令人担忧。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/feb73de8928d9fa0bd20234a4071cb49fd98b06337f200d7808ae8cdd01036f0?w=800&ssl=1&quality=75"></div><p align="center"><em>拉门斯（绿衣）把守的曼联龙门近两场保持零封，但面对布赖顿能否延续下去，有待观察。（法新社）</em></p>
-
-波切蒂诺的球队是本赛季英超中，唯一一支尚未取得客场胜利的队伍。在客场积分榜上，曼联仅积三分（总计27分可争夺）排名垫底，最近五个英超客场更是全部告负，且每场比赛的失球数均不止一个。
-
-这样的客场战绩无疑会给布赖顿增添信心。本赛季，布赖顿在主场进行的八场英超赛中赢下了六场（一平一负），近期已将联赛不败纪录延续至六场（三胜三平），目前在英超积分榜上排名第三，仅落后第二名的曼市（Manchester City）一分。
-
-除了进攻端表现优异外，布赖顿还拥有英超最稳固的防线。球队至今仅失12球为联赛最少，且零封场次也比英超其他任何球队都多至少三场。
-
-尽管如此，布赖顿主帅许尔策勒（Hurzeler）仍谦虚地认为，曼联真实实力远不止于此。“从他们的比赛风格、球员质量以及各项数据来看，他们的排名理应更高。在英超中，你有时需要一点运气，而他们此前显然运气不佳。”
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/770c8c142723406501d71f64191dcb317e28a2ae2c562d5f8419d11395f08b48?w=800&ssl=1&quality=75"></div><p align="center"><em>尽管布赖顿当前状况更胜一筹，但球队主帅许尔策勒仍不敢轻视曼联。（路透社）</em></p>
-
-虽然曼联在近期的比赛中似乎找回了一些状态，但做客挑战进攻火力十足的布赖顿，防线将面临严峻考验。凭借出色的主场表现，布赖顿有望在这场较量中胜出，继续向曼市和领头羊阿申纳（Arsenal）施压。
-
-標籤：足球、英超、曼联
-
-
----
-### 文班亚马破马刺队史 率队擒黄蜂取七连胜迎新年
-
-*2027-01-01 17:48｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b9c047dc3ea5c5fafab7c1ae67a7b6ca45437c31bd718f169a80029e8c50c5b9?w=800&ssl=1&quality=75"></div><p align="center"><em>法国球星文班亚马（左）不仅率领马刺打出全联盟最佳战绩，也是本季最有价值球员（MVP）的热门人选。 （法新社）</em></p>
-
-（华盛顿法新电）法国球星 文班亚马 （Wembanyama）于当地时间星期四（12月31日）以一场破纪录的精彩发挥告别2026年，独砍31分率领圣安东尼奥马刺（San Antonio Spurs）在美国职业篮球赛（NBA）中，以115比93轻取夏洛特黄蜂（Charlotte Hornets）。
-
-文班亚马此役还贡献14个篮板和四次盖帽，带领马刺豪取七连胜，以30胜6负的战绩继续领跑全联盟。
-
-他在篮下威力十足，全场轰进六记灌篮，其中包括隔着黄蜂的法国同胞萨隆（Salaun）完成一记双手暴扣。扣篮得手后，文班亚马还指着倒地的萨隆盯视一番。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f8191296d6a5abae14cb6376d0016f504abf77d21f158c75b798c6593bc6d01b?w=800&ssl=1&quality=55"></div><p align="center"><em>文班亚马（右）对于同胞萨隆（中）毫不手软，以一记暴扣在后者头上得分。（路透社）</em></p>
-
-正是这记进球，让文班亚马将个人连续得分达25分或以上的场次增加至19场，打破马刺名宿乔治·格文（George Gervin）的纪录，写下队史新猷。
-
-在此前的18场比赛中，文班亚马场均交出33.8分、13.2个篮板和3.4次盖帽；而绰号“冰人”的名人堂名宿格文，曾在1979-80赛季连续18场至少砍下25分，其间场均得到36.8分、4.7个篮板和2.7次助攻。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bb62a09dd16d72abf3dde7d66a486605f1ece5ec41037b1b54af63a4a0ef85d0?w=800&ssl=1&quality=75"></div><p align="center"><em>詹姆斯42岁生日前夕砍三双 助76人NBA狂胜大王43分</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f4f5f3418564a65a29317367a72cb9a60aec8cd45cf3ce74dfa5af6a2cf3258b?w=800&ssl=1&quality=75"></div><p align="center"><em>凯尔特人NBA擒公牛豪取13连胜 12月不败平队史纪录</em></p>
-
-谈及超越格文，文班亚马说：“感觉很棒，真的很棒。我当然为此感到自豪，也一直在努力打破这项纪录和创造其他的纪录。”
-
-马刺主帅米奇·约翰逊（Mitch Johnson）认为，22岁的文班亚马能够打破格文的纪录，印证了他在球技上的诸多进步：“他越来越清楚自己在场上的进攻点，也更懂得如何掌控比赛节奏。”
-
-在文班亚马的统治级表现带动下，马刺也在队史上首次于元旦前拿下30场胜利。
-
-带着五连胜造访的黄蜂没有轻易束手就擒，在前三节多的较量中给马刺制造不小麻烦，双方全场共21次交换领先权。不过在战成68平后，马刺在第三节末段打出一波14比2的攻势，就此掌控局面。
-
-卡斯尔（Castle）全场攻下28分，其中11分来自末节，另有14次助攻；马刺此役共有五人得分上双。
-
-在另一场火药味十足的西部强强对话中，穆雷（Murray）砍下全场最高的32分，率领丹佛金块（Denver Nuggets）以123比114力克明尼苏达灰狼（Minnesota Timberwolves）。
-
-比赛第二节，金块后卫邓恩（Dunn）与灰狼中锋戈贝尔（Gobert）发生口角，前者因抓住戈贝尔的下巴并推搡对方，被吹罚恶意犯规。到了第四节，戈贝尔也因用肩膀撞倒巴格利三世（Bagley III）而领到恶意犯规，后者起身后冲向戈贝尔，同样吃下技术犯规。
-
-Nuggets-Timberwolves got chippy 😳 Kris Dunn and Rudy Gobert were both assessed Flagrant 1 fouls and Marvin Bagley was assessed a technical foul. pic.twitter.com/92XROEYLYk
-
-金块阵中的卡梅伦·约翰逊（Cameron Johnson）添上27分，受困于犯规麻烦的约基奇（Jokic）则交出19分和10个篮板的两双成绩。灰狼方面，拉梅洛·鲍尔（LaMelo Ball）拿下全队最高的23分，戈贝尔得到20分和16个篮板，连续七场斩获两双。
-
-其他场次方面，克利夫兰骑士（Cleveland Cavaliers）凭借米切尔（Mitchell）轰下的个人赛季新高42分，主场以135比123击败洛杉矶快艇（LA Clippers）。
-
-在NBA得分榜领跑的东契奇（Doncic）则交出36分、11次助攻和八个篮板的准三双数据，加上里夫斯（Reaves）贡献33分，协助洛杉矶湖人（LA Lakers）客场以116比111险胜新奥尔良鹈鹕（New Orleans Pelicans），战绩提升至联盟第二佳的26胜8负。
-
-连续两届当选NBA最有价值球员的亚历山大（Alexander）轰下40分，包括最后26秒内的一记进球和两记罚球，率领俄克拉荷马城雷霆（Oklahoma City Thunder）主场以114比109力挫迈阿密热浪（Miami Heat）。热浪主将安特托孔波（Antetokounmpo）空砍27分、13个篮板和八次助攻，此役过后两队战绩同为20胜14负。
-
-至于卫冕冠军纽约尼克斯（New York Knicks），虽然布伦森（Brunson）得到24分，唐斯（Towns）也砍下24分和20个篮板，但仍难阻攻下37分的布克（Booker）所率领的菲尼克斯太阳（Phoenix Suns），最终客场以102比121吞败。
-
-標籤：NBA、美国职业篮球赛、文班亚马
-
-
----
-### 皇马与曼联达成协议 签下16岁小将JJ加布里埃尔
-
-*2027-01-01 16:34｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b377d3c7630f8362b316aa0b68aa12bc6e051a3db1fa58923e51f60d9ec5f8ef?w=800&ssl=1&quality=75"></div><p align="center"><em>JJ加布里埃尔（中）在去年5月的英格兰足总青年杯为曼联披甲，但球队最终在决赛不敌曼市，无缘夺冠。 （档案照片）</em></p>
-
-（马德里综合电）西甲劲旅 皇家马德里 （Real Madrid）星期四（12月31日）宣布，已与英超老牌豪门 曼联 （Manchester United）达成协议，签下其16岁英格兰新星JJ加布里埃尔（JJ Gabriel）。
-
-加布里埃尔被视为英格兰足坛最具潜力的新星之一，他在2020年加入曼联青训营之前，曾先后接受 切尔西 （Chelsea）、 阿申纳 （Arsenal）和西哈姆（West Ham）的青训培养。
-
-他在2026至2027赛季曾代表曼联青训队出场三次，并先后在英超二级联赛和欧足联青年联赛中上阵。不过，这名小将去年9月提出离队申请，决定结束在曼联的青训生涯，并随家人一同移居西班牙寻求新的发展。
-
-在去年11月与皇马达成口头协议后，加布里埃尔曾在个人社交媒体上发布一段时长50秒的精彩集锦视频。视频中一个个高光时刻，不仅记录他在曼联青训时期的表现，也成为他向这家培养自己多年的俱乐部道别的最后方式。
-
-皇马星期四在声明中说：“基于与曼联之间良好的关系，双方已达成协议，允许球员JJ加布里埃尔加入皇马青训营。”
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/89f0586dd75ea10400dd42b20977d70e6641b0cbcf20e74ba49ea21026b70d68?w=800&ssl=1&quality=75"></div><p align="center"><em>本赛季首次英超两连胜 曼联胜桑德兰进一步逃离降级区</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4bb216bae5537a79cc1601cf8349a83902a0451e93efa426d2b53868f3882d82?w=800&ssl=1&quality=75"></div><p align="center"><em>维尼修斯：敬佩詹姆斯和哈密尔顿 坚持对抗体坛种族歧视</em></p>
-
-虽然皇马并未披露交易细节，但据西班牙媒体报道，皇马支付36万欧元（约49万新元）作为“培养补偿金”，双方签署的协议有效期至2029年。英国媒体则报道称，协议还包含二次转会分成条款，若加布里埃尔未来再次转会，曼联可从中获得收益。
-
-曼联随后证实，加布里埃尔已同意转会，目前尚待国际转会许可及注册手续完成。俱乐部在声明中写道：“JJ的个人福祉始终是俱乐部的重中之重。曼联全体成员祝愿他在职业生涯的下一阶段一切顺利。”
-
-加布里埃尔也在社交媒体上表达对加盟皇马的喜悦。他写道：“能与皇马签约，我深感荣幸。我深知这枚队徽所代表的意义，也了解它背后的历史。现在，轮到我为你们倾尽全力了。”
-
-据悉，加布里埃尔决定离开曼联，是因为他认为自己在一线队缺乏出场机会，但曼联并未就他离队的原因作出回应。加布里埃尔预计将加入皇马预备队，征战西班牙第三级别联赛。
-
-標籤：足球、皇家马德里、曼联、西甲、英超
-
-
----
-### 最终协议已签署 163亿元收购NBA湖人交易近敲定
-
-*2027-01-01 16:09｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/606ec6e3311bd38a4581472886cb7a3cdae6331d27a5f887773cff08ef4b8f08?w=800&ssl=1&quality=75"></div><p align="center"><em>艾格（左）和库什纳（中）距离成为湖人新老板又近一步。 （路透社）</em></p>
-
-（洛杉矶法新电）美国职业篮球赛（NBA）球队 洛杉矶湖人 （LA Lakers）星期四（12月31日）宣布，买家乔什·库什纳（Josh Kushner）和鲍勃·艾格（Bob Iger）已签署最终收购协议，令这笔总值125亿美元（约163亿新元）的球队收购案接近拍板。
-
-湖人在文告中说：“由乔什·库什纳和鲍勃·艾格领衔的财团，今天已就收购洛杉矶湖人达成最终协议。我们期待在新的一年进入NBA的审核程序。”
-
-这笔破纪录的收购案早于2026年8月公布，但随后因面临诉讼威胁而一度停滞。
-
-据ESPN报道，现任球队控股老板珍妮·巴斯（Jeanie Buss）早前兴讼，反对家族脱售所持的湖人股份，但她如今计划撤诉，为交易扫除一大障碍。
-
-2025年，亿万富豪马克·沃尔特（Mark Walter）以当时创纪录的100亿美元买下湖人时，巴斯家族六名兄弟姐妹保留球队17.8%的股份，珍妮·巴斯也留任控股老板。她自2013年父亲杰里·巴斯（Jerry Buss）去世后，便一直担任这一职务。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bb62a09dd16d72abf3dde7d66a486605f1ece5ec41037b1b54af63a4a0ef85d0?w=800&ssl=1&quality=75"></div><p align="center"><em>詹姆斯42岁生日前夕砍三双 助76人NBA狂胜大王43分</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e6322168d2b1ac702d8d0fe3dccdc84bdda433d0ab9a40d6169a8fc385c558f9?w=800&ssl=1&quality=75"></div><p align="center"><em>巴斯兄弟姐妹望售NBA湖人股份 控股老板珍妮公开反对</em></p>
-
-巴斯家族的另外五名兄弟姐妹——吉米（Jimmy）、约翰尼（Johnny）、詹妮（Janie）、乔伊（Joey）和杰西（Jessie）向ESPN发表联合声明，表明很高兴“就湖人股权问题达成解决方案，既公平对待所有受益人，也符合湖人的最佳利益”。
-
-珍妮的律师告诉ESPN，这项协议意味着她如今能“与新合作伙伴携手，在父亲的成功基业上更上一层楼”。
-
-据报道，根据收购条款，美国总统 特朗普 女婿贾里德·库什纳（Jared Kushner）的弟弟乔什·库什纳，将接任湖人控股老板一职。迪士尼前首席执行官艾格则负责球队的日常营运。
-
-这笔交易仍有待NBA董事会批准，董事会可能于1月就此表决。
-
-与此同时，湖人也正卷入一场转播权官司。美国家庭宽带供应商特许通讯（Charter Communications）近期宣布，将退出旗下Spectrum SportsNet频道转播湖人赛事的合约；这项协议原本每年价值2亿美元，有效期到2031至32赛季。
-
-Josh Kushner has taken a critical step toward finalizing his $12 billion-plus purchase of the Los Angeles Lakers, according to sources familiar with the transaction. The deal, initially agreed to in August, has been bogged down by complex tax issues, threats of litigation and a… pic.twitter.com/iy5aYnqQYn
-
-標籤：NBA、美国职业篮球赛、篮球、洛杉矶湖人
-
-
----
-### 利兹英超排名高居第五 主帅法尔克获续约至2029年
-
-*2027-01-01 15:50｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/37f58a209d3e75826e798ad1b81500497fd5d3cc6bbd40d8b0b15a317012ace0?w=800&ssl=1&quality=75"></div><p align="center"><em>利兹与主帅法尔克续约至2029年。 （路透社）</em></p>
-
-（伦敦综合电）利兹（Leeds）上赛季刚升级 英超 ，本季联赛目前的排名高居第五，球会老板肯定笑得合不拢嘴，在2026年的最后一天给主帅法尔克（Farke）送上续约合同。
-
-利兹星期四（12月31日）宣布与法尔克签下新合同，后者将执教至2029年。
-
-这名50岁的德国籍教练原有合同将在本赛季结束后到期，但由于球队本赛季开局表现出色，利兹决定以新合同予以肯定。
-
-利兹目前在英超积分榜上排名第五，仅落后排名第四的 利物浦 （Liverpool）三分，并在星期二（29日）以5比0大胜赫尔市（Hull City）。
-
-法尔克上赛季率领利兹升上英超后，在联赛中排名第14，并闯入英格兰足总杯半决赛。本季联赛，他们在18轮后取得八胜六和四负积30分，其中4比1大胜 纽卡斯尔 （Newcastle）和 切尔西 （Chelsea），无疑最让人惊艳。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/630c040203e617f0235933ce1eab42090698014999b96fbace969a75d002592a?w=800&ssl=1&quality=75"></div><p align="center"><em>获阿特塔盛赞宛如梅西 阿申纳新星道曼17岁生日签首份职业合约</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/03d531a005779ad99151854f85134d6fa0943978be4ca8acd052abb5d0b6ecfd?w=800&ssl=1&quality=75"></div><p align="center"><em>红军五球完胜少一人维拉 英超积分榜升至第四</em></p>
-
-对于获得续约，法尔克说：“我非常高兴，也心怀感激，能够继续为利兹这样一家伟大而出色的球会效力和贡献。
-
-“我感谢球会主要管理层对我的信任，包括球队所有者49人企业、主席马拉泰（Marathe），以及董事总经理埃文斯（Evans）。我们已经取得不少好成绩，也希望继续向前迈进。这是一份莫大的荣誉，在这样的时刻，我更感到谦卑。”
-
-曾执教诺里奇（Norwich）的法尔克于2023年加盟利兹，此前他也曾执教德甲球队门希格拉德巴赫（Monchengladbach），但因率队仅取得联赛第10名而遭解雇。
-
-2025年，法尔克率领利兹以创球会纪录的100分赢得英冠冠军，成功升上英超。
-
-马拉泰则代表利兹全体成员说：“我们非常高兴看到丹尼尔·法尔克签下多年期新合同。
-
-“法尔克在执教球会的三年半里，交出非常出色的成绩。”
-
-標籤：英超、足球
-
-
----
-### 获阿特塔盛赞宛如梅西 阿申纳新星道曼17岁生日签首份职业合约
-
-*2027-01-01 14:59｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/abfe5e5599d4bd32d71e9795a7c71ee8a79f44fb742dbc5b92b160a7455eb58a?w=800&ssl=1&quality=75"></div><p align="center"><em>道曼虽然刚满17岁，却已在阿申纳一线队留下深刻印象，并在此过程中打破多项纪录。 （路透社档案照片）</em></p>
-
-（伦敦法新电）星期四（12月31日）是 阿申纳 （Arsenal）新星道曼（Dowman）的生日，就在他庆祝17岁的这一天，他与这支英超冠军球队签下个人首份职业合同。
-
-据报道，这份合同将持续至2029年，并附带延长两年的续约选项。
-
-阿申纳在声明中说：“尽管马克斯（道曼）今天才刚满17岁，但他已经在一线队让人留下深刻印象，并在此过程中打破多项纪录。”
-
-道曼星期三（30日）在阿申纳客场以2比1战胜富勒姆（Fulham）的英超联赛中替补登场。他曾在3月对阵埃弗顿（Everton）的联赛中取得进球，成为 英超 史上最年轻的进球者。
-
-此外，他上赛季也成为首名在欧冠赛场亮相的15岁球员。去年11月，他更取代贝林厄姆（Bellingham），成为英格兰21岁以下国家队史上最年轻的出场球员和进球者。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/29cdf64c3a9e8d4b8771a5582143483f865c7ff5b1e80710531f102a3f504dcd?w=800&ssl=1&quality=75"></div><p align="center"><em>切尔西四球大胜为2026年收官 阿隆索深受鼓舞大赞球队表现</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cd016161101ef57ec1efc45422961b1a2b6d12e9f28a481ab08bb9202fb0342a?w=800&ssl=1&quality=75"></div><p align="center"><em>门将拉亚神级手抛球 助炮兵逆转富勒姆以六分优势迎新年</em></p>
-
-道曼说：“过去这一年多的经历实在太不可思议了，我很感激球队给予我的机会，也迫不及待希望继续与球会创造更多历史。”
-
-他补充道：“我现阶段的目标是巩固自己在队中的位置，但最重要的，还是与球队一起创造历史。希望我能在这里效力很长一段时间，未来能有更多像上赛季那样的时刻，并与队友一起尽可能赢得更多奖杯，回馈球迷。”
-
-这名少年本赛季至今仅在英超首发过一次，但在各项赛事中已出场12次。他在本赛季首次亮相时便梅开二度，协助阿申纳在去年9月的联赛杯赛中以4比2击败伊普斯维奇（Ipswich）。
-
-阿申纳主帅阿特塔（Arteta）去年早些时候曾指出，自8岁便加入阿申纳青训体系的道曼，让他想起八届金球奖得主 梅西 （Messi）。
-
-当被问及道曼在他见过的青训球员中处于什么水平时，这名西班牙籍主帅说：“毫无疑问，他绝对是其中最出色的球员之一。
-
-“他在我们队中所展现的一切，就我个人而言，是我以前从未见过的。只有一名曾经在巴塞罗那（Barcelona）踢球的球员让我有过类似的感觉——但甚至未必能与之相比。”
-
-阿特塔在球员时代与梅西同时出身于 巴塞罗那 的青训体系。
-
-標籤：阿申纳、英超、梅西、英超联赛
-
-
----
-### 跨年夜喜迎二胎 骆建佑晒照报喜
-
-*2027-01-01 13:32｜卓舒畅*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/202767b6e6699ca4e417d65378d180233dfaff877d1a4179ed0c7690d9d5f5ce?w=800&ssl=1&quality=75"></div><p align="center"><em>我国羽毛球名将骆建佑在跨年夜晒出宝宝小脚丫的照片，宣布喜迎二胎。 （取自骆建佑Instagram）</em></p>
-
-正逢全国上下准备欢庆跨年之际，我国羽毛球名将 骆建佑 与家人则迎来另一个值得庆祝的里程碑。
-
-这名29岁新加坡羽毛球“一哥”星期四（12月31日）晚上约10时在社交媒体Instagram发文，宣布第二个孩子顺利降生，并晒出宝宝小脚丫的照片。
-
-他在贴文中附上金牌和礼物的符号，写道：“我的奥运奖牌和圣诞礼物。”
-
-他也用华文对妻子说：“老婆，辛苦了”，并配上一颗爱心符号。
-
-骆建佑并未透露宝宝的性别与出生日期，但其中一张照片可见新生儿身穿带有蝴蝶结设计的红色婴儿服，让不少网民认为是女儿。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8eccab5d0099cdbc586101aa5be40d219893d97223a3ae8ab3bfc4b2cd4c3d76?w=800&ssl=1&quality=75"></div><p align="center"><em>新加坡队出战亚洲羽球混合团体赛 适应15分制与备战2027年东运会</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/15a5dda62593acd9f1fc169be549050af40106cab5586abad1b70a3750bcae3b?w=800&ssl=1&quality=75"></div><p align="center"><em>新加坡羽将骆建佑社媒宣布将升格为二宝爸</em></p>
-
-他的好友、已退役的丹麦前世界第一安赛龙随后留言祝贺：“现在你才要真正体会到有两个小孩在家的生活了。恭喜你们，朋友。”
-
-骆建佑随即开玩笑回应：“请把生存指南发给我。谢谢你，兄弟！”
-
-在2024年巴黎奥运会上，骆建佑首次闯入男单淘汰赛，但在复赛不敌后来夺冠的安赛龙。
-
-骆建佑夫妇早在12月24日平安夜当天，便已在Instagram预告二宝即将到来。这名目前世界排名第12的我国男单当时晒出一个看似是性别揭晓蛋糕的照片，并提问“粉色还是蓝色？”，并在限时动态发起投票，让粉丝猜测“二宝”的性别。
-
-两人于2024年7月迎来长子，当时骆建佑正在丹麦集训备战巴黎奥运会。
-
-2026年见证了骆建佑职业生涯的数个重要节点，其中分量最重的一笔，当属9月在爱知—名古屋亚运会摘下的银牌。凭借这一战绩，他成功打破纪录，成为新加坡首位在亚运会羽毛球项目夺牌的男将，他最终在决赛中惜败于泰国好手昆拉武特。 赛场之外，伤病却在下半年打乱了他的参赛节奏。自6月腹部受伤后，同一伤患在亚运会结束后再次找上门来，迫使他暂时挂起免战牌专心调养。直到11月的香港羽毛球公开赛他才迎来了最近一次出赛，但在复赛输给印度选手叻斯亚·森后，未能闯入四强。
-
-標籤：骆建佑、羽毛球
-
-
----
-### 凯尔特人NBA擒公牛豪取13连胜 12月不败平队史纪录
-
-*2026-12-31 14:58｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/102707e902f5b5cdf6d8f00008dceee5f6fdb397b6b8ce28e1c56e873a45f926?w=800&ssl=1&quality=75"></div><p align="center"><em>塔图姆在第三节火力全开，单节攻下18分，全场贡献24分，帮助凯尔特人逐渐掌控战局。 （法新社）</em></p>
-
-（洛杉矶综合电）波士顿凯尔特人（Boston Celtics）在新加坡时间星期四（12月31日）举行的 美国职业篮球赛 （NBA）以115比100击败芝加哥公牛（Chicago Bulls），以12月全胜的完美战绩结束2026年，同时将常规赛连胜纪录延续至13场。
-
-这是这支NBA传统劲旅队史第二次在一个完整月份保持全胜，距离上一次已相隔67年。当时由比尔·拉塞尔（Bill Russell）领军的凯尔特人，在1959年12月取得15战全胜，并最终赢得当季总冠军。
-
-自11月30日客场战胜达拉斯小牛（Dallas Mavericks）以来，凯尔特人在12月的常规赛中再添12场胜利。此外，球队也在NBA杯决赛中击败圣安东尼奥马刺（San Antonio Spurs），但这场胜利并不计入常规赛连胜纪录。
-
-谈到球队的连胜势头，乔治（George）说：“我们不会因此沾沾自喜，也不会想着还能把连胜纪录延续到多少场。我们每次只专注于一场比赛，以正确的态度迎接每一次挑战。”
-
-塔图姆（Tatum）在第三节火力全开，单节攻下18分，全场贡献24分，帮助凯尔特人逐渐掌控战局。公牛虽然上半场一度落后多达17分，却在第三节中段反超比分，展现顽强斗志。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bb62a09dd16d72abf3dde7d66a486605f1ece5ec41037b1b54af63a4a0ef85d0?w=800&ssl=1&quality=75"></div><p align="center"><em>詹姆斯42岁生日前夕砍三双 助76人NBA狂胜大王43分</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/23f27b0a75bd418f8cba05c0c955193583b1a971685cd57090543302b5ad8e9d?w=800&ssl=1&quality=75"></div><p align="center"><em>普里查德轰七记三分扮奇兵 凯尔特人擒骑士取12连胜</em></p>
-
-塔图姆再添六个篮板和10次助攻，乔治则贡献25分。
-
-不过，全场得分最高的是替补出场的普里查德（Pritchard），他攻下27分，再次带领凯尔特人替补阵容打出关键表现，协助东部榜首球队将战绩提升至25胜8负。
-
-公牛方面，鲍威尔（Powell）和布泽利斯（Buzelis）各得16分，但全队投篮命中率仅有34.8%，最终无力扭转败局。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/92101fd1be09fa9f486f629cd77ebceace51dc84b48ff0758c806ff336308ccf?w=800&ssl=1&quality=75"></div><p align="center"><em>布克（投篮者）在比赛最后阶段命中关键三分，助太阳击败76人的同时，也获得36分。这是他本月第10次单场得分突破30分。（法新社）</em></p>
-
-费城76人（Philadelphia 76ers）则在 詹姆斯 （James）和恩比德（Embiid）两名大将的轮休后，遭菲尼克斯太阳（Phoenix Suns）以123比117灼伤，结束三连胜。
-
-76人的马克西（Maxey）在上半场砍下24分，助球队在第二节一度以九分领先太阳，但太阳在布克（Booker）与布里奇斯（Bridges）的带领下逐渐反超比分。双方最后阶段紧咬比分缠斗，但随着吉莱斯皮（Gillespie）与布克在最后一分钟连中关键三分球，太阳最终成功收下两连胜。
-
-三分球的出色表现是太阳能够获胜的关键因素之一。他们40次三分出手命中21球，命中率高达52.5%；费城76人则36投仅中12球，命中率为33.3%。
-
-值得一提的是，布克全场攻下36分，这是他本月第10次单场得分突破30分。
-
-標籤：NBA、美国职业篮球赛
-
-
----
-### 击败土耳其18岁小将居雷尔 卡尔森卫冕超快棋世锦赛冠军
-
-*2026-12-31 14:42｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/23ed0fa98fd409844fe6ea5b99bd6be6df730fc6953e138e775810d2fdee8421?w=800&ssl=1&quality=75"></div><p align="center"><em>这是36岁的卡尔森今年进账的另一个重要冠军，他本赛季还赢得自由式国际象棋世锦赛和电竞世界杯国际象棋项目冠军。 （取自FIDE官方Instagram）</em></p>
-
-（伊斯坦布尔路透电）挪威棋王卡尔森（Carlsen）星期三（12月30日）在伊斯坦布尔举行的世界国际象棋超快棋锦标赛决赛中，以2.5比0.5击败土耳其18岁特级大师居雷尔（Gurel），第10次夺得世界超快棋冠军并完成五连冠。
-
-18岁的居雷尔在首局一度给世界排名第一的卡尔森制造压力，但最终因超时落败。
-
-卡尔森随后在第二局抓住对手的一次失误取胜，只需在第三局取得和棋便能锁定冠军。他最终顺利达成目标。
-
-这是36岁的卡尔森今年进账的另一个重要冠军，他本赛季还赢得自由式国际象棋世锦赛和电竞世界杯国际象棋项目冠军。
-
-卡尔森说：“感觉非常棒，这次夺冠确实来之不易。我觉得自己在快棋赛的表现更好，但当时没有把握住机会。”
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6d21a69200978c7e03a166adb1644956bf50edd6a1f59ae5667f913e6389e112?w=800&ssl=1&quality=75"></div><p align="center"><em>力压卫冕冠军卡尔森 印度文卡特什夺世界快棋冠军</em></p>
-
-卡尔森数日前在快棋赛不敌印度20岁小将文卡特什（Venkatesh）无缘卫冕。
-
-女子组方面，中国特级大师朱锦尔以3比1击败11岁的英国神童博德哈娜·西瓦南丹（Bodhana Sivanandan），成功摘冠。
-
-博德哈娜本届赛事表现亮眼，先后击败多位名将晋级决赛。不过这场决赛也引起争议，24岁的朱锦尔走了一步Qf4，随后以局面三次重复为由申请和棋，裁判当场同意。
-
-国际棋联的赛事直播评论员随后质疑，这项裁决是否符合规则。
-
-国际棋联技术代表特列古博夫（Tregubov）后来告诉路透社，朱锦尔的申请其实不应获接受，但由于当时没人提出抗议或上诉，比赛结果维持不变。
-
-他说：“调查仍在进行中。虽然棋盘上确实出现三次重复局面，但棋手提出申请的顺序不正确，因此裁判不应该接受这项申请。
-
-“不过，对手当时没有提出异议，也没有人提交上诉，因此比赛结果维持裁判最初的判决。”
-
-標籤：象棋、挪威
-
-
----
-### 跑马埔路组屋走廊火患烧毁20衣物
-
-*2027-01-01 15:58｜黄慧君*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b8a6ad2594b0a7e0bb1d8eb897c27e3fbe9cfcf1b027d4e6731581b0b6b9fafc?w=800&ssl=1&quality=75"></div>
-
-组屋走廊的天花板和外墙被严重熏黑，空气中也有烧焦味。 （庄耿闻摄）
-
-跑马埔路组屋发生火患，20件在走廊晾晒的衣服离奇烧毁，警方介入调查。
-
-这起火患是于12月29日晚上约11时发生，地点在跑马埔路第681座组屋。
-
-屋主胡赛（59岁，旅行业者）说，他在事发前半小时回到家，当时太太正在吃饭，不久后就看到外面走廊的灯开始闪烁并灭掉，过后太太看到外面突然起火而尖叫起来。他指当时火势不小，挂在外面的大约20件衣服都全部被烧毁。“警方一直调查至凌晨2时，市镇会人员隔天早上也有过来。”
-
-胡赛透露，警方有询问他是否曾和邻居结怨，但他们在这里居住20年，邻居也是年长者，彼此一直都保持良好关系。不过他指出，组屋几乎每天都有人在楼梯间喝酒抽烟，但并不清楚那些人是不是居民，因此他也要求警方安装电眼。
-
-新加坡民防部队受询时指出，火势涉及八楼走廊的衣物。民众在民防部队抵达前，使用水桶装水将火扑灭。过程中无人受伤，失火原因在调查中。新加坡警察部队受询时证实接获投报，目前正进行调查。
-
-標籤：组屋、火患、民生民声
-
-
----
-### 榜鹅组屋窗外晾衣架摆六盆栽 居民忧坠落砸人
-
-*2027-01-01 15:55｜管雅凡*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/024d09988c7031079b37f13e7d97aea5064ed094cef80f48b09227ffd94f9180?w=800&ssl=1&quality=75"></div><p align="center"><em>刘先生担心一旦刮风下雨，盆栽会掉落砸人。右图为数个盆栽被放在窗外的晾衣架上。 （庄耿闻摄）</em></p>
-
-男子申诉，有居民将数个盆栽放在窗外晾衣架上，担心一旦刮风下雨，盆栽掉落砸人。
-
-两年前搬入榜鹅北岸通道第438C座组屋的刘先生（68岁，退休人士）向《新明日报》申诉，一个月前看到同座组屋的邻居，将好几个盆栽摆放在窗外的晾衣架上，令他觉得十分危险。
-
-“平时会有行人从楼下经过，如果风一吹，掉下来砸到人，后果不堪设想。”
-
-他随后将此事向当局反映，但问题似乎没有什么改善。“之前确实有更多盆栽，现在还有六个，不知道当局是否有采取行动。”
-
-《新明日报》记者日前走访，看到晾衣架上确实摆放着盆栽，不过看不出是否被固定在晾衣架上。记者上门时，单位无人应门。附近居民都说，并没有注意到晾衣架上的盆栽。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/2e1a37b33e37e1a89c909b8a6af423b395330651587370e335d58cdce0646ff2?w=800&ssl=1&quality=75"></div><p align="center"><em>20楼扔鞋抛脚踏车 男子反锁与警对峙六小时</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e25901979ad727e657a5ffc571a7ccc60806f5063eceb56a44dd1d63e309864b?w=800&ssl=1&quality=75"></div><p align="center"><em>义顺组屋区惊现垃圾虫 尿袋砸车咖喱污衣</em></p>
-
-陈女士（41岁，家庭主妇）说，她平时会走有盖走道，因此不会担心。“如果有人抄近路，可能会有危险，我觉得不应该摆放在那里。”
-
-有居民则说，自己平时也有种盆栽的习惯，偶尔也会摆放在走廊。“不过如果太高，高过走廊的墙檐，那么就应该固定住。万一刮风下雨，盆栽真的掉下楼，那就糟糕了。”
-
-榜鹅市镇理事会回应《新明日报》时指出，已知悉此事，目前正与相关住户跟进，以解决所提出的安全隐患。
-
-“我们也提醒所有住户切勿在窗外摆放盆栽或其他物品，若物品从高空坠下，可能会对公众构成严重的安全风险。”
-
-標籤：榜鹅、植物、高楼抛物、邻里、民生民声
-
-
----
-### Plaud部分用户云端资料遭未经授权访问 公司称暂未发现数据遭滥用
-
-*2027-01-01 15:15｜邝瑜慧*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1c0ef875aa6eddfcb94f81c83c185076990d57b758c2fe10a1193ce98c91696c?w=800&ssl=1&quality=75"></div><p align="center"><em>公司于去年12月15日在其亚马逊云科技云端存储系统的有限部分，发现可能存在未经授权的访问活动。 （档案照片）</em></p>
-
-人工智能（AI）笔记公司Plaud有部分用户的云端工作区的特定文件遭网络入侵，成为近期一系列网络安全事件的最新受害者。
-
-截至目前为止，公司表示未发现受影响数据有被滥用的迹象。
-
-Plaud是一家具有中资背景的初创公司，总部设在美国旧金山，自2023年推出首款卡片式AI录音设备以来，产品已销往全球170个国家。主要业务包括穿戴式录音设备，以及相搭配的AI软件，每年签订费约为130元到350元。
-
-Plaud发言人星期五（1月1日）向《联合早报》证实发生上述网络安全事件。公司于去年12月15日在其亚马逊云科技（AWS）云端存储系统的有限部分，发现可能存在未经授权的访问活动。
-
-此后公司便一直与独立的网络安全专家合作，仔细审查并确认受影响用户。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c40c5d08cec75126871483fbecf60f2e6ad15207917405a29fd87585c5015ce8?w=800&ssl=1&quality=75"></div><p align="center"><em>百宝柜系统遭入侵 274笔包裹交易及送货员记录恐外泄</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cc866de7a34f4c8f572674474f029ccb7b559b83f163a93a7b31c09331b4e4c6?w=800&ssl=1&quality=75"></div><p align="center"><em>职总保健六疗养院访客系统遭入侵 约4000笔个人资料恐外泄</em></p>
-
-公司针对事件专设了回应网页。网页显示，公司在发现异常后立即展开调查、关闭未经授权的访问渠道、通知执法机构，并聘请网安专家协助调查，同时积极落实额外的安全措施，进一步加强系统和用户数据的保护。
-
-公司于2026年12月31日确认有部分用户的云端工作空间里的特定文件因网安事件被影响，随即从当天开始通知用户。
-
-发言人指出，此次审查对于准确厘清受影响的用户和信息资料是有必要的，因此需要一定时间来完成。至于有多少用户受影响，发言人并没有说明。
-
-发言人说：“保障公司系统和数据是首要任务，公司已和事件中受影响用户直接沟通。”
-
-標籤：人工智能、网络安全、网络袭击、AI、资料外泄
-
-
----
-### 涉在药物影响下开货车撞死妇女 56岁男子面控不获保释
-
-*2027-01-01 14:40｜姚进顺*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9d25f7b1858f20c4a52a4f285965a45cbd73b5c84a8e230bc16b5db0b4713c67?w=800&ssl=1&quality=75"></div><p align="center"><em>55岁女行人章依萍在巴西立遭一辆失控货车撞倒后不治。图为章依萍的灵堂。 （新明日报）</em></p>
-
-“不过现在，再也无法带她去旅行了。”55岁女行人章依萍在巴西立遭一辆失控货车撞倒后不治。涉案的56岁新加坡籍男司机因涉嫌在药物影响下驾驶货车，已被控上法庭。
-
-这起致命事故发生在2026年12月30日下午约4时，地点是巴西立6通道朝巴西立11街方向，靠近第453座组屋、过了巴西立41街的T字形路口一带。死者是55岁的章依萍。
-
-涉案司机是56岁的林志鹏（译音，Lim Chee Beng）。他于星期四（12月31日）被控一项 危险驾驶 导致他人死亡，以及一项在药物影响下驾驶的罪名。
-
-根据控状，林志鹏被指在事发当天，在药物影响下驾驶一辆货车，途经事发地点时失控冲上路中央分界堤，撞倒章依萍后冲入反方向车道，再与一辆电单车相撞，导致章依萍后来伤重不治。控状并未透露他受何种药物影响。
-
-林志鹏面控后不获保释，案件展期至1月19日过堂，以便完成调查。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2be73a2b4aef77b96d34a65e65da5bc95073881d97ae973b1c3afba2d32ebf14?w=800&ssl=1&quality=75"></div><p align="center"><em>驳回新乌敏海鲜创办人减刑上诉 三司为疏忽致死罪设判刑框架</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/f35752eb311e921317864bd7dca22d38b31c77029f66e320a8da4ab881e524e2?w=800&ssl=1&quality=60"></div><p align="center"><em>兀兰垃圾车倒车酿祸 七旬骑车妇遭碾毙</em></p>
-
-据《新明日报》报道，记者星期四走访灵堂时，章依萍的女儿（20多岁）难掩悲痛地透露，事发时父母正一起外出，她接到父亲通知后赶到医院，才得知母亲出事。
-
-女儿遗憾指出，一家人原在新的一年有不少计划，“不过现在，再也无法带她去旅行了”。说到这里，她忍不住落泪。她形容，生前当厨师的母亲厨艺精湛，性格友善开朗、乐于助人，与邻里关系融洽。
-
-根据法律，危险驾驶导致他人死亡若罪成，违例者可坐牢最长八年，也可被吊销各级驾照。在药物影响下驾驶一旦罪成，则可被判罚款最高1万元，或坐牢最长一年，或两者兼施。
-
-据早前报道， 我国多项公路交通法修订条文已于2026年12月1日生效 。危险驾驶导致他人重伤的刑罚加重。初犯最高监刑延长至七年，重犯最高可判监13年。
-
-受酒精或毒品影响而危险或疏忽驾驶的严重违规者，在基础刑罚之上额外增加的刑期加重至最高18个月；酒驾或毒驾重犯者，额外加重的刑期最高可增至三年又六个月。
-
-新条文增设“蓄意伤害他人”罪状：驾驶者若以车子为武器蓄意危害他人生命或安全，导致他人死亡或重伤，可判监最长15年，也可外加罚款或鞭刑，或两者兼施。驾照也将终身吊销，除非法庭有特殊理由改判吊销驾照至少10年。涉案车子也将被充公。
-
-標籤：民生民声、法庭新闻、巴西立、致命车祸、危险驾驶、车祸
-
-
----
-### 有居民瓶罐当垃圾扔 盼私宅区增设回收机
-
-*2027-01-01 14:15｜吴依瑾*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/a78353c02ebbfdea33ec6d100f252d5f2fc3f95d2a920f85bff0656fd616f548?w=800&ssl=1&quality=75"></div><p align="center"><em>有民众盼在私宅区增设饮料瓶罐回收机。 （档案照片）</em></p>
-
-饮料瓶罐退费制逐渐普及，但部分私宅居民却因回收机距离住家太远，有的人开车找，有的则宁愿将空瓶罐当垃圾丢弃。受访居民多盼当局在私宅区增设回收机。
-
-《新明日报》星期四（12月31日）报道 ，我国自今年4月1日推行饮料瓶罐退费制以来，已在全岛设立超过1070台回收机，至今累计回收超过2亿个饮料容器。
-
-义顺集选区议员李蕙莹也积极推广计划，她受访时指出，回收超过2亿个饮料容器是令人鼓舞的开始，希望能鼓励更多居民，无论老少，都将回收融入日常生活习惯。
-
-不过，她透露，日前接获一些私宅居民反映，希望当局能在住家附近增设回收机，让他们更方便归还空瓶罐。
-
-《新明日报》记者采访不同地区的私宅居民发现，多数受访者认为，现有回收机距离住家太远，步行至少需10至15分钟，有者甚至得开车，令回收意愿大打折扣。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/04ea16faab2542701ab9484fa91e91373b42a98b67f3e1c302e9bdc3f75213e5?w=800&ssl=1&quality=75"></div><p align="center"><em>樟宜机场三个搭客大厦过境区设饮料瓶罐回收机 方便出境旅客归还瓶罐</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/46bfa14823be6ca67a7ac9e268838b1412f0e5271a67d67f74eb2f9a93ea0114?w=800&ssl=1&quality=75"></div><p align="center"><em>饮料瓶罐退费制推近九个月 累计回收逾2亿个瓶罐</em></p>
-
-住在三巴旺一带私宅的张女士（28岁，文员）指，离她家最近的回收机设在组屋区，步行不仅耗时，还得上下坡，她因此极少回收瓶罐。
-
-“我觉得当局可考虑在购物商场或加油站设置回收机，方便私宅居民使用。”
-
-另一名住在武吉班让嘉林台一带私宅的雷先生（33岁，自雇人士）说，最近的回收机距离住家约750公尺，步行需15分钟，开车则约5分钟。
-
-“由于不够方便，我和家人只能先储存空瓶罐，累积到一定数量后才一次过拿去归还，过程相当麻烦。”
-
-他认为，若在住家附近增设回收机，自己肯定会更积极参与回收计划。
-
-住在武吉甘柏百比林圈私宅区的林先生（33岁）则坦言，因嫌回收麻烦，加上住家附近没有回收机，他通常直接把空瓶罐当作一般垃圾丢弃。
-
-“若附近设有回收机，我或许会更愿意参与计划。”
-
-议员李蕙莹说，目前正与BCRS团队合作，探讨如何改善回收机的覆盖范围与便利性，让更多居民更容易参与回收。
-
-她也指义顺南区推出新加坡首个零废一站式中心，旨在让居民更容易实践可持续生活方式。
-
-她强调：“每一个归还的饮料容器都算数。我们可以共同打造一个社区，让减少废弃物成为日常生活的一部分。”
-
-完整报道，请翻阅2027年1月1日的《新明日报》。
-
-標籤：民生民声、环保、饮料瓶罐退费制、私宅
-
-
----
-### 担心自己犯法 男子介绍舅舅当钱骡还抽佣
-
-*2027-01-01 14:11｜李耀文*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/400554d527cea6f1e22fb716adcb1d118a003bcb124468c5af87bc4f2baba2a0?w=800&ssl=1&quality=75"></div><p align="center"><em>被告当起“中介”，介绍亲舅舅当诈骗集团跑腿。 （示意图）</em></p>
-
-男子想赚外快，但又怀疑工作涉及非法活动，竟将钱骡“工作”介绍给舅舅，从中抽佣赚6000元“中介费”，最终被判坐牢33个月、罚款6000元。
-
-据《新明日报》报道，被告刘永俊（25岁）面对四项包括失信、妨碍司法公正，以及贪污、贩毒和严重罪案法令的控状，他承认其中两项，余项待法官下判时一并考虑。
-
-判词显示，被告在2025年7月被加进一个能赚“快钱”的Telegram群组里。一名叫“黑地斯”（Hades）的人告诉被告，如果他接下运送现金的工作，可抽取3%的佣金。
-
-被告怀疑工作涉及犯罪活动，拒绝为“黑地斯”工作，不过被告知道46岁的舅舅吴庆川缺钱，而且还欠他钱，于是将舅舅推荐给“黑地斯”。
-
-舅舅随后接下工作，并被雇用为“送货员”。被告和舅舅也被加入一个Telegram群组里，“黑地斯”的伙伴会调派舅舅向不同人士收款，赚取2.5%佣金，被告则赚取剩余的0.5%佣金。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7d6172eadecea1c6de6c94185214d24093cb0de0f9a390e3fa3eb0a207c47aa5?w=800&ssl=1&quality=75"></div><p align="center"><em>239人涉欺诈或当钱骡被查 涉骗款约330万元</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3ace870741a4fd3dabd5cbb7fe9ffda86564852df820fe54b5bdea9dff30d913?w=800&ssl=1&quality=75"></div><p align="center"><em>涉当钱骡收现金珠宝 23岁马国女子押回现场重组案情</em></p>
-
-由于被告也在群组里，能阅读舅舅所收到的所有指示。“黑地斯”的伙伴会提供被告的舅舅一个伪造的工作证、收据，以及交易协议。舅舅在与受害者见面时，双方会出示一张本地钞票的照片确认彼此身份。
-
-被告的舅舅在2025年8月至12月间，27次进入新加坡，向40至50名受害者收取黄金或现金，事后将它们交给在本地或马来西亚的“钱币兑换商”。
-
-舅舅从中赚取3万至4万元的佣金，被告也有约6000元入袋。（人名译音）
-
-完整报道，请翻阅2027年1月1日的《新明日报》。
-
-標籤：民生民声、钱骡、诈骗、法庭新闻
-
-
----
-### 狮城客指早上赴马无须填电子入境卡 官员称“系统故障”放行
-
-*2027-01-01 14:10｜曾薪机*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/1fef33c9901b4ed2e3f3a669d4488a458b57b0aec7d7507449ba3ac96cc06cfb?w=800&ssl=1&quality=75"></div><p align="center"><em>有民众尝试登录申报，结果扫描护照失败，无法继续下一步。 （取自脸书）</em></p>
-
-入境马国须填新版电子入境卡 的新措施星期五（1月1日）开跑，有国人申诉通过MyNIISe 2.0手机应用扫描护照失败导致无法填写，但他星期五早上通关马国时，官员以“系统故障”为由放行。
-
-马国边境管制与保护机构早前宣布，从今年1月1日起，外国旅客须在入境前三天内完成申报，经新山苏丹依斯干达大厦等指定关卡入境的旅客也不例外。
-
-新版电子入境卡涵盖行程资料及健康状况，旅客可通过MyNIISe手机应用或国家综合移民系统（NIISe）官网提交资料。
-
-但星期五在新措施落实后，却有不少国人申诉无法通过手机应用申请，有者则是干脆在没有申报的情况下如常通关，也没有遭到官员询问。
-
-其中一名狮城客黄新坤（53岁，企业家）受访时说，他星期五早上与太太和女儿入境，由于之前尝试扫描护照但不成功，导致无法填写电子入境卡。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ce0b2721c2925947a686f510d98bdc838de44c15a1994078383015ab4b35ac5d?w=800&ssl=1&quality=75"></div><p align="center"><em>明年1月起 新加坡和外国旅客入境马国前须填电子入境卡</em></p>
-
-“我们今天（指1月1日）走人工通道，官员也没有询问，是我主动和他提起说我没有填到电子入境卡，官员就告知说系统故障，然后就放行。”
-
-他也称太太和女儿在通关时，马国官员也同样没有询问。既然对方说是系统问题，所以他也不会担忧过后出境时会面对问题。
-
-前往马国的蔡先生（40岁）也有类似遭遇，他向《海峡时报》透露，自己过境时并没有填申报表格，但马国官员并没有询问。
-
-另一名狮城客阿兹曼则说，他与五名友人于凌晨约1时30分驾车进入新山，过程中没有官员向他们索要表格。
-
-“我知道从1月1日起须填报MDAC，但不确定他们是否会马上开始执法。目前看来一切顺利。”
-
-另一方面，多名网民在脸书申诉，称尝试通过手机应用登录填写，结果在扫描护照时就卡住。
-
-其中一名张姓女网民就指出，她尝试了一天，结果还是不成功。也有网民称太多人尝试登录，才导致系统故障，建议大家凌晨人少时再尝试。
-
-恰逢长周末，兀兰关卡从星期四（12月31日）中午开始严重堵塞，有民众花了近六个小时才抵达新山。
-
-根据网上的贴文，拥堵的情况一直持续至晚上约7时后才开始舒缓。
-
-《新明日报》辗转找苦主张小姐（化名），她称星期四原定前往新山闲逛，由于担心傍晚之后会很塞，于是就特意选在中午12时许出门，结果一直等到傍晚6时才抵达新山。
-
-她说，当时她前往克兰芝，花了40分钟才到关卡，过后就一直塞。
-
-她透露，当抵达兀兰关卡后就看到非常多人在排队，人潮甚至排到大厦外，导致她花了三个小时才得以扫描护照，结果出境后在楼下等巴士时，又继续排长龙，最终花了六个小时才通关。
-
-另一方面，根据移民与关卡局的脸书贴文，星期四傍晚5时47分，有一辆从新山入境兀兰的罗厘在长堤发生故障，导致巴士和罗厘车道受阻，令塞车情况加剧，直到傍晚约6时30分后恢复顺畅。
-
-完整报道，请翻阅2027年1月1日的《新明日报》。
-
-標籤：民生民声、旅游、新马关卡
-
-
----
-### 疑有聋哑女兜售钥匙扣 公众拍下放上网引议
-
-*2027-01-01 14:07｜王丝绮*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/6cff16576a25b03723ab6567d00040ffd1d4292223515fc9fd241a0183a8b7ba?w=800&ssl=1&quality=75"></div><p align="center"><em>女子在熟食中心售卖钥匙扣，并展示牌子，自称是聋哑人士。 （取自脸书）</em></p>
-
-疑有聋哑女出现在熟食中心兜售钥匙扣，被公众拍下后放上网，再次引起热议。
-
-有公众在脸书群组发贴文，指在雅柏熟食中心看到一名女子到处兜售钥匙扣，认为十分不妥当。
-
-根据贴文的照片显示，一名穿着黑衣的女子手上挂着数个五颜六色的绒毛玩具钥匙扣，走到不同桌子，向食客示意兜售。
-
-贴文上传后，引起许多人热议。有人指出，其实公众可以选择不购买，并没有太大影响。
-
-“其实也没有人逼迫，就好像那些卖纸巾的人，不想买就不要支持。”
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/96748367c5af3ae14d59e6eb55cff867226787643ce58e5816d63027a98f5bc8?w=800&ssl=1&quality=75"></div><p align="center"><em>食客：男子疑冒充聋人 小贩中心卖钥匙扣</em></p>
-
-不过，也有公众指出，若遇上类似事件，可以向当局举报或投诉。
-
-记者根据线索走访时，有男摊贩受访时说，从去年开始就看到图片中的女子在熟食中心售卖钥匙扣。
-
-“她不会找我们摊贩，但她身上拿着牌子，指自己是聋哑人士。”
-
-根据他观察，女子所售卖的钥匙扣一个价格10元，也曾经看到有食客购买。不过，他已有几个星期没看到上述女子。“她是不固定时间来的，而且不是每一天。”
-
-另一名饮料摊摊贩陈女士（70岁）受访时指，大约半年前，她还看到有人到处售卖钥匙扣。
-
-“相比以前，现在在熟食中心售卖钥匙扣的人越来越少，毕竟并不妥当。”
-
-记者沿着四马路一带询问，另有咖啡店员工指出，之前看到这名女子兜售钥匙扣，也确认对方向人展示聋哑人士的牌子。“我认得她，已经有两三个月没看到她了。”
-
-根据之前报道，新加坡聋人协会早前指出，协会不认同也不鼓励任何人，无论是聋人或听力正常人士，以这种方式向公众兜售钥匙扣或其他商品。有关人士不代表协会，协会也没有参与这些活动。
-
-发言人说，协会致力于协助聋人及听障人士获得合法且可持续的就业机会，实现独立生活并回馈社会。发言人指出，若协会为服务对象提供平台售卖艺术品或手工制品，通常会在协会主办或参与的活动上进行，并有清楚标示。
-
-协会也欢迎有就业需求的聋人及听障人士联系，团队将协助求职者与雇主配对工作、融入职场，并提供聋人意识培训，以创造长远的就业机会。
-
-协会呼吁公众，不要让冒充者或诈骗者损害整个聋人群体的声誉。若怀疑有关行为涉及诈骗或非法活动，应直接向警方举报。协会虽非执法机构，但若发现有人冒充协会或未经授权代表协会，也会向当局举报。
-
-標籤：民生民声、聋哑人士
-
-
----
-### 邻里伙伴计划丰富退休生活 乐龄居民捐积分助低收入家庭学生
-
-*2027-01-01 12:00｜李嘉敏*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a3357ae24940b772910fa0741b21494c3ca02db8ebe3b8be25d044de03de24b7?w=800&ssl=1&quality=75"></div><p align="center"><em>61岁的赖宝清（左一）和71岁的余东泉（右一）9月开始参加白沙西区的“邻里伙伴计划”，丰富退休生活。 （人民协会提供）</em></p>
-
-通过邻里伙伴计划丰富退休生活，三名年长者不仅结交新朋友，也找到回馈社区的途径，他们捐出完成邻里任务所获取的积分，帮助来自较低收入家庭的学生。
-
-白沙西区约25名邻里伙伴不久前自发推出“邻里伙伴回馈行动”（Kakis Give Back），捐出价值近1000元的积分，为30名来自较低收入家庭的学生购买大众书局购物券，让这些学生为新学年做准备。
-
-“邻里伙伴计划”（Neighbourhood Kakis）于2024年在10个地区试行，旨在鼓励60岁及以上年长者，以及50岁至59岁的壮龄者参与社区活动。参与者可灵活选择简单、能在一小时内完成的“邻里任务”，每完成一项任务可获价值2元的积分。目前全岛各区均已启动这项计划。
-
-六年前退休的余东泉（71岁），过去除了出门运动，鲜少参与其他活动，一度难以适应无所事事的退休生活。大约四个月前，他收到介绍邻里伙伴计划的手机短信，决定报名参加。
-
-由于参与计划的居民以女性居多，余东泉起初担心他难以融入，后来发现顾虑是多余的。“大家都接纳我，我们一起合作，也不分年龄大小，每个人都是平等的。”
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2b99b97e40b34a0423a87fb3161b47ccbdc7673180eb229f96d50bb496956f9f?w=800&ssl=1&quality=75"></div><p align="center"><em>政府拨款助民间公益 政民合作提案今年增近四成达2200份</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/210ff994e67e5021746d73991b88ade23a3a5d6cb6d3a06be90386ed9d172588?w=800&ssl=1&quality=75"></div><p align="center"><em>邻里伙伴计划年底扩大至全岛 年长者完成任务可赚2元</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/762ed600c2a3e2343c939636e8a4dffade4c2a3feb21dbfe196a2589cdecf679?w=800&ssl=1&quality=75"></div><p align="center"><em>赖宝清（左一）和余东泉（右一）在早前烟霾恶化期间，帮忙分装口罩。（人民协会提供）</em></p>
-
-如今，他平均每周参与三至四次邻里任务，不知不觉间已完成54项任务。早前在烟霾恶化期间，他还跟街坊一起帮忙分装口罩。
-
-余东泉通过完成任务获得价值108元的积分，他捐出其中的100元。他说，公积金终身入息计划的每月入息已足以应付日常开销，参与社区任务主要是为了让退休生活更充实，而非赚取积分。
-
-“对我来说，这只是一点小小的心意。既然自己花费不多，不妨用在有意义的地方。”
-
-61岁的退休者赖宝清过去经常到住家附近的咖啡角落与居民聊天。加入邻里伙伴计划后，她开始主动报名参与各类社区任务，服务范围也从她居住的邻里扩大至整个白沙西区。
-
-赖宝清说：“我交到很多朋友，出来外面走走，好过没事做，在家里坐着。跟大家一起做任务、聊天、开玩笑，时间很容易过。”
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/de2f2514db147d95852971f50aab96d44f9485f3f647b3ce09d336e126342490?w=800&ssl=1&quality=75"></div><p align="center"><em>赖宝清协助年长者使用智能手机。（人民协会提供）</em></p>
-
-赖宝清22岁时从马来西亚来到新加坡。她小时候家境贫困，小学毕业后便出外打工赚钱补贴家用。这次，她捐出价值50元的积分。
-
-“现在的社会就是需要读书，不然就会被淘汰，所以我很开心可以帮到这些来自较低收入家庭的学生。”
-
-白沙西区邻里伙伴计划自2026年9月启动至今，短短四个月内已吸引近140名年满50岁的居民参与。
-
-随着越来越多居民加入计划，社区任务也变得抢手。赖宝清笑说：“刚开始时比较常参加，现在点进去那个应用，名额常常已经满了，那我就到咖啡角落跟别人聊聊天。”
-
-退休约一年的黄本蓉（63岁）则说，参与计划让她有机会认识来自不同背景的居民，大家在执行任务之余，也会互相分享不同世代的人生经历和知识。
-
-在黄本蓉看来，邻里伙伴之间的互动也体现 甘榜精神 。“大家各展所长、互相配合，有时还有人自带音箱，让大家随着音乐一起唱歌。”
-
-她认为，邻里伙伴自发捐出积分，是邻里互助精神的自然延伸。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/84074ad3c5fbb797d6f36f3a61b259071619adceabe2338292f3d39d1acfc96f?w=800&ssl=1&quality=75"></div><p align="center"><em>黄本蓉到大众书局，用积分为低收入家庭的学生兑换购物券。（人民协会提供）</em></p>
-
-黄本蓉说：“我们在社区里受到很好的照顾，得知还有其他人需要帮助，自然也会想要尽一分力。”
-
-標籤：邻里、低收入家庭、乐龄人士、退休、学生、白沙
-
-
----
-### 马国男来新工作坠网贷陷阱 遭恐吓掳至柬埔寨卖器官
-
-*2027-01-01 10:56｜姚进顺*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cf27050866fd9a9c360d29cfdb40d92c3666abfd79ae2a23f59ae28cc9691900?w=800&ssl=1&quality=75"></div><p align="center"><em>在新加坡工作的马国男子傅志明（右三）在记者会上，揭露遭大耳窿泼漆、骚扰雇主及恐吓绑架至柬埔寨的经过。 （东方日报）</em></p>
-
-一名在新加坡工作的马来西亚籍技术人员因创业失败背负债务，误信脸书广告坠入非法网贷陷阱。尽管他事后偿还4000新元，仍遭他人上门泼漆，雇主也被骚扰，导致他丢掉工作，更被对方威胁纵火及绑架至柬埔寨贩卖器官。
-
-已前后转账4000新元，住家仍被人上门泼漆，雇主也被骚扰到把他开除；更令他心惊的是，对方扬言“柬埔寨正缺人”，恐吓将他拐到当地贩卖器官。
-
-综合马来西亚媒体报道，事主傅志明（28岁）星期三（12月30日）在父亲傅官信及马来西亚关公文化推广中心总会长孙橹华陪同下召开记者会，揭露受骗经过，并希望 非法放贷 者停止骚扰家人。
-
-傅志明说，他与朋友创业失败后须偿还银行贷款。为免连累家人，他12月13日在脸书看到一家新加坡合法贷款公司的广告后，申请贷款1万新元，并提交个人资料和银行账单。
-
-12月20日，对方以“测试”为由汇入700新元，却要求他在七天内偿还1000新元。他致电公司查证后，才惊觉对方是冒名行事。“我表明要取消贷款，但对方不愿意，还不断以言语恐吓威胁我。”
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d29d9a7ac5854280ed2307703e1c96581becfe48cd193f261dc84d2a2f458db8?w=800&ssl=1&quality=75"></div><p align="center"><em>借出账户或提款卡助非法放贷 119人受查 年龄横跨20岁至79岁</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9e5bfc772b09b66b7d16b06a1177eba00d758635aa12868ad24d70f7da4de1a1?w=800&ssl=1&quality=75"></div><p align="center"><em>境外大耳窿盯上新加坡人 两新加坡男峇厘岛遣返抵境被捕</em></p>
-
-傅志明透露，自己前后转账4000新元，对方仍于同月26日凌晨派人到他的新山住家泼漆。他随后在新马两地报警。
-
-对方在银行户头遭冻结后，竟反过来要他承担损失。傅志明说：“他们一天内叫了七组Lalamove外送员上门，以确认我是否在屋内；还致电我的老板，导致我被公司开除。”
-
-更令傅志明担忧的是，对方事发前一天联系他的父亲，扬言四处寻找他的下落，并声称“柬埔寨正缺人”，恐吓将他拐到当地贩卖器官。他还收到两段纵火视频，对方威胁烧毁他位于新马两地的住家，并派人到门口拍照施压。
-
-孙橹华指出，马国警方目前援引刑事法典第427条文（蓄意破坏）及1951年借贷法令第5（2）条文调查。
-
-他强调，这起案件涉及跨境勒索、纵火及绑架恐吓，已危及社会治安与生命安全；他呼吁马新两国加强跨境执法，同时要求社媒平台加强监管，遏止非法借贷广告。
-
-標籤：马来西亚、恐吓、骚扰、民生民声、非法放贷、脸书
-
-
----
-### 两度跑警局归还名牌包 菲籍帮佣获德大使馆致谢
-
-*2027-01-01 09:46｜姚进顺*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0874a58e6c0286a96bb47b9ff6452e8aaacab70ac67b09e3662037f2198f0abb?w=800&ssl=1&quality=75"></div><p align="center"><em>康蒂（右）先后跑了两个警局，才顺利归还名牌包（左）。 （受访者提供）</em></p>
-
-一个价值不菲的名牌包，里面装着一张看不懂的外国身份证；如果它意外落到你的手里，你会怎么处理？
-
-在新加坡工作13年的菲律宾籍帮佣康蒂（Candy，40多岁）不仅用手机查出证件来源，还因首个警局的投递箱太小，辗转跑了另一个警局，只为将失物完璧归赵。她的善举随后也获德国驻新加坡大使馆致谢。
-
-这起暖心事件发生在2026年12月27日。事发时，康蒂正与友人共乘德士前往三巴旺公园参加聚会。
-
-康蒂接受《联合早报》访问时忆述，抵达目的地后，由于自己最后下车，德士司机误以为车上一个Miu Miu名牌包属于她们，便交给了她。“我当时也以为是走在前头的朋友遗漏的，就先顺手拿了。”
-
-不过，在确认包不属于任何友人后，康蒂打开查看，发现里头有一张外语证件。她便用手机的谷歌识图功能一查，才知道那是德国公民身份证。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/a421477499ef0debf7169672a74378fc353b48f1706f37c0b3a058623992af84?w=800&ssl=1&quality=75"></div><p align="center"><em>搭长巴背包“失踪”后寻获 女庆幸亡父给她的耳环仍在</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/84391929e4d9d2485548c19200b16c9da6048369af8c4e1415f1e39f00a05d0c?w=800&ssl=1&quality=75"></div><p align="center"><em>巴士车长拾金不昧 乘客万元失而复得</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b1887446258bb3ebe0feae275a38ebf73ea623059fd1aa3dac38c9490076bd1e?w=800&ssl=1&quality=65"></div><p align="center"><em>康蒂在包内发现一张德国公民身份证。（受访者提供）</em></p>
-
-那一刻，她的第一个念头并不是“这包值多少钱”。“我将心比心，如果我弄丢身份证，找起来会非常焦虑，补办手续也很麻烦。”
-
-为了尽快找到失主，康蒂立刻查出德国驻新加坡大使馆的电话并致电通报。大使馆人员建议她将失物交给警方处理。由于当时下着雨，康蒂便先参加完活动，回家放下东西后，再去附近警局归还物品。
-
-然而，归还过程却颇费周折。康蒂先是前往直落布兰雅邻里警岗，却发现失物招领箱太小，放不下这个名牌包。她又辗转前往红山西邻里警局，亲手将包包交给警员，并报案处理。
-
-康蒂事后再通知大使馆。根据她提供的短信回复，大使馆不仅向她致谢，还说她帮了一名德国公民一个大忙，“对此深表感激”。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/44f4697969a0fe5384c99d917d144c5c09be5bd27d58b52743a2287f31da1577?w=800&ssl=1&quality=65"></div><p align="center"><em>康蒂的善举，获德国驻新加坡大使馆发短信致谢。（受访者提供）</em></p>
-
-其实，这并非康蒂第一次拾金不昧。她透露，此前曾捡到银行卡并交到警局，也曾上网发帖帮失主寻物。
-
-康蒂后来也将经历放上网，收获不少网民的赞美。不过，她受访时强调，初衷并非为了博取赞美，而是希望展现人性本善，并希望借此扭转外界对帮佣群体的刻板印象。
-
-“尽管帮佣界存在各种负面形象，但我们依然在努力维护良好的形象，像是休息日会抽空做义工、捐血回馈社会。”
-
-《联合早报》正在向德国驻新加坡大使馆了解更多详情。
-
-標籤：帮佣、菲律宾、民生民声、好人好事
-
-
----
-### 250架无人机点亮勿洛夜空 居民家门口倒数迎新
-
-*2027-01-01 01:05｜郭培贤*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/49d1985fa57d2d4b115eb49ebe74d2e97acb3c1631fa75c7d598b0aba16e3c13?w=800&ssl=1&quality=75"></div><p align="center"><em>250架无人机在勿洛蓄水池组屋区上空拼出“Happy New Year”（新年快乐）字样，居民纷纷举起手机，记录社区迎来新一年的璀璨时刻。 （陈渊庄摄）</em></p>
-
-白鹭掠水、龙舟竞渡、举杯祝酒……250架无人机星期四（12月31日）深夜腾空而起，在勿洛蓄水池组屋区上空幻化出约15组图案，吸引约500名居民齐聚组屋楼下，在璀璨光影中倒数迎接2027年。
-
-这场“勿洛蓄水池无人机灯光秀”由勿洛蓄水池—榜鹅公民咨询委员会主办、本地公司MIRS Innovate呈献，在勿洛蓄水池路第716座和第717座组屋附近的足球场上空举行。
-
-阿裕尼集选区基层组织顾问（勿洛蓄水池—榜鹅）洪子扬博士也到场与居民一同跨年。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9be4a23f49cda9574836548cbdc09f7468cbf96b931b92a7f1e5c213dbdf3a04?w=800&ssl=1&quality=75"></div><p align="center"><em>从组屋楼宇间仰望，无人机在夜空中勾勒出举杯共庆新年的图案。（陈渊庄摄）</em></p>
-
-历时约10分钟的无人机灯光秀于晚上11时50分许登场。无人机先在夜空中拼出人民协会标志，随后变换出白鹭掠水、划龙舟、骑脚踏车和牵手等图案，勾勒出勿洛蓄水池一带的社区日常与邻里生活点滴。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/88a90a8e74758cb0e223c870e897e9548e46bf9d69c02ecbde16ff640382c6a0?w=800&ssl=1&quality=75"></div><p align="center"><em>午夜将至，无人机在组屋楼宇之间的夜空拼出巨大的蓝色倒数时钟，指针逐渐逼近12时，现场跨年气氛也推向高潮。（陈渊庄摄）</em></p>
-
-午夜将至，无人机灯光秀迎来高潮，夜空中先后出现举杯祝酒的图案和巨大的蓝色倒数时钟，最后伴随现场倒数声，亮出“Happy New Year”（新年快乐）和“Welcome 2027”（迎接2027年）字样。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/16b169e1d141fa3f67c8df3ea0e02c540fbc9cd4b4baa6ca224a0c2c199e7875?w=800&ssl=1&quality=75"></div><p align="center"><em>无人机拼出“Welcome 2027”（迎接2027年）字样，居民一家大小齐聚组屋楼下，在璀璨光影中迎来新岁。（陈渊庄摄）</em></p>
-
-不少居民扶老携幼，在组屋楼下仰首观赏，纷纷举起手机记录难得一见的光影盛宴，在欢呼声中迎来新的一年。
-
-標籤：跨年、跨年倒数、勿洛蓄水池、勿洛、无人机
-
-
----
-### 漫天烟花映照新年心愿 滨海湾万众欢腾迎2027
-
-*2027-01-01｜黄佳琪*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/be6ddd79a57d257444c226e42775a38fe428a5fc3d91d94d8633b022cb1f6321?w=800&ssl=1&quality=75"></div><p align="center"><em>年度滨海湾跨年烟花汇演从晚上10时30分起，分四个时段在滨海湾水域上空绽放，一场比一场绚丽。 （李冠卫摄）</em></p>
-
-有人祈愿国家昌盛、身体健康，有人盼望鼓起勇气迎接新机遇，也有人许下“成为某人的首选”这一简单而浪漫的心愿。零时零分，璀璨烟花照亮滨海湾夜空，万千公众带着各自期许，在漫天花火中告别2026年，迎接2027年。
-
-新一年，新期许。滨海湾跨年倒数活动的主办方首次邀请公众通过线上表格分享新年愿望，并于星期四（12月31日）跨年夜，将这些心愿投影在滨海湾水域的浮动荧幕上，与现场公众分享。
-
-“我希望新加坡永远昌盛，而我也永远健康”“但愿2027年将是我鼓起勇气、迎接新机遇的那一年”“我希望通过我的陶艺作品，向大众展示自闭症患者的能力”……一句句或朴实、或充满抱负的心愿，为庆典增添几分温情。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8b10d52f52fbc5da72d7414c003675f9ec5010d5e147003cac23317f39fabbe6?w=800&ssl=1&quality=75"></div><p align="center"><em>不少公众一家大小参与滨海湾跨年倒数活动，迎接新一年的到来。（李冠卫摄）</em></p>
-
-年度滨海湾跨年烟花汇演从晚上10时30分起，分四个时段在滨海湾水域上空绽放，一场比一场绚丽。每当烟花腾空而起，现场公众纷纷举起手机拍摄，原本的谈笑声顿时化为此起彼伏的惊叹声。
-
-每段烟花汇演间隔二三十分钟，其间现场播放轻快音乐，浮动荧幕继续展示公众的新年愿望，让众人在欢乐与期待中迎接新一年的到来。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9135e53c778255cdddfd244fdf98f42b13ae60880a928a660b66cb036dad3aca?w=800&ssl=1&quality=75"></div><p align="center"><em>加冷汇千架无人机绘星海 兀兰海滨共赏跨年烟花</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/535e03b5e7b3f22ab3f3e990fc99e852b5e77dd5f8ea433fa6a4ce7167c5207c?w=800&ssl=1&quality=75"></div><p align="center"><em>兀兰海滨公园跨年倒数首燃烟花 新柔地铁轨道为背景迎2027</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/205ae86cd5db64b303e540ab69346f8f90d67432128e915f215bcf4a3ee82707?w=800&ssl=1&quality=75"></div><p align="center"><em>每段烟花汇演间隔二三十分钟，其间现场播放轻快音乐，浮动荧幕继续展示公众的新年愿望，让众人在欢乐与期待中迎接新一年的到来。（吴先邦摄）</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d597fbeb480bcb8d97f798bf8b9b722a77e06fb874067deb6532ba98197a65e7?w=800&ssl=1&quality=75"></div><p align="center"><em>滨海湾跨年倒数活动夜空，呈现以宝可梦为主题的无人机灯光表演。（李冠卫摄）</em></p>
-
-在国际学校担任行政人员的洪欣仪（25岁）受访时说，现场气氛热烈，但人潮相当拥挤，她于是趁两段烟花汇演之间的空档，到商场内稍作休息。她认为，新年未必要许下多么宏大的愿望，只愿大家平安安好。
-
-39岁的电脑工程师蔡勇强平时不太喜欢到人多拥挤的场合，但跨年夜还是与一群志趣相投的摄影爱好者相约到滨海湾拍摄烟花。他提早数小时到场，架好三脚架、调好相机，希望透过镜头，为2026年留下美好回忆。
-
-“即使在这里站等几小时，只要能拍到漂亮的烟花照片，都是值得的。希望2027年的经济会有所改善。”
-
-16岁学生叶忆慧通过社交媒体得知，滨海湾一带除了有烟花汇演，还有名为“PACX Night”的嘉年华式活动，于是与一群朋友相约到场品尝美食、倒数跨年。她的新年愿望是顺利通过O水准会考，进入心仪的初级学院。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9f5a749f2635541d12c0a8e361981b79f420aec910951626979c9824696e93ea?w=800&ssl=1&quality=75"></div><p align="center"><em>年度滨海湾跨年烟花汇演从晚上10时30分起，分四个时段在滨海湾水域上空绽放，一场比一场绚丽。每当烟花腾空而起，现场公众纷纷举起手机拍摄，原本的谈笑声顿时化为此起彼伏的惊叹声。（吴先邦摄）</em></p>
-
-滨海湾烟花汇演向来是本地跨年庆典的重头戏。主办方市区重建局今年首次推出线上直播，让公众无论是在家中，还是身处异国他乡，都能共赏滨海湾烟花，一起迎接新年。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cf483d808aca75b2915a361936eca23e1fcccf590ded9e7551b5a4ae253e3a36?w=800&ssl=1&quality=75"></div><p align="center"><em>每当烟花腾空而起，现场公众纷纷举起手机拍摄，原本的谈笑声顿时化为此起彼伏的惊叹声。（陈斌勤摄）</em></p>
-
-45岁的工程师陈启明为了避开拥挤人潮，加上连日来细雨绵绵，决定留在家中观看直播。“感谢主办方提供倒数直播，让大家无论身在何处，都能欣赏烟花、一起迎新年。提交新年愿望的环节，也让大家更有参与感。”
-
-他说，直播的航拍画面清晰呈现滨海湾的璀璨夜景，美中不足的是收音效果欠佳，现场嘈杂的人声盖过了烟花绽放的声响。
-
-远在德国工作的28岁投资经理黄智健，也通过直播欣赏家乡的跨年烟花。熟悉的城市天际线和绚丽灯火，勾起了他的思乡之情。
-
-“看到新加坡高楼林立、灯光绚烂的夜景，让我非常想念新加坡。德国没有那么多高楼。”
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/49a964ea51eab74f6340ad94ce2ab0befeb09e8f59ac2fb54c61f0757ae5247e?w=800&ssl=1&quality=75"></div><p align="center"><em>主办方市区重建局今年首次推出线上直播，让公众无论是在家中，还是身处异国他乡，都能共赏滨海湾烟花，一起迎接新年。（李冠卫摄）</em></p>
-
-標籤：跨年倒数、烟花、滨海湾
-
-
----
-### 长袖换短袖更舒适 易塔通巴士车长新年迎新制服
-
-*2027-01-01｜李嘉敏*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/759158f03f372488b707383bf2a9a11dfdcaaf0c120a6d1d24dbb76e7d2654d4?w=800&ssl=1&quality=70"></div><p align="center"><em>新年换新服，星期五（1月1日）起，易塔通巴士车长换上全新短袖制服，上衣无须再塞进裤子里。除了衣领和袖子采用较挺括的布料，让制服保持利落的外观，其余部分采用柔软、有弹性且利于排汗的再生面料。巴士车长郑伟宏（27岁，左）和Panbarasi Sivanantham（24岁，右）展示新制服。 （易塔通提供）</em></p>
-
-须塞进裤子的长袖制服，对 巴士车长 而言常常是一种束缚。为让车长工作时更舒适、活动更自如，易塔通从元旦起为巴士车长换上更透气的短袖制服。
-
-易塔通 巴士车长星期五（1月1日）起换上全新短袖制服，取代过去较为正式的长袖衬衫制服，上衣也无须再塞进裤子里。这是易塔通自2016年以来首次更换巴士车长制服，新设计采纳车长多年来的反馈，兼顾舒适度与专业形象。
-
-自2024年起在易塔通担任巴士车长的李德建（31岁），每天穿着制服工作六至八个小时。他受访时说：“旧制服的布料很厚，上衣又要塞进裤子里，限制了我们动作的幅度。”
-
-他指出，巴士的方向盘比较大，过去穿着长袖制服转动方向盘时，衣摆有时会从裤子里滑出来。“我们也要伸手操作驾驶座上方的电子显示系统，或下车放下斜坡板，协助坐轮椅的乘客上下车。”
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/803614db42b42ca9323cdd97991c6fcfde1e3d529938da746f5fb273ff556190?w=800&ssl=1&quality=75"></div><p align="center"><em>新制服采用两种不同的面料，除了衣领和袖子采用较挺括的布料，让制服保持利落的外观，其余部分采用柔软、有弹性且利于排汗的再生面料。（易塔通提供）</em></p>
-
-新制服采用两种不同的面料，除了衣领和袖子采用较挺括的布料，让制服保持利落的外观，其余部分采用柔软、有弹性且利于排汗的再生面料。衣摆两侧的开衩设计也能让车长活动更自如。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d03803d45989a287f7208e92f4cf9ecda019b13dedba85cc3ed8b640286a241b?w=800&ssl=1&quality=75"></div><p align="center"><em>签约金最高3万3000元 巴士业者多管齐下抢本地人入行</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c0cf3a5677b9dceafa299f3d7b5d68777de1f8fa3cf76594132e5c5629e432dd?w=800&ssl=1&quality=75"></div><p align="center"><em>易塔通太和观试行“沟通板” 助有沟通障碍者独立出行</em></p>
-
-易塔通在文告中指出，公司每年为员工替换损坏的制服约5000件，改用再生面料有助于减少对环境的影响。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/59c686a86a8e9febb85e1c75e8f0e89e1baa127e69d3e95fd5e2118bf1299ff0?w=800&ssl=1&quality=75"></div><p align="center"><em>易塔通新制服在袖口和肩部都设有反光条，提高巴士车长的工作安全性。（易塔通提供）</em></p>
-
-试穿新制服后，李德建认为短袖设计让他活动更自如，在炎热的天气下也不容易因流汗而感到黏腻不适。
-
-“我觉得新制服的双色衣领也很特别，没有见过这样的制服。”
-
-他说，与他交流过的同事大多也更喜欢新制服。
-
-易塔通总裁卓文生说，公司旗下巴士车长众多，对制服设计的看法也不尽相同，有些车长希望上衣无须塞进裤子里，以便活动，也有车长认为将上衣塞进裤子里显得更整齐和专业。
-
-“我们给设计师的要求是，制服既要看起来专业，穿起来也要舒适，这也是我们在衣领设计上特别花心思的原因。”
-
-卓文生指出，也有一些车长反映巴士内有时相当冷，尤其是身形较娇小的女车长。为此，公司也为车长提供外套。
-
-易塔通旗下1600多名巴士车长，每人已获发六件新制服。
-
-李德建期待换上新制服，也好奇公众的反应。他说：“乘客应该早就看惯我们的旧制服，元旦当天看到我们换上新装，说不定会多看两眼，也需要一点时间适应。”
-
-標籤：易塔通、巴士车长、巴士
-
-
----
-### 去年金门小三通旅客近230万人次 超越疫前高峰
-
-*2027-01-01 17:18｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/75cebe2f15ed8b1eb01b1da9c686f8980d064a9d86805b3186ea53c5ed2e0f8c?w=800&ssl=1&quality=75"></div><p align="center"><em>台湾金门县政府统计，2026年经金门往返厦门、泉州的小三通旅客累计逾228万人次，首次突破200万人次大关。图为泉州边检站工作人员2026年12月22日在泉州石井口岸保障“八方”轮出入境旅客出行。 （中新社）</em></p>
-
-台湾金门县政府统计，2026年经金门往返厦门、泉州的小三通旅客累计逾228万人次，首次突破200万人次大关，较2019年冠病疫情前约196万人次的历史高峰增长约17%，创下通航以来新纪录。
-
-综合台湾《联合报》和TVBS新闻网等报道，金门县政府观光处星期五（1月1日）公布的数据显示，2026年金厦泉小三通旅客人次较2025年全年的184万余人次，增长逾两成。
-
-从全年客流变化来看，2026年上半年旅客累计突破108万人次，同比增长逾25%；下半年随着暑期旅游旺季及节庆活动带动，旅客量在11月底就突破200万人次，显示两岸民间交流与跨境旅游需求持续升温，小三通已逐步走出疫情冲击，恢复往日热络。
-
-航线方面，金厦航线全年累计216万9315人次，占94.7%；金泉航线累计11万8922人次，占5.2%。旅客以台湾籍为主，占78.8%，大陆及港澳旅客占19.9%，外籍旅客占1.3%。
-
-观光处指出，2026年持旅游签至金门的中国大陆旅客累计19万3322人次，其中自由行18万1333人次，占93.8%；团体旅客1万1989人次，占6.2%。金门旅游市场已由疫情前的团客主导，转型为深度旅游与自主规划的自由行市场。
-
-观光处说，客流成长也带来运能压力，目前金门小三通航线每天维持28班次，其中厦门航线24班次、泉州航线四班次，金厦航线经常满载，假日船票更是一票难求。金门县政府今年将继续向中央政府争取常态化增班及简化通关程序，让往来更加便利。
-
-随着两岸经贸及观光往来需求增加，金泉航线及上海旅客经福建赴金门的团体旅游市场，也被视为下一阶段的拓展重点。
-
-金门县长陈玉珍说，县政府将持续结合文化创意、生态旅游及当地产业，推动自由行与团体旅游同步发展，提升金门跨境旅游竞争力，力争让今年陆客观光人次再创新高，巩固金门作为两岸最稳定民间交流节点地位。
-
-標籤：金门、小三通、两岸关系、厦门、台海局势
-
-
----
-### 宝马奔驰丰田拟在华召回逾90万辆存在安全隐患汽车
-
-*2027-01-01 17:05｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/322da75d324b7dc0adc47c79f4ae45ded94d72e1f9ecb042c56d411916c6c331?w=800&ssl=1&quality=75"></div><p align="center"><em>中国官方公告，两家德国车企宝马和奔驰，以及日本车企丰田将在中国召回存在安全隐患的逾90万辆汽车，其中宝马汽车占了近70万辆。 （路透社）</em></p>
-
-中国官方公告，两家德国车企宝马和奔驰，以及日本车企丰田将在中国召回存在安全隐患的逾90万辆汽车，其中宝马汽车占了近70万辆。
-
-中国国家市场监督管理总局星期四（2026年12月31日）在官网公告上述消息。
-
-根据公告，华晨宝马汽车有限公司、宝马（中国）汽车贸易有限公司将从2027年6月30日起，召回总计68万7952辆汽车，其中49万9555辆是在2011年1月19日至2017年4月14日期间生产的部分国产3系、5系、X1汽车，其余18万8397辆则是2011年8月17日至2019年5月15日期间生产的部分进口3系、4系、5系、X1、X3、X4、X5、X6、Z4汽车。
-
-由于上述宝马汽车电动冷却液泵连接器的材质及设计问题，长期使用后，连接器壳体可能脆化开裂，造成水汽渗入电动冷却液泵内部，引发电气短路，增加车辆起火风险。
-
-中国市场监管总局同日也公告，梅赛德斯-奔驰（中国）汽车销售有限公司和一汽丰田汽车有限公司将分别召回8万多辆和14万多辆汽车。
-
-奔驰将从2027年2月24日起，召回在2022年3月24日至2024年11月28日期间生产的部分进口S级汽车，共计8万4331辆。这些车辆左前轮或右前轮的制动软管可能不满足耐久性要求而产生裂纹，导致相应制动回路的制动液泄漏，影响制动性能。
-
-奔驰这次召回属于2025年3月28日发布召回活动的扩大召回。
-
-一汽丰田自即日（星期四）起，召回2023年2月27日至2025年6月4日期间生产的部分bZ3纯电动汽车，共计8万8896辆。这些车辆，由于转向管柱喇叭接地导电路径设计不充分，影响喇叭正常鸣响。
-
-与此同时，一汽丰田也从即日（星期四）起，召回2023年2月27日至2024年7月18日期间生产的部分bZ3纯电动汽车，共计5万7959辆。这些车辆由于驱动电机线束压接部的位置设计不合理，长期使用后，可能导致压接部电线腐蚀断线，可能造成车辆行驶中动力中断。
-
-標籤：财经看点、中国市场、宝马、奔驰、丰田、德国、日本
-
-
----
-### 香港去年接待逾5500万人次旅客 创疫后新高
-
-*2027-01-01 16:37｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/81c6c477e26de43f04ae2b55afddf45a0d82b0b2a5787f1a15ce53791ce0e81e?w=800&ssl=1&quality=75"></div>
-
-香港官方数据显示，2026年访港旅客超过5500万人次，创冠病疫情以来新高。图为位于深港边境的皇岗口岸经重建后启用，跨境人士通过自助通关闸机进入香港，摄于2026年10月12日。 （路透社）
-
-香港官方数据显示，2026年访港旅客超过5500万人次，创冠病疫情以来新高。
-
-综合香港电台网和《星岛日报》报道，香港入境事务处星期五（1月1日）公布上述数据。冠病疫情暴发前，香港2019年和2018年分别接待5591万和6500万人次旅客。
-
-数据还显示，香港去年各海、陆、空管制站共录得逾3.6亿出入境人次，同比增长超过9%，创历史新高。
-
-香港入境处说，面对全年各口岸持续高企的人流，有赖全体职员紧守岗位、齐心协力，确保各管制站运作顺畅有序。展望2027年，入境处将继续善用创新科技，为香港居民及访港旅客提供更高效、便捷的出入境服务。
-
-標籤：香港、旅客、旅游业
-
-
----
-### 宁夏固原市原州区发生4.1级地震 暂无伤亡通报
-
-*2027-01-01 16:36｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ddbcfd60411f509cd79f0692c0987e90f7fe21cd9f912370fb0d1d76cd35bbee?w=800&ssl=1&quality=75"></div>
-
-中国宁夏固原市原州区星期五（1月1日）凌晨发生4.1级地震，当地启动级别最低的地震四级应急响应，截至目前未接到人员伤亡通报。 （中国地震台网）
-
-中国宁夏固原市原州区星期五（1月1日）凌晨发生4.1级地震，当地启动级别最低的地震四级应急响应，截至目前未接到人员伤亡通报。
-
-据中国地震台网正式测定，宁夏固原市原州区星期五凌晨3时21分发生4.1级地震，震源深度8公里，初估震中烈度约5度，距宁夏回族自治区政府所在地278公里。
-
-原州区星期五凌晨4时起启动地震四级应急响应。固原市消防救援支队则调派27辆车和153名救援人员，前往原州区等地排查。截至清晨6时，未接到人员报警及伤亡通报。
-
-中国地震台网速报目录显示，此次地震震中周边200公里内、近五年来发生3级以上地震共25次，最大地震是2026年12月14日在甘肃省白银市会宁县发生的5.8级地震（距离本次震中67公里）。
-
-標籤：宁夏、地震
-
-
----
-### 习近平新年贺词谈AI和二十一大 政协茶会提经济增长4.6%
-
-*2027-01-01 16:24｜沈泽玮*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f36b2cceb327f9921ca7dbb75cecb2bc5f9a8aafc71ff722821b3fd378f5daec?w=800&ssl=1&quality=75"></div><p align="center"><em>中国国家主席习近平2026年12月31日通过中国中央广播电视总台和互联网发表2027年新年贺词。 （新华社）</em></p>
-
-中国国家主席习近平发表 2027年新年贺词 说，中国国产智算集群拔地而起，人工智能（AI）日益走进人们生活；他在全国政协新年茶话会上还透露，预计2026年 全年经济增长 4.6%左右。中共二十一大将在2027年下半年召开，习近平强调要“以实际行动迎接大会胜利召开”。
-
-中国央视《新闻联播》星期四（2026年12月31日）晚7时播出贺词录像。习近平一如过去两年，坐在一幅《万里长城》图前发表约12分钟讲话。在 中美AI竞争 白热化的背景下，他今年对AI着墨更多，视频中也穿插更多相关画面。
-
-他说，当前AI迅猛发展，中国国产智算集群拔地而起，大模型迭代精进，AI日益走进人们生活。习近平2026年10月曾赴内蒙古 乌兰察布 参访算力中心。他形容乌兰察布从“塞外边城转型为草原‘云谷’”，并提及同年在上海举行的 世界人工智能大会 ，称中国发起成立世界人工智能合作组织，统筹推动AI发展与治理。
-
-回顾2026年时，他肯定“十五五”（2026年至2030年）规划开局良好，形容中国经济“在风浪中顶压前行，彰显出强大活力和韧性”，全年国内生产总值预计约148万亿元人民币（28.8万亿新元）。另据新华社报道，他在全国政协新年茶话会上说，预计全年经济增长4.6%左右；这一增幅符合政府工作报告设定的4.5%至5%目标。
-
-习近平也在贺词中列举中国过去一年在科技、基建、能源与粮食等领域的成果。他说，科技创新与产业创新深度融合，关键核心技术接连突破，运载火箭海陆双双回收成功，“新新三样”擦亮中国名片； 平陆运河 通江达海， “六张网”建设 如火如荼；绿色低碳转型持续推进，油价物价基本稳定，粮食生产再获丰收。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4c17d79fab2f11eb988fe94b38eaa761e620365b1beaff40020a17fcd1400619?w=800&ssl=1&quality=75"></div><p align="center"><em>习近平2027年新年贺词聚焦AI发展 谈中俄美会晤与解放军建军百年</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b5b1eb8675e86f7297253f45ae2d78dd480c346592f88f657d1a50fe3bf8b350?w=800&ssl=1&quality=75"></div><p align="center"><em>习近平驳斥从严治党妨碍发展论 强调反腐没有休止符</em></p>
-
-在民生课题上，他说中国出台一系列助企纾困政策，“千方百计解决就业问题，织密兜牢社会保障网”。谈及文化软实力时，他形容“文艺创作百花齐放”，越来越多外国友人 喜欢上中式美学 。
-
-外交方面，中国2026年在深圳举办亚太经合组织（APEC）会议， 中俄美三国元首实现历史性会晤 并发表和平宣言。习近平称，这为全球稳定、安全与发展发挥积极作用；中国也在上合组织、金砖国家、G20等场合阐述主张，“国际上的新朋老友纷至沓来”。相比上一年，2026年主场外交的成功，让新年贺词展现更多战略自信。
-
-2026年7月1日是中共建党105周年，中共也在10月底召开了 二十届五中全会 。习近平重申“打铁必须自身硬”和政绩观学习教育，强调“以如磐初心和坚定意志把党锻造得更加坚强有力”，“坚守正路，走好新的长征路”。
-
-中国今年迎来换届之年，中共二十一大将在下半年召开。习近平呼吁团结一心、拼搏进取，扎实工作，“以实际行动迎接大会胜利召开”。他在全国政协新年茶话会上强调，“这是党和国家政治生活中的一件大事”；要更好统筹国内国际两个大局、发展和安全，推动经济持续向新向优向好发展，保持社会和谐稳定。
-
-中国解放军2027年也将迎来建军百年。习近平强调“推进国防和军队现代化，努力建设世界一流军队”。涉台方面，他呼吁“更多台湾同胞参与到两岸和平发展和祖国统一大业中来”，但并未像2025年和2026年贺词那样，强调统一大势不可阻挡。
-
-標籤：中国、习近平、新年、中共二十一大、台湾、解放军、AI、人工智能、经济
-
-
----
-### 中国显示晶片龙头集创北方再闯科创板IPO
-
-*2027-01-01 16:16｜联合早报*
-
-时隔四年，中国显示晶片龙头集创北方再闯科创板首次公开募股（IPO），寻求募资50亿人民币（9.78亿新元）。
-
-综合上海证券报、中国科技新媒体芯智讯、第一财经等报道，上海证交所星期四（2026年12月31日）公告，正式受理北京集创北方科技股份有限公司（简称集创北方）二次冲刺科创板上市申请，拟募集资金50亿元人民币，保荐机构为中信建投证券。
-
-集创北方这次拟公开发行不超过7607.03万股，占发行后总股本的比例不低于10%、不超过15%。所募集资金主要用于人工智能（AI） SoC晶片、OLED显示驱动、车载显示晶片及下一代显示晶片研发与产业化项目。
-
-这是集创北方继2023年撤回科创板IPO申请后，再度向资本市场发起冲击。
-
-招股书显示，集创北方成立于2008年，专注于显示晶片的设计研发与销售，主要产品包括面板显示驱动晶片、LED显示驱动晶片及控制晶片、电源管理晶片、AI SoC晶片等，广泛用于智能手机、电视机、笔记本电脑、平板电脑、显示器、可穿戴设备、汽车及各类户内外LED显示屏。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f64600cada0149127be70a54b3addf01935744eeefbf68c007b1527dc98dfecd?w=800&ssl=1&quality=75"></div><p align="center"><em>上市财报需更新 长江存储科创板IPO中止审核</em></p>
-
-集创北方曾在2022年申报科创板，后受消费电子周期下行影响，在2023年主动撤回上市申请。
-
-標籤：中国科技企业、上市、科创板、财经看点
-
-
----
-### 中国大陆2026年电影总票房逾341亿人民币 同比下降逾三成
-
-*2027-01-01 16:05｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cbce97729f3a85267a64e7790f7badeb023bd25119a2ecbe96fa056a8dd1cc4a?w=800&ssl=1&quality=75"></div><p align="center"><em>中国官方公布数据显示，2026年中国大陆电影总票房为341.1亿元（人民币，下同，65.2亿新元），城市院线观影人次为8.69亿，相比2025年分别下降34%和30%。图为观众去年10月6日在江苏省海安市一家电影院入口处观看电影海报。 （新华社）</em></p>
-
-中国官方公布数据显示，2026年中国大陆电影总票房为341.1亿元（人民币，下同，65.2亿新元），城市院线观影人次为8.69亿，相比2025年分别下降34%和30%。
-
-据中新社报道，中国国家电影局星期五（1月1日）公布上述数据；其中，国产影片票房为254.16亿元，占比为74.51%。平均票价39.25元，为2021年以来最低票价。全年票房过亿元影片共45部，其中国产影片29部。全年共生产故事影片452部，影片总产量为699部。
-
-中国国家电影局2026年1月1日公布数据显示，2025年中国大陆年度总票房为518.32亿元，观影人次为12.38亿。相比之下，2026年票房仅达到2025年的66%，2026年观影人次仅达到2025年的70%。联合新闻网指出，查看近年票房，2026年还创下2022年以来、五年当中最低的纪录。
-
-《财新周刊》指出，2026年中国大陆影视行业在年初遭遇人工智能（AI）带来的严峻挑战，在年底直面市场萎缩。
-
-报道指出，因供给疲软，院线电影票房在春节、清明、端午、十一等节假日同比下滑，甚至部分重点档期票房体量倒退回10年前的水平。当时就有多名从业者预计，2026年总票房可能会以350亿元以下的水平收官，处于近五年低位。2027年春节过后，电影市场很可能因持续缺少商业大片而增长乏力。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/59890b51976c9d5940c2da09d9369cf011d47b964af4fdee3306c0194755857b?w=800&ssl=1&quality=75"></div><p align="center"><em>中国电影国庆档收官 票房大降国产片占比近八成</em></p>
-
-中国国家电影局星期五公布的2026年数据也显示，中国大陆全年城市院线净增银幕数2886块，银幕总数达到9万6073块。全国共有开展电影公益放映的农村数字电影院线263条，放映队4.7万个。全年开展电影公益放映784万场，其中故事影片放映493万场，科教影片放映286万场；观影人次约3.33亿。
-
-2026年年度票房前五名分别为《飞驰人生3》《欢迎来龙餐馆》《功夫女足》《八仙！》《给阿嬷的情书》，票房均在20亿元以上。
-
-票房榜前十名的影片中，国产片占据八席，进口片占据两席。其中，《功夫女足》和《给阿嬷的情书》在华南地区表现亮眼，票房占比都在20%以上，也带动了华南地区年度票房占比达到近六年最高。
-
-標籤：中国电影、中国消费市场
-
-
----
-### 重庆汽车坠崖致二死三伤
-
-*2027-01-01 15:29｜联合早报*
-
-中国重庆市官方通报，当地发生一起汽车坠崖事故，造成两人遇难、三人受伤。
-
-新华社星期五（2027年1月1日）引述重庆市巫溪县相关部门报道，巫溪县宁厂镇当天上午8时许发生一起小轿车坠崖事故，已致两人死亡，三人受伤。伤员救治、事故调查等工作目前正在进行中。
-
-中国浙江省杭州市星期一（2026年12月28日）发生交通事故，一辆私家车在闹市区全速冲向正在过马路的人群，造成多人受伤，肇事司机已被控制。
-
-杭州交警当天通报，目前伤员在全力救治中，其中两人伤势较重。肇事车辆司机是一名25岁男子，已被警方控制，排除酒驾嫌疑，事故原因在进一步调查中。
-
-標籤：重庆、汽车
-
-
----
-### 元旦升旗典礼与赖清德零互动 郑丽文：愿再伸友善橄榄枝
-
-*2027-01-01 15:22｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/368a7b05e118da07be85ae0b881b5b80f12cd83af7905af27e9074105f8bb0a9?w=800&ssl=1&quality=75"></div><p align="center"><em>台湾在野的中国国民党主席郑丽文（中）星期五（1月1日）在国民党中央党部前参加元旦升旗典礼，致词时许下八个新年愿望。 （自由时报）</em></p>
-
-台湾总统赖清德星期五（1月1日）出席在总统府举行的元旦升旗典礼，期间与在野的中国国民党主席郑丽文零互动。郑丽文则说，自上任以来多次公开向赖清德传达意愿盼能对话，她并愿再次伸出最友善的橄榄枝，张开双手，共同承担起台湾的未来。
-
-据联合新闻网报道，赖清德、台湾行政院长卓荣泰、立法院长韩国瑜、郑丽文等人共同出席元旦升旗典礼。赖清德到场后与韩国瑜握手寒暄，而由于郑丽文所处位置较远，两人现场零互动。
-
-郑丽文同日在国民党中央党部前参加元旦升旗典礼，致词时则许下八个新年愿望。第一，盼在台湾，法律之前人人平等。司法应超然、独立，守护公理、正义，而不是沦为执政者的打手，检调没有选择性办案，不带政党色彩，还给台湾公平、干净的参政空间。
-
-她指出，过去这一年，司法对在野力量的追杀、打击、压迫，已到了毫不遮掩的粗暴程度。盼民主的最后一道防线，在法律之前，每一个人都受到平等的保障。
-
-第二，盼正义不再辜负为台湾牺牲的人。郑丽文提到台南杀警案，指凶手到二审改判无期徒刑，家属悲痛无语问苍天。她问，这两条人命，到底在司法的天平上有多少重量？
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/decc28fd8cfc0da3e1df9cf79c5e0ff38463738eb9a0d4c738477cd3924825c9?w=800&ssl=1&quality=75"></div><p align="center"><em>赖清德：特朗普签署《豪猪法案》证明台美关系持续强韧</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cb1fadde7d587c70e2c5342f6aa700b6b2083a7a9b49ac301c68a9e9661023a8?w=800&ssl=1&quality=75"></div><p align="center"><em>赖清德新年谈话：香港经验告诉台湾 和平不能只靠一纸协定</em></p>
-
-郑丽文并盼能保护警察，照顾遗属，重视被害者的人权。当要求警察在危险面前，不顾自己的生命保护人民时，政府也要在他们牺牲时，站在他们的背后，成为最大支柱，而不是忘了他们。
-
-第三，郑丽文表示愿朝野共同守护“中华民国宪法”，并指这才是团结台湾最大的共识跟基石。她称，执政党在过去这一年，11次对立法院所通过三读的法案不予副署，严重破坏宪政秩序。盼回归宪法，巩固台湾得来不易的民主成就，不要掏空台湾的民主。
-
-第四，郑丽文表示希望台湾用电无虞，迈向零碳家园，将水库里头的光电板通通拆干净，还安全、放心的饮水环境。
-
-第五，郑丽文表示希望在台湾，媒体守护真相，做人民的耳目，千万不要沦为统治者的传声筒，成为特定人士的放话工具，沦为抹黑、造谣在野势力的工具。
-
-第六，郑丽文指出，今年是两岸开放探亲40年，愿两岸在今年能恢复正常的交流往来，台湾的观光服务业也能重新振兴。
-
-她还希望今年两岸能够赶快恢复还没有复航的客运航点，让旅行团双向自由往来，赶紧重新开放两岸的观光、各项的交流，为台湾奄奄一息的服务业注入活水，让很多人已丢掉的饭碗，能够重新捧起来变成金饭碗。
-
-第七，郑丽文表示希望朝野和解、放下成见，为台湾的未来团结努力。她指出，自上任以来，多次公开诚挚向赖清德传达，希望能见面、交流、对话。
-
-郑丽文认为，长期累积的敌意、对立，已让台湾民主内耗，建设发展裹足不前，累积非常多恶意，这些对台湾未来没有帮助。
-
-郑丽文说，相信这是台湾人共同愿望：停止恶斗、停止内耗，理性对话、善意交流，化解歧见。不管是从台湾安全、经济发展、教育、人工智能（AI）时代考验，还是青年未来等，种种问题都有待朝野合作努力，台湾不能原地踏步、实质倒退。
-
-她并表示再次伸出最友善的橄榄枝，张开双手，共同承担起台湾的未来。希望能共同为台湾种种艰困的挑战，提出跨党派、跨世代的解决方案。
-
-第八，郑丽文表示希望台海长久和平，希望世界不再有战争。
-
-標籤：郑丽文、国民党、赖清德、民进党、两岸关系
-
-
----
-### 澳门去年博彩收入增幅创疫情后新低
-
-*2027-01-01 15:06｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6c6e8d8c18a5f919d52273c8183a90802a247cea2905717bc4331f43806221df?w=800&ssl=1&quality=75"></div>
-
-澳门博彩业复苏势头放缓，2026年全年博彩收入仅微增0.1%，增幅为冠病疫情结束以来最低。图为在澳门举行的亚洲国际博彩博览会上展出的轮盘赌装置。 （法新社档案照片）
-
-全球最大博彩中心澳门的博彩业复苏势头放缓，2026年全年博彩收入仅微增0.1%，增幅为冠病疫情结束以来最低。
-
-澳门博彩监察协调局星期五（1月1日）公布的数据显示，澳门去年博彩毛收入达2476亿澳门元（399亿新元）。
-
-据法新社报道，这是澳门在冠病疫情后重新开放边境以来录得的最低年度增幅。澳门博彩收入在2023年、2024年和2025年分别增长333.8%、23.9%和9.1%。
-
-澳门六家博彩运营商的博彩收入去年12月同比下滑4.2%，至200亿澳门元，为连续第七个月同比下降。
-
-標籤：澳门、博彩、博彩业、财经看点
-
-
----
-### 比亚迪电子执行董事江向荣被刑事拘留
-
-*2027-01-01 14:45｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8187c9e9b75ad98b9fc5d633fa4a6b6ebced693e19149d6ef041dc77dc2acb08?w=800&ssl=1&quality=75"></div><p align="center"><em>中国电动车巨企比亚迪旗下子公司比亚迪电子执行董事江向荣被刑事拘留。图为比亚迪2026年10月在巴黎国际汽车展上的标志。 （路透社档案照）</em></p>
-
-中国电动车巨企比亚迪旗下子公司比亚迪电子通报，公司执行董事江向荣被刑事拘留。
-
-综合《中国基金报》、新黄河客户端和南方财经等报道，比亚迪电子星期四（2026年12月31日）晚间在港交所发布公告，董事会在星期三（2026年12月30日）获悉，公司执行董事、提名委员会成员、战略及可持续发展委员会成员江向荣目前被中国公安机关刑事拘留。董事会理解，有关当局正进行调查，江向荣将就该事宜寻求法律意见。
-
-公告指出，根据董事会目前掌握的资料，该事宜不涉及公司或其任何附属公司，也与集团运营、业务活动或财务事务无关。董事会预计该事宜不会对集团运营或财务状况产生任何重大不利影响。
-
-公告称，鉴于江向荣因刑事拘留无法履行职务，比亚迪电子董事会星期四决议暂停其作为公司执行董事及提名委员会、战略及可持续发展委员会成员的所有行政及执行职务与权力，即时生效，直至另行通知。
-
-公开信息显示，江向荣生于1977年，1999年毕业于复旦大学应用化学专业，同年7月加入深圳市比亚迪实业有限公司（后更名为比亚迪股份有限公司），历任工厂厂长、技术开发中心总经理、第一事业部总经理等职务，2019年6月获委任为比亚迪电子执行董事。
-
-比亚迪电子2025年年报显示，江向荣还兼任公司首席运营官、比亚迪副总裁，当年薪酬总额为910.3万元人民币（178万新元），较上年增长40.63%。
-
-比亚迪电子2007年12月20日在香港上市，控股股东为比亚迪股份有限公司，比亚迪电子已发展成为全球领先的高科技创新产品提供商。
-
-比亚迪电子业务涉及智能手机、电脑、新能源汽车、AI算力基础设施、智能家居、游戏硬件、无人机、3D打印机、物联网、机器人、通信设备等领域。
-
-截至2026年12月31日收盘，比亚迪电子股价报每股17.96港元（2.99新元），总市值为404.70亿港元。该股2026年累计下跌超46%。
-
-標籤：财经看点、比亚迪、中国、电动汽车
-
-
----
-### 上市财报需更新 长江存储科创板IPO中止审核
-
-*2027-01-01 14:00｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/26f20c0ae4eb3969efdcc0f5376085af92472ed7c1d479cf3e2536fbb45ff288?w=800&ssl=1&quality=75"></div><p align="center"><em>由于上市财报有效期已过需更新，中国最大闪存制造商长江存储科创板首次公开募股（IPO）中止审核。图为长江存储（YMTC）标志。 （路透社档案照）</em></p>
-
-由于上市财报有效期已过需更新，中国最大闪存制造商长江存储科创板首次公开募股（IPO）中止审核。
-
-综合中国证券报和中国科技新媒体芯智讯报道，上海证交所官网星期四（2026年12月31日）晚间信息显示，长江存储控股股份有限公司首次公开发行股票并在科创板上市的审核状态已变更为“中止”，原因是发行上市申请文件中记载的财务资料已过有效期，需要补充提交。
-
-业内人士称，IPO审核中因财务资料有效期届满而引发的审核状态更新，属于注册制为保障信息披露时效性而设置的程序性安排，与审核终止存在本质区别，属于常规操作。企业完成最新财务资料的补充更新并再次报送后，审核流程将随之恢复。
-
-根据中国证监会《首次公开发行股票注册管理办法》相关规定，招股说明书引用的经审计财务报表有效期为六个月，特殊情况下可适当延长，但至多不超过三个月。
-
-长江存储此前提交的招股说明书中，最近一期经审计财务报表的截止日为2026年3月31日。因此，即便按照最长九个月的有效期计算，其财务资料也将于2026年12月31日到期。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3315c0881d663f9bb463dd7b7c286ebdbb3ec71900b0fa1b670ae4c17292267d?w=800&ssl=1&quality=75"></div><p align="center"><em>报告：长江存储市占率首次跻身全球前三</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f64600cada0149127be70a54b3addf01935744eeefbf68c007b1527dc98dfecd?w=800&ssl=1&quality=75"></div><p align="center"><em>长江存储据报仍推进上市 最早明年首季登陆科创板</em></p>
-
-根据上交所《股票发行上市审核规则》，因财务资料过期而中止审核的企业，应在中止审核后三个月内补充提交有效文件，经上交所审核确认后，即可恢复发行上市审核。
-
-2026年5月19日，长江存储正式启动上市辅导，8月19日辅导状态变更为“辅导验收”。8月21日，其科创板IPO申请正式获得上交所受理，随后在9月3日进入问询阶段，拟募资330亿元人民币（64亿新元），联席保荐机构为中信证券和中信建投。
-
-標籤：中国科技企业、科创板、上市、财经看点
-
-
----
-### 赖重申两岸互不隶属 赵少康：台湾无追求独立的必要与权利
-
-*2027-01-01 13:34｜联合早报*
-
-台湾总统赖清德在新年谈话中重申“中华民国和中华人民共和国互不隶属”后，国民党籍资深媒体人赵少康认为，“互不隶属”有挑衅和独立的意味，并称台湾人民有权追求自由、民主与人权，但没有追求独立的必要与权利。
-
-赖清德星期五（1月1日）发表新年谈话时，重申“中华民国和中华人民共和国互不隶属”，并称台湾人民有权利追求自由、民主与人权的生活方式，这不应该被视为挑衅。
-
-综合台湾《联合报》和ETtoday新闻云报道，赵少康同日受访时说，这是赖清德新年谈话中最重要的一段话，但“互不隶属”有挑衅和独立的意味，不如改称：“孙中山先生历经艰难创立的中华民国比中华人民共和国早了38年，中国大陆应该正视、尊重中华民国存在的事实。”
-
-赵少康认为，这样的表述比“互不隶属”更好，也是北京无法否认的事实。他说，“中华民国本来就是亚洲第一个独立的民主共和国”，台湾人民当然有权利追求自由、民主与人权的生活方式，但没有追求独立的必要与权利。
-
-赵少康指出，追求台湾独立只会带来战争与毁灭，并批评民进党借此煽动民粹、骗取选票，是最没有道德、最可恶，也最不负责任的做法。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cb1fadde7d587c70e2c5342f6aa700b6b2083a7a9b49ac301c68a9e9661023a8?w=800&ssl=1&quality=75"></div><p align="center"><em>赖清德新年谈话：香港经验告诉台湾 和平不能只靠一纸协定</em></p>
-
-赵少康也批评国民党内有一小群“脑筋不清”的人，“就是莫名其妙的混球；接受中共统治就是消灭中华民国，就是孙中山的叛徒”。他还说：“捍卫中华民国主权是我们的DNA，我们的使命。”
-
-標籤：台湾政治、赖清德、赵少康、国民党、民进党
-
-
----
-### 李家超：香港将总结回归30年来“一国两制”宝贵经验
-
-*2027-01-01 13:03｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5526010e03b5d7e030d7ebe60342f54b8a55cc7bff2c214a0bd6434d3edcb0ba?w=800&ssl=1&quality=75"></div><p align="center"><em>香港特首李家超在新年贺词中说，今年是香港特别行政区成立30周年，港府将借此机会回顾和总结香港回归以来“一国两制”下的成就与宝贵经验，“向世界讲好香港故事”。图为李家超去年12月21日赴北京述职时见媒体。 （中新社）</em></p>
-
-香港特首李家超在新年贺词中说，今年是香港特别行政区成立30周年，港府将借此机会回顾和总结香港回归以来“一国两制”下的成就与宝贵经验，“向世界讲好香港故事”。
-
-据香港政府新闻网，李家超星期四（12月31日）发表视频致辞时说，香港经济稳步向好，受惠于人工智能相关投资与贸易，首三季实质经济同比增长5.1%，为五年来同期最快，全年经济增长预测达4.8%。
-
-民生方面，随着公屋加快兴建及简约公屋供应充足，公屋综合轮候时间降至4.4年，创10年新低。宏福苑火灾发生后，港府全力支援受影响居民，并协助居民陆续迁入新居。
-
-李家超说，香港在历经考验中积累经验、不断成长，未来将更有信心与决心向前迈进。港府将把握香港回归30周年这一具有重大意义的时刻，总结“一国两制”实践经验，同时推进香港第一个五年规划各项目标落实到位。
-
-李家超星期五（1月1日）在脸书发文说，中国国家主席习近平发表新年贺词，称“祖国是港澳长期繁荣稳定的坚实依托”。李家超说，习近平的新年贺词表达了国家对港澳的关心和支持，激励香港继续努力奋进，让他深受鼓舞。
-
-他指出，回归30年来，“一国两制”在香港的实践取得举世公认的成功。香港国际金融、航运、贸易中心和国际航空枢纽地位巩固提升，法治环境和营商环境持续优化，国际影响力进一步扩大。
-
-李家超说，2027年对香港而言意义非凡，不仅是香港回归30周年，也是本届特区政府任期的收官之年，更是全面推进香港第一个五年规划、更好对接国家“十五五”规划的关键之年。
-
-他强调，“一国两制”是香港保持长期繁荣稳定的最佳制度安排，过去的宝贵实践经验，更加增强推动“一国两制”行稳致远的自信。港府将继续坚定不移贯彻“一国两制”方针，统筹发展与安全，落实“爱国者治港”原则，同时发挥香港独特优势，持续深化改革，让市民共享发展红利。
-
-李家超还说，港府将携手社会各界筹办一系列庆祝香港回归30周年的活动，并加强爱国主义教育，让市民在欢庆回归的同时，加深对国家和香港历史与发展的认识。港府也将持续向国际社会讲好国家故事和香港故事，展现“一国两制”成功实践的成就，以及香港在国家“十五五”规划下的庞大发展机遇。
-
-標籤：香港、李家超
-
-
----
-### 解放军报：新一年坚定灵活开展军事斗争
-
-*2027-01-01 12:24｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=800&ssl=1&quality=75"></div>
-
-今年是中国人民解放军建军100周年，《解放军报》元旦发表社论称，要全面推进政治建军、改革强军、科技强军、人才强军、依法治军，如期实现建军一百年奋斗目标，并在新的一年坚定灵活开展军事斗争，以更强大的能力、更可靠的手段捍卫国家主权、安全、发展利益。
-
-《解放军报》星期五（1月1日）发表题为《奋力实现建军一百年奋斗目标 开创国防和军队现代化新局面——元旦献词》的社论。
-
-文章称，过去的一年，全军毫不动摇坚持和加强中共对军队的绝对领导，聚焦如期实现建军一百年奋斗目标，坚持以政治建军为引领，开展树立和践行正确政绩观学习教育，举办全军高级干部培训班，深化思想整风、推进政治整训，推动党的领导和党的建设、军事斗争、练兵备战、规划建设、军事治理等取得新的重要进展，组织实战化演训活动和中外联演联训，有效应对各种风险挑战，积极参与抢险救灾工作。
-
-文章指出，新的一年，全军要全面落实新时代政治建军方略，巩固中共对军队绝对领导根本优势，坚定不移、持之以恒推进全面从严治党、全面从严治军，把政治整训融入日常、抓在经常，锻造对党忠诚的政治灵魂，打牢听党话、跟党走的思想根基，坚决听从党中央、中央军委和中共总书记、中央军委主席习近平指挥。
-
-文章也要求，全面提高备战打仗能力，紧盯科技之变、战争之变、对手之变，扎实推进实战化军事训练，加快先进战斗力建设，加强作战能力体系集成，推进新域新质作战力量规模化、实战化、体系化发展，加强传统作战力量和手段升级改造，坚定灵活开展军事斗争，以更强大的能力、更可靠的手段捍卫国家主权、安全、发展利益。聚力推动高质量发展，抓好军队建设“十五五”规划执行，坚持走高效益、低成本、可持续发展路子，加快军事理论、军队组织形态、军事人员、武器装备和军事治理现代化，加紧国防科技创新和先进技术转化，逐步构建智能化军事体系，巩固提高一体化国家战略体系和能力，着力提高国防和军队现代化质量效益。
-
-文章最后呼吁，全面推进政治建军、改革强军、科技强军、人才强军、依法治军，高质量推进国防和军队现代化，如期实现建军一百年奋斗目标，加快把人民军队建成世界一流军队，“为全面建成社会主义现代化强国、以中国式现代化全面推进中华民族伟大复兴提供坚强战略支撑”。
-
-標籤：解放军、中国军方
-
-
----
 ### 印度克什米尔地区村落上周日雪崩30死26人仍受困
 
 *2027-01-01 14:19｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/744e3a393da847864b52aa8bf3c137cc0b77588d8f244237985d339cf192b03f?w=800&ssl=1&quality=75"></div><p align="center"><em>印度克什米尔地区正遭遇半个多世纪以来最严重的冬季风暴。一个村落上周日遭遇雪崩，拯救队连日冒着大风雪搜救，至今仍有至少26人受困。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F744e3a393da847864b52aa8bf3c137cc0b77588d8f244237985d339cf192b03f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>印度克什米尔地区正遭遇半个多世纪以来最严重的冬季风暴。一个村落上周日遭遇雪崩，拯救队连日冒着大风雪搜救，至今仍有至少26人受困。 （路透社）</em></p>
 
 印度政府星期五透露，在印度控制的克什米尔地区一个村庄在上周日（2026年12月27日）遭遇雪崩，紧急救援队连夜作业，已找到41具遗体，至少仍有13名当地居民被困。
 
@@ -3272,9 +3342,9 @@ Plaud发言人星期五（1月1日）向《联合早报》证实发生上述网�
 
 印度陆军星期五稍早前在一份声明中说：“据初步评估，事发区域约有163人，其中107人已获救。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e6623b7196eab9c9e1519640be6fcb81189570ec92e26d4eaeef9552d39098e6?w=800&ssl=1&quality=75"></div><p align="center"><em>应对AI网络威胁 印度央行促银行模拟黑客攻击</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe6623b7196eab9c9e1519640be6fcb81189570ec92e26d4eaeef9552d39098e6&q=75"></div><p align="center"><em>应对AI网络威胁 印度央行促银行模拟黑客攻击</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/65a7bf5408d51dd7c1501826c54c4509a13b6841b359174cbfd549a76ad6be6e?w=800&ssl=1&quality=75"></div><p align="center"><em>印控克什米尔地区发生雪崩致65人死亡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F65a7bf5408d51dd7c1501826c54c4509a13b6841b359174cbfd549a76ad6be6e&q=75"></div><p align="center"><em>印控克什米尔地区发生雪崩致65人死亡</em></p>
 
 印度国防部说，空军、陆军和当地救援人员已部署至现场，“正在昼夜不停开展救援和清雪作业”。
 
@@ -3292,7 +3362,7 @@ Plaud发言人星期五（1月1日）向《联合早报》证实发生上述网�
 
 *2027-01-01 13:57｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bc0eea88887fb1cd3f8bb13ab73f2a665539617ccf0bfeff9758a9bf3599c631?w=800&ssl=1&quality=75"></div><p align="center"><em>美国环保署署长泽尔丁将兼任驻联合国代理大使。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbc0eea88887fb1cd3f8bb13ab73f2a665539617ccf0bfeff9758a9bf3599c631%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国环保署署长泽尔丁将兼任驻联合国代理大使。 （法新社）</em></p>
 
 美国总统特朗普委任环境保护署署长泽尔丁（Lee Zeldin）出任美国驻联合国代理大使，并继续兼任原有职位。
 
@@ -3304,9 +3374,9 @@ Plaud发言人星期五（1月1日）向《联合早报》证实发生上述网�
 
 据熟悉相关过程的联合国专家和外交官称，华盛顿的声音此前时而缺席，时而令其他安理会成员感到困惑；如今，要在各方之间找到折中人选，美国的立场至关重要。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a61e73b4d1f98c2146fb2fc7c7234437bde30c4aaaad89904ff4ade042039356?w=800&ssl=1&quality=75"></div><p align="center"><em>美驻联合国大使暗示美国或循委内瑞拉模式干预古巴</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa61e73b4d1f98c2146fb2fc7c7234437bde30c4aaaad89904ff4ade042039356&q=75"></div><p align="center"><em>美驻联合国大使暗示美国或循委内瑞拉模式干预古巴</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/92df5b4395070e513fc02babc21663d64f79ca11262bc587265b29fbc69fe33d?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普指伊万卡或任美常驻联合国代表 本人否认</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F92df5b4395070e513fc02babc21663d64f79ca11262bc587265b29fbc69fe33d&q=75"></div><p align="center"><em>特朗普指伊万卡或任美常驻联合国代表 本人否认</em></p>
 
 未来两个月，联合国的运作将由看守秘书长波拉德（Catherine Pollard）主掌。她长期在联合国任职，是预算和管理专家，曾协助联合国应对美国一系列预算削减，以及退出数十个联合国机构所带来的冲击。
 
@@ -3318,7 +3388,7 @@ Plaud发言人星期五（1月1日）向《联合早报》证实发生上述网�
 
 *2027-01-01 13:11｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/263ba9246162a5b3182e712b005e81808f496ace78c3f5e53595a1f127097dd3?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F263ba9246162a5b3182e712b005e81808f496ace78c3f5e53595a1f127097dd3%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 特朗普周四在海湖庄园举办须付费入场的跨年派对，据报门票收入可能为他赚进270万美元（约352万新元）。 （路透社）
 
@@ -3332,9 +3402,9 @@ Plaud发言人星期五（1月1日）向《联合早报》证实发生上述网�
 
 在特朗普表态前数小时，一名美国官员回应法新社，在全球迎接新年之际，美国并未在12月31日夜间对伊朗发动袭击。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cc3be398e879c2000e234b145be1b1be1eb9013565bcd1a563ab2c9af13ef884?w=800&ssl=1&quality=75"></div><p align="center"><em>美媒：特朗普与高层密商重新打击伊朗</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcc3be398e879c2000e234b145be1b1be1eb9013565bcd1a563ab2c9af13ef884&q=75"></div><p align="center"><em>美媒：特朗普与高层密商重新打击伊朗</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0c86bfb6e6bf4d1207ccd16feee15bab1f8d3365c5dbd458ee82f4bd9fc6dd40?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普：卡斯特罗家族成员应该会离开古巴</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0c86bfb6e6bf4d1207ccd16feee15bab1f8d3365c5dbd458ee82f4bd9fc6dd40&q=75"></div><p align="center"><em>特朗普：卡斯特罗家族成员应该会离开古巴</em></p>
 
 《纽约时报》、Axios和《华尔街日报》此前报道，特朗普正考虑对伊朗发动新一轮大规模空袭，并于12月30日在海湖庄园召集国家安全团队开会讨论伊朗问题。
 
@@ -3348,7 +3418,7 @@ Plaud发言人星期五（1月1日）向《联合早报》证实发生上述网�
 
 *2027-01-01 13:08｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/18ec9540bda0fdea99c554d730ab4e60d946d10f28d3e38fe482ab6b43013cb1?w=800&ssl=1&quality=75"></div><p align="center"><em>美国加利福尼亚州州长纽森要为该州所有死刑重犯减刑的请求，被加州最高法院驳回。纽森将于1月4日结束州长任期。美国舆论普遍预测他过后将投入总统选战。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F18ec9540bda0fdea99c554d730ab4e60d946d10f28d3e38fe482ab6b43013cb1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国加利福尼亚州州长纽森要为该州所有死刑重犯减刑的请求，被加州最高法院驳回。纽森将于1月4日结束州长任期。美国舆论普遍预测他过后将投入总统选战。 （路透社）</em></p>
 
 美国加利福尼亚州州长纽森要为该州所有死刑重犯减刑的请求，被加州最高法院驳回。
 
@@ -3360,9 +3430,9 @@ Plaud发言人星期五（1月1日）向《联合早报》证实发生上述网�
 
 信函称，最高法院通常有七名大法官，但目前一个席位空缺，另有一名大法官回避此案。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cf44a5f4ed417c27ea653a244747d300c6bdfffc07776bae8d60e08146163e7e?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普签署航空安全法案 强制客机配备防撞监测系统</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf44a5f4ed417c27ea653a244747d300c6bdfffc07776bae8d60e08146163e7e&q=75"></div><p align="center"><em>特朗普签署航空安全法案 强制客机配备防撞监测系统</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/aafeb60b76cb6064a9d7beb33132ec2f382d3a2944fbbd6b99fe6705705d8098?w=800&ssl=1&quality=75"></div><p align="center"><em>社媒巨头阻挠失败 美国加州防儿童沉迷法将生效</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faafeb60b76cb6064a9d7beb33132ec2f382d3a2944fbbd6b99fe6705705d8098&q=75"></div><p align="center"><em>社媒巨头阻挠失败 美国加州防儿童沉迷法将生效</em></p>
 
 首席大法官格雷罗写道：“对于请求中所列的二度被判重罪者，按加州宪法所要求，本院不接受州长减刑的建议。”
 
@@ -3378,7 +3448,7 @@ Plaud发言人星期五（1月1日）向《联合早报》证实发生上述网�
 
 *2027-01-01 13:04｜海珂娴*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/782c1cb6bfa173d535c58168cb551e3a9f3a01d458b5ec80e5c3789392d09d51?w=800&ssl=1&quality=75"></div><p align="center"><em>汪滔曾就读于美国顶尖学府麻省理工学院，19岁辍学创业，与美籍华裔工程师郭如意联合创立Scale AI，25岁时净资产达到10亿美元，成为全球最年轻的亿万富翁，2023年入选《福布斯》杂志年度亿万富豪榜名单，并登上期刊封面。 （取自汪滔X账号@alexandr_wang）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F782c1cb6bfa173d535c58168cb551e3a9f3a01d458b5ec80e5c3789392d09d51%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>汪滔曾就读于美国顶尖学府麻省理工学院，19岁辍学创业，与美籍华裔工程师郭如意联合创立Scale AI，25岁时净资产达到10亿美元，成为全球最年轻的亿万富翁，2023年入选《福布斯》杂志年度亿万富豪榜名单，并登上期刊封面。 （取自汪滔X账号@alexandr_wang）</em></p>
 
 “我们都得承认，人工智能（AI）在赚钱这件事上显然会比我们更强。我们简直就是蠢货，人类太笨了。”
 
@@ -3392,9 +3462,9 @@ Hey everyone, I apologize for language I used at a private event last summer. It
 
 在会上采访汪滔的风险投资机构Greenoaks Capital创办人梅塔（Neil Mehta），也通过公司传播负责人发声，为汪滔背书。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b4978bae34570fb41ed01924e92b071f8cf00dea51d23037502a36d655974a5f?w=800&ssl=1&quality=75"></div><p align="center"><em>谷歌两款AI模型代码被盗 全球AI安全警钟再响</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb4978bae34570fb41ed01924e92b071f8cf00dea51d23037502a36d655974a5f&q=75"></div><p align="center"><em>谷歌两款AI模型代码被盗 全球AI安全警钟再响</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b2d0f4a639885a1f5dceba76b937c6db1770762e96d6a17b8cb5929119f581ea?w=800&ssl=1&quality=75"></div><p align="center"><em>挑战商业情报共享禁令 美情报机构据报联手AI巨头抗衡中国</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb2d0f4a639885a1f5dceba76b937c6db1770762e96d6a17b8cb5929119f581ea&q=75"></div><p align="center"><em>挑战商业情报共享禁令 美情报机构据报联手AI巨头抗衡中国</em></p>
 
 公关声明强调，汪滔的激进发言，是为了激发与会者对“蓄意挑衅和假设性结果”的讨论思维，促使AI创业者“针对AI可能对工作和社会产生的影响，进行批判思考”。
 
@@ -3420,7 +3490,7 @@ Meta官网信息显示，在汪滔带领下，Scale AI的估值增至近290亿�
 
 他在道歉声明中检讨自己“愚蠢”，但公众的愤怒实际上反映出人们对AI急速扩张的恐慌，以及对科技巨擘吸引大量AI投资却无法满足社会福祉的怨言。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/58e79dbef315f33fdeba1d416d628d842915c46970489bb5ac8f5d18f627bd17?w=800&ssl=1&quality=75"></div><p align="center"><em>推出AI助手Muse，以及一系列相关模型，与其他科技巨头竞争行业领先地位。图为Muse的图标。（路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F58e79dbef315f33fdeba1d416d628d842915c46970489bb5ac8f5d18f627bd17&q=75"></div><p align="center"><em>推出AI助手Muse，以及一系列相关模型，与其他科技巨头竞争行业领先地位。图为Muse的图标。（路透社档案照片）</em></p>
 
 公众的不满，也与AI带来的其他问题有关。尽管发生一系列波及政府和私营企业的涉AI网络袭击事件，AI还助长更多谣言和错误信息大肆传播、扰乱人们的视听与判断，各大企业却未因此停下脚步。它们一边声称要反思漏洞，一边加大AI研发投入。
 
@@ -3430,7 +3500,7 @@ AI红利的分配也不均衡，真正吃到AI红利的人，仅占社会一小�
 
 咨询公司麦肯锡2026年8月的报告显示，在人工智能代理（AI agents）的规模化应用方面，大型企业明显领先于较小型企业。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6b5ea57c8c466b1397ec83f036e8fc7ad04a8c4e07c3d743e552caa15dc7ae3a?w=800&ssl=1&quality=75"></div><p align="center"><em>美国大量民众反对各地兴建支持AI运作的数据中心。图为10月4日，内华达州州长候选人福特（Aaron Ford）就数据中心问题，向博尔德城社区居民发表讲话。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6b5ea57c8c466b1397ec83f036e8fc7ad04a8c4e07c3d743e552caa15dc7ae3a&q=75"></div><p align="center"><em>美国大量民众反对各地兴建支持AI运作的数据中心。图为10月4日，内华达州州长候选人福特（Aaron Ford）就数据中心问题，向博尔德城社区居民发表讲话。（路透社）</em></p>
 
 另据经济合作组织（OECD）12月11日发布的报告，虽然大多数经合组织国家成年人使用生成式AI十分普遍，比率高达60%至75%，但平均只有6%的成年人每天在工作中使用AI，在职受访者中也只有20%将AI用于核心工作。
 
@@ -3450,7 +3520,7 @@ AI红利的分配也不均衡，真正吃到AI红利的人，仅占社会一小�
 
 *2027-01-01 12:50｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c9e33471434362d9d5323235f1ac14e3b7180fa4321b5ac59ba2c5ad95aaad17?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc9e33471434362d9d5323235f1ac14e3b7180fa4321b5ac59ba2c5ad95aaad17%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 法国北部在新年前夕一场新年营火活动发生爆炸，造成23人受伤，其中六人伤势严重。图为法国消防部门的紧急求助电话号码“18”。 （法新社）
 
@@ -3472,7 +3542,7 @@ AI红利的分配也不均衡，真正吃到AI红利的人，仅占社会一小�
 
 *2027-01-01 11:29｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/43e42cfad96fa0471670216e0725f8dc28e21a8c64c3b576c4619721fb7aeb57?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普（左）星期四在第一夫人梅拉尼娅陪同下，步入海湖庄园参加跨年派对。他向记者说，长期主导古巴政局的卡斯特罗家族预计将选择离开。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F43e42cfad96fa0471670216e0725f8dc28e21a8c64c3b576c4619721fb7aeb57%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普（左）星期四在第一夫人梅拉尼娅陪同下，步入海湖庄园参加跨年派对。他向记者说，长期主导古巴政局的卡斯特罗家族预计将选择离开。 （路透社）</em></p>
 
 美国总统特朗普预计长期主导古巴政府的卡斯特罗家族将离开古巴。
 
@@ -3484,9 +3554,9 @@ AI红利的分配也不均衡，真正吃到AI红利的人，仅占社会一小�
 
 另一方面，针对美国正在考虑重新出手打击伊朗的报道，特朗普说，伊朗“胡作非为”，但美国“没有即将采取”的行动。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5034c176cc9d362bd6d34365228be73b25dcf999e6c504e0033ef4824b360524?w=800&ssl=1&quality=75"></div><p align="center"><em>美情报评估：特朗普虽加大施压 古巴政权仍稳固</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5034c176cc9d362bd6d34365228be73b25dcf999e6c504e0033ef4824b360524&q=75"></div><p align="center"><em>美情报评估：特朗普虽加大施压 古巴政权仍稳固</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9eb98fce0c7e5579cdbc69482507644793ae3a6585948ee3036bef2ef7698304?w=800&ssl=1&quality=75"></div><p align="center"><em>美国施压古巴结束共产党统治 古巴总统誓言绝不屈服</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9eb98fce0c7e5579cdbc69482507644793ae3a6585948ee3036bef2ef7698304&q=75"></div><p align="center"><em>美国施压古巴结束共产党统治 古巴总统誓言绝不屈服</em></p>
 
 美媒Axios与《纽约时报》引述消息报道，特朗普星期三（30日）在佛罗里达州海湖庄园与国家安全团队召开伊朗问题会议。 特朗普正考虑对伊朗发动新一轮军事打击，以迫使德黑兰重返谈判桌，不过他目前尚未作出最终决定。
 
@@ -3498,7 +3568,7 @@ AI红利的分配也不均衡，真正吃到AI红利的人，仅占社会一小�
 
 *2027-01-01 10:46｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/60b61ab8b0bcfed55e1dfded2168dcf93032a871d98033d358d191aaee51a0c3?w=800&ssl=1&quality=75"></div><p align="center"><em>受厄尔尼诺影响的一连串风暴在2026年最后一日导致美国加利福尼亚州暴雨成灾，洛杉矶河床水位暴涨泛滥成灾。气象预测警告，最严重的情况会在2027年来临的首几个小时发生。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F60b61ab8b0bcfed55e1dfded2168dcf93032a871d98033d358d191aaee51a0c3%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>受厄尔尼诺影响的一连串风暴在2026年最后一日导致美国加利福尼亚州暴雨成灾，洛杉矶河床水位暴涨泛滥成灾。气象预测警告，最严重的情况会在2027年来临的首几个小时发生。 （法新社）</em></p>
 
 受厄尔尼诺影响的一连串风暴在2026年最后一日导致美国加利福尼亚州暴雨成灾，甚至催生了一场龙卷风。气象预报警告，最恶劣的天气将在当地时间周四夜间至2027年最初几个小时内到来。
 
@@ -3510,9 +3580,9 @@ AI红利的分配也不均衡，真正吃到AI红利的人，仅占社会一小�
 
 美国国家气象局说，“这场重大而危险的风暴”，“主戏”要到夜间至元旦当天才会登场，并警告可能出现更多龙卷风、强降雨、雷电以及强劲且方向不定的大风。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/96c5d73a23f625ed11c0cdb28715e8d65cc0da92bf41cb8e988cb8364d3a3cdb?w=800&ssl=1&quality=75"></div><p align="center"><em>跨年极端天气：北美迎风暴 南美陷酷暑</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F96c5d73a23f625ed11c0cdb28715e8d65cc0da92bf41cb8e988cb8364d3a3cdb&q=75"></div><p align="center"><em>跨年极端天气：北美迎风暴 南美陷酷暑</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/003cde0085e5dc5d641b19571b3c9ec82110c00003cccd581c76b6f93a35b84f?w=800&ssl=1&quality=75"></div><p align="center"><em>告别动荡一年 全球迎接2027</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F003cde0085e5dc5d641b19571b3c9ec82110c00003cccd581c76b6f93a35b84f&q=75"></div><p align="center"><em>告别动荡一年 全球迎接2027</em></p>
 
 国家气象局对加州南部部分地区，发布了极少使用的最高级别山洪预警。
 
@@ -3534,7 +3604,7 @@ AI红利的分配也不均衡，真正吃到AI红利的人，仅占社会一小�
 
 *2027-01-01 10:11｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0d854c56d4e175f20fa5d377d228386ed8489f6c27084ffe0b2a3fbc11f4c76b?w=800&ssl=1&quality=75"></div><p align="center"><em>受AI投资推动晶片出口增长创记录，韩国12月出口同比增长逾一倍，推动全年增长以53年来最佳表现为2026年画下句点。图为釜山港口。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0d854c56d4e175f20fa5d377d228386ed8489f6c27084ffe0b2a3fbc11f4c76b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>受AI投资推动晶片出口增长创记录，韩国12月出口同比增长逾一倍，推动全年增长以53年来最佳表现为2026年画下句点。图为釜山港口。 （档案照片）</em></p>
 
 受人工智能（AI）投资推动晶片出口增长创记录，韩国12月出口同比增长逾一倍，超出市场预期，推动全年以53年来最佳表现为2026年画下句点。
 
@@ -3546,80 +3616,12 @@ AI红利的分配也不均衡，真正吃到AI红利的人，仅占社会一小�
 
 据贸易部数据，受AI基础设施投资需求及买家填补库存需求带动，上月的半导体出口激增258.5%，至744.5亿美元，创单月历史新高。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d41ef9f50741ea6fb456e72785988a2c8a92e2888125074f7362edfda52d77ac?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国国会批准扩大海军行动范围 靠近霍尔木兹海峡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd41ef9f50741ea6fb456e72785988a2c8a92e2888125074f7362edfda52d77ac&q=75"></div><p align="center"><em>韩国国会批准扩大海军行动范围 靠近霍尔木兹海峡</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/efb00a516b67e2188cd8397d7af1d737872c5d9a4c64ad6e7d38cf3d571b6a6b?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国出入境网站遭攻击 近40万外国人资料恐泄露</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fefb00a516b67e2188cd8397d7af1d737872c5d9a4c64ad6e7d38cf3d571b6a6b&q=75"></div><p align="center"><em>韩国出入境网站遭攻击 近40万外国人资料恐泄露</em></p>
 
 受AI服务器需求推动，计算机销售猛增421.9%；钢铁和机械出口也AI数据中心建设相关需求而上升。不过，由于存储晶片价格上涨抑制需求，显示面板和无线通信设备的出货量下滑。
 
 韩国财政部上月预测，随着出口和投资保持强劲、内需逐步复苏，韩国今年的增速将达到六年来最快水平。
 
 標籤：晶片、人工智能、出口、经济增长
-
-
----
-### 特朗普政府重启1950年代反共法令对付古巴政府支持者
-
-*2027-01-01 10:10｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b811a39d5f5daf12ab9b98e25cacb8cec49cb6178ba98be64dc93b7113b280de?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普周四宣布重新启用1950年代美国“红色恐慌”时期的反共法令，对付美国境内的古巴政府支持者。美国舆论担忧，他可能出于政治动机利用法令起诉反对他的左翼分子。 （路透社）</em></p>
-
-特朗普政府重新启用上世纪50年代美国“红色恐慌”（Red Scare）时期一部已有70年历史的反共立法，可能借此对付美国境内的古巴政府支持者。
-
-法新社报道，白宫于星期四（2026年12月31日）公布的总统备忘录称，司法部长应与其他高级官员协商，“确定参与共产主义古巴政权活动的个人和组织是否可能依据《共产党控制法》（Communist Control Act）承担责任”。
-
-备忘录并未具体说明哪些人可能成为打击对象，但最新动作可能加剧外界担忧，他或出于政治动机利用法令起诉反对他的左翼分子。
-
-《共产党控制法》于1954年冷战初期通过，宣布美国共产党为非法组织，并将加入“共产主义行动”组织的行为定为犯罪。有关法令的处罚机制与1950年《内安法令》挂钩，可判处最高五年监禁并处1万美元罚款。
-
-特朗普同天在自家社媒贴文称，他签署这项命令是“为了防止在美国境内活动的极端主义或煽动叛乱的组织，包括具有外国背景的组织，与古巴共产主义政权进行非法勾结，或非法企图以共产主义推翻美国政府体制”。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cc3be398e879c2000e234b145be1b1be1eb9013565bcd1a563ab2c9af13ef884?w=800&ssl=1&quality=75"></div><p align="center"><em>美媒：特朗普与高层密商重新打击伊朗</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/42d3857df750d8f3f080f988b11503a1e7ad5316c85acad30fd8b3657b83e8b4?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普将加拿大汽车关税从25%调高至35%</em></p>
-
-美国媒体此前已报道，特朗普政府正考虑动用这部1954年的法律，以回应美国民主社会主义者组织（Democratic Socialists of America）的一份声明。声明将美军星期一（2026年12月28日）对古巴的空袭称为“非法的战争行为”，还将古巴政府誉为“替代美国资本主义、帝国主义和新殖民主义的一个范例”。
-
-美国民主社会主义者的成员中不乏知名政界人士和特朗普的批评者，包括纽约市长马姆达尼和民主党众议员亚历山奥卡西奥-科尔特斯。
-
-標籤：古巴、特朗普政府
-
-
----
-### 疑似受美司法部调查中国籍女律师 否认涉及间谍活动
-
-*2027-01-01 09:23｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/844c3b0e48ce442624a3602f359b4c1c99795db52381dd9152473d9b8aea6237?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普（右）2026年12月15日在佛罗里达州多拉尔举行的G20峰会上，与中国国家主席习近平交谈。 （路透社档案照片）</em></p>
-
-据报涉及针对美国驻北京官员情报活动的中国籍女律师刘婷婷坚称，自己不是间谍，也从未利用她在美国律师事务所北京办公室的职位，与美国官员发展恋情以搜集情报。
-
-《纽约时报》星期四（2026年12月31日）报道，刘婷婷（Tingting Liu，音译）于当天在领英网页上贴文，否认涉及中美情报活动。她说：“至于我的个人生活，我曾有过的感情都是真诚的。”
-
-刘婷婷说：“我对交往过的人怀有极大的尊重与欣赏。看到自己的私生活被如此阴暗地重新解读，令人极为痛苦。我从未试图通过私人关系从任何人那里获取敏感信息，也从未试图要挟或施压于任何人。”
-
-《纽约时报》12月30日报道，美国司法部正在调查曾在美国伟凯律师事务所（WilmerHale）任职的刘婷婷，是否受中国情报部门指使，利用她在该所的职位与美国驻北京外交官发展性关系，从而对他们进行要挟。
-
-报道称，2024年联邦当局向伟凯通报刘婷婷与中国情报部门的关联后，伟凯迅速将她解雇，并开始配合司法部的调查。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/06b5136a16dc9f17ccc15784851260f5d93841c3e399cd60e1fdd63a3ef05cf3?w=800&ssl=1&quality=75"></div><p align="center"><em>美媒：司法部调查中国籍女律师涉驻北京美官员情报活动</em></p>
-
-据报，刘婷婷目前下落不明。她此前一直在新加坡为一家英国律师事务所工作。本周，她在新加坡的工作签证也被吊销。一名执法官员向《纽约时报》透露，她近期飞往泰国，但本周突然离开，可能前往中国。
-
-在领英的帖文中，刘婷婷没有谈及自己的行踪，但对有关她涉嫌为中国情报部门工作的报道予以强烈反驳。
-
-她说：“尤其令我心碎的是，中国职业女性的私生活竟可以如此轻易地被性化和政治化。”
-
-刘婷婷呼吁外界给予她“一点公平、一点同情，以及被推定无罪应有的尊严”。
-
-她说：“一个女人可以用半生时间求学、打拼事业、赢得同行的尊重，却几乎在一夜之间发现，她所有努力换来的一切，都被简化为一种极具侮辱性的刻板印象。”
-
-刘婷婷此前任职的新加坡罗夏信律师事务所（Stephenson Harwood）的同事，曾在领英帖文中标注她的个人页面，其中一些帖文还附有刘婷婷出席工作活动的照片。领英页面还显示，她曾点赞最早可追溯至七年前的帖文。
-
-刘婷婷在最新贴文中说：“一名中国女性肯定可以拥有成功的事业，对国际事务抱有知识上的兴趣，并爱上来自另一个国家的人，而这三者并不构成一场精心策划的情报行动。”
-
-她说：“我理解国家安全的重要性。我也希望，在两国关系日益紧张之际，我们能够记得，还有一些普通人，他们的生活、事业和家庭可能因这类指控而受到不可挽回的影响。”
-
-美国司法部 尚未宣布对刘婷婷提出任何指控。
-
-標籤：中美关系、间谍、情报

@@ -1,3 +1,47 @@
+### 中国将反制美汽车禁令 批美方做法“性质极其恶劣”
+
+*2027-01-01 20:13｜8world*
+
+摘要：中国批评美国禁止中国汽车在美销售是单边主义和保护主义，将采取坚决反制措施。
+
+美国总统特朗普30日签署《2026年网联汽车安全法案》，禁令至少持续至2042年。
+
+法案禁止进口、制造和销售与中国有关联的汽车，也禁止使用相关汽车技术。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fweb_3.png%3Fitok%3D6RT-rI8f&q=75"></div>
+
+准备装船出口的中国制造新型能源汽车。（图：法新社）
+
+针对美国禁止中国汽车在美销售，中国表示将采取坚决反制措施，并批评美方此举是典型的单边主义和保护主义措施， “ 性质极其恶劣 “ 。
+
+综合法新社和新华社报道，中国商务部发言人今天（ 1 日）就美国总统特朗普签署《 2026 年网联汽车安全法案》作出回应，表示中方将坚决采取反制措施，坚定维护国家主权、安全和发展利益，切实保护中国企业的正当权益。
+
+发言人没有透露反制措施的具体内容，仅表示中方将适时公布有关措施。
+
+发言人指出，中方坚决反对美国国会执意推动出台有关法案，并重申美方做法严重违反世贸组织最惠国待遇、国民待遇等基本原则， “ 性质极其恶劣 “ 。
+
+中国外交部发言人毛宁昨天（ 31 日）也表示，中方将坚定维护自身合法权益，但并未明确提及反制措施。
+
+据早前报道，美国总统特朗普星期三（ 30 日）签署法案，禁止中国汽车在美国市场销售，有关禁令将至少持续至 2042 年。
+
+该法案禁止进口、制造和销售与中国有关联的汽车，也禁止使用与中国有关联的汽车技术。
+
+有关法案于去年 12 月 17 日在美国国会获得两党压倒性支持通过。
+
+支持法案的人士认为，美国企业难以同价格较低、在海外市场日益受到欢迎的中国电动汽车和混合动力汽车竞争。
+
+尽管高额关税实际上已使中国进口汽车难以进入美国市场，但来自密歇根州等汽车工业重镇的国会议员仍认为，中国汽车一旦进入美国市场，将对当地汽车产业的生存构成威胁。
+
+此外，美国近期也公布一系列措施，旨在限制中国获取先进人工智能（ AI ）晶片及晶片制造设备。
+
+標籤：美国、United States、china 中国、汽车
+
+
+---
 ### 特斯拉第三代机器人展示球技 马斯克：自主运作并非预先编排
 
 *2027-01-01 19:33｜8world*
@@ -408,10 +452,6 @@ MHC至今未发现相关资料在暗网或公开网站流传的证据。公司�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fspore_counselling_centre_signage.jpeg%3Fitok%3DdBgeD2ID&q=75"></div>
-
-新加坡辅导中心使用的第三方预约平台Mindlistic发生网络安全事故。
-
 新加坡辅导中心使用的第三方预约平台Mindlistic发生网络安全事故，部分客户的个人资料及账户密码遭复制，少数客户的辅导会谈记录也外泄。中心还接获5万美元的勒索要求，但并未支付任何赎金。
 
 新加坡辅导中心（Singapore Counselling Centre，简称SCC）今天（1日）发布文告表示，Mindlistic平台在去年12月28日遭未经授权人士入侵，储存在系统内的资料也被复制。
@@ -552,42 +592,6 @@ Mindlistic已在去年12月30日向个人资料保护委员会（PDPC）及警�
 
 
 ---
-### 马国数码入境卡申报遇阻 旅客仍可通过其他渠道申报
-
-*2027-01-01 17:53｜8world*
-
-摘要：部分新加坡旅客转用马来西亚新版MyNIISe应用程序申报数码入境卡时遇到困难。
-
-马国当局表示，系统过渡期间，旅客仍可通过NIISe门户网站、移民局原有网站或旧版应用程序提交。
-
-旅客反映问题包括无法选择入境日期、扫描护照时应用程序关闭，以及无法注册账户。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fniise_reponse_to_mdac.jpg%3Fitok%3D85G44fRH&q=75"></div>
-
-马国当局宣布，系统过渡期间，旅客仍可通过原有网站和旧版应用程序提交数码入境卡。（图：facebook/NIISe）
-
-部分新加坡旅客在转用马来西亚新版MyNIISe应用程序期间遇到困难。马国当局表示，在系统过渡期间，旅客仍可通过网站和旧版应用程序提交数码入境卡（MDAC）。
-
-马来西亚国家综合移民系统（National Integrated Immigration System，简称NIISe）今天（1日）在Facebook页面发贴表示，当局了解旅客，尤其是新加坡公民，在转用新版MyNIISe应用程序期间所面对的困难。
-
-从今天起，旅客可通过NIISe门户网站或马国移民局原有网站提交数码入境卡。
-
-仍在使用旧版MyNIISe应用程序的旅客，也可继续通过该应用程序申报。
-
-当局感谢旅客的耐心、理解和配合，并表示将继续改善服务，让旅客出行更加顺畅。
-
-根据早前报道，《8视界新闻网》记者今天较早前在新山采访时发现，部分新加坡旅客使用MyNIISe应用程序申报时，遇到无法选择入境日期、扫描护照时应用程序突然关闭等问题，最终改用网页申报。也有旅客因无法完成申报而放弃填写，却仍顺利通关。
-
-记者亲身体验时 ，也遇到无法成功注册账户的问题，最终改用网页填写入境卡。
-
-標籤：MDAC、MyNIISe、入境、旅客、新马
-
-
----
 ### 骆建佑宣布二宝出生 不少网民留言送祝福
 
 *2027-01-01 17:11｜8world*
@@ -637,10 +641,6 @@ Mindlistic已在去年12月30日向个人资料保护委员会（PDPC）及警�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fwhatsapp_image_2027-01-01_at_4.50.51_pm.jpeg%3Fitok%3Db6ysWzcF&q=75"></div>
-
-祖尔凯里尔（Zulkhairil bin Zulhanif）（左）和达丽亚（Dahlia Syafiq Navaratnam）（右）在零时零分迎来宝宝扎比尔（Zaabir Zulkhairil）。（图：许凯菱）
 
 今天（1日）零时零分，正当大家欢庆2027年到来之际，一名男婴也迫不及待地来到这个世界，在国大医院顺利诞生成为元旦宝宝。对家人来说，这是一份别具意义的新年贺礼。
 
@@ -743,6 +743,42 @@ Mindlistic已在去年12月30日向个人资料保护委员会（PDPC）及警�
 储蓄银行也将在2月2日于富丽敦酒店举行纪念晚宴。酒店所在地原为邮政总局，也是储蓄银行的发源地。
 
 標籤：储蓄银行、星展集团、元旦宝宝、金条、POSB
+
+
+---
+### 马国数码入境卡申报遇阻 旅客仍可通过其他渠道申报
+
+*2027-01-01 17:53｜8world*
+
+摘要：部分新加坡旅客转用马来西亚新版MyNIISe应用程序申报数码入境卡时遇到困难。
+
+马国当局表示，系统过渡期间，旅客仍可通过NIISe门户网站、移民局原有网站或旧版应用程序提交。
+
+旅客反映问题包括无法选择入境日期、扫描护照时应用程序关闭，以及无法注册账户。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fniise_reponse_to_mdac.jpg%3Fitok%3D85G44fRH&q=75"></div>
+
+马国当局宣布，系统过渡期间，旅客仍可通过原有网站和旧版应用程序提交数码入境卡。（图：facebook/NIISe）
+
+部分新加坡旅客在转用马来西亚新版MyNIISe应用程序期间遇到困难。马国当局表示，在系统过渡期间，旅客仍可通过网站和旧版应用程序提交数码入境卡（MDAC）。
+
+马来西亚国家综合移民系统（National Integrated Immigration System，简称NIISe）今天（1日）在Facebook页面发贴表示，当局了解旅客，尤其是新加坡公民，在转用新版MyNIISe应用程序期间所面对的困难。
+
+从今天起，旅客可通过NIISe门户网站或马国移民局原有网站提交数码入境卡。
+
+仍在使用旧版MyNIISe应用程序的旅客，也可继续通过该应用程序申报。
+
+当局感谢旅客的耐心、理解和配合，并表示将继续改善服务，让旅客出行更加顺畅。
+
+根据早前报道，《8视界新闻网》记者今天较早前在新山采访时发现，部分新加坡旅客使用MyNIISe应用程序申报时，遇到无法选择入境日期、扫描护照时应用程序突然关闭等问题，最终改用网页申报。也有旅客因无法完成申报而放弃填写，却仍顺利通关。
+
+记者亲身体验时 ，也遇到无法成功注册账户的问题，最终改用网页填写入境卡。
+
+標籤：MDAC、MyNIISe、入境、旅客、新马
 
 
 ---
@@ -890,7 +926,7 @@ TS3跨境巴士服务今天（1日）启用，每天提供六趟往返蔡厝港�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/screenshot_2027-01-01_163214.png?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_163214.png%3Fitok%3DgwfN72Wq&q=60"></div>
 
 救援人员发现一名遇难者遗体。（图：美联社）
 
@@ -920,7 +956,7 @@ TS3跨境巴士服务今天（1日）启用，每天提供六趟往返蔡厝港�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_151737_0.png%3Fitok%3DBxXJ2C0B&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_151737_0.png%3Fitok%3DBxXJ2C0B&q=75"></div>
 
 慕斯达法耶谷是资深政治人物，长期担任巫统元老俱乐部秘书。（图：阳光日报）
 
@@ -954,7 +990,7 @@ TS3跨境巴士服务今天（1日）启用，每天提供六趟往返蔡厝港�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/img_6745.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fimg_6745.jpg%3Fitok%3DErxXf8IN&q=75"></div>
 
 新山中央车站巴士上车地点。（图：陈筠惠）
 
@@ -978,7 +1014,7 @@ TS3跨境巴士服务今天（1日）启用，每天提供六趟往返蔡厝港�
 
 他表示，自己找了约五分钟，仍未找到要搭的巴士。不过，他相信乘客习惯新安排后，情况会有所改善。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/img_6747.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fimg_6747.jpg%3Fitok%3D47AmNF77&q=75"></div>
 
 新山中央车站的巴士上车地点正式迁至仁贵二路。（图：陈筠惠）
 
@@ -1048,9 +1084,9 @@ TS3跨境巴士服务今天（1日）启用，每天提供六趟往返蔡厝港�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/IMG_6773.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>民众分享他们的通关体验。（图：麦当文）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2FIMG_6773.jpg%3Fitok%3DMoia95Ut&q=75"></div><p align="center"><em>民众分享他们的通关体验。（图：麦当文）</em></p>
 
-<div align="center"><img src="https://www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/fa921331-b5b5-429e-a2bd-b53200af4d8f/image.jpg?t=1798799948&size=Medium"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2Ffa921331-b5b5-429e-a2bd-b53200af4d8f%2Fimage.jpg%3Ft%3D1798799948%26size%3DMedium&q=75"></div>
 
 马来西亚从今天（1日）起，规定包括新加坡护照持有者在内的外国旅客，入境前必须填写数码入境卡（MDAC）。不过，《8视界新闻网》记者今天在新山采访发现，部分新加坡旅客使用MyNIISe应用程序时遇到技术问题，甚至有旅客因无法完成申报而放弃填写，却仍顺利通关。
 
@@ -1068,7 +1104,7 @@ TS3跨境巴士服务今天（1日）启用，每天提供六趟往返蔡厝港�
 
 两人认为，没有太大必要填写入境卡。不过，她们表示，今天的通关过程同平时一样顺利，也没有工作人员要求出示入境卡。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/img_6728_1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fimg_6728_1.jpg%3Fitok%3DSOcKaUvj&q=75"></div>
 
 部分新加坡旅客使用MyNIISe应用程序时遇到技术问题。（图：陈筠惠）
 
@@ -1262,7 +1298,7 @@ TS3跨境巴士服务今天（1日）启用，每天提供六趟往返蔡厝港�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/05/apple.png?w=800&ssl=1&quality=75"></div><p align="center"><em>美国科技公司苹果。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F05%2Fapple.png%3Fitok%3Do_17ragg&q=75"></div><p align="center"><em>美国科技公司苹果。（图：路透社）</em></p>
 
 苹果手机操作系统（iOS）近期被发现存在两个安全漏洞，全球多达3亿5000万部苹果手机可能面临安全风险。用户即使没有点击链接或下载文件，手机也可能遭入侵。
 
@@ -1299,8 +1335,6 @@ iVerify估计，全球约三分之一的苹果手机尚未更新至最新的iOS 
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/screenshot_2027-01-01_161719.png?w=800&ssl=1&quality=75"></div><p align="center"><em>俄乌战争。（图：法新社）</em></p>
 
 据报道，乌克兰军队去年在俄乌战争中收复大片失地，俄罗斯军队则几乎毫无进展。
 
@@ -1420,7 +1454,7 @@ iVerify估计，全球约三分之一的苹果手机尚未更新至最新的iOS 
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/screenshot_2027-01-01_122410.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_122410.png%3Fitok%3DEwzozEnu&q=75"></div>
 
 爆炸发生在巴黎以北约70公里的蒙塔泰尔镇。（图：X）
 
@@ -1448,7 +1482,7 @@ iVerify估计，全球约三分之一的苹果手机尚未更新至最新的iOS 
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/screenshot_2027-01-01_120343.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_120343.png%3Fitok%3D0z0vxaJg&q=75"></div>
 
 意大利时尚品牌古驰（Gucci）。（图：路透社）
 
@@ -1460,7 +1494,7 @@ iVerify估计，全球约三分之一的苹果手机尚未更新至最新的iOS 
 
 开云集团不愿评论这些商品的价值。路透社按每件平均零售价500美元估算，总值约7850万美元（约1亿新元）。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/screenshot_2027-01-01_120125.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_120125.png%3Fitok%3DO8NfZ7na&q=75"></div>
 
 意大利罗马市中心，一名女子手持古驰的购物袋。（图：彭博社/ARLY MCADOREY）
 
@@ -1518,7 +1552,7 @@ iVerify估计，全球约三分之一的苹果手机尚未更新至最新的iOS 
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/cambodia.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fcambodia.jpg%3Fitok%3Dksr8S16k&q=75"></div>
 
 一名25岁朝鲜籍男子涉嫌在柬埔寨从事网络诈骗及洗钱活动，遭法院下令羁押。（图：高棉时报）
 
@@ -1612,7 +1646,7 @@ iVerify估计，全球约三分之一的苹果手机尚未更新至最新的iOS 
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/screenshot_2027-01-01_095121.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_095121.png%3Fitok%3D1S7bwV1v&q=75"></div>
 
 日本东京开设的花栗鼠咖啡馆。（图：法新社/Rie Kikuchi）
 
@@ -1622,7 +1656,7 @@ iVerify估计，全球约三分之一的苹果手机尚未更新至最新的iOS 
 
 环境省官员Takuya Ishikawa说，这些馆场所饲养的动物，多数不属于猫和狗等常见宠物，有必要确保它们得到妥善照顾。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/screenshot_2027-01-01_095153.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_095153.png%3Fitok%3DE94e-pnu&q=75"></div>
 
 花栗鼠咖啡馆；客人只能让花栗鼠站在张开手掌上观赏，不能抚摸。（图：法新社/Rie Kikuchi）
 
@@ -1636,7 +1670,7 @@ iVerify估计，全球约三分之一的苹果手机尚未更新至最新的iOS 
 
 世界自然基金会日本分会的Yoko Asakawa说，日本应从根本上重新思考如何展示动物和让人们与动物互动，但目前相关讨论不足。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/screenshot_2027-01-01_095026.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_095026.png%3Fitok%3DKkOairb9&q=75"></div>
 
 花栗鼠咖啡馆；店长在打扫，确保店内保持清洁。（图：法新社/Rie Kikuchi）
 
@@ -1670,7 +1704,7 @@ iVerify估计，全球约三分之一的苹果手机尚未更新至最新的iOS 
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/screenshot_2027-01-01_172438.png?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_172438.png%3Fitok%3DqxWys-0-&q=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
 
 全球博彩收入最高的博彩中心澳门，去年未扣除税务和运营成本的毛收入只增长0.1%，是自冠病疫情后重新开放边境以来最低的年度增幅。
 
@@ -1698,7 +1732,7 @@ iVerify估计，全球约三分之一的苹果手机尚未更新至最新的iOS 
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/china.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fchina.jpg%3Fitok%3DQjhqv5IE&q=75"></div>
 
 中国恒大地产资不抵债，被法院正式裁定破产。图为恒大旗下房地产项目。（图：路透社）
 
@@ -1740,7 +1774,7 @@ iVerify估计，全球约三分之一的苹果手机尚未更新至最新的iOS 
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/s--oW9uI5n8--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2027/01/01/w_0.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--oW9uI5n8--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2027%2F01%2F01%2Fw_0.jpg%3Fitok%3DAY8XN4Sf&q=75"></div>
 
 一名男子身上暗藏12条活蛇，企图入境深圳。（视频截图：微信/海关发布）
 
@@ -1750,7 +1784,7 @@ iVerify估计，全球约三分之一的苹果手机尚未更新至最新的iOS 
 
 据报道，男子当时穿着黑色宽松T恤和外套，搭配多口袋工装裤。海关人员在他的腰背部发现六条活蛇，用黑色弹力薄织物、多道横向缠绕捆绑；工装裤口袋里另有六条，以同样方式包裹，共12条。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/screenshot_2027-01-01_162742.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_162742.png%3Fitok%3DplygAi3K&q=75"></div>
 
 球蟒属于《濒危野生动植物种国际贸易公约》的受保护物种。（视频截图：微信/海关发布）
 
@@ -1774,7 +1808,7 @@ iVerify估计，全球约三分之一的苹果手机尚未更新至最新的iOS 
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/screenshot_2027-01-01_123915.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_123915.png%3Fitok%3DfmN1gFVW&q=75"></div>
 
 恒大地产集团被裁定破产。（图：香港01）
 
@@ -1804,7 +1838,7 @@ iVerify估计，全球约三分之一的苹果手机尚未更新至最新的iOS 
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/screenshot_2027-01-01_071812.png?w=800&ssl=1&quality=75"></div><p align="center"><em>前上海市委书记陈吉宁。（图：新华社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_071812.png%3Fitok%3DwDqepZit&q=75"></div><p align="center"><em>前上海市委书记陈吉宁。（图：新华社）</em></p>
 
 因涉嫌严重违纪违法受调查的中国前上海市委书记陈吉宁等六人被罢免全国人大代表职务。
 
@@ -1832,7 +1866,7 @@ iVerify估计，全球约三分之一的苹果手机尚未更新至最新的iOS 
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/merschina.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fmerschina.jpg%3Fitok%3DXwknylcJ&q=75"></div>
 
 电子显微镜图像显示中东呼吸综合征（MERS）病毒。（图：路透社）
 
@@ -1856,7 +1890,7 @@ iVerify估计，全球约三分之一的苹果手机尚未更新至最新的iOS 
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/02/6136571061630340890.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F02%2F6136571061630340890.jpg%3Fitok%3DqnAE4rjv&q=75"></div>
 
 宝马汽车。（图：路透社/Bob Strong）
 
@@ -1922,7 +1956,7 @@ iVerify估计，全球约三分之一的苹果手机尚未更新至最新的iOS 
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/screenshot_2026-12-31_205542.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fscreenshot_2026-12-31_205542.png%3Fitok%3Dw4ak_pZA&q=75"></div>
 
 中国国家主席习近平今天（31日）在全国政协新年茶话会上发表讲话。（图：新华网）
 
@@ -1952,7 +1986,7 @@ iVerify估计，全球约三分之一的苹果手机尚未更新至最新的iOS 
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/02/08/istock-523699180.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F08%2Fistock-523699180.jpg%3Fitok%3DPI5_ddE9&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 台湾嘉义传出命案。受害者据悉从台中南下嘉义与友人相约唱歌后失联，疑似遭人强行掳走并持刀杀害，遗体被弃置在一处深山的山沟。
 
@@ -1998,68 +2032,6 @@ iVerify估计，全球约三分之一的苹果手机尚未更新至最新的iOS 
 
 
 ---
-### 上海严打无证网约车 车资上涨司机生计受冲击
-
-*2026-12-31 16:33｜8world*
-
-摘要：上海20日起加强整治无证网约车，将出租车和网约车纳入统一监管。
-
-实施首三天，网约车上线量减11%至14%，平均接驾时间增至约15分钟，车资上涨。
-
-约10%至20%网约车被估计无证营运；当局预计明年2月农历新年前服务趋稳，并研究增发许可证。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/shanghai.jpg?w=800&ssl=1&quality=75"></div>
-
-上海实施新法规，将出租车和网约车纳入统一监管框架。（图：CNA)
-
-中国上海实施新法规，加强整治无证网约车司机及车辆，旨在提高出行安全及服务水平。然而，新措施也导致乘客候车时间延长、车资上涨，部分无证司机更顿失收入来源。
-
-亚洲新闻台CNA报道，新法规于本月20日生效，将出租车和网约车纳入统一监管框架，加强对现有营运许可规定的执法力度。
-
-网约车平台须在派单前核实司机及车辆的营运资格。严重违规的平台最高可被罚款50万元人民币（约9万7700新元），并被勒令暂停营运。
-
-平台也须公开计价规则及最高抽佣比例，不得在相同条件下对同一服务实行差别定价，并须采取措施防止司机疲劳驾驶。
-
-新法规实施首三天，上海每日上线的网约车数量较一星期前减少11%至14%，平均接驾时间增加28%至约15分钟。除高端车型外，每公里车资也上涨约0.2元人民币（约0.04新元）。
-
-受访乘客指出，如今即使同时使用多个叫车应用程序，仍须等候更长时间，夜间及短途出行叫车尤其困难。
-
-上海市交通委员会表示，目前是改革的阵痛期，预计服务将在明年2月农历新年前趋于稳定，届时将增加约一万辆营运车辆。
-
-一名来自湖北的41岁网约车司机透露，他在新法规生效前接获平台通知，账户隔天便遭封锁。
-
-他过去每天开车至少12小时，扣除租车、充电及生活开销后，每月剩下约7000元人民币（约1370新元），其中6000元人民币（约1170新元）用于供养妻子、孩子及年迈父母。
-
-如今失业的他已归还租用的车辆，却仍未敢将失业的消息告诉家人。
-
-新法规生效前，上海网约车订单合规率在中国36个城市中排名第31。
-
-也是上海交通大学行业研究院副院长的上海市人民政府参事陈宏民估计，当地约有10%至20%的网约车未取得营运许可证。
-
-交通与发展政策研究所东亚区首席代表刘岱宗指出，大量无证车辆虽然缩短了乘客候车时间，也增加平台订单量，却带来交通拥堵、车辆空驶及司机收入下降等社会成本。
-
-陈宏民则指出，过去部分网约车服务的便利及低廉价格，是建立在无证司机和车辆规避合规成本，以及乘客承担安全风险的基础上。
-
-数据显示，新法规实施首三天，上海超过90%的网约车订单由持证司机及合规车辆完成。
-
-刘岱宗预计，市场调整期将持续两至三个月，候车时间延长可能只是暂时现象，但超低价网约车服务减少的情况可能长期持续。
-
-部分合规司机的收入已有所改善。一名兼职司机表示，目前每小时未扣除开销的收入介于60元至70元人民币（约11.70至13.70新元），高于以往的30元至40元人民币（约5.90至7.80新元）。
-
-不过，也有司机表示，订单增加并未改善收入，反而让他们更加疲惫。
-
-南京东南大学交通法律学者顾大松指出，上海的新法规有望为全国性立法铺路。
-
-上海当局也已承诺增加网约车司机资格考试场次，鼓励车队优先聘用车辆遭清退的持证司机，并研究是否增发车辆营运许可证。
-
-標籤：China、上海、网约车、新措施、执法
-
-
----
 ### 2026年最后一个交易日 美股全面下滑
 
 *2027-01-01 08:05｜8world*
@@ -2076,7 +2048,7 @@ iVerify估计，全球约三分之一的苹果手机尚未更新至最新的iOS 
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/ap26358557084229.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fap26358557084229.jpg%3Fitok%3DgIEL9b8w&q=75"></div>
 
 美国华尔街股市在2026年最后一个交易日全面下滑。（图：美联社）
 
