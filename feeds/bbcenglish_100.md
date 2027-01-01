@@ -94,6 +94,14 @@ People around the world ushered in 2027 with a riot of colour - see some of the 
 
 
 ---
+### The Papers: 'Nigel weds in secret' and 'Power struggle over oil'
+
+*2027-01-01 23:21*
+
+Nigel Farage's nuptials and continuing concerns over the energy sector feature on many front pages.
+
+
+---
 ### 'Every step we take is a victory': One year on from deadly Swiss ski resort fire
 
 *2027-01-01 15:21*
@@ -107,14 +115,6 @@ As Crans-Montana remembers the 41 people killed, those left with life-changing i
 *2026-12-31 17:03*
 
 How much attention did you pay to what happened in the world over the past seven days?
-
-
----
-### The rising cost of running a marathon
-
-*2027-01-01 08:45*
-
-The cost of entering marathons is going up. BBC Sport looks into whether those who take part are being priced out of what is seen by many as a 'free sport'.
 
 
 ---
@@ -246,11 +246,11 @@ Dominic Calvert-Lewin scores against his former side as Leeds United cruise past
 
 
 ---
-### Now not the time for Shaw and Maguire contract talks - Pochettino
+### Key man Rice is Arsenal's 'thermostat', says Arteta
 
-*2027-01-01 15:44*
+*2027-01-01 23:17*
 
-Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.
+Arsenal manager Mikel Arteta says midfielder Declan Rice is the "thermostat" of the team.
 
 
 ---

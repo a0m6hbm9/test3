@@ -1,3 +1,19 @@
+### 【持續受國內外旅客追捧】夏季遊塔州特別抵玩？
+
+*2027-01-02 10:29*
+
+近年澳洲掀起一股塔州旅遊熱，除了本地旅客，原來如今香港及台灣亦視之為熱門旅遊目的地，到底塔州有何吸引之處？ #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### SBS廣東話新聞（2027 年 1 月 2 日）
+
+*2027-01-02 10:13*
+
+2027 年 1 月 2 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### SBS廣東話新聞（2027 年 1 月 1 日）
 
 *2027-01-01 09:48*
@@ -379,19 +395,3 @@ Let's practise using verbs related to eating. Learn the meaning of slurp, crunch
 *2026-12-25 21:59*
 
 根據估算，使用政府 5% 首期計劃的首次置業買家中，近兩成人淪為負資產。而央行估計，負資產按揭人士不足 1%。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS廣東話新聞 (2026 年 12 月 25 日)
-
-*2026-12-25 12:13*
-
-2026 年 12 月 25 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### Have we reached the tipping point for Australians' privacy? - 【SBS Examines】數據外洩到智能眼鏡 澳洲人私隱何去何從？
-
-*2026-12-24 18:30*
-
-Do you ever feel like you're being watched — through CCTV cameras, smart glasses, or data breaches? Experts say Australians have typically been pretty relaxed about their privacy, but new surveillance technology is sparking concern. - 你有沒有曾覺得自己被監視？無論透過閉路電視、智能眼鏡，還是資料外洩？專家表示，澳洲人向來對私隱問題持相對寬鬆的態度，但創新監控技術正引發大家的擔憂。 #sbsaudiopodcast #sbsexamines - #sbsaudiopodcast #sbscantonese #cantonese #sbsexamines

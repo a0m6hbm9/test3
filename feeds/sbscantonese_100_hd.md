@@ -1,3 +1,19 @@
+### 【持續受國內外旅客追捧】夏季遊塔州特別抵玩？
+
+*2027-01-02 10:29*
+
+近年澳洲掀起一股塔州旅遊熱，除了本地旅客，原來如今香港及台灣亦視之為熱門旅遊目的地，到底塔州有何吸引之處？ #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### SBS廣東話新聞（2027 年 1 月 2 日）
+
+*2027-01-02 10:13*
+
+2027 年 1 月 2 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### SBS廣東話新聞（2027 年 1 月 1 日）
 
 *2027-01-01 09:48*
@@ -779,19 +795,3 @@ Practise speaking the dialogue from episode #125 Returning or exchanging an item
 *2026-12-18 18:58*
 
 請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【AI網絡攻擊第二波】零破綻電郵與仿聲騙案將急增？
-
-*2026-12-18 16:10*
-
-本地企業及政府部門持續遭受網絡攻擊，導致客戶資料被盜，有人工智能專家擔心，黑客針對小市民個人網騙與身份盜用的第二波攻勢，將在人工智能下，變得更頻密及危險。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【超市網絡危機五天蝕1.8億】食品市場加價風險在所難免？
-
-*2026-12-18 14:14*
-
-超市集團遭網絡攻擊後，五日內錄得近 1.8 億元銷售額虧損，有分析指，問題將為超市帶來持續衝擊，食品市場加價風險是否在所難免？ #sbsaudiopodcast #sbscantonese #cantonese

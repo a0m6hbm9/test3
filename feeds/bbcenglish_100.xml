@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2027-01-01T23:06:33+00:00</updated>
+  <updated>2027-01-01T23:21:41+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -131,6 +131,16 @@
     <published>2027-01-01T11:47:07+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cw4ggk8534dxo</id>
+    <title>The Papers: 'Nigel weds in secret' and 'Power struggle over oil'</title>
+    <updated>2027-01-01T23:21:41+00:00</updated>
+    <content type="html"><![CDATA[<p>Nigel Farage's nuptials and continuing concerns over the energy sector feature on many front pages.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cw4ggk8534dxo"/>
+    <summary>Nigel Farage's nuptials and continuing concerns over the energy sector feature on many front pages.</summary>
+    <published>2027-01-01T23:21:41+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o</id>
     <title>'Every step we take is a victory': One year on from deadly Swiss ski resort fire</title>
     <updated>2027-01-01T15:21:46+00:00</updated>
@@ -149,16 +159,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cqlyyw01jx87o"/>
     <summary>How much attention did you pay to what happened in the world over the past seven days?</summary>
     <published>2026-12-31T17:03:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/athletics/articles/cm9q832ewq2qo</id>
-    <title>The rising cost of running a marathon</title>
-    <updated>2027-01-01T08:45:41+00:00</updated>
-    <content type="html"><![CDATA[<p>The cost of entering marathons is going up. BBC Sport looks into whether those who take part are being priced out of what is seen by many as a 'free sport'.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/athletics/articles/cm9q832ewq2qo"/>
-    <summary>The cost of entering marathons is going up. BBC Sport looks into whether those who take part are being priced out of what is seen by many as a 'free sport'.</summary>
-    <published>2027-01-01T08:45:41+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ck3008qlzrg3o</id>
@@ -321,14 +321,14 @@
     <published>2027-01-01T22:39:12+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo</id>
-    <title>Now not the time for Shaw and Maguire contract talks - Pochettino</title>
-    <updated>2027-01-01T15:44:39+00:00</updated>
-    <content type="html"><![CDATA[<p>Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.
+    <id>https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo</id>
+    <title>Key man Rice is Arsenal's 'thermostat', says Arteta</title>
+    <updated>2027-01-01T23:17:56+00:00</updated>
+    <content type="html"><![CDATA[<p>Arsenal manager Mikel Arteta says midfielder Declan Rice is the "thermostat" of the team.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo"/>
-    <summary>Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.</summary>
-    <published>2027-01-01T15:44:39+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo"/>
+    <summary>Arsenal manager Mikel Arteta says midfielder Declan Rice is the "thermostat" of the team.</summary>
+    <published>2027-01-01T23:17:56+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/cqz00drllv9ro</id>

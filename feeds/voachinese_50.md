@@ -554,6 +554,8 @@
 
 *2027-01-01 03:49｜美国之音*
 
+伊朗官方媒体称，马什哈德市和首都德黑兰发生了爆炸。以色列军方表示，以色列各地响起警报。
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F43a32c83-8d6f-4123-ec10-08df5c48ddaa_tv_b1_w250_r1.jpg&q=75"></div>
 
 特朗普总统已正式就美国星期一（12月28日）凌晨对古巴发动的军事打击通知国会。他表示，下令采取这一行动是为了“保护美国本土安全，推进美国的国家利益”。
@@ -631,6 +633,8 @@
 ### 美国对古巴军事施压升级 中国在古巴经济与情报布局面临考验
 
 *2026-12-31 21:56｜美国之音*
+
+伊朗官方媒体称，马什哈德市和首都德黑兰发生了爆炸。以色列军方表示，以色列各地响起警报。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F3e42e3e7-2913-4c4f-d423-08df5c41a0c8_tv_b1_w250_r1.jpg&q=75"></div>
 
@@ -733,6 +737,8 @@ CSIS的莱文建议中国在处理与古巴的关系时，需要更加谨慎。�
 ### 中美撞机后江泽民为何现身哈瓦那？余茂春揭秘古巴背后的美中博弈
 
 *2026-12-31 20:13｜樊冬宁*
+
+伊朗官方媒体称，马什哈德市和首都德黑兰发生了爆炸。以色列军方表示，以色列各地响起警报。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdacf8257-76ae-4926-8681-08df5c4514b2_tv_b1_w250_r1.jpg&q=75"></div>
 
@@ -1096,6 +1102,8 @@ CSIS的坎西安和埃尔南德斯-罗伊认为，美国是否有后续行动应
 
 *2027-01-02 07:00*
 
+伊朗官方媒体称，马什哈德市和首都德黑兰发生了爆炸。以色列军方表示，以色列各地响起警报。
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F56125c87-18b8-43f7-7dbc-08de3bec8ac7_w50_r5.jpg&q=75"></div><p align="center"><em>美国之音中文广播</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Faa7e2a94-38fc-4c6e-2352-08df5c3da72b_w250_r1.jpg&q=75"></div>
@@ -1121,6 +1129,8 @@ CSIS的坎西安和埃尔南德斯-罗伊认为，美国是否有后续行动应
 ### 中国反间谍法变“口袋罪” 2月起写信买地图都可能触法？
 
 *2026-12-31 13:57｜美国之音*
+
+伊朗官方媒体称，马什哈德市和首都德黑兰发生了爆炸。以色列军方表示，以色列各地响起警报。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F218dfc66-7ab1-4772-ebfa-08df5c48ddaa_w250_r1.png&q=75"></div>
 
@@ -1150,6 +1160,8 @@ CSIS的坎西安和埃尔南德斯-罗伊认为，美国是否有后续行动应
 
 *2026-12-31 04:00｜樊冬宁*
 
+伊朗官方媒体称，马什哈德市和首都德黑兰发生了爆炸。以色列军方表示，以色列各地响起警报。
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F13b431d5-57ed-43aa-d408-08df5c41a0c8_tv_b1_w250_r1.jpg&q=75"></div>
 
 特朗普总统近来频频提及台湾背后有何战略考量？哈德逊研究所中国中心主任余茂春接受美国之音专访时指出，中共是俄罗斯、伊朗、古巴、朝鲜和委内瑞拉这五大美国"敌对势力"背后的"总操作师"，特朗普政府正逐一削弱中共代理人，然美国全球战略重心始终在西太平洋，台湾才是美中博弈的决胜关键，习近平正在评估攻台代价，但美国不会给中共可乘之机。
@@ -1161,6 +1173,8 @@ CSIS的坎西安和埃尔南德斯-罗伊认为，美国是否有后续行动应
 ### 特朗普总统：卢比奥正与古巴政权保持频繁沟通，传达美方条件
 
 *2026-12-31 02:00｜美国之音*
+
+伊朗官方媒体称，马什哈德市和首都德黑兰发生了爆炸。以色列军方表示，以色列各地响起警报。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F58dadf44-1e1f-4764-230f-08df5c3da72b_tv_b1_w250_r1.jpg&q=75"></div>
 
@@ -1278,6 +1292,8 @@ CSIS的坎西安和埃尔南德斯-罗伊认为，美国是否有后续行动应
 
 *2026-12-30 18:02｜美国之音*
 
+伊朗官方媒体称，马什哈德市和首都德黑兰发生了爆炸。以色列军方表示，以色列各地响起警报。
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc6f86612-a2d5-4118-865c-08df5c4514b2_tv_b1_w250_r1.jpg&q=75"></div>
 
 美国星期一凌晨对古巴发动袭击，引发全球各地古巴民众不同的反应。美国总统特朗普表示，打击的目标是古巴的导弹及无人机项目，这些项目对美国本土构成“直接威胁”。
@@ -1289,6 +1305,8 @@ CSIS的坎西安和埃尔南德斯-罗伊认为，美国是否有后续行动应
 ### 统促党高调纪念十一届三中全会 北京统战落地台湾？
 
 *2026-12-30 11:47｜美国之音*
+
+伊朗官方媒体称，马什哈德市和首都德黑兰发生了爆炸。以色列军方表示，以色列各地响起警报。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0c0c4d24-d2d0-44b0-0e0a-08df5c402d69_w250_r1.png&q=75"></div>
 

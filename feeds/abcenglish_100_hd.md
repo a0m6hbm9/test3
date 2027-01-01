@@ -1,3 +1,13 @@
+### Live: US and Israel launch fresh strikes on Iran, Trump and IDF confirm
+
+*2027-01-01 23:08*
+
+Iranian news sources say explosions have been heard in Iran's capital, Tehran, and in Mashhad.
+
+標籤：Unrest, Conflict and War、World Politics
+
+
+---
 ### These kelpies and their owners are training for success
 
 *2027-01-01 23:00｜Emily Doak*
@@ -233,13 +243,3 @@ It is a source of national pride in Australia, but Milo is ubiquitous in parts S
 From going behind the scenes on a cruise ship to wielding a fire hose solo, Dr Karl shares what he learnt on his new How Things Work series and what he'd like to explore next.
 
 標籤：Television、Human Interest、Scientific Research
-
-
----
-### Mental health presentations hit record highs, but complex needs unmet
-
-*2027-01-01 18:00｜Sara Tomevska*
-
-Australians with anxiety and depression are getting record-high supports, but a huge gap remains for complex mental illness.
-
-標籤：Mental Health、Federal Government、Government and Politics、Federal Parliament

@@ -28,6 +28,22 @@
 
 
 ---
+### 紐約貨車疑車內煮食爐丙烷罐爆炸8傷
+
+*2027-01-02 07:11｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F20b7549b71f9325a8e7a39e4a09f7e09.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F9b63a67597c640ff019ffa572d2c99e6.jpg&q=75"></div>
+
+(澳門電台消息) 美國紐約市有小型貨車爆炸，至今 8人受傷，其中 2人重傷。警方初步相信屬意外，是車內接駁簡易爐具的丙烷罐爆炸引致。
+
+涉事貨車停泊曼哈頓區路邊，元旦日 (1日) 上午約 11半發生爆炸，車廂被炸毀，車頂亦炸開，爐具等雜物散落一地，鄰近 5幢建築物的窗戶被震碎。外電引述目擊者稱，事發時聽到巨響，整個街區都感受到震動，但車輛沒有起火。
+
+消防接報派出 130人救援，警方拆彈小組亦到場，當局將事故歸咎於有人在車內煮食，操作爐具人士已被拘留。市長馬姆達尼在社交平台發文慰問傷者。(何嘉敏 鄭家賜)
+
+
+---
 ### 以軍元旦再襲加沙廿死  巴勒斯坦促遵停火
 
 *2027-01-02 07:09｜澳廣視 TDM（澳門廣播電視）*
@@ -64,7 +80,7 @@
 
 *2027-01-02 00:25｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F3ae427d214df9b13040289c4452eb0a1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F6f0cfa0d6b9d981fcb13b0837c7c2c8a.jpg&q=75"></div>
 
 (澳門電台消息) 治安警公布，元旦 (1日)全日共 18.5萬人次旅客訪澳，主要行經關閘口岸及橫琴口岸；出境旅客有 21.2萬人次。
 
@@ -689,19 +705,3 @@
 中東呼吸綜合症2012年，在沙特阿拉伯和約旦首次被發現，單峰駱駝是該病毒的主要自然宿主，通常會導致患者出現肺炎，嚴重的可能會呼吸衰竭或其他器官衰竭，甚至死亡。現時未有針對性的疫苗或特效藥，死亡率約三成七。
 
 而因應烏魯木齊出現感染個案，新加坡上月加強入境防範措施，包括要求來自新疆的旅客申報健康狀況，一旦發現疑似個案，需立即通報，以減低疾病在境內傳播的風險。
-
-
----
-### 澳車北上4年 累計589萬輛次澳單牌車進出大橋口岸
-
-*2027-01-01 15:13｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F5bae27ad4806fcf877432c77f65c6243.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fffcf293816e8ea79f27a7bb6bcaac21f.jpg&q=75"></div>
-
-(澳門電台消息) 拱北海關統計，澳車北上政策實施 4年以來，經港珠澳大橋珠海公路口岸進出的澳門單牌車累計達 589萬輛次；其中 2026年錄得 149.7萬輛次，較首年增長 33%。
-
-數據顯示，2026年經大橋口岸進出的車輛達 705萬輛次，是 2018年開通以來首次單年突破 700萬，當中港澳單牌車佔 407萬輛次，均創新高；粵車南下車輛則超過 5萬輛次。
-
-海關表示，隨着澳車北上、港車北上及粵車南下等政策相繼落地，口岸車流保持高位運行。當局近年持續推進智慧海關建設，升級“一站式”驗放系統等設備，提升應急及預警能力，推動跨境車輛快進快出。 (陳嘉信 雷翠雲)

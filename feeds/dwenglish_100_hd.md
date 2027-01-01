@@ -1,4 +1,4 @@
-### Iran: Explosions hit Tehran, Mashhad — state media
+### US, Israel launch strikes on Iran, Trump and Israeli army say
 
 *2027-01-01 22:46*
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2027-01-01T23:00:32+00:00</updated>
+  <updated>2027-01-01T23:08:27+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,18 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110</id>
+    <title>Live: US and Israel launch fresh strikes on Iran, Trump and IDF confirm</title>
+    <updated>2027-01-01T23:08:27+00:00</updated>
+    <content type="html"><![CDATA[<p>Iranian news sources say explosions have been heard in Iran's capital, Tehran, and in Mashhad.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"/>
+    <summary>Iranian news sources say explosions have been heard in Iran's capital, Tehran, and in Mashhad.</summary>
+    <category term="Unrest, Conflict and War"/>
+    <category term="World Politics"/>
+    <published>2027-01-01T23:08:27+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-02/stock-dog-apprentice-program-builds-skills-and-social-connection/107442604</id>
     <title>These kelpies and their owners are training for success</title>
@@ -363,22 +375,5 @@
     <category term="Human Interest"/>
     <category term="Scientific Research"/>
     <published>2027-01-01T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-02/record-number-australians-seek-mental-health-support/107528846</id>
-    <title>Mental health presentations hit record highs, but complex needs unmet</title>
-    <updated>2027-01-01T18:00:00+00:00</updated>
-    <author>
-      <name>Sara Tomevska</name>
-    </author>
-    <content type="html"><![CDATA[<p>Australians with anxiety and depression are getting record-high supports, but a huge gap remains for complex mental illness.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-02/record-number-australians-seek-mental-health-support/107528846"/>
-    <summary>Australians with anxiety and depression are getting record-high supports, but a huge gap remains for complex mental illness.</summary>
-    <category term="Mental Health"/>
-    <category term="Federal Government"/>
-    <category term="Government and Politics"/>
-    <category term="Federal Parliament"/>
-    <published>2027-01-01T18:00:00+00:00</published>
   </entry>
 </feed>
