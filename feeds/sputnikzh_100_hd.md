@@ -1900,6 +1900,22 @@ LiveInternet counter /LiveInternet
 
 
 ---
+### 美总统特使：正与俄乌讨论换俘
+
+*2027-01-01 09:08｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社纽约1月1日电 美国总统特使库什纳表示，美方正与俄乌双方讨论被扣押人员交换问题。
+
+库什纳在社交平台X上指出："我们已经在与所有各方讨论再次交换的问题。"他还表示，希望新年能"带来更多此类进展，最终迎来坚实的和平"。
+
+此前，俄罗斯总统普京12月11日与美国总统特朗普通电话时提议俄乌大规模。12月15日至16日，俄乌双方在白俄罗斯以1002对1002交换了战俘。
+
+12月30日至31日，双方又实施了新一轮700对700换俘行动。俄罗斯国防部12月31日表示，两天内有700名俄罗斯军事人员从基辅政权控制区返回，同等数量的战俘已移交乌克兰。
+
+標籤：国际、美国、乌克兰冲突、战俘、交换
+
+
+---
 ### 2026年欧洲天然气交易所平均价格下跌63%
 
 *2027-01-01 08:46｜俄罗斯卫星通讯社*
@@ -2054,7 +2070,7 @@ LiveInternet counter /LiveInternet
 
 泽连斯基的任期于2024年5月20日结束，当时乌克兰以战时状态和总动员为理由取消了总统选举。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/05/18/1050547419_0:40:3000:1240_1920x0_80_0_0_e8ae1a98f76d58483779d96dbb4bc8b6.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌军前总司令扎卢日内拟竞选总统 - 俄罗斯卫星通讯社, 1920, 01.07.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/05/18/1050547419_0:40:3000:1240_1920x0_80_0_0_524880d2bad7ccb50d5c63f6e40feb94.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌军前总司令扎卢日内拟竞选总统 - 俄罗斯卫星通讯社, 1920, 01.07.2026</em></p>
 
 標籤：国际、乌克兰、总统选举、西方
 
@@ -2078,7 +2094,7 @@ LiveInternet counter /LiveInternet
 
 联合国现任秘书长古特雷斯的任期于12月31日期满。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F0a%2F18%2F1062265496_0%3A2%3A3102%3A1243_1920x0_80_0_0_65822d8e86733c7586655205499cc485.jpg&q=75"></div><p align="center"><em>联合国秘书长古特雷斯告别纽约联合国总部 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/0a/18/1062265496_0:2:3102:1243_1920x0_80_0_0_5843ba477fb5c37343b0c236e6f42ff4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>联合国秘书长古特雷斯告别纽约联合国总部 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
 
 標籤：国际、联合国、联合国秘书长、候选人
 
@@ -2134,7 +2150,7 @@ LiveInternet counter /LiveInternet
 
 2023年的判决涉及另一起被称为“新生意”（New Business）的案，该案指控有人动用公共资金收购一家媒体集团，并使马蒂内利获得多数股权。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F09%2F1074544301_0%3A59%3A1350%3A599_1920x0_80_0_0_d6b8c66059e5775268778cafc9551440.jpg&q=75"></div><p align="center"><em>阿纳托利·诺萨蒂 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/09/1074544301_0:59:1350:599_1920x0_80_0_0_d6b8c66059e5775268778cafc9551440.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>阿纳托利·诺萨蒂 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
 
 標籤：国际、巴拿马、前总统、贪腐
 

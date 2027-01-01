@@ -1,3 +1,163 @@
+### 【一文看懂】元旦起有哪些新措施与你息息相关？
+
+*2026-12-30 16:23｜8world*
+
+摘要：我国多项新措施1日起生效，涵盖交通、退休储蓄、医疗、育儿和殡葬服务。
+
+交通方面全面启用ERP 2.0；吊销驾照记分门槛降至18分，新手司机降至12分。
+
+55岁以上至65岁员工公积金缴交率调高；慢性疾病保健储蓄年度提取顶限和多项育儿津贴收入顶限也上调。
+
+更多家庭将符合资格，享有婴幼儿托管额外津贴和幼稚园学费援助。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F14%2F507007712_1246940186788052_2584627931583834897_n.jpg%3Fitok%3Dnv0DB5p2&q=75"></div>
+
+新加坡街景。（图：Facebook/王乙康）
+
+新的一年到来，我国多项新措施从今天（1日）起生效，涵盖交通、退休储蓄、医疗和育儿等方面。
+
+驾驶人士须注意哪些新规定？年长员工的公积金缴交率有什么变化？哪些家庭将获得更多援助？《8视界新闻网》为你整理资料，带你一文看懂。
+
+从今天起，新一代公路电子收费系统（ERP 2.0）全面启用，实体公路电子收费闸门将不再用于收费。
+
+符合规定的本地注册车辆必须安装智能行车器。智能行车器的显示屏会在车辆抵达收费地点前显示公路电子收费信息，让开车人士有时间可以反应。驾驶人士可根据自己的喜好做出选择，比如如果想要避开收费路段，车主看到提示后可考虑改道行驶。
+
+如果在快速公路，一般在抵达收费地点前约200米的地方，系统就会在智能行车器上发出通知。如果是在主干道路，驾驶人士将在抵达收费地点前约60米的地方收到通知。
+
+驾驶人士也可留意蓝色道路标记，识别收费地点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F15%2Ferp_ahead_photo.jpg%3Fitok%3DJcMSo61r&q=75"></div><p align="center"><em>ERP 2.0明年全面启用 1000人率先试用无闸门电子收费新功能</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F12%2Flta_trial_of_new_road_signs_and_markings.jpg%3Fitok%3DbA0McBlF&q=75"></div><p align="center"><em>如何识别ERP2.0收费路段？ 陆交局五路段试行新标志</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F13%2Fobu.jpg%3Fitok%3DhC801LYY&q=75"></div><p align="center"><em>明年元旦启用ERP 2.0 99%符合条件本地车辆已安装智能行车器</em></p>
+
+另外，交警将从今天起把吊销驾照的记分门槛，从24分调低到18分，吊销期也从12个星期延长至四个月。
+
+新手司机被吊销驾照的记分门槛则从13分降至12分。如果被扣12分，就会被撤销驾照。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F03%2F2026-02-03_16h14_25.png%3Fitok%3Dh7c7cOTJ&q=75"></div><p align="center"><em>【一文看懂】吊销驾照门槛调低 需要留意些什么？</em></p>
+
+55岁以上至65岁员工的公积金缴交率进一步调高，以协助年长员工积累更多退休储蓄。
+
+月薪超过750元、按全额缴交率缴交公积金的员工，雇主和员工的总缴交率调整如下：
+
+缴交率的增幅由雇主和员工分担。这意味着在薪金维持不变的情况下，受影响员工的到手薪水将略微减少，但退休储蓄也会相应增加。
+
+55岁及以下和65岁以上员工的缴交率维持不变。
+
+用于慢性疾病治疗和预防性护理的保健储蓄年度提取顶限，从500元调高至700元。
+
+患有较复杂慢性疾病的病患，年度提取顶限则从700元调高至1000元。
+
+此外，甲状腺功能亢进症和甲状腺功能减退症也纳入慢性疾病管理计划，预计超过5万3000名病患将受惠。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F08%2Fistock-1445008331.jpg%3Fitok%3DE4KReUM7&q=75"></div><p align="center"><em>保健储蓄提取顶限将提高 甲亢甲减纳入慢性疾病计划</em></p>
+
+另外，从今天起，九价人乳头瘤病毒（HPV9）疫苗纳入全国儿童免疫计划（National Childhood Immunisation Schedule，简称NCIS）、全国成人免疫计划（National Adult Immunisation Schedule，简称NAIS），以及受津贴疫苗清单（Subsidised Vaccine List，简称SVL）。
+
+在保健促进局的学校HPV疫苗接种计划下，九价疫苗将取代二价疫苗，提供给尚未开始或尚未完成HPV疫苗接种的女学生。
+
+符合条件的新加坡籍孩童在参与计划的社保援助计划（CHAS）家庭诊所和综合诊疗所，接种九价HPV疫苗可享有全额津贴。
+
+当局还把九价HPV疫苗纳入保健储蓄（MediSave）可支付的范围，让全国儿童疫苗计划和全国成人免疫计划下的建议接种群体，可使用保健储蓄支付疫苗费用。不过，受到每年700元或1000元的慢性疾病及预防护理提取顶限的限制。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F12%2F02%2Fistock-1668066413.jpg%3Fitok%3DakTzT6Mp&q=75"></div><p align="center"><em>HPV9疫苗明年起 将纳入全国免疫计划</em></p>
+
+更多家庭将符合资格，获得婴幼儿托管额外津贴和幼稚园学费援助。
+
+家庭月入顶限从1万2000元调高至1万5000元，人均月入顶限则从3000元调高至3400元。
+
+人均月入顶限适用于符合条件的五人或以上家庭。
+
+学生托管津贴计划的收入顶限也进一步放宽。
+
+四人或以下家庭的月入顶限，从4500元调高至6500元。五人或以上家庭的人均月入顶限，则从1125元调高至1625元。
+
+此外，从今天起，所有符合条件请育儿假的雇员，政府会为雇主承担费用，每天的顶限为500元。
+
+由于服务成本不断上涨，国家环境局从今天起调高火化费、土葬和骨灰瓮位收费。陆地撒骨灰服务收费则会下调，从320元到200元。
+
+新加坡公民和永久居民的火化费从100元调高到175元。
+
+政府骨灰瓮安置所的标准骨灰瓮位收费从500元调高到600元，家庭骨灰瓮位收费则从900元增加到1080元。
+
+公民和永久居民因宗教信仰必须土葬的收费，将从315元调高到400元；非宗教规定的土葬收费则从940元增加到1200元。
+
+標籤：一文看懂、公路电子收费系统、ERP 2.0、智能行车器、吊销驾照、driving disqualification、公积金、CPF、保健储蓄、Medisave
+
+
+---
+### 特朗普证实收到以方情报 指古巴或袭击海湖庄园
+
+*2027-01-01 08:51｜8world*
+
+摘要：特朗普证实接获以色列情报，指古巴无人机可能攻击他在佛州海湖庄园。
+
+报道指伊朗向古巴提供无人机，或用于攻击美国；伊朗外交部否认，称消息是“一派谎言”。
+
+美国袭击哈瓦那海军造船厂数天后，古巴总统迪亚斯-卡内尔呼吁在相互尊重、平等和无预设条件下同美国对话。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F2026-12-30T015017Z_1066945730_RC20IPAZ05YE_RTRMADP_3_CUBA-CRISIS-TRUMP-SECURITY.JPG%3Fitok%3Dhkzrj4hG&q=75"></div>
+
+特朗普证实早前报道，确认接到以色列称古巴无人机或袭击海湖庄园的情报。（图：路透社）
+
+美国总统特朗普证实早前的新闻报道，确认接到以色列方面的情报，指古巴的无人机可能攻击他在佛罗里达州的海湖庄园。
+
+特朗普告诉美国全国广播公司新闻频道（NBC News），只要美方知情，相关计划就不危险，因为美国的防卫能力很强。
+
+《路透社》早前报道，特朗普从以色列方面接到情报，指伊朗向古巴提供了无人机，而无人机可能被用来攻击美国，其中一个目标是特朗普的海湖庄园。不过，伊朗外交部指有关消息是”一派谎言“。
+
+另一方面，美国对古巴首都哈瓦那一座海军造船厂发动袭击数天后，古巴总统迪亚斯-卡内尔呼吁在相互尊重的基础上同美国展开对话。
+
+他说，古巴相信，能以国际法为基础，通过相互尊重、严肃和负责任的对话，在美方不介入古巴内政、平等及不预设条件的前提下，同美国解决分歧。
+
+標籤：美国对古巴动武
+
+
+---
+### 法国检方怀疑年底四起网攻事件 幕后黑手为同一人
+
+*2027-01-01 08:24｜8world*
+
+法国检察官怀疑，年终佳节期间当地发生的四起网络袭击事件，幕后黑手都是同一个。巴黎检察官贝屈奥（Laure Beccuau）的办公室说，当局怀疑法国议会和房地产登记网站遭受的网络攻击，都是代号“OxRuby”的黑客干下的。当地的检察机关也已经把另外两起新的网络攻击事件，纳入同一起案件调查。其中一起是昨天（31日）法国身份证相关网站遭受的攻击，另一起是同法国大学招生平台Parcoursup有关的网站袭击的事件。根据法国一个数据外泄警报网站（FrenchBreaches），一名黑客宣称从驾驶执照管理系统窃取了超过1亿2000万行的数据，而且掌握了7万张法国身份证和护照的扫描图片。法国总理勒科尔尼星期三（30日）警告，法国正面临一波“前所未有”的、由人工智能驱动的网络攻击。近期遭殃的包括：议会网站、房地产登记网站、记者证签发机构、连锁零售店等。
+
+摘要：法国检察官怀疑，年终佳节期间4起网络袭击同属代号“OxRuby”的黑客所为。
+
+调查涵盖法国议会、房地产登记、身份证相关网站，以及大学招生平台Parcoursup相关网站遭袭。
+
+有黑客声称窃取驾驶执照系统逾1亿2000万行数据；法国总理警告法国正面对“前所未有”的AI驱动网络攻击。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_082725.png%3Fitok%3Dzskxht-H&q=75"></div>
+
+法国检方怀疑最近发生的网攻事件是代号“OxRuby”的黑客所为。（图：The National News）
+
+法国检察官怀疑，年终佳节期间当地发生的四起网络袭击事件，幕后黑手都是同一个。
+
+巴黎检察官贝屈奥（Laure Beccuau）的办公室说，当局怀疑法国议会和房地产登记网站遭受的网络攻击，都是代号“OxRuby”的黑客干下的。
+
+当地的检察机关也已经把另外两起新的网络攻击事件，纳入同一起案件调查。其中一起是昨天（31日）法国身份证相关网站遭受的攻击，另一起是同法国大学招生平台Parcoursup有关的网站袭击的事件。
+
+根据法国一个数据外泄警报网站（FrenchBreaches），一名黑客宣称从驾驶执照管理系统窃取了超过1亿2000万行的数据，而且掌握了7万张法国身份证和护照的扫描图片。
+
+法国总理勒科尔尼星期三（30日）警告，法国正面临一波“前所未有”的、由人工智能驱动的网络攻击。近期遭殃的包括：议会网站、房地产登记网站、记者证签发机构、连锁零售店等。
+
+標籤：cyberattack、网络攻击、黑客、个人资料外泄、法国
+
+
+---
 ### 2026年最后一个交易日 美股全面下滑
 
 *2027-01-01 08:05｜8world*
@@ -360,30 +520,6 @@
 
 
 ---
-### 安华：除阿末扎希外 所有巫统部长将继续履职
-
-*2026-12-31 22:49｜8world*
-
-摘要：安华说，除阿末扎希外，所有巫统部长将继续留在内阁履职。
-
-阿末扎希已不再担任部长；安华曾献议他出任首相署部长，期限至31日决定。
-
-巫统将把是否继续留在政府和内阁的问题，交由明年1月9日特别代表大会决定。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fweb_6.png%3Fitok%3D8RlfbMJ6&q=75"></div><p align="center"><em>安华在布城出席活动。（图：星洲日报）</em></p>
-
-马来西亚首相安华表示，除了前副首相阿末扎希，所有巫统部长将继续留在内阁中履行各自职务。《星洲日报》报道，安华今晚（31日）在布城出席活动后，答复媒体询问时表示，自己不负责巫统的事务，但巫统的部长将继续留在内阁服务。他也指出，阿末扎希已不再担任部长。较早前，安华向阿末扎希献议让他出任首相署部长，并给予对方截至今天的期限，以决定是否接受有关委任。不过，巫统昨晚开会后决定，将是否继续留在政府及内阁的问题，。
-
-而政府首席秘书山苏阿兹里今天指出，明年的首次内阁会议将在1月6日举行，并由首相安华主持，有五名国民阵线部长确认出席。他们分别是国防部长莫哈末卡立诺丁、首相署（法律及体制改革）部长阿莎丽娜、投资、贸易及工业部长佐哈利，以及种植及原产业部长诺莱妮四位巫统部长，以及担任天然资源及环境永续部长的沙巴人民团结党主席亚瑟古律。
-
-標籤：马国国阵退出团结政府、马来西亚、Malaysia、Anwar、巫统、UMNO、安华
-
-
----
 ### 从滨海湾嗨到邻里 全岛热热闹闹迎2027年
 
 *2026-12-31 22:32｜8world*
@@ -651,6 +787,30 @@ MHC和合作伙伴正通过电邮通知可能受影响的会员，说明涉及�
 警方逮捕了涉嫌毒品相关罪行的45岁男子，并起获一件吸毒用具作为案件证物。案件已交由中央肃毒局处理。
 
 標籤：中央肃毒局、Central Narcotics Bureau (CNB)、毒品、drugs、乌节路、Orchard Road
+
+
+---
+### 安华：除阿末扎希外 所有巫统部长将继续履职
+
+*2026-12-31 22:49｜8world*
+
+摘要：安华说，除阿末扎希外，所有巫统部长将继续留在内阁履职。
+
+阿末扎希已不再担任部长；安华曾献议他出任首相署部长，期限至31日决定。
+
+巫统将把是否继续留在政府和内阁的问题，交由明年1月9日特别代表大会决定。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fweb_6.png%3Fitok%3D8RlfbMJ6&q=75"></div><p align="center"><em>安华在布城出席活动。（图：星洲日报）</em></p>
+
+马来西亚首相安华表示，除了前副首相阿末扎希，所有巫统部长将继续留在内阁中履行各自职务。《星洲日报》报道，安华今晚（31日）在布城出席活动后，答复媒体询问时表示，自己不负责巫统的事务，但巫统的部长将继续留在内阁服务。他也指出，阿末扎希已不再担任部长。较早前，安华向阿末扎希献议让他出任首相署部长，并给予对方截至今天的期限，以决定是否接受有关委任。不过，巫统昨晚开会后决定，将是否继续留在政府及内阁的问题，。
+
+而政府首席秘书山苏阿兹里今天指出，明年的首次内阁会议将在1月6日举行，并由首相安华主持，有五名国民阵线部长确认出席。他们分别是国防部长莫哈末卡立诺丁、首相署（法律及体制改革）部长阿莎丽娜、投资、贸易及工业部长佐哈利，以及种植及原产业部长诺莱妮四位巫统部长，以及担任天然资源及环境永续部长的沙巴人民团结党主席亚瑟古律。
+
+標籤：马国国阵退出团结政府、马来西亚、Malaysia、Anwar、巫统、UMNO、安华
 
 
 ---
@@ -1380,86 +1540,6 @@ MHC和合作伙伴正通过电邮通知可能受影响的会员，说明涉及�
 
 
 ---
-### 特斯拉司机高速公路上疑睡着 网民批罔顾安全
-
-*2026-12-31 13:53｜8world*
-
-摘要：美国加州28日一名特斯拉女司机被拍到在高速公路行驶时闭眼，疑似睡着，引发网民批评。
-
-拍摄者推测她可能使用特斯拉自动驾驶功能，并指即使车辆具备自动驾驶，司机也不应睡觉。
-
-警方强调驾驶时睡觉违法，启用自动驾驶仍须随时留意路况并准备接管；涉事女子是否被控暂不清楚。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Ftesla.jpg%3Fitok%3DsXo1srTS&q=75"></div>
-
-特斯拉女司机被拍到在汽车沿高速公路行驶时，疑似在驾驶座上熟睡。（图：纽约邮报）
-
-美国一名驾驶特斯拉汽车的女子被拍到在高速公路上行驶途中，竟双眼紧闭，疑似在驾驶座上睡着。视频在网上流传后引发热议，不少网民批评女子罔顾自身及其他道路使用者的安全。
-
-综合美国媒体《纽约邮报》（New York Post）及福克斯40电视台报道，这起事件发生于星期一（28日），地点在加利福尼亚州一条高速公路的东向车道。
-
-网上流传的视频显示，一辆特斯拉汽车正在高速公路上行驶，驾驶座上的女子双眼紧闭，似乎已经睡着。
-
-拍摄视频的摄影记者埃尔斯（Chris Else）推测，女子当时很可能正在使用特斯拉的自动驾驶功能。
-
-他在社交媒体Instagram发文批评女子的行为离谱且危险，强调即使汽车具备自动驾驶功能，司机也不应在行驶途中睡觉。
-
-他也表示，自己绝不会完全信赖电脑代为驾驶。
-
-不少网民也批评女子罔顾道路安全。一名特斯拉车主留言说，即使启用完全自动驾驶（Full Self-Driving，简称FSD）功能，自己也绝不会在驾驶时睡觉。
-
-不过，也有网民为女子辩护，认为特斯拉与Waymo的自动驾驶汽车并无区别。
-
-今年9月，加州也有一名特斯拉司机涉嫌在高速公路上开车时睡着，被警方截停。
-
-警方强调，驾驶时睡觉属于违法行为，即使启用自动驾驶功能，司机仍须留意路况，随时准备接管车辆。
-
-特斯拉的系统也能检测司机是否不当使用有关功能，违规者可能被暂停使用有关功能一个星期。 目前尚不清楚涉事女子是否会面对刑事指控。
-
-標籤：TESLA、女司机、car、睡觉、危险驾驶
-
-
----
-### 金正恩誓言深化朝俄关系 开拓双边合作新领域
-
-*2026-12-31 12:31｜8world*
-
-摘要：金正恩向普京发新年贺电，称将推动朝俄关系发展并开拓合作新领域。
-
-金正恩称俄罗斯是朝鲜传统友好国家和强大盟友，将巩固政治军事同盟，并在乌克兰冲突上支持俄罗斯。
-
-韩国称将继续推动半岛和平与朝美对话；韩国情报机构指朝鲜2026年窃取70亿美元加密货币。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-朝鲜和俄罗斯关系更进一步。朝鲜领袖金正恩向俄罗斯总统普京，发出新年贺电时表示，将推动朝俄两国关系积极发展，并着重于开拓双边关系合作新领域。
-
-金正恩早前在2027年度施政演说中强调，将继续把发展同中国的关系，列为外交政策的首要任务，并坚定的维护双方核心利益，共同促进地区和平与安全。
-
-在谈到同俄罗斯的关系时，金正恩形容俄罗斯是朝鲜的传统友好国家和强大的盟友，朝鲜将继续巩固朝俄政治军事同盟关系，并且将在乌克兰冲突上，全力向俄罗斯提供政治和军事支持。
-
-俄罗斯克里姆林宫回应说，莫斯科高度重视发展同朝鲜的关系，俄罗斯将按照两国领导人签署的《全面战略伙伴关系条约》，继续履行承担的义务。
-
-在这同时,韩国表示将继续努力推动朝鲜半岛和平，并承诺继续促成朝鲜和美国展开对话。
-
-金正恩在早前的施政演说中，誓言继续维持对首尔的敌对立场，韩国统一部对此表示遗憾。
-
-韩国国家情报院发布的最新报告说，朝鲜在2026这一年，通过入侵海外虚拟资产企业，窃取70亿美元的加密货币,创下新高。
-
-报告提到,朝鲜一直将黑客攻击作为规避国际制裁，获取外汇的主要手段。
-
-报告也指出，随着人工智能越来越广泛的应用在网络攻击和防御，明年发生大规模连锁损害的风险将进一步提高。
-
-標籤：朝鲜、金正恩、俄罗斯
-
-
----
 ### 中国宣布召回逾90万辆汽车 涉宝马丰田和马赛地－奔驰等
 
 *2026-12-31 22:14｜8world*
@@ -1956,7 +2036,7 @@ MHC和合作伙伴正通过电邮通知可能受影响的会员，说明涉及�
 
 股市动态：美国华尔街股市走低。道琼斯工商指数下跌57点，报5万零482点；标准与普尔500指数退低12点，报7419点；反映科技股走势的纳斯达克指数下滑97点，报2万5091点。交易员说，美国对古巴发动军事打击，加剧了地缘政治的不确定性。此外，美国总统特朗普表示不会签署国会通过的晶片出口管制法案，但也不会否决法案，而是让法案自动生效，拖累科技股下跌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F21%2Fistock-1220666187.jpg%3Fitok%3Dd873YWed&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/21/istock-1220666187.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 道琼斯工商指数下跌57点，报5万零482点；标准与普尔500指数退低12点，报7419点；反映科技股走势的纳斯达克指数下滑97点，报2万5091点。
 
@@ -1980,7 +2060,7 @@ MHC和合作伙伴正通过电邮通知可能受影响的会员，说明涉及�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fistock-680961888.jpg%3Fitok%3DmdQoH5uq&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/istock-680961888.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 新柔地铁明年通车及农历新年跨境消费将对令吉带来温和的正面影响，主要驱动因素仍是宏观经济、外来投资与货币政策。受访的汇率分析员预计，2027年上半年新元兑令吉将在3.15至3.23区间波动。
 
@@ -1998,7 +2078,7 @@ MHC和合作伙伴正通过电邮通知可能受影响的会员，说明涉及�
 
 沈茂雄则认为，跨境消费增加将为令吉带来温和的正面影响，但资金流动的规模可能不足以成为影响汇率的因素。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fistock-179671898.jpg%3Fitok%3DQKA0DA9M&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/istock-179671898.jpg?w=1200&ssl=1&quality=75"></div>
 
 马来亚银行外汇研究与策略主管安迪表示，近期令吉兑新元走弱，部分原因是新元表现异常强劲，但这不一定意味着马国经济基本面恶化。
 
@@ -2020,7 +2100,7 @@ MHC和合作伙伴正通过电邮通知可能受影响的会员，说明涉及�
 
 此外，渣打银行预计，未来几个月美元将走强，新元可能承受贬值压力。不过，新加坡经济基础稳健，预计可减缓新元的跌幅。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fsd-ringgit-v2.png%3Fitok%3DkXV86iX2&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/28/sd-ringgit-v2.png?w=1200&ssl=1&quality=75"></div>
 
 花旗银行亚洲新兴市场利率及外汇策略主管罗希特·加格（Rohit Garg）指出，新元兑一篮子货币的汇率预计保持稳定，而令吉整体走势也相对平稳。
 
@@ -2120,7 +2200,7 @@ MHC和合作伙伴正通过电邮通知可能受影响的会员，说明涉及�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F06%2F14%2F063_1401745675.jpg%3Fitok%3DTqxIYBje&q=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/06/14/063_1401745675.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
 
 道琼斯工商指数下跌19点，报4万9781点；标准与普尔500指数跌31点，报7318点；反映科技股走势的纳斯达克指数下滑271点，报2万4746点。
 
@@ -2214,7 +2294,7 @@ MHC和合作伙伴正通过电邮通知可能受影响的会员，说明涉及�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F2026-12-21t221132z_999562718_up1emcl1pn7jj_rtrmadp_3_soccer-england-che-avl.jpg%3Fitok%3DS32J1mf7&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/2026-12-21t221132z_999562718_up1emcl1pn7jj_rtrmadp_3_soccer-england-che-avl.jpg?w=1200&ssl=1&quality=75"></div>
 
 切尔西以0比2，输给十人作战的埃斯顿维拉。（图：路透社）
 
@@ -2228,7 +2308,7 @@ MHC和合作伙伴正通过电邮通知可能受影响的会员，说明涉及�
 
 *2026-12-21 07:16｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F958273824_1483058869935061_5145030048917278533_n.jpeg%3Fitok%3Dd2H-jJZg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/958273824_1483058869935061_5145030048917278533_n.jpeg?w=1200&ssl=1&quality=75"></div>
 
 巴列卡诺以3比2，击退马拉加。（图：Facebook/巴列卡诺）
 
@@ -2242,7 +2322,7 @@ MHC和合作伙伴正通过电邮通知可能受影响的会员，说明涉及�
 
 *2026-12-21 07:12｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F958611738_1153918187277163_328518963534529238_n.jpeg%3Fitok%3DMOV9lAGQ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/958611738_1153918187277163_328518963534529238_n.jpeg?w=1200&ssl=1&quality=75"></div>
 
 菲奥伦蒂那以1比3，输给博洛尼亚。（图：Facebook/菲奥伦蒂那）
 
@@ -2256,7 +2336,7 @@ MHC和合作伙伴正通过电邮通知可能受影响的会员，说明涉及�
 
 *2026-12-21 07:06｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F2026-12-20t170012z_1848991490_up1emck1b8a0y_rtrmadp_3_soccer-germany-fcu-tsg.jpg%3Fitok%3DPdwt9oro&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/2026-12-20t170012z_1848991490_up1emck1b8a0y_rtrmadp_3_soccer-germany-fcu-tsg.jpg?w=1200&ssl=1&quality=75"></div>
 
 柏林联盟以1比5，惨败给霍芬海姆。（图：路透社）
 
@@ -2270,7 +2350,7 @@ MHC和合作伙伴正通过电邮通知可能受影响的会员，说明涉及�
 
 *2026-12-21 07:03｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F2026-12-20t181912z_699633798_up1emck1evz51_rtrmadp_3_soccer-england-ars-mun.jpg%3Fitok%3D0GgHXDRt&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/2026-12-20t181912z_699633798_up1emck1evz51_rtrmadp_3_soccer-england-ars-mun.jpg?w=1200&ssl=1&quality=75"></div>
 
 阿申纳以3比2，击退曼彻斯特联队，继续高居积分榜榜首，曼联继续忝陪末席。（图：路透社）
 
@@ -2314,7 +2394,7 @@ MHC和合作伙伴正通过电邮通知可能受影响的会员，说明涉及�
 
 *2026-12-20 11:48｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fimage-98cdd4ba.jpg%3Fitok%3DYaahFqFN&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/image-98cdd4ba.jpg?w=1200&ssl=1&quality=75"></div>
 
 曼彻斯特市队以2比1，击败赫尔市。（图：法新社）
 
@@ -2338,7 +2418,7 @@ MHC和合作伙伴正通过电邮通知可能受影响的会员，说明涉及�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F1812soccer.jpeg%3Fitok%3DobDFHkLp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1812soccer.jpeg?w=1200&ssl=1&quality=75"></div>
 
 西甲联盟主席特巴斯（Javier Tebas）。（图：路透社）
 
@@ -2368,7 +2448,9 @@ MHC和合作伙伴正通过电邮通知可能受影响的会员，说明涉及�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_se.jpg%3Fitok%3Du3n5W7Js&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_se.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_20206recap_jeremy_chan_02.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：艺人IG）</em></p>
 
 今天（31日）是2026年的最后一天，本地艺人纷纷在社媒回顾这一年的点滴，有欢笑、有感动，也有成长与收获。来看看他们如何告别2026，又对2027年许下什么新愿望！
 
@@ -2426,13 +2508,15 @@ MHC和合作伙伴正通过电邮通知可能受影响的会员，说明涉及�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_km.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231ent_e-news_love-972-programme-reshuffle_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：meWATCH）</em></p>
 
 陪伴无数听众走过美好的早晨时光、屡获《红星大奖》肯定的LOVE 972王牌早班《早安！玉建煌崇》，将在明天（2027年1月1日）正式告一段落。
 
 从2027年1月4日起，陈碧玉与陈建彬将分别调往其他时段，李国煌与周崇庆则继续留守早班阵地，携手新加入的蔡荣祖和陈粉樱，以全新组合《圈粉蔡煌崇》之名，每天早上6am至11an陪伴听众开启新的一天。 来听6位DJ面对班次变动的真实心情与期待。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231ent_e-news_love-972-programme-reshuffle_02.png%3Fitok%3Dv6Hu4LNj&q=75"></div><p align="center"><em>（图：陈碧玉提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231ent_e-news_love-972-programme-reshuffle_02.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：陈碧玉提供）</em></p>
 
 陈碧玉坦言早有心理准备，因此对离开早班并不感到意外或失落。过去一、两年，4人已陆续讨论过未来安排，甚至考虑到工作与体力状况，大家都明白组合不可能永远不变。“所以不是突然接到通知，觉得为什么做得好好的，却要把我们分开？”
 
@@ -2442,7 +2526,7 @@ MHC和合作伙伴正通过电邮通知可能受影响的会员，说明涉及�
 
 她眼中的洪圣安幽默有才华，两人年龄与成长背景不同，在音乐品味和生活经历上料能擦出不一样火花。她透露，《早安！玉建煌崇》4人未来仍有望透过方言版播客延续合作，详情待定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231ent_e-news_love-972-programme-reshuffle_03.png%3Fitok%3DGY16EAzh&q=75"></div><p align="center"><em>（图：陈建彬提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231ent_e-news_love-972-programme-reshuffle_03.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：陈建彬提供）</em></p>
 
 对于换班安排，“大哥”陈建彬显得相当淡定——他早在一年前就已向管理层表达不想再做早班的意愿。
 
@@ -2450,7 +2534,7 @@ MHC和合作伙伴正通过电邮通知可能受影响的会员，说明涉及�
 
 新的一年，陈建彬将调往上午11am至下午2am，与蔡礼莲及吕霖轩搭档《霖礼彬纷午餐会》。目前尚未正式合作，他对新组合暂无具体想法，但希望能带给听众轻松愉快的午餐时光与轻资讯，内容上也会贴近时段，探讨饮食话题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231ent_e-news_love-972-programme-reshuffle_04.jpg%3Fitok%3D6EEjjbAj&q=75"></div><p align="center"><em>（图：李国煌社交媒体）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231ent_e-news_love-972-programme-reshuffle_04.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：李国煌社交媒体）</em></p>
 
 留守早班的李国煌，同样对节目结束不感惊讶。在他看来，一个节目能走过这么多年已非常难得，也到了让听众换口味的时候。“很多东西久了之后，一定会下斜坡。不管当年做得多好、多受欢迎，到某个阶段还是会慢慢下滑。”趁大家还怀念时画下句点，日后4人若偶尔合体，反而更令人期待。
 
@@ -2458,13 +2542,13 @@ MHC和合作伙伴正通过电邮通知可能受影响的会员，说明涉及�
 
 至于他一贯幽默、敢讲的风格，基本特色会保留，但内容和呈现方式会调整。他特别强调，“幽默”并非没有界限，涉及政治、宗教、种族等课题更须谨慎。“最重要的是，每一个话题讲出来，除了好笑之外，听众还能从中得到什么。”他希望未来在用词与视角上更深入，多关注国内外时事并思考事件背后的原因，让听众每天早上既能笑一笑，也有所收获。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231ent_e-news_love-972-programme-reshuffle_05.png%3Fitok%3DDq7WwhN8&q=75"></div><p align="center"><em>（图：周崇庆提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231ent_e-news_love-972-programme-reshuffle_05.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：周崇庆提供）</em></p>
 
 周崇庆坦言，得知消息时虽不惊讶，但心里仍有些不舍。最让他留恋的，是4人多年累积的默契与日常点滴——比如每个星期五，陈建彬总会特地买沙爹米粉给他“放纵”一下。这些看似平常的小事，反而成了最难忘的回忆。
 
 谈到早班新搭档，他与蔡荣祖曾有合作，彼此熟悉；首次合作的陈粉樱则让他格外期待。他笑称陈粉樱个性亲切，是个“傻大姐”，相信很容易与3位男主持人擦出火花。不过，陈粉樱除了得适应早起，也要习惯与3个男人共事配合。周崇庆相信新组合能在熟悉感中带来新鲜感，希望听众给予4位主持人适应的时间与空间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231ent_e-news_love-972-programme-reshuffle_06.jpeg%3Fitok%3DiPgGlhpn&q=75"></div><p align="center"><em>（图：蔡荣祖提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231ent_e-news_love-972-programme-reshuffle_06.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：蔡荣祖提供）</em></p>
 
 二度进入早班的蔡荣祖，心情既期待又不舍。他曾是《早安！玉建蔡煌崇》的一员一年多，但当时节目班底稳固，他自喻像个“实习生”，主要学习适应本地听众的习惯、语言表达与广播文化。
 
@@ -2472,7 +2556,7 @@ MHC和合作伙伴正通过电邮通知可能受影响的会员，说明涉及�
 
 这次正式成为早班固定班底，他希望把向李国煌学到的主持技巧与华语表达，以及从蔡礼莲身上加深对本地媒体与音乐文化的理解，通通融会贯通。自认慢热的他，经过几年历练已更懂本地听众，期盼在新节目展现放松、搞笑的一面，用冷幽默与无厘头陪大家开心展开新一天。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231ent_e-news_love-972-programme-reshuffle_07.png%3Fitok%3DObgVvq1F&q=75"></div><p align="center"><em>（图：陈粉樱提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231ent_e-news_love-972-programme-reshuffle_07.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：陈粉樱提供）</em></p>
 
 对陈粉樱而言，最大的挑战是告别经营了18年的下午班。过去她长期主持保健与烹饪节目，“18年了，说放就放，真的会有点舍不得。”所幸未来虽不再主持保健节目，烹饪节目仍会继续。
 
@@ -2497,6 +2581,8 @@ MHC和合作伙伴正通过电邮通知可能受影响的会员，说明涉及�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_bts_v_jang_won-young_01.jpg?w=1200&ssl=1&quality=75"></div>
 
 （综合讯）韩国媒体“Dispatch”每逢元旦是否公开“元旦情侣”，总是备受外界关注，随着2027年即将到来，外界纷纷好奇，今年又会是哪对明星恋人被公开。而近日网络上流传一则预测新年第一对演艺圈情侣的帖文，当中出现神秘缩写“ㄱㅌㅎ♥ㅈㅇㅇ”，被不少网友解读为BTS成员V（金泰亨）和IVE张员瑛，让两人恋爱传闻再度掀起讨论。
 
@@ -2524,53 +2610,53 @@ MHC和合作伙伴正通过电邮通知可能受影响的会员，说明涉及�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-interior-_5.jpg%3Fitok%3DuPdaiG7S&q=75"></div><p align="center"><em>（图：商家提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-interior-_5.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：商家提供）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-_1.jpg%3Fitok%3DDcx-jhOg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-_1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-_2.jpg%3Fitok%3DixRNAB6q&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-_2.jpg?w=1200&ssl=1&quality=75"></div>
 
 广东顺德近年爆红的“干蒸”料理，终于来到新加坡啦！全新粤菜餐馆蒸顺（Zhen Shun）进驻VivoCity，标榜是本地第一间开在购物商场里的顺德干蒸专门店。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-1.jpg%3Fitok%3D3aCF9Y66&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 所谓干蒸，不是用水蒸，而是在密封铁锅里用约300°C的高温把食材“火蒸”熟，不加水，让食材靠自身汁水煮熟，吃起来外皮带点焦香、里面嫩滑多汁，还有镬气。餐馆超过30道菜，价格从$6.80起，全部现点现蒸，上桌时铁锅还滋滋作响。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-2.jpg%3Fitok%3DmKoDftWo&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-2.jpg?w=1200&ssl=1&quality=75"></div>
 
 vibes这次受邀试吃，先说结论：如果你喜欢粤菜那种“镬气+鲜味+重口味”，这间值得专程去VivoCity一趟。试吃菜单里最惊艳的是 豉汁黄鳝（Eel in Fermented Black Bean Sauce，$16.80） ，黄鳝肉弹牙，豉汁是餐馆自制的发酵豆豉酱，咸香浓郁又不会死咸，锅底那层焦脆的“锅巴”记得铲起来吃。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-3.jpg%3Fitok%3D8NuiKqIs&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-3.jpg?w=1200&ssl=1&quality=75"></div>
 
 干蒸黄花鱼配香辣黄灯笼椒（Yellow Croaker with Yellow Chilli Sauce，$36.80） 也很特别，鱼肉嫩滑，黄灯笼椒的酸辣把鲜味提得很亮，爱吃辣的人会一口接一口。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-4.jpg%3Fitok%3DRrB9z3TB&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-4.jpg?w=1200&ssl=1&quality=75"></div>
 
 窝蛋梅菜肉饼（Pork Patty with Mei Cai & Egg，$8.80） 是家常菜的升级版，肉饼蒸得松软多汁，梅菜咸香，中间那颗蛋半熟，戳破后蛋液混进肉汁里，非常下饭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-5.jpeg%3Fitok%3DAuXMspg6&q=75"></div><p align="center"><em>（摄影：吴淑慧）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-5.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（摄影：吴淑慧）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-6.jpg%3Fitok%3DciwZjoFB&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-6.jpg?w=1200&ssl=1&quality=75"></div>
 
 干香猪颈肉（Pork Jowl with Ginger & Scallion，$12.80） 边缘微焦，咬下去爽脆带油脂香； 豉香排骨（Pork Ribs with Fermented Black Beans，$8.50） 入味又不柴，豉香和排骨的肉甜平衡得刚好。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-7.jpg%3Fitok%3DfUFiHZSu&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-7.jpg?w=1200&ssl=1&quality=75"></div>
 
 粤式酸甜炸蛋（ Canto Sweet & Sour Fried Eggs，$9.80 ）是四颗蛋一起炸，外皮酥脆、里面还是流心，酸甜酱汁开胃，视觉和口感都很有记忆点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-8.jpg%3Fitok%3DEzB6tHJP&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-8.jpg?w=1200&ssl=1&quality=75"></div>
 
 烤鸭伊面（Roast Duck Yee Fu Noodles，$24.80） 用的熟成烤鸭经过最多10天干式熟成，鸭味更浓、肉质更嫩，伊面吸满微甜酱汁，是整桌人都会想夹的一道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-interior-_1.jpg%3Fitok%3DSaKeBGYo&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-interior-_1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-interior-_2.jpg%3Fitok%3D-kJpgCKz&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-interior-_2.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-interior-_3.jpg%3Fitok%3DnMSFmG6d&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-interior-_3.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-interior-_4.jpg%3Fitok%3DboSGrjjM&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_zhen-shun-interior-_4.jpg?w=1200&ssl=1&quality=75"></div>
 
 蒸顺落地窗望出去就是圣淘沙，室内以深蓝、沙色、木饰面和藤背椅为主，还有岭南“满洲窗”灵感的彩色玻璃。开放式厨房让你可以看到师傅在铁锅前现蒸，圆桌和卡座都适合家庭聚餐。想吃顺德干蒸又不想飞广东，这间可以先记下来。
 
@@ -2596,9 +2682,9 @@ Burberry首席创意总监Daniel Lee称赞孙千兼具多元表演魅力与优�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sy.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_burberry-sun-qian-cover.jpg%3Fitok%3DARApz-WT&q=75"></div><p align="center"><em>（图：Burberry）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_burberry-sun-qian-cover.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：Burberry）</em></p>
 
 中国女星 孙千 今年凭借电视剧 《早春晴朗》 人气飙升，与 井柏然 的甜蜜对手戏更让不少剧迷看得脸红心跳。拥有172cm高挑身材的她，不仅在影视圈表现亮眼，也深受时尚品牌青睐。
 
@@ -2606,7 +2692,7 @@ Burberry首席创意总监Daniel Lee称赞孙千兼具多元表演魅力与优�
 
 拥有一双据说长达111cm的逆天长腿，加上从小学芭蕾舞练就的优雅仪态，孙千堪称天生的衣架子。甜美脸蛋与超模般高挑身材形成反差，让她圈粉无数。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_burberry-sun-qian-joins-burberry-family.jpg%3Fitok%3DcO3JquYY&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_burberry-sun-qian-joins-burberry-family.jpg?w=1200&ssl=1&quality=75"></div>
 
 原本担任Celine品牌大使的孙千，在年底惊喜转换时尚阵营，投入Burberry怀抱。品牌首席创意总监Daniel Lee赞孙千拥有多元的表演魅力，以及优雅从容的气质。
 
@@ -2614,7 +2700,7 @@ Burberry首席创意总监Daniel Lee称赞孙千兼具多元表演魅力与优�
 
 孙千则表示：“很早就与Burberry相识，像是一位认识很久的老朋友。根植于英伦百年匠艺与传承，Burberry始终保有不断创新的活力与精神。很开心能够与Burberry携手同行，在经典之中，探索更多不一样的表达。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_sun-qian2.jpg%3Fitok%3DsiOE_dH5&q=75"></div><p align="center"><em>（图：艺人微博）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_sun-qian2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：艺人微博）</em></p>
 
 随着新身份官宣，孙千率先演绎品牌新春系列的多张照片也曝光。
 
@@ -2654,6 +2740,70 @@ Briel Adams-Wheatley于25日在IG分享老公Adam Adams-Wheatley送上的圣诞�
 
 
 ---
+### 滨海湾跨年倒数2027 4场烟花秀点亮夜空
+
+*2027-01-01 08:31｜吴淑慧*
+
+摘要：市区重建局（URA）主办“滨海湾新加坡跨年倒数2027”，以“Resonance”为主题，烟花秀分4章从10.30pm展开，配乐由新加坡DJ MYRNE操刀。
+
+今年烟花结合海湾弧形浮台辅助发射，点亮滨海湾金沙、艺术科学博物馆和富丽敦酒店一带，吸引大批民众到场迎新。
+
+主办方首次推出环境声直播，并设置“Story Beacons”展示公众与海外人士的2027年愿望，增强现场与线上参与感。
+
+跨年前数周，富丽敦酒店“点亮生命”投影、Bayfront Event Space的PACX Nights及滨海艺术中心免费演出，也为跨年活动预热。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_2.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_3.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_5.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_7.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_6.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_8.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_9.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_11.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_12.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_10.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_13.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_14.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-_15.jpg?w=1200&ssl=1&quality=75"></div>
+
+2027年元旦凌晨，滨海湾夜空被一场绚丽的烟花秀点亮。市区重建局（URA）主办的 “滨海湾新加坡跨年倒数2027” （Marina Bay Singapore Countdown 2027） 圆满举行，配合今年主题“Resonance”，烟花秀分4章展开，从10.30pm开始分段上演，一直延续到2027年，配乐由新加坡DJ MYRNE操刀。今年的烟花还从海湾内的弧形浮台发射辅助烟火，为水岸增添层层光影与色彩。
+
+从主办方发布的照片可以看到，滨海湾金沙、艺术科学博物馆和富丽敦酒店一带的夜空被红、金、蓝、粉等色彩照亮，烟花在水面映出倒影，整个海湾挤满跨年人潮。今年主办方也首次推出环境声直播，让新加坡和世界各地的观众同步感受烟花与现场气氛。滨海湾周边还设置新的“Story Beacons”，展示公众，包括海外人士提交的2027年愿望。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-pacx-2.jpg?w=1200&ssl=1&quality=75"></div>
+
+（图：Urban Redevelopment Authority）
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_marina-bay-countdown-2027-pacx-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+跨年前几周，富丽敦酒店外墙从2026年12月26日至31日每晚亮起“点亮生命”灯光投影，展示十位残障艺术家的原创作品；Bayfront Event Space首次迎来PACX Nights，带来美食、音乐和粉丝文化；滨海艺术中心的Come Together免费演出也为跨年气氛加温。烟花、灯光、音乐和人潮，把2026年的最后一夜定格在滨海湾。
+
+標籤：Marina Bay Singapore Countdown 2027、滨海湾新加坡跨年倒数2027
+
+
+---
 ### 梅艳芳逝世23周年，骨灰仍下落不明 梅妈灵位已安放两女儿之间
 
 *2027-01-01 08:06｜vibes by 8world*
@@ -2670,7 +2820,7 @@ Briel Adams-Wheatley于25日在IG分享老公Adam Adams-Wheatley送上的圣诞�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_anita-mui-tam-mei-kam-2.jpg%3Fitok%3DdL8EORKq&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_anita-mui-tam-mei-kam-2.jpg?w=1200&ssl=1&quality=75"></div>
 
 （综合讯）2026年12月30日，梅艳芳逝世23周年。梅艳芳国际歌迷会会长苏笑贞及前经理人王敏慧联同数十歌迷到省善真堂拜祭，现场摆满鲜花和祭品，包括多束粉紫色和黄色玫瑰，祭桌上堆满港式奶茶、可乐、蛋挞、点心、水果、糕点，甚至还有歌迷亲手折叠的整袋纸扎金元宝。有人细心展示多张梅艳芳生前的经典舞台剧照，包括她最后演唱会中身穿白色婚纱登上长梯的经典背影；也有歌迷在卡片上写着：“留下只有思念，我们的梅艳芳”、“1230 永远怀念你，我们一直都在你身边”。但提到梅艳芳的骨灰，苏笑贞坦言至今仍感失落，透露警方调查暂无新进展。
 
@@ -2702,7 +2852,7 @@ Briel Adams-Wheatley于25日在IG分享老公Adam Adams-Wheatley送上的圣诞�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_twices-tzuyu-1.jpg%3Fitok%3DCXfXCdbh&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_twices-tzuyu-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 （综合讯）2027年元旦，周子瑜用一封亲笔手写信，给粉丝丢了一颗震撼弹。她今天（2027年1月1日）在IG无预警宣布将展开个人演艺活动，消息一出掀起热议。
 
@@ -2732,7 +2882,7 @@ Bruce Willis 2022年确诊失语症后退出影坛，隔年再被诊断患上额
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_bruce-willis-1.jpg%3Fitok%3D0zzoYkNw&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ent_bruce-willis-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 （综合讯）跨年前，Bruce Willis的妻子Emma Heming在IG贴出一张黑白合照，纪念两人当初相遇的日子。她写道，自己在19年前找到了最喜欢的人，也经历了此生最伟大的爱情。照片曝光后，不少网友在底下留言，有人说：“我们都爱他，他是名传奇”，有人说：“而他找到了真正的灵魂伴侣，祝你们周年快乐”，也有人写下自己的故事：“我的丈夫患有末期阿兹海默症，我们仍然玩得很开心，但放手真的好难。”
 
@@ -2762,7 +2912,7 @@ Emma Heming昨天（2026年12月31日）在IG发文，表示自己在19年前找
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_zhang-linghe-1.jpg%3Fitok%3DsR5485fi&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_zhang-linghe-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
 
 2026年，张凌赫在不少人心里走了1年。 2027年，他要转1年了！
 
@@ -2794,13 +2944,13 @@ Emma Heming昨天（2026年12月31日）在IG发文，表示自己在19年前找
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_this-city-never-sleeps_04.jpg%3Fitok%3DLBj9yIUK&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_this-city-never-sleeps_04.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_this-city-never-sleeps_02.jpg%3Fitok%3DdWjTo1sg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_this-city-never-sleeps_02.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_this-city-never-sleeps_03.jpg%3Fitok%3D_ierLlkC&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_this-city-never-sleeps_03.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_this-city-never-sleeps_01.jpg%3Fitok%3DYaAnDebO&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_this-city-never-sleeps_01.jpg?w=1200&ssl=1&quality=75"></div>
 
 2026年的TVB台庆剧之一《璀璨之城》，经历了停拍、易角、播出时闹出靠女演员的裸露戏份博眼球、主演被批矮化女演员之间的比较行为等风波后，依旧成为自2025年以来首播首周收视最高的剧集。
 
@@ -2838,27 +2988,27 @@ Emma Heming昨天（2026年12月31日）在IG发文，表示自己在19年前找
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_liang01.jpg%3Fitok%3DbK8teSB8&q=75"></div><p align="center"><em>阿德师傅在柏伶一家人咖啡店开档长达12年，后来创立了德记鸡饭。（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_liang01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>阿德师傅在柏伶一家人咖啡店开档长达12年，后来创立了德记鸡饭。（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_liang02.jpg%3Fitok%3DM5e3-dat&q=75"></div><p align="center"><em>百日鸡的肉质厚实饱满juicy，吃起来口感不同。（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_liang02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>百日鸡的肉质厚实饱满juicy，吃起来口感不同。（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_liang03.jpg%3Fitok%3D4Rj6D4JP&q=75"></div><p align="center"><em>上桌前撒上炸葱，不需要加任何调味料已经很好吃。（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_liang03.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>上桌前撒上炸葱，不需要加任何调味料已经很好吃。（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_liang04.jpg%3Fitok%3DS2sLWQLJ&q=75"></div><p align="center"><em>店家的蜜汁叉烧和脆皮烧肉使用本地新鲜猪肉。（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_liang04.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>店家的蜜汁叉烧和脆皮烧肉使用本地新鲜猪肉。（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_liang06.jpg%3Fitok%3DiiV7VUI4&q=75"></div><p align="center"><em>泰式炸豆腐（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_liang06.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰式炸豆腐（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_liang05.jpg%3Fitok%3DWeSg4oqG&q=75"></div><p align="center"><em>南乳炸肉面（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_liang05.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>南乳炸肉面（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_liang07.jpg%3Fitok%3DBu0wuWWU&q=75"></div><p align="center"><em>酸菜（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_liang07.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>酸菜（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_liang09.jpg%3Fitok%3DWiPdPzOi&q=75"></div><p align="center"><em>百日鸡一只平均1.9-2kg。（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_liang09.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>百日鸡一只平均1.9-2kg。（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_liang08.jpg%3Fitok%3DvcSxlSyK&q=75"></div><p align="center"><em>阿德师傅VS徒弟阿良师傅，阿良师傅是西餐总厨厨师出身。（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_liang08.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>阿德师傅VS徒弟阿良师傅，阿良师傅是西餐总厨厨师出身。（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_liang10.jpg%3Fitok%3DFaSOG_AQ&q=75"></div><p align="center"><em>百日鸡是本地甘榜鸡和大型鸡种，在空地饲养100-120天的走地鸡。（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_liang10.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>百日鸡是本地甘榜鸡和大型鸡种，在空地饲养100-120天的走地鸡。（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_liang11.jpg%3Fitok%3D_AQAiFHD&q=75"></div><p align="center"><em>良记烧腊位于新山Eco Botanic，2026年10月才开业。（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_liang11.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>良记烧腊位于新山Eco Botanic，2026年10月才开业。（图：李宛纹）</em></p>
 
 不是30天，而是100天！在新山Eco Botanic发现这里的鸡饭有养殖100天的百日鸡！不说不知，原来这家新开的良记烧腊是Perling德记鸡饭的“分身”！
 
@@ -2873,36 +3023,6 @@ Emma Heming昨天（2026年12月31日）在IG发文，表示自己在19年前找
 38, Jalan Eko Botani 3/6, Taman Eko Botani, 79100 Gelang Patah, Johor. 🕥 10.30am-9pm（星期一至五）、 10.30am-9pm（周末）
 
 標籤：烧腊、Eco Botanic、柔佛新山
-
-
----
-### 陆元琪跨年感性忆前夫袁惟仁，放下10年怨恨：宁可记得被疼爱的日子
-
-*2026-12-31 17:51｜vibes by 8world*
-
-摘要：陆元琪在2026年最后一天发文，回顾与已故前夫袁惟仁的过往，坦言离婚后10年来心情复杂，今年送别对方后感触更深。
-
-陆元琪表示，如今已放下怨恨，比起记住不愉快，更愿意保留曾被疼爱的快乐回忆。
-
-陆元琪也透露家里接下来或有大变化，并感谢儿女体贴支持，期许2027年卸下压力、活出新的自己。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_lu_yuan_chi_john_yuan_01.jpeg%3Fitok%3DrtjbM1kj&q=75"></div>
-
-（综合讯）陆元琪在2026年的最后一天发文，感性分享 送走已故前夫袁惟仁 的心情。她坦言10年前结束婚姻，一度五味杂陈，但如今只记得快乐的日子，心中的怨恨已经完全放下，她也向儿女致谢，期许2027年能活出新的自己。
-
-陆元琪今天（31日）在社媒帖文中提到和袁惟仁的过去，她写道：“10年前结束了那段不是不爱，但知道离开是唯一选择的婚姻”，而“今年也送祂去了另一个平行时空。”她坦言，心里五味杂陈了10年，尤其今年每天都被回忆和念头扰乱思绪，“如果不让自己忙碌，那就会陷入隐形的漩涡里。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_lu_yuan_chi_john_yuan_02.jpeg%3Fitok%3DbfdfcQlo&q=75"></div>
-
-她表示，当天早上女儿出门祭拜爸爸，自己仍忍不住耳提面命交代该怎么做、该说些什么，“这种感觉非常之微妙，离都离了，这么多不开心也都发生过了，可是我怎么记着的都是快乐的……”但陆元琪也豁达地认为：“我觉得这样挺好的，与其怀抱着怨恨过余生，我宁可记得那些被疼爱的日子。”
-
-陆元琪透露，接下来家中可能会有“很大的变化”，但感谢儿女愿意支持她，“你们怕我过得太委屈辛苦，便从不把在外面遇到的困难告诉我，这让我很心疼……”期望在2027年解决所有压力与烦恼、专注当好妈妈，“2027，我一定能活出新的自己。祝福你们，在新的一年也都能丰盛结果。”
-
-標籤：陆元琪、Lu Yuan Chi、袁惟仁、袁惟仁病逝、John Yuan
 
 
 ---
@@ -2968,7 +3088,7 @@ Emma Heming昨天（2026年12月31日）在IG发文，表示自己在19年前找
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_km.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261229_ent_music_local-chinese-new-year-song-celebrates-the-spirit-of-homecoming_01.png%3Fitok%3DaOdw05Ki&q=75"></div>
 
@@ -3134,9 +3254,9 @@ Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_km.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_music_joey-wee-original-song-to-feature-at-jiangsu-spring-festival-gala-and-hong_kong-show-on-feb-8.jpeg%3Fitok%3Dy3HX-9PT&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_music_joey-wee-original-song-to-feature-at-jiangsu-spring-festival-gala-and-hong_kong-show-on-feb-8.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
 
 本地歌手黄绣惠迎来演艺事业新喜讯！她昨天（30日）在社媒上难掩兴奋地宣布：“我要上春晚啦！”
 
@@ -3172,7 +3292,7 @@ Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_jaychou_amit_amei.jpg%3Fitok%3D3WadVqKm&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ent_jaychou_amit_amei.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
 
 （综合讯）2026年即将结束，华语乐坛迎来两大惊喜！
 
@@ -3228,7 +3348,7 @@ Molly Tea自2026年3月登陆新加坡后反应热烈，Orchard Central首店开
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_molly-tea-woods-square-render.jpg%3Fitok%3Di5fd1UpS&q=75"></div><p align="center"><em>新店示意图（图：Molly Tea）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_molly-tea-woods-square-render.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新店示意图（图：Molly Tea）</em></p>
 
 住在北部的奶茶控有口福了！中国人气茶饮品牌Molly Tea将于2027年1月6日进驻兀兰Woods Square，开设本地第4家分店，也是品牌首家位于北部的门店。
 
@@ -3236,13 +3356,13 @@ Molly Tea自2026年3月登陆新加坡后反应热烈，Orchard Central首店开
 
 Molly Tea自2026年3月登陆新加坡，掀起一股花香奶茶热潮。Orchard Central首店开幕周末就卖出超过1万8000杯茶饮，创下品牌全球门店纪录，开幕首周排队时间更一度长达5小时。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_molly-tea-premium-jasmine-milk-tea.jpg%3Fitok%3DzQTrA_rY&q=75"></div><p align="center"><em>招牌茉莉奶茶（图：Molly Tea）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_molly-tea-premium-jasmine-milk-tea.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>招牌茉莉奶茶（图：Molly Tea）</em></p>
 
 到Molly Tea不知道喝什么？推荐从品牌全球销量冠军——招牌茉莉奶茶（Premium Jasmine Milk Tea，$5.20）入手。选用广西新鲜双瓣茉莉花，经过7道窨制工序，让高山茶吸收花香，再融入牛奶，主打清新淡雅的花香与奶香。
 
 喜欢果香的，可尝试融合葡萄风味与绵密奶盖的茉莉葡萄奶茶（Premium Jasmine Grape Milk Tea，$6.50）；偏爱浓郁口感的，则可选择缀有茉莉奶油和碧根果碎的雪顶茉莉（Snowy Jasmine，$6.50），或结合椰子水与开心果芝士奶盖的开心果茉莉椰子茶（Pistachio Jasmine Coconut ，$6.20）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_molly-tea-drinks.jpg%3Fitok%3D5K5m9UzQ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_molly-tea-drinks.jpg?w=1200&ssl=1&quality=75"></div>
 
 茉莉葡萄奶茶（左起）、雪顶茉莉、开心果茉莉椰子茶（图：Molly Tea）
 
@@ -3252,7 +3372,7 @@ Molly Tea自2026年3月登陆新加坡，掀起一股花香奶茶热潮。Orchar
 
 想把可爱的粉色周边带回家？1月6日至8日，每天首100名到店消费的顾客可获赠粉色波点随行杯，第101至200名顾客则可获得新加坡限定冰箱贴。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_molly-tea-merchandise.jpg%3Fitok%3Dw7w33Kmq&q=75"></div><p align="center"><em>（图：Molly Tea）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_molly-tea-merchandise.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：Molly Tea）</em></p>
 
 • 1月4日及5日： 试营业期间，6款招牌茶饮享12%折扣。
 
@@ -3290,9 +3410,9 @@ Simon Says也吸纳Prince Coffee House部分旧员工，让老顾客有新聚点
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_km.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ls_food_simon-says_01.jpeg%3Fitok%3DVceQA9lD&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ls_food_simon-says_01.jpeg?w=1200&ssl=1&quality=75"></div>
 
 Simon Goh一手创立的Simon Says Cafe让食客坐拥新加坡河美景。（图：Simon Says提供）
 
@@ -3300,7 +3420,7 @@ Simon Goh一手创立的Simon Says Cafe让食客坐拥新加坡河美景。（�
 
 位于新加坡河畔的Simon Says Cafe，在迷人的河景与悠闲的咖啡馆氛围之外，如果你也是海南人，看到菜单上那些熟悉的菜肴，你也会跟我一样顿时涌起难以言喻的亲切感。尤其餐厅主人Simon Goh（吴适名）也是海南人，我们聊起海南饮食文化时那份发自内心的热爱与坚持，更让这趟探访超越了单纯的觅食，成了一场寻找家乡味道的旅程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ls_food_simon-says_03.png%3Fitok%3D8mgIvzo_&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ls_food_simon-says_03.png?w=1200&ssl=1&quality=75"></div>
 
 童年时玩的Simon Says指令游戏，让Simon取得了灵感。（图：Simon Says提供）
 
@@ -3324,19 +3444,19 @@ Simon与海南美食的缘分已跨越数十年，故事的起点是他的母亲
 
 这次到访，Simon安排了几道最具代表性的菜色，让我重温记忆中的海南滋味。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ls_food_simon-says_06.jpeg%3Fitok%3DGmvxJ9-q&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ls_food_simon-says_06.jpeg?w=1200&ssl=1&quality=75"></div>
 
 海南猪排。（图：Simon Says提供）
 
 早年海南先辈下南洋，在咖啡店里将西式烹调与海南调味融合，创造出经典的海南猪排。它不仅是老咖啡店的饮食记忆，更连接着中西文化与几代人的乡情。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ls_food_simon-says_04.png%3Fitok%3DEKIbr8QN&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ls_food_simon-says_04.png?w=1200&ssl=1&quality=75"></div>
 
 海南杂菜。（图：Simon Says提供)
 
 海南杂菜则尽显家常智慧——黑木耳的爽脆、蔬菜的清新，配上不可或缺的鱿鱼鲜香，不靠华丽摆盘或浓重酱汁，全凭食材搭配、火候与调味的平衡。Simon坚持不以商业化重酱掩盖原味，这份对小时候滋味的守护尤为难得。正如他所言，真正的海南家常菜不求刺激，但求有香气、有层次，吃起来舒服不腻。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ls_food_simon-says_05.jpeg%3Fitok%3DEgumJKOm&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ls_food_simon-says_05.jpeg?w=1200&ssl=1&quality=75"></div>
 
 海南风味Risotto。（图：Simon Says提供）
 
@@ -3344,7 +3464,7 @@ Simon与海南美食的缘分已跨越数十年，故事的起点是他的母亲
 
 Simon Says的菜单并不局限于海南菜，还备有深受本地人喜爱的叻沙、马来风味椰浆饭、辣椒螃蟹馒头、麻辣牛肉小吃、明太子酱烤三文鱼等，甚至还有甘榜白切鸡和梅菜扣肉。无论福建仁、潮州仁、广东人，还是各地游客，都能在此找到心头好。在simon眼中，美食本就无籍贯界限，一顿饭，既能让游子思乡，也能让异乡人相聚。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ls_food_simon-says_07.jpeg%3Fitok%3DqZtSQP-h&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ls_food_simon-says_07.jpeg?w=1200&ssl=1&quality=75"></div>
 
 不同口味的日式雪花冰。（图：Simon Says提供）
 
@@ -3358,11 +3478,11 @@ Simon Says的菜单并不局限于海南菜，还备有深受本地人喜爱的�
 
 我们这一代人，或许已不常吃到长辈亲手做的家常菜，但只要还有人愿意坚持，乡情便不会褪色。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ls_food_simon-says_02_0.png%3Fitok%3D-ikYQY-W&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ls_food_simon-says_02_0.png?w=1200&ssl=1&quality=75"></div>
 
 今晚就来新加坡河畔观赏跨年烟火。（图：Simon Says提供）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261230_ls_food_simon-says_08.jpeg%3Fitok%3DdVvALwdG&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261230_ls_food_simon-says_08.jpeg?w=1200&ssl=1&quality=75"></div>
 
 小吃+小酌，无比惬意。（图：Simon Says提供）
 
@@ -3432,9 +3552,9 @@ Simon Says的菜单并不局限于海南菜，还备有深受本地人喜爱的�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_km.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ls_lifetips_internet-trolls_01.jpg%3Fitok%3DLywFPPGF&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ls_lifetips_internet-trolls_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：Pexels）</em></p>
 
 在这个人人都能发言的网络时代，表达变得前所未有的容易，但也滋生了一个令人忧虑的族群——网络酸民（Internet Trolls）。
 
@@ -3446,7 +3566,7 @@ Simon Says的菜单并不局限于海南菜，还备有深受本地人喜爱的�
 
 这种典型的“损人不利己”，究竟图的是什么？他们哪来的底气？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ls_lifetips_internet-trolls_02.jpg%3Fitok%3Devm-9bbr&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ls_lifetips_internet-trolls_02.jpg?w=1200&ssl=1&quality=75"></div>
 
 在现实生活中，恶言相向需要顾忌形象、承担人际或社会评价的代价。但到了网络世界，一个头像、一串昵称就成了“安全掩体”。在责任感极度松动的匿名环境里，平时受到约束的情绪、偏见与攻击性少了阻力，便一股脑儿地释放出来。然而，匿名不代表无责，隐藏身份也不意味着可以任意践踏他人。
 
@@ -3458,7 +3578,7 @@ Simon Says的菜单并不局限于海南菜，还备有深受本地人喜爱的�
 
 面对面说话时，对方的表情与语气能提醒我们言辞的分寸。但在屏幕前，活生生的人被简化成了一个头像和一段文字，共情能力随之断崖式下降。随手敲下的一句恶毒评论，可能毁掉别人一整天，甚至造成长期的心理创伤。当人不再把对方当成真实的人，残忍便变得轻率。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ls_lifetips_internet-trolls_03.jpg%3Fitok%3DKvX4-oGt&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ls_lifetips_internet-trolls_03.jpg?w=1200&ssl=1&quality=75"></div>
 
 社会当然需要批评，不同的声音也不应一概被贴上“酸民”的标签。但批评必须建立在事实与理据之上。言论自由保障的是表达的空间，而不是免除责任的护身符；若只顾着散播不实言论、恶意诋毁，却拒绝核实与道歉，自由便沦为了伤人的工具。
 
@@ -3486,7 +3606,7 @@ Simon Says的菜单并不局限于海南菜，还备有深受本地人喜爱的�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ls_bodysos_avoid-drinking-5-types-of-tea_01.jpg%3Fitok%3DCJNopnfE&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ls_bodysos_avoid-drinking-5-types-of-tea_01.jpg?w=1200&ssl=1&quality=75"></div>
 
 忙碌之余泡上一杯清茶，是许多人生活中惬意又养生的习惯。然而，茶虽好喝，却并非随时随地、来者不拒。
 
@@ -3494,7 +3614,7 @@ Simon Says的菜单并不局限于海南菜，还备有深受本地人喜爱的�
 
 从现代营养学和食品安全的角度来看，以下这5种茶各有不同的隐患，日常饮用时一定要多留个心眼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ls_bodysos_avoid-drinking-5-types-of-tea_02.jpg%3Fitok%3DpdwgPqV-&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ls_bodysos_avoid-drinking-5-types-of-tea_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：Pexels）</em></p>
 
 “滚烫”的定义以高于65°C为准。世界卫生组织旗下的国际癌症研究机构已将65°C以上的热饮列为2A类致癌物。滚烫的茶水会反复烫伤食道黏膜，日积月累，便增加了食道癌的风险。
 
@@ -3526,7 +3646,7 @@ Simon Says的菜单并不局限于海南菜，还备有深受本地人喜爱的�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ls_sco.jpg%3Fitok%3DbnOF6Cv1&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/29/20261229_ls_sco.jpg?w=1200&ssl=1&quality=75"></div>
 
 位于新加坡大会堂（Singapore Conference Hall）的新加坡华乐团音乐厅将于2026年12月31日起暂时关闭，以进行翻新工程，预计于2031年重新开放。
 
@@ -3562,23 +3682,23 @@ Simon Says的菜单并不局限于海南菜，还备有深受本地人喜爱的�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming1a.jpg%3Fitok%3Dt9M7ZWFM&q=75"></div><p align="center"><em>2026年事业爱情丰收，杨明形容这是相当开心、收获丰富的一年。（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming1a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年事业爱情丰收，杨明形容这是相当开心、收获丰富的一年。（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming2.jpg%3Fitok%3DdN-v8j02&q=75"></div><p align="center"><em>杨明目前在演艺工作与餐饮事业之间两边奔波。（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>杨明目前在演艺工作与餐饮事业之间两边奔波。（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming3.jpg%3Fitok%3D3FP_c7fw&q=75"></div><p align="center"><em>杨明12月22日快闪新山Sutera巡店！（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>杨明12月22日快闪新山Sutera巡店！（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming4.jpg%3Fitok%3D7rTI5cgX&q=75"></div><p align="center"><em>杨明在店里跟粉丝顾客合照、聊天。（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>杨明在店里跟粉丝顾客合照、聊天。（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming5.jpg%3Fitok%3D7wuLgSDA&q=75"></div><p align="center"><em>杨明最喜欢吃叉烧，还说是叉烧养大他的！（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming5.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>杨明最喜欢吃叉烧，还说是叉烧养大他的！（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming6.jpg%3Fitok%3DJ43emN_k&q=75"></div><p align="center"><em>黑胡椒烧鸭（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming6.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黑胡椒烧鸭（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming7.jpg%3Fitok%3DUE1wlJQ6&q=75"></div><p align="center"><em>双拼（烧鸡/白斩鸡）（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming7.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>双拼（烧鸡/白斩鸡）（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming8.jpg%3Fitok%3DT4JbA9Qn&q=75"></div><p align="center"><em>黯然销魂叉烧（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黯然销魂叉烧（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming9.jpg%3Fitok%3DjOkD2CL7&q=75"></div><p align="center"><em>丰六道进驻Sutera潮六鲜鸡煲牛肉火锅，以联营模式扩展烧腊供应。（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming9.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>丰六道进驻Sutera潮六鲜鸡煲牛肉火锅，以联营模式扩展烧腊供应。（图：李宛纹）</em></p>
 
 香港艺人杨明除了活跃于演艺圈，近年来也积极发展餐饮事业。由他参与创办的丰六道烧腊铺从吉隆坡起步后逐步拓展版图，如今更将香港风味烧腊带到新山，进驻Sutera潮六鲜鸡煲牛肉火锅，以联营模式扩展烧腊供应。
 
@@ -3605,86 +3725,6 @@ Simon Says的菜单并不局限于海南菜，还备有深受本地人喜爱的�
 📍 丰六道烧腊铺/潮六鲜鸡煲牛肉火锅 66, Jalan Sutera Tanjung 8/4, Taman Sutera Utama, 81300 Johor Bahru, Johor.
 
 標籤：丰六道、杨明
-
-
----
-### 【JB吃喝玩乐】新山圣诞跨年新去处 Sunway Puteri Hills悠闲趴趴走
-
-*2026-12-24 10:42｜李宛纹*
-
-摘要：Sunway City Iskandar Puteri推出“HAPIDANBUI圣诞音乐节”，活动至12月27日；Sunway Big Box设有Sanrio圣诞打卡屋、小市集和亮灯仪式，消费满RM350（约S$109）可换限定徽章。
-
-HAPIDANBUI是Sanrio于2020年推出的6人男子偶像企划组合，成员包括Pochacco、Tuxedosam、Kerokerokeroppi、Bad Badtz-Maru、Hangyodon和Ahiru no Pekkle。
-
-Sunway Puteri Hills主打户外体验，可看海边灯饰、扭蛋屋，集齐3个印章可免费兑换Gelato冰淇淋；这里也是今年8月开放的新山休闲新地标。
-
-12月31日5pm至12am，Sunway Puteri Hills将办跨年活动，包含Live Band、市集、拍照赠礼、10家餐厅深夜营业，以及Circuit Dynamic Area烟花秀。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox03.jpg%3Fitok%3DNeGeNRwS&q=75"></div><p align="center"><em>圣诞亮灯仪式邀请了网络人气歌手Bell玲惠来演唱（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox06.jpg%3Fitok%3DxBO0RDUH&q=75"></div><p align="center"><em>Sunway Big Box消费满RM350可兑换限定徽章。（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox01.jpg%3Fitok%3Dcrp_1-cS&q=75"></div><p align="center"><em>这里是HAPIDANBUI圣诞音乐节的必来打卡点（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox02.jpg%3Fitok%3Di27hJ2Iz&q=75"></div><p align="center"><em>小小圣诞市集，主要售卖面包、小饼干、冰淇淋和宠物零食（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox04.jpg%3Fitok%3D9B1lISmm&q=75"></div><p align="center"><em>HAPIDANBUI带来不一样的圣诞气氛（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox05.jpg%3Fitok%3DWr2fJHs4&q=75"></div><p align="center"><em>HAPIDANBUI是三丽鸥（Sanrio）于2020年 推出的六人男子偶像企划组合，主打用轻松治愈的氛围给粉丝打气（图：李宛纹）</em></p>
-
-这个圣诞节，Sunway City Iskandar Puteri把HAPIDANBUI Sanrio 6大角色带来新山了！这次的主题是HAPIDANBUI圣诞音乐节，是那种很不一样的圣诞气氛，活动到12月27日。
-
-这里有个特别打造的Sanrio圣诞打卡屋，全部设计到很精致，还有小小圣诞市集，圣诞亮灯仪式还邀请了网络人气歌手Bell玲惠来演唱。在这里消费满RM350（约S$109）可兑换限定徽章。
-
-HAPIDANBUI是Sanrio于2020年推出的6人男子偶像企划组合，主打用轻松治愈的氛围给粉丝打气。成员包括：帕恰狗（Pochacco）、山姆企鹅（Tuxedosam）、大眼蛙（Kerokerokeroppi）、酷企鹅（Bad Badtz-Maru）、人鱼汉顿（Hangyodon）、贝克鸭（Ahiru no Pekkle）。
-
-来这里看HAPIDANBUI海边灯饰和可爱的扭蛋屋，白天和晚上景观大不同。集齐3个印章，可以免费换取Gelato冰淇淋，也有限量周边可以兑换。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills03.jpg%3Fitok%3DzZMZdwcq&q=75"></div><p align="center"><em>这里的餐厅都是独栋山坡式设计（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills04.jpg%3Fitok%3DlrwDSCWx&q=75"></div><p align="center"><em>大家熟悉的连锁南洋餐厅福气安康“升级”为Makan Makan by Hock Kee（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills05.jpg%3Fitok%3Dl1QH9BoM&q=75"></div><p align="center"><em>来这里有一种远离城市繁忙节奏的感觉（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills06.jpg%3Fitok%3DYKygQ83q&q=75"></div><p align="center"><em>小小跨年市集，摊位不多但是有特色（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills08.jpg%3Fitok%3DsuslO6xy&q=75"></div><p align="center"><em>随便逛会出其不意看到圣诞惊喜摆设（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills07.jpg%3Fitok%3DtK4kq89h&q=75"></div><p align="center"><em>领取免费固本可以到Photobooth拍即时照片（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills09.jpg%3Fitok%3DcYdDOmim&q=75"></div><p align="center"><em>不喜欢太热闹，可以考虑来这里跨年倒数和看烟花（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills10.jpg%3Fitok%3D0qkaL5uV&q=75"></div><p align="center"><em>HAPIDANBUI圣诞音乐节活动到12月27日（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills11.jpg%3Fitok%3DG3THhGOU&q=75"></div><p align="center"><em>可爱的扭蛋屋（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills12.jpg%3Fitok%3Dgx70Me46&q=75"></div><p align="center"><em>来这里看HAPIDANBUI海边灯饰（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills13.jpg%3Fitok%3DFQ4DqaYW&q=75"></div><p align="center"><em>集齐3个印章，可以免费换取Gelato冰淇淋（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills01.jpg%3Fitok%3D9C0Uli4E&q=75"></div><p align="center"><em>Sunway Puteri Hills今年8月才正式开放（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills02.jpg%3Fitok%3DTzD34EMf&q=75"></div><p align="center"><em>这家泰国餐厅的最大特色就是在店外停放了一辆可爱古董车（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261224_ls_puterihills14.png%3Fitok%3DN5TDvled&q=75"></div><p align="center"><em>Sunway Puteri Hills能看到Jeffrey Cheah Circuit 赛车场景观。（图：李宛纹）</em></p>
-
-今年8月才正式开放的 Sunway Puteri Hills，最近成为新山值得探索的休闲新地标。这里与一般购物商场很不一样，占地超过10英亩，采用独栋山坡式设计，集合餐厅、咖啡馆及休闲空间。这里最大的特色，就是一边可以眺望柔佛海峡及对岸新加坡方向的海景，另一边则能俯瞰 Jeffrey Cheah Circuit 赛车场景观。无论是吃饭、喝咖啡，还是沿着山坡散步，都有一种远离城市繁忙节奏的感觉。
-
-12月31日，Sunway Puteri Hills 将举办跨年活动，从下午5pm一直持续至凌晨12am，让大家可以在比较轻松的环境中享受美食、音乐与烟花。
-
-在The Viewpoint（Reef Seafood后方），可以欣赏海边现场乐队、萨克斯风演奏，也能点歌+留下自己的故事。现场设有市集摊位，可以寻找饮料、特色小吃及本地特色商品，边逛边吃，为跨年增添热闹气氛。
-
-这里有不少值得拍照的角落，结合山坡建筑、海景、夕阳及赛车场景观，喜欢拍照的朋友可以慢慢探索。活动期间还准备了免费小礼物，包括即时照片及活动限定钥匙扣。
-
-Cheval Café Bar & Bistro、Made on Monday、a’rest Cafe、Kaetsu、Makan Makan by Hock Kee、Reef Seafood、Khunya Thai Signature、Padi Malaya、Padi House 及 Classico Gelato。无论想吃海鲜、泰餐、日料还是甜品，都有不同选择。
-
-重头戏当然是午夜倒数！大家可以在 Circuit Dynamic Area 欣赏独特赛车场景下的烟花秀，一起倒数迎接2027年。相比人挤人的大型跨年场地，Sunway Puteri Hills 多了一份山海景观与休闲氛围。想找一个可以吃美食、听音乐、逛市集，又能看烟花的跨年地点，这里或许是不错的选择。
-
-標籤：Sunway Puteri Hills、Sunway City Iskandar Puteri、HAPIDANBUI、Sanrio、圣诞2026
 
 
 ---

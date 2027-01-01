@@ -78,7 +78,7 @@ Russia and Ukraine have completed the latest stage of a prisoner-of-war exchange
 
 
 ---
-### Germany news: Revelers and police gear up for NYE celebrations
+### Germany news: Revelers and police out in force for NYE celebrations
 
 *2026-12-31 10:48*
 

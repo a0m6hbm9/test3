@@ -6,13 +6,13 @@ Four men are in police custody after a man was allegedly assaulted in one of sev
 
 
 ---
-### Breaking: Victorian authorities to investigate Jaman Impey's death on Murray River
+### Breaking: Victorian authorities to investigate Jarman Impey's death on Murray River
 
-*2027-01-01 00:10*
+*2027-01-01 00:10｜Max Walden*
 
 The 31-year-old Hawthorn Football Club player went missing after his boat capsized on Monday on the Murray River at Moama.
 
-標籤：Accidents and Emergency Incidents、AFL
+標籤：AFL、Accidents and Emergency Incidents
 
 
 ---

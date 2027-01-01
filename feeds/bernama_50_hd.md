@@ -1,6 +1,6 @@
-### 未授权网银交易造成资金损失·财长：若系统漏洞用户可获赔
+### 未授权网银交易造成资金损失·财长：若系统漏洞用户可获赔【视频】
 
-*2026-12-31 16:22｜BERNAMA*
+*2027-01-01 09:06｜BERNAMA*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ffcc136b919e0faa9caa9ffe476b3ef77696b04a521016&q=75"></div>
 
@@ -12,7 +12,7 @@
 
 “当局已采取防范措施加强网络安全，同时提供其他银行服务管道，以尽量减少对人民及商家日常财务交易的干扰。”
 
-標籤：未授权网银交易造成资金损失·财长：若系统漏洞用户可获赔、news malaysia
+標籤：未授权网银交易造成资金损失·财长：若系统漏洞用户可获赔【视频】、news malaysia
 
 
 ---
@@ -618,135 +618,19 @@ SOURCE: Slovenian Tourist Board
 
 
 ---
-### MyOKU Fest登场：巴生巨盟为残障群体搭建展才创业舞台
-
-*2026-12-10 12:14｜BERNAMA*
-
-MyOKU Fest登场：巴生巨盟为残障群体搭
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57d8451a4c3fd8db90a2812e891d67476b1a26a720f6a&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5bacd0d8ce43e152483be5750aaf78bb6b1a272ee1491&q=75"></div>
-
-（吉隆坡10日马新社讯）配合国际残障人士日，巴生巨盟批发城（GM Klang）举办MyOKU Fest 2026，汇集24名残障创业者展示各自的产品与创意，展现他们的多元才能与创业潜力。
-
-这项为期2天的活动是于本月5至6日在GM Klang的文创空间Port Seni举行，由GM Klang、雪州MyOKU企业家合作社及巴生王城市政厅（MBDK）社区发展部联办。
-
-GM Klang总经理陈向慧指出，残障人士不仅是需要社会援助的群体，也是具备创业能力、艺术才华及专业技能的社会一份子。
-
-她说，社会应给予残障人士更多机会，让他们展示本身的作品与能力，从而协助他们拓展市场、建立人脉及发掘发展潜力。
-
-“我们不希望社会仅将残障人士视为接受援助的群体。他们同样是创业者、艺术工作者，也是拥有才华与技能的人才，有自己的产品，也具备持续发展的潜力。
-
-“通过此类举措，GM Klang希望让更多残障人士的才华与产品获得市场关注，同时协助他们拓展人脉与合作网络，为未来的发展开拓更多可能。”
-
-她指出，选择Port Seni作为此次活动的主要场地也别具意义，这个文创空间正是以艺术、文化、社区及本地创业为核心理念而打造。
-
-“Port Seni的设立旨在为人才、创意与社区提供一个展示及交流的平台，让更多社会大众认识他们。
-
-“MyOKU Fest 2026延续了这一理念，让残障人士的创意与创业成果融入一个更具活力、包容性与多元性的社区环境。”
-
-本次活动内容包括残障创业者产品展销、残疾人士乐队特别表演、雪州国家文化与艺术局呈献的文化表演，以及艺术活动和创意工作坊。
-
-其中，“才艺表演舞台”（Pentas Ekspresi Bakat）成为当天的一大亮点，该环节一共有16名参与者登台，通过歌唱、舞蹈及其他创意表演展现才华。
-
-標籤：MyOKU Fest登场：巴生巨盟为残障群体搭建展才创业舞台、news malaysia
-
-
----
-### J&T Express 吉兰丹转运中心启用 包裹处理能力提升140%
-
-*2026-12-09 15:26｜BERNAMA*
-
-J&T Express 吉兰丹转运中心启用 包裹处
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fea5f0d694e50617d9ce8ee7043c63b236b19019e9995e&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb4279f08971c7ac171524b37287eb97d6b1902002ca55&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdde45429aec81152cf7ed75b72ce21386b1902457d5e4&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0239aabfc9028766ab7e9c4e91d86ad46b1902a210844&q=75"></div>
-
-（哥打峇鲁9日马新社讯）J&T Express马来西亚在吉兰丹设立的新转运中心正式启用，预计可将当地包裹处理能力提升约140%，同时缩短包裹配送时间，进一步加强吉兰丹州的物流服务网络。
-
-这项耗资5000万令吉的投资计划，占地约13万5000平方尺，并引进先进自动化设备，以提升包裹处理效率及整体营运能力。新转运中心投入运作后，寄往吉兰丹的平均包裹配送时效也改善了10.4%。
-
-目前，该中心支援吉兰丹州内40家J&T Express分行及21家加盟合作伙伴，为当地商家及电子商务卖家提供物流支援。项目也创造约350个就业机会，让当 地居民有机会参与物流行业发展，同时带动地方就业。
-
-J&T Express 马来西亚首席执行员刘伟盛在开幕仪式上表示，该分拣中心的启用是公司进一步强化东海岸物流网络的重要一步，同时也将支持吉兰丹州商业及 电子商务领域的发展。
-
-他说：“新设施不只是为了满足公司的营运需求，更重要的是建立更完善的物流网络，为本地商家、加盟合作伙伴及电子商务卖家提供更好的支援，并持续提 升服务效率与品质。
-
-“我们期待与吉兰丹州政府及相关机构保持紧密合作，共同推动州内经济发展，进一步完善当地物流与电子商务生态圈。”
-
-吉兰丹州投资、工业、人力资源、贸易及企业发展行政议员拿督莫哈末阿尼占 也对这项投资表示肯定，认为新转运中心将为当地物流发展及社区带来正面效益。
-
-他说：“新转运中心的设立，是配合电子商务成长、加强吉兰丹物流网络的重要 一步。它不仅能让包裹更有效率地送达州内各地，也为当地居民创造就业机会。
-
-“这项投资所带来的效益不局限于物流服务，也有望惠及周边商家、本地供应商 及相关服务业者，为吉兰丹州整体经济发展作出贡献。”
-
-出席开幕仪式的嘉宾包括吉兰丹州消拯局局长法汉苏菲安，以及马来西亚皇家警察哥打峇鲁警区总部罪案防范与社区安全组主任海鲁阿祖拉。
-
-J&T Express 马来西亚表示，吉兰丹转运中心的启用，是公司持续加强全国物流基础设施的一部分，未来将继续配合国内电子商务市场的发展，提升物流服务能力。
-
-標籤：J&T Express 吉兰丹转运中心启用 包裹处理能力提升140%、news malaysia
-
-
----
-### 青少年染毒人数微降仍不能松懈 · 禁毒组织：防毒教育应从小扎根
-
-*2026-12-08 18:12｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F269bbbdc86a3d12ab9f9942901ea6d656b17d7f3d055b&q=75"></div>
-
-（吉隆坡8日马新社讯）尽管13至18岁染毒青少年已有下降趋势，但禁毒组织提醒，仍须加强青少年预防教育，协助他们建立正确价值观及判断能力，以免受到毒品诱惑。
-
-禁毒及社会公益组织指出，面对电子烟、毒品及非传染性疾病对下一代带来的威胁，单靠政府或个别机构的努力并不足够。
-
-马来西亚防范毒品协会（PEMADAM）培训局主任莫哈末苏海米说，青少年时期是建立正确价值观与判断能力的重要阶段。
-
-“防范毒品不能只是告诉孩子什么不能做，更重要的是让他们明白为什么不能做，以及面对诱惑时如何作出正确的选择。”
-
-配合PEMADAM成立50周年，莫哈末苏海米早前出席“2026年非传染性疾病健康嘉年华”，在会上这么说。
-
-根据大会发给马新社的一篇文告，上述嘉年华会由PEMADAM与公益与关怀平台“梦同行”（Dreams Series）、儿童公益数码化平台ChildESG联办，并获得卫生部及吉隆坡市政厅支持。
-
-国家反毒机构（AADK）的数据显示，2025年全国涉及毒品滥用并接受治疗及康复的人数达19万1832人，较2024年的19万2857人微降约 0.5%。
-
-当中，13至18岁青少年已从2024年的1255人，略降至2025年的1213人（占总数的0.63%）。此外，2025年未录得5至12岁儿童涉毒个案，2024年则有3宗。
-
-另外，嘉年华筹委会主席兼梦同行主席彭伟进指出，预防教育不应等到青少年成为受害者后才展开，而应及早融入家庭、学校及社区。
-
-他强调，相关教育也必须采用年轻一代容易接受的方式传递，以提高他们的防范意识。
-
-他指出，本次嘉年华以联合国可持续发展目标SDG 17“促进目标实现的伙伴关系”为核心，通过娱乐式教育、健康筛检、专家分享及亲子互动，探索可持续的全民预防教育模式。
-
-“我们希望改变的不只是教育内容，更是教育的传递方式，让孩子愿意听、愿意参与，并将所学应用在生活中。”
-
-活动共举办7场专家专题分享，涵盖非传染性疾病预防、财商教育、校园霸凌与法律意识、家庭营养、婴幼儿急救、生命最初1000天及儿童发展早期干预。
-
-本次活动也见证由ChildESG™创办人叶秀菡发起、VIP Media Group开发的大马数码平台ChildESG™首次试点应用，旨在通过人工智能及数码科技连接家庭、学校、企业、政府机构及民间组织，让社会贡献能够被记录、追踪及衡量。
-
-標籤：青少年染毒人数微降仍不能松懈 · 禁毒组织：防毒教育应从小扎根、news malaysia
-
-
----
 ### 携手UNIMAS办青年理财嘉年华 · 保诚：助年轻人提升理财能力
 
 *2026-11-25 17:56｜BERNAMA*
 
 携手UNIMAS办青年理财嘉年华 · 保诚：
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/46657878f37630e42606fa69b76768c06b06b01eec88f?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F46657878f37630e42606fa69b76768c06b06b01eec88f&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/565f509c4853dfedd55bbf6837809bf76b06b06864db8?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F565f509c4853dfedd55bbf6837809bf76b06b06864db8&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9e23c3c4499c4b92edb2a273cafd90d16b06b0ad58bb6?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9e23c3c4499c4b92edb2a273cafd90d16b06b0ad58bb6&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8d854b7e7a68262a9b49120111b5e9286b06b0de76979?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F8d854b7e7a68262a9b49120111b5e9286b06b0de76979&q=75"></div>
 
 （古晋25日马新社讯）马来西亚保诚保险有限公司（保诚保险）持续致力于提升半岛及东马年轻马来西亚人的理财知识，协助他们为未来打下更稳固的财务基础。
 
@@ -778,7 +662,7 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 *2026-12-26 12:13｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/0b7253be856a3384ba1dfae586de066e5e736337314ac?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0b7253be856a3384ba1dfae586de066e5e736337314ac&q=75"></div>
 
 （吉隆坡26日马新社讯）国家银行强调，国内银行体系依然稳健，存放在各银行机构中的存款安全无虞。
 
@@ -810,7 +694,7 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 *2026-12-22 18:00｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d0ba9ab0005e4326a3503077c40c0a1e6b2a059e57360?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd0ba9ab0005e4326a3503077c40c0a1e6b2a059e57360&q=75"></div>
 
 （北根22日马新社讯）彭亨州务大臣拿督斯里旺罗斯迪宣布辞去全国企业家与中小微型企业发展理事会（MPUPK）特别顾问职，即日起生效。
 
@@ -832,13 +716,13 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 *2026-12-21 20:52｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/efcd81347d7b3453b50032adfc70fa0c6b292161edf2d?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fefcd81347d7b3453b50032adfc70fa0c6b292161edf2d&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/bf76074d376405401f693cd57c3a7a456b291f39eb9ad?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbf76074d376405401f693cd57c3a7a456b291f39eb9ad&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/819e2c3053fdc9a802916bcbba1c92036b292063bff75?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F819e2c3053fdc9a802916bcbba1c92036b292063bff75&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/06c686945db3af782cae7d5a28705c176b34b1497084a?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F06c686945db3af782cae7d5a28705c176b34b1497084a&q=75"></div>
 
 （吉隆坡21日马新社讯）ASG Advanced私人有限公司获委为特百惠（Tupperware）在马来西亚的唯一授权经销商，并于2027年1月8日起生效。
 
@@ -888,7 +772,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 逾213亿令吉多缴税款已退还 · 允商家
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ad45d2e20a1416518da817e713455bf1671099ccbef20?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fad45d2e20a1416518da817e713455bf1671099ccbef20&q=75"></div>
 
 （吉隆坡21日马新社讯）国会上议院今日通过2026年税务征收、管理及执法措施法案，法案重点包括规定自明年1月1日起，境外电子商务平台须向内陆税收局注册，并开具电子发票（e-Invois）。
 
@@ -932,7 +816,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 石油收入占比降至15% · 财政逐步摆脱
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/b6929ff9a104545b5db4318e625bf6bd67d111a265e9b?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb6929ff9a104545b5db4318e625bf6bd67d111a265e9b&q=75"></div>
 
 （吉隆坡21日马新社讯）财政部副部长刘镇东指出，联邦政府2026年的石油相关收入总额预计将从去年的580亿令吉，降至540亿令吉。
 
@@ -974,7 +858,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 *2026-12-20 14:00｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c34fe7a05a525c276c625fa7619b4f0f6a80114d56ad2?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc34fe7a05a525c276c625fa7619b4f0f6a80114d56ad2&q=75"></div>
 
 （吉隆坡20日马新社讯）企业发展及合作社部今年推行多项举措，以强化中小微型企业生态系统，包括扩大融资渠道、提升企业家能力，以及开拓国内外市场商机。
 
@@ -1028,7 +912,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 推槟城港口私人5G试点计划 · 张念群
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991&q=75"></div>
 
 （北海18日马新社讯）槟城港口通过推行专属频谱的私人5G网络，将网络可用率提升至99.95%，为未来迈向基于人工智能（AI）和自主运行技术的智能港口营运做好准备。
 
@@ -1060,7 +944,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 *2026-12-16 18:53｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2000c529cc57fbaa88d7762a474ca0746b226da51743a?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2000c529cc57fbaa88d7762a474ca0746b226da51743a&q=75"></div>
 
 （拿笃16日马新社讯）上周在丹绒巴都海岸落网的7名持械菲律宾籍男子，今日在地庭和推事庭面对各项控罪。
 
@@ -1100,7 +984,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 *2026-12-14 19:57｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/34f769992580158f3ad060b9673e83436b1fd9900384f?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F34f769992580158f3ad060b9673e83436b1fd9900384f&q=75"></div>
 
 （雅加达14日马新社讯）印尼警方捣破两个大型毒品贩运集团，涉及的资金交易额高达4兆5200亿印尼盾（约10亿2000万令吉）。
 
@@ -1148,7 +1032,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 *2026-12-14 16:23｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4&q=75"></div>
 
 （吉隆坡14日马新社讯）首相拿督斯里安华悼念享年88岁的加拿大前总理保罗马丁，缅怀这名坚守原则的政治家，以及在自己身陷囹圄期间一直给予支持的挚友。
 
@@ -1168,7 +1052,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 *2026-12-14 16:24｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4f12369e444e0c33b14c923623e28b315ea143b30066c?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4f12369e444e0c33b14c923623e28b315ea143b30066c&q=75"></div>
 
 （伊斯坦堡14日马新社讯）社交媒体巨擘Meta疑出现服务中断，部分用户反映难以登入各自的账号。
 
@@ -1184,7 +1068,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 *2026-12-12 12:13｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3&q=75"></div>
 
 （雪邦12日马新社讯）塔吉克斯坦总统拉赫蒙结束对马来西亚为期3天的正式访问，今日乘专机离马。
 
@@ -1214,7 +1098,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 *2026-12-11 18:07｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750&q=75"></div>
 
 （布城11日马新社讯）马来西亚同意支持塔吉克斯坦的提议，以参与开发该国自由经济区内的工业园及贸易物流枢纽，并在杜尚别设立贸易商行，从而加强双边经济合作。
 
