@@ -193,7 +193,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-02/rubio-career-aspiration-of-regime-change/107548574</id>
-    <title>Marco Rubio wanted to take Cuba long before Trump became president</title>
+    <title>Rubio wanted to take Cuba long before Trump became president</title>
     <updated>2027-01-01T18:49:16+00:00</updated>
     <author>
       <name>Lucia Stein and Lachlan Bennett</name>
@@ -220,22 +220,6 @@
     <category term="Crime"/>
     <category term="World Politics"/>
     <published>2027-01-01T18:48:09+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-02/dr-karl-how-things-work-surprises-testing-four-wheel-drives/107500840</id>
-    <title>The TV episode that had Dr Karl down on his knee</title>
-    <updated>2027-01-01T18:30:00+00:00</updated>
-    <author>
-      <name>Georgia Hitch</name>
-    </author>
-    <content type="html"><![CDATA[<p>From going behind the scenes on a cruise ship to wielding a fire hose solo, Dr Karl shares what he learnt on his new How Things Work series and what he'd like to explore next.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-02/dr-karl-how-things-work-surprises-testing-four-wheel-drives/107500840"/>
-    <summary>From going behind the scenes on a cruise ship to wielding a fire hose solo, Dr Karl shares what he learnt on his new How Things Work series and what he'd like to explore next.</summary>
-    <category term="Television"/>
-    <category term="Human Interest"/>
-    <category term="Scientific Research"/>
-    <published>2027-01-01T18:30:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-02/georgian-folk-musics-unlikely-home-at-footscray-hotel/107497052</id>
@@ -280,6 +264,22 @@
     <published>2027-01-01T18:30:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.abc.net.au/news/2027-01-02/dr-karl-how-things-work-surprises-testing-four-wheel-drives/107500840</id>
+    <title>What Dr Karl learnt filming the latest series of How Things Work</title>
+    <updated>2027-01-01T18:30:00+00:00</updated>
+    <author>
+      <name>Georgia Hitch</name>
+    </author>
+    <content type="html"><![CDATA[<p>From going behind the scenes on a cruise ship to wielding a fire hose solo, Dr Karl shares what he learnt on his new How Things Work series and what he'd like to explore next.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-02/dr-karl-how-things-work-surprises-testing-four-wheel-drives/107500840"/>
+    <summary>From going behind the scenes on a cruise ship to wielding a fire hose solo, Dr Karl shares what he learnt on his new How Things Work series and what he'd like to explore next.</summary>
+    <category term="Television"/>
+    <category term="Human Interest"/>
+    <category term="Scientific Research"/>
+    <published>2027-01-01T18:30:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2027-01-02/record-number-australians-seek-mental-health-support/107528846</id>
     <title>Mental health presentations hit record highs, but complex needs unmet</title>
     <updated>2027-01-01T18:00:00+00:00</updated>
@@ -317,7 +317,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-02/taiwan-president-calls-for-peace-as-china-urges-reunification/107550894</id>
-    <title>Taiwan urges peace as Xi pushes reunification in New Year address</title>
+    <title>Taiwan urges peace as Xi pushes reunification in new year address</title>
     <updated>2027-01-01T15:48:22+00:00</updated>
     <content type="html"><![CDATA[<p>Taiwan president's plea to maintain the status quo comes after Chinese President Xi Jinping called for peaceful reunification and for Taiwanese people to join the cause.
 </p>]]></content>

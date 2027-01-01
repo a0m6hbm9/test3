@@ -104,6 +104,24 @@
 
 
 ---
+### 上週101宗行人違規被檢控
+
+*2027-01-02 06:06｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fd627dc2d6992ad741324a80e2b3ce3d6.jpeg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F121fafaff67d3924ced0a094b4a1ac09.jpeg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F0d6171d7d085402f855e2bf2bbd15bcc.jpeg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F22d3d9c8ba4478fae2a73dba0570dba9.jpeg&q=75"></div>
+
+(澳門電台消息) 治安警上週一至週日 (2026年12月21日至27日) 在各區共檢控 101宗行人違規。
+
+治安警呼籲使用行人過路設施橫過車行道，切勿胡亂橫過馬路或作出阻礙交通的行為，若違反《道路交通法》規定，可被科處 300元罰款。駕駛者行車時亦應時刻留意路面狀況，共建安全道路環境。 (何嘉敏 鄭家賜)
+
+
+---
 ### 元旦日共18.5萬人次旅客訪澳
 
 *2027-01-02 00:25｜澳廣視 TDM（澳門廣播電視）*
@@ -1551,41 +1569,3 @@ FC費爾格拉斯在上一圈3比2擊敗另一支葡超球隊伊斯托里爾，�
 印度國務部長辛格週四(31日)受訪時表示，本迪博拉地區 1個村莊多棟房屋被大雪掩埋，由於當地通信中斷，直到部分村民下山到達有手機信號的地方後，災情才得以上報。
 
 辛格稱，惡劣天氣為直升機救援和遇難者遺體搜尋工作帶來困難，具體死亡人數仍待核實。相關搜救工作正在展開。(黃彩嬋 黃翠婷)
-
-
----
-### 陳子勁視察除夕部署
-
-*2026-12-31 23:40｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F88027745f73cf4e022ccdac4834c5259.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcf12a59424a036a509f1d530df533618.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb8ad2475209289db3b7054a234b64fa1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fabe4d0b67777fa3902263c87d570b4d1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F238d04a5b230f2c07f13e078182e30b1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcbe6bb2b0880355c07ae9ad8509ec62c.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F21c9ca4a0721892b5ad8dad4410bade0.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4540b86aff686b423b59e8395941f203.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7ddc10dfc9cc630bd2377e7b2444069c.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4cf84643453da1c1cdafe1d2a97a59aa.jpg&q=75"></div>
-
-(澳門電台消息) 保安司司長辦公室表示，歲末迎新，本澳多區舉辦跨年倒數活動，為確保跨年活動安全有序，市民旅客平安度歲，保安司司長陳子勁今日(31日) 親率保安範疇主要官員及領導，先後前往多個活動場地及邊檢口岸，就各項跨年活動安保措施及通關部署作最後檢視，並向堅守崗位的前線人員致以關懷慰問及節日祝福。
-
-日間，陳司長一行前往路氹金光大道，聽取警方及消防部門的現場工作匯報，包括活動安保措施、應急救援預案，以及周邊交通管制等。他指示團隊須時刻保持安全防範意識，以人流動線為核心，提前識別擁堵風險點，確保觀眾進出有序、應急通道暢通無阻，讓跨年倒數在平安中進行。
-
-隨後，陳司長前往橫琴口岸澳門口岸區出入境事務站，視察口岸通關人流及聽取警方的人潮管制預案，並檢視虹膜車道的運作情況及關檢工作。他強調出入境管控既要守好安全底線，亦要保障通關便利，要求全體人員齊心協力，實時發放各口岸的通關資訊及做好人潮分流宣導，確保系統運作良好，在除夕及元旦期間為訪澳旅客與居民提供安全及優質的通關體驗，力保社會秩序井然有條、萬無一失。
-
-晚間，陳司長前往西灣湖廣場視察，聽取海關、警方及消防部門在區域內的工作部署，並前往現場指揮中心巡視。他要求團隊要做好現場引導、散場人流管控及交通疏導，確保市民和旅客在安全、有序的環境中迎接新年。視察期間，陳司長向前線人員致以慰問及祝福，並衷心感謝保安部隊及保安部門人員在節日中堅守崗位、盡忠職守，為跨年倒數活動順利進行提供最堅實的保障。
-
-現場視察結束後，陳司長隨即前往聯合行動指揮中心，實時監察全澳各區人流動態，確保各項應急救援預案能夠迅速響應，並在指揮中心內與當值的保安範疇人員一同迎接 2027年的到來。
-
-隨行還包括警察總局局長梁文昌、海關關長何浩瀚、保安司司長辦公室主任林燕生，以及保安部隊及保安部門多名領導人員。

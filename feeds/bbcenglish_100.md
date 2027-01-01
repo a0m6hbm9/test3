@@ -56,9 +56,9 @@ The couple have been in a relationship for a number of years but had not previou
 ---
 ### Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says
 
-*2027-01-01 21:01*
+*2027-01-01 21:47*
 
-Ukraine's military says six civilians were killed in Russian attacks during the 48-hour ceasefire, which ended on Friday.
+Air raid alerts are sounding again in Kyiv after the 48-hour ceasefire ended.
 
 
 ---
@@ -70,9 +70,9 @@ Police make five arrests in connection with the crash in the early hours of New 
 
 
 ---
-### Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say
+### Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say
 
-*2027-01-01 20:09*
+*2027-01-01 22:20*
 
 There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.
 

@@ -2582,7 +2582,7 @@ IYF 殷切期盼全球青年以数字创新为抓手，突破遗产保护的时�
 ---
 ### 比鲁尼奖：2025年获奖者揭晓
 
-*2025-11-07 16:29*
+*2025-11-07 16:25*
 
 3位获奖者因其在人工智能伦理领域的科学研究、国际合作和实际应用方面做出的杰出贡献而受到表彰。
 
@@ -2607,10 +2607,6 @@ IYF 殷切期盼全球青年以数字创新为抓手，突破遗产保护的时�
 人工智能国际治理研究院积极投入人工智能治理领域的研究、能力建设和多利益相关方合作。其旗舰项目包括促进全球人工智能政策和伦理问题对话的“人工智能合作与治理国际论坛”，以及支持青年创新者利用人工智能促进可持续发展目标的"AI促进可持续发展青年创造营”。这些倡议吸引了来自联合国系统、各国政府、学术界和私营部门的多方合作伙伴。
 
 通过科研和国际伙伴关系，人工智能国际治理研究院致力推动包容、负责的人工智能治理模式，支持构建一个安全、公平、可持续的全球人工智能生态系统。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20251224233609im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2025-12%2FChihuahua_Chihuahua%2520City.jpg.webp%3Fitok%3DLIh8rL_S%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>46国的72城加入教科文组织全球学习型城市网络</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20251224233609im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fthumb_pub_cover_large%2Fpublic%2Funesdoc_medias%2F0000396474.png.webp%3Fitok%3D0iO59RNj%26width%3D205%26height%3D290&q=75"></div><p align="center"><em>Publication</em></p>
 
 
 ---

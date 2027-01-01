@@ -1,3 +1,55 @@
+### 賴清德新年致辭：”臺灣制造“與”中國制造“截然不同；承諾維護臺海和平
+
+*2027-01-01 21:57*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Flai-ching-de-70319.jpg&q=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
+
+2027年1月1日，臺灣總統賴清德發表新年致辭。 照片：AP / Chiang Ying-ying
+
+2027年1月1日，臺灣總統賴清德發表新年致辭。
+
+照片：AP / Chiang Ying-ying
+
+新年第一天，臺灣領導人賴清德（Lai Ching-te）發表新年致辭，呼吁與中國大陸實現和平并維持現狀。
+
+臺灣總統賴清德今年致辭的主題是 以實力守護和平，以繁榮照顧人民 。
+
+他在講話中稱，臺灣人民有權追求一種基于自由、民主和人權的生活方式；這不應被視為挑釁。
+
+中國一直聲稱臺灣是其領土的一部分，但臺灣當局認為，中華民國與中華人民共和國互不隸屬。
+
+近年來，隨著中國頻繁派遣軍機和公務船只前往臺灣周邊，并多次舉行針對臺灣的軍事演習，兩岸緊張局勢不斷加劇。
+
+在新年前夕，中國國家主席習近平呼吁實現 和平統一 ，并敦促臺灣民眾參與到這一進程中來。
+
+賴清德講話中強調，臺灣追求和平，但也指出， 和平不能僅靠一紙協議 ， 和平需要實力 。臺灣必須具備自我防衛能力。
+
+他強調： 面對中國大陸日益增長的威脅，臺灣必須持續強化國防能力，提升全社會防衛韌性，完善國家安全法制，增強經濟韌性，并深化與民主國家的合作。
+
+臺灣是人工智能計算所需關鍵計算機芯片的主要供應地。
+
+他提到，今年恰逢臺積電（TSMC）成立40周年；該公司生產了全球超過90%的最尖端芯片。
+
+此外，他還針對美國當選總統唐納德·特朗普（Donald Trump）近期將臺灣與中國大陸混為一談的言論進行了反駁。
+
+雖然沒有點名特朗普，但賴清德表示： ‘臺灣制造’（Made in Taiwan）與‘中國制造’（Made in China）截然不同——千萬不可混為一談！
+
+在經濟方面，賴清德致辭中稱，預計2027年經濟增長率為6.51%，人均GDP超過五萬美元。
+
+他還強調，臺灣拓展國際貿易伙伴關系，與美國、日本等國簽署貿易協議。同時在國內，承諾加薪、減稅、增加福利等舉措。
+
+最后，他還提出推動「文化多元、世界臺灣」的新願景
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fnouvel-an-2027-taipei-taiwan.JPG&q=75"></div><p align="center"><em>Des feux d’artifice éclatent autour de la tour Taipei 101.</em></p>
+
+2027年1月1日，臺北標志性建筑101大廈煙花迎接新一年。 照片：Reuters / Tsai Hsin-Han
+
+2027年1月1日，臺北標志性建筑101大廈煙花迎接新一年。
+
+照片：Reuters / Tsai Hsin-Han
+
+
+---
 ### 白宮計劃將加拿大部分汽車關稅提升至35%，卡尼強烈回擊：將采取措施
 
 *2027-01-01 16:40*
@@ -362,6 +414,8 @@ Unifor工會主席拉娜·佩恩（Lana Payne）周四發表的聲明稱，特�
 
 照片：Radio-Canada / Francis Lamontagne
 
+在生活成本高漲下迎接2027年，加拿大個人理財方面的概覽看似微細，但積小成多，或許有助加拿大人為新一年做好準備。
+
 據特許人力資源顧問協會（Ordre des conseillers en ressources humaines agréés, CRHA）估計，2027年全國平均加薪幅度為3.1%。魁北克雇主委員會（Conseil du patronat du Québec）則預測，明年魁省平均加薪幅度在3.3%至3.4%之間，加拿大整體則在3.1%至3.4%之間。
 
 由于國內通脹壓力持續，加拿大央行去年12月不得不將政策利率上調至2.75%，以遏制生活成本上升。
@@ -489,76 +543,6 @@ Unifor工會主席拉娜·佩恩（Lana Payne）周四發表的聲明稱，特�
 展望未來，習近平表示，執政的中國共產黨將于2027年召開第二十一次全國代表大會，為推進中國式現代化擘畫宏偉藍圖。
 
 外界預計習近平明年將獲得第四個中國共產黨最高領導人任期。他已于2018年取消國家主席任期限制，一些人認為他是自毛澤東以來權力最大的中國領導人。
-
-
----
-### 巴勒斯坦留學申請，法院指移民部不合理拖延，命令30天內必須決定
-
-*2026-12-30 21:10*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fmomin-abdelhafez-and-his-wife-ghaydaa-khateeb.png&q=75"></div><p align="center"><em>阿卜杜勒哈菲茲（Momin Abdelhafez）及妻子哈提卜（Ghaydaa Khateeb）。</em></p>
-
-阿卜杜勒哈菲茲（Momin Abdelhafez）及妻子哈提卜（Ghaydaa Khateeb）因移民申請被拖延兩年，最終由聯邦法院迫使加拿大移民部作出裁決，現計劃從被占領的約旦河西岸遷往加拿大。 照片：(Submitted by Momin Abdelhafaz)
-
-阿卜杜勒哈菲茲（Momin Abdelhafez）及妻子哈提卜（Ghaydaa Khateeb）因移民申請被拖延兩年，最終由聯邦法院迫使加拿大移民部作出裁決，現計劃從被占領的約旦河西岸遷往加拿大。
-
-照片：(Submitted by Momin Abdelhafaz)
-
-申請到安大略省滑鐵盧大學攻讀博士學位的巴勒斯坦留學生，在久候兩年后，最近成功向法庭取得命令，逼使加拿大移民部盡快作出裁決。
-
-阿卜杜勒哈菲茲（Momin Abdalhafez）預計將于一月與妻子哈提卜（Ghaydaa Khateeb）從被占領的約旦河西岸的拉姆安拉（Ramallah），遷往安大略省西部以修讀滑鐵盧大學的計算機科學博士學位。
-
-他說： 我們需要把一切準備好，但我們對這個機會感到非常興奮。在加拿大以及滑鐵盧的科學界生活，對我們來說將會非常棒。
-
-夫婦兩人的申請早在2024年12月遞交，但因安全審查而被拖延，他為此已多次推遲入學。
-
-聯邦法院法官吳瑤瑤（Avvy Yao-Yao Go）在12月4日的裁決書中寫道： 我認定申請人已完成了處理其申請所需的一切程序，而（移民）部長卻因仍不透明的原因擱置了他們的檔案。
-
-法官還斥責該部門在處理來自約旦河西岸的申請時間問題上缺乏透明度： 在我面前沒有任何證據表明為何會如此。移民部律師稱，加拿大移民、難民及公民部（IRCC） 無法提供處理時間，是因為該地區沖突不斷演變，這純粹是在猜測。
-
-除了聲稱安全審查仍未完成這籠統陳述外，答辯方沒有向法院提供任何證據。
-
-阿卜杜勒哈菲茲說，等候令他們活在不確定中，無法做出長期的學術或職業決定。他表示，和妻子最初于2025年1月從約旦河西岸前往約旦安曼提交生物識別信息（如照片和指紋），以進行安全審查。隨后IRCC啟動了背景調查，但從未就延誤給出任何解釋。
-
-夫婦因此與其他巴勒斯坦學生一同在2025年10月提出法律訴訟。
-
-法官指，盡管移民部與阿卜杜勒哈菲茲夫婦有聯絡，但未能就延誤提供充分解釋。
-
-她寫道： 處理他們申請的延誤，使他們面臨不斷增加的暴力風險，同時也破壞了他們最初尋求來到加拿大的根本目的。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fpalestinians-damaged-neighbourhoud-israel-87594.png&q=75"></div><p align="center"><em>男子正在查看遭燒毀的受損車輛。</em></p>
-
-11月22日，在以色列占領的約旦河西岸拉姆安拉附近的卡夫馬利克（Kafr Malik），巴勒斯坦男子正在查看他們指是遭以色列定居者縱火燒毀的受損車輛。 照片：(Mohamad Torokman/Reuters)
-
-11月22日，在以色列占領的約旦河西岸拉姆安拉附近的卡夫馬利克（Kafr Malik），巴勒斯坦男子正在查看他們指是遭以色列定居者縱火燒毀的受損車輛。
-
-照片：(Mohamad Torokman/Reuters)
-
-她下令IRCC在12月4日后的30天內作出決定。IRCC已于12月16日前向阿卜杜勒哈菲茲發放了學生簽證，并向其妻子發放了工作許可。
-
-加拿大非營利組織 處于危險中的巴勒斯坦學生與學者 （Palestinian Students and Scholars at Risk, PSSAR）一直協助阿卜杜勒哈菲茲和其他巴勒斯坦學生到加拿大留學。
-
-PSSAR估計，約有130名已被加拿大大學錄取的學生，仍在等待聯邦政府的決定。其中少數人已提出類似的法律訴訟。
-
-目前在埃及開羅等待決定的加沙巴勒斯坦人阿拉（Alaa）上周向加拿大廣播公司新聞部（CBC News）表示： 我每天都在失去靈魂，失去了抱負。
-
-出于對安全的擔憂，CBC News 沒有使用他的全名，但已查閱其文件副本，顯示他向加拿大提交的移民申請，以及蒙特利爾一所大學博士項目的錄取通知書。
-
-阿拉說： 我獨自在開羅，沒有家人，沒有工作，沒有目標。 他的妻子和四個孩子仍留在加沙。
-
-CBC News 早于2025年7月已采訪過阿拉，此后他已推遲入學。
-
-阿拉預計聯邦法院將在二月審理他的案件，但他的律師米圖瓦尼（Naseem Mithoowani）希望IRCC能迅速采取行動。
-
-她說： 法院已經表明，申請延誤必須要有理由。 她指出，在阿卜杜勒哈菲茲的案件中，政府無法提供任何理由來解釋為什么這份本應只需幾周時間處理的學習許可申請，卻拖了兩年多。
-
-米圖瓦尼表示，注意到政府不為延誤提供理由情況普遍，她希望隨著聯邦法院的裁決，情況能夠結束。
-
-她說： 在所有尋求到加拿大的群體中，我從未見過像巴勒斯坦人那樣遭遇如此程度的延誤和對安全的高度關注。 她坦言，除了 定性針對 （profiling）外，她想不到還有甚么原因。
-
-移民部拒絕回答本報道提出的具體問題，僅發聲明表示 致力于維護加拿大移民制度的完整性，并保護申請人的安全、保障和隱私。
-
-該部門表示，無法回答任何有關正在法院審理事項的詢問，并指一旦聯邦法院作出任何裁決并公開發布，部門將進行審查，并 依法采取一切必要行動 。
 
 
 ---
@@ -2438,8 +2422,6 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 米歇爾.朱諾-卡蘇亞曾經在九零年代擔任加拿大安全情報機構（CSIS）的亞太區主任，研究中國在加拿大的影響力超過三十年。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/lai-ching-de-70319.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
-
 
 ---
 ### 俄羅斯入侵烏克蘭
@@ -2859,8 +2841,6 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 加拿大宣布追加撥款 1.17 億加元，以實施新的移民措施，歡迎來自烏克蘭的難民。
 
 這筆資金將被用于建立新的移民途徑，加快申請處理，并在新移民抵達加拿大后提供支持。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/lai-ching-de-70319.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
 
 
 ---
@@ -3448,8 +3428,6 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 Radio Canada International.
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/lai-ching-de-70319.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
-
 
 ---
 ### 加拿大礦業公司在美國空襲古巴后股價暴漲90%
@@ -3663,6 +3641,76 @@ All Flowers Mahjong 將于3月重啟麻將活動。 照片：Radio-Canada / Hugo
 All Flowers Mahjong 將于3月重啟麻將活動。
 
 俱樂部的岡薩雷斯說，希望與唐人街的其他宗親會臺作更多項目： 所以未來，你們可能會在唐人街的各個角落看到我們的身影。
+
+
+---
+### 巴勒斯坦留學申請，法院指移民部不合理拖延，命令30天內必須決定
+
+*2026-12-30 21:10*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fmomin-abdelhafez-and-his-wife-ghaydaa-khateeb.png&q=75"></div><p align="center"><em>阿卜杜勒哈菲茲（Momin Abdelhafez）及妻子哈提卜（Ghaydaa Khateeb）。</em></p>
+
+阿卜杜勒哈菲茲（Momin Abdelhafez）及妻子哈提卜（Ghaydaa Khateeb）因移民申請被拖延兩年，最終由聯邦法院迫使加拿大移民部作出裁決，現計劃從被占領的約旦河西岸遷往加拿大。 照片：(Submitted by Momin Abdelhafaz)
+
+阿卜杜勒哈菲茲（Momin Abdelhafez）及妻子哈提卜（Ghaydaa Khateeb）因移民申請被拖延兩年，最終由聯邦法院迫使加拿大移民部作出裁決，現計劃從被占領的約旦河西岸遷往加拿大。
+
+照片：(Submitted by Momin Abdelhafaz)
+
+申請到安大略省滑鐵盧大學攻讀博士學位的巴勒斯坦留學生，在久候兩年后，最近成功向法庭取得命令，逼使加拿大移民部盡快作出裁決。
+
+阿卜杜勒哈菲茲（Momin Abdalhafez）預計將于一月與妻子哈提卜（Ghaydaa Khateeb）從被占領的約旦河西岸的拉姆安拉（Ramallah），遷往安大略省西部以修讀滑鐵盧大學的計算機科學博士學位。
+
+他說： 我們需要把一切準備好，但我們對這個機會感到非常興奮。在加拿大以及滑鐵盧的科學界生活，對我們來說將會非常棒。
+
+夫婦兩人的申請早在2024年12月遞交，但因安全審查而被拖延，他為此已多次推遲入學。
+
+聯邦法院法官吳瑤瑤（Avvy Yao-Yao Go）在12月4日的裁決書中寫道： 我認定申請人已完成了處理其申請所需的一切程序，而（移民）部長卻因仍不透明的原因擱置了他們的檔案。
+
+法官還斥責該部門在處理來自約旦河西岸的申請時間問題上缺乏透明度： 在我面前沒有任何證據表明為何會如此。移民部律師稱，加拿大移民、難民及公民部（IRCC） 無法提供處理時間，是因為該地區沖突不斷演變，這純粹是在猜測。
+
+除了聲稱安全審查仍未完成這籠統陳述外，答辯方沒有向法院提供任何證據。
+
+阿卜杜勒哈菲茲說，等候令他們活在不確定中，無法做出長期的學術或職業決定。他表示，和妻子最初于2025年1月從約旦河西岸前往約旦安曼提交生物識別信息（如照片和指紋），以進行安全審查。隨后IRCC啟動了背景調查，但從未就延誤給出任何解釋。
+
+夫婦因此與其他巴勒斯坦學生一同在2025年10月提出法律訴訟。
+
+法官指，盡管移民部與阿卜杜勒哈菲茲夫婦有聯絡，但未能就延誤提供充分解釋。
+
+她寫道： 處理他們申請的延誤，使他們面臨不斷增加的暴力風險，同時也破壞了他們最初尋求來到加拿大的根本目的。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fpalestinians-damaged-neighbourhoud-israel-87594.png&q=75"></div><p align="center"><em>男子正在查看遭燒毀的受損車輛。</em></p>
+
+11月22日，在以色列占領的約旦河西岸拉姆安拉附近的卡夫馬利克（Kafr Malik），巴勒斯坦男子正在查看他們指是遭以色列定居者縱火燒毀的受損車輛。 照片：(Mohamad Torokman/Reuters)
+
+11月22日，在以色列占領的約旦河西岸拉姆安拉附近的卡夫馬利克（Kafr Malik），巴勒斯坦男子正在查看他們指是遭以色列定居者縱火燒毀的受損車輛。
+
+照片：(Mohamad Torokman/Reuters)
+
+她下令IRCC在12月4日后的30天內作出決定。IRCC已于12月16日前向阿卜杜勒哈菲茲發放了學生簽證，并向其妻子發放了工作許可。
+
+加拿大非營利組織 處于危險中的巴勒斯坦學生與學者 （Palestinian Students and Scholars at Risk, PSSAR）一直協助阿卜杜勒哈菲茲和其他巴勒斯坦學生到加拿大留學。
+
+PSSAR估計，約有130名已被加拿大大學錄取的學生，仍在等待聯邦政府的決定。其中少數人已提出類似的法律訴訟。
+
+目前在埃及開羅等待決定的加沙巴勒斯坦人阿拉（Alaa）上周向加拿大廣播公司新聞部（CBC News）表示： 我每天都在失去靈魂，失去了抱負。
+
+出于對安全的擔憂，CBC News 沒有使用他的全名，但已查閱其文件副本，顯示他向加拿大提交的移民申請，以及蒙特利爾一所大學博士項目的錄取通知書。
+
+阿拉說： 我獨自在開羅，沒有家人，沒有工作，沒有目標。 他的妻子和四個孩子仍留在加沙。
+
+CBC News 早于2025年7月已采訪過阿拉，此后他已推遲入學。
+
+阿拉預計聯邦法院將在二月審理他的案件，但他的律師米圖瓦尼（Naseem Mithoowani）希望IRCC能迅速采取行動。
+
+她說： 法院已經表明，申請延誤必須要有理由。 她指出，在阿卜杜勒哈菲茲的案件中，政府無法提供任何理由來解釋為什么這份本應只需幾周時間處理的學習許可申請，卻拖了兩年多。
+
+米圖瓦尼表示，注意到政府不為延誤提供理由情況普遍，她希望隨著聯邦法院的裁決，情況能夠結束。
+
+她說： 在所有尋求到加拿大的群體中，我從未見過像巴勒斯坦人那樣遭遇如此程度的延誤和對安全的高度關注。 她坦言，除了 定性針對 （profiling）外，她想不到還有甚么原因。
+
+移民部拒絕回答本報道提出的具體問題，僅發聲明表示 致力于維護加拿大移民制度的完整性，并保護申請人的安全、保障和隱私。
+
+該部門表示，無法回答任何有關正在法院審理事項的詢問，并指一旦聯邦法院作出任何裁決并公開發布，部門將進行審查，并 依法采取一切必要行動 。
 
 
 ---
@@ -3910,7 +3958,7 @@ PEQ項目曾于2025年11月被叫停，取而代之的是 技術工人甄選項�
 
 上周六，社區領袖、政界人士及大批民眾游行穿過布魯克林大橋（Brooklyn Bridge），呼吁為梁杰財伸張正義，他的部分家屬也參加了游行。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/new-york-jie-cai-manifestation-mamdani-violence.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>民眾游行呼吁為梁杰財伸張正義。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fnew-york-jie-cai-manifestation-mamdani-violence.jpg&q=75"></div><p align="center"><em>民眾游行呼吁為梁杰財伸張正義。</em></p>
 
 上周六，大批民眾游行呼吁為梁杰財伸張正義，他的家屬也參加了游行。 照片：Getty Images / Ryan Murphy
 
@@ -3921,120 +3969,6 @@ PEQ項目曾于2025年11月被叫停，取而代之的是 技術工人甄選項�
 組織游行的紐約市議員莊文怡（Susan Zhuang）在社交媒體上寫道，約有一萬人參加游行。20歲時從中國移民到美國的莊文怡呼吁，就梁杰財之死展開全面的仇恨犯罪調查。
 
 她寫道： 他的生命并不廉價，我們的生命也不廉價。
-
-
----
-### 多倫多唐人街社區土地信托：永續社區傳統的種子發芽
-
-*2026-12-07 22:53*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Ffiducie-fonciere-quartier-chinois-toronto-89891.jpeg&q=75"></div><p align="center"><em>左起：多倫多唐人街社區土地信托（Toronto Chinatown Land Trust）董事會成員黎發（譯自Phat Le），聯合創始人兼常務董事譚奇一。</em></p>
-
-左起：多倫多唐人街社區土地信托（Toronto Chinatown Land Trust）董事會成員黎發（譯自Phat Le），聯合創始人兼常務董事譚奇一，站在機構即將收購的首處物業前。 照片：Radio-Canada / Jessica Chen
-
-左起：多倫多唐人街社區土地信托（Toronto Chinatown Land Trust）董事會成員黎發（譯自Phat Le），聯合創始人兼常務董事譚奇一，站在機構即將收購的首處物業前。
-
-照片：Radio-Canada / Jessica Chen
-
-多倫多唐人街休倫街（Huron Street）81號，乍看與周邊建筑并無二致。然而，它正為整個社區樹立里程碑，下個月它將成為多倫多唐人街社區土地信托（Toronto Chinatown Land Trust）收購的首處物業。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ffiducie-fonciere-quartier-chinois-toronto-86959.jpg&q=75"></div><p align="center"><em>休倫街（Huron Street）81號這棟兩層建筑。</em></p>
-
-休倫街（Huron Street）81號這棟兩層建筑，目前設有兩間商鋪和兩套短租住宅。 照片：Radio-Canada / Joe Fiorino
-
-休倫街（Huron Street）81號這棟兩層建筑，目前設有兩間商鋪和兩套短租住宅。
-
-照片：Radio-Canada / Joe Fiorino
-
-信托聯合創始人兼常務董事譚奇一欣喜地表示，明年1月25日將正式接收這棟大樓的鑰匙，讓該建筑永久歸屬于社區。二樓的兩套公寓，將被改造成永久性可負擔住房。
-
-籌備多年的收購計劃，總計需要近200萬元資金。
-
-譚奇一稱，盡管獲得市政府的撥款、一家社區融資機構的抵押貸款以及組織的積蓄，要翻修整棟大樓并實現預期的低租金目標，仍存在約60萬元的資金缺口。
-
-短短數周內，便有超過500名捐贈者積極響應，共籌集善款逾64.8萬元。
-
-譚奇一說： 最常見的單筆捐款金額是100元。正是這些普通的多倫多市民齊心協力，湊齊了這筆錢。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F1x1%2Ffiducie-fonciere-quartier-chinois-toronto-68715.JPG&q=75"></div>
-
-多倫多唐人街社區土地信托（Toronto Chinatown Land Trust）聯合創始人兼常務董事譚奇一。 照片：Radio-Canada / Joe Fiorino
-
-多倫多唐人街社區土地信托（Toronto Chinatown Land Trust）聯合創始人兼常務董事譚奇一。
-
-照片：Radio-Canada / Joe Fiorino
-
-在數百筆捐款背后，隱藏著許多與唐人街緊密相連的故事，黎發（譯自Phat Le）的經歷，便是其一。
-
-他回憶道： 我小時候常來這里租VHS錄影帶、去雜貨店買幾份報紙，或者買些糖果。
-
-黎發去年加入信托的董事會，希望能回饋這個養育自己長大的社區。
-
-作為捐贈者兼多倫多唐人街社區土地信托董事會成員，黎發表示： 這是我回饋社會的方式，把我的專業技能帶回社區，參與塑造它未來的模樣。
-
-在從事建筑設計的黎發認為，首筆收購選址于休倫廣場（Huron Square）非常重要： 人們在這里的戶外用餐，這里有快閃活動、火舞表演，大家也聚在這里打麻將。直接扎根在這個充滿活力的廣場核心地帶，是維持社區穩定的關鍵因素。
-
-越南裔的黎發在皇后街（Queen Street）與奧辛頓大道（Ossington Avenue）交界一帶長大。他說，長久以來那里曾是一個非正式的 小西貢 。
-
-但黎發指出，如今奧辛頓大道已面目全非，只剩下兩三家越南商鋪： 那里經歷了極其迅速的士紳化，而這正是我最害怕在唐人街看到的未來。
-
-他的擔憂絕非杞人憂天：2019年，就在不遠處公布的一項大型房地產開發項目，直接導致士巴丹拿大道（Spadina Avenue）對面的多家商戶被迫遷。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fquartier-chinois-toronto-immeuble.jpeg&q=75"></div><p align="center"><em>士巴丹拿大道（Spadina Avenue）315號。</em></p>
-
-士巴丹拿大道（Spadina Avenue）315號這棟大樓建設的社區動員抗爭，催生了多倫多唐人街社區土地信托（Toronto Chinatown Land Trust）的成立。 照片：Radio-Canada / Jessica Chen
-
-士巴丹拿大道（Spadina Avenue）315號這棟大樓建設的社區動員抗爭，催生了多倫多唐人街社區土地信托（Toronto Chinatown Land Trust）的成立。
-
-譚奇一回憶道，如今雄踞士巴丹拿大道與達西街（D'Arcy Street）街角的大型建筑，以前是一座單層購物中心。
-
-該地點的投資者最初提議興建一座15層的共管公寓，后來演變成豪華出租公寓項目。
-
-譚奇一說，社區不得不奮起反擊。數以千計的民眾動用一切可行的方式向市政府表達不滿： 他們無法接受投入到唐人街的數億元資金根本不是為了唐人街的居民。
-
-在維權團體 多倫多唐人街之友 （Friends of Chinatown Toronto）的推動下，那場社區動員迫使開發商作出讓步，如為小型商戶保留較窄的臨街店面，以及在約300套住宅中劃出約40套可負擔住房。
-
-然而，成功限制臨街店面寬度，并不代表商業租金設有上限，而且這些可負擔住房，有限期僅有約20年。
-
-譚奇一坦言，不覺得自己贏了： 以前在這里的所有商鋪——那些百分之百服務于社區的店鋪——已經從唐人街的這個角落徹底消失了。
-
-經過那場戰役，居民開始設想由自己來擔任項目開發商。
-
-借鑒市中心帕克代爾（Parkdale）和肯辛頓市場（Kensington Market）等街區的類似經驗，成立多倫多唐人街社區土地信托的構想由此誕生。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ffiducie-fonciere-quartier-kensington-toronto.jpeg&q=75"></div><p align="center"><em>肯辛頓大道（Kensington Avenue）54至56號的大樓。</em></p>
-
-肯辛頓大道（Kensington Avenue）54至56號的大樓，于2021年由肯辛頓市場社區土地信托（Kensington Market Community Land Trust）購入。 照片：Radio-Canada / Jessica Chen
-
-肯辛頓大道（Kensington Avenue）54至56號的大樓，于2021年由肯辛頓市場社區土地信托（Kensington Market Community Land Trust）購入。
-
-事實上，在創辦唐人街社區土地信托之前，譚奇一正是通過擔任肯辛頓市場社區土地信托（Kensington Market Community Land Trust）執行總監積累了實戰經驗。
-
-肯辛頓市場社區土地信托于2021年購入了位于肯辛頓大道（Kensington Avenue）54至56號的首處物業，如今該建筑內設有12套可負擔住房和5個商業鋪位。
-
-肯辛頓市場社區土地信托聯合總監拉塞爾（Dominique Russell）表示，買下大樓僅僅是這場漫長征程的開端。
-
-最大的挑戰之一，是籌集資金對大樓進行全面修繕，從而永久保障體面的居住條件；此外，管理商住混合樓宇本身也極具特殊性： 管理住宅物業與管理商業物業完全是兩碼事。
-
-拉塞爾表示，盡管挑戰重重，世界各地的社區土地信托仍在不斷涌現，證明社區完全有能力掌握自身命運，但前提是需要政府的大力支持。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F1x1%2Ffiducies-foncieres-toronto-professeur.jpg&q=75"></div>
-
-多倫多都會大學（Toronto Metropolitan University）城市與區域規劃學院（School of Urban and Regional Planning）助理教授劉易斯（Nemoy Lewis）。 照片：Radio-Canada / Prasanjeet Choudury
-
-多倫多都會大學（Toronto Metropolitan University）城市與區域規劃學院（School of Urban and Regional Planning）助理教授劉易斯（Nemoy Lewis）。
-
-照片：Radio-Canada / Prasanjeet Choudury
-
-多倫多都會大學（Toronto Metropolitan University）城市與區域規劃學院（School of Urban and Regional Planning）助理教授劉易斯（Nemoy Lewis）對此深表贊同。
-
-他說，公共權力機構必須認真思考如何為這些組織提供更多且穩定的資金支持，幫助它們取得成功并能長期存續，從而維系社會紐帶、守護傳統街區，并切實緩解部分住房危機。
-
-面對房地產投機和大型商業開發的浪潮，收購休倫街81號或許只是多倫多唐人街邁出的一小步，但它更是一個全新的起點。
-
-黎發認為，這第一棟社區大樓，更像是一顆深植唐人街心臟的希望種子。
-
-我希望等我八九十歲的時候，還能來到這里和奇一閑話家常。我真切地希望自己能一直在這片街區走動、流連，并且永遠能在這里找到一個讓我有歸屬感的家。
 
 
 ---
@@ -4810,8 +4744,6 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 Radio Canada International.
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/lai-ching-de-70319.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
-
 
 ---
 ### 11歲男童成蒙古國藏傳佛教領袖
@@ -5121,188 +5053,6 @@ Radio Canada International.
 巴西呼吁 立即停止敵對行動 ，并表示 完全聲援古巴人民 。
 
 聯合國以及法國、意大利等部分歐洲國家表示，襲擊違反了國際法。
-
-
----
-### 2026年值得記住的加拿大名字
-
-*2026-12-26 13:00*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Ffete-canada-vancouver-24295.JPG&q=75"></div><p align="center"><em>身著愛國海盜裝扮的男子舉著加拿大國旗，一手喝著摩森加拿大（Molson Canadian）啤酒。</em></p>
-
-2026年獲加拿大人記住的名字之中，有人成就輝煌，也有人悻悻然離場。 照片：La Presse canadienne / Darryl Duck
-
-2026年獲加拿大人記住的名字之中，有人成就輝煌，也有人悻悻然離場。
-
-照片：La Presse canadienne / Darryl Duck
-
-面對來勢洶洶的貿易戰，2026年加拿大社會上下不無擔憂；在槍口對外的心態下，國民每聽到為國爭光的好消息，又特別感到喝彩。與此同時，國內政局亦如過山車，峰回路轉。
-
-2026來到尾聲，加廣中文整理了這一年值得被記住名字的加拿大人，與讀者一同重溫。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fanne-carson-prix-nobel-litterature-suede-roi.jpg&q=75"></div>
-
-詩人卡森（Anne Carson）獲諾貝爾文學獎。 照片：Associated Press / Christine Olsson
-
-詩人卡森（Anne Carson）獲諾貝爾文學獎。
-
-照片：Associated Press / Christine Olsson
-
-這位76歲的詩人、散文家、古典學者及翻譯家，今年 榮獲諾貝爾文學獎 。卡森的作品把古典與當代文學精致結合，看來惟有博學富創意如她，才能把希臘神話，改編成一個同性戀少年公路旅行的故事。
-
-樂隊 Angine de Poitrine
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-tele%2F16x9%2Fadisq-2026-angine-poitrine-rayonnement-international.jpg&q=75"></div>
-
-樂隊 Angine de Poitrine。 照片：Radio-Canada
-
-樂隊 Angine de Poitrine。
-
-來自魁北克的數學搖滾樂隊 Angine de Poitrine ，以微分音結構、奇數拍編曲，以及戴著巨大紙漿面具、黑白圓點服裝的匿名荒誕舞臺形象，在 2026 年席卷全球樂壇。
-
-滑雪運動員 金斯伯里（Mikaël Kingsbury）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2Fsports%2F16x9%2Fmikael-kingsbury-retraite-saint-sauveur.JPG&q=75"></div>
-
-滑雪運動員金斯伯里（Mikaël Kingsbury）。 照片：The Canadian Press / Sean Kilpatrick
-
-滑雪運動員金斯伯里（Mikaël Kingsbury）。
-
-照片：The Canadian Press / Sean Kilpatrick
-
-這位自由式滑雪雪上技巧（Moguls）名將今年可說是人生高光之年。除了在四屆冬奧取得共兩金三銀共五枚奧運獎牌外，金斯伯里更 創造了驚人的100場世界賽事冠軍記錄 。這位加國體壇的中流砥柱，今年在家鄉魁北克雪場完成職業生涯的最后一滑后，光榮退休。
-
-宇航員 漢森（Jeremy Hansen）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fessentiels-info%2F16x9%2Fjeremy-hansen-astronaute-agence-spatiale-canadienne-artemis-ii.jpg&q=75"></div><p align="center"><em>宇航員 漢森（Jeremy Hansen）。</em></p>
-
-宇航員漢森（Jeremy Hansen）。 照片：afp via getty images / MIGUEL J. RODRIGUEZ CARRILLO
-
-宇航員漢森（Jeremy Hansen）。
-
-照片：afp via getty images / MIGUEL J. RODRIGUEZ CARRILLO
-
-首位繞過月球往返地球的加拿大太空人 。來自安大略省倫敦市、今年50歲的漢森，今年三月與三名美國宇航員乘坐阿提米絲2號（Artemis II）執行繞月往返任務，成為加拿大人心目中的英雄。
-
-安省 Marineland 的30頭白鯨與4頭海豚
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcyprus-seaworld-sandiego.jpg&q=75"></div><p align="center"><em>白鯨Cyprus。</em></p>
-
-其中一頭運送到去美國后去世的白鯨Cyprus。 照片：SeaWorld San Diego
-
-其中一頭運送到去美國后去世的白鯨Cyprus。
-
-照片：SeaWorld San Diego
-
-由于安大略省主題樂園 Marineland 結業，在一番擾攘后，漁業與海洋部 終批準公園將旗下一共34頭海洋哺乳類動物運 到美國、西班牙等地的五家水族館，希望免過動物要安樂死的命運。
-
-惟經過多番努力后， 最后六頭白鯨與一頭海豚在 轉運后不久死亡 ，令保護動物組織質疑，轉運是否對動物們最好的決定，過程中是否有不足之處。
-
-加拿大第31任總督 阿爾伯（Louise Arbour）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Farbour-presse-parlementaire-carney.JPG&q=75"></div>
-
-加拿大第31任總督阿爾伯（Louise Arbour）。 照片：La Presse canadienne / Keito Newman
-
-加拿大第31任總督阿爾伯（Louise Arbour）。
-
-照片：La Presse canadienne / Keito Newman
-
-于今年6月8日宣誓就任加拿大第31任總督的阿爾伯，擁有深厚的學術、司法、國際刑法與全球人權領導資歷，曾任加拿大最高法院大法官及聯合國相關重要職務。她履新后直言， 自己不是象征式存在 ，會在加拿大民主體制中發揮作用，同時凝聚國家共識。
-
-保守黨黨領 博勵治（Pierre Poilievre）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fpierre-poilievre-discours-toronto-economie.JPG&q=75"></div><p align="center"><em>保守黨黨領 博勵治（Pierre Poilievre）。</em></p>
-
-保守黨黨領博勵治（Pierre Poilievre）。 照片：La Presse canadienne / Chris Young
-
-保守黨黨領博勵治（Pierre Poilievre）。
-
-照片：La Presse canadienne / Chris Young
-
-雖然在大選中敗予自由黨的卡尼，與總理一職擦身而過，但這并無阻博勵治在黨內的地位；一月底他在卡爾加里舉行的黨領審查投票中，仍然贏得黨代表的壓倒性支持，輕松保住黨魁一職。及后多場補選中，即使 保守黨表現不佳 ，其地位仍是屹立不倒。
-
-艾伯塔省省長 戴思敏（Danielle Smith）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Falberta-premier-danielle-smith.png&q=75"></div>
-
-艾伯塔省省長戴思敏（Danielle Smith）。 照片：(Jeff McIntosh/The Canadian Press)
-
-艾伯塔省省長戴思敏（Danielle Smith）。
-
-照片：(Jeff McIntosh/The Canadian Press)
-
-戴思敏憑借一系列涉及聯邦與省權關系的議題占據全國頭條。她主導推動艾省全民公投，議題涵蓋強化省內主權、保護公共服務以及該省在加拿大聯邦內的未來定位，引發全國廣泛關注與激辯。
-
-盡管 公投結果指向留在加拿大 ，戴思敏亦表示支持艾省繼續成為加拿大一員，但她仍強調在統一的加拿大框架內爭取更強的省自主權。同時間，在加美貿易緊張關系下，她亦與聯邦政府達成共識， 為艾省爭取輸油管 等便利該省能源發展的協議。
-
-加拿大總理 卡尼（Mark Carney）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2Ftransit%2F16x9%2Fentrevue-de-daniel-thibault-avec-le-premier-ministre-du-canada-mark-carney-pour-le-telejournal-18h00-sur-la-photo-mark-carney-en-entrevue-avec-daniel-thibault-photo-prise-dans-ses-bureaux-a-otta-85707.jpg&q=75"></div>
-
-加拿大總理卡尼（Mark Carney）。 照片：Radio-Canada / Ivanoh Demers
-
-加拿大總理卡尼（Mark Carney）。
-
-照片：Radio-Canada / Ivanoh Demers
-
-他年初 在瑞士達沃斯（Davos）世界經濟論壇（World Econimic Forum）上發表的演講 獲國際注目，贏得不少掌聲。 在處理美國貿易戰前，表現亦普遍獲認可。
-
-但在去年大選僅贏得少數政府后，卡尼的自由黨憑借五名 反對黨議員 的 跨黨倒戈 ，并在今年一舉 贏下三場聯邦補選 ，將議席推高至174席，成功翻盤組建多數政府。這是加拿大歷史上首次有聯邦政府在大選之間通過議員倒戈與補選從少數變為多數的事例，此舉雖引發反對黨批評，但確為卡尼推進后續重大立法提供了穩固授權。
-
-曼尼托巴省省長 基紐（Wab Kinew）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fab-kinew-congres-npd-2026.png&q=75"></div>
-
-曼尼托巴省省長基紐（Wab Kinew）。 照片：La Presse canadienne / Darren Calabrese
-
-曼尼托巴省省長基紐（Wab Kinew）。
-
-照片：La Presse canadienne / Darren Calabrese
-
-基紐在2026年繼續保持極高的民意支持率。民調機構 Angus Reid 本月發表民調結果，在眾多省長中，只有基紐獲過半數支持（69%）。
-
-年內他聚焦醫療系統改革、丘吉爾港等重大基建項目，又勇于就加拿大全國政治發聲，如 呼吁聯邦政府廢除《印第安人法》 ，又 批評魁北克的世俗化法案是立法種族主義 ，與魁省省長圣皮埃爾·普拉蒙東（Paul St-Pierre Plamondon） 爆發激烈交鋒。
-
-卑詩省前省長 尹大衛（David Eby）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fdavid-eby-demission-depute-npd.jpg&q=75"></div>
-
-卑詩省前省長尹大衛（David Eby）。 照片：Radio-Canada / Mike McArthur/CBC
-
-卑詩省前省長尹大衛（David Eby）。
-
-照片：Radio-Canada / Mike McArthur/CBC
-
-尹大衛2026年遭遇 政治生涯的重大滑鐵盧 。由于此前執政僅具一席微弱多數，他突然宣布提前兩年舉行省選，企圖借對手內訌擴大執政優勢。
-
-豈料這政治豪賭適得其反，讓新民主黨賠了夫人，被卑詩省保守黨臨時黨領杜朗恩 （Lorne Doerkson）贏得歷史性多數席位上臺執政，尹大衛領導的新民主黨慘敗下臺，上周他宣布索性辭去省議員一職。
-
-魁北克省前省長 弗雷謝特（Christine Fréchette）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fchristine-frechette-caq-coalition-avenir-quebec-29310.JPG&q=75"></div>
-
-魁北克省前省長弗雷謝特（Christine Fréchette）。 照片：La Presse canadienne / Jacques Boissinot
-
-魁北克省前省長弗雷謝特（Christine Fréchette）。
-
-照片：La Presse canadienne / Jacques Boissinot
-
-在前省長勒戈民調低迷辭職后，弗雷謝特今年四月才披甲上陣接任省長一職，帶領魁北克未來聯盟黨（CAQ）競選。
-
-雖然外界早知CAQ已屬強弩之末 ，不期望弗雷謝特能在短短數月內扭轉頹勢，惟十月魁省大選中，CAQ慘遭史無前例的 毀門 ， 原有79個議席竟落得全軍覆沒的慘敗下場 。雖說弗雷謝特是倒楣執上爛攤子，但連省長本人亦無法留下，一個不留，可說是政治生涯中難以磨滅的污點。
-
-魁北克新任省長 圣皮埃爾·普拉蒙東（Paul St-Pierre Plamondon）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2Ftransit%2F16x9%2Fassemblee-nationale-assermentations-conseil-des-ministres-pq-sur-la-photo-paul-st-pierre-plamondon-le-21-octobre-2026_21102026-photo-sylvain-roy-roussel-cbc-radio-canada-assnat0129.jpg&q=75"></div><p align="center"><em>魁北克新任省長圣皮埃爾·普拉蒙東（Paul St-Pierre Plamondon）。</em></p>
-
-魁北克新任省長圣皮埃爾·普拉蒙東（Paul St-Pierre Plamondon）。 Sur la photo: Paul St-Pierre Plamondon Le 21 octobre 2026_21102026 Photo Sylvain Roy Roussel CBC Radio-Canada assnat0129 照片：Radio-Canada / Sylvain Roy Roussel
-
-魁北克新任省長圣皮埃爾·普拉蒙東（Paul St-Pierre Plamondon）。 Sur la photo: Paul St-Pierre Plamondon Le 21 octobre 2026_21102026 Photo Sylvain Roy Roussel CBC Radio-Canada assnat0129
-
-照片：Radio-Canada / Sylvain Roy Roussel
-
-有人歡喜有人愁，在送走CAQ后，魁人黨（（Parti Québécois, PQ）的圣皮埃爾·普拉蒙東在2026年成為魁北克政壇的最大贏家。在生活成本、醫療、法語文化保護及魁北克主權等議題上，他 率領魁人黨異軍突起 ，在省選中贏得多數席位，成為自1998年以來，主權派政黨首次在魁北克國民議會掌握多數席位。
 
 
 ---
@@ -5866,8 +5616,6 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Reuters / Ann Wang
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/lai-ching-de-70319.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
-
 
 ---
 ### 【評論】特朗普親自施壓，黃仁勛復職，對中國AI發展是利好消息？
@@ -6067,8 +5815,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。 照片：Radio-Canada / Yan Liang / RCI
 
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/lai-ching-de-70319.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
 
 
 ---
@@ -6557,57 +6303,3 @@ Steven Neu （網名：老牛）是艾省卡爾加里某石油公司付總裁，
 他分析說，25%投票希望舉行獨立公投的選民中，有些人是希望能給聯邦政府發出明確的不滿信號 — 估計這個可能占到其中的一半。然后，也有一部分藏著一個心思，就是希望艾省獨立，并且加入美國。所以，從公投數字可以看出來，艾省獨立是不可能的。
 
 他還認為，75%的艾省人投了留在加拿大，很大一部分人有很直覺的愛國主義，對加拿大人身份的認同和自豪，理性的成分真可能比那25%的人少。
-
-
----
-### 賴清德新年致辭：”臺灣制造“與”中國制造“截然不同；承諾維護臺海和平
-
-*2027-01-01 21:57*
-
-新年致辭中，習近平呼吁“和平統一”，而賴清德則稱，臺灣與中國互不隸屬，雙方都有責任維護臺海現狀。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/lai-ching-de-70319.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
-
-2027年1月1日，臺灣總統賴清德發表新年致辭。 照片：AP / Chiang Ying-ying
-
-2027年1月1日，臺灣總統賴清德發表新年致辭。
-
-照片：AP / Chiang Ying-ying
-
-新年第一天，臺灣領導人賴清德（Lai Ching-te）發表新年致辭，呼吁與中國大陸實現和平并維持現狀。
-
-他今年致辭的主題是 以實力守護和平，以繁榮照顧人民 。
-
-賴清德在講話中稱，臺灣人民有權追求一種基于自由、民主和人權的生活方式；這不應被視為挑釁。
-
-中國一直聲稱臺灣是其領土的一部分，但臺灣當局認為，中華民國與中華人民共和國互不隸屬。
-
-近年來，隨著中國頻繁派遣軍機和公務船只前往臺灣周邊，并多次舉行針對臺灣的軍事演習，兩岸緊張局勢不斷加劇。
-
-在新年前夕，中國國家主席習近平呼吁實現 和平統一 ，并敦促臺灣民眾參與到這一進程中來。
-
-賴清德講話中強調，臺灣追求和平，但也指出， 和平不能僅靠一紙協議 ， 和平需要實力 。臺灣必須具備自我防衛能力。
-
-他強調： 面對中國大陸日益增長的威脅，臺灣必須持續強化國防能力，提升全社會防衛韌性，完善國家安全法制，增強經濟韌性，并深化與民主國家的合作。
-
-臺灣是人工智能計算所需關鍵計算機芯片的主要供應地。
-
-他提到，今年恰逢臺積電（TSMC）成立40周年；該公司生產了全球超過90%的最尖端芯片。
-
-此外，他還針對美國當選總統唐納德·特朗普（Donald Trump）近期將臺灣與中國大陸混為一談的言論進行了反駁。
-
-雖然沒有點名特朗普，但賴清德表示： ‘臺灣制造’（Made in Taiwan）與‘中國制造’（Made in China）截然不同——千萬不可混為一談！
-
-在經濟方面，賴清德致辭中稱，預計2027年經濟增長率為6.51%，人均GDP超過五萬美元。
-
-他還強調，臺灣拓展國際貿易伙伴關系，與美國、日本等國簽署貿易協議。同時在國內，承諾加薪、減稅、增加福利等舉措。
-
-最后，他還提出推動「文化多元、世界臺灣」的新願景
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/nouvel-an-2027-taipei-taiwan.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des feux d’artifice éclatent autour de la tour Taipei 101.</em></p>
-
-2027年1月1日，臺北標志性建筑101大廈煙花迎接新一年。 照片：Reuters / Tsai Hsin-Han
-
-2027年1月1日，臺北標志性建筑101大廈煙花迎接新一年。
-
-照片：Reuters / Tsai Hsin-Han

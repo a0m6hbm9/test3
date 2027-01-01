@@ -104,6 +104,24 @@
 
 
 ---
+### 上週101宗行人違規被檢控
+
+*2027-01-02 06:06｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fd627dc2d6992ad741324a80e2b3ce3d6.jpeg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F121fafaff67d3924ced0a094b4a1ac09.jpeg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F0d6171d7d085402f855e2bf2bbd15bcc.jpeg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F22d3d9c8ba4478fae2a73dba0570dba9.jpeg&q=75"></div>
+
+(澳門電台消息) 治安警上週一至週日 (2026年12月21日至27日) 在各區共檢控 101宗行人違規。
+
+治安警呼籲使用行人過路設施橫過車行道，切勿胡亂橫過馬路或作出阻礙交通的行為，若違反《道路交通法》規定，可被科處 300元罰款。駕駛者行車時亦應時刻留意路面狀況，共建安全道路環境。 (何嘉敏 鄭家賜)
+
+
+---
 ### 元旦日共18.5萬人次旅客訪澳
 
 *2027-01-02 00:25｜澳廣視 TDM（澳門廣播電視）*
@@ -691,17 +709,3 @@
 內地旅客：“是祖國贈送，維護的也很好，城市規劃與衛生都好。”
 
 亦有旅客隨港澳團元旦日在澳門短暫逗留，會到訪世遺景點與舊城區。
-
-
----
-### 岑浩輝網誌: 與眾並肩向美好明天進發
-
-*2027-01-01 15:34｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F1fb506fbd0501914b5fd1893d09575d8.jpg&q=75"></div>
-
-(澳門電台消息) 行政長官岑浩輝於元旦(2027年 1月 1日)在行政長官辦公室網站“澳門前行”專欄，發表題為“新的一年 好的開始 繼續前行”的網誌，他祝願所有澳門市民在新的一年身體健康、平安喜樂。
-
-岑浩輝稱，對於政府施政工作和澳門總體發展，他有很多機會作出回顧及展望，但現在，他更想向每位市民表示，衷心感謝每一個“您”過去一年的付出和努力，讓個人、家庭、澳門度過美好的 2026年，他相信大眾與他一樣，一年下來總有順境時，也難免遇上須跨越的逆境或不暢，但他希望與大眾樂觀積極迎接未來，繼續並肩前行，向美好的明天進發；同行路上，他期望大家有個稱心如意的 2027年，更好的每位市民，將累積為更好的澳門。
-
-岑浩輝又稱，每年的第一天，都特別關注在本澳醫院首名出生嬰兒的消息，元旦寶寶是“新”的最佳象徵，為父母帶來新的快樂，豐富了家庭的意義。他祝願寶寶們健康成長，一家人幸福美滿。 (譚偉浩 雷翠雲)

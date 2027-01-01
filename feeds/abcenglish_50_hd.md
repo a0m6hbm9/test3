@@ -118,7 +118,7 @@ Brisbane opener Hugh Weibgen makes his highest Big Bash League score in a big vi
 
 
 ---
-### Marco Rubio wanted to take Cuba long before Trump became president
+### Rubio wanted to take Cuba long before Trump became president
 
 *2027-01-01 18:49｜Lucia Stein and Lachlan Bennett*
 
@@ -135,16 +135,6 @@ Marco Rubio dreams of regime change in Cuba but it might derail his presidential
 A spate of violence targeting Palestinians in Israel has left some fearing for their safety.
 
 標籤：Protests and Demonstrations、Crime、World Politics
-
-
----
-### The TV episode that had Dr Karl down on his knee
-
-*2027-01-01 18:30｜Georgia Hitch*
-
-From going behind the scenes on a cruise ship to wielding a fire hose solo, Dr Karl shares what he learnt on his new How Things Work series and what he'd like to explore next.
-
-標籤：Television、Human Interest、Scientific Research
 
 
 ---
@@ -176,6 +166,16 @@ It is a source of national pride in Australia, but Milo is ubiquitous in parts S
 
 
 ---
+### What Dr Karl learnt filming the latest series of How Things Work
+
+*2027-01-01 18:30｜Georgia Hitch*
+
+From going behind the scenes on a cruise ship to wielding a fire hose solo, Dr Karl shares what he learnt on his new How Things Work series and what he'd like to explore next.
+
+標籤：Television、Human Interest、Scientific Research
+
+
+---
 ### Mental health presentations hit record highs, but complex needs unmet
 
 *2027-01-01 18:00｜Sara Tomevska*
@@ -196,7 +196,7 @@ It is cheap, customisable, and made thousands of kilometres away. Are there any 
 
 
 ---
-### Taiwan urges peace as Xi pushes reunification in New Year address
+### Taiwan urges peace as Xi pushes reunification in new year address
 
 *2027-01-01 15:48*
 

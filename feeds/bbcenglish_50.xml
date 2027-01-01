@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2027-01-01T21:01:35+00:00</updated>
+  <updated>2027-01-01T22:20:53+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -83,12 +83,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckq6692g1yg4o</id>
     <title>Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says</title>
-    <updated>2027-01-01T21:01:35+00:00</updated>
-    <content type="html"><![CDATA[<p>Ukraine's military says six civilians were killed in Russian attacks during the 48-hour ceasefire, which ended on Friday.
+    <updated>2027-01-01T21:47:59+00:00</updated>
+    <content type="html"><![CDATA[<p>Air raid alerts are sounding again in Kyiv after the 48-hour ceasefire ended.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/ckq6692g1yg4o"/>
-    <summary>Ukraine's military says six civilians were killed in Russian attacks during the 48-hour ceasefire, which ended on Friday.</summary>
-    <published>2027-01-01T21:01:35+00:00</published>
+    <summary>Air raid alerts are sounding again in Kyiv after the 48-hour ceasefire ended.</summary>
+    <published>2027-01-01T21:47:59+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cvzeeln1w4x8o</id>
@@ -102,13 +102,13 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o</id>
-    <title>Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say</title>
-    <updated>2027-01-01T20:09:27+00:00</updated>
+    <title>Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say</title>
+    <updated>2027-01-01T22:20:53+00:00</updated>
     <content type="html"><![CDATA[<p>There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o"/>
     <summary>There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.</summary>
-    <published>2027-01-01T20:09:27+00:00</published>
+    <published>2027-01-01T22:20:53+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo</id>

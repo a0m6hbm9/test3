@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2027-01-02T04:13:00+08:00</updated>
+  <updated>2027-01-02T05:41:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -10,6 +10,20 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883727-20270102.htm</id>
+    <title>美國據報準備對古巴的第二輪打擊　中方指中古合作不威脅任何人</title>
+    <updated>2027-01-02T05:41:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883727_1_20270102054107.jpg&q=75"/>
+</p>
+<p align="center"><em>古巴當局向傳媒展示無人機。（路透社）</em>
+</p>
+<p>《華爾街日報》引述美國官員透露，美國正針對古巴的潛在第二輪打擊做準備，並已經向古巴領導人重申一系列全面要求，五角大樓正部署進攻性軍事裝備，以便在總統特朗普下令時，發動新一輪打擊。 古巴政府星期五帶領傳媒視察日前被美軍轟炸的軍工複合體，軍方官員證實，其中一座完全被毀的廠房用於生產小型海上裝備和無人機，但這些裝備不具進攻性，是用於自衛。 另外，美國情報機構表示，古巴過去一年積極發展無人機，防範美國的軍事行動，並高度依靠中國發展無人機系統，但未有提供證據，顯示古巴正計劃發動迫在眉睫的攻擊。 中方回應說，中古合作不針對第三方，亦不會對任何人構成威脅。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883727-20270102.htm"/>
+    <summary>《華爾街日報》引述美國官員透露，美國正針對古巴的潛在第二輪打擊做準備，並已經向古巴領導人重申一系列全面要求，五角大樓正部署進攻性軍事裝備，以便在總統特朗普下令時，發動新一輪打擊。 古巴政府星期五帶領傳媒視察日前被美軍轟炸的軍工複合體，軍方官...</summary>
+    <published>2027-01-02T05:41:00+08:00</published>
+  </entry>
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883726-20270102.htm</id>
     <title>美國加州受強烈冬季風暴吹襲　有慶祝新年和美式足球比賽延期</title>
@@ -83,12 +97,12 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883721-20270102.htm</id>
     <title>印控克什米爾山區村莊被雪崩掩埋　增至72死至少10人仍失蹤</title>
-    <updated>2027-01-01T18:26:00+00:00</updated>
+    <updated>2027-01-01T22:13:50.683615+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883721_1_20270102022615.jpg&q=75"/>
 </p>
 <p>軍方出動直升機把災區人士撤離。(路透社)
 </p>
-<p>印度警方表示，印控克什米爾山區村莊被雪崩掩埋事件，死亡人數增至72人，至少10人仍然失蹤。 喜馬拉雅地區自上星期以來出現暴雪和大雨，地方官員形容，今次恐怕是自1990年以來降雪量最大的一次，完全沒預料到傷亡人數如此慘重。 警方表示，救援人員在喀什米爾古雷茲和圖萊爾地區五處地點尋獲遇難者遺體，他們正冒著極端惡劣的天氣，設法搜索倖存者。 印度國防部表示，已調派部隊加入搜救，空軍派出直升機及定翼機支援。
+<p>印度警方表示，印控克什米爾山區村莊被雪崩掩埋事件，死亡人數增至72人，至少10人仍然失蹤。 喜馬拉雅地區自上星期以來出現暴雪和大雨，地方官員形容，今次恐怕是自1990年以來降雪量最大的一次，完全沒預料到傷亡人數如此慘重。 警方表示，救援人員在克什米爾古雷茲和圖萊爾地區五處地點尋獲遇難者遺體，他們正冒著極端惡劣的天氣，設法搜索倖存者。 印度國防部表示，已調派部隊加入搜救，空軍派出直升機及定翼機支援。
 </p>]]></content>
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883721-20270102.htm"/>
     <summary>印度警方表示，印控克什米爾山區村莊被雪崩掩埋事件，死亡人數增至72人，至少10人仍然失蹤。 喜馬拉雅地區自上星期以來出現暴雪和大雨，地方官員形容，今次恐怕是自1990年以來降雪量最大的一次，完全沒預料到傷亡人數如此慘重。 警方表示，救援人員...</summary>
@@ -1367,19 +1381,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883603-20270101.htm"/>
     <summary>港鐵表示，為配合警方的人潮管制措施，部分車站出入口暫時關閉。 包括尖沙咀站、B1、H和R出入口，尖東站J、L3、L4、L5、L6、N3和P3出入口，柯士甸站D1、D4和E出入口，會展站B1出入口，高鐵西九龍站F、N和M出入口。 港鐵呼籲乘客...</summary>
     <published>2027-01-01T00:48:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883601-20270101.htm</id>
-    <title>世衛：烏魯木齊一名中東呼吸綜合症患者的家庭成員對病毒呈陽性</title>
-    <updated>2027-01-01T12:51:08.859497+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883601_1_20270101003929.jpg&q=75"/>
-</p>
-<p>世衛表示，新增陽性患者沒有出現症狀，亦沒有報告動物接觸史，或前往當地以外地區的旅遊史。(法新社資料圖片)
-</p>
-<p>世界衛生組織表示，中國新疆烏魯木齊市一名確診感染中東呼吸綜合症患者的家庭成員，對病毒檢測結果呈陽性。 烏魯木齊上月初確診三宗個案，是內地自2015年以來首度出現感染病例，其中一名女性死亡。根據國家疾病預防控制局信息，三名患者在病發前14日內，均未出國或離開烏魯木齊。 世衛表示，新增陽性患者沒有出現症狀，亦沒有報告動物接觸史，或前往當地以外地區的旅遊史。世衛說，仍要做進一步流行病學與實驗室調查，以確定是否屬於新增感染病例，並評估人傳人的可能性。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883601-20270101.htm"/>
-    <summary>世界衛生組織表示，中國新疆烏魯木齊市一名確診感染中東呼吸綜合症患者的家庭成員，對病毒檢測結果呈陽性。 烏魯木齊上月初確診三宗個案，是內地自2015年以來首度出現感染病例，其中一名女性死亡。根據國家疾病預防控制局信息，三名患者在病發前14日內...</summary>
-    <published>2027-01-01T00:39:00+08:00</published>
   </entry>
 </feed>
