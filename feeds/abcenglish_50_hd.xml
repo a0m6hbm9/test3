@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2027-01-01T07:47:51+00:00</updated>
+  <updated>2027-01-01T08:50:55+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,57 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/anthony-albanese-praises-terrific-pat-cummins/107550476</id>
+    <title>PM praises 'terrific' Pat Cummins for 68-minute sandpaper press conference</title>
+    <updated>2027-01-01T08:50:55+00:00</updated>
+    <content type="html"><![CDATA[<p>Anthony Albanese has praised Pat Cummins's handling of the ball-tampering furore, with the prime minister labelling his 68-minute press conference as "extraordinary" and his leadership "terrific".
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/anthony-albanese-praises-terrific-pat-cummins/107550476"/>
+    <summary>Anthony Albanese has praised Pat Cummins's handling of the ball-tampering furore, with the prime minister labelling his 68-minute press conference as "extraordinary" and his leadership "terrific".</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2027-01-01T08:50:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/mount-barker-hospital-incident-staff-ill/107550440</id>
+    <title>Police investigate hospital 'incident' that left nine staff members unwell</title>
+    <updated>2027-01-01T08:30:58+00:00</updated>
+    <author>
+      <name>Thomas Kelsall</name>
+    </author>
+    <content type="html"><![CDATA[<p>SA Health says it has supplied items to police for forensic testing after an incident at Mount Barker Hospital last month left nine staff members unwell.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/mount-barker-hospital-incident-staff-ill/107550440"/>
+    <summary>SA Health says it has supplied items to police for forensic testing after an incident at Mount Barker Hospital last month left nine staff members unwell.</summary>
+    <category term="Health"/>
+    <published>2027-01-01T08:30:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/carlton-legend-rod-ashman-dies-aged-72/107550460</id>
+    <title>Carlton legend Rod Ashman dies aged 72</title>
+    <updated>2027-01-01T08:29:13+00:00</updated>
+    <content type="html"><![CDATA[<p>Dual-premiership winner Dean Rodney Ashman, known as Rod, has died aged 72.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/carlton-legend-rod-ashman-dies-aged-72/107550460"/>
+    <summary>Dual-premiership winner Dean Rodney Ashman, known as Rod, has died aged 72.</summary>
+    <category term="AFL"/>
+    <category term="Sport"/>
+    <category term="Australian Rules Football"/>
+    <published>2027-01-01T08:29:13+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-01/alex-de-minaur-begins-2027-against-argentine-in-brisbane/107550442</id>
+    <title>Alex de Minaur begins 2027 against Argentine in Brisbane</title>
+    <updated>2027-01-01T08:20:50+00:00</updated>
+    <content type="html"><![CDATA[<p>Alex de Minaur will launch his revamped Australian Open campaign against Argentina's Thiago Agustin Tirante at the Brisbane International.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-01/alex-de-minaur-begins-2027-against-argentine-in-brisbane/107550442"/>
+    <summary>Alex de Minaur will launch his revamped Australian Open campaign against Argentina's Thiago Agustin Tirante at the Brisbane International.</summary>
+    <category term="Tennis"/>
+    <category term="Sport"/>
+    <published>2027-01-01T08:20:50+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/indian-avalanche-worst-snowfall-kashmir-65-killed/107550254</id>
     <title>India's heaviest snowfall in decades claims 65 lives in Kashmir</title>
@@ -177,7 +228,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-01/smiggle-peter-alexander-hacks-customer-data-taken/107549748</id>
-    <title>Data stolen from mycar, Peter Alexander and Smiggle in latest cyber breaches</title>
+    <title>Data stolen as cyber breaches impact mycar, Peter Alexander and Smiggle</title>
     <updated>2027-01-01T04:01:08+00:00</updated>
     <author>
       <name>Andrew Thorpe</name>
@@ -310,66 +361,5 @@
     <category term="Human Interest"/>
     <category term="ABC"/>
     <published>2027-01-01T02:00:09+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/police-renew-appeal-over-death-of-newcastle-teen-michael-swaczak/107549360</id>
-    <title>Police renew plea for information over suspected 1990 gay hate murder</title>
-    <updated>2027-01-01T01:23:38+00:00</updated>
-    <author>
-      <name>Giselle Wakatama</name>
-    </author>
-    <content type="html"><![CDATA[<p>It was on this day, 37 years ago, that 16-year-old Michael Swaczak went missing. His body was found in bushland two weeks later, but his death has never been solved.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/police-renew-appeal-over-death-of-newcastle-teen-michael-swaczak/107549360"/>
-    <summary>It was on this day, 37 years ago, that 16-year-old Michael Swaczak went missing. His body was found in bushland two weeks later, but his death has never been solved.</summary>
-    <category term="Homicide"/>
-    <category term="LGBTQIA+"/>
-    <category term="Missing Person"/>
-    <category term="Discrimination"/>
-    <published>2027-01-01T01:23:38+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/tas-nye-assault-leaves-man-in-serious-condition-0101/107549376</id>
-    <title>Man charged over alleged New Year's assault at Devonport</title>
-    <updated>2027-01-01T00:21:12+00:00</updated>
-    <author>
-      <name>Jano Gibson</name>
-    </author>
-    <content type="html"><![CDATA[<p>A man has been charged after another man was allegedly assaulted in one of several incidents under investigation after a night of revelry on New Year's Eve.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/tas-nye-assault-leaves-man-in-serious-condition-0101/107549376"/>
-    <summary>A man has been charged after another man was allegedly assaulted in one of several incidents under investigation after a night of revelry on New Year's Eve.</summary>
-    <published>2027-01-01T00:21:12+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/victoria-police-to-lead-jarman-impey-investigation/107549460</id>
-    <title>Victorian authorities to investigate Jarman Impey's death on Murray River</title>
-    <updated>2027-01-01T00:10:05+00:00</updated>
-    <author>
-      <name>Max Walden</name>
-    </author>
-    <content type="html"><![CDATA[<p>The 31-year-old Hawthorn Football Club player died after his boat capsized on Monday on the Murray River near Moama.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/victoria-police-to-lead-jarman-impey-investigation/107549460"/>
-    <summary>The 31-year-old Hawthorn Football Club player died after his boat capsized on Monday on the Murray River near Moama.</summary>
-    <category term="AFL"/>
-    <category term="Accidents and Emergency Incidents"/>
-    <published>2027-01-01T00:10:05+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-01/thommos-community-garden-helps-foodbank/107529924</id>
-    <title>Volunteers love helping others as community garden produces $75k of food</title>
-    <updated>2027-01-01T00:01:53+00:00</updated>
-    <author>
-      <name>Jacqueline Lynch</name>
-    </author>
-    <content type="html"><![CDATA[<p>At this community garden in WA, every carrot volunteers pull from the ground will end up on the plate of someone who needs it
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-01/thommos-community-garden-helps-foodbank/107529924"/>
-    <summary>At this community garden in WA, every carrot volunteers pull from the ground will end up on the plate of someone who needs it</summary>
-    <category term="Gardening"/>
-    <category term="Human Interest"/>
-    <category term="Charities"/>
-    <published>2027-01-01T00:01:53+00:00</published>
   </entry>
 </feed>

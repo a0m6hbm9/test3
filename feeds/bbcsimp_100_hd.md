@@ -4,8 +4,6 @@
 
 美國禁止中國汽車在美銷售至2042年，稱保護本土產業免於「滅絕級」威脅。北京批評保護主義，此舉或加劇美中關係緊張？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2663%2Flive%2F16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp&q=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
-
 圖像加註文字， 比亞迪鯊魚皮卡是福特Ranger等皮卡車型的競爭對手。
 
 美國總統唐納·特朗普（Donald Trump；川普） 簽署了數十年來汽車產業最重要的立法之一 ，禁止中國汽車在美國銷售直至2042年。
@@ -23,6 +21,8 @@
 「這項立法在最近記憶中，任何重大法案在國會通過時擁有最強的跨黨派支持聯盟，」眾議院中國問題特選委員會共和黨主席、法案贊助人約翰·穆勒納爾（John Moolenaar）說。
 
 此外，共和黨的伯尼·莫雷諾（Bernie Moreno）與民主黨的埃莉莎·斯洛特金（Elissa Slotkin）是所謂《聯網汽車安全法》（Connected Vehicle Security Act）的作者之一，他們主張需要禁令保護美國汽車產業免受中國的「生存威脅」。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
 他們稱中國國家的大量補貼使其他經濟體處於風險，並指控中國汽車功能如同「輪子上的監控器」，收集美國人與敏感地點的數據。
 
@@ -178,7 +178,7 @@
 
 經濟下行、青年就業是2026年中國國內突出的挑戰。官方數據顯示，10月中國16至24歲青年失業率為17.2%，連續兩個月下降。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2663%2Flive%2F16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp&q=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
 美國紐約城市大學（The City University of New York）政治學教授夏明對BBC中文表示，雖然習近平提到中國各方面發展成績，但沒有回應社會正在發生的就業塌方、醫保空轉、老百姓就醫看病難等問題。
 
@@ -286,7 +286,7 @@
 
 *2027-01-01 05:14｜伊恩·揚斯（Ian Youngs）*
 
-George Anthony Richardson says images of Boobie Ike are "substantially" similar to his own likeness.
+一名演員起訴《俠盜獵車手6》（GTA 6）的製作方，稱該遊戲其中一個角色的形像與自己高度相似。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8687%2Flive%2Fe8f144a0-0538-11f2-8e14-a1e28a27d465.png.webp&q=75"></div><p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
 
@@ -294,7 +294,7 @@ George Anthony Richardson says images of Boobie Ike are "substantially" similar 
 
 圖像來源， Getty Images/Rockstar Games
 
-一名演員起訴《俠盜獵車手6》（Grand Theft Auto 6；GTA 6》的製作方，稱該遊戲其中一個角色的形像與自己高度相似。
+一名演員起訴《俠盜獵車手6》（Grand Theft Auto 6；GTA 6）的製作方，稱該遊戲其中一個角色的形像與自己高度相似。
 
 喬治·安東尼·理查森（George Anthony Richardson）表示，他曾參與該遊戲的動作捕捉掃描和錄製，而布比·艾克（Boobie Ike）的部分影像「描繪出與他本人高度對應的可辨識面部、身體及表演特徵」。
 
@@ -1174,7 +1174,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 這名男童於2015年5月出生，公開身份僅以阿勒坦納爾（A. Altannar）為人所知。他出生於美國，來自蒙古一個顯赫家族，是一對雙胞胎男孩的其中一人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2663%2Flive%2F16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp&q=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
 達賴喇嘛2016年訪問蒙古期間，首次認定他為第十世博格多格根活佛，但這項決定直到2023年才公開。
 
@@ -1213,6 +1213,20 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 中國外交部發言人毛寧星期二表示：「我們注意到有關動向，敦促蒙方重視中方立場，堅決抵御外部勢力特別是達賴集團插手干預。」
 
 標籤：達賴喇嘛、Tibetan Buddhism、蒙古、西藏、中國、佛教、宗教信仰
+
+
+---
+### 全球如何迎接2027
+
+*2027-01-01 08:32*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0pwxj8j.jpg&q=75"></div>
+
+歡迎2027！全球各地用煙火與希望迎接新年
+
+隨著紐西蘭奧克蘭天空塔的煙火綻放，全球各地接力迎接2027年的到來。BBC中文整理了數個全球城市的跨年畫面，看看世界各地的人民是如何告別2026，迎接新的一年。
+
+標籤：社會、文化
 
 
 ---
@@ -1281,26 +1295,6 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 身處不同的時代，今天的年輕人又重新豎起頭髮。通過成為「殺馬特」，他們在表達什麼？
 
 標籤：中國、年輕人、亞洲文化、農民工、文化
-
-
----
-### 「上岸」：千萬中國畢業生求職記 BBC調查國企招聘騙局操盤人
-
-*2026-12-10 15:02*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0psgp6d.jpg&q=75"></div>
-
-「上岸」：千萬中國畢業生求職記 揭開國企招聘騙局
-
-在中國，高等教育一直被視為通往穩定生活、「上岸」的敲門磚。然而，2026年高校畢業生人數創下歷史新高，達到1270萬，加上經濟增長放緩，中國城鎮青年失業率升至近19%。
-
-BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的畢業生：22歲的小張畢業即失業，在北京求職百次失敗後被迫搬回娘家；25歲的小曬，父母花費23萬元人民幣為他買來一份的「鐵飯碗」國企工作，但發現自己陷入一場騙局而開始維權鬥爭。
-
-在前業內人士的引導下，臥底記者進一步調查央國企招聘陷阱的幕後操盤人，該名女子自稱是這個百萬美元騙局的核心人物。
-
-當一代中國年輕人按照社會的期望努力，卻無法擁有被許諾的未來，他們將何去何從？
-
-標籤：中國、就業、年輕人、經濟、失業
 
 
 ---
@@ -1730,7 +1724,7 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 8月23日，三名身穿紅色背心的男子抬走一台剛參加完1,500米賽跑的機械人。這一幕彷彿帶有預示未來的意味，令人思考人類與人形機械人的關係將走向何方。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2663%2Flive%2F16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp&q=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
 人類像處理醫療緊急情況般對待機器的畫面，令人聯想到維多利亞時代人們對描繪「兒童照顧玩偶」的畫作深感著迷，例如威廉·鮑威爾·弗里思（William Powell Frith）於1885年創作的 《生病的玩偶》（The Sick Doll） 。
 
@@ -3106,7 +3100,7 @@ NeeDoh英國分銷商Bigjigs Toys的營運總監薩姆·愛爾蘭（Sam Ireland�
 
 使用人工智能進行塔羅牌占卜，是否已過於偏離這項活動所依循的傳統，甚至構成對傳統的不敬？
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6974/live/aa0de720-f886-11f1-9640-53a78e398cb4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一組三張塔羅牌，中間一張名為“隱士”，清晰可見。它們擺放在一塊深色花紋布料上。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6974%2Flive%2Faa0de720-f886-11f1-9640-53a78e398cb4.jpg.webp&q=75"></div><p align="center"><em>一組三張塔羅牌，中間一張名為“隱士”，清晰可見。它們擺放在一塊深色花紋布料上。</em></p>
 
 圖像加註文字， 使用塔羅牌進行占卜的做法可以追溯到18世紀末。
 
@@ -3120,7 +3114,7 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 
 我們訪問歷史學家與傳統塔羅師，詢問這是日益緊密的科技關係下可理解的反映，還是對塔羅悠久歷史的不敬。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5f4e/live/e9e13130-f224-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一張由兩張照片拼接而成的影像。左邊是紅髮瓦娜，她正看著鏡頭，手裡拿著一張卡片。右邊是她手中卡片的特寫，卡片上畫著一個人和一條蛇。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f4e%2Flive%2Fe9e13130-f224-11f1-a094-5fdc692f3e33.jpg.webp&q=75"></div><p align="center"><em>一張由兩張照片拼接而成的影像。左邊是紅髮瓦娜，她正看著鏡頭，手裡拿著一張卡片。右邊是她手中卡片的特寫，卡片上畫著一個人和一條蛇。</em></p>
 
 圖像加註文字， 金史密斯學院講師戈布洛特解釋，生活在充滿不確定性的時代會導致人們不惜一切代價尋找答案。
 
@@ -3140,7 +3134,7 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 
 但是，若談論到使用AI解牌，就不是人們通常願意談的事。因為，許多塔羅牌解牌師說AI解牌是較年輕塔羅師仍相當保密的事。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/052f/live/07db3a70-f886-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一張瑪雅的兩張照片拼接而成。左邊的照片中，她面前的小桌上擺放著一副塔羅牌，她正對著鏡頭展示其中一張。她有著深色的頭髮，穿著一件深紅色連身裙。右邊的照片中，她穿著一件綴滿華麗花朵的絲綢連身裙，雙手放在膝上，微笑著坐著。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F052f%2Flive%2F07db3a70-f886-11f1-a177-cdd300155b36.jpg.webp&q=75"></div><p align="center"><em>一張瑪雅的兩張照片拼接而成。左邊的照片中，她面前的小桌上擺放著一副塔羅牌，她正對著鏡頭展示其中一張。她有著深色的頭髮，穿著一件深紅色連身裙。右邊的照片中，她穿著一件綴滿華麗花朵的絲綢連身裙，雙手放在膝上，微笑著坐著。</em></p>
 
 圖像加註文字， 塔羅牌占卜師巴亞特批評，使用 AI 工具解牌不尊重塔羅牌歷史。
 
@@ -3166,7 +3160,7 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 
 「有些人甚至會說，牌卡本身並不是真正重要的部分，而當你有自動化工具假裝抽牌並解讀時，你已移除了塔羅真正重要的唯一事物，」普利向BBC補充。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/15b7/live/c7c8fca0-f886-11f1-9640-53a78e398cb4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一副塔羅牌，攤開成一疊。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F15b7%2Flive%2Fc7c8fca0-f886-11f1-9640-53a78e398cb4.jpg.webp&q=75"></div><p align="center"><em>一副塔羅牌，攤開成一疊。</em></p>
 
 圖像加註文字， 戈布洛特的研究表明，當面對複雜或矛盾的解讀時，參與者會求助於人工智慧。
 

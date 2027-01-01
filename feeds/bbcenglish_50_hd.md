@@ -8,15 +8,15 @@ Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.
 ---
 ### Energy bills rise for millions as new price cap kicks in
 
-*2027-01-01 00:03*
+*2027-01-01 09:17*
 
 Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.
 
 
 ---
-### Storm Eric brings snow and strong winds with warnings issued for parts of UK on New Year's Day
+### Storm Eric brings New Year's Day snow and wind warnings for parts of UK
 
-*2027-01-01 06:56*
+*2027-01-01 09:03*
 
 Some snow, ice and strong winds are in the forecast as people celebrate the new year.
 
@@ -46,7 +46,7 @@ The 23 contestants also include a political assistant, an A&E nurse, a bus drive
 
 
 ---
-### US raises tariffs on Canadian vehicles in trade war escalation
+### Trump raises US auto tariffs on Canada in trade war escalation
 
 *2027-01-01 04:10*
 
@@ -59,6 +59,14 @@ Experts say the levies could disrupt North America's automotive sector - the sec
 *2026-12-31 21:54*
 
 Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.
+
+
+---
+### Woman has to wear stoma bag after developing E. coli following Egypt holiday
+
+*2027-01-01 07:05*
+
+Leanne Kennedy was on an all-inclusive holiday in Sharm el Sheikh when she developed symptoms.
 
 
 ---
@@ -78,14 +86,6 @@ The death toll is expected to go up as rescue operations at the remote village i
 
 
 ---
-### 'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes
-
-*2027-01-01 06:13*
-
-President Trump accuses Iran of "misbehaving" after Tehran said it was "locked and loaded" to confront any new aggression.
-
-
----
 ### Weekly quiz: Which famous location does this puppy call his new home?
 
 *2026-12-31 17:03*
@@ -102,9 +102,9 @@ From trains and supermarkets to GPs and dentists, here's all you need to know ab
 
 
 ---
-### Four things to consider as energy prices soar
+### Energy bills are soaring - four things you can do that could help
 
-*2027-01-01 01:34*
+*2027-01-01 09:15*
 
 Household energy bills are about to increase but there are ways to keep a lid on your expenditure.
 
@@ -134,19 +134,19 @@ Dr Andrew Scholey of the Alcohol Hangover Research Group advises what to eat aft
 
 
 ---
-### Businesses must now make it easier to cancel an unwanted subscription - here's how
+### It's now easier to end a subscription - here's how to do it
 
-*2027-01-01 00:15*
+*2027-01-01 08:59*
 
 Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.
 
 
 ---
-### Woman has to wear stoma bag after developing E. coli following Egypt holiday
+### Stop young people being 'left behind', archbishop to say in new year speech
 
-*2027-01-01 07:05*
+*2027-01-01 00:23*
 
-Leanne Kennedy was on an all-inclusive holiday in Sharm el Sheikh when she developed symptoms.
+Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.
 
 
 ---
@@ -158,11 +158,11 @@ Southern California is bracing for continued excessive rainfall, high winds, and
 
 
 ---
-### Stop young people being 'left behind', archbishop to say in new year speech
+### 'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes
 
-*2027-01-01 00:23*
+*2027-01-01 06:13*
 
-Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.
+President Trump accuses Iran of "misbehaving" after Tehran said it was "locked and loaded" to confront any new aggression.
 
 
 ---
@@ -254,6 +254,22 @@ BBC Sport looks at some of the star men's footballers who could be on the move i
 
 
 ---
+### Will 2027 finally see a new name on the Rugby World Cup?
+
+*2027-01-01 08:54*
+
+Across the Rugby World Cup's 10 tournaments, there have only been four different winners and only one from the northern hemisphere. Will the 2027 edition see new champions crowned?
+
+
+---
+### The rising cost of running - are marathons worth it?
+
+*2027-01-01 08:45*
+
+The cost of entering marathons is going up. BBC Sport looks into whether those who take part are being priced out of what is seen by many as a 'free sport'.
+
+
+---
 ### Real Madrid agree to sign Gabriel, 16, on three-year deal
 
 *2026-12-31 16:28*
@@ -283,19 +299,3 @@ BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan 
 *2026-12-31 19:48*
 
 Steve Stacey, became the first footballer of African-American heritage to play in the English football league, when he appeared for Wrexham in 1966.
-
-
----
-### Can you beat BBC Sport's bumper sports quiz of 2026?
-
-*2026-12-31 09:00*
-
-What better way to bring in 2027 than by testing your knowledge on all things sport in 2026?
-
-
----
-### Arsenal to rival Chelsea for Scott - Friday's gossip
-
-*2026-12-31 20:39*
-
-Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform Liverpool of Rio Ngumoha interest, plus more.

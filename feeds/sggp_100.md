@@ -342,19 +342,133 @@
 
 
 ---
+### 印度海岸警卫队巡逻舰访问胡志明市
+
+*2027-01-01 15:46｜明州*
+
+1月1日，由莫宾·汗（Mobeen Khan）准将率领的印度海岸警卫队“萨克沙姆“（ICGS SAKSHAM）号巡逻舰抵达芽龙—庆会港，随舰共有115名军官及船员。此次访问及在胡志明市与越南海警力量的友好交流活动为期3天，适逢越印建交55周年。
+
+越南海警第三区司令部军训副参谋长阮德宣上校，以及胡志明市人委会代表出席欢迎仪式。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0086-2779.jpeg&q=75"></div><p align="center"><em>Qte</em></p>
+
+各位代表出席舰艇欢迎仪式。图片：春区
+
+访问胡志明市期间，“萨克沙姆”号巡逻舰指挥组将前往胡志明主席纪念碑公园敬献鲜花，并礼节性拜会胡志明市人委会及海警第三区司令部领导。双方将共同安排礼宾接待、舰艇参观及海上联合演练，同时安排舰上军官和船员上岸，参观当地历史文化遗迹。
+
+2024年12月，“萨克沙姆”号巡逻舰曾在印度科钦港与越南海警CSB 8005号舰举行联合演练。此次访问旨在落实两国高层领导及越南、印度两国国防部推动国防合作的共同认识，进一步增进越南海警与印度海岸警卫队之间的相互了解与信任，为巩固越印强化全面战略伙伴关系作出贡献。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0087-6952.jpeg&q=75"></div>
+
+“萨克沙姆”号是一艘远洋巡逻舰，舰长105米、宽13米，排水量约2350吨。该舰配备30毫米舰炮（2A42 Medak）及2挺12.7毫米遥控重机枪，设有双引擎直升机起降平台，并配备高速艇，用于海上检查、执法及搜寻救援任务。
+
+標籤：印度海警、萨克沙姆号、巡逻舰、胡志明市、庆会港、越南海警、海警合作、友好交流、联合演练、国防合作
+
+
+---
+### 游客在会安体验脸谱绘制与版画拓印
+
+*2027-01-01 15:36｜阮强*
+
+2027年1月1日上午，在岘港市会安坊会安亭遗迹区，会安世界文化遗产保护中心与各有关单位配合举行了欢迎2027年首批游客参观会安古埠仪式，同时推出多项全新旅游产品。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F2-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-1-7233-7288.jpg&q=75"></div><p align="center"><em>与会代表与新年首批到访会安的游客团合影留念。图：阮强</em></p>
+
+2027年首批到访会安古埠的旅游团共有21名意大利籍游客。今年的迎新活动不仅限于传统的新年迎宾礼仪，更将文化遗产展演与互动实践空间直接融入欢迎仪式之中。
+
+首批游客在古迹空间内欣赏了舞狮及传统从剧等特色艺术表演。此外，游客们还亲身体验了构皮纸版画拓印、绘制从剧脸谱等传统手工艺，并与导游及民间艺人团队一同开启文化遗产探索之旅。
+
+意大利游客Hiorgia Giorgia女士表示，她久闻会安古埠盛名，此次特地与家人结伴前来观光。全团成员对能够成为新年伊始首批到访古埠的游客感到十分惊喜，并对当地的热情接待以及丰富多彩的越南传统文化体验赞不绝口。
+
+值此契机，会安世界文化遗产保护中心正式推介3项全新旅游产品，包括：“探索会安建筑遗产”专题游览线路、“古韵从剧印记”以及“会安旅游数字地图”。
+
+会安世界文化遗产保护中心副主任张氏玉锦表示，立足于文化遗产的独特核心价值，该中心精心研究、策划并完善了一批新旅游产品。这些新产品旨在进一步丰富游客体验，助力游客更深入地领略会安独具魅力的文化、历史与建筑内涵。
+
+新年伊始会安迎接首批游客活动现场部分画面：
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F1-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-4-1909-8865.jpg&q=75"></div>
+
+﻿国际游客团受到传统从剧艺术的热烈欢迎。图：阮强
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F3-20270101-093020-9333-9219.jpg&q=75"></div>
+
+﻿传统从剧艺术是仪式现场展演的3项全新旅游产品之一。图：阮强
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F4-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-2-2772-8174.jpg&q=75"></div>
+
+﻿会安坊领导与新年首批“开年”到访古街的游客亲切交谈。图：阮强
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F5-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-7-9286-8326.jpg&q=75"></div>
+
+﻿游客们在会安亭遗迹古色古香的空间内受到隆重接待。图：阮强
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F6-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-6-978-2231.jpg&q=75"></div>
+
+﻿民间艺人指导游客亲身体验构皮纸拓印技艺。图：阮强
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F7-20270101-084056-3004-7500.jpg&q=75"></div>
+
+﻿“会安旅游数字地图”在仪式现场进行展示推介。图：阮强
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F8-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-8-9059-6126.jpg&q=75"></div>
+
+﻿游客体验绘制传统从剧脸谱。图：阮强
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F9-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-3-398-7440.jpg&q=75"></div>
+
+﻿一名游客兴奋地展示刚在艺人指导下完成的拓印画作。图：阮强
+
+標籤：会安世界文化遗产保护中心、“探索会安建筑遗产”专题游览线路、会安旅游数字地图、古韵丛剧印记、意大利、游客、越南、会安古街、构皮纸版画拓印、绘制丛剧脸谱
+
+
+---
+### 2027年丁未春节阮惠花街：展现城市发展新貌
+
+*2027-01-01 15:18｜清协*
+
+2027年丁未春节胡志明市花街（阮惠花街）迎来第24届，在艺术创作理念上呈现诸多新意，通过彰显传统手工艺村文化遗产，展现一座充满活力、现代化且富有人情味的城市发展愿景。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0082-5275.jpeg&q=70"></div><p align="center"><em>Van_hoa</em></p>
+
+2027年胡志明市花街夜景设计配景图。组委会供图
+
+以“新运绽放·福临万户”为主题，花街的每一处大型及小型景观，都将共同讲述城市在新时代的发展面貌与特色。
+
+今年，花街在吉祥物造型设计理念上有所创新。设计师不再单纯着眼于东方文化中动物的外在美，而是选取山羊的两大特性——群体性与适应能力，传达城市的发展历程。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0083-7619.jpeg&q=75"></div>
+
+胡志明市花街2027年丁未春节迎春山羊吉祥物设计配景图。组委会供图
+
+其中一大亮点，是将传统手工艺村的文化特色融入当代艺术造型。
+
+富平灯笼村的特色，通过红、黄、橙等鲜艳色彩的吉祥物造型呈现。𦰡蓧陶瓷工艺则以泥土之美、陶瓷纹饰及冰裂纹釉面展现。富和东米纸村的文化特色，则通过纸浆塑形材料及模拟传统米纸晾晒竹帘的图案融入艺术空间。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0084-4692.jpeg&q=75"></div>
+
+2027年胡志明市花街夜景设计配景图。组委会供图
+
+此外，以福海渔村为灵感设计的帆船景观，将设置在不同高度的空间，并采用透光材料，重现船队扬帆出海的景象，寄托胡志明市迈向海洋超级都市的发展愿景。
+
+“情义胡志明市”小景观及“情义燕子——汇聚爱心，点亮城市”活动，也是本届花街的一大人文亮点。游客可通过扫描二维码参与慈善捐助，以实际行动传递爱心，弘扬互助互爱的精神。
+
+標籤：阮惠花街、丁未春节、胡志明市、春节花街、富平灯笼、𦰡蓧陶瓷、富和东米纸、福海渔村、传统手工艺、城市景观
+
+
+---
 ### 2026年胡志明市模范年轻公民：智慧、本领与奉献的印记
 
 *2027-01-01 14:54｜锦雪-秋怀*
 
 2027年1月1日上午，共青团胡志明市市委举行2026年“胡志明市模范年轻公民”表彰仪式。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/1798774711191-414535983303502753-414535983303502753-d802ded5e4e1e0dcef793d3d517a58a1-9083jpg-9816.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>出席表彰仪式的代表与模范年轻公民榜样合影。图：越勇</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F1798774711191-414535983303502753-414535983303502753-d802ded5e4e1e0dcef793d3d517a58a1-9083jpg-9816.jpg&q=75"></div><p align="center"><em>出席表彰仪式的代表与模范年轻公民榜样合影。图：越勇</em></p>
 
 胡志明市人委会主席黎国峰对2026年胡志明市模范年轻公民的成绩致以祝贺并表达钦佩。他表示，这一称号既是对年轻人努力与奉献的认可与推崇，同时提醒他们肩负的责任，更是激励他们朝着更高目标奋进、为本市和国家发展作出更大贡献的动力。
 
 胡志明市人委会主席强调，发现、培养和重用模范青年榜样及年轻人才，就是为本市建设长期战略资源。胡志明市不仅寄予期望，更有责任关照、支持并与年轻人同行。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/1798774711127-414535983303502753-414535983303502753-739d19e8882f7a31f172cdd1e5bd7c3f-8423jpg-872.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>guong-cong-dan-tre-tieu-bieu</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F1798774711127-414535983303502753-414535983303502753-739d19e8882f7a31f172cdd1e5bd7c3f-8423jpg-872.jpg&q=75"></div><p align="center"><em>guong-cong-dan-tre-tieu-bieu</em></p>
 
 ﻿黎国峰主席发表讲话，向胡志明市模范年轻公民表示祝贺。图：越勇
 
@@ -362,7 +476,7 @@
 
 黎国峰主席强调：“本市将创造最有利的条件，让年轻公民获得研究、学习和创业资源；大胆给予机会，交付新的任务和艰巨的工作，让大家接受历练、不断成长。”
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/1798774711042-414535983303502753-414535983303502753-0b5a809a52af375296edbfbe236673c8-9689jpg-1516.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F1798774711042-414535983303502753-414535983303502753-0b5a809a52af375296edbfbe236673c8-9689jpg-1516.jpg&q=75"></div>
 
 ﻿在仪式上接受表彰的“胡志明市模范年轻公民”。图：越勇
 
@@ -378,7 +492,7 @@
 
 1月1日上午，2027年顺化文化节组委会在顺化皇城午门区域举行阮朝颁历典礼（即阮朝时期颁发新年历书仪式）再现活动，并公布2027年顺化文化节系列活动。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/tmxpcwvo/2027_01_01/1798767375994-4547983382803560180-g5236664714229968965-a0785b263cb73df020971577b80326c5-42jpg-5011.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>再现阮朝时期颁历典礼。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftmxpcwvo%2F2027_01_01%2F1798767375994-4547983382803560180-g5236664714229968965-a0785b263cb73df020971577b80326c5-42jpg-5011.jpg&q=75"></div><p align="center"><em>再现阮朝时期颁历典礼。</em></p>
 
 顺化古都遗迹保护中心主任黄越忠表示，阮朝时期的颁历典礼原本在太和殿前院举行。至1840年，明命皇帝下旨将这一仪式迁至午门举行。
 
@@ -386,7 +500,7 @@
 
 活动中，通过向皇宫进呈历书、宣读颁历诏旨，以及向朝廷各级官员颁发历书等仪式环节，再现了传统宫廷礼仪的庄严场景。
 
-<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2027/tmxpcwvo/2027_01_01/1798767375987-4547983382803560180-g5236664714229968965-d0e4a742e90aab43f6d971d1167209b4-6429jpg-8886.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftmxpcwvo%2F2027_01_01%2F1798767375987-4547983382803560180-g5236664714229968965-d0e4a742e90aab43f6d971d1167209b4-6429jpg-8886.jpg&q=75"></div>
 
 顺化古都遗迹保护中心以舞台化形式再现阮朝颁历典礼。
 
@@ -406,7 +520,7 @@
 
 俄罗斯总统弗拉基米尔·普京在克里姆林宫发表传统新年致辞，向全体俄罗斯人民致以新年祝贺。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/tmxpcwvo/2027_01_01/1128554398-16498123053101n-249.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯总统普京。图源：新华社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftmxpcwvo%2F2027_01_01%2F1128554398-16498123053101n-249.jpg&q=75"></div><p align="center"><em>俄罗斯总统普京。图源：新华社</em></p>
 
 普京总统的新年贺词于当地时间12月31日午夜前在俄罗斯各地区播出，由于俄罗斯横跨11个时区，位于该国东部的堪察加和楚科奇地区与莫斯科相差9个小时，当地居民最先迎来2027年新年。
 
@@ -428,7 +542,7 @@
 
 值第16团成立81周年（1946.1.1—2027.1.1）纪念之际，该团传统联络处举行聚会，重温单位传统，并向荣军、病兵、贫困家庭赠送礼物。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/ban-lien-lac-trung-doan-16-tang-qua-dong-doi-8736jpg-4619.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>第16团退伍军人参加聚会。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fban-lien-lac-trung-doan-16-tang-qua-dong-doi-8736jpg-4619.jpg&q=75"></div><p align="center"><em>第16团退伍军人参加聚会。</em></p>
 
 在聚会上，与会代表共同回顾了第16团历代干部、战士81年来建设、战斗和成长的历程，继续发挥“团结、坚强、忠勇、决胜”的传统。
 
@@ -472,35 +586,43 @@
 
 
 ---
-### 时报广场灯火璀璨 美国正式迎来2027年
+### 越南自2027年1月1日起继续免征成品油环保税及部分进口税
 
-*2027-01-01 12:09｜中东*
+*2027-01-01 10:06｜更新：2027-01-01 16:00*
 
-越南时间2027年1月1日中午12时整——即美东标准时间（EST）1月1日零时——约百万名市民与来自全球的旅客齐聚纽约市时报广场（Times Square），在倒数声中见证水晶球缓缓降下，正式跨入2027年。
+据越通社报道，政府副总理阮文胜刚签署2026年12月31日第54号《决议》，关于延长成品油、成品油生产原料及航空燃油优惠进口税和环保税的适用期限。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-12-00-39-811-6837.png&q=75"></div><p align="center"><em>时报广场灯火璀璨 美国正式迎来2027年</em></p>
+*延长成品油及成品油生产原料优惠进口税适用期限
 
-当地时间2026年12月31日清晨起，尽管现场严格禁止携带背包、折叠椅与饮品，仍有数千名民众在曼哈顿核心区排队卡位 。不少旅客表示，他们自凌晨4时便到场守候，只为融入这场凝聚人心的跨年盛会，回顾起伏颇多的2026年，并对新的一年寄予厚望。
+第54号《决议》明确指出，将政府2026年4月30日第25号《决议》及2026年3月9日第72号《议定》的适用期限延长至2027年3月31日止。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-12-01-24-828-8363.png&q=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_12-01-24-828.png</em></p>
+根据第72号《议定》，无铅车用汽油（HS编码：2710.12.21—未调合；2710.12.22—与乙醇调合；2710.12.24—未调合；2710.12.25—与乙醇调合）以及石脑油、重整油等汽油调合原料（HS编码：2710.12.80）的优惠进口税率由10%下调至0%。
 
-今年纽约跨年夜天候相当理想：天空干爽、无雨无雪，跨年 时刻气温微凉、约在华氏36度（约摄氏2度），为数十万名户外狂欢民众提供了顺畅的活动条件。
+柴油、燃料油、航空涡轮燃料和煤油等产品的优惠进口税率也由7%下调至0%。
 
-由主持人瑞安·西克雷斯特（Ryan Seacrest）与歌手丽塔·欧拉（Rita Ora）联袂主持的特别节目《迪克·克拉克跨年摇滚夜2027》（ Dick Clark's New Year's Rockin' Eve With Ryan Seacrest 2027 ）率先炒热气氛，并写下首度于ABC频道与Disney+平台同步播出的里程碑。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fluong-tieu-thu-xang-e10-tai-cua-hang-dau-tien-cua-hai-phong-tang-8787370-7750.jpeg&q=75"></div><p align="center"><em>附图。</em></p>
 
-时报广场舞台集结流行、摇滚与乡村等多元卡司：Train、碧碧·雷克萨（Bebe Rexha）、卡莉·蕾·杰普森（Carly Rae Jepsen）、大人小孩双拍档（Boyz II Men）、Ashe 与 Fitz & The Tantrums 接力献唱，贯穿整晚。乡村乐坛焦点 莱妮·威尔森（Lainey Wilson） 担纲跨年倒数前压轴演出（当地时间晚间11时37分至11时45分）。午夜钟声敲响前数分钟，Fitz & The Tantrums 唱响经典曲目《Imagine》，为2027年传递和平与希望的讯息。
+此外，二甲苯、凝析油、对二甲苯等部分石化原料的税率由3%下调至0%，其他环烃类产品由2%下调至0%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-12-05-36-276-3112.png&q=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_12-05-36-276.png</em></p>
+第72号《议定》原定自2026年3月9日起生效至2026年4月30日止。
 
-除纽约主场外，全美各地跨年活动同样热闹非凡，其中田纳西州的乡村音乐跨年盛会《Nashville's Big Bash》与芝加哥湖畔倒数活动尤受瞩目。
+此后，越南政府陆续颁布了第25号、第34号和第43号《决议》，将上述优惠进口税率的适用期限延长至2026年12月31日止。
 
-为确保这场全球瞩目的跨年活动万无一失，纽约市警察局（NYPD）调派数千名警力戒备，自清晨起封锁周边干道，并对入场随身包袋实施严格安检。值得注意的是，在2027年跨年维安中，执法单位首度强力动用反无人机反制权限，以便即时处置闯入时报广场空域的违规飞行器。
+*延长成品油、成品油生产原料及航空燃油环保税适用期限
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-12-04-49-548-8084.png&q=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_12-04-49-548.png</em></p>
+越南政府将国会2026年4月12日第19号《决议》第一条规定的环保税适用期限延长至2027年3月31日止。
 
-时区备注： 由于美国横跨多个时区，继美东（纽约、华府——越南时间12时）之后，中部时区（芝加哥）、山地时区（丹佛）与美西（洛杉矶、旧金山）将分别于今日（2027年1月1日，越南时间）13时、14时与15时迎来2027年跨年时刻。
+根据第19号《决议》，汽油（乙醇除外）、柴油、煤油、重油和航空燃油的环保税税率为0元/升。
 
-標籤：2027年新年
+决议明确指出，汽油、柴油、煤油、重油和航空燃油的增值税，按照经2025年第90号、第149号和第09号法律修订补充的2024年第48号《增值税法》及相关实施指导文件执行。
+
+汽油特别消费税在2027年3月31日之前按照政府2026年10月31日颁布的关于汽油特别消费税规定的第45号《决议》执行；自2027年4月1日起，按照第66号《特别消费税法》及相关实施指导文件执行。
+
+如为满足经济社会发展、确保能源安全及稳定成品油市场的要求而需调整该决议的有效期限，工商部将提出建议并送交财政部，由财政部报请政府审议决定。
+
+第54号《决议》自2027年1月1日起生效。
+
+標籤：成品油、环境保护税、优惠进口税、无铅汽油、柴油、航空燃油、石脑油、石化原料、增值税、特别消费税
 
 
 ---
@@ -543,34 +665,6 @@
 交警从早开始坚守岗位，开展交通调节和疏导任务，直至1月1日凌晨。
 
 標籤：交警、交通疏导、阮惠步行街、跨年夜、交岔路口、孙德胜街
-
-
----
-### 多伦多举办盛大跨年烟花秀，迎接2027年新年
-
-*2027-01-01 11:33｜中东*
-
-越南时间上午11时许，加拿大多伦多迎来跨年夜并上演烟花秀. 多伦多讯 — 随着2027年的钟声敲响，加拿大最大城市多伦多在市中心标志性建筑加拿大国家电视塔（CN Tower）及安大略湖畔（Waterfront）举行了盛大的跨年烟花表演，吸引了众多市民和游客共同见证这一璀璨时刻。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-11-26-50-679-3616.png&q=75"></div><p align="center"><em>多伦多举办盛大跨年烟花秀，迎接2027年新年</em></p>
-
-随着越南时间2027年1月1日上午11时许（当地时间12月31日晚跨年之际）到来，加拿大最大城市多伦多沉浸在喜迎2027年的热烈氛围中。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-11-25-10-506-5880.png&q=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_11-25-10-506.png</em></p>
-
-在市中心标志性建筑加拿大国家电视塔（CN Tower）及安大略湖畔（Waterfront）一带，璀璨的跨年烟花盛大绽放，迎接新年的到来。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-11-25-26-163-3095.png&q=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_11-25-26-163.png</em></p>
-
-夜幕下的多伦多灯火辉煌，五彩斑斓的烟花腾空而起，照亮了城市天际线与宁静的湖面。
-
-大批市民与游客汇聚在湖畔及周边广场，共同倒数计时、欢呼喝彩，用镜头记录下这一难忘的跨年时刻，并互致新年祝福。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-11-28-55-368-7671.png&q=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_11-28-55-368.png</em></p>
-
-这场精彩纷呈的烟花表演不仅为当地民众和游客献上了一场视觉盛宴，也标志着多伦多在希望与活力中正式开启2027年的新篇章。
-
-標籤：#喜迎2027年
 
 
 ---
@@ -764,23 +858,63 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 
 ---
-### 胡志明市地铁2027年元旦免费乘车
+### 时报广场灯火璀璨 美国正式迎来2027年
 
-*2026-12-30 17:40｜更新：2026-12-30 18:27｜江英*
+*2027-01-01 12:09｜中东*
 
-滨城—仙泉地铁线将在跨年夜通宵运行，并于1月1日全天免票，满足民众迎接2027年新年期间的出行和游玩需求。
+越南时间2027年1月1日中午12时整——即美东标准时间（EST）1月1日零时——约百万名市民与来自全球的旅客齐聚纽约市时报广场（Times Square），在倒数声中见证水晶球缓缓降下，正式跨入2027年。
 
-据1号都市铁路一成员有限责任公司（HURC1）消息，1月1日该地铁线将开行271趟列车，比平日增加近20趟。从凌晨零时30分至2时开行21趟，每趟间隔5至7分钟，旨在服务民众在市中心区观看烟花并参加迎新年活动后返程。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-12-00-39-811-6837.png&q=75"></div><p align="center"><em>时报广场灯火璀璨 美国正式迎来2027年</em></p>
 
-从凌晨5时至晚上11时，该线路按平日时刻表运行，共开行250趟，根据高峰或平峰时段，发车间隔为6至15分钟。
+当地时间2026年12月31日清晨起，尽管现场严格禁止携带背包、折叠椅与饮品，仍有数千名民众在曼哈顿核心区排队卡位 。不少旅客表示，他们自凌晨4时便到场守候，只为融入这场凝聚人心的跨年盛会，回顾起伏颇多的2026年，并对新的一年寄予厚望。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_30%2F2aoborn7wfec4sqimwliikxakyo11tc2hjmrjrr6-8076.jpg&q=75"></div><p align="center"><em>乘客等候搭乘滨城—仙泉地铁线。图：VGP</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-12-01-24-828-8363.png&q=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_12-01-24-828.png</em></p>
 
-1月1日当天，所有乘客均可免票乘车。乘客可在闸口扫描身份证或芯片公民身份证，也可在HCMC Metro HURC应用程式上选择"QR APEC 2027"栏目生成二维码，过闸时扫码通行。
+今年纽约跨年夜天候相当理想：天空干爽、无雨无雪，跨年 时刻气温微凉、约在华氏36度（约摄氏2度），为数十万名户外狂欢民众提供了顺畅的活动条件。
 
-此外，乘客还可在自助售票机免费领取带有二维码的纸质车票，或使用"胡志明市数字公民"应用程式上的"QR APEC 2027"二维码，以及VNeID应用程式"集中交通平台"栏目中的二维码乘车。
+由主持人瑞安·西克雷斯特（Ryan Seacrest）与歌手丽塔·欧拉（Rita Ora）联袂主持的特别节目《迪克·克拉克跨年摇滚夜2027》（ Dick Clark's New Year's Rockin' Eve With Ryan Seacrest 2027 ）率先炒热气氛，并写下首度于ABC频道与Disney+平台同步播出的里程碑。
 
-標籤：滨城—仙泉地铁线、元旦、免费乘车、HURC1、列车、乘客、自助售票机
+时报广场舞台集结流行、摇滚与乡村等多元卡司：Train、碧碧·雷克萨（Bebe Rexha）、卡莉·蕾·杰普森（Carly Rae Jepsen）、大人小孩双拍档（Boyz II Men）、Ashe 与 Fitz & The Tantrums 接力献唱，贯穿整晚。乡村乐坛焦点 莱妮·威尔森（Lainey Wilson） 担纲跨年倒数前压轴演出（当地时间晚间11时37分至11时45分）。午夜钟声敲响前数分钟，Fitz & The Tantrums 唱响经典曲目《Imagine》，为2027年传递和平与希望的讯息。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-12-05-36-276-3112.png&q=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_12-05-36-276.png</em></p>
+
+除纽约主场外，全美各地跨年活动同样热闹非凡，其中田纳西州的乡村音乐跨年盛会《Nashville's Big Bash》与芝加哥湖畔倒数活动尤受瞩目。
+
+为确保这场全球瞩目的跨年活动万无一失，纽约市警察局（NYPD）调派数千名警力戒备，自清晨起封锁周边干道，并对入场随身包袋实施严格安检。值得注意的是，在2027年跨年维安中，执法单位首度强力动用反无人机反制权限，以便即时处置闯入时报广场空域的违规飞行器。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-12-04-49-548-8084.png&q=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_12-04-49-548.png</em></p>
+
+时区备注： 由于美国横跨多个时区，继美东（纽约、华府——越南时间12时）之后，中部时区（芝加哥）、山地时区（丹佛）与美西（洛杉矶、旧金山）将分别于今日（2027年1月1日，越南时间）13时、14时与15时迎来2027年跨年时刻。
+
+標籤：2027年新年
+
+
+---
+### 多伦多举办盛大跨年烟花秀，迎接2027年新年
+
+*2027-01-01 11:33｜中东*
+
+越南时间上午11时许，加拿大多伦多迎来跨年夜并上演烟花秀. 多伦多讯 — 随着2027年的钟声敲响，加拿大最大城市多伦多在市中心标志性建筑加拿大国家电视塔（CN Tower）及安大略湖畔（Waterfront）举行了盛大的跨年烟花表演，吸引了众多市民和游客共同见证这一璀璨时刻。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-11-26-50-679-3616.png&q=75"></div><p align="center"><em>多伦多举办盛大跨年烟花秀，迎接2027年新年</em></p>
+
+随着越南时间2027年1月1日上午11时许（当地时间12月31日晚跨年之际）到来，加拿大最大城市多伦多沉浸在喜迎2027年的热烈氛围中。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-11-25-10-506-5880.png&q=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_11-25-10-506.png</em></p>
+
+在市中心标志性建筑加拿大国家电视塔（CN Tower）及安大略湖畔（Waterfront）一带，璀璨的跨年烟花盛大绽放，迎接新年的到来。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-11-25-26-163-3095.png&q=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_11-25-26-163.png</em></p>
+
+夜幕下的多伦多灯火辉煌，五彩斑斓的烟花腾空而起，照亮了城市天际线与宁静的湖面。
+
+大批市民与游客汇聚在湖畔及周边广场，共同倒数计时、欢呼喝彩，用镜头记录下这一难忘的跨年时刻，并互致新年祝福。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-11-28-55-368-7671.png&q=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_11-28-55-368.png</em></p>
+
+这场精彩纷呈的烟花表演不仅为当地民众和游客献上了一场视觉盛宴，也标志着多伦多在希望与活力中正式开启2027年的新篇章。
+
+標籤：#喜迎2027年
 
 
 ---
@@ -790,13 +924,13 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 当地时间2027年1月1日零时（越南时间上午7时），随着午夜钟声敲响，英国与葡萄牙、爱尔兰、西班牙、冰岛等国一同正式迈入2027年。截至此时，全球已有超过150个国家和地区先后迎来了新年。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cadwpqrnd/2027_01_01/anh-viber-2027-01-01-11-05-07-118-4600.png?w=800&ssl=1&quality=75"></div><p align="center"><em>伦敦烟花盛典点亮泰晤士河 英国迎来2027年新年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-11-05-07-118-4600.png&q=75"></div><p align="center"><em>伦敦烟花盛典点亮泰晤士河 英国迎来2027年新年</em></p>
 
 在英国首都伦敦，约10万名民众涌上泰晤士河两岸，共同观赏了一场持续12分钟的跨年烟花表演。组织方表示，这是欧洲规模最大的年度烟花盛典。
 
 据统计，这场耗费5个月筹备、由75名专业人员昼夜安装调试的表演规模空前： 共燃放超过12,000枚烟花，配合340多盏灯光与激光设备。 现场动用31吨设备、铺设18公里电缆与点火电路，包含5,000多个精准点火指令。由于观礼人潮汹涌，伦敦大都会警察局在午夜前夕出于安全考量，临时关闭了沃克斯豪尔桥（Vauxhall Bridge）的人行与车辆通道。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cadwpqrnd/2027_01_01/anh-viber-2027-01-01-11-04-22-814-6049.png?w=800&ssl=1&quality=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_11-04-22-814.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-11-04-22-814-6049.png&q=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_11-04-22-814.png</em></p>
 
 今年的伦敦烟花秀融入了丰富的文化、环保与体育元素。获格莱美提名的伦敦南区歌手雷伊（Raye）献声助阵；英国著名自然纪录片制作人大卫·爱登堡爵士（Sir David Attenborough）通过旁白向全球发出气候危机警示：“自然不仅美丽、迷人，更是我们生存的关键…只有活在当下的人才能构建未来。”
 
@@ -804,7 +938,7 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 伦敦市长萨迪克·汗（Sadiq Khan）盛赞这是“迄今为止最令人难以置信的跨年表演”，并表示演出向世界传递了“伦敦永远属于每一个人”的信念。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cadwpqrnd/2027_01_01/anh-viber-2027-01-01-11-06-19-684-4512.png?w=800&ssl=1&quality=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_11-06-19-684.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-11-06-19-684-4512.png&q=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_11-06-19-684.png</em></p>
 
 与此同时，苏格兰首府爱丁堡也举行了盛大的霍格莫内（Hogmanay）跨年庆典。在爱丁堡城堡上空，一场持续7分钟的绚烂烟花秀伴随着投射在城堡岩上的灯光与激光同步绽放。现场配乐选用了电子乐团Underworld的经典舞曲《Born Slippy (Nuxx)》，将古城夜空变成了一座沸腾的露天派对。
 
@@ -838,7 +972,7 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 *2027-01-01 10:23*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_01/banh-beo-vn-3959.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>质朴的米糕彰显出风吹日晒的中部土地所蕴含的雅致艺术气质。图自：越南画报</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_01%2Fbanh-beo-vn-3959.jpg&q=75"></div><p align="center"><em>质朴的米糕彰显出风吹日晒的中部土地所蕴含的雅致艺术气质。图自：越南画报</em></p>
 
 据越通社报道，从北部的清雅、中部的浓郁，到南部的豪放，越南美食以丰富多样的风味和文化内涵构成了一幅绚丽多彩的画卷。质朴的食材经由各地民众巧手烹制，化作一道道特色佳肴，充分体现了人与自然的紧密联系以及各地独特的文化风貌。
 
@@ -846,7 +980,7 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 来到中部，与当地民众生活息息相关的大无花果用于多种别具一格的菜肴。大无花果汤微涩回甘；大无花果拌虾肉则以大无花果的爽脆、虾肉的鲜甜、猪肉的香味与花生的醇香巧妙融合，风味独特。此外，小巧精致、口感和谐的虾松米糕也是这片土地的代表性美食。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/thxHeyXF0d0SHGLmA0ewc6BhzCol6VLInBqfPkKn6OqEwVLJ1gXqWCzQc8GAJXR7CvkeeINnbn7r_4H9V-YJxkJ2noTfQma-QYJD08hmWcE/06-mien-trung-va-tron-tom-thit20-16-38.jpg.avif?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FthxHeyXF0d0SHGLmA0ewc6BhzCol6VLInBqfPkKn6OqEwVLJ1gXqWCzQc8GAJXR7CvkeeINnbn7r_4H9V-YJxkJ2noTfQma-QYJD08hmWcE%2F06-mien-trung-va-tron-tom-thit20-16-38.jpg.avif&q=75"></div>
 
 色彩缤纷的虾仁拌无花果，滋味迷人。图自：越南画报
 
@@ -858,63 +992,13 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 
 ---
-### 越南自2027年1月1日起继续免征成品油环保税及部分进口税
-
-*2027-01-01 10:06*
-
-据越通社报道，政府副总理阮文胜刚签署2026年12月31日第54号《决议》，关于延长成品油、成品油生产原料及航空燃油优惠进口税和环保税的适用期限。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/luong-tieu-thu-xang-e10-tai-cua-hang-dau-tien-cua-hai-phong-tang-8787370-7750.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>附图。</em></p>
-
-*延长成品油及成品油生产原料优惠进口税适用期限
-
-第54号《决议》明确指出，将政府2026年4月30日第25号《决议》及2026年3月9日第72号《议定》的适用期限延长至2027年3月31日止。
-
-根据第72号《议定》，无铅车用汽油（HS编码：2710.12.21—未调合；2710.12.22—与乙醇调合；2710.12.24—未调合；2710.12.25—与乙醇调合）以及石脑油、重整油等汽油调合原料（HS编码：2710.12.80）的优惠进口税率由10%下调至0%。
-
-柴油、燃料油、航空涡轮燃料和煤油等产品的优惠进口税率也由7%下调至0%。
-
-此外，二甲苯、凝析油、对二甲苯等部分石化原料的税率由3%下调至0%，其他环烃类产品由2%下调至0%。
-
-第72号《议定》原定自2026年3月9日起生效至2026年4月30日止。
-
-此后，越南政府陆续颁布了第25号、第34号和第43号《决议》，将上述优惠进口税率的适用期限延长至2026年12月31日止。
-
-*延长成品油、成品油生产原料及航空燃油环保税适用期限
-
-越南政府将国会2026年4月12日第19号《决议》第一条规定的环保税适用期限延长至2027年3月31日止。
-
-根据第19号《决议》，汽油（乙醇除外）、柴油、煤油、重油和航空燃油的环保税税率为0元/升。
-
-决议明确指出，汽油、柴油、煤油、重油和航空燃油的增值税，按照经2025年第90号、第149号和第09号法律修订补充的2024年第48号《增值税法》及相关实施指导文件执行。
-
-汽油特别消费税在2027年3月31日之前按照政府2026年10月31日颁布的关于汽油特别消费税规定的第45号《决议》执行；自2027年4月1日起，按照第66号《特别消费税法》及相关实施指导文件执行。
-
-如为满足经济社会发展、确保能源安全及稳定成品油市场的要求而需调整该决议的有效期限，工商部将提出建议并送交财政部，由财政部报请政府审议决定。
-
-第54号《决议》自2027年1月1日起生效。
-
-標籤：成品油、环境保护税、优惠进口税、无铅汽油、柴油、航空燃油、石脑油、石化原料、增值税、特别消费税
-
-
----
-### 5000架无人机点亮中国香港夜空 展现“中华文化瑰宝”
-
-*2027-01-01 09:50｜更新：2027-01-01 10:27｜李志华*
-
-12月30日晚，中国香港红磡新海滨上空上演的5000架无人机汇演点亮维多利亚港夜空。
-
-標籤：中国、香港、红磡、无人机汇演、维多利亚港、视觉盛宴
-
-
----
 ### 《西贡解放报》在数字平台推出“胡志明文化空间”专栏
 
 *2027-01-01 09:39｜《西贡解放报》*
 
 为落实党中央政治局2026年7月13日颁布关于“在新发展阶段加强学习、效法胡志明思想、道德与作风” 的第07号《指示》，以及胡志明市市委常务处2026年8月22日颁布关于在新发展阶段继续建设并有效发挥胡志明文化空间作用的第21号《指示》，重点从追求数量转向注重实效、深化内涵和应用数字化转型，《西贡解放报》推出数据新闻项目，助力胡伯伯的遗产与思想更加贴近国内外公众。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_01/khong-gian-van-hoa-hcm-2562.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>《西贡解放报》在数字平台推出“胡志明文化空间”专栏</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_01%2Fkhong-gian-van-hoa-hcm-2562.jpg&q=75"></div><p align="center"><em>《西贡解放报》在数字平台推出“胡志明文化空间”专栏</em></p>
 
 2027年1月1日，《西贡解放报》在《西贡解放报》电子版推出“胡志明文化空间”专栏，网址： https://www.sggp.org.vn/khong-gian-van-hoa-hcm
 
@@ -924,7 +1008,7 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 该专题页面设于“政治”栏目下的“胡志明文化空间”，并科学设置4个子栏目，根据内容及呈现方式进行分层编排。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_01/khong-gian-van-hoa-hcm-1-6839.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_01%2Fkhong-gian-van-hoa-hcm-1-6839.jpg&q=75"></div>
 
 值此2027年新年伊始之际，《西贡解放报》电子版推出的“胡志明文化空间”，期待成为数字时代全国读者可信赖、内容丰富且生动的知识交流平台。
 
@@ -968,7 +1052,7 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 胡志明市公安厅已暂时拘押脸书（Facebook）账号“Tần Nguyễn”持有人阮文秦（1974年出生），以调查其涉嫌非法提供或使用计算机网络、电信网络信息的行为。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0061-4.jpeg&q=75"></div><p align="center"><em>公安对阮文秦进行问话并录取口供。市公安厅供图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_31%2Fimg-0061-4.jpeg&q=75"></div><p align="center"><em>公安对阮文秦进行问话并录取口供。市公安厅供图</em></p>
 
 12月31日，胡志明市公安厅表示，刑警科正与网络安全科及相关业务单位配合调查，查明居住于胡志明市安庆坊的阮文秦发布损害越南社会主义共和国对外关系信息一事。
 
@@ -1078,7 +1162,7 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 喜迎缤纷节庆季，"The Leading Hotels of the World" 成员酒店 The Reverie Saigon 隆重推出高端礼品系列"精华荟萃"，包含两款设计：宝玉吉祥与尚宝荣华。每一款礼盒皆经匠心打造，承载着平安、富足与兴旺的美好祝愿。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fzlhnwurwq%2F2026_12_28%2F67696376-3413.jpg&q=75"></div><p align="center"><em>The Reverie Saigon 以 "精华荟萃" 礼盒敬献团圆佳节与富贵新春祝福</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_28%2F67696376-3413.jpg&q=75"></div><p align="center"><em>The Reverie Saigon 以 "精华荟萃" 礼盒敬献团圆佳节与富贵新春祝福</em></p>
 
 "精华荟萃"的灵感源自珍藏贵重物品与美好祝福的经典皮匣。它不仅见证馈赠的温馨瞬间，更是一件典雅的纪念珍藏，让节日团聚的喜悦历久弥存。
 
@@ -1086,13 +1170,13 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 宝玉吉祥礼盒尽显高贵华美，外覆绿色高级丝绒，衬托出以孔雀傲然尾羽为灵感的金色纹样。点睛之处在于中央绚丽的节庆画作，可随每个特别时节的主题灵活更换。盒内盛有精心甄选的佳品，如越南咖啡、饼干、蜂蜜、果干或坚果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fzlhnwurwq%2F2026_12_28%2Fbao-ngoc-cat-tuong-the-jade-jewel-3441.jpg&q=75"></div><p align="center"><em>Bảo Ngọc Cát Tường - The Jade Jewel.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_28%2Fbao-ngoc-cat-tuong-the-jade-jewel-3441.jpg&q=75"></div><p align="center"><em>Bảo Ngọc Cát Tường - The Jade Jewel.jpg</em></p>
 
 尚宝荣华礼盒：每盒 3,288,000 越盾+ 起
 
 尚宝荣华礼盒以经典复古皮箱为造型，温暖的琥珀棕底色上饰以精致的压纹图案，并缀以优雅的皮质吊牌。礼盒分为 Deluxe 尊贵版与Grandeur 臻享两款，汇聚高端产品与精选佳酿。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fzlhnwurwq%2F2026_12_28%2Fthuong-bao-vinh-hoa-the-heirloom-case-9343.jpg&q=75"></div><p align="center"><em>Thượng Bảo Vinh Hoa - The Heirloom Case.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_28%2Fthuong-bao-vinh-hoa-the-heirloom-case-9343.jpg&q=75"></div><p align="center"><em>Thượng Bảo Vinh Hoa - The Heirloom Case.jpg</em></p>
 
 • Deluxe 尊贵版 ： 内含越南咖啡套装、蜂蜜、蜂蜜渍姜、果干或坚果，另有三款顶级特色与健康美味可选。
 
@@ -1618,7 +1702,7 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 2027年1月1日零时整，胡志明市居民、30岁的阮琼英通过自然分娩迎来首个孩子——一名体重3.8公斤的男婴，成为慈裕医院2027年首位新生儿。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_01/cong-dan-nhi-2027-4679.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_01%2Fcong-dan-nhi-2027-4679.jpg&q=75"></div>
 
 2027年伊始在慈裕医院通过剖腹产出生的婴儿。（图：成安）
 
@@ -1630,7 +1714,7 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 在雄王医院，值班组组长黄氏清草医生表示，新年伊始的第一时间，医院迎来了4名新生儿。其中最早出生的是孕妇H.T.C.T.的孩子，于2027年1月1日零时整通过自然分娩出生。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_01/cong-dan-nhi-2027-1-5896.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_01%2Fcong-dan-nhi-2027-1-5896.jpg&q=75"></div>
 
 慈裕医院副院长、二级专科医生范清海与医疗团队向陈氏美玲一家赠送礼物。（图：成安）
 
@@ -2048,6 +2132,16 @@ quangcaohoavan09@gmail.com;
 
 
 ---
+### 5000架无人机点亮中国香港夜空 展现“中华文化瑰宝”
+
+*2027-01-01 09:50｜更新：2027-01-01 10:27｜李志华*
+
+12月30日晚，中国香港红磡新海滨上空上演的5000架无人机汇演点亮维多利亚港夜空。
+
+標籤：中国、香港、红磡、无人机汇演、维多利亚港、视觉盛宴
+
+
+---
 ### 特朗普任命环保署署长兼任美常驻联合国代理代表
 
 *2027-01-01 09:15*
@@ -2158,7 +2252,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 据中新网报道，当地时间12月29日，朝鲜劳动党总书记、国务委员长金正恩表示，2027年要更加重视发展同中国的关系，使之成为更加健康、不断发展的国家间关系。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2027/yqdxlbjwq/2026_12_31/1000021035-6470-5688jpg-9410.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2027%2Fyqdxlbjwq%2F2026_12_31%2F1000021035-6470-5688jpg-9410.jpg&q=75"></div>
 
 朝鲜第十五届最高人民会议第二次会议12月28日至29日在平壤举行。金正恩在会议期间发表施政演说时作出上述表态。
 
@@ -2178,7 +2272,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 12月30日交易日，国际油价下跌约3%，但全年涨幅仍有望创下2021年以来最高水平。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0037-4958.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国新泽西州林登市的一家炼油厂。新华社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0037-4958.jpeg&q=75"></div><p align="center"><em>美国新泽西州林登市的一家炼油厂。新华社</em></p>
 
 收盘时，布伦特原油价格下跌2.34美元（2.62%），至每桶87.03美元；美国西得克萨斯中质原油（WTI）价格下跌2.57美元（3.26%），至每桶76.36美元。全年布伦特原油价格上涨43%，美国原油价格上涨33%。
 
@@ -2204,7 +2298,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 白宫已正式向美国国会通报，美国军方根据总统唐纳德·特朗普本周初的命令，对古巴实施空袭。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2027/yqdxlbjwq/2026_12_31/potal-10-su-kien-the-gioi-noi-bat-nam-2026-do-binh-chon-su-kien-4-bau-cu-giua-nhiem-ky-lam-thay-doi-tuong-quan-quyen-luc-tai-my-9245312-9402.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2027%2Fyqdxlbjwq%2F2026_12_31%2Fpotal-10-su-kien-the-gioi-noi-bat-nam-2026-do-binh-chon-su-kien-4-bau-cu-giua-nhiem-ky-lam-thay-doi-tuong-quan-quyen-luc-tai-my-9245312-9402.jpg&q=75"></div>
 
 据美国媒体12月30日报道，这封致代理参议院议长查克·格拉斯利的信件日期为12月29日，并由特朗普总统签署。
 
@@ -2226,7 +2320,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 当地时间12月30日，俄罗斯总统弗拉基米尔·普京与美国总统唐纳德·特朗普通电话，讨论古巴局势及乌克兰冲突解决进程。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0021-512.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯总统弗拉基米尔·普京在一次通话中。图片：Mikhail Metzel/TASS</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0021-512.jpeg&q=75"></div><p align="center"><em>俄罗斯总统弗拉基米尔·普京在一次通话中。图片：Mikhail Metzel/TASS</em></p>
 
 据塔斯社报道，俄罗斯总统助理尤里·乌沙科夫表示，普京阐述了莫斯科对美国空袭哈瓦那港口的立场，并向特朗普转交古巴国家主席米格尔·迪亚斯-卡内尔提出的建议，以防止美古紧张局势进一步升级。
 
@@ -2248,7 +2342,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 俄罗斯与乌克兰新年停火协议于12月31日上午生效。这项由美国斡旋达成的协议预计持续48小时。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0019-5606.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯士兵在前线。图片：俄罗斯国际文传电讯社（RIA NOVOSTI）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0019-5606.jpeg&q=75"></div><p align="center"><em>俄罗斯士兵在前线。图片：俄罗斯国际文传电讯社（RIA NOVOSTI）</em></p>
 
 俄罗斯国防部当天发表声明，确认停火令自12月31日0时01分（俄罗斯时间）起至2027年1月2日0时01分止，适用于乌克兰特别军事行动地区。
 
@@ -2274,7 +2368,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 据中新社报道，三名知情人士透露，印度央行上周向各银行发出书面通知，要求模拟二十多种网络攻击及欺诈情形，以检验银行应对网络安全威胁的能力。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2027/cqjwqcadl/2026_12_30/screenshot-2026-08-27-142833-9605-876-7364.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_30%2Fscreenshot-2026-08-27-142833-9605-876-7364.jpeg&q=75"></div>
 
 据知情人士透露，测试内容涉及客户银行账户认证信息、一次性密码验证系统及重要支付系统等。各银行须在完成测试后10天内向印度央行提交结果。
 
@@ -2334,7 +2428,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 据新华社报道，《中华人民共和国人工智能法（草案）》12月28日提请十四届全国人大常委会第二十六次会议初次审议。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_29/img-9809-6303.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年11月11日，中国湖北省武汉市一处人形机器人创新中心内，人工智能训练师操作机器人收集数据。图片：新华社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_29%2Fimg-9809-6303.jpeg&q=75"></div><p align="center"><em>2026年11月11日，中国湖北省武汉市一处人形机器人创新中心内，人工智能训练师操作机器人收集数据。图片：新华社</em></p>
 
 人工智能法是中国人工智能领域的基础性、综合性立法，立足人工智能发展形势、国内治理需求和全球治理能力建设，全面阐释自主创新、应用牵引、生态协同、开放共赢、安全可控的中国特色人工智能发展之路，保障人工智能以人为本、向上向善、造福人类，向全球贡献人工智能治理中国方案。
 
@@ -2360,7 +2454,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 当地时间12月28日，美国众议院民主党领袖哈基姆·杰弗里斯（Hakeem Jeffries）表示，新一届国会于2027年1月3日开始履职后，该党议员将推动通过一项决议，要求结束针对古巴的军事行动。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2027/bajokv/2026_12_29/img-9808-8834.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2027%2Fbajokv%2F2026_12_29%2Fimg-9808-8834.png&q=75"></div>
 
 这一声明是在美国当天对古巴发动军事袭击后作出的。据美国媒体报道，民主党还计划举行听证会，并设法阻止向未经国会授权的军事行动拨款。
 
@@ -2382,7 +2476,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 盘点2026年12月28日全球值得关注的经济资讯。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2026_12_29/potal-trung-quoc-phan-doi-my-han-che-deepseek-trong-cac-co-quan-lien-bang-9101693-1577.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>智能手机上安装的深度求索（DeepSeek）应用程序。图：新华社 / 越通社播发</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2026_12_29%2Fpotal-trung-quoc-phan-doi-my-han-che-deepseek-trong-cac-co-quan-lien-bang-9101693-1577.jpg&q=75"></div><p align="center"><em>智能手机上安装的深度求索（DeepSeek）应用程序。图：新华社 / 越通社播发</em></p>
 
 1. 人工智能（AI）助推亚洲新一轮网络攻击浪潮
 
@@ -2398,7 +2492,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 美国总统唐纳德·特朗普宣布，将不会签署颁布旨在收紧对中国AI芯片出口管制的法案，而是依据法定程序让该文本在10天后自动生效。这一推翻其此前承诺的决定，源于美方担忧过于严苛的限制措施将进一步恶化双边关系，并客观上倒逼中国加速实现科技自立自强。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2026_12_29/potal-tong-thong-my-thay-doi-lap-truong-ve-viec-ky-du-luat-kiem-soat-xuat-khau-chip-9249366-8395.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2026_12_29%2Fpotal-tong-thong-my-thay-doi-lap-truong-ve-viec-ky-du-luat-kiem-soat-xuat-khau-chip-9249366-8395.jpg&q=75"></div>
 
 美国总统特朗普在华盛顿白宫发表讲话。图：新华社 / 越通社播发
 
@@ -2410,7 +2504,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 针对金融机构、零售商及支付系统的密集网络攻击，促使社会对实体现金的需求明显回升。英国、加拿大和新西兰政府均已向民众发出建议，呼吁储备至少可维持3天基本生活的现金与必需品，以防范数字系统突然中断带来的风险；而在澳大利亚，市面上流通的现金总量及来自企业的现金订单量均增长了10%以上。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2026_12_29/potal-nhat-ban-va-my-phoi-hop-ho-tro-dong-yen-sau-15-nam-8929286-9891.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2026_12_29%2Fpotal-nhat-ban-va-my-phoi-hop-ho-tro-dong-yen-sau-15-nam-8929286-9891.jpg&q=75"></div>
 
 面值1万日元的日本纸币。图：新华社 / 越通社播发
 
@@ -2424,7 +2518,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 *2026-12-29 08:46*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_29/img-9807-4316.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴哈瓦那一处军事设施遇袭现场。图片：新华社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_29%2Fimg-9807-4316.jpeg&q=75"></div><p align="center"><em>古巴哈瓦那一处军事设施遇袭现场。图片：新华社</em></p>
 
 据新华社报道，美国12月28日军事打击古巴后，联合国安理会定于12月29日就古巴局势举行紧急会议。
 
@@ -2444,7 +2538,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 乌克兰媒体12月18日报道，位于俄罗斯南部克拉斯诺达尔边疆区的伊利斯基炼油厂发生火灾，疑似遭到无人机袭击。该事件是在俄罗斯能源基础设施接连被报道为袭击目标的背景下发生的。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_19/19122026locdau-7470-4936.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年6月28日，俄罗斯克拉斯诺达尔边疆区斯拉维扬斯克纳库班镇的斯拉维扬斯克炼油厂遭无人机（UAV）袭击后发生火灾。图：Exilenova+/Telegram。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_19%2F19122026locdau-7470-4936.jpeg&q=75"></div><p align="center"><em>2026年6月28日，俄罗斯克拉斯诺达尔边疆区斯拉维扬斯克纳库班镇的斯拉维扬斯克炼油厂遭无人机（UAV）袭击后发生火灾。图：Exilenova+/Telegram。</em></p>
 
 据乌克兰通讯社Ukrinform报道，乌克兰监测频道Exilenova+发布了据称记录伊利斯基炼油厂发生火灾的视频片段。
 
@@ -2468,7 +2562,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 据新华社报道，新加坡樟宜机场集团12月10日表示，该集团发生网络安全事件，大量与航班预订相关的个人资料被外泄，包括约170万名乘客的护照信息。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_10/2025010223af3d345d964839abda037f45356e60-2025010218551cea28f44edabf4025a4c3e111b7-6723-9642.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>游客在新加坡樟宜机场值机柜台前排队。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_10%2F2025010223af3d345d964839abda037f45356e60-2025010218551cea28f44edabf4025a4c3e111b7-6723-9642.jpg&q=75"></div><p align="center"><em>游客在新加坡樟宜机场值机柜台前排队。</em></p>
 
 樟宜机场集团告知，事件于12月6日被发现，集团一个云端计算环境遭未经授权访问。该环境用于运行辅助系统，机场关键系统未受影响。初步调查显示，此次事件未涉及信用卡或银行账户资料。
 
@@ -2488,7 +2582,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 12月9日上午，在也门胡塞武装威胁袭击沙特阿拉伯首都利雅得的王国中心大厦后，该大厦区域发生剧烈爆炸。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_09/kingdom-centre-6663-2670-7520-3873.png?w=800&ssl=1&quality=75"></div><p align="center"><em>沙特阿拉伯首都利雅得的王国中心大厦。图：王国中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_09%2Fkingdom-centre-6663-2670-7520-3873.png&q=75"></div><p align="center"><em>沙特阿拉伯首都利雅得的王国中心大厦。图：王国中心</em></p>
 
 据一些通讯社报道，一个疑似导弹的飞行物击中了大厦，导致浓烟升起，但工程外部照明系统似乎仍在正常运行。目前，尚无关于人员伤亡和损失程度的确认消息。
 
@@ -2510,13 +2604,13 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 在11月3日举行的美国中期选举中，民主党在参议院和众议院均赢得多数席位，并在共和党多个传统大本营取得压倒性胜利。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_11_04/1-5091-9629.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>福克斯新闻更新美国众议院计票结果。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_11_04%2F1-5091-9629.jpg&q=75"></div><p align="center"><em>福克斯新闻更新美国众议院计票结果。</em></p>
 
 据美国媒体报道，民主党浪潮的规模和范围仍在继续更新，但该党已在一些曾被认为难以争取的州获胜，其中包括南卡罗来纳州、得克萨斯州和艾奥瓦州等共和党传统据点。
 
 这一结果标志着华盛顿权力格局发生重大变化，民主党终结了共和党在国会的多数地位。这将使民主党在唐纳德·特朗普总统任期最后两年，对白宫议程施加更大监督压力。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_11_04/2-6356-6313.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_11_04%2F2-6356-6313.jpg&q=75"></div>
 
 美国有线电视新闻网（CNN）确认民主党赢得参议院。
 
@@ -2524,7 +2618,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 在得克萨斯州，州议员詹姆斯·塔拉里科击败共和党州总检察长肯·帕克斯顿。在俄亥俄州，民主党原参议员谢罗德·布朗击败共和党籍参议员乔恩·赫斯特德，重新夺回此前曾属于副总统JD·万斯的席位——赫斯特德此前被任命完成该任期。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_11_04/3-7207-6402.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_11_04%2F3-7207-6402.jpg&q=75"></div>
 
 牧师亚当·汉密尔顿。图：Getty Images
 
@@ -2534,7 +2628,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 在众议院，民主党重新夺回多数，获得207席，共和党为124席，其中包括北卡罗来纳州、肯塔基州、新泽西州、宾夕法尼亚州和科罗拉多州的选区。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_11_04/4-1376-7667.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_11_04%2F4-1376-7667.jpg&q=75"></div>
 
 亚特兰大原市长基莎·兰斯·博顿斯成为美国历史上首位当选州长的有色人种女性。图：AA
 
@@ -2556,7 +2650,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 10月28日上午，国际时事出现美国中期选举的最新动态。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_10_28/trump-8819-3006jpg-4817-8325.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统唐纳德·特朗普于10月24日在佛罗里达州西棕榈滩投票。图：白宫</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_10_28%2Ftrump-8819-3006jpg-4817-8325.jpg&q=75"></div><p align="center"><em>美国总统唐纳德·特朗普于10月24日在佛罗里达州西棕榈滩投票。图：白宫</em></p>
 
 美国总统唐纳德·特朗普宣布，如果11月3日举行的中期选举是一场“诚实”的选举，他将尊重选举结果。上述讲话是在安德鲁斯联合基地发表的。
 
@@ -2574,7 +2668,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 据俄罗斯国际新闻通讯社（RIA Novosti）当地时间10月20日报道，俄罗斯外长谢尔盖·拉夫罗夫宣布，俄罗斯愿意与美国谈判，但不会作出政治让步。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_10_21/nga-6951-8563-7773-3896.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯外长谢尔盖·拉夫罗夫。图：RIA NOVOSTI</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_10_21%2Fnga-6951-8563-7773-3896.jpg&q=75"></div><p align="center"><em>俄罗斯外长谢尔盖·拉夫罗夫。图：RIA NOVOSTI</em></p>
 
 拉夫罗夫的表态是在美国总统特使史蒂夫·威特科夫和贾里德·库什纳正在乌克兰和俄罗斯之间进行穿梭外交背景下作出的。
 
@@ -2592,7 +2686,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 美国白宫刚公布中国国家主席习近平访美日程，包括在军事基地举行迎接仪式、峰会会谈、国宴以及茶叙等一系列外交活动。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_09_19/tap-can-binh-trump-3720-437jpeg-3397-8303.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2025年10月，美国总统特朗普与中国国家主席习近平在韩国釜山会晤。图:新华社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_09_19%2Ftap-can-binh-trump-3720-437jpeg-3397-8303.jpg&q=75"></div><p align="center"><em>2025年10月，美国总统特朗普与中国国家主席习近平在韩国釜山会晤。图:新华社</em></p>
 
 预计9月23日，美国总统唐纳德·特朗普将前往安德鲁斯空军基地，以迎接中国国家主席习近平乘专机抵达美国。
 
@@ -2614,7 +2708,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 当地时间9月8日晚上，俄罗斯总统弗拉基米尔·普京与美国总统唐纳德·特朗普通电话，商讨解决乌克兰冲突的措施和恢复双边关系的前景。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_09_09/trumpputin-2025-9731-3765jpeg-9444-3305.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯总统弗拉基米尔·普京与美国总统唐纳德·特朗普出席2025年在阿拉斯加举行的俄美峰会。图：新华社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_09_09%2Ftrumpputin-2025-9731-3765jpeg-9444-3305.jpg&q=75"></div><p align="center"><em>俄罗斯总统弗拉基米尔·普京与美国总统唐纳德·特朗普出席2025年在阿拉斯加举行的俄美峰会。图：新华社</em></p>
 
 据俄罗斯总统官方网站消息，俄罗斯总统助理尤里·乌沙科夫表示，此次通话本着积极、建设性和坦诚的精神进行。
 
@@ -2816,7 +2910,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 《西贡解放报》 喜迎2027新年 —— 自主自强，迈向远方
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2027/rgshuo/2026_12_30/1000075595-4218.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>税务与出入境数据实现互联互通：逾25万例暂缓出境措施获解除。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2027%2Frgshuo%2F2026_12_30%2F1000075595-4218.jpg&q=75"></div><p align="center"><em>税务与出入境数据实现互联互通：逾25万例暂缓出境措施获解除。图自越通社</em></p>
 
 税务与出入境数据实现互联互通：逾25万例暂缓出境措施获解除
 
@@ -2997,65 +3091,3 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 强风和大浪可能危及船舶航行及海上作业安全。
 
 標籤：元旦假期、冷空气、国家气象水文预报中心、降雨、雷暴、龙卷风、雷电、冰雹、强阵风、北部湾
-
-
----
-### 胡志明市重视发展绿化环境和环保
-
-*2026-12-30 18:41｜草原—维陈*
-
-12月30日下午，胡志明市人民议会2号代表小组举行第十一届胡志明市人民议会第八次会议结束后与富利坊选民接触。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_30%2F2aoborn7s10nnazly1nf5hgfiza9l2m16iwyaves-1830.jpg&q=75"></div><p align="center"><em>胡志明市人民议会主席武文明在富利坊选民接触会议上致辞。图：维陈</em></p>
-
-会上，富利坊选民及退休干部对胡志明市2026年取得的突出结果及成就表示欣喜，尤其是完成两位数经济增长目标。
-
-选民提出了多项与民生、交通基础设施、都市整饬相关的意见和建议；公证手续、房地产继承方面存在的羁绊，以及春节期间社会民生政策、社保开展工作。
-
-选民还关注教科书质量，建议加强出版前的内容检查和审定工作，确保准确性、科学，并符合各学段。此外，选民认为，规划、种植树木事宜应符合都市空间布局，同时确保电网安全走廊。
-
-胡志明市人民议会主席武文明代表2号代表小组记录并采纳选民的意见与建议，同时要求地方和各职能部门认真研究、妥善解决选民提出的问题。胡志明市人民议会主席建议地方主动协助并解决属于职权范围内的问题。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_30%2F2aoborn7sawnfcafwg3vnp3nsoo12frpchkklbve-7547.jpg&q=75"></div><p align="center"><em>hoi-nghi-tiep-xuc-cu-tri-phuong-phu-loi-chieu-30-12-anh-duy-tran</em></p>
-
-﻿12月30日下午，富利坊选民接触会议现场。图：维陈
-
-谈及都市整饬内容时，武文明主席表示，本市十分重视绿化环境发展以及环保，同时投入资源对电网进行绝缘包裹或地下化改造，以维护都市绿化环境。
-
-標籤：富利坊、选民、退休干部、经济增长、交通基础设施、都市整饬、公证手续、房地产继承、社会保障、教科书
-
-
----
-### 税务与出入境数据实现互联互通：逾25万例暂缓出境措施获解除
-
-*2026-12-30 16:45*
-
-据越通社报道，12月30日，公安部出入境管理局举行2026年出入境领域行政手续办理及航空安全保障工作对话会。出入境管理局局长高明玄少将主持会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_30%2F1000075595-4218.jpg&q=75"></div><p align="center"><em>税务与出入境数据实现互联互通：逾25万例暂缓出境措施获解除。图自越通社</em></p>
-
-在会上，出入境管理局通报了与税务局协同落实政府2026年12月25日签发的关于实施税收管理法相关规定特殊政策的第51/2026/NQ-CP号《决议》的情况，旨在为纳税人纾困解难。
-
-高明玄表示，针对欠税人员被限制出境问题引起社会舆论高度关注这一实际情况，该局已主动与税务局进行直接交流与工作对接。双方共同梳理、掌握了社会舆情以及各国际航空港的实际运行情况，重点聚焦内牌国际机场和新山一国际机场。越南政府已作出指示并颁布第51号《决议》，旨在为纳税人及公民办理出入境手续创造便利条件、纾困解难。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_30%2F1000075596-2986.jpg&q=75"></div>
-
-出入境管理局局长高明玄少将主持会议。图自越通社
-
-据出入境管理局副局长阮伯俊少将介绍，出入境管理局与税务局早已建立关于限制出境的协调机制与数据互联互通制度。当税务机关在系统上对符合条件的人员解除限制出境措施时，出入境管理局的数据将自动同步更新。
-
-阮伯俊表示，自第51号《决议》于12月25日生效至报告时止，税务机关已对超过25万例暂缓出境措施予以解除，出入境系统也已自动完成更新。目前仍有超过9万例处于限制出境状态。数据互联互通显著减少了被限制出境的人数，为公民办理税务和出入境手续创造了便利条件。
-
-今后出入境管理局将继续推进行政手续改革，落实“安全、智能、友好”航空港建设方案，优化办理流程；同时加强信息宣传，使国内民众和海外越南人充分了解新规定，从而更加放心地回国和顺利办理出入境手续。
-
-据越南出入境管理局统计，截至2026年11月，越南全国共记录外国人入境21469730人次，越南公民出境1058万2321人次，分别较2025年同期增长7.47%和9.06%。
-
-面对上述要求，出入境管理局党委及领导班子集中统筹部署，同步推进制度机制完善、行政手续梳理重组与精简优化、审批权限下放、科学技术应用以及服务质量提升等各项工作。
-
-经梳理，越南公安部在相关领域管理的行政审批事项清单现保留71项，减少18项。其中，32项已提供线上政务服务，34项正在完善线上办理条件，5项按规定实行线下办理。
-
-部分手续的办理时限得到进一步压缩：APEC商务旅行卡（ABTC卡）新办时限缩短5天；补办视具体情况缩短5天或1天；遗失报备缩短1天。针对国际金融中心内享受优惠政策的入境邀请与担保、签证及暂住证签发手续，办理时限由5天缩短至3天；常住手续办理时限由4个月缩短至2个月。该局还简化了7项ABTC卡相关手续，受理符合条件的电子申请材料，减少部分对象的纸质证明，并在具备法律和技术基础时推进以数据共享替代纸质材料。
-
-在对话会上，与会代表还就越南公民及外国人出入境手续、航空安全保障、口岸及港口治安秩序，以及干部战士在执行公务过程中的责任担当与工作作风等问题进行了交流。
-
-標籤：越南公安部、出入境管理局、税务与出入境数据互联互通、解除出境限制、政府第51/2026/NQ-CP号决议、越南出入境管理

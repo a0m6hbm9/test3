@@ -684,9 +684,11 @@ VT-H1直升机研发制造取得的初步成功，充分体现了Viettel干部�
 
 对于出境前检测结果未呈阴性的人员：从入境口岸到居住地的过程中，尽可能减少沿途停车；避免与周围的人密切接触。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F31%2F531-16-39-6.jpg&q=75"></div><p align="center"><em>越南私营经济在全球变局中稳步前行</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2027/01/01/potal-ha-noi-cong-truong-mo-rong-quoc-lo-1a-thi-cong-3-ca-dip-cuoi-nam-92500741-16-28-44.png?w=800&ssl=1&quality=1"></div>
 
-在2026年全球经济多重波动背景下，越南民营经济继续保持稳定节奏，巩固其在龙头企业群体中的地位。自越南加入世界贸易组织（WTO）近二十年来，越南私营企业在规模和效益上均实现长足发展，但积累能力与引领全球价值链能力之间的差距依然较大。
+河内市人民委员会主席武大胜：2027年必须是加速之年
+
+步入2027年，河内市力争实现地区生产总值（GRDP）增长11.1%以上，集中力量高效落实特殊机制和特殊政策，发展战略基础设施，创新增长模式，着力破解城市发展瓶颈，提升市民生活质量。
 
 標籤：越南入境人员防疫规定
 
@@ -1498,9 +1500,11 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F24%2F624-7-53-37.png&q=55"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F31%2F531-16-39-6.jpg&q=75"></div><p align="center"><em>越南私营经济在全球变局中稳步前行</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2027/01/01/potal-ha-noi-cong-truong-mo-rong-quoc-lo-1a-thi-cong-3-ca-dip-cuoi-nam-92500741-16-28-44.png?w=800&ssl=1&quality=1"></div>
 
-在2026年全球经济多重波动背景下，越南民营经济继续保持稳定节奏，巩固其在龙头企业群体中的地位。自越南加入世界贸易组织（WTO）近二十年来，越南私营企业在规模和效益上均实现长足发展，但积累能力与引领全球价值链能力之间的差距依然较大。
+河内市人民委员会主席武大胜：2027年必须是加速之年
+
+步入2027年，河内市力争实现地区生产总值（GRDP）增长11.1%以上，集中力量高效落实特殊机制和特殊政策，发展战略基础设施，创新增长模式，着力破解城市发展瓶颈，提升市民生活质量。
 
 標籤：安江省：集中资源推进服务APEC 2027的项目
 

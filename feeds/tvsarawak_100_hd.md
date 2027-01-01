@@ -1,8 +1,38 @@
+### 国行7月起设限 稳定医险保费涨幅
+
+*2027-01-01 08:17｜Mui Chin Tay*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F07%2FPIXX-20250709-KUCHING-FAITULLAHMORNI-BANKNEGARAMALAYSIA-01.jpg&q=75"></div>
+
+（吉隆坡1日讯）国家银行宣布，从今年7月1日起，个人实报实销型医疗保险及伊斯兰医疗保险的年度保费调整涨幅，将以过去3年的医疗索赔平均通胀率为上限。
+
+至于今年1月1日前推出的相关保险产品，上述涨幅限制则从2029年1月1日起生效。
+
+国行在最新修订的医疗与健康保险及伊斯兰保险（MHIT）业务政策文件中指出，此举旨在提高医疗保险管理的透明度及加强管理纪律，同时确保投保人获得公平对待。
+
+国行指出，有关涨幅将以大马保险服务机构（ISM）公布的业界过去3年医疗索赔平均通胀率为基准。
+
+不过，考虑到各保险公司的实际索赔情况与业界平均水平存在差异，国行可酌情允许保费涨幅超出有关基准，惟最多不得超过5个百分点。
+
+保险公司及伊斯兰保险营运商在落实新费率前，也必须事先以书面通知受影响的投保人。
+
+此外，国行规定，投保人年满60岁及往后进入各年龄层时，因年龄因素而调涨的保费，每次涨幅不得超过10%。
+
+从2028年1月1日起，若投保人持续或多次未能缴付所需的额外保费，或保单预计比原定保障期限提早至少3年失效，参与计划的保险业者必须通知有关投保人。
+
+另一方面，国行规定，凡提供个人实报实销型医疗保险及伊斯兰医疗保险的持牌业者，也必须参与并提供MediAsas医疗保险产品。
+
+未参与计划的业者，从今年1月1日起不得承接相关个人医疗保险新业务，惟仍可继续提供其他医疗与健康保险产品，包括团体医疗保险。
+
+参与计划的业者也须根据既定资格条件及程序，协助现有投保人转换至MediAsas产品，或在不同的MediAsas产品之间进行转换。
+
+
+---
 ### 网络罪案法令今起生效 强化执法应对网络威胁
 
 *2027-01-01 06:58｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/PIXX-20270101-BERNAMA-KETUAPOLISNEGARA-MOHDKHALIDISMAIL-01.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20270101-BERNAMA-KETUAPOLISNEGARA-MOHDKHALIDISMAIL-01.jpg&q=75"></div>
 
 （吉隆坡1日讯）2026年网络罪案法令（889法令）今日正式生效，进一步完善我国法律框架，强化执法机构打击网络犯罪的能力。
 
@@ -26,7 +56,7 @@
 
 *2027-01-01 06:30｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-9.25.50-PM-1.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-9.25.50-PM-1.jpeg&q=75"></div>
 
 （布城1日讯）首相拿督斯里安华对少数人士辜负所托，滥用国家资源谋取个人利益的行为深表痛心。
 
@@ -56,7 +86,7 @@
 
 *2027-01-01 04:06｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/PIXX-20250123-BERNAMA-PASAR-ORANGAWAM.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20250123-BERNAMA-PASAR-ORANGAWAM.jpg&q=75"></div>
 
 （吉隆坡1日讯）约800万名符合资格的大马人民，将从2027年1月8日起陆续获得每月慈悯基本援助金（SARA），根据不同资格类别，每月可领取50至250令吉。
 
@@ -84,7 +114,7 @@
 
 *2027-01-01 03:51｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-35-1.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-35-1.png&q=75"></div>
 
 （吉隆坡1日讯）首相拿督斯里安华指出，尽管面对全球地缘政治动荡及能源危机，大马经济依然保持稳健，为2026年画下句点。
 
@@ -101,36 +131,6 @@
 安华指出，随着政府迈入本届执政任期的最后一年，他与昌明政府团队将竭力履行职责，为下一代留下一个更加公平、繁荣及有尊严的马来西亚。
 
 “我们将继续仰望高远目标，同时脚踏实地。2027年新年快乐！我们将继续为大马及全体人民努力奋斗。”
-
-
----
-### 砂元首吁珍惜多元优势 共筑砂美好未来
-
-*2027-01-01 03:39｜Siaw Yan*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/PIXX-20270101-KUCHING-NADIMBOKHARI-AMBANG-TYT-PREMIER-01.jpg?w=1200&ssl=1&quality=75"></div>
-
-（古晋1日讯）砂元首敦旺朱乃迪指出，多元种族、宗教与文化之间的团结与和谐，是砂拉越维持和平稳定、推动持续发展的重要基础。
-
-他呼吁各族人民继续秉持“同心同行”精神，携手推动砂迈向进步、繁荣与安宁。
-
-“今晚，来自不同种族、宗教及文化背景的民众欢聚一堂，充分展现砂社会和谐共处、相互尊重及紧密团结的美好面貌。”
-
-他昨晚在古晋举行的2027年跨年倒数庆典上通过视频发表献词时，如是指出。
-
-旺朱乃迪指出，砂在2026年于经济、社会、基础设施建设及数码转型等领域取得多项进展，有赖于各族人民的共同努力与紧密合作。
-
-他也感谢所有直接或间接为砂发展作出贡献，以及维护砂和平、稳定与人民福祉的各界人士。
-
-此外，砂在再生能源、绿色经济、创新及数码化领域落实多项战略举措，进一步巩固经济增长基础，并为人民创造新机遇。
-
-不过，他强调，发展成果必须公平惠及各阶层人民，包括城市及乡区居民。
-
-旺朱乃迪指出，衡量一个地区的发展成就，不应仅着眼于经济表现及基础设施建设，更应重视能否建立一个团结、有知识、有诚信、相互尊重及关怀他人的社会。
-
-展望2027年，他呼吁全体砂拉越人民继续加强团结与合作，共同维护和平稳定。
-
-他希望，全民携手合作的精神能继续成为砂发展的基础，为当代及未来世代建设更加进步、繁荣与安宁的砂拉越。
 
 
 ---
@@ -160,22 +160,6 @@
 
 
 ---
-### 安华向阿邦佐致谢 坚定支持昌明政府
-
-*2026-12-31 11:09｜Bong Yi Sien*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/991190986_1789404155874477_7978919033447219750_n.jpg?w=1200&ssl=1&quality=75"></div>
-
-（布城31日讯）首相拿督斯里安华对砂总理拿督巴丁宜丹斯里阿邦佐哈里及砂领导层继续支持昌明政府的坚定立场，表达感谢。
-
-安华今日在布城首相官邸与阿邦佐哈里会面，双方也在会上讨论了当前局势发展，以及联邦政府与砂政府之间的合作。
-
-他稍后在脸书发文时指出，砂领导层持续给予支持，是建立在盟友精神上，旨在巩固国家稳定并保障人民福祉。
-
-安华说，这项紧密合作将继续得到加强，以确保发展成果能惠及砂人民，并为马来西亚繁荣作出贡献。
-
-
----
 ### Hakisan pantai Maludam, Semarang perlu tindakan segera
 
 *2026-12-31 11:08｜TVS*
@@ -197,6 +181,22 @@ Menurut Mohamad Shafizan, isu hakisan pantai berkenaan memerlukan perhatian seri
 “Perbincangan bersama JPS Sarawak dan agensi berkaitan diharap dapat mempercepat tindakan susulan, khususnya pelaksanaan langkah kecemasan bagi mengurangkan kesan hakisan pantai,” katanya.
 
 Beliau berkata, usaha berkenaan penting bagi memastikan keselamatan penduduk terus terpelihara, selain melindungi kelestarian kawasan pesisir pantai di Parlimen Batang Lupar.-TVS
+
+
+---
+### 安华向阿邦佐致谢 坚定支持昌明政府
+
+*2026-12-31 11:09｜Bong Yi Sien*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F991190986_1789404155874477_7978919033447219750_n.jpg&q=75"></div>
+
+（布城31日讯）首相拿督斯里安华对砂总理拿督巴丁宜丹斯里阿邦佐哈里及砂领导层继续支持昌明政府的坚定立场，表达感谢。
+
+安华今日在布城首相官邸与阿邦佐哈里会面，双方也在会上讨论了当前局势发展，以及联邦政府与砂政府之间的合作。
+
+他稍后在脸书发文时指出，砂领导层持续给予支持，是建立在盟友精神上，旨在巩固国家稳定并保障人民福祉。
+
+安华说，这项紧密合作将继续得到加强，以确保发展成果能惠及砂人民，并为马来西亚繁荣作出贡献。
 
 
 ---
@@ -224,7 +224,7 @@ Beliau berkata, usaha berkenaan penting bagi memastikan keselamatan penduduk ter
 
 *2026-12-31 10:51｜TVS*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-18-3.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-18-3.png&q=75"></div>
 
 KUCHING, 31 Dis: Seluruh warga Polis Diraja Malaysia (PDRM) Kontinjen Sarawak digesa agar terus menjunjung tinggi integriti, memperkukuh komitmen serta memberikan perkhidmatan terbaik demi memastikan keselamatan dan ketenteraman awam sentiasa terpelihara.
 
@@ -241,6 +241,36 @@ Menurutnya, kehadiran tahun baharu diharap membawa lembaran baharu yang dipenuhi
 Dalam pada itu, beliau menegaskan usaha berterusan mempertingkat mutu perkhidmatan kepolisan amat penting bagi memastikan masyarakat sentiasa mendapat perlindungan dan berasa selamat.
 
 “Saya berharap Sarawak terus kekal sebagai negeri yang aman, harmoni dan sejahtera, seiring dengan aspirasi Malaysia untuk terus maju, makmur dan bersatu pada tahun 2027,” ujarnya.-TVS
+
+
+---
+### 砂元首吁珍惜多元优势 共筑砂美好未来
+
+*2027-01-01 03:39｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20270101-KUCHING-NADIMBOKHARI-AMBANG-TYT-PREMIER-01.jpg&q=75"></div>
+
+（古晋1日讯）砂元首敦旺朱乃迪指出，多元种族、宗教与文化之间的团结与和谐，是砂拉越维持和平稳定、推动持续发展的重要基础。
+
+他呼吁各族人民继续秉持“同心同行”精神，携手推动砂迈向进步、繁荣与安宁。
+
+“今晚，来自不同种族、宗教及文化背景的民众欢聚一堂，充分展现砂社会和谐共处、相互尊重及紧密团结的美好面貌。”
+
+他昨晚在古晋举行的2027年跨年倒数庆典上通过视频发表献词时，如是指出。
+
+旺朱乃迪指出，砂在2026年于经济、社会、基础设施建设及数码转型等领域取得多项进展，有赖于各族人民的共同努力与紧密合作。
+
+他也感谢所有直接或间接为砂发展作出贡献，以及维护砂和平、稳定与人民福祉的各界人士。
+
+此外，砂在再生能源、绿色经济、创新及数码化领域落实多项战略举措，进一步巩固经济增长基础，并为人民创造新机遇。
+
+不过，他强调，发展成果必须公平惠及各阶层人民，包括城市及乡区居民。
+
+旺朱乃迪指出，衡量一个地区的发展成就，不应仅着眼于经济表现及基础设施建设，更应重视能否建立一个团结、有知识、有诚信、相互尊重及关怀他人的社会。
+
+展望2027年，他呼吁全体砂拉越人民继续加强团结与合作，共同维护和平稳定。
+
+他希望，全民携手合作的精神能继续成为砂发展的基础，为当代及未来世代建设更加进步、繁荣与安宁的砂拉越。
 
 
 ---
@@ -282,7 +312,7 @@ Dalam pada itu, beliau menegaskan usaha berterusan mempertingkat mutu perkhidmat
 
 *2026-12-31 11:01｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-11.38.17-AM-2.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-11.38.17-AM-2.jpeg&q=75"></div>
 
 （古晋31日讯）十哩中华公学校董会顾问天猛公拿督陈如飞表示，一所学校的成功，除了需要完善设施、校董会支持及家长配合，更重要的是拥有一群充满爱心、使命感及教育热忱的教师。
 
@@ -306,7 +336,7 @@ Dalam pada itu, beliau menegaskan usaha berterusan mempertingkat mutu perkhidmat
 
 *2026-12-31 10:57｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-11.38.16-AM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-11.38.16-AM.jpeg&q=75"></div>
 
 （古晋31日讯）十哩中华公学目前有逾1300名学生，其中约一半是非华裔土著学生，反映华文教育已跨越族群界限，成为促进各族交流与融合的重要平台。
 
@@ -332,7 +362,7 @@ Dalam pada itu, beliau menegaskan usaha berterusan mempertingkat mutu perkhidmat
 
 *2026-12-31 10:52｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-86.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-86.jpg&q=75"></div>
 
 （布城31日讯）一名大马皇家空军中校涉嫌收取走私集团贿赂，以允许该集团利用空军资产，将包括毒品在内的各类物品从西马运往纳闽，今日起遭延扣6天，以协助大马反贪污委员会调查。
 
@@ -378,7 +408,7 @@ Dalam pada itu, beliau menegaskan usaha berterusan mempertingkat mutu perkhidmat
 
 *2026-12-31 10:07｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-1.44.47-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-31-at-1.44.47-PM.jpeg&q=75"></div>
 
 （古晋31日讯）古晋省新闻从业员协会（KDJA）将于2027年1月初推出一站式数码会员管理系统，进一步推动协会行政管理现代化，提升会员服务效率，为协会未来发展奠定更稳固基础。
 
@@ -411,35 +441,3 @@ Dalam pada itu, beliau menegaskan usaha berterusan mempertingkat mutu perkhidmat
 鉴于2027年是协会理事会改选年，张德伟也呼吁全体会员踊跃出席明年1月15日举行的年度会员大会，共同参与协会未来领导团队的选举。
 
 他同时鼓励有志于服务协会的会员积极挺身而出，参与理事会工作，贡献新思维与力量，共同推动古晋新闻从业员群体的发展，进一步凝聚本地媒体界的力量。
-
-
----
-### 婆航首年载客逾68万人次 航线网络扩至24航点
-
-*2026-12-31 09:47｜Jeeridyne*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/07/Watermark-2026-07-15T171943.989-e1791777973350.jpg?w=1200&ssl=1&quality=75"></div>
-
-（古晋31日讯）砂政府旗下的婆罗洲航空（AirBorneo）自2026年1月1日接管马航飞翼（MASwings）航空服务以来，首年营运累计执飞超过3万5800趟航班，载客量突破68万7000人次，航线网络也扩大至24个航点。
-
-婆罗洲航空首席执行员梅格阿迪安今日发文告指出，公司在首年营运期间积极拓展航空版图，先后开通飞往吉隆坡、新加坡及雅加达的喷射客机航线，进一步加强与国内外主要城市的航空联系。
-
-“营运7个月后，我们正式推出商业喷射客机业务，目前仅以两架喷射客机运营三条航线。”
-
-他强调，在积极拓展喷射客机业务的同时，婆罗洲航空依然致力于通过乡区航空服务（RAS），确保砂及沙巴偏远地区居民的航空交通需求持续获得保障。
-
-截至今年12月22日，婆罗洲航空整体航线网络的平均航班准点率超过90%。
-
-回顾2026年的重要发展里程碑，婆罗洲航空于今年2月订购8架新一代ATR-600系列客机，并于4月推出手机应用程式，进一步完善航空服务。
-
-该公司于7月20日正式开通首条喷射客机航线，即古晋往返吉隆坡航线，随后于7月22日开通首条国际航线，即古晋往返新加坡航线，并于11月13日迎来古晋往返雅加达航线的首航。
-
-此外，婆罗洲航空也于今年8月承担载送砂代表团前往雪兰莪参加第22届马运会的任务。
-
-今年12月，该公司则与新加坡旅游局携手推出“Juh SG! Closer. More Fun.”宣传活动，推广古晋与新加坡之间的直飞航班。
-
-配合首周年纪念，婆罗洲航空也推出名为《Belon Kita》的品牌宣传影片。
-
-展望2027年，梅格表示，婆罗洲航空将着重提升乘客体验、加强区域航空联系，并以可持续发展的方式进一步拓展营运业务。
-
-他也感谢乘客过去一年所给予的信任，以及砂政府和联邦政府对婆罗洲航空发展给予支持。

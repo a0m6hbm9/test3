@@ -4,8 +4,6 @@
 
 美國禁止中國汽車在美銷售至2042年，稱保護本土產業免於「滅絕級」威脅。北京批評保護主義，此舉或加劇美中關係緊張？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2663%2Flive%2F16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp&q=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
-
 圖像加註文字， 比亞迪鯊魚皮卡是福特Ranger等皮卡車型的競爭對手。
 
 美國總統唐納·特朗普（Donald Trump；川普） 簽署了數十年來汽車產業最重要的立法之一 ，禁止中國汽車在美國銷售直至2042年。
@@ -23,6 +21,8 @@
 「這項立法在最近記憶中，任何重大法案在國會通過時擁有最強的跨黨派支持聯盟，」眾議院中國問題特選委員會共和黨主席、法案贊助人約翰·穆勒納爾（John Moolenaar）說。
 
 此外，共和黨的伯尼·莫雷諾（Bernie Moreno）與民主黨的埃莉莎·斯洛特金（Elissa Slotkin）是所謂《聯網汽車安全法》（Connected Vehicle Security Act）的作者之一，他們主張需要禁令保護美國汽車產業免受中國的「生存威脅」。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F99bf%2Flive%2F746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg.webp&q=75"></div><p align="center"><em>山東煙台港一批比亞迪（BYD）海豹06型電動車等待裝船付運（23/7/2026）</em></p>
 
 他們稱中國國家的大量補貼使其他經濟體處於風險，並指控中國汽車功能如同「輪子上的監控器」，收集美國人與敏感地點的數據。
 
@@ -178,7 +178,7 @@
 
 經濟下行、青年就業是2026年中國國內突出的挑戰。官方數據顯示，10月中國16至24歲青年失業率為17.2%，連續兩個月下降。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2663%2Flive%2F16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp&q=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F99bf%2Flive%2F746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg.webp&q=75"></div><p align="center"><em>山東煙台港一批比亞迪（BYD）海豹06型電動車等待裝船付運（23/7/2026）</em></p>
 
 美國紐約城市大學（The City University of New York）政治學教授夏明對BBC中文表示，雖然習近平提到中國各方面發展成績，但沒有回應社會正在發生的就業塌方、醫保空轉、老百姓就醫看病難等問題。
 
@@ -1174,7 +1174,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 這名男童於2015年5月出生，公開身份僅以阿勒坦納爾（A. Altannar）為人所知。他出生於美國，來自蒙古一個顯赫家族，是一對雙胞胎男孩的其中一人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2663%2Flive%2F16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp&q=75"></div><p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
 達賴喇嘛2016年訪問蒙古期間，首次認定他為第十世博格多格根活佛，但這項決定直到2023年才公開。
 
@@ -1213,6 +1213,20 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 中國外交部發言人毛寧星期二表示：「我們注意到有關動向，敦促蒙方重視中方立場，堅決抵御外部勢力特別是達賴集團插手干預。」
 
 標籤：達賴喇嘛、Tibetan Buddhism、蒙古、西藏、中國、佛教、宗教信仰
+
+
+---
+### 全球如何迎接2027
+
+*2027-01-01 08:32*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0pwxj8j.jpg&q=75"></div>
+
+歡迎2027！全球各地用煙火與希望迎接新年
+
+隨著紐西蘭奧克蘭天空塔的煙火綻放，全球各地接力迎接2027年的到來。BBC中文整理了數個全球城市的跨年畫面，看看世界各地的人民是如何告別2026，迎接新的一年。
+
+標籤：社會、文化
 
 
 ---
@@ -1284,26 +1298,6 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 
 ---
-### 「上岸」：千萬中國畢業生求職記 BBC調查國企招聘騙局操盤人
-
-*2026-12-10 15:02*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0psgp6d.jpg&q=75"></div>
-
-「上岸」：千萬中國畢業生求職記 揭開國企招聘騙局
-
-在中國，高等教育一直被視為通往穩定生活、「上岸」的敲門磚。然而，2026年高校畢業生人數創下歷史新高，達到1270萬，加上經濟增長放緩，中國城鎮青年失業率升至近19%。
-
-BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的畢業生：22歲的小張畢業即失業，在北京求職百次失敗後被迫搬回娘家；25歲的小曬，父母花費23萬元人民幣為他買來一份的「鐵飯碗」國企工作，但發現自己陷入一場騙局而開始維權鬥爭。
-
-在前業內人士的引導下，臥底記者進一步調查央國企招聘陷阱的幕後操盤人，該名女子自稱是這個百萬美元騙局的核心人物。
-
-當一代中國年輕人按照社會的期望努力，卻無法擁有被許諾的未來，他們將何去何從？
-
-標籤：中國、就業、年輕人、經濟、失業
-
-
----
 ### 美國轟炸古巴如何影響中國在拉美戰略部署？
 
 *2026-12-30 00:24｜更新：2026-12-30 01:53｜鄭佩珊*
@@ -1331,6 +1325,8 @@ BBC中文訪問研究中美關係及拉丁美洲事務專家，梳理中古兩�
 他認為，中國將古巴視為「戰略支點」（strategic support point），可用於商業及軍事雙重用途，其核心戰略利益在於，古巴的訊號情報（SIGINT）設施極度靠近美國、美軍及太空資產，對中國而言是一座「情報金礦」，相關設施可能有助中國截取美國軍事設施的通訊訊號。
 
 古巴距離美國佛羅里達州海岸僅約145公里，美國南方司令部（SOUTHCOM）、中央司令部（CENTCOM）及特種作戰司令部（SOCOM）總部均設於佛州。美國國務院在今年7月曾 發表報告 稱，中國「積極運作」古巴島上其中三個情報設施，又 引述報導 指中國及俄羅斯駐當地的情報人員倍增。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F99bf%2Flive%2F746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg.webp&q=75"></div><p align="center"><em>山東煙台港一批比亞迪（BYD）海豹06型電動車等待裝船付運（23/7/2026）</em></p>
 
 美國華府智庫「戰略與國際研究中心」（CSIS）美洲項目研究員亨利·齊默（Henry Ziemer）則指出，中國是古巴重要的貿易夥伴及外國投資來源，尤其在港口、電訊及能源領域。
 
@@ -1730,7 +1726,7 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 8月23日，三名身穿紅色背心的男子抬走一台剛參加完1,500米賽跑的機械人。這一幕彷彿帶有預示未來的意味，令人思考人類與人形機械人的關係將走向何方。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7498%2Flive%2F758e27a0-0592-11f0-9541-3d90994a77b1.jpg.webp&q=75"></div><p align="center"><em>藏傳佛教精神領袖達賴喇嘛於2022年7月28日在列城（Leh）主持講經法會時比出手勢。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F99bf%2Flive%2F746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg.webp&q=75"></div><p align="center"><em>山東煙台港一批比亞迪（BYD）海豹06型電動車等待裝船付運（23/7/2026）</em></p>
 
 人類像處理醫療緊急情況般對待機器的畫面，令人聯想到維多利亞時代人們對描繪「兒童照顧玩偶」的畫作深感著迷，例如威廉·鮑威爾·弗里思（William Powell Frith）於1885年創作的 《生病的玩偶》（The Sick Doll） 。
 

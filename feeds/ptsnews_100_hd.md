@@ -1,24 +1,24 @@
 ### 總統元旦肯定台灣經濟成長 強調台灣、中國製造勿混為一談
 
-*2027-01-01 13:17｜更新：2027-01-01 13:35｜彭耀祖*
+*2027-01-01 13:17｜更新：2027-01-01 17:09｜彭耀祖*
 
-2027年第一天，總統賴清德的元旦談話，以「實力守護和平、繁榮照顧人民」為主軸，也直球回應、美國總統川普（Donald Trump）近期的說法，強調「台灣製造和中國製造截然不同，不可混為一談」。至於兩岸關係部分，賴總統重申願意與中國進行健康有序的交流，也對台灣有信心、有能力維護主權。
+2027年第一天，總統賴清德的元旦談話，以「實力守護和平、繁榮照顧人民」為主軸，著墨台灣過去一年來經濟成果，也直球回應、美國總統川普近期3度稱「台灣就是中國」的說法，表示相關描述並非事實，也強調「台灣製造和中國製造截然不同，不可混為一談」。
 
 總統賴清德表示，「過去一年對台灣來說，是充滿挑戰，也是創造奇蹟的一年。」
 
-總統賴清德發表新年談話，談及國家發展六大方向，其中特別指出，過去一年，台灣經濟成長率達13.28%，出口金額更突破9000億美元歷史新高，取代中國成為美國第三大進口國；同時也直球回應，川普日前提及台灣半導體時稱「台灣就是中國」的描述並非事實。
+總統賴清德元旦談話，以「實力守護和平、繁榮照顧人民」為主軸，提出2027年國家發展六大方向，也特別提及過去一年，台灣經濟成長率達13.28%，出口金額更突破9000億美元歷史新高，取代中國成為美國第三大進口國。賴總統強調，台美關係強韌未改變，並首度公開回應，川普提及台灣半導體時、指稱「台灣就是中國」的說法。
 
-總統賴清德指出，「川普總統對台灣半導體產業的描述，基本上並非事實。中華民國與中華人民共和國互不隸屬，台灣製造和中國製造截然不同，千萬不可混為一談。」
+賴清德指出，「川普總統對台灣半導體產業的描述，基本上並非事實。中華民國與中華人民共和國互不隸屬，台灣製造和中國製造截然不同，千萬不可混為一談。台積電到美國去投資，正足以證明台灣就是台灣，中國就是中國，否則的話，中國是不可能讓台積電去美國投資的。」
 
-談及兩岸，賴總統重申願意在對等、尊嚴基礎上，與中國進行健康、有序的交流。不過近期中國對台灰色地帶衝突、延伸到東部海域，相關威脅是否出現新樣態？賴總統強調，台灣持續強化不對稱戰力與海巡偵蒐能力，有信心、也有能力維護國家主權。
+而外界關注，迎戰2028大選，賴總統是否可能在農曆年前後，更換閣揆、進行內閣改組？賴總統表示，目前並沒有相關考量。
 
-總統賴清德說，「中國對台灣的威脅，確實已經從過去單純的空中與水面，進一步向水下與遠海延伸，呈現出立體化、常態化。我們有信心也有能力，守護國家的主權與安全。」
+賴清德回應，「當務之急並非內閣改組，更何況卓榮泰院長所領軍的AI行動內閣，不僅僅在經濟上交出一張亮麗的成績單，不管是天災地變或者是突發事件都相當及時果斷，所以目前並沒有考量內閣改組的問題。」
 
-而外界關注，是否會在農曆年前後更換閣揆或進行改組？賴總統先是肯定卓內閣團隊繳出亮眼成績單，並進一步表示，目前當務之急是協助百工百業及國人過好年，並推動各項政策。
+至於新的一年，對朝野和諧是否有期許？賴總統只再度喊話立法院不分朝野、應盡速通過中央政府總預算，讓施政能持續推動。
 
-總統賴清德表示，「目前並沒有考量內閣改組的問題，倒是我非常希望，也為人民請託，立法院不分朝野，能夠盡速通過中央政府總預算。」
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306676%2FusnitIa9LwX6n2bIbhjOv1ecgSPiHy9Vo4rPzrax.jpg&q=75"></div><p align="center"><em>總統賴清德2027元旦談話 談台美關係強調「台灣就是台灣」 ｜ 公視新聞 PNN</em></p>
 
-至於新的一年，對朝野和諧是否有期許？賴總統未正面回應，只再度喊話立法院不分朝野，應盡速通過中央政府總預算，讓施政能持續推動。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
 
 ---
@@ -231,6 +231,82 @@
 北捷公共事務處公共關係中心主任周萬祥說明，「有關旅客冒用愛心卡搭乘捷運，本公司已立即向警方報案，後續全力配合偵辦並依法究責。違規使用的票卡，將移請主管機關依規定辦理停權。」
 
 北捷提醒，依《大眾捷運法》規定，旅客冒用不符身分的車票，除須補繳票價外，並須支付票價50倍違約金，呼籲民眾切勿心存僥倖，以免觸法。
+
+
+---
+### 總統府國防特展秀無人載具 國軍擬購1320艘無人艇
+
+*2027-01-01 15:29｜謝政霖*
+
+總統府元旦開放民眾參觀，今（2027）年還特別規劃台灣國防產業特展，聚集龍德、台船、雷虎科技等11家單位，現場展示無人機、無人艇，包括龍德展出「黑鯨」水下無人載具，漢翔則秀出偵打一體的黑翼X無人機。參觀民眾表達支持，肯定國防自主的重要性。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306704%2Fconversions%2FE2W3MfKbvLbSSlKMNvULvwVRsJDdnuZQ8O1sL7e5-cover_lg.webp&q=75"></div>
+
+總統賴清德仔細聆聽業者解說，關切國防自主。新年第一日，總統府開放國人參觀，也特別策劃台灣國防產業特展，匯集龍德造船、台船、雷虎科技、漢翔等11家單位，現場展示各式無人機、無人艇，民眾給予高度肯定。
+
+民眾賴先生表示，「你如果靠那個用買的國外東西進來，那如果說人家不賣我，東西被人家堵住，那我們就沒得用，自主是一定要的。」
+
+民眾陳先生指出，「還是要有自主的研發能力，那國內很多廠商也都做這個應用。」
+
+漆黑船身、長度達9公尺，龍德造船打造的「黑鯨」水下無人載具，是展場焦點之一，可執行水下情報監測、反潛作戰、水雷反制；另外，龍德也同步展出「黑潮」無人艇。雷虎則加大力道布局無人載具，現場可見大型無人船USV 680，以及外觀吸睛的中型固定翼飛機。
+
+打造勇鷹高教機的漢翔也聚焦無人機發展，攜手成功大學打造黑翼X無人機，實現偵打一體，可搜索地面、海上目標，執行精準打擊，搶攻無人機訂單商機。
+
+解說人員說明，「它是有模組化的快拆設計，所以可以很快速的運輸組裝，然後再搭配它彈射架起飛跟攔截網回收。」
+
+中光電分別展示中程、長程無人機；至於中科院擺出勁蜂四型攻擊無人機，向國人展現台美共同研發成果。對於國軍規劃採購1320艘無人艇，首批先買120艘，有意參與投標的龍德、台船、雷虎等業者各自秀肌肉，互別苗頭意味濃厚。
+
+台灣國防產業發展協會理事長吳明蔚補充，「越沒有外部依賴性的情況下，我們才能夠更自給自足、自立自強，所以沒錯，今（1）日不論說是如何做到整機都是台灣盡量自己製造，或是非紅這個供應鏈，都是符合這樣子需要。」
+
+台海情勢嚴峻，凸顯國防自主的重要性。吳明蔚表示，台灣擁有AI、資安、智慧製造優勢，現階段如何落實MIT、建立非紅供應鏈，是國內業者致力達成的目標。
+
+
+---
+### 跨年放煙火多地釀火警 宜蘭未申請施放最高罰15萬
+
+*2027-01-01 15:37｜更新：2027-01-01 15:49｜林敬倫*
+
+元旦跨年夜，不少民眾都會施放煙火、鞭炮，但屏東、宜蘭都傳出施放煙火引發草皮火警；台南更有人跨年時疑似施放信號彈，導致民宅旁草皮起火。不過施放爆竹、煙火，部分地區和時段其實需經過申請，各縣市規定不同。
+
+草皮全面燃燒，火勢相當猛烈。屏東恆春元旦跨年夜，消防員疲於奔命，起因是民眾施放煙火，受到風勢影響引發火警。
+
+現場有民眾指出，「想說看那個火，真的燒很大。」
+
+台南更有民眾錄下，跨年夜有人疑似施放信號彈，導致民宅旁草皮起火，所幸沒有造成傷亡。
+
+宜蘭河濱公園也有民眾跨年夜施放煙火，導致草皮火警，消防人員到場用水袋滅火。
+
+宜蘭縣消防局宜蘭分隊員吳明哲表示，「那現場沒有發現民眾，但是有看到有燃燒的紙箱，我們就逕行拉水線，將其撲滅。」
+
+在部分地區、部分時段施放爆竹、煙火，需要經過申請，全國各地規定不同。宜蘭縣就規定，全縣晚間10時至次日上午6時，未經申請不得施放爆竹、煙火，違者可罰3至15萬元。
+
+記者說道，「會燃燒這樣子。覺得這樣燒好嗎？」
+
+河濱公園清潔人員說明，「就已經也勸導很久，可是就還是沒有用，對阿。」
+
+不過，即便有罰則，河濱公園清潔人員表示，每年跨年，河濱公園違法施放煙火的人不少，時常引起草皮火警，甚至有人會燒紙箱，怎麼勸導都沒有用。縣消防局指出，會加強宣導，只要獲報未經申請、在違法時段施放爆竹煙火，就會前往勸導和取締，呼籲民眾注意相關規定，不要以身試法。
+
+
+---
+### 藝文界不捨花蓮鐵道電影院停運 文化局：標案已重啟設計續營運
+
+*2027-01-01 15:44｜更新：2027-01-01 15:49｜溫嘉楷*
+
+擁有百年歷史的花蓮鐵道園區中山堂，6年前改造為鐵道電影院後，一直都是地方上重要的文化場域，但最近卻傳出今（2027）年因招標不順將停止營運，引起關注。
+
+參天的老松、日式的老宅，這裡是花蓮鐵道園區內的鐵道電影院。雖然席次只有64個位置，但因播放的電影幾乎都屬藝術、獨立電影或紀錄片，深受影迷喜愛，停止營運消息一出，讓藝文界相當震驚。
+
+北藝大教授王君琦指出，「鐵道電影院的一個存在，不只是對於電影，尤其是藝術電影這種比較是文化性質比較強、藝術性質比較高的一個小眾電影的觀眾來講，有這樣子的一個空間，它同時也是我們培育影視基地人才非常重要的一個基地。」
+
+網路上更發起搶救鐵道電影院活動，質疑花蓮縣政府的標案有很大問題，包括年度預算從885萬元降至570萬元，卻要求承攬團隊需負責場館維護、清潔、保全及大量策展活動。此外，社群貼文還須經文化局審核，嚴苛條件讓廠商只好無奈退場。
+
+花蓮鐵道電影院營運團隊負責人張志宏表示，「花蓮做藝文工作的團隊都會碰到類似的處境，當它需要跟公部門去合作的時候，這個合作是需要透過很好的信任關係，甚至是透過很好的契約的保障來做進行，而不是藝文工作者或藝文工作團隊，它是承受一些不合理的條件下，去完成這藝文的工作這樣。」
+
+新上任的文化局長也積極找藝文界溝通，強調全新的標案已經重啟設計，鐵道電影院會繼續營運。
+
+花蓮縣文化局長沈中元說明，「言論自由的時代裡面，不會要求對方任何的言論需要透過我們文化局的審查部分。我們在全新的標案內容之後，我們會重新再上網招標，那在招標過程裡面，我們希望原來鐵道電影院的藝術文化、電影評選都能夠維持下來，我們也希望它真正成為一個花蓮故事工廠的一個產出地方。」
+
+至於鐵道電影院何時能再開放，文化局表示正和原廠商協調，希望協助營運到新廠商接手，避免影響民眾權益。
 
 
 ---
@@ -2639,63 +2715,3 @@ ABC指出，這場購物糾紛正反映了社群平台的「憤怒經濟」。
 總統賴清德表示，「民主友邦正透過更緊密的安全合作以及實際行動，共同強化第一島鏈的集體嚇阻。」
 
 賴總統再度強調，和平靠實力。然而，美國總統川普尚未批准140億美元對台軍售，旅美學者翁履中分析，川普對台認知已經改變，將有兩項觀察指標，包括軍售案是否能解凍，以及賴總統出訪過境美國能否順利成行。
-
-
----
-### WWA調查全球24起極端氣候事件 19起與氣候變遷有關
-
-*2026-12-30 18:24｜更新：2026-12-30 18:31｜吳仲安*
-
-世界氣候歸因組織（WWA）發布年度報告指出，在針對2026年24起極端氣候事件進行分析後，發現其中19起與氣候變遷有關。報告並點名化石燃料造成的氣候變遷，會使極端氣候事件更容易發生或加劇；而今年受矚目的聖嬰現象，則與許多極端氣候事件無關。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306457%2Fconversions%2FAbDCqhavOQqW6IsGOxRMY6upa8Z3jmh2DQrN0Lnd-cover_lg.webp&q=75"></div><p align="center"><em>11月伊拉克發生大規模水災（圖／AFP）</em></p>
-
-世界氣候歸因組織（World Weather Attribution，WWA）29日發布年度 報告 ，內容針對2026年發生的24件極端氣候事件進行分析，發現其中19起與氣候變遷有關，而聖嬰現象（El Nino）僅占其中一部分原因。
-
-根據哥白尼氣候變遷服務中心數據，今（2026）年可能是史上最暖的一年，其中11月的平均氣溫已比工業化前高出2℃，打破歷史紀錄。WWA指出，升溫主因來自化石燃料造成的氣候變遷，讓極端氣候事件更有可能發生或是加劇。
-
-WWA從142個極端氣候事件中，深入調查了橫跨六大洲的24個案例，19個案例與氣候變遷相關，如今年8月發生的尼泊爾洪災等事件，其中2個案例的成因未能定論，另有3個案例沒有發現與氣候變遷相關證據。 半島電視台 進一步指出，聖嬰現象僅與24件案例中的4件相關。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306458%2Fconversions%2F01MB382KP7WY2YGP01GD9Y9YGX-webp.webp&q=75"></div><p align="center"><em>標示為粉紅色為與氣候變遷相關的事件（圖／WWA）</em></p>
-
-根據該研究，2026年的聖嬰現象集中在下半年，加劇了下半年全球部分地區的乾旱和火災，但範圍並非平均分布於全球各地。
-
-不過研究也指出，人類的選擇也會決定災害後果，例如都市規劃不佳、基礎設施不足等，都會加劇了災害造成的風險，因此呼籲各國增加對關鍵基礎設施的投資。
-
-
----
-### Đài Loan vượt Nhật Bản, thành điểm đến số 1 của lao động Việt
-
-*2026-12-30 18:21｜Tố Nga*
-
-Nhằm giảm bớt gánh nặng chi phí cho người lao động Việt Nam khi ra nước ngoài làm việc, chính phủ Việt Nam đề xuất mở rộng chính sách hủy bỏ phí môi giới lao động sang Đài Loan, áp dụng cho tất cả ngành nghề, và dự kiến có hiệu lực từ tháng 3 năm 2027. Mặt khác, số lượng lao động Việt Nam sang Đài Loan tiếp tục tăng mạnh, năm nay có khả năng vượt 64.000 người, đưa Đài Loan trở thành điểm đến hấp dẫn nhất đối với lao động Việt Nam.
-
-Số lượng lao động Việt Nam sang Đài Loan tiếp tục tăng mạnh. Theo thống kê mới nhất từ phía Việt Nam, năm nay ước tính có hơn 64.000 lao động xuất cảnh sang Đài Loan làm việc, chính thức vượt qua Nhật Bản để trở thành thị trường tiếp nhận lao động lớn nhất của Việt Nam. Ngoài văn hóa sinh hoạt gần gũi và cộng đồng đồng hương đông đảo, cơ hội tăng ca làm thêm tương đối nhiều là những yếu tố chính hút người lao động. Dù vậy, tình trạng lao động mất liên lạc vẫn là vấn đề được cả phía Đài Loan và Việt Nam đặc biệt quan tâm.
-
-==Nghiên cứu viên Ngô Tĩnh Như // Hiệp hội Lao động Quốc tế Đài Loan (Bài phỏng vấn ngày 04/09/2026)== Không được tự do chuyển đổi chủ sử dụng lao động, phí môi giới quá cao. Lao động giúp việc gia đình hiện vẫn chỉ có 20.000 Đài tệ/ tháng, rồi còn phải túc trực làm việc 24/24. Tôi cảm thấy tất cả những điều này là những điều kiện lao động mà chính chúng ta cũng không muốn gánh chịu huống chi là những người lao động đang phải gánh trên vai khoản nợ lớn này,
-
-Theo thống kê tính đến cuối tháng 11, Đài Loan ghi nhận khoảng 87.000 lao động di trú mất liên lạc, trong đó người Việt Nam chiếm hơn 60%. Tháng 9 vừa qua, Chính phủ Việt Nam đã sửa đổi luật, tăng nặng chế tài đối với lao động bỏ trốn và các đơn vị môi giới trái phép. Kết hợp với chính sách giảm một nửa tiền phạt cho người tự ra trình diện của Sở Di dân Đài Loan, số lao động mất liên lạc tính đến cuối tháng 11 đã giảm trên 6.000 người so với cuối năm ngoái.
-
-Mới đây, Bộ Nội vụ Việt Nam đã đề xuất dự thảo đưa mức trần phí môi giới về 0 cho toàn bộ ngành nghề xuất khẩu lao động sang Đài Loan. Quy định này sẽ mở rộng từ ngành thuyền viên đánh bắt xa bờ hiện hành sang các ngành sản xuất, chăm sóc và nông nghiệp. Tuy nhiên, không thu phí môi giới không có nghĩa là miễn phí hoàn toàn, các doanh nghiệp cung ứng vẫn được phép thu phí dịch vụ theo khung quy định. Cụ thể, với mỗi 12 tháng hợp đồng tại thị trường Đài Loan, hộ lý và y tá tại bệnh viện, trung tâm dưỡng lão chịu mức trần tối đa 0,7 tháng lương; còn lao động chăm sóc tại gia đình và nông nghiệp là 0,4 tháng lương.
-
-Dự thảo hiện đang trong quá trình thảo luận và dự kiến có hiệu lực từ tháng 3/2027. Chính phủ Việt Nam kỳ vọng việc cắt giảm chi phí môi giới sẽ giảm bớt gánh nặng tài chính cho người lao động, đồng thời khuyến khích doanh nghiệp cung ứng hợp tác trực tiếp với chủ sử dụng nước ngoài, hạn chế phụ thuộc vào khâu trung gian. Thời gian tới, Đài Loan và Việt Nam sẽ tiếp tục thảo luận về chi phí tuyển dụng và cơ chế phối hợp thông qua các hội nghị hợp tác lao động song phương.
-
-
----
-### Thời tiết năm mới: Bắc bộ mưa rét, Trung Nam bộ dễ đón bình minh
-
-*2026-12-30 18:21｜Tố Nga*
-
-Chỉ còn một ngày nữa là đến giao thừa, nhưng từ tối mai miền Bắc và miền Đông sẽ có mưa rào rải rác; nếu muốn đón bình minh đầu năm mới có thể tìm đến các khu vực có thời tiết ổn định hơn như miền Trung và miền Nam. Sang ngày đầu năm mới, không khí lạnh lục địa bao phủ toàn đảo khiến trời chuyển rét, vùng núi trên 3.000 mét có thể có tuyết. Ngoài ra, MRT Đài Bắc cũng đổi nhạc hiệu vào ga để chào đón năm 2027.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306455%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Tiếng nhạc hiệu thông báo tàu vào ga quen thuộc tại MRT Đài Bắc nay được thay bằng những giai điệu nhạc pop sôi động. Cụ thể, tại ga Tòa thị chính và ga Nhà tưởng niệm Tôn Trung Sơn, cứ mỗi giờ sẽ có bốn lần phát luân phiên các ca khúc góp mặt trong "Đêm nhạc đếm ngược đón năm mới" sắp diễn ra.
-
-==Anh Phùng // Hành khách== Khi nghe thấy thì cảm giác như sắp đến giao thừa rồi vì thực ra tôi cũng đang chuẩn bị về nơi khác để đón giao thừa.
-
-Trong khi hành khách sớm cảm nhận không khí đón năm 2026, một đợt không khí lạnh lục địa mới cũng sắp tràn về. Từ tối ngày 31, độ ẩm tăng lên khiến khu vực phía Bắc và nửa phía Đông chuyển mưa, trong khi nửa phía Tây có mây thấp và sương mù. Từ khuya giao thừa đến rạng sáng Tết Dương lịch, khối không khí lạnh sẽ tràn xuống phía Nam, khiến thời tiết khu vực phía Bắc và phía Đông Đài Loan trời rét ẩm, còn Trung và Nam bộ cũng chuyển mát rõ rệt.
-
-==Trưởng phòng Lâm Bách Đông // Trung tâm Dự báo thuộc Sở Khí tượng Trung ương== Sáng sớm ngày 1 tháng 1 (khu vực phía Bắc và Đông Bắc) có lẽ chỉ còn khoảng 15 đến 16 độ đến tối tình trạng giảm nhiệt nói chung sẽ còn rõ rệt hơn nữa nhiệt độ thấp nhất sẽ rơi vào khoảng 13 đến 14 độ.
-
-Theo Sở Khí tượng, trong ngày Tết Dương lịch, miền Bắc và Đông Bắc có mưa nên tầm nhìn bị hạn chế. Trong khi đó, tại các vùng núi Trung và Nam bộ, xác suất đón tia nắng bình minh đầu tiên của năm mới sẽ cao hơn. Ngoài ra, trong kỳ nghỉ Tết Dương lịch, các vùng núi cao trên 3.000 mét có thể xuất hiện hiện tượng băng giá và tuyết rơi rải rác.

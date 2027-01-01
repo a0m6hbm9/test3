@@ -1,4 +1,14 @@
-### Trump revives anti-communist Cold War law to
+### US raises tariffs on Canadian vehicles, auto parts
+
+*2027-01-01 08:37*
+
+Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, saying the tariff hike violates a trade agreement.
+
+標籤：News
+
+
+---
+### Trump revives anti-communist Cold War law
 
 *2027-01-01 06:10*
 
@@ -183,16 +193,6 @@ A tour bus plunged some 50 meters into a ravine on the Erzurum-Tortum highway in
 *2026-12-31 08:22*
 
 The bill keeping Chinese cars out of the US market, supported by the US automotive industry, received large bipartisan support. China criticized the move and said it would defend its interests.
-
-標籤：News
-
-
----
-### New Year's Eve live: World ushers in 2027
-
-*2026-12-31 07:40*
-
-DW has all the updates as the world celebrates the end of 2026 and looks forward to 2027. Stay with us for more as we ring out the old and ring in the new.
 
 標籤：News
 

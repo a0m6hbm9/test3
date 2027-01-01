@@ -1,3 +1,43 @@
+### PM praises 'terrific' Pat Cummins for 68-minute sandpaper press conference
+
+*2027-01-01 08:50*
+
+Anthony Albanese has praised Pat Cummins's handling of the ball-tampering furore, with the prime minister labelling his 68-minute press conference as "extraordinary" and his leadership "terrific".
+
+標籤：Cricket、Sport
+
+
+---
+### Police investigate hospital 'incident' that left nine staff members unwell
+
+*2027-01-01 08:30｜Thomas Kelsall*
+
+SA Health says it has supplied items to police for forensic testing after an incident at Mount Barker Hospital last month left nine staff members unwell.
+
+標籤：Health
+
+
+---
+### Carlton legend Rod Ashman dies aged 72
+
+*2027-01-01 08:29*
+
+Dual-premiership winner Dean Rodney Ashman, known as Rod, has died aged 72.
+
+標籤：AFL、Sport、Australian Rules Football
+
+
+---
+### Alex de Minaur begins 2027 against Argentine in Brisbane
+
+*2027-01-01 08:20*
+
+Alex de Minaur will launch his revamped Australian Open campaign against Argentina's Thiago Agustin Tirante at the Brisbane International.
+
+標籤：Tennis、Sport
+
+
+---
 ### India's heaviest snowfall in decades claims 65 lives in Kashmir
 
 *2027-01-01 07:47｜Libby Hogan and Bhat Burhan*
@@ -118,7 +158,7 @@ More than 500 people entered the raffle to win one of the first 100 coins presse
 
 
 ---
-### Data stolen from mycar, Peter Alexander and Smiggle in latest cyber breaches
+### Data stolen as cyber breaches impact mycar, Peter Alexander and Smiggle
 
 *2027-01-01 04:01｜Andrew Thorpe*
 
@@ -205,41 +245,3 @@ Police charge a 72-year-old man who was filmed allegedly overtaking a police car
 Meet Amanda Loader, the Central Queensland cattlewoman who is taking her passion for working dogs from the paddock to the TV screen as one of the contestants in the fifth season of ABC's Muster Dogs.
 
 標籤：Reality TV、Agriculture、Livestock Farming、Human Interest、ABC
-
-
----
-### Police renew plea for information over suspected 1990 gay hate murder
-
-*2027-01-01 01:23｜Giselle Wakatama*
-
-It was on this day, 37 years ago, that 16-year-old Michael Swaczak went missing. His body was found in bushland two weeks later, but his death has never been solved.
-
-標籤：Homicide、LGBTQIA+、Missing Person、Discrimination
-
-
----
-### Man charged over alleged New Year's assault at Devonport
-
-*2027-01-01 00:21｜Jano Gibson*
-
-A man has been charged after another man was allegedly assaulted in one of several incidents under investigation after a night of revelry on New Year's Eve.
-
-
----
-### Victorian authorities to investigate Jarman Impey's death on Murray River
-
-*2027-01-01 00:10｜Max Walden*
-
-The 31-year-old Hawthorn Football Club player died after his boat capsized on Monday on the Murray River near Moama.
-
-標籤：AFL、Accidents and Emergency Incidents
-
-
----
-### Volunteers love helping others as community garden produces $75k of food
-
-*2027-01-01 00:01｜Jacqueline Lynch*
-
-At this community garden in WA, every carrot volunteers pull from the ground will end up on the plate of someone who needs it
-
-標籤：Gardening、Human Interest、Charities

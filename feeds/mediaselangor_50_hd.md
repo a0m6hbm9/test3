@@ -1,3 +1,237 @@
+### 巴生蒲种商家违反价格及磅秤法 执法人员开5张罚单
+
+*2027-01-01 09:27｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/a7ddd2c09c926f49947e4002139fe664.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴生蒲种商家违反价格及磅秤法 执法人员开5张罚单</em></p>
+
+（莎阿南1日讯）雪兰莪州国内贸易及生活成本部（内贸部）执法人员昨日在巴生及蒲种一带检查商铺的标价及秤后，针对商家违反价格管制及磅秤相关法令的行为，开出5张罚单。
+
+雪州内贸部发文告指出，执法人员是根据民众通过该部门投诉系统提交的举报，展开上述检查行动。
+
+当局表示，相关罚单分别援引2011年价格管制及反暴利法令及1972年磅秤及衡量法令 开出。
+
+除了检查商家是否遵守价格规定及使用符合标准的秤具，执法人员也检查销售汽车引擎油的商店，确保相关产品具备SIRIM认证及标签标识。
+
+这项检查是依据2024年贸易说明（汽车引擎油认证及标记）条例展开。
+
+雪州内贸部指出，执法行动旨在确保商家遵守相关法律规定，同时保护消费者免受违规商业行为侵害。
+
+標籤：内贸部、磅秤、巴生、蒲种
+
+
+---
+### 新年立志别只靠一时热情 纪律与坚持才是关键
+
+*2027-01-01 09:07｜Aida Nyan*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/467abd9acb9fa17949dd80a40d9260cf.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年立志别只靠一时热情 纪律与坚持才是关键</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/a8e1c079d68ef212fd615b41123644a1.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/8f4897ea345158184db6bd3ae20e3d57.png?w=1200&ssl=1&quality=75"></div>
+
+（莎阿南1日讯）迎接新一年，辅导员提醒民众，不要再拿自己的生活与他人的成就比较，而应专注于个人成长，按照自己的步伐迈向目标。
+
+雪兰莪州辅导中心辅导员努鲁苏海达阿曼指出，每个人都有不同的人生历程，因此不应以年龄或他人的成就作为衡量个人成功的标准。
+
+她说，尤其通过社交媒体比较生活，容易让人产生自卑、落后于人的感觉，甚至认为自己是失败者。
+
+“每个人都有不同的人生时间表，即使年龄相同，人生经历也不一样，成功并没有一个必须在特定年龄达到的标准。
+
+“我们应该按照自己的步伐走人生道路，学习感恩，而不是总觉得别人比自己成功。”
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/6b8b02b430efb433acdc665c59a79f2f.jpg?w=1200&ssl=1&quality=75"></div>
+
+努鲁苏海达指出，社交媒体上的分享通常只呈现一个人生活中美好的一面，例如找到新工作、结婚、买房或出国旅游。
+
+然而，外界并不了解当事人背后经历的挑战与付出，而一个人的幸福也不能单凭物质财富来衡量。
+
+因此，她建议民众学会肯定自己的每一项成就，即使只是微小进步，也应给予自己鼓励，同时培养关注正面成长，而非一味放大自身不足的习惯。
+
+她也鼓励民众为社交媒体使用设定界限，减少接触容易引发负面比较的内容。
+
+“减少观看那些展示财富与成功的内容，因为看得越多，可能越觉得自己不够好、不够成功。这就是所谓的数码界限（digital boundaries）。
+
+“我们可以选择接触有益及带来启发的内容，这也有助于支持情绪及心理健康。”
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/743e4a74adf52970b66143aacb406f8b.jpg?w=1200&ssl=1&quality=75"></div>
+
+谈及迎接新年时重新调整情绪（emotional reset）的重要性，她指出，这有助于人们放下过去一年累积的情绪负担，以更好的状态开启人生新阶段。
+
+她说，一年来经历的正面与负面事件，都可能对一个人的情绪及思维留下影响。若无法妥善处理情绪，失望、焦虑及悲伤等感受可能持续延伸至新一年，影响个人重新调整状态。
+
+“如果没有重新整理情绪，过去一年令人失望、担忧及悲伤的事情，就可能一直跟着我们，让我们难以消化这些经历，也无法重新调整自己。”
+
+她认为，个人首先必须学会与过去的经历和解，承认并接纳自己的感受，而不是强迫自己时刻保持积极。
+
+她指出，当一个人感到失望、疲惫或悲伤时，应该承认自己的状态，并给予自己休息的空间，而非勉强自己表现得正面。
+
+此外，面对错误或失败时，也不应不断责备自己，而应借此反思，从中找出值得学习的地方，以及未来可以采取哪些行动改善情况。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/253eec182423a7bae6c386b5a1654834.png?w=1200&ssl=1&quality=75"></div>
+
+在制定新年目标方面，努鲁苏海达指出，许多人在初期无法坚持目标，主要是过度依赖一时的情绪与热情，却缺乏建立新习惯所需的纪律及持续性。
+
+“我们经常听到有人立志新年要减肥，但每次都从第一天重新开始。每天目标失败后，又重新从第一天开始，直到最后甚至忘记自己原本立下的目标。”
+
+她说，目标过于庞大或不切实际，也会让人难以持续努力，最终半途而废。
+
+因此，她建议民众设定明确、具体且可以衡量的目标，同时制定相应计划及执行步骤，让自己能够循序渐进地实现目标。
+
+她强调，个人成长不应只根据最终结果来判断成功或失败，而应更加重视实现目标过程中的努力及坚持。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/c72fc90da55dff9099597b17dded2252.png?w=1200&ssl=1&quality=75"></div>
+
+另一方面，她也建议民众通过一些简单的日常习惯，照顾情绪健康及心理状态，避免过度疲劳，甚至出现身心耗竭（burnout）。
+
+这些习惯包括每天抽出少许时间检查自己的情绪、确保获得足够休息，以及在睡前进行简单的日常反思。
+
+“每天花两三分钟检查自己今天是否比昨天更好，也能帮助我们了解自身状况及情绪。不要等到自己累坏了才休息，否则可能导致情绪失控。”
+
+她补充，每一项成就即使在别人眼中微不足道，对个人而言仍然具有意义，因此应该肯定自己的努力，而不是以别人的生活作为衡量成功的标准。
+
+“不要因为无法实现自己向往的事情，就太快认定自己是一个失败者。
+
+“有时候，我们太专注于观察别人如何不断向前迈进，以致忘了自己其实也正在前进，也正经历个人成长的过程。”
+
+標籤：辅导员、2027年
+
+
+---
+### 安邦工地发现3个黑斑蚊滋生容器 市议会开出3张罚单
+
+*2027-01-01 08:47｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/6b096131f49941002f58075d3db0ff2b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>安邦工地发现3个黑斑蚊滋生容器 市议会开出3张罚单</em></p>
+
+（莎阿南1日讯）安邦再也市议会（MPAJ）前天在安邦班登美华花园一处建筑工地展开检查时，发现3个容器有黑斑蚊滋生迹象，随后开出3张罚单。
+
+安邦再也市议会发文告指出，这项行动由市议会城市服务及卫生组展开，旨在确保当地环境卫生、公共卫生安全，以及建筑发展项目符合技术规定。
+
+当局指出，市议会援引1976年地方政府法令（第171号法令）第74条文，针对发现黑斑蚊滋生容器的情况开出罚单。
+
+检查工作也包括展开“搜寻与消灭”（Search and Destroy，S&D）行动，清除黑斑蚊滋生地点，并监督环境污染情况。
+
+市议会通过脸书发文指出，检查期间并未发现狗只活动、环境污染或污水排入公共排水沟的情况。
+
+当局也向发展商提供有关预防骨痛热症的健康教育与劝告，并指示对方定期展开清洁及骨痛热症防控工作。
+
+此外，市议会也检查工地的回收设施、卫生告示牌及排水系统，确保工地管理不会对周边环境造成负面影响。
+
+另一方面，根据雪兰莪州卫生局（JKNS）报告，截至2026年第48个流行病学周（12月5日），雪州累计通报3万7414宗骨痛热症病例，较去年同期的2万1550宗增加73.6%。
+
+安邦再也市议会表示，未来将继续加强建筑工地监督，确保业者遵守环境卫生、公共卫生及环境永续管理规定。
+
+標籤：MPAJ、黑斑蚊、孑孓
+
+
+---
+### 云顶返亚罗士打旅游巴士翻覆 女子抛出车外身亡
+
+*2027-01-01 08:36｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/8fb8031ca09b8add78e2eb111e9c3c75.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>云顶返亚罗士打旅游巴士翻覆 女子抛出车外身亡</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/874787ea26098f72a873b5bbd4c804a3.jpg?w=1200&ssl=1&quality=75"></div>
+
+（莎阿南1日讯）一辆旅游巴士今日在巴冬加里-云顶高原的道路失控翻覆，一名印尼籍女乘客被抛出车外，当场死亡。
+
+雪州消拯局于上午11时06分接获紧急投报，救援队伍于上午11时44分抵达事故现场。
+
+雪州消拯局行动副主任阿斯鲁里扎指出，这起事故涉及27人，包括巴士司机。
+
+他说，涉事者包括6名成年男子、17名成年女子及4名儿童。
+
+“一名印尼籍成年女子被抛出车外，卫生部医护人员在现场证实她已经死亡。”
+
+这次救援行动由新古毛消拯局9名消拯人员负责，并获得云顶消拯局支援。救援队伍出动一辆消防救援车（FRT）及一辆四轮驱动车赶往现场。
+
+根据初步资料，涉事巴士相信当时正从云顶高原驶往亚罗士打。
+
+死者遗体随后被送往新古毛医院，以进行进一步处理。
+
+標籤：云顶、旅游巴士、车祸、消拯局
+
+
+---
+### 雪州6县料迎雷雨及强风　巴生八打灵等地区受影响
+
+*2027-01-01 08:27｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2022/05/93db1b861ba905e5a21605f6769cb216.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪州6县料迎雷雨及强风 巴生八打灵等地区受影响</em></p>
+
+（莎阿南1日讯）马来西亚气象局预测，雪州6个县，包括巴生、八打灵、瓜拉冷岳、雪邦、鹅唛及瓜拉雪兰莪，将出现雷雨及强风天气，预警有效至今日傍晚6时。
+
+气象局通过脸书发文指出，吉隆坡及布城也预计出现类似天气，其他受影响地区包括吉打、槟城、霹雳、登嘉楼、彭亨、森美兰、柔佛、砂拉越及沙巴部分县区。
+
+当局指出，当气象迹象显示雷暴即将发生或预计持续超过一小时，且降雨强度超过每小时20毫米时，便会发布雷暴警报。
+
+雷暴警报属于短期天气预警，每次发布的有效期限为6小时。
+
+气象局提醒民众，可浏览、关注官方社交媒体，或下载myCuaca应用程式，以获取最新及准确的天气资讯。
+
+標籤：天气预报、气象局
+
+
+---
+### 确保游客分布更均衡 旅游部推广非传统热门目的地
+
+*2027-01-01 08:15｜马新社*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/10/03904cae8a6fc4b10ea5dc9c7abbb278.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>确保游客分布更均衡 旅游部推广非传统热门目的地</em></p>
+
+（雪邦1日讯）旅游、艺术及文化部副秘书长（旅游）蔡春华说，为确保全国各地的游客分布更均衡，大马旅游促进局正加紧宣传吉隆坡、槟城、马六甲及浮罗交怡以外的旅游目的地。
+
+他今日出席大马旅游促进局配合2027年元旦在全国同步举办的国际游客迎宾活动后对马新社说，这方面的举措包括在全国12个选定地点举办国际游客迎宾活动，以介绍沙巴、砂拉越、东海岸及柔佛等地的各类旅游景点。
+
+今日在全国同步举行的迎宾活动，标志着2026至2027年大马旅游年宣传活动迈入第二年，主场活动在吉隆坡国际机场第一航站举行，蔡春华则是在隆机场第二航站出席活动。
+
+大马旅游促进局指出，配合这项元旦迎宾活动，隆机场第二航站迎来29趟载有4640名乘客的国际航班。
+
+蔡春华说，该局也鼓励善用包机特别奖掖，方便国际游客直飞选定的旅游目的地，无需仅依赖隆机场第一及第二航站入境我国。
+
+该局也推出2027年活动日历，汇集全国逾300项涵盖艺术、文化、文物及旅游的项目与活动，包括缤纷大马、Rain Rave水上音乐节、大马文化节及浮罗交怡国际海事及航空展（LIMA）。
+
+蔡春华对我国2027年旅游业前景感到乐观，并指出政府持续支持及拨款推动2026至2027年大马旅游年，让大马旅游促进局得以继续在国际上展开宣传。
+
+他补充，连续两年举办大马旅游年，让我国有机会进一步向国际社会展示丰富的文化遗产、独特的美食及多元化的旅游产品。
+
+標籤：旅游、游客、旅游局
+
+
+---
+### 大马迎来独立70周年 安华吁各族团结一心
+
+*2027-01-01 08:06｜马新社*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/7dd48395541d56a0b15554a45976f08f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大马迎来独立70周年 安华吁各族团结一心</em></p>
+
+（吉隆坡1日讯）配合我国今年迎来独立70周年，首相拿督斯里安华呼吁国人在迈入2027年之际，团结一致、巩固共识及齐心协力。
+
+安华今日在官方脸书发布视频说，当代人肩负着重任，以便为后代留下一个更美好的国家。
+
+“今天，我们怀着新的决心与希望迈入2027年，挚爱的祖国也即将迎来独立70周年。
+
+“70年来，我们共同奋斗、不惧牺牲、团结一心。如今，我们肩负着为下一代留下一个更美好马来西亚的重任。”
+
+安华也在视频中回顾我国独立的历史性时刻，并强调当年不同种族及宗教信仰的人民团结一心。
+
+“1957年8月31日，在这个意义非凡的日子，祖国迎来新的曙光。人民从乡村、内陆、城市及小镇成群结队而来。
+
+“他们来自不同种族，信奉不同宗教，却步伐一致的走向吉隆坡默迪卡体育场。正是这一代人，在仍动荡不安的年代，建构我们挚爱的国家。”
+
+他也谈及对下一代的愿景，以及必须继续坚守的团结精神。
+
+“我们的下一代将朝气蓬勃、学识渊博，而我们也将在历史长河中满怀美好与自豪，因为云彩绚丽，彩虹更为壮阔，我们自身的面貌与内在品格，构筑民族生存与独立的根基，且始终乐于学习、理解，并努力共同生活。”
+
+安华在视频献词的结尾，呼吁全民继续挺身捍卫国家团结。
+
+“因此，各位同胞和大马之子，奋起吧！团结一致、巩固共识、齐心协力。我们只有一个祖国，那就是马来西亚。”
+
+標籤：安华、2027年、元旦、独立
+
+
+---
 ### 阿米鲁丁：煤炭山WTE计划须通过环评 才决定是否推进
 
 *2027-01-01 07:53｜Norrasyidah Arshad*
@@ -20,7 +254,7 @@
 
 阿米鲁丁今日在莎阿南Aneka Walk出席 一项活动 时，向媒体这么表示。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/419cde3d334cf69fa4fac593373139a0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2F419cde3d334cf69fa4fac593373139a0.jpg&q=75"></div>
 
 他说，而揽废料转能源厂也有助减少垃圾填埋场的土地需求，让相关土地能够转作其他用途，包括住宅、房屋发展及农业活动。
 
@@ -294,7 +528,7 @@ A组学校将于1月10日开始发放，B组学校则于1月11日发放。
 
 阿米鲁丁今日为清晨5公里跑步活动主持开幕后，向媒体这么表示。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/419cde3d334cf69fa4fac593373139a0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2F419cde3d334cf69fa4fac593373139a0.jpg&q=75"></div>
 
 另一方面，歌手兼演员阿里夫沙达指出，通过这类活动迎接2027年新年，让年轻人有机会以积极且有益的方式展开新一年。
 
@@ -452,7 +686,7 @@ A组学校将于1月10日开始发放，B组学校则于1月11日发放。
 
 *2027-01-01 03:39｜Norrasyidah Arshad*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/419cde3d334cf69fa4fac593373139a0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>安华已呈雪州新大臣人选 阿米鲁丁：待苏丹御准</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2F419cde3d334cf69fa4fac593373139a0.jpg&q=75"></div><p align="center"><em>安华已呈雪州新大臣人选 阿米鲁丁：待苏丹御准</em></p>
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/cf228facfb5102f07c4a1a00a493f5a7.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -554,7 +788,7 @@ A组学校将于1月10日开始发放，B组学校则于1月11日发放。
 
 *2027-01-01 02:38｜马新社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff2af64e478653bedbaf3662ea661b54b.jpg&q=75"></div><p align="center"><em>明年聚焦改善民生增收入 安华：致力完成体制改革</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f2af64e478653bedbaf3662ea661b54b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>明年聚焦改善民生增收入 安华：致力完成体制改革</em></p>
 
 （吉隆坡31日讯）首相拿督斯里安华指出，提升人民的生活水平、增加人民收入，以及完成体制改革议程，将成为昌明政府在明年及往后的首要任务之一。
 
@@ -582,7 +816,7 @@ A组学校将于1月10日开始发放，B组学校则于1月11日发放。
 
 *2027-01-01 02:19｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2Ff99c2966fc69a5282ddc7b893fcaacda.jpg&q=75"></div><p align="center"><em>全马800万人 1月8日起领每月慈悯基本援助金</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/f99c2966fc69a5282ddc7b893fcaacda.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>全马800万人 1月8日起领每月慈悯基本援助金</em></p>
 
 （莎阿南1日讯）约800万名符合资格的大马人民，将从今年1月8日起分阶段领取2027年每月慈悯基本援助金（SARA Bulanan），每月援助金额介于50至250令吉。
 
@@ -609,60 +843,6 @@ A组学校将于1月10日开始发放，B组学校则于1月11日发放。
 其中，2026年每月慈悯基本援助金共有838万名受惠者使用，占受惠人数的98%，累计购物金额达78亿2000万令吉。至于全民慈悯基本援助金，则有2147万名人民受惠，占总人数的96%，累计购物金额达到20亿8000万令吉。
 
 標籤：SARA、慈悯基本援助金、财政部
-
-
----
-### 沙白安南县今年无水灾热点 县议会维修10处损坏沟渠防洪
-
-*2027-01-01 02:00｜Nadhirah Fattah*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F8918e871738e2d6546727b969aca9d2f.jpg&q=75"></div><p align="center"><em>沙白安南县今年无水灾热点 县议会维修10处损坏沟渠防洪</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F50134bc9cc4fcc7f93958b3a8d9700d9.jpg&q=75"></div>
-
-（沙白安南1日讯）根据水利灌溉局（JPS）的记录，沙白安南县在2026年没有被列为水灾热点的地区。
-
-沙白安南县议会（MDSB）将持续加强监督及维护排水系统，以降低水灾风险。
-
-沙白安南县议会主席阿瓦鲁丁指出，尽管县内有11个水灾风险区，但截至目前，并没有任何地区被列为水灾热点。
-
-“值得庆幸的是，沙白安南没有水灾热点。我们有11个水灾风险区，但没有水灾热点。”
-
-“不过，这并不意味着我们没有做好防灾准备。今年，州政府已通过水利灌溉局批准多项工程，以解决水灾风险区的水患问题。”
-
-他接受《雪州媒体》访问时指出，其中一项工程是耗资170万令吉，在23里（Batu 23）展开海堤加固工程，以解决当地过去经常面对的海水倒灌问题。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7e36c99400f255babca4199860b9307a.jpg&q=75"></div>
-
-有关海堤加固工程已于2026年5月竣工，并在同年11月的大涨潮期间，成功阻挡海水溢入。
-
-加高至4米的海堤，也为过去经常遭受水灾侵袭的住宅区提供保护。
-
-此外，水利灌溉局也耗资不到200万令吉，在乌暹港口（Bagan Nakhoda Omar）兴建防洪墙，有效缓解当地涨潮期间发生的水患问题。
-
-阿瓦鲁丁指出，过去每逢涨潮，当地居民经常面对水灾威胁，甚至被迫将车辆移往地势较高的地区。
-
-“过去乌暹港口确实经常发生水灾，尤其是在涨潮期间。如今，随着水利灌溉局兴建防洪墙，相关问题已获得解决。”
-
-他说，以往发生水灾时，渔村居民及靠近海边的商店业者，甚至必须暂时到地势较高的居民住家避灾，如今情况已有明显改善。
-
-阿瓦鲁丁强调，沙白安南是雪州及巴生谷重要的农业地区之一，主要通过稻米种植、农业及渔业生产，为当地粮食供应作出贡献，因此防洪措施尤为重要。
-
-他说，即使稻田仅遭洪水淹没3天，也可能影响农作物产量，进而冲击粮食供应。
-
-与此同时，县议会也持续确保管辖范围内的排水系统获得妥善维护，一旦发现沟渠损坏或影响水流的情况，便会安排维修。
-
-他透露，县议会今年通过州政府及联邦政府拨款，已在市镇及住宅花园的10个地点展开损坏沟渠维修工程。
-
-阿瓦鲁丁指出，县议会也与达鲁益山垃圾管理公司（KDEBWM）保持合作，通过定期会议，鉴定破裂、损坏或堵塞的沟渠，避免排水受阻。
-
-“我们每个月都会与KDEBWM讨论，检查是否有沟渠破裂、损坏或阻碍水流的情况，并通报相关问题，以便采取维修行动。”
-
-他说，若发现沟渠因垃圾堆积而堵塞，县议会将与KDEBWM合作展开清理工作，并定期动用机械设备疏通沟渠，防止问题重演。
-
-除了KDEBWM，沙白安南县议会也与水利灌溉局保持密切合作，共同处理县内排水系统相关问题。
-
-標籤：水利灌溉局、MDSB、水灾风险
 
 
 ---
@@ -774,40 +954,6 @@ A组学校将于1月10日开始发放，B组学校则于1月11日发放。
 
 
 ---
-### 雪州精明巴士乘客注意！今日起须使用NINE扫描二维码
-
-*2027-01-01 01:00｜雪兰莪媒体团队*
-
-雪州精明巴士（Bas Smart Selangor）乘客从今日起，必须使用NINE应用程式扫描二维码，以通过“扫码乘车”（Scan To Ride，STR）服务记录行程及支付车资。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fwp-content%2Fuploads%2F2020%2F06%2FCovid-19-Selangor-Pelitup-Muka.jpg&q=75"></div><p align="center"><em>雪州精明巴士乘客注意！今日起须使用NINE扫描二维码</em></p>
-
-（莎阿南1日讯）雪兰莪州精明巴士（Bas Smart Selangor）乘客从今日起，必须使用NINE应用程式扫描二维码，以通过“扫码乘车”（Scan To Ride，STR）服务记录行程及支付车资。
-
-Rantaian Mesra私人有限公司（RMSB）通过在Instagram发布的贴文指出，NINE将取代CEPat，成为所有STR交易的指定平台。
-
-该公司表示，马来西亚公民仍可免费乘搭 雪州精明巴士 ，非马来西亚公民则须使用同一应用程式扫描二维码支付车资。
-
-根据NINE官方网站说明，乘客每次上车时都必须扫描二维码，以确保行程获得正确记录。
-
-乘客须先通过应用程式注册账户，并启用电子钱包（e-wallet），同时开启手机GPS定位服务，才能使用STR服务。
-
-非马来西亚公民的车资统一为每趟90仙，不论乘搭距离或目的地。
-
-NINE提醒乘客，付款前必须确保电子钱包已经启用，并拥有足够余额；马来西亚公民则无需为免费行程准备电子钱包余额。
-
-有需要协助的乘客，可拨打NINE客服热线03-7622 2519或 电邮 。
-
-NINE应用程式可通过谷歌Play Store、华为AppGallery及Apple App Store下载。
-
-据了解，NINE是雪州官方一站式数码超级应用程式，由雪州大臣机构（MBI Selangor）开发，旨在逐步取代包括CEPat在内的独立数码平台。
-
-公众可浏览 NINE官方网站 ，了解更多有关STR服务的详情。
-
-標籤：雪州精明巴士、NINE应用程序、乘客
-
-
----
 ### 安华：巫统部长照常履职 扎希不在其中
 
 *2027-01-01 00:38｜雪兰莪媒体团队*
@@ -906,163 +1052,91 @@ NINE应用程式可通过谷歌Play Store、华为AppGallery及Apple App Store�
 
 
 ---
-### 加尤马当垃圾场火灾第16天 社区消防队4人助灭火
+### 沙白安南县今年无水灾热点 县议会维修10处损坏沟渠防洪
 
-*2026-12-31 10:17｜马新社*
+*2027-01-01 02:00｜Nadhirah Fattah*
 
-沙巴打里卜加尤马当垃圾填埋场火灾进入第16天，仍有约1.3公顷区域燃烧，甘榜丹容亚路社区消防队4名队员受派协助灭火，当局肯定其贡献。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F8918e871738e2d6546727b969aca9d2f.jpg&q=75"></div><p align="center"><em>沙白安南县今年无水灾热点 县议会维修10处损坏沟渠防洪</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4b5b6a8961452c86594b3d362056a1c0.jpg&q=75"></div><p align="center"><em>加尤马当垃圾场火灾第16天 社区消防队4人助灭火</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F50134bc9cc4fcc7f93958b3a8d9700d9.jpg&q=75"></div>
 
-（亚庇31日讯）沙巴打里卜（Telipok）、加尤马当（Kayu Madang）垃圾填埋场火灾截至第16天，来自甘榜丹容亚路社区消防队的4名队员受派参与协助灭火行动。
+（沙白安南1日讯）根据水利灌溉局（JPS）的记录，沙白安南县在2026年没有被列为水灾热点的地区。
 
-沙巴消防局总部今日发文披露，该社区消防队已积极投入灭火工作，协助正规消防队伍控制火势，体现社区消防力量与消防局之间紧密合作的精神。
+沙白安南县议会（MDSB）将持续加强监督及维护排水系统，以降低水灾风险。
 
-甘榜丹容亚路社区消防队过去也曾在救火行动中表现出色；例如今年8月，当地发生火灾时，该队迅速作出反应，在消防局人员抵达前及时控制初起火势，防止火势进一步扩散，避免大范围房屋被烧毁，成功展开抢救工作。
+沙白安南县议会主席阿瓦鲁丁指出，尽管县内有11个水灾风险区，但截至目前，并没有任何地区被列为水灾热点。
 
-当局在文告中感谢甘榜丹容亚路社区消防队积极参与、付出与配合，并肯定该队在此次灭火行动中所作出的贡献。
+“值得庆幸的是，沙白安南没有水灾热点。我们有11个水灾风险区，但没有水灾热点。”
 
-卡尤马当垃圾填埋场总面积达16.6公顷，当局根据第一区域、第二阶段区域及第三阶段区域的受灾面积展开灭火行动。
+“不过，这并不意味着我们没有做好防灾准备。今年，州政府已通过水利灌溉局批准多项工程，以解决水灾风险区的水患问题。”
 
-截至今日进入第16天，仍有约1.3公顷区域持续燃烧，消防及相关单位正积极进行挖掘、覆土及灌水等灭火工作。
+他接受《雪州媒体》访问时指出，其中一项工程是耗资170万令吉，在23里（Batu 23）展开海堤加固工程，以解决当地过去经常面对的海水倒灌问题。
 
-这起灾情于12月16日接获火灾通报，截至目前已有8.9公顷区域受到大火影响。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7e36c99400f255babca4199860b9307a.jpg&q=75"></div>
 
-標籤：垃圾场、火灾、沙巴
+有关海堤加固工程已于2026年5月竣工，并在同年11月的大涨潮期间，成功阻挡海水溢入。
 
+加高至4米的海堤，也为过去经常遭受水灾侵袭的住宅区提供保护。
 
----
-### 未授权网银交易造成资金损失 财长：若系统漏洞用户可获赔
+此外，水利灌溉局也耗资不到200万令吉，在乌暹港口（Bagan Nakhoda Omar）兴建防洪墙，有效缓解当地涨潮期间发生的水患问题。
 
-*2026-12-31 09:08｜马新社*
+阿瓦鲁丁指出，过去每逢涨潮，当地居民经常面对水灾威胁，甚至被迫将车辆移往地势较高的地区。
 
-财政部长丹斯里佐汉马末指出，若未经授权的网上银行交易导致资金损失，且证实完全源于银行安全系统漏洞，用户有权获得银行赔偿。
+“过去乌暹港口确实经常发生水灾，尤其是在涨潮期间。如今，随着水利灌溉局兴建防洪墙，相关问题已获得解决。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F06%2Fc9c4725f65d63bedfc6d9f921f580dc7.jpg&q=75"></div><p align="center"><em>未授权网银交易造成资金损失 财长：若系统漏洞用户可获赔</em></p>
+他说，以往发生水灾时，渔村居民及靠近海边的商店业者，甚至必须暂时到地势较高的居民住家避灾，如今情况已有明显改善。
 
-（吉隆坡31日讯）若未经授权的网上银行交易导致资金损失，且证实完全源于银行安全系统漏洞，用户有权获得银行赔偿。
+阿瓦鲁丁强调，沙白安南是雪州及巴生谷重要的农业地区之一，主要通过稻米种植、农业及渔业生产，为当地粮食供应作出贡献，因此防洪措施尤为重要。
 
-财政部长丹斯里佐汉马末指出，这符合国家银行的规定，并强调保障人民存款、投资及个人资料安全是政府的首要任务。
+他说，即使稻田仅遭洪水淹没3天，也可能影响农作物产量，进而冲击粮食供应。
 
-他周三在媒体总编辑出席的金融领域网络安全汇报会上说：“大马金融体系依然稳健且具韧性。”
+与此同时，县议会也持续确保管辖范围内的排水系统获得妥善维护，一旦发现沟渠损坏或影响水流的情况，便会安排维修。
 
-“当局已采取防范措施加强网络安全，同时提供其他银行服务管道，以尽量减少对人民及商家日常财务交易的干扰。”
+他透露，县议会今年通过州政府及联邦政府拨款，已在市镇及住宅花园的10个地点展开损坏沟渠维修工程。
 
-標籤：佐汉马末、网银、漏洞
+阿瓦鲁丁指出，县议会也与达鲁益山垃圾管理公司（KDEBWM）保持合作，通过定期会议，鉴定破裂、损坏或堵塞的沟渠，避免排水受阻。
 
+“我们每个月都会与KDEBWM讨论，检查是否有沟渠破裂、损坏或阻碍水流的情况，并通报相关问题，以便采取维修行动。”
 
----
-### 椰子保龄球麻袋木屐赛跑 沙白重现乡村儿时乐趣
+他说，若发现沟渠因垃圾堆积而堵塞，县议会将与KDEBWM合作展开清理工作，并定期动用机械设备疏通沟渠，防止问题重演。
 
-*2026-12-31 09:00｜Nadhirah Fattah*
+除了KDEBWM，沙白安南县议会也与水利灌溉局保持密切合作，共同处理县内排水系统相关问题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F00f8195a580c1bfdf63cfe1afe2d759c.jpg&q=75"></div><p align="center"><em>椰子保龄球麻袋木屐赛跑 沙白重现乡村儿时乐趣</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F293291da54deed710defe0873ef4f3f7.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F600dc8f95180640ce3796f241fc988b9.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F0d09853caf7fc74e0c0108380b59c9a3.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb4e5cbdc002a5b66d00f20a50525d6f2.jpg&q=75"></div>
-
-（沙白安南31日讯）椰子保龄球、麻袋赛跑、巨型木屐赛跑等传统民间游戏，在2026年永续乡村嘉年华（Karnival Desa Lestari 2026）上重现，让逐渐被遗忘的传统游戏再次走入民众视野。
-
-这项由沙白安南县议会（MDSB）主办的嘉年华，从12月29日起一连3天，在乌暹港口（Bagan Nakhoda Omar）斯里拿督礼堂广场举行，除了推广传统游戏，也鼓励社区积极参与环境永续活动。
-
-活动获得雪兰莪州政府支持，并通过2026年生物多样性保护生态财政转移计划（EFT）推动，内容涵盖植树、环保意识宣传、资源回收及跑步活动等。
-
-沙白安南县议会主席阿瓦鲁丁指出，嘉年华特地融入传统民间运动，旨在重新向民众介绍昔日甘榜游戏，让年轻一代有机会认识及传承地方文化。
-
-“沙白安南以传统甘榜及丰富的文化遗产闻名，因此我们特别在永续乡村嘉年华中加入民间运动项目。”
-
-他说，活动包括椰子保龄球、木屐赛跑、麻袋赛跑等多项如今已较少见的传统游戏，希望借此唤起民众的童年回忆。
-
-他接受《雪兰莪媒体》访问时指出，其中一项重点活动是“2026年沙白安南传统游戏节”，让民众体验麻袋赛跑、椰子保龄球、巨型木屐赛跑及跳格子等传统游戏。
-
-阿瓦鲁丁表示，这些活动不仅让成年人重温童年乐趣，也希望将甘榜传统文化延续至下一代。
-
-“过去我们也曾举办以传统民间运动为主题的活动，让大家回忆小时候玩过的游戏，同时延续甘榜传统。”
-
-此外，嘉年华也为乡村居民提供与家人共度欢乐时光的机会，其中永续乡村跑步活动更吸引超过500人参与。
-
-阿瓦鲁丁指出，县议会未来将继续扩大社区参与，包括邀请残障人士、乡长、村长及当地居民参与各项活动，促进社区交流与凝聚力。
-
-生物多样性保护生态财政转移计划是联邦政府向州政府提供的财政奖励机制，旨在支持生物多样性及自然生态系统的保护与保育工作。
-
-標籤：MDSB、传统游戏、生物多样性
+標籤：水利灌溉局、MDSB、水灾风险
 
 
 ---
-### 移民局今年录得50亿税收 新护照全球排名第二
+### 雪州精明巴士乘客注意！今日起须使用NINE扫描二维码
 
-*2026-12-31 08:50｜雪兰莪媒体团队*
+*2027-01-01 01:00｜雪兰莪媒体团队*
 
-移民局今年税收达50亿令吉，新版护照全球排名第二；执法逮捕逾8.2万非法移民，并维持TIP报告第二级评级。
+雪州精明巴士（Bas Smart Selangor）乘客从今日起，必须使用NINE应用程式扫描二维码，以通过“扫码乘车”（Scan To Ride，STR）服务记录行程及支付车资。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2Ffb0447e8fed923cfb3154616797cfb75.jpg&q=75"></div><p align="center"><em>移民局今年录得50亿税收 新护照全球排名第二</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fwp-content%2Fuploads%2F2020%2F06%2FCovid-19-Selangor-Pelitup-Muka.jpg&q=75"></div><p align="center"><em>雪州精明巴士乘客注意！今日起须使用NINE扫描二维码</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F613f9e7a2ff69d1f04d9b2429d0c1bc9.jpg&q=75"></div>
+（莎阿南1日讯）雪兰莪州精明巴士（Bas Smart Selangor）乘客从今日起，必须使用NINE应用程式扫描二维码，以通过“扫码乘车”（Scan To Ride，STR）服务记录行程及支付车资。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F10%2F3880831e47eb1d681a8bb8440d905f09.jpg&q=75"></div>
+Rantaian Mesra私人有限公司（RMSB）通过在Instagram发布的贴文指出，NINE将取代CEPat，成为所有STR交易的指定平台。
 
-（莎阿南31日讯）马来西亚移民局今年录得50亿令吉税收，远超11亿9000万令吉的营运开支拨款；新版国际护照（PMA）也在全球排名中跃居第二。
+该公司表示，马来西亚公民仍可免费乘搭 雪州精明巴士 ，非马来西亚公民则须使用同一应用程式扫描二维码支付车资。
 
-移民局透过《2026年移民局主要成就：勾勒移民新面貌》海报宣布上述成果，并指在“无现金行5.0”（Cashless Boleh 5.0）运动期间，数码支付率达到100%。
+根据NINE官方网站说明，乘客每次上车时都必须扫描二维码，以确保行程获得正确记录。
 
-配备94项安全特征的新版国际护照，在2026年全球护照指数排名中名列世界第二，并在香港举行的“2026年亚洲高安全印刷会议”上荣获“2026年最佳电子护照”奖项。
+乘客须先通过应用程式注册账户，并启用电子钱包（e-wallet），同时开启手机GPS定位服务，才能使用STR服务。
 
-此外，今年也见证新外籍专才雇用政策的落实，以及吉打居林新移民局分局正式启用。
+非马来西亚公民的车资统一为每趟90仙，不论乘搭距离或目的地。
 
-据《大都会日报》报道，执法方面，移民局今年共展开超过1万3000次行动，逮捕逾8万2000名非法移民及逾2500名雇主，同时成功捣毁46个不法集团。
+NINE提醒乘客，付款前必须确保电子钱包已经启用，并拥有足够余额；马来西亚公民则无需为免费行程准备电子钱包余额。
 
-遣返数据方面，共有24万3558名非法移民通过移民遣返计划2.0（PRM 2.0）自愿回国，另有6万8001人被遣送回原籍国。
+有需要协助的乘客，可拨打NINE客服热线03-7622 2519或 电邮 。
 
-遣返行动涉及1万4979名缅甸籍人士，其中5000人通过“PIER行动”遣返；移民局扣留营的被扣留者释出率达到82%。
+NINE应用程式可通过谷歌Play Store、华为AppGallery及Apple App Store下载。
 
-在人道关怀与管理方面，移民局目前在全国运作7间“爱之家”（Baitul Mahabbah），包括位于柔佛及山打根的两座新设施，同时也在美罗设立难民及寻求庇护者特别隔离中心（PPKPPS）。
+据了解，NINE是雪州官方一站式数码超级应用程式，由雪州大臣机构（MBI Selangor）开发，旨在逐步取代包括CEPat在内的独立数码平台。
 
-上述多项努力也协助马来西亚在美国人口贩运报告（US TIP Report）中维持第二级别评级。
+公众可浏览 NINE官方网站 ，了解更多有关STR服务的详情。
 
-標籤：移民局、护照、税收
-
-
----
-### 交通部2027重点 改善公交稳定性强化道路安全
-
-*2026-12-31 08:38｜雪兰莪媒体团队*
-
-交通部长陆兆福发表2027年新年献词，表示改善公共交通品质与稳定性、强化道路安全措施，将继续列为交通部2027年的重点工作。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F891e8f0f06ca367a91fdf0e258927e7f.webp&q=75"></div><p align="center"><em>交通部2027重点 改善公交稳定性强化道路安全</em></p>
-
-（吉隆坡31日讯）交通部长陆兆福表示，改善公共交通服务的品质与稳定性，并强化道路安全措施，将继续列为交通部2027年的重点工作。
-
-他今日在2027年新年献词中说，当局也会着重减少巴生谷公共交通服务中断的情况，尽量降低对通勤者日常出行的影响。
-
-我国交通领域预计将迎来另一项重要里程碑，即连接新山与新加坡的柔新捷运系统（RTS Link）预计在明年2月正式投入服务。
-
-“随着昌明政府的执政期只剩下约一年，我决心善用每一天，为人民带来更多能够真正感受到的改变。”
-
-谈及2026年的成就，陆兆福表示，东海岸铁路（ECRL）于12月12日正式开始运营，是加强马来西亚半岛公共交通网络的历史性里程碑之一。
-
-他指出，政府通过重新谈判，成功削减项目成本、提升本地参与程度，并确保与中国总承包商共同承担营运风险。
-
-此外，公共交通领域也随着巴东勿刹至新山往返电动火车服务、莎阿南轻快铁线启用，以及BAS.MY巴士服务扩展而取得良好进展。
-
-他表示，政府也继续通过MyKomuter50月票、大专生机票补贴（FLYsiswa）及佳节机票补贴等措施，减轻人民的交通负担。
-
-海运领域方面，随着巴生港口和丹绒柏勒巴斯港相继列入全球最繁忙港口行列，马来西亚作为区域海事及物流枢纽的地位更加凸显。
-
-“由于我国处于国际航运要道的战略位置，我们依然拥有巨大的发展潜能等待发掘。”
-
-身为行动党秘书长的陆兆福强调，虽然大选临近，国内政治竞争日趋激烈，但政府仍必须继续履行职责。
-
-“越靠近大选，国内的政治角力便越趋激烈。然而，治理国家的责任绝不能因此而停顿。”
-
-“我的首要任务和关注重点，仍将放在提供能够改善人民生活并推动国家发展的服务上。”
-
-標籤：陆兆福、公交、道路安全、交通部
+標籤：雪州精明巴士、NINE应用程序、乘客
 
 
 ---
@@ -1070,11 +1144,11 @@ NINE应用程式可通过谷歌Play Store、华为AppGallery及Apple App Store�
 
 *2027-01-01 00:22｜Yasmin Ramlan*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/c3500825183d3c04f974b0911755dd93.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪州2026年财政收入超标 投资表现强·助攻经济增长</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fc3500825183d3c04f974b0911755dd93.jpg&q=75"></div><p align="center"><em>雪州2026年财政收入超标 投资表现强·助攻经济增长</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/4d57303c5a51acaa212fe7c07b191d34.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F4d57303c5a51acaa212fe7c07b191d34.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/095ff35277722adc3b5882add0afeade.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F095ff35277722adc3b5882add0afeade.jpg&q=75"></div>
 
 （莎阿南1日讯）雪兰莪州的经济表现截至今年底亮眼，不仅财政收入超越既定目标、投资势头持续强劲，更通过总额达33亿令吉的2027年财政预算案，为下一阶段的经济扩张做好准备。
 
@@ -1086,7 +1160,7 @@ NINE应用程式可通过谷歌Play Store、华为AppGallery及Apple App Store�
 
 雪州也录得4亿2240万令吉的财政盈余，储备金亦增至51亿2100万令吉，反映雪州拥有稳健的财政状况及审慎的财务管理。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/24985295ccda19db432a00a07afaba59.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F24985295ccda19db432a00a07afaba59.jpg&q=75"></div>
 
 此外，雪州2026年对 国家国内生产总值 （GDP）的贡献预计将达到4890亿令吉，高于2025年的4601亿令吉；雪州在2025年占全国GDP的26.5%。
 
@@ -1098,7 +1172,7 @@ NINE应用程式可通过谷歌Play Store、华为AppGallery及Apple App Store�
 
 与此同时，半导体、 航空航天 、先进制造业及移动出行领域，也继续被列为雪州的战略投资重点。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/8abc248a39ac2cc8aa74af6a38726c1e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F8abc248a39ac2cc8aa74af6a38726c1e.jpg&q=75"></div>
 
 雪州之所以取得亮眼表现，部分归功于投资者对高附加值服务业及数码产业的兴趣日益浓厚，包括数据分析、云端运算、网络安全、金融科技及物联网（IoT）等领域。
 
@@ -1110,7 +1184,7 @@ NINE应用程式可通过谷歌Play Store、华为AppGallery及Apple App Store�
 
 根据大马投资发展局（MIDA）的数据，2021年至2026年6月期间，雪州获批的制造业投资计划中，近88%已进入落实阶段。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/101039f2dc430547164b9c9dcfc58ca3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F101039f2dc430547164b9c9dcfc58ca3.jpg&q=75"></div>
 
 雪州 积极拓展国际商业网络 的努力，也体现在2026年10月14日至17日于吉隆坡会议中心（KLCC）举行的 第10届雪州国际商务峰会 （SIBS）上。
 
@@ -1122,7 +1196,7 @@ NINE应用程式可通过谷歌Play Store、华为AppGallery及Apple App Store�
 
 雪州也首次通过国际商业峰会@东盟系列（SIBS@ASEAN），将SIBS带往印尼万隆，进一步 扩大区域市场布局 ，以加强贸易联系、促进商业合作，并开拓更广泛的东盟投资机会。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/ae0eee18e664ea726fbecf35b9f2fd03.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fae0eee18e664ea726fbecf35b9f2fd03.jpg&q=75"></div>
 
 2026年期间，雪州领导层也前往多个国家展开贸易访问，包括美国、法国、新加坡及印尼，以扩大雪州的国际商业网络、探索新的投资机会，并加强与主要市场的贸易关系。
 
@@ -1264,9 +1338,9 @@ NINE应用程式可通过谷歌Play Store、华为AppGallery及Apple App Store�
 
 加影市议会今年在甘榜双溪士莱非法垃圾场展开多项执法行动，共扣押30辆罗里，并通过特别行动指挥部加强巡逻监控，违例者最高罚款1000令吉。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2fe94ed7b2fa3418c7ea55746b39904a.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加影市会取缔非法垃圾场 今年扣押30辆罗里</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2fe94ed7b2fa3418c7ea55746b39904a.png&q=75"></div><p align="center"><em>加影市会取缔非法垃圾场 今年扣押30辆罗里</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2ce6db47b6d4c7dbfd83d6e8c31d763d.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2ce6db47b6d4c7dbfd83d6e8c31d763d.jpg&q=75"></div>
 
 （莎阿南31日讯）加影市议会（MPKj）今年在甘榜双溪士莱（Kampung Sungai Serai）的非法垃圾场展开多项执法行动，共扣押30辆罗里。
 
@@ -1292,7 +1366,7 @@ NINE应用程式可通过谷歌Play Store、华为AppGallery及Apple App Store�
 
 安邦再也市议会正制定管理框架，规范鹅唛－乌鲁冷岳地质公园辖区内逾70项活动，确保可持续发展，并拨款70万令吉兴建替代道路。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2022/07/220c6fcc425659d35edda9d109dc1e03.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>安邦市会制定管理框架 规范GHL地质公园活动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2022%2F07%2F220c6fcc425659d35edda9d109dc1e03.jpg&q=75"></div><p align="center"><em>安邦市会制定管理框架 规范GHL地质公园活动</em></p>
 
 （莎阿南31日讯）安邦再也市议会（MPAJ）正制定一套管理框架，以规范鹅唛－乌鲁冷岳（GHL）地质公园辖区内的各项活动，确保当地可持续发展。
 
@@ -1302,7 +1376,7 @@ NINE应用程式可通过谷歌Play Store、华为AppGallery及Apple App Store�
 
 “这套框架正通过与相关利益方举行焦点小组讨论的方式制定。”他说。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/dd71d187073c518e37425abd7992f4c6.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fdd71d187073c518e37425abd7992f4c6.jpg&q=75"></div>
 
 哈斯罗尼占说，目前地质公园内进行的活动包括登山、钓鱼、极限运动，以及涉及原住民社区的教育活动；未来考虑推行的活动，则包括导览活动及专门的交通接驳安排。
 
@@ -1645,68 +1719,6 @@ NINE应用程式可通过谷歌Play Store、华为AppGallery及Apple App Store�
 当局也提醒商贩，必须在经商前取得合法执照，同时不得随意摆放物品，避免对公共通道或公共设施的使用，造成阻碍。
 
 標籤：MPSepang、非法小贩、执法行动
-
-
----
-### 雪州平台注册人数破4万 助中小企业腾飞
-
-*2026-12-30 07:57｜Norrasyidah Arshad*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fde208b906aa2d14a0d94892e8cb9b01a.jpg&q=75"></div><p align="center"><em>雪州平台注册人数破4万 助中小企业腾飞</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F5886463a30af2a5b41e66a547364537b.jpg&q=75"></div>
-
-（莎阿南30日讯）截至目前，雪兰莪平台（PLATS）已吸引14万6873名中小型企业（PKS）注册，逐步接近第二雪州计划（RS-2）所设下的“扶持15万名创业者”目标。
-
-雪州大臣机构（MBI）助理总经理兼PLATS项目主任哈兹娃妮指出，这项成果令人鼓舞，也反映创业者积极响应雪州政府为强化创业生态系统，所推出的各项措施。
-
-她表示，今年共落实168项计划，吸引来自不同领域的3376名企业参与，并创下超过200万令吉的销售额。
-
-“随着注册创业者人数突破14万6000人，雪州平台将持续通过数码化、培训、融资，以及开拓国内外市场等方式，为初创企业创造更多机会。”
-
-她接受《雪兰莪媒体》访问时说，各项培训计划的参与者满意度达84.8%，涵盖 “雪州平台”企业发展培训数码计划（U-PLATS Digital）、拓展计划（U-PLATS Expand）、清真计划（U-PLATS Halal）和特别贷款计划（U-PLATS Biaya）等。
-
-哈兹娃妮表示，拓展市场的努力也取得成果，今年共有9名创业者进军国际市场，成功创造超过1000万令吉的出口销售额。
-
-此外，MBI也通过雪州平台销售设备（POSPLATS），向200名参与者免费提供设备，以便他们处理业务，包括记录销售交易。
-
-“通过POS PLATS计划，所有参与者累计创下1470万令吉的销售额。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F160db6e4127f0e458fcc41804a878176.png&q=75"></div>
-
-她续说，上述各项措施得以成功落实，也有赖于多个单位的合作，包括雪州经济策划单位、教育及经济委员会、雪州旅游局、地方政府及相关机构。
-
-PLATS于2020年斋戒月期间首次推出，旨在完善雪州数码化议程的生态系统，随后PLATS 2.0于2021年推出，协助商家全天候创造收入。
-
-该平台之后于2022年4月，在雪州发展有限公司（PNSB） 及雪州数码伙伴（RDS） 的合作下，迈入3.0阶段。
-
-標籤：雪州平台、中小型企业、MBI
-
-
----
-### 入水口现异味臭阈值达2 LUAS采紧急措施阻污染
-
-*2026-12-30 07:33｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff2f96852669b5d078e1f924ee68f7521.jpg&q=75"></div><p align="center"><em>入水口现异味臭阈值达2 LUAS采紧急措施阻污染</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb54768172bebabdd2dbd937aafcf9d99.jpg&q=75"></div>
-
-（莎阿南30日讯）贞德兰希流（Jenderam Hilir）入水口昨日出现异味，雪兰莪水务管理局（LUAS）随即启动雪州生水保障计划（SJAM），包括稀释河流与加强监测，所幸河水情况已受控，未发生污染事件。
-
-雪州水务管理局今日透过脸书发文指出，当局于昨日下午约2时发现该入水口出现异味，随即调派人员赶往现场检测，结果显示有关水流的臭阈值（Ton）达2。
-
-贴文表示，当局随即启动生水保障计划，以稀释及冲刷士毛月河（Sungai Semenyih）的河水，作为控制士毛月河滤水站（LRA Sungai Semenyih）运作的措施。
-
-同时，LUAS人员也采集水质样本，并送往实验室进行分析、加强密集监测与展开调查，以鉴定异常气味的来源。”
-
-所幸截止昨日下午5时的监测结果显示，河水已没再出现异味或异常水流，且士毛月河的情况良好，因此当局于傍晚6时停止采取生水保障计划。
-
-此外，LUAS也进一步检查相关地区，以鉴定附近是否存在可能导致这起事件的活动。
-
-“LUAS亦针对受影响地区的相关场所，落实零排放政策（ZDP）的合规监管措施，以作为控制及预防措施，避免类似事件再次发生。”
-
-標籤：异味、士毛月河、Luas
 
 
 ---
@@ -2056,7 +2068,7 @@ PLATS于2020年斋戒月期间首次推出，旨在完善雪州数码化议程�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fcf9cdfe959502f18b4b701f7ab0102b2.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/ca8f95b4fdb68b7d79777c9d662675aa.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fca8f95b4fdb68b7d79777c9d662675aa.png&q=75"></div>
 
 （莎阿南10日讯） 巴生港口成功跻身全球十大最繁忙港口，但业界提醒，真正的挑战才刚开始；政府必须在人才、基建与规划三方面同步发力，才能稳住领先地位。
 
@@ -2126,7 +2138,7 @@ PLATS于2020年斋戒月期间首次推出，旨在完善雪州数码化议程�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F9d17bb6a570afe1b37bc281d259f9e5c.jpg&q=75"></div><p align="center"><em>【驶向世界的巴生港2/3】加厘岛第三港口料2028年动工 启用后年处理量达3000万标准箱</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/ca8f95b4fdb68b7d79777c9d662675aa.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fca8f95b4fdb68b7d79777c9d662675aa.png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F4f26e7c3c8c1ad3c8846bb1db8e61c1b.jpg&q=75"></div>
 
@@ -2182,7 +2194,7 @@ PLATS于2020年斋戒月期间首次推出，旨在完善雪州数码化议程�
 
 *2025-12-09 00:30｜张语萱*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/ca8f95b4fdb68b7d79777c9d662675aa.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>【驶向世界的巴生港1/3】政策、地理与效率齐发力 巴生港口驶向世界级舞台</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fca8f95b4fdb68b7d79777c9d662675aa.png&q=75"></div><p align="center"><em>【驶向世界的巴生港1/3】政策、地理与效率齐发力 巴生港口驶向世界级舞台</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F3931e6b7f05bba6e983738bdf853113a.png&q=75"></div>
 

@@ -1,3 +1,31 @@
+### Hopes spike for peace in 2027 as year of tumult ends
+
+*2027-01-01 16:41*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883689_1_20270101160041.jpg&q=75"></div>
+
+Wangjing Square at the Badaling Great Wall is the focus of New Year celebrations in Beijing. Photo: Reuters
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883689_2_20270101160041.jpg&q=75"></div>
+
+Revellers usher in the New Year in Times Square, New York, with hopes the next 12 months will be a far cry from the past dozen. Photo: Reuters
+
+Revellers around the globe bid adieu, sayonara, adios and goodbye to 2026 and welcomed in what they hope will be a peaceful and prosperous 2027. January 1 dawned first on Kiritimati (Christmas Island) and neighbouring Pacific islands just west of the International Date Line, followed by Samoa, Tonga, New Zealand and Australia. In Beijing, musicians welcomed 2027 with a traditional drum blessing at the Great Wall and shoppers snapped up goat-themed merchandise ahead of the Chinese Year of the Goat, which starts in February. Fireworks lit up the famous skylines of London, Paris and Athens, while on Denmark's west coast thousands of people took a plunge into the icy waters of the North Sea, an experience that was very cold "but refreshing," said participant Bastian Kruse Jeppesen. Hours later, in New York's Times Square, an estimated one million people watched the annual New Year's Eve ball drop in temperatures just above freezing. City officials employed heightened counter-terrorism measures, citing the US military campaign in Iran. In Pasadena, California, the traditional New Year's Day Rose Parade was postponed due to predicted storms, and officials in Los Angeles urged residents to stay home. A growing number of countries have banned the sale of private fireworks due to the risk of injury and the distress they can cause pets. In Berlin, shoppers bought rockets and firecrackers as debate over the issue raged in Germany. "It's fun, it's tradition, it's always been that way," said customer Thomas Polaski. Russian families braved the cold to buy the traditional New Year's caviar, sparkling wine and fir trees, but tree sellers said fast-rising prices, fueled by Russia's nearly five-year-long conflict with Ukraine, had led some shoppers to trade down to cheaper spruces or branches. A 48-hour ceasefire in the fighting was in effect for the New Year, although each side accused the other of breaching it. "I'd like to at least celebrate the New Year without air raid sirens and without the fear that I might hear explosions somewhere," said 23-year-old Kyiv resident Dariia Kovina. In Havana, too, which was the subject of targeted bombing earlier this week by the US military, people said they hoped for peace, and for an end to Cuba's dire economic crisis. “It’s been tough, not just at the end of the year, but the whole year,” said Aramis Sardina, on a Havana street near a traditional suckling pig being slow-roasted on a spit. People had been out all day, looking for and sharing food, he said. (AFP)
+
+
+---
+### Happy trails as New Year break begins for mainland
+
+*2027-01-01 16:06*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883665_1_20270101120909.jpg&q=75"></div>
+
+Many a mainland visitor takes to high-speed rail to get to Hong Kong via West Kowloon. Photo: RTHK
+
+West Kowloon High-Speed Rail Station was packed with visitors on Friday morning as New Year's Day marked the start of a three-day holiday on the mainland. A traveller from Jiangxi said she and a friend had booked a hotel room in Tsim Sha Tsui for around HK$2,000 a night. They plan to visit Disneyland and go sightseeing in urban areas, and expect to spend about HK$8,000 during their two-day stay. "We've already been to Shanghai Disneyland, so we wanted to come and see how Hong Kong Disneyland is different," said the woman, Chen. "I think the crowds are manageable, though there are probably a bit more people than usual. I haven't visited Hong Kong during a holiday before." Another visitor, who works in Shenzhen, is meeting up with her two sisters after they arrived from Shandong. They plan to visit The Peak and Victoria Harbour, and enjoy some dim sum. A visitor from Guangzhou said she planned to take her two sons – who are visiting Hong Kong for the first time – on the Star Ferry, the tram, and the observation wheel in Central. A hiker, also from Guangzhou, arrived fully equipped for camping. He and a friend, inspired by the documentary film "Four Trails", are planning to spend the holiday hiking and camping along the Lantau Trail for three days and two nights. He packed a sleeping bag and a thermal blanket in preparation for the cooler weather expected in Hong Kong over the next few days. The Immigration Department said it had logged more than 290,000 arrivals and departures as of 10am, including over 54,000 inbound mainland visitors.
+
+
+---
 ### Visitor arrivals hit post-pandemic high in 2026
 
 *2027-01-01 15:32*
@@ -1209,29 +1237,3 @@ Hong Kong’s private residential property prices fell for a second straight mon
 On an annual basis, small and medium-sized units rose 5.6 percent and large units rose 7.9 percent. File photo: RTHK
 
 Hong Kong’s private residential property prices fell for a second straight month in November, government data showed on Tuesday, while rents continued to climb to record highs. The Rating and Valuation Department’s private residential price index fell to 315.9 last month, down more than 0.7 percent from October. Despite the monthly decline, prices were nearly 5.8 percent higher than a year earlier and have gained 5.4 percent over the first 11 months of the year. Small and medium-sized units led the monthly softening, with prices down nearly 0.8 percent from October, while large-unit prices edged down about 0.2 percent. On an annual basis, small and medium-sized units rose 5.6 percent and large units rose 7.9 percent. Their cumulative gains over the first 11 months were 5.3 percent and 7.6 percent, respectively. Rents, by contrast, remained on an upward trajectory. The rental index reached 213.8 in November – a record high and its 13th consecutive monthly increase. It was up 0.09 percent from October and nearly 6.7 percent from a year earlier, bringing its cumulative gain for the first 11 months to 6.6 percent.
-
-
----
-### Motorists hail auto-clearance scheme at HZMB
-
-*2026-12-29 12:23*
-
-A motorists’ group on Tuesday hailed the pilot automated immigration clearance scheme at the Hong Kong Port of the...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883227_1_20261229110951.jpg&q=75"></div>
-
-Ringo Lee says there should be manual immigration clearance channels in case of malfunctions. File photo: Xinhua
-
-A motorists’ group on Tuesday hailed the pilot automated immigration clearance scheme at the Hong Kong Port of the Hong Kong-Zhuhai-Macao Bridge, but said more has to be done to offer commuters a better experience. Under the pilot scheme which combines artificial intelligence and facial recognition technology starting on January 4, eligible cross-boundary passengers do not need to leave their cars or present documents when undergoing customs clearance. While the clearance process takes an average of two minutes per vehicle under the current manual in-vehicle checks, the new arrangement will significantly slash the time needed to about 20 seconds. Ringo Lee, honourary life president of the Hong Kong, China Automobile Association told RTHK that the Immigration Department should also offer manual checks as a backup to ensure smooth operations. “In case of any issue or malfunction, drivers could still be told to move forward, but they have to keep to the left, and there has to be some temporary manual immigration clearance channels,” he said. “This way, vehicles queuing behind do not have to reverse.” He noted that each car owner can invite up to 19 passengers to register, but said there should be a larger quota. More dedicated lanes should also be set up, instead of relying on just one during the scheme's first phase, Lee added. Lawmaker Ben Chan, for his part, said on the same show that the scheme will significantly improve clearance efficiency. As the arrangement now only covers eligible cross-boundary vehicles that have no more than five seats, he hopes it can also cover seven-seaters as soon as possible. The department said earlier that it will monitor the scheme, and it expects to cover eligible vehicles with up to eight seats by the first quarter of 2027.
-
-
----
-### Streetwise call for e-commerce as citywide sweep looms
-
-*2026-12-29 12:18*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883224_1_20261229104850.jpg&q=75"></div>
-
-An FEHD officer hands over a leaflet to a frontline delivery worker about the fixed penalty for obstructing public places. Photo courtesy of Information Services Dept
-
-The Food and Environmental Hygiene Department will launch a territory-wide special enforcement operation from Friday, targeting online shopping parcels left on streets, after identifying more than 200 priority locations across all 18 districts. The operation follows a pilot scheme in Kowloon City that showed the problem can be tackled. The department selected the 200 locations based on complaint figures, pedestrian flows, safety and other risks, as well as public and district council concerns. A senior superintendent of the hawker and market section, Kwong Tak-wai, said e-commerce has become increasingly common, generating huge demand for parcel deliveries and seeing logistics operators often placing parcels in public places before sending them on to pick-up points, lockers or delivery staff – who take them to the homes or offices of customers. She pointed out that some operators have recently been leaving large quantities of parcels in public places for long periods, even occupying streets for large-scale sorting. "This not only obstructs pavements and street cleaning but also affects traffic and fire safety," Kwong said during an RTHK radio programme. She said FEHD cooperated with other departments on enforcement action in Kowloon City in mid-November that saw eight fixed penalty tickets being issued as of Sunday. Kwong said logistics operators might move to different places or different time slots to avoid law enforcement. "We will keep up continuous monitoring – if they move, we will not allow it, and we will continue enforcement," she said, noting that the problem is not confined to residential, commercial or industrial areas. "If they obstruct a passage or occupy a place for a long time, we will issue a fixed penalty notice, and where necessary we will prosecute." Kwong said the department met representatives of logistics operators and courier frontline staff on Monday to hear their concerns and understands that finding suitable space in urban areas for their placements involves real constraints. However, she stressed that online shopping platforms and logistics operators should not pass on the logistics burden of their operating arrangements or costs onto society, or encumber their frontline staff with the risks of violations. Kwong stressed that the department generally does not interfere with loading and unloading completed within a reasonable time but will act against prolonged occupation of public places or sorting work. She urged the industry to make improvements before the enforcement operation formally begins, and said the department has suggested operators could rent stalls in public markets for use as pick-up points or for other business activities.

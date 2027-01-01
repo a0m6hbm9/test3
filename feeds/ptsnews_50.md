@@ -1,24 +1,24 @@
 ### 總統元旦肯定台灣經濟成長 強調台灣、中國製造勿混為一談
 
-*2027-01-01 13:17｜更新：2027-01-01 13:35｜彭耀祖*
+*2027-01-01 13:17｜更新：2027-01-01 17:09｜彭耀祖*
 
-2027年第一天，總統賴清德的元旦談話，以「實力守護和平、繁榮照顧人民」為主軸，也直球回應、美國總統川普（Donald Trump）近期的說法，強調「台灣製造和中國製造截然不同，不可混為一談」。至於兩岸關係部分，賴總統重申願意與中國進行健康有序的交流，也對台灣有信心、有能力維護主權。
+2027年第一天，總統賴清德的元旦談話，以「實力守護和平、繁榮照顧人民」為主軸，著墨台灣過去一年來經濟成果，也直球回應、美國總統川普近期3度稱「台灣就是中國」的說法，表示相關描述並非事實，也強調「台灣製造和中國製造截然不同，不可混為一談」。
 
 總統賴清德表示，「過去一年對台灣來說，是充滿挑戰，也是創造奇蹟的一年。」
 
-總統賴清德發表新年談話，談及國家發展六大方向，其中特別指出，過去一年，台灣經濟成長率達13.28%，出口金額更突破9000億美元歷史新高，取代中國成為美國第三大進口國；同時也直球回應，川普日前提及台灣半導體時稱「台灣就是中國」的描述並非事實。
+總統賴清德元旦談話，以「實力守護和平、繁榮照顧人民」為主軸，提出2027年國家發展六大方向，也特別提及過去一年，台灣經濟成長率達13.28%，出口金額更突破9000億美元歷史新高，取代中國成為美國第三大進口國。賴總統強調，台美關係強韌未改變，並首度公開回應，川普提及台灣半導體時、指稱「台灣就是中國」的說法。
 
-總統賴清德指出，「川普總統對台灣半導體產業的描述，基本上並非事實。中華民國與中華人民共和國互不隸屬，台灣製造和中國製造截然不同，千萬不可混為一談。」
+賴清德指出，「川普總統對台灣半導體產業的描述，基本上並非事實。中華民國與中華人民共和國互不隸屬，台灣製造和中國製造截然不同，千萬不可混為一談。台積電到美國去投資，正足以證明台灣就是台灣，中國就是中國，否則的話，中國是不可能讓台積電去美國投資的。」
 
-談及兩岸，賴總統重申願意在對等、尊嚴基礎上，與中國進行健康、有序的交流。不過近期中國對台灰色地帶衝突、延伸到東部海域，相關威脅是否出現新樣態？賴總統強調，台灣持續強化不對稱戰力與海巡偵蒐能力，有信心、也有能力維護國家主權。
+而外界關注，迎戰2028大選，賴總統是否可能在農曆年前後，更換閣揆、進行內閣改組？賴總統表示，目前並沒有相關考量。
 
-總統賴清德說，「中國對台灣的威脅，確實已經從過去單純的空中與水面，進一步向水下與遠海延伸，呈現出立體化、常態化。我們有信心也有能力，守護國家的主權與安全。」
+賴清德回應，「當務之急並非內閣改組，更何況卓榮泰院長所領軍的AI行動內閣，不僅僅在經濟上交出一張亮麗的成績單，不管是天災地變或者是突發事件都相當及時果斷，所以目前並沒有考量內閣改組的問題。」
 
-而外界關注，是否會在農曆年前後更換閣揆或進行改組？賴總統先是肯定卓內閣團隊繳出亮眼成績單，並進一步表示，目前當務之急是協助百工百業及國人過好年，並推動各項政策。
+至於新的一年，對朝野和諧是否有期許？賴總統只再度喊話立法院不分朝野、應盡速通過中央政府總預算，讓施政能持續推動。
 
-總統賴清德表示，「目前並沒有考量內閣改組的問題，倒是我非常希望，也為人民請託，立法院不分朝野，能夠盡速通過中央政府總預算。」
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306676%2FusnitIa9LwX6n2bIbhjOv1ecgSPiHy9Vo4rPzrax.jpg&q=75"></div><p align="center"><em>總統賴清德2027元旦談話 談台美關係強調「台灣就是台灣」 ｜ 公視新聞 PNN</em></p>
 
-至於新的一年，對朝野和諧是否有期許？賴總統未正面回應，只再度喊話立法院不分朝野，應盡速通過中央政府總預算，讓施政能持續推動。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
 
 ---
@@ -231,6 +231,82 @@
 北捷公共事務處公共關係中心主任周萬祥說明，「有關旅客冒用愛心卡搭乘捷運，本公司已立即向警方報案，後續全力配合偵辦並依法究責。違規使用的票卡，將移請主管機關依規定辦理停權。」
 
 北捷提醒，依《大眾捷運法》規定，旅客冒用不符身分的車票，除須補繳票價外，並須支付票價50倍違約金，呼籲民眾切勿心存僥倖，以免觸法。
+
+
+---
+### 總統府國防特展秀無人載具 國軍擬購1320艘無人艇
+
+*2027-01-01 15:29｜謝政霖*
+
+總統府元旦開放民眾參觀，今（2027）年還特別規劃台灣國防產業特展，聚集龍德、台船、雷虎科技等11家單位，現場展示無人機、無人艇，包括龍德展出「黑鯨」水下無人載具，漢翔則秀出偵打一體的黑翼X無人機。參觀民眾表達支持，肯定國防自主的重要性。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306704%2Fconversions%2FE2W3MfKbvLbSSlKMNvULvwVRsJDdnuZQ8O1sL7e5-cover_lg.webp&q=75"></div>
+
+總統賴清德仔細聆聽業者解說，關切國防自主。新年第一日，總統府開放國人參觀，也特別策劃台灣國防產業特展，匯集龍德造船、台船、雷虎科技、漢翔等11家單位，現場展示各式無人機、無人艇，民眾給予高度肯定。
+
+民眾賴先生表示，「你如果靠那個用買的國外東西進來，那如果說人家不賣我，東西被人家堵住，那我們就沒得用，自主是一定要的。」
+
+民眾陳先生指出，「還是要有自主的研發能力，那國內很多廠商也都做這個應用。」
+
+漆黑船身、長度達9公尺，龍德造船打造的「黑鯨」水下無人載具，是展場焦點之一，可執行水下情報監測、反潛作戰、水雷反制；另外，龍德也同步展出「黑潮」無人艇。雷虎則加大力道布局無人載具，現場可見大型無人船USV 680，以及外觀吸睛的中型固定翼飛機。
+
+打造勇鷹高教機的漢翔也聚焦無人機發展，攜手成功大學打造黑翼X無人機，實現偵打一體，可搜索地面、海上目標，執行精準打擊，搶攻無人機訂單商機。
+
+解說人員說明，「它是有模組化的快拆設計，所以可以很快速的運輸組裝，然後再搭配它彈射架起飛跟攔截網回收。」
+
+中光電分別展示中程、長程無人機；至於中科院擺出勁蜂四型攻擊無人機，向國人展現台美共同研發成果。對於國軍規劃採購1320艘無人艇，首批先買120艘，有意參與投標的龍德、台船、雷虎等業者各自秀肌肉，互別苗頭意味濃厚。
+
+台灣國防產業發展協會理事長吳明蔚補充，「越沒有外部依賴性的情況下，我們才能夠更自給自足、自立自強，所以沒錯，今（1）日不論說是如何做到整機都是台灣盡量自己製造，或是非紅這個供應鏈，都是符合這樣子需要。」
+
+台海情勢嚴峻，凸顯國防自主的重要性。吳明蔚表示，台灣擁有AI、資安、智慧製造優勢，現階段如何落實MIT、建立非紅供應鏈，是國內業者致力達成的目標。
+
+
+---
+### 跨年放煙火多地釀火警 宜蘭未申請施放最高罰15萬
+
+*2027-01-01 15:37｜更新：2027-01-01 15:49｜林敬倫*
+
+元旦跨年夜，不少民眾都會施放煙火、鞭炮，但屏東、宜蘭都傳出施放煙火引發草皮火警；台南更有人跨年時疑似施放信號彈，導致民宅旁草皮起火。不過施放爆竹、煙火，部分地區和時段其實需經過申請，各縣市規定不同。
+
+草皮全面燃燒，火勢相當猛烈。屏東恆春元旦跨年夜，消防員疲於奔命，起因是民眾施放煙火，受到風勢影響引發火警。
+
+現場有民眾指出，「想說看那個火，真的燒很大。」
+
+台南更有民眾錄下，跨年夜有人疑似施放信號彈，導致民宅旁草皮起火，所幸沒有造成傷亡。
+
+宜蘭河濱公園也有民眾跨年夜施放煙火，導致草皮火警，消防人員到場用水袋滅火。
+
+宜蘭縣消防局宜蘭分隊員吳明哲表示，「那現場沒有發現民眾，但是有看到有燃燒的紙箱，我們就逕行拉水線，將其撲滅。」
+
+在部分地區、部分時段施放爆竹、煙火，需要經過申請，全國各地規定不同。宜蘭縣就規定，全縣晚間10時至次日上午6時，未經申請不得施放爆竹、煙火，違者可罰3至15萬元。
+
+記者說道，「會燃燒這樣子。覺得這樣燒好嗎？」
+
+河濱公園清潔人員說明，「就已經也勸導很久，可是就還是沒有用，對阿。」
+
+不過，即便有罰則，河濱公園清潔人員表示，每年跨年，河濱公園違法施放煙火的人不少，時常引起草皮火警，甚至有人會燒紙箱，怎麼勸導都沒有用。縣消防局指出，會加強宣導，只要獲報未經申請、在違法時段施放爆竹煙火，就會前往勸導和取締，呼籲民眾注意相關規定，不要以身試法。
+
+
+---
+### 藝文界不捨花蓮鐵道電影院停運 文化局：標案已重啟設計續營運
+
+*2027-01-01 15:44｜更新：2027-01-01 15:49｜溫嘉楷*
+
+擁有百年歷史的花蓮鐵道園區中山堂，6年前改造為鐵道電影院後，一直都是地方上重要的文化場域，但最近卻傳出今（2027）年因招標不順將停止營運，引起關注。
+
+參天的老松、日式的老宅，這裡是花蓮鐵道園區內的鐵道電影院。雖然席次只有64個位置，但因播放的電影幾乎都屬藝術、獨立電影或紀錄片，深受影迷喜愛，停止營運消息一出，讓藝文界相當震驚。
+
+北藝大教授王君琦指出，「鐵道電影院的一個存在，不只是對於電影，尤其是藝術電影這種比較是文化性質比較強、藝術性質比較高的一個小眾電影的觀眾來講，有這樣子的一個空間，它同時也是我們培育影視基地人才非常重要的一個基地。」
+
+網路上更發起搶救鐵道電影院活動，質疑花蓮縣政府的標案有很大問題，包括年度預算從885萬元降至570萬元，卻要求承攬團隊需負責場館維護、清潔、保全及大量策展活動。此外，社群貼文還須經文化局審核，嚴苛條件讓廠商只好無奈退場。
+
+花蓮鐵道電影院營運團隊負責人張志宏表示，「花蓮做藝文工作的團隊都會碰到類似的處境，當它需要跟公部門去合作的時候，這個合作是需要透過很好的信任關係，甚至是透過很好的契約的保障來做進行，而不是藝文工作者或藝文工作團隊，它是承受一些不合理的條件下，去完成這藝文的工作這樣。」
+
+新上任的文化局長也積極找藝文界溝通，強調全新的標案已經重啟設計，鐵道電影院會繼續營運。
+
+花蓮縣文化局長沈中元說明，「言論自由的時代裡面，不會要求對方任何的言論需要透過我們文化局的審查部分。我們在全新的標案內容之後，我們會重新再上網招標，那在招標過程裡面，我們希望原來鐵道電影院的藝術文化、電影評選都能夠維持下來，我們也希望它真正成為一個花蓮故事工廠的一個產出地方。」
+
+至於鐵道電影院何時能再開放，文化局表示正和原廠商協調，希望協助營運到新廠商接手，避免影響民眾權益。
 
 
 ---
@@ -1245,115 +1321,3 @@ Menjelang momen menyambut tahun baru 2027, wilayah pesisir timur dan barat Ameri
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306666%2Fcover.bmp&q=75"></div>
 
 Bola kristal raksasa di Times Square, New York, telah menjalani uji coba terakhir pada tanggal 30 Desember menjelang perayaan malam Tahun Baru. Tahun ini, bola kristal tersebut dihiasi 5.280 keping kristal. Sebanyak 180 ribu harapan akan disimbolkan melalui potongan kertas warna-warni yang ditebarkan pada momen menyambut datangnya tahun 2027. Lebih dari satu juga orang diperkirakan memadati lokasi, polisi pun siap mengerahkan ribuan personel untuk pengamanan. Di tengah persiapan menyambut tahun baru, wilayah pesisir timur dan barat AS tengah dilanda badai musim dingin dan badai salju yang mengakibatkan penutupan jalan, pemadaman listrik, serta kekacauan lalu lintas. Di Bandara Internasional San Francisco, California, lebih dari 700 penerbangan terdampak; sementara Los Angeles juga telah mengumumkan pembatalan sejumlah kegiatan perayaan malam Tahun Baru.
-
-
----
-### Agama minoritas tetap termarginalisasi di tengah diversifikasi beragama di Indonesia
-
-*2027-01-01 10:35｜Jonathan*
-
-Jakarta, Indonesia, sekilas tampak sebagai kota yang menjadi tempat berdampingan berbagai agama. Namun, sejumlah organisasi HAM menyoroti bahwa kelompok minoritas agama di Indonesia masih mengalami diskriminasi, bahkan ada yang dipenjara dengan tuduhan penistaan agama. Sementara itu, kewajiban mencantumkan agama pada KTP juga menyulitkan para ateis untuk mencari pekerjaan.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306665%2Fcover.bmp&q=75"></div>
-
-Warga berbusana Muslim kadang terlihat mengunjungi gereja Katedral di Jakarta. Di tengah populasi 287 juta jiwa di mana hampir 90% di antaranya memeluk agama Islam, Indonesia juga mengakui lima agama besar lainnya, yakni: Katolik, Protestan, Hindu, Buddha, dan Konghucu, mencerminkan tingkat toleransi tinggi di tengah keragaman beragama.
-
-Kendati demikian, kelompok hak asasi manusia merasa masih ada banyak persoalan yang belum mencerminkan kebebasan beragama. Warga Indonesia wajib mencantumkan agama yang mereka peluk pada KTP. Pada 2017, Mahkamah Konstitusi RI memutuskan penambahan kategori ketujuh, yakni "penganut kepercayaan terhadap Tuhan YME" sebagai wujud kepercayaan lainnya. Namun, kategori ini tidak mencakup politeisme, animisme atau pemujaan terhadap leluhur. Selain itu, kaum ateis menghadapi pembatasan yang lebih ketat dibandingkan khalayak umum, terutama saat mencari pekerjaan.
-
-Media AFP melaporkan, organisasi non-pemerintah “Human Rights Watch” mencatat ratusan penganut agama minoritas dan suku adat mengeluh bahwa mereka termarginalsiasi, di mana paling tidak 15 orang di antaranya dijatuhi hukuman penjara atas tuduhan "penistaan agama". Institut SETARA selaku LSM sekaligus lembaga penelitian yang berbasis di Jakarta menyoroti bahwa kelompok minoritas agama menghadapi diskriminasi, bahkan kerap menjadi sasaran serangan, sehingga, di balik realita kehidupan beragama yang harmonis, toleransi beragama antara umat mayoritas dan minoritas di Indonesia masih terpisah oleh jurang yang tak kasatmata dan sulit ditembus.
-
-
----
-### 兒少成長津貼1/4開放登記 申請流程、撥款時間一次看
-
-*2026-12-31 16:50｜更新：2026-12-31 16:50｜洪詩宸*
-
-行政院宣布「0到18歲兒童及少年成長津貼」實施細節，預計從明（2027）年1月開始針對實施對象，每人每月發放5000元補助，1月4日開放登記。民眾該怎麼申請？何時可領到錢？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306613%2Fconversions%2F51zlkGiq23Sz8YBLlESDaUXuA874wUiY2W1OgLnU-cover_lg.webp&q=75"></div><p align="center"><em>行政院說明「0到18歲兒童及少年成長津貼」細節。（圖／資料照）</em></p>
-
-行政院自2027年（民國116年）起正式實施「0至18歲兒少成長津貼」，符合資格的兒童及少年，每人每月可獲得5000元補助，從出生起一路領取至成年，累計本金至少可達108萬元。
-
-行政院發言人李慧芝表示，該措施昭示著台灣從「補助式育兒」轉型為「公共支持式育兒」。
-
-衛福部社家署說明，成長津貼採不排富設計，只要同時滿足具備我國國籍、在台灣設有戶籍、最近1年居住國內超過183日等3項條件的未滿18歲兒少都可以領取成長津貼。
-
-成長津貼可分為「現金成長津貼」、「專戶成長津貼」2部分申請，其中現金成長津貼需由法定代理人或實際照顧者提出申請（ 申請網址 ），應備文件包含申請人身分證正反面、最近3個月戶籍謄本、申請人或兒少的存摺封面等。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306614%2Fconversions%2F01MB5MPK4RSA4TGSZ5KQ1SRS8W-webp.webp&q=75"></div><p align="center"><em>成長津貼申請與撥款時程。（圖／社家署）</em></p>
-
-周道君表示，為了要讓系統穩定運作，將從2027年1月4日上午10時起，依申請人其中一方的身分證尾數分流受理，並從1月9日不分尾數全面開放。
-
-專戶成長津貼則必須由滿18歲的青年提出申請，應備文件為本人身分證正反面與本人存摺封面等，申請時間則是從滿18歲當月起10年內提出申請。
-
-周道君說明，成長津貼的預算都被編列在2027年的公務預算中，目前仍在立院審議中，因此中央雖然會先受理民眾登記與申請，但要等到預算通過後3個月內才會發放。
-
-周道君表示，「民眾不一定要急著在1月就申請，即使3月或者4月提出申請，我們審核通過之後，一樣會回溯到1月發放。」
-
-社家署規劃，兒少0至6歲時，會每個月給予家長5000元現金補助，紓解家長照顧壓力；6至18歲的現金補助則調整為每月2500元，餘下的2500元則會統一提撥到政府的專戶中，並統一投資運用，該專戶中的款項需等待兒少年滿18歲後，才能以個人名義提取。
-
-社家署署長周道君指出，即使不計入投資報酬，兒少若全程領滿18年，至少可獲得108萬元的津貼收入。
-
-周道君說明，成長津貼與育兒津貼、公共化托育補助、準公共化托育補助等並不衝突，因此若家中有0至6歲的兒童，未來家長每個月可領1萬至1.8萬不等的補助；若家中有2名以上子女，則會視胎次再加成。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306615%2Fconversions%2F01MB5MPK8QE241QM04BDWGZTX4-webp.webp&q=75"></div><p align="center"><em>育兒津貼福利疊加一覽。（圖／社家署）</em></p>
-
-此外，為避免該津貼會產生社會排除效應、導致家庭納稅負擔，因此成長津貼不會被計入家庭收入與家庭財產，也可免依《所得稅法》規定繳納綜合所得稅。
-
-
----
-### 場地難搶、音量受限，台灣街頭藝人的困境！【獨立特派員】
-
-*2026-12-31 15:31｜江文慧*
-
-台灣街頭藝人從考照審核改為登記制後，光是台北市發出的街頭藝人證，五年內便暴增超過四倍，但展演點未增、一位難求。加上跨局處資訊不透明、一坪多空間與分貝規範僵化，且缺乏分級與品質把關機制，讓現行管理辦法陷入「助藝還是阻藝」的爭議。當表演者抵達現場才發現無法演出，這道城市風景正面臨制度失靈的嚴峻考驗。
-
-扯鈴在街頭藝人楊元慶手中靈活翻飛，如同溜溜球般流暢。曾奪下世界溜溜球大賽地球自轉項目冠軍，並保持金氏世界紀錄的他，站在街頭表演長達18年，把帶給觀眾歡樂當作志業，卻感慨台灣街頭藝術發展的問題長期未解。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306603%2Fphoto.png&q=75"></div><p align="center"><em>楊元慶站在街頭表演18年，把帶給觀眾歡樂當作志業。（圖／獨立特派員）</em></p>
-
-楊元慶表示，曾遇過信義行人徒步區事前已有活動租借，文化局可能未獲告知而未能更新預約系統，導致街頭藝人到場才發現帳篷直接搭在表演點前方，根本無法演出。他認為，橫向溝通不良的情況相當頻繁，甚至有表演者抵達現場才驚覺場地被占。
-
-目前六都多要求街頭藝人須在演出前7至30天上網預約，熱門地點更要抽籤。然而，好不容易搶到的地點若遭商演或集會遊行占據，藝人往往只能摸著鼻子自認倒楣。且藝人取消須於三天前完成，否則記點懲處，主管機關臨時收回卻不必提前三天通知。臺灣街頭藝術文化發展協會副理事長徐開炫認為，文化局若臨時取消展演點，街頭藝人已訂妥的交通住宿損失只能自行吸收。楊元慶也直言，外縣市北上的表演者衝擊尤大，「因為他已經花了一個成本來到這個地方」。
-
-針對衝突，台北市文化局副局長陳譽馨回應，信義香堤大道非專屬街頭藝人，平日亦有民間單位舉辦活動與警察局集會遊行申請，使用相當多元。被問及警政等單位是否事前協調時，他坦言對方可能不知文化局申請狀況，未來將檢視介面如何更完善。
-
-跨局處缺乏溝通的後果仍由街頭藝人承擔。楊元慶甚至遇過市集臨時發電機侵門踏戶擺在表演點前方，散發煤油味與低頻噪音。他說明，該處本是觀眾站立處，不可能在變電箱前演出。儘管現行條例未寫入觀眾觀賞空間的相關規定，但楊元慶認為「觀眾的空間應該也要被空下來」，應該給予觀眾良好的觀賞空間。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306606%2Fphoto.png&q=70"></div><p align="center"><em>東華圖書館三樓女廁求救鈴已更新，牆上貼防偷拍提醒 。（圖／獨立特派員）</em></p>
-
-台北市文化局管轄的信義香堤大道與西門徒步區，規定表演範圍含道具與音響等器材，皆須擠在1坪多的紅線框內。台北市文化局展演區巡查人員林世楷例行稽查時，會確認攤位有無懸掛合格街頭藝人證及器材是否越界，現場不時勸導表演者將喇叭移回紅線內、觀眾圍觀位置則以不嚴重影響交通為原則。
-
-接著巡查人員會在喇叭前以分貝機量測30秒至1分鐘，確認音量有無超標。以信義香堤大道採背景噪音吵雜標準為例，上午10點至晚間7點不得超過106.5分貝，晚間7點至9點則須控制在91.5分貝內。音量若仍偏高，林世楷會再次勸導調小。
-
-林世楷說明，現場會給藝人三次調整機會，超過三次仍超標便記錄並回報文化局記違規，記點超過三點就會停權。依現行規定，街頭藝人一年內累積3次記點將遭停權一年，不得申請或使用展演點。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306604%2Fphoto.png&q=75"></div><p align="center"><em>巡查人員持分貝機現場測音量，確認演出是否超出標準。（圖／獨立特派員）</em></p>
-
-對此，楊元慶認為，現行音量限制不符實際需求，部分稽查員提醒時會先說要稽查、請藝人小聲點，或許是理解需求而睜一隻眼閉一隻眼，但若換成新進巡查員可能會認定為違規。他建議主管機關視環境放寬彈性，西門町本身熱鬧、信義區假日活動多，環境音量本就大於標準分貝數，應讓藝人音量稍微大一些。
-
-沒有其他市集活動的週四晚間，信義香堤大道街頭歌手若將喇叭調降至規定音量，前方距離約3公尺的觀眾是否聽得清楚？
-
-現場一名民眾表示聽得到聲音，但覺得「有一點點遠」。另一名民眾認為，周圍環境音本達一定水準，若再限制喇叭音量，聲響疊加反讓表演聲音不清楚、演出效果變差。遭要求調低的街頭藝人羊也指出，聲音調小後連耳機聲音都消失，希望官方說明規範設定的理由為何。
-
-陳譽馨說明，台北市原噪音管制標準分別設有日間77分貝、夜間62分貝管制基準。因應展演區背景吵雜，文化局運用聲音衰減數學公式依距離推估衰減值，才訂出日間106.5分貝與夜間91.5分貝標準。
-
-對比國際，音量管理著重「表演範圍外」的居民與商家感受。日本街頭藝人Entertainer Hi2表示，在距離表演區較遠的公園裡，入口處音量若未降至80分貝以下即視為噪音問題，表演者會出於道德禮儀自覺遵守，收到投訴主管機關才處理。日本部分公園禁用麥克風與喇叭，且在範圍外量測，與台灣貼近喇叭檢測的做法明顯不同。
-
-日韓對街頭表演與街頭創作均有明確定義。韓國街頭藝人JUNDIA說明，具體在釜山市，街頭表演被定義為公共空間內任何形式的藝術表演或展示，涵蓋音樂演奏、歌唱、舞蹈、雜耍、魔術、默劇、互動表演及視覺藝術創作或展示。重點不在是否現場創作，而在活動性質屬藝術表演或純賣商品的商業行為。
-
-Entertainer Hi2強調，收取報酬必須出於觀眾對表演的欣賞或價值認可。一旦演變成銷售商品，便不再被視為合法的街頭表演，反而會招致懲罰。
-
-台灣同樣規定須現場演出或創作，嚴禁販售非現場做好的成品。但一名販賣首飾的街頭藝人受訪時表示會現場製作，提供戒指調整大小或改成項鍊的客製化服務。針對此規定，陳譽馨解釋，要求現場創作是為區隔創意市集與攤販。臺灣街頭藝術文化發展協會理事長林興昱則認為，稽查員不可能拍照「以圖搜圖」查是否為網購平台的商品，關鍵仍回到藝人對表演藝術的底線與道德狀態。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306602%2Fphoto.png&q=75"></div><p align="center"><em>台灣規定須現場創作，飾品攤位卻引發是否成品的爭議。（圖／獨立特派員）</em></p>
-
-民國110年台灣全面取消考試審查改為登記制，年滿16歲上網登記、繳交200至500元即可領取街頭藝人證，兩到三年換發一次，有證便能上網預約場地。但門檻降低後，如何守住品質成為新難題。
-
-楊元慶以英國愛丁堡為例說明，當地採分級制，基礎場地小孩吹直笛也能申請，但較好的大空間須事前審核影片或資歷，確認能演出30至45分鐘才開放申請。徐開炫也肯定倫敦「蛋黃區與蛋白區」模式，指出柯芬園等高人流蛋黃區由主管機關與資深藝人定期審查，管理較嚴格但經濟效益佳、蛋白區人流少則靠藝人自制。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306605%2Fphoto.png&q=75"></div><p align="center"><em>台灣改採登記制後，年滿16歲上網登記即可取得證照。（圖／獨立特派員）</em></p>
-
-楊元慶也提到，韓國政府積極推動街頭藝術節，讓具備創作力的表演者有更多創作與演出舞台。他認為，台灣若提供更高空間讓街頭人員追尋，大家便會往好方向走，民眾也會覺得「這群人是一個很棒、在城市裡面美好的風景」。
-
-好的街頭表演就像城市裡的一道光，唯有兼顧合理規範與品質分級，才能為城市形象加分、相得益彰。
