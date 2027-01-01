@@ -158,8 +158,6 @@ Little Caliphs于2003年投入营运，目前在全马拥有537家分行，并�
 
 午夜12时整，烟花在独立广场上空绽放，伴随着大马旅游年官方主题曲《Surreal Experiences》，现场欢呼声此起彼落，迎接2027年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdcad056cb7b18393e40c5c0826adf6bc695b3338bd691-medium&q=75"></div>
-
 標籤：安华与数十万民众迎接2027 · 马来西亚旅游年同步揭幕、news malaysia
 
 

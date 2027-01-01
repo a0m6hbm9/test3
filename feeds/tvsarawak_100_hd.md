@@ -158,28 +158,6 @@ MCMC表示，这项年龄验证措施也是落实儿童保护守则（CPC）的�
 
 
 ---
-### Anwar meriahkan sambutan ambang Tahun Baharu 2027 di Dataran Merdeka
-
-*2026-12-31 15:27｜Vivie Emirza*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-2026-12-31T232730.907.png&q=75"></div>
-
-KUALA LUMPUR, 31 Dis: Perdana Menteri, Datuk Seri Anwar Ibrahim hadir memeriahkan sambutan ambang Tahun Baharu 2027 di Dataran Merdeka, di sini, malam ini, yang menghimpunkan ribuan pengunjung bagi meraikan ketibaan tahun baharu.
-
-Ketibaan Anwar kira-kira jam 11 malam disambut pengunjung yang memenuhi kawasan festival, dengan beliau turut meluangkan masa menyantuni orang ramai yang ingin bersalaman dan bergambar bersama.
-
-Turut hadir Menteri Pelancongan, Seni dan Budaya, Datuk Seri Tiong King Sing; Menteri Pertanian dan Keterjaminan Makanan, Datuk Seri Mohamad Sabu; serta Menteri di Jabatan Perdana Menteri (Wilayah Persekutuan), Hannah Yeoh.
-
-Sambutan bertemakan “Semangat Malaysia” itu dianjurkan bersempena Festival Tahun Baharu 2027 yang berlangsung selama lima hari bermula 30 Disember hingga 3 Januari, dengan pelbagai pengisian termasuk persembahan artis tempatan, aktiviti kebudayaan, pameran seni dan pertunjukan dron.
-
-Festival itu menyasarkan kehadiran lebih 200,000 pengunjung sepanjang tempoh penganjurannya.
-
-Acara kemuncak malam ini menampilkan persembahan artis tempatan sebelum diteruskan dengan kiraan detik dan pertunjukan bunga api bagi meraikan ketibaan tahun 2027.
-
-Penganjuran festival itu antara usaha mengetengahkan keunikan seni, budaya dan warisan negara, selain menyokong kempen Melawat Malaysia 2026–2027. -TVS
-
-
----
 ### Sarawak terus pacu pembangunan menyeluruh pada 2027
 
 *2026-12-31 15:01｜Atikah Norman*
@@ -216,11 +194,33 @@ Abang Johari turut mendoakan agar seluruh rakyat dikurniakan kesihatan yang baik
 
 
 ---
+### Anwar meriahkan sambutan ambang Tahun Baharu 2027 di Dataran Merdeka
+
+*2026-12-31 15:27｜Vivie Emirza*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-2026-12-31T232730.907.png&q=75"></div>
+
+KUALA LUMPUR, 31 Dis: Perdana Menteri, Datuk Seri Anwar Ibrahim hadir memeriahkan sambutan ambang Tahun Baharu 2027 di Dataran Merdeka, di sini, malam ini, yang menghimpunkan ribuan pengunjung bagi meraikan ketibaan tahun baharu.
+
+Ketibaan Anwar kira-kira jam 11 malam disambut pengunjung yang memenuhi kawasan festival, dengan beliau turut meluangkan masa menyantuni orang ramai yang ingin bersalaman dan bergambar bersama.
+
+Turut hadir Menteri Pelancongan, Seni dan Budaya, Datuk Seri Tiong King Sing; Menteri Pertanian dan Keterjaminan Makanan, Datuk Seri Mohamad Sabu; serta Menteri di Jabatan Perdana Menteri (Wilayah Persekutuan), Hannah Yeoh.
+
+Sambutan bertemakan “Semangat Malaysia” itu dianjurkan bersempena Festival Tahun Baharu 2027 yang berlangsung selama lima hari bermula 30 Disember hingga 3 Januari, dengan pelbagai pengisian termasuk persembahan artis tempatan, aktiviti kebudayaan, pameran seni dan pertunjukan dron.
+
+Festival itu menyasarkan kehadiran lebih 200,000 pengunjung sepanjang tempoh penganjurannya.
+
+Acara kemuncak malam ini menampilkan persembahan artis tempatan sebelum diteruskan dengan kiraan detik dan pertunjukan bunga api bagi meraikan ketibaan tahun 2027.
+
+Penganjuran festival itu antara usaha mengetengahkan keunikan seni, budaya dan warisan negara, selain menyokong kempen Melawat Malaysia 2026–2027. -TVS
+
+
+---
 ### Tiada lesen dan cukai jalan, penunggang motosikal bahayakan isteri, bayi
 
 *2026-12-31 23:27｜TVS*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/PIXX-20270101-PERAI-TVS-MOTOSIKAL-BAHAYA.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20270101-PERAI-TVS-MOTOSIKAL-BAHAYA.jpg&q=75"></div>
 
 PERAI, 1 Jan: Hasrat pasangan suami isteri muda membawa bayi mereka meraikan ambang Tahun Baharu terbantut apabila motosikal dinaiki mereka disita Jabatan Pengangkutan Jalan (JPJ) dalam operasi di Plaza Tol Jambatan Pulau Pinang dekat sini malam tadi.
 
@@ -248,7 +248,7 @@ Sementara itu, Zulkifly berkata, dalam operasi itu, pihaknya telah melakukan pem
 
 *2026-12-31 16:25｜Vivie Emirza*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/IMG_2287.JPG.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FIMG_2287.JPG.jpeg&q=75"></div>
 
 KUALA LUMPUR, 1 Jan: Laungan sorakan dan percikan bunga api mewarnai suasana sambutan ambang Tahun Baharu 2027 di ibu negara, ketika ribuan pengunjung berhimpun bagi meraikan detik peralihan tahun tepat jam 12 tengah malam.
 
@@ -270,35 +270,33 @@ Sambutan di ibu negara bukan sahaja meraikan permulaan tahun baharu, malah menja
 
 
 ---
-### Perpaduan kekuatan utama kemajuan Sarawak
+### 砂元首吁珍惜多元优势 共筑砂美好未来
 
-*2026-12-31 15:01｜Atikah Norman*
+*2027-01-01 03:39｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F09%2Fwan.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20270101-KUCHING-NADIMBOKHARI-AMBANG-TYT-PREMIER-01.jpg&q=75"></div>
 
-KUCHING, 31 Dis: Perpaduan dan keharmonian masyarakat berbilang kaum, agama serta budaya terus menjadi kekuatan utama Sarawak dalam mengekalkan kestabilan negeri, sekali gus memastikan agenda pembangunan dapat dilaksanakan secara berterusan.
+（古晋1日讯）砂元首敦旺朱乃迪指出，多元种族、宗教与文化之间的团结与和谐，是砂拉越维持和平稳定、推动持续发展的重要基础。
 
-Yang di-Pertua Negeri Sarawak, Tun Pehin Sri Dr Wan Junaidi Tuanku Jaafar berkata, semangat Segulai Sejalai perlu terus dipelihara sebagai pegangan bersama bagi memastikan Sarawak kekal maju, makmur dan sejahtera.
+他呼吁各族人民继续秉持“同心同行”精神，携手推动砂迈向进步、繁荣与安宁。
 
-“Perhimpunan rakyat daripada pelbagai kaum, agama dan budaya seperti yang kita saksikan pada malam ini mencerminkan keindahan kehidupan masyarakat Sarawak yang berteraskan keharmonian, semangat saling menghormati dan perpaduan yang utuh,” katanya.
+“今晚，来自不同种族、宗教及文化背景的民众欢聚一堂，充分展现砂社会和谐共处、相互尊重及紧密团结的美好面貌。”
 
-Beliau berkata demikian menerusi perutusan sempena sambutan Countdown Tahun Baharu 2027 di sini, malam ini.
+他昨晚在古晋举行的2027年跨年倒数庆典上通过视频发表献词时，如是指出。
 
-Menurutnya, Sarawak mencatat pelbagai kemajuan sepanjang 2026 meliputi pembangunan ekonomi, sosial, infrastruktur serta transformasi digital.
+旺朱乃迪指出，砂在2026年于经济、社会、基础设施建设及数码转型等领域取得多项进展，有赖于各族人民的共同努力与紧密合作。
 
-Katanya, segala kejayaan dan pencapaian itu merupakan hasil muafakat, dedikasi serta kerjasama erat seluruh rakyat tanpa mengira kaum, agama dan latar belakang.
+他也感谢所有直接或间接为砂发展作出贡献，以及维护砂和平、稳定与人民福祉的各界人士。
 
-“Saya ingin merakamkan setinggi-tinggi penghargaan kepada semua pihak yang telah memberikan sumbangan, sama ada secara langsung mahupun tidak langsung, dalam membangunkan Sarawak serta memelihara keamanan, kestabilan dan kesejahteraan rakyatnya,” ujarnya.
+此外，砂在再生能源、绿色经济、创新及数码化领域落实多项战略举措，进一步巩固经济增长基础，并为人民创造新机遇。
 
-Dalam pada itu, pelaksanaan pelbagai inisiatif strategik dalam bidang tenaga boleh diperbaharui, ekonomi hijau, inovasi dan pendigitalan turut memperkukuh asas pertumbuhan ekonomi negeri, selain membuka peluang baharu kepada rakyat.
+不过，他强调，发展成果必须公平惠及各阶层人民，包括城市及乡区居民。
 
-Bagaimanapun, beliau mengingatkan agar manfaat pembangunan dapat dinikmati secara adil dan saksama oleh seluruh lapisan masyarakat, termasuk penduduk di kawasan bandar dan luar bandar.
+旺朱乃迪指出，衡量一个地区的发展成就，不应仅着眼于经济表现及基础设施建设，更应重视能否建立一个团结、有知识、有诚信、相互尊重及关怀他人的社会。
 
-“Kita harus sentiasa ingat bahawa kemajuan sesebuah wilayah bukan sahaja diukur berdasarkan pencapaian ekonomi dan pembangunan fizikal, tetapi juga melalui keupayaannya membina sebuah masyarakat yang bersatu padu, berilmu, berintegriti, saling menghormati dan prihatin terhadap kesejahteraan sesama insan,” jelasnya.
+展望2027年，他呼吁全体砂拉越人民继续加强团结与合作，共同维护和平稳定。
 
-Sehubungan itu, Tun Wan Junaidi menyeru seluruh rakyat Sarawak agar terus memperkukuh semangat perpaduan dan muafakat serta bersama-sama memelihara keamanan dan kestabilan negeri.
-
-Beliau berharap semangat kebersamaan itu akan terus menjadi asas dalam membina masa depan Sarawak yang lebih maju, makmur dan sejahtera demi kepentingan generasi hari ini dan akan datang.-TVS
+他希望，全民携手合作的精神能继续成为砂发展的基础，为当代及未来世代建设更加进步、繁荣与安宁的砂拉越。
 
 
 ---
@@ -459,36 +457,6 @@ Beliau berharap semangat kebersamaan itu akan terus menjadi asas dalam membina m
 安华指出，随着政府迈入本届执政任期的最后一年，他与昌明政府团队将竭力履行职责，为下一代留下一个更加公平、繁荣及有尊严的马来西亚。
 
 “我们将继续仰望高远目标，同时脚踏实地。2027年新年快乐！我们将继续为大马及全体人民努力奋斗。”
-
-
----
-### 砂元首吁珍惜多元优势 共筑砂美好未来
-
-*2027-01-01 03:39｜Siaw Yan*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20270101-KUCHING-NADIMBOKHARI-AMBANG-TYT-PREMIER-01.jpg&q=75"></div>
-
-（古晋1日讯）砂元首敦旺朱乃迪指出，多元种族、宗教与文化之间的团结与和谐，是砂拉越维持和平稳定、推动持续发展的重要基础。
-
-他呼吁各族人民继续秉持“同心同行”精神，携手推动砂迈向进步、繁荣与安宁。
-
-“今晚，来自不同种族、宗教及文化背景的民众欢聚一堂，充分展现砂社会和谐共处、相互尊重及紧密团结的美好面貌。”
-
-他昨晚在古晋举行的2027年跨年倒数庆典上通过视频发表献词时，如是指出。
-
-旺朱乃迪指出，砂在2026年于经济、社会、基础设施建设及数码转型等领域取得多项进展，有赖于各族人民的共同努力与紧密合作。
-
-他也感谢所有直接或间接为砂发展作出贡献，以及维护砂和平、稳定与人民福祉的各界人士。
-
-此外，砂在再生能源、绿色经济、创新及数码化领域落实多项战略举措，进一步巩固经济增长基础，并为人民创造新机遇。
-
-不过，他强调，发展成果必须公平惠及各阶层人民，包括城市及乡区居民。
-
-旺朱乃迪指出，衡量一个地区的发展成就，不应仅着眼于经济表现及基础设施建设，更应重视能否建立一个团结、有知识、有诚信、相互尊重及关怀他人的社会。
-
-展望2027年，他呼吁全体砂拉越人民继续加强团结与合作，共同维护和平稳定。
-
-他希望，全民携手合作的精神能继续成为砂发展的基础，为当代及未来世代建设更加进步、繁荣与安宁的砂拉越。
 
 
 ---

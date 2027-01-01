@@ -1,3 +1,15 @@
+### Israeli strikes in Gaza kill 15 including two children
+
+*2027-01-01 22:12*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883699_2_20270101221209.jpg&q=75"></div>
+
+A mourner reacts at the funeral of members of the al-Khalili family, who were killed in an Israeli artillery shelling of their house. Photo: Reuters
+
+Israeli airstrikes and gunfire killed at least 15 people in Gaza on Friday including two children, according to rescue services, the highest single-day toll since new Prime Minister Gadi Eisenkot took office three weeks ago. Gaza's civil defence agency said seven of the dead including the two children were killed overnight in a strike on a house in the Al-Tuffah neighbourhood of Gaza City. Gaza's Al-Shifa Hospital said it had received seven bodies including a four-year-old child and a 15-year-old. An AFP journalist at the hospital saw corpses wrapped in shrouds and laid out on the floor, including a young boy, as grieving relatives gathered around. "We lost a little boy," said one mourner, Ola Al-Khalili, dark circles under her eyes after learning during the night that her brother and nephews had been killed. "What did he do to deserve this?" Another family member, Jalal Al-Khalili, said: "People were celebrating the arrival of 2027, while we were marking it in blood." The Gaza health ministry said on Tuesday that more than 75,000 Palestinians, most of them civilians, have been killed since Israel began its bombardment in Gaza, following Hamas attacks against Israel on October 7, 2023. While the ceasefire has reduced the intensity of fighting and Israeli bombardments, the Israeli military still carries out strikes in Gaza almost daily. (AFP)
+
+
+---
 ### Evening News on TV32 - Jan 01
 
 *2027-01-01 20:40*
@@ -593,15 +605,3 @@ US President Donald Trump is considering new military strikes against Iran, two 
 Antonio Guterres says the UN will stay in good hands as he passes the baton to the interim secretary-general, Catherine Pollard. Photo: Reuters
 
 UN Secretary-General Antonio Guterres bade farewell to UN staff and diplomats in New York on Wednesday as his 10-year tenure draws to a close. Amid applause and cheers from the crowd, Guterres made his way to a farewell ceremony at UN Headquarters in New York, where he thanked UN staff and diplomats for their dedication to the organisation. Portuguese Guterres laid a wreath at a memorial wall to pay tribute to UN personnel who lost their lives in the line of duty. "The staff of the UN has demonstrated, in very difficult times, an enormous dedication, an enormous professionalism and an enormous competence," he said. "Nothing that we were able to do during this period would have been possible without all the members of the staff of the UN," he added. Looking back on the financial difficulties faced by the organisation, Guterres said some UN staff members suffered as the body went through periods of extreme financial difficulties. "We had to reduce some posts. And I know that there was an enormous anxiety in many of you," he said. It was thanks to the dedication, understanding and additional efforts of UN staff that the organisation avoided financial collapse, he said. Guterres also thanked diplomats for their efforts to uphold multilateralism amid mounting challenges to international law. "It was largely thanks to the work of the permanent representatives in the UN that the UN was able to fight and win the battle in favour of multilateralism," he said. Guterres wished UN Under-Secretary-General for Management Strategy, Policy and Compliance Catherine Pollard success as she prepares to assume the leadership of the organisation, saying that "the UN will stay in good hands". The outgoing secretary-general said he would continue to perform his duties from Lisbon, Portugal, on Thursday, his final day in office, and remain committed to the values of the United Nations after leaving office. "I can guarantee that the values I fought for as secretary-general will be the values I will be fighting for as a citizen of the world," he said. Pollard was appointed caretaker UN secretary-general by the General Assembly for a two-month term beginning on January 1, 2027, following a recommendation from the Security Council, which failed to recommend a candidate to succeed Guterres. (Xinhua)
-
-
----
-### Musetti downs Djokovic to win Six Kings Slam
-
-*2026-12-31 07:34*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883470_1_20261231073454.jpg&q=75"></div>
-
-Lorenzo Musetti earned a US$6m payday by defeating Novak Djokovic to win the Six Kings Slam. Photo: Reuters
-
-Lorenzo Musetti won the Six Kings Slam exhibition tournament in Riyadh on Wednesday, beating Novak Djokovic in the final to pocket US$6 million in prize money. At the end of the four-day event in the Saudi capital, the 24-year-old Musetti prevailed 6-2, 5-7, 7-6 (7/4) in a final lasting almost three hours against the 39-year-old Serbian veteran. In the third-place play-off, world number three Carlos Alcaraz cruised past top-ranked Alexander Zverev 6-3, 6-1 in just 49 minutes. Originally scheduled for late October, the tournament was postponed by two months following attacks on Saudi Arabia by Yemen's Houthis. Former world number one Jannik Sinner, who won the first two editions in 2024 and 2025, had considered making his comeback in Riyadh but eventually withdrew from the six-player field. The Italian has not played since retaining his Wimbledon crown in July because of a knee injury. Sinner underwent surgery at the end of November and will also miss the first Grand Slam of the 2027 season, the Australian Open, which takes place in Melbourne from January 17-31. (AFP)

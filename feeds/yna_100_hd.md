@@ -138,7 +138,7 @@ BTS将于下月继续在澳大利亚墨尔本和悉尼举行世界巡演，之�
 
 与此同时，李在明还将“安全与生命”“公平与信任”“国家利益与和平”列为克服两极分化、夯实社会政策能力基础的三大支柱。李在明表示，将尽早收回战时作战指挥权，并通过围绕引进核动力潜艇开展韩美核燃料谈判等举措，夯实韩国主导半岛防卫的基础。将积极推动对告别停战体制、建立永久和平机制，以及实现韩半岛无核化等议题的深入讨论。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2027/01/01/ACK20270101000400881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2027%2F01%2F01%2FACK20270101000400881_01_i_P4.jpg&q=75"></div>
 
 资料图片：2026年12月31日，在青瓦台，李在明出席首席秘书和辅佐官会议。 韩联社
 
@@ -152,7 +152,7 @@ BTS将于下月继续在澳大利亚墨尔本和悉尼举行世界巡演，之�
 
 李在明表示，完成扭转民生困境这一重大使命，是时代赋予政治家李在明的责任。在剩余的3年5个月任期内，我每天都会竭尽全力工作。将用实际成果证明自己，以民生和改革成效接受国民评判，并为此承担责任。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110400001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123110400001300_P4.jpg&q=75"></div>
 
 资料图片：2026年12月31日，在青瓦台，李在明在首席秘书和辅佐官会议结束后向国民鞠躬致意。 韩联社
 
@@ -702,7 +702,7 @@ BTS于4月在京畿道高阳市举行“阿里郎”首站演唱会，之后在�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122704710001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：首尔一家大型超市 韩联社</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2027/01/01/PYH2027010108570088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜放烟花迎新年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010108570088100_P2.jpg&q=75"></div><p align="center"><em>朝鲜放烟花迎新年</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010106050088100_P2.jpg&q=75"></div><p align="center"><em>釜山无人机秀迎新年</em></p>
 
@@ -886,11 +886,11 @@ KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 
 2026年12月24日韩国主要报纸头条新闻
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2027/01/01/PYH2027010108570088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜放烟花迎新年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010108570088100_P2.jpg&q=75"></div><p align="center"><em>朝鲜放烟花迎新年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2027/01/01/PYH2027010106050088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>釜山无人机秀迎新年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010106050088100_P2.jpg&q=75"></div><p align="center"><em>釜山无人机秀迎新年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2027/01/01/PYH2027010105970088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明参拜显忠院</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010105970088100_P2.jpg&q=75"></div><p align="center"><em>李在明参拜显忠院</em></p>
 
 
 ---

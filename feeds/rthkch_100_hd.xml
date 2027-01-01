@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2027-01-01T21:06:00+08:00</updated>
+  <updated>2027-01-01T22:37:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,21 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883712-20270101.htm</id>
+    <title>兩名中國籍遊客在尼泊爾乘船墮湖　一人死亡另一人獲救</title>
+    <updated>2027-01-01T22:37:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883712_1_20270101223722.jpg&q=75"/>
+</p>
+<p>中國駐尼泊爾大使館表示，兩名中國籍遊客在旅遊城市博克拉乘船時墮湖，一人死亡、另一人獲救。 尼泊爾警方表示，兩名中國遊客當地1月1日凌晨，在費瓦湖乘船時意外墮湖，當局隨即展開搜救，將兩人救起。 其中28歲的中國籍男遊客獲救時失去意識，送院後證實不治，他同行的24歲中國籍女遊客獲救。 當地警方表示，事故原因仍在調查。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883712-20270101.htm"/>
+    <summary>中國駐尼泊爾大使館表示，兩名中國籍遊客在旅遊城市博克拉乘船時墮湖，一人死亡、另一人獲救。 尼泊爾警方表示，兩名中國遊客當地1月1日凌晨，在費瓦湖乘船時意外墮湖，當局隨即展開搜救，將兩人救起。 其中28歲的中國籍男遊客獲救時失去意識，送院後證...</summary>
+    <published>2027-01-01T22:37:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883711-20270101.htm</id>
     <title>破邊洲段今約830人爽約　7宗執法涉擅闖封閉範圍及非法露營等</title>
-    <updated>2027-01-01T21:06:00+08:00</updated>
+    <updated>2027-01-01T13:06:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883711_1_20270101210639.jpg&q=75"/>
 </p>
 <p>漁護署署長黎堅明與立法會議員方國珊於萬宜水庫副壩視察封閉非正式山徑的情況。（漁護署社交平台）
@@ -34,13 +46,14 @@
   </entry>
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883709-20270101.htm</id>
-    <title>錯誤</title>
-    <updated>2027-01-01T13:32:17.036921+00:00</updated>
+    <title>紅磡新海濱大型無人機表演加入煙火效果　展示羚羊及舞獅圖案</title>
+    <updated>2027-01-01T14:50:50.574014+00:00</updated>
     <content type="html"><![CDATA[
-<p>s: div: avatar-pos-main-body-top e: div: avatar-pos-main-body-top
+<p>紅磡新海濱晚上舉行兩場大型無人機表演，分別在晚上8時及9時舉行，主題為「紫氣東來·盛世迎新」。5000架無人機在維港上空呈現「HONG KONG 2027.01.01」、「羊羊大吉 財運亨通」以及「慶祝香港回歸祖國30周年」的字句。 首場特別加入200架帶煙火效果的無人機，又展示羚羊及舞獅的圖案。大批市民到場觀賞，舉起手機拍照留念。 發展局早前指，紅磡新海濱於去年3月底開幕，提供演展、文創、餐飲及寵物友善設施，無人機表演主題定期更新，一般於周五及周六晚上8時在維港夜空上演。元旦日的無人機表演，希望以科技點亮維港夜空。
 </p>]]></content>
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883709-20270101.htm"/>
-    <published>2027-01-01T00:00:00+00:00</published>
+    <summary>紅磡新海濱晚上舉行兩場大型無人機表演，分別在晚上8時及9時舉行，主題為「紫氣東來·盛世迎新」。5000架無人機在維港上空呈現「HONG KONG 2027.01.01」、「羊羊大吉 財運亨通」以及「慶祝香港回歸祖國30周年」的...</summary>
+    <published>2027-01-01T20:37:00+08:00</published>
   </entry>
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883708-20270101.htm</id>
@@ -291,15 +304,15 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883683-20270101.htm</id>
     <title>芙蓉泌村斜坡倒塌事件再有多人被落案起訴　案件明日提堂</title>
-    <updated>2027-01-01T06:57:00+00:00</updated>
+    <updated>2027-01-01T14:50:50.574014+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883683_1_20270101151538.jpg&q=75"/>
 </p>
 <p>芙蓉泌村斜坡倒塌事件再有多人被落案起訴，案件明日上午在東區裁判法院提堂。（港台圖片）
 </p>
-<p>飛鵝山芙蓉泌村有私人斜坡在周一倒塌，造成一名懷疑非法勞工死亡。警方先後拘捕多人，並落案起訴。 被補人中，一名31歲內地男子、兩名28歲及30歲外籍女子被暫控一項「違反逗留條件」罪。 另外一名57歲內地男子及5名年齡介乎26歲至55歲的外籍男子，亦已各被暫控一項協助及教唆他人違反逗留條件罪。 案件將於明日上午在東區裁判法院提堂。
+<p>飛鵝山芙蓉泌村有私人斜坡在周一倒塌，造成一名懷疑非法勞工死亡。警方先後拘捕多人，並落案起訴。 被捕人中，一名31歲內地男子、兩名28歲及30歲外籍女子被暫控一項「違反逗留條件」罪。 另外一名57歲內地男子及5名年齡介乎26歲至55歲的外籍男子，亦已各被暫控一項協助及教唆他人違反逗留條件罪。 案件將於明日上午在東區裁判法院提堂。
 </p>]]></content>
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883683-20270101.htm"/>
-    <summary>飛鵝山芙蓉泌村有私人斜坡在周一倒塌，造成一名懷疑非法勞工死亡。警方先後拘捕多人，並落案起訴。 被補人中，一名31歲內地男子、兩名28歲及30歲外籍女子被暫控一項「違反逗留條件」罪。 另外一名57歲內地男子及5名年齡介乎26歲至55歲的外籍男...</summary>
+    <summary>飛鵝山芙蓉泌村有私人斜坡在周一倒塌，造成一名懷疑非法勞工死亡。警方先後拘捕多人，並落案起訴。 被捕人中，一名31歲內地男子、兩名28歲及30歲外籍女子被暫控一項「違反逗留條件」罪。 另外一名57歲內地男子及5名年齡介乎26歲至55歲的外籍男...</summary>
     <published>2027-01-01T14:57:00+08:00</published>
   </entry>
   <entry>
@@ -1359,19 +1372,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883587-20261231.htm"/>
     <summary>警務處昨日下午發現「香港警察招募App」有帳戶遭未經授權登入，已即時展開調查及採取相應的跟進措施。 初步調查顯示，是次事故涉及約540個帳戶。警方正逐一聯絡有關帳戶的用家，以核實帳戶的個人資料是否真實，並提醒他們提高警覺，慎防任何可疑電話或...</summary>
     <published>2026-12-31T22:27:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883585-20261231.htm</id>
-    <title>港安醫院兩分院病人資料外洩　醫衞局暫停院方與醫健通連接</title>
-    <updated>2027-01-01T12:51:08.859497+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883585_1_20261231230352.jpg&q=75"/>
-</p>
-<p>醫務衞生局表示，高度關注港安醫院網絡安全事故。(港台圖片)
-</p>
-<p>醫務衞生局表示，高度關注港安醫院網絡安全事故，審慎起見已即時暫停該院所有醫療機構與醫健通系統的連接，以確保醫健通的系統安全及完整性，直至確認所有系統安全風險已經受控。 醫衞局轄下電子健康紀錄統籌處今日接獲港安醫院通報，事故影響範圍較原先通報遠為廣泛。司徒拔道分院的病人紀錄系統和荃灣分院的診斷影像部病人紀錄系統曾遭未經授權存取，分別導致64萬6600名人士和96萬5000名人士的個人資料及病歷紀錄外洩。統籌處已即時要求港安醫院採取一切必要措施，徹底隔離受影響系統、堵塞已知及潛在保安漏洞、妥善處理及減低對病人的影響，並就事故提交再進一步詳細跟進報告。 當局表示，醫健通系統其間整體運作一直維持正常，未有受到任何入侵，現階段亦未有資料顯示港安醫院內部系統外洩資料涉及醫健通系統資料。醫衞局已要求港安醫院即時啓動應變方案，並因應個別個案所需，與局方保持聯絡以作出適切安排，確保妥善進行病人護理。 另外，醫衞局正聯同創新科技及工業局與香港網絡安全事故協調中心合作，為高風險醫健通登記醫護提供者就經互聯網存取並處理個人資料的重要系統，提供一次性AI保安掃描。醫衞局昨日收到港安醫院的申請，會盡快提供協助。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883585-20261231.htm"/>
-    <summary>醫務衞生局表示，高度關注港安醫院網絡安全事故，審慎起見已即時暫停該院所有醫療機構與醫健通系統的連接，以確保醫健通的系統安全及完整性，直至確認所有系統安全風險已經受控。 醫衞局轄下電子健康紀錄統籌處今日接獲港安醫院通報，事故影響範圍較原先通報...</summary>
-    <published>2026-12-31T22:21:00+08:00</published>
   </entry>
 </feed>

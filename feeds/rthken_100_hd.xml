@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/en/</id>
   <title>RTHK English News (Hong Kong public broadcaster)</title>
-  <updated>2027-01-01T20:40:00+08:00</updated>
+  <updated>2027-01-01T22:12:00+08:00</updated>
   <author>
     <name>RTHK English News (Hong Kong public broadcaster)</name>
   </author>
@@ -10,6 +10,20 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>RTHK English News (Hong Kong public broadcaster) 自動轉載 ─ 授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾</subtitle>
+  <entry>
+    <id>https://news.rthk.hk/rthk/en/component/k2/1883699-20270101.htm</id>
+    <title>Israeli strikes in Gaza kill 15 including two children</title>
+    <updated>2027-01-01T22:12:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883699_2_20270101221209.jpg&q=75"/>
+</p>
+<p>A mourner reacts at the funeral of members of the al-Khalili family, who were killed in an Israeli artillery shelling of their house. Photo: Reuters
+</p>
+<p>Israeli airstrikes and gunfire killed at least 15 people in Gaza on Friday including two children, according to rescue services, the highest single-day toll since new Prime Minister Gadi Eisenkot took office three weeks ago. Gaza's civil defence agency said seven of the dead including the two children were killed overnight in a strike on a house in the Al-Tuffah neighbourhood of Gaza City. Gaza's Al-Shifa Hospital said it had received seven bodies including a four-year-old child and a 15-year-old. An AFP journalist at the hospital saw corpses wrapped in shrouds and laid out on the floor, including a young boy, as grieving relatives gathered around. "We lost a little boy," said one mourner, Ola Al-Khalili, dark circles under her eyes after learning during the night that her brother and nephews had been killed. "What did he do to deserve this?" Another family member, Jalal Al-Khalili, said: "People were celebrating the arrival of 2027, while we were marking it in blood." The Gaza health ministry said on Tuesday that more than 75,000 Palestinians, most of them civilians, have been killed since Israel began its bombardment in Gaza, following Hamas attacks against Israel on October 7, 2023. While the ceasefire has reduced the intensity of fighting and Israeli bombardments, the Israeli military still carries out strikes in Gaza almost daily. (AFP)
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/en/component/k2/1883699-20270101.htm"/>
+    <summary>Israeli airstrikes and gunfire killed at least 15 people in Gaza on Friday including two children, according to rescue s...</summary>
+    <published>2027-01-01T22:12:00+08:00</published>
+  </entry>
   <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1883710-20270101.htm</id>
     <title>Evening News on TV32 - Jan 01</title>
@@ -1469,19 +1483,5 @@
     <link href="https://news.rthk.hk/rthk/en/component/k2/1883267-20261229.htm"/>
     <summary>Mainland and Hong Kong stocks closed up on Tuesday as technology shares rebounded in line with Asian peers and investors...</summary>
     <published>2026-12-29T16:55:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/en/component/k2/1883250-20261229.htm</id>
-    <title>Quantum chip network goes online to aid in cyber fight</title>
-    <updated>2027-01-01T12:48:57.329150+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883250_2_20261229163238.jpg&q=75"/>
-</p>
-<p>Liu Ai-Qun, with his research team, shows the housing for one of the quantum communication chips. Photo: RTHK.
-</p>
-<p>Hong Kong Polytechnic University announced on Tuesday it has set up a 150-kilometre-long, high-speed quantum chip network, spanning eastern and western Hong Kong, to help battle growing cybersecurity challenges faced by the city. The move comes at a time when artificial intelligence advances have accelerated the growth in cybersecurity threats that Hong Kong faces, as seen in an increase in high-profile cases of data breaches that have led to more and more "precision scams". Set up by chair professor Liu Ai-Qun and his research team at The Research Institute for Quantum Technology, the network connects PolyU's Hung Hom campus to data centres in locations such as Tseung Kwan O and Tuen Mun. The network can counter AI-related cybersecurity threats and operates concurrently with traditional encryption methods, providing an additional layer of protection alongside existing cybersecurity defence systems. It is the world's first chip-based quantum key distribution network to achieve a tested distance of 150 kilometres in a real-world commercial environment, and Liu hopes the network can be put to work soon. "We are working very hard," Liu said. "We want to look for... the real solution for industry, the bank, for the infrastructure company." The high-speed quantum chip network is being deployed in a testing phase to validate its security capabilities across different scenarios.
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/en/component/k2/1883250-20261229.htm"/>
-    <summary>Hong Kong Polytechnic University announced on Tuesday it has set up a 150-kilometre-long, high-speed quantum chip networ...</summary>
-    <published>2026-12-29T16:32:00+08:00</published>
   </entry>
 </feed>

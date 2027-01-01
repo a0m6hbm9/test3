@@ -1,3 +1,15 @@
+### Israeli strikes in Gaza kill 15 including two children
+
+*2027-01-01 22:12*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883699_2_20270101221209.jpg&q=75"></div>
+
+A mourner reacts at the funeral of members of the al-Khalili family, who were killed in an Israeli artillery shelling of their house. Photo: Reuters
+
+Israeli airstrikes and gunfire killed at least 15 people in Gaza on Friday including two children, according to rescue services, the highest single-day toll since new Prime Minister Gadi Eisenkot took office three weeks ago. Gaza's civil defence agency said seven of the dead including the two children were killed overnight in a strike on a house in the Al-Tuffah neighbourhood of Gaza City. Gaza's Al-Shifa Hospital said it had received seven bodies including a four-year-old child and a 15-year-old. An AFP journalist at the hospital saw corpses wrapped in shrouds and laid out on the floor, including a young boy, as grieving relatives gathered around. "We lost a little boy," said one mourner, Ola Al-Khalili, dark circles under her eyes after learning during the night that her brother and nephews had been killed. "What did he do to deserve this?" Another family member, Jalal Al-Khalili, said: "People were celebrating the arrival of 2027, while we were marking it in blood." The Gaza health ministry said on Tuesday that more than 75,000 Palestinians, most of them civilians, have been killed since Israel began its bombardment in Gaza, following Hamas attacks against Israel on October 7, 2023. While the ceasefire has reduced the intensity of fighting and Israeli bombardments, the Israeli military still carries out strikes in Gaza almost daily. (AFP)
+
+
+---
 ### Evening News on TV32 - Jan 01
 
 *2027-01-01 20:40*
@@ -1211,15 +1223,3 @@ Queen Mary Hospital on Tuesday said all lifts in its new clinical building have 
 The Hang Seng Index ended trading for the day up 112 points, or 0.5 percent, at 22,496 in Hong Kong on Tuesday. File photo: RTHK
 
 Mainland and Hong Kong stocks closed up on Tuesday as technology shares rebounded in line with Asian peers and investors have so far downplayed US attacks on Cuba. The benchmark Hang Seng Index ended trading for the day up 112 points, or 0.5 percent, at 22,496 on turnover of HK$138.66 billion. The tech index rose 16 points, or 0.5 percent, to 3,512 while the China Enterprises Index was 36 points, or 0.5 percent, higher at 7,646. Shares of Zhongji Innolight, a mainland manufacturer of optical transceiver modules used in AI data centres, rose 3.6 percent in mainland trade and 6.7 percent in Hong Kong. On the mainland, the Shanghai Composite Index ended eight points, or 0.25 percent, up at 3,562 on turnover of 528.16 billion yuan. The Shenzhen Component Index rose 42 points, or 0.42 percent, to 10,317 on turnover of 636.39 billion yuan while the ChiNext Index inched up five points, or 0.23 percent, to 2,199 on turnover of 282.58 billion yuan. The 5G Communication Index rose 1.9 percent. The index has fallen nearly 20 percent this month, weighed down by concerns over global AI capital spending and US curbs on chip exports to China. The CSI Artificial Intelligence Index gained 1.7 percent. Asian share markets edged higher on Tuesday on relief a US military strike on Cuba had not drawn any retaliation, holding out the hope the incident would be contained. Meanwhile, cybersecurity-related concept shares extended their rally, with Integrity Technology Group and Qi An Xin Technology Group up 20 percent each. Hackers using AI breached settlement accounts at more than 50 third-party payment firms in China, with one company losing millions of yuan, news outlet Caixin reported on Saturday. Onshore real estate shares dropped 2.5 percent while consumer staples stocks rose 0.4 percent. In Tokyo, the Nikkei climbed up 808 points, or 1.4 percent, to end the day at 60,755 as chip-sector equipment makers Advantest and Tokyo Electron gained 3.3 and 2.9 percent, respectively. The broader Topix added 40 points, or 1 percent, to end at 3,956.62. In Seoul, the Kospi closed up 99 points, or 1.93 percent, at 5,238 amid gains of 1.34 percent for index heavyweight chipmaker Samsung Electronics and 2.03 percent for peer SK Hynix. (Agencies)
-
-
----
-### Quantum chip network goes online to aid in cyber fight
-
-*2026-12-29 16:32*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883250_2_20261229163238.jpg&q=75"></div>
-
-Liu Ai-Qun, with his research team, shows the housing for one of the quantum communication chips. Photo: RTHK.
-
-Hong Kong Polytechnic University announced on Tuesday it has set up a 150-kilometre-long, high-speed quantum chip network, spanning eastern and western Hong Kong, to help battle growing cybersecurity challenges faced by the city. The move comes at a time when artificial intelligence advances have accelerated the growth in cybersecurity threats that Hong Kong faces, as seen in an increase in high-profile cases of data breaches that have led to more and more "precision scams". Set up by chair professor Liu Ai-Qun and his research team at The Research Institute for Quantum Technology, the network connects PolyU's Hung Hom campus to data centres in locations such as Tseung Kwan O and Tuen Mun. The network can counter AI-related cybersecurity threats and operates concurrently with traditional encryption methods, providing an additional layer of protection alongside existing cybersecurity defence systems. It is the world's first chip-based quantum key distribution network to achieve a tested distance of 150 kilometres in a real-world commercial environment, and Liu hopes the network can be put to work soon. "We are working very hard," Liu said. "We want to look for... the real solution for industry, the bank, for the infrastructure company." The high-speed quantum chip network is being deployed in a testing phase to validate its security capabilities across different scenarios.

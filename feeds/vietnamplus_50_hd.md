@@ -162,7 +162,7 @@
 
 2026年，世界发生深刻变化，越南在联合国留下了鲜明印记。值此新的一年到来之际，越南常驻联合国代表团团长杜雄越大使接受了越通社记者采访，就越南2026年的贡献成果以及2027年的工作方向分享了看法。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/5b1fJ1orzMo/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F5b1fJ1orzMo%2Fhqdefault.jpg&q=75"></div>
 
 杜雄越大使指出，2026年从年初到年末，我们目睹了单边主义、强权政治和使用武力的行为日益增多，违反《联合国宪章》和国际法的现象不断出现。
 
@@ -190,7 +190,7 @@
 
 越通社顺化——1月1日，2027年顺化文化节组委会在顺化皇城午门区域举行2027年顺化文化节发布活动，并再现阮朝颁朔礼。这是2027年顺化文化节系列活动的开篇活动，同时也向公众和游客展示阮朝一项独具特色的宫廷礼仪。 2027年顺化文化节以“文化遗产与融入、发展”为主题，贯穿全年举办，从2027年顺化文化节发布活动及颁朔礼再现活动，一直延续至2027年12月31日举行的“倒计时迎接2028年新年”文艺活动。 顺化古都遗迹保护中心主任黄越忠表示，2027年顺化文化节将继续按照四季节庆模式举办，通过打造具有品牌特色的文化活动和项目，在全年形成丰富多样的文化、艺术和遗产体验系列。 春季节庆——“古都之春”（1月至3月），重点介绍具有代表性的宫廷节庆、传统节庆和民间节庆。夏季节庆——“皇城焕彩”（4月至6月），重点活动包括“梦幻皇宫”活动（4月28日至5月1日）、2027年越南传统工艺精华节、顺化国际文化节周（6月6日至10日）以及顺化国际灯光节（6月11日至13日）。秋季节庆——“顺化入秋”（7月至9月），将带来文化、艺术、体育活动以及遗产体验项目。冬季节庆——“顺化之冬”（10月至12月），重点开展节庆活动以及文化和艺术体验活动。 阮朝颁朔礼再现活动原本于农历年末举行，在君主时代的政治、文化和社会生活中具有重要意义。每年，钦天监完成历书编纂后，朝廷便在礼部和钦天监官员的主持下举行颁朔礼。历书被送入皇宫供皇室使用，同时颁发给京城官员和各地方，并向民众分发。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbakSMZDqrkuEww3UIgkcnLFWmE54jr2suwfZGcWCxzGmzlWQH2V61BR1byFYyhk7q6U7lfRa-XPq1MMWKRaKDXk3HS_GAR1d3KRTvhfEflDTp2Yozd7c87mtE4hOl4nx2ouomAqUjRD2AbulUPbMtFiA/vnanet_potal-cong-bo-festival-hue-2027-va-tai-hien-le-ban-lich-nam-moi-thoi-nguyen-9258110.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbakSMZDqrkuEww3UIgkcnLFWmE54jr2suwfZGcWCxzGmzlWQH2V61BR1byFYyhk7q6U7lfRa-XPq1MMWKRaKDXk3HS_GAR1d3KRTvhfEflDTp2Yozd7c87mtE4hOl4nx2ouomAqUjRD2AbulUPbMtFiA%2Fvnanet_potal-cong-bo-festival-hue-2027-va-tai-hien-le-ban-lich-nam-moi-thoi-nguyen-9258110.jpg.avif&q=75"></div>
 
 再现阮朝颁朔礼的场景。图自越通社
 
@@ -204,7 +204,7 @@
 
 *2027-01-01 19:32｜更新：2027-01-01 19:45*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQtyjWiIZkZA1uKvIuDTR9btaoRBsIJ5TZjMHXDp59tRXxbftzDSXK2_pxR1wuAF6KbXcrblYuN4EyerfkeiIS6hSxXtmSQHHMjwZoF8duLaXzoXBcGclguDNzam-04wfvJw/vnanet_potal-apec-2027-khoi-nguon-suc-manh-kieu-bao-9258256.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQtyjWiIZkZA1uKvIuDTR9btaoRBsIJ5TZjMHXDp59tRXxbftzDSXK2_pxR1wuAF6KbXcrblYuN4EyerfkeiIS6hSxXtmSQHHMjwZoF8duLaXzoXBcGclguDNzam-04wfvJw%2Fvnanet_potal-apec-2027-khoi-nguon-suc-manh-kieu-bao-9258256.jpg.webp&q=75"></div>
 
 越通社首尔——越南主办2027 APEC“越南年”，不仅为提升国家地位、促进经济合作和宣传国家形象带来机遇，也为海外越南人社群发挥知识、经验和国际关系网络等优势创造了更广阔的空间，使其能够为祖国发展作出切实贡献。 在接受越通社驻首尔记者采访时，韩国越南人总会（AVCK）主席、韩国越南企业协会（BAViK）主席陶俊雄表示，他期待2027 APEC“越南年”成为推动越南与各成员经济体加强联系的动力，同时创造机遇，将海外越南人的资源转化为经济、科技和人力资源发展等领域的具体合作活动。 陶俊雄认为，为有效把握2027 APEC“越南年”带来的机遇，宣传越南的发展潜力和投资环境，提升国家地位，越南可以重点推进三个方向。首先是将国家品牌定位与创新发展相结合。 其次是将多边外交与地方经济促进活动相结合。在多个省市举办系列APEC活动，将为各地方直接向国际企业界介绍投资环境、基础设施、旅游潜力和特色产品创造机会。 谈及海外越南人社群对2027 APEC “越南年”成功举办所发挥的作用，陶俊雄认为，生活和工作在APEC成员经济体的越南知识分子、科技专家和企业家队伍，正是“民间大使”，同时也是能够直接参与东道国各项活动的战略资源。 在经济领域，海外越南企业家协会可以与国内有关机构密切配合，联系并邀请所在国大型集团、行业协会和投资基金参加APEC工商领导人峰会（APEC CEO Summit）以及相关配套贸易和投资促进活动。 另一个重要的贡献领域是知识支持和专业咨询。在科研院所、高校和科技集团工作的海外越南专家、科学家可以参与建言献策，分享国际经验，为越南在数字化转型、高素质人力资源发展和可持续供应链建设等方面的倡议作出贡献。 除经济和知识资源外，陶俊雄特别强调，海外越南人社群在2027 APEC “越南年”筹备阶段就发挥传播信息、宣传国家形象的重要作用。 陶俊雄表示，韩国越南人社群希望继续发挥桥梁作用，不仅致力于保护文化特色、心系祖国，还积极为国家发展以及越韩全面战略伙伴关系作出直接贡献。 2027 APEC “越南年”为海外越南人社团、企业家、知识分子和专家发挥自身优势提供了机遇，有助于加强两国机构、组织和企业之间的联系，推动多边外交活动带来的机遇转化为双边合作的实际成果。（完）
 
@@ -218,7 +218,7 @@
 
 1月1日上午，丰芽－格邦国家公园管理委员会举行仪式，迎接2027年首批前来参观这一世界自然遗产的游客。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/s-u8j1ecu_g/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fs-u8j1ecu_g%2Fhqdefault.jpg&q=75"></div>
 
 游客们获赠鲜花和新年红包，并在友好热情的氛围中受到欢迎，随后开启洞穴探秘之旅。
 
@@ -270,7 +270,7 @@
 
 越通社广义——在世界各地喜迎2027新年的氛围中，广义省昆普隆乡（Kon Plông）乡的莫南人（Mơ Nâm，色当族的一个支系）以悠扬的铜锣声、欢快的爽舞（Xoang）以及动听的莫南民歌等富有民族文化特色的方式迎接新年。 早在12月31日晚，昆普隆乡的莫南族同胞纷纷汇聚于东长山美食文化空间。在松林掩映下，伴着微凉的夜风，乡亲们共同欣赏了由昆普隆乡人民委员会举办的“迎接2027新年”艺术表演节目。 铜锣声响彻山林，宛如大山的问候，盛情邀约四方宾朋相聚于此，共享迎接新年喜悦。 昆普隆乡居民阿稳说，“当地居民都十分兴奋，还专门献上了一场铜锣表演。大家盼望2027年平安幸福，家家户户丰衣足食，山地庄稼喜获丰收。”
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/sdbOU5XlTcfm_3vSOhU2tESMZDqrkuEww3UIgkcnLFXtRKosmKs9dQleXho6P-4M8qBJ-GNzLymdWjZ9_AlDSomYRPYhYVptVa0C3SppKWfPVaC8FOf0uYhar06A46nhn1wT1HORt0-UfhmcuNu6qQ/vnanet_potal-nguoi-mo-nam-o-quang-ngai-don-chao-nam-moi-2027-9257513-1.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FsdbOU5XlTcfm_3vSOhU2tESMZDqrkuEww3UIgkcnLFXtRKosmKs9dQleXho6P-4M8qBJ-GNzLymdWjZ9_AlDSomYRPYhYVptVa0C3SppKWfPVaC8FOf0uYhar06A46nhn1wT1HORt0-UfhmcuNu6qQ%2Fvnanet_potal-nguoi-mo-nam-o-quang-ngai-don-chao-nam-moi-2027-9257513-1.jpg.avif&q=75"></div>
 
 莫南人以悠扬的铜锣声、欢快的爽舞以及动听的莫南民歌等富有民族文化特色的方式迎接新年。图自越通社
 
@@ -396,7 +396,7 @@
 
 *2027-01-01 17:21｜更新：2027-01-01 18:16*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQtz48t15MSUYzhlXOO4lTR7GoRBsIJ5TZjMHXDp59tRXxXysodtkAFlAI290NIZNXpCouDwAbVTy73sbi6DeUAEDQD8RgcbF_mqWItgYotvsm01WRhYXl_KPpUxoas3uoiu3yRpB1AbVt7dbKtEnBrL2KYvTFlcVlpxMi1JtvNebS/vnanet_potal-ky-niem-68-nam-cach-mang-cuba-thanh-cong-tham-tinh-doan-ket-viet-nam-cuba-9258465.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQtz48t15MSUYzhlXOO4lTR7GoRBsIJ5TZjMHXDp59tRXxXysodtkAFlAI290NIZNXpCouDwAbVTy73sbi6DeUAEDQD8RgcbF_mqWItgYotvsm01WRhYXl_KPpUxoas3uoiu3yRpB1AbVt7dbKtEnBrL2KYvTFlcVlpxMi1JtvNebS%2Fvnanet_potal-ky-niem-68-nam-cach-mang-cuba-thanh-cong-tham-tinh-doan-ket-viet-nam-cuba-9258465.jpg.webp&q=75"></div>
 
 越通社河内——1月1日上午，古巴驻越南大使馆在河内市南门坊骚坛花园举行古巴革命胜利68周年（1959年1月1日—2027年1月1日）纪念活动。 古巴驻越南大使罗赫略·波兰科·富恩特斯（Rogelio Polanco Fuentes）、巴勒斯坦驻越大使沙迪·阿布·扎尔卡（Shadi Abu Zarqa）以及越南友好组织联合会、越古友好协会、各社会团体代表、越南友好人士和旅越古巴人出席活动。 在古巴民族英雄何塞·马蒂雕像前，罗赫略·波兰科·富恩特斯回顾了古巴68年来建设和捍卫革命成果的历程，强调了一代又一代古巴人民为捍卫独立自由所作出的不懈努力与巨大牺牲，重申古巴人民的民族自决权，并强调不断改善人民生活。 罗赫略·波兰科·富恩特斯向越南党、国家、各机关团体及人民坚定支持古巴独立、主权和领土完整表达诚挚感谢，并对越南人民在困难时期给予古巴人民的团结支持和无私帮助深表感动与感谢。 回顾两国关系史上的重要里程碑时，罗赫略·波兰科·富恩特斯表示，1967年1月2日，古巴领袖菲德尔·卡斯特罗在革命广场举行的古巴革命胜利8周年纪念典礼上曾明确指出，越南人民的斗争也是为了全球人类和古巴人民的斗争，并提议将1967年命名为“英勇的越南年”。 罗赫略·波兰科·富恩特斯强调，菲德尔·卡斯特罗的光辉榜样与宝贵遗产将继续照亮古巴人民保卫祖国的征程；同时他重温了胡志明主席于1946年12月19日发表的《全国抗战号召书》中所彰显的越南民族坚韧不屈的意志。 越古友好协会常务副主席阮曰草在活动上发言时强调，古巴革命具有历史意义，开辟了一条追求民主、社会公平、重视人的价值并弘扬国际团结精神的发展道路，有力鼓舞了拉丁美洲、亚洲和非洲各国人民为争取民族独立和发展而斗争。 阮曰草向古巴人民致以诚挚祝贺，并重申越古两国人民在争取和平、民族独立和社会主义事业中结下的特殊团结与传统友谊。（完）
 
@@ -410,7 +410,7 @@
 
 越通社河内——越南马戏联合会主席宋全胜1月1日透露，小丑巨星大卫·拉里伯（David Larible）已抵达越南，并参加由越南马戏联合会举办的“马戏明星与世界小丑之王大卫·拉里伯”演出，为迎接2027年新年的文艺演出活动拉开序幕。首都观众将有机会于2027年1月1日、2日、3日、9日和10日，在河内中央马戏场（陈仁宗街67—69号）欣赏世界著名马戏艺术家大卫·拉里伯风趣、独特的表演。演出每天安排两场，分别于10时和16时30分举行。 这是大卫·拉里伯首次来越南及东南亚地区演出。为邀请这位意大利“世界小丑之王”来越南演出，越南马戏联合会花费了约两年时间进行联系、洽谈并安排演出日程。 在迎接2027年新年的“马戏明星与世界小丑之王大卫·拉里伯”演出中，这位艺术家将通过多个具有鲜明个人风格的节目，直接为观众表演并与观众互动，包括音乐小丑互动表演、歌剧片段再现、水中小丑、歌唱小丑等。凭借富有表现力的肢体语言、动作、眼神以及灵活的临场应变能力，他能够从看似十分平常的生活情境中制造笑声，让观众成为舞台故事的一部分。 除国际艺术家的表演外，越南马戏联合会的艺术家也将参加此次演出，带来“Duo Love”“空中吊环剑技”“滚筒平衡”“惊险旋转”等多个精彩节目。 宋全胜表示，邀请“世界小丑之王”大卫·拉里伯来越南演出，有助于为公众带来具有国际元素的演出活动，同时也为越南国内艺术家创造了与世界小丑艺术领域代表性人物之一交流、学习经验的机会。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbakSMZDqrkuEww3UIgkcnLFV_Sx-3ylIOePRZKUp8W4a6f2ZInuWTktsIgxfHr5dSMgj2WCYJfIdBV3-bcegl09P40C9LknHXcMRLMEfOiUqbmEee70msNd4QnCPEVeQV4w/vnanet_potal-vua-he-the-gioi-david-larible-den-viet-nam-bieu-dien-9258857.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbakSMZDqrkuEww3UIgkcnLFV_Sx-3ylIOePRZKUp8W4a6f2ZInuWTktsIgxfHr5dSMgj2WCYJfIdBV3-bcegl09P40C9LknHXcMRLMEfOiUqbmEee70msNd4QnCPEVeQV4w%2Fvnanet_potal-vua-he-the-gioi-david-larible-den-viet-nam-bieu-dien-9258857.jpg.avif&q=75"></div>
 
 小丑巨星大卫·拉里伯在《马戏明星与世界小丑之王大卫·拉里伯》节目中表演。图自越通社
 
@@ -426,13 +426,13 @@
 
 越通社新闻下午茶为您梳理今日主要资讯，每天一分钟，知晓天下事！
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/xX4FBcBlAcyvhgPS0_UDaWHTwMvm8nhGd1DY6xYpglZu2xiSyHO-dp9zbvs4sHg3EfLilWepqhBdqBYdgUVbBw/tong-bi-thu-chu-tich-nuoc-to-lam-1.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDaWHTwMvm8nhGd1DY6xYpglZu2xiSyHO-dp9zbvs4sHg3EfLilWepqhBdqBYdgUVbBw%2Ftong-bi-thu-chu-tich-nuoc-to-lam-1.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林。
 
 越通社河内——·越共中央总书记、国家主席苏林关于越南主办2027年APEC领导人会议的寄语。 更多 ·值此2027年新年来临之际，越共中央总书记、国家主席苏林发表主题为 《2027年加速发展之年的越南内生动力》的署名文章。 更多 ·12月31日，越共中央宣教部在河内举行全国2026年宣教工作总结暨2027年工作任务部署会议。越共中央总书记、国家主席苏林出席并发表重要讲话。 更多 ·1月1日上午，越共中央政治局委员、国会主席陈青敏在芹苴市盛春乡与芹苴市、盛春乡领导和寻于高中历届管理人员、教师和校友代表一同出席寻于高中校友联络处成立29周年（1998年1月1日—2027年1月1日）传统见面会。 更多 ·2026年，世界发生深刻变化，越南在联合国留下了鲜明印记。值此新的一年到来之际，越南常驻联合国代表团团长杜雄越大使接受了越通社记者采访，就越南2026年的贡献成果以及2027年的工作方向分享了看法。 更多
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbakSMZDqrkuEww3UIgkcnLFXjEda7fdtw2CVTY6dw8ODHMPS4GxEzM2ZY1_HqmgoEr6ut6oKkJit09laoxPqMfcdYlNAcmKfjslp8Zr_5Kubde2LsYA1V4XL05av0q9lcI6JxkSgqbuy0-gA1jnbKQtE/vnanet_potal-tau-tuan-tra-cua-luc-luong-bao-ve-bo-bien-an-do-tham-thanh-pho-ho-chi-minh-9258450.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbakSMZDqrkuEww3UIgkcnLFXjEda7fdtw2CVTY6dw8ODHMPS4GxEzM2ZY1_HqmgoEr6ut6oKkJit09laoxPqMfcdYlNAcmKfjslp8Zr_5Kubde2LsYA1V4XL05av0q9lcI6JxkSgqbuy0-gA1jnbKQtE%2Fvnanet_potal-tau-tuan-tra-cua-luc-luong-bao-ve-bo-bien-an-do-tham-thanh-pho-ho-chi-minh-9258450.jpg.avif&q=75"></div>
 
 印度海岸警卫队ICGS SAKSHAM号舰及115名军官和船员抵达龙屋—庆会国际港，开始为期3天的访问。图自越通社
 
@@ -440,7 +440,7 @@
 
 ·1月1日，在越南民族文化旅游村（河内市兑方乡）举行的“山区集市——迎接2027新年”活动，在新年伊始为游客呈现了特色文化、美食与艺术空间。 更多
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/sdbOU5XlTcfm_3vSOhU2tESMZDqrkuEww3UIgkcnLFU4i6dgrO66z-bsRHj5lvaKu0FtWjdVpbiwLLRkuPtMF38bG3JOgZvJi_DqGRN4H5EZNKjXrQN5DoQTUs9D29hP/vnanet_potal-son-la-cao-nguyen-moc-chau-mua-xuan-ve-8588108.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FsdbOU5XlTcfm_3vSOhU2tESMZDqrkuEww3UIgkcnLFU4i6dgrO66z-bsRHj5lvaKu0FtWjdVpbiwLLRkuPtMF38bG3JOgZvJi_DqGRN4H5EZNKjXrQN5DoQTUs9D29hP%2Fvnanet_potal-son-la-cao-nguyen-moc-chau-mua-xuan-ve-8588108.jpg.avif&q=75"></div>
 
 游客们在山罗省木州高原欣赏洁白无瑕的李子花。图自越通社
 
@@ -454,7 +454,7 @@
 
 *2027-01-01 16:54｜更新：2027-01-01 17:26*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQtyjWiIZkZA1uKvIuDTR9btaoRBsIJ5TZjMHXDp59tRXx9ts0HftPX2-PuS4BRwWNs7vrfFE4ggQZXtLScN7-4Ryyt-ey-cnYZaJpQofPikGw7bP9OuKQYQrQl7FjX5HMYpNp-D9IuKiWfszY13jwz_O5Xugb6y5Nv_zg2YHJI_jt/vnanet_potal-tau-tuan-tra-cua-luc-luong-bao-ve-bo-bien-an-do-tham-thanh-pho-ho-chi-minh-9258450.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQtyjWiIZkZA1uKvIuDTR9btaoRBsIJ5TZjMHXDp59tRXx9ts0HftPX2-PuS4BRwWNs7vrfFE4ggQZXtLScN7-4Ryyt-ey-cnYZaJpQofPikGw7bP9OuKQYQrQl7FjX5HMYpNp-D9IuKiWfszY13jwz_O5Xugb6y5Nv_zg2YHJI_jt%2Fvnanet_potal-tau-tuan-tra-cua-luc-luong-bao-ve-bo-bien-an-do-tham-thanh-pho-ho-chi-minh-9258450.jpg.webp&q=75"></div>
 
 越通社胡志明市——1月1日，由莫宾·汗（Mobeen Khan）少将率领的印度海岸警卫队ICGS SAKSHAM号舰及115名军官和船员抵达龙屋—庆会国际港，开始为期3天的访问，期间将与越南海警力量在胡志明市开展友好交流活动，庆祝越南与印度建交55周年。
 
@@ -468,7 +468,7 @@
 
 *2027-01-01 17:09｜更新：2027-01-01 17:16*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQtz48t15MSUYzhlXOO4lTR7GoRBsIJ5TZjMHXDp59tRXx9rty2xqnHjhijRT-HS3IOBLlOXnRPV9mPniufU8lg25RGQ2MS4s8rtybcA3ar_3wJDVe84DXNwoBHFx7M-zemCRaRtzcnrNFx05xwcbbiQnl3aJb8Dab782lykS7OfxL/vnanet_potal-chu-tich-quoc-hoi-du-hop-mat-cuu-hoc-sinh-truong-thpt-tam-vu-can-tho-9258546.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQtz48t15MSUYzhlXOO4lTR7GoRBsIJ5TZjMHXDp59tRXx9rty2xqnHjhijRT-HS3IOBLlOXnRPV9mPniufU8lg25RGQ2MS4s8rtybcA3ar_3wJDVe84DXNwoBHFx7M-zemCRaRtzcnrNFx05xwcbbiQnl3aJb8Dab782lykS7OfxL%2Fvnanet_potal-chu-tich-quoc-hoi-du-hop-mat-cuu-hoc-sinh-truong-thpt-tam-vu-can-tho-9258546.jpg.webp&q=75"></div>
 
 越通社芹苴——1月1日上午，越共中央政治局委员、国会主席陈青敏在芹苴市盛春乡与芹苴市、盛春乡领导和寻于高中历届管理人员、教师和校友代表一同出席寻于高中校友联络处成立29周年（1998年1月1日—2027年1月1日）传统见面会。 借此机会，国会主席陈青敏向寻于高中赠送慰问品，向该校历届领导和教师致以感恩之心。 2027年，寻于高中校友联络处将继续健全组织架构，拓展各届校友联系网络；大力开展助学护航、职业规划咨询以及学习、就业和生活技能经验分享活动；关照历届教师，特别是退休、生活困难及患病教师；充分发挥各届校友的资源、智慧和经验优势，与母校同行，加强工作与生活中的互帮互助。 寻于高中副校长兼校友联络处负责人杜友节交表示，2026年，联络处持续维持并拓展各届校友之间的联系，同学校联合举办了教师的感恩活动、学生的帮扶与职业规划咨询活动，并积极动员社会资源，完善教学基础设施。 2026年，作为寻于高中校友，国会主席陈青敏向母校捐赠了8台空调；其他校友也积极筹措并向困难学生赠送2000本笔记本和30套校服，向向克服困难、勤奋学习并取得良好成绩的学生颁发奖学金，表彰各年级成绩优异的学生等。此外，联络处还联合举办“经验分享——面向未来”交流活动，吸引高一至高三年级共1255名学生参与，帮助学生获取更多信息与经验，从而选择未来合适专业和职业方向。（完）
 
@@ -480,7 +480,7 @@
 
 *2027-01-01 17:03｜更新：2027-01-01 17:15*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQtz48t15MSUYzhlXOO4lTR7GoRBsIJ5TZjMHXDp59tRXx8JNrQvVl-Rmc6vrI0dVyM4BnYC3-otQyjn7nP4HCCk-WMJZsbrizDsrHZXxhMogYSGMN9JczqxYOqld3azcJLCQKAeQ65T8f95qRtQLJEUhe3Emg_rKsndgeAuDzmWQn1aZW_v9hgywj9W0glesJiUJ2noTfQma-QYJD08hmWcE/vnanet_potal-chuyen-gia-argentina-de-cao-vai-tro-lanh-dao-cua-dang-cong-san-viet-nam-trong-giai-doan-phat-trien-moi-8982362-2.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQtz48t15MSUYzhlXOO4lTR7GoRBsIJ5TZjMHXDp59tRXx8JNrQvVl-Rmc6vrI0dVyM4BnYC3-otQyjn7nP4HCCk-WMJZsbrizDsrHZXxhMogYSGMN9JczqxYOqld3azcJLCQKAeQ65T8f95qRtQLJEUhe3Emg_rKsndgeAuDzmWQn1aZW_v9hgywj9W0glesJiUJ2noTfQma-QYJD08hmWcE%2Fvnanet_potal-chuyen-gia-argentina-de-cao-vai-tro-lanh-dao-cua-dang-cong-san-viet-nam-trong-giai-doan-phat-trien-moi-8982362-2.jpg.webp&q=75"></div>
 
 越通社布宜诺斯艾利斯——在亚太地区日益成为全球经济和政治格局演变焦点的背景下，越南正彰显其在区域合作机制中发挥主动和积极作用，同时为促进全球多边主义作出日益突出的贡献。这是阿根廷共产党国际关系书记马塞洛·罗德里格斯（Marcelo Rodriguez）作出的评价。 罗德里格斯在接受越通社驻布宜诺斯艾利斯记者采访时表示，首先应正确认识外交在越南国家发展战略中的作用。越南将外交确立为服务发展、融入国际社会和保卫祖国的重要工具。他指出，2026年世界形势动荡多变，武装冲突持续不断、贸易紧张局势加剧，导致国际环境格外严峻。然而，在此背景下，越南仍在多个方面取得重要进展。他认为，这些成果体现了越南正确的外交思维与实施方式，助力越南有效实现既定的国际关系目标。 谈及越南在东盟中的作用，罗德里格斯认为，应将越南的贡献置于全球经济和政治重心日益明显向亚太地区转移的背景下加以考量。在这一进程中，东盟以及亚太经合组织（APEC）等其他区域合作机制正占据着日益重要的地位。 罗德里格斯指出，通过深度融入国际社会、拓展并巩固经贸与政治关系，越南正日益彰显其在本地区内的主动和突出作用。他表示，这些合作关系不断走深走实，为越南更积极地参与地区共同进程创造了有利条件。他认为，每当提及亚太地区，越南的作用与存在感都愈发鲜明。这一成果值得充分肯定，表明越南在地区乃至国际合作机制中的地位不断得到巩固。他高度评价越南为推动全球多边主义所作出的贡献，并认为这是这个东南亚国家在国际事务中作用日益凸显的重要体现。 罗德里格斯表示，越南积极参与区域和国际合作机制，不仅有助于加强各国间合作，还促进对话与协作，配合解决共同问题。凭借坚定奉行独立、自主、和平、友好、合作与发展，实现对外关系多边化多样化，主动、积极、全面、深度地融入国际社会的外交路线，越南不仅争取到有利于国家发展的外部条件，还在维护和平稳定、促进合作及应对国际社会共同挑战方面发挥了其作用与责任。（完）
 
@@ -494,7 +494,7 @@
 
 越通社河内——1月1日，在越南民族文化旅游村（河内市兑方乡）举行的“山区集市——迎接2027新年”活动，在新年伊始为游客呈现了特色文化、美食与艺术空间。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbaoaxafO8kpofHCJG0vw-XR6DxPey8LvOnXTIHZ55elvBSmlINwyjrCMqtK0FBkt2dOvvyEZBTNNizLeh1ODuK_s/vnanet-c06aa241-89e0-4e72-bf83-af3067d036ff.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbaoaxafO8kpofHCJG0vw-XR6DxPey8LvOnXTIHZ55elvBSmlINwyjrCMqtK0FBkt2dOvvyEZBTNNizLeh1ODuK_s%2Fvnanet-c06aa241-89e0-4e72-bf83-af3067d036ff.jpg.avif&q=75"></div>
 
 山区集市介绍各民族的美食。图自越通社
 
@@ -508,7 +508,7 @@
 
 *2027-01-01 15:26｜更新：2027-01-01 15:38*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQtyjWiIZkZA1uKvIuDTR9btaoRBsIJ5TZjMHXDp59tRXxnBCQVMzy3nzTeBbIbkAKaLyTkqwp7LjFFrnIrQk9TkQgfOl_3BVWiwyB5doNBtWwAclMbLJ8cIU20xD-Qp160v1x5kOCh94JIUkRYSelEETl3aJb8Dab782lykS7OfxL/vnanet_potal-doi-ngoai-da-phuong-viet-nam-tai-lhq-vung-vang-tu-tin-va-trach-nhiem-9257160.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQtyjWiIZkZA1uKvIuDTR9btaoRBsIJ5TZjMHXDp59tRXxnBCQVMzy3nzTeBbIbkAKaLyTkqwp7LjFFrnIrQk9TkQgfOl_3BVWiwyB5doNBtWwAclMbLJ8cIU20xD-Qp160v1x5kOCh94JIUkRYSelEETl3aJb8Dab782lykS7OfxL%2Fvnanet_potal-doi-ngoai-da-phuong-viet-nam-tai-lhq-vung-vang-tu-tin-va-trach-nhiem-9257160.jpg.webp&q=75"></div>
 
 越通社纽约——2026年，世界发生深刻变化，越南在联合国留下了鲜明印记。值此新的一年到来之际，越南常驻联合国代表团团长杜雄越大使接受了越通社记者采访，就越南2026年的贡献成果以及2027年的工作方向分享了看法。 杜雄越指出，2026年从年初到年末，我们目睹了单边主义、强权政治和使用武力的行为日益增多，违反《联合国宪章》和国际法的现象不断出现。这一趋势令人深感担忧，尤其是对中小国家而言，因为此类先例会侵蚀以主权平等、尊重各国独立、主权和领土完整为基础的国际关系价值观和准则。 与此同时，持续不断的冲突和动荡，以及贫困、气候变化和自然灾害带来的影响，使人道主义援助需求不断增加，而世界却将越来越多的资源投入军备竞赛。2025年，全球军费开支连续第11年增长，达到2.887万亿美元，是全球官方发展援助（ODA）总额的16倍以上。 联合国也继续面临分歧和大国竞争，阻碍了国际社会为诸多全球性问题寻求解决方案的努力。仅2026年联合国常规预算就降至34.5亿美元，比2025年减少9%以上。 然而，正是在这一困难背景下，多边合作仍然取得了一些值得关注的积极进展。首先，各国继续就制定国际法和构建新的合作框架达成共识。《国家管辖范围以外区域海洋生物多样性养护和可持续利用协定》（BBNJ协定）于2026年1月正式生效。此外，通过全球人工智能（AI）治理对话进程，各国也正在逐步构建国际合作框架，推动这一对人类未来发展具有特殊重要意义的领域开展合作。 其次，多边合作继续取得切实成果，直接惠及民众生活。过去一年，尽管面临诸多财政困难，联合国及其合作伙伴仍向9500万人提供了救援物资和基本服务。 第三，困难尤其是财政危机，也成为联合国加快改革、创新运作方式的动力。经过近两年的实施，联合国“UN80倡议”在精简机构、解决职能和任务重叠问题以及加强联合国系统内各机构协调等方面取得了一些初步成果。 由此可见，即使在最困难的时期，联合国仍然是汇聚和协调国际社会力量、维护和平、促进可持续发展以及应对全球性挑战的不可替代的中心。 随着世界日益朝着多极化、多中心化方向发展，我们更加需要一个以联合国为核心、更加持久、民主和高效的多边体系。在这一体系中，无论国家大小，都应在制定共同原则和规则方面享有平等发言权，并都有责任遵守这些原则和规则。
 

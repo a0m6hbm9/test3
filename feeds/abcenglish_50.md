@@ -1,4 +1,4 @@
-### Woman and child among 12 killed in Gaza strikes, officials say
+### Woman and child among 18 killed in Gaza strikes, officials say
 
 *2027-01-01 09:58*
 
@@ -78,11 +78,11 @@ Nick Minchin, a former finance minister and the former Australian consul-general
 
 
 ---
-### Manhunt underway after woman killed, another injured in random attack
+### Man arrested after woman killed and another seriously injured in random WA attack
 
 *2027-01-01 05:49*
 
-A massive manhunt is underway after a random attack on a remote WA road that has left one woman dead and another seriously injured.
+Tristan Archer, 37, was taken into custody in the Darkan area after a major manhunt in WA over a random attack on a remote road that left one woman dead and another seriously injured.
 
 標籤：Crime、Accidents and Emergency Incidents
 

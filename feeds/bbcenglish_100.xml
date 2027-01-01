@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2027-01-01T13:10:09+00:00</updated>
+  <updated>2027-01-01T14:39:55+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -31,24 +31,24 @@
     <published>2027-01-01T11:47:07+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo</id>
-    <title>Watch: Fireworks, drones and bell tolling at new year celebrations across the world</title>
-    <updated>2026-12-31T22:01:34+00:00</updated>
-    <content type="html"><![CDATA[<p>Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo"/>
-    <summary>Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.</summary>
-    <published>2026-12-31T22:01:34+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6d99l5721g3o</id>
     <title>Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country</title>
     <updated>2027-01-01T10:41:37+00:00</updated>
-    <content type="html"><![CDATA[<p>President Trump says he expects Castro family "would be leaving" Cuba and "all options" remain on the table.
+    <content type="html"><![CDATA[<p>President Trump says he expects the Castro family "would be leaving" Cuba and "all options" remain on the table.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c6d99l5721g3o"/>
-    <summary>President Trump says he expects Castro family "would be leaving" Cuba and "all options" remain on the table.</summary>
+    <summary>President Trump says he expects the Castro family "would be leaving" Cuba and "all options" remain on the table.</summary>
     <published>2027-01-01T10:41:37+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/ckq6692g1yg4o</id>
+    <title>Russian attacks kill six in Ukraine during new year ceasefire, Kyiv says</title>
+    <updated>2027-01-01T14:22:43+00:00</updated>
+    <content type="html"><![CDATA[<p>The Ukrainian military says six civilians have been killed since the 48-hour truce began on Wednesday evening.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ckq6692g1yg4o"/>
+    <summary>The Ukrainian military says six civilians have been killed since the 48-hour truce began on Wednesday evening.</summary>
+    <published>2027-01-01T14:22:43+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo</id>
@@ -91,16 +91,6 @@
     <published>2027-01-01T02:07:11+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o</id>
-    <title>Israeli strikes kill 13 Palestinians in Gaza, rescuers say</title>
-    <updated>2027-01-01T11:03:29+00:00</updated>
-    <content type="html"><![CDATA[<p>There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o"/>
-    <summary>There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.</summary>
-    <published>2027-01-01T11:03:29+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o</id>
     <title>Two arrested after man dies in Slough triple stabbing</title>
     <updated>2027-01-01T06:39:10+00:00</updated>
@@ -111,14 +101,34 @@
     <published>2027-01-01T06:39:10+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c86229g1n7deo</id>
-    <title>Lana Del Rey reveals release date for two new albums</title>
-    <updated>2027-01-01T11:19:42+00:00</updated>
-    <content type="html"><![CDATA[<p>The US star has also shared the tracklists on what will be her first studio albums since 2023.
+    <id>https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o</id>
+    <title>Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73</title>
+    <updated>2027-01-01T13:48:33+00:00</updated>
+    <content type="html"><![CDATA[<p>His bandmates paid tribute, saying "there are no words to express the depth of our loss."
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c86229g1n7deo"/>
-    <summary>The US star has also shared the tracklists on what will be her first studio albums since 2023.</summary>
-    <published>2027-01-01T11:19:42+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o"/>
+    <summary>His bandmates paid tribute, saying "there are no words to express the depth of our loss."</summary>
+    <published>2027-01-01T13:48:33+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cvzeeln1w4x8o</id>
+    <title>Teen dies after car carrying seven people crashes</title>
+    <updated>2027-01-01T12:26:53+00:00</updated>
+    <content type="html"><![CDATA[<p>Police make five arrests in connection with the crash in the early hours of New Year's Day.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cvzeeln1w4x8o"/>
+    <summary>Police make five arrests in connection with the crash in the early hours of New Year's Day.</summary>
+    <published>2027-01-01T12:26:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/cwj0092nq370o</id>
+    <title>As war drags on, what are Russians' hopes and fears for 2027?</title>
+    <updated>2027-01-01T14:39:55+00:00</updated>
+    <content type="html"><![CDATA[<p>The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/cwj0092nq370o"/>
+    <summary>The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.</summary>
+    <published>2027-01-01T14:39:55+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq23jm3lde5vo</id>
@@ -171,16 +181,6 @@
     <published>2027-01-01T08:45:41+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6n839e57d0no</id>
-    <title>Will shops open on New Year's Day and are trains running? Your festive guide</title>
-    <updated>2026-12-30T02:22:06+00:00</updated>
-    <content type="html"><![CDATA[<p>From trains and supermarkets to GPs and dentists, here's all you need to know about the New Year period.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6n839e57d0no"/>
-    <summary>From trains and supermarkets to GPs and dentists, here's all you need to know about the New Year period.</summary>
-    <published>2026-12-30T02:22:06+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cq62p151y2exo</id>
     <title>All you need to know about cancelling subscriptions as new rules come into force</title>
     <updated>2027-01-01T08:59:50+00:00</updated>
@@ -191,6 +191,26 @@
     <published>2027-01-01T08:59:50+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c86229g1n7deo</id>
+    <title>Lana Del Rey reveals release date for two new albums</title>
+    <updated>2027-01-01T11:19:42+00:00</updated>
+    <content type="html"><![CDATA[<p>The US star has also shared the tracklists on what will be her first studio albums since 2023.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c86229g1n7deo"/>
+    <summary>The US star has also shared the tracklists on what will be her first studio albums since 2023.</summary>
+    <published>2027-01-01T11:19:42+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o</id>
+    <title>Israeli strikes kill 13 Palestinians in Gaza, rescuers say</title>
+    <updated>2027-01-01T11:03:29+00:00</updated>
+    <content type="html"><![CDATA[<p>There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o"/>
+    <summary>There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.</summary>
+    <published>2027-01-01T11:03:29+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo</id>
     <title>Stop young people being 'left behind', archbishop says in new year speech</title>
     <updated>2027-01-01T12:40:49+00:00</updated>
@@ -199,16 +219,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo"/>
     <summary>Archbishop of Canterbury Dame Sarah Mullally used her new year message to highlight problems facing young people, including loneliness and unemployment.</summary>
     <published>2027-01-01T12:40:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cxr556j571y1o</id>
-    <title>Trump raises US auto tariffs on Canada in trade war escalation</title>
-    <updated>2027-01-01T04:10:27+00:00</updated>
-    <content type="html"><![CDATA[<p>Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cxr556j571y1o"/>
-    <summary>Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.</summary>
-    <published>2027-01-01T04:10:27+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmqll2v049xvo</id>
@@ -239,16 +249,6 @@
     <link href="https://www.bbc.co.uk/news/videos/c6j99epwepd4o"/>
     <summary>The BBC spoke to a Cuban man, born the year of the revolution, about life on the island nation, and what he hopes comes next after US strikes targeted the country in December.</summary>
     <published>2027-01-01T02:05:31+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmrly355k56ko</id>
-    <title>Who was Ian Charleson, the actor who inspired acclaimed film Elsinore?</title>
-    <updated>2027-01-01T09:22:34+00:00</updated>
-    <content type="html"><![CDATA[<p>Andrew Scott is gaining Oscar-buzz for his performance as the Edinburgh-born actor who died from a complication of Aids in 1990.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmrly355k56ko"/>
-    <summary>Andrew Scott is gaining Oscar-buzz for his performance as the Edinburgh-born actor who died from a complication of Aids in 1990.</summary>
-    <published>2027-01-01T09:22:34+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm177rljkx1qo</id>
@@ -321,14 +321,24 @@
     <published>2026-12-11T23:18:20+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo</id>
+    <title>Now not the time for Shaw and Maguire contract talks - Pochettino</title>
+    <updated>2027-01-01T14:09:28+00:00</updated>
+    <content type="html"><![CDATA[<p>Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo"/>
+    <summary>Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.</summary>
+    <published>2027-01-01T14:09:28+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o</id>
     <title>Cheltenham's New Year's Day meet abandoned after rain and snow</title>
-    <updated>2027-01-01T11:01:11+00:00</updated>
+    <updated>2027-01-01T14:19:26+00:00</updated>
     <content type="html"><![CDATA[<p>Cheltenham's 46,000 sold-out meeting on New Year's Day has been abandoned because of waterlogging.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o"/>
     <summary>Cheltenham's 46,000 sold-out meeting on New Year's Day has been abandoned because of waterlogging.</summary>
-    <published>2027-01-01T11:01:11+00:00</published>
+    <published>2027-01-01T14:19:26+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/cqz00drllv9ro</id>
@@ -349,25 +359,5 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o"/>
     <summary>Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is "very difficult to do better" than predecessor Pep Guardiola.</summary>
     <published>2027-01-01T12:50:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/rugby-union/articles/cmdeen25j8wno</id>
-    <title>Will 2027 finally see a new name on the Rugby World Cup?</title>
-    <updated>2027-01-01T08:54:41+00:00</updated>
-    <content type="html"><![CDATA[<p>Across the Rugby World Cup's 10 tournaments, there have only been four different winners and only one from the northern hemisphere. Will the 2027 edition see new champions crowned?
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/rugby-union/articles/cmdeen25j8wno"/>
-    <summary>Across the Rugby World Cup's 10 tournaments, there have only been four different winners and only one from the northern hemisphere. Will the 2027 edition see new champions crowned?</summary>
-    <published>2027-01-01T08:54:41+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o</id>
-    <title>The surprise contenders in Europe's top leagues</title>
-    <updated>2027-01-01T09:50:10+00:00</updated>
-    <content type="html"><![CDATA[<p>Lazio, Paris FC, Bayer Leverkusen and Sevilla are hunting titles or Champions League places, but some would say they are overperformers. Will they keep it going into 2027?
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o"/>
-    <summary>Lazio, Paris FC, Bayer Leverkusen and Sevilla are hunting titles or Champions League places, but some would say they are overperformers. Will they keep it going into 2027?</summary>
-    <published>2027-01-01T09:50:10+00:00</published>
   </entry>
 </feed>

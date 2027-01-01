@@ -14,19 +14,19 @@ People around the world ushered in 2027 with a riot of colour - see some of the 
 
 
 ---
-### Watch: Fireworks, drones and bell tolling at new year celebrations across the world
-
-*2026-12-31 22:01*
-
-Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.
-
-
----
 ### Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country
 
 *2027-01-01 10:41*
 
-President Trump says he expects Castro family "would be leaving" Cuba and "all options" remain on the table.
+President Trump says he expects the Castro family "would be leaving" Cuba and "all options" remain on the table.
+
+
+---
+### Russian attacks kill six in Ukraine during new year ceasefire, Kyiv says
+
+*2027-01-01 14:22*
+
+The Ukrainian military says six civilians have been killed since the 48-hour truce began on Wednesday evening.
 
 
 ---
@@ -62,14 +62,6 @@ The 23 contestants also include a political assistant, an A&E nurse, a bus drive
 
 
 ---
-### Israeli strikes kill 13 Palestinians in Gaza, rescuers say
-
-*2027-01-01 11:03*
-
-There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.
-
-
----
 ### Two arrested after man dies in Slough triple stabbing
 
 *2027-01-01 06:39*
@@ -78,11 +70,27 @@ Another man is in hospital in a serious condition, while a woman suffered injuri
 
 
 ---
-### Lana Del Rey reveals release date for two new albums
+### Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73
 
-*2027-01-01 11:19*
+*2027-01-01 13:48*
 
-The US star has also shared the tracklists on what will be her first studio albums since 2023.
+His bandmates paid tribute, saying "there are no words to express the depth of our loss."
+
+
+---
+### Teen dies after car carrying seven people crashes
+
+*2027-01-01 12:26*
+
+Police make five arrests in connection with the crash in the early hours of New Year's Day.
+
+
+---
+### As war drags on, what are Russians' hopes and fears for 2027?
+
+*2027-01-01 14:39*
+
+The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.
 
 
 ---
@@ -126,14 +134,6 @@ The cost of entering marathons is going up. BBC Sport looks into whether those w
 
 
 ---
-### Will shops open on New Year's Day and are trains running? Your festive guide
-
-*2026-12-30 02:22*
-
-From trains and supermarkets to GPs and dentists, here's all you need to know about the New Year period.
-
-
----
 ### All you need to know about cancelling subscriptions as new rules come into force
 
 *2027-01-01 08:59*
@@ -142,19 +142,27 @@ Firms must warn customers when an renewal payment is due, giving them time to de
 
 
 ---
+### Lana Del Rey reveals release date for two new albums
+
+*2027-01-01 11:19*
+
+The US star has also shared the tracklists on what will be her first studio albums since 2023.
+
+
+---
+### Israeli strikes kill 13 Palestinians in Gaza, rescuers say
+
+*2027-01-01 11:03*
+
+There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.
+
+
+---
 ### Stop young people being 'left behind', archbishop says in new year speech
 
 *2027-01-01 12:40*
 
 Archbishop of Canterbury Dame Sarah Mullally used her new year message to highlight problems facing young people, including loneliness and unemployment.
-
-
----
-### Trump raises US auto tariffs on Canada in trade war escalation
-
-*2027-01-01 04:10*
-
-Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.
 
 
 ---
@@ -179,14 +187,6 @@ A woman was unable to visit her mother on Christmas Day after her car was trappe
 *2027-01-01 02:05*
 
 The BBC spoke to a Cuban man, born the year of the revolution, about life on the island nation, and what he hopes comes next after US strikes targeted the country in December.
-
-
----
-### Who was Ian Charleson, the actor who inspired acclaimed film Elsinore?
-
-*2027-01-01 09:22*
-
-Andrew Scott is gaining Oscar-buzz for his performance as the Edinburgh-born actor who died from a complication of Aids in 1990.
 
 
 ---
@@ -246,9 +246,17 @@ A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome
 
 
 ---
+### Now not the time for Shaw and Maguire contract talks - Pochettino
+
+*2027-01-01 14:09*
+
+Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.
+
+
+---
 ### Cheltenham's New Year's Day meet abandoned after rain and snow
 
-*2027-01-01 11:01*
+*2027-01-01 14:19*
 
 Cheltenham's 46,000 sold-out meeting on New Year's Day has been abandoned because of waterlogging.
 
@@ -267,19 +275,3 @@ Liam Patterson-White can handle the prospect of making his Test debut in England
 *2027-01-01 12:50*
 
 Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is "very difficult to do better" than predecessor Pep Guardiola.
-
-
----
-### Will 2027 finally see a new name on the Rugby World Cup?
-
-*2027-01-01 08:54*
-
-Across the Rugby World Cup's 10 tournaments, there have only been four different winners and only one from the northern hemisphere. Will the 2027 edition see new champions crowned?
-
-
----
-### The surprise contenders in Europe's top leagues
-
-*2027-01-01 09:50*
-
-Lazio, Paris FC, Bayer Leverkusen and Sevilla are hunting titles or Champions League places, but some would say they are overperformers. Will they keep it going into 2027?

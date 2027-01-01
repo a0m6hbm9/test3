@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2027-01-01T21:06:00+08:00</updated>
+  <updated>2027-01-01T22:37:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,21 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883712-20270101.htm</id>
+    <title>兩名中國籍遊客在尼泊爾乘船墮湖　一人死亡另一人獲救</title>
+    <updated>2027-01-01T22:37:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883712_1_20270101223722.jpg&q=75"/>
+</p>
+<p>中國駐尼泊爾大使館表示，兩名中國籍遊客在旅遊城市博克拉乘船時墮湖，一人死亡、另一人獲救。 尼泊爾警方表示，兩名中國遊客當地1月1日凌晨，在費瓦湖乘船時意外墮湖，當局隨即展開搜救，將兩人救起。 其中28歲的中國籍男遊客獲救時失去意識，送院後證實不治，他同行的24歲中國籍女遊客獲救。 當地警方表示，事故原因仍在調查。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883712-20270101.htm"/>
+    <summary>中國駐尼泊爾大使館表示，兩名中國籍遊客在旅遊城市博克拉乘船時墮湖，一人死亡、另一人獲救。 尼泊爾警方表示，兩名中國遊客當地1月1日凌晨，在費瓦湖乘船時意外墮湖，當局隨即展開搜救，將兩人救起。 其中28歲的中國籍男遊客獲救時失去意識，送院後證...</summary>
+    <published>2027-01-01T22:37:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883711-20270101.htm</id>
     <title>破邊洲段今約830人爽約　7宗執法涉擅闖封閉範圍及非法露營等</title>
-    <updated>2027-01-01T21:06:00+08:00</updated>
+    <updated>2027-01-01T13:06:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883711_1_20270101210639.jpg&q=75"/>
 </p>
 <p>漁護署署長黎堅明與立法會議員方國珊於萬宜水庫副壩視察封閉非正式山徑的情況。（漁護署社交平台）
@@ -34,13 +46,14 @@
   </entry>
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883709-20270101.htm</id>
-    <title>錯誤</title>
-    <updated>2027-01-01T13:32:17.036921+00:00</updated>
+    <title>紅磡新海濱大型無人機表演加入煙火效果　展示羚羊及舞獅圖案</title>
+    <updated>2027-01-01T14:50:50.574014+00:00</updated>
     <content type="html"><![CDATA[
-<p>s: div: avatar-pos-main-body-top e: div: avatar-pos-main-body-top
+<p>紅磡新海濱晚上舉行兩場大型無人機表演，分別在晚上8時及9時舉行，主題為「紫氣東來·盛世迎新」。5000架無人機在維港上空呈現「HONG KONG 2027.01.01」、「羊羊大吉 財運亨通」以及「慶祝香港回歸祖國30周年」的字句。 首場特別加入200架帶煙火效果的無人機，又展示羚羊及舞獅的圖案。大批市民到場觀賞，舉起手機拍照留念。 發展局早前指，紅磡新海濱於去年3月底開幕，提供演展、文創、餐飲及寵物友善設施，無人機表演主題定期更新，一般於周五及周六晚上8時在維港夜空上演。元旦日的無人機表演，希望以科技點亮維港夜空。
 </p>]]></content>
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883709-20270101.htm"/>
-    <published>2027-01-01T00:00:00+00:00</published>
+    <summary>紅磡新海濱晚上舉行兩場大型無人機表演，分別在晚上8時及9時舉行，主題為「紫氣東來·盛世迎新」。5000架無人機在維港上空呈現「HONG KONG 2027.01.01」、「羊羊大吉 財運亨通」以及「慶祝香港回歸祖國30周年」的...</summary>
+    <published>2027-01-01T20:37:00+08:00</published>
   </entry>
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883708-20270101.htm</id>
@@ -291,15 +304,15 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883683-20270101.htm</id>
     <title>芙蓉泌村斜坡倒塌事件再有多人被落案起訴　案件明日提堂</title>
-    <updated>2027-01-01T06:57:00+00:00</updated>
+    <updated>2027-01-01T14:50:50.574014+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883683_1_20270101151538.jpg&q=75"/>
 </p>
 <p>芙蓉泌村斜坡倒塌事件再有多人被落案起訴，案件明日上午在東區裁判法院提堂。（港台圖片）
 </p>
-<p>飛鵝山芙蓉泌村有私人斜坡在周一倒塌，造成一名懷疑非法勞工死亡。警方先後拘捕多人，並落案起訴。 被補人中，一名31歲內地男子、兩名28歲及30歲外籍女子被暫控一項「違反逗留條件」罪。 另外一名57歲內地男子及5名年齡介乎26歲至55歲的外籍男子，亦已各被暫控一項協助及教唆他人違反逗留條件罪。 案件將於明日上午在東區裁判法院提堂。
+<p>飛鵝山芙蓉泌村有私人斜坡在周一倒塌，造成一名懷疑非法勞工死亡。警方先後拘捕多人，並落案起訴。 被捕人中，一名31歲內地男子、兩名28歲及30歲外籍女子被暫控一項「違反逗留條件」罪。 另外一名57歲內地男子及5名年齡介乎26歲至55歲的外籍男子，亦已各被暫控一項協助及教唆他人違反逗留條件罪。 案件將於明日上午在東區裁判法院提堂。
 </p>]]></content>
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883683-20270101.htm"/>
-    <summary>飛鵝山芙蓉泌村有私人斜坡在周一倒塌，造成一名懷疑非法勞工死亡。警方先後拘捕多人，並落案起訴。 被補人中，一名31歲內地男子、兩名28歲及30歲外籍女子被暫控一項「違反逗留條件」罪。 另外一名57歲內地男子及5名年齡介乎26歲至55歲的外籍男...</summary>
+    <summary>飛鵝山芙蓉泌村有私人斜坡在周一倒塌，造成一名懷疑非法勞工死亡。警方先後拘捕多人，並落案起訴。 被捕人中，一名31歲內地男子、兩名28歲及30歲外籍女子被暫控一項「違反逗留條件」罪。 另外一名57歲內地男子及5名年齡介乎26歲至55歲的外籍男...</summary>
     <published>2027-01-01T14:57:00+08:00</published>
   </entry>
   <entry>
@@ -667,19 +680,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883644-20270101.htm"/>
     <summary>行政長官李家超表示，2027年對香港意義非凡，是本港回歸祖國30周年的歷史時刻，是《香港第一個五年規劃》全面推進、更好對接國家「十五五」規劃的關鍵之年，會回顧和總結一國兩制下的成就與寶貴經驗，同時推進《香港第一個五年規劃》各項目標落實到位，...</summary>
     <published>2027-01-01T09:20:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883643-20270101.htm</id>
-    <title>《環看天下》：大國博弈及衝突與AI監管　全球迎來關鍵一年</title>
-    <updated>2027-01-01T00:59:00+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883643_1_20270101085931.jpg&q=75"/>
-</p>
-<p>踏入2027年，國際局勢會否出現關鍵轉折，備受關注。(路透社)
-</p>
-<p>踏入2027年，國際局勢會否出現關鍵轉折，備受關注。大國外交、美國新一屆國會博弈升溫、俄烏談判，以至中東航道危機，持續考驗地區安全。多國今年亦迎來大選，為全球政治形勢增添變數。 另一方面，中美貿易休戰窗口期、厄爾尼諾氣候現象等，會否帶來滯後衝擊，以至全球人工智能的發展及監管，亦將左右新一年全球經濟與科技走向。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883643-20270101.htm"/>
-    <summary>踏入2027年，國際局勢會否出現關鍵轉折，備受關注。大國外交、美國新一屆國會博弈升溫、俄烏談判，以至中東航道危機，持續考驗地區安全。多國今年亦迎來大選，為全球政治形勢增添變數。 另一方面，中美貿易休戰窗口期、厄爾尼諾氣候現象等，會否帶來滯後...</summary>
-    <published>2027-01-01T08:59:00+08:00</published>
   </entry>
 </feed>

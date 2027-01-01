@@ -4,6 +4,8 @@
 
 据布加勒斯特工商会5月30日的声明，工商会在《卡罗一世》大厅举行了中国国际进口博览会推介会。为世界上最大的多行业进口展览会的中国国际进口博览会（CIIE）将从今年11月5日到10日在上海举行。
 
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/eveniment-promovare-ciie-iuliu-stocklosa.jpg"></div>
+
 Serban Toader (谢芦宾) , 30.05.2023, 17:29
 
 布加勒斯特的活动是由中国国际进口博览局、中国驻罗马尼亚大使馆、上海的国家会展中心、罗马尼亚出口理事会、中国-罗马尼亚国际贸易经济促进会（AFPICE）以及布加勒斯特工商会联合举办的，并且获得了中国银行（布加勒斯特 – 中东欧分行）的支持。
@@ -35,6 +37,8 @@ Serban Toader (谢芦宾) , 30.05.2023, 17:29
 *2020-01-23 10:33｜România Internațional*
 
 罗马尼亚国际广播电台汉语编辑部驻海内外的中国朋友们：春节快乐、身体健康、万事如意！！！
+
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/img-6529.jpg"></div>
 
 
 ---
@@ -92,6 +96,8 @@ Su Yan (苏燕) , 20.12.2019, 13:44
 
 中国人民大学出版社代表团参加罗马尼亚参加高迪亚姆斯国际书展 为庆祝新中国成立七十周年罗 […]
 
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/ro-cn.jpg"></div>
+
 Su Yan (苏燕) , 28.11.2019, 10:59
 
 为庆祝新中国成立七十周年罗中建交七十周年，中国人民大学出版社11月20-25日在罗马尼亚布加勒斯特参加第26届高迪亚姆斯国际书展。
@@ -111,6 +117,8 @@ Su Yan (苏燕) , 28.11.2019, 10:59
 *2019-11-14 10:42｜Serban Toader (谢芦宾)*
 
 亲爱的听众朋友们，大家好！我是主持人谢芦宾。欢迎大家收听新的一期《友谊纽带》专题节目！
+
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/ro-cn.jpg"></div>
 
 Serban Toader (谢芦宾) , 14.11.2019, 12:42
 
@@ -158,6 +166,8 @@ Milescu在离开了中国以后写了3本书：《西伯利亚路线》、《国
 
 各位听众朋友，今年是罗中 两国关系上不同寻常的一年，恰逢中国国庆70周年、罗中建交70周年和建立全面友好合作伙伴关系15周年。
 
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/su.jpg"></div>
+
 Su Yan (苏燕) , 09.11.2019, 11:22
 
 金秋时节，为庆祝罗中建交70周年，10月19日，在布加勒斯特议会宫举行了2019“汉字之美汉字创意设计“一带一路交流展罗马尼亚站的开幕式。驻罗大使姜瑜、著名汉学家萨安娜女士，布加勒斯特大学孔子学院中外方院长李立、白罗米，北京师范大学文化创新与传播研究院院长、“汉字之美发起人于丹教授，北京师范大学、中国书法院与罗马尼亚文化界、汉语学生及媒体代表100多人出席活动。
@@ -188,6 +198,8 @@ Su Yan (苏燕) , 09.11.2019, 11:22
 
 同往年一样， 10月锡比乌举行题为《阿斯特拉》的国际纪录片电影节（ASTRA FILM FESTIVAL），今年举行了第26届，是10月14日拉开帷幕的， 20日闭幕。来自世界各地的导演跟专家参加了此次电影节。
 
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/zhang-yang-2019.jpg"></div>
+
 在电影节期间共有46部纪录片参加了4个竞赛项目，其中一个叫做《中东欧纪录片竞赛》。今年，来自中国的导演张杨也参加了锡比乌电影节评审团。在本届电影节举行授奖仪式后我们采访了这位来自北京的导演。下面让我们听一听访谈内容。
 
 
@@ -197,6 +209,8 @@ Su Yan (苏燕) , 09.11.2019, 11:22
 *2019-10-18 11:16｜Serban Toader (谢芦宾)*
 
 星期四是在锡比乌市举行的第26届题为《阿斯特拉》国际纪录片电影节（AFF）的第五天，该电影节于10月19日授予奖项，20日星期日闭幕。来自国内外的纪录片制片人跟专家参加本届电影节。共有数百个活动将在锡比乌古城里的9个放映厅举行。
+
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/confucian-dream-2.jpeg"></div>
 
 Serban Toader (谢芦宾) , 18.10.2019, 14:16
 
@@ -230,6 +244,8 @@ ASTRA电影节是1993年成立的，以民族学纪录片为主题。目前为�
 
 各位听众朋友，初秋的布加勒斯特绚丽多采，炎热已过，天高气爽，在这美好的季节，旅罗华侨华人社团9月14日在布加勒斯特少年宫联合举办了庆祝新中国成立暨中罗建交70周年的文艺晚会。中华人民共和国驻罗大使姜瑜，公使衔参赞屠江，罗营商环境、贸易和创业部、青年和体育部等政府部门领导、罗中之家等友华组织以及华侨华人、中资机构、留学生代表、新闻机构代表等800余人到场观看演出。
 
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/su-70.jpg"></div>
+
 Su Yan (苏燕) , 21.09.2019, 11:00
 
 姜瑜大使在致辞中以节日问候和良好祝愿向旅罗侨胞致意，感谢他们长期以来为中罗关系发展作出的积极贡献，并赞扬他们爱国爱乡的中国情怀。她指出今年是新中国成立70周年，在这期间，中国从封闭落后走向改革开放，从积贫积弱走向繁荣富强，从一穷二白、百废待兴走向各项事业不断创造伟大奇迹，实现了从站起来、富起来到强起来的历史性飞跃。中国特色社会主义进入新时代，中国正前所未有地走近世界舞台中央，中华民族伟大复兴展现光明前景。姜大使还表示，今年也是中罗建交70周年和建立全面友好合作伙伴关系15周年，这对两国关系具有承前启后的里程碑意义。回顾历史，两国深厚的传统友谊历久弥新。展望未来，两国关系的未来发展前景广阔。中罗双方将百尺竿头、更进一步，让中罗友好代代相传，中罗合作永续发展。
@@ -256,6 +272,8 @@ Su Yan (苏燕) , 21.09.2019, 11:00
 
 今年 10月份罗马尼亚与中国庆祝建交 70周年。罗马尼亚国际广播电台的汉语编辑部也庆贺成立 20周年，我们是 1999年10月1日成立的。
 
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/ro-cn.jpg"></div>
+
 Serban Toader (谢芦宾) , 19.09.2019, 13:19
 
 罗马尼亚华侨华人社团为庆祝新中国成立及中-罗建交70周年发表了以罗马尼亚古老建筑跟风光为主题的一套明信片，共包括10张。
@@ -271,6 +289,8 @@ Serban Toader (谢芦宾) , 19.09.2019, 13:19
 *2019-09-16 08:40｜Serban Toader (谢芦宾)*
 
 亲爱的听众朋友们，大家好！我是主持人谢芦宾。欢迎大家收听新的一期《友谊纽带》专题节目！
+
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/ro-cn.jpg"></div>
 
 Serban Toader (谢芦宾) , 16.09.2019, 11:40
 
@@ -306,6 +326,8 @@ Serban Toader (谢芦宾) , 16.09.2019, 11:40
 
 《欧洲时报》驻罗马尼亚办事处9月7日（周六）于罗首都布加勒斯特成立。中华人民共和国驻我国大使姜瑜女士出席了揭牌仪式活动及座谈会。
 
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/ro-cn.jpg"></div>
+
 参加揭牌仪式人士还包括《欧洲时报》文化媒体集团张晓贝总裁、《欧洲时报》中东欧分社王敢总经理、《欧洲时报》驻罗马尼亚办事处代表曾旭东先生以及旅罗华侨华人社团负责人、中资华企、布大孔院中方院长李立教授、罗马尼亚华文媒体等。（谢芦宾报道）
 
 
@@ -338,7 +360,7 @@ Xuebin Burican (学斌) , 01.01.2027, 11:39
 
 布加勒斯特 罗马尼亚东南部加拉茨县近日发布了六项空中警报，并通过RO-ALERT信息系统警告民众，由于俄罗斯在 […]
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/carnati-muraturi-traditionale-agerpres-28dec2026.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Produse tradționale / Foto: Agerpres</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2Fcarnati-muraturi-traditionale-agerpres-28dec2026.jpg&q=75"></div><p align="center"><em>Produse tradționale / Foto: Agerpres</em></p>
 
 Xuebin Burican (学斌) , 31.12.2026, 11:42
 
@@ -412,7 +434,7 @@ Nora Zainea（小玉） , 28.12.2026, 12:20
 
 XXX 全球人工智能领域的投资明年可能达到1.8万亿美元。与此同时，专家们越来越频繁地警告，人工智能的发展可能 […]
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/Maica-Domnului-foto-Mariana-Chirita.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>foto: Mariana Chiriţă/RRI</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2FMaica-Domnului-foto-Mariana-Chirita.png&q=75"></div><p align="center"><em>foto: Mariana Chiriţă/RRI</em></p>
 
 Nora Zainea（小玉） , 27.12.2026, 12:16
 
@@ -758,7 +780,7 @@ Roxana Ribu (洛河) , 08.12.2026, 16:23
 
 布加勒斯特 每年的12月6日基督徒们庆祝圣尼古拉斯节，他是最受欢迎的圣人之一，与他相关的还有给孩子们送礼物的传 […]
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/Sf-Iearh-Nicolae-foto-M-Chirita-RRI.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2FSf-Iearh-Nicolae-foto-M-Chirita-RRI.jpg&q=75"></div>
 
 Xuebin Burican (学斌) , 06.12.2026, 19:48
 
@@ -840,7 +862,7 @@ Irina Ivașcu （逸雪） , 02.12.2026, 10:21
 
 为庆祝12月1日罗马尼亚国庆日，传统的阅兵式在布加勒斯特举行。据罗国防部报道，超过2000名罗马尼亚士兵展示了130件装备，其中包括45架飞机。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/avioane-parada-1-dec-agerpres-01dec2026.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Foto: Agerpres</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2Favioane-parada-1-dec-agerpres-01dec2026.jpg&q=75"></div><p align="center"><em>Foto: Agerpres</em></p>
 
 Roxana Ribu (洛河) , 01.12.2026, 14:07
 
@@ -910,7 +932,7 @@ Irina Ivașcu （逸雪） , 28.11.2026, 20:57
 
 1月1日是罗马尼亚加入欧盟20周年纪念日。1989年12月，罗马尼亚通过反共革命摆脱了苏联及其在布加勒斯特的强加的共产主义阴影。然而，罗马尼亚花了近20年的时间才被欧盟接纳，加入这个以民主、人权、市场经济和良好治理为准则的国家。尽管民粹主义、民族主义和主权主义政治势力强烈反对这些原则，但欧洲大陆的和平与安全正是建立在这些原则之上的。1月1日是罗马尼亚加入欧盟20周年纪念日。值此之际，欧盟委员会主席乌尔苏拉·冯德莱恩于周三发表了一段视频致辞，回顾了罗马尼亚在此期间取得的一系列成就，并强调了罗马尼亚在国防和安全等领域发挥的作用。“亲爱的罗马尼亚同胞们，20年前，罗马尼亚加入了我们的欧洲大家庭。” 2007年的某一天，你们带着你们的历史、文化和美好的人民重返欧洲中心。我们共同庆祝了和平与自由的承诺。看看我们取得了多么大的成就！从布科维纳到黑海，你们美丽的祖国已经焕然一新，这要归功于罗马尼亚人民的辛勤努力，以及超过1000亿欧元的欧盟资金的支持。”欧盟委员会主席在致罗马尼亚公民的贺词中说道。乌尔苏拉·冯德莱恩在罗马尼亚加入欧盟以来取得的成就中，特别提到了新建道路、学校和医院，以及通过伊拉斯谟+计划等途径在国内外创造新的就业和教育机会。欧盟委员会主席还提到，罗马尼亚对欧盟的出口持续增长，国防工业和汽车工业取得了显著成就。罗马尼亚也是欧洲建设的重要贡献者。“罗马尼亚的自然资源为该地区提供了清洁能源，这对我们所有人来说都至关重要。”罗马尼亚在欧洲的防御和团结中扮演着至关重要的角色。你们守护着黑海沿岸的欧洲边界安全，罗马尼亚消防员是英雄，在必要时，他们拯救着整个欧洲大陆的生命。亲爱的罗马尼亚同胞们，过去的二十年是一段不可思议的旅程。欧洲已经爱上了你们美丽的祖国，而最美好的未来才刚刚到来。罗马尼亚万岁！欧洲万岁！’罗马尼亚加入欧盟20周年是一个值得庆祝的时刻，也是一个值得反思的时刻，因为我们的国家必须进入发展的新阶段，卢卡·尼古列斯库总理随后表示。经济增长是不够的，我们必须提高竞争力，在罗马尼亚创造更多价值，提供更高薪的工作，并为年轻人提供在罗马尼亚建设未来的根本理由。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/Ursula-von-der-Leyen-vizita-Cotroceni-nov-2026-presidency-ro.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Ursula von der Leyen, la vizita din noiembrie de la București / Foto: presidency.ro</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2FUrsula-von-der-Leyen-vizita-Cotroceni-nov-2026-presidency-ro.jpg&q=75"></div><p align="center"><em>Ursula von der Leyen, la vizita din noiembrie de la București / Foto: presidency.ro</em></p>
 
 Xuebin Burican (学斌) , 01.01.2027, 11:38
 
@@ -922,7 +944,7 @@ Xuebin Burican (学斌) , 01.01.2027, 11:38
 
 在持续不断的俄乌冲突中，罗马尼亚及其邻国摩尔多瓦发布了多起无人机警报。近日，罗马尼亚国防部雷达系统探测到无人机，导致罗马尼亚多次发布空中警报。无人机不仅在罗马尼亚的邻国摩尔多瓦共和国和乌克兰境内被探测到，还在黑海蛇岛附近、靠近罗马尼亚领空的区域被探测到。大部分警报集中在罗马尼亚东南部的图尔恰县，当地居民被敦促保持冷静，寻找掩体并听从当局的指示。据国防部称，罗马尼亚空军和土耳其空军的F-16战斗机均已升空监视局势。罗马尼亚国防部声明，没有无人机侵犯罗马尼亚领空。鉴于近期无人机警报频发，罗马尼亚国防部长斯特凡-拉杜·奥普雷亚于近日视察了图尔恰军港和苏利纳灯塔。此次视察分析了海军部队的各项活动以及为适应多瑙河三角洲地区当前安全形势而采取的措施。在苏利纳地区，对“梅罗普斯”反无人机系统的整合及效能进行了作战分析，旨在优化多瑙河口地区探测和应对空中威胁的能力。另一方面，基希讷乌当局报告称，近日发生多起俄罗斯无人机侵犯摩尔多瓦共和国领空的事件。在摩尔多瓦共和国北部，距罗马尼亚边境100多公里处，发现了“格朗”型无人机的残骸。罗马尼亚驻基希讷乌大使克里斯蒂安-莱昂·图尔卡努谴责了这些新的侵犯摩尔多瓦共和国领空的行为。他重申罗马尼亚与摩尔多瓦共和国团结一致，支持该国的独立、主权和领土完整，并强调俄罗斯对乌克兰的侵略战争对摩尔多瓦共和国乃至整个地区的安全构成重大威胁。基希讷乌外交部则谴责俄罗斯屡次侵犯摩尔多瓦共和国领空的行为，并称这些事件严重侵犯了摩尔多瓦共和国的国家主权。基希讷乌外交部再次呼吁俄罗斯联邦立即停止对乌克兰的军事侵略，并根据国际法原则和准则尊重摩尔多瓦共和国的主权和领土完整。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/Luca-Niculescu-St-Radu-Oprea-vizita-baza-86-gov-ro.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Foto: gov.ro</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2FLuca-Niculescu-St-Radu-Oprea-vizita-baza-86-gov-ro.jpg&q=75"></div><p align="center"><em>Foto: gov.ro</em></p>
 
 Xuebin Burican (学斌) , 31.12.2026, 14:43
 

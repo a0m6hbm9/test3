@@ -10,7 +10,7 @@
 
 Published 1 January 2027 2:59 pm
 
-Updated 9 hrs ago, 3:05 pm
+Updated 11 hrs ago, 3:05 pm
 
 澳洲人仍然計劃前往峇里島及東京等熱門旅遊勝地，但旅遊公司表示，2027 年澳洲人對一些遠離傳統旅遊路線的目的地，興趣增長最為迅速。
 
@@ -104,7 +104,7 @@ Intrepid 的預訂數據亦顯示，非傳統旅遊目的地日益受歡迎，�
 
 Published 1 January 2027 12:08 pm
 
-Updated 12 hrs ago, 1:02 pm
+Updated 13 hrs ago, 1:02 pm
 
 澳洲 Flinders University 一名心理學家表示，目標的規模、周詳的計劃及切合個人需要，是元旦煙花過後仍能堅持實踐新年目標的關鍵。
 
@@ -168,7 +168,7 @@ Flinders University 心理學家兼作家弗伯博士 (Dr Gareth Furber) 表示�
 
 Published 1 January 2027 10:45 am
 
-Updated 12 hrs ago, 12:05 pm
+Updated 14 hrs ago, 12:05 pm
 
 美國政界人士早前就國家安全及就業問題敲響警鐘，美國總統特朗普 (Donald Trump) 於澳洲東部夏令時間周四簽署法案，禁止中國汽車進入美國市場至少至 2042 年。
 
@@ -262,7 +262,7 @@ Woolworths 聲明中表示，貨品供應逐步改善，近日銷售額受到的
 
 Published 31 December 2026 1:12 pm
 
-Updated 1 day ago, 1:24 pm
+Updated 2 days ago, 1:24 pm
 
 Woolworths 於 2026 年 12 月初遭受網絡攻擊，暫停網上購物服務外，內部訂貨、庫存管理及供應鏈系統亦受影響，導致多個州份分店營運陷入混亂。
 
