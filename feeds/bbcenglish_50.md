@@ -86,19 +86,27 @@ The blast, which appears to be accidental according to authorities, happened in 
 
 
 ---
-### As war drags on, what are Russians' hopes and fears for 2027?
+### How Pepsi lost its fizz in the soda wars
 
-*2027-01-01 14:39*
+*2027-01-02 01:07*
 
-The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.
+The brand faces the loss of major contracts, a shift in consumer habits and household cost of living pressures.
 
 
 ---
-### In pictures: World rings in new year with spectacular celebrations
+### I kept my new year's resolution all year - here's how I did it
 
-*2027-01-01 11:47*
+*2027-01-02 01:12*
 
-People around the world ushered in 2027 with a riot of colour - see some of the best pictures.
+Four people who set goals at the start of this year and achieved them reveal how they did it.
+
+
+---
+### Another solar eclipse? Five celestial highlights to look forward to in 2027
+
+*2027-01-02 01:17*
+
+A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among the astronomical highlights of 2027.
 
 
 ---
@@ -115,14 +123,6 @@ Nigel Farage's nuptials and continuing concerns over the energy sector feature o
 *2027-01-01 15:21*
 
 As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.
-
-
----
-### Weekly quiz: Which famous location does this puppy call his new home?
-
-*2026-12-31 17:03*
-
-How much attention did you pay to what happened in the world over the past seven days?
 
 
 ---

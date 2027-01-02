@@ -434,11 +434,69 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 
 ---
+### 中国去年百城新房价格微涨 二手房价下跌逾6%
+
+*2027-01-02 09:28｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9e81f5f61367b267556f3538425d9a053a50cb24bf0e8c4277045437a92753f3%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国百城新房与二手房价格走势持续分化，2026年新房价格累计上涨1.69%，二手房价格则累计下跌6.12%，两者涨跌幅均较前年收窄。图为北京住宅楼附近的一处建筑工地，摄于2022年4月14日。 （路透社档案照片）</em></p>
+
+中国百城新房与二手房价格走势持续分化，2026年新房价格累计上涨1.69%，二手房价格则累计下跌6.12%，两者涨跌幅均较前年收窄。
+
+中指研究院星期五（1月1日）在微信公众号发布的数据显示，2026年12月，中国百城新建住宅均价为每平方米1万7372元（人民币，下同，3323新元），全年累计上涨1.69%，涨幅较2025年收窄0.89个百分点；二手住宅均价为每平方米1万2219元，全年累计下跌6.12%，跌幅较2025年收窄2.24个百分点。
+
+尽管二手房价格持续下跌，部分重点城市的楼市成交仍展现韧性。据中新社报道，北京链家研究院分析师冷会说，2026年北京二手住宅网签量约18.1万套，同比增长4%，创近五年来新高。
+
+深圳贝壳研究院数据显示，2026年深圳新房和二手房（均含非住宅）分别成交5.62万套和6.96万套，同比增长1.7%和2.1%，一二手房合计成交套数同比增长1.9%。
+
+其他机构的数据也显示，二手房在重点城市楼市交易中进一步占据主导地位。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdfe203b75107dd4a3c154d1bece2d9efc6ebd934398460aa15d940873f681baf&q=75"></div><p align="center"><em>今年首11个月中国房地产开发投资跌22.1% 2022年来最大降幅</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F527a890824347776138a3c34e1625ee628b62953ab44fe43d28b17f6aa7aa432&q=75"></div><p align="center"><em>陈婧：中国经济的老问题和新挑战</em></p>
+
+克而瑞研究中心监测数据显示，2026年中国20个重点城市新建商品住宅与二手住宅合计成交2.72亿平方米，同比增长1.3%，结束连续两年的下滑势头。其中，新房成交8648万平方米，同比下降10.8%，连续第五年萎缩；二手住宅成交约1.86亿平方米，同比增长8.2%，创2021年以来新高，占总成交面积的比重升至68.2%。
+
+展望2027年，中指研究院认为，中国房地产行业将进入新旧发展模式转换的关键阶段，相关制度改革将从出台政策细则逐步转向项目实践，地方配套政策和企业经营模式也将随之调整。
+
+中指研究院预计，2027年新房供应与销售规模或延续下降趋势，一方面有助于缓解库存压力、改善供求关系，另一方面也将制约新房销售规模的回升。二手房市场则有望凭借价格优势和充足的存量房源，保持较高交易规模，上海、深圳等核心城市房价有望率先企稳。
+
+標籤：中国楼市、中国房地产、财经看点
+
+
+---
+### 中国AI跨年晚会节目 主持人演员观众都是AI
+
+*2027-01-02 08:56｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb2a344ada61df459597aa7ba302c11e4925e4de2d51795f6f9db886174f43266%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国安徽卫视转播由爱奇艺制作的AI跨年晚会，AI主持人和历史人物同台亮相。 （视频截图）</em></p>
+
+中国安徽卫视在元旦前夕（12月31日）转播由爱奇艺制作的跨年晚会，节目大量使用人工智能（AI）形象，有AI主持人和演员，连观众都是AI生成。
+
+综合《科创板日报》、极目新闻和快科技报道，中国网民在社交平台分享的晚会片段显示，除了有AI主持人、AI演员之外，连台下观众都是AI生成的虚拟面孔。
+
+这场AI晚会并非安徽卫视自制跨年主晚会，而是电视台转播爱奇艺出品的《纳逗Pro2026-2027爱奇艺跨年晚会》，安徽卫视另有《2026国剧盛典》作为跨年重点节目。
+
+晚会安排了苏轼、李清照等历史人物担任特约主持，歌舞环节出现后羿与阿波罗同台合唱、姜子牙搭配小美人鱼的组合；还应用了筷子兄弟、何浩楠、王晨艺、王蓉等艺人的AI形象，将两位已故艺术家游本昌、单田芳通过AI重回观众眼前。
+
+不过，AI生成的短板也直观暴露，部分人物出现五官扭曲、角色撞脸、动作违和等问题，成为吐槽焦点。
+
+播出环节，节目片头提前标注“本节目由AI生成制作，画面为节目艺术呈现”；片尾集中补充授权说明称，艺人AI形象及声音均获合规授权，单田芳、游本昌两位艺术家AI形象和声音均获家属授权。
+
+“安徽卫视跨年主持人演员观众都是AI”的词条，在2027年开年第一天冲上了微博热搜榜。
+
+中国网民对这样的跨年晚会褒贬不一，有网民表达赞赏，或认为这能省时省力，也有网民认为此举可怕、吓人。
+
+另据观察者网和《中国新闻周刊》报道，安徽卫视在AI内容上的布局已久，这次的AI跨年晚会并非孤立尝试。中国首部全AI流程制作的非遗题材中剧《桃花潭记》早前登陆安徽卫视晚间档，该剧集每集约10分钟，共20集，正片左下角明确标识有“AI制作”字样。
+
+標籤：人工智能、AI、跨年
+
+
+---
 ### 中国汽车在挪威市占率突破两成 引发数据安全担忧
 
 *2027-01-02 08:41｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7999ff3fbf7525a63f0a41ffc7577be24d9d63550ffec00c0c022b0b7ee22548?w=1200&ssl=1&quality=75"></div><p align="center"><em>挪威道路联合会星期五（1月1日）公布的数据显示，中国车企2026年在挪威新车市场的份额达到20.1%。图为中国电动汽车制造商蔚来位于挪威首都奥斯陆门店内展出的一辆蔚来ET5电动汽车，摄于2026年12月10日。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7999ff3fbf7525a63f0a41ffc7577be24d9d63550ffec00c0c022b0b7ee22548%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>挪威道路联合会星期五（1月1日）公布的数据显示，中国车企2026年在挪威新车市场的份额达到20.1%。图为中国电动汽车制造商蔚来位于挪威首都奥斯陆门店内展出的一辆蔚来ET5电动汽车，摄于2026年12月10日。 （路透社）</em></p>
 
 中国汽车在挪威的市场份额持续攀升，2026年首次突破两成，但中国电动汽车日益普及也引发挪威官员对数据安全的担忧。
 
@@ -476,7 +534,7 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 *2027-01-02 07:27｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d8e5e462f06275a48f922e8a359919ae64298719765da16250bd24b53de8a898?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普签署法案，将中国汽车拒于美国市场之外至少15年。图为停放在江苏连云港码头等待装船出口的名爵汽车。 （法新社档案照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd8e5e462f06275a48f922e8a359919ae64298719765da16250bd24b53de8a898%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普签署法案，将中国汽车拒于美国市场之外至少15年。图为停放在江苏连云港码头等待装船出口的名爵汽车。 （法新社档案照）</em></p>
 
 美国总统特朗普签署法案，将中国汽车拒于美国市场之外至少15年。中国机电产品进出口商会表示坚决反对，并称在必要时将通过行业磋商和法律途径，维护中国汽车企业正当合法权益。
 
@@ -488,7 +546,7 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 商会并称，注意到中方将公布反制措施，对此表示欢迎。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9acec90cc917ad1f35114bcb7a791f0583e77db2553be2a33af8dfd01c4d5a47?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普禁中国车进入美国市场至少15年 商务部可无限期延长禁令</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9acec90cc917ad1f35114bcb7a791f0583e77db2553be2a33af8dfd01c4d5a47&q=75"></div><p align="center"><em>特朗普禁中国车进入美国市场至少15年 商务部可无限期延长禁令</em></p>
 
 商会也强调，中国汽车产业不会因为一项歧视性法律而改变开放合作的方向。愿与各国行业组织、企业和消费者一道，维护以规则为基础的多边贸易体制，维护汽车产业全球化配置资源的客观规律，维护各国消费者获得高质量、可负担、安全可靠的绿色出行产品的权利。
 
@@ -506,7 +564,7 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 *2027-01-02 05:00｜刘柳*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5731c6bb945015d35bb470cb3679160f259f76218eead454a58343a4fa24a622?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5731c6bb945015d35bb470cb3679160f259f76218eead454a58343a4fa24a622%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 上万民众在2026年跨年夜齐聚在重庆解放碑步行街，聆听新年钟声。 （中新社）
 
@@ -524,7 +582,7 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 *2027-01-02 05:00｜李政辉*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/733ecf3314b1ed9181395fc45990c3b54ed1f56559019d9788defd1f68d4621d?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F733ecf3314b1ed9181395fc45990c3b54ed1f56559019d9788defd1f68d4621d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 “王老师，我这种就实话实说的，不会又把我抓回去吧？”
 
@@ -660,85 +718,81 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 
 ---
-### 回应特朗普涉台言论 赖清德强调台美关系持续强韧
+### 以总理：与伊朗外交走到尽头 以色列寻求长期战略收益
 
-*2027-01-01 19:45｜吕爱丽*
+*2027-01-02 09:32｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5aeedf230edb59d397dcae53c89e4677c277499914df286fc22ba6b6397b0ed1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>台湾总统赖清德星期五（1月1日）以“以实力守护和平，以繁荣照顾人民”为题发表新年谈话，提出经济创新、全民共享经济成果、守护和平等六大发展方向。 （取自自由时报网站）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fef803b1b26254bb0537696790ed4a2a2cc33dacc94478136bb72fa66a654ad26%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>以色列总理艾森科特（左）上台后不久，于12月22日首次访美，在海湖庄园与美国总统特朗普会晤。 （法新社）</em></p>
 
-美国总统特朗普近期涉台言论 引发外界对台美关系是否生变的关注。台湾总统赖清德强调，台美关系“持续强韧”，但也指出，特朗普对台湾半导体产业的描述不符合事实，称“台湾就是台湾，中国就是中国”。
+以色列总理艾森科特说，以色列与美国联合发起的 对伊朗打击行动， 目标是伊朗核能力和其他军事能力，此举亦旨在实现长期战略收益。
 
-赖清德星期五（1月1日）以“以实力守护和平，以繁荣照顾人民”为题发表新年谈话，提出经济创新、全民共享经济成果、守护和平等六大发展方向。
+艾森科特星期六（1月2日）在社媒平台X上发布视频声明说：“以色列国与美国一道，发起了一场联合、强力且精准的行动，目的是从长远角度，大幅削弱伊朗政权的核能力与军事能力。”
 
-两岸关系方面，赖清德重申中华民国与中华人民共和国互不隶属的立场，并以今年适逢中国人民解放军建军百年、香港回归30周年及台湾开放民众赴大陆探亲40周年等历史节点，阐述台湾的防卫与两岸交流政策。
+当天凌晨，美以联军重启对伊朗的大规模军事行动，打击伊朗境内多个目标。艾森科特表明，在美方认定针对伊朗的外交途径已“走到尽头”后，他与美国总统特朗普达成共识，实施此次打击。
 
-赖清德指出，香港的经验说明，“和平不能只靠一纸协定，也不能只寄望强权的承诺”。面对中国大陆日益增强的威胁，台湾必须持续强化防卫力量，深化与民主国家的合作，发挥吓阻力量。
+艾森科特说：“现在是时候在中东建立一种新局面了，届时，一个极端且不受约束的政权所构成的核武器和非常规武器威胁，将不再悬在我们头顶。”
 
-不过，他也表明，台湾仍秉持当年开放探亲的人道关怀初衷，愿在对等、尊严及尊重台湾人民意愿的基础上，与中国大陆进行健康、有序的交流。
+美以当局多次指责伊朗寻求发展核武器，德黑兰否认此说。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1cb6ad24a0d34a5fcb3392982e43464837d631ad1657c64a3bf0d4905e0e0c37&q=75"></div><p align="center"><em>国台办回应特朗普涉台言论 称民进党“倚外谋独”痴心妄想</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb6b4fc65700fa7929b498095afb5ec7dc471d9081438bc1e087e1d1eac0b29c3&q=75"></div><p align="center"><em>伊朗首都再发生爆炸 当局暂时关闭领空</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd4c20129ae3c99057d8af1bc0b3aa4d73241d6316bfe39588fd0ff1f5e3a0d68&q=75"></div><p align="center"><em>隔空回应特朗普 赖清德：台湾就是台湾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F041eaf3edda251d47862aee4cf36925cdb02565d7803eb4d919ab115dbb84094&q=75"></div><p align="center"><em>美媒：以色列试图暗杀伊朗最高领袖穆杰塔巴</em></p>
 
-赖清德强调，台湾人民有权追求自由、民主与人权的生活方式，这不应被视为挑衅。他也呼吁两岸共同维护和平现状，通过对话减少歧见，通过交流增进了解。
+与以色列前强人总理内坦亚胡的论调不同，一名军方官员透露，这次的打击行动并非为了实现伊朗政权更迭。
 
-特朗普去年12月27日发文称，“几乎所有晶片都在中国（台湾！）制造”，是他继同月18日后，再次借晶片问题公开指向“台湾是中国一部分”。
+艾森科特在讲话中强调，他追求超越战术胜利的战略目标。
 
-赖清德在答复媒体有关提问时说，台美关系长期以来以《台湾关系法》及美国对台六项保证为基础，坚若磐石。 美国国会参众两院近期以跨党派压倒性多数通过《豪猪法案》，并由特朗普签署 ，加快台湾对美军购流程，“足以证明台美关系持续强韧，没有任何改变”。他也希望台湾总值140亿美元（约182亿新元）的对美军购案能尽快获通过。
+他曾多次批评内坦亚胡，认为后者在2025年和2026年对伊朗发动的大规模轰炸行动，未能取得更多实质成果。
 
-赖清德进一步指出，特朗普对台湾半导体产业的描述并非事实。他强调，台湾半导体产业是过去40年来政府、企业及学研机构在全民支持下共同努力的成果，“台湾制造和中国制造截然不同，千万不可混为一谈”。
+艾森科特强调，以色列会与美国保持伙伴关系与密切协调，共同“将军事成果转化为长期的战略与外交收益”。
 
-他以 台积电赴美投资 为例，称这正足以证明“台湾就是台湾，中国就是中国”，否则北京不可能允许台积电赴美投资。
+“我们的目标是消除重大威胁，并为实现积极的战略变革打开大门。这可能是一个漫长的过程，但我们决心已定。”
 
-至于去年九合一选举后会否进行内阁改组，赖清德表示，这“非当务之急”，“目前并没有考量内阁改组的问题”。
-
-台湾政治大学外交学系教授黄奎博接受《联合早报》采访时分析，赖清德这次元旦谈话整体上“报喜不报忧”。在两岸关系方面，赖清德谈及政治沟通及降低风险时，仍停留在对等、尊严等理念层面，缺乏具体务实的政策。
-
-“军事基本上都是政治的延伸，所以政治问题不解，军事问题不可能解。”黄奎博认为，赖清德的两岸论述并未回应如何从政治层面缓解两岸紧张关系的问题。
-
-黄奎博指出， 特朗普曾提及与中国国家主席习近平讨论美国对台军售 ，近期又接连发表涉台言论。赖清德虽一再强调台美关系坚若磐石，但“这个基础已经略有松动了”。
-
-成功大学政治学系教授王宏仁则认为，赖清德这次元旦谈话的两岸论述延续一贯立场，措辞较过去两年平和，但“主权立场是很清楚的，他也没有任何退让”。
-
-对于特朗普的涉台言论，王宏仁认为，赖清德除了澄清特朗普的说法有误，也希望外界以美国政府的实际作为，而非特朗普的个别言论来判断台美关系，借此稳定台湾民众的信心。
-
-他也注意到，赖清德这次谈话多次回顾台湾的发展历程，并强调台湾的成就是全民共同努力的成果，非单一政党或特定族群所独有。在他看来，赖清德有意建立更具包容性的身份认同。
-
-王宏仁分析，这或许与赖清德为2028年争取连任的布局有关，即“要扩大政治基础，不要再制造对立”，以争取更多中间选民的支持。
-
-標籤：特朗普、赖清德、两岸关系、台积电、台海局势、台湾、台湾政治、半导体
+標籤：美伊冲突、以色列、艾森科特
 
 
 ---
-### 欧盟批中国大陆在台湾以东海域活动危及航运安全
+### 伊朗革命卫队：已启动对美以目标首轮反击
 
-*2027-01-01 19:17｜联合早报*
+*2027-01-02 09:27｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe228132587384806b43f08398a061b36fe7dd7c438acda7f939d893b09b8ef8e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国大陆海警三门舰编队星期三（12月30日）在台湾以东海域开展常态化执法巡查。 （中国大陆海警微信视频截图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F46ad811b5b1bf67274614712b76c08bf3c6d66243f357ff9892b12b4015c77a2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>伊朗人星期六（1月2日）凌晨走上首都德黑兰街头集会，抗议美国和以色列的袭击。 （路透社）</em></p>
 
-欧洲联盟警告，中国大陆近期在台湾以东海域的活动给区域稳定和国际航运安全带来风险，并重申反对以武力或胁迫手段单方面改变台海现状。
+伊朗伊斯兰革命卫队说，已启动代号为“明确胜利”的军事行动，对美国和以色列目标发动首轮反击。
 
-欧盟外交事务发言人维甘德（Christian Wigand）星期五（1月1日）在社交平台X发文说，台海和平稳定对全球安全与繁荣至关重要。
+新华社引述伊朗伊斯兰共和国广播电视台报道，革命卫队星期六（1月2日）发表上述声明，宣布启动对美以袭击的首轮反击。
 
-他说：“中国大陆近期在台湾以东海域的活动，给区域稳定和国际航运安全带来风险。”
+当地时间星期六凌晨，美以对伊朗发动新一轮军事行动，打击伊朗境内多个目标；伊朗首都德黑兰和圣城马什哈德等地都传出多起爆炸声。
 
-维甘德强调，欧盟坚持自身的一个中国政策，反对任何单方面改变台海现状的行为，尤其是通过武力或胁迫手段改变现状。
+美军中央司令部在社交媒体X上说，已对革命卫队发起大规模作战行动，行动仍在进行。
 
-中国大陆海警局去年12月30日宣布，海警三门舰编队在台湾以东海域依法开展常态化执法巡查。台湾海巡署当天回应称，已派遣桃园舰、台东舰等舰艇全程监控。
+At the direction of the Commander in Chief, U.S. Central Command has initiated major combat operations against Iran's Islamic Revolutionary Guard Corps (IRGC). The operations are ongoing. Iranian civilians should take appropriate precautions by remaining indoors and staying away… pic.twitter.com/xX7GZwNncw
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff605f7ab55d90101d087ec0ddcfa32204c8f1240a71355f8f67cda330dec6b6b&q=75"></div><p align="center"><em>大陆海警三门舰编队在台湾以东海域开展执法巡查</em></p>
+伊朗最高国家安全委员会秘书处也于星期六发表声明说，伊朗无意寻求战争，一直努力通过和平途径维护伊朗人民的权利，但同时已为应对美以再次发动袭击做好准备。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F005112b454ba3aec0d49fac1548d6f565d8185513aa830ba19436ac61e4dbceb&q=75"></div><p align="center"><em>台湾海巡署拟增配低致命性武器 反制大陆海上民兵船</em></p>
+標籤：美伊冲突、伊朗
 
-在此之前，大陆交通运输部去年12月23日至26日在台湾以东海域开展第二次海上交通专项执法，并举行海上救援演练。
 
-台湾海巡署称，大陆公务船在执法期间一度向过往商船广播，台湾海巡舰艇随即广播反制，提醒商船保持正常航行，无须理会或回应。
+---
+### 美众院民主党领袖誓结束对伊战争
 
-日本和菲律宾去年5月底宣布拟启动专属经济区和大陆架划界谈判后，中国大陆在台湾以东海域的海警、军事和科研活动随之增多。
+*2027-01-02 09:09｜联合早报*
 
-北京此前表明，在台湾以东海域开展海上交通专项执法，是针对日菲单方面宣布启动相关海域划界谈判采取的必要行动。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F22b68747d6ab11d45cf67526fe18a7c30e98b1c093257e95f45338fa0019332a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>即将出任众议院议长的民主党领袖杰弗里斯说，民主党会推进具有约束力的立法，结束对伊朗的战争。 （路透社档案照片）</em></p>
 
-標籤：欧洲、欧盟、中欧关系、台海局势、两岸关系
+美国总统特朗普对伊朗重启军事行动的举动引起国内政治反弹，民主党誓立法推动结束战争，两名民主党众议员计划提交针对特朗普的弹劾议案。
+
+民主党下周即将掌握美国国会两院主导权，候任众议院议长杰弗里斯星期五（1月1日）说，届时民主党会推动结束针对伊朗的战争。
+
+杰弗里斯在社媒平台X发文表明：“众议院民主党人会推进具有约束力的立法，结束这场鲁莽且代价高昂、人为选择发动的对伊战争。”
+
+House Democrats will advance binding legislation to end the reckless and costly war of choice in Iran. Early. Next. Week. We will deploy every tool available to stop this endless war that has skyrocketed costs on everyday Americans.
+
+众议员康纳（Ro Khanna）同日在社媒发文说，他正与众议员冈萨雷斯-托雷斯（Angela Gonzales-Torres）合作，将于来临星期天（3日）就伊朗战争提出针对特朗普的弹劾条款。这两名众议员也都是民主党人。
+
+Trump has restarted the illegal war in Iran. On top of Cuba. We have no choice. I’m working with @Angela4CA who will introduce articles of impeachment on Jan 3. We must also zero out funding for starting any new wars.
+
+標籤：美伊冲突、民主党、弹劾、特朗普
 
 
 ---
@@ -746,7 +800,7 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 *2027-01-02 08:42｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2ff62e3801f1c5ac55211f5beb5c1a92cb64d97e58e3fc98f41374dd3194bf06?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2ff62e3801f1c5ac55211f5beb5c1a92cb64d97e58e3fc98f41374dd3194bf06%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 伊朗首都德黑兰星期六（1月2日）凌晨发生爆炸，一团火球冲天而起。 （法新社）
 
@@ -766,7 +820,7 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 *2027-01-02 08:18｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6ca6fa92f49f0eb088e1ae45b5a5762056593cbebc5714f1327bdcdcd194fb2b?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6ca6fa92f49f0eb088e1ae45b5a5762056593cbebc5714f1327bdcdcd194fb2b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 美以星期六（1月2日）凌晨重启对伊朗战事后，伊朗启动防空系统。图为2026年9月27日德黑兰街头展示的伊朗导弹和国旗，以及最高领袖穆杰塔巴的巨幅肖像。 （路透社档案照片）
 
@@ -788,7 +842,7 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 *2027-01-02 08:17｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6d2dfa83dfcd2048af3c97466d99046130ed8bbe73e70054ec21153c1e0b4f7a?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国和以色列星期六（1月2日）凌晨重启对伊朗军事行动，图为凌晨时分的德黑兰。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6d2dfa83dfcd2048af3c97466d99046130ed8bbe73e70054ec21153c1e0b4f7a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国和以色列星期六（1月2日）凌晨重启对伊朗军事行动，图为凌晨时分的德黑兰。 （路透社）</em></p>
 
 美国总统特朗普证实对伊朗发动导弹和无人机袭击，并称“规模之大在现代军事史上极为罕见”。
 
@@ -800,7 +854,7 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 伊朗国家电视台此前报道，伊朗武装部队已开始“向目标开火”，回应美以袭击。报道未作进一步说明。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/97d695c1b703797a91844da196fc3351160464454889437deef53171e887eee9?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗军方回应美以袭击 以军发现伊朗导弹来袭</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F97d695c1b703797a91844da196fc3351160464454889437deef53171e887eee9&q=75"></div><p align="center"><em>伊朗军方回应美以袭击 以军发现伊朗导弹来袭</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbbdb46083b8924e272d9a56297042f8935826becf8e2856dc53479f38a90e663&q=75"></div><p align="center"><em>伊朗德黑兰与马什哈德传出多起爆炸声</em></p>
 
@@ -818,7 +872,7 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 *2027-01-02 07:43｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/caa23bce553a6c09c8104ce83fc061f9fa38a010650515682a0454a10e49c9c2?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcaa23bce553a6c09c8104ce83fc061f9fa38a010650515682a0454a10e49c9c2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 美以星期六（1月2日）凌晨重启对伊朗军事打击，图为伊朗首都德黑兰当天凌晨的街景。 （路透社）
 
@@ -908,78 +962,6 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 
 ---
-### 美媒：以色列试图暗杀伊朗最高领袖穆杰塔巴
-
-*2027-01-02 07:22｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1b5a0f57d6abf8f4e105ed0e64752bf171cd67f2a687307ace887b7bf5fe5eeb%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-伊朗前最高领袖哈梅内伊2026年2月底死于美以空袭后，他的儿子穆杰塔巴成为伊朗伊斯兰共和国第三任最高领袖。图为德黑兰一个伊朗导弹展示设施旁悬挂的穆杰塔巴肖像。 （路透社）
-
-多名消息人士称，以色列曾试图在伊朗圣城马什哈德暗杀伊朗最高领袖穆杰塔巴。
-
-美国新闻网站Axios星期五（1月1日）引述三名知情消息人士报道这一消息。
-
-当地时间星期六（2日）早些时候，马什哈德传出三起爆炸声。Axios记者说，爆炸源于以色列对当地一名伊朗高层官员的暗杀行动。
-
-马什哈德是伊朗最大城市，也是穆杰塔巴父亲、伊朗已故前最高领袖哈梅内伊的老家与安葬地。
-
-哈梅内伊2026年2月底死于美以联合空袭；穆杰塔巴3月初接任最高领袖，此后以安全考虑为由一直未公开露面。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbbdb46083b8924e272d9a56297042f8935826becf8e2856dc53479f38a90e663&q=75"></div><p align="center"><em>伊朗德黑兰与马什哈德传出多起爆炸声</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5cdeaeb9e1924aba000371856574c8bcf17845dcb640235971fb3c7bda35d6b0&q=75"></div><p align="center"><em>美以重启打击伊朗 袭击伊境内多个目标</em></p>
-
-这是不到一年内第二次针对伊朗最高领袖的刺杀企图。Axios报道说，针对穆杰塔巴的暗杀未遂事件标志着美以对伊朗战争的重大升级，也说明美以的新一轮攻势不会仅限于伊朗核能和能源基础设施。
-
-標籤：伊朗、以色列、美伊冲突、穆杰塔巴
-
-
----
-### 伊朗德黑兰与马什哈德传出多起爆炸声
-
-*2027-01-02 07:10｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fba19e8a671dcb9cae30a0bfbe1ecebd839bb7a1909005510ae0a7aa9681c82f9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-伊朗东部圣城马什哈德1月2日早些时候传出多起爆炸声。图为2026年1月10日伊朗大规模反政府示威活动期间，马什哈德高速公路上聚集大批抗议者，现场燃起大火。、 （路透社）
-
-美国和以色列重启对伊朗打击之际，伊朗最大城市马什哈德和首都德黑兰都传出多道爆炸声。
-
-伊朗法尔斯通讯社报道，伊朗圣城马什哈德星期六（1月2日）早些时候传出三起爆炸声。
-
-美国新闻网站Axios记者拉维德（Barak Ravid）在X上发文，引述两名消息人士称，这些爆炸声源于以色列针对伊朗一名高层领导人实施的暗杀行动。
-
-— Barak Ravid (@BarakRavid)
-
-🚨The strike in Mashhad was an assassination attempt by Israel of a senior Iranian leader, two sources tell me
-
-另据法新社报道，伊朗首都德黑兰东部地区也传出爆炸声；伊朗梅尔通讯社称，当局已启动防空系统。
-
-標籤：美伊冲突、伊朗、空袭
-
-
----
-### 美以重启打击伊朗 袭击伊境内多个目标
-
-*2027-01-02 07:05｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0f93d7f0003222eda5589048140c472f8da6b59b6a8b5ab61eb63582f7e66f02%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-2026年12月28日，伊朗首都德黑兰一名女子站在一座象征山峦的土丘上，手中拿着巨大的伊朗国旗。 （法新社）
-
-美国媒体报道，美国和以色列对伊朗发动重大打击，袭击伊朗境内多个目标。
-
-美国新闻网站Axios报道，美以官员表明，两国军队当地时间星期五（1月1日）对伊朗境内的多个目标实施打击。
-
-此前的数月经济施压和外交努力未能结束战争。上述行动意味着针对伊朗的大规模作战行动重启。
-
-一名美国官员告诉Axios，美国总统在星期四（12月31日）晚间决定重启战事。
-
-標籤：伊朗、美伊冲突
-
-
----
 ### 新元利率回升 四家银行新年调高存款利率
 
 *2027-01-01 21:16｜胡渊文*
@@ -1058,7 +1040,7 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe48d3746a3da5444c99c3cea81e5f5089ae7eadb72e48bddf4d535c7b6048188&q=75"></div><p align="center"><em>币安钱包和Crypto.com第三方服务商连发网安事件</em></p>
 
-综合商用车交通解决方案供应商世凯联总裁沈文德受访时直言，公司最担忧的是日常业务运作受阻，间接影响客户服务。
+综合商用车交通解决方案供应商世凯联（Skylink Holdings）总裁沈文德受访时直言，公司最担忧的是日常业务运作受阻，间接影响客户服务。
 
 沈文德说，公司租购融资业务的贷款组合规模超过7000万元，每日资金往来高峰达百万元。
 

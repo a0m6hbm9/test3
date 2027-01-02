@@ -2,7 +2,7 @@
 
 *2027-01-01 23:50｜更新：2027-01-02 00:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2027/01/null-92622662.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2027%2F01%2Fnull-92622662.jpg%3Fver%3Df228a7b9&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿1日电） 美国媒体今天引述高阶官员说法报导，美国与以色列部队联手对伊朗发动空袭。
 
@@ -16,7 +16,7 @@
 
 *2027-01-01 22:35｜更新：2027-01-01 23:10｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2027/01/null-92622547.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2027%2F01%2Fnull-92622547.jpg%3Fver%3D6d8581a1&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伦敦1日电） 英国政府今天以安全情势恶化为由，宣布暂时撤离驻伊朗外交人员。美国媒体之前报导，总统川普正考虑再度对伊朗发动空袭，尽管川普表示目前没有迫在眉睫的军事行动，但仍批评德黑兰行为不当。
 
@@ -34,7 +34,7 @@
 
 *2027-01-01 19:35｜更新：2027-01-01 20:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2027/01/null-92622383.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2027%2F01%2Fnull-92622383.jpg%3Fver%3D78a185f8&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社印度斯利那加1日电） 印度克什米尔地区遭遇半世纪以来最严重的冬季风暴之一，引发多起雪崩掩埋山区村落，死亡人数已攀升至72人，另有至少10人失踪。救难人员在恶劣天候及道路中断情况下，持续冒险搜救。
 
@@ -56,7 +56,7 @@
 
 *2027-01-01 14:50｜更新：2027-01-01 15:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2027/01/null-92621875.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2027%2F01%2Fnull-92621875.jpg%3Fver%3Ded8b82ec&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社布鲁塞尔1日电） 俄罗斯全面侵略乌克兰后，欧盟逐步摆脱对于俄方能源的依赖，并在今天终止进口俄国液化天然气。
 
@@ -771,49 +771,3 @@ Snapchat母公司Snap Inc法务长布瑞尔斯（Zachary Briers）说：「今�
 美国新闻网站Axios曾报导，沙拉比法拉尼参与伊朗的化学武器计画，但德黑兰否认这项指控。
 
 伊朗长期指控以色列暗杀伊朗科学家，当中许多人参与伊朗遭严厉制裁的核子计画。2020年，核子物理学家法克里札德（Mohsen Fakhrizadeh）在德黑兰附近因车队遇袭身亡，德黑兰当时也将此归咎于以色列。
-
-
----
-### Axios与纽时：川普正考虑对伊朗发动新一波攻击
-
-*2026-12-31 01:35｜更新：2026-12-31 02:05｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92616959.jpg%3Fver%3D929afd51&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社棕榈滩30日电） 美国新闻网站Axios与「纽约时报」今天报导，美国总统川普正考虑对伊朗发动新一波军事攻击。就在数天前，川普才下令攻击古巴的一处军事设施。
-
-Axios与纽约时报（The New York Times）指出，川普（Donald Trump）今天在佛罗里达州住所海湖俱乐部（Mar-a-Lago），与国家安全团队召开伊朗问题会议。前一天，副总统范斯（JD Vance）率领美国官员，在俄亥俄州与以色列国家安全代表团会面。
-
-纽约时报报导，伊朗在荷莫兹海峡（Strait of Hormuz）发动攻击，德黑兰方面又迟未回应结束这场10个月冲突的谈判，美国政府官员近几周来愈来愈感到不满。
-
-Axios引述1名未具名美国官员说法指出：「总统正在权衡是否发动新一波打击，设法让伊朗人重返谈判桌…他尚未做出决定。」
-
-以色列新总理艾森科特（Gadi Eisenkot）上周才在海湖俱乐部与川普会晤，川普当时表示，没有重启对伊朗战争的计画。
-
-尽管美军对伊朗的大规模作战行动已暂停数个月，这个地区近来仍发生多起事件，包括停靠沙乌地阿拉伯一座炼油厂的油轮遭2架无人机击中。
-
-印度官员表示，荷莫兹海峡一艘船只28日遭无人机攻击，造成1名印度籍船员丧生。
-
-川普考虑再度对伊朗发动作战行动的同一周，也对哈瓦那一处军事设施发动空袭，并声称古巴正在研发无人机和其他武器，对美国构成安全威胁。
-
-
----
-### 美空袭促终结共产统治　古巴总统誓不屈膝
-
-*2026-12-31 01:05｜更新：2026-12-31 01:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92616915.jpg%3Fver%3D175f2cdf&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社哈瓦那30日电） 古巴首都哈瓦那（Havana）遭空袭后，华府施压要求结束共产政权统治。古巴总统狄亚士-卡奈（Miguel Diaz-Canel）今天态度强硬，矢言绝不向美国「帝国屈膝」。
-
-美国总统川普（Donald Trump）表示，美方28日轰炸哈瓦那一座海军造船厂后，他的政府正与这个加勒比海岛国的领导阶层谈判。川普声称，这座造船厂存放的无人机与鱼雷对美国构成国安威胁。
-
-川普坚称，古巴在这座造船厂生产「威力非常强大」的武器，并说：「有些采用新技术，我们正在调查技术来源，可能来自伊朗。」
-
-川普警告古巴可能再遭美军攻击，并明确表示，他期待古巴长达70年的共产统治告终。
-
-狄亚士-卡奈否认古巴武器曾对美国构成威胁，并誓言捍卫已故领导人斐代尔．卡斯楚（Fidel Castro）领导的1959年共产革命成果。他说：「我们不会接受被打上懦夫的烙印，更不会投降、向帝国屈膝。」
-
-狄亚士-卡奈援引国际专家的分析表示，专家已明确指出，声称这些装备对美国构成威胁是「荒谬的」。他说：「那些无人机，很多都是商用机型…无论从重量、特性、尺寸或航程来看，都完全不构成威胁。」
-
-他表示，28日遭攻击的部分设施，是厨房家电与其他家用品的组装厂。

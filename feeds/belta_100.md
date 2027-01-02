@@ -566,7 +566,7 @@ _2026年对白俄罗斯教育系统来说是战略决策之年。教育部长安
 
 *2027-01-01 10:55*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2027/000022_1798789352_50768_big.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2027%2F000022_1798789352_50768_big.jpg&q=75"></div>
 
 白通社明斯克1月1日电 白通社从白俄罗斯劳动和社会保障部新闻处获悉。电子孕产假证明将成为白俄罗斯发放和支付津贴的依据。政府批准的新程序自2027年1月1日起生效。劳动和社会保障部新闻处向白通社介绍了该机制如何运作。
 
@@ -584,7 +584,7 @@ _2026年对白俄罗斯教育系统来说是战略决策之年。教育部长安
 
 *2027-01-01 10:29*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2027/000021_1798788280_50767_big.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2027%2F000021_1798788280_50767_big.jpg&q=75"></div>
 
 白通社莫斯科1月1日电 白通社从欧亚经济委员会获悉。欧亚经济联盟共同电力市场自1月1日起开始运行。
 
@@ -656,7 +656,7 @@ _2026年对白俄罗斯教育系统来说是战略决策之年。教育部长安
 
 *2027-01-01 09:03*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2027/000019_1798783143_50762_big.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2027%2F000019_1798783143_50762_big.jpg&q=75"></div>
 
 白通社明斯克1月1日电 白通社从白俄罗斯领导人新闻处获悉，白俄罗斯总统亚历山大·卢卡申科祝贺联盟国家国务秘书谢尔盖·格拉济耶夫生日快乐。
 
@@ -672,7 +672,7 @@ _2026年对白俄罗斯教育系统来说是战略决策之年。教育部长安
 
 *2027-01-01 09:00*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2027/000019_1798782813_50761_big.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2027%2F000019_1798782813_50761_big.jpg&q=75"></div>
 
 白通社明斯克1月1日电 白通社从白俄罗斯领导人新闻处获悉。白俄罗斯总统亚历山大·卢卡申科祝贺古巴总统米格尔·马里奥·迪亚斯-卡内尔·贝穆德斯民族节日，即古巴共和国解放日快乐。
 
@@ -688,7 +688,7 @@ _2026年对白俄罗斯教育系统来说是战略决策之年。教育部长安
 
 *2027-01-01 00:02*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2027/000019_1798751419_50759_big.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2027%2F000019_1798751419_50759_big.jpg&q=75"></div>
 
 白通社明斯克 1 月 1 日电 白通社报道。对白俄罗斯来说，刚刚过去的 2026 年是美好的一年，而且最要紧的是和平的一年。国家元首亚历山大・卢卡申科在对白俄罗斯人民的新年致辞中这样表示。
 
@@ -702,7 +702,7 @@ _2026年对白俄罗斯教育系统来说是战略决策之年。教育部长安
 
 *2027-01-01 00:01*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2027/000019_1798751223_50758_big.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2027%2F000019_1798751223_50758_big.jpg&q=75"></div>
 
 白通社明斯克 1 月 1 日电 白通社报道。白俄罗斯总统亚历山大・卢卡申科宣布 2027 年为白俄罗斯 “爱情年”。他在对白俄罗斯人民的新年致辞中作了这一宣布。
 
@@ -716,7 +716,7 @@ _2026年对白俄罗斯教育系统来说是战略决策之年。教育部长安
 
 *2027-01-01*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2027/000019_1798751022_50757_big.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2027%2F000019_1798751022_50757_big.jpg&q=75"></div>
 
 亲爱的白俄罗斯同胞们！
 
@@ -784,7 +784,7 @@ _2026年对白俄罗斯教育系统来说是战略决策之年。教育部长安
 
 *2026-12-31 23:31*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1798751529_50760_big.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798751529_50760_big.jpg&q=75"></div>
 
 白通社明斯克 12 月 31 日电 白通社报道。企业对儿童机构的帮扶并不限于新年节日，而是安排成了全年不间断的工作。白俄罗斯教育部意识形态、教育工作和青年政策总局局长维克托・多夫纳尔在白通社《国家有话说》项目中介绍了这一情况。
 
@@ -804,123 +804,123 @@ _2026年对白俄罗斯教育系统来说是战略决策之年。教育部长安
 
 在白俄罗斯境内进行交换的这套做法可靠，并且已多次演练成熟。载有乌克兰战俘的军用运输机降落在戈梅利机场。白俄罗斯医护人员已在此等候，随时为有需要的人提供一切必要帮助。现场共投入十辆以上车辆，包括医生队和医士队。所有车辆都配齐了用于紧急救治和急救的医疗器械、设备和药品。其中一支医士队的医士表示：“我们很清楚这项工作的特点，知道该怎么做，也已经习惯了。”
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSK3499_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSK3499_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSK3383_result-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSK3383_result-1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/1111111111111/photo_2026-12-31_10-50-40.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F1111111111111%2Fphoto_2026-12-31_10-50-40.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS9022_rezultat9022-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS9022_rezultat9022-1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS8717_rezultat8717.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS8717_rezultat8717.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/photo_2026-12-31_10-50-36.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fphoto_2026-12-31_10-50-36.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS9004_rezultat9004.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS9004_rezultat9004.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/1111111111111/MVAS8984_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F1111111111111%2FMVAS8984_result.jpg&q=75"></div>
 
 白方还为军人准备了热餐和食品包。车队沿途的安全保障，以及 “新古塔” 检查站交换程序的现场组织，同样由白方负责。
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN7403_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSN7403_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSK3561_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSK3561_result.jpg&q=75"></div>
 
 想到即将在故乡土地上迎接新年，俄罗斯和乌克兰的军人纷纷讲起自己的心情。来自维堡的亚历山大自 7 月起就没见过亲人。交换手续办完后，他最想做的就是给家里打个电话。铃响几声，听到妻子熟悉的声音，这个男人没能忍住眼泪。“喂，亲爱的，你怎么样？我夜里就到莫斯科。赶上交换了。已经在白俄罗斯了。这就是给你们的新年礼物。我都扛住了，都忍过来了。全是为了你们。” 他急着报平安，也急着问家里有什么新鲜事、孩子们功课怎么样。
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/MVAS9967_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FMVAS9967_result.jpg&q=75"></div>
 
 听筒里传来一声欢喜的 “爸爸，我爱你”。“娜斯秋莎，我也爱你，我的宝贝，爱你。爸爸的乖女儿。” 亚历山大又一次被情绪淹没。
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN7553_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSN7553_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN7322_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSN7322_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN7334_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSN7334_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN7478_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSN7478_result.jpg&q=75"></div>
 
 通完话，这名军人才承认，在俘虏营里让他没有放弃的是对孩子的牵挂。“我特别希望母亲还活着。她还在。我想回家，想见孩子。我的新年愿望就是早点见到孩子。现在这对我最要紧。” 他这样说。
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/ANSK3788_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FANSK3788_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/1111111111111/ANSK3745_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F1111111111111%2FANSK3745_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/MVAS9916_1.JPG?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMVAS9916_1.JPG&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/MVAS9583_1.JPG?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMVAS9583_1.JPG&q=75"></div>
 
 两国的军人都感谢白俄罗斯，让这次交换得以实现。来自基辅的亚历山大在飞机降落到戈梅利后，马上得到了我方医护人员的帮助。他一年半没有回家。他强调说：“我没写信，不想让亲人难过，也不想自己难过。没有机会联系。他们大概还不知道我要回去了。最要紧的是人活着。”
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/or-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2For-1.jpg&q=75"></div>
 
 此刻，即将重逢的喜悦压过了虚弱和身体的不适。他有心脏瓣膜病。他说：“刚才医生给了片药，量了脉搏。到了这儿，状态就慢慢正常了。白俄罗斯这边一切安稳。谢谢白俄罗斯的帮助。”
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN7370_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSN7370_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN7395_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSN7395_result.jpg&q=75"></div>
 
 这位基辅人这样祝愿道：“这次交换的消息，我等了一年零三个月。现在感觉很好。要回家了。今天这个日子，几乎就是新年了。我向所有人祝贺，向乌克兰人民、白俄罗斯人民和俄罗斯人民祝贺。愿幸福常在，身体健康。我想祝愿战争结束，愿所有人都回到家里，回到妻子、母亲和孩子身边，愿一切都好、都安宁。”
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSK3618_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSK3618_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN7413_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSN7413_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/1111111111111/photo_2026-12-30_15-26-43.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F1111111111111%2Fphoto_2026-12-30_15-26-43.jpg&q=75"></div>
 
 12 月 30 日，“新古塔” 检查站还举行了三方谈判：白俄罗斯、俄罗斯、乌克兰三方代表广泛参与。谈判闭门进行。谈的是组织工作和后续维和任务等方面合作的各个层面，特别是移交阵亡者遗体和交换战俘，以及解决其他旨在实现和平、结束战争的问题。
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/Snimok-ekrana-762_result.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FSnimok-ekrana-762_result.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/Snimok-ekrana-761_result.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FSnimok-ekrana-761_result.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/Snimok-ekrana-766_result.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FSnimok-ekrana-766_result.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/Snimok-ekrana-768_result.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FSnimok-ekrana-768_result.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/MVAS6636_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMVAS6636_result.jpg&q=75"></div>
 
 据乌克兰最高拉达人权监察员德米特里・卢比涅茨说，已就 1 月 7 日进行新一轮交换达成初步协议。目前讨论的方案是 500 对 500。他还感谢白俄罗斯，并感谢代表院劳动与社会问题常设委员会主席伊琳娜・科斯捷维奇本人，感谢其为 2026 年开展的各项交换进程所做的组织工作。
 
 德米特里・卢比涅茨强调说：“在协调总部框架内工作的所有人，以及参与交换进程的各机构代表，都强调与白俄罗斯伙伴的工作安排得非常专业。白俄罗斯在 2026 年所做的一切，包括组织有美国代表参与的谈判，让我们对 2027 年抱持谨慎乐观。而 2026 年我们是带着极高的成绩收尾的，与前几年相比不可同日而语。这直接关系到亚娜・兰特拉托娃（俄罗斯联邦人权专员）和伊琳娜・科斯捷维奇的立场。我们三人合力，把人道主义方向重新组织了起来，成果大家都看得见。”
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS9376_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS9376_result.jpg&q=75"></div>
 
 他还说：“我相信 2027 年我们还会继续做下去。今天我们完成了大规模交换的第二阶段，这是俄罗斯和乌克兰代表团代表在美国斡旋下于阿布扎比达成的。目前已遣返 3404 名战俘，每方各 1702 人。”
 
 亚娜・兰特拉托娃指出，双方还讨论了针对仍留在阿廖什基的民众的人道主义行动。“将移交食品、药品，以及为那些不愿离开阿廖什基的人提供的救护车。我们计划在新年和圣诞节期间的停火时段实施这一行动。” 她强调说。两国人权专员还相互转交了亲属写给战俘的信件。
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/tr9.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2Ftr9.jpg&q=75"></div>
 
 此类交换有助于恢复双方之间的信任。白俄罗斯外交部副部长伊戈尔・谢克列塔表达了这一看法。“这是对未来非常重要的人道主义投入。修复被毁的基础设施，比修复人与人的关系要容易。正是这类善意之举，让我们能够建立关系、恢复信任。至于和平协议何时达成，我不便判断。但这样的行动、这样在阿廖什基进行的人道主义举措能够办成，本身已经意义重大。” 他表示。
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/1111111111111/ANSK4096_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F1111111111111%2FANSK4096_result.jpg&q=75"></div>
 
 白俄罗斯总统助理兼戈梅利州监察员尤里・瓦列瓦特提醒，此类交换行动和人道主义任务在白俄罗斯境内是在总统的庇护下进行的。总统亲自交办的任务，是确保全面安全与便利，并在交换行动中提供交通和其他必要支持。“任何时候，我们整个体系，包括强力部门和公民社会的代表，都随时准备保障每一项人道主义任务的完成。” 尤里・瓦列瓦特强调说。
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS8807_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS8807_result.jpg&q=75"></div>
 
 伊琳娜・科斯捷维奇补充说，在 “新古塔” 讨论的各项协议正在得到落实。“今天的证明就是那些大巴：战俘交换之后，它们载着人出发，有的去俄罗斯，有的去乌克兰。人们带着对和平的信念与期盼回家，期盼回到和平、幸福的生活中去。” 这位议员说。
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/MVAS9346_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FMVAS9346_result.jpg&q=75"></div>
 
 伊琳娜・科斯捷维奇最后说：“我们三个国家是三个姐妹：白俄罗斯、俄罗斯、乌克兰。我们是同一血脉的人。我们应当切实出一份力，让和平早日到来。白俄罗斯为此会尽一切努力。我们始终表明自己的和平意愿。我们白俄罗斯的和平立场，我们国家元首的立场，只有一个指向，是让和平尽快到来。”
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS8324_rezultat8324-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS8324_rezultat8324-1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS8341_rezultat8341-1-2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS8341_rezultat8341-1-2.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS8368_rezultat8368-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS8368_rezultat8368-1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/1111111111111/MVAS8494_rezultat8494.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F1111111111111%2FMVAS8494_rezultat8494.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS8514_rezultat8514-1-2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS8514_rezultat8514-1-2.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS8530_rezultat8530.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS8530_rezultat8530.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/1111111111111/photo_2026-12-30_17-53-21_result_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F1111111111111%2Fphoto_2026-12-30_17-53-21_result_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/MVAS6482_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMVAS6482_result.jpg&q=75"></div>
 
 
 ---
@@ -932,65 +932,65 @@ _2026年对白俄罗斯教育系统来说是战略决策之年。教育部长安
 
 今年1月访问该企业时，政府首脑向MAZ与“波日斯纳布”有限责任公司下达了在小型底盘上制造全轮驱动汽车试验样车的任务。目前该任务已有效落实。
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/1111111111111/PIV_4235_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F1111111111111%2FPIV_4235_result.jpg&q=75"></div>
 
 4×4全轮驱动底盘MAZ-43722D是与“波日斯纳布”有限责任公司的联合项目。此前MAZ车型系列中没有小型且更轻的4×4全轮驱动底盘。该底盘适用于公共公路、无路条件和城市环境。这是一个通用平台，可安装各种专用上装，包括消防车、应急救援车、罐车、森林消防罐车、抢修车、电气实验室、建筑车、市政车、应急维修车、汽车液压升降机、钻机车、加油车等。
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_3842_result-1-2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_3842_result-1-2.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_3857_result-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_3857_result-1.jpg&q=75"></div>
 
 由于外形宽度和高度更小，该设备机动性更强，尤其在建筑密集的城市区域。车辆配备“钩环”式牵引装置，可用于组成带挂车的汽车列车。可根据用户要求安装巡航控制、驾驶室独立空气加热器及其他附加设备。
 
 总理还观看了基于新全轮驱动底盘的消防罐车。
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_4711_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_4711_result.jpg&q=75"></div>
 
 MAZ总经理瓦列里·伊万科维奇指出，该企业此前没有这种小型系列的全轮驱动车辆。但与“波日斯纳布”公司合作实现了这一构想。他表示：“4×4车辆、一定的载重量、一定的宽度和驾驶室高度参数，使其能够进入非常抢手的细分市场。实际上是在替代老式苏联车辆，即嘎斯、吉尔。这个细分市场目前是开放的。在需要填补所有空白、所有细分市场的今天，这辆车有需求、切合实际，我认为会找到自己的消费者。”
 
 瓦列里·伊万科维奇强调，该底盘可安装广泛的上装，从消防车到市政车、专用钻探设备。这一研发成果在不同经济行业都有需求。他强调：“总理给我们下达了任务，要在最短时间内开发全系列车辆，尽可能适配所有上装，并推广到白俄罗斯经济所有可能领域，看看运行效果和回报如何。价格有竞争力，完全是市场化的。我认为这辆车应当获得好评并卖得好。”
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_4810_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_4810_result.jpg&q=75"></div>
 
 总理还观看了MAZ 351047客车（双轴），这是第三代MAZ旅游客车车型系列的延续。其显著优势是配备自动变速箱和400马力强劲发动机。客车基础配置极为丰富：迷你厨房、两台嵌入式冰箱、卫生间、驾驶员卧铺、可多向调节的舒适座椅、每个座位旁的USB接口、多媒体系统、空调和视频监控系统。其他特点包括带雨量和光线传感器的增强安全系统，以及自动灭火系统。
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_3849_result-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_3849_result-1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_5650_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_5650_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_4917_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_4917_result.jpg&q=75"></div>
 
 瓦列里·伊万科维奇表示：“旅游客车是明斯克汽车厂的老传统。我们有自有技术、自有概念、自有解决方案，自行研发、自行生产。这已经是此类客车的下一代。我们从大型三轴客车开始，已经生产了两年。今天我们展示了下一版本，即双轴客车。克服制裁影响、找到技术解决方案，使我们简洁地完成了这一车型系列。车辆已准备好。我们向总理做了展示。收到相应指示，将与州运输公司共同研究，在最短时间内组装、销售并在白俄罗斯市场出售这种设备。我认为旅游客车在俄罗斯联邦市场也会有需求。”
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_3868_result-1-2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_3868_result-1-2.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_3861_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_3861_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_3882_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_3882_result.jpg&q=75"></div>
 
 另一款新产品是MAZ-544757“马格纳特”干线牵引车，这是与“卡玛斯”股份公司的联合项目成果。这是一款在人体工程学和舒适性以及使用指标（油耗、可靠性和耐腐蚀性）方面都具有竞争力的干线牵引车，完全适应严冬条件。
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_4791_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_4791_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_5767_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_5767_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_5622_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_5622_result.jpg&q=75"></div>
 
 装配场地已确定在MAZ汽车装配厂区域内。目前首批10台试生产批次正在装配中，其中前两台已经组装完成。
 
 亚历山大·图尔钦对“马格纳特”牵引车进行了试驾。此外，政府首脑还评估了“MAZ-SPORTavto”车队备战2027年4月开始的新赛季情况。
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_5990_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_5990_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_6001_result-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_6001_result-1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_6482_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_6482_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_6016_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_6016_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_6035_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_6035_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_6072_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_6072_result.jpg&q=75"></div>
 
 
 ---
@@ -998,7 +998,7 @@ MAZ总经理瓦列里·伊万科维奇指出，该企业此前没有这种小型
 
 *2026-12-30 19:00*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1798644617_50720_big.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1798644617_50720_big.jpg&q=75"></div>
 
 白通社明斯克12月30日电 白通社从共和国院新闻处获悉，新年前夕，共和国院主席娜塔莉亚·科恰诺娃与外国同行进行了一系列电话交谈。
 
@@ -1032,13 +1032,13 @@ MAZ总经理瓦列里·伊万科维奇指出，该企业此前没有这种小型
 
 *2026-12-30 16:26*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1798638206_50713_big.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1798638206_50713_big.jpg&q=75"></div>
 
 白通社戈梅利区12月30日电 白通社记者报道，俄罗斯联邦人权专员扬娜·兰特拉托娃在“新古塔”交换行动期间感谢白俄罗斯保障进程。
 
 扬娜·兰特拉托娃说：“我们感谢白方，因为组织过程始终处于最高水平，因为所有回家的小伙子们都得到供餐。”她还特别指出保障建设性沟通机会。
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/ANSK3862_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FANSK3862_result.jpg&q=75"></div>
 
 白俄罗斯一贯秉持和平立场，展示维和政策，组织人道主义路线，协助家庭团聚、交换战俘和阵亡军人遗体。白俄罗斯已进行约80次交换。本阶段将结束今年最大规模的交换行动。
 
@@ -1072,7 +1072,7 @@ MAZ总经理瓦列里·伊万科维奇指出，该企业此前没有这种小型
 
 2026年3月，政府批准与非洲国家五年工作规划，重点供应设备、技术和培训人员。根据外交代表机构情况、双边政治经贸和人文关系性质、伙伴国经济潜力以及在研联合项目，对非洲国家按合作强度优先排序。54个非洲国家分为三类：支撑点、有前景国家、点状倡议国家。
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vnnnn-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fvnnnn-1.jpg&q=75"></div>
 
 规划关键要素之一是2026至2030年对非洲国家商品和服务出口指示性指标。这些指标按支撑点、有前景国家和其他国家分别制定，规定向行业部委、国家委员会和康采恩下达提高出口任务。
 
@@ -1084,11 +1084,11 @@ MAZ总经理瓦列里·伊万科维奇指出，该企业此前没有这种小型
 
 2026年9月，在纽约联合国大会第81届会议期间，明斯克和莫斯科启动宪章制定谈判进程，12月9日至11日在明斯克白俄罗斯外交部基地在我国主持下举行首轮谈判，14个国家代表参加。
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/xmmmmmmm.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fxmmmmmmm.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/xm2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fxm2.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/xm1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fxm1.jpg&q=75"></div>
 
 “制定宪章是重大而极其复杂的外交项目。白方作为倡议者和领导者认识到承担的责任。与支持我们的伙伴一起，文件制定和欧亚现代安全体系形成进程将向前推进，因为存在客观条件和地区国家诉求。”
 
@@ -1096,19 +1096,19 @@ MAZ总经理瓦列里·伊万科维奇指出，该企业此前没有这种小型
 
 独联体和上海合作组织反恐论坛10月7日至8日在明斯克举行。28个国家、17个独联体和上合组织机关以及10个国际组织代表团参加。论坛包括独联体反恐和反极端主义第四次会议和上合组织地区反恐机构第十二届国际科学实践会议。期间还举行独联体成员国主管部门第22次联合反恐演习和上合组织成员国主管部门第22次联合反恐演习。
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/xm3.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fxm3.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/xm4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fxm4.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/xm5.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fxm5.jpg&q=75"></div>
 
 论坛代表评估世界各地区局势对形成恐怖主义和极端主义威胁的影响，分享各国应对安全领域现代挑战经验，审议国际反恐合作现实方面以及完善法律、组织和实践互动基础的主要方向。
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/xm6.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fxm6.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/xm7.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fxm7.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/xm8.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fxm8.jpg&q=75"></div>
 
 谢尔盖·拉奇科夫认为，在明斯克举办最大国际论坛表明对白俄罗斯对话平台的信任和需求。他强调：“反恐主题不仅未降低重要性，相反，地球不同地区最近事件证实其现实性和采取实际决定的必要性。宝贵的是明斯克聚集此类论坛并充当国际努力协调者。”
 
@@ -1116,33 +1116,11 @@ MAZ总经理瓦列里·伊万科维奇指出，该企业此前没有这种小型
 
 2026年秋，明斯克在白俄罗斯妇女年框架内讨论地区安全、多极化和女性在加强和平中的作用。
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/xm9.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fxm9.jpg&q=75"></div>
 
 第四届明斯克欧亚安全国际会议汇聚来自约50个国家的800多名参与者，包括欧亚空间关键地区组织和一体化联合体（上合组织、欧安组织、集体安全条约组织、独联体、联盟国家）负责人。会议以高级别全体会议开幕，亚历山大·卢卡申科参加。工作在三场工作会议和两场主题会议中继续。
 
 众议院国际事务常设委员会主席确信，明斯克欧亚安全国际会议成为白俄罗斯品牌：“参与者数量、地域代表性、讨论深度和现实性都在增长。这个对话平台的独特之处在于对所有国家开放。关注焦点是和平、安全、合作、女性在加强国际稳定中的作用。”
-
-
----
-### “感谢白俄罗斯在这类事情上的帮助”：乌克兰军人感谢白俄罗斯组织交换
-
-*2026-12-30 13:10*
-
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1798626007_50700_big.jpg?w=800&ssl=1&quality=75"></div>
-
-白通社戈梅利区12月30日电 白通社报道。在戈梅利机场降落后，乌克兰军人瓦季姆感谢白俄罗斯组织交换。
-
-瓦季姆被俘21个月。家里有兄弟、父亲、祖母和姑姑等着他。这位军人坦言：“首先我想给亲人打电话，让他们高兴。最重要的是恢复身体，然后我只想和家人待在一起，因为我明白以前对亲人陪伴太少。”
-
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSK3640_result.jpg?w=800&ssl=1&quality=75"></div>
-
-现在他很难相信新年将在家里度过。瓦季姆分享感受说：“情绪难以言表，眼泪都要流出来了。非常感谢白俄罗斯在这类事情上的帮助。这对我们非常重要。”
-
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN7561_result.jpg?w=800&ssl=1&quality=75"></div>
-
-白俄罗斯始终秉持爱好和平与维和政策，是谈判进程的积极参与者。白俄罗斯协助家庭团聚、交换战俘和阵亡军人遗体。白俄罗斯境内已进行约80次交换行动。
-
-妈妈的信在战俘营里给了我力量：一名乌克兰军人谈力量的来源和新年的奇迹
 
 
 ---
@@ -1172,7 +1150,7 @@ MAZ总经理瓦列里·伊万科维奇指出，该企业此前没有这种小型
 
 *2026-12-30 11:19*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1798619377_50690_big.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1798619377_50690_big.jpg&q=75"></div>
 
 白通社明斯克区12月30日电 白通社报道。白俄罗斯为了孩子，特别是那些需要医疗救助的孩子，什么都不吝惜。白俄罗斯总统亚历山大·卢卡申科在与儿童肿瘤、血液和免疫学科学实践中心集体交流时作出上述表示。
 
@@ -1180,33 +1158,33 @@ MAZ总经理瓦列里·伊万科维奇指出，该企业此前没有这种小型
 
 谈到该中心最近投入使用的新楼，亚历山大·卢卡申科向医务人员祝贺这座“殿堂”，那里将治疗最重的患者，给他们生的机会。
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/2163_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F2163_result.jpg&q=75"></div>
 
 总统表示：“感谢你们学会了世界上任何地方都不做的操作。这是最伟大的。如果我们会做什么并能教给别人，这非常宝贵。我们有时不收这笔钱，因为能收什么呢……我们是在给孩子治病。但这非常昂贵。在‘天堂花园’（白通社注：欧盟前外交负责人何塞普·博雷利曾将欧盟比作‘天堂花园’，将世界大部分地区比作‘丛林’）旁边，我们这里手术和治疗可能要花50万，甚至100万。我们非常‘富有’，所以我们一起用预算给自己的孩子治病。因为没有人免费治疗（白通社注：指医疗救助费用），尤其是在你们这里，这些都是昂贵的事情。”
 
 亚历山大·卢卡申科还指出，正是在医学等领域，真正的实践型科学家有施展空间，他们的研发成果随后不仅在白俄罗斯、而且在国外都有需求。他表示：“感谢你们向前推进，推动科学发展。这是最宝贵的。我认为科学家应当在这里，他们从那里（白通社注：从实践）汲取知识，在此基础上写论文、作出结论和判断，不仅在我国、而且在全世界都能为所有人所用。”
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/2694_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F2694_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/MGUK0993_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK0993_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/1111111111111/ST1_2969_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F1111111111111%2FST1_2969_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/1339-4_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F1339-4_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/1111111111111/GOR_7686-kopija_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F1111111111111%2FGOR_7686-kopija_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/1111111111111/ST1_3831_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F1111111111111%2FST1_3831_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/1538_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F1538_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/GOR_9976_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_9976_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/GOR_8306_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_8306_result.jpg&q=75"></div>
 
 总统祝贺所有人新年快乐，最重要的是祝愿不生病。亚历山大·卢卡申科还强调，尽管医生重要且必要，但战胜疾病的关键是患者的心态。国家元首确信：“头脑、心情。如果一个人有心情，并且为自己的生命而斗争，他一定会康复。”
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/1683_result-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F1683_result-1.jpg&q=75"></div>
 
 
 ---
@@ -1214,7 +1192,7 @@ MAZ总经理瓦列里·伊万科维奇指出，该企业此前没有这种小型
 
 *2026-12-31 09:11*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1798697812_50735_big.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1798697812_50735_big.jpg&q=75"></div>
 
 白通社戈梅利 12 月 31 日电 白通社报道。乌克兰军人马克西姆在交换行动前乘飞机降落戈梅利后表示，如今，他一生中最幸福的时刻之一与白俄罗斯联系在一起。
 
@@ -1222,19 +1200,19 @@ MAZ总经理瓦列里·伊万科维奇指出，该企业此前没有这种小型
 
 家里有妻子和三个孩子在等他，小女儿 2 月就满 9 岁了。他希望能抱抱她，亲口向她道贺。他说：“还想紧紧拥抱母亲。今天大概是我这一年里最好的一天。希望 2027 年也会是最好的年份，按东方历法，那是我的本命年。”
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS8403_rezultat8403.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS8403_rezultat8403.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS8448_rezultat8448.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS8448_rezultat8448.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS8494_rezultat8494.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS8494_rezultat8494.jpg&q=75"></div>
 
 马克西姆说出了自己最大的心愿：“真希望这场战争终于结束，这些冲突能够停下来。希望能安稳地生活。”
 
 交换战俘的行动让人对未来抱有希望。他最后说：“在这类行动中，白俄罗斯的支持和帮助非常重要。衷心感谢。如今，我一生中最幸福的时刻之一与白俄罗斯联系在一起。”
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS8534_rezultat8534.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS8534_rezultat8534.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS7952_rezultat7952.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS7952_rezultat7952.jpg&q=75"></div>
 
 白俄罗斯一贯坚持和平立场、奉行维和政策，组织人道主义通道，协助家庭团聚、交换战俘和移交阵亡军人遗体。白俄罗斯已进行约 80 次交换。本阶段将是今年规模最大的交换行动的收尾。
 
@@ -1246,7 +1224,7 @@ MAZ总经理瓦列里·伊万科维奇指出，该企业此前没有这种小型
 
 *2026-12-31 07:36*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1798691950_50732_big.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1798691950_50732_big.jpg&q=75"></div>
 
 白通社戈梅利区 12 月 31 日电 白通社报道。每次交换俄乌战俘，急救车队都在戈梅利机场待命，并护送交换参与者前往 “新古塔”。一位来自戈梅利的医生讲了最需要的处置。
 
@@ -1254,17 +1232,17 @@ MAZ总经理瓦列里·伊万科维奇指出，该企业此前没有这种小型
 
 不少车队连续多次为交换行动提供医疗保障和协助。护士指出：“我们很清楚这项工作的特点，知道该怎么干，也习惯了。在飞行器落地之后、大巴出发上路之前这个环节，我们提供一切必要的帮助，也协助把俄罗斯和乌克兰公民送回各自国家。”
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS8205_rezultat8205.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS8205_rezultat8205.jpg&q=75"></div>
 
 最常见的诉求是止痛。“受了各种伤的人还带着持续的疼痛。换药也是常事，要更换绷带、处理化脓的伤口。急诊病人少见，但也有，比如颅脑外伤或重伤之后。”
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS7934_rezultat7934_rezultat7934_rezultat7934.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS7934_rezultat7934_rezultat7934_rezultat7934.jpg&q=75"></div>
 
 医生们说，心理支持和普通人之间的关心同样重要。“我们当然明白，经历过这些事的人有多难。有些人想说说，想讲出自己的遭遇和情绪。”
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS8255_rezultat8255.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS8255_rezultat8255.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS8123_rezultat8123.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS8123_rezultat8123.jpg&q=75"></div>
 
 他说道：“白俄罗斯帮着人们回家，这件事很重要，在新年前夕尤其有意义。我们对俄罗斯公民和乌克兰公民都提供帮助，毕竟都是兄弟民族。”
 
@@ -1278,36 +1256,36 @@ MAZ总经理瓦列里·伊万科维奇指出，该企业此前没有这种小型
 
 *2026-12-30 11:29*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1798654645_50693_big.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1798654645_50693_big.jpg&q=75"></div>
 
 白通社明斯克区12月30日电 白通社报道。白俄罗斯总统亚历山大·卢卡申科在访问儿童肿瘤、血液和免疫学科学实践中心期间，赠送了用于组织该中心患者教学过程的办公设备。
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/GOR_4918-kopija-3_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_4918-kopija-3_result.jpg&q=75"></div>
 
 国家元首在节日前夕与正在接受治疗的孩子们及其父母亲切交谈，并向中心的小患者们转交了新年礼物。总统还向该科学实践中心赠送了15台平板电脑、17台笔记本电脑和两台Horizont电视机。
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/1839_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F1839_result.jpg&q=75"></div>
 
 孩子们也为亚历山大·卢卡申科准备了礼物：手工制作的新年装饰品，以及一本独特的书《善良之光》，其中收录了在该中心接受治疗的孩子们创作的画作、诗歌、歌曲和童话。总统强调：“这是非常珍贵的礼物。”
 
 该中心集体代表则感谢国家元首对中心发展提供的帮助，祝贺即将到来的节日，并祝愿他身体健康、作出明智决策，保障国家稳定与繁荣。
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0882_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0882_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/MGUK1031_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK1031_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/GOR_6973-kopija-1_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_6973-kopija-1_result.jpg&q=75"></div>
 
 与国家元首交谈的人中，有该中心的小患者之一尼基塔·伊万诺夫。2020年，六岁的尼基塔就曾在新年前夕与总统见过面。不过当时男孩在玻璃隔间的特殊病房里，手术后正在恢复，交谈是通过电话进行的。这一次，他得以与亚历山大·卢卡申科当面交谈。
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/ST1_2969_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FST1_2969_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/GOR_9566-kopija-1_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_9566-kopija-1_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/GOR_0101_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_0101_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/1111111111111/GOR_8306_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F1111111111111%2FGOR_8306_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/1683_result.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F1683_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/ST1_1045_result-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FST1_1045_result-1.jpg&q=75"></div>

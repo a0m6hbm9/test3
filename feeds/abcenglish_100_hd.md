@@ -30,7 +30,7 @@ After a hot end to spring, December wasted little time reminding Western Austral
 ---
 ### Live: US, Israel launch fresh strikes on Iran, Eisenkot says operation may be 'prolonged'
 
-*2027-01-01 23:08*
+*2027-01-01 23:08｜Elissa Fitzgerald, Jeremy Cook, Rachel Jewell, Rex Siu, Patrick Martin, Brad Ryan, and Lucia Stein*
 
 Iranian news sources say explosions have been heard in Iran's capital, Tehran, and in Mashhad.
 
@@ -88,7 +88,7 @@ Adelaide has managed four wins from four under new coach Marko Marinović. With 
 
 
 ---
-### Unlikely friends with a pigeon 'obsession' hope to get club off the ground
+### The unlikely pair of friends with a passion for pigeons
 
 *2027-01-01 22:38｜Fia Walsh*
 

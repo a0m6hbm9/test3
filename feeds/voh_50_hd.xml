@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://voh.mnd.gov.tw/tw/News/ugC_News.aspx?CID=1</id>
   <title>漢聲廣播電臺 VOH（國防部）</title>
-  <updated>2027-01-01T00:00:00+00:00</updated>
+  <updated>2027-01-02T00:00:00+00:00</updated>
   <author>
     <name>漢聲廣播電臺 VOH（國防部）</name>
   </author>
@@ -30,6 +30,27 @@
     <category term="臺灣"/>
     <category term="經典回放"/>
     <published>2026-12-30T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://voh.mnd.gov.tw/tw/News/ugC_News_Detail.aspx?CID=1&ID=14952&P=1]]></id>
+    <title>今日中共機艦襲擾動態</title>
+    <updated>2027-01-02T00:00:00+00:00</updated>
+    <author>
+      <name>本網站由〔uGear 優吉兒網頁設計〕設計與製作</name>
+    </author>
+    <content type="html"><![CDATA[<p>中華民國116年1月1日(星期五)0600時至116年1月2日(星期六)0600時止。迄0600時止，偵獲共艦5艘，持續在臺海周邊活動。國軍運用任務機、艦岸及置飛彈系統嚴密佈控監控與應處。
+</p>]]></content>
+    <link href="https://voh.mnd.gov.tw/tw/News/ugC_News_Detail.aspx?CID=1&amp;ID=14952&amp;P=1"/>
+    <summary>中華民國116年1月1日(星期五)0600時至116年1月2日(星期六)0600時止。迄0600時止，偵獲共艦5艘，持續在臺海周邊活動。國軍運用任務機、艦岸及置飛彈系統嚴密佈控監控與應處。</summary>
+    <category term="漢聲廣播電臺"/>
+    <category term="漢聲"/>
+    <category term="電臺"/>
+    <category term="國防部新聞"/>
+    <category term="廣播"/>
+    <category term="臺灣國軍媒體"/>
+    <category term="臺灣"/>
+    <category term="經典回放"/>
+    <published>2027-01-02T00:00:00+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://voh.mnd.gov.tw/tw/News/ugC_News_Detail.aspx?CID=1&ID=14950&P=1]]></id>
@@ -819,27 +840,6 @@
 </p>]]></content>
     <link href="https://voh.mnd.gov.tw/tw/News/ugC_News_Detail.aspx?CID=1&amp;ID=14910&amp;P=1"/>
     <summary>（記者 黃萱/綜合報導）陸軍第四地區支援指揮部補給油料庫鳳山油料分庫日前實施戰傷救護課程，透過合格師資講解與實務操作，強化官兵面對戰場突發狀況時的緊急應變及自救互救能力。分庫長黃中校表示，戰場環境瞬息萬變，具備基本戰傷救護知識是官兵不可或缺的能力，唯有平時落實訓練，才能在危急時刻發揮自救互救精神，降低人員傷亡，確保部隊持續作戰能量，為整體任務遂行奠定穩固基礎。（供稿/陸軍第四地區支援指揮部補給油料庫鳳山油料分庫）</summary>
-    <category term="漢聲廣播電臺"/>
-    <category term="漢聲"/>
-    <category term="電臺"/>
-    <category term="國防部新聞"/>
-    <category term="廣播"/>
-    <category term="臺灣國軍媒體"/>
-    <category term="臺灣"/>
-    <category term="經典回放"/>
-    <published>2026-12-23T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://voh.mnd.gov.tw/tw/News/ugC_News_Detail.aspx?CID=1&ID=14909&P=1]]></id>
-    <title>陸軍第四地區支援指揮部辦理懇親會 增進眷屬情誼</title>
-    <updated>2026-12-23T00:00:00+00:00</updated>
-    <author>
-      <name>本網站由〔uGear 優吉兒網頁設計〕設計與製作</name>
-    </author>
-    <content type="html"><![CDATA[<p>（記者 黃萱/綜合報導）陸軍第四地區支援指揮部補給油料庫日前辦理家屬懇親會，透過交流座談，介紹單位任務特性、訓練課程及官兵在營生活情形；另安排紙藝社成員帶領眷屬手作聖誕樹，讓參與家屬在動手創作與歡樂互動中，感受濃厚節慶氛圍，增進彼此情誼。庫長曾上校表示，眷屬的支持是官兵安心服役的重要後盾，感謝家屬長期以來的體諒與鼓勵，也肯定全體同仁年來的辛勤付出，期盼藉由懇親活動建立良好溝通管道，拉近部隊與眷屬間的距離，共同營造溫馨和諧的服役環境，使官兵安心投入各項戰訓任務。（供稿/陸軍第四地區支援指揮部補給油料庫）
-</p>]]></content>
-    <link href="https://voh.mnd.gov.tw/tw/News/ugC_News_Detail.aspx?CID=1&amp;ID=14909&amp;P=1"/>
-    <summary>（記者 黃萱/綜合報導）陸軍第四地區支援指揮部補給油料庫日前辦理家屬懇親會，透過交流座談，介紹單位任務特性、訓練課程及官兵在營生活情形；另安排紙藝社成員帶領眷屬手作聖誕樹，讓參與家屬在動手創作與歡樂互動中，感受濃厚節慶氛圍，增進彼此情誼。庫長曾上校表示，眷屬的支持是官兵安心服役的重要後盾，感謝家屬長期以來的體諒與鼓勵，也肯定全體同仁年來的辛勤付出，期盼藉由懇親活動建立良好溝通管道，拉近部隊與眷屬間的距離，共同營造溫馨和諧的服役環境，使官兵安心投入各項戰訓任務。（供稿/陸軍第四地區支援指揮部補給油料庫）</summary>
     <category term="漢聲廣播電臺"/>
     <category term="漢聲"/>
     <category term="電臺"/>

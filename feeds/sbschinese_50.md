@@ -1,98 +1,136 @@
-### 【2027旅遊新趨勢】澳洲人熱捧冷門景點 吉爾吉斯搜尋量急升877%
+### 【數據外洩風波擴大】 Chemist Warehouse遭入侵 部份信用卡資料或失守
 
-*2027-01-01 14:59｜Alexandra Koster*
+*2027-01-02 11:21*
 
-從東帝汶到吉爾吉斯，最新旅遊數據顯示，澳洲人在選擇度假目的地方面越來越具冒險精神。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F0f%2Fef%2Ff91ddcce4e02a811c6c609a3acc6%2Fchemist-warehouse-cyberattack.jpg&q=75"></div><p align="center"><em>CHEMIST WAREHOUSE STOCK PHOTO</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fb4%2F4a%2Fd82f3733436eac114f20c07e4552%2Fgettyimages-2239674420.jpg&q=70"></div><p align="center"><em>A group of horses walking alongside mountains and a river.</em></p>
+連鎖藥房集團 Chemist Warehouse 證實遭黑客入侵，逾 4,000 顧客資料及信用卡部份資訊外洩。 Source: AAP / Jay Kogler
 
-澳洲人正計劃於 2027 年前往吉爾吉斯旅遊，當地是眾多備受澳洲人關注、自然景觀豐富的新興旅遊目的地之一。 Source: Getty / Twenty47studio
+Published 2 January 2027 11:21 am
 
-Published 1 January 2027 2:59 pm
+Updated 36 min ago, 12:05 pm
 
-Updated 21 hrs ago, 3:05 pm
+連鎖藥房巨頭 Chemist Warehouse 遭受網絡攻擊，超過 4,000 名顧客個人資料外洩，公司因此關閉官方網站。事件是近期針對澳洲主要品牌及政府機構的一連串網絡攻擊中，最新一宗。
 
-澳洲人仍然計劃前往峇里島及東京等熱門旅遊勝地，但旅遊公司表示，2027 年澳洲人對一些遠離傳統旅遊路線的目的地，興趣增長最為迅速。
+Chemist Warehouse 發言人表示，黑客首次存取公司的網上紀錄數周後，公司於 2026 年 12 月 29 日發現，並制止入侵。
 
-各旅遊公司衡量搜尋量、預訂量及住宿需求的方式各有不同，但數據均反映出類似趨勢。
+今次資料外洩，源於一個用來將遭拒絕的網上付款標記為潛在詐騙的系統，導致澳洲及新西蘭約 4,300 名顧客的個人資料曝光。
 
-從東帝汶、吉爾吉斯，到法羅群島及中國不同地區，越來越多澳洲人將目光投向傳統度假勝地以外的地方，尋找遊客較少、更具地道特色及相對陌生的旅遊目的地。
+外洩資料亦包括交易使用信用卡的最後四位數字及到期日。
 
-以下是澳洲人 2027 年的新興旅遊熱點。
+發言人表示：「我們會親自聯絡每位受影響顧客，通知有關外洩事件，以及可以採取甚麼措施保護自己。事件中沒有任何個人健康資訊被存取。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fb7%2F0b%2F91ff6a064f92a84594f44a116e0b%2Flesser-knowns-gaining-popularity.png&q=75"></div><p align="center"><em>A table showing Skyscanner's trending travel destinations.</em></p>
+公司已關閉網站，以加強安全措施，並將持續暫停運作，直至另行通知。
 
-旅遊搜尋平台 Skyscanner 表示，吉爾吉斯首都比什凱克 (Bishkek) 是澳洲人搜尋量增長最快的旅遊目的地，按年急升 877%。 Source: SBS
+零售商 Smiggle 及 Peter Alexander 亦通報發生網絡資料外洩。
 
-不同旅遊公司錄得增長的地區各有不同，但不少目的地都有相似特點：遊客較少、相對陌生，過往經常受忽略。
+這兩間由 Premier Investments 擁有的公司，在網站發布通知指，澳洲及新西蘭部份顧客姓名、電話號碼及電郵地址在黑客攻擊中遭到存取。
 
-旅遊搜尋平台 Skyscanner 表示，吉爾吉斯首都比什凱克 (Bishkek) 是澳洲人搜尋量增長最快的旅遊目的地，按年急升 877%。
+目前尚未清楚多少顧客受影響，但兩間公司已直接聯絡受影響顧客。
 
-Skyscanner 指，這個中亞旅遊目的地以山間步道、騎馬遠足及高山湖泊聞名，被視為價格相宜、具地道特色，遠離繁囂的旅遊勝地。
+聲名指：「集團發現未經授權的存取行為，立即採取措施鎖定系統、調查事件經過及解決問題，並已聘請網絡安全專家確認事件的全面影響，協助進一步加強保安。」
 
-該公司亦錄得法國馬賽 (Marseille) 搜尋量增長 98%、菲律賓伊洛伊洛 (Iloilo) 增長 96%、澳洲本土豪勳爵島 (Lord Howe Island) 增長 95%，以及越南峴港 (Da Nang) 增長 81%。
+西澳政府在偵測到可疑網絡活動後，亦關閉旗下 FuelWatch 網站。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F6f%2F7a%2F384e94b24f93ae13222960b9bef5%2Fexpedia-best-value-destinations-3.png&q=75"></div><p align="center"><em>A table showing travel data from Intrepid.</em></p>
+西澳地方政府、工業規管及安全部 (Department of Local Government, Industry Regulation and Safety, LGIRS) 表示，在新年長周末期間已採取預防措施，關閉網站及部門部份其他功能和系統。
 
-Intrepid Travel 的越南旅行團錄得最多預訂，但東帝汶 (Timor-Leste) 及法羅群島 (Faroe Islands) 等地的 2027 年預訂量百分比增幅最大。 Source: SBS
+又表示：「採取的行動是一項預防性措施，影響多個 LGIRS 網站內的關鍵功能，如提交表格、牌照續期及網上付款。」
 
-Intrepid Travel 的預訂數據則反映不同地區的增長情況。
-
-這間專營小型旅行團的公司表示，東帝汶 (Timor-Leste) 2027 年的預訂量增加 1,046%，其次是法羅群島 (Faroe Islands)，增長 467%、斐濟增長 224%、印尼增長 118%，以及台灣增長 110%。
-
-Expedia 的住宿需求數據則呈現略為不同的情況。中國首都北京位居需求增長最快的旅遊目的地榜首，按年增長 105%，其次是日本兵庫縣 (Hyogo) 增長 75%、中國上海增長 55%、加拿大多倫多增長 45%，以及中國深圳增長 40%。
-
-Skyscanner 的排名以搜尋活動為基礎，Expedia 則以住宿需求為依據，而 Intrepid 的數據來自旗下小型旅行團的預訂量。部份旅遊目的地原有的基數相對較小，因此可能錄得較大的百分比增幅。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F26%2Fb2%2F83f905eb426b9f97269ee3bfa7c3%2Fdestinations-gaining-popularity-1.png&q=75"></div><p align="center"><em>A graph showing Expedia's trending travel destinations.</em></p>
-
-北京位居 Expedia 的 2027 年澳洲人新興旅遊熱點榜首，住宿需求按年增長 105%。 Source: SBS
-
-綜合各項數據，澳洲人越來越傾向選擇能夠親近大自然、深入體驗當地文化、物有所值，以及遠離人群的旅遊目的地。
-
-Skyscanner 旅遊專家克里斯 (Jarrod Kris) 認為，這種轉變反映旅客的優先考慮因素正在改變。
-
-他接受 SBS 新聞訪問時表示：「2027 年旅遊目的地最大的趨勢，是旅客越來越重視旅行的目的及意義。」
-
-「越來越多澳洲人將目光投向傳統旅遊熱點以外的地方，尋找能夠提供地道、物有所值及有意義體驗的旅遊目的地。」
-
-克里斯指，不少增長最快的旅遊目的地都有共同特點，包括深入體驗當地文化、親近大自然，以及暫時抽離日常生活的機會。
-
-Intrepid Travel 董事總經理米切爾 (Brett Mitchell) 表示，公司亦觀察到類似趨勢。
-
-他說：「我們看到一些以往未必位居澳洲旅客必遊清單前列的地方，錄得相當值得留意的增長。令人鼓舞的是，澳洲人對一些過往可能忽略的地方，正產生更大的好奇心。」
-
-不少錄得強勁增長的旅遊目的地，仍然較少受到澳洲旅客關注。
-
-他說：「它就在我們家門前，但澳洲人對這個地方仍不多了解。當地有優美的山區景色、種植咖啡的社區，以及阿陶羅島 (Atauro Island) 周邊令人驚嘆的海洋生態。」
-
-Skyscanner 增長最快的旅遊目的地亦反映類似趨勢。該公司指，豪勳爵島 (Lord Howe Island) 讓澳洲人在離家較近的地方享受以大自然為主的度假體驗，而越南峴港則成為東南亞一些較成熟旅遊勝地以外、價格更相宜的選擇。
-
-此外，台灣、法羅群島及吉爾吉斯等地，亦吸引希望兼顧文化體驗、戶外活動及避開人群的旅客。
-
-克里斯表示：「澳洲人開始探索傳統旅遊目的地以外的地方，尋求更具冒險精神及能夠深入體驗當地文化的旅程，對亞洲的興趣日益增加。」
-
-「不少這類旅遊目的地都提供地道體驗及親近大自然的機會，相比全球一些較成熟的旅遊勝地，亦更物有所值。」
-
-這個趨勢亦反映在 Expedia 對 2027 年整體旅遊趨勢的預測中。該公司指，「旅客正由參觀地標轉向欣賞自然景觀，尋找自然景觀豐富、更具地道特色及尚未廣為人知的旅遊目的地」。
-
-儘管澳洲人對較少人認識的旅遊目的地興趣日增，但在 2027 年仍不會放棄一向鍾愛的旅遊勝地。
-
-Expedia 數據顯示，2027 年最受澳洲人歡迎的海外旅遊目的地仍是峇里島、東京、新加坡、倫敦及紐約。巴黎、大阪、曼谷及首爾亦是澳洲旅客需求最高的旅遊目的地之一。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F0a%2F2a%2F8bc36d8e4b94b646e5bb6ebaa92f%2Fdestinations-most-populawr.png&q=75"></div><p align="center"><em>A table showing the most popular travel destinations for Australians in 2027.</em></p>
-
-峇里島、東京及新加坡仍位居 Expedia 的 2027 年澳洲人最熱門旅遊目的地排行榜前列。 Source: SBS
-
-Intrepid 的預訂數據亦顯示，非傳統旅遊目的地日益受歡迎，但該公司 2027 年最受澳洲旅客歡迎的旅遊目的地仍然是越南、摩洛哥、澳洲、埃及及土耳其。
-
-他說：「這些旅遊目的地既包括大家熟悉及喜愛的地方，亦有新興旅遊熱點，反映澳洲人仍然鍾情傳統度假勝地，同時在選擇旅遊目的地方面越來越具冒險精神。」
-
-數據顯示，澳洲人不會在 2027 年停止預訂前往峇里島、東京或倫敦的旅程，但可能有更多旅客選擇探索這些傳統旅遊勝地以外的地方。
+澳洲國家領袖及安全官員一直致力應對去年 12 月起發生的連串網絡攻擊，先後波及多個政府部門及主要澳洲企業，包括 Woolworths、Bunnings、澳洲國民銀行 (NAB) 及澳洲郵政 (Australia Post) 等。
 
 
 ---
-### 【新年新目標】如何告別三分鐘熱度？心理學家揭成功關鍵
+### 【2027旅遊趨勢】澳洲人熱捧冷門景點 吉爾吉斯搜尋量急升877%
+
+*2027-01-01 14:59｜Alexandra Koster*
+
+從東帝汶到吉爾吉斯，最新旅遊數據反映澳洲旅客的度假選擇，越來越多元化，亦更具冒險精神。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fb4%2F4a%2Fd82f3733436eac114f20c07e4552%2Fgettyimages-2239674420.jpg&q=70"></div><p align="center"><em>A group of horses walking alongside mountains and a river.</em></p>
+
+澳洲旅客正計劃於 2027 年到吉爾吉斯旅遊。當地自然景觀豐富，近年成為澳洲旅客關注的新興旅遊目的地之一。 Source: Getty / Twenty47studio
+
+Published 1 January 2027 2:59 pm
+
+Updated 26 min ago, 12:20 pm
+
+澳洲人仍然計劃前往峇里島及東京等旅遊勝地，但有旅遊公司指出，2027 年澳洲旅客對一些遠離傳統旅遊路線的目的地，興趣顯著增加。
+
+雖然各旅遊公司衡量搜尋量、預訂量及住宿需求的方式各有不同，但相關數據均反映相似的趨勢。
+
+從東帝汶、吉爾吉斯，到法羅群島及中國不同地區，越來越多澳洲旅客將目光投向傳統度假勝地以外，尋找遊客較少、具有地道特色，而且相對陌生的旅遊目的地。
+
+以下是澳洲旅客在 2027 年值得留意的新興旅遊熱點：
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fb7%2F0b%2F91ff6a064f92a84594f44a116e0b%2Flesser-knowns-gaining-popularity.png&q=75"></div><p align="center"><em>A table showing Skyscanner's trending travel destinations.</em></p>
+
+根據旅遊搜尋平台 Skyscanner，吉爾吉斯首都比什凱克 (Bishkek) 是澳洲人搜尋量增長最快的旅遊目的地，按年急升 877%。 Source: SBS
+
+不同旅遊公司錄得增長的地區有所不同，但這些目的地有相似特點：遊客較少、相對陌生，過往經常受忽略。
+
+旅遊搜尋平台 Skyscanner 表示，吉爾吉斯首都比什凱克 (Bishkek) 是澳洲人搜尋量增長最快的旅遊目的地，按年急升 877%。
+
+Skyscanner 指，這個中亞旅遊目的地，以山間步道、騎馬遠足及高山湖泊聞名，視為價格相宜、具地道特色及遠離繁囂的旅遊勝地。
+
+公司亦錄得法國馬賽 (Marseille) 搜尋量增長 98%、菲律賓伊洛伊洛 (Iloilo) 按年增加 96%、澳洲本土豪勳爵島 (Lord Howe Island) 增長 95%，越南峴港 (Da Nang) 搜尋量按年多 81%。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F6f%2F7a%2F384e94b24f93ae13222960b9bef5%2Fexpedia-best-value-destinations-3.png&q=75"></div><p align="center"><em>A table showing travel data from Intrepid.</em></p>
+
+Intrepid Travel 越南旅行團最受歡迎，但東帝汶 (Timor-Leste) 及法羅群島 (Faroe Islands) 等地，2027 年預訂量百份比增長最為顯著。 Source: SBS
+
+Intrepid Travel 預訂數據反映不同地區的增長情況。
+
+這間專營小型旅行團的公司表示，東帝汶 (Timor-Leste) 2027 年預訂量增加 1,046%，其次是法羅群島 (Faroe Islands)，多 467%、斐濟增加 224%、印尼增長 118% 及台灣增長 110%。
+
+Expedia 住宿需求數據呈現略為不同的情況。中國首都北京位居需求增長最快旅遊目的地，按年增長 105%，其次是日本兵庫縣 (Hyogo) 增長 75%、中國上海多 55%、加拿大多倫多增加 45%，以及中國深圳按年多 40%。
+
+Skyscanner 排名以搜尋活動為基礎，Expedia 以住宿需求為依據，而 Intrepid 數據來自旗下小型旅行團預訂量。部份旅遊目的地原有基數較小，因此可能錄得較大的百份比增幅。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F26%2Fb2%2F83f905eb426b9f97269ee3bfa7c3%2Fdestinations-gaining-popularity-1.png&q=75"></div><p align="center"><em>A graph showing Expedia's trending travel destinations.</em></p>
+
+北京位居 Expedia 2027 年澳洲人新興旅遊熱點榜首，住宿需求按年增長 105%。 Source: SBS
+
+綜合各項數據，澳洲人旅遊更傾向選擇親近大自然、深入體驗當地文化、物有所值，以及遠離人群的目的地。
+
+Skyscanner 旅遊專家克里斯 (Jarrod Kris) 認為，這種轉變反映旅客的優先考慮因素正在改變。他接受 SBS 新聞訪問時表示：「2027 年旅遊目的地最大趨勢，是旅客越來越重視旅行目的及意義。」
+
+「越來越多澳洲人將目光投向傳統旅遊熱點以外的地方，尋找能夠提供地道、物有所值及有意義體驗的目的地。」
+
+克里斯指，不少增長最快目的地都有共同特點，包括深入體驗當地文化、親近大自然及暫時抽離日常生活。
+
+Intrepid Travel 董事總經理米切爾 (Brett Mitchell) 表示，公司亦察覺到類似趨勢。他說：「我們看到一些以往未必位居澳洲旅客必遊清單前列的地方，錄得值得留意的增長。令人鼓舞的是，澳洲人對一些過往可能忽略的地方，產生更大好奇心。」
+
+不少錄得顯著增長的目的地，對澳洲旅客而言仍然相對陌生。
+
+他說：「不少澳洲人對東帝汶這個地方仍然認識不多。當地有優美山區景色、咖啡種植社區，以及阿陶羅島 (Atauro Island) 一帶令人驚嘆的海洋生態。」
+
+Skyscanner 增長最快旅遊目的地名單亦反映類似趨勢。公司指出，豪勳爵島 (Lord Howe Island) 讓澳洲旅客無須遠行，能享受以大自然為主題的假期；越南峴港提供價格較相宜的選擇，讓旅客探索東南亞較成熟旅遊勝地以外的地方。
+
+此外，台灣、法羅群島及吉爾吉斯等，亦吸引希望結合文化體驗、戶外活動及避開人群的旅客。
+
+克里斯表示：「澳洲人開始探索傳統旅遊目的地以外的地方，尋求更具冒險精神、能夠深入體驗當地文化的旅程，對亞洲興趣亦日益增加。」
+
+「不少這類目的地提供地道文化體驗及親近大自然的機會，相比全球較成熟的旅遊勝地，更具價格優勢。」
+
+這趨勢反映在 Expedia 對 2027 年整體旅遊趨勢的預測。公司指出：「旅客正逐漸由參觀地標，轉向欣賞自然景觀，尋找風景優美、更具地道特色，而且尚未廣為人知的地方。」
+
+儘管澳洲旅客對較少人認識的旅遊地點興趣增加，但 2027 年仍然不會放棄一向喜愛的熱門勝地。
+
+Expedia 數據顯示，峇里島、東京、新加坡、倫敦及紐約，仍是 2027 年最受澳洲旅客歡迎的海外旅遊目的地。巴黎、大阪、曼谷及首爾亦名列澳洲旅客需求最高的目的地。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F0a%2F2a%2F8bc36d8e4b94b646e5bb6ebaa92f%2Fdestinations-most-populawr.png&q=75"></div><p align="center"><em>A table showing the most popular travel destinations for Australians in 2027.</em></p>
+
+峇里島、東京及新加坡仍位居 Expedia 2027 年澳洲人熱門旅遊目的地排行榜前列。 Source: SBS
+
+Intrepid 預訂數據亦顯示，非傳統旅遊目的地日益受歡迎，但公司 2027 年最受澳洲旅客歡迎旅遊目的地，仍然是越南、摩洛哥、澳洲、埃及及土耳其。
+
+克里斯說：「這些旅遊目的地，既包括大家熟悉及喜愛的地方，亦有新興旅遊熱點，反映澳洲人仍然鍾情傳統度假勝地，同時在選擇旅遊目的地方面，越來越具冒險精神。」
+
+數據反映澳洲人不會在 2027 年停止預訂前往峇里島、東京或倫敦，但可能有更多旅客選擇探索傳統旅遊勝地以外的地方。
+
+
+---
+### 【新年目標】如何告別三分鐘熱度？心理學家揭成功關鍵
 
 *2027-01-01 12:08｜Evin Priest*
 
@@ -104,7 +142,7 @@ Intrepid 的預訂數據亦顯示，非傳統旅遊目的地日益受歡迎，�
 
 Published 1 January 2027 12:08 pm
 
-Updated 14 min ago, 11:43 am
+Updated 22 min ago, 12:24 pm
 
 澳洲民眾準備迎接 2027 年，不少人會嘗試為自己訂立新年目標。但真正的挑戰在於如何持之以恆。
 
@@ -162,7 +200,7 @@ Flinders University 心理學家兼作家弗伯博士 (Dr Gareth Furber) 表示�
 
 Published 1 January 2027 10:45 am
 
-Updated 31 min ago, 11:29 am
+Updated 1 hr ago, 11:29 am
 
 美國政界人士早前以國家安全及就業問題為由，警告中國汽車進入美國市場可能帶來的影響。美國總統特朗普 (Donald Trump) 於澳洲東部夏令時間周四簽署法案，禁止中國汽車在美國市場銷售，禁令至少延續至 2042 年。
 
@@ -279,46 +317,6 @@ Woolworths 在聲明中表示，目前貨品供應逐步改善，近日銷售額
 集團短期業務前景不太樂觀，但股價穩步回升，周四 (12 月 31 日) 早上升約 1%。
 
 Woolworths 承諾未來兩個月內，公布本財政年度上半年所受財務影響的詳細數據。
-
-
----
-### MotoGP賽道施工地盤遭縱火 南澳警方拘捕一男子
-
-*2026-12-31 12:20｜SBS*
-
-澳洲格蘭披治電單車大賽 (MotoGP) 賽道工程恢復施工前，警方出動偵緝犬及爆炸品處理小組展開搜查。早前一名男子被控多項罪名，包括企圖縱火。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F46%2Fde%2F058e5e344c388a5aeb52099cdb46%2Fsa-police-press.png&q=75"></div><p align="center"><em>SA Police Press.png</em></p>
-
-南澳助理警務處長紐伊特表示，警方是「基於審慎考慮」而展開第二輪搜查。 Credit: SA Police Official Website https://www.police.sa.gov.au/
-
-Published 31 December 2026 12:20 pm
-
-警方於 12 月 27 日在阿德雷德東區，拘捕 57 歲男子斯潘納 (Andrew Michael Spanner)，並落案控告多項罪名，包括管有製造爆炸品物料或採取製造爆炸品步驟，以及擅闖私人地方。
-
-被告目前尚未就企圖縱火、管有製造爆炸品物料或採取製造爆炸品步驟，以及管有物品作犯罪用途等控罪答辯。另外被控三項非法干預車輛的罪名，涉及三部橙色挖泥機，及擅闖私人地方。
-
-斯潘納鄰居向七號台 (7NEWS) 透露，周日有大批警員在他位於市中心一帶的住所外戒備。
-
-被告於周二在阿德雷德裁判法院提堂。涉嫌干犯多項罪行，包括非法進入位於阿德雷德市區邊緣 East Terrace 處所。保釋申請被拒，將繼續還押至最少 2027 年 4 月。
-
-澳洲廣播公司 (ABC) 查閱法庭文件顯示，斯潘納涉嫌於 2026 年 12 月 27 日干預一部，由阿德雷德一間工程及建築公司擁有的車輛。
-
-南澳助理警務處長紐伊特 (Philip Newitt) 表示，警方今日將聯同偵緝犬及爆炸品應變小組人員，再度到地盤展開搜查，強調警方並非搜尋炸彈。
-
-「我們並非搜尋炸彈，而是搜尋與燃燒裝置有關物料，這是我們目前向法庭提出的指控。我們指控的罪行涉及企圖縱火，即企圖以火焚毀財物。」
-
-因應假期，地盤大部份工程自 12 月 24 日起暫停，預計 2027 年 1 月 4 日恢復施工。警方於過去周末拘捕該名男子後，已對涉事機械設備及周邊範圍展開大規模搜查。
-
-紐伊特表示，為審慎起見，警方主動向賽道工程承建商 McConnell Dowell 提議進行第二輪搜查，獲得對方同意。他表示：「這類事件在阿德雷德實屬罕見。我們明白公眾或有所憂慮，而我們正希望消除這些疑慮。」
-
-今日的搜查行動集中於 East Terrace 及 Rundle Road 鄰近的公園綠地。
-
-賽道工程於 2026 年 12 月初展開，至今有近 300 棵位於公園綠地的樹木被砍伐，以興建新賽道及一系列賽事設施。
-
-賽道興建計劃一直備受爭議，部份原因是工程涉及砍伐多棵生長多年的樹木。
-
-阿德雷德公園綠地協會 (Adelaide Park Lands Association) 發言人表示，斯潘納並非組織成員，過往從未加入該組織，強調任何涉嫌暴力的行為，均無助推動組織倡議的保育工作。
 
 
 ---
@@ -472,6 +470,66 @@ Expedia 數據反映出類似行為轉變，使用「經濟型住宿」篩選器
 
 
 ---
+### 【不止礦工】華人如何參與塑造澳洲採珠業重鎮？
+
+*2027-01-02 12:10｜Fujia Yang*
+
+20 世紀初，Broome 採珠業熱潮吸引來自亞洲各地工人，當中不乏華人參與，部份華工後裔亦扎根當地，當年華人採珠工每天要面對哪些風險？
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F00%2F1f%2Fea1f260e42079f31317a292f3bf2%2Fkevin.png&q=75"></div><p align="center"><em>Kevin Tong standing in his restaurant wearing a black polo and smiling</em></p>
+
+Kevin Tong 父親來自香港吉澳，1950 年代抵達位於西澳雅烏魯原住民族土地 (Yawuru Country) Broome，在採珠船 (pearling luggers) 擔任甲板水手助理及廚師。 Source: SBS
+
+Published 2 January 2027 12:10 pm
+
+Updated 9 min ago, 12:34 pm
+
+By Fujia Yang , Rachael Knowles
+
+Kevin Tong 父親來自香港吉澳，1950 年代抵達位於西澳雅烏魯原住民族土地 (Yawuru Country) Broome，在採珠船 (pearling luggers) 擔任甲板水手助理及廚師。
+
+小時候，Kevin 經常看著父親出海採珠。
+
+「父親當時還很年輕，只有 20 多歲。」
+
+他向 SBS 新聞部表示：「出海非常困難，你永遠不知道能否平安回來。船隻細小，每艘大概載著八個人，幾乎沒有地方睡覺。」
+
+小鎮於 1880 年代建立，發展為採珠港口。隨後二十年間，超過 300 艘採珠船在潮汐之間橫掃羅巴克灣的珍珠貝床，工人需要潛入深達 45 米海底採珠，隨時面臨減壓病、水下昏迷或鯊魚襲擊的風險；同時要面對不太安全和完善的裝備與航程。
+
+Kevin 表示：「這並不安全，尤其在細小船上。船隻建造簡陋，永遠不知道會有甚麼意外，不少採珠船最終沉入海底。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Ff9%2F0d%2Ff042fb8c4e0db67a1abaccd464d3%2Fpearling-photo.png&q=75"></div><p align="center"><em>A black and white photograph of a small boat with large sails.png</em></p>
+
+Broome 於 1880 年代建立，成為採珠港口。 Credit: National Film and Sound Archive
+
+隨著 Broome 成為全球最重要的珍珠母貝 (mother-of-pearl) 供應地之一，市場對勞工需求亦不斷增加。
+
+當時澳洲正實施 1901 年引入限制亞洲國家移民的「白澳政策」(White Australia Policy)，這些亞洲採珠潛水員獲准享有豁免。
+
+Broome 居民 Margaret Fong 丈夫 Douglas Fong 是當地最早出生的華人居民之一，二人積極推廣及捍衛當地華人歷史和文化遺產。
+
+Margaret 向 SBS 新聞部表示，若沒有亞洲勞工便無法滿足當時的採珠需求。「Broome 的一切都與珍珠有關，是當地經濟命脈。」
+
+Douglas 父親當年經營兩艘採珠船。在他家中擺放的高櫃，放滿海上工人在 Roebuck Bay 海底採集的貝殼與珍珠，他視之為珍寶。
+
+「父親照顧不少在採珠船上工作的華工，他們上岸回家時，經常會帶些貝殼送給我。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F39%2F30%2F9b513618404881413de23bc0461f%2Fdouglas.png&q=75"></div><p align="center"><em>Douglas Fong in his home, wearing a button-up shirt with palm trees on it and sitting in front of a wall of bookshelves.png</em></p>
+
+作為 Broome 其中一位最年長的華裔居民，Douglas Fong 年幼時，父親曾在當地經營兩艘採珠船。 Source: SBS
+
+家族與大海淵源深厚， 但 Douglas 從未想過當潛水員：「那裡有鯊魚、鯨魚，還有各種各樣危險的東西，我從來沒有想過去潛水。」
+
+與 Douglas 一樣，Kevin 亦無意繼承父親衣缽成為潛水員。相反，他憑藉精湛廚藝，讓以 Tong 為名的餐館在 Broome 家傳戶曉。
+
+Tong's Chinese Restaurant 多年來在 Napier Terrace 經營。這間歷史悠久的家族經營中餐館，在當地口碑佳，Kevin 被譽為 Broome「中式小炒大師」。
+
+他表示烹調時沿用父親傳授、來自家鄉的手藝。
+
+由 SBS 新聞部及 SBS 中文報道。
+
+
+---
 ### 青少年犯罪問題惡化？ 數據顯示整體犯罪率見十年低位
 
 *2026-12-29 16:08｜Mikele Syron*
@@ -604,7 +662,7 @@ Chemist Source: Pixabay
 
 Published 2 January 2027 9:23 am
 
-Updated 2 hrs ago, 9:33 am
+Updated 3 hrs ago, 9:33 am
 
 睡衣品牌Peter Alexander、文具及配饰品牌Smiggle，以及汽车轮胎和维修服务企业MyCar Tyre and Auto，近几天也相继报告发生了数据泄露事件。
 
@@ -615,6 +673,46 @@ Updated 2 hrs ago, 9:33 am
 营销专家马迪根（Dee Madigan）在接受九频道电视台采访时表示，现在商家在完成一笔购物交易时，往往要求顾客提供过多的个人信息。
 
 “很显然，如果是网上送货，你需要知道顾客的地址。但除此之外，你们需要从顾客那里获取那么多的信息吗？我们可能会看到商家开始要求顾客提供更少的个人信息，因为这样他们需要负责保护的信息也就减少了。”
+
+
+---
+### MotoGP賽道施工地盤遭縱火 南澳警方拘捕一男子
+
+*2026-12-31 12:20｜SBS*
+
+澳洲格蘭披治電單車大賽 (MotoGP) 賽道工程恢復施工前，警方出動偵緝犬及爆炸品處理小組展開搜查。早前一名男子被控多項罪名，包括企圖縱火。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F46%2Fde%2F058e5e344c388a5aeb52099cdb46%2Fsa-police-press.png&q=75"></div><p align="center"><em>SA Police Press.png</em></p>
+
+南澳助理警務處長紐伊特表示，警方是「基於審慎考慮」而展開第二輪搜查。 Credit: SA Police Official Website https://www.police.sa.gov.au/
+
+Published 31 December 2026 12:20 pm
+
+警方於 12 月 27 日在阿德雷德東區，拘捕 57 歲男子斯潘納 (Andrew Michael Spanner)，並落案控告多項罪名，包括管有製造爆炸品物料或採取製造爆炸品步驟，以及擅闖私人地方。
+
+被告目前尚未就企圖縱火、管有製造爆炸品物料或採取製造爆炸品步驟，以及管有物品作犯罪用途等控罪答辯。另外被控三項非法干預車輛的罪名，涉及三部橙色挖泥機，及擅闖私人地方。
+
+斯潘納鄰居向七號台 (7NEWS) 透露，周日有大批警員在他位於市中心一帶的住所外戒備。
+
+被告於周二在阿德雷德裁判法院提堂。涉嫌干犯多項罪行，包括非法進入位於阿德雷德市區邊緣 East Terrace 處所。保釋申請被拒，將繼續還押至最少 2027 年 4 月。
+
+澳洲廣播公司 (ABC) 查閱法庭文件顯示，斯潘納涉嫌於 2026 年 12 月 27 日干預一部，由阿德雷德一間工程及建築公司擁有的車輛。
+
+南澳助理警務處長紐伊特 (Philip Newitt) 表示，警方今日將聯同偵緝犬及爆炸品應變小組人員，再度到地盤展開搜查，強調警方並非搜尋炸彈。
+
+「我們並非搜尋炸彈，而是搜尋與燃燒裝置有關物料，這是我們目前向法庭提出的指控。我們指控的罪行涉及企圖縱火，即企圖以火焚毀財物。」
+
+因應假期，地盤大部份工程自 12 月 24 日起暫停，預計 2027 年 1 月 4 日恢復施工。警方於過去周末拘捕該名男子後，已對涉事機械設備及周邊範圍展開大規模搜查。
+
+紐伊特表示，為審慎起見，警方主動向賽道工程承建商 McConnell Dowell 提議進行第二輪搜查，獲得對方同意。他表示：「這類事件在阿德雷德實屬罕見。我們明白公眾或有所憂慮，而我們正希望消除這些疑慮。」
+
+今日的搜查行動集中於 East Terrace 及 Rundle Road 鄰近的公園綠地。
+
+賽道工程於 2026 年 12 月初展開，至今有近 300 棵位於公園綠地的樹木被砍伐，以興建新賽道及一系列賽事設施。
+
+賽道興建計劃一直備受爭議，部份原因是工程涉及砍伐多棵生長多年的樹木。
+
+阿德雷德公園綠地協會 (Adelaide Park Lands Association) 發言人表示，斯潘納並非組織成員，過往從未加入該組織，強調任何涉嫌暴力的行為，均無助推動組織倡議的保育工作。
 
 
 ---

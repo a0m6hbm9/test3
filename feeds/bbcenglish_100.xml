@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2027-01-02T00:42:46+00:00</updated>
+  <updated>2027-01-02T01:17:07+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -121,24 +121,34 @@
     <published>2027-01-01T20:38:39+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/cwj0092nq370o</id>
-    <title>As war drags on, what are Russians' hopes and fears for 2027?</title>
-    <updated>2027-01-01T14:39:55+00:00</updated>
-    <content type="html"><![CDATA[<p>The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.
+    <id>https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o</id>
+    <title>How Pepsi lost its fizz in the soda wars</title>
+    <updated>2027-01-02T01:07:52+00:00</updated>
+    <content type="html"><![CDATA[<p>The brand faces the loss of major contracts, a shift in consumer habits and household cost of living pressures.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cwj0092nq370o"/>
-    <summary>The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.</summary>
-    <published>2027-01-01T14:39:55+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o"/>
+    <summary>The brand faces the loss of major contracts, a shift in consumer habits and household cost of living pressures.</summary>
+    <published>2027-01-02T01:07:52+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/crgjj845g0ewo</id>
-    <title>In pictures: World rings in new year with spectacular celebrations</title>
-    <updated>2027-01-01T11:47:07+00:00</updated>
-    <content type="html"><![CDATA[<p>People around the world ushered in 2027 with a riot of colour - see some of the best pictures.
+    <id>https://www.bbc.co.uk/news/articles/cm4gglgdkk92o</id>
+    <title>I kept my new year's resolution all year - here's how I did it</title>
+    <updated>2027-01-02T01:12:28+00:00</updated>
+    <content type="html"><![CDATA[<p>Four people who set goals at the start of this year and achieved them reveal how they did it.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/crgjj845g0ewo"/>
-    <summary>People around the world ushered in 2027 with a riot of colour - see some of the best pictures.</summary>
-    <published>2027-01-01T11:47:07+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cm4gglgdkk92o"/>
+    <summary>Four people who set goals at the start of this year and achieved them reveal how they did it.</summary>
+    <published>2027-01-02T01:12:28+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/weather/articles/cj7520xvewpwo</id>
+    <title>Another solar eclipse? Five celestial highlights to look forward to in 2027</title>
+    <updated>2027-01-02T01:17:07+00:00</updated>
+    <content type="html"><![CDATA[<p>A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among the astronomical highlights of 2027.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/weather/articles/cj7520xvewpwo"/>
+    <summary>A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among the astronomical highlights of 2027.</summary>
+    <published>2027-01-02T01:17:07+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw4ggk8534dxo</id>
@@ -159,16 +169,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o"/>
     <summary>As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.</summary>
     <published>2027-01-01T15:21:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqlyyw01jx87o</id>
-    <title>Weekly quiz: Which famous location does this puppy call his new home?</title>
-    <updated>2026-12-31T17:03:13+00:00</updated>
-    <content type="html"><![CDATA[<p>How much attention did you pay to what happened in the world over the past seven days?
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqlyyw01jx87o"/>
-    <summary>How much attention did you pay to what happened in the world over the past seven days?</summary>
-    <published>2026-12-31T17:03:13+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cvwy0dr4rrwko</id>

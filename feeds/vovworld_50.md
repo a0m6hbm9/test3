@@ -896,6 +896,28 @@ Thứ năm, 24/12/2026, 15:28
 
 
 ---
+### 澜湄合作领导人会议将以具体计划和项目创造新动力
+
+*2026-12-25 03:55*
+
+打印
+
+星期五, 25/12/2026, 10:55
+
+\[VOVWORLD\] - 应中国国务院总理李强邀请，越南政府总理黎明兴将率领越南高级代表团出席在中国广西桂林举行的澜沧江—湄公河合作第五次领导人会议。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_25.12_fms_2_0.jpg"></div>
+
+越南驻中国大使范清平就。
+
+越南驻中国大使范清平就此接受本台驻中国记者采访时表示，经过10年建设和发展，从一个新的合作机制，澜湄合作逐步夯实了其作为活跃的次区域合作框架之一的地位，为巩固睦邻友好关系、推动经济互联互通并给民众带来切实利益作出贡献。越南期待本次领导人会议将以具体的项目和相应的资源为澜湄合作创造新动力。
+
+范清平说：“第一，为次区域创造新增长动力，尤其是科技、创新、数字化转型、人力资源培训和经贸联系；从而帮助成员国提高竞争力和更深入参与区域价值链。第二，继续将可持续发展、保障水资源安全置于合作中心位置。作为下游国家，越南特别重视公平、合理、有效和可持续管理、使用水资源，确保湄公河流域各国利益和谐。第三，提高澜湄合作与东盟及其他湄公河合作机制之间的协调效果，发挥各框架、机制的互补优势。动员和有效利用次区域发展资源，尤其是直接服务民众的合作项目，使民众能够从发展成果中受益。”
+
+范清平强调，越南始终重视并愿与中国和各成员国一道作出积极、负责任贡献，使已养育多代人的澜沧江和湄公河始终是友谊、合作和共同繁荣之河。
+
+
+---
 ### 2026年：美国关税政策的转折点
 
 *2026-12-29 09:01*
@@ -1288,7 +1310,7 @@ Thứ năm, 10/12/2026, 20:50
 
 展览介绍越南48种新器材，并首次为参观者设置国防、军事游戏体验区。摄影：志方。
 
-<div align="center"><img src="https://i0.wp.com/vovworld.vn/sites/default/files/2026-12/bq_10.12_psa_qp_anh13.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_10.12_psa_qp_anh13.jpg&q=75"></div>
 
 总面积约12万3800平方米，是三届中最大的一届，2026年越南国际防务展是介绍越南和世界国防工业成就的平台……
 
@@ -1640,7 +1662,7 @@ VTCNEWS
 
 今年文化周的亮点是伊亚·格里村的公房落成典礼。
 
-<div align="center"><img src="https://i0.wp.com/vovworld.vn/sites/default/files/2026-11/mua_vang_13_0.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fmua_vang_13_0.jpg&q=75"></div>
 
 伊亚·格里村村长英·皮诶（Anh Pyưi）表示，为了举办一个圆满的诸登亚火山肿柄菊文化周，地方干部挨家挨户走访慰问，动员居民不要采花，以保持景观供游客观赏。
 
@@ -1702,7 +1724,7 @@ Thứ năm, 05/11/2026, 15:01
 
 \[VOVWORLD\] - 11月5日至7日，越南佛教协会第十次全国代表大会（2026至2031年任期）在胡志明市举行。大会恰逢协会成立45周年，是越南宗教生活中的重要里程碑，也是进一步了解越南尊重和保障宗教信仰自由的一贯政策的契机。
 
-<div align="center"><img src="https://i0.wp.com/vovworld.vn/sites/default/files/2026-11/5.11-tsct_am-anh_1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F5.11-tsct_am-anh_1.jpg&q=75"></div>
 
 释明忍上座
 
@@ -1852,7 +1874,7 @@ Thứ năm, 22/10/2026, 16:41
 
 更重要的是，规划、土地价格、补偿和安置计划等信息的公开必须与接收和处理公民建议意见的机制相辅相成。当土地相关决策得到清晰解释、贯彻执行并落实问责时，社会共识才能得到加强。国会主席陈青敏强调完善法律草案的重要性，并指出：“土地法必须精心、全面地起草、讨论。鉴于《土地法》关系到整体经济和人民生活，我们必须在本次会议上优先完成并通过《土地法》。”
 
-<div align="center"><img src="https://i0.wp.com/vovworld.vn/sites/default/files/2026-10/22.10-tsct_am-anh_3.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2F22.10-tsct_am-anh_3.jpg&q=75"></div>
 
 10月22日的延鸿会场 图自: quochoi.vn
 
@@ -1872,7 +1894,7 @@ Thứ năm, 22/10/2026, 16:41
 
 \[VOVWORLD\] - 越南共产党第十四届中央委员会第四次全体会议于10月8日在河内闭幕。会议讨论的内容之一，是干部队伍建设以及根本、全面革新干部工作。一切决策，只有由品质、能力、责任感都过硬的干部队伍来执行，才能真正落地见效。
 
-<div align="center"><img src="https://i0.wp.com/vovworld.vn/sites/default/files/2026-10/08.10-tsct-anh1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2F08.10-tsct-anh1.jpg&q=75"></div>
 
 做好干部工作、重用人才，是党的各项工作一以贯之的方针，而在当前，这一要求比以往任何时候都更加紧迫：要实现宏大的发展目标，就必须有与之相适应的干部队伍；要疏通并用好社会资源，就必须善于发现、使用和重用真正有能力的人。
 
@@ -1914,7 +1936,7 @@ Thứ năm, 10/09/2026, 14:57
 
 \[VOVWORLD\] - 在过去二十多年里，人数超过650万的海外越南人群体已成为国家的重要资源。除资金资源外，海外侨胞在知识、经验和国际人脉方面的资源，也正通过适当的体制和机制，准确投入到新纪元国家发展洪流中。
 
-<div align="center"><img src="https://i0.wp.com/vovworld.vn/sites/default/files/2026-09/10.09_tsct_am_01_0.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-09%2F10.09_tsct_am_01_0.jpg&q=75"></div>
 
 在新阶段，问题不在于如何让海外侨胞作出更多贡献，而在于如何让有能力、有意愿贡献的人找到正确的地方、正确的需求，以及足够便利的机制，将其能力转化为国家的价值。中央第23号决议正是一个重要基础，为海外侨胞直接、实质和有效参与国家发展进程提供了机制和便利条件。
 
@@ -1951,19 +1973,3 @@ Thứ năm, 10/09/2026, 14:57
 旅居荷兰的吴氏碧玉女士和澳大利亚4Ways集团总经理李黄维
 
 越来越多的海外越南专家、科学家和企业家回国，带来知识、技术、经验和国际人脉，直接为国家发展作出贡献。特别是，年轻一代海外越南人正成为连接越南与全球知识、技术、市场和机遇的"节点"，为家乡增添更多资源。
-
-
----
-### 越南颁发首张加密资产交易平台许可证
-
-*2026-12-29 04:27*
-
-打印
-
-星期二, 29/12/2026, 11:27
-
-\[VOVWORLD\] - 越南颁发首张加密资产交易平台许可证
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/29.12_fms_4_0.jpg"></div>
-
-越南财政部已向加密资产交易平台股份公司（SCEX）颁发提供加密资产交易市场组织服务的许可证，标志着越南加密资产市场试点进程迈出实质性一步。公司注册资本为10万亿越盾（约合3.85亿美元），获准开展与加密资产交易、自营、托管和发行相关的4类业务。在运营过程中，企业必须遵守越南关于加密资产、加密资产市场的法律法规、相关法律规定及公司章程。 据公司引用的区块链分析公司 2025年报告显示，越南位居全球数字资产采用率最高的5个国家之列，约有1700万人关注或持有数字资产。市场参与需求对合法、透明且便于获取的产品和服务提出了要求。获得许可后，加密资产交易平台股份公司计划面向国内外投资者开发相关产品。

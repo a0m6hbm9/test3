@@ -534,9 +534,9 @@ APEC会议中心正逐步接近完工。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUJThj2DTjuPQAUmANxV7hi7Nvm0Fcs-a5A4ZvTyxfJc14NiAT-p6AdZjl25tORrMoT5pmO3daYDRD8IGJkYIGl_JCbsXDho6qnEWRuiQZ2rsJ11cZnRh5sOBIMr2nH0lBzxcbx8JKZUqCEow_0szO7N%2F1798781376601-501529654402372315-g2699144655400431963-bffc3debc90dc5ccb16d8b9b00e007b1.jpg.webp&q=75"></div>
 
-2027年01月01日星期五 20:12
+2026年12月24日星期四 22:39
 
-在世界各地喜迎2027新年的氛围中，广义省昆普隆乡的莫南人以悠扬的铜锣声、欢快的爽舞以及动听的莫南民歌等富有民族文化特色的方式迎接新年。
+近100幅展现老街省自然风光、人文风貌，尤其是各民族群众多彩生活的摄影作品在河内升龙皇城展出，吸引了广大公众的关注。
 
 標籤：山区集市、越南民族文化旅游村、民族特色、文化产业、第80号决议、'山区集市、第80号决议'
 
