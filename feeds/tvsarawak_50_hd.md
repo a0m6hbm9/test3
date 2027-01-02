@@ -2,7 +2,7 @@
 
 *2027-01-02 10:47｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/WhatsApp-Image-2027-01-02-at-1.43.23-PM-1.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FWhatsApp-Image-2027-01-02-at-1.43.23-PM-1.jpeg&q=75"></div>
 
 （古晋2日讯）配合本月11日举行的丙午年玄天上帝圣驾巡游，古晋潮州公会青年团将举办“古晋上帝庙丙午年营老爷摄影比赛4.0”，欢迎广大民众及摄影爱好者踊跃参与，以镜头记录传统文化传承，留下游神盛会的精彩瞬间。
 
@@ -34,7 +34,7 @@
 
 *2027-01-02 10:37｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/WhatsApp-Image-2027-01-02-at-1.43.23-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FWhatsApp-Image-2027-01-02-at-1.43.23-PM.jpeg&q=75"></div>
 
 （古晋2日讯）配合本月11日举行的丙午年玄天上帝圣驾巡游，古晋潮州公会再次推出游神纪念T恤，善信可从本月4日（星期一）起，以每件至少15令吉的乐捐方式获取，共襄盛举。
 
@@ -52,7 +52,7 @@
 
 *2027-01-02 10:33｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/WhatsApp-Image-2027-01-02-at-1.43.22-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FWhatsApp-Image-2027-01-02-at-1.43.22-PM.jpeg&q=75"></div>
 
 （古晋2日讯）丙午年十二月初四玄天上帝圣驾巡游将于本月11日傍晚盛大举行，截至去年12月31日，共有154支队伍参与。古晋潮州公会今年更首次邀请中国潮州青龙古庙府城英歌队来古晋献艺，为一年一度的游神盛会增添亮点。
 
@@ -98,7 +98,7 @@
 
 *2027-01-02 10:06｜Wee Sing Chia*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/WATERMARK-TVS-DO-NOT-DELETE-99.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FWATERMARK-TVS-DO-NOT-DELETE-99.jpg&q=75"></div>
 
 （美里2日讯）排水系统及道路状况，是民众通过砂人联党在埔奕选区推行的流动服务计划，经常反映的地方民生课题。
 
@@ -120,7 +120,7 @@
 
 *2027-01-02 09:58｜Wee Sing Chia*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/WATERMARK-TVS-DO-NOT-DELETE-2027-01-02T155215.311.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FWATERMARK-TVS-DO-NOT-DELETE-2027-01-02T155215.311.jpg&q=75"></div>
 
 （美里2日讯）联邦旅游、艺术及文化部副部长赵俊文透露，耗资4亿4500万令吉的美里机场提升工程，预计将在2030年的第四季度竣工。
 
@@ -144,7 +144,7 @@
 
 *2027-01-01 12:53｜TVS*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/NOOOOO-WATERMARK-2027-01-01T190540.560.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FNOOOOO-WATERMARK-2027-01-01T190540.560.jpg&q=75"></div>
 
 SRI AMAN, 1 Jan: Seorang wanita dan kanak-kanak lelaki berusia enam tahun maut, manakala dua lagi cedera selepas kereta dinaiki mereka terbabit dalam kemalangan kendiri di Kampung Gua Dalam, Simanggang, di sini, hari ini.
 
@@ -166,7 +166,7 @@ Operasi membabitkan enam anggota bomba itu ditamatkan pada jam 6.40 petang.
 
 *2027-01-01 12:26｜Bernama*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/NOOOOO-WATERMARK-2027-01-01T202614.559.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FNOOOOO-WATERMARK-2027-01-01T202614.559.jpg&q=75"></div>
 
 SEREMBAN, 1 Jan: Jabatan Perikanan Negeri Sembilan (JPNS) sedang menyiasat kejadian pencemaran air yang dipercayai menyebabkan kematian pelbagai spesies ikan di Sungai Triang, Jelebu, di sini.
 
@@ -184,7 +184,7 @@ Hari ini media melaporkan pelbagai spesies ikan ditemukan terapung dipercayai ak
 
 *2027-01-01 12:47｜Bernama*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-11T140012.604.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-11T140012.604.png&q=75"></div>
 
 KUALA LUMPUR, 1 Jan: Polis menahan sembilan lagi individu di sekitar Sabah semalam kerana dipercayai terlibat dalam sindiket pengedaran dadah menggunakan aset ketenteraan.
 
@@ -202,7 +202,7 @@ Kes penyeludupan membabitkan sindiket itu terbongkar selepas 96.64 kilogram (kg)
 
 *2027-01-01 13:00｜更新：2027-01-01 13:00｜Bernama*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/NOOOOO-WATERMARK-2027-01-01T205841.274.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FNOOOOO-WATERMARK-2027-01-01T205841.274.jpg&q=75"></div>
 
 KEPALA BATAS, 1 Jan: Seorang wanita meninggal dunia selepas mengalami serangan jantung ketika menaiki permainan “Challenger” di Pesta Pulau Pinang, Kubang Menerong dekat sini malam tadi.
 
@@ -220,7 +220,7 @@ Difahamkan jenazah Rabiyahtul Azieah akan dikebumikan selepas solat Isyak malam 
 
 *2027-01-01 12:48｜TVS*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/NOOOOO-WATERMARK-2027-01-01T190702.790.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FNOOOOO-WATERMARK-2027-01-01T190702.790.jpg&q=75"></div>
 
 KUCHING, 1 Jan: Sebanyak 26 kenderaan pelbagai jenis disita manakala 430 notis ketidakakuran dikeluarkan Jabatan Pengangkutan Jalan (JPJ) Sarawak menerusi Ops Ambang Tahun Baharu yang dilaksanakan secara serentak di seluruh negeri semalam.
 
@@ -244,7 +244,7 @@ Kerjasama antara agensi penguatkuasaan penting bagi memastikan keselamatan jalan
 
 *2027-01-02 09:53｜Wee Sing Chia*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/WATERMARK-TVS-DO-NOT-DELETE-2027-01-02T160556.494.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FWATERMARK-TVS-DO-NOT-DELETE-2027-01-02T160556.494.jpg&q=75"></div>
 
 （美里2日讯）配合2027年东南亚运动会（东运会）于今年9月在古晋举行，砂拉越将制定短期旅游计划，把握各国运动员、官员及游客到访的契机，进一步推动旅游业发展。
 
@@ -268,7 +268,7 @@ Kerjasama antara agensi penguatkuasaan penting bagi memastikan keselamatan jalan
 
 *2027-01-02 09:47｜Wee Sing Chia*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/NOOOOO-WATERMARK-2027-01-02T173527.091.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FNOOOOO-WATERMARK-2027-01-02T173527.091.jpg&q=75"></div>
 
 （美里2日讯）为避免本地车辆与外国车辆一同受困于入境车龙，双溪都九移民、关税、检疫及安全综合大厦（ICQS）将检讨马来西亚车辆专用入境通道的安排，以改善交通流量。
 
@@ -294,7 +294,7 @@ Kerjasama antara agensi penguatkuasaan penting bagi memastikan keselamatan jalan
 
 *2027-01-02 09:38｜Wee Sing Chia*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/WhatsApp-Image-2027-01-02-at-17.05.03.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FWhatsApp-Image-2027-01-02-at-17.05.03.jpeg&q=75"></div>
 
 （古晋2日讯）许庆喜（字颂之），1955年出生于马来西亚砂拉越古晋，拥有中国西北大学文学硕士及美国夏威夷檀香山大学企业执行管理硕士学位，并曾修读广州暨南大学艺术学院中国书画高级研修班。
 
@@ -362,7 +362,7 @@ Kerjasama antara agensi penguatkuasaan penting bagi memastikan keselamatan jalan
 
 *2027-01-02 09:08｜Dawson*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/PIXX-20270102-MIRI-JBPM-HILANG.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20270102-MIRI-JBPM-HILANG.jpg&q=75"></div>
 
 （美里2日讯）一名女子以及其母亲，在早前前往美里鲁洼海边后，被指失踪。庆幸两人在今天凌晨被安全寻获。
 
@@ -396,7 +396,7 @@ Kerjasama antara agensi penguatkuasaan penting bagi memastikan keselamatan jalan
 
 其中，巴达旺站共有67户受惠，七哩圣淘沙站47户，马当地区则有78户家庭或个人受惠。
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/WhatsApp-Image-2027-01-02-at-15.48.22.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>砂基本设施与港口发展交通部副部长拿督罗克强（左八）连同社区领䄂移交佈施礼盒及红包给受惠者。左二为紫辉阁副阁长林顺昌、本固鲁林应发（左四）、筹委会主席谢玶豪（左六）。右一为紫辉阁妇女组副主任邓金莲、拿督蔡传伟（右三）、拿督龚财兴（右五）、庄育华市议员（右七）及紫辉阁总务彭囯良（右九）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FWhatsApp-Image-2027-01-02-at-15.48.22.jpeg&q=75"></div><p align="center"><em>砂基本设施与港口发展交通部副部长拿督罗克强（左八）连同社区领䄂移交佈施礼盒及红包给受惠者。左二为紫辉阁副阁长林顺昌、本固鲁林应发（左四）、筹委会主席谢玶豪（左六）。右一为紫辉阁妇女组副主任邓金莲、拿督蔡传伟（右三）、拿督龚财兴（右五）、庄育华市议员（右七）及紫辉阁总务彭囯良（右九）。</em></p>
 
 当天第三站布施仪式于下午1时30分，在马当八哩双溪丁雅民众会堂举行，并邀请本曼查蔡均权、本固鲁黄仁瑞、石角紫谦阁阁长兼本固鲁田胜芳、甲必丹张光华、甲必丹黄锡冬、甲必丹杨志良及李燕辉市议员等嘉宾，共同主持物资礼盒及红包移交仪式。
 
@@ -406,7 +406,7 @@ Kerjasama antara agensi penguatkuasaan penting bagi memastikan keselamatan jalan
 
 最后一站将于明日（3日）上午8时30分，在三小校友礼堂举行，届时预计派发250份物资礼盒及红包予古晋市区的受惠者。
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/WhatsApp-Image-2027-01-02-at-15.48.22-2.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>马当区社区领袖本曼查蔡均权（右十一）、本固鲁黄仁瑞（左十）、本固鲁田胜芳（左六）、甲必丹张光华（右九）、甲必丹黄锡冬（右七）、甲必丹杨志良（右五）、李燕辉市议员（右三）联同紫辉阁领导移交红包及礼盒给受惠者。左八为副阁长谢云德。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FWhatsApp-Image-2027-01-02-at-15.48.22-2.jpeg&q=75"></div><p align="center"><em>马当区社区领袖本曼查蔡均权（右十一）、本固鲁黄仁瑞（左十）、本固鲁田胜芳（左六）、甲必丹张光华（右九）、甲必丹黄锡冬（右七）、甲必丹杨志良（右五）、李燕辉市议员（右三）联同紫辉阁领导移交红包及礼盒给受惠者。左八为副阁长谢云德。</em></p>
 
 
 ---
@@ -414,7 +414,7 @@ Kerjasama antara agensi penguatkuasaan penting bagi memastikan keselamatan jalan
 
 *2027-01-02 08:49｜Wee Sing Chia*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/PIXX-20270102-AFP-BERNAMA-IRAN-ANWARIBRAHIM-01.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20270102-AFP-BERNAMA-IRAN-ANWARIBRAHIM-01.jpg&q=75"></div>
 
 （吉隆坡2日讯）首相拿督斯里安华呼吁美国和以色列立即停止对伊朗发动袭击，以避免更多平民成为冲突的受害者。他也谴责最新一轮袭击行动，指有关行动侵犯伊朗主权，并违反《联合国宪章》。
 
@@ -440,7 +440,7 @@ Kerjasama antara agensi penguatkuasaan penting bagi memastikan keselamatan jalan
 
 *2027-01-02 08:45｜Wee Sing Chia*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/PIXX-20270102-KUCHING-ALEXTEO-WEEHONGSENG-KEBAJIKAN.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20270102-KUCHING-ALEXTEO-WEEHONGSENG-KEBAJIKAN.jpg&q=75"></div>
 
 （古晋2日讯）砂副总理拿督阿玛沈桂贤强调，乐龄人士与儿童的福祉必须持续受到关注，并通过各方合作，共同提升他们的生活素质。
 
@@ -466,7 +466,7 @@ Kerjasama antara agensi penguatkuasaan penting bagi memastikan keselamatan jalan
 
 *2027-01-02 04:42｜Wee Sing Chia*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/05/WATERMARK-TVS-DO-NOT-DELETE-2026-05-16T095613.188.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F05%2FWATERMARK-TVS-DO-NOT-DELETE-2026-05-16T095613.188.jpg&q=75"></div>
 
 （吉隆坡2日讯）大马气象局发布持续豪雨警报，预计彭亨州云冰，以及柔佛州和砂拉越部分地区将受到持续降雨影响。
 
@@ -488,7 +488,7 @@ Kerjasama antara agensi penguatkuasaan penting bagi memastikan keselamatan jalan
 
 民进党高级副主席朋光曼吉表示，民进党党内悬空职位填补事宜，将交由党领导层根据既定内部程序作出决定。
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/WATERMARK-TVS-DO-NOT-DELETE-88.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FWATERMARK-TVS-DO-NOT-DELETE-88.jpg&q=75"></div>
 
 （古晋2日讯）民进党高级副主席拿督朋光曼吉表示，民进党党内悬空职位填补事宜，将交由党领导层根据既定内部程序作出决定。
 
@@ -508,7 +508,7 @@ Kerjasama antara agensi penguatkuasaan penting bagi memastikan keselamatan jalan
 
 *2027-01-02 04:27｜Dawson*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2024/08/PIXX-20240802-KL-ENVATO.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F08%2FPIXX-20240802-KL-ENVATO.jpg&q=75"></div>
 
 （诗巫2日讯）马来西亚旅游业表现亮眼，预计2026年全年访客人次将突破4000万。数据显示，去年1月到11月，马来西亚已录得3951万访客人次。
 

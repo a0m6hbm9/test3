@@ -2,7 +2,7 @@
 
 *2027-01-02 14:35｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e120bfe2c4f5f04c1a224309ef7638b76b38861faf241?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe120bfe2c4f5f04c1a224309ef7638b76b38861faf241&q=75"></div>
 
 （吉隆坡2日马新社讯）首相拿督斯里安华谴责美国及以色列再次对伊朗发动袭击，呼吁立即停止袭击，并敦促华盛顿与德黑兰重返谈判桌。
 
@@ -28,7 +28,7 @@ MAHB今天发布通告，敦促乘客在前往机场之前，先向航空公司�
 
 *2027-01-02 11:54｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/afe377e92c2d592c2dff077a06ecb5ac6906d621927b2?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fafe377e92c2d592c2dff077a06ecb5ac6906d621927b2&q=75"></div>
 
 （甲抛峇底2日马新社讯）教育部长拿督斯里法丽娜说，为迎接2027年新学年，大部分州属的学校基础设施准备工作已完成超过九成。
 
@@ -62,7 +62,7 @@ MAHB今天发布通告，敦促乘客在前往机场之前，先向航空公司�
 
 未满16岁禁注册社媒新账号 · 四大平
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/dcad056cb7b18393e40c5c0826adf6bc695b3338bd691?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdcad056cb7b18393e40c5c0826adf6bc695b3338bd691&q=75"></div>
 
 （吉隆坡1日马新社讯）面子书、Instagram、优管及TikTok从今日起分阶段落实多层年龄验证机制（MLAV），确保在马来西亚只有年满16岁者，获准注册或拥有自己的社交媒体账号。
 
@@ -112,7 +112,7 @@ MCMC也提到，年龄验证措施是通过儿童保护守则（CPC）全面提�
 
 *2027-01-01 11:48｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/de32127477177d2825e3337175c6addc685e40b7112f8?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fde32127477177d2825e3337175c6addc685e40b7112f8&q=75"></div>
 
 （吉隆坡1日马新社讯）国内贸易及生活成本部及旗下的国民企业有限公司（PERNAS）将继续发掘各经济领域的商机，以进一步推动大马特许经营企业进军国际市场。
 
@@ -154,7 +154,7 @@ Little Caliphs于2003年投入营运，目前在全马拥有537家分行，并�
 
 *2027-01-02 18:32｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/6e1cb581148599948c684fdef70ac85a5ea9612cd34ef?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6e1cb581148599948c684fdef70ac85a5ea9612cd34ef&q=75"></div>
 
 （雪邦2日马新社讯）随着西亚军事冲突升级，马来西亚民航管理局（CAAM）已发布安全指令，提醒国内所有航空营运商和飞行运行人员，注意西亚民航营运所面临日益加剧的安全和保安风险。
 
@@ -186,7 +186,7 @@ Little Caliphs于2003年投入营运，目前在全马拥有537家分行，并�
 
 而卡塔尔航空、阿联酋航空和沙地阿拉伯航空等中东主要航空公司，仍按原定时间表从KLIA起飞。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium&q=75"></div>
 
 標籤：民航管理局指示航空公司·重评估西亚航线营运风险、news malaysia
 
@@ -196,7 +196,7 @@ Little Caliphs于2003年投入营运，目前在全马拥有537家分行，并�
 
 *2027-01-02 14:50｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e&q=75"></div>
 
 （布城2日马新社讯）据卫生部统计，截至昨天午夜，全国共有724名婴儿在2027年元旦出生。
 
@@ -216,7 +216,7 @@ Little Caliphs于2003年投入营运，目前在全马拥有537家分行，并�
 
 卫生部也恭贺所有喜迎新生儿的家长，并向在2027年伊始坚守岗位、尽心尽责，确保分娩工作顺利进行的全体卫生部人员致以谢意。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium&q=75"></div>
 
 標籤：卫生部：全国724元旦宝宝迎2027、news malaysia
 
@@ -226,7 +226,7 @@ Little Caliphs于2003年投入营运，目前在全马拥有537家分行，并�
 
 *2027-01-02 14:48｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fef524d76c0813dd55b39b7c1cf79a0c86b389d547f604&q=75"></div>
 
 （居林2日马新社讯）乡村及区域发展部长拿督斯里赛夫丁纳苏申指出，该部将评估现有政策、计划及倡议的成效，再定夺是否继续推行，包括2035年土著经济转型计划（PuTERA35）。
 
@@ -256,7 +256,7 @@ Little Caliphs于2003年投入营运，目前在全马拥有537家分行，并�
 
 *2027-01-02 13:05｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/07e614d0d310ed4a49f42bb736d62c216288c146ab0eb?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F07e614d0d310ed4a49f42bb736d62c216288c146ab0eb&q=75"></div>
 
 （吉隆坡2日马新社讯）尽管美国及以色列袭击伊朗引发西亚军事局势紧张，但马来西亚外交部指出，截至目前，尚未接获有关大马公民在最新军事局势中受到影响的报告。
 
@@ -316,7 +316,7 @@ Little Caliphs于2003年投入营运，目前在全马拥有537家分行，并�
 
 *2027-01-02 12:44｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1f38844d688cc1ff73ca5a3c2b0e660d61cd6fe90a7ff?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F1f38844d688cc1ff73ca5a3c2b0e660d61cd6fe90a7ff&q=75"></div>
 
 （吉隆坡2日马新社讯）宝腾汽车销量于2026全年高达21万5642辆，相比2025年增长36.5%，创下该公司43年来第四高的年度销量纪录。
 
@@ -352,7 +352,7 @@ Little Caliphs于2003年投入营运，目前在全马拥有537家分行，并�
 
 *2027-01-02 14:45｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2fe7e4f040e71aa67ed461bce2b4b9876b389cef63abd?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2fe7e4f040e71aa67ed461bce2b4b9876b389cef63abd&q=75"></div>
 
 （甲抛峇底2日马新社讯）针对部分学校被指将放学时间定在傍晚6时50分，教育部正加强监督学校上课时间表，以确保学生尤其是一年级新生的福祉不受影响。
 
@@ -390,7 +390,7 @@ Little Caliphs于2003年投入营运，目前在全马拥有537家分行，并�
 
 尼泊尔山洪：沙老师及消拯员Loe确认
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/370a56fbff430f09aea4a39f73c88d056a93d0bcbf047?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F370a56fbff430f09aea4a39f73c88d056a93d0bcbf047&q=75"></div>
 
 （吉隆坡2日马新社讯）去年8月在尼泊尔山洪灾难中失踪的54名大马人当中，一名马来西亚公民沙布丁曼又称沙老师（Cikgu Shah），经脱氧核糖核酸（DNA）比对后证实已罹难。
 
@@ -418,7 +418,7 @@ Little Caliphs于2003年投入营运，目前在全马拥有537家分行，并�
 
 AI发展加剧网络诈骗威胁 · 张念群：
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8e92bba51ad393bf62b7b853f12978f26b376a640ddb2?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F8e92bba51ad393bf62b7b853f12978f26b376a640ddb2&q=75"></div>
 
 （古来1日马新社讯）通讯部今年将与通讯及多媒体委员会（MCMC）继续加大力度，应对网络诈骗威胁。
 
@@ -454,7 +454,7 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 *2027-01-02 09:00｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f67570417dc69b3ef143f6a6d9dbe3965ee703ded797?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f67570417dc69b3ef143f6a6d9dbe3965ee703ded797&q=75"></div>
 
 （士毛月1日马新社讯）2027年新学年将于来临周一开课，首相拿督斯里安华劝请家长全心为孩子做好开学准备，包括确保学习用品齐全、身体健康及个人卫生情况良好。
 
@@ -482,7 +482,7 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 *2027-01-02 11:42｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5bd67c1df79e54be33d18f06117e2d7f6b3871f8b4088?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5bd67c1df79e54be33d18f06117e2d7f6b3871f8b4088&q=75"></div>
 
 （吉隆坡2日马新社讯）鉴于海湾地区近期安全局势，马来西亚驻卡塔尔大使馆提醒在当地的大马公民保持警惕，并密切关注周边局势发展。
 
@@ -504,7 +504,7 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 *2027-01-02 09:39｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/53de1fb8ad584b035e761ab4e703f6bf6b38554624c69?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F53de1fb8ad584b035e761ab4e703f6bf6b38554624c69&q=75"></div>
 
 （华盛顿1日新华社/马新社讯）美国《纽约时报》援引两名伊朗官员和一名革命卫队成员消息报道称，美以对伊朗袭击目标包括第一副总统穆罕默德礼萨阿雷夫、议长卡利巴夫以及司法总监和内政部长等高官的住宅。
 
@@ -540,7 +540,7 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 尼泊尔山洪： 2失踪大马人身份经DNA比
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c6e26433ebace89fda336ed14a364f106a8fb1a3c70b6?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc6e26433ebace89fda336ed14a364f106a8fb1a3c70b6&q=75"></div>
 
 （吉隆坡1日马新社讯）去年8月在尼泊尔山洪灾难中失踪的54名大马人当中，其中两人在事故发生129天后通过脱氧核糖核酸（DNA）比对而确认身份。
 
@@ -572,7 +572,7 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 *2027-01-02 15:42｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d8619462eec2428d3a68be7a3acbe46b5f321c6954d9e?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd8619462eec2428d3a68be7a3acbe46b5f321c6954d9e&q=75"></div>
 
 （布城2日马新社讯）交通部长陆兆福指出，巴生港口2026年集装箱吞吐量创下历史新高，达到1608万标准箱（TEU），首次突破1600万标准箱。
 
@@ -598,7 +598,7 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 他强调，这些措施旨在巩固马来西亚作为全球航运公司及物流投资首选目的地的地位，同时让本地企业及出口商能够高效且具竞争力地将货物运往国际市场。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium&q=75"></div>
 
 標籤：巴生港口去年吞吐量创新高 ·交长：破1600万标准箱大关、news malaysia
 
@@ -608,7 +608,7 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 *2027-01-01 09:45｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de&q=75"></div>
 
 （吉隆坡31日马新社讯）国家银行吁请国人加强防范网络安全威胁，并建议采取数项措施，以便在上网时保障自身及资金安全。
 
@@ -702,9 +702,9 @@ SOURCE: Slovenian Tourist Board
 
 MyOKU Fest登场：巴生巨盟为残障群体搭
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/57d8451a4c3fd8db90a2812e891d67476b1a26a720f6a?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57d8451a4c3fd8db90a2812e891d67476b1a26a720f6a&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5bacd0d8ce43e152483be5750aaf78bb6b1a272ee1491?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5bacd0d8ce43e152483be5750aaf78bb6b1a272ee1491&q=75"></div>
 
 （吉隆坡10日马新社讯）配合国际残障人士日，巴生巨盟批发城（GM Klang）举办MyOKU Fest 2026，汇集24名残障创业者展示各自的产品与创意，展现他们的多元才能与创业潜力。
 
@@ -732,53 +732,11 @@ GM Klang总经理陈向慧指出，残障人士不仅是需要社会援助的群
 
 
 ---
-### J&T Express 吉兰丹转运中心启用 包裹处理能力提升140%
-
-*2026-12-09 15:26｜BERNAMA*
-
-J&T Express 吉兰丹转运中心启用 包裹处
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ea5f0d694e50617d9ce8ee7043c63b236b19019e9995e?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/b4279f08971c7ac171524b37287eb97d6b1902002ca55?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/dde45429aec81152cf7ed75b72ce21386b1902457d5e4?w=800&ssl=1&quality=70"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/0239aabfc9028766ab7e9c4e91d86ad46b1902a210844?w=800&ssl=1&quality=75"></div>
-
-（哥打峇鲁9日马新社讯）J&T Express马来西亚在吉兰丹设立的新转运中心正式启用，预计可将当地包裹处理能力提升约140%，同时缩短包裹配送时间，进一步加强吉兰丹州的物流服务网络。
-
-这项耗资5000万令吉的投资计划，占地约13万5000平方尺，并引进先进自动化设备，以提升包裹处理效率及整体营运能力。新转运中心投入运作后，寄往吉兰丹的平均包裹配送时效也改善了10.4%。
-
-目前，该中心支援吉兰丹州内40家J&T Express分行及21家加盟合作伙伴，为当地商家及电子商务卖家提供物流支援。项目也创造约350个就业机会，让当 地居民有机会参与物流行业发展，同时带动地方就业。
-
-J&T Express 马来西亚首席执行员刘伟盛在开幕仪式上表示，该分拣中心的启用是公司进一步强化东海岸物流网络的重要一步，同时也将支持吉兰丹州商业及 电子商务领域的发展。
-
-他说：“新设施不只是为了满足公司的营运需求，更重要的是建立更完善的物流网络，为本地商家、加盟合作伙伴及电子商务卖家提供更好的支援，并持续提 升服务效率与品质。
-
-“我们期待与吉兰丹州政府及相关机构保持紧密合作，共同推动州内经济发展，进一步完善当地物流与电子商务生态圈。”
-
-吉兰丹州投资、工业、人力资源、贸易及企业发展行政议员拿督莫哈末阿尼占 也对这项投资表示肯定，认为新转运中心将为当地物流发展及社区带来正面效益。
-
-他说：“新转运中心的设立，是配合电子商务成长、加强吉兰丹物流网络的重要 一步。它不仅能让包裹更有效率地送达州内各地，也为当地居民创造就业机会。
-
-“这项投资所带来的效益不局限于物流服务，也有望惠及周边商家、本地供应商 及相关服务业者，为吉兰丹州整体经济发展作出贡献。”
-
-出席开幕仪式的嘉宾包括吉兰丹州消拯局局长法汉苏菲安，以及马来西亚皇家警察哥打峇鲁警区总部罪案防范与社区安全组主任海鲁阿祖拉。
-
-J&T Express 马来西亚表示，吉兰丹转运中心的启用，是公司持续加强全国物流基础设施的一部分，未来将继续配合国内电子商务市场的发展，提升物流服务能力。
-
-標籤：J&T Express 吉兰丹转运中心启用 包裹处理能力提升140%、news malaysia
-
-
----
 ### 青少年染毒人数微降仍不能松懈 · 禁毒组织：防毒教育应从小扎根
 
 *2026-12-08 18:12｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/269bbbdc86a3d12ab9f9942901ea6d656b17d7f3d055b?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F269bbbdc86a3d12ab9f9942901ea6d656b17d7f3d055b&q=75"></div>
 
 （吉隆坡8日马新社讯）尽管13至18岁染毒青少年已有下降趋势，但禁毒组织提醒，仍须加强青少年预防教育，协助他们建立正确价值观及判断能力，以免受到毒品诱惑。
 
@@ -818,13 +776,13 @@ J&T Express 马来西亚表示，吉兰丹转运中心的启用，是公司持�
 
 携手UNIMAS办青年理财嘉年华 · 保诚：
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/46657878f37630e42606fa69b76768c06b06b01eec88f?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F46657878f37630e42606fa69b76768c06b06b01eec88f&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/565f509c4853dfedd55bbf6837809bf76b06b06864db8?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F565f509c4853dfedd55bbf6837809bf76b06b06864db8&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9e23c3c4499c4b92edb2a273cafd90d16b06b0ad58bb6?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9e23c3c4499c4b92edb2a273cafd90d16b06b0ad58bb6&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8d854b7e7a68262a9b49120111b5e9286b06b0de76979?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F8d854b7e7a68262a9b49120111b5e9286b06b0de76979&q=75"></div>
 
 （古晋25日马新社讯）马来西亚保诚保险有限公司（保诚保险）持续致力于提升半岛及东马年轻马来西亚人的理财知识，协助他们为未来打下更稳固的财务基础。
 
@@ -858,7 +816,7 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 满18岁自动登记公积金·每年增约50万
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/a2eb589bbcb308fa82d9fb0b960714db691aa00b07e4b?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fa2eb589bbcb308fa82d9fb0b960714db691aa00b07e4b&q=75"></div>
 
 （吉隆坡31日马新社讯）年满18岁自动登记成为雇员公积金局会员的措施一旦生效，预计每年将有约50万名大马年轻人纳入国家退休储蓄体系。
 
@@ -912,9 +870,17 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 ---
 ### 未售房产库存非等同供应过剩·成熟区仍吸引发展商开发住宅
 
-*2026-12-28 11:03｜BERNAMA*
+*2026-12-28 11:03*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/596a02fe240da31fd9fa2fe9a27ad1ab695b79f2995f2?w=800&ssl=1&quality=75"></div>
+|
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
+
+28/12/2026 11:03 AM
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F596a02fe240da31fd9fa2fe9a27ad1ab695b79f2995f2&q=75"></div>
 
 （吉隆坡28日马新社讯）大马房地产发展商会（REHDA）研究院主席拿督黄中立指出，未售出的房产库存，并不一定意味着特定地区各类住宅市场皆出现供应过剩，成熟的城市地区对发展商仍具有吸引力，继续开发新的住宅项目。
 
@@ -946,7 +912,65 @@ NAPIC也强调利用有关数据对比特定地区现有房产库存、新供应
 
 “完善数据整合的目的是让发展商能够根据实际市场需求作出更明智的决定，而非主要依赖假设或个别市场评估。”
 
-標籤：未售房产库存非等同供应过剩·成熟区仍吸引发展商开发住宅、news malaysia
+KEYWORDS
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F831bc11a99fd4eee692a2cd6780d312e5ee5bb2f72b3d-medium&q=75"></div>
+
+<h4><a href="https://bernama.com/man/news.php?id=2653217">MICSEA促雇主委任专人监督守法 · 加强查核电子病假单以防造假</a></h4>
+
+49m ago
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe2dcf3fbdb14abe0155c613bb493e6bf6b348b4a0675c-medium&q=75"></div>
+
+<h4><a href="https://bernama.com/man/news.php?id=2653206">涉嫌策划推动党最高领导层 ·沙巴立新党署理主席遭开除</a></h4>
+
+1h ago
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5b1dbeb34861fbca889b7e0ee39b70c86b348228e947e-medium&q=75"></div>
+
+<h4><a href="https://bernama.com/man/news.php?id=2653195">7万3500名6岁儿童报读小一·助教育部筹备2029年强制入学</a></h4>
+
+2h ago
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+<h4>Maklum Balas Pelanggan 2023</h4>
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[\[click here\]](https://bernama.com/man/news.php?id=2652506#) helpdesk\[at\]bernama.com
+
+<h4>新闻</h4>
+
+<h4>Microsite</h4>
+
+<h4>其他</h4>
 
 
 ---
@@ -954,7 +978,7 @@ NAPIC也强调利用有关数据对比特定地区现有房产库存、新供应
 
 *2026-12-26 12:13｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/0b7253be856a3384ba1dfae586de066e5e736337314ac?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0b7253be856a3384ba1dfae586de066e5e736337314ac&q=75"></div>
 
 （吉隆坡26日马新社讯）国家银行强调，国内银行体系依然稳健，存放在各银行机构中的存款安全无虞。
 
@@ -986,7 +1010,7 @@ NAPIC也强调利用有关数据对比特定地区现有房产库存、新供应
 
 *2026-12-24 18:22｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/dbf9ed27ff3078f59cfd399117c7a39f5fbf352ae10c2?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdbf9ed27ff3078f59cfd399117c7a39f5fbf352ae10c2&q=75"></div>
 
 （赛城24日马新社讯）税务预先裁决（Ketetapan Awal）申请费从今日起须通过虚拟账号（VA）缴付，以取代原有使用银行汇票及支票的人工缴费方式。
 
@@ -1006,7 +1030,7 @@ NAPIC也强调利用有关数据对比特定地区现有房产库存、新供应
 
 *2026-12-22 18:00｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d0ba9ab0005e4326a3503077c40c0a1e6b2a059e57360?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd0ba9ab0005e4326a3503077c40c0a1e6b2a059e57360&q=75"></div>
 
 （北根22日马新社讯）彭亨州务大臣拿督斯里旺罗斯迪宣布辞去全国企业家与中小微型企业发展理事会（MPUPK）特别顾问职，即日起生效。
 
@@ -1026,15 +1050,31 @@ NAPIC也强调利用有关数据对比特定地区现有房产库存、新供应
 ---
 ### 特百惠委任唯一经销商续留大马市场
 
-*2026-12-21 20:52｜BERNAMA*
+*2026-12-21 20:52*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/efcd81347d7b3453b50032adfc70fa0c6b292161edf2d?w=800&ssl=1&quality=75"></div>
+|
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/bf76074d376405401f693cd57c3a7a456b291f39eb9ad?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/819e2c3053fdc9a802916bcbba1c92036b292063bff75?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/06c686945db3af782cae7d5a28705c176b34b1497084a?w=800&ssl=1&quality=75"></div>
+21/12/2026 08:52 PM
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fefcd81347d7b3453b50032adfc70fa0c6b292161edf2d&q=75"></div>
+
+ASG总执行长杨芷晴（左起）、创办人兼董事经理陈碹丝，以及联合创办人洪修昌，早前在特百惠品牌大马总部接受马新社独家专访时合影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbf76074d376405401f693cd57c3a7a456b291f39eb9ad&q=75"></div>
+
+ASG总执行长杨芷晴，早前在特百惠品牌大马总部接受马新社独家专访。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F819e2c3053fdc9a802916bcbba1c92036b292063bff75&q=75"></div>
+
+ASG创办人兼董事经理陈碹丝（左）与联合创办人洪修昌合影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd2499d54f1257731e0c8b375c89c906d6b29211532b24&q=75"></div>
+
+ASG创办人兼董事经理陈碹丝早前前接受马新社独家专访。
 
 （吉隆坡21日马新社讯）ASG Advanced私人有限公司获委为特百惠（Tupperware）在马来西亚的唯一授权经销商，并于2027年1月8日起生效。
 
@@ -1074,7 +1114,71 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 “凭借25年的特百惠业务经验，以及连续13年创下大马最高销售额的纪录，我有信心，这项新商业模式将为各方创造更多机会。”
 
-標籤：特百惠委任唯一经销商续留大马市场、news malaysia
+KEYWORDS
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc44c0574d8aa71a06789c2767486e7556add90c2ee845-medium&q=75"></div>
+
+<h4><a href="https://bernama.com/man/news.php?id=2652152">雪苏丹度完假后揭新大臣人选</a></h4>
+
+8h ago
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F07deec993b917e48820d0d41d4dacb476b2cc79216594-medium&q=75"></div>
+
+<h4><a href="https://bernama.com/man/news.php?id=2652104">外劳体检收费案：驻尼泊尔外交官再延扣3天</a></h4>
+
+11h ago
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb4ddf54630ccfb82e225d526d1ff704f6b2f5de18fd6a-medium&q=75"></div>
+
+<h4><a href="https://bernama.com/man/news.php?id=2652095">阿邦佐哈里：维护政经稳定·砂盟挺安华政府至国会解散</a></h4>
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+<h4>Maklum Balas Pelanggan 2023</h4>
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[\[click here\]](https://bernama.com/man/news.php?id=2650608#) helpdesk\[at\]bernama.com
+
+<h4>新闻</h4>
+
+<h4>Microsite</h4>
+
+<h4>其他</h4>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ftwitter.svg&q=75"></div>
+
+Post
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_left.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_right.svg&q=75"></div>
 
 
 ---
@@ -1082,7 +1186,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 *2026-12-29 10:18｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/07e614d0d310ed4a49f42bb736d62c216288c146ab0eb?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F07e614d0d310ed4a49f42bb736d62c216288c146ab0eb&q=75"></div>
 
 （吉隆坡29日马新社讯）马来西亚谴责周一发生的古巴遇袭事件，有关行动严重违反《联合国宪章》，并呼吁国际社会紧急介入，以防止该区域局势进一步动荡。
 
@@ -1110,7 +1214,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 马银行新加坡网络安全事故·138客户22.
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e81c9e2279e4d3b92fe50ea27e3688176b31bfa54a32d?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe81c9e2279e4d3b92fe50ea27e3688176b31bfa54a32d&q=75"></div>
 
 （吉隆坡28日马新社讯）马银行新加坡网上银行服务发生网络安全事故，约1160名客户受未经授权活动影响，其中138名客户的资金遭未经授权转账，涉及金额达22万7000新元（约72万6600令吉）。
 
@@ -1140,7 +1244,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 安华回顾2026年外交成果 · 大马在国际
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/41dea0de9f0efee85dfd49ac963cd5716ab2504475b13?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F41dea0de9f0efee85dfd49ac963cd5716ab2504475b13&q=75"></div>
 
 （吉隆坡21日马新社讯）回顾2026年，马来西亚继续巩固与各友好国家的友谊，探索及发掘新的经济合作领域，并在国际舞台上致力维护世界和平与公正。
 
@@ -1166,9 +1270,19 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 ---
 ### 7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓
 
-*2026-12-16 18:53｜BERNAMA*
+*2026-12-16 18:53*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2000c529cc57fbaa88d7762a474ca0746b226da51743a?w=800&ssl=1&quality=75"></div>
+|
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
+
+国际
+
+16/12/2026 06:53 PM
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2000c529cc57fbaa88d7762a474ca0746b226da51743a&q=75"></div>
 
 （拿笃16日马新社讯）上周在丹绒巴都海岸落网的7名持械菲律宾籍男子，今日在地庭和推事庭面对各项控罪。
 
@@ -1200,7 +1314,63 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 较早前，所有被告在抵达法庭范围及庭讯期间，均受到警方的严密控制。
 
-標籤：7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓、news malaysia
+KEYWORDS
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F444cd77347f82b81c67de0227b55b3676b363644d7995-medium&q=75"></div>
+
+<h4><a href="https://bernama.com/man/news.php?id=2653711">明年聚焦改善民生增收入 · 安华：致力完成体制改革</a></h4>
+
+10h ago
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ffcc136b919e0faa9caa9ffe476b3ef77696b04a521016-medium&q=75"></div>
+
+<h4><a href="https://bernama.com/man/news.php?id=2653630">未授权网银交易造成资金损失·财长：若系统漏洞用户可获赔</a></h4>
+
+13h ago
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdb753d872fc79b2f0c3aa50c8b4d75086b36080b640f3-medium&q=75"></div>
+
+<h4><a href="https://bernama.com/man/news.php?id=2653621">房地部拨款6600万加强道路照明</a></h4>
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+<h4>Maklum Balas Pelanggan 2023</h4>
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[\[click here\]](https://bernama.com/man/news.php?id=2648887#) helpdesk\[at\]bernama.com
+
+<h4>新闻</h4>
+
+<h4>Microsite</h4>
+
+<h4>其他</h4>
 
 
 ---
@@ -1208,7 +1378,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 *2026-12-14 19:57｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/34f769992580158f3ad060b9673e83436b1fd9900384f?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F34f769992580158f3ad060b9673e83436b1fd9900384f&q=75"></div>
 
 （雅加达14日马新社讯）印尼警方捣破两个大型毒品贩运集团，涉及的资金交易额高达4兆5200亿印尼盾（约10亿2000万令吉）。
 
@@ -1256,7 +1426,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 *2026-12-14 16:23｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4&q=75"></div>
 
 （吉隆坡14日马新社讯）首相拿督斯里安华悼念享年88岁的加拿大前总理保罗马丁，缅怀这名坚守原则的政治家，以及在自己身陷囹圄期间一直给予支持的挚友。
 
@@ -1302,9 +1472,7 @@ Holafly B2B 直销销售负责人 Davide Ilardi 表示：“员工因公出国�
 ---
 ### 波哥大居民携手为 Ciudad Bolívar 的 200 名儿童带去圣诞欢乐
 
-*2026-12-30 14:59｜BERNAMA*
-
-波哥大居民携手为 Ciudad Bolívar 的 200
+*2026-12-30 14:59*
 
 哥伦比亚波哥大, Dec 30 (Bernama) -- 今年圣诞季，200 多名波哥大居民携手行动，为 Ciudad Bolívar 的 Sierra Morena 社区 200 名儿童和青少年送去圣诞礼物，展现了集体善举如何为当地社区带来积极而深远的影响。
 
@@ -1318,11 +1486,13 @@ Holafly B2B 直销销售负责人 Davide Ilardi 表示：“员工因公出国�
 
 在居民们的共同努力下，最终在 Ciudad Bolívar 的 Fundación Gente 举办了一场节日聚会。除了领取礼物，孩子们还体验了面部彩绘和气球造型，并一起享用了社区午餐。活动还邀请孩子们回顾这一年来那些影响自己生活的善举，进一步弘扬了此次庆祝活动所传递的慷慨与奉献精神。 对 Sierra Morena 的儿童和家庭而言，这场聚会让他们有机会共同庆祝，并感受到整个波哥大社区给予的支持。
 
-“ 我们的承诺不只是进行一次性捐助，更在于探索如何携手合作，满足社区的实际需求，为当地居民的生活带来积极影响。 ” PU Prime 代表 Juan Cálad 表示。
+_“_ _我们的承诺不只是进行一次性捐助，更在于探索如何携手合作，满足社区的实际需求，为当地居民的生活带来积极影响。_ _”_ PU Prime 代表 Juan Cálad 表示。
 
 此次活动的影响也得到 Fundación Gente 的肯定，该基金会强调企业、社会组织与当地居民之间合作的重要性。
 
-“ 对我们基金会和 Sierra Morena 的家庭而言，这一天的意义远不止收到一份礼物；在这里，我们的儿童和青少年感受到整座城市的关注、重视与支持， ” Fundación Gente 总协调人 Zulmy Viviana Martínez 表示。
+_“_ _对我们基金会和_ _Sierra Morena_ _的家庭而言，这一天的意义远不止收到一份礼物；在这里，我们的儿童和青少年感受到整座城市的关注、重视与支持，_ _”_ Fundación Gente 总协调人 Zulmy Viviana Martínez 表示。
+
+不止于圣诞：对哥伦比亚社区的持续承诺
 
 Ciudad Bolívar 的这项活动，是 PU Prime 在哥伦比亚持续开展社会责任工作的延续。2026 年早些时候，公司曾向 Chocó 省的 34 户家庭提供人道主义援助。
 
@@ -1334,7 +1504,11 @@ Ciudad Bolívar 的这项活动，是 PU Prime 在哥伦比亚持续开展社会
 
 PU Prime Dream Fund 于 2026 年启动，是一项长期公益项目，致力于通过教育帮助儿童成长。该项目与值得信赖的非政府组织、教育机构和当地社区组织合作，旨在拓展教育机会、消除学习障碍，并帮助儿童充分发挥自身潜能。Dream Fund 秉持透明、问责和儿童保护原则，体现了 PU Prime 超越交易业务范畴，致力于为其服务的社区带来有意义且持久的改变。
 
+关于 Fundación Gente
+
 Fundación Gente 成立于 2008 年，是一家哥伦比亚非营利基金会，致力于改善弱势群体的生活质量。18 年来，该基金会一直致力于帮助处境困难的个人和家庭，包括儿童、青少年、老年人以及以女性为户主的家庭。通过社会服务、培训和赋能项目，基金会致力于增进福祉、促进社会包容，创造通向美好未来的机会，帮助新一代提升生活质量。
+
+关于 PU Prime
 
 PU Prime 成立于 2015 年，是一家领先的全球金融科技公司，也是值得信赖的差价合约经纪商。目前，公司提供的受监管金融产品涵盖外汇、大宗商品、指数、股票和债券。PU Prime 业务遍及 100 多个国家和地区，应用下载量超过 4,000 万次；公司提供创新的交易平台和整合式跟单交易功能，助力全球交易者满怀信心地实现财务成功。
 
@@ -1342,9 +1516,9 @@ PU Prime 成立于 2015 年，是一家领先的全球金融科技公司，也�
 
 SOURCE: Pacific Union Seychelles Limited
 
-DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
+_ DISCLAIMER: BERNAMA MREM_ _are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article._
 
-標籤：波哥大居民携手为 Ciudad Bolívar 的 200 名儿童带去圣诞欢乐、news malaysia
+--BERNAMA
 
 
 ---
@@ -1434,9 +1608,13 @@ DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacemen
 ---
 ### YYForce (NASDAQ: YFOR) 任命 Ren Diao 博士为首席架构官，全面加速集团 AI 转型
 
-*2026-12-23 14:14｜BERNAMA*
+*2026-12-23 14:14*
 
-YYForce (NASDAQ: YFOR) 任命 Ren Diao 博士为
+商讯
+
+23/12/2026 02:14 PM
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fimg_825x516_23.jpg&q=75"></div>
 
 这位前 QuikBot 联合创始人、剑桥大学校友将掌舵 YYForce 技术架构，统筹整合集团物理 AI、机器人中间件及智能体 AI 基础设施
 
@@ -1454,11 +1632,19 @@ YYForce 首席架构官 Ren Diao 博士表示：“YYForce 已在亚洲及中东
 
 在 YYForce，Diao 博士将负责集团核心平台的架构整合，涵盖 YY Circle、Yolara AI、24iFM 以及机器人即服务 (RaaS) 业务。他还将建立标准化、合规级 AI 基础设施，以支持不断扩展的企业部署。
 
+关于 YYForce Inc.
+
 YYForce Inc. (NASDAQ: YFOR) 是一家 AI 赋能的劳动力解决方案与综合设施管理服务提供商，业务遍及亚洲及其他地区。公司以“通过 AI、机器人技术及综合劳动力解决方案变革一线工作”为使命，将人员、智能软件与商用机器人整合为一个互联生态。其业务组合涵盖智能劳动力匹配 (YY Circle、Yolara AI)、数字物业管理 (24iFM)，以及服务机器人的部署、租赁与维护，以及人形机器人的研发，服务于酒店、设施管理、零售、物流及其他以一线员工为主导的行业。秉持“开创人与智能技术共同发展的未来工作模式”的愿景，YYForce 帮助企业提升生产力、改善日常体验，并打造更智能、更可持续的员工队伍。
 
 如需了解更多信息，请访问 https://www.yyforce.ai 。
 
+安全港声明
+
 本新闻稿包含《1933 年证券法》（修订版）第 27A 条及《1934 年证券交易法》（修订版）第 21E 条所定义的前瞻性陈述，包括关于公司技术路线图、AI 集成计划及未来增长的陈述。这些陈述基于当前预期，并受各种风险和不确定性影响，可能导致实际结果与预期存在重大差异，包括公司整合其技术平台与机器人业务的能力；技术研发的成本、进度与成败；高管团队过渡与人才留任；网络安全与数据保护要求；对第三方硬件、软件及云服务提供商的依赖；客户对 AI 赋能服务的采纳率；以及公司最新 20-F 表格年度报告“风险因素”(Risk Factors) 部分及其向美国证券交易委员会提交的其他文件中所述的其他风险。文中提及的第三方公司、组织及奖项仅供参考，并不代表相关方提供背书或存在合作关系。除法律要求外，公司无义务更新前瞻性陈述。
+
+投资者关系联系方式
+
+YYForce Inc.
 
 投资者关系部 电子邮箱：ir@yyforce.ai 网站： https://www.yyforce.ai
 
@@ -1466,7 +1652,7 @@ YYForce Inc. (NASDAQ: YFOR) 是一家 AI 赋能的劳动力解决方案与综合
 
 SOURCE: YYForce Inc.
 
-標籤：全面加速集团 AI 转型、news malaysia
+--BERNAMA
 
 
 ---

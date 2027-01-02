@@ -1,3 +1,11 @@
+### Watch: How fresh attacks on Iran by US and Israel have unfolded
+
+*2027-01-02 11:15*
+
+The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.
+
+
+---
 ### Analysis: Trump reignites Iran war and readies for fight with Congress
 
 *2027-01-02 03:28*
@@ -14,25 +22,17 @@ US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most 
 
 
 ---
-### Burnham urged alternative to Iran strikes in Trump call, No 10 says
-
-*2027-01-02 09:57*
-
-BBC News has been told British bases were not used in the US strikes on Friday evening.
-
-
----
 ### Middle East conflict could tip world closer to recession, economist warns
 
 *2027-01-02 10:51*
 
-Higher energy costs and mortgage rates are "almost inevitable" if the latest escalation between the US, Israel, and Iran continues, Professor Mohamed El-Erian says
+Higher energy costs and mortgage rates are "almost inevitable" if the latest escalation between the US, Israel, and Iran continues, Professor Mohamed El-Erian says.
 
 
 ---
 ### Storm Eric brings snow and ice for parts of the UK
 
-*2027-01-02 07:05*
+*2027-01-02 11:21*
 
 Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said.
 
@@ -118,27 +118,11 @@ BBC correspondent Will Grant sees inside the destroyed Cuban military facility a
 
 
 ---
-### Five-year-old boy dies in parents' arms after developing sepsis
+### Ex-Liverpool manager Rafael Benitez appointed Ipswich boss
 
-*2027-01-02 07:14*
+*2027-01-02 11:50*
 
-Archer Silver, from Wrexham, was diagnosed with sepsis and type 1 diabetes after having a mild fever.
-
-
----
-### Nigel Farage marries long-term partner Laure Ferrari
-
-*2027-01-01 19:33*
-
-The couple have been in a relationship for a number of years but had not previously announced their engagement.
-
-
----
-### Boreen: A cog in the rise of daily quizzing
-
-*2027-01-02 06:47*
-
-Game creator Oisín McKnight said it was originally created for his friends to play but has since been played hundreds of thousands of daily players.
+Rafael Benitez is appointed the new manager of Ipswich Town on a deal until the summer of 2029.
 
 
 ---
@@ -147,6 +131,22 @@ Game creator Oisín McKnight said it was originally created for his friends to p
 *2027-01-01 22:23*
 
 Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals.
+
+
+---
+### Five-year-old boy dies in parents' arms after developing sepsis
+
+*2027-01-02 07:14*
+
+Archer Silver, from Wrexham, was diagnosed with sepsis and type 1 diabetes after having a mild fever.
+
+
+---
+### Boreen: A cog in the rise of daily quizzing
+
+*2027-01-02 06:47*
+
+Game creator Oisín McKnight said it was originally created for his friends to play but has since been played hundreds of thousands of daily players.
 
 
 ---
@@ -227,14 +227,6 @@ Defeat by Leeds United on Friday leaves Everton winless in nine games and fans v
 *2027-01-01 23:00*
 
 Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.
-
-
----
-### Littler to face Humphries in titanic semi-final tie
-
-*2027-01-02 00:03*
-
-Luke Littler beats Rob Cross to set-up a huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.
 
 
 ---

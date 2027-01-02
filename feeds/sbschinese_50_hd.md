@@ -38,7 +38,7 @@ Updated 6 hrs ago, 4:32 pm
 
 Published 2 January 2027 11:21 am
 
-Updated 10 hrs ago, 12:05 pm
+Updated 11 hrs ago, 12:05 pm
 
 連鎖藥房巨頭 Chemist Warehouse 遭受網絡攻擊，超過 4,000 名顧客個人資料外洩，公司因此關閉官方網站。事件是近期針對澳洲主要品牌及政府機構的一連串網絡攻擊中，最新一宗。
 
@@ -82,7 +82,7 @@ Chemist Warehouse 發言人表示，黑客首次存取公司的網上紀錄數�
 
 Published 1 January 2027 2:59 pm
 
-Updated 10 hrs ago, 12:20 pm
+Updated 11 hrs ago, 12:20 pm
 
 澳洲人仍然計劃前往峇里島及東京等旅遊勝地，但有旅遊公司指出，2027 年澳洲旅客對一些遠離傳統旅遊路線的目的地，興趣顯著增加。
 
@@ -172,7 +172,7 @@ Intrepid 預訂數據亦顯示，非傳統旅遊目的地日益受歡迎，但�
 
 Published 1 January 2027 12:08 pm
 
-Updated 10 hrs ago, 12:24 pm
+Updated 11 hrs ago, 12:24 pm
 
 澳洲民眾準備迎接 2027 年，不少人會嘗試為自己訂立新年目標。但真正的挑戰在於如何持之以恆。
 
@@ -230,7 +230,7 @@ Flinders University 心理學家兼作家弗伯博士 (Dr Gareth Furber) 表示�
 
 Published 1 January 2027 10:45 am
 
-Updated 11 hrs ago, 11:29 am
+Updated 12 hrs ago, 11:29 am
 
 美國政界人士早前以國家安全及就業問題為由，警告中國汽車進入美國市場可能帶來的影響。美國總統特朗普 (Donald Trump) 於澳洲東部夏令時間周四簽署法案，禁止中國汽車在美國市場銷售，禁令至少延續至 2042 年。
 
@@ -692,7 +692,7 @@ Chemist Source: Pixabay
 
 Published 2 January 2027 9:23 am
 
-Updated 13 hrs ago, 9:33 am
+Updated 14 hrs ago, 9:33 am
 
 睡衣品牌Peter Alexander、文具及配饰品牌Smiggle，以及汽车轮胎和维修服务企业MyCar Tyre and Auto，近几天也相继报告发生了数据泄露事件。
 
@@ -968,7 +968,7 @@ By Niv Sadrolodabaee
 
 SBS 常駐長老羅伯茨 (Rhoda Roberts) AO (澳洲官佐勳章) 是一位開創先河的記者、製作人、廣播員、演員及藝術總監，她為媒體、表演及創意藝術界帶來轉變。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/21/4b/cfae08764d5e8f249524d78a1c00/rhoda-roberts.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>A woman wearing blue glasses and a denim jacket is sitting in a studio.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F21%2F4b%2Fcfae08764d5e8f249524d78a1c00%2Frhoda-roberts.JPG&q=75"></div><p align="center"><em>A woman wearing blue glasses and a denim jacket is sitting in a studio.</em></p>
 
 Published 22 March 2026 9:28 am
 
@@ -988,7 +988,7 @@ Image: 羅伯茨於 2016 年因對表演藝術的卓越貢獻獲頒澳洲勳章�
 
 從擔任 2000 年雪梨奧運開幕禮原住民環節《Awakening》的創意總監，到參與 2003 年欖球世界盃、繽紛雪梨燈光音樂節 (Vivid Sydney) 、伽瑪文化藝術節 (Garma Festival) 、2023 年國際足協女子世界盃開幕禮，以及愛麗絲泉 (Alice Springs) Parrtjima Festival 等項目，她的願景為多個重要文化時刻帶來轉變。
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/nitv/public/rhoda.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A woman standing in front of three panels of murals outside.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdrupal%2Fnitv%2Fpublic%2Frhoda.jpeg&q=75"></div><p align="center"><em>A woman standing in front of three panels of murals outside.</em></p>
 
 羅伯茨曾為 SBS 製作及主持多個節目及紀錄片，包括《Vox Populi》。 Source: Supplied
 
@@ -1000,7 +1000,7 @@ Image: 羅伯茨於 2016 年因對表演藝術的卓越貢獻獲頒澳洲勳章�
 
 2020 年，她獲委任為非牟利機構 Screenworks 董事會成員，該機構致力支援及推動澳洲地區影視創作人才。
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/b2/47/a7c7069f46d68a834869ea86580f/rhoda-dad.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A photograph of a father and his daughter, posing and smiling.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fb2%2F47%2Fa7c7069f46d68a834869ea86580f%2Frhoda-dad.jpg&q=75"></div><p align="center"><em>A photograph of a father and his daughter, posing and smiling.</em></p>
 
 年輕時的羅伯茨與父親 Frank Roberts 牧師。 Source: Supplied
 
@@ -1018,7 +1018,7 @@ SBS 署理董事總經理 Jane Palfreyman 表示，羅伯茨在分享原住民�
 
 「在 SBS，她的影響深遠，最近更以首任常駐長老身份，將文化融入機構核心。她毫不保留地分享其知識、智慧與精神，將繼續引導我們的工作、領導及敘事方式。」
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/7e/1f/a46e435543788a615ab0efd54c3b/redhanded-0461.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A woman speaking while standing on a stage. She is standing in front of a screen that says: RHODA ROBERTS.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F7e%2F1f%2Fa46e435543788a615ab0efd54c3b%2Fredhanded-0461.jpg&q=75"></div><p align="center"><em>A woman speaking while standing on a stage. She is standing in front of a screen that says: RHODA ROBERTS.</em></p>
 
 SBS 常駐長老羅伯茨於 2016 年因對表演藝術的卓越貢獻獲頒澳洲勳章。 Source: Supplied
 
@@ -1044,7 +1044,7 @@ SBS 常駐長老羅伯茨於 2016 年因對表演藝術的卓越貢獻獲頒澳�
 
 她亦製作每周一期的全國節目《Deadly Voices from the House》(2016)，並推動 2016 年 Songlines 計畫，該計畫用原住民藝術作品點亮了歌劇院的帆形結構，以 Badu Gili 投影。該計畫於 2018 年全國原住民及島民周 (NAIDOC) 前夕啟動，每天以原住民藝術作品點亮歌劇院東側的貝內隆帆形結構。
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/a6/fd/343f50be4ca8aa377243e3ef0d64/first-in-line-presenters.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A female news anchor in an orange-and-black blazer sits next to a male anchor in a suit. There's an Indigenous logo with "First in Line" written at the bottom, behind them.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fa6%2Ffd%2F343f50be4ca8aa377243e3ef0d64%2Ffirst-in-line-presenters.jpg&q=75"></div><p align="center"><em>A female news anchor in an orange-and-black blazer sits next to a male anchor in a suit. There's an Indigenous logo with "First in Line" written at the bottom, behind them.</em></p>
 
 羅伯茨（左）曾主持澳洲首個原住民時事節目《First in Line》。
 
@@ -1072,7 +1072,7 @@ SBS 常駐長老羅伯茨於 2016 年因對表演藝術的卓越貢獻獲頒澳�
 
 2012 年 12 月，羅伯茨與 Stan Grant 一同於烏魯魯主持歷史性的全國直播節目，協助 NITV 免費電視頻道正式啟播。她始終是一位講故事的人，近年亦以顧問發展總監身份參與 NITV 委製紀錄片《 The Colleano Heart 》。
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/cd/38/8175b2044cad825f7e76663a4a1a/rhoda-solo4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A woman smiling while sitting in the trunk of a tree as she poses for a photo.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fcd%2F38%2F8175b2044cad825f7e76663a4a1a%2Frhoda-solo4.jpg&q=75"></div><p align="center"><em>A woman smiling while sitting in the trunk of a tree as she poses for a photo.</em></p>
 
 羅伯茨是無數藝術家、演員、音樂人、製作人、記者及文化工作者的導師與朋友。 Source: Supplied
 
@@ -1094,7 +1094,7 @@ SBS 原住民事務總監、Guugu Yimithirr 及 Birri Gubba 女性 Tanya Denning
 
 羅伯茨經常提及 Lois，既回憶兩人深厚的情誼，亦述說失去她所帶來的長久傷痛。她在近期一次訪問中表示：「自她離開那天起，每晚睡前我都會想起她；每天醒來第一件事亦是想起她。所以，她將永遠保持年輕。」
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/50/80/ecc87aca4845b050754cd803e853/rhoda-lois.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A photograph featuring two people smiling.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F50%2F80%2Fecc87aca4845b050754cd803e853%2Frhoda-lois.jpg&q=75"></div><p align="center"><em>A photograph featuring two people smiling.</em></p>
 
 羅伯茨和她的雙胞胎姊妹 Lois (右)。 Source: Supplied
 
@@ -1276,7 +1276,7 @@ By Niv Sadrolodabaee
 
 一間電動貨車公司正在調查雪梨一宗充電站起火事件，建議客戶暫時不要使用旗下車輛。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/45/2e/f60c388e4983971b3e486b6915bb/ev-truck.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ev truck</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F45%2F2e%2Ff60c388e4983971b3e486b6915bb%2Fev-truck.png&q=75"></div><p align="center"><em>ev truck</em></p>
 
 Janus Electric 旗下的油改電貨車。 Credit: Janus Electric
 
@@ -1488,7 +1488,7 @@ Updated 28 December 2026 10:08 am
 
 新加坡國立保健集團 (NHG Health) 客戶關係管理系統，發現於今年 8 月及 9 月遭未經授權登入，約 110 萬名居民的個人資料被未經授權存取。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/05/68/ebbabaf4434d800d80ff4b12d5cf/pexels-shkrabaanthony-5475779.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F05%2F68%2Febbabaf4434d800d80ff4b12d5cf%2Fpexels-shkrabaanthony-5475779.jpg&q=75"></div>
 
 新加坡國立保健集團 (NHG Health) 客戶關係管理系統遭黑客三度非法入侵。 Credit: Pexels/Antoni Shkraba
 
@@ -1500,7 +1500,7 @@ Updated 25 December 2026 11:07 pm
 
 保健衛生部長王乙康在社交媒體上發文，訊息技術機構過去星期二 (12 月 22 日) 發現事件，相信是黑客利用外部廠商提供的顧客滿意度調查程式漏洞，入侵託管於外部雲端的客戶關係管理系統 (CRM)。
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/8d/4c/bf136cfe456790732f232213ef4b/20180612001349257843-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>SINGAPORE USA NORTH KOREA SUMMIT</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F8d%2F4c%2Fbf136cfe456790732f232213ef4b%2F20180612001349257843-original.jpg&q=75"></div><p align="center"><em>SINGAPORE USA NORTH KOREA SUMMIT</em></p>
 
 2018 年新加坡時任外長維文 (左) 在新加坡濱海藝術中心附近，與北韓領袖金正恩 (中) 及新加坡時任教育部長王乙康 (右) 合照。 Source: AAP / EPA
 
@@ -1516,7 +1516,7 @@ Updated 25 December 2026 11:07 pm
 
 新疆烏魯木齊確診三宗中東呼吸綜合症 (MERS) 個案，是十多年來再次出現相關感染。一名患者死亡，當局正調查感染源，三人均沒有已知接觸駱駝的紀錄。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/2e/74/8265629841b7b6f280dbb6a98c08/gettyimages-2163385253.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A colourised microscopic image showing clusters of red and turquoise virus particles against a pale background.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F2e%2F74%2F8265629841b7b6f280dbb6a98c08%2Fgettyimages-2163385253.jpg&q=75"></div><p align="center"><em>A colourised microscopic image showing clusters of red and turquoise virus particles against a pale background.</em></p>
 
 中東呼吸綜合症於 2012 年首次發現，全球大部份人類感染個案在沙特阿拉伯出現。 Source: Getty / BSIP/Universal Images Group
 
@@ -1534,7 +1534,7 @@ Published 24 December 2026 2:16 pm
 
 2015 年，一名從中東返回南韓的旅客，引發當地出現中東呼吸綜合症疫情，是中東以外最大規模。當年南韓及中國合共錄得 186 宗確診個案，造成 38 人死亡。
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/2e/e4/ac7853b2453f8cccf867174c7b04/gettyimages-2306883680.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A herd of two-humped Bactrian camels walking across an arid landscape dotted with sparse vegetation.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F2e%2Fe4%2Fac7853b2453f8cccf867174c7b04%2Fgettyimages-2306883680.jpg&q=75"></div><p align="center"><em>A herd of two-humped Bactrian camels walking across an arid landscape dotted with sparse vegetation.</em></p>
 
 單峰駱駝是人類感染中東呼吸綜合症的主要來源，而雙峰駱駝亦可能受病毒感染。 Source: Getty / Xinhua News Agency
 
@@ -1606,7 +1606,7 @@ Published 21 December 2026 4:59 pm
 
 澳洲近日多間企業受網絡攻擊事件，導致服務中斷，加上現金運送公司醞釀罷工，專家建議民眾預留一定數量實體現金。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/48/96/1aaef1244ab889aa5424fecfec27/gettyimages-827446462.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A stack of Australian one-dollar coins sits on an assortment of Australian banknotes.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F48%2F96%2F1aaef1244ab889aa5424fecfec27%2Fgettyimages-827446462.jpg&q=75"></div><p align="center"><em>A stack of Australian one-dollar coins sits on an assortment of Australian banknotes.</em></p>
 
 聖誕假期現金供應或受干擾，專家籲民眾預留現金。 Source: Getty / Bloomberg
 
@@ -1666,7 +1666,7 @@ Updated 21 December 2026 5:27 pm
 
 維州選舉創下歷史，一名年僅 19 歲大學生成功當選，成為澳洲聯邦或州議員中，歷來最年輕，亦標誌綠黨勢力進一步擴展至工薪階層聚居的地區。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/01/7b/395d40864e7d8f1778d729fff2a8/20261213186313748642-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A woman wearing a pink headscarf speaks to the media. There are two women in the background.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F01%2F7b%2F395d40864e7d8f1778d729fff2a8%2F20261213186313748642-original.jpg&q=75"></div><p align="center"><em>A woman wearing a pink headscarf speaks to the media. There are two women in the background.</em></p>
 
 綠黨的納西姆 (Maryam Nasim) 贏得 Broadmeadows 選區議席，成為澳洲聯邦或州議員中歷來最年輕。 Source: AAP / Jay Kogler
 
@@ -1688,7 +1688,7 @@ Published 14 December 2026 11:10 am
 
 在 Broadmeadows 長大的綠黨上議院議員格雷-巴貝里奧 (Anasina Gray-Barberio) 表示，納西姆創下的歷史勝利，反映多元文化社區的力量。
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/aa/29/eba0442e4199a5b4f430f3becdd2/20261213181987408592-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A woman in a pink headscarf speaks to the media at a press conference on a suburban street.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Faa%2F29%2Feba0442e4199a5b4f430f3becdd2%2F20261213181987408592-original.jpg&q=75"></div><p align="center"><em>A woman in a pink headscarf speaks to the media at a press conference on a suburban street.</em></p>
 
 納西姆 (Maryam Nasim) 表示，今次勝選向與她背景相似的年輕人證明，他們「理應在政壇佔一席位」。 Source: AAP / Jay Kogler
 
@@ -1720,7 +1720,7 @@ Published 14 December 2026 11:10 am
 
 聯邦政府於日前公布年中經濟及財政展望 (MYEFO) 報告，財政部文件確認政府早前預測，淨海外移民人數將由 2025-26 年度的 29 萬人，降至本財政年度的 24.5 萬人，而在 2027-28 年度移民人數會穩定在 22.5 萬人。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/fb/10/b7b284e348ad9ea09e74eb19a2d7/38f8bf64-142d-4fae-ac42-9ebd0c673a25.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Anthony Albanese slightly blurred as he speaks in front of a police logo. Immigration minister Tony Burke is in focus behind him.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Ffb%2F10%2Fb7b284e348ad9ea09e74eb19a2d7%2F38f8bf64-142d-4fae-ac42-9ebd0c673a25.jpg&q=75"></div><p align="center"><em>Anthony Albanese slightly blurred as he speaks in front of a police logo. Immigration minister Tony Burke is in focus behind him.</em></p>
 
 《年中經濟與財政展望》(MYEFO) 報告估計，本年度實施上調的簽證申請費用，將於五年內為政府額外帶來 53 億元的收益。 Source: AAP / Hilary Wardhaugh
 
@@ -1780,7 +1780,7 @@ SBSB 已就事件聯絡內政部，要求作出回應。
 
 中方公布對 49 個國家延長赴華免簽政策至 2028 年 12 月 31 日。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/d4/be/db393d4c4c5d81165200fce1d1fb/20250708177896157966-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>China Visa Free</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fd4%2Fbe%2Fdb393d4c4c5d81165200fce1d1fb%2F20250708177896157966-original.jpg&q=75"></div><p align="center"><em>China Visa Free</em></p>
 
 澳洲人自 2024 年中開始可免簽入境中國。 Source: AP / Andy Wong/AP/AAP Image
 
@@ -1804,7 +1804,7 @@ Published 2 December 2026 7:28 pm
 
 本地旅行社 Flight Centre 表示，正對與第三方訂房供應商的網絡事故作出調查。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/d7/70/1d13f03c47aab66cb30017e3f839/20250826113526941460-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>People walk past the glass-fronted entrance of a Flight Centre travel agency, with illuminated signage and holiday advertisements visible inside the store.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fd7%2F70%2F1d13f03c47aab66cb30017e3f839%2F20250826113526941460-original.jpg&q=75"></div><p align="center"><em>People walk past the glass-fronted entrance of a Flight Centre travel agency, with illuminated signage and holiday advertisements visible inside the store.</em></p>
 
 Flight Centre 是本地其中一間旅行社巨頭。 Source: AAP / Con Chronis
 
@@ -1834,7 +1834,7 @@ Flight Centre 表示，調查仍在進行，會聯絡受影響客戶。而已預
 
 Advance Diversity Services 將舉辦新移民資訊講座。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/drupal/yourlanguage/public/podcast_images/aged_pension.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Aged Pension</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2Fpodcast_images%2Faged_pension.jpg&q=75"></div><p align="center"><em>Aged Pension</em></p>
 
 講座將介紹申領養老金的手續、等待期、收入和資產測試、養老金金額是多少等。 Source: AAP
 
@@ -1850,7 +1850,7 @@ Published 6 November 2026 10:34 am
 
 *2026-11-04 17:00*
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/78/58/ea8451144c07b9329785ffd91d8b/whatsapp-image-2026-10-10-at-9-59-07-pm.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>WhatsApp Image 2026-10-10 at 9.59.07 PM.jpeg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F78%2F58%2Fea8451144c07b9329785ffd91d8b%2Fwhatsapp-image-2026-10-10-at-9-59-07-pm.jpeg&q=75"></div><p align="center"><em>WhatsApp Image 2026-10-10 at 9.59.07 PM.jpeg</em></p>
 
 刹境端毫 - 周曉瑩書法藝術展將於 11 月 14 日至 23 日在雪梨中華文化中心展出。 Credit: Celine Zhou
 
@@ -1860,7 +1860,7 @@ Published 4 November 2026 5:00 pm
 
 開幕日期： 11 月 14 日星期六上午 11 時 展覽地址： 雪梨中華文化中心 Chatswood Chinese Culture Centre GF Tower B, 799 Pacific Hwy Chatswood（Corner of Victoria Ave & Katherine St Chatswood） 展覽時間： 11 月 14 日星期六至 11 月 23 日星期一 10 AM - 1 PM; 1:30-4PM (星期日休息)
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/5f/62/682f54e647f09eccb7ff4d8b50d2/%E6%9B%B8%E6%B3%95-2026-11-04-16-22-19.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>書法 2026-11-04_16-22-19.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F5f%2F62%2F682f54e647f09eccb7ff4d8b50d2%2F%25E6%259B%25B8%25E6%25B3%2595-2026-11-04-16-22-19.jpg&q=75"></div><p align="center"><em>書法 2026-11-04_16-22-19.jpg</em></p>
 
 Credit: Celine Zhou
 
@@ -1870,7 +1870,7 @@ Credit: Celine Zhou
 
 今次書法展是她過去十餘年習書讀法的心得總結：「書法不僅是一門藝術，更是一種修持之道。是一種憑藉書法爲載體的安心之道」。
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/be/94/2f7be4d94f87b19fdc8addf927f5/%E4%BD%9C%E8%80%85-2026-11-04-16-20-09.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>作者 2026-11-04_16-20-09.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fbe%2F94%2F2f7be4d94f87b19fdc8addf927f5%2F%25E4%25BD%259C%25E8%2580%2585-2026-11-04-16-20-09.jpg&q=75"></div><p align="center"><em>作者 2026-11-04_16-20-09.jpg</em></p>
 
 Credit: Celine Zhou
 
@@ -1882,7 +1882,7 @@ Credit: Celine Zhou
 
 Get the latest Australian news and information in 65 languages
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/ed/ec/c336addd4d5f8357d46de9fe9213/whatsapp-image-2026-10-12-at-7-34-09-pm.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>WhatsApp Image 2026-10-12 at 7.34.09 PM.jpeg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fed%2Fec%2Fc336addd4d5f8357d46de9fe9213%2Fwhatsapp-image-2026-10-12-at-7-34-09-pm.jpeg&q=75"></div><p align="center"><em>WhatsApp Image 2026-10-12 at 7.34.09 PM.jpeg</em></p>
 
 維省新生會每年會舉辦一次【防患於未然 . 慢性疾病資訊日】活動。 Credit: Chinese Cancer and Chronic Illness Society of Victoria (CCCIS)
 
@@ -1896,7 +1896,7 @@ Presented by Aaron Wan
 
 參與者可以在本年的活動認識常見的慢性疾病，聆聽專業講者分享，費用全免。
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/44/65/d7756e7240a192a960d51cc0bd6d/final-cccis-2026-chronic-illnesses-awareness-day-poster.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>final CCCIS 2026 Chronic Illnesses Awareness Day Poster.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F44%2F65%2Fd7756e7240a192a960d51cc0bd6d%2Ffinal-cccis-2026-chronic-illnesses-awareness-day-poster.jpg&q=75"></div><p align="center"><em>final CCCIS 2026 Chronic Illnesses Awareness Day Poster.jpg</em></p>
 
 【防患於未然 慢性疾病資訊日 2026】海報。 Credit: Chinese Cancer and Chronic Illness Society of Victoria (CCCIS)
 
@@ -1906,7 +1906,7 @@ Presented by Aaron Wan
 
 講者包括: Dr. (Larry) Hin Lai 黎獻醫生 — 胃癌知多啲 Dr. (William) Ka Wah Lee李家驊醫生 — 常見的甲狀腺問題
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/15/97/250f8f7644339f2cffea6c6d03d8/whatsapp-image-2026-10-12-at-7-40-40-pm.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>WhatsApp Image 2026-10-12 at 7.40.40 PM.jpeg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F15%2F97%2F250f8f7644339f2cffea6c6d03d8%2Fwhatsapp-image-2026-10-12-at-7-40-40-pm.jpeg&q=75"></div><p align="center"><em>WhatsApp Image 2026-10-12 at 7.40.40 PM.jpeg</em></p>
 
 【防患於未然 . 慢性疾病資訊日】獲不少市民捧場。 Credit: Chinese Cancer and Chronic Illness Society of Victoria (CCCIS)
 
@@ -1924,7 +1924,7 @@ Presented by Aaron Wan
 
 新州當局向一名美容師發出公開警告，禁止提供任何美容治療及操作，指顧客或有感染愛滋病毒、乙型肝炎及丙型肝炎的風險。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/drupal/yourlanguage/public/podcast_images/cosmetic_surgery_cosmetic_surgery_._can_be_risky_business_aap.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Cosmetic surgery</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2Fpodcast_images%2Fcosmetic_surgery_cosmetic_surgery_._can_be_risky_business_aap.jpg&q=75"></div><p align="center"><em>Cosmetic surgery</em></p>
 
 當局就一名美容師無牌執業發出公開警告。 Source: AAP
 
@@ -1970,7 +1970,7 @@ Updated 8 October 2026 6:24 pm
 
 更生會 (CanRevive) 將舉辦多項活動，支援華裔癌症患者及家人。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/drupal/yourlanguage/public/podcast_images/cancer_1_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Cancer death</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2Fpodcast_images%2Fcancer_1_0.jpg&q=75"></div><p align="center"><em>Cancer death</em></p>
 
 更生會舉行「面對癌症」資訊講座。 Credit: Tech Explorist
 
@@ -1984,7 +1984,7 @@ Nelune 綜合癌症中心不但提供講座場地，更安排該中心內的多�
 
 以上活動費用全免，並備有茶點招待; 現場提供普通話/廣東話傳譯服務。參加者必須預先報名及登記，報名及查詢：
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/bd/da/37b817c8489e9b2874eec30fce28/c-20261007-living-with-cancer-nelune-2026-poster.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>C-20261007 Living with Cancer Nelune 2026 poster.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fbd%2Fda%2F37b817c8489e9b2874eec30fce28%2Fc-20261007-living-with-cancer-nelune-2026-poster.png&q=75"></div><p align="center"><em>C-20261007 Living with Cancer Nelune 2026 poster.png</em></p>
 
 更生會雪梨總會將於10月6日（星期二） 舉辦「肺癌支援小組——同行不孤單：春日綠道同行」，邀請肺癌患者、照顧者及家人走出戶外，一起享受悉尼春日的陽光與自然景色。
 
@@ -1996,7 +1996,7 @@ Nelune 綜合癌症中心不但提供講座場地，更安排該中心內的多�
 
 活動最後將安排野餐聚會，讓大家享受春日悠閒時光。野餐後，參加者可以選擇乘坐輕軌返回中央火車站，或由組員陪同繼續沿綠道步行，按自己的體力及需要參與。
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/06/eb/33cf6eb94dc8a276945bdbebe92d/c-20261006-lung-support-group-outing-06-oct.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>C-20261006 Lung Support Group Outing 06 Oct.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F06%2Feb%2F33cf6eb94dc8a276945bdbebe92d%2Fc-20261006-lung-support-group-outing-06-oct.png&q=75"></div><p align="center"><em>C-20261006 Lung Support Group Outing 06 Oct.png</em></p>
 
 更生會誠意邀請肺癌患者、照顧者及家人參加，一起走出戶外，呼吸新鮮空氣，在春日陽光下放鬆身心。有時候，康復之路不一定是一個人走；有人同行、有人聆聽、有人分享，每一步都可以多一份支持與希望。
 
@@ -2006,7 +2006,7 @@ Nelune 綜合癌症中心不但提供講座場地，更安排該中心內的多�
 
 活動歡迎確診癌症兩年內的患者、照顧者及家人參加，費用全免。
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/86/52/6d8ce0f34f6ea7ce28736ec651f9/southern-sydney-living-with-cancer-program-2026.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Southern Sydney - Living with Cancer Program 2026.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F86%2F52%2F6d8ce0f34f6ea7ce28736ec651f9%2Fsouthern-sydney-living-with-cancer-program-2026.jpg&q=75"></div><p align="center"><em>Southern Sydney - Living with Cancer Program 2026.jpg</em></p>
 
 參加者必須預先報名，名額有限，額滿即止。如欲了解更多活動詳情，歡迎聯絡更生會南雪梨服務中心。
 
@@ -2018,7 +2018,7 @@ Nelune 綜合癌症中心不但提供講座場地，更安排該中心內的多�
 
 雪梨南區將舉辦移民資訊日，多個政府部門和社區服務機構參與。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/b1/11/37740a4141ccb64ad75dc7a808b1/tc-podcast-thumbnail-sbs-logo-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>TC Podcast thumbnail sbs logo (1).png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fb1%2F11%2F37740a4141ccb64ad75dc7a808b1%2Ftc-podcast-thumbnail-sbs-logo-1.png&q=75"></div><p align="center"><em>TC Podcast thumbnail sbs logo (1).png</em></p>
 
 2026 移民資訊日將於 10 月 7 日在 Rockdale 舉行。 Credit: Bayside Council
 
@@ -2038,7 +2038,7 @@ Published 23 September 2026 5:36 pm
 
 Advance Diversity Services 舉辦入籍須知專題講座，協助新移民了解如何申請成為澳洲公民。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/drupal/yourlanguage/public/podcast_images/australian_citizenship_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Australian citizenship</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2Fpodcast_images%2Faustralian_citizenship_0.jpg&q=75"></div><p align="center"><em>Australian citizenship</em></p>
 
 雪梨南區 Advance Diversity Service 舉辦免費「入籍須知」講座。 Source: AAP
 
@@ -2068,7 +2068,7 @@ Suite 231 Level 3, Building 2, 7-11 The Avenue, Hurstville
 
 2026年天恩繽紛同樂日邀請雪梨華人一同品嚐美食、享受音樂、參與精彩活動，並結識更多新朋友。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/a5/d4/80d32cdc43cb99fd438bee381ee3/image001.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fa5%2Fd4%2F80d32cdc43cb99fd438bee381ee3%2Fimage001.jpg&q=75"></div>
 
 Published 1 September 2026 12:36 pm
 
@@ -2076,7 +2076,7 @@ Published 1 September 2026 12:36 pm
 
 🍢 美食雲集 ｜特色小吃攤位齊聚一堂，各式美味讓您大飽口福！ 🎈 兒童活動 ｜有趣的兒童活動，讓小朋友盡情放電，大人也能輕鬆投入歡樂時光。 🎶 音樂表演 ｜精彩音樂演出輪番登場，在輕鬆愉快的氛圍中與大家同樂。 🚐 神秘車輛限時打卡 ｜神秘車輛登場，記得帶上手機，限時打卡。 🤝 社區服務攤位 ｜了解各類社區資源及實用資訊，包括：新州消防廳、華人服務社、康恩關懷中心、NDIS服務。 ☕ 新朋友專享免費咖啡 ｜首次到訪天恩華人長老會的朋友，可免費獲贈香濃咖啡一杯！
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/a5/d4/80d32cdc43cb99fd438bee381ee3/image001.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fa5%2Fd4%2F80d32cdc43cb99fd438bee381ee3%2Fimage001.jpg&q=75"></div>
 
 📅 日期： 2026年9月5日（星期六） ⏰時間 ：上午10點半至下午2點半 📍 地點： 天恩華人長老會 GracePoint Chinese Presbyterian Church 🏠 地址： 36–40 James Street, Lidcombe, NSW 🚆 交通： 從 Lidcombe 火車站（Railway Street 出口）步行約 10 分鐘即可到達
 

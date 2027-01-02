@@ -68,7 +68,7 @@
 
 据伊朗议会议长穆罕默德·巴吉尔·卡利巴夫认为，华盛顿对哈瓦那发动军事行动，目的是转移对与伊朗冲突中失败的注意力。土耳其“Anadolu”刊物报道了这一消息。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/30/ee930523b3402da54906bc72ba15c31e_low.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F30%2Fee930523b3402da54906bc72ba15c31e_low.jpg&q=75"></div>
 
 
 ---
@@ -77,8 +77,6 @@
 *2026-12-30 11:56｜Sherzod Isayev*
 
 俄罗斯总统谴责美国对古巴的军事行动，再次确认支持迪亚斯-卡内尔政府。此外，莫斯科指责华盛顿试图改变古巴政权，Euronews报道。
-
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/30/ee930523b3402da54906bc72ba15c31e_low.jpg?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -208,7 +206,7 @@
 
 印度煤矿爆炸后失踪矿工中陷入绝望的家属12月21日因对因洪水而中断的搜寻工作表示不满，冲破封锁救援地点的障碍物，并与警方发生冲突。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/08/f5a234dad893d12bbb07f1462c50bb93_low.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F08%2Ff5a234dad893d12bbb07f1462c50bb93_low.png&q=75"></div>
 
 巴基斯坦指责印度情报部门对俾路支省金矿和铜矿的袭击负责。
 
@@ -252,7 +250,7 @@
 
 在国际舞台上，对美国打击的反应各不相同。一些国家谴责这一举措，另一些则表示支持。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/30/ee930523b3402da54906bc72ba15c31e_low.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F30%2Fee930523b3402da54906bc72ba15c31e_low.jpg&q=75"></div>
 
 
 ---
@@ -264,14 +262,6 @@
 
 
 ---
-### 俄罗斯空军基地遭到大规模袭击
-
-*2025-06-02 08:30｜Sherzod Isayev*
-
-6月1日夜间，俄罗斯战略航空兵的“奥列尼亚”（摩尔曼斯克州）、“别拉亚”（伊尔库茨克州）、“伊万诺沃”和“佳吉列沃”（梁赞）机场遭到大规模无人机袭击。据英国广播公司（BBC）乌克兰新闻社消息人士称，这是乌克兰安全部队（SFU）代号“Pautina”的特别行动，据初步统计，此次行动给俄罗斯造成了约20亿美元的损失。
-
-
----
 ### 中国正在限制人文科学和创意艺术项目
 
 *2026-12-29 01:00｜Sherzod Isayev*
@@ -280,11 +270,19 @@
 
 
 ---
+### 俄罗斯空军基地遭到大规模袭击
+
+*2025-06-02 08:30｜Sherzod Isayev*
+
+6月1日夜间，俄罗斯战略航空兵的“奥列尼亚”（摩尔曼斯克州）、“别拉亚”（伊尔库茨克州）、“伊万诺沃”和“佳吉列沃”（梁赞）机场遭到大规模无人机袭击。据英国广播公司（BBC）乌克兰新闻社消息人士称，这是乌克兰安全部队（SFU）代号“Pautina”的特别行动，据初步统计，此次行动给俄罗斯造成了约20亿美元的损失。
+
+
+---
 ### 视频
 
 *2026-09-06*
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/25/54780cbd3aa19b009a35ff7c1faa30e0_low.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F25%2F54780cbd3aa19b009a35ff7c1faa30e0_low.jpg&q=75"></div>
 
 
 ---
@@ -294,7 +292,7 @@
 
 沙夫卡特·米尔济约耶夫向首任总统塑像敬献了花圈。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2025/02/03/08/55/2FQPHJ480vIWGJJvbip8eGNCPs5J29ZK_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>每周摘要</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F02%2F03%2F08%2F55%2F2FQPHJ480vIWGJJvbip8eGNCPs5J29ZK_low.jpg&q=75"></div><p align="center"><em>每周摘要</em></p>
 
 
 ---
@@ -304,7 +302,7 @@
 
 独立为乌兹别克斯坦科学家融入世界科学、与外国科研中心建立联系、参与国际科研项目开辟了广阔的机遇。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/10/25/15/53/oZI6JkhCeqG1DFzdbtsh6J13iFHCXQcq_low.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F25%2F15%2F53%2FoZI6JkhCeqG1DFzdbtsh6J13iFHCXQcq_low.jpg&q=75"></div>
 
 在日内瓦联合国总部，中亚的科学和精神遗产得到了展示。
 

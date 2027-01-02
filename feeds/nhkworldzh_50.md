@@ -14,6 +14,7 @@
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
 ---
 ### 东京涩谷一珠宝店元旦遭到抢劫
 
@@ -30,6 +31,7 @@
 东京警视厅已将此事件作为抢劫案侦办，并正在追查两人的行踪，锁定哪些商品遭到了抢劫。
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 
 ---
 ### 能登半岛地震3年祭悼念仪式在石川县轮岛市举行
@@ -48,6 +50,7 @@
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
 ---
 ### 高市首相发表新年感言
 
@@ -64,6 +67,7 @@
 高市立下新年誓言，她表示“将不断‘决断、挑战、执行’，‘把日本列岛建设得更加富强’，把国民的不安转化为对未来的希望。”
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 
 ---
 ### 秋田县年末民俗活动“男鹿生剥鬼”夜访
@@ -84,6 +88,7 @@
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
 ---
 ### 能登半岛地震过去三年 共造成770人死亡
 
@@ -96,6 +101,7 @@
 医疗和福利等生活必要领域人手匮乏的情况十分严峻，如何恢复生活、重建生计成为当地所面临的课题。
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 
 ---
 ### 特朗普签署禁止中国等汽车进入美国市场的法案
@@ -112,6 +118,7 @@
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
 ---
 ### 古巴国家主席就美国的军事打击表示“绝不会投降”
 
@@ -120,6 +127,7 @@
 关于美国对古巴发动的军事打击，古巴国家主席迪亚斯-卡内尔表示“绝不会投降”，强调了不会屈服于压力的姿态。 12月30日，迪亚斯-卡内尔在当地一档广播节目中就美国的袭击表示：“任何侵略都不可能使我们分裂。恰恰相反，这种侵略行为反而使我们更加团结，大大激发了古巴人民的反帝国主义情绪。” 迪亚斯-卡内尔还表示：“我们绝不会投降，因为那将背叛所有为争取独立和主权、捍卫革命及其成果而奋斗的先辈。”他以此强调，古巴不会屈服于美国的压力。 另一方面，美国11月举行了中期选举，从1月3日起，民主党将在国会参众两院占据多数席位。在此之前，国会内部反对美国对古巴发动袭击的动向日趋活跃。 预计民主党方面将采取限制相关军事行动预算的举措，特朗普总统可能会面临美国国内的反对压力。
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 
 ---
 ### 美国逾150名国际法专家联名发表声明：对古巴动武于法无据
@@ -136,6 +144,7 @@
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
 ---
 ### 俄著名花滑教练塔拉索娃去世 曾执教荒川静香和浅田真央
 
@@ -150,6 +159,7 @@
 塔拉索娃还曾执教在2006年都灵冬奥会上为日本赢得了首枚金牌的荒川静香和在2010年温哥华冬奥会上获得银牌的浅田真央。
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 
 ---
 ### 美国防部称中国军队或在大幅提高涉台登陆能力
@@ -168,6 +178,7 @@
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
 ---
 ### 东京证券交易所举行年终闭市仪式“大纳会”
 
@@ -185,6 +196,7 @@
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
 ---
 ### 元旦起北日本或出现暴风雪
 
@@ -200,6 +212,7 @@
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
 ---
 ### 安理会召开紧急会议就美国袭击古巴展开讨论
 
@@ -208,6 +221,7 @@
 鉴于美国对古巴发动了军事攻击，联合国安理会12月29日召开紧急会议进行了讨论。 会议伊始，联合国秘书长古特雷斯表示：“《联合国宪章》有明确规定。对于任何国家的领土完整或政治独立，禁止以武力威胁或行使武力。” 各国代表也纷纷发声，谴责美国的行为违反国际法，并表达了关切。其中，中国常驻联合国代表傅聪表示：“中方敦促美方正视国际社会的强烈呼声，立即停止对古巴的军事行动。” 另一方面，美国常驻联合国代表华尔兹称，古巴是“日益加剧且具有攻击性的军事威胁”。他还表示，要解除对古巴的经济制裁，古巴必须满足释放政治犯以及举行自由公正的选举等四项条件。 对此，古巴常驻联合国代表索韦龙表示：“古巴既没有获取也没有研发用于攻击美国领土的武器。”他还强调：“美国实施侵略行为而不受任何惩罚会损害联合国的公信力、合法性以及联合国创立时所确立的原则，对此，我们绝不能允许。”
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 
 ---
 ### 亚欧多地举行示威活动抗议美国袭击古巴
@@ -218,6 +232,7 @@
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
 ---
 ### 波兰总理谴责俄罗斯企图破坏北约的团结
 
@@ -226,6 +241,7 @@
 针对俄罗斯无人机和导弹接连侵入北约（NATO）成员国领空等的问题，波兰总理谴责俄罗斯企图破坏北约的团结。 在北约成员国，12月23日，一枚俄罗斯巡航导弹侵入芬兰领空，被芬兰空军击落；12月26日，又有一架无人机坠落在波兰东南部。 俄罗斯总统普京28日称，俄罗斯的无人机已按指令摧毁了乌克兰西部地区的军事目标，绝不可能进入波兰领空。 对此，波兰总理图斯克29日展示了据称为该无人机零部件的照片，并表示将向俄方发送证据，让他们没有怀疑的余地。 另一方面，关于侵入芬兰领空的巡航导弹，普京事后致电芬兰总统，承认了侵入的事实，并解释称是“技术故障”所致。 针对两种不同的应对方式，图斯克表达了不满，称波兰“受到了不利对待”，并谴责道：“这是针对不同成员国采取区别对待、企图分裂北约的危险行径。”
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 
 ---
 ### 日本新任驻俄大使宇山秀树与俄副外长会谈
@@ -236,6 +252,7 @@
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
 ---
 ### 以哈冲突以来加沙地带死亡人数已超7.5万人
 
@@ -244,6 +261,7 @@
 加沙地带有关部门发布消息称，自以色列与伊斯兰组织哈马斯2023年爆发武装冲突以来，当地的死亡人数已达7万5002人。尽管以色列与哈马斯之间的停火协议于2025年10月生效，但之后以军以哈马斯违反了停火协议为由仍在对加沙地带进行间断性的军事打击。 据估计，在加沙地带，约有占总人口65%的140万人仍生活在帐篷等临时居所之中。进入2026年12月以来，严寒和降雨令加沙地带居民的生活雪上加霜，据当地有关部门发布的消息，截至目前已有5名幼童因严寒而死亡，至少2万个帐篷被淹。 联合国指出，对加沙的人道主义援助需要40亿美元，从而呼吁国际社会提供资金援助。联合国还要求以色列等当事方不要妨碍向加沙地带运送救援物资。
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 
 ---
 ### 日外相就古巴问题呼吁通过外交手段尽早缓和紧张局势
@@ -254,6 +272,7 @@
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
 ---
 ### 美国对古巴境内目标实施军事打击 古巴宣布与美断交
 
@@ -262,6 +281,7 @@
 美国特朗普政府对加勒比海沿岸社会主义国家古巴境内的军事设施等目标进行了军事打击。特朗普声称，古巴拥有攻击型无人机等武器，对美国领土构成了直接威胁。 美国总统特朗普于日本时间12月28日傍晚通过社交媒体发布消息称，美方对位于古巴哈瓦那港的军事设施及海军的造船厂实施了军事打击。特朗普又于日本时间29日零时前在佛罗里达州举行了新闻发布会。关于对古巴实施军事打击的理由，特朗普指出，古巴秘密地持有了攻击型无人机、导弹、鱼雷等武器，并强调“这并非是理论上的威胁，而是对我国领土的直接威胁”。 古巴对美方表示强烈抗议。古巴外交部28日通过社交媒体谴责称：“美国的攻击是毫无正当理由的侵略行径，公然违反了国际法及联合国宪章。”此外，古巴外交部长罗德里格斯召开记者会，宣布与美国断绝外交关系。 特朗普警告称，如果与古巴的后续磋商未能令美方满意，美方将采取进一步行动。两国之间的紧张局势仍在持续。
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 
 ---
 ### 日本政府“GSS”遭非法访问或已致约6.1万份个人信息泄露
@@ -280,6 +300,7 @@
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
 ---
 ### 相模原智障者福利院惨杀案死刑犯等二人被执行死刑
 
@@ -288,6 +309,7 @@
 12月28日上午，在2016年神奈川县相模原市一家智障者福利院19名入住者惨遭杀害一案中因杀人罪等被判死刑的植松圣被执行死刑。当天还有另外一名死刑犯也被执行死刑。 此次被执行死刑的二人为现年36岁的植松圣和73岁的西山省三。 植松圣被控2016年在相模原市的智障者福利院“津久井山百合园”杀害19名入住者而犯有杀人罪等，在一审中被横滨地方法院判处死刑。虽然其辩护律师提出了上诉，但被植松本人撤回，死刑判决由此确定。 另一名死刑犯西山省三曾因在一起抢劫杀人案中被判处无期徒刑并服刑，1992年，在假释期间，他在广岛县福山市杀害了一名87岁女性，并抢走存折等财物。西山因此被控犯有抢劫杀人罪等，并于2007年确定了死刑判决。 本次是高市内阁启动以来第二次执行死刑，上一次是2026年8月。
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 
 ---
 ### 日本三井住友金融集团拟收购印度大型银行Yes Bank
@@ -303,6 +325,7 @@
 Yes Bank在与印度国内中坚企业及中小企业等的交易方面占据优势，三井住友金融集团有意通过收购该银行满足当地企业旺盛的资金需求，同时也为有意拓展印度市场的日本企业提供支持。
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 
 ---
 ### 文部科学大臣关芳弘向高市首相提交辞呈被受理
@@ -321,6 +344,7 @@ Yes Bank在与印度国内中坚企业及中小企业等的交易方面占据优
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
 ---
 ### 芬兰称领空内被击落的巡航导弹为俄罗斯导弹
 
@@ -336,6 +360,7 @@ Yes Bank在与印度国内中坚企业及中小企业等的交易方面占据优
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
 ---
 ### 曾我Hitomi在被朝方绑架的母亲Miyoshi95岁寿辰之际呼吁尽快让全体受害者回国
 
@@ -345,6 +370,7 @@ Yes Bank在与印度国内中坚企业及中小企业等的交易方面占据优
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
 ---
 ### 以军称击毙藏匿于贝鲁特近郊的真主党军事部门最高领导人
 
@@ -353,6 +379,7 @@ Yes Bank在与印度国内中坚企业及中小企业等的交易方面占据优
 以色列军方12月27日宣布，前一天对地处黎巴嫩首都贝鲁特近郊的真主党的一处藏身地点发动了袭击，击毙了真主党军事部门的最高领导人。 以方指出，之所以击毙这名真主党军事部门领导人是由于其主导了加强真主党战斗力等方面的工作，对以方构成了迫在眉睫的威胁。 真主党方面也证实该领导人在以军袭击中身亡，并谴责以方实施了“卑劣的袭击”。 据观察，这是自以色列新一届政府10日成立以来，以军首次在贝鲁特近郊针对真主党高层发动袭击。当地媒体援引军方高官的话报道称，真主党及其后盾伊朗有可能针对以方采取报复行动，以军目前正严阵以待。 以色列与真主党之间的停战协议于今年6月生效，但之后以军仍以自卫为由驻扎在黎巴嫩南部。以方表示，今后将继续通过军事行动来消除安全方面的威胁。
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 
 ---
 ### 埼玉县的动物园举行马与羊的生肖交接仪式
@@ -371,6 +398,7 @@ Yes Bank在与印度国内中坚企业及中小企业等的交易方面占据优
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
 ---
 ### 日本海一侧降大雪 需注意交通状况
 
@@ -379,6 +407,7 @@ Yes Bank在与印度国内中坚企业及中小企业等的交易方面占据优
 受上空强冷空气影响，日本北陆地区和岐阜县等地降雪增强。虽然大雪峰值期已过，但截至12月27日晚间，西日本至东日本的日本海一侧局部地区雪势仍有可能增强。 预计截至28日中午的24小时里，以沿山地带为主，各地最大降雪量如下：北陆地区50厘米，岐阜县40厘米。 从近畿北部到新潟县一带，受造成局地大雪的“日本海极地气团辐合带（JPCZ）”影响，积雪或在短时间内迅速增加。 日本气象厅呼吁民众警惕车辆被困等大雪对交通造成的影响，并充分注意电线和树木上的积雪导致停电，以及雪崩。请及时确认最新天气信息和交通信息。
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 
 ---
 ### 泽连斯基称俄正准备对乌发动新一轮大规模袭击
@@ -393,6 +422,7 @@ Yes Bank在与印度国内中坚企业及中小企业等的交易方面占据优
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
 ---
 ### 最后一艘西伯利亚被扣留人员接运船返回日本70周年
 
@@ -401,6 +431,7 @@ Yes Bank在与印度国内中坚企业及中小企业等的交易方面占据优
 70年前的12月26日，最后一艘西伯利亚被扣留人员接运船回到日本。当年，许多日本人被扣留在前苏联等地，在极其寒冷的环境下被迫从事强制劳动，这被称为“西伯利亚扣留”。26日，调查这段历史的民间团体在东京都千代田区举办活动，就查明“西伯利亚扣留”的真实情况等至今仍未解决的问题展开讨论。约200人参加了活动，其中包括曾经被扣留的幸存者以及死者遗属。 男中音歌手古川精一的舅舅在“西伯利亚扣留”期间去世。活动中，他演唱了当年在被扣留者中传唱的歌曲《异国之丘》。 在其后举行的座谈会上，古关Mariko讲述了70年前的12月26日与父亲时隔11年重逢时的情景。她说：“姐姐们扑到父亲身上，哭了起来，而我看到父亲虚弱得判若两人的模样，反而震惊得流不出眼泪。” 据日本厚生劳动省统计，在西伯利亚等地被扣留期间遇难的人数估计约为5万5000人，但具体人数以及受害情况的全貌至今尚不清楚。此外，截至目前，收集到的遗骨仅为2万264人份。
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 
 ---
 ### 大雪影响导致众多乘客等滞留北海道新千岁机场
@@ -419,6 +450,7 @@ Yes Bank在与印度国内中坚企业及中小企业等的交易方面占据优
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
 ---
 ### 日美两国正在协调以促成富士山与美国雷尼尔山所在公园结为首个姊妹国家公园
 
@@ -433,6 +465,7 @@ Yes Bank在与印度国内中坚企业及中小企业等的交易方面占据优
 据相关人士透露，两国为敲定协议文件目前正在继续磋商，并正在进行协调，以便最快于2027年夏季在日本国内举行纪念仪式。
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 
 ---
 ### 本田希望在电动车电池领域探讨与日产开展合作
@@ -455,6 +488,7 @@ Yes Bank在与印度国内中坚企业及中小企业等的交易方面占据优
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
 ---
 ### 俄乌圣诞临时停火结束 基辅再遭弹道导弹袭击
 
@@ -469,6 +503,7 @@ Yes Bank在与印度国内中坚企业及中小企业等的交易方面占据优
 在为时48小时的停火期间，俄乌双方虽相互指责对方违反停火协议，但两国首脑均表示，停火总体上得到了维持。
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 
 ---
 ### 日本海一侧风雪交加 气象厅呼吁防范各种影响
@@ -489,6 +524,7 @@ Yes Bank在与印度国内中坚企业及中小企业等的交易方面占据优
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
 ---
 ### “北海道及三陆近海后发地震注意信息”防灾呼吁期结束 仍需做好日常防范
 
@@ -504,6 +540,7 @@ Yes Bank在与印度国内中坚企业及中小企业等的交易方面占据优
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
 ---
 ### 外國旅客免稅制度變更 ①新制度簡介
 
@@ -516,6 +553,7 @@ Yes Bank在与印度国内中坚企业及中小企业等的交易方面占据优
 下一篇將介紹為什麼要採取「退款制」的方式。（截至2026年11月11日的資訊）
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 
 ---
 ### 外國旅客免稅制度變更 ②制度變更原因
@@ -530,6 +568,7 @@ Yes Bank在与印度国内中坚企业及中小企业等的交易方面占据优
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
 ---
 ### 外國旅客免稅制度變更 ③在機場等處辦理的手續
 
@@ -542,6 +581,7 @@ Yes Bank在与印度国内中坚企业及中小企业等的交易方面占据优
 下一篇將介紹申請退稅時不能忘記的注意事項。（截至2026年11月13日的資訊）
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 
 ---
 ### 外國旅客免稅制度變更 ④其他注意事項
@@ -556,6 +596,7 @@ Yes Bank在与印度国内中坚企业及中小企业等的交易方面占据优
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
 ---
 ### 寒冬來臨！預防火災基礎知識 ①取暖設備的檢查要點
 
@@ -564,6 +605,7 @@ Yes Bank在与印度国内中坚企业及中小企业等的交易方面占据优
 空氣乾燥的這一時期很容易發生火災。很多火災是由取暖設備等家電所引起的，有時還會導致危及生命的重大事故。本系列介紹如何預防家電起火、引發火災。本篇談談使用取暖設備前需要注意的事項。 隨著寒冬來臨，相信有不少人會把收起來的暖爐等取暖設備拿出來使用。不過，如果長時間沒使用的話，有些事項需要多加注意，因為器具老化或是積有灰塵都可能引發火災。過去曾發生過電源線或內部線路斷裂導致異常發熱、引發火災的事故。 開始使用之前，請務必檢查取暖設備是否出現異常。此外，還要注意檢查插座或進氣口是否積有灰塵，插頭是否鬆動，以及是否使用了正確的燃料等。（截至2026年12月7日的資訊）
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 
 ---
 ### 寒冬來臨！預防火災基礎知識 ②取暖設備使用注意事項
@@ -574,6 +616,7 @@ Yes Bank在与印度国内中坚企业及中小企业等的交易方面占据优
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
 ---
 ### 寒冬來臨！預防火災基礎知識 ③不按指定目的使用取暖設備的風險
 
@@ -582,6 +625,7 @@ Yes Bank在与印度国内中坚企业及中小企业等的交易方面占据优
 空氣乾燥的這一時期很容易發生火災。很多火災是由取暖設備等家電所引起的，有時還會導致危及生命的重大事故。本系列介紹如何預防家電起火、引發火災。本篇談談將取暖設備用於取暖以外其他目的時所帶來的風險。 在現在這個季節，遇到下雨、下雪天氣或陽光較弱的日子，大家可能會在室內晾曬衣物。但是，請不要把取暖設備作為烘乾機拿來烘乾衣物。晾在取暖設備旁邊的衣物有可能因接觸到取暖設備而起火；掛在取暖設備上方的衣物烘乾之後重量變輕，有可能掉落到取暖器上，從而引發火災 。 據日本「製品評價技術基盤機構（NITE）」針對電暖器、電暖風扇、煤油暖爐及煤油暖風扇事故進行的調查顯示，在2021年至2025年的五年間，由於衣物等可燃物品接觸取暖設備而引發火災的事故，至少收到33起報告，其中3人死亡。NITE呼籲民眾，務必遵守使用說明書中記載的注意事項，安全使用取暖設備。（截至2026年12月9日的資訊）
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 
 ---
 ### 寒冬來臨！預防火災基礎知識 ④插座超載火災有增加傾向
@@ -592,6 +636,7 @@ Yes Bank在与印度国内中坚企业及中小企业等的交易方面占据优
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
 ---
 ### 寒冬來臨！預防火災基礎知識 ⑤初期應變措施
 
@@ -600,6 +645,7 @@ Yes Bank在与印度国内中坚企业及中小企业等的交易方面占据优
 空氣乾燥的這一時期很容易發生火災。很多火災是由取暖設備等家電所引起的，有時還會導致危及生命的重大事故。本系列介紹如何預防家電起火、引發火災。最後一篇談談起火時應採取的初期應變措施。 如果取暖設備或電器的電線等剛起火，煙霧不多，並且能夠確保自身安全，那麼可以使用滅火器滅火。首先拔掉安全插梢，將噴管對準燃燒物，然後握住手柄，噴射滅火劑。但是，如果火勢已大到觸及天花板的程度，就應立即停止滅火，迅速逃離現場。 撥打119即可呼叫消防車。接通後，接線員會詢問「是火災還是急救」，此時應回答「火災」，然後按照對方的提問，告知事發地點、姓名等資訊。日本全國許多消防總部都已導入透過電話口譯中心進行的三方同聲傳譯服務，或者是多語言語音翻譯App。即使不懂日語，也不要猶豫，請立即撥打119。（截至2026年12月11日的資訊）
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 
 ---
 ### 宮城縣國際化協會 以多語言呼籲外國人留意後續地震
@@ -613,6 +659,7 @@ Yes Bank在与印度国内中坚企业及中小企业等的交易方面占据优
 宮城縣國際化協會的統籌經理大泉貴廣表示：「有許多外國人居住在宮城縣，但很多人是在東日本大地震後才來到日本的，我覺得他們無法想像大地震或海嘯的樣子。為了守護自己的生命安全，這是非常重要的資訊，所以用各種方式進行提醒。」
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 
 ---
 ### 中國於台灣東部海域再次進行執法行動
@@ -633,6 +680,7 @@ Yes Bank在与印度国内中坚企业及中小企业等的交易方面占据优
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
 ---
 ### 日本制定新版《關於強化海上保安能力方針》
 
@@ -649,6 +697,7 @@ Yes Bank在与印度国内中坚企业及中小企业等的交易方面占据优
 此外，政府還打算利用12月投入使用的首艘專門從事國際業務的巡邏船「Fuji」號，加強與其他國家的合作。
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 
 ---
 ### 鳥取縣若櫻鐵道定期票乘客雖減少 台灣等海外遊客大幅成長

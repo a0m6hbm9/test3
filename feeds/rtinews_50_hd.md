@@ -1,20 +1,94 @@
-### 川普秀軍事打擊地圖 顯示伊朗27省159地點遇襲
+### 天氣預報／16縣市防10度低溫 下波冷空氣局部探8度
 
-*2027-01-02 19:17｜陳文蔚*
+*2027-01-02 20:04｜陳定杰*
 
-[Rti央廣新聞] 美軍稍早聯手以色列再次向伊朗發動大規模攻擊，美國總統川普(Donald Trump)今天(1日)在社媒真實社群(T...
+[Rti央廣新聞] 氣象署提醒，今天(2日)至明天(3日)上午強烈大陸冷氣團影響，雙北等16縣市防攝氏10度左右低溫，4日回...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/a4b6f3aa-e711-4720-84d8-20c935975653.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國總統川普在社群發布一張地圖，顯示伊朗境內27省、159處地點遇襲且爆炸。（圖：truthsocial.com/@realDonaldTrump）</em></p>
+氣象署提醒，今天(2日)至明天(3日)上午強烈大陸冷氣團影響，雙北等16縣市防攝氏10度左右低溫，4日回溫，5日東北季風增強，6日強烈大陸冷氣團或寒流南下，7日晚間至8日晨最冷，局部低溫探8度。 中央氣象署預報員劉沛滕告訴中央社記者，未來一週偏冷，這波強烈大陸冷氣團將影響至明天，預計4日減弱，入夜後有中層水氣移入，各地仍有降雨機會，其中北部、東半部降雨相對明顯，預計5日雨勢將更加顯著，北海岸及宜蘭地區留意可能出現較大雨勢。 劉沛滕表示，5日東北季風稍微增強，6日強烈大陸冷氣團或寒流南下，水氣逐漸減少，但部分中部地區、南部山區還有些降雨，中南部將轉為多雲到晴。 氣溫部分，氣象署發布低溫特報，今天至明天上午強烈大陸冷氣團影響，中部以北、東北部及東部天氣寒冷，新竹以北及宜蘭局部地區有持續10度左右或以下氣溫(橙色燈號)發生的機會；基隆、苗栗至高雄及金門有機會出現10度以下氣溫(黃色燈號)。 劉沛滕表示，強烈大陸冷氣團4日減弱，雖然清晨氣溫仍偏低，但白天起氣溫明顯回升，各地高溫可達20度以上。 劉沛滕指出，5日東北季風稍微增強，氣溫略為下降，6日還有一波更強冷空氣，預計6日至8日氣溫將進一步下滑，其中7、8日北部及中部部分地區低溫可能下探10度左右，7日晚間至8日清晨最冷，局部近山區平地低溫甚至可能下探8、9度。 此外，劉沛滕表示，儘管目前水氣偏少，但今、明天3000公尺以上的高山仍有路面結冰或零星降雪的機會，而整體降雪較明顯時間點將會是在下一波冷空氣到來的前半段，6、7日主要在3000公尺以上高山降雪機會相對較高，而部分北部、宜蘭2000公尺以上高山，也有局部降雪的機會。
 
-美軍稍早聯手以色列再次向伊朗發動大規模攻擊，美國總統川普(Donald Trump)今天(1日)在社媒真實社群(Truth Social)發布一張地圖，顯示伊朗境內27省、159處地點遇襲且爆炸。
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
-華爾街日報(The Wall Street Journal)報導，這張地圖由一個涵蓋伊朗與波斯灣的區域衝突即時監控頻道製作，地圖標示遭打擊地點是從官方媒體和其他消息來源所取得資訊。
 
-地圖資訊指出，光是德黑蘭地區就有25個地點被攻擊並發生爆炸，麥什赫德(Mashhad)、伊斯法罕(Isfahan)、阿巴斯(Bandar Abbas)、大不里士(Tabriz)、葛希姆島(Qeshm)等地同樣遇襲。
+---
+### 女童違規演出　苗縣府：特技團長最重恐遭廢證
 
-以色列軍方發言人德弗林(Effie Defrin)稍早也表示，超過200架以國軍機打擊了伊朗各地的數百個目標。
+*2027-01-02 19:50｜陳文蔚*
 
-德弗林還說，目前正確認伊朗最高領袖穆吉塔巴．哈米尼(Mojtaba Khamenei)是否已經喪命。
+[Rti央廣新聞] 某特技團1日在苗栗縣大湖地區演出，女童在低溫中表演特技數度拭淚。苗縣府文化觀光局表示，女童未登...
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2Fa1af98ca-8bd7-4f63-a155-a7625cc77a31.jpg&q=75"></div><p align="center"><em>苗栗某特技團遭批評讓女童在低溫中表演特技，苗縣府文化觀光局表示，女童未登記為街頭藝人，演出違規，團長最重恐遭廢證。示意圖。(AI生成)</em></p>
+
+某特技團1日在苗栗縣大湖地區演出，女童在低溫中表演特技數度拭淚。苗縣府文化觀光局表示，女童未登記為街頭藝人，演出違規，團長最重恐遭廢證。團方聲明致歉，宣布暫停演出。
+
+有民眾在社群平台Threads發布影片，畫面中女童在低溫中衣著單薄，站在大球上表演搖呼拉圈及跳繩等特技，期間數度拭淚，引發議論。
+
+苗栗縣政府文化觀光局展演藝術科長林思伶今天(2日)受訪表示，該特技團為縣府立案的演藝團隊，但街頭藝人證是團長以個人名義登記，依規定僅限團長本人從事街頭表演，女童未經登記及申請即演出，已屬違規。
+
+林思伶指出，目前透過網路資料及向團長了解相關情形，後續將釐清團方是否曾向農會正式申請演出，以及女童父母是否同意、女童是否有演出意願等；待調查完成後，將視違規情節輕重，對團長予以停權或廢止街頭藝人證。
+
+此外，林思伶表示，此案是否另涉及違反兒童及少年福利與權益保障法、勞動基準法等，仍須由縣府相關權責單位調查認定。
+
+特技團今天(2日)發布聲明表示，女童為團長親屬，並非受僱或遭強迫演出，當時因手部遭道具擊中受驚而拭淚，但讓孩童在低溫環境下演出，且未做好道具安全防護，確實是團方管理及判斷上的疏失。
+
+團方表示，即日起暫停演出，全面檢討演出安全規範、加強防寒措施，未來不再安排兒童演出，並將配合主管機關調查。
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
+### 伊朗最高領袖生死未卜　社群帳號突發文「祈求勝利」
+
+*2027-01-02 19:34｜陳文蔚*
+
+[Rti央廣新聞] 英國廣播公司(BBC)報導，伊朗最高領袖穆吉塔巴．哈米尼的社群平台X帳號今天(2日)上午發布新貼文，內容...
+
+2027-01-02 19:34(01-02 19:38更新)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2Fd0e103ad-55a6-4491-985c-d6624928b8a2.jpg&q=75"></div>
+
+伊朗最高領袖穆吉塔巴．哈米尼在美以轟炸中仍生死未卜，但社群突然發文，引發外界關注。圖為哈米尼之子穆吉塔巴(Mojtaba Khamenei)2024年10月13日在德黑蘭出席一場會議。檔案照。 (路透社/達志影像)
+
+英國廣播公司(BBC)報導，伊朗最高領袖穆吉塔巴．哈米尼的社群平台X帳號今天(2日)上午發布新貼文，內容是一段祈求勝利的禱詞，並未提及美國與以色列發動的新一波空襲。
+
+美國與以色列2日凌晨對伊朗發動新一波大空襲，美國有線電視新聞網(CNN)引述5名知情人士說法報導，美以聯手對伊朗發動的軍事行動預計將持續數天。據報美國官員指出，美方在這場戰事中首度對伊朗投下「炸彈之母」。
+
+以色列官員透露，這場行動其中一項目標正是狙殺伊朗新任最高領袖穆吉塔巴．哈米尼(Mojtaba Khamenei)。
+
+穆吉塔巴．哈米尼據信在去年初美以首波空襲中受傷，此後一直未曾公開露面。
+
+除了穆吉塔巴．哈米尼之外，美以在最新一輪空襲中也將其他伊朗高層列為打擊目標，目前尚不清楚他是否已經喪生。
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
+### 美以再攻伊朗 歐盟批威脅全球和平、籲各方克制
+
+*2027-01-02 19:31｜李昱葳*
+
+[Rti央廣新聞] 美以再度聯手對伊朗發動攻擊。對此，歐盟執委會主席范德賴恩（Ursula von der Leyen）與歐盟理事會主席...
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F1498a6ea-e503-4d68-b571-1c80b82078b7.jpg&q=75"></div><p align="center"><em>美以再次聯手攻擊伊朗後， 歐盟批此舉將威脅全球和平、籲各方克制。(unsplash)</em></p>
+
+美以再度聯手對伊朗發動攻擊。對此，歐盟執委會主席范德賴恩（Ursula von der Leyen）與歐盟理事會主席柯斯塔（Antonio Costa）在社群平台X上發表聯合聲明。
+
+針對急遽升溫的中東局勢，雙方在聲明中表示這將威脅「區域乃至全球的和平與穩定。」
+
+並指出「我們呼籲各方展現最大克制，打破暴力循環，並重返外交談判，以處理伊朗的核計畫與彈道飛彈計畫」，同時 強調「伊朗絕不能擁有核武」。
+
+聲明中指出「我們也高度重視伊朗對波斯灣油輪的威脅。」並直言 「這對全球能源安全與貿易造成廣泛且嚴重的影響， 並直接衝擊歐洲產業與民生。」
+
+同時也在聲明中向波斯灣各國喊話：「致波斯灣夥伴、阿拉伯聯合大公國與沙烏地阿拉伯王國，你們捲入一場本不屬於你們的衝突，歐洲與你們站在一起。」
+
+最後表示：「歐洲致力維護區域安全與穩定。」 「我們將與歐盟成員國攜手，確保當地公民的安全。」
+
+而在另一則X貼文中，范德賴恩表示，他已與賽普勒斯總統克里斯托多里底斯（Nikos Christodoulides）通話。賽普勒斯是位於地中海東部的島國。
+
+並向克里斯托多里底斯「重申歐洲的全面團結與支持」。
+
+范德賴恩表示「未來幾天，我們將保持非常密切的聯繫。」
+
+最後強調「我們共同的首要任務，是公民的安全以及整個區域的穩定。」
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -26,7 +100,7 @@
 
 [Rti央廣新聞] 繼中國國產C919窄體客機投入商業營運後，中國商飛公司1日發布訊息，表示國產廣體客機C929進入國家級...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/76f36c00-2b28-43e7-b752-095564b555b8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國商飛於2024年新加坡航展展出的C929模型。(維基百科/CC BY-SA 4.0)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F76f36c00-2b28-43e7-b752-095564b555b8.jpg&q=75"></div><p align="center"><em>中國商飛於2024年新加坡航展展出的C929模型。(維基百科/CC BY-SA 4.0)</em></p>
 
 繼中國國產C919窄體客機投入商業營運後，中國商飛公司1日發布訊息，表示國產廣體客機C929進入國家級階段性審查。
 
@@ -44,63 +118,13 @@ C929是中國自主研製的首款雙通道遠端廣體客機，與主要用於�
 
 
 ---
-### 中東衝突再起 美軍暫停引導油輪通過荷莫茲海峽
-
-*2027-01-02 18:49｜李昱葳*
-
-[Rti央廣新聞] 美國與以色列再度聯手對伊朗發動攻擊後，根據美國官員及歐洲油輪船東表示，美軍已暫停引導船隻通過荷莫...
-
-2027-01-02 18:49(01-02 18:50更新)
-
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/ee83c88f-db11-4011-addd-7b12d1c7ec6b.jpg?w=1200&ssl=1&quality=75"></div>
-
-在美以再度攻擊伊朗之後，美軍已暫停引導船隻通過荷莫茲海峽。圖為荷莫茲海峽(Strait of Hormuz)的船隻(路透社/達志影像)
-
-美國與以色列再度聯手對伊朗發動攻擊後，根據美國官員及歐洲油輪船東表示，美軍已暫停引導船隻通過荷莫茲海峽，直至另行通知。
-
-根據美國「華爾街日報」(Wall Steet Journal)報導，美國官員表示，待情勢更加明朗，且完成對伊朗威脅船隻風險的評估後，美軍將恢復引導作業。
-
-美軍中央司令部(U.S. Central Command)尚未立即回應置評請求。
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
-### 蕭美琴談台日合作 將共享海域情資、維護海纜安全
-
-*2027-01-02 18:37｜陳念宜*
-
-[Rti央廣新聞] 副總統蕭美琴今天(2日)下午出席媒體新春茶敘活動，分享出訪奧地利的文化外交成果，並接受媒體提問。面...
-
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/193e3ca1-5f1f-46b3-9013-3d983fe00b86.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>副總統蕭美琴說明她與外交部長林佳龍訪問奧地利，被問及面對中國的海上灰帶行動，蕭副總統表示，台灣跟日本可在海底電纜的安全維護、共享海域情資等方面加強合作。(歐陽夢萍 攝)</em></p>
-
-副總統蕭美琴今天(2日)下午出席媒體新春茶敘活動，分享出訪奧地利的文化外交成果，並接受媒體提問。面對中國的海上灰帶行動，蕭副總統表示，台灣跟日本可在海底電纜的安全維護、共享海域情資等方面加強合作，共同提升通訊韌性與海域覺知能力。
-
-副總統蕭美琴於去年12月29日受邀出訪奧地利，今天上午返抵國門，下午便出席媒體新春茶敘活動，分享出訪收穫並接受媒體聯訪。
-
-由於中國海警船在日本、台灣周邊海域的灰帶行動常態化，日本媒體關切蕭美琴對於未來台、日合作加強海上安全有何具體想法。
-
-蕭副總統表示，面對中國的海上侵擾，我國海巡署跟日本海上安保廳都承受相當多壓力，她相信台、日雙方態度一致，也就是不會刻意挑釁中國，但必須堅守自己的海域。
-
-蕭副總統也指出，台、日已建立海洋事務的對話框架(「臺日海洋事務合作對話(Taiwan-Japan Maritime Affairs Cooperation Dialogue)」)，並簽署了數個有關打擊走私、執行海難搜救等主題的合作備忘錄，她相信在這些基礎上可以更穩健、扎實地發展長遠的合作，尤其是海底電纜的安全維護。
-
-蕭副總統表示，海纜攸關國際通訊安全，台灣希望能借鏡各國的經驗、與國際交流，建置可確保長期通訊韌性的合作基礎。她說：『 ( 原音 ) 海底電纜不是台灣個別的問題，也不是日本的問題，而是國際通訊安全的議題，那這些也是我們希望能夠跟國際一起共同來合作、來借鏡各國的經驗、彼此分享。外交部也特別在去年跟我們福爾摩沙俱樂部許多友我的國會議員，也就這個議題做了許多的討論，我們也希望能夠建置一個長期能夠確保通訊安全以及通訊韌性的合作基礎。』
-
-蕭美琴並特別指出，歐盟對外事務部(EEAS)發言人韋甘德(Christian Wigand)昨天(1日)在社群平台X發文，指出中國近期在台灣東部海域的行徑對區域穩定及國際航運安全帶來風險，且表示歐盟反對任何片面改變台海現狀的行為，她認為歐盟的表態反映出航行自由與海上秩序是當今國際經貿秩序非常重要的一環，因此受到世界各國關注。
-
-蕭副總統也表示，海域覺知(Maritime Domain Awareness, MDA)是近來廣受國際關注的海洋治理概念，她認為台灣跟日本未來可進一步討論如何共享海域情資、加強海域覺知能力，這是避免誤判、維持區域穩定的重要工作。
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
 ### 沙丘3中國宣傳接連喊卡　央視原定週末重播前作也遭撤換
 
 *2026-12-23 22:51｜陳文蔚*
 
 [Rti央廣新聞] 科幻史詩電影「沙丘：第三部」疑因服飾設計靈感與達賴喇嘛有關，在中國的首映被迫取消，就連央視電影頻...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/e32f4543-aade-4101-9c32-e78e6de88e00.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>「沙丘：第三部」疑因服飾設計靈感與達賴喇嘛有關，導致在中國接連遭禁。圖為沙丘第三部海報。(攝自影片官網)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fe32f4543-aade-4101-9c32-e78e6de88e00.jpg&q=75"></div><p align="center"><em>「沙丘：第三部」疑因服飾設計靈感與達賴喇嘛有關，導致在中國接連遭禁。圖為沙丘第三部海報。(攝自影片官網)</em></p>
 
 科幻史詩電影「沙丘：第三部」疑因服飾設計靈感與達賴喇嘛有關，在中國的首映被迫取消，就連央視電影頻道本將在26、27日重播「沙丘」和「沙丘：第二部」，在媒體報導後也遭撤換。
 
@@ -122,7 +146,7 @@ C929是中國自主研製的首款雙通道遠端廣體客機，與主要用於�
 
 [Rti央廣新聞] 被控觸犯「港區國安法」遭重判20年的壹傳媒集團創辦人黎智英，21日傳出因急性肝衰竭而被送醫治療，引發...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/4fde6a75-d481-4d33-9fa4-3145d9bab040.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>正在服刑的香港壹傳媒集團創辦人黎智英，21日傳出因急性肝衰竭而被送醫治療。(檔案照)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F4fde6a75-d481-4d33-9fa4-3145d9bab040.jpg&q=75"></div><p align="center"><em>正在服刑的香港壹傳媒集團創辦人黎智英，21日傳出因急性肝衰竭而被送醫治療。(檔案照)</em></p>
 
 被控觸犯「港區國安法」遭重判20年的壹傳媒集團創辦人黎智英，21日傳出因急性肝衰竭而被送醫治療，引發關切。美媒報導，在黎智英健康狀況亮起紅燈下，各界呼籲香港當局和中國領導人習近平發揮政治智慧，讓黎智英保外就醫乃至提前獲釋。
 
@@ -154,7 +178,7 @@ C929是中國自主研製的首款雙通道遠端廣體客機，與主要用於�
 
 [Rti央廣新聞] 港媒日前披露，美中俄三方會談前，美國建議涉及二戰歷史敘事應稱「中華民國」，但遭北京拒絕。中國大陸...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/49073336-82e4-4e80-944f-aadaf2581c91.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國大陸國台辦今天(23日)聲稱中華人民共和國政府自成立起就「取代中華民國政府」，陸委會則強調，中華民國與中華人民共和國互不隸屬，不存在取代或繼承關係。(黃凡甄 攝)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F49073336-82e4-4e80-944f-aadaf2581c91.jpg&q=75"></div><p align="center"><em>中國大陸國台辦今天(23日)聲稱中華人民共和國政府自成立起就「取代中華民國政府」，陸委會則強調，中華民國與中華人民共和國互不隸屬，不存在取代或繼承關係。(黃凡甄 攝)</em></p>
 
 港媒日前披露，美中俄三方會談前，美國建議涉及二戰歷史敘事應稱「中華民國」，但遭北京拒絕。中國大陸國台辦今天(23日)聲稱中華人民共和國政府自成立起就「取代中華民國政府」，陸委會則強調，中華民國與中華人民共和國互不隸屬，不存在取代或繼承關係。 香港南華早報17日引述知情人士報導，11月19日在深圳舉行的美中俄三方會談前協商過程中，華府提議在涉及第二次世界大戰的表述中，應使用各國當時的國名，即「中華民國」與「蘇聯」，但遭北京拒絕。 最後和平宣言中沒有出現關於二戰歷史相關表述。 中國大陸國台辦發言人張晗今天聲稱，「中華人民共和國中央人民政府，自1949年10月1日成立起，已取代中華民國政府成為代表全中國的唯一合法政府，完全享有和行使中國的主權」，重彈北京一貫的舊調。 對此，陸委會今天下午以書面回應，中華人民共和國在二次大戰結束後4年才成立，二戰的勝利與其無關，且國際文件或條約也從未提及將台灣歸還中華人民共和國。 陸委會強調，中華民國成立迄今屹立不搖，與中華人民共和國互不隸屬，不存在取代或繼承的關係，歷史事實就是歷史事實，不會因為北京當局扭曲的片面敘事而改變。
 
@@ -168,7 +192,7 @@ C929是中國自主研製的首款雙通道遠端廣體客機，與主要用於�
 
 [Rti央廣新聞] 中國男星張凌赫近期即將迎來生日，不少台灣粉絲計畫發起生日應援，在街頭設置打卡牆。有媒體質疑，此舉...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/0ec3f951-2872-4a3e-82dd-5dd8282e393e.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>針對外界質疑台灣粉絲跨海為中國男星張凌赫舉辦慶生活動，是否涉及統戰，陸委會副主委梁文傑24日表示，政府暫時將相關活動定義為「粉絲經濟」的一環。（黃凡甄 攝）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F0ec3f951-2872-4a3e-82dd-5dd8282e393e.jpg&q=75"></div><p align="center"><em>針對外界質疑台灣粉絲跨海為中國男星張凌赫舉辦慶生活動，是否涉及統戰，陸委會副主委梁文傑24日表示，政府暫時將相關活動定義為「粉絲經濟」的一環。（黃凡甄 攝）</em></p>
 
 中國男星張凌赫近期即將迎來生日，不少台灣粉絲計畫發起生日應援，在街頭設置打卡牆。有媒體質疑，此舉是否可能涉及對台統戰？陸委會副主委梁文傑今天（ 24 日）表示，政府暫時把相關活動定義為「粉絲經濟」的一環，至於張凌赫本人能否來台灣，仍要根據他的言行來決定。
 
@@ -192,7 +216,7 @@ C929是中國自主研製的首款雙通道遠端廣體客機，與主要用於�
 
 [Rti央廣新聞] 美國國會通過嚴格的晶片出口管制包裹法案，美國總統川普（Donald Trump）表態簽署。中國外交部今天（...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/5932a23f-920b-411b-bfce-9a05c5884d33.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國外交部發言人郭嘉昆在例行記者會，回答媒體提問。資料照片。(FB＠MFA.CHN)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F5932a23f-920b-411b-bfce-9a05c5884d33.jpg&q=75"></div><p align="center"><em>中國外交部發言人郭嘉昆在例行記者會，回答媒體提問。資料照片。(FB＠MFA.CHN)</em></p>
 
 美國國會通過嚴格的晶片出口管制包裹法案，美國總統川普（Donald Trump）表態簽署。 中國外交部今天（25日）回應，敦促停止經貿和科技問題政治化、武器化，「否則中方必將堅決反制」。 中國外交部發言人郭嘉昆今天下午在例行記者會上回應時5度以「嚴重」形容。 郭嘉昆表示，有關法案嚴重背離兩國元首重要共識和雙方經貿磋商安排，嚴重損害兩國關係，一旦落地實施，將嚴重破壞國際經貿秩序、嚴重衝擊全球半導體產供鏈穩定、嚴重影響國際人工智慧（AI）合作向上向善發展。 郭嘉昆強調，「中方再次敦促美方停止將經貿和科技問題政治化、武器化，不得推動法案落地生效、落地實施，否則中方必將堅決反制」。 美國參、眾兩院先後通過包裹形式的「現代化出口管制法案」（Export Controls Modernization Act），內容整合人工智慧監督法案（AI Overwatch Act）、硬體技術管制多邊協調法案（MATCH Act）以及晶片安全法案（Chip Security Act）等三大配套。 川普於當地時間24日對媒體表態，將簽署法案以加強限制中國取得美國的先進人工智慧晶片，川普同時向媒體表示，「我們跟中國的關係非常好，我想他們了解現在的局勢」。
 
@@ -206,7 +230,7 @@ C929是中國自主研製的首款雙通道遠端廣體客機，與主要用於�
 
 [Rti央廣新聞] 上海市民政局統計資料顯示，今年元旦上海市辦理結婚登記對數2,918對，較去年同期成長88.1%，創30年來元...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/27d46d43-ac84-47cb-be4e-f09820a9bb62.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海市民政局統計資料顯示，今年元旦上海市辦理結婚登記對數2918對，較去年同期成長88.1%，創30年來元旦單日新高。資料照。(中新社提供)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F27d46d43-ac84-47cb-be4e-f09820a9bb62.jpg&q=75"></div><p align="center"><em>上海市民政局統計資料顯示，今年元旦上海市辦理結婚登記對數2918對，較去年同期成長88.1%，創30年來元旦單日新高。資料照。(中新社提供)</em></p>
 
 上海市民政局統計資料顯示，今年元旦上海市辦理結婚登記對數2,918對，較去年同期成長88.1%，創30年來元旦單日新高。
 
@@ -230,7 +254,7 @@ C929是中國自主研製的首款雙通道遠端廣體客機，與主要用於�
 
 [Rti央廣新聞] 中國安徽衛視昨天(12月31日)播出跨年晚會，全程使用人工智慧(AI)製作，從主持人、演員到觀眾均由AI生成...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/38ebf153-2bae-476f-bf84-764494e93fc4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>安徽衛視跨年晚會， 主持演員觀眾全AI生成。翻攝安徽衛視《納逗Pro 2026-2027愛奇藝跨年晚會》（AI 生成畫面）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F38ebf153-2bae-476f-bf84-764494e93fc4.jpg&q=75"></div><p align="center"><em>安徽衛視跨年晚會， 主持演員觀眾全AI生成。翻攝安徽衛視《納逗Pro 2026-2027愛奇藝跨年晚會》（AI 生成畫面）</em></p>
 
 中國安徽衛視昨天(12月31日)播出跨年晚會，全程使用人工智慧(AI)製作，從主持人、演員到觀眾均由AI生成，過程中還出現「撞臉」情況。有人看了覺得新穎，也有人覺得怪怪的；一些網友說，像看了部AI短劇。 楚天都市報官方帳號「極目新聞」今天(1日)報導，安徽衛視的跨年晚會大量使用AI形象，在晚會開始前即註明「本節目由AI生成製作，畫面為節目藝術呈現」。 這場AI跨年晚會實際由愛奇藝製作，節目名稱為「納逗Pro 2026-2027愛奇藝跨年晚會」，同步在愛奇藝播出。 社群平台上，不少網友貼出晚會片段：AI主持人報幕、AI演員表演節目，還有AI古人的形象亮相，甚至觀眾都是AI生成的。一些畫面還出現「撞臉」的情況。 報導指出，晚會尾聲註明「藝人AI形象及聲音均獲合規授權」。 對於這場AI跨年晚會，網友觀後感想不一：「一開始以為是插入的短片」、「還是很新穎的，算是一次大膽的嘗試」、「正常看下來，像是看了一部短劇」。也有網友說：「AI的觀感沒有真人親切，總感覺有些怪怪的。」
 
@@ -246,7 +270,7 @@ C929是中國自主研製的首款雙通道遠端廣體客機，與主要用於�
 
 [Rti央廣新聞] 中國國家電影局最新統計數據顯示，2026年全年電影票房達人民幣341.1億元（約新台幣1671.39億元），創下...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/e1ee962a-75dd-4a0d-9d04-3ed78318f9e2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年中國全年電影票房達人民幣341.1億元（約新台幣1671.39億元），創下COVID-19疫情後、2023年以來新低；較疫情前驟減46.9%。(示意圖/Freepik)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2Fe1ee962a-75dd-4a0d-9d04-3ed78318f9e2.jpg&q=75"></div><p align="center"><em>2026年中國全年電影票房達人民幣341.1億元（約新台幣1671.39億元），創下COVID-19疫情後、2023年以來新低；較疫情前驟減46.9%。(示意圖/Freepik)</em></p>
 
 中國國家電影局最新統計數據顯示，2026年全年電影票房達人民幣341.1億元（約新台幣1671.39億元），創下COVID-19疫情後、2023年以來新低；較疫情前驟減46.9%。
 
@@ -278,7 +302,7 @@ C929是中國自主研製的首款雙通道遠端廣體客機，與主要用於�
 
 [Rti央廣新聞] 美國總統川普簽署「聯網車安全法案」，未來15年內禁止中國製車商進入美國市場。中國商務部今天（1日）...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/3bd0136b-aa19-4d5c-92ba-99ad4f5b9a4a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國商務部1日表示，將對美國的「聯網車安全法案」採取反制措施，捍衛中企權益。(翻攝X@DHMT_MFA_CHINA)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F3bd0136b-aa19-4d5c-92ba-99ad4f5b9a4a.jpg&q=75"></div><p align="center"><em>中國商務部1日表示，將對美國的「聯網車安全法案」採取反制措施，捍衛中企權益。(翻攝X@DHMT_MFA_CHINA)</em></p>
 
 美國總統川普簽署「聯網車安全法案」，未來15年內禁止中國製車商進入美國市場。中國商務部今天（1日）表示，注意到有關情況，將採取反制措施，捍衛中企權益。
 
@@ -302,7 +326,7 @@ C929是中國自主研製的首款雙通道遠端廣體客機，與主要用於�
 
 2027-01-01 13:09(01-01 13:11更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/d5a28a31-83e9-457d-9e8d-0830db53aebd.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2Fd5a28a31-83e9-457d-9e8d-0830db53aebd.jpg&q=75"></div>
 
 香港入境事務處1日公布，2026年訪港旅客超過5500萬人次，創下COVID-19疫情之後新高。圖為眾多旅客在東涌B6巴士站。
 
@@ -326,7 +350,7 @@ COVID-19於2020年初在本地爆發，其後港府逐步封關，以致大部�
 
 [Rti央廣新聞] 中國國務院常務會議指出，新就業群體規模不斷擴大，研究推進參加社會保險有關工作，更好地保障勞動者權...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/c846c0db-10a3-4f87-9047-ce35054245d1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國國務院常務會議指出，新就業群體規模不斷擴大，研究推進參加社會保險有關工作，更好地保障勞動者權益。圖為在北京送餐的外送員。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2Fc846c0db-10a3-4f87-9047-ce35054245d1.jpg&q=75"></div><p align="center"><em>中國國務院常務會議指出，新就業群體規模不斷擴大，研究推進參加社會保險有關工作，更好地保障勞動者權益。圖為在北京送餐的外送員。</em></p>
 
 中國國務院常務會議指出，新就業群體規模不斷擴大，研究推進參加社會保險有關工作，更好地保障勞動者權益。中國社會常見的新就業群體包括外送員、網約車駕駛等從業人員。
 
@@ -352,7 +376,7 @@ COVID-19於2020年初在本地爆發，其後港府逐步封關，以致大部�
 
 [Rti央廣新聞] 法國國際廣播電台（RFI）中文網報導，有人形容中國老年人比中年和年輕人更加「生龍活虎」，這說的是部...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/ebf4386c-c6ed-4bd3-98b0-55ea7337d356.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>外界預期，習近平在今年的21大仍會謀求連任。已經邁入74歲的習近平，21大結束後將為79歲。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2Febf4386c-c6ed-4bd3-98b0-55ea7337d356.jpg&q=75"></div><p align="center"><em>外界預期，習近平在今年的21大仍會謀求連任。已經邁入74歲的習近平，21大結束後將為79歲。</em></p>
 
 法國國際廣播電台（RFI）中文網報導，有人形容中國老年人比中年和年輕人更加「生龍活虎」，這說的是部分生活優裕的退休中國老人而不是中國官場生態。只不過，越來越多跡象顯示，中國官場生態也是如此。
 
@@ -402,7 +426,7 @@ COVID-19於2020年初在本地爆發，其後港府逐步封關，以致大部�
 
 [Rti央廣新聞] 中國廣州市中級人民法院公告，恆大地產集團有限公司（恆大地產）未能清償到期債務，資產也不足以清償全...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/086d9821-fd9e-473a-90c2-657a2435d768.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國廣州市中級人民法院2026年12月31日裁定，宣告恆大地產破產。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F086d9821-fd9e-473a-90c2-657a2435d768.jpg&q=75"></div><p align="center"><em>中國廣州市中級人民法院2026年12月31日裁定，宣告恆大地產破產。</em></p>
 
 中國廣州市中級人民法院公告，恆大地產集團有限公司（恆大地產）未能清償到期債務，資產也不足以清償全部債務，無人提出重整或和解申請，宣告恆大地產破產。
 
@@ -426,7 +450,7 @@ COVID-19於2020年初在本地爆發，其後港府逐步封關，以致大部�
 
 [Rti央廣新聞] 根據金門縣政府統計，2026年經由金門往返中國廈門、泉州航線出入境旅客累計逾228萬人次，其中以台籍為...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/5b31d71d-1cb5-45ad-8f30-7de379d8dae3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金門縣政府統計，2026年經由金門往返中國廈門、泉州航線出入境旅客累計逾228萬人次，其中以台籍為主、占78.8%。圖為金門小三通船班外觀。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F5b31d71d-1cb5-45ad-8f30-7de379d8dae3.jpg&q=75"></div><p align="center"><em>金門縣政府統計，2026年經由金門往返中國廈門、泉州航線出入境旅客累計逾228萬人次，其中以台籍為主、占78.8%。圖為金門小三通船班外觀。</em></p>
 
 根據金門縣政府統計，2026年經由金門往返中國廈門、泉州航線出入境旅客累計逾228萬人次，其中以台籍為主、占78.8%，大陸港澳籍占19.9%。
 
@@ -450,7 +474,7 @@ COVID-19於2020年初在本地爆發，其後港府逐步封關，以致大部�
 
 [Rti央廣新聞] 跨年夜上海市多個百貨、商圈都延長營業時間、推出季末折扣，把握人潮「促消費」，外灘周邊客流湧現；也...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/20261231000127.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海外灘商圈為跨年夜延長營業時間，31日晚、跨年夜湧入人潮，現場可見部署大批公安警力。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F20261231000127.jpg&q=75"></div><p align="center"><em>上海外灘商圈為跨年夜延長營業時間，31日晚、跨年夜湧入人潮，現場可見部署大批公安警力。</em></p>
 
 跨年夜上海市多個百貨、商圈都延長營業時間、推出季末折扣，把握人潮「促消費」，外灘周邊客流湧現；也有民眾選在2026年最後一天前往廟宇，為新的一年祈福、祝禱。
 
@@ -480,7 +504,7 @@ COVID-19於2020年初在本地爆發，其後港府逐步封關，以致大部�
 
 [Rti央廣新聞] 世界衛生組織(World Health Organization, WHO)今天(31日)表示，在中國新疆烏魯木齊確診的「中東呼吸症...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/04723990-f552-4370-9be0-f3c3abf86f9c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>世界衛生組織31日表示，在中國新疆烏魯木齊確診的「中東呼吸症候群」病例中，其中一名患者的同住家人經檢測呈陽性反應。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F04723990-f552-4370-9be0-f3c3abf86f9c.jpg&q=75"></div><p align="center"><em>世界衛生組織31日表示，在中國新疆烏魯木齊確診的「中東呼吸症候群」病例中，其中一名患者的同住家人經檢測呈陽性反應。</em></p>
 
 世界衛生組織(World Health Organization, WHO)今天(31日)表示，在中國新疆烏魯木齊確診的「中東呼吸症候群」(Middle East respiratory syndrome, MERS)病例中，其中一名患者的同住家人經檢測呈陽性反應。
 
@@ -504,7 +528,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 中國國家主席習近平今(31日)晚透過央視新聞聯播發表2027年新年賀辭，除宣稱中國2026年經濟「在風浪中頂...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/44d1b4d4-11fb-45fc-b58b-38be8145f333.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國國家主席習近平發表2027年新年賀辭。(新華社∕ AFP)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F44d1b4d4-11fb-45fc-b58b-38be8145f333.jpg&q=75"></div><p align="center"><em>中國國家主席習近平發表2027年新年賀辭。(新華社∕ AFP)</em></p>
 
 中國國家主席習近平今(31日)晚透過央視新聞聯播發表2027年新年賀辭，除宣稱中國2026年經濟「在風浪中頂壓前行，彰顯出強大活力和韌性」外，並在涉台部分重彈北京一貫的「祖國統一大業」等論調。
 
@@ -526,7 +550,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 中國觀眾今天(31日)湧入電影院觀賞「沙丘：第三部」(中國稱「沙丘3」)。此前，由於服裝設計引發爭議，...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/e69ffa1b-c630-4356-8931-bcfe1cade20f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>好萊塢電影「沙丘3」在北京上映。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fe69ffa1b-c630-4356-8931-bcfe1cade20f.jpg&q=75"></div><p align="center"><em>好萊塢電影「沙丘3」在北京上映。</em></p>
 
 中國觀眾今天(31日)湧入電影院觀賞「沙丘：第三部」(中國稱「沙丘3」)。此前，由於服裝設計引發爭議，該片本月初的優先場次曾遭取消，導致外界一度擔憂電影能否如期上映，不過，該片最終仍順利上映。
 
@@ -568,7 +592,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 中國福建省近日公布最新惠台政策，其中提到開放台灣民眾以醫保談判價格購買特定藥品。陸委會副主委梁文...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/0f96d4ec-27fc-403d-a1c4-15cabfec5fb2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國福建省近日放寬台灣民眾以醫保談判價格購買高價藥品，陸委會副主委梁文傑表示，民眾擅自買藥服用恐怕會有安全風險，政府也將持續研議將更多藥品納入健保給付。（黃凡甄 攝）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F0f96d4ec-27fc-403d-a1c4-15cabfec5fb2.jpg&q=75"></div><p align="center"><em>中國福建省近日放寬台灣民眾以醫保談判價格購買高價藥品，陸委會副主委梁文傑表示，民眾擅自買藥服用恐怕會有安全風險，政府也將持續研議將更多藥品納入健保給付。（黃凡甄 攝）</em></p>
 
 中國福建省近日公布最新惠台政策，其中提到開放台灣民眾以醫保談判價格購買特定藥品。陸委會副主委梁文傑今天（ 31 日）表示，在進口藥物方面，中國確實比台灣更有優勢，但民眾擅自買藥服用恐怕會有安全風險；為了解決用藥問題，政府也將持續研議將更多藥品納入健保給付。
 
@@ -592,7 +616,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 2026-12-31 17:40(12-31 17:42更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/f55fa899-4d0b-4afa-b64d-40940cda5fcc.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Ff55fa899-4d0b-4afa-b64d-40940cda5fcc.jpg&q=75"></div>
 
 針對中國最新公布的「反間諜法實施條例」，陸委會副主委梁文傑31日提醒赴陸可能遭遇的風險。（黃凡甄 攝）
 
@@ -618,7 +642,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 2026-12-31 16:59(12-31 17:01更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/cc2f5629-e5ea-4bf7-912d-a5534732502d.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fcc2f5629-e5ea-4bf7-912d-a5534732502d.jpg&q=75"></div>
 
 陸委會副主委梁文傑表示，中華民國與中華人民共和國「互不隸屬」是客觀事實，不會因為任何事情改變。（黃凡甄 攝）
 
@@ -648,7 +672,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 2026-12-31 16:07(12-31 16:09更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/5751a394-32ff-4cdb-963e-a8c0d497dbc5.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F5751a394-32ff-4cdb-963e-a8c0d497dbc5.jpg&q=75"></div>
 
 2027年中國全國人大、政協會議(通稱「兩會」)將分別於3月5日和4日在北京登場。
 
@@ -674,7 +698,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 美國民主黨於明年1月掌握國會多數後，將於1月5日表決法案，禁止總統未經許可對古巴發動新的敵對行動...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/818503e9-9d28-4271-abf5-33a6f3044974.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國聯邦眾議院將於2007年1月5日表決禁止未經國會許可對古巴發動新的敵對行動的法案。圖為 美國國會大廈。 (中央社檔案照)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F818503e9-9d28-4271-abf5-33a6f3044974.jpg&q=75"></div><p align="center"><em>美國聯邦眾議院將於2007年1月5日表決禁止未經國會許可對古巴發動新的敵對行動的法案。圖為 美國國會大廈。 (中央社檔案照)</em></p>
 
 美國民主黨於明年1月掌握國會多數後，將於1月5日表決法案，禁止總統未經許可對古巴發動新的敵對行動。學者分析，川普搶在新國會上任前出兵，是為了展現總統對軍事外交的絕對掌控權，雖然民主黨企圖以法案宣示抗衡，但面對否決權與立法拉鋸，府會衝突短期難有解方。此外，做為古巴盟友的中國，仍憂心美國將進一步在拉丁美洲清理中國勢力。
 
@@ -698,7 +722,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 美國駐中國大使館公布今天（31日）在微信公眾號發文，列出今年被分享最多的10則內容，中國旅美異議藝術...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/6bd45b6e-9588-4e19-b7fa-867bfff0edd5.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國駐中國大使館31日在微信公眾號發文，列出今年被分享最多的10則內容，中國旅美異議藝術家高兟被以侵害英雄烈士名譽罪判刑3年的消息上榜。(翻攝美國駐華大使館官網)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F6bd45b6e-9588-4e19-b7fa-867bfff0edd5.jpg&q=75"></div><p align="center"><em>美國駐中國大使館31日在微信公眾號發文，列出今年被分享最多的10則內容，中國旅美異議藝術家高兟被以侵害英雄烈士名譽罪判刑3年的消息上榜。(翻攝美國駐華大使館官網)</em></p>
 
 美國駐中國大使館公布今天（31日）在微信公眾號發文，列出今年被分享最多的10則內容，中國旅美異議藝術家高兟被以侵害英雄烈士名譽罪判刑3年的消息上榜，其餘有4則內容則與美中元首互動有關。
 
@@ -722,7 +746,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 中國官媒央視新聞報導，中國國家主席習近平和俄羅斯總統普丁（Vladimir Putin）互致新年賀電，習近平強...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/efd57929-cfb4-4184-869b-6b68310d574a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國國家主席習近平（右）和俄羅斯總統普丁（左）互致新年賀電。資料照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fefd57929-cfb4-4184-869b-6b68310d574a.jpg&q=75"></div><p align="center"><em>中國國家主席習近平（右）和俄羅斯總統普丁（左）互致新年賀電。資料照。</em></p>
 
 中國官媒央視新聞報導，中國國家主席習近平和俄羅斯總統普丁（Vladimir Putin）互致新年賀電，習近平強調願和普丁在2027年繼續保持密切交往。俄烏戰爭背景下，中俄貿易額2026年創下歷史新高。
 
@@ -746,7 +770,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 上海在年底前清退(強制退場)不合規網約車(網路預約計程車)引發爭議。中國知名經濟學者周其仁對此表達不...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261225000115.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海交通新規清退不合規網約車(網路預約計程車)，消費者反映「叫車難」。圖為上海虹橋機場第2航廈搭乘網約車處。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261225000115.jpg&q=75"></div><p align="center"><em>上海交通新規清退不合規網約車(網路預約計程車)，消費者反映「叫車難」。圖為上海虹橋機場第2航廈搭乘網約車處。</em></p>
 
 上海在年底前清退(強制退場)不合規網約車(網路預約計程車)引發爭議。中國知名經濟學者周其仁對此表達不解，並質疑在中國當前經濟景氣偏弱的情況下，透過行政手段提高門檻、將一部分從業人員擠出市場，所產生的社會壓力將由誰來承接。
 
@@ -780,7 +804,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 「想想論壇」30日發布「2026中國觀測報告」，作者之一、台灣大學政治學系副教授陶儀芬接受央廣訪問時指...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261230000054.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台大政治學系副教授陶儀芬指出，中國唯有放棄習近平「十五五規劃」重國安、輕民生的政策，才可能避免陷入長期停滯。資料照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261230000054.jpg&q=75"></div><p align="center"><em>台大政治學系副教授陶儀芬指出，中國唯有放棄習近平「十五五規劃」重國安、輕民生的政策，才可能避免陷入長期停滯。資料照。</em></p>
 
 「想想論壇」 30 日發布「 2026 中國觀測報告」，作者之一、台灣大學政治學系副教授陶儀芬接受央廣訪問時指出，中國憑藉著高儲蓄率及中央集權制度，在房市泡沫化後仍保有韌性，但這樣的體制卻可能導致其經濟逐漸失去自我修復能力，唯有放棄習近平「十五五規劃」重國安、輕民生的政策，才可能避免陷入長期停滯。
 
@@ -806,7 +830,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 中國市場監管總局昨天(30日)祭出「外賣平台補貼行為規範10條」，要求外賣平台良性競爭，不得透過長期、...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/fcd7ded4-3bde-4b2c-8e1e-a9d3a69518f7.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國市場監管總局30日祭出「外賣平台補貼行為規範10條」，要求外賣平台良性競爭。圖為中國外賣平台淘寶閃購在上海市地鐵站內的廣告。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Ffcd7ded4-3bde-4b2c-8e1e-a9d3a69518f7.jpg&q=75"></div><p align="center"><em>中國市場監管總局30日祭出「外賣平台補貼行為規範10條」，要求外賣平台良性競爭。圖為中國外賣平台淘寶閃購在上海市地鐵站內的廣告。</em></p>
 
 中國市場監管總局昨天(30日)祭出「外賣平台補貼行為規範10條」，要求外賣平台良性競爭，不得透過長期、大額補貼排除、限制市場競爭；不得變相要求商家、平台外送員承擔補貼成本。
 
@@ -834,7 +858,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 美國總統川普於美國時間12月30日簽署了《法輪功與活摘器官受害者保護法案》(S.4009)，正式成為美國法律...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/ae04307f-2ec8-4f1d-bc32-c9ae39c5e9a9.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國總統川普於美國時間12月30日簽署了《法輪功與活摘器官受害者保護法案》(S.4009)，正式成為美國法律。(資料照/X@POTUS)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fae04307f-2ec8-4f1d-bc32-c9ae39c5e9a9.jpg&q=75"></div><p align="center"><em>美國總統川普於美國時間12月30日簽署了《法輪功與活摘器官受害者保護法案》(S.4009)，正式成為美國法律。(資料照/X@POTUS)</em></p>
 
 美國總統川普於美國時間 12 月 30 日簽署了《法輪功與活摘器官受害者保護法案》 (S.4009) ，正式成為美國法律。新法通過後，美國政府必須在 180 天內向國會提交名單，列出經認定在中國境內蓄意並直接從事或協助強摘器官的人士，並對名單人士實施制裁。
 
@@ -862,7 +886,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 早年中國控制生育，但今天，政府卻急著打電話催生、發放育兒補貼與免費保健品。2016年中國實施「全面二...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/198dc366-0a23-4c6c-aadc-bd2694c5f624.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F198dc366-0a23-4c6c-aadc-bd2694c5f624.jpg&q=75"></div>
 
 全面二孩政策實施滿十年，儘管中國政府從限制生育轉向積極催生，卻未能扭轉生育率持續下滑的趨勢。（AI生成）
 
@@ -880,7 +904,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 北京獨立家庭教會「香柏之家」12月20日突遭跨省市抓捕，至少25名骨幹與信徒被帶走，至今仍有14人下落不...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/994891d3-6ca2-4d4a-a7fe-28e2b961de1f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>北京獨立家庭教會「香柏之家」多名成員與信徒日前突遭拘捕。圖為「香柏之家」資深律師馮雪薇。(圖取自對華援助新聞網)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F994891d3-6ca2-4d4a-a7fe-28e2b961de1f.jpg&q=75"></div><p align="center"><em>北京獨立家庭教會「香柏之家」多名成員與信徒日前突遭拘捕。圖為「香柏之家」資深律師馮雪薇。(圖取自對華援助新聞網)</em></p>
 
 北京獨立家庭教會「香柏之家」12月20日突遭跨省市抓捕，至少25名骨幹與信徒被帶走，至今仍有14人下落不明。對此，對華援助協會創辦人傅希秋表示，中共對獨立家庭教會的打壓已從基本控制轉變為滅絕政策，宛如重回文革時期。他敦促北京依人權公約放人，並呼籲家屬勇敢發聲。
 
@@ -920,7 +944,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 蒙古日前在烏蘭巴托甘丹寺舉行坐床儀式，一名經西藏精神領袖達賴喇嘛(Dalai Lama)認定的11歲轉世靈童，...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/018bb6a9-bfcb-4794-92fd-f33d91471860.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>蒙古國29日確立一名經達賴喇嘛認定的11歲的男孩為該國的精神領袖，確認他為哲布尊丹巴呼圖克圖(Jebtsundamba Khutuktu)的第十世轉世。（AFP)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F018bb6a9-bfcb-4794-92fd-f33d91471860.jpg&q=75"></div><p align="center"><em>蒙古國29日確立一名經達賴喇嘛認定的11歲的男孩為該國的精神領袖，確認他為哲布尊丹巴呼圖克圖(Jebtsundamba Khutuktu)的第十世轉世。（AFP)</em></p>
 
 蒙古日前在烏蘭巴托甘丹寺舉行坐床儀式，一名經西藏精神領袖達賴喇嘛( Dalai Lama) 認定的 11 歲轉世靈童，正式成為「第十世哲布尊丹巴呼圖克圖」( Jebtsundamba Khutuktu) ，在蒙古廣泛被稱為「博格多」，也是蒙古地位最高的藏傳佛教領袖。中國外交部發言人毛寧隨即表示，敦促蒙方重視中方立場，抵禦外部勢力特別是達賴集團插手干預。蒙古政府官員全數缺席，儀式照常完成。中國管得到別國官員出不出席，管不到信仰。
 
@@ -948,7 +972,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 中國公布將於2027年2月1日起實施「反間諜法實施條例」，細化涉及間諜行為及間諜行為以外的危害國家安全...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/fdbfbcf0-84f4-4611-ae0c-badd101126b3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國國務院總理李強日前簽署國務院令，公布「反間諜法實施條例」，自2027年2月1日起施行，共有6章46條。資料照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Ffdbfbcf0-84f4-4611-ae0c-badd101126b3.jpg&q=75"></div><p align="center"><em>中國國務院總理李強日前簽署國務院令，公布「反間諜法實施條例」，自2027年2月1日起施行，共有6章46條。資料照。</em></p>
 
 中國公布將於2027年2月1日起實施「反間諜法實施條例」，細化涉及間諜行為及間諜行為以外的危害國家安全行為，當中包括利用網路、數據、人工智慧(AI)或無人駕駛航空器(無人機)等危害國家安全；以及對海外中國機構、組織、公民的安全和正當權益實施侵害的行為。
 
@@ -980,7 +1004,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 風靡全球的HBO全新「哈利波特」(Harry Potter)影集於25日開播，但此前宣布會全球同步播出的中國騰訊...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/a7fee3b4-b41a-4baf-b959-f240fb246871.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>哈利波特系列小說作者JK羅琳(J.K. Rowling)(圖)轉發有關「維吾爾婦女在中國面臨大規模拘留和監控」的貼文，引發外界關注。資料照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fa7fee3b4-b41a-4baf-b959-f240fb246871.jpg&q=75"></div><p align="center"><em>哈利波特系列小說作者JK羅琳(J.K. Rowling)(圖)轉發有關「維吾爾婦女在中國面臨大規模拘留和監控」的貼文，引發外界關注。資料照。</em></p>
 
 風靡全球的HBO全新「哈利波特」(Harry Potter)影集於25日開播，但此前宣布會全球同步播出的中國騰訊視頻，至今仍未有上線該劇。有中國網友猜測，事件是否與哈利波特原作者JK羅琳(J.K.Rowling)早前轉發有關「維吾爾婦女在中國面臨大規模拘留和監控」的貼文有關。
 
@@ -1004,7 +1028,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 2026-12-30 18:44(12-30 18:44更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/65ac45eb-6b5b-4236-be8f-0d46f956ddf6.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F65ac45eb-6b5b-4236-be8f-0d46f956ddf6.jpg&q=75"></div>
 
 緬甸總統敏昂萊（左）訪問香港，香港行政長官李家超（右）30日在禮賓府與敏昂萊會面。(翻攝香港政府新聞網)
 
@@ -1026,7 +1050,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 當產業界及股市投資人擔心美國AI資料中心建置是否延遲之際，美國聯邦傳播委員會(FCC)於2026年底批准...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/ae4eb49f-0e0a-41b8-b5da-1e2cd506c823.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國FCC於2026年底批准輝達(NVIDIA)支持的新創公司Starcloud部署並營運最多8萬8000枚衛星，使得太空資料中心再度引發市場關注。示意圖。(Magnific圖庫)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2Fae4eb49f-0e0a-41b8-b5da-1e2cd506c823.jpg&q=75"></div><p align="center"><em>美國FCC於2026年底批准輝達(NVIDIA)支持的新創公司Starcloud部署並營運最多8萬8000枚衛星，使得太空資料中心再度引發市場關注。示意圖。(Magnific圖庫)</em></p>
 
 當產業界及股市投資人擔心美國AI資料中心建置是否延遲之際，美國聯邦傳播委員會(FCC)於2026年底批准輝達(NVIDIA)支持的新創公司Starcloud部署並營運最多8萬8000枚衛星，這是FCC第2度核准太空資料中心網路計畫，可望為台灣科技產業發展開拓太空算力新藍海。 台新證券指出，因地面資料中心面臨電力及土地限制，而太空資料中心具備太陽能發電、全球部署及降低部分地面災害風險等優勢，因此太空算力成為新興發展方向。 台新證券指出，太空資料中心將開啟衛星新興應用，SpaceX(Starmind)與Google(Suncatcher)布局，2027年將進行跨衛星高速互連及協同運算驗證，2028年後可望逐步商業化，除與地面的資料中心互補，將進一步擴大衛星產業的潛在市場規模。 此外，美國總統川普於去年(2026年)12月30日已簽署「美國國家航空暨太空總署(NASA)授權法案」，法案內容包括強化與台灣進行大氣研究、衛星計畫、科學教育及其他互惠性太空研究與應用等4大範圍合作，預料將進一步推進雙方太空及先進製造技術交流與人才互動。 台新證券最新報告指出，低軌衛星具備低延遲、高頻寬特性，運行高度約200至2000公里，軌道越低、延遲越低；不過單顆衛星覆蓋範圍較小，因此需要部署大量衛星來組成星系。 台新證券預期，太空產業的星系部署在2027年將持續擴張，2028年可望加速成長，低軌衛星業者SpaceX持續部署Starlink V3；亞馬遜低軌衛星公司(Amazon LEO)將隨著外部火箭運力到位，可望加速建置低軌衛星。 低軌衛星與毫米波通訊元件廠昇達科表示，樂觀看待客戶積極部署衛星及相關發射計畫，不僅看好SpaceX近期的規劃，太空中仍然還有許多應用正處於開發階段，需求會在未來逐漸湧現。 鐳洋科技日前宣布獲經濟部產業發展署「產業升級創新平台輔導計畫」核定支持，正式啟動為期3年的「多波束寬頻通訊酬載開發計畫」。本計畫將以Ka頻段高頻寬多波束通訊酬載為核心，結合模組化設計、射頻與產測驗證能力，並透過16U立方衛星平台進行在軌驗證，建立可支援未來大型商業星系與次世代太空任務的關鍵系統能力。 萊德光電擁有高功率雷射在封裝與散熱的技術累積，2026年上半年營收成長主要來自低軌衛星相關布局，上半年衛星雷射通訊被動元件營收年增率37%。
 
@@ -1040,7 +1064,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 普發現金時程出爐，財政部今天(23日)表示，明年1月20日至1月24日開放登記網站預登記，依身分證字號及居...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/77207d3e-6c55-4b1d-8116-e2cf22a7d34f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年度「AI紅利全民共享」普發現金新台幣1萬元時程，1月20日起預登記、1月26日首批入帳，ATM與郵局領現則於2月中旬後陸續開放。(財政部提供)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F77207d3e-6c55-4b1d-8116-e2cf22a7d34f.jpg&q=75"></div><p align="center"><em>2027年度「AI紅利全民共享」普發現金新台幣1萬元時程，1月20日起預登記、1月26日首批入帳，ATM與郵局領現則於2月中旬後陸續開放。(財政部提供)</em></p>
 
 普發現金時程出爐，財政部今天(23日)表示，明年1月20日至1月24日開放登記網站預登記，依身分證字號及居留證號尾數分流，1月25日起全面開放「登記入帳」，1月26日為首批入帳日；ATM領現與郵局領現分別在2月15日及2月22日陸續開放，民眾可依意願選擇管道。
 
@@ -1066,7 +1090,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 行政院規劃在2027年度(民國116年)中央政府總預算中編列新台幣2,357億，推動「AI紅利全民共享」每人普發...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/06a69758-1b1d-46fc-a8b3-c5bb8f92e594.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>財政部長莊翠雲在1日登出的自由時報影音專訪時，特別針對普發現金的發放時程以及管道詳盡說明。(圖/自由時報提供)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F06a69758-1b1d-46fc-a8b3-c5bb8f92e594.jpg&q=75"></div><p align="center"><em>財政部長莊翠雲在1日登出的自由時報影音專訪時，特別針對普發現金的發放時程以及管道詳盡說明。(圖/自由時報提供)</em></p>
 
 行政院規劃在2027年度(民國116年)中央政府總預算中編列新台幣2,357億，推動「AI紅利全民共享」每人普發現金1萬元，立法院已經於去年(2026年)同意先行動支這筆預算。財長部長莊翠雲於今天(1日)刊登出的專訪時表示，普發現金首批1月26日入帳，一般領取期限至8月31日。
 
@@ -1096,7 +1120,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 2027年即將到來，金管會今天(29日)公布保險業六大新制，將陸續上路。涵蓋「數位資安防護、保單資訊揭露...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/a2517282-b08c-4551-873f-ebbad53bfba2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金管會29日公布保險業6大新制。圖為保險局副局長蔡火炎。資料照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fa2517282-b08c-4551-873f-ebbad53bfba2.jpg&q=75"></div><p align="center"><em>金管會29日公布保險業6大新制。圖為保險局副局長蔡火炎。資料照。</em></p>
 
 2027年即將到來，金管會今天(29日)公布保險業六大新制，將陸續上路。涵蓋「數位資安防護、保單資訊揭露、弱勢借款紓困、機車駕訓獎勵」等四大民眾有感措施，以及「放寬創投持股限制、新增專案投資事業」2項引導保險資金挹注實體經濟的法規鬆綁，全面強化保戶權益與資金運用效率。
 
@@ -1122,7 +1146,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 2026-12-21 13:45(12-21 13:47更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261130000015.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261130000015.jpg&q=75"></div>
 
 台股21日終場上漲1083點，收在39520點，連續第4個交易日收紅。資料照片。
 
@@ -1138,7 +1162,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 為降低勞工從屋頂墜落、施工架倒塌等重大職災發生的風險，勞動部今天(22日)公告，明年元旦起，雇主在安...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/264c5ded-c0be-4c86-b332-ff55a19c5571.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>勞動部表示，明年元旦起，雇主在安排勞工從事法定危險作業前，必須先完成風險評估、做好安全防護，並向勞動檢查機構通報。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F264c5ded-c0be-4c86-b332-ff55a19c5571.jpg&q=75"></div><p align="center"><em>勞動部表示，明年元旦起，雇主在安排勞工從事法定危險作業前，必須先完成風險評估、做好安全防護，並向勞動檢查機構通報。</em></p>
 
 為降低勞工從屋頂墜落、施工架倒塌等重大職災發生的風險，勞動部今天(22日)公告，明年元旦起，雇主在安排勞工從事法定危險作業前，必須先完成風險評估、做好安全防護，並向勞動檢查機構通報。新制上路初期將有3個月的宣導及輔導期。
 
@@ -1164,7 +1188,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 賴清德總統今天(1日)表示，已指示行政院應研究將水庫上的光電板移到滯洪池或適合的地方，讓民眾安心...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/20270101000070.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>賴總統發表2027新年談話並回答媒體提問。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F20270101000070.jpg&q=75"></div><p align="center"><em>賴總統發表2027新年談話並回答媒體提問。</em></p>
 
 賴清德 總統今天(1日)表示，已指示行政院應研究將水庫上的光電板移到滯洪池或適合的地方，讓民眾安心。經濟部表示，光電長期成為特定炒作與假訊息標靶，即便政府已公開歷年檢測數據並呼籲理性討論，沒有科學證據的不實抹黑仍大量流傳，徒增民眾憂心，經濟部正著手研議將水庫型光電板移至更合適場域。
 
@@ -1182,7 +1206,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 2027-01-01 17:20(01-01 17:21更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/6d14b671-5a6f-4d97-ba05-73a3fc853b8c.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F6d14b671-5a6f-4d97-ba05-73a3fc853b8c.jpg&q=75"></div>
 
 中油宣布，1月桶裝瓦斯不漲價。 (圖:中央社檔案照)
 
@@ -1202,7 +1226,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 賴清德總統元旦談話聚焦六大施政方向，對此，工商團體表示，台灣經濟受惠於AI產業快速成長，但傳統產業...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/8fdf6ce5-68d0-4de1-afb2-9c43ab68fe7e.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>商總理事長許舒博認為，台灣受惠於AI產業快速發展，但傳統產業與AI供應鏈的連結仍顯不足，如何加速產業轉型升級，並接軌AI供應鏈，是未來需要努力的方向。(資料照/謝佳興 攝)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F8fdf6ce5-68d0-4de1-afb2-9c43ab68fe7e.jpg&q=75"></div><p align="center"><em>商總理事長許舒博認為，台灣受惠於AI產業快速發展，但傳統產業與AI供應鏈的連結仍顯不足，如何加速產業轉型升級，並接軌AI供應鏈，是未來需要努力的方向。(資料照/謝佳興 攝)</em></p>
 
 賴清德總統元旦談話聚焦六大施政方向，對此，工商團體表示，台灣經濟受惠於AI產業快速成長，但傳統產業能否同步受惠，仍是一大挑戰。也呼籲台灣不能過度仰賴美國市場，仍須穩固中國、香港及東南亞等既有出口市場。此外，長期供電能否穩定、兩岸關係能否維持和平，也是企業高度關注的兩大投資因素。
 
@@ -1230,7 +1254,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 立法院財政委員會已於去年(2026年)12月23日初審通過《國家金融安定基金設置及管理條例》修正草案，將國...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/06a69758-1b1d-46fc-a8b3-c5bb8f92e594.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>財政部長莊翠雲表示，由於朝野具高度共識，期盼《國家金融安定基金設置及管理條例》修正草案於2027年初完成三讀程序，進一步強化穩定台股的護盤量能。(圖/自由時報提供)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F06a69758-1b1d-46fc-a8b3-c5bb8f92e594.jpg&q=75"></div><p align="center"><em>財政部長莊翠雲表示，由於朝野具高度共識，期盼《國家金融安定基金設置及管理條例》修正草案於2027年初完成三讀程序，進一步強化穩定台股的護盤量能。(圖/自由時報提供)</em></p>
 
 立法院財政委員會已於去年(2026年)12月23日初審通過《國家金融安定基金設置及管理條例》修正草案，將國安基金規模從現行新台幣5千億元上限擴增至1兆。財政部長莊翠雲於今天(1日)刊出的專訪時表示，由於朝野具高度共識，期盼於2027年初完成三讀程序，進一步強化穩定台股的護盤量能。
 
@@ -1241,31 +1265,5 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 莊翠雲也表示，去年12月23日立法院財政委員會已經初審通過《國家金融安定基金設置及管理條例》修正草案，將國安基金規模從現行新台幣5千億元上限擴增至1兆。在資金來源結構上，維持向四大基金借款上限3,000億元不變，但刪除向金融機構借款最高2,000億元的單一上限限制，賦予基金調度更高的彈性。
 
 她也期盼修正草案能於2027年初順利三讀通過，讓國安基金具備更充足的銀彈，維護台灣金融市場穩定。
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
-### MyData 遭駭 金管會：民眾若換身分證字號 金融服務衝擊大
-
-*2026-12-31 21:19｜陳林幸虹*
-
-[Rti央廣新聞] 政府個人化資料自主運用平台(MyData)遭駭客入侵，引發民眾擔心金融帳戶安全。金管會今天(31日)表示，目...
-
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/f1d2b37d-9e8f-4025-900d-8e0c158f93f8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>針對MyData 遭駭事件， 金管會表示，民眾若換身分證字號， 金融服務衝擊較大。資料照片。</em></p>
-
-政府個人化資料自主運用平台(MyData)遭駭客入侵，引發民眾擔心金融帳戶安全。 金管會 今天(31日)表示，目前並沒有金融機構系統受影響，也沒有銀行資料外洩，未接獲金融機構重大偶發事件通報。不過，若有民眾因保險起見更換身分證字號，對後續金融服務衝擊較大。
-
-數位發展部29日證實，MyData全台共有45.89萬民眾戶籍外洩，資料恐遭駭客不當下載或讀取，占全國總戶數約4.6%。
-
-金管會銀行局副局長張嘉魁指出，銀行在MyData服務中扮演資料接收者的角色，經客戶授權後單向取得資料，無法從MyData反向連結到銀行的客戶資料，因此客戶資料不受影響，目前也沒有接到金融機構申報重大偶發事件。
-
-證期局副局長黃仲豪表示，清查後只有3家證券商介接MyData，主要用來讓民眾免附財力證明，期貨商和投信則沒有介接。事件發生後，這3家券商已各自採取關閉連線、強化API連線監控或加強身分驗證等措施，民眾仍可透過其他管道提供財力證明，不影響業務運作。
-
-金管會資訊服務處處長林裕泰表示，此次MyData外洩主要涉及戶籍資料，並未包含銀行帳戶、信用卡等金融資訊，因此對金融服務沒有直接衝擊。不過，若民眾因此更換身分證字號，由於金融機構多以身分證字號建立客戶基本資料，勢必牽動銀行、證券及保險等金融服務。
-
-林裕泰也指出，民眾一旦變更身分證字號，須通知往來金融機構辦理基本資料變更，至於新舊資料如何對照、串接，則由各金融機構依內部作業程序處理。
-
-對於外界擔心個資遭冒用申辦信用卡或貸款，林裕泰強調，金融機構確認客戶身分不會只憑身分證字號，而是依不同風險採取多重驗證，包括密碼搭配驗證器App一次性密碼、安全金鑰等雙因子認證，單憑戶籍資料並不代表能成功冒辦帳戶或信用卡。金管會也將要求金融機構加強異常交易監控，留意可疑申辦案件。
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台

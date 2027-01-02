@@ -1,18 +1,18 @@
-### Taiwan's vice president visits Austria amid China tensions
+### Iran retaliates after US, Israel launch new strikes
 
-*2027-01-02 10:51*
+*2027-01-02 11:31*
 
-Vice President Hsiao Bi-khim described the trip as "cultural diplomacy" after she returned to Taipei on Saturday. Beijing often reacts sharply to any meetings between Taiwanese leaders and foreign officials.
+Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US. Iran has fired missiles at Israel and countries across the Gulf in retaliation. DW has more.
 
 標籤：News
 
 
 ---
-### US, Israel launch new strikes on Iran as Tehran retaliates
+### Taiwan's vice president visits Austria amid China tensions
 
-*2027-01-02 10:40*
+*2027-01-02 10:51*
 
-Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US. Iran has fired missiles at Israel and countries across the Gulf in retaliation. DW has more.
+Vice President Hsiao Bi-khim described the trip as "cultural diplomacy" after she returned to Taipei on Saturday. Beijing often reacts sharply to any meetings between Taiwanese leaders and foreign officials.
 
 標籤：News
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2027-01-02T10:29:11.789000+00:00</updated>
+  <updated>2027-01-02T11:18:06.271000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/2dfprbky8g3jz</id>
+    <title>生意下滑的招術。全聯福利中心的老板是民進黨的大金主，前些日子因全省發動不買全聯物品，因此生意大受影響，生意蕭條結果成門可羅雀，如今採取變通方式誘使消費者上門購物…</title>
+    <updated>2027-01-02T11:18:06.271000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>生意下滑的招術。全聯福利中心的老板是民進黨的大金主，前些日子因全省發動不買全聯物品，因此生意大受影響，生意蕭條結果成門可羅雀，如今採取變通方式誘使消費者上門購物來的。
+</p>]]></content>
+    <link href="https://cofacts.tw/article/2dfprbky8g3jz"/>
+    <summary>生意下滑的招術。全聯福利中心的老板是民進黨的大金主，前些日子因全省發動不買全聯物品，因此生意大受影響，生意蕭條結果成門可羅雀，如今採取變通方式誘使消費者上門購物來的。</summary>
+    <published>2027-01-02T11:18:06.271000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/3l3dmkauakky9</id>
     <title>每次檔名都不一樣</title>
@@ -1502,25 +1515,5 @@
     <link href="https://cofacts.tw/article/12ekxq79u723p"/>
     <summary>https://news.ebc.net.tw/news/living/588451?fbclid=IwdGRzaAWjFJhjbGNrBaMTsWV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfAx_sM_GTbharTH46L5hZhbwabGej3MWjH8AaAJrsuo1Y0bzSisyYoLEVCRo_aem_OOB1</summary>
     <published>2026-12-31T11:49:31.123000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/b1faeeh9aq1y</id>
-    <title>⚠️各位高雄人注意⚠️</title>
-    <updated>2026-12-31T11:26:45.182000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>就是元旦‼️高雄將新增2處科技執法
-</p>
-<p>鳳山區青年路二段及文化路口
-</p>
-<p>鳥松區環湖路近文前路口
-</p>
-<p>小心守護荷包🙂‍↕️
-</p>]]></content>
-    <link href="https://cofacts.tw/article/b1faeeh9aq1y"/>
-    <summary>⚠️各位高雄人注意⚠️</summary>
-    <published>2026-12-31T11:26:45.182000+00:00</published>
   </entry>
 </feed>

@@ -4,7 +4,7 @@
 
 据越通社报道，越南政府总理黎明兴要求政府办公厅继续大力革新思维和工作方式，提升战略参谋能力，有效发挥政府工作协调作用，主动提出解决各类新问题的方案，满足国家新阶段发展要求。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0014-5393.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黎明兴总理在河内出席政府办公厅2026年工作总结暨2027年任务部署会议并发表指导讲话。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0014-5393.jpeg&q=75"></div><p align="center"><em>黎明兴总理在河内出席政府办公厅2026年工作总结暨2027年任务部署会议并发表指导讲话。图自越通社</em></p>
 
 12月30日下午，黎明兴总理在河内出席政府办公厅2026年工作总结暨2027年任务部署会议并发表指导讲话。
 
@@ -18,7 +18,7 @@
 
 全年，政府办公厅还参谋提交国会和国会常务委员会审议通过61部法律、2项法令和13项规范性法律文件决议，并推动政府和政府总理颁布职权范围内的近500份规范性法律文件。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0015-4817.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Ctri</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0015-4817.jpeg&q=75"></div><p align="center"><em>Ctri</em></p>
 
 政府总理黎明兴发表讲。图自越通社
 
@@ -48,7 +48,7 @@
 
 据越通社报道，12月28日下午，在中国广西壮族自治区桂林市出席湄公河—澜沧江合作第五次领导人会议期间，越南政府总理黎明兴会见了中国从事交通运输、物流和发动机制造领域两家大型企业的领导人。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2026_12_28/thu-tuong-le-minh-hung-tiep-ong-ly-han-duong-chu-tich-hoi-dong-quan-tri-cong-ty-co-phan-co-khi-yuchai-quang-tay-anh-ttxvn-6827.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴会见玉柴集团党委书记、董事长李汉阳。图：越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2026_12_28%2Fthu-tuong-le-minh-hung-tiep-ong-ly-han-duong-chu-tich-hoi-dong-quan-tri-cong-ty-co-phan-co-khi-yuchai-quang-tay-anh-ttxvn-6827.jpg&q=75"></div><p align="center"><em>越南政府总理黎明兴会见玉柴集团党委书记、董事长李汉阳。图：越通社</em></p>
 
 会见时，玉柴集团党委书记、董事长李汉阳表示，玉柴是中国最大的发动机制造企业之一，自1997年进入越南市场以来，该集团为越南市场提供19万多台发动机，应用于卡车、客车、工程机械、农业机械、船舶和发电设备等领域。特别是玉柴与金龙汽车在顺化合作建设的汽车发动机生产制造厂，已达到世界领先的高度自动化水平。
 
@@ -64,7 +64,7 @@
 
 *同日，越南政府总理黎明兴还会见了北部湾国际港务集团党委书记、董事长胡华平。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2026_12_28/thu-tuong-le-minh-hung-tiep-ong-ho-hoa-binh-chu-tich-hoi-dong-quan-tri-tap-doan-cang-vu-quoc-te-vinh-bac-bo-quang-tay-anh-ttxvn-5328.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2026_12_28%2Fthu-tuong-le-minh-hung-tiep-ong-ho-hoa-binh-chu-tich-hoi-dong-quan-tri-tap-doan-cang-vu-quoc-te-vinh-bac-bo-quang-tay-anh-ttxvn-5328.jpg&q=75"></div>
 
 越南政府总理黎明兴还会见了北部湾国际港务集团党委书记、董事长胡华平。图：越通社
 
@@ -88,11 +88,35 @@
 
 
 ---
+### 经常检查并纠正党旗使用情况
+
+*2027-01-02 18:58｜秋红*
+
+胡志明市市委宣教处刚颁布要求严格落实党中央书记处关于越南共产党党旗及其使用的第99号《规定》的公文。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2027%2Fyqdxlbjwq%2F2027_01_02%2Fz6555569294557-a981f7fbf236a5471c88605234a91c7d-8946-8341jpg-4578jpg-6254.jpg&q=75"></div>
+
+过去期间，胡志明市开展落实第99号《规定》已有助确保政治、社会活动的会场布置及礼仪装饰庄重、划一。
+
+然而，若干机关、单位及地方在使用党旗、党旗图像和“锤子与镰刀”标志时，仍未遵守有关形状、比例、颜色及尺寸的规定；党旗与国旗的悬挂位置和规格也不规范。部分单位未经核对或比对标准格式，便使用人工智能或从互联网下载图片来制作宣传品。
+
+胡志明市市委宣教处建议继续向干部、党员、共青团员、会员及民众贯彻和宣传第99号《规定》，阐明党旗的神圣意义，以及有关党旗形状、尺寸和颜色的具体规定。
+
+党旗的宽度必须为长度的三分之二，旗面为鲜红色，“锤子与镰刀”标志为鲜黄色。
+
+在会场礼仪装饰中，党旗必须紧邻国旗悬挂（从下往上或从外向内观看，党旗在左，国旗在右），确保两面旗帜尺寸相当、新旧程度一致，悬挂高度齐平。党旗、胡志明主席塑像、标语、会议及仪式标题的布局必须庄重、协调、和谐，包括使用LED屏幕及宣传品时也应遵守这一要求。
+
+干部、党员和民众应发挥先锋模范作用，在家中悬挂党旗和国旗，并在节日、春节及重大政治社会活动期间，建设党旗、国旗主题旗帜街道。
+
+標籤：党旗、国旗、第99号规定、会场布置、胡志明市、胡志明市市委宣教处、胡志明主席塑像、旗帜街道、党建工作
+
+
+---
 ### 2026年越南外交：将地位转化为发展资源
 
 *2027-01-02 15:30*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_02/potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-dien-dan-hop-tac-kinh-te-chau-a-thai-binh-duong-apec-lan-thu-33-9165024-3-5415.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴在2027年外交行业任务部署会议上发表讲话。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_02%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-dien-dan-hop-tac-kinh-te-chau-a-thai-binh-duong-apec-lan-thu-33-9165024-3-5415.jpg&q=75"></div><p align="center"><em>越南政府总理黎明兴在2027年外交行业任务部署会议上发表讲话。图自越通社</em></p>
 
 据越通社报道，如果说2026年表明越南在国际关系中保持主动格局，那么这一地位的价值，最终要用国家、企业和人民获得的切实利益来衡量。这也是越南政府总理黎明兴对外交部门提出的要求：从扩大关系转向提高合作质量与效果，从签署转向落实承诺，从拓展市场转向提升越南在价值链中的地位，从参与转向贡献并塑造规则。
 
@@ -104,7 +128,7 @@
 
 孙生成大使表示，两国领导人直接签署结束谈判声明，体现高层政治承诺，有助于降低实施过程中出现逆转的风险。范光荣大使则认为，为更好利用机会，越南经济和企业需要提升到新的价值层级，提高竞争力并更深度参与价值链。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_02/viet-nam-efta-tang-toc-dam-phan-fta-8610058-7044.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_02%2Fviet-nam-efta-tang-toc-dam-phan-fta-8610058-7044.jpg&q=75"></div>
 
 越南代表团与瑞士方面代表讨论越南与欧洲自由贸易联盟（EFTA）自由贸易协定第19轮谈判内容。图自越通社
 
@@ -118,7 +142,7 @@
 
 2026年11月19日在中国深圳接任2027年APEC东道主角色，为越南发挥地位并为塑造地区经济合作作出贡献开辟机会。预计200多项活动将在7个省、市举行，重点是在富国举行的领导人会议周。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_02/potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-apec-2026-va-tiep-nhan-vai-tro-chu-nha-apec-2027-9165205-2-6228.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_02%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-apec-2026-va-tiep-nhan-vai-tro-chu-nha-apec-2027-9165205-2-6228.jpg&q=75"></div>
 
 越南党中央总书记、国家主席苏林从中共中央总书记、国家主席习近平手中接任2027年第34次APEC东道主。图自越通社
 
@@ -140,7 +164,7 @@
 
 *2027-01-02 12:00*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_02/ava-maco-5824.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_02%2Fava-maco-5824.jpeg&q=75"></div>
 
 越南拥有稳定的发展基础和大量尚未充分开发的潜力，正成为澳门企业拓展旅游、会议展览（MICE）及演艺产业合作的前景广阔之地。双方在互联互通方面的共同需求，以及各自独特的优势，正为这一合作关系注入强劲动力。
 
@@ -164,7 +188,7 @@
 
 《越南—美国对等、公平与平衡贸易协定》（ART协定）签署后，将为出口和投资活动带来更多机遇，同时也在原产地透明度、原材料自主供应和提升越南企业竞争力等方面提出新要求。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_02/may-mac-9421jpg-6067.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>兴安省兴河乡第十制衣总公司（May 10）所属兴河Veston公司生产出口美国市场的西装。图：光福</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_02%2Fmay-mac-9421jpg-6067.jpg&q=75"></div><p align="center"><em>兴安省兴河乡第十制衣总公司（May 10）所属兴河Veston公司生产出口美国市场的西装。图：光福</em></p>
 
 越南木材与林产品协会副主席兼秘书长吴士怀认为，由于ART协定尚未正式签署，目前还不清楚哪些商品将维持20%的对等关税、哪些产品类别将适用0%的对等关税。
 
@@ -206,7 +230,7 @@
 
 据观察，在春和坊、盘棋坊、头顿坊、三胜坊等地，多家餐馆和面包店每份餐食涨价3000至5000元；部分化妆品店也宣布根据新的进货价格调整售价。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_02/img-0119-2009.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市MM Mega Market超市的顾客正在购物。诗红摄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_02%2Fimg-0119-2009.jpeg&q=75"></div><p align="center"><em>胡志明市MM Mega Market超市的顾客正在购物。诗红摄</em></p>
 
 对于建房或装修的居民来说，税费差额更加明显。西宁省环草乡建筑承包商吴军云分析，一栋临街房屋的主体工程及材料总费用约10亿元，过去按8%税率缴税为8000万元，如今税率升至10%，税款增至1亿元，额外增加2000万元。此外，沙石、水泥的运输费用也随车次上涨，迫使不少家庭削减工程项目或推迟施工计划。
 
@@ -228,49 +252,13 @@
 
 
 ---
-### 越南体育：新动力，新信心
-
-*2027-01-02 08:38｜武名海博士*
-
-越南体育满怀期待步入2027年。从年轻人才的成长、经验丰富运动员展现的本领，到社群体育运动日益旺盛的生命力，多年培育的基础正在开启新的发展前景。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_02/daihoithethaotphcm-9795jpg-2815.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年全国体育大会开幕式在胡志明市西贡河畔公园举行。图：黄朝</em></p>
-
-2026年末，射击运动员郑秋荣连续第三次当选全国最佳运动员，在这一荣誉的角逐中胜过前锋阮廷北。教练员陈氏巫和女子四人藤球队也在经历一年成功比赛后获得表彰。
-
-评选结果给那些投身于受关注程度不及足球的体育项目的人们带来了喜悦。有趣的是，秋荣和廷北正处于职业生涯的不同阶段。这位来自人民公安体育团的女射击手历经多项大赛历练，曾与奥运奖牌近在咫尺。
-
-与此同时，阮廷北正处于球员职业生涯的黄金年龄，从U23级别赛事到国家队，这两张面孔分处两条不同的道路，却同样为越南运动员在重大赛场上的竞争力注入了信心。
-
-对青少年足球而言，2026年U17世界杯上与新西兰3比3战平一役还将被多次提及。首次参加世界杯赛事便收获历史性的1分，对这批17岁的球员来说是宝贵的经历。
-
-与比利时、新西兰和马里交锋后，他们更清楚地认识到自身能力，以及现代足球的严苛要求。几年后，这些球员或许会成为廷北在国家队战袍下的队友。
-
-在其他体育项目中，资深运动员的坚持与韧性同样带来诸多鼓舞。两位台球选手陈决战和阮陈青字带领越南台球队夺得世界三库开伦团体赛冠军。他们的成功表明，越南运动员有能力在国际竞争激烈的体育项目中确立自己的地位。
-
-2027年9月在马来西亚举行的第34届东南亚运动会，将为越南体育的众多年轻选手提供展示实力的机会。对于首次参加这一体育盛会的运动员而言，超越自己的成绩，或在经验丰富的对手面前不落下风，同样是可喜的迹象。奖牌或许不会立即到来，但宝贵的经历将伴随他们走过前方的漫漫长路。
-
-另一个可喜信号来自日常体育生活。跑步赛事吸引数千人参加，羽毛球场、排球场和匹克球场日益热闹。
-
-在许多地方，带孩子参加足球、游泳或武术培训班，已成为家庭的常见选择。这种吸引力正在拓展体育发展空间，为赛事组织单位、企业、培训单位和从业者创造更多机会。
-
-一个孩子出于兴趣走进足球场，未必会成为职业球员，但正是在这样的训练活动中，他们对体育的热爱得以培养。在成千上万的孩子当中，谁又能预料不会涌现出足以接续前辈的新一代人才。当然，从群众运动的活力到顶尖成绩之间仍有很长的距离。
-
-年轻人才需要在营养、训练条件、运动医学保障和适当的参赛机会等方面得到悉心培养。一名运动员的职业生涯背后，还有默默耕耘的教练员，以及多年来坚持陪伴孩子的家庭所付出的心血。
-
-2027年初，当许多人仍在享受假期时，在训练场、射击馆和游泳池，运动员们依然在不同挑战中坚持训练，为即将到来的赛事做好准备。正是这日复一日的努力，让越南体育更有理由相信，这将是充满积极变化、走向成功的一年。
-
-標籤：越南体育、运动员、全国体育大会、射击运动员、教练员、足球、世界杯、国家队、台球选手、东南亚运动会
-
-
----
 ### 同奈市禄宁坊华人相济会新春联欢会
 
 *2027-01-02 16:33｜更新：2027-01-02 16:40｜小宇*
 
 同奈市禄宁坊华人相济会于元旦举行2027年新春联欢会，邀请胡志明市及各地华人社团代表、社会贤达和热心人士欢聚一堂，共叙乡情，喜迎新春。会上，该会总结2026年会务工作成果，并介绍2027年工作方向。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_02/687f2ee9-d76f-47d9-bef6-30d14374ae9c-8129.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>同奈市禄宁坊华人相济会理事与贵宾合影留念。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_02%2F687f2ee9-d76f-47d9-bef6-30d14374ae9c-8129.png&q=75"></div><p align="center"><em>同奈市禄宁坊华人相济会理事与贵宾合影留念。</em></p>
 
 据悉，禄宁华人相济会成立于2010年9月20日，目前共有110多户会员家庭，约410名会员。多年来，该会秉持团结互助、关怀乡亲的宗旨，积极推动会务发展，关心会员生活，并配合地方开展各项社会公益活动，在凝聚当地华人社群方面发挥了积极作用。
 
@@ -286,13 +274,43 @@
 
 
 ---
+### 海防市2027年瞄准42亿美元外资 优先布局半导体与新能源
+
+*2027-01-02 18:30*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_02%2Fpotal-hai-quan-khu-vuc-iii-dam-bao-hoat-dong-thong-suot-9256316-2595.jpg&q=75"></div><p align="center"><em>海防市Hateco国际港口。图自越通社</em></p>
+
+据越通社 报道，海防市继续成为越南全国吸引外商直接投资（FDI）的亮点，得益于该市坚定优先引进高质量项目，并确保行政审批流程顺畅、透明。一系列高科技、环境友好型项目投入运营，为这座港口城市迈入2027年进一步增强了内生动力。
+
+党中央政治局2026年6月8日签发的第10号决议明确，外资经济发展要坚持选择性合作导向，优先吸引高科技、高附加值以及能够对国内经济部门产生辐射带动作用的项目。海防市优先保障净地供应，并为符合绿色、现代标准的投资者提供现场手续办理支持。
+
+2026年，海防市获批设立面积达5300公顷的海防经济特区，获批至2050年南部沿海经济区总体规划（规模约2万公顷），并启动自由贸易区建设。三大动力空间包括亭武—吉海经济区、南部沿海经济区和海防经济特区。与此同时，自由贸易区被视为将各经济空间连接成统一生态系统的制度杠杆和平台。
+
+瑞士驻越南大使馆临时代办西比尔·巴赫曼（Sibylle Bachmann）表示，凭借战略性深水港、不断扩大的高科技生产基地以及日益完善的创新生态系统，海防市正日益巩固其作为连接越南与全球价值链门户的地位。
+
+美国驻越南大使詹妮弗•威克斯（Jennifer Wicks）表示，海防市在半导体技术、数字经济、绿色物流以及人力资源培训等方面的优先发展导向，均与美国在全面战略伙伴关系框架下的合作项目高度契合。她鼓励更多美国企业和研究机构赴该港口城市探寻机遇、开展投资促进考察并实现长期发展。
+
+2026年，海防市预计吸引外商直接投资44.5亿美元，较2025年增长近54%。各工业区和经济区吸引国内直接投资（DDI）超过57.88万亿越盾，完成23.4万亿越盾计划的247.39%，其中包括39个新批项目和16个增资项目。
+
+海防经济区管理委员会主任范文钢表示，2026年内，全市共有8个工业区获批设立、获批投资主张并同时获批投资者；11个工业区开工建设；10个工业区分区规划方案获批，超额完成计划2个方案。
+
+2027年，海防市提出向各工业区和经济区吸引37亿至42亿美元外商直接投资的目标，优先引进半导体、电子、物流和新能源项目。该市将根据2026—2030年的重点市场、领域和合作伙伴对投资者进行筛选，并支持企业扩大生产。
+
+海防市将完善自由贸易区运营条件，健全跨部门协调机制，梳理投资手续并构建数字化管理系统。同时，落实关于海防经济特区的第348号计划，推进南部沿海经济区至2050年规划实施，并完善北部经济区设立方案，以于2027年第三季度报请政府总理审议。
+
+针对进度滞后的项目，相关部门将开展实地检查，明确堵点难点及处理时限，督促投资者完善基础设施。该市还将支持生态工业区发展，并促进劳动力需求与职业教育机构的对接。
+
+標籤：海防市、半导体、新能源、外商直接投资、高科技、环境友好型项目、第10号决议、外资经济、海防经济特区、自由贸易区
+
+
+---
 ### 伊朗宣布摧毁美国第五舰队基础设施，冲突扩大风险上升
 
 *2027-01-02 17:48*
 
 2027年1月2日，伊朗继续向以色列发射导弹，以回应美国和以色列的新一轮袭击。与此同时，约旦宣布拦截了从伊朗方向发射的导弹。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_02/potal-iran-keu-goi-cac-nuoc-trong-khu-vuc-khong-ho-tro-chien-dich-tan-cong-cua-my-va-israel-9259678-1309.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月2日，从伊朗发射、飞向以色列的导弹出现在特拉维夫市上空，以色列防空系统启动拦截行动。图：AA/越通社提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_02%2Fpotal-iran-keu-goi-cac-nuoc-trong-khu-vuc-khong-ho-tro-chien-dich-tan-cong-cua-my-va-israel-9259678-1309.jpg&q=75"></div><p align="center"><em>2027年1月2日，从伊朗发射、飞向以色列的导弹出现在特拉维夫市上空，以色列防空系统启动拦截行动。图：AA/越通社提供</em></p>
 
 1月2日，从伊朗发射、飞向以色列的导弹出现在特拉维夫市上空，以色列防空系统随即启动拦截行动。
 
@@ -324,27 +342,27 @@
 
 2027年新年伊始，数万名工人和工程师仍坚守岗位，在安江省富国特区各项服务于亚太经合组织（APEC）领导人会议周的工程项目工地上紧凑施工。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_02/potal-hang-chuc-nghin-nguoi-lao-dong-hang-say-tren-dai-cong-truong-apec-phu-quoc-dau-nam-moi-2027-9259676-2140.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>富国APEC会议与展览中心（右）及多功能表演馆（左）工程全景。图：越通社提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_02%2Fpotal-hang-chuc-nghin-nguoi-lao-dong-hang-say-tren-dai-cong-truong-apec-phu-quoc-dau-nam-moi-2027-9259676-2140.jpg&q=75"></div><p align="center"><em>富国APEC会议与展览中心（右）及多功能表演馆（左）工程全景。图：越通社提供</em></p>
 
 在太阳集团（Sun Group）投资并承建的各个项目工地上，从富国国际机场、轻轨线路（LRT）到APEC会议中心，新年伊始便呈现紧张繁忙的施工景象。据太阳集团富国建设部门介绍，2027年元旦当天，已有超过1.8万名工人、工程师及管理人员同时进驻各重点工地。数千机械设和施工队伍已投入作业，维持富国岛南面APEC大型建设工地的施工运转。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_02/potal-hang-chuc-nghin-nguoi-lao-dong-hang-say-tren-dai-cong-truong-apec-phu-quoc-dau-nam-moi-2027-5624.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_02%2Fpotal-hang-chuc-nghin-nguoi-lao-dong-hang-say-tren-dai-cong-truong-apec-phu-quoc-dau-nam-moi-2027-5624.jpg&q=75"></div>
 
 劳动者在富国APEC大工场（安江省富国特区）施工。图：越通社提供
 
 太阳集团领导表示，新年第一天仍维持大规模施工队伍，不仅体现责任精神，也为工程建设营造“新春开工”的热烈氛围，激发工人的干劲与热情，为整个项目加快建设进度、实现突破奠定基础。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_02/potal-hang-chuc-nghin-nguoi-lao-dong-hang-say-tren-dai-cong-truong-apec-phu-quoc-dau-nam-moi-2027-9259680-1682.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_02%2Fpotal-hang-chuc-nghin-nguoi-lao-dong-hang-say-tren-dai-cong-truong-apec-phu-quoc-dau-nam-moi-2027-9259680-1682.jpg&q=75"></div>
 
 作为迎接2027年APEC国际代表团的主要门户，富国国际机场扩建项目施工现场一片繁忙，超过5850名工人正在现场作业。该项目由太阳集团投资，投资总额超过58万亿元。几乎所有工人和工程师都主动登记，选择在2027年元旦假期间留守工地继续施工。在航站楼内部，各施工班组使用升降设备安装装饰结构，并进行室内装修及技术系统完善工作。T2航站楼两大建筑亮点——曲线造型天花板和大面积玻璃幕墙，也正在逐步完工。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_02/potal-hang-chuc-nghin-nguoi-lao-dong-hang-say-tren-dai-cong-truong-apec-phu-quoc-dau-nam-moi-2027-9259679-5766.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_02%2Fpotal-hang-chuc-nghin-nguoi-lao-dong-hang-say-tren-dai-cong-truong-apec-phu-quoc-dau-nam-moi-2027-9259679-5766.jpg&q=75"></div>
 
 工人在富国APEC大工场（安江省富国特区）施工。图：越通社提供
 
 新年伊始，工地灯火通明，施工班次接连不断，充分展现出各方加快推进2027年APEC配套项目建设的决心。在投资方、承包商及劳动者共同努力下，富国岛正集中资源完善基础设施体系，为2027年11月举行的重要对外活动做好准备。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_02/potal-hang-chuc-nghin-nguoi-lao-dong-hang-say-tren-dai-cong-truong-apec-phu-quoc-dau-nam-moi-2027-9259677-9424.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_02%2Fpotal-hang-chuc-nghin-nguoi-lao-dong-hang-say-tren-dai-cong-truong-apec-phu-quoc-dau-nam-moi-2027-9259677-9424.jpg&q=75"></div>
 
 工人在安江省富国特区的轻轨线路（LRT）工地施工。图：越通社提供
 
@@ -360,15 +378,15 @@
 
 据记者在新富永旺梦乐城（AEON Mall，位于新山二坊）、崛起Vincom购物中心（西贡坊）等大型购物中心、超市及其他购物场所观察，从清早，前来游玩、购物的客人已明显增加。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_02/khach-xep-hang-tai-khu-vuc-an-uong-o-aeon-mall-7393jpg-5837.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>客人在新富AEON Mall餐饮区排队等候。图：诗红</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_02%2Fkhach-xep-hang-tai-khu-vuc-an-uong-o-aeon-mall-7393jpg-5837.jpg&q=75"></div><p align="center"><em>客人在新富AEON Mall餐饮区排队等候。图：诗红</em></p>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_02/khach-xep-hang-tai-khu-vuc-an-uong-o-aeon-mall-7393-1jpg-9728.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_02%2Fkhach-xep-hang-tai-khu-vuc-an-uong-o-aeon-mall-7393-1jpg-9728.jpg&q=75"></div>
 
 新富AEON Mall的自动扶梯区和溜冰场客人众多。图：诗红
 
 购物中心内的美食区和餐厅在用餐高峰时段经常座无虚席。不少食客要提前预订，或排队等候30分钟至近1小时才能入座。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_02/khach-xep-hang-tai-khu-vuc-an-uong-o-aeon-mall-7393-2jpg-9754.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_02%2Fkhach-xep-hang-tai-khu-vuc-an-uong-o-aeon-mall-7393-2jpg-9754.jpg&q=75"></div>
 
 新富AEON Mall餐饮区人潮拥挤。图：诗红
 
@@ -378,19 +396,19 @@
 
 来自兴安省的阮文云表示，游客来到遗迹区可以通过3D影片、电子沙盘参观“1961至1972年解放区”，以及体验各项传统手工艺活动。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_02/tham-quan-cu-chi-2125jpg-2339.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_02%2Ftham-quan-cu-chi-2125jpg-2339.jpg&q=75"></div>
 
 游客参观古芝地道历史遗迹区。图：明心
 
 除了历史价值，古芝还提供多种娱乐活动，如高空滑索、水上游戏、动物园、露营、河畔民宿住宿及品尝当地美食。阮文云表示：“历史、文化与生态相结合，形成了这个旅游目的地独有的吸引力。”
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_02/soi-tien-21-1040jpg-6195.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_02%2Fsoi-tien-21-1040jpg-6195.jpg&q=75"></div>
 
 游客在2027年新年期间参观仙泉文化旅游区。图：亲爱
 
 在元旦假期间，估计过去两天前往仙泉文化旅游区游玩的游客人数较平日大幅增加。园区已更新多个高速游乐设施群、综合娱乐区，并升级户外表演节目等。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_02/khach-xep-hang-mua-ve-tai-thao-cam-vien-9870jpg-1743.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_02%2Fkhach-xep-hang-mua-ve-tai-thao-cam-vien-9870jpg-1743.jpg&q=75"></div>
 
 游客在西贡动物园排队购票。图：廷裕
 
@@ -408,7 +426,7 @@
 
 1月2日凌晨，美国和以色列对伊朗发动大规模军事行动，中东冲突再度升级，可能对全球石油供应造成负面影响，并使有关2027年油价和通胀将逐步回落的预测面临挑战。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_02/potal-iran-yeu-cau-my-thuc-hien-cam-ket-de-mo-lai-eo-bien-hormuz-9222961-2884.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>商船在伊朗霍尔木兹甘省阿巴斯港附近的霍尔木兹海峡航行。图：新华社／越通社发</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_02%2Fpotal-iran-yeu-cau-my-thuc-hien-cam-ket-de-mo-lai-eo-bien-hormuz-9222961-2884.jpeg&q=75"></div><p align="center"><em>商船在伊朗霍尔木兹甘省阿巴斯港附近的霍尔木兹海峡航行。图：新华社／越通社发</em></p>
 
 1月2日凌晨美以对伊朗发动大规模军事行动后，中东冲突再度升级，可能对全球石油供应以及有关2027年油价和通胀将回落的预测产生负面影响。
 
@@ -442,7 +460,7 @@
 
 具体而言，北部和中部北面地区天气寒冷。预计从1月2日夜间起，北部丘陵及山区将出现严寒，部分地方出现寒冷。广治省至顺化市区域夜间和清晨天气寒冷。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/yqdxlbjwq/2027_01_02/du-bao-thoi-tiet-11-12-ha-noi-ret-muot-them-vai-ngay-truoc-khi-tang-nhiet-1-qozojpg-7387.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fyqdxlbjwq%2F2027_01_02%2Fdu-bao-thoi-tiet-11-12-ha-noi-ret-muot-them-vai-ngay-truoc-khi-tang-nhiet-1-qozojpg-7387.jpg&q=75"></div>
 
 在这股冷空气中，北部地区最低气温普遍为11至14摄氏度，山区有地方低于8摄氏度；中部北面地区普遍为13至16摄氏度；广治省至顺化市区域普遍为17至20摄氏度。河内市无雨，但天气寒冷。
 
@@ -450,7 +468,7 @@
 
 南部气象水文台也表示，周末南部地区以晴天为主。中午和下午阳光强度有所增强。南部东区部分地方，如西宁省、同奈市以及胡志明市北面地区，可能出现高温天气。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/yqdxlbjwq/2027_01_02/img-5425-8463jpeg-8376-639.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fyqdxlbjwq%2F2027_01_02%2Fimg-5425-8463jpeg-8376-639.jpg&q=75"></div>
 
 河内市无雨，有轻雾和云雾。预报今晚和明天天气寒冷，气温为15至16摄氏度。图：福厚
 
@@ -470,7 +488,7 @@
 
 越南驻以色列大使阮奇山通报，美国和以色列对伊朗发动军事行动后，伊朗以弹道导弹对以色列实施多轮袭击。截至目前，大使馆尚未接到越南公民在袭击中伤亡的消息。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_02/potal-iran-tuyen-bo-dap-tra-cac-cuoc-tan-cong-9259593-2308.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月2日，在美国和以色列恢复对伊朗的打击背景下，约旦河西岸城市希伯伦上空出现导弹尾迹。图：新华社／越通社发</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_02%2Fpotal-iran-tuyen-bo-dap-tra-cac-cuoc-tan-cong-9259593-2308.jpeg&q=75"></div><p align="center"><em>2027年1月2日，在美国和以色列恢复对伊朗的打击背景下，约旦河西岸城市希伯伦上空出现导弹尾迹。图：新华社／越通社发</em></p>
 
 1月2日，阮奇山大使在特拉维夫接受越通社记者采访时表示，代表机关正密切关注当地安全局势，同时主动掌握当地越南社群的相关信息，以便在必要时及时采取公民保护措施。
 
@@ -496,11 +514,11 @@
 
 此前，1月1日晚上11时35分左右，接到KH 91580 TS号渔船在船柴岛西南方向5海里处海域捕捞作业时起火的报讯后，8001号海警船立即与职能力量配合展开搜寻和救援工作。渔船上16名船员全部安全获救。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_02/mo-lung-2939jpg-178.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>紧急营救遇险渔民。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_02%2Fmo-lung-2939jpg-178.jpg&q=75"></div><p align="center"><em>紧急营救遇险渔民。</em></p>
 
 据初步消息，火势最初从机舱内燃起，随后迅速蔓延至船上其他区域。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_02/kiem-tra-suc-khoe-cho-cac-ngu-dan-4843jpg-1972.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_02%2Fkiem-tra-suc-khoe-cho-cac-ngu-dan-4843jpg-1972.jpg&q=75"></div>
 
 军医组为渔民检查健康状况。
 
@@ -518,9 +536,9 @@
 
 1月2日上午8时34分，西贡金银珠宝一成员有限责任公司（SJC）公布金片买入价和卖出价分别为每两1亿2950万元和1亿3350万元，较开市前每两1亿2910万元和1亿3310万元的报价，买卖双向均上涨40万元。SJC自2026年最后一个交易日以来，维持开市前报价不变，直至元旦假期结束。SJC买入价与卖出价之间的差额仍为每两400万元。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_02/img-0122-1878.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年伊始，SJC金价出现调整。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_02%2Fimg-0122-1878.jpeg&q=75"></div><p align="center"><em>新年伊始，SJC金价出现调整。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_02/img-0123-1960.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Kte</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_02%2Fimg-0123-1960.jpeg&q=75"></div><p align="center"><em>Kte</em></p>
 
 2027年1月2日上午公布的SJC金价表。截图
 
@@ -542,9 +560,9 @@ SJC 99.99%纯金戒（1钱、2钱和5钱规格）的买入价和卖出价也均�
 
 一大早，在胡志明市西区门户，通往1号国道及胡志明市—中良高速公路的道路，车流量较平日大幅增加。摩托车和汽车接连驶向南部西区，部分时段通行困难。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0090-2166.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市—中良—美顺高速公路途经西宁省平德乡路段，车流量明显增加。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0090-2166.jpeg&q=75"></div><p align="center"><em>胡志明市—中良—美顺高速公路途经西宁省平德乡路段，车流量明显增加。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0091-3302.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Xa_hoi</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0091-3302.jpeg&q=75"></div><p align="center"><em>Xa_hoi</em></p>
 
 车辆在西宁省滨沥桥路段的国道1号公路上缓慢通行。
 
@@ -552,19 +570,19 @@ SJC 99.99%纯金戒（1钱、2钱和5钱规格）的买入价和卖出价也均�
 
 中午时分，该路段交通逐渐恢复平稳。高速公路其他路段虽然车流量较大，车辆排队缓慢行驶，但未发生拥堵。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0092-1462.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0092-1462.jpeg&q=75"></div>
 
 部分地区因车流量骤增出现局部拥堵，但很快得到疏导。
 
 西宁省境内的1号、22号、62号及N2国道车流量均大幅增加。尤其是滨沥桥及1号国道龙金交汇处一带，多条主要道路在此交会，部分时段汽车拥堵长达2至3公里，摩托车也只能缓慢通行。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0093-3232.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0093-3232.jpeg&q=75"></div>
 
 同塔省同心交汇处。
 
 另一方面，途经同塔省的1A国道，新香、同心和良富交汇处，车流量也明显增加。1号国道各交汇处仅出现局部、短暂拥堵，整体交通基本保持畅通。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0094-6205.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0094-6205.jpeg&q=75"></div>
 
 交通警察力量在各个“交通热点”路段值勤，确保交通安全。
 
@@ -584,7 +602,7 @@ SJC 99.99%纯金戒（1钱、2钱和5钱规格）的买入价和卖出价也均�
 
 首批游客在古迹空间内欣赏了舞狮及传统从剧等特色艺术表演。此外，游客们还亲身体验了构皮纸版画拓印、绘制从剧脸谱等传统手工艺，并与导游及民间艺人团队一同开启文化遗产探索之旅。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/2-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-1-7233-7288.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>与会代表与新年首批到访会安的游客团合影留念。图：阮强</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F2-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-1-7233-7288.jpg&q=75"></div><p align="center"><em>与会代表与新年首批到访会安的游客团合影留念。图：阮强</em></p>
 
 意大利游客Hiorgia Giorgia女士表示，她久闻会安古埠盛名，此次特地与家人结伴前来观光。全团成员对能够成为新年伊始首批到访古埠的游客感到十分惊喜，并对当地的热情接待以及丰富多彩的越南传统文化体验赞不绝口。
 
@@ -594,35 +612,35 @@ SJC 99.99%纯金戒（1钱、2钱和5钱规格）的买入价和卖出价也均�
 
 新年伊始会安迎接首批游客活动现场部分画面：
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/1-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-4-1909-8865.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F1-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-4-1909-8865.jpg&q=75"></div>
 
 ﻿国际游客团受到传统从剧艺术的热烈欢迎。图：阮强
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/3-20270101-093020-9333-9219.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F3-20270101-093020-9333-9219.jpg&q=75"></div>
 
 ﻿传统从剧艺术是仪式现场展演的3项全新旅游产品之一。图：阮强
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/4-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-2-2772-8174.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F4-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-2-2772-8174.jpg&q=75"></div>
 
 ﻿会安坊领导与新年首批“开年”到访古街的游客亲切交谈。图：阮强
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/5-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-7-9286-8326.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F5-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-7-9286-8326.jpg&q=75"></div>
 
 ﻿游客们在会安亭遗迹古色古香的空间内受到隆重接待。图：阮强
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/6-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-6-978-2231.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F6-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-6-978-2231.jpg&q=75"></div>
 
 ﻿民间艺人指导游客亲身体验构皮纸拓印技艺。图：阮强
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/7-20270101-084056-3004-7500.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F7-20270101-084056-3004-7500.jpg&q=75"></div>
 
 ﻿“会安旅游数字地图”在仪式现场进行展示推介。图：阮强
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/8-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-8-9059-6126.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F8-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-8-9059-6126.jpg&q=75"></div>
 
 ﻿游客体验绘制传统从剧脸谱。图：阮强
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/9-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-3-398-7440.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F9-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-3-398-7440.jpg&q=75"></div>
 
 ﻿一名游客兴奋地展示刚在艺人指导下完成的拓印画作。图：阮强
 
@@ -636,7 +654,7 @@ SJC 99.99%纯金戒（1钱、2钱和5钱规格）的买入价和卖出价也均�
 
 2027年丁未春节胡志明市花街（阮惠花街）迎来第24届，在艺术创作理念上呈现诸多新意，通过彰显传统手工艺村文化遗产，展现一座充满活力、现代化且富有人情味的城市发展愿景。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0082-5275.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Van_hoa</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0082-5275.jpeg&q=75"></div><p align="center"><em>Van_hoa</em></p>
 
 2027年胡志明市花街夜景设计配景图。组委会供图
 
@@ -644,7 +662,7 @@ SJC 99.99%纯金戒（1钱、2钱和5钱规格）的买入价和卖出价也均�
 
 今年，花街在吉祥物造型设计理念上有所创新。设计师不再单纯着眼于东方文化中动物的外在美，而是选取山羊的两大特性——群体性与适应能力，传达城市的发展历程。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0083-7619.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0083-7619.jpeg&q=75"></div>
 
 胡志明市花街2027年丁未春节迎春山羊吉祥物设计配景图。组委会供图
 
@@ -652,7 +670,7 @@ SJC 99.99%纯金戒（1钱、2钱和5钱规格）的买入价和卖出价也均�
 
 富平灯笼村的特色，通过红、黄、橙等鲜艳色彩的吉祥物造型呈现。𦰡蓧陶瓷工艺则以泥土之美、陶瓷纹饰及冰裂纹釉面展现。富和东米纸村的文化特色，则通过纸浆塑形材料及模拟传统米纸晾晒竹帘的图案融入艺术空间。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0084-4692.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0084-4692.jpeg&q=75"></div>
 
 2027年胡志明市花街夜景设计配景图。组委会供图
 
@@ -668,7 +686,7 @@ SJC 99.99%纯金戒（1钱、2钱和5钱规格）的买入价和卖出价也均�
 
 *2027-01-02 13:40*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2027/trncmxjwq/2027_01_01/tong-bi-thu-4834.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南党中央总书记、国家主席苏林。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_01%2Ftong-bi-thu-4834.jpg&q=75"></div><p align="center"><em>越南党中央总书记、国家主席苏林。图自越通社</em></p>
 
 越南党中央总书记、国家主席苏林关于越南主办2027年APEC领导人会议的寄语
 
@@ -682,7 +700,7 @@ SJC 99.99%纯金戒（1钱、2钱和5钱规格）的买入价和卖出价也均�
 
 经过14年的研究，瑞士科学家奥利维耶·伊斯勒（Olivier Isler）预计将于1月15日在法国巴黎国际潜水展上推出Hydrophilis水下呼吸装置。该装置可帮助潜水员更加自由地活动，同时减少对海洋生物的惊扰。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_02/thietbitho-3989jpg-821.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>瑞士科学家奥利维耶·伊斯勒预计将推出Hydrophilis。图：ALBERT GHIZZO／NEW ATLAS</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_02%2Fthietbitho-3989jpg-821.jpg&q=75"></div><p align="center"><em>瑞士科学家奥利维耶·伊斯勒预计将推出Hydrophilis。图：ALBERT GHIZZO／NEW ATLAS</em></p>
 
 Hydrophilis重约10公斤，由一个小型气瓶和贴合身体的玻璃纤维外壳组成，外形如机翼般呈流线型，以减少水的阻力。二氧化碳吸收过滤器使潜水员能够重复利用90%的呼出气体。这一机制既节省气体、延长潜水时间，又减少可能惊吓海洋生物的气泡。
 
@@ -698,7 +716,7 @@ Hydrophilis重约10公斤，由一个小型气瓶和贴合身体的玻璃纤维�
 
 2027年新年伊始，胡志明市丐密-氏槐港区的深水港接连迎来大型集装箱船靠港“冲年喜”，为繁忙的航运之年拉开序幕。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_02/cang-quoc-te-sai-gon-ssa-chao-don-zim-mount-vinson-chuyen-tau-container-mo-man-nam-moi-8136.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>西贡—SSA国际港迎来新年首艘集装箱船ZIM MOUNT VINSON号。图：成辉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_02%2Fcang-quoc-te-sai-gon-ssa-chao-don-zim-mount-vinson-chuyen-tau-container-mo-man-nam-moi-8136.jpg&q=75"></div><p align="center"><em>西贡—SSA国际港迎来新年首艘集装箱船ZIM MOUNT VINSON号。图：成辉</em></p>
 
 2027年元旦当天，西贡—SSA国际港（SSIT）迎来了集装箱船ZIM MOUNT VINSON号。
 
@@ -706,7 +724,7 @@ Hydrophilis重约10公斤，由一个小型气瓶和贴合身体的玻璃纤维�
 
 新年首日即迎来大型母船，有助于肯定SSIT港在接纳大型绿色船舶方面的运营能力和服务质量。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_02/boc-xep-container-len-xuong-tau-zim-mount-vinson-tai-cang-ssit-trong-ngay-dau-nam-3222.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_02%2Fboc-xep-container-len-xuong-tau-zim-mount-vinson-tai-cang-ssit-trong-ngay-dau-nam-3222.jpg&q=75"></div>
 
 新年首日，在SSIT港装卸ZIM MOUNT VINSON号货轮上的集装箱。图：成辉
 
@@ -726,7 +744,7 @@ Hydrophilis重约10公斤，由一个小型气瓶和贴合身体的玻璃纤维�
 
 据中新社报道，伊朗伊斯兰革命卫队表示，已对中东地区的美军基地以及以色列国防部建筑发动了打击，袭击了位于以色列、科威特、沙特阿拉伯、卡塔尔和阿联酋的相关目标。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_02/potal-iran-8901136-1638.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗国会议长穆罕默德·巴盖尔·卡利巴夫（Mohammad Bagher Ghalibaf）警告，德黑兰将对美国和以色列的袭击作出强烈反击。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_02%2Fpotal-iran-8901136-1638.jpg&q=75"></div><p align="center"><em>伊朗国会议长穆罕默德·巴盖尔·卡利巴夫（Mohammad Bagher Ghalibaf）警告，德黑兰将对美国和以色列的袭击作出强烈反击。</em></p>
 
 据报道，在两份分别发布的声明中，伊朗伊斯兰革命卫队称，袭击了四个海湾国家的美军基地和一处雷达站，“摧毁”了以色列国防部建筑，并打击了帕尔马希姆基地和海法基地等。
 
@@ -742,7 +760,7 @@ Hydrophilis重约10公斤，由一个小型气瓶和贴合身体的玻璃纤维�
 
 华尔街分析人士对2027年全球经济作出较为乐观的预测，但在这幅亮丽图景背后，仍存在可能令局势发生意外变化的不确定因素。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_02/potal-gia-dau-giam-vang-va-chung-khoan-au-my-tang-diem-8806106-5916.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国纽约证券交易所。图片：新华社/越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_02%2Fpotal-gia-dau-giam-vang-va-chung-khoan-au-my-tang-diem-8806106-5916.jpeg&q=75"></div><p align="center"><em>美国纽约证券交易所。图片：新华社/越通社</em></p>
 
 据《华尔街日报》报道，预计2027年全球经济将保持稳定增长，通胀继续降温，美国人工智能（AI）投资热潮有望实现软着陆。在世界经济仍保持相对较强韧性的背景下，各国央行可能继续加息，而股市将在企业盈利改善的推动下上行。
 
@@ -792,7 +810,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 值新年来临之际，为营造欢乐喜庆的迎春气氛，同时提供会员交流切磋、展现才艺的平台，长青文艺俱乐部将于1月10日晚上，在后江文化中心（平西坊后江街259号）举行“2027年长青文艺迎春晚会”。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2027_01_02/1000075358-4103.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>长青文艺俱乐部与陈耀枝老师合照。图：心雨</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2027_01_02%2F1000075358-4103.jpg&q=75"></div><p align="center"><em>长青文艺俱乐部与陈耀枝老师合照。图：心雨</em></p>
 
 当晚将有丽芳、文英、洁冰、春兰、慧珠、淑勤、草微、敏玲、惠英、爱萍、纪欣、丽珠、卢婉芬、慧贞、佩君、何宛芬、美蓉、秀娟、黄宽、丽冰、春甜、金燕、小燕、丽雯、美卿等会员参与演出，为观众献唱多首脍炙人口的华语金曲，并由陈耀枝担任导演。
 
@@ -806,37 +824,13 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 
 ---
-### 加拿大回应美国对进口乘用车及汽车零部件加征35%关税
-
-*2027-01-02 09:07｜更新：2027-01-02 09:07｜青海/越通社*
-
-据nationalnewswatch.com网站1月1日报道，美国总统唐纳德·特朗普签署行政令，承诺对从加拿大进口的乘用车和汽车零部件征收35%关税。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_02/potal-my-tang-thue-nhap-khau-o-to-va-phu-tung-tu-canada-len-35-9257871-9507.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国纽约街头行驶的汽车。图：新华社/越通社发</em></p>
-
-对于符合《美墨加协定》（USMCA）优惠条件的加拿大乘用车及核心汽车零部件，白宫表示，该关税仅适用于其中非美国原产部分的价值。美国最新出台的关税措施进一步加剧了双方原本就存在的贸易争端。此前，美国已对加拿大钢铁和铝产品征收高额关税。作为与美国更广泛贸易谈判的一部分，"枫叶之国"已经和正在在寻求豁免上述关税。
-
-加拿大总理马克·卡尼在社交网上肯定，这些关税措施“完全没有依据”，直接违反了美国在《美墨加协定》框架下应履行的义务。卡尼指出，新关税一旦实施，将损害整个北美汽车工业。目前，该产业在加拿大、墨西哥和美国分别直接创造12万5000、80万和100万个就业岗位。
-
-卡尼还表示，美方提出的关税基于 “错误信息”。加拿大对美国并不存在900亿美元（约合1300亿加元）的贸易顺差；事实上，在制成品领域，是美国对加拿大享有560亿加元顺差。卡尼说，加拿大是美国重要的能源供应国，也是美国制造汽车的全球最大客户。他强调，美国宣布对加拿大加征新关税，“无视达成一项互利新贸易协议的前景，而加拿大已多次提议达成这样的协议。在整个过程中，加拿大政府始终保持耐心、坚持不懈并持建设性态度，目标是达成一项有助于巩固共同竞争力，同时为加拿大工人、农民、企业和家庭带来利益”。
-
-卡尼表示，加拿大政府正在“仔细审议”美方的新关税，并将毫不犹豫地采取"适当措施"，以保护加拿大劳动者和企业。
-
-白宫发言人马修·米德尔顿在向媒体发表的一份声明中表示，与美国其他任何贸易伙伴相比，加拿大获得的都是“最慷慨的贸易协议”提议，尽管加拿大对美国市场准入的依赖程度极高，而美国经济规模是加拿大经济规模的12倍多。
-
-一名政府高级消息人士透露，加拿大贸易部长多米尼克·勒布朗和加拿大贸易谈判首席代表珍妮丝·查雷特仍与美国对应官员保持定期联系，不过两人尚未亲自赴美参加贸易谈判。
-
-標籤：加拿大、美国、乘用车、汽车零部件、关税、行政令、美墨加协定、贸易争端、汽车工业、贸易顺差
-
-
----
 ### 青年造谣21人持凶器传播艾滋病遭羁押
 
 *2027-01-01 18:20｜阮新*
 
 胡志明市一名青年因发布虚假信息，捏造有人持凶器袭击民众、企图传播艾滋病，遭警方起诉并羁押。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0103-7901.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市警方起诉并羁押陈黄武，展开调查。市公安厅供图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0103-7901.jpeg&q=75"></div><p align="center"><em>胡志明市警方起诉并羁押陈黄武，展开调查。市公安厅供图</em></p>
 
 1月1日，胡志明市公安厅调查警察机关表示，已对案件作出起诉，并对陈黄武（1998年出生，居住于东兴顺坊）就触犯《刑法》第288条第2款规定的“非法提供计算机网络、电信网络信息”罪作出疑犯起诉并签发暂拘令。
 
@@ -846,7 +840,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 陈黄武还散布虚假消息，称公安正在追查并拘捕该团伙部分成员，借此“博取点赞”“吸引浏览量”，增加账号互动量和追踪者人数。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0104-1554.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Phap_luat</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0104-1554.jpeg&q=75"></div><p align="center"><em>Phap_luat</em></p>
 
 陈黄武发布的信息引发大量评论和转发。图片：市公安厅供图
 
@@ -866,7 +860,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 12月31日，永隆省人民法院结束复审庭，驳回全部上诉，维持对被告阮文宝忠（34岁，寓居永隆省三义乡）的初审判决。被告阮文宝忠是一起交通事故的货车司机，该事故导致永隆省一名14岁女生N.N.B.T.死亡。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_31/9b10888f-bfc4-4cbe-93cf-812500d0bfbb-4774jpg-4467.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2F9b10888f-bfc4-4cbe-93cf-812500d0bfbb-4774jpg-4467.jpg&q=75"></div>
 
 此前，10月15日，永隆省第四区域人民法院在初审庭上，对犯下“违反参加陆路交通规定” 罪名的被告阮文宝忠判处2年6个月有期徒刑。此外，审判委员会宣判被告向受害人家属赔偿逾2亿4600万元。
 
@@ -896,7 +890,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 胡志明市公安厅已暂时拘押脸书（Facebook）账号“Tần Nguyễn”持有人阮文秦（1974年出生），以调查其涉嫌非法提供或使用计算机网络、电信网络信息的行为。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0061-4.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>公安对阮文秦进行问话并录取口供。市公安厅供图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0061-4.jpeg&q=75"></div><p align="center"><em>公安对阮文秦进行问话并录取口供。市公安厅供图</em></p>
 
 12月31日，胡志明市公安厅表示，刑警科正与网络安全科及相关业务单位配合调查，查明居住于胡志明市安庆坊的阮文秦发布损害越南社会主义共和国对外关系信息一事。
 
@@ -922,7 +916,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 喜迎缤纷节庆季，"The Leading Hotels of the World" 成员酒店 The Reverie Saigon 隆重推出高端礼品系列"精华荟萃"，包含两款设计：宝玉吉祥与尚宝荣华。每一款礼盒皆经匠心打造，承载着平安、富足与兴旺的美好祝愿。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/zlhnwurwq/2026_12_28/67696376-3413.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fzlhnwurwq%2F2026_12_28%2F67696376-3413.jpg&q=75"></div>
 
 "精华荟萃"的灵感源自珍藏贵重物品与美好祝福的经典皮匣。它不仅见证馈赠的温馨瞬间，更是一件典雅的纪念珍藏，让节日团聚的喜悦历久弥存。
 
@@ -930,13 +924,13 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 宝玉吉祥礼盒尽显高贵华美，外覆绿色高级丝绒，衬托出以孔雀傲然尾羽为灵感的金色纹样。点睛之处在于中央绚丽的节庆画作，可随每个特别时节的主题灵活更换。盒内盛有精心甄选的佳品，如越南咖啡、饼干、蜂蜜、果干或坚果。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/zlhnwurwq/2026_12_28/bao-ngoc-cat-tuong-the-jade-jewel-3441.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Bảo Ngọc Cát Tường - The Jade Jewel.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fzlhnwurwq%2F2026_12_28%2Fbao-ngoc-cat-tuong-the-jade-jewel-3441.jpg&q=75"></div><p align="center"><em>Bảo Ngọc Cát Tường - The Jade Jewel.jpg</em></p>
 
 尚宝荣华礼盒：每盒 3,288,000 越盾+ 起
 
 尚宝荣华礼盒以经典复古皮箱为造型，温暖的琥珀棕底色上饰以精致的压纹图案，并缀以优雅的皮质吊牌。礼盒分为 Deluxe 尊贵版与Grandeur 臻享两款，汇聚高端产品与精选佳酿。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/zlhnwurwq/2026_12_28/thuong-bao-vinh-hoa-the-heirloom-case-9343.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Thượng Bảo Vinh Hoa - The Heirloom Case.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fzlhnwurwq%2F2026_12_28%2Fthuong-bao-vinh-hoa-the-heirloom-case-9343.jpg&q=75"></div><p align="center"><em>Thượng Bảo Vinh Hoa - The Heirloom Case.jpg</em></p>
 
 • Deluxe 尊贵版 ： 内含越南咖啡套装、蜂蜜、蜂蜜渍姜、果干或坚果，另有三款顶级特色与健康美味可选。
 
@@ -958,17 +952,17 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 2026年岁末，迎来节庆与年终聚餐的旺季，胡志明市西贡银庭餐厅以丰富多样的美食体系和私密典雅的VIP包间，成为值得考虑的用餐之选亦是年终聚餐一站式解决方案。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084555-4304-5909.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084555-4304-5909.png&q=75"></div>
 
 岁末之际，市中心的年终聚餐、家庭聚会及旅游接待需求持续攀升。企业客户与三代同堂的家庭，往往希望寻觅交通便利、私密性好，且菜式丰富、老少皆宜的用餐空间。 西贡银庭座落于繁华的崛起街，空间层次分明。除融合古典与现代中式建筑风格的大堂外，餐厅还设有温馨雅致、隔音良好的 VIP包间，可灵活满足家庭聚会、中型公司宴请乃至隆重商务接待的不同需求。
 
 餐厅的亮点，在于同时兼具两大菜系：传统粤菜与潮州鲜牛肉火锅。粤菜方面，宴席菜单汇聚脆皮烧鸭、蚝油焖鲍鱼、手工点心及锅气十足的热炒等名菜。今年节庆季更推出"三味精华"系列，包括鸡油菌炒凤尾大虾、川味蒜泥火箭鱿鱼及黑松露荔浦香芋扣肉，为宴席增添新意。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084600-6745-8251.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Screenshot 2026-12-17 084600.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084600-6745-8251.png&q=75"></div><p align="center"><em>Screenshot 2026-12-17 084600.png</em></p>
 
 二楼现代风格的用餐空间，则是潮州鲜牛肉火锅爱好者的聚会之地，设有可为每位宾客提供独立锅具的 VIP包间。潮州火锅讲究食材的原味鲜美，牛肉按单现切，搭配以牛骨、甘蔗、白萝卜、胡萝卜及香草慢火熬煮八小时的清甜汤底。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084604-597-6556.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Screenshot 2026-12-17 084604.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084604-597-6556.png&q=75"></div><p align="center"><em>Screenshot 2026-12-17 084604.png</em></p>
 
 预订生日宴专享优惠: 通过热线或线上渠道预订生日宴，且人数达2位及以上，每位宾客均可获赠寿包寓意吉祥，祝愿健康平安。
 
@@ -976,7 +970,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 凭借空间、食材与服务的全面用心，西贡银庭将继续作为胡志明市中心中华美食的代表之选，陪伴宾客度过岁末佳节。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084558-8247-4909.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Screenshot 2026-12-17 084558.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084558-8247-4909.png&q=75"></div><p align="center"><em>Screenshot 2026-12-17 084558.png</em></p>
 
 西贡银庭是胡志明市中心历史悠久的中华餐厅，以传统粤菜、手工点心及潮州手切鲜牛肉火锅闻名。
 
@@ -992,7 +986,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 越捷航空（Vietjet）近日获全球权威品牌价值评估机构 Brand Finance 授予 “2026年全球增长最快的航空公司品牌”（Fastest-growing Airline Brand Globally 2026）称号。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/zlhnwurwq/2026_12_15/vvvvv2-8940-1190.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越捷航空榮获“2026年全球增长最快的航空公司品牌”称号</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fzlhnwurwq%2F2026_12_15%2Fvvvvv2-8940-1190.jpg&q=75"></div><p align="center"><em>越捷航空榮获“2026年全球增长最快的航空公司品牌”称号</em></p>
 
 根据Brand Finance发布的《2026年全球航空品牌50强》（Airlines 50 2026）报告，越捷航空的品牌价值较去年同期实现翻倍以上增长，增幅高达117%，达到9.06亿美元。这一亮眼成绩使越捷航空跻身全球增速最快的航空品牌行列，并成功入围全球最具价值航空品牌50强。Brand Finance指出，越捷航空的强劲突破得益于其国际航线网络的持续拓展、旺盛的客运需求、多元化的辅助收入来源以及卓越的运营效率。此前在2025年，越捷航空也曾入选Brand Finance东盟最具价值航空品牌榜单，并蝉联越南最具价值航空品牌。
 
@@ -1000,13 +994,13 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 目前，越捷航空正持续拓展国际航线版图，不断加大在运营能力、技术创新及多元化服务方面的投入。公司接连斩获多项国际权威大奖，包括世界旅游大奖（World Travel Awards）颁发的“2026年亚洲领先航空品牌”、亚太航空中心（CAPA）授予的“亚洲年度低成本/混合型航空公司”，以及《世界商业展望》（World Business Outlook）颁发的2026年投资者关系与企业财务战略双料全球大奖。此外，越捷航空还连续多年获评“全球最安全航空公司”之一。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/zlhnwurwq/2026_12_15/vvvvvv3-9401-1900.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fzlhnwurwq%2F2026_12_15%2Fvvvvvv3-9401-1900.jpg&q=75"></div>
 
 越捷航空的可持续发展战略再次获得国际认可，在台湾地区举办的 “ESG交通可持续发展奖” 评选中荣膺金奖
 
 谈及越捷航空在国际市场的发展战略及品牌价值提升路径，越捷航空首席执行官阮青山表示：“越捷航空正致力于转型成为一家全球化的混合型航空公司（Hybrid Airline），将高性价比优势与多元化、高品质的飞行体验有机结合。我们坚定推进国际航线网络拓展、现代化机队投资及数字化转型战略，并持续提升服务品质。这不仅是推动业务增长的坚实基础，更有助于构建可持续的品牌价值，赢得全球旅客及合作伙伴的信赖。凭借累计服务逾3亿人次旅客所积累的信任，越捷航空将继续在世界范围内连接各地目的地，承载机遇、梦想与未来。”
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/zlhnwurwq/2026_12_15/vvvvvv1-3921-9566.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fzlhnwurwq%2F2026_12_15%2Fvvvvvv1-3921-9566.jpg&q=75"></div>
 
 越捷航空现代化机队
 
@@ -1022,7 +1016,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 针对有关美国和以色列据称于1月2日对伊朗发动军事行动的消息，德黑兰、卡拉季、库姆和马什哈德等地接连传出爆炸声。1月2日中午，越南国家航空公司（Vietnam Airlines）代表在接受越通社记者采访时表示，目前该公司飞往欧洲的航班正常运营，未受冲突地区影响。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_02/potal-san-bay-noi-bai-dong-nghet-nguoi-chieu-mung-5-tet-8600715-2-8888.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>内牌机场的飞机。图：国庆／越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_02%2Fpotal-san-bay-noi-bai-dong-nghet-nguoi-chieu-mung-5-tet-8600715-2-8888.jpeg&q=75"></div><p align="center"><em>内牌机场的飞机。图：国庆／越通社</em></p>
 
 除了越南国家航空公司之外，越捷航空（Vietjet）、太阳富国航空（Sun PhuQuoc Airways）、VietPhoenixAir、越竹航空（Bamboo Airways）等其他越南航空公司，目前均未运营途经以色列和伊朗领空的航线。
 
@@ -1042,41 +1036,41 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 值2027年元旦及农历新年即将来临之际，为弘扬仁爱精神，关怀生活困难的年长画家，胡志明市美术协会于2026年12月31日晚在该会会址（春和坊巴斯德街218A号）举行第22届“仁爱”慈善画展。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_31/1000075647-7742.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>仁爱慈善画展开幕。图：心雨</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_31%2F1000075647-7742.jpg&q=75"></div><p align="center"><em>仁爱慈善画展开幕。图：心雨</em></p>
 
 这是市美术协会每年迎春期间定期举办的慈善活动，旨在动员会员发挥仁爱之心及团结互助精神，通过义卖画作筹集善款，作为关怀家境贫困及患病年长画家的基金，让他们感受到社会的关爱与温暖，共度一个欢乐、温馨的春节。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_31/1000075648-1484.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_31%2F1000075648-1484.jpg&q=75"></div>
 
 仁爱慈善画展开幕。图心雨
 
 本届画展共有139名画家参与，展出210幅作品。其中，华人画家踊跃参展，包括人民艺人张路、90多岁高龄的华人画家金陆，以及华人女画家何丽华、冯锦萍，陈嘉惠，还有年轻华人画家罗汉荣、张家俊等，充分体现华人画家积极参与社区公益活动、发挥仁爱精神的热忱。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_31/1000075641-551.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_31%2F1000075641-551.jpg&q=75"></div>
 
 人民艺人张路《北部乡情》画作。图：心雨
 
 市华人美术俱乐部副主任冯锦萍表示，“仁爱”慈善画展是一项非常有意义的活动，每年华人画家都积极响应，踊跃捐画参展。通过义卖画作筹得的款项，将用于帮助家境困难及患病的年长画家，让他们感受到社会的关怀，充分发挥团结互助、守望相助的精神。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_31/1000075640-7549.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_31%2F1000075640-7549.jpg&q=75"></div>
 
 年轻华人画家张家俊《金欧水乡》画作。图：心雨
 
 画展将持续开放至2027年1月6日，欢迎广大市民及艺术爱好者前往参观，支持慈善活动。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_31/1000075649-9312.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_31%2F1000075649-9312.jpg&q=75"></div>
 
 陆金的《静听泉声》画作。图：心雨
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_31/1000075642-8469.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_31%2F1000075642-8469.jpg&q=75"></div>
 
 冯锦萍《知秋》画作。图：心雨
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_31/1000075643-9736.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_31%2F1000075643-9736.jpg&q=75"></div>
 
 何丽华《高原早春》画作。图：心雨
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_31/1000075644-729.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_31%2F1000075644-729.jpg&q=75"></div>
 
 罗汉荣《富旺春》画作。图：心雨
 
@@ -1090,13 +1084,13 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 建成后，新泰协坊第一小学和第二小学将新增58间教室，可容纳2030名学生就读。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2026_12_29/truong-tan-thoi-hiep-8814.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市人委会副主席裴明盛在动工仪式上献花祝贺。图：吴平</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2026_12_29%2Ftruong-tan-thoi-hiep-8814.jpg&q=75"></div><p align="center"><em>胡志明市人委会副主席裴明盛在动工仪式上献花祝贺。图：吴平</em></p>
 
 12月29日上午，新泰协坊人委会举行第一小学和第二小学工程动工仪式。胡志明市人委会副主席裴明盛出席仪式。
 
 两项工程总投资近2400亿元，经费来自胡志明市财政预算。两所学校都将配套建设图书馆、游泳池、多功能室、体育活动区，以及配置教学所需设备。工程建成后，将新增58间教室，可满足2030名学生的就学需求，有助于缓解当地学校及教室超负荷的压力，并为开展全天两个时段教学创造条件。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2026_12_29/truong-tan-thoi-hiep-1-6703.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2026_12_29%2Ftruong-tan-thoi-hiep-1-6703.jpg&q=75"></div>
 
 裴明盛副主席在开工仪式上发表讲话。图：吴平
 
@@ -1106,7 +1100,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 裴明盛副主席要求新泰协坊与教育部门配合，根据各学年、学段及居民区的情况，盘点并预测学校和教室需求，主动安排土地储备、制定投资项目清单，优先考虑人口增长较快、学校及教室仍然不足的地区。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2026_12_29/truong-tan-thoi-hiep-2-6650.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2026_12_29%2Ftruong-tan-thoi-hiep-2-6650.jpg&q=75"></div>
 
 代表们举行奠基仪式，正式启动学校建设工程。图：吴平
 
@@ -1124,7 +1118,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 12月28日上午，胡志明市教育与培训厅正式公布2027年十年级招生考试试卷结构，考试科目共三科，分别为数学、语文和英语。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_28/1000075320-4629.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>附图。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_28%2F1000075320-4629.jpg&q=75"></div><p align="center"><em>附图。</em></p>
 
 据胡志明市教育与培训厅公布，2027-2028学年十年级招生考试的组织方案及第三科考试科目具体如下：
 
@@ -1146,25 +1140,61 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 比赛先由各所学校自行举行初赛，并从中选出各名表现优秀的学生组成代表队，参加市级决赛。12月26日，市教育培训厅举行市级比赛轮，共有62支队伍报名参赛，其中小学组12队、初中组27队、高中组24队，每队由3名学生组成，参赛学校逾50所。一般情况下，每所学校派出一支队伍，若学校设有多个教育阶段，则可按不同学段派队参赛。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_27/1000075285-6369.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>市教育培训厅颁发奖状给参加市级中文演讲比赛的学生。图：心雨</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_27%2F1000075285-6369.jpg&q=75"></div><p align="center"><em>市教育培训厅颁发奖状给参加市级中文演讲比赛的学生。图：心雨</em></p>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_27/1000075281-8898.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_27%2F1000075281-8898.jpg&q=75"></div>
 
 鸣凤学校（旧范文二学校）学生参加比赛。图：心雨
 
 此次比赛吸引麦剑雄、鸣凤（旧范文二）、陈佩姬及阮曰春、明德学校等多所设有华文增强班学校踊跃参加，充分展现各校对华文教育及学生语言能力培养的重视。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_27/1000075283-5475.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_27%2F1000075283-5475.jpg&q=75"></div>
 
 明德学校的学生参加市级中文演讲比赛中。图：心雨
 
 市教育培训厅专员王桂秋老师表示，斯次是市级首次举行中文演讲比赛，目前正积极整理及评审比赛成绩，争取于2027年1月公布比赛结果。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_27/1000075288-9439.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_27%2F1000075288-9439.jpg&q=75"></div>
 
 麦剑雄学校学生参加中文演讲比赛。图心雨
 
 標籤：市教育培训厅、华文学习、华文教育、学习兴趣、演讲能力、麦剑雄学校、华文人才培养、鸣凤学校、阮曰春、陈佩姬学校
+
+
+---
+### 越南体育：新动力，新信心
+
+*2027-01-02 08:38｜武名海博士*
+
+越南体育满怀期待步入2027年。从年轻人才的成长、经验丰富运动员展现的本领，到社群体育运动日益旺盛的生命力，多年培育的基础正在开启新的发展前景。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_02%2Fdaihoithethaotphcm-9795jpg-2815.jpg&q=75"></div><p align="center"><em>2026年全国体育大会开幕式在胡志明市西贡河畔公园举行。图：黄朝</em></p>
+
+2026年末，射击运动员郑秋荣连续第三次当选全国最佳运动员，在这一荣誉的角逐中胜过前锋阮廷北。教练员陈氏巫和女子四人藤球队也在经历一年成功比赛后获得表彰。
+
+评选结果给那些投身于受关注程度不及足球的体育项目的人们带来了喜悦。有趣的是，秋荣和廷北正处于职业生涯的不同阶段。这位来自人民公安体育团的女射击手历经多项大赛历练，曾与奥运奖牌近在咫尺。
+
+与此同时，阮廷北正处于球员职业生涯的黄金年龄，从U23级别赛事到国家队，这两张面孔分处两条不同的道路，却同样为越南运动员在重大赛场上的竞争力注入了信心。
+
+对青少年足球而言，2026年U17世界杯上与新西兰3比3战平一役还将被多次提及。首次参加世界杯赛事便收获历史性的1分，对这批17岁的球员来说是宝贵的经历。
+
+与比利时、新西兰和马里交锋后，他们更清楚地认识到自身能力，以及现代足球的严苛要求。几年后，这些球员或许会成为廷北在国家队战袍下的队友。
+
+在其他体育项目中，资深运动员的坚持与韧性同样带来诸多鼓舞。两位台球选手陈决战和阮陈青字带领越南台球队夺得世界三库开伦团体赛冠军。他们的成功表明，越南运动员有能力在国际竞争激烈的体育项目中确立自己的地位。
+
+2027年9月在马来西亚举行的第34届东南亚运动会，将为越南体育的众多年轻选手提供展示实力的机会。对于首次参加这一体育盛会的运动员而言，超越自己的成绩，或在经验丰富的对手面前不落下风，同样是可喜的迹象。奖牌或许不会立即到来，但宝贵的经历将伴随他们走过前方的漫漫长路。
+
+另一个可喜信号来自日常体育生活。跑步赛事吸引数千人参加，羽毛球场、排球场和匹克球场日益热闹。
+
+在许多地方，带孩子参加足球、游泳或武术培训班，已成为家庭的常见选择。这种吸引力正在拓展体育发展空间，为赛事组织单位、企业、培训单位和从业者创造更多机会。
+
+一个孩子出于兴趣走进足球场，未必会成为职业球员，但正是在这样的训练活动中，他们对体育的热爱得以培养。在成千上万的孩子当中，谁又能预料不会涌现出足以接续前辈的新一代人才。当然，从群众运动的活力到顶尖成绩之间仍有很长的距离。
+
+年轻人才需要在营养、训练条件、运动医学保障和适当的参赛机会等方面得到悉心培养。一名运动员的职业生涯背后，还有默默耕耘的教练员，以及多年来坚持陪伴孩子的家庭所付出的心血。
+
+2027年初，当许多人仍在享受假期时，在训练场、射击馆和游泳池，运动员们依然在不同挑战中坚持训练，为即将到来的赛事做好准备。正是这日复一日的努力，让越南体育更有理由相信，这将是充满积极变化、走向成功的一年。
+
+標籤：越南体育、运动员、全国体育大会、射击运动员、教练员、足球、世界杯、国家队、台球选手、东南亚运动会
 
 
 ---
@@ -1174,7 +1204,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 据越通社援引越南足协（VFF）消息，根据12月22日在马来西亚吉隆坡亚足联（AFC）总部举行的抽签结果，越南U17女足与日本、澳大利亚和印度尼西亚同分在C组。该组汇集了多支实力强劲的球队，其中包括上届亚军和一支亚洲顶级球队。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2026_12_23/u17-nu-chau-a-248-689.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南与日本、澳大利亚和印度尼西亚同组。图自AFC</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2026_12_23%2Fu17-nu-chau-a-248-689.jpg&q=75"></div><p align="center"><em>越南与日本、澳大利亚和印度尼西亚同组。图自AFC</em></p>
 
 抽签前，越南U17女足与菲律宾和印度同处第三档种子队，在12支参赛球队的种子排名中位列第七。亚足联的分档依据是亚足联根据各队在最近三届赛事中的排名进行积分，并据此确定种子档次。 按照分档规则，越南队将与其余三个种子档次各一支球队分在同一小组。
 
@@ -1196,17 +1226,17 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 组委会表示初赛将于2027年1月2日至3日，在胡志明市体育师范大学体育馆（堤岸坊阮廌街639号）举行。应届赛事吸引来自全国各地的26支龙狮队伍参赛。除了胡志明市的龙狮队伍外，还有来自安江、林同、德乐、同塔等省市的队伍报名角逐，充分展现各地龙狮艺术的精湛技艺与独特魅力。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_22/1000074862-2493-9679.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年堤岸HTV国际龙狮锦标赛——堤岸杯梅花桩赛初赛抽签仪式。图：心雨</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_22%2F1000074862-2493-9679.jpg&q=75"></div><p align="center"><em>2027年堤岸HTV国际龙狮锦标赛——堤岸杯梅花桩赛初赛抽签仪式。图：心雨</em></p>
 
 堤岸HTV国际龙狮锦标赛已逐渐发展成为规模较大、影响广泛的传统体育文化活动。赛事旨在迎接新春佳节，同时为各地龙狮队伍提供交流经验、切磋技艺的平台。今年赛事竞争预计更加激烈，经过两天的初赛角逐后，将选出表现优秀的队伍晋级决赛。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_22/1000074863-4661-7709.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_22%2F1000074863-4661-7709.jpg&q=75"></div>
 
 市龙狮协会主席、穗城会馆理事长卢耀南鼓励各队。图：心雨
 
 据悉，决赛阶段还将邀请3支外国龙狮队伍前来参赛，与国内优秀队伍同场竞技，为观众呈现一场精彩纷呈的国际龙狮文化盛会。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_22/1000074864-7365-9768.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_22%2F1000074864-7365-9768.jpg&q=75"></div>
 
 各队参加初赛抽签。图：心雨
 
@@ -1220,41 +1250,41 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 值越南荣军烈士节79周年（1947.7.27－2026.7.27）之际，全国人民共同缅怀和深切追思为捍卫革命成果、建设和平、独立、民主、繁荣、文明、幸福的越南而奉献青春、英勇战斗、壮烈牺牲的优秀儿女。当前，全国正如火如荼地开展“500昼夜加快推进烈士遗骸搜寻、归集和身份确认行动”。这是一项发自内心的使命，是在和平年代寻找和平缔造者的特殊征程，也是越南民族“饮水思源”、“报恩答义”优良传统的延续。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/chuovhu/2026_07_27/1-7675-3629.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fchuovhu%2F2026_07_27%2F1-7675-3629.jpg&q=75"></div>
 
 在胡志明市黎氏莲文化公园开展烈士遗骸搜寻、发掘和迁葬工作。图：越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/chuovhu/2026_07_27/2-3016-388.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fchuovhu%2F2026_07_27%2F2-3016-388.jpg&q=75"></div>
 
 2026年7月17日，党中央总书记、国家主席苏林前往胡志明市黎氏莲文化公园，看望并检查执行烈士遗骸搜寻、迁葬任务的有关力量。图：越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/chuovhu/2026_07_27/3-8604-6031.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fchuovhu%2F2026_07_27%2F3-8604-6031.jpg&q=75"></div>
 
 越南政府总理黎明兴与各有关力量在胡志明市和兴坊黎氏莲文化公园参加烈士遗骸迁葬工作。图：越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/chuovhu/2026_07_27/4-5493-6719.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fchuovhu%2F2026_07_27%2F4-5493-6719.jpg&q=75"></div>
 
 党中央书记处书记，政府副总理，国家烈士遗骸搜寻、归集和身份确认指委会主任范氏青茶查看现场初步发现的烈士遗物。图：越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/chuovhu/2026_07_27/5-4403-4380.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fchuovhu%2F2026_07_27%2F5-4403-4380.jpg&q=75"></div>
 
 香溪乡烈士陵园安葬逾750位烈士，其中84座烈士墓尚未确认身份信息。图：越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/chuovhu/2026_07_27/6-6894-3655.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fchuovhu%2F2026_07_27%2F6-6894-3655.jpg&q=75"></div>
 
 使用探测设备对烈士遗骸搜寻、归集区域内遗留的地雷、爆炸物等危险物进行探测和清除。图：越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/chuovhu/2026_07_27/7-3600-4569.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fchuovhu%2F2026_07_27%2F7-3600-4569.jpg&q=75"></div>
 
 协助年迈、身体虚弱的烈士亲属前往DNA生物样本采集点采集样本。图：越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/chuovhu/2026_07_27/8-800-9508.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fchuovhu%2F2026_07_27%2F8-800-9508.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/chuovhu/2026_07_27/9-348-6610.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fchuovhu%2F2026_07_27%2F9-348-6610.jpg&q=75"></div>
 
 广治古城是越南重要的历史遗迹，也是缅怀为祖国英勇牺牲的英雄烈士的重要红色教育基地。图：越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/chuovhu/2026_07_27/10-1106-6906.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fchuovhu%2F2026_07_27%2F10-1106-6906.jpg&q=75"></div>
 
 “500昼夜行动”是一项发自内心的使命，是在和平年代寻找和平缔造者的特殊征程，也是越南民族“饮水思源”“报恩答义”优良传统的延续。图：越通社
 
@@ -1270,27 +1300,27 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 这是都市发展战略中的核心任务，有助实现中央和党中央政治局关于建设文明、现代、情义城市的导向。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/mognug/2026_07_12/song2-7798-6928.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fmognug%2F2026_07_12%2Fsong2-7798-6928.jpg&q=75"></div>
 
 在政兴坊阮维街沿线的双涌进行打桩、筑护堤（属于双涌北岸疏浚、基础设施建设、环境整饬项目，总投资超过7万3000亿元）。
 
 从曾经严重污染的河涌，至今穿心涌、双涌、环术河等整饬项目正加快进度，延续饶禄-氏艺涌的“重生”历程。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/mognug/2026_07_12/song3-930-6748.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fmognug%2F2026_07_12%2Fsong3-930-6748.jpg&q=75"></div>
 
 阮维街支线上的协恩桥正在完善中，连接政兴坊和富定坊（属于双涌北岸疏浚、基础设施建设及环境整饬项目）。
 
 未来，这些河涌将成为绿色空间、景观亮点，服务水路旅游、体育和社群活动。这些天工地上紧张的施工氛围，反映了政府的决心和民众在恢复河涌系统活力、迈向绿色、清洁、现代的胡志明市进程中的同行。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/mognug/2026_07_12/song4-511-2188.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fmognug%2F2026_07_12%2Fsong4-511-2188.jpg&q=75"></div>
 
 在安仁坊穿心涌整饬项目中的桩基连接焊接。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/mognug/2026_07_12/song5-3597-3033.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fmognug%2F2026_07_12%2Fsong5-3597-3033.jpg&q=75"></div>
 
 穿心涌改造项目投资总额约17万2290亿元，有望改善生活环境和胡志明市的容貌。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/mognug/2026_07_12/song6-8674-9893.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fmognug%2F2026_07_12%2Fsong6-8674-9893.jpg&q=75"></div>
 
 整饬后，饶禄-氏艺涌不仅有助改善环境，还成为胡志明市文化、体育与旅游空间。
 
@@ -1308,7 +1338,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 由于当地气温超过30摄氏度、灾区全面停电且通信受限，救援工作面临诸多困难。此外，现场存在较高的二次坍塌风险，救援人员必须周密制定救援方案，谨慎实施救援行动，以确保被困人员和执行任务人员的安全。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_07_01/z7994849360553-264eff5b0697d7f9d7bf18fedb58cd12-6180-9989.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_07_01%2Fz7994849360553-264eff5b0697d7f9d7bf18fedb58cd12-6180-9989.jpg&q=75"></div>
 
 搜救人员进入倒塌楼房展开搜救。
 
@@ -1316,13 +1346,13 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 越南公安部干部、战士在委内瑞拉拉瓜伊拉州一栋倒塌居民楼现场展开搜救行动。图片由越南公安部提供。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_07_01/z7994848771513-803f5bb380906742a9cbb7983423a986-7060-4498.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_07_01%2Fz7994848771513-803f5bb380906742a9cbb7983423a986-7060-4498.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_07_01/z7994847565464-1ad20b8e5f9d1b801cd9e29dd531b669-3156-4813.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_07_01%2Fz7994847565464-1ad20b8e5f9d1b801cd9e29dd531b669-3156-4813.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_07_01/z7994846980062-b2e0b51b6487dbea7a28c957eb06a141-4534-2606.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_07_01%2Fz7994846980062-b2e0b51b6487dbea7a28c957eb06a141-4534-2606.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_07_01/z7994846361584-9e25cbc05969aa874a090fbfb9f74e50-2484-5393.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_07_01%2Fz7994846361584-9e25cbc05969aa874a090fbfb9f74e50-2484-5393.jpg&q=75"></div>
 
 参与搜救行动的干部战士在工作间隙短暂休息、用餐。
 
@@ -1334,7 +1364,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 *2026-12-31 17:00*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2026_12_31/thanh-qua-khoa-hoc-4209.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南政府副总理胡国勇发表讲话。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2026_12_31%2Fthanh-qua-khoa-hoc-4209.jpg&q=75"></div><p align="center"><em>越南政府副总理胡国勇发表讲话。图自越通社</em></p>
 
 据越通社报道，12月31日上午，越南政府副总理胡国勇在政府驻地主持召开科技、创新与战略技术发展工作组（隶属于中央科技、创新与数字化转型指导委员会）会议，评估2026年任务实施情况，部署2027年任务，并就半导体产业发展进行讨论。
 
@@ -1356,7 +1386,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 此前，科学技术部副部长黎春定在会上作报告时表示，自2026年8月成立以来，科技、创新与战略技术发展工作组重点推进跨部门协调，督促实施战略技术任务，促进院校与企业之间的对接。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2026_12_31/thanh-qua-khoa-hoc-1-4841.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2026_12_31%2Fthanh-qua-khoa-hoc-1-4841.jpg&q=75"></div>
 
 科学技术部副部长黎春定在会上作了报告。图自越通社
 
@@ -1380,7 +1410,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 *2026-12-31 16:16*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2026_12_31/so-xay-dung-hn-6039.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>图自Vietnam+</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2026_12_31%2Fso-xay-dung-hn-6039.jpg&q=75"></div><p align="center"><em>图自Vietnam+</em></p>
 
 据越通社报道，河内市建设厅表示，2027年全年，河内市将优化交通组织，合理规划停车场、公交线路和公共自行车站点，完善公共交通换乘停车设施，配合开展“一环路以内低排放区”第二阶段试点。
 
@@ -1406,7 +1436,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 2027年1月1日零时整，胡志明市居民、30岁的阮琼英通过自然分娩迎来首个孩子——一名体重3.8公斤的男婴，成为慈裕医院2027年首位新生儿。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_01/cong-dan-nhi-2027-4679.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_01%2Fcong-dan-nhi-2027-4679.jpg&q=75"></div>
 
 2027年伊始在慈裕医院通过剖腹产出生的婴儿。（图：成安）
 
@@ -1418,7 +1448,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 在雄王医院，值班组组长黄氏清草医生表示，新年伊始的第一时间，医院迎来了4名新生儿。其中最早出生的是孕妇H.T.C.T.的孩子，于2027年1月1日零时整通过自然分娩出生。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_01/cong-dan-nhi-2027-1-5896.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_01%2Fcong-dan-nhi-2027-1-5896.jpg&q=75"></div>
 
 慈裕医院副院长、二级专科医生范清海与医疗团队向陈氏美玲一家赠送礼物。（图：成安）
 
@@ -1432,7 +1462,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 胡志明市卫生厅12月30日表示，从2027年初起，胡志明市将在远离市中心的地区投入运行各家大型医院的4个新分院，逐步缩小合并后各区域之间的诊疗质量差距。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_30/2aoborn8rfmij59piutrbjbdakmo6qqke7ajxaba-1595.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>嘉定人民医院-富美分院将于2027年1月1日起投入运营。（图：医院提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_30%2F2aoborn8rfmij59piutrbjbdakmo6qqke7ajxaba-1595.jpg&q=75"></div><p align="center"><em>嘉定人民医院-富美分院将于2027年1月1日起投入运营。（图：医院提供）</em></p>
 
 继慈裕医院在芹耶设立第二分院、嘉定人民医院在西贡全科医院设立第二分院之后，从2027年初起，胡志明市医疗部门将继续启用以下4个新分院，具体包括：
 
@@ -1456,7 +1486,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 自2027年1月1日起，守德区域全科医院将在接收濠庄区域医疗中心全部资源的基础上，正式按照“一机构、两院区”模式运营。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2026_12_28/trung-tam-y-te-khu-vuc-ho-tram-1299.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>濠庄区域医疗中心。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2026_12_28%2Ftrung-tam-y-te-khu-vuc-ho-tram-1299.jpg&q=75"></div><p align="center"><em>濠庄区域医疗中心。</em></p>
 
 胡志明市人委会近日颁布《决定》，将濠庄区域医疗中心并入隶属于胡志明市卫生厅的守德区域全科医院。
 
@@ -1478,7 +1508,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 据越通社报道，在世界各地喜迎2027新年的氛围中，广义省昆普隆乡的莫南族（Mơ Nâm，色当族的一个支系）以悠扬的铜锣声、欢快的爽舞（Xoang）和动听的莫南族民歌等富有民族文化特色的方式迎接新年。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0108-14.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>莫南人在广义省森林间喜迎2027新年。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0108-14.jpeg&q=75"></div><p align="center"><em>莫南人在广义省森林间喜迎2027新年。图自越通社</em></p>
 
 早在12月31日晚，昆普隆乡的莫南族同胞便纷纷汇聚于东长山美食文化空间。在松林掩映下，伴着微凉的夜风，乡亲们共同欣赏了由昆普隆乡人委会举办的“迎接2027新年”文艺表演。
 
@@ -1486,7 +1516,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 昆普隆乡居民阿稳说：“当地居民都十分兴奋，还专门献上了一场铜锣表演。大家盼望2027年平安幸福，家家户户丰衣足食，山地庄稼喜获丰收。”
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0109-7283.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Van_hoa</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0109-7283.jpeg&q=75"></div><p align="center"><em>Van_hoa</em></p>
 
 莫南人以悠扬的铜锣声、欢快的爽舞以及动听的莫南民歌等富有民族文化特色的方式迎接新年。图自越通社
 
@@ -1508,7 +1538,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 阮氏凤（证件姓名：Nguyễn Thị Phượng），40岁，与家人居住在永隆省（原茶荣省）小芹乡孝忠邑。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/zdjwptrnw/2026_12_29/img-6863-1152.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>阮氏凤（右）与年迈体弱的父母。求助者供图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fzdjwptrnw%2F2026_12_29%2Fimg-6863-1152.jpeg&q=75"></div><p align="center"><em>阮氏凤（右）与年迈体弱的父母。求助者供图</em></p>
 
 早在2022年3月之前，阮氏凤已患上子宫癌，但当时并不知情，只在当地诊所服药治疗。直到2022年3月，她突然出现腹痛及呼吸困难等症状，病情急剧恶化。当地诊所随即建议她转往芹苴市医院接受治疗。经过紧急抢救及检查，确诊为子宫癌，医生随即为她进行手术。
 
@@ -1533,47 +1563,3 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 各位如通过转账方式捐助，请在备注中注明受助者的越文姓名，以方便我们核对跟进，避免错漏。感谢您的爱心与配合！
 
 標籤：阮氏凤、永隆省、茶荣省、子宫癌、肿瘤医院、病情恶化、大水镬医院、化疗、恢复健康、早日康复
-
-
----
-### 人人为大家 (自2026.12.21至2026.12.25)
-
-*2026-12-30 05:34｜更新：2026-12-30 08:15｜本报社会慈善工作组*
-
-自2026年12月21日至2026年12月25日，本报社会慈善工作组收到以下热心读者捐赠给各单位与个人的善款如下 (恕不称呼):
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bwvvopqi/2026_03_02/trai-tim-tu-thien-3981-6970-894-8760-2532-3342-2627-7199-8218-6078.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>捐赠善款传递爱心</em></p>
-
-捐给阮氏波 : 许福麟 200万元；郭燕银、诗敏-诗意、宝珊 各100万元；伟成合家-福名氏、全兴隆、 梁普自 各 50万元；滴水、声电发 各40万元；Công ty Tân Vĩnh Lợi、李文丽、Kitty-定慧(回向已故先姐)、Thái Minh Hưng 30万元；陈坚强、宗惠琼、张汝慧-傅振兴、陈玉桂、陈彩虹、为善乐 各20万元；福名氏 (编号999)、迥向已故父母 各15 万元；标哥、福名氏 (编号1002)、梁宅、刘进喜、朱荣利、郑馨振、朱德志、仲玲、大梅姐、锺秀娴、陈宅 各10万元；合共1110万元。
-
-捐给 盖氏霞: 冯山赋 (Gaden Fung) 70万元；Khanh-Trinh-Long-Như-Chí、郭燕兰、郭燕银 各 50万元；合共220万元。
-
-捐给陈美珍 : 郭燕银100万元；冯山赋 (Gaden Fung) 80万元；陈宅 10万元；合共190万元。
-
-捐给丁晋发 : 郭清-郑玉香100万元；冯山赋 (Gaden Fung) 70万元；陈宅 10万元；合共180万元。
-
-捐给阮氏金菊 : 冯山赋 (Gaden Fung) 70万元。
-
-捐给陈玉够 : 冯山赋 (Gaden Fung) 70万元。
-
-捐给蔡氏青翠 : 冯山赋 (Gaden Fung) 70万元。
-
-捐给胡文宝 : 冯山赋 (Gaden Fung) 70万元。
-
-捐给胡志明市富定坊玉光精舍养老院 : 许福麟 300万元；Kitty-定慧(回向已故先姐) 30万元；陈宅 10万元；合共340万元。
-
-捐给胡志明市故乡人道中心: 回向一切众生 15万元；陈宅 10万元；合共25万元。
-
-捐给 胡志明市安东坊将来残疾学校: 陈宅 10万元 ◆
-
-有意捐助者，敬请亲临《西贡解放报》办公楼
-
-地址： 胡志明市棋盘坊（原第三郡）阮氏明开街432- 434号。
-
-账户名称： 西贡解放报 （BAO SAI GON GIAI PHONG）
-
-银行： 越南投资与发展商业股份银行 - 胡志明市分行（BIDV - 胡志明市分行）
-
-各位如通过转账方式捐助，请在备注中注明受助者的越文姓名，以方便我们核对跟进，避免遗漏或误会。感谢您的爱心与配合！
-
-標籤：社会慈善工作组、人人为大家、本报社会慈善工作、热心读者、捐赠善款、热心人士、慈善活动、大家为人人、捐款献爱心、西贡解放日报

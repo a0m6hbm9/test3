@@ -148,7 +148,7 @@ Western Australian Adriana Della Franca has competed in horseback archery around
 
 
 ---
-### Perth hits 44C as summer showcases extremes of life in Western Australia
+### Perth breaks January record with 44.6C heat as summer showcases extremes of life in WA
 
 *2027-01-02 00:03｜Tabarak Al Jrood*
 

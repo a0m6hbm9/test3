@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2027-01-02T11:13:58+00:00</updated>
+  <updated>2027-01-02T11:50:34+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/c699915z3329o</id>
+    <title>Watch: How fresh attacks on Iran by US and Israel have unfolded</title>
+    <updated>2027-01-02T11:15:04+00:00</updated>
+    <content type="html"><![CDATA[<p>The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/c699915z3329o"/>
+    <summary>The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.</summary>
+    <published>2027-01-02T11:15:04+00:00</published>
+  </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmkggry0lkxgo</id>
     <title>Analysis: Trump reignites Iran war and readies for fight with Congress</title>
@@ -31,34 +41,24 @@
     <published>2027-01-02T11:13:58+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cv4gg681zw37o</id>
-    <title>Burnham urged alternative to Iran strikes in Trump call, No 10 says</title>
-    <updated>2027-01-02T09:57:02+00:00</updated>
-    <content type="html"><![CDATA[<p>BBC News has been told British bases were not used in the US strikes on Friday evening.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cv4gg681zw37o"/>
-    <summary>BBC News has been told British bases were not used in the US strikes on Friday evening.</summary>
-    <published>2027-01-02T09:57:02+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cmwyywkxe011o</id>
     <title>Middle East conflict could tip world closer to recession, economist warns</title>
     <updated>2027-01-02T10:51:56+00:00</updated>
-    <content type="html"><![CDATA[<p>Higher energy costs and mortgage rates are "almost inevitable" if the latest escalation between the US, Israel, and Iran continues, Professor Mohamed El-Erian says
+    <content type="html"><![CDATA[<p>Higher energy costs and mortgage rates are "almost inevitable" if the latest escalation between the US, Israel, and Iran continues, Professor Mohamed El-Erian says.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cmwyywkxe011o"/>
-    <summary>Higher energy costs and mortgage rates are "almost inevitable" if the latest escalation between the US, Israel, and Iran continues, Professor Mohamed El-Erian says</summary>
+    <summary>Higher energy costs and mortgage rates are "almost inevitable" if the latest escalation between the US, Israel, and Iran continues, Professor Mohamed El-Erian says.</summary>
     <published>2027-01-02T10:51:56+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo</id>
     <title>Storm Eric brings snow and ice for parts of the UK</title>
-    <updated>2027-01-02T07:05:48+00:00</updated>
+    <updated>2027-01-02T11:21:44+00:00</updated>
     <content type="html"><![CDATA[<p>Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo"/>
     <summary>Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said.</summary>
-    <published>2027-01-02T07:05:48+00:00</published>
+    <published>2027-01-02T11:21:44+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cr8661pglw9go</id>
@@ -161,34 +161,14 @@
     <published>2027-01-01T17:12:38+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cvwy0dr4rrwko</id>
-    <title>Five-year-old boy dies in parents' arms after developing sepsis</title>
-    <updated>2027-01-02T07:14:38+00:00</updated>
-    <content type="html"><![CDATA[<p>Archer Silver, from Wrexham, was diagnosed with sepsis and type 1 diabetes after having a mild fever.
+    <id>https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o</id>
+    <title>Ex-Liverpool manager Rafael Benitez appointed Ipswich boss</title>
+    <updated>2027-01-02T11:50:34+00:00</updated>
+    <content type="html"><![CDATA[<p>Rafael Benitez is appointed the new manager of Ipswich Town on a deal until the summer of 2029.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cvwy0dr4rrwko"/>
-    <summary>Archer Silver, from Wrexham, was diagnosed with sepsis and type 1 diabetes after having a mild fever.</summary>
-    <published>2027-01-02T07:14:38+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6pww7dl7ldgo</id>
-    <title>Nigel Farage marries long-term partner Laure Ferrari</title>
-    <updated>2027-01-01T19:33:30+00:00</updated>
-    <content type="html"><![CDATA[<p>The couple have been in a relationship for a number of years but had not previously announced their engagement.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6pww7dl7ldgo"/>
-    <summary>The couple have been in a relationship for a number of years but had not previously announced their engagement.</summary>
-    <published>2027-01-01T19:33:30+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c674483yey3go</id>
-    <title>Boreen: A cog in the rise of daily quizzing</title>
-    <updated>2027-01-02T06:47:21+00:00</updated>
-    <content type="html"><![CDATA[<p>Game creator Oisín McKnight said it was originally created for his friends to play but has since been played hundreds of thousands of daily players.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c674483yey3go"/>
-    <summary>Game creator Oisín McKnight said it was originally created for his friends to play but has since been played hundreds of thousands of daily players.</summary>
-    <published>2027-01-02T06:47:21+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o"/>
+    <summary>Rafael Benitez is appointed the new manager of Ipswich Town on a deal until the summer of 2029.</summary>
+    <published>2027-01-02T11:50:34+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c5x220xz21k4o</id>
@@ -199,6 +179,26 @@
     <link href="https://www.bbc.co.uk/news/articles/c5x220xz21k4o"/>
     <summary>Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals.</summary>
     <published>2027-01-01T22:23:24+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cvwy0dr4rrwko</id>
+    <title>Five-year-old boy dies in parents' arms after developing sepsis</title>
+    <updated>2027-01-02T07:14:38+00:00</updated>
+    <content type="html"><![CDATA[<p>Archer Silver, from Wrexham, was diagnosed with sepsis and type 1 diabetes after having a mild fever.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cvwy0dr4rrwko"/>
+    <summary>Archer Silver, from Wrexham, was diagnosed with sepsis and type 1 diabetes after having a mild fever.</summary>
+    <published>2027-01-02T07:14:38+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c674483yey3go</id>
+    <title>Boreen: A cog in the rise of daily quizzing</title>
+    <updated>2027-01-02T06:47:21+00:00</updated>
+    <content type="html"><![CDATA[<p>Game creator Oisín McKnight said it was originally created for his friends to play but has since been played hundreds of thousands of daily players.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c674483yey3go"/>
+    <summary>Game creator Oisín McKnight said it was originally created for his friends to play but has since been played hundreds of thousands of daily players.</summary>
+    <published>2027-01-02T06:47:21+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c35yn8x748e9o</id>
@@ -299,16 +299,6 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no"/>
     <summary>Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.</summary>
     <published>2027-01-01T23:00:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o</id>
-    <title>Littler to face Humphries in titanic semi-final tie</title>
-    <updated>2027-01-02T00:03:42+00:00</updated>
-    <content type="html"><![CDATA[<p>Luke Littler beats Rob Cross to set-up a huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o"/>
-    <summary>Luke Littler beats Rob Cross to set-up a huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.</summary>
-    <published>2027-01-02T00:03:42+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o</id>

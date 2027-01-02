@@ -318,7 +318,7 @@ Serban Toader (谢芦宾) , 16.09.2019, 11:40
 
 XXX 值此罗马尼亚加入欧盟20周年之际，欧盟委员会主席乌尔苏拉·冯德莱恩于周三发布了一段视频致辞。她在致辞中 […]
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/Enlargement-still-on-the-agenda-photo-Graphic-Compressor-Shutterstock.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Enlargement still on the agenda (photo Graphic Compressor Shutterstock)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2FEnlargement-still-on-the-agenda-photo-Graphic-Compressor-Shutterstock.jpg&q=75"></div><p align="center"><em>Enlargement still on the agenda (photo Graphic Compressor Shutterstock)</em></p>
 
 Xuebin Burican (学斌) , 01.01.2027, 11:39
 
@@ -340,7 +340,7 @@ Xuebin Burican (学斌) , 01.01.2027, 11:39
 
 布加勒斯特 罗马尼亚东南部加拉茨县近日发布了六项空中警报，并通过RO-ALERT信息系统警告民众，由于俄罗斯在 […]
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/carnati-muraturi-traditionale-agerpres-28dec2026.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Produse tradționale / Foto: Agerpres</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2Fcarnati-muraturi-traditionale-agerpres-28dec2026.jpg&q=75"></div><p align="center"><em>Produse tradționale / Foto: Agerpres</em></p>
 
 Xuebin Burican (学斌) , 31.12.2026, 11:42
 
@@ -358,7 +358,7 @@ Xuebin Burican (学斌) , 31.12.2026, 11:42
 
 XXX 罗马尼亚国家银行董事会成员克里斯蒂安·波帕在领英上宣布，罗马尼亚的100列伊纸币在国际纸币协会举办的全 […]
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/brad-Craciun-Annie-Spratt-unsplash-com.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Foto: Annie Spratt / unsplash.com</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2Fbrad-Craciun-Annie-Spratt-unsplash-com.jpg&q=75"></div><p align="center"><em>Foto: Annie Spratt / unsplash.com</em></p>
 
 Xuebin Burican (学斌) , 30.12.2026, 16:09
 
@@ -414,7 +414,7 @@ Nora Zainea（小玉） , 28.12.2026, 12:20
 
 XXX 全球人工智能领域的投资明年可能达到1.8万亿美元。与此同时，专家们越来越频繁地警告，人工智能的发展可能 […]
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/Maica-Domnului-foto-Mariana-Chirita.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>foto: Mariana Chiriţă/RRI</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2FMaica-Domnului-foto-Mariana-Chirita.png&q=75"></div><p align="center"><em>foto: Mariana Chiriţă/RRI</em></p>
 
 Nora Zainea（小玉） , 27.12.2026, 12:16
 
@@ -432,7 +432,7 @@ Nora Zainea（小玉） , 27.12.2026, 12:16
 
 布加勒斯特 罗马尼亚经济有望于2027年复苏，民众生活水平或将随之改善。如果不出现新的重大冲击，例如石油价格突 […]
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/Dan-Neculaescu-CAE-dec2026-mae-ro.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Dan Neculăescu / Foto: mae.ro</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2FDan-Neculaescu-CAE-dec2026-mae-ro.jpg&q=75"></div><p align="center"><em>Dan Neculăescu / Foto: mae.ro</em></p>
 
 Nora Zainea（小玉） , 26.12.2026, 11:48
 
@@ -450,7 +450,7 @@ Nora Zainea（小玉） , 26.12.2026, 11:48
 
 罗马尼亚总理卢卡·尼库列斯库在圣诞节致辞中表示：“罗马尼亚领导层有责任重新唤起罗马尼亚人民的信心，让他们相信自己能够在祖国建设美好的未来。”
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/Luca-Niculescu-copii-PV-gov-ro.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Premierul Niculescu, alături de un un grup de copii, la Plataul Victoria / Foto: gov.ro</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2FLuca-Niculescu-copii-PV-gov-ro.jpg&q=75"></div><p align="center"><em>Premierul Niculescu, alături de un un grup de copii, la Plataul Victoria / Foto: gov.ro</em></p>
 
 Nora Zainea（小玉） , 25.12.2026, 10:14
 
@@ -468,7 +468,7 @@ Nora Zainea（小玉） , 25.12.2026, 10:14
 
 XXX 据法新社报道，圭亚那外交官凯瑟琳·波拉德已被正式任命为联合国代理秘书长，任期自1月1日至2月28日，并 […]
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/Craciun-la-Darmanesti-foto-facebook-parohia-darmanesti.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2FCraciun-la-Darmanesti-foto-facebook-parohia-darmanesti.jpg&q=75"></div>
 
 Xuebin Burican (学斌) , 24.12.2026, 12:49
 
@@ -760,7 +760,7 @@ Roxana Ribu (洛河) , 08.12.2026, 16:23
 
 布加勒斯特 每年的12月6日基督徒们庆祝圣尼古拉斯节，他是最受欢迎的圣人之一，与他相关的还有给孩子们送礼物的传 […]
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/Sf-Iearh-Nicolae-foto-M-Chirita-RRI.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2FSf-Iearh-Nicolae-foto-M-Chirita-RRI.jpg&q=75"></div>
 
 Xuebin Burican (学斌) , 06.12.2026, 19:48
 
@@ -778,7 +778,7 @@ Xuebin Burican (学斌) , 06.12.2026, 19:48
 
 布加勒斯特 据罗马尼亚国家统计局公布的数据显示，罗马尼亚零售业已连续15个月下滑。下滑始于去年8月，当时政府为 […]
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/Gaudeamus-Bucuresti-foto-gaudeamus-facebook.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2FGaudeamus-Bucuresti-foto-gaudeamus-facebook.jpg&q=75"></div>
 
 Xuebin Burican (学斌) , 05.12.2026, 14:52
 
@@ -842,7 +842,7 @@ Irina Ivașcu （逸雪） , 02.12.2026, 10:21
 
 为庆祝12月1日罗马尼亚国庆日，传统的阅兵式在布加勒斯特举行。据罗国防部报道，超过2000名罗马尼亚士兵展示了130件装备，其中包括45架飞机。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/avioane-parada-1-dec-agerpres-01dec2026.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Foto: Agerpres</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2Favioane-parada-1-dec-agerpres-01dec2026.jpg&q=75"></div><p align="center"><em>Foto: Agerpres</em></p>
 
 Roxana Ribu (洛河) , 01.12.2026, 14:07
 
@@ -912,7 +912,7 @@ Irina Ivașcu （逸雪） , 28.11.2026, 20:57
 
 1月1日是罗马尼亚加入欧盟20周年纪念日。1989年12月，罗马尼亚通过反共革命摆脱了苏联及其在布加勒斯特的强加的共产主义阴影。然而，罗马尼亚花了近20年的时间才被欧盟接纳，加入这个以民主、人权、市场经济和良好治理为准则的国家。尽管民粹主义、民族主义和主权主义政治势力强烈反对这些原则，但欧洲大陆的和平与安全正是建立在这些原则之上的。1月1日是罗马尼亚加入欧盟20周年纪念日。值此之际，欧盟委员会主席乌尔苏拉·冯德莱恩于周三发表了一段视频致辞，回顾了罗马尼亚在此期间取得的一系列成就，并强调了罗马尼亚在国防和安全等领域发挥的作用。“亲爱的罗马尼亚同胞们，20年前，罗马尼亚加入了我们的欧洲大家庭。” 2007年的某一天，你们带着你们的历史、文化和美好的人民重返欧洲中心。我们共同庆祝了和平与自由的承诺。看看我们取得了多么大的成就！从布科维纳到黑海，你们美丽的祖国已经焕然一新，这要归功于罗马尼亚人民的辛勤努力，以及超过1000亿欧元的欧盟资金的支持。”欧盟委员会主席在致罗马尼亚公民的贺词中说道。乌尔苏拉·冯德莱恩在罗马尼亚加入欧盟以来取得的成就中，特别提到了新建道路、学校和医院，以及通过伊拉斯谟+计划等途径在国内外创造新的就业和教育机会。欧盟委员会主席还提到，罗马尼亚对欧盟的出口持续增长，国防工业和汽车工业取得了显著成就。罗马尼亚也是欧洲建设的重要贡献者。“罗马尼亚的自然资源为该地区提供了清洁能源，这对我们所有人来说都至关重要。”罗马尼亚在欧洲的防御和团结中扮演着至关重要的角色。你们守护着黑海沿岸的欧洲边界安全，罗马尼亚消防员是英雄，在必要时，他们拯救着整个欧洲大陆的生命。亲爱的罗马尼亚同胞们，过去的二十年是一段不可思议的旅程。欧洲已经爱上了你们美丽的祖国，而最美好的未来才刚刚到来。罗马尼亚万岁！欧洲万岁！’罗马尼亚加入欧盟20周年是一个值得庆祝的时刻，也是一个值得反思的时刻，因为我们的国家必须进入发展的新阶段，卢卡·尼古列斯库总理随后表示。经济增长是不够的，我们必须提高竞争力，在罗马尼亚创造更多价值，提供更高薪的工作，并为年轻人提供在罗马尼亚建设未来的根本理由。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/Ursula-von-der-Leyen-vizita-Cotroceni-nov-2026-presidency-ro.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Ursula von der Leyen, la vizita din noiembrie de la București / Foto: presidency.ro</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2FUrsula-von-der-Leyen-vizita-Cotroceni-nov-2026-presidency-ro.jpg&q=75"></div><p align="center"><em>Ursula von der Leyen, la vizita din noiembrie de la București / Foto: presidency.ro</em></p>
 
 Xuebin Burican (学斌) , 01.01.2027, 11:38
 
@@ -924,7 +924,7 @@ Xuebin Burican (学斌) , 01.01.2027, 11:38
 
 在持续不断的俄乌冲突中，罗马尼亚及其邻国摩尔多瓦发布了多起无人机警报。近日，罗马尼亚国防部雷达系统探测到无人机，导致罗马尼亚多次发布空中警报。无人机不仅在罗马尼亚的邻国摩尔多瓦共和国和乌克兰境内被探测到，还在黑海蛇岛附近、靠近罗马尼亚领空的区域被探测到。大部分警报集中在罗马尼亚东南部的图尔恰县，当地居民被敦促保持冷静，寻找掩体并听从当局的指示。据国防部称，罗马尼亚空军和土耳其空军的F-16战斗机均已升空监视局势。罗马尼亚国防部声明，没有无人机侵犯罗马尼亚领空。鉴于近期无人机警报频发，罗马尼亚国防部长斯特凡-拉杜·奥普雷亚于近日视察了图尔恰军港和苏利纳灯塔。此次视察分析了海军部队的各项活动以及为适应多瑙河三角洲地区当前安全形势而采取的措施。在苏利纳地区，对“梅罗普斯”反无人机系统的整合及效能进行了作战分析，旨在优化多瑙河口地区探测和应对空中威胁的能力。另一方面，基希讷乌当局报告称，近日发生多起俄罗斯无人机侵犯摩尔多瓦共和国领空的事件。在摩尔多瓦共和国北部，距罗马尼亚边境100多公里处，发现了“格朗”型无人机的残骸。罗马尼亚驻基希讷乌大使克里斯蒂安-莱昂·图尔卡努谴责了这些新的侵犯摩尔多瓦共和国领空的行为。他重申罗马尼亚与摩尔多瓦共和国团结一致，支持该国的独立、主权和领土完整，并强调俄罗斯对乌克兰的侵略战争对摩尔多瓦共和国乃至整个地区的安全构成重大威胁。基希讷乌外交部则谴责俄罗斯屡次侵犯摩尔多瓦共和国领空的行为，并称这些事件严重侵犯了摩尔多瓦共和国的国家主权。基希讷乌外交部再次呼吁俄罗斯联邦立即停止对乌克兰的军事侵略，并根据国际法原则和准则尊重摩尔多瓦共和国的主权和领土完整。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/Luca-Niculescu-St-Radu-Oprea-vizita-baza-86-gov-ro.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Foto: gov.ro</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2FLuca-Niculescu-St-Radu-Oprea-vizita-baza-86-gov-ro.jpg&q=75"></div><p align="center"><em>Foto: gov.ro</em></p>
 
 Xuebin Burican (学斌) , 31.12.2026, 14:43
 
@@ -936,7 +936,7 @@ Xuebin Burican (学斌) , 31.12.2026, 14:43
 
 罗马尼亚已制定2027年预算，相关法律由国家元首颁布并在官方公报上公布。罗马尼亚总统尼库索尔·丹颁布了2027年国家预算法，该预算法随后在官方公报上公布。此前，罗马尼亚宪法法院驳回了民粹主义政党——罗马尼亚统一联盟的申诉。罗马尼亚统一联盟质疑该预算文件的通过程序，即政府在重新统一的议会全体会议上承担责任的做法。罗马尼亚统一联盟认为，政府取消辩论和议会投票，侵犯了立法机关的权力，违反了国家权力分立原则。上周，由左翼社会民主党主导的布加勒斯特政府在议会重新召开的全体会议上，正式承担了2027年全部预算的责任，其中包括国家预算法、国家社会保险预算法和财政预算上限法。罗马尼亚总理卢卡·尼古列斯库在议会发表讲话时表示，政府之所以启动责任承担程序，是为了确保预算方案能够迅速生效，自2027年1月1日起即可生效。同时，他还指出，国家预算有三大优先事项：重振经济、保障购买力和维护经济稳定。从宏观经济角度来看，政府提出的预算数据体现了一种循序渐进的财政调整，旨在不阻碍投资，并刺激经济复苏。明年的预算是基于1.9%的稳健经济增长预期。 2027年预算赤字目标设定为GDP的5.3%，并有望在2028年降至4.4%。公共债务上限设定为GDP的63%，这一阈值受到金融市场和欧盟委员会的密切监控。超过110亿列伊（约合20亿欧元）的资金被分配给刺激国内生产、创新和创造就业。与此同时，政府并未将通过征收新税费获得的额外资金纳入预算。另一方面，以自由党和拯救罗马尼亚联盟为代表的中右翼反对派提交了多项预算修正案，特别是增加教育、卫生和国防的拨款。其中，政府采纳了总额超过6亿列伊（约合9300万欧元）的修正案。在执政之前，罗马尼亚统一联盟曾试图收集签名，发起对尼库列斯库政府的不信任动议，但最终未能成功。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/buget-2027-foto-AGERPRES-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>фото: Agerpres</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2Fbuget-2027-foto-AGERPRES-1.jpg&q=75"></div><p align="center"><em>фото: Agerpres</em></p>
 
 Xuebin Burican (学斌) , 30.12.2026, 16:10
 
@@ -974,7 +974,7 @@ Nora Zainea（小玉） , 28.12.2026, 12:24
 
 面对时间紧迫的局面，布加勒斯特政府在议会重新召开的全体会议上承担了2027年全部预算的责任。由社会民主党（左翼）主导的布加勒斯特政府在议会重新召开的全体会议上承担了2027年全部预算的责任，其中包括国家预算法、国家社会保险预算法和财政预算上限法。总理卢卡·尼库列斯库在议会发表讲话时宣布，国家预算有三大优先事项：重振经济、保障购买力和稳定。总理还谈到了重建信任。罗马尼亚总理卢卡·尼库列斯库指出：“我们希望通过这份预算重建信任。重建罗马尼亚人民对国家保障其生活水平能力的信任，重建企业家、投资者和国际伙伴的信任。”从宏观经济角度来看，政府公布的数据表明，财政调整将循序渐进，旨在不阻碍投资，并刺激经济复苏。明年的预算基于1.9%的稳健经济增长预期。2027年预算赤字目标设定为GDP的5.3%，并有望在2028年降至4.4%。公共债务上限设定为GDP的63%，这一阈值受到金融市场和欧盟委员会的密切监控。超过110亿列伊（约合20亿欧元）的资金将用于刺激国内生产、创新和创造就业机会。与此同时，政府并未将通过征收新税费获得的额外资金纳入预算。卢卡·尼库列斯库再次表示：“我们对公民和商业环境最重要的承诺之一就是不征收新税费。此外，我们将彻底取消最低营业额税和医疗领域的团结税。”另一方面，总理解释说，行政部门已启动责任承担程序，绕过议会辩论，以便预算方案能够迅速生效，甚至从2027年1月1日起即可生效。在承担责任之前，以自由党和拯救罗马尼亚联盟党为代表的中右翼反对派提交了多项预算草案修正案，特别是增加教育、卫生和国防的拨款。政府已将这些修正案纳入预算，总额超过6亿列伊（约合9300万欧元）。与此同时，民粹主义民族主义政党罗马尼亚统一联盟试图收集签名，发起对尼库列斯库政府的不信任动议，但未获成功。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/buget-2027-foto-AGERPRES-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>фото: Agerpres</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2Fbuget-2027-foto-AGERPRES-1.jpg&q=75"></div><p align="center"><em>фото: Agerpres</em></p>
 
 Xuebin Burican (学斌) , 24.12.2026, 12:51
 
@@ -1124,7 +1124,7 @@ Nora Zainea（小玉） , 11.12.2026, 17:02
 
 对于罗马尼亚来说，这是充满复杂局势的一年，政治动荡不断，同时还必须持续付出努力，以承担较高的社会成本为代价，采取必要措施，将国家财政状况维持在有利于吸引投资的可接受水平。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025-16x9-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Огляд подій тижня</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025-16x9-1.jpg&q=75"></div><p align="center"><em>Огляд подій тижня</em></p>
 
 Nora Zainea（小玉） , 25.12.2026, 10:23
 
@@ -1146,7 +1146,7 @@ Nora Zainea（小玉） , 25.12.2026, 10:23
 
 罗马尼亚国家统计局公布的数据显示，我国上个月年通货膨胀率降至6.7%，低于10月份的6.9%。然而，过去一年租金上涨了近38%，柴油价格上涨超过35%，汽油价格上涨22%，机票价格上涨近19%，电力价格上涨超过7%。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一周要闻回顾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025.jpg&q=75"></div><p align="center"><em>一周要闻回顾</em></p>
 
 Bogdan Matei 和 Roxana Ribu (洛河) , 19.12.2026, 23:01
 
@@ -1168,7 +1168,7 @@ Bogdan Matei 和 Roxana Ribu (洛河) , 19.12.2026, 23:01
 
 罗马尼亚国家银行将今年年底的通胀预期从6.1%上调至7.4%。同时，2027年12月的通胀预期也从3.4%上调至3.7%。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/02/Eveniment-Top-colaj-nou-2025.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一周要闻回顾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F02%2FEveniment-Top-colaj-nou-2025.jpg&q=75"></div><p align="center"><em>一周要闻回顾</em></p>
 
 Roxana Ribu (洛河) , 21.11.2026, 13:20
 
@@ -1188,7 +1188,7 @@ Roxana Ribu (洛河) , 21.11.2026, 13:20
 
 欧盟委员会主席乌尔苏拉·冯·德莱恩周一对布加勒斯特进行正式访问，与总统尼库肖尔·丹及总理卢卡·尼库莱斯库举行了分别会谈。她与罗马尼亚国家元首共同探讨有关欧洲防务与安全问题，重点关注黑海地区的安全局势。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025-16x9-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Огляд подій тижня</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025-16x9-1.jpg&q=75"></div><p align="center"><em>Огляд подій тижня</em></p>
 
 Nora Zainea（小玉） , 14.11.2026, 13:58
 
@@ -1212,7 +1212,7 @@ Nora Zainea（小玉） , 14.11.2026, 13:58
 
 罗马尼亚情报局周四晚间宣布，罗马尼亚最大的机场——布加勒斯特奥托佩尼机场——再次收到虚假炸弹威胁。其中一起威胁针对的是一架经停布加勒斯特飞往特拉维夫的荷兰皇家航空公司航班。飞行员要求进行烟火检查，但罗马尼亚情报局随后宣布未发现爆炸装置。罗马尼亚情报局报告称，另一起警报内容不明，未采取任何措施。此前，周四中午，奥托佩尼机场也曾接到关于一架从米兰降落的威兹航空（WizzAir）飞机遭到炸弹威胁的警报，随后该机场设立了危机应对小组。机上182名乘客和7名机组人员全部下机，罗马尼亚情报局的烟火技术人员对飞机进行了检查，以确定是否存在任何威胁。该威胁未得到证实，因此机场得以继续正常运营。另一起针对塞尔维亚航空一架从贝尔格莱德起飞的航班的警报也未经证实。布加勒斯特也受到了一系列虚假炸弹威胁的影响，至少有20个航班受到影响，奥地利、比利时、保加利亚、捷克、丹麦、法国、意大利和波兰等国的机场也受到影响。早在周二，多起警报就已导致大规模安全装置启动。法新社指出，这些虚假炸弹威胁是欧洲混合袭击加剧背景下的一部分，俄罗斯被怀疑是幕后黑手，但在某些情况下，伊朗也可能参与其中。值得注意的是，发往索非亚和罗马机场的威胁信息署名为“男性国家战士”。俄罗斯存在一个同名的极右翼组织，但法新社无法证实该组织是否与这一系列针对航空旅行的炸弹警报有关。俄罗斯极端分子使用纳粹标志，并通过宣传支持乌克兰战争。法新社援引一位专家的话称，在2021年10月入侵乌克兰之前，该运动已被俄罗斯司法部门认定为极端主义组织，但目前其与俄罗斯政府的合作程度尚不清楚。在此背景下，欧洲航空安全局宣布将继续监测事态发展，并评估此类威胁可能对航空安全造成的影响。欧盟执法机构欧洲刑警组织的副发言人表示，该机构随时准备应各国当局的请求，在威胁与严重有组织犯罪或恐怖主义有关的情况下提供支持。这种支持包括促进信息交流和识别不同国家之间可能存在的联系。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/11/aeroportul-otopeni-foo-fb-aeroport.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Foto: facebook.com/HenriCoandaAirport</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F11%2Faeroportul-otopeni-foo-fb-aeroport.jpg&q=75"></div><p align="center"><em>Foto: facebook.com/HenriCoandaAirport</em></p>
 
 Xuebin Burican (学斌) , 07.11.2026, 15:34
 
@@ -1226,7 +1226,7 @@ Xuebin Burican (学斌) , 07.11.2026, 15:34
 
 罗马尼亚反黑手党和反恐检察官局与罗马尼亚情报局本周记录并公布了三名外国公民的犯罪活动，其中两名是白俄罗斯人，一名是乌克兰人。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一周要闻回顾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025.jpg&q=75"></div><p align="center"><em>一周要闻回顾</em></p>
 
 Ştefan Stoica 和 Roxana Ribu (洛河) , 31.10.2026, 12:09
 
@@ -1248,7 +1248,7 @@ Xuebin Burican (学斌) , 07.11.2026, 15:34
 
 本周，罗马尼亚终于组建了一个拥有完整权力的政府，此前上一届政府于5月5日被议会通过不信任案罢免。以自由党人伊利耶·博洛冉为首的，由国家自由党（PNL）、拯救罗马尼亚联盟（USR）和匈牙利族民主联盟（UDMR）组成的前政府，以过渡政府形式运作了一个多月。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一周要闻回顾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025.jpg&q=75"></div><p align="center"><em>一周要闻回顾</em></p>
 
 Roxana Vasile 和 Irina Ivașcu （逸雪） , 24.10.2026, 12:00
 
@@ -1274,7 +1274,7 @@ Roxana Vasile 和 Irina Ivașcu （逸雪） , 24.10.2026, 12:00
 
 罗马尼亚总统尼库索尔·丹正在布鲁塞尔参加欧洲领导人峰会，峰会的主要议题是欧盟2028-2034年预算。由于27个成员国之间存在分歧——一些成员国希望削减预算，而另一些成员国则希望增加预算——讨论气氛紧张。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025-16x9-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Огляд подій тижня</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025-16x9-1.jpg&q=75"></div><p align="center"><em>Огляд подій тижня</em></p>
 
 Nora Zainea（小玉） , 17.10.2026, 14:54
 
@@ -1300,7 +1300,7 @@ Nora Zainea（小玉） , 17.10.2026, 14:54
 
 自由派欧洲议会议员西格弗里德·穆雷尚未能说服罗参众两院233名议员中的多数，使其相信自己的执政纲领和拟任内阁部长值得他们投票支持。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一周要闻回顾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025.jpg&q=75"></div><p align="center"><em>一周要闻回顾</em></p>
 
 Ştefan Stoica 和 Irina Ivașcu （逸雪） , 03.10.2026, 12:10
 
@@ -1322,7 +1322,7 @@ Nora Zainea（小玉） , 17.10.2026, 14:54
 
 罗总理候任人、自由党籍欧洲议会议员齐格弗里德·穆雷尚向议会提交了政府纲领和内阁部长名单。获得自由党、“拯救罗马尼亚联盟”党和匈牙民联支持的穆雷尚指出，下周初将在议会举行听证会并进行全体会议表决。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025-16x9-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Огляд подій тижня</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025-16x9-1.jpg&q=75"></div><p align="center"><em>Огляд подій тижня</em></p>
 
 Nora Zainea（小玉） , 26.09.2026, 13:01
 
@@ -1342,7 +1342,7 @@ Nora Zainea（小玉） , 26.09.2026, 13:01
 
 在与布加勒斯特各政党进行新一轮磋商后，罗总统尼库索尔·丹本周四任命欧洲议会议员西格弗里德·穆雷善组建新政府，接替因不信任动议而被解职并自5月5日起担任临时总理的伊利耶·博洛冉。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一周要闻回顾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025.jpg&q=75"></div><p align="center"><em>一周要闻回顾</em></p>
 
 Roxana Ribu (洛河) , 19.09.2026, 12:44
 
@@ -1360,7 +1360,7 @@ Roxana Ribu (洛河) , 19.09.2026, 12:44
 
 本周，罗马尼亚年度外交会议在布加勒斯特举行，与会者包括驻外使团和领事机构负责人、外国驻罗大使及国家高级官员。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一周要闻回顾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025.jpg&q=75"></div><p align="center"><em>一周要闻回顾</em></p>
 
 Sorin Iordan 和 Irina Ivașcu （逸雪） , 05.09.2026, 12:00
 
@@ -1374,7 +1374,7 @@ Sorin Iordan 和 Irina Ivașcu （逸雪） , 05.09.2026, 12:00
 
 8月24日，恰逢乌克兰宣布独立35周年，基辅成为所谓“志愿者联盟”新一轮会议的举办地。该联盟由支持乌克兰的30多个国家组成的。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025-16x9-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Огляд подій тижня</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025-16x9-1.jpg&q=75"></div><p align="center"><em>Огляд подій тижня</em></p>
 
 Nora Zainea（小玉） , 29.08.2026, 13:18
 

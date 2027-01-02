@@ -1,14 +1,24 @@
+### 【下周中再降溫】氣象局料周日最低約11℃
+
+*2027-01-02 13:32｜澳廣視 TDM（澳門廣播電視）*
+
+黃色低溫和火災風險提示生效，氣象局稱，受到一股冬季季風影響，預料明日最低氣溫約攝氏11度，展望下周中期氣溫將再度下降。
+
+氣象局氣象高級技術員勞美明：“受到一股乾燥的冬季季風的影響，星期日會是天氣寒冷和乾燥，預料星期日最低氣溫將會是攝氏11度左右。預料這股冬季季風會於周初稍微緩和，但早晚天氣仍然相當清涼，展望一股冬季季風的補充將會在下周中期抵達華南地區，屆時本澳氣溫再度下降，隨後數日會是持續天氣寒冷和乾燥，由於下周會是持續乾燥，火災風險高，請市民留意家居電器和外出時的用火安全，小心防火。”
+
+
+---
 ### 2026年2.48億人次通關 訪澳旅客4319萬同創新高
 
 *2027-01-02 18:40｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/11b0b6cc184996e90353772a52d1943c.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F11b0b6cc184996e90353772a52d1943c.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/fb64fcfda9d4cbdf59398f94a0369afd.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Ffb64fcfda9d4cbdf59398f94a0369afd.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/77e8537a9ae451a30bcbe0de2a3b8aa0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F77e8537a9ae451a30bcbe0de2a3b8aa0.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/aa82b0e3119276aacfea466d81e4ba0d.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Faa82b0e3119276aacfea466d81e4ba0d.jpg&q=75"></div>
 
 (澳門電台消息) 治安警公布，去年 (2026年) 本澳出入境總人次與訪澳旅客人次同創新高，全年總通關客流量達 2.48億人次，日均 68.1萬人次，較 2025年的 2.35億人次增加 5.5%；全年總訪澳旅客 4,319萬人次，日均 11.8萬人次，按年升 7.8%。
 
@@ -22,23 +32,13 @@
 
 *2027-01-02 18:12｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/bc763e7ca06a10872ee3fd1a9495babd.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fbc763e7ca06a10872ee3fd1a9495babd.jpg&q=75"></div>
 
 (澳門電台消息) 黃色低溫和火災風險提示仍然生效。氣象局稱，受乾燥冬季季風影響，預料明日 (3日)天氣寒冷及乾燥，最低溫跌至 11°C，下週初氣溫相對緩和，最低氣溫回升至 13°C，但早晚仍然相當清涼。
 
 氣象局稱，展望一股冬季季風補充將於下週中期抵達華南地區，屆時本澳氣溫再度下降，隨後數日持續寒冷及乾燥，預料下週三( 6日)最低氣溫再跌至 11°C，下週五(8日)進一步跌至 9°C。(譚偉浩 黃翠婷)
 
 音頻：氣象局氣象高級技術員勞美明講述天氣消息。
-
-
----
-### 【下周中再降溫】氣象局料周日最低約11℃
-
-*2027-01-02 13:32｜澳廣視 TDM（澳門廣播電視）*
-
-黃色低溫和火災風險提示生效，氣象局稱，受到一股冬季季風影響，預料明日最低氣溫約攝氏11度，展望下周中期氣溫將再度下降。
-
-氣象局氣象高級技術員勞美明：“受到一股乾燥的冬季季風的影響，星期日會是天氣寒冷和乾燥，預料星期日最低氣溫將會是攝氏11度左右。預料這股冬季季風會於周初稍微緩和，但早晚天氣仍然相當清涼，展望一股冬季季風的補充將會在下周中期抵達華南地區，屆時本澳氣溫再度下降，隨後數日會是持續天氣寒冷和乾燥，由於下周會是持續乾燥，火災風險高，請市民留意家居電器和外出時的用火安全，小心防火。”
 
 
 ---
@@ -57,6 +57,26 @@
 青茂出入境事務站警員鄭凱欣：“為這位聽障人士提供服務後，我當時並未多想，只希望以對方能夠理解的方式提供幫助。從協助聽障旅客無障礙通關，到每一次主動問候，每一回適時伸出援手，均能讓通關人士感受到通行無礙、關愛隨行。”
 
 鄭凱欣又表示，日後遇到有需要的市民或旅客，會繼續主動協助並提供適切支援，讓大眾感受通行順暢、服務暖心的通關體驗。
+
+
+---
+### 元旦假期第二日 市面人流暢旺
+
+*2027-01-02 19:34｜澳廣視 TDM（澳門廣播電視）*
+
+元旦假期第二天，截至下午5時，經本澳各口岸出入境總人次超過49萬，其中入境旅客逾16萬人次。有經港珠澳口岸入境的旅客指通關過程順暢。
+
+一連三日的元旦連周末假期，不少人選擇外出旅遊，在氹仔官也街迫滿旅客，地堡街一帶亦人頭湧湧。據治安警公布的數據顯示，最多旅客經關閘口岸入境，其次是橫琴口岸和港珠澳大橋口岸。有經港珠澳口岸入境的旅客指通關過程十分順暢。
+
+內地旅客：“過關還挺順利的，我們從香港過來，然後港珠澳大橋口岸還是很順利的。可能就是走走、逛一逛和吃一吃。（打算留幾天？）可能一兩天吧，因為馬上小朋友要開學。（房價方面價格？）房價的話反正訂到的房間一千多元，然後說是如果1月3日或4日要住就會很便宜，可能就要大幾百元。”
+
+內地旅客：“人挺少的，可能已經不是元旦，人變少了。（過關用了幾分鐘？）不到五分鐘，很少人。（打算）去一些景點，去逛一逛拍照，可能會去吃點當地的一些吃的，就是遊玩一下。”
+
+因應元旦假期市民和旅客的出行需求，交通事務局早前已經協調兩巴加強服務。有來自香港的旅客指，在澳門出行主要都會乘坐巴士。
+
+香港旅客：“我來看演唱會。（會即日來回嗎？）即日來回的，我會坐巴士的。（有沒有了解過巴士路線？）有的，因為來過很多次了，其實也挺方便和清晰，還有也挺準時的。（在節日來到有何體驗？）我認為還可以的，因為也有預足夠的（交通）時間。”
+
+1月1日至3日期間，兩巴增開多條時節性巴士路線及營運特別班次，疏導往返港珠澳口岸、中區及金光大道的客流。
 
 
 ---
@@ -98,7 +118,7 @@
 
 *2027-01-02 09:49｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/f5f89ef190a7488d7e068a7e97173137.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Ff5f89ef190a7488d7e068a7e97173137.jpg&q=75"></div>
 
 (澳門電台消息) 伊朗再遭美以兩國打擊，當地傳媒稱，東北部城市馬什哈德 2人死亡，約 20人受傷。《紐約時報》報道，伊朗最高領袖穆傑塔巴在馬什哈德的地堡受襲，革命衛隊總司令瓦希迪當時與他同在。
 
@@ -114,7 +134,7 @@
 
 *2026-12-28 15:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a873428e7feae8bb73e73180e74f83c4.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa873428e7feae8bb73e73180e74f83c4.png&q=75"></div>
 
 【貪一時之“便”】灑三盞燈一地 為難了攤販？
 
@@ -124,7 +144,7 @@
 
 
 ---
-### 美以對伊新一輪空襲 據報穆傑塔巴身亡
+### 美以再襲伊朗 正評估伊最高領袖生死
 
 *2027-01-02 15:13｜澳廣視 TDM（澳門廣播電視）*
 
@@ -170,11 +190,25 @@
 
 
 ---
+### 捷藍航空客機起落架坍塌釀5傷
+
+*2027-01-02 19:45｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F19900caa8c8e71eab65394217078cc18.jpg&q=75"></div>
+
+(澳門電台消息) 美國捷藍航空有客機降落時，前起落架坍塌，機上 5名乘客受傷送院。當局正調查事故原因。
+
+涉事空中巴士 A320客機當時載有 141人，從哥倫比亞出發，準備降落佛羅里達州機場。機師在降落前通知機場，液壓系統有問題，前起落架無法正常放下。
+
+外電報道，涉事客機利用後輪著地減速後，機頭下墜並與跑道磨擦，火花四濺。客機停下後，機上 135名乘客及 6名機組人員使用充氣滑梯疏散。涉事機場一度關閉。 (李惠珊 林智文)
+
+
+---
 ### 中方促美以停止對伊朗軍事行動
 
 *2027-01-02 18:40｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/aa3541914365df1830d1089e18e397b4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Faa3541914365df1830d1089e18e397b4.jpg&q=75"></div>
 
 (澳門電台消息) 外交部發言人就美國、以色列再次打擊伊朗稱，美國和以色列罔顧國際社會促和努力、無視地區國家期盼和平的共同願望，再次發動對伊朗的大規模軍事打擊，中方表示反對和譴責。
 
@@ -182,27 +216,67 @@
 
 
 ---
+### 政府將適時檢討行政違法程序優化監管
+
+*2027-01-02 18:35｜澳廣視 TDM（澳門廣播電視）*
+
+行政公職局表示，對於案件刑事追訴時效，刑事警察機關會持續提升專業技術和優化內部工作流程，促進辦案效能。特區政府亦會適時檢討行政違法行為程序規定，研究優化行政監管與刑事追訴依法銜接。
+
+行政公職局經徵詢保安司司長辦公室和法務局意見，回覆議員梁鴻細有關公共部門處理行政違法個案書面質詢時表示，案件移送與偵查進度不宜簡單歸因於單一癥結。影響個別案件偵查進度的因素，主要包括部分案件涉案規模龐大、涉嫌人數眾多、犯罪分子在調查中隱藏證據，或犯罪事實持續多年導致證據滅失等。
+
+刑事警察機關始終關注案件刑事追訴時效，持續提升專業技術，優化內部工作流程，致力促進辦案效能。特區政府亦會適時檢討行政違法行為的一般程序規定，研究優化行政監管與刑事追訴依法銜接。
+
+在加強各級人員法律培訓方面，法律及司法培訓中心持續為各級人員開辦刑法和刑事訴訟等法律課程；當局開辦的公務人員基本培訓課程以及達標培訓課程，亦涵蓋公務員核心價值、廉潔守正和公職法律等相關內容，鞏固公務人員知法守法意識。
+
+
+---
+### 塔石聖誕市集尾聲 市民到場感受氣氛
+
+*2027-01-02 18:34｜澳廣視 TDM（澳門廣播電視）*
+
+在塔石舉行的聖誕市集來到最後一日，仍然有不少市民前來感受節日氣氛。
+
+聖誕市集最後一日，仍然有不少市民一家大小來到塔石廣場，除了眾多小吃，最吸引小朋友的當然是小火車和旋轉木馬。
+
+小朋友：“最吸引我的是旋轉木馬。（已經玩了？）玩了。（明年想玩？）極地轉轉杯。（之前都有玩？）是，之前沒有玩，之前有，但我們沒有玩到。”
+
+市民方女士：“我們坐了一趟（小火車），因為預約很滿，我們預約不了，所以我們特地就過來即場排隊。也很想逛街、很想消費，但好像不是全部都營業，相對可能停留的時間未必太長。”
+
+亦有旅客在網上見到附近的店舖，打完卡順便過來市集逛逛。
+
+旅客葉小姐：“我們今晚看演唱會。（為甚麼會來這邊？）因為我們過來買杯咖啡，然後路過覺得這裡挺大的，就過來看看。”
+
+而一連16日的聖誕市集，有檔主認為整體生意不錯。
+
+檔主黃女士：“今年我們除了有冰糖葫蘆以外，我們還有新增一些大人小孩都喜歡吃的芒果糯米糍、迪拜巧克力系列。因為我們參加市集已經連續參加好幾年了，所以我們還是有點經驗的，像平安夜、聖誕節這兩天是最忙碌的兩天，然後包括跨年夜，所以我們都會提前備好生果之類的。”
+
+檔主周女士：“人流因為聖誕節連續很多假期，新年、回歸、聖誕也有十多天假期，北上的情況大家都知道，所以就會影響人流。（以首次參加來說滿意嗎？）第一次參加來說，對我來說我覺得可以的，比我預期理想。”
+
+她又表示，明年會繼續競投聖誕市集攤檔。
+
+
+---
 ### 塔石聖誕市集最後1天 有攤主稱生意勝預期
 
 *2027-01-02 18:23｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/4ec55efc69da07ff866e7af2013fd109.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F4ec55efc69da07ff866e7af2013fd109.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/dcd07859be1b392ed71bd034bc7842e5.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fdcd07859be1b392ed71bd034bc7842e5.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/7b9de2b8088ca41b210a95b3fe039230.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F7b9de2b8088ca41b210a95b3fe039230.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/3fb5e9b1116b5c04d16a056584fb3ef6.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F3fb5e9b1116b5c04d16a056584fb3ef6.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/61d32a9ddc58e9bd14e0b8e538c7131e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F61d32a9ddc58e9bd14e0b8e538c7131e.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/d50d02722f335e4cf89b558af811badc.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fd50d02722f335e4cf89b558af811badc.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/70461d7fe3ab264d6f3ec60b0124165b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F70461d7fe3ab264d6f3ec60b0124165b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/0ba85c2676dad166c0e59135f628c8e1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F0ba85c2676dad166c0e59135f628c8e1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/c150d3f44a92759f4e72affb1feb1f69.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fc150d3f44a92759f4e72affb1feb1f69.jpg&q=75"></div>
 
 (澳門電台消息) 塔石廣場聖誕市集最後 1天 (1月 2日)，下午吸引不少市民及旅客趁假期到場，感受節日氣氛。
 
@@ -238,7 +312,7 @@
 
 *2027-01-02 17:46｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/44ea424406af869cdc3716adaa0727b1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F44ea424406af869cdc3716adaa0727b1.jpg&q=75"></div>
 
 (澳門電台消息) 美國和以色列對伊朗的新一輪襲擊，已造成至少 14人死亡，超過 20人受傷。
 
@@ -254,29 +328,29 @@
 
 *2027-01-02 17:36｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/60dadebcb10e149c1880e33eda4f3dfd.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F60dadebcb10e149c1880e33eda4f3dfd.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/497cf933e2441835f481320fe3128431.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F497cf933e2441835f481320fe3128431.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/00ece90d6b93e1bfee87ac571027c04c.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F00ece90d6b93e1bfee87ac571027c04c.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/f0f5bea85e57b8f35db146b590bc6665.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Ff0f5bea85e57b8f35db146b590bc6665.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/bbdd2409e85c2ab6408139b56fe16657.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fbbdd2409e85c2ab6408139b56fe16657.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/9bdfdff0d42efce02abc6cb17b8ad45a.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F9bdfdff0d42efce02abc6cb17b8ad45a.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/7c42321419a918abeed17496c0b13d67.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F7c42321419a918abeed17496c0b13d67.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/ee854e9efe1b4e67ffeebb44797bc0f9.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fee854e9efe1b4e67ffeebb44797bc0f9.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/7c2dc4b38314890cda4109e54b7fcb1f.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F7c2dc4b38314890cda4109e54b7fcb1f.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/f34fd4d8008affa775dbd575fcd3b595.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Ff34fd4d8008affa775dbd575fcd3b595.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/2e2b977916ffaa3fbf2c53231cc42209.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F2e2b977916ffaa3fbf2c53231cc42209.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/6f892d290aa41e3f7ef7c95991920ef4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F6f892d290aa41e3f7ef7c95991920ef4.jpg&q=75"></div>
 
 (澳門電台消息) 元旦連週末假期( 1至3日) 第 2日，關閘口岸出入境人流暢旺，發財巴等候區出現排隊人龍。廣東旅客何先生和劉小姐反映，上次來澳旅遊體驗不錯，工作人員熱情有禮，吸引他們今次再來；福建旅客陳小姐表示，過關人多但秩序良好，整體過程順暢，排隊通關約需 10分鐘。
 
@@ -288,7 +362,7 @@
 
 *2027-01-02 17:27｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/405cb9b72d95431f92790b50d436ab21.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F405cb9b72d95431f92790b50d436ab21.jpg&q=75"></div>
 
 (澳門電台消息) 元旦連週末假期 (1至 3日) 第 2天，治安警公布，截至下午 5時，本澳各口岸共錄得49.4萬人次出入境，其中入境 30.7萬人次，出境 18.7萬人次。
 
@@ -310,7 +384,7 @@
 
 *2027-01-02 17:16｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/6c400084c5cea42de1299a61e2bdc311.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F6c400084c5cea42de1299a61e2bdc311.jpg&q=75"></div>
 
 (澳門電台消息) 伊朗總統佩澤希齊揚發表聲明說，美國和以色列再次對伊朗發動軍事襲擊，企圖迫使伊朗人民屈服，但美以的圖謀不會得逞，伊朗將對侵略者予以沉重打擊。
 
@@ -340,7 +414,7 @@ U9男子花劍冠軍盧治：“一開始落後，然後用防守反擊把分數
 
 *2027-01-02 16:44｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/c3c6d0a8957c8707ea816d888ef65c3e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fc3c6d0a8957c8707ea816d888ef65c3e.jpg&q=75"></div>
 
 (澳門電台消息) 美國和以色列凌晨再對伊朗發動大規模軍事行動，伊朗對美、以在地區的目標發動反擊。中國駐科威特使館發布通告，提醒在科威特的中國公民加強安全防範。科威特多次拉響防空警報，防空系統攔截。使館提醒在科威特的中國公民密切關注當地安全形勢，減少非必要外出，遠離軍事基地、能源設施、機場、港口等敏感區域。
 
@@ -362,7 +436,7 @@ NBA，費城七十六人作客113比101擊敗密爾沃基公鹿，繼續排東�
 
 *2027-01-02 16:09｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/1940f7d8964e96619f2a3369a7aea250.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F1940f7d8964e96619f2a3369a7aea250.jpg&q=75"></div>
 
 (澳門電台消息) 日本持續受嚴寒天氣及大雪影響，北部、東北等多個日本海沿岸地區出現強降雪，北海道北部更有暴風雪，交通受阻，往返東北等地的數十個內陸航班取消。
 
@@ -376,13 +450,13 @@ NBA，費城七十六人作客113比101擊敗密爾沃基公鹿，繼續排東�
 
 *2027-01-02 15:33｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/c9ff40f64293777ac8f06001da027299.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fc9ff40f64293777ac8f06001da027299.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/a59427016e5b1acc2a8738823c617f54.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fa59427016e5b1acc2a8738823c617f54.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/e3b02f38ada643b79de1c41446704dfc.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fe3b02f38ada643b79de1c41446704dfc.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/926440ae5148e9fb469d59b1b3211bc8.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F926440ae5148e9fb469d59b1b3211bc8.jpg&q=75"></div>
 
 (澳門電台消息) 治安警數據顯示，去年 (2026年) 1至11月共錄得65.7萬宗違反道路交通法或規章的個案，其中涉及超戴貨物或不安全載貨共有 1,739宗，按年上升17.2%。
 
@@ -412,9 +486,9 @@ NBA，費城七十六人作客113比101擊敗密爾沃基公鹿，繼續排東�
 
 *2027-01-02 14:49｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/ec29a1b5890bcaf93c20eb88b2ee9c82.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fec29a1b5890bcaf93c20eb88b2ee9c82.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/182846c1c8e89d52a72419dd8e09c1ce.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F182846c1c8e89d52a72419dd8e09c1ce.jpg&q=75"></div>
 
 (澳門電台消息) 伊朗持續報復性打擊美以兩國目標，包括美軍位於沙特阿拉伯等中東多國軍事基地的設施。革命衛隊宣布，今日 (2日) 下午 5時起禁止運油輪停靠海灣和阿曼灣港口；海軍則稱，會直接打擊違規船隻及石油裝載點，即時生效。
 
@@ -428,7 +502,7 @@ NBA，費城七十六人作客113比101擊敗密爾沃基公鹿，繼續排東�
 
 *2027-01-02 14:14｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/e78eaf6c3266765f4134e3d0978c16bf.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fe78eaf6c3266765f4134e3d0978c16bf.jpg&q=75"></div>
 
 (澳門電台消息) 治安警交通資料數據顯示， 2026年 1-11月錄得 12,687宗交通意外，按年減少 6.56%，22名傷者留院，13人死亡。
 
@@ -442,11 +516,11 @@ NBA，費城七十六人作客113比101擊敗密爾沃基公鹿，繼續排東�
 
 *2027-01-02 14:01｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/e819f94ab640c803b16f92f5c7fa8659.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fe819f94ab640c803b16f92f5c7fa8659.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/39e1f2cbd3e6e3d8c8b65f23b0303d13.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F39e1f2cbd3e6e3d8c8b65f23b0303d13.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/41bc213196388d985d2ba086bc9bc119.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F41bc213196388d985d2ba086bc9bc119.jpg&q=75"></div>
 
 (澳門電台消息) 教宗良十四世在梵蒂岡聖伯多祿大教堂主持元旦彌撒，呼籲人們摒棄傲慢和優越感，強調當今世界渴望救贖、和平與自由，但崇拜權力及試圖凌駕他人的心態，只會破壞和平與正義。
 
@@ -542,9 +616,9 @@ NBA，費城七十六人作客113比101擊敗密爾沃基公鹿，繼續排東�
 
 *2027-01-02 13:25｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/7d58c782707d39059e3a4a5591f33e34.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F7d58c782707d39059e3a4a5591f33e34.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/a47539bf4c726c1f6fb02b3558f8961d.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fa47539bf4c726c1f6fb02b3558f8961d.jpg&q=75"></div>
 
 (澳門電台消息) 2026年 12 月博彩毛收入 200.1億元，按月升 6.5%，按年下跌 4.2%，連續 7個月錄得按年下跌；全年博彩毛收入 2,475.8億元，按年微升 0.1%。新博彩法實施首 3年，6間承批公司投入拉動非博彩消費 212億元。
 
@@ -558,9 +632,9 @@ NBA，費城七十六人作客113比101擊敗密爾沃基公鹿，繼續排東�
 
 *2027-01-02 13:24｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/85fbe533bdb28c08d8bb27f399eea513.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F85fbe533bdb28c08d8bb27f399eea513.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/abd1b9cdd5217ce76b526e855145bdfd.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fabd1b9cdd5217ce76b526e855145bdfd.jpg&q=75"></div>
 
 (澳門電台消息) NBA常規賽，費城七十六人作客 113: 101撃敗密爾沃基公鹿，42歲的勒邦占士交出“三雙”。聖安東尼奧馬刺作客 120:101撃敗華盛頓巫師，取得 8連勝，並以 31勝 6敗的成績，繼續排在聯盟首位。
 
@@ -582,15 +656,15 @@ NBA，費城七十六人作客113比101擊敗密爾沃基公鹿，繼續排東�
 
 *2027-01-02 12:11｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/94d63eb249ded6405975acb2a7792cbc.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F94d63eb249ded6405975acb2a7792cbc.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/1197bce38d7120569820212b5d55e2e3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F1197bce38d7120569820212b5d55e2e3.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/cc4da5a1888019ffbb615a1c92de03d3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fcc4da5a1888019ffbb615a1c92de03d3.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/a63cb2ada004160a6876ba6ce7d5d599.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fa63cb2ada004160a6876ba6ce7d5d599.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/a4d9b00e1ca54628d1878267fdd6c8da.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fa4d9b00e1ca54628d1878267fdd6c8da.jpg&q=75"></div>
 
 (澳門電台消息) 電動車公共充電收費今年( 2027年)起下調約 1成。慢速充電收費繁忙時段減至每千瓦時 1.75元，非繁忙時段 1.15元；中速充電費每千瓦時 2.4元；快充收費 2.8元；新增的超充收費每千瓦時 3.1元。
 
@@ -604,13 +678,13 @@ NBA，費城七十六人作客113比101擊敗密爾沃基公鹿，繼續排東�
 
 *2027-01-02 11:46｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/0cabb722bd9d5cc1f6627dd26fa4c903.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F0cabb722bd9d5cc1f6627dd26fa4c903.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/479419fbc6487f676db97b8cd3026708.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F479419fbc6487f676db97b8cd3026708.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/66b062903ebd38503a2a9200056bb560.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F66b062903ebd38503a2a9200056bb560.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/7a769405a6bb7bb713fdec7d17bfdd5f.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F7a769405a6bb7bb713fdec7d17bfdd5f.jpg&q=75"></div>
 
 (澳門電台消息) 冬季風暴“埃里克”吹襲歐洲多國。法國多地受影響，至今 3人受傷，其中 1人傷勢較重；全國 55萬戶停電，總理勒科爾尼表示，電網公司正全力搶修，務求盡快復電。
 
@@ -624,13 +698,13 @@ NBA，費城七十六人作客113比101擊敗密爾沃基公鹿，繼續排東�
 
 *2027-01-02 11:40｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/6cff907cb0f4ce0d3382bec554ad1aa4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F6cff907cb0f4ce0d3382bec554ad1aa4.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/d20f780d8dc354b3974809c7f0d9af9d.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fd20f780d8dc354b3974809c7f0d9af9d.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/a67a82b5daf17c444f0a503fb7ff7c1e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fa67a82b5daf17c444f0a503fb7ff7c1e.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/aa4875841087fa57952c6f850cc96080.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Faa4875841087fa57952c6f850cc96080.jpg&q=75"></div>
 
 (澳門電台消息) 治安警察局 1名駐守青茂出入境事務站的警員，早前以手語協助聽障人士，其後獲相關人士發表揚信致謝。
 
@@ -644,7 +718,7 @@ NBA，費城七十六人作客113比101擊敗密爾沃基公鹿，繼續排東�
 
 *2027-01-02 11:32｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/62bd1f9bb1edfe5d5ff11053f57245e1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F62bd1f9bb1edfe5d5ff11053f57245e1.jpg&q=75"></div>
 
 (澳門電台消息) 元旦連週末假期 (1至 3日) 第 2天，治安警公布，截至早上 11時，本澳各口岸錄得出入境總人次 19.8萬，其中入境 13.4萬人次，出境 6.4萬人次。
 
@@ -656,9 +730,9 @@ NBA，費城七十六人作客113比101擊敗密爾沃基公鹿，繼續排東�
 
 *2027-01-02 11:26｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/9dc626161eafe0dec3914370f718641a.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F9dc626161eafe0dec3914370f718641a.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/57ae2278fd5fb15182a6b0295b3d6850.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F57ae2278fd5fb15182a6b0295b3d6850.jpg&q=75"></div>
 
 (澳門電台消息) 古巴首都哈瓦那遭美國空襲的軍事設施開放海外傳媒採訪，官員帶領記者入內參觀，強調所生產軍備僅用於防禦。
 
@@ -670,11 +744,11 @@ NBA，費城七十六人作客113比101擊敗密爾沃基公鹿，繼續排東�
 
 *2027-01-02 11:19｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/8e0db1fe883ddf7e2f0aca4a9be347ce.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F8e0db1fe883ddf7e2f0aca4a9be347ce.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/0933f092027ecd2a2422c9dc94948adb.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F0933f092027ecd2a2422c9dc94948adb.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/17aeb06bfb983229bb4cdfaa6c523c51.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F17aeb06bfb983229bb4cdfaa6c523c51.jpg&q=75"></div>
 
 (澳門電台消息) 市政署市政諮詢委員會召開全體會議，投票選出 2027至 2028年度市諮會主席及副主席，許樂敏續任主席，高岸峰續任為副主席。
 
@@ -700,7 +774,7 @@ NBA，費城七十六人作客113比101擊敗密爾沃基公鹿，繼續排東�
 
 *2027-01-02 10:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/3ee1d75ee6d2bdb0a4744740ac5b4a9a.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F3ee1d75ee6d2bdb0a4744740ac5b4a9a.jpg&q=75"></div>
 
 (澳門電台消息) 四川瀘州市瀘縣發生 4.2級地震，震源深度 7公里，多地有震感，包括成都、樂山以及 142公里外的重慶。至今沒有受傷或損毀報告。
 
@@ -712,7 +786,7 @@ NBA，費城七十六人作客113比101擊敗密爾沃基公鹿，繼續排東�
 
 *2027-01-02 10:44｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/d4a8f52901c3e38b102ccc2504880e60.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fd4a8f52901c3e38b102ccc2504880e60.jpg&q=75"></div>
 
 (澳門電台消息) 輕軌公司公布，輕軌上月 (2026年 12月) 日均載客 31,600人次，按月減少 5,500人次，按年則增加 4,000人次。
 
@@ -742,7 +816,7 @@ NBA，費城七十六人作客113比101擊敗密爾沃基公鹿，繼續排東�
 
 *2027-01-02 09:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/4f06b56c6f245a57f261622b60d9b3a6.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F4f06b56c6f245a57f261622b60d9b3a6.jpg&q=75"></div>
 
 (澳門電台消息) 海關消息，國家主席習近平在2027年新年賀詞中，回顧了國家在“十五五”開局之年錨定目標、砥礪前行的奮鬥歷程，並強調“祖國是港澳長期繁榮穩定的堅實依託”，深刻闡明祖國與港澳血脈相連的緊密關係，為港澳同胞攜手同心、共促發展注入強大信心與動力。
 
@@ -751,65 +825,3 @@ NBA，費城七十六人作客113比101擊敗密爾沃基公鹿，繼續排東�
 澳門海關關長何浩瀚表示，習主席的新年賀詞及中央港澳辦的專題文章對港澳“一國兩制”成功實踐的總結，充分體現了中央對港澳的關懷與支持。在行政長官及保安司司長領導下，澳門海關將深入貫徹習主席重要講話及指示精神，堅決維護國家主權、安全、發展利益，全力配合國家與澳門的規劃實施，助力各項重點部署落到實處，把維護國家安全與促進發展貫穿海關工作全過程，以實際行動築牢安全根基，護航“一國兩制”行穩致遠。
 
 新的一年，澳門海關將堅定以“總體國家安全觀”為行動綱領，切實履行維護國家安全的憲制責任，嚴密防範各類安全風險，並持續深化軟硬聯通，促進澳琴通關便利，為澳門經濟適度多元發展營造安全、高效、便捷的通關環境；同時，持續推進海關現代化建設，不斷深化內部管理改革，強化海關隊伍的專業素質與執法效能，秉持廉潔高效、務實擔當的作風，以高水平安全保障特區高質量發展，為澳門社會長期繁榮穩定作出積極貢獻。
-
-
----
-### 梁文昌：守正創新 數智賦能 全力護航澳門高質量發展
-
-*2027-01-02 09:20｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/46fdf10151292ee88951fe37e1bc42ab.jpg?w=1200&ssl=1&quality=75"></div>
-
-(澳門電台消息) 警察總局消息，國家主席習近平發表二零二七年新年賀詞，回顧國家社會經濟發展取得的重要成就，並強調“祖國是港澳長期繁榮穩定的堅實依託”，充分體現了中央的殷切關懷。中央港澳辦1日上午發表題為《“三十而立” 更加堅定自信》的文章，深刻闡述及回顧香港回歸祖國以來，“一國兩制”成功實踐的寶貴經驗和制度優勢，亦對澳門特區具有重要啟示和指導意義 。
-
-警察總局局長梁文昌表示，習近平主席的新年賀詞情暖人心，催人奮進，對國家發展取得的輝煌成就，倍感鼓舞，港澳平署名文章為特區工作亦提供重要指引。過去一年，在行政長官領導及保安司司長帶領下，警察總局全面貫徹“一國兩制”方針、“愛國者治澳”原則及總體國家安全觀，切實維護國家主權、安全、發展利益，緊扣國家“十五五”規劃與推進特區“三五”規劃，發揮跨部門統籌協調與情報研判職能，強化科技應用與防災跨境協作，並順利統籌完成亞太經合組織旅遊部長會議等重大安保任務，全力守護市民安居樂業。
-
-展望新的一年，梁文昌表示，安全是發展的前提，發展是安全的保障，警察總局將堅持守正創新，深化區域警務與情報協作，完善現代民防體系；同時，立足“大安全、大應急”格局，推進構建數智平台，促進智慧警務與民防融合，全面提升風險預警與聯動應急效能，為澳門高質量發展提供堅實安全保障。
-
-警察總局將始終秉持憂患意識和底線思維，踐行“護國守澳、忠廉實幹”精神，聯防護寧、聚力安民，以篤行擔當築牢安全屏障，全力護航澳門更好融入和服務國家發展大局，為續寫具有澳門特色“一國兩制”成功實踐新篇章,凝聚澳門警隊堅實力量。
-
-
----
-### 歐陽瑜：積極識變應變求變 護航“一國兩制”成功實踐
-
-*2027-01-02 09:12｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/b031338a777a4658f449e28bf41e7d24.jpg?w=1200&ssl=1&quality=75"></div>
-
-(澳門電台消息) 審計長辦公室消息，日前，國家主席習近平發表2027年新年賀詞，回顧了“十五五”開局之年的經濟與科技成就，並展望2027年國家大政方向與對港澳發展的期許，特別指出“祖國是港澳長期繁榮穩定的堅實依託”。審計長歐陽瑜表示，習主席的講話表達了對澳門發展的深切關懷和堅實支持，溫暖的話語讓人深受鼓舞，審計署必定恪守職責，緊扣特區對接國家發展規劃的部署，帶領團隊識變應變求變，以審計力量助力特區統籌發展與安全、提升特區依法治理效能、保障民生資源精準惠民，護航＂一國兩制＂成功實踐。
-
-中央港澳辦昨日發表題為《“三十而立” 更加堅定自信》的文章，回顧了香港回歸祖國30年成功實踐“一國兩制”的成就和經驗，強調“一國兩制”具有顯著制度優勢和強大生命力，必須倍加珍惜和堅定踐行。歐陽瑜認為，全面準確貫徹行政主導不僅是特區良政善治的基礎和前提，更是“一國兩制”行穩致遠的重要因素，在行政長官領導下，審計署將全力配合政府的施政部署，發揮好審計監督的專業職能，主動強化審計的前瞻性及建設作用，助力推進建設高效有為的政府，共同維護特區長期繁榮穩定。
-
-歐陽瑜指出，定必帶領團隊認真學習並落實習主席給予的系列重要指示，同時貫徹行政長官“奮發同行 持正革新”的核心施政理念，嚴格依照特區“三五”規劃部署，為特區高質量發展提供有力支撐，為更好融入和服務國家發展大局貢獻審計力量，助力澳門特區以中國式現代化全面推進中華民族偉大復興作出新貢獻。
-
-
----
-### 歐陽湘：依靠祖國 踐行兩制 以廉促治 善政為民
-
-*2027-01-02 09:09｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/c3b27ead17de6f194f9727642cc8db8d.jpg?w=1200&ssl=1&quality=75"></div>
-
-(澳門電台消息) 廉政專員辦公室消息，國家主席習近平在2027年新年賀詞中，回顧2026年國家發展情況，提及“十五五”開局良好，人民生活水平有新的提高。又惦念各地中華兒女，特別提到祖國是港澳長期繁榮穩定的堅實依託。廉政專員歐陽湘認為，習主席十分重視人民過上好生活，又關心港澳長遠發展，感受到習主席和中央對澳門特別行政區的關懷和支持。
-
-另外，今年是香港回歸祖國30週年，中央港澳辦發表題為《“三十而立” 更加堅定自信》的文章，指出要確保“一國兩制”實踐行穩致遠，必須堅持以民為本的施政理念，把居民對美好生活的期盼作為施政最大追求。歐陽湘相信，澳門特區在行政長官領導下，堅持維護國家安全的憲制責任，堅守“愛國者治澳”原則，更好統籌發展和安全，完善行政主導體制，持續增進民生福祉，保持社會大局祥和穩定。
-
-歐陽湘指出，廉政公署會繼續依循國家“十五五”規劃及澳門“三五”規劃的總體部署，助力提升特區治理效能及完善廉政監督體系。並緊扣國家反腐戰略方向，參照一體推進“不敢腐、不能腐、不想腐”方針，從嚴查辦公私營貪腐，加強主動偵查及深化跨境協查。另外，全力推動“廉潔管理計劃——納新傳承”，敦促公共部門加強廉潔管理，提升領導以上率下的擔當意識，並藉着紀律程序監察及行政申訴，提升公共部門廉潔管理和依法治理效能。又會拓展對公私營部門、青年及校園、社區及家庭的廉潔教育，將廉潔價值融入市民日常生活，持續厚植廉潔文化根基。
-
-她又強調，“一國”原則愈堅固，“兩制”優勢愈彰顯。廉署人員將堅守“一國”之本，務實作為，落實中央對澳門特區發展各項重要要求。同時積極拓展對外廉政協作，加強內聯外通，以澳門獨特定位優勢推動廉政發展，向外展示“兩制”賦予澳門廉政體制的獨特活力與意義。
-
-
----
-### 唐曉峰：依託國家堅強後盾 勇擔使命做實檢務工作
-
-*2027-01-02 09:02｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/c2f5eab460df17ef5143802b2bb862e2.jpg?w=1200&ssl=1&quality=75"></div>
-
-(澳門電台消息) 檢察長辦公室消息，國家主席習近平發表2027年新年賀詞，回顧國家去年發展成就，部署新一年重點工作並提出總體要求，當中強調中華兒女無論身在何方，血脉始終相連，祖國是港澳長期繁榮穩定的堅實依託。中央港澳辦昨日亦發表題為《“三十而立” 更加堅定自信》的文章，總結香港回歸祖國三十年的重大成就與寶貴經驗。
-
-檢察長唐曉峰認為，習主席的新年賀詞溫暖鼓舞，充分體現習主席和中央對澳門特區的關懷與支持。中央港澳辦文章對澳門特區亦具深刻啟示，進一步增強澳門推進“一國兩制”實踐行穩致遠的信心與決心。檢察院將把這份殷切期許和啟示轉化為履職的強大動力，在行政主導治理體制下，堅定信念，勇擔新時代檢察使命，做細做實各項檢察工作。
-
-唐曉峰表示，過去一年，檢察院始終將維護國家安全作為首要責任和職責，對危害國家安全、損害國家利益和擾亂澳門社會秩序的違法犯罪堅持“零容忍”，依法進行偵查控訴；持續完善檢察管理機制，嚴格落實從嚴治檢，健全檢察權監督體系，構建權責清晰、監管到位的管理架構，切實提升特區司法管治效能。同時，立足內聯外通，系統推進區際與國際檢察合作渠道，成功舉辦“第23屆葡語國家共同體總檢察長及澳門特別行政區檢察長會議”暨“檢察院應對複雜犯罪”研討會，共同深化檢務協作，這項成果離不開國家堅實有力的支持與協助。
-
-國家始終是澳門特區發展最堅強的後盾。2027年，檢察院將牢記習主席的殷殷囑託，在行政長官帶領下，主動融入和服務國家及特區發展大局，主動對接部署，緊密配合特區政府施政，以高標準加強自身建設、忠誠廉潔擔當履行檢察職責，以檢察力量守護澳門繁榮穩定，保障“一國兩制”實踐行穩致遠。
