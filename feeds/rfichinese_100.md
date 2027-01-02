@@ -750,7 +750,7 @@ SpaceX于12月24日表示，乌克兰从未获授权利用星链和星盾系统�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F92c66816-7000-11ed-9f79-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25B8%2580%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-premierediffusion.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/914f6a8c-4506-11ea-bf0b-005056a917b9/w:1024/p:16x9/di_yi_ci_bo_yin_wb161909-rfi-cn-20150122_cartouche.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>第一次播音 北京时间 06:00-07:00</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F914f6a8c-4506-11ea-bf0b-005056a917b9%2Fw%3A1024%2Fp%3A16x9%2Fdi_yi_ci_bo_yin_wb161909-rfi-cn-20150122_cartouche.jpg&q=75"></div><p align="center"><em>第一次播音 北京时间 06:00-07:00</em></p>
 
 第一次播音 北京时间 06:00-07:00 RFI
 
@@ -762,9 +762,9 @@ SpaceX于12月24日表示，乌克兰从未获授权利用星链和星盾系统�
 
 *2027-01-01 12:45｜更新：2027-01-01 12:45｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c3968476-7000-11ed-8449-005056a90284/w:480/p:1x1/carre-3000-%E7%AC%AC%E4%BA%8C%E6%AC%A1%E6%92%AD%E9%9F%B3%20%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B4-deuxiemediffusion.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc3968476-7000-11ed-8449-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25BA%258C%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-deuxiemediffusion.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d7349262-4505-11ea-860f-005056a917b9/w:1024/p:16x9/di_er_ci_bo_yin_wb19272-rfi-cn-20100414_cartouche.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>第二次播音 北京时间 19:00-20:00</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd7349262-4505-11ea-860f-005056a917b9%2Fw%3A1024%2Fp%3A16x9%2Fdi_er_ci_bo_yin_wb19272-rfi-cn-20100414_cartouche.jpg&q=75"></div><p align="center"><em>第二次播音 北京时间 19:00-20:00</em></p>
 
 第二次播音 北京时间 19:00-20:00 RFI
 
@@ -1560,7 +1560,7 @@ Des feux d'artifice près des tours Petronas lors des célébrations du Nouvel A
 
 发表时间： 31/12/2026 - 13:16
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6c578764-04fd-11f2-9045-c96e65c7c051/w:1024/p:16x9/2026-12-09T220129Z-856734005-RC2KDMAH7CS7-RTRMADP-3-USA-CHINA-CARS.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A drone view of new cars lining up at an export terminal at the port in Shanghai, China July 14, 2026. China Daily via REUTERS ATTENTION EDITORS - THIS IMAGE WAS PROVIDED BY A THIRD PARTY. CHINA OUT.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6c578764-04fd-11f2-9045-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-09T220129Z-856734005-RC2KDMAH7CS7-RTRMADP-3-USA-CHINA-CARS.jpg&q=75"></div><p align="center"><em>A drone view of new cars lining up at an export terminal at the port in Shanghai, China July 14, 2026. China Daily via REUTERS ATTENTION EDITORS - THIS IMAGE WAS PROVIDED BY A THIRD PARTY. CHINA OUT.</em></p>
 
 资料图片：2026年12月30日，美国总统特朗普签署由国会朝野两党联合推动的《联网汽车安全法》，在未来至少15年内，禁止中国产汽车和联网软硬件进入美国市场。图为上海港口某出口码头待运汽车场景。摄于2026年7月14日。 via REUTERS - CHINA DAILY
 
@@ -2814,20 +2814,6 @@ Mistral已与法国政府建立非独家合作伙伴关系，推动人工智能�
 
 
 ---
-### 第一次播音 06:00 - 07:00（北京时间） - 法广2027年1月1日第一次播音 北京时间6点至7点
-
-*2026-12-31 23:23*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F92c66816-7000-11ed-9f79-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25B8%2580%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-premierediffusion.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F43b86d4a-0db7-11ea-b48f-005056bfe576%2Fw%3A1024%2Fp%3A16x9%2Fdi_yi_ci_bo_yin_wb161909-rfi-cn-20150122_cartouche.jpg&q=75"></div><p align="center"><em>第一次播音 北京时间 06:00-07:00</em></p>
-
-第一次播音 北京时间 06:00-07:00 RFI
-
-標籤：第一次播音、首页、第一次播音 06:00 - 07:00（北京时间）
-
-
----
 ### 巴黎标志性百货商店BHV在营业170年后永久关门
 
 *2026-12-27 12:55｜古莉*
@@ -3470,6 +3456,10 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
 （法新社华盛顿22日电） 美国总统川普竞选阵营今天宣布，不再与律师鲍尔（Sidney Powell）合作。
 
 川普竞选阵营的律师朱利安尼（Rudy Giuliani）和艾里斯（Jenna Ellis）在声明中说：「鲍尔现在自行执行律师业务，她不是川普法律团队一员。」
@@ -3490,6 +3480,10 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 哥伦比亚一天两起攻击事件 至少13死2伤
 
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
 （法新社波哥大22日电） 有关当局今天表示，哥伦比亚不同地区发生两起屠杀事件，至少13人丧生。
 
 两场屠杀分别发生在西北部的安迪奥奎亚（Antioquia）和西南部的考卡（Cauca）。
@@ -3508,8 +3502,40 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
 （法新社香港23日电） 前香港众志秘书长黄之锋、前主席林朗彦和成员周庭今天在法庭承认煽惑他人参加未经批准集结等罪，法官宣布12月2日判刑，各人还押监房看管。
 
 黄之锋、周庭和林朗彦遭控涉嫌于去年6月21日「反送中」运动期间鼓动支持者包围香港警察总部，分别被控煽惑他人明知而参与未经批准的集结、组织未经批准的集结及明知而参与未经批准的集结罪。案件今早在西九龙裁判法院再度审讯。
 
 综合法庭的消息，黄之锋在庭上承认前两项罪名，否认明知而参与未经批准集结罪，结果获控方撤诉；林朗彦和周庭承认所有控罪。
+
+
+---
+### 磋商期限逼近 WTO努力催生渔业补贴禁令 – 法国国际广播电台 - RFI
+
+*2020-11-23 06:35｜RFI - 法国国际广播电台*
+
+磋商期限逼近 WTO努力催生渔业补贴禁令
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+发表时间： 23/11/2020 - 07:35
+
+（法新社日内瓦22日电） 随着敲定协议的期限日渐接近，本身已问题丛生的世界贸易组织（WTO），现又得面临能否完成数十亿美元渔业补贴禁令的关键时刻。
+
+各方歧见仍在，特别是禁止渔业补贴会对开发中国家带来何种影响，成员国间仍意见不一；与此同时，过度捕捞仍继续危害着数以百万计人们赖以为生的海洋资源。
+
+相关协商2001年在杜哈（Doha）展开，联合国2015 提出永续发展目标（UN Sustainable Development Goals）后，增添协商须加紧脚步完成的必要。
+
+当时订出2020年底做为一个不具约束力的期限，要求根除渔业补贴以免助长非法、未报准和不受监督的捕捞，也盼能禁止恐助长滥捕量与能力的特定形式补贴，但允诺会对开发中和低开发国家提供特殊待遇。
+
+WTO成员国目前尚未能达成协议，随着期限逼近，谈判人员9月时已开始着手一份保密性的工作文件，但据知悉协商的消息人士透露，相关工作仍受新型冠状病毒疫情与部分国家所累而延宕，包括印度、斯里兰卡、印尼和纳米比亚等，使得禁止渔业补贴协议能否赶在期限前敲定，仍在未定之天。
+
+加拿大英属哥伦比亚大学（University of British Columbia）学者苏迈拉（Ussif Rashid Sumaila）在一份外交圈时常引用的研究中指出，2018年全球渔业补贴达到354亿美元，其中220亿用于扩充渔船船队规模。
+
+联合国农粮组织（FAO）表示，2017年有1/3的商业渔获量是透过竭泽而渔的等级取得。
+
+2018年的全球渔获量则来史上新高的9640万吨，较过去3年的平均增加5.4%，增加主要在渔获量最高7国的海洋渔获。中国、印尼，秘鲁、印度、俄罗斯、美国、越南这7国的海洋渔获已占将近全球渔获的一半。

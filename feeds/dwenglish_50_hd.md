@@ -2,7 +2,7 @@
 
 *2027-01-01 23:52*
 
-Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US.
+Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US. Iran has fired missiles at Israel and countries across the Gulf in retaliation.
 
 標籤：News
 

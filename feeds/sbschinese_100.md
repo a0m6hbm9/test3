@@ -80,7 +80,7 @@ Chemist Warehouse 發言人表示，黑客首次存取公司的網上紀錄數�
 
 Published 1 January 2027 2:59 pm
 
-Updated 54 min ago, 12:20 pm
+Updated 1 hr ago, 12:20 pm
 
 澳洲人仍然計劃前往峇里島及東京等旅遊勝地，但有旅遊公司指出，2027 年澳洲旅客對一些遠離傳統旅遊路線的目的地，興趣顯著增加。
 
@@ -170,7 +170,7 @@ Intrepid 預訂數據亦顯示，非傳統旅遊目的地日益受歡迎，但�
 
 Published 1 January 2027 12:08 pm
 
-Updated 50 min ago, 12:24 pm
+Updated 1 hr ago, 12:24 pm
 
 澳洲民眾準備迎接 2027 年，不少人會嘗試為自己訂立新年目標。但真正的挑戰在於如何持之以恆。
 
@@ -322,7 +322,7 @@ Woolworths 聲明中表示，貨品供應逐步改善，近日銷售額受到的
 
 Published 31 December 2026 1:12 pm
 
-Updated 2 days ago, 1:24 pm
+Updated 31 December 2026 1:24 pm
 
 Woolworths 於 2026 年 12 月初遭受網絡攻擊，暫停網上購物服務外，內部訂貨、庫存管理及供應鏈系統亦受影響，導致多個州份分店營運陷入混亂。
 
@@ -510,7 +510,7 @@ Kevin Tong 父親來自香港吉澳，1950 年代抵達位於西澳雅烏魯原�
 
 Published 2 January 2027 12:10 pm
 
-Updated 40 min ago, 12:34 pm
+Updated 1 hr ago, 12:34 pm
 
 By Fujia Yang , Rachael Knowles
 

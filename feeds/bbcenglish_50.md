@@ -78,6 +78,14 @@ There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot to
 
 
 ---
+### Littler to face Humphries in huge semi-final clash
+
+*2027-01-02 00:03*
+
+Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.
+
+
+---
 ### Truck explosion in New York City injures eight people
 
 *2027-01-01 20:38*
@@ -243,14 +251,6 @@ Defeat to Leeds United on Friday leaves Everton winless in nine games and fans v
 *2027-01-01 23:00*
 
 Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.
-
-
----
-### Littler to face Humphries in huge semi-final clash
-
-*2027-01-02 00:03*
-
-Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.
 
 
 ---

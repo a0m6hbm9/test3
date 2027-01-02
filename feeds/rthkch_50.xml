@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2027-01-02T09:56:00+08:00</updated>
+  <updated>2027-01-02T10:23:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,23 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883746-20270102.htm</id>
+    <title>以色列據報正評估穆傑塔巴是否在襲擊中死亡</title>
+    <updated>2027-01-02T10:23:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883746_1_20270102103044.jpg&q=75"/>
+</p>
+<p>德黑蘭有民眾抗議美以空襲，有人手持穆傑塔巴肖像。（路透社）
+</p>
+<p>美國和以色列證實空襲伊朗。 美國總統特朗普指控伊朗策劃對包括他在內的美國官員的暗殺陰謀，又加速研發化學武器，重新尋求發展核武器等。他重申伊朗絕不能擁有核武，威脅伊朗如果報復，能源設施和基礎設施將被摧毀。 他將在香港時間今晚召開記者會。 特朗普之後對傳媒說，軍事打擊還未結束，透露行動出動B-1轟炸機。他又說，打敗伊朗比達成協議更容易。 伊朗最高領袖穆傑塔巴位於馬什哈德的地堡據報遇襲，以色列正評估穆傑塔巴是否在襲擊中死亡。 而伊朗傳媒報道，伊斯蘭革命領袖高級顧問賈利利及其家人在襲擊中喪生。 新華社記者說，首都德黑蘭目前整體正常，防空系統啟動。在德黑蘭、馬什哈德、布什爾等多地民眾集會，支持伊朗政府。 伊朗軍方對美國在中東地區的軍事基地發動無人機打擊，據報向以色列發射30多枚彈道導彈。 中國駐伊朗和以色列使館分別提醒在當地的中國公民密切關注形勢發展變化，提高警惕，全面加強安全防範措施。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883746-20270102.htm"/>
+    <summary>美國和以色列證實空襲伊朗。 美國總統特朗普指控伊朗策劃對包括他在內的美國官員的暗殺陰謀，又加速研發化學武器，重新尋求發展核武器等。他重申伊朗絕不能擁有核武，威脅伊朗如果報復，能源設施和基礎設施將被摧毀。 他將在香港時間今晚召開記者會。 特朗...</summary>
+    <published>2027-01-02T10:23:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883744-20270102.htm</id>
     <title>美以空襲伊朗　中國駐以使館提醒公民加強安全防範</title>
-    <updated>2027-01-02T09:56:00+08:00</updated>
+    <updated>2027-01-02T01:56:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883744_1_20270102095753.jpg&q=75"/>
 </p>
 <p align="center"><em>德黑蘭據報有建築物遇襲冒煙。（路透社）</em>
@@ -27,7 +41,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883743-20270102.htm</id>
     <title>陳國基：正籌辦慶回歸30周年活動　未來重點聚焦五個發展方向</title>
-    <updated>2027-01-02T09:52:00+08:00</updated>
+    <updated>2027-01-02T01:52:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883743_1_20270102095629.jpg&q=75"/>
 </p>
 <p>陳國基表示，會重點聚焦五個方向，包括堅守一國之本，築牢國安根基。（港台圖片）
@@ -41,7 +55,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883741-20270102.htm</id>
     <title>青衣西草灣重型貨車輾過騎單車男子　昏迷送院不治</title>
-    <updated>2027-01-02T09:46:00+08:00</updated>
+    <updated>2027-01-02T01:46:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883741_1_20270102095409.jpg&q=75"/>
 </p>
 <p>青衣西草灣路上午8時許發生致命車禍，一輛重型貨車駛至附近一間鐵廠時輾過一名騎單車的男子。 男子重傷昏迷，被送往仁濟醫院後證實不治。
@@ -53,8 +67,11 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883740-20270102.htm</id>
     <title>社區藥物名冊推出數日運作暢順　張偉麟：會檢視運作及醫患經驗</title>
-    <updated>2027-01-02T09:34:00+08:00</updated>
-    <content type="html"><![CDATA[
+    <updated>2027-01-02T02:36:03.747344+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883740_1_20270102094229.jpg&q=75"/>
+</p>
+<p>張偉麟預料，運作一兩年後，名冊可增至200種藥物，稍後會探討引入第三層藥物至名冊內。（港台圖片）
+</p>
 <p>社區藥物名冊周三起推出，涵蓋151項藥物。「基層醫療共同治理網絡」下的家庭醫生可以為病人處方名冊內的藥物。醫務衞生局策略採購統籌處總監張偉麟在本台節目《星期六問責》表示，根據慢病共治先導計劃的經驗，目前每月約一萬人需透過家庭醫生處方藥物。名冊推出數天以來，整體運作暢順，會繼續檢視電子系統平台運作、病人和醫生經驗等。 張偉麟提到，慢病共治計劃下原本提供免費藥物，現時轉為社區藥物名冊後要收費。第一層非專利藥物，每種每周收費兩元，其餘5種專利藥，每種每周收費30元。他說計劃內的大部分病人需要服用名冊內一至兩種藥，若計及政府每年的200元資助，相信超過九成病人都等同免費用藥。他重申藥物供應完全免費並非很好的機制，包括病人可能儲存大量藥物在家不用或用錯等，強調目前的收費相對市場價已是非常便宜，亦考慮了病人負擔能力。 張偉麟又預料運作一兩年後，名冊可增至200種藥物，稍後會探討引入第三層藥物至名冊內。他相信隨著計劃推進，會有更多市民受惠。 基層醫療健康專員彭飛舟則說，期望透過社區藥物名冊及社區藥房計劃，建立社區供應鏈，讓市民有更多藥物選擇，同時增加藥劑師在社區角色。
 </p>]]></content>
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883740-20270102.htm"/>
@@ -691,16 +708,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883683-20270101.htm"/>
     <summary>飛鵝山芙蓉泌村有私人斜坡在周一倒塌，造成一名懷疑非法勞工死亡。警方先後拘捕多人，並落案起訴。 被捕人中，一名31歲內地男子、兩名28歲及30歲外籍女子被暫控一項「違反逗留條件」罪。 另外一名57歲內地男子及5名年齡介乎26歲至55歲的外籍男...</summary>
     <published>2027-01-01T14:57:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883682-20270101.htm</id>
-    <title>羅淑佩：去年訪港旅客達5549萬人次　按年升11%</title>
-    <updated>2027-01-01T06:46:00+00:00</updated>
-    <content type="html"><![CDATA[
-<p>文化體育及旅遊局局長羅淑佩表示，2026年是香港旅遊業豐收的一年。訪港旅客累計達5549萬人次，按年升百分之十一，高於原先估算的5380萬人次。當中內地旅客錄得4295萬人次，按年增加百分之十四。而外地旅客亦錄得百分之四增幅。 羅淑佩出席工展會活動致辭時提到，假期期間，香港整體酒店平均入住率達九成，部分核心旅遊區酒店入住率更達九成以上。她引述餐飲業界指，估計十二月餐飲業生意額可望按年錄得一成升幅。當局會持續做好文體旅融合、盛事經濟和票尾經濟，讓好的旅遊勢頭繼續延續之餘，亦可以再創高峰。 羅淑佩又指，今年是香港特別行政區成立30周年，特區政府和社會各界都會在今年舉辦連串慶祝活動，讓市民和旅客都可以一起參與。當局亦會繼續推動文化、體育、旅遊深度融合，展現香港的獨有魅力與動感活力，為旅客和市民帶來更多歡樂，也為香港的未來增添更多機遇。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883682-20270101.htm"/>
-    <summary>文化體育及旅遊局局長羅淑佩表示，2026年是香港旅遊業豐收的一年。訪港旅客累計達5549萬人次，按年升百分之十一，高於原先估算的5380萬人次。當中內地旅客錄得4295萬人次，按年增加百分之十四。而外地旅客亦錄得百分之四增幅。 羅淑佩出席工...</summary>
-    <published>2027-01-01T14:46:00+08:00</published>
   </entry>
 </feed>
