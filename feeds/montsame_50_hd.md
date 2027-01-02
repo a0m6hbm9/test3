@@ -192,7 +192,7 @@
 
 蒙通社乌兰巴托2026年12月31日电，据蒙古国文化体育旅游和青年部消息，蒙古国政府于2026年12月9日召开的会议上，批准了2027年旅游活动统一日程安排。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FXBXD6D9u3eqoqDoED&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FRebAoKgypZeJg9F2W&q=75"></div>
 
 据蒙古国文化体育旅游和青年部消息，蒙古国政府于2026年12月9日召开的会议上，批准了2027年旅游活动统一日程安排。
 
@@ -256,7 +256,7 @@
 
 蒙通社乌兰巴托12月29日电，12月28日，蒙古国政府办公厅主任兼国务部长巴·巴特额尔登介绍了名为 Dashboard.gov.mn 的政府大数据综合信息平台，该平台目前已向公众开放。 该平台公开了多...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FxZEmc9HkdcBY3aDkZ&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FwvTT5TNrHwSnC7qsr&q=75"></div>
 
 12月28日，蒙古国政府办公厅主任兼国务部长巴·巴特额尔登介绍了名为 的政府大数据综合信息平台，该平台目前已向公众开放。
 

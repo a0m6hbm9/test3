@@ -1,8 +1,62 @@
+### 网络犯罪论坛公开兜售23家本地机构窃取资料 每份开价2000美元
+
+*2027-01-03 00:29｜魏瑜嶙*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b79a42435e9f54c9ac310b967bab46720fba8c5542bac5704d8fc069274a1df0?w=800&ssl=1&quality=75"></div><p align="center"><em>《联合早报》记者通过Telegram联系卖家，称有意购买新加坡一所辅导中心的资料。对方要求以比特币（Bitcoin）交易，并提供一份载有100人资料的样本。 （路透社）</em></p>
+
+一个网络犯罪论坛公开兜售据称窃取自23家本地机构的资料，除了五家已知遭到网袭的机构外，还有10多家此前未曾披露过 网安事件 的机构，包括中医诊所、婴儿用品公司和借贷公司等。
+
+与过去多在暗网交易窃取的数据不同，这次黑客选择在公众可浏览的论坛出售相关数据。新加坡科技设计大学信息系统科技与设计实务副教授龚君文受访时指出，这将导致诈骗案更容易发生，因为不法之徒如今把“黑店”搬到了“大街上”。
+
+这个公开的网络犯罪论坛星期六（1月2日）陆续出现27则兜售资料的贴文，似乎出自同一名卖家之手。
+
+每份“资料包”无论声称包含几十份还是数十万份个人资料，一律开价2000美元（约2606新元）；相关卖家账号都是在今年1月新注册的。当中有几则贴文属于重复发布，最早于去年12月下旬出现。
+
+《联合早报》记者通过Telegram联系卖家，称有意购买新加坡辅导中心的资料。对方要求以比特币（Bitcoin）交易，并提供一份载有100人资料的样本。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6f7ec22e9164698a9db257a7d7ba85e808c411919a33b90560d3c555d023ec5b?w=800&ssl=1&quality=75"></div><p align="center"><em>SimplyGo接连发现两起网安事件 逾1.2万张国民服役人员照片遭擅自读取</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0ff591313b14473de2d474ce7bdf948e50be662ebf9c3ac8a9b7eb001a1bdc65&q=75"></div><p align="center"><em>新加坡辅导中心和陪月介绍所发生网安事件 客户个人资料外泄</em></p>
+
+除了姓名、地址和手机号码等个人资料，样本还包括一些人自行申报的心理健康状况，例如在生了第一胎后患上产后忧郁症，以及必须每晚服用抑郁症药物才能入眠。此外，也有较为完整的家庭背景和个人创伤经历，包括承认自己出轨等。
+
+这23家机构包括五家在过去一周证实受网袭的机构，即安微尼亚山医院、爱之病行动小组（Action for AIDS）、新加坡辅导中心、PEM陪月介绍所，以及脐带血库公司康盛人生集团（Cordlife）。
+
+其余受影响的机构包括私人诊所、中医诊所、心理咨询及社会服务慈善机构、月子中心、母婴用品供应商，以及合法放贷公司，但简报没有披露这些机构的名称。
+
+龚君文指出，这些资料贩售贴文声称的数据，部分与公开事实相符，部分无法核实，至少有一则可能是把旧有事件的数据重新包装。
+
+他告诉《联合早报》：“在公开论坛上，任何注册用户都能看到这些兜售信息，潜在买家也因此从有组织的犯罪团伙，扩大到技术水平不高的诈骗分子和投机者。此外，统一定价显示这些数据如今成了商品，从而加大公众资料被用于行骗的风险。”
+
+由于这一轮外泄的是健康、心理辅导和借贷等更私密更贴近个人生活的资料，龚君文提醒，这些资料一旦被用来行骗会更有说服力。
+
+至于当局能否封锁违法论坛，防止资料传播，他说，这类论坛过去即使被查封，很快也会换个新域名重新运作。真正有效的做法，是加强跨境执法，逮捕涉案人员，同时通过银行锁定资金（money lock）、多重认证，及落实钓鱼诈骗共同责任框架等措施，来降低被盗资料的“可用价值”。
+
+他也强调，持有资料的机构始终负有最终责任，因为“业务可以外包，责任不能外包”。
+
+新加坡网络安全局 受询时说，当局已注意到被盗数据在网络论坛上出售的情况，目前正密切关注事态发展。
+
+受委为多家保险公司管理医疗行政服务的第三方业者MHC医疗网络，上个月24日发生资料外泄事故。继英康保险和MSIG新加坡后， 大东方 星期六（1月2日）也确认受到波及。
+
+大东方在官网发文告说，受影响的是企业员工福利保险业务。部分会员的姓名、身份证号码、出生日期、联络资料、健康资料，以及与保险、索赔和交易相关的信息可能外泄，部分客户的银行资料也受影响。但公司强调，内部IT系统未遭入侵，目前仍安全运作。
+
+个人资料疑遭外泄的公众，近期可能接获诈骗电话或短信，可采取以下措施保护自己：
+
+不要因对方知道你的姓名、身份证号码，以及医疗或借贷资料，就轻信来电或短信。应通过有关机构的官方电话号码或应用核实对方身份，切勿向任何人透露一次性密码（OTP）。
+
+尽快更改受影响服务的登录密码；如果其他账户使用相同密码，也应一并更改，并启用双重身份验证。
+
+不要尝试寻找或购买外泄资料，以免让不法分子从中牟利，也避免因下载相关文件而遭恶意软件入侵。
+
+標籤：网络攻击、新加坡科技设计大学、资料外泄、网络安全、新加坡网络安全局、大东方控股
+
+
+---
 ### SimplyGo接连发现两起网安事件 逾1.2万张国民服役人员照片遭擅自读取
 
 *2027-01-02 23:18｜李庚洧*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F254d70a2808213eb65e1c7d11723b69d0edbc4ff8fbf017934c49f1334284e64%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>新易通1月2日发文告说，公司去年12月30日发现客户账户出现异常。调查发现，有人擅自登入10个客户账户，并试图进行交易，但相关交易全数遭系统拦截。 （海峡时报）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/254d70a2808213eb65e1c7d11723b69d0edbc4ff8fbf017934c49f1334284e64?w=800&ssl=1&quality=75"></div><p align="center"><em>新易通1月2日发文告说，公司去年12月30日发现客户账户出现异常。调查发现，有人擅自登入10个客户账户，并试图进行交易，但相关交易全数遭系统拦截。 （海峡时报）</em></p>
 
 公共交通车资支付服务业者 新易通 发现两起 网络安全 事件，约1万2600张全职 国民服役人员 的优惠车资卡照片遭未经授权读取，另有10个用户账户遭入侵，有人企图擅自进行交易，但未得逞，没有客户蒙受金钱损失。
 
@@ -14,9 +68,9 @@
 
 为进一步加强安全防护，新易通一度暂停手机应用服务，落实额外安全措施后，于12月31日上午11时30分恢复服务，至今未再发现异常活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0ff591313b14473de2d474ce7bdf948e50be662ebf9c3ac8a9b7eb001a1bdc65&q=75"></div><p align="center"><em>新加坡辅导中心和陪月介绍所发生网安事件 客户个人资料外泄</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0ff591313b14473de2d474ce7bdf948e50be662ebf9c3ac8a9b7eb001a1bdc65?w=800&ssl=1&quality=75"></div><p align="center"><em>新加坡辅导中心和陪月介绍所发生网安事件 客户个人资料外泄</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe48d3746a3da5444c99c3cea81e5f5089ae7eadb72e48bddf4d535c7b6048188&q=75"></div><p align="center"><em>币安钱包和Crypto.com第三方服务商连发网安事件</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e48d3746a3da5444c99c3cea81e5f5089ae7eadb72e48bddf4d535c7b6048188?w=800&ssl=1&quality=75"></div><p align="center"><em>币安钱包和Crypto.com第三方服务商连发网安事件</em></p>
 
 新易通也在12月31日发现另一起网安事件。去年9月至11月，约1万2600张全职国民服役人员申请优惠车资卡时提交的照片遭擅自读取，涉及2006年至2008年出生的服役人员。
 
@@ -38,13 +92,13 @@
 
 *2027-01-02 22:00｜谢慧平*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdd10e29ced1e7a9e4a1cc66b42742ef39fc12e8379eb1e18eb191646d0cc3a52%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>孤独是新加坡一个严重且日益加剧的问题，在年长者中尤为突出。2017年一项本地研究估计，34%的60岁及以上新加坡人感到孤独。研究也显示，孤独会对身心健康造成不利影响。 （梁麒麟摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dd10e29ced1e7a9e4a1cc66b42742ef39fc12e8379eb1e18eb191646d0cc3a52?w=800&ssl=1&quality=75"></div><p align="center"><em>孤独是新加坡一个严重且日益加剧的问题，在年长者中尤为突出。2017年一项本地研究估计，34%的60岁及以上新加坡人感到孤独。研究也显示，孤独会对身心健康造成不利影响。 （梁麒麟摄）</em></p>
 
 沉浸在康疗园艺、到大自然里漫步、呼吸新鲜空气等户外活动中，各个社区与机构不时发起各类活动带年长者走出家门，亲近大自然，希望借此减少他们的孤独感。
 
 然而，这类活动究竟能在多大程度上缓解孤独？大自然在其中又扮演了怎样的角色？为探索这一系列问题， 陈笃生医院 联手多个机构，在 大巴窑 社区推出一项名为“大巴窑自然与社会联结”（Nature-Embedded Social Togetherness at Toa Payoh，简称NEST@TPY）的研究项目，进行相关探讨。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F347a63425e415183301ad5b6d8f125bebfa41b68ff88f503d1087fd6f38895f5&q=75"></div><p align="center"><em>陈笃生医院联手多个机构，在大巴窑社区推出一项名为“大巴窑自然与社会联结” 的研究项目，旨在深入了解老年人的孤独问题，与他们共同设计潜在的解决方案，并研究以自然为基础的干预措施在缓解孤独感方面的有效性。（梁麒麟摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/347a63425e415183301ad5b6d8f125bebfa41b68ff88f503d1087fd6f38895f5?w=800&ssl=1&quality=75"></div><p align="center"><em>陈笃生医院联手多个机构，在大巴窑社区推出一项名为“大巴窑自然与社会联结” 的研究项目，旨在深入了解老年人的孤独问题，与他们共同设计潜在的解决方案，并研究以自然为基础的干预措施在缓解孤独感方面的有效性。（梁麒麟摄）</em></p>
 
 陈笃生医院流行病学与预防医学部顾问医生林惠芬，是项目的首席研究员。她受访时指出，这项跨领域的合作项目由陈笃生医院流行病学与预防医学部主导，合作伙伴包括国家公园局、国立健保集团旗下老年医学与乐龄研教学院、南洋理工大学社会科学学院，以及南大黄金辉传播与信息学院。项目资金由陈笃生医院社区基金的世健基金（Health for Generations Fund）与公园局共同资助。
 
@@ -52,9 +106,9 @@
 
 在受访者招募方面，项目依托此前开展的Health4All@Toa Payoh社区健康研究，从参与的居民中招募50岁及以上年长者，进行深度访谈及后续干预。招募工作已于2026年7月启动，整个研究预计于2030年完成。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F081f49ac1ed9d1fba945a63b736dab2cfb2d15741a618b395573c88366266ada&q=75"></div><p align="center"><em>国立健保集团力推预防保健 助中北部居民延长健康岁月</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/081f49ac1ed9d1fba945a63b736dab2cfb2d15741a618b395573c88366266ada?w=800&ssl=1&quality=75"></div><p align="center"><em>国立健保集团力推预防保健 助中北部居民延长健康岁月</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc1de186366861571a423cba1da4a8400ca920c4d6f39ac5700bd1f2e9b8ea05d&q=75"></div><p align="center"><em>我国迈入超老龄化社会 英兰妮：让长寿成为优势</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c1de186366861571a423cba1da4a8400ca920c4d6f39ac5700bd1f2e9b8ea05d?w=800&ssl=1&quality=75"></div><p align="center"><em>我国迈入超老龄化社会 英兰妮：让长寿成为优势</em></p>
 
 林惠芬指出，目前，研究团队正在与大巴窑社区的年长居民、社区健康及社会服务从业者进行面对面访谈，收集他们对孤独的真实感受、应对经验，以及对未来活动的期待。
 
@@ -74,7 +128,7 @@
 
 *2027-01-02 21:44｜李国豪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F46d80a9cc7bfe67e19130eee8d952d962f158d0eaecc148e369eebc7c39c0b8b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>网安事件频传，导致部分公众担心存在银行的钱未必安全。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/46d80a9cc7bfe67e19130eee8d952d962f158d0eaecc148e369eebc7c39c0b8b?w=800&ssl=1&quality=75"></div><p align="center"><em>网安事件频传，导致部分公众担心存在银行的钱未必安全。 （档案照片）</em></p>
 
 饼干桶、Milo罐、枕头床底……蚁粉相信多少都听说过，这些古早时期人们收藏血汗钱的地方。
 
@@ -86,9 +140,9 @@
 
 截至目前为止，除了 马来亚银行（新加坡）有多名用户的账户出现未授权转账 ，且银行已承担责任并完成赔偿，其他网安事件主要皆以个人资料外泄为主，并未造成实质金钱损失。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F481e154a21405d3e36930036b82a7f049d847d14725f2bf3515cfe496b38291c&q=75"></div><p align="center"><em>互联网安全委会运行半年 处理逾850起网络伤害举报</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/481e154a21405d3e36930036b82a7f049d847d14725f2bf3515cfe496b38291c?w=800&ssl=1&quality=75"></div><p align="center"><em>互联网安全委会运行半年 处理逾850起网络伤害举报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2d7a7d78839df9f39b67ff8a09aa34c86d02a83c5d15fd80e350e69ad9a63db6&q=75"></div><p align="center"><em>金管局：网安事件后若有未经授权交易 金融机构必要时应赔偿</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2d7a7d78839df9f39b67ff8a09aa34c86d02a83c5d15fd80e350e69ad9a63db6?w=800&ssl=1&quality=75"></div><p align="center"><em>金管局：网安事件后若有未经授权交易 金融机构必要时应赔偿</em></p>
 
 不过，间接的金钱损失，以及由此流失的信任，长远来看，无疑是这波网安“疫情”的代价。
 
@@ -104,7 +158,7 @@
 
 上述各国金融业者的服务中断，大多属于预防性措施，无可厚非，但由此引发的公众不便与信任危机，恐怕需假以时日才能逐步修复。 而新加坡作为区域金融中心，若出现这类公关灾难且未能及时灭火，其对国家声誉及相关行业运作的深层冲击，恐将更难以估量。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5334300ae5a083a6622eed1d6adbb535af438e7a0054d2e4b422f24beb861a6e&q=75"></div><p align="center"><em>马来亚银行遭网络攻击，不少用户前往全岛各分行查看存款。（张俊杰摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5334300ae5a083a6622eed1d6adbb535af438e7a0054d2e4b422f24beb861a6e?w=800&ssl=1&quality=75"></div><p align="center"><em>马来亚银行遭网络攻击，不少用户前往全岛各分行查看存款。（张俊杰摄）</em></p>
 
 面对一再发生的网安事件，新加坡政府接下来是否会进一步采取措施，包括让机构和企业承担更大责任，促使它们正视相关问题，投放更多资源保障客户的资料安全，值得关注。
 
@@ -124,7 +178,7 @@
 
 *2027-01-02 21:39｜李庚洧*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdc58b797a8ce72b4142023db9d7094dc0c1d18fdd4407c395764c16c37f08b60%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>汤申—东海岸线1月2日晚上发生延误。图为一列列车停留在乌节地铁站往兀兰北方向的轨道上。 （李冠卫摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dc58b797a8ce72b4142023db9d7094dc0c1d18fdd4407c395764c16c37f08b60?w=800&ssl=1&quality=75"></div><p align="center"><em>汤申—东海岸线1月2日晚上发生延误。图为一列列车停留在乌节地铁站往兀兰北方向的轨道上。 （李冠卫摄）</em></p>
 
 汤申—东海岸线 一列地铁列车星期六（1月2日）晚上在欧南园站发生故障，导致乌节站至滨海湾花园站之间的列车服务一度中断，近两小时后才全面恢复。
 
@@ -136,9 +190,9 @@ SMRT晚上9时15分通过社交媒体通报，汤东线出现严重延误，乌�
 
 晚上9时32分，SMRT进一步通知乘客，可在加利谷站至滨海湾花园站沿线的指定巴士站免费乘搭常规巴士，并建议前往市区的乘客改搭南北线、滨海市区线或环线。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F610a675ce50a054eeb2d4990fe6cb37bf5ac5da32e74d4b9cbe55b5e719e3c9c&q=75"></div><p align="center"><em>滨海市区线尖峰时段出现延误 凯秀至山景列车服务受影响</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/610a675ce50a054eeb2d4990fe6cb37bf5ac5da32e74d4b9cbe55b5e719e3c9c?w=800&ssl=1&quality=75"></div><p align="center"><em>滨海市区线尖峰时段出现延误 凯秀至山景列车服务受影响</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F38bce7f54924f55ebd4277ec3397f640407c1d1ee585d206cd6f9a9283f0746c&q=75"></div><p align="center"><em>新捷运斥资逾800万元提升维修能力 地铁零件数天可修复</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/38bce7f54924f55ebd4277ec3397f640407c1d1ee585d206cd6f9a9283f0746c?w=800&ssl=1&quality=75"></div><p align="center"><em>新捷运斥资逾800万元提升维修能力 地铁零件数天可修复</em></p>
 
 根据SMRT在社媒发布的消息，列车服务从晚上9时57分起逐步恢复。到了晚上10时零2分，乌节站至滨海湾花园站之间的双向列车服务陆续恢复，但仍有轻微延误，免费巴士服务于晚上10时零6分结束。
 
@@ -154,7 +208,7 @@ SMRT于晚上10时零8分宣布列车服务恢复正常。公司也指出，受�
 
 *2027-01-02 21:38｜黄俊贤*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F95ad3ca95c7e1fcd78a5baaa72cff8ce988c45c550229bc81682d1bb6bb5003c%3Fo%3Dzbimg%26oloc%3Dse&q=50"></div><p align="center"><em>当地岗索帕警局星期五下午2时接获通报，指一名外国游客在岗索帕分区的瀑布下水后失踪。警方随后与医院的医生、两个救援组织的志愿人员及潜水队伍赶往现场。 （取自Thaiger）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/95ad3ca95c7e1fcd78a5baaa72cff8ce988c45c550229bc81682d1bb6bb5003c?w=800&ssl=1&quality=65"></div><p align="center"><em>当地岗索帕警局星期五下午2时接获通报，指一名外国游客在岗索帕分区的瀑布下水后失踪。警方随后与医院的医生、两个救援组织的志愿人员及潜水队伍赶往现场。 （取自Thaiger）</em></p>
 
 一名58岁新加坡籍男子在元旦独自骑电单车到泰国一个瀑布游玩，结果不幸溺水身亡，遗体过后由当地救援人员打捞上岸。
 
@@ -166,9 +220,9 @@ SMRT于晚上10时零8分宣布列车服务恢复正常。公司也指出，受�
 
 警方在岸边发现一双凉鞋和一个背包，包内装有泰铢和新元现金、一台手机，以及相信属于男子的新加坡籍护照。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F22b179d8061cb5767fef331a1e50a19cf4436e54f35945acc22013d2be3d1336&q=75"></div><p align="center"><em>两少年圣淘沙溺毙 网民质疑为何没救生员</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/22b179d8061cb5767fef331a1e50a19cf4436e54f35945acc22013d2be3d1336?w=800&ssl=1&quality=75"></div><p align="center"><em>两少年圣淘沙溺毙 网民质疑为何没救生员</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F0fc88717050d027030bde1ae24efce261864046fc202dc8a7cab3bdbc15f4721&q=75"></div><p align="center"><em>不谙泳术却下水 男遇溺获救吐血</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/0fc88717050d027030bde1ae24efce261864046fc202dc8a7cab3bdbc15f4721?w=800&ssl=1&quality=75"></div><p align="center"><em>不谙泳术却下水 男遇溺获救吐血</em></p>
 
 初步调查显示，男子事发前租了一辆黑色本田电单车，独自骑车前往瀑布，但他下水不久便失踪。
 
@@ -184,7 +238,7 @@ SMRT于晚上10时零8分宣布列车服务恢复正常。公司也指出，受�
 
 *2027-01-02 21:00｜胡洁梅*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F608c7528824a4600e6848a3de90a9d9181319da8eb4f54887d027b40afcbf41c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>由于建筑地段有限制，须进一步检讨设计，加上承包商违反施工安全条例，新校舍的建筑工程耗时比预期长。 （张俊杰摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/608c7528824a4600e6848a3de90a9d9181319da8eb4f54887d027b40afcbf41c?w=800&ssl=1&quality=75"></div><p align="center"><em>由于建筑地段有限制，须进一步检讨设计，加上承包商违反施工安全条例，新校舍的建筑工程耗时比预期长。 （张俊杰摄）</em></p>
 
 因建筑工程延误，原定今年1月开学时 迁至武吉巴督西新校舍的百德小学 ，将延至3月22日第二学期开学时才搬迁。接下来两个多月，学生将继续在武吉巴督21街的现址上课。
 
@@ -196,13 +250,13 @@ SMRT于晚上10时零8分宣布列车服务恢复正常。公司也指出，受�
 
 人力部回应《联合早报》询问时说，当局发现百德小学新校舍工地存在多项安全隐患，于去年9月24日向主要承包商Hong Shin Builders私人有限公司发出全面停工令。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1f4edd3271762f46c4b818c7022e05f3ba247cbaf7b263e60a6487c5d665c968&q=75"></div><p align="center"><em>欧南中学后年迁盛港 格致小学2028年搬到登加</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1f4edd3271762f46c4b818c7022e05f3ba247cbaf7b263e60a6487c5d665c968?w=800&ssl=1&quality=75"></div><p align="center"><em>欧南中学后年迁盛港 格致小学2028年搬到登加</em></p>
 
 当局发现的工作场所安全与卫生疏漏包括：高空作业和起重操作不符合安全要求、工地交通管理不善、鹰架存在安全隐患，以及工地环境杂乱等。人力部确认承包商已纠正这些疏漏，并落实相关措施后，于去年10月16日解除停工令，工程前后停工约三个星期。
 
 张永慧指出，校方已于去年10月通知学生和家长迁校计划延后。为进一步协助学生，教育部将全额承担过渡期间的接驳巴士服务费用。接驳巴士将在早上和放学后运行，往返现有校舍与新校舍附近的四个巴士站，方便住在新校舍一带的学生上下学。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F29d30686c280d9526cd4452f24915610def4017516a892450c730e1e28c837b9&q=75"></div><p align="center"><em>尽管迁校计划延后，百德小学教师和职员已着手打包部分物品，待新校舍准备就绪即可展开搬迁工作。过渡期间，校方也将确保现有校舍的设施和设备齐全，让学生如常学习。（取自百德小学脸书）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/29d30686c280d9526cd4452f24915610def4017516a892450c730e1e28c837b9?w=800&ssl=1&quality=70"></div><p align="center"><em>尽管迁校计划延后，百德小学教师和职员已着手打包部分物品，待新校舍准备就绪即可展开搬迁工作。过渡期间，校方也将确保现有校舍的设施和设备齐全，让学生如常学习。（取自百德小学脸书）</em></p>
 
 为满足武吉巴督西一带新组屋区居民对小学学额的需求，教育部2023年宣布，百德小学将于2027年1月从武吉巴督东迁至武吉巴督西，并于2028年增设教育部幼儿园。
 
@@ -214,7 +268,7 @@ SMRT于晚上10时零8分宣布列车服务恢复正常。公司也指出，受�
 
 在过渡期间，教育部和校方将确保现有校舍的设施和设备齐全，让学生如常学习，各项教学活动也能顺利开展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faeda0b93ac85382e26a3eaf7cd08b9df71cfd8c768a8d8a9057cf570722dc013&q=75"></div><p align="center"><em>目前位于武吉巴督21街的百德小学刚在2026年庆祝40周年校庆，在读学生人数约1600人。（张俊杰摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/aeda0b93ac85382e26a3eaf7cd08b9df71cfd8c768a8d8a9057cf570722dc013?w=800&ssl=1&quality=75"></div><p align="center"><em>目前位于武吉巴督21街的百德小学刚在2026年庆祝40周年校庆，在读学生人数约1600人。（张俊杰摄）</em></p>
 
 住在武吉巴督西的杨姓家长（38岁，家庭主妇），为今年上小一的女儿报读百德小学。她说，由于新校舍离家不远，她原本打算开学后每天陪女儿步行上学，直到去年10月到学校出席家长会时，才得知迁校计划延后。
 
@@ -230,7 +284,7 @@ SMRT于晚上10时零8分宣布列车服务恢复正常。公司也指出，受�
 
 *2027-01-02 19:17｜吴佳芸*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F31430e4e5333c72780a6173c52fab7a2ac5d74a71812d236ce17881635d7efa2%3Fo%3Dzbimg%26oloc%3Dse&q=65"></div><p align="center"><em>开学在即，不少家长赶在开学前的周末带孩子买书包、文具等用品。图为淡滨尼广场的大众书局，店内设有开学季促销专区。 （吴先邦摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/31430e4e5333c72780a6173c52fab7a2ac5d74a71812d236ce17881635d7efa2?w=800&ssl=1&quality=65"></div><p align="center"><em>开学在即，不少家长赶在开学前的周末带孩子买书包、文具等用品。图为淡滨尼广场的大众书局，店内设有开学季促销专区。 （吴先邦摄）</em></p>
 
 学校长假结束，新学年又要开始了，每到这个时候要数初入中小学的孩子和家长最紧张又兴奋。家长纷纷赶在开学前的周末为孩子准备好校服、文具、书本等，还同孩子一起研究迎新指南，帮助他们过渡到新的学习阶段。
 
@@ -242,9 +296,9 @@ SMRT于晚上10时零8分宣布列车服务恢复正常。公司也指出，受�
 
 准备上学用品还是其次，女儿能否融入新环境更让她关注。“她在小学的社交圈子有男生也有女生，所以担心她可能较难适应女校的环境。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3d1f38d0df05439e34de6fb18bbfff50a974b347c670a3df23070030325ba3b2&q=75"></div><p align="center"><em>本地校服供应商推出智能柜系统 取货效率翻倍</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3d1f38d0df05439e34de6fb18bbfff50a974b347c670a3df23070030325ba3b2?w=800&ssl=1&quality=75"></div><p align="center"><em>本地校服供应商推出智能柜系统 取货效率翻倍</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F37e2fd3f573e0c3f1498e01f71620d5d8e8fb71e398cd45652a32c583c8fb406&q=75"></div><p align="center"><em>校车燃油附加费采新机制 更贴近柴油价并设百分比顶限</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/37e2fd3f573e0c3f1498e01f71620d5d8e8fb71e398cd45652a32c583c8fb406?w=800&ssl=1&quality=75"></div><p align="center"><em>校车燃油附加费采新机制 更贴近柴油价并设百分比顶限</em></p>
 
 她的女儿陈天心（13岁）则对中学生活充满期待。这个擅长画画、拉小提琴的女孩说：“只有一个相识的朋友和我一起（升入同一所中学），我希望能通过学校的课外活动，认识更多有共同兴趣和爱好的同学。”
 
@@ -252,7 +306,7 @@ SMRT于晚上10时零8分宣布列车服务恢复正常。公司也指出，受�
 
 为培养孩子的独立能力，她在过去一年已尝试让他们放学后搭乘巴士回家。“今年我也会给他们智能手表，方便给家里打电话。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F981befa67f8a85d807b2aecb9a7515f1ed8e464ceef8648abc7f8f4641550be4&q=75"></div><p align="center"><em>不少家长赶在开学前的最后周末为孩子添置新校服。在乌节路远东购物中心的这家校服专卖店，星期六中午排起长龙。（吴先邦摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/981befa67f8a85d807b2aecb9a7515f1ed8e464ceef8648abc7f8f4641550be4?w=800&ssl=1&quality=75"></div><p align="center"><em>不少家长赶在开学前的最后周末为孩子添置新校服。在乌节路远东购物中心的这家校服专卖店，星期六中午排起长龙。（吴先邦摄）</em></p>
 
 开学除了须置办各种用品，新生和家长还可能得面对新学习环境带来的“开学焦虑”。
 
@@ -262,9 +316,9 @@ SMRT于晚上10时零8分宣布列车服务恢复正常。公司也指出，受�
 
 新移民妈妈陈丹阳（38岁）的儿子即将升小学。她收到分班通知后，便在家长群里认识了住在同区的其他“宝妈宝爸”，她希望通过这个群组更了解有关学校与孩子学习的情况。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe75a005ad7a74404871a557f0147c3d302eb654797bcf8e61c4f268777a4f06c&q=75"></div><p align="center"><em>大众书局推出开学季促销，购买文具可享高达70%折扣。（吴先邦摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e75a005ad7a74404871a557f0147c3d302eb654797bcf8e61c4f268777a4f06c?w=800&ssl=1&quality=70"></div><p align="center"><em>大众书局推出开学季促销，购买文具可享高达70%折扣。（吴先邦摄）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F047148315639a9a2e20cb94a8f524eb77a6aae11d4272c81cdad7adba7346520&q=75"></div><p align="center"><em>淡滨尼世纪广场（Century Square）的Bata鞋店也推出促销活动，购买校鞋满80元可享15%折扣，满100元可享20%折扣。（吴先邦摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/047148315639a9a2e20cb94a8f524eb77a6aae11d4272c81cdad7adba7346520?w=800&ssl=1&quality=75"></div><p align="center"><em>淡滨尼世纪广场（Century Square）的Bata鞋店也推出促销活动，购买校鞋满80元可享15%折扣，满100元可享20%折扣。（吴先邦摄）</em></p>
 
 陈丹阳和丈夫这几天除了为小儿子布置新书桌，也教他如何根据课表整理课本。即将上三年级的女儿也担起“学姐”责任，与弟弟分享上课规则，如发言前要举手、不许捉弄同学等。
 
@@ -282,7 +336,7 @@ SMRT于晚上10时零8分宣布列车服务恢复正常。公司也指出，受�
 
 *2027-01-02 18:39｜黄俊贤*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F50a41ea538f410b402e5afcef4226d858ddc565e41261294258071b6d84815fc%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>身穿浅蓝色上衣的男子涉嫌在咖啡店砍伤黑衣男子，并在逃逸一天之后，于星期六被警方逮捕。 （视频截图）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/50a41ea538f410b402e5afcef4226d858ddc565e41261294258071b6d84815fc?w=800&ssl=1&quality=75"></div><p align="center"><em>身穿浅蓝色上衣的男子涉嫌在咖啡店砍伤黑衣男子，并在逃逸一天之后，于星期六被警方逮捕。 （视频截图）</em></p>
 
 两名男子在咖啡店起冲突，其中一人涉嫌用美工刀伤人后逃逸，隔天在蓄意伤人的罪名下被捕；伤者也在滋事打架的罪名下被捕。
 
@@ -294,11 +348,11 @@ SMRT于晚上10时零8分宣布列车服务恢复正常。公司也指出，受�
 
 当局事后展开调查，很快便确认了持美工刀者是一名65岁男子，并于星期六在持危险武器蓄意伤人的罪名下将他逮捕。据了解，这名男子将在星期一被控。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F41694b2d85559f7509dcf1e49e86401964ece71154b284b92d99cf834be38110&q=75"></div><p align="center"><em>阿叔大巴窑咖啡店刀袭男子 警方追捕中</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/41694b2d85559f7509dcf1e49e86401964ece71154b284b92d99cf834be38110?w=800&ssl=1&quality=75"></div><p align="center"><em>阿叔大巴窑咖啡店刀袭男子 警方追捕中</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F06ab96c7149dcf9d16de3eae88ada9c4697b3dd1571c5b91657fc7b81a659e1a&q=75"></div><p align="center"><em>涉嫌在裕廊西组屋底层持菜刀 25岁男子被捕</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/06ab96c7149dcf9d16de3eae88ada9c4697b3dd1571c5b91657fc7b81a659e1a?w=800&ssl=1&quality=75"></div><p align="center"><em>涉嫌在裕廊西组屋底层持菜刀 25岁男子被捕</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff991b8b736bbfa8987094acc9b11fab3c689968a654333ed023a50e7f45c4283&q=75"></div><p align="center"><em>警方到场后，在现场放置多个证物牌并拍照取证，以协助后续调查。（新明日报）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f991b8b736bbfa8987094acc9b11fab3c689968a654333ed023a50e7f45c4283?w=800&ssl=1&quality=75"></div><p align="center"><em>警方到场后，在现场放置多个证物牌并拍照取证，以协助后续调查。（新明日报）</em></p>
 
 咖啡店不愿具名的员工受访时告诉《新明日报》，事发时伤者正在咖啡店喝茶和滑手机，身穿浅蓝色衣服的男子突然出现，二话不说就挥刀展开攻击。她说，两人纠缠了一阵便往外跑，持刀男子把刀收进口袋后便离开。
 
@@ -314,7 +368,7 @@ SMRT于晚上10时零8分宣布列车服务恢复正常。公司也指出，受�
 
 *2027-01-02 18:20｜卢慧菁*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe4476033d34755db2ac93c3f8a5c00b11f507bc94c0fc495acdc0f7094ed96e9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>云升绿色科技旗下电动货船Hydromover 002，去年12月28日试航时失去动力在我国水域沉没，所幸船员安全脱险无人受伤。 （Black Box Maritime视频截图）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e4476033d34755db2ac93c3f8a5c00b11f507bc94c0fc495acdc0f7094ed96e9?w=800&ssl=1&quality=75"></div><p align="center"><em>云升绿色科技旗下电动货船Hydromover 002，去年12月28日试航时失去动力在我国水域沉没，所幸船员安全脱险无人受伤。 （Black Box Maritime视频截图）</em></p>
 
 一艘在新加坡建造的全电动货船，星期一（12月28日）在我国水域试航时突然失去动力，撞上一艘停泊的燃油补给驳船，随后进水沉没。船上人员全数安全脱险，无人受伤。
 
@@ -326,9 +380,9 @@ SMRT于晚上10时零8分宣布列车服务恢复正常。公司也指出，受�
 
 云升绿色科技发言人答复《联合早报》询问时说，公司正与海事局及其他相关单位密切合作，拟定沉船打捞方案，同时进一步调查事故的性质、原因及影响。由于调查仍在进行，公司现阶段不便进一步置评，待掌握更多确切信息后，将通过官方渠道对外公布。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F23570cf284e4c5ea6d1fca752c4ab503540163e2b4417951605848dcef280498&q=75"></div><p align="center"><em>海事局扩大监管范围 加强网安应对数码化挑战</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/23570cf284e4c5ea6d1fca752c4ab503540163e2b4417951605848dcef280498?w=800&ssl=1&quality=75"></div><p align="center"><em>海事局扩大监管范围 加强网安应对数码化挑战</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F228406d013ff18394021e28b4d062f2b8af722232d3c119b5c203c7959a601ff&q=75"></div><p align="center"><em>新加坡注册货船碰撞新泽西州大桥 交通一度中断无人受伤</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/228406d013ff18394021e28b4d062f2b8af722232d3c119b5c203c7959a601ff?w=800&ssl=1&quality=75"></div><p align="center"><em>新加坡注册货船碰撞新泽西州大桥 交通一度中断无人受伤</em></p>
 
 网上流传的视频显示，出事货船在另一艘船旁逐渐倾斜，船尾率先没入水中，船首一度高高翘起，最终整艘船沉入海中。
 
@@ -347,54 +401,6 @@ SMRT于晚上10时零8分宣布列车服务恢复正常。公司也指出，受�
 海事局去年10月公布的数据显示，新加坡港口有超过1600艘燃油船在运作，全电动船则仅有约10艘。
 
 標籤：海事局、新加坡海事及港务管理局、沉船事故
-
-
----
-### 菜燕店祖孙先后抗癌 95岁外婆不只延续美味更是外孙精神支柱
-
-*2027-01-02 17:28｜黄宇璇*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0add7fe42399045833280aa43ac1ca845906a85eed13742de1e6f2865349d6e3%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>95岁的郑观英不只是店里的“活招牌”，更是外孙陈瀚荣在抗癌路上坚持下去的精神支柱。 （曾坤顺摄）</em></p>
-
-95岁的郑观英每天到菜燕店帮忙，招呼顾客、分饼干找人试吃，对此乐此不疲。对菜燕店老板陈瀚荣来说，外婆不只是店里的“活招牌”，更是他在 抗癌 路上坚持下去的精神支柱。
-
-“来啦，不要跑！来试试我们的饼干！”在武吉知马路加冕购物中心（Coronation Shopping Plaza）二楼的菜燕专卖店福民品（Food Mapping）经常能看见这一幕：一名白发婆婆，拿着饼干罐，热情招呼路过的公众试吃。
-
-这名精神抖擞、笑容可掬的老婆婆，是95岁的郑观英。
-
-面对不同年龄层和背景的顾客，她总是笑脸迎人，主动打招呼、聊个三两句，有时还会热情地拥抱顾客。十多年来，她几乎每天到女儿和外孙的店里帮忙，成了店里的“活招牌”。问及为何每天到店里帮忙时，郑观英笑说：“因为很多顾客来找我啊！”
-
-她从不觉得在店里帮忙很辛苦，反而觉得待在家里更闷，因此只要能帮上女儿和外孙，她都义无反顾。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1033aca8836e5946d240085e88a6c84d51f40bb5bd469f560021b02c929c813d&q=75"></div><p align="center"><em>为生者起舞 为逝者守护尊严 抗癌母亲拥抱当下</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fd45f199e1a8d53fac9442e39f2c379fbb78fdc11bd8c318041a6cd73190d5706&q=75"></div><p align="center"><em>女儿开店卖菜燕 95岁母亲成活招牌</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0121c64124f95333b8e9c9ad263098bdcf71f4faf212be5c17bab628569c6703&q=75"></div><p align="center"><em>面对不同年龄层和背景的顾客，95岁的郑观英总是笑脸迎人，主动打招呼、聊上几句，有时还会热情地拥抱顾客。（曾坤顺摄）</em></p>
-
-鲜为人知的是，店里冰柜中各式精致的立体造型菜燕，全都出自她的外孙陈瀚荣（37岁）之手。左臂有纹身、身形壮实的陈瀚荣曾是一名调酒师，他笑说：“别人都说我看起来像吃菜燕的，而不是负责制作的。”
-
-这家菜燕专卖店由陈瀚荣的母亲张玉婵（68岁）创办。陈瀚荣从小看着母亲在家制作菜燕售卖，自己则在旁帮忙。2016年，母亲动脚部手术，加上他想离开夜生活行业，于是决定回家帮忙，希望拓展生意。
-
-起初，陈瀚荣跟着母亲学习基本制作技巧，后来为了让产品更多样化，吸引年轻顾客，他开始尝试制作立体造型和客制化菜燕蛋糕。由于相关课程不多，他大多靠自己摸索，不断尝试新的设计。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F74d2bf9b7c31d480b01a599b391f07a801946515e60eaf2cd79e94c9b0bb15eb&q=75"></div><p align="center"><em>起初，陈瀚荣跟着母亲学习基本制作技巧，后来为了让产品更多样化，吸引年轻顾客，也开始尝试制作立体造型和客制化菜燕蛋糕。（曾坤顺摄）</em></p>
-
-他说，菜燕看似简单，要做成立体造型却不容易。它不像一般蛋糕，可以通过挤压或捏塑来塑造形状。有些设计没有现成模具，他必须先计算尺寸，再将菜燕切割成不同形状，最后组合起来。简单的花朵造型约半小时便能完成，复杂的客制作品则可能耗时一星期。
-
-经营菜燕生意十年来，陈瀚荣逐渐接手更多制作工作。他说：“现在妈妈比较少动手，主要都是我在做。”母亲张玉婵对儿子称赞有加，说立体造型蛋糕并非自己教他制作，儿子的作品甚至比她做的更漂亮。
-
-2024年9月，陈瀚荣确诊 血癌 ，并接受了约一年的治疗。原本逐渐步入正轨的生意也因这场病暂时停摆；其间，母亲和阿姨重新承担起更多店铺工作，努力维持生意运转。
-
-陈瀚荣自小由外婆带大，与外婆感情深厚。他记得，外婆在他年幼时也曾患癌，但面对病痛依然开朗，很少抱怨。过去，他或许无法完全体会外婆经历的苦楚，直到自己确诊血癌并接受治疗，他才更深刻地体会到外婆当年的不易。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3df881fe45b0801741af28a0df0652e118564618ab004455ec408d458d91f871&q=75"></div><p align="center"><em>陈瀚荣自小由外婆照顾长大，与外婆感情深厚。（曾坤顺摄）</em></p>
-
-外婆面对病痛时展现的坚强，成为他抗癌期间的重要鼓励。每当想到外婆经历困难后依然积极面对生活，他便更有勇气坚持下去。“她的战斗力真的很强。”
-
-2026年农历新年期间，陈瀚荣开始回店帮忙。如今身体已恢复，他希望把生意经营得更好，让母亲和阿姨早日卸下重担，安心享受退休生活。今后，她们不必再为店里的大小事务操心，只需偶尔像外婆那样到店里坐坐、招呼顾客，让一家人仍能在熟悉的店里相聚。
-
-標籤：民生民声、抗癌、血癌、癌症
 
 
 ---
@@ -686,11 +692,65 @@ AI对就业的冲击也纳入立法考量。草案提出，支持开展AI对就�
 
 
 ---
+### 美以再对伊朗发动大规模打击 穆杰塔巴生死未明
+
+*2027-01-03 00:32｜蔡添成*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c92c89a333e999810d084c9ec44548f81fa2df6a237d3d8afef507a8e0c31f68?w=800&ssl=1&quality=75"></div><p align="center"><em>美国和以色列周六（1月2日）对伊朗展开大规模军事打击。图为伊朗圣城马什哈德（Mashhad）一处被炸的居民区，救援人员正在进行搜救。 （路透社）</em></p>
+
+（华盛顿/德黑兰综合电） 美国与以色列重启对伊朗的大规模军事打击 ，目标直指伊朗最高领袖穆杰塔巴、伊斯兰革命卫队领导人以及核设施等。伊方立即反击区域内的美以目标， 战事外溢 ，中东局势再次升级。
+
+伊朗和美以都没有正式确认穆杰塔巴的生死。不过，以色列媒体报道称，穆杰塔巴在伊朗东北部圣城马什哈德的空袭中死亡。
+
+据报，穆杰塔巴所在的地堡遭袭，与他在一起的伊朗伊斯兰革命卫队总司令瓦希迪也丧命。美国总统特朗普则称，穆杰塔巴与瓦希迪都死于袭击的概率为“五五开，甚至七三开”。
+
+瓦希迪过后透过伊朗官方媒体驳斥遇袭身亡的说法，指敌方企图制造混乱，好为要破坏伊朗国内局势的人制造希望。
+
+穆杰塔巴是伊朗第三任最高领袖，上任不到一年。他父亲哈梅内伊是第二任最高领袖，去年2月底死于美以空袭。穆杰塔巴在3月初继位后从未公开露面。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F90bc393d4869fcf441f8385d1a86fa59fabb091422b6490bd0f8bf100d9cd91d&q=75"></div><p align="center"><em>舆论：特朗普重打伊朗 是为宣示自己非“跛脚鸭”总统</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1796050334a8ff066b100e358e1e094c331c241104f2a9f612cbd0a4d33683aa&q=75"></div><p align="center"><em>穆杰塔巴生死不明 学者：伊朗政权难靠“斩首”瓦解</em></p>
+
+美军这次的军事攻势代号为“真诚联盟行动”（Operation True Alliance）。美以在美东时间星期五（1月1日）晚上展开攻势，伊朗当地时间是星期六（2日）凌晨（新加坡同日上午）。
+
+特朗普星期六在佛罗里达州的海湖庄园召开记者会，称这次的攻击规模远超去年2月对伊朗展开的“史诗怒火”（Epic Fury）行动，目的是要“彻底瓦解并摧毁伊朗所构成的威胁”。
+
+他说，美国动用了庞大的作战力量，包括各类战机、导弹、无人机、太空资产以及海军装备，并使用了号称“炸弹之母”的GBU-43炸弹。这是美军10年来首次使用这类炸弹。
+
+特朗普星期五晚告诉《纽约时报》，行动“非常成功”，新一轮打击需要多久就多久，没有时间限制，他只要胜利。“我已经跟他们谈判过。我已经给了他们很多机会。我不想继续谈判，我们不再寻求协议。”
+
+特朗普接受福克斯新闻访问时则称，美国极有可能攻击伊朗镐山的地下核设施。以色列相信，伊朗在那里存放浓缩铀和离心机。
+
+以色列说，以军打击了伊朗西部和中部数百个军事目标，包括发射阵地、武器存储设施和空防系统。以色列总理艾森科特说，这一轮可能是持久性打击，以色列要寻求长期的战略利益。
+
+伊朗遇袭后，伊斯兰革命卫队宣布启动代号“明确胜利”的军事行动，对美国在中东的大使馆和军事基地等目标发动反击，并向以色列发射一系列导弹。伊朗的反击已在伊拉克、卡塔尔和沙特阿拉伯等国造成数十人死亡，航空交通大受干扰。
+
+伊朗外长阿拉格齐星期六说，伊朗军队已做好充分准备，要强力回击敌人。伊朗伊斯兰议会议长卡利巴夫说，伊朗将对敌人及其盟友展开“毁灭性打击”。
+
+不过，特朗普试图淡化伊朗对周边国家的报复打击，称伊朗政权已十分虚弱，只在中东区域内进行有限攻击。“他们袭击了五个国家，我想程度相当有限。因为他们现在的状况与一年前已大不相同”。
+
+特朗普也为军事打击进行辩护，指伊朗近几月愈发肆无忌惮，美国是在认为伊方对和谈毫无兴趣后决定采取行动。他也称伊朗在研究新的攻击方式，包括企图在人口密集的区域上空散布气雾化芬太尼（fentanyl）。这种人工化学合成物会引发呼吸抑制、昏迷甚至猝死。
+
+路透社引述两名消息人士报道，美伊战争去年2月爆发后，伊朗开始探索从空中投放芬太尼的方法，至今未成功。
+
+另据伊朗媒体报道，伊朗强硬派核心人物贾利利及他的妻儿在美以最新一轮袭击中身亡，最高国家安全委员会的副秘书阿里·巴盖里也遇袭死亡。
+
+贾利利是最高国家安全委员会的成员，曾担任主席，从2007年至2013年担任伊朗首席核谈判代表，也曾于2013年和2024年参选总统。
+
+新加坡国立大学中东研究所研究员刘佳接受《联合早报》采访时说，如果伊朗最高领袖穆杰塔巴真的死亡，伊朗国内权力分配短期内会更分散，但伊朗政权不会就此瓦解，反而可能借此巩固国家凝聚力。
+
+她指出，美以再次发动空袭固然可能加剧伊朗的经济危机，但同时也可能给政府转移矛盾的机会。“伊朗当前面临巨大的经济压力，美以的打击会将民众对经济现状的不满，转移到对美国和以色列的愤怒上，而不是指责现政府的经济和外交政策。”
+
+標籤：美伊冲突、美国、伊朗、以色列、穆杰塔巴、特朗普
+
+
+---
 ### 内坦亚胡支持艾森科特对伊朗发动袭击
 
 *2027-01-03 00:02｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa2b7b6ea27c06f4019e2f09e06083663a44f3f8b813d8dce04edd95c61d0811c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a2b7b6ea27c06f4019e2f09e06083663a44f3f8b813d8dce04edd95c61d0811c?w=800&ssl=1&quality=75"></div>
 
 以色列前总理内坦亚胡去年12月28日，在耶路撒冷议会举行的利库德集团会议上，站在电视屏幕前发表讲话。 （法新社档案照片）
 
@@ -708,7 +768,7 @@ AI对就业的冲击也纳入立法考量。草案提出，支持开展AI对就�
 
 *2027-01-02 23:58｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fee4aec871d4c858ed20a91a2813427a2ebca310d288c97000a0d7b7593af26a1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>图为游客星期六（1月2日）在耶路撒冷橄榄山，以旧城和圆顶清真寺为背景自拍。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ee4aec871d4c858ed20a91a2813427a2ebca310d288c97000a0d7b7593af26a1?w=800&ssl=1&quality=75"></div><p align="center"><em>图为游客星期六（1月2日）在耶路撒冷橄榄山，以旧城和圆顶清真寺为背景自拍。 （路透社）</em></p>
 
 在美以两国重启对伊朗的打击行动后 ，特朗普声称伊朗构成多重威胁，包括企图在人口密集的大型中心区域上空散布化学武器。为安抚公众情绪，以色列官方称，目前没有来自伊朗方面“迫在眉睫的”化学袭击威胁。
 
@@ -720,9 +780,9 @@ AI对就业的冲击也纳入立法考量。草案提出，支持开展AI对就�
 
 特朗普星期五称，伊朗构成多重威胁，包括企图“在人口密集的大型中心区域上空散布气雾化芬太尼”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9d51adcc89fa2661d06e49312681be52dfef1b0e5884883367137079dd4ca7a5&q=75"></div><p align="center"><em>美以发动新一轮袭击 伊朗新任最高领袖命运成谜</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9d51adcc89fa2661d06e49312681be52dfef1b0e5884883367137079dd4ca7a5?w=800&ssl=1&quality=75"></div><p align="center"><em>美以发动新一轮袭击 伊朗新任最高领袖命运成谜</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F84b82763e20b719c89f211a423d67ca6d05bd827540fc16ee41269e65d621ce9&q=75"></div><p align="center"><em>伊朗全面反击外溢中东各国 多国领空关闭航空陷混乱</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/84b82763e20b719c89f211a423d67ca6d05bd827540fc16ee41269e65d621ce9?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗全面反击外溢中东各国 多国领空关闭航空陷混乱</em></p>
 
 不过，两名消息人士向路透社透露，伊朗是在美国去年2月开战后才开始寻找从空中散布芬太尼的方法，至今尚未成功。他们也说，伊朗意图使用新武器袭击中东地区的美军，并可能用于袭击欧洲的美军。
 
@@ -740,7 +800,7 @@ AI对就业的冲击也纳入立法考量。草案提出，支持开展AI对就�
 
 *2027-01-02 23:51｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F08607a9a1b6a61dc60c9fb6d6991a994a9487b57895e11647beb0b52a802e1ba%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国参谋长联席会议主席凯恩将军星期六（1月2日）在佛罗里达州海湖庄园出席记者会并发表讲话。他身旁是美国战争部长赫格塞斯（左）和中央情报局局长拉特克利夫（右）。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/08607a9a1b6a61dc60c9fb6d6991a994a9487b57895e11647beb0b52a802e1ba?w=800&ssl=1&quality=75"></div><p align="center"><em>美国参谋长联席会议主席凯恩将军星期六（1月2日）在佛罗里达州海湖庄园出席记者会并发表讲话。他身旁是美国战争部长赫格塞斯（左）和中央情报局局长拉特克利夫（右）。 （法新社）</em></p>
 
 美军参谋长联席会议主席凯恩说，美军在对伊朗的新一轮军事行动中，已打击超过1000个目标，并称整个作战计划共涉及超过350个任务和架次，动用了近1000枚弹药。
 
@@ -752,7 +812,7 @@ AI对就业的冲击也纳入立法考量。草案提出，支持开展AI对就�
 
 与此同时，美国海军“林肯号”和“布什号”航空母舰打击群也发动了袭击。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F290e0457d029664651e0ef10fc3f2063ae6da41ace5877af2bee9bb83a564b91&q=75"></div><p align="center"><em>国际社会谴责美以伊 吁各方克制重返谈判桌</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/290e0457d029664651e0ef10fc3f2063ae6da41ace5877af2bee9bb83a564b91?w=800&ssl=1&quality=75"></div><p align="center"><em>国际社会谴责美以伊 吁各方克制重返谈判桌</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F01cafe93bdd2f097cdafd9f11fe11f8d8667ef64b15128a3c0a49e922a4789f8&q=75"></div><p align="center"><em>美军动用“炸弹之母” 伊朗最高领袖地堡据报遭袭</em></p>
 
@@ -772,7 +832,7 @@ AI对就业的冲击也纳入立法考量。草案提出，支持开展AI对就�
 
 美国战争部长赫格塞斯说，美军在最新一轮对伊朗的打击中，动用了相当于去年伊朗战争爆发初期两倍的空中和海上兵力，并称美国“正通过赢得胜利来终结这场战争”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2a36c3a38bf9a2a5f8b22baf3b09add143bf3a4f6b55d2223d0e8ef7ca440328%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2a36c3a38bf9a2a5f8b22baf3b09add143bf3a4f6b55d2223d0e8ef7ca440328?w=800&ssl=1&quality=75"></div>
 
 美国战争部长赫格塞斯（中）星期六（1月2日）在佛罗里达州棕榈滩的海湖庄园举行的记者会上，就美军对伊朗的军事行动发言。他身旁是总统特朗普（左）和国务卿鲁比奥（右）。 （法新社）
 
@@ -806,7 +866,7 @@ AI对就业的冲击也纳入立法考量。草案提出，支持开展AI对就�
 
 *2027-01-02 23:24｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc39b38e5e3cc054e2351e2631ec1598cb00de836287f588cd308d088337582d5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美以再次对伊朗发动袭击后，伊朗向以色列发射导弹展开报复，特拉维夫上空留下伊朗导弹和以色列拦截导弹的飞行尾迹。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c39b38e5e3cc054e2351e2631ec1598cb00de836287f588cd308d088337582d5?w=800&ssl=1&quality=75"></div><p align="center"><em>美以再次对伊朗发动袭击后，伊朗向以色列发射导弹展开报复，特拉维夫上空留下伊朗导弹和以色列拦截导弹的飞行尾迹。 （路透社）</em></p>
 
 （伦敦/利雅得/新加坡/吉隆坡/班加罗尔综合电） 美国和以色列对伊朗重启军事打击 ，伊朗随即反击， 战火再次外溢至波斯湾国家 ，国际油价也随着能源航道受阻而大幅飙升。国际社会广泛发声谴责，呼吁各方克制，让局势降温。
 
@@ -850,7 +910,7 @@ AI对就业的冲击也纳入立法考量。草案提出，支持开展AI对就�
 
 *2027-01-02 23:14｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd24464977f39f0ef4e4c1bc28d0dd48cb088c52f9627000fef7b282d83f8c35c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普星期六（1月2日）在佛罗里达州棕榈滩的海湖庄园举行记者会。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d24464977f39f0ef4e4c1bc28d0dd48cb088c52f9627000fef7b282d83f8c35c?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普星期六（1月2日）在佛罗里达州棕榈滩的海湖庄园举行记者会。 （法新社）</em></p>
 
 美国和以色列最新一轮袭击伊朗的军事行动 引发美国民主党人接连批评后，美国总统特朗普星期六（1月2日）强硬回击，称本届政府绝不会在冲突中退缩。
 
@@ -882,7 +942,7 @@ AI对就业的冲击也纳入立法考量。草案提出，支持开展AI对就�
 
 美国总统特朗普说，美军最新一轮对伊朗的袭击，令去年2月起对伊朗发动的打击行动相形见绌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe90ed2e9ecddd5f521acc45199d2b7203a6ada3271f95e87eca62e5446c04576%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e90ed2e9ecddd5f521acc45199d2b7203a6ada3271f95e87eca62e5446c04576?w=800&ssl=1&quality=75"></div>
 
 美国总统特朗普星期六（1月2日）在佛罗里达州棕榈滩的海湖庄园举行记者会。 （法新社）
 
@@ -916,7 +976,7 @@ AI对就业的冲击也纳入立法考量。草案提出，支持开展AI对就�
 
 在美国和以色列轰炸邻国伊朗之际，伊拉克全国自星期六（1月2日）黎明以来接连遭袭，已造成42人死亡、165人受伤。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3e9bc9e1814d0bc715a87fc2abfb6150ea39e23a6d2078d72e3af48ecc2d7bef%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3e9bc9e1814d0bc715a87fc2abfb6150ea39e23a6d2078d72e3af48ecc2d7bef?w=800&ssl=1&quality=75"></div>
 
 星期六（1月2日），伊拉克首都巴格达卡齐米亚区（Kadhimiya）一栋建筑在空袭中损毁。 （路透社）
 
@@ -938,7 +998,7 @@ AI对就业的冲击也纳入立法考量。草案提出，支持开展AI对就�
 
 *2027-01-02 22:39｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5d346960e314ab2b899b86870030522447dc1ed6617919052e76e0c300552534%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>乌克兰国家应急服务局星期六（1月2日）拍摄和发布的照片显示，元旦停火协议届满后，东北部城市苏梅一栋九层楼住宅遭俄军袭击，消防员展开救援工作。有13人在袭击中受伤。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5d346960e314ab2b899b86870030522447dc1ed6617919052e76e0c300552534?w=800&ssl=1&quality=75"></div><p align="center"><em>乌克兰国家应急服务局星期六（1月2日）拍摄和发布的照片显示，元旦停火协议届满后，东北部城市苏梅一栋九层楼住宅遭俄军袭击，消防员展开救援工作。有13人在袭击中受伤。 （法新社）</em></p>
 
 （基辅/莫斯科综合电） 俄罗斯和乌克兰的48小时元旦临时停火协议 刚于星期五届满，俄罗斯数小时后即恢复对乌克兰的空袭，并宣称在黑海击中一艘乌军货运船只。俄乌当天也相互指责对方在停火期间违反停火协议数千次。
 
@@ -950,9 +1010,9 @@ AI对就业的冲击也纳入立法考量。草案提出，支持开展AI对就�
 
 另一方面，据俄罗斯国际文传电讯社引述国防部称，俄军在黑海击中一艘为乌克兰军方运载货物的船只。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb25c1c4d121715b438cdc3672ffdfcb165e80af526ab3dbd94d90a58ef42128a&q=75"></div><p align="center"><em>乌克兰指俄军违反新年停火协议 已致六名平民死亡</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b25c1c4d121715b438cdc3672ffdfcb165e80af526ab3dbd94d90a58ef42128a?w=800&ssl=1&quality=75"></div><p align="center"><em>乌克兰指俄军违反新年停火协议 已致六名平民死亡</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0ae0f3fbfb80be8e7e9754edbe167b917db75ff400e4da99147d6aa4fc211689&q=75"></div><p align="center"><em>俄罗斯拒永久停火 称乌克兰将借机整军</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0ae0f3fbfb80be8e7e9754edbe167b917db75ff400e4da99147d6aa4fc211689?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯拒永久停火 称乌克兰将借机整军</em></p>
 
 在刚刚结束的48小时停火期间，俄乌虽都声称严格遵守协议，却互相指责对方数千次违反协议。
 
@@ -971,30 +1031,6 @@ AI对就业的冲击也纳入立法考量。草案提出，支持开展AI对就�
 罗马尼亚与乌克兰接壤边界长达614公里，自2022年 俄乌战争 爆发以来，多次通报俄罗斯无人机闯入领空。罗马尼亚去年开始拦截闯入领空的无人机，在星期六之前已出动战机击落至少八架。
 
 標籤：俄乌战争、俄乌冲突、停火协议、停火、空袭
-
-
----
-### 首相：英国不支持也未参与美以袭击伊朗行动
-
-*2027-01-02 22:25｜联合早报*
-
-英国首相伯纳姆发表声明说，英国没有参与美国和以色列对伊朗的新一轮袭击，也不支持相关行动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F68821b3bc54aef74094f3b51fe06fcda4843df9314451aeb96c31dd3a03a862c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-图为去年12月22日，英国首相伯纳姆在威尔士昆布兰一家工厂视察时与员工交谈。 （路透社档案照片）
-
-英国首相伯纳姆发表声明说，英国没有参与，也不支持相关行动。
-
-法新社报道，伯纳姆星期六（1月2日）主持政府安全委员会紧急会议后发表声明指出：“英国没有参与这些袭击，我们也不支持这些行动。”
-
-他透露，自己星期五（1日）晚上曾与美国总统特朗普通话，呼吁美方改而采取新一轮持续的经济施压。
-
-“新的军事行动将危及生命，阻碍展开有意义谈判的前景，且不符合任何人的利益。”
-
-另一方面，唐宁街也表示，伯纳姆在同塞浦路斯总统赫里斯托祖利季斯（Nikos Christodoulides）通电话时强调，英国设在塞浦路斯的军事基地“并未被用于这次袭击”。
-
-標籤：美伊冲突、英国
 
 
 ---
@@ -1152,7 +1188,7 @@ ERA产业主要执行官林东荣同日发文告说，根据内部数据，未�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc40c5d08cec75126871483fbecf60f2e6ad15207917405a29fd87585c5015ce8&q=75"></div><p align="center"><em>百宝柜系统遭入侵 274笔包裹交易及送货员记录恐外泄</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe48d3746a3da5444c99c3cea81e5f5089ae7eadb72e48bddf4d535c7b6048188&q=75"></div><p align="center"><em>币安钱包和Crypto.com第三方服务商连发网安事件</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e48d3746a3da5444c99c3cea81e5f5089ae7eadb72e48bddf4d535c7b6048188?w=800&ssl=1&quality=75"></div><p align="center"><em>币安钱包和Crypto.com第三方服务商连发网安事件</em></p>
 
 综合商用车交通解决方案供应商世凯联（Skylink Holdings）总裁沈文德受访时直言，公司最担忧的是日常业务运作受阻，间接影响客户服务。
 

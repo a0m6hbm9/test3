@@ -28,11 +28,11 @@ Despite criticizing the export curbs aimed at China, US President Donald Trump h
 
 
 ---
-### Iran retaliates after US, Israel launch new strikes
+### Trump vows to keep going until 'total victory' against Iran
 
 *2027-01-02 11:31*
 
-Iranian state media reported explosions across the country, including in Tehran, with the regime threatening a "devastating response." Iran has fired missiles at Israel and countries across the Gulf. DW has more.
+Following new US and Israeli strikes on Iran, US President Donald Trump says the US would "keep going" until "total victory." In response to the attacks, Iran has fired missiles at Israel and targets across the Gulf.
 
 標籤：News
 

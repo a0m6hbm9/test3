@@ -22,11 +22,11 @@ US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most 
 
 
 ---
-### Watch: How fresh attacks on Iran by US and Israel have unfolded
+### Hundreds of Middle East flights cancelled as Foreign Office advises against travel
 
-*2027-01-02 11:15*
+*2027-01-02 14:40*
 
-The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.
+British Airways cancels flights to several airports until next week, with airline passengers advised to check before they travel.
 
 
 ---
@@ -110,11 +110,11 @@ Higher energy costs and mortgage rates are "almost inevitable" if the latest esc
 
 
 ---
-### Hundreds of Middle East flights cancelled as Foreign Office advises against travel
+### Watch: How fresh attacks on Iran by US and Israel have unfolded
 
-*2027-01-02 14:40*
+*2027-01-02 11:15*
 
-British Airways cancels flights to several airports until next week, with airline passengers advised to check before they travel.
+The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.
 
 
 ---
@@ -238,6 +238,14 @@ A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome
 
 
 ---
+### How 'entertainers' Brighton are becoming Arsenal's closest title rivals
+
+*2027-01-02 16:26*
+
+Brighton's emphatic 4-2 win over Manchester United took them second in the Premier League. Will they challenge for the title?
+
+
+---
 ### Brook is not scared of high pace, says Root
 
 *2027-01-02 15:47*
@@ -246,8 +254,8 @@ Joe Root defends Harry Brook after former South Africa captain Graeme Smith accu
 
 
 ---
-### Who shone on landmark day and who was rusty? Brighton v Man Utd ratings
+### New year but same defensive issues for Man Utd
 
-*2027-01-02 14:28*
+*2027-01-02 16:45*
 
-Brighton maintain their Champions League push at Manchester United's expense at the Amex - here's how they rated.
+Manchester United head coach Mauricio Pochettino says he needs new signings who can stay fit after losing three defenders to injury in the 24 hours before his side's 4-2 defeat at Brighton.

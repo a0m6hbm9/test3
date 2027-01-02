@@ -1,12 +1,28 @@
-### 俄罗斯常驻联合国代表团表示，俄罗斯与中国代表团请求于1月3日召开安理会紧急会议，讨论美以对伊朗打击
+### 俄中两国请求召开联合国安理会紧急会议讨论伊朗局势
 
-*2027-01-03 00:24｜更新：2027-01-03 00:25｜俄罗斯卫星通讯社*
+*2027-01-03 00:24｜更新：2027-01-03 00:40｜俄罗斯卫星通讯社*
 
 LiveInternet counter /LiveInternet
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F02%2F1070012345_0%3A867%3A3072%3A1379_1920x0_80_0_0_15bedbf29dca629fa90cedc616bfeb6b.jpg&q=75"></div><p align="center"><em>- 俄罗斯卫星通讯社, 1920</em></p>
 
 2月28日，美国和以色列对伊朗发动大规模袭击，伊朗最高领袖哈梅内伊遭袭身亡。随后，伊朗对中东地区的美军基地和以色列目标发起还击。
+
+俄罗斯卫星通讯社联合国1月2日电 俄罗斯常驻联合国代表团发言人乌斯片斯基表示，俄罗斯与中国代表团请求于1月3日召开安理会紧急会议，讨论美以对伊朗打击。 2027年1月3日, 俄罗斯卫星通讯社
+
+2027-01-03T00:24+0800
+
+2027-01-03T00:40+0800
+
+乌斯片斯基说：“鉴于美国与以色列对伊朗发动新一轮军事侵略，中国与俄罗斯请求于1月3日15时（北京时间4日4时——编注）召开联合国安理会会紧急会议。”
+
+© 照片 : press service of the Ministry of Foreign Affairs of Russian Federation
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/09/11/1053434757_0:80:3071:1807_1920x0_80_0_0_34cc8f673502b7bee7a850f34fc596e8.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>联合国安理会 - 俄罗斯卫星通讯社, 1920, 03.01.2027</em></p>
+
+俄罗斯卫星通讯社联合国1月2日电 俄罗斯常驻联合国代表团发言人乌斯片斯基表示，俄罗斯与中国代表团请求于1月3日召开安理会紧急会议，讨论美以对伊朗打击。
+
+乌斯片斯基说：“鉴于与以色列对伊朗发动新一轮军事侵略，中国与俄罗斯请求于1月3日15时（北京时间4日4时——编注）召开联合国安理会会紧急会议。”
 
 標籤：伊朗、中国、俄罗斯
 
@@ -46,7 +62,7 @@ LiveInternet counter /LiveInternet
 
 LiveInternet counter /LiveInternet
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/03/02/1070012345_0:867:3072:1379_1920x0_80_0_0_15bedbf29dca629fa90cedc616bfeb6b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>- 俄罗斯卫星通讯社, 1920</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F02%2F1070012345_0%3A867%3A3072%3A1379_1920x0_80_0_0_15bedbf29dca629fa90cedc616bfeb6b.jpg&q=75"></div><p align="center"><em>- 俄罗斯卫星通讯社, 1920</em></p>
 
 2月28日，美国和以色列对伊朗发动大规模袭击，伊朗最高领袖哈梅内伊遭袭身亡。随后，伊朗对中东地区的美军基地和以色列目标发起还击。
 
@@ -732,7 +748,7 @@ LiveInternet counter /LiveInternet
 
 LiveInternet counter /LiveInternet
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/04/0a/1049443447_0:1039:3186:1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/04/0a/1049443447_0:1039:3186:1570_1920x0_80_0_0_7ac7cc4279a90f99b941c4a116547a6b.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
 
 俄罗斯总统2月21日签署承认两国的总统令，24日宣布决定对乌克兰采取特别军事行动。弗拉基米尔·普京指出特别军事行动的目的是“保护那些八年来遭受基辅政权欺凌和种族灭绝的人们”。
 
@@ -744,7 +760,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Stanislav Krasilnikov
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/04/1074487818_0:0:3071:1728_1920x0_80_0_0_7da8c9941e1adc6f2a213a66b2d820a6.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄国防部：防空值班部队夜间击落91架乌克兰无人机 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/04/1074487818_0:0:3071:1728_1920x0_80_0_0_734a0c69633a65dd4788bf08c421a520.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>俄国防部：防空值班部队夜间击落91架乌克兰无人机 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
 
 俄罗斯卫星通讯社莫斯科1月2日电 俄罗斯国防部于1月2日通报，防空值班部队过去一夜间在俄罗斯上空击落91架乌克兰无人机。
 
@@ -816,22 +832,6 @@ GBU-43/B大型空爆炸弹是美国武器库中最大的非核炸弹。有分析
 
 *2027-01-02 12:24｜俄罗斯卫星通讯社*
 
-LiveInternet counter /LiveInternet
-
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/03/02/1070012345_0:867:3072:1379_1920x0_80_0_0_15bedbf29dca629fa90cedc616bfeb6b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>- 俄罗斯卫星通讯社, 1920</em></p>
-
-2月28日，美国和以色列对伊朗发动大规模袭击，伊朗最高领袖哈梅内伊遭袭身亡。随后，伊朗对中东地区的美军基地和以色列目标发起还击。
-
-美国Axios门户网站援引美国政府一名消息人士报道称，以色列领导层认为伊朗最高领袖穆杰塔巴·哈梅内伊已在打击中身亡。 2027年1月2日, 俄罗斯卫星通讯社
-
-2027-01-02T12:24+0800
-
-据该网站报道，以色列掌握“令人信服的证据”，表明伊朗最高领袖当时位于遭到以色列打击的建筑内。据该网站消息人士称，以色列代表已通知美国，他们认为哈梅内伊已在打击中身亡，但目前尚无法证实。报道强调，暗杀伊朗最高领袖将成为针对伊朗战争的“重大升级”。此前该网站报道称，以色列曾试图在伊朗东北部城市马什哈德暗杀哈梅内伊。
-
-伊朗, 美国, 以色列, 袭击, 哈梅内伊
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F09%2F1070133654_0%3A113%3A548%3A421_1920x0_80_0_0_9f4a0d2b93addfa7ae8222f84ae160ec.jpg&q=75"></div><p align="center"><em>伊朗最高领袖穆杰塔巴·哈梅内伊 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
-
 美国Axios门户网站援引美国政府一名消息人士报道称，以色列领导层认为伊朗最高领袖穆杰塔巴·哈梅内伊已在打击中身亡。
 
 据该网站报道，以色列掌握“令人信服的证据”，表明伊朗最高领袖当时位于遭到以色列打击的建筑内。据该网站消息人士称，以色列代表已通知，他们认为哈梅内伊已在打击中身亡，但目前尚无法证实。报道强调，暗杀伊朗最高领袖将成为针对伊朗战争的“重大升级”。
@@ -848,7 +848,7 @@ LiveInternet counter /LiveInternet
 
 LiveInternet counter /LiveInternet
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/03/02/1070012345_0:867:3072:1379_1920x0_80_0_0_15bedbf29dca629fa90cedc616bfeb6b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>- 俄罗斯卫星通讯社, 1920</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F02%2F1070012345_0%3A867%3A3072%3A1379_1920x0_80_0_0_15bedbf29dca629fa90cedc616bfeb6b.jpg&q=75"></div><p align="center"><em>- 俄罗斯卫星通讯社, 1920</em></p>
 
 2月28日，美国和以色列对伊朗发动大规模袭击，伊朗最高领袖哈梅内伊遭袭身亡。随后，伊朗对中东地区的美军基地和以色列目标发起还击。
 
@@ -1406,7 +1406,7 @@ LiveInternet counter /LiveInternet
 
 LiveInternet counter /LiveInternet
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/03/02/1070012345_0:867:3072:1379_1920x0_80_0_0_15bedbf29dca629fa90cedc616bfeb6b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>- 俄罗斯卫星通讯社, 1920</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F02%2F1070012345_0%3A867%3A3072%3A1379_1920x0_80_0_0_15bedbf29dca629fa90cedc616bfeb6b.jpg&q=75"></div><p align="center"><em>- 俄罗斯卫星通讯社, 1920</em></p>
 
 2月28日，美国和以色列对伊朗发动大规模袭击，伊朗最高领袖哈梅内伊遭袭身亡。随后，伊朗对中东地区的美军基地和以色列目标发起还击。
 

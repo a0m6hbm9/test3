@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2027-01-02T16:21:30+00:00</updated>
+  <updated>2027-01-02T16:45:54+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -41,14 +41,14 @@
     <published>2027-01-02T16:21:30+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/c699915z3329o</id>
-    <title>Watch: How fresh attacks on Iran by US and Israel have unfolded</title>
-    <updated>2027-01-02T11:15:04+00:00</updated>
-    <content type="html"><![CDATA[<p>The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.
+    <id>https://www.bbc.co.uk/news/articles/cw77715y23r2o</id>
+    <title>Hundreds of Middle East flights cancelled as Foreign Office advises against travel</title>
+    <updated>2027-01-02T14:40:58+00:00</updated>
+    <content type="html"><![CDATA[<p>British Airways cancels flights to several airports until next week, with airline passengers advised to check before they travel.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c699915z3329o"/>
-    <summary>The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.</summary>
-    <published>2027-01-02T11:15:04+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cw77715y23r2o"/>
+    <summary>British Airways cancels flights to several airports until next week, with airline passengers advised to check before they travel.</summary>
+    <published>2027-01-02T14:40:58+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/cmgqq3kwnpp2o</id>
@@ -151,14 +151,14 @@
     <published>2027-01-02T10:51:56+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw77715y23r2o</id>
-    <title>Hundreds of Middle East flights cancelled as Foreign Office advises against travel</title>
-    <updated>2027-01-02T14:40:58+00:00</updated>
-    <content type="html"><![CDATA[<p>British Airways cancels flights to several airports until next week, with airline passengers advised to check before they travel.
+    <id>https://www.bbc.co.uk/news/videos/c699915z3329o</id>
+    <title>Watch: How fresh attacks on Iran by US and Israel have unfolded</title>
+    <updated>2027-01-02T11:15:04+00:00</updated>
+    <content type="html"><![CDATA[<p>The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw77715y23r2o"/>
-    <summary>British Airways cancels flights to several airports until next week, with airline passengers advised to check before they travel.</summary>
-    <published>2027-01-02T14:40:58+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/c699915z3329o"/>
+    <summary>The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.</summary>
+    <published>2027-01-02T11:15:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o</id>
@@ -311,6 +311,16 @@
     <published>2026-12-11T23:18:20+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/c63ee5kp8q5yo</id>
+    <title>How 'entertainers' Brighton are becoming Arsenal's closest title rivals</title>
+    <updated>2027-01-02T16:26:39+00:00</updated>
+    <content type="html"><![CDATA[<p>Brighton's emphatic 4-2 win over Manchester United took them second in the Premier League. Will they challenge for the title?
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c63ee5kp8q5yo"/>
+    <summary>Brighton's emphatic 4-2 win over Manchester United took them second in the Premier League. Will they challenge for the title?</summary>
+    <published>2027-01-02T16:26:39+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/c60mmr74jjjmo</id>
     <title>Brook is not scared of high pace, says Root</title>
     <updated>2027-01-02T15:47:06+00:00</updated>
@@ -321,13 +331,13 @@
     <published>2027-01-02T15:47:06+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/c84ggr56pq2do</id>
-    <title>Who shone on landmark day and who was rusty? Brighton v Man Utd ratings</title>
-    <updated>2027-01-02T14:28:09+00:00</updated>
-    <content type="html"><![CDATA[<p>Brighton maintain their Champions League push at Manchester United's expense at the Amex - here's how they rated.
+    <id>https://www.bbc.co.uk/sport/football/articles/c50mmr7dnz99o</id>
+    <title>New year but same defensive issues for Man Utd</title>
+    <updated>2027-01-02T16:45:54+00:00</updated>
+    <content type="html"><![CDATA[<p>Manchester United head coach Mauricio Pochettino says he needs new signings who can stay fit after losing three defenders to injury in the 24 hours before his side's 4-2 defeat at Brighton.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/c84ggr56pq2do"/>
-    <summary>Brighton maintain their Champions League push at Manchester United's expense at the Amex - here's how they rated.</summary>
-    <published>2027-01-02T14:28:09+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c50mmr7dnz99o"/>
+    <summary>Manchester United head coach Mauricio Pochettino says he needs new signings who can stay fit after losing three defenders to injury in the 24 hours before his side's 4-2 defeat at Brighton.</summary>
+    <published>2027-01-02T16:45:54+00:00</published>
   </entry>
 </feed>

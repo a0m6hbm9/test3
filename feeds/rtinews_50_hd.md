@@ -1262,7 +1262,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 立法院財政委員會已於去年(2026年)12月23日初審通過《國家金融安定基金設置及管理條例》修正草案，將國...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F06a69758-1b1d-46fc-a8b3-c5bb8f92e594.jpg&q=75"></div><p align="center"><em>財政部長莊翠雲表示，由於朝野具高度共識，期盼《國家金融安定基金設置及管理條例》修正草案於2027年初完成三讀程序，進一步強化穩定台股的護盤量能。(圖/自由時報提供)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/06a69758-1b1d-46fc-a8b3-c5bb8f92e594.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>財政部長莊翠雲表示，由於朝野具高度共識，期盼《國家金融安定基金設置及管理條例》修正草案於2027年初完成三讀程序，進一步強化穩定台股的護盤量能。(圖/自由時報提供)</em></p>
 
 立法院財政委員會已於去年(2026年)12月23日初審通過《國家金融安定基金設置及管理條例》修正草案，將國安基金規模從現行新台幣5千億元上限擴增至1兆。財政部長莊翠雲於今天(1日)刊出的專訪時表示，由於朝野具高度共識，期盼於2027年初完成三讀程序，進一步強化穩定台股的護盤量能。
 
