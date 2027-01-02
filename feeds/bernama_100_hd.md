@@ -46,7 +46,7 @@ MCMC也提到，年龄验证措施是通过儿童保护守则（CPC）全面提�
 
 这项守则规定，持牌服务提供商必须落实保护措施，包括更安全的隐私设置、家长监护功能、防范不受欢迎的互动，以及减少儿童接触有害内容。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f67570417dc69b3ef143f6a6d9dbe3965ee703ded797-medium&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/370a56fbff430f09aea4a39f73c88d056a93d0bcbf047-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：未满16岁禁注册社媒新账号 · 四大平台启动年龄验证机制、news malaysia
 
@@ -90,6 +90,8 @@ Little Caliphs于2003年投入营运，目前在全马拥有537家分行，并�
 
 在509个注册特许人中，315个或61.89%为本地特许人，其中32个品牌已成功打入国际市场，并在海外设有营业场所。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/370a56fbff430f09aea4a39f73c88d056a93d0bcbf047-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：32本地品牌海外设营业据点·内贸部助特许经营走向国际、news malaysia
 
 
@@ -128,6 +130,8 @@ Little Caliphs于2003年投入营运，目前在全马拥有537家分行，并�
 
 “我们已锁定这81辆罗里，我也已下令出动全国陆交局所有执法队伍，以采取适当的执法行动。”
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/370a56fbff430f09aea4a39f73c88d056a93d0bcbf047-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：陆交局：网红名人车主在列·豪车跨区更新路税将罚款5倍、news malaysia
 
 
@@ -157,6 +161,8 @@ Little Caliphs于2003年投入营运，目前在全马拥有537家分行，并�
 现场也有多名本地艺人表演助兴，包括歌手演员艾娜阿都、歌手演员兼主持人喜哈、创作歌手兼音乐制作人史黛西阿南、印裔男唱作人桑特什、马来乐坛小天后尔妮扎卡里及DJ Fuzz。
 
 午夜12时整，烟花在独立广场上空绽放，伴随着大马旅游年官方主题曲《Surreal Experiences》，现场欢呼声此起彼落，迎接2027年。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/370a56fbff430f09aea4a39f73c88d056a93d0bcbf047-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：安华与数十万民众迎接2027 · 马来西亚旅游年同步揭幕、news malaysia
 
@@ -196,7 +202,9 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 “这些校服由通过国家资讯传播中心（NADI）倡议接受培训的裁缝师制作，再通过采购方式购买。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f67570417dc69b3ef143f6a6d9dbe3965ee703ded797-medium&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/370a56fbff430f09aea4a39f73c88d056a93d0bcbf047-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdcad056cb7b18393e40c5c0826adf6bc695b3338bd691-medium&q=75"></div>
 
 標籤：AI发展加剧网络诈骗威胁 · 张念群：跨部门加强打击、news malaysia
 
@@ -225,6 +233,8 @@ AI发展加剧网络诈骗威胁 · 张念群：
 安华去年10月9日提呈2027年财政预算案时宣布，开学援金从每名学生150令吉调高至200令吉，涉及10亿令吉拨款，惠及530万名学生。
 
 教育部财务组秘书雅耶阿都干尼周二说，A组州属的学校须从1月10日起向家长发放开学援金，B组州属的学校则从1月11日起发放，发放期限直至2月28日。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/370a56fbff430f09aea4a39f73c88d056a93d0bcbf047-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：开学倒数两天：首相提醒家长检查书包健康卫生【视频】、news malaysia
 
@@ -259,6 +269,8 @@ AI发展加剧网络诈骗威胁 · 张念群：
 他说，该警区仅协助警方在多个不同地点展开逮捕行动，包括昨天早上9时至晚上7时30分，在联邦土地发展局乌玛斯垦殖区（Felda Umas）展开的行动。
 
 较早前，有3名人士，包括2名皇家空军人员，因涉及同一宗案件而被延扣。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/370a56fbff430f09aea4a39f73c88d056a93d0bcbf047-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：空军基地运毒案：再有2军官涉嫌收贿延扣5天、news malaysia
 
@@ -310,6 +322,8 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 他补充，连续两年举办大马旅游年，让我国有机会进一步向国际社会展示丰富的文化遗产、独特的美食及多元化的旅游产品。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/370a56fbff430f09aea4a39f73c88d056a93d0bcbf047-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：大马拟推动教育与医疗旅游·增强业界韧性应对全球变局、news malaysia
 
 
@@ -354,6 +368,8 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 他认为此事严重，因为这危及乘客和其他道路使用者的安全。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/370a56fbff430f09aea4a39f73c88d056a93d0bcbf047-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：陆交局取缔非法赛车逾两个月·全国查获172宗吉隆坡占46宗、news malaysia
 
 
@@ -382,7 +398,39 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 “祝大家2027年新年快乐。若真主应允，我们将继续为马来西亚及全体人民努力工作。”
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/370a56fbff430f09aea4a39f73c88d056a93d0bcbf047-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：明年聚焦改善民生增收入 · 安华：致力完成体制改革、news malaysia
+
+
+---
+### 尼泊尔山洪：沙老师及消拯员Loe确认罹难
+
+*2027-01-02 10:59｜BERNAMA*
+
+尼泊尔山洪：沙老师及消拯员Loe确认
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/370a56fbff430f09aea4a39f73c88d056a93d0bcbf047?w=1200&ssl=1&quality=75"></div>
+
+（吉隆坡2日马新社讯）去年8月在尼泊尔山洪灾难中失踪的54名大马人当中，一名马来西亚公民沙布丁曼又称沙老师（Cikgu Shah），经脱氧核糖核酸（DNA）比对后证实已罹难。
+
+马来西亚希望家属团结组织（MASFIH）发言人玛尼瓦南医生指出，沙布丁的友人，即高级消防官莫哈末法克鲁慕尼尔（外号Loe）也证实罹难。两人的身份今日在家属同意下公开，以避免外界揣测。
+
+他在文告说，外交部昨日已联络两名罹难者的家属，通知DNA比对结果；初步消息显示，两人的遗体相信已安葬在尼泊尔奇特旺县（Chitwan）。
+
+他说，MASFIH目前正等待外交部及马来西亚驻加德满都大使馆提供进一步消息，包括挖掘遗体、处理、移交及运返我国等事宜，预计在新年公共假期及周末结束后的星期一取得相关消息。
+
+“我们敦促当局继续与尼泊尔有关单位协调，以确保两人的遗体能够有序、庄重且妥善地运返我国。”
+
+玛尼瓦南指出，两名死者当时参与由Dream Tibet Travel & Tour公司安排的9人旅游团，另配有一名当地导游。沙布丁与法克鲁慕尼尔所乘坐的吉普车当时位于车队前方，最后一次出现在夏布鲁贝西（Syabrubesi）至蒂穆雷（Timure）之间的路线。
+
+他向两名死者家属，包括他们的妻子致以哀悼，并呼吁公众尊重家属隐私，勿传播未经证实的消息，同时强调MASFIH将继续为其他仍在等待消息的受害者家属争取权益。
+
+据报道，法克鲁慕尼尔的40岁妻子哈妮奥斯曼证实丈夫已罹难，其遗体运返我国预计需时7至14天。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdcad056cb7b18393e40c5c0826adf6bc695b3338bd691-medium&q=75"></div>
+
+標籤：尼泊尔山洪：沙老师及消拯员Loe确认罹难、news malaysia
 
 
 ---
@@ -392,7 +440,7 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 大马迎来独立70周年 · 安华吁各族团
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F299676482ffc4f5fa24a72c5b3567a5d6a94ed855e6b5&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/299676482ffc4f5fa24a72c5b3567a5d6a94ed855e6b5?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡1日马新社讯）配合我国今年迎来独立70周年，首相拿督斯里安华呼吁国人在迈入2027年之际，团结一致、巩固共识及齐心协力。
 
@@ -416,6 +464,8 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 “因此，各位同胞和大马之子，奋起吧！团结一致、巩固共识、齐心协力。我们只有一个祖国，那就是马来西亚。”
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/370a56fbff430f09aea4a39f73c88d056a93d0bcbf047-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：大马迎来独立70周年 · 安华吁各族团结一心、news malaysia
 
 
@@ -424,7 +474,7 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 *2027-01-01 09:43｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdb753d872fc79b2f0c3aa50c8b4d75086b36080b640f3&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/db753d872fc79b2f0c3aa50c8b4d75086b36080b640f3?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F05564da8269a84292189ef4d0bcd857a6b3600a4eca82&q=75"></div>
 
@@ -442,45 +492,9 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 它也提到，于1月2日在吉隆坡柏威年广场前举行的“I LITE U 2.0”活动，也将展现加强照明及推动城市创新的努力。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/370a56fbff430f09aea4a39f73c88d056a93d0bcbf047-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：房地部拨款6600万加强道路照明、news malaysia
-
-
----
-### 社媒多层年龄验证明日生效·张念群：家长支持至关重要
-
-*2026-12-31 15:13｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F05564da8269a84292189ef4d0bcd857a6b3600a4eca82&q=75"></div>
-
-（古来31日马新社讯）通讯部副部长张念群指出，多层年龄验证机制（MLAV）将于明日生效，以禁止16岁以下人士使用社交媒体，而家长的支持是确保这项禁令达致预期目标的关键。
-
-她说，大马是最早落实这项政策的国家之一，而首个落实的是澳洲，英国及法国等数个欧洲国家则预计于2027年年中开始推行类似政策。
-
-她今日为2027年返校计划主持开幕仪式后，在记者会上说：“大马确实是最早落实这项政策的国家之一。
-
-“因此，我希望我们能获得家长的支持，确保这项政策顺利落实。”
-
-张念群指出，已有许多证据显示，社交媒体可导致上瘾，青少年及儿童使用社交媒体既不适宜，也不安全。
-
-她说，美国也有类似案例，数个州政府入禀法庭起诉Meta及Snapchat，指这两个平台可导致用户上瘾。
-
-“因此，面对当前（社交媒体的挑战），家长须意识到，若任由孩子使用社交媒体，会带来什么风险。”
-
-多层年龄验证机制将从2027年1月1日起分阶段落实，以确保用户年满16岁才能拥有YouTube、面子书、Instagram及TikTok社交媒体账号。
-
-通讯部、大马通讯及多媒体委员会、谷歌、Meta及TikTok日前发表联合文告宣布此事，同时重申加强我国线上安全的承诺。
-
-谈及通过国家早期预警系统（MySiren）发布资讯，张念群说，地方政府受促善用这项举措，以确保资讯传递的效率。
-
-她说，MySiren不仅可用于紧急情况，也可发布特定地区的天气预报等资讯。
-
-“系统已经就位，所以我们现在要做的就是开放给用户（相关单位）使用。”
-
-张念群也是古来国会议员。她较早前说，其选区的教育领域共获拨近190万令吉。
-
-她指出，这笔拨款涵盖推行学校活动、落实基础设施项目、为食堂及课室添置桌椅，以及安装智能白板。
-
-標籤：社媒多层年龄验证明日生效·张念群：家长支持至关重要、news malaysia
 
 
 ---
@@ -514,7 +528,9 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 声明强调，敌人自行决定了这场战争的开始，但战争何时结束、以何种方式结束，将由伊朗决定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f67570417dc69b3ef143f6a6d9dbe3965ee703ded797-medium&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/370a56fbff430f09aea4a39f73c88d056a93d0bcbf047-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdcad056cb7b18393e40c5c0826adf6bc695b3338bd691-medium&q=75"></div>
 
 標籤：美以袭击伊朗多名高官住宅·伊朗发射导弹猛烈反击美以、news malaysia
 
@@ -549,6 +565,8 @@ AI发展加剧网络诈骗威胁 · 张念群：
 玛尼瓦南也是在这起事故中，同样被列为失踪者的珂玛蒂雷蒂南的兄长。他说，其他仍在等待挚亲下落的家属，也应继续获得同等的关注与协助。
 
 “MASFIH认为，这项进展是为受影响家属带来明确消息的重要一步。只要仍有家属在等待，MASFIH就会继续努力寻求真相、捍卫家属权益，并协助将他们挚爱的人带回家。”
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/370a56fbff430f09aea4a39f73c88d056a93d0bcbf047-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：尼泊尔山洪： 2失踪大马人身份经DNA比对确认、news malaysia
 
@@ -608,6 +626,8 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 若怀疑受骗，公众也受促立即通过官方客服热线联系各自的银行，并拨打997热线联系国家诈骗应对中心（NSRC）。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/370a56fbff430f09aea4a39f73c88d056a93d0bcbf047-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：国行促加强防范网络威胁·勿让AI代理操控银行户头、news malaysia
 
 
@@ -666,6 +686,8 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 截至9月30日，公积金局的投资资产达1兆5500亿令吉，其中38%投资于海外，而海外投资贡献136亿8000万令吉，占第3季投资收入的53%。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/370a56fbff430f09aea4a39f73c88d056a93d0bcbf047-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：满18岁自动登记公积金·每年增约50万年轻会员、news malaysia
 
 
@@ -692,107 +714,43 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 SOURCE: Slovenian Tourist Board
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/370a56fbff430f09aea4a39f73c88d056a93d0bcbf047-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：盘点斯洛文尼亚 2026 年重大新闻、news malaysia
 
 
 ---
 ### 小鹏集团旗下极睿智芯与斯年智驾、均联智行达成战略合作，加速小鹏图灵 AI 芯片商业化落地
 
-*2026-12-31 13:45*
+*2026-12-31 13:45｜BERNAMA*
 
 小鹏集团旗下芯片业务板块极睿智芯携手斯年智驾、均联智行，面向重载运输和工业应用场景，共同开发高性能域控制器及 L4 级物理 AI 解决方案。
 
-* 继与 Volkswagen Group 合作后，小鹏将图灵 AI 芯片的商业化应用从乘用车拓展至重载物流和工业领域，加速物理 AI 在各行业落地。 中国广州, Dec 31 (Bernama) -- 全球领先的物理 AI 公司 小鹏集团 (NYSE: XPEV; HKEX: 9868) 宣布，旗下芯片业务板块极睿智芯已与斯年智驾、均联智行正式签署战略合作框架协议，共建面向重载工业应用的物理 AI 协同生态。
+继与 Volkswagen Group 合作后，小鹏将图灵 AI 芯片的商业化应用从乘用车拓展至重载物流和工业领域，加速物理 AI 在各行业落地。
 
-根据协议，三方将共同开发面向重载应用的高性能域控制器，并推出 L4 级物理 AI 解决方案，优先推动其在长途物流运输、封闭场地运输及其他受控工业作业场景中的商业化应用。
+全球领先的物理 AI 公司 宣布，旗下芯片业务板块极睿智芯已与斯年智驾、均联智行正式签署战略合作框架协议，共建面向重载工业应用的物理 AI 协同生态。 根据协议，三方将共同开发面向重载应用的高性能域控制器，并推出 L4 级物理 AI 解决方案，优先推动其在长途物流运输、封闭场地运输及其他受控工业作业场景中的商业化应用。 继与 Volkswagen Group 达成合作后，小鹏在自研图灵 AI 芯片的产业合作方面又迎来了一个重要里程碑。从乘用车领域的智能驾驶和 AI 座舱，到重载运输和具身智能工业作业，小鹏持续拓展其自研 AI 芯片的商业化应用场景。 作为小鹏旗下负责芯片商业化的业务板块，极睿智芯专注于 AI 大模型的端侧推理，致力于成为全球领先的 AI 推理芯片及解决方案供应商。依托小鹏在芯片研发、软硬件集成及规模化量产方面的技术积累，极睿智芯致力于为全球产业伙伴提供高性能、高能效的端侧 AI 算力及解决方案。 随着 AI 走向物理世界，车辆、机器人等智能设备对实时感知、自主决策和精准控制的需求日益增长。这推动大模型推理从云端向端侧转移，而在严格的成本和散热限制下实现高效、可靠的运行，是物理 AI 实现规模化应用的关键。 小鹏图灵 AI 芯片从设计之初便面向端侧 AI 推理需求，是全球首款可同时覆盖 AI 汽车、机器人、飞行汽车三大场景的车规级多用途基座芯片，支持最高 300 亿参数 AI 模型的端侧推理。 自 2025 年第三季度开始量产并搭载于车辆以来，图灵 AI 芯片已应用于智能汽车、人形机器人等多个产品类别，为其在小鹏以外的市场进一步实现商业化奠定了基础。 极睿智芯、斯年智驾与均联智行的战略合作，将进一步推动小鹏图灵 AI 芯片在 L4 级重载运输和具身智能工业作业领域的应用。 重载运输和工业作业环境严苛，且需要全天候运行，因此是对自动化和无人化解决方案需求最迫切的领域之一。此类解决方案的价值可通过吨公里成本、装备利用率和能耗等运营指标衡量。 三方将根据技术成熟度和商业化潜力确定应用场景优先顺序，分阶段推进合作。 三方将在技术与商业化价值链各环节发挥各自优势，实现能力互补。
 
-继与 Volkswagen Group 达成合作后，小鹏在自研图灵 AI 芯片的产业合作方面又迎来了一个重要里程碑。从乘用车领域的智能驾驶和 AI 座舱，到重载运输和具身智能工业作业，小鹏持续拓展其自研 AI 芯片的商业化应用场景。
+中国广州, Dec 31 (Bernama) --
 
-极睿智芯正式亮相，加速拓展端侧 AI 推理领域 作为小鹏旗下负责芯片商业化的业务板块，极睿智芯专注于 AI 大模型的端侧推理，致力于成为全球领先的 AI 推理芯片及解决方案供应商。依托小鹏在芯片研发、软硬件集成及规模化量产方面的技术积累，极睿智芯致力于为全球产业伙伴提供高性能、高能效的端侧 AI 算力及解决方案。
+小鹏集团 (NYSE: XPEV; HKEX: 9868)
 
-随着 AI 走向物理世界，车辆、机器人等智能设备对实时感知、自主决策和精准控制的需求日益增长。这推动大模型推理从云端向端侧转移，而在严格的成本和散热限制下实现高效、可靠的运行，是物理 AI 实现规模化应用的关键。
+极睿智芯正式亮相，加速拓展端侧 AI 推理领域
 
-小鹏图灵 AI 芯片从设计之初便面向端侧 AI 推理需求，是全球首款可同时覆盖 AI 汽车、机器人、飞行汽车三大场景的车规级多用途基座芯片，支持最高 300 亿参数 AI 模型的端侧推理。
+从乘用车到重载装备：小鹏拓展物理 AI 应用边界
 
-自 2025 年第三季度开始量产并搭载于车辆以来，图灵 AI 芯片已应用于智能汽车、人形机器人等多个产品类别，为其在小鹏以外的市场进一步实现商业化奠定了基础。
+重载运输应用：L4 级物理 AI 商业化的优先方向
 
-从乘用车到重载装备：小鹏拓展物理 AI 应用边界 极睿智芯、斯年智驾与均联智行的战略合作，将进一步推动小鹏图灵 AI 芯片在 L4 级重载运输和具身智能工业作业领域的应用。
+整合计算平台、工程技术专长与实际应用场景
 
-重载运输应用：L4 级物理 AI 商业化的优先方向 重载运输和工业作业环境严苛，且需要全天候运行，因此是对自动化和无人化解决方案需求最迫切的领域之一。此类解决方案的价值可通过吨公里成本、装备利用率和能耗等运营指标衡量。
+极睿智芯将提供芯片及计算平台支持，包括软硬件适配、开发环境配置和 AI 模型优化。
 
-三方将根据技术成熟度和商业化潜力确定应用场景优先顺序，分阶段推进合作。
+均联智行将牵头推进产品工程化，涵盖域控制器设计、系统集成、可靠性验证、制造和产品交付。
 
-整合计算平台、工程技术专长与实际应用场景 三方将在技术与商业化价值链各环节发挥各自优势，实现能力互补。 * 极睿智芯将提供芯片及计算平台支持，包括软硬件适配、开发环境配置和 AI 模型优化。 * 均联智行将牵头推进产品工程化，涵盖域控制器设计、系统集成、可靠性验证、制造和产品交付。 * 斯年智驾将推动场景开发和应用集成，牵头开展算法开发、软件部署、测试和客户验证。
+斯年智驾将推动场景开发和应用集成，牵头开展算法开发、软件部署、测试和客户验证。
 
-连接 L4 级自动驾驶运输与具身智能工业作业 本次合作覆盖重载应用的完整作业链条，涵盖自动驾驶运输、高阶高速公路驾驶和具身智能工业作业。
+本次合作覆盖重载应用的完整作业链条，涵盖自动驾驶运输、高阶高速公路驾驶和具身智能工业作业。 三方将共同开发面向干线物流和受控环境的 L4 级自动驾驶解决方案，重点开展多传感器融合、车辆行为预测、运动控制和车队协同。 合作还将拓展至车载设备领域，支持精准对接、自动挂接、锁止、夹持和卸载等具身智能应用。 单颗图灵 AI 芯片有效算力最高可达 750 TOPS，具备车规级可靠性与经过验证的量产能力。其下一代智能计算平台和高性能域控制器将为本次合作提供技术基础。 合作将覆盖系统开发全流程，包括计算架构、算力配置、接口定义、功耗与热管理、可靠性与成本优化。三方将共同定义需求、开发系统架构并开展集成验证。 表示：“随着 AI 与物理世界日益融合，智能终端越来越需要实时处理信息、作出决策并执行任务。小鹏图灵 AI 芯片从设计之初就面向广泛应用场景，长期愿景是推动完全自动驾驶规模化落地。我们希望与更多产业伙伴共享小鹏在端侧 AI 算力和规模化量产方面积累的经验与专业能力，加速物理 AI 在各类工业应用中的普及。” 表示：“重载工业应用是物理 AI 最具商业价值的领域之一。无论是重载运输还是物理交互，我们都尤为重视解决方案在不同作业环境中的适配性和兼容性。 高性能域控制器的联合开发，将进一步推动智能重载装备核心计算平台的国产化。通过深度融合 AI 模型、算力和工程能力，我们希望构建一套技术框架，使其既能支持不同类型的智能设备，又能兼容客户现有的生产系统，并真正融入实际作业流程。” 表示：“先进架构最终需要转化为可量产产品。作为全球汽车制造商的一级供应商，均联智行拥有 20 余年经验，擅长将新架构转化为可靠的量产解决方案。 通过本次合作，我们将把域控制器设计、可靠性测试和制造方面的专业能力融入产品开发早期阶段，助力重载装备计算平台从原型开发走向规模化量产。” 随着自研技术生态日趋成熟，小鹏正向全球产业伙伴开放核心物理 AI 技术。 Volkswagen Group 是首个采用小鹏图灵 AI 芯片和 VLA 2.0 模型的外部合作伙伴，相关技术现已应用于双方联合开发的车型。此次与斯年智驾、均联智行的合作，进一步将图灵 AI 芯片应用拓展至重载运输和工业作业领域。 从乘用车到 L4 级重载应用，小鹏正将其端侧 AI 技术和规模化量产能力拓展至更多行业。未来，小鹏将依托在芯片、AI 模型和智能终端方面的积累，赋能伙伴开发差异化产品，加速物理 AI 规模化落地。 小鹏集团是全球领先的物理 AI 公司，致力于将人工智能带入物理世界，重新定义未来出行与智能生活。通过自主研发，小鹏构建了全栈物理 AI 架构，涵盖图灵 AI 芯片、世界基座模型以及高度集成的软硬件应用。基于统一的技术底座，小鹏集团打造了智能电动汽车、Robotaxi、人形机器人等丰富产品组合，推动物理 AI 的规模化落地。小鹏集团总部位于中国广州，在纽约证券交易所 (NYSE: XPEV) 和香港联合交易所 (HKEX: 9868) 双重主要上市。凭借覆盖研发、制造、销售和服务的全球业务能力，小鹏持续推动技术创新，构建开放的物理 AI 生态，让全球用户的生活更加智能、安全、美好。更多信息，请访问 电子邮箱： 本公告随附的照片可在以下网址获取：
 
-三方将共同开发面向干线物流和受控环境的 L4 级自动驾驶解决方案，重点开展多传感器融合、车辆行为预测、运动控制和车队协同。
-
-合作还将拓展至车载设备领域，支持精准对接、自动挂接、锁止、夹持和卸载等具身智能应用。
-
-基于高性能域控制器打造下一代智能计算平台 单颗图灵 AI 芯片有效算力最高可达 750 TOPS，具备车规级可靠性与经过验证的量产能力。其下一代智能计算平台和高性能域控制器将为本次合作提供技术基础。
-
-合作将覆盖系统开发全流程，包括计算架构、算力配置、接口定义、功耗与热管理、可靠性与成本优化。三方将共同定义需求、开发系统架构并开展集成验证。
-
-极睿智芯负责人易斌 表示：“随着 AI 与物理世界日益融合，智能终端越来越需要实时处理信息、作出决策并执行任务。小鹏图灵 AI 芯片从设计之初就面向广泛应用场景，长期愿景是推动完全自动驾驶规模化落地。我们希望与更多产业伙伴共享小鹏在端侧 AI 算力和规模化量产方面积累的经验与专业能力，加速物理 AI 在各类工业应用中的普及。”
-
-斯年智驾创始人、董事长兼 CEO 何贝 表示：“重载工业应用是物理 AI 最具商业价值的领域之一。无论是重载运输还是物理交互，我们都尤为重视解决方案在不同作业环境中的适配性和兼容性。
-
-高性能域控制器的联合开发，将进一步推动智能重载装备核心计算平台的国产化。通过深度融合 AI 模型、算力和工程能力，我们希望构建一套技术框架，使其既能支持不同类型的智能设备，又能兼容客户现有的生产系统，并真正融入实际作业流程。”
-
-均联智行全球智能出行与具身智能产品线负责人汪浩伟 表示：“先进架构最终需要转化为可量产产品。作为全球汽车制造商的一级供应商，均联智行拥有 20 余年经验，擅长将新架构转化为可靠的量产解决方案。
-
-通过本次合作，我们将把域控制器设计、可靠性测试和制造方面的专业能力融入产品开发早期阶段，助力重载装备计算平台从原型开发走向规模化量产。”
-
-从内部部署到全行业应用：加速图灵 AI 芯片商业化 随着自研技术生态日趋成熟，小鹏正向全球产业伙伴开放核心物理 AI 技术。
-
-Volkswagen Group 是首个采用小鹏图灵 AI 芯片和 VLA 2.0 模型的外部合作伙伴，相关技术现已应用于双方联合开发的车型。此次与斯年智驾、均联智行的合作，进一步将图灵 AI 芯片应用拓展至重载运输和工业作业领域。
-
-从乘用车到 L4 级重载应用，小鹏正将其端侧 AI 技术和规模化量产能力拓展至更多行业。未来，小鹏将依托在芯片、AI 模型和智能终端方面的积累，赋能伙伴开发差异化产品，加速物理 AI 规模化落地。
-
-关于小鹏集团 小鹏集团是全球领先的物理 AI 公司，致力于将人工智能带入物理世界，重新定义未来出行与智能生活。通过自主研发，小鹏构建了全栈物理 AI 架构，涵盖图灵 AI 芯片、世界基座模型以及高度集成的软硬件应用。基于统一的技术底座，小鹏集团打造了智能电动汽车、Robotaxi、人形机器人等丰富产品组合，推动物理 AI 的规模化落地。小鹏集团总部位于中国广州，在纽约证券交易所 (NYSE: XPEV) 和香港联合交易所 (HKEX: 9868) 双重主要上市。凭借覆盖研发、制造、销售和服务的全球业务能力，小鹏持续推动技术创新，构建开放的物理 AI 生态，让全球用户的生活更加智能、安全、美好。更多信息，请访问 https://www.xpeng.com/ 。
-
-电子邮箱： pr@xiaopeng.com
-
-本公告随附的照片可在以下网址获取： https://www.globenewswire.com/NewsRoom/AttachmentNg/a2610987-0a9a-4636-86f6-c03d22c712f0 https://www.globenewswire.com/NewsRoom/AttachmentNg/9502f37f-6e72-4699-b1e5-05fc1bf83441
-
-SOURCE: XPENG --BERNAMA
-
-
----
-### MyOKU Fest登场：巴生巨盟为残障群体搭建展才创业舞台
-
-*2026-12-10 12:14｜BERNAMA*
-
-MyOKU Fest登场：巴生巨盟为残障群体搭
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57d8451a4c3fd8db90a2812e891d67476b1a26a720f6a&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5bacd0d8ce43e152483be5750aaf78bb6b1a272ee1491&q=75"></div>
-
-（吉隆坡10日马新社讯）配合国际残障人士日，巴生巨盟批发城（GM Klang）举办MyOKU Fest 2026，汇集24名残障创业者展示各自的产品与创意，展现他们的多元才能与创业潜力。
-
-这项为期2天的活动是于本月5至6日在GM Klang的文创空间Port Seni举行，由GM Klang、雪州MyOKU企业家合作社及巴生王城市政厅（MBDK）社区发展部联办。
-
-GM Klang总经理陈向慧指出，残障人士不仅是需要社会援助的群体，也是具备创业能力、艺术才华及专业技能的社会一份子。
-
-她说，社会应给予残障人士更多机会，让他们展示本身的作品与能力，从而协助他们拓展市场、建立人脉及发掘发展潜力。
-
-“我们不希望社会仅将残障人士视为接受援助的群体。他们同样是创业者、艺术工作者，也是拥有才华与技能的人才，有自己的产品，也具备持续发展的潜力。
-
-“通过此类举措，GM Klang希望让更多残障人士的才华与产品获得市场关注，同时协助他们拓展人脉与合作网络，为未来的发展开拓更多可能。”
-
-她指出，选择Port Seni作为此次活动的主要场地也别具意义，这个文创空间正是以艺术、文化、社区及本地创业为核心理念而打造。
-
-“Port Seni的设立旨在为人才、创意与社区提供一个展示及交流的平台，让更多社会大众认识他们。
-
-“MyOKU Fest 2026延续了这一理念，让残障人士的创意与创业成果融入一个更具活力、包容性与多元性的社区环境。”
-
-本次活动内容包括残障创业者产品展销、残疾人士乐队特别表演、雪州国家文化与艺术局呈献的文化表演，以及艺术活动和创意工作坊。
-
-其中，“才艺表演舞台”（Pentas Ekspresi Bakat）成为当天的一大亮点，该环节一共有16名参与者登台，通过歌唱、舞蹈及其他创意表演展现才华。
-
-標籤：MyOKU Fest登场：巴生巨盟为残障群体搭建展才创业舞台、news malaysia
+標籤：小鹏集团旗下极睿智芯与斯年智驾、均联智行达成战略合作、加速小鹏图灵 AI 芯片商业化落地、news malaysia
 
 
 ---
@@ -834,13 +792,25 @@ J&T Express 马来西亚首席执行员刘伟盛在开幕仪式上表示，该�
 
 J&T Express 马来西亚表示，吉兰丹转运中心的启用，是公司持续加强全国物流基础设施的一部分，未来将继续配合国内电子商务市场的发展，提升物流服务能力。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/370a56fbff430f09aea4a39f73c88d056a93d0bcbf047-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：J&T Express 吉兰丹转运中心启用 包裹处理能力提升140%、news malaysia
 
 
 ---
 ### 青少年染毒人数微降仍不能松懈 · 禁毒组织：防毒教育应从小扎根
 
-*2026-12-08 18:12｜BERNAMA*
+*2026-12-08 18:12*
+
+|
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div>
+
+党团文告
+
+08/12/2026 06:12 PM
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F269bbbdc86a3d12ab9f9942901ea6d656b17d7f3d055b&q=75"></div>
 
@@ -872,23 +842,77 @@ J&T Express 马来西亚表示，吉兰丹转运中心的启用，是公司持�
 
 本次活动也见证由ChildESG™创办人叶秀菡发起、VIP Media Group开发的大马数码平台ChildESG™首次试点应用，旨在通过人工智能及数码科技连接家庭、学校、企业、政府机构及民间组织，让社会贡献能够被记录、追踪及衡量。
 
-標籤：青少年染毒人数微降仍不能松懈 · 禁毒组织：防毒教育应从小扎根、news malaysia
+KEYWORDS
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/370a56fbff430f09aea4a39f73c88d056a93d0bcbf047-medium?w=1200&ssl=1&quality=75"></div>
+
+<h4><a href="https://bernama.com/man/news.php?id=2654180">尼泊尔山洪：沙老师及消拯员Loe确认罹难</a></h4>
+
+25m ago
+
+<h4><a href="https://bernama.com/man/news.php?id=2654147">美以袭击伊朗多名高官住宅·伊朗发射导弹猛烈反击美以</a></h4>
+
+1h ago
+
+<h4><a href="https://bernama.com/man/news.php?id=2654008">AI发展加剧网络诈骗威胁 · 张念群：跨部门加强打击</a></h4>
+
+18h ago
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+<h4>Maklum Balas Pelanggan 2023</h4>
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/fotoBERNAMA-eng.png?w=1200&ssl=1&quality=75"></div>
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[\[click here\]](https://bernama.com/man/news.php?id=2645532#) helpdesk\[at\]bernama.com
+
+<h4>新闻</h4>
+
+<h4>Microsite</h4>
+
+<h4>其他</h4>
+
+<div align="center"><img src="https://platform-cdn.sharethis.com/img/twitter.svg"></div>
+
+Post
+
+<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_left.svg"></div>
+
+<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_right.svg"></div>
 
 
 ---
 ### 携手UNIMAS办青年理财嘉年华 · 保诚：助年轻人提升理财能力
 
-*2026-11-25 17:56*
+*2026-11-25 17:56｜BERNAMA*
 
-|
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-党团文告
-
-25/11/2026 05:56 PM
+携手UNIMAS办青年理财嘉年华 · 保诚：
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F46657878f37630e42606fa69b76768c06b06b01eec88f&q=75"></div>
 
@@ -920,63 +944,9 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 本次嘉年华由保诚保险与砂拉越马来西亚大学（UNIMAS）联办，并获得瀚亚投资、国民信托基金公司（ASNB）、艾芬银行、砂拉越进步阵线（AZAM），及砂拉越经济发展机构（SEDC）的支持。
 
-KEYWORDS
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/370a56fbff430f09aea4a39f73c88d056a93d0bcbf047-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F170bacfb971eb58568651cf78c5595b46b30dad2f3048-medium&q=75"></div>
-
-<h4><a href="https://bernama.com/man/news.php?id=2652379">亨利吉聂辞砂民进党署理主席职</a></h4>
-
-16h ago
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium&q=75"></div>
-
-<h4><a href="https://bernama.com/man/news.php?id=2652376">帆船藏230公斤疑似可卡因 · 4大马人遭中国执法当局扣留</a></h4>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5574fb99f23ae1234d504f8679ca912b6b30d1bc0a054-medium&q=75"></div>
-
-<h4><a href="https://bernama.com/man/news.php?id=2652365">安华明日入宫觐见元首 · 今晤哈芝芝谈加强合作</a></h4>
-
-15h ago
-
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
-
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
-
-PORTAL KERJAYA BERNAMA
-
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
-
-Close
-
-<h4>Maklum Balas Pelanggan 2023</h4>
-
-Para Pelanggan Yang Dihormati,
-
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
-
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
-
-Maklum balas yang diberikan adalah SULIT.
-
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
-
-Sila klik pautan berikut:
-
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
-
-Malaysian National News Agency
-
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
-
-[\[click here\]](https://bernama.com/man/news.php?id=2639364#) helpdesk\[at\]bernama.com
-
-<h4>新闻</h4>
-
-<h4>Microsite</h4>
-
-<h4>其他</h4>
+標籤：携手UNIMAS办青年理财嘉年华 · 保诚：助年轻人提升理财能力、news malaysia
 
 
 ---
@@ -1016,6 +986,8 @@ NAPIC也强调利用有关数据对比特定地区现有房产库存、新供应
 
 “完善数据整合的目的是让发展商能够根据实际市场需求作出更明智的决定，而非主要依赖假设或个别市场评估。”
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/370a56fbff430f09aea4a39f73c88d056a93d0bcbf047-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：未售房产库存非等同供应过剩·成熟区仍吸引发展商开发住宅、news malaysia
 
 
@@ -1048,13 +1020,23 @@ NAPIC也强调利用有关数据对比特定地区现有房产库存、新供应
 
 国行也劝请民众通过其官方渠道、政府机构、金融机构或支付服务供应商获取最新及可靠资讯，并时刻提防任何诈骗企图。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/370a56fbff430f09aea4a39f73c88d056a93d0bcbf047-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：国行：银行体系稳健存款安全·民众可通过多种渠道办理交易、news malaysia
 
 
 ---
 ### 税局调整预先裁决缴费方式·今起须用虚拟账号付申请费
 
-*2026-12-24 18:22｜BERNAMA*
+*2026-12-24 18:22*
+
+|
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div>
+
+24/12/2026 06:22 PM
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdbf9ed27ff3078f59cfd399117c7a39f5fbf352ae10c2&q=75"></div>
 
@@ -1068,47 +1050,21 @@ NAPIC也强调利用有关数据对比特定地区现有房产库存、新供应
 
 “税收局将向申请人通报所生成的虚拟账号，申请人须使用该账号，以通过网上银行、银行柜台或自动提款机缴费。”
 
-標籤：税局调整预先裁决缴费方式·今起须用虚拟账号付申请费、news malaysia
-
-
----
-### 旺罗斯迪辞去MPUPK特别顾问职
-
-*2026-12-22 18:00*
-
-|
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-22/12/2026 06:00 PM
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd0ba9ab0005e4326a3503077c40c0a1e6b2a059e57360&q=75"></div>
-
-（北根22日马新社讯）彭亨州务大臣拿督斯里旺罗斯迪宣布辞去全国企业家与中小微型企业发展理事会（MPUPK）特别顾问职，即日起生效。
-
-他说，这项决定是在昨晚于首都举行的巫统最高理事会会议后作出的。
-
-“我将辞去MPUPK特别顾问职，即日起生效。我已经签署辞职信。”
-
-他今日出席彭亨东南部人民土地计划（STR）参与者地契移交仪式后，向记者这么说。
-
-旺罗斯迪是于2025年4月11日受委为MPUPK特别顾问。
-
-巫统主席拿督斯里阿末扎希博士昨晚指出，巫统最高理事会会议一致拒绝接受任何内阁职位委任，包括副首相职、部长及副部长，以及任何政治委任职位。
+欲知详情，可浏览 www.hasil.gov.my 。
 
 KEYWORDS
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/370a56fbff430f09aea4a39f73c88d056a93d0bcbf047-medium?w=1200&ssl=1&quality=75"></div>
+
+<h4><a href="https://bernama.com/man/news.php?id=2654180">尼泊尔山洪：沙老师及消拯员Loe确认罹难</a></h4>
+
+25m ago
+
 <h4><a href="https://bernama.com/man/news.php?id=2654147">美以袭击伊朗多名高官住宅·伊朗发射导弹猛烈反击美以</a></h4>
 
-59m ago
+1h ago
 
 <h4><a href="https://bernama.com/man/news.php?id=2654008">AI发展加剧网络诈骗威胁 · 张念群：跨部门加强打击</a></h4>
-
-17h ago
-
-<h4><a href="https://bernama.com/man/news.php?id=2653988">未满16岁禁注册社媒新账号 · 四大平台启动年龄验证机制</a></h4>
 
 18h ago
 
@@ -1138,19 +1094,41 @@ Sila klik pautan berikut:
 
 General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/fotoBERNAMA-eng.png?w=1200&ssl=1&quality=75"></div>
 
 Malaysian National News Agency
 
 Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
 
-[\[click here\]](https://bernama.com/man/news.php?id=2650799#) helpdesk\[at\]bernama.com
+[\[click here\]](https://bernama.com/man/news.php?id=2651662#) helpdesk\[at\]bernama.com
 
 <h4>新闻</h4>
 
 <h4>Microsite</h4>
 
 <h4>其他</h4>
+
+
+---
+### 旺罗斯迪辞去MPUPK特别顾问职
+
+*2026-12-22 18:00｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd0ba9ab0005e4326a3503077c40c0a1e6b2a059e57360&q=75"></div>
+
+（北根22日马新社讯）彭亨州务大臣拿督斯里旺罗斯迪宣布辞去全国企业家与中小微型企业发展理事会（MPUPK）特别顾问职，即日起生效。
+
+他说，这项决定是在昨晚于首都举行的巫统最高理事会会议后作出的。
+
+“我将辞去MPUPK特别顾问职，即日起生效。我已经签署辞职信。”
+
+他今日出席彭亨东南部人民土地计划（STR）参与者地契移交仪式后，向记者这么说。
+
+旺罗斯迪是于2025年4月11日受委为MPUPK特别顾问。
+
+巫统主席拿督斯里阿末扎希博士昨晚指出，巫统最高理事会会议一致拒绝接受任何内阁职位委任，包括副首相职、部长及副部长，以及任何政治委任职位。
+
+標籤：旺罗斯迪辞去MPUPK特别顾问职、news malaysia
 
 
 ---
@@ -1204,6 +1182,8 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 “凭借25年的特百惠业务经验，以及连续13年创下大马最高销售额的纪录，我有信心，这项新商业模式将为各方创造更多机会。”
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/370a56fbff430f09aea4a39f73c88d056a93d0bcbf047-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：特百惠委任唯一经销商续留大马市场、news malaysia
 
 
@@ -1248,15 +1228,23 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 他说，有关法案的修正本质上属于行政与执法层面的调整，并非推介新税或提高税率。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/370a56fbff430f09aea4a39f73c88d056a93d0bcbf047-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚、news malaysia
 
 
 ---
 ### 石油收入占比降至15% · 财政逐步摆脱油价牵动
 
-*2026-12-21 12:53｜BERNAMA*
+*2026-12-21 12:53*
 
-石油收入占比降至15% · 财政逐步摆脱
+|
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div>
+
+21/12/2026 12:53 PM
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb6929ff9a104545b5db4318e625bf6bd67d111a265e9b&q=75"></div>
 
@@ -1292,59 +1280,27 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 政府也将加强债务管理，以及对负债和财政风险的监督，以提升国家财政韧性。
 
-標籤：石油收入占比降至15% · 财政逐步摆脱油价牵动、news malaysia
-
-
----
-### 马银行新加坡网络安全事故·138客户22.7万新元被转走
-
-*2026-12-28 09:47*
-
-|
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-国际
-
-28/12/2026 09:47 AM
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe81c9e2279e4d3b92fe50ea27e3688176b31bfa54a32d&q=75"></div>
-
-取自网络
-
-（吉隆坡28日马新社讯）马银行新加坡网上银行服务发生网络安全事故，约1160名客户受未经授权活动影响，其中138名客户的资金遭未经授权转账，涉及金额达22万7000新元（约72万6600令吉）。
-
-马银行新加坡昨日发文告指出，银行于12月24日发现部分个人客户账户出现异常活动及交易，并立即采取预防措施，暂停Maybank2u SG网上银行服务。
-
-“马来亚银行新加坡正处理一起影响Maybank2u SG网上银行平台的网络安全事件。自2026年12月25日起，该平台访问权限已受到限制。手机银行、银行卡及自动提款机服务仍可使用。”
-
-该银行指出，已与账户受影响的客户取得联系，并将对因这起事件而遭未经授权转账的客户作出赔偿。
-
-该银行补充，在审查其安全保障措施的同时，该银行业与新加坡金融管理局（MAS）、新加坡网络安全局（CSA）及新加坡警方合作调查此事。
-
-马来亚银行新加坡也对所有个人及企业客户的转账限额作出临时调整，以加强各类线上转账的安全保障，包括FAST即时转账、PayNow、电汇、PayNow跨境转账及DuitNow扫码付款服务，同时加强诈骗及安全监控措施。
-
-“客户仍可通过Maybank2u SG手机银行应用程式安全使用银行及支付服务，惟交易限额已作临时调整。扣账卡、信用卡、自动提款机及自助服务终端也维持运作。”
-
-该银行指出，未来数日可能进一步推出额外安全与验证措施，以加强保障，并会尽可能提前通知客户。
-
-“我们理解此次服务中断为客户带来的不便与担忧，并向客户致歉。保障客户资金及资料安全，始终是银行的首要任务。”
-
 KEYWORDS
 
-<h4><a href="https://bernama.com/man/news.php?id=2654147">美以袭击伊朗多名高官住宅·伊朗发射导弹猛烈反击美以</a></h4>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f4b70ab7b02fc1794ff050268ac74e0c6b3704248964a-medium?w=1200&ssl=1&quality=75"></div>
 
-59m ago
+<h4><a href="https://bernama.com/man/news.php?id=2653849">安华与数十万民众迎接2027 · 马来西亚旅游年同步揭幕</a></h4>
 
-<h4><a href="https://bernama.com/man/news.php?id=2654008">AI发展加剧网络诈骗威胁 · 张念群：跨部门加强打击</a></h4>
+14m ago
 
-17h ago
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/444cd77347f82b81c67de0227b55b3676b363644d7995-medium?w=1200&ssl=1&quality=75"></div>
 
-<h4><a href="https://bernama.com/man/news.php?id=2653988">未满16岁禁注册社媒新账号 · 四大平台启动年龄验证机制</a></h4>
+<h4><a href="https://bernama.com/man/news.php?id=2653711">明年聚焦改善民生增收入 · 安华：致力完成体制改革</a></h4>
 
-18h ago
+12m ago
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/icon_video.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/fcc136b919e0faa9caa9ffe476b3ef77696b04a521016-medium?w=1200&ssl=1&quality=75"></div>
+
+<h4><a href="https://bernama.com/man/news.php?id=2653630">未授权网银交易造成资金损失·财长：若系统漏洞用户可获赔【视频】</a></h4>
+
+49m ago
 
 BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
 
@@ -1372,13 +1328,13 @@ Sila klik pautan berikut:
 
 General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/fotoBERNAMA-eng.png?w=1200&ssl=1&quality=75"></div>
 
 Malaysian National News Agency
 
 Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
 
-[\[click here\]](https://bernama.com/man/news.php?id=2652477#) helpdesk\[at\]bernama.com
+[\[click here\]](https://bernama.com/man/news.php?id=2650376#) helpdesk\[at\]bernama.com
 
 <h4>新闻</h4>
 
@@ -1386,13 +1342,45 @@ Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysi
 
 <h4>其他</h4>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ftwitter.svg&q=75"></div>
+<div align="center"><img src="https://platform-cdn.sharethis.com/img/twitter.svg"></div>
 
 Post
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_left.svg&q=75"></div>
+<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_left.svg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_right.svg&q=75"></div>
+<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_right.svg"></div>
+
+
+---
+### 马银行新加坡网络安全事故·138客户22.7万新元被转走
+
+*2026-12-28 09:47｜BERNAMA*
+
+马银行新加坡网络安全事故·138客户22.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe81c9e2279e4d3b92fe50ea27e3688176b31bfa54a32d&q=75"></div>
+
+（吉隆坡28日马新社讯）马银行新加坡网上银行服务发生网络安全事故，约1160名客户受未经授权活动影响，其中138名客户的资金遭未经授权转账，涉及金额达22万7000新元（约72万6600令吉）。
+
+马银行新加坡昨日发文告指出，银行于12月24日发现部分个人客户账户出现异常活动及交易，并立即采取预防措施，暂停Maybank2u SG网上银行服务。
+
+“马来亚银行新加坡正处理一起影响Maybank2u SG网上银行平台的网络安全事件。自2026年12月25日起，该平台访问权限已受到限制。手机银行、银行卡及自动提款机服务仍可使用。”
+
+该银行指出，已与账户受影响的客户取得联系，并将对因这起事件而遭未经授权转账的客户作出赔偿。
+
+该银行补充，在审查其安全保障措施的同时，该银行业与新加坡金融管理局（MAS）、新加坡网络安全局（CSA）及新加坡警方合作调查此事。
+
+马来亚银行新加坡也对所有个人及企业客户的转账限额作出临时调整，以加强各类线上转账的安全保障，包括FAST即时转账、PayNow、电汇、PayNow跨境转账及DuitNow扫码付款服务，同时加强诈骗及安全监控措施。
+
+“客户仍可通过Maybank2u SG手机银行应用程式安全使用银行及支付服务，惟交易限额已作临时调整。扣账卡、信用卡、自动提款机及自助服务终端也维持运作。”
+
+该银行指出，未来数日可能进一步推出额外安全与验证措施，以加强保障，并会尽可能提前通知客户。
+
+“我们理解此次服务中断为客户带来的不便与担忧，并向客户致歉。保障客户资金及资料安全，始终是银行的首要任务。”
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/370a56fbff430f09aea4a39f73c88d056a93d0bcbf047-medium?w=1200&ssl=1&quality=75"></div>
+
+標籤：马银行新加坡网络安全事故·138客户22.7万新元被转走、news malaysia
 
 
 ---
@@ -1421,6 +1409,8 @@ Post
 同时，视频也展现我国与邻国的友好关系，包括黑木山至沙道的新道路通车仪式、第27届马汶年度领袖磋商会、第13届马新领导人非正式峰会，以及我国在国际层面致力于维护和平及人道精神的坚定立场，包括与缅甸总统敏昂莱展开的外交举措。
 
 安华说，马来西亚作为一个拥有主权、独立、坚持原则及具尊严的国家，将不断充满信心地阔步前行，并持续扮演积极角色，为世界塑造一个更公正和更具人道精神的未来。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/370a56fbff430f09aea4a39f73c88d056a93d0bcbf047-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：安华回顾2026年外交成果 · 大马在国际舞台发挥作用、news malaysia
 
@@ -1462,13 +1452,25 @@ Post
 
 较早前，所有被告在抵达法庭范围及庭讯期间，均受到警方的严密控制。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/370a56fbff430f09aea4a39f73c88d056a93d0bcbf047-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓、news malaysia
 
 
 ---
 ### 印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒
 
-*2026-12-14 19:57｜BERNAMA*
+*2026-12-14 19:57*
+
+|
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div>
+
+国际
+
+14/12/2026 07:57 PM
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F34f769992580158f3ad060b9673e83436b1fd9900384f&q=75"></div>
 
@@ -1510,57 +1512,23 @@ Post
 
 苏尤迪说，涉案警员已被安置在特别拘留所等待纪律程序；两个集团的嫌犯则根据印尼毒品法令，面对包括死刑或终身监禁在内的刑罚，另外也可能被控洗黑钱罪名。
 
-標籤：印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒、news malaysia
-
-
----
-### 加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献
-
-*2026-12-14 16:23*
-
-|
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-国际
-
-14/12/2026 04:23 PM
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4&q=75"></div>
-
-（吉隆坡14日马新社讯）首相拿督斯里安华悼念享年88岁的加拿大前总理保罗马丁，缅怀这名坚守原则的政治家，以及在自己身陷囹圄期间一直给予支持的挚友。
-
-安华今天在面子书发文说，他对马丁的逝世深感悲痛，并忆述两人的友谊始于各自担任财政部长时期，从一开始就很投契，对世界理想模样也怀有共同的愿景。
-
-“在我多年的牢狱生涯中，他一直给予坚定的支持，我将永远铭记于心。在我人生最黑暗的时刻，他所展现的友谊与声援，彰显他坚毅的品格和深厚的人道情怀。
-
-“马丁的离世，让我失去了一名挚友，也让世界失去了一名坚守原则的政治家。我谨向他的妻子希拉、马丁的家属，以及加拿大人民，致以最深切的哀悼。”
-
-安华肯定马丁在创立二十国集团（G20）的过程中起到关键作用，也是为全球最贫困国家争取债务减免的坚定倡导者。
-
 KEYWORDS
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4b70ab7b02fc1794ff050268ac74e0c6b3704248964a-medium&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d5b0a4d2bccbd3025ee908311ffb4a315ea955566e8cd-medium?w=1200&ssl=1&quality=75"></div>
 
-<h4><a href="https://bernama.com/man/news.php?id=2653849">安华与数十万民众迎接2027 · 马来西亚旅游年同步揭幕</a></h4>
+<h4><a href="https://bernama.com/man/news.php?id=2653030">前警察总长起诉部落客诽谤案 · 高庭择定明年3月29日下判</a></h4>
 
-50m ago
+11h ago
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F444cd77347f82b81c67de0227b55b3676b363644d7995-medium&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/861a5c27b261182eda3b842639583f4f6b337bb01cf6c-medium?w=1200&ssl=1&quality=75"></div>
 
-<h4><a href="https://bernama.com/man/news.php?id=2653711">明年聚焦改善民生增收入 · 安华：致力完成体制改革</a></h4>
+<h4><a href="https://bernama.com/man/news.php?id=2653009">安华以新气象迈入2027年·续改进不足履行人民委托</a></h4>
 
-48m ago
+12h ago
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Ficon_video.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f4b510b508b1f5cc29f559047ef6d2cd6b336ce831a53-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ffcc136b919e0faa9caa9ffe476b3ef77696b04a521016-medium&q=75"></div>
-
-<h4><a href="https://bernama.com/man/news.php?id=2653630">未授权网银交易造成资金损失·财长：若系统漏洞用户可获赔【视频】</a></h4>
-
-1h ago
+<h4><a href="https://bernama.com/man/news.php?id=2652982">交怡水警起获价值1534万毒品·铁观音茶袋藏306公斤疑似冰毒</a></h4>
 
 BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
 
@@ -1588,19 +1556,47 @@ Sila klik pautan berikut:
 
 General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/fotoBERNAMA-eng.png?w=1200&ssl=1&quality=75"></div>
 
 Malaysian National News Agency
 
 Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
 
-[\[click here\]](https://bernama.com/man/news.php?id=2647927#) helpdesk\[at\]bernama.com
+[\[click here\]](https://bernama.com/man/news.php?id=2648068#) helpdesk\[at\]bernama.com
 
 <h4>新闻</h4>
 
 <h4>Microsite</h4>
 
 <h4>其他</h4>
+
+<div align="center"><img src="https://platform-cdn.sharethis.com/img/twitter.svg"></div>
+
+Post
+
+<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_left.svg"></div>
+
+<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_right.svg"></div>
+
+
+---
+### 加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献
+
+*2026-12-14 16:23｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4&q=75"></div>
+
+（吉隆坡14日马新社讯）首相拿督斯里安华悼念享年88岁的加拿大前总理保罗马丁，缅怀这名坚守原则的政治家，以及在自己身陷囹圄期间一直给予支持的挚友。
+
+安华今天在面子书发文说，他对马丁的逝世深感悲痛，并忆述两人的友谊始于各自担任财政部长时期，从一开始就很投契，对世界理想模样也怀有共同的愿景。
+
+“在我多年的牢狱生涯中，他一直给予坚定的支持，我将永远铭记于心。在我人生最黑暗的时刻，他所展现的友谊与声援，彰显他坚毅的品格和深厚的人道情怀。
+
+“马丁的离世，让我失去了一名挚友，也让世界失去了一名坚守原则的政治家。我谨向他的妻子希拉、马丁的家属，以及加拿大人民，致以最深切的哀悼。”
+
+安华肯定马丁在创立二十国集团（G20）的过程中起到关键作用，也是为全球最贫困国家争取债务减免的坚定倡导者。
+
+標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
 
 
 ---
@@ -1644,15 +1640,15 @@ Holafly B2B 直销销售负责人 Davide Ilardi 表示：“员工因公出国�
 
 本公告所附照片可通过以下链接获取： http://www.globenewswire.com/NewsRoom/AttachmentNg/d354770a-73be-4e46-9f41-59f9e4390a38
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/370a56fbff430f09aea4a39f73c88d056a93d0bcbf047-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：news malaysia
 
 
 ---
 ### 波哥大居民携手为 Ciudad Bolívar 的 200 名儿童带去圣诞欢乐
 
-*2026-12-30 14:59｜BERNAMA*
-
-波哥大居民携手为 Ciudad Bolívar 的 200
+*2026-12-30 14:59*
 
 哥伦比亚波哥大, Dec 30 (Bernama) -- 今年圣诞季，200 多名波哥大居民携手行动，为 Ciudad Bolívar 的 Sierra Morena 社区 200 名儿童和青少年送去圣诞礼物，展现了集体善举如何为当地社区带来积极而深远的影响。
 
@@ -1666,11 +1662,13 @@ Holafly B2B 直销销售负责人 Davide Ilardi 表示：“员工因公出国�
 
 在居民们的共同努力下，最终在 Ciudad Bolívar 的 Fundación Gente 举办了一场节日聚会。除了领取礼物，孩子们还体验了面部彩绘和气球造型，并一起享用了社区午餐。活动还邀请孩子们回顾这一年来那些影响自己生活的善举，进一步弘扬了此次庆祝活动所传递的慷慨与奉献精神。 对 Sierra Morena 的儿童和家庭而言，这场聚会让他们有机会共同庆祝，并感受到整个波哥大社区给予的支持。
 
-“ 我们的承诺不只是进行一次性捐助，更在于探索如何携手合作，满足社区的实际需求，为当地居民的生活带来积极影响。 ” PU Prime 代表 Juan Cálad 表示。
+_“_ _我们的承诺不只是进行一次性捐助，更在于探索如何携手合作，满足社区的实际需求，为当地居民的生活带来积极影响。_ _”_ PU Prime 代表 Juan Cálad 表示。
 
 此次活动的影响也得到 Fundación Gente 的肯定，该基金会强调企业、社会组织与当地居民之间合作的重要性。
 
-“ 对我们基金会和 Sierra Morena 的家庭而言，这一天的意义远不止收到一份礼物；在这里，我们的儿童和青少年感受到整座城市的关注、重视与支持， ” Fundación Gente 总协调人 Zulmy Viviana Martínez 表示。
+_“_ _对我们基金会和_ _Sierra Morena_ _的家庭而言，这一天的意义远不止收到一份礼物；在这里，我们的儿童和青少年感受到整座城市的关注、重视与支持，_ _”_ Fundación Gente 总协调人 Zulmy Viviana Martínez 表示。
+
+不止于圣诞：对哥伦比亚社区的持续承诺
 
 Ciudad Bolívar 的这项活动，是 PU Prime 在哥伦比亚持续开展社会责任工作的延续。2026 年早些时候，公司曾向 Chocó 省的 34 户家庭提供人道主义援助。
 
@@ -1682,7 +1680,11 @@ Ciudad Bolívar 的这项活动，是 PU Prime 在哥伦比亚持续开展社会
 
 PU Prime Dream Fund 于 2026 年启动，是一项长期公益项目，致力于通过教育帮助儿童成长。该项目与值得信赖的非政府组织、教育机构和当地社区组织合作，旨在拓展教育机会、消除学习障碍，并帮助儿童充分发挥自身潜能。Dream Fund 秉持透明、问责和儿童保护原则，体现了 PU Prime 超越交易业务范畴，致力于为其服务的社区带来有意义且持久的改变。
 
+关于 Fundación Gente
+
 Fundación Gente 成立于 2008 年，是一家哥伦比亚非营利基金会，致力于改善弱势群体的生活质量。18 年来，该基金会一直致力于帮助处境困难的个人和家庭，包括儿童、青少年、老年人以及以女性为户主的家庭。通过社会服务、培训和赋能项目，基金会致力于增进福祉、促进社会包容，创造通向美好未来的机会，帮助新一代提升生活质量。
+
+关于 PU Prime
 
 PU Prime 成立于 2015 年，是一家领先的全球金融科技公司，也是值得信赖的差价合约经纪商。目前，公司提供的受监管金融产品涵盖外汇、大宗商品、指数、股票和债券。PU Prime 业务遍及 100 多个国家和地区，应用下载量超过 4,000 万次；公司提供创新的交易平台和整合式跟单交易功能，助力全球交易者满怀信心地实现财务成功。
 
@@ -1690,15 +1692,17 @@ PU Prime 成立于 2015 年，是一家领先的全球金融科技公司，也�
 
 SOURCE: Pacific Union Seychelles Limited
 
-DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
+_ DISCLAIMER: BERNAMA MREM_ _are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article._
 
-標籤：波哥大居民携手为 Ciudad Bolívar 的 200 名儿童带去圣诞欢乐、news malaysia
+--BERNAMA
 
 
 ---
 ### YYForce (NASDAQ：YFOR) 完成高管团队组建，为 2027 年全球扩张蓄势
 
-*2026-12-30 14:57*
+*2026-12-30 14:57｜BERNAMA*
+
+YYForce (NASDAQ：YFOR) 完成高管团队组建
 
 新任首席运营官、首席战略官与首席架构官加入现有管理层，共同执行 2027 增长计划，并推进 YYForce 2030 愿景
 
@@ -1706,45 +1710,33 @@ DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacemen
 
 过去一年，YYForce 系统性地加强了运营、战略、技术、财务和人力资本等领域的管理人才储备，以支持公司从区域领先企业向跨国企业 (MNC) 转型。新组建的高管团队汇聚了企业规模化发展、战略扩张、物理 AI 和云原生架构等领域的专业人才：
 
-* 首席运营官 Robin Leow 博士： 负责运营卓越、服务交付及跨境整合，覆盖 YYForce 的一线劳动力、酒店和设施管理业务组合。 * 首席战略官 Andrew Davison： 负责企业战略、战略合作与市场扩张计划，开拓亚洲、中东及新兴全球市场的新增长渠道。 * 首席架构官 Ren Diao 博士： 负责规划集团统一技术路线图，将机器人中间件、智能体 AI 基础设施与云原生平台整合为一体化 AI 赋能生态系统，涵盖 YY Circle、Yolara AI、24iFM 及机器人即服务 (RaaS) 运营。
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/370a56fbff430f09aea4a39f73c88d056a93d0bcbf047-medium?w=1200&ssl=1&quality=75"></div>
 
-他们将与现有高级管理团队成员——联合创始人兼执行董事 Zhang Fan、首席财务官 Jason Phua Zhi Yong 以及首席人力资源官 Rachel Xu Lin Pu——共同组成一支统一的高管团队，专注于高效执行战略，并推动业务在全球范围内实现规模化发展。
-
-YYForce 董事长兼首席执行官 Mike Fu 表示：“打造真正的全球化跨国企业，首先要汇聚合适的领导者。随着 Robin、Andrew 和 Ren 加入核心领导团队，YYForce 五大支柱全部就位：运营、战略、技术、财务与人才。我们将全力迈入 2027 年，围绕共同使命团结一致：携手共进，砥砺前行，朝着 2030 年愿景迈进，并将 YYForce 打造为领先的 AI 赋能跨国企业。”
-
-进入 2027 年后，新组建的管理团队将重点加快酒店服务机器人的商业化部署，扩大在重点国际市场的 AI 赋能劳动力服务及设施管理业务，并推进 YYForce 所有子公司的技术整合。
-
-关于 YYForce Inc.
-
-YYForce Inc. (NASDAQ: YFOR) 是一家 AI 赋能的劳动力解决方案与综合设施管理服务提供商，业务遍及亚洲及其他地区。公司以“通过 AI、机器人技术及综合劳动力解决方案变革一线工作”为使命，将人员、智能软件与商用机器人整合为一个互联生态。其业务组合涵盖智能劳动力匹配 (YY Circle、Yolara AI)、数字物业管理 (24iFM)，以及服务机器人的部署、租赁与维护，以及人形机器人的研发，服务于酒店、设施管理、零售、物流及其他以一线员工为主导的行业。秉持“开创人与智能技术共同发展的未来工作模式”的愿景，YYForce 帮助企业提升生产力、改善日常体验，并打造更智能、更可持续的员工队伍。
-
-如需了解更多信息，请访问 https://www.yyforce.ai 。
-
-安全港声明
-
-本新闻稿包含《1933 年证券法》（修订版）第 27A 条及《1934 年证券交易法》（修订版）第 21E 条所定义的前瞻性陈述，包括有关公司 2027 年增长计划、国际扩张、技术整合及长期目标的陈述。这些陈述基于当前预期，并受各种风险和不确定性影响，可能导致实际结果与预期存在重大差异，包括公司吸引、整合和留住高管的能力；执行增长和扩张计划的能力；客户需求；竞争；公司的流动性和资本需求；以及公司最新 20-F 表格年度报告“风险因素”部分及其向美国证券交易委员会提交的其他文件中所述的其他风险。除法律要求外，公司无义务更新前瞻性陈述。
-
-投资者关系联系方式
-
-YYForce Inc.
-
-投资者关系部 电子邮箱：ir@yyforce.ai 网站： https://www.yyforce.ai
-
-此公告随附的照片可在以下网址查看： https://www.globenewswire.com/NewsRoom/AttachmentNg/830007bd-e672-41da-b68e-7e49afa1cfee
-
-SOURCE: YYForce Inc. --BERNAMA
+標籤：YYForce (NASDAQ：YFOR) 完成高管团队组建、为 2027 年全球扩张蓄势、news malaysia
 
 
 ---
 ### HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT”亮相 CES 2027
 
-*2026-12-24 10:27｜BERNAMA*
+*2026-12-24 10:27*
 
-HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT
+|
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div>
+
+商讯
+
+24/12/2026 10:27 AM
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/img_825x516_23.jpg?w=1200&ssl=1&quality=75"></div>
 
 拉斯维加斯, Dec 24 (Bernama) -- HKC、KOORUI 和 ANTGAMER 将于 1 月 6 日至 9 日在内华达州拉斯维加斯举办的 CES 2027（2027 年美国拉斯维加斯消费电子展）上，展示面向游戏、娱乐及创意工作领域的全新显示器。HKC 的参展主题“SEE WHAT’S NEXT”（遇见未来）与 CES 2027 的标语“Next Starts Here”（未来由此开始）遥相呼应。
 
 在 30424 号展位，参观者可以体验 HKC 的两项全球首创产品，探索 KOORUI 的显示器产品阵容，并试用 ANTGAMER 最新的电竞显示器。
+
+CES 2027 显示器亮点
 
 HKC 将展示全球首款 83.4 英寸 12K 超宽曲面显示器，带来沉浸式全景观看体验。它还将揭晓全球首款 43.8 英寸 24:9 曲面 Mini LED 显示器，其专为 AI 辅助工作流打造，支持内容创作和办公。
 
@@ -1752,21 +1744,85 @@ KOORUI 将展示一系列游戏显示器，包括一款 27 英寸三模机型。
 
 ANTGAMER 将展示全球首款原生 1000Hz 游戏显示器，使高刷新率游戏在技术层面继续拓展前沿。另外还将推出多款搭载其自研 HMO 技术的机型，实现出众的动态画面流畅度。ANTGAMER 将为每一位电竞玩家带来专业级游戏体验。
 
+全系列规格将于展会现场公布。
+
+期待与您相遇 CES 2027
+
 HKC、KOORUI 和 ANTGAMER 诚邀全球客户、商业合作伙伴、媒体代表和行业专业人士莅临联合展位，体验最新显示技术，探索合作机遇。
 
 日期： 2027 年 1 月 6 日至 9 日 场地： Las Vegas Convention Center (LVCC), South Hall 1 展位： 30424 地址： 3150 Paradise Road, Las Vegas, NV 89109, USA
+
+关于 HKC
 
 HKC 是一家显示技术公司，专注于显示器及其他显示产品的研发与制造。通过持续的研究和产品创新，HKC 为全球客户和合作伙伴提供高品质视觉体验，并创造长期价值。
 
 除同名品牌外，HKC 还运营两个专业显示器品牌。消费品牌 KOORUI 提供一系列面向游戏、工作和娱乐的显示器产品。电竞品牌 ANTGAMER 专注于面向竞技游戏的高刷新率显示器。
 
-网站： www.hkcglobal.net/ koorui.com/ www.antgamer.net/
-
 此公告随附的照片可在以下网址查看： https://www.globenewswire.com/NewsRoom/AttachmentNg/5aad454e-1668-42fa-8a00-05ecf2f2fbfd
 
 SOURCE: HKC Corporation Limited
 
-標籤：HKC、news malaysia
+--BERNAMA
+
+KEYWORDS
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/444cd77347f82b81c67de0227b55b3676b363644d7995-medium?w=1200&ssl=1&quality=75"></div>
+
+<h4><a href="https://bernama.com/man/news.php?id=2653711">明年聚焦改善民生增收入 · 安华：致力完成体制改革</a></h4>
+
+3h ago
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/fcc136b919e0faa9caa9ffe476b3ef77696b04a521016-medium?w=1200&ssl=1&quality=75"></div>
+
+<h4><a href="https://bernama.com/man/news.php?id=2653630">未授权网银交易造成资金损失·财长：若系统漏洞用户可获赔</a></h4>
+
+5h ago
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/db753d872fc79b2f0c3aa50c8b4d75086b36080b640f3-medium?w=1200&ssl=1&quality=75"></div>
+
+<h4><a href="https://bernama.com/man/news.php?id=2653621">房地部拨款6600万加强道路照明</a></h4>
+
+6h ago
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+<h4>Maklum Balas Pelanggan 2023</h4>
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/fotoBERNAMA-eng.png?w=1200&ssl=1&quality=75"></div>
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[\[click here\]](https://bernama.com/man/news.php?id=2651468#) helpdesk\[at\]bernama.com
+
+<h4>新闻</h4>
+
+<h4>Microsite</h4>
+
+<h4>其他</h4>
 
 
 ---
@@ -1800,15 +1856,21 @@ SOURCE: Pacific Union Seychelles Limited
 
 DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/370a56fbff430f09aea4a39f73c88d056a93d0bcbf047-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”、树立移动交易新标杆、news malaysia
 
 
 ---
 ### YYForce (NASDAQ: YFOR) 任命 Ren Diao 博士为首席架构官，全面加速集团 AI 转型
 
-*2026-12-23 14:14｜BERNAMA*
+*2026-12-23 14:14*
 
-YYForce (NASDAQ: YFOR) 任命 Ren Diao 博士为
+商讯
+
+23/12/2026 02:14 PM
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/img_825x516_23.jpg?w=1200&ssl=1&quality=75"></div>
 
 这位前 QuikBot 联合创始人、剑桥大学校友将掌舵 YYForce 技术架构，统筹整合集团物理 AI、机器人中间件及智能体 AI 基础设施
 
@@ -1826,11 +1888,19 @@ YYForce 首席架构官 Ren Diao 博士表示：“YYForce 已在亚洲及中东
 
 在 YYForce，Diao 博士将负责集团核心平台的架构整合，涵盖 YY Circle、Yolara AI、24iFM 以及机器人即服务 (RaaS) 业务。他还将建立标准化、合规级 AI 基础设施，以支持不断扩展的企业部署。
 
+关于 YYForce Inc.
+
 YYForce Inc. (NASDAQ: YFOR) 是一家 AI 赋能的劳动力解决方案与综合设施管理服务提供商，业务遍及亚洲及其他地区。公司以“通过 AI、机器人技术及综合劳动力解决方案变革一线工作”为使命，将人员、智能软件与商用机器人整合为一个互联生态。其业务组合涵盖智能劳动力匹配 (YY Circle、Yolara AI)、数字物业管理 (24iFM)，以及服务机器人的部署、租赁与维护，以及人形机器人的研发，服务于酒店、设施管理、零售、物流及其他以一线员工为主导的行业。秉持“开创人与智能技术共同发展的未来工作模式”的愿景，YYForce 帮助企业提升生产力、改善日常体验，并打造更智能、更可持续的员工队伍。
 
 如需了解更多信息，请访问 https://www.yyforce.ai 。
 
+安全港声明
+
 本新闻稿包含《1933 年证券法》（修订版）第 27A 条及《1934 年证券交易法》（修订版）第 21E 条所定义的前瞻性陈述，包括关于公司技术路线图、AI 集成计划及未来增长的陈述。这些陈述基于当前预期，并受各种风险和不确定性影响，可能导致实际结果与预期存在重大差异，包括公司整合其技术平台与机器人业务的能力；技术研发的成本、进度与成败；高管团队过渡与人才留任；网络安全与数据保护要求；对第三方硬件、软件及云服务提供商的依赖；客户对 AI 赋能服务的采纳率；以及公司最新 20-F 表格年度报告“风险因素”(Risk Factors) 部分及其向美国证券交易委员会提交的其他文件中所述的其他风险。文中提及的第三方公司、组织及奖项仅供参考，并不代表相关方提供背书或存在合作关系。除法律要求外，公司无义务更新前瞻性陈述。
+
+投资者关系联系方式
+
+YYForce Inc.
 
 投资者关系部 电子邮箱：ir@yyforce.ai 网站： https://www.yyforce.ai
 
@@ -1838,7 +1908,7 @@ YYForce Inc. (NASDAQ: YFOR) 是一家 AI 赋能的劳动力解决方案与综合
 
 SOURCE: YYForce Inc.
 
-標籤：全面加速集团 AI 转型、news malaysia
+--BERNAMA
 
 
 ---

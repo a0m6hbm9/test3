@@ -190,22 +190,6 @@ Another man is in hospital in a serious condition, while a woman suffered injuri
 
 
 ---
-### New video games and industry trends to watch in 2027
-
-*2026-12-30 02:56*
-
-Video games in 2027: Resident Evil Veronica, God of War Laufey and Fable among ones to watch.
-
-
----
-### VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027
-
-*2026-12-29 01:44*
-
-Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.
-
-
----
 ### Download now
 
 *2025-04-30 14:04*

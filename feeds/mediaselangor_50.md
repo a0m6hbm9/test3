@@ -1,8 +1,112 @@
+### 淡边5排屋深夜失火 13居民惊险逃过一劫
+
+*2027-01-02 03:23｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/9a19da52a6aca08a601dfc4d6d9540cd.jpg?w=800&ssl=1&quality=75"></div>
+
+（芙蓉2日讯）森美兰州淡边昨晚发生火灾，哥里查花园路（Jalan Taman Kelicap）5间单层排屋遭大火吞噬，屋内13名居民经历惊魂一夜，所幸无人受伤。
+
+淡边警区主任阿米鲁丁沙里曼警监今日发文告指出，警方于昨晚11时30分接获有关火灾的投报。
+
+他说，5间排屋在火灾中受到不同程度的破坏，损毁程度介于15%至80%，所幸没有接获任何伤亡报告。
+
+他指出，淡边消拯局共派出14名消拯员，并在哥打消拯局支援下展开灭火行动，最终在约40分钟内成功控制火势。
+
+基于安全考量，警方已劝请所有受影响居民暂时不要返回屋内，并先到亲友住处暂住，直至相关检查工作完成为止。
+
+目前，火灾起因及财物损失总额仍在调查中。
+
+標籤：淡边警区、火灾
+
+
+---
+### 尼泊尔山洪：沙老师及消拯员Loe确认罹难
+
+*2027-01-02 03:11｜马新社*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/4efee0586b66327157cc3cf0dc9ebe35.jpg?w=800&ssl=1&quality=75"></div>
+
+（吉隆坡2日讯）去年8月在 尼泊尔山洪 灾难中失踪的54名大马人当中，一名马来西亚公民沙布丁曼又称沙老师（Cikgu Shah），经脱氧核糖核酸（DNA）比对后证实已罹难。
+
+马来西亚希望家属团结组织（MASFIH）发言人玛尼瓦南医生指出，沙布丁的友人，即高级消防官莫哈末法克鲁慕尼尔（外号Loe）也证实罹难。两人的身份今日在家属同意下公开，以避免外界揣测。
+
+他在文告说，外交部昨日已联络两名罹难者的家属，通知DNA比对结果；初步消息显示，两人的遗体相信已安葬在尼泊尔奇特旺县（Chitwan）。
+
+他说，MASFIH目前正等待外交部及马来西亚驻加德满都大使馆提供进一步消息，包括挖掘遗体、处理、移交及运返我国等事宜，预计在新年公共假期及周末结束后的星期一取得相关消息。
+
+“我们敦促当局继续与尼泊尔有关单位协调，以确保两人的遗体能够有序、庄重且妥善地运返我国。”
+
+玛尼瓦南指出，两名死者当时参与由Dream Tibet Travel & Tour公司安排的9人旅游团，另配有一名当地导游。沙布丁与法克鲁慕尼尔所乘坐的吉普车当时位于车队前方，最后一次出现在夏布鲁贝西（Syabrubesi）至蒂穆雷（Timure）之间的路线。
+
+他向两名死者家属，包括他们的妻子致以哀悼，并呼吁公众尊重家属隐私，勿传播未经证实的消息，同时强调MASFIH将继续为其他仍在等待消息的受害者家属争取权益。
+
+据报道，法克鲁慕尼尔的40岁妻子哈妮奥斯曼证实丈夫已罹难，其遗体运返我国预计需时7至14天。
+
+標籤：尼泊尔、山洪、失踪、大马人
+
+
+---
+### 尼克依祖丁：数据中心不仅是投资 也带动就业与技能发展
+
+*2027-01-02 03:00｜Adam Azman*
+
+雪州政府认为，有必要提升民众对数据中心产业的认识，让公众全面了解这项产业带来的经济效益、就业机会及技能培训发展，而非仅关注投资金额。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/d71ead793ad406bc3a573b7ef63e8e20.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e49c4e2e9d2948f16fe3c2f841254678.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/e515a0b9094629d03ee9948aa506e55f.jpg?w=800&ssl=1&quality=75"></div>
+
+（莎阿南2日讯）民众对数据中心产业的认识有必要进一步提升，以全面了解这项产业带来的经济效益、就业机会及技能培训发展，而非仅关注投资金额。
+
+雪州投资机构（Invest Selangor）工业与生态系统发展部高级总监尼克依祖丁指出，目前社会大众接收到的信息，主要集中在数据中心产业带来的投资额，但实际上，这项产业应从更多层面进行全面评估。
+
+他说，政府及相关单位有必要向公众解释数据中心产业的整体效益，包括投资如何带动周边商业活动及教育发展。
+
+“从社会层面来看，我认为民众对数据中心产业优势的认识仍有进一步提升的空间。
+
+“我们必须作出更全面的说明，不只是关注投资额，而是要了解这项投资究竟能为我们带来什么。”
+
+他日前在2026年雪州地方政府大会一场题为“数据中心需求与能源使用：盟友还是对手？”的分享会上，这么指出。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/cf74aac8914b3001ae18f01ded64b301.png?w=800&ssl=1&quality=75"></div>
+
+尼克依祖丁说，数据中心产业的发展也为教育机构，尤其是开办人工智能（AI）相关课程的大学，创造合作空间，确保本地劳动力掌握产业所需技能。
+
+他说，这类合作有助年轻人掌握劳动力市场日益需要的AI技能，提升就业竞争力，甚至争取国际就业机会。
+
+他以谷歌于11月4日宣布，将在2027年至2028年期间向马来西亚投资150亿美元（约611亿令吉）为例，指出有关投资涵盖数码基础设施扩建、数据中心发展，以及清洁能源和水资源管理计划。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2abe91f9d090d841ce9cb4fc30fdccd3.jpg?w=800&ssl=1&quality=75"></div>
+
+他说，这项投资除了涉及基础设施建设，也包括与国家能源公司（TNB）合作开发新的可再生能源项目，以及谷歌与联邦政府合作，在森美兰州波德申建设水厂，以进一步推动可再生能源发展。
+
+至于雪州政府方面，雪州大臣拿督斯里阿米鲁丁在2027年雪州财政预算案中宣布 推出“全民AI” （AI Untuk Rakyat）计划，预计将有5万名雪州居民受惠。
+
+尼克依祖丁指出，这项计划对年轻人尤其重要，有助他们掌握AI技能，为未来就业市场做好准备。
+
+他说，数据中心投资的效益不应只以金钱及经济回报衡量，也必须考虑其对商业发展、教育及人才培育所带来的长远影响。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/12/6046e070a589fe550cdddf0b4a5747be.jpg?w=800&ssl=1&quality=75"></div>
+
+此前，首相拿督斯里安华指出，全球科技公司谷歌（Google LLC）决定向马来西亚投资150亿美元，反映外国投资者对我国和平稳定的环境，以及国家能源公司（TNB）可持续供应能源的能力充满信心。
+
+安华说，谷歌高层在敲定这项策略性投资前与他会面时，亲自表达了上述看法。
+
+另一方面，阿米鲁丁在提呈2027年雪州财政预算案时指出，雪州将让5万名居民 免费使用谷歌Gemini 人工智能应用程式一年，同时提供线上及实体培训课程。
+
+他说，州政府拨款1200万令吉落实这项计划，并与雪州技术技能中心（STDC）及谷歌合作推行。
+
+標籤：数据中心
+
+
+---
 ### 全国主要大道今早交通顺畅 明料现返城车潮
 
 *2027-01-02 02:46｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F04%2Ffc957a43c4be29d4a6ef2f966f86d8f5.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/04/fc957a43c4be29d4a6ef2f966f86d8f5.jpg?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡2日讯）全国主要大道今早交通顺畅，惟随着学校假期结束，预计明日将迎来返城车潮，交通流量料明显增加。
 
@@ -24,7 +128,7 @@
 
 *2027-01-02 02:34｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2Fda3f604c8e64e6c571987085af99aa71.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/da3f604c8e64e6c571987085af99aa71.webp?w=800&ssl=1&quality=75"></div>
 
 （莎阿南2日讯）去年在尼泊尔洪灾中失踪的44岁马来西亚二级高级消防员莫哈末法克鲁，如今寻获遗体。
 
@@ -54,9 +158,9 @@
 
 *2027-01-02 02:19｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2F5a0edacf040364be319379bfda788686.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/5a0edacf040364be319379bfda788686.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2Fdd6821e383a0f281a97a1626967c7e52.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/dd6821e383a0f281a97a1626967c7e52.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南2日讯）巴生的雪兰莪精明巴士（Bas Smart Selangor）服务进一步升级，今年起在KLG 01（巴生）路线投入2辆电动巴士，推动公共交通朝向更现代化、舒适及环保的方向发展。
 
@@ -86,7 +190,7 @@
 
 *2027-01-02 02:05｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F6c21054f31046fc83f92a29c58840f46.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/6c21054f31046fc83f92a29c58840f46.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南1日讯）雪兰莪州政府将在2027年重点推动技能发展及技职教育与培训（TVET），以扩大就业机会、提升人民经济能力，并协助民众获得优质工作及更稳定的收入。
 
@@ -98,7 +202,7 @@
 
 他说，州政府也将加强针对性援助措施，通过可持续的经济赋能方式，协助低收入家庭及弱势群体改善生活。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2Fd04ca65bcce2fda82a3ae4b2cc9bf4d8.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/d04ca65bcce2fda82a3ae4b2cc9bf4d8.webp?w=800&ssl=1&quality=75"></div>
 
 同时，雪州政府将进一步加强与私人界及教育机构的策略合作，为人民创造更多就业机会。
 
@@ -116,11 +220,11 @@
 
 *2027-01-02 02:00｜刘淑美*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2F7d2bee38f0f93f08b33182164cba8dd6.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/7d2bee38f0f93f08b33182164cba8dd6.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2F3760f4e976e06e36c498638247343454.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2Fce953b52bd6843bb6c0155248b8c43d4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/ce953b52bd6843bb6c0155248b8c43d4.jpg?w=800&ssl=1&quality=75"></div>
 
 （仁嘉隆2日讯）一笔一画勾勒祥羊，一点一墨寄托新春祝福！百名来自不同年龄层的艺友齐聚佛光山东禅寺，以画笔描绘生肖羊，在挥毫创作中迎接2027丁未羊年，展现对绘画艺术的热忱，也为传统中华文化注入新活力。
 
@@ -128,7 +232,7 @@
 
 参与者年龄层广泛，最年长者为76岁的郑素明，最年轻者则是年仅12岁的谢芷欣，年龄相差64岁，展现艺术不分年龄，也体现不同世代透过艺术交流，共同传承中华文化的精神。参与者大部分来自墨典文化中心的学员。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2Fba6dc0bd49562b2c82c4264547299c1b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/ba6dc0bd49562b2c82c4264547299c1b.jpg?w=800&ssl=1&quality=75"></div>
 
 来自巴生的郑素明接受媒体访问时坦言，自己是在退休后，约60多岁才开始接触绘画，后来因兴趣加入墨典文化中心，进而学习水墨画，至今已有约7至8年。
 
@@ -136,13 +240,13 @@
 
 “为了参与这次活动，我们也提早开始练习，希望能够呈现出最好的作品。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2Fb84fd256ac6afd96c991d0ada9ab6d57.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/b84fd256ac6afd96c991d0ada9ab6d57.jpg?w=800&ssl=1&quality=75"></div>
 
 年仅12岁的谢芷欣已有3年书法经验，适逢自己也是生肖属羊的“羊宝宝”，她认为能够与大家一起参与如此大型的巨幅长卷创作，是一次难得且有趣的体验。她今天主要负责以楷书书写。
 
 “我希望未来有机会参与更多这类活动，父母也非常支持我参加这次活动。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2Fccf1e23e3f1424ccce405a5282cbdba2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/ccf1e23e3f1424ccce405a5282cbdba2.jpg?w=800&ssl=1&quality=75"></div>
 
 32岁的叶宝雁已有多年书法学习经验，当天负责书写“羊名天下”中的香港影帝周润发名字部分。
 
@@ -152,7 +256,7 @@
 
 “如今越来越少人接触这类传统文化活动，因此能够每年举办这样的活动并不容易。我很开心能在农历新年前夕与大家一起创作，感受浓浓的新年气氛。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2Faf43b71b3bf712fcb001a2838c5f14a4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/af43b71b3bf712fcb001a2838c5f14a4.jpg?w=800&ssl=1&quality=75"></div>
 
 另一方面，49岁的张佩君分享，自己过去几年主要负责书写一个大字，今年则进一步挑战绘画生肖羊及象征丰收的葡萄，逐步从书法跨足绘画。
 
@@ -168,9 +272,9 @@
 
 *2027-01-02 01:56｜马新社-新华社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2Fa9afc5a94312e6a4aa136e37817001fe.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/a9afc5a94312e6a4aa136e37817001fe.webp?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2Ffad9e06508e8fe241fbf3769eccf2f47.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/fad9e06508e8fe241fbf3769eccf2f47.jpg?w=800&ssl=1&quality=75"></div>
 
 （华盛顿1日讯）美国《纽约时报》援引两名伊朗官员和一名革命卫队成员消息报道称，美以对伊朗袭击目标包括第一副总统穆罕默德礼萨阿雷夫、议长卡利巴夫以及司法总监和内政部长等高官的住宅。
 
@@ -204,7 +308,7 @@
 
 *2027-01-02 01:46｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2F5af36608c298b4ca5e8edbfca5702981.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/5af36608c298b4ca5e8edbfca5702981.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南2日讯）随着新生报读人数增加，峇玲珑打昔克苏玛国中（SMK Bandar Tasik Kesuma）将在2027年新学年增设2个中一班级，使总数从去年的12班增至14班，以容纳683名学生。
 
@@ -214,7 +318,7 @@
 
 “增设教学设施是解决学生人数过度拥挤的措施之一，同时确保学生拥有更适合及舒适的学习环境。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2Fbf215249effdbf383cbec7a97c0918fc.jpg&q=30"></div><p align="center"><em>Pendaftaran murid meningkat, SMK Bandar Tasik Kesuma tambah kelas</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/bf215249effdbf383cbec7a97c0918fc.jpg?w=800&ssl=1&quality=30"></div><p align="center"><em>Pendaftaran murid meningkat, SMK Bandar Tasik Kesuma tambah kelas</em></p>
 
 不过，该局解释，兴建新课室需要一定时间，包括前期准备及施工程序，因此有关设施仍须按照规划逐步完成。
 
@@ -236,7 +340,7 @@
 
 *2027-01-02 01:35｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2F874787ea26098f72a873b5bbd4c804a3.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/874787ea26098f72a873b5bbd4c804a3.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南2日讯）一辆载有26名游客的旅游巴士，昨日在峇冬加里通往云顶高原的路段，疑煞车系统出现故障而失控冲出道路，酿成1死24伤惨剧。
 
@@ -250,7 +354,7 @@
 
 他指出，另一名乘客及巴士司机则没有受伤。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2F8fb8031ca09b8add78e2eb111e9c3c75.jpg&q=75"></div><p align="center"><em>Masalah brek dipercayai punca nahas bas di Genting Highlands</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/8fb8031ca09b8add78e2eb111e9c3c75.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Masalah brek dipercayai punca nahas bas di Genting Highlands</em></p>
 
 根据《每日新闻》报道，警方目前援引1987年陆路交通法令第41（1）条文调查此案。
 
@@ -268,7 +372,7 @@
 
 雪州地方政府改革建议必须经过全面审视，尤其需要考量地方政府的工作负担及人力资源能力，确保公共服务能够更有效地落实。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc9751c74ea6ccb5e24e381e29f60fb69.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/c9751c74ea6ccb5e24e381e29f60fb69.jpg?w=800&ssl=1&quality=75"></div>
 
 （雪邦2日讯）雪兰莪州地方政府改革建议必须经过全面审视，尤其需要考量地方政府的工作负担及人力资源能力，确保公共服务能够更有效地落实。
 
@@ -282,7 +386,7 @@
 
 她日前在雪邦市议会举行的记者会上，这么表示。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F4118e2f3a532134b4f0312134727c4e5.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/4118e2f3a532134b4f0312134727c4e5.jpg?w=800&ssl=1&quality=75"></div>
 
 阿妮指出，随着发展迅速及人口增加，地方政府面对的管理工作日益繁重，除了服务需求增加，涉及地方问题的投诉也持续上升，但现有编制人数却没有相应增加。
 
@@ -310,7 +414,7 @@
 
 *2027-01-02 01:10｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F420d949456963ebc4cf0cad59000cc21.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/420d949456963ebc4cf0cad59000cc21.webp?w=800&ssl=1&quality=75"></div>
 
 （甲抛峇底2日讯）一名21岁女子本周四晚在槟城嘉年华游乐场乘坐“挑战者”（Challenger）游乐设施时，突然心脏病发作，不幸当场毙命。
 
@@ -330,13 +434,13 @@
 
 *2027-01-02 01:00｜Afeeqa Afeera Abdul Rasol*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3f9ca198503e0f7a7ae677bbceb5c2ef.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/3f9ca198503e0f7a7ae677bbceb5c2ef.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F6d293caafeabbf18f658f1dff15c7285.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/6d293caafeabbf18f658f1dff15c7285.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F6946850fc70ae6dcce973d446abe5b66.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/6946850fc70ae6dcce973d446abe5b66.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fcefcfd3c94f74c67959b21b290587ce8.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/cefcfd3c94f74c67959b21b290587ce8.jpg?w=800&ssl=1&quality=75"></div>
 
 自2021年严重水灾发生后，雪兰莪州逐步扩大防洪管理策略，除了推动大型防洪工程，也更加重视地方层面的水灾缓解措施。
 
@@ -352,7 +456,7 @@
 
 为应对东北季候风，雪州水利灌溉局也在2026年曾发生水灾的7个县属，鉴定出65个高风险地点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe5ea1ded254c743258a848058d9b4147.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e5ea1ded254c743258a848058d9b4147.jpg?w=800&ssl=1&quality=75"></div>
 
 甘榜马来梳邦 （Kampung Melayu Subang）近年来 多次发生闪电水灾 ，尤其是去年12月初的水灾，居民形容这是他们在当地居住18年来最严重的一次。
 
@@ -362,7 +466,7 @@
 
 除了暴雨及河水泛滥，靠近机场的一座桥梁高度过低，也被鉴定为影响柏兰巴斯河（Sungai Pelempas）水流的重要因素，导致河水无法顺畅排出，甚至倒流至住宅区。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F3815f42fc76ffe462e0a24ade8511f3f.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/3815f42fc76ffe462e0a24ade8511f3f.jpg?w=800&ssl=1&quality=75"></div>
 
 为解决有关问题，当局已落实或计划采取多项紧急措施：
 
@@ -374,7 +478,7 @@
 
 至于长期解决方案，则包括耗资4亿8100万令吉的白沙罗河防洪计划（RTB Sungai Damansara），预计于2031年竣工。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F161e29b2aee14d9f446d66d0f5303481.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/161e29b2aee14d9f446d66d0f5303481.webp?w=800&ssl=1&quality=75"></div>
 
 斯里太子园、巴当爪哇（Padang Jawa）、兰花园（Taman Rashna）、哥本路及武吉加埔（Bukit Kapar），都是水灾高风险地区。
 
@@ -388,7 +492,7 @@
 
 水利灌溉局也在当地9个地区落实防洪缓解措施，包括维修排水系统、操作水泵及修复蓄水池。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Ff36656fccb940263bb4ce2e9c6caf7b4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/f36656fccb940263bb4ce2e9c6caf7b4.jpg?w=800&ssl=1&quality=75"></div>
 
 11月25日，武吉章刚（Bukit Changgang）发生水灾，主要原因是 暴雨与大潮同时出现 ，导致冷岳河水位上涨、河水泛滥，河堤遭侵蚀并出现决口。
 
@@ -410,7 +514,7 @@
 
 实体障碍： 排水沟堵塞、桥梁高度不足、蓄水池淤浅及河堤损坏，影响水流畅通。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fa1a4977bc13dcdeb1ae55ef8bfb5f947.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/a1a4977bc13dcdeb1ae55ef8bfb5f947.jpg?w=800&ssl=1&quality=75"></div>
 
 中央政府通过2027年 财政预算案 ，拨出1亿令吉用于水灾管理，并鉴定56项防洪缓解及防洪工程，以便逐步落实。
 
@@ -424,7 +528,7 @@ JPS将根据各地区的优先程度，决定需要采取行动的地点；地�
 
 此外，州政府也加强应对大潮的准备工作，包括准备沙袋、土工袋、机械及移动水泵。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F935c8e28d117bca0975e9681ed91289b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/935c8e28d117bca0975e9681ed91289b.jpg?w=800&ssl=1&quality=75"></div>
 
 紧急防洪缓解工程（Quick Win） 州政府采取紧急防洪缓解策略，让地方水患问题能够尽快获得处理，而不必完全依赖大型防洪工程竣工后才能解决。
 
@@ -434,7 +538,7 @@ JPS将根据各地区的优先程度，决定需要采取行动的地点；地�
 
 基础设施行政议员依兹汉哈欣于12月13日指出，早前获批的紧急防洪缓解工程，已有 超过70%完成 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fd55878758151786a20f0e2bb8047a6e6.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/d55878758151786a20f0e2bb8047a6e6.jpg?w=800&ssl=1&quality=75"></div>
 
 除了提升防洪基础设施，州政府也关注灾民在疏散及灾后复原期间的生活需求，通过现金援助减轻受灾家庭的经济负担。
 
@@ -442,7 +546,7 @@ JPS将根据各地区的优先程度，决定需要采取行动的地点；地�
 
 此外，州政府于2026年11月宣布，为遭遇长期水灾及严重财物损失的家庭提供2500令吉特别额外现金援助，惟申请者须符合相关资格条件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F6a9ca52f3de82595fe3e0bc58ead7eb4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/6a9ca52f3de82595fe3e0bc58ead7eb4.jpg?w=800&ssl=1&quality=75"></div>
 
 阿米鲁丁指出，州政府推动的地方防洪缓解措施，已协助部分过去经常发生水灾的地区，将水灾影响减少多达60%，包括巴当爪哇、Taman Melawis、Jalan Paip及斯里慕达花园。
 
@@ -460,11 +564,11 @@ JPS将根据各地区的优先程度，决定需要采取行动的地点；地�
 
 *2027-01-02 00:00｜刘淑美*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2Ff5df71361de5af7ed43e1a4437b9ef44.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/f5df71361de5af7ed43e1a4437b9ef44.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2F3760f4e976e06e36c498638247343454.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/3760f4e976e06e36c498638247343454.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2F9ed58765271ce03290fd6941fd8cbdc4.jpg&q=65"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/9ed58765271ce03290fd6941fd8cbdc4.jpg?w=800&ssl=1&quality=70"></div>
 
 （仁嘉隆2日讯）110名艺友携手完成一幅长达2027尺的生肖羊主题巨幅长卷，作品将在农历新年期间移至佛光山东禅寺室内展出，并展示一整年，让访客近距离欣赏众人精心创作的艺术成果。
 
@@ -474,7 +578,7 @@ JPS将根据各地区的优先程度，决定需要采取行动的地点；地�
 
 “我们希望透过这样的活动，让大家感受中华文化的魅力，也借着新年的到来，以艺术创作迎接新春。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2F22c66ca7998e7f3be6c76b7908d2c9aa.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/22c66ca7998e7f3be6c76b7908d2c9aa.jpg?w=800&ssl=1&quality=75"></div>
 
 她指出，这幅生肖羊巨幅长卷完成后，将如同往年创作的生肖马巨幅一样，安排在东禅寺室内空间展出。
 
@@ -490,7 +594,7 @@ JPS将根据各地区的优先程度，决定需要采取行动的地点；地�
 
 *2027-01-01 12:32｜马新社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2Fe976fb0b22473355f311a30808afca72.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/e976fb0b22473355f311a30808afca72.jpg?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡1日马新社讯）去年8月在 尼泊尔山洪灾难 中失踪的 54名大马人 当中，其中两人在事故发生129天后通过脱氧核糖核酸（DNA）比对而确认身份。
 
@@ -522,15 +626,15 @@ JPS将根据各地区的优先程度，决定需要采取行动的地点；地�
 
 *2027-01-01 12:00｜Suhaila Shahrul Annuar*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F90c9cfcffe9f8207a45d77945a54c4f6.webp&q=40"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/90c9cfcffe9f8207a45d77945a54c4f6.webp?w=800&ssl=1&quality=60"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2Fc1e0c0b4d8c9b841cf6b5090e3622787.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/c1e0c0b4d8c9b841cf6b5090e3622787.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南28日讯）尽管季候风期间天气不稳定，降雨及水灾风险增加，雪州多家旅游住宿业者表示，相关因素目前未对住宿需求造成明显影响，预订情况依然理想，部分住宿单位的订单更已排至明年初。
 
 包括度假木屋、度假村及民宿在内的各类住宿设施，尤其在周末、公共假期及学校假期期间，持续获得游客青睐。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F0590c31190d67d9838af34157548967f.webp&q=35"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0590c31190d67d9838af34157548967f.webp?w=800&ssl=1&quality=55"></div>
 
 位于龙邦的The Nahara度假屋助理经理艾娜艾兹丽娜指出，迄今为止，天气因素并未对度假村的住宿需求造成显著影响。
 
@@ -548,7 +652,7 @@ JPS将根据各地区的优先程度，决定需要采取行动的地点；地�
 
 她说，每间住宿单位每晚征收5令吉的永续费，也会在顾客预订时事先告知，目前游客普遍能够接受。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa814eb9af40cd867493d907125f689e0.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a814eb9af40cd867493d907125f689e0.webp?w=800&ssl=1&quality=75"></div>
 
 另一方面，位于沙白安南的Laman Bendang民宿业主莫哈末舒益指出，尽管天气变化不定，民宿周末预订依然畅旺，顾客通常会提前5至6个月预订。
 
@@ -562,7 +666,7 @@ JPS将根据各地区的优先程度，决定需要采取行动的地点；地�
 
 他说，只有一至两间住宿单位的小型民宿业者，在财务能力及收入方面与大型度假村或拥有更多住宿单位的经营者存在差异，不应一律采用相同收费标准。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F011b5fc38285f5a4327dac654c669406.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/011b5fc38285f5a4327dac654c669406.jpg?w=800&ssl=1&quality=75"></div>
 
 此外，位于丹绒士拔甘榜拉当峇都（Kampung Ladang Batu）的Tapakku民宿经理诺丽莎指出，该民宿截至今年12月31日的住宿单位已经全部订满，主要受惠于年终、学校假期及公共假期带动的需求。
 
@@ -582,7 +686,7 @@ JPS将根据各地区的优先程度，决定需要采取行动的地点；地�
 
 *2027-01-01 11:47｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2F95a94e7a408dc7bc966e1e76c1feb45f.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/95a94e7a408dc7bc966e1e76c1feb45f.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南1日讯）警方配合2027年新年庆祝活动展开取缔酒驾行动，在巴生一带逮捕4名涉嫌酒后驾驶的男女，当中包括3男1女，年龄介于26岁至50岁。
 
@@ -602,11 +706,11 @@ JPS将根据各地区的优先程度，决定需要采取行动的地点；地�
 
 *2027-01-01 11:33｜Hafiz Othman*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fa83c0632423e904b47cb853631ac0ce1.jpg&q=65"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/a83c0632423e904b47cb853631ac0ce1.jpg?w=800&ssl=1&quality=65"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F78c54cffae2c9dbe1f0be753184111fd.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/78c54cffae2c9dbe1f0be753184111fd.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc10b226f78f740de08562dc98b0dfc54.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/c10b226f78f740de08562dc98b0dfc54.jpg?w=800&ssl=1&quality=75"></div>
 
 2026年，雪州各地举办了许多活动，从官方仪式、社区计划，到文化庆典及日常生活中的点滴，每一场活动都承载着不同意义。
 
@@ -628,9 +732,9 @@ JPS将根据各地区的优先程度，决定需要采取行动的地点；地�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2F9ed58765271ce03290fd6941fd8cbdc4.jpg&q=65"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2Fc5f69aeb1667f053eadbd00c3ab10a5b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/c5f69aeb1667f053eadbd00c3ab10a5b.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2Ff5df71361de5af7ed43e1a4437b9ef44.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/f5df71361de5af7ed43e1a4437b9ef44.jpg?w=800&ssl=1&quality=75"></div>
 
 （仁嘉隆1日讯）110名艺友齐聚佛光山东禅寺，耗时逾6小时挥毫创作，以传统书画艺术结合生肖文化，完成一幅长达2027尺、以羊为主题的巨幅长卷，携手迎接2027丁未羊年的到来。
 
@@ -640,7 +744,7 @@ JPS将根据各地区的优先程度，决定需要采取行动的地点；地�
 
 他说，整幅长卷共设有24个创作主题，由24个小组分别负责，各组艺友通过不同构思与艺术表现手法，为生肖羊赋予丰富的文化意境。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2F9dcd90cee15412f56caa66c802ed7957.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/9dcd90cee15412f56caa66c802ed7957.jpg?w=800&ssl=1&quality=75"></div>
 
 他指出，各主题也涵盖我国著名地标、象征物及动物等元素，其中“羊名天下”是长卷中别具人文意义的创作专题。
 
@@ -654,7 +758,7 @@ JPS将根据各地区的优先程度，决定需要采取行动的地点；地�
 
 他表示，这幅长达2027尺的巨幅羊年长卷，不仅是大型集体艺术创作，也象征百位艺友通过笔墨凝聚情谊，并以艺术传承中华文化的共同心愿。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2F105fa212156ca35fc793ff001da751db.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/105fa212156ca35fc793ff001da751db.jpg?w=800&ssl=1&quality=75"></div>
 
 24主题各展创意 祥羊融入山水花果与人文景致
 
@@ -676,7 +780,7 @@ JPS将根据各地区的优先程度，决定需要采取行动的地点；地�
 
 *2027-01-01 11:03｜马新社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F07%2Ff76149575ec991914737f2a8ebb6a12e.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/07/f76149575ec991914737f2a8ebb6a12e.jpg?w=800&ssl=1&quality=75"></div>
 
 （古来1日讯）通讯部今年将与通讯及多媒体委员会（MCMC）继续加大力度，应对网络诈骗威胁。
 
@@ -714,11 +818,11 @@ JPS将根据各地区的优先程度，决定需要采取行动的地点；地�
 
 （莎阿南2日讯）尽管减少化学物质及农药使用的绿色农业概念已经倡导数十年，但距离真正大规模落实，仍有相当长的一段路。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F02%2F48adef899a159616913e3cfd012f2b5a.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/02/48adef899a159616913e3cfd012f2b5a.webp?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F7f90accd325cf9cf081ae7e50b9b7c72.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/7f90accd325cf9cf081ae7e50b9b7c72.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F08%2F83b646f15295378cde6709b11aa01655.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/08/83b646f15295378cde6709b11aa01655.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南1日讯）尽管减少化学物质及农药使用的绿色农业概念已经倡导数十年，但距离真正大规模落实，仍有相当长的一段路。
 
@@ -732,7 +836,7 @@ JPS将根据各地区的优先程度，决定需要采取行动的地点；地�
 
 所谓规模经济，简单而言，就是当企业或生产单位大量生产商品时，每单位产品的平均生产成本会随着产量扩大而降低。换言之，生产规模越大，整体营运的成本效益通常也越高。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2Fd62c00c1ac13210459c441ba74028669.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/d62c00c1ac13210459c441ba74028669.jpg?w=800&ssl=1&quality=75"></div>
 
 然而，在绿色农业概念不断受到倡导的同时，农业生产对合成肥料及农药的依赖仍相当明显，尤其是叶菜类及果菜类的种植。
 
@@ -750,7 +854,7 @@ JPS将根据各地区的优先程度，决定需要采取行动的地点；地�
 
 阿里亚斯接受《雪兰莪媒体》访问时说：“目前的意识仍不足以形成庞大且稳定的市场需求。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2Febe616b494e067cbf683af07f4bc2e9b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/ebe616b494e067cbf683af07f4bc2e9b.jpg?w=800&ssl=1&quality=75"></div>
 
 事实上，他认为，如果能够真正落实绿色农业理念，生产成本有望降低约30%，尤其是在生产达到规模经济后，节省成本的效果会更加明显。
 
@@ -778,7 +882,7 @@ JPS将根据各地区的优先程度，决定需要采取行动的地点；地�
 
 *2027-01-01 10:26｜马新社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F03%2F78383ee3702ec46703be7715ee409e83.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/03/78383ee3702ec46703be7715ee409e83.jpg?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡1日讯）国内贸易及生活成本部及旗下的国民企业有限公司（PERNAS）将继续发掘各经济领域的商机，以进一步推动大马特许经营企业进军国际市场。
 
@@ -820,7 +924,7 @@ Little Caliphs于2003年投入营运，目前在全马拥有537家分行，并�
 
 *2027-01-01 10:13｜马新社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2Fa490150fe9ddb63a2aafb005823b9051.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/a490150fe9ddb63a2aafb005823b9051.jpg?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡1日讯）脸书、Instagram、优管及TikTok从今日起分阶段落实 多层年龄验证机制 （MLAV），确保在马来西亚只有年满16岁者，获准注册或拥有自己的社交媒体账号。
 
@@ -870,11 +974,11 @@ MCMC也提到，年龄验证措施是通过儿童保护守则（CPC）全面提�
 
 *2027-01-01 09:59｜Amirahwani Rahimi*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F01%2F9f63da0c0fb017b443d9dd57c03c132b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/01/9f63da0c0fb017b443d9dd57c03c132b.jpg?w=800&ssl=1&quality=70"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fddccb621659fe252a93803aad2855136.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/ddccb621659fe252a93803aad2855136.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fcfa515274a0dcc5638b0d626800adfbd.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/cfa515274a0dcc5638b0d626800adfbd.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南1日讯）大学毕业不一定只能找工作，也可以自己创业，甚至为他人创造就业机会！马来西亚博特拉大学（UPM）积极培养具备农业知识、专业技能及创业精神的年轻人才，鼓励大学生从求职者转型为就业机会创造者。
 
@@ -886,7 +990,7 @@ MCMC也提到，年龄验证措施是通过儿童保护守则（CPC）全面提�
 
 她早前接受《雪兰莪媒体》时事访谈节目访问时，如是指出。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Faaea8ed8143d0c64e858124a0fbaad58.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/aaea8ed8143d0c64e858124a0fbaad58.jpg?w=800&ssl=1&quality=75"></div>
 
 为了实现上述目标，博大通过“活实验室”（Living Lab）概念，为学生提供实际参与农业活动的学习环境。
 
@@ -910,7 +1014,7 @@ MCMC也提到，年龄验证措施是通过儿童保护守则（CPC）全面提�
 
 因此，她认为年轻人投身农业，不仅能为自己开拓事业，也能为国家粮食安全作出贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F6548c5d023dfa100aadd8adda892ebb4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/6548c5d023dfa100aadd8adda892ebb4.jpg?w=800&ssl=1&quality=75"></div>
 
 博大农业科学教育学士课程学生莱拉图阿克马，便是大学生创业的成功例子。
 
@@ -944,7 +1048,7 @@ MCMC也提到，年龄验证措施是通过儿童保护守则（CPC）全面提�
 
 *2027-01-01 09:55｜马新社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F01%2F99365e1ecbaa2e1dc611197a310ed5c9.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/01/99365e1ecbaa2e1dc611197a310ed5c9.jpg?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡1日讯）涉嫌收受走私集团贿赂的 2名皇家空军军官 ，即日起延扣5天至下周二以协助调查。
 
@@ -978,7 +1082,7 @@ MCMC也提到，年龄验证措施是通过儿童保护守则（CPC）全面提�
 
 *2027-01-01 09:39｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2Fd49590b25df6740c32644589b4e7b995.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/d49590b25df6740c32644589b4e7b995.jpg?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡1日讯）配合2027年新年庆祝活动，阿南弗拉（Alam Flora Sdn Bhd）在吉隆坡、布城及彭亨州主要庆祝地点展开通宵清理行动，截至今早共收集约9吨固体废料。
 
@@ -1012,11 +1116,11 @@ MCMC也提到，年龄验证措施是通过儿童保护守则（CPC）全面提�
 
 *2027-01-01 09:07｜Aida Nyan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F467abd9acb9fa17949dd80a40d9260cf.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/467abd9acb9fa17949dd80a40d9260cf.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Fa8e1c079d68ef212fd615b41123644a1.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/a8e1c079d68ef212fd615b41123644a1.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F8f4897ea345158184db6bd3ae20e3d57.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/8f4897ea345158184db6bd3ae20e3d57.png?w=800&ssl=1&quality=75"></div>
 
 （莎阿南1日讯）迎接新一年，辅导员提醒民众，不要再拿自己的生活与他人的成就比较，而应专注于个人成长，按照自己的步伐迈向目标。
 
@@ -1028,7 +1132,7 @@ MCMC也提到，年龄验证措施是通过儿童保护守则（CPC）全面提�
 
 “我们应该按照自己的步伐走人生道路，学习感恩，而不是总觉得别人比自己成功。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F6b8b02b430efb433acdc665c59a79f2f.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/6b8b02b430efb433acdc665c59a79f2f.jpg?w=800&ssl=1&quality=75"></div>
 
 努鲁苏海达指出，社交媒体上的分享通常只呈现一个人生活中美好的一面，例如找到新工作、结婚、买房或出国旅游。
 
@@ -1042,7 +1146,7 @@ MCMC也提到，年龄验证措施是通过儿童保护守则（CPC）全面提�
 
 “我们可以选择接触有益及带来启发的内容，这也有助于支持情绪及心理健康。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F743e4a74adf52970b66143aacb406f8b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/743e4a74adf52970b66143aacb406f8b.jpg?w=800&ssl=1&quality=75"></div>
 
 谈及迎接新年时重新调整情绪（emotional reset）的重要性，她指出，这有助于人们放下过去一年累积的情绪负担，以更好的状态开启人生新阶段。
 
@@ -1056,7 +1160,7 @@ MCMC也提到，年龄验证措施是通过儿童保护守则（CPC）全面提�
 
 此外，面对错误或失败时，也不应不断责备自己，而应借此反思，从中找出值得学习的地方，以及未来可以采取哪些行动改善情况。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2F253eec182423a7bae6c386b5a1654834.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/253eec182423a7bae6c386b5a1654834.png?w=800&ssl=1&quality=75"></div>
 
 在制定新年目标方面，努鲁苏海达指出，许多人在初期无法坚持目标，主要是过度依赖一时的情绪与热情，却缺乏建立新习惯所需的纪律及持续性。
 
@@ -1068,7 +1172,7 @@ MCMC也提到，年龄验证措施是通过儿童保护守则（CPC）全面提�
 
 她强调，个人成长不应只根据最终结果来判断成功或失败，而应更加重视实现目标过程中的努力及坚持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fc72fc90da55dff9099597b17dded2252.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/c72fc90da55dff9099597b17dded2252.png?w=800&ssl=1&quality=75"></div>
 
 另一方面，她也建议民众通过一些简单的日常习惯，照顾情绪健康及心理状态，避免过度疲劳，甚至出现身心耗竭（burnout）。
 
@@ -1090,9 +1194,9 @@ MCMC也提到，年龄验证措施是通过儿童保护守则（CPC）全面提�
 
 *2027-01-01 08:36｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2F8fb8031ca09b8add78e2eb111e9c3c75.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/8fb8031ca09b8add78e2eb111e9c3c75.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2F874787ea26098f72a873b5bbd4c804a3.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/874787ea26098f72a873b5bbd4c804a3.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南1日讯）一辆旅游巴士今日在巴冬加里-云顶高原的道路失控翻覆，一名印尼籍女乘客被抛出车外，当场死亡。
 
@@ -1134,69 +1238,11 @@ MCMC也提到，年龄验证措施是通过儿童保护守则（CPC）全面提�
 
 
 ---
-### 确保游客分布更均衡 旅游部推广非传统热门目的地
-
-*2027-01-01 08:15｜马新社*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F10%2F03904cae8a6fc4b10ea5dc9c7abbb278.jpg&q=75"></div>
-
-（雪邦1日讯）旅游、艺术及文化部副秘书长（旅游）蔡春华说，为确保全国各地的游客分布更均衡，大马旅游促进局正加紧宣传吉隆坡、槟城、马六甲及浮罗交怡以外的旅游目的地。
-
-他今日出席大马旅游促进局配合2027年元旦在全国同步举办的国际游客迎宾活动后对马新社说，这方面的举措包括在全国12个选定地点举办国际游客迎宾活动，以介绍沙巴、砂拉越、东海岸及柔佛等地的各类旅游景点。
-
-今日在全国同步举行的迎宾活动，标志着2026至2027年大马旅游年宣传活动迈入第二年，主场活动在吉隆坡国际机场第一航站举行，蔡春华则是在隆机场第二航站出席活动。
-
-大马旅游促进局指出，配合这项元旦迎宾活动，隆机场第二航站迎来29趟载有4640名乘客的国际航班。
-
-蔡春华说，该局也鼓励善用包机特别奖掖，方便国际游客直飞选定的旅游目的地，无需仅依赖隆机场第一及第二航站入境我国。
-
-该局也推出2027年活动日历，汇集全国逾300项涵盖艺术、文化、文物及旅游的项目与活动，包括缤纷大马、Rain Rave水上音乐节、大马文化节及浮罗交怡国际海事及航空展（LIMA）。
-
-蔡春华对我国2027年旅游业前景感到乐观，并指出政府持续支持及拨款推动2026至2027年大马旅游年，让大马旅游促进局得以继续在国际上展开宣传。
-
-他补充，连续两年举办大马旅游年，让我国有机会进一步向国际社会展示丰富的文化遗产、独特的美食及多元化的旅游产品。
-
-標籤：旅游、游客、旅游局
-
-
----
-### 大马迎来独立70周年 安华吁各族团结一心
-
-*2027-01-01 08:06｜马新社*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2F7dd48395541d56a0b15554a45976f08f.jpg&q=75"></div>
-
-（吉隆坡1日讯）配合我国今年迎来独立70周年，首相拿督斯里安华呼吁国人在迈入2027年之际，团结一致、巩固共识及齐心协力。
-
-安华今日在官方脸书发布视频说，当代人肩负着重任，以便为后代留下一个更美好的国家。
-
-“今天，我们怀着新的决心与希望迈入2027年，挚爱的祖国也即将迎来独立70周年。
-
-“70年来，我们共同奋斗、不惧牺牲、团结一心。如今，我们肩负着为下一代留下一个更美好马来西亚的重任。”
-
-安华也在视频中回顾我国独立的历史性时刻，并强调当年不同种族及宗教信仰的人民团结一心。
-
-“1957年8月31日，在这个意义非凡的日子，祖国迎来新的曙光。人民从乡村、内陆、城市及小镇成群结队而来。
-
-“他们来自不同种族，信奉不同宗教，却步伐一致的走向吉隆坡默迪卡体育场。正是这一代人，在仍动荡不安的年代，建构我们挚爱的国家。”
-
-他也谈及对下一代的愿景，以及必须继续坚守的团结精神。
-
-“我们的下一代将朝气蓬勃、学识渊博，而我们也将在历史长河中满怀美好与自豪，因为云彩绚丽，彩虹更为壮阔，我们自身的面貌与内在品格，构筑民族生存与独立的根基，且始终乐于学习、理解，并努力共同生活。”
-
-安华在视频献词的结尾，呼吁全民继续挺身捍卫国家团结。
-
-“因此，各位同胞和大马之子，奋起吧！团结一致、巩固共识、齐心协力。我们只有一个祖国，那就是马来西亚。”
-
-標籤：安华、2027年、元旦、独立
-
-
----
 ### 巴生蒲种商家违反价格及磅秤法 执法人员开5张罚单
 
 *2027-01-01 09:27｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2Fa7ddd2c09c926f49947e4002139fe664.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/a7ddd2c09c926f49947e4002139fe664.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南1日讯）雪兰莪州国内贸易及生活成本部（内贸部）执法人员昨日在巴生及蒲种一带检查商铺的标价及秤后，针对商家违反价格管制及磅秤相关法令的行为，开出5张罚单。
 
@@ -1248,7 +1294,7 @@ MCMC也提到，年龄验证措施是通过儿童保护守则（CPC）全面提�
 
 雪兰莪州政府将在全面审阅煤炭山废料转能源厂（WTE）计划的完整环境影响评估报告后，才决定是否批准有关发展项目。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2F9a8f99784ea15509e95e14cbf7053de0.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/9a8f99784ea15509e95e14cbf7053de0.png?w=800&ssl=1&quality=75"></div>
 
 （莎阿南1日讯）雪兰莪州政府将在全面审阅煤炭山废料转能源厂（WTE）计划的完整环境影响评估（EIA）报告后，才决定是否批准有关发展项目。
 
@@ -1288,9 +1334,9 @@ MCMC也提到，年龄验证措施是通过儿童保护守则（CPC）全面提�
 
 配合2027年新年庆祝活动，雪州“我们的雪州嘉年华”从昨日开始一连举行4天，为民众带来适合全家参与的活动，包括宗教、健身、健康检查及美食体验。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2F2e58c4882502e3f66fc9a312f6b5a8dd.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/2e58c4882502e3f66fc9a312f6b5a8dd.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2F0b027c799855198a26522e81ab0469b1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/0b027c799855198a26522e81ab0469b1.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2Fcf228facfb5102f07c4a1a00a493f5a7.jpg&q=70"></div>
 
@@ -1324,13 +1370,13 @@ MCMC也提到，年龄验证措施是通过儿童保护守则（CPC）全面提�
 
 *2027-01-01 04:18｜Adam Azman*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F76de28fa5391def54088441087b6311e.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/76de28fa5391def54088441087b6311e.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F46af793f7ede33d7b6914899e573e373.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/46af793f7ede33d7b6914899e573e373.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd3306502b0feb9fa7b44484c4ac499a6.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/d3306502b0feb9fa7b44484c4ac499a6.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff5905212554d5aa4220193622155ec2c.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f5905212554d5aa4220193622155ec2c.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南1日讯）拥有逾40年历史的莎阿南地标建筑钟楼（Menara Jam）即将迎来新面貌！
 
@@ -1344,7 +1390,7 @@ MCMC也提到，年龄验证措施是通过儿童保护守则（CPC）全面提�
 
 她是于上个月在莎阿南市政厅会展中心举行的雪兰莪地方政府大会上致词时，如是指出。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2f852aaca41f6e497ad83b5b9c46a5c1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2f852aaca41f6e497ad83b5b9c46a5c1.jpg?w=800&ssl=1&quality=75"></div>
 
 阿妮扎透露，目前改造工程已完成约95%，若工程顺利竣工，预计可于2027年2月正式开放。
 
@@ -1358,7 +1404,7 @@ MCMC也提到，年龄验证措施是通过儿童保护守则（CPC）全面提�
 
 她强调，实现永续发展目标不能单靠地方政府努力，更需要社区居民积极参与及配合。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F10%2F380bd4fefba92c9203ad5c6c1655680b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/10/380bd4fefba92c9203ad5c6c1655680b.jpg?w=800&ssl=1&quality=75"></div>
 
 阿妮扎指出，设立永续发展目标中心，也是莎阿南市政厅推动永续发展理念走入社区的重要举措之一。
 
@@ -1380,7 +1426,7 @@ MCMC也提到，年龄验证措施是通过儿童保护守则（CPC）全面提�
 
 *2027-01-01 03:57｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F7c3a60642e4c4729a10a2661d19b9f79.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/7c3a60642e4c4729a10a2661d19b9f79.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南1日讯）雪兰莪州务大臣拿督斯里阿米鲁丁指出，尽管2026年国际局势动荡，霍尔木兹海峡危机推高全球油价，相关影响也波及雪州，但州政府仍持续推动经济发展，并加强人民福利保障。
 
@@ -1418,7 +1464,7 @@ MCMC也提到，年龄验证措施是通过儿童保护守则（CPC）全面提�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2Fcf228facfb5102f07c4a1a00a493f5a7.jpg&q=70"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2F63f1e07291ba6bce18e13e494a35ca7a.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/63f1e07291ba6bce18e13e494a35ca7a.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南1日讯）首相拿督斯里安华已向雪兰莪州苏丹沙拉夫丁提呈新任雪州大臣人选，等待殿下御准。
 
@@ -1454,9 +1500,9 @@ MCMC也提到，年龄验证措施是通过儿童保护守则（CPC）全面提�
 
 *2027-01-01 02:00｜Nadhirah Fattah*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F8918e871738e2d6546727b969aca9d2f.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/8918e871738e2d6546727b969aca9d2f.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F50134bc9cc4fcc7f93958b3a8d9700d9.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/50134bc9cc4fcc7f93958b3a8d9700d9.jpg?w=800&ssl=1&quality=75"></div>
 
 （沙白安南1日讯）根据水利灌溉局（JPS）的记录，沙白安南县在2026年没有被列为水灾热点的地区。
 
@@ -1470,7 +1516,7 @@ MCMC也提到，年龄验证措施是通过儿童保护守则（CPC）全面提�
 
 他接受《雪州媒体》访问时指出，其中一项工程是耗资170万令吉，在23里（Batu 23）展开海堤加固工程，以解决当地过去经常面对的海水倒灌问题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7e36c99400f255babca4199860b9307a.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/7e36c99400f255babca4199860b9307a.jpg?w=800&ssl=1&quality=75"></div>
 
 有关海堤加固工程已于2026年5月竣工，并在同年11月的大涨潮期间，成功阻挡海水溢入。
 
@@ -1510,7 +1556,7 @@ MCMC也提到，年龄验证措施是通过儿童保护守则（CPC）全面提�
 
 雪州精明巴士（Bas Smart Selangor）乘客从今日起，必须使用NINE应用程式扫描二维码，以通过“扫码乘车”（Scan To Ride，STR）服务记录行程及支付车资。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fwp-content%2Fuploads%2F2020%2F06%2FCovid-19-Selangor-Pelitup-Muka.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/selangorkini.my/wp-content/uploads/2020/06/Covid-19-Selangor-Pelitup-Muka.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南1日讯）雪兰莪州精明巴士（Bas Smart Selangor）乘客从今日起，必须使用NINE应用程式扫描二维码，以通过“扫码乘车”（Scan To Ride，STR）服务记录行程及支付车资。
 
@@ -1542,11 +1588,11 @@ NINE应用程式可通过谷歌Play Store、华为AppGallery及Apple App Store�
 
 *2027-01-01 00:22｜Yasmin Ramlan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fc3500825183d3c04f974b0911755dd93.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/c3500825183d3c04f974b0911755dd93.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F4d57303c5a51acaa212fe7c07b191d34.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/4d57303c5a51acaa212fe7c07b191d34.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F095ff35277722adc3b5882add0afeade.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/095ff35277722adc3b5882add0afeade.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南1日讯）雪兰莪州的经济表现截至今年底亮眼，不仅财政收入超越既定目标、投资势头持续强劲，更通过总额达33亿令吉的2027年财政预算案，为下一阶段的经济扩张做好准备。
 
@@ -1558,7 +1604,7 @@ NINE应用程式可通过谷歌Play Store、华为AppGallery及Apple App Store�
 
 雪州也录得4亿2240万令吉的财政盈余，储备金亦增至51亿2100万令吉，反映雪州拥有稳健的财政状况及审慎的财务管理。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F24985295ccda19db432a00a07afaba59.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/24985295ccda19db432a00a07afaba59.jpg?w=800&ssl=1&quality=75"></div>
 
 此外，雪州2026年对 国家国内生产总值 （GDP）的贡献预计将达到4890亿令吉，高于2025年的4601亿令吉；雪州在2025年占全国GDP的26.5%。
 
@@ -1570,7 +1616,7 @@ NINE应用程式可通过谷歌Play Store、华为AppGallery及Apple App Store�
 
 与此同时，半导体、 航空航天 、先进制造业及移动出行领域，也继续被列为雪州的战略投资重点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F8abc248a39ac2cc8aa74af6a38726c1e.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/8abc248a39ac2cc8aa74af6a38726c1e.jpg?w=800&ssl=1&quality=75"></div>
 
 雪州之所以取得亮眼表现，部分归功于投资者对高附加值服务业及数码产业的兴趣日益浓厚，包括数据分析、云端运算、网络安全、金融科技及物联网（IoT）等领域。
 
@@ -1582,7 +1628,7 @@ NINE应用程式可通过谷歌Play Store、华为AppGallery及Apple App Store�
 
 根据大马投资发展局（MIDA）的数据，2021年至2026年6月期间，雪州获批的制造业投资计划中，近88%已进入落实阶段。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F101039f2dc430547164b9c9dcfc58ca3.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/101039f2dc430547164b9c9dcfc58ca3.jpg?w=800&ssl=1&quality=75"></div>
 
 雪州 积极拓展国际商业网络 的努力，也体现在2026年10月14日至17日于吉隆坡会议中心（KLCC）举行的 第10届雪州国际商务峰会 （SIBS）上。
 
@@ -1594,7 +1640,7 @@ NINE应用程式可通过谷歌Play Store、华为AppGallery及Apple App Store�
 
 雪州也首次通过国际商业峰会@东盟系列（SIBS@ASEAN），将SIBS带往印尼万隆，进一步 扩大区域市场布局 ，以加强贸易联系、促进商业合作，并开拓更广泛的东盟投资机会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fae0eee18e664ea726fbecf35b9f2fd03.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/ae0eee18e664ea726fbecf35b9f2fd03.jpg?w=800&ssl=1&quality=75"></div>
 
 2026年期间，雪州领导层也前往多个国家展开贸易访问，包括美国、法国、新加坡及印尼，以扩大雪州的国际商业网络、探索新的投资机会，并加强与主要市场的贸易关系。
 
@@ -1611,122 +1657,6 @@ NINE应用程式可通过谷歌Play Store、华为AppGallery及Apple App Store�
 为实现上述目标，雪州将着重强化关键领域，包括电气与电子业（E&E）、航空航天、汽车制造业、数码经济及创意产业，同时创造更多高收入就业机会，并为本地企业开拓更多商机。
 
 標籤：RS-2、投资表现、雪州大臣、阿米鲁丁、2027年雪州财政预算案
-
-
----
-### 雪州狂扫194金创历史双冠王！ 2026马运会及马残运会称霸
-
-*2026-12-31 11:58｜FUAD HADINATA YAACOB*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F97b74cc818b705d98f9e314fcc9bbabd.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F3475929fb3949222881a8c0d7bf5b7e0.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F50ceb0b09b11d9d8ae6f80cb0ede10a6.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2Feeb0de9f51613c8e22afbaac397fefd0.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F2b5f46ac62859eac3af1b06cd0e70193.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F78f3e2112598c1928aada8931ad5d7a8.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F9dcf44fe9b81fd336a434d4a585c4145.png&q=75"></div><p align="center"><em>Sukma 2026</em></p>
-
-（莎阿南1日讯）雪兰莪州在2026年马来西亚运动会（SUKMA）及马来西亚残疾人运动会（Para SUKMA）创下历史，首次在同一届赛事中，双双夺得全场总冠军，写下雪州体育发展新里程碑！
-
-这项成就意义非凡，不仅让雪州结束长达10年的大马运动会冠军荒，更在全球经济充满挑战的情况下，成功肩负东道主重任，圆满举办两项全国体育盛会。
-
-从一度建议展延赛事，到最终以超越目标的金牌成绩称霸赛场，雪州在2026年交出亮眼成绩单。
-
-2024年7月18日，马运会最高委员会正式确认，由雪州承办2026年马运会。这也是雪州继1998年后，时隔28年再次成为东道主。
-
-第22届马运会于2026年8月15日至24日举行，而马残运会则于9月5日至10日举行。
-
-本届赛事的一大特色，是将开幕典礼移师莎阿南独立广场，以开放式形式举行，让民众也能参与盛会，共同感受体育赛事的热闹气氛。
-
-大马运动会闭幕典礼则在莎阿南第14区Aneka Walk举行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F5d04cca9930ad5220cd29c88c3d0f629.jpg&q=75"></div>
-
-2026年4月20日，雪州苏丹沙拉夫丁殿下鉴于西亚危机、当前经济形势及高昂的办赛成本，曾建议展延大马运动会。
-
-不过，殿下于4月23日接见首相拿督斯里安华后，御准赛事继续举行，但强调必须秉持审慎及节俭原则。
-
-有关决定也考虑到国内年轻运动员的发展需求，让他们有机会参与更高水平的竞技赛事。
-
-为此，主办方落实多项节省开销措施，包括：
-
-善用现有体育设施，不兴建新的体育基础设施。
-
-各州代表团自行安排住宿，主办方则为每名运动员提供每日100令吉住宿补贴。
-
-办赛预算从2亿5000万令吉减至1亿3700万令吉
-
-雪州青年及体育行政议员纳兹旺于11月17日在州议会指出，两项赛事的整体办赛预算，已从最初估计的2亿50​​00万令吉，削减至1亿3696万令吉。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F5520655369dc8348f7c99c6e7e684aff.jpg&q=75"></div>
-
-5197万令吉：用于马运会及残马运会秘书处的管理与运作。
-
-4804万令吉：用于体育基础设施及场馆的维修和提升工程。
-
-雪州政府没有兴建新的体育中心，而是着重提升现有设施，包括 雪州水上运动中心 、梳邦射击场及武吉丁宜篮球馆。
-
-不过，上述提升工程费用，并不包括地方政府、其他机构及私人界所承担的工程开销。
-
-2026年马运会共设37个运动项目，吸引来自15支代表团的逾1万3000名运动员及官员参与，包括汶莱代表团。
-
-根据11月提呈雪州议会的报告，本届赛事共使用53个比赛场地，分布于雪州9个县，以及森美兰州汝来的国家脚车馆。
-
-此外，约1万名志愿者也参与赛事筹办工作，为运动会顺利举行贡献力量。
-
-比赛场地遍布雪州各县，不仅让更多民众有机会近距离观赏全国级体育赛事，也让各地体育设施获得展示机会，为未来承办其他赛事奠定基础。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F102dc5071e6f4b6bf2d68835ccd414db.jpg&q=75"></div>
-
-雪州代表团在本届大马运动会表现出色，原定目标为80枚金牌，最终却一举摘下101金，超额完成目标，并第10次荣膺全场总冠军。
-
-这也是雪州继2016年后，时隔10年再次登上马运会冠军宝座。
-
-雪州残运会代表团同样传来捷报，原定争取60枚金牌，最终勇夺93金，首次成为马残运会全场总冠军。
-
-两项赛事合计，雪州共夺得194枚金牌，奖牌总数高达445枚，首次在同一届赛事中包办两项总冠军，创下历史纪录。
-
-游泳项目是雪州代表团的重要夺金来源之一。
-
-在马运动会中，雪州水上运动队共斩获23金、11银及15铜，成为主要奖牌贡献队伍之一。
-
-其中，年轻泳将 陈彦晴 （Shannon Tan Yang-Qing）表现抢眼，个人独得8枚金牌，并刷新赛会纪录，成为赛事焦点人物。
-
-残运会方面，雪州游泳队同样表现强势，共摘下34金、6银及20铜。
-
-残疾泳将莫哈末沙夫万凭着6金1铜的佳绩，以及打破两项全国纪录的表现，获选为最佳男子残疾运动员。
-
-另一名泳将阿丽莎阿丽安娜也成功夺金，并刷新全国纪录，为雪州增添荣耀。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fc9d6136b0400bc72387bde02aeb381e0.jpg&q=75"></div>
-
-雪州代表团缔造历史性佳绩，也获得雪州苏丹沙拉夫丁殿下及雪州苏丹后东姑诺阿希金祝贺。
-
-殿下赞扬两支代表团的出色表现 ，同时勉励运动员继续提升竞技水平，争取在全国及国际舞台取得更辉煌的成就。
-
-为表扬运动员及幕后功臣，雪州政府拨出约640万令吉奖励金，惠及夺牌运动员、团队管理人员及相关体育总会。
-
-其中，大马运动会奖励金达404万令吉，残运会奖励金则为235万令吉。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F86071ae8eb277b8186f7c12955869920.png&q=75"></div><p align="center"><em>Lightbox image 4</em></p>
-
-随着雪州在主场取得历史性双冠，州政府已将目光投向2028年在吉兰丹举行的马运会，积极部署卫冕之路。
-
-雪州计划于2027年举办雪州体育锦标赛（SUKSES），通过全州9个县的参与，发掘更多具有潜力的年轻运动员。
-
-同时，雪州体育理事会也成立专责单位，统筹残疾运动员的发展工作，包括发掘新秀及规划训练计划。
-
-州政府也正研究改善训练中心设施、提升教练水平，以及加强体育总会的管理，特别是针对2026年赛事中奖牌贡献较少的运动项目，寻求提升表现的方法。
-
-对雪州而言，接下来的挑战已不只是捍卫两项总冠军荣誉，更重要的是持续培养体育人才，确保2026年缔造的辉煌成绩，能够在未来的客场赛事中延续。
-
-標籤：Sukma 2026、马运会、总冠军
 
 
 ---

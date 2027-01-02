@@ -1,10 +1,108 @@
+### 美國以色列大規模攻擊伊朗　哈梅內伊下落未明特朗普稱或已身亡
+
+*2027-01-02 03:13*
+
+美國和以色列對伊朗發動新一輪大規模軍事攻擊，特朗普稱軍事行動遠未結束。伊朗已展開反擊，多個中東國家受到波及。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
+
+圖像加註文字， 伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。
+
+圖像來源， Saeed Qaq/Anadolu via Getty Images
+
+美國和以色列對伊朗發動新一輪大規模軍事攻擊，伊朗首都德黑蘭、馬什哈德（Mashhad）和伊斯法罕（Isfahan）等多座城市傳出爆炸聲。
+
+美國總統特朗普（Donald Trump）表示，軍事行動將持續多日，美方將不惜一切代價摧毀伊朗的軍事基礎設施，攻擊「遠未結束」。
+
+他接受《紐約時報》訪問表示，伊朗最高領袖穆傑塔巴·哈梅內伊（Mojtaba Khamenei）及伊朗伊斯蘭革命衛隊最高指揮官有五成、甚至七成可能已在攻擊中身亡。他預計將於一至兩天內得知結果。
+
+他說，他無意尋求談判或達成協議，而是希望取得「勝利」。
+
+以色列國防軍表示，攻擊目標包括伊朗的軍方指揮官、導彈發射設施和防空系統。
+
+伊朗軍方表示，已對美國和以色列展開「毀滅性和果斷的反擊」。以色列多地響起防空警報，其他中東國家也受到波及。
+
+特朗普 在社交平台Truth Social發文 ，證實美國對伊朗發動了導彈、空中及無人機攻擊，形容其規模在現代軍事史上罕見。
+
+他隨後接受霍士新聞（Fox News）訪問時表示，攻擊不會在一兩天內結束，美方將持續採取軍事行動，直至摧毀伊朗的軍事基礎設施。
+
+特朗普指責伊朗近月的行為愈來愈肆無忌憚。他聲稱，伊朗策劃暗殺美國政要及軍事人員、發展化學武器、加強對國際航運的攻擊，以及重啟研發核武器的計劃。不過，他未有提供相關證據。
+
+美國國防部長赫格塞思（Pete Hegseth）也作出類似指控，稱美國將以壓倒性的武力回應任何針對美國人的威脅。
+
+伊朗此前曾否認尋求發展核武器或化學武器。
+
+美軍中央司令部表示 ，已對伊朗伊斯蘭革命衛隊展開大規模軍事行動，並呼籲伊朗平民留在室內，遠離革命衛隊。
+
+司令部證實，美軍在此次攻擊中向伊朗一座島嶼投下被稱為「炸彈之母」（Mother of All Bombs）的炸彈。
+
+美方稱，伊朗伊斯蘭革命衛隊利用該島嶼「威脅鄰近國家及途經霍爾木茲海峽的商船」。
+
+據廣泛報道，「炸彈之母」是美軍武器庫中威力最強的非核炸彈。
+
+自接替父親出任伊朗最高領袖以來，穆傑塔巴·哈梅內伊（Mojtaba Khamenei）一直未有公開露面，引發外界對其健康狀況的猜測。
+
+他的父親阿里·哈梅內伊（Ali Khamenei）及多名家族成員於去年2月28日戰爭爆發首日，在以色列的空襲中身亡。穆傑塔巴據報也在當時的攻擊中受重傷。
+
+另外，伊朗國營媒體引述消息人士報道，最高領袖的高級顧問、前首席核談判代表賽義德·賈利利（Saeed Jalili）在此次美以攻擊中身亡。
+
+賈利利是伊朗強硬派保守政治人物，曾三度競選總統，但均未能當選。
+
+目前伊朗遭受攻擊的整體損毀及傷亡情況仍未明朗。伊朗國營媒體報道，西北部城市大不里士（Tabriz）附近兩座主要橋樑受損。伊朗東阿塞拜疆省官員也通報有人死傷，但未公布進一步詳情。
+
+伊朗國會國家安全與外交政策委員會主席易卜拉欣·阿齊茲（Ebrahim Azizi）警告，美國和以色列將面臨報復。
+
+「是你們點燃了這場火，而火焰是不分國界的。」 他在社交平台X上寫道 ，「何時結束，由我們決定，而不是你們。」
+
+以色列軍方多次發出警報，確認伊朗向以色列發射導彈，防空系統已展開攔截。
+
+BBC駐耶路撒冷記者聽到防空警報和巨響，並目睹夜空中出現閃光。
+
+以色列特拉維夫多處有彈藥碎片墜落，部分地方受到輕微損毀。以色列救護機構表示，17人在前往避難場所途中受輕傷並被送院，另有23人接受治療，但毋須送院。
+
+新一輪衝突也波及其他中東國家。阿聯酋、卡塔爾、沙特阿拉伯和巴林均傳出爆炸聲，其中多個國家表示正攔截伊朗發射的導彈。約旦和科威特也據報正應對導彈威脅。
+
+伊拉克軍方則表示，境內四處地點遭到攻擊，包括親伊朗什葉派民兵組織佔主導地位的「人民動員力量」在巴格達的總參謀部總部。
+
+該組織表示攻擊造成人員死傷及設施損毀，未指明攻擊由誰發動。
+
+以色列總理加迪·艾森科特（Gadi Eisenkot）表示，他近日多次與特朗普通話，雙方認為外交途徑已經走到盡頭。
+
+他警告，軍事行動可能持續一段長時間，未來數天將充滿挑戰。
+
+上任不足一個月的艾森科特與前任總理內塔尼亞胡（Benjamin Netanyahu）一樣，視伊朗的核計劃為以色列安全的重大威脅，但兩人對軍事行動最終目標的看法有所不同。
+
+內塔尼亞胡主張推翻伊朗政權，艾森科特則曾形容，將政權更迭列為明確的戰爭目標是戰略錯誤。
+
+英國首相貝安德（Andy Burnham）在與特朗普通話時，敦促美方考慮所有軍事行動以外的選項，並呼籲各方保持克制。
+
+BBC獲悉，英國的軍事基地並未被用於此次攻擊。英國外交部此前也因安全理由，暫時撤走駐伊朗大使館的人員。
+
+BBC駐北美事務記者安東尼‧澤克爾（Anthony Zurcher）分析指，特朗普此次恢復對伊朗的大規模軍事行動，標誌着其政策方向的轉變。
+
+去年11月美國中期選舉後，特朗普一度似乎不再傾向重啟對伊朗的軍事攻勢。共和黨在選舉中遭遇重挫，民意調查顯示，伊朗戰爭帶來的經濟代價是選民不滿的重要原因之一。
+
+戰爭導致全球油價及通脹攀升，但並未推翻伊朗政權。近月外交談判一直陷入僵局，伊朗也加強了對霍爾木茲海峽航運的攻擊。
+
+新一輪軍事行動正值民主黨即將接管美國國會之際，多名民主黨議員已表明將採取行動，阻止戰爭持續。
+
+即將出任眾議院議長的哈基姆·傑弗里斯（Hakeem Jeffries）表示，民主黨將於下周初推動具約束力的立法，以結束這場他形容為「魯莽且代價高昂」的戰爭。
+
+參議院民主黨領袖查克·舒默（Chuck Schumer）也承諾，將運用憲法賦予的一切手段制約特朗普。
+
+BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，隨着民主黨全面掌控國會，特朗普將面臨與國會的全面對抗。
+
+標籤：以伊戰爭（2025年）、伊朗、以色列、美國、唐納德·川普（唐納德·特朗普）、中東、軍事
+
+
+---
 ### 賴清德稱「和平不能只靠一紙協定」 元旦演說能看到些什麼
 
 *2027-01-01 13:36｜更新：2027-01-01 13:44｜呂嘉鴻*
 
 賴清德元旦新年談話在國際社會高度關注台海情勢、中國人民解放軍建軍百年，以及香港移交30週年的背景下登場。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd727%2Flive%2F1f56dcf0-05e6-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>台灣總統賴清德在台北總統府發表新年講話（1/1/2027）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d727/live/1f56dcf0-05e6-11f2-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>台灣總統賴清德在台北總統府發表新年講話（1/1/2027）</em></p>
 
 圖像加註文字， 賴清德在新年講話中重提台海兩岸「互不隸屬」，同時稱兩岸有責任「共同維持和平現狀」。
 
@@ -26,7 +124,7 @@
 
 賴清德還提到 台灣作家楊双子撰寫、金翎翻譯的《臺灣漫遊錄》 獲頒國際布克獎（International Booker Prize）等民間成就，並說：「我特別鼓勵台灣的年輕世代，要更勇敢地走向世界。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8687%2Flive%2Fe8f144a0-0538-11f2-8e14-a1e28a27d465.png.webp&q=75"></div><p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8687/live/e8f144a0-0538-11f2-8e14-a1e28a27d465.png.webp?w=800&ssl=1&quality=1"></div><p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
 
 在涉及兩岸關係的部分，賴清德說，2027年將適逢英國向中國移交香港30週年，「香港的經驗告訴我們，和平不能只靠一紙協定，也不能只寄望強權的承諾。和平必須靠實力，也必須靠共同維護。」
 
@@ -88,7 +186,7 @@
 
 他說：「『台灣就是台灣，中國就是中國』，這麼一句話，竟然還得由台灣總統來提醒美國總統，實在耐人尋味。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pwj1fj.jpg.webp&q=65"></div><p align="center"><em>音頻加註文字， 2026年終回顧：兩岸四地走過的一年</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pwj1fj.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 2026年終回顧：兩岸四地走過的一年</em></p>
 
 標籤：賴清德、台灣、中國、台美關係、唐納德·川普（唐納德·特朗普）、軍事、經濟、習近平
 
@@ -194,7 +292,7 @@
 
 是次再有旗下地產子公司被宣告破產，亦意味該房地產巨頭帝國漸走向瓦解。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff546%2Flive%2F0058bb90-05a3-11f2-9a30-6bb29e47c979.jpg.webp&q=75"></div><p align="center"><em>2025年8月13日，位於中國江蘇省南京市的一處中國恆大房地產開發項目。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f546/live/0058bb90-05a3-11f2-9a30-6bb29e47c979.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2025年8月13日，位於中國江蘇省南京市的一處中國恆大房地產開發項目。</em></p>
 
 圖像加註文字， 恆大迅猛擴張的帝國大多建立在龐大借債之上，但這一態勢在2020年碰上高牆。
 
@@ -210,7 +308,7 @@
 
 彭博社（Bloomberg）分析稱，頒令恆大地產清盤的裁決說明，在歷經多年的債務違約、資產遭凍結以及子公司破產後，恆大債權人所能獲得的剩餘資產已寥寥無幾。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F062e%2Flive%2F67eb03d0-05a3-11f2-9a30-6bb29e47c979.jpg.webp&q=75"></div><p align="center"><em>2017年3月28日星期二，中國恆大集團董事長、億萬富豪許家印出席財報記者會</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/062e/live/67eb03d0-05a3-11f2-9a30-6bb29e47c979.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2017年3月28日星期二，中國恆大集團董事長、億萬富豪許家印出席財報記者會</em></p>
 
 圖像加註文字， 許家印的恆大商業帝國不僅涉足房地產，還延伸至電動汽車以及食品和飲料行業。
 
@@ -224,7 +322,7 @@
 
 恆大因無法獲得資金償還債務，2021年底開始出現債務違約。 根據恆大集團公布的年報 ，截至2022年底，集團總負債高達2.4萬億元人民幣（3600億美元；11.83兆元新台幣）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8b57%2Flive%2Ffce71470-05a2-11f2-9a30-6bb29e47c979.jpg.webp&q=75"></div><p align="center"><em>2023年11月2日，位於中國江蘇省蘇州市的中國恆大集團「濱江禦府」（Riverside Palace）建案，現場可見正在興建中的住宅大樓。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8b57/live/fce71470-05a2-11f2-9a30-6bb29e47c979.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2023年11月2日，位於中國江蘇省蘇州市的中國恆大集團「濱江禦府」（Riverside Palace）建案，現場可見正在興建中的住宅大樓。</em></p>
 
 圖像加註文字， 恆大清算人曾提到，恆大體系公司倒閉時，集團在中國280座城市有約1,300個在建項目。
 
@@ -336,96 +434,6 @@
 
 
 ---
-### 英國終身禁煙令元旦日實施 商戶不得向18歲或以下者出售香煙
-
-*2027-01-01 09:25｜克柔伊·海沃德（Chloe Hayward）*
-
-從2027年元旦日起，英國任何年滿18歲的人士，今後都無法合法購買香煙或煙草，政府旨在以此培育無煙一代。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe723%2Flive%2F6b5bc150-03c6-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>設計圖片：畫面可見一隻手正在大型煙灰缸中捻熄香煙。煙灰缸內裝有沙子，多個煙蒂垂直插在沙中，影像略為模糊</em></p>
-
-圖像加註文字， 這項禁令旨在防止年輕人終其一生開始吸煙，但不適用於電子煙的銷售。
-
-英國一項新法律在2027年元旦日正式生效，禁止向2009年1月1日或之後出生的人士出售香煙及煙草。
-
-這項法律意味著，從星期五起年滿18歲的年輕人，今後都無法合法購買香煙或煙草。這是政府打造無煙一代計劃的一部分。
-
-政府表示，這項禁令將保護未來世代，預計到本世紀末可預防數十萬宗中風、肺癌病例及與吸煙相關的死亡個案，並減輕醫療服務的壓力。
-
-支持者稱這是一項具有里程碑意義的法律，反對者則批評它限制個人自由。禁令不適用於電子煙。外界亦擔憂，新法例在執行上將面臨挑戰。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff5e1%2Flive%2Fed7ac280-03c6-11f2-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>左邊的安妮卡留著棕色長髮，眼睛呈棕色，正抬頭向上望。右邊的羅斯留著棕色短髮，身穿藍白色欖球風格上衣，頸上掛著掛繩</em></p>
-
-圖像加註文字， 預科生安妮卡（左）和羅斯（右）對規管香煙銷售的新法律持不同看法。
-
-在威爾特郡（Wiltshire；渭州郡）的謝爾登學校（Sheldon School），一個大學預科班（sixth-form class；相當於高三與大一）的學生對新法律意見分歧。班上有六名學生已年滿18歲，終其一生都可以購買煙草產品。另外13名學生現年17歲，今後都無法合法購買香煙或煙草產品。
-
-羅斯（Ross）問道：「這是一個自由的國家，憑什麼喬治可以買香煙，我卻不可以？」
-
-喬治（George）表示同意：「制定這樣的法律實在有點奇怪。當我44歲、他43歲的時候，他理應已經足夠成熟，可以自己作決定了吧？」
-
-伊芙（Eve）說：「吸煙對國民保健署（NHS）造成沉重負擔，我認為阻止人們吸煙是好事。」
-
-安妮卡（Anneka）則著眼於未來：「當整整一大代人長大，而他們當中沒有人可以合法購買香煙時，這項法律就能得到更有效的執行。」
-
-她說：「如果我的朋友想吸煙，他們應該有吸煙的權利。」
-
-根據新法律，任何年滿18歲的人士，如果代2009年1月1日或之後出生的人購買煙草產品，即屬違法。
-
-庫齊補充說，這項法例可能帶來意想不到的後果。
-
-「如果我們阻止人們吸煙，他們就會把電子煙視為替代品。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3149%2Flive%2Ff8b535e0-03c6-11f2-b462-6bbda1ac84cb.png.webp&q=75"></div><p align="center"><em>左邊的喬治身穿灰色拉鏈連帽衫，留著淺色短髮。右邊的庫齊留著淺棕色頭髮，戴著眼鏡，身穿深藍色衛衣，頸上掛著掛繩</em></p>
-
-圖像加註文字， 喬治（左）和庫齊（右）均已年滿18歲，終其一生都可以合法購買香煙，但他們許多同班同學卻不能。
-
-近年來，英國成年人的吸煙率持續下降。根據年度人口調查（Annual Population Survey, APS）的最新數據，2025年英國約有9.8%的成年人吸食香煙，低於2011年的約20%。
-
-然而，吸煙仍然是可預防死亡和疾病的首要原因，英格蘭每年約有6.4萬宗死亡個案與吸煙有關。
-
-吸煙會令一系列化學物質進入吸煙者的口腔和肺部，可能導致癌症、心臟損傷及肺部疾病，同時亦危及經常吸入二手煙人士的健康。
-
-政府表示，每年提高購買煙草的法定年齡，將改善民眾健康、減少癌症病例、為醫療及護理系統節省數十億英鎊，並在2100年之前減少15.5萬宗死亡個案。
-
-英格蘭首席醫療官克里斯·惠蒂教授（Prof Chris Whitty）表示，吸煙對人們造成的實際影響是「有人因為無法正常呼吸而被困在家中，有人需要截肢，還有胎死腹中、認知障礙症等問題，因此吸煙的影響極為巨大」。
-
-這項政策最早由時任首相辛偉誠（Rishi Sunak）於2023年宣布，並於翌年開始立法程序。
-
-預科生索菲（Sophie）表示，這項法律無疑剝奪了部分個人選擇權，但她補充說：「如果這對NHS有幫助，那絕對值得一試。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8891%2Flive%2Faa13d1b0-0396-11f2-961e-b970dd85c568.jpg.webp&q=75"></div><p align="center"><em>謝爾登學院教師兼預科部主任尤金·斯皮爾斯</em></p>
-
-圖像加註文字， 謝爾登學院教師兼預科部主任尤金·斯皮爾斯
-
-預科部主任尤金·斯皮爾斯（Eugene Spiers）表示，他剛開始任教時，經常發現學生吸煙，但如今電子煙已成為更大的挑戰。
-
-他質疑，這項新法律是否應該在五年或十年前就推出。
-
-這項法例不適用於電子煙或尼古丁口含煙袋（nicotine pouches），但斯皮爾斯表示，他「百分之百」支持對電子煙實施更嚴格的限制。
-
-另一名預科生基拉（Keira）表示同意：「我們還不知道電子煙的影響，因此可能正在為未來埋下問題。」
-
-專家普遍認為，電子煙的危害比吸煙小，也是戒除煙草的有效方法，但吸入電子煙中的尼古丁及其他化學物質，對健康的長期影響仍不清楚。
-
-英國許多地區的吸煙率已大幅下降，例如倫敦東部的塔村自治市（Tower Hamlets；哈姆雷特塔）。當地的戒煙診所及其他支援服務，在協助民眾戒煙方面發揮了重要作用。
-
-該區公共衞生主管、倫敦煙草聯盟（London Tobacco Alliance）主席索門·班納吉醫生（Dr Somen Banerjee）形容，新法例是「重大轉捩點」，也是英國公共衞生的一個里程碑。
-
-班納吉希望，下一代在成長過程中，吸煙將完全不再是他們生活的一部分。
-
-英國癌症研究基金會（Cancer Research UK）行政總裁米歇爾·米切爾（Michelle Mitchell）稱，這項禁煙措施是「極具意義的里程碑式一步」，但她表示，政府亦必須確保目前希望戒煙的人士能夠獲得所需資金及支援。
-
-然而，新規定的執行可能面臨挑戰。英國市場上有大量非法煙草供應。零售商亦難以趕及更新店內告示，並就新法例培訓員工。
-
-塔村區及英國各地的貿易標準執法人員近期逐家走訪零售商，確保他們掌握最新規定。
-
-倡導自由市場的亞當·斯密研究所（Adam Smith Institute）表示，這項禁令限制個人自由，並將助長非法貿易。
-
-標籤：Smoking ban、吸煙、健康衛生、Vaping、英國政府、英國、國民保健署、年輕人、社區衛生
-
-
----
 ### 印控克什米爾雪崩：古雷茲村莊遭雪崩掩埋造成嚴重傷亡
 
 *2027-01-01 02:36｜黃思琪（Kelly Ng）*
@@ -468,13 +476,103 @@
 
 
 ---
+### 英國終身禁煙令元旦日實施 商戶不得向18歲或以下者出售香煙
+
+*2027-01-01 09:25｜克柔伊·海沃德（Chloe Hayward）*
+
+從2027年元旦日起，英國任何年滿18歲的人士，今後都無法合法購買香煙或煙草，政府旨在以此培育無煙一代。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e723/live/6b5bc150-03c6-11f2-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>設計圖片：畫面可見一隻手正在大型煙灰缸中捻熄香煙。煙灰缸內裝有沙子，多個煙蒂垂直插在沙中，影像略為模糊</em></p>
+
+圖像加註文字， 這項禁令旨在防止年輕人終其一生開始吸煙，但不適用於電子煙的銷售。
+
+英國一項新法律在2027年元旦日正式生效，禁止向2009年1月1日或之後出生的人士出售香煙及煙草。
+
+這項法律意味著，從星期五起年滿18歲的年輕人，今後都無法合法購買香煙或煙草。這是政府打造無煙一代計劃的一部分。
+
+政府表示，這項禁令將保護未來世代，預計到本世紀末可預防數十萬宗中風、肺癌病例及與吸煙相關的死亡個案，並減輕醫療服務的壓力。
+
+支持者稱這是一項具有里程碑意義的法律，反對者則批評它限制個人自由。禁令不適用於電子煙。外界亦擔憂，新法例在執行上將面臨挑戰。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f5e1/live/ed7ac280-03c6-11f2-857b-116d6e26972c.png.webp?w=800&ssl=1&quality=1"></div><p align="center"><em>左邊的安妮卡留著棕色長髮，眼睛呈棕色，正抬頭向上望。右邊的羅斯留著棕色短髮，身穿藍白色欖球風格上衣，頸上掛著掛繩</em></p>
+
+圖像加註文字， 預科生安妮卡（左）和羅斯（右）對規管香煙銷售的新法律持不同看法。
+
+在威爾特郡（Wiltshire；渭州郡）的謝爾登學校（Sheldon School），一個大學預科班（sixth-form class；相當於高三與大一）的學生對新法律意見分歧。班上有六名學生已年滿18歲，終其一生都可以購買煙草產品。另外13名學生現年17歲，今後都無法合法購買香煙或煙草產品。
+
+羅斯（Ross）問道：「這是一個自由的國家，憑什麼喬治可以買香煙，我卻不可以？」
+
+喬治（George）表示同意：「制定這樣的法律實在有點奇怪。當我44歲、他43歲的時候，他理應已經足夠成熟，可以自己作決定了吧？」
+
+伊芙（Eve）說：「吸煙對國民保健署（NHS）造成沉重負擔，我認為阻止人們吸煙是好事。」
+
+安妮卡（Anneka）則著眼於未來：「當整整一大代人長大，而他們當中沒有人可以合法購買香煙時，這項法律就能得到更有效的執行。」
+
+她說：「如果我的朋友想吸煙，他們應該有吸煙的權利。」
+
+根據新法律，任何年滿18歲的人士，如果代2009年1月1日或之後出生的人購買煙草產品，即屬違法。
+
+庫齊補充說，這項法例可能帶來意想不到的後果。
+
+「如果我們阻止人們吸煙，他們就會把電子煙視為替代品。」
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3149/live/f8b535e0-03c6-11f2-b462-6bbda1ac84cb.png.webp?w=800&ssl=1&quality=1"></div><p align="center"><em>左邊的喬治身穿灰色拉鏈連帽衫，留著淺色短髮。右邊的庫齊留著淺棕色頭髮，戴著眼鏡，身穿深藍色衛衣，頸上掛著掛繩</em></p>
+
+圖像加註文字， 喬治（左）和庫齊（右）均已年滿18歲，終其一生都可以合法購買香煙，但他們許多同班同學卻不能。
+
+近年來，英國成年人的吸煙率持續下降。根據年度人口調查（Annual Population Survey, APS）的最新數據，2025年英國約有9.8%的成年人吸食香煙，低於2011年的約20%。
+
+然而，吸煙仍然是可預防死亡和疾病的首要原因，英格蘭每年約有6.4萬宗死亡個案與吸煙有關。
+
+吸煙會令一系列化學物質進入吸煙者的口腔和肺部，可能導致癌症、心臟損傷及肺部疾病，同時亦危及經常吸入二手煙人士的健康。
+
+政府表示，每年提高購買煙草的法定年齡，將改善民眾健康、減少癌症病例、為醫療及護理系統節省數十億英鎊，並在2100年之前減少15.5萬宗死亡個案。
+
+英格蘭首席醫療官克里斯·惠蒂教授（Prof Chris Whitty）表示，吸煙對人們造成的實際影響是「有人因為無法正常呼吸而被困在家中，有人需要截肢，還有胎死腹中、認知障礙症等問題，因此吸煙的影響極為巨大」。
+
+這項政策最早由時任首相辛偉誠（Rishi Sunak）於2023年宣布，並於翌年開始立法程序。
+
+預科生索菲（Sophie）表示，這項法律無疑剝奪了部分個人選擇權，但她補充說：「如果這對NHS有幫助，那絕對值得一試。」
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8891/live/aa13d1b0-0396-11f2-961e-b970dd85c568.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>謝爾登學院教師兼預科部主任尤金·斯皮爾斯</em></p>
+
+圖像加註文字， 謝爾登學院教師兼預科部主任尤金·斯皮爾斯
+
+預科部主任尤金·斯皮爾斯（Eugene Spiers）表示，他剛開始任教時，經常發現學生吸煙，但如今電子煙已成為更大的挑戰。
+
+他質疑，這項新法律是否應該在五年或十年前就推出。
+
+這項法例不適用於電子煙或尼古丁口含煙袋（nicotine pouches），但斯皮爾斯表示，他「百分之百」支持對電子煙實施更嚴格的限制。
+
+另一名預科生基拉（Keira）表示同意：「我們還不知道電子煙的影響，因此可能正在為未來埋下問題。」
+
+專家普遍認為，電子煙的危害比吸煙小，也是戒除煙草的有效方法，但吸入電子煙中的尼古丁及其他化學物質，對健康的長期影響仍不清楚。
+
+英國許多地區的吸煙率已大幅下降，例如倫敦東部的塔村自治市（Tower Hamlets；哈姆雷特塔）。當地的戒煙診所及其他支援服務，在協助民眾戒煙方面發揮了重要作用。
+
+該區公共衞生主管、倫敦煙草聯盟（London Tobacco Alliance）主席索門·班納吉醫生（Dr Somen Banerjee）形容，新法例是「重大轉捩點」，也是英國公共衞生的一個里程碑。
+
+班納吉希望，下一代在成長過程中，吸煙將完全不再是他們生活的一部分。
+
+英國癌症研究基金會（Cancer Research UK）行政總裁米歇爾·米切爾（Michelle Mitchell）稱，這項禁煙措施是「極具意義的里程碑式一步」，但她表示，政府亦必須確保目前希望戒煙的人士能夠獲得所需資金及支援。
+
+然而，新規定的執行可能面臨挑戰。英國市場上有大量非法煙草供應。零售商亦難以趕及更新店內告示，並就新法例培訓員工。
+
+塔村區及英國各地的貿易標準執法人員近期逐家走訪零售商，確保他們掌握最新規定。
+
+倡導自由市場的亞當·斯密研究所（Adam Smith Institute）表示，這項禁令限制個人自由，並將助長非法貿易。
+
+標籤：Smoking ban、吸煙、健康衛生、Vaping、英國政府、英國、國民保健署、年輕人、社區衛生
+
+
+---
 ### 蘇珊大媽 Susan Boyle 中風康復：「我想演唱007電影主題曲」
 
 *2027-01-01 01:33｜保羅·沃德（Paul Ward）*
 
 這位蘇格蘭歌手中風後奇蹟般康復，令她重獲新生，並對抱有遠大的抱負。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe654%2Flive%2F80241e20-0506-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，留著及肩金髮與瀏海的蘇珊·波伊爾對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後是紀錄片《獨一無二的蘇珊·波伊爾》首映禮的佈景板（14/12/2026）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e654/live/80241e20-0506-11f2-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，留著及肩金髮與瀏海的蘇珊·波伊爾對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後是紀錄片《獨一無二的蘇珊·波伊爾》首映禮的佈景板（14/12/2026）</em></p>
 
 圖像加註文字， 有關蘇珊·波伊爾中風康復過程的BBC外包紀錄片在除夕夜播出。
 
@@ -486,7 +584,7 @@
 
 她的待辦事項包括了推出新專輯、舉行巡迴演唱會、嘗試舞曲音樂，甚至可能為詹姆斯·邦德（James Bond；詹士邦）電影演唱主題曲。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3860%2Flive%2F05e1e240-0449-11f2-b2f2-99ab563de293.jpg.webp&q=75"></div><p align="center"><em>一人透過手提電腦觀看蘇珊·波伊爾唱歌的影片。畫面從後方拍攝觀看者，電腦螢幕上正播放電視節目的片段。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3860/live/05e1e240-0449-11f2-b2f2-99ab563de293.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一人透過手提電腦觀看蘇珊·波伊爾唱歌的影片。畫面從後方拍攝觀看者，電腦螢幕上正播放電視節目的片段。</em></p>
 
 圖像加註文字， 2009年，蘇珊·波伊爾透過《英國達人秀》首次走進全球觀眾的視野。
 
@@ -504,7 +602,7 @@
 
 這部由Tern TV製作的節目，講述波伊爾如何從蘇格蘭西洛錫安小鎮布萊克本（Blackburn, West Lothian）一位寂寂無名的居民，在2009年參加《英國達人秀》（Britain's Got Talent；全英一叮）後，成為享譽全球的明星。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pwnc69.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 蘇珊·波伊爾：「我曾經擔心自己無法再唱歌。」（英文影片）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pwnc69.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 蘇珊·波伊爾：「我曾經擔心自己無法再唱歌。」（英文影片）</em></p>
 
 波伊爾當年在節目中演唱《我曾有夢》（I Dreamed A Dream），令評審大感震驚，表演片段隨即在網絡上瘋傳。
 
@@ -520,7 +618,7 @@
 
 「這確實有幫助，因為既然我能做到一次，我就能再做到一次。你明白嗎？」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F72ef%2Flive%2Fb75cd780-044b-11f2-843a-090f7c71d401.jpg.webp&q=75"></div><p align="center"><em>一名金髮人士戴着太陽眼鏡，身穿淺藍色上衣，雙手叉腰，面向鏡頭微笑。身後的山坡上可見著名的荷里活標誌，上方是晴朗的藍天。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/72ef/live/b75cd780-044b-11f2-843a-090f7c71d401.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一名金髮人士戴着太陽眼鏡，身穿淺藍色上衣，雙手叉腰，面向鏡頭微笑。身後的山坡上可見著名的荷里活標誌，上方是晴朗的藍天。</em></p>
 
 圖像加註文字， 在新的紀錄片中，蘇珊·波伊爾前往洛杉磯，與一位傳奇的創作歌手合作。
 
@@ -538,7 +636,7 @@
 
 「他們有福了，因為我即將推出一張舞曲唱片。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F02da%2Flive%2Fd66828d0-044d-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>一名表演者身穿黑色外套，圍着鮮紅色圍巾，在戶外舞台上對着麥克風唱歌。身後一群身穿白色長袍的兒童合唱團成員正在歌唱，附近可見麥克風和觀眾。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/02da/live/d66828d0-044d-11f2-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一名表演者身穿黑色外套，圍着鮮紅色圍巾，在戶外舞台上對着麥克風唱歌。身後一群身穿白色長袍的兒童合唱團成員正在歌唱，附近可見麥克風和觀眾。</em></p>
 
 圖像加註文字， 蘇珊·波伊爾一夜成名，登上多個美國電視節目，包括從紐約洛克菲勒中心（Rockefeller Center）直播、美國全國廣播公司（NBC）的早晨新聞節目《今日》。
 
@@ -570,7 +668,7 @@
 
 公司領導人若發表不合言論可能會引發反彈，而要平息這些反彈則需耗費時日。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pwp6jm.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 英文影片：Gucci 母公司老闆稱將顧客像「擠牛奶一樣」榨取</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pwp6jm.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 英文影片：Gucci 母公司老闆稱將顧客像「擠牛奶一樣」榨取</em></p>
 
 對擁有 Gucci 的法國奢侈品集團開雲集團（Kering）來說，這個星期並不好過。
 
@@ -606,7 +704,7 @@
 
 這番言論至今仍廣為人知，因為它加速了旗下企業市值暴跌5億英鎊。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3c7e%2Flive%2F7edc4890-04c9-11f2-b7e1-c79e6b07e359.jpg.webp&q=75"></div><p align="center"><em>1985 年，英國商人傑拉德·拉特納（Gerald Ratner）站在其連鎖珠寶店「Ratners」的一家分店外；該連鎖店在英國各大商業街均設有據點。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3c7e/live/7edc4890-04c9-11f2-b7e1-c79e6b07e359.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>1985 年，英國商人傑拉德·拉特納（Gerald Ratner）站在其連鎖珠寶店「Ratners」的一家分店外；該連鎖店在英國各大商業街均設有據點。</em></p>
 
 圖像加註文字， 英國商人傑拉德·拉特納
 
@@ -626,7 +724,7 @@
 
 此後，這家加拿大公司大力拓展全球市場，並推出男裝系列以吸引更多新顧客。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F27c1%2Flive%2Fff337780-04c8-11f2-b7e1-c79e6b07e359.jpg.webp&q=75"></div><p align="center"><em>Lululemon Athletica Inc. 創辦人奇普·威爾遜（Chip Wilson）於 2022 年 9 月 15 日星期四，在加拿大卑詩省溫哥華的一場記者會上發言。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/27c1/live/ff337780-04c8-11f2-b7e1-c79e6b07e359.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Lululemon Athletica Inc. 創辦人奇普·威爾遜（Chip Wilson）於 2022 年 9 月 15 日星期四，在加拿大卑詩省溫哥華的一場記者會上發言。</em></p>
 
 圖像加註文字， Lululemon 創辦人奇普·威爾遜
 
@@ -648,7 +746,7 @@ BBC 已就事件聯絡 Lululemon要求置評。
 
 2010年，墨西哥灣深水地平線（Deepwater Horizon）鑽油平台發生致命爆炸及漏油事故，造成11名工人死亡。事故發生後，海沃德在一連串公關失誤中曾經表示：「我希望重獲自己的生活。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6ed5%2Flive%2Fa49ba680-04e6-11f2-8a76-153b45d63ab9.jpg.webp&q=75"></div><p align="center"><em>2010年7月3日星期六，美國路易斯安那州海岸附近墨西哥灣的 BP Plc 深水地平線漏油事故中，Q4000 船正在燃燒其收集的石油和天然氣。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6ed5/live/a49ba680-04e6-11f2-8a76-153b45d63ab9.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2010年7月3日星期六，美國路易斯安那州海岸附近墨西哥灣的 BP Plc 深水地平線漏油事故中，Q4000 船正在燃燒其收集的石油和天然氣。</em></p>
 
 圖像加註文字， 「深水地平線」漏油事件是美國史上最嚴重的漏油事件之一。
 
@@ -670,7 +768,7 @@ BBC 已就事件聯絡 Lululemon要求置評。
 
 一名演員起訴《俠盜獵車手6》（GTA 6）的製作方，稱該遊戲其中一個角色的形像與自己高度相似。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8687%2Flive%2Fe8f144a0-0538-11f2-8e14-a1e28a27d465.png.webp&q=75"></div><p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8687/live/e8f144a0-0538-11f2-8e14-a1e28a27d465.png.webp?w=800&ssl=1&quality=1"></div><p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
 
 圖像加註文字， 喬治·安東尼·理查森（左）表示，布比·艾克擁有「與其本人高度對應」的身體特徵。
 
@@ -686,7 +784,7 @@ Rockstar Games將布比·艾克描述為「罪惡都市（Vice City）的本土�
 
 在演職員表中出演該角色的演員邁克·福布斯（Mike Forbs）在 社交平台X上發文 回應理查森的訴訟，宣稱自己才是「真正的布比·艾克」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F644d%2Flive%2Fcec45b90-050f-11f2-8c99-63d4bb1b0bbe.jpg.webp&q=75"></div><p align="center"><em>邁克·福布斯微笑的頭肩照</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/644d/live/cec45b90-050f-11f2-8c99-63d4bb1b0bbe.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>邁克·福布斯微笑的頭肩照</em></p>
 
 圖像加註文字， 演職員表顯示，布比·艾克由邁克·福布斯正式出演。
 
@@ -726,7 +824,7 @@ BBC新聞已聯繫Take-Two Interactive尋求進一步回應。
 
 我們的大腦和腸道之間有著深刻的連結——那麼，正確的食物能否促進我們的心理健康呢？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F82f0%2Flive%2Fcd032b00-0448-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>一位女士在粉紅色和黃色的背景前吃著一碗酸奶，周圍擺放著藍莓、發酵食品罐、全麥麵包和糙米。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/82f0/live/cd032b00-0448-11f2-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一位女士在粉紅色和黃色的背景前吃著一碗酸奶，周圍擺放著藍莓、發酵食品罐、全麥麵包和糙米。</em></p>
 
 圖像加註文字， 研究人員正揭開消化食物的腸道與大腦之間的深層連結。
 
@@ -742,7 +840,7 @@ BBC新聞已聯繫Take-Two Interactive尋求進一步回應。
 
 諸如「直覺（gut feeling，直譯為『腸胃感覺』）」之類的短語，顯示我們長久以來一直潛意識地知道腸道與大腦息息相關。但這種影響究竟有多深？所謂的「精神益生菌（psychobiotic）」飲食真的能透過食物改善我們的心理健康嗎？如果可以，我們又該吃些什麼？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6d34%2Flive%2F577f2220-0449-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>一位金髮女子看著冰箱，裡面裝滿了色彩鮮豔的蔬菜，包括胡蘿蔔和綠花椰菜。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6d34/live/577f2220-0449-11f2-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一位金髮女子看著冰箱，裡面裝滿了色彩鮮豔的蔬菜，包括胡蘿蔔和綠花椰菜。</em></p>
 
 圖像加註文字， 富含膳食纖維的食物有助於緩解壓力嗎？
 
@@ -766,7 +864,7 @@ BBC新聞已聯繫Take-Two Interactive尋求進一步回應。
 
 此外，儘管仍是早期階段，倫敦國王學院（King's College London）的科學家兼前廚師艾米莉·利明博士（Dr Emily Leeming）建議考慮將以下食物加入你的「提升心情購物清單」：
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2a5b%2Flive%2Fa42c0a20-0449-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>一個有著金色長髮的小女孩坐在桌旁吃西瓜，桌旁還有其他孩子，他們都拿著不同顏色的塑膠水杯。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2a5b/live/a42c0a20-0449-11f2-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一個有著金色長髮的小女孩坐在桌旁吃西瓜，桌旁還有其他孩子，他們都拿著不同顏色的塑膠水杯。</em></p>
 
 圖像加註文字， 顏色鮮豔的食物可能富含多酚。
 
@@ -776,7 +874,7 @@ BBC新聞已聯繫Take-Two Interactive尋求進一步回應。
 
 她告訴BBC：「它們有點像纖維，滋養我們的腸道微生物，這些微生物隨後可以製造分子，不但有助守護腸道健康，也會遊走我們全身，遠及大腦。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9d4e%2Flive%2Fb42230d0-0449-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>廚房的木板上擺放著各種發酵蔬菜罐，如酸菜、青豆、甜菜、小黃瓜和泡菜。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9d4e/live/b42230d0-0449-11f2-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>廚房的木板上擺放著各種發酵蔬菜罐，如酸菜、青豆、甜菜、小黃瓜和泡菜。</em></p>
 
 圖像加註文字， 食用發酵食品可能會將新的有益微生物引入我們的腸道。
 
@@ -788,7 +886,7 @@ BBC新聞已聯繫Take-Two Interactive尋求進一步回應。
 
 利明表示，儘管該項試驗並未測量情緒變化，但「對部分人而言，發炎反應——尤其是在抑鬱症患者身上——可能是我們希望緩解的問題之一。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6464%2Flive%2Fd7c36fe0-0449-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一張特寫照片顯示，一個模糊的人拿著一塊塗有白色醬料的棕色籽麵包。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6464/live/d7c36fe0-0449-11f2-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一張特寫照片顯示，一個模糊的人拿著一塊塗有白色醬料的棕色籽麵包。</em></p>
 
 圖像加註文字， 吃全麥麵包有用嗎？
 
@@ -810,7 +908,7 @@ BBC新聞已聯繫Take-Two Interactive尋求進一步回應。
 
 *2026-12-31 09:23｜更新：2026-12-31 11:45*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F190a%2Flive%2F68381840-0478-11f2-922a-7dfd0ce134df.jpg.webp&q=75"></div><p align="center"><em>2026年12月18日，在俄羅斯空襲後，烏克蘭救援人員在扎波羅熱霍爾蒂察島（Khortytsia Island）的聖母代禱教堂（Church of the Intercession）火災現場展開救援工作。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/190a/live/68381840-0478-11f2-922a-7dfd0ce134df.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月18日，在俄羅斯空襲後，烏克蘭救援人員在扎波羅熱霍爾蒂察島（Khortytsia Island）的聖母代禱教堂（Church of the Intercession）火災現場展開救援工作。</em></p>
 
 莫斯科與基輔之間新一輪停火協議生效，預計將持續至2027年1月1日晚間。這是聖誕節及新年假期期間預定實施的三次停火中的第二次。
 
@@ -820,9 +918,9 @@ BBC新聞已聯繫Take-Two Interactive尋求進一步回應。
 
 儘管俄羅斯在烏克蘭各地的推進速度有所放緩，但隨着這場戰爭即將屆滿五週年，針對經濟和交通基礎設施的襲擊已日益成為戰爭的顯著特徵，對平民造成嚴重影響。BBC俄語（BBC News Russian）軍事記者伊利亞·阿比舍夫（Ilya Abishev）回顧2026年的戰況。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc88b%2Flive%2Fb7871ee0-a42f-11f1-b109-879e35c24276.png.webp&q=75"></div><p align="center"><em>水平分隔線</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c88b/live/b7871ee0-a42f-11f1-b109-879e35c24276.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>水平分隔線</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd050%2Flive%2Fa0393a20-050f-11f2-83aa-1be806eb3ef7.png.webp&q=75"></div><p align="center"><em>地圖：俄軍在烏克蘭控制區域</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d050/live/a0393a20-050f-11f2-83aa-1be806eb3ef7.png.webp?w=800&ssl=1&quality=1"></div><p align="center"><em>地圖：俄軍在烏克蘭控制區域</em></p>
 
 軍事專家認為，2026年是烏克蘭在戰場上表現最好的一年，卻也是其後方局勢最嚴峻的一年。
 
@@ -832,7 +930,7 @@ BBC新聞已聯繫Take-Two Interactive尋求進一步回應。
 
 與此同時，烏克蘭收復了1921平方公里的土地。而在今年秋季，烏克蘭收復的領土面積更超過俄羅斯佔領的面積。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ffa32%2Flive%2F52017240-ff02-11f1-9fa6-cf13276c3d88.jpg.webp&q=75"></div><p align="center"><em>一名烏克蘭士兵在克拉馬托爾斯克的廢墟中巡邏。該市是頓涅茨克州仍由烏克蘭控制的最後兩座主要城市之一（29/11/2026）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/fa32/live/52017240-ff02-11f1-9fa6-cf13276c3d88.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一名烏克蘭士兵在克拉馬托爾斯克的廢墟中巡邏。該市是頓涅茨克州仍由烏克蘭控制的最後兩座主要城市之一（29/11/2026）</em></p>
 
 圖像加註文字， 即使有士兵進駐某個城鎮或村莊，也不再意味著該地已被該方控制。
 
@@ -846,7 +944,7 @@ BBC新聞已聯繫Take-Two Interactive尋求進一步回應。
 
 與此同時，幾乎所有移動物體都可能遭到無人機攻擊的「殺傷區」正持續擴大。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1bdd%2Flive%2Fb546a450-fefe-11f1-9fa6-cf13276c3d88.jpg.webp&q=75"></div><p align="center"><em>2026年5月27日，俄羅斯入侵烏克蘭期間，烏克蘭武裝部隊第30獨立機械化旅的一名炮兵在頓涅茨克州前線，使用烏克蘭製2S22「博赫達納」（Bohdana）自行榴彈炮向俄軍陣地開火</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1bdd/live/b546a450-fefe-11f1-9fa6-cf13276c3d88.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年5月27日，俄羅斯入侵烏克蘭期間，烏克蘭武裝部隊第30獨立機械化旅的一名炮兵在頓涅茨克州前線，使用烏克蘭製2S22「博赫達納」（Bohdana）自行榴彈炮向俄軍陣地開火</em></p>
 
 圖像加註文字， 守住領土仍然需要步兵。
 
@@ -858,7 +956,7 @@ BBC新聞已聯繫Take-Two Interactive尋求進一步回應。
 
 戰場機械人越來越普遍。雖然守住領土仍然需要步兵，但機器正承擔越來越多支援任務。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8f43%2Flive%2F768f6ef0-046b-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>2026年12月24日，俄羅斯入侵烏克蘭期間，一名市政工人在烏克蘭東部城市扎波羅熱的一棵聖誕樹上方架設反無人機防護網</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8f43/live/768f6ef0-046b-11f2-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，俄羅斯入侵烏克蘭期間，一名市政工人在烏克蘭東部城市扎波羅熱的一棵聖誕樹上方架設反無人機防護網</em></p>
 
 圖像加註文字， 烏克蘭在頓涅茨克州、第聶伯羅彼得羅夫斯克州及扎波羅熱州交界地區發動大規模反攻。
 
@@ -874,7 +972,7 @@ BBC新聞已聯繫Take-Two Interactive尋求進一步回應。
 
 2026年其中一場規模最大的戰役發生在科斯蒂安蒂尼夫卡（Kostiantynivka）。這座頓涅茨克州城市與鄰近的德魯日基夫卡（Druzhkivka）、克拉馬托爾斯克及斯洛維揚斯克共同構成一道防線。儘管俄軍指揮官自7月起便聲稱已佔領該市，但激烈戰鬥仍在持續。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff9c5%2Flive%2F90cf9910-046c-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一張航拍照片顯示連接俄羅斯與克里米亞的刻赤大橋，該橋最近遭到破壞（烏克蘭國防部21/12/2026發放圖片）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f9c5/live/90cf9910-046c-11f2-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一張航拍照片顯示連接俄羅斯與克里米亞的刻赤大橋，該橋最近遭到破壞（烏克蘭國防部21/12/2026發放圖片）</em></p>
 
 圖像加註文字， 12月18日至20日的襲擊，導致克里米亞大橋的鐵路交通受到嚴重限制。
 
@@ -896,7 +994,7 @@ BBC新聞已聯繫Take-Two Interactive尋求進一步回應。
 
 11月11日，俄羅斯輕型護衛艦「納羅福明斯克號」（Naro-Fominsk）遭到襲擊。10天後，運輸船「斯巴達二號」（Sparta II）在芬蘭灣受損。翌日，俄羅斯輕型護衛艦「墨丘利號」（Merkury）在利比亞城市班加西附近嚴重受損，基輔則表示該艦已被擊沉。貨船「安加拉號」（Angara）亦遭到襲擊。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8913%2Flive%2F962ee830-ff02-11f1-9fa6-cf13276c3d88.jpg.webp&q=75"></div><p align="center"><em>2026年7月7日，烏克蘭首都基輔一棟住宅大樓遭俄羅斯襲擊後嚴重受損，照片從一塊玻璃的圓形破洞往外拍攝</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8913/live/962ee830-ff02-11f1-9fa6-cf13276c3d88.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年7月7日，烏克蘭首都基輔一棟住宅大樓遭俄羅斯襲擊後嚴重受損，照片從一塊玻璃的圓形破洞往外拍攝</em></p>
 
 圖像加註文字， 這場戰爭在經濟、基礎設施及人命方面造成的代價持續上升。
 
@@ -906,7 +1004,7 @@ BBC新聞已聯繫Take-Two Interactive尋求進一步回應。
 
 這場消耗戰仍在持續，但雙方都未能實現各自的主要戰略目標。領土得失的規模越來越小，俄羅斯仍控制烏克蘭約五分之一的領土，包括克里米亞，而經濟、基礎設施及人命方面的代價則持續上升。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3b20%2Flive%2F027a8340-0468-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>烏克蘭士兵在德魯日基夫卡的廢墟中巡邏，沿著一條上方及兩側均設有反無人機防護網的小路，背對鏡頭向前行走（29/11/2026）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3b20/live/027a8340-0468-11f2-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>烏克蘭士兵在德魯日基夫卡的廢墟中巡邏，沿著一條上方及兩側均設有反無人機防護網的小路，背對鏡頭向前行走（29/11/2026）</em></p>
 
 圖像加註文字， 防止俄軍取得戰略性突破，是烏克蘭優先目標之一。
 
@@ -918,7 +1016,7 @@ BBC新聞已聯繫Take-Two Interactive尋求進一步回應。
 
 為確保部隊獲得充足裝備，烏克蘭首先需要發展本國國防工業，減少對外國供應的依賴。其次，烏克蘭需要發展軍事技術，並迅速將成功的創新技術推廣至整支武裝部隊。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Faff7%2Flive%2F558b8fb0-046e-11f2-857b-116d6e26972c.jpg.webp&q=70"></div><p align="center"><em>2026年7月15日，烏克蘭救援人員在扎波羅熱一處遭俄羅斯制導航空炸彈襲擊的住宅區現場展開救援工作</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/aff7/live/558b8fb0-046e-11f2-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=70"></div><p align="center"><em>2026年7月15日，烏克蘭救援人員在扎波羅熱一處遭俄羅斯制導航空炸彈襲擊的住宅區現場展開救援工作</em></p>
 
 圖像加註文字， 烏克蘭防空系統的效能，以及迅速修復受損設施的能力，將至關重要。
 
@@ -935,152 +1033,6 @@ BBC新聞已聯繫Take-Two Interactive尋求進一步回應。
 因此，關鍵的外部因素將包括國際制裁的成效、全球能源價格，以及俄羅斯取得外國技術的能力，而這些因素都會直接影響俄羅斯經濟。
 
 標籤：俄烏戰爭、烏克蘭臨時被佔領土、烏克蘭、俄羅斯、頓巴斯、Donetsk、軍事、國際衝突
-
-
----
-### 跨年煙火為何如此繽紛？揭開絢麗色彩背後的化學原理
-
-*2026-12-31 00:23｜凱薩琳·希斯伍德（Catherine Heathwood）*
-
-煙火透過精確控制時間的化學反應，產生繽紛色彩、圖案與聲響。但儘管人們對煙火懷有深厚情感，未來它們或許不會永遠在夜空中綻放。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F769f%2Flive%2F8aa705d0-feba-11f1-b629-6b90790b66f4.jpg.webp&q=75"></div><p align="center"><em>夜晚的海灘上空，數十朵紅色、橘色、紫色、藍色及綠色煙火綻放，絢麗的色彩倒映在下方水面上。</em></p>
-
-圖像來源， Ras Al Khaimah Tourism Development Authority/Reuters
-
-你知道嗎？如果你在今年跨年夜觀賞煙火表演，其實就是在親眼見證元素週期表中的化學元素如何在頭頂上空發揮作用。
-
-煙火絢麗的色彩與形狀，來自經過精密控制的化學反應。不同的化學物質會在天空中產生不同效果。
-
-一般認為，煙火是中國人在1000多年前發明的。
-
-但究竟是什麼讓煙火如此耀眼？隨著外界愈來愈關注煙火對環境的影響，無人機表演等替代方案是否可能取而代之？
-
-煙火基本上是在紙製或紙板外殼內，同時進行大量化學反應。
-
-煙火內部裝有許多顆粒狀的火藥球，稱為「星體」（stars），它們會產生我們在天空中看到的各種效果。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8e73%2Flive%2F9eae9170-041d-11f2-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>煙火彈置於發射筒內的結構示意圖。電子點火裝置引燃發射藥，將煙火彈射向空中，同時點燃延時引信。當煙火彈升至最高點時，引信點燃爆炸藥，使稱為「星體」的彩色火藥顆粒燃燒並向外散開。</em></p>
-
-這些「星體」含有金屬及其鹽類，燃燒時會發出不同波長的光，因此我們能看到不同顏色。
-
-不過，煙火首先必須升上天空。為此，它需要燃料、提供氧氣的氧化劑，以及啟動反應的點火來源。
-
-英國克蘭菲爾德大學（Cranfield University）國防化學教授傑姬·阿哈萬（Prof Jackie Akhavan）在BBC播客節目《Curious Cases》中表示：「當你施加某種啟動因素，例如熱、光或火花，化學反應就會開始。」
-
-大多數煙火使用的燃料與氧化劑，都混合在火藥之中，也就是俗稱的黑火藥（black powder）。
-
-氧氣必須事先與燃料混合，因為化學反應發生得太快，無法及時從周圍空氣中取得足夠氧氣。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F264a%2Flive%2Fb8c43000-fe06-11f1-8035-77e944f4cbcf.jpg.webp&q=75"></div><p align="center"><em>一枚裝在長桿上的火箭式煙火被點燃後，向下噴出大量金色火花。背景可見屋頂，以及紫色夜空中其他正在綻放的煙火。</em></p>
-
-圖像加註文字， 火箭式煙火中的火藥燃燒時，產生的氣體向下噴出，推動火箭升上天空。
-
-在傳統火箭式煙火中，底部的引信會點燃內部火藥，燃燒時產生大量氣體。
-
-阿哈萬解釋：「氣體會被導向下方，因為火箭通常朝上，所以氣體向下噴出，產生強大的推力，讓火箭升上天空。」
-
-大型專業煙火表演則大多使用從發射筒射出的煙火彈，而非火箭式煙火。這些煙火彈能容納規模更大、設計更複雜的效果。
-
-無論採用哪種方式，煙火在高空爆炸都是另一個獨立步驟。
-
-煙火升空時，延時引信會持續燃燒。理想情況下，當煙火升至最高點時，引信會點燃中央少量的爆炸藥，進而引燃星體，並使其向外散開，形成我們從地面看到的圖案。
-
-藍色是最難製造的煙火顏色，因為它依賴銅化合物。如果溫度太高，藍色就會消失；如果溫度太低，則完全無法產生顏色。
-
-阿哈萬說：「如果你想要藍色，就必須稍微降低溫度。」
-
-白色則是透過讓鎂等金屬在極高溫下燃燒，直到發出白光。
-
-如果加入燃燒時會向下墜落的金屬薄片，就能製造出閃閃發亮的「瀑布」效果。
-
-阿哈萬說：「希望它們在落到地面之前就已經燃燒完畢，這就是我們的計畫。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6b1c%2Flive%2Fbde4d540-041d-11f2-b462-6bbda1ac84cb.png.webp&q=75"></div><p align="center"><em>圖表顯示不同金屬如何產生煙火的各種顏色：鍶產生紅色、鋇產生綠色、銅產生藍色、鈉產生黃色、鍶與銅產生紫色、鍶與鈉或鈣產生橘色，而鎂、鋁、鈦或鋯則產生銀色或白色。</em></p>
-
-煙火的圖案與形狀，取決於星體在煙火彈內部的排列方式。
-
-阿哈萬說：「你可能以為這一切都是魔法，但其實不是。」
-
-例如，如果星體在煙火彈內均勻排列成圓形，夜空中就會出現類似的圖案。
-
-她補充說：「如果排列成心形，綻放時就會呈現心形。」
-
-煙火爆炸後聽到的巨大聲響，則來自高溫氣體突然膨脹，在空氣中產生衝擊波。
-
-煙火公司 Titanium Fireworks 總監達里爾·弗萊明（Darryl Fleming）曾負責倫敦跨年煙火表演，以及2012年奧運與帕運典禮的煙火設計。
-
-對他而言，要設計一場令人驚嘆的煙火表演，最重要的是如何將所有元素組合起來。
-
-他說：「你已經掌握了所有這些工具，接下來就是為不同場合選擇最合適的效果。」
-
-然而，正是讓煙火如此壯觀的化學反應，也意味著它必須付出環境代價。
-
-今年印度教排燈節（Diwali）前夕，煙火使印度首都德里的空氣品質 惡化至十年來排燈節期間最差的水平 。
-
-英國伯明翰大學（University of Birmingham）研究人員指出，煙火中的化學反應可能在表演期間及結束後不久，增加空氣中的懸浮微粒濃度。
-
-研究人員表示，短期吸入這些微粒可能加劇氣喘及其他呼吸道疾病。
-
-這些微粒加上煙火釋放的氣體，也可能降低肺功能，並誘發心血管問題。
-
-兒童、老年人及原本患有疾病的人尤其容易受到影響。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9d36%2Flive%2Fed4d25e0-fdff-11f1-b16b-6d56b4275ee4.jpg.webp&q=75"></div><p align="center"><em>2026年11月10日，印度新德里印度門前，一家人沿著兩旁設有路燈的空曠道路行走，朝向遠方一座大型紀念建築前進。濃厚的灰色霧霾使建築物幾乎無法辨認。</em></p>
-
-圖像加註文字， 煙火可能加劇德里等城市的空氣污染。今年排燈節期間，德里的空氣品質進一步惡化。
-
-包括阿哈萬在內的研究人員，已致力開發產生較少煙霧的「更環保」替代方案。
-
-如今已有不含硫的火藥，可以減少二氧化硫排放。
-
-阿哈萬指出，二氧化硫「吸入人體並不是什麼好事」。
-
-但她也表示，煙火能變得多環保仍有其極限。
-
-為了產生紅色與綠色，製造商仍需要使用鍶、鋇及銅等金屬。
-
-她說：「你無法改變這些顏色所需的材料。」
-
-煙火爆炸產生的巨大聲響，也可能干擾野生動物。
-
-研究發現，包括馬在內的許多動物會出現負面反應，例如奔跑逃離；鳥類則可能出現飛行模式受到干擾的情況。
-
-製造商正嘗試開發聲音較小的煙火，例如使用更薄的紙張製作外殼，使煙火在較低壓力下就能爆開，從而降低爆炸聲響。
-
-但阿哈萬表示，要製造完全無聲的煙火是不可能的。
-
-不過，巴西製作公司 Flyworks Drone Show 的合夥人兼執行製作人塞爾吉奧·特瓦爾多夫斯基（Sérgio Twardowski）向BBC國際部表示，無人機表演的目標應是創造全新的體驗，而不是複製煙火表演。
-
-他說：「我們可以創造一幅影像，讓它停留在天空中，賦予它生命，再將它轉變成另一幅影像。」
-
-為迎接2026年，他的團隊使用1,250架無人機，在巴西科帕卡班納海灘（Copacabana）上空，營造出基督救世主像從海中升起的視覺效果。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F11a9%2Flive%2F290b1500-fe10-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>數百架發光無人機在海面上空排列成基督救世主像的形狀，海灘上聚集了大批觀眾。</em></p>
-
-圖像加註文字， 去年里約熱內盧跨年慶祝活動期間，Flyworks Drone Show使用1,250架無人機，在空中呈現這座城市著名的基督救世主像。
-
-圖像來源， Flyworks Drone Show
-
-無人機可以在空中形成肖像、文字、標誌，甚至是觀眾能直接朝天空掃描的有效二維碼（QR Code）。
-
-特瓦爾多夫斯基說：「長久以來，我們一直把慶祝活動的盛大程度與它製造的聲響大小聯繫在一起。無人機讓我們有機會挑戰這種關係。」
-
-完全使用LED無人機的表演，不會產生煙霧、燃燒微粒、碎片或爆炸。
-
-他指出：「煙火製造出來，就是為了在幾秒鐘內燃燒殆盡。」相比之下，同一批無人機可以重複用於數百場表演。
-
-他坦言：「無人機含有電池及電子零件，需要消耗能源，也會產生一些噪音。」
-
-特瓦爾多夫斯基預期，十年後，無人機將在許多慶祝活動中取代煙火，而煙火則會保留在部分文化及傳統活動中，同時也會出現更多結合兩者的混合式表演。
-
-他認為，最大的障礙是人們對煙火的情感與文化依戀。
-
-「傳統不會只是因為出現更有效率的技術就消失。只有當人們發現新的體驗，並能賦予它同樣的情感價值時，傳統才會改變。」
-
-「我相信，我們將看到新一代兒童在成長過程中，把新年的到來與天空中的影像及故事聯繫起來，就像過去幾代人把跨年慶祝與煙火聯繫在一起一樣。」
-
-標籤：Fireworks、New Year、無人機、Chemistry、Metal、科學天地、化學工業、娛樂、歷史
 
 
 ---

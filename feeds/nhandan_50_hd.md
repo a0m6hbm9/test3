@@ -904,51 +904,13 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 
 ---
-### 越共中央总书记、国家主席苏林向2027-2030年任期越南驻外大使和首席代表颁发任命书
-
-*2026-12-30 22:48｜Nhan Dan Online*
-
-12月30日傍晚，越南外交部与国家主席办公厅在河内联合举行仪式，向2027-2030年任期越南驻外大使和首席代表颁发任命书。越共中央总书记、国家主席苏林主持仪式。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmemtlozc-GdfBirxoYjBdoX9hkBIcxBDHd0DRWduHInA%2Ftiepds2.jpg.avif&q=75"></div>
-
-苏林总书记、国家主席会见2027-2030年任期越南驻外大使和首席代表。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmemtlozc-GdfBirxoYjBdoVOkYynozFtisQEYTA0HnYK%2Ftiepds3.jpg.avif&q=75"></div>
-
-苏林总书记、国家主席向2027-2030年任期越南驻外大使和首席代表颁发任命书。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmemtlozc-GdfBirxoYjBdoXZ53yg0f90ozHgRjY-WJB9%2Ftiepds4.jpg.avif&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmemtlozc-GdfBirxoYjBdoV-D7OYepyn-wQUHaH72Xb-%2Ftiepds5.jpg.avif&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmemtlozc-GdfBirxoYjBdoUhu4zlR4Sw6kkMJpi6cEdT%2Ftiepds6.jpg.avif&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmemtlozc-GdfBirxoYjBdoVcToKqHXUCLChKXLAlOH8S%2Ftiepds7.jpg.avif&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmemtlozc-GdfBirxoYjBdoVvvQMK3vnUZQ1WMAV4wMFt%2Ftiepds8.jpg.avif&q=75"></div>
-
-越共中央政治局委员、外交部部长黎怀忠在仪式上发表讲话。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmemtlozc-GdfBirxoYjBdoXffGBqukxznF27XplJFE4Z%2Ftiepds9.jpg.avif&q=75"></div>
-
-苏林总书记、国家主席在仪式上致辞。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmemtlozc-GdfBirxoYjBdoUPqK-x4bT8-aQsUHKcQvOQ%2Ftiepds10.jpg.avif&q=75"></div>
-
-任命书颁发仪式场面。
-
-標籤：苏林总书记、国家主席、2027-2030年任期、越南驻外大使、首席代表、颁发任命书、'苏林总书记、颁发任命书'
-
-
----
 ### 纪念古巴革命胜利68周年：越古团结情谊深厚
 
 *2027-01-01 18:52｜更新：2027-01-02 04:42｜Nhan Dan Online*
 
 古巴驻越南大使馆1月1日上午在河内市南门坊骚坛花园举行古巴革命胜利68周年（1959年1月1日～2027年1月1日）纪念活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUKF6gXCXQwiMgU9MTOJ2t6XecK6Il0Yl5rATgss6Nz_NtyVdeBn4MC4KohHUYn7G5Pe0jaEf9j97CjKSyh0RFGsF-ZOuI4PKNvLd5rdl8jdXOMX1cdCK5N_LyXFuxfMCv7xcbx8JKZUqCEow_0szO7N%2Fvnanet-potal-ky-niem-68-nam-cach-mang-cuba-thanh-cong-tham-tinh-doan-ket-viet-nam-cuba.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUKF6gXCXQwiMgU9MTOJ2t6XecK6Il0Yl5rATgss6Nz_NtyVdeBn4MC4KohHUYn7G5Pe0jaEf9j97CjKSyh0RFGsF-ZOuI4PKNvLd5rdl8jdXOMX1cdCK5N_LyXFuxfMCv7xcbx8JKZUqCEow_0szO7N/vnanet-potal-ky-niem-68-nam-cach-mang-cuba-thanh-cong-tham-tinh-doan-ket-viet-nam-cuba.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 古巴驻越南大使罗赫略·波兰科·富恩特斯（Rogelio Polanco Fuentes）、巴勒斯坦驻越大使沙迪·阿布·扎尔卡（Shadi Abu Zarqa）以及越南友好组织联合会、越古友好协会、各社会团体代表、越南友好人士和旅越古巴人出席活动。
 
@@ -994,7 +956,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 *2027-01-01 18:37｜更新：2027-01-01 19:53｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUKFtIt0dv9-h5SyfQx3iAfZgouBJNv7RcNhJEtKnKoZsV_SkJBN1k1CVbL5tbzwhcHUkvink-MvMZlyjyv2x8MFRmEzOD-YjYA04y3xMvYDfy17SNTB1w-ZQeO9FPF1BdBB1b2-Ks-PEl0ry0tRpiqKLK9XwqV6k0iFABX5gTt5-aQpNUTXwnc3_YHeYBVO3ek%2Fpotal-chuyen-gia-argentina-de-cao-vai-tro-lanh-dao-cua-dang-cong-san-viet-nam-trong-giai-doan-phat-trien-moi-8982362.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUKFtIt0dv9-h5SyfQx3iAfZgouBJNv7RcNhJEtKnKoZsV_SkJBN1k1CVbL5tbzwhcHUkvink-MvMZlyjyv2x8MFRmEzOD-YjYA04y3xMvYDfy17SNTB1w-ZQeO9FPF1BdBB1b2-Ks-PEl0ry0tRpiqKLK9XwqV6k0iFABX5gTt5-aQpNUTXwnc3_YHeYBVO3ek/potal-chuyen-gia-argentina-de-cao-vai-tro-lanh-dao-cua-dang-cong-san-viet-nam-trong-giai-doan-phat-trien-moi-8982362.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 在亚太地区日益成为全球经济和政治格局演变焦点的背景下，越南正彰显其在区域合作机制中发挥主动和积极作用，同时为促进全球多边主义作出日益突出的贡献。这是阿根廷共产党国际关系书记马塞洛·罗德里格斯先生（Marcelo Rodriguez）作出的评价。
 
@@ -1132,7 +1094,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 *2026-12-29 22:31｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEtBBS1-wvXHoaw_dvck-cMTCDFCt-vVVioSxNA6M6gSA%2Fthevangsua.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEtBBS1-wvXHoaw_dvck-cMTCDFCt-vVVioSxNA6M6gSA/thevangsua.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 面对毁灭性捕捞导致水产资源面临枯竭的风险，越南宁平省同步实施多项措施，加强捕捞活动管控、严厉打击违法行为并提高民众遵法守法意识，以实现保护水产资源、维护生态平衡及推动可持续渔业发展的目标。
 
@@ -1158,7 +1120,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 *2026-11-03 11:25｜更新：2026-11-04 04:15｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hMa_715hn0mPdmuIOvsiwo8XG8fCSmVKghKMP9LMzuzQ%2F311tauca.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hMa_715hn0mPdmuIOvsiwo8XG8fCSmVKghKMP9LMzuzQ/311tauca.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 目前，海防市已完成VNFishbase和VNeID系统中的全部渔船数据标准化和清理工作，同时确保所有长度15米以上的渔船接入渔船航行监控系统（VMS）。该市继续加强渔船管理和捕捞活动监管，加大宣传力度，提高渔民对防范非法、不报告和不受管制（IUU）捕捞的认识和责任意识。
 
@@ -1184,7 +1146,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 *2026-05-08 09:22｜更新：2026-05-08 10:35｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHSvO_L60TO1pjZOhXSDT3GMS_j-2Xks6SYirqQK0nSxfLWAYeOzhVx1UAYSnuaCFy1glJu3Cz4vGCg1oKOvzdEac0y2GzEfWRcERKZBcDGfVJsTfiotbdk4RdMbL4ymIb2bw0RC25o3IbdCzjsWHna%2Fvnanet-khanh-hoa-phat-trien-kinh-te-tu-nhan-dong-luc-moi-cua-kinh-te-dia-phuong-8166967jpg.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHSvO_L60TO1pjZOhXSDT3GMS_j-2Xks6SYirqQK0nSxfLWAYeOzhVx1UAYSnuaCFy1glJu3Cz4vGCg1oKOvzdEac0y2GzEfWRcERKZBcDGfVJsTfiotbdk4RdMbL4ymIb2bw0RC25o3IbdCzjsWHna/vnanet-khanh-hoa-phat-trien-kinh-te-tu-nhan-dong-luc-moi-cua-kinh-te-dia-phuong-8166967jpg.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 据越通社报道，实施一年多来，越共中央政治局关于发展私营经济的第68号决议已在政策以及企业界的认知和行动方面产生了显著变化。在政府推动体制改革、削减行政手续和合规成本的背景下，这些影响正逐步显现，开辟了新的增长空间。
 
@@ -1216,7 +1178,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 *2026-06-04 18:55｜更新：2026-06-04 19:19｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o%2Fviet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o/viet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 6月4日下午，越南外交部发言人范秋姮在外交部例行记者会上回答记者关于中国与荷兰近期就荷兰海军护卫舰德- 鲁伊特（De Ruyter）号在越南黄沙群岛附近海域活动发表的声明提出的提问时表示：
 
@@ -1240,7 +1202,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 *2026-12-26 22:14｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEWwDbVAyuDQwNQEByNSZqlqesEc27nI7DN-fk7MBnMxgjqqwhd7LsZRDNqmNcoyNDbqFLztHyMxcOqJxQBPh0wT7CjLKdR7l1T6ee0g24acOErxqS47gV08fF9pivZmIk%2Fvnanet-potal-phat-huy-gia-tri-van-hoa-muong-tao-suc-hut-du-lich-o-ninh-binh.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEWwDbVAyuDQwNQEByNSZqlqesEc27nI7DN-fk7MBnMxgjqqwhd7LsZRDNqmNcoyNDbqFLztHyMxcOqJxQBPh0wT7CjLKdR7l1T6ee0g24acOErxqS47gV08fF9pivZmIk/vnanet-potal-phat-huy-gia-tri-van-hoa-muong-tao-suc-hut-du-lich-o-ninh-binh.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 依托芒族文化价值优势，宁平省各地正逐步将文化转化为旅游发展资源。通过保护和传承民间艺术形式、传统习俗与特色饮食，并将其与体验活动有机结合，当地成功打造了独具魅力的旅游目的地，为民众开辟了可持续的生计发展新路径。
 
@@ -1508,7 +1470,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 *2027-01-01 16:55｜更新：2027-01-01 19:25｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo1mLMG5LcOsX5Zv2vrFZTRhHkO3i02eaoDnB-9VyY4dbg%2F01-6416.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo1mLMG5LcOsX5Zv2vrFZTRhHkO3i02eaoDnB-9VyY4dbg/01-6416.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 新年曙光初现，预示着2027年将为胡志明市带来诸多新变化、成就与欢乐。在2026年努力推动经济增长和发展实现突破，同时关心民众生活、落实社会保障计划之后，迈入新的一年，胡志明市将继续朝着可持续增长的目标迈进，把经济发展与文化、社会保障和环境保护相结合；保障国防安全；加强对外工作和国际融入。
 
@@ -1673,3 +1635,21 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 立陶宛即将开启的为期六个月的欧盟理事会轮值主席国任期，并非仅仅是一个具有礼仪性质的轮值任期，而是塑造欧盟下一阶段发展面貌的关键节点。若立陶宛能够成功破解预算难题、为经济注入新的活力并保持对外关系的平衡，2027年或将为欧盟提供契机，使其将眼前的考验转化为推动未来发展的契机。（完）
 
 標籤：立陶宛、欧盟轮值主席国、欧盟、'立陶宛、欧盟'
+
+
+---
+### 印度尼西亚地震致多处建筑受损
+
+*2026-12-31 15:46｜Nhan Dan Online*
+
+12月31日，印度尼西亚东爪哇省近海发生强烈地震，造成多处建筑受损，引发民众恐慌，不少民众纷纷跑出家门。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.nhandan.vn%2Fassets%2Fweb%2Fstyles%2Fimg%2Fshare_fb.jpg&q=75"></div>
+
+据美国地质调查局（USGS）消息，此次地震震级为6.0级，震中位于东爪哇省博约拉朗镇以南约146公里处，震源深度为67公里。与此同时，根据印度尼西亚气象、气候和地球物理局（BMKG）更新的数据，此次地震震级为6.4级，震源深度为71公里，不存在引发海啸的风险。
+
+旅游名城日惹市震感强烈，巴厘岛和龙目岛上的居民也感受到了轻微震动。据当地防灾部门介绍，震中附近一些地方的政府办公楼已遭受损坏。目前尚无人员伤亡报告。
+
+印度尼西亚位于环太平洋地震带，地震频发。今年8月，该国东部弗洛勒斯岛近海发生7.7级地震，造成100多人死亡。（完）
+
+標籤：印度尼西亚、东爪哇省、强烈地震、建筑受损、民众恐慌、6.0级、'印度尼西亚、6.0级'

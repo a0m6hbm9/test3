@@ -352,13 +352,37 @@
 
 
 ---
+### 2027年首个交易日，SJC金片每两上涨40万元
+
+*2027-01-02 10:18｜海燕*
+
+2027年1月2日上午，SJC将金片和金戒的买入价、卖出价均上调每两40万元，金片价格升至每两1亿2950万元至1亿3350万元。这也是2027年的首次调价。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_02/img-0122-1878.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年伊始，SJC金价出现调整。</em></p>
+
+1月2日上午8时34分，西贡金银珠宝一成员有限责任公司（SJC）公布金片买入价和卖出价分别为每两1亿2950万元和1亿3350万元，较开市前每两1亿2910万元和1亿3310万元的报价，买卖双向均上涨40万元。SJC自2026年最后一个交易日以来，维持开市前报价不变，直至元旦假期结束。SJC买入价与卖出价之间的差额仍为每两400万元。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_02/img-0123-1960.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Kte</em></p>
+
+2027年1月2日上午公布的SJC金价表。截图
+
+开市前，DOJI、PNJ和宝信明珠的金片报价均为每两1亿2910万元至1亿3310万元，富贵报价为每两1亿2950万元至1亿3350万元。在胡志明市，媚红金店的金片报价为每两1亿3200万元至1亿3350万元。SJC调价后，两家金店的卖出价相同，但媚红的买入价比SJC高出每两250万元，买卖价差维持在每两150万元。
+
+SJC 99.99%纯金戒（1钱、2钱和5钱规格）的买入价和卖出价也均上调每两40万元，升至每两1亿2930万元至1亿3330万元。开市前，DOJI金戒报价为每两1亿2900万元至1亿3350万元，宝信明珠为每两1亿2990万元至1亿3390万元，富贵为每两1亿2950万元至1亿3310万元。PNJ金戒价格仍是大型企业中最低，为每两1亿2600万元至1亿3050万元。
+
+越南国内市场以SJC金片每两1亿2910万元至1亿3310万元的价格结束2026年。年末最后两个交易日，金价波动较大。周三交易期间，SJC金片价格一度下调每两200万元，跌至每两1亿2840万元至1亿3240万元，随后又回升。
+
+標籤：SJC金片、金价、金戒、黄金价格、西贡金银、DOJI、PNJ、宝信明珠、富贵、媚红金店
+
+
+---
 ### 加拿大回应美国对进口乘用车及汽车零部件加征35%关税
 
 *2027-01-02 09:07｜更新：2027-01-02 09:07｜青海/越通社*
 
 据nationalnewswatch.com网站1月1日报道，美国总统唐纳德·特朗普签署行政令，承诺对从加拿大进口的乘用车和汽车零部件征收35%关税。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_02%2Fpotal-my-tang-thue-nhap-khau-o-to-va-phu-tung-tu-canada-len-35-9257871-9507.jpeg&q=75"></div><p align="center"><em>美国纽约街头行驶的汽车。图：新华社/越通社发</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_02/potal-my-tang-thue-nhap-khau-o-to-va-phu-tung-tu-canada-len-35-9257871-9507.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国纽约街头行驶的汽车。图：新华社/越通社发</em></p>
 
 对于符合《美墨加协定》（USMCA）优惠条件的加拿大乘用车及核心汽车零部件，白宫表示，该关税仅适用于其中非美国原产部分的价值。美国最新出台的关税措施进一步加剧了双方原本就存在的贸易争端。此前，美国已对加拿大钢铁和铝产品征收高额关税。作为与美国更广泛贸易谈判的一部分，"枫叶之国"已经和正在在寻求豁免上述关税。
 
@@ -382,7 +406,7 @@
 
 据越通社驻特拉维夫记者报道，以色列国防军（IDF）1月2日通报，发现伊朗向以色列发射弹道导弹，并警告以色列中部地区及耶路撒冷将响起防空警报。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_02%2Fimg-0118-745.jpeg&q=75"></div><p align="center"><em>伊朗发射弹道导弹回应以色列。资料图片：IRNA／越通社供图</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_02/img-0118-745.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗发射弹道导弹回应以色列。资料图片：IRNA／越通社供图</em></p>
 
 目前，以色列防空部队正采取拦截措施。警报响起地区的居民被要求迅速进入避难所，并继续遵守以色列本土守备司令部的指示。
 
@@ -406,7 +430,7 @@
 
 据新华社报道，以色列国防军发言人办公室2日凌晨证实，以国防军与美军针对伊朗境内目标发起联合军事打击。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_10%2F2025010223af3d345d964839abda037f45356e60-2025010218551cea28f44edabf4025a4c3e111b7-6723-9642.jpg&q=75"></div><p align="center"><em>游客在新加坡樟宜机场值机柜台前排队。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2027/cqjwqcadl/2026_12_10/2025010223af3d345d964839abda037f45356e60-2025010218551cea28f44edabf4025a4c3e111b7-6723-9642.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>游客在新加坡樟宜机场值机柜台前排队。</em></p>
 
 標籤：以军、美军、伊朗、联合军事打击、以色列国防军、军事资产、军事指挥官、导弹发射阵地、防空系统、军事行动
 
@@ -416,7 +440,7 @@
 
 *2027-01-02 06:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_01%2Fdai-su-lao-tai-viet-nam-3634.jpg&q=75"></div><p align="center"><em>老挝驻越南大使坎葆·恩塔万。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_01/dai-su-lao-tai-viet-nam-3634.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>老挝驻越南大使坎葆·恩塔万。</em></p>
 
 据越通社报道，老挝驻越南大使坎葆·恩塔万表示，老挝与越南特殊关系正迈入新的发展阶段，其中，科技、数字化转型和网络安全正成为日益重要的合作领域。
 
@@ -428,7 +452,7 @@
 
 这一领域的一项重要成果是越南协助老挝建设国家人口管理和公民身份识别系统。该项目根据两党、两国高层领导人达成的协议，于2024年7月启动。2025年7月30日，老挝公安部为公民身份证生产系统举行了竣工仪式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbap01zKvq8u78ghJEVeP9FCWnojHcENOrb7j_eEPQrJ2E51fNhOmrhF42d5okK11SAMXFEdp8XW_vBJI_JMIA-uN9d4ARdERghEarG2IvtcTR4DpKorPH-hWlUIk5dxbK7b2Y_X52wqZ_B4BCaGjSNUH1dGqwM7bUZzWSaqcKQbFd595RKK2E6VtD3XBgl1TrImQuQgeIwS-DZTjkoSNEzWzeXb1nz9La5s844EVjbnN8%2Fvnanet-thu-tuong-le-minh-hung-va-thu-tuong-lao-saleumxay-kommasith-thuc-hien-nghi-thuc-ban-giao-he-thong-quan-ly-dan-cu-va-can-cuoc-cong-dan-tai-lao-anh-ttxvn.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbap01zKvq8u78ghJEVeP9FCWnojHcENOrb7j_eEPQrJ2E51fNhOmrhF42d5okK11SAMXFEdp8XW_vBJI_JMIA-uN9d4ARdERghEarG2IvtcTR4DpKorPH-hWlUIk5dxbK7b2Y_X52wqZ_B4BCaGjSNUH1dGqwM7bUZzWSaqcKQbFd595RKK2E6VtD3XBgl1TrImQuQgeIwS-DZTjkoSNEzWzeXb1nz9La5s844EVjbnN8/vnanet-thu-tuong-le-minh-hung-va-thu-tuong-lao-saleumxay-kommasith-thuc-hien-nghi-thuc-ban-giao-he-thong-quan-ly-dan-cu-va-can-cuoc-cong-dan-tai-lao-anh-ttxvn.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 越南政府总理黎明兴（左五）与老挝总理沙伦塞·贡马西（左六）同两国代按下按钮，共同启动老挝建设国家人口管理和公民身份识别系统（LAeID）。图自越通社
 
@@ -442,7 +466,7 @@
 
 这些倡议表明，老挝与越南的合作正从国防、安全和经济发展等传统领域，拓展至科学、技术、创新和数字治理领域。这种合作不仅有助于提升老挝的体制和技术能力，也为区域数字互联互通、网络安全和可持续发展作出贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbap01zKvq8u78ghJEVeP9FCWVGYLpzhJgQvF_egioGNn25T_qZG7ltQ4ZxIN6hhJRotCROGJXQ_hqMVIUeJM4QDF7daS21iRoYWasQCz1V_E2PmB9hcdc8ywGxZ6xdBbVI-x_HmagFN320BTv1rWmP1vE1coPMsZ82Y_QK-Y7SggzQGP-2I32_iN-TgY55-hZKyU1JNTYA2GUkZPEwIB6g_AYlJwuFamv8HIW3O5Fnk_L3lN75Zb-PTAAS8l64KGi1W5utLcJENL2Iupg1nqHOEzP8ZTLl6LD-ZclZq1KK3N2%2Fvnanet-toi-2612026-tai-ha-noi-tong-bi-thu-to-lam-va-phu-nhan-chu-tri-tiec-chieu-dai-trong-the-chao-mung-tong-bi-thu-chu-tich-nuoc-lao-thongloun-sisoulith-va-phu-nhan-tham-cap-nha-nuoc-toi-viet-nam-anh-vna.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbap01zKvq8u78ghJEVeP9FCWVGYLpzhJgQvF_egioGNn25T_qZG7ltQ4ZxIN6hhJRotCROGJXQ_hqMVIUeJM4QDF7daS21iRoYWasQCz1V_E2PmB9hcdc8ywGxZ6xdBbVI-x_HmagFN320BTv1rWmP1vE1coPMsZ82Y_QK-Y7SggzQGP-2I32_iN-TgY55-hZKyU1JNTYA2GUkZPEwIB6g_AYlJwuFamv8HIW3O5Fnk_L3lN75Zb-PTAAS8l64KGi1W5utLcJENL2Iupg1nqHOEzP8ZTLl6LD-ZclZq1KK3N2/vnanet-toi-2612026-tai-ha-noi-tong-bi-thu-to-lam-va-phu-nhan-chu-tri-tiec-chieu-dai-trong-the-chao-mung-tong-bi-thu-chu-tich-nuoc-lao-thongloun-sisoulith-va-phu-nhan-tham-cap-nha-nuoc-toi-viet-nam-anh-vna.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 2026年1月26日晚，越南党中央总书记苏林及夫人在河内主持宴会，欢迎老挝人民革命党中央总书记、国家主席通伦·西苏里及夫人对越南进行国事访问。图自越通社
 
@@ -464,7 +488,7 @@
 
 据越通社报道，越南主办2027 APEC“越南年”，不仅为提升国家地位、促进经济合作和宣传国家形象带来机遇，也为海外越南人社群发挥知识、经验和国际关系网络等优势创造了更广阔的空间，使其能够为祖国发展作出切实贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0111-6371.jpeg&q=75"></div><p align="center"><em>韩国越南人总会（AVCK）主席、韩国越南企业协会（BAViK）主席陶俊雄在2026年12月于首尔举办的2026年在韩越南人社群咨询员研讨会上发表讲话。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0111-6371.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国越南人总会（AVCK）主席、韩国越南企业协会（BAViK）主席陶俊雄在2026年12月于首尔举办的2026年在韩越南人社群咨询员研讨会上发表讲话。图自越通社</em></p>
 
 在接受越通社驻首尔记者采访时，韩国越南人总会（AVCK）主席、韩国越南企业协会（BAViK）主席陶俊雄表示，他期待2027 APEC“越南年”成为推动越南与各成员经济体加强联系的动力，同时创造机遇，将海外越南人的资源转化为经济、科技和人力资源发展等领域的具体合作活动。
 
@@ -494,7 +518,7 @@
 
 值2027年新年和古巴革命胜利68周年（1959年1月1日—2027年1月1日）之际，古巴国家主席米格尔·迪亚斯-卡内尔向全国人民发表新年贺词，强调团结精神、克服困难的意志以及建设国家的坚定决心。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftmxpcwvo%2F2027_01_01%2F1000045802-1584.png&q=75"></div><p align="center"><em>2026年12月28日，古巴国家主席米格尔·迪亚斯-卡内尔（中）与多位领导人在哈瓦那参加游行，抗议美国的袭击。图：新华社/越通社</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2027/tmxpcwvo/2027_01_01/1000045802-1584.png"></div><p align="center"><em>2026年12月28日，古巴国家主席米格尔·迪亚斯-卡内尔（中）与多位领导人在哈瓦那参加游行，抗议美国的袭击。图：新华社/越通社</em></p>
 
 在2026年12月31日通过社交媒体发布的新年贺词中，古巴国家主席米格尔·迪亚斯-卡内尔呼吁2027年进一步加强全民团结，同时感谢人民在过去一年面对困难和挑战时所展现出的坚韧精神。
 
@@ -507,72 +531,6 @@
 与此同时，古巴外交部长布鲁诺·罗德里格斯·帕里利亚强调，2027年1月1日是古巴革命胜利68周年（1959—2027年）。这场革命开启了近七个世纪以来国家建设的新征程，致力于维护独立、主权、尊严和社会公平，同时推动国际团结精神。他重申，古巴将继续为改善人民生活而努力，并坚定捍卫已经取得的各项成果。
 
 標籤：古巴革命胜利、古巴国家主席、新年贺词、米格尔·迪亚斯-卡内尔、古巴
-
-
----
-### 越南在联合国的多边外交：坚定、自信、负责任
-
-*2027-01-01 20:35*
-
-据越通社报道，2026年，世界发生深刻变化，越南在联合国留下了鲜明印记。值新的一年到来之际，越南常驻联合国代表团团长杜雄越大使接受了越通社记者采访，就越南2026年的贡献成果以及2027年的工作方向分享了看法。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Fpotal-doi-ngoai-da-phuong-viet-nam-tai-lhq-vung-vang-tu-tin-va-trach-nhiem-9257160-3688.jpg&q=75"></div><p align="center"><em>越南常驻联合国代表团团长杜雄越大使接受越通社记者采访。图自越通社</em></p>
-
-杜雄越大使指出，2026年从年初到年末，我们目睹了单边主义、强权政治和使用武力的行为日益增多，违反《联合国宪章》和国际法的现象不断出现。这一趋势令人深感担忧，尤其是对中小国家而言，因为此类先例会侵蚀以主权平等、尊重各国独立、主权和领土完整为基础的国际关系价值观和准则。
-
-与此同时，持续不断的冲突和动荡，以及贫困、气候变化和自然灾害带来的影响，使人道主义援助需求不断增加，而世界却将越来越多的资源投入军备竞赛。2025年，全球军费开支连续第11年增长，达到2.887万亿美元，是全球官方发展援助（ODA）总额的16倍以上。
-
-联合国也继续面临分歧和大国竞争，阻碍了国际社会为诸多全球性问题寻求解决方案的努力。仅2026年联合国常规预算就降至34.5亿美元，比2025年减少9%以上。
-
-然而，正是在这一困难背景下，多边合作仍然取得了一些值得关注的积极进展。首先，各国继续就制定国际法和构建新的合作框架达成共识。《国家管辖范围以外区域海洋生物多样性养护和可持续利用协定》（BBNJ协定）于2026年1月正式生效。此外，通过全球人工智能（AI）治理对话进程，各国也正在逐步构建国际合作框架，推动这一对人类未来发展具有特殊重要意义的领域开展合作。
-
-其次，多边合作继续取得切实成果，直接惠及民众生活。过去一年，尽管面临诸多财政困难，联合国及其合作伙伴仍向9500万人提供了救援物资和基本服务。
-
-第三，困难尤其是财政危机，也成为联合国加快改革、创新运作方式的动力。经过近两年的实施，联合国“UN80倡议”在精简机构、解决职能和任务重叠问题以及加强联合国系统内各机构协调等方面取得了一些初步成果。
-
-由此可见，即使在最困难的时期，联合国仍然是汇聚和协调国际社会力量、维护和平、促进可持续发展以及应对全球性挑战的不可替代的中心。
-
-随着世界日益朝着多极化、多中心化方向发展，我们更加需要一个以联合国为核心、更加持久、民主和高效的多边体系。在这一体系中，无论国家大小，都应在制定共同原则和规则方面享有平等发言权，并都有责任遵守这些原则和规则。
-
-谈及越南2026年在联合国留下的突出烙印时，杜雄越大使表示，2026年是贯彻落实越南共产党第十四次全国代表大会《决议》的第一年。其中明确将对外工作和国际融合作为“重要且经常性任务”。在联合国，越南全面、协调地开展各项对外工作，为维护和平稳定的环境、最大限度地保障国家和民族利益、提升越南地位以及调动服务国家发展的资源作出贡献。
-
-在此背景下，杜雄越大使强调过去一年越南取得的五项突出成果。
-
-第一，党中央总书记、国家主席苏林率领越南高级代表团出席第81届联合国大会高级别周。苏林总书记、国家主席在这一全球最大多边论坛上，传递了越南坚持独立自主、热爱和平、满怀信心迈入发展新时代的信息，同时提出了重要合作方向，旨在巩固互信、推动公平和以人为本的发展，确保科技进步服务于各国和全体人民的利益。其间，苏林总书记、国家主席还见证了越南与联合国有关机构签署2027—2031年合作文件的仪式，进一步加强联合国资源、知识和经验与越南国家发展优先事项之间的紧密联系。
-
-第二，越南首次担任《不扩散核武器条约》（NPT）第十一次审议大会主席。该审议进程是国际和平与安全领域最重要、最复杂的多边进程之一。尽管大会未能就最终文件达成共识，但在核军备竞赛风险加剧的背景下，越南为维持对话、缩小分歧以及巩固各国对该条约的承诺所作出的努力，得到了国际社会的认可和高度评价。
-
-其后，越南牵头起草并推动联合国大会通过了关于“《不扩散核武器条约》缔约国第十二次审议大会及其筹备委员会”的决议，正式启动该条约的下一轮审议周期。
-
-第三，越南在国际法律领域的融入进程中继续取得重要进展。副教授、博士阮氏兰英成为首位当选国际海洋法法庭（ITLOS）法官的越南人，并在首轮投票中获得亚太地区最高票数。
-
-继2025年在河内成功举办《联合国打击网络犯罪公约》开放签署仪式后，2026年4月17日，越南提交了《河内公约》批准书，为推动该公约早日生效作出了贡献。
-
-第四，越南继续扩大参与联合国维和行动的规模并提升参与质量。除派遣军队和公安军官以个人身份在各特派团及联合国总部执行任务外，越南还向南苏丹部署了第八批二级野战医院、向阿卜耶伊地区部署了第五工兵队，共派出近250名干部和战士。特别是，越南首次举办的参谋军官培训班获得联合国标准认证，为越南进一步参与各国维和人员培训和能力建设工作创造了机遇。
-
-令人欣慰的是，越南维和部队近日收到联合国主管和平行动事务的副秘书长让-皮埃尔·拉克鲁瓦（Jean-Pierre Lacroix）的表扬信。信中特别高度评价了越南驻阿卜耶伊地区第四工兵队的专业精神、业务能力和敬业精神。
-
-第五，联合国大会通过了由越南倡议、103个国家共同提案的2027—2036年“文化促进可持续发展国际十年”决议。越南将文化作为发展资源和动力的党和国家重要主张付诸实践，与联合国教育、科学及文化组织（UNESCO）及有关国家共同建立了为期十年的全球合作框架，推动文化在全球发展议程中获得更加重要的地位。
-
-在纽约开展的文化外交活动也给国际友人留下了美好印象。从“越南：通过电影和音乐展现祖国历程”活动，到在联合国总部举办的越南美食和咖啡文化推介活动，都进一步拉近了越南国家和人民与国际友人之间的距离。
-
-回顾上述成果可以看出，越南多边外交正朝着更加坚定、更加自信的方向发展。越南日益受到信任，被委以主持和协调复杂进程的重任。这些进程要求协调各国之间的分歧，特别是大国之间的分歧。与此同时，越南也日益主动提出倡议，争取各国支持那些既符合越南利益和优势、又回应国际社会共同关切的议题。
-
-在最近的一次会晤中，联合国秘书长安东尼奥·古特雷斯指出，越南正成为更加公平的多极世界秩序中的坚定支柱之一。这既是对越南的高度认可，也体现了联合国和国际友人对越南国际信誉、地位及贡献能力的期待。杜雄越大使认为，这种信任和期待是在长期发展过程中逐步积累起来的，源于越南革新事业和国家发展取得的成就、对外路线的一贯性，以及越南在处理共同事务时所秉持的真诚、虚心、客观、平衡和负责任的态度。这也是越南有信心在未来承担更大责任的重要基础。
-
-2027年是越南加入联合国50周年。关于2027年越南在联合国的优先事项和工作重点，杜雄越大使表示，这是一个十分宝贵的契机，让越南与联合国共同回顾双方携手同行、合作发展的半个世纪历程，感谢国际友人的支持和帮助，总结经验教训，并共同规划双方未来合作的新方向。
-
-尤其值得一提的是，越南加入联合国50周年恰逢“文化促进可持续发展国际十年”实施的第一年。这为越南继续向世界讲述自身故事提供了有利契机：越南拥有数千年悠久的历史、文化和传统，民族特色鲜明，同时充满活力、富有创新精神，正在发展新时代实现强劲崛起。
-
-此外，越南将继续更加深入地参与规则制定，并在对国家未来发展具有战略意义的领域参与全球治理机制和框架的构建。相关领域包括构建人工智能治理框架，推动科技和数字化转型合作，参与谈判制定《联合国关于国际税务合作的框架公约》，以及在《BBNJ协定》框架下建立和运行海洋合作机制。
-
-越南将继续发挥其作为2026—2028年联合国人权理事会、2025—2027年联合国妇女署执行局以及2025—2031年联合国国际贸易法委员会（UNCITRAL）成员的作用，同时继续与各国一道推动联合国改革，使其朝着更加民主、公平和高效的方向发展。
-
-世界越是动荡、复杂和难以预测，我们越要坚定奉行独立自主、自强、和平、友好、合作与发展的对外路线，坚持对外关系多边化、多样化，深刻领会并贯彻胡志明主席提出的“以不变应万变”方针。
-
-杜雄越大使认为，纪念越南加入联合国50周年最切实的方式，就是双方共同开启一个与越南国家规模、地位和发展愿景相称的合作新阶段，使越南既能更好地把握多边合作带来的机遇，又能为全球政治、世界经济和人类文明作出更加应有的贡献。
-
-標籤：越南、联合国、杜雄越大使、越南常驻联合国代表团、《联合国宪章》、国际法、《国家管辖范围以外区域海洋生物多样性养护和可持续利用协定》（BBNJ协定）、党中央总书记、国家主席、苏林
 
 
 ---
@@ -900,13 +858,79 @@
 
 
 ---
+### 越南在联合国的多边外交：坚定、自信、负责任
+
+*2027-01-01 20:35*
+
+据越通社报道，2026年，世界发生深刻变化，越南在联合国留下了鲜明印记。值新的一年到来之际，越南常驻联合国代表团团长杜雄越大使接受了越通社记者采访，就越南2026年的贡献成果以及2027年的工作方向分享了看法。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Fpotal-doi-ngoai-da-phuong-viet-nam-tai-lhq-vung-vang-tu-tin-va-trach-nhiem-9257160-3688.jpg&q=75"></div><p align="center"><em>越南常驻联合国代表团团长杜雄越大使接受越通社记者采访。图自越通社</em></p>
+
+杜雄越大使指出，2026年从年初到年末，我们目睹了单边主义、强权政治和使用武力的行为日益增多，违反《联合国宪章》和国际法的现象不断出现。这一趋势令人深感担忧，尤其是对中小国家而言，因为此类先例会侵蚀以主权平等、尊重各国独立、主权和领土完整为基础的国际关系价值观和准则。
+
+与此同时，持续不断的冲突和动荡，以及贫困、气候变化和自然灾害带来的影响，使人道主义援助需求不断增加，而世界却将越来越多的资源投入军备竞赛。2025年，全球军费开支连续第11年增长，达到2.887万亿美元，是全球官方发展援助（ODA）总额的16倍以上。
+
+联合国也继续面临分歧和大国竞争，阻碍了国际社会为诸多全球性问题寻求解决方案的努力。仅2026年联合国常规预算就降至34.5亿美元，比2025年减少9%以上。
+
+然而，正是在这一困难背景下，多边合作仍然取得了一些值得关注的积极进展。首先，各国继续就制定国际法和构建新的合作框架达成共识。《国家管辖范围以外区域海洋生物多样性养护和可持续利用协定》（BBNJ协定）于2026年1月正式生效。此外，通过全球人工智能（AI）治理对话进程，各国也正在逐步构建国际合作框架，推动这一对人类未来发展具有特殊重要意义的领域开展合作。
+
+其次，多边合作继续取得切实成果，直接惠及民众生活。过去一年，尽管面临诸多财政困难，联合国及其合作伙伴仍向9500万人提供了救援物资和基本服务。
+
+第三，困难尤其是财政危机，也成为联合国加快改革、创新运作方式的动力。经过近两年的实施，联合国“UN80倡议”在精简机构、解决职能和任务重叠问题以及加强联合国系统内各机构协调等方面取得了一些初步成果。
+
+由此可见，即使在最困难的时期，联合国仍然是汇聚和协调国际社会力量、维护和平、促进可持续发展以及应对全球性挑战的不可替代的中心。
+
+随着世界日益朝着多极化、多中心化方向发展，我们更加需要一个以联合国为核心、更加持久、民主和高效的多边体系。在这一体系中，无论国家大小，都应在制定共同原则和规则方面享有平等发言权，并都有责任遵守这些原则和规则。
+
+谈及越南2026年在联合国留下的突出烙印时，杜雄越大使表示，2026年是贯彻落实越南共产党第十四次全国代表大会《决议》的第一年。其中明确将对外工作和国际融合作为“重要且经常性任务”。在联合国，越南全面、协调地开展各项对外工作，为维护和平稳定的环境、最大限度地保障国家和民族利益、提升越南地位以及调动服务国家发展的资源作出贡献。
+
+在此背景下，杜雄越大使强调过去一年越南取得的五项突出成果。
+
+第一，党中央总书记、国家主席苏林率领越南高级代表团出席第81届联合国大会高级别周。苏林总书记、国家主席在这一全球最大多边论坛上，传递了越南坚持独立自主、热爱和平、满怀信心迈入发展新时代的信息，同时提出了重要合作方向，旨在巩固互信、推动公平和以人为本的发展，确保科技进步服务于各国和全体人民的利益。其间，苏林总书记、国家主席还见证了越南与联合国有关机构签署2027—2031年合作文件的仪式，进一步加强联合国资源、知识和经验与越南国家发展优先事项之间的紧密联系。
+
+第二，越南首次担任《不扩散核武器条约》（NPT）第十一次审议大会主席。该审议进程是国际和平与安全领域最重要、最复杂的多边进程之一。尽管大会未能就最终文件达成共识，但在核军备竞赛风险加剧的背景下，越南为维持对话、缩小分歧以及巩固各国对该条约的承诺所作出的努力，得到了国际社会的认可和高度评价。
+
+其后，越南牵头起草并推动联合国大会通过了关于“《不扩散核武器条约》缔约国第十二次审议大会及其筹备委员会”的决议，正式启动该条约的下一轮审议周期。
+
+第三，越南在国际法律领域的融入进程中继续取得重要进展。副教授、博士阮氏兰英成为首位当选国际海洋法法庭（ITLOS）法官的越南人，并在首轮投票中获得亚太地区最高票数。
+
+继2025年在河内成功举办《联合国打击网络犯罪公约》开放签署仪式后，2026年4月17日，越南提交了《河内公约》批准书，为推动该公约早日生效作出了贡献。
+
+第四，越南继续扩大参与联合国维和行动的规模并提升参与质量。除派遣军队和公安军官以个人身份在各特派团及联合国总部执行任务外，越南还向南苏丹部署了第八批二级野战医院、向阿卜耶伊地区部署了第五工兵队，共派出近250名干部和战士。特别是，越南首次举办的参谋军官培训班获得联合国标准认证，为越南进一步参与各国维和人员培训和能力建设工作创造了机遇。
+
+令人欣慰的是，越南维和部队近日收到联合国主管和平行动事务的副秘书长让-皮埃尔·拉克鲁瓦（Jean-Pierre Lacroix）的表扬信。信中特别高度评价了越南驻阿卜耶伊地区第四工兵队的专业精神、业务能力和敬业精神。
+
+第五，联合国大会通过了由越南倡议、103个国家共同提案的2027—2036年“文化促进可持续发展国际十年”决议。越南将文化作为发展资源和动力的党和国家重要主张付诸实践，与联合国教育、科学及文化组织（UNESCO）及有关国家共同建立了为期十年的全球合作框架，推动文化在全球发展议程中获得更加重要的地位。
+
+在纽约开展的文化外交活动也给国际友人留下了美好印象。从“越南：通过电影和音乐展现祖国历程”活动，到在联合国总部举办的越南美食和咖啡文化推介活动，都进一步拉近了越南国家和人民与国际友人之间的距离。
+
+回顾上述成果可以看出，越南多边外交正朝着更加坚定、更加自信的方向发展。越南日益受到信任，被委以主持和协调复杂进程的重任。这些进程要求协调各国之间的分歧，特别是大国之间的分歧。与此同时，越南也日益主动提出倡议，争取各国支持那些既符合越南利益和优势、又回应国际社会共同关切的议题。
+
+在最近的一次会晤中，联合国秘书长安东尼奥·古特雷斯指出，越南正成为更加公平的多极世界秩序中的坚定支柱之一。这既是对越南的高度认可，也体现了联合国和国际友人对越南国际信誉、地位及贡献能力的期待。杜雄越大使认为，这种信任和期待是在长期发展过程中逐步积累起来的，源于越南革新事业和国家发展取得的成就、对外路线的一贯性，以及越南在处理共同事务时所秉持的真诚、虚心、客观、平衡和负责任的态度。这也是越南有信心在未来承担更大责任的重要基础。
+
+2027年是越南加入联合国50周年。关于2027年越南在联合国的优先事项和工作重点，杜雄越大使表示，这是一个十分宝贵的契机，让越南与联合国共同回顾双方携手同行、合作发展的半个世纪历程，感谢国际友人的支持和帮助，总结经验教训，并共同规划双方未来合作的新方向。
+
+尤其值得一提的是，越南加入联合国50周年恰逢“文化促进可持续发展国际十年”实施的第一年。这为越南继续向世界讲述自身故事提供了有利契机：越南拥有数千年悠久的历史、文化和传统，民族特色鲜明，同时充满活力、富有创新精神，正在发展新时代实现强劲崛起。
+
+此外，越南将继续更加深入地参与规则制定，并在对国家未来发展具有战略意义的领域参与全球治理机制和框架的构建。相关领域包括构建人工智能治理框架，推动科技和数字化转型合作，参与谈判制定《联合国关于国际税务合作的框架公约》，以及在《BBNJ协定》框架下建立和运行海洋合作机制。
+
+越南将继续发挥其作为2026—2028年联合国人权理事会、2025—2027年联合国妇女署执行局以及2025—2031年联合国国际贸易法委员会（UNCITRAL）成员的作用，同时继续与各国一道推动联合国改革，使其朝着更加民主、公平和高效的方向发展。
+
+世界越是动荡、复杂和难以预测，我们越要坚定奉行独立自主、自强、和平、友好、合作与发展的对外路线，坚持对外关系多边化、多样化，深刻领会并贯彻胡志明主席提出的“以不变应万变”方针。
+
+杜雄越大使认为，纪念越南加入联合国50周年最切实的方式，就是双方共同开启一个与越南国家规模、地位和发展愿景相称的合作新阶段，使越南既能更好地把握多边合作带来的机遇，又能为全球政治、世界经济和人类文明作出更加应有的贡献。
+
+標籤：越南、联合国、杜雄越大使、越南常驻联合国代表团、《联合国宪章》、国际法、《国家管辖范围以外区域海洋生物多样性养护和可持续利用协定》（BBNJ协定）、党中央总书记、国家主席、苏林
+
+
+---
 ### 胡志明市领导会见印度海岸警卫队代表团
 
 *2027-01-01 20:10｜明州*
 
 1月1日下午，胡志明市人委会副主席陈文柒会见来访的印度海岸警卫队代表团。代表团由准将、“萨克沙姆”（ICGS SAKSHAM）号巡逻舰舰长莫宾·汗（Mobeen Khan）率领，多名军官及代表团成员陪同到访。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0110-8313.jpeg&q=75"></div><p align="center"><em>胡志明市人委会副主席阮文柒与准将莫宾·汗及其他代表合影留念。明州摄</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0110-8313.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市人委会副主席阮文柒与准将莫宾·汗及其他代表合影留念。明州摄</em></p>
 
 会见时，市人委会副主席陈文柒强调，此次访问是2027年庆祝越南与印度建交55周年（1972—2027年）系列活动的开幕活动，具有重要意义。
 
@@ -928,7 +952,7 @@
 
 据越通社报道，1月1日上午，古巴驻越南大使馆在河内市南门坊骚坛花园举行古巴革命胜利68周年（1959年1月1日—2027年1月1日）纪念活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Fpotal-ky-niem-68-nam-cach-mang-cuba-thanh-cong-tham-tinh-doan-ket-viet-nam-cuba-545.jpg&q=75"></div><p align="center"><em>古巴驻越南大使馆在河内市南门坊骚坛花园举行古巴革命胜利68周年纪念活动。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/potal-ky-niem-68-nam-cach-mang-cuba-thanh-cong-tham-tinh-doan-ket-viet-nam-cuba-545.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>古巴驻越南大使馆在河内市南门坊骚坛花园举行古巴革命胜利68周年纪念活动。图自越通社</em></p>
 
 古巴驻越南大使罗赫略·波兰科·富恩特斯（Rogelio Polanco Fuentes）、巴勒斯坦驻越大使沙迪·阿布·扎尔卡（Shadi Abu Zarqa）以及越南友好组织联合会、越古友好协会、各社会团体代表、越南友好人士和旅越古巴人出席活动。
 
@@ -954,7 +978,7 @@
 
 2027年1月1日，增值税（VAT）减税2%的政策正式结束，多类商品和服务税率恢复至10%。新年首日，成本压力已开始影响民众生活和企业经营。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0105-9470.jpeg&q=75"></div><p align="center"><em>消费者于2026年12月24日选购各类促销商品。黄雄摄</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0105-9470.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>消费者于2026年12月24日选购各类促销商品。黄雄摄</em></p>
 
 压力最明显地体现在饮食和日常开支上。1月1日下午，胡志明市西盛坊居民阮文梅带家人到当地一家大型购物中心用餐。他表示，以前一家5口偶尔会外出吃海鲜、烧烤，如今增值税上调，每次外出用餐都“感觉钱花得特别快”。
 
@@ -966,7 +990,7 @@
 
 面对压力，不少商家灵活应对，努力留住顾客。新泰协坊一家特产店老板阮氏梅提前储备原材料，确保已确定的春节订单价格不变，预计2027年春节后才考虑调价。各大超市也继续推出促销和黄金时段积分活动，以刺激消费。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0106-9322.png&q=75"></div><p align="center"><em>Kte</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0106-9322.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Kte</em></p>
 
 游客参加越南旅游公司（Vietravel）于2027年1月1日组织的韩国南怡岛之旅。成本压力也将使民众重新考虑出游计划。军明摄
 
@@ -984,7 +1008,7 @@
 
 据越通社报道，在世界各地喜迎2027新年的氛围中，广义省昆普隆乡的莫南族（Mơ Nâm，色当族的一个支系）以悠扬的铜锣声、欢快的爽舞（Xoang）和动听的莫南族民歌等富有民族文化特色的方式迎接新年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0108-14.jpeg&q=75"></div><p align="center"><em>莫南人在广义省森林间喜迎2027新年。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0108-14.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>莫南人在广义省森林间喜迎2027新年。图自越通社</em></p>
 
 早在12月31日晚，昆普隆乡的莫南族同胞便纷纷汇聚于东长山美食文化空间。在松林掩映下，伴着微凉的夜风，乡亲们共同欣赏了由昆普隆乡人委会举办的“迎接2027新年”文艺表演。
 
@@ -992,7 +1016,7 @@
 
 昆普隆乡居民阿稳说：“当地居民都十分兴奋，还专门献上了一场铜锣表演。大家盼望2027年平安幸福，家家户户丰衣足食，山地庄稼喜获丰收。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0109-7283.jpeg&q=75"></div><p align="center"><em>Van_hoa</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0109-7283.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Van_hoa</em></p>
 
 莫南人以悠扬的铜锣声、欢快的爽舞以及动听的莫南民歌等富有民族文化特色的方式迎接新年。图自越通社
 
@@ -1014,7 +1038,7 @@
 
 据2027年元旦假期首日实地记录显示，驶往胡志明市头顿海滨的车流量显着攀升，但整体交通状况依然较为顺畅无阻。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F1-dsc00821-887-8687.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/1-dsc00821-887-8687.jpg?w=1200&ssl=1&quality=75"></div>
 
 ﻿胡志明市—隆城—油曳高速公路与边和—头顿高速公路交汇枢纽通行顺畅。图：富银
 
@@ -1022,7 +1046,7 @@
 
 在边和—头顿高速公路与胡志明市—隆城—油曳高速公路交汇枢纽处，车流量虽高于此前路段，但通行有序，未发生长时间滞留拥堵。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F2-dsc00825-8678-8217.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/2-dsc00825-8678-8217.jpg?w=1200&ssl=1&quality=75"></div>
 
 ﻿车流在边和—头顿高速公路上有序前行。图：富银
 
@@ -1030,7 +1054,7 @@
 
 在51号国道上，双向交通状况同样十分顺畅。与往年相比，这是一个可喜的变化——过去每逢周末及节假日，由于大量来自胡志明市和同奈市的车辆集中涌向滨海旅游区，51号国道经常承受巨大的交通压力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F3-dji-0756-9613-2118.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/3-dji-0756-9613-2118.jpg?w=1200&ssl=1&quality=75"></div>
 
 ﻿车辆平稳驶过边和—头顿高速公路末端路段。图：富银
 
@@ -1038,7 +1062,7 @@
 
 寓居在同奈市边和坊的阮文发表示，今年元旦假期前往头顿比以往顺畅得多。以前大家主要经由51号国道出行，经常遭遇堵车，如今有了边和—头顿高速公路以及胡志明市环市三路分流，出行体验大幅改善。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F4-dji-0765-8947-1871.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/4-dji-0765-8947-1871.jpg?w=1200&ssl=1&quality=75"></div>
 
 连接胡志明市环市三路与51号国道的新协互通立交（同奈市福泰乡）同样十分畅通。
 
@@ -1054,7 +1078,7 @@
 
 胡志明市一名青年因发布虚假信息，捏造有人持凶器袭击民众、企图传播艾滋病，遭警方起诉并羁押。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0103-7901.jpeg&q=75"></div><p align="center"><em>胡志明市警方起诉并羁押陈黄武，展开调查。市公安厅供图</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0103-7901.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市警方起诉并羁押陈黄武，展开调查。市公安厅供图</em></p>
 
 1月1日，胡志明市公安厅调查警察机关表示，已对案件作出起诉，并对陈黄武（1998年出生，居住于东兴顺坊）就触犯《刑法》第288条第2款规定的“非法提供计算机网络、电信网络信息”罪作出疑犯起诉并签发暂拘令。
 
@@ -1064,7 +1088,7 @@
 
 陈黄武还散布虚假消息，称公安正在追查并拘捕该团伙部分成员，借此“博取点赞”“吸引浏览量”，增加账号互动量和追踪者人数。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0104-1554.jpeg&q=75"></div><p align="center"><em>Phap_luat</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0104-1554.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Phap_luat</em></p>
 
 陈黄武发布的信息引发大量评论和转发。图片：市公安厅供图
 
@@ -1084,97 +1108,59 @@
 
 2027年新年伊始，胡志明市的街头巷尾仿佛披上一袭崭新盛装，旗帜飘扬、鲜花锦簇。从市中心宽阔大道、广场地标，到远郊各条街道、小巷及居民社区，一面面鲜艳的国旗在缤纷花簇、宣传展板与迎新横幅之间迎风招展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Fanh-1-8411.jpg&q=75"></div><p align="center"><em>anh 1.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/anh-1-8411.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anh 1.jpg</em></p>
 
 胡志明市中心各主干道悬挂起喜迎新年的横幅与标语。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F2-dsc-2030-9806-3959.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/2-dsc-2030-9806-3959.jpg?w=1200&ssl=1&quality=75"></div>
 
 ﻿在喜庆的节日氛围中，市民与游客怀着愉悦的心情以及对日益富足美好生活的期盼，共同迎接2027新年的到来。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F3-dsc-2132-8091-7982.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/3-dsc-2132-8091-7982.jpg?w=1200&ssl=1&quality=75"></div>
 
 ﻿市民与游客在滨城市场参观游览。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F5-dsc-2172-4746-9794.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/5-dsc-2172-4746-9794.jpg?w=1200&ssl=1&quality=75"></div>
 
 ﻿市中心各条道路旗花相映、标语林立，洋溢着浓厚的迎新气息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Fanh-4-2508.jpg&q=75"></div><p align="center"><em>anh 4.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/anh-4-2508.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anh 4.jpg</em></p>
 
 各居民区金星红旗迎风飘扬，喜气洋洋迎接2027年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fvjwqcqjwp%2F2027_01_01%2Fdsc-2172-4746.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/vjwqcqjwp/2027_01_01/dsc-2172-4746.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fvjwqcqjwp%2F2027_01_01%2Fdsc-2062-5137.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/vjwqcqjwp/2027_01_01/dsc-2062-5137.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fvjwqcqjwp%2F2027_01_01%2Fdsc-2121-7498.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/vjwqcqjwp/2027_01_01/dsc-2121-7498.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 市中心各条道路旗花相映、标语林立，洋溢着浓厚的迎新气息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fvjwqcqjwp%2F2027_01_01%2F1798432406315-5306910768585450722-g2834500958177802513-807394c061d85804d6cbb016ef20cc9e-7132.jpg.webp&q=75"></div><p align="center"><em>2027年新年伊始，大批外国游客慕名前来胡志明市观光游览。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/vjwqcqjwp/2027_01_01/1798432406315-5306910768585450722-g2834500958177802513-807394c061d85804d6cbb016ef20cc9e-7132.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年新年伊始，大批外国游客慕名前来胡志明市观光游览。</em></p>
 
 ﻿2027年新年伊始，大批外国游客慕名前来胡志明市观光游览。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fvjwqcqjwp%2F2027_01_01%2F1798791949693-1799257787636394175-3532248664174328898-b1aa254e73f568daf30239897af6a3b7-2887.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/vjwqcqjwp/2027_01_01/1798791949693-1799257787636394175-3532248664174328898-b1aa254e73f568daf30239897af6a3b7-2887.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 干净整洁、风景优美的头顿海滩热情迎接八方游客。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fvjwqcqjwp%2F2027_01_01%2F1798775213971-5081446367843388099-5081446367843388099-1dc67f139d149732fa1702de8148aa32-7909.jpg.webp&q=75"></div><p align="center"><em>新年第一天，土龙木坊市民纷纷走上街头欢度佳节。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/vjwqcqjwp/2027_01_01/1798775213971-5081446367843388099-5081446367843388099-1dc67f139d149732fa1702de8148aa32-7909.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年第一天，土龙木坊市民纷纷走上街头欢度佳节。</em></p>
 
 ﻿新年第一天，土龙木坊市民纷纷走上街头欢度佳节。
 
 ﻿新年第一天，土龙木坊市民纷纷走上街头欢度佳节。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fvjwqcqjwp%2F2027_01_01%2F1798775322579-5081446367843388099-5081446367843388099-f3fb66d54749a7dfb5b9c67a8f03b558-6831.jpg.webp&q=75"></div><p align="center"><em>土龙木坊居民在装扮精美的艺术街区参观游览并拍照留念。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/vjwqcqjwp/2027_01_01/1798775322579-5081446367843388099-5081446367843388099-f3fb66d54749a7dfb5b9c67a8f03b558-6831.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>土龙木坊居民在装扮精美的艺术街区参观游览并拍照留念。</em></p>
 
 ﻿土龙木坊居民在装扮精美的艺术街区参观游览并拍照留念。
 
 ﻿土龙木坊居民在装扮精美的艺术街区参观游览并拍照留念。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fvjwqcqjwp%2F2027_01_01%2Fpsa-treo-co-16-2215.jpg.webp&q=75"></div><p align="center"><em>胡志明市街头巷尾换新装迎新年 ảnh 13</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/vjwqcqjwp/2027_01_01/psa-treo-co-16-2215.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市街头巷尾换新装迎新年 ảnh 13</em></p>
 
 ﻿三胜坊越苏石油联营公司（Vietsopetro）职工生活区内的“国旗街”装点得绚丽夺目，喜迎新年到来。
 
 標籤：2027年元旦、国旗街、土龙木坊、外国游客、胡志明市、金星红旗、迎风飘扬
-
-
----
-### 世界怀着对和平与稳定的殷切期盼迎接2027年新年
-
-*2027-01-01 18:11｜更新：2027-01-01 20:43｜中东*
-
-从亚太地区到欧洲和美洲，全球数十亿民众以绚丽的烟花汇演、传统仪式以及结束充满冲突、气候变化与经济动荡一年的期盼，共同迎接2027年新年的到来。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-18-04-58-338-7689.png&q=75"></div>
-
-在亚太地区，继澳大利亚海港大桥和歌剧院上演壮观的烟花表演后，日本东京、韩国首尔、新加坡、菲律宾马尼拉、中国香港等亚洲主要城市也同步燃放烟花点亮夜空。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2026_12_31%2Fviber-image-2026-12-31-19-08-27-442-6511.png&q=75"></div>
-
-在日本，寺庙敲响108下传统钟声，祈求清净与安宁；而在印度尼西亚巴厘岛，孩子们举行仪式，送别旧年的最后一抹夕阳，迎接2027年的第一缕曙光。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2026_12_31%2Fviber-image-2026-12-31-21-06-04-346-705.png&q=75"></div>
-
-在欧洲，人潮涌向各大首都的广场和主干道，共同倒数跨年。在丹麦，参加庆典的人们戴着趣味帽子，鼓足勇气跃入北海冰冷的海水，参与在布洛胡斯（Blokhus）海滩举行的年度除夕冬泳活动。不过，欧洲部分地区的迎新气氛在一定程度上受到恶劣天气影响：一场来自大西洋的大型风暴逼近西欧，带来强降雨和降雪，并导致法国和英国的铁路交通中断。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2026_12_31%2Fviber-image-2026-12-31-20-48-31-815-270.png&q=75"></div>
-
-在冲突热点地区，民众在2027年最大的愿望是持久和平。在乌克兰，新年期间为期48小时的停火总体上得以维持，在近5年的战事后为民众带来难得的喘息时刻。在加沙地带，民众表达了生活早日恢复稳定、让孩子们能够安全玩耍的希望。伊朗民众也怀有同样的愿望，他们已经历近1年的战事。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-11-05-07-118-4600.png&q=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_11-05-07-118.png</em></p>
-
-在大西洋彼岸，美洲地区以截然不同的景象迎接新年。在美国纽约时代广场，数十万人欢呼见证始于1907年的传统水晶球降落仪式；而在加利福尼亚州，强降雨和暴风雪迫使主办方历史上首次推迟著名的玫瑰花车游行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-12-00-39-811-5437.png&q=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_12-00-39-811.png</em></p>
-
-在巴西，数十万人不顾盛夏酷暑，涌向里约热内卢科帕卡瓦纳海滩欣赏音乐与烟花。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fimg-2130-9163.jpeg&q=75"></div>
-
-而在古巴首都哈瓦那，各家各户依然围坐宴席前迎接新年，祈愿健康与平安。
-
-標籤：#庆祝 2027 年
 
 
 ---

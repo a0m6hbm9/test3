@@ -1,3 +1,23 @@
+### Breaking: John Nicholls, 'greatest Carlton footballer ever', dies aged 87
+
+*2027-01-02 03:08｜Michael Doyle*
+
+Legendary Carlton footballer John Nicholls, labelled by the club as its greatest ever player, has died aged 87.
+
+標籤：Sport
+
+
+---
+### What we know about the latest US-Israel strikes against Iran
+
+*2027-01-02 02:50*
+
+The US and Israel have launched fresh strikes against Iran in a major resumption of hostilities, following months of deadlocked talks and a lull in fighting.
+
+標籤：Unrest, Conflict and War、World Politics
+
+
+---
 ### When was the last time someone filled up your car for you?
 
 *2027-01-02 02:01｜Will Corbett*
@@ -38,7 +58,7 @@ After a hot end to spring, December wasted little time reminding Western Austral
 
 
 ---
-### Live: US, Israel launch fresh strikes on Iran, Eisenkot says operation may be 'prolonged'
+### Live: Trump says Iran strikes 'not over', Eisenkot warns of lengthy operation
 
 *2027-01-01 23:08｜Elissa Fitzgerald, Jeremy Cook, Rachel Jewell, Rex Siu, Patrick Martin, Brad Ryan, and Lucia Stein*
 
@@ -225,23 +245,3 @@ Some heritage-listed buildings still functioning as entertainment hubs were once
 Brisbane opener Hugh Weibgen makes his highest Big Bash League score in a big victory over winless Hobart on a night marred by injury to a T20 star.
 
 標籤：Twenty20、Sport、Cricket
-
-
----
-### Rubio wanted to take Cuba long before Trump became president
-
-*2027-01-01 18:49｜Lucia Stein and Lachlan Bennett*
-
-Marco Rubio dreams of regime change in Cuba but it might derail his presidential bid.
-
-標籤：World Politics
-
-
----
-### Palestinians in Israel say they fear attack at 'any moment'
-
-*2027-01-01 18:48｜Caitlin Kelly*
-
-A spate of violence targeting Palestinians in Israel has left some fearing for their safety.
-
-標籤：Protests and Demonstrations、Crime、World Politics

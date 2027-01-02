@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2027-01-02T02:01:38+00:00</updated>
+  <updated>2027-01-02T03:08:19+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,32 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-02/carlton-football-great-john-nicholls-dies-aged-87/107551368</id>
+    <title>Breaking: John Nicholls, 'greatest Carlton footballer ever', dies aged 87</title>
+    <updated>2027-01-02T03:08:19+00:00</updated>
+    <author>
+      <name>Michael Doyle</name>
+    </author>
+    <content type="html"><![CDATA[<p>Legendary Carlton footballer John Nicholls, labelled by the club as its greatest ever player, has died aged 87.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-02/carlton-football-great-john-nicholls-dies-aged-87/107551368"/>
+    <summary>Legendary Carlton footballer John Nicholls, labelled by the club as its greatest ever player, has died aged 87.</summary>
+    <category term="Sport"/>
+    <published>2027-01-02T03:08:19+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-02/us-israel-strikes-against-iran-what-we-know-why-now/107551172</id>
+    <title>What we know about the latest US-Israel strikes against Iran</title>
+    <updated>2027-01-02T02:50:49+00:00</updated>
+    <content type="html"><![CDATA[<p>The US and Israel have launched fresh strikes against Iran in a major resumption of hostilities, following months of deadlocked talks and a lull in fighting.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-02/us-israel-strikes-against-iran-what-we-know-why-now/107551172"/>
+    <summary>The US and Israel have launched fresh strikes against Iran in a major resumption of hostilities, following months of deadlocked talks and a lull in fighting.</summary>
+    <category term="Unrest, Conflict and War"/>
+    <category term="World Politics"/>
+    <published>2027-01-02T02:50:49+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-02/denmark-wa-service-station-driveway-service/107547366</id>
     <title>When was the last time someone filled up your car for you?</title>
@@ -70,7 +96,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110</id>
-    <title>Live: US, Israel launch fresh strikes on Iran, Eisenkot says operation may be 'prolonged'</title>
+    <title>Live: Trump says Iran strikes 'not over', Eisenkot warns of lengthy operation</title>
     <updated>2027-01-01T23:08:27+00:00</updated>
     <author>
       <name>Elissa Fitzgerald, Jeremy Cook, Rachel Jewell, Rex Siu, Patrick Martin, Brad Ryan, and Lucia Stein</name>
@@ -348,35 +374,5 @@
     <category term="Sport"/>
     <category term="Cricket"/>
     <published>2027-01-01T19:51:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-02/rubio-career-aspiration-of-regime-change/107548574</id>
-    <title>Rubio wanted to take Cuba long before Trump became president</title>
-    <updated>2027-01-01T18:49:16+00:00</updated>
-    <author>
-      <name>Lucia Stein and Lachlan Bennett</name>
-    </author>
-    <content type="html"><![CDATA[<p>Marco Rubio dreams of regime change in Cuba but it might derail his presidential bid.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-02/rubio-career-aspiration-of-regime-change/107548574"/>
-    <summary>Marco Rubio dreams of regime change in Cuba but it might derail his presidential bid.</summary>
-    <category term="World Politics"/>
-    <published>2027-01-01T18:49:16+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-02/series-of-attacks-against-palestinians-raises-safety-fears/107545290</id>
-    <title>Palestinians in Israel say they fear attack at 'any moment'</title>
-    <updated>2027-01-01T18:48:09+00:00</updated>
-    <author>
-      <name>Caitlin Kelly</name>
-    </author>
-    <content type="html"><![CDATA[<p>A spate of violence targeting Palestinians in Israel has left some fearing for their safety.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-02/series-of-attacks-against-palestinians-raises-safety-fears/107545290"/>
-    <summary>A spate of violence targeting Palestinians in Israel has left some fearing for their safety.</summary>
-    <category term="Protests and Demonstrations"/>
-    <category term="Crime"/>
-    <category term="World Politics"/>
-    <published>2027-01-01T18:48:09+00:00</published>
   </entry>
 </feed>

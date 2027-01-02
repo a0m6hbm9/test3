@@ -1,159 +1,3 @@
-### 伴着喜爱的热门歌曲起舞与节日激情：明斯克如何度过2027年第一个夜晚
-
-*2027-01-01 21:41｜更新：2027-01-01 21:43*
-
-Friday, 1 January 2027
-
-“白俄罗斯电影”总经理谈成功秘诀：“我们始终通过人的命运讲述故事”
-
-白俄罗斯与德国关系能否恢复？德国公民的看法
-
-白俄罗斯教育何以成为青年首选“在家乡求学、在家乡工作”
-
-白俄罗斯2027年元旦起上调最低工资与基础单位，同步调整税收扣除标准
-
-教育部长伊万涅茨总结2026年工作：“白俄罗斯教育是质量与普惠并重”
-
-国家海关委员会：节日期间在最紧张地段增派30%班次
-
-白俄罗斯修改自然人提交纳税申报和缴纳个人所得税期限
-
-萨斯诺维奇将参加布里斯班WTA-500赛资格赛决赛
-
-沙拉恩戈维奇超越格拉博夫斯基，成为白俄罗斯人北美职业冰球联赛常规赛进球最多者
-
-明斯克执法人员谈跨年值守：“我们的工作，就是到需要帮助的地方去”
-
-欧亚经济联盟开始适用对外电子商务监管新规
-
-内务部：新年夜秩序得到保障，未发生紧急情况和事件
-
-白俄罗斯调整无需缴纳社会保护基金缴费的支付项目清单
-
-吉尔吉斯斯坦总统阐述欧亚经济联盟主席国优先方向
-
-卢卡申科：白俄罗斯人和斯洛伐克人对历史的敏锐态度和对先辈功勋的尊重将我们联系在一起
-
-卢卡申科祝贺联盟国家国务秘书格拉济耶夫生日快乐
-
-这一年是好的：卢卡申科在新年致辞中总结刚刚过去的 2026 年
-
-卢卡申科宣布 2027 年为白俄罗斯 “爱情年”
-
-白俄罗斯共和国总统卢卡申科致白俄罗斯人民的新年致辞
-
-不只是新年：教育部谈对儿童机构的全年帮扶
-
-归家与对和平的期盼：俄乌两天战俘交换行动在白俄罗斯境内完成
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2027%2F000022_1798829037_50787_big.jpg&q=75"></div>
-
-白通社明斯克1月1日电 白通社报道，白俄罗斯首都的节日马拉松并未减速。1月1日傍晚，体育宫旁的场地再次变成露天舞池。数百名明斯克市民和城市来宾来到这里，在各种热门歌曲中继续迎接新年。白通社记者沉浸于这场大型城市节日的氛围，并了解了参与者们以怎样的心情迈入2027年。
-
-体育宫旁，“心灵电台”准备的“舞池”迪斯科派对开场。当晚为明斯克市民和首都来宾演出的是DJ德米特里·桑科维奇、马克西姆·蒂马科、Cosa Nostra乐队和“粉色玫瑰”复古女性三重奏。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR0043_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR0738_result.jpg&q=75"></div>
-
-舞台上响起许多人熟悉的流行金曲和往年热门作品。观众积极跟唱并起舞，把新年的第一个夜晚变成了一场大型露天友好节日。
-
-明斯克市民阿列克谢·杰米德奇克与朋友们来到场地。小伙子们一起迎接了新年，并决定继续在城市街头庆祝。他说：“这对我们来说已经是传统。我们连续几年在1月1日出门散步，感受节日的整体氛围。当陌生人一起欢庆、互相祝贺时，总是非常鼓舞人心。尽情欢乐和跳舞是个好主意。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR0737_result-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR0053_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR0070_result.jpg&q=75"></div>
-
-而在新年夜，他们许下了一个简单的愿望：“愿一切都好。”
-
-明斯克市民叶莲娜也与女儿卡罗琳娜一起来到舞池，分享了心情。叶莲娜补充说：“这里播放的是90年代迪斯科，那是我的青春，是我熟悉的东西。我很乐意随着这种音乐活动一下。”
-
-据她所说，今年城市节日节目内容丰富而充满活力。她指出：“此前我们去了市政厅旁的演出，简直太棒了。总体而言，全市和各区的节目非常生动，这样的游园活动确实需要。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR0244_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR0739_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR0242_result-1.jpg&q=75"></div>
-
-叶莲娜还分享了迎接2027年时的心情：“每个新年都带着希望迎接，希望它比上一年更好，带来新的积极事物，给予好情绪，帮助人向前迈进、保持状态。”
-
-新年明斯克也积极吸引外国来宾。维库洛夫一家——加林娜与丈夫和儿子——从圣彼得堡飞来度假。游客们计划在白俄罗斯首都待到1月6日。加林娜指出：“我们在加里宁格勒和明斯克之间选择，但最终想看看白俄罗斯首都，看看它如何装饰，白俄罗斯人如何休息。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR0742_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR0741_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR0243_result.jpg&q=75"></div>
-
-据这位圣彼得堡女士说，城市超出预期：“我夏天来过明斯克，但新年期间是第一次来。一切装饰得非常漂亮，好样的。非常温馨美丽。雨停了，所以现在特别好。舞池也很棒，我们正打算跳舞。”
-
-还有来自俄罗斯的来宾——来自莫斯科州的苏斯洛夫大家庭，一行五人来到白俄罗斯：夫妇和三个孩子。游客们从12月29日起就在明斯克做客，接下来计划前往布列斯特和格罗德诺。一家之主阿列克谢说：“我们决定换个环境，全家一起发现了白俄罗斯。”
-
-游客们已经连续几个晚上在体育宫旁度过，新年夜也在那里。阿列克谢·苏斯洛夫补充说：“出门到广场散步是个好传统，所有城市都这样做。四天游园下来完全没累。新年里想祝愿所有人都幸福，有更多欢乐。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR0858_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR0995_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR0857_result.jpg&q=75"></div>
-
-体育宫旁的演出节目将持续到23时。首都的节日游园活动将继续。体育宫旁场地1月2日至7日每天19时将有演出《雪城童话》，1月2日至6日19时40分至22时这里将举行音乐项目《关于主要事情的老歌》和节日音乐会节目。体育宫旁的“圣诞集市”将于1月2日至10日继续运营。圣诞节1月7日，该场地计划举行节日“圣诞颂歌——美好节日”和音乐会节目“节日新时代”（13时至19时和19时40分至22时）。
-
-明斯克市民和城市来宾在其他地点也有丰富节目。至上城1月4日17时至20时运行互动平台“手工艺人圣诞城”，17时30分和20时这里演出新年表演《魔法留声机》。拉科夫街25号院落至1月4日18时举行演出《拉科夫院落的魔法电视机》，奇热夫斯基街17号旁露天场地18时计划举行互动节目《与山羊和伙伴们的新年大混乱》（1月2日至3日和7日）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR1659_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR0979_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR1124_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR1322_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR1607_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR1865_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR1936_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR2263_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR2307_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR2316_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR2317_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR2318_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR3211_1_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR3212_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR3301_result.jpg&q=75"></div>
-
-noindex /noindex /noindex
-
-如今，我一生中最幸福的时刻之一与白俄罗斯联系在一起: 乌克兰军人在戈梅利降落后如是说
-
-换药、止痛与真心相待：交换时战俘最需要哪些帮助
-
-卢卡申科向儿童肿瘤、血液和免疫学科学实践中心赠送办公设备
-
-旅游客车与干线牵引车：图尔钦了解MAZ新系列设备
-
-联盟项目、论坛与贸易增长：科恰诺娃与外国同行通电话
-
-兰特拉托娃感谢白俄罗斯保障交换行动和建设性沟通机会
-
-2026年白俄罗斯十大外交事件：从全球南方方向到欧亚宪章倡议
-
-“感谢白俄罗斯在这类事情上的帮助”：乌克兰军人感谢白俄罗斯组织交换
-
-
----
 ### “白俄罗斯电影”总经理谈成功秘诀：“我们始终通过人的命运讲述故事”
 
 *2027-01-01 20:34｜更新：2027-01-01 20:41*
@@ -320,7 +164,13 @@ noindex /noindex /noindex
 
 *2027-01-01 18:33｜更新：2027-01-01 18:34*
 
-Friday, 1 January 2027
+Saturday, 2 January 2027
+
+伴着喜爱的热门歌曲起舞与节日激情：明斯克如何度过2027年第一个夜晚
+
+“白俄罗斯电影”总经理谈成功秘诀：“我们始终通过人的命运讲述故事”
+
+白俄罗斯与德国关系能否恢复？德国公民的看法
 
 白俄罗斯2027年元旦起上调最低工资与基础单位，同步调整税收扣除标准
 
@@ -357,12 +207,6 @@ Friday, 1 January 2027
 不只是新年：教育部谈对儿童机构的全年帮扶
 
 归家与对和平的期盼：俄乌两天战俘交换行动在白俄罗斯境内完成
-
-我们一步一步地离开深渊的边缘：1995 年如何成为白俄罗斯建国和作出重大决断的一年
-
-白俄罗斯公民的学术称号将在欧亚经济联盟各国自动承认
-
-首家加密银行将于 1 月 4 日列入国家银行名录
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2027%2F000022_1798817646_50784_big.jpg&q=75"></div>
 
@@ -1012,6 +856,90 @@ noindex /noindex /noindex
 
 
 ---
+### 沙拉恩戈维奇超越格拉博夫斯基，成为白俄罗斯人北美职业冰球联赛常规赛进球最多者
+
+*2027-01-01 14:21｜更新：2027-01-01 14:21*
+
+Friday, 1 January 2027
+
+明斯克执法人员谈跨年值守：“我们的工作，就是到需要帮助的地方去”
+
+欧亚经济联盟开始适用对外电子商务监管新规
+
+内务部：新年夜秩序得到保障，未发生紧急情况和事件
+
+白俄罗斯调整无需缴纳社会保护基金缴费的支付项目清单
+
+吉尔吉斯斯坦总统阐述欧亚经济联盟主席国优先方向
+
+卢卡申科：白俄罗斯人和斯洛伐克人对历史的敏锐态度和对先辈功勋的尊重将我们联系在一起
+
+卢卡申科祝贺联盟国家国务秘书格拉济耶夫生日快乐
+
+这一年是好的：卢卡申科在新年致辞中总结刚刚过去的 2026 年
+
+卢卡申科宣布 2027 年为白俄罗斯 “爱情年”
+
+白俄罗斯共和国总统卢卡申科致白俄罗斯人民的新年致辞
+
+不只是新年：教育部谈对儿童机构的全年帮扶
+
+归家与对和平的期盼：俄乌两天战俘交换行动在白俄罗斯境内完成
+
+我们一步一步地离开深渊的边缘：1995 年如何成为白俄罗斯建国和作出重大决断的一年
+
+白俄罗斯公民的学术称号将在欧亚经济联盟各国自动承认
+
+首家加密银行将于 1 月 4 日列入国家银行名录
+
+妈妈的信在战俘营里给了我力量：一名乌克兰军人谈力量的来源和新年的奇迹
+
+12 月的‘新古塔’阳光普照是个好兆头：一名俄罗斯军人在交换后说
+
+访谈：科恰诺娃：女性真正的使命是建设、守护、团结
+
+哪怕一句暖心的话也能让人好受些：戈梅利一名急救医士谈交换行动中的医疗救助
+
+我在白俄罗斯是给你们的这份新年礼物：一名俄罗斯军人在交换后第一次给家人打电话
+
+“新古塔” 检查站：卢比涅茨预告 1 月 7 日进行新的交换阶段
+
+乌克兰人权专员卢比涅茨感谢白俄罗斯组织交换
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2027%2F000022_1798802502_50776_big.jpg&q=75"></div>
+
+白通社明斯克1月1日电 白通社记者报道，“卡尔加里”白俄罗斯前锋叶戈尔·沙拉恩戈维奇在北美职业冰球联赛创造新纪录。
+
+对阵“温尼伯”的比赛（5比2）中，叶戈尔在第一分钟就首开纪录，终场哨响前不久又攻入对方空门。本赛季这位前锋41场比赛得19分。沙拉恩戈维奇北美职业冰球联赛常规赛生涯已打入126球，超越米哈伊尔·格拉博夫斯基，成为白俄罗斯人中的领先者。
+
+此外，明斯克时间1月1日，“犹他”在“冬季经典赛”户外比赛中以2比1战胜“科罗拉多”。我国叶戈尔·博里科夫以+1效率值结束比赛，成为首位参加“冬季经典赛”的白俄罗斯人。共有超过5万名观众观看比赛。
+
+noindex /noindex /noindex
+
+如今，我一生中最幸福的时刻之一与白俄罗斯联系在一起: 乌克兰军人在戈梅利降落后如是说
+
+换药、止痛与真心相待：交换时战俘最需要哪些帮助
+
+卢卡申科向儿童肿瘤、血液和免疫学科学实践中心赠送办公设备
+
+旅游客车与干线牵引车：图尔钦了解MAZ新系列设备
+
+联盟项目、论坛与贸易增长：科恰诺娃与外国同行通电话
+
+兰特拉托娃感谢白俄罗斯保障交换行动和建设性沟通机会
+
+2026年白俄罗斯十大外交事件：从全球南方方向到欧亚宪章倡议
+
+“感谢白俄罗斯在这类事情上的帮助”：乌克兰军人感谢白俄罗斯组织交换
+
+戈梅利医务人员队伍准备向俄罗斯和乌克兰战俘提供必要帮助
+
+民调显示：白俄罗斯人对 2026 年评价积极，年轻群体最乐观
+
+欧亚经济联盟2026：贸易增14%，新伙伴入列，AI上阵
+
+
+---
 ### 明斯克执法人员谈跨年值守：“我们的工作，就是到需要帮助的地方去”
 
 *2027-01-01 13:17｜更新：2027-01-01 13:18*
@@ -1211,3 +1139,83 @@ noindex /noindex /noindex
 戈梅利医务人员队伍准备向俄罗斯和乌克兰战俘提供必要帮助
 
 民调显示：白俄罗斯人对 2026 年评价积极，年轻群体最乐观
+
+
+---
+### 白俄罗斯调整无需缴纳社会保护基金缴费的支付项目清单
+
+*2027-01-01 12:35｜更新：2027-01-01 12:36*
+
+Saturday, 2 January 2027
+
+伴着喜爱的热门歌曲起舞与节日激情：明斯克如何度过2027年第一个夜晚
+
+“白俄罗斯电影”总经理谈成功秘诀：“我们始终通过人的命运讲述故事”
+
+白俄罗斯与德国关系能否恢复？德国公民的看法
+
+白俄罗斯教育何以成为青年首选“在家乡求学、在家乡工作”
+
+白俄罗斯2027年元旦起上调最低工资与基础单位，同步调整税收扣除标准
+
+教育部长伊万涅茨总结2026年工作：“白俄罗斯教育是质量与普惠并重”
+
+国家海关委员会：节日期间在最紧张地段增派30%班次
+
+白俄罗斯修改自然人提交纳税申报和缴纳个人所得税期限
+
+萨斯诺维奇将参加布里斯班WTA-500赛资格赛决赛
+
+沙拉恩戈维奇超越格拉博夫斯基，成为白俄罗斯人北美职业冰球联赛常规赛进球最多者
+
+明斯克执法人员谈跨年值守：“我们的工作，就是到需要帮助的地方去”
+
+欧亚经济联盟开始适用对外电子商务监管新规
+
+内务部：新年夜秩序得到保障，未发生紧急情况和事件
+
+吉尔吉斯斯坦总统阐述欧亚经济联盟主席国优先方向
+
+卢卡申科：白俄罗斯人和斯洛伐克人对历史的敏锐态度和对先辈功勋的尊重将我们联系在一起
+
+卢卡申科祝贺联盟国家国务秘书格拉济耶夫生日快乐
+
+这一年是好的：卢卡申科在新年致辞中总结刚刚过去的 2026 年
+
+卢卡申科宣布 2027 年为白俄罗斯 “爱情年”
+
+白俄罗斯共和国总统卢卡申科致白俄罗斯人民的新年致辞
+
+不只是新年：教育部谈对儿童机构的全年帮扶
+
+归家与对和平的期盼：俄乌两天战俘交换行动在白俄罗斯境内完成
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2027%2F000022_1798796164_50771_big.jpg&q=75"></div>
+
+白通社明斯克1月1日电 白通社报道。自2027年起，白俄罗斯调整无需缴纳社会保护基金缴费的支付项目清单。这是政府决议规定的。
+
+通过的修改涉及退休补助、员工使用个人财产的补偿，以及纪念品和活动费用。修改将使社会保护基金缴费和个人所得税的计算规则趋于一致。
+
+退休离岗补助在员工三个月平均工资限额内不缴纳缴费。如果补助超过该限额，超出部分需要缴纳缴费。
+
+对于工作中使用的个人汽车、设备、工具和器具的磨损补偿，设定了限额。每名员工每月在两倍最低工资以内的金额免缴缴费。超出该限额的部分将缴纳缴费。该措施旨在防止以补偿名义发放工资的情况。
+
+支付清单补充了以《税法典》规定金额计算的纪念品和礼品。文件还规定，雇主用于开展思想教育活动的费用不缴纳保险费。例如，员工参加国家节日和纪念日的官方庆祝活动、主题活动和慈善活动、购买鲜花、纪念品和国家象征标志，以及将员工送至活动地点的费用。
+
+noindex /noindex /noindex
+
+如今，我一生中最幸福的时刻之一与白俄罗斯联系在一起: 乌克兰军人在戈梅利降落后如是说
+
+换药、止痛与真心相待：交换时战俘最需要哪些帮助
+
+卢卡申科向儿童肿瘤、血液和免疫学科学实践中心赠送办公设备
+
+旅游客车与干线牵引车：图尔钦了解MAZ新系列设备
+
+联盟项目、论坛与贸易增长：科恰诺娃与外国同行通电话
+
+兰特拉托娃感谢白俄罗斯保障交换行动和建设性沟通机会
+
+2026年白俄罗斯十大外交事件：从全球南方方向到欧亚宪章倡议
+
+“感谢白俄罗斯在这类事情上的帮助”：乌克兰军人感谢白俄罗斯组织交换
