@@ -272,6 +272,8 @@ Unifor工會主席拉娜·佩恩（Lana Payne）周四發表的聲明稱，特�
 
 在跨省抓捕譚秦東事件之后，該公司照常經營。根據鳳凰網報道，2024年，該公司的總資產為7.46億元。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Flai-ching-de-70319.jpg&q=75"></div>
+
 
 ---
 ### 冰球女將普蘭、前駐美大使麥肯納以及人權領袖科特勒獲頒加拿大勛章最高榮譽
@@ -599,6 +601,8 @@ Unifor工會主席拉娜·佩恩（Lana Payne）周四發表的聲明稱，特�
 從渥太華街頭到議會大廳，再到艾伯塔省和魁北克省的投票站，2026年的新聞中，不少均與加拿大原住民相關。
 
 歷史性原住民峰會、《印第安人法》修訂討論、抵制大型經濟項目的浪潮，以及省級政治轉向——第一民族（First Nations）在各個戰線上捍衛自身權利，并爭取更大自治權。以下是2026年五個重大事件的回顧。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Flai-ching-de-70319.jpg&q=75"></div>
 
 
 ---
@@ -3146,6 +3150,8 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 他認為，這次事件中很多華人參與進來是一間好事，說明梁杰財的命運引起了大家的共鳴，希望能夠繼續和其他族裔聯手，共同面對和解決社區的困難。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Flai-ching-de-70319.jpg&q=75"></div>
+
 
 ---
 ### 【報道】蒙特利爾華裔聲援梁杰財大游行：人人都有安全回家的權利
@@ -3231,6 +3237,8 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 集會人群中的Nancy告訴加廣記者，自己感到非常悲哀，所以，今天是為Jacky而來。
 
 Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新投入自己的學習、工作和生活。作為少數族裔，我們既有為社會作出貢獻的責任，也有獲得平等、尊嚴與安全的權利。這些權利并不取決于我們的學歷、職業或社會地位。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Flai-ching-de-70319.jpg&q=75"></div>
 
 
 ---

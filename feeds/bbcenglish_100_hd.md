@@ -6,11 +6,11 @@ The United States and Israel have reignited their war against Iran. But what is 
 
 
 ---
-### Watch: How fresh attacks on Iran by US and Israel have unfolded
+### Burnham says UK does not support US-Israel strikes on Iran
 
-*2027-01-02 11:15*
+*2027-01-02 15:11*
 
-The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.
+In a statement, the prime minister said "more conflict in the Middle East is not the answer".
 
 
 ---
@@ -22,11 +22,11 @@ US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most 
 
 
 ---
-### Middle East conflict could tip world closer to recession, economist warns
+### Watch: How fresh attacks on Iran by US and Israel have unfolded
 
-*2027-01-02 10:51*
+*2027-01-02 11:15*
 
-Higher energy costs and mortgage rates are "almost inevitable" if the latest escalation between the US, Israel, and Iran continues, Mohamed El-Erian says.
+The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.
 
 
 ---
@@ -86,27 +86,27 @@ Emma Raducanu returns from a near-seven month injury lay-off to help Great Brita
 
 
 ---
-### Burnham says UK does not support US-Israel strikes on Iran
-
-*2027-01-02 15:11*
-
-In a statement, the prime minister said "more conflict in the Middle East is not the answer".
-
-
----
 ### What is the 'Mother of All Bombs' and how powerful is this US weapon?
 
-*2027-01-02 15:08*
+*2027-01-02 15:20*
 
 The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal.
 
 
 ---
-### Analysis: Trump reignites Iran war and readies for fight with Congress
+### Listen: Iran retaliates after new US-Israeli strikes
 
-*2027-01-02 03:28*
+*2027-01-02 15:06*
 
-The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.
+Iran says more than 90 people have been killed as the US and Israel hit nuclear sites
+
+
+---
+### Middle East conflict could tip world closer to recession, economist warns
+
+*2027-01-02 10:51*
+
+Higher energy costs and mortgage rates are "almost inevitable" if the latest escalation between the US, Israel, and Iran continues, Mohamed El-Erian says.
 
 
 ---

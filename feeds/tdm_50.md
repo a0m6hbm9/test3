@@ -64,7 +64,7 @@
 
 *2027-01-02 19:34｜澳廣視 TDM（澳門廣播電視）*
 
-元旦假期第二天，截至下午5時，經本澳各口岸出入境總人次超過49萬，其中入境旅客逾16萬人次。有經港珠澳口岸入境的旅客指通關過程順暢。
+元旦假期第二天，截至晚上9時，經本澳各口岸出入境總人次超過73萬，其中入境旅客逾18萬人次。有經港珠澳口岸入境的旅客指通關過程順暢。
 
 一連三日的元旦連周末假期，不少人選擇外出旅遊，在氹仔官也街迫滿旅客，地堡街一帶亦人頭湧湧。據治安警公布的數據顯示，最多旅客經關閘口岸入境，其次是橫琴口岸和港珠澳大橋口岸。有經港珠澳口岸入境的旅客指通關過程十分順暢。
 
@@ -196,6 +196,34 @@
 
 
 ---
+### 特朗普:再襲伊朗規模遠超去年
+
+*2027-01-02 23:49｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/a6c1589c7d900ea8e79dbe02bd3b66f3.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 美國總統特朗普在佛羅里達州海湖莊園舉行記者會，交代美以再對伊朗軍事打擊的情況。
+
+特朗普表示，打擊規模遠超去年“史詩怒火”行動的首輪打擊，已對伊朗造成嚴重且永久性損害，使今次行動更易展開，美軍在最新一輪行動中動用大量軍機、導彈和無人機以及太空和海上作戰力量。
+
+特朗普又稱，伊朗曾策劃暗殺美國政府官員，並將暗殺美國總統列為主要目標之一。伊朗曾追蹤包括國會議員在內的美國高級官員日常行蹤，北約峰會和七國集團峰會也曾被列為目標。
+
+特朗普稱，美方正在贏得戰爭，並批評美國政府內部主張結束軍事行動的聲音，而儘管民主黨人反對，他仍將繼續軍事行動，直至實現“徹底勝利”。他又稱，更多伊朗解密情報文件將很快公布，國會相關委員會將獲全面通報。
+
+另外，伊朗媒體報道說，美以空襲已造成至少 161人死亡。(黃彩嬋 林智文)
+
+
+---
+### 去年口岸通關客流2.48億人次創新高
+
+*2027-01-02 23:00｜澳廣視 TDM（澳門廣播電視）*
+
+治安警察局公布，2026年全年總通關客流量達2.48億人次，按年增加5.5%。
+
+治安警察局公布，去年全年本澳出入境人次創新高，達2.48億人次。全年訪澳旅客有4,319萬人次，按年升7.8%。而陸路口岸共處理全澳逾九成三通關量，當中客流量最高口岸分別為關閘口岸、青茂口岸、橫琴口岸及港珠澳大橋澳門口岸，單是橫琴口岸客流量同比增超過兩成五。
+
+
+---
 ### 外交部提醒中國公民暫勿前往伊朗
 
 *2027-01-02 22:46｜澳廣視 TDM（澳門廣播電視）*
@@ -224,7 +252,7 @@
 
 *2027-01-02 21:25｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/4c6f3ea10d6a21a620f7de041341911c.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F4c6f3ea10d6a21a620f7de041341911c.jpg&q=75"></div>
 
 (澳門電台消息) 元旦連週末假期 (1至 3日) 第 2天，治安警公布，截至晚上 9時，經本澳各口岸出入境總數逾 73.2萬人次，其中入境 37.7萬多人次，出境 35.4萬多人次。
 
@@ -248,13 +276,13 @@
 
 *2027-01-02 20:29｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/2c5c84e4ef8a1f7328a08368e734b27b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F2c5c84e4ef8a1f7328a08368e734b27b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/84bc1f388f48ee009dd15431430d9e1b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F84bc1f388f48ee009dd15431430d9e1b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/6d5fb68351365e9aeac4a3b51bb53af4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F6d5fb68351365e9aeac4a3b51bb53af4.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/9bc9ea7895d88c8261988bc765b90e78.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F9bc9ea7895d88c8261988bc765b90e78.jpg&q=75"></div>
 
 (澳門電台消息) 國際青年商會中國澳門總會和屬下 2個分會，汎澳青年商會和濠江青年商會，舉行本年度 (2027年)理事局成員就職典禮。
 
@@ -278,7 +306,7 @@
 
 *2027-01-02 19:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/19900caa8c8e71eab65394217078cc18.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F19900caa8c8e71eab65394217078cc18.jpg&q=75"></div>
 
 (澳門電台消息) 美國捷藍航空有客機降落時，前起落架坍塌，機上 5名乘客受傷送院。當局正調查事故原因。
 
@@ -302,7 +330,7 @@
 
 *2027-01-02 18:40｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/aa3541914365df1830d1089e18e397b4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Faa3541914365df1830d1089e18e397b4.jpg&q=75"></div>
 
 (澳門電台消息) 外交部發言人就美國、以色列再次打擊伊朗稱，美國和以色列罔顧國際社會促和努力、無視地區國家期盼和平的共同願望，再次發動對伊朗的大規模軍事打擊，中方表示反對和譴責。
 
@@ -354,23 +382,23 @@
 
 *2027-01-02 18:23｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/4ec55efc69da07ff866e7af2013fd109.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F4ec55efc69da07ff866e7af2013fd109.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/dcd07859be1b392ed71bd034bc7842e5.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fdcd07859be1b392ed71bd034bc7842e5.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/7b9de2b8088ca41b210a95b3fe039230.jpg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F7b9de2b8088ca41b210a95b3fe039230.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/3fb5e9b1116b5c04d16a056584fb3ef6.jpg?w=800&ssl=1&quality=60"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F3fb5e9b1116b5c04d16a056584fb3ef6.jpg&q=60"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/61d32a9ddc58e9bd14e0b8e538c7131e.jpg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F61d32a9ddc58e9bd14e0b8e538c7131e.jpg&q=60"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/d50d02722f335e4cf89b558af811badc.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fd50d02722f335e4cf89b558af811badc.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/70461d7fe3ab264d6f3ec60b0124165b.jpg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F70461d7fe3ab264d6f3ec60b0124165b.jpg&q=70"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/0ba85c2676dad166c0e59135f628c8e1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F0ba85c2676dad166c0e59135f628c8e1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/c150d3f44a92759f4e72affb1feb1f69.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fc150d3f44a92759f4e72affb1feb1f69.jpg&q=75"></div>
 
 (澳門電台消息) 塔石廣場聖誕市集最後 1天 (1月 2日)，下午吸引不少市民及旅客趁假期到場，感受節日氣氛。
 
@@ -406,7 +434,7 @@
 
 *2027-01-02 17:46｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/44ea424406af869cdc3716adaa0727b1.jpg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F44ea424406af869cdc3716adaa0727b1.jpg&q=75"></div>
 
 (澳門電台消息) 美國和以色列對伊朗的新一輪襲擊，已造成至少 14人死亡，超過 20人受傷。
 
@@ -779,43 +807,3 @@ NBA，費城七十六人作客113比101擊敗密爾沃基公鹿，繼續排東�
 駕駛者馮小姐樂見充電費下調，期望再減多 1至 2成，更接近內地價錢，她又認為公共停車場充電位足夠，期望增加街邊充電站；駕駛者黃先生稱，間中會“澳車北上”到內地充電，認為本澳充電費下調後仍較內地貴，對減幅“無乜感覺”；亦有駕駛者毛先生期望充電費減幅可增至 5成。
 
 交諮委李仲森表示，充電費下調後與內地相比仍有距離，建議政府再加大力度，進一步優惠市民。他指出，現時電動電單車只能前往停車場充電，較不方便，是不少市民對更換電動電單車卻步的原因，建議在街道增設電動電單車充電樁。他又提到，新型電動電單車使用充電更快的直流充電樁，建議政府因應需求增設，避免引入新車後缺乏相應充電配套。(林梓宏 何霆軒 黃翠婷)
-
-
----
-### 冬季風暴來襲  法國55萬戶停電3人傷
-
-*2027-01-02 11:46｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F0cabb722bd9d5cc1f6627dd26fa4c903.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F479419fbc6487f676db97b8cd3026708.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F66b062903ebd38503a2a9200056bb560.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F7a769405a6bb7bb713fdec7d17bfdd5f.jpg&q=75"></div>
-
-(澳門電台消息) 冬季風暴“埃里克”吹襲歐洲多國。法國多地受影響，至今 3人受傷，其中 1人傷勢較重；全國 55萬戶停電，總理勒科爾尼表示，電網公司正全力搶修，務求盡快復電。
-
-“埃里克”當地除夕夜至元旦 (1日) 凌晨登陸法國西部海岸，風速一度高達每小時 140公里，強風伴隨暴雨及降雪。當地多處公路及鐵路受阻，當局預計巴黎及西部沿岸地區的機場有航班延誤或取消。氣象部門警告西南部可能有洪水，山區雪崩風險亦上升。截至元旦晚上，西部沿海的吉倫特省和朗德省維持紅色預警，另有 25個省處於橙色預警。
-
-英國、比利時、盧森堡及德國等同樣受風暴肆虐，出現暴風雪。英國氣象部門向威爾士及英格蘭中南部發布降雪黃色預警，呼籲民眾非必要不外出。 (李惠珊 何嘉敏)
-
-
----
-### 青茂口岸女警手語助聽障客獲表揚
-
-*2027-01-02 11:40｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F6cff907cb0f4ce0d3382bec554ad1aa4.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fd20f780d8dc354b3974809c7f0d9af9d.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fa67a82b5daf17c444f0a503fb7ff7c1e.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Faa4875841087fa57952c6f850cc96080.jpg&q=75"></div>
-
-(澳門電台消息) 治安警察局 1名駐守青茂出入境事務站的警員，早前以手語協助聽障人士，其後獲相關人士發表揚信致謝。
-
-警員鄭凱欣稱，當日有關人士在人工櫃枱遞上 1部手機，查詢自助過關及刷臉智能通關資訊。鄭凱欣察覺對方佩戴助聽器，主動以簡單手語說明需先到珠海青茂邊檢的自助過關登記點，登記指紋及面容資料。因當時內地登記點未開門，她手寫字條列明位置及開放時間，完成手續後因擔心表達不清，更親自走下櫃檯展示紙張及指引方向，對方最終清楚了解。
-
-鄭凱欣稱，曾於做義工時接觸聽障人士，其後開始學習並在相關機構進修手語，認為手語是對方母語溝通的方式。她表示，當時只想協助對方，日後再遇同類情況會繼續主動協助。治安警亦持續加強前線人員培訓，為有需要市民及旅客提供適切支援。 (陳嘉信 雷翠雲)

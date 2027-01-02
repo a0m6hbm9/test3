@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2027-01-02T15:11:15+00:00</updated>
+  <updated>2027-01-02T15:20:32+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -21,14 +21,14 @@
     <published>2027-01-02T13:33:15+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/c699915z3329o</id>
-    <title>Watch: How fresh attacks on Iran by US and Israel have unfolded</title>
-    <updated>2027-01-02T11:15:04+00:00</updated>
-    <content type="html"><![CDATA[<p>The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.
+    <id>https://www.bbc.co.uk/news/articles/ck0557qgqrppo</id>
+    <title>Burnham says UK does not support US-Israel strikes on Iran</title>
+    <updated>2027-01-02T15:11:15+00:00</updated>
+    <content type="html"><![CDATA[<p>In a statement, the prime minister said "more conflict in the Middle East is not the answer".
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c699915z3329o"/>
-    <summary>The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.</summary>
-    <published>2027-01-02T11:15:04+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/ck0557qgqrppo"/>
+    <summary>In a statement, the prime minister said "more conflict in the Middle East is not the answer".</summary>
+    <published>2027-01-02T15:11:15+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ck9ddqxx042do</id>
@@ -41,14 +41,14 @@
     <published>2027-01-02T14:05:09+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmwyywkxe011o</id>
-    <title>Middle East conflict could tip world closer to recession, economist warns</title>
-    <updated>2027-01-02T10:51:56+00:00</updated>
-    <content type="html"><![CDATA[<p>Higher energy costs and mortgage rates are "almost inevitable" if the latest escalation between the US, Israel, and Iran continues, Mohamed El-Erian says.
+    <id>https://www.bbc.co.uk/news/videos/c699915z3329o</id>
+    <title>Watch: How fresh attacks on Iran by US and Israel have unfolded</title>
+    <updated>2027-01-02T11:15:04+00:00</updated>
+    <content type="html"><![CDATA[<p>The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmwyywkxe011o"/>
-    <summary>Higher energy costs and mortgage rates are "almost inevitable" if the latest escalation between the US, Israel, and Iran continues, Mohamed El-Erian says.</summary>
-    <published>2027-01-02T10:51:56+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/c699915z3329o"/>
+    <summary>The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.</summary>
+    <published>2027-01-02T11:15:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/cmgqq3kwnpp2o</id>
@@ -121,34 +121,34 @@
     <published>2027-01-02T06:59:27+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ck0557qgqrppo</id>
-    <title>Burnham says UK does not support US-Israel strikes on Iran</title>
-    <updated>2027-01-02T15:11:15+00:00</updated>
-    <content type="html"><![CDATA[<p>In a statement, the prime minister said "more conflict in the Middle East is not the answer".
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ck0557qgqrppo"/>
-    <summary>In a statement, the prime minister said "more conflict in the Middle East is not the answer".</summary>
-    <published>2027-01-02T15:11:15+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cx7vv79ge32yo</id>
     <title>What is the 'Mother of All Bombs' and how powerful is this US weapon?</title>
-    <updated>2027-01-02T15:08:12+00:00</updated>
+    <updated>2027-01-02T15:20:32+00:00</updated>
     <content type="html"><![CDATA[<p>The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cx7vv79ge32yo"/>
     <summary>The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal.</summary>
-    <published>2027-01-02T15:08:12+00:00</published>
+    <published>2027-01-02T15:20:32+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmkggry0lkxgo</id>
-    <title>Analysis: Trump reignites Iran war and readies for fight with Congress</title>
-    <updated>2027-01-02T03:28:53+00:00</updated>
-    <content type="html"><![CDATA[<p>The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.
+    <id>https://www.bbc.co.uk/sounds/play/p0px27bn</id>
+    <title>Listen: Iran retaliates after new US-Israeli strikes</title>
+    <updated>2027-01-02T15:06:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Iran says more than 90 people have been killed as the US and Israel hit nuclear sites
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmkggry0lkxgo"/>
-    <summary>The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.</summary>
-    <published>2027-01-02T03:28:53+00:00</published>
+    <link href="https://www.bbc.co.uk/sounds/play/p0px27bn"/>
+    <summary>Iran says more than 90 people have been killed as the US and Israel hit nuclear sites</summary>
+    <published>2027-01-02T15:06:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmwyywkxe011o</id>
+    <title>Middle East conflict could tip world closer to recession, economist warns</title>
+    <updated>2027-01-02T10:51:56+00:00</updated>
+    <content type="html"><![CDATA[<p>Higher energy costs and mortgage rates are "almost inevitable" if the latest escalation between the US, Israel, and Iran continues, Mohamed El-Erian says.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmwyywkxe011o"/>
+    <summary>Higher energy costs and mortgage rates are "almost inevitable" if the latest escalation between the US, Israel, and Iran continues, Mohamed El-Erian says.</summary>
+    <published>2027-01-02T10:51:56+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw77715y23r2o</id>

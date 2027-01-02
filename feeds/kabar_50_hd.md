@@ -614,27 +614,75 @@ Grandview Institution分析中心分析师阿尔乔姆·汗认为，世界贸易
 
 
 ---
-### 最高议会三读通过水烟馆活动监管法案
+### 吉总统签署关于非法交易红皮书动物责任的法律
 
-*2026-12-24 16:18*
+*2026-12-30 16:43*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__OhFmsIf.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F6846_U.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
-据吉尔吉斯斯坦最高议会新闻处消息，最高议会议员12月24日在议会会议上三读通过了旨在完善水烟馆活动法律监管的法案。
+据卡巴尔通讯社报道，吉尔吉斯斯坦总统萨德尔·扎帕罗夫签署了吉尔吉斯共和国《关于修改吉尔吉斯共和国部分法规（〈吉尔吉斯共和国刑法典〉、〈吉尔吉斯共和国违法行为法典〉）的法律》。
+
+（比什凯克，12月30日，卡巴尔通讯社）
+
+该法由最高议会于2026年12月3日通过。
+
+该法旨在落实吉尔吉斯共和国《植物世界保护和利用法》第32条、第33条条款。
+
+1）对吉尔吉斯共和国刑法典作出修改，规定以下责任：
+
+——非法流通珍稀和有价值野生药用植物种类（第3081条）；
+
+——非法流通列入吉尔吉斯共和国红皮书的珍稀和濒危动物及其部分或衍生物（第3082条）；
+
+2）对吉尔吉斯共和国违法行为法典作出修改，规定违反珍稀和有价值野生药用植物种类既定流通（交易）规则的责任（第2401条）。
+
+吉自然资源部表示有必要更新国家《红皮书》
+
+吉国家科学院科学家将开展稀有物种研究以更新《红皮书》
+
+
+---
+### 马马塔利耶夫：议会将成立治理雾霾议员委员会
+
+*2026-12-30 16:41*
+
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/hd-1_0.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+
+（比什凯克，12月30日，卡巴尔通讯社） 据卡巴尔通讯社报道，最高议会成立了负责吉尔吉斯斯坦空气污染和治理雾霾问题的议员委员会。议长马尔伦·马马塔利耶夫在接受卡巴尔通讯社采访时通报了这一消息。
+
+据他介绍，空气污染问题不仅在比什凯克，还在全国其他地区受到审议。
+
+马马塔利耶夫指出，他本人自2019年起就提出治理雾霾问题，期间提出了一系列立法倡议。
+
+他列举了空气污染的几个主要原因：因缺乏加工企业而焚烧垃圾、私营住宅区使用煤炭、汽车排放以及热电厂运行。
+
+据议长介绍，建设垃圾处理厂将减少垃圾焚烧量及相关有害排放。
+
+他称另一个方向是使用净化煤。马马塔利耶夫通报，他了解了煤炭选煤企业建设进展，认为使用此类燃料有助于减少烟雾。
+
+谈到汽车排放时，议长指出必须分阶段引入减少尾气有害物质含量的催化转化器。
+
+马马塔利耶夫说：“需要从新车开始——不允许无催化转化器的车辆上路。在车辆再次办理登记时也应规定强制安装催化转化器。同时重要的是帮助居民，使其价格可负担。”
+
+此外，马马塔利耶夫认为必须在空气污染加剧时期逐步将热电厂转为使用天然气。
+
+据他介绍，议员委员会工作结束后，议会打算通过相应决议并继续监督改善空气质量措施的落实。
+
+
+---
+### 吉尔吉斯斯坦总理阿德尔别克·卡瑟马利耶夫会见全国优秀学生
+
+*2026-12-24 16:22*
+
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__EzNhfJW.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+
+据吉尔吉斯斯坦内阁消息，内阁总理兼总统办公厅主任阿德尔别克·卡瑟马利耶夫会见了来自吉尔吉斯斯坦各地区以及比什凯克和奥什的学业优秀学生。
 
 （比什凯克，12月24日，卡巴尔通讯社）
 
-该文件由内阁总理提出。财政、预算、企业和竞争发展委员会主席阿尔滕别克·库代别尔季耶夫介绍了法案信息。
+新年前夕，内阁总理向学生赠送礼物，祝贺即将到来的节日，并祝愿他们学业成功。
 
-文件规定对违法行为法典以及许可审批制度法和保护公民健康免受烟草和尼古丁消费后果影响法进行修改。
-
-该法案旨在将水烟馆从经济影子部门中引出、加强国家监管、降低腐败风险并增加共和国预算收入。同时其目标之一是保护公民健康。
-
-此外，最高议会一读通过了关于修改《具有特殊法律制度和地位的“塔姆奇”特别金融投资区法》的法案。
-
-文件规定将“塔姆奇”特别金融投资区机构列入特别金融投资区主体清单。该法案同样由内阁总理提出。
-
-吉议会委员会三读通过《电视与广播法》修正案
+阿德尔别克·卡瑟马利耶夫会见英国贸易代表
 
 
 ---
@@ -668,7 +716,7 @@ Grandview Institution分析中心分析师阿尔乔姆·汗认为，世界贸易
 
 *2026-12-31 08:30*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F9665.2.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/9665.2.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 据吉尔吉斯斯坦国家体育运动局消息，吉尔吉斯斯坦运动员2026年在国际和共和国比赛包括世界锦标赛和洲际锦标赛中获得1544枚奖牌。
 
@@ -688,7 +736,7 @@ Grandview Institution分析中心分析师阿尔乔姆·汗认为，世界贸易
 
 *2026-12-29 17:22*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F9b6fec.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/9b6fec.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 （比什凯克，12月29日，卡巴尔通讯社） 据卡巴尔通讯社报道，12月29日，奥斯莫诺夫国家图书馆正在举行纪念吉尔吉斯斯坦人民作家和社会活动家卡扎特·阿克马托夫85周年的追思晚会。
 
@@ -710,7 +758,7 @@ Grandview Institution分析中心分析师阿尔乔姆·汗认为，世界贸易
 
 *2026-12-28 16:45*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F374f1f.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/374f1f.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 （比什凯克，12月28日，卡巴尔通讯社） 据吉尔吉斯斯坦自然资源、生态和技术监督部消息，吉尔吉斯斯坦举行了改善空气质量跨部门委员会例行会议。
 
@@ -734,7 +782,7 @@ Grandview Institution分析中心分析师阿尔乔姆·汗认为，世界贸易
 
 *2026-12-28 09:38*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F01_aJE.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/01_aJE.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 （比什凯克，12月27日，卡巴尔通讯社） 据吉尔吉斯斯坦总统办公厅消息，12月27日，在伊斯坦布尔签署了吉尔吉斯共和国内阁与联合国项目事务厅（UNOPS）之间的融资协议，规定为保护伊塞克湖合作伙伴基金建立财务和制度基础。
 
@@ -762,7 +810,7 @@ Grandview Institution分析中心分析师阿尔乔姆·汗认为，世界贸易
 
 *2026-12-25 09:09*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__zJe8u4E.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__zJe8u4E.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 据吉尔吉斯斯坦自然资源、生态和技术监督部消息，奥尔托-托科伊林场播种了3000粒核桃种子，用于培育闭根育苗材料。
 
@@ -784,7 +832,7 @@ Grandview Institution分析中心分析师阿尔乔姆·汗认为，世界贸易
 
 *2026-12-22 08:24*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__b1SkyD5.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__b1SkyD5.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 据吉尔吉斯斯坦总统驻奥什州全权代表处消息，青少年和少年组世界踢拳冠军阿布巴克尔·阿利莫夫因在意大利锦标赛上夺得金牌，获颁5万索姆证书。
 
@@ -802,7 +850,7 @@ Grandview Institution分析中心分析师阿尔乔姆·汗认为，世界贸易
 
 *2026-12-21 08:38*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__ADE4obm.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__ADE4obm.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 据卡巴尔通讯社报道，吉尔吉斯斯坦总统萨德尔·扎帕罗夫在第五届人民库鲁尔台大会上回应代表诉求时，呼吁伊塞克湖州居民停止在湖中设置渔网。他表示，清理工作已持续五年，但仍不断发现新渔网。
 
@@ -822,7 +870,7 @@ Grandview Institution分析中心分析师阿尔乔姆·汗认为，世界贸易
 
 *2026-12-18 08:27*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__lPPyx5v.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__lPPyx5v.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 （比什凯克，12月17日，卡巴尔通讯社） 据卡巴尔通讯社报道，吉尔吉斯斯坦文化领域拨款从2020年的22.33亿索姆增至2026年的100亿索姆，这一时期拨款额增长超过四倍。近些年文化领域工作数据证明了这一点。
 
@@ -856,7 +904,7 @@ Grandview Institution分析中心分析师阿尔乔姆·汗认为，世界贸易
 
 *2026-12-17 15:23*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__1ebqOLy.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__1ebqOLy.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 据比什凯克市政府消息，12月18日和19日18:00至19:00，阿拉套广场将为市民和首都宾客举办节日音乐会。
 
@@ -874,7 +922,7 @@ Grandview Institution分析中心分析师阿尔乔姆·汗认为，世界贸易
 
 *2026-12-17 08:40*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__Ke7COnz.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__Ke7COnz.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 据吉尔吉斯斯坦文化、信息和青年政策部消息，比什凯克举行了上合组织文化人文对话和人民外交框架内“上海合作组织文化一体化中心”国家机构工作展示活动。
 
@@ -894,7 +942,7 @@ Grandview Institution分析中心分析师阿尔乔姆·汗认为，世界贸易
 
 *2026-12-29 16:56*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F9604d4.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/9604d4.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 （比什凯克，12月29日，卡巴尔通讯社） 据卡巴尔通讯社报道，将今天的能源短缺转化为明天的经济机遇。稳定保障中亚电力供应的前景正被积极讨论。位于河流上游的吉尔吉斯斯坦和塔吉克斯坦押注水电，而位于下游的哈萨克斯坦、乌兹别克斯坦和土库曼斯坦则押注煤炭和天然气。同时，该地区向绿色能源转型和建设核电站的意愿增强。各国同时尝试落实联合机制和项目。显然，此类大规模倡议的成功取决于每个国家单独和共同采取的果断步骤。
 
@@ -934,7 +982,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 卡巴尔通讯社新闻中心将于2026年10月1日举行新闻发布会。 10:00——“教育系统腐败预防” 参会人员： 杜伊申·阿卜德马纳波维奇·阿基姆扎诺夫，吉尔吉斯斯坦基础教育部法律保障处处长； 阿尔滕别克·埃尔基姆别科维奇·埃尔基姆别科夫，吉尔吉斯斯坦基础教育部教育及补充教育处处长； 古丽扎·努尔别科夫娜·科乔尔巴耶娃，数字化转型处首席专家。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__R1rDY9g.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__R1rDY9g.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 卡巴尔通讯社新闻中心将于2026年10月1日举行新闻发布会。
 
@@ -952,7 +1000,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 2026年1月15日，卡巴尔通讯社将举行新闻发布会。 时间：11:00，主题：“第六届世界游牧民族运动会的筹备工作及体育赛事安排” 出席嘉宾： 卡兹别克·伊利亚斯卡罗维奇·莫尔达日耶夫，吉尔吉斯共和国国家体育与体育文化署署长； 努尔苏尔坦·努尔兰诺维奇·阿德诺夫，世界游牧民族运动会国际秘书处负责人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__URRfsuy.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__URRfsuy.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 2026年1月15日，卡巴尔通讯社将举行新闻发布会。
 
@@ -970,7 +1018,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 预告：卡巴尔通讯社新闻发布会 2025年11月21日 14:00 – "中吉'护心2025'项目（ «Защита сердца 2025» ）" 参会人员： 中方外科医生： Shao Rong, Liu Wei, Wang Lu, Miao Peng, Zou Yifang, Shu Ruo 艾布拉克·朱马克， "护心"慈善基金会主任。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F424_wO.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/424_wO.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 2025年11月21日 14:00 – "中吉'护心2025'项目（ ）"
 
@@ -986,7 +1034,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-22 17:27*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__MsrUCQU.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__MsrUCQU.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 （比什凯克，12月22日，卡巴尔通讯社） 据卡巴尔通讯社报道，2027年索姆汇率将取决于外汇市场形势、对外经济因素以及供求关系。国家货币大幅波动的可能性有多大，汇率变化如何影响价格、工资和房地产成本，吉尔吉斯斯坦民众应以何种方式储蓄——卡巴尔通讯社就这些问题及其他问题采访了吉尔吉斯斯坦国家银行代表。
 
@@ -1022,7 +1070,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-04 15:34*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__TTTuoVX.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__TTTuoVX.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 （比什凯克，12月4日，卡巴尔通讯社） 吉尔吉斯斯坦中央选举委员会主席滕奇克·沙伊纳扎罗夫回答了有关总统选举组织、竞选宣传规则和候选人登记的问题。以下为发布在委员会网站上的专访全文。
 
@@ -1066,7 +1114,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-11-18 13:19*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__rLWWz7D.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__rLWWz7D.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 （比什凯克，11月17日，卡巴尔通讯社） 许多吉尔吉斯斯坦年轻人正在国外学习、积累新经验。努尔苏丹和别克苏丹这对双胞胎兄弟就是其中之一。目前他们在位于中国克拉玛依市的中国石油大学学习。在接受卡巴尔通讯社采访时，这对双胞胎讲述了海外求学的特点、学生生活以及未来规划。
 
@@ -1118,7 +1166,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-31 13:04*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2FWhatsA_LjZGehk.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/WhatsA_LjZGehk.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 据卡巴尔通讯社报道，吉尔吉斯斯坦国家监狱执行局获移交47台新汽车运输和专用设备。交接仪式于12月31日举行，内阁总理阿德尔别克·卡瑟马利耶夫参加。
 
@@ -1138,7 +1186,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-30 16:46*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2FALI_50.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/ALI_50.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 （比什凯克，12月30日，卡巴尔通讯社） 据吉尔吉斯斯坦国家税务局新闻处消息，12月30日，国家税务局举行了最佳纳税人颁奖仪式。
 
@@ -1156,7 +1204,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-18 15:40*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__mb5vfEj.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__mb5vfEj.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 据吉尔吉斯斯坦自然资源、生态和技术监督部消息，Snow Leopard Foundation in Kyrgyzstan基金会专家在伊塞克湖州监测野生动物期间拍摄到雪豹和狼。
 
@@ -1172,7 +1220,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-17 15:27*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__oloJDUu.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__oloJDUu.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 据吉尔吉斯斯坦自然资源、生态和技术监督部消息，贾拉拉巴德州一处自然公园拍摄到一群野猪。
 
@@ -1186,7 +1234,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-11-30 19:59*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F27815.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/27815.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 （比什凯克，11月30日，卡巴尔通讯社）中国知名博主陶陶爱马（Taotaoaima）近日抵达吉尔吉斯斯坦，准备参加伊塞克湖旅游综合体“阿拉套度假区”的开业活动。她在社交媒体上的账号拥有约300万粉丝。吉尔吉斯斯坦总统办公厅信息政策局局长戴尔别克·奥伦别科夫在社交媒体上发布了这一消息。 他表示，届时还将有多位知名外国嘉宾和博主前来参加开业活动，他们发布的内容在国际上具有较高关注度。 奥伦别科夫指出，陶陶爱马以拍摄骑马表演视频而闻名。此前，这位博主曾通过Instagram与他取得联系，并表示自己一直梦想着到吉尔吉斯斯坦旅行，在这里拍摄有趣的视频。 陶陶爱马本人表示，这是她第一次来到吉尔吉斯斯坦，她早就希望能够到访这个国家。她说，自己通过互联网了解了许多有关吉尔吉斯斯坦的信息，这里的自然风光和山脉一直令她十分向往。 她表示：“我在中国有很多吉尔吉斯斯坦朋友，我们相处得很好。这次我想拍摄吉尔吉斯斯坦的马匹、金雕和美丽的自然风光，然后将视频分享到社交媒体上，让更多人了解这个国家，并来到这里旅游。” 奥伦别科夫表示，预计将有数十名外国博主参加“阿拉套度假区”开业活动，并向各自的国际受众介绍这一旅游综合体。
 
@@ -1196,7 +1244,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-09-08 12:52*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__B8wSbAz.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__B8wSbAz.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 据吉尔吉斯斯坦国家投资署发布的消息，俄罗斯投资者讨论了参与“阿斯曼”生态城项目实施的可能性。
 
@@ -1214,7 +1262,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-09-08 12:25*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__OgYfuQQ.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__OgYfuQQ.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 （比什凯克，9月8日，卡巴尔通讯社） 第六届世界游牧民族运动会在吉尔吉斯斯坦举办，预计经济效益将超过1亿美元。如果说往届运动会更多被视为形象工程，那么本届盛会则标志着吉尔吉斯斯坦经济的成熟，并为新的创收渠道开辟了道路。经济学家指出，本届运动会符合吉尔吉斯斯坦的战略目标，是旨在将国家打造为中亚主要旅游中心的长远举措。可以说，吉尔吉斯斯坦展示了将文化转化为旅游服务和出口商品的能力。
 
@@ -1252,7 +1300,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-24 08:36*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__cJuM7uV.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__cJuM7uV.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 据卡巴尔通讯社报道，“阿拉套度假区”山地集群企业财务总监巴克特别克·纳尔别科夫在“第一广播”直播节目中表示，自开业以来，该度假区已接待约1万名游客。
 
@@ -1268,7 +1316,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-22 08:13*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__zMCPlwN.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__zMCPlwN.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 （比什凯克，12月21日，卡巴尔通讯社） 据卡巴尔通讯社报道，吉尔吉斯斯坦拥有可使其成为中亚主要山地滑雪旅游目的地之一的自然条件。漫长的冬季、高山景观和雪坡为行业发展奠定了基础，而新度假区建设、数亿美元投资和交通基础设施现代化正逐步将这一潜力转化为实际项目。
 
@@ -1351,57 +1399,3 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 因此，吉尔吉斯斯坦拥有一系列加强其在区域山地旅游市场地位的前提条件。自然条件、冬季长度、大型投资项目实施和交通基础设施发展形成了行业进一步增长的基础。
 
 与中亚国家合作也可能成为重要方向。联合旅游路线和在国际市场推广该地区将扩大游客选择并补充邻国旅游产品。
-
-
----
-### 英国刊物发表关于吉尔吉斯斯坦旅游潜力的文章
-
-*2026-12-21 17:08*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__z5kIK3D.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
-
-（比什凯克，12月21日，卡巴尔通讯社） 据卡巴尔通讯社报道，英国刊物《独立报》发表了记者劳拉·米勒的文章，介绍吉尔吉斯斯坦的旅游潜力、游牧遗产和第六届世界游牧民族运动会。该材料基于作者对这个国家为期10天的旅行撰写。
-
-文章题为《赛马、摔跤和马奶——了解吉尔吉斯斯坦最富冒险精神的方式》，讲述了吉尔吉斯斯坦人民的传统文化、民族体育、自然景观和当地居民的待客之道。
-
-作者访问了9月在伊塞克湖沿岸举行的第六届世界游牧民族运动会。来自100多个国家的3000多名运动员参加了比赛，观众和游客人数约20万人。
-
-文章详细描述了运动会上展示的传统体育项目，包括叼羊、马上摔跤、射箭和“姑娘追”游戏。记者还指出，这些比赛让人了解游牧民族的历史和生活方式。
-
-文章特别关注吉尔吉斯人的传统住所——毡房。劳拉·米勒访问了伊塞克湖岸边的克孜勒-图村，结识了第四代传承家族手艺的毡房制作师努尔别克。据他介绍，以前制作一顶毡房约需三个月，使用现代设备后这一过程缩短至四周。
-
-作者还介绍了该国的自然景观，包括“童话”峡谷、热季-奥古兹峡谷和琼克明谷。她指出山景之美以及所到之处游客不多。
-
-文章强调，1991年独立后，吉尔吉斯斯坦正逐步从主要面向经验丰富的登山者和自助旅行者的目的地，转变为冒险和生态旅游的热门去处，包括舒适休闲的可能性。
-
-记者还分享了对吉尔吉斯斯坦待客之道、民族美食和传统的感受。她提到了抓饭、包尔萨克、库尔达克和拉格曼等菜肴，并介绍了马奶——一种用马奶制成的传统饮品。
-
-
----
-### 马尔迪巴耶夫歌剧芭蕾舞剧院团队获介绍新任总经理
-
-*2026-12-29 16:53*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F466257.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
-
-（比什凯克，12月29日，卡巴尔通讯社） 据吉尔吉斯斯坦文化、信息和青年政策部新闻处消息，文化、信息和青年政策部长米尔别克·马姆别塔利耶夫12月28日向以阿·马尔迪巴耶夫命名的吉尔吉斯国家歌剧芭蕾舞剧院团队介绍了新任总经理乌卢格别克·马拉托夫。
-
-据该部新闻处消息，根据吉尔吉斯共和国宪法性法律第18条，乌卢格别克·马拉托维奇·马拉托夫被任命为荣获弗·伊·列宁勋章的“以阿·马尔迪巴耶夫命名的吉尔吉斯国家歌剧芭蕾舞剧院”国家机构总经理。
-
-2001至2006年，乌卢格别克·马拉托夫在吉尔吉斯共和国旅游学院学习“组织管理”专业。
-
-2023年，在俄罗斯戏剧艺术学院（GITIS）完成文化和艺术领域项目管理高级培训。2025年考入该学院“音乐剧院制作”方向硕士研究生，目前继续学习。
-
-2026年，在俄罗斯联邦总统直属俄罗斯国民经济和国家行政学院高级国家管理学院完成“当代世界国家主权与一体化进程”课程进修。
-
-2004年开始在土耳其马尔马里斯市珠宝中心担任顾问。多年来在吉尔吉斯斯坦、哈萨克斯坦和俄罗斯的珠宝行业以及文化艺术领域担任领导职务。
-
-2022年起——马拉特·阿雷什帕耶夫文化和艺术支持与发展公共基金主席； 2023至2025年——以卡瑟马利·詹托舍夫命名的伊塞克湖州音乐戏剧剧院院长； 2026年起——艾特玛托夫国际基金主席顾问。
-
-此外，自2025年起，乌卢格别克·马拉托夫是俄罗斯海外戏剧工作者协会“波罗的海之家”成员，以及“吉尔吉斯斯坦”国际智能手机电影节组织委员会公共关系负责人。
-
-2024年——“优秀文化工作者”胸章、艾特玛托夫国际论坛奖章以及吉尔吉斯共和国总统直属国家语言和语言政策国家委员会荣誉证书； 2025年——因对文化领域发展贡献获库卢伊帕·孔杜恰洛娃国家奖。
-
-在其领导下根据艾特玛托夫作品排演的剧目《白轮船》于2023至2024年获得多个国际戏剧节大奖。根据苏丹·拉耶夫作品排演的剧目《托着太阳的男孩》获得“埃尔古”国家戏剧奖大奖。
-
-乌卢格别克·马拉托夫精通吉尔吉斯语、俄语、土耳其语和英语。

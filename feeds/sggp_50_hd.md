@@ -354,7 +354,7 @@
 
 林园—大勒坊爱情谷旅游区（TTC World）总经理丁俊英表示，元旦假期第二天，旅游区接待游客超过6300人次，比2026年同期增加逾5倍。这也是2027年开年传来的喜讯。
 
-<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_02/da-lat-dong-khach-1-1990.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_02/da-lat-dong-khach-1-1990.jpg?w=1200&ssl=1&quality=75"></div>
 
 游客在春香湖畔悠闲休憩。图片：段坚
 

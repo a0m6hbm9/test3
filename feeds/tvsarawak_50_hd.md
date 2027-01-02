@@ -234,11 +234,37 @@ Penganjuran festival itu turut menyokong momentum Kempen Melawat Malaysia 2026�
 
 
 ---
+### 沈桂贤：乐龄人士与儿童福祉须受重视
+
+*2027-01-02 08:45｜Wee Sing Chia*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20270102-KUCHING-ALEXTEO-WEEHONGSENG-KEBAJIKAN.jpg&q=75"></div>
+
+（古晋2日讯）砂副总理拿督阿玛沈桂贤强调，乐龄人士与儿童的福祉必须持续受到关注，并通过各方合作，共同提升他们的生活素质。
+
+他表示，乐龄人和儿童在砂拉越的持续发展中发挥着重要作用。
+
+“我们的乐龄人士为我们建立了今天所享有的社会，多年来，他们铺设道路，从一无所有开始，建设了我们称之为家的地方，即砂拉越。他们值得我们感恩、尊重、维护尊严和关爱。”
+
+同时，他说，孩子们是砂拉越的未来，每名儿童，都应该享有平等机会去学习、成长，并建立更美好的未来，无论出身背景如何。
+
+黄鸿圣周六代表沈桂贤出席由国际狮子会308-A2区主办的新年慈善午宴，并代读其讲稿时，如是表示。
+
+此外，沈桂贤也肯定国际狮子会长期以来积极推动人道服务，以及协助有需要群体所作出的贡献。
+
+他鼓励更多企业履行企业社会责任，通过赞助、捐献及志愿服务活动，为加强社区福祉贡献力量。
+
+除此之外，沈桂贤也强调，建立一个包容性的社会至关重要，社会应尊重并珍惜每一个人，包括残障人士，并确保他们享有平等的机会。
+
+配合农历新年的到来，他也强调，农历新年不仅是华社的节日，更是让全体砂拉越人民加强友谊、分享喜悦得平台。
+
+
+---
 ### AS, Israel sambung semula serangan besar-besaran ke atas Iran
 
 *2027-01-02 00:31｜Bernama*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/PIXX-20270102-TEHRAN-AFP-IRAN-FIREBALL-DRONESTRIKE.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20270102-TEHRAN-AFP-IRAN-FIREBALL-DRONESTRIKE.jpg&q=75"></div>
 
 ISTANBUL/HAMILTON, 2 Jan: Amerika Syarikat (AS) dan Israel melancarkan gelombang baharu serangan ketenteraan di seluruh Iran awal Sabtu, mendorong Tehran membalas dengan siri serangan peluru berpandu berturut-turut ke atas Israel ketika kedua-dua pihak kembali terlibat dalam pertempuran berskala besar, lapor Anadolu Ajansi (AA).
 
@@ -291,34 +317,6 @@ Perdana Menteri Britain Andy Burnham “mendesak agar semua pilihan lain” sela
 Kementerian Luar Britain kemudian menasihatkan rakyatnya supaya mengelak perjalanan ke Israel kecuali atas urusan penting, selain mengekalkan amaran supaya mengelak sebarang perjalanan ke beberapa kawasan tertentu di negara itu.
 
 Menteri Luar Itali Antonio Tajani menggesa “semua pihak supaya mengelak daripada memburukkan lagi ketegangan” di rantau itu susulan serangan bersama AS dan Israel. – TVS
-
-
----
-### PM Anwar ucap takziah atas pemergian Thareq Kemal Habibie
-
-*2027-01-01 22:54｜Bernama*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/PIXX-20270102-FB-ANWARIBRAHIM-THAREQHABIBIE-01.jpg?w=1200&ssl=1&quality=75"></div>
-
-KUALA LUMPUR, 2 Jan: Perdana Menteri Datuk Seri Anwar Ibrahim menzahirkan ucapan takziah kepada keluarga bekas Presiden Indonesia Allahyarham B.J. Habibie atas pemergian anak lelaki tokoh tersebut Thareq Kemal Habibie.
-
-Menerusi hantaran di Facebook, Anwar berkata beliau dan isteri Datuk Seri Dr Wan Azizah Wan Ismail turut merasai kesedihan yang menyelubungi keluarga besar Allahyarham Habibie, ketika ini.
-
-Beliau berkata persahabatan akrab yang terjalin dengan Allahyarham Habibie semasa hayatnya telah mengeratkan hubungan kedua-dua keluarga dalam ikatan persaudaraan yang kekal akrab meskipun selepas pemergian bekas Presiden Indonesia itu.
-
-“Menatap kembali gambar ini, ingatan saya menerawang kepada sekian banyak kenangan bersama-sama keluarga besar Habibie.
-
-“Saya dan Azizah turut merasai duka yang menyelubungi keluarga besar Habibie saat ini. Kepada seluruh ahli keluarga, kami titipkan salam takziah dan doa dari kejauhan,” katanya dalam hantaran yang diringi sekeping gambar bersama dengan Allahyarham Thareq Kemal.
-
-Anwar turut mendoakan agar Allah SWT melimpahkan rahmat dan keampunan-Nya terhadap roh Allahyarham Thareq Kemal serta mempertemukannya kembali dengan ayahanda dan bonda tercinta di syurga.
-
-Sementara itu, dalam hantaran berasingan, Perdana Menteri turut merakamkan ucapan takziah kepada keluarga Pegawai Askar Timbalan Setia Negeri Johor (ATSNJ) Leftenan Muhamad Farid Embok Mosik yang terkorban dalam nahas jalan raya bersama dengan dua anak lelakinya di Yong Peng, Batu Pahat, Johor pada Khamis.
-
-Anwar berkata beliau berasa sayu menerima berita menyedihkan itu dan berharap ahli keluarga Allahyarham dikurniakan ketabahan dan kekuatan oleh Allah SWT.
-
-Dalam kemalangan melibatkan tiga kenderaan itu, Muhamad Farid, 34, serta dua anaknya, Andik Muhammad Danial, 4, serta Andik Muhammad Danish, 1, maut, manakalanya isterinya berusia 40 tahun cedera parah di kepala.
-
-Jenazah tiga beranak itu selamat dikebumikan di dalam satu liang lahad di Tanah Perkuburan Islam Kampung Parit Kerimon, Benut, Johor pada 3 petang Jumaat. – TVS
 
 
 ---
@@ -492,28 +490,6 @@ Jenazah tiga beranak itu selamat dikebumikan di dalam satu liang lahad di Tanah 
 
 
 ---
-### Angka korban nahas jalan raya Tahun Baharu Thailand cecah 109 orang dalam tiga hari
-
-*2027-01-01 14:47｜Bernama*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/AFP__20261231__E3QQ8KQ__v3__MidRes__TopshotThailandNewYear2027.jpg?w=1200&ssl=1&quality=75"></div>
-
-BANGKOK, 1 Jan: Sambutan cuti Tahun Baharu di Thailand dicemari oleh kemalangan jalan raya yang meragut 109 nyawa dan mencederakan 502 orang dalam tempoh tiga hari pertama kempen keselamatan jalan raya tujuh hari negara itu, dengan memandu laju serta memandu di bawah pengaruh alkohol antara punca utama.
-
-Dalam laporan pada Jumaat, Pusat Pencegahan dan Pengurangan Kemalangan Jalan Raya (RAPRC) memaklumkan sebanyak 532 kemalangan direkodkan antara 29 hingga 31 Dis, dengan 47 orang terbunuh dan 169 cedera dalam 188 kemalangan pada malam ambang Tahun Baharu sahaja.
-
-“Punca utama ialah memandu laju (38.30 peratus), memandu di bawah pengaruh alkohol (23.94 peratus) dan memotong barisan secara berbahaya (21.81 peratus), manakala motosikal merangkumi 68.95 peratus daripada kenderaan yang terlibat,” menurut laporan itu.
-
-Kegagalan memakai topi keledar merupakan tingkah laku berisiko yang paling biasa, merangkumi 56.02 peratus daripada kes kecederaan dan kematian.
-
-Sepanjang tempoh tiga hari itu, Chiang Rai mencatatkan jumlah kemalangan dan kecederaan tertinggi masing-masing sebanyak 26 dan 25 kes, manakala Bangkok dan Songkhla masing-masing melaporkan enam kematian. Sebanyak 24 wilayah tidak merekodkan sebarang kematian akibat nahas jalan raya.
-
-Pusat itu memaklumkan pihak berkuasa telah mempergiat pengurusan trafik dan penguatkuasaan terhadap pemanduan berisiko susulan peningkatan pergerakan sempena Hari Tahun Baharu, khususnya ke lokasi keagamaan dan destinasi pelancongan.
-
-Menurutnya, sebanyak 150 pusat khidmat telah dibuka di seluruh negara bagi menyediakan pemeriksaan kenderaan, pembaikan asas dan kawasan rehat, manakala pihak berkuasa turut memperkukuh sekatan jalan raya komuniti serta menguatkuasakan larangan penjualan alkohol kepada individu di bawah umur 20 tahun. -TVS
-
-
----
 ### 安华：立即停止对伊朗的袭击
 
 *2027-01-02 08:49｜Wee Sing Chia*
@@ -540,37 +516,11 @@ Menurutnya, sebanyak 150 pusat khidmat telah dibuka di seluruh negara bagi menye
 
 
 ---
-### 沈桂贤：乐龄人士与儿童福祉须受重视
-
-*2027-01-02 08:45｜Wee Sing Chia*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20270102-KUCHING-ALEXTEO-WEEHONGSENG-KEBAJIKAN.jpg&q=75"></div>
-
-（古晋2日讯）砂副总理拿督阿玛沈桂贤强调，乐龄人士与儿童的福祉必须持续受到关注，并通过各方合作，共同提升他们的生活素质。
-
-他表示，乐龄人和儿童在砂拉越的持续发展中发挥着重要作用。
-
-“我们的乐龄人士为我们建立了今天所享有的社会，多年来，他们铺设道路，从一无所有开始，建设了我们称之为家的地方，即砂拉越。他们值得我们感恩、尊重、维护尊严和关爱。”
-
-同时，他说，孩子们是砂拉越的未来，每名儿童，都应该享有平等机会去学习、成长，并建立更美好的未来，无论出身背景如何。
-
-黄鸿圣周六代表沈桂贤出席由国际狮子会308-A2区主办的新年慈善午宴，并代读其讲稿时，如是表示。
-
-此外，沈桂贤也肯定国际狮子会长期以来积极推动人道服务，以及协助有需要群体所作出的贡献。
-
-他鼓励更多企业履行企业社会责任，通过赞助、捐献及志愿服务活动，为加强社区福祉贡献力量。
-
-除此之外，沈桂贤也强调，建立一个包容性的社会至关重要，社会应尊重并珍惜每一个人，包括残障人士，并确保他们享有平等的机会。
-
-配合农历新年的到来，他也强调，农历新年不仅是华社的节日，更是让全体砂拉越人民加强友谊、分享喜悦得平台。
-
-
----
 ### 持续豪雨来袭 砂多区列警戒范围
 
 *2027-01-02 04:42｜Wee Sing Chia*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F05%2FWATERMARK-TVS-DO-NOT-DELETE-2026-05-16T095613.188.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/05/WATERMARK-TVS-DO-NOT-DELETE-2026-05-16T095613.188.jpg?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡2日讯）大马气象局发布持续豪雨警报，预计彭亨州云冰，以及柔佛州和砂拉越部分地区将受到持续降雨影响。
 
@@ -592,7 +542,7 @@ Menurutnya, sebanyak 150 pusat khidmat telah dibuka di seluruh negara bagi menye
 
 民进党高级副主席朋光曼吉表示，民进党党内悬空职位填补事宜，将交由党领导层根据既定内部程序作出决定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FWATERMARK-TVS-DO-NOT-DELETE-88.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/WATERMARK-TVS-DO-NOT-DELETE-88.jpg?w=1200&ssl=1&quality=75"></div>
 
 （古晋2日讯）民进党高级副主席拿督朋光曼吉表示，民进党党内悬空职位填补事宜，将交由党领导层根据既定内部程序作出决定。
 

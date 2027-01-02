@@ -158,7 +158,7 @@ The city swelters through its hottest day of summer so far after December wasted
 
 
 ---
-### Live: Trump expected to speak as Iran vows 'crushing' response to US-Israeli strikes
+### Live: Trump says US-Israeli strikes will continue as Iran carries out retaliatory attacks
 
 *2027-01-01 23:08｜Elissa Fitzgerald, Jeremy Cook, Rachel Jewell, Rex Siu, Patrick Martin, Brad Ryan, Lucia Stein, Nelli Saarinen, Fergus Gregg, and Thomas Morgan*
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.tdm.com.mo/zh-hant/news</id>
   <title>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</title>
-  <updated>2027-01-02T22:46:00+00:00</updated>
+  <updated>2027-01-02T23:49:00+00:00</updated>
   <author>
     <name>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</name>
   </author>
@@ -100,7 +100,7 @@
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
     <content type="html"><![CDATA[<p>
-  <p>元旦假期第二天，截至下午5時，經本澳各口岸出入境總人次超過49萬，其中入境旅客逾16萬人次。有經港珠澳口岸入境的旅客指通關過程順暢。
+  <p>元旦假期第二天，截至晚上9時，經本澳各口岸出入境總人次超過73萬，其中入境旅客逾18萬人次。有經港珠澳口岸入境的旅客指通關過程順暢。
   </p>
   <p>一連三日的元旦連周末假期，不少人選擇外出旅遊，在氹仔官也街迫滿旅客，地堡街一帶亦人頭湧湧。據治安警公布的數據顯示，最多旅客經關閘口岸入境，其次是橫琴口岸和港珠澳大橋口岸。有經港珠澳口岸入境的旅客指通關過程十分順暢。
   </p>
@@ -271,6 +271,44 @@
     <published>2027-01-02T13:31:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1279365</id>
+    <title>特朗普:再襲伊朗規模遠超去年</title>
+    <updated>2027-01-02T23:49:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/a6c1589c7d900ea8e79dbe02bd3b66f3.jpg?w=1200&ssl=1&quality=75">
+</div>
+<p>(澳門電台消息) 美國總統特朗普在佛羅里達州海湖莊園舉行記者會，交代美以再對伊朗軍事打擊的情況。
+</p>
+<p>特朗普表示，打擊規模遠超去年“史詩怒火”行動的首輪打擊，已對伊朗造成嚴重且永久性損害，使今次行動更易展開，美軍在最新一輪行動中動用大量軍機、導彈和無人機以及太空和海上作戰力量。
+</p>
+<p>特朗普又稱，伊朗曾策劃暗殺美國政府官員，並將暗殺美國總統列為主要目標之一。伊朗曾追蹤包括國會議員在內的美國高級官員日常行蹤，北約峰會和七國集團峰會也曾被列為目標。
+</p>
+<p>特朗普稱，美方正在贏得戰爭，並批評美國政府內部主張結束軍事行動的聲音，而儘管民主黨人反對，他仍將繼續軍事行動，直至實現“徹底勝利”。他又稱，更多伊朗解密情報文件將很快公布，國會相關委員會將獲全面通報。
+</p>
+<p>另外，伊朗媒體報道說，美以空襲已造成至少 161人死亡。(黃彩嬋 林智文)<br/>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1279365"/>
+    <published>2027-01-02T23:49:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1279359</id>
+    <title>去年口岸通關客流2.48億人次創新高</title>
+    <updated>2027-01-02T23:00:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p>
+  <p>治安警察局公布，2026年全年總通關客流量達2.48億人次，按年增加5.5%。
+  </p>
+  <p>治安警察局公布，去年全年本澳出入境人次創新高，達2.48億人次。全年訪澳旅客有4,319萬人次，按年升7.8%。而陸路口岸共處理全澳逾九成三通關量，當中客流量最高口岸分別為關閘口岸、青茂口岸、橫琴口岸及港珠澳大橋澳門口岸，單是橫琴口岸客流量同比增超過兩成五。
+  </p>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1279359"/>
+    <published>2027-01-02T23:00:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1279356</id>
     <title>外交部提醒中國公民暫勿前往伊朗</title>
     <updated>2027-01-02T22:46:00+00:00</updated>
@@ -309,7 +347,7 @@
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/4c6f3ea10d6a21a620f7de041341911c.jpg?w=1200&ssl=1&quality=75">
+    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F4c6f3ea10d6a21a620f7de041341911c.jpg&q=75">
 </div>
 <p>(澳門電台消息) 元旦連週末假期 (1至 3日) 第 2天，治安警公布，截至晚上 9時，經本澳各口岸出入境總數逾 73.2萬人次，其中入境 37.7萬多人次，出境 35.4萬多人次。
 </p>
@@ -341,13 +379,13 @@
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/2c5c84e4ef8a1f7328a08368e734b27b.jpg?w=1200&ssl=1&quality=75">
+    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F2c5c84e4ef8a1f7328a08368e734b27b.jpg&q=75">
 </div>
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/84bc1f388f48ee009dd15431430d9e1b.jpg?w=1200&ssl=1&quality=75">
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F84bc1f388f48ee009dd15431430d9e1b.jpg&q=75">
 </div>
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/6d5fb68351365e9aeac4a3b51bb53af4.jpg?w=1200&ssl=1&quality=75">
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F6d5fb68351365e9aeac4a3b51bb53af4.jpg&q=75">
 </div>
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/9bc9ea7895d88c8261988bc765b90e78.jpg?w=1200&ssl=1&quality=75">
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F9bc9ea7895d88c8261988bc765b90e78.jpg&q=75">
 </div>
 <p>(澳門電台消息) 國際青年商會中國澳門總會和屬下 2個分會，汎澳青年商會和濠江青年商會，舉行本年度 (2027年)理事局成員就職典禮。
 </p>
@@ -382,7 +420,7 @@
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/19900caa8c8e71eab65394217078cc18.jpg?w=1200&ssl=1&quality=75">
+    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F19900caa8c8e71eab65394217078cc18.jpg&q=75">
 </div>
 <p>(澳門電台消息) 美國捷藍航空有客機降落時，前起落架坍塌，機上 5名乘客受傷送院。當局正調查事故原因。
 </p>
@@ -416,7 +454,7 @@
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/aa3541914365df1830d1089e18e397b4.jpg?w=1200&ssl=1&quality=75">
+    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Faa3541914365df1830d1089e18e397b4.jpg&q=75">
 </div>
 <p>(澳門電台消息) 外交部發言人就美國、以色列再次打擊伊朗稱，美國和以色列罔顧國際社會促和努力、無視地區國家期盼和平的共同願望，再次發動對伊朗的大規模軍事打擊，中方表示反對和譴責。
 </p>
@@ -484,23 +522,23 @@
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/4ec55efc69da07ff866e7af2013fd109.jpg?w=1200&ssl=1&quality=75">
+    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F4ec55efc69da07ff866e7af2013fd109.jpg&q=75">
 </div>
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/dcd07859be1b392ed71bd034bc7842e5.jpg?w=1200&ssl=1&quality=75">
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fdcd07859be1b392ed71bd034bc7842e5.jpg&q=75">
 </div>
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/7b9de2b8088ca41b210a95b3fe039230.jpg?w=1200&ssl=1&quality=75">
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F7b9de2b8088ca41b210a95b3fe039230.jpg&q=75">
 </div>
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/3fb5e9b1116b5c04d16a056584fb3ef6.jpg?w=1200&ssl=1&quality=75">
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F3fb5e9b1116b5c04d16a056584fb3ef6.jpg&q=75">
 </div>
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/61d32a9ddc58e9bd14e0b8e538c7131e.jpg?w=1200&ssl=1&quality=75">
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F61d32a9ddc58e9bd14e0b8e538c7131e.jpg&q=75">
 </div>
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/d50d02722f335e4cf89b558af811badc.jpg?w=1200&ssl=1&quality=75">
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fd50d02722f335e4cf89b558af811badc.jpg&q=75">
 </div>
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/70461d7fe3ab264d6f3ec60b0124165b.jpg?w=1200&ssl=1&quality=75">
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F70461d7fe3ab264d6f3ec60b0124165b.jpg&q=75">
 </div>
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/0ba85c2676dad166c0e59135f628c8e1.jpg?w=1200&ssl=1&quality=75">
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F0ba85c2676dad166c0e59135f628c8e1.jpg&q=75">
 </div>
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/c150d3f44a92759f4e72affb1feb1f69.jpg?w=1200&ssl=1&quality=75">
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fc150d3f44a92759f4e72affb1feb1f69.jpg&q=75">
 </div>
 <p>(澳門電台消息) 塔石廣場聖誕市集最後 1天 (1月 2日)，下午吸引不少市民及旅客趁假期到場，感受節日氣氛。
 </p>
@@ -546,7 +584,7 @@
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/44ea424406af869cdc3716adaa0727b1.jpg?w=1200&ssl=1&quality=75">
+    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F44ea424406af869cdc3716adaa0727b1.jpg&q=75">
 </div>
 <p>(澳門電台消息) 美國和以色列對伊朗的新一輪襲擊，已造成至少 14人死亡，超過 20人受傷。
 </p>
@@ -2000,41 +2038,5 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1278999"/>
     <published>2027-01-01T19:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1278975</id>
-    <title>北美冰球：紅翼 3-5 颶風</title>
-    <updated>2027-01-01T19:00:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>北美職業冰球聯賽，卡羅來納颶風作客5比3擊敗底特律紅翼，錄得四連勝，排大都會分區首位。
-  </p>
-  <p>白衫作客的颶風開賽後火力全開，七分鐘內連入三球，但首節尾段陷入犯規麻煩，兩名球員受罰出場，紅翼把握五打三的人數優勢，憑舒達的入球，追至落後1比3，士氣大振的紅翼一度以少打多的情況下，仍然有莊拿臣冷靜建功，將分差收窄至一球，紅翼陣中有六至七名年輕球員，目前處於重建與磨合階段，高拿沙起手射入，雙方賽成3比3，今場戲劇性十足，成為倒數焦點戰，面對紅翼強勢反撲，經驗豐富的颶風並沒有自亂陣腳，卡域亞門前將球撥入網，由於入球瞬間龍門已發生移位，球證看回慢鏡後，認為紅翼防守球員在爭搶時，先將卡域亞推撞向門柱，才導致龍門移位，最後判入球有效，颶風領先4比3，這支衛冕球隊在尾段，有阿賀的入球鎖定勝局，結果颶風贏5比3，獲得四連勝，排大都會分區首位，紅翼則排大西洋分區第七。
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1278975"/>
-    <published>2027-01-01T19:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1278987</id>
-    <title>美情報部門未認定古巴有導彈研發計劃</title>
-    <updated>2027-01-02T12:06:00.355562+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fbe29ae19adc5ced12134563ab0a96345.jpg&q=75">
-</div>
-<p>(澳門電台消息) 美國情報部門未認定古巴有導彈研發計劃。
-</p>
-<p>美國中情局發言人發聲明稱，為確保對古巴軍事行動成功，機構提供支持美國戰鬥機執行任務的大量詳細情報，至於古巴是否存在導彈開發計劃，聲明並未直接提及。
-</p>
-<p>外電報道指，有研究防擴散與導彈部隊的獨立專家稱，按分析的衛星圖像，完全無任何跡象顯示古巴能製造大型導彈，認為古巴或能生產各類用於小型武器及部分火箭的炸藥及推進劑，但看不到大型澆鑄坑。
-</p>
-<p>美國總統特朗普向古巴發動攻擊前，曾宣稱古巴正研發能攻擊美國的導彈。(鄭婉英 林智文)
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1278987"/>
-    <published>2027-01-01T18:50:00+00:00</published>
   </entry>
 </feed>

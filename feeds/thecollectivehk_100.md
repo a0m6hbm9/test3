@@ -114,7 +114,7 @@ Fanny 拉著活動所派的鄒幸彤舊卡片，上面寫了一個「囚」字�
 
 判監 10 年的戴耀廷料五年後、2032 年 5 月獲釋，另涉 7.1 暴動案的鄒家成，料同年 11 月獲釋。而原定 2027 年 1 月獲釋的黃之鋒，因承認串謀勾結外國勢力判監 10 年、總刑期 14 年半，料 2036 年 11 月獲釋。他已就刑期提出上訴，待排期聆訊。另何桂藍等 11 人提出終極上訴，早前獲批許可，將排期 4 月 7 日聆訊。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261231172002im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/joshuamigitation.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261231172002im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fjoshuamigitation.jpeg&q=75"></div>
 
 原定今年 1 月獲釋的黃之鋒，因串謀勾結外國勢力罪被判囚 10 年，料 2036 年 11 月獲釋，他已就刑期提出上訴。（資料相片）
 
@@ -122,7 +122,7 @@ Fanny 拉著活動所派的鄒幸彤舊卡片，上面寫了一個「囚」字�
 
 支聯會案去年裁決、判刑，何俊仁、李卓人及鄒幸彤，分別料 2028 年 4 月、2029 年 9 月及 2030 年 1 月獲釋。判監 7 年及 7 年 3 個月的李卓人及鄒幸彤，已就定罪及判刑提出上訴，案件暫未排期聆訊。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261231172002im_/https:/thecollectivehk.com/wp-content/uploads/2026/08/20260828_8964Court_C-11.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261231172002im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F08%2F20260828_8964Court_C-11.jpeg&q=75"></div>
 
 支聯會案去年裁決，何俊仁、李卓人、鄒幸彤三人被判囚七年和七年三個月。李卓人、鄒幸彤已就定罪和刑期上訴。（資料相片）
 
@@ -139,6 +139,16 @@ Fanny 拉著活動所派的鄒幸彤舊卡片，上面寫了一個「囚」字�
 此外，涉東頭邨爆炸品案的張黎明，被控串謀恐怖活動罪，承認交替控罪「串謀致可能危害生命或財產爆炸」、及管有爆炸品等另三罪，判監 14 年，料 2036 年獲釋。他早前提出逾時刑罰上訴，案件暫未排期聆訊。
 
 標籤：刑滿日期、國安案刑期、預料出獄日期
+
+
+---
+### 元旦｜2027 新年平安！
+
+*2027-01-01｜更新：2027-01-01 00:10｜集誌社記者*
+
+5、4、3、2、1，Happy New Year ! 踏入 2027 年，維港以 15 分鐘煙花匯演迎新歲。紫荊花、蝴蝶、孔雀、水母形狀的煙花，在夜空發放。除夕夜，晚上 11 時 50 分，先有四顆「許願流星」煙花，在維港上空發放助興。晚上尖沙嘴開始封路，有市民下午已來到尖沙嘴海傍霸位，準備晚上倒數迎接 2027。約八時許，警察開始放行，曾有市民及旅客快步跑向心水倒數位置。現場所見，除了內地遊客，也有不少來自東南亞的旅客。
+
+標籤：2027、元旦、圖輯
 
 
 ---

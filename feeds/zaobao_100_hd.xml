@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.zaobao.com.sg/</id>
   <title>聯合早報（新報業媒體信託 SPH Media）</title>
-  <updated>2027-01-02T22:58:31+08:00</updated>
+  <updated>2027-01-02T23:51:53+08:00</updated>
   <author>
     <name>聯合早報（新報業媒體信託 SPH Media）</name>
   </author>
@@ -11,13 +11,61 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.zaobao.com.sg.ico</icon>
   <subtitle>聯合早報（新報業媒體信託 SPH Media） 自動轉載 ─ 授權：版權屬新報業媒體信託（SPH Media Trust）所有</subtitle>
   <entry>
+    <id>https://www.zaobao.com.sg/news/singapore/story20270102-10238839</id>
+    <title>SimplyGo接连发现两起网安事件 逾1.2万张国民服役人员照片遭擅自读取</title>
+    <updated>2027-01-02T23:18:45+08:00</updated>
+    <author>
+      <name>李庚洧</name>
+    </author>
+    <content type="html"><![CDATA[<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/254d70a2808213eb65e1c7d11723b69d0edbc4ff8fbf017934c49f1334284e64?w=1200&ssl=1&quality=75">
+</div>
+<p align="center"><em>新易通1月2日发文告说，公司去年12月30日发现客户账户出现异常。调查发现，有人擅自登入10个客户账户，并试图进行交易，但相关交易全数遭系统拦截。 （海峡时报）</em>
+</p>
+<p>公共交通车资支付服务业者 新易通 发现两起 网络安全 事件，约1万2600张全职 国民服役人员 的优惠车资卡照片遭未经授权读取，另有10个用户账户遭入侵，有人企图擅自进行交易，但未得逞，没有客户蒙受金钱损失。
+</p>
+<p>初步调查显示，两起事件涉及不同系统，彼此无关。
+</p>
+<p>新易通（SimplyGo）星期六（1月2日）发文告说，公司去年12月30日发现客户账户出现异常。调查发现，有人擅自登入10个客户账户，并试图进行交易，但相关交易全数遭系统拦截。
+</p>
+<p>由于系统设有隐藏部分敏感资料的功能，客户的个人资料、银行账户及支付卡资料不会完整显示，因此未外泄。
+</p>
+<p>为进一步加强安全防护，新易通一度暂停手机应用服务，落实额外安全措施后，于12月31日上午11时30分恢复服务，至今未再发现异常活动。
+</p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0ff591313b14473de2d474ce7bdf948e50be662ebf9c3ac8a9b7eb001a1bdc65?w=1200&ssl=1&quality=75">
+</div>
+<p align="center"><em>新加坡辅导中心和陪月介绍所发生网安事件 客户个人资料外泄</em>
+</p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e48d3746a3da5444c99c3cea81e5f5089ae7eadb72e48bddf4d535c7b6048188?w=1200&ssl=1&quality=75">
+</div>
+<p align="center"><em>币安钱包和Crypto.com第三方服务商连发网安事件</em>
+</p>
+<p>新易通也在12月31日发现另一起网安事件。去年9月至11月，约1万2600张全职国民服役人员申请优惠车资卡时提交的照片遭擅自读取，涉及2006年至2008年出生的服役人员。
+</p>
+<p>调查发现，有人利用随机生成的身份证号码，通过优惠车资卡申请网站的照片预览功能，调取相应的照片，但未能进入储存姓名、身份证号码及其他个人资料的系统，也未获取银行账户或支付卡资料。
+</p>
+<p>新易通指出，优惠车资卡申请网站独立于手机应用和车资支付系统运作。公司已向有关当局通报这起事件，并将移除照片预览功能，防止类似事件重演。
+</p>
+<p>新易通已采取措施防止两起事件进一步扩大，并加强系统的安全监测和访问权限管理。公司正与陆路交通管理局及网络安全专家合作，进一步调查两起事件，并将通过电邮通知受影响的客户。
+</p>
+<p>新易通提醒客户提防可疑信息及索取个人资料的要求，并强调公司在通知受影响客户时，不会要求他们提供密码、一次性密码或银行登录资料。
+</p>
+<p>有疑问的客户，可拨打新易通热线68835048，服务时间为上午8时至傍晚6时，公共假日除外。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/singapore/story20270102-10238839"/>
+    <summary>公共交通车资支付服务业者新易通发现两起网络安全事件，约1万2600张全职国民服役人员的优惠车资卡照片遭未经授权读取，另有10个用户账户遭入侵，有人企图擅自进行交易，但未得逞，没有客户蒙受金钱损失。</summary>
+    <category term="网络安全"/>
+    <category term="陆路交通管理局"/>
+    <category term="国民服役人员"/>
+    <published>2027-01-02T23:18:45+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20270102-9711450</id>
     <title>借绿意为白发作伴 本地新研究探索大自然如何助乐龄减少孤独感</title>
-    <updated>2027-01-02T14:00:00+00:00</updated>
+    <updated>2027-01-02T15:54:08.705232+00:00</updated>
     <author>
       <name>谢慧平</name>
     </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdd10e29ced1e7a9e4a1cc66b42742ef39fc12e8379eb1e18eb191646d0cc3a52%3Fo%3Dzbimg%26oloc%3Dse&q=75">
+    <content type="html"><![CDATA[<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dd10e29ced1e7a9e4a1cc66b42742ef39fc12e8379eb1e18eb191646d0cc3a52?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>孤独是新加坡一个严重且日益加剧的问题，在年长者中尤为突出。2017年一项本地研究估计，34%的60岁及以上新加坡人感到孤独。研究也显示，孤独会对身心健康造成不利影响。 （梁麒麟摄）</em>
 </p>
@@ -25,7 +73,7 @@
 </p>
 <p>然而，这类活动究竟能在多大程度上缓解孤独？大自然在其中又扮演了怎样的角色？为探索这一系列问题， 陈笃生医院 联手多个机构，在 大巴窑 社区推出一项名为“大巴窑自然与社会联结”（Nature-Embedded Social Togetherness at Toa Payoh，简称NEST@TPY）的研究项目，进行相关探讨。
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F347a63425e415183301ad5b6d8f125bebfa41b68ff88f503d1087fd6f38895f5&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/347a63425e415183301ad5b6d8f125bebfa41b68ff88f503d1087fd6f38895f5?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>陈笃生医院联手多个机构，在大巴窑社区推出一项名为“大巴窑自然与社会联结” 的研究项目，旨在深入了解老年人的孤独问题，与他们共同设计潜在的解决方案，并研究以自然为基础的干预措施在缓解孤独感方面的有效性。（梁麒麟摄）</em>
 </p>
@@ -35,11 +83,11 @@
 </p>
 <p>在受访者招募方面，项目依托此前开展的Health4All@Toa Payoh社区健康研究，从参与的居民中招募50岁及以上年长者，进行深度访谈及后续干预。招募工作已于2026年7月启动，整个研究预计于2030年完成。
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F081f49ac1ed9d1fba945a63b736dab2cfb2d15741a618b395573c88366266ada&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/081f49ac1ed9d1fba945a63b736dab2cfb2d15741a618b395573c88366266ada?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>国立健保集团力推预防保健 助中北部居民延长健康岁月</em>
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc1de186366861571a423cba1da4a8400ca920c4d6f39ac5700bd1f2e9b8ea05d&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c1de186366861571a423cba1da4a8400ca920c4d6f39ac5700bd1f2e9b8ea05d?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>我国迈入超老龄化社会 英兰妮：让长寿成为优势</em>
 </p>
@@ -66,11 +114,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20270102-10238437</id>
     <title>【红蚂蚁】网安敲警钟 钱要藏回枕头底下了？</title>
-    <updated>2027-01-02T13:44:39+00:00</updated>
+    <updated>2027-01-02T15:54:08.705232+00:00</updated>
     <author>
       <name>李国豪</name>
     </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F46d80a9cc7bfe67e19130eee8d952d962f158d0eaecc148e369eebc7c39c0b8b%3Fo%3Dzbimg%26oloc%3Dse&q=75">
+    <content type="html"><![CDATA[<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/46d80a9cc7bfe67e19130eee8d952d962f158d0eaecc148e369eebc7c39c0b8b?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>网安事件频传，导致部分公众担心存在银行的钱未必安全。 （档案照片）</em>
 </p>
@@ -84,11 +132,11 @@
 </p>
 <p>截至目前为止，除了 马来亚银行（新加坡）有多名用户的账户出现未授权转账 ，且银行已承担责任并完成赔偿，其他网安事件主要皆以个人资料外泄为主，并未造成实质金钱损失。
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F481e154a21405d3e36930036b82a7f049d847d14725f2bf3515cfe496b38291c&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/481e154a21405d3e36930036b82a7f049d847d14725f2bf3515cfe496b38291c?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>互联网安全委会运行半年 处理逾850起网络伤害举报</em>
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2d7a7d78839df9f39b67ff8a09aa34c86d02a83c5d15fd80e350e69ad9a63db6&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2d7a7d78839df9f39b67ff8a09aa34c86d02a83c5d15fd80e350e69ad9a63db6?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>金管局：网安事件后若有未经授权交易 金融机构必要时应赔偿</em>
 </p>
@@ -106,7 +154,7 @@
 </p>
 <p>上述各国金融业者的服务中断，大多属于预防性措施，无可厚非，但由此引发的公众不便与信任危机，恐怕需假以时日才能逐步修复。 而新加坡作为区域金融中心，若出现这类公关灾难且未能及时灭火，其对国家声誉及相关行业运作的深层冲击，恐将更难以估量。
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5334300ae5a083a6622eed1d6adbb535af438e7a0054d2e4b422f24beb861a6e&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5334300ae5a083a6622eed1d6adbb535af438e7a0054d2e4b422f24beb861a6e?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>马来亚银行遭网络攻击，不少用户前往全岛各分行查看存款。（张俊杰摄）</em>
 </p>
@@ -133,13 +181,13 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20270102-10238560</id>
     <title>汤东线列车一度故障停运 地铁服务已恢复正常</title>
-    <updated>2027-01-02T15:12:46.719268+00:00</updated>
+    <updated>2027-01-02T15:54:08.705232+00:00</updated>
     <author>
       <name>李庚洧</name>
     </author>
     <content type="html"><![CDATA[<p>汤申—东海岸线地铁列车星期六（1月2日）晚上约8时20分在欧南园站发生故障，导致加利谷站至滨海湾花园站之间的地铁服务受到影响而停运。列车服务于晚上10时左右逐步恢复。
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa190951d51eb97ae5a4a5428de37cf5eeafdfe82847138b63b053a084a42f325%3Fo%3Dzbimg%26oloc%3Dse&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a190951d51eb97ae5a4a5428de37cf5eeafdfe82847138b63b053a084a42f325?w=1200&ssl=1&quality=75">
 </div>
 <p>SMRT星期六（1月2日）晚上9时15分在旗下社交媒体通报，汤申—东海岸线（TEL）乌节站至滨海湾花园站之间的列车服务双向暂停。 （档案照片）
 </p>
@@ -163,11 +211,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20270102-10238532</id>
     <title>独自到泰国瀑布游玩 58岁新加坡籍男子溺水身亡</title>
-    <updated>2027-01-02T13:38:31+00:00</updated>
+    <updated>2027-01-02T15:54:08.705232+00:00</updated>
     <author>
       <name>黄俊贤</name>
     </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F95ad3ca95c7e1fcd78a5baaa72cff8ce988c45c550229bc81682d1bb6bb5003c%3Fo%3Dzbimg%26oloc%3Dse&q=75">
+    <content type="html"><![CDATA[<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/95ad3ca95c7e1fcd78a5baaa72cff8ce988c45c550229bc81682d1bb6bb5003c?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>当地岗索帕警局星期五下午2时接获通报，指一名外国游客在岗索帕分区的瀑布下水后失踪。警方随后与医院的医生、两个救援组织的志愿人员及潜水队伍赶往现场。 （取自Thaiger）</em>
 </p>
@@ -181,11 +229,11 @@
 </p>
 <p>警方在岸边发现一双凉鞋和一个背包，包内装有泰铢和新元现金、一台手机，以及相信属于男子的新加坡籍护照。
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F22b179d8061cb5767fef331a1e50a19cf4436e54f35945acc22013d2be3d1336&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/22b179d8061cb5767fef331a1e50a19cf4436e54f35945acc22013d2be3d1336?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>两少年圣淘沙溺毙 网民质疑为何没救生员</em>
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F0fc88717050d027030bde1ae24efce261864046fc202dc8a7cab3bdbc15f4721&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/0fc88717050d027030bde1ae24efce261864046fc202dc8a7cab3bdbc15f4721?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>不谙泳术却下水 男遇溺获救吐血</em>
 </p>
@@ -205,11 +253,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20270102-10236486</id>
     <title>百德小学新校舍工程延误 3月下旬才迁校</title>
-    <updated>2027-01-02T13:00:00+00:00</updated>
+    <updated>2027-01-02T15:54:08.705232+00:00</updated>
     <author>
       <name>胡洁梅</name>
     </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F608c7528824a4600e6848a3de90a9d9181319da8eb4f54887d027b40afcbf41c%3Fo%3Dzbimg%26oloc%3Dse&q=75">
+    <content type="html"><![CDATA[<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/608c7528824a4600e6848a3de90a9d9181319da8eb4f54887d027b40afcbf41c?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>由于建筑地段有限制，须进一步检讨设计，加上承包商违反施工安全条例，新校舍的建筑工程耗时比预期长。 （张俊杰摄）</em>
 </p>
@@ -223,7 +271,7 @@
 </p>
 <p>人力部回应《联合早报》询问时说，当局发现百德小学新校舍工地存在多项安全隐患，于去年9月24日向主要承包商Hong Shin Builders私人有限公司发出全面停工令。
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1f4edd3271762f46c4b818c7022e05f3ba247cbaf7b263e60a6487c5d665c968&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1f4edd3271762f46c4b818c7022e05f3ba247cbaf7b263e60a6487c5d665c968?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>欧南中学后年迁盛港 格致小学2028年搬到登加</em>
 </p>
@@ -231,7 +279,7 @@
 </p>
 <p>张永慧指出，校方已于去年10月通知学生和家长迁校计划延后。为进一步协助学生，教育部将全额承担过渡期间的接驳巴士服务费用。接驳巴士将在早上和放学后运行，往返现有校舍与新校舍附近的四个巴士站，方便住在新校舍一带的学生上下学。
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F29d30686c280d9526cd4452f24915610def4017516a892450c730e1e28c837b9&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/29d30686c280d9526cd4452f24915610def4017516a892450c730e1e28c837b9?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>尽管迁校计划延后，百德小学教师和职员已着手打包部分物品，待新校舍准备就绪即可展开搬迁工作。过渡期间，校方也将确保现有校舍的设施和设备齐全，让学生如常学习。（取自百德小学脸书）</em>
 </p>
@@ -245,7 +293,7 @@
 </p>
 <p>在过渡期间，教育部和校方将确保现有校舍的设施和设备齐全，让学生如常学习，各项教学活动也能顺利开展。
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faeda0b93ac85382e26a3eaf7cd08b9df71cfd8c768a8d8a9057cf570722dc013&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/aeda0b93ac85382e26a3eaf7cd08b9df71cfd8c768a8d8a9057cf570722dc013?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>目前位于武吉巴督21街的百德小学刚在2026年庆祝40周年校庆，在读学生人数约1600人。（张俊杰摄）</em>
 </p>
@@ -267,11 +315,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20270102-10237743</id>
     <title>家长为开学忙置办 辅导员：也应协助孩子适应新环境</title>
-    <updated>2027-01-02T12:06:13.563737+00:00</updated>
+    <updated>2027-01-02T15:54:08.705232+00:00</updated>
     <author>
       <name>吴佳芸</name>
     </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F31430e4e5333c72780a6173c52fab7a2ac5d74a71812d236ce17881635d7efa2%3Fo%3Dzbimg%26oloc%3Dse&q=75">
+    <content type="html"><![CDATA[<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/31430e4e5333c72780a6173c52fab7a2ac5d74a71812d236ce17881635d7efa2?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>开学在即，不少家长赶在开学前的周末带孩子买书包、文具等用品。图为淡滨尼广场的大众书局，店内设有开学季促销专区。 （吴先邦摄）</em>
 </p>
@@ -285,11 +333,11 @@
 </p>
 <p>准备上学用品还是其次，女儿能否融入新环境更让她关注。“她在小学的社交圈子有男生也有女生，所以担心她可能较难适应女校的环境。”
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3d1f38d0df05439e34de6fb18bbfff50a974b347c670a3df23070030325ba3b2&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3d1f38d0df05439e34de6fb18bbfff50a974b347c670a3df23070030325ba3b2?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>本地校服供应商推出智能柜系统 取货效率翻倍</em>
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F37e2fd3f573e0c3f1498e01f71620d5d8e8fb71e398cd45652a32c583c8fb406&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/37e2fd3f573e0c3f1498e01f71620d5d8e8fb71e398cd45652a32c583c8fb406?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>校车燃油附加费采新机制 更贴近柴油价并设百分比顶限</em>
 </p>
@@ -299,7 +347,7 @@
 </p>
 <p>为培养孩子的独立能力，她在过去一年已尝试让他们放学后搭乘巴士回家。“今年我也会给他们智能手表，方便给家里打电话。”
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F981befa67f8a85d807b2aecb9a7515f1ed8e464ceef8648abc7f8f4641550be4&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/981befa67f8a85d807b2aecb9a7515f1ed8e464ceef8648abc7f8f4641550be4?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>不少家长赶在开学前的最后周末为孩子添置新校服。在乌节路远东购物中心的这家校服专卖店，星期六中午排起长龙。（吴先邦摄）</em>
 </p>
@@ -311,11 +359,11 @@
 </p>
 <p>新移民妈妈陈丹阳（38岁）的儿子即将升小学。她收到分班通知后，便在家长群里认识了住在同区的其他“宝妈宝爸”，她希望通过这个群组更了解有关学校与孩子学习的情况。
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe75a005ad7a74404871a557f0147c3d302eb654797bcf8e61c4f268777a4f06c&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e75a005ad7a74404871a557f0147c3d302eb654797bcf8e61c4f268777a4f06c?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>大众书局推出开学季促销，购买文具可享高达70%折扣。（吴先邦摄）</em>
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F047148315639a9a2e20cb94a8f524eb77a6aae11d4272c81cdad7adba7346520&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/047148315639a9a2e20cb94a8f524eb77a6aae11d4272c81cdad7adba7346520?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>淡滨尼世纪广场（Century Square）的Bata鞋店也推出促销活动，购买校鞋满80元可享15%折扣，满100元可享20%折扣。（吴先邦摄）</em>
 </p>
@@ -339,11 +387,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20270102-10237855</id>
     <title>涉嫌在咖啡店用美工刀袭击男子 65岁男落网</title>
-    <updated>2027-01-02T12:06:13.563737+00:00</updated>
+    <updated>2027-01-02T15:54:08.705232+00:00</updated>
     <author>
       <name>黄俊贤</name>
     </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F50a41ea538f410b402e5afcef4226d858ddc565e41261294258071b6d84815fc%3Fo%3Dzbimg%26oloc%3Dse&q=75">
+    <content type="html"><![CDATA[<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/50a41ea538f410b402e5afcef4226d858ddc565e41261294258071b6d84815fc?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>身穿浅蓝色上衣的男子涉嫌在咖啡店砍伤黑衣男子，并在逃逸一天之后，于星期六被警方逮捕。 （视频截图）</em>
 </p>
@@ -357,15 +405,15 @@
 </p>
 <p>当局事后展开调查，很快便确认了持美工刀者是一名65岁男子，并于星期六在持危险武器蓄意伤人的罪名下将他逮捕。据了解，这名男子将在星期一被控。
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F41694b2d85559f7509dcf1e49e86401964ece71154b284b92d99cf834be38110&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/41694b2d85559f7509dcf1e49e86401964ece71154b284b92d99cf834be38110?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>阿叔大巴窑咖啡店刀袭男子 警方追捕中</em>
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F06ab96c7149dcf9d16de3eae88ada9c4697b3dd1571c5b91657fc7b81a659e1a&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/06ab96c7149dcf9d16de3eae88ada9c4697b3dd1571c5b91657fc7b81a659e1a?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>涉嫌在裕廊西组屋底层持菜刀 25岁男子被捕</em>
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff991b8b736bbfa8987094acc9b11fab3c689968a654333ed023a50e7f45c4283&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f991b8b736bbfa8987094acc9b11fab3c689968a654333ed023a50e7f45c4283?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>警方到场后，在现场放置多个证物牌并拍照取证，以协助后续调查。（新明日报）</em>
 </p>
@@ -387,11 +435,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20270102-10236958</id>
     <title>全电动货船试航时失去动力 撞船沉没无人受伤</title>
-    <updated>2027-01-02T13:36:53.047225+00:00</updated>
+    <updated>2027-01-02T15:54:08.705232+00:00</updated>
     <author>
       <name>卢慧菁</name>
     </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe4476033d34755db2ac93c3f8a5c00b11f507bc94c0fc495acdc0f7094ed96e9%3Fo%3Dzbimg%26oloc%3Dse&q=75">
+    <content type="html"><![CDATA[<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e4476033d34755db2ac93c3f8a5c00b11f507bc94c0fc495acdc0f7094ed96e9?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>云升绿色科技旗下电动货船Hydromover 002，去年12月28日试航时失去动力在我国水域沉没，所幸船员安全脱险无人受伤。 （Black Box Maritime视频截图）</em>
 </p>
@@ -405,11 +453,11 @@
 </p>
 <p>云升绿色科技发言人答复《联合早报》询问时说，公司正与海事局及其他相关单位密切合作，拟定沉船打捞方案，同时进一步调查事故的性质、原因及影响。由于调查仍在进行，公司现阶段不便进一步置评，待掌握更多确切信息后，将通过官方渠道对外公布。
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F23570cf284e4c5ea6d1fca752c4ab503540163e2b4417951605848dcef280498&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/23570cf284e4c5ea6d1fca752c4ab503540163e2b4417951605848dcef280498?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>海事局扩大监管范围 加强网安应对数码化挑战</em>
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F228406d013ff18394021e28b4d062f2b8af722232d3c119b5c203c7959a601ff&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/228406d013ff18394021e28b4d062f2b8af722232d3c119b5c203c7959a601ff?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>新加坡注册货船碰撞新泽西州大桥 交通一度中断无人受伤</em>
 </p>
@@ -439,11 +487,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20270102-10187672</id>
     <title>菜燕店祖孙先后抗癌 95岁外婆不只延续美味更是外孙精神支柱</title>
-    <updated>2027-01-02T12:06:13.563737+00:00</updated>
+    <updated>2027-01-02T15:54:08.705232+00:00</updated>
     <author>
       <name>黄宇璇</name>
     </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0add7fe42399045833280aa43ac1ca845906a85eed13742de1e6f2865349d6e3%3Fo%3Dzbimg%26oloc%3Dse&q=75">
+    <content type="html"><![CDATA[<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0add7fe42399045833280aa43ac1ca845906a85eed13742de1e6f2865349d6e3?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>95岁的郑观英不只是店里的“活招牌”，更是外孙陈瀚荣在抗癌路上坚持下去的精神支柱。 （曾坤顺摄）</em>
 </p>
@@ -457,15 +505,15 @@
 </p>
 <p>她从不觉得在店里帮忙很辛苦，反而觉得待在家里更闷，因此只要能帮上女儿和外孙，她都义无反顾。
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1033aca8836e5946d240085e88a6c84d51f40bb5bd469f560021b02c929c813d&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1033aca8836e5946d240085e88a6c84d51f40bb5bd469f560021b02c929c813d?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>为生者起舞 为逝者守护尊严 抗癌母亲拥抱当下</em>
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fd45f199e1a8d53fac9442e39f2c379fbb78fdc11bd8c318041a6cd73190d5706&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/d45f199e1a8d53fac9442e39f2c379fbb78fdc11bd8c318041a6cd73190d5706?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>女儿开店卖菜燕 95岁母亲成活招牌</em>
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0121c64124f95333b8e9c9ad263098bdcf71f4faf212be5c17bab628569c6703&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0121c64124f95333b8e9c9ad263098bdcf71f4faf212be5c17bab628569c6703?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>面对不同年龄层和背景的顾客，95岁的郑观英总是笑脸迎人，主动打招呼、聊上几句，有时还会热情地拥抱顾客。（曾坤顺摄）</em>
 </p>
@@ -475,7 +523,7 @@
 </p>
 <p>起初，陈瀚荣跟着母亲学习基本制作技巧，后来为了让产品更多样化，吸引年轻顾客，他开始尝试制作立体造型和客制化菜燕蛋糕。由于相关课程不多，他大多靠自己摸索，不断尝试新的设计。
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F74d2bf9b7c31d480b01a599b391f07a801946515e60eaf2cd79e94c9b0bb15eb&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/74d2bf9b7c31d480b01a599b391f07a801946515e60eaf2cd79e94c9b0bb15eb?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>起初，陈瀚荣跟着母亲学习基本制作技巧，后来为了让产品更多样化，吸引年轻顾客，也开始尝试制作立体造型和客制化菜燕蛋糕。（曾坤顺摄）</em>
 </p>
@@ -487,7 +535,7 @@
 </p>
 <p>陈瀚荣自小由外婆带大，与外婆感情深厚。他记得，外婆在他年幼时也曾患癌，但面对病痛依然开朗，很少抱怨。过去，他或许无法完全体会外婆经历的苦楚，直到自己确诊血癌并接受治疗，他才更深刻地体会到外婆当年的不易。
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3df881fe45b0801741af28a0df0652e118564618ab004455ec408d458d91f871&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3df881fe45b0801741af28a0df0652e118564618ab004455ec408d458d91f871?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>陈瀚荣自小由外婆照顾长大，与外婆感情深厚。（曾坤顺摄）</em>
 </p>
@@ -504,60 +552,9 @@
     <published>2027-01-02T17:28:30+08:00</published>
   </entry>
   <entry>
-    <id>https://www.zaobao.com.sg/news/singapore/story20270102-10237279</id>
-    <title>中东战事再起 新加坡外交部吁国人暂缓前往中东</title>
-    <updated>2027-01-02T14:21:31.478606+00:00</updated>
-    <author>
-      <name>李庚洧</name>
-    </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F33e3ef3437154ea1807ded047f9c70f646aefc580bacf615c9601f1bc64b4999%3Fo%3Dzbimg%26oloc%3Dse&q=75">
-</div>
-<p align="center"><em>外交部发言人星期六（1月2日）发声明指出，我国对中东战事重启，以及冲突可能扩大至整个区域深表关切。 （路透社）</em>
-</p>
-<p>中东战事再起，鉴于领空可能关闭、航班可能取消，新加坡外交部建议国人暂缓前往中东的行程，并提醒目前已在当地的国人保持警惕，密切关注事态发展，遵从当地政府指示，并考虑趁仍可搭乘商业交通工具时离开。
-</p>
-<p>外交部发言人星期六（1月2日）发声明指出，我国对中东战事重启，以及冲突可能扩大至整个区域深表关切。美国和以色列星期六凌晨重启对伊朗的军事行动， 打击伊朗境内多个目标 。发言人说，新加坡敦促各方保持克制，采取措施缓和局势，重返谈判桌，寻求和平持久的冲突解决方案。
-</p>
-<p>我国呼吁各方遵守国际法，包括国际人道法，确保平民和民用基础设施受到保护。发言人说，保障国际航运安全和航行自由，包括船只通过霍尔木兹海峡时的安全与航行自由，也至关重要。
-</p>
-<p>外交部也建议新加坡旅客购买可提供全面保障的旅游保险，并考虑避开经中东转机的行程，以免行程因领空关闭或航班取消而受影响。
-</p>
-<p>外交部强烈建议在中东的国人通过外交部网站进行电子登记，以便外交部在必要时与他们取得联系。公众可在外交部网站查阅最新旅游建议与通知。
-</p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2e396c5927f0abbe00f31323fb1aad9ca1f38f940e11067f889e08483792b9fb&q=75">
-</div>
-<p align="center"><em>伊朗最高国家安全委员会副秘书遭袭身亡</em>
-</p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1796050334a8ff066b100e358e1e094c331c241104f2a9f612cbd0a4d33683aa&q=75">
-</div>
-<p align="center"><em>穆杰塔巴生死不明 学者：伊朗政权难靠“斩首”瓦解</em>
-</p>
-<p>卡塔尔星期六清晨向当地居民发出警报，阿拉伯联合酋长国同日清晨也启动导弹警报。新加坡驻两国大使馆呼吁当地的新加坡公民保持警惕，遵从当地政府指示。
-</p>
-<p>我国驻卡塔尔大使馆星期六在脸书发文，呼吁当地的新加坡公民保持冷静。大使馆接到反馈说使用卡塔尔当地手机号码无法收到使馆短信，因此建议国人在外交部电子登记系统填写有效的新加坡手机号码。若没有新加坡手机号码，应定期查看登记时填写的电邮信箱。
-</p>
-<p>我国驻阿布扎比大使馆和驻迪拜总领事馆也在脸书发文提醒在阿联酋的国人，通过当地政府的官方渠道和可靠的新闻媒体关注局势，尤其应在警报发出时遵守当地政府发布的安全指引。
-</p>
-<p>大使馆和总领事馆建议，所有计划出行的新加坡人直接向相关航空公司查询最新航班信息，并做好航班可能临时变动的准备，因为阿联酋各机场的运作无可避免地会受影响，出现航班延误情况。
-</p>
-<p>需要领事协助的新加坡公民，可联系就近的新加坡驻外使馆或领馆，或致电外交部24小时领事应急中心。
-</p>
-<p>樟宜机场星期六晚间也在社媒发文说，受中东局势影响，往返中东地区的航班可能受影响，建议乘客向航空公司查询最新航班动态。
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/singapore/story20270102-10237279"/>
-    <summary>中东战事再起，鉴于领空可能关闭、航班可能取消，新加坡外交部建议国人暂缓前往中东的行程，并提醒目前已在当地的国人保持警惕，密切关注事态发展，遵从当地政府指示，并考虑趁仍可搭乘商业交通工具时离开。</summary>
-    <category term="美伊冲突"/>
-    <category term="中东局势"/>
-    <category term="外交部"/>
-    <category term="大使馆"/>
-    <category term="卡塔尔"/>
-    <category term="阿联酋"/>
-    <published>2027-01-02T17:08:56+08:00</published>
-  </entry>
-  <entry>
     <id>https://www.zaobao.com.sg/news/china/story20270102-10237879</id>
     <title>香港去年平均气温24.8摄氏度 为142年来最暖年份之一</title>
-    <updated>2027-01-02T22:47:00+08:00</updated>
+    <updated>2027-01-02T14:47:00+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -835,7 +832,7 @@
     <author>
       <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75">
+    <content type="html"><![CDATA[<div align="center"><img src="https://i0.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=1200&ssl=1&quality=75">
 </div>
 <p>中国三家商业航天企业同一天恢复首次公开募股（IPO）审核，均期待在2029年实现盈利。
 </p>
@@ -897,7 +894,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/china/story20270102-10237896</id>
     <title>中国谴责美以再度袭击伊朗 敦促立即停止军事行动</title>
-    <updated>2027-01-02T15:12:46.719268+00:00</updated>
+    <updated>2027-01-02T15:54:08.705232+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -915,7 +912,7 @@
 </p>
 <p>伊朗军方随后宣布启动“明确胜利”行动，对美以目标展开反击，包括袭击美国在中东地区的军事基地。
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1796050334a8ff066b100e358e1e094c331c241104f2a9f612cbd0a4d33683aa&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1796050334a8ff066b100e358e1e094c331c241104f2a9f612cbd0a4d33683aa?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>穆杰塔巴生死不明 学者：伊朗政权难靠“斩首”瓦解</em>
 </p>
@@ -939,9 +936,196 @@
     <published>2027-01-02T17:33:17+08:00</published>
   </entry>
   <entry>
+    <id>https://www.zaobao.com.sg/news/world/story20270102-10238905</id>
+    <title>美最高将领：对伊行动已打击逾千目标 以太空和网络攻击拉开序幕</title>
+    <updated>2027-01-02T23:51:53+08:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/08607a9a1b6a61dc60c9fb6d6991a994a9487b57895e11647beb0b52a802e1ba?w=1200&ssl=1&quality=75">
+</div>
+<p align="center"><em>美国参谋长联席会议主席凯恩将军星期六（1月2日）在佛罗里达州海湖庄园出席记者会并发表讲话。他身旁是美国战争部长赫格塞斯（左）和中央情报局局长拉特克利夫（右）。 （法新社）</em>
+</p>
+<p>美军参谋长联席会议主席凯恩说，美军在对伊朗的新一轮军事行动中，已打击超过1000个目标，并称整个作战计划共涉及超过350个任务和架次，动用了近1000枚弹药。
+</p>
+<p>路透社报道，凯恩在星期六（1月2日）在佛罗里达州海湖庄园举行的记者会上说，这次行动以太空和网络攻击拉开序幕。
+</p>
+<p>他介绍称，在行动初始阶段，美军重点打击伊朗的核设施、常规国防工业基地目标及国防基础设施，旨在削弱伊朗的反击能力，伊朗的防空系统也成为打击目标。
+</p>
+<p>在空海联合打击方面，美国空军战机攻击了多个伊朗目标，其中B-1型轰炸机击中了多处伊朗地下设施，美军炸弹也打击了伊朗地下设施的入口以及地对地导弹阵地。
+</p>
+<p>与此同时，美国海军“林肯号”和“布什号”航空母舰打击群也发动了袭击。
+</p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/290e0457d029664651e0ef10fc3f2063ae6da41ace5877af2bee9bb83a564b91?w=1200&ssl=1&quality=75">
+</div>
+<p align="center"><em>国际社会谴责美以伊 吁各方克制重返谈判桌</em>
+</p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F01cafe93bdd2f097cdafd9f11fe11f8d8667ef64b15128a3c0a49e922a4789f8&q=75">
+</div>
+<p align="center"><em>美军动用“炸弹之母” 伊朗最高领袖地堡据报遭袭</em>
+</p>
+<p>凯恩说，第二波打击行动动用了远程导弹，攻击伊朗全境的多个目标。
+</p>
+<p>他说，目前美军无人机仍在伊朗上空盘旋，美军中央司令部也继续对伊朗发动攻击。
+</p>
+<p>凯恩也说，在打击伊朗后，美军将继续密切关注全球局势。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/world/story20270102-10238905"/>
+    <summary>美军参谋长联席会议主席凯恩说，美军在对伊朗的新一轮军事行动中，已打击超过1000个目标，并称整个作战计划共涉及超过350个任务和架次，动用了近1000枚弹药。</summary>
+    <category term="美伊冲突"/>
+    <category term="美军"/>
+    <category term="美国"/>
+    <category term="伊朗"/>
+    <published>2027-01-02T23:51:53+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/news/world/story20270102-10238870</id>
+    <title>赫格塞斯：对伊打击兵力翻倍 矢言摧毁革命卫队战力</title>
+    <updated>2027-01-02T23:30:05+08:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p>美国战争部长赫格塞斯说，美军在最新一轮对伊朗的打击中，动用了相当于去年伊朗战争爆发初期两倍的空中和海上兵力，并称美国“正通过赢得胜利来终结这场战争”。
+</p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2a36c3a38bf9a2a5f8b22baf3b09add143bf3a4f6b55d2223d0e8ef7ca440328?w=1200&ssl=1&quality=75">
+</div>
+<p>美国战争部长赫格塞斯（中）星期六（1月2日）在佛罗里达州棕榈滩的海湖庄园举行的记者会上，就美军对伊朗的军事行动发言。他身旁是总统特朗普（左）和国务卿鲁比奥（右）。 （法新社）
+</p>
+<p>美国战争部长说，，动用了相当于去年伊朗战争爆发初期两倍的空中和海上兵力，并称美国“正通过赢得胜利来终结这场战争”。
+</p>
+<p>路透社报道，赫格塞斯当地时间星期六（1月2日）早上（新加坡时间星期六晚上）在佛罗里达州海湖庄园举行的记者会上，证实了美军星期五（1日）晚间对伊朗法尔西岛（Farsi Island）
+</p>
+<p>投下了“炸弹之母”（MOAB）大型空爆弹。
+</p>
+<p>他也坦言，美方清楚伊朗必会还击，并强调美国将用胜利来终结这场战争。
+</p>
+<p>赫格塞斯指出，美国与以色列拥有共同的军事目标，即削弱并摧毁伊朗伊斯兰革命卫队的作战能力，同时加剧并加速对革命卫队的经济孤立。
+</p>
+<p>他指责革命卫队破坏了谈判，并警告说，如果伊朗作出错误选择，革命卫队的经济将在未来数十年内遭到摧毁。
+</p>
+<p>穆杰塔巴生死不明 学者：伊朗政权难靠“斩首”瓦解
+</p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1796050334a8ff066b100e358e1e094c331c241104f2a9f612cbd0a4d33683aa?w=1200&ssl=1&quality=75">
+</div>
+<p>舆论：特朗普重打伊朗 是为宣示自己非“跛脚鸭”总统
+</p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F90bc393d4869fcf441f8385d1a86fa59fabb091422b6490bd0f8bf100d9cd91d&q=75">
+</div>
+<p>另一方面，美国国务卿鲁比奥也表示，总统特朗普已给予伊朗一切通过外交途径解决问题的机会，但伊朗拒绝了外交努力。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/world/story20270102-10238870"/>
+    <summary>美国战争部长赫格塞斯说，美军在最新一轮对伊朗的打击中，动用了相当于去年伊朗战争爆发初期两倍的空中和海上兵力，并称美国“正通过赢得胜利来终结这场战争”。</summary>
+    <category term="美伊冲突"/>
+    <category term="赫格塞斯"/>
+    <category term="美国"/>
+    <category term="伊朗"/>
+    <category term="以色列"/>
+    <published>2027-01-02T23:30:05+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/news/world/story20270102-10238546</id>
+    <title>国际社会谴责美以伊 吁各方克制重返谈判桌</title>
+    <updated>2027-01-02T23:24:33+08:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c39b38e5e3cc054e2351e2631ec1598cb00de836287f588cd308d088337582d5?w=1200&ssl=1&quality=75">
+</div>
+<p align="center"><em>美以再次对伊朗发动袭击后，伊朗向以色列发射导弹展开报复，特拉维夫上空留下伊朗导弹和以色列拦截导弹的飞行尾迹。 （路透社）</em>
+</p>
+<p>（伦敦/利雅得/新加坡/吉隆坡/班加罗尔综合电） 美国和以色列对伊朗重启军事打击 ，伊朗随即反击， 战火再次外溢至波斯湾国家 ，国际油价也随着能源航道受阻而大幅飙升。国际社会广泛发声谴责，呼吁各方克制，让局势降温。
+</p>
+<p>沙特阿拉伯外交部星期六（1月2日）表示严重关切冲突升级，呼吁各方停火并重返外交轨道。《纽约时报》引述知情者报道，沙特王储穆罕默德在美以出手前曾与美国总统特朗普通话劝阻，但数小时后战火还是爆发了。
+</p>
+<p>阿拉伯联合酋长国强烈谴责伊朗无端对它发动侵略，称它的防空系统拦截了伊朗的弹道导弹。阿曼则强调军事行动无法解决问题，唯有诉诸国际法和《联合国宪章》才可化解危机。
+</p>
+<p>中国外交部表明反对并谴责美以罔顾国际促和努力与和平愿望，再次对伊朗发动大规模打击。俄罗斯外交部则抨击美以空袭毫无正当依据，而是蓄意打击伊朗的核能基础设施。
+</p>
+<p>马来西亚首相安华也谴责美以企图暗杀伊朗最高领袖穆杰塔巴，指袭击侵犯主权并违反《联合国宪章》。
+</p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1796050334a8ff066b100e358e1e094c331c241104f2a9f612cbd0a4d33683aa?w=1200&ssl=1&quality=75">
+</div>
+<p align="center"><em>穆杰塔巴生死不明 学者：伊朗政权难靠“斩首”瓦解</em>
+</p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F90bc393d4869fcf441f8385d1a86fa59fabb091422b6490bd0f8bf100d9cd91d&q=75">
+</div>
+<p align="center"><em>舆论：特朗普重打伊朗 是为宣示自己非“跛脚鸭”总统</em>
+</p>
+<p>欧盟委员会、德国和波兰要求美伊回返谈判桌。比利时说，战事影响远超中东，亟需国际社会协调应对，并谴责伊朗政权“不仅在国内压迫人民，还向境外输出恐怖主义”。
+</p>
+<p>法国总统马克龙则在社媒呼吁美以迅速停火，也敦促伊朗立即同意展开谈判，以消除伊朗核计划与危险活动构成的威胁。
+</p>
+<p>据英国政府的声明，首相伯纳姆在美国发动袭击前不久也曾与特朗普通话，敦促美国考虑军事以外的替代方案。伯纳姆周六针对中东局势召开政府会议后发表讲话， 强调英国没有参与空袭伊朗，也不支持这些行动。
+</p>
+<p>印度总理莫迪警告，冲突危及地区稳定以及全球能源与贸易安全；澳大利亚总理阿尔巴尼斯则敦促伊朗停止在霍尔木兹海峡攻击商船。
+</p>
+<p>战事再起，迅速冲击能源运输。据霍尔木兹海峡油气运输业的消息，美军星期六通知航运公司，已暂停为穿越海峡的船只提供安全保障，并建议商船避开。
+</p>
+<p>伊朗革命卫队也宣布，自德黑兰时间星期六下午5时（新加坡晚上9时30分）起， 禁止油轮在波斯湾和阿曼湾的码头停靠 ，违令码头将被视为合法打击目标。
+</p>
+<p>据英国海事贸易行动办公室消息，战事重燃后，一艘油轮在穿越阿曼湾时遭两枚不明飞行物击中。船长报告，船员生活区冒烟，幸好所有人员无恙。
+</p>
+<p>卡塔尔能源公司星期六下令所有船舶包括石油和天然气运输船，立即撤离旗下的拉斯拉凡港（Ras Laffan Port）和梅赛伊德工业城港（Mesaieed Industrial City Port），所有港口运营已暂停，直至另行通知。
+</p>
+<p>油价应声上涨，美国西得克萨斯中质原油（WTI）期货周末交易价跳涨近8%。分析指出，过去数月“不战不和”的状态已打破，市场正密切关注伊朗报复力度、华盛顿下一步动向，以及地区石油设施会否遇袭。
+</p>
+<p>上星期四2026年最后一个交易日，由于市场预期美以会重启打击，布伦特原油期货已涨了7.1%，全年累涨约48%；美国WTI原油期货全年则上涨41%，双双创下2021年以来最大年度涨幅。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/world/story20270102-10238546"/>
+    <summary>（伦敦/利雅得/新加坡/吉隆坡/班加罗尔综合电）美国和以色列对伊朗重启军事打击，伊朗随即反击，战火再次外溢至波斯湾国家，国际油价也随着能源航道受阻而大幅飙升。国际社会广泛发声谴责，呼吁各方克制，让局势降温。</summary>
+    <category term="美伊冲突"/>
+    <category term="波斯湾"/>
+    <category term="能源"/>
+    <category term="油价"/>
+    <published>2027-01-02T23:24:33+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/news/world/story20270102-10238806</id>
+    <title>特朗普回击民主党：绝不放弃对伊战事</title>
+    <updated>2027-01-02T23:14:18+08:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d24464977f39f0ef4e4c1bc28d0dd48cb088c52f9627000fef7b282d83f8c35c?w=1200&ssl=1&quality=75">
+</div>
+<p align="center"><em>美国总统特朗普星期六（1月2日）在佛罗里达州棕榈滩的海湖庄园举行记者会。 （法新社）</em>
+</p>
+<p>美国和以色列最新一轮袭击伊朗的军事行动 引发美国民主党人接连批评后，美国总统特朗普星期六（1月2日）强硬回击，称本届政府绝不会在冲突中退缩。
+</p>
+<p>特朗普在袭击隔天的记者会上说：“他们说，‘嗯，但很多人说你将被迫放弃这场战争。’我说，‘我们绝不放弃任何战争。’”
+</p>
+<p>特朗普在谈及伊朗局势时进一步表明，美军“不会撤离”，并会继续推进，直至达成所有军事目标。“美军将继续行动，直至摧毁伊朗的战争机器。”
+</p>
+<p>他强调，“胜利就是伊朗永远不会拥有核武器”。
+</p>
+<p>他还透露，自己正与以色列总理艾森科特保持密切联系。
+</p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/93df9009aca2b983f1dd8b8e58ec841aeef8c2f49ca8b56761810e230bdbda70?w=1200&ssl=1&quality=75">
+</div>
+<p align="center"><em>美军袭击伊朗所用的“炸弹之母”到底是什么？</em>
+</p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F90bc393d4869fcf441f8385d1a86fa59fabb091422b6490bd0f8bf100d9cd91d&q=75">
+</div>
+<p align="center"><em>舆论：特朗普重打伊朗 是为宣示自己非“跛脚鸭”总统</em>
+</p>
+<p>美以发动袭击后，民主党议员便誓言推动立法，结束战争。两名民主党众议员还计划提交针对特朗普的弹劾议案。
+</p>
+<p>民主党即将掌握美国国会两院主导权，候任众议院议长杰弗里斯星期五（1月1日）说，届时民主党会推动结束针对伊朗的战争。
+</p>
+<p>杰弗里斯在社媒平台X发文表明：“众议院民主党人会推进具有约束力的立法，结束这场鲁莽且代价高昂、人为选择发动的对伊战争。”
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/world/story20270102-10238806"/>
+    <summary>美国和以色列最新一轮袭击伊朗的军事行动引发美国民主党人接连批评后，美国总统特朗普星期六（1月2日）强硬回击，称本届政府绝不会在冲突中退缩。</summary>
+    <category term="美伊冲突"/>
+    <category term="特朗普"/>
+    <category term="以色列"/>
+    <category term="民主党"/>
+    <published>2027-01-02T23:14:18+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.zaobao.com.sg/news/world/story20270102-10238762</id>
     <title>特朗普：美对伊朗最新打击规模远超去年</title>
-    <updated>2027-01-02T22:58:31+08:00</updated>
+    <updated>2027-01-02T14:58:31+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -981,7 +1165,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20270102-10238706</id>
     <title>伊拉克遭袭42死165伤 什叶派最高领袖谴责美以</title>
-    <updated>2027-01-02T22:41:18+08:00</updated>
+    <updated>2027-01-02T14:41:18+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -1010,7 +1194,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20270102-10238683</id>
     <title>元旦停火刚届满 俄恢复空袭乌克兰</title>
-    <updated>2027-01-02T22:39:51+08:00</updated>
+    <updated>2027-01-02T14:39:51+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -1064,7 +1248,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20270102-10238662</id>
     <title>首相：英国不支持也未参与美以袭击伊朗行动</title>
-    <updated>2027-01-02T22:25:02+08:00</updated>
+    <updated>2027-01-02T14:25:02+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -1093,7 +1277,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20270102-10238642</id>
     <title>伊朗官媒：革命卫队将领伊本雷扎在袭击中身亡</title>
-    <updated>2027-01-02T22:23:08+08:00</updated>
+    <updated>2027-01-02T14:23:08+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -1126,7 +1310,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20270102-10238330</id>
     <title>伊朗全面反击外溢中东各国 多国领空关闭航空陷混乱</title>
-    <updated>2027-01-02T15:12:46.719268+00:00</updated>
+    <updated>2027-01-02T15:54:08.705232+00:00</updated>
     <author>
       <name>蔡添成</name>
     </author>
@@ -1144,7 +1328,7 @@
 </p>
 <p>沙特证实，首都利雅得的美国大使馆周六上午遭两架伊朗无人机袭击。国防部当天也在利雅得先后拦截并摧毁七枚从伊朗发射的弹道导弹，坠落的碎片却酿成沙特平民12死、13伤，沙特民防总局指死亡人数是美以伊战争爆发以来单日最高。
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1796050334a8ff066b100e358e1e094c331c241104f2a9f612cbd0a4d33683aa&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1796050334a8ff066b100e358e1e094c331c241104f2a9f612cbd0a4d33683aa?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>穆杰塔巴生死不明 学者：伊朗政权难靠“斩首”瓦解</em>
 </p>
@@ -1181,234 +1365,6 @@
     <category term="伊朗"/>
     <category term="以色列"/>
     <published>2027-01-02T21:54:42+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/world/story20270102-10238544</id>
-    <title>穆杰塔巴生死未卜 伊朗安全高官准备掌舵战局</title>
-    <updated>2027-01-02T15:12:46.719268+00:00</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/29fdaf27f940533de3bdaef0b81f302e5b9d4b7ba7f133b8b501c572fb01cec0?w=1200&ssl=1&quality=75">
-</div>
-<p align="center"><em>星期六（1月2日）在伊朗首都德黑兰的革命广场举行的反美示威上，一名男子手持标语牌，上面印有已故伊朗伊斯兰共和国创始人霍梅尼（左）、现任最高领袖穆杰塔巴（中）和前任最高领袖哈梅内伊的肖像。 （法新社）</em>
-</p>
-<p>伊朗资深消息人士透露，由于深居简出的伊朗最高领袖穆杰塔巴成为美国和以色列袭击的目标，一旦他被证实身亡，一个由资深安全官员组成的秘密核心小组将接管国家。
-</p>
-<p>美国宣布星期六（1月2日）凌晨袭击了一栋据信穆杰塔巴正与一名高级将领会面的建筑，使得这名在伊朗神权体制中掌握战略最终决定权的领袖，目前生死及下落均成谜。
-</p>
-<p>三名资深消息人士在袭击开始数小时后、穆杰塔巴状况仍不明朗之际接受路透社采访。他们表示，若穆杰塔巴遭暗杀，伊朗已有一套明确的应对执行方案。
-</p>
-<p>路透社报道指出，这些信息首次详细勾勒出了伊朗领导层在失去最高领袖后的运作模式，即把实权将移交至最高国家安全委员会的资深成员手中。
-</p>
-<p>执掌最高国家安全委员会、作风强硬的前伊斯兰革命卫队指挥官雷扎伊（Mohsen Rezaei），预计将在其中扮演主导角色。
-</p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F90bc393d4869fcf441f8385d1a86fa59fabb091422b6490bd0f8bf100d9cd91d&q=75">
-</div>
-<p align="center"><em>舆论：特朗普重打伊朗 是为宣示自己非“跛脚鸭”总统</em>
-</p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1796050334a8ff066b100e358e1e094c331c241104f2a9f612cbd0a4d33683aa&q=75">
-</div>
-<p align="center"><em>穆杰塔巴生死不明 学者：伊朗政权难靠“斩首”瓦解</em>
-</p>
-<p>其中一名消息人士提到穆杰塔巴的父亲兼前任、去年遇袭身亡哈梅内伊（Ali Khamenei）时说：“最高领袖阿里·哈梅内伊殉难时，体制崩溃了吗？没有。这一次也不会崩溃。”
-</p>
-<p>现年57岁的穆杰塔巴是在10个月前，父亲哈梅内伊于战争首日遭导弹击毙后才获任命继位，此后他从未公开露面，甚至不曾出现在任何照片或录音中。有资深消息人士透露，他在导致父亲身亡的同一场袭击中受重伤且面部毁容，因此仅通过书面信息与伊朗民众沟通。
-</p>
-<p>伊朗官员曾多次表示，尽管身负重伤，他在伊朗伊斯兰共和国应对1979年革命建国以来最严峻挑战的过程中，仍持续积极发挥领导作用。
-</p>
-<p>尽管美以去年春季的首轮闪电袭击炸死大批高官和将领，并重创军事设施，但伊朗在海湾地区发动反击并封锁霍尔木兹海峡，使战事陷入胶着僵局。在此期间，由革命卫队将领和高级神职人员等幸存资深官员组成的核心班底，一直在统筹伊朗的战时战略。
-</p>
-<p>根据伊朗宪法，当最高领袖逝世时，应由民选总统、司法总监以及由神职人员主导的宪法监护委员会的一名资深成员组成三人小组，正式代行职责，直至神职人员选出继任者。
-</p>
-<p>但在幕后，随着伊朗统治阶层与最大宿敌陷入生死存亡之战，由雷扎伊领导的最高国家安全委员会预计将成为国家真正的权力核心。
-</p>
-<p>另一名资深消息人士说，伊朗领导层多年来一直预料美国和以色列终有一天会发动袭击，因此对于部分领导人若遇袭身亡后如何行使权力，早已制定明确方案。
-</p>
-<p>他补充说，目前的作战指挥权已集中到最高国安委，包括总统佩泽希齐扬和议长卡利巴夫（Mohammed Baqer Qalibaf）在内的部分委员会资深成员，均能正常履职。
-</p>
-<p>第三名资深人士则指出，最高国安委下设多个委员会，能够将决策权下放，从而消除高层架构中对任何单一人物的依赖。
-</p>
-<p>雷扎伊与卡利巴夫数十年来一直处于伊朗伊斯兰共和国决策体系的高层，深谙如何在军方、安全部门、神职界与政界错综复杂的权力网络中周旋，两人也曾多次角逐总统宝座。
-</p>
-<p>在两伊战争的血腥头十年里，雷扎伊曾率领革命卫队充当意识形态坚定的突击力量，外界普遍视他为极端强硬派。他去年夏天获任命执掌最高国安委，被广泛视为伊朗在与世界头号超级大国的胶着冲突中绝不妥协的信号。
-</p>
-<p>同为前革命卫队指挥官的卡利巴夫，数十年来则塑造了较为灵活的形象——他忠于伊斯兰革命及其确立的神权体制，但也更善于与外界打交道。
-</p>
-<p>伊朗资深消息人士去年3月告诉路透社，革命卫队力推穆杰塔巴出任最高领袖，是认为他比他的父亲更顺从，会支持卫队的强硬政策。
-</p>
-<p>然而，他完全淡出公众视野，导致近年屡遭大规模反政府示威动摇的伊朗国内，对他的健康状况及执政能力谣言四起。
-</p>
-<p>穆杰塔巴1969年出生于什叶派圣城马什哈德（Mashhad），星期六（1月2日）的部分袭击便集中于当地。在他成长期间，他的父亲正组织革命力量反对美国支持的国王。
-</p>
-<p>尽管在父亲执政期间颇具影响力，但穆杰塔巴从未担任过正式政府职务，也极少公开讲话。
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/world/story20270102-10238544"/>
-    <summary>伊朗资深消息人士透露，由于深居简出的伊朗最高领袖穆杰塔巴成为美国和以色列袭击的目标，一旦他被证实身亡，一个由资深安全官员组成的秘密核心小组将接管国家。</summary>
-    <category term="伊朗"/>
-    <category term="穆杰塔巴"/>
-    <category term="哈梅内伊"/>
-    <category term="美伊冲突"/>
-    <published>2027-01-02T21:42:31+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/world/story20270102-10238469</id>
-    <title>美军袭击伊朗所用的“炸弹之母”到底是什么？</title>
-    <updated>2027-01-02T15:12:46.719268+00:00</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/348384f0bfb373bfde0319bfd12a327cc48a843f0b16d240e0b82170580fbdea?w=1200&ssl=1&quality=75">
-</div>
-<p align="center"><em>美国空军于2017年4月13日发布的照片，显示2003年3月11日在某未公开地点，一枚GBU-43/B型“炸弹之母”原型在击中目标前的画面。 （法新社档案照片）</em>
-</p>
-<p>美国与以色列对伊朗发动新一轮袭击之际 ，美军宣布动用了号称“炸弹之母”（Mother of All Bombs）的最大型非核武器。
-</p>
-<p>法新社报道，美军称使用这款武器打击了驻扎在伊朗一座岛屿上的伊朗伊斯兰革命卫队，并指这座岛屿被用来“威胁区域邻国以及通行霍尔木兹海峡的商船”。
-</p>
-<p>美军上一次使用“炸弹之母”，还是2017年阿富汗行动期间，当时的目标是伊斯兰国呼罗珊省的一处地下设施。那么，这款神秘又强大的武器，究竟是什么？
-</p>
-<p>“炸弹之母”指的是简称同样为“MOAB”的GBU-43型大型空爆弹（Massive Ordnance Air Blast），这类炸弹由于体积庞大、威力强劲而得到这样的外号。
-</p>
-<p>美国防务监督机构“全球安全”（GlobalSecurity.org）网站指出，这款重9.8公吨的制导炸弹，是美国武器库中装药量最大的常规武器，重量相当于一架未加注燃料的F-16战斗机。
-</p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1796050334a8ff066b100e358e1e094c331c241104f2a9f612cbd0a4d33683aa&q=75">
-</div>
-<p align="center"><em>穆杰塔巴生死不明 学者：伊朗政权难靠“斩首”瓦解</em>
-</p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F90bc393d4869fcf441f8385d1a86fa59fabb091422b6490bd0f8bf100d9cd91d&q=75">
-</div>
-<p align="center"><em>舆论：特朗普重打伊朗 是为宣示自己非“跛脚鸭”总统</em>
-</p>
-<p>同时，这款炸弹长9米、直径1米，也是历来体积最大的卫星制导空投武器。
-</p>
-<p>它由全球定位系统（GPS）制导，从MC-130运输机的货舱坡道投下，并通过降落伞减缓下落速度。这种投掷方式意味着美军可在更高空域投弹，让飞行员有更多时间撤离至安全地带。
-</p>
-<p>网站资料显示，这款薄壳爆破武器内装H6炸药，设计用于在地表或地表上方引爆，爆炸威力相当于11吨TNT炸药，薄铝外壳则有助于最大限度地扩大爆炸半径。
-</p>
-<p>不过资料也指出，“炸弹之母”并非钻地弹，也从未被设计用来摧毁深埋地下的目标。
-</p>
-<p>这款炸弹是由美国亚拉巴马州航空航天与防务公司Dynetics与美国空军研究实验室（AFRL），在2002年至2003年间联合研发。
-</p>
-<p>Dynetics网站资料显示，这款炸弹最初是为了伊拉克战争初期的军事行动而生产，从初步构想到完成详细设计仅用时三个月，并在13天内成功进行三次试爆。
-</p>
-<p>美国空军曾表示，2003年测试“炸弹之母”时，产生的巨大蘑菇云在32公里外仍清晰可见。
-</p>
-<p>美国首次在实战中动用这款巨型武器，是在总统特朗普首个任期内的2017年，当时美军在阿富汗将其用于打击伊斯兰国组织（ISIS）。
-</p>
-<p>美军当时向伊斯兰国组织藏匿的隧道和掩体网络投下“炸弹之母”，炸死了90多名武装分子。
-</p>
-<p>美国中央司令部没有透露这次使用“炸弹之母”打击的岛屿，但专家通过美军发布的卫星图像，推断这座岛屿很可能是位于波斯湾中部的法尔西岛（Farsi Island）。
-</p>
-<p>专业军事新闻网站《战区》（The War Zone）指出，这个前哨小岛一直是革命卫队活动的主要热点，充当快艇、监视及其他行动的前进基地。
-</p>
-<p>报道补充说，由于“深入伊朗领空风险极高”，美国很可能因此选择对这个“外围目标”动用“炸弹之母”。
-</p>
-<p>法国战略研究基金会研究员马库兹（Etienne Marcuz）分析，美军对这样一个“远离伊朗海岸、且周边所有防空力量已被摧毁的小岛”使用大威力的“炸弹之母”，主要是一场宣传行动。
-</p>
-<p>他指出：“这首先是一个政治信号。特朗普喜欢展示赤裸裸的军事实力，即使这么做并没有真正的作战效益。”
-</p>
-<p>不过，马库兹认为，这款武器并不会改变战局走向。
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/world/story20270102-10238469"/>
-    <summary>美国与以色列对伊朗发动新一轮袭击之际，美军宣布动用了号称“炸弹之母”（Mother of All Bombs）的最大型非核武器。</summary>
-    <category term="美伊冲突"/>
-    <category term="武器"/>
-    <category term="炸弹"/>
-    <category term="美军"/>
-    <published>2027-01-02T21:11:14+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/world/story20270102-10238453</id>
-    <title>美军部署进攻型装备 备战第二轮打击古巴</title>
-    <updated>2027-01-02T15:12:46.719268+00:00</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f04c575eeb7557558b459b9558a5bdb3f93dc1aa901c50cbd9d9f5078ae1b022?w=1200&ssl=1&quality=75">
-</div>
-<p align="center"><em>古巴遭美军打击军工设施的负责人星期五（1月1日）带领记者参观受损的建筑，展示里头的无人机，并否认那里存在美国总统特朗普所说、对美国构成威胁的武器。 （路透社）</em>
-</p>
-<p>（华盛顿/哈瓦那综合电）《华尔街日报》引述消息报道， 美国 正在部署进攻型军事装备，以便在总统 特朗普 下令时，对 古巴 发动第二轮打击。不过，特朗普尚未决定是否采取进一步军事行动，并希望为外交斡旋留出空间。
-</p>
-<p>特朗普政府早前试图借星期一（12月28日）空袭古巴一处无人机设施，迫使古巴政权展开正式谈判，但至今未见成效。知情人士透露，美军发动打击后，国务卿鲁比奥与古巴前领导人卡斯特罗的孙子简短交谈，但双方并未触及实质内容。
-</p>
-<p>美国此次动武，部分目的在于迫使古巴共产主义政权让步。特朗普政府已向古巴领导人提出一系列要求，包括将国有企业私有化、改革银行业、停止限制民众浏览互联网、释放政治犯、以及终止与中国和俄罗斯等国的安全合作。美国也向部分古巴高层提供流亡海外的选项。
-</p>
-<p>知情者指出，在美军发动打击前，古巴官员曾流露出推动经济改革及讨论安全议题的意愿，但袭击发生后，哈瓦那领导层转趋强硬，拒绝在军事威胁下谈判。
-</p>
-<p>近几周来，特朗普要求官员拟定对古巴施压的新方案，收到的建议包括抓捕或击毙古巴高层、加大经济施压力度等。
-</p>
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8a1cc1260bbe9d256fd11881f6aee48478e12bd0baad6204ea3b37566caba384?w=1200&ssl=1&quality=75">
-</div>
-<p align="center"><em>伊朗否认向古巴提供军事援助 驳斥美国空袭理由</em>
-</p>
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4d4ea2790737006b633a9ce40e51d3dbb3ccb8215fc62b12048962a85181a407?w=1200&ssl=1&quality=75">
-</div>
-<p align="center"><em>美国打击古巴凸显墨西哥湾航运风险</em>
-</p>
-<p>知情官员并未透露第二轮打击的潜在目标或具体时间表。
-</p>
-<p>五角大楼已指示美军南方司令部“完善短期应急计划”，防范古巴对美国关塔那摩湾基地或美国在区域内的资产采取报复行动，同时要求制定应对古巴政权垮台的“长期应急计划”。
-</p>
-<p>据特朗普政府星期五向国会解密的情报评估，古巴正高度依赖中国发展军用无人机系统，作为抵御美军潜在行动的部分策略。除了中国，古巴与尼加拉瓜也依靠俄罗斯等伙伴提供特殊部件、培训及技术支援。
-</p>
-<p>情报评估称：“北京政府大概认为，向古巴和尼加拉瓜提供无人机组件支持它们，是低风险的行动。”
-</p>
-<p>古巴军方星期五承认，美军早前轰炸的哈瓦那造船厂内，确实正在研发数十架无人机和海上无人艇，但坚称这些装备纯属防御用途。有关军工设施负责人带领记者参观受损的建筑，否认那里存在特朗普所说、对美国构成威胁的武器。
-</p>
-<p>另一方面， 美国新闻网Axios星期五引述美国高层官员报道，特朗普政府正在南佛罗里达州启动大规模刑事调查，锁定涉嫌泄密者及亲古巴的共产主义活动人士。
-</p>
-<p>特朗普星期四签署备忘录，指示司法部长“优先执行”《1954年共产党管制法》。官员称，由于古巴在迈阿密和周边地区的间谍活动极为活跃，此次调查将以司法部佛州南区办公室为核心，集中应对在迈阿密、棕榈滩和南佛州的威胁。
-</p>
-<p>调查对象可能包括美国民主社会主义者组织、美国共产党，以及涉嫌向美国有线电视新闻网（CNN）透露机密情报评估的人士。这些评估此前质疑特朗普指古巴无人机计划构成威胁的说法。
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/world/story20270102-10238453"/>
-    <summary>（华盛顿/哈瓦那综合电）《华尔街日报》引述消息报道，美国正在部署进攻型军事装备，以便在总统特朗普下令时，对古巴发动第二轮打击。不过，特朗普尚未决定是否采取进一步军事行动，并希望为外交斡旋留出空间。</summary>
-    <category term="美国"/>
-    <category term="古巴"/>
-    <category term="美军"/>
-    <category term="空袭"/>
-    <published>2027-01-02T21:06:39+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/world/story20270102-10238383</id>
-    <title>西班牙发生少见冬季林火 两聚落约200居民疏散</title>
-    <updated>2027-01-02T15:12:46.719268+00:00</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <content type="html"><![CDATA[<p>西班牙南部发生冬季少见的林火，迫使两个聚落的居民疏散，而强风也加大了消防员控制火势的难度。
-</p>
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/42f96c3000d4be349c249e05516825645240719684dfd6ec47d2a8125adab4ae?w=1200&ssl=1&quality=75">
-</div>
-<p>图为2025年8月15日，西班牙加利西亚奥伦塞省的居民用树枝试图扑灭林火。 （示意图/路透社档案照片）
-</p>
-<p>南部发生冬季少见的，迫使两个聚落的居民疏散，而强风也加大了消防员控制火势的难度。
-</p>
-<p>法新社报道，西班牙安达卢西亚自治区（Andalusia）政府发布声明说，随着火势蔓延，当局星期六（1月2日）清晨采取预防措施，疏散了仅有16名居民的拉戈斯（Lagos）小村，以及邻近约有170名居民的卢哈尔（Lujar）村。
-</p>
-<p>声明补充说，当局已向居民手机发送紧急警报，警告他们撤离附近区域。
-</p>
-<p>这起林火星期五（1月1日）下午在格拉纳达省（Granada）的贝莱斯-德贝瑙达利亚（Velez de Benaudalla）附近燃起。
-</p>
-<p>当地林火消防部门指出，消防员彻夜在恶劣条件下奋战，阵风时速高达90公里，陡峭的地形也增加了灭火难度。约50名消防员正在一架重型直升机、三辆消防车和一支专业医疗队的支援下全力灭火。
-</p>
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a4ee87c1809ea6ef1c4cd8d36a5c185528961ff80ddee8484c110ae4c1bae4f2?w=1200&ssl=1&quality=75">
-</div>
-<p align="center"><em>西班牙国营铁路公司遭网攻 客户个资外泄</em>
-</p>
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9bf0655ee99c0a335b230c80a7e1953b9ebabce8b2b3cc3182514c983628315d?w=1200&ssl=1&quality=75">
-</div>
-<p align="center"><em>西班牙多个政府机构及企业遭网络袭击</em>
-</p>
-<p>报道指出，西班牙南部冬季较少发生林火，多数火灾集中在春夏季节。
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/world/story20270102-10238383"/>
-    <summary>西班牙南部发生冬季少见的林火，迫使两个聚落的居民疏散，而强风也加大了消防员控制火势的难度。</summary>
-    <category term="西班牙"/>
-    <category term="林火"/>
-    <published>2027-01-02T20:38:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/finance/world/story20270102-10237129</id>
@@ -1589,7 +1545,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/finance/singapore/story20270101-10234951</id>
     <title>网安事件频发影响付款 中小企忧经营受阻却缺防护资源</title>
-    <updated>2027-01-02T12:06:13.563737+00:00</updated>
+    <updated>2027-01-02T15:54:08.705232+00:00</updated>
     <author>
       <name>张仕婷</name>
     </author>
@@ -1611,7 +1567,7 @@
 </div>
 <p align="center"><em>百宝柜系统遭入侵 274笔包裹交易及送货员记录恐外泄</em>
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe48d3746a3da5444c99c3cea81e5f5089ae7eadb72e48bddf4d535c7b6048188&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e48d3746a3da5444c99c3cea81e5f5089ae7eadb72e48bddf4d535c7b6048188?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>币安钱包和Crypto.com第三方服务商连发网安事件</em>
 </p>
@@ -2363,13 +2319,67 @@
     <published>2027-01-01T21:34:04+08:00</published>
   </entry>
   <entry>
+    <id>https://www.zaobao.com.sg/news/sports/story20270102-10238559</id>
+    <title>海鸥4比2终结曼联两连胜 飞上英超积分榜次席</title>
+    <updated>2027-01-02T23:14:53+08:00</updated>
+    <author>
+      <name>何欣颜</name>
+    </author>
+    <content type="html"><![CDATA[<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b9727ae81227b6925408f55e2052889d00a98f891521e983258b3f8793b64d4d?w=1200&ssl=1&quality=75">
+</div>
+<p align="center"><em>布赖顿后卫德库柏在第九分钟打破僵局后，开心庆祝。 （路透社）</em>
+</p>
+<p>刚迈入2027年，“红魔” 曼联 （Manchester United）又遭遇挫折，在新加坡时间星期六（1月2日）晚上的 英超联赛 中，客场以2比4败给“海鸥”布赖顿（Brighton），结束两连胜。
+</p>
+<p>本季举步维艰的曼联，终于在圣诞节后迎来小小的复苏，凭2比0先后击败诺丁汉森林（Nottingham Forest）和桑德兰（Sunderland），逃出英超积分榜降级区，并以第15名结束2026年。
+</p>
+<p>然而，此役客战状态出色的布赖顿，曼联却只能再吞下失利苦果，并眼睁睁地看着本季客场不胜的尴尬纪录延续下去。
+</p>
+<p>开赛仅九分钟，曼联的龙门就已失守，布赖顿后卫德库柏（De Cuyper）的射门在击中横梁后弹地入网，打破僵局。
+</p>
+<p>前两场联赛连续破门的曼联前锋拉什福德（Rashford）两分钟后远射试关，但被布赖顿的荷兰籍门将维尔布鲁根（Verbruggen）及时扑出。
+</p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bfbdb1f8dc24089c8d8e791fee9e98c0fa4fd70276ea1ef923cf32b3f2518abf?w=1200&ssl=1&quality=75">
+</div>
+<p align="center"><em>重返英超救火 伊普斯维奇任命贝尼特斯为新主帅</em>
+</p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/202b39c8f8a84ca67b5822ae623cbc22327a5b6d3652c8ca5d9de9a897662a95?w=1200&ssl=1&quality=75">
+</div>
+<p align="center"><em>家人曾遭死亡恐吓 卡尔弗特—卢因英超破旧主大门献胜果</em>
+</p>
+<p>第27分钟，曼联获得绝佳的扳平机会，达洛特（Dalot）在接获队友的长传后单刀斜射，但球最终偏出龙门。
+</p>
+<p>第35分钟，拉什福德再次威胁主队龙门，但他的射门还是被维尔布鲁根拒之门外。
+</p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a18cecc467272ee0b581ff6537f4f0d6dd804888818cc6cd34866fe6b9ce449f?w=1200&ssl=1&quality=75">
+</div>
+<p align="center"><em>姆伯莫（红衣19号）以头球为曼联第二次追平比分，这也是曼联球员攻入的第一个进球。（路透社）</em>
+</p>
+<p>下半场一开始则上演了疯狂四分钟，布赖顿后卫斯特鲁伊克（Struijk）先在第47分钟大摆乌龙，送给曼联扳平球。但主队很快就将功补过，中场欣谢尔伍德（Hinshelwood）两分钟后在禁区内巧妙地以脚后跟进球，助球队重夺领先。
+</p>
+<p>不甘心再次落后的曼联两分钟后凭借姆伯莫（Mbeumo）的头球，将比分扳为2比2。
+</p>
+<p>在经历了四分钟三球的疯狂一幕后，比赛逐渐恢复平静，但布赖顿还是在第69分钟第三次取得领先权。这次为球队建功的是戈麦斯（Gomez）。
+</p>
+<p>尽管这是布赖顿本季首次在联赛中丢失超过一球，但他们却以犀利的进攻作为弥补。第82分钟主队再有斩获，格罗斯（Gross）以一记精彩的远射破门，将比分定格在4比2。
+</p>
+<p>这场胜利不仅让海鸥以两分的优势超越 曼市 （Manchester City），飞上积分榜第二位，还以四球甩开 切尔西 （Chelsea），成为本季英超至今进球最多的球队。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/sports/story20270102-10238559"/>
+    <summary>刚迈入2027年，“红魔”曼联（Manchester United）又遭遇挫折，在新加坡时间星期六（1月2日）晚上的英超联赛中，客场以2比4败给“海鸥”布赖顿（Brighton），结束两连胜。</summary>
+    <category term="英超"/>
+    <category term="曼联"/>
+    <category term="英超联赛"/>
+    <published>2027-01-02T23:14:53+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.zaobao.com.sg/news/sports/story20270102-10238490</id>
     <title>半年内两将“陨落” 非洲冠军马梅洛迪日落再遭重创</title>
-    <updated>2027-01-02T14:02:44+00:00</updated>
+    <updated>2027-01-02T15:54:08.705232+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8feba59e4c6d27795e1f89a08ca492d4982f78780b8ca36a1ef598bb796c3feb%3Fo%3Dzbimg%26oloc%3Dse&q=75">
+    <content type="html"><![CDATA[<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8feba59e4c6d27795e1f89a08ca492d4982f78780b8ca36a1ef598bb796c3feb?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>萨莱斯曾助日落队成为历来第三支踢进洲际杯决赛的非洲球队。 （路透社）</em>
 </p>
@@ -2383,11 +2393,11 @@
 </p>
 <p>亚当斯是球队非冠封王的重要功臣，也凭此重返南非国家队，随队出征由加拿大、墨西哥和美国联办的世界杯，协助南非队史首次从小组赛突围。
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd72c234f721bcd2ec239f88e89f7a5e43461907a9bf097094033bc8160975b48&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d72c234f721bcd2ec239f88e89f7a5e43461907a9bf097094033bc8160975b48?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>刚踢完世界杯不久 25岁南非国脚亚当斯去世</em>
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa4b06bd9e02ddc4ebe7c87ba360592e5aba38b5ffc58933fa5c43bd636522e52&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a4b06bd9e02ddc4ebe7c87ba360592e5aba38b5ffc58933fa5c43bd636522e52?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>两球力克马梅洛迪日落 大巴黎蝉联洲际杯冠军</em>
 </p>
@@ -2415,11 +2425,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/sports/story20270102-10238465</id>
     <title>重返英超救火 伊普斯维奇任命贝尼特斯为新主帅</title>
-    <updated>2027-01-02T13:27:42+00:00</updated>
+    <updated>2027-01-02T15:54:08.705232+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb2acffd1924e96e95a6c805e00453eb4a3aba0b96e5fbd589694899848009b3a%3Fo%3Dzbimg%26oloc%3Dse&q=75">
+    <content type="html"><![CDATA[<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b2acffd1924e96e95a6c805e00453eb4a3aba0b96e5fbd589694899848009b3a?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>英超垫底队伍伊普斯维奇任命西班牙籍教练贝尼特斯为新任主帅。 （法新社档案照片）</em>
 </p>
@@ -2433,11 +2443,11 @@
 </p>
 <p>“我近年来一直在关注这家俱乐部的崛起，我深知伊普斯维奇对每一个与它相关的人意味着什么，以及未来是多么令人兴奋。
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F643cd6867c3748e2dc921efd310e6e27a30adf4aff5f27c9cda770b79f1ce2d8&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/643cd6867c3748e2dc921efd310e6e27a30adf4aff5f27c9cda770b79f1ce2d8?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>曼联新年英超首战做客布赖顿 两连胜后迎重大考验</em>
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8694ac9b15855046b2f1086a49b6c8459ea56e576beb43b0597f6fbd4dc376e1&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8694ac9b15855046b2f1086a49b6c8459ea56e576beb43b0597f6fbd4dc376e1?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>利兹英超排名高居第五 主帅法尔克获续约至2029年</em>
 </p>
@@ -2462,11 +2472,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/sports/story20270102-10238257</id>
     <title>伤愈复出状态胜当年 郑钦文对新赛季“期望很高”</title>
-    <updated>2027-01-02T12:59:44+00:00</updated>
+    <updated>2027-01-02T15:54:08.705232+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0eea72e3ba001a31a42ed8a0127e7a00273894dab556a2579600282ab897ed26%3Fo%3Dzbimg%26oloc%3Dse&q=75">
+    <content type="html"><![CDATA[<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0eea72e3ba001a31a42ed8a0127e7a00273894dab556a2579600282ab897ed26?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>郑钦文在去年的中国网球公开赛封后，宣告自己的强势回归。 （路透社档案照片）</em>
 </p>
@@ -2480,11 +2490,11 @@
 </p>
 <p>赛季揭幕战打响前，郑钦文说：“我觉得自己现在的球技比21岁时更犀利，那时候我拿了奥运金牌，排名也升到世界第四。
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f770a822bc4080b7397936650b73e4f7bb18ceec091a63461dcd118730b175e&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6f770a822bc4080b7397936650b73e4f7bb18ceec091a63461dcd118730b175e?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>中网夺冠后接连退赛 郑钦文提前结束2026赛季</em>
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa1aa00f38f1775c755357443b90abea9de2a3b834ec6643428d36a842e839b0b&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a1aa00f38f1775c755357443b90abea9de2a3b834ec6643428d36a842e839b0b?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>塞雷娜复出即重返福布斯女运动员收入榜首 谷爱凌郑钦文进前五</em>
 </p>
@@ -2819,75 +2829,55 @@
     <published>2027-01-02T15:43:40+08:00</published>
   </entry>
   <entry>
-    <id>https://www.zaobao.com.sg/news/sports/story20270102-10237285</id>
-    <title>柯里首次发声回应格林被交易：未参与决策 仍感“麻木”</title>
-    <updated>2027-01-02T12:06:13.563737+00:00</updated>
+    <id>https://www.zaobao.com.sg/news/singapore/story20270102-10237279</id>
+    <title>中东战事再起 新加坡外交部吁国人暂缓前往中东</title>
+    <updated>2027-01-02T15:54:08.705232+00:00</updated>
     <author>
-      <name>联合早报</name>
+      <name>李庚洧</name>
     </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc9c8850fbce00ed0181542e74b22466b3d9617c2366fd6a7021a062ebb66017a%3Fo%3Dzbimg%26oloc%3Dse&q=75">
+    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F33e3ef3437154ea1807ded047f9c70f646aefc580bacf615c9601f1bc64b4999%3Fo%3Dzbimg%26oloc%3Dse&q=75">
 </div>
-<p align="center"><em>柯里（右）明确指出他没有参与格林（左）的交易决策，但仍然对这名多年战友的离去感到“麻木”。 （路透社）</em>
+<p align="center"><em>外交部发言人星期六（1月2日）发声明指出，我国对中东战事重启，以及冲突可能扩大至整个区域深表关切。 （路透社）</em>
 </p>
-<p>（旧金山综合电） 在 金州勇士 （Golden State Warriors）交易了 柯里 （Curry）长期队友“追梦”格林（Green）后，这名超级球星对此首次接受访问时明确指出，自己并没有参与这笔交易的执行。
+<p>中东战事再起，鉴于领空可能关闭、航班可能取消，新加坡外交部建议国人暂缓前往中东的行程，并提醒目前已在当地的国人保持警惕，密切关注事态发展，遵从当地政府指示，并考虑趁仍可搭乘商业交通工具时离开。
 </p>
-<p>柯里星期五（1月1日）晚上说：“我不是金州勇士队的（总经理），迈克·邓利维（Mike Dunleavy）负责做出对球队正确的决定。我信任他并深信这一点。但这并不会让事情变得更容易。”
+<p>外交部发言人星期六（1月2日）发声明指出，我国对中东战事重启，以及冲突可能扩大至整个区域深表关切。美国和以色列星期六凌晨重启对伊朗的军事行动， 打击伊朗境内多个目标 。发言人说，新加坡敦促各方保持克制，采取措施缓和局势，重返谈判桌，寻求和平持久的冲突解决方案。
 </p>
-<p>柯里说，邓利维在星期二（12月29日）早上、就在ESPN爆出这笔重磅交易消息前不久给他打了电话：勇士将格林、波尔津吉斯（Porzingis）、穆迪（Moody），以及一个2032年无保护首轮选秀权送往华盛顿巫师（Washington Wizards），换取10届全明星中锋安东尼·戴维斯（Anthony Davis）。
+<p>我国呼吁各方遵守国际法，包括国际人道法，确保平民和民用基础设施受到保护。发言人说，保障国际航运安全和航行自由，包括船只通过霍尔木兹海峡时的安全与航行自由，也至关重要。
 </p>
-<p>柯里说：“我一直在寻找合适的形容词，因为我对这一现实仍然感到有点麻木。”
+<p>外交部也建议新加坡旅客购买可提供全面保障的旅游保险，并考虑避开经中东转机的行程，以免行程因领空关闭或航班取消而受影响。
 </p>
-<p>柯里在随后的几天里与格林进行几次“反思性”的对话，包括一次面对面的交谈，共同回忆他们在一起的15个赛季和夺下的四座总冠军。
+<p>外交部强烈建议在中东的国人通过外交部网站进行电子登记，以便外交部在必要时与他们取得联系。公众可在外交部网站查阅最新旅游建议与通知。
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3546f286d3af4599c2d3277a9af2871d7c3541bbb90f2515748233601e9c3cd1&q=75">
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2e396c5927f0abbe00f31323fb1aad9ca1f38f940e11067f889e08483792b9fb&q=75">
 </div>
-<p align="center"><em>文班亚马破马刺队史 率队擒黄蜂取七连胜迎新年</em>
+<p align="center"><em>伊朗最高国家安全委员会副秘书遭袭身亡</em>
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3262cabe6c6fab14858b115cc169b280c4b59e1d284bb6ba53b9dfcbe2064c4d&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1796050334a8ff066b100e358e1e094c331c241104f2a9f612cbd0a4d33683aa?w=1200&ssl=1&quality=75">
 </div>
-<p align="center"><em>最终协议已签署 163亿元收购NBA湖人交易近敲定</em>
+<p align="center"><em>穆杰塔巴生死不明 学者：伊朗政权难靠“斩首”瓦解</em>
 </p>
-<p>邓利维在上赛季交易截止日前首次将格林作为交易选项进行讨论，就“字母哥”安特托孔波（Antetokounmpo）与密尔沃基公鹿（Milwaukee Bucks）的谈判中提到他的名字。
+<p>卡塔尔星期六清晨向当地居民发出警报，阿拉伯联合酋长国同日清晨也启动导弹警报。新加坡驻两国大使馆呼吁当地的新加坡公民保持警惕，遵从当地政府指示。
 </p>
-<p>格林本赛季以一份一年期、价值2760万美元（约3600万新元）的到期合同回归，并放弃他固有的交易否决权，因此双方都明白存在这种可能性。这在他状态下滑、球队战绩降至16胜17负的情况下尤为如此。
+<p>我国驻卡塔尔大使馆星期六在脸书发文，呼吁当地的新加坡公民保持冷静。大使馆接到反馈说使用卡塔尔当地手机号码无法收到使馆短信，因此建议国人在外交部电子登记系统填写有效的新加坡手机号码。若没有新加坡手机号码，应定期查看登记时填写的电邮信箱。
 </p>
-<p>柯里说：“这显然很令人震惊。我知道我们曾处于这种境地，过去几年一直被问及结局会是什么样子……（但）直到它真正变成现实、事情看起来变得不同之前，你并不会真的相信它。”
+<p>我国驻阿布扎比大使馆和驻迪拜总领事馆也在脸书发文提醒在阿联酋的国人，通过当地政府的官方渠道和可靠的新闻媒体关注局势，尤其应在警报发出时遵守当地政府发布的安全指引。
 </p>
-<p>邓利维也没有在交易格林的决定上过多咨询勇士主帅科尔（Kerr）。科尔说他只是得到稍微更早一点的预告，邓利维在上星期天（27日）晚上告诉他这种可能性。但这笔交易是由邓利维和老板拉科布（Lacob）执行的，与科尔和柯里无关。
+<p>大使馆和总领事馆建议，所有计划出行的新加坡人直接向相关航空公司查询最新航班信息，并做好航班可能临时变动的准备，因为阿联酋各机场的运作无可避免地会受影响，出现航班延误情况。
 </p>
-<p>科尔称在事后“百分之百支持”这笔交易，并说：“鉴于我和斯蒂芬（柯里）与德雷蒙德（格林）的关系，我认为这是处理这件事的正确方式。”
+<p>需要领事协助的新加坡公民，可联系就近的新加坡驻外使馆或领馆，或致电外交部24小时领事应急中心。
 </p>
-<p>科尔指出，他在交易后与柯里进行一次交谈，谈到失去格林的感伤悲痛，但也客观地理解到这必须发生。格林本赛季场均得到4.3分和4.5个篮板。戴维斯在为巫师效力的27场比赛中场均得到24.2分和11.3个篮板。
-</p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1810cf1179c52bb4dc608da8e4671180c7bb48b7cefd49d5c81887a501c1fe36&q=75">
-</div>
-<p align="center"><em>勇士主帅科尔（图）认为，球队之前若少了格林绝不可能夺下总冠军戒指。（法新社）</em>
-</p>
-<p>科尔说：“两件事并不矛盾，我们可以为德雷蒙德的离开感到悲伤，同时也可以对未来的前景感到兴奋。我们现在有一支更好的球队了，安东尼·戴维斯可以让我们变得更好。这就是我们当下所处境况的全部意义。”
-</p>
-<p>当被问及自己是否应该像 勒布朗·詹姆斯 （LeBron James）过去所做的那样利用自己的影响力时，柯里感到有些不快。柯里在强调幕后隐私性时说：“我们在球队内部处理这些事是有原因的。我认为没有人能说出勒布朗做了什么或没做什么。我认为没有人能说出我做了什么或没做什么。我们都处在不同的环境中，并以自己认为合适的方式处理这些事。”
-</p>
-<p>戴维斯在星期五下午参加他在勇士的第一次训练，并已获准在星期六（2日）晚上对阵布鲁克林网队（Brooklyn Nets）的比赛中上演首秀。柯里因右膝骨挫伤缺席前两场比赛，但目前被列为大概率出战，预计将上场。
-</p>
-<p>柯里当天与戴维斯一起参加训练，并称两人就他们希望一起打出的一些特定战术配合进行交谈。目前战绩为17胜17负的勇士希望凭借这对全新的双王组合重振他们的赛季。
-</p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1a2925ec9bffe5f95b1a7c43b4eabde8356373808487c65a7a9fba6923b215a1&q=75">
-</div>
-<p align="center"><em>勇士希望凭借戴维斯（图）和柯里的双星搭档，重振球队接下来的表现。（法新社）</em>
-</p>
-<p>然而在训练结束后，科尔和柯里不由自主地缅怀他们在赛季中期突然失去的搭档。科尔甚至说，如果他的球队里没有格林，他多年前就已被勇士队解雇了。“没有德雷蒙德，就没有总冠军戒指。我们可能会有过很棒的球队。我们可以得很多分。但不会拿到总冠军戒指。”
-</p>
-<p>通过他们的夺冠征程，科尔、柯里与格林建立起深厚的情谊，这也让他们都同意，必须把个人情感排除在用格林交易戴维斯的商业决定之外。
-</p>
-<p>柯里说：“事情本来就应该是这样的。这样的设计是为了让迈克（邓利维）能够完成他的工作。我不是总经理。在过去环境不同的时候，我曾被征求过意见。”
+<p>樟宜机场星期六晚间也在社媒发文说，受中东局势影响，往返中东地区的航班可能受影响，建议乘客向航空公司查询最新航班动态。
 </p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/sports/story20270102-10237285"/>
-    <summary>（旧金山综合电） 在金州勇士（Golden State Warriors）交易了柯里（Curry）长期队友“追梦”格林（Green）后，这名超级球星对此首次接受访问时明确指出，自己并没有参与这笔交易的执行。</summary>
-    <category term="NBA"/>
-    <category term="勇士"/>
-    <category term="柯里"/>
-    <category term="金州勇士"/>
-    <published>2027-01-02T15:36:58+08:00</published>
+    <link href="https://www.zaobao.com.sg/news/singapore/story20270102-10237279"/>
+    <summary>中东战事再起，鉴于领空可能关闭、航班可能取消，新加坡外交部建议国人暂缓前往中东的行程，并提醒目前已在当地的国人保持警惕，密切关注事态发展，遵从当地政府指示，并考虑趁仍可搭乘商业交通工具时离开。</summary>
+    <category term="美伊冲突"/>
+    <category term="中东局势"/>
+    <category term="外交部"/>
+    <category term="大使馆"/>
+    <category term="卡塔尔"/>
+    <category term="阿联酋"/>
+    <published>2027-01-02T17:08:56+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20270102-10187521</id>
@@ -3223,11 +3213,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20270102-10237148</id>
     <title>兰博基尼涉连环车祸 网民：最贵交通事故</title>
-    <updated>2027-01-02T12:06:13.563737+00:00</updated>
+    <updated>2027-01-02T15:54:08.705232+00:00</updated>
     <author>
       <name>黄慧君</name>
     </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4618e100f9f4401d6f4727320b141230ef024739ec241c01df8202818a96b455%3Fo%3Dzbimg%26oloc%3Dse&q=75">
+    <content type="html"><![CDATA[<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4618e100f9f4401d6f4727320b141230ef024739ec241c01df8202818a96b455?w=1200&ssl=1&quality=75">
 </div>
 <p>三辆车连撞，其中第二和第三辆白色汽车情况较为严重。 （受访者提供）
 </p>
@@ -3243,9 +3233,9 @@
 </p>
 <p>保时捷撞上垃圾车 66岁女子协助警方调查
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6cc7637cd433bc3c0baf6b42ffde91f023c52561fe8384ab30ee7cc0e6f13b0d&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6cc7637cd433bc3c0baf6b42ffde91f023c52561fe8384ab30ee7cc0e6f13b0d?w=1200&ssl=1&quality=75">
 </div>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F41c356a4b0412e79062ec0aea0d69aab12e4bbaa8a65bfdd29d31fdd38b9bbbf&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/41c356a4b0412e79062ec0aea0d69aab12e4bbaa8a65bfdd29d31fdd38b9bbbf?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>劳斯莱斯与比亚迪相撞 72岁女乘客送院</em>
 </p>
@@ -3264,11 +3254,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20270102-10236797</id>
     <title>樟宜机场地毯大有讲究 降噪舒缓疲劳兼具美感</title>
-    <updated>2027-01-02T12:06:13.563737+00:00</updated>
+    <updated>2027-01-02T15:54:08.705232+00:00</updated>
     <author>
       <name>王辉雯</name>
     </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F88f328609dc944ac9b450877b12d553a01a61dc60f659b9d36a942ce7354358b%3Fo%3Dzbimg%26oloc%3Dse&q=75">
+    <content type="html"><![CDATA[<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/88f328609dc944ac9b450877b12d553a01a61dc60f659b9d36a942ce7354358b?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>樟宜机场发文指出，选择铺设地毯，并不单纯是为了营造奢华氛围，或与其他机场有所区别，而是希望尽可能减轻旅客出行时的压力。 （张俊杰摄）</em>
 </p>
@@ -3280,17 +3270,17 @@
 </p>
 <p>地毯具有吸音作用，有助于减弱行李箱和行李推车轮子滚动、旅客匆忙走动的声响，即使搭客大厦人来人往，也能营造较为安静、放松的环境。
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F25b8269bd769a244dcc51cba9928db04eb48ce9953c9f0183e39adea158b820a&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/25b8269bd769a244dcc51cba9928db04eb48ce9953c9f0183e39adea158b820a?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>樟宜机场占地广阔，旅客无论是逛商店，还是前往较远的登机口，都可能须走上相当长的一段路。相比硬质地面，地毯踩起来较柔软，有助于减轻腿部疲劳。（取自樟宜机场网站）</em>
 </p>
 <p>不过，上述网民早前曾质疑机场以降低噪音为由铺设地毯的做法，认为如今已有不少兼具降噪功能、表面又平滑的地面材料可供选择。
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fb3beece0cb815583de0fafa52cfacd2d078c856f5f469612323729a64b2e683e&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/b3beece0cb815583de0fafa52cfacd2d078c856f5f469612323729a64b2e683e?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>樟宜机场地毯太厚？旅客三不满引争议</em>
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3b904ae16429c409a650626a362ac98dc7d62a3f16e6bd3b69760fbc6a474a7f&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3b904ae16429c409a650626a362ac98dc7d62a3f16e6bd3b69760fbc6a474a7f?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>新加坡旅游局“全城狂欢”模式奏效 “参与感”成未来演出收益关键</em>
 </p>
@@ -3298,7 +3288,7 @@
 </p>
 <p>除了兼顾降噪和舒适度，樟宜机场也通过不同的地毯图案和色彩，塑造各搭客大厦的独特风格。
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2c0f830e614a2757256be436e0fdb7bd4b3efb7fd67c25a8bb49eac27e7860fd&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2c0f830e614a2757256be436e0fdb7bd4b3efb7fd67c25a8bb49eac27e7860fd?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>第三搭客大厦中央广场的地毯采用向外舒展的花卉图案，呼应水晶花园（图中两侧）内以玻璃制成的蒲公英装饰。（取自樟宜机场网站）</em>
 </p>
@@ -3320,11 +3310,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20270102-10237213</id>
     <title>住580万元私宅户头仅838元 九旬翁离婚向妻索赡养费</title>
-    <updated>2027-01-02T12:06:13.563737+00:00</updated>
+    <updated>2027-01-02T15:54:08.705232+00:00</updated>
     <author>
       <name>王佳慧</name>
     </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fcc09fbedd1be7b03414e173d6b7f1170fc5d7b455e2a373b8ec1f740c54676fe%3Fo%3Dzbimg%26oloc%3Dse&q=75">
+    <content type="html"><![CDATA[<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/cc09fbedd1be7b03414e173d6b7f1170fc5d7b455e2a373b8ec1f740c54676fe?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>90岁丈夫和89岁妻子结婚64年，离婚后婚姻共同财产以女方六、男方四分配。 （示意图）</em>
 </p>
@@ -3338,11 +3328,11 @@
 </p>
 <p>男方要求平分婚姻共同财产，并且要女方支付赡养费。他给出的理由包括健康欠佳、行动不便，因此无法工作谋生，收入也微薄，每月仅有485元左右的年金收入。女方则靠每月2400元的退休金养家，并从中拨出1200元给丈夫。
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Faaca13f163d1fcff9f99e3fd1ab49915f05bc298cbd42dc2d17c27b83c6bcd38&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/aaca13f163d1fcff9f99e3fd1ab49915f05bc298cbd42dc2d17c27b83c6bcd38?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>30年里三度结婚又离婚 男子还犯两次重婚罪</em>
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa14c19cdfe220ea3ac5192d5a1464b849637034f617bafbb372546dce24ff0de&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a14c19cdfe220ea3ac5192d5a1464b849637034f617bafbb372546dce24ff0de?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>混淆“Wise”和“Wife”误转6650元给前妻 女方拒还款闹半年官司</em>
 </p>
@@ -3370,11 +3360,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20270102-10237202</id>
     <title>致电未接 家人上门揭“深夜”酿豆腐老板娘逝世</title>
-    <updated>2027-01-02T12:06:13.563737+00:00</updated>
+    <updated>2027-01-02T15:54:08.705232+00:00</updated>
     <author>
       <name>黄佑解</name>
     </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fbe0fe3e15b0439edc1c12dfd21b0a54679f550ccd3fb4610098ee102e4d22dec%3Fo%3Dzbimg%26oloc%3Dse&q=75">
+    <content type="html"><![CDATA[<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/be0fe3e15b0439edc1c12dfd21b0a54679f550ccd3fb4610098ee102e4d22dec?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>摊位目前已由其他摊贩接手，转为售卖炒福建虾面。 （刘启成摄）</em>
 </p>
@@ -3388,11 +3378,11 @@
 </p>
 <p>贴文写道：“我很难过地告诉大家，摊主阿姨去世了。这个摊位的美食，是附近许多居民和常客的共同回忆，愿她安息。”
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F5f502e0a175793bc5834ec9b49e05120aeadd7c9d71a00004eef58fce2bb0567&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/5f502e0a175793bc5834ec9b49e05120aeadd7c9d71a00004eef58fce2bb0567?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>卖薄饼半世纪 退休老摊主逝世</em>
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6fb6a548d8605b0dc26e6a367e0f2c75d63712cd899692bb0322927d19755d52&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6fb6a548d8605b0dc26e6a367e0f2c75d63712cd899692bb0322927d19755d52?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>海南西餐老摊主黄良干逝世 食客叹“传奇落幕”</em>
 </p>
@@ -3416,11 +3406,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20270102-10237189</id>
     <title>阿叔大巴窑咖啡店刀袭男子 警方追捕中</title>
-    <updated>2027-01-02T12:06:13.563737+00:00</updated>
+    <updated>2027-01-02T15:54:08.705232+00:00</updated>
     <author>
       <name>黄于殷</name>
     </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fc08cdcb0e16921cfcd00d556b72455e95fef940a8ad93cd85f4be0e53097ed45%3Fo%3Dzbimg%26oloc%3Dse&q=75">
+    <content type="html"><![CDATA[<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/c08cdcb0e16921cfcd00d556b72455e95fef940a8ad93cd85f4be0e53097ed45?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>阿叔走近黑衣男子，并从包内翻找刀子。 （受访者提供）</em>
 </p>
@@ -3432,17 +3422,17 @@
 </p>
 <p>咖啡店不愿具名的员工受访时透露，事发时那名男子在咖啡店喝茶和看手机，忽然一名身穿浅蓝色衣服的阿叔出现，并亮刀挥向对方。她指两人当时推搡了一阵后，一起往外逃窜，事发太突然，大家根本来不及反应。“后来我看到那名阿叔把刀收进口袋逃走。”
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fe59dd5e8cf67ecb373d9c22a8a09a650ef119c0b5ba6e1527e9013e1caa189e1&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/e59dd5e8cf67ecb373d9c22a8a09a650ef119c0b5ba6e1527e9013e1caa189e1?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>阿叔猛然扑向黑衣男子并猛烈挥刀数次，男子反应过来后起身抵抗。（受访者提供）</em>
 </p>
 <p>伊先生（41岁，摊主）指出，事发时他正在厨房忙碌，只听见档口外一阵骚动，待他出来查看时只知道两名男子打架，甚至有人持刀，非常吓人。
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c76e3ae426f079a8962ee921c4796998305cfa6023302d4bb5d423989f57f20&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1c76e3ae426f079a8962ee921c4796998305cfa6023302d4bb5d423989f57f20?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>阿叔与邻居爆冲突 亮刀被夺 持串签追人</em>
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb451f0c83fd8dc24adab30b998e504e80faf18bd2bc78089a0668b0ebcd7345d&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b451f0c83fd8dc24adab30b998e504e80faf18bd2bc78089a0668b0ebcd7345d?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>疑一言不合 义顺阿叔竟动刀涉伤人被捕</em>
 </p>
@@ -3466,11 +3456,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20270102-10237157</id>
     <title>约1.5万组屋将满MOP 经纪提前半年“抢客”</title>
-    <updated>2027-01-02T12:06:13.563737+00:00</updated>
+    <updated>2027-01-02T15:54:08.705232+00:00</updated>
     <author>
       <name>刘慧祺</name>
     </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F616d1c651d4f4389fd76a17d8512a5640cde0be85680ac51f632446a36c47a68%3Fo%3Dzbimg%26oloc%3Dse&q=75">
+    <content type="html"><![CDATA[<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/616d1c651d4f4389fd76a17d8512a5640cde0be85680ac51f632446a36c47a68?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>榜鹅北岸的Waterfront I @ Northshore和Waterfront II @ Northshore项目今年将满最低居住年限，有不少房屋经纪已经到那里走动。 （档案照片）</em>
 </p>
@@ -3484,11 +3474,11 @@
 </p>
 <p>入行已20年的她观察，约九成居民对现有居住地点感到满意，或已习惯周边生活设施，其余一成屋主则是有意在满MOP后卖房迁离。
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd72a4297b19af51e2f71af47071dd6e6a272391b3b6787fd19c210544c5f3c37&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d72a4297b19af51e2f71af47071dd6e6a272391b3b6787fd19c210544c5f3c37?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>经纪四房式组屋卖160万元 佣金仅1999元</em>
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcc7d8cb541d4527fcff41962b4f7bb1784ca21ea2ba47750415ef3c354721c35&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cc7d8cb541d4527fcff41962b4f7bb1784ca21ea2ba47750415ef3c354721c35?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>我国房地产经纪人数10年来首次下滑 博纳产业逆势增长</em>
 </p>
@@ -3508,11 +3498,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20270102-10236865</id>
     <title>登加拟设首个社区保健站 居民可就近获健康指导</title>
-    <updated>2027-01-02T12:06:13.563737+00:00</updated>
+    <updated>2027-01-02T15:54:08.705232+00:00</updated>
     <author>
       <name>卢慧菁</name>
     </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F59d8f9241150bee57510997151ea0d691757cf423617a75c0cfc7d8e6aa40f5a%3Fo%3Dzbimg%26oloc%3Dse&q=75">
+    <content type="html"><![CDATA[<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/59d8f9241150bee57510997151ea0d691757cf423617a75c0cfc7d8e6aa40f5a?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>负责登加区事务的蔡厝港集选区议员朱佩玲星期六（1月2日）在脸书发文说，社区保健站拟设在田园弯第111A座组屋，由国立大学医学组织管理。 （取自朱佩玲脸书）</em>
 </p>
@@ -3526,11 +3516,11 @@
 </p>
 <p>本地三个公共医疗集群已在全岛设立数百个社区保健站，多数位于活跃乐龄中心等社区设施内。其中，负责西部地区的 国大医学组织 已在蔡厝港、武吉班让、裕廊和女皇镇等地设有90多个社区保健站。
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff6cb2d403629ef1f0016fb25452612045de4c9fc18ff28c563f28ed03e6de1bc&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f6cb2d403629ef1f0016fb25452612045de4c9fc18ff28c563f28ed03e6de1bc?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>武吉班让升级社区保健站 居民无须转介预约直接上门求助</em>
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2b5ac68e2a124b91246d65ebb2e172915374b7ed3f7a6a5482ef48d347efbbee&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2b5ac68e2a124b91246d65ebb2e172915374b7ed3f7a6a5482ef48d347efbbee?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>新保集团部署百名协调员 东部居民急诊与住院次数大减</em>
 </p>
@@ -3553,11 +3543,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20270102-10236981</id>
     <title>明地迷亚路垃圾车起火 公众在民防抵达前用水扑灭</title>
-    <updated>2027-01-02T12:06:13.563737+00:00</updated>
+    <updated>2027-01-02T15:54:08.705232+00:00</updated>
     <author>
       <name>姚进顺</name>
     </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe0ef96c8097a00d3df7674f3c2539f4e9ca95e2c4d3a56a1253e607d8f9b40da%3Fo%3Dzbimg%26oloc%3Dse&q=75">
+    <content type="html"><![CDATA[<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e0ef96c8097a00d3df7674f3c2539f4e9ca95e2c4d3a56a1253e607d8f9b40da?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>垃圾车事后将运载的垃圾倾倒在回收站前，民防人员事后到场展开调查。 （受访者提供）</em>
 </p>
@@ -3571,15 +3561,15 @@
 </p>
 <p>伊奇说，民防的反应十分迅速，从他看到白烟冒出到消防车抵达，前后不到10分钟。
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F27ebe2486959db5a8354631a18118a9f09fb623764e75b3237bd746082729637&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/27ebe2486959db5a8354631a18118a9f09fb623764e75b3237bd746082729637?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>废电池惹祸 资源回收车在榜鹅组屋起火</em>
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F73b55dc536ef75289762368740cfc18381b646d7867f12c3242b2a2ee57fb13b&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/73b55dc536ef75289762368740cfc18381b646d7867f12c3242b2a2ee57fb13b?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>勿洛蓄水池路垃圾车起火 回收物倒满路面冒白烟</em>
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3966281b2a65d0487fbcf991bc6bc66202631fe35331c3e9e0f94cda2e6c0cd4&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3966281b2a65d0487fbcf991bc6bc66202631fe35331c3e9e0f94cda2e6c0cd4?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>停在明地迷亚路第10A座组屋楼下垃圾站前的垃圾车尾不断冒出白烟。（受访者提供）</em>
 </p>
@@ -3599,45 +3589,6 @@
     <category term="民生民声"/>
     <category term="火患"/>
     <published>2027-01-02T13:43:14+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/singapore/story20270102-10236937</id>
-    <title>三巴旺河惊现男浮尸 29岁死者当场被证实身亡</title>
-    <updated>2027-01-02T12:06:13.563737+00:00</updated>
-    <author>
-      <name>姚进顺</name>
-    </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F23197fae7a1d1a5f95e9eb9defac7d32c3288e8ab74c111bbc01a925358a92f9%3Fo%3Dzbimg%26oloc%3Dse&q=75">
-</div>
-<p>小红书用户附上的视频显示，当时至少有四名警员在场，沟渠旁的草坪上已经搭起蓝色帐篷遮盖尸体，警方则在周围拉起封锁线展开调查。现场也停了两辆警车。 （取自小红书用户“BoxBox66C34CA6”）
-</p>
-<p>通往三巴旺河的一条沟渠惊现一具浮尸，民防人员抵达后将浮尸捞起。死者已被证实是一名29岁男子，警方在完成初步调查后已经排除他杀的可能性。
-</p>
-<p>这起事件发生在星期六（1月2日）早上约7时，地点是兀兰10道旁一条通往三巴旺河（Sembawang River）、在财神庙旁的大沟渠。
-</p>
-<p>根据小红书用户“BoxBox66C34CA6”星期六发文称，自己当时目睹警方封锁事发河道，展开调查的情形。
-</p>
-<p>这名用户附上的视频显示，当时至少有四名警员在场，沟渠旁的草坪上已经搭起蓝色帐篷遮盖尸体，警方则在周围拉起封锁线展开调查。现场也停了两辆警车。
-</p>
-<p>和答复《联合早报》询问时证实，警方于早上约7时接获求助通报，指三巴旺河沿线的沟渠有一具浮尸。这名29岁男子的遗体随后被打捞上岸，由民防部队救护人员当场宣告死亡。
-</p>
-<p>殡葬业者伸援手 为坠海马国男子办理身后事
-</p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff7e4b7e785ea7d90f467ec8be448402c859ac5ed4f13974ef034308c51fde2aa&q=75">
-</div>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F81a0e99ab7469d5249dacde1261bd041d6e34b19b24d3f37107f00f2949ec3db&q=75">
-</div>
-<p align="center"><em>义顺水坝惊现男子遗体 初步调查排除他杀</em>
-</p>
-<p>根据初步调查，警方排除这起案件涉及他杀的可能。
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/singapore/story20270102-10236937"/>
-    <summary>通往三巴旺河的一条沟渠惊现一具浮尸，民防人员抵达后将浮尸捞起。死者已被证实是一名29岁男子，警方在完成初步调查后已经排除他杀的可能性。</summary>
-    <category term="民生民声"/>
-    <category term="新加坡警察部队"/>
-    <category term="新加坡民防部队"/>
-    <category term="三巴旺"/>
-    <published>2027-01-02T13:25:03+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/china/story20270102-10237801</id>
@@ -3872,7 +3823,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/china/story20270102-10237204</id>
     <title>中国公布AI法草案 拟防范失控等极端风险</title>
-    <updated>2027-01-02T15:12:46.719268+00:00</updated>
+    <updated>2027-01-02T15:54:08.705232+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -4057,7 +4008,7 @@
 </div>
 <p align="center"><em>以总理：与伊朗外交走到尽头 以色列寻求长期战略收益</em>
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a6c7ef5419fff897cec95335c2d8ed61e7633386cad2840533f8a83c76bbb77&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8a6c7ef5419fff897cec95335c2d8ed61e7633386cad2840533f8a83c76bbb77?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>特朗普：伊最高领袖和革命卫队领袖或都遭袭身亡</em>
 </p>
@@ -4146,6 +4097,234 @@
     <published>2027-01-02T11:31:59+08:00</published>
   </entry>
   <entry>
+    <id>https://www.zaobao.com.sg/news/world/story20270102-10238544</id>
+    <title>穆杰塔巴生死未卜 伊朗安全高官准备掌舵战局</title>
+    <updated>2027-01-02T15:54:08.705232+00:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/29fdaf27f940533de3bdaef0b81f302e5b9d4b7ba7f133b8b501c572fb01cec0?w=1200&ssl=1&quality=75">
+</div>
+<p align="center"><em>星期六（1月2日）在伊朗首都德黑兰的革命广场举行的反美示威上，一名男子手持标语牌，上面印有已故伊朗伊斯兰共和国创始人霍梅尼（左）、现任最高领袖穆杰塔巴（中）和前任最高领袖哈梅内伊的肖像。 （法新社）</em>
+</p>
+<p>伊朗资深消息人士透露，由于深居简出的伊朗最高领袖穆杰塔巴成为美国和以色列袭击的目标，一旦他被证实身亡，一个由资深安全官员组成的秘密核心小组将接管国家。
+</p>
+<p>美国宣布星期六（1月2日）凌晨袭击了一栋据信穆杰塔巴正与一名高级将领会面的建筑，使得这名在伊朗神权体制中掌握战略最终决定权的领袖，目前生死及下落均成谜。
+</p>
+<p>三名资深消息人士在袭击开始数小时后、穆杰塔巴状况仍不明朗之际接受路透社采访。他们表示，若穆杰塔巴遭暗杀，伊朗已有一套明确的应对执行方案。
+</p>
+<p>路透社报道指出，这些信息首次详细勾勒出了伊朗领导层在失去最高领袖后的运作模式，即把实权将移交至最高国家安全委员会的资深成员手中。
+</p>
+<p>执掌最高国家安全委员会、作风强硬的前伊斯兰革命卫队指挥官雷扎伊（Mohsen Rezaei），预计将在其中扮演主导角色。
+</p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F90bc393d4869fcf441f8385d1a86fa59fabb091422b6490bd0f8bf100d9cd91d&q=75">
+</div>
+<p align="center"><em>舆论：特朗普重打伊朗 是为宣示自己非“跛脚鸭”总统</em>
+</p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1796050334a8ff066b100e358e1e094c331c241104f2a9f612cbd0a4d33683aa?w=1200&ssl=1&quality=75">
+</div>
+<p align="center"><em>穆杰塔巴生死不明 学者：伊朗政权难靠“斩首”瓦解</em>
+</p>
+<p>其中一名消息人士提到穆杰塔巴的父亲兼前任、去年遇袭身亡哈梅内伊（Ali Khamenei）时说：“最高领袖阿里·哈梅内伊殉难时，体制崩溃了吗？没有。这一次也不会崩溃。”
+</p>
+<p>现年57岁的穆杰塔巴是在10个月前，父亲哈梅内伊于战争首日遭导弹击毙后才获任命继位，此后他从未公开露面，甚至不曾出现在任何照片或录音中。有资深消息人士透露，他在导致父亲身亡的同一场袭击中受重伤且面部毁容，因此仅通过书面信息与伊朗民众沟通。
+</p>
+<p>伊朗官员曾多次表示，尽管身负重伤，他在伊朗伊斯兰共和国应对1979年革命建国以来最严峻挑战的过程中，仍持续积极发挥领导作用。
+</p>
+<p>尽管美以去年春季的首轮闪电袭击炸死大批高官和将领，并重创军事设施，但伊朗在海湾地区发动反击并封锁霍尔木兹海峡，使战事陷入胶着僵局。在此期间，由革命卫队将领和高级神职人员等幸存资深官员组成的核心班底，一直在统筹伊朗的战时战略。
+</p>
+<p>根据伊朗宪法，当最高领袖逝世时，应由民选总统、司法总监以及由神职人员主导的宪法监护委员会的一名资深成员组成三人小组，正式代行职责，直至神职人员选出继任者。
+</p>
+<p>但在幕后，随着伊朗统治阶层与最大宿敌陷入生死存亡之战，由雷扎伊领导的最高国家安全委员会预计将成为国家真正的权力核心。
+</p>
+<p>另一名资深消息人士说，伊朗领导层多年来一直预料美国和以色列终有一天会发动袭击，因此对于部分领导人若遇袭身亡后如何行使权力，早已制定明确方案。
+</p>
+<p>他补充说，目前的作战指挥权已集中到最高国安委，包括总统佩泽希齐扬和议长卡利巴夫（Mohammed Baqer Qalibaf）在内的部分委员会资深成员，均能正常履职。
+</p>
+<p>第三名资深人士则指出，最高国安委下设多个委员会，能够将决策权下放，从而消除高层架构中对任何单一人物的依赖。
+</p>
+<p>雷扎伊与卡利巴夫数十年来一直处于伊朗伊斯兰共和国决策体系的高层，深谙如何在军方、安全部门、神职界与政界错综复杂的权力网络中周旋，两人也曾多次角逐总统宝座。
+</p>
+<p>在两伊战争的血腥头十年里，雷扎伊曾率领革命卫队充当意识形态坚定的突击力量，外界普遍视他为极端强硬派。他去年夏天获任命执掌最高国安委，被广泛视为伊朗在与世界头号超级大国的胶着冲突中绝不妥协的信号。
+</p>
+<p>同为前革命卫队指挥官的卡利巴夫，数十年来则塑造了较为灵活的形象——他忠于伊斯兰革命及其确立的神权体制，但也更善于与外界打交道。
+</p>
+<p>伊朗资深消息人士去年3月告诉路透社，革命卫队力推穆杰塔巴出任最高领袖，是认为他比他的父亲更顺从，会支持卫队的强硬政策。
+</p>
+<p>然而，他完全淡出公众视野，导致近年屡遭大规模反政府示威动摇的伊朗国内，对他的健康状况及执政能力谣言四起。
+</p>
+<p>穆杰塔巴1969年出生于什叶派圣城马什哈德（Mashhad），星期六（1月2日）的部分袭击便集中于当地。在他成长期间，他的父亲正组织革命力量反对美国支持的国王。
+</p>
+<p>尽管在父亲执政期间颇具影响力，但穆杰塔巴从未担任过正式政府职务，也极少公开讲话。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/world/story20270102-10238544"/>
+    <summary>伊朗资深消息人士透露，由于深居简出的伊朗最高领袖穆杰塔巴成为美国和以色列袭击的目标，一旦他被证实身亡，一个由资深安全官员组成的秘密核心小组将接管国家。</summary>
+    <category term="伊朗"/>
+    <category term="穆杰塔巴"/>
+    <category term="哈梅内伊"/>
+    <category term="美伊冲突"/>
+    <published>2027-01-02T21:42:31+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/news/world/story20270102-10238469</id>
+    <title>美军袭击伊朗所用的“炸弹之母”到底是什么？</title>
+    <updated>2027-01-02T15:54:08.705232+00:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/348384f0bfb373bfde0319bfd12a327cc48a843f0b16d240e0b82170580fbdea?w=1200&ssl=1&quality=75">
+</div>
+<p align="center"><em>美国空军于2017年4月13日发布的照片，显示2003年3月11日在某未公开地点，一枚GBU-43/B型“炸弹之母”原型在击中目标前的画面。 （法新社档案照片）</em>
+</p>
+<p>美国与以色列对伊朗发动新一轮袭击之际 ，美军宣布动用了号称“炸弹之母”（Mother of All Bombs）的最大型非核武器。
+</p>
+<p>法新社报道，美军称使用这款武器打击了驻扎在伊朗一座岛屿上的伊朗伊斯兰革命卫队，并指这座岛屿被用来“威胁区域邻国以及通行霍尔木兹海峡的商船”。
+</p>
+<p>美军上一次使用“炸弹之母”，还是2017年阿富汗行动期间，当时的目标是伊斯兰国呼罗珊省的一处地下设施。那么，这款神秘又强大的武器，究竟是什么？
+</p>
+<p>“炸弹之母”指的是简称同样为“MOAB”的GBU-43型大型空爆弹（Massive Ordnance Air Blast），这类炸弹由于体积庞大、威力强劲而得到这样的外号。
+</p>
+<p>美国防务监督机构“全球安全”（GlobalSecurity.org）网站指出，这款重9.8公吨的制导炸弹，是美国武器库中装药量最大的常规武器，重量相当于一架未加注燃料的F-16战斗机。
+</p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1796050334a8ff066b100e358e1e094c331c241104f2a9f612cbd0a4d33683aa?w=1200&ssl=1&quality=75">
+</div>
+<p align="center"><em>穆杰塔巴生死不明 学者：伊朗政权难靠“斩首”瓦解</em>
+</p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F90bc393d4869fcf441f8385d1a86fa59fabb091422b6490bd0f8bf100d9cd91d&q=75">
+</div>
+<p align="center"><em>舆论：特朗普重打伊朗 是为宣示自己非“跛脚鸭”总统</em>
+</p>
+<p>同时，这款炸弹长9米、直径1米，也是历来体积最大的卫星制导空投武器。
+</p>
+<p>它由全球定位系统（GPS）制导，从MC-130运输机的货舱坡道投下，并通过降落伞减缓下落速度。这种投掷方式意味着美军可在更高空域投弹，让飞行员有更多时间撤离至安全地带。
+</p>
+<p>网站资料显示，这款薄壳爆破武器内装H6炸药，设计用于在地表或地表上方引爆，爆炸威力相当于11吨TNT炸药，薄铝外壳则有助于最大限度地扩大爆炸半径。
+</p>
+<p>不过资料也指出，“炸弹之母”并非钻地弹，也从未被设计用来摧毁深埋地下的目标。
+</p>
+<p>这款炸弹是由美国亚拉巴马州航空航天与防务公司Dynetics与美国空军研究实验室（AFRL），在2002年至2003年间联合研发。
+</p>
+<p>Dynetics网站资料显示，这款炸弹最初是为了伊拉克战争初期的军事行动而生产，从初步构想到完成详细设计仅用时三个月，并在13天内成功进行三次试爆。
+</p>
+<p>美国空军曾表示，2003年测试“炸弹之母”时，产生的巨大蘑菇云在32公里外仍清晰可见。
+</p>
+<p>美国首次在实战中动用这款巨型武器，是在总统特朗普首个任期内的2017年，当时美军在阿富汗将其用于打击伊斯兰国组织（ISIS）。
+</p>
+<p>美军当时向伊斯兰国组织藏匿的隧道和掩体网络投下“炸弹之母”，炸死了90多名武装分子。
+</p>
+<p>美国中央司令部没有透露这次使用“炸弹之母”打击的岛屿，但专家通过美军发布的卫星图像，推断这座岛屿很可能是位于波斯湾中部的法尔西岛（Farsi Island）。
+</p>
+<p>专业军事新闻网站《战区》（The War Zone）指出，这个前哨小岛一直是革命卫队活动的主要热点，充当快艇、监视及其他行动的前进基地。
+</p>
+<p>报道补充说，由于“深入伊朗领空风险极高”，美国很可能因此选择对这个“外围目标”动用“炸弹之母”。
+</p>
+<p>法国战略研究基金会研究员马库兹（Etienne Marcuz）分析，美军对这样一个“远离伊朗海岸、且周边所有防空力量已被摧毁的小岛”使用大威力的“炸弹之母”，主要是一场宣传行动。
+</p>
+<p>他指出：“这首先是一个政治信号。特朗普喜欢展示赤裸裸的军事实力，即使这么做并没有真正的作战效益。”
+</p>
+<p>不过，马库兹认为，这款武器并不会改变战局走向。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/world/story20270102-10238469"/>
+    <summary>美国与以色列对伊朗发动新一轮袭击之际，美军宣布动用了号称“炸弹之母”（Mother of All Bombs）的最大型非核武器。</summary>
+    <category term="美伊冲突"/>
+    <category term="武器"/>
+    <category term="炸弹"/>
+    <category term="美军"/>
+    <published>2027-01-02T21:11:14+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/news/world/story20270102-10238453</id>
+    <title>美军部署进攻型装备 备战第二轮打击古巴</title>
+    <updated>2027-01-02T15:12:46.719268+00:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f04c575eeb7557558b459b9558a5bdb3f93dc1aa901c50cbd9d9f5078ae1b022?w=1200&ssl=1&quality=75">
+</div>
+<p align="center"><em>古巴遭美军打击军工设施的负责人星期五（1月1日）带领记者参观受损的建筑，展示里头的无人机，并否认那里存在美国总统特朗普所说、对美国构成威胁的武器。 （路透社）</em>
+</p>
+<p>（华盛顿/哈瓦那综合电）《华尔街日报》引述消息报道， 美国 正在部署进攻型军事装备，以便在总统 特朗普 下令时，对 古巴 发动第二轮打击。不过，特朗普尚未决定是否采取进一步军事行动，并希望为外交斡旋留出空间。
+</p>
+<p>特朗普政府早前试图借星期一（12月28日）空袭古巴一处无人机设施，迫使古巴政权展开正式谈判，但至今未见成效。知情人士透露，美军发动打击后，国务卿鲁比奥与古巴前领导人卡斯特罗的孙子简短交谈，但双方并未触及实质内容。
+</p>
+<p>美国此次动武，部分目的在于迫使古巴共产主义政权让步。特朗普政府已向古巴领导人提出一系列要求，包括将国有企业私有化、改革银行业、停止限制民众浏览互联网、释放政治犯、以及终止与中国和俄罗斯等国的安全合作。美国也向部分古巴高层提供流亡海外的选项。
+</p>
+<p>知情者指出，在美军发动打击前，古巴官员曾流露出推动经济改革及讨论安全议题的意愿，但袭击发生后，哈瓦那领导层转趋强硬，拒绝在军事威胁下谈判。
+</p>
+<p>近几周来，特朗普要求官员拟定对古巴施压的新方案，收到的建议包括抓捕或击毙古巴高层、加大经济施压力度等。
+</p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8a1cc1260bbe9d256fd11881f6aee48478e12bd0baad6204ea3b37566caba384?w=1200&ssl=1&quality=75">
+</div>
+<p align="center"><em>伊朗否认向古巴提供军事援助 驳斥美国空袭理由</em>
+</p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4d4ea2790737006b633a9ce40e51d3dbb3ccb8215fc62b12048962a85181a407?w=1200&ssl=1&quality=75">
+</div>
+<p align="center"><em>美国打击古巴凸显墨西哥湾航运风险</em>
+</p>
+<p>知情官员并未透露第二轮打击的潜在目标或具体时间表。
+</p>
+<p>五角大楼已指示美军南方司令部“完善短期应急计划”，防范古巴对美国关塔那摩湾基地或美国在区域内的资产采取报复行动，同时要求制定应对古巴政权垮台的“长期应急计划”。
+</p>
+<p>据特朗普政府星期五向国会解密的情报评估，古巴正高度依赖中国发展军用无人机系统，作为抵御美军潜在行动的部分策略。除了中国，古巴与尼加拉瓜也依靠俄罗斯等伙伴提供特殊部件、培训及技术支援。
+</p>
+<p>情报评估称：“北京政府大概认为，向古巴和尼加拉瓜提供无人机组件支持它们，是低风险的行动。”
+</p>
+<p>古巴军方星期五承认，美军早前轰炸的哈瓦那造船厂内，确实正在研发数十架无人机和海上无人艇，但坚称这些装备纯属防御用途。有关军工设施负责人带领记者参观受损的建筑，否认那里存在特朗普所说、对美国构成威胁的武器。
+</p>
+<p>另一方面， 美国新闻网Axios星期五引述美国高层官员报道，特朗普政府正在南佛罗里达州启动大规模刑事调查，锁定涉嫌泄密者及亲古巴的共产主义活动人士。
+</p>
+<p>特朗普星期四签署备忘录，指示司法部长“优先执行”《1954年共产党管制法》。官员称，由于古巴在迈阿密和周边地区的间谍活动极为活跃，此次调查将以司法部佛州南区办公室为核心，集中应对在迈阿密、棕榈滩和南佛州的威胁。
+</p>
+<p>调查对象可能包括美国民主社会主义者组织、美国共产党，以及涉嫌向美国有线电视新闻网（CNN）透露机密情报评估的人士。这些评估此前质疑特朗普指古巴无人机计划构成威胁的说法。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/world/story20270102-10238453"/>
+    <summary>（华盛顿/哈瓦那综合电）《华尔街日报》引述消息报道，美国正在部署进攻型军事装备，以便在总统特朗普下令时，对古巴发动第二轮打击。不过，特朗普尚未决定是否采取进一步军事行动，并希望为外交斡旋留出空间。</summary>
+    <category term="美国"/>
+    <category term="古巴"/>
+    <category term="美军"/>
+    <category term="空袭"/>
+    <published>2027-01-02T21:06:39+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/news/world/story20270102-10238383</id>
+    <title>西班牙发生少见冬季林火 两聚落约200居民疏散</title>
+    <updated>2027-01-02T15:12:46.719268+00:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p>西班牙南部发生冬季少见的林火，迫使两个聚落的居民疏散，而强风也加大了消防员控制火势的难度。
+</p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/42f96c3000d4be349c249e05516825645240719684dfd6ec47d2a8125adab4ae?w=1200&ssl=1&quality=75">
+</div>
+<p>图为2025年8月15日，西班牙加利西亚奥伦塞省的居民用树枝试图扑灭林火。 （示意图/路透社档案照片）
+</p>
+<p>南部发生冬季少见的，迫使两个聚落的居民疏散，而强风也加大了消防员控制火势的难度。
+</p>
+<p>法新社报道，西班牙安达卢西亚自治区（Andalusia）政府发布声明说，随着火势蔓延，当局星期六（1月2日）清晨采取预防措施，疏散了仅有16名居民的拉戈斯（Lagos）小村，以及邻近约有170名居民的卢哈尔（Lujar）村。
+</p>
+<p>声明补充说，当局已向居民手机发送紧急警报，警告他们撤离附近区域。
+</p>
+<p>这起林火星期五（1月1日）下午在格拉纳达省（Granada）的贝莱斯-德贝瑙达利亚（Velez de Benaudalla）附近燃起。
+</p>
+<p>当地林火消防部门指出，消防员彻夜在恶劣条件下奋战，阵风时速高达90公里，陡峭的地形也增加了灭火难度。约50名消防员正在一架重型直升机、三辆消防车和一支专业医疗队的支援下全力灭火。
+</p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a4ee87c1809ea6ef1c4cd8d36a5c185528961ff80ddee8484c110ae4c1bae4f2?w=1200&ssl=1&quality=75">
+</div>
+<p align="center"><em>西班牙国营铁路公司遭网攻 客户个资外泄</em>
+</p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9bf0655ee99c0a335b230c80a7e1953b9ebabce8b2b3cc3182514c983628315d?w=1200&ssl=1&quality=75">
+</div>
+<p align="center"><em>西班牙多个政府机构及企业遭网络袭击</em>
+</p>
+<p>报道指出，西班牙南部冬季较少发生林火，多数火灾集中在春夏季节。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/world/story20270102-10238383"/>
+    <summary>西班牙南部发生冬季少见的林火，迫使两个聚落的居民疏散，而强风也加大了消防员控制火势的难度。</summary>
+    <category term="西班牙"/>
+    <category term="林火"/>
+    <published>2027-01-02T20:38:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.zaobao.com.sg/news/world/story20270102-10238140</id>
     <title>伊朗总统：我们的国家依然坚不可摧</title>
     <updated>2027-01-02T12:06:13.563737+00:00</updated>
@@ -4202,7 +4381,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20270102-10237999</id>
     <title>美以袭击伊朗冲击航空业 多国关闭领空多家航司停飞</title>
-    <updated>2027-01-02T12:06:13.563737+00:00</updated>
+    <updated>2027-01-02T15:54:08.705232+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -4220,7 +4399,7 @@
 </p>
 <p>受局势影响，多家欧洲航空公司迅速调整航班安排。英国航空星期六说，已取消当天往返特拉维夫、安曼、迪拜和多哈的航班，目前正联系受影响乘客以告知替代出行选择。
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1796050334a8ff066b100e358e1e094c331c241104f2a9f612cbd0a4d33683aa&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1796050334a8ff066b100e358e1e094c331c241104f2a9f612cbd0a4d33683aa?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>穆杰塔巴生死不明 学者：伊朗政权难靠“斩首”瓦解</em>
 </p>
@@ -4303,7 +4482,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20270102-10237792</id>
     <title>舆论：特朗普重打伊朗 是为宣示自己非“跛脚鸭”总统</title>
-    <updated>2027-01-02T12:06:13.563737+00:00</updated>
+    <updated>2027-01-02T15:54:08.705232+00:00</updated>
     <author>
       <name>冯嘉年</name>
     </author>
@@ -4325,7 +4504,7 @@
 </div>
 <p align="center"><em>美媒：美军酝酿对古巴发动第二轮打击</em>
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1796050334a8ff066b100e358e1e094c331c241104f2a9f612cbd0a4d33683aa&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1796050334a8ff066b100e358e1e094c331c241104f2a9f612cbd0a4d33683aa?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>穆杰塔巴生死不明 学者：伊朗政权难靠“斩首”瓦解</em>
 </p>
@@ -4449,7 +4628,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20270102-10237712</id>
     <title>穆杰塔巴生死不明 学者：伊朗政权难靠“斩首”瓦解</title>
-    <updated>2027-01-02T12:06:13.563737+00:00</updated>
+    <updated>2027-01-02T15:54:08.705232+00:00</updated>
     <author>
       <name>海珂娴</name>
     </author>
@@ -4467,7 +4646,7 @@
 </p>
 <p>新加坡国立大学中东研究所研究员刘佳接受《联合早报》访问时说，如果穆杰塔巴确认丧生，会促使伊朗国内权力分配在短期内更加分散，但伊朗政权不会就此瓦解，反而可以借此巩固凝聚力。
 </p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a6c7ef5419fff897cec95335c2d8ed61e7633386cad2840533f8a83c76bbb77&q=75">
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8a6c7ef5419fff897cec95335c2d8ed61e7633386cad2840533f8a83c76bbb77?w=1200&ssl=1&quality=75">
 </div>
 <p align="center"><em>特朗普：伊最高领袖和革命卫队领袖或都遭袭身亡</em>
 </p>
@@ -4504,160 +4683,5 @@
     <category term="伊朗"/>
     <category term="以色列"/>
     <published>2027-01-02T17:08:22+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/world/story20270102-10237653</id>
-    <title>报复美以新一轮袭击 伊朗向至少七国发动打击</title>
-    <updated>2027-01-02T12:06:13.563737+00:00</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc40259437c08d720b57250ded40005f6a58424a60ebd89a60f728c42f818deb0%3Fo%3Dzbimg%26oloc%3Dse&q=75">
-</div>
-<p align="center"><em>1月2日，从以色列占领的约旦河西岸城市拉姆安拉望去，可见一枚伊朗导弹飞越以色列上空。 （路透社）</em>
-</p>
-<p>为报复美国和以色列对其领土发动的新一轮袭击，伊朗官方声明和媒体报道显示，伊朗星期六（1月2日）向至少七个国家发动打击，使西亚地区的军事升级进一步扩大。
-</p>
-<p>遭到袭击的包括以色列以及六个阿拉伯国家，即沙特阿拉伯、阿联酋、卡塔尔、巴林、科威特和约旦。
-</p>
-<p>伊朗伊斯兰革命卫队宣布， 已对美国和以色列目标发动导弹和无人机袭击 ，随后证实对以色列、科威特、沙特、卡塔尔和阿联酋境内的目标展开了行动，称这是其名为“法特赫·穆宾”（Fath al-Mobin）行动的一部分。
-</p>
-<p>沙特阿拉伯国防部说，防空系统拦截并摧毁了七枚从伊朗发射、飞向沙特中部赫尔季省的导弹。
-</p>
-<p>在阿联酋，当局宣布侦测到连续的导弹威胁，并敦促居民留在安全地点。
-</p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe8bb5ea1e0d98ef513c58671b7db07e2f5726e757d08c94cafedc91ad3536f79&q=75">
-</div>
-<p align="center"><em>伊媒：美以袭击已致至少14死25伤</em>
-</p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F01cafe93bdd2f097cdafd9f11fe11f8d8667ef64b15128a3c0a49e922a4789f8&q=75">
-</div>
-<p align="center"><em>美军动用“炸弹之母” 伊朗最高领袖地堡据报遭袭</em>
-</p>
-<p>迪拜媒体办公室说，防空拦截坠落的碎片击中纳德阿尔舍巴区的一栋建筑物，造成一名印度籍人士死亡，另有两人受伤。
-</p>
-<p>卡塔尔国防部也宣布，武装部队正在拦截敌对的空中袭击；内政部则说，初步评估显示住宅区没有人员伤亡或财产损失。
-</p>
-<p>巴林国防军说，防空系统拦截并摧毁了多次伊朗空中袭击。
-</p>
-<p>科威特军方也宣布，防空部队正在应对敌对导弹袭击。
-</p>
-<p>据约旦官方的佩特拉通讯社报道，一名军方发言人说，武装部队拦截并摧毁了七枚从伊朗领土射来的导弹。
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/world/story20270102-10237653"/>
-    <summary>为报复美国和以色列对其领土发动的新一轮袭击，伊朗官方声明和媒体报道显示，伊朗星期六（1月2日）向至少七个国家发动打击，使西亚地区的军事升级进一步扩大。</summary>
-    <category term="伊朗"/>
-    <category term="中东局势"/>
-    <category term="美伊冲突"/>
-    <category term="以色列"/>
-    <published>2027-01-02T16:33:12+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/world/story20270102-10237475</id>
-    <title>黎巴嫩总统吁国民勿让国家卷入冲突</title>
-    <updated>2027-01-02T12:06:13.563737+00:00</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff627573a7d83da2b6cce295900e1844eaccb386740cd14a73011595d39f66426%3Fo%3Dzbimg%26oloc%3Dse&q=75">
-</div>
-<p align="center"><em>图为去年12月30日，黎巴嫩士兵在贝鲁特，清理一条此前遭真主党支持者封锁抗议的街道上燃烧的杂物。 （路透社）</em>
-</p>
-<p>在美国和以色列对伊朗发动新一轮袭击后 ，黎巴嫩总统奥恩发表声明，敦促所有黎巴嫩人不要让国家受到当前对抗的波及。此前，以色列曾警告，若黎巴嫩境内的武装分子发动任何袭击，以色列都将作出严厉回应。
-</p>
-<p>法新社报道，一名以色列军方官员星期六（1月2日）说，若黎巴嫩境内的武装分子发动任何袭击，以色列都将作出严厉回应。
-</p>
-<p>这名军方官员也强调，以色列“已为多线作战的情况做好准备”。
-</p>
-<p>在美国和以色列此前袭击伊朗期间，获德黑兰支持的黎巴嫩真主党曾向以色列开火，以示声援。以色列近日加大了对黎巴嫩的打击力度，并击毙了真主党的一名高级指挥官。
-</p>
-<p>黎巴嫩总统奥恩随后发表声明，敦促所有黎巴嫩人不要让国家卷入当前对抗的余波，也不要让黎巴嫩被拖入不符合自身利益的冲突之中。
-</p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0f49b8da54690e74f7cc78f123d76bc2b373d8fa67ddfe170939752adae68b96&q=75">
-</div>
-<p align="center"><em>以军发布疏散警告后空袭黎巴嫩东部</em>
-</p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F01cafe93bdd2f097cdafd9f11fe11f8d8667ef64b15128a3c0a49e922a4789f8&q=75">
-</div>
-<p align="center"><em>美军动用“炸弹之母” 伊朗最高领袖地堡据报遭袭</em>
-</p>
-<p>黎巴嫩总理萨拉姆（Nawaf Salam）当天也在不点名真主党的情况下，呼吁“让理性占上风”，并“把黎巴嫩和黎巴嫩人民的利益置于一切其他考量之上”。
-</p>
-<p>他在社媒平台X发文说：“我们的国家被拖入并非我们选择的战争，我们已经为此付出了沉重代价。让我们团结一致，保护黎巴嫩免受这些冲突的危害，以守护我们的人民并巩固我们的国家。”
-</p>
-<p>据黎巴嫩政府统计，自去年3月以来，以色列在黎巴嫩的军事行动已造成超过4300人死亡。
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/world/story20270102-10237475"/>
-    <summary>在美国和以色列对伊朗发动新一轮袭击后，黎巴嫩总统奥恩发表声明，敦促所有黎巴嫩人不要让国家受到当前对抗的波及。此前，以色列曾警告，若黎巴嫩境内的武装分子发动任何袭击，以色列都将作出严厉回应。</summary>
-    <category term="黎巴嫩"/>
-    <category term="以色列"/>
-    <category term="美伊冲突"/>
-    <published>2027-01-02T15:58:04+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/world/story20270102-10237387</id>
-    <title>伊朗革命卫队称摧毁美第五舰队在巴林设施</title>
-    <updated>2027-01-02T15:12:46.719268+00:00</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c0dcbd913deab4bf0af423f764f737b52094c1232b55cf23be141e0f2b502319?w=1200&ssl=1&quality=75">
-</div>
-<p>图为伊朗总统佩泽希齐扬去年12月4日在德黑兰出席第18届经济合作组织成员国国家元首和政府首脑峰会。 （路透社档案照）
-</p>
-<p>美国与以色列对伊朗发动新一轮军事打击后，伊朗伊斯兰革命卫队说，他们摧毁了美国海军第五舰队在巴林的基础设施，不过目前美军和巴林还没有对这个说法作出回应。
-</p>
-<p>路透社引述半官方的塔斯尼姆通讯社报道，革命卫队星期六（1月2日），摧毁了美国海军第五舰队在巴林的通信与支援基础设施，以及位于阿曼的雷达和卫星通信设施。
-</p>
-<p>巴林、阿曼和美国方面暂未立即对此作出证实或置评。
-</p>
-<p>另一方面，伊朗总统佩泽希齐扬在国家电视台播出的声明中，指责美以两国企图以武力“征服”伊朗。
-</p>
-<p>佩泽希齐扬说：“继强加的12天战争（2025年6月）和40天战争（2月开始）之后，这场残暴的侵略行为怀有险恶和邪恶的企图，旨在征服伟大而英勇的伊朗民族。”
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/world/story20270102-10237387"/>
-    <summary>美国与以色列对伊朗发动新一轮军事打击后，伊朗伊斯兰革命卫队说，他们摧毁了美国海军第五舰队在巴林的基础设施，不过目前美军和巴林还没有对这个说法作出回应。</summary>
-    <category term="美伊冲突"/>
-    <category term="巴林"/>
-    <category term="美军"/>
-    <category term="伊朗"/>
-    <published>2027-01-02T15:30:58+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/world/story20270102-10237306</id>
-    <title>伊朗最高国家安全委员会副秘书遭袭身亡</title>
-    <updated>2027-01-02T15:12:46.719268+00:00</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5a47eed318c3e5216769b9edc8b61d9bc84895b3b1a05668357b2c7190c29805?w=1200&ssl=1&quality=75">
-</div>
-<p>伊朗最高国家安全委员会副秘书巴盖里是伊朗政界资深人物，被视为已故前最高领袖哈梅内伊的核心圈子成员。 （路透社档案照片）
-</p>
-<p>伊朗媒体说，最高国家安全委员会副秘书巴盖里在美以袭击中身亡。
-</p>
-<p>美国和以色列星期六（1月2日）凌晨对伊朗发动新一轮军事打击。伊朗塔斯尼姆（Tasnim）通讯社几小时后引述消息人士报道，巴盖里（Ali Bagheri-Kani）在美以袭击中死亡。
-</p>
-<p>巴盖里生于1967年，是伊朗政界资深人物，被视为已故前最高领袖哈梅内伊的核心圈子成员。
-</p>
-<p>他2024年5月20日短暂担任伊朗代理外交部长。在那之前，他曾在2021年9月至2024年5月担任伊朗外交部政治副部长。
-</p>
-<p>另据伊朗国家广播机构“新闻电视台”（Press TV）早些时候报道，伊朗最高领袖高级顾问、前核谈判代表贾利利（Saeed Jalili）和家人，在美以袭击中死亡。
-</p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe8bb5ea1e0d98ef513c58671b7db07e2f5726e757d08c94cafedc91ad3536f79&q=75">
-</div>
-<p align="center"><em>伊媒：美以袭击已致至少14死25伤</em>
-</p>
-<p>特朗普：伊最高领袖和革命卫队领袖或都遭袭身亡
-</p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a6c7ef5419fff897cec95335c2d8ed61e7633386cad2840533f8a83c76bbb77&q=75">
-</div>
-<p>贾利利是伊朗极端保守派代表人物，曾在2007年至2013年间，担任伊朗最高国家安全委员会秘书兼首席核谈判代表。
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/world/story20270102-10237306"/>
-    <summary>伊朗媒体说，最高国家安全委员会副秘书巴盖里在美以袭击中身亡。</summary>
-    <category term="美伊冲突"/>
-    <category term="伊朗"/>
-    <published>2027-01-02T15:12:14+08:00</published>
   </entry>
 </feed>
