@@ -4,8 +4,6 @@
 
 美國和以色列再度對伊朗發動大規模攻擊，美軍稱此次動用了據報是其威力最大的非核武器。伊朗誓言反擊，多個中東國家也面臨導彈威脅。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一枚導彈劃過夜空。</em></p>
-
 圖像加註文字， 以色列「鐵穹」防空系統在以色列北部上空攔截伊朗發射的彈道導彈。
 
 圖像來源， EPA/Shutterstock
@@ -26,8 +24,6 @@
 
 由於當地情況難以核實，目前尚不清楚破壞程度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2469%2Flive%2F852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp&q=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
 BBC事實查核團隊（BBC Verify）已核實多段在社交媒體流傳的影片。畫面顯示，馬什哈德升起大量濃煙，德黑蘭一幢建築物受損，另有住宅區發生火警。
@@ -40,7 +36,7 @@ BBC事實查核團隊（BBC Verify）已核實多段在社交媒體流傳的影�
 
 消息人士表示，目前不清楚哈梅內伊的情況。BBC尚未能獨立核實他是否成為攻擊目標。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a580/live/9dff1630-064f-11f2-b462-6bbda1ac84cb.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗地圖：標示遭到攻擊的德黑蘭、伊斯法罕和馬什哈德</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa580%2Flive%2F9dff1630-064f-11f2-b462-6bbda1ac84cb.png.webp&q=75"></div><p align="center"><em>伊朗地圖：標示遭到攻擊的德黑蘭、伊斯法罕和馬什哈德</em></p>
 
 圖像加註文字， 今次美國和以色列施襲的地點，包括德黑蘭（Tehran）、伊斯法罕（Isfahan）和馬什哈德（Mashhad）。
 
@@ -58,7 +54,7 @@ BBC事實查核團隊（BBC Verify）已核實多段在社交媒體流傳的影�
 
 BBC獲悉，美國此次攻擊伊朗並未使用英國在該地區的軍事基地。英國政府此前表示，美國只能使用英國基地執行其所稱的「特定防禦行動」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/74c6/live/636818e0-0655-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>賽義德·賈利利留有白色短髮和鬍鬚，戴着眼鏡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F74c6%2Flive%2F636818e0-0655-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>賽義德·賈利利留有白色短髮和鬍鬚，戴着眼鏡</em></p>
 
 圖像加註文字， 賈利利是一名強硬保守派政治人物，曾三度競逐總統職位，均未能當選。
 
@@ -70,7 +66,7 @@ BBC獲悉，美國此次攻擊伊朗並未使用英國在該地區的軍事基�
 
 照片顯示，以色列多個城市上空出現導彈，部分來襲武器被「鐵穹」防空系統攔截。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/189b/live/e4825440-0655-11f2-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗發動導彈攻擊後，耶路撒冷老城阿克薩清真寺建築群附近上空進行攔截，夜空中出現一道道亮光。猶太人稱該處為聖殿山。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F189b%2Flive%2Fe4825440-0655-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>伊朗發動導彈攻擊後，耶路撒冷老城阿克薩清真寺建築群附近上空進行攔截，夜空中出現一道道亮光。猶太人稱該處為聖殿山。</em></p>
 
 圖像加註文字， 「鐵穹」防空系統在耶路撒冷上空試圖攔截導彈。
 
@@ -104,7 +100,7 @@ BBC獲悉，美國此次攻擊伊朗並未使用英國在該地區的軍事基�
 
 BBC駐北美記者安東尼·澤克爾分析指出，就在民主黨接掌美國國會前幾天，特朗普對古巴和伊朗發動了大規模軍事行動。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/fe33/live/f9390180-065b-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國總統特朗普。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ffe33%2Flive%2Ff9390180-065b-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>美國總統特朗普。</em></p>
 
 在去年11月的中期選舉遭遇重挫後，美國總統特朗普（Donald Trump）似乎已經打消了再次對伊朗發動大規模軍事行動的念頭。
 
@@ -122,10 +118,6 @@ BBC駐北美記者安東尼·澤克爾分析指出，就在民主黨接掌美國
 
 特朗普解密的證據究竟有多大分量，仍有待觀察。他很可能會在週六（1月2日）上午於海湖莊園舉行的記者會上，在多名高級官員陪同下，解釋這次大規模軍事行動的理據。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一枚導彈劃過夜空。</em></p>
-
 目前也不清楚，為了打破這場持續數月、陷入不穩定僵局的衝突，這位美國總統願意在動用軍事力量方面走多遠。不過，他對外交途徑似乎已經失去耐性。
 
 「我與他們談判過，」他週五晚向《紐約時報》表示，「我已經給了他們所有機會。我其實不想再談判了。我們並不尋求達成協議。」
@@ -142,7 +134,7 @@ BBC駐北美記者安東尼·澤克爾分析指出，就在民主黨接掌美國
 
 特朗普勢必會否決任何此類法案，令新年伊始便迎來一場事關重大的政治對決。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0px02l5.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 「我們聽到警報聲響起」——BBC記者在耶路撒冷報道。（英文影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0px02l5.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 「我們聽到警報聲響起」——BBC記者在耶路撒冷報道。（英文影片）</em></p>
 
 這可能只是他與國會交鋒的開始，而這場較量或將影響其總統任期的最後階段。例如，加州聯邦眾議員洛·卡納（Ro Khanna）表示，他打算以特朗普涉嫌非法動用美國軍事力量為由，啟動彈劾程序。
 
@@ -172,8 +164,6 @@ BBC駐北美記者安東尼·澤克爾分析指出，就在民主黨接掌美國
 
 美國和以色列對伊朗發動新一輪大規模軍事攻擊，特朗普稱軍事行動遠未結束。伊朗已展開反擊，多個中東國家受到波及。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
-
 圖像加註文字， 伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。
 
 圖像來源， Saeed Qaq/Anadolu via Getty Images
@@ -194,8 +184,6 @@ BBC駐北美記者安東尼·澤克爾分析指出，就在民主黨接掌美國
 
 他隨後接受霍士新聞（Fox News）訪問時表示，攻擊不會在一兩天內結束，美方將持續採取軍事行動，直至摧毀伊朗的軍事基礎設施。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一枚導彈劃過夜空。</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
 特朗普指責伊朗近月的行為愈來愈肆無忌憚。他聲稱，伊朗策劃暗殺美國政要及軍事人員、發展化學武器、加強對國際航運的攻擊，以及重啟研發核武器的計劃。不過，他未有提供相關證據。
@@ -212,7 +200,7 @@ BBC駐北美記者安東尼·澤克爾分析指出，就在民主黨接掌美國
 
 據廣泛報道，「炸彈之母」是美軍武器庫中威力最強的非核炸彈。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0px02l5.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， BBC記者在耶路撒冷報道時，區內傳出警報。（英文影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0px02l5.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， BBC記者在耶路撒冷報道時，區內傳出警報。（英文影片）</em></p>
 
 自接替父親出任伊朗最高領袖以來，穆傑塔巴·哈梅內伊（Mojtaba Khamenei）一直未有公開露面，引發外界對其健康狀況的猜測。
 
@@ -276,7 +264,7 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 
 賴清德元旦新年談話在國際社會高度關注台海情勢、中國人民解放軍建軍百年，以及香港移交30週年的背景下登場。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d727/live/1f56dcf0-05e6-11f2-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>台灣總統賴清德在台北總統府發表新年講話（1/1/2027）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd727%2Flive%2F1f56dcf0-05e6-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>台灣總統賴清德在台北總統府發表新年講話（1/1/2027）</em></p>
 
 圖像加註文字， 賴清德在新年講話中重提台海兩岸「互不隸屬」，同時稱兩岸有責任「共同維持和平現狀」。
 
@@ -297,10 +285,6 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 他也提到台灣對世界經濟的貢獻，包括台灣半導體等電子零部件對世界人工智能（artificial intelligence, AI；人工智慧）發展的重要性，「我們要讓產業立足台灣、布局全球、行銷全世界」。
 
 賴清德還提到 台灣作家楊双子撰寫、金翎翻譯的《臺灣漫遊錄》 獲頒國際布克獎（International Booker Prize）等民間成就，並說：「我特別鼓勵台灣的年輕世代，要更勇敢地走向世界。」
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一枚導彈劃過夜空。</em></p>
 
 在涉及兩岸關係的部分，賴清德說，2027年將適逢英國向中國移交香港30週年，「香港的經驗告訴我們，和平不能只靠一紙協定，也不能只寄望強權的承諾。和平必須靠實力，也必須靠共同維護。」
 
@@ -362,7 +346,7 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 
 他說：「『台灣就是台灣，中國就是中國』，這麼一句話，竟然還得由台灣總統來提醒美國總統，實在耐人尋味。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pwj1fj.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 2026年終回顧：兩岸四地走過的一年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pwj1fj.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 2026年終回顧：兩岸四地走過的一年</em></p>
 
 標籤：賴清德、台灣、中國、台美關係、唐納德·川普（唐納德·特朗普）、軍事、經濟、習近平
 
@@ -394,15 +378,11 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 
 經濟下行、青年就業是2026年中國國內突出的挑戰。官方數據顯示，10月中國16至24歲青年失業率為17.2%，連續兩個月下降。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2469%2Flive%2F852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp&q=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一枚導彈劃過夜空。</em></p>
-
 美國紐約城市大學（The City University of New York）政治學教授夏明對BBC中文表示，雖然習近平提到中國各方面發展成績，但沒有回應社會正在發生的就業塌方、醫保空轉、老百姓就醫看病難等問題。
 
 在他看來，賀詞反映領導層未有切實理解社會狀況，形容在給人民編織「美好的神話」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/44de/live/ecb60d40-0516-11f2-8c99-63d4bb1b0bbe.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年11月18日，在中國深圳舉行的亞太經濟合作會議（APEC）經濟領袖會議期間，中國國家主席習近平、美國總統特朗普與俄羅斯總統普京在歡迎晚宴前互相致意。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F44de%2Flive%2Fecb60d40-0516-11f2-8c99-63d4bb1b0bbe.jpg.webp&q=75"></div><p align="center"><em>2026年11月18日，在中國深圳舉行的亞太經濟合作會議（APEC）經濟領袖會議期間，中國國家主席習近平、美國總統特朗普與俄羅斯總統普京在歡迎晚宴前互相致意。</em></p>
 
 圖像加註文字， 美國智庫大西洋理事會非常駐研究員宋文笛指出， 與前一年賀詞相比，今年賀詞投射出中國更多戰略自信。
 
@@ -434,7 +414,7 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 
 翁履中指出，近來美國對台態度不定，中國正選用「溫和的和平統一方式」來吸引民眾，共享中國民族的偉大復興紅利。「統戰的手段現在會打得更加溫和，軟的更軟，因為它（中國）覺得硬的部分已經不需要了。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e178/live/dd763e40-0516-11f2-8c99-63d4bb1b0bbe.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，台灣總統賴清德在屏東視察實彈軍事演習後發表談話。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe178%2Flive%2Fdd763e40-0516-11f2-8c99-63d4bb1b0bbe.jpg.webp&q=75"></div><p align="center"><em>2026年12月24日，台灣總統賴清德在屏東視察實彈軍事演習後發表談話。</em></p>
 
 圖像加註文字， 2026年12月24日，台灣總統賴清德在屏東視察實彈軍事演習後發表談話。
 
@@ -482,15 +462,11 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 
 此外，共和黨的伯尼·莫雷諾（Bernie Moreno）與民主黨的埃莉莎·斯洛特金（Elissa Slotkin）是所謂《聯網汽車安全法》（Connected Vehicle Security Act）的作者之一，他們主張需要禁令保護美國汽車產業免受中國的「生存威脅」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一枚導彈劃過夜空。</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
 他們稱中國國家的大量補貼使其他經濟體處於風險，並指控中國汽車功能如同「輪子上的監控器」，收集美國人與敏感地點的數據。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0lpjfln.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 為什麼中國在全球電動車競賽中領先 （英文影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0lpjfln.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 為什麼中國在全球電動車競賽中領先 （英文影片）</em></p>
 
 美國汽車產業的關鍵人物，包括通用汽車（General Motors）與美國汽車工人聯合會（United Auto Workers），也支持這項法律，以將世界最大經濟體關閉給中國汽車製造商。
 
@@ -504,7 +480,7 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 
 這樣做，特朗普失去「怪罪國會」任何禁令後果的能力，同時可能招致「中國的憤怒」，格林菲爾德分析。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b71c/live/c81b79e0-ea16-11f1-bb90-c99309416892.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年3月28日，參觀者在泰國曼谷郊外的暖武里府舉行的第46屆曼谷國際車展上查看展出的ZEEKR 7X汽車。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb71c%2Flive%2Fc81b79e0-ea16-11f1-bb90-c99309416892.jpg.webp&q=75"></div><p align="center"><em>2025年3月28日，參觀者在泰國曼谷郊外的暖武里府舉行的第46屆曼谷國際車展上查看展出的ZEEKR 7X汽車。</em></p>
 
 圖像加註文字， 電動汽車成為中美貿易戰的核心
 
@@ -538,7 +514,7 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 
 小米發言人11月告訴BBC，目前沒有進入美國市場的計畫。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/03ed/live/3085a530-ea0f-11f1-87f6-e10cb7d12640.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在中國東部江蘇省蘇州港，可以看到一個大型停車場停滿了比亞迪轎車和皮卡，這些車輛將裝船出口到海外市場。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F03ed%2Flive%2F3085a530-ea0f-11f1-87f6-e10cb7d12640.jpg.webp&q=75"></div><p align="center"><em>在中國東部江蘇省蘇州港，可以看到一個大型停車場停滿了比亞迪轎車和皮卡，這些車輛將裝船出口到海外市場。</em></p>
 
 圖像加註文字， 中國汽車製造商背後有龐大的製造業支撐。
 
@@ -566,7 +542,7 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 
 一名部長表示，由於天氣條件極端惡劣，遺體搜索工作「面臨困難」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>印控克什米爾某地，在白雪覆蓋的群山之間，一群身穿冬裝的人在直升機降落區排隊，準備登上一架契努克直升機（31/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3035%2Flive%2F1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg.webp&q=75"></div><p align="center"><em>印控克什米爾某地，在白雪覆蓋的群山之間，一群身穿冬裝的人在直升機降落區排隊，準備登上一架契努克直升機（31/12/2026）</em></p>
 
 圖像加註文字， 印度空軍在網上發布這張照片，展示古雷茲和索納文地區的救援行動。
 
@@ -588,10 +564,6 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 
 但由於直升機無法降落，警方隊伍正嘗試徒步前往該村莊。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一枚導彈劃過夜空。</em></p>
-
 地方當局最早於星期四接獲雪崩通報，但尚未確定雪崩發生的確切時間。雪崩亦導致通訊中斷。
 
 這場災難發生前，喜馬拉雅山區近日接連出現多宗雪崩，起因是連續多輪強降雪。
@@ -612,7 +584,7 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 
 從2027年元旦日起，英國任何年滿18歲的人士，今後都無法合法購買香煙或煙草，政府旨在以此培育無煙一代。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e723/live/6b5bc150-03c6-11f2-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>設計圖片：畫面可見一隻手正在大型煙灰缸中捻熄香煙。煙灰缸內裝有沙子，多個煙蒂垂直插在沙中，影像略為模糊</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe723%2Flive%2F6b5bc150-03c6-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>設計圖片：畫面可見一隻手正在大型煙灰缸中捻熄香煙。煙灰缸內裝有沙子，多個煙蒂垂直插在沙中，影像略為模糊</em></p>
 
 圖像加註文字， 這項禁令旨在防止年輕人終其一生開始吸煙，但不適用於電子煙的銷售。
 
@@ -624,7 +596,7 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 
 支持者稱這是一項具有里程碑意義的法律，反對者則批評它限制個人自由。禁令不適用於電子煙。外界亦擔憂，新法例在執行上將面臨挑戰。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f5e1/live/ed7ac280-03c6-11f2-857b-116d6e26972c.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>左邊的安妮卡留著棕色長髮，眼睛呈棕色，正抬頭向上望。右邊的羅斯留著棕色短髮，身穿藍白色欖球風格上衣，頸上掛著掛繩</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff5e1%2Flive%2Fed7ac280-03c6-11f2-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>左邊的安妮卡留著棕色長髮，眼睛呈棕色，正抬頭向上望。右邊的羅斯留著棕色短髮，身穿藍白色欖球風格上衣，頸上掛著掛繩</em></p>
 
 圖像加註文字， 預科生安妮卡（左）和羅斯（右）對規管香煙銷售的新法律持不同看法。
 
@@ -633,10 +605,6 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 羅斯（Ross）問道：「這是一個自由的國家，憑什麼喬治可以買香煙，我卻不可以？」
 
 喬治（George）表示同意：「制定這樣的法律實在有點奇怪。當我44歲、他43歲的時候，他理應已經足夠成熟，可以自己作決定了吧？」
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一枚導彈劃過夜空。</em></p>
 
 伊芙（Eve）說：「吸煙對國民保健署（NHS）造成沉重負擔，我認為阻止人們吸煙是好事。」
 
@@ -650,7 +618,7 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 
 「如果我們阻止人們吸煙，他們就會把電子煙視為替代品。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3149/live/f8b535e0-03c6-11f2-b462-6bbda1ac84cb.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>左邊的喬治身穿灰色拉鏈連帽衫，留著淺色短髮。右邊的庫齊留著淺棕色頭髮，戴著眼鏡，身穿深藍色衛衣，頸上掛著掛繩</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3149%2Flive%2Ff8b535e0-03c6-11f2-b462-6bbda1ac84cb.png.webp&q=75"></div><p align="center"><em>左邊的喬治身穿灰色拉鏈連帽衫，留著淺色短髮。右邊的庫齊留著淺棕色頭髮，戴著眼鏡，身穿深藍色衛衣，頸上掛著掛繩</em></p>
 
 圖像加註文字， 喬治（左）和庫齊（右）均已年滿18歲，終其一生都可以合法購買香煙，但他們許多同班同學卻不能。
 
@@ -668,7 +636,7 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 
 預科生索菲（Sophie）表示，這項法律無疑剝奪了部分個人選擇權，但她補充說：「如果這對NHS有幫助，那絕對值得一試。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8891/live/aa13d1b0-0396-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>謝爾登學院教師兼預科部主任尤金·斯皮爾斯</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8891%2Flive%2Faa13d1b0-0396-11f2-961e-b970dd85c568.jpg.webp&q=75"></div><p align="center"><em>謝爾登學院教師兼預科部主任尤金·斯皮爾斯</em></p>
 
 圖像加註文字， 謝爾登學院教師兼預科部主任尤金·斯皮爾斯
 
@@ -716,7 +684,7 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 
 是次再有旗下地產子公司被宣告破產，亦意味該房地產巨頭帝國漸走向瓦解。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f546/live/0058bb90-05a3-11f2-9a30-6bb29e47c979.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年8月13日，位於中國江蘇省南京市的一處中國恆大房地產開發項目。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff546%2Flive%2F0058bb90-05a3-11f2-9a30-6bb29e47c979.jpg.webp&q=75"></div><p align="center"><em>2025年8月13日，位於中國江蘇省南京市的一處中國恆大房地產開發項目。</em></p>
 
 圖像加註文字， 恆大迅猛擴張的帝國大多建立在龐大借債之上，但這一態勢在2020年碰上高牆。
 
@@ -728,13 +696,9 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 
 法院同時對恆大集團與恆大地產罰款合共158.2億元人民幣（23.52億美元；749.45億元新台幣）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2469%2Flive%2F852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp&q=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一枚導彈劃過夜空。</em></p>
-
 彭博社（Bloomberg）分析稱，頒令恆大地產清盤的裁決說明，在歷經多年的債務違約、資產遭凍結以及子公司破產後，恆大債權人所能獲得的剩餘資產已寥寥無幾。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/062e/live/67eb03d0-05a3-11f2-9a30-6bb29e47c979.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2017年3月28日星期二，中國恆大集團董事長、億萬富豪許家印出席財報記者會</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F062e%2Flive%2F67eb03d0-05a3-11f2-9a30-6bb29e47c979.jpg.webp&q=75"></div><p align="center"><em>2017年3月28日星期二，中國恆大集團董事長、億萬富豪許家印出席財報記者會</em></p>
 
 圖像加註文字， 許家印的恆大商業帝國不僅涉足房地產，還延伸至電動汽車以及食品和飲料行業。
 
@@ -748,7 +712,7 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 
 恆大因無法獲得資金償還債務，2021年底開始出現債務違約。 根據恆大集團公布的年報 ，截至2022年底，集團總負債高達2.4萬億元人民幣（3600億美元；11.83兆元新台幣）。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8b57/live/fce71470-05a2-11f2-9a30-6bb29e47c979.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2023年11月2日，位於中國江蘇省蘇州市的中國恆大集團「濱江禦府」（Riverside Palace）建案，現場可見正在興建中的住宅大樓。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8b57%2Flive%2Ffce71470-05a2-11f2-9a30-6bb29e47c979.jpg.webp&q=75"></div><p align="center"><em>2023年11月2日，位於中國江蘇省蘇州市的中國恆大集團「濱江禦府」（Riverside Palace）建案，現場可見正在興建中的住宅大樓。</em></p>
 
 圖像加註文字， 恆大清算人曾提到，恆大體系公司倒閉時，集團在中國280座城市有約1,300個在建項目。
 
@@ -789,10 +753,6 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 「我無法想像自己不能唱歌的日子，」她說。
 
 「我曾經擔心自己無法再說話或唱歌。但我獲得了第二次機會，對此我永遠心存感激。」
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一枚導彈劃過夜空。</em></p>
 
 「我以為一切到此為止，但我獲得了第二次機會。」
 
@@ -890,10 +850,6 @@ Rockstar Games將布比·艾克描述為「罪惡都市（Vice City）的本土�
 
 理查森表示，他參與了「與身體表演相關的程序、動作捕捉準備工作」以及其他掃描和錄製工作。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一枚導彈劃過夜空。</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
 他聲稱，與他本人「相對應的」身體特徵「被融入或複製到了布比·艾克這一角色及部分相關宣傳圖像中」，且旁人也曾評論過這種相似之處。
@@ -926,7 +882,7 @@ BBC新聞已聯繫Take-Two Interactive尋求進一步回應。
 
 我們的大腦和腸道之間有著深刻的連結——那麼，正確的食物能否促進我們的心理健康呢？
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/82f0/live/cd032b00-0448-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一位女士在粉紅色和黃色的背景前吃著一碗酸奶，周圍擺放著藍莓、發酵食品罐、全麥麵包和糙米。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F82f0%2Flive%2Fcd032b00-0448-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>一位女士在粉紅色和黃色的背景前吃著一碗酸奶，周圍擺放著藍莓、發酵食品罐、全麥麵包和糙米。</em></p>
 
 圖像加註文字， 研究人員正揭開消化食物的腸道與大腦之間的深層連結。
 
@@ -942,13 +898,9 @@ BBC新聞已聯繫Take-Two Interactive尋求進一步回應。
 
 諸如「直覺（gut feeling，直譯為『腸胃感覺』）」之類的短語，顯示我們長久以來一直潛意識地知道腸道與大腦息息相關。但這種影響究竟有多深？所謂的「精神益生菌（psychobiotic）」飲食真的能透過食物改善我們的心理健康嗎？如果可以，我們又該吃些什麼？
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6d34/live/577f2220-0449-11f2-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一位金髮女子看著冰箱，裡面裝滿了色彩鮮豔的蔬菜，包括胡蘿蔔和綠花椰菜。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6d34%2Flive%2F577f2220-0449-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>一位金髮女子看著冰箱，裡面裝滿了色彩鮮豔的蔬菜，包括胡蘿蔔和綠花椰菜。</em></p>
 
 圖像加註文字， 富含膳食纖維的食物有助於緩解壓力嗎？
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一枚導彈劃過夜空。</em></p>
 
 如果你曾懷疑「好細菌」的重要性，人類母乳含有嬰兒無法消化但可滋養某些細菌物種的物質。
 
@@ -970,7 +922,7 @@ BBC新聞已聯繫Take-Two Interactive尋求進一步回應。
 
 此外，儘管仍是早期階段，倫敦國王學院（King's College London）的科學家兼前廚師艾米莉·利明博士（Dr Emily Leeming）建議考慮將以下食物加入你的「提升心情購物清單」：
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2a5b/live/a42c0a20-0449-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一個有著金色長髮的小女孩坐在桌旁吃西瓜，桌旁還有其他孩子，他們都拿著不同顏色的塑膠水杯。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2a5b%2Flive%2Fa42c0a20-0449-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>一個有著金色長髮的小女孩坐在桌旁吃西瓜，桌旁還有其他孩子，他們都拿著不同顏色的塑膠水杯。</em></p>
 
 圖像加註文字， 顏色鮮豔的食物可能富含多酚。
 
@@ -980,7 +932,7 @@ BBC新聞已聯繫Take-Two Interactive尋求進一步回應。
 
 她告訴BBC：「它們有點像纖維，滋養我們的腸道微生物，這些微生物隨後可以製造分子，不但有助守護腸道健康，也會遊走我們全身，遠及大腦。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9d4e/live/b42230d0-0449-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>廚房的木板上擺放著各種發酵蔬菜罐，如酸菜、青豆、甜菜、小黃瓜和泡菜。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9d4e%2Flive%2Fb42230d0-0449-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>廚房的木板上擺放著各種發酵蔬菜罐，如酸菜、青豆、甜菜、小黃瓜和泡菜。</em></p>
 
 圖像加註文字， 食用發酵食品可能會將新的有益微生物引入我們的腸道。
 
@@ -992,7 +944,7 @@ BBC新聞已聯繫Take-Two Interactive尋求進一步回應。
 
 利明表示，儘管該項試驗並未測量情緒變化，但「對部分人而言，發炎反應——尤其是在抑鬱症患者身上——可能是我們希望緩解的問題之一。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6464/live/d7c36fe0-0449-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一張特寫照片顯示，一個模糊的人拿著一塊塗有白色醬料的棕色籽麵包。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6464%2Flive%2Fd7c36fe0-0449-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一張特寫照片顯示，一個模糊的人拿著一塊塗有白色醬料的棕色籽麵包。</em></p>
 
 圖像加註文字， 吃全麥麵包有用嗎？
 
@@ -1033,10 +985,6 @@ BBC新聞已聯繫Take-Two Interactive尋求進一步回應。
 北京星期二發出警告，敦促蒙古尊重中國的立場，並「抵制干涉」。
 
 這名男童於2015年5月出生，公開身份僅以阿勒坦納爾（A. Altannar）為人所知。他出生於美國，來自蒙古一個顯赫家族，是一對雙胞胎男孩的其中一人。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2469%2Flive%2F852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp&q=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一枚導彈劃過夜空。</em></p>
 
 達賴喇嘛2016年訪問蒙古期間，首次認定他為第十世博格多格根活佛，但這項決定直到2023年才公開。
 
@@ -1188,10 +1136,6 @@ BBC中文訪問研究中美關係及拉丁美洲事務專家，梳理中古兩�
 
 古巴距離美國佛羅里達州海岸僅約145公里，美國南方司令部（SOUTHCOM）、中央司令部（CENTCOM）及特種作戰司令部（SOCOM）總部均設於佛州。美國國務院在今年7月曾 發表報告 稱，中國「積極運作」古巴島上其中三個情報設施，又 引述報導 指中國及俄羅斯駐當地的情報人員倍增。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一枚導彈劃過夜空。</em></p>
-
 美國華府智庫「戰略與國際研究中心」（CSIS）美洲項目研究員亨利·齊默（Henry Ziemer）則指出，中國是古巴重要的貿易夥伴及外國投資來源，尤其在港口、電訊及能源領域。
 
 他表示，古巴對中國的重要性，遠不及中國對古巴的重要性，北京有意維持古巴作為其意識形態盟友的地位，亦可能希望保留古巴作為中國在西半球的情報據點。
@@ -1294,10 +1238,6 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 特朗普最新發言強調，中國原本準備大幅增加對美國農產品的採購，卻因為這項「充滿敵意」的立法而猶豫。這種說法把焦點從國家安全拉回經濟與農民利益。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一枚導彈劃過夜空。</em></p>
-
 許多評論認為，特朗普選擇「不簽也不否決」，既避開與國會正面衝突，又向北京釋出「這不是我的主張」的訊號。
 
 據此，新加坡南洋理工大學副教授駱明輝（Dylan Loh）向BBC中文指出，北京的警告與反制威脅「在一定程度上產生了影響」，但更強的驅動力是「保護更廣泛的美中關係，並讓它維持在更可預測、較正常的軌道上」。
@@ -1382,10 +1322,6 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 中國又表示，將「堅決採取措施予以反制」，維護自身利益。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一枚導彈劃過夜空。</em></p>
-
 特朗普星期日在其「真相社交」（TRUTH Social）帖文中，形容這項法案對中國「充滿敵意和侮辱性」。
 
 他認為，法案將促使中國加快發展自身的晶片製造能力，損害美國利益，並對美國工人造成傷害。
@@ -1445,10 +1381,6 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 國會通過的法案包括三項立法，分別針對先進AI晶片、半導體製造設備及晶片流向監控。
 
 美國總統特朗普尚未表明會否簽署這項法案。BBC新聞網已就特朗普的簽署計劃聯絡白宮。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一枚導彈劃過夜空。</em></p>
 
 《AI監管法案》（AI Overwatch Act）旨在限制向中國等受關注國家出口先進AI晶片，包括輝達（Nvidia；英偉達）Blackwell級別的晶片，並加強國會對相關出口許可決定的監督。
 
@@ -1515,10 +1447,6 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 在外界特別關切的台灣問題上，中方通報稱，習近平闡述了中方立場，而特朗普表示美國對台政策不變，「不支持台灣地區領導人的想法和舉動」。截至發稿，美方未有明確交代有關台灣問題的闡述。
 
 香港大學學者黃裕舜（Brian Wong）向BBC中文表示，特朗普在這次會晤中很可能重申了一些他相信能夠安撫習近平的說法，包括在台灣問題上的表態，以及強調自己與習近平的私人友誼。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一枚導彈劃過夜空。</em></p>
 
 不過，他認為這次會晤並未對美中關係帶來實質轉變。「兩國之間存在結構性競爭，而這種競爭在短期內不太可能得到妥善管控，也不太可能消失。」
 
@@ -1603,10 +1531,6 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 根據哈佛大學肯尼迪學院貝爾弗科學與國際事務中心（Belfer Center for Science and International Affairs）的「俄羅斯事務」（Russia Matters）項目數據，2026年1月至12月初，俄羅斯佔領了2444平方公里的土地，不及2025年的一半。其中大部分是田野、荒廢的村莊及廢墟。
 
 與此同時，烏克蘭收復了1921平方公里的土地。而在今年秋季，烏克蘭收復的領土面積更超過俄羅斯佔領的面積。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一枚導彈劃過夜空。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ffa32%2Flive%2F52017240-ff02-11f1-9fa6-cf13276c3d88.jpg.webp&q=75"></div><p align="center"><em>一名烏克蘭士兵在克拉馬托爾斯克的廢墟中巡邏。該市是頓涅茨克州仍由烏克蘭控制的最後兩座主要城市之一（29/11/2026）</em></p>
 
@@ -1738,10 +1662,6 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 集團聘請他，原本是希望在中國等主要市場需求下滑之際，提振旗下奢侈品品牌的銷售。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一枚導彈劃過夜空。</em></p>
-
 危機傳訊策略顧問林楚佩（Cho Pei Lin）指出，德梅奧的言論「令人質疑」Gucci 與最忠實顧客之間的關係是否真誠。
 
 她表示，這次事件「尤其具有破壞性」，因為奢侈品牌的成功往往建基於向顧客——以及夢想擁有 Gucci 產品的人——出售對美好生活的憧憬、獨特性，以及情感連繫。
@@ -1826,7 +1746,7 @@ BBC 已就事件聯絡 Lululemon要求置評。
 
 藝術史學家帶你欣賞今年最引人注目的攝影作品，探索它們如何與昔日經典傑作遙相呼應。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d1a7/live/831039b0-fef4-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一男一女坐在海灘上的太陽傘下，望著海灘水面。遠處，巨大的濃煙瀰漫天際。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd1a7%2Flive%2F831039b0-fef4-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一男一女坐在海灘上的太陽傘下，望著海灘水面。遠處，巨大的濃煙瀰漫天際。</em></p>
 
 圖像來源， Maximilien Lamy/Getty Images
 
@@ -1840,7 +1760,7 @@ BBC 已就事件聯絡 Lululemon要求置評。
 
 這類作品描繪了人們把災禍當作娛樂消遣的情景。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a40b/live/9485e820-045d-11f2-b858-7d969661e661.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>三名男子抬著一副擔架橫越田徑跑道，擔架上躺著一名機器人參賽者。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa40b%2Flive%2F9485e820-045d-11f2-b858-7d969661e661.jpg.webp&q=75"></div><p align="center"><em>三名男子抬著一副擔架橫越田徑跑道，擔架上躺著一名機器人參賽者。</em></p>
 
 圖像來源， Achmad Ibrahim/AP Photos
 
@@ -1848,15 +1768,11 @@ BBC 已就事件聯絡 Lululemon要求置評。
 
 8月23日，三名身穿紅色背心的男子抬走一台剛參加完1,500米賽跑的機械人。這一幕彷彿帶有預示未來的意味，令人思考人類與人形機械人的關係將走向何方。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一枚導彈劃過夜空。</em></p>
-
 人類像處理醫療緊急情況般對待機器的畫面，令人聯想到維多利亞時代人們對描繪「兒童照顧玩偶」的畫作深感著迷，例如威廉·鮑威爾·弗里思（William Powell Frith）於1885年創作的 《生病的玩偶》（The Sick Doll） 。
 
 然而，過去看似天真無邪、展現童年趣味的畫面，如今卻多了一層令人不安的意味。它隱隱預示着一種詭異的未來：人類或許有一天需要反過來照料自己創造並釋放到世界上的人形機器。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d7c0/live/0998fda0-fef5-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名潛水員在水下洞穴清澈見底的水中穿梭，周圍環繞著數量驚人的石筍與鐘乳石，宛如幽靈般的石柱。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd7c0%2Flive%2F0998fda0-fef5-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一名潛水員在水下洞穴清澈見底的水中穿梭，周圍環繞著數量驚人的石筍與鐘乳石，宛如幽靈般的石柱。</em></p>
 
 圖像來源， Alvaro Herrero
 
@@ -1868,7 +1784,7 @@ BBC 已就事件聯絡 Lululemon要求置評。
 
 唐吉在畫中描繪的異世界荒涼卻細節豐富，其鮮明的地形輪廓既熟悉又陌生。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f346/live/55ceb9d0-fef5-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff346%2Flive%2F55ceb9d0-fef5-11f1-857b-116d6e26972c.jpg.webp&q=75"></div>
 
 每天，我們都為前所未見的科技創新感到驚嘆。
 
@@ -1878,7 +1794,7 @@ BBC 已就事件聯絡 Lululemon要求置評。
 
 數百年來，藝術家一直記錄人們對天體完美排列所產生的永恆驚嘆，其中包括玻璃工藝大師兼畫家安托萬·卡農（Antoine Caron）於1570年創作的 《亞略巴古的狄奧尼修斯使異教哲學家歸信》（Dionysius the Areopagite Converting the Pagan Philosophers） 。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8645/live/80250b30-fef5-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年8月1日，英國倫敦東部哈克尼區的哈克尼沼澤地，從高處俯瞰，可見一座塵土飛揚的褐色板球場；場地中央有一道道色澤深淺不一、格外翠綠的條紋——那是交替使用的板球道</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8645%2Flive%2F80250b30-fef5-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>2026年8月1日，英國倫敦東部哈克尼區的哈克尼沼澤地，從高處俯瞰，可見一座塵土飛揚的褐色板球場；場地中央有一道道色澤深淺不一、格外翠綠的條紋——那是交替使用的板球道</em></p>
 
 今年8月，一張由無人機在倫敦東部哈克尼沼澤地（Hackney Marshes）上空拍攝的板球比賽照片，彷彿把球場和球員像素化，變成幾何抽象圖案。
 
@@ -1888,7 +1804,7 @@ BBC 已就事件聯絡 Lululemon要求置評。
 
 她於1902年出版的開創性著作《色彩問題》（Colour Problems），早已預示了後來更廣為人知的畫家，例如皮特·蒙德里安（Piet Mondrian）和瓦西里·康丁斯基（Wassily Kandinsky）的抽象畫作。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b8d1/live/0d5f8610-fef6-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名赤裸上身的男子正頭下腳上地潛入水中，目前僅有頭頂沒入水面。他的雙臂以誇張的姿態伸向身體兩側及後方，而非率先入水。他穿著長褲，整個人幾乎呈完全垂直的狀態。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb8d1%2Flive%2F0d5f8610-fef6-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>一名赤裸上身的男子正頭下腳上地潛入水中，目前僅有頭頂沒入水面。他的雙臂以誇張的姿態伸向身體兩側及後方，而非率先入水。他穿著長褲，整個人幾乎呈完全垂直的狀態。</em></p>
 
 圖像來源， Hussein Faleh/Getty Images
 
@@ -1896,7 +1812,7 @@ BBC 已就事件聯絡 Lululemon要求置評。
 
 他的頭頂剛好沒入水面，潛入水中的動作充滿詩意，令人聯想到今年7月逝世的英國藝術家大衛·霍克尼（David Hockney）筆下那些 永恆定格的身體姿態 。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/fa34/live/75eb7480-ff8e-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年1月5日，美國紐約曼哈頓，委內瑞拉總統尼古拉斯·馬杜羅（Nicolás Maduro）與其妻西莉亞·弗洛雷斯（Cilia Flores）身穿卡其色制服，戴著手銬。他們由三名美國緝毒局（DEA）探員押送；其中兩人身穿軍用迷彩服，另一人則穿著黑色便裝防風外套。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ffa34%2Flive%2F75eb7480-ff8e-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>2026年1月5日，美國紐約曼哈頓，委內瑞拉總統尼古拉斯·馬杜羅（Nicolás Maduro）與其妻西莉亞·弗洛雷斯（Cilia Flores）身穿卡其色制服，戴著手銬。他們由三名美國緝毒局（DEA）探員押送；其中兩人身穿軍用迷彩服，另一人則穿著黑色便裝防風外套。</em></p>
 
 圖像來源， XNY/ Star Max/ Getty Images
 
@@ -1906,7 +1822,7 @@ BBC 已就事件聯絡 Lululemon要求置評。
 
 從洛可可藝術大師提也波洛（Tiepolo）想像芝諾比婭女王（Queen Zenobia）被俘的情景，到維多利亞時代畫家查爾斯·伊斯特萊克（Charles Eastlake）描繪 拿破崙成為囚犯 ，身處停泊在普利茅斯灣（Plymouth Sound）的英國軍艦「柏勒羅豐號」（HMS Bellerophon）上的畫面，都是例子。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1989/live/a01e69f0-ff8f-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>眾多舞者身著樣式相同的傳統服飾進行表演，色調以紅色與橙色為主。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1989%2Flive%2Fa01e69f0-ff8f-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>眾多舞者身著樣式相同的傳統服飾進行表演，色調以紅色與橙色為主。</em></p>
 
 圖像來源， Hafiz Ahmed/ ZUMA Press/ Alamy
 
@@ -1918,7 +1834,7 @@ BBC 已就事件聯絡 Lululemon要求置評。
 
 蒙德里安於1944年逝世時，畫架上仍留着一幅未完成的作品 《勝利之舞》（Victory Boogie Woogie） 。這幅畫作，正是他向音樂那種昇華消融的力量致敬之作。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1fe6/live/da6eb290-ff8f-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年1月5日，烏克蘭頓涅茨克地區，一名身穿迷彩服的男子將一架大型無人機高舉過頭，準備將其發射升空。這架無人機重量輕盈，外型呈滑翔機狀，配有三個螺旋槳，且此時螺旋槳已在高速旋轉。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1fe6%2Flive%2Fda6eb290-ff8f-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>2026年1月5日，烏克蘭頓涅茨克地區，一名身穿迷彩服的男子將一架大型無人機高舉過頭，準備將其發射升空。這架無人機重量輕盈，外型呈滑翔機狀，配有三個螺旋槳，且此時螺旋槳已在高速旋轉。</em></p>
 
 圖像來源， Oleg Petrasiuk/ Ukraine's 24th Mechanised Brigade/ Reuters
 
@@ -1928,7 +1844,7 @@ BBC 已就事件聯絡 Lululemon要求置評。
 
 這個看似高聳入雲的身影，令人聯想到戈雅（Goya；哥雅）畫作 《巨人》（El Coloso，The Colossus） 中令人畏懼的巨人形象。這幅畫常被解讀為西班牙獨立戰爭（Peninsular War；半島戰爭）的寓言。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/038b/live/9bf2cc30-ff90-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年2月19日，英格蘭諾福克郡艾爾舍姆，安德魯·蒙巴頓-溫莎（Andrew Mountbatten-Windsor）坐在車內後座，神情顯得相當震驚；前座則坐著另外兩名男子。這兩名男子神情嚴肅，身穿深色衣物；這位昔日的王子直視前方，一道紅光映照在他的右眼上。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F038b%2Flive%2F9bf2cc30-ff90-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>2026年2月19日，英格蘭諾福克郡艾爾舍姆，安德魯·蒙巴頓-溫莎（Andrew Mountbatten-Windsor）坐在車內後座，神情顯得相當震驚；前座則坐著另外兩名男子。這兩名男子神情嚴肅，身穿深色衣物；這位昔日的王子直視前方，一道紅光映照在他的右眼上。</em></p>
 
 攝影師菲爾·諾布爾（Phil Noble）今年2月拍攝了一張照片，記錄安德魯·蒙巴頓-溫莎（Andrew Mountbatten-Windsor）被捕後，乘車離開諾福克（Norfolk）艾爾舍姆（Aylsham）警署的情景。這張照片迅速為人們留下深刻印象。
 
@@ -1938,7 +1854,7 @@ BBC 已就事件聯絡 Lululemon要求置評。
 
 不過，這個表情倒與查爾斯·貝爾爵士（Sir Charles Bell）在1806年出版、極具影響力的著作 《繪畫中的表情解剖論》（Essays on the Anatomy of Expression in Painting） 中，描繪極度恐懼的教科書式插圖頗為相似。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a634/live/fa8500b0-ff90-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一隻黑灰色的猴子背對著一面灰牆，神情若有所思地凝視著一隻紅毛猩猩玩偶。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa634%2Flive%2Ffa8500b0-ff90-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一隻黑灰色的猴子背對著一面灰牆，神情若有所思地凝視著一隻紅毛猩猩玩偶。</em></p>
 
 圖像來源， Kim Kyung-Hoon/ Reuters
 
@@ -1952,7 +1868,7 @@ BBC 已就事件聯絡 Lululemon要求置評。
 
 令人難過的是， 「Punch」於12月初死亡 。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3ca8/live/6ed89880-ff93-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一隻貓透過卡車那泛著玫瑰色澤的車窗向外凝視；車上載著靠墊與寢具，並用繩索牢牢固定住。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3ca8%2Flive%2F6ed89880-ff93-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一隻貓透過卡車那泛著玫瑰色澤的車窗向外凝視；車上載著靠墊與寢具，並用繩索牢牢固定住。</em></p>
 
 圖像來源， Orhan Qereman/ Reuters
 
@@ -1964,7 +1880,7 @@ BBC 已就事件聯絡 Lululemon要求置評。
 
 這幅影像令人聯想到17世紀荷蘭繪畫大師赫里特·道（Gerard Dou）於1657年創作的 《窗台上的貓》（Cat on a Ledge） 。畫中，他以錯視畫法（trompe l'oeil）營造逼真的空間邊界，描繪自己那隻充滿戒備、隨時準備撲出的寵物貓。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8e56/live/d2c81780-ff93-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一道鮮明的彩虹橫越海景，背景是巨大的懸崖。畫面中可見兩艘帆船，其中一艘正朝著彩虹直駛而去。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8e56%2Flive%2Fd2c81780-ff93-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一道鮮明的彩虹橫越海景，背景是巨大的懸崖。畫面中可見兩艘帆船，其中一艘正朝著彩虹直駛而去。</em></p>
 
 圖像來源， David Gray/ Getty Images
 
@@ -1974,7 +1890,7 @@ BBC 已就事件聯絡 Lululemon要求置評。
 
 這種與虛幻光彩近距離接觸的景象，令人聯想到現實主義畫家尼古拉·尼卡諾羅維奇·杜博夫斯科伊（Nikolay Nikanorovich Dubovskoy）於1892年創作的 一幅畫作 。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c0a/live/1a2856d0-ff94-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>從月球望去，地球呈現為一道明亮的白色新月，懸浮在灰色的月球表面之上。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5c0a%2Flive%2F1a2856d0-ff94-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>從月球望去，地球呈現為一道明亮的白色新月，懸浮在灰色的月球表面之上。</em></p>
 
 一幅影像捕捉了脆弱卻充滿生機的地球，緩緩沉入荒涼月球灰白色的地表後方。
 
@@ -1984,7 +1900,7 @@ BBC 已就事件聯絡 Lululemon要求置評。
 
 自從荷蘭畫家希羅尼穆斯·波希（Hieronymus Bosch）在 《人間樂園》（The Garden of Earthly Delights） 三聯畫的外部畫作上，將創世過程中的地球描繪成一顆漂浮於虛空的單色球體以來，地球似乎從未顯得如此脆弱。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1dc9/live/4165d2a0-ff98-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>塵土飛揚、殘破不堪且荒廢的建築物，環繞著一座翠綠的足球場，場上正進行著一場比賽。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1dc9%2Flive%2F4165d2a0-ff98-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>塵土飛揚、殘破不堪且荒廢的建築物，環繞著一座翠綠的足球場，場上正進行著一場比賽。</em></p>
 
 圖像來源， Mahmoud Issa/ Reuters
 
@@ -2004,7 +1920,7 @@ BBC 已就事件聯絡 Lululemon要求置評。
 
 醫生譚秦東離世引起中國社會廣泛關注，不少人感到婉惜，網民亦湧入曾涉事的鴻茅藥酒的電商平台評論區留言，當年警方跨省抓捕一事再次被重新討論。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c916/live/bff7f010-0418-11f2-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>譚秦東獲釋後在一處車站等候返家（胡定峰提供；4/2018）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc916%2Flive%2Fbff7f010-0418-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>譚秦東獲釋後在一處車站等候返家（胡定峰提供；4/2018）</em></p>
 
 圖像加註文字， 取保候審走出看守所後，譚秦東說自己一度被嚇得快要小便失禁。當時此事再次引發了對濫用警權的爭議。
 
@@ -2016,7 +1932,7 @@ BBC 已就事件聯絡 Lululemon要求置評。
 
 鴻茅藥酒的網站於譚秦東離世後疑被入侵， 以四種語言指控 鴻茅藥酒及內蒙凉城公安，「一個醫生被你們合伙毀掉」。 據中國媒體報導 ，鴻茅多個線上商店曾把產品短暫下架。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1c65/live/49bef370-0437-11f2-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>譚秦東妻子劉璇在微博發帖截屏（29/12/2026)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1c65%2Flive%2F49bef370-0437-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>譚秦東妻子劉璇在微博發帖截屏（29/12/2026)</em></p>
 
 圖像來源， Weibo/Dr Tan Qindong
 
@@ -2027,10 +1943,6 @@ BBC 已就事件聯絡 Lululemon要求置評。
 到了2015年，他辭職創業， 開辦了醫藥科技公司 。
 
 2017年12月，他在網絡上發表的一篇文章，改變了他的人生。這篇題為《中國神酒「鴻毛藥酒」，來自天堂的毒藥》的文章，導致他在2018年1月被內蒙警方跨省抓捕，以「損害商品聲譽罪」為名刑事拘留，隨後檢察機關批准對其逮捕。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一枚導彈劃過夜空。</em></p>
 
 文章指稱，經常出現在電視廣告中的「鴻茅藥酒」（文中以「鴻毛」指稱），存在廣告誇大其詞等問題，稱「中國神酒，只要每天一瓶，離天堂更近一點」，並呼籲有高血壓、糖尿病的老年人注意不能飲酒。
 
@@ -2054,7 +1966,7 @@ BBC 已就事件聯絡 Lululemon要求置評。
 
 劉璇稱，譚秦東的自媒體帳號會由其助播接替直播，而直播收入是家庭目前重要的經濟來源。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c536/live/abe44cb0-042a-11f2-83aa-1be806eb3ef7.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>微博上不少中國網民留言表達對譚秦東的離世感到婉惜</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc536%2Flive%2Fabe44cb0-042a-11f2-83aa-1be806eb3ef7.png.webp&q=75"></div><p align="center"><em>微博上不少中國網民留言表達對譚秦東的離世感到婉惜</em></p>
 
 在譚秦東離世後，短短兩天內，不少人再次談論當年的「鴻茅藥酒事件」。 據一些中國媒體報導 ，鴻茅藥酒在多個電商平台的帳號遭到網民湧入評論區留言，鴻茅亦曾把產品短暫下架。
 
@@ -2066,7 +1978,7 @@ BBC 已就事件聯絡 Lululemon要求置評。
 
 「人們悼念譚秦東，也是在感慨自身命運的脆弱」，他寫道，「真正令人恐懼的，不是違法之後受到懲罰，而是一個人無法判斷，自己原本以為正常、合法的行為，究竟會給自己帶來怎樣的後果。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/74bf/live/15997a20-0419-11f2-a84e-25f0ef83c790.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>從一面放大鏡查看內蒙古鴻茅藥酒官網上的產品圖片（資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F74bf%2Flive%2F15997a20-0419-11f2-a84e-25f0ef83c790.jpg.webp&q=75"></div><p align="center"><em>從一面放大鏡查看內蒙古鴻茅藥酒官網上的產品圖片（資料圖片）</em></p>
 
 圖像加註文字， 產自內蒙古涼城縣鴻茅鎮的鴻茅藥酒號稱「包治百病」，成為當時事件的導火索。
 
@@ -2086,9 +1998,9 @@ BBC 已就事件聯絡 Lululemon要求置評。
 
 BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會不會比任何人預想的還要更快到來？
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6fb2/live/287d2020-fe00-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一張合成影像，顯示一個地球儀位於層架邊緣</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6fb2%2Flive%2F287d2020-fe00-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一張合成影像，顯示一個地球儀位於層架邊緣</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ca1b/live/724a19b0-fe00-11f1-83aa-1be806eb3ef7.png.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fca1b%2Flive%2F724a19b0-fe00-11f1-83aa-1be806eb3ef7.png.webp&q=75"></div>
 
 過去60年我為BBC報導國際事務，如果說，這個經歷教會了我一件最重要的事，那就是不要以為明天必然會和昨天一樣。世界可能在毫無預警的情況下徹底改變。
 
@@ -2106,15 +2018,11 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 記者會由東德電視台現場直播，消息迅速傳遍東西德。當有人問他，民眾何時可以開始申請前往西德時，他翻查手上的文件，隨即脫口而出：「Unverzüglich」——「立即」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一枚導彈劃過夜空。</em></p>
-
 不久後，數以千計東德居民開始湧向邊境檢查站。
 
 沙波斯基那場措辭失當的宣布發表後短短數小時，柏林圍牆便不再是東西德之間的屏障。人們爬上圍牆，在牆頂跳舞慶祝。到了翌晚，我也成為他們的一員。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/669f/live/c0bfeff0-fe02-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>1989年11月9日，德國年輕人拿著鐵鎚與鑿子，敲打其中一段柏林圍牆。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F669f%2Flive%2Fc0bfeff0-fe02-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>1989年11月9日，德國年輕人拿著鐵鎚與鑿子，敲打其中一段柏林圍牆。</em></p>
 
 圖像加註文字， 柏林圍牆的倒塌讓許多人感到意外。
 
@@ -2162,7 +2070,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 按照薄熙來當年對我所說的話，這正是中國領導層缺乏安全感的原因。他們既擔心基層民眾的抗議，也對最高權力層內部的反對勢力感到不安。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p07bxm5f.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 一場學生運動，為何以武力鎮壓結尾？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp07bxm5f.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 一場學生運動，為何以武力鎮壓結尾？</em></p>
 
 1989年5月的天安門示威令中國陷入長達數星期的癱瘓。中國領導人鄧小平直到派遣軍隊在6月4日進行屠殺後，才重新掌握局勢。（如今，親中宣傳人士經常聲稱，這場屠殺是西方媒體捏造的。事實並非如此：那個可怕的晚上， 我就在天安門廣場和長安街 ，親眼目睹數十人在我面前被殺。）
 
@@ -2170,7 +2078,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 試想，如果普里戈津的部隊當時繼續向莫斯科進發，結果又會如何？
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/fafb/live/1d22a4d0-fe04-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄羅斯總統普京與中國國家主席習近平於2026年11月在亞太經濟合作會議（APEC）峰會上。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ffafb%2Flive%2F1d22a4d0-fe04-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>俄羅斯總統普京與中國國家主席習近平於2026年11月在亞太經濟合作會議（APEC）峰會上。</em></p>
 
 圖像加註文字， 普京與習近平皆未指定接班人。
 
@@ -2235,10 +2143,6 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，未來十年內，AI「可能殺死全人類」的機率超過10%。
 
 本月較早時候，微軟總裁布拉德·史密斯（Brad Smith）警告，如果不採取措施防範AI帶來的安全風險，可能會發生「真正的災難」。他說：「如果我們採取的措施仍然不足，恐怕留給我們的時間已經不多了。」
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一枚導彈劃過夜空。</em></p>
 
 此外，俄羅斯全面入侵烏克蘭至今已近五年，一些學者也指出，核戰爭的威脅仍然存在。今年5月，俄羅斯舉行了一系列核軍事演習，包括試射導彈。
 
@@ -2424,10 +2328,6 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 不過，相關規定多年來未有嚴格執行。2018年有內地媒體 報導 ，當時記者假裝無證司機向網約車平台客服查詢登記流程，獲告知沒有證件也可以在平台接單，甚至有客服提醒司機避開機場、車站等有交通人員執法的地方。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一枚導彈劃過夜空。</em></p>
-
 近年隨着就業市場變化，網約車行業及司機數量持續增加，市場供需失衡的問題亦逐漸浮現。大眾交通董事長楊國平2025年提交的人大建議中提到，上海網約車車輛運輸證達8.9萬張，但每日均實際營運車輛約11.3萬輛，相差約2.4萬輛。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F21db%2Flive%2F990e7180-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>2026年10月11日，在中國上海的一處地鐵站內，乘客經過「滴滴豪華車」（DiDi Premier）的宣傳廣告。</em></p>
@@ -2570,10 +2470,6 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 數十個機構都受到波及，包括政府部門、公營機構、金融保險、大專院校、醫院、航空公司、網購平台、生活百貨等一一失守，涵蓋各個範疇。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一枚導彈劃過夜空。</em></p>
-
 香港創新科技及工業局局長孫東上月在記者會上表示，「全球網絡安全形勢急劇惡化，」而香港與全球一樣，正遭受到前所未有的瘋狂網絡攻擊，並形容這波網絡攻擊「來勢洶洶」。
 
 當中，人工智能（AI）正大幅降低攻擊的門檻。
@@ -2668,10 +2564,6 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 河南洛陽，有15名機關幹部「臥底」送餐，排查食品安全隱患，同時聽取外賣員的訴求。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一枚導彈劃過夜空。</em></p>
-
 浙江杭州一名區級街道幹部為了摸清騎手對休息驛站的實際需求，利用業餘時間當了60天外賣騎手。
 
 這些活動的目的各有不同，有的聚焦食品安全，有的關注騎手的工作環境，也有的了解騎手的配送工作流程，包括如何使用充電樁等細節。
@@ -2755,10 +2647,6 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 8月中旬，他到寧夏夜市拜票，有支持者自製以「洋流」為名的應援海報，這後來被轉化成競選主軸，支持者則以「小水滴」自稱。
 
 在激烈的台北選戰中，沈伯洋最終以66萬票、45.69%得票率，敗給蔣萬安的78萬票、53.72%得票率。不過，這已是民進黨自1998年陳水扁競逐連任失利以來，在台北市長選舉中的最佳成績。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一枚導彈劃過夜空。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pqhx4z.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 觀看：台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？</em></p>
 
@@ -2926,10 +2814,6 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 多項研究發現，一個人感受到的社會連結是預測整體壽命的重要指標，其重要性與運動習慣和飲食方式不相上下。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一枚導彈劃過夜空。</em></p>
-
 社交生活可能透過多種方式影響健康。身邊有一群親近的人，可以為我們提供人際支援網絡，令照顧子女等日常生活中的實際挑戰變得較容易應付，減少壓力。另一方面，感到被社會排斥，本身也會帶來壓力。
 
 例如，孤獨感會觸發過度活躍的免疫反應，因為身體會以為自己可能受到攻擊，於是作出防禦準備。
@@ -3035,10 +2919,6 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 在英國，最搶手的軟膠玩具需求殷切，導致供應短缺。部分玩具在網上被大幅抬價出售，市場上亦出現冒牌貨。
 
 英國邊境部隊（Border Force）今年已檢獲超過25,000件冒牌軟膠玩具，並警告這些產品可能帶來安全風險。與此同時，英國特許貿易標準協會（Chartered Trading Standards Institute，CTSI）表示，已阻止超過130萬件不安全或「不符合規定」的軟膠玩具進入英國。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一枚導彈劃過夜空。</em></p>
 
 但這些技術簡單的玩具，究竟有甚麼魅力，令孩子、家長以至成年愛好者都如此渴望入手？
 
@@ -3168,10 +3048,6 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 
 「我在 Instagram 看到一個迷因說，塔羅比心理治療便宜，我覺得這幾乎總結了一切，」倫敦大學金匠學院（Goldsmiths, University of London）媒體與傳播講師、塔羅與 AI 研究共同作者瓦娜·戈布洛特博士（Dr Vana Goblot）分析。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一枚導彈劃過夜空。</em></p>
-
 她向BBC解釋，新冠疫情帶來的不穩定，可能是態度轉向這些較非傳統實踐的部分原因。「我們活在非常不確定的時代——真相價值正在侵蝕的時代」。
 
 她說：「有政客公開說謊，經濟不確定與不平等正在加劇。自疫情以來，我注意到更多身心靈活動，不只是塔羅，所有與某種靈性形式相關的事物，都被Z世代接受並擁有。」
@@ -3279,10 +3155,6 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 「我們研究的那隻貓，是由一個當地家庭送到庇護中心的。他們最初把牠當作寵物飼養，後來才發現牠並不是一般的家貓。」
 
 不過，要確認蒂格里諾確實屬於一個科學界此前未知的物種，諾加萊斯－阿斯庫蘭茲必須將牠的 DNA 與其他現存的「虎貓」，以及博物館收藏的骨骼標本進行比較。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一枚導彈劃過夜空。</em></p>
 
 她說：「這些證據足以證明，牠們是不同的物種，擁有另一條獨立的演化分支。」
 
@@ -3415,10 +3287,6 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 圖像加註文字， 「阿提米絲二號」的四名太空人：瑞德·懷斯曼（Reid Wiseman）、維克多·格洛弗（Victor Glover）、克里斯蒂娜·科赫和傑里米·漢森（Jeremy Hansen）。
 
 美國太空總署具有歷史意義的「阿提米絲二號」（Artemis II）任務，將四名太空人送往人類歷來距離地球最遠的地方。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一枚導彈劃過夜空。</em></p>
 
 今年4月，四人乘坐一艘大小相當於小型巴士的太空艙，在為期九天的旅程中飛越月球背面，再返回地球。
 

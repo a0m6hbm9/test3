@@ -316,13 +316,15 @@
 ---
 ### 北部今晚起严寒 南部周末炎热
 
-*2027-01-02 15:25｜福厚*
+*2027-01-02 15:25｜更新：2027-01-02 16:21｜福厚*
 
 1月2日中午和下午，冷空气已影响中部中心区域。从1月2日傍晚和夜间起，北部丘陵及山区趋于转为严寒天气，部分地方出现寒冷。南部天气炎热、干燥，1月份海水入侵风险可能增加。
 
 据国家气象水文预报中心消息，今晚，冷空气将继续增强，影响北部、中部北面以及中部中心其余地区。
 
 具体而言，北部和中部北面地区天气寒冷。预计从1月2日夜间起，北部丘陵及山区将出现严寒，部分地方出现寒冷。广治省至顺化市区域夜间和清晨天气寒冷。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/yqdxlbjwq/2027_01_02/du-bao-thoi-tiet-11-12-ha-noi-ret-muot-them-vai-ngay-truoc-khi-tang-nhiet-1-qozojpg-7387.jpg?w=800&ssl=1&quality=75"></div>
 
 在这股冷空气中，北部地区最低气温普遍为11至14摄氏度，山区有地方低于8摄氏度；中部北面地区普遍为13至16摄氏度；广治省至顺化市区域普遍为17至20摄氏度。河内市无雨，但天气寒冷。
 
@@ -698,64 +700,6 @@ SJC 99.99%纯金戒（1钱、2钱和5钱规格）的买入价和卖出价也均�
 
 
 ---
-### 喜迎2027新年
-
-*2027-01-01 09:49｜更新：2027-01-01 20:57｜小新－黄朝－阮享－顺安*
-
-从12月31日晚上7时30分起，"Tiger Remix 2027—City of Dreams"大型音乐会在阮惠步行街（胡志明市西贡坊）热烈举行，带来精彩纷呈、活力四射的表演节目。该音乐晚会拉开了市中心区系列迎新年活动的序幕。
-
-"Tiger Remix 2027—City of Dreams"大型音乐会免费开放，迎来数万名市民和国内外游客。活动是全国规模较大的迎新年直播点之一，由越南电视台（VTV）现场直播。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/1-2143.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>"Tiger Remix 2027—City of Dreams"大型音乐会开幕。图：黄朝</em></p>
-
-音乐会结束后，2027年1月1日零时至零时15分，胡志明市在8个地点举行艺术烟花表演。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/2-1634.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>ron-rang-chao-nam-moi-2027</em></p>
-
-﻿The Flob乐队演出。图：黄朝
-
-2026年12月31日和2027年1月1日两晚，胡志明市人委会办事处、Rex酒店和市立大戏院临街门面举行艺术灯光和3D图像投影表演。市中心区多条街道也装饰了艺术灯饰，喜迎新年。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/3-3724.jpg?w=800&ssl=1&quality=75"></div>
-
-众多观众兴致勃勃地欣赏“Tiger Remix 2027 - City of Dreams” 大型音乐会。图：黄朝
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/4-1410.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>4.ron-rang-chao-nam-moi-2027</em></p>
-
-﻿民众聚集在胡志明市人委会办事处前游玩。图：黄朝
-
-同在12月31日晚上，在辞别2026年、迎接2027年之际，胡志明市美术协会举行第22届"仁爱"展览，展出223位作者的278幅绘画及陶瓷作品。售画所得将用于帮助年长、患病和贫困的会员，作为新春时节一份有意义的礼物。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/5-2795.jpg?w=800&ssl=1&quality=75"></div>
-
-﻿第22届“仁爱”展览。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/6-6523.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6.weron-rang-chao-nam-moi-2027bp</em></p>
-
-﻿"Ha Noi Countdown 2027"迎新年庆典于2026年12月31日20时开始。
-
-* 2027年1月1日零时整，河内还剑湖上空绽放五彩缤纷的烟花，标志着新旧年交替进入2027年的时刻。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/7-1550.jpg?w=800&ssl=1&quality=75"></div>
-
-﻿2027年1月1日零时整，还剑湖上空烟花璀璨绽放。图：顺安
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/8-2800.jpg?w=800&ssl=1&quality=75"></div>
-
-﻿还剑湖燃放1148枚高空烟花弹和60组低空烟花，持续15分钟。图：顺安
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/9-8400.jpg?w=800&ssl=1&quality=75"></div>
-
-此外，河内还设有4个烟花燃放点，包括西湖、美亭F1赛车场、文馆湖及Mailand Hanoi City都市区，供民众观赏。图：顺安
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/10-4741.jpg?w=800&ssl=1&quality=75"></div>
-
-﻿西湖上空高空与低空烟花交相辉映。
-
-標籤：迎接新年、大型音乐会、Tiger Remix、艺术烟花、灯光艺术、3D图像投影、美术协会、仁爱展览、绘画作品
-
-
----
 ### 华尔街警示哪些因素可能搅乱2027年经济？
 
 *2027-01-02 10:41｜秋姮/《新闻与民族报》*
@@ -812,7 +756,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 据nationalnewswatch.com网站1月1日报道，美国总统唐纳德·特朗普签署行政令，承诺对从加拿大进口的乘用车和汽车零部件征收35%关税。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_02%2Fpotal-my-tang-thue-nhap-khau-o-to-va-phu-tung-tu-canada-len-35-9257871-9507.jpeg&q=75"></div><p align="center"><em>美国纽约街头行驶的汽车。图：新华社/越通社发</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_02/potal-my-tang-thue-nhap-khau-o-to-va-phu-tung-tu-canada-len-35-9257871-9507.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国纽约街头行驶的汽车。图：新华社/越通社发</em></p>
 
 对于符合《美墨加协定》（USMCA）优惠条件的加拿大乘用车及核心汽车零部件，白宫表示，该关税仅适用于其中非美国原产部分的价值。美国最新出台的关税措施进一步加剧了双方原本就存在的贸易争端。此前，美国已对加拿大钢铁和铝产品征收高额关税。作为与美国更广泛贸易谈判的一部分，"枫叶之国"已经和正在在寻求豁免上述关税。
 
@@ -954,7 +898,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 据新华社报道，以色列国防军发言人办公室2日凌晨证实，以国防军与美军针对伊朗境内目标发起联合军事打击。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2027/cqjwqcadl/2026_12_10/2025010223af3d345d964839abda037f45356e60-2025010218551cea28f44edabf4025a4c3e111b7-6723-9642.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>游客在新加坡樟宜机场值机柜台前排队。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_10%2F2025010223af3d345d964839abda037f45356e60-2025010218551cea28f44edabf4025a4c3e111b7-6723-9642.jpg&q=75"></div><p align="center"><em>游客在新加坡樟宜机场值机柜台前排队。</em></p>
 
 新加坡樟宜机场集团网络安全事件致百万护照信息外泄
 
@@ -1006,7 +950,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 胡志明市一名青年因发布虚假信息，捏造有人持凶器袭击民众、企图传播艾滋病，遭警方起诉并羁押。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0103-7901.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市警方起诉并羁押陈黄武，展开调查。市公安厅供图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0103-7901.jpeg&q=75"></div><p align="center"><em>胡志明市警方起诉并羁押陈黄武，展开调查。市公安厅供图</em></p>
 
 1月1日，胡志明市公安厅调查警察机关表示，已对案件作出起诉，并对陈黄武（1998年出生，居住于东兴顺坊）就触犯《刑法》第288条第2款规定的“非法提供计算机网络、电信网络信息”罪作出疑犯起诉并签发暂拘令。
 
@@ -1016,7 +960,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 陈黄武还散布虚假消息，称公安正在追查并拘捕该团伙部分成员，借此“博取点赞”“吸引浏览量”，增加账号互动量和追踪者人数。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0104-1554.jpeg?w=800&ssl=1&quality=30"></div><p align="center"><em>Phap_luat</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0104-1554.jpeg&q=50"></div><p align="center"><em>Phap_luat</em></p>
 
 陈黄武发布的信息引发大量评论和转发。图片：市公安厅供图
 
@@ -1036,7 +980,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 12月31日，永隆省人民法院结束复审庭，驳回全部上诉，维持对被告阮文宝忠（34岁，寓居永隆省三义乡）的初审判决。被告阮文宝忠是一起交通事故的货车司机，该事故导致永隆省一名14岁女生N.N.B.T.死亡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2F9b10888f-bfc4-4cbe-93cf-812500d0bfbb-4774jpg-4467.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_31/9b10888f-bfc4-4cbe-93cf-812500d0bfbb-4774jpg-4467.jpg?w=800&ssl=1&quality=75"></div>
 
 此前，10月15日，永隆省第四区域人民法院在初审庭上，对犯下“违反参加陆路交通规定” 罪名的被告阮文宝忠判处2年6个月有期徒刑。此外，审判委员会宣判被告向受害人家属赔偿逾2亿4600万元。
 
@@ -1066,7 +1010,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 胡志明市公安厅已暂时拘押脸书（Facebook）账号“Tần Nguyễn”持有人阮文秦（1974年出生），以调查其涉嫌非法提供或使用计算机网络、电信网络信息的行为。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0061-4.jpeg&q=75"></div><p align="center"><em>公安对阮文秦进行问话并录取口供。市公安厅供图</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0061-4.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>公安对阮文秦进行问话并录取口供。市公安厅供图</em></p>
 
 12月31日，胡志明市公安厅表示，刑警科正与网络安全科及相关业务单位配合调查，查明居住于胡志明市安庆坊的阮文秦发布损害越南社会主义共和国对外关系信息一事。
 
@@ -1212,41 +1156,41 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 值2027年元旦及农历新年即将来临之际，为弘扬仁爱精神，关怀生活困难的年长画家，胡志明市美术协会于2026年12月31日晚在该会会址（春和坊巴斯德街218A号）举行第22届“仁爱”慈善画展。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_31/1000075647-7742.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>仁爱慈善画展开幕。图：心雨</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_31%2F1000075647-7742.jpg&q=75"></div><p align="center"><em>仁爱慈善画展开幕。图：心雨</em></p>
 
 这是市美术协会每年迎春期间定期举办的慈善活动，旨在动员会员发挥仁爱之心及团结互助精神，通过义卖画作筹集善款，作为关怀家境贫困及患病年长画家的基金，让他们感受到社会的关爱与温暖，共度一个欢乐、温馨的春节。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_31/1000075648-1484.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_31%2F1000075648-1484.jpg&q=75"></div>
 
 仁爱慈善画展开幕。图心雨
 
 本届画展共有139名画家参与，展出210幅作品。其中，华人画家踊跃参展，包括人民艺人张路、90多岁高龄的华人画家金陆，以及华人女画家何丽华、冯锦萍，陈嘉惠，还有年轻华人画家罗汉荣、张家俊等，充分体现华人画家积极参与社区公益活动、发挥仁爱精神的热忱。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_31/1000075641-551.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_31%2F1000075641-551.jpg&q=75"></div>
 
 人民艺人张路《北部乡情》画作。图：心雨
 
 市华人美术俱乐部副主任冯锦萍表示，“仁爱”慈善画展是一项非常有意义的活动，每年华人画家都积极响应，踊跃捐画参展。通过义卖画作筹得的款项，将用于帮助家境困难及患病的年长画家，让他们感受到社会的关怀，充分发挥团结互助、守望相助的精神。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_31/1000075640-7549.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_31%2F1000075640-7549.jpg&q=75"></div>
 
 年轻华人画家张家俊《金欧水乡》画作。图：心雨
 
 画展将持续开放至2027年1月6日，欢迎广大市民及艺术爱好者前往参观，支持慈善活动。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_31/1000075649-9312.jpg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_31%2F1000075649-9312.jpg&q=75"></div>
 
 陆金的《静听泉声》画作。图：心雨
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_31/1000075642-8469.jpg?w=800&ssl=1&quality=35"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_31%2F1000075642-8469.jpg&q=60"></div>
 
 冯锦萍《知秋》画作。图：心雨
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_31/1000075643-9736.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_31%2F1000075643-9736.jpg&q=75"></div>
 
 何丽华《高原早春》画作。图：心雨
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_31/1000075644-729.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_31%2F1000075644-729.jpg&q=75"></div>
 
 罗汉荣《富旺春》画作。图：心雨
 
@@ -1262,21 +1206,21 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 12月30日，市慈善妇女会联合温陵会馆、庆云南院前往林同省大勒市视障人学校，向当地视障人士赠送150份春节礼物，为他们送上新春关怀与温暖。这也是该会今年丁未春节慈善活动的首站。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_30/1000075571-6028.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>温陵会馆理事长洪世真向当地视障人士赠送礼物。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_30%2F1000075571-6028.jpg&q=75"></div><p align="center"><em>温陵会馆理事长洪世真向当地视障人士赠送礼物。</em></p>
 
 市慈善妇女会主席阮氏惠表示，衷心感谢各华人会馆及单位积极响应和热心支持今年的丁未春节慈善活动。其中，穗城会馆捐助5000万元，二府会馆捐助2000万元，温陵会馆捐助5000万元，庆云南院捐助5000万元，永安寺捐助1000万元，可妙坛捐助600万元，观音精舍捐助6000万元。此外，温陵会馆还额外捐赠50份春节礼物。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_30/1000075572-5311.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_30%2F1000075572-5311.jpg&q=75"></div>
 
 市慈善妇女会与庆云南院、温陵会馆到大勒关爱当地视障人士。
 
 各华人单位的热心支持，充分体现了华人社群同舟共济、关怀弱势群体的精神，让偏远地区的贫困人士也能感受到浓浓的新春暖意。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_30/1000075576-429.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_30%2F1000075576-429.jpg&q=75"></div>
 
 市慈善妇女会在慈善活动中合唱。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_30/1000075574-1132.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_30%2F1000075574-1132.jpg&q=75"></div>
 
 温陵会馆与庆云南院参加市慈善妇女会喜迎新春慈善活动。
 
@@ -1420,41 +1364,41 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 值越南荣军烈士节79周年（1947.7.27－2026.7.27）之际，全国人民共同缅怀和深切追思为捍卫革命成果、建设和平、独立、民主、繁荣、文明、幸福的越南而奉献青春、英勇战斗、壮烈牺牲的优秀儿女。当前，全国正如火如荼地开展“500昼夜加快推进烈士遗骸搜寻、归集和身份确认行动”。这是一项发自内心的使命，是在和平年代寻找和平缔造者的特殊征程，也是越南民族“饮水思源”、“报恩答义”优良传统的延续。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fchuovhu%2F2026_07_27%2F1-7675-3629.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/chuovhu/2026_07_27/1-7675-3629.jpg?w=800&ssl=1&quality=75"></div>
 
 在胡志明市黎氏莲文化公园开展烈士遗骸搜寻、发掘和迁葬工作。图：越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fchuovhu%2F2026_07_27%2F2-3016-388.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/chuovhu/2026_07_27/2-3016-388.jpg?w=800&ssl=1&quality=75"></div>
 
 2026年7月17日，党中央总书记、国家主席苏林前往胡志明市黎氏莲文化公园，看望并检查执行烈士遗骸搜寻、迁葬任务的有关力量。图：越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fchuovhu%2F2026_07_27%2F3-8604-6031.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/chuovhu/2026_07_27/3-8604-6031.jpg?w=800&ssl=1&quality=75"></div>
 
 越南政府总理黎明兴与各有关力量在胡志明市和兴坊黎氏莲文化公园参加烈士遗骸迁葬工作。图：越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fchuovhu%2F2026_07_27%2F4-5493-6719.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/chuovhu/2026_07_27/4-5493-6719.jpg?w=800&ssl=1&quality=75"></div>
 
 党中央书记处书记，政府副总理，国家烈士遗骸搜寻、归集和身份确认指委会主任范氏青茶查看现场初步发现的烈士遗物。图：越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fchuovhu%2F2026_07_27%2F5-4403-4380.jpg&q=70"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/chuovhu/2026_07_27/5-4403-4380.jpg?w=800&ssl=1&quality=75"></div>
 
 香溪乡烈士陵园安葬逾750位烈士，其中84座烈士墓尚未确认身份信息。图：越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fchuovhu%2F2026_07_27%2F6-6894-3655.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/chuovhu/2026_07_27/6-6894-3655.jpg?w=800&ssl=1&quality=75"></div>
 
 使用探测设备对烈士遗骸搜寻、归集区域内遗留的地雷、爆炸物等危险物进行探测和清除。图：越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fchuovhu%2F2026_07_27%2F7-3600-4569.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/chuovhu/2026_07_27/7-3600-4569.jpg?w=800&ssl=1&quality=75"></div>
 
 协助年迈、身体虚弱的烈士亲属前往DNA生物样本采集点采集样本。图：越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fchuovhu%2F2026_07_27%2F8-800-9508.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/chuovhu/2026_07_27/8-800-9508.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fchuovhu%2F2026_07_27%2F9-348-6610.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/chuovhu/2026_07_27/9-348-6610.jpg?w=800&ssl=1&quality=75"></div>
 
 广治古城是越南重要的历史遗迹，也是缅怀为祖国英勇牺牲的英雄烈士的重要红色教育基地。图：越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fchuovhu%2F2026_07_27%2F10-1106-6906.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/chuovhu/2026_07_27/10-1106-6906.jpg?w=800&ssl=1&quality=75"></div>
 
 “500昼夜行动”是一项发自内心的使命，是在和平年代寻找和平缔造者的特殊征程，也是越南民族“饮水思源”“报恩答义”优良传统的延续。图：越通社
 
@@ -1470,27 +1414,27 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 这是都市发展战略中的核心任务，有助实现中央和党中央政治局关于建设文明、现代、情义城市的导向。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fmognug%2F2026_07_12%2Fsong2-7798-6928.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/mognug/2026_07_12/song2-7798-6928.jpg?w=800&ssl=1&quality=75"></div>
 
 在政兴坊阮维街沿线的双涌进行打桩、筑护堤（属于双涌北岸疏浚、基础设施建设、环境整饬项目，总投资超过7万3000亿元）。
 
 从曾经严重污染的河涌，至今穿心涌、双涌、环术河等整饬项目正加快进度，延续饶禄-氏艺涌的“重生”历程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fmognug%2F2026_07_12%2Fsong3-930-6748.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/mognug/2026_07_12/song3-930-6748.jpg?w=800&ssl=1&quality=75"></div>
 
 阮维街支线上的协恩桥正在完善中，连接政兴坊和富定坊（属于双涌北岸疏浚、基础设施建设及环境整饬项目）。
 
 未来，这些河涌将成为绿色空间、景观亮点，服务水路旅游、体育和社群活动。这些天工地上紧张的施工氛围，反映了政府的决心和民众在恢复河涌系统活力、迈向绿色、清洁、现代的胡志明市进程中的同行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fmognug%2F2026_07_12%2Fsong4-511-2188.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/mognug/2026_07_12/song4-511-2188.jpg?w=800&ssl=1&quality=75"></div>
 
 在安仁坊穿心涌整饬项目中的桩基连接焊接。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fmognug%2F2026_07_12%2Fsong5-3597-3033.jpg&q=50"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/mognug/2026_07_12/song5-3597-3033.jpg?w=800&ssl=1&quality=65"></div>
 
 穿心涌改造项目投资总额约17万2290亿元，有望改善生活环境和胡志明市的容貌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fmognug%2F2026_07_12%2Fsong6-8674-9893.jpg&q=70"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/mognug/2026_07_12/song6-8674-9893.jpg?w=800&ssl=1&quality=70"></div>
 
 整饬后，饶禄-氏艺涌不仅有助改善环境，还成为胡志明市文化、体育与旅游空间。
 
@@ -1508,7 +1452,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 由于当地气温超过30摄氏度、灾区全面停电且通信受限，救援工作面临诸多困难。此外，现场存在较高的二次坍塌风险，救援人员必须周密制定救援方案，谨慎实施救援行动，以确保被困人员和执行任务人员的安全。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_07_01%2Fz7994849360553-264eff5b0697d7f9d7bf18fedb58cd12-6180-9989.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_07_01/z7994849360553-264eff5b0697d7f9d7bf18fedb58cd12-6180-9989.jpg?w=800&ssl=1&quality=75"></div>
 
 搜救人员进入倒塌楼房展开搜救。
 
@@ -1516,13 +1460,13 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 越南公安部干部、战士在委内瑞拉拉瓜伊拉州一栋倒塌居民楼现场展开搜救行动。图片由越南公安部提供。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_07_01%2Fz7994848771513-803f5bb380906742a9cbb7983423a986-7060-4498.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_07_01/z7994848771513-803f5bb380906742a9cbb7983423a986-7060-4498.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_07_01%2Fz7994847565464-1ad20b8e5f9d1b801cd9e29dd531b669-3156-4813.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_07_01/z7994847565464-1ad20b8e5f9d1b801cd9e29dd531b669-3156-4813.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_07_01%2Fz7994846980062-b2e0b51b6487dbea7a28c957eb06a141-4534-2606.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_07_01/z7994846980062-b2e0b51b6487dbea7a28c957eb06a141-4534-2606.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_07_01%2Fz7994846361584-9e25cbc05969aa874a090fbfb9f74e50-2484-5393.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_07_01/z7994846361584-9e25cbc05969aa874a090fbfb9f74e50-2484-5393.jpg?w=800&ssl=1&quality=75"></div>
 
 参与搜救行动的干部战士在工作间隙短暂休息、用餐。
 
@@ -1534,7 +1478,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 *2026-12-31 17:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2026_12_31%2Fthanh-qua-khoa-hoc-4209.jpg&q=75"></div><p align="center"><em>越南政府副总理胡国勇发表讲话。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2026_12_31/thanh-qua-khoa-hoc-4209.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越南政府副总理胡国勇发表讲话。图自越通社</em></p>
 
 据越通社报道，12月31日上午，越南政府副总理胡国勇在政府驻地主持召开科技、创新与战略技术发展工作组（隶属于中央科技、创新与数字化转型指导委员会）会议，评估2026年任务实施情况，部署2027年任务，并就半导体产业发展进行讨论。
 
@@ -1556,7 +1500,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 此前，科学技术部副部长黎春定在会上作报告时表示，自2026年8月成立以来，科技、创新与战略技术发展工作组重点推进跨部门协调，督促实施战略技术任务，促进院校与企业之间的对接。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2026_12_31%2Fthanh-qua-khoa-hoc-1-4841.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2026_12_31/thanh-qua-khoa-hoc-1-4841.jpg?w=800&ssl=1&quality=75"></div>
 
 科学技术部副部长黎春定在会上作了报告。图自越通社
 
@@ -1580,7 +1524,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 *2026-12-31 16:16*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2026_12_31%2Fso-xay-dung-hn-6039.jpg&q=75"></div><p align="center"><em>图自Vietnam+</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2026_12_31/so-xay-dung-hn-6039.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>图自Vietnam+</em></p>
 
 据越通社报道，河内市建设厅表示，2027年全年，河内市将优化交通组织，合理规划停车场、公交线路和公共自行车站点，完善公共交通换乘停车设施，配合开展“一环路以内低排放区”第二阶段试点。
 
@@ -1606,7 +1550,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 2027年1月1日零时整，胡志明市居民、30岁的阮琼英通过自然分娩迎来首个孩子——一名体重3.8公斤的男婴，成为慈裕医院2027年首位新生儿。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_01/cong-dan-nhi-2027-4679.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_01%2Fcong-dan-nhi-2027-4679.jpg&q=75"></div>
 
 2027年伊始在慈裕医院通过剖腹产出生的婴儿。（图：成安）
 
@@ -1618,7 +1562,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 在雄王医院，值班组组长黄氏清草医生表示，新年伊始的第一时间，医院迎来了4名新生儿。其中最早出生的是孕妇H.T.C.T.的孩子，于2027年1月1日零时整通过自然分娩出生。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_01/cong-dan-nhi-2027-1-5896.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_01%2Fcong-dan-nhi-2027-1-5896.jpg&q=75"></div>
 
 慈裕医院副院长、二级专科医生范清海与医疗团队向陈氏美玲一家赠送礼物。（图：成安）
 
@@ -1632,7 +1576,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 胡志明市卫生厅12月30日表示，从2027年初起，胡志明市将在远离市中心的地区投入运行各家大型医院的4个新分院，逐步缩小合并后各区域之间的诊疗质量差距。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_30/2aoborn8rfmij59piutrbjbdakmo6qqke7ajxaba-1595.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>嘉定人民医院-富美分院将于2027年1月1日起投入运营。（图：医院提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_30%2F2aoborn8rfmij59piutrbjbdakmo6qqke7ajxaba-1595.jpg&q=75"></div><p align="center"><em>嘉定人民医院-富美分院将于2027年1月1日起投入运营。（图：医院提供）</em></p>
 
 继慈裕医院在芹耶设立第二分院、嘉定人民医院在西贡全科医院设立第二分院之后，从2027年初起，胡志明市医疗部门将继续启用以下4个新分院，具体包括：
 
@@ -1656,7 +1600,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 自2027年1月1日起，守德区域全科医院将在接收濠庄区域医疗中心全部资源的基础上，正式按照“一机构、两院区”模式运营。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2026_12_28/trung-tam-y-te-khu-vuc-ho-tram-1299.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>濠庄区域医疗中心。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2026_12_28%2Ftrung-tam-y-te-khu-vuc-ho-tram-1299.jpg&q=75"></div><p align="center"><em>濠庄区域医疗中心。</em></p>
 
 胡志明市人委会近日颁布《决定》，将濠庄区域医疗中心并入隶属于胡志明市卫生厅的守德区域全科医院。
 
@@ -1678,7 +1622,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 据越通社报道，在世界各地喜迎2027新年的氛围中，广义省昆普隆乡的莫南族（Mơ Nâm，色当族的一个支系）以悠扬的铜锣声、欢快的爽舞（Xoang）和动听的莫南族民歌等富有民族文化特色的方式迎接新年。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0108-14.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>莫南人在广义省森林间喜迎2027新年。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0108-14.jpeg&q=75"></div><p align="center"><em>莫南人在广义省森林间喜迎2027新年。图自越通社</em></p>
 
 早在12月31日晚，昆普隆乡的莫南族同胞便纷纷汇聚于东长山美食文化空间。在松林掩映下，伴着微凉的夜风，乡亲们共同欣赏了由昆普隆乡人委会举办的“迎接2027新年”文艺表演。
 
@@ -1686,7 +1630,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 昆普隆乡居民阿稳说：“当地居民都十分兴奋，还专门献上了一场铜锣表演。大家盼望2027年平安幸福，家家户户丰衣足食，山地庄稼喜获丰收。”
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0109-7283.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Van_hoa</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0109-7283.jpeg&q=75"></div><p align="center"><em>Van_hoa</em></p>
 
 莫南人以悠扬的铜锣声、欢快的爽舞以及动听的莫南民歌等富有民族文化特色的方式迎接新年。图自越通社
 
@@ -1708,7 +1652,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 阮氏凤（证件姓名：Nguyễn Thị Phượng），40岁，与家人居住在永隆省（原茶荣省）小芹乡孝忠邑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fzdjwptrnw%2F2026_12_29%2Fimg-6863-1152.jpeg&q=75"></div><p align="center"><em>阮氏凤（右）与年迈体弱的父母。求助者供图</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/zdjwptrnw/2026_12_29/img-6863-1152.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>阮氏凤（右）与年迈体弱的父母。求助者供图</em></p>
 
 早在2022年3月之前，阮氏凤已患上子宫癌，但当时并不知情，只在当地诊所服药治疗。直到2022年3月，她突然出现腹痛及呼吸困难等症状，病情急剧恶化。当地诊所随即建议她转往芹苴市医院接受治疗。经过紧急抢救及检查，确诊为子宫癌，医生随即为她进行手术。
 
@@ -1742,7 +1686,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 自2026年12月21日至2026年12月25日，本报社会慈善工作组收到以下热心读者捐赠给各单位与个人的善款如下 (恕不称呼):
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbwvvopqi%2F2026_03_02%2Ftrai-tim-tu-thien-3981-6970-894-8760-2532-3342-2627-7199-8218-6078.jpg&q=75"></div><p align="center"><em>捐赠善款传递爱心</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bwvvopqi/2026_03_02/trai-tim-tu-thien-3981-6970-894-8760-2532-3342-2627-7199-8218-6078.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>捐赠善款传递爱心</em></p>
 
 捐给阮氏波 : 许福麟 200万元；郭燕银、诗敏-诗意、宝珊 各100万元；伟成合家-福名氏、全兴隆、 梁普自 各 50万元；滴水、声电发 各40万元；Công ty Tân Vĩnh Lợi、李文丽、Kitty-定慧(回向已故先姐)、Thái Minh Hưng 30万元；陈坚强、宗惠琼、张汝慧-傅振兴、陈玉桂、陈彩虹、为善乐 各20万元；福名氏 (编号999)、迥向已故父母 各15 万元；标哥、福名氏 (编号1002)、梁宅、刘进喜、朱荣利、郑馨振、朱德志、仲玲、大梅姐、锺秀娴、陈宅 各10万元；合共1110万元。
 
@@ -1788,21 +1732,21 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 此次活动主要关怀当地孤寡老人、残疾人士及贫困家庭，共派发160份爱心礼物，每份包括日常必需品及各类食品，总价值达9000万元。同时，活动还安排中午爱心餐，让受惠者感受到社会的温暖与新年的喜庆气氛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_26%2F1000075167-6169.jpg&q=75"></div><p align="center"><em>堤岸坊越南祖国阵线委员会武明哲向贫困户赠送礼物。图：心雨</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_26/1000075167-6169.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>堤岸坊越南祖国阵线委员会武明哲向贫困户赠送礼物。图：心雨</em></p>
 
 堤岸坊越南祖国阵线委员会主席武明哲表示，感谢华人方济各（圣心）教堂积极配合坊开展关爱贫困户活动，充分体现华人团体热心公益、关怀社区的精神。此次活动不仅为弱势群体送上物质上的帮助，也让他们感受到社会各界的关爱与温暖。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_26%2F1000075168-3496.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_26/1000075168-3496.jpg?w=800&ssl=1&quality=75"></div>
 
 堤岸坊携手华人方济各教堂关爱贫困户。图心雨
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_26%2F1000075170-8252.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_26/1000075170-8252.jpg?w=800&ssl=1&quality=75"></div>
 
 堤岸坊携手华人方济各教堂关爱贫困户。图：心雨
 
 现场气氛温馨热闹，个个笑逐颜开，充分感受到社会各界的关爱与新年的喜庆气氛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_26%2F1000075169-3241.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_26/1000075169-3241.jpg?w=800&ssl=1&quality=75"></div>
 
 老人们中午爱心餐。
 
@@ -1816,7 +1760,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 据越通社报道，12月31日，广治省风牙-格邦国家公园管委会领导代表表示，美国《福布斯》（Forbes）杂志日前刊登了由旅游公司PlanetaEXO评选的“2027年全球十大探险旅游目的地”榜单。在这份榜单中，风牙-格邦国家公园位列第10名，也是越南唯一入选的代表。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2Fpotal-unesco-vinh-danh-phong-nha-ke-bang-la-khu-du-tru-sinh-quyen-the-gioi-8808987-5552.jpeg&q=75"></div><p align="center"><em>韩松洞探险行程要求游客穿越丛林、涉过溪流，并在洞穴内部进行探索和露营。每年仅限约1000名游客参与这一行程。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_31/potal-unesco-vinh-danh-phong-nha-ke-bang-la-khu-du-tru-sinh-quyen-the-gioi-8808987-5552.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>韩松洞探险行程要求游客穿越丛林、涉过溪流，并在洞穴内部进行探索和露营。每年仅限约1000名游客参与这一行程。</em></p>
 
 该榜单基于对约5.85万篇评论、文章、视频及访谈的研究编制而成，涵盖20多种语言，并有来自61个国家的661名旅游内容创作者、旅行社及记者参与提供信息支持。
 
@@ -1828,7 +1772,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 位居榜单首位的是卢旺达和乌干达的森林地区。随后的名次依次归属巴西、阿曼、印度尼西亚、美国、新西兰、约旦和厄瓜多尔的旅游目的地。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2Fheaven-cave-9045.jpeg&q=65"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_31/heaven-cave-9045.jpeg?w=800&ssl=1&quality=75"></div>
 
 风牙-格邦的天堂洞。
 
@@ -1870,15 +1814,15 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 越南政府总理黎明兴会见中国两大集团领导人
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sggp.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Online</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75"></div><p align="center"><em>SGGP Online</em></p>
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-dttc.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-dttc.png&q=75"></div>
 
 SGGP Đầu tư Tài chính
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-thethao.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-thethao.png&q=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sg-news.png?w=800&ssl=1&quality=75"></div><p align="center"><em>English Edition</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sg-news.png&q=75"></div><p align="center"><em>English Edition</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-epaper.jpg&q=75"></div><p align="center"><em>SGGP Epaper</em></p>
 
@@ -1978,15 +1922,15 @@ quangcaohoavan09@gmail.com;
 
 越南政府总理黎明兴会见中国两大集团领导人
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sggp.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Online</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75"></div><p align="center"><em>SGGP Online</em></p>
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-dttc.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-dttc.png&q=75"></div>
 
 SGGP Đầu tư Tài chính
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-thethao.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-thethao.png&q=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sg-news.png?w=800&ssl=1&quality=75"></div><p align="center"><em>English Edition</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sg-news.png&q=75"></div><p align="center"><em>English Edition</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-epaper.jpg&q=75"></div><p align="center"><em>SGGP Epaper</em></p>
 
@@ -2012,7 +1956,7 @@ quangcaohoavan09@gmail.com;
 
 值2027年新年和古巴革命胜利68周年（1959年1月1日—2027年1月1日）之际，古巴国家主席米格尔·迪亚斯-卡内尔向全国人民发表新年贺词，强调团结精神、克服困难的意志以及建设国家的坚定决心。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftmxpcwvo%2F2027_01_01%2F1000045802-1584.png&q=75"></div><p align="center"><em>2026年12月28日，古巴国家主席米格尔·迪亚斯-卡内尔（中）与多位领导人在哈瓦那参加游行，抗议美国的袭击。图：新华社/越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/tmxpcwvo/2027_01_01/1000045802-1584.png?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月28日，古巴国家主席米格尔·迪亚斯-卡内尔（中）与多位领导人在哈瓦那参加游行，抗议美国的袭击。图：新华社/越通社</em></p>
 
 在2026年12月31日通过社交媒体发布的新年贺词中，古巴国家主席米格尔·迪亚斯-卡内尔呼吁2027年进一步加强全民团结，同时感谢人民在过去一年面对困难和挑战时所展现出的坚韧精神。
 
@@ -2034,19 +1978,19 @@ quangcaohoavan09@gmail.com;
 
 从亚太地区到欧洲和美洲，全球数十亿民众以绚丽的烟花汇演、传统仪式以及结束充满冲突、气候变化与经济动荡一年的期盼，共同迎接2027年新年的到来。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-18-04-58-338-7689.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cadwpqrnd/2027_01_01/anh-viber-2027-01-01-18-04-58-338-7689.png?w=800&ssl=1&quality=75"></div>
 
 在亚太地区，继澳大利亚海港大桥和歌剧院上演壮观的烟花表演后，日本东京、韩国首尔、新加坡、菲律宾马尼拉、中国香港等亚洲主要城市也同步燃放烟花点亮夜空。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2026_12_31%2Fviber-image-2026-12-31-19-08-27-442-6511.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cadwpqrnd/2026_12_31/viber-image-2026-12-31-19-08-27-442-6511.png?w=800&ssl=1&quality=75"></div>
 
 在日本，寺庙敲响108下传统钟声，祈求清净与安宁；而在印度尼西亚巴厘岛，孩子们举行仪式，送别旧年的最后一抹夕阳，迎接2027年的第一缕曙光。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2026_12_31%2Fviber-image-2026-12-31-21-06-04-346-705.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cadwpqrnd/2026_12_31/viber-image-2026-12-31-21-06-04-346-705.png?w=800&ssl=1&quality=75"></div>
 
 在欧洲，人潮涌向各大首都的广场和主干道，共同倒数跨年。在丹麦，参加庆典的人们戴着趣味帽子，鼓足勇气跃入北海冰冷的海水，参与在布洛胡斯（Blokhus）海滩举行的年度除夕冬泳活动。不过，欧洲部分地区的迎新气氛在一定程度上受到恶劣天气影响：一场来自大西洋的大型风暴逼近西欧，带来强降雨和降雪，并导致法国和英国的铁路交通中断。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2026_12_31%2Fviber-image-2026-12-31-20-48-31-815-270.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cadwpqrnd/2026_12_31/viber-image-2026-12-31-20-48-31-815-270.png?w=800&ssl=1&quality=75"></div>
 
 在冲突热点地区，民众在2027年最大的愿望是持久和平。在乌克兰，新年期间为期48小时的停火总体上得以维持，在近5年的战事后为民众带来难得的喘息时刻。在加沙地带，民众表达了生活早日恢复稳定、让孩子们能够安全玩耍的希望。伊朗民众也怀有同样的愿望，他们已经历近1年的战事。
 
@@ -2054,11 +1998,11 @@ quangcaohoavan09@gmail.com;
 
 在大西洋彼岸，美洲地区以截然不同的景象迎接新年。在美国纽约时代广场，数十万人欢呼见证始于1907年的传统水晶球降落仪式；而在加利福尼亚州，强降雨和暴风雪迫使主办方历史上首次推迟著名的玫瑰花车游行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-12-00-39-811-5437.png&q=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_12-00-39-811.png</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cadwpqrnd/2027_01_01/anh-viber-2027-01-01-12-00-39-811-5437.png?w=800&ssl=1&quality=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_12-00-39-811.png</em></p>
 
 在巴西，数十万人不顾盛夏酷暑，涌向里约热内卢科帕卡瓦纳海滩欣赏音乐与烟花。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fimg-2130-9163.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cadwpqrnd/2027_01_01/img-2130-9163.jpeg?w=800&ssl=1&quality=75"></div>
 
 而在古巴首都哈瓦那，各家各户依然围坐宴席前迎接新年，祈愿健康与平安。
 
@@ -2596,101 +2540,61 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 
 ---
-### 多条新高速公路互联互通 往头顿道路畅通无阻
-
-*2027-01-01 18:56｜富银*
-
-据2027年元旦假期首日实地记录显示，驶往胡志明市头顿海滨的车流量显着攀升，但整体交通状况依然较为顺畅无阻。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F1-dsc00821-887-8687.jpg&q=75"></div>
-
-﻿胡志明市—隆城—油曳高速公路与边和—头顿高速公路交汇枢纽通行顺畅。图：富银
-
-1月1日，自清晨起前往胡志明市头顿方向的车流量便明显增多，但并未出现往年节假日期间常见的长时间严重拥堵现象。
-
-在边和—头顿高速公路与胡志明市—隆城—油曳高速公路交汇枢纽处，车流量虽高于此前路段，但通行有序，未发生长时间滞留拥堵。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F2-dsc00825-8678-8217.jpg&q=75"></div>
-
-﻿车流在边和—头顿高速公路上有序前行。图：富银
-
-新增互联互通高速公路线路，为来自同奈市的民众前往头顿提供了更加便捷顺畅的出行路线选择。
-
-在51号国道上，双向交通状况同样十分顺畅。与往年相比，这是一个可喜的变化——过去每逢周末及节假日，由于大量来自胡志明市和同奈市的车辆集中涌向滨海旅游区，51号国道经常承受巨大的交通压力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F3-dji-0756-9613-2118.jpg&q=75"></div>
-
-﻿车辆平稳驶过边和—头顿高速公路末端路段。图：富银
-
-在连接胡志明市环市三路与51号国道的新协互通立交处，部分时段车辆虽较为集中，但并未发生交通堵塞。过往车流通过枢纽时基本保持平稳通行，未出现长龙排队等候现象。
-
-寓居在同奈市边和坊的阮文发表示，今年元旦假期前往头顿比以往顺畅得多。以前大家主要经由51号国道出行，经常遭遇堵车，如今有了边和—头顿高速公路以及胡志明市环市三路分流，出行体验大幅改善。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F4-dji-0765-8947-1871.jpg&q=75"></div>
-
-连接胡志明市环市三路与51号国道的新协互通立交（同奈市福泰乡）同样十分畅通。
-
-边和—头顿高速公路与胡志明市环市三路已初步发挥区域路网互联互通效能，有效分担了51号国道的车流压力，显着缓解了通往头顿方向各主干道在出行高峰期的交通负荷。
-
-標籤：胡志明市、环市三路、51号国道、同奈市、福泰乡、边和—头顿高速公路、胡志明市—隆城—油曳高速公路、头顿海滨
-
-
----
 ### 胡志明市街头巷尾换新装迎新年
 
 *2027-01-01 18:06｜孟胜、维陈*
 
 2027年新年伊始，胡志明市的街头巷尾仿佛披上一袭崭新盛装，旗帜飘扬、鲜花锦簇。从市中心宽阔大道、广场地标，到远郊各条街道、小巷及居民社区，一面面鲜艳的国旗在缤纷花簇、宣传展板与迎新横幅之间迎风招展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Fanh-1-8411.jpg&q=75"></div><p align="center"><em>anh 1.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/anh-1-8411.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>anh 1.jpg</em></p>
 
 胡志明市中心各主干道悬挂起喜迎新年的横幅与标语。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F2-dsc-2030-9806-3959.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/2-dsc-2030-9806-3959.jpg?w=800&ssl=1&quality=75"></div>
 
 ﻿在喜庆的节日氛围中，市民与游客怀着愉悦的心情以及对日益富足美好生活的期盼，共同迎接2027新年的到来。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F3-dsc-2132-8091-7982.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/3-dsc-2132-8091-7982.jpg?w=800&ssl=1&quality=75"></div>
 
 ﻿市民与游客在滨城市场参观游览。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F5-dsc-2172-4746-9794.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/5-dsc-2172-4746-9794.jpg?w=800&ssl=1&quality=75"></div>
 
 ﻿市中心各条道路旗花相映、标语林立，洋溢着浓厚的迎新气息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Fanh-4-2508.jpg&q=75"></div><p align="center"><em>anh 4.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/anh-4-2508.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>anh 4.jpg</em></p>
 
 各居民区金星红旗迎风飘扬，喜气洋洋迎接2027年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fvjwqcqjwp%2F2027_01_01%2Fdsc-2172-4746.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/vjwqcqjwp/2027_01_01/dsc-2172-4746.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fvjwqcqjwp%2F2027_01_01%2Fdsc-2062-5137.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/vjwqcqjwp/2027_01_01/dsc-2062-5137.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fvjwqcqjwp%2F2027_01_01%2Fdsc-2121-7498.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/vjwqcqjwp/2027_01_01/dsc-2121-7498.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 市中心各条道路旗花相映、标语林立，洋溢着浓厚的迎新气息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fvjwqcqjwp%2F2027_01_01%2F1798432406315-5306910768585450722-g2834500958177802513-807394c061d85804d6cbb016ef20cc9e-7132.jpg.webp&q=75"></div><p align="center"><em>2027年新年伊始，大批外国游客慕名前来胡志明市观光游览。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/vjwqcqjwp/2027_01_01/1798432406315-5306910768585450722-g2834500958177802513-807394c061d85804d6cbb016ef20cc9e-7132.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2027年新年伊始，大批外国游客慕名前来胡志明市观光游览。</em></p>
 
 ﻿2027年新年伊始，大批外国游客慕名前来胡志明市观光游览。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fvjwqcqjwp%2F2027_01_01%2F1798791949693-1799257787636394175-3532248664174328898-b1aa254e73f568daf30239897af6a3b7-2887.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/vjwqcqjwp/2027_01_01/1798791949693-1799257787636394175-3532248664174328898-b1aa254e73f568daf30239897af6a3b7-2887.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 干净整洁、风景优美的头顿海滩热情迎接八方游客。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fvjwqcqjwp%2F2027_01_01%2F1798775213971-5081446367843388099-5081446367843388099-1dc67f139d149732fa1702de8148aa32-7909.jpg.webp&q=70"></div><p align="center"><em>新年第一天，土龙木坊市民纷纷走上街头欢度佳节。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/vjwqcqjwp/2027_01_01/1798775213971-5081446367843388099-5081446367843388099-1dc67f139d149732fa1702de8148aa32-7909.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>新年第一天，土龙木坊市民纷纷走上街头欢度佳节。</em></p>
 
 ﻿新年第一天，土龙木坊市民纷纷走上街头欢度佳节。
 
 ﻿新年第一天，土龙木坊市民纷纷走上街头欢度佳节。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fvjwqcqjwp%2F2027_01_01%2F1798775322579-5081446367843388099-5081446367843388099-f3fb66d54749a7dfb5b9c67a8f03b558-6831.jpg.webp&q=75"></div><p align="center"><em>土龙木坊居民在装扮精美的艺术街区参观游览并拍照留念。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/vjwqcqjwp/2027_01_01/1798775322579-5081446367843388099-5081446367843388099-f3fb66d54749a7dfb5b9c67a8f03b558-6831.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>土龙木坊居民在装扮精美的艺术街区参观游览并拍照留念。</em></p>
 
 ﻿土龙木坊居民在装扮精美的艺术街区参观游览并拍照留念。
 
 ﻿土龙木坊居民在装扮精美的艺术街区参观游览并拍照留念。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fvjwqcqjwp%2F2027_01_01%2Fpsa-treo-co-16-2215.jpg.webp&q=55"></div><p align="center"><em>胡志明市街头巷尾换新装迎新年 ảnh 13</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/vjwqcqjwp/2027_01_01/psa-treo-co-16-2215.jpg.webp?w=800&ssl=1&quality=70"></div><p align="center"><em>胡志明市街头巷尾换新装迎新年 ảnh 13</em></p>
 
 ﻿三胜坊越苏石油联营公司（Vietsopetro）职工生活区内的“国旗街”装点得绚丽夺目，喜迎新年到来。
 
@@ -2770,13 +2674,13 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 2027年1月1日上午，共青团胡志明市市委举行2026年“胡志明市模范年轻公民”表彰仪式。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/1798774711191-414535983303502753-414535983303502753-d802ded5e4e1e0dcef793d3d517a58a1-9083jpg-9816.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>出席表彰仪式的代表与模范年轻公民榜样合影。图：越勇</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F1798774711191-414535983303502753-414535983303502753-d802ded5e4e1e0dcef793d3d517a58a1-9083jpg-9816.jpg&q=75"></div><p align="center"><em>出席表彰仪式的代表与模范年轻公民榜样合影。图：越勇</em></p>
 
 胡志明市人委会主席黎国峰对2026年胡志明市模范年轻公民的成绩致以祝贺并表达钦佩。他表示，这一称号既是对年轻人努力与奉献的认可与推崇，同时提醒他们肩负的责任，更是激励他们朝着更高目标奋进、为本市和国家发展作出更大贡献的动力。
 
 胡志明市人委会主席强调，发现、培养和重用模范青年榜样及年轻人才，就是为本市建设长期战略资源。胡志明市不仅寄予期望，更有责任关照、支持并与年轻人同行。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/1798774711127-414535983303502753-414535983303502753-739d19e8882f7a31f172cdd1e5bd7c3f-8423jpg-872.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>guong-cong-dan-tre-tieu-bieu</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F1798774711127-414535983303502753-414535983303502753-739d19e8882f7a31f172cdd1e5bd7c3f-8423jpg-872.jpg&q=75"></div><p align="center"><em>guong-cong-dan-tre-tieu-bieu</em></p>
 
 ﻿黎国峰主席发表讲话，向胡志明市模范年轻公民表示祝贺。图：越勇
 
@@ -2784,7 +2688,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 黎国峰主席强调：“本市将创造最有利的条件，让年轻公民获得研究、学习和创业资源；大胆给予机会，交付新的任务和艰巨的工作，让大家接受历练、不断成长。”
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/1798774711042-414535983303502753-414535983303502753-0b5a809a52af375296edbfbe236673c8-9689jpg-1516.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F1798774711042-414535983303502753-414535983303502753-0b5a809a52af375296edbfbe236673c8-9689jpg-1516.jpg&q=75"></div>
 
 ﻿在仪式上接受表彰的“胡志明市模范年轻公民”。图：越勇
 
@@ -2800,7 +2704,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 值第16团成立81周年（1946.1.1—2027.1.1）纪念之际，该团传统联络处举行聚会，重温单位传统，并向荣军、病兵、贫困家庭赠送礼物。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/ban-lien-lac-trung-doan-16-tang-qua-dong-doi-8736jpg-4619.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>第16团退伍军人参加聚会。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fban-lien-lac-trung-doan-16-tang-qua-dong-doi-8736jpg-4619.jpg&q=75"></div><p align="center"><em>第16团退伍军人参加聚会。</em></p>
 
 在聚会上，与会代表共同回顾了第16团历代干部、战士81年来建设、战斗和成长的历程，继续发挥“团结、坚强、忠勇、决胜”的传统。
 
@@ -2820,7 +2724,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 为落实党中央政治局2026年7月13日颁布关于“在新发展阶段加强学习、效法胡志明思想、道德与作风” 的第07号《指示》，以及胡志明市市委常务处2026年8月22日颁布关于在新发展阶段继续建设并有效发挥胡志明文化空间作用的第21号《指示》，重点从追求数量转向注重实效、深化内涵和应用数字化转型，《西贡解放报》推出数据新闻项目，助力胡伯伯的遗产与思想更加贴近国内外公众。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_01/khong-gian-van-hoa-hcm-2562.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_01%2Fkhong-gian-van-hoa-hcm-2562.jpg&q=75"></div>
 
 2027年1月1日，《西贡解放报》在《西贡解放报》电子版推出“胡志明文化空间”专栏，网址： https://www.sggp.org.vn/khong-gian-van-hoa-hcm
 
@@ -2830,7 +2734,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 该专题页面设于“政治”栏目下的“胡志明文化空间”，并科学设置4个子栏目，根据内容及呈现方式进行分层编排。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_01/khong-gian-van-hoa-hcm-1-6839.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_01%2Fkhong-gian-van-hoa-hcm-1-6839.jpg&q=75"></div>
 
 值此2027年新年伊始之际，《西贡解放报》电子版推出的“胡志明文化空间”，期待成为数字时代全国读者可信赖、内容丰富且生动的知识交流平台。
 
@@ -2850,7 +2754,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 1月2日和3日夜间气温可能比元旦前几天晚上和夜间下降1至2摄氏度。然而，白天阳光较为干燥，民众尽量减少中午11时至下午2时期间的户外活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fimg-5408-8837jpeg-3072.jpg&q=75"></div><p align="center"><em>12月31日晚上，市民在胡志明市中心区游玩，等待迎接2027年新年。图：黄朝</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/img-5408-8837jpeg-3072.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12月31日晚上，市民在胡志明市中心区游玩，等待迎接2027年新年。图：黄朝</em></p>
 
 今天清晨，国家气象水文预报中心发布预警，2027年初出现的冷空气已影响北部东区部分地方。北部山区若干地方出现严寒、寒冷天气。
 
@@ -3088,13 +2992,13 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 12月31日上午，胡志明市第14竞赛组举行2026年竞赛、奖励工作总结会议，并部署2027年工作方向与任务。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2026_12_31/cum-thi-dua-14-8752.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>富教乡人委会主席武海理在会议上发表讲话。图：阮明</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2026_12_31%2Fcum-thi-dua-14-8752.jpg&q=75"></div><p align="center"><em>富教乡人委会主席武海理在会议上发表讲话。图：阮明</em></p>
 
 2026年，竞赛组中各地方已同步开展爱国竞赛运动，成为推动社经发展的动力。
 
 多个乡取得令人瞩目的增长成果：油曳乡生产总值预计增长12.44%，富教乡财政预算总收入估计超过9740亿元（超出调整后预算目标20%，公共投资资金拨付超过6850亿元（达到调整后资金计划的100%）。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2026_12_31/cum-thi-dua-14-1-5301.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2026_12_31%2Fcum-thi-dua-14-1-5301.jpg&q=75"></div>
 
 第14竞赛组各乡代表出席会议。
 
@@ -3104,7 +3008,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 富教乡已向45个受影响民户中的44户支付场地回收补偿款项，总额1340亿元，并移环瓦溪（suối Vàm Vá）整饬项目超过90%场地。途经该乡的平阳1—真诚500千伏输电线项目，也通过动员工作完成100%场地面积移交，以服务工程施工。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2026_12_31/cum-thi-dua-14-2-2055.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2026_12_31%2Fcum-thi-dua-14-2-2055.jpg&q=75"></div>
 
 第14竞赛组各乡代表出席会议。
 
@@ -3128,7 +3032,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 为确保2027年新年文艺演出及烟花表演期间交通秩序与安全，胡志明市公安厅交警科通报，将对市内多条道路实施交通管制。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0059-1599.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>观众在2026年元旦期间，于阮惠步行街观看大型音乐会及跨年倒数活动。组委会提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0059-1599.jpg&q=75"></div><p align="center"><em>观众在2026年元旦期间，于阮惠步行街观看大型音乐会及跨年倒数活动。组委会提供</em></p>
 
 在胡志明市中心区域，2026年12月31日下午2时起至2027年1月1日活动结束，阮惠街（黎圣宗街至孙德胜街路段）及黎利街（巴斯德街至崛起街路段）禁止所有车辆通行。
 
@@ -3201,3 +3105,59 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 南部地区，2027年元旦假期大部分时间白天天气晴朗，夜间无雨。最高气温为31至34摄氏度，南部东区部分地区超过34摄氏度；最低气温为23至26摄氏度。
 
 標籤：冷空气、北部、元旦、严寒、气温、降雨、东北风、山区、清化、顺化
+
+
+---
+### 2027年元旦假期冷空气来袭 越南北部天气转冷
+
+*2026-12-30 20:35*
+
+据越通社报道，受冷空气增强影响，12月31日夜间起，北部和中部北面地区天气转冷，北部山区局地出现强冷、严寒天气。1月2日起，冷空气将进一步增强。北部地区最低气温普遍为11至14摄氏度，山区低于8摄氏度；中部北面地区为14至17摄氏度。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_30/lang-son-nguoi-dan-vung-nui-cao-ung-pho-voi-ret-dam-ret-hai-9171.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>谅山省友连乡居民夜间在户外摆摊时生火取暖。</em></p>
+
+据国家气象水文预报中心预测，12月31日夜间至2027年1月1日，冷空气将影响北部东面，随后扩展至北部其他地区、中部北面和中部中心部分地区。同期，北部地区有分散性降雨或小雨。1月1日起，北部和中部北面天气转冷；1月2日夜间起，北部山区和丘陵地区出现强冷、严寒天气。河内将有分散性降雨，最低气温为12至14摄氏度。
+
+1月1日至3日，清化省至顺化市区域有雨，局部有中雨，部分地区有大雨并伴有雷暴。中部北面地区1月2日起局地有雨，北部天气转冷。中部北面地区最低气温为14至17摄氏度，南部为17至20摄氏度。
+
+中部南面沿海地区1月1日至3日局部有雨，其中北部地区1月1日夜间起有雨，局部中到大雨并伴有雷暴。中部高原和南部白天晴朗，中部高原傍晚和夜间局地有阵雨、雷暴，南部无雨。南部最高气温普遍为31至34摄氏度，南部东区局部超过34摄氏度。
+
+天气预报科副科长黎氏鸾提醒，1月1日至3日，中部北面和中部中心地区出现降雨、雷暴时，须防范旋风、雷电、冰雹和强阵风等天气。
+
+海上天气方面，1月1日凌晨起，北部湾东北风增强至6级，阵风7至8级，浪高1.5至2.5米；1月2日下午起，风力间歇性增强至7级，阵风8至9级，浪高2至4米，海况恶劣。
+
+北部东海海域（包括黄沙特区）1月1日起东北风增强至6级，间歇性达到7级，阵风8至9级，浪高2至4米。1月2日傍晚至夜间，东海区域北面海域以及广治省南面至广义省沿海海域风力将增强至6级，阵风7至8级，浪高2至4米。
+
+强风和大浪可能危及船舶航行及海上作业安全。
+
+標籤：元旦假期、冷空气、国家气象水文预报中心、降雨、雷暴、龙卷风、雷电、冰雹、强阵风、北部湾
+
+
+---
+### 胡志明市逾70%巴士使用清洁能源
+
+*2026-12-30 20:03｜更新：2026-12-31 11:04｜进力／越通社*
+
+胡志明市正大力推进公共客运活动绿色转型。截至目前，本市逾72%的巴士使用清洁能源。
+
+上述是胡志明市建设厅副厅长裴和安在12月30日上午举行的7条享受财政补贴线路电动巴士投运发布会上分享的信息。
+
+裴和安副厅长表示，绿色转型是胡志明市一贯的重大主张，迈向经济快速、可持续发展，改善人民生活环境。在该路线图中，公共交通必须走在前列，其中巴士是先行领域之一。目前，胡志明市巴士网络共有182条运营线路，2519辆车辆，其中使用电力和压缩天然气（CNG）的车辆有1832辆，占72.7%。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_30/potal-tp-ho-chi-minh-co-them-7-tuyen-xe-buyt-dien-9254189-5865.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>各位代表举行电动巴士投入运营仪式。</em></p>
+
+2026年，巴士客运量预计达1亿1900万人次，比2025年增长逾24%。值得关注的是，自胡志明市于2026年7月1日起实施巴士票价100%免费政策以来，免费线路的乘客量同比增长45%。
+
+裴和安副厅长表示，2027年，胡志明市的目标是完成100%的市内巴士向电力和绿色能源转型，同时在各存车场发展充电站基础设施。本市也确定继续有效落实市内巴士免票政策，鼓励企业提升服务质量，并吸引乘客。
+
+与此同时，市建设厅将扩大并重组巴士网络，逐步让车辆更贴近民众住所；关注发展原平阳、巴地-头顿地区以及昆岛特区的线路。本市还计划加强新山一机场与隆城机场之间的连接，增加高峰时段班次，研究开设夜间巴士线路，并推动巴士与地铁1号线及未来各地铁线连接。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_30/potal-tp-ho-chi-minh-co-them-7-tuyen-xe-buyt-dien-9254196-620.jpeg?w=800&ssl=1&quality=75"></div>
+
+新公布的电动巴士线路将于2027年1月1日起投入运营。
+
+自2027年1月1日起，FUTA Bus Lines将在7条线路投入纯电动巴士运营，包括：19号线（滨城-铃中出口加工区-国立大学），20号线（滨城-芽皮），56号线（堤岸巴士站-新东区车站），59号线（第八郡巴士站—“嘉”四岔路口车站），69号线（西贡巴士站-永禄居民区），72号线（西贡巴士站-协福）以及122号线（安霜车站—新归）。
+
+这些线路扮演连接滨城、堤岸中心与国立大学、新东区车站、安霜车站以及芽皮、协福、永禄、铃中等地居民区和工业区的角色。
+
+標籤：清洁能源、绿色转型、电动巴士、财政补贴、巴士网络、运营线路、巴士客运量、免费政策、绿色能源、充电站

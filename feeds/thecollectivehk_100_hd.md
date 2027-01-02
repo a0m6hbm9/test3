@@ -154,7 +154,7 @@ Fanny 拉著活動所派的鄒幸彤舊卡片，上面寫了一個「囚」字�
 
 宏福苑大火一年，三名被獨委會點名的時任 ICU 人員， 早前被揭過渡至因改革而成立的「公營房屋樓宇管制組」 。報告雖未對民政處作不利認定，但亦提及處方處理居民投訴情況，當中聯絡主任柯煒妍被點名提及，收到時任法團主席徐滿柑電郵投訴，附上黃碧嬌「拉票錄音」，但她因無法開啟檔案而沒收聽、亦沒跟進。據了解，柯煒妍在獨委會報告公開前，在今年 8 月被調任至總部、並署任高一級職位；署方回覆確認有關署任安排，稱是「因應部門運作需要」。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20270101230017im_/https:/thecollectivehk.com/wp-content/uploads/2026/04/%E6%9F%AF.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20270101230017im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F04%2F%E6%9F%AF.jpeg&q=75"></div>
 
 時任大埔民政處聯絡主任柯煒妍（圖中）今年 4 月到宏福苑聽證會作供。（資料相片）
 

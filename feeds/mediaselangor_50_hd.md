@@ -1,3 +1,27 @@
+### 雪移民局突击缝纫厂 捕13巴基斯坦籍人士
+
+*2027-01-02 09:29｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/21853b4536d107e3897e439658ff7dc5.png?w=1200&ssl=1&quality=75"></div>
+
+（莎阿南2日讯）雪兰莪州移民局日前在士拉央一带展开执法行动，突击一家缝纫厂，并逮捕13名涉嫌违反移民法令的巴基斯坦籍人士。
+
+雪州移民局在脸书发文指出，有关行动于去年12月30日下午2时展开，共出动13名执法官员，检查有关工厂。
+
+检查结果发现，13名巴基斯坦籍人士涉嫌抵触1959/63年移民法令第6（1）（c）条文及第15（1）（c）条文，以及1963年移民条例第39（b）条文。
+
+当局指出，调查工作仍在进行，以确认相关雇主的身份，以及是否涉及非法聘雇外籍劳工。
+
+“我们提醒所有雇主及营业场所业主，必须确保每名外籍员工持有合法旅行证件及准证，并遵守准证所规定的工作条件。”
+
+雪州移民局强调，将持续加强执法行动，确保各方遵守移民法令。
+
+当局也呼吁掌握非法移民活动情报的民众，通过移民局官方渠道提供线索，而非在社交媒体留言区投诉。
+
+標籤：雪州移民局、巴基斯坦籍
+
+
+---
 ### 乌雪综合电子执照系统 管理9000商业单位执照
 
 *2027-01-02 09:00｜Dewi Abdul Rahman*
@@ -847,58 +871,6 @@ MAHB今天发布通告，敦促乘客在前往机场之前，先向航空公司�
 昵称“Loe”的他，也曾于2025年参与消拯局举办的“寻找金子般的心”（Mencari Hati Emas）珠穆朗玛峰慈善登山计划。
 
 標籤：尼泊尔、消拯员、遗体
-
-
----
-### “三阳和顺，六时吉祥” 不同世代共绘羊年长卷
-
-*2027-01-02 02:00｜刘淑美*
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/7d2bee38f0f93f08b33182164cba8dd6.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2F3760f4e976e06e36c498638247343454.jpg&q=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/ce953b52bd6843bb6c0155248b8c43d4.jpg?w=1200&ssl=1&quality=75"></div>
-
-（仁嘉隆2日讯）一笔一画勾勒祥羊，一点一墨寄托新春祝福！百名来自不同年龄层的艺友齐聚佛光山东禅寺，以画笔描绘生肖羊，在挥毫创作中迎接2027丁未羊年，展现对绘画艺术的热忱，也为传统中华文化注入新活力。
-
-这项以“三阳和顺，六时吉祥”为主题的活动，由佛光山东禅寺主办，佛光缘美术馆东禅馆及墨典文化中心联办。
-
-参与者年龄层广泛，最年长者为76岁的郑素明，最年轻者则是年仅12岁的谢芷欣，年龄相差64岁，展现艺术不分年龄，也体现不同世代透过艺术交流，共同传承中华文化的精神。参与者大部分来自墨典文化中心的学员。
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/ba6dc0bd49562b2c82c4264547299c1b.jpg?w=1200&ssl=1&quality=75"></div>
-
-来自巴生的郑素明接受媒体访问时坦言，自己是在退休后，约60多岁才开始接触绘画，后来因兴趣加入墨典文化中心，进而学习水墨画，至今已有约7至8年。
-
-她说，过去几年举办不同生肖主题的创作活动时，她也曾参与其中，而她本身生肖属兔，当年也有参加相关创作。至于今天的活动，她主要负责绘画羊和葡萄。
-
-“为了参与这次活动，我们也提早开始练习，希望能够呈现出最好的作品。”
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/b84fd256ac6afd96c991d0ada9ab6d57.jpg?w=1200&ssl=1&quality=75"></div>
-
-年仅12岁的谢芷欣已有3年书法经验，适逢自己也是生肖属羊的“羊宝宝”，她认为能够与大家一起参与如此大型的巨幅长卷创作，是一次难得且有趣的体验。她今天主要负责以楷书书写。
-
-“我希望未来有机会参与更多这类活动，父母也非常支持我参加这次活动。”
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/ccf1e23e3f1424ccce405a5282cbdba2.jpg?w=1200&ssl=1&quality=75"></div>
-
-32岁的叶宝雁已有多年书法学习经验，当天负责书写“羊名天下”中的香港影帝周润发名字部分。
-
-完成自己的创作后，她也主动协助其他组员，加快巨幅长卷的创作进度。
-
-她坦言，这类活动不仅让参与者有机会亲身接触中华文化，也提供了一个与志同道合者交流的平台。
-
-“如今越来越少人接触这类传统文化活动，因此能够每年举办这样的活动并不容易。我很开心能在农历新年前夕与大家一起创作，感受浓浓的新年气氛。”
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/af43b71b3bf712fcb001a2838c5f14a4.jpg?w=1200&ssl=1&quality=75"></div>
-
-另一方面，49岁的张佩君分享，自己过去几年主要负责书写一个大字，今年则进一步挑战绘画生肖羊及象征丰收的葡萄，逐步从书法跨足绘画。
-
-她说，从龙年、蛇年、马年到今年的羊年，自己每年都有参与相关创作，过去以书法为主，如今则开始尝试绘画，感觉自己在艺术方面不断进步。
-
-她坦言，看到自己的绘画技巧逐渐提升，也让她颇有成就感，尤其能够与一群热爱中华文化的人聚在一起交流及传承文化，更是难得的体验。
-
-標籤：仁嘉隆、佛光山东禅寺、羊年
 
 
 ---
@@ -1836,7 +1808,7 @@ JPS将根据各地区的优先程度，决定需要采取行动的地点；地�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fcf9cdfe959502f18b4b701f7ab0102b2.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fca8f95b4fdb68b7d79777c9d662675aa.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/ca8f95b4fdb68b7d79777c9d662675aa.png?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南10日讯） 巴生港口成功跻身全球十大最繁忙港口，但业界提醒，真正的挑战才刚开始；政府必须在人才、基建与规划三方面同步发力，才能稳住领先地位。
 
@@ -1906,7 +1878,7 @@ JPS将根据各地区的优先程度，决定需要采取行动的地点；地�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F9d17bb6a570afe1b37bc281d259f9e5c.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fca8f95b4fdb68b7d79777c9d662675aa.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/ca8f95b4fdb68b7d79777c9d662675aa.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F4f26e7c3c8c1ad3c8846bb1db8e61c1b.jpg&q=75"></div>
 

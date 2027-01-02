@@ -10,7 +10,7 @@
 
 Published 2 January 2027 12:49 pm
 
-Updated 3 hrs ago, 4:32 pm
+Updated 4 hrs ago, 4:32 pm
 
 澳洲氣象局預測，其中一股天氣系統預計周五及周六於北領地 Top End 對開海岸形成，隨後向東南移動，進入 Gulf of Carpentaria。
 
@@ -512,7 +512,7 @@ Kevin Tong 父親來自香港吉澳，1950 年代抵達位於西澳雅烏魯原�
 
 Published 2 January 2027 12:10 pm
 
-Updated 7 hrs ago, 12:34 pm
+Updated 8 hrs ago, 12:34 pm
 
 By Fujia Yang , Rachael Knowles
 

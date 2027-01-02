@@ -1,3 +1,13 @@
+### Germany news: Industry expects surge in electric vehicle sales
+
+*2027-01-02 09:20*
+
+Germany's auto industry forecast a 31% rise in electric car registrations in 2027. Meanwhile, women hold a record share of executive board seats at Germany's biggest listed firms. DW has the latest.
+
+標籤：News
+
+
+---
 ### From asylum rules to citizenship: How Europe has changed for migrants
 
 *2027-01-02 08:52*
@@ -185,16 +195,6 @@ This year has been tough for Turkey's LGBTQ+ people. Activists fear the situatio
 Despite a few glimmers of hope, the German government continues to face major foreign policy challenges. Meanwhile, Germans are growing weary of war and crises.
 
 標籤：Germany
-
-
----
-### India news: Race to find dozens missing under snow in Kashmir
-
-*2027-01-01 05:22*
-
-A massive avalanche struck Gund Gul Sheikh village in Kashmir's Gurez valley, with as many as 65 people feared killed. Rescue efforts are being hampered by heavy snowfall and poor visibility.
-
-標籤：News
 
 
 ---

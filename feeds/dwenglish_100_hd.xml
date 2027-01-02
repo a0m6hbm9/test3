@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2027-01-02T08:52:00+00:00</updated>
+  <updated>2027-01-02T09:20:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/germany-news-industry-expects-surge-in-electric-vehicle-sales/live-80334754?maca=en-rss-en-all-1573-rdf</id>
+    <title>Germany news: Industry expects surge in electric vehicle sales</title>
+    <updated>2027-01-02T09:20:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Germany's auto industry forecast a 31% rise in electric car registrations in 2027. Meanwhile, women hold a record share of executive board seats at Germany's biggest listed firms. DW has the latest.
+</p>]]></content>
+    <link href="https://www.dw.com/en/germany-news-industry-expects-surge-in-electric-vehicle-sales/live-80334754?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Germany's auto industry forecast a 31% rise in electric car registrations in 2027. Meanwhile, women hold a record share of executive board seats at Germany's biggest listed firms. DW has the latest.</summary>
+    <category term="News"/>
+    <published>2027-01-02T09:20:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/from-asylum-rules-to-citizenship-how-europe-has-changed-for-migrants/a-80218212?maca=en-rss-en-all-1573-rdf</id>
     <title>From asylum rules to citizenship: How Europe has changed for migrants</title>
@@ -218,17 +229,6 @@
     <summary>Despite a few glimmers of hope, the German government continues to face major foreign policy challenges. Meanwhile, Germans are growing weary of war and crises.</summary>
     <category term="Germany"/>
     <published>2027-01-01T05:35:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/india-news-race-to-find-dozens-missing-under-snow-in-kashmir/live-80329519?maca=en-rss-en-all-1573-rdf</id>
-    <title>India news: Race to find dozens missing under snow in Kashmir</title>
-    <updated>2027-01-01T05:22:00+00:00</updated>
-    <content type="html"><![CDATA[<p>A massive avalanche struck Gund Gul Sheikh village in Kashmir's Gurez valley, with as many as 65 people feared killed. Rescue efforts are being hampered by heavy snowfall and poor visibility.
-</p>]]></content>
-    <link href="https://www.dw.com/en/india-news-race-to-find-dozens-missing-under-snow-in-kashmir/live-80329519?maca=en-rss-en-all-1573-rdf"/>
-    <summary>A massive avalanche struck Gund Gul Sheikh village in Kashmir's Gurez valley, with as many as 65 people feared killed. Rescue efforts are being hampered by heavy snowfall and poor visibility.</summary>
-    <category term="News"/>
-    <published>2027-01-01T05:22:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/the-world-celebrates-beethoven-s-bicentennial/a-80278947?maca=en-rss-en-all-1573-rdf</id>

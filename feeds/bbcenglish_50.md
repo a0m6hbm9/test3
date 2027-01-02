@@ -62,11 +62,11 @@ Four people who set goals at the start of this year and achieved them reveal how
 
 
 ---
-### Kashmir villagers tell BBC they dug for avalanche survivors for days
+### Kashmir's locals become lifeline for tourists stranded in snowfall
 
-*2027-01-01 17:37*
+*2027-01-01 22:23*
 
-Local people were left to search for survivors on their own as mobile networks were down and roads blocked.
+Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals.
 
 
 ---
