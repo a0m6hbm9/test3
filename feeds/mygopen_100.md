@@ -46,6 +46,7 @@
 
 慢性腎臟病患者飲食禁忌多，是不是少吃點就不會有問題？
 
+
 ---
 ### 【誤導】網傳台灣取消中國貨品輸入限制？什麼都能寄？仍有諸多限制！務必先至國貿署官網查詢
 
@@ -70,6 +71,7 @@ MyGoPen 檢視網傳訊息貼文者，發現出自 Facebook 用戶「」，這�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEixfn3sQYKe7mSeX3AcAgAc_WjvK7DVedHhfXmKiACU5QTwcoPbLE7i6G2OHmlqEB3i6Zl4vGWouPX2cs3pg-SPig2nvMwMTWXhNo-eiv7TWKwZvJNYHU-GY1q926Pgi5DWr2DlUW0-0JqRJ-7zdl-rzsvbIQ4fSNHCwpIHSP7tj5ObLl-9TEPBDxeNdms%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202027-01-01%2520%25E4%25B8%258B%25E5%258D%25886.15.17.png&q=75"></div>
 
 建議民眾從中國購買任何商品，可先至國貿署「」，確認是否合規再行購買
+
 
 ---
 ### 【易誤解】網傳1220遊行雇主團體比移工團體更早申請路權？與事實不符！申請時間相差約半個月
@@ -99,6 +101,7 @@ MyGoPen 檢視網傳訊息所附影片，可以找到「社團法人台灣失能
 移工團體則是在 11 月時即申請集會遊行，不過在 12 月 12 日時，通知將集合地點，從東一門改往西三門，但按照時序來看，移工團體確實較早提出集會申請
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEi9wKkeMCMptFf44JzoZcrSZaK2poRuRk1KBMhOu0XbPY0bpDci5HAK25niMMZNAuuojXV4hPWb202Uhr02gL0opakN2h9ZLG9Vss9x5njLs4wn_4sOTcJM8TeeAAjJ13zyMDhtgReXHaLqmsmnBmZug6gZhVj7E74Pd_MvSpIw4DPxDMW0-DJ5-cEH6q8%2Fs1237%2Fimage1.jpg&q=75"></div><p align="center"><em>台北車站遊行路線與兩團體集會地點比較圖</em></p>
+
 
 ---
 ### 【錯誤】英法通聯紀錄曝光？密謀拖延烏俄戰事到2029年？網傳通聯紀錄日文錯誤百出
@@ -136,6 +139,7 @@ UK and France offer blundering justifications for leaking Burnham’s conversati
 A joint statement from Downing Street and the Élysée Palace: 4 December 2026
 
 Déclaration conjointe de Downing Street et du Palais de l’Élysée.
+
 
 ---
 ### 【易誤解】網傳9名移工吸毒撥打1955拒離境？吃住全民買單？時序、細節皆與事實不符
@@ -186,6 +190,7 @@ Déclaration conjointe de Downing Street et du Palais de l’Élysée.
 
 《受聘僱從事就業服務法第四十六條第一項第八款至第十一款規定工作之外國人臨時安置作業要點》
 
+
 ---
 ### 【查證】網傳住院整合照護153家醫院名單、每日自費0至1050元？政策屬實！應確認病房與收費條件
 
@@ -229,6 +234,7 @@ MyGoPen 查詢健保署公布的，。 醫院依病人病情與需求配置護�
 
 各年度核定院所、病房、收費、服務內容及適用條件，請以、及醫院最新說明為準，實際床位請直接向院方確認
 
+
 ---
 ### 【查證】網傳「13家銀行盜轉案一次看懂」影片？多為誤載不明App！非銀行系統遭駭
 
@@ -255,6 +261,7 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「時事懶
 中央社引述金管會銀行局 12 月 8 日的說明
 
 網傳所稱的 418 人，是另一起永豐銀行新網銀交易系統遭駭事件的受影響客戶數，不能與前述 13 家銀行的通報混為一談
+
 
 ---
 ### 【錯誤】突發心肌梗塞不能平躺？速效救心丸能救命？醫揭保命關鍵：速打119啟動「7D」搶救
@@ -295,6 +302,7 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「時事懶
 
 硝酸甘油是用來搶命、急救用的，絕對不能亂吃，上述提到左心與右心的問題，硝酸甘油比較適合左側心肌梗塞的病人；但如果是右心的冠狀動脈塞住，基本上就不能吃硝酸甘油，因為硝酸甘油會擴張血管，吃了血液反而更回不到心臟、會更不舒服
 
+
 ---
 ### 【誤導】社群大量流傳普發現金1萬元登記與領取時程表？非官方資訊！應以財政部公告為主
 
@@ -319,6 +327,7 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「時事懶
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhP86lpaypoQhSAlHVulJc2bEXgmtm-JAPvbjccX-2wcqgiypzXdwHAXGsDHUNhTX0T1X95IcRvwUog6RCpfdDMSyonKBbUQ3gFAGVxggknFi-iGoOmwKlETM-nB3M54d8k26LqRgsjEQvMtPhdbFlMmYXvePBK21xSyu1nH53skwpDQfH69rG5tv9MZ74%2Fs1600%2F958232319_17965098321267470_3087989293702915836_n.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiJbVnSS87a8C8N4QwcNJ8EWYqW9Gi0X9eZ3-EMTb7Hal-CMYlsoNwsiMZlonS5Dacqyj4C7IjQeaSj2ZltdTYVWePooS6cS2R8QHxLt-cM_K7aTeAJGZBbWF4dzO1G4fYOkgYaaUnOh0ANg5T33Apr1Ds2MNd8mDpN1cSmQw4KSeeEnI900uH13BaKHo8%2Fs1600%2F970465943_1637182035116523_6716884788364365564_n.jpg&q=75"></div>
+
 
 ---
 ### 【查證】網傳台灣市面出現新型偽造千元鈔票？確實為假鈔！謹記防偽辨識三口訣
@@ -350,6 +359,7 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，可以找到網�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj99Swo2ZV6pVzRNMckXuIMd8678al0zYkSgg0G2cQrqzZ1tiqJmE8NES5-DvKRUuUfF87_L_EcnF4MlBFARVukoGzqfSmvHeBIhTDz720ffXAsBFyP3Op7XA3uq9vwmbY44IyvkucyHiUHekaVMbxSSmgGHcDI3cv-G9LIifmKSajof3mFOex_J_oVKM4%2Fs1920%2Fimage3.jpg&q=75"></div><p align="center"><em>MyGoPen：真假千元鈔票辨識對照圖</em></p>
 
 《金融機構處理偽造變造仿造新臺幣券幣辦法》
+
 
 ---
 ### 【詐騙】統一發票逾期還能補領？還要求加財政部LINE帳號？假冒財政部騙個資！無此機制
@@ -390,6 +400,7 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，可以找到網�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh0aDPRQo0OKgPzf6y0z9veDRhPT2C1FqKVSt3iRTK8g1CghapZHs64AGBIuM1oYs6vTvgvVR_Pdi5pJyl6XQyotuYwoFuxTukKF9h2AYxu4XZhQ5eqsbEEwsbvyis8ssg2C9yGbXk_FNSFFeOVj_GJungPjZ3l1kbLers7ZalddRFkyY9sAwNc5jDq3Oo%2Fs1600%2Fimage2.jpg&q=75"></div><p align="center"><em>MyGoPen 發票逾期補領詐騙防範圖卡</em></p>
 
+
 ---
 ### 【易誤解】川普稱北京若攻台「距離太遠、無能為力」？非近日公開談話！省略美記者轉述脈絡
 
@@ -420,6 +431,7 @@ TVBS 新聞的 Facebook 原始貼文
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEje4giC6bj2yEf4Ll9IuKLIpeMskoazIIuqwg72hmAtRb15wkhNZbApA4A4b7Ihpbw68ZYXB2xckD4-a_Vusg-BPhzrZFJD_b2g68qBG0vBBwsbNPW3V2OA6h_pd_l7WajUydElmIVjZV7da3FVGA8o5kOb5qxlmVpKyBR_2g1TUlyIaEUHn48BdHxKpQc%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-12-30%2520%25E4%25B8%258B%25E5%258D%25885.45.01.png&q=75"></div>
 
 美記者揭川普「台灣真心話」 認：離台太遠、北京動手也無能為力
+
 
 ---
 ### 【錯誤】世衛組織X平台發布最新警告？全球新冠疫情急遽升溫？非官方帳號！近期並無相關疫情警示
@@ -454,6 +466,7 @@ WHO COVID-19 dashboard
 
 WHO TAG-VE Risk Evaluation for SARS-CoV-2 Variant Under Monitoring: PJ.2.1
 
+
 ---
 ### 【資安】親友在LINE傳「2027年最新稅務審查通告」壓縮檔給你？當心惡意程式！別下載或用電腦開啟
 
@@ -486,6 +499,7 @@ WHO TAG-VE Risk Evaluation for SARS-CoV-2 Variant Under Monitoring: PJ.2.1
 若執行了附件內的檔案，立即中斷該裝置的 Wi-Fi 或有線網路，找資訊人員或可信任的技術支援協助
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgFrZn39AUWne7jENeipK8VEiIvaGxLU5_47fTzH2N3Kh1bfKrAYZD8Tz8p7nXCj4mSFHvVJYnn90xedHOvozIXe5V430FK8AO1i38EjqdVBa33V5x6b7fKS_mtiAVeG-BaA1eYhq8IPEzKEtzoGZLSZokOTwmKwdQVoL-PaDz5rNbkPDmvOPWlXWVtY68%2Fs1600%2Fline.jpg&q=75"></div>
+
 
 ---
 ### 【查證】LINE沒綁電話會被刪、網頁版明年停用？整理3大官方公告與帳號檢查重點
@@ -521,6 +535,7 @@ LINE 推出帳號設定檢查，並將在2026年底刪除僅連結臉書、未�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh6qBEW0aPsYsfmExVzz_syJ65bHPb53eS6CyxKlnINaRIw1s9zVsm_-xtQWFVWmlA0dfb1Na81xxVK5p43kMjgiZVUdEtby4jtrf2M06kej-FVjWjv_pUlaRS3iRdUuN1s88azYnQLPFM9azkDE0R1YIBkgd_iuTB57ISbr2cJtWIjLRNq189XcoPkjMU%2Fs1600%2Fimage2.png&q=75"></div>
 
 Chrome 版及 Whale 版 LINE 將於 2027 年初退場
+
 
 ---
 ### 【易誤解】枸杞泡水喝不到玉米黃素？枸杞乾比護眼保健品有效？研究劑量不同！不能直接比較
@@ -575,6 +590,7 @@ Chrome 版及 Whale 版 LINE 將於 2027 年初退場
 
 糖尿病患本身的血糖控制不佳，造成了眼睛黃斑部病變，如果為了改善黃斑部去吃含糖量高的枸杞，結果反而讓原本的血糖病情更嚴重
 
+
 ---
 ### 【錯誤】網傳西門町大批印度移工載歌載舞影片？誤導描述！實為奎師那學會壇車節活動
 
@@ -605,6 +621,7 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 Facebook 粉專「雜質�
 目前台灣引進印度移工的數量仍為 0 人，傳言聲稱「10 月開始引進印度勞工」的說法，與實際情況不符
 
 C0006｜A91｜遊行跳舞｜20261206_Ratha Yatra｜Chariot Parade in Taipei Taiwan｜Hare Krishna Taipei｜壇車節｜ISKCON｜
+
 
 ---
 ### 【易誤解】網傳影片：臺灣沐浴乳甲醛標準是歐盟100倍？混淆總量上限與警語門檻
@@ -637,6 +654,7 @@ C0006｜A91｜遊行跳舞｜20261206_Ratha Yatra｜Chariot Parade in Taipei Tai
 
 消基會：2026 化粧品類防腐劑調查測試
 
+
 ---
 ### 【錯誤】網傳賴清德出席紅毛港保安堂日軍慰靈祭照片？合成影像！賴清德未出席過相關活動
 
@@ -663,6 +681,7 @@ MyGoPen 檢視網傳訊息所附圖片，確認這是社群平台 Threads 的發
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEi7izyhVHpphj18b8bqvxa1-tMTC88n-Qk815bmsSDu5H51BJdxWD1uRf6g7DOz2iie0ooqBlDnydlLpCNLJZvFSDLl7uLvYQb2c6xuqivWD9kZotWWOi-PGgY7JlqbeYz9h0XrhJbKGFy1mZz0YRiJXSAwo_QNR08uJ1oKQbhYL6KaHm7lEgGcnciDho4%2Fs1920%2Fimage1.jpg&q=75"></div><p align="center"><em>網傳合成圖片與賴清德向八田與一銅像獻花的原始照片對照</em></p>
 
 台灣部分如、、等人也曾出席過相關活動，但賴清德過去並沒有參與保安堂的活動
+
 
 ---
 ### 【易誤解】桃園招募僑外生開公車、每人領33萬？去脈絡化描述！省略補助內容與資格條件
@@ -703,6 +722,7 @@ Facebook 短片以「移工補助33萬」為題，轉載中天新聞畫面；新
 
 畢業僑外生覓職期間延長居留參與本市大客車駕駛培訓就業計畫
 
+
 ---
 ### 【錯誤】媒體捕捉G20峰會上川普餵習近平吃蛋糕？AI生成影像！穿著打扮與真實畫面不符
 
@@ -727,6 +747,7 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現網傳影�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh0t_-voT8W7e-ahqNVmZhbvIreJqbj-8-fT1p83e43N7_Hbzxr8AzV9la_lQFSpnevFqU_f7f-9WiusGqmobYErGcCSIxft_R_g_oFdXsfg_H2aa35gmyHNFEOrtNAKIsL9SvK2hYu7ao6ec60Lm3Y7QOWG83cQIVCwmCBkbc2-PJJQpdI7L_Y_pUnsU4%2Fs1920%2Fimage1.jpg&q=75"></div><p align="center"><em>網傳影片連續畫面，顯示習近平的手與盤子重疊</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiU_Ur3AuSGZNi9sOylgKbLhkZqefqdmW2uoTRbQHxWEbsL_nYFm_x-1dofoAvFjbCJDmLmckmzvD2j_fooUmBDXX7Ikz956hR2Yut1vCKt_FEMWvY6mD__hLE_wfiLYvD6ePQ7bOvO_Bn_ui6PtysV3mMXXvo97WPRSkdMLaveBgo2grEmxXNg4s6aU2c%2Fs1999%2Fimage3.jpg&q=75"></div><p align="center"><em>Attestiv DeepScan 的網傳影片檢測結果</em></p>
+
 
 ---
 ### 【詐騙】收到蝦皮、台灣Pay異常消費通知？當心假客服LINE騙你「取消扣款」！看懂官方公告與真偽辨識
@@ -763,6 +784,7 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現網傳影�
 
 近期不法人士假冒「台灣 Pay」名義發送異常消費簡訊提醒
 
+
 ---
 ### 【易誤解】網傳兩千移工2027年取得永久居留權？門檻過低？簡化脈絡！須符合多項條件才能申請
 
@@ -788,6 +810,7 @@ MyGoPen 檢視網傳訊息所附影片，可以找到於 2026 年 12 月 10 日�
 
 《行政院經濟建設委員會第 1231 次委員會議紀錄》
 
+
 ---
 ### 【錯誤】網傳新冠PJ.2.1變異株喉嚨痛兩倍、是新冠2.0？勿過度解讀！世衛與疾管署澄清
 
@@ -810,6 +833,7 @@ MyGoPen 檢視網傳訊息所附影片，可以找到於 2026 年 12 月 10 日�
 傳言提到「口罩戴好、酒精準備好」、「PJ.2.1變異株是新冠 2.0」。MyGoPen 查詢具代表性的公開資料，衛福部疾管署於 12 月 10 日發布，提到： （1）依國內 SARS-CoV-2 變異株監測資料顯示，迄今維持檢出 1 例感染 PJ.2.1 境外移入病例。（2）疾管署並已於今年 12 月 4 日發布新聞稿說明世界衛生組織（WHO）對全球公共衛生造成的額外風險為低，目前國內尚未監測到本土病例。（3）國內供應的 2 種廠牌公費新冠疫苗，對於包含 PJ.2.1在內的目前國內外主流變異株都安全有效。 此外，疾管署也曾於 12 月 4 日發布，提到： （1）新冠病毒 PJ.2.1 變異株於全球病毒定序占比快速上升，由第 33 周的 1.0%上升至第 41周的 11.6%，尤其以美洲及歐洲地區較為明顯。（2）依據 WHO 資料，全球占比以變異株 XFG 為多，其次為 JN.1 及 PJ.2.1；鄰近國家中，香港疫情處低點，汙水監測顯示變異株占比以 PJ.2.1 的 71.4%為主。（3）現有研究顯示，該變異株的免疫逃脫能力並未顯著增加，預期現行新冠疫苗仍具保護力。目前尚無證據顯示該變異株會增加疾病嚴重度、或影響現有抗病毒藥物的療效及快篩檢測效能，但相關研究資料仍有限，須持續監測及評估。（4）我國於 11 月 27 日檢出 1 例自印尼移入的 PJ.2.1 變異株個案，將持續密切監測國內外疫情及病毒變異株流行趨勢。 而媒體也在當天記者會後該名病例： （1）30 多歲本國籍男性，11 月 16 日在印尼當地發病、17 日入境，因發燒、鼻塞等輕微呼吸道症狀，於機場自願接受採檢確診。（2）新變異株 PJ.2.1 是「跳躍式演化」（saltation）的產物，也就是病毒並非在人傳人的過程中一點一點變異，而是在一次演化躍進中出現大量突變，已在全球至少 18 個國家檢出。 由上述官方資料可知，PJ.2.1 的風險仍低，但傳言以口罩、酒精、新冠 2.0 等內容暗示疫情嚴重，傳言錯誤。 傳言提到「比他還可怕兩倍，喉嚨痛兩倍，皮膚碰到水就會痛…」。MyGoPen 查詢發現，世衛於 2026 年 11 月 19 日進行，認為： （1）綜觀現有證據，在低度信心水準下，PJ.2.1在全球造成的額外公共衛生風險被評估為低。Considering the available evidence, the additional public health risk posed by PJ.2.1 is evaluated as low at the global level, with low confidence.（2）目前尚無足夠的臨床數據來確定 PJ.2.1 是否與疾病嚴重程度增加有關。Comparative clinical data are insufficient to determine whether PJ.2.1 is associated with increased disease severity. 此外，美國國家廣播公司 「PJ.2.1 沒有任何特殊的症狀」（no distinctive symptoms），該報導也引述當地醫學中心感染科專家的說法：「感染 PJ.2.1 後的表現與其他 Omicron 變異株非常相似，常見症狀仍以咳嗽、發燒、喉嚨痛、流鼻水為主」。 由上述資料可知，傳言說「比他還可怕兩倍，喉嚨痛兩倍」，傳言為錯誤資訊。 總結而言，網傳「口罩戴好、酒精準備好」，並宣稱 PJ.2.1 變異株是「新冠 2.0」、更可怕兩倍、會導致喉嚨痛與皮膚痛等說法。但根據衛福部疾管署與世界衛生組織的公開資料，PJ.2.1 的「額外公共衛生風險」為「低」，目前無證據顯示會增加疾病嚴重度，現行公費疫苗亦具保護力，傳言為錯誤資訊。
 
 （一）疾管署：WHO 評估為全球額外風險低
+
 
 ---
 ### 【錯誤】網傳移工失聯不算曠職、雇主不能解約的圖卡？不實說法！符合要件可終止契約
@@ -847,6 +871,7 @@ MyGoPen 檢視網傳訊息所附影片，可以找到於 2026 年 12 月 10 日�
 12 月 18 日：移工失聯，雇主依法可終止勞動契約
 
 12 月 16 日：家庭幫傭個案及遞補空窗期說明
+
 
 ---
 ### 【誤導】長榮開通印度直航，桃園移民署擠滿辦簽證？偷開放印度移工？混淆航線開通與移工政策
@@ -891,6 +916,7 @@ MyGoPen 檢視網傳訊息所附影片，可以找到於 2026 年 12 月 10 日�
 
 並未公告開放印度為移工來源國，雙邊行政作業及執行細節仍在磋商、評估，沒有引進時間表；在正式公告前，任何人或仲介都不得引進印度移工
 
+
 ---
 ### 【錯誤】網傳GNSS基準站具有高輻射？會發射強電磁波？誤解描述！主要功能為接收訊號
 
@@ -915,6 +941,7 @@ GNSS 基準站會發射強電磁波危害人體？
 與基地台的差別，在於其通訊對象為衛星，電磁波輻射之方向較具侷限性（朝上空中），且為通訊使用，其輻射強度有限，不至於影響人體健康
 
 它比較像一般車輛上的 GPS 接收器，最主要功能是「接收」衛星訊號，這部分並不會向外發射高功率的非游離輻射（電磁波）
+
 
 ---
 ### 【誤導】網傳新北護理之家「地下暗房」黑幕曝光影片？改編案件！事件混雜虛構情節
@@ -955,6 +982,7 @@ GNSS 基準站會發射強電磁波危害人體？
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiUQ1R_tCuMhOuZDHuR__e1MeX5OjRDzUheEXyoj4jAqQE5Z7VzHVipb1kIxXLmOEQclk0JSyWOyAG2FWxGKQo_7oek-8EQ4DpKJthE0onaZL9IGlDIbR2tJCg7FhKPzsfkMooSKwygn5Jd8p9faemgSFK97Ib6XVIKdA7xPOtCrdo75ltezxSgE1hCeY8%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-12-16%2520%25E4%25B8%258B%25E5%258D%25885.20.47.png&q=75"></div>
 
+
 ---
 ### 【易誤解】川普與習近平在G20期間談台灣？點名賴清德？混淆中方轉述與川普的公開發言
 
@@ -994,6 +1022,7 @@ President Trump’s Blockbuster G20 Summit Delivers Historic Trade and Security 
 
 有關中國官媒於12月16日報導稱川普表示美方對台立場不變，不支持台灣領導人的想法和舉動事，外交部回應如下：
 
+
 ---
 ### 【錯誤】網傳聖誕節、平安夜是八國聯軍攻入北京後所訂？資深謠言！混淆火燒圓明園與八國聯軍之役
 
@@ -1030,6 +1059,7 @@ Solemnity of the Nativity of Our Lord or Christmas
 Highlighting the Holidays: A Tale of Two Publishings
 
 A History of Royal Christmases
+
 
 ---
 ### 【錯誤】網傳幫幼兒打疫苗醫師可賺8萬美元獎金？去脈絡化！曲解預防醫學獎勵機制
@@ -1080,6 +1110,7 @@ Fact check: Physician incentive programs are based on quality measures, not volu
 
 Posts exaggerate insurance incentives for child vaccinations
 
+
 ---
 ### 【錯誤】川普下令將梁傑財案涉案3名青少年的父母驅逐出境？虛構內容！訊息源自X假資訊帳號
 
@@ -1108,6 +1139,7 @@ MyGoPen 以「川普、梁傑財、驅逐出境」等關鍵字進行搜索，發
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjPJiqkvo9FcVUvUYIOfgcGsyQeBUhO5ajvyYmjq5920YAPQoiaH_LA1wJksE4bzzDZf-BqfHI3btTUVZFqgvkvEO6IltEV25iJJYRGi66vLN0D3KjoDl0R8K5g5VsRHpytepiWWGReOod4Ig6EHxionOBBeRZXtdwKXBzThLLiJlxiUz5IXxDCreRPMoY%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-12-15%2520%25E4%25B8%258B%25E5%258D%25886.13.11.png&q=75"></div>
 
 「@jimmieX07」經常發布未經證實的資訊與陰謀論，他的慣用手法是轉載「@RealMadridxtrac」、「@brimscr10」等模仿帳戶發布的貼文，再以「突發新聞」的方式撰寫虛假報導，或是使用 AI 生成相關內容，「@jimmieX07」發布有關川普的發言片段，都是 AI 影像，不是真實畫面
+
 
 ---
 ### 【錯誤】川普宣布提供永久居留權給梁傑財妻兒？誤導描述！僅批准赴美簽證
@@ -1142,6 +1174,7 @@ Trump thanks Xi for helping Jacky Liang’s family travel to US for funeral
 
 Jacky Liang's 11-year-old son, now in the US, awaits father's funeral after deadly NYC subway attack
 
+
 ---
 ### 【錯誤】社群流傳馬喰町站推人落軌案監視器畫面？AI生成影像！日本警方未公開畫面
 
@@ -1173,6 +1206,7 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現、等媒�
 
 「日本の地下鉄好きで車掌になりたくて留学」と同じ寮の知人、母親との電話の様子も 中国籍の男は反省の言動なし 駅で女性突き落とし
 
+
 ---
 ### 【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習
 
@@ -1203,6 +1237,7 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現、等媒�
 一站式講習開辦後，失聯問題有明顯改善。一站式講習開辦前，2022 年外籍看護的失聯率是 3.85%，一站式講習開辦後，2025 年外籍看護的失聯率下降到 1.81%
 
 針對近期網路流傳關於失聯移工相關言論的聲明
+
 
 ---
 ### 【易誤解】日本店員提醒合利他命EX Plus長期吃會害神經病變？片面解讀！屬指示藥非日常保健品
@@ -1244,6 +1279,7 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現、等媒�
 （三）「飲食攝取上限」國際差異大 美國 100、臺灣 80、澳洲 50、歐盟 12
 
 日常飲食的上限量臺灣是 80 毫克、澳洲 50 毫克，而歐盟食安局（EFSA）的標準更低、上限是每天 12 毫克，相比之下顯得很少，可見各國訂定上限有各種考量
+
 
 ---
 ### 【錯誤】網傳紐約廚師梁傑財之死不存在、實為割器官？陰謀論文章！捐贈器官為家屬決定
@@ -1298,6 +1334,7 @@ Mayor Zohran Kwame Mamdani
 
 'We Hope His Life Can Go On': Slain NYC Chef Jacky Liang's Family Chooses To Donate His Organs To Save Lives
 
+
 ---
 ### 【錯誤】網傳高市早苗痛批中國威脅、評論馬喰町站命案？非近期影片！挪用2024年片段
 
@@ -1326,6 +1363,7 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現網傳影�
 可以找到（ANN News）於 2024 年 9 月 19 日在官方 YouTube 頻道發布的影片
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEixQiMPmw_8Io2Is81NPOcYIeDWHUouvS-ofv0UO-Mty4IFqqPN-1tckwO-ALgBM5S3tKS-NQV-vTYr2UQt4apUpbzAPUs-EOl9R6r0lqDTWP6ggrnTZgxCwZ5IyEHrcpA7S6dbbg8RpyBY_ze09s1jpr2rM4Kk0hLujVER5F_pYI9sKa03WsjkWPBxlXc%2Fs1600%2Fclipboard.jpeg&q=75"></div>
+
 
 ---
 ### 【查證】網傳LINE「相簿項目資訊」與「聊天室資訊」設定沒關個資外洩？比對官方條款與實際影響
@@ -1366,6 +1404,7 @@ LINE 可依條款使用你傳到 LINE 相簿的新舊照片、影片和附帶的
 
 同意提供相簿項目資訊後可以使用哪些功能？
 
+
 ---
 ### 【查證】網傳鋁箔紙烤雞翅擠檸檬汁會溶出鋁的AI短劇？食藥署提醒：烤熟移除再調味
 
@@ -1392,6 +1431,7 @@ LINE 可依條款使用你傳到 LINE 相簿的新舊照片、影片和附帶的
 食藥署提醒，酸性物質會侵蝕鋁箔紙，建議食材煮熟移除鋁箔紙後，再添加醋、檸檬、番茄醬等酸性物質
 
 （二）酸性食物用鋁製炊具烹調會溶出更多鋁
+
 
 ---
 ### 【易誤解】網傳美民調僅11%支持出兵、不值得為台開戰的報導？去脈絡標題！77%受訪者支持不同形式援台
@@ -1425,6 +1465,7 @@ Responsible Statecraft 原文
 標題卻省略這個條件，並把個人引語擺在「民調」前
 
 YouGov 民調原始題目與結果（第 4 頁、第 24 題）
+
 
 ---
 ### 【詐騙】收到Apple、和欣客運、國泰航空iMessage異常扣款通知？當心偽冒LINE客服！教你設定保護自己
@@ -1471,6 +1512,7 @@ YouGov 民調原始題目與結果（第 4 頁、第 24 題）
 
 若無使用 iMessage，建議直接關閉
 
+
 ---
 ### 【錯誤】網傳手指突然出現這種小水泡是大病前兆？無關內臟毒素！皮膚科醫：實為汗皰疹
 
@@ -1508,6 +1550,7 @@ YouGov 民調原始題目與結果（第 4 頁、第 24 題）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiwy2eML66d6FEDPS9GPoDKdX6IDv4J72ApZ3ytPB1fAaxVfs8g-rSF7OGqa-8Xipw8tFvXTN01SzzFt5WUK4kb6zRum5GwmsYEedbeFNh772jyewougIUVtASzWiuIVLnVulHlQ_zrG3sDHSWhaPJLnlvQwplfQibU-bshwGq2gUoI1Q9ep2_Z5Srqr6Y%2Fs1600%2Fclipboard.png&q=75"></div><p align="center"><em>食藥署汗皰疹衛教插圖</em></p>
 
+
 ---
 ### 【錯誤】網傳「賴清德下令直接打」開火權下放？共軍一越界就打？虛構內容！出自YouTube農場頻道影片
 
@@ -1536,6 +1579,7 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現網傳訊�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEia-DwPSjFjISkQxK446zVWf6-2eCi1lDJoBgW8_wp9bEFx7mWB77UkUoFucp94f_SDvSovwl77itlm-EAath4ZX8YKs2F9pxQ4AQ4-SlyW_mVzkoGRbuC3A2lNhVIv-uWjR2UjsTnwhNa-llflsO-H9vfETs8RuOYdrQrHJ7RTbI2CSj9YvSxKPLC6M2c%2Fs1600%2Fclipboard.jpeg&q=75"></div><p align="center"><em>YouTube 頻道截圖</em></p>
 
 並沒有找到總統府、國防部有發布過相關新聞稿，台灣的電視媒體與報章雜誌亦無刊登報導，可以得知「賴清德下令開火權下放」的說法，並無任何實質證據可以佐證
+
 
 ---
 ### 【詐騙】Threads流傳當選市長就送筆電？留言加LINE好友？當心釣魚網站！假客服誘騙轉帳
@@ -1590,6 +1634,7 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現網傳訊�
 
 凡非現場親自贈與，而是要求在網路上加私人 LINE 帳號聯繫領獎者，極高機率就是詐騙陷阱
 
+
 ---
 ### 【易誤解】新北江翠國中投開票所亂開票？現場不給攝影？實為加快流程調整分工！因拍特定人員才遭制止
 
@@ -1610,6 +1655,7 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現網傳訊�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhv0_BsA17hIl57OFxh5IyQ3-LR9npH0CuD7L_gHlk1yj-DZpYH5bmQ3eMn8GuY2M_d5EoQ-yj1TArKFFqGDM44hLdkdIsPj1l4Ebk57N21Gje6w1A83C0R14quDZ0bE-yP7jqyrCbHoYGs4fopXDC6ptlqu6-nlE3JR6r2XbJhyphenhyphen7LkNowPq9f8iF35Cjo%2Fs1216%2Fjiangcui-polling-screenshot.jpg&q=75"></div><p align="center"><em>江翠國中投開票所影片的社群流傳截圖</em></p>
 
 以「江翠國中、開票」等關鍵字進行搜索，發現網傳影片於 YouTube、Facebook 等社群平台皆有流傳，內容聲稱新北江翠國中投開票所發生選舉舞弊，有選務人員開票時整個人趴在選票箱內，難保有作票嫌疑，且現場一度不讓民眾錄影。 檢視新北市選委會公布的「」，光從影片畫面無法判斷使哪一投開票所發生的事情。 MyGoPen 實際詢問新北市選舉委員會，副總幹事黃堯章表示，經板橋區公所確認，，有關選務人員壓低身資一事，該投開票所主任管理員與主任監察員表示，該選務人員壓低身姿進票匭裡面檢票，是因票匭較深，必須彎腰進票匭內取票，位加速開票流程，由 1 位檢票員從票匭取出選票，交予唱票員身旁的管理員收取選票，再逐張給予唱票員唱票，投票匭開票完畢，也有向參觀席參觀民眾展示空票匭 新北市選委會表示，。 檢視規定，開票時每組分配原則是檢票員 1 人、唱票員 1 人、記票員 1 人、整票計票員 1 人，主任管理員得視人力多寡分配之。檢票管理員職務是「投票匭啟封後，將選舉票及公投票逐張檢取，立即轉交唱票管理員唱呼」。 上述可知，手冊規定檢票員 1 人，且選舉票因「逐張檢取」並立即轉交唱票員。不過實務上為了加速開票流程，主任管理員可以調整人力，以 1123 投開票所為例，因票匭深度較深，為避免檢票員不斷彎腰，因此分配一人在票箱檢票，交給旁邊的管理員後，再由管理員交給唱票員唱票。 部分民眾認為檢票員拿著「一疊選票」，再逐張給唱票員唱票，即為「先整票再唱票」，屬於違規行為，但實務上規範的違規整票方式，是唱票前「先把選票分類」再交由唱票員唱票。部分開票現場為了加快開票流程，手持一疊選票的作法，屬於選務瑕疵，尚難認選舉舞弊。 攝影方面，手冊也有「開票期間民眾攝影注意事項」規定，開票期間民眾攝影不得有下列行為： 1. 使用閃光燈、補光燈或其他光源。2. 攝影民眾或其所持有之器材越過參觀席。3. 攝影器材阻擋其他觀看開票民眾視線。4. 以言語、手勢等方式，指揮、干擾或中斷開票作業。5. 針對特定開票所工作人員進行拍攝。1123 投開票所最終開票結果，1 號蘇巧慧拿到 527 票，3 號李四川拿到 472 票。 總結來說，網傳影片是新北市板橋區 1123 投開票所的畫面，為了加快開票流程，設 3 個人負責檢票與唱票作業，攝影部分則是因主任管理員認為有民眾針對個人進行拍攝，因此出言制止。
+
 
 ---
 ### 【錯誤】網傳日本眼科醫師推「葉黃素噴劑」治白內障、免開刀？違背醫學原理！眼科醫師詳解
@@ -1672,6 +1718,7 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現網傳訊�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twhealth.org.tw%2Fuploadfiles%2Fimages%2FCP%25202018-05-16%25201.17.24.jpg&q=75"></div><p align="center"><em>正常眼睛及白內障示意圖</em></p>
 
+
 ---
 ### 【查證】網傳台中市長選舉出現重大缺失？唱票計票不一？屬選務瑕疵，已當場更正且核對無誤
 
@@ -1692,6 +1739,7 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現網傳訊�
 MyGoPen 檢視網傳畫面，可以得知拍攝地點在台中市北屯區 1175 投開票所，畫面顯示唱票員唸了兩次「3 號江啟臣一票」，但記票員卻記在何欣純的投票欄位，後續民眾出聲制止才修正，聲稱是嚴重選舉舞弊。 以「台中 1175 投開票所」等關鍵字進行搜索，發現 Threads、Facebook 等社群平台皆有流傳。根據台中市選委會於 11 月 30 日發布的聲明稿，。 台中市選委會說明，該投開票所於市長選舉開票期間，經現場民眾反映何候選人計票紙上多劃記 2 票，主任管理員隨即向在場民眾說明，並補劃記江候選人應有票數，同時留意先前多劃記何候選人的 2 票。後來實際開出何欣純選票 2 張時，有再次向民眾說明，將該 2 張實際開出選票，對應先前已劃記的票數，避免重複計入。 後續市長選舉開票完成後，該投開票所再次清點各候選人選票，逐一核對計票紙劃記數字，確認得票數與實際選票相符。1175 投開票所最終票數，何欣純 437 票，江啟臣 436 票。 總結來說，網傳影片屬於選務瑕疵，民眾出聲制止後已隨即中斷唱票，後續核對選票張數與選舉計票紙後，確認得票數與實際選票相同。
 
 表示經北屯區選務作業中心向該投開票所主任管理員查證，確認現場曾出現計票劃記與實際唱票進度不一致的情形，經現場即時說明及開票結束後重新核對，確認各候選人得票數與實際選票相符，尚無發現影響計票公正性的情況
+
 
 ---
 ### 【查證】LINE將於2026年底刪除「僅連結臉書、未綁定電話」的帳號？官方證實與3步驟綁定教學
@@ -1742,6 +1790,7 @@ LINE 將清除「僅連結 FB」且未綁定電話的帳號
 
 所有的綁定動作都只需要在自己手機的 LINE App 裡面操作就好，完全不需要透過任何「網頁」進行認證
 
+
 ---
 ### 【誤導】網傳洛杉磯強風和暴雨如世界末日畫面？非真實災情紀錄！影片實為AI生成
 
@@ -1772,6 +1821,7 @@ LINE 將清除「僅連結 FB」且未綁定電話的帳號
 洛杉磯確實有暴雨，市府曾宣布進入地方緊急狀態
 
 Los Angeles today（影片說明含 AI 製作標示）
+
 
 ---
 ### 【錯誤】網傳司法院代理院長謝銘洋在中國開公司、任政協委員？不實影片！混淆同名台商
@@ -1808,6 +1858,7 @@ Los Angeles today（影片說明含 AI 製作標示）
 
 福建省政协特邀委员谢铭洋：设民间信仰交流载体对接两岸交流
 
+
 ---
 ### 【錯誤】網傳台南投開票所唱票10次只記5票？合乎規定！選務人員依規複唱
 
@@ -1828,6 +1879,7 @@ Los Angeles today（影片說明含 AI 製作標示）
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEijtXmAklrq7-QKcKM_0fOZg8L16DoXl67Fc0KxtvZrXy3EuBzE2A7rUVLAhGUofvlRMSx7y3xTw9RhZ6UiRlQkhyphenhyphenpduYaEVa0i_hEijUgvrJv40of21KOHRHKKmFJ8AZCpNDKsaE0dErf3FcodexxTSYit3PE1IWrBgXTUk9VGqLz_Zkdyfy1A4XD0yH4%2Fs1600%2Fimage.jpeg&q=75"></div>
 
 MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，可以找到影音平台 TikTok 用戶「@www.twuho.com」於 2026 年 11 月 30 日發布的影片，Facebook 上也有相同的影片流傳，聲稱唱票人員喊「2 號謝龍介一票」喊了 10 次，記票人員卻只記 5 票，懷疑有作票嫌疑。網傳影片後半段有拍到選舉記票紙，可以得知拍攝地點為台南市南區 1224 投開票所，根據規定，唱票管理員在唱票時，用國語高聲唱出「○號○○○1 票」；記票管理員聽到每唱 1 票時，應即在選舉記票紙上各候選人號次、姓名及無效票下方格內，且「記票時每記 1 票應配合唱票員之唱呼，複唱 1 次。」 。總結來說，傳言不了解台灣的選舉實務，本來就規定唱票喊 1 次、記票複誦 1 次，因此，聽到 10 次「2 號謝龍介一票」，記票 5 次屬於正常開票流程，並無錯誤，網傳訊息不正確。
+
 
 ---
 ### 【誤導】網傳60年以來最反常的冬天？一天降溫10至15度成常態？勿過度解讀！多項數據查無來源
@@ -1872,6 +1924,7 @@ COP31: El Niño, extreme events and the science behind the headline
 
 中央氣象署季長期天氣展望（查核採用2026年10月31日版，連結會更新）
 
+
 ---
 ### 【誤導】網傳移工在台產假補助5.4萬？台灣人一項都沒有？加總誤解描述！本國人補助與津貼更完善
 
@@ -1905,6 +1958,7 @@ COP31: El Niño, extreme events and the science behind the headline
 
 立法院三讀通過《性別平等工作法》與《就業保險法》修正案
 
+
 ---
 ### 【誤導】11/28公投票要開口才發、通過就恢復核電？選務無此規定！通過須符兩門檻
 
@@ -1934,6 +1988,7 @@ COP31: El Niño, extreme events and the science behind the headline
 
 11 月 12 日選務工作籌辦情形新聞稿
 
+
 ---
 ### 【查證】網傳2026年10月31日酒駕新規上路圖卡？內容大致無誤！此次修法著重加重毒駕罰則
 
@@ -1954,6 +2009,7 @@ COP31: El Niño, extreme events and the science behind the headline
 MyGoPen 以「10 月酒駕新制」等關鍵字進行搜索，可以找到於 2026 年 10 月 28 日發布的文章，內容提到 2026 年毒駕新制自 10 月 31 日施行，與網傳圖卡註明的日期相同。根據法務部記載，《道路交通管理處罰條例》於 8 月 17 日修正之第 21、21-1、67、73、85-2、85-3 條條文，以及第 35 條第 1 至 5、7 至 14 項，自 10 月 31 日施行；第 35 條第 6、15 項，則於 12 月 31 日施行。記者逐一檢視圖卡細節，汽車與機車（含電動機車）的罰則，主要規範於《道交條例》，如果是「酒駕」拒測，處新台幣 18 萬元罰鍰；如果是「毒駕」拒測，處新台幣 27 萬元罰鍰，10 年內第 2 次毒駕，處新台幣 45 萬元罰鍰。腳踏車與電輔車屬於「慢車」，規範於《道交條例》，無論是酒駕還是毒駕，拒測皆處新台幣 24,000 元罰鍰，相較舊制拒測開罰 4,800 元大幅提升。酒測標準部分，酒精濃度每公升 0 毫克以上、未滿 0.15毫克者不罰；0.15 毫克以上、未滿 0.25 毫克者，依《道交條例》第 35 條開罰，根據原則，機車開罰 18,000 元，小型車 36,000 元，大型車 39,600 元，不過這屬於行政罰，不會留有案底。若是超過 0.25 毫克，則會觸犯《刑法》公共危險罪，可處 3 年以下有期徒刑，得併科 30 萬元以下罰金；罰款部分，機車罰款 27,000 元起跳，小型車 45,000 元，大型車 50,400 元。網傳圖卡基本上沒什麼錯誤，只有一點需補充，汽機車開罰 18 萬元是「首次」拒測的金額，若 10 年內第 2 次拒測，將面臨 36 萬元罰鍰，後續按次加罰 18 萬元且無上限（文件紀錄）；腳踏車與微型電動二輪車等，拒測開罰 24,000 元，但與汽機車不同，後續沒有累加機制。，根據 7 月 28 日的新聞稿，在加重處罰方面，毒駕改採最高額重罰，機車毒駕罰緩新臺幣提升至 12 萬元，汽車毒駕則提升至 15 萬元；慢車毒駕罰鍰原來 1,200 元以上、2,400 元以下，提高為 2,400 元以上、1萬2,000 元以下。總結來說，網傳圖卡文字內容正確無誤，酒駕與毒駕罰則於 10 月 31 日皆有新制上路，不過建議民眾欲查詢相關規定，可至法務部全國法規資料庫搜索，確保第一手資料正確性。
 
 2026毒駕新制10/31上路！罰鍰、拒測27萬、車輛沒入與刑責解析
+
 
 ---
 ### 【錯誤】社群流傳普發一萬現金領取開跑時程？改編舊新聞資訊！草案仍在審查
@@ -1984,6 +2040,7 @@ MyGoPen 檢視網傳訊息所附連結，可以找到於官方 YouTube 頻道發
 
 「全民共享經濟成果及穩定民生特別條例草案」
 
+
 ---
 ### 【錯誤】網傳仰睡2小時失智風險增4倍？右側睡最好？誤解研究數據與因果關係
 
@@ -2008,6 +2065,7 @@ MyGoPen 檢視網傳訊息所附連結，可以找到於官方 YouTube 頻道發
 睡眠期間的頭部位置：對神經退化性疾病患者的潛在影響
 
 研究本身只提到有「關聯性」、還要更多研究來釐清「因果關係」，傳言忽略研究設計的侷限性、缺乏背景脈絡，傳言為錯誤說法
+
 
 ---
 ### 【查證】台中發生選務人員自行計票爭議？自己開票？選務瑕疵！後續已重新唱票、計票
@@ -2034,6 +2092,7 @@ MyGoPen 檢視網傳訊息所附連結，可以找到於官方 YouTube 頻道發
 
 當時他自行計算山地原住民議員的選票（淺綠色），沒有執行唱票與展示選票等開票流程，屬於選務瑕疵，後來經民眾反映後，已重新正式公開唱票、計票，並完成開票程序
 
+
 ---
 ### 【誤導】網傳台北市長唱票與計票不同步的影片？選舉舞弊？屬計票瑕疵！當下喊停後隨即修正
 
@@ -2059,6 +2118,7 @@ MyGoPen 檢視網傳訊息所附連結，可以找到於官方 YouTube 頻道發
 
 當時現場發生劃記錯誤後，主任監察員隨即喊停並進行更正；由於網傳影片並未完整錄下後續修正過程，才致生誤解，現場一切點算作業均依規定正常辦理
 
+
 ---
 ### 【錯誤】社群流傳選票有隱形墨水？可以自備印泥、UV燈？流傳多年老謠言！影響選舉進行恐觸法
 
@@ -2081,6 +2141,7 @@ MyGoPen 檢視網傳訊息所附連結，可以找到於官方 YouTube 頻道發
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjq-fa-4PEtvQ0O7tLq0xJGBoRn_mj9WA4h8KEKjM8bqI1_heI3-XnJBHDUVQwhLN9xKs3_Iw-r7tTA8rcSh2lOjnI_Al-Sslq0Lwa52ujJNseWFDPN1c5ERX8unTm12se48h0XM11wmbJkFPjEmjce9u12eidDSHnnOL7FYzvKiCFbOGN2L0pztamXu_g%2Fs1600%2Fimage1-down-stamped.png&q=75"></div>
 
 以「UV燈、油性印泥、投票」等關鍵字進行搜索，發現傳言於 Threads、YouTube 等平台皆有出現，內容聲稱中選會宣布投票不得自行攜帶印泥與 UV 燈，違規可能開罰，並建議民眾 10 點至下午 2 點半不要投票，因為那些票還有隱形墨水。 MyGoPen 於 ，已查證過「選票上有隱形墨水」的不實訊息，每次選舉前都會再次流傳。台灣選舉票的印製，須遵守《總統副總統及公職人員選舉選舉票印製分發保管作業要點》，選舉票用紙以採用七十磅印刷紙為原則，印製數量以各該選舉區選舉人數為準；可印預備票備用，其數量和使用程序由各地區選委會訂定，並必須上報中選會備查。 中選會表示，在印製選票的場所都有相關人員在場監印，且會進行錄影，過程嚴謹，甚至是有人駐守在印刷廠 24 小時監印；選票印製已經做了很多年，實務上，中選會除了會勘印刷廠商之外，還會針對消防設備和安檢進行檢查。傳言聲稱「選票有隱形墨水」的說法並無根據，與實際選務不符。 11 月 28 日舉行的地方選舉暨公民投票，投票時間自上午 8 時至下午 4 時，民眾應攜帶身分證、印章、投票通知單等「投票三寶」。 ，提醒自 11 月 28 日凌晨 0 點起，不得在通訊軟體 LINE、Facebook 等社群媒體或其他媒體，為任何候選人從事競選或助選活動；公投部分，投票當天雖然仍可進行宣傳活動，但不能從事競選或助選活動：公職候選人不能藉由宣傳公投活動，達到實質競選或助選目的。 依據《公職人員選舉罷免法》第 65 條第 1 項規定，在投開票所不得攜帶武器或危險物品入場；穿戴或標示政黨、政治團體、候選人之旗幟、徽章、物品或服飾，或是干擾開票或妨礙他人參觀開票。 第 3 項規定，除執行公務外，任何人不得攜帶行動電話或具攝影功能之器材進入投票所，但已關閉電源之行動裝置，不在此限；第 4 項則規定「任何人不得於投票所以攝影器材刺探選舉人圈選選舉票內容」，違者可處 5 年以下有期徒刑，併科 50 萬元以下罰金，查獲的攝影器材也會依法沒收。 自備印泥部分，其實也是流傳已久的訊息，中選會於 2018 年 11 月 21 日即，表示各投票所圈票處備置紅色快乾打印台，供選民圈選選舉票及公投票使用，與往年選舉相同，並未有所更改。 2025 年 726 罷免投票前，類似不實訊息再度流傳，投開票所應用物品如圈選工具、印台或印泥等，係由各市縣選委會依法辦理採購，經由鄉鎮市區公所連同選務設備分送至各投開票所。自備印泥或印台等，與選務法令規定不符。 第 1 項規定「選舉之投票，由選舉人於選舉票圈選欄上，以選舉委員會製備之圈選工具圈選一人。」第 3 項也規定「第一項圈選工具，由直轄市、縣（市）選舉委員會依中央選舉委員會規定之式樣製備。」印台與印泥即屬於中選會認定的「圈選工具」。 UV 燈部分，雖然法律並沒有明文禁止，但《選罷法》第 65 條第 1 項第 5 款「有其他不正當行為，不服制止，主任管理員應會同主任監察員令其退出。」若選務人員認定照射選票、在圈票處逗留過久或影響他人等行為屬於不正當行為並要求退出，當事人卻拒絕離開，依規定，最重可處 2 年以下有期徒刑、拘役或科新臺幣 20 萬元以下罰金。 總結來說，選票上有隱形墨水是流傳多年的謠言，從來沒有發生過，不需要攜帶 UV 燈檢查；投票所本來就會有印台，也不需要自備，網傳訊息不正確。
+
 
 ---
 ### 【誤導】可靠的好朋友提醒？注意選票被做記號的訊息？不符台灣選舉實務！改編自美國期中選舉謠言
@@ -2118,6 +2179,7 @@ MyGoPen 檢視「」查證平台回報內容，發現類似訊息最早於 2026 
 傳言暗示「選票可能會被做記號」的說法，與實際選務情況不符；「投給國民黨或民眾黨會認定為廢票，民進黨不會」的說法也不符合現實，現實是只要選票有汙損就是廢票，而且選務人員也不會知道投票民眾的政黨傾向
 
 FACT FOCUS: Social media posts falsely claim ballots marked by a poll worker will be disqualified
+
 
 ---
 ### 【易誤解】網傳公投第22案投同意就能降電價？相關門檻說法？通過須達兩項條件！不會直接調電價
@@ -2168,6 +2230,7 @@ FACT FOCUS: Social media posts falsely claim ballots marked by a poll worker wil
 
 全國性公民投票案第22案，5場電視發表會11月12日登場，中選會公布主持人與正反方代表人名單
 
+
 ---
 ### 【錯誤】天下雜誌報導台灣將有10萬工程師出走？虛構內容！2025年舊謠言改編
 
@@ -2197,6 +2260,7 @@ MyGoPen 於 2025 年 7 月 4 日發布的，當時社群流傳一段聲稱是前
 
 天下雜誌並未撰寫過此類文章，也未統計過此數字
 
+
 ---
 ### 【誤導】網傳洋流飄帶塞滿街邊垃圾桶的照片？AI生成影像！留意社群流傳不實照片
 
@@ -2224,6 +2288,7 @@ MyGoPen 使用 Google Lens 分別反搜兩張圖，未找到第一張街景的�
 
 11 月 19 日的 Threads 貼文
 
+
 ---
 ### 【錯誤】每天吃一塊黑巧克力讓空腹血糖126變94？缺乏實證！研究不足以支持
 
@@ -2246,6 +2311,7 @@ MyGoPen 使用 Google Lens 分別反搜兩張圖，未找到第一張街景的�
 （一）傳言所述數值已達糖尿病診斷門檻，並非前期
 
 （二）食藥署、國健署：並不會只因多吃特定食物，就能「預防」或「治療」疾病
+
 
 ---
 ### 【錯誤】網傳APEC美中俄元首仿雅爾達會議並排坐？AI生成畫面！非真實場景
@@ -2280,6 +2346,7 @@ Second World War: Yalta Conference 1945
 
 China: Chinese President Xi holds China-Russia-US summit with Putin, Trump in China's Shenzhen
 
+
 ---
 ### 【錯誤】網傳習近平羞辱普丁故意不握手？影像曝光？非真實場面！AI生成影像以假亂真
 
@@ -2308,6 +2375,7 @@ Russian Foreign Ministry - МИД России
 Meeting with President of China Xi Jinping
 
 Xi expects stronger foundation, brighter future for China-Russia ties
+
 
 ---
 ### 【錯誤】川普APEC行結束接受專訪稱賴總統無知？虛構內容！並無提及與台灣總統相關言論
@@ -2352,6 +2420,7 @@ President Trump Brings Home Billions in Economic Growth and Strengthens America�
 
 Trump Speaks on China Trip
 
+
 ---
 ### 【易誤解】支持「洋流」藝文團體10年獲政府補助逾16億？去脈絡化！忽略整體補助比例
 
@@ -2385,6 +2454,7 @@ MyGoPen 檢視傳言所附連結，可以找到於 2026 年 11 月 16 日的報�
 
 除非兩組核准率在統計上有顯著差異，才能證明「資源僅流向特定政治立場」的推論
 
+
 ---
 ### 【錯誤】網傳「腿上4大求救信號」是癌症前兆？混淆早期警訊與晚期表現！醫師詳解
 
@@ -2414,6 +2484,7 @@ MyGoPen 檢視傳言所附連結，可以找到於 2026 年 11 月 16 日的報�
 
 DVT (deep vein thrombosis)
 
+
 ---
 ### 【錯誤】社群流傳黃仁勳私下演說錄音？因此被迫下台？AI生成音檔！舊謠言變形版本
 
@@ -2440,6 +2511,7 @@ DVT (deep vein thrombosis)
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiddzzsD7hVxgRf1ZF8UD84TrfBJizNcnNVcOwljFHUtSKZsoGVPYW9GdU39py2OUUfET-wJE0Yhk72KAWnIXDnw-TfB8-gf4yljQul21muJ2uBqfD2nlzkhSTAc21nxauoMVsbiV15ZX5v4kkuBeBsbQqPRVq1eA-rSciLKXtniSMRiQYHESlagmVr5KA%2Fs1600%2Fimage.jpeg&q=75"></div>
 
 Nvidia’s Jensen Huang says China ‘will win’ AI race with US
+
 
 ---
 ### 【錯誤】網傳外籍人士來台福利數不完？台灣人變次等公民？不實圖卡！多數福利有資格或特定職業限制
@@ -2472,6 +2544,7 @@ Nvidia’s Jensen Huang says China ‘will win’ AI race with US
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgroRNyrG6Wq9BUsmzvw_qiBpfEzoAsr1Jf0yUMn-LodYmuOiuYWpsg6DCvdQKdXGIw8-9tbQcGijycDAB0hx9qEcbkJ1rc6BTFt66LKPOqgZx7mzDfnlqCkuKFQQAbWP_FS5NmNXyVTfwzw0EEbnRdjTEQtcVulhQZOMfQ1rWwJi3pDToaZ8mAb5-UqE8%2Fs1600%2Fimage.jpeg&q=75"></div>
 
+
 ---
 ### 【錯誤】網傳吃冬瓜、黃瓜能輕鬆排尿酸？誤導說法！中醫：僅為低普林食物，無治療功效
 
@@ -2497,6 +2570,7 @@ Nvidia’s Jensen Huang says China ‘will win’ AI race with US
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgHR6jNB6Q2NWnDBj50nTEYgWPjoyczNdJtwGTNmIO6D9hjQNtHoIGi9BQhyphenhyphenb6MrGS_W5hERFUGIs8OoV979lmCdOMZ44-aOQX84oGITdXjmkarWVDbP0lguXNxM0jckbC0vw_Jd8QZiey-uOxq7xBkm-JF4rRUNdXIReOeyC5wfFIJYKi49w92IqV7y-k%2Fs1600%2Fgout-1206.png&q=75"></div>
 
+
 ---
 ### 【錯誤】水煮菜配雞胸肉會吃出胰臟炎？醫：跳過「膽結石」過程！長期極低油才是關鍵
 
@@ -2517,6 +2591,7 @@ Nvidia’s Jensen Huang says China ‘will win’ AI race with US
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjFSBPkjn6ZiBTIULEoRYXhNT7yveGZFAgb-0HXNScL3GfIw5XJ0JINcuxpwGD09hwkQgsGldaQqFrO20_T7NYCQ9jOzk49IgApfZeGbribb-pVXOvAgMuJkEYcqrmJ6unbqZeEHJtdGQPHGRDWec7exjn_yglHAxoCTTklRQE-ozR_BQ5BKnDiWWEcEK0%2Fs1600%2Fimage%2520%25281%2529-stamped.png&q=75"></div>
 
 傳言提到「水煮菜加雞胸肉，半年狂瘦30斤，吃出胰腺炎」。MyGoPen 致電諮詢新光醫院健康管理部醫療副主任、家醫科醫師柳朋馳，他表示，，不像飲食中如果攝取過多油脂、導致血中三酸甘油酯飆高，分解出的游離脂肪酸會直接對胰臟產生脂毒性。 膽汁由肝臟製造分泌，送到「膽囊」儲存與濃縮，油脂進入十二指腸後會透過荷爾蒙刺激膽囊收縮、排出膽汁，透過「總膽管」將膽汁排到十二指腸；而胰臟每天製造超過 1200 毫升的鹼性胰液，透過「胰管」同樣排入十二指腸中協助食物消化，總膽管與胰管在進入十二指腸前會先會合。 柳朋馳表示，傳言所說的病例長期極低油飲食加上快速減重，會讓身體缺乏足夠的油脂刺激、無法適度排出膽汁，導致膽汁沉積、濃縮，進而養出膽泥或膽結石。這時候如果碰到有一餐想要吃得稍微油一點時，膽囊強力收縮的過程可能會把膽泥或是膽結石擠壓出來，卡在總膽管與胰管交會的出口處，連帶造成胰管阻塞、胰液逆流，就會形成所謂的胰臟炎。 柳朋馳指出，。例如有人平常吃得很低油，但是突然有一餐很放縱、吃很油，這樣「油」的暴飲暴食，消化系統無法穩定調節膽汁與胰液的分泌量，而突然這一餐吃很油暴衝之後，接下來又認真低油、飲食控制，讓問題反覆惡化。，這種跳躍、恐嚇式的表達方式，缺乏完整的疾病原因、機轉說明，傳言為錯誤資訊。 傳言提到「不攝入脂肪，嚴重擾亂新陳代謝，胰腺無所適從」。柳朋馳表示，不吃脂肪並不會直接讓胰臟無所適從，。他建議比較好的飲食型態，就是讓膽囊的收縮與膽汁的排出不要太劇烈地變化，即使想要放縱也不能瞬間一次到位，應該要慢慢吃多一點，多吃個兩、三餐，然後再慢慢吃少一點、回到飲食控制的狀態，也就是慢慢放、慢慢收，收放都需要過程。 此外，柳朋馳也建議一個比較緩和的方式，就是在三餐中選一餐稍微不油一點，將降低的油類攝取量平均攤在每天當中，但建議吃油也並非鼓勵其他餐都故意吃很油，油類攝取的重點應該是「吃好的」、「吃適量」的油，吃好的油是指挑選適合自己的油，例如把「動物性脂肪」換成富含「不飽和脂肪酸」的橄欖油、苦茶油等植物油，就能大幅下降心血管的風險；而吃適量是指完全只吃水煮菜太極端，可以加一點好油脂到水煮菜裡、用涼拌的方式控制油量，同樣地只吃雞胸肉一樣不恰當，某一餐吃雞腿就是比較理想的調配。 傳言提到「以為吃水煮菜就是最健康的減肥方式，遠離油脂」。柳朋馳提醒，只吃水煮菜、雞胸肉，這樣的吃法還有一大風險，就是碳水化合物太低，碳水化合物不只來自全穀雜糧也包括蔬菜水果，除了根莖澱粉類、豆仁類以外，像洋蔥、紅蘿蔔在蔬菜中就算是碳水比較高的。傳言只看到吃很多水煮菜、卻看不到全穀雜糧類。很多減肥的人都會減油、減碳水，兩種同時都減，但其實減碳水和減油一樣，只要兩餐正常吃全穀雜糧類，另外一餐不吃，這樣一天下來的碳水化合物是可以接受的。 國健署推行的「我的餐盤」，建議碳水化合物應該佔每天總熱量的 5 成到 6 成，柳朋馳強調，大腦需要碳水化合物提供熱量，即使「低碳飲食」，也應該維持在 3 到 4 成左右，如果以 3 成回推，一碗白飯重 200 公克、有 60 公克碳水，兩餐吃兩碗白飯，再加上其他蔬果的碳水，一天的碳水就算過關。 長期低油飲食可能慢性地形成膽結石，放縱大吃一頓高油可能害膽囊收縮、排出膽結石，堵住總膽管、胰管會合處，進而害胰液逆流、胰臟急性發炎。總結而言，傳言將上述慢性形成結石、急性堵塞管道發炎，兩種不同的機轉混為一談，中間跳躍、省略重要的關鍵「膽結石」，這樣的內容無助於民眾對疾病的了解、預防，傳言為錯誤資訊。
+
 
 ---
 ### 【錯誤】吃地瓜球用化痰藥當糖霜的影片？咳嗽也能吃炸物？非藥商廣告涉違法且誤導用藥
@@ -2544,6 +2619,7 @@ Nvidia’s Jensen Huang says China ‘will win’ AI race with US
 網路流傳的影片來自業者的粉絲專頁，將「愛克痰」直接撒在地瓜球上，並稱「誰說咳嗽不能吃炸的？」。MyGoPen 以「愛克痰」查詢，，根據「藥品仿單查詢平台」，影片中愛克痰的包裝顏色應為： 【成分】Acetylcysteine【用途（適應症）】減少呼吸道粘膜分泌物的粘稠性。【類別】醫師藥師藥劑生指示藥品 而食藥署藥品組簡任技正黃玫甄時表示：（1）乙醯半胱胺酸（Acetylcysteine）成分，具有稀釋呼吸道黏液、幫助痰液排出的作用。（2）愛克痰屬指示用藥，民眾用藥前應諮詢醫師、藥師等專業人員，並依照藥品仿單正確使用。。（3）愛克痰屬顆粒劑型，應溶於水中後再服用，不可直接添加於食物中，否則恐造成喉嚨刺激、嗆咳等不適症狀。不論何種藥品，使用方式應依照食藥署核准仿單，及醫師、藥師指示正確使用。（4）依《藥事法》第 65 條規範，非藥商不得為藥物廣告，違者可處 20 萬至 500 萬元罰款，地瓜球業者在事發後已將影片刪除，公司登記所在地嘉義縣衛生局已接獲通報，並啟動調查是否違法。綜合上述食藥署的公開澄清，該業者的行為共有 4 大問題：第一，不具藥商資格卻涉嫌違法進行藥物廣告；第二，錯誤使用顆粒劑型，未溶於水即直接撒在食物上；第三，違反指示藥應依仿單規範、並在醫師或藥師指示下使用的原則；第四，錯把「愛克痰」當成吃炸物的解方，但 Acetylcysteine 僅能降低痰液黏稠度，並無抑制炸物刺激分泌更多痰的功效。因此，網傳影片傳遞的是錯誤資訊。 傳言說「媽媽說感冒不能吃炸的」、「誰說咳嗽不能吃炸的？」。MyGoPen 致電諮詢新光醫院健康管理部醫療副主任、家醫科醫師柳朋馳，他表示，一般而言不管是感冒感染的痰、抽菸者慢性發炎的痰，病人有痰時，通常建議不要吃油炸的、甜的，因為這些食物比較會刺激發炎，使得本來已經發炎的黏膜產生更多的分泌物，也就是更多的痰。傳言影片吃地瓜球炸物，就可能刺激發炎更嚴重、分泌更多的痰。柳朋馳強調，黏稠的痰因為「雙硫鍵」緊密交織成網狀而變得很濃稠，而 Acetylcysteine 帶有活性的硫氫基，能剪斷「雙硫鍵」、讓痰變稀，這和抑制黏膜分泌痰是二回事，所以正確地說，，痰變稀比較不會卡住、不會因為痰很深而一直咳不出來，但並不是不會產生痰。傳言錯誤連結炸物的刺激問題與愛克痰的用途，為錯誤訊息。 根據《藥事法》及其施行細則規定，唯有「持有該藥物許可證的藥商」才能刊登藥物廣告，且內容採「事前核准制」，須先向主管機關申請核准。總結而言，地瓜球業者在影片中的行為不僅涉嫌違法廣告，更錯誤將「感冒吃炸物」與「配愛克痰」畫上等號。實際上，吃炸物會刺激黏膜讓「痰變多」，而愛克痰的作用是讓「痰變稀」；傳言卻把事後「加水讓濃湯變稀」的稀釋作用，誤當成能從源頭「釜底抽薪」抑制生痰。影片混淆了疾病成因與藥物機轉，屬於錯誤資訊。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiN4YN4sv2oiSBwG_wSBPJDWJx1TJI5zR-hhOkhp73l1oJxMZQZqJ7N1e82yknFz53K4nk8ZBGyOhb0RT4mEsIpm95l5bjFwrpn-8ShwL5M-pXmk7I3iwhl6KnFqiPukJ4ovczJFnAys7ZBw3fQzzSPTgHekmIiKZ3Nq4hU-9p8ifUygvMXJUGbm4ON4NM%2Fs1600%2F900335286_1597297725768117_8462591936761872296_n.jpg&q=75"></div>
+
 
 ---
 ### 【詐騙】收到Apple商店提醒禮品卡逾期自動扣款？釣魚簡訊！假訂單誘騙加不明LINE帳號
@@ -2575,6 +2651,7 @@ Apple Store 客服不會要求你加入 LINE 帳號來查詢、變更或取消�
 卻沒有提供可供核對的 Apple 訂單編號
 
 辨識及防範社交工程詐騙，包括網路釣魚訊息、假的支援電話和其他詐騙
+
 
 ---
 ### 【錯誤】網傳加拿大醫生打疫苗後超額死亡暴增？曲解數據！缺乏根據與不實連結
@@ -2627,6 +2704,7 @@ Apple Store 客服不會要求你加入 LINE 帳號來查詢、變更或取消�
 
 從目前的實證資料，並沒有發現大規模接種新冠疫苗後，全球癌症人口有暴增跡象
 
+
 ---
 ### 【錯誤】網傳台灣油輪扛砲火通過荷莫茲海峽？虛構故事！出自YouTube內容農場頻道
 
@@ -2655,6 +2733,7 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「」於 20
 Four tankers struck by explosions in Strait of Hormuz, Iran says
 
 Three Tankers Attacked in Two Days in Strait of Hormuz Crisis
+
 
 ---
 ### 【易誤解】加州通過新法一夫多妻、一妻多夫合法化？西好萊塢市新條例！並不具法律婚姻權利
@@ -2688,6 +2767,7 @@ MyGoPen 以「加州、登記伴侶」等關鍵字進行搜索，可以找到於
 California city makes history allowing throuples, foursomes to legally
 
 WEST HOLLYWOOD PUBLIC MEETING ROOM - COUNCIL CHAMBERS
+
 
 ---
 ### 【詐騙】收到Email自動續訂、定期購的電商平台通知？假客服騙加LINE！別急著取消扣款
@@ -2734,6 +2814,7 @@ MyGoPen 收到的讀者提供信件，出現冒用書店、購物品牌名義，
 
 重點不是先想辦法取消「信件裡的訂閱」，而是先確認這筆訂閱是否真的存在，以及聯繫你的究竟是不是官方
 
+
 ---
 ### 【錯誤】網傳以色列宣布佛州空難是伊朗策畫的恐怖攻擊？與事實不符！消息源自X平台假帳號
 
@@ -2764,6 +2845,7 @@ Plane crashes in Florida, dashcam video captures the impact
 What went wrong? Former Navy pilot examines Learjet crash that killed 9
 
 LISTEN: The heartbreaking mayday call of doomed private jet
+
 
 ---
 ### 【查證】沈伯洋學歷簡報自稱2006年律師高考榜首？誤植資訊！實為2004年台大法研所刑事組榜首
@@ -2800,6 +2882,7 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現網傳圖�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjdIcHSs1pS2CsPsaYieiqgIomN6F7V8a2QaO_Y2MbLF0WOjThJA8682-VNG8n2V5P1qDof9Yw0p1LqIX5mnm71jN8kD8GPnhkaxdkaoz87QCzAh8ZzM9SSYdmIMz1A5gSZU2aS5lhxy3aqxsErUovXSOLtAZ9ELDYotkn2qOaT3ZMNMb3HsRBBLRc8nnM%2Fs1600%2Fimage.jpeg&q=15"></div>
 
+
 ---
 ### 【錯誤】網傳用冷水煮蛋是錯的？把每一顆雞蛋煮成垃圾？假冒機構報告！硫化亞鐵不實說法影片
 
@@ -2818,6 +2901,7 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現網傳圖�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjKKCeVMlmRPYRYfoKtQdirGDg65cw_4MyCrRg16jqfczsCbntbuRiIl6kF8VwXeeiNQijD6Qv0vfhZZllTeW5OUkaqAjnRuLJtuT47UXy8JTAddvBlK5sHRCGgZeBkfiHQdD1frk9GKh3NY3cvq_xjUiI2ntyYFvvNmIeJzbrKRxAgHYWs1udQ1hytx6s%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-11-09%2520%25E4%25B8%258B%25E5%258D%25884.14.40-stamped.png&q=75"></div>
 
 傳言提到「冷水煮蛋升溫慢，加熱時間長，硫化氫大量產生，遇到鐵，蛋黃外面那圈綠色是硫化亞鐵」、「三代人煮了30年，沒人告訴他們這是錯的」。MyGoPen 曾於2020 年 11 月發表查核報告，報告中謙瑜營養飲食學堂的營養師曾謙瑜提到： （1）煮蛋時形成硫化物是正常現象，這樣的蛋是可以食用的。硫化亞鐵對人體無害，不會造成消化不易或中毒，可安心食用。（2）不想吃水煮蛋時吃到硫化物，烹調時讓蛋在滾水中煮 5 分鐘就好，最多不要超過 6 分鐘，煮太久硫化亞鐵就會跑出來。（3）茶葉蛋因為浸泡時間長，就很常發現茶葉蛋的蛋黃外層出現灰綠色的薄層。 由上述查核報告中的專家說法可知，不管是冷水煮蛋、熱水煮蛋，只要加熱時間太久，就容易形成一層綠色的「硫化亞鐵」，而硫化亞鐵並沒有不好，。 傳言說「冷水煮蛋升溫慢，加熱時間長，硫化氫大量產生」、「冷水下鍋煮 8 分鐘，硫化氫就有足夠的時間包圍」。傳言說冷水煮蛋容易形成「硫化亞鐵」，依照曾謙瑜說的「滾水煮超過大約 6 分鐘以上」就容易出現硫化亞鐵。而媒體上也查得到其他營養師說「溏心蛋 8 分鐘」、「」的說法，。 可見比較正確的說法應該是，滾水才將雞蛋下鍋比較容易計算時間、也就是比較能判斷加熱了多少熱能，在不過度加熱的情況下，就不容易煮出蛋黃外圈一層綠色硫化亞鐵。反之，冷水就先將蛋下鍋，難以判斷在水滾前，這些雞蛋已經先被「預熱」了多少。 由上述資料可知，傳言將煮出硫化亞鐵說成是「冷水煮蛋」造成的，但其實真正的原因是冷水就下鍋難以判斷加熱程度、容易導致加熱時間過長，傳言為錯誤歸因。 傳言提到「這種蛋，營養流失接近 40%」，「2022 年，中國營養學會發布了一份報告，裡面有一個數據特別扎心。中國家庭烹飪雞蛋的方式，有 67% 存在營養流失問題。其中最嚴重的就是冷水煮蛋」。 ＭyGoPen 查詢中國網路，由中國科學技術協會、國家衛生健康委員會主辦的「科普闢謠」，曾於 2020 年 12 月發布文章，提到： （1）硫化亞鐵是一種安全無毒的化合物，並不會誘發癌症。雞蛋黃變成了綠色，頂多就是看著不順眼，不會影響健康。（2）如何操作才能煮出滿分的雞蛋呢？①雞蛋洗乾淨冷水下鍋；②蓋上鍋蓋，開火，水燒開後開始計時 3 分鐘；③ 3分鐘後關火，別開蓋子，燜 5 分鐘即可。，官方不可能會推薦導致營養大量流失的錯誤煮法。傳言卻說成官方機構調查認為冷水煮蛋害營養流失，和真正的官版指導原則相反。 傳言提到「2022 年、中國營養學會」，MyGoPen 上網查詢發現，中國營養學會 2022 年發布的最重要報告、也是由國家衛健委指導的，其中並無傳言所說的內容，傳言講出官方機構名稱，卻全無正確的報告名稱、連結，為假冒冠名的錯誤訊息。 總結而言，硫化亞鐵對人體無害，不影響吃雞蛋的營養與安全，而且硫化亞鐵是加熱「過度」造成的，不論冷水或熱水煮蛋，關鍵在於加熱時間與火候的掌握，也就是每顆蛋接收到的「總能量」的問題。傳言說「冷水就下鍋煮雞蛋」不好，但是日常生活中，電鍋蒸整顆帶殼蛋，外鍋也都是放冷水，民眾從自己的日常生活經驗中就能判斷傳言是否穿鑿附會、危言聳聽。 此外，傳言還說「老人喜歡冷水煮蛋，因為怕開水燙手，怕蛋殼裂開、怕浪費」，但是怕開水燙手可以把蛋放在湯勺再下鍋；怕溫差大、蛋殼裂開，則可以先退冰，可見傳言胡亂拼湊、編排故事，為不可信的錯誤影片。
+
 
 ---
 ### 【錯誤】中研院努力了10年才完成的排毒最強食物？資深謠言！假冒冠名並無此研究
@@ -2839,6 +2923,7 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現網傳圖�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgSRGP1ELCE_Qj5y2G3QePMbHEtPc4-3CK0iekL3bcfR8tyXrP9YTBzdCFPDa2XT46mffEtjhDQWjv60yi6WoLZ4PoGY_9a_hNrbyEN5SnFPeOsq8DvWa_yzLq6OKOUwRTJO5Vz-RTdC74ugUIr8j86vOzSQHeHq0LQkIewCRQUMeFo_IlC0rQaWekflrE%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-11-09%2520%25E4%25B8%258B%25E5%258D%25883.51.59-stamped.png&q=75"></div>
 
 MyGoPen 在 2017 年 10 月發布「」，這篇查核報告引用過去曾有民眾去信詢問中研院，，並且強調研究成果都會登載於官網或是研究專刊，並註明刊名、日期等，提醒民眾這個出處不明的網路消息並非中研院所發布。 此外，2019 年 6 月相關的網路傳言又開始頻繁出現，MyGoPen 當時也提出 查核報告，再次闢謠有關中研院十大排毒食物，可見相關傳言每隔幾年，就會再次死灰復燃、重新流傳。 傳言第 1 項的地瓜、第 9 項的山藥，過去 MyGoPen 就曾於 2022 年 9 月提出查核報告，報告中「科學的養生保健」站長、加州大學舊金山分校（UCSF）醫學院教授林慶順表示，地瓜固然營養價值高，；而山藥並不等於山藥萃取物。由於傳言「排毒食物」的說法，並沒有明確指出「排毒」的意思是肝臟解毒、腸道排便、腎臟排尿，可見地瓜排毒、地瓜抗癌等說法廣泛在網路上流傳，但都缺乏科學實證。 傳言第 2 項是綠豆，MyGoPen 曾於 2022 年 4 月發布查核報告，報告中馬光中醫診所的中醫師鄭鴻強指出，綠豆皮含有大量抗氧化成分、如類黃酮等，能解熱毒，還有消腫、明目等功能，但綠豆性涼，如果飲用過多可能會拉肚子。 傳言第 8 項的紅蘿蔔、第 12 項的洋蔥，MyGoPen 2024 年 2 月刊登查核報告，報告中臺安醫院營養師孫榕表示： （1）紅蘿蔔有 β-胡蘿蔔素、維生素E；洋蔥則有類黃酮素、槲皮素、含硫化合物、蒜素等。（2）不同蔬菜各有營養成分，但這些營養成分其實別的蔬菜水果也都有，只要是當季、當地的生鮮食材都是好的選擇，當季最新鮮、營養成分最飽足，而當地可以減少食材運送導致營養成分的流失。 由上述列舉的 MyGoPen 查核報告可知，，傳言為錯誤資訊。 總結而言，傳言在沒有提出研究出處、科學證據的情況下，就貿然說某些食物是中研院研究出來的最強排毒食物，民眾看到這樣的訊息，應該就能據此判斷出可信度極低。此外，有的版本說是「中研院花費八年」、有的版本說「中研院努力十年」，東拼西湊、以訛傳訛的痕跡非常可疑。MyGoPen 提醒民眾，這種沒頭沒尾、查不到細節的傳言，不是正確、良好的養生健康知識來源，應以衛福部、各大醫學中心、醫學會的衛教為準。
+
 
 ---
 ### 【誤導】網傳37歲工程師賠光200萬陳屍旅館與台灣股市有關？原始事件發生在印度
@@ -2874,6 +2959,7 @@ TVBS 新聞網於 2026 年 11 月 7 日發布的國際新聞
 Chennai techie loses money in online trading, kills self
 
 Chengalpattu Techie dies by suicide after losing Rs 60 lakh in trading
+
 
 ---
 ### 【詐騙】TVBS直播爆醜聞？少康戰情室爆部長發飆？冒用節目與名人！慎防詐騙
@@ -2912,6 +2998,7 @@ Cofacts 真的假的收錄的另一則傳言
 
 TVBS 遭盜用《少康戰情室》節目畫面製作假投資報導，請勿受騙｜澄清聲明
 
+
 ---
 ### 【錯誤】網傳蛋白質沒吃夠就會馬上拆肌肉拆身體的影片？專家：有血液白蛋白動態調度機制
 
@@ -2938,6 +3025,7 @@ TVBS 遭盜用《少康戰情室》節目畫面製作假投資報導，請勿受
 除非是長期嚴重的極端缺乏，「動態池」耗盡了，人體才會開始大量消耗肌肉的蛋白質
 
 （三）只講要吃夠，卻沒說應該吃多少 體重數字乘以 1.1 公克
+
 
 ---
 ### 【誤導】網傳11月28日拒領公投票會讓通過門檻變高？不實描述！通過條件與拒領影響解析
@@ -2984,6 +3072,7 @@ TVBS 遭盜用《少康戰情室》節目畫面製作假投資報導，請勿受
 
 立法院交由中選會辦理之公民投票案，中選會委員會議決議情形
 
+
 ---
 ### 【錯誤】網傳印尼人在國父紀念館舉行閱兵儀式的影片？非閱兵！慶祝「國家學徒日」遊行活動
 
@@ -3017,6 +3106,7 @@ Live. Memperingati Hari Santri Nasional bersama KH Muhammad Abdurrahman Al-Kauts
 
 Peringatan Hari Santri 2026 di Taipei dihadiri ribuan diaspora, diisi seruan jaga niat
 
+
 ---
 ### 【錯誤】網傳「不吃米飯只吃菜有四大隱患」影片？專家：誤導觀念且多處誇大
 
@@ -3037,6 +3127,7 @@ Peringatan Hari Santri 2026 di Taipei dihadiri ribuan diaspora, diisi seruan jag
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEia7PkdXQ3oMbt60w8L7rngo4EEjIwFF2dBZQrZYKmaKl8H-7mtZUmvsOajPlQQLmhFU2OmHWmdVU6v3rvE8CgJwCNtHuOKkEYT3MvprpHiAotbkHGQXHtHddX9v-slBTKET4xpQbzvkytmlBYreaQayO9IGuTzSd49jNXZ1xFY2OdFDfWddNb7DUjgkNY%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-11-04%2520%25E4%25B8%258A%25E5%258D%258810.47.21-side-stamped.png&q=75"></div>
 
 傳言說「你不吃米飯，你只吃菜，有四大隱患」。MyGoPen 致電諮詢中華民國肥胖研究學會理事、衛生福利部臺北醫院醫學美容營養管理門診營養師劉怡里，她表示人體的熱量來自三大來源，分別是碳水化合物、脂肪、蛋白質；其中蛋白質的熱量大約佔 15%的比例，脂肪大約 25%，而碳水化合物就是 60%，雖然這個比例不是絕對的，例如碳水可以是 50% 到 60%、脂肪 20% 到 30%、蛋白質 10% 到 20% 之間，但從這樣比例關係就能看出，碳水化合物的比例明顯比較高、超過一半，原因就是人體的大腦確實需要「葡萄糖」，而來源就是碳水化合物，所以不管吃的是白飯或全穀雜糧等各種碳水化合物，最終在體內都會轉化為葡萄糖。 碳水有三個重要的功能，分別是供應大腦的能量、作為人體熱量的主要來源、協助脂肪燃燒，當碳水吃進去之後，胰島素會上升，上升之後會幫助合成蛋白質；而胰島素也會把過多的碳水轉變成脂肪，人體的營養、代謝是環環相扣的。 劉怡里進一步解釋，傳言說「只吃菜不吃飯有隱患」，字面上看起來沒有錯，因為碳水吃太少、大腦缺乏能量，影響腦力記憶、造成情緒暴怒，長期偏食、碳水化合物不足，身體當然會逐漸變衰弱；缺乏碳水化合物時，人體短期內會先消耗肝醣，接著透過「糖質新生」利用脂肪和肌肉的蛋白質轉化成能量，長期極端營養不良的「慢性」結果才是「抵抗力下降」，。 傳言提到「不吃米飯只吃菜，血糖會非常不穩定」。劉怡里指出，這個部分主要是針對「糖尿病」患者的提醒，用藥中的患者不管是打針或口服、短效或長效劑型，都有針對不同病情及病患需求，而配置不同機轉的藥物組合。一旦病人沒吃碳水化合物，但在藥物持續作用下，將導致病人低血糖，嚴重的低血糖有致死的風險，所以才會有只吃菜不吃飯、血糖不穩定這樣的說法。 劉怡里提醒已經在用藥的糖尿病患，合理的份量、好的碳水還是要吃，而且是穩定地吃、不暴飲暴食，好好地控制碳水份量、降血糖藥物、血糖值之間的三方平衡，而不是突然激烈的調整某一方，導致整體失衡。雖然一般人只吃菜不吃碳水化合物，突然吃一點碳水化合物時就可能造成「血糖暴衝」，使得血糖忽高忽低，。 傳言說「不吃米飯只吃菜會有隱患」，劉怡里解釋，傳言只講「米飯」，窄化了全穀雜糧類的其他優質碳水。事實上，即使不吃白米飯，選擇吃地瓜或全穀雜糧類，這些最終在體內也都會轉化為葡萄糖、同樣歸類為碳水化合物。比較正確的講法應該是「不吃澱粉、只吃菜會出問題」，應該建議民眾「挑好的碳水吃」，例如地瓜、全穀雜糧類就是好碳水。 此外，劉怡里也補充表示，營養學上的五大「營養素」分別是： 1.碳水化合物（醣類） 2.蛋白質 3.脂質 4.維生素 5.礦物質 而飲食指南的六大類「食物」則是： 1.全穀雜糧類 2.蔬菜類 3.水果類 4.豆魚蛋肉類 5.乳品類 6.油脂與堅果種子類 傳言說「只吃菜不吃飯」，但其實「蔬菜」在營養學分類上，也都含有碳水化合物，只是蔬菜的碳水化合物主要是「膳食纖維」，在於維護腸道健康，但卻無法像米飯的「澱粉」那樣轉化成葡萄糖提供熱量。而且含有碳水的不只是米飯、蔬菜、水果，劉怡里以臨床病人為例，曾有病人飯不吃、水果不吃，拚命喝牛奶，但其實牛奶裡面的乳糖也有碳水，。 傳言說「只吃菜不吃飯」，劉怡里表示，以「我的餐盤」的觀念去推算，「全穀雜糧類」通常就是中午、晚上一碗，早上則是半碗的份量，一天就是 2.5 碗了，相當於 10 份全穀雜糧類，但是考量到每個人的體重、活動量不同，劉怡里以自己為例大約一天只有辦法吃到 6 份而已，可見每個人情況不同、很難有固定的建議份量。一般民眾如果覺得太麻煩，「我的餐盤」的口訣就是「飯跟菜一樣多」，碳水的比例從 60%到 55%區間內都還在合理範圍。 而減肥的人，不但要將體重、身高、活動量納入計算，甚至體脂肪等等也要計算，才能得出個人化的配置。劉怡里提醒，臨床上有很多健身族不吃澱粉，但其實運動時，肌肉是需要肝糖的，如果碳水不夠，運動就會卡關、練不起來，導致肝臟與肌肉中的肝糖都無法有效補充，表現出來的結果就是肌肉疲勞、無力。 所以她都衛教健身族還是要適度的碳水，因為運動後補充碳水化合物能刺激胰島素分泌，進而引導胺基酸進入肌肉細胞以幫助蛋白質合成。運動後的半小時到 1 小時之內，最佳的補充配方是碳水 3：蛋白質 1，如果轉換成具體的食物就是八分滿的全穀飯加一顆蛋，絕不是補充超高的純蛋白質而已，因為健身會消耗肌肉中的肝糖、以及肝臟中的肝糖，運動後的補充反而應該要碳水比例比蛋白質更高才對。劉怡里強調，。 總結而言，傳言說「只吃菜不吃飯會造成血糖不穩、抵抗力迅速下降、大腦逐漸衰退、直接營養不良」。但只有大腦逐漸衰退較為正確，但其實也只是功能性的暫時影響，不是器質性病變的衰退。此外抵抗力「迅速」下降、「直接」營養不良都是誇大的說法，血糖的波動則分為糖尿病患與一般人的二種不同情況，傳言為少部分正確、大部分錯誤的訊息。
+
 
 ---
 ### 【易誤解】移工提告公司雇主須幫忙支付律師費、翻譯費？無相關規定！費用支付須依訴訟結果決定
@@ -3067,6 +3158,7 @@ MyGoPen 檢視網傳訊息所附連結，可以找到於 2026 年 10 月 28 日�
 
 【聲明】有關社群軟體流傳短影音「移工提告雇主公司老闆得付律師、翻譯費」為錯誤訊息，勞動部嚴正澄清，目前無此規定。
 
+
 ---
 ### 【錯誤】網傳內臟營養好、勝過營養保健品？下水裡的營養王者？當心吃進過量飽和脂肪與膽固醇
 
@@ -3087,6 +3179,7 @@ MyGoPen 檢視網傳訊息所附連結，可以找到於 2026 年 10 月 28 日�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjWQ2b74lNjMB1Y5zFpTN75SRId0cSNE3L1EQ96vtjdouEbJTxgMvB0szcE_KTixfOdTa7voDKjDwKcQ24SPVPfAkGE5aEOnFiKOakknJfu11PsY6plXH4XbVeN8Ava_1bxTvg43p_M2hD8Co3KkFevgqtXZty68FRT_momu-ML1J-Uc86ZPZ2e-esk2VI%2Fs1600%2Fimage%2520%25281%2529-side.png&q=75"></div>
 
 傳言提到「第五名，舌頭、牛肚，還一個叫胸腺，第四檔腦子，第三檔胗和脾臟，第二檔心臟和腎臟，第一名肝臟」，「幾千年什麼都吃的雜食動物，變成只吃精瘦肉的挑食鬼」。MyGoPen 致電諮詢中華民國肥胖研究學會理事、衛生福利部臺北醫院醫學美容營養管理門診營養師劉怡里，她表示早期農業社會比較缺乏動物性的食物來源，吃內臟是為了補充「蛋白質」跟「鐵質」，或是以前某些比較耗費體力的工作者，早上也會吃內臟黑白切或是下水湯來補充蛋白質，但是隨著時代變遷，現代的營養學比較不建議吃內臟，因為現代民眾日常飲食吃紅肉，不管是牛腱、豬里肌，就已經能吃到足夠的蛋白質和鐵質，相較之下，動物內臟反而還有其他缺點、風險。。 傳言提到「第四名的腦子富含 DHA，有個致命短板，膽固醇太高了」。劉怡里指出，不只是傳言說的動物腦部，大部分內臟類的「飽和脂肪酸」與「膽固醇」都偏高。一般民眾比較熟悉的是與血糖有關的「升糖指數」（Glycemic Index，GI），升糖指數高的食物表示拉高血糖的速度比較快，而膽固醇也有「升膽固醇指數」（Cholesterol Saturated fat Index，CSI），計算公式為： CSI =（1.01 Ｘ 飽和脂肪酸 g ）+ （0.05 Ｘ 膽固醇 mg ） 由於 1 公克 = 1000 毫克，實際計算公式時，「飽和脂肪酸」是以公克算的單位大、計算的加權權重也比較高，可見飽和脂肪酸與升膽固醇指數的密切性高，例如俗稱為肥腸的豬大腸每百克有 9.9 克、粉腸 8.3，算是高飽和脂肪酸，而雞心是 4.4 克，也已經算是中高飽和脂肪酸食物，。 此外，劉怡里強調，動物大腦高達 60% 是脂肪，以豬腦為例，每 100 克的豬腦含有高達 2000 毫克以上的膽固醇，但鮭魚才 53 毫克左右；劉怡里指出，現在人普遍不缺飽和脂肪酸、膽固醇，缺乏的是「單元」與「多元」不飽和脂肪酸，所以一般性的飲食建議才會希望民眾多從魚類攝取這些不飽和脂肪酸，而建議少吃紅肉、甚至避免內臟。 除了飽和脂肪酸、膽固醇的問題以外，劉怡里也提醒民眾，。 傳言提到「內臟幾塊錢一斤的東西，營養營養含量甩開價格貴他幾十倍的產品一大截」。但劉怡里表示，動物內臟有重金屬殘留的風險，尤其是肝臟、腎臟腰子是代謝排泄器官，重金屬累積的風險更高。。 劉怡里建議，如果真要選擇內臟，例如缺鐵性貧血初期、輕度貧血的病人，或是生理期的健康年輕女生，在沒有三高與膽固醇的顧慮下，一個月喝個一兩碗豬肝湯、鴨血來補鐵是無妨的，因為內臟富含「血紅素鐵」（Heme Iron），人體吸收率高達 15 到 35%，遠高於植物性非血紅素鐵的 2 到 10%。 但劉怡里強調，一般人吃內臟的話，「雞胗」與「牛肚」則屬於高蛋白、低脂肪，牛肚的脂肪大概只有 0.8 克，是少數較可以選擇的內臟；除了上述以外的一般情況下，。 資料來源：食藥署食品營養成分資料庫，查無以下內臟資料： 豬：天梯（上顎軟骨）、脆管（胸大動脈）、軟管（食道）、大腸頭（肛門括約肌）、生腸（輸卵管）牛：牛心、牛舌雞：雞腸（小腸）鴨、鵝：脆腸（小腸） 總結而言，傳言誇大動物內臟的好處，對於動物內臟普遍具有飽和脂肪酸、膽固醇、普林、重金屬殘留等問題卻略而不提；反觀市售營養保健品確實比較貴，但成分都需要標示，這種賦形劑、膠囊的熱量佔比其實極低，在吃進營養成分時比較不會像吃動物內臟那樣順帶吃進過多熱量、油脂。傳言為只講內臟優點、保健營養品缺點，但卻不講內臟缺點、保健營養品優點，傳言為選擇性地比較，缺乏完整、宏觀的資訊，傳言錯誤。
+
 
 ---
 ### 【錯誤】網傳西藏巴青縣地震大樓外牆崩落影片？挪用哥倫比亞地震舊畫面
@@ -3125,6 +3218,7 @@ Colombia earthquake footage falsely linked to 7.0-magnitude Tibet quake
 
 Bogotá activa protocolos de verificación tras sismo registrado en la mañana de hoy lunes 10 de agosto: no se reportan víctimas, ni afectaciones
 
+
 ---
 ### 【錯誤】網傳巴黎暴動後街頭出現LV路邊隨便賣？無關法國！畫面為西班牙馬德里仿冒品攤販
 
@@ -3158,6 +3252,7 @@ Vinted blocks French looters listing stolen goods for sale
 
 Looted French goods are popping up on resale site Vinted
 
+
 ---
 ### 【易誤解】網傳聽音樂預防失智的貼文？澳洲大型研究？觀察性研究被去脈絡化！缺乏因果關係
 
@@ -3186,6 +3281,7 @@ Looted French goods are popping up on resale site Vinted
 這是統計分析資料庫的「觀察性研究」，無法直接證明兩者的因果關係
 
 （二）《刺胳針》專家委員會已定義的 14 項風險因子沒有「音樂參與」
+
 
 ---
 ### 【易誤解】網傳8成日本人反對軍事介入台海出兵參戰？忽略原始民調脈絡與支援選項差異
@@ -3220,6 +3316,7 @@ Looted French goods are popping up on resale site Vinted
 
 第19回メディアに関する全国世論調査（2026年）新聞稿
 
+
 ---
 ### 【部分錯誤】柚子皮丟一般垃圾罰6000元的各縣市規定？非最新資訊！新竹市已改列廚餘分類
 
@@ -3248,6 +3345,7 @@ MyGoPen 以「柚子皮、罰 6000」等關鍵字進行搜索，可以找到於 
 傳言為舊資訊，新竹市已將柚子皮歸類為廚餘
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEifWMq14HBkHAtpc5FXTCv0LVHL86iRSfY-NuUKS0wNdzU3VBI_GTLam0FpqC02vLD_ZqOyAyHeVyM96J7sWrrsctuj_BX-CLllWTXoMysPTO9zSsb8Buyp5gTMy6iuQFuok5_ve1p_V7_w7dY1fnr_kQBalW0qnstsuLHJtmf-E-I6NW__mvnDpI_0670&q=75"></div>
+
 
 ---
 ### 【錯誤】網傳建中學生算出防疫預算差541億？誤導數據！審計部早已公布報告
@@ -3283,6 +3381,7 @@ MyGoPen 以「建中生、紓困條例 8,400 億」等關鍵字進行搜索，�
 決算報告已完整列出各部會的預算使用情況，足以供民眾了解 8,400 億的特別預算花在哪裡
 
 8400億防疫紓困預算，錢花到哪裡去了？
+
 
 ---
 ### 【易誤解】網傳日本將迎來國難級災害？呼籲民眾囤積物資？非提前預知！實為配合防災廳成立

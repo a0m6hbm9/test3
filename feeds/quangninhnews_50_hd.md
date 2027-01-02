@@ -1,3 +1,37 @@
+### 广宁迎来2027年首批邮轮游客
+
+*2027-01-02 08:07｜新闻 - 广宁报纸*
+
+（本报讯）1月1日，在喜迎2027年的节日氛围中，下龙国际客运港迎来新年首批邮轮游客，并向游客献花表示欢迎。这批游客的到来拉开了广宁2027年国际邮轮旅游季的序幕，也为新年首日的旅游活动增添了活力。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXUkVvy3GwT6asumcGe4ApBb6tIuXKfUn8_4DSq2q-kMh02xqeQgv-nDxagD3rfo85mRs7iBtNi4aD0LeDLcrpvluqI_A9rus7TumqgFiUhu19XWWKb_tQLTSQ5fEB1uQxKFK-1Nn_h2aL6Z6dcyjf1I/1798771383088-5445268485450576100-5445268485450576100-bf7f183c0271297aa7c1f860e8ba1a8c.jpg.avif?w=1200&ssl=1&quality=75"></div>
+
+下龙国际客运港代表向Luninara号邮轮船长献花，送上新年祝福。
+
+Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游览下龙湾、广宁博物馆等知名景点，领略当地自然风光和人文风情，体验广宁特色旅游服务。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfNOfvtkEN8PV3_QF_XyQYSAk4pubcWd6aVzpIEUwuZ1/dsc00337.jpg.avif?w=1200&ssl=1&quality=75"></div>
+
+新年首批游客抵达下龙国际客运港。
+
+根据计划，2027年，Luninara号邮轮预计将运营7个航次，搭载游客到访广宁。国际邮轮持续到访，有助于广宁拓展客源市场，尤其是吸引更多消费能力较强的游客，同时为观光、交通、购物和旅游体验等服务的发展带来新的机遇，进一步提升广宁旅游在国际市场上的吸引力。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfNOfvtkEN8PV3_QF_XyQYQs0PyShdsdCU7B2U6nO--b/dsc00345.jpg.avif?w=1200&ssl=1&quality=75"></div>
+
+游客在广宁喜迎新年。
+
+2027年，广宁预计将接待近80艘次国际邮轮，迎来约11.63万人次邮轮游客。已登记停靠下龙国际客运港的邮轮中，包括Celebrity Solstice号、Sapphire Princess号和Adora Mediterranea号等多艘国际知名邮轮。其中，多艘邮轮计划年内多次到访下龙，充分体现了下龙对国际邮轮公司的吸引力。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXUkVvy3GwT6asumcGe4ApBbOfn4iFJKJyoFkTuTrXDTe02xqeQgv-nDxagD3rfo85mRs7iBtNi4aD0LeDLcrpvm_QULW0qi3vFjzb53PzJ2pXVSkJKb2EUZSNjcgeTap0xaALrdnyRa3H66HMZRLrVE/1798771380736-5445268485450576100-5445268485450576100-25ac5460600f558af7df2bf1001b2288.jpg.avif?w=1200&ssl=1&quality=75"></div>
+
+国际游客身着越南传统服饰奥黛，在广宁欢度新年。
+
+元旦当天迎来首批邮轮游客，为广宁旅游业带来良好开局，有助于宣传推广广宁旅游形象、拓展国际客源市场，带动当地旅游服务业发展。这也为广宁实现2027年旅游发展目标增添了动力。广宁力争全年接待游客2450万人次，其中国际游客650万人次，实现旅游总收入98万亿越盾。
+
+標籤：新年
+
+
+---
 ### 新年首日，锦普港海关验放逾7.3万吨煤炭
 
 *2027-01-02 08:07｜新闻 - 广宁报纸*
@@ -30,6 +64,7 @@
 
 標籤：海关
 
+
 ---
 ### 广宁迎来两艘国际邮轮，搭载约3400名游客
 
@@ -37,13 +72,14 @@
 
 (本报讯）年末岁尾，广宁接连迎来多艘国际邮轮，载着大批游客前来观光体验。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXfNOfvtkEN8PV3_QF_XyQYSTOjhyGfUy5ST6tvo_Y6i_%2Fdsc09948.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfNOfvtkEN8PV3_QF_XyQYSTOjhyGfUy5ST6tvo_Y6i_/dsc09948.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 邮轮游客络绎而至，即将踏上探访广宁的旅程。
 
 12月27日至29日，超豪华邮轮“银色缪斯号”（Silver Muse）在广宁停靠3天，带来约600名欧美游客。12月28日至29日，“精致至极号”（Celebrity Solstice）也相继靠港，载着来自美国、加拿大、英国、澳大利亚及欧洲等地的约2800名游客前来观光游览。据估算，2026年全年，广宁共接待国际邮轮超过70航次，游客总量约10万人次。这类客群消费能力强、体验需求多元，有力助推当地高端旅游业发展。
 
 標籤：游轮
+
 
 ---
 ### 新年首日，广宁各地劳动生产一派繁忙
@@ -52,63 +88,64 @@
 
 （本报讯)2027年元旦，广宁市各地的生产经营、工程建设和旅游服务工作紧锣密鼓地展开。从矿区、工厂到港口、口岸和施工现场，处处可见忙碌的身影。广大企业和劳动者主动作为、铆足干劲，全力以赴完成全年经济社会发展各项目标，力争2027年全市地区生产总值（GRDP）增速超过14%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXZG3mz1X1nr1hXvUAYt-Xorl2F8-uhZ_iCEFsE1pUtd1TLnMc3FyUmbUhOQDrWvlx5OKnV6IwfY62vpE7L9SqCE%2F2aobornvrvlnvwgn0rtskexo9f6zzypc1k05kpii.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZG3mz1X1nr1hXvUAYt-Xorl2F8-uhZ_iCEFsE1pUtd1TLnMc3FyUmbUhOQDrWvlx5OKnV6IwfY62vpE7L9SqCE/2aobornvrvlnvwgn0rtskexo9f6zzypc1k05kpii.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 第八区域海关分局、芒街一坊及有关职能部门的代表向2027年首批进口货物通关的进口企业献花，送上新年祝福。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXZG3mz1X1nr1hXvUAYt-XorHZN8EKfqpnExQuq0ODL6fYSzCjNrvN7D0HaCez43HwtNf14I-XlIr6XpDa8MWNDw%2F2aobornvrvquvn2eyj8ollbdwygetrhrgkt3aiju.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZG3mz1X1nr1hXvUAYt-XorHZN8EKfqpnExQuq0ODL6fYSzCjNrvN7D0HaCez43HwtNf14I-XlIr6XpDa8MWNDw/2aobornvrvquvn2eyj8ollbdwygetrhrgkt3aiju.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 2027年元旦，芒街国际口岸北仑河二桥区域货物进出口一派繁忙。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXUkVvy3GwT6asumcGe4ApBasy7Un7B1JzP8-4uYPy3yKlRBUqHBc02lSQ4Sv1Pf9NiYKYYzMDwaUx_4WMGKENxw%2F1-nha-may-det-cong-ty-tnhh-khkt-ngan-quang.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXUkVvy3GwT6asumcGe4ApBasy7Un7B1JzP8-4uYPy3yKlRBUqHBc02lSQ4Sv1Pf9NiYKYYzMDwaUx_4WMGKENxw/1-nha-may-det-cong-ty-tnhh-khkt-ngan-quang.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 元旦假期，银光科技有限公司的工人坚守岗位，保障纺织服装生产线稳定运行，确保订单按期交付。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXZG3mz1X1nr1hXvUAYt-XorbjySqY5FAHn46h2KyO4Ou%2F2.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZG3mz1X1nr1hXvUAYt-XorbjySqY5FAHn46h2KyO4Ou/2.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 2027年1月1日清晨，越南煤炭矿产工业集团（TKV）旗下的银石仓储运输公司在斤站港为进港提货的承运方装运新年首批煤炭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXf833eRPVjr_NEjUCE5raPT_TJ5FWi_AbQycONyA1DyzMLce85cqu9YDMycQCAauXw%2F3dd5e9356353e00db942.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXf833eRPVjr_NEjUCE5raPT_TJ5FWi_AbQycONyA1DyzMLce85cqu9YDMycQCAauXw/3dd5e9356353e00db942.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 2027年1月1日，“GLEAMSTAR”轮船在锦普浮港—涅石（Hòn Nét）区域进口了73100吨煤炭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXSfxL-zB24Sxcs27zWtXxS1tFQerLZMFbCb2Esa8Jh-H%2Fimg.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXSfxL-zB24Sxcs27zWtXxS1tFQerLZMFbCb2Esa8Jh-H/img.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 为保障各条生产线安全稳定运行，广宁水泥与建设股份公司的管理人员和工程师在控制中心实行24小时轮班值守，节假日也不例外。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXSfxL-zB24Sxcs27zWtXxS3tqeocqjg6FVruskK3nBcc%2Fimg-1841.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXSfxL-zB24Sxcs27zWtXxS3tqeocqjg6FVruskK3nBcc/img-1841.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 2027年元旦，广宁水泥与建设股份公司新年首批水泥和水泥熟料出厂销售，开启了充满期待的新一年生产经营。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXSfxL-zB24Sxcs27zWtXxS06y53FnH9Z0zxsh_qeM3Qf%2Fimg-3082.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXSfxL-zB24Sxcs27zWtXxS06y53FnH9Z0zxsh_qeM3Qf/img-3082.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 2027年新年首日，青玄集团股份公司旗下的青玄免烧砖瓦厂已是一派繁忙的生产景象。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXZG3mz1X1nr1hXvUAYt-Xoq-biWLZ3-Iw9_vKFA1f-zAHOZDyfCIWEHRgYrNjybxkwsPWaXbFG0A4J_4jQeRlyA%2F2aobornvawqf4ghxysi0r6lcewy0djfjacd7huvm.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZG3mz1X1nr1hXvUAYt-Xoq-biWLZ3-Iw9_vKFA1f-zAHOZDyfCIWEHRgYrNjybxkwsPWaXbFG0A4J_4jQeRlyA/2aobornvawqf4ghxysi0r6lcewy0djfjacd7huvm.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 新年首日，各施工单位集中调配人员和机械设备，加快推进279号国道光亨交叉口路段的改造升级工程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXZG3mz1X1nr1hXvUAYt-XopvtqVbQRaDmYHekLlSSgRxTM6i1_V5x5rJ1s2jXFLuBWaooEua83g_bQzaFJA0EE4%2F2aobornvax6uzanofw3ka7yncpwk6yfzwfm591a8.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZG3mz1X1nr1hXvUAYt-XopvtqVbQRaDmYHekLlSSgRxTM6i1_V5x5rJ1s2jXFLuBWaooEua83g_bQzaFJA0EE4/2aobornvax6uzanofw3ka7yncpwk6yfzwfm591a8.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 各承包商集中人力与机械，利用假期连续施工，加快推进从陈国檐路至邦桥的沿海道路延伸项目进度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXZG3mz1X1nr1hXvUAYt-XoqiKQHrK9TeQC-nefn4tfQFecTiu4mFV4_cgITw3Q_IDw%2F2-cho-cai-rong.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZG3mz1X1nr1hXvUAYt-XoqiKQHrK9TeQC-nefn4tfQFecTiu4mFV4_cgITw3Q_IDw/2-cho-cai-rong.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 新年首日，云屯特区钙龙市场工程的多个作业面持续施工，确保工程按计划推进。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXSfxL-zB24Sxcs27zWtXxS0z-shYr8UQdbjhA3OvqReG%2Fimg-7230.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXSfxL-zB24Sxcs27zWtXxS0z-shYr8UQdbjhA3OvqReG/img-7230.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 元旦假期，各承包单位持续施工，加快推进338号公路改造升级工程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXZG3mz1X1nr1hXvUAYt-XorQL-PpKlMm2tZP9WNEefWQiYCfQyOE5JIw-COwk3N9J7EOFpfXMfejDoYS0MINk-w%2F2aobornvrrygaxd2muc37vvzn3c2ia2rkwxcjqs8.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZG3mz1X1nr1hXvUAYt-XorQL-PpKlMm2tZP9WNEefWQiYCfQyOE5JIw-COwk3N9J7EOFpfXMfejDoYS0MINk-w/2aobornvrrygaxd2muc37vvzn3c2ia2rkwxcjqs8.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 广宁迎来2027年首批国际游客。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXZG3mz1X1nr1hXvUAYt-Xoq272HUKxnSCL5OqoTgY4T203WFs89siBz0cdQZ1GxMbJr4FxVHVvLA0VYiDJZnM2M%2F2aobornv2vhfiuunc2klgh8tzpkosczc3uxtv7om.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZG3mz1X1nr1hXvUAYt-Xoq272HUKxnSCL5OqoTgY4T203WFs89siBz0cdQZ1GxMbJr4FxVHVvLA0VYiDJZnM2M/2aobornv2vhfiuunc2klgh8tzpkosczc3uxtv7om.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 广宁迎来2027年首批国际游客。
 
 標籤：新年
+
 
 ---
 ### 广宁“2027跨年倒计时：迎春纳福·幸福相伴”音乐盛宴精彩上演
@@ -117,43 +154,43 @@
 
 (本报讯）12月31日晚，以“广宁喜迎2027：迎春纳福·幸福相伴”为主题的广宁2027跨年倒计时（Countdown 2027）音乐盛宴在10.30广场举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODV1sHiyXW79o4JWCnfX5ZzA%2Fcd-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODV1sHiyXW79o4JWCnfX5ZzA/cd-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 越共中央委员、广宁市委书记、市国会代表团团长管明强与各位代表一同出席2027跨年音乐盛宴。
 
 QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播了本场盛宴。盛宴现场还与越南电视台《2027跨年倒计时——越南迎接新一天》节目的各分会场连线。该节目通过VTV3、VTV9频道和VTVgo平台播出。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODV473u69fDkk6zhj_3G53YlxSno6bXJ3o-FNf3guHc3mQ%2Fcd-8012-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODV473u69fDkk6zhj_3G53YlxSno6bXJ3o-FNf3guHc3mQ/cd-8012-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 广宁市委副书记武决进与各位代表出席2027跨年音乐盛宴。
 
 活动时长150分钟。经过精心编排，音乐盛宴以舞台艺术的形式再现了广宁的发展历程，也展现了广宁人民 把家乡建设成为文明、现代化、特色鲜明的宜居城市的美好愿景。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODXo-mYVi2hBwx4_z31uIVnRxSno6bXJ3o-FNf3guHc3mQ%2Fcd-2337-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODXo-mYVi2hBwx4_z31uIVnRxSno6bXJ3o-FNf3guHc3mQ/cd-2337-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODU_SIZRpKkO6u_E6d7Waq_n%2Fcd-490-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODU_SIZRpKkO6u_E6d7Waq_n/cd-490-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 2027跨年倒计时音乐盛宴的开场表演。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODVXBFT5ju2EIAyJPgSBAq8bxSno6bXJ3o-FNf3guHc3mQ%2Fcd-4764-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODVXBFT5ju2EIAyJPgSBAq8bxSno6bXJ3o-FNf3guHc3mQ/cd-4764-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODWk87A6dAXhiSvhGABYg6bNxSno6bXJ3o-FNf3guHc3mQ%2Fcd-9348-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODWk87A6dAXhiSvhGABYg6bNxSno6bXJ3o-FNf3guHc3mQ/cd-9348-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODWEbZVSa4ZGklLZ2i3BB6alRbIX0PV2liqicwxCg4uAwA%2Fcd-3810-11zon-1.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODWEbZVSa4ZGklLZ2i3BB6alRbIX0PV2liqicwxCg4uAwA/cd-3810-11zon-1.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODXxD-dPwSBGHVlokyvomit0RbIX0PV2liqicwxCg4uAwA%2Fcd-3128-11zon-1.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODXxD-dPwSBGHVlokyvomit0RbIX0PV2liqicwxCg4uAwA/cd-3128-11zon-1.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 盛宴将舞台表演与音响、灯光、屏幕影像及三维投影映射技术相结合。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODUhYm4tiAioBbzdh0nadwIFxSno6bXJ3o-FNf3guHc3mQ%2Fcd-6257-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODUhYm4tiAioBbzdh0nadwIFxSno6bXJ3o-FNf3guHc3mQ/cd-6257-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 约3万名市民和游客来到现场，观看2027跨年音乐盛宴。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODVPlg8UHh6M7HPKS2aB0RNgxSno6bXJ3o-FNf3guHc3mQ%2Fcd-5029-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODVPlg8UHh6M7HPKS2aB0RNgxSno6bXJ3o-FNf3guHc3mQ/cd-5029-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 一个个饱含情感的节目为晚会增添了艺术感染力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODV0cAzto8tkApzX4H4MZJyP%2Fcd-1-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODV0cAzto8tkApzX4H4MZJyP/cd-1-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 绚丽的高空焰火点亮夜空，迎接2027年的到来。
 
@@ -161,32 +198,22 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 標籤：新年
 
+
 ---
-### 芳溪社区文化与生态体验旅游景区认定决定正式公布
+### 冒溪成为广宁市首个特级一坊
 
-*2026-12-31 17:20｜新闻 - 广宁报纸*
+*2027-01-02 17:33｜新闻 - 广宁报纸*
 
-12月30日晚，芳溪社区文化与生态体验旅游景区认定决定公布仪式在奇尚乡奇山村举行。
+(本报讯）冒溪坊面积46.55平方公里，人口7.2万多人，成为广宁市首个被越南内务部列为特级一坊。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGF5XeSb66MDgGjTeDd_h3H%2Fkp1.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l42tokxxYRBLFn63fgDiflZeMpwcJUCNwnbFuQPWdb7GP6mih3lA7bos_4f1c1cjpqC8zHuoN2BsfuOhSQ7mzQi8HGDq4T-DCPsvXUFkCZ42WdZsUzSqx4zo2XXRZ5A5yF6Y_krk1sdvu2Q8k0E8NIs/1798714643832-5469979017380145287-5469979017380145287-c37d784f658af119baddec30121baae9.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
-广宁市文化体育与旅游厅领导向奇尚乡颁发认定决定并献花祝贺。
+广宁市常委会委员、律检查委员会书记阮文回、市人民委员会副主席武氏梅英向貌溪领导颁发关于将貌溪成为广宁市特级一坊的决定。
 
-根据文化体育与旅游厅2026年11月25日发布的第177号决定，芳溪社区文化与生态体验旅游景区正式获批，总面积达153.2公顷，由奇尚乡人民委员会负责管理。
+这是越南乡级行政单位的最高分类等级，标志着当地在行政单位调整和两级地方政府模式运行后迈入新的发展阶段。未来，冒溪坊将继续发挥连接红河三角洲地区的区位优势，以规划为基础，以基础设施建设为突破口，力争在数字政府建设、智慧城市治理和行政改革方面走在前列，朝着建设成为广宁市中心城区和增长极的目标迈进。
 
-仪式期间举行了独具特色的文艺演出，集中呈现了多种富有当地少数民族文化底蕴的民间演艺与艺术形式。
+標籤：冒溪坊、特级坊
 
-活动期间，与会代表与游客深入了解了溪芳旅游景区的形成与发展历程，参观了“一乡一品”产品、农产品、地方特产、传统手工艺品及社区文化体验服务展示空间。这为各方对接推介产品、拓展旅游合作创造了良好契机。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFWgEezyws9wBZnDf_kp3dIMEq-IlzuAZdig6vjcxie3A%2F4c3a8073-copy-20261231.jpg.avif&q=75"></div>
-
-活动现场再现瑶族独具特色的民间演艺——龟舞。
-
-此次认定决定的公布是一个重要里程碑，也对各级党委、政府及民众在保护自然资源、维护生态景观以及传承弘扬传统文化特色方面提出了更高要求。
-
-借此契机，当地将鼓励民众主动参与旅游开发、完善配套服务、推介特色产品，充分依托本地资源禀赋，逐步培育可持续生计。
-
-標籤：芳溪社区文化与生态体验旅游景区
 
 ---
 ### 元旦假期芒街国际口岸跨境贸易不停歇
@@ -210,6 +237,7 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 新年首日，出口业务也照常开展。百阳有限责任公司当天既有货物出口，也有货物进口，进出口总值约3亿越南盾。2026年，经北仑河二桥口岸进出口的货物总值超过211亿美元。口岸通关服务持续运转，新年伊始贸易往来活跃，释放出积极信号，为2027年进一步扩大进出口、争取更好成绩增添了动力。
 
 標籤：芒街国际口岸
+
 
 ---
 ### 新年首日北仑河二桥口岸出入境繁忙
@@ -252,38 +280,34 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 標籤：口岸
 
+
 ---
-### 广宁迎来2027年首批邮轮游客
+### 芳溪社区文化与生态体验旅游景区认定决定正式公布
 
-*2027-01-02 08:07｜新闻 - 广宁报纸*
+*2026-12-31 17:20｜新闻 - 广宁报纸*
 
-（本报讯）1月1日，在喜迎2027年的节日氛围中，下龙国际客运港迎来新年首批邮轮游客，并向游客献花表示欢迎。这批游客的到来拉开了广宁2027年国际邮轮旅游季的序幕，也为新年首日的旅游活动增添了活力。
+12月30日晚，芳溪社区文化与生态体验旅游景区认定决定公布仪式在奇尚乡奇山村举行。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXUkVvy3GwT6asumcGe4ApBb6tIuXKfUn8_4DSq2q-kMh02xqeQgv-nDxagD3rfo85mRs7iBtNi4aD0LeDLcrpvluqI_A9rus7TumqgFiUhu19XWWKb_tQLTSQ5fEB1uQxKFK-1Nn_h2aL6Z6dcyjf1I/1798771383088-5445268485450576100-5445268485450576100-bf7f183c0271297aa7c1f860e8ba1a8c.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGF5XeSb66MDgGjTeDd_h3H/kp1.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
-下龙国际客运港代表向Luninara号邮轮船长献花，送上新年祝福。
+广宁市文化体育与旅游厅领导向奇尚乡颁发认定决定并献花祝贺。
 
-Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游览下龙湾、广宁博物馆等知名景点，领略当地自然风光和人文风情，体验广宁特色旅游服务。
+根据文化体育与旅游厅2026年11月25日发布的第177号决定，芳溪社区文化与生态体验旅游景区正式获批，总面积达153.2公顷，由奇尚乡人民委员会负责管理。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfNOfvtkEN8PV3_QF_XyQYSAk4pubcWd6aVzpIEUwuZ1/dsc00337.jpg.avif?w=1200&ssl=1&quality=75"></div>
+仪式期间举行了独具特色的文艺演出，集中呈现了多种富有当地少数民族文化底蕴的民间演艺与艺术形式。
 
-新年首批游客抵达下龙国际客运港。
+活动期间，与会代表与游客深入了解了溪芳旅游景区的形成与发展历程，参观了“一乡一品”产品、农产品、地方特产、传统手工艺品及社区文化体验服务展示空间。这为各方对接推介产品、拓展旅游合作创造了良好契机。
 
-根据计划，2027年，Luninara号邮轮预计将运营7个航次，搭载游客到访广宁。国际邮轮持续到访，有助于广宁拓展客源市场，尤其是吸引更多消费能力较强的游客，同时为观光、交通、购物和旅游体验等服务的发展带来新的机遇，进一步提升广宁旅游在国际市场上的吸引力。
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFWgEezyws9wBZnDf_kp3dIMEq-IlzuAZdig6vjcxie3A/4c3a8073-copy-20261231.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfNOfvtkEN8PV3_QF_XyQYQs0PyShdsdCU7B2U6nO--b/dsc00345.jpg.avif?w=1200&ssl=1&quality=75"></div>
+活动现场再现瑶族独具特色的民间演艺——龟舞。
 
-游客在广宁喜迎新年。
+此次认定决定的公布是一个重要里程碑，也对各级党委、政府及民众在保护自然资源、维护生态景观以及传承弘扬传统文化特色方面提出了更高要求。
 
-2027年，广宁预计将接待近80艘次国际邮轮，迎来约11.63万人次邮轮游客。已登记停靠下龙国际客运港的邮轮中，包括Celebrity Solstice号、Sapphire Princess号和Adora Mediterranea号等多艘国际知名邮轮。其中，多艘邮轮计划年内多次到访下龙，充分体现了下龙对国际邮轮公司的吸引力。
+借此契机，当地将鼓励民众主动参与旅游开发、完善配套服务、推介特色产品，充分依托本地资源禀赋，逐步培育可持续生计。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXUkVvy3GwT6asumcGe4ApBbOfn4iFJKJyoFkTuTrXDTe02xqeQgv-nDxagD3rfo85mRs7iBtNi4aD0LeDLcrpvm_QULW0qi3vFjzb53PzJ2pXVSkJKb2EUZSNjcgeTap0xaALrdnyRa3H66HMZRLrVE/1798771380736-5445268485450576100-5445268485450576100-25ac5460600f558af7df2bf1001b2288.jpg.avif?w=1200&ssl=1&quality=75"></div>
+標籤：芳溪社区文化与生态体验旅游景区
 
-国际游客身着越南传统服饰奥黛，在广宁欢度新年。
-
-元旦当天迎来首批邮轮游客，为广宁旅游业带来良好开局，有助于宣传推广广宁旅游形象、拓展国际客源市场，带动当地旅游服务业发展。这也为广宁实现2027年旅游发展目标增添了动力。广宁力争全年接待游客2450万人次，其中国际游客650万人次，实现旅游总收入98万亿越盾。
-
-標籤：新年
 
 ---
 ### 广宁市盛装迎新，喜迎2027年
@@ -322,6 +346,7 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 
 標籤：广宁市
 
+
 ---
 ### 旅游船队为遗产经济注入新价值
 
@@ -355,30 +380,6 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 
 標籤：游船
 
----
-### 安子举办“遗产之巅迎新年”活动
-
-*2026-12-31 09:44｜新闻 - 广宁报纸*
-
-为迎接2027年新年，并纪念“安子—永严—昆山、劫泊”遗迹与名胜群被联合国教科文组织列入《世界文化遗产名录》一周年，2026年12月31日晚，安子铜寺区域将举办“遗产之巅迎新年”活动。
-
-活动期间，民众与游客将欣赏到笛子演奏、舞狮表演，以及在迈入2027年1月1日零点跨年时刻上演的长达15分钟的烟花秀。
-
-与此同时，现场还将举行祈愿国泰民安的活动，寄托对新一年平安顺遂、和谐美满的美好祝愿。组委会还将向参加活动的游客赠送“安子圣印”，作为富有精神意义的纪念礼物。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcE_qZCow_tOAfQlvLDpMgKvxKUuRWYivkz2NM2ws7XbTjBKviJc7gGXYoOr43MYntw/le-hoi-phao-hoa-tren-dinh-nui-20261231.jpg.avif?w=1200&ssl=1&quality=75"></div>
-
-活动将于2027年1月1日0时正式开始。民众与游客将欣赏到笛子演奏、舞狮表演及长达15分钟的烟花秀。
-
-为方便民众与游客登上铜寺峰顶迎接新年，安子索道系统于2026年12月31日17时至23时59分期间实行票价五折优惠。据此，全程往返票价为每人20万越盾，单程票价为每人10万越盾。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGA4r97n0kJyqY2s5IC8X3v6xbbVuWRxmaMRMqa_FAfDA/cap-treo-20261231.jpg.avif?w=1200&ssl=1&quality=75"></div>
-
-2026年12月31日晚，安子索道实行票价五折优惠，服务民众与游客登上铜寺峰顶迎新年。
-
-这是铜寺区域首次举办跨年迎新活动，为游客在安子神圣空间中带来别具一格的体验。该活动还有助于丰富元旦假期的旅游产品，进一步宣传和弘扬安子世界遗产的文化、历史与精神价值。
-
-標籤：遗产之巅迎新年
 
 ---
 ### 打造安全顺畅的口岸环境
@@ -387,7 +388,7 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 
 在保持通关活动稳定的同时，广宁市注重提升各力量间的协同配合效率，严格管控出入境活动，严厉打击走私和商业欺诈，并大力推进口岸区域行政审批制度改革。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcG_MK2qQKLyQk83cAXg2fDR71ApUNVRfZwCnysbhnCiMrtSH7x22ugNpQESiQXxunJkLy2cmDeRwD4h8Nc5dxEua14reGLWyqB8x19-iowuEb3YZySUj6o4TgCWoJbKZDLfn3xQ2Ww-QuftGNzW7GqSv5IFH_Afy-St6GrC18Bbt4lScxWEXZWYU2DNp4uo0pgaKzV69w8pADnOibJG_hbk0xTD6h-yxnEyyrGCoqMDCIMnnLKo1L-jA-V1O3bJDN39jbI91-P-hYcxCoAsyQggHcpSw68AJxDF28QP8hnqZQ%2Fbo-phan-tiep-nhan-giai-quyet-tthc-tap-trung-tai-cua-khau-bac-luan-ii-khai-truong-di-vao-hoat-dong-tu-ngay-13-6-2026-tao-thuan-loi-cho-cac-doanh-nghiep-thuc-hien-thu-tuc-xuat-nhap-canh-xuat-nhap-khau-20261227.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcG_MK2qQKLyQk83cAXg2fDR71ApUNVRfZwCnysbhnCiMrtSH7x22ugNpQESiQXxunJkLy2cmDeRwD4h8Nc5dxEua14reGLWyqB8x19-iowuEb3YZySUj6o4TgCWoJbKZDLfn3xQ2Ww-QuftGNzW7GqSv5IFH_Afy-St6GrC18Bbt4lScxWEXZWYU2DNp4uo0pgaKzV69w8pADnOibJG_hbk0xTD6h-yxnEyyrGCoqMDCIMnnLKo1L-jA-V1O3bJDN39jbI91-P-hYcxCoAsyQggHcpSw68AJxDF28QP8hnqZQ/bo-phan-tiep-nhan-giai-quyet-tthc-tap-trung-tai-cua-khau-bac-luan-ii-khai-truong-di-vao-hoat-dong-tu-ngay-13-6-2026-tao-thuan-loi-cho-cac-doanh-nghiep-thuc-hien-thu-tuc-xuat-nhap-canh-xuat-nhap-khau-20261227.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 北仑二桥区域集中行政手续受理与办理点自2026年6月13日起正式揭牌运行，为企业办理出入境及进出口手续提供了便利。
 
@@ -397,7 +398,7 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 
 得益于上述举措，截至2026年11月中旬，全市各口岸、通道及通关口岸进出口货物量达2,604,141吨；进出口税收达53,165.8亿越盾。2026年全年，出口额预计约49亿美元，同比增长18.9%；进口额预计约54.7亿美元，同比增长19.5%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHfOja4r_2EOW3zzk5Sqzbm4jbDdxhu54zA-0d07rXn7IFcRpcjiA1-J1LVjobijgXIBL1sH5GfN_loqsc_5-mdz7uSzUs9KjUmkvhCgFBDtLJg9asTAE_6umEsFfXEbHGmlrtF3fmzL95TevqQmS4KPULWtYe5CdVewrBT2ZC4tLZVT4VmEef2-TpS-gVfKf_WAQG6-4A3O4DnNjkOR2IvPR0r62n0QLOAYzwYXiSHKNtnJsiinmgwsx5QwNlTsoU%2Fcong-chuc-hai-quan-cua-khau-quoc-te-mong-cai-kiem-tra-phuong-tien-chuyen-dung-nhap-khau-qua-loi-thong-quan-cua-khau-cau-bac-luan-ii-phuong-mong-cai-1-anh-trung-thanh-20261227.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHfOja4r_2EOW3zzk5Sqzbm4jbDdxhu54zA-0d07rXn7IFcRpcjiA1-J1LVjobijgXIBL1sH5GfN_loqsc_5-mdz7uSzUs9KjUmkvhCgFBDtLJg9asTAE_6umEsFfXEbHGmlrtF3fmzL95TevqQmS4KPULWtYe5CdVewrBT2ZC4tLZVT4VmEef2-TpS-gVfKf_WAQG6-4A3O4DnNjkOR2IvPR0r62n0QLOAYzwYXiSHKNtnJsiinmgwsx5QwNlTsoU/cong-chuc-hai-quan-cua-khau-quoc-te-mong-cai-kiem-tra-phuong-tien-chuyen-dung-nhap-khau-qua-loi-thong-quan-cua-khau-cau-bac-luan-ii-phuong-mong-cai-1-anh-trung-thanh-20261227.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 芒街国际口岸海关工作人员在北仑二桥通关通道（芒街一坊）查验进口专用车辆。图：忠诚
 
@@ -409,6 +410,7 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 
 標籤：通关活动
 
+
 ---
 ### 接收并移交10套星链卫星互联网终端设备及服务
 
@@ -416,13 +418,14 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 
 12月22日，越南广宁市科学技术厅举行仪式，接收并向全市5个地方和单位移交10套星链卫星互联网终端设备及服务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEFeLSc_Jisyv6QuTuinjKSC9S5UaWBbq9u5DH5-zbUhAF__i8WKjxiIgnVjQeEAwxf9C5hqR3zqmJFXsPl271rQX92u1HVu9dNiycfruMiwklW7EhfMwp_tTCWRXTGw5JuwpsQsojW0L6x4Ax7KuWM%2F1797907424124-8528775477721344166-8528775477721344166-a384023fae6cff70c54848da1d7ff006-20261223.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEFeLSc_Jisyv6QuTuinjKSC9S5UaWBbq9u5DH5-zbUhAF__i8WKjxiIgnVjQeEAwxf9C5hqR3zqmJFXsPl271rQX92u1HVu9dNiycfruMiwklW7EhfMwp_tTCWRXTGw5JuwpsQsojW0L6x4Ax7KuWM/1797907424124-8528775477721344166-8528775477721344166-a384023fae6cff70c54848da1d7ff006-20261223.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 代表领导签署了10套“星链”卫星互联网终端设备及服务移交接收纪要。
 
 据悉，总价值2.048亿越盾的10套星链Standard 4X终端设备及6个月免费服务套餐已移交给盖煎乡、横模乡、下龙湾—安子世界遗产管理委员会、云屯特区和姑苏特区。这是为信号覆盖盲区、网络覆盖不稳定地区提供的补充互联网接入方案，以满足当地网络连接需求，同时为地面电信基础设施的投资建设和完善争取时间。科学技术厅将协调相关单位开展设备安装、激活和检测工作，确保设备于12月30日前投入使用。
 
 標籤：星链卫星互联网终端设备
+
 
 ---
 ### 广宁拓展对捷合作
@@ -431,7 +434,7 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 
 (本报讯）12月18日下午，捷克政府办公厅主任图恩德·巴尔塔（Tünde Bartha）在捷克政府总部会见了正在捷克访问的由越共中央委员、广宁市委书记、市国会代表团团长管明强率领的广宁市工作代表团。越南驻捷克特命全权大使杨怀南参加了会见。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXduNCWMSbDlq7XUPXgku0R0IphoDLgGVJNOaVrAD8BkT%2F3-1637-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXduNCWMSbDlq7XUPXgku0R0IphoDLgGVJNOaVrAD8BkT/3-1637-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 捷克政府办公厅主任图恩德·巴尔塔会见越共中央委员、广宁市委书记、市国会代表团团长管明强一行。
 
@@ -439,13 +442,14 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 
 管明强在会见中介绍了广宁市在海港、口岸经济、物流、工业和旅游等领域的发展潜力与优势，并介绍了下龙湾和安子—永严—昆山、劫泊遗迹与名胜群这两处世界遗产的突出价值。他表示，这些优势为广宁拓展同捷克各地及企业的合作奠定了良好基础，尤其有利于双方在各有所长、优势互补的领域开展合作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXRGkOiU2-R0zpxZnqKfCyp6ohGDsWFnyJv4nukVs9xRcLKJ1UwZ51YRLbo8t0Pu2gw%2Ftiep-xa-giao-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXRGkOiU2-R0zpxZnqKfCyp6ohGDsWFnyJv4nukVs9xRcLKJ1UwZ51YRLbo8t0Pu2gw/tiep-xa-giao-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 捷克政府办公厅主任巴尔塔与广宁市委书记管明强及广宁市工作代表团成员合影留念。
 
 管明强诚挚邀请巴尔塔到广宁访问，就广宁市与捷方合作伙伴的合作机遇作进一步交流，推动双方将合作意向落到实处。越共中央委员、广宁市委书记、市国会代表团团长管明强率团走访越南驻捷克大使馆，并与使馆方面举行工作会谈。
 
 標籤：捷克
+
 
 ---
 ### 广宁市委书记会见捷克共和国卡罗维发利州州长
@@ -454,32 +458,12 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 
 （本报讯）12月17日，结束在德国的工作行程后，由越共中央委员、广宁市委书记、市国会代表团团长管明强率领的代表团开始对捷克共和国进行工作访问。访捷首日，管明强同卡罗维发利州州长举行会谈，并对当地部分生产企业进行了实地考察。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXWjuAbB0aaN4a3IK04803SaQfVEEjh2M-07ZgMwNct2KwxJZel5FYmZ05cw-ilQOyw%2Fquang-canh-tai-sec.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXWjuAbB0aaN4a3IK04803SaQfVEEjh2M-07ZgMwNct2KwxJZel5FYmZ05cw-ilQOyw/quang-canh-tai-sec.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 管明强对卡罗维发利州领导的热情友好接待表示感谢。他指出，广宁市与卡罗维发利州在经济社会发展方向上有许多共同之处，这为双方深化务实合作、提升合作成效创造了有利条件。双方可重点加强在高新技术产业、汽车制造、人工智能、精密机械等领域的合作，同时拓展旅游和电影领域的合作。管明强表示，广宁市愿为卡罗维发利州赴下龙大学学习的青年学生提供奖学金，以此促进文化交流，增进两地青年之间的相互了解，密切彼此联系。他还建议卡罗维发利州研究在广宁市设立办事处，推介该州的水晶制品、文化和旅游资源。此前，管明强一行走访考察了位于卡罗维发利州的Moser水晶制品厂。
 
 標籤：捷克
 
----
-### 广宁市代表团与越南驻俄罗斯大使馆举行工作会谈
-
-*2026-12-17 21:51｜新闻 - 广宁报纸*
-
-（本报讯）12月16日下午，在俄罗斯首都莫斯科出席2026年国际会奖旅游（MICE）大会期间，广宁市代表团访问了越南驻俄罗斯大使馆。越南驻俄罗斯联邦特命全权大使邓明魁会见代表团并出席会谈。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXaYoyhoe5RtLvGrpttGeqsQQZ41-tB57XxqLjs92AJyStD8P5FIl2m1QOBAK2HB5pwWhP6KdQVYHqMf0QCLJukomGluFkUf63uTpc2AOeJUr_cQ35NIYTMWBH0UHTjqr7S8O42i4_--L4mL1r3gIpKc%2F1797475269237-2775352825616299073-2775352825616299073-56303b1886d46dc22fd7ce290095ac04.jpg.avif&q=75"></div>
-
-会谈中，邓明魁大使与代表团就广宁市拓展与俄罗斯各地方、有关机构及企业合作的潜力和机遇交换了意见。他表示，大使馆将继续支持广宁与俄罗斯合作伙伴开展对接，推动双方在旅游领域的合作。
-
-邓明魁建议广宁市加大在俄罗斯市场的旅游宣传推广力度，针对不同目标客群制作宣传视频，采用新颖的表现形式，使宣传内容更加贴合不同游客群体的兴趣，重点推介下龙湾休闲度假旅游产品。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXaYoyhoe5RtLvGrpttGeqsSbjjHaHeD3NMO0-dVjvVOStD8P5FIl2m1QOBAK2HB5pwWhP6KdQVYHqMf0QCLJukqnz8KMAnbgWfcefMZ7w4JBgpq3EmnDAS20UCprIToxUHZJT2ggOVwal9tcYQK8ctA%2F1797475268285-2775352825616299073-2775352825616299073-e20afca1e0ac6ad1c3acb43601ad8326.jpg.avif&q=75"></div>
-
-广宁市代表团与越南驻俄罗斯大使馆工作人员合影留念。
-
-广宁市工作代表团代表对邓明魁大使及大使馆在代表团赴莫斯科开展工作期间给予的关心和支持表示感谢。通过在2026年国际会奖旅游大会（MICE）期间与各合作伙伴的会见和交流，代表团希望进一步加强与俄罗斯各地方及旅行社、旅游企业的对接；建议大使馆协助向俄罗斯市场推介广宁的旅游目的地和旅游产品，同时为双方企业深入了解游客需求、设计符合市场需求的旅游线路以及吸引更多俄罗斯游客赴广宁旅游创造有利条件。
-
-標籤：莫斯科
 
 ---
 ### 题为“喜迎2027年新年”的广宁一乡一品博览会正式开幕
@@ -488,11 +472,11 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 
 12月30日晚，题为“喜迎2027年新年”的广宁一乡一品博览会开幕式在广宁市规划、展销与展览宫一层隆重举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEQcMLyLVZTH_HgLd6fOHGF6xbbVuWRxmaMRMqa_FAfDA%2Fduc-1541-20261231.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEQcMLyLVZTH_HgLd6fOHGF6xbbVuWRxmaMRMqa_FAfDA/duc-1541-20261231.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 领导代表为题为“喜迎2027年新年”的广宁一乡一品博览会剪彩开幕。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGh_qRxf-mIEj8th4SjNkUi6xbbVuWRxmaMRMqa_FAfDA%2Fduc-1565-20261231.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGh_qRxf-mIEj8th4SjNkUi6xbbVuWRxmaMRMqa_FAfDA/duc-1565-20261231.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 领导代表参观博览会各展位。
 
@@ -500,13 +484,13 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 
 尤为值得一提的是，除线下现场购物外，组委会还联合电信运营商和商业银行提供线上连接基础设施支持，大力推进电子商务与无现金支付，切实提升商贸交易效率，为民众和游客带来文明、便捷的购物体验。同时，这一活动也正逐步将广宁市规划、展销与展览宫一层打造成全市观光旅游线路中独具特色的购物、美食与休闲打卡目的地。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFrVxGv61xMalRNbyUAIUJq6xbbVuWRxmaMRMqa_FAfDA%2Fduc-1617-20261231.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFrVxGv61xMalRNbyUAIUJq6xbbVuWRxmaMRMqa_FAfDA/duc-1617-20261231.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 大批民众与游客前来博览会选购商品。
 
 琳琅满目的展品吸引了众多消费者驻足。现场展销的盖龙鱼露，充分满足民众春节期间的消费需求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcG4SO8l5Re_R7GM25aoyKP96xbbVuWRxmaMRMqa_FAfDA%2Fduc-1687-20261231.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcG4SO8l5Re_R7GM25aoyKP96xbbVuWRxmaMRMqa_FAfDA/duc-1687-20261231.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 姑苏干鱿鱼在博览会上亮相。除食品外，丰富多样的日用商品也同样备受民众青睐。
 
@@ -517,6 +501,7 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 与此同时，本届博览会还旨在刺激2026年岁末及2027年初的消费需求、繁荣国内市场，积极深入响应“越南人优先使用越南货”以及“广宁人优先使用广宁市本地生产经营的商品和服务”号召。
 
 標籤：广宁一乡一品博览会
+
 
 ---
 ### “4.0市场——数字互联”模式正式启用
@@ -543,6 +528,7 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 
 標籤：4.0市场
 
+
 ---
 ### 为进出口企业提供最大便利
 
@@ -568,6 +554,33 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 
 標籤：进出口贸易
 
+
+---
+### 安子举办“遗产之巅迎新年”活动
+
+*2026-12-31 09:44｜新闻 - 广宁报纸*
+
+为迎接2027年新年，并纪念“安子—永严—昆山、劫泊”遗迹与名胜群被联合国教科文组织列入《世界文化遗产名录》一周年，2026年12月31日晚，安子铜寺区域将举办“遗产之巅迎新年”活动。
+
+活动期间，民众与游客将欣赏到笛子演奏、舞狮表演，以及在迈入2027年1月1日零点跨年时刻上演的长达15分钟的烟花秀。
+
+与此同时，现场还将举行祈愿国泰民安的活动，寄托对新一年平安顺遂、和谐美满的美好祝愿。组委会还将向参加活动的游客赠送“安子圣印”，作为富有精神意义的纪念礼物。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcE_qZCow_tOAfQlvLDpMgKvxKUuRWYivkz2NM2ws7XbTjBKviJc7gGXYoOr43MYntw/le-hoi-phao-hoa-tren-dinh-nui-20261231.jpg.avif?w=1200&ssl=1&quality=75"></div>
+
+活动将于2027年1月1日0时正式开始。民众与游客将欣赏到笛子演奏、舞狮表演及长达15分钟的烟花秀。
+
+为方便民众与游客登上铜寺峰顶迎接新年，安子索道系统于2026年12月31日17时至23时59分期间实行票价五折优惠。据此，全程往返票价为每人20万越盾，单程票价为每人10万越盾。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGA4r97n0kJyqY2s5IC8X3v6xbbVuWRxmaMRMqa_FAfDA/cap-treo-20261231.jpg.avif?w=1200&ssl=1&quality=75"></div>
+
+2026年12月31日晚，安子索道实行票价五折优惠，服务民众与游客登上铜寺峰顶迎新年。
+
+这是铜寺区域首次举办跨年迎新活动，为游客在安子神圣空间中带来别具一格的体验。该活动还有助于丰富元旦假期的旅游产品，进一步宣传和弘扬安子世界遗产的文化、历史与精神价值。
+
+標籤：遗产之巅迎新年
+
+
 ---
 ### 下龙湾国际旅游目的地地位持续巩固
 
@@ -575,11 +588,12 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 
 （本报讯）越南广宁市下龙湾以其自然遗产和奇观闻名，目前日均接待游客约1万人次，其中国际游客占比超过90%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXYdgDb4QcDbFGwhEQNytmoKDMpwhdtuwEj7DWnmro8OuYEbeoi2bqO45eEE42HEL4y_5YIt1GcPDw55_ubi-CNfbjySqY5FAHn46h2KyO4Ou%2F2293380-diem-den-hap-dan-hang-dau-chau-a-23014316.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXYdgDb4QcDbFGwhEQNytmoKDMpwhdtuwEj7DWnmro8OuYEbeoi2bqO45eEE42HEL4y_5YIt1GcPDw55_ubi-CNfbjySqY5FAHn46h2KyO4Ou/2293380-diem-den-hap-dan-hang-dau-chau-a-23014316.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 除韩国、中国、欧洲和北美等传统客源市场外，来自俄罗斯、印度以及清真国家等新兴市场的游客也日益增多，推动国际客源结构持续多元化。 广宁市正着力推进下龙湾遗产保护与价值利用协同发展。当地对遗产核心区实施严格保护，持续开展环境监管、垃圾处理及承载力评估，最大限度减少经济社会活动对遗产地的影响。与此同时，旅游开发空间逐步拓展至拜子龙湾、兰夏湾，旅游船队不断升级换代，游客体验持续优化。2027年，下龙湾将承办世界最美海湾俱乐部成立30周年纪念活动。这不仅将进一步彰显下龙湾的国际地位，也将为当地深化国际交流合作、向世界展现遗产风貌提供重要契机。
 
 標籤：下龙
+
 
 ---
 ### 拓展山歌之乡的旅游体验
@@ -590,7 +604,7 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 
 每逢金秋时节，大翼的梯田便披上耀眼的金色盛装。绵延起伏的群山间，金黄稻浪与绚丽的民族服饰、悠扬的山子族民歌交相辉映，为山歌之乡勾勒出独特的魅力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcH11dGHiOSQb6-OpmlNukd5HcpSw68AJxDF28QP8hnqZQ%2F899999-20261227.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcH11dGHiOSQb6-OpmlNukd5HcpSw68AJxDF28QP8hnqZQ/899999-20261227.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 秀美的自然风光为东午乡发展体验式旅游提供了广阔空间
 
@@ -600,7 +614,7 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 
 为将这一构想落到实处，多项富含本土韵味的产品被纳入《东午乡至2030年、展望至2045年旅游发展方案》草案。其中吸引力的便是“山歌之乡一日游”线路。行程时长约4至6小时，串联起千溪、冷溪与麻印顺，带领游客沿田埂漫步，聆听农事故事，亲身体验农耕劳作。具体体验内容可根据当地农时灵活调整。此外，在农家享用一顿地道家常饭、参与山歌对唱交流、选购本土农产品作伴手礼，更让旅途平添几分诗意。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGtluWnfL8TdbmUc4www032FbLkUlqJWtnwglOm5CXwFA%2F899-20261227.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGtluWnfL8TdbmUc4www032FbLkUlqJWtnwglOm5CXwFA/899-20261227.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 大翼富有山子族特色的传统民居为发展体验式旅游奠定了良好基础
 
@@ -612,7 +626,7 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 
 在完善硬件配套的同时，运营机制同样备受重视。按照建议方案，“山歌之乡一日游”项目将由大翼合作社或选定的服务团队统筹协调，参与接待的农户与民间艺人按服务人次获得报酬。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcH9X4lEac9JhHqs5z61sy8KRbIX0PV2liqicwxCg4uAwA%2F58-20261227.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcH9X4lEac9JhHqs5z61sy8KRbIX0PV2liqicwxCg4uAwA/58-20261227.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 富有山子族特色的传统民居为山歌之乡发展体验式旅游开辟了新空间
 
@@ -621,6 +635,7 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 金秋稻浪，依旧是山歌之乡最美的约定。而依托村寨日常烟火培育出的多元体验，正让这片土地的魅力跨越一季稻熟，为当地百姓铺就更广阔的旅游致富路。
 
 標籤：东午乡、山歌之乡
+
 
 ---
 ### 安子山打造四季皆宜的旅游目的地
@@ -631,7 +646,7 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 
 过去，安子山旅游主要集中在春季庙会期间，夏、秋、冬三季客流量明显减少。为克服季节性瓶颈，安子坊联合相关企业及单位构建了多样化的产品与活动体系，着力增强旅游淡季的吸引力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHqTBkk6NNLDxsmMX967trw%2Fyt11.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHqTBkk6NNLDxsmMX967trw/yt11.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 12月6日清晨，逾1.4万名代表、僧尼、信众、当地群众及游客齐聚铜寺山顶，共同迎接圣山安子山的日出。
 
@@ -641,7 +656,7 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 
 体验式体育活动也为不同游客群体开辟了走近遗产的新途径。“安子山徒步——征服浮云峰”登山赛吸引了1,680名运动员参与；“探索遗产——弘扬精华”超级越野赛汇聚了来自12个国家的近2,000名运动员。2026年“安子世界遗产最佳推介人”大赛共有33名选手参赛，吸引逾2,000名观众助威，有效传播了遗产价值并提升了目的地推介质量。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFEF-oDUz-nBpawitplupC8%2Fyt112.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFEF-oDUz-nBpawitplupC8/yt112.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 运动员参加2026年安子山超级越野赛。
 
@@ -651,13 +666,14 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 
 与此同时，当地还登记实施了融合人工智能及虚拟助手的“YT-Heritage”数字平台建设任务，该任务隶属“新时代服务广宁市快速可持续发展的人文社科与教育培训领域科技研究、应用及创新计划”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcH36gb7tnEixnRww_j9S3nB%2Fyt113.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcH36gb7tnEixnRww_j9S3nB/yt113.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 国际游客团在安子遗产区惠光金塔禅修。
 
 围绕“安子——四季遗产旅游”的发展定位，以及与之对应的四大体验特色——春朝圣、夏安乐、秋禅修、冬相聚，安子坊正在不断拓展旅游开发的时间与空间维度。其目标不仅是增加客流量，更在于充分发挥世界遗产价值，为当地社区创造更多就业机会、生计来源和稳定收入。
 
 標籤：安子山、禅意秋色
+
 
 ---
 ### 广宁准备就绪，迎接2027年迎新系列活动
@@ -682,6 +698,7 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 
 標籤：迎新演唱会
 
+
 ---
 ### 逾60艘游船将点亮下龙湾除夕夜
 
@@ -700,6 +717,7 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 “游船码头烟花晚宴”不仅是一场迎接新年的娱乐盛会，更有助于推动夜间经济发展，高效发挥下龙国际邮轮港的遗产景观优势与现代化空间价值。凭借在规模、内容和体验上的精心投入，该活动正逐步打造成每逢节假日备受瞩目的常态化旅游产品，成为深受市民与游客喜爱的精彩打卡地，进一步提升广宁旅游的吸引力。
 
 標籤：游船码头烟花晚宴
+
 
 ---
 ### “闪耀拜寨·喜迎2027年广宁市”文艺演出热闹非凡
@@ -744,6 +762,7 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 
 標籤：闪耀拜寨
 
+
 ---
 ### 广宁举办“璀璨拜寨”圣诞之夜 艺术盛宴与高空烟花秀闪耀登场
 
@@ -770,6 +789,7 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 绽放在拜寨夜空中的璀璨烟花，预计将成为当晚最令人瞩目的亮点，为市民与游客定格下欢度圣诞、喜迎2027新年的难忘时刻。
 
 標籤：璀璨拜寨
+
 
 ---
 ### 越南广宁市边防部队与中国广西边防部队举行会谈
@@ -806,6 +826,7 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 
 標籤：中国广西边防部队
 
+
 ---
 ### 广宁市举行会谈 推动芒街—东兴跨境经济合作区建设
 
@@ -832,6 +853,7 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 通过此次会谈，两地继续开展务实交流，进一步厘清双方共同关切的内容，增强地方层面共识，为向两国工作组报告并提出建议、供第三轮谈判审议奠定基础，力争早日完善并签署政府间协议。
 
 標籤：中国东兴—越南芒街跨境经济合作区
+
 
 ---
 ### 中国-越南： 以艺术语言连接文化
@@ -870,6 +892,7 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 
 標籤：中越文艺演出
 
+
 ---
 ### 越中双方就共同推进芒街—东兴智慧国际口岸建设举行会谈
 
@@ -890,6 +913,7 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 广宁方面还请中方进一步介绍东兴智慧口岸建设进展及现行口岸查验流程，以便双方加强工作衔接，为民众和企业提供更多便利。
 
 標籤：芒街—东兴
+
 
 ---
 ### “广宁—广西：欢聚一堂 共绽光彩”文艺演出举行
@@ -942,6 +966,7 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 
 標籤：广西
 
+
 ---
 ### 红旗辉映安子山云海
 
@@ -993,6 +1018,7 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 
 標籤：安子
 
+
 ---
 ### 广宁市东五乡金秋稻熟时
 
@@ -1027,6 +1053,7 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 直接在山坡梯田上脱粒打谷。
 
 標籤：五乡金秋稻
+
 
 ---
 ### 地底深处的点点星光
@@ -1077,6 +1104,7 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 
 標籤：煤炭
 
+
 ---
 ### 承载煤炭工业历史记忆的“红色地标”
 
@@ -1126,6 +1154,7 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 
 標籤：煤炭
 
+
 ---
 ### 芒草花盛开漫山遍野 喜迎游客踏足1297号界碑
 
@@ -1163,6 +1192,7 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 
 標籤：芒草花
 
+
 ---
 ### 遗产之畔的城市
 
@@ -1173,6 +1203,29 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 <div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-fTHg5Nve0N97jJOSAr5Z17puuZnaT0deYOeKJG65rYpX9dbtCdPP-FnDxrO4MxDlwn2g_L_cw7EfRhlovyb0N_iefaUMRD5wyyu59JKMc6wM9Aj0JpFvcx_V5bHL5GVMqzhfo2kFTjkWN387DaNSP4DlKI9Kyrc0VVmhseRsQuR/1-co-lau-bung-no-trang-bac-phu-kin-cac-trien-doi-bien-gioi-quanh-khu-vuc-cot-moc-jpg-20261031.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 標籤：遗产之畔的城市
+
+
+---
+### 广宁市代表团与越南驻俄罗斯大使馆举行工作会谈
+
+*2026-12-17 21:51｜新闻 - 广宁报纸*
+
+（本报讯）12月16日下午，在俄罗斯首都莫斯科出席2026年国际会奖旅游（MICE）大会期间，广宁市代表团访问了越南驻俄罗斯大使馆。越南驻俄罗斯联邦特命全权大使邓明魁会见代表团并出席会谈。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXaYoyhoe5RtLvGrpttGeqsQQZ41-tB57XxqLjs92AJyStD8P5FIl2m1QOBAK2HB5pwWhP6KdQVYHqMf0QCLJukomGluFkUf63uTpc2AOeJUr_cQ35NIYTMWBH0UHTjqr7S8O42i4_--L4mL1r3gIpKc/1797475269237-2775352825616299073-2775352825616299073-56303b1886d46dc22fd7ce290095ac04.jpg.avif?w=1200&ssl=1&quality=75"></div>
+
+会谈中，邓明魁大使与代表团就广宁市拓展与俄罗斯各地方、有关机构及企业合作的潜力和机遇交换了意见。他表示，大使馆将继续支持广宁与俄罗斯合作伙伴开展对接，推动双方在旅游领域的合作。
+
+邓明魁建议广宁市加大在俄罗斯市场的旅游宣传推广力度，针对不同目标客群制作宣传视频，采用新颖的表现形式，使宣传内容更加贴合不同游客群体的兴趣，重点推介下龙湾休闲度假旅游产品。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXaYoyhoe5RtLvGrpttGeqsSbjjHaHeD3NMO0-dVjvVOStD8P5FIl2m1QOBAK2HB5pwWhP6KdQVYHqMf0QCLJukqnz8KMAnbgWfcefMZ7w4JBgpq3EmnDAS20UCprIToxUHZJT2ggOVwal9tcYQK8ctA/1797475268285-2775352825616299073-2775352825616299073-e20afca1e0ac6ad1c3acb43601ad8326.jpg.avif?w=1200&ssl=1&quality=75"></div>
+
+广宁市代表团与越南驻俄罗斯大使馆工作人员合影留念。
+
+广宁市工作代表团代表对邓明魁大使及大使馆在代表团赴莫斯科开展工作期间给予的关心和支持表示感谢。通过在2026年国际会奖旅游大会（MICE）期间与各合作伙伴的会见和交流，代表团希望进一步加强与俄罗斯各地方及旅行社、旅游企业的对接；建议大使馆协助向俄罗斯市场推介广宁的旅游目的地和旅游产品，同时为双方企业深入了解游客需求、设计符合市场需求的旅游线路以及吸引更多俄罗斯游客赴广宁旅游创造有利条件。
+
+標籤：莫斯科
+
 
 ---
 ### 越南广宁市人民委员会领导会见古巴《格拉玛报》代表团
@@ -1194,6 +1247,7 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 莱迪丝·玛丽亚·拉布拉多·埃雷拉对市领导的热情、隆重接待表示衷心感谢，并强调，古巴和越南两国人民之间的团结与深厚情谊是宝贵财富，需要继续加以维护和培育；同时希望通过此次访问，代表团将有更多机会了解广宁的风土人情以及当地在经济社会发展方面的经验。
 
 標籤：古巴
+
 
 ---
 ### 广宁市与德国黑森州加强交流、拓展合作
@@ -1222,6 +1276,7 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 
 標籤：德国
 
+
 ---
 ### 广宁市工作代表团赴德国法兰克福交流城市交通发展经验
 
@@ -1248,6 +1303,7 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 会谈中，管明强强调，交通基础设施对经济社会发展和加强区域互联互通具有重要作用，并指出广宁与法兰克福在多个方面具有相似之处。广宁拥有公路、航空、海运及国际口岸等多种交通连接优势。 基于此，管明强建议法兰克福分享城市交通管理和运营方面的经验，特别是在利用数据开展规划、需求预测以及公共交通系统运营组织等方面的经验；同时，就投资资源筹集机制、各级政府职责划分，以及交通规划与城市建设规划之间的衔接等问题进行交流。此次交流所分享的经验将为广宁研究发展公共交通、提升城市管理能力，以及建设符合广宁实际情况的智慧城市和绿色城市提供参考。
 
 標籤：德国
+
 
 ---
 ### 广宁市代表团在德国进行工作访问
@@ -1280,6 +1336,7 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 
 標籤：德国
 
+
 ---
 ### 越南广宁市人民委员会领导礼节性会见东帝汶代表团
 
@@ -1302,6 +1359,7 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 黎文映表示，希望双方立足各自的发展潜力、优势和方向，围绕工业园区和经济区规划、管理与发展，公共投资管理、城市发展、投资促进与招商引资、企业对接等领域，加强信息交流与经验分享，逐步探索具有合作潜力的领域，推动双方实现互利共赢。
 
 標籤：东帝汶
+
 
 ---
 ### 越南广宁与泰国加强新闻交流合作
@@ -1336,6 +1394,7 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 
 標籤：泰国
 
+
 ---
 ### 云屯特区和冒溪坊被列为特级社级行政单位
 
@@ -1359,6 +1418,7 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 
 標籤：特级社级
 
+
 ---
 ### 广宁市第一届人民议会（2026—2031年任期）第二次会议
 
@@ -1375,6 +1435,7 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 广宁市人民议会还将审议并通过一系列涉及经济社会发展和群众生活的机制、政策及公共投资计划。此次会议对于总结评估2026年各项任务完成情况具有重要意义，同时还将就相关机制、政策和重点任务作出决定，为广宁2027年及今后一个时期的经济社会发展注入动力。
 
 標籤：会议
+
 
 ---
 ### 广宁继续成为快速、可持续发展的典范
@@ -1398,6 +1459,7 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 越共中央总书记、国家主席苏林对广宁市党部、政府和人民取得的成果给予充分肯定，同时要求广宁立足新的基础、潜力和地位，制定更高、更全面的发展目标。广宁必须继续保持较高增长速度，在发展质量、效益和可持续性方面取得明显进展。重点是创新增长模式，发展科技、高科技产业、配套工业、海洋经济、物流业、遗产经济、文化产业、旅游业以及高附加值服务业。同时，广宁必须构建可持续的财政收入结构，逐步降低对资源开采和土地收入的依赖。要将经济发展与环境保护、遗产保护紧密结合起来。
 
 標籤：国家主席苏、广宁市委常委会
+
 
 ---
 ### 越南广宁推动与古巴各地深化合作
@@ -1426,6 +1488,7 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 
 標籤：古巴
 
+
 ---
 ### 越南广宁市下龙大学庆祝老挝人民民主共和国成立51周年
 
@@ -1446,6 +1509,7 @@ Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游
 值此之际，学校还举办了多项文化和体育交流活动，吸引众多老挝和越南学生积极参与，为进一步增进师生之间的友谊、加强团结作出了积极贡献。
 
 標籤：老挝
+
 
 ---
 ### 将广宁建设成为全国海洋经济中心
@@ -1519,32 +1583,3 @@ Con Ong－Hòn Nét港区的物流作业。
 要将广宁建设成为全国海洋经济强市，需要树立长远眼光，创新发展思路，并凝聚整个政治体系、企业和社区的合力。广宁正依托海洋和岛屿优势，培育新的增长动力，推动海洋经济朝着现代化、绿色化、可持续方向发展，不断增强竞争力，提升其在全国、区域乃至国际上的地位。
 
 標籤：海洋经济
-
----
-### 越南广宁市积极推动与俄罗斯旅游客源市场的合作对接
-
-*2026-11-27 16:14｜新闻 - 广宁报纸*
-
-11月26日下午，广宁市人民委员会副主席武氏梅英与俄罗斯联邦旅游考察团举行工作会谈，就拓展合作机遇、促进企业对接、开发旅游产品以及推动俄罗斯游客赴广宁旅游等事宜进行交流。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-_H99_xBbowLgbIaJo96zC3ELleIrSaNpVW2chExJfrjQ/dsc08665-20261127.jpg.avif?w=1200&ssl=1&quality=75"></div>
-
-广宁市人民委员会副主席武氏梅英介绍广宁旅游的发展潜力、优势及发展方向。
-
-座谈会上，广宁市人民委员会副主席武氏梅英介绍了广宁旅游的发展潜力、资源优势及未来发展方向，提出将旅游业朝着高质量、可持续方向发展。其中，下龙湾、安子两处世界遗产，以及海岛度假、游轮观光、康养保健等系列旅游产品，被视为开发符合俄罗斯及独立国家联合体（CIS）市场需求的旅游线路的重要优势。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9MNpjzijMX_9Q1D6m8HWMiELleIrSaNpVW2chExJfrjQ/dsc08617-20261127.jpg.avif?w=1200&ssl=1&quality=75"></div>
-
-俄罗斯旅游考察团代表高度评价广宁的旅游资源，认为这些资源符合俄罗斯游客的旅游偏好。
-
-她建议俄罗斯旅行社、旅游协会及新闻媒体加强合作，共同宣传推广广宁旅游目的地；同时加强与当地企业的对接，共同开发海岛度假、游轮观光、康养保健及长住度假等旅游产品。在旅游线路设计方面，应注重服务质量、价格水平、接待方式，以及广宁与越南其他旅游目的地之间的交通衔接，以进一步增强旅游吸引力，延长游客停留时间。
-
-她同时建议各航空公司、旅行社及云屯国际机场应加强协作，研究组织旅游包机航班，并在条件成熟时逐步开通俄罗斯联邦至云屯的直飞商业航线。 座谈会上，俄罗斯联邦旅游企业及旅游协会代表对广宁旅游资源的潜力和旅游产品的多样性表示赞赏和高度评价，并就俄罗斯游客的需求与偏好、与当地企业合作开发适宜的旅游线路等问题进行了交流。俄方企业及旅游协会代表还就高端度假产品开发、滨海旅游、国际客运港服务以及俄语旅游人才培养等领域的合作机会进行了探讨。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9q1-E3Fb92dpWuwtuN2yquELleIrSaNpVW2chExJfrjQ/dsc08704-20261127.jpg.avif?w=1200&ssl=1&quality=75"></div>
-
-广宁市人民委员会副主席武氏梅英向俄罗斯旅行社及旅游机构代表赠送纪念品。
-
-俄罗斯旅游考察团与广宁省酒店协会分会、遗产会展旅游 （Heritage Tour and MICE）有限责任公司签署合作谅解备忘录。
-
-標籤：俄罗斯联邦旅游考察团

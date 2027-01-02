@@ -6,6 +6,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### 今日中共機艦襲擾動態
 
@@ -14,6 +15,7 @@
 中華民國116年1月1日(星期五)0600時至116年1月2日(星期六)0600時止。迄0600時止，偵獲共艦5艘，持續在臺海周邊活動。國軍運用任務機、艦岸及置飛彈系統嚴密佈控監控與應處。
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### 今日中共機艦襲擾動態
@@ -24,6 +26,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### 2027年元旦總統府升旗典禮 軍民同心迎新年
 
@@ -32,6 +35,7 @@
 2027年元旦升旗典禮今（1）日在總統府前廣場舉行，賴清德總統在五大國防產業代表及海軍軍官學校合唱團的領唱下，與現場民眾齊唱國歌，青天白日滿地紅國旗也在國旗歌悠揚的演奏聲中緩緩升起，軍民同心迎接嶄新的一年。元旦升旗系列活動從上午5點開始，今年特別將國防產業現場25種工作聲響轉化為聲音故事，結合北一女中樂儀旗隊、建國中學樂旗隊及多個表演團隊帶來精彩演出，國防部三軍樂儀隊也透過精湛操演，展現國軍壯盛軍容。賴總統並感謝國防產業人員的付出，期盼國人團結守護家園。從事音樂工作的李小姐表示，平時喜愛廟會藝術，對今年的表演印象深刻，而國歌的莊嚴肅穆，以及現場民眾展現的團結精神，更讓她深受感動。（訪音）此外，總統府也在上午9點至下午4點開放民眾入府參觀，今年更特別規劃「台灣國防產業特展」，集結中科院、漢翔航空、台船等11個單位，透過無人艇、無人機等先進國防裝備展示，讓民眾近距離認識我國國防自主研發成果。
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### 陸軍航空基地勤務廠精進修護能量 厚植後勤支援戰力
@@ -42,6 +46,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### 陸軍第八軍團七五通資群實施交通安全宣導 強化法紀觀念
 
@@ -50,6 +55,7 @@
 （記者 黃萱/綜合報導）為建立官兵正確反酒（毒）駕觀念，並加強宣導防衛駕駛及相關法規，陸軍第八軍團七五通資群日前邀請旗山分局員警蒞部實施交通安全宣導，結合實際案例說明，提升官兵交通安全意識，建立正確行車觀念。指揮官翁上校表示，交通安全不僅關係官兵生命安全，更攸關部隊紀律與戰力，期勉全體官兵恪遵交通法規，杜絕酒（毒）駕，將安全觀念落實於行車交通，共同防範危安肇生。（供稿/陸軍第八軍團七五通資群）
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### 苗栗縣軍友顧問團參訪陸軍空降訓練中心 深化軍民情誼
@@ -60,6 +66,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### 陸軍航空第602旅辦理救護課程 精進傷救效能
 
@@ -68,6 +75,7 @@
 （記者 黃萱/綜合報導）為強化官兵戰場醫療應變能力，提升醫護隊戰傷救護專業知能，陸軍航空第602旅日前邀請資雲翔專業講師蒞部授課。講師針對傷情、止血、傷口處置、傷患評估及搬運、敵火下自救互救等重點項目進行說明，並藉由反覆練習與經驗交流，強化臨場判斷及救護技能，確保面對突發狀況時，能迅速且有效執行救護任務。旅長湯少將表示，醫護隊是維護官兵生命安全的重要力量，透過持續精進專業知能及實務訓練，才能在各項任務及突發狀況中發揮應有功能，期勉全體醫護人員持續充實專業技能，落實平時訓練，確保戰備任務遂行及官兵生命安全。（供稿/陸軍航空第602旅）
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### MyData個資外洩 卓榮泰三項要求
@@ -78,6 +86,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### 今日中共機艦襲擾動態
 
@@ -86,6 +95,7 @@
 中華民國115年12月30日(星期三)0600時至115年12月31日(星期四)0600時止。迄0600時止，偵獲共機1架次（進入西南空域計1架）、共艦7艘及公務船5艘，持續在臺海周邊活動。國軍運用任務機、艦岸及置飛彈系統嚴密佈控監控與應處。
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### 陸軍步兵第137旅實施進訓安全講習 強化官兵安全紀律觀念
@@ -96,6 +106,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### 陸軍步兵第249旅舉辦懇親會 增進部隊與家屬交流
 
@@ -104,6 +115,7 @@
 （記者 蔡依澄/綜合報導）陸軍步兵第249旅日前舉辦軍事訓練役第281梯新兵懇親會，邀請訓員家屬蒞部參訪，透過幹部說明訓員在營生活、訓練概況及各項照顧措施，並安排營區導覽，使家屬深入瞭解部隊生活環境及訓練情形，增進對國軍的信任與支持。營長王中校表示，家人的支持與鼓勵是訓員安心受訓的最大後盾，透過面對面的交流，能有效拉近單位與家屬間的距離，共同守護子弟的成長；另期勉訓員珍惜與家人相處的時光，返營後持續以積極態度投入各項訓練，順利完成軍事訓練，不負家人期許。（供稿/陸軍步兵第249旅）
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### 陸軍第六軍團第73通資群舉辦家庭日 共享歡樂時光
@@ -114,6 +126,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### 陸軍工兵訓練中心實施基地聯戰實務驗證 檢視進訓部隊訓練成效
 
@@ -122,6 +135,7 @@
 （記者 蔡依澄/綜合報導）為驗證平日駐地訓練成效，陸軍工兵訓練中心日前針對54工兵群實施基地聯戰實務驗證，其中M2框桁橋架設，區分指揮組、連結、橋面等作業小組，藉由各組密切分工與協調合作，考驗官兵裝備操作熟稔度及團隊默契。陸軍工兵訓練中心戰術教官翁中校表示，面對現代化戰場瞬息萬變的情勢，工兵部隊除須持續精進橋樑架設及搶修能力，也必須透過各項測驗，強化官兵臨機應變及團隊協調能力，確保面對橋樑遭破壞等突發狀況時，能迅速完成搶修任務，維持道路通行及部隊機動效能。（供稿/陸軍工兵訓練中心）
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### 陸軍第四地區支援指揮部補給油料庫旗山油料分庫辦理軍法紀教育 深化官兵守法觀念
@@ -132,6 +146,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### 陸軍裝甲兵訓練指揮部辦理家庭日 共享運動樂趣凝聚情誼
 
@@ -140,6 +155,7 @@
 （記者 蔡依澄/綜合報導）為增進社員及眷屬間的情感交流，凝聚團隊向心，陸軍裝甲兵訓練指揮部羽球社日前辦理「假日家庭日」活動，邀請社員及眷屬共同參與，透過羽球友誼賽、親子趣味競賽及團康活動，讓官兵在工作之餘與家人共享運動樂趣，增進彼此情誼，營造溫馨和樂的氛圍。社員范中校表示，家庭日活動除能推廣規律運動、促進身心健康外，更提供社員與眷屬交流互動的機會，期盼未來羽球社持續規劃多元體育及聯誼活動，讓運動成為連結家庭情感與凝聚團隊向心力的橋梁。（供稿/陸軍裝甲兵訓練指揮部）
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### 陸軍兵工整備發展中心儲備庫執行「中興二號」任務 展現後勤支援能量
@@ -150,6 +166,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### 民雄鄉大崎村社區發展協會參訪陸軍航空第602旅 深化軍民情誼
 
@@ -158,6 +175,7 @@
 （記者 蔡依澄/綜合報導）陸軍航空第602旅日前接待嘉義縣民雄鄉大崎村社區發展協會入營參訪，透過單位簡介及雙向交流，使民眾了解部隊戰備任務、日常訓練及工作概況，增進對國軍的認識與支持。旅長湯少將表示，國軍除戮力戰訓本務外，亦重視與地方社區的交流互動，感謝大崎村社區發展協會蒞部參訪，期盼藉由持續推動軍民交流，拉近彼此距離，增進相互理解與信任，深化軍民情誼。（供稿/陸軍航空第602旅）
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### 北市跨年估湧20萬人 衛生局設8站9車待命
@@ -168,6 +186,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### 今日中共機艦襲擾動態
 
@@ -176,6 +195,7 @@
 中華民國115年12月29日(星期二)0600時至115年12月30日(星期三)0600時止。迄0600時止，偵獲共機5架次（逾越海峽中線進入北部及西南空域4）、共艦5艘及公務船1艘，持續在臺海周邊活動。國軍運用任務機、艦岸及置飛彈系統嚴密佈控監控與應處。
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### 川普稱台灣是中國 卓榮泰：台灣就是台灣
@@ -186,6 +206,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### 今日中共機艦襲擾動態
 
@@ -194,6 +215,7 @@
 中華民國115年12月28日(星期一)0600時至115年12月29日(星期二)0600時止。迄0600時止，偵獲共機7架次（其中5架次逾越海峽中線進入北、中、西南及東部空域）及共艦6艘，持續在臺海周邊活動。國軍運用任務機、艦岸及置飛彈系統嚴密佈控監控與應處。
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### 今日中共機艦襲擾動態
@@ -204,6 +226,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### 陸軍第八軍團54工兵群挽袖捐熱血 響應公益傳遞關懷
 
@@ -212,6 +235,7 @@
 （記者 黃畹棋/綜合報導）陸軍第八軍團54工兵群日前辦理愛心捐血活動，號召所屬官兵踴躍響應，活動期間，官兵在醫護人員引導下，依序完成健康評估及捐血程序，以實際行動協助充裕醫療用血，展現熱心公益、愛民助民的精神。指揮官葉上校表示，捐血是關懷生命、回饋社會的具體行動，期勉官兵於戮力戰訓本務之餘，持續秉持服務熱忱，主動參與各項公益活動，將助人精神融入日常生活，為社會傳遞愛心與溫暖。（供稿/陸軍第八軍團54工兵群）
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### 陸軍步兵第249旅辦理心輔講座 引導官兵看見生命價值與韌性
@@ -222,6 +246,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### 陸軍第三地區支援指揮部實施基地普測 驗證部隊訓練成果
 
@@ -230,6 +255,7 @@
 （記者 黃畹棋/綜合報導）陸軍第三地區支援指揮部龍潭甲型聯合保修廠日前實施基地普測，針對閱兵、精神動員、戰備檢查及行軍命令下達等課目進行驗證，全體官兵展現良好的軍紀要求、團隊默契及專業素養，順利完成各項測考課目。廠長侯上校表示，後勤支援攸關部隊戰力發揮，期勉官兵藉由基地測考檢視平時訓練成果，秉持「精實訓練、團隊合作」精神，持續精進專業維保技能與臨機應變能力，確保各項後勤支援任務順利遂行。（供稿/陸軍第三地區支援指揮部龍潭甲型聯合保修廠）
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### 陸軍第三地區支援指揮部實施基地測考訓練 精進後勤維保效能
@@ -240,6 +266,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### 陸軍空降訓練中心辦理保防教育講座 強化官兵安全防護意識
 
@@ -248,6 +275,7 @@
 （記者 黃畹棋/綜合報導）為強化官兵保防安全觀念，提升敵情辨識及危安預防能力，陸軍空降訓練中心日前辦理「保防教育專題講座」，由參謀主任徐中校主持，邀請國防部軍事安全總隊蒞部實施專題宣教，透過實際案例與情境分析，深入剖析中共可能運用同袍舊識、把柄威脅、財務借貸及金錢利誘等方式，進行滲透、拉攏及情蒐活動，使官兵充分了解各類潛在安全威脅，建立正確保防觀念，提升自我防護警覺。參謀主任徐中校表示，保防工作不僅是特定人員的職責，更是全體官兵應共同肩負的責任，特別是面對當前多元且隱蔽的滲透手段，官兵應時刻保持警覺，落實保密規範，審慎交友及理財，避免因一時疏忽或不當往來而衍生國安風險，若發現可疑徵候或異常情事，應立即通報反映，透過全體官兵共同努力，將保防觀念落實於日常生活及各項勤務之中，確保部隊安全與任務遂行。（供稿/陸軍空降訓練中心）
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### 陸軍澎湖防衛指揮部無人機飛行訓練 磨練官兵臨場應變能力
@@ -258,6 +286,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### 陸軍第三地區支援指揮部基地訓練 淬鍊後勤戰力
 
@@ -266,6 +295,7 @@
 （記者 黃畹棋/綜合報導）為驗證後勤支援能量與補給效能，陸軍第三地區支援指揮部補給油料庫中壢補給分庫日前實施基地綜合演練，透過實戰化訓練，檢驗官兵專業技能、裝備操作及任務執行能力。演練期間，官兵依任務要求，藉由人員分工與團隊協調，完成各項訓練課目，展現平時訓練成果及臨場應變能力。分庫長林少校表示，後後勤補給是維繫部隊持續作戰的重要基礎，期勉官兵藉由基地訓練檢視作業效能，持續精進本職學能，熟稔各項補給作業流程，並將訓練成果落實於日常勤務，確保各項後勤支援任務順利遂行。（供稿/陸軍第三地區支援指揮部補給油料庫中壢補給分庫）
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### 陸軍工兵訓練中心辦理心輔講座 強化官兵自傷防治
@@ -276,6 +306,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### 陸軍第五地區支援指揮部臺中甲型聯合保修廠實施基地訓練 精進裝備搶修效能
 
@@ -284,6 +315,7 @@
 （記者 黃政偉/綜合報導）為強化部隊戰場應變及裝備搶修能力，陸軍第五地區支援指揮部臺中甲型聯合保修廠日前配合基地訓練實施裝備搶修課目，藉由情境模擬及實務操作，驗證官兵故障判斷、檢修及搶修能力，提升裝備維護效率，確保戰時後勤支援能量。廠長劉上校表示，裝備搶修是持續作戰的重要環節，要求官兵熟稔各項維修程序，強化專業技能及團隊協調，確保面對突發狀況時，能迅速完成搶修作業，恢復裝備妥善，展現保修部隊專業與任務執行能力。（供稿/陸軍第五地區支援指揮部臺中甲型聯合保修廠）
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### 陸軍第五地區支援指揮部彈藥庫基地測驗 落實訓練強化團隊默契
@@ -294,6 +326,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### 陸軍澎湖防衛指揮部官兵奉獻熱血 發揮愛民情操
 
@@ -302,6 +335,7 @@
 （記者 黃政偉/綜合報導）為響應社會公益，發揮國軍「軍愛民、民敬軍」精神，陸軍澎湖防衛指揮部野戰混合砲兵營官兵日前利用休假時間，自主前往澎湖捐血站挽袖捐血，以實際行動展現國軍愛民助民、熱心公益精神外，並貢獻綿薄之力緩解國內血庫短缺情形。營長簡少校表示，官兵挽袖奉獻，充分發揮國軍愛民精神，讓「捐血一袋、救人一命」不僅是口號，更是實質行動，以提供醫療用血所需，期盼能藉此拋磚引玉，鼓勵更多官兵投入公益，使「愛與善的循環」在社會中綿延不斷。(供稿/澎湖防衛指揮部野戰混合砲兵營）
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### 軍備局規格鑑測中心23週年隊慶 凝聚向心傳承榮耀
@@ -312,6 +346,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### 海協會副會長稱統一後取締臺獨政黨 陸委會：臺灣不會成為香港或澳門
 
@@ -320,6 +355,7 @@
 中共國台辦前副主任、現任海峽兩岸關係協會副會長孫亞夫日前接受專訪時表示，兩岸統一後應取締主張臺灣獨立的政黨，不允許他們繼續存在，並主張「和平統一、一國兩制」是解決臺灣問題的基本方針。對此，大陸委員會副主委兼發言人梁文傑回應，一國兩制是中共無法兌現的承諾，臺灣也不會成為另一個香港或澳門。梁文傑強調，在國安相關法律實施後，香港原本的政黨競爭與言論自由已蕩然無存，中共不可能容許臺灣維持原有的言論與結社自由。（訪音） 此外，針對近期中共海警船再度前往臺灣東部海域進行所謂的例行執法巡查，梁文傑表示，無論中共船艦出現多少次，臺灣的立場都是相同的，臺灣東部海域屬於我國領海和專屬經濟海域，管轄權歸屬我方，海巡署和海軍都做好相應的準備，不需要中共採取越界管轄作為。
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### 陸軍航空第602旅同駐營區空運二分隊執行空中水域滲透訓練
@@ -330,6 +366,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### 陸軍第六軍團第七三通資群舉辦懇親會 共享親情溫馨時光
 
@@ -338,6 +375,7 @@
 （記者 黃萱/綜合報導）陸軍第六軍團七三通資群日前辦理「軍事訓練役第276梯懇親會」，邀請役男家屬入營參訪；透過單位介紹及晤談交流，建立良好溝通平臺，使家屬深入瞭解役男在營期間的訓練課程、生活作息及服役情形，並藉由親情互動分享軍旅點滴，現場氣氛溫馨熱絡。營長許中校表示，懇親活動不僅讓家屬見證役男入營後的成長與蛻變，也有效凝聚親情與單位向心力，進一步強化家屬對部隊管理與訓練工作的支持與肯定；同時期勉全體役男持續秉持積極進取的態度，勇於面對各項挑戰，展現軍人堅毅負責的精神與優良風範。（供稿/陸軍第六軍團第七三通資群）
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### 陸軍步兵第302旅辦理軍士官團教育 凝聚團隊向心
@@ -348,6 +386,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### 陸軍第四地區支援指揮部實施專精訓練 強化戰傷救護能力
 
@@ -356,6 +395,7 @@
 （記者 黃萱/綜合報導）陸軍第四地區支援指揮部補給油料庫鳳山油料分庫日前實施戰傷救護課程，透過合格師資講解與實務操作，強化官兵面對戰場突發狀況時的緊急應變及自救互救能力。分庫長黃中校表示，戰場環境瞬息萬變，具備基本戰傷救護知識是官兵不可或缺的能力，唯有平時落實訓練，才能在危急時刻發揮自救互救精神，降低人員傷亡，確保部隊持續作戰能量，為整體任務遂行奠定穩固基礎。（供稿/陸軍第四地區支援指揮部補給油料庫鳳山油料分庫）
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### 【蘇珊Sofa事】王福闓重新定義「長白青年」，翻轉對銀髮族的刻板印象與框架
@@ -366,6 +406,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### 【凡凡凡凡欸】慢慢飛吧，寫給每一個還在追夢的我們ft.周瑄
 
@@ -374,6 +415,7 @@
 ▶經典回放三十歲才開始為夢想留下作品！創作歌手周瑄首度登上廣播節目，唱出〈慢慢飛吧〉：即使走得慢，也別忘了自己正在飛翔創作歌手周瑄近日作客漢聲廣播電臺《凡凡凡凡欸》，接受主持人吳宇凡專訪，分享自己的音樂創作歷程，以及如何在職場、家庭與生活責任之間，持續為音樂保留一個位置。這也是周瑄第一次走進廣播電台，與聽眾分享自己的創作故事。平時不擅長表達的他，習慣透過簡單的旋律記錄生活裡真實的情緒，把那些說不出口的心情寫成文字，再用音符唱出來。而三十歲這一年，他不僅發行了個人創作單曲，也完成了人生第一支個人MV，為自己的音樂旅程留下重要紀錄。不擅長說出口的情緒，就用音樂記錄！在不同角色之間，找回真正的自己談起自己的音樂定位，周瑄表示，生活中有許多必須承擔的責任，身兼職場、家庭與生活中的不同角色，常常需要在有限的時間裡完成各種事情。但即使生活忙碌，他仍希望能夠繼續做自己，而音樂就是他最能誠實面對內心、找回自己的出口。對周瑄而言，創作不一定需要華麗的編曲或複雜的表達，有時候只是一段旋律、一句文字，就足以記錄當下的心情。在零碎的時間縫隙裡，他持續寫歌、唱歌，也讓音樂成為生活中不可或缺的一部分。三十歲發行創作單曲、完成第一支MV！把當下的自己好好記錄下來三十歲這一年，周瑄開始為自己的音樂夢想留下更具體的作品。從發行創作單曲〈五年十年〉，到完成第一支個人MV，他不只是希望讓更多人聽見自己的歌聲，也想透過影像，誠實記錄下這個階段的自己。對許多人來說，三十歲可能代表更多責任，也可能開始思考自己是否錯過了什麼。但周瑄選擇用作品回應這個人生階段，不再只是把音樂放在心裡，而是一步一步將想法實現。這些作品不只是創作成果，也像是替自己留下的一份人生紀錄，證明即使生活有許多牽掛，仍然可以為喜歡的事情努力。寫給每一個還在追夢的我們！〈慢慢飛吧〉陪伴迷惘中的人繼續前進最新單曲〈慢慢飛吧〉，則是周瑄將追逐夢想的過程與渴望寫進歌曲之中。他希望透過歌聲，告訴同樣走在追夢路上的人，當你感到迷惘、無助，甚至懷疑自己是不是走得太慢時，請不要因此放棄，也別忘記自己並不孤單。「我們都在同一片天空下慢慢飛翔。」這份想傳達的心情，也是歌曲最重要的核心。每個人的人生步調不同，追夢的過程也不一定總是順利，有人走得快，有人需要花更多時間，但只要還願意向前，就沒有必要因為別人的速度而否定自己。訪談中，周瑄也分享了〈慢慢飛吧〉MV拍攝的經驗，以及對於「來不來得及」這件事的想法。從三十歲開始發行作品，到如今持續透過音樂記錄生活，他用自己的經歷提醒大家，夢想不一定要在某個年紀完成，重要的是不要在忙碌的日常裡，忘記曾經想成為的自己。音樂是生活的出口，也是送給彼此的陪伴除了分享創作歷程，周瑄也在節目中介紹歌曲〈在那邊的你〉，並與主持人吳宇凡聊到生活中重要的歌曲、未來的合作想像，以及接下來的音樂計畫。從不擅長表達，到開始用旋律與文字分享內心；從零碎時間裡的自我創作，到完成個人單曲與MV，周瑄正用自己的方式，慢慢走在音樂這條路上。這次首度登上廣播節目，他也希望讓更多人認識自己的作品，並把〈慢慢飛吧〉送給每一位仍在努力生活、努力追夢的人。或許我們不一定能立刻抵達想去的地方，但只要沒有停下腳步，就都還在飛翔。請記得，在同一片天空下，還有許多人和你一樣，正努力朝著自己的方向慢慢前進。【凡凡凡凡欸】節目由吳宇凡主持，每周六上午11:00-12:00在漢聲調頻網首播。
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### 【蘇珊Sofa事】張心語遭遇入行以來最大挫折，重生後的〈佛系生活〉反而更踏實
@@ -384,6 +426,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### 【蘇珊Sofa事】刺刺對外貌焦慮地的反向思考，如果〈太帥有罪〉應該如何審判？
 
@@ -392,6 +435,7 @@
 今天坐在沙發上的是 歌手 刺刺去年他來到「臺灣嘻哈之聲」，分享了接觸街舞的契機、舞蹈教學，和為歌手伴舞的故事，這次來分享最新單曲〈太帥有罪〉，我們從為什麼覺得太帥會有罪，聊了很多跟外貌有關的事情，包含現在人們的外貌焦慮，還有因為外貌發生的荒謬故事。這次的MV也很有趣，刺刺在裡面做了很多嘗試，把腦中那些奇妙的畫面，透過AI呈現出來。聊到拍攝MV的甘苦，也是有很多好笑的事情。從之前的性感轉變成搞笑的風格，這種反差反而讓人更期待之後的搞笑路線耶！🌟蘇珊Sofa事 播出時間：FM 每週日 早上11:00-12:00
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### 【蘇珊Sofa事】Makav真愛在信仰與愛中迎向《Greater Waves》，將自己從低潮中拉出來
@@ -402,6 +446,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### 【蘇珊Sofa事／臺灣嘻哈之聲】YoungLee《漂亮美好歐光榮》的人生，遺憾與美好交叉的那個瞬間
 
@@ -410,6 +455,7 @@
 今天來到我們節目的是YoungLee，擅長將生活觀察、成長記憶與人生選擇轉化為歌詞，並以大量雙關語、諧音梗及故事性鋪陳，建立屬於自己的創作語言。2021年參加節目《大嘻哈時代》，成為首屆冠軍。那麼對於YoungLee來說，嘻哈是什麼呢？🌟蘇珊Sofa事 播出時間：FM 每週日 早上11:00-12:00
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### 【凡凡凡凡欸】一句話的力量有多大，築夢也得踏實 ft.楊淨宇
@@ -420,6 +466,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### 【蘇珊Sofa事】JOYY 楊光愛《重寫第一章》，將過去的經驗重新梳理成人生新篇章
 
@@ -428,6 +475,7 @@
 今天坐在沙發上的是 創作歌手 JOYY 楊光愛來自新加坡的JOYY，過去以小提琴手的身分，在許多歌手的演唱會上，為演出增添多樣的色彩。而回到歌手身分，更自由創作，把這段時間的經歷都放進最新專輯《重寫第一章》中。一開始確定這個通告，我有點緊張，但沒想到我們聊得很來耶！一進入專輯介紹，JOYY解說每一首歌的創作靈感，她過去的經歷和感想，我都覺得好有共鳴，忍不住多聊了一點自己的事，整個氣氛超像喝下午茶聊天！我們年紀差不多，從小聽的華語流行音樂也差不多，到這個年紀會遇到的酸甜苦辣也差不多，所以在她的音樂中，我聽到了熟悉的風格、有共鳴的內容，也許有些人生閱歷的朋友，也會有一樣的感覺。🌟蘇珊Sofa事 播出時間：FM 每週日 早上11:00-12:00
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### 【凡凡凡凡欸】醫師歌手唱歌攏是愛，來自達特的音樂解方
@@ -438,6 +486,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### 【蘇珊Sofa事】Lavi 翁彤薰、Presto'C接下《歡迎來到朵莉之家》主題曲製作，竟然是陰謀？
 
@@ -446,6 +495,7 @@
 今天坐在沙發上的是 歌手Lavi 翁彤薰、音樂製作人Presto'C他們來分享臺灣動畫電影《歡迎來到朵莉之家》的配樂和主題曲的創作和製作過程。7月Lavi來分享首張EP時，PC老師就有提到10月會有電影合作，Lavi唱了一首很厲害的歌曲，用了7種不同的唱法。那時候聽到電影名稱《歡迎來到朵莉之家》，我以為是很生活、很溫馨的故事。後來看到預告片，好恐怖喔~~~😱 我也搶先聽了主題曲〈Seal Or Free〉，又覺得怎麼跟電影風格差很多，我帶著疑惑先去看電影了，看到最後字幕開始跑、主題曲出來，覺得這首歌真的是電影超完美Ending！這次跟Lavi和PC老師淺聊劇情、聊音樂合作的契機、聊創作的故事，笑得非常開心，兩位一搭一唱的默契，真的讓節目笑聲不斷！🌟蘇珊Sofa事 播出時間：FM 每週日 早上11:00-12:00
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### 【凡凡凡凡欸!】從「法式客語」到可以變出一張客語創作專輯，全宇宙都會幫你! ft.羅昊元
@@ -456,6 +506,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### 【蘇珊Sofa事】楊婷婭Milly Yang唱出需要關注的議題，帶領聽眾為社會盡一份心力
 
@@ -464,6 +515,7 @@
 今天坐在沙發上的是 歌手 楊婷婭Milly Yang我在專訪前，先去看了很多關於楊楊的新聞資料，對於她的人生故事感到不可思議，都還沒見面就先心疼她了，「到底是怎麼撐過來的？」我們從她踏進演藝圈前的故事開始聊，聊到回臺灣發展的契機，聊到成為「公益女神」，雖然一路走過來很辛苦，但也因為她經歷的事情太多了，所以她非常有同理心，才能在各領域議題，都盡一份心力。我們聊了很多關注的議題、做公益的事情，希望能夠讓更多人一起加入！我印象最深刻的部分，其實是她本人和螢幕上的反差，從楊楊的社群平台、MV中看到的她，是很漂亮、自信，甚至有點距離感的辣妹，但她本人講話好溫柔、親切，距離一下子就拉近，她真的是溫柔又堅毅的女性，也讓我很期待她之後的作品。🌟蘇珊Sofa事 播出時間：FM 每週日 早上11:00-12:00
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### 【蘇珊Sofa事】新時代進香團用新時代的音樂唱記憶中的故事，帶大家全臺走透透
@@ -474,6 +526,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### 【蘇珊Sofa事】中華民國兒童燒燙傷關懷協會，從個案變成陪伴與幫助者
 
@@ -482,6 +535,7 @@
 今天坐在沙發上的是中華民國兒童燒燙傷關懷協會的創辦人兼執行長 高芝芸，以及她的女兒 陳婕渝 渝兒這次會聯繫上芝芸執行長，是因為6月時，Michael Jackson的粉絲在圓山舉辦紀念音樂會，當時協會有志工到場推廣，我就主動問了一下，交換名片，沒想到執行長超快就聯繫我了，配合渝兒在暑假期間，一起來電臺錄音。其實我對燒燙傷不是非常了解，我小時候對燒燙燒的傷痕感到害怕，看到電視宣導廣告中的小朋友，我也覺得很害怕，但當時我父母沒有引導我去認識這些，所以在生活中，我一個眼神可能不小心就傷害到對方。我覺得一定也有很多人跟我一樣，因為不了解，所以害怕，甚至排斥，所以這次就希望透過芝芸執行長和渝兒，讓更多人了解燒燙傷，讓我們進一步關懷和幫助。渝兒本身就是燒燙傷兒童，她明明還在承受皮膚在成長期的疼痛，但在分享自己的經歷時，真的好像在講很久以前的事情，全程都笑笑地說，甚至感謝這一切經歷，芝芸執行長也非常開朗健談，充滿愛與堅強，讓人感受到，受過傷的家庭真的可以走出來！🌟蘇珊Sofa事 播出時間：FM 每週日 早上11:00-12:00
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### 【蘇珊Sofa事】金志遙JIN從男團偶像到娛樂公司老闆的「舞台變色龍」
@@ -492,6 +546,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### 【蘇珊Sofa事／臺灣嘻哈之聲】漿糊Jiang自許《兒歌製造機》，透過創作讓大家開心
 
@@ -500,6 +555,7 @@
 今天來到我們節目的是漿糊Jiang，來自蘆洲的饒舌歌手兼詞曲創作人和製作人，擅長用Trap跟Boombap寫出最貼近生活的故事，從打工日常到童趣兒歌，持續用真誠與幽默寫歌，用歡樂的氛圍帶給聽眾最直接的感動。那麼對於漿糊來說，嘻哈是什麼呢？🌟蘇珊Sofa事 播出時間：FM 每週日 早上11:00-12:00
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### 【蘇珊Sofa事】安小博Amber用《天氣離散學》解釋每首歌的情緒
@@ -510,6 +566,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### 【凡凡凡凡欸!】節目重演求婚歌曲!馬路牽手會把人心牽走ft.Crossing Road
 
@@ -518,6 +575,7 @@
 ▶經典回放💕 從相遇到結婚，一起走過每一步——Crossing Road把愛寫進《一起過馬路》魷魚、小布原本來自不同的阿卡貝拉團體，因為一次因緣際會的出國演出，在日本認識彼此，從朋友、夥伴，一路走到交往結婚，一起成立Crossing Road。而這一次來到《凡凡凡凡欸》，也是主持人吳宇凡第一次從頭到尾帶著「姨母笑」完成一場專訪。只能說，宇凡越訪越興奮，笑容也完全藏不住！💍 從阿卡貝拉夥伴，到人生另一半Crossing Road由魷魚、小布共同組成。兩人最初來自不同的阿卡貝拉團體，卻因為一次出國演出的緣分，在日本認識彼此。原本只是音樂上的相遇，沒想到一路走著走著，不只是成為一起唱歌的夥伴，也成為彼此人生中最重要的人。從相識、交往，到最後走進婚姻，Crossing Road這個名字，對兩人而言也不只是音樂組合的名稱，而是一段一起走過人生的紀錄。而這次專訪，宇凡也意外成為「全程姨母笑」的主持人。因為接下來發生的事情，實在太甜了。🎤 重現當年求婚歌曲，再一次唱給最愛的人聽節目中，小布更重現了當年求婚時唱給魷魚的歌《You Are The Reason》。但最讓宇凡感受到兩人之間情感的，不只是歌曲本身。而是小布再次唱起這首歌時，全程雙眼看著魷魚。熟悉的旋律重新響起，曾經用來求婚的歌曲，在多年後再次唱給眼前的另一半。兩人也在節目中再次充滿愛地對唱。現場的宇凡，只能一邊訪問、一邊姨母笑，甚至越聊越興奮。這大概就是音樂最浪漫的地方。一首歌可以把人帶回某一個時間點，而當年唱歌的那個人，如今依然站在自己身邊。🤖 AI世代的愛，竟然唱成了〈亂碼情人〉除了甜蜜的愛情故事，Crossing Road也帶來全新創作〈亂碼情人〉歌曲加入了百老匯風格，從音樂出發，描寫AI世代裡充滿亂象的生活與關係。而這首歌最精彩的地方之一，就是其中一段經過精心設計的高難度轉音。兩位實力派唱將也直接在節目現場呈現這段歌曲。當魷魚、小布同時展現歌唱實力，宇凡也只能感嘆：這真的不是普通的情侶對唱。是兩個實力派唱將，把愛情和音樂一起唱進去了。🌟 如果可以圓夢合作，他們竟然各自選了這兩位！聊到如果有一天能夠實現一個音樂夢想，Crossing Road最想和哪一位明星合作？兩人的答案分別是：Lady Gaga、Bruno Mars。一個是舞台魅力與音樂風格都非常鮮明的國際巨星，一個則是擁有強大歌唱與現場表演能力的創作歌手。而宇凡聽完兩人的答案，也忍不住笑著說：如果要說身邊會唱歌的朋友當中，誰最像Lady Gaga × Bruno Mars這樣的組合，無非就是Crossing Road了。一個有自己的風格，一個也有自己的魅力。放在一起，就是他們自己的Crossing Road。🚦 一起過馬路，把這段路唱給大家聽最重要的消息來了！Crossing Road即將舉辦年度專場：🎸 Crossing Road《一起過馬路》年度專場📅 2026.10.10（六）🕖 Open 19:00｜Start 19:30📍 女巫店台北市大安區新生南路三段56巷7號1樓🎟️ 預售600／現場700皆含飲品一杯開賣時間：2026.08.25（二）12:00主辦單位：女巫店斑馬線上走的時間，每一步都算數。路上的風景，我們都寫進了歌裡。拾月拾號，拾首歌。女巫店見。從朋友、戀人，到一起站上舞台的音樂夥伴。魷魚與小布把一路走來的故事，寫進Crossing Road，也寫進一首首歌曲。這一次，就讓他們帶著自己的歌，陪大家一起過馬路。Crossing Road《一起過馬路》年度專場，10月10日女巫店見。【凡凡凡凡欸】節目由吳宇凡主持，每周六上午11:00-12:00在漢聲調頻網首播。
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### 【蘇珊Sofa事】屠潔跟著媽祖開始的徒步環島，一次收獲老公和金鐘獎
@@ -528,6 +586,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### 【凡凡凡凡欸】還好我們都被生出來了ft.魏品勻 David Wei
 
@@ -536,6 +595,7 @@
 ▶經典回放🎵 從孩子身上重新看見世界 : 魏品勻，把生活與職能治療寫進音樂有時候，真正教會我們怎麼看世界的人，不一定是比我們年長的人。反而可能是一群孩子。曾經擔任五年職能治療師的魏品勻，在與孩子們相處的過程中，常常重新被提醒：小朋友說起這個世界時，總是簡單、直接又輕鬆。那麼，長大之後的我們，為什麼反而常常把世界想得這麼複雜？這些工作裡累積下來的觀察與感受，也慢慢成為品勻生命的一部分，更成為她後來做音樂時的重要靈感。本集 她帶著首張創作專輯《還好我們都被生出來了》來到《凡凡凡凡欸》，和主持人吳宇凡聊聊工作、生活，以及那些被寫進歌曲裡的故事。🧸 從孩子身上，重新學會看世界五年的職能治療師經驗，對品勻來說不只是一份工作。每天與孩子互動的過程裡，她也一次次看見不同的世界觀。孩子說話往往很簡單，不會想得太多，也不會替事情加上那麼多複雜的定義。反而是長大之後的我們，開始有了更多顧慮、更多框架，也更容易把原本單純的事情想得很複雜。這些與孩子相處的日常，也讓品勻慢慢重新思考自己怎麼看待生活。而這些累積下來的生命經驗，最後也悄悄流進了她的音樂裡。🎂 一句「還好我們都被生出來了」成為整張專輯的名字這張專輯的名稱《還好我們都被生出來了》其實來自一段非常特別的記憶。品勻曾經聽一位朋友分享部落裡的生日快樂歌，朋友當時唱著：「祝你快樂生～祝你快樂生～～」特別的旋律和歌詞，讓她一直記在心裡。沒想到後來創作專輯最後一首歌曲〈還好還好〉時，其中一句歌詞也出現了：「還好我們都被生出來了」一句原本出現在歌曲裡的歌詞，就這樣變成了整張專輯的名字。從「出生」開始，到一路走到現在，每個人其實都已經經歷了好多事情。所以「還好我們都被生出來了」，聽起來很簡單，卻也像是在對現在的自己說一聲：還好，我們真的來到了這個世界。🎧 把日常的聲音，也變成音樂品勻的創作有一個很重要的特色，就是貼近生活。她喜歡觀察生活裡的聲音、故事，以及那些平常可能不會特別注意的小細節。像是〈還好還好〉這首歌，就加入了許多日常生活中會出現的音效聲音。那些看似不起眼的聲音，放進歌曲之後，反而讓音樂多了一種很真實的生活感。對品勻而言，音樂不一定要離生活很遠。生活本身，就是很好的創作素材。🎤 偶像是魏如萱，也期待有一天能一起交流聊到自己最想合作的音樂人，品勻毫不掩飾地分享：她的偶像是魏如萱。而兩人的音樂其實也有一個有趣的共通點，就是都很重視生活裡那些細小、真實的聲音與故事。品勻也希望有一天，能有更多機會和魏如萱老師交流。或許有一天，這個現在還放在心裡的音樂願望，也會真的成為下一段創作故事。🎶 還好我們都被生出來了一份工作，讓品勻從孩子身上重新認識世界。一段生活，慢慢累積成一首首歌曲。而最後，這些歌又聚在一起，成為一張叫做《還好我們都被生出來了》的專輯。也許我們長大之後，都會不小心把世界想得太複雜。但偶爾，也可以回頭看看那些孩子教會我們的事情。簡單一點。輕鬆一點。好好活著，好好感受。因為說到底，還好我們都被生出來了。🎵 一起走進魏品勻的音樂世界，聽她如何把職能治療的日常、生活裡的細節，以及一路走來的成長，慢慢寫進《還好我們都被生出來了》【凡凡凡凡欸】節目由吳宇凡主持，每周六上午11:00-12:00在漢聲調頻網首播。
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### 【蘇珊Sofa事】張仁與首張專輯《新的過去舊的還在》經歷告別，繼續前進
@@ -546,6 +606,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### 【凡凡凡凡欸!】2026全國畢業生凝聚「漂」在一起
 
@@ -554,6 +615,7 @@
 ▶經典回放🎓 從〈風箏〉到〈漂〉每年夏天，讓全國高中生一起唱出青春有些歌，唱完就結束了。但有些歌，會成為一整個世代的青春記憶。從經典畢業歌〈風箏〉的萌芽開始，全國高中生大合唱一路走到今年的〈漂〉，每年夏天邀請來自全台的高中生，一起用一首歌唱出屬於這個世代的青春。這一集《凡凡凡凡欸》，主持人吳宇凡邀請到2026全國高中生大合唱《漂》團隊，一起聊聊這群高中生如何在畢業前，完成一場屬於自己的青春創作，也聊聊「漂」這個主題背後，想送給所有畢業生的一段話。🎤 最瘋狂的製作故事：竟然整人「怕胖團」？一首畢業歌的誕生，當然不只有認真創作。今年團隊分享了一段非常令人印象深刻的小故事他們竟然決定惡整本屆「當大人音樂祭」大使怕胖團！大家事先SET好，在錄音室裡假裝突然發生狀況，甚至演到「唱不下去」，最後直接破門而出。沒想到怕胖團真的被嚇到，趕快出來關心到底發生什麼事。結果才發現，外面早就藏了一群人，準備一起唱歌給怕胖團聽！原本看起來像是一場突發事故，最後竟然變成了一場偷偷準備好的驚喜。對團隊來說，這也是今年製作過程中最難忘、最有趣的回憶之一。🚐 跑遍全台，三天剪完MV直接上舞台！如果說整人是有趣的回憶，那麼MV拍攝，就是另一場真正的極限挑戰。過去拍攝MV時，通常會依照不同地區分成幾組人馬，各自負責不同區域。但今年只有一組小隊，必須跑遍北、中、南，前往所有參與的高中拍攝素材。拍攝完之後，立刻進入瘋狂剪輯模式。剪到最後一天，甚至已經忘記「睡覺」這件事情。但剪完作品之後，團隊沒有停下來休息，而是直接走上舞台。這段過程雖然辛苦，卻也讓他們覺得非常值得。因為這不只是完成一支MV，更像是上大學之前，提前接受了一場「專案管理與團隊合作」的實戰訓練。也希望未來面對不同的專案、分工與合作時，能夠更有經驗，也更相信自己。🎓 一群高中生，一起完成一件大人也會感動的事而在這項計畫的背後，還有一位每年都陪著新一屆畢業生一起完成任務的製作人 劉亦璿。每一年，他都會再次與不同的高中生合作。對他來說，這不只是「帶著年輕人做專案」，同時也是一個不斷向年輕世代學習的過程。在每一次合作裡，重新理解現在高中生的想法與生活，也讓自己不要和這個世代產生太大的距離。而今年，他也勇敢提出了另一個計畫 : 讓十年前的經典畢業歌〈啟程〉，再次登上舞台。🕰️ 十年後，再一次迎風啟程今年推出的〈啟程（十年復刻版）〉，找回當年參與演唱的同學們，再一次合體，重新製作、重新演唱這首經典畢業歌。十年前，他們唱著〈啟程〉，準備離開高中校園。十年後，再一次回到這首歌裡，身份已經不同，但那份關於青春與未來的記憶，依然存在。同時也把這首歌重新送給現在的應屆畢業生。就像一場跨越十年的青春接力，上一個世代唱過的歌，交到下一個世代手上。🎪 不只一首歌，還有屬於高中生的「當大人高校祭」除了全國高中生大合唱，今年也同步打造了專屬高中生的青春祭典「當大人高校祭」。這是一場屬於高中生的青春祭典，也是讓每個大人都能重新回到青春的一天。現場集結超強藝人、樂團卡司接力開唱，還有全台30校原創畢業歌現場演出、新北高中職社團熱情展演，以及全台最大校服趴。更打造沉浸式校園場域，免費開放入場，還有「當大人福利社」主題市集，讓大家重新找回校園裡那種單純的快樂。當然，還有今年最特別的經典畢業歌〈啟程〉限定十週年演出。🌅 漂吧，下一站不一定要現在就知道高中畢業，好像總有人會告訴我們：「你接下來要讀什麼？」「未來想做什麼？」「你的目標是什麼？」但《漂》想說的是 : 你可以不用現在就知道答案。所謂的任性，不是衝動，也不是叛逆，而是忠於自己內心的聲音，接受自己的步調。人生的意義，從來不一定是由「目的地」決定。有時候，是在一路漂流、一路遇見、一路抵達的過程裡，才慢慢找到答案。所以，今年的〈漂〉不只是唱給高中畢業生的歌。也是送給每一個曾經不知道下一站在哪裡，卻依然願意往前走的人。就讓我們一起聽見這群即將離開校園的年輕人，如何唱著自己的故事，準備漂向人生的下一站。因為有些路，不需要一開始就知道終點。漂著漂著，也許就會遇見屬於自己的答案。【凡凡凡凡欸】節目由吳宇凡主持，每周六上午11:00-12:00在漢聲調頻網首播。
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### 【凡凡凡凡欸!】出外人抱喜訊回來了ft.曾瑋中
@@ -564,6 +626,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### 【蘇珊Sofa事／臺灣嘻哈之聲】R.fu白天在「正川」拆卸貨櫃，下班用撒奇萊雅語唱饒舌
 
@@ -572,6 +635,7 @@
 今天來到我們節目的是R.fu，來自「Nanguaq那屋瓦」音樂廠牌，白天在「正川」拆卸貨櫃與原民同事頂著太陽咬牙苦幹；下班後，則化身饒舌歌手，詠唱融合撒奇萊雅語的靈魂饒舌。今年發行首張母語饒舌專輯《扛 THE WEIGHT》，一鼓作氣用音樂扛起自己。那麼對於R.fu來說，嘻哈是什麼呢？🌟蘇珊Sofa事 播出時間：FM 每週日 早上11:00-12:00
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### 【蘇珊Sofa事】開箱軍校生系列：畢業於美國色岱爾軍校運動科學和運動管理學系 林家禾少尉
@@ -582,6 +646,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### 【蘇珊Sofa事】開箱軍校生系列：畢業於美國空軍官校系統工程學系 廖偉宏少尉
 
@@ -590,6 +655,7 @@
 今天坐在沙發上的是畢業於空軍官校及美國空軍官校系統工程學系的廖偉宏少尉這次與國防大學合作的單元「開箱軍校生」，很榮幸訪問到今年6月剛畢業，國家送去美國軍校栽培的三位軍校生。之前有聽說很多交流的形式，但都沒有真正認識到去美國軍校念四年的學生，對美國軍校印象模糊的我，這次透過他們分享，了解了美國軍校的課程和生活。這個禮拜登場的是畢業於美國空軍官校系統工程學系的廖偉宏少尉，一起來聽聽他為何加入國軍，為了爭取出國機會做了哪些努力，在美國軍校的生活又是如何，那位讓他在美國生活有所依靠的好友又是誰呢？🌟蘇珊Sofa事 播出時間：FM 每週日 早上11:00-12:00
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### 【蘇珊Sofa事】開箱軍校生系列：畢業於美國威爾猛軍校企管系 王靖湧少尉
@@ -600,6 +666,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### 【凡凡凡凡欸!】潛進生活~讓音樂故事慢慢開始在小琉球 ft. APPLE黃君宸
 
@@ -608,6 +675,7 @@
 ▶經典回放一個人到小琉球 : APPLE黃君宸，把生活寫進歌裡有些人的音樂，不需要太多華麗的包裝。只是抱著一把吉他，把遇見的人、走過的地方，以及生活裡那些細小的感受，慢慢寫進歌曲裡。這一集《凡凡凡凡欸》，主持人吳宇凡因緣際會認識了充滿正能量的創作者 APPLE 黃君宸。從訪談一開始，兩人就聊得非常開心，整場節目幾乎讓宇凡嘴角都停不下來。🌊 一把吉他，前往小琉球APPLE的人生故事，從一次原本只有三週的小琉球換宿開始。沒想到這趟旅程一住就是兩年半。一個女孩、一把吉他，就這樣走進小琉球的生活，在島上長時間駐唱，也遇見了許多珍貴的人與緣分。對很多人來說，這或許是一段很浪漫的音樂生活。但真正住進島上之後，才會發現，浪漫的背後也包含生活、工作、人際，以及一次次與自己相處的過程。而這段兩年半的經歷，也成為APPLE人生中非常重要的一章。🎶 最純粹的方式，把生活唱出來本集最特別的地方，是APPLE直接在節目中帶來兩首創作，自彈自唱。沒有複雜的編曲，也沒有刻意設計的表演。就是一把吉他、一個人的聲音，以及那些真實發生過的生活故事。她把自己的感受寫進歌裡，再用最自然的方式唱給大家聽。從歌曲〈關於蘋果的2526〉、〈叮噹叮噹〉，到後續分享的作品〈誰〉，都讓人感受到她與生活之間非常直接的連結。🤿 不只是唱歌，她還超會潛水！在音樂之外，APPLE也分享了自己另一項興趣 潛水。這也讓人看見，她的生活並不是只圍繞著音樂，而是透過旅行、自然、人與人的相遇，不斷累積自己的故事。也正因為願意走出去、住進不同的地方，才有機會把這些經歷轉化成創作。極度熱愛海洋的 APPLE，也希望將自己對自然的感受放進音樂裡。對她而言，音樂不只是記錄生活，也可以成為傳遞理念的一種方式。她希望透過自己的創作與分享，呼籲大家一起愛護海洋與自然，從日常生活開始，盡量減少塑膠與垃圾的產生。也期待透過音樂，讓更多人開始注意環境議題，重新看見我們與海洋、與自然之間的關係。當一個人因為熱愛而開始發聲，也許就能讓更多人一起改變。☀️ 潛進生活，讓音樂慢慢開始這一集的主題其實就像APPLE的人生：潛進生活，讓音樂慢慢開始。不是急著成為一個「很厲害的音樂人」，而是先去生活、去感受、去遇見，再把那些無法忘記的片段變成歌曲。從台北南漂，到小琉球一住兩年半，再回到音樂創作的路上，APPLE用自己的方式證明音樂不一定要從舞台開始，也可以從你願意好好生活的那一天開始。一把吉他、一座小島，還有一個願意把生活唱出來的女孩。一起走進APPLE黃君宸的音樂故事，聽她怎麼把小琉球的日子，一點一點寫成自己的歌。【凡凡凡凡欸】節目由吳宇凡主持，每周六上午11:00-12:00在漢聲調頻網首播。
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### 【蘇珊Sofa事】張淦勛 Giyu Tjuljaviya《如雲影隨行》沉浸式演唱會，讓不同的人互相理解
@@ -618,6 +686,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### 【凡凡凡凡欸!】為夢想落下勇敢的淚，送給所有追夢人的一首歌《我只想睡5秒》ft. Heidy 蔡雨涵
 
@@ -626,6 +695,7 @@
 ▶經典回放🎧 從《大學聲》到自己的音樂路 : 蔡雨涵用〈我只想睡 5 秒〉，唱給每一個努力追夢的人去年這個時候，主持人吳宇凡曾連續兩個月，在節目中訪問《大學聲》的參賽選手，一年過去，當時熟悉的聲音們，也各自在音樂道路上持續前進、發展。而這一次，宇凡迎來了一位一年前還沒有機會遇見的選手 Heidy 蔡雨涵。帶著全新單曲〈我只想睡 5 秒〉首次來到《凡凡凡凡欸》，也完成了人生第一次的廣播電台訪談。🎙️ 第一次的電台體驗第一次上廣播，還是緊張到不太會說話？平常自認是「E人」的雨涵，這次卻因為第一次面對廣播節目，對於說話、表達的節奏還不太熟悉，顯得格外緊張。從愛唱歌、開始創作，到參加《大學聲》，一路走來的改變，也成為這次節目重要的分享。而真正讓宇凡感受到雨涵成長的，並不只是舞台上的表現，而是她開始把自己的生活、壓力與情緒，寫進歌曲裡。😴 「我只想睡5秒」其實是追夢人最想說的一句話新歌〈我只想睡 5 秒〉，寫的是雨涵一個人從高雄來到台北生活後，面對追夢過程中的壓力與徬徨。去年《大學聲》告一段落後，原本應該是繼續往前衝的時候，卻突然陷入一種不知道下一步該去哪裡的狀態。害怕停下來、害怕落後，也明明已經很需要休息，卻始終無法忽視內心那個「不能偷懶」的聲音。於是，一句看似可愛的歌名〈我只想睡 5 秒〉其實藏著一個追夢人最真實的疲憊。雨涵也希望，這首歌不只是唱自己的故事，而是送給每一個正在努力生活、努力追夢的人。如果真的累了，那就一起休息一下吧，要勇敢地停下來。歌曲本身也成為本集重要的訪談核心。💧 最後卻在錄音間落淚用最勇敢的眼淚告訴家人：「我很好，我愛你。」節目最溫馨的地方，來自宇凡的一個問題：「家人支持妳的音樂夢嗎？」這個看似簡單的問題，卻讓雨涵瞬間淚灑錄音間。她沒有急著解釋，而是透過麥克風，用最勇敢的眼淚向家人說：「我很好，我愛你。」這一刻，也讓節目從音樂聊到了每一個正在追夢的孩子，與家人之間那些不一定說得出口的情感。❤️ 原來「不夠喜歡」也是家人最認真的支持雨涵分享，最近她常常會問媽媽：「我的新歌好聽嗎？」媽媽卻回答：「我比較喜歡節目的版本。」乍聽之下，或許有一點小小的失落。但雨涵現在慢慢長大，也開始讀懂家人藏在這句話背後的愛。因為媽媽其實聽得非常認真，甚至每天聽三次，所以才能察覺節目現場播放的版本，和正式發行的版本之間的差異。原來，那些看似平凡的回應背後，是家人默默參與著她的音樂旅程。🌱 一首歌，送給所有不敢停下來的人從《大學聲》的舞台，到一個人來到台北追夢，再到如今推出自己的作品，蔡雨涵正在慢慢找到屬於自己的聲音。她也許還在學習如何面對焦慮、如何休息、如何向家人表達自己的感受。但這些真實的情緒，都已經成為她音樂的一部分。🎵 全新單曲〈我只想睡 5 秒〉，送給每一個正在努力生活的你。如果今天真的累了 那就先睡五秒。然後，再慢慢一起出發。【凡凡凡凡欸】節目由吳宇凡主持，每周六上午11:00-12:00在漢聲調頻網首播。
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### 【蘇珊Sofa事】Owen蘇震洋努力多年圓了歌手夢，鼓勵大家做自己的光
@@ -636,6 +706,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### 【蘇珊Sofa事】77莊永麒把感情經歷寫成歌，分享《從陌生人變陌生人》的心情
 
@@ -644,6 +715,7 @@
 今天坐在沙發上的是創作歌手 77莊永麒過去已經有一些代表作、深受粉絲喜愛的77，終於在粉絲敲碗下推出首張EP《從陌生人變陌生人》，依然是他擅長的情歌，但情感呈現和故事性更完整，有共鳴的聽眾，聽完一張EP，會更有被接住的感覺。這次他也分享寫歌和錄音的一些故事，對他來說是全新的體驗，也完成了很棒的作品。在聊EP概念時，也聊到真實故事的內容，當下很痛苦，但現在回想都能用輕鬆的心情分享，其實我們聊的過程蠻有趣的！🤣8/1將在高雄 LIVE WAREHOUSE舉辦個人首場演唱會，除了77，還有眾多嘉賓，歡迎大家共襄盛舉！🌟節目回放：🌟蘇珊Sofa事 播出時間：FM 每週日 早上11:00-12:00
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### 【凡凡凡凡欸!】因為麥可傑克森，他成為鐵夫伴在大家的左右 ft.鐵夫Dave
@@ -654,6 +726,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### 【蘇珊Sofa事】Lavi 翁彤薰發出《精神時報》，讓觀眾重新認識她
 
@@ -662,6 +735,7 @@
 今天坐在沙發上的是創作歌手 Lavi 翁彤薰從小是童星出身，拍過許多廣告、戲劇，後來加入女團「AKB48 Team TP (現TPE48)」，現在以個人身分活動。可能是這些豐富的演藝經歷，我覺得Lavi專業又大方，是接觸過的人都會很喜歡的！我本來想說是訪問一個可愛的偶像，聊一些閃亮亮的故事，沒想到我們突然聊了很認真思考的問題，Lavi很真誠地分享自己的想法，她對自己的創作和演藝活動的認真，真的讓人很想為她應援！期待未來看到更多面貌的Lavi！也謝謝突然被Cue出來的製作人Presto’C，一起聊了很多幕後的故事，超有趣的！🌟節目回放：https://audio.voh.com.tw/TW/Playback/ugC_Playback.aspx?PID=387&D=20260719🌟蘇珊Sofa事 播出時間：FM 每週日 早上11:00-12:00
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### 【蘇珊Sofa事】虎小島在《背對光的時候》寫下迷惘與陪伴的心情
@@ -672,6 +746,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### 【蘇珊Sofa事】李科賜Curtis有一顆照顧他人的心，才能寫出溫暖動人的歌
 
@@ -680,6 +755,7 @@
 今天坐在沙發上的是創作歌手 李科賜Curtis謝謝宇凡幫我們牽線，他特別提到小科是職業軍人退伍，來到我們電臺一定要聊聊當兵的故事，聊著聊著我還以為是訪官兵弟兄，太多專業名詞了！🤣因為他也是斜槓做很多不同的事，聊到音樂創作和製作的過程，有很多有趣的故事分享，聊到本業—照顧服務員，分享很多長照相關的資訊，覺得應該要拉一集出來聊，我好奇的事情太多了！每次看到斜槓都做得很好、很開心的人，都會激勵我鼓起勇氣、多多嘗試不同的事物，而且也會學習到新領域的知識，遇到這樣美好的人真的很開心！🌟節目回放：https://audio.voh.com.tw/TW/Playback/ugC_Playback.aspx?PID=387&D=20260705🌟蘇珊Sofa事 播出時間：FM 每週日 早上11:00-12:00
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### 【凡凡凡凡欸!】做音樂就是要來臺灣!新加坡創作歌手ft.林思彤
@@ -690,6 +766,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### 【凡凡凡凡欸!】最療癒的日系華流 BELISH 將舉辦大型想念存放現場
 
@@ -698,6 +775,7 @@
 ▶經典回放🌼 將思念寫成一座花園——BELISH首張創作專輯《想起你的時刻》，收藏每一個想念的瞬間在漢聲廣播電台《凡凡凡凡欸》節目中，主持人吳宇凡邀請到千禧年治癒系創作新聲 BELISH，分享首張全創作專輯《想起你的時刻》的誕生故事，以及那些藏在音樂裡最細膩的情感。第一次見到 BELISH，最深刻的感受就是在一個二十幾歲的身體裡，住著一個充滿質感的靈魂。她說話輕柔，卻對音樂有著極高的要求，希望每一首作品，都能陪伴正在想念某個人的你。🌙 想念，不一定要轟轟烈烈《想起你的時刻》以「想念」作為整張專輯的核心。那些平凡生活裡，不經意想起一個人的瞬間，那些沒有說出口，卻始終存在心裡的情緒，都被 BELISH 一首一首寫成歌曲。她希望，每位聽眾都能在音樂裡找到自己的故事，把那些無法安放的思念，好好收藏起來。🎧 一張需要慢慢解鎖的專輯節目中，BELISH也分享，這次除了創作之外，更首次擔任整張專輯的製作人。專輯裡藏了許多耐人尋味的小細節環境聲、人物對話、空間氛圍……每一個聲音都不是偶然，而是希望讓歌曲更貼近生活，也更貼近回憶。主持人宇凡也分享，這是一張不能只聽一次的專輯。每一次重新播放，都可能發現新的驚喜，像是到日本去一趟一趟的旅程。🌼 將思念，存放進花園裡BELISH也預告，即將舉辦自己的專場演出。她希望邀請大家帶著自己的故事一起前來，把那些思念，一起放進這座屬於大家的花園。「將對你的思念，寫成歌，在這裡盛開成一座以你為名的花園。」每一首歌，都像是在替回憶找到一個安心停留的地方。✨ 專輯裡還藏著許多小驚喜除了歌曲本身之外，BELISH也偷偷在專輯設計中埋下許多巧思。從包裝、設計到內容細節，都等待著歌迷親自打開、慢慢探索。演出現場也將販售實體專輯，讓大家把這份屬於夏天的思念，一起收藏回家。🎤 BELISH《想起你的時刻》專場演出🌼 日期｜2026／7／3（五）📍 地點｜河岸留言 西門紅樓展演館🕡 18:30 入場｜19:30 開演🎙️ 在《凡凡凡凡欸》有些音樂，陪你熱鬧；有些音樂，陪你療傷。而 BELISH 的作品，更像是在某個安靜的夜晚，有人輕輕坐在你身旁，陪你一起想念那個一直放在心裡的人。這個夏天，不妨帶著你的故事，一起走進 BELISH 的《想起你的時刻》，也許，你會在某一首歌裡，重新遇見那個曾經的自己。【凡凡凡凡欸】節目由吳宇凡主持，每周六上午11:00-12:00在漢聲調頻網首播。
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### 【蘇珊Sofa事】昭霖 Zhaolin從小只聽臺語歌，成就他創作出新穎曲風的臺語作品
@@ -708,6 +786,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### 【蘇珊Sofa事／臺灣嘻哈之聲】李柏諺 Lee Webber經過選秀節目洗禮，更確定自己的唱跳目標
 
@@ -716,6 +795,7 @@
 今天來到我們節目的是李柏諺 Lee Webber，2024 年參加選秀節目「原子少年2」而嶄露頭角，積極正向的他就算被淘汰，也很快以個人身分重新出發，不斷發行自己的單曲，在社群平台上也很活躍。那麼對於李柏諺來說，嘻哈是什麼呢？🌟節目回放：https://audio.voh.com.tw/TW/Playback/ugC_Playback.aspx?PID=387&D=20260621🌟蘇珊Sofa事 播出時間：FM 每週日 早上11:00-12:00
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### EZ NEWS SEPT 11, 2026
@@ -726,6 +806,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### EZ NEWS SEP 8, 2026
 
@@ -734,6 +815,7 @@
 以下文稿由臺北國際社區廣播電臺（ICRT）提供，想瞭解更多英語新聞，請至http://bit.ly/ICRTEZNEWS 網站查詢。Tai-Ex opening 發布於 2026-09-08 10:36:13The Tai-Ex opened marginally higher this morning from yesterday's close, at 47,335 on turnover of 10.9-billion N-T.The market rose by over 700 points on Monday to close at its second-highest ever record as buying focused on large-cap semiconductor stocks after U-S tech companies rallied at the end of last week.Arrest warrant issued for missing senior aide indicted in lawmaker's 發布於 2026-09-08 10:36:13corruption caseThe Taipei District Court has issued an arrest warrant for Kao Chin Su-mei's former legislative office director after he jumped bail.According to the court, police responded late Sunday after an electronic wrist monitor belonging to Chang Chun-chieh issued a low-battery alert.Police failed to locate Chang, but recovered his wrist monitor, which had been "broken and thrown away."Chang was indicted along with Kao Chin and 22 other people in early June on charges of corruption and fraud-related charges related to the embezzlement of public funds and the importation (進口) of unapproved COVID-19 test kits from China.He was released on 10-million N-T bail in June on health grounds.MOHW on this year's flu shots 發布於 2026-09-08 10:36:13The Ministry of Health says it could purchase more enhanced flu vaccines if those being introduced into the government's free vaccination program this year prove to be effective.The statement comes after the ministry announced it had purchased 200,000 doses of enhanced flu vaccines - with residents of long-term care facilities being given priority.Health officials says if funding is available, it plans to purchases to 600,000 doses of the enhanced (增強的、提高的) vaccines next year.The first phase of the government's free flu vaccination program begins on October 1 and the Centers for Disease Control has said it purchased just over 7-million doses for the publicly funded program this year.Indonesia Flights Resume After Volcano Eruption 發布於 2026-09-08 10:36:13Flights to and from Indonesia’s capital of Jakarta have resumed after ash from a volcanic eruption forced a two-day closure that halted nearly 3,000 flights.The transportation minister said Soekarno-Hatta International Airport and Halim Perdanakusuma Airport serving Jakarta reopened early today.Three smaller airports also reopened just after midnight, but three others remain closed until 10 a.m.The continuous eruption of Anak Krakatau with lava fountains and loud booms (轟，隆隆聲) ended Sunday but the volcanic island remained active Tuesday morning.The airport closures Sunday and Monday affected about 341-thousand passengers.CANADA'S RETALIATORY TARIFFS TAKE EFFECT AS TRUMP THREATENS TO BAN 發布於 2026-09-08 10:36:13BOMBARDIER SALES IN THE USCanada has imposed retaliatory tariffs on more than twenty-seven billion dollars' worth of American goods, with levies of up to fifty per cent taking effect today.The move comes after US President Donald Trump threatened on Monday to ban the Canadian aircraft manufacturer Bombardier from selling planes in the United States, writing on Truth Social that the company must build in America or lose access to the market.Quebec's premier has vowed defiance, saying her province will not allow anyone to dictate (決定，規定) where Canadian companies must produce.Jagruti Dave reports from Washington.Bayeaux Tapestry Goes on Display at British Museum 發布於 2026-09-08 10:36:13The Bayeux Tapestry goes on display at the British Museum this week, marking its return to British soil for the first time since the 11th century.Tickets are sold out for months, and the museum expects 1 million visitors before the exhibition ends in July.The tapestry depicts the Norman conquest of England in 1066, a pivotal moment in European history.The tapestry's vivid scenes offer insights (見解) into 11th-century life and have sparked debates among historians.Its loan comes after years of diplomacy and is being hailed as a symbol of Franco-British friendship.
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### EZ NEWS SEP 3, 2026
@@ -744,6 +826,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### EZ NEWS SEP 1, 2026
 
@@ -752,6 +835,7 @@
 以下文稿由臺北國際社區廣播電臺（ICRT）提供，想瞭解更多英語新聞，請至http://bit.ly/ICRTEZNEWS 網站查詢。Tai-Ex openingThe Tai-Ex opened up 49-points this morning from yesterday's close, at 46,177on turnover of 10-billion N-T.Shares in Taiwan ended lower Monday despite a late rally as bargain huntingemerged ahead of an increase in the local market's weighting under the latestMSCI regular index review.The market came under pressure initially after U.S. stocks fell Friday,following hawkish remarks by Federal Reserve Chairman Kevin Warsh, and theearly downturn also reflected a spike in crude oil prices following renewedmilitary strikes in the Middle East. Taiwan Day to showcase Taiwanese culture in PolandThe National Cultural Association of Taiwan is holding a two-day "Taiwan Day"cultural event in Poland later this month...featuring Taiwanese contemporary dance and folk arts (民間藝術), plus a marketshowcasing Taiwanese food and culture.A social media post said that performances at the event will "transform thePolish streets into a Taiwan temple front."The event on September 11th and 12th will see stalls showcasing Taiwanesefoods and goods, including dumplings, which are described as the Taiwanesecounterpart to Polish pierogi.At a promotional press event in Taipei, Vice President Hsiao Bi-khim, whoalso serves as NCAT vice president, said the cultural tour is aimed atinspiring Europeans to visit Taiwan and experience the country. TRUMP HINTS AT FURTHER MILITARY ACTION AGAINST IRAN DESPITE SHIFT TOSANCTIONS STRATEGYUS President Donald Trump has warned that the door remains open to furthermilitary strikes on Iran, delivering a blunt assessment of Tehran's weakenedstate while speaking to reporters at the White House.The comments came as the Washington Post reported that Iran's economy isfeeling new pain from the latest sanctions campaign, though analysts doubtthe measures will bring Tehran to the negotiating table.Iran has rejected (拒絕) the sanctions, with its economy minister saying thenew measures will fail.Mitch Mccann in New York says a social media post by US President DonaldTrump showing an AI-generated image of bombs hitting Iran's main oil exportfacility has raised concerns about what the White House may be planning. Congo Ebola Tops 6Thousand CasesCongo’s authorities report that the fastest-growing Ebola outbreak in historyhas topped 6,000 cases with 2,911 deaths. More than 1,360 people have recovered from the virus which authorities onMonday called an “encouraging” development.The outbreak in eastern Congo is spreading under extremely (極為) difficultconditions.Insecurity, displacement, a health workers’ strike and intense populationmovements fuel the crisis.The virus spread into two new health zones in the region last week.The World Health Organization says it remains out of control and is on trackto surpass the 2014-2016 West Africa Ebola outbreak which is the deadliest onrecord. Indonesia Mt Sinabung EruptsMount Sinabung in Indonesia has erupted, spewing black ash and smoke into thesky over Sumatra island.Gray ash covered several villages after Monday's eruption, and authoritiesdistributed (分發) masks to residents to protect themselves.People were advised to refrain from activities in nearby villages in Karodistrict in North Sumatra province and areas within 6 kilometers of thesummit.No casualties, evacuations or disruptions to flights were reported. Indonesia’s Geological Agency raised the alert to the second-highest level forvolcanic activity and expanded the safe zone around the mountain.Sinabung has had increased volcanic activity recently, and the agency's chiefsaid a larger eruption (噴發) could occur.
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### EZ NEWS AUG 19, 2026
@@ -762,6 +846,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### EZ NEWS AUG 12, 2026
 
@@ -770,6 +855,7 @@
 以下文稿由臺北國際社區廣播電臺（ICRT）提供，想瞭解更多英語新聞，請至http://bit.ly/ICRTEZNEWS 網站查詢。Tai-Ex opening 發布於 2026-08-19 11:28:14The Tai-Ex opened down 237-points this morning from yesterday's close, at 45,071 on turnover of 9-billion N-T.The market lost ground on Tuesday as investors opted to pocket gains from recent sessions amid concerns over volatility (波動) in the market on the settlement of August futures contracts.4 firms and 15 individuals indicted in contaminated cooking oil scandal 發布於 2026-08-19 11:28:14The Taichung District Prosecutors' Office has indicted (起訴) four companies and 15 individuals in connection with the recent contaminated cooking oil scandal involving Central Union Oil Corporation.All of the defendants (被告) have been charged with violating the Act Governing Food Safety and Sanitation as well for forgery (偽造) and fraud.According to the prosecutors' office, Central Union senior executives were aware that certain shipments of soybeans imported from Brazil had higher levels of heat damage, increasing the risk of a carcinogen (致癌物) forming during the manufacturing process.Prosecutors say they loosened the company's heat-damage control standard without introducing corresponding measures such as increased testing and monitoring in order to avoid immediately reporting the issue.The case affected more than 13,000 businesses across Taiwan.'A Foggy Tale' named Taiwan's Oscars submission 發布於 2026-08-19 11:28:14The Ministry of Culture has announced that "A Foggy Tale" will represent Taiwan in the Best International Feature Film category at the 99th Academy Awards.The movie was directed by Chen Yu-hsun and is set during the White Terror era.The selection committee says it chose the film for its vivid characters,compelling (引人入勝的) storytelling and portrayal (刻畫；描寫) of the lives of everyday people during one of Taiwan's darkest chapters.The movie was released last November here in Taiwan and and won Best Narrative Feature, Best Original Screenplay (劇本), Best Makeup and Costume Design and Best Art Direction at the 62nd Golden Horse Awards.The 99th Academy Awards are scheduled to take place on March 14, 2027.META STANDS TRIAL IN OAKLAND AS FOUR US STATES SEEK UP TO $1.4 TRILLION 發布於 2026-08-19 11:28:14OVER ALLEGED CHILD HARMSThe trial of Meta over alleged (被指控的；涉嫌的) child harms from Instagram and Facebook has begun in Oakland, California, with opening statements from both sides on Tuesday.Four US states are seeking up to one-point-four trillion dollars in damages,alleging the company knowingly (明知地；蓄意地) designed its platforms to hook young users.Meta's chief executive Mark Zuckerberg is among the witnesses prosecutors plan to call during the six-week trial.Ira Spitzer has more from San Francisco.Peru Remains Found Near Historic Lima Cultural Site 發布於 2026-08-19 11:28:14Archaeologists in Peru have unveiled (公布；展示) skeletal remains (遺骸) near Huaca Pucllana, an ancient pyramid in Lima.They believe the remains are of a man sacrificed in a ritual linked to a ceremonial pool.The body was found inside a canal, positioned with the skull facing the pyramid and the Pacific Ocean.Experts say the bones will help researchers understand the rituals of the Lima culture.The Lima culture thrived (蓬勃發展；繁盛) between the first and seventh centuries,long before the Inca Empire.Huaca Pucllana was a key ceremonial center and is now a tourist site.
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### EZ NEWS AUG 4, 2026
@@ -780,6 +866,7 @@
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### EZ NEWS JULY 27, 2026
 
@@ -788,6 +875,7 @@
 以下文稿由臺北國際社區廣播電臺（ICRT）提供，想瞭解更多英語新聞，請至http://bit.ly/ICRTEZNEWS 網站查詢。Tai-Ex opening 發布於 2026-07-27 10:44:16The Tai-Ex opened down 68-points this morning from Friday's close, at 43,585 on turnover of 8.6-billion N-T.The market took a beating on Friday, plunging over 1,000 points as a spike in crude oil prices due to escalating military conflicts in the Middle East and lingering concerns over a possible AI bubble spooked investor sentiment.6,000 more doses of COVID-19 vaccine now available in Taipei 發布於 2026-07-27 10:44:21The Centers for Disease Control says 6,000 doses of COVID-19 vaccines will be delivered to the Taipei City Department of Health this week and will be distributed to contracted (承包的) medical institutions and outpatient hospitalclinics.The statement comes amid claims that clinics in Taipei were reportedly out of COVID-19 vaccine doses.Concern over a lack of vaccine doses comes after the C-D-C last week announced the extension of its publicly funded COVID-19 vaccination program through September 28 due to a rise in the number of cases.According to the C-D-C, Taiwan entered a new COVID-19 epidemic phase two weeks ago, as outpatient and emergency room visits rose by 66.5-per cent in the week of July 12 to 18 from the previous week.The publicly funded vaccination had been scheduled to end July 31.Miaoli Mazu temple becomes Taiwan's 1st to retire carbon credits 發布於 2026-07-27 10:44:23The Baishatun Gongtian Temple in Miaoli County has become the first in Taiwan to offer visitors the option of offsetting their carbon emissions through the retirement of Gold Standard carbon credits.According to the Tourism Innovation Association of Taiwan, data shows the average visitor to the temple generated about 0.04 kilograms of carbon dioxide equivalent.Under the new scheme, government agencies, businesses, schools, organizations and religious groups visiting the temple for worship, company outings, or cultural tours can apply to retire carbon credits based on the number of participants.The association is also partnering with the Miaoli County government's Culture and Tourism Bureau to develop travel itineraries centered on Gongtian Temple that have also obtained carbon credit retirement certification.US Seattle Shooting Multiple Injured 發布於 2026-07-27 10:44:25In the US... Multiple people were injured in a shooting Sunday night at an events complex (大型展演場館) close to the Space Needle in Seattle, police said in a statement.Authorities did not immediately release more information. US AND IRAN HOLD FIRE FOR SECOND DAY AS OMAN BROKERS TALKS ON STRAIT OF 發布於 2026-07-27 10:44:30HORMUZ SHIPPING ROUTESThe United States and Iran have held their fire for a second consecutive day, as negotiators work to revive an interim (暫時的) ceasefire deal to end the war.US Ambassador to the United Nations Mike Waltz has said US President Donald Trump is giving the talks room, while a senior Iranian source has told Reuters that Tehran will maintain the pause as long as Washington does.An Omani delegation is now in Tehran to discuss the management of shipping through the Strait of Hormuz — the issue at the heart of the conflict.Jagruti Dave reports from Washington.Brazil Recalls Ambassador to Argentina After Milei Insult 發布於 2026-07-27 10:44:30Brazil’s Ministry of Foreign Affairs says it has recalled its ambassador to Argentina after President Javier Milei insulted Brazilian officials while in their country.The decision comes a day after Milei was in Sao Paulo participating in an event where Brazilian Sen. Flávio Bolsonaro, a son of former President Jair Bolsonaro, was confirmed as the presidential candidate of his father’s party.During his speech at Saturday’s event, Milei accused Brazilian President Luiz Inácio Lula da Silva of being a “thief” and a “delinquent” (違法者) among other things.Lula is seeking reelection and will run against Sen. Flávio Bolsonaro, whose family has many ties with the Trump administration.
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### EZ NEWS JULY 24, 2026
@@ -798,6 +886,7 @@ EZ NEWS JUNW 24 , 2026以下文稿由臺北國際社區廣播電臺（ICRT）提
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### EZ NEWS JULY 20, 2026
 
@@ -806,6 +895,7 @@ EZ NEWS JUNW 24 , 2026以下文稿由臺北國際社區廣播電臺（ICRT）提
 以下文稿由臺北國際社區廣播電臺（ICRT）提供，想瞭解更多英語新聞，請至http://bit.ly/ICRTEZNEWS 網站查詢。ai-Ex opening 發布於 2026-07-20 10:28:14The Tai-Ex opened up 121-points this morning from Friday's close, at 42,793on turnover of 15.5-billion N-T.The market saw its biggest single-day drop on record last Friday -- tumblingjust over 2,950-points -- as a sell-off in artificial intelligence-relatedshares dragged Wall Street lower and weighed on global equities. President Lai honors F-16V pilot who died in January training accident 發布於 2026-07-20 10:28:14President Lai Ching-te has presented a posthumous presidential citation(追授獎項) honoring Air Force pilot Hsin Po-yi.Hsin died after his F-16V fighter jet crashed during a nighttime trainingmission off of Hualien in January.Hsin's father, Hsin Chin-yu, accepted the citation from Lai at a ceremony.Hsin served with the Air Force's Hualien-based 5th Tactical Composite Wingand was posthumously promoted from captain to major and awarded the Order ofLoyalty and Valor.Hsin's F-16V fighter jet disappeared from radar on the evening of January 6on a routine raining mission shortly after he reported becoming separatedfrom the lead aircraft while flying through clouds.The aircraft's flight data recorder was recovered in March. Taiwan's students shine at international Biology, Chemistry Olympiads 發布於 2026-07-20 10:28:14Taiwan students have ranked first and third, respectively, in gold medaltallies, at the International Biology Olympiad and the InternationalChemistry Olympiad.The students won four gold medals at the Biology Olympiad and three golds andone silver at the Chemistry Olympiad.Both events took place in Vilnius, Lithuania,According to the Ministry of Education, Taiwan sent students from the TaipeiMunicipal Chien Kuo High School, the Taipei First Girls High School theTaichung Municipal Taichung First Senior High School to the event.Taiwan's four-gold haul topped the medal table among 78 participatingcountries and 302 contestants. US STRIKES ABADAN AS WASHINGTON FACES QUESTIONS OVER MILITARY READINESS FOR 發布於 2026-07-20 10:28:14WIDER IRAN CONFLICTThe United States struck targets on the outskirts of the Iranian city ofAbadan on Sunday evening, extending what has now been more than a week ofconsecutive American strikes against Iran.The latest attack came as the White House faces accusations (指控) of sendingmixed signals on its strategy — having reimposed sanctions on Iranian oilexports after initially lifting them under a memorandum of understanding thatnow appears to have collapsed.Kate Fisher reports from Washington. Nigeria UNICEF Warns of Child Malnutrition 發布於 2026-07-20 10:28:14Health workers in northern Nigeria say more children are relapsing intomalnutrition and cite knock-on effects from the war in the Middle East.The region is already under pressure from an insurgency crisis.The conflict in the Middle East has worsened food security for millions,especially children.UNICEF warns that if the war continues, millions more children could fallinto poverty.The war has also affected fertilizer supplies and prices, threatening theplanting season and worsening the fate (命運) of mostly farming communities innorthern Nigeria. Hungary President Signs to End his Term 發布於 2026-07-20 10:28:14Hungary's president has signed a constitutional amendment ending his term,resolving a dispute with the new government.Prime Minister Péter Magyar, who defeated Viktor Orbán in April, had urgedTamás Sulyok to resign, accusing him of failing to oppose Orbán'santidemocratic actions.When Sulyok refused, Magyar's party passed an amendment for his immediateremoval.Sulyok signed it on the final day before the deadline.His term officially ends today.Magyar's government has been dismantling (拆解) Orbán's influence by removingappointees and making judicial reforms.It also plans to nominate a new president soon.
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### ICRT NEWS JULY 14 2026
@@ -816,6 +906,7 @@ EZ NEWS JUNW 14 , 2026以下文稿由臺北國際社區廣播電臺（ICRT）提
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### ICRT NEWS JULY 7 2026
 
@@ -824,6 +915,7 @@ EZ NEWS JUNW 14 , 2026以下文稿由臺北國際社區廣播電臺（ICRT）提
 以下文稿由臺北國際社區廣播電臺（ICRT）提供，想瞭解更多英語新聞，請至http://bit.ly/ICRTEZNEWS 網站查詢。Tai-Ex opening 發布於 2026-07-07 11:58:13The Tai-Ex opened slightly (稍微) lower this morning at 46,537.Turnover stood at 11-billion N.T. dollars.The market closed lower Monday after an early rise.Investors were worried that tech stocks had become too expensive.That led to a large selloff (拋售) in the tech sector.MAC claims China may be involved in attack on Japanese commentator 發布於 2026-07-07 11:58:13The Mainland Affairs Council says China may have been involved in an attackon Japanese commentator (評論員) Akio Yaita.A Hong Kong man was arrested on suspicion of punching Yaita after he gave aspeech in Taichung.The attack led to claims on social media that China may have been involved.The council says it warned other agencies that the case "could involvetransnational repression (跨國鎮壓)."Yaita is the CEO of the Indo-Pacific Strategic Thinktank.He had just finished giving a speech at an an event organized by the SpringRain Foundation at a hotel in Taichung when he was punched in the face as hewas making a phone callKeelung to revoke preschool's license over child abuse case 發布於 2026-07-07 11:58:13The Keelung City Government says a preschool may lose its license (執照) asearly as tomorrow over a child abuse (虐待) case.Officials will review the second stage of the investigation later today.The city has released the names of two teachers found responsible for abuse.The city also filed a criminal complaint last week.Several children at the preschool in Qidu District were found with bruises(瘀青) allegedly caused by abuse.French President visits Syria after Assad's ouster 發布於 2026-07-07 11:58:13French President Emmanuel Macron has arrived in Syria, becoming the firstmajor Western leader to visit since Bashar al-Assad's ouster (驅逐) in 2024.Ukrainian President Volodymyr Zelenskyy visited in April, but Macron is thefirst from western Europe or North America.His visit comes during a period of relative calm (相對平靜) in the Middle Eastafter the monthlong war in Iran and Lebanon.Macron is also set to attend a NATO summit (高峰會) in Ankara, Turkey.Syrian President Ahmad al-Sharaa is also expected to attend the summit andhold a high-profile meeting with U.S. President Donald Trump.Trump's pardons for Jan. 6 rioters don't apply to DC pipe bomb suspect, 發布於 2026-07-07 11:58:13judge rulesA judge says US President Donald Trump’s pardons (赦免) for January 6th riotersdo not apply to a suspect in the D.C. pipe bomb case.The case may now move toward trial.Prosecutors say the suspect may have a link to the Capitol riot.But that claim has not yet been tested in court.AP correspondent Ed Donahue reportsCuba hit by islandwide blackout 發布於 2026-07-07 11:58:13Cuba has been hit by an islandwide blackout (停電) as fuel supplies (燃料供應) runlow.The country’s Electric Union reported the blackout Monday.It says the cause is still under investigation.Fuel has been running out since January, after U.S. President Donald Trumpthreatened tariffs on countries that sell oil to Cuba.Public transportation has largely stopped, and officials have canceled tensof thousands of surgeries.
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### ICRT NEWS JULY 3 2026
@@ -834,6 +926,7 @@ EZ NEWS JUNW 14 , 2026以下文稿由臺北國際社區廣播電臺（ICRT）提
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### ICRT NEWS JULY 02 2026
 
@@ -842,6 +935,7 @@ EZ NEWS JUNW 14 , 2026以下文稿由臺北國際社區廣播電臺（ICRT）提
 以下文稿由臺北社區廣播電臺(ICRT)提供，想了解更多英語新聞，請至http://bit.ly/ICRTEZNEWS 網站查詢。Tai-Ex opening 發布於 2026-07-02 12:04:13The Tai-Ex opened down 185 points this morning from yesterday's close, at46,833, on turnover of 11.8 billion NT.The market closed sharply (大幅地) higher on Wednesday.The main board rose for a second day.Taiwan Semiconductor Manufacturing ended at the day's highest price, afterits American depositary receipts made strong gains in overnight (一夜之間的 / 隔夜的)trading. Presidential Order removes top trade representative from office 發布於 2026-07-02 12:04:13The Office of the President has issued a Presidential Order formally removingthe government's top trade negotiator from office.The move comes after Premier Cho Jung-tai suspended (停職) Yang Jen-ni onMonday.An investigation (調查) found Yang had bullied her late deputy, Yen Huai-shing,at work.Yen died in March at the age of 53, shortly after resigning from her job asthe deputy chief of the Office of Trade Negotiations.A Cabinet report said Yang created a difficult workplace for Yen.Yang has repeatedly denied doing anything wrong.She is threatening to take legal action, saying the case has hurt herreputation (名譽). Philippines extends 14-day visa-free entry for Taiwanese travelers 發布於 2026-07-02 12:04:13The Philippines has extended (延長) its 14-day visa-free entry program forTaiwan passport holders (護照持有人) until June 30, 2027.The Manila Economic and Cultural Office says the move gives Taiwan passportholders the same special treatment (待遇) they received last year.The office says the extension follows the Philippine government's order togive equal visa-free benefits (好處 / 優惠) to Taiwan.That is because Philippine passport holders can also travel to Taiwan withouta visa.The Philippines first allowed Taiwan travelers to enter visa-free for up to14 days on July 1, 2025.The program was originally set to end on June 30 of this year. Qatar declares 'positive progress' in indirect US-Iran talks 發布於 2026-07-02 12:04:13Qatar's Foreign Ministry says there has been "positive progress" in indirect(間接的) talks between the United States and Iran in Doha.Mediators (調停人 / 調解人) have been moving between the two sides to discussissues linked to a memorandum of understanding.US President Donald Trump says denuclearisation is "moving along well."But Iran's Deputy Foreign Minister Kazem Gharibabadi says official talks havenot started yet, and working groups are still being formed.The two sides seem to disagree on more than the main issues.They also disagree on whether important topics have even been discussed.Mitch Mccann reports from New York. Ivory Coast floods kill 59 發布於 2026-07-02 12:04:13Floods in Ivory Coast have killed at least 59 people this year, according toa government spokesperson.The announcement came after a Cabinet meeting, where officials discussed thehigh number of deaths.On Monday, heavy rain caused floods and landslides (土石流 / 山崩) in the capitalsof Ghana and Ivory Coast.At least 24 people died.The government urged people to follow safety rules and evacuate (疏散 / 撤離)high-risk areas.The World Meteorological Organization says Africa is one of the parts of theworld most at risk from extreme weather.But Africa produces only a small share of the world's greenhouse gasemissions (排放). Rising number of whales spotted off Brazil 發布於 2026-07-02 12:04:13A conservation (保育) group says humpback whales are now seen more often offRio de Janeiro.It says their numbers are recovering after years of commercial whaling in thepast.The Humpback Whale Project says the population (族群數量) has grown from about2,000 to 35,000 in 40 years.In 1982, the International Whaling Commission ordered a pause in commercialwhaling.That pause began three years later.Between June and November, humpback whales move through Brazilian waters.Their return is helping tourism.Some companies now offer whale-watching trips.
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### ICRT NEWS JULY 01 2026
@@ -852,6 +946,7 @@ EZ NEWS JUNW 14 , 2026以下文稿由臺北國際社區廣播電臺（ICRT）提
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### ICRT NEWS JUNE 30 2026
 
@@ -860,6 +955,7 @@ EZ NEWS JUNW 14 , 2026以下文稿由臺北國際社區廣播電臺（ICRT）提
 以下文稿由臺北社區廣播電臺(ICRT)提供，想了解更多英語新聞，請至http://bit.ly/ICRTEZNEWS 網站查詢。 Tai-Ex opening發布於 2026-06-30 11:29:13The Tai-Ex opened up 165-points this morning from yesterday's close, at45,165 on turnover of 12.7-billion N-T.The main board rebounded on Monday from Friday's slump on a mild technicalrebound, but turnover still shrank as many investors remain concerned aboutpossible volatility in the local market. Premier suspends his top trade negotiator after bullying probe發布於 2026-06-30 11:29:13Premier Cho Jung-tai has suspended the government's top trade negotiatorafter an investigation found she had engaged in workplace bullying of herlate deputy.The move comes after an an investigative committee found that MinisterWithout Portfolio Jenni Yang bullied Yen Huai-shing.Yen died in March at the age of 53, shortly after resigning (辭職) from her jobas the deputy chief of the Office of Trade Negotiations.The investigation found that Yang dismissed Yen's opinions, creating an"offensive and unfriendly" work environment that placed her under mentalpressure.Cabinet spokeswoman Michelle Lee says the premier met with Yang beforesuspending her from her duties. Su Li-yang wins men's singles championship at the Yonex U-S Badminton Open發布於 2026-06-30 11:29:13in CaliforniaAnd,Taiwan's Su Li-yang has won the men's singles championship at the Yonex U-SBadminton Open in California.Su is currently ranked No. 46 in the men's singles and he beat No. 38Sri-kanth Kidambi of India 21-15, 16-21, 21-9 at the 17th Badminton WorldFederation World Tour stop.It was Su's first professional title, following two gold medal wins in B-W-Fjunior competitions in 2018 and 2019.Su took silver at the Taipei Open in 2023, as well as four runner-up titlesat lower-level B-W-F international challenges and series events. Monaco Explosion Injures Three發布於 2026-06-30 11:29:13A blast from an explosive device has seriously injured three people at aresidential building in Monaco.Authorities said the attacker fled to neighboring France.Monaco officials say the explosion occurred around 9 p.m. at the entryway(入口通道) of a residence near the French border, injuring two adults and a childwho were taken to hospitals in France.French and Ukrainian media reported that a Ukrainian construction tycoon andhis family were those injured.One of the reports says he was targeted by Ukrainian sanctions in 2023 forties to Russia.French and Monaco authorities are searching for the attacker, whose motive isunder investigation. SUPREME COURT REFUSES TO HEAR TRUMP'S APPEAL AGAINST E. JEAN CARROLL SEXUAL發布於 2026-06-30 11:29:13ABUSE VERDICTThe United States Supreme Court has refused to hear US President DonaldTrump's appeal against a jury finding that he sexually abused and defamed(誹謗) the writer E. Jean Carroll, leaving a five-million-dollar civil judgmentintact.None of the nine justices — including three appointed by President Trumphimself — issued a written dissent, and Carroll's lawyer said the ruling endsthe president's effort to avoid accountability.President Trump responded on his Truth Social platform, calling the case fakeand vowing to continue fighting what he described as lawfare.David Smith, Washington Bureau Chief for The Guardian, says the ruling willshape how history regards the president.
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### ICRT NEWS JUNE 29 2026
@@ -870,6 +966,7 @@ EZ NEWS JUNW 14 , 2026以下文稿由臺北國際社區廣播電臺（ICRT）提
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### ICRT NEWS June 26 2026
 
@@ -879,6 +976,7 @@ EZ NEWS JUNW 14 , 2026以下文稿由臺北國際社區廣播電臺（ICRT）提
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
 
+
 ---
 ### ICRT NEWS JUNE 25 2026
 
@@ -887,6 +985,7 @@ EZ NEWS JUNW 14 , 2026以下文稿由臺北國際社區廣播電臺（ICRT）提
 以下文稿由臺北社區廣播電臺(ICRT)提供，想了解更多英語新聞，請至http://bit.ly/ICRTEZNEWS 網站查詢。 Tai-Ex opening The Tai-Ex opened up 296-points this morning from yesterday's close, at 46,339 on turnover of 23.8-billion N-T.The market plunged (暴跌) over 1,000 points on Wednesday after tech stocks suffered heavy losses on Wall Street overnight.FSC closely monitoring growing personal loans amid equity boomThe Financial Supervisory Commission says it's closely monitoring expanding personal credit (個人信用貸款) as more and more retail investors (散戶投資人) are opting to borrow money to invest in the local stock market amid the current equity boom.According to the commission's Financial Examination Bureau, it's now conducting regular reviews of the local banking sector and will continue monitoringlending activity.The statements come amid concerns over possible risks caused by retail investors using personal loans to buy stocks, and that once the stock marketfaces volatility (波動), borrowers could fail to repay their loans, pushing up the number of non-performing loans shouldered by banks.CWA issues heavy rain warnings The Central Weather Administration has issued rain warnings today.Extremely heavy rain or torrential rain (豪雨；暴雨) advisories (警示) are in effect for Kaohsiung, Pingtung and the Hengchun Peninsula.Heavy rain or extremely heavy rain advisories have been issued for the North Coast area, Taipei, New Taipei and Tainan.While a heavy rain advisory is in effect for Keelung, Yunlin both Chiayi city and county, mountainous area of Taitung, Penghu and Matsu.All of the rain warnings are currently in effect through early tomorrow morning.White House asks Congress for USD$87.6B in supplemental spending for IranWar, farm aid, and ebola responseThe White House has asked Congress for 87.6 billion US dollars in emergency spending, with the bulk of the money earmarked (指定用途) for the war in Iran.Democrats have dismissed (駁回；不予理會) the request, with Senate Minority Leader Chuck Schumer calling it an attempt to paper over the damage of what he called a reckless war.Connecticut Senator Chris Murphy said the package appeared designed not to pass.The request comes a day after both chambers of Congress voted to rebuke (譴責) US President Donald Trump over the conflict.Mitch Mccann reports from New York.Powerful earthquake rattles JapanA powerful earthquake has struck off Japan’s northern coast but there was no danger of a tsunami, the country’s meteorological agency said.The Japan Meteorological Agency says the quake had a preliminary magnitude (初步規模) of 6.9 and occurred off the eastern coast of Iwate at a depth of about 50 kilometers.The U.S. Geological Survey also reported a magnitude of 6.9.The rattling (搖晃；震動) occurred in the area where strong earthquakes have repeatedly been reported in recent months.The quake struck Japan’s northeastern region during rush hour this morning, and also mildly shook Tokyo.Some bullet trains and other local lines have been suspended for safety checks.Officials say nuclear power plants and facilities and a spent fuel reprocessing plant in Aomori, have not reported any abnormalities (異常) from Thursday's earthquake.
 
 標籤：漢聲廣播電臺、漢聲、電臺、國防部新聞、廣播、臺灣國軍媒體、臺灣、經典回放
+
 
 ---
 ### ICRT NEWS JUNE 24 2026

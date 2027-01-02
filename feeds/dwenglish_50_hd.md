@@ -1,10 +1,31 @@
+### Taiwan's vice president visits Austria amid China tensions
+
+*2027-01-02 10:51*
+
+Vice President Hsiao Bi-khim described the trip as "cultural diplomacy" after she returned to Taipei on Saturday. Beijing often reacts sharply to any meetings between Taiwanese leaders and foreign officials.
+
+標籤：News
+
+
+---
+### US, Israel launch new strikes on Iran as Tehran retaliates
+
+*2027-01-02 10:40*
+
+Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US. Iran has fired missiles at Israel and countries across the Gulf in retaliation. DW has more.
+
+標籤：News
+
+
+---
 ### Germany news: Industry expects surge in electric vehicle sales
 
 *2027-01-02 09:20*
 
-Germany's auto industry forecast a 31% rise in electric car registrations in 2027. Meanwhile, women hold a record share of executive board seats at Germany's biggest listed firms. DW has the latest.
+Germany's auto industry forecasts a 31% rise in electric car registrations in 2027. Meanwhile, after new US-Israeli strikes on Iran, Berlin has warned against further escalation. DW has the latest.
 
 標籤：News
+
 
 ---
 ### From asylum rules to citizenship: How Europe has changed for migrants
@@ -15,6 +36,7 @@ Across Europe, the rules on who is granted asylum, who is sent back and who can 
 
 標籤：World
 
+
 ---
 ### India news: Modi calls for de-escalation amid renewed Iran war
 
@@ -24,14 +46,6 @@ PM Narendra Modi called for restrain as a conflict in the Middle East could rais
 
 標籤：News
 
----
-### US, Israel launch new strikes on Iran
-
-*2027-01-01 23:52*
-
-Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US. Iran has fired missiles at Israel and countries across the Gulf in retaliation. DW has more.
-
-標籤：News
 
 ---
 ### US, Israel launch strikes on Iran, Trump and Israeli military say
@@ -42,6 +56,7 @@ Blasts have been reported in Iran's capital and second-largest city. The explosi
 
 標籤：News
 
+
 ---
 ### Severe storm washes out New Year celebrations across California
 
@@ -50,6 +65,7 @@ Blasts have been reported in Iran's capital and second-largest city. The explosi
 A powerful storm battered California, triggering flash floods, mudslides, power outages and heavy snowfall. The extreme weather has also forced the unprecedented postponement of the Rose Bowl Game and its annual parade.
 
 標籤：News
+
 
 ---
 ### Cuba marks revolution anniversary amid questions over US strikes
@@ -60,6 +76,7 @@ Cuban officials said a US-struck facility made drones for defense. A US intellig
 
 標籤：News
 
+
 ---
 ### Storm Eric disrupts New Year travel, cuts power across France
 
@@ -68,6 +85,7 @@ Cuban officials said a US-struck facility made drones for defense. A US intellig
 Forecasters have warned of strong winds, heavy rain and snow in France. Train services ⁠have been severely disrupted, and hundreds of thousands of households were left without electricity.
 
 標籤：News
+
 
 ---
 ### Murder of 9-year-old Roma girl shocks Hungary
@@ -78,6 +96,7 @@ The murder of a Roma girl in Hungary has brought back memories of a previous ser
 
 標籤：World
 
+
 ---
 ### UN peacekeepers begin withdrawal from Lebanon amid security tensions
 
@@ -86,6 +105,7 @@ The murder of a Roma girl in Hungary has brought back memories of a previous ser
 The United Nations peacekeeping force in Lebanon has begun its phased withdrawal after nearly five decades. Some operations will continue until the end of 2027 to prevent an abrupt security transition.
 
 標籤：News
+
 
 ---
 ### Pope Leo calls for peace and salvation in New Year's message
@@ -96,6 +116,7 @@ The first US pope said neither "the worship of power" nor accelerating technolog
 
 標籤：News
 
+
 ---
 ### Europe's crucial elections: What to expect in 2027
 
@@ -104,6 +125,7 @@ The first US pope said neither "the worship of power" nor accelerating technolog
 Several European countries are holding elections in 2027. Far-right parties could be the big winners. What will this mean for the EU?
 
 標籤：World
+
 
 ---
 ### Family killed as Israeli strikes on Gaza continue
@@ -114,6 +136,7 @@ Israeli strikes killed at least 14 people in Gaza, including seven from one fami
 
 標籤：News
 
+
 ---
 ### Can Japan break China's grip on rare earths?
 
@@ -122,6 +145,7 @@ Israeli strikes killed at least 14 people in Gaza, including seven from one fami
 With Beijing taking a hard line on Tokyo over territorial and security issues, Japan is taking steps to develop its own rare earths supply chain for domestic industry.
 
 標籤：World
+
 
 ---
 ### New Year's Eve: How the world ushered in 2027
@@ -132,6 +156,7 @@ From the Pacific islands to New York's Times Square, people around the world bid
 
 標籤：News
 
+
 ---
 ### Switzerland remembers Crans-Montana bar fire victims 1 year on
 
@@ -140,6 +165,7 @@ From the Pacific islands to New York's Times Square, people around the world bid
 The 2026 New Year's disaster at a bar in Crans-Montana, Switzerland, claimed the lives of 41 people, with many of those injured having years of treatment ahead of them.
 
 標籤：News
+
 
 ---
 ### US raises tariffs on Canadian vehicles, auto parts
@@ -150,6 +176,7 @@ Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, sa
 
 標籤：News
 
+
 ---
 ### Trump revives anti-communist Cold War law
 
@@ -158,6 +185,7 @@ Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, sa
 US President Trump's revival of a rarely used anti-communist law has raised concerns over potential curbs on US political dissent. What critics called an attack on free speech, he said is a national security issue.
 
 標籤：News
+
 
 ---
 ### Turkey: LGBTQ+ community under pressure expects worse in 2027
@@ -168,6 +196,7 @@ This year has been tough for Turkey's LGBTQ+ people. Activists fear the situatio
 
 標籤：World
 
+
 ---
 ### Germany's foreign policy bets on Ukraine and new alliances
 
@@ -176,6 +205,7 @@ This year has been tough for Turkey's LGBTQ+ people. Activists fear the situatio
 Despite a few glimmers of hope, the German government continues to face major foreign policy challenges. Meanwhile, Germans are growing weary of war and crises.
 
 標籤：Germany
+
 
 ---
 ### The world celebrates Beethoven's bicentennial
@@ -186,6 +216,7 @@ The bicentennial of Beethoven's passing will be marked by extraordinary concerts
 
 標籤：Culture
 
+
 ---
 ### Why the synthesizer is the 2027 Instrument of the Year
 
@@ -194,6 +225,7 @@ The bicentennial of Beethoven's passing will be marked by extraordinary concerts
 The synthesizer is a pop music mainstay that is being celebrated in Germany throughout 2027 for bringing people and cultures together. And anyone can play.
 
 標籤：Culture
+
 
 ---
 ### Germany's Bundeswehr races to rearm — but at what cost?
@@ -204,6 +236,7 @@ Germany's armed forces will have more money than ever in 2027. But the record bu
 
 標籤：Germany
 
+
 ---
 ### Ban on Czech beer? Government looks to restrict alcohol sales
 
@@ -212,6 +245,7 @@ Germany's armed forces will have more money than ever in 2027. But the record bu
 Drinking alcohol is part of everyday life in the Czech Republic. But given the thousands of annual alcohol-related deaths, the government wants to restrict nighttime alcohol sales. Not everyone in government agrees.
 
 標籤：World
+
 
 ---
 ### Less sugar at an early age reduces risk of cancer
@@ -222,6 +256,7 @@ It's worth reducing sugar intake during pregnancy and feeding your infant only s
 
 標籤：Science
 
+
 ---
 ### Germany 2027: A fateful year for Chancellor Merz?
 
@@ -230,6 +265,7 @@ It's worth reducing sugar intake during pregnancy and feeding your infant only s
 It's been a tough year for Chancellor Friedrich Merz. The far-right AfD has long overtaken his CDU and more elections await in 2027, as does renewed infighting in his coalition government with the SPD.
 
 標籤：Germany
+
 
 ---
 ### 'Germany sticks together,' says Merz in New Year's address
@@ -240,6 +276,7 @@ German Chancellor Friedrich Merz said the country should be proud of how its peo
 
 標籤：Germany
 
+
 ---
 ### How the quest for immortality gave us fireworks
 
@@ -248,6 +285,7 @@ German Chancellor Friedrich Merz said the country should be proud of how its peo
 Fireworks have celebrated peace, projected power and inspired awe. But the pyrotechnic mixture within emerged from an unlikely pursuit: the search for eternal life.
 
 標籤：Culture
+
 
 ---
 ### 9 anticipated cultural highlights of 2027
@@ -258,6 +296,7 @@ Fans of David Bowie and Beethoven already know that 2027 will be special. Here a
 
 標籤：Culture
 
+
 ---
 ### The battles of a female, hijab-wearing referee in Germany
 
@@ -266,6 +305,7 @@ Fans of David Bowie and Beethoven already know that 2027 will be special. Here a
 Miray-Selin Kutlu is one of only a few women who referee men's football matches in Bremen and the first to wear a hijab. She aims not only to inspire other young women but also one day make it to Germany's Bundesliga.
 
 標籤：Sports
+
 
 ---
 ### How has 20 years in the EU changed Bulgaria and Romania?
@@ -276,6 +316,7 @@ January 1 marks 20 years since Bulgaria and Romania joined the European Union, o
 
 標籤：World
 
+
 ---
 ### After sweeping victories, Serbia's Student List must now get to work
 
@@ -284,6 +325,7 @@ January 1 marks 20 years since Bulgaria and Romania joined the European Union, o
 Chemistry professor Radomir Saicic won a decisive victory in Serbia's presidential election. Now, the student-led protest movement faces its first real test: governing.
 
 標籤：World
+
 
 ---
 ### More than just doner: 65 years of Turkish cuisine in Germany
@@ -294,6 +336,7 @@ Turkish immigrants have enriched Germany’s food culture far beyond the doner k
 
 標籤：World
 
+
 ---
 ### 5 global economic risks in 2027
 
@@ -302,6 +345,7 @@ Turkish immigrants have enriched Germany’s food culture far beyond the doner k
 Major cracks in energy, trade, inflation, AI and government debt were exposed in 2026. Will the new year bring the turnaround the world needs, or will something finally give?
 
 標籤：Business
+
 
 ---
 ### Germany news: Several still missing after Leverkusen building collapse
@@ -312,6 +356,7 @@ Rescuers are searching for several missing after an an apartment building in Lev
 
 標籤：News
 
+
 ---
 ### Why Cuba's economy is collapsing
 
@@ -320,6 +365,7 @@ Rescuers are searching for several missing after an an apartment building in Lev
 Donald Trump's airstrikes on Cuba have drawn international condemnation and threaten to deepen an economic and humanitarian crisis already worsened by US sanctions and fuel shortages.
 
 標籤：Business
+
 
 ---
 ### Women finally compete at Four Hills ski jumping tournament
@@ -330,6 +376,7 @@ Donald Trump's airstrikes on Cuba have drawn international condemnation and thre
 
 標籤：Sports
 
+
 ---
 ### Beau Greaves: History-making darts player breaks through on big stage
 
@@ -338,6 +385,7 @@ Donald Trump's airstrikes on Cuba have drawn international condemnation and thre
 Beau Greaves is making headlines at the 2027 World Darts Championship, progressing further than any woman has before. Where has the 22-year-old superstar come from?
 
 標籤：Sports
+
 
 ---
 ### Mukbang: The psychology of watching strangers eat
@@ -348,6 +396,7 @@ From companionship and sensory satisfaction to sexual arousal, DW looks at the s
 
 標籤：Science
 
+
 ---
 ### Serbia's student movement declares victory in presidential election
 
@@ -356,6 +405,7 @@ From companionship and sensory satisfaction to sexual arousal, DW looks at the s
 Chemistry professor Radomir Saicic was the favorite to claim the post in a three-way race between him, ex-PM Ivica Dacic and businessman Bogoljub Karic.
 
 標籤：News
+
 
 ---
 ### Ukraine: Zelenskyy warns of large Russian strikes before New Year
@@ -366,6 +416,7 @@ The Ukrainian president warned that "massive" Russian strikes are possible befor
 
 標籤：News
 
+
 ---
 ### Russians snap up new homes built on Ukraine 'graveyard'
 
@@ -374,6 +425,7 @@ The Ukrainian president warned that "massive" Russian strikes are possible befor
 Russia is constructing high-rises in the occupied Ukrainian city of Mariupol on the sites of buildings destroyed in the invasion. Who's buying these properties? And what happened to the Ukrainians who used to lived here?
 
 標籤：World
+
 
 ---
 ### How Europe's far-right parties compare to Germany's hardline AfD
@@ -384,6 +436,7 @@ Far-right parties are gaining ground across Europe, with some already in governm
 
 標籤：World
 
+
 ---
 ### Falling birth rates: Russia's controversial anti-abortion drive
 
@@ -392,6 +445,7 @@ Far-right parties are gaining ground across Europe, with some already in governm
 Russia's birthrate is the lowest it's been in two centuries. The state is investing millions of rubles into anti-abortion projects. Who's behind them?
 
 標籤：World
+
 
 ---
 ### Georgia's surrogacy industry is booming but at what cost?
@@ -402,6 +456,7 @@ Georgia became a hub for surrogate pregnancies after Russia's full-scale invasio
 
 標籤：World
 
+
 ---
 ### Why the AfD wants to unravel the COVID debate again
 
@@ -410,6 +465,7 @@ Georgia became a hub for surrogate pregnancies after Russia's full-scale invasio
 The new far-right government in Saxony-Anhalt is planning yet another COVID inquiry — and wants to name names. The government's handling of the pandemic remains a troublesome political issue in Germany.
 
 標籤：Germany
+
 
 ---
 ### Steinmeier: German democracy 'stronger than some believe'
@@ -420,6 +476,7 @@ In his final Christmas address as German president, Frank-Walter Steinmeier expr
 
 標籤：TOP STORIES
 
+
 ---
 ### AfD remigration plans in Saxony-Anhalt: How far can they go?
 
@@ -429,6 +486,7 @@ In the German state of Saxony-Anhalt, the new far-right AfD government plans to 
 
 標籤：Germany
 
+
 ---
 ### German cities turn to controversial tax to bolster budgets
 
@@ -437,12 +495,3 @@ In the German state of Saxony-Anhalt, the new far-right AfD government plans to 
 Many German state governments have large budget deficits, and they are raising taxes to offset the financial blow. One levy is particularly controversial.
 
 標籤：Business
-
----
-### Could Russia-Ukraine Christmas truce lead to a longer ceasefire?
-
-*2026-12-23 13:17*
-
-A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.
-
-標籤：World

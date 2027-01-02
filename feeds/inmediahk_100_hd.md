@@ -136,6 +136,7 @@
 
 本文原刊於 Ｇ點電視 ，經作者授權轉載。文章內容僅代表作者個人觀點，不代表本網立場。
 
+
 ---
 ### 西班牙網球女將布沙獲批「優才」 成為香港居民
 
@@ -158,6 +159,7 @@
 香港入境事務處 Hong Kong Immigration Department（@hongkongimmigrationdept）分享的貼文
 
 入境處Insatgram
+
 
 ---
 ### 【北都收地】古董巴士車場被逼搬遷 團體自行覓地重置 堅持在地保育
@@ -252,6 +254,7 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55733033799_f45ff95e3f_z.jpg&q=75"></div>
 
+
 ---
 ### 【台灣核電公投（下）】地震與海嘯來襲時，核電廠能保持安全嗎？
 
@@ -275,9 +278,9 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 
 斷層 是指岩層斷裂、錯動的地方，也是地震釋放能量的主要地方。大地震時，位於「斷層」上的建築物尤其危險，可發生大廈傾倒、橋樑斷裂的情況。政府至今公布了36條「活動斷層」（即十萬年內曾活動的斷層，未來很可能再次活動）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720753880_4a9103bc1a_z.jpg&q=75"></div><p align="center"><em>圖：台灣活動斷層分布圖；28是距離核三廠1公里的恆春斷層（來源：經濟部地質調查及礦業管理中心）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720753880_4a9103bc1a_z.jpg&q=75"></div><p align="center"><em>2</em></p>
 
-<p align="center"><em>2</em></p>
+<p align="center"><em>圖：台灣活動斷層分布圖；28是距離核三廠1公里的恆春斷層（來源：經濟部地質調查及礦業管理中心）</em></p>
 
 斷層何時會錯動？大地震何時會發生？其實目前難有精確預測，因造成地震的板塊運動在地底，無法一眼望穿。地質學家只能 預估20年至50年內 斷層發震的機率和規模。因此，核電廠的選址非常重要。
 
@@ -285,17 +288,17 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 
 葉宗洸指，核電廠不應建在活動斷層的正上方。目前來說，台灣沒有核電廠興建在政府公告的活動斷層正上方。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720546609_82868fe340_z.jpg&q=75"></div><p align="center"><em>圖：葉宗洸在清華大學原子科學院</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720546609_82868fe340_z.jpg&q=75"></div><p align="center"><em>3</em></p>
 
-<p align="center"><em>3</em></p>
+<p align="center"><em>圖：葉宗洸在清華大學原子科學院</em></p>
 
 不過，台灣海洋大學研究員、地球科學博士王守誠指出，核電廠下方有「未排除活動性的斷層」，比如核二廠下方有「唭哩岸斷層」。他指，有些近期發現的斷層過往研究很少，因此還沒有排除活動性。
 
 核四下方的「S斷層」是否具活動性，過去也曾引發爭論， 當時專家指需更多資料才能判斷 ，因核四沒有續建，調查也沒繼續。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720342651_ef8e78ef4d_z.jpg&q=75"></div><p align="center"><em>圖：王守誠在今年11月的公投意見發表會，代表反核方（受訪者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720342651_ef8e78ef4d_z.jpg&q=75"></div><p align="center"><em>4</em></p>
 
-<p align="center"><em>4</em></p>
+<p align="center"><em>圖：王守誠在今年11月的公投意見發表會，代表反核方（受訪者提供）</em></p>
 
 至於核三， 監察院2025年的報告指出 ，核三距離「恆春斷層」（政府公告的活動斷層）700米。王守誠指這個距離太近。另外， 前屏東縣環保局長魯台營曾質疑 ，核三下方可能有另一條斷層穿過。
 
@@ -309,9 +312,9 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 
 國際原子能機構關於福島核災的報告指出 ，災害原因有文化與組織因素。在核災前，日本的核電廠被假定是安全的，東京電力對核電廠過於自信，監管機關也傾向不挑戰核電廠的安全性。此外，監管機關只能在特定日子巡查，權力不足。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720753840_1f28c6e4c8_z.jpg&q=75"></div><p align="center"><em>圖：2013年，國際原子能機構專家在福島第一核電廠（來源： Greg Webb, IAEA ）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720753840_1f28c6e4c8_z.jpg&q=75"></div><p align="center"><em>5</em></p>
 
-<p align="center"><em>5</em></p>
+<p align="center"><em>圖：2013年，國際原子能機構專家在福島第一核電廠（來源： Greg Webb, IAEA ）</em></p>
 
 在台灣，核安會的網站 指出 ，預估核二遇到的海嘯最高10.3米、核三最高12.5米，廠址最低處的海拔已超過此高度，說明核電廠是安全的。
 
@@ -321,9 +324,9 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 
 甘崇緯則指，日本在311之前，也不認為會發生核災，「再多的防護都有可能百密一疏，更何況這些防護都還包含了人為因素的存在」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720546584_d6867370cb_z.jpg&q=75"></div><p align="center"><em>圖：甘崇緯在台灣綠黨辦公室</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720546584_d6867370cb_z.jpg&q=75"></div><p align="center"><em>6</em></p>
 
-<p align="center"><em>6</em></p>
+<p align="center"><em>圖：甘崇緯在台灣綠黨辦公室</em></p>
 
 核廢料放哪裏？
 
@@ -347,9 +350,9 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 
 高放需要數萬年後，輻射強度才會降至自然背景值。台灣的高放現時貯存在核電廠及乾式貯存設施（可存放40年）。台電在規劃最終處置場，用「 深層地質處置 」的方式，將高放埋在300米至1000米的穩定地層中，預計2055年才能完工啟用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55719375667_0c7e605e41_z.jpg&q=75"></div><p align="center"><em>圖：高放射性廢棄物（用過的核燃料棒）最終處置示意圖（來源： 核安會 ）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55719375667_0c7e605e41_z.jpg&q=75"></div><p align="center"><em>8</em></p>
 
-<p align="center"><em>8</em></p>
+<p align="center"><em>圖：高放射性廢棄物（用過的核燃料棒）最終處置示意圖（來源： 核安會 ）</em></p>
 
 王守誠指，高放是「留給下一代的負資產」，不應再繼續增加。
 
@@ -367,9 +370,9 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 
 有研究指出 ，台灣的深層地熱能發電容量超過33 GW，相當於台灣現時整體容量約46%。不過，現時地熱能佔台灣發電比例很少，政府2030年的地熱發電容量目標僅 200 MW （即台灣整體容量的0.3%）。過往地熱開發以淺層地熱為主，深層地熱還未達商業規模。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720342636_eef211cb23_z.jpg&q=75"></div><p align="center"><em>圖：台灣的仁澤地熱發電廠，屬於淺層地熱電廠（來源：宜蘭縣政府， 維基共享資源 ）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720342636_eef211cb23_z.jpg&q=75"></div><p align="center"><em>9</em></p>
 
-<p align="center"><em>9</em></p>
+<p align="center"><em>圖：台灣的仁澤地熱發電廠，屬於淺層地熱電廠（來源：宜蘭縣政府， 維基共享資源 ）</em></p>
 
 王守誠除了是大學研究員，也是台灣地熱資源發展協會的常務理事。他指現時發展深層地熱的主要瓶頸在於難以取得前期資金，因為「鑽井不可能每一次都成功」。他指如果鑽10口井的話，成功率超過70%，但問題是前期失敗的話，風險被放大，令投資人卻步。
 
@@ -386,6 +389,7 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 【註】在福島核災，約2300人因撤離造成的生理和心理壓力死亡，約九成人是66歲以上的長者。不過，確認因輻射而死亡的人只有1名工人。聯合國原子輻射影響科學委員會（UNSCEAR）指，當地民眾吸收的輻射劑量普遍低，未來不大機會能看到輻射引致的健康影響。有學者因而提出疏散範圍太廣，撤離本身比輻射造成更多傷亡。不過，沒有撤離的後果難以預計，未來發生核災很可能仍需撤離。（ 更多資料 ）
 
 記者、攝影：梁錫嵐
+
 
 ---
 ### 【台灣核電公投（上）】為何有人支持核能？核電較便宜嗎？
@@ -418,9 +422,9 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 
 台灣政府的經濟部今年3月表示 ，台灣的天然氣安全存量為至少11天（即一直確保存量可供應台灣使用11天以上），預計2027年提高至14天，而煤炭安全存量為至少30天。相較之下， 葉宗洸指核燃料的安全存量可達1.5年至3年 ， 核能安全委員會指核燃料棒的更換週期為3年至5年 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720342716_302ab1fc3f_h.jpg&q=75"></div><p align="center"><em>圖：台電北部展示館的核電廠反應爐模型，下方為核燃料棒</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720342716_302ab1fc3f_h.jpg&q=75"></div><p align="center"><em>2</em></p>
 
-<p align="center"><em>2</em></p>
+<p align="center"><em>圖：台電北部展示館的核電廠反應爐模型，下方為核燃料棒</em></p>
 
 中華經濟研究院綠色經濟研究中心副研究員陳中舜在今年的公投意見發表會擔任正方代表，他向《獨煤》指，「減碳」是他支持核能的最重要原因。民間團體「氣候先鋒者聯盟」成員江肇元和楊家法也因環境問題而擁核，指核能除了減碳，也可減少火力發電（包括燃煤和燃氣發電）造成的空氣污染。
 
@@ -432,9 +436,9 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 
 楊家法指，火力發電造成的健康危害和死亡人數是各項能源中最高的。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720753975_0142b36177_z.jpg&q=75"></div><p align="center"><em>圖：楊家法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720753975_0142b36177_z.jpg&q=75"></div><p align="center"><em>3</em></p>
 
-<p align="center"><em>3</em></p>
+<p align="center"><em>圖：楊家法</em></p>
 
 根據 Our World in Data 的數據 ，車諾比核災和福島核災的死亡人數合計近三千人，而火力發電每年造成的死亡人數以百萬計（因空氣污染和事故）。不過，核災亦造成巨大社會影響，比如福島核災令16萬人需撤離（專題下篇會再討論）。
 
@@ -450,17 +454,17 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 
 陳中舜指出，再生能源有間歇性問題，儲能無法完全解決。他指現時主要的商用電池儲能最多儲電4小時，再多則不符合經濟效益。他曾為電力公司計算一個風電場的儲能成本，存一度電的電池需要300美金，必須在一天之內儲電、放電，明天再儲電，才能有效率地運用電池，否則會賠錢。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720342721_6708001bb7_z.jpg&q=75"></div><p align="center"><em>圖：陳中舜</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720342721_6708001bb7_z.jpg&q=75"></div><p align="center"><em>5</em></p>
 
-<p align="center"><em>5</em></p>
+<p align="center"><em>圖：陳中舜</em></p>
 
 陳中舜指，半導體和AI產業需要穩定、低碳的電力。楊家法指，台積電是「吃電怪獸」， 佔台灣用電量超過一成 ，未來台積電和科技大廠的用電量會繼續擴張。經濟部預估，未來十年台灣用電年均成長率將達2.5%，是過去十年的兩倍。
 
 和碩聯合科技董事長童子賢曾表示 ，全球將開徵碳稅，每一度不排碳的電都很重要，主張用核電。 輝達執行長黃仁勳在2025年宣布在台北設海外總部新址 ，並計劃與台灣政府及多家企業合作打造一座AI超級電腦，指超級電腦的最大限制「就是能源供應」，台灣需要核能與再生能源在內的所有能源。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55719375752_2e90e56312_z.jpg&q=75"></div><p align="center"><em>圖：一天的用電曲線示意圖，顯示再生能源的間歇性。圖片亦顯示，冬季因東北季風，風力發電量佔比能超過一成以上（來源： 台灣經濟部能源署 ）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55719375752_2e90e56312_z.jpg&q=75"></div><p align="center"><em>6</em></p>
 
-<p align="center"><em>6</em></p>
+<p align="center"><em>圖：一天的用電曲線示意圖，顯示再生能源的間歇性。圖片亦顯示，冬季因東北季風，風力發電量佔比能超過一成以上（來源： 台灣經濟部能源署 ）</em></p>
 
 核電成本較低？
 
@@ -490,9 +494,9 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 
 葉宗洸認為，核二與核三的停機時間不長，兩年內應可重啟，不過在取得新燃料上可能需時更長，全球核電復甦可能影響交貨時間。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720753950_1aa81b4569_z.jpg&q=75"></div><p align="center"><em>圖：葉宗洸</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720753950_1aa81b4569_z.jpg&q=75"></div><p align="center"><em>8</em></p>
 
-<p align="center"><em>8</em></p>
+<p align="center"><em>圖：葉宗洸</em></p>
 
 新建核電廠方面， 葉宗洸傾向支持興建較安全的AP1000反應爐 。
 
@@ -509,6 +513,7 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 專題下篇探討核能安全與核廢料的問題，以及替代性能源的選項。
 
 記者、攝影：梁錫嵐
+
 
 ---
 ### 西九至大角咀海濱行人道開放 市民：部分路段狹窄、沙塵滾滾
@@ -547,9 +552,9 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 
 陳氏夫婦同樣在早上從電台得知新通道開放，由K11 MUSEA步行前來。陳先生提及有市民接受訪問電台形容「沙塵滾滾」，笑言「事實上都係，佢真係冇講大話，係好嘈沙塵滾滾，實際上唔係咁好行」，認為公路一則應該加高圍欄，「安全諗住，分分鐘啲石仔飛過嚟」，不過整體體驗尚算良好。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55732052140_d7f92c138c_c.jpg&q=75"></div><p align="center"><em>陳先生及陳太</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55732052140_d7f92c138c_c.jpg&q=75"></div><p align="center"><em>陳氏夫婦</em></p>
 
-<p align="center"><em>陳氏夫婦</em></p>
+<p align="center"><em>陳先生及陳太</em></p>
 
 居住大角咀的王先生，恆常每周往來西九文化區3次，今日手推單車試行新通道。他直言「兩邊都係廢氣，一邊係卸貨區嘛，沙塵滾滾，又細又窄呢，去到奧海城嗰度又要行返出嚟，即係好唔連貫。」
 
@@ -570,6 +575,7 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55731794493_ef836b8841_c.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55731874539_20bf2f4c30_c.jpg&q=75"></div>
+
 
 ---
 ### 前註冊局主席伍銳明批修訂「扭曲、抹煞社會工作特色」降格成服務提供者
@@ -613,6 +619,7 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 他又指，「社工相信任何社會都應為其公民謀取最大的福祉」被刪除，失去為市民發聲的「重要依據」，卻新增「守法」條文，是大方向的改變：「一增一刪之間，成個焦點幾大嘅轉變，唔單止係一啲個別字眼改變、條文增減咁簡單。」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55731500888_43af0baabb_b.jpg&q=75"></div>
+
 
 ---
 ### 2017年民選成員曾擬修訂社工守則 歷時四年、諮詢多月 前主席、工作組憶昔日「逐字傾」
@@ -713,6 +720,7 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55731560134_ba06c24d79_b.jpg&q=75"></div>
 
+
 ---
 ### 除夕維港兩岸分階段封路 警方呼籲市民盡量使用公共交通工具
 
@@ -765,6 +773,7 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 在提問環節，記者關注跨境違法白牌車問題，當局會否加強執法。西九龍總區交通部執行及管制組署理警司鄭俊傑表示，警方一直進行各項行動打擊及管制，提醒所有司機、車主及所有相關白牌車人士，非法載客取酬不是輕微違法行為，絕不能心存僥倖及以身試法，違法者不但需要承擔刑事法律責任，隨時更會遭到監禁、取消駕駛資格，涉事車輛更可能會被吊銷牌照及扣押。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55731699190_bf6d6c317b_b.jpg&q=75"></div>
+
 
 ---
 ### 訪已亡港裔烏軍人Pin的好友：「他是個有正義感的癲佬」
@@ -847,6 +856,7 @@ Pin和阿水的死訊傳出後，引起港人關注與哀悼。但同一時間�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55694552236_904a664e2a_b.jpg&q=75"></div>
 
+
 ---
 ### 【初選47人案】終院明年4.7將辯4項法律議題 惟證據衡量「嚴重不公」投訴全遭駁回
 
@@ -925,6 +935,7 @@ Pin和阿水的死訊傳出後，引起港人關注與哀悼。但同一時間�
 陳志全和鄒家成另外就判刑提出上訴，不過3名終院法官表示，終院不是量刑法庭，除非出現「極罕見和極特別情況」，否則一般不會干預下級法院的量刑，而兩人的申請都不足以達至該門檻。
 
 案件編號：FAMC13-20、21/2026
+
 
 ---
 ### 香港地區小型工程的效率：由利東邨道一條樓梯說起
@@ -1011,6 +1022,7 @@ Pin和阿水的死訊傳出後，引起港人關注與哀悼。但同一時間�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55725806210_816edcf387_h.jpg&q=75"></div><p align="center"><em>利東邨道的樓梯3</em></p>
 
+
 ---
 ### 膳心小館被控無牌食物製造廠等兩罪成 負責人明言提上訴
 
@@ -1063,6 +1075,7 @@ Pin和阿水的死訊傳出後，引起港人關注與哀悼。但同一時間�
 張羅顧問行早前（12月14日）承認標籤不符規定及未按要求提供紀錄兩項控罪，被判罰款8,000元，以及892元「買辦費」。
 
 案件編號 : KCS3305-6/2025
+
 
 ---
 ### 社總調查指業界近九成反對修訂 批註冊局沖淡社工挑戰制度不公使命
@@ -1120,6 +1133,7 @@ Pin和阿水的死訊傳出後，引起港人關注與哀悼。但同一時間�
 張志偉批評諮詢「非常欠誠意」，要求註冊局延長諮詢期至最少3個月，並舉辦公聽會，令公眾、社工及服務使用者表達意見。他又關注局方如何處理諮詢意見，要求公開收集到的數據，並交代諮詢結果如何影響守則修訂，例如會否因同工反對而擱置修訂。
 
 此外，社總在剛過去的周日（20日）自行舉辦諮詢會，有50多名社工出席。社總曾發信邀請主席許宗盛、副主席兼社福界議員陳文宜、民選成員方富輝、張達明，及專業操守委員會主席黃萬成出席，惟各人均拒絕參與。社總對此表示極度遺憾，認為各種跡象顯示「註冊局上下一致拒絕雙向溝通，令人懷疑旨在匆匆走過所謂諮詢程序」。
+
 
 ---
 ### 明愛夥本地創科團隊推廣東話AI熱線 為情困青年提供支援

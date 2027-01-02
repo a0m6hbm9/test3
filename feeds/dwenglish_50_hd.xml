@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2027-01-02T09:20:00+00:00</updated>
+  <updated>2027-01-02T10:51:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -11,13 +11,35 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
   <entry>
+    <id>https://www.dw.com/en/taiwan-s-vice-president-visits-austria-amid-china-tensions/a-80334913?maca=en-rss-en-all-1573-rdf</id>
+    <title>Taiwan's vice president visits Austria amid China tensions</title>
+    <updated>2027-01-02T10:51:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Vice President Hsiao Bi-khim described the trip as "cultural diplomacy" after she returned to Taipei on Saturday. Beijing often reacts sharply to any meetings between Taiwanese leaders and foreign officials.
+</p>]]></content>
+    <link href="https://www.dw.com/en/taiwan-s-vice-president-visits-austria-amid-china-tensions/a-80334913?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Vice President Hsiao Bi-khim described the trip as "cultural diplomacy" after she returned to Taipei on Saturday. Beijing often reacts sharply to any meetings between Taiwanese leaders and foreign officials.</summary>
+    <category term="News"/>
+    <published>2027-01-02T10:51:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/us-israel-launch-new-strikes-on-iran-as-tehran-retaliates/live-80333504?maca=en-rss-en-all-1573-rdf</id>
+    <title>US, Israel launch new strikes on Iran as Tehran retaliates</title>
+    <updated>2027-01-02T10:40:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US. Iran has fired missiles at Israel and countries across the Gulf in retaliation. DW has more.
+</p>]]></content>
+    <link href="https://www.dw.com/en/us-israel-launch-new-strikes-on-iran-as-tehran-retaliates/live-80333504?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US. Iran has fired missiles at Israel and countries across the Gulf in retaliation. DW has more.</summary>
+    <category term="News"/>
+    <published>2027-01-02T10:40:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.dw.com/en/germany-news-industry-expects-surge-in-electric-vehicle-sales/live-80334754?maca=en-rss-en-all-1573-rdf</id>
     <title>Germany news: Industry expects surge in electric vehicle sales</title>
     <updated>2027-01-02T09:20:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Germany's auto industry forecast a 31% rise in electric car registrations in 2027. Meanwhile, women hold a record share of executive board seats at Germany's biggest listed firms. DW has the latest.
+    <content type="html"><![CDATA[<p>Germany's auto industry forecasts a 31% rise in electric car registrations in 2027. Meanwhile, after new US-Israeli strikes on Iran, Berlin has warned against further escalation. DW has the latest.
 </p>]]></content>
     <link href="https://www.dw.com/en/germany-news-industry-expects-surge-in-electric-vehicle-sales/live-80334754?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Germany's auto industry forecast a 31% rise in electric car registrations in 2027. Meanwhile, women hold a record share of executive board seats at Germany's biggest listed firms. DW has the latest.</summary>
+    <summary>Germany's auto industry forecasts a 31% rise in electric car registrations in 2027. Meanwhile, after new US-Israeli strikes on Iran, Berlin has warned against further escalation. DW has the latest.</summary>
     <category term="News"/>
     <published>2027-01-02T09:20:00+00:00</published>
   </entry>
@@ -42,17 +64,6 @@
     <summary>PM Narendra Modi called for restrain as a conflict in the Middle East could raise energy costs, threaten millions of migrant workers and hit key export industries in one of the world's largest economies. DW has more.</summary>
     <category term="News"/>
     <published>2027-01-02T08:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=en-rss-en-all-1573-rdf</id>
-    <title>US, Israel launch new strikes on Iran</title>
-    <updated>2027-01-01T23:52:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US. Iran has fired missiles at Israel and countries across the Gulf in retaliation. DW has more.
-</p>]]></content>
-    <link href="https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US. Iran has fired missiles at Israel and countries across the Gulf in retaliation. DW has more.</summary>
-    <category term="News"/>
-    <published>2027-01-01T23:52:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-military-say/a-80333203?maca=en-rss-en-all-1573-rdf</id>
@@ -548,16 +559,5 @@
     <summary>Many German state governments have large budget deficits, and they are raising taxes to offset the financial blow. One levy is particularly controversial.</summary>
     <category term="Business"/>
     <published>2026-12-23T13:33:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-rdf</id>
-    <title>Could Russia-Ukraine Christmas truce lead to a longer ceasefire?</title>
-    <updated>2026-12-23T13:17:00+00:00</updated>
-    <content type="html"><![CDATA[<p>A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.
-</p>]]></content>
-    <link href="https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-rdf"/>
-    <summary>A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.</summary>
-    <category term="World"/>
-    <published>2026-12-23T13:17:00+00:00</published>
   </entry>
 </feed>

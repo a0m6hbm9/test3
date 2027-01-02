@@ -36,6 +36,7 @@
 
 標籤：''
 
+
 ---
 ### 奠边省迎接2027年来自胡志明市的首个航班
 
@@ -49,7 +50,7 @@
 
 在迎接机组人员及首批来自南方的游客时，奠边省人民委员会副主席阮明富向机组人员和旅客致以美好祝福，祝愿旅客在奠边拥有有趣而难忘的体验，深入了解当地的风土人情。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCPpMxECLBJoLCmDb8W6QkvuNc7lckrNB5WAByLbkOu1T%2F2-6457.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCPpMxECLBJoLCmDb8W6QkvuNc7lckrNB5WAByLbkOu1T/2-6457.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 奠边省人民委员会副主席阮明富欢迎首批从胡志明市飞抵奠边的旅客。（黎兰 摄）
 
@@ -59,7 +60,7 @@
 
 此外，奠边还为游客准备了诸多富有意义的探索之旅，包括：探访奠边府战场国家级特别遗迹群，重温历史；在奠边府胜利博物馆观赏全景画；征服祖国最西端的阿帕柴（A Pa Chải）旗台；体验传奇的法丁（Pha Đin）山口、如诗如画的巴空湖，探索朵佐（Tủa Chùa）的原始风光；欣赏人类非物质文化遗产代表作泰族摆手舞（Xòe Thái），以及感受各民族传统节日和特色美食的魅力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCPpMxECLBJoLCmDb8W6QkvtJl4bB_yy7kGmbqB5YEYob%2F3-9823.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCPpMxECLBJoLCmDb8W6QkvtJl4bB_yy7kGmbqB5YEYob/3-9823.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 奠边省人民委员会主席黎文良与副主席阮明富向首批从胡志明市前来奠边“踏春”的旅客赠送纪念品。（黎兰 摄）
 
@@ -68,6 +69,7 @@
 奠边航空港向5名旅客赠送了5份印有奠边航空港标志的飞机造型陶瓷纪念品。（完）
 
 標籤：奠边、奠边航空港、机组人员、国内经济舱、胡志明市、'奠边、胡志明市'
+
 
 ---
 ### 军乐与军犬表演在美亭国家体育场精彩亮相【组图】
@@ -120,6 +122,7 @@
 
 標籤：美亭国家体育场、武器装备、军犬、军乐队、乐队奏、'美亭国家体育场、乐队奏'
 
+
 ---
 ### 让占族文化遗产走向全国、走出世界
 
@@ -137,7 +140,7 @@
 
 美山的遗产保护工作不仅关乎修复已成断壁残垣的古塔，更是一场向当代及子孙后代传承知识、技艺与责任的接力。因为只有当当地民众成为守护遗产的主体，这些历经千年沧桑的古建筑才能焕发出持久的生命力并熠熠生辉。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCPpMxECLBJoLCmDb8W6QkvtH22K7lSg5jE--C9RsX9VOOBfkJYYdUrzDkGShMZwKoHH2k6MEVYWXARBCCDGc6DZdKDwr4PObAZXubgNWTIzxgr5y-eVLkBoXZyv5WLceNvH5XmYek5OMhgBlNiNy65E%2Fvnanet-potal-da-nang-chiem-nguong-hai-bao-vat-quoc-gia-tai-di-san-van-hoa-the-gioi-my-son.jpg.avif&q=75"></div><p align="center"><em>岘港市美山世界文化遗产区内的美山A10祭台国宝。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCPpMxECLBJoLCmDb8W6QkvtH22K7lSg5jE--C9RsX9VOOBfkJYYdUrzDkGShMZwKoHH2k6MEVYWXARBCCDGc6DZdKDwr4PObAZXubgNWTIzxgr5y-eVLkBoXZyv5WLceNvH5XmYek5OMhgBlNiNy65E/vnanet-potal-da-nang-chiem-nguong-hai-bao-vat-quoc-gia-tai-di-san-van-hoa-the-gioi-my-son.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>岘港市美山世界文化遗产区内的美山A10祭台国宝。（图片来源：越通社）</em></p>
 
 除世界文化遗产美山圣地外，岘港市的占族文化遗产空间还绵延分布着建于公元10世纪初的姜美塔群、建于公元12世纪初的栴坛塔群、建于公元11世纪的凭安塔、建于公元9世纪的国家级特别遗迹同阳佛院以及茶桥古都。此外，还有禁蜜、风丽考古遗址以及众多仍深埋地下的占塔废墟，有待今后进一步研究并阐明其价值。
 
@@ -154,6 +157,7 @@
 岘港市正拥有诸多优势，以充分发挥其在全国乃至国际层面研究、保护与推介占族文化中心的作用。这不仅关乎守护一份历史遗产，更是该市确立自身文化标识、彰显城市格局以及为人类文明进程贡献力量的生动体现。（完）
 
 標籤：占族文化、文化遗产、占族、'占族文化、'
+
 
 ---
 ### 越南科技部发行2027 丁未年贺年专用邮票【组图】
@@ -175,6 +179,7 @@
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCPpMxECLBJoLCmDb8W6Qkvtz1gNzc2oIsQj5u5wWqxkyliaRvxeb4U3-pvEVcqUGOif6gkNFrwMQ2nFOuM-Bz7o/vnanet-08-bo-tem-tet-dinh-mui.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>由画家阮光荣以当代民间风格设计的2027《丁未年》生肖特种邮票。</em></p>
 
 標籤：越南科学与技术部、发行、画家阮光荣、2027《丁未年》生肖特种邮票、'越南科学与技术部、2027《丁未年》生肖特种邮票'
+
 
 ---
 ### 越南在2027冲刺之年凝聚力量
@@ -209,11 +214,11 @@
 
 党应依靠人民来建设、整顿党。通过实践，人民帮助党检验主张和政策，监督执行情况，并评价干部和党员。当人民看到干部信守承诺、及时纠正工作中的错误，看到党员全心全意为人民服务时，才会对党产生信任。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrBwYoXt90VyVm-9LcEjJ0D3Nx1JC6nCEOR3Wq9XUvyhOHkO3i02eaoDnB-9VyY4dbg%2Fgiao-duc-viet-nam.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrBwYoXt90VyVm-9LcEjJ0D3Nx1JC6nCEOR3Wq9XUvyhOHkO3i02eaoDnB-9VyY4dbg/giao-duc-viet-nam.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 1945年：平民识字班——那些识字班在国家刚取得独立的日子里点燃了求学的渴望。（资料图片：越通社）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrIxRnDtKAz4Y9sDnnkT5gDTYAgZY2o7VJj7ze5pGxaoOJhVH19mcWzA7rUO0KKLLcOur2WOOcBRmKyi8xFFcLbFF0HnNMJG51af-WNxzloKCvikmucOe7IYsHMNcfRSWbSf6gkNFrwMQ2nFOuM-Bz7o%2Fvna-potal-khai-giang-va-khanh-thanh-truong-noi-tru-lien-cap-pa-tan-tinh-lai-chau.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrIxRnDtKAz4Y9sDnnkT5gDTYAgZY2o7VJj7ze5pGxaoOJhVH19mcWzA7rUO0KKLLcOur2WOOcBRmKyi8xFFcLbFF0HnNMJG51af-WNxzloKCvikmucOe7IYsHMNcfRSWbSf6gkNFrwMQ2nFOuM-Bz7o/vna-potal-khai-giang-va-khanh-thanh-truong-noi-tru-lien-cap-pa-tan-tinh-lai-chau.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 今日：扩大学习机会——今天的课堂继续为全国各地孩子们把握知识带来更多机会。莱州省巴秦跨级寄宿学校开学暨落成典礼。（图片来源：越通社）
 
@@ -221,7 +226,7 @@
 
 行政单位重组和实施两级地方政府，体现了我党的自我革新决心，也为重新构建国家发展空间开辟了机遇。行政区划界定了政府的管理范围，但绝不能成为发展思维的局限。随着南北交通干线与东西交通线路实现互联互通，各生产中心的货物将能够更加便捷地运抵海港和边境口岸，进而进入新的市场。每个地方必须在地区和国家的整体发展中看到自身的发展机遇。规划、生产、投资和市场扩张方面的联系有助于各地发挥各自的优势，共同解决超出其行政划区的问题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrDGy0wKxnVQ15bKDu1mHzLG8EiEdoVjoUVdNQu-TVjZ0%2F001.png.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrDGy0wKxnVQ15bKDu1mHzLG8EiEdoVjoUVdNQu-TVjZ0/001.png.avif?w=1200&ssl=1&quality=75"></div>
 
 同登-茶岭高速公路为东北地区拓展了更加广阔的发展空间，促进各地之间的联系，并将居民的产品推向更大的市场。 （辉武 摄）
 
@@ -239,7 +244,7 @@
 
 企业需要与研究院和高等院校合作，共同解决市场提出的问题，联合测试和完善产品，并实现产品商业化。企业的长远发展，不仅取决于自身实力的不断壮大，也取决于工程师队伍能否在实践中不断成长，并具备自主设计和制造新一代产品的能力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrAFsC9kzukBobtpEC9c6JC2fUBWcU10A8h6cHaxwMGOlHkO3i02eaoDnB-9VyY4dbg%2Fimage15-1999x1120.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrAFsC9kzukBobtpEC9c6JC2fUBWcU10A8h6cHaxwMGOlHkO3i02eaoDnB-9VyY4dbg/image15-1999x1120.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 富国机场T2航站楼的效果图——该航站楼预计将于2027年APEC会议召开前完工。
 
@@ -251,7 +256,7 @@
 
 一个自主的经济体必须具备足够的能力，保障粮食安全、能源安全，并在世界市场发生波动时维持生产和就业。我们越是掌握核心技术，拥有越多值得信赖的合作伙伴，就越能增强自主选择的能力，避免陷入依赖。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrBwYoXt90VyVm-9LcEjJ0D3Nx1JC6nCEOR3Wq9XUvyhOqD6hlOEzwThODf9BpDLOfg%2Fgiao-duc-viet-nam-1223.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrBwYoXt90VyVm-9LcEjJ0D3Nx1JC6nCEOR3Wq9XUvyhOqD6hlOEzwThODf9BpDLOfg/giao-duc-viet-nam-1223.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 战士们翻山越岭、涉水穿溪，对国界界碑进行全线巡逻检查。
 
@@ -261,19 +266,19 @@
 
 作为2027年亚太经合组织（APEC）会议东道主，越南提议将提高生产率作为重点合作领域之一，并得到各成员经济体的积极响应。立足国内发展需求，我们为塑造区域合作议程作出贡献。关键在于充分利用这一机遇，掌握核心技术，提升企业竞争力，为劳动者创造就业机会、增加收入。这正是发挥外部资源优势、壮大内生动力、增强国家自主能力的有效途径。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrJtpZfywRSrN-jZvDPHcdZbQWcSx2x3tpJlfp-F7hQ3907ExgEvCRi8p5LKHVjETtg%2Ftbt-2048x1365-2048x1365.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrJtpZfywRSrN-jZvDPHcdZbQWcSx2x3tpJlfp-F7hQ3907ExgEvCRi8p5LKHVjETtg/tbt-2048x1365-2048x1365.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 苏林总书记、国家主席视察富国机场T2航站楼的建设进展；该航站楼计划于2026年11月完工。
 
 在越南共产党和胡志明主席的领导下，我国人民奋起争取民族独立。无数人为了捍卫民族独立、实现祖国统一而英勇牺牲。今年7月27日，全国将纪念越南荣军烈士日80周年，并首次举行“祖国感恩日”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrAFsC9kzukBobtpEC9c6JC2UJ8ATNe_WtJTHcZlndo8e%2Fimage1.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrAFsC9kzukBobtpEC9c6JC2UJ8ATNe_WtJTHcZlndo8e/image1.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 APEC会议中心正逐步接近完工。
 
 我们始终铭记并深切感谢烈士家属、伤残军人、病残军人以及为革命事业作出贡献的人士。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrBwYoXt90VyVm-9LcEjJ0D3Nx1JC6nCEOR3Wq9XUvyhO8xWLmAxqBnnplVeGiD8D7w%2Fgiao-duc-viet-nam-145.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrBwYoXt90VyVm-9LcEjJ0D3Nx1JC6nCEOR3Wq9XUvyhO8xWLmAxqBnnplVeGiD8D7w/giao-duc-viet-nam-145.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 同奈省开展“加快推进烈士遗骸搜寻、归集和身份确认500个昼夜行动”。
 
@@ -291,6 +296,7 @@ APEC会议中心正逐步接近完工。
 
 標籤：孩子们、第十四次全国代表大会、2027年、'孩子们、2027年'
 
+
 ---
 ### 越南国会主席陈青敏向芹苴市教师赠送慰问品
 
@@ -298,7 +304,7 @@ APEC会议中心正逐步接近完工。
 
 越共中央政治局委员、国会主席陈青敏1月1日上午在芹苴市盛春乡与芹苴市、盛春乡领导和寻于高中历届管理人员、教师和校友代表一同出席寻于高中校友联络处成立29周年传统见面会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUKF6gXCXQwiMgU9MTOJ2t6Xk9JpK8FGQ7i6EElZ8qKcWtZKd2WCfJUEVPrdoeTgwQ2Wql2FmsHwa-IwLiFYE-zdO53Z0FSA0ub7jv6bVL-9bKcExRz3stJHTu_ozCLNeaI%2Fvnanet-potal-chu-tich-quoc-hoi-du-hop-mat-cuu-hoc-sinh-truong-thpt-tam-vu-can-tho.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUKF6gXCXQwiMgU9MTOJ2t6Xk9JpK8FGQ7i6EElZ8qKcWtZKd2WCfJUEVPrdoeTgwQ2Wql2FmsHwa-IwLiFYE-zdO53Z0FSA0ub7jv6bVL-9bKcExRz3stJHTu_ozCLNeaI/vnanet-potal-chu-tich-quoc-hoi-du-hop-mat-cuu-hoc-sinh-truong-thpt-tam-vu-can-tho.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 借此机会，国会主席陈青敏向寻于高中赠送慰问品，向该校历届领导和教师致以感恩之心。
 
@@ -309,6 +315,7 @@ APEC会议中心正逐步接近完工。
 2026年，作为寻于高中校友，国会主席陈青敏向母校捐赠了8台空调；其他校友也积极筹措并向困难学生赠送2000本笔记本和30套校服，向克服困难、勤奋学习并取得良好成绩的学生颁发奖学金，表彰各年级成绩优异的学生等。此外，联络处还联合举办“经验分享——面向未来”交流活动，吸引高一至高三年级共1255名学生参与，帮助学生获取更多信息与经验，从而选择未来合适专业和职业方向。（完）
 
 標籤：国会主席陈青敏、芹苴市、寻于高中、教师、教育、第71号决议、'国会主席陈青敏、第71号决议'
+
 
 ---
 ### 神圣升旗仪式在英雄的奠边府土地上举行
@@ -323,19 +330,20 @@ APEC会议中心正逐步接近完工。
 
 在新年第一天的神圣时刻，代表奠边省干部、人民、武装力量战士的数十万人与游客齐声高唱《进军歌》，满怀民族自豪感，以新气势、新精神自信迈入新年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfD9Sw3jiS035ebHLGDXCCEPTPTXs6QcYQ5Tl2Ktwa3pz%2F032a1772.jpg.avif&q=75"></div><p align="center"><em>奠边省武装力量举行升旗仪式。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfD9Sw3jiS035ebHLGDXCCEPTPTXs6QcYQ5Tl2Ktwa3pz/032a1772.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>奠边省武装力量举行升旗仪式。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfEV1M--li0uw0jjfeS-jpjKrxB__QovhxfFnrbvvNBwBzpgMUQiQjOQS0vboi6PN16guidmC-MVI1BQ-7n9KTP7yT-wNp0Ve4iByiiqKxwEq5KBPrit8IiApA4jZ3g8-nqOrzXHes-BcNVnTrQq88BM%2F1798762821487-5756220901287498784-g3102273862160326607-2de3501f81670af46532857e01bc0f2b.jpg.avif&q=75"></div><p align="center"><em>奠边省领导出席升旗仪式。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfEV1M--li0uw0jjfeS-jpjKrxB__QovhxfFnrbvvNBwBzpgMUQiQjOQS0vboi6PN16guidmC-MVI1BQ-7n9KTP7yT-wNp0Ve4iByiiqKxwEq5KBPrit8IiApA4jZ3g8-nqOrzXHes-BcNVnTrQq88BM/1798762821487-5756220901287498784-g3102273862160326607-2de3501f81670af46532857e01bc0f2b.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>奠边省领导出席升旗仪式。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfEV1M--li0uw0jjfeS-jpjKVk6o7gvNOIGoh0R9FfevpzpgMUQiQjOQS0vboi6PN16guidmC-MVI1BQ-7n9KTP58SXDOI4CrpKURdSGfxiuqmTelxFDFcSD63ldct-m3Fe9dYXaDFpCLB_olUAREH2g%2F1798762821463-5756220901287498784-g3102273862160326607-513e31bd933e56b56c7c25a349e372df.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfEV1M--li0uw0jjfeS-jpjKVk6o7gvNOIGoh0R9FfevpzpgMUQiQjOQS0vboi6PN16guidmC-MVI1BQ-7n9KTP58SXDOI4CrpKURdSGfxiuqmTelxFDFcSD63ldct-m3Fe9dYXaDFpCLB_olUAREH2g/1798762821463-5756220901287498784-g3102273862160326607-513e31bd933e56b56c7c25a349e372df.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfD9Sw3jiS035ebHLGDXCCEPBftO61CzG0E-DxVLy7XYh%2F032a1836.jpg.avif&q=75"></div><p align="center"><em>奠边省干部、战士和民众怀着激动、庄严的心情参加升旗仪式。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfD9Sw3jiS035ebHLGDXCCEPBftO61CzG0E-DxVLy7XYh/032a1836.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>奠边省干部、战士和民众怀着激动、庄严的心情参加升旗仪式。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfEV1M--li0uw0jjfeS-jpjK9EgCdlv1Qhiy8Gsr6J5nrzpgMUQiQjOQS0vboi6PN16guidmC-MVI1BQ-7n9KTP4uZlP6yaJwYvmPM4bAZtx7JMCqp50KZX-m37EMXfN97UwwkNQdTPM4EvsGk2tcNeQ%2F1798762821498-5756220901287498784-g3102273862160326607-d09dbb25a8990605de98bbca2ec9eefc.jpg.avif&q=75"></div><p align="center"><em>众多人民出席升旗仪式。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfEV1M--li0uw0jjfeS-jpjK9EgCdlv1Qhiy8Gsr6J5nrzpgMUQiQjOQS0vboi6PN16guidmC-MVI1BQ-7n9KTP4uZlP6yaJwYvmPM4bAZtx7JMCqp50KZX-m37EMXfN97UwwkNQdTPM4EvsGk2tcNeQ/1798762821498-5756220901287498784-g3102273862160326607-d09dbb25a8990605de98bbca2ec9eefc.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>众多人民出席升旗仪式。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfEV1M--li0uw0jjfeS-jpjLDoYYLhCSsQFRONQEqW8yyzpgMUQiQjOQS0vboi6PN16guidmC-MVI1BQ-7n9KTP4wb2h-BwAsP0nTbJc_XaioGltxHszR6g3U2-V6ODwbyDhyyxZRjOy-TBK8LlrfIYk%2F1798763148180-5756220901287498784-g3102273862160326607-7577439f0e6f1b18807e04586227b810.jpg.avif&q=75"></div><p align="center"><em>2027年1月1日在5·7广场举行的升旗仪式场景。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfEV1M--li0uw0jjfeS-jpjLDoYYLhCSsQFRONQEqW8yyzpgMUQiQjOQS0vboi6PN16guidmC-MVI1BQ-7n9KTP4wb2h-BwAsP0nTbJc_XaioGltxHszR6g3U2-V6ODwbyDhyyxZRjOy-TBK8LlrfIYk/1798763148180-5756220901287498784-g3102273862160326607-7577439f0e6f1b18807e04586227b810.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月1日在5·7广场举行的升旗仪式场景。</em></p>
 
 標籤：升旗仪式、奠边省、2027年新年、'升旗仪式、2027年新年'
+
 
 ---
 ### 新年首次升旗仪式在历史性的巴亭广场庄严举行【组图】
@@ -344,19 +352,20 @@ APEC会议中心正逐步接近完工。
 
 在2027年元旦的喜庆氛围中，由胡志明陵管理指挥部和国防部办公厅组成的代表团1月1日上午走访慰问第275团干部、战士，鼓励大家在巴亭广场升旗仪式任务前做好准备。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfEV1M--li0uw0jjfeS-jpjIaiJUm2Ju3Fx2w_1uf0FMkEkjTVWWaz1NsnoUe_ErUHyoHz7hHLuRtdeinycJ_V5yRpiJvSNd1cdzMbAiga5T8WBdlzGGSNScD7mKUTsDpSkI4_Ym74SxA3JGrQ4e-6VU%2F1798773521171-8477163895937421405-g2605780829624437968-45354e5d8476d7707b9916a9cdac1c82.jpg.avif&q=75"></div><p align="center"><em>胡志明陵管理指挥部和国防部办公厅领导代表检查并鼓励部队，为执行2027年第一天巴亭广场国家升旗仪式任务作准备。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfEV1M--li0uw0jjfeS-jpjIaiJUm2Ju3Fx2w_1uf0FMkEkjTVWWaz1NsnoUe_ErUHyoHz7hHLuRtdeinycJ_V5yRpiJvSNd1cdzMbAiga5T8WBdlzGGSNScD7mKUTsDpSkI4_Ym74SxA3JGrQ4e-6VU/1798773521171-8477163895937421405-g2605780829624437968-45354e5d8476d7707b9916a9cdac1c82.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明陵管理指挥部和国防部办公厅领导代表检查并鼓励部队，为执行2027年第一天巴亭广场国家升旗仪式任务作准备。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfEV1M--li0uw0jjfeS-jpjIUqvwYhTc4r1iIYhCavvyZEkjTVWWaz1NsnoUe_ErUHyoHz7hHLuRtdeinycJ_V5zrijh9IlwqH8pzkEuWnf1oohfxrazz9MXugOpZcTZ8A5JQEk_Ey8V8xUolc5dwv3E%2F1798773521196-8477163895937421405-g2605780829624437968-e8f08c23471647fbebc46be3b6d93077.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfEV1M--li0uw0jjfeS-jpjIUqvwYhTc4r1iIYhCavvyZEkjTVWWaz1NsnoUe_ErUHyoHz7hHLuRtdeinycJ_V5zrijh9IlwqH8pzkEuWnf1oohfxrazz9MXugOpZcTZ8A5JQEk_Ey8V8xUolc5dwv3E/1798773521196-8477163895937421405-g2605780829624437968-e8f08c23471647fbebc46be3b6d93077.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfEV1M--li0uw0jjfeS-jpjJxCLgRSkp6sOQSyF6Ue-bnEkjTVWWaz1NsnoUe_ErUHyoHz7hHLuRtdeinycJ_V5wWz8ui4Yr1jbuFUk-5srHCVUCDFbeXsunwRfxFRcB8GT43J8_eXCCLgnNLdarVb8I%2F1798773521217-8477163895937421405-g2605780829624437968-d7f76fe36bbbd504706344a540234232.jpg.avif&q=75"></div><p align="center"><em>胡志明主席陵管理司第275团干部、战士执行2027年第一天的神圣任务。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfEV1M--li0uw0jjfeS-jpjJxCLgRSkp6sOQSyF6Ue-bnEkjTVWWaz1NsnoUe_ErUHyoHz7hHLuRtdeinycJ_V5wWz8ui4Yr1jbuFUk-5srHCVUCDFbeXsunwRfxFRcB8GT43J8_eXCCLgnNLdarVb8I/1798773521217-8477163895937421405-g2605780829624437968-d7f76fe36bbbd504706344a540234232.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明主席陵管理司第275团干部、战士执行2027年第一天的神圣任务。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfEV1M--li0uw0jjfeS-jpjKVOoCssp3Ec2DQy_dAYAOkEkjTVWWaz1NsnoUe_ErUHyoHz7hHLuRtdeinycJ_V5xKgJ47UOpBDcxdwwkJ3hvqw2Of_bzSqq9O21qrxJ7KHWrlXlsc1_XgZhnJr2HY9Vg%2F1798773521260-8477163895937421405-g2605780829624437968-5c53c087a7ca0d4153c5c6610415181b.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfEV1M--li0uw0jjfeS-jpjKVOoCssp3Ec2DQy_dAYAOkEkjTVWWaz1NsnoUe_ErUHyoHz7hHLuRtdeinycJ_V5xKgJ47UOpBDcxdwwkJ3hvqw2Of_bzSqq9O21qrxJ7KHWrlXlsc1_XgZhnJr2HY9Vg/1798773521260-8477163895937421405-g2605780829624437968-5c53c087a7ca0d4153c5c6610415181b.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfEV1M--li0uw0jjfeS-jpjKSfXPJetYBlnMuFTGH5WaJEkjTVWWaz1NsnoUe_ErUHyoHz7hHLuRtdeinycJ_V5wG_iQNNkr6hTHUqfwZO5Df-tIwrfUG8Qwg1h0tO90oSaSKsFkGYgPXfRiyZ4BQ6tU%2F1798773521302-8477163895937421405-g2605780829624437968-b8f7721836446339812cd0d17e2425ba.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfEV1M--li0uw0jjfeS-jpjKSfXPJetYBlnMuFTGH5WaJEkjTVWWaz1NsnoUe_ErUHyoHz7hHLuRtdeinycJ_V5wG_iQNNkr6hTHUqfwZO5Df-tIwrfUG8Qwg1h0tO90oSaSKsFkGYgPXfRiyZ4BQ6tU/1798773521302-8477163895937421405-g2605780829624437968-b8f7721836446339812cd0d17e2425ba.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfEV1M--li0uw0jjfeS-jpjI7OZZc1q2eu8VAgoN5eEPuEkjTVWWaz1NsnoUe_ErUHyoHz7hHLuRtdeinycJ_V5y6QwW6cIUJFve0G3q55gxgSV3A9H6kVmdhflTzlDbqdztWmQoRM3C84Hza-9OS6u8%2F1798773521323-8477163895937421405-g2605780829624437968-857787074555a82ec5f8cef5be371af7.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfEV1M--li0uw0jjfeS-jpjI7OZZc1q2eu8VAgoN5eEPuEkjTVWWaz1NsnoUe_ErUHyoHz7hHLuRtdeinycJ_V5y6QwW6cIUJFve0G3q55gxgSV3A9H6kVmdhflTzlDbqdztWmQoRM3C84Hza-9OS6u8/1798773521323-8477163895937421405-g2605780829624437968-857787074555a82ec5f8cef5be371af7.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 標籤：升旗仪式、275团、巴亭广场、新年、'升旗仪式、新年'
+
 
 ---
 ### 同奈河畔艺术演出活动精彩纷呈【组图】
@@ -371,55 +380,56 @@ APEC会议中心正逐步接近完工。
 
 与此同时，高空艺术烟花将位于同奈市大福乡同奈河沿岸的上空变成了一个璀璨的艺术舞台，传递了这座城市的活力、信心和抱负的信息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTwg4BWcwwDUUSDuVow_jp84%2F02-9421.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTwg4BWcwwDUUSDuVow_jp84/02-9421.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 数百架无人机协同，在空中组成各种队形。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTzJ-2Bt4c3ViSIgn5ogRgQU%2F03-2526.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTzJ-2Bt4c3ViSIgn5ogRgQU/03-2526.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 同奈市许多居民都被无人机表演吸引。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTy3eUMVJWPe9S4rkCDzkaif%2F04-5923.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTy3eUMVJWPe9S4rkCDzkaif/04-5923.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 数百架无人机协同飞行，在空中组成队形，重现与同奈市发展方向相关的象征符号。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTxfsdFFMFDgSlnaW3ZwjSCV%2F05-2364.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTxfsdFFMFDgSlnaW3ZwjSCV/05-2364.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 观众欣赏结合声音、灯光和独特艺术表演的现代科技表演。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTwfPk0_tR7Rd0cBbf-UZ-NE%2F06-2632.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTwfPk0_tR7Rd0cBbf-UZ-NE/06-2632.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTzLN8eQNnwKfdPcNTzmu8Cf%2F07-787.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTzLN8eQNnwKfdPcNTzmu8Cf/07-787.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTzrlU-iKladfb7lf1CKZG5R%2F08-3553.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTzrlU-iKladfb7lf1CKZG5R/08-3553.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTyRAC74HpTThO0pMRO50LUT%2F09-568.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTyRAC74HpTThO0pMRO50LUT/09-568.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrNXndVCa6lUlANPM9FHHBsL1L0hRVwzmOrFFHUQP_yGi%2F10-3474.jpg.avif&q=75"></div>
-
-艺术节目精彩纷呈。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrNXndVCa6lUlANPM9FHHBsJI9l2Z8hxFVt7rIyQLf9nw%2F11-8414.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrNXndVCa6lUlANPM9FHHBsL1L0hRVwzmOrFFHUQP_yGi/10-3474.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 艺术节目精彩纷呈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrNXndVCa6lUlANPM9FHHBsLZGFtYf0qwiqmMRAYh1kHN%2F12-1363.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrNXndVCa6lUlANPM9FHHBsJI9l2Z8hxFVt7rIyQLf9nw/11-8414.jpg.avif?w=1200&ssl=1&quality=75"></div>
+
+艺术节目精彩纷呈。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrNXndVCa6lUlANPM9FHHBsLZGFtYf0qwiqmMRAYh1kHN/12-1363.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 歌手青兰在节目中表演。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrNXndVCa6lUlANPM9FHHBsILo7i4qywyT7aKwbBeK_rm%2F13-3505.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrNXndVCa6lUlANPM9FHHBsILo7i4qywyT7aKwbBeK_rm/13-3505.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 歌手美玲在节目中表演。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrNXndVCa6lUlANPM9FHHBsJusMX3bwEXvvBiB3Pa6ytL%2F14.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrNXndVCa6lUlANPM9FHHBsJusMX3bwEXvvBiB3Pa6ytL/14.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 艺术表演活动中的一个节目。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrNXndVCa6lUlANPM9FHHBsKx2FQK_DtZ-1ROPZ6611jV%2F15.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrNXndVCa6lUlANPM9FHHBsKx2FQK_DtZ-1ROPZ6611jV/15.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 同奈市共青团团员和居民渡过了一个精彩纷呈的艺术表演之夜。
 
 標籤：同奈、艺术演出、烟花、新年、'同奈、新年'
+
 
 ---
 ### 越南在联合国的多边外交：坚定、自信、负责任
@@ -428,7 +438,7 @@ APEC会议中心正逐步接近完工。
 
 2026年，世界发生深刻变化，越南在联合国留下了鲜明印记。值此新的一年到来之际，越南常驻联合国代表团团长杜雄越大使接受了记者采访，就越南2026年的贡献成果以及2027年的工作方向分享了看法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo1IvkKIGmuGsbMST3K-vwkVR1HcStaMHKQ8T0SxxaM3ZSXc_XnS1lMRdSjyo1k24Nrwx2N-pkgJR4NdbBn-g0v-74lgGtqOKXiKhqiOnDjR_bCK40d90Ec7IqK4BHDa5PQ%2F1798786034-266be6630a-0dedcb26a5503d1104-6937-7564-6228-width740height474-6441.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo1IvkKIGmuGsbMST3K-vwkVR1HcStaMHKQ8T0SxxaM3ZSXc_XnS1lMRdSjyo1k24Nrwx2N-pkgJR4NdbBn-g0v-74lgGtqOKXiKhqiOnDjR_bCK40d90Ec7IqK4BHDa5PQ/1798786034-266be6630a-0dedcb26a5503d1104-6937-7564-6228-width740height474-6441.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 杜雄越大使指出，2026年从年初到年末，我们目睹了单边主义、强权政治和使用武力的行为日益增多，违反《联合国宪章》和国际法的现象不断出现。这一趋势令人深感担忧，尤其是对中小国家而言，因为此类先例会侵蚀以主权平等、尊重各国独立、主权和领土完整为基础的国际关系价值观和准则。
 
@@ -486,12 +496,13 @@ APEC会议中心正逐步接近完工。
 
 標籤：联合国、多边外交、越南常驻联合国代表团团长、杜雄越、'联合国、杜雄越'
 
+
 ---
 ### 河内市人民委员会主席武大胜：2027年必须是加速之年
 
 *2027-01-01 15:53｜更新：2027-01-01 19:25｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo1IvkKIGmuGsbMST3K-vwkVR1HcStaMHKQ8T0SxxaM3ZSXc_XnS1lMRdSjyo1k24Nrwx2N-pkgJR4NdbBn-g0v-74lgGtqOKXiKhqiOnDjR_UBTuep4w4uyZiPr8BTW5PM%2F1798786034-266be6630a-0dedcb26a5503d1104-6937-7564-6228-width740height474-9157.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo1IvkKIGmuGsbMST3K-vwkVR1HcStaMHKQ8T0SxxaM3ZSXc_XnS1lMRdSjyo1k24Nrwx2N-pkgJR4NdbBn-g0v-74lgGtqOKXiKhqiOnDjR_UBTuep4w4uyZiPr8BTW5PM/1798786034-266be6630a-0dedcb26a5503d1104-6937-7564-6228-width740height474-9157.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 步入2027年，河内市力争实现地区生产总值（GRDP）增长11.1%以上，集中力量高效落实特殊机制和特殊政策，发展战略基础设施，创新增长模式，着力破解城市发展瓶颈，提升市民生活质量。值此2027年新年之际，河内市人民委员会主席武大胜就2026年首都经济社会发展以及领导、指导和管理工作取得的突出成果，2027年核心目标任务及新阶段发展方向接受了越通社记者采访。
 
@@ -537,6 +548,7 @@ APEC会议中心正逐步接近完工。
 
 標籤：武大胜、2027年、河内市、'武大胜、河内市'
 
+
 ---
 ### 借助国际奖项为越南旅游业塑造新动能
 
@@ -544,7 +556,7 @@ APEC会议中心正逐步接近完工。
 
 在全球旅游业增长放缓的背景下，越南继续跻身全球国际游客增长最快的目的地行列。加之在多项国际奖中斩获权威荣誉，这些成果正为越南旅游业扩大合作、吸引投资及开拓潜在客源市场塑造更多优势。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2C8C3xXhABcZuiVkuGbmQKHkO3i02eaoDnB-9VyY4dbg%2F11-6530.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2C8C3xXhABcZuiVkuGbmQKHkO3i02eaoDnB-9VyY4dbg/11-6530.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 据越南国家旅游局统计，2026年，全国预计接待国际游客2400万人次，同比增长13.2%；国内游客1.52亿人次，同比增长9.4%；旅游总收入预计达1125万亿越盾（约合人民币2885亿元），同比增长12.5%。越南被联合国旅游组织评为全球国际游客增速最高的国家之一。
 
@@ -570,6 +582,7 @@ APEC会议中心正逐步接近完工。
 
 標籤：国际奖项、旅游业、新动能、国际游客、合作、'国际奖项、合作'
 
+
 ---
 ### 首都河内再现热闹非凡的山区集市
 
@@ -577,13 +590,14 @@ APEC会议中心正逐步接近完工。
 
 1月1日，在越南民族文化旅游村（河内市兑方乡）举行的“山区集市——迎接2027新年”活动，在新年伊始为游客呈现了特色文化、美食与艺术空间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUJThj2DTjuPQAUmANxV7hi7Nvm0Fcs-a5A4ZvTyxfJc14NiAT-p6AdZjl25tORrMoT5pmO3daYDRD8IGJkYIGl_JCbsXDho6qnEWRuiQZ2rsJ11cZnRh5sOBIMr2nH0lBzxcbx8JKZUqCEow_0szO7N%2F1798781376601-501529654402372315-g2699144655400431963-bffc3debc90dc5ccb16d8b9b00e007b1.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUJThj2DTjuPQAUmANxV7hi7Nvm0Fcs-a5A4ZvTyxfJc14NiAT-p6AdZjl25tORrMoT5pmO3daYDRD8IGJkYIGl_JCbsXDho6qnEWRuiQZ2rsJ11cZnRh5sOBIMr2nH0lBzxcbx8JKZUqCEow_0szO7N/1798781376601-501529654402372315-g2699144655400431963-bffc3debc90dc5ccb16d8b9b00e007b1.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 2027年01月02日星期六 13:06
 
 凭借保存至今最为丰富、多元且独特的占族文化遗产体系，岘港市完全具备条件成为在全国乃至国际层面研究、汇聚知识、保护并传播占婆文明璀璨价值的中心。
 
 標籤：山区集市、越南民族文化旅游村、民族特色、文化产业、第80号决议、'山区集市、第80号决议'
+
 
 ---
 ### 高平省迎来2027年首批游客
@@ -598,7 +612,7 @@ APEC会议中心正逐步接近完工。
 
 游客来到高平旅游时，将有机会探索和体验秀丽的风景、历史悠久的革命遗迹、独特的文化特色，并品尝少数民族同胞的特色美食。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FVlLceSiARdqLReGx6aAaTUK349za3nqL-StwkBJ4PTzEr-ffjLrYMQNZ1m4iSxqc%2F02-2460.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/VlLceSiARdqLReGx6aAaTUK349za3nqL-StwkBJ4PTzEr-ffjLrYMQNZ1m4iSxqc/02-2460.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 组委会向游客赠送礼物。（明俊 摄）
 
@@ -608,6 +622,7 @@ APEC会议中心正逐步接近完工。
 
 標籤：高平省、游客、旅游、'高平省、旅游'
 
+
 ---
 ### 推动越老特殊关系迈入数字时代
 
@@ -615,7 +630,7 @@ APEC会议中心正逐步接近完工。
 
 老挝驻越南大使坎葆·恩塔万表示，老挝与越南特殊关系正迈入新的发展阶段，其中，科技、数字化转型和网络安全正成为日益重要的合作领域。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2XcwdbKBw1XqkS0fm7RZlwHkO3i02eaoDnB-9VyY4dbg%2F01-6942.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2XcwdbKBw1XqkS0fm7RZlwHkO3i02eaoDnB-9VyY4dbg/01-6942.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 在接受越通社记者采访时，坎葆大使表示，2026年两国党和国家领导人之间开展的多次互访和高层交流，进一步巩固了政治互信，加强了战略协调，推动了双边全面合作。
 
@@ -645,6 +660,7 @@ APEC会议中心正逐步接近完工。
 
 標籤：特殊关系、越老、数字时代、坎葆·恩塔万、数字化转型、'特殊关系、数字化转型'
 
+
 ---
 ### 2027 越南APEC年：越南提出三大优先事项【图表新闻】
 
@@ -657,6 +673,7 @@ APEC会议中心正逐步接近完工。
 2027越南APEC年的三大优先事项：提高经济生产率；促进区域贸易与投资；增强经济韧性与活力，提高民众生活质量。
 
 標籤：2027越南APEC年、三大优先事项、'2027越南APEC年、三大优先事项'
+
 
 ---
 ### 2027年顺化节活动安排公布 再现阮朝新年颁历仪式
@@ -673,13 +690,14 @@ APEC会议中心正逐步接近完工。
 
 阮朝颁朔礼再现活动原本于农历年末举行，在君主时代的政治、文化和社会生活中具有重要意义。每年，钦天监完成历书编纂后，朝廷便在礼部和钦天监官员的主持下举行颁朔礼。历书被送入皇宫供皇室使用，同时颁发给京城官员和各地方，并向民众分发。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfLDJCQ9WL2qt4ctFvejoGmeRoHTMmITWX0M7y6aHkByE1xZuj05r-HcsJbrcEBrblDyz1xeXmYTSvfmAPJyvoiDZ17dV9Mm6gS-cntTtFrOiz1v8I_7Jae5OHTuRdg54Jh5Dt4tNnmqA5wfvVcmOHW4%2Fvnanet-potal-cong-bo-festival-hue-2027-va-tai-hien-le-ban-lich-nam-moi-thoi-nguyen.jpg.avif&q=75"></div><p align="center"><em>再现阮朝颁朔礼的场景。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfLDJCQ9WL2qt4ctFvejoGmeRoHTMmITWX0M7y6aHkByE1xZuj05r-HcsJbrcEBrblDyz1xeXmYTSvfmAPJyvoiDZ17dV9Mm6gS-cntTtFrOiz1v8I_7Jae5OHTuRdg54Jh5Dt4tNnmqA5wfvVcmOHW4/vnanet-potal-cong-bo-festival-hue-2027-va-tai-hien-le-ban-lich-nam-moi-thoi-nguyen.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>再现阮朝颁朔礼的场景。（图片来源：越通社）</em></p>
 
 颁朔礼原本在顺化皇城太和殿前院举行。1840年，明命皇帝下旨将这一仪式改至午门举行。自2020年起，顺化古都遗迹保护中心通过舞台化形式，在午门区域再现这一仪式，为复原和展示阮朝独具特色的宫廷礼仪作出贡献。
 
 活动中，进呈历书入皇宫、宣读颁历诏令以及向朝廷各级人员颁发历书等传统仪式得到再现。活动最后向代表和游客赠送新年历书，在迎接2027年新年的氛围中延续古代仪式的意义。（完）
 
 標籤：2027年顺化节、文化节、顺化皇城午门、阮朝颁朔礼、'2027年顺化节、阮朝颁朔礼'
+
 
 ---
 ### 小丑巨星大卫·拉里伯来越南演出
@@ -698,7 +716,7 @@ APEC会议中心正逐步接近完工。
 
 宋全胜先生表示，邀请“世界小丑之王”大卫·拉里伯来越南演出，有助于为公众带来具有国际元素的演出活动，同时也为越南国内艺术家创造了与世界小丑艺术领域代表性人物之一交流、学习经验的机会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfLDJCQ9WL2qt4ctFvejoGmdN7tfRCe_GZMA4fWRMUHtP_JgBhkV6AdaAEnqw6tfv0VPlbiaKzPO9Y81j0OLA2Md8V3OWgXwJgEsObd6KImIXJ_qCQ0WvAxDacU64z4HPug%2Fvnanet-potal-vua-he-the-gioi-david-larible-den-viet-nam-bieu-dien.jpg.avif&q=75"></div><p align="center"><em>小丑巨星大卫·拉里伯在《马戏明星与世界小丑之王大卫·拉里伯》节目中表演。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfLDJCQ9WL2qt4ctFvejoGmdN7tfRCe_GZMA4fWRMUHtP_JgBhkV6AdaAEnqw6tfv0VPlbiaKzPO9Y81j0OLA2Md8V3OWgXwJgEsObd6KImIXJ_qCQ0WvAxDacU64z4HPug/vnanet-potal-vua-he-the-gioi-david-larible-den-viet-nam-bieu-dien.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>小丑巨星大卫·拉里伯在《马戏明星与世界小丑之王大卫·拉里伯》节目中表演。图自越通社</em></p>
 
 在越南期间，除参加演出外，大卫·拉里伯还将于1月4日参加与越南国内艺术家的交流活动和工作坊。他将分享自己的艺术生涯、喜剧表演技巧、舞台情境设计方法，尤其是与观众互动的艺术。
 
@@ -706,12 +724,13 @@ APEC会议中心正逐步接近完工。
 
 標籤：大卫·拉里伯、越南马戏联合会、河内中央马戏场、宋全胜、金小丑奖、David Larible、'大卫·拉里伯、David Larible'
 
+
 ---
 ### 把握贸易新动向
 
 *2026-12-30 13:41｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAG6X8J7j97McMHg_5m0BzkM%2F231.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAG6X8J7j97McMHg_5m0BzkM/231.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越南和美国结束《互惠、公平和均衡贸易协定》（ART）谈判将为双边经济关系注入新动力，也为两国扩大贸易投资合作、加强供应链对接创造了更多机遇。
 
@@ -759,6 +778,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 標籤：ART、越美合作、经贸关系、供应链、'ART、供应链'
 
+
 ---
 ### 越共中央书记处常务书记陈锦秀：力争2027年经济增长超过10%
 
@@ -772,7 +792,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 在党的建设和政治体系建设方面，要继续全面推进党的廉洁、坚强建设，完善组织机构，提高干部队伍素质，加强检查、监督和党纪执行，强化权力制约，主动预防和打击腐败、浪费及消极现象。创新决议、指示的制定和发布方式，做到简明易懂、便于执行，明确具体目标，并以实际成果作为可量化的衡量标准。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmemtlozc-GdfBirxoYjBdoXBglEGtHukjRyra8t1YAVd%2Fanh11.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmemtlozc-GdfBirxoYjBdoXBglEGtHukjRyra8t1YAVd/anh11.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 陈锦秀同志强调，要改革干部工作，重点将干部考核与岗位安排、选拔任用、培训和培养相结合；坚决淘汰和调整不符合要求的干部，不必等到任期结束。同时，完善与岗位职责和工作成效挂钩的工资政策，有效落实人才引进和重用机制。
 
@@ -788,12 +808,13 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 標籤：陈锦秀、越南、2027年经济增长、经济增长超过10%、越共十四大、党的建设、干部工作改革、数字化转型、经济社会发展、'陈锦秀
 
+
 ---
 ### 越共中央总书记、国家主席苏林关于越南主办2027年APEC领导人会议的寄语
 
 *2027-01-01 07:11｜更新：2027-01-01 07:43｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2iExQRDz5OLfQQZZFWClEGhi-FcS_avkuBP0jCjZNqbA%2F003a-4535.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2iExQRDz5OLfQQZZFWClEGhi-FcS_avkuBP0jCjZNqbA/003a-4535.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 《人民报》社谨向读者介绍越共中央总书记、国家主席苏林关于越南主办2027 APEC领导人会议的寄语全文：
 
@@ -816,6 +837,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 五、越南热烈欢迎各位领导人、代表、企业界和国际友人。越南将竭尽全力与APEC其他20个成员经济体共同建设新发展纪元，为了一个开放、活跃、自强与和平的亚太地区，致力于今世后代人民的繁荣。（完）
 
 標籤：苏林、2027年APEC领导人会议、亚太经济合作组织、东道主、'苏林、东道主'
+
 
 ---
 ### 越南文化日——2026年文化领域的一大亮点
@@ -856,6 +878,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 標籤：越南文化日、2026年文化领域、河内还剑湖、'越南文化日、河内还剑湖'
 
+
 ---
 ### 河内讲武—浪下立交桥在2027年新年首日正式技术通车【组图】
 
@@ -863,21 +886,22 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 在2027年新年第一天即投入使用该工程，有助于疏通内城区一个交通瓶颈，逐步完善首都一条重要环线道路。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfEV1M--li0uw0jjfeS-jpjI0EwSsD080FXYrkTDkr0_V5ZVdCJZFnCbZwWjQFt7nE6JkoWyZnCGF-NFZrwtyq5fvNkyK-EDUvWHuNGejNBvYdCzMpwrk1xYTTtyVlYkIIePFeh9mTzeaCTynUNGRYbc%2F1798802301430-195043593987113893-g9073392666040361978-6a421906c7e3829eed9eb41ea3c1fc71.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfEV1M--li0uw0jjfeS-jpjI0EwSsD080FXYrkTDkr0_V5ZVdCJZFnCbZwWjQFt7nE6JkoWyZnCGF-NFZrwtyq5fvNkyK-EDUvWHuNGejNBvYdCzMpwrk1xYTTtyVlYkIIePFeh9mTzeaCTynUNGRYbc/1798802301430-195043593987113893-g9073392666040361978-6a421906c7e3829eed9eb41ea3c1fc71.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfEV1M--li0uw0jjfeS-jpjIUe4DHldp4E-hY1Dh3crex5ZVdCJZFnCbZwWjQFt7nE6JkoWyZnCGF-NFZrwtyq5dfYJY-xnRsp8duAtmvdpJFQHe_VM2TBWn9SuiCdQt7m-L2E1xn00iqH-Q-LCwNBfc%2F1798802301401-195043593987113893-g9073392666040361978-1bf0ea91a751ff5bff8ace06d0646fa7.jpg.avif&q=75"></div><p align="center"><em>经过近一年的施工，浪下—讲武立交桥迎来了首批车流。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfEV1M--li0uw0jjfeS-jpjIUe4DHldp4E-hY1Dh3crex5ZVdCJZFnCbZwWjQFt7nE6JkoWyZnCGF-NFZrwtyq5dfYJY-xnRsp8duAtmvdpJFQHe_VM2TBWn9SuiCdQt7m-L2E1xn00iqH-Q-LCwNBfc/1798802301401-195043593987113893-g9073392666040361978-1bf0ea91a751ff5bff8ace06d0646fa7.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>经过近一年的施工，浪下—讲武立交桥迎来了首批车流。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfEV1M--li0uw0jjfeS-jpjJj3EhInAe0ZSM6_9RfK3KD5ZVdCJZFnCbZwWjQFt7nE6JkoWyZnCGF-NFZrwtyq5eDo6nEobfDIgAdbIglqvz3KpSFeUUjSVJ31E9CT0s7bIwe5bIN2u7BDD5UmpZGs58%2F1798802301356-195043593987113893-g9073392666040361978-796be57cc48ac885cc6ed435087a1f2d.jpg.avif&q=75"></div><p align="center"><em>该立交桥长250.7米、宽18米，共7跨，设计为双向4车道。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfEV1M--li0uw0jjfeS-jpjJj3EhInAe0ZSM6_9RfK3KD5ZVdCJZFnCbZwWjQFt7nE6JkoWyZnCGF-NFZrwtyq5eDo6nEobfDIgAdbIglqvz3KpSFeUUjSVJ31E9CT0s7bIwe5bIN2u7BDD5UmpZGs58/1798802301356-195043593987113893-g9073392666040361978-796be57cc48ac885cc6ed435087a1f2d.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>该立交桥长250.7米、宽18米，共7跨，设计为双向4车道。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfEV1M--li0uw0jjfeS-jpjISDt9ih1tfRgIMpXBCGZ8X5ZVdCJZFnCbZwWjQFt7nE6JkoWyZnCGF-NFZrwtyq5e-u_RQgFno0XgnuRt6SV1lEqoPvLm5K6hC7eDHnKSerXo2hUO-ODAXRpiuJh7XmSs%2F1798802301323-195043593987113893-g9073392666040361978-ad9243973c9fe89f9ccdcce273cca3eb.jpg.avif&q=75"></div><p align="center"><em>该工程设置了照明系统和桥面排水系统，设计时速60公里。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfEV1M--li0uw0jjfeS-jpjISDt9ih1tfRgIMpXBCGZ8X5ZVdCJZFnCbZwWjQFt7nE6JkoWyZnCGF-NFZrwtyq5e-u_RQgFno0XgnuRt6SV1lEqoPvLm5K6hC7eDHnKSerXo2hUO-ODAXRpiuJh7XmSs/1798802301323-195043593987113893-g9073392666040361978-ad9243973c9fe89f9ccdcce273cca3eb.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>该工程设置了照明系统和桥面排水系统，设计时速60公里。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfEV1M--li0uw0jjfeS-jpjLdMkBSduE9GxjydiQPCDu69yOIdZvseqv1m5i6uxWgClCY6q8oUhyOl3GKuSwdCS7lE5YGcBwzkqAz7arIzertHrwH6Z9qnNFuBnyYr1PPi1tx5VaXiSL0NOHQAVED1p0%2F1798801496924-2994714492692222878-g9073392666040361978-d5a50001da119b918cadd7dd72412213.jpg.avif&q=75"></div><p align="center"><em>在立交桥投入使用前，车辆沿1号环线经过浪下—讲武交叉口时，必须转向、掉头才能继续行程。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfEV1M--li0uw0jjfeS-jpjLdMkBSduE9GxjydiQPCDu69yOIdZvseqv1m5i6uxWgClCY6q8oUhyOl3GKuSwdCS7lE5YGcBwzkqAz7arIzertHrwH6Z9qnNFuBnyYr1PPi1tx5VaXiSL0NOHQAVED1p0/1798801496924-2994714492692222878-g9073392666040361978-d5a50001da119b918cadd7dd72412213.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>在立交桥投入使用前，车辆沿1号环线经过浪下—讲武交叉口时，必须转向、掉头才能继续行程。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfEV1M--li0uw0jjfeS-jpjLveI2h1iCcqwqzJaonqt-S9yOIdZvseqv1m5i6uxWgClCY6q8oUhyOl3GKuSwdCS7FHPukj7ih9MyVuX1VuoTESQQ3DqPT4XmJ96a9DoRSgpguwTrhVoQrQQ0xDwvT-4c%2F1798801496855-2994714492692222878-g9073392666040361978-e1e334395de76dcedab4009c9c50c6ff.jpg.avif&q=75"></div><p align="center"><em>这样的交通组织方式加大了原本车流量高的各条街道上的车辆压力。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfEV1M--li0uw0jjfeS-jpjLveI2h1iCcqwqzJaonqt-S9yOIdZvseqv1m5i6uxWgClCY6q8oUhyOl3GKuSwdCS7FHPukj7ih9MyVuX1VuoTESQQ3DqPT4XmJ96a9DoRSgpguwTrhVoQrQQ0xDwvT-4c/1798801496855-2994714492692222878-g9073392666040361978-e1e334395de76dcedab4009c9c50c6ff.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>这样的交通组织方式加大了原本车流量高的各条街道上的车辆压力。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfEV1M--li0uw0jjfeS-jpjKTjGIwJ8U-B8vxZ6aFVOMq9yOIdZvseqv1m5i6uxWgClCY6q8oUhyOl3GKuSwdCS4LiPifYeeGwLlZFzJ0rgjdEl2zy0fOBwohXXRtstbCj1xmMBA9C9hT0DmPdL9KddM%2F1798801496908-2994714492692222878-g9073392666040361978-da59fa32357954c807a4d1f3277b6157.jpg.avif&q=75"></div><p align="center"><em>经过多年等待，首都民众正逐步享受到这一重点交通项目带来的具体成果。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfEV1M--li0uw0jjfeS-jpjKTjGIwJ8U-B8vxZ6aFVOMq9yOIdZvseqv1m5i6uxWgClCY6q8oUhyOl3GKuSwdCS4LiPifYeeGwLlZFzJ0rgjdEl2zy0fOBwohXXRtstbCj1xmMBA9C9hT0DmPdL9KddM/1798801496908-2994714492692222878-g9073392666040361978-da59fa32357954c807a4d1f3277b6157.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>经过多年等待，首都民众正逐步享受到这一重点交通项目带来的具体成果。</em></p>
 
 標籤：河内交通、河内、立交桥、'河内交通、立交桥'
+
 
 ---
 ### 越南各地喜迎2027年首批游客，开启新年旅游热潮
@@ -926,6 +950,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 標籤：游客、新年、越南旅游、外国游客、国际游客、'游客、国际游客'
 
+
 ---
 ### APEC 2027：为海外越南人力量得到发挥拓展更多空间
 
@@ -933,7 +958,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 越南主办2027 APEC“越南年”，不仅为提升国家地位、促进经济合作和宣传国家形象带来机遇，也为海外越南人社群发挥知识、经验和国际关系网络等优势创造了更广阔的空间，使其能够为祖国发展作出切实贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUKF6gXCXQwiMgU9MTOJ2t6XsakpxxO3_eJPTPaz11ibf9V1Z-K0H_2kR3bqddENOpQT6kwsTwdY-AzUrxScLBBJ%2Fvnanet-potal-apec-2027-khoi-nguon-suc-manh-kieu-bao.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUKF6gXCXQwiMgU9MTOJ2t6XsakpxxO3_eJPTPaz11ibf9V1Z-K0H_2kR3bqddENOpQT6kwsTwdY-AzUrxScLBBJ/vnanet-potal-apec-2027-khoi-nguon-suc-manh-kieu-bao.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 在接受越通社驻首尔记者采访时，韩国越南人总会（AVCK）主席、韩国越南企业协会（BAViK）主席陶俊雄表示，他期待2027 APEC“越南年”成为推动越南与各成员经济体加强联系的动力，同时创造机遇，将海外越南人的资源转化为经济、科技和人力资源发展等领域的具体合作活动。
 
@@ -955,6 +980,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 標籤：2027 APEC、越南年、国家地位、经济合作、国家形象、海外越南人、国际关系、'2027 APEC、国际关系'
 
+
 ---
 ### 纪念古巴革命胜利68周年：越古团结情谊深厚
 
@@ -962,7 +988,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 古巴驻越南大使馆1月1日上午在河内市南门坊骚坛花园举行古巴革命胜利68周年（1959年1月1日～2027年1月1日）纪念活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUKF6gXCXQwiMgU9MTOJ2t6XecK6Il0Yl5rATgss6Nz_NtyVdeBn4MC4KohHUYn7G5Pe0jaEf9j97CjKSyh0RFGsF-ZOuI4PKNvLd5rdl8jdXOMX1cdCK5N_LyXFuxfMCv7xcbx8JKZUqCEow_0szO7N%2Fvnanet-potal-ky-niem-68-nam-cach-mang-cuba-thanh-cong-tham-tinh-doan-ket-viet-nam-cuba.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUKF6gXCXQwiMgU9MTOJ2t6XecK6Il0Yl5rATgss6Nz_NtyVdeBn4MC4KohHUYn7G5Pe0jaEf9j97CjKSyh0RFGsF-ZOuI4PKNvLd5rdl8jdXOMX1cdCK5N_LyXFuxfMCv7xcbx8JKZUqCEow_0szO7N/vnanet-potal-ky-niem-68-nam-cach-mang-cuba-thanh-cong-tham-tinh-doan-ket-viet-nam-cuba.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 古巴驻越南大使罗赫略·波兰科·富恩特斯（Rogelio Polanco Fuentes）、巴勒斯坦驻越大使沙迪·阿布·扎尔卡（Shadi Abu Zarqa）以及越南友好组织联合会、越古友好协会、各社会团体代表、越南友好人士和旅越古巴人出席活动。
 
@@ -980,6 +1006,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 標籤：纪念古巴革命胜利68周年、越古、团结情谊、古巴、'纪念古巴革命胜利68周年、古巴'
 
+
 ---
 ### 印度海岸警卫队巡逻舰对胡志明市进行友好访问
 
@@ -987,7 +1014,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 1月1日，由莫宾·汗（Mobeen Khan）少将率领的印度海岸警卫队ICGS SAKSHAM号舰及115名军官和船员抵达龙屋—庆会国际港，开始为期3天的访问，期间将与越南海警力量在胡志明市开展友好交流活动，庆祝越南与印度建交55周年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUIkQVb6kumKOgPOOmKab44y33l-_-a-moVc8veztzTKGHmn8QZVMMTvStFu4jgqMNB7Qir01BZKJzv4Vza0_ylK8XG8fCSmVKghKMP9LMzuzQ%2F532960fa48fcd5d2328e665d8eab4cd3image003jpg-modajperes.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUIkQVb6kumKOgPOOmKab44y33l-_-a-moVc8veztzTKGHmn8QZVMMTvStFu4jgqMNB7Qir01BZKJzv4Vza0_ylK8XG8fCSmVKghKMP9LMzuzQ/532960fa48fcd5d2328e665d8eab4cd3image003jpg-modajperes.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 据越通社报道，越南海警第3区司令部训练参谋部副参谋长阮德宣中校，以及胡志明市人民委员会代表和军队内外有关职能部门代表出席了迎船仪式。
 
@@ -1001,12 +1028,13 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 標籤：莫宾·汗、Mobeen Khan、印度海岸警卫队、ICGS SAKSHAM号舰、胡志明市、友好交流、越印建交55周年、'莫宾·汗、越印建交55周年'
 
+
 ---
 ### 阿根廷共产党领导人：越南在国际论坛上的发言权日益增强
 
 *2027-01-01 18:37｜更新：2027-01-01 19:53｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUKFtIt0dv9-h5SyfQx3iAfZgouBJNv7RcNhJEtKnKoZsV_SkJBN1k1CVbL5tbzwhcHUkvink-MvMZlyjyv2x8MFRmEzOD-YjYA04y3xMvYDfy17SNTB1w-ZQeO9FPF1BdBB1b2-Ks-PEl0ry0tRpiqKLK9XwqV6k0iFABX5gTt5-aQpNUTXwnc3_YHeYBVO3ek%2Fpotal-chuyen-gia-argentina-de-cao-vai-tro-lanh-dao-cua-dang-cong-san-viet-nam-trong-giai-doan-phat-trien-moi-8982362.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUKFtIt0dv9-h5SyfQx3iAfZgouBJNv7RcNhJEtKnKoZsV_SkJBN1k1CVbL5tbzwhcHUkvink-MvMZlyjyv2x8MFRmEzOD-YjYA04y3xMvYDfy17SNTB1w-ZQeO9FPF1BdBB1b2-Ks-PEl0ry0tRpiqKLK9XwqV6k0iFABX5gTt5-aQpNUTXwnc3_YHeYBVO3ek/potal-chuyen-gia-argentina-de-cao-vai-tro-lanh-dao-cua-dang-cong-san-viet-nam-trong-giai-doan-phat-trien-moi-8982362.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 在亚太地区日益成为全球经济和政治格局演变焦点的背景下，越南正彰显其在区域合作机制中发挥主动和积极作用，同时为促进全球多边主义作出日益突出的贡献。这是阿根廷共产党国际关系书记马塞洛·罗德里格斯先生（Marcelo Rodriguez）作出的评价。
 
@@ -1020,12 +1048,13 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 標籤：阿根廷共产党国际关系书记马塞洛·罗德里格斯、阿根廷、越南、融入国际、多边主义、'阿根廷共产党国际关系书记马塞洛·罗德里格斯、多边主义'
 
+
 ---
 ### 越南着力发展银发经济
 
 *2027-01-01 16:25｜更新：2027-01-01 19:26｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIj5Wvrojx3CBCJQOP0QWd28chf6Fbc5rACvSppo5-eMQ0HhFEd3tB4WzCSzvpGdWtbJ5edkhIFzTmVFiGgftY22eryEiCnHkIGR1bsRqTl8ovCfhIj7g9pJOP6nmE0u65M%2Frmo-hinh-cham-soc-nguoi-gia-177344387090511473994-70-33-633-933-crop.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIj5Wvrojx3CBCJQOP0QWd28chf6Fbc5rACvSppo5-eMQ0HhFEd3tB4WzCSzvpGdWtbJ5edkhIFzTmVFiGgftY22eryEiCnHkIGR1bsRqTl8ovCfhIj7g9pJOP6nmE0u65M/rmo-hinh-cham-soc-nguoi-gia-177344387090511473994-70-33-633-933-crop.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越南人口老龄化进程正在加快，给社会保障、医疗卫生等领域带来诸多挑战，但如果主动转变思路，从被动应对转向积极谋划，也将开辟新的发展空间。
 
@@ -1049,6 +1078,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 標籤：越南、银发、银发经济、老年人、'越南、老年人'
 
+
 ---
 ### 义安省挖掘遗产价值 创新旅游体验
 
@@ -1056,7 +1086,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 义安省正加快推进旅游产品创新，通过推出题为“慈光”的文化、历史与精神遗产探索之旅和多项度假、康养与美食优惠套餐，提高旅游目的地在淡季的吸引力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2zpAiIWL0HUJNqhjqMICXyJ_qCQ0WvAxDacU64z4HPug%2F01-389.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2zpAiIWL0HUJNqhjqMICXyJ_qCQ0WvAxDacU64z4HPug/01-389.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 2027年元旦和丁未年春节旅游需求刺激计划不仅加强企业对接，实现服务多样化，还逐步克服旅游季节性，为全年四季旅游发展奠定基础。
 
@@ -1084,12 +1114,13 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 標籤：义安省、遗产价值、旅游、旅游产品、'义安省、旅游产品'
 
+
 ---
 ### 解除IUU“黄牌”警告：宁平省强化水产资源保护责任
 
 *2026-12-29 22:31｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEtBBS1-wvXHoaw_dvck-cMTCDFCt-vVVioSxNA6M6gSA%2Fthevangsua.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEtBBS1-wvXHoaw_dvck-cMTCDFCt-vVVioSxNA6M6gSA/thevangsua.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 面对毁灭性捕捞导致水产资源面临枯竭的风险，越南宁平省同步实施多项措施，加强捕捞活动管控、严厉打击违法行为并提高民众遵法守法意识，以实现保护水产资源、维护生态平衡及推动可持续渔业发展的目标。
 
@@ -1109,12 +1140,13 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 標籤：IUU、黄牌、宁平省、水产、'IUU、水产'
 
+
 ---
 ### 解除IUU'黄牌'警告：海防市实现全部渔船数据标准化
 
 *2026-11-03 11:25｜更新：2026-11-04 04:15｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hMa_715hn0mPdmuIOvsiwo8XG8fCSmVKghKMP9LMzuzQ%2F311tauca.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hMa_715hn0mPdmuIOvsiwo8XG8fCSmVKghKMP9LMzuzQ/311tauca.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 目前，海防市已完成VNFishbase和VNeID系统中的全部渔船数据标准化和清理工作，同时确保所有长度15米以上的渔船接入渔船航行监控系统（VMS）。该市继续加强渔船管理和捕捞活动监管，加大宣传力度，提高渔民对防范非法、不报告和不受管制（IUU）捕捞的认识和责任意识。
 
@@ -1134,12 +1166,13 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 標籤：解除IUU“黄牌”警告、IUU、海防市渔业、渔船数据标准化、渔船、'解除IUU“黄牌”警告、'
 
+
 ---
 ### 第68号决议为经济增长释放新空间
 
 *2026-05-08 09:22｜更新：2026-05-08 10:35｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHSvO_L60TO1pjZOhXSDT3GMS_j-2Xks6SYirqQK0nSxfLWAYeOzhVx1UAYSnuaCFy1glJu3Cz4vGCg1oKOvzdEac0y2GzEfWRcERKZBcDGfVJsTfiotbdk4RdMbL4ymIb2bw0RC25o3IbdCzjsWHna%2Fvnanet-khanh-hoa-phat-trien-kinh-te-tu-nhan-dong-luc-moi-cua-kinh-te-dia-phuong-8166967jpg.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHSvO_L60TO1pjZOhXSDT3GMS_j-2Xks6SYirqQK0nSxfLWAYeOzhVx1UAYSnuaCFy1glJu3Cz4vGCg1oKOvzdEac0y2GzEfWRcERKZBcDGfVJsTfiotbdk4RdMbL4ymIb2bw0RC25o3IbdCzjsWHna/vnanet-khanh-hoa-phat-trien-kinh-te-tu-nhan-dong-luc-moi-cua-kinh-te-dia-phuong-8166967jpg.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 据越通社报道，实施一年多来，越共中央政治局关于发展私营经济的第68号决议已在政策以及企业界的认知和行动方面产生了显著变化。在政府推动体制改革、削减行政手续和合规成本的背景下，这些影响正逐步显现，开辟了新的增长空间。
 
@@ -1165,12 +1198,13 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 標籤：第68号决议、经济增长、空间、私营经济、'第68号决议、私营经济'
 
+
 ---
 ### 越南外交部例行记者会：越南始终尊重各国在东海上的航海与航空自由
 
 *2026-06-04 18:55｜更新：2026-06-04 19:19｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o%2Fviet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o/viet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 6月4日下午，越南外交部发言人范秋姮在外交部例行记者会上回答记者关于中国与荷兰近期就荷兰海军护卫舰德- 鲁伊特（De Ruyter）号在越南黄沙群岛附近海域活动发表的声明提出的提问时表示：
 
@@ -1188,12 +1222,13 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 標籤：越南、东海、航空、航海、自由、越南外交部发言人、'越南、越南外交部发言人'
 
+
 ---
 ### 挖掘芒族文化价值 打造特色旅游产品
 
 *2026-12-26 22:14｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEWwDbVAyuDQwNQEByNSZqlqesEc27nI7DN-fk7MBnMxgjqqwhd7LsZRDNqmNcoyNDbqFLztHyMxcOqJxQBPh0wT7CjLKdR7l1T6ee0g24acOErxqS47gV08fF9pivZmIk%2Fvnanet-potal-phat-huy-gia-tri-van-hoa-muong-tao-suc-hut-du-lich-o-ninh-binh.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEWwDbVAyuDQwNQEByNSZqlqesEc27nI7DN-fk7MBnMxgjqqwhd7LsZRDNqmNcoyNDbqFLztHyMxcOqJxQBPh0wT7CjLKdR7l1T6ee0g24acOErxqS47gV08fF9pivZmIk/vnanet-potal-phat-huy-gia-tri-van-hoa-muong-tao-suc-hut-du-lich-o-ninh-binh.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 依托芒族文化价值优势，宁平省各地正逐步将文化转化为旅游发展资源。通过保护和传承民间艺术形式、传统习俗与特色饮食，并将其与体验活动有机结合，当地成功打造了独具魅力的旅游目的地，为民众开辟了可持续的生计发展新路径。
 
@@ -1223,6 +1258,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 標籤：芒族文化、旅游、民间艺术、传统习俗、'芒族文化、传统习俗'
 
+
 ---
 ### 顺化满怀欣喜迎接2027年新年【组图】
 
@@ -1230,39 +1266,40 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 数万名当地居民和游客涌向顺化市文化体育广场，沉浸在跨年音乐会热闹非凡的氛围中，等待着2027年新年的到来。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTyIPX66ZPo3uKIU--2-SZCk%2F02-6540.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTyIPX66ZPo3uKIU--2-SZCk/02-6540.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 12月31日晚，顺化市文化体育广场灯火辉煌，音乐响起，精彩纷呈的艺术表演轮番上演。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTzfrHbdIVqswLXxBND1BHQs%2F03-2852.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTzfrHbdIVqswLXxBND1BHQs/03-2852.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 午夜前几个小时，大批当地居民和游客聚集在活动现场，在古都中心营造出热闹的节日氛围。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTy3B6KW_H1y2jgnlWEXiVh2%2F04-9875.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTy3B6KW_H1y2jgnlWEXiVh2/04-9875.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 广场上不时响起青春洋溢的音乐旋律、引人入胜的表演，以及观众的欢呼声和掌声。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTyRzDlLF_BXcFeKhDAYyq7Z%2F05-8091.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTyRzDlLF_BXcFeKhDAYyq7Z/05-8091.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 人潮涌向舞台区域，许多家庭和年轻朋友结伴而来，在旧年的最后一晚留下难忘的回忆。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTxEkeqqWES5vsRLfzRIhIsG%2F06-8103.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTxEkeqqWES5vsRLfzRIhIsG/06-8103.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 希望新的一年会更加美好。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTzAOC1p6Y9Ubm670Cyz_1PJ%2F07-6094.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTzAOC1p6Y9Ubm670Cyz_1PJ/07-6094.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 2027 年新年倒计时艺术表演活动以盛大的音乐节形式举办，融合了现代音乐和电子舞曲。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTwMY3S5e1430BXE2_AG_SVt%2F08-3040.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTwMY3S5e1430BXE2_AG_SVt/08-3040.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 欢快的旋律和现代的音响灯光效果让成千上万的观众在每一场演出中都跟着一起唱歌、跳舞和欢呼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTyQvQjyMmQnTp3ve6fQEXRP%2F09-4072.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEK349za3nqL-StwkBJ4PTyQvQjyMmQnTp3ve6fQEXRP/09-4072.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrNXndVCa6lUlANPM9FHHBsJP0Myboy0iw36X1iM-QVZI%2F10-2427.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrNXndVCa6lUlANPM9FHHBsJP0Myboy0iw36X1iM-QVZI/10-2427.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 標籤：顺化市、2027年新年、音乐会、游客、'顺化市、游客'
+
 
 ---
 ### 琼林寺庙会：文化遗产之旅中的信仰旅游亮点
@@ -1271,13 +1308,14 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 在广宁市平溪坊仙游山的清静空间中，琼林寺庙会成为一项独具特色的精神文化活动，每逢初春吸引众多僧尼、佛教信徒及四方游客前来参加。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zJrWne0tRwrHfyjpb6VDtjVT7rejrsDlbH-Qv4OWOKSYaBzkBNK7_iWgvHGApiGF_g%2F720.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zJrWne0tRwrHfyjpb6VDtjVT7rejrsDlbH-Qv4OWOKSYaBzkBNK7_iWgvHGApiGF_g/720.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 这座古寺坐落在东潮陈区域朝历史遗迹群里，与竹林禅派的辉煌印记紧密相连。曾被誉为“第一名胜古迹”的琼林寺在煤炭之乡民众的精神生活中有着特殊地位。琼林寺庙会不仅是弘扬历史价值、缅怀先烈丰功伟绩的一系列庄严信仰仪式，而且成为一个生动的文化交流空间，充分展现东潮区域的浓厚传统文化。
 
 通过保护和弘扬独特的遗产价值，琼林寺庙会日益彰显强大吸引力，成为广宁市文化与信仰旅游体系中的热门目的地。这是每逢春节各地游客前来烧香拜佛，同时探索这片遗产之地文化底蕴与宁静景色的契机。（完）
 
 標籤：竹林禅派、琼林寺、广宁市、'竹林禅派、广宁市'
+
 
 ---
 ### 守护广宁卡龙河畔文化地标的精神之魂【视频】
@@ -1322,6 +1360,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 標籤：''
 
+
 ---
 ### 2026年出口额有望达到6000亿美元【视频】
 
@@ -1329,7 +1368,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 据越南工贸部消息，2026年最后一个月，越南货物进出口活动继续保持良好势头。2026年11月，进出口总额超过650亿美元，同比增长66.1%。值得注意的是，国内经济部门和外商直接投资（FDI）部门均实现增长。其中，11月FDI经济部门出口额达556亿美元，同比增长79%；国内经济部门出口额近100亿美元，同比增长17.5%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfKZ0a-dKAmvL7YefvkUW5x0m0jRpp8rkiDF26zAhZ-7O%2F1080.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfKZ0a-dKAmvL7YefvkUW5x0m0jRpp8rkiDF26zAhZ-7O/1080.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 今年前11个月，越南出口总额达5647亿美元，同比增长31%。同期，进出口总额达11372亿美元，同比增长35.2%；其中，进口额为5725亿美元，同比增长39.5%。
 
@@ -1342,6 +1381,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 这一前景得益于年末生产和消费活动带来的进口需求，以及企业充分利用各项自由贸易协定、积极开拓市场的能力。
 
 標籤：2026年前11个月、进出口、越南货物进出口总额、进出口贸易方案、进出口税收、'2026年前11个月、进出口税收'
+
 
 ---
 ### 2027年APEC会议为富国岛房地产市场带来新机遇【视频】
@@ -1364,6 +1404,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 標籤：APEC 2027、富国岛、房地产、经济增长、'APEC 2027、经济增长'
 
+
 ---
 ### 2026年越南国际防务展接待观众近70万人次【视频】
 
@@ -1371,7 +1412,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 12月13日下午，为期4天的2026年越南国际防务展在河内嘉林机场圆满落幕。本届展会于12月10日开幕，期间举办了多项精彩活动，吸引了广大民众和国际友人的关注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtaqYklbJRDxYAF0nL7syVXYyuDOrl8fNu2fIn6Htcv1b2%2F1080.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtaqYklbJRDxYAF0nL7syVXYyuDOrl8fNu2fIn6Htcv1b2/1080.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 本届展览面积近12.4万平方米，汇聚了众多国内外集团、企业和国防工业单位，展出大量现代化武器装备和军事技术，规模较2024年增长近24%，为历届三届之最。由越南自主研发、设计和制造的多款产品在展会上亮相，成为本届展会的一大亮点，充分展现了越南国防工业的发展进展。
 
@@ -1381,12 +1422,13 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 標籤：国际防务展、嘉林机场、武器装备、军事技术、'国际防务展、军事技术'
 
+
 ---
 ### 期待胡志明市实现突破 提升民众生活质量
 
 *2027-01-01 16:55｜更新：2027-01-01 19:25｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo1mLMG5LcOsX5Zv2vrFZTRhHkO3i02eaoDnB-9VyY4dbg%2F01-6416.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo1mLMG5LcOsX5Zv2vrFZTRhHkO3i02eaoDnB-9VyY4dbg/01-6416.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 新年曙光初现，预示着2027年将为胡志明市带来诸多新变化、成就与欢乐。在2026年努力推动经济增长和发展实现突破，同时关心民众生活、落实社会保障计划之后，迈入新的一年，胡志明市将继续朝着可持续增长的目标迈进，把经济发展与文化、社会保障和环境保护相结合；保障国防安全；加强对外工作和国际融入。
 
@@ -1418,6 +1460,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 標籤：胡志明市、生活质量、2027年、'胡志明市、2027年'
 
+
 ---
 ### 越南私营经济在全球变局中稳步前行
 
@@ -1425,7 +1468,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 在2026年全球经济多重波动背景下，越南民营经济继续保持稳定节奏，巩固其在龙头企业群体中的地位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw5HCvXzLnm7fXJpV6XmR4jMnMf9TfJgh1QEShQPmJwfFg%2F261231a06.png.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw5HCvXzLnm7fXJpV6XmR4jMnMf9TfJgh1QEShQPmJwfFg/261231a06.png.webp?w=1200&ssl=1&quality=75"></div>
 
 据越通社报道，自越南加入世界贸易组织（WTO）近20年来，越南私营企业在规模和效益上均实现长足发展，但积累能力与引领全球价值链能力之间的差距依然较大。
 
@@ -1443,6 +1486,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 標籤：私营经济、龙头企业、全球经济、'私营经济、全球经济'
 
+
 ---
 ### 莫南人在广义省森林间喜迎2027新年
 
@@ -1450,7 +1494,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 在世界各地喜迎2027新年的氛围中，广义省昆普隆乡的莫南人以悠扬的铜锣声、欢快的爽舞以及动听的莫南民歌等富有民族文化特色的方式迎接新年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUKF6gXCXQwiMgU9MTOJ2t6Xtf61Wfh1GnvIodlJo6wtDQA4GtcooJl0YRFzUDwedaRjPRyGZ8QdyoHiHfMxmxey4V8wN0sONvdByi38HYTz_Q%2Fvnanet-potal-nguoi-mo-nam-o-quang-ngai-don-chao-nam-moi-2027.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUKF6gXCXQwiMgU9MTOJ2t6Xtf61Wfh1GnvIodlJo6wtDQA4GtcooJl0YRFzUDwedaRjPRyGZ8QdyoHiHfMxmxey4V8wN0sONvdByi38HYTz_Q/vnanet-potal-nguoi-mo-nam-o-quang-ngai-don-chao-nam-moi-2027.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 在世界各地喜迎2027新年的氛围中，广义省昆普隆（Kon Plông）乡的莫南人（Mơ Nâm，色当族的一个支系）以悠扬的铜锣声、欢快的爽舞（Xoang）以及动听的莫南民歌等富有民族文化特色的方式迎接新年。
 
@@ -1470,6 +1514,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 標籤：2027新年、广义省、昆普隆乡、莫南人、民族文化、第80号决议、文化产业、'2027新年、文化产业'
 
+
 ---
 ### 北宁体育大学举行纪念胡志明主席视察学校65周年活动
 
@@ -1481,7 +1526,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 在纪念活动上，与会代表共同回顾了65年前胡志明主席视察中央体育中专（即北宁体育大学前身）这一历史性时刻。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zHAjFolDkHzXXFxMZAkaOn7LDhH7VjMHGlJPLQvAXBOh%2F261227a02.png.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zHAjFolDkHzXXFxMZAkaOn7LDhH7VjMHGlJPLQvAXBOh/261227a02.png.avif?w=1200&ssl=1&quality=75"></div>
 
 与会代表在北宁体育大学校史馆合影。（图片来源：NH）
 
@@ -1493,7 +1538,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 近年来，学校不断提高体育人才培养质量，注重人才培养，加大科学研究力度，推动科技成果应用与转让。学校干部、教师、学生和运动员积极参与各项政治任务和社会活动，服务国家举办的多项重大活动，留下了美好的印记。凭借优异成绩，学校以及众多集体和个人荣获党和国家授予的多项崇高奖励和荣誉称号。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zHAjFolDkHzXXFxMZAkaOn73wpv7zgbrd6tu1GZkC80I%2F261227a03.png.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zHAjFolDkHzXXFxMZAkaOn73wpv7zgbrd6tu1GZkC80I/261227a03.png.avif?w=1200&ssl=1&quality=75"></div>
 
 文化体育与旅游部领导向2025年竞赛运动先进单位——北宁体育大学赠送竞赛锦旗。（图片来源：NH）
 
@@ -1505,6 +1550,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 標籤：胡志明主席、北宁体育大学、'胡志明主席、北宁体育大学'
 
+
 ---
 ### 2027年U17女足亚洲杯决赛圈：越南与日本、澳大利亚和印度尼西亚同组
 
@@ -1512,7 +1558,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 据越南足协（VFF）消息，根据12月22日在马来西亚吉隆坡亚足联（AFC）总部举行的抽签结果，越南U17女足与日本、澳大利亚和印度尼西亚同分在C组。该组汇集了多支实力强劲的球队，其中包括上届亚军和一支亚洲顶级球队。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2sobXIDLqHZQJrbqGI1It-HkO3i02eaoDnB-9VyY4dbg%2F01-6660.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2sobXIDLqHZQJrbqGI1It-HkO3i02eaoDnB-9VyY4dbg/01-6660.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 抽签前，越南U17女足与菲律宾和印度同处第三档种子队，在12支参赛球队的种子排名中位列第七。亚足联的分档依据是亚足联根据各队在最近三届赛事中的排名进行积分，并据此确定种子档次。 按照分档规则，越南队将与其余三个种子档次各一支球队分在同一小组。
 
@@ -1524,12 +1570,13 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 標籤：越南足协、'越南足协'
 
+
 ---
 ### 越南老街—中国红河国际自行车赛：深化双方友谊与合作
 
 *2026-12-21 21:06｜更新：2026-12-21 22:18｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjkJz5FsdEFe7pPhwS4I7TZ2bNgmFKmNHBn7uJQdsTWag%2Fdua-xe-dap.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjkJz5FsdEFe7pPhwS4I7TZ2bNgmFKmNHBn7uJQdsTWag/dua-xe-dap.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 12月20日下午，题为“两国一赛道”的越南老街—中国红河国际自行车赛闭幕式在越南老街省老街坊举行。
 
@@ -1543,12 +1590,13 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 標籤：越南、中国、老街、红河、自行车赛、'越南、自行车赛'
 
+
 ---
 ### 从文化遗产到人民幸福
 
 *2026-12-31 23:42｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw5HCvXzLnm7fXJpV6XmR4jMhvt-PB8_z-heKhJWnLs9nw%2F261231a05.png.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw5HCvXzLnm7fXJpV6XmR4jMhvt-PB8_z-heKhJWnLs9nw/261231a05.png.webp?w=1200&ssl=1&quality=75"></div>
 
 据《越南画报》，革新40年来，越南在各领域取得了诸多重要成就，文化事业也取得了令人瞩目的进展。随着国家的发展，文化遗产日益成为一种内生资源，在得到保护和弘扬的同时，也为提升人民生活质量、维护民族文化特色、增进人民福祉发挥着积极作用。
 
@@ -1566,6 +1614,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 標籤：文化遗产、民族文化、人民福祉、'文化遗产、人民福祉'
 
+
 ---
 ### 立陶宛接任欧盟轮值主席国：肩负引领重任
 
@@ -1573,7 +1622,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 2027年1月1日，在欧盟面临诸多重大考验之际，立陶宛正式接任欧洲联盟（欧盟）理事会轮值主席国。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7g9WETSK4LJ9cRDFH9AIEHyHkO3i02eaoDnB-9VyY4dbg%2F3112litvia.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7g9WETSK4LJ9cRDFH9AIEHyHkO3i02eaoDnB-9VyY4dbg/3112litvia.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 从长期预算分配、巩固经济增长动力到平衡对外政策，在全球格局复杂多变、难以预测的背景下，立陶宛肩负着引领欧盟重塑自身地位的重任。
 

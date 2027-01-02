@@ -1,8 +1,132 @@
+### 家长为开学忙置办 辅导员：也应协助孩子适应新环境
+
+*2027-01-02 19:17｜吴佳芸*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/31430e4e5333c72780a6173c52fab7a2ac5d74a71812d236ce17881635d7efa2?w=800&ssl=1&quality=65"></div><p align="center"><em>开学在即，不少家长赶在开学前的周末带孩子买书包、文具等用品。图为淡滨尼广场的大众书局，店内设有开学季促销专区。 （吴先邦摄）</em></p>
+
+学校长假结束，新学年又要开始了，每到这个时候要数初入中小学的孩子和家长最紧张又兴奋。家长纷纷赶在开学前的周末为孩子准备好校服、文具、书本等，还同孩子一起研究迎新指南，帮助他们过渡到新的学习阶段。
+
+新年长周末过后，本地中小学星期一（1月4日）就要开学。《联合早报》记者星期六（1月2日）走访几家校服店和邻里商场，观察到不少门店推出开学促销，吸引“最后一分钟”顾客。
+
+午间的远东购物中心里，Bibi & Baba校服专卖店外有不少家长在排队。杨一（40岁）的女儿即将升中学，校服和课本早已通过学校预订，这天是陪女儿来采购学校的分院（house）衫。
+
+杨一受访时笑着说：“孩子已经放松将近三个月。前几天陆续收到迎新资料，包括班级和分院，今天就赶紧来买分院制服。”
+
+准备上学用品还是其次，女儿能否融入新环境更让她关注。“她在小学的社交圈子有男生也有女生，所以担心她可能较难适应女校的环境。”
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3d1f38d0df05439e34de6fb18bbfff50a974b347c670a3df23070030325ba3b2?w=800&ssl=1&quality=75"></div><p align="center"><em>本地校服供应商推出智能柜系统 取货效率翻倍</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/37e2fd3f573e0c3f1498e01f71620d5d8e8fb71e398cd45652a32c583c8fb406?w=800&ssl=1&quality=75"></div><p align="center"><em>校车燃油附加费采新机制 更贴近柴油价并设百分比顶限</em></p>
+
+她的女儿陈天心（13岁）则对中学生活充满期待。这个擅长画画、拉小提琴的女孩说：“只有一个相识的朋友和我一起（升入同一所中学），我希望能通过学校的课外活动，认识更多有共同兴趣和爱好的同学。”
+
+陈燕妮（44岁）的双胞胎儿子即将上小四，这天她带着大儿子来买校服，在店外排了30分钟。“哥哥长得快，前几天发现他穿不下旧校服，所以得买新的，没想到今天这么多人。”
+
+为培养孩子的独立能力，她在过去一年已尝试让他们放学后搭乘巴士回家。“今年我也会给他们智能手表，方便给家里打电话。”
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/981befa67f8a85d807b2aecb9a7515f1ed8e464ceef8648abc7f8f4641550be4?w=800&ssl=1&quality=75"></div><p align="center"><em>不少家长赶在开学前的最后周末为孩子添置新校服。在乌节路远东购物中心的这家校服专卖店，星期六中午排起长龙。（吴先邦摄）</em></p>
+
+开学除了须置办各种用品，新生和家长还可能得面对新学习环境带来的“开学焦虑”。
+
+飞跃家庭服务中心及飞跃社区服务高级顾问兼联合创办人凌展辉指出，学校里是否有认识的同学，对于孩子适应新环境至关重要。
+
+他受访时说：“若孩子性格内向，家长应关注开学初期孩子的情绪和社交状态有何变化，包括是否睡眠不好、身体不适，或者不愿意上学。”
+
+新移民妈妈陈丹阳（38岁）的儿子即将升小学。她收到分班通知后，便在家长群里认识了住在同区的其他“宝妈宝爸”，她希望通过这个群组更了解有关学校与孩子学习的情况。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e75a005ad7a74404871a557f0147c3d302eb654797bcf8e61c4f268777a4f06c?w=800&ssl=1&quality=70"></div><p align="center"><em>大众书局推出开学季促销，购买文具可享高达70%折扣。（吴先邦摄）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/047148315639a9a2e20cb94a8f524eb77a6aae11d4272c81cdad7adba7346520?w=800&ssl=1&quality=75"></div><p align="center"><em>淡滨尼世纪广场（Century Square）的Bata鞋店也推出促销活动，购买校鞋满80元可享15%折扣，满100元可享20%折扣。（吴先邦摄）</em></p>
+
+陈丹阳和丈夫这几天除了为小儿子布置新书桌，也教他如何根据课表整理课本。即将上三年级的女儿也担起“学姐”责任，与弟弟分享上课规则，如发言前要举手、不许捉弄同学等。
+
+至于即将升中学的孩子，凌展辉认为，他们会面临更多成长问题与挫折，家长应适度放手。“心理和情绪问题常在青少年阶段出现，家长应该以陪伴和接纳为主，不要总把‘早就跟你说了’挂在嘴边。”
+
+区婉娴（43岁）的儿子即将升中学，她提醒孩子要自己制定学习计划。“他也会自己上网找资料，看对哪些课外活动感兴趣，开学后就可以一一尝试。”
+
+丁云（41岁）和儿子一同选择中学志愿和选修G2或G3科目。学校假期还未结束，她儿子已开始上补习课。“毕竟是新加坡家长，怕输永远在脑子里。”
+
+標籤：开学、小学、中学、家长、学校
+
+
+---
+### 涉嫌在咖啡店用美工刀袭击男子 65岁男落网
+
+*2027-01-02 18:39｜黄俊贤*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/50a41ea538f410b402e5afcef4226d858ddc565e41261294258071b6d84815fc?w=800&ssl=1&quality=75"></div><p align="center"><em>身穿浅蓝色上衣的男子涉嫌在咖啡店砍伤黑衣男子，并在逃逸一天之后，于星期六被警方逮捕。 （视频截图）</em></p>
+
+两名男子在咖啡店起冲突，其中一人涉嫌用美工刀伤人后逃逸，隔天在蓄意伤人的罪名下被捕；伤者也在滋事打架的罪名下被捕。
+
+这起事件发生在星期五（1月1日）下午2时，地点是大巴窑中第177座组屋底层的咖啡店。
+
+新加坡警察部队星期六（2日）答复《联合早报》询问时说，警方星期五下午接到通报，指两名相信互相认识的男子在上述地点打架。
+
+一名59岁男子事后在清醒状态下送院，过后在滋事打架的罪名下被逮捕。警方也在现场起获一把美工刀。
+
+当局事后展开调查，很快便确认了持美工刀者是一名65岁男子，并于星期六在持危险武器蓄意伤人的罪名下将他逮捕。据了解，这名男子将在星期一被控。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/41694b2d85559f7509dcf1e49e86401964ece71154b284b92d99cf834be38110?w=800&ssl=1&quality=75"></div><p align="center"><em>阿叔大巴窑咖啡店刀袭男子 警方追捕中</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/06ab96c7149dcf9d16de3eae88ada9c4697b3dd1571c5b91657fc7b81a659e1a?w=800&ssl=1&quality=75"></div><p align="center"><em>涉嫌在裕廊西组屋底层持菜刀 25岁男子被捕</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f991b8b736bbfa8987094acc9b11fab3c689968a654333ed023a50e7f45c4283?w=800&ssl=1&quality=75"></div><p align="center"><em>警方到场后，在现场放置多个证物牌并拍照取证，以协助后续调查。（新明日报）</em></p>
+
+咖啡店不愿具名的员工受访时告诉《新明日报》，事发时伤者正在咖啡店喝茶和滑手机，身穿浅蓝色衣服的男子突然出现，二话不说就挥刀展开攻击。她说，两人纠缠了一阵便往外跑，持刀男子把刀收进口袋后便离开。
+
+根据闭路电视画面，身穿浅蓝色上衣的男子走到黑衣男子面前后，把手伸进包包取出刀子，便展开攻击。
+
+黑衣男子起初还没反应过来，直到对方接连挥动刀子数次，才站起身来反抗。穿着浅蓝色上衣的男子一度尝试把黑衣男子推倒但没成功，自己反而跌坐地上，被黑衣男子踹了几脚。两人过后继续打斗，在场食客见状纷纷走避。
+
+標籤：民生民声、咖啡店、蓄意伤人、打架、新加坡警察部队
+
+
+---
+### 全电动货船试航时失去动力 撞船沉没无人受伤
+
+*2027-01-02 18:20｜卢慧菁*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e4476033d34755db2ac93c3f8a5c00b11f507bc94c0fc495acdc0f7094ed96e9?w=800&ssl=1&quality=75"></div><p align="center"><em>云升绿色科技旗下电动货船Hydromover 002，去年12月28日试航时失去动力在我国水域沉没，所幸船员安全脱险无人受伤。 （Black Box Maritime视频截图）</em></p>
+
+一艘在新加坡建造的全电动货船，星期一（12月28日）在我国水域试航时突然失去动力，撞上一艘停泊的燃油补给驳船，随后进水沉没。船上人员全数安全脱险，无人受伤。
+
+新加坡海事及港务管理局 发言人星期六（1月2日）答复《联合早报》询问时证实，当局于去年12月28日下午约5时30分接获事故通报，涉事电动船为Hydromover 002。海事局正在调查事故。
+
+出事货船隶属马来西亚云升控股旗下云升绿色科技（Yinson GreenTech）的海事电动化业务marinEV。云升绿色科技早前在职场社交平台LinkedIn发文说，货船在试航期间失去动力后撞上驳船。
+
+贴文指出，事发时船员遵守紧急应变和安全程序，并与海事局等相关单位密切配合。
+
+云升绿色科技发言人答复《联合早报》询问时说，公司正与海事局及其他相关单位密切合作，拟定沉船打捞方案，同时进一步调查事故的性质、原因及影响。由于调查仍在进行，公司现阶段不便进一步置评，待掌握更多确切信息后，将通过官方渠道对外公布。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/23570cf284e4c5ea6d1fca752c4ab503540163e2b4417951605848dcef280498?w=800&ssl=1&quality=75"></div><p align="center"><em>海事局扩大监管范围 加强网安应对数码化挑战</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/228406d013ff18394021e28b4d062f2b8af722232d3c119b5c203c7959a601ff?w=800&ssl=1&quality=75"></div><p align="center"><em>新加坡注册货船碰撞新泽西州大桥 交通一度中断无人受伤</em></p>
+
+网上流传的视频显示，出事货船在另一艘船旁逐渐倾斜，船尾率先没入水中，船首一度高高翘起，最终整艘船沉入海中。
+
+根据海事追踪平台VesselTracker，货船失去动力后，在强劲水流的作用下漂移，撞上一艘名为Pearl Lavender的船，导致船体破损进水。
+
+云升绿色科技2023年11月推出我国首艘全电动货船Hydromover，并在2025年10月推出第二代Hydromover 2.0。据了解，出事的Hydromover 002是第二代系列五艘电动轻型货船之一。
+
+根据公司当时发布的文告，新一代货船采用铝制双体船设计，船身长23.4米、宽7.6米，最多可运载25公吨货物。
+
+与第一代货船相比，新一代货船的续航力增至原来的三倍，最远可航行130海里，足以覆盖新加坡港口水域内的所有锚地。载货能力也提高25%，充满电所需时间不到两小时。
+
+为推动海事业减碳，新加坡规定，从2030年起所有新投入本地运营的港务船舶都须采用全电动设计，或使用净零排放燃料。
+
+海事局今年1月起，开放让业者申请“ 电动港务船舶率先采用计划 ”（Early Adopter Scheme for Electric Harbour Craft）补贴。每艘符合条件的小型电动船可获最高15万元补贴，较大型船只则可获最高25万元。
+
+海事局去年10月公布的数据显示，新加坡港口有超过1600艘燃油船在运作，全电动船则仅有约10艘。
+
+標籤：海事局、新加坡海事及港务管理局、沉船事故
+
+
+---
 ### 菜燕店祖孙先后抗癌 95岁外婆不只延续美味更是外孙精神支柱
 
 *2027-01-02 17:28｜黄宇璇*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0add7fe42399045833280aa43ac1ca845906a85eed13742de1e6f2865349d6e3%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>95岁的郑观英不只是店里的“活招牌”，更是外孙陈瀚荣在抗癌路上坚持下去的精神支柱。 （曾坤顺摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0add7fe42399045833280aa43ac1ca845906a85eed13742de1e6f2865349d6e3?w=800&ssl=1&quality=75"></div><p align="center"><em>95岁的郑观英不只是店里的“活招牌”，更是外孙陈瀚荣在抗癌路上坚持下去的精神支柱。 （曾坤顺摄）</em></p>
 
 95岁的郑观英每天到菜燕店帮忙，招呼顾客、分饼干找人试吃，对此乐此不疲。对菜燕店老板陈瀚荣来说，外婆不只是店里的“活招牌”，更是他在 抗癌 路上坚持下去的精神支柱。
 
@@ -14,11 +138,11 @@
 
 她从不觉得在店里帮忙很辛苦，反而觉得待在家里更闷，因此只要能帮上女儿和外孙，她都义无反顾。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1033aca8836e5946d240085e88a6c84d51f40bb5bd469f560021b02c929c813d&q=75"></div><p align="center"><em>为生者起舞 为逝者守护尊严 抗癌母亲拥抱当下</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1033aca8836e5946d240085e88a6c84d51f40bb5bd469f560021b02c929c813d?w=800&ssl=1&quality=75"></div><p align="center"><em>为生者起舞 为逝者守护尊严 抗癌母亲拥抱当下</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fd45f199e1a8d53fac9442e39f2c379fbb78fdc11bd8c318041a6cd73190d5706&q=75"></div><p align="center"><em>女儿开店卖菜燕 95岁母亲成活招牌</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/d45f199e1a8d53fac9442e39f2c379fbb78fdc11bd8c318041a6cd73190d5706?w=800&ssl=1&quality=75"></div><p align="center"><em>女儿开店卖菜燕 95岁母亲成活招牌</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0121c64124f95333b8e9c9ad263098bdcf71f4faf212be5c17bab628569c6703&q=75"></div><p align="center"><em>面对不同年龄层和背景的顾客，95岁的郑观英总是笑脸迎人，主动打招呼、聊上几句，有时还会热情地拥抱顾客。（曾坤顺摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0121c64124f95333b8e9c9ad263098bdcf71f4faf212be5c17bab628569c6703?w=800&ssl=1&quality=75"></div><p align="center"><em>面对不同年龄层和背景的顾客，95岁的郑观英总是笑脸迎人，主动打招呼、聊上几句，有时还会热情地拥抱顾客。（曾坤顺摄）</em></p>
 
 鲜为人知的是，店里冰柜中各式精致的立体造型菜燕，全都出自她的外孙陈瀚荣（37岁）之手。左臂有纹身、身形壮实的陈瀚荣曾是一名调酒师，他笑说：“别人都说我看起来像吃菜燕的，而不是负责制作的。”
 
@@ -26,7 +150,7 @@
 
 起初，陈瀚荣跟着母亲学习基本制作技巧，后来为了让产品更多样化，吸引年轻顾客，他开始尝试制作立体造型和客制化菜燕蛋糕。由于相关课程不多，他大多靠自己摸索，不断尝试新的设计。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F74d2bf9b7c31d480b01a599b391f07a801946515e60eaf2cd79e94c9b0bb15eb&q=75"></div><p align="center"><em>起初，陈瀚荣跟着母亲学习基本制作技巧，后来为了让产品更多样化，吸引年轻顾客，也开始尝试制作立体造型和客制化菜燕蛋糕。（曾坤顺摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/74d2bf9b7c31d480b01a599b391f07a801946515e60eaf2cd79e94c9b0bb15eb?w=800&ssl=1&quality=75"></div><p align="center"><em>起初，陈瀚荣跟着母亲学习基本制作技巧，后来为了让产品更多样化，吸引年轻顾客，也开始尝试制作立体造型和客制化菜燕蛋糕。（曾坤顺摄）</em></p>
 
 他说，菜燕看似简单，要做成立体造型却不容易。它不像一般蛋糕，可以通过挤压或捏塑来塑造形状。有些设计没有现成模具，他必须先计算尺寸，再将菜燕切割成不同形状，最后组合起来。简单的花朵造型约半小时便能完成，复杂的客制作品则可能耗时一星期。
 
@@ -36,7 +160,7 @@
 
 陈瀚荣自小由外婆带大，与外婆感情深厚。他记得，外婆在他年幼时也曾患癌，但面对病痛依然开朗，很少抱怨。过去，他或许无法完全体会外婆经历的苦楚，直到自己确诊血癌并接受治疗，他才更深刻地体会到外婆当年的不易。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3df881fe45b0801741af28a0df0652e118564618ab004455ec408d458d91f871&q=75"></div><p align="center"><em>陈瀚荣自小由外婆照顾长大，与外婆感情深厚。（曾坤顺摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3df881fe45b0801741af28a0df0652e118564618ab004455ec408d458d91f871?w=800&ssl=1&quality=75"></div><p align="center"><em>陈瀚荣自小由外婆照顾长大，与外婆感情深厚。（曾坤顺摄）</em></p>
 
 外婆面对病痛时展现的坚强，成为他抗癌期间的重要鼓励。每当想到外婆经历困难后依然积极面对生活，他便更有勇气坚持下去。“她的战斗力真的很强。”
 
@@ -44,12 +168,13 @@
 
 標籤：民生民声、抗癌、血癌、癌症
 
+
 ---
 ### 中东战事再起 新加坡外交部吁国人暂缓前往中东
 
 *2027-01-02 17:08｜李庚洧*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F33e3ef3437154ea1807ded047f9c70f646aefc580bacf615c9601f1bc64b4999%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>外交部发言人星期六（1月2日）发声明指出，我国对中东战事重启，以及冲突可能扩大至整个区域深表关切。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/33e3ef3437154ea1807ded047f9c70f646aefc580bacf615c9601f1bc64b4999?w=800&ssl=1&quality=75"></div><p align="center"><em>外交部发言人星期六（1月2日）发声明指出，我国对中东战事重启，以及冲突可能扩大至整个区域深表关切。 （路透社）</em></p>
 
 中东战事再起，鉴于领空可能关闭、航班可能取消，新加坡外交部建议国人暂缓前往中东的行程，并提醒目前已在当地的国人保持警惕，密切关注事态发展，遵从当地政府指示，并考虑趁仍可搭乘商业交通工具时离开。
 
@@ -61,9 +186,9 @@
 
 外交部强烈建议在中东的国人通过外交部网站进行电子登记，以便外交部在必要时与他们取得联系。公众可在外交部网站查阅最新旅游建议与通知。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2e396c5927f0abbe00f31323fb1aad9ca1f38f940e11067f889e08483792b9fb&q=75"></div><p align="center"><em>伊朗最高国家安全委员会副秘书遭袭身亡</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2e396c5927f0abbe00f31323fb1aad9ca1f38f940e11067f889e08483792b9fb?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗最高国家安全委员会副秘书遭袭身亡</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1796050334a8ff066b100e358e1e094c331c241104f2a9f612cbd0a4d33683aa&q=75"></div><p align="center"><em>穆杰塔巴生死不明 学者：伊朗政权难靠“斩首”瓦解</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1796050334a8ff066b100e358e1e094c331c241104f2a9f612cbd0a4d33683aa?w=800&ssl=1&quality=75"></div><p align="center"><em>穆杰塔巴生死不明 学者：伊朗政权难靠“斩首”瓦解</em></p>
 
 卡塔尔星期六清晨向当地居民发出警报，阿拉伯联合酋长国同日清晨也启动导弹警报。新加坡驻两国大使馆呼吁当地的新加坡公民保持警惕，遵从当地政府指示。
 
@@ -77,26 +202,27 @@
 
 標籤：美伊冲突、中东局势、外交部、大使馆、卡塔尔、阿联酋
 
+
 ---
 ### 试管婴儿技术难逆转卵子老化 女性年龄越大成功率越低
 
 *2027-01-02 17:08｜黄银川*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7eacb522f0cf99fe05f5b59652c4f7c43ff2d99f0590e5846233c9adbf2953a0%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>体外受精技术虽能协助夫妇受孕，但女性年龄越大，卵子在质与量方面也逐渐下降，影响试管婴儿的成功率。 （示意图／ISTOCKPHOTO）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7eacb522f0cf99fe05f5b59652c4f7c43ff2d99f0590e5846233c9adbf2953a0?w=800&ssl=1&quality=75"></div><p align="center"><em>体外受精技术虽能协助夫妇受孕，但女性年龄越大，卵子在质与量方面也逐渐下降，影响试管婴儿的成功率。 （示意图／ISTOCKPHOTO）</em></p>
 
 试管婴儿 技术不断进步，仍难以逆转女性卵子老化。保健卫生部数据显示，女性年龄越大，体外受精受孕成功率越低。
 
 若夫妇无生殖相关病史，妻子不到35岁，尝试一年未怀上，可咨询医生；35岁以后，尝试半年不成功就建议求医。及早求医可以提前了解生育状况并规划生育时间。
 
-健卫部今年10月答复国会议员的提问时透露，年龄和潜在病史仍要比体外受精（In-vitro fertilisation，简称IVF，也称“试管婴儿”）周期次数更能影响受孕成功率。当局提供的数据显示，35岁至39岁女性接受体外受精成功率为18.4%；到了40岁降至12.1%，42岁再降至7.8%，44岁成功率只有3.7%。
+健卫部去年10月答复国会议员的提问时透露，年龄和潜在病史仍要比体外受精（In-vitro fertilisation，简称IVF，也称“试管婴儿”）周期次数更能影响受孕成功率。当局提供的数据显示，35岁至39岁女性接受体外受精成功率为18.4%；到了40岁降至12.1%，42岁再降至7.8%，44岁成功率只有3.7%。
 
 健卫部发言人答复《联合早报》询问时说，上述数据是根据2019年至2023年间所有持牌辅助生殖中心的数据计算所得。公立与私人辅助生殖中心的成功率相近，所呈现的趋势也与澳大利亚和新西兰等国的国际数据一致。
 
 康盛医疗中心妇产科顾问医生邓素珍受访时说：“女性自出生的卵子数量就是有限的。年龄越大，余下卵子的数量和质量都会下降。大龄女子的老化卵子容易出现染色体异常，会影响胚胎发育，降低受孕机会，流产的风险也会更高。体外受精术无法逆转卵子的自然老化，所以疗程是否见效，年龄终究是主因。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F09c8999c596716ae727d5d248aabc7ed5c080298014777fc77f9a4b91b081304&q=75"></div><p align="center"><em>三女儿是甜蜜负担也是依靠 陪伴孩子快乐成长</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/09c8999c596716ae727d5d248aabc7ed5c080298014777fc77f9a4b91b081304?w=800&ssl=1&quality=75"></div><p align="center"><em>三女儿是甜蜜负担也是依靠 陪伴孩子快乐成长</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F480b951a9ad6e77f383eb985afdedcead4260a890eafc5eec64dad880e96689c&q=75"></div><p align="center"><em>怕你不想生？更怕你生不出！关于胚胎师的五个奇葩问题</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/480b951a9ad6e77f383eb985afdedcead4260a890eafc5eec64dad880e96689c?w=800&ssl=1&quality=75"></div><p align="center"><em>怕你不想生？更怕你生不出！关于胚胎师的五个奇葩问题</em></p>
 
 她说明，女性的生育能力一般到了30岁就开始下降；过了35岁，下降速度加快；40岁以后更明显。不过，生育能力不会在女性一过35岁突然急转直下，而是因人而异的渐进过程。
 
@@ -122,12 +248,13 @@
 
 標籤：保健卫生部、康盛医疗集团、试管婴儿、生育率、生育、医生、怀孕
 
+
 ---
 ### 跨岛线工程兼顾生态保护 陆交局首设生物多样性培训中心
 
 *2027-01-02 17:00｜黄佳琪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd4fb6dbcb0d5a094654724ee14029ecc92ce3a6c4954ad9d4fca92887e2f6332%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>生物多样性培训中心展示陆交局在跨岛线工程中，各种与生态环境有关的考量，包括蚊虫病媒控制、防止土地侵蚀、食物残渣处理等。 （叶振忠摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d4fb6dbcb0d5a094654724ee14029ecc92ce3a6c4954ad9d4fca92887e2f6332?w=800&ssl=1&quality=75"></div><p align="center"><em>生物多样性培训中心展示陆交局在跨岛线工程中，各种与生态环境有关的考量，包括蚊虫病媒控制、防止土地侵蚀、食物残渣处理等。 （叶振忠摄）</em></p>
 
 从防止野生动物取得人类食物的垃圾桶设计，到增设动物专用过道等， 陆路交通管理局 在建造 地铁 跨岛 线 时，无论大小细节都考虑到工程对自然生态环境的影响，竭尽所能把影响减至最低。
 
@@ -139,33 +266,33 @@
 
 为降低对生态环境的影响，陆交局严禁在自然保护区内进行地面施工，也注重防止土壤侵蚀措施，同时指导工作人员如何缓解人兽冲突。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F241dd07e78293af8365e86a54ad713bd63b3ad8ed8dfa1e0a41a68c7054a5539&q=75"></div><p align="center"><em>跨岛线隧道深入自然保护区地底下80米 为我国最深地铁线</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/241dd07e78293af8365e86a54ad713bd63b3ad8ed8dfa1e0a41a68c7054a5539?w=800&ssl=1&quality=75"></div><p align="center"><em>跨岛线隧道深入自然保护区地底下80米 为我国最深地铁线</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc4a533dc47e4593e0cf5b32bf397d18f2faf1b8c985881d63b66ad2ff0057a22&q=75"></div><p align="center"><em>本地首用大直径钻凿机开挖地铁隧道 跨岛线工程效率提高</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c4a533dc47e4593e0cf5b32bf397d18f2faf1b8c985881d63b66ad2ff0057a22?w=800&ssl=1&quality=75"></div><p align="center"><em>本地首用大直径钻凿机开挖地铁隧道 跨岛线工程效率提高</em></p>
 
 例如，当局特别定制可生物降解（biodegradable）的防侵蚀毯。相较于传统塑料制的网布，这种椰衣或黄麻材料同样可发挥防止土壤侵蚀作用，但较容易断裂，万一野生动物受困其中，可得以挣脱。
 
 另外，团队反复改良工地内垃圾桶设计，以避免食物气味吸引动物误闯工地；从增设铁架限制桶盖开关，到在盖上添置重量，最后还别具匠心，善用回收木材设计木箱隐藏式垃圾桶。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5f45aefce1f73f3acca88b2ffe597aa55db0dcf7af3fd38ec4058aee38a52768&q=75"></div><p align="center"><em>为避免食物气味吸引动物误闯工地，工作人员须确保食物残渣与包装处理妥当，野生动物无法轻易接触到食余垃圾。图为陆交局团队设计的各种垃圾桶，从增设铁架限制桶盖开关（红桶），到在盖上添置重量（绿桶），最后还善用再循环材料设计木箱隐藏式垃圾桶。（叶振忠摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5f45aefce1f73f3acca88b2ffe597aa55db0dcf7af3fd38ec4058aee38a52768?w=800&ssl=1&quality=75"></div><p align="center"><em>为避免食物气味吸引动物误闯工地，工作人员须确保食物残渣与包装处理妥当，野生动物无法轻易接触到食余垃圾。图为陆交局团队设计的各种垃圾桶，从增设铁架限制桶盖开关（红桶），到在盖上添置重量（绿桶），最后还善用再循环材料设计木箱隐藏式垃圾桶。（叶振忠摄）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5c2555c0fbbd9c235d081cc5cdbaed1c5d163a545b628ee171959c5b0906ae33&q=75"></div><p align="center"><em>团队最终采用隐藏式垃圾桶，把垃圾桶藏在木质箱里。野生动物无法轻易掀起箱盖，也不能把木箱推倒。（叶振忠摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5c2555c0fbbd9c235d081cc5cdbaed1c5d163a545b628ee171959c5b0906ae33?w=800&ssl=1&quality=65"></div><p align="center"><em>团队最终采用隐藏式垃圾桶，把垃圾桶藏在木质箱里。野生动物无法轻易掀起箱盖，也不能把木箱推倒。（叶振忠摄）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa78451150c65109604ccabcbc70ff147799ca0875128d5d455ed5e90ea4d2011&q=75"></div><p align="center"><em>工程期间，重型车辆频繁进出工地，或危及野生动物安全。陆交局在工地附近两处增设动物专用过道，以降低动物面对的风险。（李冠卫摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a78451150c65109604ccabcbc70ff147799ca0875128d5d455ed5e90ea4d2011?w=800&ssl=1&quality=75"></div><p align="center"><em>工程期间，重型车辆频繁进出工地，或危及野生动物安全。陆交局在工地附近两处增设动物专用过道，以降低动物面对的风险。（李冠卫摄）</em></p>
 
 为降低动物面对的路杀风险，陆交局分别在美丽道通道和岛屿俱乐部路（Island Club Road）附近设置涵管式（culvert）动物过道和绳桥，引导动物安全通行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3d89428eb6284fa40e4fa913f240f81008054864cbb7a8b40e115edbd5c9f280&q=75"></div><p align="center"><em>其中一个动物专用道是岛屿俱乐部路附近的绳桥，主要让树栖动物安全通行。（李冠卫摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3d89428eb6284fa40e4fa913f240f81008054864cbb7a8b40e115edbd5c9f280?w=800&ssl=1&quality=75"></div><p align="center"><em>其中一个动物专用道是岛屿俱乐部路附近的绳桥，主要让树栖动物安全通行。（李冠卫摄）</em></p>
 
 陆交局也在周围部署摄像机，以及音量、灯光和尘土监测仪，以密切观察区内生态活动。从中收集的数据将有助于持续推动可持续施工实践，尤其是处在环境敏感区的项目。
 
 陆交局向《联合早报》提供的照片显示，穿山甲（Pangolin）和猕猴等动物都使用了这两处的动物过道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdd233dec75c467c690961dccaefb3e94c970dd802242a744e8742c7611d80792&q=75"></div><p align="center"><em>猕猴等动物使用岛屿俱乐部路附近的绳桥通行，并在陆交局的摄像机前逗留。（陆交局提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dd233dec75c467c690961dccaefb3e94c970dd802242a744e8742c7611d80792?w=800&ssl=1&quality=75"></div><p align="center"><em>猕猴等动物使用岛屿俱乐部路附近的绳桥通行，并在陆交局的摄像机前逗留。（陆交局提供）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F799b14505c2eb313b570bef1dbb97372e282c915a39201eff123b97849014baf&q=75"></div><p align="center"><em>陆交局的摄像机拍到穿山甲等野生动物使用涵管式动物通道。 （陆交局提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/799b14505c2eb313b570bef1dbb97372e282c915a39201eff123b97849014baf?w=800&ssl=1&quality=75"></div><p align="center"><em>陆交局的摄像机拍到穿山甲等野生动物使用涵管式动物通道。 （陆交局提供）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faf3b8997079c3245c3f570e64a8b4e56778bcca9f5eb5bd7c5e583fba6a2c777&q=75"></div><p align="center"><em>生物多样性培训中心里的地图显示，跨岛线隧道几乎沿着自然保护区里路面上的徒步道弯曲建造，而非采取距离最短的直线。这是为了减少砍伐树木的需要。（叶振忠摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/af3b8997079c3245c3f570e64a8b4e56778bcca9f5eb5bd7c5e583fba6a2c777?w=800&ssl=1&quality=75"></div><p align="center"><em>生物多样性培训中心里的地图显示，跨岛线隧道几乎沿着自然保护区里路面上的徒步道弯曲建造，而非采取距离最短的直线。这是为了减少砍伐树木的需要。（叶振忠摄）</em></p>
 
 另外，跨岛线隧道几乎沿着自然保护区里路面上的徒步道弯曲建造，而非采取距离最短的直线，以减少砍伐树木的需要。
 
@@ -179,87 +306,87 @@
 
 標籤：陆路交通管理局、跨岛地铁线、跨岛线、地铁、生态保护、动物
 
+
 ---
-### 跨岛线隧道深入自然保护区地底下80米 为我国最深地铁线
+### 跨岛线隧道深入自然保护区地底80米 为我国最深地铁线
 
 *2027-01-02 17:00｜黄佳琪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2d89de6a58b964484facb2db60b56f2fab72a317573aeed6b7de2ce98cb84a44%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>媒体日前首次受邀参观位于中央集水区自然保护区地底下的跨岛线隧道工地。陆交局工程团队代表全程花了约四小时，向媒体解释不同土壤条件，以及相应的挖掘方式。图为使用大直径隧道钻凿机开挖的隧道，横断面直径长达12.78米，相当于组屋四层楼高。 （叶振忠摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2d89de6a58b964484facb2db60b56f2fab72a317573aeed6b7de2ce98cb84a44?w=800&ssl=1&quality=75"></div><p align="center"><em>媒体日前首次受邀参观位于中央集水区自然保护区地底下的跨岛线隧道工地。陆交局工程团队向媒体讲解不同的土壤条件，以及相应的挖掘方式。图为使用大直径钻凿机开挖的隧道，横断面直径长达12.78米，相当于组屋四层楼高。 （叶振忠摄）</em></p>
 
-地铁跨岛线 有约2公里长的隧道穿过中央集水区自然保护区地底下。为减少对地面自然生态环境的影响，部分隧道深至地底下80米，相当于组屋约25层楼的高度，是我国迄今最深的地铁隧道。
+地铁跨岛线 其中一段约两公里长的隧道，从中央集水区自然保护区地下穿过。为减少对地面自然生态环境的影响，部分隧道深入地下80米，相当于组屋约25层楼的高度，是我国迄今最深的地铁隧道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F941fe425fe739530d385a694818e65274dc79853b894a5371a48451d513c8485&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c104c83ad7cb30a004d215c2004b932053fdf44f13b4c3f38a41f6984dcc9b96?w=800&ssl=1&quality=75"></div>
 
-穿过中央集水区自然保护区地底下的隧道，介于光明山转换站（CR13）和武吉知马马城原址附近的CR14站（未命名）之间。 陆路交通管理局 日前首次邀请媒体参观项目工地，并汇报现阶段工程进度，以及当局采取的生态保护措施。
+穿过中央集水区自然保护区的地下隧道，介于光明山转换站（CR13）和武吉知马马城原址附近、尚未命名的CR14站之间。 陆路交通管理局 日前首次邀请媒体参观项目工地，介绍工程进度，以及当局采取的生态保护措施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faffeff1bc3a81b574f1528d8982af8ad82fcda5a96390ef946580e952411c946&q=75"></div><p align="center"><em>图为地深约50米的隧道钻凿机始发井（launch shaft）。这项工程最深处位于地底下80米，相当于组屋25层楼高。（叶振忠摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/affeff1bc3a81b574f1528d8982af8ad82fcda5a96390ef946580e952411c946?w=800&ssl=1&quality=75"></div><p align="center"><em>深达地下约50米的地铁跨岛线隧道钻凿机始发井（launch shaft）。这项工程最深处位于地下80米，深度相当于组屋25层楼高。（叶振忠摄）</em></p>
 
-陆交局发言人答复《联合早报》询问时说，光明山站与CR14站之间的隧道长约5公里。这项工程于2025年5月动工，其中位于中央集水区自然保护区地底下的隧道挖掘作业，则始于2026年8月。
+陆交局发言人答复《联合早报》询问时说，光明山站与CR14站之间的隧道长约5公里。这项工程于2025年5月动工，其中位于中央集水区自然保护区地底的隧道挖掘作业则始于2026年8月。
 
 目前，当局已完成约1.6公里的隧道挖掘工作。
 
-据陆交局统计，中央集水区自然保护区内共有超过500种动物和逾1600种植物，属于本地环境敏感区。因此自然保护区内不会进行任何地面工程，地下工程也深至约80米，以降低对生态环境的影响。
+据陆交局统计，中央集水区自然保护区内共有超过500种动物和逾1600种植物，属于本地环境敏感区。自然保护区内因此不会进行任何地面工程，地下作业则深约80米，以降低对生态环境的影响。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F00037b68cfa9e1561cf8c9388aab8e2cefd881ea793a745b9de046974deabcea&q=75"></div><p align="center"><em>跨岛线工程兼顾生态保护 陆交局首设生物多样性培训中心</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/00037b68cfa9e1561cf8c9388aab8e2cefd881ea793a745b9de046974deabcea?w=800&ssl=1&quality=75"></div><p align="center"><em>跨岛线工程兼顾生态保护 陆交局首设生物多样性培训中心</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc4a533dc47e4593e0cf5b32bf397d18f2faf1b8c985881d63b66ad2ff0057a22&q=75"></div><p align="center"><em>本地首用大直径钻凿机开挖地铁隧道 跨岛线工程效率提高</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c4a533dc47e4593e0cf5b32bf397d18f2faf1b8c985881d63b66ad2ff0057a22?w=800&ssl=1&quality=75"></div><p align="center"><em>本地首用大直径钻凿机开挖地铁隧道 跨岛线工程效率提高</em></p>
 
-为减少地铁隧道整体占用的土地空间，这段隧道采用直径达12.78米，相当于组屋四层楼高的大直径泥浆隧道钻凿机开挖。这也是本地所有地铁项目中，迄今使用的最大型钻凿机。
+为减少地铁隧道整体占用的土地空间，光明山站与CR14站之间大部分的隧道采用直径达12.78米、相当于组屋四层楼高的大直径泥浆隧道钻凿机开挖。这也是本地所有地铁项目中，迄今使用的最大型钻凿机。
 
 大直径隧道钻凿机挖掘的隧道横断面面积较大，工程团队只需在隧道中央竖起间隔墙，就可把隧道一分为二，隔成一对双向轨道。
 
-在一般地铁工程中，当局通常采用直径约6米的钻凿机进行两次挖掘作业，分别挖通两条较小的平行隧道，之后各建造一条地铁轨道。
+在一般地铁工程中，当局通常采用直径约6米的钻凿机进行两次挖掘作业，挖通两条较小的平行隧道，然后各铺设一条地铁轨道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa4af82660293767f8747a18fa1bc4436011d8dde8920f959e67a30ffe775d359&q=75"></div><p align="center"><em>隧道钻凿机操作员须24小时在地底下的控制室监控器材状态，即便是非施工期间，也须有人在场。（叶振忠摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a4af82660293767f8747a18fa1bc4436011d8dde8920f959e67a30ffe775d359?w=800&ssl=1&quality=75"></div><p align="center"><em>隧道钻凿机操作员须24小时在地底下的控制室监控器材状态，即便是非施工期间，也须有人在场。（叶振忠摄）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa6e24da2738c904ecb7669ad304a2b601f19f7dc890231a5a6358bf5ee76e1c3&q=75"></div><p align="center"><em>媒体受邀参观大直径隧道钻凿机，旁观机器如何在开挖一段隧道后，在坑道内墙装上一片片衬砌。共有四段跨岛线—榜鹅延长线隧道采用大直径隧道钻凿机开挖，光明山站与CR14站之间隧道采用的钻凿机，是目前直径最大的。（叶振忠摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a6e24da2738c904ecb7669ad304a2b601f19f7dc890231a5a6358bf5ee76e1c3?w=800&ssl=1&quality=75"></div><p align="center"><em>大直径隧道钻凿机在开挖一段隧道后，即在坑道内墙装上一片片衬砌。跨岛线—榜鹅延长线共有四段隧道采用大直径隧道钻凿机开挖，光明山站与CR14站之间隧道采用的钻凿机，是目前直径最大的。（叶振忠摄）</em></p>
 
 挖掘工程面对的挑战之一，是钻凿机刀盘被坚硬岩石严重磨损。工作人员须频繁检查和替换刀盘等工具，每片刀盘重达200公斤。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F60e1630d4d405e866a999afe5b25c2fd2e50d410c414abcd4158a78a9dcd9af2&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8721ad1526dbbcdc7f17712a8f906d0ff2b1fb98776af637dfa7a9adc257cd82?w=800&ssl=1&quality=60"></div>
 
-通常，隧道内部修建与铺设工作都是待整条隧道挖通后才展开。不过，陆交局开创先例，在这段5公里长的隧道首次挖掘与铺设并进，以提高工程效率。
+陆交局也开创先例，在这段5公里长的隧道首次挖掘与铺设并进，以提高工程效率。隧道内部的修建与铺设工作一般都是待整条隧道挖通后才展开，但工程团队这次采用特定器材作为栈桥，一边在已挖掘的空间铺设形成隧道底部的仰拱（invert），一边操作钻凿机继续向前挖掘。
 
-工程团队采用特定器材作为栈桥，以便一边在已挖掘的空间铺设形成隧道底部的仰拱（invert），一边操作钻凿机继续向前挖掘。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d5e8c5c953aea6d87789b0f53e2a49cd6e284c1981a41c24971269a3176114bb?w=800&ssl=1&quality=75"></div><p align="center"><em>陆交局首次挖掘与铺设隧道并进，以加快工程进度。隧道挖掘作业分段进行，每段挖掘工作完成后，工人会在确保表面干燥、检查一切无误后，灌入浇筑铺设形成隧道底部的仰拱。同时，隧道钻凿机可继续在另一端向前开挖，节省时间。（叶振忠摄）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd5e8c5c953aea6d87789b0f53e2a49cd6e284c1981a41c24971269a3176114bb&q=75"></div><p align="center"><em>陆交局首次挖掘与铺设隧道并进，以加快工程进度。隧道挖掘作业分段进行，每段挖掘工作完成后，工人会在确保表面干燥、检查一切无误后，灌入浇筑铺设形成隧道底部的仰拱。同时，隧道钻凿机可继续在另一端向前开挖，节省时间。（叶振忠摄）</em></p>
-
-陆交局说：“采用仰拱浇筑栈桥（invert casting bridge），允许隧道掘进与仰拱铺设同步进行，无须先后作业，从而提高施工效率。后续工程也可提早展开，包括在大直径隧道内安装分隔东向与西向轨道的间隔墙。”
+陆交局说：“仰拱浇筑栈桥（invert casting bridge）使隧道掘进与仰拱铺设得以同步进行，而不是依次展开，从而提高施工效率。后续工程也可提早展开，包括在大直径隧道内安装分隔东向与西向轨道的间隔墙。”
 
 由于这是陆交局首次采用这类并进作业方式，当局无法提供具体节余时间。
 
-在靠近CR14站这一端，陆交局因应土壤条件与地铁站岛式月台（即轨道在两侧，站台在中间）的结构，采用矿山法（mined tunneling）挖掘183米长的隧道。这是目前我国地铁网络中，最长一段采用矿山法开挖的隧道。
+在靠近CR14站的一端，陆交局因应土壤条件与地铁站岛式月台（即轨道在两侧，站台在中间）的结构，采用矿山法（mined tunneling）挖掘183米长的隧道。这是目前我国地铁网络中，采用矿山法开挖的最长一段隧道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa4e7b84a9b312223c5afa95031d3480afc1d64567bc726769bd83c79c93dabc7&q=75"></div><p align="center"><em>在靠近CR14站这一端，陆交局采用矿山法（mined tunneling）挖掘183米长的隧道。坑洞横断面约为10米高、8米宽。图中显示的只是隧道上半部分。（叶振忠摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a4e7b84a9b312223c5afa95031d3480afc1d64567bc726769bd83c79c93dabc7?w=800&ssl=1&quality=75"></div><p align="center"><em>在靠近CR14站的一端，陆交局采用矿山法（mined tunneling）挖掘183米长的隧道。坑洞横断面约为10米高、8米宽。图中显示的只是隧道上半部分。（叶振忠摄）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1f46097c86e4b5e5d37c4b59cc3374e8ff5072474bd756226263fa8f581b666e&q=75"></div><p align="center"><em>工程师会根据实地地质情况选用最适当的挖掘方法。例如，钻爆法（drill-and-blast）适用于较硬的岩石等地质，软土则采用机械挖掘。（叶振忠摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1f46097c86e4b5e5d37c4b59cc3374e8ff5072474bd756226263fa8f581b666e?w=800&ssl=1&quality=75"></div><p align="center"><em>工程师会根据实地地质情况选用最适当的挖掘方法。例如，钻爆法（drill-and-blast）适用于较硬的岩石等地质，软土则采用机械挖掘。（叶振忠摄）</em></p>
 
 相较于隧道钻凿机的连续式掘进，矿山法施工以短段分步开挖的方式进行，每挖一段就由工程师检查，并在必要时采取适当的巩固措施，如安装钢条或钢架来加固隧道结构。
 
-记者到隧道内旁观这部分作业，当机械朝坑洞内墙喷射混凝土进行加固时，隧道里尘土飞扬，一不小心就会进入眼睛，令人稍感不适；机械钻挖时的声响也大得让记者不得不用双手捂住耳朵。工程团队都配备降噪耳塞和面罩等安全设备。
+记者在隧道内旁观这部分作业时，机械向隧道内墙喷射混凝土进行加固，顿时尘土飞扬，令人眼睛不适；钻挖时的声响也大得让记者不得不用双手捂住耳朵。工程团队都配备降噪耳塞和面罩等安全设备。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7766d9ceb0f225392290936d76eb7cf0efd1c275b27ea273cb1dd180fa9db3f3&q=75"></div><p align="center"><em>陆交局采用机械钻机在石墙上钻洞，以安装钢条或钢架来加固隧道结构。（叶振忠摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7766d9ceb0f225392290936d76eb7cf0efd1c275b27ea273cb1dd180fa9db3f3?w=800&ssl=1&quality=75"></div><p align="center"><em>施工团队采用机械钻机在石墙上钻洞，安装钢条和钢架，以加固隧道结构。（叶振忠摄）</em></p>
 
-为进一步提高作业安全，并减少工程所需的人力，陆交局也采用机械器材，将部分钻挖和加固步骤自动化。
+为进一步提高作业安全，并减少工程所需人力，陆交局也采用机械器材，将部分钻挖和加固步骤自动化。
 
 例如，工人可从较远的距离操控机械手喷浆机（robotic shotcrete machine）和机械钻机，分别进行加固与钻挖工作，进一步降低潜在风险。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2f3ef2efd8df5c0568363b80fae653f533c0d75fa65230f886b4bcd98cf9a3dd&q=75"></div><p align="center"><em>工作人员操作机械手喷浆机朝坑洞内墙喷射混凝土进行加固时，隧道里尘土飞扬，或令人稍感不适。即便工作人员已穿戴必要的安全设备，最好还是保持较远距离。（叶振忠摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2f3ef2efd8df5c0568363b80fae653f533c0d75fa65230f886b4bcd98cf9a3dd?w=800&ssl=1&quality=75"></div><p align="center"><em>工作人员操作机械手喷浆机朝坑洞内墙喷射混凝土进行加固时，隧道里尘土飞扬。工作人员穿戴了必要的安全防护设备，保持安全距离遥控作业。（叶振忠摄）</em></p>
 
-全面建成后，跨岛线全长约67公里，将是我国最长的全地下地铁线，从东部的樟宜和白沙等地连接至西部的大士和裕廊湖区，预计惠及超过10万户沿线居民，让乘客出行时间缩短多达50分钟。
+全面建成后，跨岛线全长约67公里，将是我国最长的全地下地铁线，从东部的樟宜和白沙连接至西部的大士和裕廊湖区，预计惠及超过10万户沿线居民，让乘客出行时间缩短多达50分钟。
 
-CR13与CR14两站之间的钻掘隧道土木工程合约颁给大林集团（Obayashi Corporation）和上海隧道工程（新加坡）组成的联营公司，总值7亿5800万元。
+CR13与CR14两站之间的钻掘隧道土木工程合约颁给了大林集团（Obayashi Corporation）和上海隧道工程（新加坡）组成的联营公司，总值7亿5800万元。
 
 跨岛线工程分阶段进行，第一阶段12个站预计最迟2030年竣工；上述隧道工程属于第二阶段，共有六个站，与跨岛线—榜鹅延长线的四个站一样，预计2032年建好。延伸至樟宜机场第五搭客大厦（T5）的跨岛线预计2030年代中期落成，第三阶段的四个站则预计2030年代末竣工。
 
 標籤：陆路交通管理局、跨岛地铁线、跨岛线、地铁、自然保护区
+
 
 ---
 ### 马林百列路 两男驾驶路中央爆激烈争执
 
 *2027-01-02 15:58｜曾薪机*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4483b0f82c7521e1e93789398ccc351ba9e0379d85b1679d70e5edffa1849f5b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4483b0f82c7521e1e93789398ccc351ba9e0379d85b1679d70e5edffa1849f5b?w=800&ssl=1&quality=75"></div>
 
 两名驾驶者在路上爆发激烈争执，被民众拍下。 （取自Stomp）
 
@@ -271,20 +398,23 @@ CR13与CR14两站之间的钻掘隧道土木工程合约颁给大林集团（Oba
 
 此外，年长驾驶者似乎也不满对方在孩童面前爆粗，并质问对方怎么可以在孩子面前这样做。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fcc402663d8dcd98c776d2b87eea9fcf3df8af997dc94f28e2f465233d958993a&q=75"></div><p align="center"><em>疑酒后爆争执 七男芽笼当街混战</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/cc402663d8dcd98c776d2b87eea9fcf3df8af997dc94f28e2f465233d958993a?w=800&ssl=1&quality=75"></div><p align="center"><em>疑酒后爆争执 七男芽笼当街混战</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Faad7ead4eeb43b3eedfa206d9a55a4c6e7e1b7aff48f9a7024e7620b6cdee7cb&q=75"></div><p align="center"><em>三男抄椅街头开打 好心公众停车劝架</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/aad7ead4eeb43b3eedfa206d9a55a4c6e7e1b7aff48f9a7024e7620b6cdee7cb?w=800&ssl=1&quality=75"></div><p align="center"><em>三男抄椅街头开打 好心公众停车劝架</em></p>
 
 画面背景不时传出其他车辆的鸣笛声。疑穿着机师制服的男子最后坐上一辆蓝色马赛地轿车离开现场，年长驾驶者则走回一辆停在行人过道上的棕色宝马轿车。
 
+跨岛线隧道深入自然保护区地底下80米 为我国最深地铁线
+
 標籤：民生民声、马林百列、纠纷
+
 
 ---
 ### 女子申诉订购咖喱饭“附送”钥匙
 
 *2027-01-02 15:51｜李高乐*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6ff1136b279e6fe4d794ecccb57f7ffc891af6158fbef55f443ace020966433c%3Fo%3Dzbimg%26oloc%3Dse&q=60"></div><p align="center"><em>女事主说 ，所订购的剪刀剪咖喱饭里，多“送”一把钥匙。 （读者提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6ff1136b279e6fe4d794ecccb57f7ffc891af6158fbef55f443ace020966433c?w=800&ssl=1&quality=55"></div><p align="center"><em>女事主说 ，所订购的剪刀剪咖喱饭里，多“送”一把钥匙。 （读者提供）</em></p>
 
 女子通过外卖平台向“剪刀剪咖喱饭”订购两份餐点，不料却在其中一份咖喱饭中发现一把钥匙，最终无奈扔掉餐点。
 
@@ -296,9 +426,9 @@ CR13与CR14两站之间的钻掘隧道土木工程合约颁给大林集团（Oba
 
 不愿具名的女事主说，发现食物“加料”后，她最终并未继续食用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F75567a61ef0e18ab98ff17d39dbf37a52acdcab1ccc31f8b5940e00fc4f25312&q=75"></div><p align="center"><em>金文泰烧腊档被指蚂蚁爬烧鸭 记者走访现场干净 食客照排队</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/75567a61ef0e18ab98ff17d39dbf37a52acdcab1ccc31f8b5940e00fc4f25312?w=800&ssl=1&quality=75"></div><p align="center"><em>金文泰烧腊档被指蚂蚁爬烧鸭 记者走访现场干净 食客照排队</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F554b54a154200426a2e58df3343a1734d3805bbce544ef4cca22f17f73d5fdd5&q=75"></div><p align="center"><em>吃粥险吞螺丝 食客指店家仅赔偿了事</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/554b54a154200426a2e58df3343a1734d3805bbce544ef4cca22f17f73d5fdd5?w=800&ssl=1&quality=75"></div><p align="center"><em>吃粥险吞螺丝 食客指店家仅赔偿了事</em></p>
 
 她也说，原先把食物留到隔天早上当作证据，但因食物已经发臭，最终连同“加料”钥匙也一并丢弃。
 
@@ -310,119 +440,65 @@ CR13与CR14两站之间的钻掘隧道土木工程合约颁给大林集团（Oba
 
 標籤：民生民声、食物、卫生
 
----
-### 兰博基尼涉连环车祸 网民：最贵交通事故
-
-*2027-01-02 15:48｜黄慧君*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4618e100f9f4401d6f4727320b141230ef024739ec241c01df8202818a96b455%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-三辆车连撞，其中第二和第三辆白色汽车情况较为严重。 （受访者提供）
-
-三辆车连撞，其中一辆是兰博基尼，网民感叹“这是一场昂贵的交通事故”。
-
-车祸发生在去年12月29日晚上约11时，地点是朝友诺士连路方向的后港3道。
-
-廖先生（34岁）在小红书上发布一则视频，并配文称这是一起“昂贵的车祸”。根据视频画面，三辆车连撞，其中第二和第三辆白色汽车损坏情况较为严重，第三辆车的车头与第二辆车的车尾紧贴，地面也可见被撞毁的汽车零件。
-
-这起事故中引起网民热议的，是首辆被撞的银黑色兰博基尼跑车。跑车车身被撞得越过白色车道线，不少网民惊叹应赔偿多少钱给兰博基尼。
-
-廖先生接受《新明日报》问询时指出，当时他恰好下班路过，现场已经有警车和救护车。
-
-保时捷撞上垃圾车 66岁女子协助警方调查
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6cc7637cd433bc3c0baf6b42ffde91f023c52561fe8384ab30ee7cc0e6f13b0d&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F41c356a4b0412e79062ec0aea0d69aab12e4bbaa8a65bfdd29d31fdd38b9bbbf&q=75"></div><p align="center"><em>劳斯莱斯与比亚迪相撞 72岁女乘客送院</em></p>
-
-新加坡警察部队受询时证实接获报案，一名39岁男乘客在意识清醒下被送院，一名53岁男驾驶正协助调查，案件仍在调查中。
-
-新加坡民防部队则指出，一人被送往盛港综合医院，另一人经评估后属轻伤，拒绝送院。
-
-標籤：民生民声、兰博基尼、连环车祸、车祸
 
 ---
-### 樟宜机场地毯大有讲究 降噪舒缓疲劳兼具美感
+### 中国三商业航天企业恢复IPO审核 盼2029年实现盈利
 
-*2027-01-02 15:24｜王辉雯*
+*2027-01-02 19:18｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F88f328609dc944ac9b450877b12d553a01a61dc60f659b9d36a942ce7354358b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>樟宜机场发文指出，选择铺设地毯，并不单纯是为了营造奢华氛围，或与其他机场有所区别，而是希望尽可能减轻旅客出行时的压力。 （张俊杰摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=800&ssl=1&quality=75"></div>
 
-许多机场采用光亮的大理石或瓷砖地面，我国 樟宜机场 却以大面积铺设地毯为特色。看似寻常的地毯其实大有讲究，不仅能降低噪音、减轻旅客长时间步行的疲劳，连图案和色彩也经过精心设计，与各搭客大厦的建筑风格相呼应。
+中国三家商业航天企业同一天恢复首次公开募股（IPO）审核，均期待在2029年实现盈利。
 
-去年10月，一名相信来自阿拉伯联合酋长国的网民在社交平台X发文，质疑樟宜机场为何到处铺设地毯，引发热议。不少网民为机场辩护，指出地毯是樟宜机场的一大特色，也有助于降低噪音。
+综合《中国证券报》和凤凰网财经等报道，上海证券交易所星期四（2026年12月31日）官网信息显示，蓝箭航天空间科技股份有限公司、中科宇航技术股份有限公司、北京微纳星空科技股份有限公司均已更新提交财务资料， IPO审核状态 由“中止”恢复为“已问询”。
 
-樟宜机场集团 日前在官网发表博文，揭开机场铺设地毯背后的设计巧思。博文指出，樟宜机场选择铺设地毯，并不单纯是为了营造奢华氛围，或与其他机场有所区别，而是希望尽可能减轻旅客出行时的压力。
+此前，三家企业均因发行上市申请文件中记载的财务资料已过有效期而中止审核。三家企业此次财务数据均更新至2026年6月末。
 
-地毯具有吸音作用，有助于减弱行李箱和行李推车轮子滚动、旅客匆忙走动的声响，即使搭客大厦人来人往，也能营造较为安静、放松的环境。
+三家企业2026年上半年都在亏损，但均期待在2029年实现盈利。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F25b8269bd769a244dcc51cba9928db04eb48ce9953c9f0183e39adea158b820a&q=75"></div><p align="center"><em>樟宜机场占地广阔，旅客无论是逛商店，还是前往较远的登机口，都可能须走上相当长的一段路。相比硬质地面，地毯踩起来较柔软，有助于减轻腿部疲劳。（取自樟宜机场网站）</em></p>
+蓝箭航天拟融资75亿元（人民币，下同，14.67亿新元）。2026年上半年，蓝箭航天实现营业收入8102.51万元，超过此前三年营收总和；同期归母净亏损7.63亿元，2025年全年净亏损为20.45亿元。蓝箭航天2026年上半年研发投入3.88亿元，接近营业收入的5倍。
 
-不过，上述网民早前曾质疑机场以降低噪音为由铺设地毯的做法，认为如今已有不少兼具降噪功能、表面又平滑的地面材料可供选择。
+蓝箭航天表示，参照在手订单价格，朱雀三号运载火箭单次发射服务收入约1.5亿元。公司预计，随着飞行数据积累和产品迭代成熟，2029年入轨成功率将达到行业一流水平，并具备常态化发射能力，最早在2029年实现合并报表盈利。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fb3beece0cb815583de0fafa52cfacd2d078c856f5f469612323729a64b2e683e&q=75"></div><p align="center"><em>樟宜机场地毯太厚？旅客三不满引争议</em></p>
+中科宇航拟融资41.8亿元。2026年上半年，中科宇航营收1.90亿元，其中发射服务占主营业务收入的99.99%，归母净亏损4.87亿元。公司累计发射载荷重量近30吨，位居中国民营商业运载火箭企业首位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3b904ae16429c409a650626a362ac98dc7d62a3f16e6bd3b69760fbc6a474a7f&q=75"></div><p align="center"><em>新加坡旅游局“全城狂欢”模式奏效 “参与感”成未来演出收益关键</em></p>
+中科宇航表示，基于产业政策、市场空间、产品研发和生产等因素，预计在乐观和中性假设下，公司可在2029年实现盈利；按保守假设，公司可在2030年实现盈利。
 
-博文指出，铺设地毯的另一个用意，是让旅客走得更舒适。樟宜机场占地广阔，旅客无论是逛商店，还是前往较远的登机口，都可能须走上相当长的一段路。相比硬质地面，地毯踩起来较柔软，有助于减轻腿部疲劳。
+商业卫星企业微纳星空拟融资50亿元。2026年上半年，微纳星空营业收入8890.74万元，归母净亏损2.4亿元。微纳星空已累计发射49颗卫星，公司各类业务在手订单总额超15亿元，意向订单金额超30亿元。
 
-除了兼顾降噪和舒适度，樟宜机场也通过不同的地毯图案和色彩，塑造各搭客大厦的独特风格。
+微纳星空预测，公司2029年已具备卫星批量化生产能力，泰景星座将按照预定计划组网并实现收入，同时公司通信卫星将完成技术验证并取得中国国内主要通信星座组网订单。基于上述因素，在乐观和中性假设情形下，公司预计可在2029年实现盈利；若按保守假设，公司可在2030年实现盈利。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2c0f830e614a2757256be436e0fdb7bd4b3efb7fd67c25a8bb49eac27e7860fd&q=60"></div><p align="center"><em>第三搭客大厦中央广场的地毯采用向外舒展的花卉图案，呼应水晶花园（图中两侧）内以玻璃制成的蒲公英装饰。（取自樟宜机场网站）</em></p>
+標籤：中国、企业、上市、IPO
 
-例如，第二搭客大厦地毯上的蓝色和褐色轮廓线条，呈现从高空俯瞰陆地和水域的景象，与形似云朵的天花板设计相映成趣。第三搭客大厦中央广场的地毯采用向外舒展的花卉图案，呼应水晶花园内以玻璃制成的蒲公英装饰；第四搭客大厦的地毯则采用胡姬花花瓣图案，延续贯穿整个搭客大厦的设计主题。
-
-樟宜机场每年迎来数以百万计的旅客，地毯须经得起频繁踩踏和清洗，因此机场在挑选地毯材质时，也须在美观与实用之间取得平衡，兼顾耐用性、保养需求和环境可持续性。
-
-鲜为人知的是，新地毯铺设后的首几个月反而须更频密地清洁。这是因为新地毯较为蓬松，加上机场人流量大，松脱的纤维较为显眼，机场因此须增加清洁次数。
-
-另一方面，樟宜机场星期六（1月2日）在脸书发文说， 星耀樟宜 40米高的雨漩涡（Rain Vortex）将从下星期一（1月4日）至11日暂时关闭，进行年度维修工作。森林谷（Forest Valley）届时也将关闭。
-
-標籤：樟宜机场、樟宜机场集团、旅游业
 
 ---
-### 住580万元私宅户头仅838元 九旬翁离婚向妻索赡养费
+### 海南一中学宣布整改含北美洲地图校徽
 
-*2027-01-02 14:38｜王佳慧*
+*2027-01-02 18:47｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fcc09fbedd1be7b03414e173d6b7f1170fc5d7b455e2a373b8ec1f740c54676fe%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>90岁丈夫和89岁妻子结婚64年，离婚后婚姻共同财产以女方六、男方四分配。 （示意图）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3e978f6beb289651322352e9e333f86054e10ccc773401f69fab9ba3fe0850ea?w=800&ssl=1&quality=75"></div><p align="center"><em>中国海南临高县教育局去年9月在微信公众号发布的照片显示，临高县新盈中学的校徽含蓝色的北美洲地图。 （取自临高县教育局微信公众号）</em></p>
 
-90岁老汉和小他一岁的妻子结婚数十年后以离婚收场，住在价值580万元的私宅但银行户头只有838元的他，入禀法院要求女方付赡养费，女方指房子是她所供，丈夫没有付出，而且她的退休金也分一半给他。
+中国海南一所中学的校徽含北美洲地图，但这所学校没有国际办学背景，因此有网民据报质问校方为何采用此校徽。校方回应时说，设计初衷为放眼世界，并宣布启动校徽优化整改工作。
 
-据高庭家事分庭判词，两人于1960年1月2日结婚，2024年9月获得临时离婚判决。他们的三名子女均在60岁以上。
+据中国澎湃新闻报道，位于海南临高县的新盈中学是一所县属乡镇完全中学。有网民提问，作为一所没有国际办学背景的中学，新盈中学校徽怎么使用了北美洲地图？
 
-根据《新明日报》报道，妻子是教师，1992年退休，丈夫则在一家公司任职主管，1993年退休。两人的共同资产包括1998年购入时便已付清的婚房，双方同意将它纳入夫妻共同财产。这套房地产如今估值580万元。
+临高县教育局去年9月在微信公众号发布关于新盈中学2026年秋季开学典礼暨教师节表彰大会的文章，贴文附上的照片显示新盈中学校徽含蓝色的北美洲地图。
 
-判词揭露，男方的银行户头只有838.67元，公积金也只有1万3100元。女方情况较好，银行户头有2万7300多元，公积金则有将近2万元。
+临高县新盈中学星期六（1月2日）针对校徽一事在微信公众号作出说明时说，校徽是2019年学校建校70周年之际重新设计启用。“当时设计的初衷，是以海鸥承载地球、乘风破浪，寓意新盈学子胸怀家乡、放眼世界，在海洋文化中勇敢飞向更广阔的天地。”
 
-男方要求平分婚姻共同财产，并且要女方支付赡养费。他给出的理由包括健康欠佳、行动不便，因此无法工作谋生，收入也微薄，每月仅有485元左右的年金收入。女方则靠每月2400元的退休金养家，并从中拨出1200元给丈夫。
+校方也说：“设计过程中，主要围绕这一美好寓意进行创作，对图形可能引发的联想审视不够充分，以致部分网友在看到图案后产生了相关联想。对此，我们诚恳接受大家的意见和提醒。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Faaca13f163d1fcff9f99e3fd1ab49915f05bc298cbd42dc2d17c27b83c6bcd38&q=75"></div><p align="center"><em>30年里三度结婚又离婚 男子还犯两次重婚罪</em></p>
+校方承诺，将认真研究并启动校徽优化整改工作，并说下一步将“进一步突出中国元素、海南元素，深入挖掘新盈本地海洋文化和学校办学历史、精神内涵”，规范做好新校徽的设计、论证和审定工作，“让校徽真正承载新盈中学的历史底蕴与育人追求”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa14c19cdfe220ea3ac5192d5a1464b849637034f617bafbb372546dce24ff0de&q=75"></div><p align="center"><em>混淆“Wise”和“Wife”误转6650元给前妻 女方拒还款闹半年官司</em></p>
+標籤：海南、北美洲
 
-女方认为，婚内期间几乎所有经济和非经济负担都由她承担，因此不同意男方的要求。
-
-负责审理的法官指出，男方多年来靠对方每月分给他的养老金度日，与他所称家用一直由两人的积蓄支付不符。
-
-双方婚姻资产加总后将近590万元，法官裁定女方可获婚姻资产的六成，其余四成归丈夫。丈夫可分得235万8000元，妻子则得353万7000元。两人已决定变卖婚房。
-
-针对这个目前价值580万元的房子，妻子说是靠卖了上一套房地产后购入的。上一套房地产是她通过教师园住宅计划（Teachers’ Housing Estate）购得的，售房所得全数用来买婚房，并称男方没有出钱。
-
-男方则说曾用公司发放的退休福利支付上一套房地产的部分购房款，并说自己也有分担婚房费用。
-
-至于男方要求赡养费的部分，法官驳回请求并指出两人都已步入晚年，都无法靠工作带来收入，只能依靠每月的养老金或其他款项来过日子。
-
-与此同时，男方能够分得超过200万元婚姻资产，这足以满足他的晚年生活需求。
-
-標籤：民生民声、离婚、赡养费
 
 ---
 ### 中国谴责美以再度袭击伊朗 敦促立即停止军事行动
 
 *2027-01-02 17:33｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F311726ef7e322688d6747627f2d408c937e37879ba0fbbbd24903e7f0b9fbea6%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>2027年1月2日，示威者在伊朗首都德黑兰街头手持伊朗国旗，抗议以色列和美国对伊朗发动的新一轮军事打击。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/311726ef7e322688d6747627f2d408c937e37879ba0fbbbd24903e7f0b9fbea6?w=800&ssl=1&quality=75"></div><p align="center"><em>2027年1月2日，示威者在伊朗首都德黑兰街头手持伊朗国旗，抗议以色列和美国对伊朗发动的新一轮军事打击。 （路透社）</em></p>
 
 美国和以色列对伊朗发动新一轮军事打击、伊朗展开反击后，中国外交部说，军事手段解决不了问题，对话谈判是唯一的正确道路，并敦促立即停止军事行动，避免局势进一步恶化。
 
@@ -434,9 +510,9 @@ CR13与CR14两站之间的钻掘隧道土木工程合约颁给大林集团（Oba
 
 伊朗军方随后宣布启动“明确胜利”行动，对美以目标展开反击，包括袭击美国在中东地区的军事基地。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1796050334a8ff066b100e358e1e094c331c241104f2a9f612cbd0a4d33683aa&q=75"></div><p align="center"><em>穆杰塔巴生死不明 学者：伊朗政权难靠“斩首”瓦解</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1796050334a8ff066b100e358e1e094c331c241104f2a9f612cbd0a4d33683aa?w=800&ssl=1&quality=75"></div><p align="center"><em>穆杰塔巴生死不明 学者：伊朗政权难靠“斩首”瓦解</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe0c1400de312a0fc27f30402fe164a1d3a59fb64a7660c522f756af225b9e232&q=75"></div><p align="center"><em>特朗普：美国对伊朗发动无人机导弹袭击 规模罕见</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e0c1400de312a0fc27f30402fe164a1d3a59fb64a7660c522f756af225b9e232?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普：美国对伊朗发动无人机导弹袭击 规模罕见</em></p>
 
 美以新一轮军事打击的目标也包括伊朗政权高层人物，伊朗最高领袖穆杰塔巴目前生死未卜。《纽约时报》引述两名伊朗高官报道，穆杰塔巴及伊朗伊斯兰革命卫队总司令瓦希迪（Ahmad Vahidi）可能在此次袭击中遇袭，目前尚无两人下落的确切消息。
 
@@ -446,12 +522,13 @@ CR13与CR14两站之间的钻掘隧道土木工程合约颁给大林集团（Oba
 
 標籤：中国外交部、美国、伊朗、以色列、中东局势
 
+
 ---
 ### 中共河北省委常委王立彤履新省委政法委书记
 
 *2027-01-02 17:10｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcd9fda7f9c057781b3ecc77f22f1188272a84f8a3418e7216d7e4f9ef8db535e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cd9fda7f9c057781b3ecc77f22f1188272a84f8a3418e7216d7e4f9ef8db535e?w=800&ssl=1&quality=75"></div>
 
 当选中共河北省委常委约一个月后，王立彤已出任省委政法委书记。 （互联网）
 
@@ -467,12 +544,13 @@ CR13与CR14两站之间的钻掘隧道土木工程合约颁给大林集团（Oba
 
 標籤：河北、中国政坛人事
 
+
 ---
 ### 中国国产宽体客机C929迎来国家评审转段
 
 *2027-01-02 16:10｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F57c2aeb75eb4b63a37f414354d1427cbdb69e412967c74d4757d5acaf0fcea49%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国商飞星期五（1月1日）发布消息称，C929稳步推进详细设计，迎来国家评审转段。图为珠海航展上中国商飞展台展出的C929客机模型，摄于2026年12月7日。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/57c2aeb75eb4b63a37f414354d1427cbdb69e412967c74d4757d5acaf0fcea49?w=800&ssl=1&quality=75"></div><p align="center"><em>中国商飞星期五（1月1日）发布消息称，C929稳步推进详细设计，迎来国家评审转段。图为珠海航展上中国商飞展台展出的C929客机模型，摄于2026年12月7日。 （路透社）</em></p>
 
 中国国产宽体客机C929迎来国家评审转段，中共中央机关报《人民日报》指出，这标志着C929详细设计工作取得阶段性进展，为后续制造和试验奠定坚实基础。
 
@@ -484,7 +562,7 @@ C929是中国自主研制的首款双通道远程宽体客机，与主要用于�
 
 《人民日报》指出，国产商用飞机是国家综合实力和工业水平的集中体现。宽体客机技术壁垒高、研发周期漫长。国家评审转段只是研制路上的一个节点，后续还有零部件试制、地面试验、总装下线、试飞取证等一系列关键环节，需要持续攻坚克难。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9d21eec25990e64595ed27fd6babe4926581eb5a5bc048c799579fd8431d85cb&q=75"></div><p align="center"><em>陆港澳首次联合召开C929客机适航审定会议</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9d21eec25990e64595ed27fd6babe4926581eb5a5bc048c799579fd8431d85cb?w=800&ssl=1&quality=75"></div><p align="center"><em>陆港澳首次联合召开C929客机适航审定会议</em></p>
 
 文章称，C929宽体客机将应用先进气动力、大比例复合材料、先进发动机、飞控、综合航电等新技术，使客机更加经济舒适、绿色环保。
 
@@ -494,12 +572,13 @@ C929是中国自主研制的首款双通道远程宽体客机，与主要用于�
 
 標籤：中国、飞机
 
+
 ---
 ### 特朗普未签署或否决 涉华晶片出口法案生效
 
 *2027-01-02 15:29｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbc144761e7f1de3f8123bbeae7ea3b59e65620f1b8f99cc2f0fb79ecfdb3be97%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国收紧对华晶片出口法案星期六（1月2日）在总统特朗普未签署的情况下生效。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bc144761e7f1de3f8123bbeae7ea3b59e65620f1b8f99cc2f0fb79ecfdb3be97?w=800&ssl=1&quality=75"></div><p align="center"><em>美国收紧对华晶片出口法案星期六（1月2日）在总统特朗普未签署的情况下生效。 （路透社档案照片）</em></p>
 
 美国收紧对华晶片出口法案星期六（1月2日）在总统特朗普未签署的情况下生效，此举恐将导致全球两大经济体之间的贸易紧张局势再度升温。
 
@@ -511,20 +590,21 @@ C929是中国自主研制的首款双通道远程宽体客机，与主要用于�
 
 路透社引述查阅到的企业记录称，中国晶片制造商高度依赖外国设备和技术专长，暴露了中国在推动实现半导体自给自足过程中所存在的一个薄弱环节。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4f42f304603e8fe0c28e7b4eb3514272a9ec78d51c4f6b1852a27a3741ee7ef3&q=75"></div><p align="center"><em>特朗普改口拒签晶片管制法案 警告恐掀第三次世界大战</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4f42f304603e8fe0c28e7b4eb3514272a9ec78d51c4f6b1852a27a3741ee7ef3?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普改口拒签晶片管制法案 警告恐掀第三次世界大战</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa35e5ca09bbf66f6afe39074e51622013b21007803fd765b86d143b1f9d63b77&q=75"></div><p align="center"><em>中美贸易休战再延半年 晶片稀土角力未歇</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a35e5ca09bbf66f6afe39074e51622013b21007803fd765b86d143b1f9d63b77?w=800&ssl=1&quality=75"></div><p align="center"><em>中美贸易休战再延半年 晶片稀土角力未歇</em></p>
 
 中国商务部曾批评美国此举“性质恶劣”，并警告必将采取反制措施。路透社也曾报道，一旦法案生效，中国考虑出台新措施，对稀土出口实施进行广泛限制，其中包括可能彻底禁止出口。
 
 標籤：晶片、中美关系、美国、特朗普
+
 
 ---
 ### 台副总统萧美琴谈奥地利行 盼以文化外交深化情谊
 
 *2027-01-02 15:25｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F275a7d47c83a8ccb7f069e57ce94611dd0001ece69023991cc5d167cbd071451%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>台湾副总统萧美琴元旦期间低调访问奥地利，直至返台后才对外公布此行。图为萧美琴2025年7月18日在台北与外国媒体茶叙。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/275a7d47c83a8ccb7f069e57ce94611dd0001ece69023991cc5d167cbd071451?w=800&ssl=1&quality=75"></div><p align="center"><em>台湾副总统萧美琴元旦期间低调访问奥地利，直至返台后才对外公布此行。图为萧美琴2025年7月18日在台北与外国媒体茶叙。 （路透社档案照片）</em></p>
 
 台湾副总统萧美琴元旦期间低调访问奥地利，直至返台后才对外公布此行。她透露，访问期间与当地政治、学术、文化等各界人士交流，并希望通过文化外交深化台奥情谊。
 
@@ -536,7 +616,7 @@ C929是中国自主研制的首款双通道远程宽体客机，与主要用于�
 
 萧美琴星期六下午在台北宾馆与媒体茶叙时透露，此次访问是在台湾总统赖清德的支持下，应奥地利友台协会主席艾蒙邀请成行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcbcdb27bc9b35103d595b237792018dc60b7ab0196a70d913b6d3ee626036e4b&q=75"></div><p align="center"><em>台副总统萧美琴据报罕见访问奥地利</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cbcdb27bc9b35103d595b237792018dc60b7ab0196a70d913b6d3ee626036e4b?w=800&ssl=1&quality=75"></div><p align="center"><em>台副总统萧美琴据报罕见访问奥地利</em></p>
 
 萧美琴说，她在奥地利期间与当地政治、文化、学术、宗教等各界人士交流，希望通过此次文化外交深化台奥情谊。
 
@@ -552,12 +632,13 @@ C929是中国自主研制的首款双通道远程宽体客机，与主要用于�
 
 標籤：萧美琴、台湾、奥地利、台欧关系、台湾外交部
 
+
 ---
 ### 石谋军哈尔滨调研：强化食安监管确保舌尖上的安全
 
 *2027-01-02 15:05｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F39dd50ef9fbe90f19abfd3ed92fe85ca2db1df098273ad29f01296a3e67a3b73%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>石谋军在比优特超市通乡店，了解生活必需品市场供应情况。 （黑龙江日报微信公众号）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/39dd50ef9fbe90f19abfd3ed92fe85ca2db1df098273ad29f01296a3e67a3b73?w=800&ssl=1&quality=75"></div><p align="center"><em>石谋军在比优特超市通乡店，了解生活必需品市场供应情况。 （黑龙江日报微信公众号）</em></p>
 
 新任中共黑龙江省委副书记、代省长石谋军在哈尔滨市调研，要求做好民生保障和安全防范，并强调要强化食品安全监管，确保人民群众“舌尖上的安全”。
 
@@ -569,15 +650,16 @@ C929是中国自主研制的首款双通道远程宽体客机，与主要用于�
 
 哈尔滨宰销濒死猪肉事件去年12月被中国媒体曝光，引发社会广泛关注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F351d0228ffa92c59f8acac1b4cb91faca85663db2ee4242a3fd2662205ab586f&q=75"></div><p align="center"><em>下午察：病死猪肉与经济下行</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/351d0228ffa92c59f8acac1b4cb91faca85663db2ee4242a3fd2662205ab586f?w=800&ssl=1&quality=75"></div><p align="center"><em>下午察：病死猪肉与经济下行</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fba3da32506028b1ff4ef92985a89ec8ad30382743683a0b5c22f9f69fe94ee25&q=75"></div><p align="center"><em>黑龙江提级调查病猪案 60人被采取强制措施 15人被批捕</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ba3da32506028b1ff4ef92985a89ec8ad30382743683a0b5c22f9f69fe94ee25?w=800&ssl=1&quality=75"></div><p align="center"><em>黑龙江提级调查病猪案 60人被采取强制措施 15人被批捕</em></p>
 
 中国国务院食品安全委员会办公室12月17日宣布挂牌督办这起事件。国务院食安办、公安部、农业农村部和市场监管总局约谈哈尔滨市政府主要负责人，要求深挖彻查事件来龙去脉，严惩重处违法犯罪行为，对所有涉及人员严肃追责问责。
 
 中共黑龙江省委、省政府随后对哈尔滨市有关企业宰销濒死病猪问题提级调查，已有60名涉案人员被警方采取刑事强制措施，检方批准逮捕15人。黑龙江省纪委监委对该事件立案审查调查，已对五人采取留置措施。
 
 標籤：哈尔滨
+
 
 ---
 ### 台行政院前政务委员：两岸不必先谈统独
@@ -594,9 +676,9 @@ C929是中国自主研制的首款双通道远程宽体客机，与主要用于�
 
 但张景森也提醒，在北京对台军事压力尚未消除的情况下，不能仅凭措辞变化就认定北京对台政策已经转变，更不宜过度乐观解读。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6526f5c1052a0c838af090d578ea248debf39dcf84ed839c913188f76fef1db5&q=75"></div><p align="center"><em>回应特朗普涉台言论 赖清德强调台美关系持续强韧</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6526f5c1052a0c838af090d578ea248debf39dcf84ed839c913188f76fef1db5?w=800&ssl=1&quality=75"></div><p align="center"><em>回应特朗普涉台言论 赖清德强调台美关系持续强韧</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4c17d79fab2f11eb988fe94b38eaa761e620365b1beaff40020a17fcd1400619&q=75"></div><p align="center"><em>习近平新年贺词谈AI和二十一大 政协茶会提经济增长4.6%</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4c17d79fab2f11eb988fe94b38eaa761e620365b1beaff40020a17fcd1400619?w=800&ssl=1&quality=75"></div><p align="center"><em>习近平新年贺词谈AI和二十一大 政协茶会提经济增长4.6%</em></p>
 
 张景森指出，台湾总统赖清德在今年的元旦谈话中也提及“和平必须靠实力，也必须靠共同维护”，并回顾40年前台湾开放两岸探亲、让许多老兵得以返乡与亲人团聚的人道关怀精神，表达愿意在对等、尊严及尊重台湾人民意愿的基础上，与北京进行健康、有序的交流。
 
@@ -612,12 +694,13 @@ C929是中国自主研制的首款双通道远程宽体客机，与主要用于�
 
 標籤：两岸关系、台海局势
 
+
 ---
 ### 中国公布AI法草案 拟防范失控等极端风险
 
 *2027-01-02 14:36｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6faea376bc6bfdd7749ca62dc1d9ec2a840ce50b85d40439cd54da18437e3e11%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>随着全球加强人工智能（AI）技术监管的呼声日益高涨，中国公布AI法草案并向社会公开征求意见，要求AI开发者采取措施，防范AI脱离人类控制等极端风险。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6faea376bc6bfdd7749ca62dc1d9ec2a840ce50b85d40439cd54da18437e3e11?w=800&ssl=1&quality=75"></div><p align="center"><em>随着全球加强人工智能（AI）技术监管的呼声日益高涨，中国公布AI法草案并向社会公开征求意见，要求AI开发者采取措施，防范AI脱离人类控制等极端风险。 （路透社）</em></p>
 
 随着全球加强人工智能（AI）技术监管的呼声日益高涨，中国公布AI法草案并向社会公开征求意见，要求AI开发者采取措施，防范AI脱离人类控制等极端风险。
 
@@ -629,9 +712,9 @@ C929是中国自主研制的首款双通道远程宽体客机，与主要用于�
 
 草案还说，国家将建立AI统筹协调机制，统筹推进相关政策规划、组织实施和国际合作等工作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F16121a475ffaafe0b43baaafd10e0e1c59514aa986249beca6569e4dd3f1b215&q=75"></div><p align="center"><em>中国AI法草案提请人大常委会初审 构建全生命周期安全体系</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/16121a475ffaafe0b43baaafd10e0e1c59514aa986249beca6569e4dd3f1b215?w=800&ssl=1&quality=75"></div><p align="center"><em>中国AI法草案提请人大常委会初审 构建全生命周期安全体系</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4c17d79fab2f11eb988fe94b38eaa761e620365b1beaff40020a17fcd1400619&q=75"></div><p align="center"><em>习近平新年贺词谈AI和二十一大 政协茶会提经济增长4.6%</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4c17d79fab2f11eb988fe94b38eaa761e620365b1beaff40020a17fcd1400619?w=800&ssl=1&quality=75"></div><p align="center"><em>习近平新年贺词谈AI和二十一大 政协茶会提经济增长4.6%</em></p>
 
 近年来，全球对AI潜在风险的担忧日益加剧，涵盖黑客攻击、恐怖主义等现实威胁，也包括对劳动力市场和教育领域的长期影响。这份草案的公布，标志着中国朝建立全面的AI法律监管框架迈出重要一步。
 
@@ -639,64 +722,169 @@ C929是中国自主研制的首款双通道远程宽体客机，与主要用于�
 
 標籤：中国、人工智能
 
----
-### 中国驻古巴大使出席太阳能光伏电站设备项目竣工仪式
-
-*2027-01-02 14:09｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F592c21098ea9ba4210ad2d7098565c6adfcef16740a30ab4912ff4142b30a630%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国驻古巴使馆官网星期六（1月2日）发布的照片显示，驻古巴大使华昕星期五（1月1日）在太阳能光伏电站设备项目竣工仪式上致辞。 （中国驻古巴使馆官网）</em></p>
-
-中国驻古巴大使华昕在元旦（1月1日）出席太阳能光伏电站设备项目竣工仪式，并强调中国坚定支持古巴捍卫国家主权、安全和尊严。
-
-中国驻古巴使馆星期六（2日）在官网公布，华昕1月1日出席援古85兆瓦太阳能光伏电站设备项目竣工仪式。古共中央政治局委员、阿特米萨省委第一书记马丁内斯，古共中央委员、生产经济部长布洛切，古巴副总理佩雷斯-奥利瓦等出席。
-
-华昕说，中国强烈谴责美国对古巴发动的军事打击，坚定支持古巴捍卫国家主权、安全和尊严。“该项目竣工是中国支持古能源转型、共建中古命运共同体的生动体现。”
-
-美国本周对古巴发动军事袭击后，中国外长王毅表态反对美国任意对古巴使用武力。
-
-华昕也在星期四（12月31日）举行的记者会上，“强烈谴责美国对古巴发动军事打击，对古国家和人民表达坚定支持”，并说中国将继续加大对古帮扶，助力改善古社会民生。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd1243ff0615d69cabf6e9a6f30a74ac30b89a32998db6525783bcef2b11d24a7&q=75"></div><p align="center"><em>中国驻古巴大使批美：“洗衣粉”事件换一副面孔重演</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff7dac02695c84ef50975cf7c7573fa752e59554dc53d2fb74cce1c8e05262230&q=75"></div><p align="center"><em>彭博：美军打击加经济制裁 考验中国对古巴的能源支持</em></p>
-
-据彭博社曾报道，中国自2020年以来一直是古巴最大贸易伙伴，向古巴供应工业机械、巴士和卡车等物资。随着华盛顿寻求扩大对古巴经济影响力，美国也在逐步缩小与中国在对古贸易规模上的差距。
-
-標籤：古巴、美国
 
 ---
-### 四川老妇度过126岁生日 六代同堂已有61岁孙女
+### 伊朗总统：我们的国家依然坚不可摧
 
-*2027-01-02 14:03｜联合早报*
+*2027-01-02 18:57｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff18129d279f0a9b6d46f97fe0619a15aeba666e52989ce09314c57c4701f1346%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>出生于1901年1月1日的老妇邱柴氏刚度过126岁生日，亲朋好友提前为她庆贺。 （视频截图）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b8104cec5818560edc40190e93783508bc2674217896ddda461f4ceb5e9d2f98?w=800&ssl=1&quality=75"></div>
 
-中国四川一名百岁人瑞刚度过126岁生日，亲朋好友和爱心人士也提前为她庆贺。
+图为民众星期六（1月2日）凌晨在伊朗首都德黑兰的革命广场（Enghelab Square）参加反美示威。 （法新社）
 
-综合中国四川在线和封面新闻报道，这名老妇邱柴氏出生于1901年1月1日，意味着她在星期五（2027年1月1日）度过她的126岁生日。邱柴氏2013年办理身份证时，已经111岁。
+美国和以色列对伊朗发动新一轮袭击后，伊朗总统佩泽希齐扬誓言，任何针对伊朗的侵略都将遭到毁灭性回击，并强调伊朗将依然坚不可摧。
 
-老妇是目前四川南充市健在的最长寿老人之一，家族现已六世同堂，孙女中最小者也已61岁。
+路透社报道，佩泽希齐扬在星期六（1月2日）的军事打击发生后说：“任何针对伊朗的侵略都将遭到毁灭性回击，我们的国家将依然坚不可摧。”
 
-亲朋好友在她的生日前一天（2026年12月31日），于南充市南部县花罐镇柴氏祠村为邱柴氏过126岁生日祝寿。
+他进一步指出：“制裁、暗杀、企图分裂我国人民、军事侵略、经济封锁，乃至‘炸弹之母’，都无法让你们更接近目标。”
 
-出席者围着坝坝宴举杯畅饮，卧龙鲊、肥肠等南部地道农家菜摆满桌，柴火烟气混着饭菜香气，在暖阳下漫开，现场热闹如过年。
+一名伊朗高级官员星期六也说，伊朗已修订军事目标清单，如果针对伊朗的袭击持续，伊朗已决定将港口基础设施、石油终端、海底互联网基础设施及其他地区设施列为打击目标，并加大对船只的袭击力度。
 
-邱柴氏身着红艳蜀锦棉袄，端坐在堂屋正中。老人视力、听力已然衰退，精气神却依旧不错，帽子下的满头银丝间，还隐约透出几缕黑发。她言语不多，静静听着邱桃花转述，时不时轻轻点头。
+这名高级官员也说，伊朗已就军事目标清单修订向部分邻国发出警告。
 
-据家人介绍，邱柴氏一生历经风雨，却很少把别人的不是放在心上，即使有人冒犯，她也常一笑了之，还常常招呼邻里孩子到家中，拿出食物招待。日常生活中，邱柴氏心态乐观，生活简单而规律，饮食以粗粮为主，适量搭配猪油。
+標籤：美伊冲突、伊朗、袭击
 
-邱柴氏的61岁孙女邱桃花说：“她晚上八点多就要休息，一日三餐很准时，手不抖，吃完饭还习惯在院子里走一走。”
 
-报道称，百岁老人较多是南充长寿现象的一个特点。南充市嘉陵区在2018年被联合国老龄所积极老龄化专家委员会认证为“世界长寿乡”，成为中国第八个经认证的世界级长寿地区。西充县于2019年被授予“中国长寿之乡”荣誉称号。截至2026年底，南充市健在的百岁老人有1000多位。
+---
+### 欧盟领导人吁各方克制 强调伊朗绝不能拥核
 
-標籤：四川
+*2027-01-02 18:28｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4ad213c311eff42dcd81022a739a9289b120a78e85ce7742a9be464f4372f6c9?w=800&ssl=1&quality=75"></div>
+
+图为欧盟委员会主席冯德莱恩去年12月17日在塞尔维亚讨论欧盟援助后，在贝尔格莱德的记者会上发言。 （路透社档案照片）
+
+美国和以色列对伊朗发动新一轮袭击后，欧盟领导人吁各方克制，并强调伊朗绝不能拥核。
+
+路透社报道，欧盟委员会主席冯德莱恩和欧洲理事会主席科斯塔星期六（1月2日）呼吁，各方应保持最大限度克制，打破暴力循环，并重返外交谈判，以解决伊朗的核计划和弹道导弹计划问题。
+
+他们也说，极其严肃地看待伊朗对波斯湾油轮发出的威胁。
+
+標籤：美伊冲突、欧盟、冯德莱恩、美国、伊朗
+
+
+---
+### 美以袭击伊朗冲击航空业 多国关闭领空多家航司停飞
+
+*2027-01-02 18:13｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/676d401f2b2ea80ef82acd6535ee3947d4264c0fb10e450ddef076ae7b33469b?w=800&ssl=1&quality=75"></div><p align="center"><em>图为去年12月3日，一架迪拜航空客机从阿联酋迪拜国际机场起飞后，从一座回教堂宣礼塔后方飞过。 （路透社档案照片）</em></p>
+
+美国和以色列对伊朗发动新一轮袭击后 ，中东多国立刻作出反应，关闭部分或全部领空，并暂停机场运作，迫使多家国际与区域航空公司取消、暂停或改道航班。
+
+综合路透社和法新社报道，伊拉克民航局宣布，伊拉克领空对所有航班关闭24小时。
+
+叙利亚也在星期六（1月2日）宣布，暂时关闭南部领空，并暂停大马士革国际机场所有进出港航班24小时。
+
+叙利亚国家电视台报道，以色列防空系统此前从南部“德拉省上空向伊朗火箭弹开火”。
+
+受局势影响，多家欧洲航空公司迅速调整航班安排。英国航空星期六说，已取消当天往返特拉维夫、安曼、迪拜和多哈的航班，目前正联系受影响乘客以告知替代出行选择。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1796050334a8ff066b100e358e1e094c331c241104f2a9f612cbd0a4d33683aa?w=800&ssl=1&quality=75"></div><p align="center"><em>穆杰塔巴生死不明 学者：伊朗政权难靠“斩首”瓦解</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/90bc393d4869fcf441f8385d1a86fa59fabb091422b6490bd0f8bf100d9cd91d?w=800&ssl=1&quality=75"></div><p align="center"><em>舆论：特朗普重打伊朗 是为宣示自己非“跛脚鸭”总统</em></p>
+
+汉莎航空则宣布，即时起暂停飞往特拉维夫、贝鲁特、迪拜、安曼、埃尔比勒和巴格达的航班，为期72小时，直至星期一（1月4日）。
+
+区域和亚洲航司同样受挫。卡塔尔航空网站信息显示，航司已取消飞往伊拉克、科威特和巴林所有目的地，以及大马士革、安曼和贝鲁特的航班。
+
+总部设在阿联酋的阿拉伯航空说，受当前地区局势影响，部分往返阿联酋的航班可能出现延误。阿联酋航空也说，受当前局势影响，部分航班已被取消。
+
+印度航空也说，由于西亚局势不断演变以及由此导致的领空关闭，公司部分航班已改道，另有多个航班被取消。
+
+標籤：美伊冲突、伊朗、航空业、中东局势
+
+
+---
+### 美以发动新一轮袭击 伊朗新任最高领袖命运成谜
+
+*2027-01-02 18:08｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6d7de2a6120129df6158e9a1ea2dbb5b5c81e9812a31a6d3eae80edeb51b49bd?w=800&ssl=1&quality=75"></div><p align="center"><em>民众星期六（1月2日）在伊朗德黑兰聚集，抗议以色列和美国对伊朗发动袭击，一名示威者抱着伊朗最高领袖穆杰塔巴·哈梅内伊的照片。 （路透社）</em></p>
+
+美国和以色列对伊朗发动新一轮袭击 ，并以深居简出的伊朗新任最高领袖穆杰塔巴为打击目标，令他的生死与下落成谜。
+
+美国总统特朗普告诉《纽约时报》，空袭击中了一场据信有穆杰塔巴和伊朗伊斯兰革命卫队司令参加的会议。
+
+特朗普称，两人都已丧命的概率“五五开，或许是七三开”。他说：“我们或许会在24至48小时内知道结果。”
+
+路透社报道指出，10个月前，穆杰塔巴的父亲兼前任最高领袖阿里·哈梅内伊在开战首日遭导弹击毙，穆杰塔巴随后获任命接班。自那以后，他从未公开露面，甚至连照片或录音也未曾发布。
+
+据高级消息人士透露，57岁的穆杰塔巴在导致父亲丧命的同一场袭击中受重伤且面部毁容，此后仅通过书面信息与伊朗民众沟通。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/90bc393d4869fcf441f8385d1a86fa59fabb091422b6490bd0f8bf100d9cd91d?w=800&ssl=1&quality=75"></div><p align="center"><em>舆论：特朗普重打伊朗 是为宣示自己非“跛脚鸭”总统</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e8bb5ea1e0d98ef513c58671b7db07e2f5726e757d08c94cafedc91ad3536f79?w=800&ssl=1&quality=75"></div><p align="center"><em>伊媒：美以袭击已致至少14死25伤</em></p>
+
+伊朗官员一再说，尽管身负重伤，但随着这个自1979年革命以来建立的伊斯兰共和国正经历最严峻的挑战，穆杰塔巴仍在领导层中发挥积极作用。
+
+去年春天的第一轮袭击导致大批伊朗高官和将领丧生，并重创军事设施，但伊朗随后在波斯湾发动袭击并封锁霍尔木兹海峡，使战事陷入胶着僵局。在此期间，包括革命卫队将领和高级神职人员在内的一批幸存高级官员，一直主导着伊朗的战时战略。
+
+长期被视为与革命卫队关系密切的穆杰塔巴，多年来也一直掌管父亲权势显赫的“拜特”（bayt）办公室，借此将最高领袖的影响力延伸至整个权力体系。
+
+伊朗高级消息人士去年3月告诉路透社，是革命卫队力推穆杰塔巴出任最高领袖，认为他比他的父亲更温顺，且会支持卫队的强硬政策。
+
+不过，在伊朗神权体制中，穆杰塔巴受委时的宗教学识资历其实有限。但在获任命为最高领袖的同时，他也从较低阶的“霍贾特伊斯兰”神职头衔晋升为“阿亚图拉”，不过官方对此并未作出说明。
+
+作为最高领袖，穆杰塔巴对包括外交政策、国家安全和伊朗核计划在内的所有国家大事拥有最终决定权。
+
+然而，伊朗近期屡屡爆发反政府大规模抗议，穆杰塔巴却完全绝迹于公众视野，引发外界对他健康状况及执政能力的广泛猜测。
+
+穆杰塔巴1969年出生于什叶派圣城马什哈德，星期六的部分袭击也集中在这里。尽管在父亲执政期间颇具影响力，但穆杰塔巴在获最高领袖任命前，从未担任过正式政府职务；虽然他有时会出席亲建制派的集会，但极少公开发言。
+
+美国财政部2019年对穆杰塔巴实施制裁，指他尽管从未通过选举或任命担任政府职务，却以官方身份代表最高领袖行事。
+
+標籤：伊朗、穆杰塔巴、美伊冲突、美国、以色列
+
+
+---
+### 舆论：特朗普重打伊朗 是为宣示自己非“跛脚鸭”总统
+
+*2027-01-02 18:07｜冯嘉年*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ee0aaa06c5c4f96ee26926e976c9deb8d57b6b4ae4a923adb217b83796048bb0?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普下令美军重新打击伊朗，德黑兰民众周六上街抗议，践踏画有特朗普肖像的旗帜。 （路透社）</em></p>
+
+（华盛顿综合电）美国总统 特朗普 赶在民主党正式接掌国会不到两天前 再向伊朗重拳出击 ，舆论指特朗普这一步意在高调宣示，哪怕美伊战争让他失去民心、让共和党在中期选举惨败、失掉国会控制权，他依然能牢牢主导国家议程，绝不会在最后两年任期沦为“跛脚鸭”总统。
+
+特朗普在岁末年初之际短短一周内先后出手打击古巴和伊朗，《纽约时报》发表分析报道点出，这凸显他不甘于接受美国选民的裁决，而是选择在余下两年任期一开始就动用职权甚至超越职权的力量，猛烈出击。
+
+即便中期选举结果已显示美国民众不支持对伊朗开战，早期民调也反映民众对美国向古巴开战同样不买账。但特朗普拒绝接受这个现实，反而加倍下注。
+
+曾在多位总统任内参与中东和平谈判的卡内基国际和平基金会资深学者米勒（Aaron David Miller）在社媒X写道：“讽刺的是，新一届民主党国会的到来，结果并不是约束，反而成了刺激诱因。特朗普赶在1月3日之前动手，宣示自己不会成为跛脚鸭，也不会受国内政治现实掣肘。”
+
+曾任白宫和国务院伊朗事务顾问的大西洋理事会研究员斯旺森（Nate Swanson）向《卫报》指出，特朗普的盘算明显受国内政治主导，要让民主党掌控的新一届国会措手不及。“他想要展示，自己不是跛脚鸭。”
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fddf69890fcf804fa22050e7fb2b5323bbdf5c38457366f2b6e0c528d9bb5e92?w=800&ssl=1&quality=75"></div><p align="center"><em>美媒：美军酝酿对古巴发动第二轮打击</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1796050334a8ff066b100e358e1e094c331c241104f2a9f612cbd0a4d33683aa?w=800&ssl=1&quality=75"></div><p align="center"><em>穆杰塔巴生死不明 学者：伊朗政权难靠“斩首”瓦解</em></p>
+
+民主党人承诺，就任后将动用国会权力对特朗普的军事行动展开强力调查，也将投票切断美国对伊朗和古巴发动进攻性军事行动的资金。民主党众议员卡纳更提出，将以非法动用美国军力为由，对特朗普启动弹劾。
+
+就在特朗普宣布对伊朗开打不久后，白宫幕僚长米勒在社媒X贴文称：“总统刚刚解密的情报显示，伊朗已展开大规模行动，企图刺杀美国公职人员，民主党的第一个官方回应却是要迫使美国向策划这些袭击的伊斯兰主义者投降。”
+
+英国广播公司新闻（BBC News）分析指，这是特朗普发出的信号：他已准备好、也决意对国会采取强硬姿态。特朗普或许乐见这样一场政治斗争，因为它可能也会像以往的弹劾动议那样，帮助他把保守派重新凝聚到自己身边。
+
+特朗普总统任期还有两年，已不必再面对选民，从星期五再次出手打击伊朗来看，他心中挂念的现实似乎只是自己的政治遗产，以及历史对他的评价。
+
+《卫报》分析指，特朗普正把这股塑造政治遗产的渴望推向全新而危险的极端。这在华府引发担忧，他已丧失了任何自我约束的意识，决定孤注一掷，重新与伊朗交战。
+
+然而，就在美国发动袭击数小时后，伊朗已展示它的报复能力丝毫未减。
+
+约翰斯·霍普金斯大学的伊朗问题专家纳斯尔告诉《卫报》：“美伊战争去年2月开打时，所有人都以为伊朗只会被动承受美以的轰炸，后来我们才发现，伊朗人自有一套战略。”
+
+纳斯尔说：“他们会再打出自己手中的牌，新一轮战争可能将整个中东拖入灾难，也可能让美国一无所获，处境不比之前更好。我们甚至不知道，美国是否有足够的弹药再与伊朗陷入一场长期缠斗。”
+
+宁夏大学中国阿拉伯国家研究院院长牛新春向新华社指出，未来走势的关键在于美以会不会打击伊朗能源基础设施，以及伊朗会不会打击海湾六国的能源基础设施。若真的走到这一步，“战争规模将大大扩大，远超去年的规模，并对整个中东地区和全球能源格局形成重大影响”。
+
+標籤：美伊冲突、美国、伊朗、以色列、特朗普
+
 
 ---
 ### 美国国会换主在即 民主党誓力阻特朗普发动战争
 
 *2027-01-02 17:44｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F85dfca67ed81ad77482b480b96cbb5b04bd815e9408afb62e5481f17241da88e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>即将上任的参议院多数党领袖舒默周五（1月1日）承诺，新一届的民主党参议员将动用一切宪法赋予的手段，遏制总统特朗普单方面发动战争。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/85dfca67ed81ad77482b480b96cbb5b04bd815e9408afb62e5481f17241da88e?w=800&ssl=1&quality=75"></div><p align="center"><em>即将上任的参议院多数党领袖舒默周五（1月1日）承诺，新一届的民主党参议员将动用一切宪法赋予的手段，遏制总统特朗普单方面发动战争。 （路透社）</em></p>
 
 （华盛顿综合电）美国总统 特朗普 在国会换届、执政 共和党 丢失掌控权不到48小时前恢复打击伊朗，势必与即将主掌参众两院的 民主党 正面冲突。民主党领袖誓言要强行终止这场战争，并启动程序弹劾特朗普。
 
@@ -708,9 +896,9 @@ C929是中国自主研制的首款双通道远程宽体客机，与主要用于�
 
 将接任众议院外交事务委员会主席的米克斯发声明说，民主党正考虑以切断资金来阻止特朗普在未获国会授权下发动战争。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffddf69890fcf804fa22050e7fb2b5323bbdf5c38457366f2b6e0c528d9bb5e92&q=75"></div><p align="center"><em>美媒：美军酝酿对古巴发动第二轮打击</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fddf69890fcf804fa22050e7fb2b5323bbdf5c38457366f2b6e0c528d9bb5e92?w=800&ssl=1&quality=75"></div><p align="center"><em>美媒：美军酝酿对古巴发动第二轮打击</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F01cafe93bdd2f097cdafd9f11fe11f8d8667ef64b15128a3c0a49e922a4789f8&q=75"></div><p align="center"><em>美军动用“炸弹之母” 伊朗最高领袖地堡据报遭袭</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/01cafe93bdd2f097cdafd9f11fe11f8d8667ef64b15128a3c0a49e922a4789f8?w=800&ssl=1&quality=75"></div><p align="center"><em>美军动用“炸弹之母” 伊朗最高领袖地堡据报遭袭</em></p>
 
 另一名民主党众议员卡纳也附议米克斯的说法：“我们必须削减五角大楼臃肿的预算，将资金投入建设美国，而非用于战争。”他也同时提到众议院将在星期天就职日启动弹劾特朗普的法令。
 
@@ -726,12 +914,13 @@ C929是中国自主研制的首款双通道远程宽体客机，与主要用于�
 
 標籤：美国、国会、特朗普、美伊冲突
 
+
 ---
 ### 厄尔尼诺助威 暴雨暴雪元旦袭加州
 
 *2027-01-02 17:33｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9c60bb169097d91aa16b89c3a53ff54c52c8c8f8ce698d5408c3b51a460459b2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>受厄尔尼诺现象推助的冬季风暴元旦袭击美国加州，导致当地部分地区河流决堤，冲刷河道周边的房屋。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9c60bb169097d91aa16b89c3a53ff54c52c8c8f8ce698d5408c3b51a460459b2?w=800&ssl=1&quality=75"></div><p align="center"><em>受厄尔尼诺现象推助的冬季风暴元旦袭击美国加州，导致当地部分地区河流决堤，冲刷河道周边的房屋。 （法新社）</em></p>
 
 受 厄尔尼诺现象 推助、连日袭击美国加利福尼亚州的冬季 风暴 于星期五达到顶峰。美国国家气象局对洛杉矶等地发布暴雨及洪水警报，当地一年一度的玫瑰花车游行及玫瑰碗（Rose Bowl）大学橄榄球赛也因恶劣天气推迟。
 
@@ -743,9 +932,9 @@ C929是中国自主研制的首款双通道远程宽体客机，与主要用于�
 
 连日豪雨导致洛杉矶两座主要水坝——图洪加（Tujunga）和帕科伊马（Pacoima）已蓄满，22年来首次启用溢洪道。县官员告诉媒体，大量湍急的水流涌入洛杉矶河，河道已“满负荷”，正按设计发挥排洪作用，避免洪水淹没沿岸众多住宅。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F73b9c398dfe4c7dee368aed76141cf4b53a7ef47129bad8ed5b950587a40a38f&q=75"></div><p align="center"><em>厄尔尼诺致持续暴雨 巴拉圭已有28人死于洪灾</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/73b9c398dfe4c7dee368aed76141cf4b53a7ef47129bad8ed5b950587a40a38f?w=800&ssl=1&quality=75"></div><p align="center"><em>厄尔尼诺致持续暴雨 巴拉圭已有28人死于洪灾</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdfc046ba9b9817ce1314a61efbcd3d25ca880fd044cfb59ccc91e6bcc001c515&q=75"></div><p align="center"><em>全球圣诞假期天气两极化 日美暴风雪 以色列巴西现异常高温</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dfc046ba9b9817ce1314a61efbcd3d25ca880fd044cfb59ccc91e6bcc001c515?w=800&ssl=1&quality=75"></div><p align="center"><em>全球圣诞假期天气两极化 日美暴风雪 以色列巴西现异常高温</em></p>
 
 另一方面，暴风雪导致位于加州和内华达州州界的太浩湖（Lake Tahoe）部分滑雪场暂停运作。这场风暴也迫使帕萨迪纳（Pasadena）一年一度的玫瑰花车游行（Rose Parade）首次从元旦推迟至星期六（2日）。
 
@@ -753,12 +942,13 @@ C929是中国自主研制的首款双通道远程宽体客机，与主要用于�
 
 標籤：厄尔尼诺现象、暴风雪、龙卷风、洪水
 
+
 ---
 ### 穆杰塔巴生死不明 学者：伊朗政权难靠“斩首”瓦解
 
 *2027-01-02 17:08｜海珂娴*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fde48fecbb4eccccc9bbafcb45287ea6db53f179d63441f367724b7199e46101e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>伊朗人星期六（1月2日）在首都德黑兰示威，抗议美国和以色列空袭。一名示威者怀中抱着伊朗最高领袖穆杰塔巴的肖像。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/de48fecbb4eccccc9bbafcb45287ea6db53f179d63441f367724b7199e46101e?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗人星期六（1月2日）在首都德黑兰示威，抗议美国和以色列空袭。一名示威者怀中抱着伊朗最高领袖穆杰塔巴的肖像。 （路透社）</em></p>
 
 美国和以色列的新一轮袭击目标包括伊朗政权高层人物，最高领袖穆杰塔巴生死不明。受访学者认为，如果穆杰塔巴确认遭袭身亡，伊朗国内政局权力分配在短期内会更加分散，但这并不意味着伊朗现政府会就此瓦解。
 
@@ -770,9 +960,9 @@ C929是中国自主研制的首款双通道远程宽体客机，与主要用于�
 
 新加坡国立大学中东研究所研究员刘佳接受《联合早报》访问时说，如果穆杰塔巴确认丧生，会促使伊朗国内权力分配在短期内更加分散，但伊朗政权不会就此瓦解，反而可以借此巩固凝聚力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a6c7ef5419fff897cec95335c2d8ed61e7633386cad2840533f8a83c76bbb77&q=75"></div><p align="center"><em>特朗普：伊最高领袖和革命卫队领袖或都遭袭身亡</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8a6c7ef5419fff897cec95335c2d8ed61e7633386cad2840533f8a83c76bbb77?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普：伊最高领袖和革命卫队领袖或都遭袭身亡</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F01cafe93bdd2f097cdafd9f11fe11f8d8667ef64b15128a3c0a49e922a4789f8&q=75"></div><p align="center"><em>美军动用“炸弹之母” 伊朗最高领袖地堡据报遭袭</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/01cafe93bdd2f097cdafd9f11fe11f8d8667ef64b15128a3c0a49e922a4789f8?w=800&ssl=1&quality=75"></div><p align="center"><em>美军动用“炸弹之母” 伊朗最高领袖地堡据报遭袭</em></p>
 
 刘佳说：“美以的攻击会激发国内的反以、反美以及民族主义情绪。伊朗政府可以进一步动员民众，抵抗美国和以色列的侵略。”
 
@@ -796,12 +986,13 @@ C929是中国自主研制的首款双通道远程宽体客机，与主要用于�
 
 標籤：美伊冲突、穆杰塔巴、中东局势、美国、伊朗、以色列
 
+
 ---
 ### 报复美以新一轮袭击 伊朗向至少七国发动打击
 
 *2027-01-02 16:33｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc40259437c08d720b57250ded40005f6a58424a60ebd89a60f728c42f818deb0%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>1月2日，从以色列占领的约旦河西岸城市拉姆安拉望去，可见一枚伊朗导弹飞越以色列上空。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c40259437c08d720b57250ded40005f6a58424a60ebd89a60f728c42f818deb0?w=800&ssl=1&quality=75"></div><p align="center"><em>1月2日，从以色列占领的约旦河西岸城市拉姆安拉望去，可见一枚伊朗导弹飞越以色列上空。 （路透社）</em></p>
 
 为报复美国和以色列对其领土发动的新一轮袭击，伊朗官方声明和媒体报道显示，伊朗星期六（1月2日）向至少七个国家发动打击，使西亚地区的军事升级进一步扩大。
 
@@ -813,9 +1004,9 @@ C929是中国自主研制的首款双通道远程宽体客机，与主要用于�
 
 在阿联酋，当局宣布侦测到连续的导弹威胁，并敦促居民留在安全地点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe8bb5ea1e0d98ef513c58671b7db07e2f5726e757d08c94cafedc91ad3536f79&q=75"></div><p align="center"><em>伊媒：美以袭击已致至少14死25伤</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e8bb5ea1e0d98ef513c58671b7db07e2f5726e757d08c94cafedc91ad3536f79?w=800&ssl=1&quality=75"></div><p align="center"><em>伊媒：美以袭击已致至少14死25伤</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F01cafe93bdd2f097cdafd9f11fe11f8d8667ef64b15128a3c0a49e922a4789f8&q=75"></div><p align="center"><em>美军动用“炸弹之母” 伊朗最高领袖地堡据报遭袭</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/01cafe93bdd2f097cdafd9f11fe11f8d8667ef64b15128a3c0a49e922a4789f8?w=800&ssl=1&quality=75"></div><p align="center"><em>美军动用“炸弹之母” 伊朗最高领袖地堡据报遭袭</em></p>
 
 迪拜媒体办公室说，防空拦截坠落的碎片击中纳德阿尔舍巴区的一栋建筑物，造成一名印度籍人士死亡，另有两人受伤。
 
@@ -829,12 +1020,13 @@ C929是中国自主研制的首款双通道远程宽体客机，与主要用于�
 
 標籤：伊朗、中东局势、美伊冲突、以色列
 
+
 ---
 ### 黎巴嫩总统吁国民勿让国家卷入冲突
 
 *2027-01-02 15:58｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff627573a7d83da2b6cce295900e1844eaccb386740cd14a73011595d39f66426%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>图为去年12月30日，黎巴嫩士兵在贝鲁特，清理一条此前遭真主党支持者封锁抗议的街道上燃烧的杂物。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f627573a7d83da2b6cce295900e1844eaccb386740cd14a73011595d39f66426?w=800&ssl=1&quality=75"></div><p align="center"><em>图为去年12月30日，黎巴嫩士兵在贝鲁特，清理一条此前遭真主党支持者封锁抗议的街道上燃烧的杂物。 （路透社）</em></p>
 
 在美国和以色列对伊朗发动新一轮袭击后 ，黎巴嫩总统奥恩发表声明，敦促所有黎巴嫩人不要让国家受到当前对抗的波及。此前，以色列曾警告，若黎巴嫩境内的武装分子发动任何袭击，以色列都将作出严厉回应。
 
@@ -846,9 +1038,9 @@ C929是中国自主研制的首款双通道远程宽体客机，与主要用于�
 
 黎巴嫩总统奥恩随后发表声明，敦促所有黎巴嫩人不要让国家卷入当前对抗的余波，也不要让黎巴嫩被拖入不符合自身利益的冲突之中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0f49b8da54690e74f7cc78f123d76bc2b373d8fa67ddfe170939752adae68b96&q=75"></div><p align="center"><em>以军发布疏散警告后空袭黎巴嫩东部</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0f49b8da54690e74f7cc78f123d76bc2b373d8fa67ddfe170939752adae68b96?w=800&ssl=1&quality=75"></div><p align="center"><em>以军发布疏散警告后空袭黎巴嫩东部</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F01cafe93bdd2f097cdafd9f11fe11f8d8667ef64b15128a3c0a49e922a4789f8&q=75"></div><p align="center"><em>美军动用“炸弹之母” 伊朗最高领袖地堡据报遭袭</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/01cafe93bdd2f097cdafd9f11fe11f8d8667ef64b15128a3c0a49e922a4789f8?w=800&ssl=1&quality=75"></div><p align="center"><em>美军动用“炸弹之母” 伊朗最高领袖地堡据报遭袭</em></p>
 
 黎巴嫩总理萨拉姆（Nawaf Salam）当天也在不点名真主党的情况下，呼吁“让理性占上风”，并“把黎巴嫩和黎巴嫩人民的利益置于一切其他考量之上”。
 
@@ -858,129 +1050,13 @@ C929是中国自主研制的首款双通道远程宽体客机，与主要用于�
 
 標籤：黎巴嫩、以色列、美伊冲突
 
----
-### 伊朗革命卫队称摧毁美第五舰队在巴林设施
-
-*2027-01-02 15:30｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc0dcbd913deab4bf0af423f764f737b52094c1232b55cf23be141e0f2b502319%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-图为伊朗总统佩泽希齐扬去年12月4日在德黑兰出席第18届经济合作组织成员国国家元首和政府首脑峰会。 （路透社档案照）
-
-美国与以色列对伊朗发动新一轮军事打击后，伊朗伊斯兰革命卫队说，他们摧毁了美国海军第五舰队在巴林的基础设施，不过目前美军和巴林还没有对这个说法作出回应。
-
-路透社引述半官方的塔斯尼姆通讯社报道，革命卫队星期六（1月2日），摧毁了美国海军第五舰队在巴林的通信与支援基础设施，以及位于阿曼的雷达和卫星通信设施。
-
-巴林、阿曼和美国方面暂未立即对此作出证实或置评。
-
-另一方面，伊朗总统佩泽希齐扬在国家电视台播出的声明中，指责美以两国企图以武力“征服”伊朗。
-
-佩泽希齐扬说：“继强加的12天战争（2025年6月）和40天战争（2月开始）之后，这场残暴的侵略行为怀有险恶和邪恶的企图，旨在征服伟大而英勇的伊朗民族。”
-
-標籤：美伊冲突、巴林、美军、伊朗
-
----
-### 伊朗最高国家安全委员会副秘书遭袭身亡
-
-*2027-01-02 15:12｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5a47eed318c3e5216769b9edc8b61d9bc84895b3b1a05668357b2c7190c29805%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-伊朗最高国家安全委员会副秘书巴盖里是伊朗政界资深人物，被视为已故前最高领袖哈梅内伊的核心圈子成员。 （路透社档案照片）
-
-伊朗媒体说，最高国家安全委员会副秘书巴盖里在美以袭击中身亡。
-
-美国和以色列星期六（1月2日）凌晨对伊朗发动新一轮军事打击。伊朗塔斯尼姆（Tasnim）通讯社几小时后引述消息人士报道，巴盖里（Ali Bagheri-Kani）在美以袭击中死亡。
-
-巴盖里生于1967年，是伊朗政界资深人物，被视为已故前最高领袖哈梅内伊的核心圈子成员。
-
-他2024年5月20日短暂担任伊朗代理外交部长。在那之前，他曾在2021年9月至2024年5月担任伊朗外交部政治副部长。
-
-另据伊朗国家广播机构“新闻电视台”（Press TV）早些时候报道，伊朗最高领袖高级顾问、前核谈判代表贾利利（Saeed Jalili）和家人，在美以袭击中死亡。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe8bb5ea1e0d98ef513c58671b7db07e2f5726e757d08c94cafedc91ad3536f79&q=75"></div><p align="center"><em>伊媒：美以袭击已致至少14死25伤</em></p>
-
-特朗普：伊最高领袖和革命卫队领袖或都遭袭身亡
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a6c7ef5419fff897cec95335c2d8ed61e7633386cad2840533f8a83c76bbb77&q=75"></div>
-
-贾利利是伊朗极端保守派代表人物，曾在2007年至2013年间，担任伊朗最高国家安全委员会秘书兼首席核谈判代表。
-
-標籤：美伊冲突、伊朗
-
----
-### 伊媒：美以袭击已致至少14死25伤
-
-*2027-01-02 14:33｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F959fd0b68e32010fab954aebb2c02f1c3c289fd12d3899474d59d7a9ce12a6bb%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-美以星期六（1月2日）凌晨对伊朗发动新一轮打击，。社媒视频显示，伊朗马什哈德市发生爆炸，燃起大火。 （路透社）
-
-伊朗媒体报道，美国和以色列对伊朗的新一轮袭击已造成至少14人死亡、25人受伤。
-
-新华社引述伊朗媒体报道，新加坡时间星期六（1月2日）下午1时，美以袭击已导致至少14人死亡、25人受伤；伊朗红新月会说，全国31个省份中，有27个省遭到袭击。
-
-伊朗媒体称，伊朗南部法尔斯省遭袭，至少13人死亡、20多人受伤；位于法尔斯省的设拉子大学一个科研中心遇袭，但无学生受伤。
-
-此外，伊朗媒体引述地方安全官员报道，美以对伊朗胡齐斯坦省的袭击已造成一人死亡、五人受伤。
-
-伊朗伊斯兰革命卫队发表声明称，美以袭击目标包括科学界和政界多名人士，以及桥梁和发电站等民用基础设施。
-
-標籤：美伊冲突、伊朗
-
----
-### 伊朗禁止所有油轮停靠波斯湾和阿曼湾码头
-
-*2027-01-02 14:28｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0ea64e05e3b04d6224d7246911bbbe6e1a0a99772114488a14ea36e5c125184c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-自2026年2月底美以对伊朗发动战争以来，霍尔木兹海峡一直是冲突热点区域。美国中央司令部12月6日发布的卫星照片显示，在阿曼湾水域，一枚发射物正在逼近一艘悬挂安哥拉国旗的液化石油气运输船。 （路透社）
-
-伊朗伊斯兰革命卫队宣布，为回应美国和以色列的最新袭击，伊朗将把任何停靠在波斯湾和阿曼湾码头的油轮列为打击目标。
-
-伊朗半官方梅尔通讯社（Mehr News Agency）报道，革命卫队星期六（1月2日）发表声明说，自当地时间当天下午5时起（当晚9时起），禁止所有油轮在上述区域停靠。
-
-卫队说，任何违反禁令的油轮，“都会被我们视为合法打击目标”。
-
-自2026年2月底美以对伊朗发动战争以来，霍尔木兹海峡一直是冲突热点区域，美伊都在争夺对这条关键石油航道的控制权。
-
-美以星期六凌晨对伊朗启动新一轮军事打击。革命卫队说，美以袭击针对多名平民身份的科学界和政界人士，以及包括桥梁和变电站在内的民用基础设施。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb6b4fc65700fa7929b498095afb5ec7dc471d9081438bc1e087e1d1eac0b29c3&q=75"></div><p align="center"><em>伊朗首都再发生爆炸 当局暂时关闭领空</em></p>
-
-美军动用“炸弹之母” 伊朗最高领袖地堡据报遭袭
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F01cafe93bdd2f097cdafd9f11fe11f8d8667ef64b15128a3c0a49e922a4789f8&q=75"></div>
-
-“如果针对民用基础设施和个人的袭击持续下去，我们接下来的反击将以（对方的）基础设施为目标。”
-
-標籤：美伊冲突、波斯湾、石油、中东冲突、伊朗
-
----
-### 伊朗要求联合国安理会召开紧急会议
-
-*2027-01-02 13:18｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F764a6013b78a8e646e77658bfc5e34c45f4ff9635e12177211ecdf2971a345b5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>（联合早报）</em></p>
-
-美国和以色列重启对伊朗军事打击后，伊朗呼吁联合国安全理事会召开紧急会议。
-
-美以星期六（1月2日）凌晨对伊朗实施大规模打击，引爆新一轮战事。伊朗军方随后启动报复袭击行动，周边多个国家受到影响。
-
-伊朗常驻纽约联合国代表团随后在社媒平台X上发表声明说，伊方已致信联合国安理会轮值主席，呼吁召开紧急会议。
-
-声明写道：“伊朗重申，联合国安理会在维护国际和平与安全方面负有首要责任；我们呼吁召开紧急会议，以应对这一侵略行径及对和平的公然破坏，同时要求采取立即行动制止该侵略行为，并确保相关责任方承担全部责任。”
-
-標籤：美伊冲突、伊朗、联合国安理会、联合国安全理事会
 
 ---
 ### 金价去年跌17%写13年来最大跌幅 多家银行看好今年反弹
 
 *2027-01-02 14:19｜李娅宁*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcd46a1b7a3003537c59517ae1f6073122bbfaf5046282c833b98d8ea6a3aed47%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>现货黄金星期一（12月28日）以每安士3642.70美元开盘，随后连续三个交易日下跌，至星期四（31日）一度下探3509.30美元，逼近3500美元关口。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cd46a1b7a3003537c59517ae1f6073122bbfaf5046282c833b98d8ea6a3aed47?w=800&ssl=1&quality=75"></div><p align="center"><em>现货黄金星期一（12月28日）以每安士3642.70美元开盘，随后连续三个交易日下跌，至星期四（31日）一度下探3509.30美元，逼近3500美元关口。 （档案照片）</em></p>
 
 美国联邦储备局释放进一步加息的信号，美元持续走强，金价连续第四周下跌，全年跌幅约17%，写下2013年以来最差表现。
 
@@ -992,9 +1068,9 @@ C929是中国自主研制的首款双通道远程宽体客机，与主要用于�
 
 回顾全年，金价去年1月一度飙升至每安士5594.82美元的历史新高，此后大幅回落，至12月已连续四个月下跌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4c0ec2c6710faae61250d0cb6c2dd65ee14128af1b6584feef93b44436e6a494&q=75"></div><p align="center"><em>通胀担忧推高美债收益率 金价或创13年来最差年度表现</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4c0ec2c6710faae61250d0cb6c2dd65ee14128af1b6584feef93b44436e6a494?w=800&ssl=1&quality=75"></div><p align="center"><em>通胀担忧推高美债收益率 金价或创13年来最差年度表现</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff90e961fe30937bc73ebb8fb79020552b77d9e709151820e186cf9aa3058e47d&q=75"></div><p align="center"><em>市场料美国空袭古巴短期影响有限 现货金价小幅上涨</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f90e961fe30937bc73ebb8fb79020552b77d9e709151820e186cf9aa3058e47d?w=800&ssl=1&quality=75"></div><p align="center"><em>市场料美国空袭古巴短期影响有限 现货金价小幅上涨</em></p>
 
 Bybit Learn首席市场分析师陈忠汉说：“美联储为遏制美国通胀压力而转向鹰派，是黄金创下2013年以来最大年度跌幅的主要原因。”
 
@@ -1018,12 +1094,13 @@ Bybit Learn首席市场分析师陈忠汉说：“美联储为遏制美国通胀
 
 標籤：黄金、金价、投资理财
 
+
 ---
 ### 我国房地产经纪人数10年来首次下滑 博纳产业逆势增长
 
 *2027-01-02 13:49｜李娅宁*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6b9a4e9214166817640e6eeb0a675c8b9f2ad5c821518cdcb1a65d60bc5fc4e6%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>根据房地产代理理事会截至星期五（1月1日）的数据，我国注册房地产经纪人数从去年同期的3万6835人，减少1286人。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6b9a4e9214166817640e6eeb0a675c8b9f2ad5c821518cdcb1a65d60bc5fc4e6?w=800&ssl=1&quality=75"></div><p align="center"><em>根据房地产代理理事会截至星期五（1月1日）的数据，我国注册房地产经纪人数从去年同期的3万6835人，减少1286人。 （档案照片）</em></p>
 
 随着房地产经纪的专业培训要求提高，以及新的三年注册制度生效，我国注册房地产经纪人数10年来首次下滑，同比减少3.4%至3万5549人。五大房地产经纪公司中，仅博纳产业的经纪人数逆势增长。
 
@@ -1035,9 +1112,9 @@ Bybit Learn首席市场分析师陈忠汉说：“美联储为遏制美国通胀
 
 理事会早前透露，2023年至2025年间，约四成本地房地产经纪完成的住宅交易不足三宗。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7bf5edbc49523e99e105a97a0c92ee9d68358f28527553b7b396504e4f21f9ab&q=75"></div><p align="center"><em>许丽卿：当房地产经纪变身“投资大师”</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7bf5edbc49523e99e105a97a0c92ee9d68358f28527553b7b396504e4f21f9ab?w=800&ssl=1&quality=75"></div><p align="center"><em>许丽卿：当房地产经纪变身“投资大师”</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F704021d306b14be0a1c4b9004ebc2d02ac976113151974d33f10f146d6e2f117&q=75"></div><p align="center"><em>ERA为房地产经纪打造聊天机器人 提供建议与分析文件</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/704021d306b14be0a1c4b9004ebc2d02ac976113151974d33f10f146d6e2f117?w=800&ssl=1&quality=75"></div><p align="center"><em>ERA为房地产经纪打造聊天机器人 提供建议与分析文件</em></p>
 
 业界人士认为，执业要求收紧，可能促使一些较不活跃的经纪退出市场，推动行业进一步整合。
 
@@ -1051,12 +1128,13 @@ ERA产业主要执行官林东荣同日发文告说，根据内部数据，未�
 
 標籤：房地产、房地产代理理事会、博纳产业
 
+
 ---
 ### 新元利率回升 四家银行新年调高存款利率
 
 *2027-01-01 21:16｜胡渊文*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4e726c9fd15f554d8679aae1d90a708ebce4ce50cde10fa309d4be61095d2c54%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>渣打银行旗下高息储蓄户头的最高年利率从5.85%调高至8.05%。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4e726c9fd15f554d8679aae1d90a708ebce4ce50cde10fa309d4be61095d2c54?w=800&ssl=1&quality=75"></div><p align="center"><em>渣打银行旗下高息储蓄户头的最高年利率从5.85%调高至8.05%。 （档案照片）</em></p>
 
 随着新元市场利率回升，多家银行在新年伊始调高储蓄户头或定期存款利率。其中，渣打银行旗下高息储蓄户头的最高年利率从5.85%调高至8.05%，汇丰银行和花旗银行也提高部分定期存款的优惠利率。
 
@@ -1068,9 +1146,9 @@ ERA产业主要执行官林东荣同日发文告说，根据内部数据，未�
 
 花旗银行 则把贵宾理财（Citigold）客户三个月、六个月及九个月新元定期存款的优惠年利率，分别从1.65%、2.10%和1.80%，上调至1.68%、2.28%和1.88%，优惠期截至1月31日。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F56d16e2da6830dcaf6738eec468c2e551c5386f86e6dc1ebaf3fef5130ad1bfe&q=75"></div><p align="center"><em>三个月新元隔夜利率突破1.5% 创15个月新高</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/56d16e2da6830dcaf6738eec468c2e551c5386f86e6dc1ebaf3fef5130ad1bfe?w=800&ssl=1&quality=75"></div><p align="center"><em>三个月新元隔夜利率突破1.5% 创15个月新高</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F97cff8b50e8ae2042af7badea62e58ce4c4f2dd880270c7368d45d9c0157329b&q=75"></div><p align="center"><em>高利率环境延续 2027年投资什么？</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/97cff8b50e8ae2042af7badea62e58ce4c4f2dd880270c7368d45d9c0157329b?w=800&ssl=1&quality=75"></div><p align="center"><em>高利率环境延续 2027年投资什么？</em></p>
 
 数码银行MariBank也从1月1日起，将薪金入账的额外年利率从0.20%增至0.40%。现有顾客若同时符合ShopeeVIP会员条件，可享有的最高年利率从1.48%升至1.68%。该行美元存款的优惠年利率也从1.88%上调至2.08%，优惠截至6月底。
 
@@ -1084,6 +1162,7 @@ ERA产业主要执行官林东荣同日发文告说，根据内部数据，未�
 
 標籤：存款、利率、银行业
 
+
 ---
 ### 蔚来2026年汽车交付量增长24.1%至逾40万辆
 
@@ -1091,7 +1170,7 @@ ERA产业主要执行官林东荣同日发文告说，根据内部数据，未�
 
 在新加坡第二上市的中国电动车公司蔚来集团（NIO）于2026年全年交付40万4451辆汽车，同比增长24.1%，第四季交付量超出原指引上限。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcc5821ab9d25e0c87083e32d584bf201e30f6c34da6655944f4b1253bdc48aad%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cc5821ab9d25e0c87083e32d584bf201e30f6c34da6655944f4b1253bdc48aad?w=800&ssl=1&quality=75"></div>
 
 蔚来星期五（1月1日）发文告说，公司在2026年第四季交付了10万4150辆汽车。 （路透社）
 
@@ -1107,12 +1186,13 @@ ERA产业主要执行官林东荣同日发文告说，根据内部数据，未�
 
 標籤：蔚来汽车
 
+
 ---
 ### 网安事件频发影响付款 中小企忧经营受阻却缺防护资源
 
 *2027-01-01 20:58｜张仕婷*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffb4cd74a5fc04bd1b64bb60c765a6b83b834be93e13a8fe72234701bdf766045%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>尽管银行都表示将赔偿因自身问题导致的客户资金损失，但黎子恩强调，对中小企，这并不能弥补业务中断的影响。 （示意图）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fb4cd74a5fc04bd1b64bb60c765a6b83b834be93e13a8fe72234701bdf766045?w=800&ssl=1&quality=75"></div><p align="center"><em>尽管银行都表示将赔偿因自身问题导致的客户资金损失，但黎子恩强调，对中小企，这并不能弥补业务中断的影响。 （示意图）</em></p>
 
 近期新加坡金融机构网安事件频发，造成部分中小企业面临付款困难，影响正常经营；更多企业重新审视安全防范措施，并寻求分散银行账户风险，一些搁置数月的网安项目也加速推进。
 
@@ -1124,9 +1204,9 @@ ERA产业主要执行官林东荣同日发文告说，根据内部数据，未�
 
 尽管银行都表示将赔偿因自身问题导致的客户资金损失，但黎子恩强调，对中小企，这并不能弥补业务中断的影响。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc40c5d08cec75126871483fbecf60f2e6ad15207917405a29fd87585c5015ce8&q=75"></div><p align="center"><em>百宝柜系统遭入侵 274笔包裹交易及送货员记录恐外泄</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c40c5d08cec75126871483fbecf60f2e6ad15207917405a29fd87585c5015ce8?w=800&ssl=1&quality=75"></div><p align="center"><em>百宝柜系统遭入侵 274笔包裹交易及送货员记录恐外泄</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe48d3746a3da5444c99c3cea81e5f5089ae7eadb72e48bddf4d535c7b6048188&q=75"></div><p align="center"><em>币安钱包和Crypto.com第三方服务商连发网安事件</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e48d3746a3da5444c99c3cea81e5f5089ae7eadb72e48bddf4d535c7b6048188?w=800&ssl=1&quality=75"></div><p align="center"><em>币安钱包和Crypto.com第三方服务商连发网安事件</em></p>
 
 综合商用车交通解决方案供应商世凯联（Skylink Holdings）总裁沈文德受访时直言，公司最担忧的是日常业务运作受阻，间接影响客户服务。
 
@@ -1162,12 +1242,13 @@ ERA产业主要执行官林东荣同日发文告说，根据内部数据，未�
 
 標籤：中小企业、网络攻击、AI、银行、财经重磅
 
+
 ---
 ### 币安钱包和Crypto.com第三方服务商连发网安事件
 
 *2027-01-01 20:31｜张仕婷*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb6f4e2e4ab92d67a8124fcb9ff816dc07e36a6ea81c44d72ebd89e16d516516d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b6f4e2e4ab92d67a8124fcb9ff816dc07e36a6ea81c44d72ebd89e16d516516d?w=800&ssl=1&quality=75"></div>
 
 币安钱包和总部在新加坡的加密货币交易所Crypto.com的第三方服务商发生安全事故。 （示意图）
 
@@ -1183,12 +1264,13 @@ ERA产业主要执行官林东荣同日发文告说，根据内部数据，未�
 
 標籤：加密货币、网络安全
 
+
 ---
 ### 仲量联行：地缘冲突推升供应链风险 新加坡建筑成本料长期居高不下
 
 *2027-01-01 19:03｜黄丽芳*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F16ce5b9289a588d8d1103840be1d85545a290295d2bcd89f0f3bd29619e93453%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>仲量联行发布的《2026年全球建筑成本指数》报告指出，2026年上半年，新加坡基础建材成本较2025年均值激增7.43%，领跑仲量联行统计的所有亚太市场。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/16ce5b9289a588d8d1103840be1d85545a290295d2bcd89f0f3bd29619e93453?w=800&ssl=1&quality=75"></div><p align="center"><em>仲量联行发布的《2026年全球建筑成本指数》报告指出，2026年上半年，新加坡基础建材成本较2025年均值激增7.43%，领跑仲量联行统计的所有亚太市场。 （档案照片）</em></p>
 
 新加坡建筑工程招标价格自2021年以来累计上涨超过三成，涨幅远超同期整体通胀水平。尽管2027年建筑成本涨势料略微放缓，但受地缘政治冲突、技术工人短缺及土地资源紧缺等因素影响，本地建筑业短期内仍难摆脱高成本环境。
 
@@ -1200,9 +1282,9 @@ ERA产业主要执行官林东荣同日发文告说，根据内部数据，未�
 
 报告分析，亚太地区建筑市场虽然远离中东冲突中心，但由于高度依赖中东能源供应和原材料贸易枢纽，加上供应链漫长且复杂，受到的冲击比欧美市场更为明显。钢铁、铝材及水泥等高耗能建材价格持续走高，推高了整体项目开支。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F97cb9d898f56a9da535478256e54bca5f15bb5022c0ed9af3db1cc0e22432b8d&q=75"></div><p align="center"><em>金管局经济师调查：2027年经济增长预测从3.1%升至3.8%</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/97cb9d898f56a9da535478256e54bca5f15bb5022c0ed9af3db1cc0e22432b8d?w=800&ssl=1&quality=75"></div><p align="center"><em>金管局经济师调查：2027年经济增长预测从3.1%升至3.8%</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F11be1df53e824364f0e488ef8c7784a889beec340fb4e64dc28ab56347f4f92a&q=75"></div><p align="center"><em>建材钢筋价格虽下跌 新房售价不会更便宜</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/11be1df53e824364f0e488ef8c7784a889beec340fb4e64dc28ab56347f4f92a?w=800&ssl=1&quality=75"></div><p align="center"><em>建材钢筋价格虽下跌 新房售价不会更便宜</em></p>
 
 供应链受冲击的问题，在高度依赖进口的新加坡尤为突出。2026年上半年，新加坡基础建材成本较2025年均值激增7.43%，领跑仲量联行统计的所有亚太市场；同期钢铁价格虽微跌1.45%，但2026年下半年估计反弹10.34%。
 
@@ -1220,12 +1302,13 @@ ERA产业主要执行官林东荣同日发文告说，根据内部数据，未�
 
 標籤：建筑、亚太地区、通胀、能源
 
+
 ---
 ### 高利率环境延续 2027年投资什么？
 
 *2027-01-01 17:14｜黄丽芳*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3aa7c19c9438da488e6b20d3f29dd7f245dd9168c533a687bb99c5d31cdd0949%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>辉立资本首席股票经纪刘伟雄指出，部分银行预测2027年底美元兑新元或下跌，投资者更应重视新元计价固定收益资产以免汇损侵蚀收益。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3aa7c19c9438da488e6b20d3f29dd7f245dd9168c533a687bb99c5d31cdd0949?w=800&ssl=1&quality=75"></div><p align="center"><em>辉立资本首席股票经纪刘伟雄指出，部分银行预测2027年底美元兑新元或下跌，投资者更应重视新元计价固定收益资产以免汇损侵蚀收益。 （档案照片）</em></p>
 
 随着 通胀 压力重现及 美国联邦储备局 预计在2027年初维持较高利率，新加坡散户须调整投资策略，在锁定优质固定收益票息的同时，严控新元汇率风险，并摆脱追逐单一热门题材的惯性。
 
@@ -1237,9 +1320,9 @@ ERA产业主要执行官林东荣同日发文告说，根据内部数据，未�
 
 FSM Global研究及投资组合管理部研究分析员潘哲川也认为，投资美国市场的散户应做好利率较长时间维持高位的准备，核心通胀料仍稳固，且柴油价格虽自高位回落但按年仍高出约44%，运输与运费成本仍存传导至消费价格的风险。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0035a9ff2b17fd5d46a349ff059913f8a30fcd897c571d878605d72929e4f06e&q=75"></div><p align="center"><em>加息预期与AI融资风险夹击 三大银行股跌近4%至5%</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0035a9ff2b17fd5d46a349ff059913f8a30fcd897c571d878605d72929e4f06e?w=800&ssl=1&quality=75"></div><p align="center"><em>加息预期与AI融资风险夹击 三大银行股跌近4%至5%</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F11aac0b385aea0db49545b8ffe24f7e6a353b12f3c71e80746e458972df04cc7&q=75"></div><p align="center"><em>黄丽芳：银行避风港为何也难挡外部寒流？</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/11aac0b385aea0db49545b8ffe24f7e6a353b12f3c71e80746e458972df04cc7?w=800&ssl=1&quality=75"></div><p align="center"><em>黄丽芳：银行避风港为何也难挡外部寒流？</em></p>
 
 陈达德建议将优质政府债券与投资级企业债重新纳入组合，区分美国货币政策与新加坡汇率政策，并关注扣除通胀后的实际回报。
 
@@ -1261,7 +1344,7 @@ FSM Global研究及投资组合管理部研究分析员潘哲川也认为，投�
 
 他指出，在2026年，标普500指数的大部分回报来自“其余490只股票”，因此建议投资者应仔细审视所持基金的底层资产，了解实际风险敞口。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5bafa4f6017e7c05d25aa12177d805a7d984af2a81e768ebd9cd6f2c8da84484&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5bafa4f6017e7c05d25aa12177d805a7d984af2a81e768ebd9cd6f2c8da84484?w=800&ssl=1&quality=75"></div>
 
 潘哲川建议比对各基金前10大持股以发现重叠度，并留意近期AI回档时组合亏损是否超出承受范围，同时可关注2027年盈利有望反弹的医疗保健股。
 
@@ -1275,12 +1358,13 @@ FSM Global研究及投资组合管理部研究分析员潘哲川也认为，投�
 
 標籤：美国联邦储备局、投资、投资者、新元、汇率、加息
 
+
 ---
 ### 原油领涨2026年大宗商品 贵金属价格重挫
 
 *2027-01-01 15:51｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffa1a32ef6f7a7f05188e2d97c174a935a60d837b1612af40aaea1dc17bfd7aec%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>布伦特原油和美国西得州中质原油价格2026年分别上涨约48%和41%，均创下2021年来最大年度涨幅。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fa1a32ef6f7a7f05188e2d97c174a935a60d837b1612af40aaea1dc17bfd7aec?w=800&ssl=1&quality=75"></div><p align="center"><em>布伦特原油和美国西得州中质原油价格2026年分别上涨约48%和41%，均创下2021年来最大年度涨幅。 （路透社）</em></p>
 
 伊朗战争引发历史性的能源供应危机，原油成为2026年表现最佳的大宗商品。相比下，利率攀升及美元走强，导致贵金属价格大幅下跌。
 
@@ -1292,9 +1376,9 @@ FSM Global研究及投资组合管理部研究分析员潘哲川也认为，投�
 
 展望2027年，分析师预计，能源供应改善将限制油价上涨空间，但地缘政治紧张局势和库存偏低，将为油价提供支撑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc5ee822a4a4d89c9c6ec0dbb238e863c2e9bde5962b50e706f76f1a028f2eb10&q=75"></div><p align="center"><em>沙特设施遭袭 油价不升反跌约0.9%</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c5ee822a4a4d89c9c6ec0dbb238e863c2e9bde5962b50e706f76f1a028f2eb10?w=800&ssl=1&quality=75"></div><p align="center"><em>沙特设施遭袭 油价不升反跌约0.9%</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F71442aa0e352baea7b22cbba2522d6f18a0ba6cc4b8ce2ba8964713fd2b76a28&q=75"></div><p align="center"><em>沙特首都一度拉响警报 油价周四涨超2%</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/71442aa0e352baea7b22cbba2522d6f18a0ba6cc4b8ce2ba8964713fd2b76a28?w=800&ssl=1&quality=75"></div><p align="center"><em>沙特首都一度拉响警报 油价周四涨超2%</em></p>
 
 市场对AI投资热潮能否延续的疑虑加深，可能使工业金属价格承压。厄尔尼诺现象导致亚洲多地天气干旱，料进一步影响全球粮食产量，使农产品价格居高不下。
 
@@ -1326,12 +1410,13 @@ FSM Global研究及投资组合管理部研究分析员潘哲川也认为，投�
 
 標籤：油价、黄金、利率、美元
 
+
 ---
 ### 吉宝：M1与星和合并有利集团 星和每涨0.1元可减少吉宝5500万元账面亏损
 
 *2027-01-01 14:58｜胡渊文*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbfd5657f4fe38a250977a07c0aa6f1dd5cbbf70affaf10d990e1ee6b5ed3a889%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>卢振华强调，非核心资产变现产生的账面亏损，不会影响集团的普通股息。 （吉宝提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bfd5657f4fe38a250977a07c0aa6f1dd5cbbf70affaf10d990e1ee6b5ed3a889?w=800&ssl=1&quality=75"></div><p align="center"><em>卢振华强调，非核心资产变现产生的账面亏损，不会影响集团的普通股息。 （吉宝提供）</em></p>
 
 吉宝 （Keppel）认为， 第一通 （M1）与 星和 （StarHub）拟议合并是一项有利于集团的交易，而来自第一通和旧有钻油台的非现金亏损，不意味集团投资回报欠佳。
 
@@ -1343,9 +1428,9 @@ FSM Global研究及投资组合管理部研究分析员潘哲川也认为，投�
 
 自2020年10月以来，吉宝通过非核心资产变现取得的累计收益约达41亿元，这已计入第一通与星和拟议合并交易预计产生的3亿7500万元账面亏损。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc0b88faf45bfda41a9ceb4f620687d0d372e02f07e2cc0e99026353f00c423fd&q=75"></div><p align="center"><em>盘点2026年财经界大事件：在狂热与忧虑间摇摆</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c0b88faf45bfda41a9ceb4f620687d0d372e02f07e2cc0e99026353f00c423fd?w=800&ssl=1&quality=75"></div><p align="center"><em>盘点2026年财经界大事件：在狂热与忧虑间摇摆</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F12208fafc35eb7ae7119c3dc7a6c8c3d43abb3ab01ba6088a498d8707d034ee0&q=75"></div><p align="center"><em>资媒局邀公众就星和与第一通合并计划提意见</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/12208fafc35eb7ae7119c3dc7a6c8c3d43abb3ab01ba6088a498d8707d034ee0?w=800&ssl=1&quality=75"></div><p align="center"><em>资媒局邀公众就星和与第一通合并计划提意见</em></p>
 
 这项交易的实际账面亏损，要等到今年上半年完成交易时才能确定。自合并消息公布以来，星和股价已显著上涨。星和股价每上涨0.1元，吉宝所持股权的价值就会增加约5500万元，相应减少账面亏损。
 
@@ -1361,12 +1446,45 @@ FSM Global研究及投资组合管理部研究分析员潘哲川也认为，投�
 
 標籤：吉宝公司、第一通（M1）、电信业、星和、卢振华
 
+
+---
+### 韩星Rain无视争议赴仰光跨年演出 经纪公司否认涉政治立场
+
+*2027-01-02 18:49｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b81602104fd9844aaa499416a1f69d669fa1c26a3cea920c6081c6589f7a1609?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国歌手兼演员Rain星期四在缅甸仰光跨年倒数演唱会上登台，遭部分人批评协助缅甸当局粉饰太平。 （互联网）</em></p>
+
+（仰光/首尔综合讯） 韩国 知名歌手兼演员 Rain 星期四（12月31日）在缅甸仰光跨年倒数演唱会上登台，遭人权倡导者与部分民众批评协助缅甸当局粉饰形象，其经纪公司则坚称演出是不涉政治目的的民间文化活动。
+
+本名郑智薰的Rain当晚在数千名粉丝欢呼下献唱多首热门金曲，成为缅甸2021年军事政变以来，当地迎来的最大牌韩流明星。
+
+据英国广播公司（BBC）和《韩国时报》报道，演出前夕，人权组织与部分粉丝担心活动沦为当局正当化军政府统治的工具，并引述报道指主办方Shwe Nadi Shwe Yi公司与总统敏昂莱的家族有关联，呼吁Rain取消演出。
+
+联合国缅甸人权状况特别报告员埃克尔斯-柯里星期三（12月30日）在X平台发文呼吁Rain取消演出。她指缅甸冲突持续，活动恐助缅甸政府营造局势正常的假象。
+
+缅甸前国务资政翁山淑枝次子阿里斯也向Rain发公开信质问：“你在演唱会上或许会看到微笑的脸庞，但你不会看到那些痛失至亲家庭的泪水，也不会看到数百万挣扎求存的民众。为了一晚报酬，毁掉你耗费数十年建立的声誉，值得吗？”
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a35b2e9b75eff5190e283373741486ea93b87ee831ad3a53f5a56ec5324335ea?w=800&ssl=1&quality=75"></div><p align="center"><em>蔡康永“为挺同志酒吧事件”才涉政治 网红打脸：晚节不保</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/80ad1a3d9ce910c9fce8b2f80ec5898d9d7a0e9b4435e12c1b977464f30b68de?w=800&ssl=1&quality=75"></div><p align="center"><em>透视角：祸从口出 细数国际体坛明星涉华言论惹议前例</em></p>
+
+当晚亲临现场的粉丝莫蓬（Moe Pwint）则力挺偶像：“作为Rain的粉丝，我感到无比自豪，我太爱他了。我知道有人抗议这场演唱会，但尽管面对重重反对，他依然愿意来到缅甸。”
+
+经纪公司Rain Company星期五（1月1日）发声明说，公司“充分了解”并“非常重视”外界担忧，强调这是缅甸全国七场跨年活动之一，由当地艺人共同参与，并非个人专场。
+
+声明说：“艺人及公司登台演出，完全没有任何政治目的或立场，只希望为当地粉丝及韩国侨民带来美好回忆。”
+
+同场演出原定也邀请韩国男团EXO队长Suho，但他在粉丝施压下已于2026年12月初退出。
+
+標籤：缅甸、Rain、韩国、韩流、演唱会
+
+
 ---
 ### 马警近期将传召巫青团长助查国旗插图出错事件
 
 *2027-01-02 17:46｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F75fe3668641b99f216c7d0bfe34c4bf653a5d0c1d51306d3c1e4f7a87ba8e9aa%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>马来西亚巫统青年团团长莫哈末阿克马过去频频就国旗倒挂和国旗插图出错事件发表激进言论，对犯错者咄咄逼人，如今自己犯下同样错误，尽管他已道歉，但大部分民众不接受，批评他严以待人，宽以律己。 （星报档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/75fe3668641b99f216c7d0bfe34c4bf653a5d0c1d51306d3c1e4f7a87ba8e9aa?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚巫统青年团团长莫哈末阿克马过去频频就国旗倒挂和国旗插图出错事件发表激进言论，对犯错者咄咄逼人，如今自己犯下同样错误，尽管他已道歉，但大部分民众不接受，批评他严以待人，宽以律己。 （星报档案照片）</em></p>
 
 马来西亚 警方证实，将在近期就国旗插图出错事件传召巫统青年团团长莫哈末阿克马录取口供，以协助调查。
 
@@ -1378,9 +1496,9 @@ FSM Global研究及投资组合管理部研究分析员潘哲川也认为，投�
 
 眼尖的网民发现，图中“辉煌条纹”的红白条纹与星星的星角数量双双出错。马国国旗应有14道红白条纹和14个星角，但海报上的国旗绘图只有11道条纹与八个星角。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F15397b387e19340e07a04d247c4233faa5c2d2edfb58beb1f58b4f8927143b70&q=75"></div><p align="center"><em>安华：所有巫统部长将继续履职</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/15397b387e19340e07a04d247c4233faa5c2d2edfb58beb1f58b4f8927143b70?w=800&ssl=1&quality=75"></div><p align="center"><em>安华：所有巫统部长将继续履职</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F59bf06acaa556ac2e39dda2f9bf8013365ab07a34dc6a1ef3272b601236f9a32&q=75"></div><p align="center"><em>柔佛三部长将出席内阁会议 引发与巫统中央切割猜测</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/59bf06acaa556ac2e39dda2f9bf8013365ab07a34dc6a1ef3272b601236f9a32?w=800&ssl=1&quality=75"></div><p align="center"><em>柔佛三部长将出席内阁会议 引发与巫统中央切割猜测</em></p>
 
 莫哈末阿克马在被网民指出错误后已删帖，但连日来保持沉默，直到12月30日各大媒体报道此事引起关注后才公开道歉。
 
@@ -1390,12 +1508,13 @@ FSM Global研究及投资组合管理部研究分析员潘哲川也认为，投�
 
 標籤：马来西亚、巫青团、国旗、错误
 
+
 ---
 ### 马国巴生港去年吞吐量破1600万大关创新高
 
 *2027-01-02 16:13｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5d03c494c3e9113aae46d60b26e7714c1fbf80376adee55484281932f842fa3f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>马来西亚巴生港2026年集装箱吞吐量达到1608万个标准箱，创下年度吞吐量新高。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5d03c494c3e9113aae46d60b26e7714c1fbf80376adee55484281932f842fa3f?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚巴生港2026年集装箱吞吐量达到1608万个标准箱，创下年度吞吐量新高。 （档案照片）</em></p>
 
 马来西亚 最大港口巴生港2026年集装箱吞吐量首次突破1600万大关，达到1608万个标准箱，创下年度吞吐量新高。
 
@@ -1407,9 +1526,9 @@ FSM Global研究及投资组合管理部研究分析员潘哲川也认为，投�
 
 货运结构方面，转运业务占巴生港总吞吐量的55.6%，其余44.4%为马国进出口贸易集装箱，其中进口占22.4%，出口占22%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8d4df79d23be4d98e650b7fa20509a7959eb0adb6fb1368ddfa5c34e7a3eab71&q=75"></div><p align="center"><em>开始限制临时卸货 马国巴生港集装箱爆满</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8d4df79d23be4d98e650b7fa20509a7959eb0adb6fb1368ddfa5c34e7a3eab71?w=800&ssl=1&quality=75"></div><p align="center"><em>开始限制临时卸货 马国巴生港集装箱爆满</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fccdce43897dbd54db00cdd7f2ceff03b7e4053618029617712b49f362f03883a&q=75"></div><p align="center"><em>马国政府正式批准巴生港第三码头发展计划</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ccdce43897dbd54db00cdd7f2ceff03b7e4053618029617712b49f362f03883a?w=800&ssl=1&quality=75"></div><p align="center"><em>马国政府正式批准巴生港第三码头发展计划</em></p>
 
 陆兆福指出，这种相对均衡的货运比例，凸显巴生港作为主要国际转运枢纽及马国对外贸易门户的战略地位。
 
@@ -1423,39 +1542,41 @@ FSM Global研究及投资组合管理部研究分析员潘哲川也认为，投�
 
 標籤：马来西亚、集装箱、雪兰莪、交通部、陆兆福、物流业
 
+
 ---
-### 马国旅游局拟办柔佛午夜购物促销活动留新加坡客过夜
+### 柔佛拟推巴士配套与午夜购物 吸引新加坡游客留宿消费
 
 *2027-01-02 15:10｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2a15b9e399b1c1cf63bd3745ea948a68a41d0fe288040a05040d93579c9d660a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>新加坡民众喜欢在周末或节假日越堤到柔佛州新山休闲及购物，其中多数是当天来回。马来西亚旅游促进局计划推出更多活动吸引新加坡游客留宿，以带动当地的酒店、餐饮及零售业发展。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2a15b9e399b1c1cf63bd3745ea948a68a41d0fe288040a05040d93579c9d660a?w=800&ssl=1&quality=75"></div><p align="center"><em>新加坡民众喜欢在周末或节假日越堤到柔佛州新山休闲及购物，其中多数是当天来回。马国旅游局计划推出更多配套及活动，吸引新加坡游客在柔佛留宿。 （档案照片）</em></p>
 
-马来西亚旅游促进局将与巴士业者合作，推出结合巴士车票的旅游配套，并计划在柔佛州新山推动午夜购物促销活动，吸引外国游客特别是新加坡游客延长逗留时间，以带动当地的酒店、餐饮及零售业发展。
+（新山综合讯） 马来西亚 旅游局将与巴士业者合作，推出结合巴士车票的 旅游 配套，并计划在柔佛州新山推动午夜购物促销活动，吸引外国游客尤其是新加坡游客延长逗留时间，以带动当地的酒店住宿、餐饮及零售业发展。
 
-马国旅游促进局副总监李泰康星期五（1月1日）在柔佛士乃国际机场出席活动后说，除了航空交通，柔佛也具备陆路及海路优势，当局将与业者联手，结合即将投入营运的新柔地铁、往返新加坡的跨境巴士、渡轮等交通便利推出更多旅游配套，鼓励游客在柔佛逗留更长时间。
+马国旅游局副总监李泰康星期五（1月1日）在柔佛士乃国际机场出席活动后说，除了航空交通，柔佛也具备陆路及海路优势，当局将与业者联手，结合即将投入营运的新柔地铁、往返柔新的跨境巴士及渡轮等交通，推出更多旅游配套，鼓励游客在柔佛逗留更久。
 
-他补充说，当局不希望新加坡游客到柔佛只是短暂停留数小时就返回新加坡，因此希望透过午夜购物等活动，让他们有更多消费及留宿的理由。
+他坦言，当局不希望新加坡游客到柔佛只是短暂停留数小时就返回新加坡，因此希望透过午夜购物等活动，为他们提供更多消费及留宿的理由。
 
-他也说，旅游促进局欢迎私人企业、品牌及各地旅游业者提出具吸引力的活动计划，并拓展跨境特色旅游，包括脚车及电单车旅游。
+李泰康也说，旅游局欢迎私人企业、品牌及各地旅游业者提出具吸引力的活动计划，并积极拓展脚车与电单车等跨境特色旅游。
 
-他举例，过去曾有约60名新加坡脚车爱好者经柔佛长堤入境，骑行前往居銮县，形成具发展潜力的特色旅游市场。
+他举例，过去曾有约60名新加坡脚踏车爱好者经长堤入境，骑车前往居銮县，显示这类特色旅游市场具有发展潜力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7dfc2da10cbc4703961ad5e329b85d9d9ead7dc8b367a2ef4fc80302d242a57c&q=75"></div><p align="center"><em>准证费上涨叠加新柔地铁竞争 新山跨境德士忧生计</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7dfc2da10cbc4703961ad5e329b85d9d9ead7dc8b367a2ef4fc80302d242a57c?w=800&ssl=1&quality=75"></div><p align="center"><em>准证费上涨叠加新柔地铁竞争 新山跨境德士忧生计</em></p>
 
-此外，柔佛还有丰富的海岛旅游资源，因此，旅游促进局也将配合迪沙鲁海岸及当地业者开发更多旅游配套，同时透过渡轮及巴士服务推广补助，协助业者加强海外宣传。
+此外，柔佛还有丰富的海岛旅游资源，旅游局也将配合迪沙鲁海岸及当地业者开发更多旅游配套，同时补助渡轮及巴士业者进行海外宣传。
 
-李泰康强调，当局将继续加强国际旅游推广，积极争取更多国际直航航班飞抵士乃国际机场，借此拓展柔佛的国际客源，并配合柔佛旅游年延长至2027年的计划，进一步带动当地旅游及经济发展。
+李泰康强调，当局将继续加强国际推广，积极争取士乃国际机场开拓更多国际直飞航班，拓展柔佛的国际客源。
 
-2026年是马国旅游年及柔佛旅游年，政府已决定延长旅游年活动至今年底，并定下全年吸引4700万游客人次访马的目标，其中包括2200万人次的新加坡游客。
+2026年是马国旅游年及柔佛旅游年，政府已决定延长旅游年活动至2027年底，目标是吸引4700万游客人次，当中包括2200万人次的新加坡游客。
 
 標籤：马来西亚、柔佛、旅游、新加坡、游客、购物
+
 
 ---
 ### 马国SPM泄题1月11日重考 新试卷准备就绪
 
 *2027-01-02 14:16｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F14e7dee14239ff95967d79d8b5f02c524bfe359f03be3e8dba7ffdc5c7028e5e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>2026年马来西亚教育文凭（SPM）考试发生严重泄题事件，导致超过42万考生必须在本月11日至18日重考。图为登嘉楼的考生去年11月参加SPM考试。 （马新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/14e7dee14239ff95967d79d8b5f02c524bfe359f03be3e8dba7ffdc5c7028e5e?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年马来西亚教育文凭（SPM）考试发生严重泄题事件，导致超过42万考生必须在本月11日至18日重考。图为登嘉楼的考生去年11月参加SPM考试。 （马新社）</em></p>
 
 2026年马来西亚教育文凭（SPM）考试因泄题事件而须重考的六个科目新试卷已经准备就绪，超过42万考生将如期于1月11日至18日重考。
 
@@ -1467,15 +1588,16 @@ FSM Global研究及投资组合管理部研究分析员潘哲川也认为，投�
 
 SPM相当于新加坡O水准考试。2026年的笔试从11月23日至12月17日举行，期间，考试局从11月26日开始陆续接获数学、历史、生物、商业、科学及物理科考题泄露的投诉，并于11月30日报警。泄题事件导致40多万考生受影响及必须重考。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcbc8d4c1b2137e58e0359712ef5b0fbd6e1cf13956b813ddb4db221aaf22035b&q=75"></div><p align="center"><em>马国逾7万六岁童报读小一 近六成来自雪隆柔</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cbc8d4c1b2137e58e0359712ef5b0fbd6e1cf13956b813ddb4db221aaf22035b?w=800&ssl=1&quality=75"></div><p align="center"><em>马国逾7万六岁童报读小一 近六成来自雪隆柔</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0360f1ab43824535cebb437f97a448cff9b1ad414fdb82e9cf7ca21640046353&q=75"></div><p align="center"><em>安华回望一年风雨与收获 承诺以新气象迈入新的一年</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0360f1ab43824535cebb437f97a448cff9b1ad414fdb82e9cf7ca21640046353?w=800&ssl=1&quality=75"></div><p align="center"><em>安华回望一年风雨与收获 承诺以新气象迈入新的一年</em></p>
 
 这是马国历来最严重的政府考试泄题事件。警方展开调查后逮捕了三名涉案教师，其中一人是考区保密室主管及监考人员。
 
 三人于去年12月7日被控违反《1972年官方机密法令》中，关于泄露及传播机密考试试卷的条文。一旦罪名成立，最高可被判处七年监禁。三人皆否认有罪，案件定于今年1月27日过堂。
 
 標籤：马来西亚、考试、学生
+
 
 ---
 ### 安华谴责美以打伊 称暗杀伊领袖企图令人愤慨
@@ -1484,7 +1606,7 @@ SPM相当于新加坡O水准考试。2026年的笔试从11月23日至12月17日�
 
 马来西亚首相安华谴责美国和以色列再次打击伊朗，以及企图暗杀伊朗最高领袖穆杰塔巴。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff3e93d6a3a9152f979e52f19b8f7cb86afcb90944cead0ef3200714aa2a41194%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f3e93d6a3a9152f979e52f19b8f7cb86afcb90944cead0ef3200714aa2a41194?w=800&ssl=1&quality=75"></div>
 
 发布于星期六（1月2日）视频截图显示，在美军对伊朗重启军事行动期间，一枚飞行物正在逼近某个美军认为是伊朗目标的地点；具体位置不明。 （路透社）
 
@@ -1500,11 +1622,11 @@ SPM相当于新加坡O水准考试。2026年的笔试从11月23日至12月17日�
 
 以总理：与伊朗外交走到尽头 以色列寻求长期战略收益
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa3227cd44a29df6154eee56d9aa20b5701e0df40d828f2565ef25c8b936d0d4f&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a3227cd44a29df6154eee56d9aa20b5701e0df40d828f2565ef25c8b936d0d4f?w=800&ssl=1&quality=75"></div>
 
 美媒：以色列试图暗杀伊朗最高领袖穆杰塔巴
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F041eaf3edda251d47862aee4cf36925cdb02565d7803eb4d919ab115dbb84094&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/041eaf3edda251d47862aee4cf36925cdb02565d7803eb4d919ab115dbb84094?w=800&ssl=1&quality=75"></div>
 
 特朗普的新一轮打击行动在美国国内引起政治反弹，
 
@@ -1516,12 +1638,13 @@ SPM相当于新加坡O水准考试。2026年的笔试从11月23日至12月17日�
 
 標籤：安华、美伊冲突、伊朗、马来西亚
 
+
 ---
 ### 菲律宾跨年后空气污染严重 九监测站达紧急级别
 
 *2027-01-01 21:36｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcdb9fdda964d747ab6acabdc22aabea9372fa72cf1557aea9dd5dc006bde8e41%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>1月1日，菲律宾民众在马尼拉卢内塔公园观看跨年庆祝烟花。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cdb9fdda964d747ab6acabdc22aabea9372fa72cf1557aea9dd5dc006bde8e41?w=800&ssl=1&quality=75"></div><p align="center"><em>1月1日，菲律宾民众在马尼拉卢内塔公园观看跨年庆祝烟花。 （法新社）</em></p>
 
 菲律宾 多个地区在燃放烟花爆竹迎接新年后出现严重 空气污染 ，全国共有九个空气质量监测站录得紧急级别的空污水平，大部分在马尼拉大都会地区。
 
@@ -1533,9 +1656,9 @@ PM2.5污染达到紧急级别的监测站中，有七个位于大马尼拉地区
 
 另有八个监测站的空气质量达到极度不健康水平。菲律宾全国18个监测站中，没有一个的PM2.5读数达到良好或普通水平。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F96c5d73a23f625ed11c0cdb28715e8d65cc0da92bf41cb8e988cb8364d3a3cdb&q=75"></div><p align="center"><em>跨年极端天气：北美迎风暴 南美陷酷暑</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/96c5d73a23f625ed11c0cdb28715e8d65cc0da92bf41cb8e988cb8364d3a3cdb?w=800&ssl=1&quality=75"></div><p align="center"><em>跨年极端天气：北美迎风暴 南美陷酷暑</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9b3efed38d1ed9603f7df89d7df27ed251d14bf40165148dd0a075ea16995a2f&q=75"></div><p align="center"><em>法国跨年营火爆炸23人受伤</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9b3efed38d1ed9603f7df89d7df27ed251d14bf40165148dd0a075ea16995a2f?w=800&ssl=1&quality=75"></div><p align="center"><em>法国跨年营火爆炸23人受伤</em></p>
 
 根据菲环境管理局的标准，空气污染指数（AQI）介于301点至500点为最高的紧急级别。当局建议所有人留在室内，除医疗和紧急用途外，应禁止车辆通行，并限制可能危及公共卫生和安全的工业活动。
 
@@ -1543,12 +1666,13 @@ PM2.5污染达到紧急级别的监测站中，有七个位于大马尼拉地区
 
 標籤：菲律宾、跨年、烟花、空气污染
 
+
 ---
 ### 柔佛三部长将出席内阁会议 引发与巫统中央切割猜测
 
 *2027-01-01 21:34｜萧郡瑜*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb813fdaeb55b3ceccf303c5cdeac4f8db65616163fb11b76f83fc0f3c1c93f7c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>巫统对部长去留问题出现分歧。随着三名柔佛州部长被指将出席内阁会议，部分网民猜测“柔佛帮”或与党中央切割。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b813fdaeb55b3ceccf303c5cdeac4f8db65616163fb11b76f83fc0f3c1c93f7c?w=800&ssl=1&quality=75"></div><p align="center"><em>巫统对部长去留问题出现分歧。随着三名柔佛州部长被指将出席内阁会议，部分网民猜测“柔佛帮”或与党中央切割。 （档案照片）</em></p>
 
 马来西亚 国民阵线未在期限前就部长去留作出最终决定，但政府首席秘书山苏阿兹里确认，有四名巫统部长将出席来临的内阁会议。由于其中三人来自柔佛州，引发部分网民猜测巫统“柔佛帮”或与党中央切割。
 
@@ -1560,9 +1684,9 @@ PM2.5污染达到紧急级别的监测站中，有七个位于大马尼拉地区
 
 《星洲日报》报道，也有网民将此事与柔佛州务大臣翁哈菲兹的立场联系起来。翁哈菲兹星期一（12月28日）召开柔佛巫统特别会议后发文告说，柔佛巫统遵从国家元首苏丹依布拉欣有关维持中央政府现状及让国阵正副部长复职的谕令。依布拉欣也是柔佛苏丹。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F15397b387e19340e07a04d247c4233faa5c2d2edfb58beb1f58b4f8927143b70&q=75"></div><p align="center"><em>安华：所有巫统部长将继续履职</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/15397b387e19340e07a04d247c4233faa5c2d2edfb58beb1f58b4f8927143b70?w=800&ssl=1&quality=75"></div><p align="center"><em>安华：所有巫统部长将继续履职</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fedc64f50ecf5f5ecb6e6d2ef1db8945e0d9340ff6b2766cc5772222bd082cd7e&q=75"></div><p align="center"><em>马国2027年1月6日首次内阁会议 四巫统部长确认出席</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/edc64f50ecf5f5ecb6e6d2ef1db8945e0d9340ff6b2766cc5772222bd082cd7e?w=800&ssl=1&quality=75"></div><p align="center"><em>马国2027年1月6日首次内阁会议 四巫统部长确认出席</em></p>
 
 登嘉楼苏丹再纳阿比丁大学法律与国际关系学院讲师旺罗希拉（Wan Rohila Ganti）向《联合早报》分析，若柔佛的巫统部长证实重返内阁，将加深巫统领导层的裂痕，也印证柔佛巫统早前的声明与党主席阿末扎希的立场有别。
 
@@ -1584,12 +1708,13 @@ PM2.5污染达到紧急级别的监测站中，有七个位于大马尼拉地区
 
 標籤：马国政治、巫统、阿末扎希、柔佛、马来西亚
 
+
 ---
 ### 马国社交平台分阶段验证年龄 未满16岁禁注册账号
 
 *2027-01-01 21:21｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F457133f68a35189f714700249b2fd2cd87ffcbe8b1c0308d9dd21c5f2aad2c5b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>随着马来西亚禁止未满16岁的人士拥有社交媒体账号，脸书、Instagram、TikTok及YouTube将分阶段实施多层年龄验证措施，违规账号将被停用。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/457133f68a35189f714700249b2fd2cd87ffcbe8b1c0308d9dd21c5f2aad2c5b?w=800&ssl=1&quality=75"></div><p align="center"><em>随着马来西亚禁止未满16岁的人士拥有社交媒体账号，脸书、Instagram、TikTok及YouTube将分阶段实施多层年龄验证措施，违规账号将被停用。 （档案照片）</em></p>
 
 马来西亚 四家社交媒体平台将分阶段实施多层年龄验证措施，未满16岁者将被禁止注册新账号。
 
@@ -1601,9 +1726,9 @@ PM2.5污染达到紧急级别的监测站中，有七个位于大马尼拉地区
 
 通讯及多媒体委员会提醒，家长和监护人不应让孩子使用成人账号。若平台发现有人借用亲友证件验龄，相关账号将被限制或停用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F19b8d7f48f0bd5ea61757cef5032f81c068510be083efca8e270114c718f58d3&q=75"></div><p align="center"><em>意大利通过新法 禁13岁以下儿童用社媒</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/19b8d7f48f0bd5ea61757cef5032f81c068510be083efca8e270114c718f58d3?w=800&ssl=1&quality=75"></div><p align="center"><em>意大利通过新法 禁13岁以下儿童用社媒</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F662f23c7da3bcf3ee8b9cf7e080bad6bbf7f7a5e3cdea71da0f16240274afa8a&q=75"></div><p align="center"><em>欧盟拟禁未满13岁儿童使用社交媒体</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/662f23c7da3bcf3ee8b9cf7e080bad6bbf7f7a5e3cdea71da0f16240274afa8a?w=800&ssl=1&quality=75"></div><p align="center"><em>欧盟拟禁未满13岁儿童使用社交媒体</em></p>
 
 这项禁令适用于在马国拥有至少800万名用户的持牌社交平台服务商。通讯及多媒体委员会将通过每月审查，以及业者提交的合规报告监督落实情况，并可对不合规的业者采取监管行动。
 
@@ -1611,12 +1736,13 @@ PM2.5污染达到紧急级别的监测站中，有七个位于大马尼拉地区
 
 標籤：马来西亚、社交媒体、禁令、青少年、网络
 
+
 ---
 ### 泰国拟放宽曼谷德士收费规定 扩大车资议价范围
 
 *2027-01-01 21:04｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7f8afa913be0aae87613270542ed7c5afbfa96c69ccaac704f40583498115ef8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>泰国陆路交通部拟放宽曼谷注册德士的收费规定，扩大允许司机与乘客协商车资的地区范围。不过，曼谷市区及周边大部分地区仍须按计程表收费。图为2025年曼谷市中心。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7f8afa913be0aae87613270542ed7c5afbfa96c69ccaac704f40583498115ef8?w=800&ssl=1&quality=75"></div><p align="center"><em>泰国陆路交通部拟放宽曼谷注册德士的收费规定，扩大允许司机与乘客协商车资的地区范围。不过，曼谷市区及周边大部分地区仍须按计程表收费。图为2025年曼谷市中心。 （档案照片）</em></p>
 
 泰国陆路交通部拟放宽曼谷注册德士的收费规定，扩大允许司机与乘客协商车资的地区范围，为双方提供更大的灵活性。不过，曼谷市区及周边大部分地区仍须按计程表收费。
 
@@ -1628,9 +1754,9 @@ PM2.5污染达到紧急级别的监测站中，有七个位于大马尼拉地区
 
 新条例拟将议价范围扩大至北柳府（Chachoengsao）全境、巴吞他尼府（Pathum Thani）的农瑟县（Nong Suea），以及佛统府（Nakhon Pathom）的甘烹盛县（Kamphaeng Saen）、敦敦县（Don Tum）、班伦县（Bang Len）和佛统直辖县（Mueang Nakhon Pathom）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8d5fcdf6ecbfa9dc80d305295788904f0f1832020c59f0e5655357269848657e&q=75"></div><p align="center"><em>油价飙升：浮罗交怡渡轮减班次 曼谷机场德士减少</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8d5fcdf6ecbfa9dc80d305295788904f0f1832020c59f0e5655357269848657e?w=800&ssl=1&quality=75"></div><p align="center"><em>油价飙升：浮罗交怡渡轮减班次 曼谷机场德士减少</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa6a8ee6ade0d08bffbf9ecab4b3be5ccae13fccdca345c78ada24d8c42fc86a1&q=75"></div><p align="center"><em>中东战火推高油价 泰国普吉岛德士司机宣布罢工</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a6a8ee6ade0d08bffbf9ecab4b3be5ccae13fccdca345c78ada24d8c42fc86a1?w=800&ssl=1&quality=75"></div><p align="center"><em>中东战火推高油价 泰国普吉岛德士司机宣布罢工</em></p>
 
 曼谷全境、暖武里府、北榄府、龙仔厝府，以及巴吞他尼府和佛统府未获豁免的地区，仍须按计程表收费。这意味着乘客从曼谷市中心前往位于北榄府的素万那普国际机场，仍须支付按计程表计算的车资。
 
@@ -1639,42 +1765,3 @@ PM2.5污染达到紧急级别的监测站中，有七个位于大马尼拉地区
 去年10月，三个德士业协会曾促请交通部扩大允许协商车资的地区范围。截至去年2月，曼谷及周边府共有7万8894辆注册德士。
 
 標籤：泰国、德士、车资
-
----
-### 泰国预警AI假新闻激增 经济与社会稳定面临挑战
-
-*2027-01-01 20:33｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff4aa3990aab3795ca54bb385ce02f95d17bc68f37b62e0492dfd183abcdea217%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>泰国反假新闻中心去年首11个月监测了近4500万条网络消息，其中超过778万条须核实，8494条转交相关部门联合调查。 （示意图/路透社）</em></p>
-
-（曼谷讯） 泰国 当局提醒，受到人工智能技术发展的推动，2027年预计会出现更多更尖锐、更复杂的虚假信息浪潮。同时，贸易摩擦、人工智能投资放缓及不断上升的网络安全威胁，可能在新一年里拖累泰国的经济表现。
-
-《民族报》星期五（1月1日）报道，泰国反假新闻中心去年首11个月监测了近4500万条网络消息，其中超过778万条须核实，8494条转交相关部门联合调查。
-
-在受调查的信息中，有1260条或约29%确认为假新闻。当中针对政府政策的假新闻最为普遍，占所有移交联合调查案件的约68%。
-
-去年最受泰国民众关注的假新闻主要涉及环境污染、天气和政府政策，包括曼谷市政府取消多个蓄水工程导致严重水灾，以及工厂排放废水导致河水变黑等不实消息。
-
-当局预计，2027年有四种虚假信息传播手法将日益普遍，包括利用 人工智能 （AI） 深伪技术冒充公众人物或亲友诈骗、针对不同群体的喜好和观念批量生成假新闻、利用虚假账号跨平台传播误导性短视频，以及对真实照片、报道或数据断章取义，误导公众。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8f1adbbc6dc2f9d182d3827ea6eaac9a9b50ad85330e149f0f7289ef7318eec5&q=75"></div><p align="center"><em>泰国政府揭示新年施政重点 加速经济转型布局未来产业</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8e23c5573567996a6d3a9938321f93e838eaba81fe8e7673f89dedb5b1a2f091&q=75"></div><p align="center"><em>AI与电动车投资带动外贸激增 泰国拟扩建林查班港</em></p>
-
-对此，泰国国家经济与社会发展委员会秘书长达努差提醒，虚假信息的影响力日益扩大，加上民众容易轻信未经核实的消息，是容易被忽视的风险。
-
-他说：“如果我们继续轻信各种信息、不理性判断，一直停留在信息茧房（回音室）里，对一切持负面看法，忽视身边的美好事物，并把这种心态传递给下一代，社会就会越来越分裂。这种分裂将影响国家稳定。”
-
-除了虚假信息对社会的冲击，达努差也警告，AI领域的投资和安全风险可能影响泰国经济表现。
-
-他说，全球利率持续高企，过去为扩张业务而大举借贷的科技企业面对沉重的偿债压力，可能拖慢AI投资步伐。
-
-此外，美国对先进晶片的出口限制，可能导致泰国数据中心和电子产业供应链的投资增长放缓。
-
-贸易摩擦升级也是一大风险，尤其泰美关税谈判若未能取得有利结果，泰国出口商可能受到冲击。
-
-国内方面，生产力下降已使泰国潜在经济增长率从过去的4%至5%，降至目前的2.7%至2.8%。人口老龄化和家庭债务居高不下也给经济增长带来挑战。
-
-泰国国家经济与社会发展委员会估计，泰国今年经济增长介于2%至3%。
-
-標籤：泰国、人工智能、AI、假新闻、经济
