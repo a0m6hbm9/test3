@@ -1,3 +1,51 @@
+### 菜燕店祖孙先后抗癌 95岁外婆不只延续美味更是外孙精神支柱
+
+*2027-01-02 17:28｜黄宇璇*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0add7fe42399045833280aa43ac1ca845906a85eed13742de1e6f2865349d6e3%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>95岁的郑观英不只是店里的“活招牌”，更是外孙陈瀚荣在抗癌路上坚持下去的精神支柱。 （曾坤顺摄）</em></p>
+
+95岁的郑观英每天到菜燕店帮忙，招呼顾客、分饼干找人试吃，对此乐此不疲。对菜燕店老板陈瀚荣来说，外婆不只是店里的“活招牌”，更是他在 抗癌 路上坚持下去的精神支柱。
+
+“来啦，不要跑！来试试我们的饼干！”在武吉知马路加冕购物中心（Coronation Shopping Plaza）二楼的菜燕专卖店福民品（Food Mapping）经常能看见这一幕：一名白发婆婆，拿着饼干罐，热情招呼路过的公众试吃。
+
+这名精神抖擞、笑容可掬的老婆婆，是95岁的郑观英。
+
+面对不同年龄层和背景的顾客，她总是笑脸迎人，主动打招呼、聊个三两句，有时还会热情地拥抱顾客。十多年来，她几乎每天到女儿和外孙的店里帮忙，成了店里的“活招牌”。问及为何每天到店里帮忙时，郑观英笑说：“因为很多顾客来找我啊！”
+
+她从不觉得在店里帮忙很辛苦，反而觉得待在家里更闷，因此只要能帮上女儿和外孙，她都义无反顾。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1033aca8836e5946d240085e88a6c84d51f40bb5bd469f560021b02c929c813d&q=75"></div><p align="center"><em>为生者起舞 为逝者守护尊严 抗癌母亲拥抱当下</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fd45f199e1a8d53fac9442e39f2c379fbb78fdc11bd8c318041a6cd73190d5706&q=75"></div><p align="center"><em>女儿开店卖菜燕 95岁母亲成活招牌</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0121c64124f95333b8e9c9ad263098bdcf71f4faf212be5c17bab628569c6703&q=75"></div><p align="center"><em>面对不同年龄层和背景的顾客，95岁的郑观英总是笑脸迎人，主动打招呼、聊上几句，有时还会热情地拥抱顾客。（曾坤顺摄）</em></p>
+
+鲜为人知的是，店里冰柜中各式精致的立体造型菜燕，全都出自她的外孙陈瀚荣（37岁）之手。左臂有纹身、身形壮实的陈瀚荣曾是一名调酒师，他笑说：“别人都说我看起来像吃菜燕的，而不是负责制作的。”
+
+这家菜燕专卖店由陈瀚荣的母亲张玉婵（68岁）创办。陈瀚荣从小看着母亲在家制作菜燕售卖，自己则在旁帮忙。2016年，母亲动脚部手术，加上他想离开夜生活行业，于是决定回家帮忙，希望拓展生意。
+
+起初，陈瀚荣跟着母亲学习基本制作技巧，后来为了让产品更多样化，吸引年轻顾客，他开始尝试制作立体造型和客制化菜燕蛋糕。由于相关课程不多，他大多靠自己摸索，不断尝试新的设计。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F74d2bf9b7c31d480b01a599b391f07a801946515e60eaf2cd79e94c9b0bb15eb&q=75"></div><p align="center"><em>起初，陈瀚荣跟着母亲学习基本制作技巧，后来为了让产品更多样化，吸引年轻顾客，也开始尝试制作立体造型和客制化菜燕蛋糕。（曾坤顺摄）</em></p>
+
+他说，菜燕看似简单，要做成立体造型却不容易。它不像一般蛋糕，可以通过挤压或捏塑来塑造形状。有些设计没有现成模具，他必须先计算尺寸，再将菜燕切割成不同形状，最后组合起来。简单的花朵造型约半小时便能完成，复杂的客制作品则可能耗时一星期。
+
+经营菜燕生意十年来，陈瀚荣逐渐接手更多制作工作。他说：“现在妈妈比较少动手，主要都是我在做。”母亲张玉婵对儿子称赞有加，说立体造型蛋糕并非自己教他制作，儿子的作品甚至比她做的更漂亮。
+
+2024年9月，陈瀚荣确诊 血癌 ，并接受了约一年的治疗。原本逐渐步入正轨的生意也因这场病暂时停摆；其间，母亲和阿姨重新承担起更多店铺工作，努力维持生意运转。
+
+陈瀚荣自小由外婆带大，与外婆感情深厚。他记得，外婆在他年幼时也曾患癌，但面对病痛依然开朗，很少抱怨。过去，他或许无法完全体会外婆经历的苦楚，直到自己确诊血癌并接受治疗，他才更深刻地体会到外婆当年的不易。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3df881fe45b0801741af28a0df0652e118564618ab004455ec408d458d91f871&q=75"></div><p align="center"><em>陈瀚荣自小由外婆照顾长大，与外婆感情深厚。（曾坤顺摄）</em></p>
+
+外婆面对病痛时展现的坚强，成为他抗癌期间的重要鼓励。每当想到外婆经历困难后依然积极面对生活，他便更有勇气坚持下去。“她的战斗力真的很强。”
+
+2026年农历新年期间，陈瀚荣开始回店帮忙。如今身体已恢复，他希望把生意经营得更好，让母亲和阿姨早日卸下重担，安心享受退休生活。今后，她们不必再为店里的大小事务操心，只需偶尔像外婆那样到店里坐坐、招呼顾客，让一家人仍能在熟悉的店里相聚。
+
+標籤：民生民声、抗癌、血癌、癌症
+
+
+---
 ### 中东战事再起 新加坡外交部吁国人暂缓前往中东
 
 *2027-01-02 17:08｜李庚洧*
@@ -24,7 +72,7 @@
 
 我国驻阿布扎比大使馆和驻迪拜总领事馆也在脸书发文提醒在阿联酋的国人，通过当地政府的官方渠道和可靠的新闻媒体关注局势，尤其应在警报发出时遵守当地政府发布的安全指引。
 
-大使馆和总领事馆建议所有计划出行的新加坡人直接向相关航空公司查询最新航班信息，并做好航班可能临时变动的准备，因为阿联酋各机场的运作无可避免地会受影响，出现航班延误情况。
+大使馆和总领事馆建议，所有计划出行的新加坡人直接向相关航空公司查询最新航班信息，并做好航班可能临时变动的准备，因为阿联酋各机场的运作无可避免地会受影响，出现航班延误情况。
 
 需要领事协助的新加坡公民，可联系就近的新加坡驻外使馆或领馆，或致电外交部24小时领事应急中心。
 
@@ -110,17 +158,17 @@
 
 为降低动物面对的路杀风险，陆交局分别在美丽道通道和岛屿俱乐部路（Island Club Road）附近设置涵管式（culvert）动物过道和绳桥，引导动物安全通行。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3d89428eb6284fa40e4fa913f240f81008054864cbb7a8b40e115edbd5c9f280?w=1200&ssl=1&quality=75"></div><p align="center"><em>其中一个动物专用道是岛屿俱乐部路附近的绳桥，主要让树栖动物安全通行。（李冠卫摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3d89428eb6284fa40e4fa913f240f81008054864cbb7a8b40e115edbd5c9f280&q=75"></div><p align="center"><em>其中一个动物专用道是岛屿俱乐部路附近的绳桥，主要让树栖动物安全通行。（李冠卫摄）</em></p>
 
 陆交局也在周围部署摄像机，以及音量、灯光和尘土监测仪，以密切观察区内生态活动。从中收集的数据将有助于持续推动可持续施工实践，尤其是处在环境敏感区的项目。
 
 陆交局向《联合早报》提供的照片显示，穿山甲（Pangolin）和猕猴等动物都使用了这两处的动物过道。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dd233dec75c467c690961dccaefb3e94c970dd802242a744e8742c7611d80792?w=1200&ssl=1&quality=75"></div><p align="center"><em>猕猴等动物使用岛屿俱乐部路附近的绳桥通行，并在陆交局的摄像机前逗留。（陆交局提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdd233dec75c467c690961dccaefb3e94c970dd802242a744e8742c7611d80792&q=75"></div><p align="center"><em>猕猴等动物使用岛屿俱乐部路附近的绳桥通行，并在陆交局的摄像机前逗留。（陆交局提供）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/799b14505c2eb313b570bef1dbb97372e282c915a39201eff123b97849014baf?w=1200&ssl=1&quality=75"></div><p align="center"><em>陆交局的摄像机拍到穿山甲等野生动物使用涵管式动物通道。 （陆交局提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F799b14505c2eb313b570bef1dbb97372e282c915a39201eff123b97849014baf&q=75"></div><p align="center"><em>陆交局的摄像机拍到穿山甲等野生动物使用涵管式动物通道。 （陆交局提供）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/af3b8997079c3245c3f570e64a8b4e56778bcca9f5eb5bd7c5e583fba6a2c777?w=1200&ssl=1&quality=75"></div><p align="center"><em>生物多样性培训中心里的地图显示，跨岛线隧道几乎沿着自然保护区里路面上的徒步道弯曲建造，而非采取距离最短的直线。这是为了减少砍伐树木的需要。（叶振忠摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faf3b8997079c3245c3f570e64a8b4e56778bcca9f5eb5bd7c5e583fba6a2c777&q=75"></div><p align="center"><em>生物多样性培训中心里的地图显示，跨岛线隧道几乎沿着自然保护区里路面上的徒步道弯曲建造，而非采取距离最短的直线。这是为了减少砍伐树木的需要。（叶振忠摄）</em></p>
 
 另外，跨岛线隧道几乎沿着自然保护区里路面上的徒步道弯曲建造，而非采取距离最短的直线，以减少砍伐树木的需要。
 
@@ -172,13 +220,13 @@
 
 挖掘工程面对的挑战之一，是钻凿机刀盘被坚硬岩石严重磨损。工作人员须频繁检查和替换刀盘等工具，每片刀盘重达200公斤。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/60e1630d4d405e866a999afe5b25c2fd2e50d410c414abcd4158a78a9dcd9af2?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F60e1630d4d405e866a999afe5b25c2fd2e50d410c414abcd4158a78a9dcd9af2&q=75"></div>
 
 通常，隧道内部修建与铺设工作都是待整条隧道挖通后才展开。不过，陆交局开创先例，在这段5公里长的隧道首次挖掘与铺设并进，以提高工程效率。
 
 工程团队采用特定器材作为栈桥，以便一边在已挖掘的空间铺设形成隧道底部的仰拱（invert），一边操作钻凿机继续向前挖掘。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d5e8c5c953aea6d87789b0f53e2a49cd6e284c1981a41c24971269a3176114bb?w=1200&ssl=1&quality=75"></div><p align="center"><em>陆交局首次挖掘与铺设隧道并进，以加快工程进度。隧道挖掘作业分段进行，每段挖掘工作完成后，工人会在确保表面干燥、检查一切无误后，灌入浇筑铺设形成隧道底部的仰拱。同时，隧道钻凿机可继续在另一端向前开挖，节省时间。（叶振忠摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd5e8c5c953aea6d87789b0f53e2a49cd6e284c1981a41c24971269a3176114bb&q=75"></div><p align="center"><em>陆交局首次挖掘与铺设隧道并进，以加快工程进度。隧道挖掘作业分段进行，每段挖掘工作完成后，工人会在确保表面干燥、检查一切无误后，灌入浇筑铺设形成隧道底部的仰拱。同时，隧道钻凿机可继续在另一端向前开挖，节省时间。（叶振忠摄）</em></p>
 
 陆交局说：“采用仰拱浇筑栈桥（invert casting bridge），允许隧道掘进与仰拱铺设同步进行，无须先后作业，从而提高施工效率。后续工程也可提早展开，包括在大直径隧道内安装分隔东向与西向轨道的间隔墙。”
 
@@ -188,19 +236,19 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa4e7b84a9b312223c5afa95031d3480afc1d64567bc726769bd83c79c93dabc7&q=75"></div><p align="center"><em>在靠近CR14站这一端，陆交局采用矿山法（mined tunneling）挖掘183米长的隧道。坑洞横断面约为10米高、8米宽。图中显示的只是隧道上半部分。（叶振忠摄）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1f46097c86e4b5e5d37c4b59cc3374e8ff5072474bd756226263fa8f581b666e?w=1200&ssl=1&quality=75"></div><p align="center"><em>工程师会根据实地地质情况选用最适当的挖掘方法。例如，钻爆法（drill-and-blast）适用于较硬的岩石等地质，软土则采用机械挖掘。（叶振忠摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1f46097c86e4b5e5d37c4b59cc3374e8ff5072474bd756226263fa8f581b666e&q=75"></div><p align="center"><em>工程师会根据实地地质情况选用最适当的挖掘方法。例如，钻爆法（drill-and-blast）适用于较硬的岩石等地质，软土则采用机械挖掘。（叶振忠摄）</em></p>
 
 相较于隧道钻凿机的连续式掘进，矿山法施工以短段分步开挖的方式进行，每挖一段就由工程师检查，并在必要时采取适当的巩固措施，如安装钢条或钢架来加固隧道结构。
 
 记者到隧道内旁观这部分作业，当机械朝坑洞内墙喷射混凝土进行加固时，隧道里尘土飞扬，一不小心就会进入眼睛，令人稍感不适；机械钻挖时的声响也大得让记者不得不用双手捂住耳朵。工程团队都配备降噪耳塞和面罩等安全设备。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7766d9ceb0f225392290936d76eb7cf0efd1c275b27ea273cb1dd180fa9db3f3?w=1200&ssl=1&quality=75"></div><p align="center"><em>陆交局采用机械钻机在石墙上钻洞，以安装钢条或钢架来加固隧道结构。（叶振忠摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7766d9ceb0f225392290936d76eb7cf0efd1c275b27ea273cb1dd180fa9db3f3&q=75"></div><p align="center"><em>陆交局采用机械钻机在石墙上钻洞，以安装钢条或钢架来加固隧道结构。（叶振忠摄）</em></p>
 
 为进一步提高作业安全，并减少工程所需的人力，陆交局也采用机械器材，将部分钻挖和加固步骤自动化。
 
 例如，工人可从较远的距离操控机械手喷浆机（robotic shotcrete machine）和机械钻机，分别进行加固与钻挖工作，进一步降低潜在风险。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2f3ef2efd8df5c0568363b80fae653f533c0d75fa65230f886b4bcd98cf9a3dd?w=1200&ssl=1&quality=75"></div><p align="center"><em>工作人员操作机械手喷浆机朝坑洞内墙喷射混凝土进行加固时，隧道里尘土飞扬，或令人稍感不适。即便工作人员已穿戴必要的安全设备，最好还是保持较远距离。（叶振忠摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2f3ef2efd8df5c0568363b80fae653f533c0d75fa65230f886b4bcd98cf9a3dd&q=75"></div><p align="center"><em>工作人员操作机械手喷浆机朝坑洞内墙喷射混凝土进行加固时，隧道里尘土飞扬，或令人稍感不适。即便工作人员已穿戴必要的安全设备，最好还是保持较远距离。（叶振忠摄）</em></p>
 
 全面建成后，跨岛线全长约67公里，将是我国最长的全地下地铁线，从东部的樟宜和白沙等地连接至西部的大士和裕廊湖区，预计惠及超过10万户沿线居民，让乘客出行时间缩短多达50分钟。
 
@@ -380,37 +428,33 @@ CR13与CR14两站之间的钻掘隧道土木工程合约颁给大林集团（Oba
 
 
 ---
-### 致电未接 家人上门揭“深夜”酿豆腐老板娘逝世
+### 中国谴责美以再度袭击伊朗 敦促立即停止军事行动
 
-*2027-01-02 14:35｜黄佑解*
+*2027-01-02 17:33｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fbe0fe3e15b0439edc1c12dfd21b0a54679f550ccd3fb4610098ee102e4d22dec%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>摊位目前已由其他摊贩接手，转为售卖炒福建虾面。 （刘启成摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F311726ef7e322688d6747627f2d408c937e37879ba0fbbbd24903e7f0b9fbea6%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>2027年1月2日，示威者在伊朗首都德黑兰街头手持伊朗国旗，抗议以色列和美国对伊朗发动的新一轮军事打击。 （路透社）</em></p>
 
-疑在家中不慎跌倒，家人致电未接上门揭发，红山景驰名“深夜”酿豆腐老板娘日前逝世，终年71岁。
+美国和以色列对伊朗发动新一轮军事打击、伊朗展开反击后，中国外交部说，军事手段解决不了问题，对话谈判是唯一的正确道路，并敦促立即停止军事行动，避免局势进一步恶化。
 
-《新明日报》曾报道，位于红山景第115座熟食中心内的“顺利酿豆腐”每天只在凌晨零时开档，生意红火，一开档即有数十名食客涌来，有者甚至在营业前两小时开始排队，被饕客称为“深夜”酿豆腐。
+中国外交部星期六（1月2日）在官网以发言人答记者问形式说，美国和以色列罔顾国际社会促和努力、无视地区国家期盼和平的共同愿望，再次发动对伊朗的大规模军事打击，中国对此表示反对和谴责。
 
-摊位在疫情间关闭近三年后，于2023年1月10日重开，无奈摊主吴秋发（67岁）在不久后骤逝，摊位生意戛然而止。
+发言人说，事实已经反复证明，军事手段解决不了问题，对话谈判是唯一的正确道路，并敦促立即停止军事行动，避免局面进一步恶化。中国将继续积极致力于促和止战，为缓和局势紧张发挥建设性作用。
 
-有网民日前在“Hawkers United - Dabao 2020”脸书群组发贴文宣布，摊位老板娘许玉好也已于去年12月24日逝世，终年71岁。
+美国和以色列星期六重启对伊朗的军事打击，伊朗多地传出爆炸声。知情人士称，新一轮军事打击预计将持续多日。
 
-贴文写道：“我很难过地告诉大家，摊主阿姨去世了。这个摊位的美食，是附近许多居民和常客的共同回忆，愿她安息。”
+伊朗军方随后宣布启动“明确胜利”行动，对美以目标展开反击，包括袭击美国在中东地区的军事基地。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F5f502e0a175793bc5834ec9b49e05120aeadd7c9d71a00004eef58fce2bb0567&q=75"></div><p align="center"><em>卖薄饼半世纪 退休老摊主逝世</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1796050334a8ff066b100e358e1e094c331c241104f2a9f612cbd0a4d33683aa&q=75"></div><p align="center"><em>穆杰塔巴生死不明 学者：伊朗政权难靠“斩首”瓦解</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6fb6a548d8605b0dc26e6a367e0f2c75d63712cd899692bb0322927d19755d52&q=75"></div><p align="center"><em>海南西餐老摊主黄良干逝世 食客叹“传奇落幕”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe0c1400de312a0fc27f30402fe164a1d3a59fb64a7660c522f756af225b9e232&q=75"></div><p align="center"><em>特朗普：美国对伊朗发动无人机导弹袭击 规模罕见</em></p>
 
-根据贴文的讣告，许玉好于去年平安夜离世，灵堂设于红山景第118A座组屋，并已于12月28日出殡，遗体在万礼火化场火化。
+美以新一轮军事打击的目标也包括伊朗政权高层人物，伊朗最高领袖穆杰塔巴目前生死未卜。《纽约时报》引述两名伊朗高官报道，穆杰塔巴及伊朗伊斯兰革命卫队总司令瓦希迪（Ahmad Vahidi）可能在此次袭击中遇袭，目前尚无两人下落的确切消息。
 
-记者星期五（1月1日）走访组屋时，邻居许女士（80岁）指，许玉好自丈夫三年前离世后，就独居家中，平日每天下午都会下楼买饭，而每逢星期二和星期三也会到组屋楼下运动。
+以色列第12频道电视台星期六引述消息人士报道，以方初步评估认为，穆杰塔巴可能已在袭击中身亡，但尚无法确认。美国总统特朗普则告诉《纽约时报》，穆杰塔巴和瓦希迪在袭击中身亡的概率为“五五开，甚至七三开”。
 
-“她和我说过，她的其中一个姐姐每天都会打电话查看她的情况。但她的姐姐有好几天都联系不上人，上门查看时才惊见她倒在客厅，一动不动。”
+战火重燃后，中东多个国家报告遭袭或拦截来自伊朗的导弹。沙特阿拉伯国防部称，已拦截并摧毁五枚从伊朗射向沙特境内的弹道导弹。
 
-许女士说，据她所知，许玉好相信是在客厅不慎跌倒后，不幸逝世。“她人很好，平时见到面都会打招呼，下楼运动也能打成一片，就这样突然走了真的很可惜。”
-
-完整报道，请翻阅2027年1月2日的《新明日报》。
-
-標籤：民生民声、摊贩、逝世
+標籤：中国外交部、美国、伊朗、以色列、中东局势
 
 
 ---
@@ -668,21 +712,67 @@ C929是中国自主研制的首款双通道远程宽体客机，与主要用于�
 
 
 ---
-### 两中国游客尼泊尔费瓦湖落水 一人遇难
+### 美国国会换主在即 民主党誓力阻特朗普发动战争
 
-*2027-01-02 13:31｜联合早报*
+*2027-01-02 17:44｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F85dfca67ed81ad77482b480b96cbb5b04bd815e9408afb62e5481f17241da88e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>即将上任的参议院多数党领袖舒默周五（1月1日）承诺，新一届的民主党参议员将动用一切宪法赋予的手段，遏制总统特朗普单方面发动战争。 （路透社）</em></p>
 
-两名中国游客在尼泊尔费瓦湖乘船时落水，其中一人遇难、一人获救。
+（华盛顿综合电）美国总统 特朗普 在国会换届、执政 共和党 丢失掌控权不到48小时前恢复打击伊朗，势必与即将主掌参众两院的 民主党 正面冲突。民主党领袖誓言要强行终止这场战争，并启动程序弹劾特朗普。
 
-新华社报道，中国驻尼泊尔大使馆星期五（1月1日）证实，一名28岁的中国籍男性游客当天在尼泊尔旅游城市博克拉的费瓦湖溺水身亡，同行的一名24岁中国籍女性游客获救。
+美国国会1月3日（星期天）换届，民主党在参众两院从共和党手中重夺主导权。将出任众议院议长的杰弗里斯周五在社交媒体平台X发文说，民主党将提前在下周初推动有约束力的法令，以终止这场鲁莽且代价高昂的战争。
 
-尼泊尔当地警方当天称，两名中国游客当天凌晨在费瓦湖乘船时意外落水。尼泊尔武装警察部队和尼泊尔陆军随后展开搜救，将两人救起。男性游客获救时已失去意识，紧急送医后宣告不治身亡。
+即将上任的参议院多数党领袖舒默同天在平台X指出，已告知国务卿鲁比奥，必须立即停止这场“灾难性的战争”。
 
-费瓦湖位于尼泊尔中部的博克拉市，是尼泊尔第二大天然湖泊，也是当地最具代表性的旅游景观之一。
+舒默说：“特朗普总统再次升级一场本不该由他挑起、而至今仍毫无头绪如何结束的战争”。他誓言，民主党参议员将动用一切宪法赋予的手段来制约特朗普。
 
-標籤：尼泊尔、游客
+将接任众议院外交事务委员会主席的米克斯发声明说，民主党正考虑以切断资金来阻止特朗普在未获国会授权下发动战争。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffddf69890fcf804fa22050e7fb2b5323bbdf5c38457366f2b6e0c528d9bb5e92&q=75"></div><p align="center"><em>美媒：美军酝酿对古巴发动第二轮打击</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F01cafe93bdd2f097cdafd9f11fe11f8d8667ef64b15128a3c0a49e922a4789f8&q=75"></div><p align="center"><em>美军动用“炸弹之母” 伊朗最高领袖地堡据报遭袭</em></p>
+
+另一名民主党众议员卡纳也附议米克斯的说法：“我们必须削减五角大楼臃肿的预算，将资金投入建设美国，而非用于战争。”他也同时提到众议院将在星期天就职日启动弹劾特朗普的法令。
+
+众议院民主党议员下周准备援引的1973年《战争权力法案》，限制总统在未经国会批准下发动战争的权力。不过，即使决议在参议院通过，特朗普仍可行使否决权。
+
+法案若遭否决，将退回国会重新表决。两院须获得三分之二绝对多数票再通过法案，才可推翻总统的否决，意即：众议院435席中290票支持、参议院100席中67票支持；民主党在两院分别只占260席与56席，因此法案能否再次通过，取决于是否有共和党议员倒戈支持。
+
+民主党人也考虑利用3月颁布的下一个联邦拨款截止期限，对军事行动施加限制。
+
+迄今，无迹象显示共和党议员支持对伊朗发动军事打击的立场出现松动。即将成为参议院少数党领袖的图恩，以及将出任众议院少数党领袖的乔丹，都对特朗普表示明确支持。
+
+乔丹在社媒上发文说：“伊朗恐吓全世界已有几十年了。若不加遏制，它会继续威胁美国人的生命，继续开发核武器。”
+
+標籤：美国、国会、特朗普、美伊冲突
+
+
+---
+### 厄尔尼诺助威 暴雨暴雪元旦袭加州
+
+*2027-01-02 17:33｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9c60bb169097d91aa16b89c3a53ff54c52c8c8f8ce698d5408c3b51a460459b2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>受厄尔尼诺现象推助的冬季风暴元旦袭击美国加州，导致当地部分地区河流决堤，冲刷河道周边的房屋。 （法新社）</em></p>
+
+受 厄尔尼诺现象 推助、连日袭击美国加利福尼亚州的冬季 风暴 于星期五达到顶峰。美国国家气象局对洛杉矶等地发布暴雨及洪水警报，当地一年一度的玫瑰花车游行及玫瑰碗（Rose Bowl）大学橄榄球赛也因恶劣天气推迟。
+
+美国国家气象局星期五（1月1日）上午向洛杉矶、圣巴巴拉（Santa Barbara）和文图拉（Ventura）三个沿海县发布龙卷风监测警报，这是该地区20多年来首次发布这类大范围警报。
+
+当局预测，当地降雨量普遍将达3至10英寸（约76至254毫米），部分地区最高可达16英寸，并警告曾遭山火肆虐的区域可能爆发破坏性泥石流。
+
+周五黎明前，一场龙卷风袭击文图拉县奥克斯纳德海岸（Oxnard Shores）的流动房屋区。前一天，另一场龙卷风横扫洛杉矶阿尔塔迪纳（Altadena）社区，这个社区曾在2025年1月遭大火重创。
+
+连日豪雨导致洛杉矶两座主要水坝——图洪加（Tujunga）和帕科伊马（Pacoima）已蓄满，22年来首次启用溢洪道。县官员告诉媒体，大量湍急的水流涌入洛杉矶河，河道已“满负荷”，正按设计发挥排洪作用，避免洪水淹没沿岸众多住宅。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F73b9c398dfe4c7dee368aed76141cf4b53a7ef47129bad8ed5b950587a40a38f&q=75"></div><p align="center"><em>厄尔尼诺致持续暴雨 巴拉圭已有28人死于洪灾</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdfc046ba9b9817ce1314a61efbcd3d25ca880fd044cfb59ccc91e6bcc001c515&q=75"></div><p align="center"><em>全球圣诞假期天气两极化 日美暴风雪 以色列巴西现异常高温</em></p>
+
+另一方面，暴风雪导致位于加州和内华达州州界的太浩湖（Lake Tahoe）部分滑雪场暂停运作。这场风暴也迫使帕萨迪纳（Pasadena）一年一度的玫瑰花车游行（Rose Parade）首次从元旦推迟至星期六（2日）。
+
+主办方也因天气原因，将维克森林大学（Wake Forest University）与得克萨斯大学（University of Texas）的玫瑰碗大学橄榄球季后赛推迟一天至周六开打。
+
+標籤：厄尔尼诺现象、暴风雪、龙卷风、洪水
 
 
 ---
@@ -913,48 +1003,6 @@ C929是中国自主研制的首款双通道远程宽体客机，与主要用于�
 声明写道：“伊朗重申，联合国安理会在维护国际和平与安全方面负有首要责任；我们呼吁召开紧急会议，以应对这一侵略行径及对和平的公然破坏，同时要求采取立即行动制止该侵略行为，并确保相关责任方承担全部责任。”
 
 標籤：美伊冲突、伊朗、联合国安理会、联合国安全理事会
-
-
----
-### 特朗普：对伊朗打击非常成功 今晚召开记者会
-
-*2027-01-02 12:25｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7a7a2b71df9b95fc9ed9055918d4146c93580372ca67ab1d1fe8b83e1dc0ef39%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-特朗普宣布，将在佛罗里达州的海湖庄园召开关于本次对伊朗行动的记者会。图为1月1日晚间的海湖庄园。 （法新社）
-
-美国和以色列对伊朗重启军事打击，美国总统特朗普声称这次打击非常成功，他会就这次行动在海湖庄园召开记者会。
-
-特朗普在自己的社媒账号发文说，他会在新加坡时间星期六（1月2日）晚上10时召开记者会，通报对伊朗“非常成功的打击行动”。
-
-特朗普称，美国战争部长赫格塞斯、美军参谋长联席会议主席凯恩、中央情报局局长拉特克利夫，以及国家情报总监克莱顿，都会出席这场记者会。
-
-美以袭击过后，伊朗武装部队宣布启动代号为“明确胜利”的军事行动，对美以目标发动反击。
-
-曾领导伊朗与美国谈判的伊朗伊斯兰议会议长卡利巴夫说，伊朗再次遭到袭击后，德黑兰会对美国、以色列及它们的盟友给予“毁灭性打击”。
-
-標籤：美伊冲突、特朗普
-
-
----
-### 伊朗南部阿巴斯港四人遭袭死亡
-
-*2027-01-02 12:14｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9bf37a7d09a2c6ecfd6dd0f818daa491e4711ee44bc716ad2ff1b6ba11a954d7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-阿巴斯港靠近至关重要的霍尔木兹海峡，图为12月31日阿巴斯港沿岸停泊多艘船只。 （法新社）
-
-伊朗国家电视台报道，南部港口城市阿巴斯港的一处居民区遭到美以袭击，造成四人死亡。
-
-美以联军星期六（1月2日）凌晨对伊朗发动新一轮军事行动，伊朗国家电视台引述当地官员报道，阿巴斯港（Bandar Abbas）一个居民区遭袭，四名死者中包括两名成年女性、一名15岁青少年，以及一名一岁幼儿。
-
-《纽约时报》报道，伊朗官方媒体在袭击后发布声明说，伊朗网络安全部门已针对本轮攻击发布“红色警报”。
-
-互联网监测机构NetBlocks早些时候说，伊朗正经历近乎全面的互联网中断。目前还不清楚导致此次中断的原因。
-
-標籤：美伊冲突、伊朗
 
 
 ---
@@ -1354,6 +1402,36 @@ FSM Global研究及投资组合管理部研究分析员潘哲川也认为，投�
 
 
 ---
+### 马警近期将传召巫青团长助查国旗插图出错事件
+
+*2027-01-02 17:46｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F75fe3668641b99f216c7d0bfe34c4bf653a5d0c1d51306d3c1e4f7a87ba8e9aa%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>马来西亚巫统青年团团长莫哈末阿克马过去频频就国旗倒挂和国旗插图出错事件发表激进言论，对犯错者咄咄逼人，如今自己犯下同样错误，尽管他已道歉，但大部分民众不接受，批评他严以待人，宽以律己。 （星报档案照片）</em></p>
+
+马来西亚 警方证实，将在近期就国旗插图出错事件传召巫统青年团团长莫哈末阿克马录取口供，以协助调查。
+
+网媒“自由今日大马”报道，槟城州威北警区主任安努亚星期六（1月2日）受询时说，已有人就此事报警，警方已展开调查，预计近期会传召莫哈末阿克马前往警局录供。
+
+民主行动党上议员林格斯瓦然星期四（12月31日）前往威北警察总部报案，要求警方调查莫哈末阿克马在脸书发布错误的马国国旗图像一事。
+
+莫哈末阿克马去年12月24日在脸书发布一张宣传新学年开学的“返校计划”海报，海报以他的个人画像为主，后方配有一面马国国旗。
+
+眼尖的网民发现，图中“辉煌条纹”的红白条纹与星星的星角数量双双出错。马国国旗应有14道红白条纹和14个星角，但海报上的国旗绘图只有11道条纹与八个星角。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F15397b387e19340e07a04d247c4233faa5c2d2edfb58beb1f58b4f8927143b70&q=75"></div><p align="center"><em>安华：所有巫统部长将继续履职</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F59bf06acaa556ac2e39dda2f9bf8013365ab07a34dc6a1ef3272b601236f9a32&q=75"></div><p align="center"><em>柔佛三部长将出席内阁会议 引发与巫统中央切割猜测</em></p>
+
+莫哈末阿克马在被网民指出错误后已删帖，但连日来保持沉默，直到12月30日各大媒体报道此事引起关注后才公开道歉。
+
+莫哈末阿克马也是马六甲万里茂区州议员。由于他此前曾多次就类似国旗出错事件严厉批评当事者，还称这类错误“道歉不够，必须采取严厉行动”，因此，大部分网民在他犯下同样错误后不接受他的道歉。
+
+希望联盟多名领袖要求执法单位采取行动对付莫哈末阿克马，以示对类似案件一视同仁，不能因为对方的身份而有不同的执法标准。
+
+標籤：马来西亚、巫青团、国旗、错误
+
+
+---
 ### 马国巴生港去年吞吐量破1600万大关创新高
 
 *2027-01-02 16:13｜联合早报*
@@ -1392,7 +1470,7 @@ FSM Global研究及投资组合管理部研究分析员潘哲川也认为，投�
 
 *2027-01-02 15:10｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2a15b9e399b1c1cf63bd3745ea948a68a41d0fe288040a05040d93579c9d660a?w=1200&ssl=1&quality=75"></div><p align="center"><em>新加坡民众喜欢在周末或节假日越堤到柔佛州新山休闲及购物，其中多数是当天来回。马来西亚旅游促进局计划推出更多活动吸引新加坡游客留宿，以带动当地的酒店、餐饮及零售业发展。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2a15b9e399b1c1cf63bd3745ea948a68a41d0fe288040a05040d93579c9d660a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>新加坡民众喜欢在周末或节假日越堤到柔佛州新山休闲及购物，其中多数是当天来回。马来西亚旅游促进局计划推出更多活动吸引新加坡游客留宿，以带动当地的酒店、餐饮及零售业发展。 （档案照片）</em></p>
 
 马来西亚旅游促进局将与巴士业者合作，推出结合巴士车票的旅游配套，并计划在柔佛州新山推动午夜购物促销活动，吸引外国游客特别是新加坡游客延长逗留时间，以带动当地的酒店、餐饮及零售业发展。
 
@@ -1652,37 +1730,11 @@ PM2.5污染达到紧急级别的监测站中，有七个位于大马尼拉地区
 
 
 ---
-### 旅客使用MyNIISe遇阻 马国准续用网站及旧应用提交入境卡
-
-*2027-01-01 19:02｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8996b8d9e9c2c3ec1d0ae9d18b2f0e57f11a63d96f9f41df6c3c00ef3159076f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>马国国家综合移民系统（NIISe）星期五（1月1日）发文告指出，因部分旅客使用MyNIISe 2.0遇阻，当局允许旅客通过其他管道提交电子入境卡。 （取自NIISe脸书）</em></p>
-
-因部分入境 马来西亚 的旅客在转用全新的MyNIISe 2.0手机应用期间遇阻，马国当局宣布，过渡期间仍允许旅客通过网站或旧版应用提交电子入境卡。
-
-马国边境管制与保护机构早前宣布，从2027年1月1日起，包括新加坡护照持有者在内的外国旅客须在入境前三天内完成申报，经新山苏丹依斯干达大厦等指定关卡入境者也不例外。
-
-不过，新措施在星期五（1月1日）落实后，有不少新加坡公民申诉无法通过手机应用完成申报。一些旅客使用MyNIISe应用时，遇到无法选择入境日期、扫描护照时应用突然关闭等问题。
-
-对此，马国国家综合移民系统（NIISe）脸书专页发文告说：“我们理解旅客，尤其是新加坡公民，在过渡至全新的MyNIISe应用期间所面对的不便。”
-
-文告指出，过渡期间，旅客除了通过NIISe官网，也可通过现有的移民局门户网站提交电子入境卡；仍在使用旧版应用的用户，亦可继续通过该应用提交马国电子入境卡（Malaysia Digital Arrival Card，简称MDAC）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F158509a6a9172d123f65c77bc74ce6db9f2d351d484b106e6f53760cc77cb604&q=75"></div><p align="center"><em>马国关卡通关系统疑故障 大批旅客排长龙通关兀兰关卡出境拥堵</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7dfc2da10cbc4703961ad5e329b85d9d9ead7dc8b367a2ef4fc80302d242a57c&q=75"></div><p align="center"><em>准证费上涨叠加新柔地铁竞争 新山跨境德士忧生计</em></p>
-
-文告也感谢旅客在当局持续改善服务、致力提供更顺畅出行体验期间，保持耐心，并给予理解与配合。
-
-標籤：马来西亚、入境、新加坡
-
-
----
 ### 巧固球男女队双双登顶世界第一 放眼主场世锦赛力求突破
 
 *2027-01-02 17:03｜卓舒畅*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/26ceff440fb6612052c9385333a68a5b1973de5400bb750e227760c32d90d4c0?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国男队（红衣）在2026年战绩亮眼，最终成功登上世界第一的宝座。 （新加坡巧固球总会提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F26ceff440fb6612052c9385333a68a5b1973de5400bb750e227760c32d90d4c0%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>我国男队（红衣）在2026年战绩亮眼，最终成功登上世界第一的宝座。 （新加坡巧固球总会提供）</em></p>
 
 国际巧固球联合会在星期五（1月1日）更新排名，新加坡巧固球男队首次登上世界第一宝座，女队也成功守住榜首位置。不过，两名队长与新加坡巧固球总会秘书长林子轩受访时都未敢自满，直言“守住榜首比登顶更难”。
 
@@ -1694,9 +1746,9 @@ PM2.5污染达到紧急级别的监测站中，有七个位于大马尼拉地区
 
 他指出，备战今年6月在本地进行的世锦赛之际，全队更要保持谦逊与自律，不断精进。对他而言，无论世界排名高低，穿上新加坡战袍都代表着同样的荣誉与责任。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/622e0a19f5b4f3da55e97cf5d8955a3537e8c1e692064a1ed9b7d26964c7ffe8?w=1200&ssl=1&quality=75"></div><p align="center"><em>首胜世界第一中华台北 新加坡巧固球男队首夺亚太冠军</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F622e0a19f5b4f3da55e97cf5d8955a3537e8c1e692064a1ed9b7d26964c7ffe8&q=75"></div><p align="center"><em>首胜世界第一中华台北 新加坡巧固球男队首夺亚太冠军</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a49807bf2b5d943bb6619a22c60808ac8d5505ac8915e0ac6cd556cfd5d29661?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国小将巧固球亚太青赛全得牌 夺三金共揽八牌</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa49807bf2b5d943bb6619a22c60808ac8d5505ac8915e0ac6cd556cfd5d29661&q=75"></div><p align="center"><em>我国小将巧固球亚太青赛全得牌 夺三金共揽八牌</em></p>
 
 成功率队守住世界第一的29岁女队队长陈婉莹也认为，目前的排名反映的是球队过去四年来的稳定发挥，不能与单一赛事的胜负画上等号：“去年我们在亚太赛只拿第三，正好提醒了我们，世界第一并不保证每场都能赢，这也让我们看到自己的不足。”
 
@@ -1722,7 +1774,7 @@ PM2.5污染达到紧急级别的监测站中，有七个位于大马尼拉地区
 
 *2027-01-02 16:47｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5553beafde454cde4ee6e12c21ea73f9c04e46ac0108492dfb9d11a998a156e1?w=1200&ssl=1&quality=75"></div><p align="center"><em>帅罗为痛失良机感到懊恼。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5553beafde454cde4ee6e12c21ea73f9c04e46ac0108492dfb9d11a998a156e1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>帅罗为痛失良机感到懊恼。 （法新社）</em></p>
 
 “帅罗”克·罗纳尔多 （C.Ronaldo）2027年遭遇沮丧开局，他领衔的艾纳斯（Al-Nassr）在新加坡时间星期六（1月2日）凌晨举行的沙特阿拉伯职业联赛中，主场以0比1不敌争冠对手希拉尔（Al-Hilal），而他自己也在比赛尾声阶段被换下。
 
@@ -1734,9 +1786,9 @@ PM2.5污染达到紧急级别的监测站中，有七个位于大马尼拉地区
 
 马丁内利随后因伤无法继续比赛，但替补上阵的曼达什仅用了六分钟便取得进球。他在第29分钟接应萨默维尔（Summerville）的传中，将球送入网窝。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/588a9718d454ee80f86702d4a456a7aaf89750901e23c4a68a708c74e895c79c?w=1200&ssl=1&quality=75"></div><p align="center"><em>距千球里程碑仅差八球 帅罗坦言感受到压力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F588a9718d454ee80f86702d4a456a7aaf89750901e23c4a68a708c74e895c79c&q=75"></div><p align="center"><em>距千球里程碑仅差八球 帅罗坦言感受到压力</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/146249bd97b1b3568678e3aaf529c1d599517d0d65476642bed891d074773829?w=1200&ssl=1&quality=75"></div><p align="center"><em>帅罗攻入生涯第992球 助艾纳斯夺沙特超级杯</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F146249bd97b1b3568678e3aaf529c1d599517d0d65476642bed891d074773829&q=75"></div><p align="center"><em>帅罗攻入生涯第992球 助艾纳斯夺沙特超级杯</em></p>
 
 帅罗一度有机会为球队扳平比分，但他在接应费利什（Felix）的传球后，以左脚起脚射门，球却重重击中横梁弹出。
 
@@ -1792,7 +1844,7 @@ Hello No. 3 👋 pic.twitter.com/3HVfUkJ67U
 
 *2027-01-02 16:11｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8b66667949cea0ae75ebb3e7c879e9141d66e53d5a2500f7f7dd748c730b429a?w=1200&ssl=1&quality=75"></div><p align="center"><em>卡尔弗特—卢因（右）在攻破旧东家埃弗顿的龙门后，张开双手庆祝。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8b66667949cea0ae75ebb3e7c879e9141d66e53d5a2500f7f7dd748c730b429a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>卡尔弗特—卢因（右）在攻破旧东家埃弗顿的龙门后，张开双手庆祝。 （路透社）</em></p>
 
 （利兹综合电）利兹（Leeds）在2027年的第一场 英超联赛 中，主场以3比1击败埃弗顿（Everton），进球者之一的前锋卡尔弗特—卢因（Calvert-Lewin）赛后自爆，家人曾在他效力埃弗顿的后期遭遇死亡恐吓，因此他要把这场胜利献给家人。
 
@@ -1804,9 +1856,9 @@ Hello No. 3 👋 pic.twitter.com/3HVfUkJ67U
 
 “我离开球队时，情况并不容易。当时，我的妻子在Instagram上发文支持我，却因此遭到许多恶意抨击。我的家人甚至收到死亡威胁，还有其他类似的事情。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/630c040203e617f0235933ce1eab42090698014999b96fbace969a75d002592a?w=1200&ssl=1&quality=75"></div><p align="center"><em>获阿特塔盛赞宛如梅西 阿申纳新星道曼17岁生日签首份职业合约</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F630c040203e617f0235933ce1eab42090698014999b96fbace969a75d002592a&q=75"></div><p align="center"><em>获阿特塔盛赞宛如梅西 阿申纳新星道曼17岁生日签首份职业合约</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/29cdf64c3a9e8d4b8771a5582143483f865c7ff5b1e80710531f102a3f504dcd?w=1200&ssl=1&quality=75"></div><p align="center"><em>切尔西四球大胜为2026年收官 阿隆索深受鼓舞大赞球队表现</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F29cdf64c3a9e8d4b8771a5582143483f865c7ff5b1e80710531f102a3f504dcd&q=75"></div><p align="center"><em>切尔西四球大胜为2026年收官 阿隆索深受鼓舞大赞球队表现</em></p>
 
 “所以对我来说，今天这场比赛的意义已经超越了足球。我为球衣胸前的队徽而战，也为背后的名字而战。今天，我代表的是整个卡尔弗特—卢因家庭。”
 
@@ -1824,7 +1876,7 @@ Hello No. 3 👋 pic.twitter.com/3HVfUkJ67U
 
 阿尔卡拉斯（Alcaraz）在第80分钟为埃弗顿扳回一城，但为时已晚。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ee427cd6cdd5cff730f21a069e8ad0f4a8fb32736bcf4ac8789d201a2fe83dda?w=1200&ssl=1&quality=75"></div><p align="center"><em>主帅法尔克刚获利兹续约就带队取得胜利，心情自然大好。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fee427cd6cdd5cff730f21a069e8ad0f4a8fb32736bcf4ac8789d201a2fe83dda&q=75"></div><p align="center"><em>主帅法尔克刚获利兹续约就带队取得胜利，心情自然大好。（路透社）</em></p>
 
 这场胜利让利兹凭借净胜球优势超越利物浦（Liverpool），升上英超积分榜第四位，跻身欧冠资格区，也让球队时隔近25年重返欧洲赛场的希望进一步增强。
 
@@ -1846,7 +1898,7 @@ Hello No. 3 👋 pic.twitter.com/3HVfUkJ67U
 
 *2027-01-02 15:43｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a8cc634082f7ca1c64cde4f641158c4031c4e96184b208e90af0173fd82c4561?w=1200&ssl=1&quality=75"></div><p align="center"><em>刚满42岁的詹姆斯（前）宝刀未老，在个人第24个NBA赛季仍能打出全面数据。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa8cc634082f7ca1c64cde4f641158c4031c4e96184b208e90af0173fd82c4561%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>刚满42岁的詹姆斯（前）宝刀未老，在个人第24个NBA赛季仍能打出全面数据。 （法新社）</em></p>
 
 （密尔沃基综合电）刚过完42岁生日两天的老将勒布朗· 詹姆斯 （LeBron James），当地时间星期五（1月1日）在新年首战中便刷新由自己保持的最年长三双纪录，率领费城76人（Philadelphia 76ers）在 美国职业篮球赛（NBA） 客场以113比101力克近况低迷的密尔沃基公鹿（Milwaukee Bucks）。
 
@@ -1860,7 +1912,7 @@ Hello No. 3 👋 pic.twitter.com/3HVfUkJ67U
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbb62a09dd16d72abf3dde7d66a486605f1ece5ec41037b1b54af63a4a0ef85d0&q=75"></div><p align="center"><em>詹姆斯42岁生日前夕砍三双 助76人NBA狂胜大王43分</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3546f286d3af4599c2d3277a9af2871d7c3541bbb90f2515748233601e9c3cd1?w=1200&ssl=1&quality=75"></div><p align="center"><em>文班亚马破马刺队史 率队擒黄蜂取七连胜迎新年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3546f286d3af4599c2d3277a9af2871d7c3541bbb90f2515748233601e9c3cd1&q=75"></div><p align="center"><em>文班亚马破马刺队史 率队擒黄蜂取七连胜迎新年</em></p>
 
 同日，NBA东、西部领头羊波士顿凯尔特人（Boston Celtics）与圣安东尼奥马刺（San Antonio Spurs）双双把旺势带入新年，分别写下14连胜和8连胜。
 
@@ -1886,7 +1938,7 @@ Hello No. 3 👋 pic.twitter.com/3HVfUkJ67U
 
 *2027-01-02 15:36｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c9c8850fbce00ed0181542e74b22466b3d9617c2366fd6a7021a062ebb66017a?w=1200&ssl=1&quality=75"></div><p align="center"><em>柯里（右）明确指出他没有参与格林（左）的交易决策，但仍然对这名多年战友的离去感到“麻木”。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc9c8850fbce00ed0181542e74b22466b3d9617c2366fd6a7021a062ebb66017a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>柯里（右）明确指出他没有参与格林（左）的交易决策，但仍然对这名多年战友的离去感到“麻木”。 （路透社）</em></p>
 
 （旧金山综合电） 在 金州勇士 （Golden State Warriors）交易了 柯里 （Curry）长期队友“追梦”格林（Green）后，这名超级球星对此首次接受访问时明确指出，自己并没有参与这笔交易的执行。
 
@@ -1898,9 +1950,9 @@ Hello No. 3 👋 pic.twitter.com/3HVfUkJ67U
 
 柯里在随后的几天里与格林进行几次“反思性”的对话，包括一次面对面的交谈，共同回忆他们在一起的15个赛季和夺下的四座总冠军。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3546f286d3af4599c2d3277a9af2871d7c3541bbb90f2515748233601e9c3cd1?w=1200&ssl=1&quality=75"></div><p align="center"><em>文班亚马破马刺队史 率队擒黄蜂取七连胜迎新年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3546f286d3af4599c2d3277a9af2871d7c3541bbb90f2515748233601e9c3cd1&q=75"></div><p align="center"><em>文班亚马破马刺队史 率队擒黄蜂取七连胜迎新年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3262cabe6c6fab14858b115cc169b280c4b59e1d284bb6ba53b9dfcbe2064c4d?w=1200&ssl=1&quality=75"></div><p align="center"><em>最终协议已签署 163亿元收购NBA湖人交易近敲定</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3262cabe6c6fab14858b115cc169b280c4b59e1d284bb6ba53b9dfcbe2064c4d&q=75"></div><p align="center"><em>最终协议已签署 163亿元收购NBA湖人交易近敲定</em></p>
 
 邓利维在上赛季交易截止日前首次将格林作为交易选项进行讨论，就“字母哥”安特托孔波（Antetokounmpo）与密尔沃基公鹿（Milwaukee Bucks）的谈判中提到他的名字。
 
@@ -1914,7 +1966,7 @@ Hello No. 3 👋 pic.twitter.com/3HVfUkJ67U
 
 科尔指出，他在交易后与柯里进行一次交谈，谈到失去格林的感伤悲痛，但也客观地理解到这必须发生。格林本赛季场均得到4.3分和4.5个篮板。戴维斯在为巫师效力的27场比赛中场均得到24.2分和11.3个篮板。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1810cf1179c52bb4dc608da8e4671180c7bb48b7cefd49d5c81887a501c1fe36?w=1200&ssl=1&quality=75"></div><p align="center"><em>勇士主帅科尔（图）认为，球队之前若少了格林绝不可能夺下总冠军戒指。（法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1810cf1179c52bb4dc608da8e4671180c7bb48b7cefd49d5c81887a501c1fe36&q=75"></div><p align="center"><em>勇士主帅科尔（图）认为，球队之前若少了格林绝不可能夺下总冠军戒指。（法新社）</em></p>
 
 科尔说：“两件事并不矛盾，我们可以为德雷蒙德的离开感到悲伤，同时也可以对未来的前景感到兴奋。我们现在有一支更好的球队了，安东尼·戴维斯可以让我们变得更好。这就是我们当下所处境况的全部意义。”
 
@@ -1924,7 +1976,7 @@ Hello No. 3 👋 pic.twitter.com/3HVfUkJ67U
 
 柯里当天与戴维斯一起参加训练，并称两人就他们希望一起打出的一些特定战术配合进行交谈。目前战绩为17胜17负的勇士希望凭借这对全新的双王组合重振他们的赛季。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1a2925ec9bffe5f95b1a7c43b4eabde8356373808487c65a7a9fba6923b215a1?w=1200&ssl=1&quality=75"></div><p align="center"><em>勇士希望凭借戴维斯（图）和柯里的双星搭档，重振球队接下来的表现。（法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1a2925ec9bffe5f95b1a7c43b4eabde8356373808487c65a7a9fba6923b215a1&q=75"></div><p align="center"><em>勇士希望凭借戴维斯（图）和柯里的双星搭档，重振球队接下来的表现。（法新社）</em></p>
 
 然而在训练结束后，科尔和柯里不由自主地缅怀他们在赛季中期突然失去的搭档。科尔甚至说，如果他的球队里没有格林，他多年前就已被勇士队解雇了。“没有德雷蒙德，就没有总冠军戒指。我们可能会有过很棒的球队。我们可以得很多分。但不会拿到总冠军戒指。”
 
@@ -1940,7 +1992,7 @@ Hello No. 3 👋 pic.twitter.com/3HVfUkJ67U
 
 *2027-01-02 14:43｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/92a4773fd08c14264842d58a5aa45cdca575d13309800bdc283a7c505b556d3e?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本网球女将大坂直美说，被当成榜样让自己“很有压力”。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F92a4773fd08c14264842d58a5aa45cdca575d13309800bdc283a7c505b556d3e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>日本网球女将大坂直美说，被当成榜样让自己“很有压力”。 （路透社）</em></p>
 
 （澳大利亚布里斯班法新电）前世界第一网球女将 大坂直美 星期六（1月2日）说，她今年的目标是摘下耳机、结交更多朋友，同时承认成为榜样让自己“很有压力”。
 
@@ -1976,7 +2028,7 @@ Hello No. 3 👋 pic.twitter.com/3HVfUkJ67U
 
 *2027-01-02 14:26｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4c0910e93b64a3dfdec41f6b86801991a6cd54ac90d2bb61210667819e3bc1d7?w=1200&ssl=1&quality=75"></div><p align="center"><em>博格巴（图）说，曼联名宿的批评让现役球员备受打击，但主帅波切蒂诺认为，球员们必须接受这些批评。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4c0910e93b64a3dfdec41f6b86801991a6cd54ac90d2bb61210667819e3bc1d7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>博格巴（图）说，曼联名宿的批评让现役球员备受打击，但主帅波切蒂诺认为，球员们必须接受这些批评。 （法新社）</em></p>
 
 （曼彻斯特综合电）尽管 曼联 （Manchester United）前球星博格巴（Pogba）说，来自俱乐部名宿的批评让老特拉福德现役球员“备受打击”，但“红魔”主帅波切蒂诺（Pochettino）认为，球员们必须接受这些批评。
 
@@ -1988,9 +2040,9 @@ Hello No. 3 👋 pic.twitter.com/3HVfUkJ67U
 
 “当我还在踢球时，我能听到罗伊·基恩和所有人的话——我们尊重你们，我们把你们看作传奇——当我们看到你们谈论俱乐部并把球员痛批得体无完肤时，这毁了我们。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/643cd6867c3748e2dc921efd310e6e27a30adf4aff5f27c9cda770b79f1ce2d8?w=1200&ssl=1&quality=75"></div><p align="center"><em>曼联新年英超首战做客布赖顿 两连胜后迎重大考验</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F643cd6867c3748e2dc921efd310e6e27a30adf4aff5f27c9cda770b79f1ce2d8&q=75"></div><p align="center"><em>曼联新年英超首战做客布赖顿 两连胜后迎重大考验</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6d20ea2186dfaeda78888028f7a9d06da08ab42ad424bddfebff0af8cb7d5569?w=1200&ssl=1&quality=75"></div><p align="center"><em>皇马与曼联达成协议 签下16岁小将JJ加布里埃尔</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6d20ea2186dfaeda78888028f7a9d06da08ab42ad424bddfebff0af8cb7d5569&q=75"></div><p align="center"><em>皇马与曼联达成协议 签下16岁小将JJ加布里埃尔</em></p>
 
 “球员们尊重你们，我们努力延续你们留下的成就。通过这种方式毁掉他们，这是不值得的。”
 
@@ -2060,7 +2112,7 @@ Hello No. 3 👋 pic.twitter.com/3HVfUkJ67U
 
 “过去两周没有周中比赛，我们在训练场上有更多时间磨合，现在感觉一切都渐入佳境。我们必须保持这种势头，我们的任务还没完成呢！”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/630c040203e617f0235933ce1eab42090698014999b96fbace969a75d002592a?w=1200&ssl=1&quality=75"></div><p align="center"><em>获阿特塔盛赞宛如梅西 阿申纳新星道曼17岁生日签首份职业合约</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F630c040203e617f0235933ce1eab42090698014999b96fbace969a75d002592a&q=75"></div><p align="center"><em>获阿特塔盛赞宛如梅西 阿申纳新星道曼17岁生日签首份职业合约</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8694ac9b15855046b2f1086a49b6c8459ea56e576beb43b0597f6fbd4dc376e1&q=75"></div><p align="center"><em>利兹英超排名高居第五 主帅法尔克获续约至2029年</em></p>
 
@@ -2086,11 +2138,45 @@ Hello No. 3 👋 pic.twitter.com/3HVfUkJ67U
 
 
 ---
+### 致电未接 家人上门揭“深夜”酿豆腐老板娘逝世
+
+*2027-01-02 14:35｜黄佑解*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fbe0fe3e15b0439edc1c12dfd21b0a54679f550ccd3fb4610098ee102e4d22dec%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>摊位目前已由其他摊贩接手，转为售卖炒福建虾面。 （刘启成摄）</em></p>
+
+疑在家中不慎跌倒，家人致电未接上门揭发，红山景驰名“深夜”酿豆腐老板娘日前逝世，终年71岁。
+
+《新明日报》曾报道，位于红山景第115座熟食中心内的“顺利酿豆腐”每天只在凌晨零时开档，生意红火，一开档即有数十名食客涌来，有者甚至在营业前两小时开始排队，被饕客称为“深夜”酿豆腐。
+
+摊位在疫情间关闭近三年后，于2023年1月10日重开，无奈摊主吴秋发（67岁）在不久后骤逝，摊位生意戛然而止。
+
+有网民日前在“Hawkers United - Dabao 2020”脸书群组发贴文宣布，摊位老板娘许玉好也已于去年12月24日逝世，终年71岁。
+
+贴文写道：“我很难过地告诉大家，摊主阿姨去世了。这个摊位的美食，是附近许多居民和常客的共同回忆，愿她安息。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F5f502e0a175793bc5834ec9b49e05120aeadd7c9d71a00004eef58fce2bb0567&q=75"></div><p align="center"><em>卖薄饼半世纪 退休老摊主逝世</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6fb6a548d8605b0dc26e6a367e0f2c75d63712cd899692bb0322927d19755d52&q=75"></div><p align="center"><em>海南西餐老摊主黄良干逝世 食客叹“传奇落幕”</em></p>
+
+根据贴文的讣告，许玉好于去年平安夜离世，灵堂设于红山景第118A座组屋，并已于12月28日出殡，遗体在万礼火化场火化。
+
+记者星期五（1月1日）走访组屋时，邻居许女士（80岁）指，许玉好自丈夫三年前离世后，就独居家中，平日每天下午都会下楼买饭，而每逢星期二和星期三也会到组屋楼下运动。
+
+“她和我说过，她的其中一个姐姐每天都会打电话查看她的情况。但她的姐姐有好几天都联系不上人，上门查看时才惊见她倒在客厅，一动不动。”
+
+许女士说，据她所知，许玉好相信是在客厅不慎跌倒后，不幸逝世。“她人很好，平时见到面都会打招呼，下楼运动也能打成一片，就这样突然走了真的很可惜。”
+
+完整报道，请翻阅2027年1月2日的《新明日报》。
+
+標籤：民生民声、摊贩、逝世
+
+
+---
 ### 阿叔大巴窑咖啡店刀袭男子 警方追捕中
 
 *2027-01-02 14:34｜黄于殷*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/c08cdcb0e16921cfcd00d556b72455e95fef940a8ad93cd85f4be0e53097ed45?w=1200&ssl=1&quality=75"></div><p align="center"><em>阿叔走近黑衣男子，并从包内翻找刀子。 （受访者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fc08cdcb0e16921cfcd00d556b72455e95fef940a8ad93cd85f4be0e53097ed45%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>阿叔走近黑衣男子，并从包内翻找刀子。 （受访者提供）</em></p>
 
 大巴窑咖啡店发生骇人袭击案，一名阿叔走到咖啡店前，突然掏出小刀挥向坐在那里看手机的男子，导致男子手部受伤，两人一度缠斗，最后持刀的阿叔逃之夭夭，警方正在全力追捕他。
 
@@ -2124,7 +2210,7 @@ Hello No. 3 👋 pic.twitter.com/3HVfUkJ67U
 
 *2027-01-02 14:24｜刘慧祺*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/616d1c651d4f4389fd76a17d8512a5640cde0be85680ac51f632446a36c47a68?w=1200&ssl=1&quality=75"></div><p align="center"><em>榜鹅北岸的Waterfront I @ Northshore和Waterfront II @ Northshore项目今年将满最低居住年限，有不少房屋经纪已经到那里走动。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F616d1c651d4f4389fd76a17d8512a5640cde0be85680ac51f632446a36c47a68%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>榜鹅北岸的Waterfront I @ Northshore和Waterfront II @ Northshore项目今年将满最低居住年限，有不少房屋经纪已经到那里走动。 （档案照片）</em></p>
 
 今年全岛预计有1万5000个组屋单位达到五年最低居住年限，有房屋经纪已提前摩拳擦掌，最早半年前就展开“抢客战”。
 
@@ -2136,9 +2222,9 @@ Hello No. 3 👋 pic.twitter.com/3HVfUkJ67U
 
 入行已20年的她观察，约九成居民对现有居住地点感到满意，或已习惯周边生活设施，其余一成屋主则是有意在满MOP后卖房迁离。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d72a4297b19af51e2f71af47071dd6e6a272391b3b6787fd19c210544c5f3c37?w=1200&ssl=1&quality=75"></div><p align="center"><em>经纪四房式组屋卖160万元 佣金仅1999元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd72a4297b19af51e2f71af47071dd6e6a272391b3b6787fd19c210544c5f3c37&q=75"></div><p align="center"><em>经纪四房式组屋卖160万元 佣金仅1999元</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cc7d8cb541d4527fcff41962b4f7bb1784ca21ea2ba47750415ef3c354721c35?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国房地产经纪人数10年来首次下滑 博纳产业逆势增长</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcc7d8cb541d4527fcff41962b4f7bb1784ca21ea2ba47750415ef3c354721c35&q=75"></div><p align="center"><em>我国房地产经纪人数10年来首次下滑 博纳产业逆势增长</em></p>
 
 “这些屋主有的是因为目前的地点并不靠近父母，或是为了赶在孩子小一报名时满足一公里内的住址要求，会希望尽快卖房搬到别的地区。”
 
@@ -2154,7 +2240,7 @@ Hello No. 3 👋 pic.twitter.com/3HVfUkJ67U
 
 *2027-01-02 14:10｜卢慧菁*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/59d8f9241150bee57510997151ea0d691757cf423617a75c0cfc7d8e6aa40f5a?w=1200&ssl=1&quality=75"></div><p align="center"><em>负责登加区事务的蔡厝港集选区议员朱佩玲星期六（1月2日）在脸书发文说，社区保健站拟设在田园弯第111A座组屋，由国立大学医学组织管理。 （取自朱佩玲脸书）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F59d8f9241150bee57510997151ea0d691757cf423617a75c0cfc7d8e6aa40f5a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>负责登加区事务的蔡厝港集选区议员朱佩玲星期六（1月2日）在脸书发文说，社区保健站拟设在田园弯第111A座组屋，由国立大学医学组织管理。 （取自朱佩玲脸书）</em></p>
 
 登加新镇拟设立首个社区保健站，让居民在住家附近就能获得社区护士和健康教练的一对一指导，协助他们养成健康生活习惯，以及更好地管理慢性疾病。
 
@@ -2166,9 +2252,9 @@ Hello No. 3 👋 pic.twitter.com/3HVfUkJ67U
 
 本地三个公共医疗集群已在全岛设立数百个社区保健站，多数位于活跃乐龄中心等社区设施内。其中，负责西部地区的 国大医学组织 已在蔡厝港、武吉班让、裕廊和女皇镇等地设有90多个社区保健站。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f6cb2d403629ef1f0016fb25452612045de4c9fc18ff28c563f28ed03e6de1bc?w=1200&ssl=1&quality=75"></div><p align="center"><em>武吉班让升级社区保健站 居民无须转介预约直接上门求助</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff6cb2d403629ef1f0016fb25452612045de4c9fc18ff28c563f28ed03e6de1bc&q=75"></div><p align="center"><em>武吉班让升级社区保健站 居民无须转介预约直接上门求助</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2b5ac68e2a124b91246d65ebb2e172915374b7ed3f7a6a5482ef48d347efbbee?w=1200&ssl=1&quality=75"></div><p align="center"><em>新保集团部署百名协调员 东部居民急诊与住院次数大减</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2b5ac68e2a124b91246d65ebb2e172915374b7ed3f7a6a5482ef48d347efbbee&q=75"></div><p align="center"><em>新保集团部署百名协调员 东部居民急诊与住院次数大减</em></p>
 
 本身是神经科学家兼物理治疗师的朱佩玲说，登加是个仍在发展的新镇，她希望从一开始就将预防保健融入社区，让居民更方便地获得健康指导，及更好地管理慢性疾病。
 
@@ -2186,7 +2272,7 @@ Hello No. 3 👋 pic.twitter.com/3HVfUkJ67U
 
 *2027-01-02 13:43｜姚进顺*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e0ef96c8097a00d3df7674f3c2539f4e9ca95e2c4d3a56a1253e607d8f9b40da?w=1200&ssl=1&quality=75"></div><p align="center"><em>垃圾车事后将运载的垃圾倾倒在回收站前，民防人员事后到场展开调查。 （受访者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe0ef96c8097a00d3df7674f3c2539f4e9ca95e2c4d3a56a1253e607d8f9b40da%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>垃圾车事后将运载的垃圾倾倒在回收站前，民防人员事后到场展开调查。 （受访者提供）</em></p>
 
 一辆垃圾车在明地迷亚路组屋楼下的垃圾站外起火，车上运载的垃圾随后被倾倒在路上，现场也一度白烟滚滚，相当骇人。
 
@@ -2198,15 +2284,15 @@ Hello No. 3 👋 pic.twitter.com/3HVfUkJ67U
 
 伊奇说，民防的反应十分迅速，从他看到白烟冒出到消防车抵达，前后不到10分钟。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/27ebe2486959db5a8354631a18118a9f09fb623764e75b3237bd746082729637?w=1200&ssl=1&quality=75"></div><p align="center"><em>废电池惹祸 资源回收车在榜鹅组屋起火</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F27ebe2486959db5a8354631a18118a9f09fb623764e75b3237bd746082729637&q=75"></div><p align="center"><em>废电池惹祸 资源回收车在榜鹅组屋起火</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/73b55dc536ef75289762368740cfc18381b646d7867f12c3242b2a2ee57fb13b?w=1200&ssl=1&quality=75"></div><p align="center"><em>勿洛蓄水池路垃圾车起火 回收物倒满路面冒白烟</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F73b55dc536ef75289762368740cfc18381b646d7867f12c3242b2a2ee57fb13b&q=75"></div><p align="center"><em>勿洛蓄水池路垃圾车起火 回收物倒满路面冒白烟</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3966281b2a65d0487fbcf991bc6bc66202631fe35331c3e9e0f94cda2e6c0cd4?w=1200&ssl=1&quality=75"></div><p align="center"><em>停在明地迷亚路第10A座组屋楼下垃圾站前的垃圾车尾不断冒出白烟。（受访者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3966281b2a65d0487fbcf991bc6bc66202631fe35331c3e9e0f94cda2e6c0cd4&q=75"></div><p align="center"><em>停在明地迷亚路第10A座组屋楼下垃圾站前的垃圾车尾不断冒出白烟。（受访者提供）</em></p>
 
 新加坡民防部队 答复《联合早报》询问时指出，这起火患涉及垃圾车内的废弃物。在民防部队抵达之前，公众已用水桶盛水将火扑灭。事故没有造成人员伤亡，失火原因仍在调查中。
 
-《联合早报》正在向可瑞环境了解更多详情。
+可瑞环境答复《联合早报》询问时证实，公司一辆停在事发地点的垃圾车冒出烟雾。民防部队接获通报后迅速到场处理，事件中无人受伤。
 
 无独有偶，上星期五（2026年12月25日）， 可瑞环境的一辆资源回收车在榜鹅一带组屋区发生火患 ，车厢中运载的垃圾冒出浓烟并起火燃烧。初步调查显示，火患很可能是由一包废电池引发。
 
@@ -2220,7 +2306,7 @@ Hello No. 3 👋 pic.twitter.com/3HVfUkJ67U
 
 *2027-01-02 13:25｜姚进顺*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/23197fae7a1d1a5f95e9eb9defac7d32c3288e8ab74c111bbc01a925358a92f9?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F23197fae7a1d1a5f95e9eb9defac7d32c3288e8ab74c111bbc01a925358a92f9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 小红书用户附上的视频显示，当时至少有四名警员在场，沟渠旁的草坪上已经搭起蓝色帐篷遮盖尸体，警方则在周围拉起封锁线展开调查。现场也停了两辆警车。 （取自小红书用户“BoxBox66C34CA6”）
 
@@ -2236,9 +2322,9 @@ Hello No. 3 👋 pic.twitter.com/3HVfUkJ67U
 
 殡葬业者伸援手 为坠海马国男子办理身后事
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f7e4b7e785ea7d90f467ec8be448402c859ac5ed4f13974ef034308c51fde2aa?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff7e4b7e785ea7d90f467ec8be448402c859ac5ed4f13974ef034308c51fde2aa&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/81a0e99ab7469d5249dacde1261bd041d6e34b19b24d3f37107f00f2949ec3db?w=1200&ssl=1&quality=75"></div><p align="center"><em>义顺水坝惊现男子遗体 初步调查排除他杀</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F81a0e99ab7469d5249dacde1261bd041d6e34b19b24d3f37107f00f2949ec3db&q=75"></div><p align="center"><em>义顺水坝惊现男子遗体 初步调查排除他杀</em></p>
 
 根据初步调查，警方排除这起案件涉及他杀的可能。
 
@@ -2252,7 +2338,7 @@ Hello No. 3 👋 pic.twitter.com/3HVfUkJ67U
 
 位于联邦通道的一间印度庙跨年夜举办点灯活动期间发生火患，主办方为了安全提早结束活动。无人在事故中受伤，起火原因仍在调查中。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d6418d84a682696d4d776979a0c8b74964435a16f6df956666346358cc3c9c84?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd6418d84a682696d4d776979a0c8b74964435a16f6df956666346358cc3c9c84%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 位于联邦通道3号的曼尼哇拉印度庙在跨年夜发生火患，起火原因仍在调查中。 （取自Muneeswaran Temple Society, Commonwealth脸书）
 
@@ -2274,7 +2360,7 @@ Hello No. 3 👋 pic.twitter.com/3HVfUkJ67U
 
 *2027-01-02 11:28｜姚进顺*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/46a6622b1e6a76282481f81ecb4bf14aa1a529daad023290a615da7492c1549d?w=1200&ssl=1&quality=75"></div><p align="center"><em>鱼汤摊位上方的排油烟管事发时冒出熊熊烈火，约50人紧急疏散。 （新明日报）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F46a6622b1e6a76282481f81ecb4bf14aa1a529daad023290a615da7492c1549d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>鱼汤摊位上方的排油烟管事发时冒出熊熊烈火，约50人紧急疏散。 （新明日报）</em></p>
 
 宏茂桥静山巴刹与熟食中心发生 火患 ，一个鱼汤摊摊贩疑在煎蛋花期间离开片刻，上方排油烟管不知何故起火，约50人紧急疏散。民防到场喷水灭火，同一用餐区域共10个摊位在迈入2027年的第二天便无法营业，蒙受损失。
 
@@ -2284,15 +2370,15 @@ Hello No. 3 👋 pic.twitter.com/3HVfUkJ67U
 
 据观察，火势相信始于一个潮州鱼汤摊，其排油烟管有被烧的痕迹。一名民防人员正在摊位展开调查。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1bab2795b3509af0a791bac1607ba1e9a08326f7245b44d47326ed1d6b4c7b1d?w=1200&ssl=1&quality=75"></div><p align="center"><em>消防员事后在涉事摊位内进行检查与调查。（陈斌勤摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1bab2795b3509af0a791bac1607ba1e9a08326f7245b44d47326ed1d6b4c7b1d&q=75"></div><p align="center"><em>消防员事后在涉事摊位内进行检查与调查。（陈斌勤摄）</em></p>
 
 为了安全起见，与潮州鱼汤摊列同一排的另外四个摊位，以及后排另外五个摊位都暂时停业，这10个摊位使用的相信是同一排排油烟管。为了避免公众走近，警方也在受影响的摊位周围拉起封锁线。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b8d6d081df459bc979e72a87d69398dbcd037c1450659a97a31fa0fce5783a38?w=1200&ssl=1&quality=75"></div><p align="center"><em>跑马埔路组屋走廊火患烧毁20衣物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb8d6d081df459bc979e72a87d69398dbcd037c1450659a97a31fa0fce5783a38&q=75"></div><p align="center"><em>跑马埔路组屋走廊火患烧毁20衣物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ea71f0f7631de5531e07a9b8ec58988e050d9ad1b2de8680c2fe1565173eaa50?w=1200&ssl=1&quality=75"></div><p align="center"><em>“没安娣帮忙恐葬身火海” 邻居果断捧走起火油灯避免火灾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fea71f0f7631de5531e07a9b8ec58988e050d9ad1b2de8680c2fe1565173eaa50&q=75"></div><p align="center"><em>“没安娣帮忙恐葬身火海” 邻居果断捧走起火油灯避免火灾</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/80df4c09fcbdaee1281b84c5c6798d9352b6271762cdec3e2f2ac2f49588dfd3?w=1200&ssl=1&quality=75"></div><p align="center"><em>火被扑灭后，熟食中心地面留有大片灭火后的积水，受影响的摊位周围已拉起封锁线。（陈斌勤摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F80df4c09fcbdaee1281b84c5c6798d9352b6271762cdec3e2f2ac2f49588dfd3&q=75"></div><p align="center"><em>火被扑灭后，熟食中心地面留有大片灭火后的积水，受影响的摊位周围已拉起封锁线。（陈斌勤摄）</em></p>
 
 与失火摊位位于同一排、售卖印度食物的摊主受访时说，据他了解，潮州鱼汤摊摊贩事发时正在煎鸡蛋，过程中排油烟管突然起火烧了起来。
 
@@ -2302,7 +2388,7 @@ Hello No. 3 👋 pic.twitter.com/3HVfUkJ67U
 
 位于鱼汤摊后方的饮料摊摊主沈先生（65岁）则说，火患导致停水停电，他也因此无法继续营业。他透露，以前虽然也曾碰过类似情况，但这次的火势非常猛烈，排油系统被烧毁，机器和备好的饮料也报销，估计损失至少3万元。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6fa47726fcbb41519d463064f34651aba2697ca781f30914ceb9046612620762?w=1200&ssl=1&quality=75"></div><p align="center"><em>失火的鱼汤摊位内，油锅及周边墙面可见明显熏黑痕迹。（陈斌勤摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6fa47726fcbb41519d463064f34651aba2697ca781f30914ceb9046612620762&q=75"></div><p align="center"><em>失火的鱼汤摊位内，油锅及周边墙面可见明显熏黑痕迹。（陈斌勤摄）</em></p>
 
 多名摊主受访时也说，事发后有一对父子尝试灭火，他们分别是父亲陈福源（75岁）和儿子陈世达（44岁）。陈福源受访时说，他在听闻火患后马上提醒摊贩先关掉煤气，再使用两支灭火器灭火，儿子则拉了水管协助父亲。
 
@@ -2310,7 +2396,7 @@ Hello No. 3 👋 pic.twitter.com/3HVfUkJ67U
 
 作为预防措施，警方和民防部队从受影响场所疏散约50人。这起事故没有造成人员伤亡，失火原因仍在调查中。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e2cf44408137b1d725597c207176c783ac1dec89eb54e0038726359e968cab04?w=1200&ssl=1&quality=75"></div><p align="center"><em>民防部队促请公众遵守图中贴士，预防厨房排油烟管导致的火患。（新加坡民防部队提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe2cf44408137b1d725597c207176c783ac1dec89eb54e0038726359e968cab04&q=75"></div><p align="center"><em>民防部队促请公众遵守图中贴士，预防厨房排油烟管导致的火患。（新加坡民防部队提供）</em></p>
 
 民防部队也促请公众，尤其是摊主，注意预防排油烟管可能导致的火患，要保持炉灶、其周围区域以及排气管开口处没有累积油脂和油渍，并且每年至少清洗一次排油烟管。
 
@@ -2322,7 +2408,7 @@ Hello No. 3 👋 pic.twitter.com/3HVfUkJ67U
 
 *2027-01-02 00:12｜黄俊贤*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ccb36cb72e4ba1f53b02b7aca41fd7694b301f746529832c4fbdec7b10de46cf?w=1200&ssl=1&quality=75"></div><p align="center"><em>元旦多多奖金为500万元；在公众踊跃下注下，第一组奖金在开彩前累计超过539万5000元。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fccb36cb72e4ba1f53b02b7aca41fd7694b301f746529832c4fbdec7b10de46cf%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>元旦多多奖金为500万元；在公众踊跃下注下，第一组奖金在开彩前累计超过539万5000元。 （档案照片）</em></p>
 
 元旦多多星期五（1月1日）晚开彩，三注平分第一组奖金，各赢得超过179万元。
 
@@ -2508,61 +2594,21 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 
 ---
-### 【红蚂蚁】过好新一年 不妨从多交朋友开始
+### 两中国游客尼泊尔费瓦湖落水 一人遇难
 
-*2027-01-01 19:49｜李国豪*
+*2027-01-02 13:31｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1ee3c9666bdc5ba57d7e5a349af801aa67a12fedc57672b34fd708c6a064319e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>近年来，新加坡人的社交圈子有逐渐缩小的趋势。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
 
-总统 尚达曼 元旦前夕在2027 新年献词 中，呼吁新加坡人“放慢脚步”，多和有不同人生阅历、走过不同道路的人结识，通过扩大社交圈子，拼凑出更完整的自己，让社会更凝聚团结。
+两名中国游客在尼泊尔费瓦湖乘船时落水，其中一人遇难、一人获救。
 
-随着生活与交流方式的改变，国人社交圈子日趋收窄。尚达曼的这番寄语，是一次及时而发人深省的提醒。在这动荡不安的时代，身处多元交融的本地社会，跨越同温层结交朋友，其意义不言而喻。
+新华社报道，中国驻尼泊尔大使馆星期五（1月1日）证实，一名28岁的中国籍男性游客当天在尼泊尔旅游城市博克拉的费瓦湖溺水身亡，同行的一名24岁中国籍女性游客获救。
 
-根据新加坡政策研究所的调查，本地成年人的平均挚友数量逐年减少，从2018年的10.67人，降至2024年的6.49人，2025年更进一步萎缩至4.05人。
+尼泊尔当地警方当天称，两名中国游客当天凌晨在费瓦湖乘船时意外落水。尼泊尔武装警察部队和尼泊尔陆军随后展开搜救，将两人救起。男性游客获救时已失去意识，紧急送医后宣告不治身亡。
 
-与此同时，2026年的另一项调查发现，10.5%的国人没有任何挚友。
+费瓦湖位于尼泊尔中部的博克拉市，是尼泊尔第二大天然湖泊，也是当地最具代表性的旅游景观之一。
 
-全国青年理事会的调查数据也显示，自认“没有亲密朋友”的青年比率，从2013年的4%翻倍至2022年的8%，并在2025年继续维持在这一水平。拥有超过五名挚友的青年比率，也从26%跌至16%。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc8af012f72b4f4ad554f0482699ab3517c331df3876ff91a1a7077b6aa770266&q=75"></div><p align="center"><em>尚达曼总统新年献词：放慢脚步认识彼此 唯有团结才能强大</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd2c9f8a99ad1f59bf47ece24881e9d2abc0d28faf6396fcba0941b244cd67da7&q=75"></div><p align="center"><em>【红蚂蚁】2027年可能“超级诡异” 但新加坡也见过不少风浪</em></p>
-
-尽管一个人有没有朋友，朋友多不多，看似是非常个人的事，但实际上与整体社会的发展、凝聚力、团结程度，乃至韧性息息相关。
-
-新加坡政策研究所2026年初发布的《衡量数据时代的社会资本调查》报告就发现，结交和自己特质不同的朋友，包括年龄、性别和种族上的差异，能够让人对社会有更强的归属感，更多信任，并拥有较高的社会包容性。
-
-结交不同特质朋友的人，也会更愿意参加社区活动，或以捐款捐物、做义工等形式，为社会做出贡献。
-
-无可否认，这类调查有其局限性，即只能确立相关性，而非因果关系，我们无法排除另一种可能，即部分人本就对社会有更强的归属感，也更具包容性，因此他们也乐于冲出同温层，结交背景特质与自己迥异的朋友。
-
-然而，正如尚达曼在献词中引用的马来谚语“tak kenal maka tak cinta”（不了解，便无从喜欢），理解始于相遇相知。
-
-倘若有更多人愿意踏出第一步，主动结识不同背景的人，对新加坡这个多元社会而言，才会有更多消弭无形隔阂，为社会团结注入力量的契机。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd2c9efa532c52f92d7a2963a03d0e054af7e86cc74ebcfbd333659ed82ea35c9&q=75"></div><p align="center"><em>尚达曼在新年献词中呼吁国人扩大社交圈子。（视频截图）</em></p>
-
-多交朋友除了对社会发展有正向意义，对促进个人身心健康同样不可或缺。
-
-世界卫生组织数据显示，在2014年至2019年期间，全球每年有超过87万例死亡与孤独有关，相当于每小时有100起相关死亡案例。世卫亦强调，社会健康，即建立和维持有意义的人际关系的能力，对人类福祉与身心健康一样重要。
-
-与此同时，随着新加坡正式迈入超老龄化社会，不少人也开始担忧，社交孤立可能成为威胁年长者身心健康的隐形杀手。
-
-根据2026年《家庭趋势报告》的官方数据，新加坡65岁以上独居人口已从2015年的4万1200人，激增逾一倍至2025年的8万8400人。在65岁以上居民当中，有11.5%独居。
-
-已有不少研究指出，社交活跃对预防或延缓年长者认知退化与 失智症 有所帮助。
-
-杜克—新加坡国立大学医学院 的一项研究也点出，独居年长者出现抑郁症状的比例较高。由于他们没有与家人同住，因此更需要相对完整的社交网络，如朋友、前同事，以及邻居的日常支持来弥补这一空缺。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8e9f160b7444902178f33956f1d793d4f879ac2f7120cdd8a2bea3cc1cc4e099&q=75"></div><p align="center"><em>年长者保持社交活跃，有助于降低失智风险。（档案照片）</em></p>
-
-如此看来，无论是血气方刚的年轻人，抑或是安享晚年的年长者，人际连结都是身心健康的重要支撑。
-
-就社会层面而言，人们愿意多交朋友，能带来更好的互信与包容；于个人来说，则能丰富生命厚度、守护身心健康。
-
-新的一年，不妨采纳尚达曼的建议，扩大社交圈子，多多益善。
-
-標籤：民生民声、红蚂蚁、尚达曼、新年、新年献词
+標籤：尼泊尔、游客
 
 
 ---
@@ -2592,7 +2638,7 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 *2027-01-02 12:29｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6d8dfd95575687cff641042920a156d555ba30a0aada33087d663019f6c18c45?w=1200&ssl=1&quality=75"></div><p align="center"><em>以色列特拉维夫星期六（1月2日）响起防空警报后，家属和医护人员将一名患者转移到苏拉斯基医疗中心的停车场避险。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6d8dfd95575687cff641042920a156d555ba30a0aada33087d663019f6c18c45%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>以色列特拉维夫星期六（1月2日）响起防空警报后，家属和医护人员将一名患者转移到苏拉斯基医疗中心的停车场避险。 （法新社）</em></p>
 
 美国和以色列重启打击伊朗，中国驻伊朗、以色列等多国使馆分别发文，提醒在当地的中国公民提高警惕，加强安全防范。
 
@@ -2628,7 +2674,7 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 *2027-01-02 12:03｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d1a56a7f14475e20f031ea1abcc85383790a0cf009dce92f4af9090251ef97c4?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海今年元旦共办理结婚登记2918对，同比增长88.1%，创下30年来元旦单日结婚登记数量新高。图为2026年12月24日在厦门鼓浪屿参加“琴岛盟约”集体颁证活动的新人。 （中新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd1a56a7f14475e20f031ea1abcc85383790a0cf009dce92f4af9090251ef97c4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>上海今年元旦共办理结婚登记2918对，同比增长88.1%，创下30年来元旦单日结婚登记数量新高。图为2026年12月24日在厦门鼓浪屿参加“琴岛盟约”集体颁证活动的新人。 （中新社）</em></p>
 
 中国上海今年元旦共办理结婚登记2918对，同比增长88.1%，创下30年来元旦单日结婚登记数量新高。
 
@@ -2640,7 +2686,7 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 中国民政部统计数据显示，2016年至2018年，全国每年结婚登记数量均超过1000万对，2019年起跌破1000万对。冠病疫情后，2023年结婚登记数量为768.2万对，2024年进一步降至610.6万对，2025年则回升至676.3万对。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b19ba9c411f28e68f07beeb35affe573e6f820989dc9822b0b6af521261dcd04?w=1200&ssl=1&quality=75"></div><p align="center"><em>不婚化加剧 中国上半年结婚登记同比下降7.46%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb19ba9c411f28e68f07beeb35affe573e6f820989dc9822b0b6af521261dcd04&q=75"></div><p align="center"><em>不婚化加剧 中国上半年结婚登记同比下降7.46%</em></p>
 
 中国民政部自2021年起在部分地区开展婚姻登记“跨省通办”试点；新修订的《婚姻登记条例》在2025年4月6日公布，同年5月10日起施行，民众办理结婚登记不再受户籍地限制，也无需出示户口本。这些改革旨在简化登记手续、降低办事成本，提高民众结婚登记的意愿。
 
@@ -2652,7 +2698,7 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 *2027-01-02 11:31｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b39b6d3ed1f1438360e29f63334a1b547f31a19ec2fc9244f1418fadccd65887?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普签署《2026年美国国家航空暨太空总署授权法案》，完成立法程序。台湾外交部说，这项法案生效将为深化台美民用太空合作奠定更坚实的基础。图为美国国家航空暨太空总署（NASA）宇航员梅农（Anil Menon）2026年12月27日在国际空间站外执行太空行走任务。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb39b6d3ed1f1438360e29f63334a1b547f31a19ec2fc9244f1418fadccd65887%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普签署《2026年美国国家航空暨太空总署授权法案》，完成立法程序。台湾外交部说，这项法案生效将为深化台美民用太空合作奠定更坚实的基础。图为美国国家航空暨太空总署（NASA）宇航员梅农（Anil Menon）2026年12月27日在国际空间站外执行太空行走任务。 （法新社）</em></p>
 
 美国总统特朗普签署《2026年美国国家航空暨太空总署授权法案》，完成立法程序。台湾外交部说，这项法案生效将为深化台美民用太空合作奠定更坚实的基础。
 
@@ -2698,7 +2744,7 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 *2027-01-02 10:31｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6c8c04a3098ed8a809bb1cda8f4dbf0458800e367de17395e1e2b0274e935c73?w=1200&ssl=1&quality=75"></div><p align="center"><em>台湾“九合一”地方选举后，八名立委当选县市长，所遗留的八席区域立委缺额将于3月13日举行补选；国民党宣布征召六人参选，并在另外两个选区分别礼让民众党和无党籍人士。图为台北101建筑。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6c8c04a3098ed8a809bb1cda8f4dbf0458800e367de17395e1e2b0274e935c73%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>台湾“九合一”地方选举后，八名立委当选县市长，所遗留的八席区域立委缺额将于3月13日举行补选；国民党宣布征召六人参选，并在另外两个选区分别礼让民众党和无党籍人士。图为台北101建筑。 （路透社）</em></p>
 
 台湾“九合一”地方选举后，八名立委当选县市长，所遗留的八席区域立委缺额将于3月13日举行补选。继民进党和民众党陆续公布提名布局后，国民党也宣布征召六人参选，并在另外两个选区分别礼让民众党和无党籍人士。
 
@@ -2710,9 +2756,9 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 根据国民党公布的名单，彰化县第四选区征召律师魏平政、云林县第二选区征召具有社群媒体经营专长的颜婉儒、嘉义市征召前市长黄敏惠、台南市第三选区征召市议员蔡宗豪、高雄市第八选区征召前市议员蔡武宏，以及金门县征召前县长杨镇浯。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6f6ecd82681bc8443d597abd8512109bfb1169146b0e52bfcfd2bc04447286ec?w=1200&ssl=1&quality=75"></div><p align="center"><em>国民党选后陷内忧 郑丽文卢秀燕密会强调“绝不会被外界见缝插针”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f6ecd82681bc8443d597abd8512109bfb1169146b0e52bfcfd2bc04447286ec&q=75"></div><p align="center"><em>国民党选后陷内忧 郑丽文卢秀燕密会强调“绝不会被外界见缝插针”</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7b0c86c16100a90034216c2b85433f34aec3fa6622a91c2135c0f3e18ee23b10?w=1200&ssl=1&quality=75"></div><p align="center"><em>庄慧良：国民党败选后的双重团结难题</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7b0c86c16100a90034216c2b85433f34aec3fa6622a91c2135c0f3e18ee23b10&q=75"></div><p align="center"><em>庄慧良：国民党败选后的双重团结难题</em></p>
 
 至于台中市第七选区和嘉义县第一选区，国民党均不提名，分别礼让民众党候选人和无党籍前朴子市长吴品叡。
 
@@ -2736,7 +2782,7 @@ ETtoday新闻云报道称，民进党即使在此次补选中拿下所有席次�
 
 *2027-01-02 09:59｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6b7bfb4bafa8a3920a5532305eb70a5e79c2596eb57a7efad7a928ed313637dd?w=1200&ssl=1&quality=75"></div><p align="center"><em>台湾副总统萧美琴据报罕见访问与台湾没有正式外交关系的奥地利，并在星期六（1月2日）上午返回台北。图为萧美琴2026年11月2日在台南举行的台湾海洋科技暨无人载具展览会开幕式上致辞。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6b7bfb4bafa8a3920a5532305eb70a5e79c2596eb57a7efad7a928ed313637dd%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>台湾副总统萧美琴据报罕见访问与台湾没有正式外交关系的奥地利，并在星期六（1月2日）上午返回台北。图为萧美琴2026年11月2日在台南举行的台湾海洋科技暨无人载具展览会开幕式上致辞。 （路透社）</em></p>
 
 台湾副总统萧美琴据报罕见访问与台湾没有正式外交关系的奥地利，并在星期六（1月2日）上午返回台北。这是萧美琴担任副总统以来第三次访问欧洲。
 
@@ -2748,7 +2794,7 @@ ETtoday新闻云报道称，民进党即使在此次补选中拿下所有席次�
 
 据报道，萧美琴此次访问与上月中旬维也纳铜管乐团应邀赴台演出有关。台湾在邀请乐团的过程中据称一度面临北京阻挠，但乐团最终顺利赴台演出，萧美琴也出席音乐会，并由此促成此次访欧行程。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a47dc37329927de2d84482f771baba309a7aa0a7b092249a1dfb31d918be0017?w=1200&ssl=1&quality=75"></div><p align="center"><em>北京抗议萧美琴在布鲁塞尔欧洲议会演讲</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa47dc37329927de2d84482f771baba309a7aa0a7b092249a1dfb31d918be0017&q=75"></div><p align="center"><em>北京抗议萧美琴在布鲁塞尔欧洲议会演讲</em></p>
 
 根据台湾总统府公开行程，萧美琴星期六下午将与媒体举行茶叙。总统府发言人郭雅慧当天上午受询时说，有关萧美琴海外访问事宜，将在下午的媒体茶叙上对外说明。
 
@@ -2782,7 +2828,7 @@ ETtoday新闻云报道称，民进党即使在此次补选中拿下所有席次�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F92d019a0ca0556a95dbae27c283f706e00399421271e3331d392205999353746&q=75"></div><p align="center"><em>特朗普称海湖庄园受威胁 美情报机构未见古巴导弹</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8e372aecad8ad776f51465316c4d4b4f0754e7820e7031f3ea5a80e5ddec163d?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普重启冷战反共法 查亲古巴势力掀言论自由担忧</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8e372aecad8ad776f51465316c4d4b4f0754e7820e7031f3ea5a80e5ddec163d&q=75"></div><p align="center"><em>特朗普重启冷战反共法 查亲古巴势力掀言论自由担忧</em></p>
 
 美国总统特朗普本周下令对古巴发动打击，称打击目标是哈瓦那的进攻性无人机和导弹项目，并指相关设施正在制造和测试攻击型无人机。不过，民主党成员对于古巴所构成的威胁提出质疑。
 
@@ -2938,21 +2984,45 @@ ETtoday新闻云报道称，民进党即使在此次补选中拿下所有席次�
 
 
 ---
-### 新闻人间：谭秦东与他未能走出的八年
+### 特朗普：对伊朗打击非常成功 今晚召开记者会
 
-*2027-01-02 05:00｜李政辉*
+*2027-01-02 12:25｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F733ecf3314b1ed9181395fc45990c3b54ed1f56559019d9788defd1f68d4621d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7a7a2b71df9b95fc9ed9055918d4146c93580372ca67ab1d1fe8b83e1dc0ef39%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
-“王老师，我这种就实话实说的，不会又把我抓回去吧？”
+特朗普宣布，将在佛罗里达州的海湖庄园召开关于本次对伊朗行动的记者会。图为1月1日晚间的海湖庄园。 （法新社）
 
-2018年4月，因发文质疑由内蒙古鸿茅药业有限责任公司生产的中药药酒鸿茅药酒而遭跨省抓捕的医生谭秦东，重获自由后接受中国媒体人王志安专访。采访结束，两人互道谢意后，谭秦东突然冒出这么一句话。
+美国和以色列对伊朗重启军事打击，美国总统特朗普声称这次打击非常成功，他会就这次行动在海湖庄园召开记者会。
 
-几分钟前，他还斩钉截铁地说不后悔写下那篇文章。“人一辈子要说两句真话，特别是作为一个医生。”
+特朗普在自己的社媒账号发文说，他会在新加坡时间星期六（1月2日）晚上10时召开记者会，通报对伊朗“非常成功的打击行动”。
 
-驳“反腐过头论” 习近平：如不重典治乱 中国境况难以想象
+特朗普称，美国战争部长赫格塞斯、美军参谋长联席会议主席凯恩、中央情报局局长拉特克利夫，以及国家情报总监克莱顿，都会出席这场记者会。
 
-標籤：中国、维权、医生、中药、新闻人间
+美以袭击过后，伊朗武装部队宣布启动代号为“明确胜利”的军事行动，对美以目标发动反击。
+
+曾领导伊朗与美国谈判的伊朗伊斯兰议会议长卡利巴夫说，伊朗再次遭到袭击后，德黑兰会对美国、以色列及它们的盟友给予“毁灭性打击”。
+
+標籤：美伊冲突、特朗普
+
+
+---
+### 伊朗南部阿巴斯港四人遭袭死亡
+
+*2027-01-02 12:14｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9bf37a7d09a2c6ecfd6dd0f818daa491e4711ee44bc716ad2ff1b6ba11a954d7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+
+阿巴斯港靠近至关重要的霍尔木兹海峡，图为12月31日阿巴斯港沿岸停泊多艘船只。 （法新社）
+
+伊朗国家电视台报道，南部港口城市阿巴斯港的一处居民区遭到美以袭击，造成四人死亡。
+
+美以联军星期六（1月2日）凌晨对伊朗发动新一轮军事行动，伊朗国家电视台引述当地官员报道，阿巴斯港（Bandar Abbas）一个居民区遭袭，四名死者中包括两名成年女性、一名15岁青少年，以及一名一岁幼儿。
+
+《纽约时报》报道，伊朗官方媒体在袭击后发布声明说，伊朗网络安全部门已针对本轮攻击发布“红色警报”。
+
+互联网监测机构NetBlocks早些时候说，伊朗正经历近乎全面的互联网中断。目前还不清楚导致此次中断的原因。
+
+標籤：美伊冲突、伊朗
 
 
 ---
@@ -2960,7 +3030,7 @@ ETtoday新闻云报道称，民进党即使在此次补选中拿下所有席次�
 
 *2027-01-02 11:35｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/733569cefb6ecfebc999e974484c79eaa8feb58361edbe7eac2641d8f25a4de3?w=1200&ssl=1&quality=75"></div><p align="center"><em>麦克萨科技提供的卫星图像拍摄于2025年7月1日，显示位于伊朗中部库姆以北约30公里的福尔道燃料浓缩厂区全貌。 （法新社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F733569cefb6ecfebc999e974484c79eaa8feb58361edbe7eac2641d8f25a4de3%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>麦克萨科技提供的卫星图像拍摄于2025年7月1日，显示位于伊朗中部库姆以北约30公里的福尔道燃料浓缩厂区全貌。 （法新社档案照片）</em></p>
 
 伊朗官方确认，伊朗福尔道核设施遭到美国和以色列袭击，目前没有造成辐射污染风险。
 
@@ -3217,55 +3287,3 @@ Trump has restarted the illegal war in Iran. On top of Cuba. We have no choice. 
 另据路透社报道，随着战火重燃，伊朗邻国叙利亚也关闭南部领空，并暂停首都大马士革机场的航班。
 
 標籤：美伊冲突、伊朗、航空
-
-
----
-### 特朗普：美国对伊朗发动无人机导弹袭击 规模罕见
-
-*2027-01-02 08:17｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6d2dfa83dfcd2048af3c97466d99046130ed8bbe73e70054ec21153c1e0b4f7a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国和以色列星期六（1月2日）凌晨重启对伊朗军事行动，图为凌晨时分的德黑兰。 （路透社）</em></p>
-
-美国总统特朗普证实对伊朗发动导弹和无人机袭击，并称“规模之大在现代军事史上极为罕见”。
-
-美国和以色列星期六（1月2日）凌晨重启对伊朗军事行动，打击伊朗境内多个目标。
-
-特朗普过后在自己的真相社交平台发文，证实发动这次袭击。他表明，美国在打击行动中动用导弹和无人机，“规模之大在现代军事史上极为罕见”。
-
-他在文中再次强调伊朗对美国构成的长期威胁，并指近几个月伊朗的行为“愈发肆无忌惮”，包括“针对美国总统、内阁成员、国会议员及家属，以及美军人员的大规模致命阴谋和暗杀行动”。
-
-伊朗国家电视台此前报道，伊朗武装部队已开始“向目标开火”，回应美以袭击。报道未作进一步说明。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F97d695c1b703797a91844da196fc3351160464454889437deef53171e887eee9&q=75"></div><p align="center"><em>伊朗军方回应美以袭击 以军发现伊朗导弹来袭</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbbdb46083b8924e272d9a56297042f8935826becf8e2856dc53479f38a90e663&q=75"></div><p align="center"><em>伊朗德黑兰与马什哈德传出多起爆炸声</em></p>
-
-特朗普在贴文中表明，伊朗寻求重启核武器研发，不断升级对全球航运和世界贸易的攻击。
-
-他还说：“伊朗伊斯兰革命卫队是全球伊斯兰恐怖主义的源头，他们一心想要消灭我们所有人，这个‘毒瘤’必须根除”。
-
-他同时警告，如果伊朗以任何方式攻击地区能源，那么伊朗自己的能源以和基础设施，以及国家经济的其他组成部分都会被同时摧毁。
-
-標籤：美伊冲突、特朗普、伊朗
-
-
----
-### 伊朗军方回应美以袭击 以军发现伊朗导弹来袭
-
-*2027-01-02 07:43｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcaa23bce553a6c09c8104ce83fc061f9fa38a010650515682a0454a10e49c9c2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-美以星期六（1月2日）凌晨重启对伊朗军事打击，图为伊朗首都德黑兰当天凌晨的街景。 （路透社）
-
-伊朗媒体说，伊朗军方已“向目标开火”，回应美国和以色列的军事袭击。
-
-美以星期六（1月2日）凌晨对伊朗首都德黑兰以及马什哈德、伊斯法罕等多地都传出爆炸声。
-
-伊朗境内多个目标发动军事袭击，重启战事。
-
-新华社引述伊斯兰共和国广播电视台报道，伊朗武装部队已“向目标开火”，作为对美国和以色列袭击的回应。
-
-以色列全国多地也拉响防空警报。以军星期六说，已发现从伊朗射向以色列领土的导弹。
-
-標籤：美伊冲突、伊朗、以色列、美国

@@ -184,6 +184,62 @@
 
 
 ---
+### 元旦連假第2日關閘人流暢旺
+
+*2027-01-02 17:36｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F60dadebcb10e149c1880e33eda4f3dfd.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F497cf933e2441835f481320fe3128431.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F00ece90d6b93e1bfee87ac571027c04c.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Ff0f5bea85e57b8f35db146b590bc6665.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fbbdd2409e85c2ab6408139b56fe16657.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F9bdfdff0d42efce02abc6cb17b8ad45a.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F7c42321419a918abeed17496c0b13d67.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fee854e9efe1b4e67ffeebb44797bc0f9.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F7c2dc4b38314890cda4109e54b7fcb1f.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Ff34fd4d8008affa775dbd575fcd3b595.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F2e2b977916ffaa3fbf2c53231cc42209.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F6f892d290aa41e3f7ef7c95991920ef4.jpg&q=75"></div>
+
+(澳門電台消息) 元旦連週末假期( 1至3日) 第 2日，關閘口岸出入境人流暢旺，發財巴等候區出現排隊人龍。廣東旅客何先生和劉小姐反映，上次來澳旅遊體驗不錯，工作人員熱情有禮，吸引他們今次再來；福建旅客陳小姐表示，過關人多但秩序良好，整體過程順暢，排隊通關約需 10分鐘。
+
+港珠澳大橋口岸出入境人流亦不少，當局協調兩巴在元旦連週末假期增開多條時節性巴士路線及營運特別班次，疏導往返港珠澳大橋口岸、中區及金光大道的客流。記者現場所見，巴士等候區候車人士有序排隊。湖南旅客張先生趁連假港澳聯遊，計劃遊澳數日，酒店價格較平日貴 3至 4成，可以接受；準備離澳的香港旅客林小姐稱，澳門跨年氣氛不錯，但集體運輸仍以巴士為主，搭車較為擁擠，希望改善。(林梓宏 黃翠婷)
+
+
+---
+### 至下午5時16.6萬人次旅客訪澳
+
+*2027-01-02 17:27｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F405cb9b72d95431f92790b50d436ab21.jpg&q=75"></div>
+
+(澳門電台消息) 元旦連週末假期 (1至 3日) 第 2天，治安警公布，截至下午 5時，本澳各口岸共錄得49.4萬人次出入境，其中入境 30.7萬人次，出境 18.7萬人次。
+
+期內有 16.6萬人次旅客入境，出境旅客 7.4萬人次，主要經關閘口岸通關，其次是橫琴口岸。 (陳嘉信 黃翠婷)
+
+
+---
+### 美捷藍航空客機起落架塌陷迫降5人傷
+
+*2027-01-02 17:27｜澳廣視 TDM（澳門廣播電視）*
+
+美國捷藍航空一架客機降落佛羅里達州機場時，起落架塌陷，最少5人受傷，機場一度關閉，當局正調查事故原因。
+
+事發後，涉事客機停在跑道，機頭下墜。這架捷藍航空空中巴士A320客機，載有141人，由哥倫比亞出發，元旦日下午約5時降落佛羅里達州時，機師通知控制塔客機液壓系統有問題，前起落架無法放下，僅以兩個主起落架著陸，部分機身滑出跑道。其後，乘客及機組人員由緊急逃生滑梯撤離，有人受傷送院。
+
+
+---
 ### 伊總統稱美以不會實現目標並被沉重反擊
 
 *2027-01-02 17:16｜澳廣視 TDM（澳門廣播電視）*
@@ -193,6 +249,24 @@
 (澳門電台消息) 伊朗總統佩澤希齊揚發表聲明說，美國和以色列再次對伊朗發動軍事襲擊，企圖迫使伊朗人民屈服，但美以的圖謀不會得逞，伊朗將對侵略者予以沉重打擊。
 
 佩澤希齊揚表示，伊朗軍人將一如既往地堅定捍衛國家，使敵人為侵略行為感到後悔，伊朗對侵略者的回應將是沉重，伊朗人民的意志不可摧毀。伊朗政府及各行政部門也將與軍事指揮官及武裝力量一道，履行各自職責。(黃彩嬋 林智文)
+
+
+---
+### 大灣區劍擊精英挑戰賽一連兩日展開
+
+*2027-01-02 16:51｜澳廣視 TDM（澳門廣播電視）*
+
+在本澳舉行的大灣區劍擊精英挑戰賽，一連兩日展開，吸引大約250名選手參加，其中本澳選手盧治匡，奪得九歲以下男子花劍冠軍。
+
+大灣區劍擊精英挑戰賽設有男、女子花劍、重劍及佩劍，按照年齡分成多個組別角逐，吸引來自不同地區的青少年劍手參與，首日先進行6歲、9歲及13歲以下組別賽事，其中9歲以下男子花劍共有二十六位運動員參加，經過連番比拼，決賽由藍色頭盔的本澳選手盧治匡，對廣州的黃鎧熙，率先取得10分的一方獲勝，盧治匡一度落後4比6，其後上演逆轉，一口氣連取5分反超前9比6，最後亦維持勝果，成功刺中對方後，贏10比7，獲得冠軍。
+
+U9男子花劍冠軍盧治：“一開始落後，然後用防守反擊把分數追上來，奪冠很開心。”
+
+至於13歲以下男子重劍決賽，紅色頭盔的中華台北選手廖晨瑋，以15比7擊敗香港的湛旻蓒，奪得冠軍。主辦單位表示，期望透過賽事搭建交流平台，帶動本澳劍擊運動發展。
+
+主辦單位代表何靖嵐：“我們今次賽事吸引大約250名選手參加，有澳門、香港、內地、中華台北及馬來西亞的選手參加，我們希望可以搭建一個比賽平台，讓更多澳門小朋友可以有一個交流實戰的機會，因為現在香港與內地的劍擊水平慢慢提高，希望同時帶動到澳門的小朋友劍擊技術都可以提升。”
+
+比賽一連兩日上演，次日會繼續進行多個項目，包括決出17歲以下組別冠軍。
 
 
 ---
@@ -707,57 +781,3 @@ NBA，費城七十六人作客113比101擊敗密爾沃基公鹿，繼續排東�
 外電報導，加沙城東部有住宅遭砲擊，一家七口喪生，包括 1名 4歲男童；在中部代爾拜拉赫，市長的兒子駕車時遇襲身亡。以軍稱，打擊目標是武裝分子，行動中擊斃約 5名武裝組織成員。
 
 以色列阿拉伯政黨敦促立即停止襲擊加沙，並將追究艾森科特政府的責任。艾森科特早前同美國總統特朗普會面時稱，將遵循美國的加沙停火計劃，但會繼續剷除巴勒斯坦武裝組織哈馬斯，直至對方完全解除武裝。 (鄭家賜 何嘉敏)
-
-
----
-### 上週101宗行人違規被檢控
-
-*2027-01-02 06:06｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fd627dc2d6992ad741324a80e2b3ce3d6.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F121fafaff67d3924ced0a094b4a1ac09.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F0d6171d7d085402f855e2bf2bbd15bcc.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F22d3d9c8ba4478fae2a73dba0570dba9.jpeg&q=75"></div>
-
-(澳門電台消息) 治安警上週一至週日 (2026年12月21日至27日) 在各區共檢控 101宗行人違規。
-
-治安警呼籲使用行人過路設施橫過車行道，切勿胡亂橫過馬路或作出阻礙交通的行為，若違反《道路交通法》規定，可被科處 300元罰款。駕駛者行車時亦應時刻留意路面狀況，共建安全道路環境。 (何嘉敏 鄭家賜)
-
-
----
-### 元旦日共18.5萬人次旅客訪澳
-
-*2027-01-02 00:25｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F6f0cfa0d6b9d981fcb13b0837c7c2c8a.jpg&q=75"></div>
-
-(澳門電台消息) 治安警公布，元旦 (1日)全日共 18.5萬人次旅客訪澳，主要行經關閘口岸及橫琴口岸；出境旅客有 21.2萬人次。
-
-元旦全日各口岸共錄得 81.5萬人次出入境，其中入境佔 39.3萬人次，出境佔 42.1萬人次。(鄭婉英 林智文)
-
-
----
-### 橫琴口岸除夕驗放車輛創單日新高
-
-*2027-01-02｜澳廣視 TDM（澳門廣播電視）*
-
-橫琴口岸在除夕單日驗放進出境車輛突破1.5萬輛次，同比增長1成6，創單日車流量歷史新高。
-
-拱北海關表示，其中澳門單牌車通行量達到9,643輛次，占比6成4。而橫琴口岸去年監管進出境車輛逾468萬輛次，同比增長3成4，車流總量位居全國口岸第3位；當中澳門單牌車總量首次突破312萬輛次，同比增長3成6。
-
-
----
-### 深合區跨境電商稅收試點業務首發落地
-
-*2027-01-01 23:59｜澳廣視 TDM（澳門廣播電視）*
-
-廣東省跨境電商稅收徵管新模式啟動後，深合區試點首單出口商品經橫琴口岸運抵澳門國際機場發往海外，為澳門企業開展跨境電商，開拓海外市場創造條件。
-
-去年底《國家稅務總局廣東省稅務局廣東省商務廳關於開展跨境電子商務稅收徵管新模式試點的公告》印發實施，試點由深合區執行委員會統籌推動，試點平台企業可以自行或委託在深合區的代理企業，為參與試點的平台內經營者代辦出口報關、代辦所得稅預繳申報等，為中小商戶合規出海打通路徑。
-
-在新模式下，深合區試點首單出口商品在澳門國際機場橫琴前置貨站“先行先試”區域完成海關監管、航空打板系列作業後，經橫琴口岸運抵澳門國際機場發往海外，實現“一站打板、快速通關、貨通全球”，為澳門企業開展跨境電商，開拓海外市場創造條件，拓展澳門航空物流業務空間，助力經濟適度多元發展。
-
-未來深合區執委會將持續完善政策供給和服務保障，指導區屬企業進一步做好商戶服務、數據銜接和風險防控，加強與電商平台、相關部門、口岸以及物流服務單位協作，穩步擴大試點範圍。

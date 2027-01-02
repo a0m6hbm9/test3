@@ -4,7 +4,7 @@
 
 LiveInternet counter /LiveInternet
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/03/02/1070012345_0:867:3072:1379_1920x0_80_0_0_afb0b6d88550864fde1124ee1d5d696c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>- 俄罗斯卫星通讯社, 1920</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F02%2F1070012345_0%3A867%3A3072%3A1379_1920x0_80_0_0_15bedbf29dca629fa90cedc616bfeb6b.jpg&q=75"></div><p align="center"><em>- 俄罗斯卫星通讯社, 1920</em></p>
 
 2月28日，美国和以色列对伊朗发动大规模袭击，伊朗最高领袖哈梅内伊遭袭身亡。随后，伊朗对中东地区的美军基地和以色列目标发起还击。
 
@@ -16,7 +16,7 @@ LiveInternet counter /LiveInternet
 
 © 照片 : U.S. Navy / Petty Officer 1st Class William Collins III
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/08/12/1072822980_0:103:2305:1399_1920x0_80_0_0_0e61780779cb3f4b9da605bc62a1ea32.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国中央司令部：美国使用“战斧”导弹打击伊朗 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/08/12/1072822980_0:103:2305:1399_1920x0_80_0_0_62550871305b52f025cea7e81f7f37fc.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国中央司令部：美国使用“战斧”导弹打击伊朗 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
 
 美国武装部队中央司令部（CENTCOM）通报称，美国使用“战斧”巡航导弹对伊朗实施打击。
 
@@ -48,23 +48,31 @@ GBU-43/B大型空爆炸弹是美国武器库中最大的非核炸弹。有分析
 
 
 ---
-### 美国民主党人宣布1月3日要求弹劾特朗普
+### 特朗普发布标有159处爆炸和遇袭地点的伊朗地图
 
-*2027-01-02 10:54｜俄罗斯卫星通讯社*
+*2027-01-02 17:59｜俄罗斯卫星通讯社*
 
-俄罗斯卫星通讯社华盛顿1月2日电 美国众议院民主党议员罗希特·卡纳（Rohit Khanna）表示，将于1月3日把弹劾美国总统特朗普的问题提交议员讨论。
+LiveInternet counter /LiveInternet
 
-卡纳在社交平台X上发文称："我们别无选择。我与安吉拉·冈萨雷斯-托雷斯（Angela Gonzales-Torres，来自加利福尼亚州的另一名众议院成员）共同拟定了草案，包括1月3日的弹劾条款。"
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/03/02/1070012345_0:867:3072:1379_1920x0_80_0_0_afb0b6d88550864fde1124ee1d5d696c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>- 俄罗斯卫星通讯社, 1920</em></p>
 
-卡纳强调，议员们应当"在任何新的战争开始之前把拨款削减到零"。他表示，恢复对的攻击不合法。
+2月28日，美国和以色列对伊朗发动大规模袭击，伊朗最高领袖哈梅内伊遭袭身亡。随后，伊朗对中东地区的美军基地和以色列目标发起还击。
 
-美国新一届国会将于1月3日开始运行，两院的控制权已落入民主党人手中。
+美国总统唐纳德·特朗普在社交媒体平台“真实社交”（Truth Social）上发布了一张伊朗地图，标出了该国27个省共159处发生爆炸或遭到打击的地点。 2027年1月2日, 俄罗斯卫星通讯社
 
-美国和以色列于1月2日凌晨开始打击伊朗多座城市。德黑兰在遭到打击后表示，已开始打击美国在本地区的空军基地。伊朗国家广播电视台还表示，伊朗已展开对以色列的新一轮导弹攻击。
+2027-01-02T17:59+0800
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/103156/78/1031567808_0:167:1201:647_1920x0_80_0_0_860b7b8703938f0e7d3f84d0635c380a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>五角大楼：针对伊朗的大规模行动仍在继续 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
+地图所附信息显示，上述爆炸和袭击均发生于1月1日。美国和以色列于周五夜间至周六凌晨对伊朗发起新一轮军事行动。伊朗军方表示，已采取反击行动，打击目标包括美国在该地区的军事设施。
 
-標籤：美国民主党、弹劾、特朗普
+© Sputnik / Sergey Bobylev
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0b/14/1074269654_0:56:3069:1782_1920x0_80_0_0_b2cead0a85512cfc69e586625f64bf77.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普发布标有159处爆炸和遇袭地点的伊朗地图 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
+
+美国总统唐纳德·特朗普在社交媒体平台“真实社交”（Truth Social）上发布了一张伊朗地图，标出了该国27个省共159处发生爆炸或遭到打击的地点。
+
+地图所附信息显示，上述爆炸和袭击均发生于1月1日。和以色列于周五夜间至周六凌晨对伊朗发起新一轮军事行动。伊朗军方表示，已采取反击行动，打击目标包括美国在该地区的军事设施。
+
+標籤：特朗普、伊朗
 
 
 ---
@@ -92,7 +100,7 @@ The architecture has been inpired by Perepolice
 
 美国和以色列于周六夜间开始对伊朗发动新的军事行动。军方则宣布实施报复性打击。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/103156/78/1031567808_0:167:1201:647_1920x0_80_0_0_860b7b8703938f0e7d3f84d0635c380a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>五角大楼：针对伊朗的大规模行动仍在继续 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103156%2F78%2F1031567808_0%3A167%3A1201%3A647_1920x0_80_0_0_860b7b8703938f0e7d3f84d0635c380a.jpg&q=75"></div><p align="center"><em>五角大楼：针对伊朗的大规模行动仍在继续 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
 
 標籤：伊朗、美国、以色列、打击
 
@@ -130,7 +138,7 @@ Axios网站还报道称，以色列据称曾试图暗杀哈梅内伊。路透社
 
 伊朗军方则表示已发起反击，目标包括美国在本地区的军事设施。伊朗伊斯兰革命卫队称，报复性行动"取得了无可置疑的胜利"。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/103156/78/1031567808_0:167:1201:647_1920x0_80_0_0_860b7b8703938f0e7d3f84d0635c380a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>五角大楼：针对伊朗的大规模行动仍在继续 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103156%2F78%2F1031567808_0%3A167%3A1201%3A647_1920x0_80_0_0_860b7b8703938f0e7d3f84d0635c380a.jpg&q=75"></div><p align="center"><em>五角大楼：针对伊朗的大规模行动仍在继续 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
 
 標籤：新闻发布会、军事行动
 
@@ -784,13 +792,33 @@ LiveInternet counter /LiveInternet
 
 
 ---
+### 美国民主党人宣布1月3日要求弹劾特朗普
+
+*2027-01-02 10:54｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社华盛顿1月2日电 美国众议院民主党议员罗希特·卡纳（Rohit Khanna）表示，将于1月3日把弹劾美国总统特朗普的问题提交议员讨论。
+
+卡纳在社交平台X上发文称："我们别无选择。我与安吉拉·冈萨雷斯-托雷斯（Angela Gonzales-Torres，来自加利福尼亚州的另一名众议院成员）共同拟定了草案，包括1月3日的弹劾条款。"
+
+卡纳强调，议员们应当"在任何新的战争开始之前把拨款削减到零"。他表示，恢复对的攻击不合法。
+
+美国新一届国会将于1月3日开始运行，两院的控制权已落入民主党人手中。
+
+美国和以色列于1月2日凌晨开始打击伊朗多座城市。德黑兰在遭到打击后表示，已开始打击美国在本地区的空军基地。伊朗国家广播电视台还表示，伊朗已展开对以色列的新一轮导弹攻击。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103156%2F78%2F1031567808_0%3A167%3A1201%3A647_1920x0_80_0_0_860b7b8703938f0e7d3f84d0635c380a.jpg&q=75"></div><p align="center"><em>五角大楼：针对伊朗的大规模行动仍在继续 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
+
+標籤：美国民主党、弹劾、特朗普
+
+
+---
 ### 美媒：以色列认为伊朗最高领袖在打击中身亡
 
 *2027-01-02 12:24｜俄罗斯卫星通讯社*
 
 LiveInternet counter /LiveInternet
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/03/02/1070012345_0:867:3072:1379_1920x0_80_0_0_afb0b6d88550864fde1124ee1d5d696c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>- 俄罗斯卫星通讯社, 1920</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F02%2F1070012345_0%3A867%3A3072%3A1379_1920x0_80_0_0_15bedbf29dca629fa90cedc616bfeb6b.jpg&q=75"></div><p align="center"><em>- 俄罗斯卫星通讯社, 1920</em></p>
 
 2月28日，美国和以色列对伊朗发动大规模袭击，伊朗最高领袖哈梅内伊遭袭身亡。随后，伊朗对中东地区的美军基地和以色列目标发起还击。
 
@@ -802,7 +830,7 @@ LiveInternet counter /LiveInternet
 
 伊朗, 美国, 以色列, 袭击, 哈梅内伊
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/03/09/1070133654_0:113:548:421_1920x0_80_0_0_8ffaa17720e64b6eec8b11818f632315.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗最高领袖穆杰塔巴·哈梅内伊 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/03/09/1070133654_0:113:548:421_1920x0_80_0_0_9f4a0d2b93addfa7ae8222f84ae160ec.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗最高领袖穆杰塔巴·哈梅内伊 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
 
 美国Axios门户网站援引美国政府一名消息人士报道称，以色列领导层认为伊朗最高领袖穆杰塔巴·哈梅内伊已在打击中身亡。
 
@@ -810,7 +838,7 @@ LiveInternet counter /LiveInternet
 
 此前该网站报道称，以色列曾试图在伊朗东北部城市马什哈德暗杀哈梅内伊。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102236/62/1022366278_0:143:1000:543_1920x0_80_0_0_f327af062d0c46e81ef7261948dd27fa.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美军向伊朗投放炸弹之母GBU-43 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102236/62/1022366278_0:143:1000:543_1920x0_80_0_0_5dac7cd9c9841fb48ffae402963f007e.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美军向伊朗投放炸弹之母GBU-43 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
 
 標籤：伊朗、美国、以色列、袭击、哈梅内伊
 
@@ -834,7 +862,7 @@ LiveInternet counter /LiveInternet
 
 © AP Photo / Vahid Salemi
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/03/0a/1070147845_0:217:3072:1945_1920x0_80_0_0_c8ab2840c8e6446c56ef7bc3ee894a62.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊斯兰革命领袖高级顾问贾利利及其家人在美以空袭中遇难 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F0a%2F1070147845_0%3A217%3A3072%3A1945_1920x0_80_0_0_c8ab2840c8e6446c56ef7bc3ee894a62.jpg&q=75"></div><p align="center"><em>伊斯兰革命领袖高级顾问贾利利及其家人在美以空袭中遇难 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
 
 据伊朗Press TV电视台报道，伊斯兰革命领袖高级顾问赛义德·贾利利及其家人在美以袭击中遇难。
 
@@ -893,22 +921,6 @@ LiveInternet counter /LiveInternet
 据媒体披露，特朗普早在新年前夜（12月31日晚）就已作出恢复军事行动的决定。
 
 標籤：导弹、防空系统
-
-
----
-### 伊朗外长：伊朗比以往任何时候都更准备好与美国开战
-
-*2027-01-02 13:51｜更新：2027-01-02 13:53｜俄罗斯卫星通讯社*
-
-伊朗外长阿巴斯·阿拉格希周四表示，德黑兰比以往任何时候都更准备好与美国开战。
-
-阿拉格希在Telegram上表示：“不要威胁我们。我们已做好战争准备，而且比以往任何时候都准备得更充分。我们拥有强大的意志和能力，会让你们大吃一惊。”
-
-西方媒体周三报道称，美国总统唐纳德·特朗普正在考虑对伊朗发动新的大规模打击。
-
-美国和于2月28日开始打击伊朗目标，引发伊朗报复。尽管冲突暂时平息，但问题仍未解决，存在敌对行动重新爆发的风险。
-
-標籤：国际、伊朗、美国
 
 
 ---

@@ -654,7 +654,7 @@ Te Hiku Media的經驗說明，社區媒體可以成為語料的守護者，條�
 
 檢視民眾提供的 iMessage 截圖可以發現，發訊來源並非官方簡訊，而是可疑的私人電子郵件帳號；訊息中列出的兩個 LINE ID 也都是假帳號。 財政部官方 LINE 帳號不提供 1 對 1 專人服務，更不會要求民眾加好友辦理領獎。 切勿輕信對方指示點擊不明連結或提供金融資訊，以免個資外洩、荷包失守。
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKSbybv1DEHGoGlk10vgPqj_4ej-0bIRWOP9tCLezjXFDdxZYd64_m_q0gfbWS6CF6OLIRR4HC7L94IDZNEWvDaC_s-1hvYzpFMSEu25N9anKlnz7EcpZwvdLWTyZnB6rUaQ-QTBJUvKut8oDSEZ1TWmQ-5fugvDH8hIbl7NrMhK4joA5sGCDmBkRhE3k/s1600/image4.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>財政部官方 LINE 帳號與假冒帳號比較</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjKSbybv1DEHGoGlk10vgPqj_4ej-0bIRWOP9tCLezjXFDdxZYd64_m_q0gfbWS6CF6OLIRR4HC7L94IDZNEWvDaC_s-1hvYzpFMSEu25N9anKlnz7EcpZwvdLWTyZnB6rUaQ-QTBJUvKut8oDSEZ1TWmQ-5fugvDH8hIbl7NrMhK4joA5sGCDmBkRhE3k%2Fs1600%2Fimage4.png&q=75"></div><p align="center"><em>財政部官方 LINE 帳號與假冒帳號比較</em></p>
 
 民眾若想確認自己是否中獎或查詢電子發票相關資訊，請務必透過以下官方管道：
 
@@ -1242,27 +1242,27 @@ X – World Health Organization (WHO) 衛福部疾病管制署 – 網傳「感�
 
 *2026-12-15 17:33｜廖文琪*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-1-2.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-1-2.webp&q=75"></div>
 
 【生活中心／新竹報導】內政部國土管理署與 新竹縣 市政府14日舉辦「新竹縣經國大橋交通改善工程」開工典禮，工程經費逾12.6億、全長約1090公尺，將增設南北向匝道、汽機車分流道及人行自行車道，銜接興隆路與台68線，有效分散往返 竹北 、 新竹市 及 竹科 的通勤車流，預計在2029年8月完工，改善尖峰壅塞瓶頸，進一步完善竹北至竹市交通幹道與區域生活圈。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-14-0-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>粄條、粄圓、米篩目全吃得到 桃園市營養午餐客家米食入菜</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-0-1.webp&q=75"></div><p align="center"><em>粄條、粄圓、米篩目全吃得到 桃園市營養午餐客家米食入菜</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-14-1-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>《野蓮鳥歸來吔》畫下美濃野蓮田共好 水雉從「害鳥」變生態明星</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-1-1.webp&q=75"></div><p align="center"><em>《野蓮鳥歸來吔》畫下美濃野蓮田共好 水雉從「害鳥」變生態明星</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797319174.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新竹縣經國大橋交通改善工程14日舉辦開工動土典禮，圖為完工模擬圖。內政部國土管理署提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797319174.webp&q=75"></div><p align="center"><em>新竹縣經國大橋交通改善工程14日舉辦開工動土典禮，圖為完工模擬圖。內政部國土管理署提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-14.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新竹縣經國大橋交通改善工程14日舉辦開工動土儀式。內政部國土管理署提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-14.webp&q=75"></div><p align="center"><em>新竹縣經國大橋交通改善工程14日舉辦開工動土儀式。內政部國土管理署提供</em></p>
 
 內政部國土管理署14日舉辦新竹縣經國大橋交通改善工程開工典禮，新竹縣長楊文科表示，此工程為縣府十大交通建設計畫之一，2021年完成可行性評估報告後，經內政部納入「111-116年生活圈道路交通系統建設計畫」補助12億6296萬，他感謝內政部國土署及中央、地方民意代表支持，讓工程順利推動，盼工程如期如質完成，早日改善交通壅塞問題，實踐地方交通建設承諾。
 
 國土署北區分署表示，改善工程總長度約1090公尺，規劃增設南北向匝道、汽車道、慢車道、人行與自行車共用道，提升經國大橋整體道路容量，讓南下車流可有效分散至台68線南寮方向；北上可讓往新竹高鐵及竹北方向的通行更順暢，提升竹北、新竹及竹科周邊道路的便利性與安全性。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797319179.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>經國大橋至竹北車流尖峰期常造成交通擁塞。新竹縣政府提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797319179.webp&q=75"></div><p align="center"><em>經國大橋至竹北車流尖峰期常造成交通擁塞。新竹縣政府提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797319185.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>經國大橋交通改善動線模擬圖。新竹縣政府提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797319185.webp&q=75"></div><p align="center"><em>經國大橋交通改善動線模擬圖。新竹縣政府提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797319182.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>興隆路交通動線模擬圖。新竹縣政府提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797319182.webp&q=75"></div><p align="center"><em>興隆路交通動線模擬圖。新竹縣政府提供</em></p>
 
 內政部政務次長董建宏表示，新竹縣市是國家重要科技產業重鎮，科技人才往返頻繁，經國大橋長期承受龐大交通流量，形成交通瓶頸；國土署攜手地方經多年規劃提出拓寬工程計畫，並在賴清德總統支持下，加速計畫核定及動工；感謝新竹縣長楊文科、新竹市長高虹安團隊共同協調合作，未來將持續與地方政府攜手，加速改善竹北與新竹市間交通瓶頸，提升區域交通便利性。
 
@@ -1358,23 +1358,23 @@ X – World Health Organization (WHO) 衛福部疾病管制署 – 網傳「感�
 
 *2026-12-02 13:39｜洪藝晅*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-02-582918238-1272849958194158-2294045176482830785-n.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-582918238-1272849958194158-2294045176482830785-n.webp&q=75"></div>
 
 【生活中心／綜合報導】跑向第九年的「2026新竹城市馬拉松」將在12月6日（週日）登場，今年以「RUN LIKE WIND」為主題，呼應新竹「風城」特色，賽事消息一出獲熱烈矚目，各組報名皆提前額滿，將有全國1萬3969位跑者齊聚新竹市，用雙腳感受風城活力。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-02-image-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新竹城市馬拉松起跑儀式合影。新竹市政府提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-image-1.webp&q=75"></div><p align="center"><em>新竹城市馬拉松起跑儀式合影。新竹市政府提供</em></p>
 
 今年賽事在紀念設計上融入在地文化，「完賽獎牌」以即將滿100歲生日的新竹州廳為設計主題，將城市歷史建築與跑者完賽榮耀結合，讓每一面獎牌都成為獨具意義的新竹城市紀念。此外，新竹都城隍廟也熱情支持，特別贊助全馬組跑者專屬完賽紀念「城隍爺紀念幣」，將地方信仰文化融入賽事，新竹郵局亦推出紀念郵票加購活動，讓跑者在完成42公里挑戰後，也能收藏具有新竹特色的紀念好禮。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-02-image-3.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>完賽獎牌以即將滿100歲生日的新竹州廳為設計主題，將城市歷史建築與跑者完賽榮耀結合。新竹市政府提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-image-3.webp&q=75"></div><p align="center"><em>完賽獎牌以即將滿100歲生日的新竹州廳為設計主題，將城市歷史建築與跑者完賽榮耀結合。新竹市政府提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-02-image-4.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新竹城市馬拉松公開豐富的賽事紀念品。新竹市政府提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-image-4.webp&q=75"></div><p align="center"><em>新竹城市馬拉松公開豐富的賽事紀念品。新竹市政府提供</em></p>
 
 為了讓更多民眾認識新竹城市馬拉松，今年邀請活動宣傳大使「吉雷米」加入賽事推廣行列，來自法國的他，在台灣參賽已逾300場，並曾兩度完成跑步環島，第二次更揹負25公斤的三太子環島，完成結合本土文化與運動的壯舉。
 
 吉雷米表示，很榮幸能擔任2026新竹城市馬拉松賽事代言人，還挑戰以客語拍攝宣傳影片，他說：「跑步不只是跑步，更是一種認識城市的方式。」他透露，將會參加半程組賽事，和跑者一同用雙腳感受新竹歷史、風景還有人情味。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-02-image.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>「吉雷米」擔任2026新竹城市馬拉松賽事代言人，並挑戰以客語拍攝宣傳影片。新竹市政府提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-image.webp&q=75"></div><p align="center"><em>「吉雷米」擔任2026新竹城市馬拉松賽事代言人，並挑戰以客語拍攝宣傳影片。新竹市政府提供</em></p>
 
 除了賽事體驗，環保理念也融入到活動中，「一杯到底」環保行動鼓勵跑者於賽道補給站使用環保杯補水，減少一次性杯具使用，讓跑者在享受路跑樂趣的同時，也能為環境永續盡一份心力，活動期間，跑者只要於完賽後在會場拍照並上傳，即可參加抽獎，有機會獲得限量「運筆背包」，共抽出20名。
 
@@ -1538,7 +1538,7 @@ Gwendal Poullennec指出，今年新增新北市、新竹縣及新竹市進入�
 
 *2026-12-07 17:15｜簡琬真*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-218.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-218.webp&q=75"></div>
 
 【客庄中心／綜合報導】新竹縣孩子的放電新樂園！竹北市公所將占地約6600平方公尺的西區蓮花公園，改造成竹北首座森林特色公園，保留原有健康喬木，結合地形設置各式遊具，其中樹屋溜滑梯高約2層樓、長18公尺，為新竹縣最長滑梯。
 
@@ -1548,7 +1548,7 @@ Gwendal Poullennec指出，今年新增新北市、新竹縣及新竹市進入�
 
 遊戲區周邊設有攀爬網、觀景平台及休憩躺椅，入口廣場以開闊的緩坡草皮引導動線，另規劃松樹步道區，打造適合全齡市民使用的休憩空間。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-fb-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>改造後的蓮花公園保留原有健康喬木，結合地形設置各式遊具。翻攝鄭朝方FB</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-fb-1.webp&q=75"></div><p align="center"><em>改造後的蓮花公園保留原有健康喬木，結合地形設置各式遊具。翻攝鄭朝方FB</em></p>
 
 竹北市公所說明，原有的蓮花公園因設施老舊、年久失修，加上樹木過於茂密導致光線不足，成為蚊蟲孳生熱區；部分步道因長年潮濕而長出青苔，增加民眾行走時滑倒的風險，讓許多市民望之卻步，因此編列2000萬元疏理蓮花公園，成為孩子的放電樂園。
 
@@ -2312,45 +2312,45 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 *2026-02-17 13:00｜蔡依璇*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/02/2026-02-12-20262-3.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F02%2F2026-02-12-20262-3.webp&q=75"></div>
 
 【蔡依璇、洪藝晅／高雄報導】在高雄美濃一片片綠油油的田野中，藏身著一處與世隔絕的甜點秘境，Google評論4.6顆星，網友留言寫道「沒想到隱藏在鄉下小巷的甜點店生意如此火爆」、「假日下午要做好久候的心理準備」、「每次來美濃必訪的店家」等。
 
 這間位於美濃花海旁的「濃甜Original dessert」甜點店，沒有醒目的招牌或路標，挑高的紅磚菸樓就是與眾不同的標誌，不只店家外的庭院綠意環繞，室內的大片落地窗也能飽覽農田與藍天，天氣好的時候，可以看到夕陽從遠山另一頭慢慢落下，把整間店染成橘黃色。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-26-gma36-1061.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>大片落地窗映入綠意田野，是客人最愛的店家招牌風景。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-26-gma36-1061.webp&q=75"></div><p align="center"><em>大片落地窗映入綠意田野，是客人最愛的店家招牌風景。洪藝晅攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-26-gma36-1063.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>林明靜做的甜點簡約質樸，外觀沒有華麗的擠花與裝飾。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-26-gma36-1063.webp&q=75"></div><p align="center"><em>林明靜做的甜點簡約質樸，外觀沒有華麗的擠花與裝飾。洪藝晅攝</em></p>
 
 談起店裡的人氣品項，今年29歲的老闆林明靜毫不猶豫地回答「檸檬塔」，不僅回購率最高，也是他心中的第一名。他特別選用來自高雄杉林的綠檸檬，餡料還會刨入少許檸檬皮，「酸度一定要夠才好吃。」
 
 此外有別於坊間常見的厚實塔皮，他做得更薄、更脆，曾有客人說「這個要用手拿著一口咬才過癮，千萬不要用刀叉。」有時一個上午檸檬塔就銷售一空，為了不讓遠道而來的客人失望，林明靜也常視現場狀況加做，想吃建議提前一天預訂。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-26-gma36-1060.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>甜點櫃裡整齊陳列著各式蛋糕，每一款都讓人垂涎欲滴。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-26-gma36-1060.webp&q=75"></div><p align="center"><em>甜點櫃裡整齊陳列著各式蛋糕，每一款都讓人垂涎欲滴。洪藝晅攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-26-gma36-1056.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>藏身在美濃田野裡的甜點店，庭院綠意環繞。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-26-gma36-1056.webp&q=75"></div><p align="center"><em>藏身在美濃田野裡的甜點店，庭院綠意環繞。洪藝晅攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-26-gma36-1071.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>店狗「黑妞」很乖有禮貌，作為狗派的老闆也很歡迎寵物光臨。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-26-gma36-1071.webp&q=75"></div><p align="center"><em>店狗「黑妞」很乖有禮貌，作為狗派的老闆也很歡迎寵物光臨。洪藝晅攝</em></p>
 
 記者當天還品嘗了店家冬季限定的「伯爵草莓戚風蛋糕」，蓬鬆的蛋糕體空氣感十足，夾雜淡淡伯爵茶香，令人驚喜的是蛋糕內放入滿滿的大湖草莓，每一口都吃得到，草莓控保證滿足；「伯爵奶茶千層蛋糕」的口感則完全不同，比較紮實綿密，恰到好處的奶油夾層與厚薄適中的餅皮交錯堆疊，就像在吃「固體版奶茶」；另外小朋友們最愛的「烤布蕾」甜味醇厚，苦味不明顯，表層的焦糖酥脆而不刮嘴。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-26-gma36-1062.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>看似低調的草莓戚風蛋糕，草莓份量十足。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-26-gma36-1062.webp&q=75"></div><p align="center"><em>看似低調的草莓戚風蛋糕，草莓份量十足。洪藝晅攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-26-gma36-1066.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>烤布蕾甜味醇厚，是受小朋友歡迎的人氣品項。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-26-gma36-1066.webp&q=75"></div><p align="center"><em>烤布蕾甜味醇厚，是受小朋友歡迎的人氣品項。洪藝晅攝</em></p>
 
 整體而言，林明靜做的甜點風格耐吃舒服，外觀沒有華麗的擠花與裝飾，他說研發靈感多半從「自己真正喜歡吃的味道」出發，希望把食材最原始的風味與樣貌呈現出來，也呼應英文店名 「Original dessert」 傳達的純粹理念；至於中文店名「濃甜」除了象徵「美濃的甜點」，也藏著「農田」的諧音巧思。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-26-gma36-1059.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>店裡的氛圍也帶著老闆林明靜從容沉靜的特質。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-26-gma36-1059.webp&q=75"></div><p align="center"><em>店裡的氛圍也帶著老闆林明靜從容沉靜的特質。洪藝晅攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-26-gma36-1070.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>天氣好的時候，店家外可欣賞從遠山落下的夕陽。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-26-gma36-1070.webp&q=75"></div><p align="center"><em>天氣好的時候，店家外可欣賞從遠山落下的夕陽。洪藝晅攝</em></p>
 
 畢業於高雄餐旅大學中餐系的林明靜，大學時在日本料理店打工，「在那裡搬重物搬到流鼻血，身體負荷很大。」於是愛吃蛋糕的他決定投入一直嚮往的甜點夢，開始自己研究、練習製作。
 
 23歲時他與弟弟透過高雄市「客家文創人才留美培力計畫」的選拔，返鄉創立了「濃甜」。創立頭兩年落腳於美濃永安老街，隨著人氣增加，他們決定將店面遷至父母開設的「林家民宿」旁，才有了現在這間網友們口中「田中央的甜點店」。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-26-gma36-1068.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>店內空間寬敞挑高，裝潢簡樸溫馨。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-26-gma36-1068.webp&q=75"></div><p align="center"><em>店內空間寬敞挑高，裝潢簡樸溫馨。洪藝晅攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-26-gma36-1069.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>老闆與弟弟投入滿滿熱忱經營甜點店。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-26-gma36-1069.webp&q=75"></div><p align="center"><em>老闆與弟弟投入滿滿熱忱經營甜點店。洪藝晅攝</em></p>
 
 「沒想到搬到這裡的生意比老街時期更好。」林明靜坦言，他曾擔心太偏僻沒人潮、不好停車等問題，結果新店開幕後，除了延續老客人，更吸引越來越多新面孔的觀光客，他認為，「現代人習慣上網搜尋店家，看到環境漂亮就會想來，經營社群也很重要。」如今每當美濃進入白玉蘿蔔、番茄和花海的旅遊旺季，店家便常座無虛席，過年還要多請3到4個工讀生幫忙。
 
@@ -3160,27 +3160,27 @@ ngaiˇ tonˇ nˇ xiongˋ oi kon
 
 *2026-12-21 17:51｜洪藝晅*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-2-2.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-2-2.webp&q=75"></div>
 
 【要聞中心／綜合報導】明德外役監逃犯林信吾2022年殺害2警案件，台南地院一審宣判2個死刑，日前二審卻改判為無期徒刑，殉職員警家屬痛批是對犯罪變相縱容，怒斥「在台灣所謂的無期徒刑，其實就是有期徒刑」。警政署長張榮興今天（21日）和家屬會面並傾聽訴求，承諾將全力協助爭取司法救濟和上訴。
 
 台南高分檢也在稍早正式提起第三審上訴，強調即使尚未收到判決書，不過教化可能性無科學依據，且原判決背離大眾法感，強調「公理不容打折，正義終將實現；執法尊嚴豈可挑釁，司法天秤必須扶正」，表達堅持林信吾應判處死刑的決心。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-229cc44282d7faf99e8438daa1de7f72m.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>明德外役監逃犯林信吾2022年8月殺警奪槍，2名警員殉職，一審判死。台南高分院18日改判無期徒刑，殉職警員家屬（右）痛批這不是寬容，是對犯罪的變相縱容。中央社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-229cc44282d7faf99e8438daa1de7f72m.webp&q=75"></div><p align="center"><em>明德外役監逃犯林信吾2022年8月殺警奪槍，2名警員殉職，一審判死。台南高分院18日改判無期徒刑，殉職警員家屬（右）痛批這不是寬容，是對犯罪的變相縱容。中央社</em></p>
 
 2022年8月逃犯林信吾殺害兩警員凃明誠、曹瑞傑，台南地方法院2023年11月判處死刑，全案上訴二審。台灣高等法院台南分院以被告罹患精神障礙，且並非全無更生改善及再社會化可能性，18日改判無期徒刑，引發社會各界爭議。
 
 警政署長張榮興表示，對於本案二審判決結果，他和殉職員警家屬及廣大警察人員一樣，深感遺憾、痛心，更是完全無法接受，2名殉職員警為守護社會治安而犧牲寶貴生命，家屬4年多來承受的傷痛，令人萬分不捨。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/08/20220823000804.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>凌晨4:36，警政署長黃明昭率大批警力，於和欣客運新竹站斜對面逮捕台南殺警案兇嫌林信吾。警方提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F08%2F20220823000804.jpeg&q=75"></div><p align="center"><em>凌晨4:36，警政署長黃明昭率大批警力，於和欣客運新竹站斜對面逮捕台南殺警案兇嫌林信吾。警方提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-c23a6675edadd3e5e95a1228bab64057m.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>明德外役監逃犯林信吾2022年8月殺警奪槍，2名警員殉職，台南高分院日前改判無期徒刑引發各界疑慮。國民黨立法院黨團21日邀殉職員警凃明誠的大姐（左）與二姐（右）出席記者會，談司法過程的心路歷程，二姐不禁落淚。中央社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-c23a6675edadd3e5e95a1228bab64057m.webp&q=75"></div><p align="center"><em>明德外役監逃犯林信吾2022年8月殺警奪槍，2名警員殉職，台南高分院日前改判無期徒刑引發各界疑慮。國民黨立法院黨團21日邀殉職員警凃明誠的大姐（左）與二姐（右）出席記者會，談司法過程的心路歷程，二姐不禁落淚。中央社</em></p>
 
 張榮興認為，對於暴力襲警、危害員警生命安全的重大犯罪行為，警政署絕不容忍、絕不姑息，依法嚴懲殺警犯行的立場始終堅定，絕不退讓。強調警政署將全力支持檢察機關依法提起上訴，積極協助家屬相關法律諮詢、訴訟程序及權益保障事宜，所需訴訟費用均由警政署全額支應，並持續提供必要的行政支援與關懷照護。
 
 他說，未來無論司法程序如何發展，警政署都會與家屬站在一起，陪伴家屬走過後續訴訟歷程，絕不讓家屬孤單面對，並竭盡所能為殉職員警及家屬爭取應有的正義。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-97e7f9901155f189769576517de65d1fm.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>明德外役監逃犯林信吾殺警案，二審改判無期徒刑，引發各界爭議。警政署長張榮興（中）21日會晤家屬（左、右），承諾全力協助上訴。警政署提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-97e7f9901155f189769576517de65d1fm.webp&q=75"></div><p align="center"><em>明德外役監逃犯林信吾殺警案，二審改判無期徒刑，引發各界爭議。警政署長張榮興（中）21日會晤家屬（左、右），承諾全力協助上訴。警政署提供</em></p>
 
 為進一步強化員警執勤安全，警政署指出，已規劃於2027、2028年推動「精進員警執勤安全方案3.0」，爭取投入約新台幣12億4523萬元經費，充實防暴鋼叉、防護型噴霧器、止血帶、警棍、警銬及微型攝影機等6項應勤裝備。
 
@@ -3196,13 +3196,13 @@ ngaiˇ tonˇ nˇ xiongˋ oi kon
 
 *2026-12-21 17:32｜更新：2026-12-22 10:35｜簡琬真*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-1126-1.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-1126-1.webp&q=75"></div>
 
 【生活中心／綜合報導】行政院力拚春節前普發現金1萬元，當心紅包錢還沒領到，詐騙先來攪局！財政部示警，普發1萬的官方網站尚未公布，也還沒開始發放，已有詐騙集團已蠢蠢欲動設下陷阱，提醒民眾提高警覺，政府不會發簡訊或電子郵件通知領錢及登錄，也不會用電話通知到ATM或網銀操作轉帳。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-18-twqr-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客家幣導入TWQR數位支付 串聯客語生活與地方經濟</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-18-twqr-1.webp&q=75"></div><p align="center"><em>客家幣導入TWQR數位支付 串聯客語生活與地方經濟</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-2026-1-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客傳會年會首度南下六堆舉辦 宋廷棟：公共媒體需要公民參與</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-2026-1-1.webp&q=75"></div><p align="center"><em>客傳會年會首度南下六堆舉辦 宋廷棟：公共媒體需要公民參與</em></p>
 
 立法院上週表決通過普發現金預算提前動支案，同意將明年度中央政府總預算編列的2357億1727萬元先行撥用，代表全民普發1萬元的經費可提前動支。行政院說明，財政部已依相關程序積極進行準備作業，並加速行政效率，讓民眾能在農曆年前領取1萬元。
 
@@ -3272,13 +3272,13 @@ ngaiˇ tonˇ nˇ xiongˋ oi kon
 
 *2026-12-11 18:47｜更新：2026-12-28 17:06｜莊勝鴻*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-file-1796984924.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796984924.webp&q=75"></div>
 
 【莊勝鴻／屏東報導】總統府資政、中央研究院社會學研究所特聘研究員蕭新煌今天發表專題演講時指出，許多人憂心客語消失、客家就會消失，但他經過30年的研究，發現雖然客語逐年流失，但客家認同卻逐年上升，主因就是客委會的客家政策促成、誘發並持續了客家認同；蕭新煌表示，客家文學大老鍾肇政生前說「客家話沒了，客家人就沒了」，他認為要做一些修正：「客語慢慢消失了，但客家還是存在。」
 
 屏東科技大學今天舉辦「放勢創新、共下行前，2026：客家研究的跨域與新視野」，曾獲客家貢獻獎的學者蕭新煌以〈從我的30年客家研究三部曲談起〉發表專題演講，蕭新煌透過台灣與東南亞、中國的比較，剖析公部門政策對客家認同的影響。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-len00590.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>曾獲客家貢獻獎的學者蕭新煌以〈從我的30年客家研究三部曲談起〉發表專題演講，分析台灣客家發展的獨特性。莊勝鴻攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-len00590.webp&q=75"></div><p align="center"><em>曾獲客家貢獻獎的學者蕭新煌以〈從我的30年客家研究三部曲談起〉發表專題演講，分析台灣客家發展的獨特性。莊勝鴻攝</em></p>
 
 蕭新煌指出，東南亞的客家文化傳承主要靠家庭與會館，中國原鄉則是把客家人當作少數地方族群的一支，並沒有客家政策，「但是台灣早就把客家人當作國家族群的一支。」蕭新煌說：這一切的源頭來自1988年的客家運動，「沒有客家運動，不會有客委會；沒有客委會，也就沒有三大學院，也沒有三個研究所，也沒有電視台、電台，也沒有《客家基本法》。」他認為正是這些制度的支撐，讓台灣的客家集體經驗發展出與其他國家截然不同的客家文化。
 
@@ -3286,13 +3286,13 @@ ngaiˇ tonˇ nˇ xiongˋ oi kon
 
 根據客委會自2004年起歷年的「客家人口及語言基礎調查」，住在客庄、家中仍講客語的民眾，客家認同度一直最高；但蕭新煌說，最奇妙的是「不住在客庄也不講客家話的、不講客語的客家人，他的客家認同也逐年上升。」他對此現象回顧過往的研究，發現政府的客家政策影響很大。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-len00613.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>蕭新煌表示，20年前他對政府舉辦客家慶典的作法並不重視，也無法評估對客家復振是否有幫助。莊勝鴻攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-len00613.webp&q=75"></div><p align="center"><em>蕭新煌表示，20年前他對政府舉辦客家慶典的作法並不重視，也無法評估對客家復振是否有幫助。莊勝鴻攝</em></p>
 
 蕭新煌表示，2008年他與其他學者評估客家運動20年成效時，對於台北、新北等地舉辦的義民節等節慶，並沒有意識到這類的慶典活動對客家有什麼影響；但再經過了10年、也就是30年的長期觀察，他的看法有了轉變，他說：「20年前我不太重視這個慶典，但現在我非常重視這個慶典。」他說，由政府主辦或支持地方舉辦的活動，能夠「讓慶典來提醒我們是客家人」，在語言慢慢消失時，認同還能繼續成長，「就是靠這些公共政策」，且「這一點，東南亞沒有，全世界沒有，台灣只有。」
 
 蕭新煌指出，語言消失了，但客家認同增加了，正是外在的客家政策促成，他將這種語言減少、認同卻持續成長的現象，稱為「新族群性」。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-len00587-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>來自全台各地的客家學者專心聆聽蕭新煌的研究心得。莊勝鴻攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-len00587-1.webp&q=75"></div><p align="center"><em>來自全台各地的客家學者專心聆聽蕭新煌的研究心得。莊勝鴻攝</em></p>
 
 談到當代客家，蕭新煌在專題演講後受訪時補充說明，現在談「係客家人」、「𠊎係客家人」，不能只限於會不會講客家話、是不是住在客家庄。他指出，許多不講客語、不把客語當作主要家庭用語，或是不住在客家庄的都會人，客家認同依然持續提升，這是歷年來客委會努力的成果，應該被重視與肯定。
 
@@ -3300,7 +3300,7 @@ ngaiˇ tonˇ nˇ xiongˋ oi kon
 
 蕭新煌也特別提到客家文學大老鍾肇政生前的名言「客家話沒了，客家人就沒了」，他表示現在必須做一些修正：「客語慢慢消失了，但是客家還是存在。」他強調，客語推廣與復振要繼續做，但不要用排除法，只要認同是客家人，都應該用更寬容、包容的態度去吸收和接納。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-len00690.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>蕭新煌指出，鍾肇政生前的名言「客家話沒了，客家人就沒了」，必須做一些修正：「客語慢慢消失了，但是客家還是存在。」莊勝鴻攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-len00690.webp&q=75"></div><p align="center"><em>蕭新煌指出，鍾肇政生前的名言「客家話沒了，客家人就沒了」，必須做一些修正：「客語慢慢消失了，但是客家還是存在。」莊勝鴻攝</em></p>
 
 對於不會客語卻從事客家歌曲、影視創作者，客家界的看法有些分歧，蕭新煌認為這反而應該鼓勵，他說，也許透過音樂創作，反而會讓一些不太會講客語的人慢慢學會，客家電台、講客廣播電臺的努力也絕對不會白費。
 

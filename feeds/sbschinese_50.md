@@ -38,7 +38,7 @@ Updated 4 hrs ago, 4:32 pm
 
 Published 2 January 2027 11:21 am
 
-Updated 8 hrs ago, 12:05 pm
+Updated 9 hrs ago, 12:05 pm
 
 連鎖藥房巨頭 Chemist Warehouse 遭受網絡攻擊，超過 4,000 名顧客個人資料外洩，公司因此關閉官方網站。事件是近期針對澳洲主要品牌及政府機構的一連串網絡攻擊中，最新一宗。
 

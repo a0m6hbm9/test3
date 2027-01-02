@@ -1,3 +1,15 @@
+### Flights, oil exports disrupted as threats spread
+
+*2027-01-02 17:42*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883780_1_20270102171421.jpg&q=75"></div>
+
+Smoke rises over Erbil after its airport came under attack in Iraq. Photo: Reuters
+
+Flight disruptions spread across the Middle East on Saturday as Iraq closed its airspace for 24 hours, Saudi Airlines cancelled some Gulf flights, and Dubai reported delays and cancellations following the latest US-Israeli attacks on Iran. Dubai International Airport, one of the world's busiest for international travel, said early on Saturday that some flights had been delayed or cancelled following the temporary partial closure of the United Arab Emirates' airspace "amid evolving regional developments". The airport also said the partial closure of airspace had affected some flights at UAE's Al Maktoum International Airport and urged travellers to check their flight status with their airlines. The UAE's General Civil Aviation Authority said it had activated operational response plans and was coordinating with airlines and airport operators to ensure air traffic safety. Precautionary measures included flight delays, postponements and rerouting, it said, urging passengers to confirm their flight status before heading to airports. Iraq's Civil Aviation Authority announced a 24-hour closure of its airspace to all flights, while Saudi Airlines cancelled flights to Kuwait, Abu Dhabi, Dubai, Doha and Bahrain until Sunday morning. UAE airline Emirates said it had resumed check-ins for outbound flights from Dubai airports after an earlier suspension, while flydubai said some of its flights were affected and Qatar Airways said it was closely monitoring the situation in the region. British Airways said it is cancelling flights on Saturday to and from Tel Aviv, Amman, Dubai and Doha. Gulf carriers, among the world's largest airlines, had been gradually restoring operations after the start of the US-Iran war in February 2026 disrupted global travel. Things are also starting to get bumpier on the marine front, with Oman's Sohar port telling ships to move to international waters and QatarEnergy saying it had suspended port operations and instructed all vessels, including oil and gas carriers, to immediately leave its Ras Laffan and Mesaieed Industrial City ports. The moves by Oman and Qatar came after the Iran Revolutionary Guards Corp said oil tankers were prohibited from docking at oil terminals in the Gulf and the Gulf of Oman from 5pm Tehran time, warning that any terminal defying the order would be considered a legitimate target, Iranian state TV reported. The US military also told shipping companies on Saturday that it had suspended security support for vessels seeking to cross the Strait of Hormuz, people involved in oil and gas shipments through Hormuz have been cited as saying. The US military advised against transit through the strait, saying it could not guarantee the safety of vessels or crews. (Reuters)
+
+
+---
 ### Subsidised drugs' list hits 151 of 400 targeted
 
 *2027-01-02 16:45*
@@ -595,15 +607,3 @@ Ten tertiary institutions in Hong Kong have submitted proposals for campus sites
 The five suspected illegal construction workers appeared at Kwun Tong Magistrates' Courts. Photo: RTHK
 
 Five suspected illegal construction workers - whose status came to light following a fatal industrial accident in Sha Tin earlier this week - will be remanded in custody until February. The suspects, all two-way permit holders from Fujian, allegedly took part in unauthorised slope works at Fu Yung Pei Village on Fei Ngo Shan Road. A 50-year-old man, believed to be their colleague, died after mud and rocks collapsed on him at the site on Monday afternoon. The five men, aged between 47 and 56, were arrested on suspicion of breaching conditions of stay. They appeared at Kwun Tong Magistrates' Courts on Thursday and were not required to enter a plea. Prosecutors alleged that the defendants had come to Hong Kong to work rather than sightsee, in breach of their conditions of stay, and applied for an eight-week adjournment pending further police investigation. The Acting Principal Magistrate adjourned the case for mention until February 12 and refused bail for all five defendants. The magistrate cited their lack of local ties and ordered their remand in custody. Police have so far arrested 17 people in connection with the unauthorised slope works, including the 49-year-old director of the company in charge of the site.
-
-
----
-### Three HK tourists die, one injured, in Japan accident
-
-*2026-12-31 14:45*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883519_1_20261231142751.jpg&q=75"></div>
-
-The accident happened amid snowy conditions in Niigata. File photo: AFP
-
-Four tourists from Hong Kong were involved in a traffic accident in the city of Niigata, central Japan, at around 9pm local time on Wednesday, leaving three dead and one hospitalised with serious injuries, according to the Chinese consulate-general in Niigata. Japanese police notified the consulate-general of the accident at around 8am on Thursday. The Chinese consul-general in Niigata, Cui Weilei, went to the city hospital where the injured tourist was being treated, urged the hospital to make every effort to treat the patient, and helped contact relatives and friends to make necessary arrangements. Cui also urged Japanese police to conduct their investigation in an objective and fair manner and determine responsibility for the accident in accordance with the law. The consulate-general said it will closely follow developments in the case, firmly safeguard the legitimate rights and interests of Chinese citizens, and provide necessary consular assistance to family members traveling to Japan to deal with the aftermath of the accident. (Xinhua)

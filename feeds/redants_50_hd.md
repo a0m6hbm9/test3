@@ -2816,7 +2816,7 @@ AI潜能无限，却须驾驭得当。（商业时报）
 
 投票结果显示，高达77%表示不会，其中35%坦言对盲盒无感。看来，大多数蚁粉都属于理智消费派。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F705d9261f023f43a7b0ba3142554cf4b087915e1fcd3ed90a107b2fb4a2083a7&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/705d9261f023f43a7b0ba3142554cf4b087915e1fcd3ed90a107b2fb4a2083a7?w=1200&ssl=1&quality=75"></div>
 
 不过，先别急着下定论。其实，盲盒的套路早在几十年前就悄悄出现在新加坡人的生活里了，相信蚁粉或多或少都经历过。
 
@@ -2828,7 +2828,7 @@ Tikam tikam在马来语里意为“随机抽取”。只要掏出几分钱或一
 
 抽到“大奖”的孩子立刻成了全场焦点，走路都像带着风；抽到“谢谢惠顾”的，只能默默安慰自己：下次一定会更好运。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fcd7445cf1e4b7896fb1a94b8521778941a5aab50664930a21e7ce5e900a3ed83&q=75"></div><p align="center"><em>这些tikam tikam比红蚂蚁还要老～</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/cd7445cf1e4b7896fb1a94b8521778941a5aab50664930a21e7ce5e900a3ed83?w=1200&ssl=1&quality=75"></div><p align="center"><em>这些tikam tikam比红蚂蚁还要老～</em></p>
 
 这些tikam tikam比红蚂蚁还要老～（取自Heritage SG Memories 脸书群组）
 
@@ -3434,7 +3434,7 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 除了有“警局”，诈骗园区内也有“银行”，泰国新闻台的画面显示，园区里设有冒充越南东方商业股份银行（OCB）的一处隔间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F8997fd50f8e034c0793fc9dd6a927356a3fae3f3eeed13f87b57df12577e5a83&q=75"></div><p align="center"><em>山寨版越南银行。</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/8997fd50f8e034c0793fc9dd6a927356a3fae3f3eeed13f87b57df12577e5a83?w=1200&ssl=1&quality=75"></div><p align="center"><em>山寨版越南银行。</em></p>
 
 山寨版越南银行。（视频截图）
 

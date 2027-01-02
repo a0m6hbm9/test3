@@ -272,6 +272,8 @@ Unifor工會主席拉娜·佩恩（Lana Payne）周四發表的聲明稱，特�
 
 在跨省抓捕譚秦東事件之后，該公司照常經營。根據鳳凰網報道，2024年，該公司的總資產為7.46億元。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Flai-ching-de-70319.jpg&q=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
+
 
 ---
 ### 冰球女將普蘭、前駐美大使麥肯納以及人權領袖科特勒獲頒加拿大勛章最高榮譽
@@ -2932,6 +2934,8 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 照片：La Presse canadienne / Adrian Wyld
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Flai-ching-de-70319.jpg&q=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
+
 
 ---
 ### 【報道】四位麥吉爾大學生的獲獎發明：讓失聲病人重新發聲
@@ -3147,6 +3151,8 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 夏明形容，華裔在多數時候埋頭做自己的事情，吃苦耐勞，但除了唐人街和自己的活動范圍，其他就覺得和他無關了，有一種局外人的感覺。
 
 他認為，這次事件中很多華人參與進來是一間好事，說明梁杰財的命運引起了大家的共鳴，希望能夠繼續和其他族裔聯手，共同面對和解決社區的困難。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Flai-ching-de-70319.jpg&q=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
 
 
 ---

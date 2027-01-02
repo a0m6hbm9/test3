@@ -3730,7 +3730,7 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 *2026-01-28 10:36｜陈慧婷*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F3b61c064a93fb065f896fe813413722bb2327aac8b7f578ded871690ceaf593b&q=75"></div><p align="center"><em>数据显示，90%毕业生去年毕业后或完成全职国民服役后半年内找到工作，比2024年的90.4%略减。2023年的比率为95.8%。</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/3b61c064a93fb065f896fe813413722bb2327aac8b7f578ded871690ceaf593b?w=800&ssl=1&quality=75"></div><p align="center"><em>数据显示，90%毕业生去年毕业后或完成全职国民服役后半年内找到工作，比2024年的90.4%略减。2023年的比率为95.8%。</em></p>
 
 数据显示，90%毕业生去年毕业后或完成全职国民服役后半年内找到工作，比2024年的90.4%略减。2023年的比率为95.8%。 （联合早报）
 
@@ -3740,7 +3740,7 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 去年起薪第二高的是卫生科学系，月薪中位数为3011元；其次为信息与数码科技系、建筑系，以及工程系，皆为3000元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fcfbc08df467d4584ec622f9bdfced72b75e6c79a8bd6e6c7bb74dbe22d4ab128&q=75"></div><p align="center"><em>2025年理工学院毕业生就业调查显示，多数科系毕业生起薪都有所增加。</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/cfbc08df467d4584ec622f9bdfced72b75e6c79a8bd6e6c7bb74dbe22d4ab128?w=800&ssl=1&quality=75"></div><p align="center"><em>2025年理工学院毕业生就业调查显示，多数科系毕业生起薪都有所增加。</em></p>
 
 2025年理工学院毕业生就业调查显示，多数科系毕业生起薪都有所增加。 （联合早报）
 
@@ -3762,7 +3762,7 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 人工智能云端服务供应商CoreWeave的首席执行官因特拉托同样提到，在AI热潮下，实体建设的属性将提高对水管工、电工和木工的需求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fab09fc7c2e74e08d00353b0b08b154026c784fc502270c07078944de24472f3a&q=75"></div><p align="center"><em>黄仁勋等AI相关企业家认为，掌握熟练技能的水电工将是未来颇有“钱途”的工作。</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/ab09fc7c2e74e08d00353b0b08b154026c784fc502270c07078944de24472f3a?w=800&ssl=1&quality=75"></div><p align="center"><em>黄仁勋等AI相关企业家认为，掌握熟练技能的水电工将是未来颇有“钱途”的工作。</em></p>
 
 黄仁勋等AI相关企业家认为，掌握熟练技能的水电工将是未来颇有“钱途”的工作。（联合早报）
 

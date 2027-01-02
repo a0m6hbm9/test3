@@ -4,7 +4,7 @@
 
 LiveInternet counter /LiveInternet
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/03/02/1070012345_0:867:3072:1379_1920x0_80_0_0_afb0b6d88550864fde1124ee1d5d696c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>- 俄罗斯卫星通讯社, 1920</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F02%2F1070012345_0%3A867%3A3072%3A1379_1920x0_80_0_0_15bedbf29dca629fa90cedc616bfeb6b.jpg&q=75"></div><p align="center"><em>- 俄罗斯卫星通讯社, 1920</em></p>
 
 2月28日，美国和以色列对伊朗发动大规模袭击，伊朗最高领袖哈梅内伊遭袭身亡。随后，伊朗对中东地区的美军基地和以色列目标发起还击。
 
@@ -16,7 +16,7 @@ LiveInternet counter /LiveInternet
 
 © 照片 : U.S. Navy / Petty Officer 1st Class William Collins III
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/08/12/1072822980_0:103:2305:1399_1920x0_80_0_0_0e61780779cb3f4b9da605bc62a1ea32.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>美国中央司令部：美国使用“战斧”导弹打击伊朗 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/08/12/1072822980_0:103:2305:1399_1920x0_80_0_0_62550871305b52f025cea7e81f7f37fc.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国中央司令部：美国使用“战斧”导弹打击伊朗 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
 
 美国武装部队中央司令部（CENTCOM）通报称，美国使用“战斧”巡航导弹对伊朗实施打击。
 
@@ -48,23 +48,31 @@ GBU-43/B大型空爆炸弹是美国武器库中最大的非核炸弹。有分析
 
 
 ---
-### 美国民主党人宣布1月3日要求弹劾特朗普
+### 特朗普发布标有159处爆炸和遇袭地点的伊朗地图
 
-*2027-01-02 10:54｜俄罗斯卫星通讯社*
+*2027-01-02 17:59｜俄罗斯卫星通讯社*
 
-俄罗斯卫星通讯社华盛顿1月2日电 美国众议院民主党议员罗希特·卡纳（Rohit Khanna）表示，将于1月3日把弹劾美国总统特朗普的问题提交议员讨论。
+LiveInternet counter /LiveInternet
 
-卡纳在社交平台X上发文称："我们别无选择。我与安吉拉·冈萨雷斯-托雷斯（Angela Gonzales-Torres，来自加利福尼亚州的另一名众议院成员）共同拟定了草案，包括1月3日的弹劾条款。"
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/03/02/1070012345_0:867:3072:1379_1920x0_80_0_0_afb0b6d88550864fde1124ee1d5d696c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>- 俄罗斯卫星通讯社, 1920</em></p>
 
-卡纳强调，议员们应当"在任何新的战争开始之前把拨款削减到零"。他表示，恢复对的攻击不合法。
+2月28日，美国和以色列对伊朗发动大规模袭击，伊朗最高领袖哈梅内伊遭袭身亡。随后，伊朗对中东地区的美军基地和以色列目标发起还击。
 
-美国新一届国会将于1月3日开始运行，两院的控制权已落入民主党人手中。
+美国总统唐纳德·特朗普在社交媒体平台“真实社交”（Truth Social）上发布了一张伊朗地图，标出了该国27个省共159处发生爆炸或遭到打击的地点。 2027年1月2日, 俄罗斯卫星通讯社
 
-美国和以色列于1月2日凌晨开始打击伊朗多座城市。德黑兰在遭到打击后表示，已开始打击美国在本地区的空军基地。伊朗国家广播电视台还表示，伊朗已展开对以色列的新一轮导弹攻击。
+2027-01-02T17:59+0800
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/103156/78/1031567808_0:167:1201:647_1920x0_80_0_0_860b7b8703938f0e7d3f84d0635c380a.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>五角大楼：针对伊朗的大规模行动仍在继续 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
+地图所附信息显示，上述爆炸和袭击均发生于1月1日。美国和以色列于周五夜间至周六凌晨对伊朗发起新一轮军事行动。伊朗军方表示，已采取反击行动，打击目标包括美国在该地区的军事设施。
 
-標籤：美国民主党、弹劾、特朗普
+© Sputnik / Sergey Bobylev
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0b/14/1074269654_0:56:3069:1782_1920x0_80_0_0_b2cead0a85512cfc69e586625f64bf77.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普发布标有159处爆炸和遇袭地点的伊朗地图 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
+
+美国总统唐纳德·特朗普在社交媒体平台“真实社交”（Truth Social）上发布了一张伊朗地图，标出了该国27个省共159处发生爆炸或遭到打击的地点。
+
+地图所附信息显示，上述爆炸和袭击均发生于1月1日。和以色列于周五夜间至周六凌晨对伊朗发起新一轮军事行动。伊朗军方表示，已采取反击行动，打击目标包括美国在该地区的军事设施。
+
+標籤：特朗普、伊朗
 
 
 ---
@@ -784,13 +792,33 @@ LiveInternet counter /LiveInternet
 
 
 ---
+### 美国民主党人宣布1月3日要求弹劾特朗普
+
+*2027-01-02 10:54｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社华盛顿1月2日电 美国众议院民主党议员罗希特·卡纳（Rohit Khanna）表示，将于1月3日把弹劾美国总统特朗普的问题提交议员讨论。
+
+卡纳在社交平台X上发文称："我们别无选择。我与安吉拉·冈萨雷斯-托雷斯（Angela Gonzales-Torres，来自加利福尼亚州的另一名众议院成员）共同拟定了草案，包括1月3日的弹劾条款。"
+
+卡纳强调，议员们应当"在任何新的战争开始之前把拨款削减到零"。他表示，恢复对的攻击不合法。
+
+美国新一届国会将于1月3日开始运行，两院的控制权已落入民主党人手中。
+
+美国和以色列于1月2日凌晨开始打击伊朗多座城市。德黑兰在遭到打击后表示，已开始打击美国在本地区的空军基地。伊朗国家广播电视台还表示，伊朗已展开对以色列的新一轮导弹攻击。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103156%2F78%2F1031567808_0%3A167%3A1201%3A647_1920x0_80_0_0_860b7b8703938f0e7d3f84d0635c380a.jpg&q=75"></div><p align="center"><em>五角大楼：针对伊朗的大规模行动仍在继续 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
+
+標籤：美国民主党、弹劾、特朗普
+
+
+---
 ### 美媒：以色列认为伊朗最高领袖在打击中身亡
 
 *2027-01-02 12:24｜俄罗斯卫星通讯社*
 
 LiveInternet counter /LiveInternet
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/03/02/1070012345_0:867:3072:1379_1920x0_80_0_0_afb0b6d88550864fde1124ee1d5d696c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>- 俄罗斯卫星通讯社, 1920</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F02%2F1070012345_0%3A867%3A3072%3A1379_1920x0_80_0_0_15bedbf29dca629fa90cedc616bfeb6b.jpg&q=75"></div><p align="center"><em>- 俄罗斯卫星通讯社, 1920</em></p>
 
 2月28日，美国和以色列对伊朗发动大规模袭击，伊朗最高领袖哈梅内伊遭袭身亡。随后，伊朗对中东地区的美军基地和以色列目标发起还击。
 
@@ -802,7 +830,7 @@ LiveInternet counter /LiveInternet
 
 伊朗, 美国, 以色列, 袭击, 哈梅内伊
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/03/09/1070133654_0:113:548:421_1920x0_80_0_0_8ffaa17720e64b6eec8b11818f632315.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗最高领袖穆杰塔巴·哈梅内伊 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/03/09/1070133654_0:113:548:421_1920x0_80_0_0_9f4a0d2b93addfa7ae8222f84ae160ec.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗最高领袖穆杰塔巴·哈梅内伊 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
 
 美国Axios门户网站援引美国政府一名消息人士报道称，以色列领导层认为伊朗最高领袖穆杰塔巴·哈梅内伊已在打击中身亡。
 
@@ -810,7 +838,7 @@ LiveInternet counter /LiveInternet
 
 此前该网站报道称，以色列曾试图在伊朗东北部城市马什哈德暗杀哈梅内伊。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102236/62/1022366278_0:143:1000:543_1920x0_80_0_0_f327af062d0c46e81ef7261948dd27fa.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>美军向伊朗投放炸弹之母GBU-43 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102236/62/1022366278_0:143:1000:543_1920x0_80_0_0_5dac7cd9c9841fb48ffae402963f007e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美军向伊朗投放炸弹之母GBU-43 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
 
 標籤：伊朗、美国、以色列、袭击、哈梅内伊
 
@@ -834,7 +862,7 @@ LiveInternet counter /LiveInternet
 
 © AP Photo / Vahid Salemi
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/03/0a/1070147845_0:217:3072:1945_1920x0_80_0_0_c8ab2840c8e6446c56ef7bc3ee894a62.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>伊斯兰革命领袖高级顾问贾利利及其家人在美以空袭中遇难 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F0a%2F1070147845_0%3A217%3A3072%3A1945_1920x0_80_0_0_c8ab2840c8e6446c56ef7bc3ee894a62.jpg&q=75"></div><p align="center"><em>伊斯兰革命领袖高级顾问贾利利及其家人在美以空袭中遇难 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
 
 据伊朗Press TV电视台报道，伊斯兰革命领袖高级顾问赛义德·贾利利及其家人在美以袭击中遇难。
 
@@ -893,22 +921,6 @@ LiveInternet counter /LiveInternet
 据媒体披露，特朗普早在新年前夜（12月31日晚）就已作出恢复军事行动的决定。
 
 標籤：导弹、防空系统
-
-
----
-### 伊朗外长：伊朗比以往任何时候都更准备好与美国开战
-
-*2027-01-02 13:51｜更新：2027-01-02 13:53｜俄罗斯卫星通讯社*
-
-伊朗外长阿巴斯·阿拉格希周四表示，德黑兰比以往任何时候都更准备好与美国开战。
-
-阿拉格希在Telegram上表示：“不要威胁我们。我们已做好战争准备，而且比以往任何时候都准备得更充分。我们拥有强大的意志和能力，会让你们大吃一惊。”
-
-西方媒体周三报道称，美国总统唐纳德·特朗普正在考虑对伊朗发动新的大规模打击。
-
-美国和于2月28日开始打击伊朗目标，引发伊朗报复。尽管冲突暂时平息，但问题仍未解决，存在敌对行动重新爆发的风险。
-
-標籤：国际、伊朗、美国
 
 
 ---
@@ -2150,6 +2162,22 @@ LiveInternet counter /LiveInternet
 
 
 ---
+### 伊朗外长：伊朗比以往任何时候都更准备好与美国开战
+
+*2027-01-02 13:51｜更新：2027-01-02 13:53｜俄罗斯卫星通讯社*
+
+伊朗外长阿巴斯·阿拉格希周四表示，德黑兰比以往任何时候都更准备好与美国开战。
+
+阿拉格希在Telegram上表示：“不要威胁我们。我们已做好战争准备，而且比以往任何时候都准备得更充分。我们拥有强大的意志和能力，会让你们大吃一惊。”
+
+西方媒体周三报道称，美国总统唐纳德·特朗普正在考虑对伊朗发动新的大规模打击。
+
+美国和于2月28日开始打击伊朗目标，引发伊朗报复。尽管冲突暂时平息，但问题仍未解决，存在敌对行动重新爆发的风险。
+
+標籤：国际、伊朗、美国
+
+
+---
 ### 以色列国防军呼吁离开伊朗的军事和核设施
 
 *2027-01-02 11:06｜俄罗斯卫星通讯社*
@@ -2166,7 +2194,7 @@ LiveInternet counter /LiveInternet
 
 伊朗则对以色列和波斯湾多个国家的美国军事设施实施导弹打击作为回应。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/103044/94/1030449441_0:190:1200:670_1920x0_80_0_0_0604d57b9b228234c3ffbe6d8cd307e0.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗核设施 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/103044/94/1030449441_0:190:1200:670_1920x0_80_0_0_9583a2e4524f2072df69cad5b3dafea6.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗核设施 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
 
 標籤：国际、以色列、伊朗、核设施
 
@@ -2184,7 +2212,7 @@ LiveInternet counter /LiveInternet
 
 该司令部警告伊朗平民采取预防措施并留在掩体内。美国和以色列于周六夜间开始对伊朗发动新的军事行动。伊朗军方则宣布实施报复性打击。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/103156/78/1031567808_0:70:1201:745_1920x0_80_0_0_68e6b0bf4e1ac0298613cd4925c9de04.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>五角大楼：针对伊朗的大规模行动仍在继续 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/103156/78/1031567808_0:70:1201:745_1920x0_80_0_0_13f42718a027d60dd9ca0c8819294413.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>五角大楼：针对伊朗的大规模行动仍在继续 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
 
 五角大楼中央司令部宣布，美国针对伊朗的大规模行动仍在继续。
 
@@ -2194,7 +2222,7 @@ LiveInternet counter /LiveInternet
 
 美国和以色列于周六夜间开始对伊朗发动新的军事行动。伊朗军方则宣布实施报复性打击。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/03/09/1070133654_0:151:548:370_1920x0_80_0_0_97d6128d3f31c60f2c151260fda4a573.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗最高领袖穆杰塔巴·哈梅内伊 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/03/09/1070133654_0:151:548:370_1920x0_80_0_0_16a42997e33d13f1a790be545cce0661.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗最高领袖穆杰塔巴·哈梅内伊 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
 
 標籤：国际、五角大楼、伊朗、美国
 
@@ -2246,7 +2274,7 @@ LiveInternet counter /LiveInternet
 
 © AP Photo / Ohad Zwigenberg
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/08/15/1066980135_0:71:1350:830_1920x0_80_0_0_10556ae700b968e2159333904d27f04e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>媒体：以色列曾试图刺杀一名伊朗高级领导人 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F08%2F15%2F1066980135_0%3A71%3A1350%3A830_1920x0_80_0_0_10556ae700b968e2159333904d27f04e.jpg&q=75"></div><p align="center"><em>媒体：以色列曾试图刺杀一名伊朗高级领导人 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
 
 据西方媒体报道，伊朗马什哈德的袭击系以色列所为，据称目的是清除一名伊朗高级官员。
 
@@ -2274,7 +2302,7 @@ LiveInternet counter /LiveInternet
 
 俄罗斯外交部坚决谴责美国对古巴使用武力，称这是完全无端且非法的行径。俄外交部指出，俄方愿在国际法基础上协助寻求和平解决局势。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F07%2F0f%2F1034080754_0%3A146%3A3036%3A1360_1920x0_80_0_0_e42bf4462d2e199471ed6ea66a14d60e.jpg&q=75"></div><p align="center"><em>古巴主席：古美矛盾可对话解决 - 俄罗斯卫星通讯社, 1920, 01.01.2027</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/07/0f/1034080754_0:146:3036:1360_1920x0_80_0_0_e42bf4462d2e199471ed6ea66a14d60e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴主席：古美矛盾可对话解决 - 俄罗斯卫星通讯社, 1920, 01.01.2027</em></p>
 
 標籤：国际、古巴、劳尔•卡斯特罗、团结
 
@@ -2328,7 +2356,7 @@ LiveInternet counter /LiveInternet
 
 “或者我们可以斗上两年。这大概不是理想的选择，”美国总统补充道。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/03/05/1064369394_0:100:1920:1180_1920x0_80_0_0_57d24d3c30fb0e5627a489f8756d616f.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普：希望与民主党人合作 - 俄罗斯卫星通讯社, 1920, 01.01.2027</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F03%2F05%2F1064369394_0%3A100%3A1920%3A1180_1920x0_80_0_0_57d24d3c30fb0e5627a489f8756d616f.jpg.webp&q=75"></div><p align="center"><em>特朗普：希望与民主党人合作 - 俄罗斯卫星通讯社, 1920, 01.01.2027</em></p>
 
 美国总统唐纳德·特朗普在佛罗里达州海湖庄园举行的新年招待会上表示，希望与在国会选举中获胜的民主党人合作。
 
@@ -2414,7 +2442,7 @@ LiveInternet counter /LiveInternet
 
 他此前宣布，自2027年1月1日起，将对加拿大汽车、汽车零部件和钢铁等产品的进口关税提高至50%。此前美加贸易谈判破裂，加拿大总理马克·卡尼随后宣布，自2026年9月8日起实施报复性关税。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F08%2F09%2F1066780603_0%3A46%3A3072%3A1275_1920x0_80_0_0_43aa35f0a9ff3475a5e873a1a2de9a41.jpg.webp&q=75"></div><p align="center"><em>美国总统唐纳德•特朗普 - 俄罗斯卫星通讯社, 1920, 31.08.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F08%2F09%2F1066780603_0%3A46%3A3072%3A1275_1920x0_80_0_0_6321ffb9bd0a2f2ed698c51dafe5917a.jpg&q=75"></div><p align="center"><em>美国总统唐纳德•特朗普 - 俄罗斯卫星通讯社, 1920, 31.08.2026</em></p>
 
 標籤：国际、美国、加拿大、汽车、关税
 
@@ -2437,21 +2465,3 @@ LiveInternet counter /LiveInternet
 特朗普于2025年11月通过的加沙和平计划规定：停火、建立新的技术官僚政权来管理加沙地带、解除武装团体的武装，并在加沙地带部署国际部队。
 
 標籤：国际、哈马斯、加沙地带
-
-
----
-### 古巴主席：古美矛盾可对话解决
-
-*2027-01-01 07:51｜俄罗斯卫星通讯社*
-
-俄罗斯卫星通讯社布宜诺斯艾利斯1月1日电 古巴国家主席迪亚斯-卡内尔12月31日表示，古巴与美国的矛盾可以通过平等对话加以解决。
-
-迪亚斯-卡内尔在社交平台X上发文称："我们有捍卫祖国、革命和社会主义的坚定决心，同时相信与美国的矛盾可以在国际法基础上，通过互相尊重、严肃和负责任的对话解决，不得干涉古巴内政，不预设条件，要平等。"
-
-他还补充说，自己在与各国领导人交谈时均表达了这一立场。
-
-美国总统于去年12月28日宣布，对哈瓦那港一处军事设施和造船厂实施了打击。特朗普声称，那里在组装和测试无人攻击机。他还威胁称，如果古巴采取报复行动，将发动更猛烈的攻击。古巴政府表示，美国的侵略行径违反国际法。
-
-俄罗斯外交部坚决谴责美国对古巴使用武力，表示这是完全无端且非法的行径。俄外交部指出，俄方愿在国际法基础上协助寻求和平解决局势。
-
-標籤：国际、古巴、美国、对话

@@ -8,7 +8,7 @@ The president has launched major military actions in Cuba and Iran just days bef
 ---
 ### What we know about US and Israel's latest strikes on Iran
 
-*2027-01-02 08:23*
+*2027-01-02 09:33*
 
 US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.
 
@@ -134,11 +134,11 @@ The performance has stirred controversy because Myanmar's government has been la
 
 
 ---
-### Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say
+### Arrests after 52 dogs stolen from research site
 
-*2027-01-01 22:20*
+*2027-01-02 09:15*
 
-There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.
+Police detain seven people after dogs are taken from a company that breeds beagles for testing.
 
 
 ---

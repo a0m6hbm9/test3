@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2027-01-02T08:23:17+00:00</updated>
+  <updated>2027-01-02T09:33:32+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -23,12 +23,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ck9ddqxx042do</id>
     <title>What we know about US and Israel's latest strikes on Iran</title>
-    <updated>2027-01-02T08:23:17+00:00</updated>
+    <updated>2027-01-02T09:33:32+00:00</updated>
     <content type="html"><![CDATA[<p>US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/ck9ddqxx042do"/>
     <summary>US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.</summary>
-    <published>2027-01-02T08:23:17+00:00</published>
+    <published>2027-01-02T09:33:32+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cv4gg681zw37o</id>
@@ -181,14 +181,14 @@
     <published>2027-01-02T02:33:52+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o</id>
-    <title>Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say</title>
-    <updated>2027-01-01T22:20:53+00:00</updated>
-    <content type="html"><![CDATA[<p>There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.
+    <id>https://www.bbc.co.uk/news/articles/c68jjgx81r8po</id>
+    <title>Arrests after 52 dogs stolen from research site</title>
+    <updated>2027-01-02T09:15:18+00:00</updated>
+    <content type="html"><![CDATA[<p>Police detain seven people after dogs are taken from a company that breeds beagles for testing.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o"/>
-    <summary>There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.</summary>
-    <published>2027-01-01T22:20:53+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c68jjgx81r8po"/>
+    <summary>Police detain seven people after dogs are taken from a company that breeds beagles for testing.</summary>
+    <published>2027-01-02T09:15:18+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw4ggk8534dxo</id>
