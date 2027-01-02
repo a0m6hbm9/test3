@@ -6,11 +6,19 @@ BBC News has been told British bases were not used in the US strikes on Friday e
 
 
 ---
+### 'We're hearing sirens sound' - BBC reporter in Jerusalem
+
+*2027-01-02 00:42*
+
+The BBC's Shaimaa Khalil says alerts have been sent to people in Israel, warning of the possibility of incoming missiles.
+
+
+---
 ### Storm Eric brings snow and ice for parts of the UK
 
-*2027-01-01 19:31*
+*2027-01-02 00:36*
 
-New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.
+New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption.
 
 
 ---
@@ -27,14 +35,6 @@ Regulator Ofgem's new price cap has now taken effect, pushing up the cost of dom
 *2027-01-01 17:12*
 
 BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.
-
-
----
-### Cuba says drones targeted in US strikes were for 'defensive' use
-
-*2027-01-01 18:18*
-
-The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.
 
 
 ---

@@ -72,7 +72,7 @@
 
 2027年是越南第三次担任APEC东道主，此前两届分别是2006年在河内和2017年在岘港举行。以“激发新动力，携手创未来”为主题，2017越南APEC年在全国多个省市举行了数百项活动，为促进区域合作与经济一体化作出了贡献，并肯定了越南在APEC进程中日益主动、积极的作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FqJNpX8zmUfo1R6S6HYqiMwXuFx0px5kSajYQKRp4-lawBXOKBNQOqaNd_hZTQBKV%2Fde-an.png.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/qJNpX8zmUfo1R6S6HYqiMwXuFx0px5kSajYQKRp4-lawBXOKBNQOqaNd_hZTQBKV/de-an.png.avif?w=1200&ssl=1&quality=75"></div>
 
 《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
 
@@ -88,7 +88,7 @@
 
 越南选择富国岛作为2027年APEC领导人会议周举办地。富国岛自然风光壮丽，是一个正在崛起的旅游中心，力争发展成为创新、旅游和服务中心。越南希望向国际友人展示充满活力、富有吸引力的富国岛形象，将其打造成为集旅游、体验和创新于一体的目的地，展现国家在新时代的蓬勃发展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FqJNpX8zmUfo1R6S6HYqiMwXuFx0px5kSajYQKRp4-lawBXOKBNQOqaNd_hZTQBKV%2Fde-an.png.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/qJNpX8zmUfo1R6S6HYqiMwXuFx0px5kSajYQKRp4-lawBXOKBNQOqaNd_hZTQBKV/de-an.png.avif?w=1200&ssl=1&quality=75"></div>
 
 《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
 
@@ -1600,22 +1600,6 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 
 ---
-### 2026年：国际经济一体化将取得显著进展
-
-*2027-01-01 07:30*
-
-2026年是落实党的十四大决议和2026-2030年五年经济社会发展计划的第一年。越南在国际经济一体化取得许多重要进展。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FqJNpX8zmUfo1R6S6HYqiMwXuFx0px5kSajYQKRp4-lawBXOKBNQOqaNd_hZTQBKV%2Fde-an.png.avif&q=75"></div>
-
-《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
-
-展开实施《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》（06号提案），依托国家人口数据库、居民身份证和VNeID电子身份认证平台等三大平台，逐步改变国家管理方式，精简业务流程，减少人工工作量和人力资源需求。
-
-標籤：2026年、国际经济一体化、显著进展、融入国际
-
-
----
 ### 推动越老特殊关系迈入数字时代
 
 *2027-01-01 10:00*
@@ -1657,6 +1641,22 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 坎葆对双边关系的未来充满信心，认为2027年的各项纪念活动将成为开启新阶段的起点，推动两国开展更加活跃、务实和面向未来的合作，为两国人民带来切实利益，同时为地区和平、稳定与发展作出贡献。（完）
 
 標籤：老挝驻越南大使、坎葆·恩塔万、老越特殊关系、新发展阶段、科技、数字化转型、网络安全
+
+
+---
+### 2026年：国际经济一体化将取得显著进展
+
+*2027-01-01 07:30*
+
+2026年是落实党的十四大决议和2026-2030年五年经济社会发展计划的第一年。越南在国际经济一体化取得许多重要进展。
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/qJNpX8zmUfo1R6S6HYqiMwXuFx0px5kSajYQKRp4-lawBXOKBNQOqaNd_hZTQBKV/de-an.png.avif?w=1200&ssl=1&quality=75"></div>
+
+《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
+
+展开实施《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》（06号提案），依托国家人口数据库、居民身份证和VNeID电子身份认证平台等三大平台，逐步改变国家管理方式，精简业务流程，减少人工工作量和人力资源需求。
+
+標籤：2026年、国际经济一体化、显著进展、融入国际
 
 
 ---

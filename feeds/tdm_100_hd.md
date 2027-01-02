@@ -26,15 +26,45 @@
 
 
 ---
+### 金正恩與黨政幹部參謁太陽宮
+
+*2027-01-02 08:41｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/bd0dd52d1974ec9cfa151ca01e9b7a9f.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 朝鮮領袖金正恩攜同夫人李雪主、女兒金主愛參謁錦繡山太陽宮。
+
+朝中社報道，金正恩於元旦日 (1日) 到太陽宮，向已故領袖金日成及金正日致敬，並獻上花籃，勞動黨和政府的領導幹部等同行。報道稱，黨中央領導機構成員堅決擁護金正恩，擴大去年 (2026年) 落實勞動黨九大決議的成果，在今年取得更輝煌成就，為朝鮮全面繁榮和人民福祉作出實際貢獻。 (何嘉敏 鄭家賜)
+
+
+---
+### 美國對伊朗展開新一輪空襲
+
+*2027-01-02 08:13｜澳廣視 TDM（澳門廣播電視）*
+
+美國總統特朗普下令對伊朗展開新一輪大規模空襲。據報美國國會議員已接到相關通知，而以方證實與美軍對伊朗發起聯合軍事打擊。伊朗首都德黑蘭傳出爆炸聲，伊朗傳媒報道，伊朗已向敵方目標發射導彈。
+
+美國總統特朗普當地周五下令對伊朗發動新一輪大規模空襲。報道指，美國國會議員已接到相關通知，軍事打擊已展開，首都德黑蘭、馬什哈德等多次傳出爆炸聲。
+
+早前有報道指，特朗普曾與以色列總理艾森科特通電話，討論伊朗相關議題。以色列政府已進入最高警戒狀態。
+
+較早前，伊朗最高國家安全委員會秘書雷扎伊在社交平台警告，敵人若對伊朗發動新的侵略，將面臨來自伊朗武裝部隊前所未有的攻擊，並要為一場史無前例的全球經濟危機承擔責任。
+
+而伊朗外交部指，伊朗周日將於首都德黑蘭舉行地區國家外長會議，巴基斯坦、土耳其、埃及、沙特阿拉伯和卡塔爾的外長將出席，重點討論地區安全問題，以及如何加強地區國家間的互信與合作，以推動建立由地區國家自主構建的安全機制。
+
+因應局勢升溫，英國外交部發聲明，暫時撤離在伊朗的英國工作人員，英國駐伊朗大使館將改為遠程運作。聲明同時建議英國民眾不要前往伊朗。
+
+
+---
 ### 今明料寒冷乾燥 下週中期再降溫
 
 *2027-01-02 08:04｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F625febe9eb692d654c97f19bb30beba2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/625febe9eb692d654c97f19bb30beba2.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F4647634a39754349e23ad9f047f93fdf.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/4647634a39754349e23ad9f047f93fdf.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F8be19df17386c9bad4707b32d098276e.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/8be19df17386c9bad4707b32d098276e.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 黃色低溫和火災風險提示仍生效。氣象局稱，受乾燥冬季季風影響，今明兩日 (2日及3日)本澳天氣寒冷及乾燥，截至今早 7時 20分，大潭山氣象局站錄得最低溫 13.4℃，預料明日起陽光增多，但早晚仍較寒冷。
 
@@ -1372,7 +1402,7 @@ FC費爾格拉斯在上一圈3比2擊敗另一支葡超球隊伊斯托里爾，�
 
 *2027-01-01 09:02｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fdd850a9f712288df42dc9aeba0c48588.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/dd850a9f712288df42dc9aeba0c48588.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 行政長官岑浩輝表示，國家主席習近平發表的 2027年新年賀詞中，提到祖國是港澳長期繁榮穩定的堅實依託，充分彰顯了習主席及中央對澳門特區的關心和支持，對特區政府及全體澳門市民起着莫大的激勵和鼓舞作用，也給予澳門更強底氣，在主動對接國家“十五五”規劃，全力推進特區“三五”規劃的道路上，對奮發同行維護長期繁榮穩定，更好融入和服務國家發展大局充滿信心。岑浩輝代表特區政府和澳門社會各界，衷心感謝習主席和中央的重視與關愛。
 
@@ -1469,97 +1499,3 @@ FC費爾格拉斯在上一圈3比2擊敗另一支葡超球隊伊斯托里爾，�
 (澳門電台消息) 治安警公布，除夕 (2026年12月31日) 全日，本澳各口岸共有約 72.6萬人次出入境，其中入境 37.9萬人次，出境 34.7萬人次。
 
 旅客方面，全日入境旅客 15.4萬人次，主要經關閘口岸、橫琴口岸及港珠澳大橋口岸抵澳；出境旅客 10.1萬人次。 (鄭家賜 何嘉敏)
-
-
----
-### 煙花無人機迎新年 金光大道人流散場有序
-
-*2027-01-01 00:58｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F0507d054fed092061f56a718606a98c7.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fabd34b45e5b9692f3d56573c1f9b1cdf.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Ffc26285137f62bd802d4202cd9782af6.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Ffa57a69f804f91d1f91119b1ab39b50f.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Ff1170172520d6e4f6262b89ed8716ef2.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F5f83af55feabfe810b81d2ab246b7663.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F191fc2d6df47ee348e34e93ea965e3b0.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F1529ee447a4b6df59aa1941cc36d006f.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F4a2eb198866dcb99fbc8e5c334c866c2.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fa85d9bc56fa52238082fd0bb4d01913b.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fc3a2b05e579c73c5022e17ad0dc23e7d.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F024eb4e3bfd6a3df3d87fa7a96690bf3.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F3129f419b21eeb50970842226ea20e87.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F1fcb538194bca24918ea7003249da62e.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F1aac12bc24679876658f4393f0ba2398.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fe35d6f858278fa4f73e6dfa1af73a307.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fc60bdf9abb589645ea5864e7c7bd48b4.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F00d9d80b2151db3b053b6fe088d1d765.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F38d3e21cd763b8553b1a39612c91f811.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fd03d8c16dfdae1536743ae1844f2af68.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F98ea7c15c10897802fe16fb10c17d4cf.jpg&q=75"></div>
-
-(澳門電台消息) 路氹城金光大道的跨年倒數活動吸引大批民眾參與，現場氣氛熱鬧。
-
-踏入 2027年，煙花於夜空绽放，同步上演無人機表演，以英文字“ Happy New Year”展示新年快樂，全場觀眾歡呼及拍攝打卡記錄美好一刻，共迎新一年。
-
-活動結束後，觀眾陸續離場，沿指定路線移動，周邊巴士站有大批候車人流，多名警員在場維持秩序，亦有工作人員指示離場方向，現場秩序良好。
-
-金光大道活動離場設 3條散場專車路線，包括 25T往亞馬喇前地、701T往橫琴澳方口岸，及主辦方免費專線往關閘或青茂。其中，在往横琴口岸的專車乘搭點，有不少人排隊等候上車，有旅客稱，提前做了交通攻略，特意乘搭專車離開，便捷分流，又認為散場過程順暢，現場指示清晰；亦有旅客稱，活動結束後沿着人流動線離場，雖然人流較多，但未影響整體體驗。
-
-輕軌各線延至元旦凌晨 3時開尾班車。在輕軌蓮花站，現場所見，有不少人選擇乘搭輕軌往横琴口岸通關。有旅客稱，乘搭輕軌方便前往横琴口岸通關，由排隊至乘車到站需時 10分鐘，認同輕軌及巴士延長服務時間和增加班次。(李美琪 黃翠婷)
-
-註：此稿於 01:27增加內容。
-
-
----
-### 市民旅客跨年同樂 歡呼喝采展望新年
-
-*2027-01-01 00:34｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F0bfc7d7a4e5233f54dbee9a8b725ac6c.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fcd1c48292361adb784b03b5c4d262020.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fff0fe9a578630aed8c27943d457813ad.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F5768a0a20cc29d282abc36ec36c20f3e.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fdbdfb8c1c4e3bab8b8c4ef90598d3e5c.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fce0ef123e11c083e09833c9966076f34.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Ffc26dd6f458bb8e1fa1e3ac5cb220024.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fa772bd2cf55c3fb075e9594f61ae8879.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F98380bde7c5c815baccd36f780ac92bd.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F54a9d437e173441bf6d6f673a8b83d37.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fd08500ab697042c3f8ba7ce536210718.jpg&q=75"></div>
-
-(澳門電台消息) 由文化體育局及 6間休閒企業合辦的西灣湖廣場除夕倒數演唱會，吸引大批市民及旅客到場，共同倒數迎接 2027年的到來。
-
-踏入 2027年的一刻，現場氣氛推向最高點，市民與旅客歡呼喝采擁抱，跨年氛圍熱烈。旅遊塔以英文“ Happy New Year”字樣投射到塔身外牆。不少人都對 2027年充滿期盼。有市民稱，新一年最大的願望是身體健康、學業進步、萬事如意及步步高陞，又希望政府加大力度支持澳門本土音樂文化的長遠發展；亦有首次來澳跨年的旅客，對現場氣氛、環境及整體安排均表示滿意，希望來年發大財，並祝願國泰民安。
-
-活動結束後，多名警員和工作人員疏導人潮及交通，觀眾有序散場。(郭錦冰 黃翠婷）

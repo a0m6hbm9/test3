@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://bernama.com/man/</id>
   <title>馬新社中文網 BERNAMA（馬來西亞國家新聞社）</title>
-  <updated>2027-01-01T17:42:00+00:00</updated>
+  <updated>2027-01-02T09:00:00+00:00</updated>
   <author>
     <name>馬新社中文網 BERNAMA（馬來西亞國家新聞社）</name>
   </author>
@@ -241,8 +241,8 @@
   </entry>
   <entry>
     <id>https://bernama.com/man/news.php?id=2653980</id>
-    <title>开学倒数两天：首相提醒家长检查书包健康卫生</title>
-    <updated>2027-01-01T15:59:00+00:00</updated>
+    <title>开学倒数两天：首相提醒家长检查书包健康卫生【视频】</title>
+    <updated>2027-01-02T09:00:00+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
@@ -270,9 +270,9 @@
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2653980"/>
     <summary>开学倒数两天：首相提醒家长检查书</summary>
-    <category term="开学倒数两天：首相提醒家长检查书包健康卫生"/>
+    <category term="开学倒数两天：首相提醒家长检查书包健康卫生【视频】"/>
     <category term="news malaysia"/>
-    <published>2027-01-01T15:59:00+00:00</published>
+    <published>2027-01-02T09:00:00+00:00</published>
   </entry>
   <entry>
     <id>https://bernama.com/man/news.php?id=2653977</id>

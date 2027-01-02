@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2027-01-02T00:03:42+00:00</updated>
+  <updated>2027-01-02T00:42:46+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -21,14 +21,24 @@
     <published>2027-01-01T23:42:46+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/videos/cw8dd17gjn0jo</id>
+    <title>'We're hearing sirens sound' - BBC reporter in Jerusalem</title>
+    <updated>2027-01-02T00:42:46+00:00</updated>
+    <content type="html"><![CDATA[<p>The BBC's Shaimaa Khalil says alerts have been sent to people in Israel, warning of the possibility of incoming missiles.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/cw8dd17gjn0jo"/>
+    <summary>The BBC's Shaimaa Khalil says alerts have been sent to people in Israel, warning of the possibility of incoming missiles.</summary>
+    <published>2027-01-02T00:42:46+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo</id>
     <title>Storm Eric brings snow and ice for parts of the UK</title>
-    <updated>2027-01-01T19:31:21+00:00</updated>
-    <content type="html"><![CDATA[<p>New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.
+    <updated>2027-01-02T00:36:58+00:00</updated>
+    <content type="html"><![CDATA[<p>New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo"/>
-    <summary>New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.</summary>
-    <published>2027-01-01T19:31:21+00:00</published>
+    <summary>New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption.</summary>
+    <published>2027-01-02T00:36:58+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo</id>
@@ -49,16 +59,6 @@
     <link href="https://www.bbc.co.uk/news/videos/c6pww7z5782ko"/>
     <summary>BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.</summary>
     <published>2027-01-01T17:12:38+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c94ggked2rzjo</id>
-    <title>Cuba says drones targeted in US strikes were for 'defensive' use</title>
-    <updated>2027-01-01T18:18:02+00:00</updated>
-    <content type="html"><![CDATA[<p>The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c94ggked2rzjo"/>
-    <summary>The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.</summary>
-    <published>2027-01-01T18:18:02+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmx22q790zl6o</id>

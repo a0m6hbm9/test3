@@ -1,8 +1,22 @@
+### 美媒：美以联手空袭伊朗
+
+*2027-01-01 23:50｜更新：2027-01-02 00:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2027/01/null-92622662.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社华盛顿1日电） 美国媒体今天引述高阶官员说法报导，美国与以色列部队联手对伊朗发动空袭。
+
+美国新闻网站Axios与福斯新闻（Fox News）报导这波空袭已展开。
+
+「纽约邮报」（New York Post）则引述官员说法报导，美国总统川普已决定恢复对伊朗的轰炸行动。1160102?
+
+
+---
 ### 伊朗局势升温　英国基于安全考量暂时撤离外交人员
 
 *2027-01-01 22:35｜更新：2027-01-01 23:10｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2027%2F01%2Fnull-92622547.jpg%3Fver%3D6d8581a1&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2027/01/null-92622547.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伦敦1日电） 英国政府今天以安全情势恶化为由，宣布暂时撤离驻伊朗外交人员。美国媒体之前报导，总统川普正考虑再度对伊朗发动空袭，尽管川普表示目前没有迫在眉睫的军事行动，但仍批评德黑兰行为不当。
 
@@ -20,7 +34,7 @@
 
 *2027-01-01 19:35｜更新：2027-01-01 20:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2027%2F01%2Fnull-92622383.jpg%3Fver%3D78a185f8&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2027/01/null-92622383.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社印度斯利那加1日电） 印度克什米尔地区遭遇半世纪以来最严重的冬季风暴之一，引发多起雪崩掩埋山区村落，死亡人数已攀升至72人，另有至少10人失踪。救难人员在恶劣天候及道路中断情况下，持续冒险搜救。
 
@@ -42,7 +56,7 @@
 
 *2027-01-01 14:50｜更新：2027-01-01 15:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2027%2F01%2Fnull-92621875.jpg%3Fver%3Ded8b82ec&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2027/01/null-92621875.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社布鲁塞尔1日电） 俄罗斯全面侵略乌克兰后，欧盟逐步摆脱对于俄方能源的依赖，并在今天终止进口俄国液化天然气。
 

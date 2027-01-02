@@ -1,10 +1,128 @@
+### 新年首日，广宁各地劳动生产一派繁忙
+
+*2027-01-01 15:53｜新闻 - 广宁报纸*
+
+（本报讯)2027年元旦，广宁市各地的生产经营、工程建设和旅游服务工作紧锣密鼓地展开。从矿区、工厂到港口、口岸和施工现场，处处可见忙碌的身影。广大企业和劳动者主动作为、铆足干劲，全力以赴完成全年经济社会发展各项目标，力争2027年全市地区生产总值（GRDP）增速超过14%。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZG3mz1X1nr1hXvUAYt-Xorl2F8-uhZ_iCEFsE1pUtd1TLnMc3FyUmbUhOQDrWvlx5OKnV6IwfY62vpE7L9SqCE/2aobornvrvlnvwgn0rtskexo9f6zzypc1k05kpii.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+第八区域海关分局、芒街一坊及有关职能部门的代表向2027年首批进口货物通关的进口企业献花，送上新年祝福。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZG3mz1X1nr1hXvUAYt-XorHZN8EKfqpnExQuq0ODL6fYSzCjNrvN7D0HaCez43HwtNf14I-XlIr6XpDa8MWNDw/2aobornvrvquvn2eyj8ollbdwygetrhrgkt3aiju.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+2027年元旦，芒街国际口岸北仑河二桥区域货物进出口一派繁忙。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXUkVvy3GwT6asumcGe4ApBasy7Un7B1JzP8-4uYPy3yKlRBUqHBc02lSQ4Sv1Pf9NiYKYYzMDwaUx_4WMGKENxw/1-nha-may-det-cong-ty-tnhh-khkt-ngan-quang.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+元旦假期，银光科技有限公司的工人坚守岗位，保障纺织服装生产线稳定运行，确保订单按期交付。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZG3mz1X1nr1hXvUAYt-XorbjySqY5FAHn46h2KyO4Ou/2.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+2027年1月1日清晨，越南煤炭矿产工业集团（TKV）旗下的银石仓储运输公司在斤站港为进港提货的承运方装运新年首批煤炭。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXf833eRPVjr_NEjUCE5raPT_TJ5FWi_AbQycONyA1DyzMLce85cqu9YDMycQCAauXw/3dd5e9356353e00db942.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+2027年1月1日，“GLEAMSTAR”轮船在锦普浮港—涅石（Hòn Nét）区域进口了73100吨煤炭。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXSfxL-zB24Sxcs27zWtXxS1tFQerLZMFbCb2Esa8Jh-H/img.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+为保障各条生产线安全稳定运行，广宁水泥与建设股份公司的管理人员和工程师在控制中心实行24小时轮班值守，节假日也不例外。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXSfxL-zB24Sxcs27zWtXxS3tqeocqjg6FVruskK3nBcc/img-1841.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+2027年元旦，广宁水泥与建设股份公司新年首批水泥和水泥熟料出厂销售，开启了充满期待的新一年生产经营。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXSfxL-zB24Sxcs27zWtXxS06y53FnH9Z0zxsh_qeM3Qf/img-3082.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+2027年新年首日，青玄集团股份公司旗下的青玄免烧砖瓦厂已是一派繁忙的生产景象。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZG3mz1X1nr1hXvUAYt-Xoq-biWLZ3-Iw9_vKFA1f-zAHOZDyfCIWEHRgYrNjybxkwsPWaXbFG0A4J_4jQeRlyA/2aobornvawqf4ghxysi0r6lcewy0djfjacd7huvm.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+新年首日，各施工单位集中调配人员和机械设备，加快推进279号国道光亨交叉口路段的改造升级工程。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZG3mz1X1nr1hXvUAYt-XopvtqVbQRaDmYHekLlSSgRxTM6i1_V5x5rJ1s2jXFLuBWaooEua83g_bQzaFJA0EE4/2aobornvax6uzanofw3ka7yncpwk6yfzwfm591a8.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+各承包商集中人力与机械，利用假期连续施工，加快推进从陈国檐路至邦桥的沿海道路延伸项目进度。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZG3mz1X1nr1hXvUAYt-XoqiKQHrK9TeQC-nefn4tfQFecTiu4mFV4_cgITw3Q_IDw/2-cho-cai-rong.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+新年首日，云屯特区钙龙市场工程的多个作业面持续施工，确保工程按计划推进。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXSfxL-zB24Sxcs27zWtXxS0z-shYr8UQdbjhA3OvqReG/img-7230.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+元旦假期，各承包单位持续施工，加快推进338号公路改造升级工程。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZG3mz1X1nr1hXvUAYt-XorQL-PpKlMm2tZP9WNEefWQiYCfQyOE5JIw-COwk3N9J7EOFpfXMfejDoYS0MINk-w/2aobornvrrygaxd2muc37vvzn3c2ia2rkwxcjqs8.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+广宁迎来2027年首批国际游客。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZG3mz1X1nr1hXvUAYt-Xoq272HUKxnSCL5OqoTgY4T203WFs89siBz0cdQZ1GxMbJr4FxVHVvLA0VYiDJZnM2M/2aobornv2vhfiuunc2klgh8tzpkosczc3uxtv7om.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+广宁迎来2027年首批国际游客。
+
+標籤：新年
+
+
+---
+### 广宁“2027跨年倒计时：迎春纳福·幸福相伴”音乐盛宴精彩上演
+
+*2027-01-01 08:15｜新闻 - 广宁报纸*
+
+(本报讯）12月31日晚，以“广宁喜迎2027：迎春纳福·幸福相伴”为主题的广宁2027跨年倒计时（Countdown 2027）音乐盛宴在10.30广场举行。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODV1sHiyXW79o4JWCnfX5ZzA/cd-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+越共中央委员、广宁市委书记、市国会代表团团长管明强与各位代表一同出席2027跨年音乐盛宴。
+
+QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播了本场盛宴。盛宴现场还与越南电视台《2027跨年倒计时——越南迎接新一天》节目的各分会场连线。该节目通过VTV3、VTV9频道和VTVgo平台播出。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODV473u69fDkk6zhj_3G53YlxSno6bXJ3o-FNf3guHc3mQ/cd-8012-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+广宁市委副书记武决进与各位代表出席2027跨年音乐盛宴。
+
+活动时长150分钟。经过精心编排，音乐盛宴以舞台艺术的形式再现了广宁的发展历程，也展现了广宁人民 把家乡建设成为文明、现代化、特色鲜明的宜居城市的美好愿景。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODXo-mYVi2hBwx4_z31uIVnRxSno6bXJ3o-FNf3guHc3mQ/cd-2337-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODU_SIZRpKkO6u_E6d7Waq_n/cd-490-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+2027跨年倒计时音乐盛宴的开场表演。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODVXBFT5ju2EIAyJPgSBAq8bxSno6bXJ3o-FNf3guHc3mQ/cd-4764-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODWk87A6dAXhiSvhGABYg6bNxSno6bXJ3o-FNf3guHc3mQ/cd-9348-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODWEbZVSa4ZGklLZ2i3BB6alRbIX0PV2liqicwxCg4uAwA/cd-3810-11zon-1.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODXxD-dPwSBGHVlokyvomit0RbIX0PV2liqicwxCg4uAwA/cd-3128-11zon-1.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+盛宴将舞台表演与音响、灯光、屏幕影像及三维投影映射技术相结合。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODUhYm4tiAioBbzdh0nadwIFxSno6bXJ3o-FNf3guHc3mQ/cd-6257-11zon.jpg.avif?w=800&ssl=1&quality=65"></div>
+
+约3万名市民和游客来到现场，观看2027跨年音乐盛宴。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODVPlg8UHh6M7HPKS2aB0RNgxSno6bXJ3o-FNf3guHc3mQ/cd-5029-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+一个个饱含情感的节目为晚会增添了艺术感染力。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODV0cAzto8tkApzX4H4MZJyP/cd-1-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+绚丽的高空焰火点亮夜空，迎接2027年的到来。
+
+作为一项富有意义的文化艺术活动，“2027跨年倒计时”音乐盛宴为当地群众营造了欢乐振奋的节日氛围，激发了人们对广宁发展成就的自豪感，也展现了广宁充满活力、现代而又独具特色的城市形象。
+
+標籤：新年
+
+
+---
 ### 芳溪社区文化与生态体验旅游景区认定决定正式公布
 
 *2026-12-31 17:20｜新闻 - 广宁报纸*
 
 12月30日晚，芳溪社区文化与生态体验旅游景区认定决定公布仪式在奇尚乡奇山村举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGF5XeSb66MDgGjTeDd_h3H%2Fkp1.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGF5XeSb66MDgGjTeDd_h3H/kp1.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 广宁市文化体育与旅游厅领导向奇尚乡颁发认定决定并献花祝贺。
 
@@ -14,7 +132,7 @@
 
 活动期间，与会代表与游客深入了解了溪芳旅游景区的形成与发展历程，参观了“一乡一品”产品、农产品、地方特产、传统手工艺品及社区文化体验服务展示空间。这为各方对接推介产品、拓展旅游合作创造了良好契机。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFWgEezyws9wBZnDf_kp3dIMEq-IlzuAZdig6vjcxie3A%2F4c3a8073-copy-20261231.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFWgEezyws9wBZnDf_kp3dIMEq-IlzuAZdig6vjcxie3A/4c3a8073-copy-20261231.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 活动现场再现瑶族独具特色的民间演艺——龟舞。
 
@@ -32,31 +150,31 @@
 
 时下，广宁市的各大街道、广场以及居民区处处张灯结彩，旗帜飘扬、鲜花锦簇、宣传展板与迎新灯饰交相辉映，一片喜气洋洋。欢乐祥和的迎新氛围弥漫全城，寄托着人们对2027年再创佳绩的美好信念与期盼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcG7XxQTJ-o2yZYzRfrASrDUx3p1YXqVHPFm-h7CQuYSwQ%2Fbqn_tl_duc-4786.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcG7XxQTJ-o2yZYzRfrASrDUx3p1YXqVHPFm-h7CQuYSwQ/bqn_tl_duc-4786.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 下龙坊打造多个亮眼的新年“打卡点”，吸引游客驻足。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFUbCykkA5vBCbvLGv6dhg7wokToVRVz9FAbgltl2uyWqKdA-YXbHVrnMVzSSTObbVvkWk7aL4f3ym1PDAemu38Wf-bv0akrtgVfu3-eEPiLO0dE0RnZPwbHXPsLLFv3bfbjySqY5FAHn46h2KyO4Ou%2Fbqn_tl_1798617015052-2281559090624111800-5300430924805100959-848983df250790fcffb60b64c67ddf11.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFUbCykkA5vBCbvLGv6dhg7wokToVRVz9FAbgltl2uyWqKdA-YXbHVrnMVzSSTObbVvkWk7aL4f3ym1PDAemu38Wf-bv0akrtgVfu3-eEPiLO0dE0RnZPwbHXPsLLFv3bfbjySqY5FAHn46h2KyO4Ou/bqn_tl_1798617015052-2281559090624111800-5300430924805100959-848983df250790fcffb60b64c67ddf11.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 市民们兴致勃勃地在街道两旁和自家门前装点花木，营造出欢乐喜庆的氛围，共同迎接2027年的到来。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHuRvPMmVLjM_dWaiXVZrcJecTiu4mFV4_cgITw3Q_IDw%2Fbqn_tl_duc.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHuRvPMmVLjM_dWaiXVZrcJecTiu4mFV4_cgITw3Q_IDw/bqn_tl_duc.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 下龙坊海盛湖区域的巨型桃花树装饰得流光溢彩，市民纷纷在此拍照留念，定格2026年岁末的美好瞬间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGiqcVSFLJwdhwl2rpPEIKWf3qnXCc-uQ2hKtpXfJanoA%2Fbqn_tl_duc-1576.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGiqcVSFLJwdhwl2rpPEIKWf3qnXCc-uQ2hKtpXfJanoA/bqn_tl_duc-1576.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 这里已成为市民和游客迎新体验、打卡拍照的绝佳去处。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEmUJXSb0mKZ9zUoYug1ffq248kqmORQB5-OodisjuDrg%2Fbqn_tl_duc-80.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEmUJXSb0mKZ9zUoYug1ffq248kqmORQB5-OodisjuDrg/bqn_tl_duc-80.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 企业已备足货源准备在展销会上架，全力满足春节期间的消费需求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFu9nBc935UDHzVbrtvvdfGtH-re3SDDafNDWh9arGeUg%2Fbqn_tl_duc-5961.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFu9nBc935UDHzVbrtvvdfGtH-re3SDDafNDWh9arGeUg/bqn_tl_duc-5961.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 下龙Vincom购物中心已装点一新，喜迎新年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHoRAhXLjNp7dnAAMBVyTO2tH-re3SDDafNDWh9arGeUg%2Fbqn_tl_duc-8861.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHoRAhXLjNp7dnAAMBVyTO2tH-re3SDDafNDWh9arGeUg/bqn_tl_duc-8861.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 各大街道上，众多精心布置、色彩斑斓的新年打卡点，为市民和游客提供了观光游览、拍照留念的惬意空间，让大家在欢乐喜悦的氛围与美好期许中，共同定格美好瞬间，迎接2027年的到来。
 
@@ -70,7 +188,7 @@
 
 下龙湾的旅游船队正转型升级为集休闲度假、美食体验、娱乐消遣与文化探索于一体的综合性体验空间和产品。在产品创新、设施升级及服务质量提升等方面的持续发力，正不断提升遗产开发利用价值，为广宁旅游业发展注入强劲动力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGnkKgkrxb7K3hBJyWho7BpaOaeWN5x9vlpf_OLE08LxQ%2Fdu-thuyen-20261230.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGnkKgkrxb7K3hBJyWho7BpaOaeWN5x9vlpf_OLE08LxQ/du-thuyen-20261230.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 下龙湾旅游船队的现代化投入不断加大。
 
@@ -80,13 +198,13 @@
 
 近年来，投资打造大型化、现代化旅游船队的趋势愈发明显，有效提升了接待能力并满足了市场的多元化需求。仅在2026年，广宁就新投运23艘旅游船，总投资超过1.7万亿越盾。这些现代豪华游船长度超过100米，高5至6层，最多可容纳600名游客，宛如“海上漂浮酒店”，配备餐厅、娱乐区、艺术表演空间及多种度假设施。长达7至8小时的日间观光航程将游览、美食与娱乐有机结合，极大丰富了游客在海湾上的体验。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFPBtY-TEfMFW_pGzBJNQpp8ulhCWY3rxHx5U5y3ck--tuPJKpjkUAefjqHYrI7g64%2Fdu-khach-tau-du-lich-20261230.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFPBtY-TEfMFW_pGzBJNQpp8ulhCWY3rxHx5U5y3ck--tuPJKpjkUAefjqHYrI7g64/du-khach-tau-du-lich-20261230.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 国际游客在游船上享用美食。
 
 在过夜游船领域，多个高端产品持续落地。总投资约2000亿越盾的“Victorious”号游船于2026年初夏投入运营，配备四季恒温泳池及可容纳300人的活动空间。2026年11月，拥有6层甲板、41间客房的“Athena Premium”号游船开始迎客，在遗产空间中新增了日式温泉泡汤体验。目前，多艘大型游船已建成、在建或计划建造，将于近期陆续投入运营。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFvA5nOJ5SviZEHaduu9Z9Y6STo4hJnOsLAY20w1I8uMw%2Ftau-du-lich-20261230.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFvA5nOJ5SviZEHaduu9Z9Y6STo4hJnOsLAY20w1I8uMw/tau-du-lich-20261230.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 旅游船队携手打造海湾灯光秀新产品。
 
@@ -95,6 +213,90 @@
 在广宁遗产经济发展进程中，旅游船队在提高资源利用效率方面发挥着重要作用，但这一过程必须与生态保护及环境承载力管控相结合。面对近400艘游船的规模，各企业正主动提升服务标准、创新旅游产品、加强行业联动，避免陷入低价竞争，切实维护整体旅游品质。
 
 標籤：游船
+
+
+---
+### 广宁迎来2027年首批邮轮游客
+
+*2027-01-02 08:07｜新闻 - 广宁报纸*
+
+（本报讯）1月1日，在喜迎2027年的节日氛围中，下龙国际客运港迎来新年首批邮轮游客，并向游客献花表示欢迎。这批游客的到来拉开了广宁2027年国际邮轮旅游季的序幕，也为新年首日的旅游活动增添了活力。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXUkVvy3GwT6asumcGe4ApBb6tIuXKfUn8_4DSq2q-kMh02xqeQgv-nDxagD3rfo85mRs7iBtNi4aD0LeDLcrpvluqI_A9rus7TumqgFiUhu19XWWKb_tQLTSQ5fEB1uQxKFK-1Nn_h2aL6Z6dcyjf1I/1798771383088-5445268485450576100-5445268485450576100-bf7f183c0271297aa7c1f860e8ba1a8c.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+下龙国际客运港代表向Luninara号邮轮船长献花，送上新年祝福。
+
+Luninara号邮轮搭载近400名游客抵达广宁。停留期间，游客将游览下龙湾、广宁博物馆等知名景点，领略当地自然风光和人文风情，体验广宁特色旅游服务。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfNOfvtkEN8PV3_QF_XyQYSAk4pubcWd6aVzpIEUwuZ1/dsc00337.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+新年首批游客抵达下龙国际客运港。
+
+根据计划，2027年，Luninara号邮轮预计将运营7个航次，搭载游客到访广宁。国际邮轮持续到访，有助于广宁拓展客源市场，尤其是吸引更多消费能力较强的游客，同时为观光、交通、购物和旅游体验等服务的发展带来新的机遇，进一步提升广宁旅游在国际市场上的吸引力。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfNOfvtkEN8PV3_QF_XyQYQs0PyShdsdCU7B2U6nO--b/dsc00345.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+游客在广宁喜迎新年。
+
+2027年，广宁预计将接待近80艘次国际邮轮，迎来约11.63万人次邮轮游客。已登记停靠下龙国际客运港的邮轮中，包括Celebrity Solstice号、Sapphire Princess号和Adora Mediterranea号等多艘国际知名邮轮。其中，多艘邮轮计划年内多次到访下龙，充分体现了下龙对国际邮轮公司的吸引力。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXUkVvy3GwT6asumcGe4ApBbOfn4iFJKJyoFkTuTrXDTe02xqeQgv-nDxagD3rfo85mRs7iBtNi4aD0LeDLcrpvm_QULW0qi3vFjzb53PzJ2pXVSkJKb2EUZSNjcgeTap0xaALrdnyRa3H66HMZRLrVE/1798771380736-5445268485450576100-5445268485450576100-25ac5460600f558af7df2bf1001b2288.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+国际游客身着越南传统服饰奥黛，在广宁欢度新年。
+
+元旦当天迎来首批邮轮游客，为广宁旅游业带来良好开局，有助于宣传推广广宁旅游形象、拓展国际客源市场，带动当地旅游服务业发展。这也为广宁实现2027年旅游发展目标增添了动力。广宁力争全年接待游客2450万人次，其中国际游客650万人次，实现旅游总收入98万亿越盾。
+
+標籤：新年
+
+
+---
+### 新年首日，锦普港海关验放逾7.3万吨煤炭
+
+*2027-01-02 08:07｜新闻 - 广宁报纸*
+
+(本报讯）2027年新年首日，越南广宁锦普港口岸海关为自莫桑比克进口的逾7.3万吨动力煤办理了通关手续。该批货物由马绍尔群岛籍MV GLEAMSTAR轮承运，主要用于满足国内能源生产需求。这是锦普港口岸进出口活动的良好开局，也体现了海关部门积极服务企业、保障节假日期间通关顺畅的工作成效。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfNOfvtkEN8PV3_QF_XyQYQODTHK3KvizGik7pyRffBTFbLkUlqJWtnwglOm5CXwFA/dsc09898-11zon-1.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+2027年1月1日，锦普港有关职能部门代表向承运当日首批进口货物的马绍尔群岛籍MV GLEAMSTAR轮船员献花祝贺。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfNOfvtkEN8PV3_QF_XyQYTYrgI0Wq_dhlPSCjb0UO5gecTiu4mFV4_cgITw3Q_IDw/dsc09909-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXSfxL-zB24Sxcs27zWtXxS1kYAeFFfsMJ1Wnv7_bpdduecTiu4mFV4_cgITw3Q_IDw/img-4742-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+职能部门工作人员现场监管这批货物的装卸作业。
+
+1月1日上午，第八区域海关分局和锦普港口岸海关还与企业代表举行座谈，向2026年为辖区国家财政收入作出突出贡献的企业代表献花，表示祝贺。
+
+座谈会上，海关部门负责人与企业代表进行交流，了解企业新一年的生产经营计划，并表示将继续创新工作方式、提升服务质量，加强与企业的沟通联系，及时帮助企业解决办理海关手续过程中遇到的困难。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfNOfvtkEN8PV3_QF_XyQYQaISgbfrIBSJox51ICVhfoecTiu4mFV4_cgITw3Q_IDw/dsc00030-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+第八区域海关分局和锦普港口岸海关负责人与代表向2026年为辖区国家财政收入作出突出贡献的企业代表献花。
+
+根据计划，2027年1月1日当天，锦普港口岸海关预计办理5份进出口报关单，进口货物总额约6000万美元，预计征收税款1290亿越盾。
+
+2026年，经锦普港进出口的货物总额达37.71亿美元，同比增长22%；上缴国家财政的税收超过7625万亿越盾，同比增长12%，创历史新高。这一成绩为第八区域海关分局全年实现19253万亿越盾的财政收入作出了重要贡献。
+
+2027年，锦普港口岸海关力争实现近8万亿越盾的财政收入。为实现这一目标，该单位将着力培育税源，继续做好对长期在该口岸开展业务企业的服务工作，同时吸引更多新企业前来办理进出口业务。此外，还将加快推进行政手续改革，提升企业服务质量，加强与有关职能部门及港口企业的协作，共同做好进出口业务。
+
+標籤：海关
+
+
+---
+### 广宁迎来两艘国际邮轮，搭载约3400名游客
+
+*2027-01-01 15:55｜新闻 - 广宁报纸*
+
+(本报讯）年末岁尾，广宁接连迎来多艘国际邮轮，载着大批游客前来观光体验。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfNOfvtkEN8PV3_QF_XyQYSTOjhyGfUy5ST6tvo_Y6i_/dsc09948.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+邮轮游客络绎而至，即将踏上探访广宁的旅程。
+
+12月27日至29日，超豪华邮轮“银色缪斯号”（Silver Muse）在广宁停靠3天，带来约600名欧美游客。12月28日至29日，“精致至极号”（Celebrity Solstice）也相继靠港，载着来自美国、加拿大、英国、澳大利亚及欧洲等地的约2800名游客前来观光游览。据估算，2026年全年，广宁共接待国际邮轮超过70航次，游客总量约10万人次。这类客群消费能力强、体验需求多元，有力助推当地高端旅游业发展。
+
+標籤：游轮
 
 
 ---
@@ -108,13 +310,13 @@
 
 与此同时，现场还将举行祈愿国泰民安的活动，寄托对新一年平安顺遂、和谐美满的美好祝愿。组委会还将向参加活动的游客赠送“安子圣印”，作为富有精神意义的纪念礼物。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcE_qZCow_tOAfQlvLDpMgKvxKUuRWYivkz2NM2ws7XbTjBKviJc7gGXYoOr43MYntw%2Fle-hoi-phao-hoa-tren-dinh-nui-20261231.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcE_qZCow_tOAfQlvLDpMgKvxKUuRWYivkz2NM2ws7XbTjBKviJc7gGXYoOr43MYntw/le-hoi-phao-hoa-tren-dinh-nui-20261231.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 活动将于2027年1月1日0时正式开始。民众与游客将欣赏到笛子演奏、舞狮表演及长达15分钟的烟花秀。
 
 为方便民众与游客登上铜寺峰顶迎接新年，安子索道系统于2026年12月31日17时至23时59分期间实行票价五折优惠。据此，全程往返票价为每人20万越盾，单程票价为每人10万越盾。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGA4r97n0kJyqY2s5IC8X3v6xbbVuWRxmaMRMqa_FAfDA%2Fcap-treo-20261231.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGA4r97n0kJyqY2s5IC8X3v6xbbVuWRxmaMRMqa_FAfDA/cap-treo-20261231.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 2026年12月31日晚，安子索道实行票价五折优惠，服务民众与游客登上铜寺峰顶迎新年。
 
@@ -130,11 +332,11 @@
 
 12月30日晚，题为“喜迎2027年新年”的广宁一乡一品博览会开幕式在广宁市规划、展销与展览宫一层隆重举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEQcMLyLVZTH_HgLd6fOHGF6xbbVuWRxmaMRMqa_FAfDA%2Fduc-1541-20261231.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEQcMLyLVZTH_HgLd6fOHGF6xbbVuWRxmaMRMqa_FAfDA/duc-1541-20261231.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 领导代表为题为“喜迎2027年新年”的广宁一乡一品博览会剪彩开幕。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGh_qRxf-mIEj8th4SjNkUi6xbbVuWRxmaMRMqa_FAfDA%2Fduc-1565-20261231.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGh_qRxf-mIEj8th4SjNkUi6xbbVuWRxmaMRMqa_FAfDA/duc-1565-20261231.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 领导代表参观博览会各展位。
 
@@ -142,13 +344,13 @@
 
 尤为值得一提的是，除线下现场购物外，组委会还联合电信运营商和商业银行提供线上连接基础设施支持，大力推进电子商务与无现金支付，切实提升商贸交易效率，为民众和游客带来文明、便捷的购物体验。同时，这一活动也正逐步将广宁市规划、展销与展览宫一层打造成全市观光旅游线路中独具特色的购物、美食与休闲打卡目的地。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFrVxGv61xMalRNbyUAIUJq6xbbVuWRxmaMRMqa_FAfDA%2Fduc-1617-20261231.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFrVxGv61xMalRNbyUAIUJq6xbbVuWRxmaMRMqa_FAfDA/duc-1617-20261231.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 大批民众与游客前来博览会选购商品。
 
 琳琅满目的展品吸引了众多消费者驻足。现场展销的盖龙鱼露，充分满足民众春节期间的消费需求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcG4SO8l5Re_R7GM25aoyKP96xbbVuWRxmaMRMqa_FAfDA%2Fduc-1687-20261231.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcG4SO8l5Re_R7GM25aoyKP96xbbVuWRxmaMRMqa_FAfDA/duc-1687-20261231.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 姑苏干鱿鱼在博览会上亮相。除食品外，丰富多样的日用商品也同样备受民众青睐。
 
@@ -162,140 +364,6 @@
 
 
 ---
-### 广宁迎来两艘国际邮轮，搭载约3400名游客
-
-*2027-01-01 15:55｜新闻 - 广宁报纸*
-
-(本报讯）年末岁尾，广宁接连迎来多艘国际邮轮，载着大批游客前来观光体验。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXfNOfvtkEN8PV3_QF_XyQYSTOjhyGfUy5ST6tvo_Y6i_%2Fdsc09948.jpg.avif&q=75"></div>
-
-邮轮游客络绎而至，即将踏上探访广宁的旅程。
-
-12月27日至29日，超豪华邮轮“银色缪斯号”（Silver Muse）在广宁停靠3天，带来约600名欧美游客。12月28日至29日，“精致至极号”（Celebrity Solstice）也相继靠港，载着来自美国、加拿大、英国、澳大利亚及欧洲等地的约2800名游客前来观光游览。据估算，2026年全年，广宁共接待国际邮轮超过70航次，游客总量约10万人次。这类客群消费能力强、体验需求多元，有力助推当地高端旅游业发展。
-
-標籤：游轮
-
-
----
-### 新年首日，广宁各地劳动生产一派繁忙
-
-*2027-01-01 15:53｜新闻 - 广宁报纸*
-
-（本报讯)2027年元旦，广宁市各地的生产经营、工程建设和旅游服务工作紧锣密鼓地展开。从矿区、工厂到港口、口岸和施工现场，处处可见忙碌的身影。广大企业和劳动者主动作为、铆足干劲，全力以赴完成全年经济社会发展各项目标，力争2027年全市地区生产总值（GRDP）增速超过14%。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXZG3mz1X1nr1hXvUAYt-Xorl2F8-uhZ_iCEFsE1pUtd1TLnMc3FyUmbUhOQDrWvlx5OKnV6IwfY62vpE7L9SqCE%2F2aobornvrvlnvwgn0rtskexo9f6zzypc1k05kpii.jpg.avif&q=75"></div>
-
-第八区域海关分局、芒街一坊及有关职能部门的代表向2027年首批进口货物通关的进口企业献花，送上新年祝福。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXZG3mz1X1nr1hXvUAYt-XorHZN8EKfqpnExQuq0ODL6fYSzCjNrvN7D0HaCez43HwtNf14I-XlIr6XpDa8MWNDw%2F2aobornvrvquvn2eyj8ollbdwygetrhrgkt3aiju.jpg.avif&q=75"></div>
-
-2027年元旦，芒街国际口岸北仑河二桥区域货物进出口一派繁忙。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXUkVvy3GwT6asumcGe4ApBasy7Un7B1JzP8-4uYPy3yKlRBUqHBc02lSQ4Sv1Pf9NiYKYYzMDwaUx_4WMGKENxw%2F1-nha-may-det-cong-ty-tnhh-khkt-ngan-quang.jpg.avif&q=75"></div>
-
-元旦假期，银光科技有限公司的工人坚守岗位，保障纺织服装生产线稳定运行，确保订单按期交付。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXZG3mz1X1nr1hXvUAYt-XorbjySqY5FAHn46h2KyO4Ou%2F2.jpg.avif&q=75"></div>
-
-2027年1月1日清晨，越南煤炭矿产工业集团（TKV）旗下的银石仓储运输公司在斤站港为进港提货的承运方装运新年首批煤炭。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXf833eRPVjr_NEjUCE5raPT_TJ5FWi_AbQycONyA1DyzMLce85cqu9YDMycQCAauXw%2F3dd5e9356353e00db942.jpg.avif&q=75"></div>
-
-2027年1月1日，“GLEAMSTAR”轮船在锦普浮港—涅石（Hòn Nét）区域进口了73100吨煤炭。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXSfxL-zB24Sxcs27zWtXxS1tFQerLZMFbCb2Esa8Jh-H%2Fimg.jpg.avif&q=75"></div>
-
-为保障各条生产线安全稳定运行，广宁水泥与建设股份公司的管理人员和工程师在控制中心实行24小时轮班值守，节假日也不例外。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXSfxL-zB24Sxcs27zWtXxS3tqeocqjg6FVruskK3nBcc%2Fimg-1841.jpg.avif&q=75"></div>
-
-2027年元旦，广宁水泥与建设股份公司新年首批水泥和水泥熟料出厂销售，开启了充满期待的新一年生产经营。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXSfxL-zB24Sxcs27zWtXxS06y53FnH9Z0zxsh_qeM3Qf%2Fimg-3082.jpg.avif&q=75"></div>
-
-2027年新年首日，青玄集团股份公司旗下的青玄免烧砖瓦厂已是一派繁忙的生产景象。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXZG3mz1X1nr1hXvUAYt-Xoq-biWLZ3-Iw9_vKFA1f-zAHOZDyfCIWEHRgYrNjybxkwsPWaXbFG0A4J_4jQeRlyA%2F2aobornvawqf4ghxysi0r6lcewy0djfjacd7huvm.jpg.avif&q=75"></div>
-
-新年首日，各施工单位集中调配人员和机械设备，加快推进279号国道光亨交叉口路段的改造升级工程。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXZG3mz1X1nr1hXvUAYt-XopvtqVbQRaDmYHekLlSSgRxTM6i1_V5x5rJ1s2jXFLuBWaooEua83g_bQzaFJA0EE4%2F2aobornvax6uzanofw3ka7yncpwk6yfzwfm591a8.jpg.avif&q=75"></div>
-
-各承包商集中人力与机械，利用假期连续施工，加快推进从陈国檐路至邦桥的沿海道路延伸项目进度。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXZG3mz1X1nr1hXvUAYt-XoqiKQHrK9TeQC-nefn4tfQFecTiu4mFV4_cgITw3Q_IDw%2F2-cho-cai-rong.jpg.avif&q=75"></div>
-
-新年首日，云屯特区钙龙市场工程的多个作业面持续施工，确保工程按计划推进。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXSfxL-zB24Sxcs27zWtXxS0z-shYr8UQdbjhA3OvqReG%2Fimg-7230.jpg.avif&q=75"></div>
-
-元旦假期，各承包单位持续施工，加快推进338号公路改造升级工程。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXZG3mz1X1nr1hXvUAYt-XorQL-PpKlMm2tZP9WNEefWQiYCfQyOE5JIw-COwk3N9J7EOFpfXMfejDoYS0MINk-w%2F2aobornvrrygaxd2muc37vvzn3c2ia2rkwxcjqs8.jpg.avif&q=75"></div>
-
-广宁迎来2027年首批国际游客。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXZG3mz1X1nr1hXvUAYt-Xoq272HUKxnSCL5OqoTgY4T203WFs89siBz0cdQZ1GxMbJr4FxVHVvLA0VYiDJZnM2M%2F2aobornv2vhfiuunc2klgh8tzpkosczc3uxtv7om.jpg.avif&q=75"></div>
-
-广宁迎来2027年首批国际游客。
-
-標籤：新年
-
-
----
-### 广宁“2027跨年倒计时：迎春纳福·幸福相伴”音乐盛宴精彩上演
-
-*2027-01-01 08:15｜新闻 - 广宁报纸*
-
-(本报讯）12月31日晚，以“广宁喜迎2027：迎春纳福·幸福相伴”为主题的广宁2027跨年倒计时（Countdown 2027）音乐盛宴在10.30广场举行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODV1sHiyXW79o4JWCnfX5ZzA%2Fcd-11zon.jpg.avif&q=75"></div>
-
-越共中央委员、广宁市委书记、市国会代表团团长管明强与各位代表一同出席2027跨年音乐盛宴。
-
-QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播了本场盛宴。盛宴现场还与越南电视台《2027跨年倒计时——越南迎接新一天》节目的各分会场连线。该节目通过VTV3、VTV9频道和VTVgo平台播出。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODV473u69fDkk6zhj_3G53YlxSno6bXJ3o-FNf3guHc3mQ%2Fcd-8012-11zon.jpg.avif&q=75"></div>
-
-广宁市委副书记武决进与各位代表出席2027跨年音乐盛宴。
-
-活动时长150分钟。经过精心编排，音乐盛宴以舞台艺术的形式再现了广宁的发展历程，也展现了广宁人民 把家乡建设成为文明、现代化、特色鲜明的宜居城市的美好愿景。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODXo-mYVi2hBwx4_z31uIVnRxSno6bXJ3o-FNf3guHc3mQ%2Fcd-2337-11zon.jpg.avif&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODU_SIZRpKkO6u_E6d7Waq_n%2Fcd-490-11zon.jpg.avif&q=75"></div>
-
-2027跨年倒计时音乐盛宴的开场表演。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODVXBFT5ju2EIAyJPgSBAq8bxSno6bXJ3o-FNf3guHc3mQ%2Fcd-4764-11zon.jpg.avif&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODWk87A6dAXhiSvhGABYg6bNxSno6bXJ3o-FNf3guHc3mQ%2Fcd-9348-11zon.jpg.avif&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODWEbZVSa4ZGklLZ2i3BB6alRbIX0PV2liqicwxCg4uAwA%2Fcd-3810-11zon-1.jpg.avif&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODXxD-dPwSBGHVlokyvomit0RbIX0PV2liqicwxCg4uAwA%2Fcd-3128-11zon-1.jpg.avif&q=75"></div>
-
-盛宴将舞台表演与音响、灯光、屏幕影像及三维投影映射技术相结合。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODUhYm4tiAioBbzdh0nadwIFxSno6bXJ3o-FNf3guHc3mQ%2Fcd-6257-11zon.jpg.avif&q=60"></div>
-
-约3万名市民和游客来到现场，观看2027跨年音乐盛宴。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODVPlg8UHh6M7HPKS2aB0RNgxSno6bXJ3o-FNf3guHc3mQ%2Fcd-5029-11zon.jpg.avif&q=75"></div>
-
-一个个饱含情感的节目为晚会增添了艺术感染力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdh1YsRX5h4ddsXAuHqBODV0cAzto8tkApzX4H4MZJyP%2Fcd-1-11zon.jpg.avif&q=75"></div>
-
-绚丽的高空焰火点亮夜空，迎接2027年的到来。
-
-作为一项富有意义的文化艺术活动，“2027跨年倒计时”音乐盛宴为当地群众营造了欢乐振奋的节日氛围，激发了人们对广宁发展成就的自豪感，也展现了广宁充满活力、现代而又独具特色的城市形象。
-
-標籤：新年
-
-
----
 ### 以渔村文化丰富旅游体验
 
 *2026-12-30 09:34｜新闻 - 广宁报纸*
@@ -306,7 +374,7 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 这种曾是白藤江江口居民谋生工具的传统船只，经修复后已成功投入旅游开发。置身船上，游客可了解海洋文化，品茗尝饼，还可选购精致的微缩帆船模型作为纪念品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGgLrKVtRaZvdbsDz_K2MP1248kqmORQB5-OodisjuDrg%2F5888-20261230.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGgLrKVtRaZvdbsDz_K2MP1248kqmORQB5-OodisjuDrg/5888-20261230.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 三版木帆船体验及富含当地文化特色的旅游产品正日益受到游客喜爱。
 
@@ -318,7 +386,7 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 为推动这一规划落地见效，据下龙湾—安子世界遗产管理委员会消息，由市财政出资的万门水上文化中心修缮与升级改造工程正在抓紧施工。待修缮完工后，该中心将成为串联陈列展示与渔村文化体验的重要节点，帮助游客更深入地读懂遗产地居民的生活。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEdNbwwNEESJLpJ0_T_L8dA3o_7cnbn_1_ZgNWmxpWsfw%2F59-8470-20261230.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEdNbwwNEESJLpJ0_T_L8dA3o_7cnbn_1_ZgNWmxpWsfw/59-8470-20261230.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 保护渔村文化、焕活万门水上文化中心，将为开发富有遗产地特色的旅游产品开辟新路径。
 
@@ -327,68 +395,6 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 2026年前11个月，下龙湾预计接待游客316万人次，其中国际游客223万人次。广阔的市场空间对行业提出了更高要求：需加强旅游企业与民间艺人、渔民的深度联动，打造主题鲜明的精品线路，增强互动体验，充分发挥社区的主体作用。唯有如此，渔村文化方能转化为差异化竞争优势，持续厚植遗产地旅游的独特价值。
 
 標籤：渔村文化
-
-
----
-### 为进出口企业提供最大便利
-
-*2026-12-30 09:33｜新闻 - 广宁报纸*
-
-原产地证书（C/O）是进出口贸易中的必备单证，用于判定产品原产地，确保企业享受关税优惠。为贯彻落实越南政府2025年6月12日发布的关于工贸领域分权、下放权限的第146/2025/NĐ-CP号法令，广宁市工贸厅同步推出多项举措，确保C/O签发工作专业、透明、高效，助力企业用好用足关税优惠政策，提升竞争力，推动当地商品出口。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFuo_u6iSZJ-xiOfYcFqWRBjsfOlYRkJujSgV-tUUpPXvmpprp80s2I6LkXGqTsZCQ%2F88886554mxf10-03-00-20still001-20261230.jpg.avif&q=75"></div>
-
-越南航海物流股份公司广宁分公司员工在线申报C/O签发材料
-
-按照上述法令要求，工贸厅主动向市人民委员会提出建议，推动出台决定将C/O签发权限下放至本单位。自2025年10月1日起，工贸厅正式在本地开展C/O签发业务。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHyrfwSOzRKvnaBePg0KQiG4CLb7VT4K4FEQCxEn5zvlQ%2Fdsc04068-20261230.jpg.avif&q=75"></div>
-
-为确保企业C/O签发工作持续、透明、高效推进，工贸厅专门配备5名公务员负责受理和审核。岗位职责按业务环节、证书格式及目标市场明确划分，有助于工作人员精准掌握各项自由贸易协定下的原产地规则、判定标准及单证要求。
-
-此外，工贸厅主动梳理流程，最大限度压缩审批时限，将材料齐全合规的线上申请办结时间由政府规定的6个工作小时压减至2小时，方便企业统筹安排出口、交货及相关手续。针对中小企业、山区及偏远地区企业以及首次办证企业，工贸厅还主动通过电话、Zalo群组及线下窗口提供全程指导。
-
-立足毗邻中国陆路口岸的区位特点，当地许多出口商品对通关和交付时效要求较高。为此，工贸厅专门安排公务员在周末、节假日及春节期间值班值守，保障C/O受理、审核和签发不断档，确保企业及时申领原产地单证。截至2026年11月底，工贸厅已累计签发C/O单证近4万份，涉及货值超20亿美元。
-
-推进C/O签发领域的行政审批制度改革，不仅充分释放了权限下放的效能，更显著提升了政务服务水平，为持续优化营商环境、增强产业竞争力、推动广宁出口贸易高质量发展奠定了坚实基础。
-
-標籤：进出口贸易
-
-
----
-### 串联遗产之旅
-
-*2026-12-30 09:33｜新闻 - 广宁报纸*
-
-在广宁市的可持续旅游发展战略中，串联各遗产区域不仅能够拓展体验空间，更能打造出富有深度的旅游产品，全面提升目的地的价值。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHbSfa__2v-ThzgXj0L-jiwdqXLYWGAJxGEZlSEPp-a3t6P-3J25_9f2YDVpsaVrH8%2F9-dem-hoi-lang-nhay-sap-20261230.jpg.avif&q=75"></div>
-
-游客在安子名胜遗迹区体验“村寨之夜”。
-
-以下龙湾世界自然遗产为连接核心，广宁旅游业通过开通从奥仙高级客运港至拜子龙湾的旅游航线，不断拓展海岛旅游空间。自2024年起，广宁市公布了10条拜子龙湾观光线路以及3条下龙湾—拜子龙湾联动线路。这些线路将自然观光、文化朝圣与生态旅游、科考研究、历史文化价值体验以及滨海度假有机结合，全面覆盖云屯特区范围。
-
-近期，广宁新开通连接广宁下龙湾与海防兰夏湾的两天一夜、三天两夜海上航线，正逐步形成稳定且高质量的跨区域旅游产品。这不仅拓展了旅游空间、提升了体验层次，也有效延长了游客的停留时间并拉动了消费增长。
-
-凭借丰富的遗产体系，广宁同时拥有下龙湾世界自然遗产以及隶属“安子—永严—昆山、劫泊”世界文化遗产的安子名胜遗迹区，由此开辟了连接自然遗产与文化—心灵遗产的广阔空间。目前，下龙湾—安子双世界遗产联动线路已收获游客的积极反馈。下龙湾原本就拥有多元化的旅游产品体系，涵盖洞穴探秘、皮划艇体验、渔村生活探索，以及过夜游轮、海上餐厅游船和直升机空中观景等项目。
-
-2025年，下龙湾接待游客超过350万人次，直接门票收入突破1万亿越盾。与此同时，安子以文化朝圣旅游见长，并进一步向禅修、康养度假及传统文化空间复原体验等领域拓展。超过3万亿越盾的社会化投资资金，为这片旅游胜地注入了崭新面貌。
-
-尤为值得一提的是，在被联合国教科文组织列入世界遗产名录后，安子的吸引力大幅攀升。仅在2026年前4个月，该遗产地就接待了超过100万人次游客，同比翻了一番以上。在国际荣誉效应、免门票政策延续至2028年底以及基础设施和管理技术同步投入的共同推动下，安子正迎来拓展市场的新动力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEJXBpVXsKXREOnadVplj-N4CLb7VT4K4FEQCxEn5zvlQ%2Fdsc00101-20261230.jpg.avif&q=75"></div>
-
-国际游客满怀期待地开启下龙湾观光之旅。
-
-初步将这一构想变为现实的代表性产品之一，是由松林发展股份公司推出的三天两夜联动行程，将安子遗产酒店度假体验与天堂越南游轮之旅完美结合。该产品的亮点并不在于简单地拼凑两个目的地，而在于企业构建起了一条贯通始终的体验脉络——从大海到群山，从自然到文化，从休闲度假到身心康养。
-
-市场也释放出积极信号。多家旅行社评价称，安子与竹林禅派的文化故事，再叠加下龙湾的奇观魅力，对国际游客具有独特吸引力，尤其是欧洲客群——他们通常更青睐富有本土气息、具备深厚文化底蕴且与众不同的旅游体验。
-
-放眼更长远的未来，下龙湾—安子轴线有望成为核心枢纽，将遗产旅游网络进一步延伸至昆山—劫泊、永严、吉婆以及区域内其他遗产空间。这也契合构建跨区域遗产生态系统、使遗产经济成为创意经济重要组成部分的发展目标。至2030年，广宁市力争开发更多新型旅游产品，推进遗产数据数字化，加强景点承载力监测，大力发展生态旅游、循环经济与绿色交通，并持续提升与遗产相关的旅游及服务收入。
-
-然而，以联动促发展，更对保护工作提出了更高要求。对于下龙湾—拜子龙湾而言，所有新产品的开发都必须控制在生态系统的承载力红线之内，切实保护自然景观与生物多样性；对于安子而言，旅游发展必须坚守竹林佛教空间的原真性、宁静氛围与文化深度。因此，旅游业的最终目标，绝非盲目追求将尽可能多的游客涌入某一处遗产，而是在不减损遗产本身价值的前提下，让每一段旅程创造出更丰厚的价值。
-
-標籤：广宁市、遗产之旅
 
 
 ---
@@ -524,13 +530,39 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 
 ---
+### 为进出口企业提供最大便利
+
+*2026-12-30 09:33｜新闻 - 广宁报纸*
+
+原产地证书（C/O）是进出口贸易中的必备单证，用于判定产品原产地，确保企业享受关税优惠。为贯彻落实越南政府2025年6月12日发布的关于工贸领域分权、下放权限的第146/2025/NĐ-CP号法令，广宁市工贸厅同步推出多项举措，确保C/O签发工作专业、透明、高效，助力企业用好用足关税优惠政策，提升竞争力，推动当地商品出口。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFuo_u6iSZJ-xiOfYcFqWRBjsfOlYRkJujSgV-tUUpPXvmpprp80s2I6LkXGqTsZCQ%2F88886554mxf10-03-00-20still001-20261230.jpg.avif&q=75"></div>
+
+越南航海物流股份公司广宁分公司员工在线申报C/O签发材料
+
+按照上述法令要求，工贸厅主动向市人民委员会提出建议，推动出台决定将C/O签发权限下放至本单位。自2025年10月1日起，工贸厅正式在本地开展C/O签发业务。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHyrfwSOzRKvnaBePg0KQiG4CLb7VT4K4FEQCxEn5zvlQ%2Fdsc04068-20261230.jpg.avif&q=75"></div>
+
+为确保企业C/O签发工作持续、透明、高效推进，工贸厅专门配备5名公务员负责受理和审核。岗位职责按业务环节、证书格式及目标市场明确划分，有助于工作人员精准掌握各项自由贸易协定下的原产地规则、判定标准及单证要求。
+
+此外，工贸厅主动梳理流程，最大限度压缩审批时限，将材料齐全合规的线上申请办结时间由政府规定的6个工作小时压减至2小时，方便企业统筹安排出口、交货及相关手续。针对中小企业、山区及偏远地区企业以及首次办证企业，工贸厅还主动通过电话、Zalo群组及线下窗口提供全程指导。
+
+立足毗邻中国陆路口岸的区位特点，当地许多出口商品对通关和交付时效要求较高。为此，工贸厅专门安排公务员在周末、节假日及春节期间值班值守，保障C/O受理、审核和签发不断档，确保企业及时申领原产地单证。截至2026年11月底，工贸厅已累计签发C/O单证近4万份，涉及货值超20亿美元。
+
+推进C/O签发领域的行政审批制度改革，不仅充分释放了权限下放的效能，更显著提升了政务服务水平，为持续优化营商环境、增强产业竞争力、推动广宁出口贸易高质量发展奠定了坚实基础。
+
+標籤：进出口贸易
+
+
+---
 ### 借助外资项目增强工业内生动力
 
 *2026-12-29 17:10｜更新：2026-12-29 17:11｜新闻 - 广宁报纸*
 
 2026年，越南广宁市吸引外商直接投资（FDI）约19亿美元，是2025年的2.4倍。这一成绩不仅彰显了当地投资环境的强劲吸引力，也充分体现了广宁市在完善基础设施建设、拓展工业发展空间以及提升投资者服务水平方面取得的显著成效。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGGF3ixJA0mPW94UkNDdT-LGTrF1XTbovD1n5FtvXenGp7-LYKJKY2YUI16dpxonWpgHePaHQncpbHIM4yOGn8xrUncQEtKiamuwuUbV1RuJl6Yt1Qiq73tKTfCtZPPhSb9JWB_iX37nFL5KEyJt3XU%2F1798172045969-4830377833928269433-4830377833928269433-e1beab39ce354e0455507c39b7fa0e12-20261229.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGGF3ixJA0mPW94UkNDdT-LGTrF1XTbovD1n5FtvXenGp7-LYKJKY2YUI16dpxonWpgHePaHQncpbHIM4yOGn8xrUncQEtKiamuwuUbV1RuJl6Yt1Qiq73tKTfCtZPPhSb9JWB_iX37nFL5KEyJt3XU/1798172045969-4830377833928269433-4830377833928269433-e1beab39ce354e0455507c39b7fa0e12-20261229.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 北前锋工业园区基础设施正逐步完善，二次投资商正在加紧建设厂房设施以启动生产。
 
@@ -540,7 +572,7 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 扩大土地储备、加快工业园区和工业集群基础设施建设，助力广宁主动备足建设用地，为投资者选址和项目早日落地创造了便利条件。依托在交通、海港、口岸以及区域互联互通方面的既有优势，日益完善的基础设施正不断提升当地承接大型项目的能力，为打造具有竞争力的工业生产中心拓展了广阔空间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGpRL5foYfWarLe4TcTHnc6zbvXltaLwqeDtapceClRMA%2Fimage009-20261229.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGpRL5foYfWarLe4TcTHnc6zbvXltaLwqeDtapceClRMA/image009-20261229.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 成功越兴汽车厂内正在组装生产的汽车产品。
 
@@ -553,26 +585,6 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 广宁设定目标，2027年吸引外资约30亿美元。为实现这一目标，全市将充分发挥既有优势，持续提升基础设施水平和营商环境质量，确保每一个引进的项目都能助力扩大生产能力、推动技术创新并提高产品附加值，从而推动外资继续成为引领加工制造业向纵深发展的强劲引擎，全面提升全市经济的综合竞争力。
 
 標籤：外商直接投资
-
-
----
-### 2026年12月30日至2027年1月4日将举办题为“广宁喜迎2027年新年” 一乡一品博览会
-
-*2026-12-28 22:15｜新闻 - 广宁报纸*
-
-2026年12月30日至2027年1月4日，题为“广宁喜迎2027年新年” 的一乡一品博览会将在广宁市规划、会展宫一层举行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHdNckB4eq4rewpx_Igy8Lb1Aa1uUfQdM1V-Fus6Ifb-w%2Fduc-7273-20261228.jpg.avif&q=75"></div>
-
-民众与游客在“广宁喜迎2027年新年” 一乡一品博览会及区域特色产品博览会上选购商品。
-
-本届博览会共设200个标准展位，集中推介广宁市“一乡一品”产品和特色产品，以及国内外各省市的一乡一品产品与区域特色产品；展示推介当地潜力、优势及特色旅游、服务产品；展销广宁市工业品、手工艺品和农村特色产品。
-
-博览会 有望汇集种类丰富、特色鲜明的一乡一品产品和区域特产，充分满足民众岁末购物需求，如平辽蕉芋粉丝、下龙墨鱼饼、嫦娥茶、巴扯金花茶等。
-
-“广宁喜迎2027年新年” 一乡一品博览会是广宁市2026年岁末及春节期间刺激消费、拓展市场、促进贸易系列活动之一。此次活动旨在搭建对接推介与宣传平台，切实推动广宁市一乡一品产品和特色产品销售，打造特色“旅游目的地”，更好满足市内外民众和游客的消费与购物需求。
-
-標籤：一乡一品博览会
 
 
 ---
@@ -682,38 +694,6 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 
 ---
-### 2026年广宁市陆魂油茶花节在陆魂乡拉开帷幕
-
-*2026-12-21 08:51｜新闻 - 广宁报纸*
-
-（本报讯）12月19日，2026年广宁市陆魂油茶花节在陆魂乡正式拉开帷幕。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q8uitS1lrDCnVcNGLFoaQ3A%2F1.jpg.avif&q=70"></div>
-
-2026年广宁市陆魂油茶花节
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q8r8g2fFjacp0jFjVvveXOF%2F2.jpg.avif&q=75"></div>
-
-开幕式活动中的天琴弹唱表演节目。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q90tyxAd-RJlFlnYTYm6kyz%2F3.jpg.avif&q=75"></div>
-
-各村屯参加“新米饭美食大赛”，展示当地传统美食和独具特色的饮食文化。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q9NNMw8Yg9LuEzVneqw0JT-%2F4.jpg.avif&q=75"></div>
-
-运动员们在2026年广宁市少数民族体育比赛中展开角逐。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q8R5fIYEpsHXyLO_5Y94ww0%2F5.jpg.avif&q=75"></div>
-
-游客在陆魂乡游览，欣赏洁白的油茶花。
-
-2026年陆魂油茶花节活动丰富多彩。开幕式上，一场深深植根于当地各民族文化特色的文艺演出精彩上演，众多当地艺人和演员参与其中。节日期间，还举办了丰富多样的体验活动和地方特色产品展示活动。体育赛事同样精彩纷呈，其中最引人注目的是2026年广宁市少数民族传统体育比赛，设有抛绣球、推棍、弩射、拔河和山地越野跑等5个比赛项目。此外，2026年广宁市少数民族女子足球锦标赛（公开赛）以及各类民间游戏也为节日增添了浓厚的交流互动和团结友好氛围。
-
-標籤：油茶花节
-
-
----
 ### 广宁准备就绪，迎接2027年迎新系列活动
 
 *2026-12-29 17:12｜新闻 - 广宁报纸*
@@ -722,13 +702,13 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 本次迎新演唱会以“广宁市迎接2027年——春禄·幸福”为主题，预计参加规模约3万人。演唱会汇聚众多越南顶尖艺人，计划于12月31日21时30分在下龙坊“10·30”广场拉开帷幕，并一直持续至新年零点跨年时刻。为方便市民和游客入场，组委会将于12月31日14时起在“10·30”广场各入口处免费发放手环。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGx5An1S5irGGK5fY1ELPIqZGzuIG02LhoPQt4Mtyum-WvQsrdwvkV8UOcGqoHfryztHlTfwO3uTwpdFk2vhk_y5PAOSKpbpzka4qG2FZt1JRsb9RYEs8SHrjYaEJBTCmr9JWB_iX37nFL5KEyJt3XU%2F1798450142334-5445268485450576100-5445268485450576100-3cad1aa9b7c538bf1bbcdf212d5b1f59-20261229.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGx5An1S5irGGK5fY1ELPIqZGzuIG02LhoPQt4Mtyum-WvQsrdwvkV8UOcGqoHfryztHlTfwO3uTwpdFk2vhk_y5PAOSKpbpzka4qG2FZt1JRsb9RYEs8SHrjYaEJBTCmr9JWB_iX37nFL5KEyJt3XU/1798450142334-5445268485450576100-5445268485450576100-3cad1aa9b7c538bf1bbcdf212d5b1f59-20261229.jpg.avif?w=800&ssl=1&quality=50"></div>
 
 演唱会时长150分钟，融合了现代演艺科技，涵盖歌舞、杂技、情景舞台剧等多种艺术形式，并结合电子音乐、声光电特效、大屏投影以及Mapping光影技术。特别是迎新高空烟花秀预计将成为最大亮点，吸引大批市民和游客驻足观赏。
 
 为做好充分准备，连日来，数百名演职人员正加紧开展合练。舞台、看台以及音响、灯光等技术设备均已同步推进安装调试，确保为晚会的圆满成功提供最优保障。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGURcH6_dwOOFmz4sX0g-2OzbvXltaLwqeDtapceClRMA%2Fdsc09630-20261229.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGURcH6_dwOOFmz4sX0g-2OzbvXltaLwqeDtapceClRMA/dsc09630-20261229.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 恒娥茶业有限责任公司正积极备货，准备在2027年迎新“一乡一品”博览会上进行推介
 
@@ -746,7 +726,7 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 活动将于16时30分持续至22时，期间将开展一系列节庆活动、礼品派送及迎新氛围体验。游客将置身于游船派对之中，在世界遗产海湾的怀抱里尽享音乐与娱乐盛宴。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHgc6yHoBfN0tdEhDM9gqw0FAAdN8Mh3t8XDYYAtbLACw%2F33333333-20261224.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHgc6yHoBfN0tdEhDM9gqw0FAAdN8Mh3t8XDYYAtbLACw/33333333-20261224.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 2026年10月20日，游船燃放烟花庆祝越南妇女节。
 
@@ -766,15 +746,15 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 值此圣诞节暨迎接2027年新年之际，12月24日晚，拜寨坊举办了“闪耀拜寨·喜迎2027年广宁市”文艺演出。越共中央委员、市委书记、市国会代表团团长管明强，市人民议会、市国会代表团、市各厅局、部门、团体领导以及拜寨坊领导出席活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGNM2oCEOnX9rAmXpYPbEl7rk6A4PZKwa4lwXqQdgJ8Wg%2Fanh-6015-20261226.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGNM2oCEOnX9rAmXpYPbEl7rk6A4PZKwa4lwXqQdgJ8Wg/anh-6015-20261226.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 越共中央委员、市委书记、市国会代表团团长管明强及各位代表出席文艺演出。
 
 以“闪耀拜寨·喜迎2027年广宁市”为主题，本次演出汇聚了坊内专业及业余舞者、歌手，呈现了一场音乐与舞蹈和谐融合的活力艺术盛宴。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGAFXpyvYjFYIt77vt3dxej248kqmORQB5-OodisjuDrg%2Fbai-chay-8536.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGAFXpyvYjFYIt77vt3dxej248kqmORQB5-OodisjuDrg/bai-chay-8536.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEJeP1t7HvWPU3vC_lGMxQa248kqmORQB5-OodisjuDrg%2Fbai-chay-5861.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEJeP1t7HvWPU3vC_lGMxQa248kqmORQB5-OodisjuDrg/bai-chay-5861.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 “闪耀拜寨·喜迎2027年广宁市”文艺演出上的精彩节目。
 
@@ -784,7 +764,7 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 此外，现代民族服饰秀、艺术杂技表演等也成为吸睛亮点，赢得了现场众多观众的热烈欢呼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcH0VBq25TMyA5GGsTeS3YVW248kqmORQB5-OodisjuDrg%2Fbai-chay-2522.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcH0VBq25TMyA5GGsTeS3YVW248kqmORQB5-OodisjuDrg/bai-chay-2522.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 演出汇聚了专业及业余舞者、歌手，营造出充满活力的艺术空间。
 
@@ -792,7 +772,7 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 本次演出的创新亮点在于将文艺演出与欢聚畅饮啤酒及品尝特色美食相结合，为市民和游客带来多元化的娱乐与文化体验。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFJEWzDaM-ASGO4BxqnDQC0%2Fbai-chay.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFJEWzDaM-ASGO4BxqnDQC0/bai-chay.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 璀璨的烟花表演为文艺演出画上圆满句号。
 
@@ -808,7 +788,7 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 12月24日晚，广宁市拜寨坊将迎来洋溢着热烈气氛的圣诞之夜，以“璀璨拜寨——平安圣诞——喜迎2027新年”为主题的特别文艺演出在此盛大举行。活动汇聚众多知名艺术家与歌手，呈现精彩纷呈的文艺节目及丰富的社区互动体验，压轴环节的高空烟花秀预计将为广大市民和游客献上一场充满温情与感动的圣诞狂欢。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFowxEdxI54b4yEOgAVuTAaUHUv2hveA1CJg_HGKG4Kdg%2Fimage6-20261224.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFowxEdxI54b4yEOgAVuTAaUHUv2hveA1CJg_HGKG4Kdg/image6-20261224.jpg.avif?w=800&ssl=1&quality=60"></div>
 
 本次活动适逢圣诞佳节与2027新年即将到来之际举办，旨在营造充满活力的社区文化艺术空间，进一步丰富群众的文娱生活，同时积极推介拜寨这一广宁市在年末节日季极具吸引力的旅游目的地形象。
 
@@ -816,7 +796,7 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 值得一提的是，现场还将通过“铃儿响叮当”互动节目进一步传递浓浓的圣诞气息。多位圣诞老人将亲临现场，与观众近距离互动并派发圣诞礼物，带来温馨而充满惊喜的难忘瞬间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHz-h0xhAuNf2H7tDHRTesCUHUv2hveA1CJg_HGKG4Kdg%2Fimage3-20261224.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHz-h0xhAuNf2H7tDHRTesCUHUv2hveA1CJg_HGKG4Kdg/image3-20261224.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 除了精彩的舞台演出，“璀璨拜寨”还专门设置了互动体验空间，鼓励参与者彼此连接、分享喜悦，共同珍藏年末的美好回忆。
 
@@ -836,7 +816,7 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 12月25日下午，在广宁市，由越南广宁市边防部队指挥部指挥长阮光和大校率领的代表团，与由中国广西边防部队队长徐兴锦大校率领的代表团举行2026年年度工作会谈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEu6xSI0iUlkOPF628QLIjNHcpSw68AJxDF28QP8hnqZQ%2F1-9783-20261227.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEu6xSI0iUlkOPF628QLIjNHcpSw68AJxDF28QP8hnqZQ/1-9783-20261227.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 越南广宁市边防部队代表团迎接中国广西边防部队代表团
 
@@ -844,19 +824,19 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 2026年，广宁市边防部队指挥部与广西边防部队密切协作，有效落实了陆地边界三个法律文件、《关于北仑河口地区自由航行协定》、两国国防部边防合作协议及已签署的双边会谈纪要等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGNo3MH5MyvjRw6275h11kLHcpSw68AJxDF28QP8hnqZQ%2F2-1879-20261227.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGNo3MH5MyvjRw6275h11kLHcpSw68AJxDF28QP8hnqZQ/2-1879-20261227.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 信息通报机制得到常态化维持，有助于及时处置突发事件，维护边境地区安全与秩序，并为双方经济社会发展创造有利条件。
 
 过去一年，双方突出亮点在于协同筹备并圆满保障了在广宁市举办的第十次越中边境国防友好交流活动。两国边防力量还联合开展5次双边巡逻并同步进行法治宣传，共45人参加；坚持常态化边防屯级巡逻；加强边界通视道清理监督，并持续深化10对“村—村”、“镇—乡”友好结对机制。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcF_ntxewp24qnHQMkaR5eC1HcpSw68AJxDF28QP8hnqZQ%2F3-2331-20261227.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcF_ntxewp24qnHQMkaR5eC1HcpSw68AJxDF28QP8hnqZQ/3-2331-20261227.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 双方代表团团长签署会谈纪要
 
 会上，双方就今后一个时期重点合作内容深入交换意见并达成广泛共识，包括：加大对边民的法治宣传力度；巩固双边巡逻和热线联络机制；协同监督施工并保护界河护岸工程；联合开展防灾减灾、疫情防控及应急搜救工作。双方还将严厉打击涉毒、拐卖人口及非法出入境等跨境违法犯罪活动。同时，双方一致同意严格执行《关于北仑河口地区自由航行协定》，加强对两国渔民的宣传引导，本着人道主义和友好精神妥善处置有关违规行为。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcH8XB8viHyo0RwPwgpEuQHFHcpSw68AJxDF28QP8hnqZQ%2F4-1759-20261227.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcH8XB8viHyo0RwPwgpEuQHFHcpSw68AJxDF28QP8hnqZQ/4-1759-20261227.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 广宁市边防部队指挥部指挥长阮光和大校向中方代表团赠送纪念品。
 
@@ -872,17 +852,17 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 12月25日，由越南广宁市工贸厅率领的工作代表团与中国广西壮族自治区防城港市人民政府举行会谈，就推动建设中国东兴—越南芒街跨境经济合作区进行交流。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEhi3qL5n0FzHwwbQkjkguFrk6A4PZKwa4lwXqQdgJ8Wg%2Fduc-0855-20261226.jpg.avif&q=75"></div><p align="center"><em>会谈现场。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEhi3qL5n0FzHwwbQkjkguFrk6A4PZKwa4lwXqQdgJ8Wg/duc-0855-20261226.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>会谈现场。</em></p>
 
 截至目前，越南工贸部与中国商务部工作组已举行两轮谈判，取得诸多积极成果，逐步缩小了政府间协议草案中的分歧。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHUVnBzlD2i7GHdwrA6Ub49rk6A4PZKwa4lwXqQdgJ8Wg%2Fduc-0884-20261226.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHUVnBzlD2i7GHdwrA6Ub49rk6A4PZKwa4lwXqQdgJ8Wg/duc-0884-20261226.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 广宁市工贸厅厅长胡光辉在会谈上发言。
 
 广宁市方面主动梳理规划，研究合作区的选址、范围、面积、产业发展方向、基础设施互联互通及管理机制等方案，并与工贸部密切配合完善政府间协议草案。 在梳理芒街口岸经济区规划、现状条件、基础设施互联互通能力以及工业、贸易、服务、物流发展用地的基础上，广宁市研究了合作区建设方案，总规划面积约1,339公顷，划分为3个与东兴市接壤的区域。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFCIk_Em_Tt4RyLYJke02iIrk6A4PZKwa4lwXqQdgJ8Wg%2Fduc-0902-20261226.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFCIk_Em_Tt4RyLYJke02iIrk6A4PZKwa4lwXqQdgJ8Wg/duc-0902-20261226.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 广西壮族自治区商务厅副厅长陈彦宇在会谈上发言。
 
@@ -904,7 +884,7 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 广宁市人民委员会副主席武氏梅英表示，近年来，越南广宁与中国广西密切配合，在经贸、旅游、文化及人文交流等领域取得了务实的合作成效。在这一合作关系中，文化、艺术与旅游发挥着尤为重要的作用，是连接民心与民心的桥梁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGxlvzQngRIEJ0EyVlM__Ri%2Fvt1.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGxlvzQngRIEJ0EyVlM__Ri/vt1.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 由音乐家德郑作曲、黎自明填越南语词、梁天宇填中文词的歌曲《友谊之河》，在歌手玉河、乔明的深情演绎以及小提琴独奏和舞蹈团的配合下，拉开了晚会的帷幕。
 
@@ -914,7 +894,7 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 广宁艺术家带来了舞蹈《东北色彩》，生动刻画了平辽地区的山间晨曦与芦苇花海，以及山只族的节庆活动和推棍、拔河、足球等传统体育项目。歌曲《圣境》（杜和安作曲）展现了安子山云雾缭绕的奇幻意境。歌舞表演《海上定情》再现了下龙湾畔熙熙攘攘、充满活力的撒网捕鱼劳动场景。穿插其间的广西艺术家节目同样精彩纷呈：舞蹈《春江水》重现了春日采茶的优美画面，器乐合奏《火之舞》《马骨胡天歌弦乐》《天曲》则充分汲取了壮族民歌的艺术精髓。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGAN4sY_UeyV3WX0mm2PINS%2Fvt2.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGAN4sY_UeyV3WX0mm2PINS/vt2.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 两国模特同台展示民族服饰。
 
@@ -922,7 +902,7 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 这场文艺演出是一场文化色彩与艺术心灵的盛会，成为一座稳固的文化桥梁，助力两地友好合作关系不断向纵深发展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEuCG0ogHfunHKzGkwkBVkQ%2Fvt3.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEuCG0ogHfunHKzGkwkBVkQ/vt3.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 文艺演出在两国歌手共同唱响的《广宁—广西友谊之歌》中圆满落幕。
 
@@ -938,13 +918,13 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 （本报讯）12月18日，越南广宁市边防部队指挥部代表团与中国广西出入境边防检查总站代表团在芒街一坊举行会谈，就如何协同推进越南芒街与中国东兴智慧国际口岸建设交换意见。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTdUFOXFBTzk5knkuZUJugXbjySqY5FAHn46h2KyO4Ou%2F1.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTdUFOXFBTzk5knkuZUJugXbjySqY5FAHn46h2KyO4Ou/1.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXduNCWMSbDlq7XUPXgku0R3bjySqY5FAHn46h2KyO4Ou%2F3.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXduNCWMSbDlq7XUPXgku0R3bjySqY5FAHn46h2KyO4Ou/3.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 会谈中，广宁市边防部队代表建议双方就自助通道查验机制达成一致，并依据有关法律规定，结合生物识别数据和电子身份信息，明确外国人出入境条件。广宁方面还建议双方通过热线电话、往来公函和会谈等渠道，定期或根据需要随时互通信息，内容包括智慧口岸建设进展、打击犯罪和追捕犯罪嫌疑人、经口岸接收和移交人员，以及出入境和进出口政策等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdPxk4AwgpfTZbPsy0qkWGfbjySqY5FAHn46h2KyO4Ou%2F6.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdPxk4AwgpfTZbPsy0qkWGfbjySqY5FAHn46h2KyO4Ou/6.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 会谈结束后，双方代表合影留念。
 
@@ -960,43 +940,43 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 （本报讯）12月18日晚，以“广宁—广西：欢聚一堂 共绽光彩”为主题的2026年越南广宁与中国广西文艺演出在广宁市规划、展览与博览会宫举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTdUFOXFBTzk5knkuZUJugWcn-gnFUWoWTNFNJ0pKR-cecTiu4mFV4_cgITw3Q_IDw%2F1d0a1223-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTdUFOXFBTzk5knkuZUJugWcn-gnFUWoWTNFNJ0pKR-cecTiu4mFV4_cgITw3Q_IDw/1d0a1223-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 广宁市委委员、市人民委员会副主席武氏梅英出席活动。广宁市有关部门、地方、机关、学校和武装力量单位的代表以及众多观众一同观看了演出。中方出席活动的有广西艺术团团长何晓平，以及随团前来的艺术家、歌手和演员。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXckSxXNk_9F45gcL2iygiZbIq4jPUdekZ_2YW9NDPcTNecTiu4mFV4_cgITw3Q_IDw%2Fimg-6128-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXckSxXNk_9F45gcL2iygiZbIq4jPUdekZ_2YW9NDPcTNecTiu4mFV4_cgITw3Q_IDw/img-6128-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 广宁市委委员、市人民委员会副主席武氏梅英致欢迎辞。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXckSxXNk_9F45gcL2iygiZa_H6a5yv2n_MSlyUwQkopbecTiu4mFV4_cgITw3Q_IDw%2Fimg-6098-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXckSxXNk_9F45gcL2iygiZa_H6a5yv2n_MSlyUwQkopbecTiu4mFV4_cgITw3Q_IDw/img-6098-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 与会代表和众多观众观看演出。
 
 活动中，武氏梅英向来自中国广西壮族自治区的各位代表、艺术家和演员表示热烈欢迎。她表示，此次文艺演出是两地特色文化交相辉映、艺术家以艺会友、两地人民增进友谊的美好契机。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXckSxXNk_9F45gcL2iygiZbv5TNZC70I37RGxJtFLwVoecTiu4mFV4_cgITw3Q_IDw%2Fimg-6228-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXckSxXNk_9F45gcL2iygiZbv5TNZC70I37RGxJtFLwVoecTiu4mFV4_cgITw3Q_IDw/img-6228-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 广西艺术团表演舞蹈《春江水》。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTdUFOXFBTzk5knkuZUJugWK5lFiZLK37ImQAynmG_lDecTiu4mFV4_cgITw3Q_IDw%2F1d0a1282-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTdUFOXFBTzk5knkuZUJugWK5lFiZLK37ImQAynmG_lDecTiu4mFV4_cgITw3Q_IDw/1d0a1282-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 广西艺术团表演民族器乐合奏《火之舞》。
 
 演出将音乐、舞蹈与现代舞台技术相结合，通过精心编排的声乐、舞蹈和器乐节目，充分展现两地鲜明的文化特色。双方艺术家同台献艺，成为演出的一大亮点。《友谊之河》、独弦琴独奏、古筝合奏以及民族服饰展示等节目，生动展现了两地文化交融和人民之间的深厚情谊。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXckSxXNk_9F45gcL2iygiZZNGL89TAjZMumHmVhXszXuecTiu4mFV4_cgITw3Q_IDw%2Fimg-6172-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXckSxXNk_9F45gcL2iygiZZNGL89TAjZMumHmVhXszXuecTiu4mFV4_cgITw3Q_IDw/img-6172-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 歌手郭梅诗演唱已故作曲家杜和安创作的歌曲《圣境》。
 
 此次演出是响应“2026—2027年越中旅游合作年”的活动之一，有助于加强两地文化艺术交流，巩固两地人民的友谊，增进相互了解，进一步拉近彼此的距离。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXckSxXNk_9F45gcL2iygiZYVNlRJBUpK7Xl2_oV5N_qSecTiu4mFV4_cgITw3Q_IDw%2Fimg-6215-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXckSxXNk_9F45gcL2iygiZYVNlRJBUpK7Xl2_oV5N_qSecTiu4mFV4_cgITw3Q_IDw/img-6215-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 广宁市艺术剧院演员表演海上情歌歌舞节目。
 
 此次演出为展示广宁和广西独具特色的文化艺术、自然风光和人文风貌提供了契机，也为双方艺术家交流经验、共同创作和同台演出创造了条件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTdUFOXFBTzk5knkuZUJugVoay9UKcwgTpoBRdBPAqLhWiflWO1AVanvzcdz6nnpIy4MyXiSpGwvjUxTGohxdUz5Sel_ETClcQNQiLE9gx_T2wNuZH-U1CnwLXDWh71nxv5gBUkKmnsubOw5yHH4S8c%2F1797607239990-1075973786979892553-1075973786979892553-10491e64ad842c046c29391270d058fb-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTdUFOXFBTzk5knkuZUJugVoay9UKcwgTpoBRdBPAqLhWiflWO1AVanvzcdz6nnpIy4MyXiSpGwvjUxTGohxdUz5Sel_ETClcQNQiLE9gx_T2wNuZH-U1CnwLXDWh71nxv5gBUkKmnsubOw5yHH4S8c/1797607239990-1075973786979892553-1075973786979892553-10491e64ad842c046c29391270d058fb-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 两地代表和艺术家共同高歌《广宁—广西友谊之歌》。
 
@@ -1012,45 +992,45 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 （本报讯）12月6日凌晨，“山巅铜寺迎日出”活动在越南广宁市安子山历史遗迹及风景名胜区铜寺山巅举行。本次活动由安子坊人民委员会、越南佛教教会广宁市分会、下龙湾—安子山世界遗产管理委员会与松林发展股份公司联合举办，旨在庆祝11月24日“越南文化日”，并纪念陈仁宗佛皇涅槃718周年（1308—2026年）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXamcvBKEiEr_jrejPEsLALscZJu5MwQibU5cIY6wEYTVJ0PqkbuRKrlMpRcdU32nSf37jBG9tQ7IT5mkiO2-i3J2v5CBviVYdf1DDUHViore%2F939720286-1609629064531007-2856640876673656062-n-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXamcvBKEiEr_jrejPEsLALscZJu5MwQibU5cIY6wEYTVJ0PqkbuRKrlMpRcdU32nSf37jBG9tQ7IT5mkiO2-i3J2v5CBviVYdf1DDUHViore/939720286-1609629064531007-2856640876673656062-n-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 一大早，众多代表、僧尼、佛教信众、民众和游客乘坐缆车上山，随后沿着薄雾笼罩的石阶拾级而上，齐聚安子山巅。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTViFsMl43w-fShXWTqNWBR8LnGCVNk-6hbptKx-ymRbecTiu4mFV4_cgITw3Q_IDw%2Fimg-4652-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTViFsMl43w-fShXWTqNWBR8LnGCVNk-6hbptKx-ymRbecTiu4mFV4_cgITw3Q_IDw/img-4652-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTViFsMl43w-fShXWTqNWBQHrUGoe-vVQZ0NYNsmtJOhFbLkUlqJWtnwglOm5CXwFA%2Fimg-5399-11zon-1.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTViFsMl43w-fShXWTqNWBQHrUGoe-vVQZ0NYNsmtJOhFbLkUlqJWtnwglOm5CXwFA/img-5399-11zon-1.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 仪式开始前，在典礼现场及陈仁宗佛皇塑像周围，与会代表、共青团员、青年和游客手持国旗，一面面鲜艳的红旗格外醒目。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTViFsMl43w-fShXWTqNWBT0pN0Bj9HjYns21KSwPBGoecTiu4mFV4_cgITw3Q_IDw%2Fimg-4964-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTViFsMl43w-fShXWTqNWBT0pN0Bj9HjYns21KSwPBGoecTiu4mFV4_cgITw3Q_IDw/img-4964-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXamcvBKEiEr_jrejPEsLALvh5qsrNUG3ve5id-gjz8tcaNfFQ_jkzfRVvOBIfUn2CD5adXE5-jKbNyYBgnJLnH92v5CBviVYdf1DDUHViore%2F936722254-1534786525224488-6292704441835507895-n-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXamcvBKEiEr_jrejPEsLALvh5qsrNUG3ve5id-gjz8tcaNfFQ_jkzfRVvOBIfUn2CD5adXE5-jKbNyYBgnJLnH92v5CBviVYdf1DDUHViore/936722254-1534786525224488-6292704441835507895-n-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 仪式上，数千人肃立于云雾缭绕的山巅，目光齐齐投向迎风飘扬的金星红旗，齐声高唱国歌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTViFsMl43w-fShXWTqNWBT_m5sgyR7U-rlr0UJ9azccFbLkUlqJWtnwglOm5CXwFA%2Fimg-5110-11zon-1.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTViFsMl43w-fShXWTqNWBT_m5sgyR7U-rlr0UJ9azccFbLkUlqJWtnwglOm5CXwFA/img-5110-11zon-1.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 越南纪录组织代表向活动组委会颁发越南纪录证书，认证本次活动创下“安子山顶铜寺向国旗敬礼，齐唱国歌，参与人数最多”的纪录。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTViFsMl43w-fShXWTqNWBThQ5z4hZxbpqQcuaoUA5XXecTiu4mFV4_cgITw3Q_IDw%2Fimg-5006-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTViFsMl43w-fShXWTqNWBThQ5z4hZxbpqQcuaoUA5XXecTiu4mFV4_cgITw3Q_IDw/img-5006-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 来自广宁矿区的歌手胡琼香深情演唱歌曲《圣境》，以歌声礼赞佛教圣地的庄严之美，讴歌安子山竹林禅派的思想价值。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTViFsMl43w-fShXWTqNWBTVcHPz27VaXvu3WA5vM6frecTiu4mFV4_cgITw3Q_IDw%2Fimg-5230-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTViFsMl43w-fShXWTqNWBTVcHPz27VaXvu3WA5vM6frecTiu4mFV4_cgITw3Q_IDw/img-5230-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 辉英歌手演唱歌曲《神圣的安子山》。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXfjb7zh2_7t-bV9a_unyIBTrUMHEu-NxnxcF1bpmHur8OtR6pCtH1ZYPqQgUmiPLeMmScQ4suYMNUMlgtnOc2DYe42fEWDtGr3cYgK7ugN2dL97DXy6_asmqrxT9GJ7Yy-XoZyqzdsodaAQtlVaG7eU%2F1796517904664-2088294943275380667-4393741527670148537-4ad96860490ff9030cbc83a4754683ed-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfjb7zh2_7t-bV9a_unyIBTrUMHEu-NxnxcF1bpmHur8OtR6pCtH1ZYPqQgUmiPLeMmScQ4suYMNUMlgtnOc2DYe42fEWDtGr3cYgK7ugN2dL97DXy6_asmqrxT9GJ7Yy-XoZyqzdsodaAQtlVaG7eU/1796517904664-2088294943275380667-4393741527670148537-4ad96860490ff9030cbc83a4754683ed-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 与广宁艺术家们文艺演出在歌曲《广宁迈入新时代》的歌声中落下帷幕。共同献上了精彩纷呈的文艺演出
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTViFsMl43w-fShXWTqNWBTBLdrcC1XblVeGsEPhiCNvecTiu4mFV4_cgITw3Q_IDw%2Fimg-4830-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTViFsMl43w-fShXWTqNWBTBLdrcC1XblVeGsEPhiCNvecTiu4mFV4_cgITw3Q_IDw/img-4830-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 与会代表、越南佛教教会代表和参演艺术家合影留念。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTViFsMl43w-fShXWTqNWBTGe1y6UwdnAHqW1oyryVv1ecTiu4mFV4_cgITw3Q_IDw%2Fimg-5452-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTViFsMl43w-fShXWTqNWBTGe1y6UwdnAHqW1oyryVv1ecTiu4mFV4_cgITw3Q_IDw/img-5452-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXamcvBKEiEr_jrejPEsLALtmxSaL2fZB8aaq1oKlQsSir3XKw3VkX5UkTFQZfH1rmq5ZpPqCZECZyucGb9SzcyF2v5CBviVYdf1DDUHViore%2F941123373-1194129179667031-2245368180181771237-n-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXamcvBKEiEr_jrejPEsLALtmxSaL2fZB8aaq1oKlQsSir3XKw3VkX5UkTFQZfH1rmq5ZpPqCZECZyucGb9SzcyF2v5CBviVYdf1DDUHViore/941123373-1194129179667031-2245368180181771237-n-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 向国旗敬礼仪式结束后，年轻人笑容满面，纷纷在铜寺旁拍照留念，记录下这一难忘时刻。
 
@@ -1068,25 +1048,25 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 东五乡的梯田主要分布在溪六、溪乐、溪岸等村寨。依山势层层叠叠铺展在山坡上的金色梯田间，身着靛蓝色传统服饰的山子族妇女忙碌的身影若隐若现，与绚烂金黄的稻浪交相辉映。这幅极具艺术美感的丰收画卷，吸引着四面八方的游客慕名前来观光体验。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-8ksM6RRueVICNNOSHgGfkd%2Fxddn1.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-8ksM6RRueVICNNOSHgGfkd/xddn1.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 稻熟时节的东五梯田宛如一幅巨型画卷。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9wQbAXDOWopwp7L2grnGfv%2Fxdn2.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9wQbAXDOWopwp7L2grnGfv/xdn2.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-8oWzcaJys21PZUiLkbxpXZ%2Fxdn3.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-8oWzcaJys21PZUiLkbxpXZ/xdn3.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 云雾缭绕间，金黄的梯田若隐若现。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9hAl5jTpsqIielFfxt8gtI%2Fxdn5.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9hAl5jTpsqIielFfxt8gtI/xdn5.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 山子族少女脸上洋溢着丰收的喜悦。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-_2MKP-C5pnrI7ll5fyeREb%2Fxdn4.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-_2MKP-C5pnrI7ll5fyeREb/xdn4.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 山子族妇女一袭靛蓝传统衣衫，在金色稻浪的映衬下格外亮眼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg--MuWzQL64YxiicpblK1_baM50GmqQ1Evw-FgUu5S4amQ%2Fanh-6928-20261126.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg--MuWzQL64YxiicpblK1_baM50GmqQ1Evw-FgUu5S4amQ/anh-6928-20261126.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 直接在山坡梯田上脱粒打谷。
 
@@ -1100,43 +1080,43 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 （本报讯）传承矿区一代代工人“纪律与同心”的优良传统，如今的矿工们依然日夜坚守井下，征服深层煤炭。在广宁矿区地下深处的巷道里，矿工头盔上的灯光闪烁，宛如夜幕中的点点繁星。每一个生产班次，矿工们辛勤劳作，熟练掌握技术，采出一吨吨煤炭，为祖国繁荣富强作贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXXF1FlmIWFmxZrk2uX62ig5Hbo5PpHxojML_lEqSqJ62ecTiu4mFV4_cgITw3Q_IDw%2F0j2a2382-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXF1FlmIWFmxZrk2uX62ig5Hbo5PpHxojML_lEqSqJ62ecTiu4mFV4_cgITw3Q_IDw/0j2a2382-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 河林煤矿的立井系统和地面生产区，也是矿工们开启征服深层煤炭征程的地方。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXXHBoaERc3uuGy2JFVcnk527Q9CI378su4QRG7O-yjta%2F8-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXHBoaERc3uuGy2JFVcnk527Q9CI378su4QRG7O-yjta/8-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 上岗前，矿工们坚定决心、凝聚合力，让“纪律与同心”精神熠熠生辉。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXczNyTSaMmk9zrsFc7PQcp67Q9CI378su4QRG7O-yjta%2F3-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXczNyTSaMmk9zrsFc7PQcp67Q9CI378su4QRG7O-yjta/3-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 下龙煤炭公司的工人操作钻机，加固巷道，为井下采煤作业提供安全保障。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXczNyTSaMmk9zrsFc7PQcp4kn-_KERFYOnAGeHgDgGjU%2F3-1-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXczNyTSaMmk9zrsFc7PQcp4kn-_KERFYOnAGeHgDgGjU/3-1-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 随着开采深度不断增加，矿工们在每一个生产操作环节默契协作、密切配合，保障作业安全，提高劳动生产率。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXXF1FlmIWFmxZrk2uX62ig6YjSWEdpfRBIMkYk7DT_q5ecTiu4mFV4_cgITw3Q_IDw%2F0j2a3656-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXF1FlmIWFmxZrk2uX62ig6YjSWEdpfRBIMkYk7DT_q5ecTiu4mFV4_cgITw3Q_IDw/0j2a3656-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 在井下采煤工作面，矿工们始终团结一心，主动寻求破解困难的办法，确保生产安全高效。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXRTAgsUhwxmNpmtRENMT-GrOw11A8D6ZfWJ97F_zgq7YrWIMjAxWi3xJrVA2_wcYuQXyLjaR2UOVdezhGTq9gsE911oW-C4kTnx8Y9MXN85yaicVJrcfgCPr_XV0EUL6MQ%2Fnguyen-trung-kien-cong-nhan-co-dien-cong-truong-co-gioi-hoa-khai-thac-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXRTAgsUhwxmNpmtRENMT-GrOw11A8D6ZfWJ97F_zgq7YrWIMjAxWi3xJrVA2_wcYuQXyLjaR2UOVdezhGTq9gsE911oW-C4kTnx8Y9MXN85yaicVJrcfgCPr_XV0EUL6MQ/nguyen-trung-kien-cong-nhan-co-dien-cong-truong-co-gioi-hoa-khai-thac-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 河林煤炭股份公司机械化采煤一工区的机电工人阮忠坚以传承“纪律与同心”的优良传统为荣，坚定地坚守在负300米深处的井下岗位上。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXQXeuaGkkInFjmKz3xpsCB9gtj9yoBXaMJyHYQRoyzlf%2F6-11zon-2.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXQXeuaGkkInFjmKz3xpsCB9gtj9yoBXaMJyHYQRoyzlf/6-11zon-2.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 河林煤炭股份公司的工人检查机械化采煤工作面的支架系统。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXQ503KzUjBVFKhtijJbUF91dsqQNd2rDcF5KiXiKeZus%2F1234-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXQ503KzUjBVFKhtijJbUF91dsqQNd2rDcF5KiXiKeZus/1234-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 冒溪煤炭公司（TKV）的工人协同维修、加固井下运输轨道，确保运输安全畅通，为生产提供保障。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXfAq-caeGEJj0auN41KgezFgtj9yoBXaMJyHYQRoyzlf%2F7-11zon-2.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfAq-caeGEJj0auN41KgezFgtj9yoBXaMJyHYQRoyzlf/7-11zon-2.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 每个辛勤劳作的班次结束后，笑容与深厚的工友情谊，为地底深处的矿工们带来欢乐。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXXHBoaERc3uuGy2JFVcnk53U55BAk6vmmg_qtCdxIBDLecTiu4mFV4_cgITw3Q_IDw%2F8j9a7699-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXHBoaERc3uuGy2JFVcnk53U55BAk6vmmg_qtCdxIBDLecTiu4mFV4_cgITw3Q_IDw/8j9a7699-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 在井下辛勤劳作数小时后，矿工们围坐在一起，享用班中餐。
 
@@ -1150,43 +1130,43 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 (本报讯）186年前的1840年，越南阮朝时期，安朗山区响起了最初的采煤镐声，标志着越南煤炭开采业的开端。从这一历史起点出发，广宁矿区走过了漫长的发展历程，镌刻着一代代矿工顽强斗争、勤劳奉献和开拓创新的历史印记。这些历史记忆通过各类建筑、实物和革命历史遗迹得以留存，并成为传承矿区工人阶级“纪律与同心”传统、激发自豪感的“红色地标”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXf1mupyP_MM-ZUhRpZqu2kMntEWBTJD8xetgwGYwj1-jULsAod1fJPvi3VuV54rjJITTdaJ3WYKRwFxdk4QusFpRmpR7LC3LYTZyfVpPryPHkbwgPkW4A5gU2cZMWIAjxHjpSb7rF35iE63gZEKSNZMTK9ol1ZL1NJ94zRlmMzyE%2Fkhu-vuc-den-tho-vua-minh-mang-va-tong-doc-hai-yen-ton-that-bat-cung-cac-vi-to-nghe-nganh-than-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXf1mupyP_MM-ZUhRpZqu2kMntEWBTJD8xetgwGYwj1-jULsAod1fJPvi3VuV54rjJITTdaJ3WYKRwFxdk4QusFpRmpR7LC3LYTZyfVpPryPHkbwgPkW4A5gU2cZMWIAjxHjpSb7rF35iE63gZEKSNZMTK9ol1ZL1NJ94zRlmMzyE/khu-vuc-den-tho-vua-minh-mang-va-tong-doc-hai-yen-ton-that-bat-cung-cac-vi-to-nghe-nganh-than-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 供奉明命帝、海安总督尊室弼及煤炭行业祖师的祠庙群，保存着与广宁煤炭开采历史息息相关的珍贵遗迹。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXbGuF9Xoj4z-gqSYr6oRhRy7Q9CI378su4QRG7O-yjta%2F1-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbGuF9Xoj4z-gqSYr6oRhRy7Q9CI378su4QRG7O-yjta/1-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 煤炭行业的共青团团员、青年在了解明命帝关于开采煤炭的谕旨。这道谕旨是广宁矿区煤炭开采业发展历程的开端。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXYKmqbHC3bYUx8T5k_hZ3QKT6flslh1zzCNk4Rc-2IfakmnbzH-Q6n-uE_rq1j1UvHwV5MMH4jGDN9DfNVKdhAAS0HdZST6h0-V_JAbc06Qmjyck_vQM842py7bglTq36zbaLGblMutFkKJXdXqb4dcpOSeclSK9RL5iAliyBk6b9wktnoE8qEtlyvm_Gn_XWZ5Vmsr3B1pbzXMwsCBVPQZ2Y193cIQPx00DXALq_ChAtKYN1MRqLzbT_jZKOMMEN6v2IK46a405dC21WhVH36xGNoKdV4ymrYtP4ygR9qAy%2Fhien-nay-tai-nha-truyen-thong-cong-ty-tuyen-than-cua-ong-con-luu-giu-nhieu-hien-vat-trong-khai-thac-than-nhu-cuoc-xeng-thoi-ky-phap-thuoc-nhung-vat-dung-nay-phan-anh-dieu-kien-lao-dong-khac-nghiet-c-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXYKmqbHC3bYUx8T5k_hZ3QKT6flslh1zzCNk4Rc-2IfakmnbzH-Q6n-uE_rq1j1UvHwV5MMH4jGDN9DfNVKdhAAS0HdZST6h0-V_JAbc06Qmjyck_vQM842py7bglTq36zbaLGblMutFkKJXdXqb4dcpOSeclSK9RL5iAliyBk6b9wktnoE8qEtlyvm_Gn_XWZ5Vmsr3B1pbzXMwsCBVPQZ2Y193cIQPx00DXALq_ChAtKYN1MRqLzbT_jZKOMMEN6v2IK46a405dC21WhVH36xGNoKdV4ymrYtP4ygR9qAy/hien-nay-tai-nha-truyen-thong-cong-ty-tuyen-than-cua-ong-con-luu-giu-nhieu-hien-vat-trong-khai-thac-than-nhu-cuoc-xeng-thoi-ky-phap-thuoc-nhung-vat-dung-nay-phan-anh-dieu-kien-lao-dong-khac-nghiet-c-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 法国殖民统治时期使用的镐、铁锹等简陋采煤工具，现珍藏于越南国家煤炭矿产工业集团（TKV）翁门选煤公司传统展览馆。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXQMWBKJ0my-EoarhF9jIknul3mjrHk-osKSiun9dKtLu8YGjrZGTNl9nSStIvAZv_bovFROSjdgDjdmy72zFSzuJMKrjGbFaQW11gg7Tcdhpzkis1KGuxiFwNgbtUc6CtI0onF-mML-5fCNAhc8bsGykqI1tR1oyAzXFtuIwVby4uUKrak5lBox26ghZJIdWB1artnwkCSIy8XWiDApx89KN4I-6-t5ZuMKQQjINGTzdKtB52JSRe2gg948RtVUtXVLwI3_S6N7uLONqiRpMtsIsonVTBnnVhEtujy3Q-7aD%2Fcau-truc-pooc-tich-so-1-la-mot-nhung-cau-truc-do-phap-thiet-ke-va-che-tao-duoc-dua-vao-su-dung-vao-nam-1928-voi-cong-suat-thiet-ke-ban-dau-la-52-tan-thangio-anh-tu-lieu-do-cong-ty-cung-cap-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXQMWBKJ0my-EoarhF9jIknul3mjrHk-osKSiun9dKtLu8YGjrZGTNl9nSStIvAZv_bovFROSjdgDjdmy72zFSzuJMKrjGbFaQW11gg7Tcdhpzkis1KGuxiFwNgbtUc6CtI0onF-mML-5fCNAhc8bsGykqI1tR1oyAzXFtuIwVby4uUKrak5lBox26ghZJIdWB1artnwkCSIy8XWiDApx89KN4I-6-t5ZuMKQQjINGTzdKtB52JSRe2gg948RtVUtXVLwI3_S6N7uLONqiRpMtsIsonVTBnnVhEtujy3Q-7aD/cau-truc-pooc-tich-so-1-la-mot-nhung-cau-truc-do-phap-thiet-ke-va-che-tao-duoc-dua-vao-su-dung-vao-nam-1928-voi-cong-suat-thiet-ke-ban-dau-la-52-tan-thangio-anh-tu-lieu-do-cong-ty-cung-cap-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 1号Poóc-tích门式起重机是法国设计制造的起重设备之一，于1928年投入使用，最初设计的作业能力为每小时52吨煤炭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXQMWBKJ0my-EoarhF9jIknul3mjrHk-osKSiun9dKtLunc4K3TWo4qDYDmE-zBrA_YG9M0HLHNLINdsf2ey801WInUq4uKv11fKhztvBg4OPx0IPZZthXGwviGBdqMkNn78XxzwBXNnBH0xmUF0pFWSWnIJlkwf5FhGMmy030I12u0PQiN-_LLuEERuzvso7Wg%2Fcau-truc-pooc-tich-so-1-van-duoc-khai-thac-trong-day-chuyen-san-xuat-tieu-thu-than-cua-cong-ty-tuyen-than-cua-ong-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXQMWBKJ0my-EoarhF9jIknul3mjrHk-osKSiun9dKtLunc4K3TWo4qDYDmE-zBrA_YG9M0HLHNLINdsf2ey801WInUq4uKv11fKhztvBg4OPx0IPZZthXGwviGBdqMkNn78XxzwBXNnBH0xmUF0pFWSWnIJlkwf5FhGMmy030I12u0PQiN-_LLuEERuzvso7Wg/cau-truc-pooc-tich-so-1-van-duoc-khai-thac-trong-day-chuyen-san-xuat-tieu-thu-than-cua-cong-ty-tuyen-than-cua-ong-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 如今，1号Poóc-tích门式起重机仍在越南国家煤炭矿产工业集团（TKV）翁门选煤公司的煤炭生产和销售流程中发挥作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXXabeSUW1OZgoUj1uMchEjpj8l-Hv9JH2J6yqKb0uSHAeZ6RkCrgnERfbssBIUiwHY0Zj1oPCi9BEfjJVaLRUzAud8bDlHHErWasf3Lv_TfBVNRnorjsoeLIyNYbl0OBJcblGRuf7_Gt6LA8G1VrADCj7Wa8y4Gu6F3JMjZi94QAQ3TM0yMuwQ7uQT4r2puMSr6ICXOA_yurwOFjavhh4o92v5CBviVYdf1DDUHViore%2Fdia-diem-nga-tu-duong-len-mo-deo-nai-noi-mo-dau-cuoc-bai-cong-cua-3-van-tho-mo-ngay-12111936-duoc-cong-nhan-la-di-tich-lich-su-quoc-gia-nam-1996-11zon.jpg.avif&q=70"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXabeSUW1OZgoUj1uMchEjpj8l-Hv9JH2J6yqKb0uSHAeZ6RkCrgnERfbssBIUiwHY0Zj1oPCi9BEfjJVaLRUzAud8bDlHHErWasf3Lv_TfBVNRnorjsoeLIyNYbl0OBJcblGRuf7_Gt6LA8G1VrADCj7Wa8y4Gu6F3JMjZi94QAQ3TM0yMuwQ7uQT4r2puMSr6ICXOA_yurwOFjavhh4o92v5CBviVYdf1DDUHViore/dia-diem-nga-tu-duong-len-mo-deo-nai-noi-mo-dau-cuoc-bai-cong-cua-3-van-tho-mo-ngay-12111936-duoc-cong-nhan-la-di-tich-lich-su-quoc-gia-nam-1996-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 越南国家级历史遗迹——调奈煤矿上山道路十字路口，是1936年11月12日3万多名矿工举行总罢工的发起地，见证了矿区工人阶级团结一心、顽强斗争的精神。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXaUWaJigWBX2mewnL2mgrwtlH1PayHKu4OBIpdGxyKWUIOtYx9hmEySqSu_0ViEFa9KmwtI-E77ppw5DO279Juit0-hwgfXuj7bXljz2FMWbj6rOM12rxFFer7K7c7W0rcKKCEJwN-CNgyGKizF7OetgVtf0diE4yKpBMp6XH6dXEFazwN5kHVd1oO4GzF32-woem8_OHedHz0atBFnGrl9gYK31577kU6-H-OQWtFED723hd1tROFRRq6nzQqwiood4N5kFY99Eqbar7Lf5jatTQsrmshWmerpBG5-L5_ZI%2Fnam-1997-tran-dia-phao-phong-khong-37mm-nam-ay-da-duoc-bo-vhttdl-xep-hang-di-tich-lich-su-cap-quoc-gia-nam-2006-ten-cua-dai-doi-duoc-doi-thanh-dai-doi-dang-ba-hat-thuoc-cong-ty-tuyen-than-hon-gai-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXaUWaJigWBX2mewnL2mgrwtlH1PayHKu4OBIpdGxyKWUIOtYx9hmEySqSu_0ViEFa9KmwtI-E77ppw5DO279Juit0-hwgfXuj7bXljz2FMWbj6rOM12rxFFer7K7c7W0rcKKCEJwN-CNgyGKizF7OetgVtf0diE4yKpBMp6XH6dXEFazwN5kHVd1oO4GzF32-woem8_OHedHz0atBFnGrl9gYK31577kU6-H-OQWtFED723hd1tROFRRq6nzQqwiood4N5kFY99Eqbar7Lf5jatTQsrmshWmerpBG5-L5_ZI/nam-1997-tran-dia-phao-phong-khong-37mm-nam-ay-da-duoc-bo-vhttdl-xep-hang-di-tich-lich-su-cap-quoc-gia-nam-2006-ten-cua-dai-doi-duoc-doi-thanh-dai-doi-dang-ba-hat-thuoc-cong-ty-tuyen-than-hon-gai-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 位于鸿基筛煤厂一带的37毫米高射炮阵地于1997年被列为国家级历史遗迹，见证了矿区工人一边坚持生产、一边战斗、保卫家乡的峥嵘岁月。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXXabeSUW1OZgoUj1uMchEjpyZaam-eYDO2J_WQfo7AN8ecTiu4mFV4_cgITw3Q_IDw%2Fdsc09750-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXabeSUW1OZgoUj1uMchEjpyZaam-eYDO2J_WQfo7AN8ecTiu4mFV4_cgITw3Q_IDw/dsc09750-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 1959年胡志明主席与调奈煤矿干部、工人交谈的地方，如今已成为一处“红色地标”，时刻提醒当代矿工牢记主席的嘱托，传承和弘扬“纪律与同心”的优良传统。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXbIRmxTZ4rMBMo6iUdi2ecZWenYlPJ7ywOe1Dv0lZEt_njKB1vY-2rduLbQtMsR553EagdehYNteAXMykHf7iLF5xOK7iYVXj9yAhPDdD8gP%2F2aobor5akpdarkiwincpdea6bglzohd0otblotyc-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbIRmxTZ4rMBMo6iUdi2ecZWenYlPJ7ywOe1Dv0lZEt_njKB1vY-2rduLbQtMsR553EagdehYNteAXMykHf7iLF5xOK7iYVXj9yAhPDdD8gP/2aobor5akpdarkiwincpdea6bglzohd0otblotyc-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 一代代矿工在北圻煤矿公司旧办公楼遗址重温“纪律与同心”的优良传统，进一步增强自豪感和传承矿区工人光荣传统的责任意识。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXbIRmxTZ4rMBMo6iUdi2ecaYc105vDHMbBcg5V1CCSw8KUqvN9pyxtpuzDBoLEDfJz52j0x0zEAHmjOI3PxGx4Z5xOK7iYVXj9yAhPDdD8gP%2F2aobor5acskpxaask7ywqemgh6o5rliq7lc7s9ri-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbIRmxTZ4rMBMo6iUdi2ecaYc105vDHMbBcg5V1CCSw8KUqvN9pyxtpuzDBoLEDfJz52j0x0zEAHmjOI3PxGx4Z5xOK7iYVXj9yAhPDdD8gP/2aobor5acskpxaask7ywqemgh6o5rliq7lc7s9ri-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 通过这些“红色地标”，矿区历史得以代代相传，让“纪律与同心”的优良传统不断得到传承、弘扬和传播。图为学生们参观广宁博物馆展出的煤矿井下巷道模型，并在参观过程中学习煤炭开采相关知识。
 
@@ -1202,27 +1182,27 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 1297号界碑区域最大的优势在于密集生长的芒草丛，它们沿着山脊连绵延伸。许多年轻游客纷纷在开阔地带停下脚步，穿梭于银白色的花海之中，捕捉高山地区拥抱阳光与微风的绝佳瞬间。辽阔的视野将每一块岩石、每一条自然小径都化作绝佳的打卡点，大家纷纷在攀登山坡的过程中拍照留念。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACZyjS8_UyNuyfpOj2AuRU4wrCijTtrumwKqGO5AnFV0X-SdYp3qTUb-R4JOIjgXvXphAeT6zg0mwGvXbCzgyd4ZXNZ9zvJFkVGDi-Mhkn0WVkqp0L4cWLrsaZJfkLMWNm-QoH3O2cwAdnBERlTPqLx8ADXXWFmnOWDNzthzI0k6s%2Fbqn_tl_1-co-lau-bung-no-trang-bac-phu-kin-cac-trien-doi-bien-gioi-quanh-khu-vuc-cot-moc-jpg-20261031.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACZyjS8_UyNuyfpOj2AuRU4wrCijTtrumwKqGO5AnFV0X-SdYp3qTUb-R4JOIjgXvXphAeT6zg0mwGvXbCzgyd4ZXNZ9zvJFkVGDi-Mhkn0WVkqp0L4cWLrsaZJfkLMWNm-QoH3O2cwAdnBERlTPqLx8ADXXWFmnOWDNzthzI0k6s/bqn_tl_1-co-lau-bung-no-trang-bac-phu-kin-cac-trien-doi-bien-gioi-quanh-khu-vuc-cot-moc-jpg-20261031.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 银白色的芒草花盛开，铺满1297号界碑周边的边境山坡。游客们兴致勃勃地在盛开的芒草花丛中合影留念。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACZyjS8_UyNuyfpOj2AuRU4yfhUj-5m_PF96UKA0mzF7yVdpt3GPVa0qWPq8QjVpGrnQg9kjjxmrejwKAkr2I120GdMexgxKDcQswq6Yac0s1FTE-FTXYLLKzC5-67Su-m50zOYZY8tN2GaJGg_xmFNQ%2Fbqn_tl_2-du-khach-thich-thu-chup-anh-ky-niem-giua-nhung-vat-hoa-lau-no-ro-jpg-20261031.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACZyjS8_UyNuyfpOj2AuRU4yfhUj-5m_PF96UKA0mzF7yVdpt3GPVa0qWPq8QjVpGrnQg9kjjxmrejwKAkr2I120GdMexgxKDcQswq6Yac0s1FTE-FTXYLLKzC5-67Su-m50zOYZY8tN2GaJGg_xmFNQ/bqn_tl_2-du-khach-thich-thu-chup-anh-ky-niem-giua-nhung-vat-hoa-lau-no-ro-jpg-20261031.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 边境连绵起伏的群山景观，伴随着成群结队的游客在山丘上散步观光。许多年轻人沿着漫山芒草中的小径涌入体验。
 
 前往1297号界碑的行程需要游客克服沿着山脊陡峭攀升的数百级水泥台阶。狭窄的通道与巨大的坡度消耗了不少体力，但换来的却是在高于人头的两侧芒草藩篱中穿行的独特体验。越往高处走，风势越强，将连接各个哨所的蜿蜒水泥公路尽收眼底。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACZyjS8_UyNuyfpOj2AuRU4zCAloxgUqgeAv2_OROodGKOPbBqesOf09pjgzvoxP599X6mAKb9s7sUhaIxSTxDV1UUy3BivHnJsWPYViOjwXJqNrO4Og-LcVjtp4o4rRQCAYejicW1ptND5LSTK5EOy0k-mb-35Upl9lkQ3J8JbS3nTM5hljy03YZokaD_GYU1A%2Fbqn_tl_3-khung-canh-trap-trung-cua-nui-non-bien-vien-voi-tung-nhom-khach-tan-bo-ngam-canh-tren-cac-go-doi-jpg-20261031.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACZyjS8_UyNuyfpOj2AuRU4zCAloxgUqgeAv2_OROodGKOPbBqesOf09pjgzvoxP599X6mAKb9s7sUhaIxSTxDV1UUy3BivHnJsWPYViOjwXJqNrO4Og-LcVjtp4o4rRQCAYejicW1ptND5LSTK5EOy0k-mb-35Upl9lkQ3J8JbS3nTM5hljy03YZokaD_GYU1A/bqn_tl_3-khung-canh-trap-trung-cua-nui-non-bien-vien-voi-tung-nhom-khach-tan-bo-ngam-canh-tren-cac-go-doi-jpg-20261031.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 通往1297号界碑的道路两侧，山坡上高高挺拔着漫山遍野的芒草花。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACZyjS8_UyNuyfpOj2AuRU4wE01gHno27hPyWPzjhn0h-mSUYjhA-IfOdKtkyrOiQgtpt1wMbBmfEZqW-uodfjOQg3sIMNWcUgcXBdkoxEgP82FVqiyKxnw3vLbjEZJEGOuJ9Kst21vT_8YtkXr_rkEaEfL13QLyQl41eKt6vL_HxxSno6bXJ3o-FNf3guHc3mQ%2Fbqn_tl_4-toan-canh-dong-nguoi-do-ve-trai-nghiem-di-bo-men-theo-loi-mon-giua-doi-lau-bat-ngan-jpg-20261031.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACZyjS8_UyNuyfpOj2AuRU4wE01gHno27hPyWPzjhn0h-mSUYjhA-IfOdKtkyrOiQgtpt1wMbBmfEZqW-uodfjOQg3sIMNWcUgcXBdkoxEgP82FVqiyKxnw3vLbjEZJEGOuJ9Kst21vT_8YtkXr_rkEaEfL13QLyQl41eKt6vL_HxxSno6bXJ3o-FNf3guHc3mQ/bqn_tl_4-toan-canh-dong-nguoi-do-ve-trai-nghiem-di-bo-men-theo-loi-mon-giua-doi-lau-bat-ngan-jpg-20261031.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 置身于芒草丘陵之间的陡峭台阶路线，考验着体验者的耐力。
 
 在最高点，花岗岩材质的1297号界碑巍然屹立，划定着国家界线。来到这里的游客不仅是为了观赏风景或纾解徒步攀登后的疲惫，更是为了亲手触摸界碑，在祖国边疆要塞留下具有神圣意义纪念意义的合影。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACZyjS8_UyNuyfpOj2AuRU4z_arRgvqhnpS-mS4zKSgGyuFFf8AFUZU6sksxcq32vV9Uf8zwbhWuAhIeU7FIJhaIZSIHOF82yC3nSNPkbe8IXjvjZjEAwqlYW2Ml_GGdGIGUzV-exAO-i9vmbiy_sz3U%2Fbqn_tl_7-khoanh-khac-check-in-ben-cot-moc-bien-gioi-1297-tren-dinh-nui-jpg-20261031.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACZyjS8_UyNuyfpOj2AuRU4z_arRgvqhnpS-mS4zKSgGyuFFf8AFUZU6sksxcq32vV9Uf8zwbhWuAhIeU7FIJhaIZSIHOF82yC3nSNPkbe8IXjvjZjEAwqlYW2Ml_GGdGIGUzV-exAO-i9vmbiy_sz3U/bqn_tl_7-khoanh-khac-check-in-ben-cot-moc-bien-gioi-1297-tren-dinh-nui-jpg-20261031.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 在山顶1297号边境界碑旁打卡的难忘瞬间。
 
@@ -1238,7 +1218,7 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 越南广宁市在每一个时刻都蕴藏着令人惊叹的奇妙之美。无论是在清晨、傍晚，还是当夜幕降临，这里都散发着别具一格的魅力。让我们透过广宁市摄影师杨文全的镜头，一同欣赏这座熠熠生辉的城市。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-fTHg5Nve0N97jJOSAr5Z17puuZnaT0deYOeKJG65rYpX9dbtCdPP-FnDxrO4MxDlwn2g_L_cw7EfRhlovyb0N_iefaUMRD5wyyu59JKMc6wM9Aj0JpFvcx_V5bHL5GVMqzhfo2kFTjkWN387DaNSP4DlKI9Kyrc0VVmhseRsQuR%2F1-co-lau-bung-no-trang-bac-phu-kin-cac-trien-doi-bien-gioi-quanh-khu-vuc-cot-moc-jpg-20261031.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-fTHg5Nve0N97jJOSAr5Z17puuZnaT0deYOeKJG65rYpX9dbtCdPP-FnDxrO4MxDlwn2g_L_cw7EfRhlovyb0N_iefaUMRD5wyyu59JKMc6wM9Aj0JpFvcx_V5bHL5GVMqzhfo2kFTjkWN387DaNSP4DlKI9Kyrc0VVmhseRsQuR/1-co-lau-bung-no-trang-bac-phu-kin-cac-trien-doi-bien-gioi-quanh-khu-vuc-cot-moc-jpg-20261031.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 標籤：遗产之畔的城市
 
@@ -1250,13 +1230,13 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 (本报讯）12月15日下午，广宁市人民委员会副主席武氏梅英礼节性会见了由古巴《格拉玛报》副总编辑、古巴共和国全国人民政权代表大会代表莱迪丝·玛丽亚·拉布拉多·埃雷拉（Leidys Maria Labrador Herrera）同志率领的《格拉玛报》代表团。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXbdMuCFahbxhd9qKa7gNX3ttFQerLZMFbCb2Esa8Jh-H%2Fimg.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbdMuCFahbxhd9qKa7gNX3ttFQerLZMFbCb2Esa8Jh-H/img.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 越古传统友谊与特殊团结关系是由两国历代领导人和人民精心培育起来的。广宁省党委、政府和人民始终珍视这份深厚情谊，愿继续为维护、巩固和发展两国特殊友好关系贡献力量。
 
 武氏梅英还简要介绍了广宁的发展潜力、优势和今后发展方向，希望代表团成员借此访获得更多实地考察的机会，深入了解广宁的风土人情和发展成就。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXbdMuCFahbxhd9qKa7gNX3syRR577T1PYVX3v3S9I-CG%2Fimg-7303.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbdMuCFahbxhd9qKa7gNX3syRR577T1PYVX3v3S9I-CG/img-7303.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 广宁市人民委员会副主席武氏梅英向莱迪丝·玛丽亚·拉布拉多·埃雷拉赠送纪念品。
 
@@ -1272,19 +1252,19 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 （本报讯）继续在德国开展工作访问期间，12月15日下午，越共中央委员、广宁市委书记、广宁市国会代表团团长管明强率领的工作代表团在黑森州政府办公厅与黑森州政府举行工作会谈，就两地发展经验及进一步拓展合作的机遇交换意见。黑森州负责联邦、欧洲及国际事务的国务秘书卡琳·穆勒（Karin Müller）会见了代表团并出席会谈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXZmVSKvDINvgON2kCNpaXwIRwkWo7HDDePdEdFzWUEo3RbIX0PV2liqicwxCg4uAwA%2Fanh-hessen-6465.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZmVSKvDINvgON2kCNpaXwIRwkWo7HDDePdEdFzWUEo3RbIX0PV2liqicwxCg4uAwA/anh-hessen-6465.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXZCvd-HqyL3nCFbVfIaifXe6pkIDPtIwdNS4ONiuH9iu%2Fdc-bt.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZCvd-HqyL3nCFbVfIaifXe6pkIDPtIwdNS4ONiuH9iu/dc-bt.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 越共中央委员、广宁市委书记、广宁市国会代表团团长管明强在会谈中发言。
 
 越共中央委员、广宁市委书记、广宁市国会代表团团长管明强在会谈中感谢黑森州政府的热情接待和周到安排，并简要介绍了广宁的发展潜力、优势及未来发展方向。他表示，广宁地处对外开放和互联互通的重要门户，拥有多种运输方式相互衔接的交通基础设施，在工业、旅游、口岸经济、物流和海运等领域具有优势。这些条件为广宁加强与国外地方及国际合作伙伴的交流合作奠定了良好基础。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXZmVSKvDINvgON2kCNpaXwIKJYsQUI5UhafXWnsE0WGP%2Fanh-hessen.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZmVSKvDINvgON2kCNpaXwIKJYsQUI5UhafXWnsE0WGP/anh-hessen.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 黑森州负责联邦、欧洲及国际事务的国务秘书卡琳·穆勒在会谈中发言。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXbsn0yD0hoPdHFwgmfS1rh57Ot-5LEbLa_z2HzMrdqygRbIX0PV2liqicwxCg4uAwA%2Ftang-qua-hessen.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbsn0yD0hoPdHFwgmfS1rh57Ot-5LEbLa_z2HzMrdqygRbIX0PV2liqicwxCg4uAwA/tang-qua-hessen.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 越共中央委员、广宁市委书记、广宁市国会代表团团长管明强向黑森州负责联邦、欧洲及国际事务的国务秘书卡琳·穆勒赠送纪念品。
 
@@ -1300,19 +1280,19 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 (本报讯） 在访问德国期间，12月15日，由越共中央委员、广宁市委书记、市人民议会代表团团长管明强率领的广宁市工作代表团与法兰克福市交通运输与物流厅举行工作会谈，就都市交通网络规划、投资、管理和发展等方面交流经验。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q-7DEgPIbykAWDH97DycSXy%2Fchia-se.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q-7DEgPIbykAWDH97DycSXy/chia-se.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 广宁市代表团与法兰克福市交通、运输与物流厅就都市交通网络规划、投资、管理和发展等方面交流经验。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q_9kjhnjKh7yftUjsR59e3c%2F2.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q_9kjhnjKh7yftUjsR59e3c/2.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 越共中央委员、广宁市委书记、市人民议会代表团团长管明强在会谈中发表讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q_ycm2BX5lXpAY9IqvVXxO7%2Fgd-so.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q_ycm2BX5lXpAY9IqvVXxO7/gd-so.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 法兰克福市交通、运输与物流厅厅长Yannick Schwander在会谈中发表讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q-rjfjD5HMc9Erlnmc9IP6d%2F4.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q-rjfjD5HMc9Erlnmc9IP6d/4.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 越共中央委员、广宁市委书记、市人民议会代表团团长管明强向法兰克福市交通、运输与物流厅领导赠送纪念品。
 
@@ -1330,7 +1310,7 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 根据行程安排，2026年12月13日至20日，代表团将分别走访越南驻德国、捷克的外交机构以及两国地方政府和企业，开展工作交流。此次访问是广宁市的一项重要对外活动，有助于巩固友好关系、拓展国际合作，尤其是与欧洲伙伴在涉及广宁市今后优先发展领域的合作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXd8dh9QEZ9CtLaIx6LA_TK8CaQRuo3Oh5H7Tlc_UNDMh%2Fquang-canh.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXd8dh9QEZ9CtLaIx6LA_TK8CaQRuo3Oh5H7Tlc_UNDMh/quang-canh.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 越共中央委员、广宁市委书记、市国会代表团团长管明强率团访问越南驻法兰克福总领事馆并进行工作交流。
 
@@ -1338,13 +1318,13 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 座谈中，越共中央委员、广宁市委书记、市国会代表团团长管明强介绍了广宁市2026年经济社会发展取得的突出成果，并重点阐述了广宁今后的发展方向。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXe84OCMziyeLrrgtXGM2ky6wPBKGE3CYTziat22iq7f8%2Fchu-tri.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXe84OCMziyeLrrgtXGM2ky6wPBKGE3CYTziat22iq7f8/chu-tri.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 越共中央委员、广宁市委书记、市国会代表团团长管明强与越南驻法兰克福总领事刘春同交谈。
 
 管明强建议，加强下龙大学等广宁高校与德国教育机构、科研院所之间的联系，推动师生交流，深化干部教育培训和职业技能培训合作。此外，还建议拓展医疗卫生和医疗旅游领域的合作，共同培养赴德工作的护理人才，并就卫生管理和人民健康服务等方面交流经验。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXU7ysmFpeh8ITx5fuFuPHZGNbRmJqqGhVy84EjZ_NGKa%2Fanh-tang-qua.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXU7ysmFpeh8ITx5fuFuPHZGNbRmJqqGhVy84EjZ_NGKa/anh-tang-qua.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 广宁市委书记管明强向越南驻法兰克福总领事刘春同赠送纪念品。
 
@@ -1360,15 +1340,15 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 （本报讯）12月11日上午，广宁市人民委员会副主席黎文映会见了由东帝汶驻越南特命全权大使João Pereira率领的东帝汶民主共和国驻越南大使馆代表团。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXS0Oy1NR5KakoEuLEthwe6qgRyscPQcyQhi9bdBAjEsVecTiu4mFV4_cgITw3Q_IDw%2Fimg-6614-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXS0Oy1NR5KakoEuLEthwe6qgRyscPQcyQhi9bdBAjEsVecTiu4mFV4_cgITw3Q_IDw/img-6614-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 会见中，黎文映对代表团到访广宁市、考察合作机遇表示欢迎，并简要介绍了广宁的发展潜力、优势以及经济社会发展取得的突出成果。他强调，广宁市致力于建设绿色、智慧、现代化、可持续发展的城市，积极推进国际融入，拓展合作关系，吸引各类投资资源，为地方发展提供支撑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXS0Oy1NR5KakoEuLEthwe6pWQWkM1BeQ4EqsNBdRll6jecTiu4mFV4_cgITw3Q_IDw%2Fimg-6645-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXS0Oy1NR5KakoEuLEthwe6pWQWkM1BeQ4EqsNBdRll6jecTiu4mFV4_cgITw3Q_IDw/img-6645-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 广宁市人民委员会副主席黎文映向东帝汶驻越南特命全权大使João Pereira赠送纪念品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXS0Oy1NR5KakoEuLEthwe6rWi_QUMejNGSUFLI21vQUwecTiu4mFV4_cgITw3Q_IDw%2Fimg-6566-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXS0Oy1NR5KakoEuLEthwe6rWi_QUMejNGSUFLI21vQUwecTiu4mFV4_cgITw3Q_IDw/img-6566-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 代表团与广宁市有关部门开展工作交流。
 
@@ -1384,27 +1364,27 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 （本报讯）12月10日上午，广宁市新闻工作者协会、广宁报暨广播电视与由泰国地方媒体协会主席诺莉妮率领的泰国地方媒体协会代表团举行工作会谈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdYCCZRZivqrxXk6ldHbzis_704pD1pQP0DUw2RFJZ2wecTiu4mFV4_cgITw3Q_IDw%2Fdsc08799-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdYCCZRZivqrxXk6ldHbzis_704pD1pQP0DUw2RFJZ2wecTiu4mFV4_cgITw3Q_IDw/dsc08799-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 广宁市新闻工作者协会、广宁报暨广播电视与泰国地方媒体协会代表团举行工作会谈。
 
 会谈中，双方就地方新闻媒体的工作情况、社交媒体和技术发展对传媒环境的影响，以及新闻机构数字化转型的要求等议题进行了交流。广宁方面分享了实施地方两级政府模式后新闻机构的组织架构和运行模式。双方还就创新新闻内容生产与传播方式、提升内容质量和适应新技术的能力等方面分享了经验，并围绕当前地方新闻事业的发展方向交换了意见。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdYCCZRZivqrxXk6ldHbzitfz3Sfnfs8PQKez7MlkKLkEyvaJdWS9TSfeM0ZZjM8hA%2Fdsc08804-2128-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdYCCZRZivqrxXk6ldHbzitfz3Sfnfs8PQKez7MlkKLkEyvaJdWS9TSfeM0ZZjM8hA/dsc08804-2128-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 广宁报暨广播电视总编辑阮世览同志介绍本单位的组织架构和运行模式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdYCCZRZivqrxXk6ldHbziv3otbvj9Sep3z3TKKJg35SEyvaJdWS9TSfeM0ZZjM8hA%2Fdsc08836-7270-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdYCCZRZivqrxXk6ldHbziv3otbvj9Sep3z3TKKJg35SEyvaJdWS9TSfeM0ZZjM8hA/dsc08836-7270-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 泰国地方媒体协会会长诺莉妮表示，广宁报暨广播电视台的规模、设施条件以及专业化运营水平给他留下了深刻印象。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdYCCZRZivqrxXk6ldHbzivZjQFN3VwlCrnE-khlbks8ecTiu4mFV4_cgITw3Q_IDw%2Fdsc08972-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdYCCZRZivqrxXk6ldHbzivZjQFN3VwlCrnE-khlbks8ecTiu4mFV4_cgITw3Q_IDw/dsc08972-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 代表团参观广宁报暨广播电视的设施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdYCCZRZivqrxXk6ldHbziuFTbIaOClUpAF2eMoVJ7AZecTiu4mFV4_cgITw3Q_IDw%2Fdsc08936-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdYCCZRZivqrxXk6ldHbziuFTbIaOClUpAF2eMoVJ7AZecTiu4mFV4_cgITw3Q_IDw/dsc08936-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXVMhvQhmaWS5LlhvxVTL6DlTkpQMn0MRaVQPYqefo0GCGqTEeXFiii_-NOxOUVkFH-ReFIUC7zu3g73QHjl4itGnpQ7AM8Fgr9dllqR7s2fmE94Mp-7ZZPtUYso8MisbINDJKfz2YhRElhOgAp9FRTk%2F1796883040160-3024190573599734669-3024190573599734669-8a636e61536cb5a3ce50bb44930dc760-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXVMhvQhmaWS5LlhvxVTL6DlTkpQMn0MRaVQPYqefo0GCGqTEeXFiii_-NOxOUVkFH-ReFIUC7zu3g73QHjl4itGnpQ7AM8Fgr9dllqR7s2fmE94Mp-7ZZPtUYso8MisbINDJKfz2YhRElhOgAp9FRTk/1796883040160-3024190573599734669-3024190573599734669-8a636e61536cb5a3ce50bb44930dc760-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 此次交流有助于巩固广宁与泰国新闻工作者之间的合作关系，拓展国际交流与互学互鉴的机会，更好地适应现代新闻事业发展的要求。 在12月7日至11日访越期间，泰国地方媒体协会代表团赴河内、北宁和广宁，参观了解当地新闻媒体的运作模式以及文化、旅游发展情况。
 
@@ -1418,13 +1398,13 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 （本报讯）越南内务部近日发布决定，正式将云屯特区和冒溪坊分别评定为特级特区和特级坊。根据现行规定，这是特区和坊两类乡级行政单位的最高等级。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXbs1L4h-9DaIY6iDAztGYWnpKLuHHspGD_851W7eaGyiFbLkUlqJWtnwglOm5CXwFA%2Fpicture2-11zon-1.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbs1L4h-9DaIY6iDAztGYWnpKLuHHspGD_851W7eaGyiFbLkUlqJWtnwglOm5CXwFA/picture2-11zon-1.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 澳仙国际港是云屯特区水路交通和水上贸易的重要门户。
 
 云屯特区总面积约2171平方公里，其中陆地面积583.9平方公里，海域面积超过1587平方公里，拥有近600座大小岛屿。云屯在发展海洋经济、旅游业、服务业和物流业方面具有重要的战略地位，同时对巩固国防安全、维护海洋和岛屿主权具有重要意义。当地重点发展高端生态旅游、娱乐产业、高新技术、金融及创意服务等领域。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXSflKSsF9bSHw8Zgv5M8AMfM6n5h9gpLEHu53MJMRoPCO1qAumlgcrmsifHaAmL89F800zPcSwvC6hgyJEM8PHV2v5CBviVYdf1DDUHViore%2F933036981-1473946794685260-8303241198148343779-n-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXSflKSsF9bSHw8Zgv5M8AMfM6n5h9gpLEHu53MJMRoPCO1qAumlgcrmsifHaAmL89F800zPcSwvC6hgyJEM8PHV2v5CBviVYdf1DDUHViore/933036981-1473946794685260-8303241198148343779-n-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 冒溪坊市镇面貌不断拓展，为发展商贸和服务业、吸引投资奠定了良好基础。
 
@@ -1442,7 +1422,7 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 （本报讯）越南广宁市第一届人民议会（2026—2031年任期）第二次会议将于12月7日至8日举行，会期两天，审议并通过多项事关全市经济社会发展的重要事项。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXSigUHMZNhBec9n_3njX4wh3KQn2Eo6aCd-7XT6TTjExFPyvuwvLoCZD_bRElHUsmWyn08H1gvOP093sZCKiXMU%2F2hgb6frdjbmgoieyqb7qufmta4uoswyecjza-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXSigUHMZNhBec9n_3njX4wh3KQn2Eo6aCd-7XT6TTjExFPyvuwvLoCZD_bRElHUsmWyn08H1gvOP093sZCKiXMU/2hgb6frdjbmgoieyqb7qufmta4uoswyecjza-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 广宁市第一届人民议会（2026—2031年任期）第一次会议。
 
@@ -1460,15 +1440,15 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 （本报讯) 近日，越共中央书记处与广宁市委常委会举行工作会议，听取关于贯彻落实越共第十四次全国代表大会决议第一年工作成果，以及广宁下一阶段发展方向和任务的汇报。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q99_UDHBc3s3R6j66gNmkeZ%2Fqn-15.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q99_UDHBc3s3R6j66gNmkeZ/qn-15.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 越共中央总书记、国家主席苏林在会议上发表讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q__xBMXICgrciKmbJG7nKDc%2Fqn-4095.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q__xBMXICgrciKmbJG7nKDc/qn-4095.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 广宁市委书记管明强在会议上作报告。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q9HxXUpF0Wvo6JP1yOsV85v%2Fqn.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q9HxXUpF0Wvo6JP1yOsV85v/qn.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 越共中央总书记、国家主席苏林与政治局委员们同广宁市委常务委员会合影留念。
 
@@ -1484,7 +1464,7 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 （本报讯）12月4日上午，值越南与古巴建交66周年（1960年12月2日—2026年12月2日）之际，广宁市人民委员会副主席黎文映礼节性会见了由古巴司法部部长罗莎贝尔·加蒙·维尔德（Rosabel Gamón Verde）率领的古巴司法部代表团。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXfYVVl1-UyNygyEf25Ui8BpiBq8OW2cq2fsL5eOFpXQr%2Fdsc08026.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfYVVl1-UyNygyEf25Ui8BpiBq8OW2cq2fsL5eOFpXQr/dsc08026.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 广宁市人民委员会副主席黎文映表示，希望进一步拓展广宁与古巴各地的合作关系。
 
@@ -1492,13 +1472,13 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 黎文映强调，广宁希望进一步拓展对外合作。他建议，今后广宁与古巴各地加强交流对接，分享发展经验，共同探寻在经济、医疗卫生、文化、教育、旅游等具有较大发展潜力的领域开展合作的机会，为巩固和深化越古两国传统团结友好关系作出贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXfYVVl1-UyNygyEf25Ui8BpvruwilnNct0iupCONKrpb%2Fdsc08033.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfYVVl1-UyNygyEf25Ui8BpvruwilnNct0iupCONKrpb/dsc08033.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 广宁市人民委员会副主席黎文映向古巴司法部代表团赠送纪念品。
 
 古巴司法部部长罗莎贝尔·加蒙·维尔德（Rosabel Gamón Verde）对广宁市领导的热情接待表示感谢，高度评价广宁经济社会发展取得的成就，并介绍了古巴健全和完善法律体系的有关情况。据介绍，古巴已颁布多项规范性法律文件，旨在将各项主张、路线和政策具体化，为国家发展提供法律保障，同时提高民众对相关政策的认识，鼓励民众参与政策实施过程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXfYVVl1-UyNygyEf25Ui8Brb5lI3rUrlBNJKzFAF_R4f%2Fdsc08037.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfYVVl1-UyNygyEf25Ui8Brb5lI3rUrlBNJKzFAF_R4f/dsc08037.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 罗莎贝尔·加蒙·维尔德表示，希望进一步加强与越方的交流，学习借鉴越南特别是广宁在经济发展实践中积累的经验。她相信，古越两国传统友好合作关系将不断巩固和发展，合作领域将进一步拓展，双方将取得更多务实合作成果。
 
@@ -1512,13 +1492,13 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 （本报讯）12月2日下午，下龙大学举行老挝人民民主共和国成立51周年（1975年12月2日—2026年12月2日）纪念活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXVCmgd82q7Exz89SJKsPyk_up_elgbuamgmWLc9dHW6uecTiu4mFV4_cgITw3Q_IDw%2Fimg-7743-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXVCmgd82q7Exz89SJKsPyk_up_elgbuamgmWLc9dHW6uecTiu4mFV4_cgITw3Q_IDw/img-7743-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 下龙大学对15名在学习、品德修养和社区服务方面表现突出的老挝留学生予以表彰和奖励。
 
 此次纪念活动是回顾老挝人民民主共和国的传统、建国历史和发展成就，以及越老团结友谊、特殊友好关系和全面合作的重要契机。广宁市始终将巩固和发展与老挝各地的友好合作关系作为全省对外工作的重要内容之一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXVCmgd82q7Exz89SJKsPyk8AJGYYe4EYm7yjZ8ztuI_zecTiu4mFV4_cgITw3Q_IDw%2Fimg-7741-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXVCmgd82q7Exz89SJKsPyk8AJGYYe4EYm7yjZ8ztuI_zecTiu4mFV4_cgITw3Q_IDw/img-7741-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 越老两国学生在纪念活动上共同献上精彩的文艺表演。
 
@@ -1534,7 +1514,7 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 （本报讯）广宁市拥有250多公里海岸线、辽阔的海域和数千座岛屿，海港、口岸、高速公路和机场等配套完善的基础设施，具备发展成为全国海洋经济中心的有利条件。依托这些优势，广宁正加快构建绿色、多元的现代化海洋经济发展格局，努力实现靠海致富、向海图强，走海洋经济可持续发展之路。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXU4GPXj9yUqa2nPcCu44TYrYl8cCIt5l2OKyNVQE64PXIKvypMLzR3JpUCxtsz_Yy6zg9YIlJI9s0d-0yv1d2-beLWUxXMBqbrmYe3jojosj%2Fkhu-nghi-duong-dau-rong-tren-dao-cai-chien-2522-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXU4GPXj9yUqa2nPcCu44TYrYl8cCIt5l2OKyNVQE64PXIKvypMLzR3JpUCxtsz_Yy6zg9YIlJI9s0d-0yv1d2-beLWUxXMBqbrmYe3jojosj/khu-nghi-duong-dau-rong-tren-dao-cai-chien-2522-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 钙占岛上的龙头度假村。
 
@@ -1542,13 +1522,13 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 广宁地处国际贸易通道，拥有250多公里海岸线、约6100平方公里海域和数千座岛屿，具有得天独厚的地缘经济优势。这片海域不仅将广宁与越南北部重点经济区紧密相连，也为广宁加强与区域及世界各地的联系创造了有利条件。海港、公路、内河航道、国际机场和口岸等基础设施，为构建大规模供应链、服务网络和贸易网络奠定了坚实基础。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXfHOfu2H9_zryYkipRy8Jtu6QUyHmDtQPXvuylpQXpxWLDLQBJwkwAxuhtx4FXqNartD0Ijfvyy7hBEbs77KO1o%2Fboc-xep-hang-hoa-tai-cang-cai-lan-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfHOfu2H9_zryYkipRy8Jtu6QUyHmDtQPXvuylpQXpxWLDLQBJwkwAxuhtx4FXqNartD0Ijfvyy7hBEbs77KO1o/boc-xep-hang-hoa-tai-cang-cai-lan-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 钙麟国际集装箱码头一角。
 
 广宁力争到2030年建设成为实力雄厚、具有国际影响力的现代化海洋经济中心，成为越南北部重点经济区的门户和带动区域发展的重要引擎，同时建成联通区域、面向世界的国家级旅游中心。展望2045年，广宁将依托具有国际影响力的遗产资源，力争成为越南乃至东盟具有较强实力的海洋经济中心，建设成为一座治理现代化、智能化，能够适应气候变化、实现可持续发展的现代化大城市，统筹兼顾经济、社会和环境的长远利益。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXRWHDMMXB194_6rgP7gJuqWDJq65RVEiQZyZaZ6vxPCEf9wSwg438TjQxEMEDouVAmnGuv8S9MoZHRGn6mv5FWrllSAO3KdZbbVEdMl6lRy5lfX6VWn7m-x4WzfPl0rPAw%2Fvan-don-duoc-phat-trien-thanh-trung-tam-logicsssstic-cong-nghe-cao-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXRWHDMMXB194_6rgP7gJuqWDJq65RVEiQZyZaZ6vxPCEf9wSwg438TjQxEMEDouVAmnGuv8S9MoZHRGn6mv5FWrllSAO3KdZbbVEdMl6lRy5lfX6VWn7m-x4WzfPl0rPAw/van-don-duoc-phat-trien-thanh-trung-tam-logicsssstic-cong-nghe-cao-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 云屯正着力打造高科技物流中心。
 
@@ -1558,7 +1538,7 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 2026年上半年，广宁各港口货物吞吐量超过9370万吨，较2025年同期增长14.21%。海运业务保持增长势头，进一步彰显了广宁港口在越南北部物流链中的重要作用及其作为国际贸易门户的地位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXQC96sffsaV2MqhFA2--UyzlIyiqOXgCyvmy4yKmbN6RkIx6LY2uPheO-1sdLxaAc3UuLyVVrrr6zqGV7jdf-_4VH-z_3V8aM9QiDuNvsH_9B0WS1JUu4VtHfY9Lw4YkMw%2Fday-chuyen-boc-xuc-hang-roi-tai-cang-container-quoc-te-cai-lan-cict-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXQC96sffsaV2MqhFA2--UyzlIyiqOXgCyvmy4yKmbN6RkIx6LY2uPheO-1sdLxaAc3UuLyVVrrr6zqGV7jdf-_4VH-z_3V8aM9QiDuNvsH_9B0WS1JUu4VtHfY9Lw4YkMw/day-chuyen-boc-xuc-hang-roi-tai-cang-container-quoc-te-cai-lan-cict-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 钙麟国际集装箱码头（CICT）的散货装卸作业线。
 
@@ -1566,7 +1546,7 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 2026年前10个月，广宁接待游客2030万人次，实现旅游收入61.324万亿越南盾。预计2026年全年，全市接待游客将达2357万人次，其中国际游客约600万人次，旅游收入预计达72万亿越南盾。这些数据体现了海岛旅游的吸引力，也表明旅游业对经济增长的贡献日益显著。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXQC96sffsaV2MqhFA2--Uyz6yz_oECRMdKmQ5pW9yjQ5FbLkUlqJWtnwglOm5CXwFA%2Fdsc07147-11zon-1.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXQC96sffsaV2MqhFA2--Uyz6yz_oECRMdKmQ5pW9yjQ5FbLkUlqJWtnwglOm5CXwFA/dsc07147-11zon-1.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 邮轮游客准备游览广宁的风景名胜。
 
@@ -1576,13 +1556,13 @@ QTV1、QTV3频道和广宁报与广播电视官方社交媒体主页同步直播
 
 衡量海洋经济发展水平，不能只看投资规模或资源开发量。保护海洋资源、维护生态系统、加强环境监管、保障沿海居民生活稳定，都是做强海洋经济的重要基础。随着航运、旅游、养殖、捕捞、服务、能源开发和生态保护等活动在同一海域日益交织，这些要求必须贯穿海洋经济发展的全过程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXfHYFHwEaVsTMvt_e15Tyum5IhVP5EU1ECrVEtHb5xCOxSno6bXJ3o-FNf3guHc3mQ%2Fcon-ong-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfHYFHwEaVsTMvt_e15Tyum5IhVP5EU1ECrVEtHb5xCOxSno6bXJ3o-FNf3guHc3mQ/con-ong-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 Con Ong－Hòn Nét港区的物流作业。
 
 其中，严格管理海洋资源开发利用、水产养殖和捕捞活动尤为重要。为打击非法、不报告和不管制捕捞（IUU），广宁进一步加强渔船管理和海上作业监管，强化渔船航迹监测、渔获物上岸数量核查和渔获物溯源管理。当地渔业监管正逐步从分散的人工检查转向依托数据、设备和监控系统开展精准监管。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXbeekYeRBbOuWYK4K0UG0PTa9byngdiO5QkD0RLvOJDxqoUrnGZiWf5RxsnhXMMCECy9A31PGuDhtKPtkhzBPp4u4eN5c-zCSFoddkdY7IdU%2Fnguoi-dan-dac-khu-van-don-thu-hoach-hau-nuoi-viet-hoa-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbeekYeRBbOuWYK4K0UG0PTa9byngdiO5QkD0RLvOJDxqoUrnGZiWf5RxsnhXMMCECy9A31PGuDhtKPtkhzBPp4u4eN5c-zCSFoddkdY7IdU/nguoi-dan-dac-khu-van-don-thu-hoach-hau-nuoi-viet-hoa-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 云屯特区渔民收获养殖牡蛎。
 
@@ -1590,7 +1570,7 @@ Con Ong－Hòn Nét港区的物流作业。
 
 根据广宁市人民委员会制定的计划，到2030年，所有已投入运营的工业园区和工业集聚区均须配备符合标准的集中式污水处理系统，沿海塑料废弃物收集处理率达到100%；重点岛屿和有人居住的海岛均须建有污水处理系统，岛上生活垃圾须得到收集和处理。同时，所有海洋信息均须纳入国家数据库并及时更新，海洋资源、环境、基础设施和经济活动等数据实现数字化管理，海洋功能分区和海洋空间利用须按照规划实施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXQC96sffsaV2MqhFA2--Uyz9oWJQPXc2UG9EOz_-5Cy1hiRd_SqUqNfTNjyBVfloFP4fwTaB-yYq-gMLQYWMwv8KuTwEGUc0poCrDXIEufg8%2Fdao-7-sao-la-mot-trong-nhung-hon-dao-dep-nhat-co-to-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXQC96sffsaV2MqhFA2--Uyz9oWJQPXc2UG9EOz_-5Cy1hiRd_SqUqNfTNjyBVfloFP4fwTaB-yYq-gMLQYWMwv8KuTwEGUc0poCrDXIEufg8/dao-7-sao-la-mot-trong-nhung-hon-dao-dep-nhat-co-to-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 七星岛是姑苏最美的岛屿之一。
 
@@ -1608,13 +1588,13 @@ Con Ong－Hòn Nét港区的物流作业。
 
 11月26日下午，广宁市人民委员会副主席武氏梅英与俄罗斯联邦旅游考察团举行工作会谈，就拓展合作机遇、促进企业对接、开发旅游产品以及推动俄罗斯游客赴广宁旅游等事宜进行交流。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-_H99_xBbowLgbIaJo96zC3ELleIrSaNpVW2chExJfrjQ%2Fdsc08665-20261127.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-_H99_xBbowLgbIaJo96zC3ELleIrSaNpVW2chExJfrjQ/dsc08665-20261127.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 广宁市人民委员会副主席武氏梅英介绍广宁旅游的发展潜力、优势及发展方向。
 
 座谈会上，广宁市人民委员会副主席武氏梅英介绍了广宁旅游的发展潜力、资源优势及未来发展方向，提出将旅游业朝着高质量、可持续方向发展。其中，下龙湾、安子两处世界遗产，以及海岛度假、游轮观光、康养保健等系列旅游产品，被视为开发符合俄罗斯及独立国家联合体（CIS）市场需求的旅游线路的重要优势。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9MNpjzijMX_9Q1D6m8HWMiELleIrSaNpVW2chExJfrjQ%2Fdsc08617-20261127.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9MNpjzijMX_9Q1D6m8HWMiELleIrSaNpVW2chExJfrjQ/dsc08617-20261127.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 俄罗斯旅游考察团代表高度评价广宁的旅游资源，认为这些资源符合俄罗斯游客的旅游偏好。
 
@@ -1622,7 +1602,7 @@ Con Ong－Hòn Nét港区的物流作业。
 
 她同时建议各航空公司、旅行社及云屯国际机场应加强协作，研究组织旅游包机航班，并在条件成熟时逐步开通俄罗斯联邦至云屯的直飞商业航线。 座谈会上，俄罗斯联邦旅游企业及旅游协会代表对广宁旅游资源的潜力和旅游产品的多样性表示赞赏和高度评价，并就俄罗斯游客的需求与偏好、与当地企业合作开发适宜的旅游线路等问题进行了交流。俄方企业及旅游协会代表还就高端度假产品开发、滨海旅游、国际客运港服务以及俄语旅游人才培养等领域的合作机会进行了探讨。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9q1-E3Fb92dpWuwtuN2yquELleIrSaNpVW2chExJfrjQ%2Fdsc08704-20261127.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9q1-E3Fb92dpWuwtuN2yquELleIrSaNpVW2chExJfrjQ/dsc08704-20261127.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 广宁市人民委员会副主席武氏梅英向俄罗斯旅行社及旅游机构代表赠送纪念品。
 
@@ -1638,11 +1618,11 @@ Con Ong－Hòn Nét港区的物流作业。
 
 11月24日下午，广宁市人民委员会主席裴文康礼节性会见了来广宁访问工作的俄罗斯联邦圣彼得堡市市长亚历山大·德米特里耶维奇·别格洛夫（Beglov Alexander Dmitrievich）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg--7HiWKC8i9TY_tezYbnqYDRbIX0PV2liqicwxCg4uAwA%2Fs1-20261126.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg--7HiWKC8i9TY_tezYbnqYDRbIX0PV2liqicwxCg4uAwA/s1-20261126.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 会见中，广宁市人民委员会主席裴文康建议两地持续深化在具有巨大合作潜力的各领域务实合作，重点聚焦旅游开发、航空互联互通、城市建设、海港物流、能源、文化、教育及文化遗产保护等领域。同时，进一步密切代表团互访，加强管理经验交流，搭建两地机关单位、社会组织及企业界对接桥梁，逐步将合作机遇转化为切实可行的具体项目与计划，实现互利共赢。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9Iv7eybTBFy0jIDsMiyzw6RbIX0PV2liqicwxCg4uAwA%2Fs2-20261126.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9Iv7eybTBFy0jIDsMiyzw6RbIX0PV2liqicwxCg4uAwA/s2-20261126.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 越南广宁市人民委员会主席裴文康向俄罗斯联邦圣彼得堡市市长赠送纪念品。
 
@@ -1660,7 +1640,7 @@ Con Ong－Hòn Nét港区的物流作业。
 
 （本报讯）在2027年亚太经合组织（APEC）越南年期间，广宁市将承办两场重要的部长级会议，分别为预计于2027年9月举行的APEC中小企业部长级会议，以及预计于2027年10月举行的APEC财长会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXSEihxsuBAUK3lEiIXQkfutenZjh-dq4oGIlm2UGkg2DbDfyU0i6rcmYgRQg6gcOcA%2F1795157401520-apec-6766-jpg.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXSEihxsuBAUK3lEiIXQkfutenZjh-dq4oGIlm2UGkg2DbDfyU0i6rcmYgRQg6gcOcA/1795157401520-apec-6766-jpg.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 代表们在广宁实地考察各场会议相关活动的举办场地。
 
@@ -1676,7 +1656,7 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 （本报讯）除了“社会主义学校”以外，广宁市委常委会近日还作出决定，批准在汪秘越南—瑞典医院试点实施“社会主义医院”模式方案，实施阶段为2026年至2030年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-8gwpyA3_30FIX_zip0x4sTixsPoiYpgFPEBG8ZWmr9RbIX0PV2liqicwxCg4uAwA%2Frua-than-ca.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-8gwpyA3_30FIX_zip0x4sTixsPoiYpgFPEBG8ZWmr9RbIX0PV2liqicwxCg4uAwA/rua-than-ca.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 汪秘越南—瑞典医院的医生在肾移植手术前对肾脏进行过滤、冲洗。
 
@@ -1692,7 +1672,7 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 （本报讯）11月15日，广宁市委常委会作出决定，批准在全市试点实施“社会主义学校”模式建设方案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-8gwpyA3_30FIX_zip0x4sPspXvABeOB2cmn9mRQnOL%2Ftruong.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-8gwpyA3_30FIX_zip0x4sPspXvABeOB2cmn9mRQnOL/truong.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 师范实习小学、初中和高中学校
 
@@ -1708,13 +1688,13 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 （本报讯）11月12日，广宁市人民委员会副主席黎文映在广宁与老挝人民民主共和国工作代表团举行工作会谈，就吸引外资和外资管理经验进行交流。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXbawk1Qu-R6NhNDmNCFY4u_REtM65COZ9NGPuBlYk-7TIgnFGMOcqBJEwDi6R3BwHg%2Fquang-canh-buoi-lam-viec.jpg.avif&q=75"></div><p align="center"><em>工作会谈现场。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbawk1Qu-R6NhNDmNCFY4u_REtM65COZ9NGPuBlYk-7TIgnFGMOcqBJEwDi6R3BwHg/quang-canh-buoi-lam-viec.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>工作会谈现场。</em></p>
 
 会上，广宁市人民委员会副主席黎文映介绍了广宁经济社会发展情况、发展潜力与优势，以及招商引资成果。目前，全市共有254个仍在运营的外商直接投资项目，注册资金总额近172.6亿美元。2026年前10个月，全市实际吸引外商直接投资（FDI）近15亿美元，为去年同期的2.8倍。
 
 在分享招商引资经验时，广宁市人民委员会副主席黎文映强调，要做好规划工作，加强基础设施配套建设，深化行政审批制度改革，并做好高素质人才储备。广宁将继续优先引进高新技术、绿色工业、数字经济和高品质服务业项目。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTIwGiQMAHCJWt7_mHeZDa2nWjc5E12cTqIwx91WIAnI%2Fdsc06051.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTIwGiQMAHCJWt7_mHeZDa2nWjc5E12cTqIwx91WIAnI/dsc06051.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 广宁市人民委员会副主席黎文映同志向老挝投资管理与促进委员会（IPMC）常务委员、办公室主任Vanthana Nolintha先生赠送纪念品。
 
@@ -1730,19 +1710,19 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 （本报讯）11月7日晚，广宁市与越南煤炭矿产工业集团在锦普坊“12·11广场”隆重举行矿区工人暨煤炭行业传统日（11月12日）90周年纪念活动（1936—2026年），并举行三等劳动勋章授勋仪式。越共中央总书记、国家主席苏林出席活动并发表讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXXCx_iYOIXiSIHXzWtUSTe_czkqc9hzL-tjNaFoKDcIV0yLh-lcmVx7CfKBgfkfL6v4xAvnVoEctnqSXi1Zr4wBJy25QKmNBkEhEPrj5pHpbLBv9BsFhPBEu4pKz-N4E2sG6mq-lKOVzBiw2JYTNJMw%2F1794059713327-1675393723026210904-1675393723026210904-38688db5cc4f85b5c469dab464dbd6ea.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXCx_iYOIXiSIHXzWtUSTe_czkqc9hzL-tjNaFoKDcIV0yLh-lcmVx7CfKBgfkfL6v4xAvnVoEctnqSXi1Zr4wBJy25QKmNBkEhEPrj5pHpbLBv9BsFhPBEu4pKz-N4E2sG6mq-lKOVzBiw2JYTNJMw/1794059713327-1675393723026210904-1675393723026210904-38688db5cc4f85b5c469dab464dbd6ea.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 越共中央总书记、国家主席苏林与各位代表共同出席矿区工人暨煤炭行业传统日90周年纪念活动。
 
 越共中央委员、广宁市委书记、市国会代表团团长管明强在纪念活动上宣读的致辞中强调，整整90年前，即1936年11月12日，在党的领导下，数万名矿工奋起斗争，取得了矿区工人大罢工的胜利。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXXCx_iYOIXiSIHXzWtUSTe_3-koo8yPN8MPMDIAaIvre0yLh-lcmVx7CfKBgfkfL6v4xAvnVoEctnqSXi1Zr4wCs2MZgHnhV2nikp5Y1CQue6dpj7mKAIYg979Cxj2aapPqjfqO8x0_CQIeEpXtoQLA%2F1794059713434-1675393723026210904-1675393723026210904-d36d843f7301d335fc8e851c27740098.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXCx_iYOIXiSIHXzWtUSTe_3-koo8yPN8MPMDIAaIvre0yLh-lcmVx7CfKBgfkfL6v4xAvnVoEctnqSXi1Zr4wCs2MZgHnhV2nikp5Y1CQue6dpj7mKAIYg979Cxj2aapPqjfqO8x0_CQIeEpXtoQLA/1794059713434-1675393723026210904-1675393723026210904-d36d843f7301d335fc8e851c27740098.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 越共中央总书记、国家主席苏林在纪念活动上发表讲话。
 
 90年来，一代代矿区干部、工人和人民群众始终弘扬“纪律与团结”传统，团结一心、英勇奋斗，克服重重困难和艰辛，积极开展劳动生产竞赛，在民族解放、国家建设和保卫祖国的事业中取得了诸多成就。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXXCx_iYOIXiSIHXzWtUSTe_sjf7yf7p6j2dOltSUjRXr0yLh-lcmVx7CfKBgfkfL6v4xAvnVoEctnqSXi1Zr4wA8abU0ZmPgfnMYMwfkqZQ9c23BqvE-yynYNgezmM70lFpGvpR3-79Xu8mtDjsQy2s%2F1794059713405-1675393723026210904-1675393723026210904-938280bb190dd440b2761c18f21f06a7.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXCx_iYOIXiSIHXzWtUSTe_sjf7yf7p6j2dOltSUjRXr0yLh-lcmVx7CfKBgfkfL6v4xAvnVoEctnqSXi1Zr4wA8abU0ZmPgfnMYMwfkqZQ9c23BqvE-yynYNgezmM70lFpGvpR3-79Xu8mtDjsQy2s/1794059713405-1675393723026210904-1675393723026210904-938280bb190dd440b2761c18f21f06a7.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 越共中央委员、广宁市委书记、市国会代表团团长管明强同志发表讲话，回顾矿区光荣传统。
 
@@ -1750,7 +1730,7 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 从较为依赖资源开采的发展基础出发，广宁市坚持改革创新，推动增长模式转型，加强战略性基础设施建设，拓展城市建设、服务业、旅游业、海洋经济以及加工制造业的发展空间。在转型过程中，煤炭行业继续发挥重要支柱作用，既为经济增长和能源安全作出贡献，也积极改善劳动者生活，落实社会保障政策，助力社区建设。这些改革创新与发展举措推动广宁市面貌焕然一新，城市地位不断提升。2025年，广宁市地区生产总值（GRDP）增长11.89%；2026年前三季度增长12.54%，增速居全国首位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXXCx_iYOIXiSIHXzWtUSTe-QXNACPw_Ut3PIsLEYaiKN0yLh-lcmVx7CfKBgfkfL6v4xAvnVoEctnqSXi1Zr4wB5iumbrtsqidkDSOoSidE9YaNbWPZTCJv2zmHHd3PhpYLzWT6x6pxbdJ9CTUY5JwM%2F1794059713428-1675393723026210904-1675393723026210904-f6ea0efdc18cacef83f2ea25c9c33e83.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXCx_iYOIXiSIHXzWtUSTe-QXNACPw_Ut3PIsLEYaiKN0yLh-lcmVx7CfKBgfkfL6v4xAvnVoEctnqSXi1Zr4wB5iumbrtsqidkDSOoSidE9YaNbWPZTCJv2zmHHd3PhpYLzWT6x6pxbdJ9CTUY5JwM/1794059713428-1675393723026210904-1675393723026210904-f6ea0efdc18cacef83f2ea25c9c33e83.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 越共中央总书记、国家主席苏林向越南煤炭矿产工业集团颁授三等劳动勋章。
 
@@ -1758,7 +1738,7 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 广宁市委书记强调，90年来形成的光荣传统，是几代人以意志、胆识、智慧、汗水和牺牲铸就的无价精神财富。这些宝贵价值将由当代人以责任担当、远大志向和实际成就继续传承和丰富。为继承和发扬这一传统，广宁市党组织、政府和人民将与煤炭行业一代代干部、工人及广大劳动者一道，团结一心、共同努力，把矿区建设得更加富裕、美丽、文明、现代，在国家建设与发展事业中续写新的光辉篇章。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXXCx_iYOIXiSIHXzWtUSTe8WkpWMUZluzIq-cK-mzdIi0yLh-lcmVx7CfKBgfkfL6v4xAvnVoEctnqSXi1Zr4wBIlPTRDbALebNuLv61R_3pDQAzKvrzI8D2_wbZSzB7vZ94tIzk-VaOgltsfGbAeWc%2F1794059713464-1675393723026210904-1675393723026210904-fd79a23f5deb58f926e527c64725afe0.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXCx_iYOIXiSIHXzWtUSTe8WkpWMUZluzIq-cK-mzdIi0yLh-lcmVx7CfKBgfkfL6v4xAvnVoEctnqSXi1Zr4wBIlPTRDbALebNuLv61R_3pDQAzKvrzI8D2_wbZSzB7vZ94tIzk-VaOgltsfGbAeWc/1794059713464-1675393723026210904-1675393723026210904-fd79a23f5deb58f926e527c64725afe0.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 广宁市与越南煤炭矿产工业集团向越共中央总书记、国家主席苏林敬献鲜花，表达感谢。
 
@@ -1766,25 +1746,25 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 苏林总书记、国家主席在致辞中充分肯定并高度赞扬了煤炭行业历代工人、干部以及广宁市党委、政府和人民作出的贡献。同时强调，“纪律与同心”传统经过长期锤炼，已成为矿区工人和人民群众世代传承、历久弥坚的宝贵精神财富。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXXCx_iYOIXiSIHXzWtUSTe99u37aMIIFWNIue9pY1czD0yLh-lcmVx7CfKBgfkfL6v4xAvnVoEctnqSXi1Zr4wBLxldeQEeTtqsG7ivkfXh7sloH3gMT90irC9OkQEkVqEmGv2iC7kY8B0IJB9fHLq8%2F1794059713469-1675393723026210904-1675393723026210904-3e4ad9d9b0ed68d5d1941dbf3c466ca0.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXCx_iYOIXiSIHXzWtUSTe99u37aMIIFWNIue9pY1czD0yLh-lcmVx7CfKBgfkfL6v4xAvnVoEctnqSXi1Zr4wBLxldeQEeTtqsG7ivkfXh7sloH3gMT90irC9OkQEkVqEmGv2iC7kY8B0IJB9fHLq8/1794059713469-1675393723026210904-1675393723026210904-3e4ad9d9b0ed68d5d1941dbf3c466ca0.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 越共中央总书记、国家主席苏林与中央政治局委员、中央委员以及广宁市领导、越南煤炭矿产工业集团领导合影留念。
 
 苏林总书记、国家主席指出，全国正在贯彻落实党的第十四次全国代表大会决议。实现经济快速、可持续发展，增强经济自主能力，对煤炭行业提出了更高要求，要求全行业主动推进创新，在人才队伍、技术和管理等方面做好更加充分的准备。首先，要着力建设现代化产业工人队伍，更加关心和改善劳动者的生活；继续开展革命传统教育，增强责任意识，培养良好的职业素养和工业生产作风；保障安全的工作条件，全面落实劳动者各项福利待遇。要确保每一名工人都有机会接受教育、提升职业技能、掌握新技术、发挥自身能力；将提高劳动生产率与增加收入相结合，同时关注工人住房、文化生活以及子女教育条件等问题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXXCx_iYOIXiSIHXzWtUSTe_Cu7-VGiJ6GxwSVwiHjX0T0yLh-lcmVx7CfKBgfkfL6v4xAvnVoEctnqSXi1Zr4wDH5ZBziG7lswgFw8r11lv2DzSorNGQFUJb0kUy5bEyqXtymGmA1TOPLWdBEzOdh94%2F1794059713458-1675393723026210904-1675393723026210904-1956970c86d1991f05af821772c0bd88.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXCx_iYOIXiSIHXzWtUSTe_Cu7-VGiJ6GxwSVwiHjX0T0yLh-lcmVx7CfKBgfkfL6v4xAvnVoEctnqSXi1Zr4wDH5ZBziG7lswgFw8r11lv2DzSorNGQFUJb0kUy5bEyqXtymGmA1TOPLWdBEzOdh94/1794059713458-1675393723026210904-1675393723026210904-1956970c86d1991f05af821772c0bd88.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 煤炭行业及国防部第19兵团的广大干部、工人和劳动者出席纪念活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXXCx_iYOIXiSIHXzWtUSTe_vYX2Md5JNdQrrrGNvGSHp0yLh-lcmVx7CfKBgfkfL6v4xAvnVoEctnqSXi1Zr4wBmfkHnP-R9F_9an9_Otj3G3_ihFurNg4Zhq9pPHI3PhFJ8XwNqtrv5kXqsH74G7l0%2F1794059713452-1675393723026210904-1675393723026210904-f91748b80e43cdea36032e5251b5e7b9.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXCx_iYOIXiSIHXzWtUSTe_vYX2Md5JNdQrrrGNvGSHp0yLh-lcmVx7CfKBgfkfL6v4xAvnVoEctnqSXi1Zr4wBmfkHnP-R9F_9an9_Otj3G3_ihFurNg4Zhq9pPHI3PhFJ8XwNqtrv5kXqsH74G7l0/1794059713452-1675393723026210904-1675393723026210904-f91748b80e43cdea36032e5251b5e7b9.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 苏林总书记、国家主席要求，将煤炭行业发展与环境保护及广宁未来发展紧密结合起来。环境保护工作必须贯穿矿山开采和运营全过程，严格落实土地复垦和生态环境修复措施，减少污染物排放，发展循环经济。广宁市与各企业要在规划编制和发展空间布局方面密切配合，统筹协调矿产开采与城市建设、旅游业和服务业发展之间的关系，保护遗产，保障人民生活质量。要提前制定矿山开采结束后的土地及基础设施利用方案，保护矿区具有代表性的历史文化价值。在调整生产结构时，必须制定就业安置方案，保障劳动者的生计。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXXCx_iYOIXiSIHXzWtUSTe_2j6KE99QffbN3dnxFOn_N0yLh-lcmVx7CfKBgfkfL6v4xAvnVoEctnqSXi1Zr4wCOpW6xTfglQE6TLHjmOgzCdCQQowSc7kVWKN6oj4vDlXoYtUSdYOxPXtz9QqPPKF0%2F1794062003420-1675393723026210904-1675393723026210904-a192292631a3dac88512724fe36bd0ef.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXCx_iYOIXiSIHXzWtUSTe_2j6KE99QffbN3dnxFOn_N0yLh-lcmVx7CfKBgfkfL6v4xAvnVoEctnqSXi1Zr4wCOpW6xTfglQE6TLHjmOgzCdCQQowSc7kVWKN6oj4vDlXoYtUSdYOxPXtz9QqPPKF0/1794062003420-1675393723026210904-1675393723026210904-a192292631a3dac88512724fe36bd0ef.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 矿区工人暨煤炭行业传统日90周年纪念活动开场节目。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXXCx_iYOIXiSIHXzWtUSTe-lEsjoa3WmN7f_nngEJOZT0yLh-lcmVx7CfKBgfkfL6v4xAvnVoEctnqSXi1Zr4wCtr3G_3NqJJtPVuHRS6YdH8AZgxF9eC-EANtEbbjH4QFwFKSsjUZ8rWCc_IXa8c9E%2F1794062003394-1675393723026210904-1675393723026210904-be55ea2dfbea20cfc114759cb78dc888.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXCx_iYOIXiSIHXzWtUSTe-lEsjoa3WmN7f_nngEJOZT0yLh-lcmVx7CfKBgfkfL6v4xAvnVoEctnqSXi1Zr4wCtr3G_3NqJJtPVuHRS6YdH8AZgxF9eC-EANtEbbjH4QFwFKSsjUZ8rWCc_IXa8c9E/1794062003394-1675393723026210904-1675393723026210904-be55ea2dfbea20cfc114759cb78dc888.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 矿区工人暨煤炭行业传统日90周年纪念活动开场节目。
 
@@ -1794,13 +1774,13 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 党和国家对一代代矿工的坚强意志、聪明才智和奋发向上的进取精神充满信心。要弘扬“纪律与同心”精神，建设现代化、安全、高效的煤炭行业，推动广宁建设成为富强、文明的城市，为增强国家实力和自主能力作出贡献……
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXXCx_iYOIXiSIHXzWtUSTe_X9CriErQAX0iPToSDPiTC0yLh-lcmVx7CfKBgfkfL6v4xAvnVoEctnqSXi1Zr4wCnZ_W6_4MxyWOA-04-1XfVppc8AcTu479CFVfH3Z5uQLJ2n3IR3bEvUe5RH64lw10%2F1794062003408-1675393723026210904-1675393723026210904-dee38c2fb956365948afdc1b579dafc2.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXCx_iYOIXiSIHXzWtUSTe_X9CriErQAX0iPToSDPiTC0yLh-lcmVx7CfKBgfkfL6v4xAvnVoEctnqSXi1Zr4wCnZ_W6_4MxyWOA-04-1XfVppc8AcTu479CFVfH3Z5uQLJ2n3IR3bEvUe5RH64lw10/1794062003408-1675393723026210904-1675393723026210904-dee38c2fb956365948afdc1b579dafc2.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 各个节目生动再现了英雄矿区在民族解放斗争和生产劳动中铸就的光荣传统。
 
 纪念活动结束后，举行了以“九十载壮歌与梦想”为主题的文艺演出。演出汇聚了众多知名艺术家、来自中央各文艺院团和下龙大学的演员，以及数千名由工人和矿工组成的群众演员。演出舞台规模宏大、设计现代，配备多层LED屏幕、3D视觉特效、环绕立体声音响及先进灯光系统，营造出多维度的演出空间，既彰显浓厚的史诗气息，又洋溢着鲜明的时代气息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXXCx_iYOIXiSIHXzWtUSTe9LgWQJ35-rlIHsF_8VwxRN0yLh-lcmVx7CfKBgfkfL6v4xAvnVoEctnqSXi1Zr4wA4z4AliWYX3t144oy3JSN3lJdoku2QnBntjTM6NqbFog9QDkaPi7tJ23CUJLn8agg%2F1794062003377-1675393723026210904-1675393723026210904-edb7766bfda24acf3339eaff7d841fe2.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXCx_iYOIXiSIHXzWtUSTe9LgWQJ35-rlIHsF_8VwxRN0yLh-lcmVx7CfKBgfkfL6v4xAvnVoEctnqSXi1Zr4wA4z4AliWYX3t144oy3JSN3lJdoku2QnBntjTM6NqbFog9QDkaPi7tJ23CUJLn8agg/1794062003377-1675393723026210904-1675393723026210904-edb7766bfda24acf3339eaff7d841fe2.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 绚丽的烟花表演为整场活动画上圆满句号。
 
@@ -1816,15 +1796,35 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 （本报讯）11月7日，越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-8gwpyA3_30FIX_zip0x4tvXAjYhMqGNhG_UDcplW_5JGRo6txz3I-bKuELon_Arq2-Z6RMkFLwxF2euDwuzbwS_8IFKPew_Fr9w6l-Ip50mqpn1f2X5z6olCRwb_e_MlyMzzqoQecd8ovlAOw0ZPw%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-8gwpyA3_30FIX_zip0x4tvXAjYhMqGNhG_UDcplW_5JGRo6txz3I-bKuELon_Arq2-Z6RMkFLwxF2euDwuzbwS_8IFKPew_Fr9w6l-Ip50mqpn1f2X5z6olCRwb_e_MlyMzzqoQecd8ovlAOw0ZPw/1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-8gwpyA3_30FIX_zip0x4ua1p3-UHLeOcHF0aAYh_QCJGRo6txz3I-bKuELon_Arq2-Z6RMkFLwxF2euDwuzbx9h0_RkoSpSNv46VF-1ZKI_N6M8ygznSko01OL4i0QZTPMj_ctvJjQW3YlFx3tLJ4%2F1794026664484-2272128794689624760-1280196919061846260-5af45cc0977a38c67cf79c3b1b92892c.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-8gwpyA3_30FIX_zip0x4ua1p3-UHLeOcHF0aAYh_QCJGRo6txz3I-bKuELon_Arq2-Z6RMkFLwxF2euDwuzbx9h0_RkoSpSNv46VF-1ZKI_N6M8ygznSko01OL4i0QZTPMj_ctvJjQW3YlFx3tLJ4/1794026664484-2272128794689624760-1280196919061846260-5af45cc0977a38c67cf79c3b1b92892c.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 越南—柬埔寨友好协会下龙分会吸收新会员。
 
 2026年，该协会持续开展传统教育宣传活动、会员生活关怀工作等。广大会员积极发展经济，踊跃参与当地竞赛活动和社会保障工作。未来，越南—柬埔寨友好协会下龙分会大力推进友谊交流活动，同时进一步加强与同柬埔寨有密切联系的组织和个人的联系，为增进两国人民之间的传统友谊作出贡献。值此之际，协会吸收26名新会员。
 
 標籤：越南、柬埔寨
+
+
+---
+### 2026年12月30日至2027年1月4日将举办题为“广宁喜迎2027年新年” 一乡一品博览会
+
+*2026-12-28 22:15｜新闻 - 广宁报纸*
+
+2026年12月30日至2027年1月4日，题为“广宁喜迎2027年新年” 的一乡一品博览会将在广宁市规划、会展宫一层举行。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHdNckB4eq4rewpx_Igy8Lb1Aa1uUfQdM1V-Fus6Ifb-w%2Fduc-7273-20261228.jpg.avif&q=75"></div>
+
+民众与游客在“广宁喜迎2027年新年” 一乡一品博览会及区域特色产品博览会上选购商品。
+
+本届博览会共设200个标准展位，集中推介广宁市“一乡一品”产品和特色产品，以及国内外各省市的一乡一品产品与区域特色产品；展示推介当地潜力、优势及特色旅游、服务产品；展销广宁市工业品、手工艺品和农村特色产品。
+
+博览会 有望汇集种类丰富、特色鲜明的一乡一品产品和区域特产，充分满足民众岁末购物需求，如平辽蕉芋粉丝、下龙墨鱼饼、嫦娥茶、巴扯金花茶等。
+
+“广宁喜迎2027年新年” 一乡一品博览会是广宁市2026年岁末及春节期间刺激消费、拓展市场、促进贸易系列活动之一。此次活动旨在搭建对接推介与宣传平台，切实推动广宁市一乡一品产品和特色产品销售，打造特色“旅游目的地”，更好满足市内外民众和游客的消费与购物需求。
+
+標籤：一乡一品博览会
 
 
 ---
@@ -2280,19 +2280,35 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 
 ---
-### 广宁光宝工厂落成
+### 2026年广宁市陆魂油茶花节在陆魂乡拉开帷幕
 
-*2026-11-13 20:18｜新闻 - 广宁报纸*
+*2026-12-21 08:51｜新闻 - 广宁报纸*
 
-（本报讯）11月12日，中国台湾光宝科技集团（LITE-ON Technology Corporation）在越南广宁市协和坊宋薯安美德工业园举行广宁光宝工厂一期项目竣工仪式。
+（本报讯）12月19日，2026年广宁市陆魂油茶花节在陆魂乡正式拉开帷幕。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXSIjTDk-ovSzlzN-acgHNGs3e9SuNzcmiNT4v5AdP3ej%2Fpicture1.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q8uitS1lrDCnVcNGLFoaQ3A/1.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-广宁光宝工厂一期项目竣工仪式。
+2026年广宁市陆魂油茶花节
 
-项目总投资额为6.9亿美元，规划用地面积约30公顷。工厂主要生产计算机、计算机外围设备、光学设备、通信设备、电气控制设备及照明设备，设计年产能近1.24亿件产品。广宁市人民委员会副主席黎文映强调，广宁光宝工厂的建成具有重要意义，将有助于推动工业结构向现代化、高科技方向转型升级，为电子产业、配套产业生态体系的形成与发展以及新供应链的构建奠定基础。
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q8r8g2fFjacp0jFjVvveXOF/2.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-標籤：广宁光宝工厂
+开幕式活动中的天琴弹唱表演节目。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q90tyxAd-RJlFlnYTYm6kyz/3.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+各村屯参加“新米饭美食大赛”，展示当地传统美食和独具特色的饮食文化。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q9NNMw8Yg9LuEzVneqw0JT-/4.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+运动员们在2026年广宁市少数民族体育比赛中展开角逐。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q8R5fIYEpsHXyLO_5Y94ww0/5.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+游客在陆魂乡游览，欣赏洁白的油茶花。
+
+2026年陆魂油茶花节活动丰富多彩。开幕式上，一场深深植根于当地各民族文化特色的文艺演出精彩上演，众多当地艺人和演员参与其中。节日期间，还举办了丰富多样的体验活动和地方特色产品展示活动。体育赛事同样精彩纷呈，其中最引人注目的是2026年广宁市少数民族传统体育比赛，设有抛绣球、推棍、弩射、拔河和山地越野跑等5个比赛项目。此外，2026年广宁市少数民族女子足球锦标赛（公开赛）以及各类民间游戏也为节日增添了浓厚的交流互动和团结友好氛围。
+
+標籤：油茶花节
 
 
 ---
@@ -2672,49 +2688,13 @@ Legacy安子度假区也荣获《米其林指南》授予的“米其林一星�
 
 
 ---
-### 俄罗斯踩线团对广宁文化印象深刻
-
-*2026-11-27 16:14｜新闻 - 广宁报纸*
-
-11月21日至28日在广宁市开展旅游实地考察期间，俄罗斯联邦踩线团对当地的历史文化底蕴及本土人文风情表现出浓厚兴趣。除海岛休闲度假外，这些深度文化体验项目也有望成为未来进一步拉近俄罗斯游客与广宁距离的重要纽带。
-
-在广宁博物馆，踩线团认真参观了海洋文化、矿业文化、各民族文化以及“胡伯伯与广宁”等专题展厅。一幅幅珍贵图片、文献资料和历史文物，让俄罗斯代表们对这片世界遗产之滨的历史脉络、社会生活与文化特色有了更加全面深入的认识。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9xoZyAHPnOhJQmIw1Ql6YI%2Fftn1.jpg.avif&q=75"></div>
-
-踩线团参观广宁博物馆各民族文化展区。
-
-乌拉尔旅游协会执行董事克谢尼娅•弗多维娜表示：“广宁博物馆的建筑风格、场馆规模以及直观生动、内容丰富的陈列体系令人印象深刻。广宁素以自然风光旖旎而闻名，尤其是下龙湾，在此次行程中给我们留下了极为深刻的印象。然而更令人着迷的，是能够深入了解当地民众的日常生活与传统文化。而广宁博物馆正是我们深入探寻这片土地文化内涵的最佳起点。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9Hj7F-Q46YwrEOT0ETZkE3%2Fftn2.jpg.avif&q=75"></div>
-
-游客参观广宁博物馆矿井模拟体验区。
-
-此前，在考察行程中，俄罗斯旅游专家及各大旅行社代表还探访了世界文化遗产——安子山，深入了解与竹林禅派紧密相连的历史文化价值。代表团先后参观了古塔园、华安寺、一檐寺及铜寺，并在圣山之上亲身体验了静心打坐禅修。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-83o-mi4ycACfRqrcSz8fwu%2Fftn3.jpg.avif&q=75"></div>
-
-踩线团在安子山体验静心禅修。
-
-ITM旅游集团代表亚历山大•舒什科夫分享道：“我的内心充满了感动。这里宛如一块强大的心灵磁石，带来一种截然不同的宁静体验，让人只想停下脚步、静坐禅修，尽情享受内心世界的平和与安宁。独处的片刻让我得以深入审视自我、思考人生以及过去、现在与未来。我深刻体会到，唯有勇敢向自己提出深刻的问题，才能从内心深处寻得最真实的答案。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-8KhiSywvA9ap0ZZ7U7xOF-%2Fftn4.jpg.avif&q=75"></div>
-
-踩线团绕行惠光金塔体验行禅。
-
-俄罗斯联邦对越南旅游业整体以及广宁市而言，均是一大潜力巨大的客源市场。通过开展系列宣传推介、企业洽谈对接及实地踩线活动，广宁市期待进一步深化与俄方伙伴的务实合作，力争于2027年初迎来首批由踩线项目转化落地的俄罗斯旅游团队。
-
-標籤：俄罗斯联邦踩线团
-
-
----
 ### 万安亭、庙大祈福庙会开幕
 
 *2026-12-23 22:36｜新闻 - 广宁报纸*
 
 12月22日上午，广宁市越兴坊举办2026年万安亭、庙历史遗迹群大祈福庙会开幕仪式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcG3ff4le_mekDwTddEkGM2qxSno6bXJ3o-FNf3guHc3mQ%2Fdinh-6052.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcG3ff4le_mekDwTddEkGM2qxSno6bXJ3o-FNf3guHc3mQ/dinh-6052.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 迎神队伍从万安庙出发前往万安亭。
 
@@ -2722,13 +2702,13 @@ ITM旅游集团代表亚历山大•舒什科夫分享道：“我的内心充�
 
 祭礼部分举行了多项重要仪式，包括上香、祭神、敲钟、宣读神谱、从万安庙迎神至万安亭，以及击鼓鸣锣宣布开会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFN6YQoPfAjBlA5T0Dp41Q9xSno6bXJ3o-FNf3guHc3mQ%2Fdinh-9702.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFN6YQoPfAjBlA5T0Dp41Q9xSno6bXJ3o-FNf3guHc3mQ/dinh-9702.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 身着传统服饰的仪仗队伍、绚丽多彩的旗幡华盖以及震耳欲聋的锣鼓声，共同营造出庄严神圣、富有文化底蕴的氛围，吸引了众多当地群众和游客的关注。
 
 庄重的祭礼过后，庙会文体活动热闹展开，包括拔河、推棍、象棋、击鼓、斗鸡、乒乓球等独具特色的民间文化体育项目。这些活动不仅营造了欢乐祥和的节庆气氛，还增进了社区各阶层群众之间的团结与交流。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFn_urloadxufeAliOhmEZe%2Fdinh.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFn_urloadxufeAliOhmEZe/dinh.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 亭院内举行祭神仪式。
 
@@ -2748,7 +2728,7 @@ ITM旅游集团代表亚历山大•舒什科夫分享道：“我的内心充�
 
 （本报讯）距离2026年圣诞节仅剩几天，连日来，广宁市鸿基教区约4500名教民正忙着装饰家园和教堂，为迎接一个平安、温馨的圣诞节做准备。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q-Q7NUDyFtSwrqRGqVo64QR0G8GDzJIqkFKybBKr1UKqeMlWy2xHP8sFeX4M2YnHMx8mgSOvucFKEragjPHKqjWSeFPoYrS_SCltsN6j1YtJw%2F2295297-z6154610950634-9a5b9bb77ccd0c5cb4609662cac971e4-14550422.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q-Q7NUDyFtSwrqRGqVo64QR0G8GDzJIqkFKybBKr1UKqeMlWy2xHP8sFeX4M2YnHMx8mgSOvucFKEragjPHKqjWSeFPoYrS_SCltsN6j1YtJw/2295297-z6154610950634-9a5b9bb77ccd0c5cb4609662cac971e4-14550422.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 下龙市鸿基教堂忙着装饰，为迎接圣诞节的到来做好准备。
 
@@ -2768,7 +2748,7 @@ ITM旅游集团代表亚历山大•舒什科夫分享道：“我的内心充�
 
 无论是搭配糯米饭、越式蒸粉卷，还是佐酒小酌，墨鱼饼都别具风味。刚出锅的墨鱼饼金黄热腾，蘸上少许辣椒鱼露或辣椒酱，再配上一小撮香草，更是鲜香可口。如今在广宁，几乎家家户户办喜宴都少不了这道佳肴。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXfjb7zh2_7t-bV9a_unyIBTzqplIli7zGZ3JDa5SUHxRL2wc3DK8dBGfAwb3cEEbgg9VQxStPAFJ6KLOqj-P81SwmVLwUtcneNsAWJhBAvI0BKZaM9SYb-2YlHITju8YQ61P7Htrr16FIlTAhNtpKp4%2F1796111681928-1502084405356562099-4577866785801237228-39fdb8645eb3a7e79e1816104844d0cc.jpg.avif&q=70"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfjb7zh2_7t-bV9a_unyIBTzqplIli7zGZ3JDa5SUHxRL2wc3DK8dBGfAwb3cEEbgg9VQxStPAFJ6KLOqj-P81SwmVLwUtcneNsAWJhBAvI0BKZaM9SYb-2YlHITju8YQ61P7Htrr16FIlTAhNtpKp4/1796111681928-1502084405356562099-4577866785801237228-39fdb8645eb3a7e79e1816104844d0cc.jpg.avif?w=800&ssl=1&quality=70"></div>
 
 一桌极具先安风味的特色佳肴。
 
@@ -2776,7 +2756,7 @@ ITM旅游集团代表亚历山大•舒什科夫分享道：“我的内心充�
 
 广宁的另一种特色海产——沙虫，如今已远销世界多个国家。这种体态柔软的海产在广宁沿海多地均有分布，其中尤以观澜沙虫个头最为肥大、肉质最为鲜美。沙虫捕捞上岸后，先洗净泥沙，再将虫体由内向外翻转，置于炭火上以适中温度烘干。食用方法十分简便，只需入锅干炒或放入空气炸锅烘烤数分钟，口感便十分酥脆，无论是蘸辣椒酱还是直接品尝，都别具风味。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXXbav4v73_sOoedsNIngghXEPhJsMAPIk6ZNKG91215T%2F20251102.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXbav4v73_sOoedsNIngghXEPhJsMAPIk6ZNKG91215T/20251102.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 在广宁各乡、坊及特区举办的文化节上，展示和推介当地特色美食与农特产品，始终是不可或缺的重要环节。
 
@@ -2796,30 +2776,62 @@ ITM旅游集团代表亚历山大•舒什科夫分享道：“我的内心充�
 
 （本报讯）12月19日，2026年下龙国际帆船赛（Halong Sailing Festival 2026）进入第三个比赛日，各支船队在下龙湾展开激烈角逐。冠军归属直到最后一轮才见分晓，夺冠热门之一的印度Bharat Hello队凭借出色表现后来居上，一举夺冠。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXfuG2Pwt3q4h0gmxx9ssI-R4ETEZxyrM05tEa3UBHews%2F33.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfuG2Pwt3q4h0gmxx9ssI-R4ETEZxyrM05tEa3UBHews/33.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 12月19日上午，各支船队迎来最后一个比赛日，争夺本届赛事总冠军。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXfuG2Pwt3q4h0gmxx9ssI-Rj8xKevyqKw9pbbfbOuX12%2F32.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfuG2Pwt3q4h0gmxx9ssI-Rj8xKevyqKw9pbbfbOuX12/32.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 良好的天气条件为各队施展操船技艺创造了有利条件。选手们灵活调整帆面角度，在赛道上展开战术较量。
 
 凭借在最后一个比赛日的出色表现，Bharat Hello队反超马来西亚UMT帆船队（UMT Sailing Team），跃居总成绩榜首。根据赛事组委会公布的最终排名，经过9轮角逐，印度Bharat Hello队以15分夺得总冠军，马来西亚UMT帆船队以19分获得亚军。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXfuG2Pwt3q4h0gmxx9ssI-RzXseyo5EixEQqWyqbLc3s%2F31.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfuG2Pwt3q4h0gmxx9ssI-RzXseyo5EixEQqWyqbLc3s/31.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 各支帆船队在下龙湾海面上首尾相接，加速竞逐。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXbs5VxYD_lo3Czwtq8XHZabKRoXUncxrIvGn8aETmZdH%2F5999.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbs5VxYD_lo3Czwtq8XHZabKRoXUncxrIvGn8aETmZdH/5999.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 组委会为在最后一个比赛日（12月19日）表现出色的船队颁奖。
 
 在参赛的3支越南船队中，VietYacht Club队成绩最好，以66分位列第八。巡洲队和VPS队同积73分，并列第九。Seanata RU队以80分位列第十一。本届赛事为越南选手积累比赛经验、提升帆船运动技能、加强与国际船队交流提供了良好机会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXbs5VxYD_lo3Czwtq8XHZaavDnYBUrfGuEcdWa_OPaCG%2F58.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbs5VxYD_lo3Czwtq8XHZaavDnYBUrfGuEcdWa_OPaCG/58.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 组委会向印度Bharat Hello队颁发总冠军奖杯。该队经过9轮比赛，以15分的成绩夺得冠军。
 
 本届下龙国际帆船赛于12月16日至19日举行，由巡洲游艇码头与Seanata联合主办，共有来自7个国家和地区的11支船队、47名选手参赛。经过3天、9轮激烈角逐，各支船队在世界遗产海域展开精彩对决，为下龙市旅游业和海上体育活动增添了新的亮点。
 
 標籤：国际帆船赛
+
+
+---
+### 2000名选手参加2026年茶古半程马拉松赛
+
+*2026-12-21 08:50｜新闻 - 广宁报纸*
+
+（本报讯）12月19日，以“迈步祖国最北端”为主题的2026年茶古半程马拉松赛在越南 广宁市芒街一坊茶古国家旅游区沙尾边境宣传信息群举行，吸引了来自越南多个省市的2000名选手参赛。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXWd6hMGW49JJA272uJBCQZuxu_urpiyUBpaZs1gBDwb01j1X9-50-GJGYGTtLjRTJ3ENKMgOkMcLZraQ1eU7lMc-TQhRKQWV1rp8HVsecbDrHyHyJG7NkU3BmnVFm6HfHmWmOIfyuPyZe4fIri0XJv8/1797688452557-4367498472003052973-4367498472003052973-c18f900b889aee6a4e2a1f8784969ede.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+以“迈步祖国最北端”为主题的2026年茶古半程马拉松赛吸引了来自越南多个省市的2000名选手参赛。
+
+本届赛事由芒街一坊人民委员会联合有关单位举办，设5公里、10公里和21.1公里三个比赛项目。茶古滨海赛道地势平坦，沿途自然风光优美，让选手们在比赛之余尽享海滨跑步的乐趣。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXWd6hMGW49JJA272uJBCQZviUGH8n0VETsLpjQovIH-r1j1X9-50-GJGYGTtLjRTJ3ENKMgOkMcLZraQ1eU7lMdVhOltEgNrr4L8TdFxR-hz59-BFexk3-amTUUkvvOq92U5AzPYAkAlQ5WePgeZfE4/1797688452587-4367498472003052973-4367498472003052973-a5b10a04a887fb9e5c7f1206610a7c46.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+选手们在茶古滨海赛道上参加5公里、10公里和21.1公里三个项目的角逐。赛事组织、现场助威和安全保障工作均得到周密安排。
+
+本届赛事旨在向市内外游客进一步推广芒街—茶古的风土人情和独特自然风光。经过4个多小时的赛事活动，组委会为各个项目、各年龄组的优胜选手颁发了奖项。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXWd6hMGW49JJA272uJBCQZvmkcVVOU6yEKyBAcgKOSip1j1X9-50-GJGYGTtLjRTJ3ENKMgOkMcLZraQ1eU7lMe_jBZy8jNDq-WJ5NGRe-O17BcGJc5ppHsQAxeEgC5GjAzu582wgkxbjdXbEBcLx-4/1797688452435-4367498472003052973-4367498472003052973-0e09c373c126363ebb7f7676be3a894a.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+组委会为女子21.1公里项目的前三名选手颁奖。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXWd6hMGW49JJA272uJBCQZu7O6jIAIJDzFqKdCJoLm_11j1X9-50-GJGYGTtLjRTJ3ENKMgOkMcLZraQ1eU7lMeJtDT86vF65ZJaRWw6K35JPd2l_GvxNflGIKV4ENxEQ9-NXZrSAQgB-IIsGEZ6hLY/1797688452451-4367498472003052973-4367498472003052973-1b4d53ff95d837de88f4e27e3603843f.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+组委会为21.1公里项目的前三名选手颁奖。
+
+本届赛事的成功举办，有助于推动跑步运动普及和群众体育发展，也丰富了当地的体育旅游活动和产品，进一步提升了茶古乃至整个芒街的旅游吸引力。
+
+標籤：马拉松

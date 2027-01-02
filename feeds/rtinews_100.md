@@ -1,8 +1,40 @@
+### 少事法修法 朝野立委籲盼兼顧被害人權益與少年更生
+
+*2027-01-02 09:00｜鄭佑漢*
+
+[Rti央廣新聞] 《少年事件處理法》修法持續受到關注。立法院在野黨立委主張強化重大犯罪被害人的訴訟參與權，並檢討假...
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/multiimg/2026/12/large/de039722-8cc3-420c-aa11-1c88bb00a615.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>民進黨立委林月琴認為，真正的社會安全，除了讓少年為犯錯付出代價，更重要的是讓少年走出矯正體系後，不再製造下一個被害人。(資料照/FB@林月琴 Yueh-Chin)</em></p>
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/f47a071f-77fc-4633-9eb2-3cacb730c540.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>民眾黨立委邱慧洳認為，重大少年刑事案件應賦予被害人及家屬聲請參與訴訟的權利，並在假釋審查階段納入其意見，才能讓司法審理更符合公平正義。(資料照/FB@立法委員 邱慧洳)</em></p>
+
+《少年事件處理法》修法持續受到關注。立法院在野黨立委主張強化重大犯罪被害人的訴訟參與權，並檢討假釋及前案紀錄塗銷門檻；民進黨立委則強調，少事法修法更應完善矯正教育及少年重返社會的配套措施，降低再犯風險。
+
+2023年新北市國中校園爆發震驚社會的割頸命案，涉案2名少年分別遭判刑12年及11年有期徒刑定讞，引發各界對於少事法修法討論。行政院與司法院日前會銜提出修正草案，擬擴大被害人及遺屬訴訟參與權、提高重大犯罪少年假釋門檻，並建立前案紀錄分級塗銷制度，但兩院對假釋審查是否明文納入被害人意見及成少共犯偵辦程序仍有歧見，併列版本送交立法院審議。
+
+民眾黨立委邱慧洳受訪表示，少事法修法應優先檢視被害人訴訟參與權、假釋分級及前案紀錄塗銷等3大面向。她認為，重大少年刑事案件應賦予被害人及家屬聲請參與訴訟的權利，並在假釋審查階段納入其意見，才能讓司法審理更符合公平正義。她說：『(原音)這個權利，不只應該在落實刑事審判的過程當中，也應該落實在假釋審查當中，因為融入受害者或家屬的心聲，才能夠讓審理顯得更符合司法正義。除此之外，假釋制度的分級也很必要。』
+
+邱慧洳指出，依照現行規定，少年被判處有期徒刑，執行逾刑期三分之一且有悛悔實據，即符合假釋條件，但不分犯罪情節輕重，採取相同的刑期假釋門檻是否妥適，值得檢討。
+
+國民黨立委李彥秀則認為，保障被害人權益與協助少年復歸社會並非零和選擇，應透過分級制度及比例原則釐清界線。對於擴大重大犯罪被害人的訴訟參與、假釋審查納入家屬意見，以及前案紀錄分流塗銷，都是可以考慮的修法方向。
+
+李彥秀強調，未來草案進入逐條審查時，應進一步釐清重大暴力犯罪的適用範圍及程序保障；此外，假釋及前案紀錄塗銷，還須落實再犯風險評估及個資保護，並補足少年保護官人力、心理衡鑑及中介教育等資源。
+
+民進黨立委林月琴受訪表示，少年觸法必須承擔責任，被害人及家屬的權益也必須受到保障，但無論法律如何修正，都不能放棄對少年的輔導、矯正教育及復歸社會的支持。她說：『(原音)少年觸法必須承擔責任，被害人及家屬的權益也必須受到保障。我認為這次修法更需要完善的配套，例如前案記錄塗銷，應有明確的審查標準及申請協助，避免再犯的同時，也不要過度影響少年就學就業。』
+
+林月琴強調，政府應同步強化矯正教育、心理輔導、社工服務，以及少年離開矯正學校後的轉銜追蹤機制。她認為，真正的社會安全，除了讓少年為犯錯付出代價，更重要的是讓少年走出矯正體系後，不再製造下一個被害人。
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
 ### 美以聯手新年再轟伊朗 伊朗外長：已做好戰爭準備
 
 *2027-01-02 08:36｜吳寧康*
 
 [Rti央廣新聞] 美國總統川普(Donald Trump)1日晚間表示，美國和以色列聯手對伊朗發動新一輪打擊，代表著這場持續10個...
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/d96aafaf-c375-4237-b738-d62e73f4f709.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美以聯手再轟伊朗，伊朗外交部長阿拉奇(Abbas Araghchi)警告，伊朗已做好戰爭的充分準備。資料照。</em></p>
 
 美國總統川普(Donald Trump)1日晚間表示，美國和以色列聯手對伊朗發動新一輪打擊，代表著這場持續10個月的衝突在經歷數月的平靜後，重新恢復了大規模的軍事行動。
 
@@ -38,7 +70,7 @@
 
 [Rti央廣新聞] 美國益智節目「危險境地」（Jeopardy!）主持人詹寧斯（Ken Jennings）大讚台灣美食刈包、地瓜球，特...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F7dc9e894-1eb2-41aa-b282-bbf35669aadf.jpg&q=75"></div><p align="center"><em>美國益智節目「危險境地」(Jeopardy!)主持人詹寧斯(Ken Jennings)在個人Instagram分享多則台灣旅遊照片。(IG@whoiskenjennings)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/7dc9e894-1eb2-41aa-b282-bbf35669aadf.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國益智節目「危險境地」(Jeopardy!)主持人詹寧斯(Ken Jennings)在個人Instagram分享多則台灣旅遊照片。(IG@whoiskenjennings)</em></p>
 
 美國益智節目「危險境地」（Jeopardy!）主持人詹寧斯（Ken Jennings）大讚台灣美食刈包、地瓜球，特別是地瓜球撒上酸梅粉「讓人一吃上癮，我可以一直吃，永遠吃不停」。
 
@@ -76,7 +108,7 @@
 
 [Rti央廣新聞] 美國總統川普(Donald Trump)1日晚間證實美國對伊朗發動攻擊，表示美軍已對伊朗發動飛彈、空襲和無人機...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F9465e86a-913c-4e97-a615-39707d2ad71a.jpg&q=75"></div><p align="center"><em>美國總統川普(Donald Trump)1日晚間證實美國對伊朗發動攻擊，表示美軍已對伊朗發動飛彈、空襲和無人機攻擊。示意圖。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/9465e86a-913c-4e97-a615-39707d2ad71a.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國總統川普(Donald Trump)1日晚間證實美國對伊朗發動攻擊，表示美軍已對伊朗發動飛彈、空襲和無人機攻擊。示意圖。</em></p>
 
 美國總統川普(Donald Trump)1日晚間證實美國對伊朗發動攻擊，表示美軍已對伊朗發動飛彈、空襲和無人機攻擊。他並警告，一旦伊朗報復攻擊這個地區的能源設施，將會「同時遭到徹底摧毀」。
 
@@ -89,30 +121,6 @@
 他並補充說，荷莫茲海峽(Strait of Hormuz)持續關閉、以及伊朗「重新推動」核武，也是美方採取行動的因素。
 
 川普並以全部大寫字母發出警告，表示「請將這項聲明視為一項表明，一旦伊朗以任何方法、手段或形式攻擊區域內的能源設施，伊朗自身的能源設施、以及基礎設施與經濟領域的其他部份，都將同時遭到徹底摧毀！」。
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
-### Axios：以色列曾企圖暗殺伊朗最高領袖
-
-*2027-01-02 07:59｜宋皖媛*
-
-[Rti央廣新聞] 美國新聞網站Axios一名記者1日在社群平台X發文引述消息人士指出，以色列曾企圖暗殺伊朗最高領袖穆吉塔...
-
-2027-01-02 07:59(01-02 07:59更新)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2Fd0e103ad-55a6-4491-985c-d6624928b8a2.jpg&q=75"></div>
-
-消息人士指出，以色列曾企圖暗殺伊朗最高領袖穆吉塔巴．哈米尼(Mojtaba Khamenei)。資料照。
-
-美國新聞網站Axios一名記者1日在社群平台X發文引述消息人士指出，以色列曾企圖暗殺伊朗最高領袖穆吉塔巴．哈米尼（Mojtaba Khamenei）。
-
-根據3名聽取相關簡報的消息人士說法，以色列曾試圖在伊朗東北部城市麥什赫德（Mashhad）暗殺伊朗最高領袖穆吉塔巴．哈米尼。
-
-這起暗殺企圖代表伊朗戰爭重大升級。這是不到一年內第2度試圖除掉伊朗最高領袖，第一次是發生在戰爭爆發初期，當時穆吉塔巴．哈米尼的父親遭擊斃。
-
-Axios在報導中指出，這起暗殺企圖也顯示，美國與以色列的攻勢不僅限於伊朗的核子與能源基礎設施。
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -2062,13 +2070,37 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 
 ---
+### Axios：以色列曾企圖暗殺伊朗最高領袖
+
+*2027-01-02 07:59｜宋皖媛*
+
+[Rti央廣新聞] 美國新聞網站Axios一名記者1日在社群平台X發文引述消息人士指出，以色列曾企圖暗殺伊朗最高領袖穆吉塔...
+
+2027-01-02 07:59(01-02 07:59更新)
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/d0e103ad-55a6-4491-985c-d6624928b8a2.jpg?w=800&ssl=1&quality=75"></div>
+
+消息人士指出，以色列曾企圖暗殺伊朗最高領袖穆吉塔巴．哈米尼(Mojtaba Khamenei)。資料照。
+
+美國新聞網站Axios一名記者1日在社群平台X發文引述消息人士指出，以色列曾企圖暗殺伊朗最高領袖穆吉塔巴．哈米尼（Mojtaba Khamenei）。
+
+根據3名聽取相關簡報的消息人士說法，以色列曾試圖在伊朗東北部城市麥什赫德（Mashhad）暗殺伊朗最高領袖穆吉塔巴．哈米尼。
+
+這起暗殺企圖代表伊朗戰爭重大升級。這是不到一年內第2度試圖除掉伊朗最高領袖，第一次是發生在戰爭爆發初期，當時穆吉塔巴．哈米尼的父親遭擊斃。
+
+Axios在報導中指出，這起暗殺企圖也顯示，美國與以色列的攻勢不僅限於伊朗的核子與能源基礎設施。
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
 ### 國旗飄揚羅馬競技場　旅義台僑吃燒餅喝珍奶迎新年
 
 *2027-01-02 07:40｜宋皖媛*
 
 [Rti央廣新聞] 數十面中華民國國旗飄揚在羅馬競技場前方，這不是AI場景，而是羅馬台灣同鄉會充滿創意的元旦活動，邀集...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F20270102000005.jpg&q=75"></div><p align="center"><em>羅馬台灣同鄉會1日舉辦充滿創意的元旦活動，邀集台僑一起在羅馬競技場觀景台吃燒餅油條，再舉著國旗漫步古蹟區。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/20270102000005.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>羅馬台灣同鄉會1日舉辦充滿創意的元旦活動，邀集台僑一起在羅馬競技場觀景台吃燒餅油條，再舉著國旗漫步古蹟區。</em></p>
 
 數十面中華民國國旗飄揚在羅馬競技場前方，這不是AI場景，而是羅馬台灣同鄉會充滿創意的元旦活動，邀集旅義台僑一起吃台式早餐、喝珍奶，拿國旗漫步羅馬古蹟區，用充滿「台味」方式在異鄉迎接2027年。沿途吸引許多外國觀光客注目，有人索取國旗當紀念品，有人跟著大喊台灣，還豎起拇指比讚。
 
@@ -2078,7 +2110,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 羅馬台灣同鄉會舉辦元旦活動，在羅馬市中心古蹟區舉國旗漫步，並以互動小遊戲增進彼此的情誼。(圖：中央社)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2FRTI%2Fcontent%2F20270102000003.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/RTI/content/20270102000003.jpg?w=800&ssl=1&quality=75"></div>
 
 新穎活動不只讓台僑玩得開心，沿途也收到許多暖心問候。左安妮表示，過馬路的時候台僑都會揮舞著國旗，還有許多路人主動打招呼、問候。她坦言事前有人警告她，在國外舉辦拿國旗漫步街頭的活動，可能遇到一些不理性衝突或意外狀況，沒料到整個過程互動都非常好，讓她覺得花了許多心力籌備這項活動很值得。
 
@@ -2086,7 +2118,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 曾來台學習的亞歷山德羅(Alessandro)以中文告訴記者，他在台灣認識很多很棒的朋友，因此回義大利之後也想認識更多旅義台灣人 。(圖：中央社)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2FRTI%2Fcontent%2F20270102000001.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/RTI/content/20270102000001.jpg?w=800&ssl=1&quality=75"></div>
 
 活動在上午11時從「共享台式早餐」開始，參加的台僑一起在羅馬競技場觀景台享用燒餅、油條、肉包、茶葉蛋、豆漿，許多台僑都興奮表示，在新年第一天就能吃到家鄉味超級滿足。
 
@@ -2094,11 +2126,11 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 許多友台的義大利人士也來參加元旦活動，舉著中華民國國旗一起遊行。(圖：中央社)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2FRTI%2Fcontent%2F20270102000002.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/RTI/content/20270102000002.jpg?w=800&ssl=1&quality=75"></div>
 
 台僑舉辦元旦遊行，讓中華民國國旗飄揚在羅馬競技場前方，吸引許多外國觀光客好奇詢問。(圖：中央社)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2FRTI%2Fcontent%2F20270102000004.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/RTI/content/20270102000004.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -2112,7 +2144,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 2027-01-02 07:35(01-02 07:39更新)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F1945b725-b052-4d93-a477-836b111c6187.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/1945b725-b052-4d93-a477-836b111c6187.jpg?w=800&ssl=1&quality=75"></div>
 
 伊朗官媒報導指出，伊朗各地2日凌晨傳出爆炸聲響。資料照。
 
@@ -2138,7 +2170,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 法新社報導，美國1日公布的一份情資報告指出，古巴正在外國協助下積極試圖打造無人機武器計畫，但報...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F89233b30-05fe-4d4a-97c5-969d2f686ca7.jpg&q=75"></div><p align="center"><em>美國一份情資報告指出，古巴正在外國協助下積極試圖打造無人機武器計畫。美古關係示意圖。(AI生成圖)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/89233b30-05fe-4d4a-97c5-969d2f686ca7.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國一份情資報告指出，古巴正在外國協助下積極試圖打造無人機武器計畫。美古關係示意圖。(AI生成圖)</em></p>
 
 法新社報導，美國1日公布的一份情資報告指出，古巴正在外國協助下積極試圖打造無人機武器計畫，但報告中並未提到對美國有構成任何迫在眉睫的威脅。
 
@@ -2206,7 +2238,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 2027-01-02 06:47(01-02 06:47更新)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F6448fff8-c869-499b-a0ab-6d4c5a0bc1bf.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/6448fff8-c869-499b-a0ab-6d4c5a0bc1bf.jpg?w=800&ssl=1&quality=75"></div>
 
 英國政府以安全情勢惡化為由，宣布暫時撤離駐伊朗外交人員。示意圖。(Unsplash圖庫)
 
@@ -2224,7 +2256,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 2027-01-02 06:27(01-02 06:31更新)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2Fa90697fd-8313-477f-bf88-ac9a6b7f6b97.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/a90697fd-8313-477f-bf88-ac9a6b7f6b97.jpg?w=800&ssl=1&quality=75"></div>
 
 全球最年長在職神職人員的席爾瓦神父(Tobias Alvares da Silva)，以100歲高齡與世長辭。示意圖。(Unsplash圖庫)
 
@@ -2250,7 +2282,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 古巴官員1日首度帶領國際媒體查看遭轟炸的現場，證實其中一棟建築設有無人機製造廠，但強調相關無人機...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F3019a79f-55d9-405e-bf05-1cfc7bb47586.jpg&q=75"></div><p align="center"><em>美國對古巴發動攻擊，古巴官員1日首度帶領國際媒體查看遭轟炸的現場。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/3019a79f-55d9-405e-bf05-1cfc7bb47586.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>美國對古巴發動攻擊，古巴官員1日首度帶領國際媒體查看遭轟炸的現場。</em></p>
 
 古巴官員1日首度帶領國際媒體查看遭轟炸的現場，證實其中一棟建築設有無人機製造廠，但強調相關無人機完全用於防禦，反駁美國總統川普指控古巴發展攻擊型無人機與飛彈計畫的說法。 川普表示，去年12月28日空襲目的是摧毀古巴「攻擊型無人機與飛彈計畫」，並稱遭襲設施當時正在製造及測試攻擊型無人機。 古巴當局帶領記者進入哈瓦那（Havana）港口附近遭轟炸的軍事建築，讓國際媒體首度查看數天前美軍空襲的目標。這次攻擊是40年來美國對古巴最嚴重的一次軍事攻擊。 葛蘭馬軍事工業綜合設施（Granma military-industrial complex）主任耶南德茲（Lazaro Hernandez）表示，空襲造成兩棟建築全毀，另外兩棟部分受損。他指出，當地時間12月28日凌晨，這處設施遭到16枚炸彈攻擊。 當路透社記者詢問美國政府公布的無人機照片是否屬實時，耶南德茲證實照片內容真實。他表示，設置無人機製造設施的建築在這次空襲中被摧毀，內部幾乎被炸成一片空殼。 他表示，記者抵達前，卡車已將現場殘骸運走，清除部分空襲留下的瓦礫。 在此之前，古巴當局僅允許國營媒體進入相關地點採訪。 古巴國營媒體當時報導，其中一座由軍方經營的製造設施，主要生產家庭用品，包括盤子、水壺及爐具。
 
@@ -2264,7 +2296,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 美國1日迎接新年之際，各地跨年慶祝活動卻驚傳多起槍擊事件，造成多人死傷。德州休士頓一名8歲兒童遭流...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2Fda92d51b-b93b-4365-bc96-e4e6565c051e.jpg&q=75"></div><p align="center"><em>美國各地跨年慶祝活動驚傳多起槍擊事件，造成多人死傷。示意圖。(Pexels圖庫)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/da92d51b-b93b-4365-bc96-e4e6565c051e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國各地跨年慶祝活動驚傳多起槍擊事件，造成多人死傷。示意圖。(Pexels圖庫)</em></p>
 
 美國1日迎接新年之際，各地跨年慶祝活動卻驚傳多起槍擊事件，造成多人死傷。德州休士頓一名8歲兒童遭流彈擊中頸部，另外馬里蘭州、匹茲堡及田納西州納許維爾均傳槍擊事件，凸顯跨年期間的安全隱憂。 美聯社報導，警方指出，休士頓（Houston）市區西北部一處公寓大樓外的大型跨年活動發生槍擊，造成6人受傷，其中2人傷勢危急。 警官普利多（Michael Pulido）表示，目擊者說起初有人朝地面射擊，但據稱其中一人後來開始朝人群開槍。 遭子彈擊中頸部的8歲兒童及臉部中彈的29歲男子，傷勢都十分危急。普利多表示，一名胸部中彈的14歲少女情況穩定，另外3人分別腿部、背部及側身中彈，都已被送往附近醫院治療。 警方指出，嫌犯是一名20多歲、身穿黑色連帽上衣的男子，目前仍在逃，警方持續調查。休士頓其他地區也傳出另起槍擊事件，一名男子遭慶祝性開槍的子彈擊中身亡。 在馬里蘭州（Maryland），當局表示民眾迎接新年後不久，一處購物廣場發生槍擊事件，造成一人死亡、多人受傷。 哈福德郡（Harford County）警長辦公室在社群平台X表示，槍擊事件發生於午夜過後不久，地點位於巴爾的摩（Baltimore）郊區的亞伯丁購物廣場（Aberdeen Shopping Plaza）。 廣場內一家名為Pool N' Pints的酒吧兼撞球館昨晚曾舉辦跨年派對，包括DJ表演、特價飲品，以及免費香檳等活動，時間從晚間9時持續至凌晨2時。業者在臉書上將活動宣傳為店內「全年最大型的慶祝活動」。 當局目前尚未公布更多案情。 在匹茲堡（Pittsburgh），警方表示1日凌晨2時許，一家酒廊外發生多起槍擊，5名中彈民眾被送往附近醫院治療。 警方趕抵時發現「現場相當混亂，多人滋事，另有其他人逃離」，警方無人機小組發現兩名持有武器的人，已將兩人帶回訊問。 此外，田納西州納許維爾（Nashville）一名婦女遭流彈擊中，傷勢危急。警方表示，這名婦女凌晨約1時在公寓外，疑似遭子彈擊中頭部。
 
@@ -2278,7 +2310,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 印度克什米爾地區遭遇半世紀以來最嚴重的冬季風暴之一，引發多起雪崩掩埋山區村落，死亡人數已攀升至...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F1c002cd5-840f-47e8-8aff-85ec8364df0f.jpg&q=75"></div><p align="center"><em>印度克什米爾地區遭遇半世紀以來最嚴重的冬季風暴之一，引發多起雪崩掩埋山區村落。圖為救援人員展開搜救行動。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/1c002cd5-840f-47e8-8aff-85ec8364df0f.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>印度克什米爾地區遭遇半世紀以來最嚴重的冬季風暴之一，引發多起雪崩掩埋山區村落。圖為救援人員展開搜救行動。</em></p>
 
 印度克什米爾地區遭遇半世紀以來最嚴重的冬季風暴之一，引發多起雪崩掩埋山區村落，死亡人數已攀升至72人，另有至少10人失蹤。救難人員在惡劣天候及道路中斷情況下，持續冒險搜救。 警方1日晚間發布聲明指出：「已尋獲72具遺體，仍有10人失蹤。」
 
@@ -2296,7 +2328,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 民主黨即將掌控美國國會，人工智慧（AI）監管政策可能趨嚴。即將上任的聯邦眾議院議長傑福瑞斯（Hakee...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2Fb6cd7ab4-1f96-482a-999c-7ca743c82e29.jpg&q=75"></div><p align="center"><em>即將上任的民主黨聯邦眾議院議長傑福瑞斯(Hakeem Jeffries)呼籲，在確認先進AI模型安全無虞前，應暫停開發工作，並對市場逐漸形成的AI泡沫疑慮表達關注。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/b6cd7ab4-1f96-482a-999c-7ca743c82e29.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>即將上任的民主黨聯邦眾議院議長傑福瑞斯(Hakeem Jeffries)呼籲，在確認先進AI模型安全無虞前，應暫停開發工作，並對市場逐漸形成的AI泡沫疑慮表達關注。</em></p>
 
 民主黨即將掌控美國國會，人工智慧（AI）監管政策可能趨嚴。即將上任的聯邦眾議院議長傑福瑞斯（Hakeem Jeffries）1日呼籲，在確認先進AI模型安全無虞前，應暫停開發工作，並對市場逐漸形成的AI泡沫疑慮表達關注。 傑佛瑞斯1日接受「金融時報」（Financial Times）專訪時表示：「我們須放慢這些先進模型的開發速度，並暫停開發直到我們能以美國人民與全人類的安全為核心。」
 
@@ -2314,7 +2346,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 2027-01-02 05:35(01-02 05:35更新)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F0f87ae0b-cb44-4409-b2f6-d2fb7daf384a.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/0f87ae0b-cb44-4409-b2f6-d2fb7daf384a.jpg?w=800&ssl=1&quality=70"></div>
 
 美國紐約市曼哈頓東村(East Village)發生卡車爆炸事件，爆炸威力震碎附近建築物窗戶，街道散落大量碎片。(圖：New York City Fire Department臉書)
 
@@ -2332,7 +2364,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 2027-01-01 22:41(01-01 22:43更新)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F64e46e4c-25ac-4023-8437-69cc04b83b39.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/64e46e4c-25ac-4023-8437-69cc04b83b39.jpg?w=800&ssl=1&quality=75"></div>
 
 歐盟停止進口俄羅斯液化天然氣， 禁令1日正式生效。圖為俄羅斯天然氣工業公司(Gazprom)。 (AFP檔案照)
 
@@ -2354,7 +2386,7 @@ MERS是一種由冠狀病毒引起的呼吸道疾病，雖然罕見但相當危�
 
 [Rti央廣新聞] 日本新年假期遇上強烈寒流，惡劣天氣預計持續至3日，部分地區恐出現警報級大雪，北陸地區24小時降雪量...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F8254b268-7874-4b38-b5ea-4e78dae8b7ce.jpg&q=40"></div><p align="center"><em>強風1日席捲日本各地，圖為民眾在暴風雪中經過長野縣街上商店。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/8254b268-7874-4b38-b5ea-4e78dae8b7ce.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>強風1日席捲日本各地，圖為民眾在暴風雪中經過長野縣街上商店。</em></p>
 
 日本新年假期遇上強烈寒流，惡劣天氣預計持續至3日，部分地區恐出現警報級大雪，北陸地區24小時降雪量可能高達100公分。這波惡劣天氣已影響新年假期交通，全日空及日本航空今天(1日)共取消124航班，超過7400名旅客受到影響。
 
@@ -2408,7 +2440,7 @@ NHK、讀賣新聞報導，日本氣象廳指出，位於日本東方海域的�
 
 [Rti央廣新聞] 駐以色列代表李雅萍在跨年前夕接受以國最大媒體「最新消息報」電子報(YNET)資深外交記者艾希納(Itamar...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F97b5b6f8-60f1-4d31-abce-c2a345243fbc.jpg&q=75"></div><p align="center"><em>駐以色列代表李雅萍(圖)接受最新消息報專訪。資料照片。圖：以色列代表處提供</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/97b5b6f8-60f1-4d31-abce-c2a345243fbc.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>駐以色列代表李雅萍(圖)接受最新消息報專訪。資料照片。圖：以色列代表處提供</em></p>
 
 駐以色列代表李雅萍在跨年前夕接受以國最大媒體「最新消息報」電子報(YNET)資深外交記者艾希納(Itamar Eichner)專訪，回顧任內台灣防衛從以色列借鏡的經驗，同時談及台灣對全球高科技供應鏈的重要性，已反映在台、以日益密切的經貿關係。 綜合駐以代表處新聞稿與YNET報導，艾希納在專訪中指出，李雅萍任期即將屆滿返台。她駐節以色列5年，歷經全球疫情、以哈及美以伊戰爭的各式挑戰。 李雅萍表示，派駐以色列是莫大榮幸，也是令人受益良多的經歷。過去5年間，她深入了解以色列豐富多元的傳統與文化，也有幸見識以色列人民的韌性、創新精神與堅強毅力。 談及以色列戰地經驗帶來的啟示，李雅萍強調，面對中國持續軍事威脅，台灣持續提升防備力量。台灣從哈馬斯10月7日恐攻事件中學到的第一個教訓，就是必須嚴肅看待侵略者與威權政權的野心。中國正加劇軍事壓力，台灣政府非常嚴肅地看待這種「灰色地帶」各式騷擾，而且必須防止任何軍事演習演變成真正的戰爭。 第二個教訓則是民防及早期預警的重要性。台灣正努力強化全社會韌性與預警系統。「儘管在空襲警報和飛彈襲擊的環境下維持外交工作充滿挑戰，這反而促成雙方在知識層面的交流。台灣的醫院曾派員來到這裡，學習以色列醫院在緊急狀況及戰時所採取的應對規程與準備措施。」 她還提到，台灣意識到，必須建立一套穩固可靠的多層次防空系統，這一理念正是借鏡以色列的「鐵穹」(Iron Dome)系統而來，從而實現早期偵測與攔截。 李雅萍進一步闡述台灣防衛理念。她指出，「我們要讓中國相信，今天不是攻打台灣的好日子，而且若這麼做，他們將付出非常沉重的代價」。台灣感謝七大工業國集團(G7)等元首峰會一再強調台海和平穩定對全球穩定與繁榮的重要性，有助促中國三思。 李雅萍分享任內令她感觸頗深的時刻。第一個時刻是伊朗飛彈襲擊發生後，她前往貝特謝梅什(Beit Shemesh)進行聲援訪問：「看到破壞和人員傷亡，我深感悲痛；但與此同時，看到大家紛紛挺身而出提供幫助，我又深受感動。」 第二個時刻是戰爭期間，73位以色列議會議員簽署一份聲明，表達對深化與台灣夥伴關係的支持。她說：「這開啟了議會合作的新篇章，我為我們的友好舉動能以這種方式得到認可而感到自豪。」 台灣對全球高科技供應鏈的重要性也反映在台、以日益密切的經貿關係。李雅萍指出，儘管面臨戰爭，台、以經貿與民間交流卻創下歷史新高，2026年前11個月，台以雙邊貿易額達到約43.8億美元，較2025年同期成長48.7%，展現強勁合作量能。 她提到，2026年前11個月，有超過1萬3000名以色列人到訪台灣；有關單位也與航空公司及旅行社探討兩國開啟直航的機會。
 
@@ -2422,7 +2454,7 @@ NHK、讀賣新聞報導，日本氣象廳指出，位於日本東方海域的�
 
 [Rti央廣新聞] 法國重要公共和私人機構2026年底遭遇一波網路攻擊。專家分析，人工智慧(AI)大幅降低網攻難度及成本，企...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F345a4aa6-a9a0-4ff1-9cf1-849a969aad9c.jpg&q=75"></div><p align="center"><em>法國2026年底網攻大幅增加。資料照片。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/345a4aa6-a9a0-4ff1-9cf1-849a969aad9c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>法國2026年底網攻大幅增加。資料照片。</em></p>
 
 法國重要公共和私人機構2026年底遭遇一波網路攻擊。專家分析，人工智慧(AI)大幅降低網攻難度及成本，企業和機構的資安防護措施有待提升，網攻浪潮短期內很難平息。 數週來，法國多家公私機構陸續遭到駭客攻擊，包括零售業巨擘Fnac Darty、宜家家居(Ikea)、連鎖超市E. Leclerc、巴黎聖日耳曼足球俱樂部(PSG)，以及職業記者證委員會(CCIJP)、負責水務管理的蘇伊士集團(Suez)，還有負責處理身分證、護照及駕照相關業務的國家安全憑證局(ANTS)網站。 國民議會網站12月30日遭攻擊後停擺，直到元旦仍顯示「維修中」。此外，還有其他各種出乎意料之外的目標也遭攻擊，例如旅館、滑雪場、社區管理委員會等。 法國新聞台(franceinfo)報導，網路安全專業人士協會InterCERT France榮譽成員勒巴斯塔(Frederic Le Bastard)說：「各行各業的壓力都愈來愈大，(駭客)沒有特定的攻擊目標。」
 
@@ -2438,7 +2470,7 @@ NHK、讀賣新聞報導，日本氣象廳指出，位於日本東方海域的�
 
 [Rti央廣新聞] 在黎巴嫩政府與伊朗支持的真主黨（Hezbollah）關係日益緊張之際，黎巴嫩軍方今天（1日）表示，12月31日...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2Fd53854f3-95ca-40c5-b98e-c0f1ad47ad68.jpg&q=75"></div><p align="center"><em>真主黨支持者31日封鎖貝魯特通往機場的道路，並在路邊焚燒輪胎，和士兵爆發衝突。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/d53854f3-95ca-40c5-b98e-c0f1ad47ad68.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>真主黨支持者31日封鎖貝魯特通往機場的道路，並在路邊焚燒輪胎，和士兵爆發衝突。</em></p>
 
 在黎巴嫩政府與伊朗支持的真主黨（Hezbollah）關係日益緊張之際，黎巴嫩軍方今天（1日）表示，12月31日晚間，首都貝魯特（Beirut）及周邊地區的抗議活動中發生襲擊事件，造成24名黎巴嫩士兵與維安人員受傷，其中2人傷勢嚴重。
 
@@ -2470,7 +2502,7 @@ NHK、讀賣新聞報導，日本氣象廳指出，位於日本東方海域的�
 
 2027-01-01 20:18(01-01 20:24更新)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F8dccb9ca-ccff-4721-a54b-df98dbb40e2e.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/8dccb9ca-ccff-4721-a54b-df98dbb40e2e.jpg?w=800&ssl=1&quality=75"></div>
 
 歐盟發言人韋甘德（Christian Wigand）(圖)在社群平台X上發文表示，中國近期在台灣東部海域的活動，對區域穩定與國際航運安全構成風險。資料照片。
 
@@ -2483,27 +2515,5 @@ NHK、讀賣新聞報導，日本氣象廳指出，位於日本東方海域的�
 同時指出「航行與飛越自由，以及海上交通的安全，必須獲得確保。」
 
 韋甘德還說：「歐盟奉行一中政策，並反對台海現狀受到任何單方面的改變，尤其是透過武力或脅迫手段。」
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
-### 川普海湖俱樂部跨年派對 傳台灣企業家出席
-
-*2027-01-01 19:50｜鍾錦隆*
-
-[Rti央廣新聞] 美國總統川普（Donald Trump）私人宅邸海湖俱樂部（Mar-a-Lago）跨年慶祝活動連續舉辦多年，昨(31日)晚...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F6d8fab4c-f071-46d3-95e3-b6cd590c95a4.jpg&q=75"></div><p align="center"><em>美國總統川普31日在私人宅邸海湖俱樂部（Mar-a-Lago）舉行跨年慶祝活動。</em></p>
-
-美國總統川普（Donald Trump）私人宅邸海湖俱樂部（Mar-a-Lago）跨年慶祝活動連續舉辦多年，昨(31日)晚的派對冠蓋雲集，韓國媒體指出，台灣金寶電子董事長許介立也參與盛宴。
-
-韓國中央日報（Korea JoongAng Daily）報導，眾多美國政商大咖出席了這場派對，包含特斯拉（Tesla）執行長馬斯克（Elon Musk）、國務卿盧比歐（Marco Rubio）以及國防部長赫格塞斯（Pete Hegseth）。
-
-還有部分亞洲商業領袖出席該跨年活動，例如韓國新世界集團（Shinsegae Group）會長鄭溶鎮、投資機構PACM資深合夥人麻生將豐和台灣金寶電子公司董事長許介立等人。
-
-海湖俱樂部位於美國佛羅里達州，其新年慶祝活動迄今已經舉辦約20年，可追溯至川普擔任總統之前。
-
-川普擔任美國總統以來，這項活動已成為一個備受關注的政治社交聚會，匯集政商界許多有影響力人物。
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台

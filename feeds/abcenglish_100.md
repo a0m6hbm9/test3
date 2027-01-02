@@ -28,7 +28,7 @@ After a hot end to spring, December wasted little time reminding Western Austral
 
 
 ---
-### Live: US and Israel launch fresh strikes on Iran, Trump and IDF confirm
+### Live: US, Israel launch fresh strikes on Iran, Eisenkot says operation may be 'prolonged'
 
 *2027-01-01 23:08*
 

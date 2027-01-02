@@ -202,9 +202,9 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 
 ---
-### 开学倒数两天：首相提醒家长检查书包健康卫生
+### 开学倒数两天：首相提醒家长检查书包健康卫生【视频】
 
-*2027-01-01 15:59｜BERNAMA*
+*2027-01-02 09:00｜BERNAMA*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f67570417dc69b3ef143f6a6d9dbe3965ee703ded797&q=75"></div>
 
@@ -228,7 +228,7 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F97919d9af7e26f865b3f88da1d4c553b5ed60c4c5fc14-medium&q=75"></div>
 
-標籤：开学倒数两天：首相提醒家长检查书包健康卫生、news malaysia
+標籤：开学倒数两天：首相提醒家长检查书包健康卫生【视频】、news malaysia
 
 
 ---

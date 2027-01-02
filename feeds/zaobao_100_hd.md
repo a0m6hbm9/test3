@@ -434,11 +434,49 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 
 ---
+### 中国汽车在挪威市占率突破两成 引发数据安全担忧
+
+*2027-01-02 08:41｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7999ff3fbf7525a63f0a41ffc7577be24d9d63550ffec00c0c022b0b7ee22548?w=1200&ssl=1&quality=75"></div><p align="center"><em>挪威道路联合会星期五（1月1日）公布的数据显示，中国车企2026年在挪威新车市场的份额达到20.1%。图为中国电动汽车制造商蔚来位于挪威首都奥斯陆门店内展出的一辆蔚来ET5电动汽车，摄于2026年12月10日。 （路透社）</em></p>
+
+中国汽车在挪威的市场份额持续攀升，2026年首次突破两成，但中国电动汽车日益普及也引发挪威官员对数据安全的担忧。
+
+据路透社报道，挪威道路联合会星期五（1月1日）公布的数据显示，中国车企2026年在挪威新车市场的份额达到20.1%，高于2025年的13.8%，而2019年这一数字为零。
+
+数据显示，在挪威2026年售出的新车中，纯电动汽车占比高达98.2%，高于2025年的95.9%，进一步巩固挪威在全球电动汽车普及方面的领先地位。
+
+随着中国国内需求放缓，小鹏汽车、比亚迪和上汽集团旗下名爵（MG）等中国车企纷纷拓展海外业务，挪威也成为备受中国车企青睐的市场。
+
+与实际上已将中国电动汽车拒之门外的美国，以及对中国电动汽车加征进口关税的欧盟不同，挪威一直对全球最大电动汽车生产国中国保持市场开放。
+
+汽车行业研究机构施密特汽车研究公司的数据显示，2026年首11个月，中国汽车占欧洲汽车销量的11.3%。
+
+挪威道路联合会说，主要受中国车企进驻带动，挪威市场的汽车品牌数量从2019年的38个增至2026年的65个，欧洲老牌车企的市场份额同期则从52%降至39%。
+
+转而购买中国品牌汽车的个人买家中，近半数此前拥有欧洲制造的汽车。挪威道路联合会负责人斯托克（Geir Inge Stokke）说，中国车企“正在抢占所有竞争对手的市场份额”。
+
+不过，中国电动汽车在挪威日益普及，也引发当地安全官员的担忧，他们担心中国政府可能获取这些车辆收集的数据。
+
+负责网络安全事务的挪威情报机构国家安全局负责人豪格斯托伊尔（Arne Christian Haugstoeyl）说：“我们知道中国一贯有在技术中设置后门的做法，因此我们并不清楚这些车辆收集的数据储存在哪里，又流向何处。”
+
+豪格斯托伊尔说，他的担忧基于中国的间谍活动能力和意图，而非任何具体的安全事件。他称，这些风险并非仅存在于理论层面，但拒绝进一步说明。
+
+中国车企蔚来和小鹏汽车均回应称，公司遵守欧洲数据隐私法规。蔚来说，公司将处理后的欧洲用户数据储存在德国；小鹏汽车则称，相关数据主要储存在欧洲经济区内，并经过加密和匿名化处理，受到严格管控。
+
+中国驻挪威大使馆也驳斥上述安全担忧，称“挪威有关机构炒作的所谓‘安全风险’，纯属主观臆测，完全没有事实依据”。
+
+目前，欧洲其他国家尚未在全国范围内限制中国汽车的使用，但包括波兰在内的一些国家已禁止中国汽车进入军事设施。
+
+標籤：中国、挪威、汽车
+
+
+---
 ### 中国机电商会：必要时通过法律途径等维护车企合法权益
 
 *2027-01-02 07:27｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd8e5e462f06275a48f922e8a359919ae64298719765da16250bd24b53de8a898%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普签署法案，将中国汽车拒于美国市场之外至少15年。图为停放在江苏连云港码头等待装船出口的名爵汽车。 （法新社档案照）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d8e5e462f06275a48f922e8a359919ae64298719765da16250bd24b53de8a898?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普签署法案，将中国汽车拒于美国市场之外至少15年。图为停放在江苏连云港码头等待装船出口的名爵汽车。 （法新社档案照）</em></p>
 
 美国总统特朗普签署法案，将中国汽车拒于美国市场之外至少15年。中国机电产品进出口商会表示坚决反对，并称在必要时将通过行业磋商和法律途径，维护中国汽车企业正当合法权益。
 
@@ -450,7 +488,7 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 商会并称，注意到中方将公布反制措施，对此表示欢迎。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9acec90cc917ad1f35114bcb7a791f0583e77db2553be2a33af8dfd01c4d5a47&q=75"></div><p align="center"><em>特朗普禁中国车进入美国市场至少15年 商务部可无限期延长禁令</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9acec90cc917ad1f35114bcb7a791f0583e77db2553be2a33af8dfd01c4d5a47?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普禁中国车进入美国市场至少15年 商务部可无限期延长禁令</em></p>
 
 商会也强调，中国汽车产业不会因为一项歧视性法律而改变开放合作的方向。愿与各国行业组织、企业和消费者一道，维护以规则为基础的多边贸易体制，维护汽车产业全球化配置资源的客观规律，维护各国消费者获得高质量、可负担、安全可靠的绿色出行产品的权利。
 
@@ -468,7 +506,7 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 *2027-01-02 05:00｜刘柳*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5731c6bb945015d35bb470cb3679160f259f76218eead454a58343a4fa24a622%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5731c6bb945015d35bb470cb3679160f259f76218eead454a58343a4fa24a622?w=1200&ssl=1&quality=75"></div>
 
 上万民众在2026年跨年夜齐聚在重庆解放碑步行街，聆听新年钟声。 （中新社）
 
@@ -486,7 +524,7 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 *2027-01-02 05:00｜李政辉*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F733ecf3314b1ed9181395fc45990c3b54ed1f56559019d9788defd1f68d4621d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/733ecf3314b1ed9181395fc45990c3b54ed1f56559019d9788defd1f68d4621d?w=1200&ssl=1&quality=75"></div>
 
 “王老师，我这种就实话实说的，不会又把我抓回去吧？”
 
@@ -704,37 +742,23 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 
 ---
-### 京东前副总裁蔡磊确诊渐冻症七年 近三年几乎未离开卧室
+### 美媒：美国对伊朗新一轮打击预计持续数日
 
-*2027-01-01 19:06｜联合早报*
+*2027-01-02 08:42｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7f611f0fa646e1199206acde024e929a2b28d22c15e5236317eec9f3793312d2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>确诊渐冻症七年多的京东集团前副总裁蔡磊，已完全丧失说话能力，目前仍借助眼控仪操作电脑，推动渐冻症研究。 （中国中央广播电视总台视频截图）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2ff62e3801f1c5ac55211f5beb5c1a92cb64d97e58e3fc98f41374dd3194bf06?w=1200&ssl=1&quality=75"></div>
 
-确诊渐冻症七年多的中国电商巨头京东集团前副总裁蔡磊透露，他近三年来几乎没有离开过卧室，已完全丧失说话能力，但仍坚持推动渐冻症研究，并计划今年全面借助人工智能（AI）加速药物研发。
+伊朗首都德黑兰星期六（1月2日）凌晨发生爆炸，一团火球冲天而起。 （法新社）
 
-蔡磊星期五（1月1日）在微博发表题为《除了胜利，我们别无选择》的致渐冻症病友新年公开信，披露自己的身体状况和新一年的科研计划。
+美国媒体报道，美国对伊朗的新一轮军事行动预计持续数天。
 
-蔡磊写道：“我已经近两年没有尝过饭菜的味道，快三年几乎没有离开过卧室。躺下时必须佩戴呼吸机，全身瘫软，完全丧失语言能力，甚至连自己的一口唾液都无法吞咽。”
+美国和以色列于新加坡时间星期六（1月2日）凌晨重启对伊朗的军事打击，袭击伊朗境内多个目标；伊朗全国多地传出爆炸声。
 
-他说，由于失去肌肉支撑，他坐着时臀部和腿部压痛麻木难忍，躺下时则动弹不得，全身关节和韧带酸痛，每晚痛醒十多次。即使患上龋齿和肾结石，也只能强忍疼痛，因为随时可能窒息的身体已无法承受常规就医过程。
+消息人士告诉美国有线电视新闻网（CNN），这轮打击行动预计会持续多日。
 
-蔡磊说，披露这些经历是为了替早已失声的晚期病友发声。绝大多数晚期患者除了进入加护病房抢救，根本无法前往医院，医学专家也因此难以了解和研究他们在生命最后阶段所承受的痛苦。
+互联网监测机构NetBlocks说，伊朗正面临近乎彻底的互联网中断，很可能导致伊朗民众与外界基本隔绝。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8aaeb8da2bb9d850bfec6a5bbc16b1d97c69f6936eeaaea07c1fe2fc167c02d5&q=75"></div><p align="center"><em>全身仅剩眼球可动 蔡磊真人出镜发布《倒计时》演讲</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5ef188cf7a1eba965b2b01316a5fd7a72ba1e26b1af7401cbe93dba86f9c22bd&q=75"></div><p align="center"><em>下午察：中国渐冻人殷盼新年第一缕曙光</em></p>
-
-尽管病情持续恶化，蔡磊仍借助眼控仪操作电脑，投入渐冻症研究。据他估算，过去七年里，他每年的工作时长是常人的近三倍，累计相当于工作了约20年。
-
-蔡磊透露，过去三年，他和团队投入超过1亿元（人民币，下同，1900万新元）科研经费，其中约7000万元用于对外科研捐款。他也特别感谢妻子段睿通过直播带货，为科研工作提供资金支持。
-
-展望2027年，蔡磊说，团队将全面拥抱“人工智能+”，与全球顶尖科技团队合作，构建全自动化的“AI科研流水线”，力争将过去需要数年才能完成的药物靶点筛选工作缩短至几个月。
-
-公开资料显示，蔡磊1978年出生于河南省，曾任京东集团副总裁，因推动中国大陆首张电子发票问世而广为人知。2019年9月，时年41岁的蔡磊在北京大学第三医院确诊渐冻症。
-
-渐冻症全称肌萎缩侧索硬化症（ALS），是一种目前尚无法治愈的神经退行性疾病。随着运动神经元逐渐退化，患者的肌肉日益萎缩、无力，逐步丧失行动、说话、吞咽和自主呼吸的能力。
-
-標籤：京东、中国
+標籤：美伊冲突、美国、伊朗
 
 
 ---
@@ -742,7 +766,7 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 *2027-01-02 08:18｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6ca6fa92f49f0eb088e1ae45b5a5762056593cbebc5714f1327bdcdcd194fb2b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6ca6fa92f49f0eb088e1ae45b5a5762056593cbebc5714f1327bdcdcd194fb2b?w=1200&ssl=1&quality=75"></div>
 
 美以星期六（1月2日）凌晨重启对伊朗战事后，伊朗启动防空系统。图为2026年9月27日德黑兰街头展示的伊朗导弹和国旗，以及最高领袖穆杰塔巴的巨幅肖像。 （路透社档案照片）
 
@@ -764,7 +788,7 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 *2027-01-02 08:17｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6d2dfa83dfcd2048af3c97466d99046130ed8bbe73e70054ec21153c1e0b4f7a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国和以色列星期六（1月2日）凌晨重启对伊朗军事行动，图为凌晨时分的德黑兰。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6d2dfa83dfcd2048af3c97466d99046130ed8bbe73e70054ec21153c1e0b4f7a?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国和以色列星期六（1月2日）凌晨重启对伊朗军事行动，图为凌晨时分的德黑兰。 （路透社）</em></p>
 
 美国总统特朗普证实对伊朗发动导弹和无人机袭击，并称“规模之大在现代军事史上极为罕见”。
 
@@ -776,7 +800,7 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 伊朗国家电视台此前报道，伊朗武装部队已开始“向目标开火”，回应美以袭击。报道未作进一步说明。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F97d695c1b703797a91844da196fc3351160464454889437deef53171e887eee9&q=75"></div><p align="center"><em>伊朗军方回应美以袭击 以军发现伊朗导弹来袭</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/97d695c1b703797a91844da196fc3351160464454889437deef53171e887eee9?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗军方回应美以袭击 以军发现伊朗导弹来袭</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbbdb46083b8924e272d9a56297042f8935826becf8e2856dc53479f38a90e663&q=75"></div><p align="center"><em>伊朗德黑兰与马什哈德传出多起爆炸声</em></p>
 
@@ -794,7 +818,7 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 *2027-01-02 07:43｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcaa23bce553a6c09c8104ce83fc061f9fa38a010650515682a0454a10e49c9c2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/caa23bce553a6c09c8104ce83fc061f9fa38a010650515682a0454a10e49c9c2?w=1200&ssl=1&quality=75"></div>
 
 美以星期六（1月2日）凌晨重启对伊朗军事打击，图为伊朗首都德黑兰当天凌晨的街景。 （路透社）
 
@@ -953,50 +977,6 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 一名美国官员告诉Axios，美国总统在星期四（12月31日）晚间决定重启战事。
 
 標籤：伊朗、美伊冲突
-
-
----
-### 美媒：美军酝酿对古巴发动第二轮打击
-
-*2027-01-02 06:52｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdbeee81dfa0d1c8195f6d942e133aaf939f702a65c440d5e6e7606128af57610%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美军12月28日对古巴发动袭击，位于哈瓦那的古巴军工和后勤综合设施格拉玛军事工业企业受损，图为大楼墙上的古巴前领袖卡斯特罗语录照片。 （法新社）</em></p>
-
-美国媒体报道，美国正在部署进攻性军事装备，以便在总统特朗普下达指令的情况下，对古巴发动第二轮打击。
-
-《华尔街日报》星期五（1月1日）引述美国官员的话报道这一消息。一些官员提醒，特朗普尚未就发动新一轮打击做出最终决定，希望为外交留出余地。
-
-特朗普新年前夕在佛罗里达州海湖庄园告诉记者，他不愿透露是否计划再次打击古巴，也未排除部署地面部队的可能，并称“所有选项都在考虑范围内”。
-
-透露新打击计划的官员并未明确说明第二轮打击的潜在目标，也未给出具体时间表。
-
-一名官员说，五角大楼已指示美军南方司令部“完善短期应急计划”，以防古巴对美国关塔那摩湾基地，或是美国的地区资产实施报复。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F92d019a0ca0556a95dbae27c283f706e00399421271e3331d392205999353746&q=75"></div><p align="center"><em>特朗普称海湖庄园受威胁 美情报机构未见古巴导弹</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4d4ea2790737006b633a9ce40e51d3dbb3ccb8215fc62b12048962a85181a407&q=75"></div><p align="center"><em>美国打击古巴凸显墨西哥湾航运风险</em></p>
-
-五角大楼还要求制定针对古巴政权垮台的“长期应急计划”。
-
-据报道，除了此前已部署的装备外，美军又调动了更多设备。
-
-此前，美国已于12月中旬向关塔那摩及该岛附近海域派遣数百名海军陆战队员和特种作战部队。当时美方官员称，此举为例行军事演习。
-
-在特朗普下令后，美军12月28日对古巴发动打击
-
-知情人士说，打击发生后，美国国务卿鲁比奥与古巴前领导人卡斯特罗的孙子进行过交谈，但谈话非常简短，且并未涉及实质内容。
-
-美国发动这次打击的部分目的是迫使古巴共产主义政权让步。
-
-哈瓦那在过去一年里一直拒绝向美方妥协。美国提出的要求包括进行深远政治和经济改革，并终止与俄罗斯和中国等美国对手之间的安全合作。
-
-特朗普政府还向古巴政权的一些高层人物提供流亡海外的选项。
-
-当被问及是否预计卡斯特罗家族会离开古巴时，特朗普答道：“我想他们会离开的，是的。”
-
-特朗普政府官员希望，进一步采取军事行动的前景，能够增强古巴政府内部主和派人士的地位，推动这些人加强与美国接触并作出一定让步。
-
-標籤：美国、古巴、美军
 
 
 ---
@@ -2730,6 +2710,40 @@ Plaud发言人星期五（1月1日）向《联合早报》证实发生上述网�
 
 
 ---
+### 京东前副总裁蔡磊确诊渐冻症七年 近三年几乎未离开卧室
+
+*2027-01-01 19:06｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7f611f0fa646e1199206acde024e929a2b28d22c15e5236317eec9f3793312d2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>确诊渐冻症七年多的京东集团前副总裁蔡磊，已完全丧失说话能力，目前仍借助眼控仪操作电脑，推动渐冻症研究。 （中国中央广播电视总台视频截图）</em></p>
+
+确诊渐冻症七年多的中国电商巨头京东集团前副总裁蔡磊透露，他近三年来几乎没有离开过卧室，已完全丧失说话能力，但仍坚持推动渐冻症研究，并计划今年全面借助人工智能（AI）加速药物研发。
+
+蔡磊星期五（1月1日）在微博发表题为《除了胜利，我们别无选择》的致渐冻症病友新年公开信，披露自己的身体状况和新一年的科研计划。
+
+蔡磊写道：“我已经近两年没有尝过饭菜的味道，快三年几乎没有离开过卧室。躺下时必须佩戴呼吸机，全身瘫软，完全丧失语言能力，甚至连自己的一口唾液都无法吞咽。”
+
+他说，由于失去肌肉支撑，他坐着时臀部和腿部压痛麻木难忍，躺下时则动弹不得，全身关节和韧带酸痛，每晚痛醒十多次。即使患上龋齿和肾结石，也只能强忍疼痛，因为随时可能窒息的身体已无法承受常规就医过程。
+
+蔡磊说，披露这些经历是为了替早已失声的晚期病友发声。绝大多数晚期患者除了进入加护病房抢救，根本无法前往医院，医学专家也因此难以了解和研究他们在生命最后阶段所承受的痛苦。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8aaeb8da2bb9d850bfec6a5bbc16b1d97c69f6936eeaaea07c1fe2fc167c02d5&q=75"></div><p align="center"><em>全身仅剩眼球可动 蔡磊真人出镜发布《倒计时》演讲</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5ef188cf7a1eba965b2b01316a5fd7a72ba1e26b1af7401cbe93dba86f9c22bd&q=75"></div><p align="center"><em>下午察：中国渐冻人殷盼新年第一缕曙光</em></p>
+
+尽管病情持续恶化，蔡磊仍借助眼控仪操作电脑，投入渐冻症研究。据他估算，过去七年里，他每年的工作时长是常人的近三倍，累计相当于工作了约20年。
+
+蔡磊透露，过去三年，他和团队投入超过1亿元（人民币，下同，1900万新元）科研经费，其中约7000万元用于对外科研捐款。他也特别感谢妻子段睿通过直播带货，为科研工作提供资金支持。
+
+展望2027年，蔡磊说，团队将全面拥抱“人工智能+”，与全球顶尖科技团队合作，构建全自动化的“AI科研流水线”，力争将过去需要数年才能完成的药物靶点筛选工作缩短至几个月。
+
+公开资料显示，蔡磊1978年出生于河南省，曾任京东集团副总裁，因推动中国大陆首张电子发票问世而广为人知。2019年9月，时年41岁的蔡磊在北京大学第三医院确诊渐冻症。
+
+渐冻症全称肌萎缩侧索硬化症（ALS），是一种目前尚无法治愈的神经退行性疾病。随着运动神经元逐渐退化，患者的肌肉日益萎缩、无力，逐步丧失行动、说话、吞咽和自主呼吸的能力。
+
+標籤：京东、中国
+
+
+---
 ### 恒大地产遭法院裁定破产 碧桂园暂停偿付境外债务
 
 *2027-01-01 18:11｜联合早报*
@@ -2780,7 +2794,7 @@ Plaud发言人星期五（1月1日）向《联合早报》证实发生上述网�
 
 他说：“换句话说，现在死刑仍然存在。”无论是前总统马英九、蔡英文或他本人，任内都曾执行死刑。他相信，法务部对现有判处死刑的案件，只要符合前提要件，应该都会依法执行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9d1c0487acc103f30a42682d730ada05326cde4354698642b7acc1d0b6456263&q=75"></div><p align="center"><em>台南杀警案嫌犯改判无期 检方提上诉</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9d1c0487acc103f30a42682d730ada05326cde4354698642b7acc1d0b6456263?w=1200&ssl=1&quality=75"></div><p align="center"><em>台南杀警案嫌犯改判无期 检方提上诉</em></p>
 
 台湾明德外役监逃犯林信吾2022年8月在台南持弹簧刀杀害两名追查失窃车辆的警员凃明诚和曹瑞杰，并抢走警枪。台南地方法院2023年11月一审以两项强盗杀人罪，分别判处林信吾死刑。
 
@@ -2802,7 +2816,7 @@ Plaud发言人星期五（1月1日）向《联合早报》证实发生上述网�
 
 *2027-01-01 17:50｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F67eb039fe809d12c360aaa4f0cdafc7dbca109bb928f9a1fbc287a5ff725d1a5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>SOHO中国联合创始人张欣（右）星期五（1月1日）在社交平台X晒出与丈夫潘石屹的合照，庆祝新年。两人身穿滑雪服，头戴滑雪头盔，在雪山前相拥而笑。 （张欣X账号）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/67eb039fe809d12c360aaa4f0cdafc7dbca109bb928f9a1fbc287a5ff725d1a5?w=1200&ssl=1&quality=75"></div><p align="center"><em>SOHO中国联合创始人张欣（右）星期五（1月1日）在社交平台X晒出与丈夫潘石屹的合照，庆祝新年。两人身穿滑雪服，头戴滑雪头盔，在雪山前相拥而笑。 （张欣X账号）</em></p>
 
 被北京税务部门点名催报个税一周多后，中国房地产企业SOHO中国联合创始人张欣在社交媒体晒出与丈夫潘石屹的合照，向网民送上新年祝福，未提及税务问题。
 
@@ -2814,9 +2828,9 @@ Plaud发言人星期五（1月1日）向《联合早报》证实发生上述网�
 
 新华社报道，张欣此前将自己持有的SOHO中国股权和潘石屹赠予她的公司股权一并装入离岸信托，夫妻俩共同取得信托收益。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4efd18a110ef54fe65b058819618bf6bb5330757340758a2380d8ee71b5670bf&q=75"></div><p align="center"><em>北京税务部门公告提醒潘石屹妻子等五人办理离岸信托个税申报</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4efd18a110ef54fe65b058819618bf6bb5330757340758a2380d8ee71b5670bf?w=1200&ssl=1&quality=75"></div><p align="center"><em>北京税务部门公告提醒潘石屹妻子等五人办理离岸信托个税申报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F33e66390518ebb2681779434883ab4ad94992a080bd1054207a58227cbb5fe2e&q=75"></div><p align="center"><em>中国地产大亨张欣进军纽约 在曼哈顿打造豪华公寓楼</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/33e66390518ebb2681779434883ab4ad94992a080bd1054207a58227cbb5fe2e?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国地产大亨张欣进军纽约 在曼哈顿打造豪华公寓楼</em></p>
 
 中国财政部和国家税务总局去年7月24日联合发布公告，进一步明确离岸信托个人所得税征管规定，并给予纳税人90天过渡期。凡在过渡期内完成申报缴税，均不加收滞纳金。过渡期已于去年10月22日届满。
 
@@ -3118,19 +3132,47 @@ Plaud发言人星期五（1月1日）向《联合早报》证实发生上述网�
 
 
 ---
-### 重庆汽车坠崖致二死三伤
+### 美媒：美军酝酿对古巴发动第二轮打击
 
-*2027-01-01 15:29｜联合早报*
+*2027-01-02 06:52｜联合早报*
 
-中国重庆市官方通报，当地发生一起汽车坠崖事故，造成两人遇难、三人受伤。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dbeee81dfa0d1c8195f6d942e133aaf939f702a65c440d5e6e7606128af57610?w=1200&ssl=1&quality=75"></div><p align="center"><em>美军12月28日对古巴发动袭击，位于哈瓦那的古巴军工和后勤综合设施格拉玛军事工业企业受损，图为大楼墙上的古巴前领袖卡斯特罗语录照片。 （法新社）</em></p>
 
-新华社星期五（2027年1月1日）引述重庆市巫溪县相关部门报道，巫溪县宁厂镇当天上午8时许发生一起小轿车坠崖事故，已致两人死亡，三人受伤。伤员救治、事故调查等工作目前正在进行中。
+美国媒体报道，美国正在部署进攻性军事装备，以便在总统特朗普下达指令的情况下，对古巴发动第二轮打击。
 
-中国浙江省杭州市星期一（2026年12月28日）发生交通事故，一辆私家车在闹市区全速冲向正在过马路的人群，造成多人受伤，肇事司机已被控制。
+《华尔街日报》星期五（1月1日）引述美国官员的话报道这一消息。一些官员提醒，特朗普尚未就发动新一轮打击做出最终决定，希望为外交留出余地。
 
-杭州交警当天通报，目前伤员在全力救治中，其中两人伤势较重。肇事车辆司机是一名25岁男子，已被警方控制，排除酒驾嫌疑，事故原因在进一步调查中。
+特朗普新年前夕在佛罗里达州海湖庄园告诉记者，他不愿透露是否计划再次打击古巴，也未排除部署地面部队的可能，并称“所有选项都在考虑范围内”。
 
-標籤：重庆、汽车
+透露新打击计划的官员并未明确说明第二轮打击的潜在目标，也未给出具体时间表。
+
+一名官员说，五角大楼已指示美军南方司令部“完善短期应急计划”，以防古巴对美国关塔那摩湾基地，或是美国的地区资产实施报复。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/92d019a0ca0556a95dbae27c283f706e00399421271e3331d392205999353746?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普称海湖庄园受威胁 美情报机构未见古巴导弹</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4d4ea2790737006b633a9ce40e51d3dbb3ccb8215fc62b12048962a85181a407?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国打击古巴凸显墨西哥湾航运风险</em></p>
+
+五角大楼还要求制定针对古巴政权垮台的“长期应急计划”。
+
+据报道，除了此前已部署的装备外，美军又调动了更多设备。
+
+此前，美国已于12月中旬向关塔那摩及该岛附近海域派遣数百名海军陆战队员和特种作战部队。当时美方官员称，此举为例行军事演习。
+
+在特朗普下令后，美军12月28日对古巴发动打击
+
+知情人士说，打击发生后，美国国务卿鲁比奥与古巴前领导人卡斯特罗的孙子进行过交谈，但谈话非常简短，且并未涉及实质内容。
+
+美国发动这次打击的部分目的是迫使古巴共产主义政权让步。
+
+哈瓦那在过去一年里一直拒绝向美方妥协。美国提出的要求包括进行深远政治和经济改革，并终止与俄罗斯和中国等美国对手之间的安全合作。
+
+特朗普政府还向古巴政权的一些高层人物提供流亡海外的选项。
+
+当被问及是否预计卡斯特罗家族会离开古巴时，特朗普答道：“我想他们会离开的，是的。”
+
+特朗普政府官员希望，进一步采取军事行动的前景，能够增强古巴政府内部主和派人士的地位，推动这些人加强与美国接触并作出一定让步。
+
+標籤：美国、古巴、美军
 
 
 ---
@@ -3138,7 +3180,7 @@ Plaud发言人星期五（1月1日）向《联合早报》证实发生上述网�
 
 *2027-01-01 23:27｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F342e2b0832457462b1deed8750b2f2f62cd646edf14055801be417e5822f737d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>联合国驻黎巴嫩临时部队星期五（1月1日）宣布，已启动分阶段撤离黎巴嫩南部的程序，预计今年底完成撤离。2026年12月，联合国维和人员在黎巴嫩南部舍巴镇站岗。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/342e2b0832457462b1deed8750b2f2f62cd646edf14055801be417e5822f737d?w=1200&ssl=1&quality=75"></div><p align="center"><em>联合国驻黎巴嫩临时部队星期五（1月1日）宣布，已启动分阶段撤离黎巴嫩南部的程序，预计今年底完成撤离。2026年12月，联合国维和人员在黎巴嫩南部舍巴镇站岗。 （路透社）</em></p>
 
 联合国驻黎巴嫩临时部队星期五（1月1日）宣布，已启动分阶段撤离黎巴嫩南部的程序，预计今年底完成撤离。
 
@@ -3150,9 +3192,9 @@ Plaud发言人星期五（1月1日）向《联合早报》证实发生上述网�
 
 撤离期间，维和部队将继续执行四项任务，包括协助黎巴嫩陆军排雷、支援黎巴嫩海军、向联合国安全理事会提供信息，以及维持黎以两国军方之间的联系在内，确保双方军事调动的安全。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbae92ea97e5d3d1935cbe055fba800c4721e85173e3442b41f20e3fdcf9619a6&q=75"></div><p align="center"><em>联合国：以军空袭和疏散令 黎巴嫩70万人流离失所</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bae92ea97e5d3d1935cbe055fba800c4721e85173e3442b41f20e3fdcf9619a6?w=1200&ssl=1&quality=75"></div><p align="center"><em>联合国：以军空袭和疏散令 黎巴嫩70万人流离失所</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faf0605a2924e03a7157bfb004ab44ade71ce9878dcb92f1eaf3b025fc5685fe1&q=75"></div><p align="center"><em>以色列空袭致大量黎巴嫩平民伤亡 联合国予以强烈谴责</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/af0605a2924e03a7157bfb004ab44ade71ce9878dcb92f1eaf3b025fc5685fe1?w=1200&ssl=1&quality=75"></div><p align="center"><em>以色列空袭致大量黎巴嫩平民伤亡 联合国予以强烈谴责</em></p>
 
 随着人员及资源逐步减少，维和部队也将在能力范围内继续协助保护平民，并确保由民间机构主导的人道主义援助行动安全开展。
 
@@ -3168,7 +3210,7 @@ Plaud发言人星期五（1月1日）向《联合早报》证实发生上述网�
 
 *2027-01-01 23:09｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fca2b994a7488b0c9ae4620ab2fc89627964270e52c6407487ecf253004baa067%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>瑞士西部滑雪胜地克莱恩蒙塔纳发生致命元旦火灾满一周年，民众于元旦当天在已关闭的星座酒吧外的临时纪念处献花，悼念遇难者。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ca2b994a7488b0c9ae4620ab2fc89627964270e52c6407487ecf253004baa067?w=1200&ssl=1&quality=75"></div><p align="center"><em>瑞士西部滑雪胜地克莱恩蒙塔纳发生致命元旦火灾满一周年，民众于元旦当天在已关闭的星座酒吧外的临时纪念处献花，悼念遇难者。 （法新社）</em></p>
 
 瑞士滑雪胜地克莱恩蒙塔纳酒吧大火造成41人死亡 ，事隔一年，刑事调查仍未取得重大突破。瑞士联邦主席卡西斯承诺，遇难者家属和幸存者有权知道真相，并获得公道。
 
@@ -3180,9 +3222,9 @@ Plaud发言人星期五（1月1日）向《联合早报》证实发生上述网�
 
 去年元旦，克莱恩蒙塔纳的星座酒吧发生大火，造成41人死亡、115人受伤，死伤者大多是青少年和年轻人。约半数遇难者为外国公民，主要来自法国和意大利。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F673a3dafca211c2b21389905edbbe1d1d63cfc015387ce3fb6517a4a227f3e7e&q=75"></div><p align="center"><em>瑞士制裁朝鲜儿童营 金与正扬言重新审视双边关系</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/673a3dafca211c2b21389905edbbe1d1d63cfc015387ce3fb6517a4a227f3e7e?w=1200&ssl=1&quality=75"></div><p align="center"><em>瑞士制裁朝鲜儿童营 金与正扬言重新审视双边关系</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe0707d5dfd0b2c23cfa83c9691fe7e99b5b2d28ff4d9f328ed66df95a35ee62b&q=75"></div><p align="center"><em>美国拟提高对瑞士商品关税 经济学家：冲击有限</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e0707d5dfd0b2c23cfa83c9691fe7e99b5b2d28ff4d9f328ed66df95a35ee62b?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国拟提高对瑞士商品关税 经济学家：冲击有限</em></p>
 
 检方认为，有人将插有烟花棒的香槟酒瓶举得太靠近酒吧地下室的天花板，导致隔音泡沫材料起火。
 
@@ -3200,7 +3242,7 @@ Plaud发言人星期五（1月1日）向《联合早报》证实发生上述网�
 
 *2027-01-01 22:46｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2a386db53872a9b9268cf8a70cdcd811e019ee4f7f8aeb36263f239d885641d3%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>人工智能公司Anthropic星期四（12月31日）宣布，将审查其数据收集机制及与第三方服务供应商的合作关系。公司也将停止收集不必要的数据，增派人手并加大基础设施投入，以防止类似事件重演。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2a386db53872a9b9268cf8a70cdcd811e019ee4f7f8aeb36263f239d885641d3?w=1200&ssl=1&quality=75"></div><p align="center"><em>人工智能公司Anthropic星期四（12月31日）宣布，将审查其数据收集机制及与第三方服务供应商的合作关系。公司也将停止收集不必要的数据，增派人手并加大基础设施投入，以防止类似事件重演。 （路透社）</em></p>
 
 美国人工智能（AI）公司 Anthropic 过去一周接连披露两起涉及用户隐私的事件，公司星期四宣布将审查其数据收集机制及与第三方服务供应商的合作关系。
 
@@ -3212,9 +3254,9 @@ Anthropic同天另发公告说，公司无意间将旗下人工智能服务Claud
 
 此外，对于曾授权Claude手机应用获取设备定位信息的用户，Sift在少数情况下可能也收集了他们的定位数据，涉及2025年9月至2026年7月间发布的应用版本。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa74ae07512acb850b0a09f86b0c53e56fcfa26176f9a8d7eb4e4d93ab0df7a87&q=75"></div><p align="center"><em>Anthropic推出Claude 5.6 加强安全防护</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a74ae07512acb850b0a09f86b0c53e56fcfa26176f9a8d7eb4e4d93ab0df7a87?w=1200&ssl=1&quality=75"></div><p align="center"><em>Anthropic推出Claude 5.6 加强安全防护</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F966d07ca3a05897bb1d4f5cb12f5186ebec1ca24319f3126a107b31db8e83e3a&q=75"></div><p align="center"><em>马斯克：与Anthropic化解模型使用争议</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/966d07ca3a05897bb1d4f5cb12f5186ebec1ca24319f3126a107b31db8e83e3a?w=1200&ssl=1&quality=75"></div><p align="center"><em>马斯克：与Anthropic化解模型使用争议</em></p>
 
 Anthropic说：“我们正在为所有用户修复这一问题，Sift也正与我们合作，尽快从其系统中删除相关数据。”
 
@@ -3519,35 +3561,3 @@ Anthropic说：“我们正在为所有用户修复这一问题，Sift也正与�
 伊朗近日加大袭击商船的力度。 由美国海军主导的联合海上信息中心发表安全报告指出，12月至少有22艘船只在霍尔木兹海峡遇袭。与此同时，途经这条重要国际航道的商船数量，较2025年同期大幅下降。
 
 標籤：美伊冲突、美国、伊朗、特朗普
-
-
----
-### 美国再度动武威胁未消 伊朗下周主办区域外长会议
-
-*2027-01-01 19:07｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc013814b37db95f0702b211d8f7f930762dd9a4e8823576abd947131f1c7e27f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-美国可能对伊朗发动新一轮军事打击之际，伊朗宣布下周主办区域六国外长会议。巴基斯坦、土耳其、埃及、沙特阿拉伯及卡塔尔的外长预计将前往德黑兰出席会议。 （路透社）
-
-在美国可能对伊朗发动新一轮军事打击之际，伊朗宣布下周主办区域六国外长会议，推动区域内部对话，共商安全威胁及挑战。
-
-伊朗官方通讯社星期五（1月1日）引述伊朗外交部发言人巴加埃说，伊朗一直积极推动区域国家增进互信及扩大合作，并将主办六国外长会议。
-
-巴基斯坦、土耳其、埃及、沙特阿拉伯及卡塔尔的外长预计将前往德黑兰出席会议。其中，卡塔尔和巴基斯坦一直参与斡旋伊朗战事。会议的具体日期尚未公布。
-
-美国总统特朗普星期四（12月31日）晚指责伊朗“行为不当”，但暗示美国暂时不会对伊朗发动新一轮袭击。美国多家媒体此前报道，特朗普正考虑再次对伊朗实施军事打击。
-
-针对美国可能再次发动袭击的报道，伊朗外交部长阿拉格齐星期四警告，伊朗已做好应战准备。
-
-伊朗否认向古巴提供军事援助 驳斥美国空袭理由
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a1cc1260bbe9d256fd11881f6aee48478e12bd0baad6204ea3b37566caba384&q=75"></div>
-
-伊朗警告美国若再发动袭击 将危及整个中东地区
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F99f3586ecd355698ce697cb83be5959b9dc8687746aea050d1e149af5acbcf4a&q=75"></div>
-
-他强调，美国若再次发动军事打击，威胁的不仅是伊朗，还有整个区域，也将破坏当前旨在通过对话结束战争的外交努力。
-
-標籤：伊朗、美国、巴基斯坦、沙特阿拉伯、卡塔尔、外交部

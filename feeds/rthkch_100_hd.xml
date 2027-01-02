@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2027-01-02T08:22:00+08:00</updated>
+  <updated>2027-01-02T08:48:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,23 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883738-20270102.htm</id>
+    <title>《環看天下》：霍峽船隻遇襲引發石油污染構成生態危機</title>
+    <updated>2027-01-02T08:48:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883738_1_20270102084822.jpg&q=75"/>
+</p>
+<p>霍爾木茲海峽船隻遇襲引發石油污染構成生態危機。（路透社資料圖片）
+</p>
+<p>中東衝突強度升級導致航運受阻，衝擊能源、航運、產業鏈、貿易及金融體系等領域，除了拖累地區與環球經濟，外溢效應影響更蔓延至生態系統。 報道指去年2月戰事爆發以來，伊朗南部霍爾木茲甘省約300公里海岸線，出現嚴重石油污染。有環保組織指出，每次有新漏油個案，都可能衝擊仍未從之前污染中恢復過來的生態系統。阿聯酋外交部警告，襲擊商船及基礎設施可能危害當地生物多樣性。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883738-20270102.htm"/>
+    <summary>中東衝突強度升級導致航運受阻，衝擊能源、航運、產業鏈、貿易及金融體系等領域，除了拖累地區與環球經濟，外溢效應影響更蔓延至生態系統。 報道指去年2月戰事爆發以來，伊朗南部霍爾木茲甘省約300公里海岸線，出現嚴重石油污染。有環保組織指出，每次有...</summary>
+    <published>2027-01-02T08:48:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883737-20270102.htm</id>
     <title>警方接報指青衣水泥廠起火　到場證實卸載水泥掀起塵埃</title>
-    <updated>2027-01-02T08:22:00+08:00</updated>
+    <updated>2027-01-02T00:22:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883737_1_20270102082234.jpg&q=75"/>
 </p>
 <p>警方早上7時許接報，青衣担杆山路100號一間水泥廠懷疑發生火警，冒出大量濃煙並傳出爆炸聲，消防到場。 事後其後證實是誤會，警方表示，相信是現場卸載水泥掀起大量塵埃，事件中無人受傷。
@@ -25,7 +39,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883735-20270102.htm</id>
     <title>特朗普：美國對伊朗發動新一輪打擊</title>
-    <updated>2027-01-02T07:53:00+08:00</updated>
+    <updated>2027-01-01T23:53:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883735_1_20270102080426.jpg&q=75"/>
 </p>
 <p>耶路撒冷上空出現一枚來自伊朗的火箭。（路透社）
@@ -1368,19 +1382,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883613-20270101.htm"/>
     <summary>踏入2027年，中大醫院有一名男嬰在凌晨零時零分零秒順產出生，重3.04公斤，為父母的第三胎。 公立醫院迎來多名元旦嬰兒，東區醫院在零時07分有一名女嬰出世，重3.19公斤；伊利沙伯醫院在零時10分及零時15分，先後有一名女嬰及一名男嬰出生...</summary>
     <published>2027-01-01T02:07:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883612-20270101.htm</id>
-    <title>港鐵較早時暫時關閉的車站出入口已重新開放</title>
-    <updated>2027-01-01T12:51:08.859497+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883612_1_20270101025726.jpg&q=75"/>
-</p>
-<p>較早時暫時關閉的車站出入口，已重新開放。(港台圖片)
-</p>
-<p>港鐵表示，較早時暫時關閉的車站出入口，已重新開放。高鐵西九龍站服務已結束。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883612-20270101.htm"/>
-    <summary>港鐵表示，較早時暫時關閉的車站出入口，已重新開放。高鐵西九龍站服務已結束。 編輯：鍾慧儀</summary>
-    <published>2027-01-01T02:03:00+08:00</published>
   </entry>
 </feed>
