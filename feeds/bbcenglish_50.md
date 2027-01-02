@@ -16,7 +16,7 @@ The president has launched major military actions in Cuba and Iran just days bef
 ---
 ### What we know about US and Israel's latest strikes on Iran
 
-*2027-01-02 11:13*
+*2027-01-02 13:36*
 
 US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.
 
@@ -30,11 +30,11 @@ Higher energy costs and mortgage rates are "almost inevitable" if the latest esc
 
 
 ---
-### Storm Eric brings snow and ice for parts of the UK
+### New snow and ice warnings issued as cold weather continues to grip UK
 
-*2027-01-02 11:21*
+*2027-01-02 12:55*
 
-Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said.
+Storm Eric has moved away from the UK but cold weather continues, with ice and snow set to bring more travel disruption for some.
 
 
 ---
@@ -72,7 +72,7 @@ Transport Secretary Heidi Alexander says while causing death by dangerous drivin
 ---
 ### Arrests after 52 dogs stolen from research site
 
-*2027-01-02 10:39*
+*2027-01-02 13:04*
 
 Police detain seven people after dogs are taken from a company that breeds beagles for testing.
 
@@ -110,22 +110,6 @@ A remarkable solar eclipse, summer shooting stars and an unusually low full Moon
 
 
 ---
-### Inside the Havana shipyard targeted by US strikes
-
-*2027-01-01 17:12*
-
-BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.
-
-
----
-### Ex-Liverpool manager Rafael Benitez appointed Ipswich boss
-
-*2027-01-02 11:50*
-
-Rafael Benitez is appointed the new manager of Ipswich Town on a deal until the summer of 2029.
-
-
----
 ### Kashmir's locals become lifeline for tourists stranded in snowfall
 
 *2027-01-01 22:23*
@@ -142,11 +126,19 @@ Archer Silver, from Wrexham, was diagnosed with sepsis and type 1 diabetes after
 
 
 ---
+### Ex-Liverpool manager Rafael Benitez appointed Ipswich boss
+
+*2027-01-02 12:48*
+
+Rafael Benitez is appointed the new manager of Ipswich Town on a deal until the summer of 2029.
+
+
+---
 ### Boreen: A cog in the rise of daily quizzing
 
 *2027-01-02 06:47*
 
-Game creator Oisín McKnight said it was originally created for his friends to play but has since been played hundreds of thousands of daily players.
+Game creator Oisín McKnight said it was originally created for his friends to play but has since been played by hundreds of thousands of daily players.
 
 
 ---
@@ -211,14 +203,6 @@ It’s a showstopper! Spectacular performances and a previously unseen treat fro
 *2026-12-11 23:18*
 
 A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome’s glory
-
-
----
-### Moyes 'knows Everton DNA' - but can he stop their slump?
-
-*2027-01-01 23:51*
-
-Defeat by Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?
 
 
 ---

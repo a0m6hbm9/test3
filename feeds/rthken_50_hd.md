@@ -1,3 +1,11 @@
+### Evening News on TV32 - Jan 02
+
+*2027-01-02 20:48*
+
+- The US and Israel launch a major new round of strikes across Iran, drawing immediate retaliation from Tehran. - The Foreign Ministry says it opposes and condemns the strikes on Iran. - Two workers suffer burns in an industrial accident in Kwai Chung.
+
+
+---
 ### Yau Ma Tei Theatre reopens with major upgrades
 
 *2027-01-02 19:46*
@@ -6,7 +14,7 @@
 
 At the ceremony, Raistlin Lau said the upgraded theatre will help nurture the next generation of artists. Photo: RTHK
 
-The Grade II historic Yau Ma Tei Theatre reopened to the public on Saturday after closing in 2022 for expansion, adding a side-stage extension and extra rehearsal space. Officiating at the opening ceremony, Under Secretary for Culture, Sports and Tourism Raistlin Lau said the 1930 pre-war cinema-turned-Cantonese opera theatre will anchor the talent pipeline under its "Heritage, Elevation, New Talent" mission. He noted that government support—including through the Cantonese Opera Development Fund and the Hong Kong Arts Development Council, as well as more than 600 Leisure and Cultural Services Department-backed shows a year—has helped promote the art form. Lau added that the reopening will help nurture the next generation of artists. "This will elevate Cantonese opera to even greater heights, bring it to the international stage, tell China’s stories well, deepen Hong Kong’s role as an East-meets-West centre for international cultural exchange, and further integrate into and serve overall national development," Lau said.
+The Yau Ma Tei Theatre reopened to the public on Saturday after closing in 2022 for expansion, adding a side-stage extension and extra rehearsal space. Officiating at the opening ceremony, Under Secretary for Culture, Sports and Tourism Raistlin Lau said the 1930 pre-war cinema-turned-Cantonese opera theatre will anchor the talent pipeline under its "Heritage, Elevation, New Talent" mission. He noted that government support—including funds from the Cantonese Opera Development Fund and the Hong Kong Arts Development Council, as well as more than 600 shows a year backed by the Leisure and Cultural Services Department—has helped promote the art form. Lau added that the revitalized Grade II historic building will help nurture the next generation of artists. "This will elevate Cantonese opera to even greater heights, bring it to the international stage, tell China’s stories well, deepen Hong Kong’s role as an East-meets-West centre for international cultural exchange, and further integrate into and serve overall national development," Lau said.
 
 
 ---
@@ -593,17 +601,3 @@ The annual session of the National People's Congress will convene in Beijing on 
 The national legislature will review the government work report during its annual session. File photo: RTHK
 
 The annual session of the National People's Congress will convene in Beijing on March 5, according to a decision made by the legislature's Standing Committee on Thursday. Xinhua news agency reported that the agenda for the session will include deliberating the government work report, reviewing the implementation of the plan on national economic and social development for 2026, as well as examining the draft of such plans for 2027. The NPC will also examine the draft of the budget for 2027 and review how the budget was implemented over the past year. The annual session of the national committee of the Chinese People's Political Consultative Conference, meanwhile, will convene on March 4.
-
-
----
-### Mainland ends tough year for stocks on positive note
-
-*2026-12-31 16:27*
-
-China's blue-chip index CSI300 rose on Thursday on stepped-up government support, but registered a yearly loss of 1...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883529_1_20261231155408.jpg&q=75"></div>
-
-For the full year, the losses came in at 9.02 percent for the Shanghai Composite Index. File photos: RTHK
-
-China's blue-chip index CSI300 rose on Thursday on stepped-up government support, but registered a yearly loss of 14 percent. The Shanghai Composite Index rose 27 points, or 0.76 percent, to close at 3,610 on turnover of 604.12 billion yuan. The Shenzhen Component Index gained 173 points, or 1.68 percent, to close at 10,497 on turnover of 705.26 billion yuan while the ChiNext Index added 31 points, or 1.45 percent, to close at 2,227 on turnover of 310.22 billion yuan. For the full year, the losses came in at 9.02 percent for the Shanghai Composite Index, 22.4 percent for the Shenzhen Component Index and 30.5 percent for the ChiNext Index. Two leading state-owned investment firms pledged to increase share purchases following calls by Beijing earlier this week urging state companies to help steady the domestic stock market. An index tracking information security stocks jumped eight percent on news that China's biggest banks have boosted spending on cybersecurity amid a wave of AI-powered cyberattacks in China and globally. Big data, cloud computing and robotics stocks were among the biggest gainers in China while banking shares fell. Chinese mainland blue chips fell 14 percent for the year, making them outliers as most global markets are poised to post strong annual gains despite recent volatility. Although Beijing has tried to steady a market hit by tech share selloffs in the second half, analysts say 2027 will likely be another tough year for Chinese stocks, citing higher US rates, heightened Sino-US tensions and the cooling global AI boom, which could hit Chinese exports. (Agencies)

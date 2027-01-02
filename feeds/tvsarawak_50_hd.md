@@ -140,103 +140,155 @@
 
 
 ---
-### Wanita, kanak-kanak lelaki maut dalam kemalangan di Sri Aman
+### JJ Gabriel "tunaikan impian" dengan perpindahan ke Real Madrid
 
-*2027-01-01 12:53｜TVS*
+*2027-01-01 14:19｜Bernama*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FNOOOOO-WATERMARK-2027-01-01T190540.560.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FNOOOOO-WATERMARK-2027-01-01T221738.405.jpg&q=75"></div>
 
-SRI AMAN, 1 Jan: Seorang wanita dan kanak-kanak lelaki berusia enam tahun maut, manakala dua lagi cedera selepas kereta dinaiki mereka terbabit dalam kemalangan kendiri di Kampung Gua Dalam, Simanggang, di sini, hari ini.
+LONDON, 1 Jan: JJ Gabriel memberitahu penyokong Real Madrid bahawa beliau sedang “menunaikan impian” dengan berpindah ke Bernabeu pada usia 16 tahun, lapor PA Media/dpa.
 
-Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak dalam kenyataan memaklumkan mangsa yang maut ialah Hii Siew Ling, 34, dan Harry Toh Hong Xuan, enam tahun.
+Gergasi Sepanyol itu mendapatkan pemain muda itu daripada Manchester United, selepas Gabriel meninggalkan pasukan The Red Devils pada September berikutan pertikaian mengenai peluang dalam skuad utama.
 
-“Pasukan bomba bertindak mengeluarkan mangsa perempuan (penumpang hadapan) yang tersepit menggunakan peralatan menyelamat sehingga berjaya dikeluarkan,” katanya.
+Pemain antarabangsa remaja England itu memohon agar pendaftarannya bersama United dibatalkan dan satu perjanjian dimuktamadkan antara kedua-dua kelab.
 
-Pasukan dari Balai Bomba dan Penyelamat (BBP) Sri Aman menerima panggilan kecemasan pada jam 4.47 petang sebelum tiba di lokasi kejadian pada jam 5.18 petang.
+Gabriel, yang belum pernah beraksi dalam perlawanan bola sepak senior kompetitif, memuat naik sebuah video kepada sejuta pengikut Instagramnya yang memaparkan beliau menukar jersi kepada jersi Real sambil bertutur dalam Bahasa Sepanyol dengan sari kata Bahasa Inggeris.
 
-Kedua-dua mangsa disahkan meninggal dunia oleh petugas Kementerian Kesihatan Malaysia (KKM) sebelum diserahkan kepada polis untuk tindakan lanjut.
+“Hello Madridistas. Hari ini saya menunaikan impian. Menandatangani kontrak bersama Real Madrid adalah satu penghormatan besar,” katanya.
 
-Operasi membabitkan enam anggota bomba itu ditamatkan pada jam 6.40 petang.
+“Saya tahu apa maksud lencana ini dan juga sejarah di sebaliknya. Terima kasih atas sokongan anda. Kini tiba giliran saya untuk memberikan segalanya untuk anda. Hala Madrid.”
 
-“Manakala mangsa yang cedera, iaitu seorang lelaki dewasa dan seorang kanak-kanak lelaki (umur 10 tahun), telah dibawa oleh ambulans KKM untuk tindakan lanjut,” katanya.
+Satu kenyataan daripada United berbunyi: “JJ Gabriel bersetuju untuk berpindah ke Real Madrid, tertakluk kepada pelepasan antarabangsa dan pendaftaran.”
 
+“Kebajikan JJ sentiasa menjadi keutamaan mutlak kelab dan semua warga di Manchester United mendoakan yang terbaik buatnya bagi fasa seterusnya dalam kariernya.”
 
----
-### JPNS siasat pencemaran Sungai Triang, kematian ikan
+Gabriel, yang belum beraksi dalam perlawanan kompetitif skuad utama, menyertai United pada usia 10 tahun.
 
-*2027-01-01 12:26｜Bernama*
+Persatuan Akhbar difahamkan United berminat untuk mengekalkannya tetapi, memandangkan pemain itu menyatakan hasratnya untuk pergi dengan jelas dan memiliki pasport Kesatuan Eropah (EU) melalui ibunya, kelab menerima bahawa memanjangkan keadaan bukanlah demi kepentingan terbaik mana-mana pihak.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FNOOOOO-WATERMARK-2027-01-01T202614.559.jpg&q=75"></div>
+United seterusnya berunding untuk mendapatkan pakej kewangan yang mereka yakini kukuh, termasuk yuran perpindahan dan klausa jualan semula yang signifikan, dengan hubungan sedia ada yang positif bersama Real membantu melancarkan proses itu.
 
-SEREMBAN, 1 Jan: Jabatan Perikanan Negeri Sembilan (JPNS) sedang menyiasat kejadian pencemaran air yang dipercayai menyebabkan kematian pelbagai spesies ikan di Sungai Triang, Jelebu, di sini.
+Satu kenyataan daripada kelab Sepanyol itu berbunyi: “Real Madrid mengumumkan bahawa, sebagai sebahagian daripada hubungannya yang cemerlang dengan Manchester United, kedua-dua kelab mencapai persetujuan yang akan membolehkan pemain JJ Gabriel menyertai akademi di Real Madrid.”
 
-Pengarahnya Kasim Tawe berkata pihaknya telah mengambil sampel air dan ikan di kawasan terjejas untuk menjalankan ujian makmal.
+Penampilan terakhir Gabriel mewakili United hadir apabila beliau menjaringkan hatrik pada penampilan sulungnya dalam Liga Pemuda UEFA menentang Sabah pada 10 September.
 
-“Pejabat perikanan daerah menerima aduan berkenaan semalam dan kita masih lagi menyiasat kejadian tersebut.
+Meskipun menyerlah dalam perlawanan itu, wakilnya dilaporkan kecewa kerana pemain muda itu tidak didaftarkan untuk aksi Liga Juara-Juara skuad senior menentang kelab Azerbaijan itu pada hari yang sama.
 
-“Sampel air sungai dan ikan diambil bagi mengenal pasti kualiti air sungai serta menentukan punca sebenar kematian ikan di kawasan berkenaan. Keputusan akan diperoleh dalam waktu terdekat,” katanya kepada Bernama di sini hari ini.
+Difahamkan kelab itu merancang untuk memberikan peluang kepada remaja berkenaan dalam perlawanan Piala Carabao menentang Brighton pada minggu berikutnya, yang akan menjadikannya pemain skuad utama termuda kelab namun pada ketika itu beliau sudah memilih untuk keluar.
 
-Hari ini media melaporkan pelbagai spesies ikan ditemukan terapung dipercayai akibat pencemaran diesel di sungai itu sejak beberapa hari lepas dan aduan telah dibuat kepada pihak berkuasa untuk tindakan lanjut. -TVS
-
-
----
-### Sembilan lagi suspek sindiket pengedaran dadah guna aset ketenteraan ditahan
-
-*2027-01-01 12:47｜Bernama*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-11T140012.604.png&q=75"></div>
-
-KUALA LUMPUR, 1 Jan: Polis menahan sembilan lagi individu di sekitar Sabah semalam kerana dipercayai terlibat dalam sindiket pengedaran dadah menggunakan aset ketenteraan.
-
-Pengarah Jabatan Siasatan Jenayah Narkotik Bukit Aman Datuk Hussein Omar Khan berkata sembilan lelaki terbabit ditahan dalam beberapa siri tangkapan di Tawau, Semporna, Kota Kinabalu dan Sandakan.
-
-“Semua suspek berumur antara 34 hingga 51 tahun, lima ditahan di Tawau, dua di Kota Kinabalu dan masing-masing seorang di Sandakan dan Semporna. Mereka disyaki mempunyai kaitan dengan rangkaian pengedaran dan penyeludupan dadah bersabit Ops Lipsothrix,” katanya kepada Bernama.
-
-Hussein berkata kesemua mereka direman selama enam hari bagi membantu siasatan mengikut Seksyen 39B Akta Dadah Berbahaya 1952.
-
-Kes penyeludupan membabitkan sindiket itu terbongkar selepas 96.64 kilogram (kg) dadah disyaki methamphetamine bernilai RM4.83 juta dan 6.98 kg bahan kimia ditemukan ketika hendak dimuatkan ke dalam sebuah pesawat Tentera Udara Diraja Malaysia (TUDM) di Pangkalan Udara Subang. -TVS
+Sekalipun kecewa dengan pemergian Gabriel, United merasakan mereka melakukan segala yang termampu untuk mengekalkan pemain itu dan bertindak demi kepentingan terbaiknya sepanjang masa. -TVS
 
 
 ---
-### Wanita maut ketika naiki permainan "Challenger" di Pesta Pulau Pinang
+### Angka korban nahas jalan raya Tahun Baharu Thailand cecah 109 orang dalam tiga hari
 
-*2027-01-01 13:00｜更新：2027-01-01 13:00｜Bernama*
+*2027-01-01 14:47｜Bernama*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FNOOOOO-WATERMARK-2027-01-01T205841.274.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FAFP__20261231__E3QQ8KQ__v3__MidRes__TopshotThailandNewYear2027.jpg&q=75"></div>
 
-KEPALA BATAS, 1 Jan: Seorang wanita meninggal dunia selepas mengalami serangan jantung ketika menaiki permainan “Challenger” di Pesta Pulau Pinang, Kubang Menerong dekat sini malam tadi.
+BANGKOK, 1 Jan: Sambutan cuti Tahun Baharu di Thailand dicemari oleh kemalangan jalan raya yang meragut 109 nyawa dan mencederakan 502 orang dalam tempoh tiga hari pertama kempen keselamatan jalan raya tujuh hari negara itu, dengan memandu laju serta memandu di bawah pengaruh alkohol antara punca utama.
 
-Rabiyahtul Azieah Nizam, 21, yang bekerja di sebuah kilang di Kedah, disahkan meninggal dunia di tempat kejadian.
+Dalam laporan pada Jumaat, Pusat Pencegahan dan Pengurangan Kemalangan Jalan Raya (RAPRC) memaklumkan sebanyak 532 kemalangan direkodkan antara 29 hingga 31 Dis, dengan 47 orang terbunuh dan 169 cedera dalam 188 kemalangan pada malam ambang Tahun Baharu sahaja.
 
-Ketua Polis Daerah Seberang Perai Utara ACP Anuar Abdul Rahman ketika dihubungi mengesahkan kejadian itu dan berkata ia berlaku pada kira-kira 9.30 malam.
+“Punca utama ialah memandu laju (38.30 peratus), memandu di bawah pengaruh alkohol (23.94 peratus) dan memotong barisan secara berbahaya (21.81 peratus), manakala motosikal merangkumi 68.95 peratus daripada kenderaan yang terlibat,” menurut laporan itu.
 
-Beliau berkata mayat mangsa dihantar ke Unit Forensik Hospital Kepala Batas untuk bedah siasat.
+Kegagalan memakai topi keledar merupakan tingkah laku berisiko yang paling biasa, merangkumi 56.02 peratus daripada kes kecederaan dan kematian.
 
-Difahamkan jenazah Rabiyahtul Azieah akan dikebumikan selepas solat Isyak malam ini di Tanah Perkuburan Sungai Berembang, Kuala Perlis. -TVS
+Sepanjang tempoh tiga hari itu, Chiang Rai mencatatkan jumlah kemalangan dan kecederaan tertinggi masing-masing sebanyak 26 dan 25 kes, manakala Bangkok dan Songkhla masing-masing melaporkan enam kematian. Sebanyak 24 wilayah tidak merekodkan sebarang kematian akibat nahas jalan raya.
+
+Pusat itu memaklumkan pihak berkuasa telah mempergiat pengurusan trafik dan penguatkuasaan terhadap pemanduan berisiko susulan peningkatan pergerakan sempena Hari Tahun Baharu, khususnya ke lokasi keagamaan dan destinasi pelancongan.
+
+Menurutnya, sebanyak 150 pusat khidmat telah dibuka di seluruh negara bagi menyediakan pemeriksaan kenderaan, pembaikan asas dan kawasan rehat, manakala pihak berkuasa turut memperkukuh sekatan jalan raya komuniti serta menguatkuasakan larangan penjualan alkohol kepada individu di bawah umur 20 tahun. -TVS
 
 
 ---
-### JPJ Sarawak sita 26 kenderaan dalam Ops Ambang Tahun Baharu
+### Amaran hujan lebat berterusan di Johor, Sarawak dan Rompin, Pahang hingga esok
 
-*2027-01-01 12:48｜TVS*
+*2027-01-01 13:55｜Bernama*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FNOOOOO-WATERMARK-2027-01-01T190702.790.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2022%2F12%2FPIXX-20221224-ENVATO-RAINING.jpg&q=75"></div>
 
-KUCHING, 1 Jan: Sebanyak 26 kenderaan pelbagai jenis disita manakala 430 notis ketidakakuran dikeluarkan Jabatan Pengangkutan Jalan (JPJ) Sarawak menerusi Ops Ambang Tahun Baharu yang dilaksanakan secara serentak di seluruh negeri semalam.
+KUALA LUMPUR, 1 Jan: Jabatan Meteorologi Malaysia (MetMalaysia) mengeluarkan amaran hujan lebat berterusan yang dijangka melanda Rompin, Pahang serta beberapa kawasan di Johor dan Sarawak.
 
-Menurut kenyataan JPJ Sarawak, dalam operasi tersebut, sebanyak 1,540 kenderaan pelbagai jenis diperiksa bagi memastikan pengguna jalan raya mematuhi undang-undang serta mengutamakan keselamatan sepanjang sambutan ambang tahun baharu.
+Ketua Pengarah MetMalaysia Dr Mohd Hisham Mohd Anip dalam kenyataan berkata analisis terhadap model ramalan cuaca terkini menunjukkan penumpuan angin dijangka berlaku di selatan Semenanjung dan Sarawak hingga esok.
 
-Hasil pemeriksaan mendapati pelbagai kesalahan dilakukan, antaranya tidak memiliki lesen memandu, lesen memandu tamat tempoh, tidak memakai tali pinggang keledar serta penggunaan lampu HID/LED yang tidak mengikut spesifikasi ditetapkan.
+Sehubungan dengan itu, beliau berkata MetMalaysia mengeluarkan amaran hujan lebat berterusan tahap buruk yang dijangka melanda Samarahan, Serian, Sri Aman (Pantu) dan Kuching di Sarawak.
 
-“Daripada keseluruhan kenderaan yang disita, dua daripadanya merupakan kenderaan mewah manakala 15 lagi kenderaan pelbagai jenis disita kerana Lesen Kenderaan Motor (LKM) tamat tempoh dan tiada perlindungan insurans.
+Selain itu, Mohd Hisham berkata amaran hujan berterusan tahap waspada turut dikeluarkan bagi Rompin, Pahang serta Johor melibatkan Kota Tinggi, Mersing, Kulai dan Johor Bahru.
 
-“Selain itu, lima kenderaan turut disita kerana dipandu warga asing tanpa lesen memandu yang sah, manakala empat motosikal disita atas kesalahan pengubahsuaian ekstrem,” kata kenyataan itu.
+Beliau berkata amaran hujan berterusan tahap waspada turut diramal melanda Sarawak membabitkan Mukah, Bintulu (Bintulu dan Tatau), Sibu (Selangau dan Sibu), Sarikei (Sarikei dan Meradong), Betong (Pusa, Kabong dan Saratok) serta Sri Aman (Lingga).
 
-JPJ Sarawak memaklumkan semua kesalahan yang dikesan telah dikenakan tindakan sewajarnya mengikut peruntukan undang-undang dan peraturan yang sedang berkuat kuasa.
+Orang ramai boleh mendapatkan maklumat cuaca terkini melalui laman web rasmi jabatan itu, aplikasi mobil myCuaca dan laman media sosial rasminya atau menghubungi talian hotline MetMalaysia 1-300-22-1638 bagi sebarang pertanyaan lanjut. -TVS
 
-Dalam pada itu, JPJ Sarawak merakamkan penghargaan kepada Polis Diraja Malaysia (PDRM) atas kerjasama dan sokongan sepanjang pelaksanaan operasi berkenaan.
 
-Kerjasama antara agensi penguatkuasaan penting bagi memastikan keselamatan jalan raya serta kelancaran pelaksanaan tugas demi kesejahteraan masyarakat.
+---
+### Kepelbagaian budaya, keramahan rakyat pikat pelancong asing ke Malaysia
+
+*2027-01-01 23:38｜Lukman Mohd Amin*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20270102-KL-TVS-PELANCONGASING-01.jpg&q=75"></div>
+
+KUALA LUMPUR, 2 Jan: Kemeriahan suasana ibu kota, kepelbagaian budaya dan keramahan masyarakat antara faktor yang menjadikan Kuala Lumpur pilihan pelancong asing untuk menyambut ketibaan tahun 2027.
+
+Malah, kepelbagaian aktiviti dan hiburan yang ditawarkan sehingga lewat malam turut mengukuhkan reputasi Kuala Lumpur sebagai ‘bandar yang tidak pernah tidur’.
+
+Pelancong dari Australia, Pia Dunlop, 23, berkata, sambutan tahun baharu di ibu negara memberikan pengalaman menarik sepanjang kunjungannya ke Malaysia.
+
+“Kami menyukai kehidupan malam di sini. Sentiasa ada sesuatu yang boleh dilakukan. Kuala Lumpur ibarat bandar yang tidak pernah tidur.
+
+“Pertunjukan cahaya di sekitar Menara Berkembar Petronas sangat mengagumkan. Bandar ini begitu meriah dengan pelbagai acara yang boleh dinikmati oleh semua,” katanya ketika ditemui TVS pada Festival Tahun Baharu 2027 di Dataran Merdeka, di sini, semalam.
+
+Mimi Dunlop, 23, yang juga berasal dari Australia, turut menyifatkan kehidupan malam di Malaysia lebih meriah berbanding di negara asalnya.
+
+“Di Australia, kebanyakan aktiviti tertumpu pada waktu pagi, berbeza dengan Malaysia yang lebih meriah pada waktu malam.
+
+“Masyarakat di negara ini (Malaysia) terdiri daripada pelbagai budaya dan semua orang begitu mengalu-alukan kedatangan kami,” katanya.
+
+Sementara itu, seorang lagi pelancong Australia, Zoe McGuinness, 21, yang pertama kali berkunjung ke Kuala Lumpur berkata, dia teruja melihat orang ramai keluar beramai-ramai untuk meraikan sambutan tahun baharu.
+
+“Saya rasa semua orang begitu teruja untuk keluar dan bergembira bersama-sama. Masyarakat di sini juga begitu terbuka dan mesra.
+
+“Saya pasti akan mengesyorkan Malaysia sebagai destinasi percutian kepada orang lain. Malah, saya sudah berkongsi pengalaman menarik sepanjang berada di sini dengan kenalan di Australia,” katanya.
+
+Bagi dua pelancong dari United Kingdom, Maya Erzan, 26, dan Grace Hopkins, 24, kepelbagaian makanan serta maklum balas positif mengenai Malaysia menjadi antara faktor yang mendorong mereka memilih negara ini sebagai destinasi percutian.
+
+“Saya tertarik dengan kepelbagaian budaya di Malaysia. Kami berpeluang mengunjungi Batu Caves, yang menjadi tempat ibadat penganut Hindu, selain melihat masjid yang menjadi tempat ibadat umat Islam.
+
+“Menarik apabila pelbagai agama dan budaya dapat dilihat dalam sebuah negara,” kata mereka.
+
+Sementara itu, pelancong dari Argentina, Joaquin Elaskar, 19, berkata, keramahan dan sikap rendah hati masyarakat Malaysia, selain keindahan destinasi pelancongan, menjadi antara perkara yang menarik perhatiannya sepanjang berada di negara ini.
+
+“Saya pasti akan mengesyorkan Malaysia kepada pelancong lain kerana negara ini mempunyai banyak destinasi menarik dan masyarakatnya juga sangat ramah,” katanya.
+
+Bagi pelancong dari Jerman, Rita, 67, keistimewaan Malaysia terletak pada keupayaannya mengekalkan identiti dan warisan tradisional meskipun pesat membangun sebagai sebuah negara moden.
+
+“Malaysia sebuah negara moden, namun masih mengekalkan tradisi dan warisan budayanya. Saya berharap keunikan itu terus dipelihara dan tidak ditinggalkan,” katanya.
+
+Festival Tahun Baharu 2027 yang berlangsung selama lima hari bermula 30 Disember lalu hingga 3 Januari ini menampilkan pelbagai pengisian, termasuk persembahan muzik, sajian makanan serta aktiviti seni dan kebudayaan.
+
+Penganjuran festival itu turut menyokong momentum Kempen Melawat Malaysia 2026–2027 dalam usaha menarik lebih ramai pelancong antarabangsa ke negara ini.- TVS
+
+
+---
+### 元旦送暖 刘可杰与各族民众共庆新年
+
+*2027-01-02 04:18｜Wee Sing Chia*
+
+（诗巫2日讯）配合2027年元旦，峇旺阿山区议员刘可杰于昨日（1日）带领砂人联党峇旺阿山支部执委、青年团及妇女组成员，联合各区的社区领袖，分别在JKR渡轮码头、福明渡轮码头、玛玲渡轮码头及诗巫第二期广场一带，向来往民众派送元旦蛋糕，与各族人民分享新年喜悦及节日祝福。
+
+他表示，这项元旦派送小蛋糕活动已持续多年，团队每年都会配合各佳节准备应节礼品，希望通过简单而温馨的方式，与社区居民一同欢庆佳节。
+
+他说，秉持砂拉越多元种族和谐共处的精神，每个节日该团队都尽量安排分享应节礼品，让所有砂子民都能共享节日的喜悦。
+
+他指出，昨日团队成员分别驻守在三个渡轮码头，在派送蛋糕之余，也有机会与来往乘客简单交流、互相问候。
+
+“虽然只是几句简单的寒暄，却能让彼此有更多接触，也让团队更贴近民众的生活。”
+
+刘可杰认为，社区服务不一定都需要通过大型活动来体现，有时候，一份简单的礼物、一句亲切的问候，同样能够传递关怀，让民众感受到社区的温暖。
+
+他希望通过这些持续性的活动，进一步促进社区之间的交流与联系，让不同背景的居民都能感受到佳节的温馨。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FWhatsApp-Image-2027-01-02-at-08.33.31-1.jpeg&q=75"></div><p align="center"><em>简单的一份心意，让人民与团队关系更加贴近。</em></p>
 
 
 ---
@@ -407,6 +459,62 @@ Kerjasama antara agensi penguatkuasaan penting bagi memastikan keselamatan jalan
 最后一站将于明日（3日）上午8时30分，在三小校友礼堂举行，届时预计派发250份物资礼盒及红包予古晋市区的受惠者。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FWhatsApp-Image-2027-01-02-at-15.48.22-2.jpeg&q=75"></div><p align="center"><em>马当区社区领袖本曼查蔡均权（右十一）、本固鲁黄仁瑞（左十）、本固鲁田胜芳（左六）、甲必丹张光华（右九）、甲必丹黄锡冬（右七）、甲必丹杨志良（右五）、李燕辉市议员（右三）联同紫辉阁领导移交红包及礼盒给受惠者。左八为副阁长谢云德。</em></p>
+
+
+---
+### Tourism Malaysia perkukuh promosi domestik susulan perubahan kadar mata wang asing
+
+*2027-01-01 13:34｜更新：2027-01-01 23:05｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FTHiYDT3JIfM%2Fhqdefault.jpg&q=75"></div>
+
+KULAI, 1 Jan: Tourism Malaysia akan mempergiatkan promosi pelancongan domestik menerusi kerjasama strategik dengan kerajaan negeri bagi memastikan destinasi tempatan terus menjadi pilihan rakyat Malaysia.
+
+Timbalan Ketua Pengarah (Promosi) Tourism Malaysia, Samuel Lee Thai Hung berkata perubahan kadar pertukaran mata wang asing turut mempengaruhi keputusan rakyat untuk memilih destinasi percutian, termasuk ke luar negara.
+
+Beliau berkata penyusutan nilai mata wang Indonesia berbanding ringgit antara faktor yang boleh menjadikan negara jiran itu lebih menarik kepada pelancong Malaysia, khususnya dari segi kos percutian dan perbelanjaan.
+
+Katanya, keadaan itu menjadi cabaran kepada industri pelancongan domestik yang perlu menawarkan pakej lebih menarik dan kompetitif bagi mengekalkan minat pelancong tempatan.
+
+“Kita tidak dapat menafikan bahawa perubahan kadar pertukaran mata wang memberi impak kepada industri pelancongan.
+
+“Justeru, Tourism Malaysia akan memperkukuh kerjasama dengan Tourism negeri dan badan pelancongan untuk memperkenalkan lebih banyak pakej pelancongan domestik yang menarik,” katanya.
+
+Beliau berkata demikian ketika ditemui TVS selepas menghadiri Majlis Sambutan Tahun Baharu 2027 di Pintu-Pintu Masuk Utama Seluruh Negara, di Lapangan Terbang Antarabangsa Senai, di sini.
+
+Samuel berkata pendekatan secara bersama dengan kerajaan negeri penting bagi mengetengahkan keunikan destinasi pelancongan tempatan serta meningkatkan daya saing produk pelancongan dalam negara.
+
+“Usaha ini diharap dapat menggalakkan rakyat Malaysia meneroka destinasi tempatan, sekali gus merancakkan aktiviti ekonomi setempat dan memberi manfaat kepada pengusaha industri pelancongan,” katanya.
+
+Menurutnya, promosi berterusan dan penawaran pakej bersesuaian perlu dilaksanakan bagi memastikan pelancongan domestik terus berkembang seiring usaha negara menarik kedatangan pelancong antarabangsa. – TVS
+
+
+---
+### Pembangunan fasiliti sukan luar bandar turut jadi keutamaan - Saifuddin Nasution
+
+*2027-01-01 13:28｜Bernama*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FBER1575642_KL49_01012027_BOLA_DESA-mpr.jpg&q=75"></div>
+
+PETALING JAYA, 1 Jan: Pembangunan dan penaiktarafan fasiliti sukan di kawasan luar bandar akan turut diberi perhatian oleh Kementerian Kemajuan Desa dan Wilayah (KKDW) dalam usaha memperluas akses masyarakat kepada kemudahan sukan.
+
+Menterinya Datuk Seri Saifuddin Nasution Ismail berkata prasarana luar bandar tidak seharusnya hanya tertumpu pada kemudahan asas seperti jalan raya, lampu dan sistem perparitan, sebaliknya perlu merangkumi pembangunan infrastruktur sukan.
+
+Beliau berkata kemudahan sukan yang baik mampu menarik minat golongan muda untuk melibatkan diri dalam aktiviti berfaedah sekali gus mengelakkan mereka daripada terjebak dengan gejala sosial dan penyalahgunaan dadah.
+
+“Kalau kita sediakan kemudahan yang boleh menggamit minat mereka daripada memilih laluan yang boleh merugikan, aktiviti sukan ini sebenarnya satu yang boleh menjadi alternatif buat mereka.
+
+“Saya nak masuk ni dengan tekad bahawa sementara tugas hakiki itu kita laksanakan, tapi menaik taraf… melihat ruang atau peluang menaik taraf kemudahan sukan di bawah agensi-agensi di bawah kementerian ini juga akan mendapat perhatian saya,” katanya.
+
+Beliau berkata demikian kepada pemberita ketika ditemui selepas aksi persahabatan bola sepak antara pasukan pilihan Menteri Kemajuan Desa dan Wilayah menentang pasukan pilihan Presiden Persatuan Penulis-Penulis Sukan Malaysia (SAM) di Stadium Majlis Bandaraya Petaling Jaya (MBPJ), di sini hari ini.
+
+Mengulas lanjut, Saifuddin Nasution berkata beliau dimaklumkan bahawa beberapa agensi di bawah kementerian itu pernah memiliki stadium namun terdapat kemudahan yang kini dilaporkan terbiar dan tidak dimanfaatkan sepenuhnya.
+
+Beliau mengambil contoh sebuah stadium di Pahang yang dimiliki agensi di bawah KKDW tetapi difahamkan berada dalam keadaan terbiar.
+
+Katanya, perkara itu membuka ruang untuk kementerian melihat potensi menaik taraf kemudahan sedia ada supaya dapat digunakan semula oleh masyarakat setempat.
+
+Terdahulu, Saifuddin Nasution turut merasmikan Majlis Peluncuran Star City Fun Run yang akan berlangsung di Alor Setar pada 30 Jan ini. -TVS
 
 
 ---

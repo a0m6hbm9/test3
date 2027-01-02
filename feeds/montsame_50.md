@@ -1,10 +1,26 @@
+### 蒙古国牲畜头数增长1.4%
+
+*2027-01-01 09:33｜Myagmardulam S*
+
+蒙通社乌兰巴托1月1日电，据国家统计局消息，根据2026年牲畜普查初步统计结果，全国牲畜头数达到5890万头。与
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FwvTT5TNrHwSnC7qsr&q=75"></div>
+
+据国家统计局消息，根据2026年牲畜普查初步统计结果，全国牲畜头数达到5890万头。牲畜头数同比增加了81.84万头，增长1.4%。具体来看，马550万匹，增长7.3%；牛580万头，增长6.7%；骆驼52.12万峰，增长4%；山羊2330万只，增长0.8%；绵羊2370万只，下降0.5%。
+
+在全国牲畜总头数中，绵羊占40.3%，山羊占39.6%，牛占9.9%，马占9.3%，骆驼占0.9%。
+
+苏赫巴特尔、中央、东戈壁、后杭盖、肯特、南戈壁、乌布苏、东方、扎布汗、达尔汗乌拉、戈壁松贝尔等省以及乌兰巴托市牲畜头数同比增加了2700至5.49万头。然而，中戈壁、色楞格、科布多、巴彦乌列盖、前杭盖、布尔干省、戈壁阿尔泰、库苏古尔和巴彦洪戈尔等省牲畜头数同比减少了7000至8.06万头。
+
+
+---
 ### 代行总统职权的国家大呼拉尔主席桑·宾巴朝格特的新年贺词
 
 *2026-12-31 16:06｜lkhavgadulam*
 
 蒙通社乌兰巴托12月31日电， 尊敬的蒙古国人民和同胞们， 从晨曦初露到暮色降临辛勤劳作的人们，勤奋求学的莘莘学子，喜迎新生命的家庭，为国家发展贡献力量的财富创造者，为胜利而拼搏的运动员，捍卫国家神圣...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FTYfP6MJ9wGG5YfchB&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FxZEmc9HkdcBY3aDkZ&q=75"></div>
 
 蒙通社乌兰巴托12月31日电，以下为代行总统职权的 国家大呼拉尔主席桑·宾巴朝格特的新年贺词全文。
 
@@ -32,39 +48,29 @@
 
 
 ---
-### 部分边境口岸将在元旦期间临时闭关
+### 将解决外科手术服务所需的13亿图格里克资金缺口
 
-*2026-12-31 02:28｜Myagmardulam S*
+*2027-01-02 10:27｜lkhavgadulam*
 
-蒙通社乌兰巴托2026年12月31日电，蒙古国海关总署公布了2027年1月边境公路口岸临时闭关时间安排。根据蒙古国、俄罗斯联邦和中华人民共和国政府间协议，元旦期间，蒙古国部分边境口岸将在规定时间内临时闭关
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FqSCHEdFRJFRkRAtpQ&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FyGSQcQnidMgpNQT64&q=75"></div>
+蒙通社乌兰巴托1月2日电， 据政府新闻办消息，蒙古国总理尼·乌其日勒于1月1日前往国家母婴健康中心视察，并决定尽快解决扩大外科医疗服务覆盖面所面临的资金问题。
 
-蒙古国海关总署公布了2027年1月边境公路口岸闭关安排。根据蒙古国、俄罗斯联邦和中华人民共和国政府间协议，元旦期间，部分边境口岸将在规定时间内临时闭关。具体安排如下：
+该医院儿童外科部门于2026年1月设有6间手术室。到2027年，手术室数量将增加至原来的2.5倍，达到14间，进一步扩大医疗服务能力。
 
-蒙通社乌兰巴托2026年12月31日电，
+为此，在手术床、麻醉机、医疗器械及设备采购方面，医院仍存在13亿图格里克的资金缺口。对此，总理表示，将通过政府储备基金解决相关资金问题。
 
-阿勒坦布拉格和额仁查布口岸正常开放，查干诺尔口岸将于1月1日至3日闭关。波尔邵和阿日查苏日口岸将于1月1日至2日闭关。特斯口岸将于1月1日闭关一天。汗哈和乌利汗口岸将于1月1日至10日闭关。
+有关负责人强调，此举将有助于减少患者手术等待时间，力争在2027年6月1日前有效缓解国家母婴健康中心的手术排队问题。
 
-哈比日嘎、布尔干、杭吉、布尔嘎斯台、西伯库伦、嘎顺苏海图、毕其格图、巴彦呼舒和松贝尔等口岸将于1月1日闭关一天。
+该医院每年为约14,500名儿童及产妇提供手术服务，其中，部分患者需要长时间等待计划性手术。
 
-此外，国际航班和国际列车均按照原定时间表正常运行。
+在2026年至2027年新旧年交替之际，该医院共有13名婴儿出生，约200名医生、护士及后勤工作人员坚守岗位。目前，医院共有372名产妇和儿童住院接受治疗。
 
+总理向医务人员致以新年祝福，并表示，在2027年实施的全国10万户家庭住房保障计划中，将为医生及医疗卫生工作人员提供专项配额。
 
----
-### 蒙古国牲畜头数增长1.4%
+此外，政府已偿还卫生领域工作人员社会保险缴费欠款的95%，并将药品及医疗器械相关债务减少了60%以上。
 
-*2027-01-01 09:33｜Myagmardulam S*
-
-蒙通社乌兰巴托1月1日电，据国家统计局消息，根据2026年牲畜普查初步统计结果，全国牲畜头数达到5890万头。与
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FwvTT5TNrHwSnC7qsr&q=75"></div>
-
-据国家统计局消息，根据2026年牲畜普查初步统计结果，全国牲畜头数达到5890万头。牲畜头数同比增加了81.84万头，增长1.4%。具体来看，马550万匹，增长7.3%；牛580万头，增长6.7%；骆驼52.12万峰，增长4%；山羊2330万只，增长0.8%；绵羊2370万只，下降0.5%。
-
-在全国牲畜总头数中，绵羊占40.3%，山羊占39.6%，牛占9.9%，马占9.3%，骆驼占0.9%。
-
-苏赫巴特尔、中央、东戈壁、后杭盖、肯特、南戈壁、乌布苏、东方、扎布汗、达尔汗乌拉、戈壁松贝尔等省以及乌兰巴托市牲畜头数同比增加了2700至5.49万头。然而，中戈壁、色楞格、科布多、巴彦乌列盖、前杭盖、布尔干省、戈壁阿尔泰、库苏古尔和巴彦洪戈尔等省牲畜头数同比减少了7000至8.06万头。
+医生和护士已开始领取调整后的工资，薪酬提高了50%。总理还表示，未来将继续提高医务人员的工资待遇。
 
 
 ---
@@ -74,7 +80,7 @@
 
 蒙通社乌兰巴托1月1日电，2026年，蒙古国各博物馆机构共举办了约2200场展览及各类文化活动，同比增长4.6%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FBhbYvsDjppjBjabmx&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FXBXD6D9u3eqoqDoED&q=75"></div>
 
 2026年，蒙古国各博物馆机构共举办了约2200场展览及各类文化活动，同比增长4.6%。
 
@@ -133,6 +139,26 @@
 “学校供餐联盟”成立于2021年联合国粮食系统峰会期间，是一项以各国政府倡议和领导为基础的国际合作机制，旨在到2030年为每一名儿童创造获得健康、营养食品的条件。截至目前，该联盟已汇聚113个国家、6个区域组织以及160多个合作伙伴机构。
 
 据悉，联合国世界粮食计划署是全球领先的人道主义组织，致力于减少世界范围内的饥饿和营养不良，并向遭受自然灾害及危机影响地区的民众提供人道主义援助。该组织于2020年荣获诺贝尔和平奖。
+
+
+---
+### 部分边境口岸将在元旦期间临时闭关
+
+*2026-12-31 02:28｜Myagmardulam S*
+
+蒙通社乌兰巴托2026年12月31日电，蒙古国海关总署公布了2027年1月边境公路口岸临时闭关时间安排。根据蒙古国、俄罗斯联邦和中华人民共和国政府间协议，元旦期间，蒙古国部分边境口岸将在规定时间内临时闭关
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FyGSQcQnidMgpNQT64&q=75"></div>
+
+蒙古国海关总署公布了2027年1月边境公路口岸闭关安排。根据蒙古国、俄罗斯联邦和中华人民共和国政府间协议，元旦期间，部分边境口岸将在规定时间内临时闭关。具体安排如下：
+
+蒙通社乌兰巴托2026年12月31日电，
+
+阿勒坦布拉格和额仁查布口岸正常开放，查干诺尔口岸将于1月1日至3日闭关。波尔邵和阿日查苏日口岸将于1月1日至2日闭关。特斯口岸将于1月1日闭关一天。汗哈和乌利汗口岸将于1月1日至10日闭关。
+
+哈比日嘎、布尔干、杭吉、布尔嘎斯台、西伯库伦、嘎顺苏海图、毕其格图、巴彦呼舒和松贝尔等口岸将于1月1日闭关一天。
+
+此外，国际航班和国际列车均按照原定时间表正常运行。
 
 
 ---
@@ -198,7 +224,7 @@
 
 *2026-12-30 06:38｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FRebAoKgypZeJg9F2W&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FzE3M7KAadffh46yNr&q=75"></div>
 
 蒙通社乌兰巴托12月30日电， 据蒙通社驻南戈壁省记者报道，2027年1月23日至25日，冬季骆驼文化遗产大节、第六届全国牧驼人大会以及“蒙古骆驼日”系列活动将在南戈壁省达兰扎德嘎德市举行。
 
@@ -260,29 +286,13 @@
 
 
 ---
-### 乌兰巴托市计划于明年启动“智能有轨电车”和“SkyShuttle”项目
-
-*2026-12-28 08:37｜Myagmardulam S*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F2Ft297f772iQREWB9&q=75"></div>
-
-蒙通社乌兰巴托12月28日电， 为了提高乌兰巴托市公共交通的覆盖率、运行速度和服务质量，缓解道路交通拥堵，乌兰巴托市计划于明年引入大运量“智能有轨电车”以及采用高架桥梁结构的“SkyShuttle” （云巴） 公共交通系统。
-
-“智能有轨电车”项目计划建设一条全长13.2公里的线路，起点为国家档案总局，途经那达慕道路，终点至成吉思汗大道与120区交叉路口，沿线共设17个站点。该系统无需建设专用铁路轨道设施，而是利用现有道路网络，通过虚拟传感器和道路标线引导车辆运行，是一种采用电力驱动的公共交通系统。其优势包括零尾气排放、噪音低、建设成本相对较低以及项目实施周期较短。
-
-“SkyShuttle”项目计划建设一条全长7.5公里的线路，起点为“Zunjin”购物中心，终点至32号环路，共设12个站点。该系统采用电池供电，并通过专用高架桥梁设施运行，因此能够与地面道路交通完全分离，不受地面道路拥堵的影响，为乘客提供稳定、可靠的公共交通服务。
-
-上述项目的实施将进一步丰富公共交通类型和出行选择，为乘客创造更加舒适、安全的出行环境，满足城市主要干道及交通繁忙区域的出行需求，并为缓解道路交通拥堵发挥积极作用。
-
-
----
 ### “巴嘎诺尔”股份公司计划于2027年开采495万吨煤炭
 
 *2026-12-25 10:08｜Myagmardulam S*
 
 蒙通社乌兰巴托12月25日电，“巴嘎诺尔”股份公司计划于2027年开采495万吨煤炭，实现2913亿图格里克的营业收入。与此同时，公司表示，计划将土壤剥离量减少7.5%，控制在1980万立方米。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FmAuzF2u9oC4pLEqeY&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FTYfP6MJ9wGG5YfchB&q=75"></div>
 
 “巴嘎诺尔”股份公司计划于2027年开采495万吨煤炭，实现2913亿图格里克的营业收入。与此同时，公司表示，计划将土壤剥离量减少7.5%，控制在1980万立方米。
 
@@ -298,7 +308,7 @@
 
 蒙通社乌兰巴托12月23日电，额尔登特塔旺陶拉盖公司领导人近日赴中国内蒙古自治区阿拉善盟考察，就启动查干德勒乌拉—乌勒吉口岸煤炭运输试运行事宜进行商讨。双方商定，计划于2027年第一季度通过该口岸出口煤炭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FmAuzF2u9oC4pLEqeY&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FTYfP6MJ9wGG5YfchB&q=75"></div>
 
 额尔登特塔旺陶拉盖公司领导人近日赴中国内蒙古自治区阿拉善盟考察，就启动查干德勒乌拉—乌勒吉口岸煤炭运输试运行事宜进行商讨。双方商定，计划于2027年第一季度通过该口岸出口煤炭。
 
@@ -314,7 +324,7 @@
 
 *2026-12-22 07:25｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FmAuzF2u9oC4pLEqeY&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FTYfP6MJ9wGG5YfchB&q=75"></div>
 
 蒙通社乌兰巴托12月22日电， 据经济发展部消息，蒙古国第一副总理兼经济发展部长扎·恩赫巴雅尔在俄罗斯访问期间，于圣彼得堡市会见了俄罗斯天然气工业股份公司管理委员会主席阿列克谢·鲍里索维奇·米勒，双方就天然气领域合作及重大项目进展情况交换了意见。
 
@@ -332,7 +342,7 @@
 
 *2026-12-24 04:53｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FmAuzF2u9oC4pLEqeY&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FTYfP6MJ9wGG5YfchB&q=75"></div>
 
 蒙通社乌兰巴托12月24日电， 据政府新闻办消息，蒙古国总理、国家儿童委员会主席尼·乌其日勒今日向33名在才艺、学识、劳动贡献及公益事业等方面表现突出、发挥同龄人榜样作用的青少年及儿童颁发了“2026年度杰出青少年及儿童”荣誉证书，并向他们表示祝贺。
 
@@ -356,7 +366,7 @@
 
 *2026-12-21 08:25｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FmAuzF2u9oC4pLEqeY&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FTYfP6MJ9wGG5YfchB&q=75"></div>
 
 蒙通社乌兰巴托12月21日电， 蒙古国科学院国际研究所与俄罗斯联邦驻蒙古国大使馆合作，在蒙古国科学院下设立了俄罗斯研究中心。
 
@@ -386,7 +396,7 @@
 
 *2026-12-28 07:35｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FmAuzF2u9oC4pLEqeY&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FTYfP6MJ9wGG5YfchB&q=75"></div>
 
 蒙通社乌兰巴托12月28日电， 蒙古国“成吉思汗”国家博物馆与阿拉伯埃及共和国大埃及博物馆于本月17日启动合作，双方通过线上方式举行了首次会议。
 
@@ -402,7 +412,7 @@
 
 蒙通社乌兰巴托12月24日电，蒙古国文化使者、蒙古族口簧琴协会主席宾·纳仁德勒格尔荣获蒙古国旅游协会颁发的“金星奖”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FmAuzF2u9oC4pLEqeY&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FTYfP6MJ9wGG5YfchB&q=75"></div>
 
 蒙古国文化使者、蒙古族口簧琴协会主席宾·纳仁德勒格尔荣获蒙古国旅游协会颁发的“金星奖”。
 
@@ -418,7 +428,7 @@
 
 蒙通社乌兰巴托12月24日电，蒙古国政府于2026年12月23日的例行会议上决定，自2027年1月1日起，重新调整并上调国家队运动员、教练员及队医的工资。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FmAuzF2u9oC4pLEqeY&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FTYfP6MJ9wGG5YfchB&q=75"></div>
 
 蒙古国政府于2026年12月23日的例行会议上决定，自2027年1月1日起，重新调整并上调国家队运动员、教练员及队医的工资。
 
@@ -432,7 +442,7 @@
 
 *2026-12-22 03:21｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FmAuzF2u9oC4pLEqeY&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FTYfP6MJ9wGG5YfchB&q=75"></div>
 
 蒙通社乌兰巴托12月22日电， 2026汕头马拉松比赛于12月20日在中国广东省汕头市举行，来自全球各地近两万名参赛选手相聚汕头。蒙古国田径运动员、国际大师丹·甘图勒嘎参加本次比赛半程马拉松，以1小时09分02秒成绩夺冠。
 
@@ -444,7 +454,7 @@
 
 *2026-12-22 03:05｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FmAuzF2u9oC4pLEqeY&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FTYfP6MJ9wGG5YfchB&q=75"></div>
 
 蒙通社乌兰巴托12月22日电， 2026年，蒙古国国家队共有216名运动员，在51名教练员的指导下，参加冬季、夏季及残疾人体育项目等26个运动项目的训练和备战工作。全年，国家队运动员参加了包括世界锦标赛、亚洲锦标赛、亚运会、大满贯赛、大奖赛等在内的54项国际赛事，共获得165枚奖牌。
 
@@ -464,7 +474,7 @@
 
 *2026-12-26 06:49｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FmAuzF2u9oC4pLEqeY&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FTYfP6MJ9wGG5YfchB&q=75"></div>
 
 据蒙通社驻色楞格省记者报道， 蒙古国前任总统倡议实施的“十亿棵树”国家行动框架下，色楞格省今年进一步加大植树造林和森林恢复工作力度，在全省11个县的2120公顷土地上种植了超过530万株树苗。
 
@@ -546,7 +556,7 @@
 
 *2026-12-21 08:18｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FmAuzF2u9oC4pLEqeY&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FTYfP6MJ9wGG5YfchB&q=75"></div>
 
 蒙通社乌兰巴托12月21日电， 我叫米·巴特额尔等，现就读于蒙古国乌布苏省阿尔拜赫雷县“Merged”实验学校五年级。
 
@@ -568,7 +578,7 @@
 
 *2026-12-11 09:53｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FmAuzF2u9oC4pLEqeY&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FTYfP6MJ9wGG5YfchB&q=75"></div>
 
 我从事自然保护和旅游业工作已有20多年。在这段时间里，通过自身的工作经历，我深刻认识到自然保护工作的价值，以及将自然资源和生物多样性遗产传承给子孙后代的重要性。我所负责的主要工作是推动乌布苏湖盆地国家特别保护区的旅游业朝着生态友好、负责任的方向发展。为此，我一直致力于规划旅游线路、完善露营点布局、提高周边地区居民参与自然保护工作的积极性，以及通过旅游活动宣传和普及自然保护的重要意义。
 
@@ -840,7 +850,7 @@
 
 *2026-12-23 09:33｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FmAuzF2u9oC4pLEqeY&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FTYfP6MJ9wGG5YfchB&q=75"></div>
 
 蒙通社乌兰巴托12月23日电， “ToyArt Studio”创始人扎·娜木图雅在匈牙利首都布达佩斯开设了个人艺术画廊，并以蒙古画家巴·奥特贡图布登的部分代表作品举办了首场画展。
 
@@ -862,7 +872,7 @@
 
 *2026-12-14 10:01｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FmAuzF2u9oC4pLEqeY&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FTYfP6MJ9wGG5YfchB&q=75"></div>
 
 蒙通社乌兰巴托12月14日电， 蒙古国邮政股份有限公司正式发行了以“蒙古皮革艺术”为主题的1套8枚邮票。为纪念 “青铜鹿” 蒙古皮革艺术协会成立10周年而发行的邮票首发仪式于12月13日在“成吉思汗”国家博物馆举行。
 
@@ -880,7 +890,7 @@
 
 蒙通社乌兰巴托12月7日电，据蒙古国总统2026年1月24日签署的《关于发展和推广蒙古骆驼文化》的第11号命令，冬季骆驼文化遗产节暨第六届全国牧驼人大会将于2027年1月24日至25日在南戈壁省达兰扎德嘎德县举行。上述活动筹备工作组于12月2日在国家宫召开了会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FmAuzF2u9oC4pLEqeY&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FTYfP6MJ9wGG5YfchB&q=75"></div>
 
 蒙通社乌兰巴托12月7日电， 根据蒙古国总统2026年1月24日签署的《关于发展和推广蒙古骆驼文化》的第11号命令，冬季骆驼文化遗产节暨第六届全国牧驼人大会将于2027年1月24日至25日在南戈壁省达兰扎德嘎德县举行。上述活动筹备工作组于12月2日在国家宫召开了会议。
 
@@ -894,7 +904,7 @@
 
 *2026-12-05 06:21｜Munkhtuul Banzragch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FmAuzF2u9oC4pLEqeY&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FTYfP6MJ9wGG5YfchB&q=75"></div>
 
 蒙通社乌兰巴托12月5日电 ，为庆祝中国传统饮食文化列入联合国教科文组织人类非物质文化遗产代表作名录，12月5日，乌兰巴托中国文化中心与中国中央广播电视总台乌兰巴托记者站联合举办“中国味道”美食活动。
 
@@ -910,7 +920,7 @@
 
 *2026-12-03 09:58｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FmAuzF2u9oC4pLEqeY&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FTYfP6MJ9wGG5YfchB&q=75"></div>
 
 蒙通社乌兰巴托12月3日电， 蒙古国与阿塞拜疆、吉尔吉斯斯坦、哈萨克斯坦、伊朗、塔吉克斯坦、土耳其和乌兹别克斯坦等国家共同申报的“传统擀毡技艺”被列入联合国教科文组织《人类非物质文化遗产代表作名录》。
 

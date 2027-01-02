@@ -618,18 +618,6 @@
 
 
 ---
-### 元旦升旗暨健行活動登場　軍民齊聚福澳迎新年
-
-*2027-01-01*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20270101122234_38.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20270101122241_50.jpg&q=75"></div>
-
-標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-
----
 ### 連江縣116年度公告土地現值微升2.27% 南竿鄉介壽廣場東側商業區繼續蟬聯「馬祖地王」
 
 *2027-01-01*
@@ -647,6 +635,18 @@
 莒光鄉： 地王位於「大坪村商業區」，116年公告土地現值為 每平方公尺 4,500 元。
 
 連江縣地政局說明，民眾自116年1月4日(星期一)起，可親至連江縣地政局或該局官方網站查詢最新公告土地現值。另地政局亦將116年公告土地現值資料函寄本縣各鄉公所。
+
+標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
+
+
+---
+### 元旦升旗暨健行活動登場　軍民齊聚福澳迎新年
+
+*2027-01-01*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20270101122234_38.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20270101122241_50.jpg&q=75"></div>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 

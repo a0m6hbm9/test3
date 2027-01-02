@@ -160,7 +160,7 @@ The city swelters through its hottest day of summer so far after December wasted
 ---
 ### Live: Iran warns of 'crushing' response after US drops 'mother of all bombs'
 
-*2027-01-01 23:08｜Elissa Fitzgerald, Jeremy Cook, Rachel Jewell, Rex Siu, Patrick Martin, Brad Ryan, and Lucia Stein*
+*2027-01-01 23:08｜Elissa Fitzgerald, Jeremy Cook, Rachel Jewell, Rex Siu, Patrick Martin, Brad Ryan, Lucia Stein, Nelli Saarinen, Fergus Gregg, and Thomas Morgan*
 
 Iranian news sources say explosions have been heard in Iran's capital, Tehran, and in Mashhad.
 

@@ -42,7 +42,7 @@ Across Europe, the rules on who is granted asylum, who is sent back and who can 
 
 *2027-01-02 08:00*
 
-PM Narendra Modi called for restrain as a conflict in the Middle East could raise energy costs, threaten millions of migrant workers and hit key export industries in one of the world's largest economies. DW has more.
+PM Narendra Modi called for restrain as a conflict in the Middle East could raise energy costs, threaten millions of migrant workers and hit key export industries in one of the world's largest economies.
 
 標籤：News
 
