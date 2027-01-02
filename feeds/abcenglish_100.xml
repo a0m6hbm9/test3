@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2027-01-02T03:08:19+00:00</updated>
+  <updated>2027-01-02T03:40:27+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,22 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-02/space-orbital-satellite-data-centres-google-spacex/107400488</id>
+    <title>Data centre satellites are shaping up to be the next space race</title>
+    <updated>2027-01-02T03:40:27+00:00</updated>
+    <author>
+      <name>Maddie Nixon</name>
+    </author>
+    <content type="html"><![CDATA[<p>As tech companies face increasing pushback on building data centres on land, they are looking to space for the solution: orbital data centres.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-02/space-orbital-satellite-data-centres-google-spacex/107400488"/>
+    <summary>As tech companies face increasing pushback on building data centres on land, they are looking to space for the solution: orbital data centres.</summary>
+    <category term="AI"/>
+    <category term="Space"/>
+    <category term="Technology"/>
+    <published>2027-01-02T03:40:27+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-02/carlton-football-great-john-nicholls-dies-aged-87/107551368</id>
     <title>Breaking: John Nicholls, 'greatest Carlton footballer ever', dies aged 87</title>
@@ -21,7 +37,9 @@
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2027-01-02/carlton-football-great-john-nicholls-dies-aged-87/107551368"/>
     <summary>Legendary Carlton footballer John Nicholls, labelled by the club as its greatest ever player, has died aged 87.</summary>
+    <category term="AFL"/>
     <category term="Sport"/>
+    <category term="Australian Rules Football"/>
     <published>2027-01-02T03:08:19+00:00</published>
   </entry>
   <entry>
@@ -361,18 +379,5 @@
     <category term="Theatre"/>
     <category term="Photography"/>
     <published>2027-01-01T20:02:25+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-02/heat-goes-top-of-bbl-as-hobart-suffers-injury-blow/107550974</id>
-    <title>Heat goes top of BBL as Hobart suffers injury blow</title>
-    <updated>2027-01-01T19:51:52+00:00</updated>
-    <content type="html"><![CDATA[<p>Brisbane opener Hugh Weibgen makes his highest Big Bash League score in a big victory over winless Hobart on a night marred by injury to a T20 star.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-02/heat-goes-top-of-bbl-as-hobart-suffers-injury-blow/107550974"/>
-    <summary>Brisbane opener Hugh Weibgen makes his highest Big Bash League score in a big victory over winless Hobart on a night marred by injury to a T20 star.</summary>
-    <category term="Twenty20"/>
-    <category term="Sport"/>
-    <category term="Cricket"/>
-    <published>2027-01-01T19:51:52+00:00</published>
   </entry>
 </feed>

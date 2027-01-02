@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2027-01-02T01:47:25+00:00</updated>
+  <updated>2027-01-02T03:30:48+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -21,6 +21,26 @@
     <published>2027-01-01T23:42:46+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmkggry0lkxgo</id>
+    <title>Analysis: Trump reignites Iran war and readies for fight with Congress</title>
+    <updated>2027-01-02T03:28:53+00:00</updated>
+    <content type="html"><![CDATA[<p>The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmkggry0lkxgo"/>
+    <summary>The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.</summary>
+    <published>2027-01-02T03:28:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/ck9ddqxx042do</id>
+    <title>What we know about US and Israel's latest strikes on Iran</title>
+    <updated>2027-01-02T03:30:48+00:00</updated>
+    <content type="html"><![CDATA[<p>US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ck9ddqxx042do"/>
+    <summary>US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.</summary>
+    <published>2027-01-02T03:30:48+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/videos/cw8dd17gjn0jo</id>
     <title>'We're hearing sirens sound' - BBC reporter in Jerusalem</title>
     <updated>2027-01-02T00:42:46+00:00</updated>
@@ -33,12 +53,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo</id>
     <title>Storm Eric brings snow and ice for parts of the UK</title>
-    <updated>2027-01-02T00:36:58+00:00</updated>
+    <updated>2027-01-02T03:28:08+00:00</updated>
     <content type="html"><![CDATA[<p>New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo"/>
     <summary>New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption.</summary>
-    <published>2027-01-02T00:36:58+00:00</published>
+    <published>2027-01-02T03:28:08+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo</id>
@@ -91,16 +111,6 @@
     <published>2027-01-01T21:47:59+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cvzeeln1w4x8o</id>
-    <title>Teen dies after car carrying seven people crashes</title>
-    <updated>2027-01-01T12:26:53+00:00</updated>
-    <content type="html"><![CDATA[<p>Police make five arrests in connection with the crash in the early hours of New Year's Day.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cvzeeln1w4x8o"/>
-    <summary>Police make five arrests in connection with the crash in the early hours of New Year's Day.</summary>
-    <published>2027-01-01T12:26:53+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o</id>
     <title>Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say</title>
     <updated>2027-01-01T22:20:53+00:00</updated>
@@ -119,16 +129,6 @@
     <link href="https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o"/>
     <summary>Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.</summary>
     <published>2027-01-02T00:03:42+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/ck3008qlzrg3o</id>
-    <title>Truck explosion in New York City injures eight people</title>
-    <updated>2027-01-01T20:38:39+00:00</updated>
-    <content type="html"><![CDATA[<p>The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ck3008qlzrg3o"/>
-    <summary>The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.</summary>
-    <published>2027-01-01T20:38:39+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o</id>
@@ -201,6 +201,16 @@
     <published>2027-01-01T14:39:55+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo</id>
+    <title>Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup</title>
+    <updated>2027-01-02T02:33:52+00:00</updated>
+    <content type="html"><![CDATA[<p>The performance has stirred controversy because Myanmar's government has been largely shunned for years.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo"/>
+    <summary>The performance has stirred controversy because Myanmar's government has been largely shunned for years.</summary>
+    <published>2027-01-02T02:33:52+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cvwy0dr4rrwko</id>
     <title>Five-year-old boy dies in parents' arms after developing sepsis</title>
     <updated>2027-01-01T21:48:58+00:00</updated>
@@ -219,6 +229,16 @@
     <link href="https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o"/>
     <summary>His bandmates paid tribute, saying "there are no words to express the depth of our loss."</summary>
     <published>2027-01-01T13:48:33+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/ck3008qlzrg3o</id>
+    <title>Truck explosion in New York City injures eight people</title>
+    <updated>2027-01-01T20:38:39+00:00</updated>
+    <content type="html"><![CDATA[<p>The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ck3008qlzrg3o"/>
+    <summary>The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.</summary>
+    <published>2027-01-01T20:38:39+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqdjj9d17wnlo</id>

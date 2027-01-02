@@ -1,6 +1,6 @@
 ### 美國以色列大規模攻擊伊朗　哈梅內伊下落未明特朗普稱或已身亡
 
-*2027-01-02 03:13*
+*2027-01-02 03:13｜更新：2027-01-02 03:35*
 
 美國和以色列對伊朗發動新一輪大規模軍事攻擊，特朗普稱軍事行動遠未結束。伊朗已展開反擊，多個中東國家受到波及。
 
@@ -39,6 +39,8 @@
 美方稱，伊朗伊斯蘭革命衛隊利用該島嶼「威脅鄰近國家及途經霍爾木茲海峽的商船」。
 
 據廣泛報道，「炸彈之母」是美軍武器庫中威力最強的非核炸彈。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0px02l5.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， BBC記者在耶路撒冷報道時，區內傳出警報。（英文影片）</em></p>
 
 自接替父親出任伊朗最高領袖以來，穆傑塔巴·哈梅內伊（Mojtaba Khamenei）一直未有公開露面，引發外界對其健康狀況的猜測。
 
@@ -123,8 +125,6 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 他也提到台灣對世界經濟的貢獻，包括台灣半導體等電子零部件對世界人工智能（artificial intelligence, AI；人工智慧）發展的重要性，「我們要讓產業立足台灣、布局全球、行銷全世界」。
 
 賴清德還提到 台灣作家楊双子撰寫、金翎翻譯的《臺灣漫遊錄》 獲頒國際布克獎（International Booker Prize）等民間成就，並說：「我特別鼓勵台灣的年輕世代，要更勇敢地走向世界。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8687%2Flive%2Fe8f144a0-0538-11f2-8e14-a1e28a27d465.png.webp&q=75"></div><p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
 
 在涉及兩岸關係的部分，賴清德說，2027年將適逢英國向中國移交香港30週年，「香港的經驗告訴我們，和平不能只靠一紙協定，也不能只寄望強權的承諾。和平必須靠實力，也必須靠共同維護。」
 
@@ -304,8 +304,6 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 
 法院同時對恆大集團與恆大地產罰款合共158.2億元人民幣（23.52億美元；749.45億元新台幣）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8687%2Flive%2Fe8f144a0-0538-11f2-8e14-a1e28a27d465.png.webp&q=75"></div><p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
-
 彭博社（Bloomberg）分析稱，頒令恆大地產清盤的裁決說明，在歷經多年的債務違約、資產遭凍結以及子公司破產後，恆大債權人所能獲得的剩餘資產已寥寥無幾。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F062e%2Flive%2F67eb03d0-05a3-11f2-9a30-6bb29e47c979.jpg.webp&q=75"></div><p align="center"><em>2017年3月28日星期二，中國恆大集團董事長、億萬富豪許家印出席財報記者會</em></p>
@@ -359,8 +357,6 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 「這項立法在最近記憶中，任何重大法案在國會通過時擁有最強的跨黨派支持聯盟，」眾議院中國問題特選委員會共和黨主席、法案贊助人約翰·穆勒納爾（John Moolenaar）說。
 
 此外，共和黨的伯尼·莫雷諾（Bernie Moreno）與民主黨的埃莉莎·斯洛特金（Elissa Slotkin）是所謂《聯網汽車安全法》（Connected Vehicle Security Act）的作者之一，他們主張需要禁令保護美國汽車產業免受中國的「生存威脅」。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8687%2Flive%2Fe8f144a0-0538-11f2-8e14-a1e28a27d465.png.webp&q=75"></div><p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
 
 他們稱中國國家的大量補貼使其他經濟體處於風險，並指控中國汽車功能如同「輪子上的監控器」，收集美國人與敏感地點的數據。
 
@@ -594,8 +590,6 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 
 「我曾經擔心自己無法再說話或唱歌。但我獲得了第二次機會，對此我永遠心存感激。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8687%2Flive%2Fe8f144a0-0538-11f2-8e14-a1e28a27d465.png.webp&q=75"></div><p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
-
 「我以為一切到此為止，但我獲得了第二次機會。」
 
 她的故事被拍成一部新的紀錄片 《獨一無二的蘇珊·波伊爾》（There's Only One Susan Boyle） ，於蘇格蘭除夕夜（Hogmanay）在BBC電視一台蘇格蘭版本（BBC One Scotland）播出。
@@ -767,8 +761,6 @@ BBC 已就事件聯絡 Lululemon要求置評。
 *2027-01-01 05:14｜伊恩·揚斯（Ian Youngs）*
 
 一名演員起訴《俠盜獵車手6》（GTA 6）的製作方，稱該遊戲其中一個角色的形像與自己高度相似。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8687%2Flive%2Fe8f144a0-0538-11f2-8e14-a1e28a27d465.png.webp&q=75"></div><p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
 
 圖像加註文字， 喬治·安東尼·理查森（左）表示，布比·艾克擁有「與其本人高度對應」的身體特徵。
 

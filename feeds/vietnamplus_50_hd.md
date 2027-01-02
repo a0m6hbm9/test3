@@ -4,7 +4,7 @@
 
 越通社胡志明市——新年曙光初现，预示着2027年将为胡志明市带来诸多新变化、成就与欢乐。在2026年努力推动经济增长和发展实现突破，同时关心民众生活、落实社会保障计划之后，迈入新的一年，胡志明市将继续朝着可持续增长的目标迈进，把经济发展与文化、社会保障和环境保护相结合；保障国防安全；加强对外工作和国际融入。 可持续增长 2027年，胡志明市将继续坚定推进两大重点支柱：保持社会安全稳定；同时推动经济实现突破性、可持续发展，提升竞争力，并有效发挥新模式的作用。中央政治局委员、胡志明市委书记陈流光强调了该市新一年的工作任务，同时指出，各厅局、部门和单位必须从年初开始立即果断开展工作，更新思维和工作方式，以实现新的目标。 在2027年将实施多项新机制和政策、充分发挥体制优势的背景下，市委书记陈流光希望，整个行政管理体系以实现超过11%的增长率为目标开展工作（既定指标为10.4%）。为实现上述目标，各单位需要制定详细计划，明确分工，并具体确定各部门、机构和目标组的完成时间节点；同时利用数字化转型工具监控进度，以便准确评估实际成效并及时作出调整。 市委书记陈流光特别强调，胡志明市不会不惜一切代价追求增长：不依赖高风险信贷，不进行分散投资，不浪费资源，尤其不美化统计数据。最重要的是，增长必须以可持续发展为导向，让每个人、每个家庭的生活更加美好。 2026年，胡志明市对1338个积压项目、工程和地块进行了审查、分类，并确定了处理方向。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbakSMZDqrkuEww3UIgkcnLFWvZqyx5gPGnR4q8fcjA9bP9CYmO4oIaDYRQOvjrXLvU1Wz0X1wt5Zhbk2NT7eH6g-zTJ9iu3VPZ-AtsnPIfkiC4EEN4Wn_0nxGGTVIj4Lv-79zlbFwHsnExsdTCuvEXHTpuZopud-o_mQVrKAmTZFA/vnanet_potal-cong-truong-metro-ben-thanh-tham-luong-tap-nap-trong-dem-giao-thua-don-nam-moi-2027-9257864.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbakSMZDqrkuEww3UIgkcnLFWvZqyx5gPGnR4q8fcjA9bP9CYmO4oIaDYRQOvjrXLvU1Wz0X1wt5Zhbk2NT7eH6g-zTJ9iu3VPZ-AtsnPIfkiC4EEN4Wn_0nxGGTVIj4Lv-79zlbFwHsnExsdTCuvEXHTpuZopud-o_mQVrKAmTZFA%2Fvnanet_potal-cong-truong-metro-ben-thanh-tham-luong-tap-nap-trong-dem-giao-thua-don-nam-moi-2027-9257864.jpg.avif&q=75"></div>
 
 在迎接2027年新年的除夕夜，胡志明市地铁2号线项目工地依然有许多工人和工程师忙碌作业。图自越通社
 
@@ -52,7 +52,7 @@
 
 越通社岘港 ——凭借保存至今最为丰富、多元且独特的占族文化遗产体系，岘港市完全具备条件成为在全国乃至国际层面研究、汇聚知识、保护并传播占婆文明璀璨价值的中心。 保护工作稳步推进 美山圣地是建于公元4至13世纪、拥有70多座占婆寺塔建筑的遗迹群。自被联合国教科文组织（UNESCO）列入世界文化遗产名录27年来，美山在修缮饱经战火与岁月侵蚀的古建筑方面留下了显著印记。 在国际合作的支持下，美山G、A、K、H塔群已从断壁残垣中完成修缮工作。目前，E-F塔群正在印度政府的支持下进行修缮，预计于2029年竣工。 在美山从事占塔修缮逾20年的武文海先生是参与E-F塔群修缮的120名熟练工匠之一。当地工匠使用传统简易工具打磨、校准每一块砖块，并用加热后的具翼龙脑香与砖粉混合液进行粘接。武文海表示，这支工匠队伍此前在修缮G塔群时曾接受意大利专家的培训；通过合作，他们积累了丰富经验并完全能够满足技术要求。 美山世界文化遗产管理委员会主任阮公洁表示，国际合作不仅有助于保护寺塔遗迹群，还将修缮方法转让给了当地技术人员和工匠。借此，古代占族的建筑价值与建造技艺得以持续深入研究。 美山的遗产保护工作不仅关乎修复已成断壁残垣的古塔，更是一场向当代及子孙后代传承知识、技艺与责任的接力。因为只有当当地民众成为守护遗产的主体，这些历经千年沧桑的古建筑才能焕发出持久的生命力并熠熠生辉。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/WUFD10qs--JZx2dMFzVlmG5Sb0tCsQdWSU6RBrOUnS3sY1QaC7Uian5y0SAlTep5HNIOW_yVeJDU0YYhKk7NeDZ00mCdFOjQJngvx1JOvF9ulfzmEW59472hHPcjxWP_MsYK-IuMEaz3YdPUM-TPGod0wWKzzCxIBsNsSSBXL4w/vnanet_potal-da-nang-chiem-nguong-hai-bao-vat-quoc-gia-tai-di-san-van-hoa-the-gioi-my-son-9237913-1.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FWUFD10qs--JZx2dMFzVlmG5Sb0tCsQdWSU6RBrOUnS3sY1QaC7Uian5y0SAlTep5HNIOW_yVeJDU0YYhKk7NeDZ00mCdFOjQJngvx1JOvF9ulfzmEW59472hHPcjxWP_MsYK-IuMEaz3YdPUM-TPGod0wWKzzCxIBsNsSSBXL4w%2Fvnanet_potal-da-nang-chiem-nguong-hai-bao-vat-quoc-gia-tai-di-san-van-hoa-the-gioi-my-son-9237913-1.jpg.avif&q=75"></div>
 
 岘港市美山世界文化遗产区内的美山A10祭台国宝。图自越通社
 
@@ -68,41 +68,41 @@
 
 在越南54个民族中，占族是一个历史悠久、文化底蕴深厚、民族特色鲜明的民族。信奉伊斯兰教的占族居民主要聚居在安江省及越南南部部分地区，其文化生活既深受伊斯兰教信仰的影响，又具有浓郁的水乡特色。伊斯兰教占族的文化体现在风俗习惯、宗教活动等多个方面，尤其是传统服饰，其款式、色彩和面料丰富多样，既展现独特的审美情趣和端庄含蓄之美，也有助于传承世代相传的民族文化特色。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/gAbiY2qWBmuriD0ews_eYMTpT6XEZC_foKiPHfW8AdOLYGkjElX6ixdKuY-pcOOuxKFOZNGA7PqCS2LEQMN76D-c2v-HlZssKrTF5XobeSviRZsJl9zuxlsTC59eenIC/vnanet_net-dep-trang-phuc-truyen-thong-cua-nguoi-cham-islam-1-ava.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FgAbiY2qWBmuriD0ews_eYMTpT6XEZC_foKiPHfW8AdOLYGkjElX6ixdKuY-pcOOuxKFOZNGA7PqCS2LEQMN76D-c2v-HlZssKrTF5XobeSviRZsJl9zuxlsTC59eenIC%2Fvnanet_net-dep-trang-phuc-truyen-thong-cua-nguoi-cham-islam-1-ava.jpg.avif&q=75"></div>
 
 传统服饰是构成伊斯兰教占族独特文化特色的重要元素。图自越通社
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/gAbiY2qWBmuriD0ews_eYMTpT6XEZC_foKiPHfW8AdOLYGkjElX6ixdKuY-pcOOuxKFOZNGA7PqCS2LEQMN76D-c2v-HlZssKrTF5XobeSvJyGFkwByJgrq_QI06aEaX/vnanet_net-dep-trang-phuc-truyen-thong-cua-nguoi-cham-islam-2.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FgAbiY2qWBmuriD0ews_eYMTpT6XEZC_foKiPHfW8AdOLYGkjElX6ixdKuY-pcOOuxKFOZNGA7PqCS2LEQMN76D-c2v-HlZssKrTF5XobeSvJyGFkwByJgrq_QI06aEaX%2Fvnanet_net-dep-trang-phuc-truyen-thong-cua-nguoi-cham-islam-2.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/gAbiY2qWBmuriD0ews_eYMTpT6XEZC_foKiPHfW8AdOLYGkjElX6ixdKuY-pcOOuxKFOZNGA7PqCS2LEQMN76D-c2v-HlZssKrTF5XobeSvDB0HuAofuL2OisM9bO9qJ/vnanet_net-dep-trang-phuc-truyen-thong-cua-nguoi-cham-islam-3.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FgAbiY2qWBmuriD0ews_eYMTpT6XEZC_foKiPHfW8AdOLYGkjElX6ixdKuY-pcOOuxKFOZNGA7PqCS2LEQMN76D-c2v-HlZssKrTF5XobeSvDB0HuAofuL2OisM9bO9qJ%2Fvnanet_net-dep-trang-phuc-truyen-thong-cua-nguoi-cham-islam-3.jpg.avif&q=75"></div>
 
 传统纺织工艺为制作具有独特文化魅力的伊斯兰教占族服饰作出了重要贡献。图自越通社
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/gAbiY2qWBmuriD0ews_eYMTpT6XEZC_foKiPHfW8AdOLYGkjElX6ixdKuY-pcOOuxKFOZNGA7PqCS2LEQMN76D-c2v-HlZssKrTF5XobeSvQAUSXu8hTw-bhWgR7_785/vnanet_net-dep-trang-phuc-truyen-thong-cua-nguoi-cham-islam-4.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FgAbiY2qWBmuriD0ews_eYMTpT6XEZC_foKiPHfW8AdOLYGkjElX6ixdKuY-pcOOuxKFOZNGA7PqCS2LEQMN76D-c2v-HlZssKrTF5XobeSvQAUSXu8hTw-bhWgR7_785%2Fvnanet_net-dep-trang-phuc-truyen-thong-cua-nguoi-cham-islam-4.jpg.avif&q=75"></div>
 
 伊斯兰教占族宗教人士的服装通常采用长款、端庄保守的设计，符合宗教仪式的庄严氛围。图自越通社
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/gAbiY2qWBmuriD0ews_eYMTpT6XEZC_foKiPHfW8AdOLYGkjElX6ixdKuY-pcOOuxKFOZNGA7PqCS2LEQMN76D-c2v-HlZssKrTF5XobeSvMDDMWDYyYlNvyXSfo9-t3/vnanet_net-dep-trang-phuc-truyen-thong-cua-nguoi-cham-islam-5.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FgAbiY2qWBmuriD0ews_eYMTpT6XEZC_foKiPHfW8AdOLYGkjElX6ixdKuY-pcOOuxKFOZNGA7PqCS2LEQMN76D-c2v-HlZssKrTF5XobeSvMDDMWDYyYlNvyXSfo9-t3%2Fvnanet_net-dep-trang-phuc-truyen-thong-cua-nguoi-cham-islam-5.jpg.avif&q=75"></div>
 
 饰有精美刺绣图案和装饰花边的头巾，进一步衬托出伊斯兰教占族妇女的优雅风采。图自越通社
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/gAbiY2qWBmuriD0ews_eYMTpT6XEZC_foKiPHfW8AdOLYGkjElX6ixdKuY-pcOOuxKFOZNGA7PqCS2LEQMN76D-c2v-HlZssKrTF5XobeSt4mqE5C_jejeLwD4gg-pdj/vnanet_net-dep-trang-phuc-truyen-thong-cua-nguoi-cham-islam-6.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FgAbiY2qWBmuriD0ews_eYMTpT6XEZC_foKiPHfW8AdOLYGkjElX6ixdKuY-pcOOuxKFOZNGA7PqCS2LEQMN76D-c2v-HlZssKrTF5XobeSt4mqE5C_jejeLwD4gg-pdj%2Fvnanet_net-dep-trang-phuc-truyen-thong-cua-nguoi-cham-islam-6.jpg.avif&q=75"></div>
 
 在节庆和婚礼等重要场合，伊斯兰教占族妇女身着色彩鲜艳、引人注目的传统长裙服饰。图自越通社
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/gAbiY2qWBmuriD0ews_eYMTpT6XEZC_foKiPHfW8AdOLYGkjElX6ixdKuY-pcOOuxKFOZNGA7PqCS2LEQMN76D-c2v-HlZssKrTF5XobeSsas90QgUW0p0bMmek3CsBK/vnanet_net-dep-trang-phuc-truyen-thong-cua-nguoi-cham-islam-7.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FgAbiY2qWBmuriD0ews_eYMTpT6XEZC_foKiPHfW8AdOLYGkjElX6ixdKuY-pcOOuxKFOZNGA7PqCS2LEQMN76D-c2v-HlZssKrTF5XobeSsas90QgUW0p0bMmek3CsBK%2Fvnanet_net-dep-trang-phuc-truyen-thong-cua-nguoi-cham-islam-7.jpg.avif&q=75"></div>
 
 身着传统服饰的伊斯兰教占族少女。图自越通社
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/gAbiY2qWBmuriD0ews_eYMTpT6XEZC_foKiPHfW8AdOLYGkjElX6ixdKuY-pcOOuxKFOZNGA7PqCS2LEQMN76D-c2v-HlZssKrTF5XobeSs94TPwCyIP9fAV5xHi5KT2/vnanet_net-dep-trang-phuc-truyen-thong-cua-nguoi-cham-islam-8.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FgAbiY2qWBmuriD0ews_eYMTpT6XEZC_foKiPHfW8AdOLYGkjElX6ixdKuY-pcOOuxKFOZNGA7PqCS2LEQMN76D-c2v-HlZssKrTF5XobeSs94TPwCyIP9fAV5xHi5KT2%2Fvnanet_net-dep-trang-phuc-truyen-thong-cua-nguoi-cham-islam-8.jpg.avif&q=75"></div>
 
 在重要宗教节日和庆典活动中，伊斯兰教占族男子通常身穿衬衫、搭配纱笼，展现整洁庄重的仪表。图自越通社
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/gAbiY2qWBmuriD0ews_eYMTpT6XEZC_foKiPHfW8AdOLYGkjElX6ixdKuY-pcOOuxKFOZNGA7PqCS2LEQMN76D-c2v-HlZssKrTF5XobeSu95_aRciC4HZ52u8kyg24C/vnanet_net-dep-trang-phuc-truyen-thong-cua-nguoi-cham-islam-9.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FgAbiY2qWBmuriD0ews_eYMTpT6XEZC_foKiPHfW8AdOLYGkjElX6ixdKuY-pcOOuxKFOZNGA7PqCS2LEQMN76D-c2v-HlZssKrTF5XobeSu95_aRciC4HZ52u8kyg24C%2Fvnanet_net-dep-trang-phuc-truyen-thong-cua-nguoi-cham-islam-9.jpg.avif&q=75"></div>
 
 卡佩克帽（kapeak）是伊斯兰教占族男子传统服饰中常见的配饰，与当地居民的生活习俗和宗教信仰密切相关。图自越通社
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/gAbiY2qWBmuriD0ews_eYMTpT6XEZC_foKiPHfW8AdOLYGkjElX6ixdKuY-pcOOuxKFOZNGA7PqCS2LEQMN76D-c2v-HlZssKrTF5XobeSsHw5I0LK6UQt9dh1LTQYk3/vnanet_net-dep-trang-phuc-truyen-thong-cua-nguoi-cham-islam-10.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FgAbiY2qWBmuriD0ews_eYMTpT6XEZC_foKiPHfW8AdOLYGkjElX6ixdKuY-pcOOuxKFOZNGA7PqCS2LEQMN76D-c2v-HlZssKrTF5XobeSsHw5I0LK6UQt9dh1LTQYk3%2Fvnanet_net-dep-trang-phuc-truyen-thong-cua-nguoi-cham-islam-10.jpg.avif&q=75"></div>
 
 標籤：伊斯兰教、占族、传统服饰、独特魅力
 
@@ -124,7 +124,7 @@
 
 华人社区的中元建醮迎翁关圣帝君出游节扩大了规模，超过1700名演员参加化装游行，是上届的两倍。与此同时，今年9月的中秋节被提升至省级规模，来自19个地方的27个大型灯笼和2160多个小灯笼参加多线路巡游。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D2z7JsVqRKpY9-H5ULiXXjKSe3hi5j8JsjioXwftOk6WNyAgiJJTqec8PK_LAOkiYx3b6NImWhChQygVlzW2tAssHfIdR6DY77C94IiEhiCN5EP8XzOG3gcQeWZULH7GIr4WPgsyNXNP3A7FrbEOVu8E/vnanet_potal-doc-dao-le-hoi-kate-cua-dong-bao-cham-theo-dao-balamon-tinh-lam-dong-9078380.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D2z7JsVqRKpY9-H5ULiXXjKSe3hi5j8JsjioXwftOk6WNyAgiJJTqec8PK_LAOkiYx3b6NImWhChQygVlzW2tAssHfIdR6DY77C94IiEhiCN5EP8XzOG3gcQeWZULH7GIr4WPgsyNXNP3A7FrbEOVu8E%2Fvnanet_potal-doc-dao-le-hoi-kate-cua-dong-bao-cham-theo-dao-balamon-tinh-lam-dong-9078380.jpg.avif&q=75"></div>
 
 占族卡特节的活动现场。图自越通社
 
@@ -160,7 +160,7 @@
 
 2027越南APEC年的三大优先事项：提高经济生产率；促进区域贸易与投资；增强经济韧性与活力，提高民众生活质量。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/qJNpX8zmUfo1R6S6HYqiMwXuFx0px5kSajYQKRp4-lawBXOKBNQOqaNd_hZTQBKV/de-an.png.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FqJNpX8zmUfo1R6S6HYqiMwXuFx0px5kSajYQKRp4-lawBXOKBNQOqaNd_hZTQBKV%2Fde-an.png.avif&q=75"></div>
 
 《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
 
@@ -174,7 +174,7 @@
 
 *2027-01-02 10:00*
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/_9VRlPj7hO4/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_9VRlPj7hO4%2Fhqdefault.jpg&q=75"></div>
 
 越南拥有稳定的发展基础和大量尚未充分开发的潜力，正成为澳门企业拓展旅游、会议展览（MICE）及演艺产业合作的前景广阔之地。双方在互联互通方面的共同需求，以及各自独特的优势，正为这一合作关系注入强劲动力。
 
@@ -198,7 +198,7 @@
 
 2026年，世界发生深刻变化，越南在联合国留下了鲜明印记。值此新的一年到来之际，越南常驻联合国代表团团长杜雄越大使接受了越通社记者采访，就越南2026年的贡献成果以及2027年的工作方向分享了看法。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/5b1fJ1orzMo/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F5b1fJ1orzMo%2Fhqdefault.jpg&q=75"></div>
 
 杜雄越大使指出，2026年从年初到年末，我们目睹了单边主义、强权政治和使用武力的行为日益增多，违反《联合国宪章》和国际法的现象不断出现。
 
@@ -226,7 +226,7 @@
 
 越通社顺化——1月1日，2027年顺化文化节组委会在顺化皇城午门区域举行2027年顺化文化节发布活动，并再现阮朝颁朔礼。这是2027年顺化文化节系列活动的开篇活动，同时也向公众和游客展示阮朝一项独具特色的宫廷礼仪。 2027年顺化文化节以“文化遗产与融入、发展”为主题，贯穿全年举办，从2027年顺化文化节发布活动及颁朔礼再现活动，一直延续至2027年12月31日举行的“倒计时迎接2028年新年”文艺活动。 顺化古都遗迹保护中心主任黄越忠表示，2027年顺化文化节将继续按照四季节庆模式举办，通过打造具有品牌特色的文化活动和项目，在全年形成丰富多样的文化、艺术和遗产体验系列。 春季节庆——“古都之春”（1月至3月），重点介绍具有代表性的宫廷节庆、传统节庆和民间节庆。夏季节庆——“皇城焕彩”（4月至6月），重点活动包括“梦幻皇宫”活动（4月28日至5月1日）、2027年越南传统工艺精华节、顺化国际文化节周（6月6日至10日）以及顺化国际灯光节（6月11日至13日）。秋季节庆——“顺化入秋”（7月至9月），将带来文化、艺术、体育活动以及遗产体验项目。冬季节庆——“顺化之冬”（10月至12月），重点开展节庆活动以及文化和艺术体验活动。 阮朝颁朔礼再现活动原本于农历年末举行，在君主时代的政治、文化和社会生活中具有重要意义。每年，钦天监完成历书编纂后，朝廷便在礼部和钦天监官员的主持下举行颁朔礼。历书被送入皇宫供皇室使用，同时颁发给京城官员和各地方，并向民众分发。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbakSMZDqrkuEww3UIgkcnLFWmE54jr2suwfZGcWCxzGmzlWQH2V61BR1byFYyhk7q6U7lfRa-XPq1MMWKRaKDXk3HS_GAR1d3KRTvhfEflDTp2Yozd7c87mtE4hOl4nx2ouomAqUjRD2AbulUPbMtFiA/vnanet_potal-cong-bo-festival-hue-2027-va-tai-hien-le-ban-lich-nam-moi-thoi-nguyen-9258110.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbakSMZDqrkuEww3UIgkcnLFWmE54jr2suwfZGcWCxzGmzlWQH2V61BR1byFYyhk7q6U7lfRa-XPq1MMWKRaKDXk3HS_GAR1d3KRTvhfEflDTp2Yozd7c87mtE4hOl4nx2ouomAqUjRD2AbulUPbMtFiA%2Fvnanet_potal-cong-bo-festival-hue-2027-va-tai-hien-le-ban-lich-nam-moi-thoi-nguyen-9258110.jpg.avif&q=75"></div>
 
 再现阮朝颁朔礼的场景。图自越通社
 
@@ -240,7 +240,7 @@
 
 *2027-01-01 19:32｜更新：2027-01-01 19:45*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQtyjWiIZkZA1uKvIuDTR9btaoRBsIJ5TZjMHXDp59tRXxbftzDSXK2_pxR1wuAF6KbXcrblYuN4EyerfkeiIS6hSxXtmSQHHMjwZoF8duLaXzoXBcGclguDNzam-04wfvJw/vnanet_potal-apec-2027-khoi-nguon-suc-manh-kieu-bao-9258256.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQtyjWiIZkZA1uKvIuDTR9btaoRBsIJ5TZjMHXDp59tRXxbftzDSXK2_pxR1wuAF6KbXcrblYuN4EyerfkeiIS6hSxXtmSQHHMjwZoF8duLaXzoXBcGclguDNzam-04wfvJw%2Fvnanet_potal-apec-2027-khoi-nguon-suc-manh-kieu-bao-9258256.jpg.webp&q=75"></div>
 
 越通社首尔——越南主办2027 APEC“越南年”，不仅为提升国家地位、促进经济合作和宣传国家形象带来机遇，也为海外越南人社群发挥知识、经验和国际关系网络等优势创造了更广阔的空间，使其能够为祖国发展作出切实贡献。 在接受越通社驻首尔记者采访时，韩国越南人总会（AVCK）主席、韩国越南企业协会（BAViK）主席陶俊雄表示，他期待2027 APEC“越南年”成为推动越南与各成员经济体加强联系的动力，同时创造机遇，将海外越南人的资源转化为经济、科技和人力资源发展等领域的具体合作活动。 陶俊雄认为，为有效把握2027 APEC“越南年”带来的机遇，宣传越南的发展潜力和投资环境，提升国家地位，越南可以重点推进三个方向。首先是将国家品牌定位与创新发展相结合。 其次是将多边外交与地方经济促进活动相结合。在多个省市举办系列APEC活动，将为各地方直接向国际企业界介绍投资环境、基础设施、旅游潜力和特色产品创造机会。 谈及海外越南人社群对2027 APEC “越南年”成功举办所发挥的作用，陶俊雄认为，生活和工作在APEC成员经济体的越南知识分子、科技专家和企业家队伍，正是“民间大使”，同时也是能够直接参与东道国各项活动的战略资源。 在经济领域，海外越南企业家协会可以与国内有关机构密切配合，联系并邀请所在国大型集团、行业协会和投资基金参加APEC工商领导人峰会（APEC CEO Summit）以及相关配套贸易和投资促进活动。 另一个重要的贡献领域是知识支持和专业咨询。在科研院所、高校和科技集团工作的海外越南专家、科学家可以参与建言献策，分享国际经验，为越南在数字化转型、高素质人力资源发展和可持续供应链建设等方面的倡议作出贡献。 除经济和知识资源外，陶俊雄特别强调，海外越南人社群在2027 APEC “越南年”筹备阶段就发挥传播信息、宣传国家形象的重要作用。 陶俊雄表示，韩国越南人社群希望继续发挥桥梁作用，不仅致力于保护文化特色、心系祖国，还积极为国家发展以及越韩全面战略伙伴关系作出直接贡献。 2027 APEC “越南年”为海外越南人社团、企业家、知识分子和专家发挥自身优势提供了机遇，有助于加强两国机构、组织和企业之间的联系，推动多边外交活动带来的机遇转化为双边合作的实际成果。（完）
 
@@ -254,7 +254,7 @@
 
 1月1日上午，丰芽－格邦国家公园管理委员会举行仪式，迎接2027年首批前来参观这一世界自然遗产的游客。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/s-u8j1ecu_g/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fs-u8j1ecu_g%2Fhqdefault.jpg&q=75"></div>
 
 游客们获赠鲜花和新年红包，并在友好热情的氛围中受到欢迎，随后开启洞穴探秘之旅。
 
@@ -334,7 +334,7 @@
 
 政府党委副书记、35号指导委员会常务副主任赖春林在会上发表讲话时要求，政府直属机关党委35号指导委员会、指导委员会常设机构以及直接参与捍卫党的思想基础工作的参谋与执行干部队伍要就新形势下任务要求的认识达成一致，更加主动地掌握、识别和研判形势。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/sdbOU5XlTcfm_3vSOhU2tKGL6htotdVRhVPMl6ZrQRlneO1rDXCUSZzuVZpK09JiiDhKsHp980GXQwRKBdvEcTzO3t0Ij1JBRpG31jMqg4cREzi_MwVg0mb04RNHM_7AULiz2xdXR2en_DPjgVRacztgPYmY7PbdcFGDryvlRGDK7MnBmv3Nr31vDLMkZA43/vnanet_potal-ban-chi-dao-35-dang-uy-chinh-phu-nang-cao-nang-luc-nhan-dien-xu-ly-thong-tin-xau-doc-9210385.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FsdbOU5XlTcfm_3vSOhU2tKGL6htotdVRhVPMl6ZrQRlneO1rDXCUSZzuVZpK09JiiDhKsHp980GXQwRKBdvEcTzO3t0Ij1JBRpG31jMqg4cREzi_MwVg0mb04RNHM_7AULiz2xdXR2en_DPjgVRacztgPYmY7PbdcFGDryvlRGDK7MnBmv3Nr31vDLMkZA43%2Fvnanet_potal-ban-chi-dao-35-dang-uy-chinh-phu-nang-cao-nang-luc-nhan-dien-xu-ly-thong-tin-xau-doc-9210385.jpg.avif&q=75"></div>
 
 政府党委副书记、35号指导委员会常务副主任赖春林在会上发表讲话。图自越通社
 
@@ -402,7 +402,7 @@
 
 越通社广义——在世界各地喜迎2027新年的氛围中，广义省昆普隆乡（Kon Plông）乡的莫南人（Mơ Nâm，色当族的一个支系）以悠扬的铜锣声、欢快的爽舞（Xoang）以及动听的莫南民歌等富有民族文化特色的方式迎接新年。 早在12月31日晚，昆普隆乡的莫南族同胞纷纷汇聚于东长山美食文化空间。在松林掩映下，伴着微凉的夜风，乡亲们共同欣赏了由昆普隆乡人民委员会举办的“迎接2027新年”艺术表演节目。 铜锣声响彻山林，宛如大山的问候，盛情邀约四方宾朋相聚于此，共享迎接新年喜悦。 昆普隆乡居民阿稳说，“当地居民都十分兴奋，还专门献上了一场铜锣表演。大家盼望2027年平安幸福，家家户户丰衣足食，山地庄稼喜获丰收。”
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/sdbOU5XlTcfm_3vSOhU2tESMZDqrkuEww3UIgkcnLFXtRKosmKs9dQleXho6P-4M8qBJ-GNzLymdWjZ9_AlDSomYRPYhYVptVa0C3SppKWfPVaC8FOf0uYhar06A46nhn1wT1HORt0-UfhmcuNu6qQ/vnanet_potal-nguoi-mo-nam-o-quang-ngai-don-chao-nam-moi-2027-9257513-1.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FsdbOU5XlTcfm_3vSOhU2tESMZDqrkuEww3UIgkcnLFXtRKosmKs9dQleXho6P-4M8qBJ-GNzLymdWjZ9_AlDSomYRPYhYVptVa0C3SppKWfPVaC8FOf0uYhar06A46nhn1wT1HORt0-UfhmcuNu6qQ%2Fvnanet_potal-nguoi-mo-nam-o-quang-ngai-don-chao-nam-moi-2027-9257513-1.jpg.avif&q=75"></div>
 
 莫南人以悠扬的铜锣声、欢快的爽舞以及动听的莫南民歌等富有民族文化特色的方式迎接新年。图自越通社
 
@@ -416,7 +416,7 @@
 
 *2027-01-01 17:21｜更新：2027-01-01 18:16*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQtz48t15MSUYzhlXOO4lTR7GoRBsIJ5TZjMHXDp59tRXxXysodtkAFlAI290NIZNXpCouDwAbVTy73sbi6DeUAEDQD8RgcbF_mqWItgYotvsm01WRhYXl_KPpUxoas3uoiu3yRpB1AbVt7dbKtEnBrL2KYvTFlcVlpxMi1JtvNebS/vnanet_potal-ky-niem-68-nam-cach-mang-cuba-thanh-cong-tham-tinh-doan-ket-viet-nam-cuba-9258465.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQtz48t15MSUYzhlXOO4lTR7GoRBsIJ5TZjMHXDp59tRXxXysodtkAFlAI290NIZNXpCouDwAbVTy73sbi6DeUAEDQD8RgcbF_mqWItgYotvsm01WRhYXl_KPpUxoas3uoiu3yRpB1AbVt7dbKtEnBrL2KYvTFlcVlpxMi1JtvNebS%2Fvnanet_potal-ky-niem-68-nam-cach-mang-cuba-thanh-cong-tham-tinh-doan-ket-viet-nam-cuba-9258465.jpg.webp&q=75"></div>
 
 越通社河内——1月1日上午，古巴驻越南大使馆在河内市南门坊骚坛花园举行古巴革命胜利68周年（1959年1月1日—2027年1月1日）纪念活动。 古巴驻越南大使罗赫略·波兰科·富恩特斯（Rogelio Polanco Fuentes）、巴勒斯坦驻越大使沙迪·阿布·扎尔卡（Shadi Abu Zarqa）以及越南友好组织联合会、越古友好协会、各社会团体代表、越南友好人士和旅越古巴人出席活动。 在古巴民族英雄何塞·马蒂雕像前，罗赫略·波兰科·富恩特斯回顾了古巴68年来建设和捍卫革命成果的历程，强调了一代又一代古巴人民为捍卫独立自由所作出的不懈努力与巨大牺牲，重申古巴人民的民族自决权，并强调不断改善人民生活。 罗赫略·波兰科·富恩特斯向越南党、国家、各机关团体及人民坚定支持古巴独立、主权和领土完整表达诚挚感谢，并对越南人民在困难时期给予古巴人民的团结支持和无私帮助深表感动与感谢。 回顾两国关系史上的重要里程碑时，罗赫略·波兰科·富恩特斯表示，1967年1月2日，古巴领袖菲德尔·卡斯特罗在革命广场举行的古巴革命胜利8周年纪念典礼上曾明确指出，越南人民的斗争也是为了全球人类和古巴人民的斗争，并提议将1967年命名为“英勇的越南年”。 罗赫略·波兰科·富恩特斯强调，菲德尔·卡斯特罗的光辉榜样与宝贵遗产将继续照亮古巴人民保卫祖国的征程；同时他重温了胡志明主席于1946年12月19日发表的《全国抗战号召书》中所彰显的越南民族坚韧不屈的意志。 越古友好协会常务副主席阮曰草在活动上发言时强调，古巴革命具有历史意义，开辟了一条追求民主、社会公平、重视人的价值并弘扬国际团结精神的发展道路，有力鼓舞了拉丁美洲、亚洲和非洲各国人民为争取民族独立和发展而斗争。 阮曰草向古巴人民致以诚挚祝贺，并重申越古两国人民在争取和平、民族独立和社会主义事业中结下的特殊团结与传统友谊。（完）
 
@@ -446,13 +446,13 @@
 
 越通社新闻下午茶为您梳理今日主要资讯，每天一分钟，知晓天下事！
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/xX4FBcBlAcyvhgPS0_UDaWHTwMvm8nhGd1DY6xYpglZu2xiSyHO-dp9zbvs4sHg3EfLilWepqhBdqBYdgUVbBw/tong-bi-thu-chu-tich-nuoc-to-lam-1.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDaWHTwMvm8nhGd1DY6xYpglZu2xiSyHO-dp9zbvs4sHg3EfLilWepqhBdqBYdgUVbBw%2Ftong-bi-thu-chu-tich-nuoc-to-lam-1.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林。
 
 越通社河内——·越共中央总书记、国家主席苏林关于越南主办2027年APEC领导人会议的寄语。 更多 ·值此2027年新年来临之际，越共中央总书记、国家主席苏林发表主题为 《2027年加速发展之年的越南内生动力》的署名文章。 更多 ·12月31日，越共中央宣教部在河内举行全国2026年宣教工作总结暨2027年工作任务部署会议。越共中央总书记、国家主席苏林出席并发表重要讲话。 更多 ·1月1日上午，越共中央政治局委员、国会主席陈青敏在芹苴市盛春乡与芹苴市、盛春乡领导和寻于高中历届管理人员、教师和校友代表一同出席寻于高中校友联络处成立29周年（1998年1月1日—2027年1月1日）传统见面会。 更多 ·2026年，世界发生深刻变化，越南在联合国留下了鲜明印记。值此新的一年到来之际，越南常驻联合国代表团团长杜雄越大使接受了越通社记者采访，就越南2026年的贡献成果以及2027年的工作方向分享了看法。 更多
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbakSMZDqrkuEww3UIgkcnLFXjEda7fdtw2CVTY6dw8ODHMPS4GxEzM2ZY1_HqmgoEr6ut6oKkJit09laoxPqMfcdYlNAcmKfjslp8Zr_5Kubde2LsYA1V4XL05av0q9lcI6JxkSgqbuy0-gA1jnbKQtE/vnanet_potal-tau-tuan-tra-cua-luc-luong-bao-ve-bo-bien-an-do-tham-thanh-pho-ho-chi-minh-9258450.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbakSMZDqrkuEww3UIgkcnLFXjEda7fdtw2CVTY6dw8ODHMPS4GxEzM2ZY1_HqmgoEr6ut6oKkJit09laoxPqMfcdYlNAcmKfjslp8Zr_5Kubde2LsYA1V4XL05av0q9lcI6JxkSgqbuy0-gA1jnbKQtE%2Fvnanet_potal-tau-tuan-tra-cua-luc-luong-bao-ve-bo-bien-an-do-tham-thanh-pho-ho-chi-minh-9258450.jpg.avif&q=75"></div>
 
 印度海岸警卫队ICGS SAKSHAM号舰及115名军官和船员抵达龙屋—庆会国际港，开始为期3天的访问。图自越通社
 
@@ -460,7 +460,7 @@
 
 ·1月1日，在越南民族文化旅游村（河内市兑方乡）举行的“山区集市——迎接2027新年”活动，在新年伊始为游客呈现了特色文化、美食与艺术空间。 更多
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/sdbOU5XlTcfm_3vSOhU2tESMZDqrkuEww3UIgkcnLFU4i6dgrO66z-bsRHj5lvaKu0FtWjdVpbiwLLRkuPtMF38bG3JOgZvJi_DqGRN4H5EZNKjXrQN5DoQTUs9D29hP/vnanet_potal-son-la-cao-nguyen-moc-chau-mua-xuan-ve-8588108.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FsdbOU5XlTcfm_3vSOhU2tESMZDqrkuEww3UIgkcnLFU4i6dgrO66z-bsRHj5lvaKu0FtWjdVpbiwLLRkuPtMF38bG3JOgZvJi_DqGRN4H5EZNKjXrQN5DoQTUs9D29hP%2Fvnanet_potal-son-la-cao-nguyen-moc-chau-mua-xuan-ve-8588108.jpg.avif&q=75"></div>
 
 游客们在山罗省木州高原欣赏洁白无瑕的李子花。图自越通社
 
@@ -474,7 +474,7 @@
 
 *2027-01-01 16:54｜更新：2027-01-01 17:26*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQtyjWiIZkZA1uKvIuDTR9btaoRBsIJ5TZjMHXDp59tRXx9ts0HftPX2-PuS4BRwWNs7vrfFE4ggQZXtLScN7-4Ryyt-ey-cnYZaJpQofPikGw7bP9OuKQYQrQl7FjX5HMYpNp-D9IuKiWfszY13jwz_O5Xugb6y5Nv_zg2YHJI_jt/vnanet_potal-tau-tuan-tra-cua-luc-luong-bao-ve-bo-bien-an-do-tham-thanh-pho-ho-chi-minh-9258450.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQtyjWiIZkZA1uKvIuDTR9btaoRBsIJ5TZjMHXDp59tRXx9ts0HftPX2-PuS4BRwWNs7vrfFE4ggQZXtLScN7-4Ryyt-ey-cnYZaJpQofPikGw7bP9OuKQYQrQl7FjX5HMYpNp-D9IuKiWfszY13jwz_O5Xugb6y5Nv_zg2YHJI_jt%2Fvnanet_potal-tau-tuan-tra-cua-luc-luong-bao-ve-bo-bien-an-do-tham-thanh-pho-ho-chi-minh-9258450.jpg.webp&q=75"></div>
 
 越通社胡志明市——1月1日，由莫宾·汗（Mobeen Khan）少将率领的印度海岸警卫队ICGS SAKSHAM号舰及115名军官和船员抵达龙屋—庆会国际港，开始为期3天的访问，期间将与越南海警力量在胡志明市开展友好交流活动，庆祝越南与印度建交55周年。
 
@@ -540,7 +540,7 @@
 
 *2026-12-28 17:46｜更新：2026-12-28 18:09*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8i4IJ2gvDkINmacIzHEeBn8YTQaSKXAsr4jk_T7mmcnNej35BAjKCoyYGZx-tR4A0F0Mf1o1KueMGrgi_0pZu_wdbpxdIQiHQqrwRiG-qB55FR6fi1VCqCB3cM1uJOi2rchrhhdhpG2TZhvtNGXvm4_HkSY-1STRIePMSHZLsXVjw/vnanet_potal-tp-ho-chi-minh-dat-muc-tieu-suat-dau-tu-binh-quan-den-10-trieu-usdha-vao-khu-cong-nghiep-nam-2027-9250280.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8i4IJ2gvDkINmacIzHEeBn8YTQaSKXAsr4jk_T7mmcnNej35BAjKCoyYGZx-tR4A0F0Mf1o1KueMGrgi_0pZu_wdbpxdIQiHQqrwRiG-qB55FR6fi1VCqCB3cM1uJOi2rchrhhdhpG2TZhvtNGXvm4_HkSY-1STRIePMSHZLsXVjw%2Fvnanet_potal-tp-ho-chi-minh-dat-muc-tieu-suat-dau-tu-binh-quan-den-10-trieu-usdha-vao-khu-cong-nghiep-nam-2027-9250280.jpg.webp&q=75"></div>
 
 越通社胡志明市——12月28日，胡志明市各出口加工区与工业园区管理委员会（HEPZA）表示，该市设定了2027年各出口加工区和工业园区吸引投资约45亿美元、平均投资强度达每公顷800万至1000万美元的目标。胡志明市将优先吸引高科技项目，推动工业产业向绿色、智能和可持续方向重组升级。 胡志明市各出口加工区与工业园区管理委员会主任裴明智表示，2027年，该市将集中审定、批准21个工业园区，总面积约1.8万公顷；向市人民委员会提交结合重要产业重组的各出口加工区与工业园区转型方案。该市力争至少将一个工业园区转型为生态工业园区。 优先招商引资领域涵盖电子—半导体、人工智能、机器学习、大数据、区块链、生物技术、新材料、环保产业、数字基础设施、清洁能源、机械制造及配套产业。对于新设立的工业园区，预计将预留平均每个园区20公顷或占总面积5%的用地，用于吸引高科技项目、中小企业及创新型企业入驻，并大力发展高层厂房。 胡志明市正加快推进土地储备、征地拆迁补偿及分区规划编制工作。HEPZA将推进已获批投资主张但尚未投入运营的多个工业园区项目，包括机械专业工业园区、盖长（Cây Trường）、隆山油气和万商工业园区；同时开展与设立挂钩盖梅下港区自由贸易区相关的各项工作。 在环境保护方面，HEPZA提出，全部出口加工区和工业园区都要建成达标的集中式污水处理系统。该机构将大力推进行政审批制度改革、流程数字化及数据互联互通；加强政企对话、排忧解难，并推动本土企业融入外商投资企业的供应链体系。 通过系列配套措施，胡志明市不断努力提升招商引资质量、高效利用工业用地，着力构建现代工业生态系统，全面契合绿色、可持续增长的发展要求。（完）
 
@@ -554,7 +554,7 @@
 
 越通社河内——12月21日上午，高科技研发中心与人工智能数据中心综合体（G-Campus）在河内市和乐高新技术园区正式动工。该项目总投资额近7.6万亿越盾，被确定为技术研发及商业化生态系统中的关键一环。 河内市人民委员会副主席张越勇在仪式上发表讲话强调，面对人工智能的迅猛发展，越南全国特别是河内市需要主动投资于三大战略资源：数据、人才和算力基础设施。 张越勇表示，河内市承诺为投资者创造有利条件，确保项目按期推进，同时期待工程能够务实落地，而非止步于开工仪式。根据仪式上公布的计划，两栋建筑的施工期约为12个月，整个项目预计在约2年内竣工并投入运营。 G-Campus占地面积近4公顷，总建筑面积约6.8万平方米，由两座研发楼和两座服务于人工智能及高性能计算的数据中心组成。项目瞄准Tier 3国际标准，设计信息技术电力容量为20兆瓦（MW），并可扩展至30兆瓦。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D25sVW35-8Uamg0JHIMqKIHShcFwZyWC4M3Nqb7TjB-8n/dsc.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D25sVW35-8Uamg0JHIMqKIHShcFwZyWC4M3Nqb7TjB-8n%2Fdsc.jpg.avif&q=75"></div>
 
 河内市人民委员会副主席张越勇在仪式上发表讲话。图自Vietnam+
 
@@ -662,7 +662,7 @@
 
 *2026-12-31 15:08｜更新：2026-12-31 15:11*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIY46j_PbrU7L4b-qzLFoIDE/hi.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIY46j_PbrU7L4b-qzLFoIDE%2Fhi.jpg.webp&q=75"></div>
 
 越通社河内——2026年胡志明市吸收侨汇预计达99.9亿美元，较2025年的历史纪录小幅下降3.4%。值得注意的是，侨资在下半年明显复苏，主要增长动力来自亚洲地区。 据越南国家银行第二区域分行估算数据，2026年通过各信贷机构和经济组织汇入胡志明市的侨汇总额约达99.9亿美元，相当于2025年的96.6%。
 
@@ -744,7 +744,7 @@
 
 越通社广治——12月31日，广治省风芽-格邦国家公园管理委员会领导代表表示，美国《福布斯》（Forbes）杂志日前刊登了由旅游公司PlanetaEXO评选的“2027年全球十大探险旅游目的地”榜单。在这份榜单中，风芽-格邦国家公园位列第10名，也是越南唯一入选的代表。 该榜单基于对约5.85万篇评论、文章、视频及访谈的研究编制而成，涵盖20多种语言，并有来自61个国家的661名旅游内容创作者、旅行社及记者参与提供信息支持。 在介绍风芽-格邦国家公园时，《福布斯》杂志特别强调了韩松洞（Sơn Đoòng）的独特魅力，包括其地下暗河系统、巨大的钟乳石柱以及洞内自然形成的原始森林。在地质、地貌、自然景观及独特生态系统方面的非凡价值，使其对热衷于探索、体验和探险旅游的游客产生了强大吸引力。 韩松洞探险行程要求游客穿越丛林、涉过溪流，并在洞穴内部进行探索和露营。每年仅限约1000名游客参与这一行程。据《福布斯》杂志发布的信息，韩松洞探险游的价格为每人3000美元，且2027年和2028年两年间的名额均已订满。 除韩松洞外，《福布斯》杂志还介绍了风芽-格邦国家公园内其他独特洞穴系统的探索行程，如巴洞（Hang Ba）、奥维尔洞（Hang Over）和皮格米洞（Hang Pygmy）。游客体验风芽-格邦探险旅游产品的最佳推荐时间为每年的2月至8月。 位居榜单首位的是卢旺达和乌干达的森林地区。随后的名次依次归属巴西、阿曼、印度尼西亚、美国、新西兰、约旦和厄瓜多尔的旅游目的地。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D21FrG8Q8TkFPHTnQKS6rEIiiIJyOV1rV4ZzTsABpusB9QeJ2AXtlXJmG29AFarFa8A/vnanet_heaven-cave.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D21FrG8Q8TkFPHTnQKS6rEIiiIJyOV1rV4ZzTsABpusB9QeJ2AXtlXJmG29AFarFa8A%2Fvnanet_heaven-cave.jpg.avif&q=75"></div>
 
 风芽-格邦的天堂洞。图自越通社
 
@@ -774,7 +774,7 @@
 
 *2026-12-31 21:59｜更新：2026-12-31 22:08*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQtwQgdLgGzyfrgBDCXDUv0mqfQMIaBqA47R50JHbnqKQ9QeJ2AXtlXJmG29AFarFa8A/duong-sat.png.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQtwQgdLgGzyfrgBDCXDUv0mqfQMIaBqA47R50JHbnqKQ9QeJ2AXtlXJmG29AFarFa8A%2Fduong-sat.png.webp&q=75"></div>
 
 越通社河内——越南政府副总理阮文胜日前签署了第468/2026/NĐ-CP号法令，规定越南国家铁路集团有限责任公司（VNR）的特殊运行机制和财务管理制度。 铁路行业服务和货物订购机制 该法令对铁路行业服务及货物的订购与供应活动作出了特殊机制规定。在选择铁路行业服务和货物供应商时，越南国家铁路集团可排除近3个财政年度年均营业收入这一评审指标。在符合招标法、企业法及相关规定并与越南缔结的国际条约相一致的前提下，该集团可将全部或部分服务和货物交付下属单位承担，或向其持有100%注册资本的企业订购。 允许垫付资金处置紧急铁路工程 该法令还规定了越南国家铁路集团对国家铁路基础设施资产进行管理、养护、维修、改造、升级及功能增补的特殊机制。 当出现需立即处置的紧急、迫切项目和工程或突发抢修任务，以确保铁路安全及按载重、速度指令维持列车运行时，越南国家铁路集团可从铁路基础设施资产开发收益或企业资金中垫付经费。该集团须向铁路管理机构报告，并申请追加国家预算。在主管部门下达预算指标后，建设部负责拨付资金并按规定办理垫付款项的决算返还。 投资失败成本可从税后利润中分摊 法令规定，对于特殊、高风险项目和投资中发生的失败成本，在计算应纳税所得额时不得扣除的，在特定情形下可从税后利润中予以处理。具体包括：因规划调整导致不再符合要求且无法按原批复目标和规模继续实施的项目；受政策变化影响致使企业不再具备实施条件的项目；以及经政府总理决定且不违反《厉行节约、反对浪费法》的其他项目。 根据对清算决算金额出具无保留意见的独立审计报告、国家审计报告或监察结论（如有），越南国家铁路集团可自成员委员会批准符合决算条件之日起，决定在最长5年内完成分摊。 将铁路项目纳入国家投资信贷支持范围 法令将以下项目增补纳入国家投资信贷贷款项目清单：机车车辆生产、组装与采购项目；铁路专用运行设备项目；铁路基础设施养护机械设备项目以及服务于铁路交通工具生产、组装的总成、系统及机械零部件项目。 第468/2026/NĐ-CP号法令自2027年2月15日起生效，第五条自2027财政年度起适用。（完）
 
@@ -786,7 +786,7 @@
 
 *2026-12-23 15:05｜更新：2026-12-23 15:56*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn0P_1MJsl4dVuJf4XxUGmV_Ee1w9sbozfTFt3g9osXsuQ/u17-nu-chau-a.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn0P_1MJsl4dVuJf4XxUGmV_Ee1w9sbozfTFt3g9osXsuQ%2Fu17-nu-chau-a.jpg.webp&q=75"></div>
 
 越通社河内——据越南足协（VFF）消息，根据12月22日在马来西亚吉隆坡亚足联（AFC）总部举行的抽签结果，越南U17女足与日本、澳大利亚和印度尼西亚同分在C组。该组汇集了多支实力强劲的球队，其中包括上届亚军和一支亚洲顶级球队。 抽签前，越南U17女足与菲律宾和印度同处第三档种子队，在12支参赛球队的种子排名中位列第七。亚足联的分档依据是亚足联根据各队在最近三届赛事中的排名进行积分，并据此确定种子档次。 按照分档规则，越南队将与其余三个种子档次各一支球队分在同一小组。 在C组中，日本队属于第一档种子队，也是上届赛事的亚军。该队在2026年决赛中以1比5负于朝鲜队。澳大利亚队属于第二档种子队，是上一届赛事并列第三名的两支球队之一。印度尼西亚队则位列第四档种子队，在预选赛中获得B组第一名，从而取得参加2027年亚足联U17女足亚洲杯决赛阶段的资格。
 
@@ -800,7 +800,7 @@
 
 *2026-12-14 16:30｜更新：2026-12-14 16:37*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYEY1pLCjnb5MGMuCD_6yfCsCZ_cu9w8Au5YcrqtqYgRuEHidgF7ZVyZhtvQBWqxWvA/214214-phan-hien-thu-huong.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYEY1pLCjnb5MGMuCD_6yfCsCZ_cu9w8Au5YcrqtqYgRuEHidgF7ZVyZhtvQBWqxWvA%2F214214-phan-hien-thu-huong.jpg.webp&q=75"></div>
 
 越通社宁平——12月19日至20日，宁平将成为来自35个国家和地区的1000多名体育舞蹈选手同场竞技的舞台，届时这里将举办一系列亚洲和世界级赛事。 系列赛事包括世界体育舞蹈联合会（WDSF）拉丁秀舞世界锦标赛、WDSF拉丁舞和标准舞青年亚洲锦标赛、WDSF拉丁舞中年组II亚洲锦标赛，以及2026年宁平国际排名赛。各项比赛将在华闾坊丁先皇路宁平省体育馆举行。 组委会表示，潘显—邓秋香、玉安—黎素鸳等知名选手将代表越南体育舞蹈队参加WDSF拉丁秀舞世界锦标赛。体育舞蹈爱好者将有机会在本土赛场上，现场为参加国际赛事的越南选手加油助威。 本次活动的一大亮点是两位体育舞蹈名将志英和庆诗共同参与赛事专业组织工作。凭借丰富的比赛和执教经验，以及对国际体育舞蹈的深入了解，两人致力于在越南打造高水平竞技平台，为国内选手拓展参赛机会，并让国内观众有机会近距离欣赏高水平表演。 WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参赛。越南的两对选手潘显—邓秋香、玉安—黎素鸳将与来自美国、意大利、法国、奥地利、捷克等国家的选手展开角逐。潘显和邓秋香曾凭借融合舞蹈技巧与越南历史文化元素的参赛作品，在2025年美国举行的WDSF拉丁秀舞世界锦标赛上获得铜牌。这是越南在该项目世界锦标赛上获得的首枚铜牌。 本次活动以“舞动巅峰，汇聚遗产”为主题，秉持“把世界带到越南，让越南连接世界”的理念。除赛事活动外，国际代表团还将有机会探访华闾古都，体验当地文化，游览被联合国教科文组织列入《世界遗产名录》的长安名胜群世界文化与自然遗产。通过分享体验和故事，宁平形象和越南文化特色将进一步传播给国际友人。（完）
 
@@ -812,7 +812,7 @@
 
 *2026-12-11 15:40｜更新：2026-12-11 15:46*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8_qdXNqzuab3MS6T_ZlzpLEkG7edbxx5iIdQO-ePDJKevunv9SPKj57VerAgIZnVnvZDgdo7yOL_Kxuh6Q3ax2PwrD7KB7e2mBACF78IowgAeZMB0ojiwYRtTunB9uz4B8Kjc9ipeUcO4zv-PwuHDa28_RsgsAQ8--1Z8KaGxos/vnanet_potal-hon-400-van-dong-vien-tham-du-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-9212599.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8_qdXNqzuab3MS6T_ZlzpLEkG7edbxx5iIdQO-ePDJKevunv9SPKj57VerAgIZnVnvZDgdo7yOL_Kxuh6Q3ax2PwrD7KB7e2mBACF78IowgAeZMB0ojiwYRtTunB9uz4B8Kjc9ipeUcO4zv-PwuHDa28_RsgsAQ8--1Z8KaGxos%2Fvnanet_potal-hon-400-van-dong-vien-tham-du-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-9212599.jpg.webp&q=75"></div>
 
 越通社老街 ——老街省文化、体育和旅游厅10日表示，截至目前，已有400多名越南和中国运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛。其中，越方有来自全国多个省市的23个代表团200多名运动员报名参赛。 比赛预计于2026年12月18日至20日举行，为期3天，由老街省与中国云南省红河州教育体育局联合举办。这是两地每年轮流主办的国际体育交流活动，有助于促进交流、合作并增进越中两国友谊。 各名运动员将在山地自行车（Mountain Bike）和公路自行车（Road Bike）两个项目中，按男女年龄组展开角逐。比赛将在越南老街省老街坊、甘塘坊和中国云南省红河州河口县举行。 比赛特别之处是越中友谊团体项目。两国俱乐部、协会或单位联合组成参赛队，每队6名运动员，其中3名越南运动员和3名中国运动员。由此，比赛成为运动员在跨境赛道上交流、分享经验和增进团结的机会。 目前，老街省文化、体育和旅游厅正与各部门、地方和中方配合完善相关工作，如审查路线、基础设施、安全保障、交通秩序、医疗和搜救方案、运动员出入境手续等。（完）
 
@@ -824,7 +824,7 @@
 
 *2026-12-07 11:25｜更新：2026-12-07 11:39*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8hVZE-h9_5vOWb4iofj0LRFfm81VynFBpnEKwRPErcQVg/aaaaaaaaaaaaaa.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8hVZE-h9_5vOWb4iofj0LRFfm81VynFBpnEKwRPErcQVg%2Faaaaaaaaaaaaaa.jpg.webp&q=75"></div>
 
 越通社广治省——12月6日晚，2026年越南长山国际越野拉力短道赛（Petrolimex XCR Sprint Cup Vietnam 2026 - Trường Sơn Rally）组委会在广治省举行闭幕式暨颁奖典礼，表彰取得优异成绩的车队和运动员。 在这项首次在越南举办的国际标准拉力短道赛上，泰国车队包揽汽车组前三名，展现出强劲实力；越南车手吴登科及其搭档表现亮眼，最终获得总成绩第八名。 在汽车组方面，泰国Isuzu Suphan Trane Titanium Yokohama Nexter Racing Team车队以37分44秒的总成绩夺得总冠军，亚军和季军同样由泰国车队摘得。由车手吴登科和领航员阮怀南组成的越南Redline 108 Racing车队以42分43秒的总成绩位列第八，并顺利完成全部9个特殊赛段，未出现任何受罚情况。 这一成绩标志着越南车手在逐步适应国际赛事标准、参与国际赛事方面迈出了令人鼓舞的一步。 在摩托车组方面，越南车手阮春添和阮光容分别夺得ADV组和Big ADV组冠军。 车手吴登科表示，希望长山国际越野拉力赛能够在越南每年定期举办，为国内运动员提供切磋交流、提升专业水平的平台，为越南车手进一步征战国际赛事创造条件。 赛事组委会副主任阮青海表示，按照国际标准举办该项赛事有助于越南车手熟悉通用竞赛规则，逐步融入世界赛车运动体系。 2026年越南长山国际越野拉力短道赛于12月2日至6日在广治省举行，隶属日本创办并拥有版权的XCR系列赛事，共吸引包括11支国际车队和5支越南车队在内的16支汽车车队以及34名摩托车手同场竞技。 国际拉力短道赛首次在越南成功举办，不仅为推动越南赛车运动向专业化方向发展奠定基础，还为吸引体育领域投资创造契机，同时向国际友人推介广治省的形象与旅游潜力，助力迎接2027年广治国家旅游年。（完）
 
@@ -838,7 +838,7 @@
 
 越通社河内——12月31日上午，越南政府副总理胡国勇在政府驻地主持召开科技、创新与战略技术发展工作组（隶属于中央科技、创新与数字化转型指导委员会）会议，评估2026年任务实施情况，部署2027年任务，并就半导体产业发展进行讨论。 胡国勇发表总结讲话时对2026年取得的各项成果，特别是完善体制机制、疏通科技、创新与数字化转型发展资源等方面给予认可。在半导体产业领域中，越南已有86家芯片设计企业，超额完成2026年提出的75家企业目标；芯片制造、封装和测试基础设施正逐步形成。 胡国勇要求2027年必须实现实质性转变，进一步凸显科技、创新与数字化转型对国家增长模式作出的贡献。各项科研任务必须从国家重大课题出发，紧贴实际需求，以企业为中心。 为避免科研成果浪费，胡国勇责成科学技术部梳理已完成但尚未实现商业化的方案和项目，遴选具备潜力的成果，提议政府制定资金补充机制，推动产品走向市场。 科学技术部同财政部着力解决知识产权评估、产品试验、检验认证以及技术产品订购、采购机制等方面的障碍；共同审查并调整相关政策，增加对创新型企业的优惠，优先扶持本土企业发展。 胡国勇要求科学技术部加紧促进风险投资基金投入运行，财政部研究并提出设立初创企业和创新型企业专板证券交易所的方案。 在战略技术方面，胡国勇强调：“2027年必须拿出具体产品”，同时要求科学技术部抓紧制定路线图，明确各项产品的完成时间节点并向政府总理报告。 针对半导体产业，胡国勇要求加大专用芯片的生产和供应力度，服务于承担任务的企业，优先保障本土企业需求。在数字化转型领域，2027年须完成12个国家重要数据库、104个专业数据库和79个共享平台的对接与互联互通。 胡国勇要求科学技术部和财政部于2027年2月前完成全部资金分配工作，推动科技资金拨付取得实质性进展，提高资源使用效益。 此前，科学技术部副部长黎春定在会上作报告时表示，自2026年8月成立以来，科技、创新与战略技术发展工作组重点推进跨部门协调，督促实施战略技术任务，促进院校与企业之间的对接。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/sdbOU5XlTcfm_3vSOhU2tLDqxTqswxd_QVFrPr9-HaSV862sQQNzEBaObh9DwqF3/vnanet-khoa-hoc2.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FsdbOU5XlTcfm_3vSOhU2tLDqxTqswxd_QVFrPr9-HaSV862sQQNzEBaObh9DwqF3%2Fvnanet-khoa-hoc2.jpg.avif&q=75"></div>
 
 科学技术部副部长黎春定在会上作了报告。图自越通社
 
@@ -858,7 +858,7 @@
 
 越通社河内——在科技尤其是人工智能（AI）的有力支撑下，银行业现代化进程正步入加速阶段。 在多家商业银行，AI正逐步组建起一支“数字员工”队伍，参与从数据分析、流程自动化到运营支持等各个环节。尽管如此，越南国家银行代表发出警告称，随着AI的参与度日益加深并被赋予自主决策权，治理风险也随之加大。 “数字员工”的治理难题 先锋商业股份银行（TPBank）总经理阮兴表示，技术的应用正大力帮助银行减轻工作负担。过去，信贷专员往往需要花费数周时间来收集企业数据、计算并分析各项财务指标，随后才能得出结论；而如今，AI仅需几分钟即可完成这些工作。 据此，AI不仅能够从多个维度收集客户信息，还具备数据分类、分析评估、对比同等规模同一行业客户、审查历史授信案例以及评估不良贷款发生概率等功能，从而为审批专员提供参考建议。AI的这一辅助作用使信贷决策变得更加轻松、快捷。 在系统运营方面，技术的应用不仅缩短了审批与放款流程，还帮助银行打通了从业务部门到总行集中审批及集中放款的所有环节，形成统一的运转机制。据此，所有流程均实现公开透明，使业务部门与总行都能对全过程进行有效监控，从而降低风险。 对于长期以来面临融资难的企业，特别是小微企业而言，银行应用技术为它们拓宽了融资渠道。过去，由于放贷成本高昂、风险较大，这一群体较少受到银行青睐；而如今，得益于技术的应用，放贷成本降低，同时风险也得到了有效控制。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5rDqxTqswxd_QVFrPr9-HaS1zvvMR79xvKOXSBJV5w69/vnanet-ngan-hang.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5rDqxTqswxd_QVFrPr9-HaS1zvvMR79xvKOXSBJV5w69%2Fvnanet-ngan-hang.jpg.avif&q=75"></div>
 
 客户体验银行科技应用。图自越通社
 
@@ -878,7 +878,7 @@
 
 根据戴德梁行（Cushman & Wakefield，总部位于美国的全球商业地产服务集团）发布的《2027年亚太展望》（Asia Pacific Outlook 2027）报告，到2030年，越南数据中心总容量有望达到约202兆瓦（MW），约为现有容量的近2.7倍。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5tWft1oV7CdD4xknBBuMe70ujS1nFmi0Ov8hsz39Si1On1wT1HORt0-UfhmcuNu6qQ/628ee0d4669e3-9f731c5c.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5tWft1oV7CdD4xknBBuMe70ujS1nFmi0Ov8hsz39Si1On1wT1HORt0-UfhmcuNu6qQ%2F628ee0d4669e3-9f731c5c.jpg.avif&q=75"></div>
 
 越通社河内——随着人工智能（AI）、云计算和数字经济发展需求的日益增长，越南数据中心市场正迎来强劲的增长机遇。根据戴德梁行（Cushman & Wakefield，总部位于美国的全球商业地产服务集团）发布的《2027年亚太展望》（Asia Pacific Outlook 2027）报告，到2030年，越南数据中心总容量有望达到约202兆瓦（MW），约为现有容量的近2.7倍。 根据戴德梁行越南公司最新发布的数据显示，截至2026年第三季度，越南现有运营中的数据中心容量为75兆瓦，另有127兆瓦处于截至2030年的规划建设中。如果上述全部新增供应如期落地，越南数据中心市场将实现约26%的年均复合增长率，为数字基础设施领域吸引投资开辟广阔机遇。这一市场增长动力主要源于经济社会各领域正在深入推进的数字化转型进程。
 
@@ -894,7 +894,7 @@
 
 *2026-12-31 11:07｜更新：2026-12-31 11:22*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8jDLl11qQQDun1SNmpnpJli/pt.png.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8jDLl11qQQDun1SNmpnpJli%2Fpt.png.webp&q=75"></div>
 
 越通社河内——河内市建设局表示，2027年全年，河内市将优化交通组织，合理规划停车场、公交线路和公共自行车站点，完善公共交通换乘停车设施，配合开展“一环路以内低排放区”第二阶段试点。 在第一区域，即还剑湖步行街、河内古街区及还剑坊夜市范围内，有关部门继续实施交通管制，每周五、周六和周日19时至24时，禁止摩托车、轻便摩托车和汽车通行，国防部和公安部管理的车辆除外。 在第二区域（古街区及还剑湖周边），针对使用化石燃料的客运汽车，该市每日早高峰6时至9时、晚高峰16时至19时30分禁止16座以上汽车（公交车、校车除外）通行；同时在赵婆街 （Bà Triệu）、陈日燏街（Trần Nhật Duật）、陈光启街（Trần Quang Khải）和陈庆余街（Trần Khánh Dư）设置4个接驳点，供上述车辆停靠上下客。
 

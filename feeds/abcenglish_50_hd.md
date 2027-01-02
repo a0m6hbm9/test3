@@ -1,10 +1,20 @@
+### Data centre satellites are shaping up to be the next space race
+
+*2027-01-02 03:40｜Maddie Nixon*
+
+As tech companies face increasing pushback on building data centres on land, they are looking to space for the solution: orbital data centres.
+
+標籤：AI、Space、Technology
+
+
+---
 ### Breaking: John Nicholls, 'greatest Carlton footballer ever', dies aged 87
 
 *2027-01-02 03:08｜Michael Doyle*
 
 Legendary Carlton footballer John Nicholls, labelled by the club as its greatest ever player, has died aged 87.
 
-標籤：Sport
+標籤：AFL、Sport、Australian Rules Football
 
 
 ---
@@ -235,13 +245,3 @@ Oyster harvesting operations have been shut down in flooded waterways north of N
 Some heritage-listed buildings still functioning as entertainment hubs were once home to bustling markets, circus shows and office buildings.
 
 標籤：Arts, Culture and Entertainment、History、Architecture、Theatre、Photography
-
-
----
-### Heat goes top of BBL as Hobart suffers injury blow
-
-*2027-01-01 19:51*
-
-Brisbane opener Hugh Weibgen makes his highest Big Bash League score in a big victory over winless Hobart on a night marred by injury to a T20 star.
-
-標籤：Twenty20、Sport、Cricket

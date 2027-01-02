@@ -1,3 +1,65 @@
+### 联邦通道印度庙跨年夜失火 点灯仪式活动提早结束无人伤
+
+*2027-01-02 11:37｜姚进顺*
+
+位于联邦通道的一间印度庙跨年夜举办点灯活动期间发生火患，主办方为了安全提早结束活动。无人在事故中受伤，起火原因仍在调查中。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd6418d84a682696d4d776979a0c8b74964435a16f6df956666346358cc3c9c84%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+
+位于联邦通道3号的曼尼哇拉印度庙在跨年夜发生火患，起火原因仍在调查中。 （取自Muneeswaran Temple Society, Commonwealth脸书）
+
+位于联邦通道的一间印度庙跨年夜举办点灯活动期间发生，主办方为了安全提早结束活动。无人在事故中受伤，起火原因仍在调查中。
+
+这起火患发生在2026年12月31日晚上约8时，地点是联邦通道3号的曼尼哇拉（Sri Muneeswaran）印度庙。
+
+答复《联合早报》询问时证实，火患涉及受影响场所大厅内的货架以及周边范围。民防人员抵达现场后，使用干粉灭火器将火扑灭。这起事故没有造成人员伤亡，失火原因仍在调查中。
+
+根据网上资料，曼尼哇拉庙事发时正在举行“十万盏明灯节”（Letcha Deepam）活动，原定以点燃10万零8盏灯的方式迎接2027年。
+
+事故发生后，主办方发文通知信众，指为了大家的安全与福祉着想，活动不得不比原定时间提前结束。“对此造成的不便，我们深表歉意。”
+
+標籤：民生民声、火患、庙宇、新加坡民防部队
+
+
+---
+### 宏茂桥静山巴刹与熟食中心失火 约50人疏散10摊受影响
+
+*2027-01-02 11:28｜姚进顺*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa16f4cc6dd383952e29e259218392220b47cbb6e876602b3f3d5cfd683b1fd7e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>宏茂桥静山巴刹与熟食中心星期六（1月2日）早上发生火患，消防员事后在涉事摊位内进行检查与调查。 （陈斌勤摄）</em></p>
+
+宏茂桥静山巴刹与熟食中心发生 火患 ，一个鱼汤摊上方的排油烟管不知何故着火，约50人紧急疏散。民防到场喷水灭火，同一用餐区域共10个摊位在迈入2027年的第二天便无法营业，蒙受损失。
+
+这起火患发生在星期六（1月2日）早上8时10分，地点在位于宏茂桥10道第527座的静山巴刹与熟食中心。
+
+《联合早报》摄影记者早上9时40分抵达现场时，火已被扑灭，但封锁线还未拆除，空气中仍弥漫着一股浓浓的烧焦味，不少公众则聚集在熟食中心外看热闹。
+
+据观察，火势相信始于一个潮州鱼汤摊，其排油烟管有被烧的痕迹。一名民防人员正在摊位展开调查。
+
+为了安全起见，与潮州鱼汤摊列同一排的另外四个摊位，以及后排另外五个摊位都暂时停业，这10个摊位使用的相信是同一排的排油烟管。为了避免公众走近，警方也在受影响的10个摊位周围拉起封锁线。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb8d6d081df459bc979e72a87d69398dbcd037c1450659a97a31fa0fce5783a38&q=75"></div><p align="center"><em>跑马埔路组屋走廊火患烧毁20衣物</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fea71f0f7631de5531e07a9b8ec58988e050d9ad1b2de8680c2fe1565173eaa50&q=75"></div><p align="center"><em>“没安娣帮忙恐葬身火海” 邻居果断捧走起火油灯避免火灾</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F80df4c09fcbdaee1281b84c5c6798d9352b6271762cdec3e2f2ac2f49588dfd3&q=75"></div><p align="center"><em>火被扑灭后，熟食中心地面留有大片灭火后的积水，受影响的摊位周围已拉起封锁线。（陈斌勤摄）</em></p>
+
+与失火摊位位于同一排、售卖印度食物的摊贩受访时说，据他了解，潮州鱼汤摊摊贩事发时正在煎炸食物，过程中排油烟管突然起火烧了起来。潮州鱼汤摊的摊贩事后拒绝受访。
+
+新加坡民防部队 答复《联合早报》询问时指出，火患涉及熟食中心的厨房排油烟管。民防人员随后使用一支水柱将火扑灭。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff6f33a52d34971ec1076c70e4737834b23993d5f198f6ab953164d9ad96f39e7&q=75"></div><p align="center"><em>警方在受影响的10个摊位周围拉起封锁线。（陈斌勤摄）</em></p>
+
+作为预防措施，警方和民防部队从受影响场所疏散约50人。这起事故没有造成人员伤亡，失火原因仍在调查中。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe2cf44408137b1d725597c207176c783ac1dec89eb54e0038726359e968cab04&q=75"></div><p align="center"><em>民防部队促请公众遵守图中贴士，预防厨房排油烟管导致的火患。（新加坡民防部队提供）</em></p>
+
+民防部队也促请公众，尤其是摊主，注意预防排油烟管可能导致的火患，要保持炉灶、其周围区域以及排气管开口处无油脂和油渍，并且每年至少清洗一次排油烟管。
+
+標籤：火患、熟食中心、宏茂桥、民生民声、新加坡民防部队
+
+
+---
 ### 元旦多多开彩 三注平分各得近180万元
 
 *2027-01-02 00:12｜黄俊贤*
@@ -306,131 +368,25 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 
 ---
-### 政府科技部推新计划 让公众先体验诈骗套路防受骗
+### 特朗普签署NASA授权法案 台外交部：有助深化台美太空合作
 
-*2027-01-01 18:53｜黄俊贤*
+*2027-01-02 11:31｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe31a397423a46c15754cc8d6f9b8bcf3372700f931911d5dc943ae9b2d98a720%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>政府开源科技部产品经理郑博鸿（左）和 产品设计师陈菲希望通过Scam Vaccine计划，让公众更早熟悉新型诈骗手法，从而对诈骗“免疫”。 （唐家鸿摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb39b6d3ed1f1438360e29f63334a1b547f31a19ec2fc9244f1418fadccd65887%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普签署《2026年美国国家航空暨太空总署授权法案》，完成立法程序。台湾外交部说，这项法案生效将为深化台美民用太空合作奠定更坚实的基础。图为美国国家航空暨太空总署（NASA）宇航员梅农（Anil Menon）2026年12月27日在国际空间站外执行太空行走任务。 （法新社）</em></p>
 
-如果接到自称银行职员或警员的电话，声称你的银行户头涉及诈骗案件，要求你配合调查，你会如何应对？面对对方不断追问个人资料，甚至施压要求采取行动，你能否及时识破骗局？
+美国总统特朗普签署《2026年美国国家航空暨太空总署授权法案》，完成立法程序。台湾外交部说，这项法案生效将为深化台美民用太空合作奠定更坚实的基础。
 
-政府开源科技部 （Open Government Products，简称OGP）推出 “Scam Vaccine”计划 ，让公众在安全环境中体验诈骗过程，与人工智能“扮演”的骗子互动，练习如何辨识和应对诈骗手法。截至2026年12月28日，已有1271人报名等待参加计划。
+美国白宫星期四（2026年12月31日）宣布，特朗普已签署上述法案。
 
-参与计划的产品经理郑博鸿受访时告诉《联合早报》，包括他在内的五人团队在2026年1月举办的年度科技向善编程马拉松（Hack for Public Good）中构思和开发这个计划。
+台湾外交部星期五（1月1日）发布新闻稿说，这项法案纳入《台美太空援助法案》（TASA Act）相关内容，要求美国国家航空暨太空总署（NASA）在法案生效后90天内，与美国国家海洋暨大气总署（NOAA）及国务院协调，寻求扩大与台湾在民用太空领域的合作。
 
-“我们发现，每当新诈骗手法出现后，公众往往需要一段时间才能提高警觉。为缩短这个时间，我们决定推出新计划，让公众在真正遇上诈骗之前，通过模拟体验，提前熟悉骗子新的手法。”
+合作范围涵盖大气研究、卫星计划、科学教育，以及互惠的太空研究与应用活动等。法案也要求上述三个机构定期共同向美国国会汇报执行情况。
 
-计划的产品设计师陈菲解释说，在上述马拉松期间，团队曾测试一项假冒政府官员诈骗情境。当时，参与者先接到一通自称银行职员的来电，随后再通过WhatsApp与一名假冒新加坡警察部队的警员互动。
+台湾外交部指出，台美长期在太空科技领域保持密切合作，通过福尔摩沙卫星三号及七号等合作计划取得丰硕成果，并对全球气象预报及大气科学研究作出重要贡献。这项法案生效将为台美进一步深化民用太空合作奠定更坚实的基础。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F12b27267341c3a6183d81b049165f7fa0a6d9b433327db86bd3fde4979901f26&q=75"></div><p align="center"><em>警方来电划一为6000 0999 助公众辨真伪防诈骗</em></p>
+台湾外交部还说，将继续与美国行政部门及国会保持密切沟通，积极拓展台美在太空科技及其他先进科技领域的实质合作，携手增进国际社会福祉。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2f8819c1038d9a9b27d07936f153902f347b333def8b15ddd4b150fd43a690a0&q=75"></div><p align="center"><em>在线平台须加强反诈措施 包括落实更严格用户验证</em></p>
-
-“共有21名年龄介于23至67岁的人士参与试验。13人几乎立即停止互动，七人继续与骗子交流，但最终没有上当。至于最后一人则是‘上当’，按照对方要求，点击模拟链接。所有参与者都表示，愿意再次参加类似体验。”
-
-她指出，团队最初只设立网站接受公众报名；为了让公众更好地了解计划和团队目的，他们于是在网上推出“尝试”功能。“现阶段的模拟场景是冒充银行职员和警员诈骗。在语音通话场景中，对方会自称银行反诈骗部门职员，尝试通过对话引导参与者作出回应。在文字对话场景中，公众则是与一名假警员对话。”
-
-这两项体验设有互动限制，对话最多进行12次回复或三分钟，参与者也可以随时结束。团队提醒公众不要使用真实个人资料，遇到对方询问姓名、身份证号码或银行资料时，可使用虚构资料回应。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa5870d78de2594cb8582c9158138c6851a7e87d9f9755f2f163184d3696a9ea8&q=75"></div><p align="center"><em>团队在网站模拟冒充银行职员骗子打来的电话，让公众了解骗子话术。（ScamVaccine网站截图）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F589a69c68e4c38cc51778f313ef44353a7f45251bcb075d070b517ceef9d35d1&q=75"></div><p align="center"><em>现有的模拟场景可让公众尝试与假警员通过文字对话，学习如何应付他们的招数。（ScamVaccine网站截图）</em></p>
-
-陈菲也说，公众若登记参与正式计划，不会事先获知模拟诈骗何时发生、通过什么渠道进行，以及会遇到哪一种诈骗情境。“一切都将尽可能还原真实场景，让参与者体验最真实的‘诈骗’，从而看他们如何反应。”
-
-两人说，整个过程都在受控环境中进行，不会接收参与者的款项，不必在手机安装任何东西，所收集的资料也不会与第三方分享。
-
-目前，报名参加的超过1200人中，三成年龄介于18至29岁、三成介于30至39岁，另有约14%是40至49岁。团队希望日后有更多不同年龄层者参与，以评估计划对不同年龄层的有效性。
-
-郑博鸿说，计划预计2027年正式推出，并将涵盖更多诈骗类型，包括假冒政府官员、电子商务、投资及爱情骗局。“我们将参考ScamShield所收到的诈骗通报，从而迅速总结出最新的趋势，将它们转换成新的场景，让公众能尽早体验新的诈骗。”
-
-两人指出，团队希望通过这项计划，了解参与者在模拟过程中注意到哪些警示信号、如何回应诈骗者，以及在事后解说后能够辨识出多少诈骗手法，并进一步评估这种体验是否有助于公众在未来更有效地应对类似骗局。
-
-標籤：民生民声、政府开源科技部、诈骗
-
-
----
-### 武吉班让吸烟亭使用效果佳 今年拟再增设两特定吸烟区
-
-*2027-01-01 18:13｜傅丽云*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F400b060f964c67ec33fecc1bcf6d491c392a539e2dad7e400bbcb67e9198bb0e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>设在武吉班让万吉市场的吸烟亭启用约四个月以来，平日每天收集逾300个烟蒂，周末每天更超过700个。 （曾坤顺摄）</em></p>
-
-武吉班让首个吸烟亭自2026年9月启用以来，平日每天收集逾300个烟蒂，周末每天更超过700个。由于使用情况理想，武吉班让计划2027年再增设两个特定吸烟区。
-
-为减少二手烟对居民的困扰，一些市镇近年来陆续设立特定吸烟区（Designated Smoking Point），鼓励吸烟者集中在指定地点抽烟。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F16bca711800d478f3b4757b8fbf2c29e94cc58927ca8a57fe64c8f64e6c063cb&q=75"></div><p align="center"><em>武吉班让首个特定吸烟区设在万吉市场第259座的金山岭和德天咖啡店旁。受访居民认为，吸烟者有了固定的去处，食客用餐时也少受二手烟困扰。（曾坤顺摄）</em></p>
-
-特定吸烟区是由社区主导的举措。除了武吉班让，女皇镇也已试设首个吸烟亭。大巴窑两个吸烟区的使用率仍偏低，部分吸烟者依旧在组屋附近其他地方抽烟。至于较早推行这项措施的义顺南，则正考虑翻新现有设施。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F072dbf3033cf94fb5f73ae38b8a8768b0374ec2f0ddb90fdd10c2a2602b7d1dc&q=75"></div><p align="center"><em>万吉市场首个吸烟亭设在第259座的金山岭和德天咖啡店旁。第二个吸烟亭计划设在第257座的两家咖啡店附近，预计2027年下半年建成。（曾坤顺摄）</em></p>
-
-武吉班让议员 连荣华 告诉《联合早报》，2027年计划增设的两个吸烟区，一个设在法嘉购物中心旁，预计今年3月随购物中心的改建与增建工程一并竣工；另一个计划设在万吉市场第257座的两个咖啡店附近，目前仍在物色合适地点，预计今年下半年建成。
-
-武吉班让现有的吸烟亭设在万吉市场第259座的金山岭和德天咖啡店旁，占地约9平方米，内设长凳、按需启动的送风风扇和烟蒂桶。外围装有隔板，以减少烟雾飘散。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F73e5b452b959234691f76880c1bca8864a565b2be3807244331e2b9a60208e14&q=75"></div><p align="center"><em>医院禁烟告示旁 大批烟客吞云吐雾</em></p>
-
-连荣华坦言，起初有些人不看好这项措施，质疑吸烟者是否愿意到亭内抽烟。不过，从每天收集到的烟蒂数量来看，吸烟亭的使用情况相当理想。
-
-“不论是食客还是吸烟者，都很欢迎这个设施。食客少受二手烟困扰，用餐环境更卫生，空气也更清新；吸烟者则有了固定的地方，可以坐下来抽烟，形成双赢的局面。”
-
-女皇镇2026年12月1日也试行启用区内首个吸烟亭，地点靠近ABC砖厂巴刹与熟食中心及周边组屋。
-
-女皇镇议员、律政部兼社会及家庭发展部高级政务次长 蔡瑞隆 答复询问时说，设立吸烟亭是市镇会主动采取的措施。选址主要考虑到这一带人流量大，也观察到附近有不少人吸烟。
-
-这是女皇镇目前唯一的特定吸烟区。由于启用不久，市镇会仍在评估成效和公众反应。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8c6b487fe1f16b6092028c40cdedcfdfbab6bcd8e3224f22d5de2619b4b696c2&q=75"></div><p align="center"><em>女皇镇首个特定吸烟区去年12月1日试行启用，设在人流量较大的ABC砖厂巴刹与熟食中心附近。（曾坤顺摄）</em></p>
-
-蔡瑞隆说，市镇会将继续观察吸烟亭的使用情况，收集居民和公众的反馈，并在评估过程中征询 国家环境局 的意见。日后是否增设吸烟点，将视试点成效而定。
-
-碧山—大巴窑集选区议员 蔡引舟 受询时指出，大巴窑目前有两个特定吸烟区，一个于2024年设在大巴窑4巷第92座和第93座组屋之间，另一个2026年设在大巴窑市镇中心。
-
-这两个吸烟区是“再创我们的家园”（Remaking Our Heartland）计划的一部分，应工作委员会的要求，在征询环境局意见后设立。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F61c8c2e2cf6f463b58d0085b979565db9fea694e1623848a38f77231e594d8ce&q=75"></div><p align="center"><em>大巴窑目前设有两个特定吸烟区，图为2024年设在大巴窑4巷第92座和第93座组屋之间的吸烟区。（曾坤顺摄）</em></p>
-
-蔡引舟说，他接到的居民反馈主要涉及住宅、走道和商店附近的二手烟问题。不过据观察，两个吸烟区的使用率仍偏低，一些吸烟者依旧在组屋附近其他地方抽烟，“目前没有增设吸烟区的计划”。
-
-他说：“吸烟区要有人用，才有意义。我明白二手烟给居民带来的困扰，也希望吸烟的朋友多使用特定吸烟区，为邻居着想。”
-
-义顺南早在2014年就试行设立特定吸烟区，2017年扩大推行这项措施时，区内已有约50个吸烟区。
-
-负责义顺南基层事务的义顺集选区议员 李蕙莹 说，当初设立特定吸烟区，旨在引导吸烟者到指定地点抽烟，减少二手烟对非吸烟者的影响。
-
-她说，社区至今仍致力于为居民，尤其是幼童和较脆弱的群体，营造无烟环境。
-
-“超过八成的特定吸烟区目前仍在使用。我们也会继续鼓励吸烟者配合，减少二手烟带来的健康风险。”
-
-她透露，义顺南正考虑为现有吸烟区进行简单翻新，目前已与社区各方展开初步讨论。
-
-永续发展与环境部长 傅海燕 2022年11月在国会书面答复连荣华的询问时指出，特定吸烟区由社区主导设立，当局并未统计这类设施的数量和使用率。她当时说，设立吸烟区有助将二手烟集中在公众较容易避开的地方，但在改变个人吸烟习惯及减少二手烟对非吸烟者的影响方面，成效仍有待进一步研究。
-
-她也指出，增设吸烟区须审慎考虑，以免无意中使吸烟行为正常化，尤其是在青少年当中。如果选址不当，也可能导致公众更多接触二手烟。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F08f0fcb1cec04118361c74ea7f51ec881a3a7953f068f40f5762580367964de0&q=75"></div><p align="center"><em>万吉市场的吸烟亭占地约9平方米，内设长凳、按需启动的送风风扇和烟蒂桶。外围设有隔板，减少烟雾飘散。（曾坤顺摄）</em></p>
-
-每天早上，82岁的赖清利都会到武吉班让万吉市场的德天咖啡店与朋友喝咖啡。过去，烟瘾一来，他就得找个露天的地方抽烟，还得留意是否身处禁烟区，免得一不小心触法。
-
-如今，咖啡店旁多了个吸烟亭，抽了几十年烟的赖清利觉得“安心多了”。
-
-“我用了几次，觉得很不错，吸烟时还可以开风扇吹风。”
-
-万吉市场的吸烟亭2026年9月启用，除了为吸烟者提供遮阳避雨的地方，也让附近的居民和咖啡店的食客少受二手烟困扰。
-
-印度尼西亚籍女佣萨莎（50岁）每天抽一根烟，通常只能趁外出办事时抽。首次使用万吉市场吸烟亭的她最喜欢亭内的风扇，按下按钮便会送风，有助吹散烟雾，避免烟味滞留。
-
-咖啡店常客王连珠（70岁）说，过去一些吸烟者站在咖啡店外抽烟，担心遭人责骂或接罚单，往往匆匆抽完就走。如今，他们可以坐在亭内抽烟，也有地方丢弃烟蒂。
-
-她身边几名吸烟的朋友用过吸烟亭后，都称赞亭内有座椅和风扇，下雨时也不愁没地方抽烟。在她看来，吸烟者有了固定的去处，不吸烟的居民也少受烟味困扰，可谓“两边都好”。
-
-经常到咖啡店用餐的中学生刘祈慧（14岁）也欢迎设立吸烟亭，直言新设施“非常好”。
-
-她说，自从吸烟者集中在亭内抽烟，飘进咖啡店用餐区的烟味少了，食客也能更自在地享用餐点，用餐体验更好。
-
-標籤：吸烟、连荣华、武吉班让、女皇镇、大巴窑、蔡瑞隆、蔡引舟、李蕙莹、义顺南
+標籤：台湾、美国、台美关系
 
 
 ---
@@ -450,7 +406,7 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4c17d79fab2f11eb988fe94b38eaa761e620365b1beaff40020a17fcd1400619&q=75"></div><p align="center"><em>习近平新年贺词谈AI和二十一大 政协茶会提经济增长4.6%</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6526f5c1052a0c838af090d578ea248debf39dcf84ed839c913188f76fef1db5?w=1200&ssl=1&quality=75"></div><p align="center"><em>回应特朗普涉台言论 赖清德强调台美关系持续强韧</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6526f5c1052a0c838af090d578ea248debf39dcf84ed839c913188f76fef1db5&q=75"></div><p align="center"><em>回应特朗普涉台言论 赖清德强调台美关系持续强韧</em></p>
 
 他也说，2027年中国大陆将迎来中共二十一大和中国人民解放军建军100周年。“在以习近平同志为核心的中共中央坚强领导下，以中国式现代化全面推进强国建设、民族复兴必将迈出更坚实步伐，实现祖国完全统一必将具备更强大能力。希望广大台湾同胞与我们一道乘势而上、阔步向前，共创中华民族绵长福祉，共享民族复兴伟大荣光。”
 
@@ -462,7 +418,7 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 *2027-01-02 10:31｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6c8c04a3098ed8a809bb1cda8f4dbf0458800e367de17395e1e2b0274e935c73?w=1200&ssl=1&quality=75"></div><p align="center"><em>台湾“九合一”地方选举后，八名立委当选县市长，所遗留的八席区域立委缺额将于3月13日举行补选；国民党宣布征召六人参选，并在另外两个选区分别礼让民众党和无党籍人士。图为台北101建筑。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6c8c04a3098ed8a809bb1cda8f4dbf0458800e367de17395e1e2b0274e935c73%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>台湾“九合一”地方选举后，八名立委当选县市长，所遗留的八席区域立委缺额将于3月13日举行补选；国民党宣布征召六人参选，并在另外两个选区分别礼让民众党和无党籍人士。图为台北101建筑。 （路透社）</em></p>
 
 台湾“九合一”地方选举后，八名立委当选县市长，所遗留的八席区域立委缺额将于3月13日举行补选。继民进党和民众党陆续公布提名布局后，国民党也宣布征召六人参选，并在另外两个选区分别礼让民众党和无党籍人士。
 
@@ -474,9 +430,9 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 根据国民党公布的名单，彰化县第四选区征召律师魏平政、云林县第二选区征召具有社群媒体经营专长的颜婉儒、嘉义市征召前市长黄敏惠、台南市第三选区征召市议员蔡宗豪、高雄市第八选区征召前市议员蔡武宏，以及金门县征召前县长杨镇浯。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6f6ecd82681bc8443d597abd8512109bfb1169146b0e52bfcfd2bc04447286ec?w=1200&ssl=1&quality=75"></div><p align="center"><em>国民党选后陷内忧 郑丽文卢秀燕密会强调“绝不会被外界见缝插针”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f6ecd82681bc8443d597abd8512109bfb1169146b0e52bfcfd2bc04447286ec&q=75"></div><p align="center"><em>国民党选后陷内忧 郑丽文卢秀燕密会强调“绝不会被外界见缝插针”</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7b0c86c16100a90034216c2b85433f34aec3fa6622a91c2135c0f3e18ee23b10?w=1200&ssl=1&quality=75"></div><p align="center"><em>庄慧良：国民党败选后的双重团结难题</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7b0c86c16100a90034216c2b85433f34aec3fa6622a91c2135c0f3e18ee23b10&q=75"></div><p align="center"><em>庄慧良：国民党败选后的双重团结难题</em></p>
 
 至于台中市第七选区和嘉义县第一选区，国民党均不提名，分别礼让民众党候选人和无党籍前朴子市长吴品叡。
 
@@ -500,7 +456,7 @@ ETtoday新闻云报道称，民进党即使在此次补选中拿下所有席次�
 
 *2027-01-02 09:59｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6b7bfb4bafa8a3920a5532305eb70a5e79c2596eb57a7efad7a928ed313637dd?w=1200&ssl=1&quality=75"></div><p align="center"><em>台湾副总统萧美琴据报罕见访问与台湾没有正式外交关系的奥地利，并在星期六（1月2日）上午返回台北。图为萧美琴2026年11月2日在台南举行的台湾海洋科技暨无人载具展览会开幕式上致辞。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6b7bfb4bafa8a3920a5532305eb70a5e79c2596eb57a7efad7a928ed313637dd%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>台湾副总统萧美琴据报罕见访问与台湾没有正式外交关系的奥地利，并在星期六（1月2日）上午返回台北。图为萧美琴2026年11月2日在台南举行的台湾海洋科技暨无人载具展览会开幕式上致辞。 （路透社）</em></p>
 
 台湾副总统萧美琴据报罕见访问与台湾没有正式外交关系的奥地利，并在星期六（1月2日）上午返回台北。这是萧美琴担任副总统以来第三次访问欧洲。
 
@@ -512,7 +468,7 @@ ETtoday新闻云报道称，民进党即使在此次补选中拿下所有席次�
 
 据报道，萧美琴此次访问与上月中旬维也纳铜管乐团应邀赴台演出有关。台湾在邀请乐团的过程中据称一度面临北京阻挠，但乐团最终顺利赴台演出，萧美琴也出席音乐会，并由此促成此次访欧行程。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a47dc37329927de2d84482f771baba309a7aa0a7b092249a1dfb31d918be0017?w=1200&ssl=1&quality=75"></div><p align="center"><em>北京抗议萧美琴在布鲁塞尔欧洲议会演讲</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa47dc37329927de2d84482f771baba309a7aa0a7b092249a1dfb31d918be0017&q=75"></div><p align="center"><em>北京抗议萧美琴在布鲁塞尔欧洲议会演讲</em></p>
 
 根据台湾总统府公开行程，萧美琴星期六下午将与媒体举行茶叙。总统府发言人郭雅慧当天上午受询时说，有关萧美琴海外访问事宜，将在下午的媒体茶叙上对外说明。
 
@@ -546,7 +502,7 @@ ETtoday新闻云报道称，民进党即使在此次补选中拿下所有席次�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F92d019a0ca0556a95dbae27c283f706e00399421271e3331d392205999353746&q=75"></div><p align="center"><em>特朗普称海湖庄园受威胁 美情报机构未见古巴导弹</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8e372aecad8ad776f51465316c4d4b4f0754e7820e7031f3ea5a80e5ddec163d?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普重启冷战反共法 查亲古巴势力掀言论自由担忧</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8e372aecad8ad776f51465316c4d4b4f0754e7820e7031f3ea5a80e5ddec163d&q=75"></div><p align="center"><em>特朗普重启冷战反共法 查亲古巴势力掀言论自由担忧</em></p>
 
 美国总统特朗普本周下令对古巴发动打击，称打击目标是哈瓦那的进攻性无人机和导弹项目，并指相关设施正在制造和测试攻击型无人机。不过，民主党成员对于古巴所构成的威胁提出质疑。
 
@@ -702,19 +658,49 @@ ETtoday新闻云报道称，民进党即使在此次补选中拿下所有席次�
 
 
 ---
-### 新闻人间：谭秦东与他未能走出的八年
+### 伊朗福尔道核设施遭到美以袭击
 
-*2027-01-02 05:00｜李政辉*
+*2027-01-02 11:35｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F733ecf3314b1ed9181395fc45990c3b54ed1f56559019d9788defd1f68d4621d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+伊朗国媒报道，伊朗福尔道核设施遭到美国和以色列袭击。
 
-“王老师，我这种就实话实说的，不会又把我抓回去吧？”
+伊朗国家电视台报道，伊朗原子能组织星期六（1月2日）说，福尔道（Fordow）核设施当天遭美以袭击，但不会造成辐射污染风险。
 
-2018年4月，因发文质疑由内蒙古鸿茅药业有限责任公司生产的中药药酒鸿茅药酒而遭跨省抓捕的医生谭秦东，重获自由后接受中国媒体人王志安专访。采访结束，两人互道谢意后，谭秦东突然冒出这么一句话。
+以色列军方同日在一份声明中称，以色列空军正展开多轮打击行动，“其间打击伊朗西部和中部地区的数百个军事目标，包括发射阵地、武器储存设施以及防空系统”。
 
-几分钟前，他还斩钉截铁地说不后悔写下那篇文章。“人一辈子要说两句真话，特别是作为一个医生。”
+伊朗最高国家安全委员会秘书雷扎伊在社媒平台X发文说，伊朗武装力量会对美以和所有参战方在中东地区乃至更广范围内的利益，实施沉重打击。
 
-標籤：中国、维权、医生、中药、新闻人间
+他表明：“我们会给走投无路的敌人上一堂历史性的、令人难忘的教训。你们必将陷入极其悲惨的境地。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb6b4fc65700fa7929b498095afb5ec7dc471d9081438bc1e087e1d1eac0b29c3&q=75"></div><p align="center"><em>伊朗首都再发生爆炸 当局暂时关闭领空</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F01cafe93bdd2f097cdafd9f11fe11f8d8667ef64b15128a3c0a49e922a4789f8&q=75"></div><p align="center"><em>美军动用“炸弹之母” 伊朗最高领袖地堡据报遭袭</em></p>
+
+The powerful hand of IRAN's Armed Forces will strike hard at the interests of the U.S., the Zionist regime & all those engaged in the war, even beyond the region. We’ll deliver a historic and unforgettable lesson to a desperate enemy. You'll be left utterly miserable.
+
+標籤：美伊冲突、伊朗、伊朗核问题
+
+
+---
+### 万斯为美军祈祷 尚未就对伊战事作明确评论
+
+*2027-01-02 11:26｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcaea6136b007850d15c0652512949ad07acb448e9f6ecb8e74be8a939ed8c4bf%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国副总统万斯曾表示反对与伊朗开战。图为万斯12月19日在凤凰城一场保守派活动上发表讲话。 （路透社档案照片）</em></p>
+
+美国副总统万斯在美以重启对伊朗战事后首度发声，但仅提及参与此次行动的美国军队。
+
+万斯曾表示反对与伊朗开战。美以联军新加坡时间星期六（1月2日）凌晨对伊朗发动新一轮军事打击后，万斯在社媒平台X上发文，为美军祈祷。
+
+他写道：“愿上帝保佑我们的军队。他们在各自的岗位上是世界上最优秀的，他们的服役经历激励着我们所有人。愿上帝护佑并指引他们。”
+
+God bless our troops. They're the best in the world at what they do and their service is an inspiration to us all. May God protect and guide them.
+
+尽管曾声称暂无迫在眉睫的打伊计划，特朗普仍于星期四（12月31日）晚间做出发动新打击的决定。
+
+战事重燃在美国国内引发政治反弹，民主党誓立法推动结束战争，两名民主党众议员计划星期天（1月3日）提交针对特朗普的弹劾议案。
+
+標籤：美伊冲突、万斯
 
 
 ---
@@ -722,7 +708,7 @@ ETtoday新闻云报道称，民进党即使在此次补选中拿下所有席次�
 
 *2027-01-02 10:46｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/417e27e2c2891d83cf9b585fc8903a20111c83b7fdc3481ef577c4daf562142a?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗人星期六（1月2日）在德黑兰集会示威，抗议美以袭击。一名抗议者举着最高领袖穆杰塔巴的肖像。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F417e27e2c2891d83cf9b585fc8903a20111c83b7fdc3481ef577c4daf562142a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>伊朗人星期六（1月2日）在德黑兰集会示威，抗议美以袭击。一名抗议者举着最高领袖穆杰塔巴的肖像。 （路透社）</em></p>
 
 美国总统特朗普告诉美媒，伊朗最高领袖穆杰塔巴和伊斯兰革命卫队领袖，有约五成概率都在美以袭击中死亡。
 
@@ -734,7 +720,7 @@ ETtoday新闻云报道称，民进党即使在此次补选中拿下所有席次�
 
 特朗普告诉《纽时》，穆杰塔巴是死是活，应该很快就有结果，“等遗体抬出来时”就能确认。“或许在24到48小时内，我们就有结果了。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/01cafe93bdd2f097cdafd9f11fe11f8d8667ef64b15128a3c0a49e922a4789f8?w=1200&ssl=1&quality=75"></div><p align="center"><em>美军动用“炸弹之母” 伊朗最高领袖地堡据报遭袭</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F01cafe93bdd2f097cdafd9f11fe11f8d8667ef64b15128a3c0a49e922a4789f8&q=75"></div><p align="center"><em>美军动用“炸弹之母” 伊朗最高领袖地堡据报遭袭</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F041eaf3edda251d47862aee4cf36925cdb02565d7803eb4d919ab115dbb84094&q=75"></div><p align="center"><em>美媒：以色列试图暗杀伊朗最高领袖穆杰塔巴</em></p>
 
@@ -762,7 +748,7 @@ ETtoday新闻云报道称，民进党即使在此次补选中拿下所有席次�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb6b4fc65700fa7929b498095afb5ec7dc471d9081438bc1e087e1d1eac0b29c3&q=75"></div><p align="center"><em>伊朗首都再发生爆炸 当局暂时关闭领空</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/01cafe93bdd2f097cdafd9f11fe11f8d8667ef64b15128a3c0a49e922a4789f8?w=1200&ssl=1&quality=75"></div><p align="center"><em>美军动用“炸弹之母” 伊朗最高领袖地堡据报遭袭</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F01cafe93bdd2f097cdafd9f11fe11f8d8667ef64b15128a3c0a49e922a4789f8&q=75"></div><p align="center"><em>美军动用“炸弹之母” 伊朗最高领袖地堡据报遭袭</em></p>
 
 人民动员力量是由多个武装派别组成的联合组织，属于伊拉克国家安全体系的一部分。它并未指明袭击的责任方。
 
@@ -778,7 +764,7 @@ ETtoday新闻云报道称，民进党即使在此次补选中拿下所有席次�
 
 *2027-01-02 10:22｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/868ca7cc6caf9c4da17f2001707d5ddfd26c1cca0142721dfedc59e249ca739f?w=1200&ssl=1&quality=75"></div><p align="center"><em>美以星期六（1月2日）凌晨对伊朗发动大规模军事打击，德黑兰民众上街示威，抗议美以袭击。一名示威者手持伊朗国旗，以及已故前最高领袖哈梅内伊的肖像。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F868ca7cc6caf9c4da17f2001707d5ddfd26c1cca0142721dfedc59e249ca739f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美以星期六（1月2日）凌晨对伊朗发动大规模军事打击，德黑兰民众上街示威，抗议美以袭击。一名示威者手持伊朗国旗，以及已故前最高领袖哈梅内伊的肖像。 （路透社）</em></p>
 
 美国军方官员告诉美媒，在针对伊朗的首轮打击中，美国空军投下“炸弹之母”（mother of all bombs），即GBU-43大型空爆炸弹。这是10年来美军首次使用这款炸弹。
 
@@ -790,11 +776,15 @@ ETtoday新闻云报道称，民进党即使在此次补选中拿下所有席次�
 
 🚨During the opening strike in Iran the U.S. air force used the GBU-43 Massive Ordnance Air Blast bomb (MOAB), also known as the "Mother of All Bombs”, a U.S. military official said 🚨It was the first time the U.S. military used the bomb in a decade. The last time was in… https://t.co/NdOr1lXi9l
 
-美以联合袭击范围包括伊朗圣城马什哈德，那里是已故伊朗前最高领袖哈梅内伊的老家和安葬地。当地星期六凌晨传出多起爆炸声，据悉与以色列对伊朗高层领导的暗杀行动有关。
+美国中央司令部（CENTCOM）过后在社媒平台X上发文，证实使用“炸弹之母”。声明称，这枚炸弹投放到伊朗革命卫队所在的一处岛屿，临近石油运输要道霍尔木兹海峡。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8a6c7ef5419fff897cec95335c2d8ed61e7633386cad2840533f8a83c76bbb77?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普：伊最高领袖和革命卫队领袖或都遭袭身亡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a6c7ef5419fff897cec95335c2d8ed61e7633386cad2840533f8a83c76bbb77&q=75"></div><p align="center"><em>特朗普：伊最高领袖和革命卫队领袖或都遭袭身亡</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe0c1400de312a0fc27f30402fe164a1d3a59fb64a7660c522f756af225b9e232&q=75"></div><p align="center"><em>特朗普：美国对伊朗发动无人机导弹袭击 规模罕见</em></p>
+
+During the initial hour of CENTCOM's resumption of Operation Epic Fury, U.S. forces dropped a GBU-43 Massive Ordnance Air Blast munition on an Iranian island used by the Islamic Revolutionary Guard Corps (IRGC) to threaten regional neighbors and commercial shipping transiting the… pic.twitter.com/R5pJTEJVAa
+
+美以联合袭击范围包括伊朗圣城马什哈德，那里是已故伊朗前最高领袖哈梅内伊的老家和安葬地。当地星期六凌晨传出多起爆炸声，据悉与以色列对伊朗高层领导的暗杀行动有关。
 
 《纽约时报》引述两名伊朗高官报道，马什哈德遭袭区域，据信正是伊朗现任最高领袖穆杰塔巴和另几名高级领导人共同的藏身之处。
 
@@ -810,7 +800,7 @@ ETtoday新闻云报道称，民进党即使在此次补选中拿下所有席次�
 
 *2027-01-02 09:32｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ef803b1b26254bb0537696790ed4a2a2cc33dacc94478136bb72fa66a654ad26?w=1200&ssl=1&quality=75"></div><p align="center"><em>以色列总理艾森科特（左）上台后不久，于12月22日首次访美，在海湖庄园与美国总统特朗普会晤。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fef803b1b26254bb0537696790ed4a2a2cc33dacc94478136bb72fa66a654ad26%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>以色列总理艾森科特（左）上台后不久，于12月22日首次访美，在海湖庄园与美国总统特朗普会晤。 （法新社）</em></p>
 
 以色列总理艾森科特说，以色列与美国联合发起的 对伊朗打击行动， 目标是伊朗核能力和其他军事能力，此举亦旨在实现长期战略收益。
 
@@ -824,7 +814,7 @@ ETtoday新闻云报道称，民进党即使在此次补选中拿下所有席次�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb6b4fc65700fa7929b498095afb5ec7dc471d9081438bc1e087e1d1eac0b29c3&q=75"></div><p align="center"><em>伊朗首都再发生爆炸 当局暂时关闭领空</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/041eaf3edda251d47862aee4cf36925cdb02565d7803eb4d919ab115dbb84094?w=1200&ssl=1&quality=75"></div><p align="center"><em>美媒：以色列试图暗杀伊朗最高领袖穆杰塔巴</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F041eaf3edda251d47862aee4cf36925cdb02565d7803eb4d919ab115dbb84094&q=75"></div><p align="center"><em>美媒：以色列试图暗杀伊朗最高领袖穆杰塔巴</em></p>
 
 与以色列前强人总理内坦亚胡的论调不同，一名军方官员透露，这次的打击行动并非为了实现伊朗政权更迭。
 
@@ -844,7 +834,7 @@ ETtoday新闻云报道称，民进党即使在此次补选中拿下所有席次�
 
 *2027-01-02 09:27｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/46ad811b5b1bf67274614712b76c08bf3c6d66243f357ff9892b12b4015c77a2?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗人星期六（1月2日）凌晨走上首都德黑兰街头集会，抗议美国和以色列的袭击。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F46ad811b5b1bf67274614712b76c08bf3c6d66243f357ff9892b12b4015c77a2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>伊朗人星期六（1月2日）凌晨走上首都德黑兰街头集会，抗议美国和以色列的袭击。 （路透社）</em></p>
 
 伊朗伊斯兰革命卫队说，已启动代号为“明确胜利”的军事行动，对美国和以色列目标发动首轮反击。
 
@@ -866,7 +856,7 @@ At the direction of the Commander in Chief, U.S. Central Command has initiated m
 
 *2027-01-02 09:09｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/22b68747d6ab11d45cf67526fe18a7c30e98b1c093257e95f45338fa0019332a?w=1200&ssl=1&quality=75"></div><p align="center"><em>即将出任众议院议长的民主党领袖杰弗里斯说，民主党会推进具有约束力的立法，结束对伊朗的战争。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F22b68747d6ab11d45cf67526fe18a7c30e98b1c093257e95f45338fa0019332a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>即将出任众议院议长的民主党领袖杰弗里斯说，民主党会推进具有约束力的立法，结束对伊朗的战争。 （路透社档案照片）</em></p>
 
 美国总统特朗普对伊朗重启军事行动的举动引起国内政治反弹，民主党誓立法推动结束战争，两名民主党众议员计划提交针对特朗普的弹劾议案。
 
@@ -888,7 +878,7 @@ Trump has restarted the illegal war in Iran. On top of Cuba. We have no choice. 
 
 *2027-01-02 08:42｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2ff62e3801f1c5ac55211f5beb5c1a92cb64d97e58e3fc98f41374dd3194bf06?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2ff62e3801f1c5ac55211f5beb5c1a92cb64d97e58e3fc98f41374dd3194bf06%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 伊朗首都德黑兰星期六（1月2日）凌晨发生爆炸，一团火球冲天而起。 （法新社）
 
@@ -908,7 +898,7 @@ Trump has restarted the illegal war in Iran. On top of Cuba. We have no choice. 
 
 *2027-01-02 08:18｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6ca6fa92f49f0eb088e1ae45b5a5762056593cbebc5714f1327bdcdcd194fb2b?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6ca6fa92f49f0eb088e1ae45b5a5762056593cbebc5714f1327bdcdcd194fb2b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 美以星期六（1月2日）凌晨重启对伊朗战事后，伊朗启动防空系统。图为2026年9月27日德黑兰街头展示的伊朗导弹和国旗，以及最高领袖穆杰塔巴的巨幅肖像。 （路透社档案照片）
 
@@ -923,58 +913,6 @@ Trump has restarted the illegal war in Iran. On top of Cuba. We have no choice. 
 另据路透社报道，随着战火重燃，伊朗邻国叙利亚也关闭南部领空，并暂停首都大马士革机场的航班。
 
 標籤：美伊冲突、伊朗、航空
-
-
----
-### 特朗普：美国对伊朗发动无人机导弹袭击 规模罕见
-
-*2027-01-02 08:17｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6d2dfa83dfcd2048af3c97466d99046130ed8bbe73e70054ec21153c1e0b4f7a?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国和以色列星期六（1月2日）凌晨重启对伊朗军事行动，图为凌晨时分的德黑兰。 （路透社）</em></p>
-
-美国总统特朗普证实对伊朗发动导弹和无人机袭击，并称“规模之大在现代军事史上极为罕见”。
-
-美国和以色列星期六（1月2日）凌晨重启对伊朗军事行动，打击伊朗境内多个目标。
-
-特朗普过后在自己的真相社交平台发文，证实发动这次袭击。他表明，美国在打击行动中动用导弹和无人机，“规模之大在现代军事史上极为罕见”。
-
-他在文中再次强调伊朗对美国构成的长期威胁，并指近几个月伊朗的行为“愈发肆无忌惮”，包括“针对美国总统、内阁成员、国会议员及家属，以及美军人员的大规模致命阴谋和暗杀行动”。
-
-伊朗国家电视台此前报道，伊朗武装部队已开始“向目标开火”，回应美以袭击。报道未作进一步说明。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/97d695c1b703797a91844da196fc3351160464454889437deef53171e887eee9?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗军方回应美以袭击 以军发现伊朗导弹来袭</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbbdb46083b8924e272d9a56297042f8935826becf8e2856dc53479f38a90e663&q=75"></div><p align="center"><em>伊朗德黑兰与马什哈德传出多起爆炸声</em></p>
-
-特朗普在贴文中表明，伊朗寻求重启核武器研发，不断升级对全球航运和世界贸易的攻击。
-
-他还说：“伊朗伊斯兰革命卫队是全球伊斯兰恐怖主义的源头，他们一心想要消灭我们所有人，这个‘毒瘤’必须根除”。
-
-他同时警告，如果伊朗以任何方式攻击地区能源，那么伊朗自己的能源以和基础设施，以及国家经济的其他组成部分都会被同时摧毁。
-
-標籤：美伊冲突、特朗普、伊朗
-
-
----
-### 伊朗军方回应美以袭击 以军发现伊朗导弹来袭
-
-*2027-01-02 07:43｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/caa23bce553a6c09c8104ce83fc061f9fa38a010650515682a0454a10e49c9c2?w=1200&ssl=1&quality=75"></div>
-
-美以星期六（1月2日）凌晨重启对伊朗军事打击，图为伊朗首都德黑兰当天凌晨的街景。 （路透社）
-
-伊朗媒体说，伊朗军方已“向目标开火”，回应美国和以色列的军事袭击。
-
-美以星期六（1月2日）凌晨对伊朗首都德黑兰以及马什哈德、伊斯法罕等多地都传出爆炸声。
-
-伊朗境内多个目标发动军事袭击，重启战事。
-
-新华社引述伊斯兰共和国广播电视台报道，伊朗武装部队已“向目标开火”，作为对美国和以色列袭击的回应。
-
-以色列全国多地也拉响防空警报。以军星期六说，已发现从伊朗射向以色列领土的导弹。
-
-標籤：美伊冲突、伊朗、以色列
 
 
 ---

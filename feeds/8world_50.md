@@ -1,3 +1,475 @@
+### 马国SPM六科本月11日至18日重考 逾42万名考生应考
+
+*2027-01-02 11:28*
+
+摘要：[x] 简体 繁体
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+Edition:
+
+8world
+
+- [x] 简体 繁体
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75"></div>
+
+- [x]
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fyoutubr.png%3Fitok%3DFPEwcf6A&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F27%2Fwhatsapp_white.png%3Fitok%3DloeSmlLw&q=75"></div>
+
+可以玩游戏啦
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75"></div>
+
+* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75"></div>
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+分钟
+
+此音频由AI生成
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75"></div>
+
+词典
+
+字号
+
+* 极小 * 小 * 中 * 大 * 特大
+
+收藏 分享
+
+UH-OH! 难免有故障。请稍后再试。
+
+* 东南亚
+
+* 发布: 02 Jan 2027 11:31 * 更新: 12分钟前
+
+点选设定，提升 Google搜索功能。知道了
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fspm.jpg%3Fitok%3D1MI5WE8z&q=75"></div>
+
+马国逾42万名考生将于本月11日至18日重考马来西亚教育文凭考试（SPM）的六个科目。（图：Sinar Harian）
+
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+点击文内词语，看词语解释、发音及翻译
+
+收藏 收藏
+
+分享
+
+马来西亚教育文凭考试（SPM）早前爆发大规模泄题风波，超过42万名考生将于本月11日至18日重考六个科目。
+
+马国考试局表示，所有重考试卷已准备就绪。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75"></div>
+
+马国媒体《中国报》报道，马国考试局总监阿布阿兹接受《马来西亚前锋报》访问时透露，此次重考共涉及42万879名考生，他们将在全国3334个考场应考。
+
+<h4>考试局确保考试顺利进行</h4>
+
+他说，涉及重考的六个科目，包括数学和历史两个核心科目，所有试卷均已准备就绪，考试局也已做好各方面准备，确保考试按照既定时间表顺利进行。
+
+由于2026年马国教育文凭考试爆发大规模泄题风波，考试局决定安排受影响考生于今年1月11日至18日重考。
+
+涉及重考的试卷分别为数学试卷二、历史试卷一、生物试卷一及二、商业试卷二、科学试卷一及二，以及物理试卷一。
+
+
+---
+### 狮城老板越南设厂产燃油添加剂 开拓国际市场销往多国
+
+*2026-12-30 10:14*
+
+Edition:
+
+8world
+
+- [x] 简体 繁体
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75"></div>
+
+- [x]
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fyoutubr.png%3Fitok%3DFPEwcf6A&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F27%2Fwhatsapp_white.png%3Fitok%3DloeSmlLw&q=75"></div>
+
+可以玩游戏啦
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75"></div>
+
+* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75"></div>
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+分钟
+
+此音频由AI生成
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75"></div>
+
+词典
+
+字号
+
+* 极小 * 小 * 中 * 大 * 特大
+
+收藏 分享
+
+UH-OH! 难免有故障。请稍后再试。
+
+* 新加坡
+
+* 文: 关佑昇
+
+* 发布: 02 Jan 2027 11:30 * 更新: 10分钟前
+
+点选设定，提升 Google搜索功能。知道了
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_dennis_chew_1.jpeg%3Fitok%3DeWjC1szp&q=75"></div>
+
+赵贤生除了经营汽油增强剂公司，也经营一家市场营销及会展业务公司。（图：关佑昇）
+
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+点击文内词语，看词语解释、发音及翻译
+
+收藏 收藏
+
+分享
+
+经营市场营销及会展业务超过20年，本地商人赵贤生将事业版图，进一步拓展至汽车相关产业，从日本引进燃油添加剂技术，再到越南投资设厂，逐步打开国际市场。
+
+现年60岁的赵贤生，是燃油添加剂 公司Yamamoto FE的董事。他接受《8视界新闻网》访问时说，自己修读市场营销，早年主要是在酒店及展览中心举办名牌商品特卖会。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75"></div>
+
+后来发现，他也能为其他商家筹办活动，于是逐渐涉足会展行业，并于2009年注册成立一家私人有限公司。他曾参与筹办“春到河畔”等本地大型的活动，因此累积了开拓市场的经验和人脉关系。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_dennis_chew.jpeg%3Fitok%3DMvWD8oie&q=75"></div>
+
+赵先生与他越南工厂生产的燃油添加剂。（图：关佑昇）
+
+赵贤生表示，他至今仍经营市场营销及会展业务，但他并不满足于单一的业务领域，希望通过业务多元化，为企业开拓更多发展空间。
+
+<h4>经商界朋友介绍引进日本技术</h4>
+
+在2019年期间，赵贤生经商界朋友介绍，接触到一名专研发燃油添加剂技术的日本发明家。
+
+他介绍说，这款燃油添加剂呈白色固态颗粒状，可直接放入汽油或柴油车辆的油箱，旨在提高燃油使用效率及减少碳排放。当时电动车尚未广泛普及，因此他看好这项技术的商业潜力及潜在环境效益。
+
+赵贤生随后向日本研发者取得配方，并保留Yamamoto这个品牌名称，以向这名如今已经退休的研发者致敬。
+
+尽管没有汽车及化学技术方面的专业训练，赵贤生却不认为涉足新行业是一大转变。他说，过去推广的是活动及服务，如今推广的则是实体产品，市场营销的基本原理相似，技术研发则交由专业人员负责。
+
+他分享说，他的经营模式结合了四个国家的资源，从日本引进技术，由新加坡团队主导后续研发，日本及马来西亚各两名研发人员提供支持，再由越南工厂负责生产。
+
+工厂目前聘请约30名当地员工，主要依靠人工作业，将以棕榈油为基础原料的液态配方，倒入硅胶模具，制成适用于汽油及柴油引擎的固态添加剂，再进行包装。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_dennis_chew_2.jpg%3Fitok%3DuWwgLz1a&q=75"></div>
+
+赵贤生与越南工厂营运经理，在当地工厂外合影。（图：受访者提供）
+
+<h4>赴越南投资设厂遇冠病疫情</h4>
+
+经过多方考量，他最终选择在越南建立生产基地，从构思到设厂历时约一至两年。
+
+他说，越南的劳动力及营运成本较具竞争力，有助于降低生产成本，同时也能为当地创造就业机会。
+
+不过，他认为在异国设厂并非易事，单是申请工厂执照就涉及不少手续，必须逐步了解当地法规及申请程序。
+
+然而，越南工厂建立后不久便遇上冠病疫情，当地员工无法外出工作，加上缺乏订单，工厂一度停产。
+
+当时身在新加坡的赵贤生，依靠当地工厂经理处理事务，并保留一两名人员维持基本运作，尽可能减少开支。
+
+与此同时，他在新加坡经营的会展业务也因无法举办活动，收入几乎归零，但租金等固定开支仍须承担。
+
+他表示，所幸越南工厂当时刚刚起步，尚未大规模扩张，也未投入大量资金进行市场推广，经营压力仍在可负担范围内。
+
+他说，两项业务同时受到疫情冲击，也让赵贤生更加意识到业务多元化及灵活调整经营策略的重要性。
+
+<h4>最大挑战寻找各地合适经销商</h4>
+
+公司的海外业务拓展受阻约两年，直到2023年市场情况逐渐好转，才重新推动国际市场拓展工作。
+
+赵贤生说，如今公司每月销量介于约1万至5万支添加剂，视市场需求、季节性因素及经销商的销售表现而定。产品目前销往新加坡、马来西亚、越南和中国。
+
+赵贤生说，开拓国际市场最大的挑战之一，是寻找合适的当地经销商。他通过朋友及商会认识潜在合作伙伴，再经过多次洽谈，逐步筛选出合适的对象。
+
+随着全球汽车产业逐渐走向电动化，他认为各国的转型速度不一，燃油相关产品仍有一定的市场空间。
+
+他表示，希望进一步拓展海外销售网络，并视市场需求在越南工厂引进自动化设备，提高产能。
+
+对于有意到海外发展的新加坡企业家，他认为，除了适应当地文化及灵活调整经营方式，也必须具备耐心和坚持不懈的精神。
+
+他说：“谈不妥就再找别人谈，又不是谈不妥就走到绝路。每件事情都要有耐心。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75"></div>
+
+<h3>订阅电邮简报</h3>
+
+每日接收头条新闻内容
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75"></div>
+
+<h3>下载《8视界》应用程序</h3>
+
+一机在手，掌握天下事
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75"></div>
+
+<h3>加入Telegram群组</h3>
+
+天天送上精选好内容！
+
+<h4>视频精选</h4>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798737312-image.jpg%3Fitok%3DJzlWZUCH&q=75"></div>
+
+2m 18s
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798816827-image.jpg%3Fitok%3DofXTkBzU&q=75"></div>
+
+35s
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798802156-image.jpg%3Fitok%3DwCE-yi5K&q=75"></div>
+
+1m 17s
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798800619-image.jpg%3Fitok%3D72zV-lpr&q=75"></div>
+
+37s
+
+<h3>热门 Popular</h3>
+
+<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f920122ed0dd52ab3823dfbe2ebc0fa484f2afd63fffa7976c2972cf72fc4aa7de0b29e0f178be6748188043dcd9174a53613f1b422930233e4ea36604bbcf4ddb9d849c4ddbcfccf732071863cd865cd275412413ed4913ed2a926e3e71dda83139ea18e84eaf670d9f621ccab1ea8620d7d9357ee826fda6da0d235493a4f37642a017b61401a9e68d79680cf98e91846424bde48c72946fe35cb8ae34206e81da0b22ae4fae1561359684bb9122b042d61ead8eeddac60226c4780672b10b9a84de6d09b31434840aa9bd4593c178a0f231c85bc905e90646f55d4c2f74a91c01e4f24f1a5f5e4e99df3aa579a45aa60dc6798a25bce982a3d93cc2dff07c159ed2e9b49c7ce3492b647b9cc1a269c43d56c4c7092df26a57c850e1996a9d50fada3635db561b6cb389e4468338fd4baba9c360e8ca5d737af9d30487214e0f10aaa12fc8c5b6f4a946aea21d20ea737cbc39385463eb90498dcee1d8dc3c76be91378400d0c5b34f62982c2afc1976896e6c7038118b21830389779e6975ee23a70526a6a08e345b184458dd7356c4c4c169ee1d4e3797d945d8843727d916287201b860c700d0e4b0e28aa29e945db3f4afb0d69c0551d56257d8c2926aaf73d21ec66e7e9cca03f4bac515c683ff0ea7f79b237908eefe4cafec1aa8a8452465b901cd98d38c6ebaaf5d25260ccc62af09025dfae50af4c5ce00e28816171d23a6d3af81721769a377494047c5fa45145530ef4392b41333e46ba9973b6121b3b6bd2741d50d932074619e54a62ddc4f8ac343a41acdc19bcb5b8de185548da5c4f41f38cff64f3fcc6dae067acbcc1a377a5ee9504bcc7752f9e8a0e666938ff07f1d6436fec04fff0eb3399bb0a8a59f564ce31d1e8e5ab0bf944d7b94797b13749d0236803f6613c16076fc75484b5f0d489b363d16cf1ff9f5b4517b5e3b4a904db8ad0806dcd3fda71b4c6b8470656848e713b2c2e276df0ba02f7/5720ffe6dd8cd7490ac606371e1d1e09cd3b42160206e6a136f0283fd87b67e0a6afc6d9b8b3a68a91df2af93579343b3ec350675675b4d8673862f4a6366b1e57eddd3a623c4bea8cbb49e1e872c48b02d4cb1fc6419a57f40c0cd71f2fd03e58b9e730616c587b7901d7d224cbdb3a">云顶下山旅巴失控翻覆 女乘客被抛出车外身亡</a></h4>
+
+* 东南亚
+
+01/01/2027 03:25
+
+5
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fweb_1.png%3Fitok%3DcvwHjWHW&q=75"></div>
+
+<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f7255ac57f418f06b05afaabfcda6ef4cdea9ad89e7181eb2300ba7000ec27ffe031286e7ac982f933b6f7e5c16241da0089070d1a23b837cdbd7714009b87f597a4c64bd83c4c4a36f853d2eefdc901bcdf5cc44c579422af70d906266776e7a0ae5c6040cffc091da6f777a25e9d3a93aadc34d2a95219802c872c8b359e71eae26fa4efd54621130930945749e7189c50efe2347c6077af37e5202344b4508817d3268ccbe7471de1d8ff5e6e5ff0ca4b9dd6f5855073768522af6cf459e593182f5a96a6258df579fffe25e6ce22f5b6367afc4d7d9bab906c3d860156eac71457340608011585d235f63da646c1996d5fa81c259374ceffcc09a3a3abdbcefb9313d5dcdf1807d743cb40cd3bb291f1a201c5e36cefb893b554d15ba0314a228ccdefbdfa777f1a4bb371e83aeba0965f9e38a90beb5210b91ad3d51ccb61ba5d567fb099c7546c50440fde82d25f6b566d34ee92df4f089b768db9d459c9724ff6ffccd456cbaec289089e199aa1240ce6330dcf2420e8f2a3cdd6856fbd92a639c8a8c41752864b02197516d60c524704d01d5f18990e1560d746a349e0a35e75b824ee29a5ac438cb3f1fc58d2b982210d9621c49f03d36d4d7aaab8a9df1d573fc5202cd9588297fd8e22b95b663da151df4a6870058909840bf483889aff918cc7a8dfe89aa56e589309291eccecdb3215a48ea07fbe2d2b898593c023ea49219a2e030d082e343e1f580e12c7aa8d9a672e792c6d944729d0010a4ce37a3eab3d2a3242b52912caf2c9371a54dc9fbab231afe88f66e9e5c1eb13f8722afbe8cd418e5d0cd6f2f2d30e67e0b0033ed45bd5d0de3d1a35d34d0017edf758bf327962b349e1f6fb902a19adcabbd2dd22622b1fa2ad1b579b1309674326880e29c248e83ce820c3b7ab65bd290785671208ba18f5b1ef6b1f022db8c7602a7eb1501500356b75a2b44d01760b5fbb688963dea0ba46cd072c705d4d9/5720ffe6dd8cd7490ac606371e1d1e09cd3b42160206e6a136f0283fd87b67e0a6afc6d9b8b3a68a91df2af93579343b753d3e0ddccd98cbbaf6159922cbb6272d98fee04c1f65f0ef33058691c9adcff8a2580fbace1281c71e967a67b213879515484cde75b05efccdf5caf751be5d25303cc20d23701911ae0adf659b9623/my-genting-accident-follow-up-3387341">云顶同路段九年两起致命意外 两辆翻覆旅巴车牌竟相同</a></h4>
+
+01/01/2027 07:42
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fweb_4.png%3Fitok%3DpjsinZKS&q=75"></div>
+
+<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f7255ac57f418f06b05afaabfcda6ef4cdea9ad89e7181eb2300ba7000ec27ffe031286e7ac982f933b6f7e5c16241da08ab6a3d7a5beb2791577fb1737050973097e23c22c3272d6685fcce38eb02d58a58e4bc6d8daeea206d13b67160b0f6c55a58838ab3d74848327ff3dec40f3de814ffc824737740b0d957fc30f478e876c1c6358d0ff85a8a7c5f3225aa0b9bb2ad5db92d2f0cf8618d5f47010fe551a516cf5e4e07f6e2e5fb2ffb62f4a8664d92ecdabb8f90ad16ffb2546ccee8eb3b04db419374c19e4b660335c7a4e2269bd26e590c42764780cf7947f96c4f1d92103a2c5cab54ea5cd47d593c5fd06c8d8a504ab541761ef662d6819f0c63f2eee008d64954fd9663c4966df16334b7d63d67361a3631cccda7ad2b6d9f3ce6e35da02ea414f0d42ceee967fd564eb534e405868ce054ab06cb0c9d15f4e2e2d9d371e0785f5e007df45b6834911e377201899c690a148990513a95b3dda0020b21b73c9ad2d92fef61ec2546e760c0b2206b3ccc1e3c866df65606ef9a41fc6c63235098089d8c14825f49bf204f5a87c5a28c9a45a060c5b196d39da3d21cccd9c0d09dc3ec3031df8f44dabbe5f46b9c81a81bbfc93cb7b4f499d4af05cca117935c30e6ede2785a79fc7714495a290bb7cef2d3c4dcbaad8a2b14b8dfaa4a05a9cbf26b162fac1129df49ac30a2b2513de410abcee18169822a0e4c075ceea0fa71993036f4294106967cd49f329843d397a724d88f1b9caca0dc0dc739d0bd943b9f051ea7099080ae76ac6c1ae2433320c4d650cb92fc2eca0a571203c6a0f0f15b2dbd077a305cd53ca659113b0f264274e96629dac305dff475cb6df4741074f54d1ce073567ff344b4e54a328f18eb1cb159ae459ad0763e62824453011fc123e020f4830d05a9708d987f3cb62e4a259cec229d1252bb6bdfd1ec30939d39ef7f764960ecf3d347a80911bab15e3666700f42193536aa2107437b2/5720ffe6dd8cd7490ac606371e1d1e09e0606e1ee86db8b813772e48fa3dcfac2d15cd793a778f19e487624ec6c32168e966c10516a62674e5c48037d947c46d433058799e349793c5c6162ed39f78d3b1613cb3a0047d087f907e03aece4e6dffa2ae70b5084411566e66de45ebb4bf/us-small-truck-explosion-3387486">美国纽约元旦发生卡车爆炸酿八伤 其中两人伤势严重</a></h4>
+
+* 国际
+
+01/01/2027 16:47
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fscreenshot_2027-01-02_063652.png%3Fitok%3DgXNOcprh&q=65"></div>
+
+<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f7255ac57f418f06b05afaabfcda6ef4cdea9ad89e7181eb2300ba7000ec27ffef314122c1ba15e3c4d9da37119d1c4d65652a29aa5204e43a754a0c569c75120b8ca8745c289d4f037290d5f7fc92396337439bafeb7eabcf9137caaa7f070b6bea94b26a97a13b35e8602ded482653c465ca090c74b885faa109c1f54fe3c8d45c5c7e23ec776af013f97c8b6a3fb9688589017e9ac92d2e959b70b83f33b6ea0f772bc6ef142a406af44099186cc16fb76e3f5a7ec5ac2406f0e5d5f17b58004d051d1c5c4b7b0175ea82bd1457a6605b9881e15ef028b8be4506c67b4ebce319550657e1143e8d299b0a54d8588ff5775bbfe14fc7896344e007415aa1b29f065288e5bfaf067ea0141d0a4831c3555d257acaf604ef4c9b88112123ac552688a6c2f411d112f338ca65e02e6f9d81eae64cdb50cc1af3123e6c9b16b76485e9b3a2b6b18d9dee189c1222a5fd16ff003d0b499199cc0bd6dee851f283ed4b76c4b279f0ae2f0ce482aa12ef79606a351ed311d1c5a448ec57fdf8a8b53b6dca039ea2385d9a84a5840219306e9f482cf78a522b1325c55e1243f145c9422c26051829f3e8aee70e4ea7746c6dd87c0db578e740e3728fb4dbc2aad0acd24d0465f21be7eeec01d64183effdc52b3bf743c56b96a1442410682ce80274eb64ef0a9af90be700a3cb05f06706852282d7fac46832c9476d2726d9c630bdf53f01b65847bc0809b9be57b11015e00ea0d1aac0f716a0d7c40a293c763e553e3565508d2d86127e036320459405e4b2a36910e346029ee1c03a00629d626cfde4bbf5c947687ad0f6187fdaa6d833c045036aa877fe0235b1efe00790a02bd64458be371c765fed4af942e91b6576b592b82200b82e394cee3fe728bb42ed17f23842816f3e38be12756581f297b7ae548d3d3a9c16365f913bf70f16dc657e7d243a9f78818ce9d43607436f14a35d5e5266e847b68ede92b4382cf07422458/5720ffe6dd8cd7490ac606371e1d1e09f24d7faf2f8b451876a053eb2e3ed214a4216c2c2a0b25b976b189496adbfd890736be406b622ed1de9430b2e0b1c014b23fcf2a53f348e50e10b298a517fbe23afa654e3e40ceaed431af74091c6d940c63349d9495a64d5d524871484d7ab43c73dd9aac5a482b5e97bfd8891fdd9b415df3e4dcd59464c09c6f9f8cb9febd142b0eb68ec076fd3978b513c0f70796/israel-closes-airspace-and-shuts-down-airport-following-strikes-on-iran-3387541">伊朗向以色列发射导弹 以拦截并宣布暂停全国民航</a></h4>
+
+01/01/2027 18:28
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fscreenshot_2027-01-02_082342.png%3Fitok%3DA4DM_nGm&q=75"></div>
+
+<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f7255ac57f418f06b05afaabfcda6ef4cdea9ad89e7181eb2300ba7000ec27ffe0f5d6115bb9bc6e6e75b9d41d6bc78f194f1382dbf052e8c956c7157db83794786f2921cdde22d7c140439ec924584826ae57e5a307c064cdef09fd38377e0c94a7fc9456155c978fb3eeb76e5aaeced94e856a7b537c982a195e5f682035cd8bfe409940d2c4cc5e95bc2d59af7dec42ee59996ca2dee850b1900aefc7d4feb28e6b2042d7790dfccd9507775bd0ede890e44f6faf3f271ff68172a47354c002367c082430eea722253c52662380b8348cc3df464a3117b81737f66c7df520684ccf27377c24c267846515f26a9fbb3d5c554432aad6c844ccdbd812fd4e0adcebbec3ab03fbc7b9326361f904c03996c696442ba19a51655bb33e74beb4e84315a3a86fd6dc0824b132ec5f61e57bba24f274db157f3261212c858d18b7cf619f01e87efee8fd5626c8e9a8391edc197d6efd12fce2e1382ea7f64e4df3748877a2ac7ce630313c9c2ebd8b2d173b45eb69505b450fe89d97c91063f7cd175244e22befc9e18bbd9f83772e1ab0cd3321ba239cda4f2e43ee677b388a9dde38654177cf1edb188f4dd3620922b30ea80210adec33cffc08f50b31a64098fe9b476776574cdc41a06ec75655f741db61470890b099d4efa4b0056ba935db88b3acafef580c6eecd138a2710b0e4734f7da30dc04accece1216205d2507d216030bba7ff74f0e896bd830572be30f861a42edf490356f092fa51a23b516c38d8bcd84d5d58d90c8a211e2c07d55166c602966f940a22c6864068b260cb6ce20f582229b958958cef6a49a986ee7b9b4b007d5ead058372b0fe414cb425dd0bde55c3cdbfdf8c6e52208f62a1b3f700caffdceae3c2488f484c65a95fb4c2c0c31911bacd9a3dbe0443e076c1fb9b5ca4633f56d2b522a7c20f22f9e9342c9bbfea38f78d6ebf084dce3dbe4584bea8368f8ed4a08d671f445f32e5ff96752f51/5720ffe6dd8cd7490ac606371e1d1e09cd3b42160206e6a136f0283fd87b67e0609b2215010c134b8081eedf7f8df5b094452cd7be7b42195e7a2c638583a484eaf03b7aa389d04f255cde3efb5188c13094497998019e12af1da6caa83edaaec65b21e8510d83f3e0deac601ccfabc9">马国数码入境卡申报遇阻 旅客仍可通过其他渠道申报</a></h4>
+
+01/01/2027 04:00
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fniise_reponse_to_mdac.jpg%3Fitok%3DLpFNc5E7&q=75"></div>
+
+<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f3391c468215e0eca232770a62919c117c169baa5d9da1c12f2668a6d825bfd712272478df7efcb5b62f564bcbf3b94dab222194b9017194c3ecc23c12d8c45bf40e88f07e462ba5c3d8db875ec25107aae583843913926ad0a71ea57f71423b368ae7434f8ee6e8ff43478e409aa8caeb7aa46306cf7dec10f131dcae0c60b74ca9351bbe0c3d80c8d17234f3761cdac9f49bba239cf02d9fcaf8a938c5c736839c21ddb4c548ed78959cb3604eb580674f9c3d2c047e69ff2a2ea93f05f3754ccf0530d51fdd46a8d7621996d20c1ba5d3645001fe841de90d6ecfc84e9f19b9fbcbc55fd5e1a83e12b7f0b7d6b47c7dbab6048a197e3bf44b672c9b271062867bfa292db7e867677da6eea28b88dee6d5dd558ebd3bf35af8b71728b5bd420d91a03d0eb933daafcf8b7bf89bb0167019e4b6119ef959b82d6552fc403c51cc1b91bd9bf477c8f7607aae15dfb270a650ac3e1ffd2fb5cf84d2e035c35fdb5b585763aac04ec6b055ead42f148dd90f99bc6be21089b72076ea3986f995cbf49d1548e73641b263c06e644d11f477afe2ec6b052c788de52af1101275ec7959f49c300092a8bb1e54475b71c12c600dbf4bf5defbbe60bccde34fe5833d60724700a87992650a55947bf9bf48581af8cfa0e162b911d21b363f91ae301f8c756b66ac50fbe76423019e359a59a5a4e3f89c80864a3d7765788a345e63059493aa157fdc5d8523138777574bb3e344dcdd827bfd77f7b6c1384cfc9fe8cc658b48f032445f39f8a8bf7907734ddb38bb20af399c337d4719d72d9d59ba961ee4cabf1c97884caf92fd4aa16d4d1323ef00a9bc11d63d3fb7a4f2052795f81fe591c5b017ac79dd64e8cc81898d92294b7e7f706d2aa284fe41a736cfc57aab283c03d4d274231d500d436dc06471bc7cbb2758b1723dd5d95c02af20d65934f4fef8808b72abd59c2c53b41cc4c74393865f0add78f8ef14f87eb8af9f37650/5720ffe6dd8cd7490ac606371e1d1e0973f50fb692f3afcaac293c21d697e92d0afcadee092472f1bf2027baa176c522d8d1d7de9c4f31e05b8c7717248c7d9525a302195299913ab9bd287f5096d6a71afdf1a348cfef137ff604fb3d7ffa11214b3bf9ade1666dc21127b224281849/hacker-weaponize-ios-vulnerabilities-3387116">不点击链接也可能中招 全球3.5亿部苹果手机恐遭入侵</a></h4>
+
+01/01/2027 02:22
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F05%2Fapple.png%3Fitok%3DvvT5msxt&q=75"></div>
+
+<h3>头条新闻</h3>
+
+<h4><a href="https://www.8world.com/world/iranian-state-media-reports-explosions-in-tehran-3387506">美以据报发动联合空袭 伊朗多座城市接连传爆炸声</a></h4>
+
+02/01/2027 07:18
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2Fw.jpg%3Fitok%3D810Cnl_L&q=75"></div>
+
+<h4><a href="https://www.8world.com/world/trump-launches-new-strikes-on-iran-3387516">特朗普证实美军空袭伊朗 警告伊朗勿袭击区域能源设施</a></h4>
+
+02/01/2027 07:36
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_150953.png%3Fitok%3DOtnI4Lkw&q=75"></div>
+
+<h4><a href="https://www.8world.com/singapore/sg-bulit-electric-cargo-vessel-sinks-in-local-waters-3387611">全电动货船在我国水域沉没 船员安全脱险无人受伤</a></h4>
+
+02/01/2027 11:08
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fvessel_sink.jpg%3Fitok%3DwFF3cW7c&q=75"></div>
+
+<h4><a href="https://www.8world.com/in-depth/focus/analysis-cyber-security-personal-data-3386551">焦点分析 | 个资外泄事件连环爆！AI让黑客无孔不入</a></h4>
+
+31/12/2026 20:48
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F1798715111-image.jpg%3Fitok%3D9LjlwEje&q=75"></div>
+
+<h4><a href="https://www.8world.com/singapore/guangxi-pyramid-scheme-arrested-sporean-released-3387321">外交部：广西涉传销活动被扣留 19名新加坡人获释</a></h4>
+
+01/01/2027 21:15
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F05%2Fistock-915806412.jpg%3Fitok%3DvAa6BB7m&q=75"></div>
+
+<h4><a href="https://www.8world.com/singapore/new-year-toto-3387501">元旦多多首奖逾539万元 三注各得近180万元</a></h4>
+
+02/01/2027 07:19
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fsg_7.jpg%3Fitok%3DK-SzGWTG&q=75"></div>
+
+<h4><a href="https://www.8world.com/in-depth/hello-singapore/tott-how-to-manage-finances-in-2027-3387376">狮城有约 | 2027年钱该怎么放？理财专家：炸鸡理论</a></h4>
+
+01/01/2027 22:37
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_hs_tott_thumb_0.jpg%3Fitok%3DE1W2aJwm&q=75"></div>
+
+<h4>订阅电邮简报</h4>
+
+精选内容速递，时时刻刻掌握最新动态。
+
+- [x] 8world
+
+- [x] vibes by 8world
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75"></div>
+
+<h4>下载 8world 应用程序</h4>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fapplestore.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fgoogleplay.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fhuaweistore_0.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F8world_app_dark.png%3Fitok%3DZn-UlI5q&q=55"></div>
+
+Mediacorp News Group © 2027
+
+✓
+
+
+---
+### 以军袭击据报意图暗杀伊朗最高领袖穆杰塔巴
+
+*2027-01-02 11:22｜8world*
+
+摘要：美媒报道，以色列袭击伊朗东北部马什哈德，意图暗杀伊朗最高领袖穆杰塔巴。
+
+Axios引述知情人士称，以色列把穆杰塔巴列为袭击目标，并在事后通知美国。
+
+以方相信穆杰塔巴可能已身亡，但美国官员说仍未能证实。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F22%2F2026-10-22_06h45_13.png%3Fitok%3DtP5Rg3xX&q=75"></div><p align="center"><em>伊朗最高领袖穆杰塔巴。（图：法新社）</em></p>
+
+美国媒体报道，以色列对伊朗东北部城市马什哈德发动袭击，意图暗杀伊朗最高领袖穆杰塔巴。以方相信穆杰塔巴已在袭击中身亡，但尚未证实。
+
+美国新闻网站Axios引述三名知情人士的话报道，以色列将穆杰塔巴列为袭击目标。
+
+一名以色列高级官员透露，以方在袭击后通知美国，有强烈迹象显示，穆杰塔巴当时身处遭轰炸的建筑群内。
+
+一名美国高级官员也说，以方相信穆杰塔巴已在袭击中丧命，但尚未能证实。这名官员说，有关建筑物已被夷为平地，如果穆杰塔巴当时身处建筑物内，相信已无法生还。
+
+这是不到一年内，伊朗最高领袖第二次成为暗杀目标。穆杰塔巴的父亲哈梅内伊在去年战事爆发初期遭袭身亡。
+
+標籤：伊朗遇袭、Attack on Iran、伊朗、美国、以色列、穆杰塔巴
+
+
+---
 ### 全电动货船在我国水域沉没 船员安全脱险无人受伤
 
 *2027-01-02 10:32｜8world*
@@ -46,31 +518,123 @@
 ---
 ### 伊媒：伊朗最高领袖高级顾问贾利利于美以袭中身亡
 
-*2027-01-02 10:04｜8world*
+*2027-01-02 10:04*
 
-摘要：伊朗媒体报道，最高领袖高级顾问贾利利在美国和以色列发动的袭击中身亡。
-
-伊朗官方通讯社称，贾利利的妻子和一名孩子也丧命，并形容袭击为“罪恶的恐怖袭击”。
-
-贾利利曾任伊朗首席核谈判代表，是强硬派保守政治人物。
+摘要：[x] 简体 繁体
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
+Edition:
+
+8world
+
+- [x] 简体 繁体
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75"></div>
+
+- [x]
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fyoutubr.png%3Fitok%3DFPEwcf6A&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F27%2Fwhatsapp_white.png%3Fitok%3DloeSmlLw&q=75"></div>
+
+可以玩游戏啦
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75"></div>
+
+* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75"></div>
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+分钟
+
+此音频由AI生成
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75"></div>
+
+词典
+
+字号
+
+* 极小 * 小 * 中 * 大 * 特大
+
+收藏 分享
+
+UH-OH! 难免有故障。请稍后再试。
+
+* 发布: 02 Jan 2027 11:02 * 更新: 22分钟前
+
+点选设定，提升 Google搜索功能。知道了
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fscreenshot_2027-01-02_105942.png%3Fitok%3D6vec7OS3&q=75"></div>
 
 伊朗最高领袖高级顾问贾利利。（图：路透社/WANA/Majid Asgaripour）
+
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+点击文内词语，看词语解释、发音及翻译
+
+收藏 收藏
+
+分享
 
 伊朗媒体报道，伊朗最高领袖高级顾问贾利利（Saeed Jalili）在美国和以色列发动的袭击中身亡。
 
 伊朗官方伊斯兰共和国通讯社报道，贾利利是伊朗最高领袖派驻最高国家安全委员会的代表。他和妻子及一名孩子在袭击中丧命。报道形容，这是一起“罪恶的恐怖袭击”。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75"></div>
+
 贾利利曾担任伊朗首席核谈判代表，是一名强硬派保守政治人物。他1965年出生在马什哈德，曾参加两伊战争，并在战争中失去部分右腿。
 
 据报道，贾利利是穆杰塔巴（Mojtaba Khamenei）的门生，以极端保守立场，以及坚定维护伊朗伊斯兰革命核心价值观而闻名。
 
-標籤：伊朗遇袭、Attack on Iran、伊朗、美国、以色列、伊朗最高领袖高级顾问、穆杰塔巴
+_ 更多相关报道，请浏览 _ _ 《美以空袭伊朗》 _ _ 专页。 _
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75"></div>
+
+<h3>订阅电邮简报</h3>
 
 
 ---
@@ -168,55 +732,235 @@
 ---
 ### 英促美考虑非军事方案 沙特吁停止局势升级
 
-*2027-01-02 09:13｜8world*
+*2027-01-02 09:13*
 
-摘要：美国和以色列对伊朗发动新一轮军事打击，引发中东局势进一步紧张。
-
-英国首相伯纳姆1日同美国总统特朗普通话，敦促美国考虑军事行动以外的替代方案。
-
-沙特阿拉伯对美伊紧张升级表示担忧，呼吁停止局势升级。
+摘要：[x] 简体 繁体
 
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+Edition:
+
+8world
+
+- [x] 简体 繁体
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75"></div>
+
+- [x]
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fyoutubr.png%3Fitok%3DFPEwcf6A&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F27%2Fwhatsapp_white.png%3Fitok%3DloeSmlLw&q=75"></div>
+
+可以玩游戏啦
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75"></div>
+
+* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75"></div>
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+分钟
+
+此音频由AI生成
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75"></div>
+
+词典
+
+字号
+
+* 极小 * 小 * 中 * 大 * 特大
+
+收藏 分享
+
+UH-OH! 难免有故障。请稍后再试。
+
+* 发布: 02 Jan 2027 09:59 * 更新: 1小时前
+
+点选设定，提升 Google搜索功能。知道了
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--MQrD5X-3--%2Fc_crop%2Ch_1080%2Cw_1920%2Cx_0%2Cy_0%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2027%2F01%2F02%2Fw_1.jpg%3Fitok%3DJ9XG9u7Z&q=75"></div>
 
 英国首相伯纳姆。（图：英国广播公司BBC）
 
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+点击文内词语，看词语解释、发音及翻译
+
+收藏 收藏
+
+分享
+
 美国和以色列对伊朗发动新一轮军事打击，英国敦促美国考虑军事行动以外的解决方案，沙特阿拉伯则呼吁停止局势进一步升级。
 
 《法新社》报道，英国首相办公室表示，首相伯纳姆昨天（1日）同美国总统特朗普通话时，敦促特朗普考虑在中东地区采取军事行动以外的所有替代方案，并重申伊朗有必要展开实质性的外交对话。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75"></div>
+
 另一方面，沙特外交部今天（2日）在社交网站X平台发表声明，对美国和伊朗之间不断升级的紧张局势深表担忧，并呼吁停止局势升级。
 
-標籤：伊朗遇袭、Attack on Iran、伊朗、美国、以色列、英国、沙特阿拉伯
+_ 更多相关报道，请浏览 _ _ 《美以空袭伊朗》 _ _ 专页。 _
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75"></div>
+
+<h3>订阅电邮简报</h3>
 
 
 ---
 ### 伊拉克称四设施遇袭酿多人死伤 未说明何方施袭
 
-*2027-01-02 09:38｜8world*
+*2027-01-02 09:38*
 
-伊拉克人民动员部队表示，组织的四个设施遭到袭击，造成多人死伤。《路透社》报道，遇袭地点包括位于伊拉克首都巴格达绿区的人民动员部队参谋部总部。人民动员部队发表声明说，袭击也造成财物损失，但鉴于目前的安全局势，暂时无法评估损失程度。组织没有透露具体伤亡人数，也没有说明袭击是由哪一方发动的。人民动员部队是由多个武装派别组成的联盟，也是伊拉克国家安全体系的一部分。这起袭击发生之际，美国和以色列在谈判陷入僵局数月后，再次联手对伊朗发动大规模军事打击。在这同时，《法新社》报道，阿拉伯联合酋长国表示，已启动防空系统应对导弹威胁，并呼吁居民留在室内。阿联酋内政部在社交网站X平台发文说，防空系统正在应对导弹威胁，并呼吁居民遵循官方渠道发布的指示。
-
-摘要：伊拉克人民动员部队称4个设施遭袭，包括巴格达绿区参谋部总部，造成多人死伤和财物损失。
-
-组织未公布具体伤亡和损失，也未说明袭击由哪一方发动。
-
-袭击发生时，美国和以色列再度对伊朗发动大规模军事打击；阿联酋也启动防空系统应对导弹威胁。
+摘要：[x] 简体 繁体
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
+Edition:
+
+8world
+
+- [x] 简体 繁体
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75"></div>
+
+- [x]
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fyoutubr.png%3Fitok%3DFPEwcf6A&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F27%2Fwhatsapp_white.png%3Fitok%3DloeSmlLw&q=75"></div>
+
+可以玩游戏啦
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75"></div>
+
+* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75"></div>
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+分钟
+
+此音频由AI生成
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75"></div>
+
+词典
+
+字号
+
+* 极小 * 小 * 中 * 大 * 特大
+
+收藏 分享
+
+UH-OH! 难免有故障。请稍后再试。
+
+* 国际
+
+* 发布: 02 Jan 2027 09:46 * 更新: 1小时前
+
+点选设定，提升 Google搜索功能。知道了
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fscreenshot_2027-01-02_093933.png%3Fitok%3Dcyk59Qf3&q=75"></div>
 
 伊拉克人民动员部队的武装人员。（图：路透社/Alaa Al-Marjani）
 
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+点击文内词语，看词语解释、发音及翻译
+
+收藏 收藏
+
+分享
+
 伊拉克人民动员部队表示，组织的四个设施遭到袭击，造成多人死伤。
 
 《路透社》报道，遇袭地点包括位于伊拉克首都巴格达绿区的人民动员部队参谋部总部。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75"></div>
 
 人民动员部队发表声明说，袭击也造成财物损失，但鉴于目前的安全局势，暂时无法评估损失程度。组织没有透露具体伤亡人数，也没有说明袭击是由哪一方发动的。
 
@@ -228,7 +972,155 @@
 
 阿联酋内政部在社交网站X平台发文说，防空系统正在应对导弹威胁，并呼吁居民遵循官方渠道发布的指示。
 
-標籤：伊拉克、阿拉伯联合酋长国、Iraq、United Arab Emirates
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75"></div>
+
+<h3>订阅电邮简报</h3>
+
+每日接收头条新闻内容
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75"></div>
+
+<h3>下载《8视界》应用程序</h3>
+
+一机在手，掌握天下事
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75"></div>
+
+<h3>加入Telegram群组</h3>
+
+天天送上精选好内容！
+
+<h4>视频精选</h4>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798737312-image.jpg%3Fitok%3DJzlWZUCH&q=75"></div>
+
+2m 18s
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798816827-image.jpg%3Fitok%3DofXTkBzU&q=75"></div>
+
+35s
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798802156-image.jpg%3Fitok%3DwCE-yi5K&q=75"></div>
+
+1m 17s
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798800619-image.jpg%3Fitok%3D72zV-lpr&q=75"></div>
+
+37s
+
+<h3>热门 Popular</h3>
+
+<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f7255ac57f418f06b05afaabfcda6ef4cf7a40a1b03b8e1ed26487f13fb9afcbfc6275c4dd3fac67915338230ba572e9f186db52add44c956f913eddee4ebc3b57307f7c61ad5945d6862c31002d9b3943d46338f1850dcfff3791998585bb2f7e86cdff0955462fb3990bd3ed0adb1daba6e523cc234d827c7b9604fefe20595c56afc9d312cd40df1f999b641e2b4edd8e3198075231d1399f88a3e3260bcd24a6d5cbc500a8271eac646a2f8fbc11b91fac445d748d1a54d10cab2b4b214169153a441436447490fba634fe60d48b5f818cb99008db876fcb2a21ff8598cd3e8e69bfb6a66d956d9cf8700b94c72554bce3997673261e7111a1df9c53b3678765cfffd8c0ca80b5ad3abf1d132f3ad0c359cc6154d2ecd6b9e53e708d2081d1b936007abd9f799630891cae9ee88fefb2caab6dbc9115669479877bab8899e2256add4234e9f3f59df2302e39a48208f4b76df94255001770a0cb346fc3d8c88dfbd987efa9459fadaa096373349d340e8b99d13923328d14f34c070e234ba2cb861d007fc83922f5f441e52e740660f6863e324f4d26c0a05434c863efe9655c73c81d15e166a5a992c306c780b9b5e593d6cf7460f32ae93cd0f63c22129735c546736fd7a284930dd2edbd380ae8a091f0deb0b995b088e41ee367ff72d23b1e449c0dbde57f456749d9794d765267f603a91c5ebaae5efbccc54fdff88b0fca363128cb4d8482d66b3370c70b7023218529ffa2e7d5623979704687da7c5c8d10b1faae5abac5249d0a821b043b0ca88542904977d021764333c27506c779c95dcc434a135d315c6f10e93ced60c1b99b0a3dfac867a48a374ab7556f35bb9d750328b8f4c40de7582ef2e6c4820e693cdbcf1adb15cd4f39aab855d95fb075805c754c4c5ecfff62359bbec79105095c18733e1616edff3bd1f79d4c3fe6e5461c340df195ecb5422b990c91315215bd094c916286b70e648a1d7990f/5720ffe6dd8cd7490ac606371e1d1e09cd3b42160206e6a136f0283fd87b67e0a6afc6d9b8b3a68a91df2af93579343b3ec350675675b4d8673862f4a6366b1e57eddd3a623c4bea8cbb49e1e872c48b02d4cb1fc6419a57f40c0cd71f2fd03e58b9e730616c587b7901d7d224cbdb3a">云顶下山旅巴失控翻覆 女乘客被抛出车外身亡</a></h4>
+
+* 东南亚
+
+01/01/2027 03:25
+
+5
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fweb_1.png%3Fitok%3DcvwHjWHW&q=75"></div>
+
+<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f0b3a2270d4e7bc15e143b22d0f3c899c95698e90957472955a48d86b5a595944c4bbc15d80e08dcaac711ac8acfb18bbfc9763412e13da9d443727831f027121377437ebea37e13849991d6577c9ccfd8f630c3d167a384007daa8fcf0e369ce1ed0f951c1819767a68a3eadd8915d16597037f6b25ea3aa1f1f0485be3c5dceee3bf7508fb641c7f1f687bdf34a6c8e333fbc6bc46f87def5628c5b9a9c0a13336ffb0599af4b3149bcb9afbf29cac2f65b7e35c8358dc80ebb74ef2b0ee230aac380248e385b445669450e42d9fbe1bbc3dddd71655e57ed484283299f45701525a1660ebe3d771cbece024d0db22a8b7b8a7fd1ce5f9ad7d029d2d29f67e43a0164f752b8bc6f1557f13d8723c96ee68ead265fa0fc46c0c6962c4c0f863268b8f069933e107151ac63a19946df9494bbe2ae36eb8ac9bc9aa10773c4fde89763c7b7fbd234808d40ce577f44673ca8e86a163a952ce2e4b0845dfad5ccfa9b9416bc737b805edf498e187723445b54a2b1ac6dfaffd74538b73a415c45361fac109099b093731f99bc9849ce6862d8a57a432e8936fc823d62f14590aff6d27707c1041c8c000378dca603e8775f81346ad219899d9fca6ae85dc3ffcdae4237e5ea64d0eb434118acadfbd2bec3ac0f709803ad0d75bf429f99410111e80208e5a71ca338290e28d9e560bb10b135f2bf66afc859b303707f10c94f8423f7f93b945924c9aa7198f187e8be144b866fad304b4a6278def23259963f4a56c21531855770f3557de15dd352e7737ccc33c3227ad068b0ef431e6d2d79e5f4573a92e6c8720453ed7b0b8bc74a289e1c43de692d941b496846500a7dfc8602b070cc320c922b6b4d107a2c09a47852f6c520b4159ee130def24f031fc5c6051a70a838a9ffee782d6389236350d53e283f635733c229e3659212f8e586386fee37cefa42fde4af42675f04d3887aacf1ed32be1495f9123fec97ba5d315c38/5720ffe6dd8cd7490ac606371e1d1e09f24d7faf2f8b451876a053eb2e3ed21493cc225edaf8055f84f615f47e776ab6958c9311d320cd6fadbbdd5a9dea918ec6f92d40edaacbb99e3e0c539b01a9691fae7ab1b95f37e8d7aea86dd0eed6fbe0a7c6d9bb1bb507d4a1bb484bff3da0729f155fc0d605b465db4ec3e8ffc01defbabc67cd956bbd06c8b1fc05d2ca61/israel-eisenkot-said-iran-strikes-target-nuclear-capacity-3387556">以总理：以美联手旨在削弱伊朗核能力和军力</a></h4>
+
+01/01/2027 19:11
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--XthitHy8--%2Fc_fill%2Cg_auto%2Ch_468%2Cw_830%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2027%2F01%2F02%2Fw_0.jpg%3Fitok%3DBRE2zlYY&q=75"></div>
+
+<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f27169adcbfa582729ddbab1a2d70a490a85894f3b0a707a8bab275b39dc859774b32e124e8084a3014395669fe600ca13e6baf5d2e682b803b7ae81327e72055abfb90e9b37461376f339557c86ee91429fc4e6a33b37b196c5b567390d3656cb63dd9499ce1099fa84e895aa61758202bb368dff0975143dfd34b7f1dde92b58d2dde4615d64d96938d2f73a42ca8a26b7477f508057ef010ecf5698aff55c1b02d2dba9fef3198921cb93b132994928791435df55d9981dbfcfbba2e7dfee419127af4fccad5a0e733142119df27b3cc967f21a8852f27b3ab87387d25461bdfba8945cd1af9e19fee0ffdebadc03960588a413adea8ad407d0ee6eb3a38a610538f75ae9362440570b6c882f4488a877794b664f89e877615e799ddb952c4a9560aaa7ad83c09b59cadf9d75d2bcfa1f9de34bb9e0f780f8a17c6ef8a50c7792325fb2a25287fa98e8d09bae009c0effd167f9439276be5fb58d624c46a3e31350ec4f24a2bb80a247aeaa85a6aca83dc96e58d95b98bba53057eb7fd5e2f47320ed398e9a899e05c3df01ad1d62fab8347e76610413238670395ce0a20abc9f6e67ddc355b7c496e10ec01116309eb38283a358b510086fea3daff677a620853758041e863721f6080564f96637554f83dd28254d3badea3a5b78e3361f7fddac6be0c233e33d25b008843ad969ba34e024255ac20d5b0e267bde5173bfbb3b86f989a82a6c328f14b6a2748a8d295e022d868f9c81d8ee1d400af255220dd4bb72028452f6194ad1168d98abbdbac64fb12a9e93d8006d33a46ae11e3e8e57d0b7015854d6a36eff1a94747396e7c3b6307ba2c4f52193f2c3555a0cbc6c79236cfce74ac0ecbee797b50cc5b8de4e8b3898fdce14c4fc5b50ddf6e47153ab070923a6737104e49cc75332c993453e98997a562968f40c844e85f6e35af5120563df3d6e3ad0b2c0e54eb93481291d8a3a21a18b6902fd122f76033319e/5720ffe6dd8cd7490ac606371e1d1e097c6b884f89a73e4c28a59136c9a0642c702872ba7d328ba98d3978005279c767b660e5f3c8e6b00dca2fe8e55273897288264c232376becf7ca01208f6993e1f11e93ab4d133320cda5a96d39d208cce66c11e58664b560f0ef05566834b5a411d5c152e87febc48e23796ed23f22f03/tw-man-stabbed-and-abandon-in-mountain-3386536">台湾嘉义传掳人弃尸命案 三人涉案包括两名少年</a></h4>
+
+* 中港台
+
+31/12/2026 06:32
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F08%2Fistock-523699180.jpg%3Fitok%3Dbo_A3UKF&q=75"></div>
+
+<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f7255ac57f418f06b05afaabfcda6ef4cc1ae69b19def05143c40e2ae340ceac665d31c7256c5fad7c482ec461a86f0604e9873a51d3ca4dbc8cd61c2115f9ac738f8f7f6fedb2c318966e669536544b503895d489a2c441ef942cc34de78cc653603e99be5153b75a7c4aaa505a32a994163088c4eff4557e1905d8c82e1120e46a84d3ca721b63f162069ebe12bfbfab91600e3bb5a87d7d249cae33ec18996940be21e2874362789c96b0215361a6fa242334b3bf1fedc3ce41240553cedd91eb57a5a2ceccc6ecafd23577286ec2ad3ea9a84e3b9127f9dab34f0bc8a63286d2ec7e7a4506210d7a8cd4631f4920767318b967ab209d076cda2cbe23122541758cc961b41d4854a660a99a1cb3bb6aadec7d2a0b5ea674a6630e89cd1d59b72ba5fe579c2f15aba278f943c12319b59e08063bbcba6845334d89162066d025daa04ecdee9a81ff38cb56f6af930589925ca1949edc8a30b1d33de3157ea1250c22d73891fb13b2933a0333e84f315a0bbce15fb5ccb17365fce78b0905ada59332b8f9f27f7a84225f4f94a93751f59eee93433d276345812b1dfcca776ab4581fdcf4fedfc7aa2409ea8a31ec60711903072c6e86304ad0f1915058b064ca9dbc3d39f8376dd5e16210c02ffb995a23b731276662212775e118e7548f50e5749f820432ff61b9aba4a327bc5230511d6795659eab8ae40a96f15f929dc8e1c932c16221439350a19787220b28f9869c3f6f50118c428bd9fbddf6143e39c75f26a3f2c6fc1e4fd39511e4c832dcaa55824b7ad17bd17201dfd7ef036ba402851700c885c91b11142bf3274d1308c06de3f49237598b1c2e037ca10b1cde7016cea51050a758c5929fa1987ede808ecebfd97ecedfb6565081b23421dfe15e991d50739ca1e9f8b4644071439297b9e863def25b6448a139b90c64497f361ce8e79e91a871a8308eff6bc627158b9d0c3ee6a14b401adddf4a84310dca580/5720ffe6dd8cd7490ac606371e1d1e09e0606e1ee86db8b813772e48fa3dcfac2d15cd793a778f19e487624ec6c32168e966c10516a62674e5c48037d947c46d433058799e349793c5c6162ed39f78d3b1613cb3a0047d087f907e03aece4e6dffa2ae70b5084411566e66de45ebb4bf/us-small-truck-explosion-3387486">美国纽约元旦发生卡车爆炸酿八伤 其中两人伤势严重</a></h4>
+
+01/01/2027 16:47
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fscreenshot_2027-01-02_063652.png%3Fitok%3DgXNOcprh&q=65"></div>
+
+<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f7255ac57f418f06b05afaabfcda6ef4cc1ae69b19def05143c40e2ae340ceac665d31c7256c5fad7c482ec461a86f060639a55b5a5eec393a526acf8d2711b56dcc21c5870fc24070beb803650d1341066f26859f0996a0b8e0ea96adc590a64641b7832bc6eb597573e7d73dde43ccde831d64d427fbd3ba9db2af9f47b98bf06fe5775822a7d5aaf4b8477fa2a1b03e7d7be1edea9a67c4c67ed23061f6bd254108c65d001c014026c9c07fa1aae43b823f674c71cc60c496781a088bea9fc0f823603fbe74e9e3458df2cb137216631a20067edce47fd30348581cf66b61287bf8e44607844a94da10085b2781a61210c852363b22609ba1c970e7ab4a14bf25d2770b5351954e62a312679796f47dd66a3aca76cf1f22307f9dac6afb8282b8ca2c0a3c53c82c6fdefd072832a412b8a68623bdc6e1bbcfb4667938caac7aca7ae29b2b45951070723f9e2bb4d82237d2013f5880ecee588161f4bfcf13b672c3f62a8109c76325123f5746af03bf415a7f78c2888472074c00688142756bcc11dd6bc81c1a942482e4352a913650821b1d304cbf6e98ab0f4bf5f443e0353d8dd0b6ea019c1d824dfbd793850fb30c31e0d1e7373c756364c3d576c0f6ad23ad8ae23158125ed63b1114b1f7239030c07939c4da4c04e4e18fafe48adfbc8af6048eafc899ea9a17cc0015125e30f8986fc845409bd072d65a89b258720b30bb07923dd3d8eb174c4ee4e91b23ffed7b1f15e682da76e1b2c918814e8ee242fe1ed711b65d2e10653d4692c89806ff32d20df7622548e3197cc8b6a2daac240450469faff70fd47f84360e7bb599162c331e0de21dfbf326a3b4c65ab0cba1dd68a61e669514405a5e811e2e12051c16c9becb94bf0dc2c46e6a21aeaed5446d6d4e78dea1b2da5eb68bdf9914d87ae7810bcb063bbd5a9335dd29fa67db8492847197f0b8770ebd4ee5012950b67b5fcc8bc087916621ca5c25492e747/5720ffe6dd8cd7490ac606371e1d1e09c10ea1cb2e93815dd5bde2e0330e00fb0317ac68e8c94d5167c2b82878a93f64d9748d6664fca06e36a2a2f2ac7e459edc29899dba56605f6f87477b14ec4c1a8ac11d8ca3e9ee22c1498914a63e5380bfdbc6d83d0cc8e9074c071bd59477ac0190ac47d133d0e1eb3cc333fcf9de0a/56-year-old-man-missing-last-seen-in-pasir-ris-3387401">56岁男子下落不明 最后现身巴西立一带</a></h4>
+
+* 新加坡
+
+01/01/2027 08:57
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Funtitled_design_7.jpg%3Fitok%3DDQWHqfFZ&q=75"></div>
+
+<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f27169adcbfa582729ddbab1a2d70a490a85894f3b0a707a8bab275b39dc859774b32e124e8084a3014395669fe600ca19bd102bad64986db465d3970dd2d348a337bbb6ef0a6a1b68dde14e3078ef0f75243112d0fb59130911040ebfcaefe905725be4ae640bbfba62c7e12ee0f3efb64e9f8e7d925f3b2ef3410ac6eb23151f1aad1148a6eb43bb7e08ab6eeb6d7b7ab8f727cc7960e1ef21d40e0273af047c72726154edcce99691998e8a02cdc33975a868abfee061a7f0a52279a2f4a18c6e7c3134d75d9cf50d3724dc37c66ab497002e740b0d51b080bc7581a452d71efe5e089e1ffe61fe1996dabb075acafe8a7b4e769a3b8e380c5995844a0222ccf6c4ed1b649f2d449c5fc2f2394e3365a57a9af788524624208740f5ee1d9974c78d7d9e1e4d9c4f7628b3914cc6da8a218aa2a4f482a096fa0f4bf9da9ecaa84f978fdd36d8f212075fedb198ed185362f1f6ee8b2184e6e08e9cc8d3390244ad3b3f23ea246867054848fe22d3bcc212fb8bcc0ba2d6174fe5b1c884a423601ddfbd2b01025d83e5661ce99b3638d6fab65c863dc0185692bfa073aee71b9906f265746ec172a91657d39e12b8c0c3ffd195274397f25ae190d92f765fffd1cc9861db63e6a7a53f005254a94bea5c51365c600d7ccb0327b00da030751d4a83fe539fba1d86ea22c2c161ae4049ed8df9a571145df62341389eeb062ee4acd7fce1142c594fe91aa33a249416aeee647b156815053bc2c33c85468d62faa55bc7c256f672eaeb5b865d96308a1950b5de6d0c94764485bca6038a8472180ba2a674556886d9a1ad4aed076056af152e0c73ab5d1caea96a278cb1177e83587ba91e678fef5ee7fd7210b011361d4018c26b5e3bc2e1db9dfdeddf3e89ac7f7c82fe9d7cc755fa90b6f41132c1c2c7fdc91645ffe9d7e1d6057b3ce1f64a04466f5396212d5507c4678b9a28e8aab4a657b6417c32970329a66b884f0631d/5720ffe6dd8cd7490ac606371e1d1e09f24d7faf2f8b451876a053eb2e3ed214a4216c2c2a0b25b976b189496adbfd890736be406b622ed1de9430b2e0b1c014b23fcf2a53f348e50e10b298a517fbe23afa654e3e40ceaed431af74091c6d940c63349d9495a64d5d524871484d7ab43c73dd9aac5a482b5e97bfd8891fdd9b415df3e4dcd59464c09c6f9f8cb9febd142b0eb68ec076fd3978b513c0f70796/israel-closes-airspace-and-shuts-down-airport-following-strikes-on-iran-3387541">伊朗向以色列发射导弹 以拦截并宣布暂停全国民航</a></h4>
+
+01/01/2027 18:28
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fscreenshot_2027-01-02_082342.png%3Fitok%3DA4DM_nGm&q=75"></div>
+
+<h3>头条新闻</h3>
+
+<h4><a href="https://www.8world.com/world/iranian-state-media-reports-explosions-in-tehran-3387506">美以据报发动联合空袭 伊朗多座城市接连传爆炸声</a></h4>
+
+02/01/2027 07:18
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2Fw.jpg%3Fitok%3D810Cnl_L&q=75"></div>
+
+<h4><a href="https://www.8world.com/world/trump-launches-new-strikes-on-iran-3387516">特朗普证实美军空袭伊朗 警告伊朗勿袭击区域能源设施</a></h4>
+
+02/01/2027 07:36
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_150953.png%3Fitok%3DOtnI4Lkw&q=75"></div>
+
+<h4><a href="https://www.8world.com/singapore/sg-bulit-electric-cargo-vessel-sinks-in-local-waters-3387611">全电动货船在我国水域沉没 船员安全脱险无人受伤</a></h4>
+
+02/01/2027 11:08
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fvessel_sink.jpg%3Fitok%3DwFF3cW7c&q=75"></div>
+
+<h4><a href="https://www.8world.com/in-depth/focus/analysis-cyber-security-personal-data-3386551">焦点分析 | 个资外泄事件连环爆！AI让黑客无孔不入</a></h4>
+
+31/12/2026 20:48
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F1798715111-image.jpg%3Fitok%3D9LjlwEje&q=75"></div>
+
+<h4><a href="https://www.8world.com/singapore/guangxi-pyramid-scheme-arrested-sporean-released-3387321">外交部：广西涉传销活动被扣留 19名新加坡人获释</a></h4>
+
+01/01/2027 21:15
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F05%2Fistock-915806412.jpg%3Fitok%3DvAa6BB7m&q=75"></div>
+
+<h4><a href="https://www.8world.com/singapore/new-year-toto-3387501">元旦多多首奖逾539万元 三注各得近180万元</a></h4>
+
+02/01/2027 07:19
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fsg_7.jpg%3Fitok%3DK-SzGWTG&q=75"></div>
+
+<h4><a href="https://www.8world.com/in-depth/hello-singapore/tott-how-to-manage-finances-in-2027-3387376">狮城有约 | 2027年钱该怎么放？理财专家：炸鸡理论</a></h4>
+
+01/01/2027 22:37
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_hs_tott_thumb_0.jpg%3Fitok%3DE1W2aJwm&q=75"></div>
+
+<h4>订阅电邮简报</h4>
+
+精选内容速递，时时刻刻掌握最新动态。
+
+- [x] 8world
+
+- [x] vibes by 8world
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75"></div>
+
+<h4>下载 8world 应用程序</h4>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fapplestore.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fgoogleplay.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fhuaweistore_0.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F8world_app_dark.png%3Fitok%3DZn-UlI5q&q=55"></div>
+
+Mediacorp News Group © 2027
+
+✓
 
 
 ---
@@ -274,61 +1166,123 @@
 
 
 ---
-### 以总理：以美联手旨在削弱伊朗核能力和军力
-
-*2027-01-02 09:00｜8world*
-
-摘要：以色列总理艾森科特称，以色列联同美国袭击伊朗，旨在削弱伊朗核能力和其他军事能力。
-
-艾森科特说，美国认定外交途径已走到尽头，因此他与美国总统特朗普就袭击达成共识。
-
-他强调以色列将同美国合作，把军事成果转化为长期战略和外交成果；伊朗一直否认寻求发展核武器。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--5GXdKoNQ--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2027%2F01%2F02%2Fw_0.jpg%3Fitok%3D4r9puHpZ&q=75"></div>
-
-以色列总理艾森科特。（图：Ynet Global）
-
-以色列总理艾森科特表示，以色列联同美国对伊朗发动袭击，以削弱伊朗的核能力和其他军事能力，同时也希望取得长期战略成果。
-
-上任不到一个月的艾森科特在视频声明中表示，美国认定通过外交途径解决伊朗问题的努力已走到尽头，因此他同美国总统特朗普就发动袭击达成共识。
-
-他说，现在是时候重塑中东格局，让以色列不再受到伊朗政权的核武器，以及非常规武器威胁。
-
-艾森科特强调，以色列将同美国密切合作，把军事成果转化为长期的战略和外交成果。他也坦言，这可能是一项长期任务，但以色列已下定决心消除有关威胁。
-
-伊朗一直否认寻求发展核武器，而特朗普和以色列前总理内坦亚胡之前都曾多次声称，已消除伊朗的核威胁。
-
-標籤：伊朗遇袭、Attack on Iran、伊朗、美国、以色列、艾森科特
-
-
----
 ### 机不离手对年长者健康有害？专家：怎么用比用多久更重要
 
-*2027-01-02 08:50｜8world*
+*2027-01-02 08:50*
 
-摘要：受访专家指出，年长者使用电子设备并没有统一的时限标准，关键在于使用方式，以及有没有影响运动、社交活动和日常生活。
-
-数码发展及新闻部的调查显示，38%的受访年长者每天花三到五个小时在电子设备上进行休闲活动，45%表示使用电子设备对身心健康造成负面影响。
-
-专家指出，使用电子设备的时间增加也可能反映孤独、情绪低落等问题，家人应了解年长者的需求，而不是一味限制使用时间。
+摘要：[x] 简体 繁体
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Felderly_looking_at_phone_istock.jpg%3Fitok%3DVVE-chIR&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+Edition:
+
+8world
+
+- [x] 简体 繁体
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75"></div>
+
+- [x]
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fyoutubr.png%3Fitok%3DFPEwcf6A&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F27%2Fwhatsapp_white.png%3Fitok%3DloeSmlLw&q=75"></div>
+
+可以玩游戏啦
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75"></div>
+
+* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75"></div>
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+分钟
+
+此音频由AI生成
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75"></div>
+
+词典
+
+字号
+
+* 极小 * 小 * 中 * 大 * 特大
+
+收藏 分享
+
+UH-OH! 难免有故障。请稍后再试。
+
+* 新加坡
+
+* 发布: 02 Jan 2027 09:03 * 更新: 2小时前
+
+点选设定，提升 Google搜索功能。知道了
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Felderly_looking_at_phone_istock.jpg%3Fitok%3DVVE-chIR&q=75"></div>
+
+示意图。（图：iStock）
+
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+点击文内词语，看词语解释、发音及翻译
+
+收藏 收藏
+
+分享
 
 年长者整天机不离手，会不会影响身心健康？受访专家指出，比起使用时间的长短，更重要的是年长者用电子设备做些什么，以及有没有因此减少运动和社交活动，并影响日常生活。
 
 新传媒亚洲新闻台CNA访问了四名年龄介于70岁到87岁的年长者，其中三人每天使用移动设备的平均时间达七个小时或以上。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75"></div>
+
 数码发展及新闻部的一项调查也发现，本地60岁及以上的年长者中，38%每天花三到五个小时在电子设备上进行休闲活动。
 
 尽管79%的受访者认为使用时间恰当，但有45%表示，使用电子设备对身心健康造成负面影响。
+
+<h4>年长者使用时间比预想中长</h4>
 
 79岁的Dick Yip每天使用手机同他人保持联系、查找尤克里里琴谱，以及浏览体育新闻等。
 
@@ -336,9 +1290,15 @@
 
 他也发现，一些一同练习尤克里里的伙伴会顾着看手机，而不是弹奏乐器。
 
+他说：“一看手机，注意力就被分散了。”
+
 另一名不愿具名的87岁老妇每天平均使用平板电脑约11个小时，远超自己估计的至少四到五个小时，当中大部分时间都在利用电子设备玩填色、麻将和数独等游戏。
 
+她说：“我一有空就会玩游戏。”
+
 老妇过去经常同丈夫在住家附近散步，如今较少出门。
+
+<h4>长时间使用电子设备未必有害</h4>
 
 受访专家指出，年长者使用电子设备多久才算过量，并没有统一标准，关键在于用来做什么。
 
@@ -354,113 +1314,155 @@
 
 年长者越来越依赖电子设备，也可能反映孤独、情绪低落等问题，甚至是失智症的警讯。
 
+<h4>家人不应一味限制使用时间</h4>
+
 Chris Tan建议，家人应留意年长者有没有因为使用电子设备而忽略日常生活，并了解他们的需求，而不是一味限制使用时间。
 
 家人也应尊重年长者的自主权，让他们参与决定如何管理使用时间，必要时鼓励他们寻求专业医疗协助。
 
-標籤：屏幕时间、screen time
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75"></div>
 
+<h3>订阅电邮简报</h3>
 
----
-### 伊朗警告美以将面临严重后果
+每日接收头条新闻内容
 
-*2027-01-02 08:36｜8world*
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75"></div>
 
-摘要：美以军方再次联手袭击伊朗后，伊朗武装部队已展开反击，并警告美以将面临严重后果。
+<h3>下载《8视界》应用程序</h3>
 
-伊朗多座城市传出爆炸，包括德黑兰、马什哈德和伊斯法罕；伊斯法罕省有主要核设施。
+一机在手，掌握天下事
 
-伊朗关闭全国领空至当地时间2日早上8点，全国医院和医疗中心进入戒备状态。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75"></div>
 
-本摘要由AI辅助生成，仅供参考
+<h3>加入Telegram群组</h3>
 
----
+天天送上精选好内容！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fscreenshot_2027-01-02_083408.png%3Fitok%3DhjOdamXu&q=75"></div>
+<h4>视频精选</h4>
 
-2027年1月2日，以色列希伯伦领空目击一枚导弹。（图：路透社）
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798737312-image.jpg%3Fitok%3DJzlWZUCH&q=75"></div>
 
-美国和以色列军方再次联手对伊朗发动袭击后，伊朗武装部队已展开反击，并警告美以两国将面临严重后果。
+2m 18s
 
-伊朗武装部队联合参谋部发表声明说，伊朗军方已开始对美以的侵略行动作出坚决果断的回应，并警告侵略者将面临严重后果。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798816827-image.jpg%3Fitok%3DofXTkBzU&q=75"></div>
 
-伊朗国家电视台较早前报道，在包括首都德黑兰在内的多座城市发生爆炸后，伊朗武装部队已开始向目标开火，但报道没有透露具体攻击目标及军事行动的详情。
+35s
 
-伊朗首都德黑兰和第二大城市马什哈德接连传出多次爆炸声，中部城市伊斯法罕随后也发生爆炸。伊朗一些主要核设施就坐落在伊斯法罕省。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798802156-image.jpg%3Fitok%3DwCE-yi5K&q=75"></div>
 
-另外，伊朗民航组织今天（2日）凌晨发表声明说，为确保飞行安全，当局在同军方协调后，决定关闭全国领空，直到当地时间今天早上8点，也就是新加坡时间下午12点30分。
+1m 17s
 
-伊朗卫生部发言人克尔曼普尔也在社交网站X平台发文说，全国所有医院和医疗中心都已进入戒备状态。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798800619-image.jpg%3Fitok%3D72zV-lpr&q=75"></div>
 
-更多相关报道，请浏览 《美以空袭伊朗》 专页。
+37s
 
-標籤：伊朗遇袭、Attack on Iran、伊朗、美国、以色列
+<h3>热门 Popular</h3>
 
+<h4><a href="https://boost-recommend.mediacorp.sg/click/6fd641574a11dc89f9b7420e8b0a820529779e6e07271d38d5023328ed8047cd1fa7bacd870ab0ba045f2fcbafbebcde198eb6cdc4452fd7e52ffc97635f8c7a3efbdc6da8ae03550786d3701f1ef8bedc4d2650c5c66a22f2f72d99360a7260d969ea5e57afc7592e516dfa0b23fb782b0e09d4555ee1d697156aaa3b104aa22b128443fdc07a68054c5af7c88f90b0950aceb27dddf83f8b981613cb22468e6c9063236891dea043e8fd2b2c271f372146c26d3935d2c58156a49e8d0cf3b95d77dd593e0bc73fc83b7daca4548791ee9f6b54ea0f0a6d35d986eb87e5bab275ff76e77f733296bfa5e051952a8d417325ee41beb4c5f9931e4c8356348d610b89a5c300523af723aad035ba7e6f6e6714e8b27af23bd78259595309f45913951f24f05e670ae690acc9e15adf1ca0c8c0404f2204fa62b758d549fd61dabf28222083a7748006a266735e117258f234d98d7f1ac0c0ee4a8fd32dfa04f323ee5baa6f271c61272ede232a596eede065097de0f1e4776d4ad1c0397eca4463f1e49042550e2156111ec72228717a5f71c10d1ec8dbe2ebc931db01810f29cc5db52bb69fdc5d70ce0e30666f188e4aecb5e32f8f3adff7060d80a6ca69f37d16aea5e8a28b9f22a6b28d598f99fafabfff1a42ed488e2f9246cee4df8037404ed9daf27e7974393181e8916d1c4966abf700ca0471747754c9c047004b8fa7a73eb24ebee1535465ca431c29386ae9d952e5a733f11b8258daaa031683edc412c91c4b19ae176485604bf8ed660055b1a60c4063350aeb478c832de34e8ce3f4a9570ed112e784e4e7e1d10afa1c6cf08826c275608bd081c149e1ce009503879173933742c09f606e57189817d766d9c1c43e7f3096160fc416992f8baa53b53b8689a4e5f126a2378404238ab0ee7aac9fe4dc827f3c9a33ad037af8ddf7d41c478514dad62d9befe602c10adb2fc74a67b2ac6ff4ae196407ecab9922e59716a08a0fbe33aa10f6a2f01eb7f1838d733684dcc59b4f673d58ea170d255c714385b44d00cd939f48fb960a891fe672dc16b1671888ffb89686db47a1fb9b/5720ffe6dd8cd7490ac606371e1d1e09cd3b42160206e6a136f0283fd87b67e0a6afc6d9b8b3a68a91df2af93579343b753d3e0ddccd98cbbaf6159922cbb6272d98fee04c1f65f0ef33058691c9adcff8a2580fbace1281c71e967a67b213879515484cde75b05efccdf5caf751be5d25303cc20d23701911ae0adf659b9623/my-genting-accident-follow-up-3387341">云顶同路段九年两起致命意外 两辆翻覆旅巴车牌竟相同</a></h4>
 
----
-### 伊朗向以色列发射导弹 以拦截并宣布暂停全国民航
+* 东南亚
 
-*2027-01-02 08:12｜8world*
+01/01/2027 07:42
 
-摘要：美国和以色列新一轮打击伊朗后，伊朗2日凌晨向以色列发射导弹。
+5
 
-以色列军方证实正展开拦截；耶路撒冷上空发射拦截导弹，并传出多次爆炸声。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fweb_4.png%3Fitok%3DpjsinZKS&q=75"></div>
 
-以色列全国响起警报并向民众发手机预警；全国机场民航运作暂时停止。
+<h4><a href="https://boost-recommend.mediacorp.sg/click/6fd641574a11dc89f9b7420e8b0a82056b90b98ff6a6b12f9463a12120b71bbbf2ccc8ba6dac8184e557588135aac691212d47ea6b99dc1d370d9a8968d45d9d4600130ef3e73ef8d38367aefaec017221efe35481730ef1e25527e6b577cfd2aa4a43324a23b6a7a017dbf0c36cace63a5754d26106a7eec998f8720d26bf29b779fff4a2048855e59fa611ac2c0f85379259b2efb2f5ddb0296e276ee93920bb308abf22e876fabfe28b2ded77fb6ab01f0728293af064e56d5f21f97d9b204264c9cf3d8332c892d2b86c721a64df923ee110a8736b9e2ced665c7833a80d1a9d5852c1d376c6aa1adcc7f29d2e84e11636a93bf648f36df5418af9dadaee7530e3cdffb39086cda488fbf4dfc6c004e2cca8842a54d71dcc6fdf4774c6d2ec7b692375eea394345a730e976c605bc9c2524f09658d0702d138ae1ba09d727a62c8146c367c897986e411760cff7be527ce06f5a0079ae3c0f697f80e77211ad5265de7a35a218af1a695135480a49302a4289619975ce937aef4f16628b65d45ad4f7a5e3b334363259841d5c7f96ecfed5cf93800b92326ca0c6b006c2ba9c980fbc91007896d7dff3bb8067a7c19beca0151588db543861944281b82c5b5f6db19acd96fc2ad7fc85829494ef1a7f14826581b123dd71313583bc4ef9e9ac56d8c92e776694b8932b25849f356d715017341160d3295a652497e9dfba4c0e9e323c94efcdcbf9745fa4f1426b26201b2471fd8adc8a80833675875162297ccdd1743c0248af02dbcf729f6c71838843669507d9d3f082235bc28be1acf66a1c8471ba72cfe81c444939fa8c4008b3b2fe56409f40d28a712d0616fbff0c6fb2cbf76e7a3278598320104d3791351622d8d5a8560c7d7b6b1ade8b5090f2c578344b06ddb5e7edb8bc67127a3a8f4a8aee71a6947f44a045af7c7d3f2987e6d76bfdf3b2e76a9b6bf03c73ff0437fe1b22a1a75ba1c41917b4639bc036f809e72da5173a9f5f72a2d736d17427e357df3039bb703232443231a8edefc34c6589770f1d98e171c597a0d04a3f105e86dc96536fe9b74911d7aafcce10bc8/5720ffe6dd8cd7490ac606371e1d1e09cd3b42160206e6a136f0283fd87b67e0a6afc6d9b8b3a68a91df2af93579343b3ec350675675b4d8673862f4a6366b1e57eddd3a623c4bea8cbb49e1e872c48b02d4cb1fc6419a57f40c0cd71f2fd03e58b9e730616c587b7901d7d224cbdb3a">云顶下山旅巴失控翻覆 女乘客被抛出车外身亡</a></h4>
 
-本摘要由AI辅助生成，仅供参考
+01/01/2027 03:25
 
----
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fweb_1.png%3Fitok%3DcvwHjWHW&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fscreenshot_2027-01-02_082342.png%3Fitok%3Dw9XpNZGc&q=75"></div>
+<h4><a href="https://boost-recommend.mediacorp.sg/click/6fd641574a11dc89f9b7420e8b0a820522d65019e6804b2181eb205bc22f12b057c11886588939e28baf21f1468874f5cd04130067874978325c52192af51939bc4a7b64e6bc224e07a28e3fc2096c7f466a5c8f4889289e3445cd1bdc2b253be7c0832ddccf4db45dc55d4bd0ca247a8263b7fa02e27fee4ff014faf844b62ce18a7d3a09295a722b925ea26ea8446369d97d99a62c6b210ff479e64bfa7c3d8143898918230df655af99bc6074a40d04f72fef748db72c24d0c03e77d7ab8babcbda72503e2ef680a5906016ddbea69a2b6d223a233e20f911b1452faf56cf046cdc91e61463c40f254d59b86a55eefd1d4b08a4cdd38385f7d9aaf19fd768601f39dae4d348e7429838a4e26268afc9b45e58750c5e96bce95df8a72a1c5747f83fc0769692e3c0c7fb54f5c1ab1813b5f17d2ec4b73db9b2c6efd8a0abb5287166ff15e8010260a08b406759c0707bb78b11efe0f44f7110c88c5a9b1ad2c8531b0303219f30e61e3e53c20e27aa4f9d21c03a598032979bc14580042370d44ca5a2c92489caa49702b3e68d26cbc6c8a639beee0cbab527c4955483cf0bee61f55209a903918aff3b8f2fe6877572a1f7c7c7d557ee75dd678def87429bbd714563375465bef2ddd1fb908c39fa66d16c7af5c408d8f0381f20ae841b87b88904467af51584170fb1760b4f622798fdbb3516466fa0832c54c2dc8182eeb7a0cce3dca86c2db3f082cf97e8b0063e286c05703d411bf4551f4eb05d048306ccfbb222a11e04c7df09085b693bb617d8f8d54266416bc14d9d7ad913f34d16eb78495710db714460dda7ab22e7761a9798707b3aff7d8fdc8b3f836c0f8c2a904870b7614eb6f0528b9aee517495adb3dad092848b67bfc7ad3828d87db4b66c60e5632164e8d4dd68b9d080e12ec7b3916536ef0e2b98d99869605d0b315bf7b4ab7975d278b2dd7265ae5e656f38fd26a232fb080baf9f39d1f87d5c877b973280c3fe5b84f0389e75b1c617282d354c447f459a6086b04c7c126efdbcb63cc09137f2eb33197e3459f5ce04a03257b611d84bd524665f16f3acbae0de845a76665b8363388230ffa45c92d0b6/5720ffe6dd8cd7490ac606371e1d1e09cd3b42160206e6a136f0283fd87b67e0609b2215010c134b8081eedf7f8df5b094452cd7be7b42195e7a2c638583a484eaf03b7aa389d04f255cde3efb5188c13094497998019e12af1da6caa83edaaec65b21e8510d83f3e0deac601ccfabc9">马国数码入境卡申报遇阻 旅客仍可通过其他渠道申报</a></h4>
 
-本·古里安机场，以色列宣布暂停全国所有机场的民航运作。（图：Ynet Global）
+01/01/2027 04:00
 
-美国和以色列联手对伊朗发动新一轮军事打击后，伊朗向以色列发射导弹。以色列军方展开拦截行动，当局也宣布暂停全国所有机场的民航运作。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fniise_reponse_to_mdac.jpg%3Fitok%3DLpFNc5E7&q=75"></div>
 
-《法新社》报道，以色列今天（2日）凌晨发出伊朗导弹来袭警报后，在耶路撒冷上空发射拦截导弹。记者在耶路撒冷听到至少六次爆炸声，以色列其他地区也传出爆炸声。
+<h4><a href="https://boost-recommend.mediacorp.sg/click/6fd641574a11dc89f9b7420e8b0a8205608bd61f90e3b66e8d24c0a560a142c42e864496cd8ff46c44b395c020854bb8336030eecdd52ebd5a87625ff787615944403935f8bd8dd2fa163b09b1b0b0d12fceeab43530cd8e940f2c15c405dea128a38bb83fd7c71860d5627bfb0579f69a49a52c645d7376f0cf75eaa77cd9fb77abe1a4095bfab4c9c497731367c24bf7cd53f61a31fb7ca0251cad956dc23c9403fd2464d60ebc82b623d4d7a909b8b4534bd6f51d2266f18781e3a56197de39039589eebbbdfe65139cb606c50252959719955d5ea3dbcedf68562060b4cb395463ec0b38948d230b59aae8d6d848172b495112735825aba0362b1df63e773bd05152606ee8359f94542f6c8168f90f04569822c0296b8e83b248022ac846352378d91f1797bb17b853be3db619f47a64b7f2727ced067e9bb956ba2a6bc49ed6cf51165c88979aeb975990b070274bd941b299042e54c90b00d4306fbf92579002b771dc1657ee233c2578ed78090471cbca9ce360767009a6f6e833bfed29d4776953ab32cfd0d279151a693f3a9a616590bf1ea509a924624854ef8f6e8b0d78056324f21589ede740f653a7f2781383143808cd1c0181a4df9058fea752bb4654460bff6ca4b48941fd4a9cc1a2ca0a471e61df3dbfa09023afa7a244882ae573a2be0588215a8618f834bf78ef3b64b2ecdefef1dfdd4e4fb8e1ed3557541ad31799d0571b0456447040d4b11252d9a46421f6ed27e4f8af3c65a533937646f8388b2aabe58b1a64df78fcf85cd989493b13f517e9a3a738f5dc26221ff765cc871fc46e4b2c60cc2ded14729eedb9509bbbb766c150c75c5bf373a95a1d738402d776fddfba7034e436a1ff59762ed5920d6142622f4fecfb83003b76d434cbc6179f97a61855795ac6638ea10e87ad44251c164dfce37e741fbd8c81e507084b274579945c49b35bccfcdafac566bf05dfe5ba884ab13ec1f491df7026cce8e78de7920907a21314d06ede16a399bf0b88a1f73a63c2c9c9adf8904ee0b6212e38b44d73d0081b170d6ca93dc95a408b5f643068dc4d27d0272bf3a839ea6c5c2e774ee8fca323a0508d08/5720ffe6dd8cd7490ac606371e1d1e09286944aa6d16ecc51859672e039f290404e084439a05506442e05342b45e646f8900c51a3c84f6ee59a50e90750911731663d7ae5c91465737a91a1f3dff2c8948953e7d674abcd40e75ddd5c91a827959bcdd76255a2535f564bd249f23dfb4/trump-launches-new-strikes-on-iran-3387516">特朗普证实美军空袭伊朗 警告伊朗勿袭击区域能源设施</a></h4>
 
-以色列方面证实，正在拦截伊朗发射的导弹。
+* 国际
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fscreenshot_2027-01-02_084816.png%3Fitok%3D7XXWn7Z7&q=75"></div>
+01/01/2027 17:36
 
-2027年1月2日，向以色列发射的导弹被拦截。（图：路透社/Amir Cohen）
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_150953.png%3Fitok%3DKGjgAnIH&q=75"></div>
 
-以色列军方较早前发表声明说，全国各地响起警报，当局也通过手机向民众发出预警，提醒民众做好应对可能发生的导弹袭击的准备。
+<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062fe03b3cdb047894dafb131aada05515c1693c08476daf044a9258de6f25243740031cbfe82512631fb44906dfff77ddea38ce4e0a0058b34cf5ec7b62a10c183ffb499c7dc7f7c650e0ab530f3abe0457a88b607c35ac385a1357de965f149bd5446a240bea1837d457d3beca4fe4085e4509cd68ce0f4f04342e143fb76635189ee551ce7ad787c4f1cfc756282ab0c0004407b061ddab78479b0865ac3bba443b751f2b05f495b06692327c73853c9ddb95a2bb48a9291b89fe004ad0d16bda3a3b0cfb3f5ced67b2c4a1df277c91d5d3d76e87b5782c290a4da8a3455adcc31cc8c9589f16f7cf56af29cab9e567fa5bd1db08acde74c62ccd97bf4a7dbca11aa4915dd2be15d5e7445ff9c3ebe6268c90443e1017a78e75c320a9b45894875edd65f4b3f6c46216fe5b92bbb0b424d881a8d012ec8f9657aa87ea3636a4b29e61b05e6abd7cc77d1003c0d55b41712ab85b31762b477335954c50d1a91b3d72854aaa31ef43827091eaf8edfde8c9a4453f49b719d64477dd9fc038078cfd160584018dc5fdff103677df4cd2fbc4518fc708e86124067188d5d90a3b7b672bf317bab5d2d96f3c56744a0fa77b4d62f3264f70c29bb12b1efd20ab1bb285e79dda86326c79100cfbf1890a67a013e598166d3b7b0791db604f484a6b688b4ec47d3d143104c72561f03cede462645b7b7bfabef3bf12c738b64bc797ce6be0c3db729411e0c52556141ce20186ecd16b059d4a835c4115292e4b2d487c0cdeaf0c74953aa415639366bf7c87babf22d596cee28ac71d984d2a48ac778dc11666e012870e4552cc9debd692a48ca61af06cd808c8a9be4ecc6168ce84c6b031702b9883e1e220921cf267a67d1d6e874806539f8aa76ff1e41f0456a658c442b5b8e4b7bbf5b85e8332f59e4e8c6726658578a83c2b85751d1805e7002a9968a57036856d5df21eca7c00271a799d89994856c2ee41030ab62ff20c73ab44922447d1b8f03c2698901022f4bf769afe1cc6125dd7902641ad86ed83ac1eb50cd80c62d0755ee1ebf43959dfd3793770bf065b70b584f1ec7f2503cca4d5a0/5720ffe6dd8cd7490ac606371e1d1e09c10ea1cb2e93815dd5bde2e0330e00fb0c9f27585d467009d5c6d8a5fdada189ff655d2176e513278d61676d35556f3afadbe3314768a03d4c2a9321a5b61968155909ad2924cc9756f1f430ef5a3990">产房内倒数迎新年 男婴零时零分准时报到</a></h4>
 
-以色列机场管理局也宣布，暂时停止全国所有机场的民航运作，并呼吁乘客不要前往机场。
+01/01/2027 03:21
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fscreenshot_2027-01-02_084530.png%3Fitok%3DlM1WHpyP&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fwhatsapp_image_2027-01-01_at_4.50.51_pm.jpeg%3Fitok%3DydFctCMS&q=75"></div>
 
-2027年1月2日，以色列特拉维夫拉响导弹警报，民众纷纷进入地下停车场避难。（图：法新社/Ilia YEFIMOVICH）
+<h4><a href="https://boost-recommend.mediacorp.sg/click/6fd641574a11dc89f9b7420e8b0a82051327149feb201a6b5e033f634735f18ac3c57fae3ba20ea69b2462a21c1bbc2f3f12523be40b4296bb648282954f85f193ee609eb6a0a348ee2ba902d6b268bcfde803040dd9c29c230d8ef5d7027693f899c17a7c1444f62c643a6bec84413687c0d1893f4e846b18e6fd9e21aa58c877b25432b8f898c62758299b3a6b4daeb3799c98321005afe0fe7d4191dcda63911d82aa90b244557f23a3a03b5168b0f14141ca5c0b8fea746c3d488bc586f1a2d6e4772a2acfd6135b02401d73c88d6c5b321e40d29819a36c4ce6d03ef6d01a91f7abee5e9a293f80fd090eb65d81e5551718ea64954edca236ae61b8d72942eb1a0b0ab9438187e4c5d972fc6b43cca41ba5fd36c8f60a65a764d24b2468bf620bc525b457e24d9d12f9a40c74b7229b2e3922e9aa62d596fcc37738480b11e460479adaa74755f643d4452b0c748996830c09e3ae4c5535acb6663217c29916a6ab3c58800649452bec81de711f09834f37f604184a97c54db23508ada982cb3d35aed829f28ecc9aa8f6efa51fbbb4eacc4362728fe394e98b9acddd9eb56a7b2f41424f640666a212e8e208e8a05a2e56d4884bbd7b6fbacd73793a6a1f0f7cb7753b12796a15a7408559e9bf67e5f93e70cd7c0333c3fe83749296d92212bfea8712a734abe1366361f3c8263d38c3674f8239402bd9b377462f27100e0a478fdeb355c89888cd667feedc37c564e896071d26d3b9f406a523471bf3912cc81f48e368dca95767a98547641630b580efe26bb0d1ae3a5c6d8fd7f8527ef2960755a6a55cd1762e38651a4a71e185538b14681d5b3a62b94f2994d7776e67611e279007040c60b42db038eea98dbc9f454b86e6eaced4dd9620f742ea13eecd7308d2a68cc98a5fd7b1e7b30851499c20161a1a72d9fa6be6c72351040ecc0690eba4a3031320078057a3971b227c15c5818cfa24bc3adb9e47010ccd73afe03b2c9e4469a2974a9a25adab68054d6968456fa232048e5c375bfcb4c3eb6227f0c9383ac2905186d2b6ee6ebde555eef4a36e2203cb68990c7fc7ee8a44475a0003e33ead05174f5a59da314e/5720ffe6dd8cd7490ac606371e1d1e09cd3b42160206e6a136f0283fd87b67e01f173022574bd67089a17deeb3e0917b25b015dfdba4ff0fbbdf7173b14545bce39056eb3d93f6c9c8d42374c319bc6693d97312b6d6c7278459e4a656255f49c898897161b3117168274f798b6ece40e873f4e025686a39de79d4a020f4f399/msia-selangor-uniform-twenty-years-debt-3387236">马国男子20年后替亡父还校服欠款 店主只收1令吉</a></h4>
 
-更多相关报道，请浏览 《美以空袭伊朗》 专页。
+01/01/2027 04:48
 
-標籤：伊朗遇袭、Attack on Iran、伊朗、美国、以色列
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fselangor_uniform_shop.jpg%3Fitok%3DsqX_7oqW&q=75"></div>
 
+<h3>头条新闻</h3>
 
----
-### 美众议院民主党议员：下周将推动立法结束美伊战争
+<h4><a href="https://www.8world.com/world/iranian-state-media-reports-explosions-in-tehran-3387506">美以据报发动联合空袭 伊朗多座城市接连传爆炸声</a></h4>
 
-*2027-01-02 08:05｜8world*
+02/01/2027 07:18
 
-摘要：特朗普对伊朗发动新一轮袭击后，美国众议院民主党议员将推动立法，结束美国对伊朗的战争。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2Fw.jpg%3Fitok%3D810Cnl_L&q=75"></div>
 
-即将出任众议院议长的杰弗里斯说，民主党议员下周初将提出具有法律约束力的法案。
+02/01/2027 07:36
 
-本摘要由AI辅助生成，仅供参考
+<h4><a href="https://www.8world.com/singapore/sg-bulit-electric-cargo-vessel-sinks-in-local-waters-3387611">全电动货船在我国水域沉没 船员安全脱险无人受伤</a></h4>
 
----
+02/01/2027 11:08
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fscreenshot_2027-01-02_080134.png%3Fitok%3DiVCESHdC&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fvessel_sink.jpg%3Fitok%3DwFF3cW7c&q=75"></div>
 
-即将出任美国众议院议长的杰弗里斯。（图：路透社/Nathan Howard）
+<h4><a href="https://www.8world.com/in-depth/focus/analysis-cyber-security-personal-data-3386551">焦点分析 | 个资外泄事件连环爆！AI让黑客无孔不入</a></h4>
 
-美国总统特朗普对伊朗发动新一轮袭击后，美国众议院民主党议员表示，将推动立法，结束美国对伊朗的战争。
+31/12/2026 20:48
 
-《路透社》报道，即将出任美国众议院议长的杰弗里斯（Hakeem Jeffries）在社交网站X平台发文说，民主党议员将在下个星期初推动具有法律约束力的法案，以结束这场战争。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F1798715111-image.jpg%3Fitok%3D9LjlwEje&q=75"></div>
 
-標籤：伊朗遇袭、Attack on Iran、伊朗、美国、以色列
+<h4><a href="https://www.8world.com/singapore/guangxi-pyramid-scheme-arrested-sporean-released-3387321">外交部：广西涉传销活动被扣留 19名新加坡人获释</a></h4>
+
+01/01/2027 21:15
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F05%2Fistock-915806412.jpg%3Fitok%3DvAa6BB7m&q=75"></div>
+
+<h4><a href="https://www.8world.com/singapore/new-year-toto-3387501">元旦多多首奖逾539万元 三注各得近180万元</a></h4>
+
+02/01/2027 07:19
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fsg_7.jpg%3Fitok%3DK-SzGWTG&q=75"></div>
+
+<h4><a href="https://www.8world.com/in-depth/hello-singapore/tott-how-to-manage-finances-in-2027-3387376">狮城有约 | 2027年钱该怎么放？理财专家：炸鸡理论</a></h4>
+
+01/01/2027 22:37
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_hs_tott_thumb_0.jpg%3Fitok%3DE1W2aJwm&q=75"></div>
+
+<h4>订阅电邮简报</h4>
+
+精选内容速递，时时刻刻掌握最新动态。
+
+- [x] 8world
+
+- [x] vibes by 8world
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75"></div>
+
+<h4>下载 8world 应用程序</h4>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fapplestore.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fgoogleplay.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fhuaweistore_0.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F8world_app_dark.png%3Fitok%3DZn-UlI5q&q=55"></div>
+
+Mediacorp News Group © 2027
+
+✓
 
 
 ---
@@ -755,42 +1757,6 @@ MHC至今未发现相关资料在暗网或公开网站流传的证据。公司�
 针对这起事故，会员也可拨打MHC咨询热线6305 8640，或发电邮至dpo.mhc@hmimanagedhealthcare.com。
 
 標籤：保诚保险、Prudential、MSIG保险公司、MSIG Insurance、英康保险、Income Insurance、MHC Medical Network、网络安全、cybersecurity incident
-
-
----
-### 云科技公司投酷发生网安事件 个人资料遭复制 两企业客户受影响
-
-*2027-01-01 18:29｜8world*
-
-摘要：人工智能客户体验平台投酷发生网络安全事件，部分系统自去年12月30日起遭未经授权访问，个人资料和系统凭证遭复制，目前已知有两家客户受影响。不过，投酷并未透露受影响的是哪两家客户。
-
-根据投酷的官方网站，公司的客户包括送餐平台foodpanda、私召车平台Gojek、眼镜零售商Lenskart、综合保健集团子公司Alliance Medinet、talabat以及Glovo等企业。
-
-集团已暂停数台受影响服务器的运作，并着手更换外泄的系统凭证，目前正同云端服务供应商展开调查，暂时无法评估事件对营运和财务造成的影响。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Ftoku-horizontal-blue-background.png%3Fitok%3DUm-1rv0H&q=75"></div>
-
-新加坡人工智能客服平台公司投酷有限公司。（图：投酷）
-
-本地云科技公司投酷发生网络安全事件，部分系统遭未经授权访问，个人资料和系统凭证遭复制，目前已知有两家企业客户受影响。
-
-新加坡人工智能客服平台公司投酷有限公司（Toku Ltd.）昨天（31日）通过新加坡交易所发布文告表示，集团发现部分系统遭未经授权访问，受影响的包括运行旧版联络中心平台的服务器，以及一个云端账户。
-
-根据目前掌握的资料，有关未经授权的访问始于去年12月30日，遭复制的资料包括个人资料和系统凭证（system credentials）。
-
-集团已通知目前已知受影响的两家企业客户，但尚未确定受影响资料和系统的完整范围。不过，投酷并未透露受影响的是哪两家客户。
-
-集团已暂停数台受影响服务器的运作，并正在更换外泄的系统凭证，继续加强系统安全。
-
-集团也正同云端服务供应商展开调查，并将在必要时通知其他客户和相关当局。
-
-文告指出，由于调查仍处于初步阶段，集团暂时无法评估事件对营运和财务造成的影响。如果有重大进展，公司将通过新交所发布进一步公告。
-
-標籤：投酷、toku、网络安全事件、cybersecurity incident
 
 
 ---
@@ -1112,29 +2078,105 @@ TS3跨境巴士服务今天（1日）启用，每天提供六趟往返蔡厝港�
 
 
 ---
-### 印尼苏拉威西岛暴雨引发山洪 至少4死13人失踪
+### 伊朗警告美以将面临严重后果
 
-*2027-01-01 16:32｜8world*
+*2027-01-02 08:36｜8world*
 
-摘要：印尼苏拉威西岛31日暴雨引发山洪，造成至少4人死亡、13人失踪。
+摘要：美以军方再次联手袭击伊朗后，伊朗武装部队已展开反击，并警告美以将面临严重后果。
 
-灾情波及中苏拉威西省帕里吉穆通县3个村庄，房屋和桥梁被冲毁，部分村庄交通中断。
+伊朗多座城市传出爆炸，包括德黑兰、马什哈德和伊斯法罕；伊斯法罕省有主要核设施。
 
-当地河流水位暴涨并淹没住宅区；洪水消退后，救援人员陆续寻获遇难者遗体。
+伊朗关闭全国领空至当地时间2日早上8点，全国医院和医疗中心进入戒备状态。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-印度尼西亚苏拉威西岛遭遇暴雨，引发山洪，冲毁房屋和桥梁，造成至少四人死亡、13人失踪，部分村庄对外交通中断。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fscreenshot_2027-01-02_083408.png%3Fitok%3DhjOdamXu&q=75"></div>
 
-印尼灾害管理部门今天表示，灾情发生在中苏拉威西省帕里吉穆通县（Parigi Moutong）的三个村庄，有数十户家庭受灾。
+2027年1月2日，以色列希伯伦领空目击一枚导弹。（图：路透社）
 
-当地搜救机构负责人表示，昨天（31日）下午的倾盆大雨导致河流水位暴涨并泛滥成灾，淹没住宅区。
+美国和以色列军方再次联手对伊朗发动袭击后，伊朗武装部队已展开反击，并警告美以两国将面临严重后果。
 
-救援人员昨天晚间发现一名遇难者遗体，今天上午洪水开始消退后，再寻获三具遗体。
+伊朗武装部队联合参谋部发表声明说，伊朗军方已开始对美以的侵略行动作出坚决果断的回应，并警告侵略者将面临严重后果。
 
-標籤：暴雨、山洪、flash flood
+伊朗国家电视台较早前报道，在包括首都德黑兰在内的多座城市发生爆炸后，伊朗武装部队已开始向目标开火，但报道没有透露具体攻击目标及军事行动的详情。
+
+伊朗首都德黑兰和第二大城市马什哈德接连传出多次爆炸声，中部城市伊斯法罕随后也发生爆炸。伊朗一些主要核设施就坐落在伊斯法罕省。
+
+另外，伊朗民航组织今天（2日）凌晨发表声明说，为确保飞行安全，当局在同军方协调后，决定关闭全国领空，直到当地时间今天早上8点，也就是新加坡时间下午12点30分。
+
+伊朗卫生部发言人克尔曼普尔也在社交网站X平台发文说，全国所有医院和医疗中心都已进入戒备状态。
+
+更多相关报道，请浏览 《美以空袭伊朗》 专页。
+
+標籤：伊朗遇袭、Attack on Iran、伊朗、美国、以色列
+
+
+---
+### 伊朗向以色列发射导弹 以拦截并宣布暂停全国民航
+
+*2027-01-02 08:12｜8world*
+
+摘要：美国和以色列新一轮打击伊朗后，伊朗2日凌晨向以色列发射导弹。
+
+以色列军方证实正展开拦截；耶路撒冷上空发射拦截导弹，并传出多次爆炸声。
+
+以色列全国响起警报并向民众发手机预警；全国机场民航运作暂时停止。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fscreenshot_2027-01-02_082342.png%3Fitok%3Dw9XpNZGc&q=75"></div>
+
+本·古里安机场，以色列宣布暂停全国所有机场的民航运作。（图：Ynet Global）
+
+美国和以色列联手对伊朗发动新一轮军事打击后，伊朗向以色列发射导弹。以色列军方展开拦截行动，当局也宣布暂停全国所有机场的民航运作。
+
+《法新社》报道，以色列今天（2日）凌晨发出伊朗导弹来袭警报后，在耶路撒冷上空发射拦截导弹。记者在耶路撒冷听到至少六次爆炸声，以色列其他地区也传出爆炸声。
+
+以色列方面证实，正在拦截伊朗发射的导弹。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fscreenshot_2027-01-02_084816.png%3Fitok%3D7XXWn7Z7&q=75"></div>
+
+2027年1月2日，向以色列发射的导弹被拦截。（图：路透社/Amir Cohen）
+
+以色列军方较早前发表声明说，全国各地响起警报，当局也通过手机向民众发出预警，提醒民众做好应对可能发生的导弹袭击的准备。
+
+以色列机场管理局也宣布，暂时停止全国所有机场的民航运作，并呼吁乘客不要前往机场。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fscreenshot_2027-01-02_084530.png%3Fitok%3DlM1WHpyP&q=75"></div>
+
+2027年1月2日，以色列特拉维夫拉响导弹警报，民众纷纷进入地下停车场避难。（图：法新社/Ilia YEFIMOVICH）
+
+更多相关报道，请浏览 《美以空袭伊朗》 专页。
+
+標籤：伊朗遇袭、Attack on Iran、伊朗、美国、以色列
+
+
+---
+### 美众议院民主党议员：下周将推动立法结束美伊战争
+
+*2027-01-02 08:05｜8world*
+
+摘要：特朗普对伊朗发动新一轮袭击后，美国众议院民主党议员将推动立法，结束美国对伊朗的战争。
+
+即将出任众议院议长的杰弗里斯说，民主党议员下周初将提出具有法律约束力的法案。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fscreenshot_2027-01-02_080134.png%3Fitok%3DiVCESHdC&q=75"></div>
+
+即将出任美国众议院议长的杰弗里斯。（图：路透社/Nathan Howard）
+
+美国总统特朗普对伊朗发动新一轮袭击后，美国众议院民主党议员表示，将推动立法，结束美国对伊朗的战争。
+
+《路透社》报道，即将出任美国众议院议长的杰弗里斯（Hakeem Jeffries）在社交网站X平台发文说，民主党议员将在下个星期初推动具有法律约束力的法案，以结束这场战争。
+
+標籤：伊朗遇袭、Attack on Iran、伊朗、美国、以色列
 
 
 ---
@@ -1228,25 +2270,113 @@ Axios记者引述消息人士报道，美国和以色列袭击伊朗马什哈德
 ---
 ### 特朗普证实美军空袭伊朗 警告伊朗勿袭击区域能源设施
 
-*2027-01-02 07:34｜8world*
+*2027-01-02 07:34*
 
-摘要：特朗普证实，美军以导弹、战机和无人机对伊朗发动大规模军事打击。
-
-特朗普指伊朗策划袭击、发展化武和核武等，并称已解密部分情报供国会和国际社会查阅。
-
-特朗普警告，若伊朗袭击区域能源设施，美国将摧毁伊朗能源设施、基础设施和经济命脉。
-
-以色列军方称，已同美国展开对伊朗联合军事行动，以削弱伊朗核计划。
+摘要：[x] 简体 繁体
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_150953.png%3Fitok%3DJsIuYuYw&q=75"></div><p align="center"><em>美国总统特朗普。（图：路透社）</em></p>
+Edition:
+
+8world
+
+- [x] 简体 繁体
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75"></div>
+
+- [x]
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fyoutubr.png%3Fitok%3DFPEwcf6A&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F27%2Fwhatsapp_white.png%3Fitok%3DloeSmlLw&q=75"></div>
+
+可以玩游戏啦
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75"></div>
+
+* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75"></div>
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+分钟
+
+此音频由AI生成
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75"></div>
+
+词典
+
+字号
+
+* 极小 * 小 * 中 * 大 * 特大
+
+收藏 分享
+
+UH-OH! 难免有故障。请稍后再试。
+
+* 发布: 02 Jan 2027 07:36 * 更新: 2小时前
+
+点选设定，提升 Google搜索功能。知道了
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_150953.png%3Fitok%3DJsIuYuYw&q=75"></div>
+
+美国总统特朗普。（图：路透社）
+
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+点击文内词语，看词语解释、发音及翻译
+
+收藏 收藏
+
+分享
 
 美国总统特朗普证实，美军已对伊朗发动大规模军事打击，并警告伊朗，如果袭击区域能源设施，美国将摧毁伊朗的能源设施和其他基础设施。
 
 特朗普在自家社交网站Truth Social发文说，美军出动导弹、战机和无人机对伊朗发动袭击，行动规模在现代军事史上实属罕见。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75"></div>
 
 特朗普指责伊朗过去47年来持续对美国和其他国家发动袭击，近几个月来的行为更是日益肆无忌惮，包括策划暗杀美国政府高官和军人、研发化学武器、加剧对国际航运的袭击，以及再次寻求发展核武器。
 
@@ -1258,35 +2388,123 @@ Axios记者引述消息人士报道，美国和以色列袭击伊朗马什哈德
 
 以色列军方另外发表声明说，以军已同美国展开针对伊朗的联合军事行动，恢复对伊朗的打击，以削弱伊朗的核计划，并阻止伊朗重建核能力。
 
-更多相关报道，请浏览 《美以空袭伊朗》 专页。
+_ 更多相关报道，请浏览 _ _ 《美以空袭伊朗》 _ _ 专页。 _
 
-標籤：伊朗遇袭、Attack on Iran、伊朗、美国、以色列
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75"></div>
+
+<h3>订阅电邮简报</h3>
 
 
 ---
 ### 伊朗局势升温 英国已撤离驻伊外交人员
 
-*2027-01-02 07:29｜8world*
+*2027-01-02 07:29*
 
-鉴于对伊朗安全局势的担忧，作为预防措施，英国已撤离驻伊朗外交人员。《纽约时报》、美国新闻网站Axios和《华尔街日报》等多家美国媒体早前报道，美国总统特朗普正在考虑再次对伊朗发动军事打击的可能性。英国外交部发言人说，鉴于目前的安全局势，当局已采取预防措施，暂时撤离驻伊朗的英国工作人员。发言人也表示，英国驻伊朗大使馆将继续以远程方式运作。英国之前也曾两度采取类似措施，分别是在美国和以色列在去年2月对伊朗发动袭击前，以及7月战事重启时。更多相关报道，请浏览《美以空袭伊朗》专页。
-
-摘要：英国因担忧伊朗安全局势，已暂时撤离驻伊朗外交人员。
-
-英国外交部称这是预防措施，英国驻伊朗大使馆将继续远程运作。
-
-多家美国媒体早前报道，美国总统特朗普正考虑再次对伊朗发动军事打击。
+摘要：[x] 简体 繁体
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
+Edition:
+
+8world
+
+- [x] 简体 繁体
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75"></div>
+
+- [x]
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fyoutubr.png%3Fitok%3DFPEwcf6A&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F27%2Fwhatsapp_white.png%3Fitok%3DloeSmlLw&q=75"></div>
+
+可以玩游戏啦
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75"></div>
+
+* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75"></div>
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+分钟
+
+此音频由AI生成
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75"></div>
+
+词典
+
+字号
+
+* 极小 * 小 * 中 * 大 * 特大
+
+收藏 分享
+
+UH-OH! 难免有故障。请稍后再试。
+
+* 发布: 02 Jan 2027 07:33 * 更新: 3小时前
+
+点选设定，提升 Google搜索功能。知道了
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fscreenshot_2027-01-02_072931.png%3Fitok%3DHpa-Q-e4&q=75"></div>
 
 位于伦敦的英国外交、联邦及发展部。（图：路透社/Toby Melville）
 
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+点击文内词语，看词语解释、发音及翻译
+
+收藏 收藏
+
+分享
+
 鉴于对伊朗安全局势的担忧，作为预防措施，英国已撤离驻伊朗外交人员。
 
 《纽约时报》、美国新闻网站Axios和《华尔街日报》等多家美国媒体早前报道，美国总统特朗普正在考虑再次对伊朗发动军事打击的可能性。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75"></div>
 
 英国外交部发言人说，鉴于目前的安全局势，当局已采取预防措施，暂时撤离驻伊朗的英国工作人员。
 
@@ -1294,29 +2512,131 @@ Axios记者引述消息人士报道，美国和以色列袭击伊朗马什哈德
 
 英国之前也曾两度采取类似措施，分别是在美国和以色列在去年2月对伊朗发动袭击前，以及7月战事重启时。
 
-標籤：伊朗遇袭、Attack on Iran、伊朗、美国、以色列、英国
+_ 更多相关报道，请浏览 _ _ 《美以空袭伊朗》 _ _ 专页。 _
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75"></div>
+
+<h3>订阅电邮简报</h3>
 
 
 ---
 ### 赖清德反驳特朗普涉台半导体言论 指不符合事实并吁强化防卫
 
-*2027-01-01 21:45｜8world*
+*2027-01-01 21:45*
 
-摘要：赖清德反驳特朗普将台湾半导体产业归为中国大陆的说法，指有关言论不符合事实。
-
-他以台湾半导体40年发展和台积电赴美投资为例，强调“台湾就是台湾，中国就是中国”。
-
-赖清德称台美关系仍稳固，并重申愿在对等、尊严和尊重民意基础上同大陆交流。
+摘要：[x] 简体 繁体
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
+Edition:
+
+8world
+
+- [x] 简体 繁体
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75"></div>
+
+- [x]
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fyoutubr.png%3Fitok%3DFPEwcf6A&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F27%2Fwhatsapp_white.png%3Fitok%3DloeSmlLw&q=75"></div>
+
+可以玩游戏啦
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75"></div>
+
+* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75"></div>
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+分钟
+
+此音频由AI生成
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75"></div>
+
+词典
+
+字号
+
+* 极小 * 小 * 中 * 大 * 特大
+
+收藏 分享
+
+UH-OH! 难免有故障。请稍后再试。
+
+* 中港台
+
+* 发布: 01 Jan 2027 21:47 * 更新: 13小时前
+
+点选设定，提升 Google搜索功能。知道了
+
+/
+
+Error Code: VIDEO_CLOUD_ERR_UNKNOWN
+
+Session ID: 2027-01-02:4203302e808c5c71263534eb Player Element ID: vjs_video_6410377786112
+
+OK
+
+Close Modal Dialog This is a modal window. This modal can be closed by pressing the Escape key or activating the close button.
+
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+点击文内词语，看词语解释、发音及翻译
+
+收藏 收藏
+
+分享
+
 台湾总统赖清德反驳美国总统特朗普将台湾半导体产业归为中国大陆的说法，指有关言论不符合事实。他也呼吁台湾加强防卫能力和经济韧性，并深化与民主国家的合作，以应对中国大陆日益加剧的威胁。
 
-，并声称几乎所有晶片都在中国制造，引发台湾对美国可能改变对台政策的担忧。赖清德今天强调，台湾半导体产业是当地政府，企业和学术研究机构40年来共同努力的成果，并以台积电赴美投资为例，反驳特朗普的说法。
+特朗普上周末在社交媒体发文，将台湾称为中国大陆的一部分 ，并声称几乎所有晶片都在中国制造，引发台湾对美国可能改变对台政策的担忧。赖清德今天强调，台湾半导体产业是当地政府，企业和学术研究机构40年来共同努力的成果，并以台积电赴美投资为例，反驳特朗普的说法。
 
-特朗普上周末在社交媒体发文，将台湾称为中国大陆的一部分
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75"></div>
 
 台湾总统赖清德说：“台积电到美国去投资，正足以证明台湾就是台湾，中国就是中国，否则的话，中国是不可能让台积电去美国投资的。”
 
@@ -1324,35 +2644,287 @@ Axios记者引述消息人士报道，美国和以色列袭击伊朗马什哈德
 
 而针对两岸关系，赖清德也重申，台湾致力于维持台海现状，并愿在对等、尊严及尊重台湾民意的基础上，同中国大陆展开交流。
 
-標籤：特朗普、赖清德、中国制造、Donald Trump
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75"></div>
+
+<h3>订阅电邮简报</h3>
+
+每日接收头条新闻内容
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75"></div>
+
+<h3>下载《8视界》应用程序</h3>
+
+一机在手，掌握天下事
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75"></div>
+
+<h3>加入Telegram群组</h3>
+
+天天送上精选好内容！
+
+<h4>视频精选</h4>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798737312-image.jpg%3Fitok%3DJzlWZUCH&q=75"></div>
+
+2m 18s
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798816827-image.jpg%3Fitok%3DofXTkBzU&q=75"></div>
+
+35s
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798802156-image.jpg%3Fitok%3DwCE-yi5K&q=75"></div>
+
+1m 17s
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798800619-image.jpg%3Fitok%3D72zV-lpr&q=75"></div>
+
+37s
+
+<h3>热门 Popular</h3>
+
+<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f9b6ee548375fedd7d6954ca11984b1441211c05df5d011efbab4e5b656577ee3cefdcd32371137f2c2757c7c2b9ff83d7a40031e176a3f6a25737fe60ea9e82e136b0277b692493ca4a5fbcdc4e97b635a590f4137fe8f22da78e70ffc258b92da1b0064c755e898406218da06673551e7c901e353fbf0bac7c610a685a0a8b7123272e917994ab753a8018a4e9471ee64272904561d638b7809fecbcd383891b5354bdae3fbcc108efaec5cd6c0e26005d96b85358bc67ebc422a7604e4c3007899785cb8d393a3b4a08c657a38987a204a48bd6424cc89f25ff69f443fcd97898a3e2d8fefdec10787b4c9e66fa0b5555b22d8bacba6fdc048eb4c0a975b3ff2b3204cd5ed9ac15567716fe56ccf10225eed4e53639323279de3a6f2f43d02c892de5ee4a95fe3000cbc28d4ce4844390b563a27a6075956c9c9ce0e7e65aaf85251ce6a6dad0c550cfe944e22ea972c13f271be22e20aa2b1741b8713e737101578eb710f3f53b11c20f66959c1ae69bb76d9f8274dffad28775973689a1a844647053bbc682c134d231b12889920c5c87cd41ac44700dd9acfc4e195d1ac26423d2ec82905e6ade5cdd00543b7c67a77e0d9358c87aeb07e2b24d6f89d3046d7b2d68506e4fe284509df593fbdb1e4687064b92ddd68647d7229a601a803336ff4064971a146b21310ee142c453644a5aea370563e1a85f5fda781be2e8c2ef2d69d70f572491f9fff29ef957be4eda5fba18932ec9a81b1973806a42abcefbea88539742c56baa94aaa5129ffe262b24a4d562d96dac640cf315039285baf1b2acaad65c64dd7be2f3f87b1d59784d17d50fa182f7d5ceb1b841d2e81f45312a8f02def87928dfbad5b51c86450b1155bed28ea71f00e01e84158b2bf6d2756e6f167f7f1681332433168275c07c33dc9de7fd2b6cd4ef1e3e3e2c7f2ad/5720ffe6dd8cd7490ac606371e1d1e09cd3b42160206e6a136f0283fd87b67e0a6afc6d9b8b3a68a91df2af93579343b753d3e0ddccd98cbbaf6159922cbb6272d98fee04c1f65f0ef33058691c9adcff8a2580fbace1281c71e967a67b213879515484cde75b05efccdf5caf751be5d25303cc20d23701911ae0adf659b9623/my-genting-accident-follow-up-3387341">云顶同路段九年两起致命意外 两辆翻覆旅巴车牌竟相同</a></h4>
+
+* 东南亚
+
+01/01/2027 07:42
+
+5
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fweb_4.png%3Fitok%3DpjsinZKS&q=75"></div>
+
+<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062fba8d1f46d36aaed7cecf977c3bd8cccec674ca0712f638913c4275c31b3f0f8d3d99cd207f4814d15dba7f7fc14e7828eb78cf63752736c7a63099e8d87a896044e1c2a2dcc458028951414d0e3ddf82f9185ee7bc0de41071d65338e723e49a9f3e97a6ab8da1ff7847754ba9c16555ad197d06f181cc06b1099949ad37dfc443461eb8fc064568c3f6c3c6ca42d0ac63ff046f45812bead549a4066065252478a4f5b72f8e1105cf79d08d675275be6ed2b46eb30edb48ae9e0de2b923f0326b457846d5e18794af1740c549cb04fa7fac9f95c133dd6bd371fccbd90d84dc7ccf193189af3f4c36adaec6dc7241be5d1382d668d252d24a49e2f6ed61acef6977b045339f8cafb62a0b02dea70cee171c5b3c687911ba2445e8c6e8be8064e8f27cde085efb5a819c6377883c4a179b39a082191e4ed982a06f08fecd572caa1595268f58a1ee98368775b9ba3ca88fffc227e755fee0c0329615729bd2f3e022405dc84375e170f73a9cf955b531cea0ea8b038a48c253b4c42f1a7a7b8d2b0c06afec169edc8cabfb747511c06e1920b7530c2bac2d8651e048b11e8e76c78b8193f4d2910e3cac37b58ce64c5aa2c40e9d155d5dcdc6b50b440350aa330eaf9ac465c224496de92c3610c2d4a7a793d9e00ded2bbfc3d64d15960fc20e4b4efcce9d73ac235e33eacfdf27c56462e02531c05e5889438ae20c13bf7d99ba7ca1179cb02db5df99703fc9deae769bf836e945f6ad50bdc18a1145df5bcc451c5a981613e5dbe591e9d0dcb4a3cae2284e9fab10cd1162bec60ed5953b07ca280ec591c5dc7de7316896a51d91140c5527ee43e6c98bdebfa46eed6f02507acbf58866dfc8dad7f45f94d93b2e159e95b0f4ef9eb3eefb00f51b8b0d5fb403245db86b9d4fd51dfe3bfcb94f393a0bdd0d973583f478b46e6ad0af87b1f5/5720ffe6dd8cd7490ac606371e1d1e09f24d7faf2f8b451876a053eb2e3ed21493cc225edaf8055f84f615f47e776ab6958c9311d320cd6fadbbdd5a9dea918ec6f92d40edaacbb99e3e0c539b01a9691fae7ab1b95f37e8d7aea86dd0eed6fbe0a7c6d9bb1bb507d4a1bb484bff3da0729f155fc0d605b465db4ec3e8ffc01defbabc67cd956bbd06c8b1fc05d2ca61/israel-eisenkot-said-iran-strikes-target-nuclear-capacity-3387556">以总理：以美联手旨在削弱伊朗核能力和军力</a></h4>
+
+* 国际
+
+01/01/2027 19:11
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--XthitHy8--%2Fc_fill%2Cg_auto%2Ch_468%2Cw_830%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2027%2F01%2F02%2Fw_0.jpg%3Fitok%3DBRE2zlYY&q=75"></div>
+
+<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062fba8d1f46d36aaed7cecf977c3bd8ccce367fc214531adf96db1c1f37a5a693e0c3738aee7dc7a5dc657aecf6d35005e60899ea2e207bb54423da2dc557486055a0a4ee6761ecbd70b71b9a145ed0926ad49c02650823a281ef0cf127eb3d807c02a9cbd5ef899ab3cfa48066e992434e97caf9cf941b8491b23c66f4156431056d448b93673c82da022474db169480e3b56bb43f7bbc1e1df71c79176d10974c854b3236adbe54732be288413b9e910adbd53f55422ef163c2c23ca89351f0ae9ba24688cb0a5f6c764d873669f2b41e9298eaafe1732ed0c2485dced5b9edb65e3a6f72e055faeeee764a46f070467d88091f8e9ebd85d31956773224a6078204a6b637904d3b5c512165fff1193888246c56e6b4a2081e0ecaafbf28be4c7723d90b9059072e70c849bd76a6a322b38d26b7a5d521eacd1d05828a18faa06d16d5fade94685e4b04190a84160cbd70fa74c1d3ecd1dd2bbce97005602eca85a80b87574708225952c9ab15272399305d4393738b44ef88b9680140f545963eda7368ecfa76ad4b125ead7ec57483bddb7e2dde2d1690ec06ef4813f9447039097d6e5f939d1e0bfa613309257cd53385d7ad7b03aa5cb2d0c906ccf0da76638eeb6e5caf632d0760dc4128affadf1840aa8b8a4013afc3981abe6af7aceda7db0801b8fc4264339538739c1921d00a95606df3ee7aa204fd4c32fcbd391da38ff39e149d396c9f9dee559f6c3ded6a168f5d8bb98a7d6ab2b60fa3969d40f77a32c7d5f1a517935d41885e1813541e68d5d604257f17f818e9a54f6a20ed9fce9e3f5cbee8242f7692f0b9ac39c00889ff964316153585da3ad65b5fcc2b6f29e25275bae498d5c3e223d4219a863281616328fbe24f11a172ada2da0d139904398fb114d882657c4c11fa4bee64b2544dc313ebcb927eecfe49d843867e1208d9793896662c247a73690e4c68df13/5720ffe6dd8cd7490ac606371e1d1e09cd3b42160206e6a136f0283fd87b67e0a6afc6d9b8b3a68a91df2af93579343b3ec350675675b4d8673862f4a6366b1e57eddd3a623c4bea8cbb49e1e872c48b02d4cb1fc6419a57f40c0cd71f2fd03e58b9e730616c587b7901d7d224cbdb3a">云顶下山旅巴失控翻覆 女乘客被抛出车外身亡</a></h4>
+
+01/01/2027 03:25
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fweb_1.png%3Fitok%3DcvwHjWHW&q=75"></div>
+
+<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062fba8d1f46d36aaed7cecf977c3bd8ccce367fc214531adf96db1c1f37a5a693e0c3738aee7dc7a5dc657aecf6d35005e6afebfe5079b14dfc9de4590299b158c919f681e82228d38e7857830f29e52be17a8942003f917eb652b3819037177d22230bd2635671a7b23fda2f9c903f5829ea74379dba2cd35e9b4f78669b663724f9ef379f25faf6de38a3767d2c4bc056c8a380d7bd2e3e067f23140698ac57fb1a85d23a7b8d46b91d39c638468958b8fd7d059427862a8f2f7983187d746be99be3245a19b7df9c2ca07b856df9710a920b43994136ece870d8b65b6a9d79591421fcd50e71f012071ec9336f7e6906f767f91d78100f8d0017f02c2a8fda639f144d813ef1b65052645af2f470df4eaea4b1c10e655398b93885433c43f4f3a1fe8f413e27f8875d35dd54082f4dec81c2f2acdbdeacab1686e2397c493226c2c13e13578deed57447c212a256965af5053af3eecc078c6e98573ae480d6a98327ade4091295a0e39130da9137996f97cd729fc90de7329c9ca6c57287f14b5737f3bccee9049f452e7db839b40769262126b3919ec4481e0ac2f036d2bdbbf197bd079718325183f5fc0cf44353e2c7b45f1b3df5614d9beaf1760841e522b84312b94522f2ef8c27283593f79f8c87a5cfc679cc69a612bb01472261cfa6cadf64fb2f380b8a513d74922ef9a08a4b777acca71a6c9f56e583cd9203a7e1982e21145cf0d47a21d99bf4aa273909e275891820aa4dec11c27939c7b095c91cdfbfabfc44e6339760577f72c0910348acb14e2b95305c286d851d358f2ef31a5d7714f9f6ee2278c69e92d091e8509fe343b36295ff6c5984989f7b90cb49883d6c65bc81bbb2a4cd80b4223d4cebe9f5a161bbb5b78f5d7ff2ff43ac8e48722b0427981ec2a552b5c987ee0549d062f65d31da1a4e47a80fd5e7d69417de8a64a963009ec6563a1dbb2f7017232b/5720ffe6dd8cd7490ac606371e1d1e09c10ea1cb2e93815dd5bde2e0330e00fb0317ac68e8c94d5167c2b82878a93f64d9748d6664fca06e36a2a2f2ac7e459edc29899dba56605f6f87477b14ec4c1a8ac11d8ca3e9ee22c1498914a63e5380bfdbc6d83d0cc8e9074c071bd59477ac0190ac47d133d0e1eb3cc333fcf9de0a/56-year-old-man-missing-last-seen-in-pasir-ris-3387401">56岁男子下落不明 最后现身巴西立一带</a></h4>
+
+* 新加坡
+
+01/01/2027 08:57
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Funtitled_design_7.jpg%3Fitok%3DDQWHqfFZ&q=75"></div>
+
+<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062fba8d1f46d36aaed7cecf977c3bd8cccec674ca0712f638913c4275c31b3f0f8defc6cfd6fc9726c6a018ed0860355e04c10fec4aa962ae32c59663eab052c8ff07c636300daa52352e5b364f881bb8536d008162060cfab5b04f3f3aa1d1bfd91d06fc0b75f2dce8a345b9057a303be21af04f7437a50cefe6377155044ef4318a766a24223674646a73d8e7c1deb80e2b2799939eb9aa7f7476c4e961684afc97a7e6bc15fc188aff4b785030e4aaa88a0f23aa484a88d91ecbeef895f8541efc7c344cd4f299cc6ff774660fd4cc060f7d17b9a8e5e2711c52e59030a37a3d55be17dcdd4f9e57213ddc0931fdd08ab96977da080bda7fe46783325170d49acdb52d4ef14fcf9cd5a495009797cd793f48c16d899911b24727a675d31b7b95a30e53ecda9f327d9aaad9fff5de34d08e38097e7e655e80eaca7beeb68756ad7dab5943cb8e04d157b03b0381ca0e453ad32a5da4b739b538f6d0d3f59fa51780c1c341354f413872355718f0aded9c193fecd87c07b0d93227d2dd2ba001e684d2d33b07feba1892eb61457c9e563907326f73e2dfb7d8183960c5035e07b282a11aabd5297d3c02284f5e04bca4715115a91e01abe9ba41d9c6c58e3de94109dc10ede4fc2525a1ad88b9f604c7364ef1035ee955dd3bb462c5297528858fb20fcca5993c45a4014add2a8dfda6a1f3e55e5ebfa68e04907fee22883d08f35ec5b1f3a22b2f30346cf195fa0fa5efee066ed766944536cc9987f1de838c6d140eb2916dfbbbacf85cf1bb59a29c397b50b75724c7113ddfa3c46ccf01aab16fa255c58656ef179e887ffd35b967476d55deaed838964f544eb9d4041326ceead3f25ebd91d78eddf093f828d200d4589180e9f7123233d6e6edd4f1aa1f4e288cc0c933755faa6f6867bf8799c8e9fc75ae1c25f64bbdef1c09ac3923516945e5c3b638c34dc8bfa2699eb7caa8b7/5720ffe6dd8cd7490ac606371e1d1e09c10ea1cb2e93815dd5bde2e0330e00fb30294c213be54440245027db99381d9ae4fb85a64685939147742eead873b7c9edd698fbf2131b497da32855fc53c69d5190d22f586e3c1b59d95312e3f58e23477433914dcccb896e76975699a26c2545e90bcca09586da7a6449bbfd8bdbb40b947daacec98415f003245c93bcac84/man-to-be-charged-for-fraud-by-false-representation-3387336">涉嫌擅自从客户银行户头扣款 学生托管中心董事将被控</a></h4>
+
+01/01/2027 08:02
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F22%2Flittle_professors_cna.png%3Fitok%3D4FASeljP&q=75"></div>
+
+<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062fba8d1f46d36aaed7cecf977c3bd8cccec674ca0712f638913c4275c31b3f0f8defc6cfd6fc9726c6a018ed0860355e0432dce8e9359d206d1ad220912f3be247b503d552a712cf016970233a75877c06c11d32bf9b21cce0f73377b3f5b066d3bb324b8990e152fd50076ce743f4e194bdddc439de523cdb26124bacb3ad05d193a9d866d246d2849f83699d0b43a212f80851dc30fb6bf75a45e5ba30c80e15238d7aa0820a7944e13376c0e621ddd0a65c5a25a9c177e3f5f2390c26f8a25de53e67c1bfca50d220bdc1d8dc2674ed060d8e1d5739110d83dd8c968f1e352af0ce01683e2e05363ae0914115693cd3803e9225375e9770bea0f39aff64f93ecf31e74dd9d0f77122e350bb1a77a7494061ddf7e803074e85b6e1ca5491f37b4756c16fffa74fdeb4e109499de94a8950191192905583dddcfff4f1c45a88fd64c94c268b8c89fd3aebaf652b7b6c3f4c7c6680579e108b3fd2fbe5c61c91562dfbbe401a5c88dd1d14647f8bbae96c14e74bb7d0f7a79430fcc659519eb55ce6a5a0878d135e2cfa5c290f5e7ef453c216b4b626568f6e74a8eebd27a575399b611e1b6123338c095ec2037e0bd37c0a597740eb86a49f18c8261b06c3ae705db2f15bd51c56e85422571712f3c5f1f2aed34e118fd343d77e74c4a09a02e8e4e77930e8434ab505c082ef7da6cf6b700fa35679382388798e44ddb8311181849e3bd8ad818517c2013ff79fa50ae12f853cdd4fb2cc55876777b6a0804ba1945c73d39b1d1b01ec8312e292f6e7efb0aed758796840799449fb14a8a048a52e917b12596e5929658354486ffa7bd84dec816a07dd339f14ddf5c367d7ec5ae177ae9eb2004dbcaea4cbcf289e41c8f03f346de411c4f7e89fa386bcd0f310d2f8050e521f6b6c1daacd3295acce61c0e36037303787960f2ad48528eee3fd/5720ffe6dd8cd7490ac606371e1d1e09f24d7faf2f8b451876a053eb2e3ed214a4216c2c2a0b25b976b189496adbfd890736be406b622ed1de9430b2e0b1c014b23fcf2a53f348e50e10b298a517fbe23afa654e3e40ceaed431af74091c6d940c63349d9495a64d5d524871484d7ab43c73dd9aac5a482b5e97bfd8891fdd9b415df3e4dcd59464c09c6f9f8cb9febd142b0eb68ec076fd3978b513c0f70796/israel-closes-airspace-and-shuts-down-airport-following-strikes-on-iran-3387541">伊朗向以色列发射导弹 以拦截并宣布暂停全国民航</a></h4>
+
+01/01/2027 18:28
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fscreenshot_2027-01-02_082342.png%3Fitok%3DA4DM_nGm&q=75"></div>
+
+<h3>头条新闻</h3>
+
+<h4><a href="https://www.8world.com/world/iranian-state-media-reports-explosions-in-tehran-3387506">美以据报发动联合空袭 伊朗多座城市接连传爆炸声</a></h4>
+
+02/01/2027 07:18
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2Fw.jpg%3Fitok%3D810Cnl_L&q=75"></div>
+
+<h4><a href="https://www.8world.com/world/trump-launches-new-strikes-on-iran-3387516">特朗普证实美军空袭伊朗 警告伊朗勿袭击区域能源设施</a></h4>
+
+02/01/2027 07:36
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_150953.png%3Fitok%3DOtnI4Lkw&q=75"></div>
+
+<h4><a href="https://www.8world.com/singapore/sg-bulit-electric-cargo-vessel-sinks-in-local-waters-3387611">全电动货船在我国水域沉没 船员安全脱险无人受伤</a></h4>
+
+02/01/2027 11:08
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fvessel_sink.jpg%3Fitok%3DwFF3cW7c&q=75"></div>
+
+<h4><a href="https://www.8world.com/in-depth/focus/analysis-cyber-security-personal-data-3386551">焦点分析 | 个资外泄事件连环爆！AI让黑客无孔不入</a></h4>
+
+31/12/2026 20:48
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F1798715111-image.jpg%3Fitok%3D9LjlwEje&q=75"></div>
+
+<h4><a href="https://www.8world.com/singapore/guangxi-pyramid-scheme-arrested-sporean-released-3387321">外交部：广西涉传销活动被扣留 19名新加坡人获释</a></h4>
+
+01/01/2027 21:15
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F05%2Fistock-915806412.jpg%3Fitok%3DvAa6BB7m&q=75"></div>
+
+<h4><a href="https://www.8world.com/singapore/new-year-toto-3387501">元旦多多首奖逾539万元 三注各得近180万元</a></h4>
+
+02/01/2027 07:19
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fsg_7.jpg%3Fitok%3DK-SzGWTG&q=75"></div>
+
+<h4><a href="https://www.8world.com/in-depth/hello-singapore/tott-how-to-manage-finances-in-2027-3387376">狮城有约 | 2027年钱该怎么放？理财专家：炸鸡理论</a></h4>
+
+01/01/2027 22:37
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_hs_tott_thumb_0.jpg%3Fitok%3DE1W2aJwm&q=75"></div>
+
+<h4>订阅电邮简报</h4>
+
+精选内容速递，时时刻刻掌握最新动态。
+
+- [x] 8world
+
+- [x] vibes by 8world
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75"></div>
+
+<h4>下载 8world 应用程序</h4>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fapplestore.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fgoogleplay.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fhuaweistore_0.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F8world_app_dark.png%3Fitok%3DZn-UlI5q&q=55"></div>
+
+Mediacorp News Group © 2027
+
+✓
 
 
 ---
 ### 中国将反制美汽车禁令 批美方做法“性质极其恶劣”
 
-*2027-01-01 20:13｜8world*
+*2027-01-01 20:13*
 
-摘要：中国批评美国禁止中国汽车在美销售是单边主义和保护主义，将采取坚决反制措施。
-
-美国总统特朗普30日签署《2026年网联汽车安全法案》，禁令至少持续至2042年。
-
-法案禁止进口、制造和销售与中国有关联的汽车，也禁止使用相关汽车技术。
+摘要：[x] 简体 繁体
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-针对美国禁止中国汽车在美销售，中国表示将采取坚决反制措施，并批评美方此举是典型的单边主义和保护主义措施， “ 性质极其恶劣 “ 。
+Edition:
 
-综合法新社和新华社报道，中国商务部发言人今天（ 1 日）就美国总统特朗普签署《 2026 年网联汽车安全法案》作出回应，表示中方将坚决采取反制措施，坚定维护国家主权、安全和发展利益，切实保护中国企业的正当权益。
+8world
+
+- [x] 简体 繁体
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75"></div>
+
+- [x]
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fyoutubr.png%3Fitok%3DFPEwcf6A&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F27%2Fwhatsapp_white.png%3Fitok%3DloeSmlLw&q=75"></div>
+
+可以玩游戏啦
+
+知道了 * Search
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75"></div>
+
+* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75"></div>
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+分钟
+
+此音频由AI生成
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75"></div>
+
+词典
+
+字号
+
+* 极小 * 小 * 中 * 大 * 特大
+
+收藏分享
+
+8world Whatsapp
+
+8world Facebook
+
+8world Telegram
+
+8world Wechat
+
+8world Twitter
+
+8world Weibo
+
+UH-OH! 难免有故障。请稍后再试。
+
+* 中港台
+
+* 发布: 01 Jan 2027 20:16 * 更新: 12小时前
+
+点选设定，提升 Google搜索功能。知道了
+
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+点击文内词语，看词语解释、发音及翻译
+
+收藏 收藏
+
+分享
+
+针对美国禁止中国汽车在美销售，中国表示将采取坚决反制措施，并批评美方此举是典型的单边主义和保护主义措施，“性质极其恶劣“。
+
+综合法新社和新华社报道，中国商务部发言人今天（1 日）就美国总统特朗普签署《2026 年网联汽车安全法案》作出回应，表示中方将坚决采取反制措施，坚定维护国家主权、安全和发展利益，切实保护中国企业的正当权益。
 
 发言人没有透露反制措施的具体内容，仅表示中方将适时公布有关措施。
 
-发言人指出，中方坚决反对美国国会执意推动出台有关法案，并重申美方做法严重违反世贸组织最惠国待遇、国民待遇等基本原则， “ 性质极其恶劣 “ 。
+发言人指出，中方坚决反对美国国会执意推动出台有关法案，并重申美方做法严重违反世贸组织最惠国待遇、国民待遇等基本原则，“性质极其恶劣“。
 
-中国外交部发言人毛宁昨天（ 31 日）也表示，中方将坚定维护自身合法权益，但并未明确提及反制措施。
+中国外交部发言人毛宁昨天（31 日）也表示，中方将坚定维护自身合法权益，但并未明确提及反制措施。
 
-据早前报道，美国总统特朗普星期三（ 30 日）签署法案，禁止中国汽车在美国市场销售，有关禁令将至少持续至 2042 年。
+<h4>美国对华汽车禁令至少持续至 2042 年</h4>
+
+据早前报道，美国总统特朗普星期三（30 日）签署法案，禁止中国汽车在美国市场销售，有关禁令将至少持续至 2042 年。
 
 该法案禁止进口、制造和销售与中国有关联的汽车，也禁止使用与中国有关联的汽车技术。
 
@@ -1362,103 +2934,209 @@ Axios记者引述消息人士报道，美国和以色列袭击伊朗马什哈德
 
 尽管高额关税实际上已使中国进口汽车难以进入美国市场，但来自密歇根州等汽车工业重镇的国会议员仍认为，中国汽车一旦进入美国市场，将对当地汽车产业的生存构成威胁。
 
-此外，美国近期也公布一系列措施，旨在限制中国获取先进人工智能（ AI ）晶片及晶片制造设备。
+此外，美国近期也公布一系列措施，旨在限制中国获取先进人工智能（AI）晶片及晶片制造设备。
 
-標籤：美国、United States、china 中国、汽车
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75"></div>
 
+<h3>订阅电邮简报</h3>
 
----
-### 澳门去年博彩毛收入仅增0.1% 创疫后重开以来最低增幅
+每日接收头条新闻内容
 
-*2027-01-01 17:24｜8world*
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75"></div>
 
-摘要：澳门去年博彩毛收入微增0.1%，是疫情后重开边境以来最低年度增幅。
+<h3>下载《8视界》应用程序</h3>
 
-博彩毛收入达2476亿澳门元，略高于前年的2474亿澳门元。
+一机在手，掌握天下事
 
-分析指，中国大陆消费意愿疲弱及北京收紧税务、跨境资金监管，拖累澳门博彩业表现。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75"></div>
 
-本摘要由AI辅助生成，仅供参考
+<h3>加入Telegram群组</h3>
 
----
+天天送上精选好内容！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_172438.png%3Fitok%3DqxWys-0-&q=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
+<h4>视频精选</h4>
 
-全球博彩收入最高的博彩中心澳门，去年未扣除税务和运营成本的毛收入只增长0.1%，是自冠病疫情后重新开放边境以来最低的年度增幅。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798737312-image.jpg%3Fitok%3DJzlWZUCH&q=75"></div>
 
-根据澳门博彩监察协调局今天公布的数据，澳门去年的博彩毛收入达2476亿澳门元，约等于400亿新元，略高于前年的2474亿澳门元。
+2m 18s
 
-澳门博彩业在疫情期间受到严重冲击，2022年博彩收入下跌到422亿澳门元。随着边境重新开放，博彩业在2023年强劲反弹，但过去三年的增长势头持续放缓。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798816827-image.jpg%3Fitok%3DofXTkBzU&q=75"></div>
 
-分析人士指出，中国大陆消费者消费意愿疲弱，加上北京收紧税务和跨境资金流动监管，影响澳门博彩业的表现。
+35s
 
-標籤：博彩、gambling
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798802156-image.jpg%3Fitok%3DwCE-yi5K&q=75"></div>
 
+1m 17s
 
----
-### 中国恒大地产资不抵债破产 申报债权达2200亿新元
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798800619-image.jpg%3Fitok%3D72zV-lpr&q=75"></div>
 
-*2027-01-01 16:09｜8world*
+37s
 
-摘要：广州中级法院12月31日裁定恒大地产破产，指公司无法清偿到期债务且资产不足以清偿全部债务。
+<h3>热门 Popular</h3>
 
-恒大地产债权申报总额约1.2万亿元人民币，持有货币资金仅3亿8000万元人民币。
+<h3>头条新闻</h3>
 
-恒大创办人许家印去年8月因欺诈、行贿及挪用资金等罪名被判无期徒刑。
+<h4><a href="https://www.8world.com/world/iranian-state-media-reports-explosions-in-tehran-3387506">美以据报发动联合空袭 伊朗多座城市接连传爆炸声</a></h4>
 
-本摘要由AI辅助生成，仅供参考
+02/01/2027 07:18
 
----
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2Fw.jpg%3Fitok%3D810Cnl_L&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fchina.jpg%3Fitok%3DQjhqv5IE&q=75"></div>
+<h4><a href="https://www.8world.com/world/trump-launches-new-strikes-on-iran-3387516">特朗普证实美军空袭伊朗 警告伊朗勿袭击区域能源设施</a></h4>
 
-中国恒大地产资不抵债，被法院正式裁定破产。图为恒大旗下房地产项目。（图：路透社）
+02/01/2027 07:36
 
-中国房地产巨头恒大集团旗下主要房地产开发子公司恒大地产被法院裁定破产 ，公司债权申报总额高达约1.2万亿元人民币（约2200亿新元），但持有的货币资金仅剩3亿8000万元人民币（约6970万新元）。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_150953.png%3Fitok%3DOtnI4Lkw&q=75"></div>
 
-综合路透社和中国房地产媒体《观点网》报道，广州市中级人民法院昨天（12月31日）发布公告，指恒大地产集团有限公司无法清偿到期债务，且资产不足以清偿全部债务，无人提出重整或和解申请，因此依法裁定公司破产。、
+<h4><a href="https://www.8world.com/singapore/sg-bulit-electric-cargo-vessel-sinks-in-local-waters-3387611">全电动货船在我国水域沉没 船员安全脱险无人受伤</a></h4>
 
-广州农村商业银行华夏支行早前以恒大地产资不抵债为由，向法院申请对公司进行破产清算。法院于去年8月21日受理申请，并指定清算组担任管理人。
+* 新加坡
 
-恒大地产去年12月8日召开首次债权人会议，管理人在会上确认公司已资不抵债，并提请法院宣告破产。
+02/01/2027 11:08
 
-会议文件显示，恒大地产对外债权总额达3707亿6000万元人民币（约680亿新元），绝大部分涉及关联方，非关联方债权仅为67亿2000万元人民币（约12亿3000万新元）。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fvessel_sink.jpg%3Fitok%3DwFF3cW7c&q=75"></div>
 
-恒大地产共有5044户机构债权人、2265户个人债权人及163户个体工商户债权人。
+<h4><a href="https://www.8world.com/in-depth/focus/analysis-cyber-security-personal-data-3386551">焦点分析 | 个资外泄事件连环爆！AI让黑客无孔不入</a></h4>
 
-公司目前持有5350项不动产，包括住宅、商铺、停车位及商业办公楼等，另持有179家公司的股权。
+31/12/2026 20:48
 
-恒大曾是中国最大的房地产开发商，2021年爆发债务违约危机，负债约3000亿美元（约3900亿新元）。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F1798715111-image.jpg%3Fitok%3D9LjlwEje&q=75"></div>
 
-曾是亚洲首富的恒大创办人许家印去年8月承认欺诈、行贿及挪用资金等八项罪名，被判无期徒刑，另有五名高管被判监六年至18年。
+<h4><a href="https://www.8world.com/singapore/guangxi-pyramid-scheme-arrested-sporean-released-3387321">外交部：广西涉传销活动被扣留 19名新加坡人获释</a></h4>
 
-深圳法院也分别对恒大集团及恒大地产分别被罚88亿2000万元人民币（约16亿2000万新元）及70亿元人民币（约12亿8000万新元）。
+01/01/2027 21:15
 
-標籤：China、china 中国、恒大地产、破产、资产
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F05%2Fistock-915806412.jpg%3Fitok%3DvAa6BB7m&q=75"></div>
+
+<h4><a href="https://www.8world.com/singapore/new-year-toto-3387501">元旦多多首奖逾539万元 三注各得近180万元</a></h4>
+
+02/01/2027 07:19
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fsg_7.jpg%3Fitok%3DK-SzGWTG&q=75"></div>
+
+<h4><a href="https://www.8world.com/in-depth/hello-singapore/tott-how-to-manage-finances-in-2027-3387376">狮城有约 | 2027年钱该怎么放？理财专家：炸鸡理论</a></h4>
+
+01/01/2027 22:37
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_hs_tott_thumb_0.jpg%3Fitok%3DE1W2aJwm&q=75"></div>
+
+<h4>订阅电邮简报</h4>
+
+精选内容速递，时时刻刻掌握最新动态。
 
 
 ---
 ### 男子身藏12条活蟒蛇入境深圳 动作僵硬露馅
 
-*2027-01-01 16:35｜8world*
+*2027-01-01 16:35*
 
-摘要：一名男子从香港入境深圳时，因动作僵硬被深圳湾海关拦查，身上查获12条活蛇。
-
-海关人员在男子腰背部和工装裤口袋内各发现6条蛇，均以黑色弹力织物缠绑藏匿。
-
-经鉴定，12条蛇均为受CITES管制的球蟒；中国海关提醒，违规携带濒危物种进出境或面临刑事起诉。
+摘要：[x] 简体 繁体
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
+Edition:
+
+8world
+
+- [x] 简体 繁体
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75"></div>
+
+- [x]
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fyoutubr.png%3Fitok%3DFPEwcf6A&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F27%2Fwhatsapp_white.png%3Fitok%3DloeSmlLw&q=75"></div>
+
+可以玩游戏啦
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75"></div>
+
+* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75"></div>
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+分钟
+
+此音频由AI生成
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75"></div>
+
+词典
+
+字号
+
+* 极小 * 小 * 中 * 大 * 特大
+
+收藏 分享
+
+UH-OH! 难免有故障。请稍后再试。
+
+* 中港台
+
+* 发布: 01 Jan 2027 16:51 * 更新: 18小时前
+
+点选设定，提升 Google搜索功能。知道了
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--oW9uI5n8--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2027%2F01%2F01%2Fw_0.jpg%3Fitok%3DAY8XN4Sf&q=75"></div>
 
 一名男子身上暗藏12条活蛇，企图入境深圳。（视频截图：微信/海关发布）
 
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+点击文内词语，看词语解释、发音及翻译
+
+收藏 收藏
+
+分享
+
 一名男子从香港入境深圳，身上暗藏12条活蛇，因走路时动作异常僵硬，被海关人员拦截搜身，人赃并获。
 
 《香港01》引述中国海关的微信公众号“海关发布”报道，深圳湾海关人员在监管入境旅客时， 发现这名男子经过海关监管区域时没有主动申报，且行李简便，动作僵硬，于是上前拦截检查。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75"></div>
 
 据报道，男子当时穿着黑色宽松T恤和外套，搭配多口袋工装裤。海关人员在他的腰背部发现六条活蛇，用黑色弹力薄织物、多道横向缠绕捆绑；工装裤口袋里另有六条，以同样方式包裹，共12条。
 
@@ -1466,221 +3144,425 @@ Axios记者引述消息人士报道，美国和以色列袭击伊朗马什哈德
 
 球蟒属于《濒危野生动植物种国际贸易公约》的受保护物种。（视频截图：微信/海关发布）
 
-深圳海关经鉴定，证实这12条活蛇均为球蟒（ball python），属于《濒危野生动植物种国际贸易公约》（CITES）附录Ⅱ所列的受保护物种，国际贸易受到管制。 中国海关提醒，根据公约和中国相关法规，除持有合法的野生动植物进出口证书外，禁止贸易、携带或邮寄濒危物种及其制品进出境，严重违规者可能面临刑事起诉。
+深圳海关经鉴定，证实这12条活蛇均为球蟒（ball python），属于《濒危野生动植物种国际贸易公约》（CITES）附录Ⅱ所列的受保护物种，国际贸易受到管制。
 
-標籤：中国、深圳、走私、球蟒、China、ball pythons、濒危野生动植物种国际贸易公约
+中国海关提醒，根据公约和中国相关法规，除持有合法的野生动植物进出口证书外，禁止贸易、携带或邮寄濒危物种及其制品进出境，严重违规者可能面临刑事起诉。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75"></div>
+
+<h3>订阅电邮简报</h3>
+
+每日接收头条新闻内容
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75"></div>
+
+<h3>下载《8视界》应用程序</h3>
+
+一机在手，掌握天下事
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75"></div>
+
+<h3>加入Telegram群组</h3>
+
+天天送上精选好内容！
+
+<h4>视频精选</h4>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798737312-image.jpg%3Fitok%3DJzlWZUCH&q=75"></div>
+
+2m 18s
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798816827-image.jpg%3Fitok%3DofXTkBzU&q=75"></div>
+
+35s
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798802156-image.jpg%3Fitok%3DwCE-yi5K&q=75"></div>
+
+1m 17s
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798800619-image.jpg%3Fitok%3D72zV-lpr&q=75"></div>
+
+37s
+
+<h3>热门 Popular</h3>
+
+<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f02136ce9900fd62e6d4b9a768e37a0553eb1aa0018919bd11043ee8206752bac6fb77765517195d2ce103145f891720d3305f47d4d5b5f6cb4a8c168f2a6466d4fb6d4eebcf847ac4f31a52a633b73ab06975d55f16fba60be18d78ceecc83ac570fc2f858f8c729facecef890e6bad749fbd1ed45ebf18c8cb26f388d156ce19ce673785cacd3b7668a2d4afbe57e3417e7e164b999b6ab87b2b437e1c65eae957dd3d83a1e3311f2db048066b59a00772055736eab8c61efee47f75a47a000f04376f151633fcef94b3af1f868baa1eb924b1924ba59e726e7b59ae196ecfba4de20f3e00606c0cf08515a083841df5941eac67c60373defa2ea6c2e6b27bd519bf7bb94a715c70301cbefc7f3245a7714119523d05740411db8dc4e352ff652aeaf99889a4461060f01b332f05067047541a512ba6e31a9217f730c7556c578bf385f8cda16c303bcf7f2adf2400b6e328b80e0981e2fc10b90794a65dc6a7cb8ed5ce8cd9992c3d8963b7968957826b3508ce5ef9bcc34b0ac6f0928150951b408e1fed1585351679751556f004bf6821a5f80e2cf2e06eae13a436d06794c38ff253071fe40e3ad5abe9797fd011a2f55f932524360d6586cf333835dd224ebe0fcf72f7884be371ea4755a8b2adf50c17e5168aa33dae1a2be1f6ef8023f3bdf5dfa6373efd34de29440b5c2be180c2868ef10a8f47e4821df404672e62c273abb84f67f76f8af4accbb47944ca04f936c0778d5d7537e5782cdcd45e4f144943305c6a3d2cb6187d53a2ac7ba399576c5d331eaaf1c4775c0b0a5926b5dcd9fe8429fd088ae692e1541e22d903dfd79c9b5fa113047b4440d9180bdf51cc65623d0988b345d8a27b2e06606362956428b5ac9d69fc97fe76825d79a4e6dcc60a7ae316ad1b58903fcc256b5750b0c9fbfc4a60520bc71cea01379a6fd814e43cf59fc33c23d435b50f4d0ea3e/5720ffe6dd8cd7490ac606371e1d1e09e0606e1ee86db8b813772e48fa3dcfac2d15cd793a778f19e487624ec6c32168e966c10516a62674e5c48037d947c46d433058799e349793c5c6162ed39f78d3b1613cb3a0047d087f907e03aece4e6dffa2ae70b5084411566e66de45ebb4bf/us-small-truck-explosion-3387486">美国纽约元旦发生卡车爆炸酿八伤 其中两人伤势严重</a></h4>
+
+* 国际
+
+01/01/2027 16:47
+
+5
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fscreenshot_2027-01-02_063652.png%3Fitok%3DgXNOcprh&q=65"></div>
+
+<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f68a2f254ab2ebd20defa03c3874bfc758d247eec9dc8ab2c2572edf8527957f5187f64dc7a7dc2f12096a6f1a2ea6d265150762c4a8c46a2a9a6dd3cd7fe939e1c19e80b8f3a740cc2743b4d77dfc1977cbf7b133295e182333e6aabc30282610ddd663a22171c089b810eb70aba4e207ef276fcdd5eacf2821188fa0a24641a4ee5c93162202f4aa4d4c5a87ddd2d1bdae041552b6681a73b369c61e3b6c9ca5f9af33f676ca80505defc03956813fb349674e99d8fa52c7f978c9d64f787819737535850093ba06dad514ed70df6ca8f1f252fdb354e138a11fec9a14a1e838f0c6b70d28fa926916d72a44245f231f1b77238bb2dd971035858c4f7ce44cfddc9ebdd3095801321722c13e02522d15fae705692f1f8d09825656b2b46fad79dc7b95c1f987d194e64361b045b9ea8f532bce72ca4714047ff70d852372b2d9510ab5a21d387756b9a804e5cb37497d9a340d780352ce299bb03147c2195b0deef7c8ae24e150c8b20f9550d49aec848737d861169526a317fcf7c1198737eb298121c86b5104b0eead55af886c3267f8654dab260f2a224d4a065106f1bdcf59ac97d564490e0abf560197d74f966058f9d536289c42c7d157f37bc45da4782236ad5ab2fac9cf06d7ff8315617ee7ef8fe045b39c598645e9a86f4c31778c663270f3916f3ab234098cf37960c14d59e9643277081427eea77c4b02c25e266d991190557451d771d830b07fb3259d1e0f00636da28bbf7090fff449388a949326bf5586312e55e7976eaf09c4ad526fce5ce277f0887785d29ed098c1e81af614fd3c63a6a27f20e7253d8304efc32986ba7e622d809a889e1798e7de893cb32889663be70bf72dda15a7751687d49318aba8ae3d363a8c6faab0b1a367b47d35e5d534e577bb8f462e8ab5157876cc09ee7ea80072d26049fe375520a608599c13f8015f0c159d1c22fd28e81ac2cd0704e4095941e1a27274cc8cae4c5/5720ffe6dd8cd7490ac606371e1d1e09c10ea1cb2e93815dd5bde2e0330e00fb0317ac68e8c94d5167c2b82878a93f64d9748d6664fca06e36a2a2f2ac7e459edc29899dba56605f6f87477b14ec4c1a8ac11d8ca3e9ee22c1498914a63e5380bfdbc6d83d0cc8e9074c071bd59477ac0190ac47d133d0e1eb3cc333fcf9de0a/56-year-old-man-missing-last-seen-in-pasir-ris-3387401">56岁男子下落不明 最后现身巴西立一带</a></h4>
+
+* 新加坡
+
+01/01/2027 08:57
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Funtitled_design_7.jpg%3Fitok%3DDQWHqfFZ&q=75"></div>
+
+<h4><a href="https://boost-recommend.mediacorp.sg/click/6fd641574a11dc89f9b7420e8b0a82050dfee82ab0cec355f75ce66039154b7c65580620098acf9b74aaaf55c564897c328589c3dd81c0179ec6e38930b05404688054410aef8f0c7ce130ad306fccd79448b87ac568b13c8dfecf6993f812a97a8da4a95a803a5b78eeaafbcfdb8f7eb077a304040343252eefde79c1aa80ca1c9c7ececdee052f3b13939d77a3caeec8cf63f52ace09a70992e5df5cb563c9c332a1887488f77e16435b33d1eb2293b84d48656f6256511a479001e615fd222e92abb54d89d9498589adbf3446a0f12327e2a09319add536d49484f750ee2d26a3953b1ba6c921a53d7aca26a70a4130ad004cc11625d3fdb7ce6349e56c5e9ce51410e589030356bc47879cdabde24be82a07914b64eb9beb69106d5ad904260f195ab51e90e7e2cdbb9b05ceef70b27decf5d9129fb0c2b66f71c247d1c4eb4132d89d04d6ef78e3221fd8d36aee4a5b75c67ad06944a165ba26b30fd87ab2dfc6da651d6632668380f8b844e04166141f437adbc4cf9660f909f4d848a228d317a7e0bfda008aca3fc8c90294af25bd7c9a98f5009e71398a01d50ca08845e93f6d346793373cf1c7c38589162aeeefb671360ad74ebd915f084d40f0ad993a8ae9319b70c7120881c2683c83d52f6f8e33c85962f7daca6fdcd7e0324fb94d6828546775a437330845ef9023c21ddb6496d0b459d4bda0a702c734a67906ba53519d17a9b9621eae812183257231d1426c920cea0d4f2767991f19d4b61a33e37a21c4f9f5391363d58d4773097681d0a93df4e7dad4c2abdccfa9bde1c0f3421988d8845d30a2e3dbb688cd5cee17d1c5f9007024daf5be7c04c83eccc3920f66ca53dc44ccd647732139adf69ee50b993cf5f86409f34947c8497e3697b172da47767d3ec62f744c573995a6239c83e4ddaaadd95067ef7a324c69908266e50b5191337d35733fedbe0efea8b4f7318300267f034483d450936e912850154866f072a9c1db8807a72553dab2/5720ffe6dd8cd7490ac606371e1d1e0973f50fb692f3afcaac293c21d697e92d0afcadee092472f1bf2027baa176c522d8d1d7de9c4f31e05b8c7717248c7d9525a302195299913ab9bd287f5096d6a71afdf1a348cfef137ff604fb3d7ffa11214b3bf9ade1666dc21127b224281849/hacker-weaponize-ios-vulnerabilities-3387116">不点击链接也可能中招 全球3.5亿部苹果手机恐遭入侵</a></h4>
+
+01/01/2027 02:22
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F05%2Fapple.png%3Fitok%3DvvT5msxt&q=75"></div>
+
+<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f68a2f254ab2ebd20defa03c3874bfc757dcc38a06433599453eae020d1ec473cb04acba60368926ddf7626850ad58f103d8770a7f2ea8ace7db9d05b5e60aed1911a08128b1d4357c64ff2ef5af671b03c1a8b5f2a871aa8ea4823eb6c174370356c669a75079e0fd819aadec77a50aacaebcc9ea5f35345e8ff422cf324959e8c1d80d3c5b1a9606c7a7ff9b61687c366e3f5f54d44f6c06b66ecd26bb4b44f7b79d5e36f6fa7188aba9a362f336059bdaa0477c0f3b5902eda6ae940e3e52127a7429c45741c55d43a0ca9c1e7647d212021762fb171a7678cd844f36405b6c9b7248c9c2d7296dafce02688fed3082cc733263ccd76c2cb46521a3185f6aca65954a5d3d7f325fefd689115c6523bb5310d6150b3b1d4229a30cfd7822f4c24210c6d5ab3f48a7de41fa006f3988aed4b00521cd519df2bc342be7c780dff3d5b79776369d4959770728d29dcb841935d8974829e6fad8e4ed19d7919452b73300639e8192d9996e67f922167290134f2b7ec1be121853b9b3cf61baf19f1bfabeffa720dce89bfa0e0b712a1c438500a4b5bad0de8e66d51ae90517ba193f469cb12749c640fcadbbafecf2ba9c3ca5d3e5fee9c79f7ceacc8eb0bcfeb3325235eef17241003f8f8fcbd2e88b33fac3e12cfb8b53326b829e25e0da64133a77c501c7526105290d81c63f08a8da5d4b6c771ab42b21ec08b30a1d1a7e5402302ce7aba21758c614348aa5afc6a1528fa0b2fcdf7af41f23c022e98b7822f4abcc9b1f7b8e2b5795e5933215a96a50ef07a80b049c66bbe2f7c80ddc37f57f7ae71c7a6a4898ef9d65764ff1ac2ccd8ce896704c8a049e9fe4db68e9ef5f7afc434f3a1024067fe4de76298f41ea3db58469a686a5866e58326664c7d31878159f95a00cc43c2ef974d5ef1daeec6383a8d498b3543f1a29c1f87870a58c2b74f57a191a7c7bbe27ffae13e9705b1ee61c4d3fa119b6b55a8556b027093d2/5720ffe6dd8cd7490ac606371e1d1e097c6b884f89a73e4c28a59136c9a0642c702872ba7d328ba98d3978005279c767b660e5f3c8e6b00dca2fe8e55273897288264c232376becf7ca01208f6993e1f11e93ab4d133320cda5a96d39d208cce66c11e58664b560f0ef05566834b5a411d5c152e87febc48e23796ed23f22f03/tw-man-stabbed-and-abandon-in-mountain-3386536">台湾嘉义传掳人弃尸命案 三人涉案包括两名少年</a></h4>
+
+31/12/2026 06:32
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F08%2Fistock-523699180.jpg%3Fitok%3Dbo_A3UKF&q=75"></div>
+
+<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f68a2f254ab2ebd20defa03c3874bfc757dcc38a06433599453eae020d1ec473cb04acba60368926ddf7626850ad58f103d8770a7f2ea8ace7db9d05b5e60aed1911a08128b1d4357c64ff2ef5af671b03c1a8b5f2a871aa8ea4823eb6c174370356c669a75079e0fd819aadec77a50aacaebcc9ea5f35345e8ff422cf324959e8c1d80d3c5b1a9606c7a7ff9b61687c366e3f5f54d44f6c06b66ecd26bb4b44f7b79d5e36f6fa7188aba9a362f336059bdaa0477c0f3b5902eda6ae940e3e52127a7429c45741c55d43a0ca9c1e7647d212021762fb171a7678cd844f36405b6c9b7248c9c2d7296dafce02688fed3082cc733263ccd76c2cb46521a3185f6aca65954a5d3d7f325fefd689115c6523bb5310d6150b3b1d4229a30cfd7822f4c24210c6d5ab3f48a7de41fa006f3988aed4b00521cd519df2bc342be7c780dff3d5b79776369d4959770728d29dcb841935d8974829e6fad8e4ed19d7919452b73300639e8192d9996e67f922167290134f2b7ec1be121853b9b3cf61baf19f1bfabeffa720dce89bfa0e0b712a1c438500a4b5bad0de8e66d51ae90517ba193f469cb12749c640fcadbbafecf2ba9c3ca5d3e5fee9c79f7ceacc8eb0bcfeb3325235eef17241003f8f8fcbd2e88b33fac3e12cfb8b53326b829e25e0da64133a77c501c7526105290d81c63f08a8da5d4b6c771ab42b21ec08b30a1d1a7e5402302ce7aba21758c614348aa5afc6a1528fa0b2fcdf7af41f23c022e98b7822ffcf9e3b8062c41309ccb8e7314c133f0ec297edd693ed3a032773fddd00ca612462a31c0c0c113cd60070a88bab2181e83be01e7ba68cc5cc5d686a4b0440b133df53156d17f5c468e2501a4f76c70645603f6048113dc3a3911ef6fa8282a67bf2676effcf8ded637309d8702d791a4f92308c0a45080a4f4bd9343b94ec94dc77c1c67291b9c572303cd4b3846c0a4ddd5229a858a14b004a253ee7dcc4b67/5720ffe6dd8cd7490ac606371e1d1e09c10ea1cb2e93815dd5bde2e0330e00fb98012fcb7f1e7830f0a5f16b1d7e04b11aaf0eeca123bdc4a97307dd7fb35af85720a7be0e28c1c321114bf5359d2ef0d29ddd17a4dcf518080182a0191009dc5955f6d9e20506a7b86539ee2bcc9a76/19-year-old-missing-man-3386136">19岁青少年下落不明 最后现身兀兰53通道一带</a></h4>
+
+30/12/2026 22:36
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fmissing_boy.jpeg%3Fitok%3D_ycLDttJ&q=75"></div>
+
+<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f070e240e2d34b9a6a7d32d44f8323800f82981d230409d7c24eb9712922cd4361449d96a0b30b5a926fa427b6b9307a5c898593922d123da5d3f2f68d8fadfb7d650772552c6c136fa90334dac877077df15b40667ad57b36a88119b6a2ec13e3ea3545a7f0298ccefd1e322b6a7d2019d80d9cef65cd63cab3259765395d3bbef5b026e8b6104ccd1c3dd5776ea0c8e1e2d955b8f9fd8b3a055e5926257f57b3005293620ec620a76da9e3b4bfaa99fa85d56b831876494f5ea20f8a605e52d59029fd8df4ba45fd6602d61436fe1ad4fb006f946610de6657c04fb4fe5e48c3e9d93747409cdbbbfb18661a95bc4f907a921a39cce73bd4bbc7a9aa71ac61d1c18133f521055be0c16017a23c671c48425853102dc28cb251ae8b4b5cdc74840f0916fda0a842a12908bf3156ac21dc6eef35c35a5ad27009a67bbd8fdb651dbf47ed7bed62a173372f79834066b84c407083fe606bd05f4b2bcdc10826cff504311b20f7e16da3daa10b99b173edaf47f6d9649c3c73a65919adbdfcfb035db9f04bc461a6fbfdf5bbaba3b0774df3fc994ab98e28750d3ac115deff1d896ae8f7e4a2bf1d9d1e715a0c92470410af046f30ab7a03cf475eb14e624b4aba49c9a37608e7210aacd058eafe7c0807a0586384f96eb9a31d8a2d8f64b8002222201f75574a1ac86132bee16a7c46069a80240da107f74437aa5bb9e3e8546b6d5c43d9be6af3d9c05f5ee192d7d34e0c1c725918bc942eda606912036d70414b2a68af703426d663222e1a6cca546a77cef940ba9540d573040a2c2eb96d1b087c1a1a2d84de5405e3ff33eb66eb93837b803c3efda66e57ac24e8ba6f42598dcee78f12a5fedb6ead355a725d7545cc544068dec333f1325653a8aa821c335db7e2b84d68236d56f86191c80d0c54d997f2c6b03779b5fdc7bf53cfbdd6b03111d5d6fc3a4307b6e75023deefae15f8a7ea499f6d584412f0e9dba1b54b568/5720ffe6dd8cd7490ac606371e1d1e09e0606e1ee86db8b813772e48fa3dcfac5d6bb19238687933bcc9c53e37058e7b5f29f38620a8462eda682f0448ceead69d40a67f68e41e45cb49e3336c4fccb981da4d08c06fb7209d64bb51bc8bed74a7f7edf82f920ff1a6797d6032e2f8a0/us-new-year-gun-shooting-3387521">美国多地跨年夜发生枪击 多人死伤包括八岁童情况危急</a></h4>
+
+01/01/2027 17:46
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FiStock-900894072.jpg%3Fitok%3DUPW9M_3E&q=75"></div>
+
+<h3>头条新闻</h3>
+
+<h4><a href="https://www.8world.com/world/iranian-state-media-reports-explosions-in-tehran-3387506">美以据报发动联合空袭 伊朗多座城市接连传爆炸声</a></h4>
+
+02/01/2027 07:18
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2Fw.jpg%3Fitok%3D810Cnl_L&q=75"></div>
+
+<h4><a href="https://www.8world.com/world/trump-launches-new-strikes-on-iran-3387516">特朗普证实美军空袭伊朗 警告伊朗勿袭击区域能源设施</a></h4>
+
+02/01/2027 07:36
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_150953.png%3Fitok%3DOtnI4Lkw&q=75"></div>
+
+<h4><a href="https://www.8world.com/singapore/sg-bulit-electric-cargo-vessel-sinks-in-local-waters-3387611">全电动货船在我国水域沉没 船员安全脱险无人受伤</a></h4>
+
+02/01/2027 11:08
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fvessel_sink.jpg%3Fitok%3DwFF3cW7c&q=75"></div>
+
+<h4><a href="https://www.8world.com/in-depth/focus/analysis-cyber-security-personal-data-3386551">焦点分析 | 个资外泄事件连环爆！AI让黑客无孔不入</a></h4>
+
+31/12/2026 20:48
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F1798715111-image.jpg%3Fitok%3D9LjlwEje&q=75"></div>
+
+<h4><a href="https://www.8world.com/singapore/guangxi-pyramid-scheme-arrested-sporean-released-3387321">外交部：广西涉传销活动被扣留 19名新加坡人获释</a></h4>
+
+01/01/2027 21:15
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F05%2Fistock-915806412.jpg%3Fitok%3DvAa6BB7m&q=75"></div>
+
+<h4><a href="https://www.8world.com/singapore/new-year-toto-3387501">元旦多多首奖逾539万元 三注各得近180万元</a></h4>
+
+02/01/2027 07:19
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fsg_7.jpg%3Fitok%3DK-SzGWTG&q=75"></div>
+
+<h4><a href="https://www.8world.com/in-depth/hello-singapore/tott-how-to-manage-finances-in-2027-3387376">狮城有约 | 2027年钱该怎么放？理财专家：炸鸡理论</a></h4>
+
+01/01/2027 22:37
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_hs_tott_thumb_0.jpg%3Fitok%3DE1W2aJwm&q=75"></div>
+
+<h4>订阅电邮简报</h4>
+
+精选内容速递，时时刻刻掌握最新动态。
+
+- [x] 8world
+
+- [x] vibes by 8world
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75"></div>
+
+<h4>下载 8world 应用程序</h4>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fapplestore.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fgoogleplay.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fhuaweistore_0.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F8world_app_dark.png%3Fitok%3DZn-UlI5q&q=55"></div>
+
+Mediacorp News Group © 2027
+
+✓
 
 
 ---
 ### 中国恒大地产集团被裁定破产
 
-*2027-01-01 12:37｜8world*
+*2027-01-01 12:37*
 
-摘要：广州人民法院昨天（31日）裁定恒大地产集团破产。
-
-公告指恒大地产无法清偿到期债务，资产也不足以清偿全部债务。
-
-无人提出重整或和解申请；广州法院此前受理当地银行的破产清算申请。
+摘要：[x] 简体 繁体
 
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+Edition:
+
+8world
+
+- [x] 简体 繁体
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75"></div>
+
+- [x]
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fyoutubr.png%3Fitok%3DFPEwcf6A&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F27%2Fwhatsapp_white.png%3Fitok%3DloeSmlLw&q=75"></div>
+
+可以玩游戏啦
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75"></div>
+
+* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75"></div>
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+分钟
+
+此音频由AI生成
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75"></div>
+
+词典
+
+字号
+
+* 极小 * 小 * 中 * 大 * 特大
+
+收藏 分享
+
+UH-OH! 难免有故障。请稍后再试。
+
+* 中港台
+
+* 发布: 01 Jan 2027 12:41 * 更新: 22小时前
+
+点选设定，提升 Google搜索功能。知道了
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_123915.png%3Fitok%3DfmN1gFVW&q=75"></div>
 
 恒大地产集团被裁定破产。（图：香港01）
 
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+点击文内词语，看词语解释、发音及翻译
+
+收藏 收藏
+
+分享
+
 中国昔日房地产业巨头恒大地产集团（Evergrande Group）被中国广州人民法院裁定破产。
 
 《香港电台》网站报道，根据中国最高人民法院设立的全国企业破产重整案件信息网公布的公告，法院是在昨天（31日）做出这项裁决。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75"></div>
 
 公告指出，根据专项审计及管理人员的实际清查情况，恒大地产无法清偿到期债务，而且资产不足以清偿全部债务，同时也无人提出重整或和解申请。
 
 中国法院去年8月判处恒大创始人许家印无期徒刑，广州法院随后受理当地银行对恒大地产的破产清算申请。
 
-標籤：China Evergrande Group、恒大地产、破产、bankrupt、中国 广州
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75"></div>
 
+<h3>订阅电邮简报</h3>
 
----
-### 前上海市委书记陈吉宁涉严重违纪违法 被罢免人大代表职务
+每日接收头条新闻内容
 
-*2027-01-01 07:19｜8world*
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75"></div>
 
-摘要：中国前上海市委书记陈吉宁等6人被罢免全国人大代表职务。
+<h3>下载《8视界》应用程序</h3>
 
-全国人大常委会昨天（31日）公告，其他被终止资格者包括前湖北省委书记王忠林、北京市前副市长夏林茂、深圳市前市长覃伟中等。
+一机在手，掌握天下事
 
-陈吉宁去年11月24日因涉嫌严重违纪违法受查；其落马被外界视为中共高层人事震荡。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75"></div>
 
-本摘要由AI辅助生成，仅供参考
+<h3>加入Telegram群组</h3>
 
----
+天天送上精选好内容！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_071812.png%3Fitok%3DwDqepZit&q=75"></div><p align="center"><em>前上海市委书记陈吉宁。（图：新华社）</em></p>
+<h4>视频精选</h4>
 
-因涉嫌严重违纪违法受调查的中国前上海市委书记陈吉宁等六人被罢免全国人大代表职务。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798737312-image.jpg%3Fitok%3DJzlWZUCH&q=75"></div>
 
-中国十四届全国人大常委会第二十六次会议昨天（31日）在北京闭幕。当天发布的公告显示，除了陈吉宁，另外五名被终止人大代表资格的高官包括：前湖北省委书记王忠林、北京市前副市长夏林茂、深圳市前市长覃伟中等。
+2m 18s
 
-中国当局是在去年11月24日宣布，陈吉宁因涉嫌严重违纪违法，正在接受调查。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798816827-image.jpg%3Fitok%3DofXTkBzU&q=75"></div>
 
-由于陈吉宁原本是政坛的明日之星，他的落马被外界视为中共高层的人事大震荡。
+35s
 
-標籤：全国人大代表、chen jining、陈吉宁、上海、罢免、中国
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798802156-image.jpg%3Fitok%3DwCE-yi5K&q=75"></div>
 
+1m 17s
 
----
-### 新疆MERS病患同住者检测呈阳 世卫调查人传人可能性
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798800619-image.jpg%3Fitok%3D72zV-lpr&q=75"></div>
 
-*2027-01-01 00:08｜8world*
+37s
 
-摘要：世卫通报，新疆乌鲁木齐一名MERS确诊患者的同住者检测呈阳性。
+<h3>热门 Popular</h3>
 
-这名家庭成员无症状，也没有动物接触史或外出旅行史；相关情况仍在调查。
+<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062fe2dd54312f2cca1b1b7498079cb925b1792a5e350e8e5a47e2b397f2585d4a7619cddd9dae8393ca054f74668dec0af6c66864084202b5a752a470f1463046e26cb2d3d627de46723a3047c24882723dfa616bb21e09bd962f7b8568f311032d5e7514fe75f4570399939149d837345e31e2a900672037e85cc6dd0110afe2d7b8a2a81285f28a7dc205051cfea63623aef4559d479adb7af232c077aedba5924fd420835e95265debb60d2ab68755a7af10e0a1cf513ebbedb6ca66d8424d81e75b6d739f37264b72ae42b7e217958475abb0ee35428f070241ca3b754fc8bd85868796d21e09334576da24b402f4231b3922f642af4da77f9c1fee33f4f53f36fd89f9f074bfffedef705f25bf46a2a900fee946fe052ac3511bffdba8317a5da7db543efa0f75cd96e6d76ae830a652d136bf36db327d7c655756c6293a32f47c2c034e1e3a343568300455666a8d07897f93cff0893cb8ea8d208cada2c89801e00981bcbe1a8cc80127f91672f438eeb6c6b8bb126526ea3fd104b876674ffecf526951b30e8648d6563434e6403e4f83c69283faa1e1dba026eb014e7c9db83120cc0a4296752b9e144f7878a7531b93e5dd6fc9dd97318e3c3b8d39231bed2a88a911ecbc8da51b3b3072763d82a93419ed864eeec201399b9734cf0a9fd9a69bdf4c45d729e86e882a0e4685030d5333448ba62d770c51ebe02cd1c280d6b90db40d83c803c3734b70e182e53415d280a5971f4b3e023db36eba24901437d7760708c622c2165ab6ac2ca3a79bf8fc00109656eb1c738107b8338ed4de315bca25867ad3f9ba79278074d7d7543448e08f38bcd1cdf4edb5cd2e3c288bae5567009d2d0a2400032506e00c354616455d1f3eb206860347f7dac4643012a2ba041406bc86251add1a60e964d1fad4d4b244609a88feb590d153006505/5720ffe6dd8cd7490ac606371e1d1e09c10ea1cb2e93815dd5bde2e0330e00fb30294c213be54440245027db99381d9ae4fb85a64685939147742eead873b7c9edd698fbf2131b497da32855fc53c69d5190d22f586e3c1b59d95312e3f58e23477433914dcccb896e76975699a26c2545e90bcca09586da7a6449bbfd8bdbb40b947daacec98415f003245c93bcac84/man-to-be-charged-for-fraud-by-false-representation-3387336">涉嫌擅自从客户银行户头扣款 学生托管中心董事将被控</a></h4>
 
-世卫表示，需进一步调查，以确认是否为新增感染病例，并评估人传人可能性。
+* 新加坡
 
-本摘要由AI辅助生成，仅供参考
+01/01/2027 08:02
 
----
+5
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fmerschina.jpg%3Fitok%3DXwknylcJ&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F22%2Flittle_professors_cna.png%3Fitok%3D4FASeljP&q=75"></div>
 
-电子显微镜图像显示中东呼吸综合征（MERS）病毒。（图：路透社）
+<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f17aece58b5788c627e8daa00e53fd9cce33e4981fb8710ff7f90b2ef1bade1273f3404f66b748836331d1de35e5622038f799d1cc5b0dfdcc3b068ad38c3975848d7f4eb43f27d379d340fb66fec033f628c52e0d9957db14bdf6e09aef29488b82878869f136bd1a592dea570fc535324927fff36fbf27bfa646681002810b86442fe0e6516ca5c0e944280350d8de53e223bf025bd135197f5b114ae4a403f19e9a9aa2e999d7df0dc6ffe91b89f0f9a60cceeb8707e22528b904939a321b3ea0b890e3e1cac4d5468bd9739f7b04c9e71cfc5c2f2473c4b0172591554b63e4cee3fb5f6d4789db51833f8f872b4f733d0e209d4686e3066c3e04afa5d2318dbed84f7b37c5957c07360daec262127fc42d842a51ce7bfb27529903df9cc3895518d27092d6158d97bc8892b0efa783c740ab17b9b0f84339d017c0cf62d66daa2bbae0ac82807171c474dc0e810fc05d74a2c4654d006a2c3536bcae9ce95edac427f4017a31ea325c5c96b7e678dd0f5c84843cc8379d92df92023133385aba1bcacb27a0fe9ba38a429b524aedca7a735963244180d997a894deac8864d1daf448b2b3d153b2554ef0d680c0697ddb4d8236747e966cdf32a3896f05286191955f01d7160f630e5cf89b82d88fad0d1d2a0b9c295b02f57d5a169b6119700855ee5dd965667bbf8825091557d3e39df217bed889d7754c94a7aaed7991b01ad6c23da083004f14456ad4922c33c721932d2a177820775e8241a1da8c7f42840c2307a60e99d12572d4fbe135f704fce64ed8a334e39cd7a937ece1250687a3fe80eff9fbe0aec397659cd03b0505ae53a36d94d4b6a1e1dd98d3612ce52c3c8034093930302576ce8a8333bdbe7993d923dc4f67727c91b1b7e7c7c37ad229b3d0646b900c0ec244bf2b6a45a7890fb75281ea1f924a67a184cc6146c11/5720ffe6dd8cd7490ac606371e1d1e09e0606e1ee86db8b813772e48fa3dcfac2d15cd793a778f19e487624ec6c32168e966c10516a62674e5c48037d947c46d433058799e349793c5c6162ed39f78d3b1613cb3a0047d087f907e03aece4e6dffa2ae70b5084411566e66de45ebb4bf/us-small-truck-explosion-3387486">美国纽约元旦发生卡车爆炸酿八伤 其中两人伤势严重</a></h4>
 
-世界卫生组织通报，中国新疆乌鲁木齐一名确诊中东呼吸综合征（MERS）患者的同住者，检测结果呈阳性。路透社报道，这名家庭成员并无症状，也没有与动物接触史或外出旅行史，相关情况仍在调查当中。世卫表示，需要进一步进行流行病学和实验室调查，以确定这是否属于新增感染病例，并评估人传人的可能性。，中国在这个月18日向世卫通报乌鲁木齐出现三起中东呼吸综合征病例，其中一名老妇已经死亡。根据中国国家疾病预防控制局提供的信息，三起确诊病例在症状出现前的14天内均没有国际旅行或乌鲁木齐以外的旅行史。中东呼吸综合征是由冠状病毒引起的呼吸道疾病，罕见但危险性高，主要通过受感染的单峰骆驼传播给人类，也可在人与人之间传播。
+* 国际
 
-標籤：世界卫生组织、WHO、中国新疆、China、Xinjiang、中东呼吸综合征、MERS
+01/01/2027 16:47
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fscreenshot_2027-01-02_063652.png%3Fitok%3DgXNOcprh&q=65"></div>
 
----
-### 中国宣布召回逾90万辆汽车 涉宝马丰田和马赛地－奔驰等
+<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f17aece58b5788c627e8daa00e53fd9ccfe44bbc5a0139698c7ea62e40379a63f403cc7dddd70b90f8a0712f73339c733160f62163c97874ffad14705ab1ccb5885c203b7eb19a9a41bb55f2d9eb580cee1f8ca80fa582172be4e3c0bbd8cb1ad148b56d04cee75a5308ed5c965366aca6d0e4dedf4a36ae89a96c25c39c85e20b39fff1f3a9692e227bfaf1887f1715f0414b2e7c123ce83fdb3276da2636cfe4fa09190ee54dcf73b360dc898e4ff5b4f37c2c1ba057cb6c75acd15d535b8bc5a51ad80d10b8eec0f0f658669412ff4562c0cd9750d1192610357aff40b6518b94f23d373db695885bb157bf1d8a3612a5864760f8d04bf1352deeca4ed8eee4607a1f3fc10d69ec31e8d1effe103bf085b0cd4f578baec334bbf7858d1f18254f35137f9cda2a244e9e1e81da4b896aa439a5b950534a935f389d10c9a696b6cde4b2b60d87c3267feb6a458b288ebebc738ac4bdfee65fdd2381fcd267995ffb9be8643bcc34c3502f22636e8ee409f6de704fafa54d78a83c982ddfaf4b788258398469893555dfd087af4f58ac9a6c71488172280327f479d5f45b6ab75afb74d7a13a77b49fb6cfb279d57f0442ebcdac1cc42973e4706cde90a95127abd2ef540c1eb2d59706991b6d626acc792b12e732497132ebbbe6c546cb872f710e4062e54945e0441d99a693d580c2e9cb3a3171b7eb3fd5499c7f347dbb454bc2abcd7279d2e27e9b55369c671445efa311af8cbcd1e872fc0494bcc313f45ce0116c55dadacab0a823f1aad1dfa09afc69575beefbfdf3b36e185b7d72169984f0781c2e7df055f6a14664d3b51bb3c174bc31d20c4fa68cae86edbfa7609b8ba907b959f346dc87fecd26a7cf3b8057c7f5bd2684356d1411f9b177ddca02bfa465e015c15107e19ea861adfef9d4f38bfa8b7b91d97ce942adb20f1f571/5720ffe6dd8cd7490ac606371e1d1e09cd3b42160206e6a136f0283fd87b67e0609b2215010c134b8081eedf7f8df5b094452cd7be7b42195e7a2c638583a484eaf03b7aa389d04f255cde3efb5188c13094497998019e12af1da6caa83edaaec65b21e8510d83f3e0deac601ccfabc9">马国数码入境卡申报遇阻 旅客仍可通过其他渠道申报</a></h4>
 
-*2026-12-31 22:14｜8world*
+* 东南亚
 
-摘要：中国市场监管总局宣布召回逾90万辆汽车，涉及宝马、丰田和马赛地-奔驰，原因包括起火、失去动力和制动隐患。
+01/01/2027 04:00
 
-宝马召回规模最大，明年6月30日起召回近68万8000辆国产及进口车，这些车辆的电子冷却液泵连接器可能因水份渗入而发生短路，增加车辆起火的风险。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fniise_reponse_to_mdac.jpg%3Fitok%3DLpFNc5E7&q=75"></div>
 
-丰田即日起召回14万6855辆bZ3纯电动车；马赛地-奔驰明年2月24日起召回逾8万辆进口S级车。
+<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f7b57154d8643e4978ba5f8b16e24cba7a1513926ba5cc7b4ae20468c1b09b633491a1578436fe728cf2636c4f43000015b4ad48c1bd8046625e1f5a3a48f945c37ff641327d43ef6b34abf4739b54aafdf469fc26824e5f6d1365f6824112e34b699ea6182f346276b4861b33ca61e73f4f51a7a4bb7a43d38476c78bec68009d6470e5e3a0e28a41a01e2e2927a7d229784d96b5ea38177790d937fb3ba517a967cf5c91d365e3bb9a603ca91686cef61f5de24ddd0ebda80791ee0c25ff1157155232805c3c0355ae1189e123c320082340b55c37fbd9e297627c8073fa591a32030be4fc244943f936da1d8751dc4ec3475d6d9a9493c3b3892db99e971778f30a14d597e042342e3c58ddfd44f73359a1783b1a286f26268d100c5b142d6222ffd6edcc32863b1af7fcb4ecd3ee474c49629284960ec2ab7600134de33123e00f0bc7d067263e81d9a6a7f927bf03d9a76d1166f4659e9f767a07b23900387d747828c959e55f987c78a9dc771e7c310053861a7b4cb6d2ae7bbf8b40e7309015e20130a6a7cd88b301787ed754d7a64a9ca44c40aad9a3ca0082f5bd623aec093ebe5decae081dfc990f981fca9a2d29a0085575889ca64b2b2a23401e22bca26071fa49d31c70ec6c522f1e581515456425fccd173dded08fe72046db23443808648279bf56e75e55d1cbbe3afc0f32d54f9e9e638f67c5de77b0b138dd65745c66885ca975da85a441d0738f51a32a1736ed737fd7d928a62fe147ad761cffc9ebd5a5c44d035902874890b813804dc3bc6b01d7e4ec39c24e7379ec8abe357beb22a51f4c44fa8b56bb10afa18b691e2090eb7e332206f77964359171c9d7d639812e25bacab17a6b1d36316efcef7c8784c2a034c44c6575cd3ad56108ed7e79c58f879aa68a1efa9014d8c031a1d56b6ed549a30de260b55cde971/5720ffe6dd8cd7490ac606371e1d1e0973f50fb692f3afcaac293c21d697e92d0afcadee092472f1bf2027baa176c522d8d1d7de9c4f31e05b8c7717248c7d9525a302195299913ab9bd287f5096d6a71afdf1a348cfef137ff604fb3d7ffa11214b3bf9ade1666dc21127b224281849/hacker-weaponize-ios-vulnerabilities-3387116">不点击链接也可能中招 全球3.5亿部苹果手机恐遭入侵</a></h4>
 
-本摘要由AI辅助生成，仅供参考
+01/01/2027 02:22
 
----
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F05%2Fapple.png%3Fitok%3DvvT5msxt&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F02%2F6136571061630340890.jpg%3Fitok%3DqnAE4rjv&q=75"></div>
+<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f7b57154d8643e4978ba5f8b16e24cba7a1513926ba5cc7b4ae20468c1b09b633b7f94f1da9451a614f32c8480c7ec8a0869d389837894d3a2f8a80114bce6ccf95f01c50ebcd4ea23d6ebc3bf980906ddc3f064560db9ce24508071d544563a649f49be7e706a6e2655eb598ec1029340b0c0105e3c61b8a6786c6c1fb65d4747a7bbbf1efd1e0abbf38f8086b0aa7a618933ec4644393876d18c3319f26aa0961374c0934028b400849a0c911b493b7efffcc863d67b614b4c129c7ca9be90d747784436a8167b7db693e277ebe9c88c08e38d44b4581b6d87c9ff7f96f7a59a012f821e41741c61b7fa568828504fbcf4add34cc6560934b4094d1bd164deb1bcd888e62d12bdc2431cc701fdf41b0612862d85763fbeda1f59c8fcfbac60cf2fbf9429817b03f708b8906bf32b97350d8f823716b5ef1722bd8701aaecfe32dbc5e8fd8b5985c91ad4b04dd83bc137ebe70288b400029a31af2ffce63b5b4444cbbea2edd5dfb0db7337d3ef3e49dbf896ceb75bd53004a6fdb11d2668ee3c855bd1e01a979e423ded581930d6af1bbea893f181ed106ca5cbf01b594f530dfda7acf2f502cac34ccdc7521dc74051cc6a839e5f73ce0b142ccf739b3e1021098856f3974a66b08767f17a6e65603febce3b0f644a19d65766de8313eaeeceb87f1848ddce9d42a0fceadaf35643061a7d009af4735c14cde418f770141885d5dddecd0dbb0d4eeac8422c05da6bbc1402656859a7ec32b52996ac354af5a5db329bd5f0de12e489e2adbf55176e7c30b4197b9d7fadc32e799142d6d9fba088fdeff42b5401f1949327291774b0d7258407941080901bca063307417385e0f6063ecbb15cc02cec6f399ee40b20e075b96f050049e0a59ef61ff87e9ee7cc8bbdd4bf461e43abab6f5077cf010bc72f6780d7e83bb7f43f7eeb5b62124bde49a920d2adf8685daab1ce09c5c5c75/5720ffe6dd8cd7490ac606371e1d1e09f24d7faf2f8b451876a053eb2e3ed214a4216c2c2a0b25b976b189496adbfd890736be406b622ed1de9430b2e0b1c014b23fcf2a53f348e50e10b298a517fbe23afa654e3e40ceaed431af74091c6d940c63349d9495a64d5d524871484d7ab43c73dd9aac5a482b5e97bfd8891fdd9b415df3e4dcd59464c09c6f9f8cb9febd142b0eb68ec076fd3978b513c0f70796/israel-closes-airspace-and-shuts-down-airport-following-strikes-on-iran-3387541">伊朗向以色列发射导弹 以拦截并宣布暂停全国民航</a></h4>
 
-宝马汽车。（图：路透社/Bob Strong）
+01/01/2027 18:28
 
-中国国家市场监督管理总局宣布召回超过90万辆汽车，涉及宝马（BMW）、丰田（Toyota）以及马赛地－奔驰（Mercedes-Benz）等车型。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fscreenshot_2027-01-02_082342.png%3Fitok%3DA4DM_nGm&q=75"></div>
 
-有关车辆存在多项潜在安全缺陷，可能导致车辆起火、行驶期间失去动力或制动性能下降。
+<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062fe2dd54312f2cca1b1b7498079cb925b18d6a23bcdf79bc014d4da9f692e7ad5513e8f638bf8b5286a026c5b2bc8cc1927c443a2678354e7307803c035eda1051f72ade17146cd8bb649194f816689fd9621843682370f86f6192258751778bc92e45f298d462bde886f768da5be3564814d4e7b291ad9d29f4eea41b9d5ed8e369450d946a330fa14e4aaeefadfad2c584cff69bb7225cc7c690855ccccd31ab6699573dcb43038db8c35290aeffba27ce6511f1032437e2dd6fd1f87694c89da111c5c69db03b3677e3b866f2626fb6b6a5c8b50de9cea46c8831f55600d1102a9747f586a88c63989670ddb24d660f7a13f3acbb9fc6084125543647824959988350555a4bdb2d1a22277c60f723ac04e5a9cfbb57629a69c76734b3b4c0abbf1a4fd58ef91946f0fa730220ec465b0a49c7ce806486fbcaa9c4d8fb2635b2fbbcf6cc2f284202fbbc59d42dbc90ae15be58e056c2bdafd0a287b5e8caa487a2c6e7ffa0f136a75b4bd93fe319e7bbbfa89accc92598f2f15c7bcd9cf25b3d75cc767d8a69ce3834387380f9b09f8175d5682a8a28d552e361f04440030c595ef131ef2fa504dd2aed481aec053d53f7b59462942eb579f0f1a271b351f8a3ae92bebb39162e02919b129c1ad3c53e40ac77022969ff14113b512d008f87715971c24e1c3e27c8ce12e1de64c228c63eddf9e535d3e749a356f490efbd4bb370effca80882ea05e422cd5c2f2feb538012d3c1de210f88cfbb5e7e2dba3d0c6b643ef7d195ea6c5def2459a6735301aac43b9391b774482c97216e8462a4615562bee04172d5b673593258b924d1680dcc73bbff86b8980aa643b9726830d54b1d6bcd24cf744dfc82308ca6ec6f088d4bbfb15b1e3d583450b4709dd316b5b112d16e7b99b4d71cc5a60a4f5ae6d565d02eef557db93aade10ac216617bb3/5720ffe6dd8cd7490ac606371e1d1e097c6b884f89a73e4c28a59136c9a0642c339839c3e36d9c94cbc87fbf6b9e6fb48e43b72e5c8c0b66b21456cadea78f4196617d9802ce932ddce301fb94733b9e682bd8d1d6115373cc3cbf663789e22f6a0fcb88cfafecc7ca6d777116cf9962f9ecb4ff8703807ddd422b2e9d7f4ad1/chinas-hengda-real-estate-declared-bankrupt-3387151">中国恒大地产资不抵债破产 申报债权达2200亿新元</a></h4>
 
-其中，宝马召回规模最大，旗下中国合资企业华晨宝马及进口汽车业务部门，将在明年总共召回将近68万8000辆汽车。
+01/01/2027 02:59
 
-召回涉及2011年1月到2019年5月期间生产的部分国产及进口车型，包括宝马3系、5系及X系列汽车。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fchina.jpg%3Fitok%3D8RpU0aro&q=75"></div>
 
-这些车辆的电子冷却液泵连接器可能因水份渗入而发生短路，增加车辆起火的风险。
+<h3>头条新闻</h3>
 
-另外，丰田宣布对旗下bZ3纯电动汽车展开两项召回行动，涉及喇叭和动力系统缺陷，总共召回14万6855辆。
+<h4><a href="https://www.8world.com/world/iranian-state-media-reports-explosions-in-tehran-3387506">美以据报发动联合空袭 伊朗多座城市接连传爆炸声</a></h4>
 
-其中8万8896辆涉及2023年2月到2025年6月期间生产的车辆，相关缺陷可能导致汽车喇叭无法正常鸣响。
+02/01/2027 07:18
 
-5万7959辆则涉及2023年2月到2024年7月期间生产的车辆，电机线路可能因进水而腐蚀，导致车辆在行驶过程中失去动力。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2Fw.jpg%3Fitok%3D810Cnl_L&q=75"></div>
 
-马赛地-奔驰则将从明年2月24日起召回超过8万辆进口S级汽车，这些汽车的制动系统存在隐患。
+<h4><a href="https://www.8world.com/world/trump-launches-new-strikes-on-iran-3387516">特朗普证实美军空袭伊朗 警告伊朗勿袭击区域能源设施</a></h4>
 
-標籤：中国国家市场监督管理总局、召回汽车、宝马、丰田、马赛地－奔驰
+02/01/2027 07:36
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_150953.png%3Fitok%3DOtnI4Lkw&q=75"></div>
 
----
-### 习近平：中国愿携手各国 推动全球和平与发展
+<h4><a href="https://www.8world.com/singapore/sg-bulit-electric-cargo-vessel-sinks-in-local-waters-3387611">全电动货船在我国水域沉没 船员安全脱险无人受伤</a></h4>
 
-*2026-12-31 21:09｜8world*
+02/01/2027 11:08
 
-摘要：中国国家主席习近平31日发表2027年新年贺词，称中俄美元首今年历史性会晤并发表和平宣言，有助全球稳定、安全与发展。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fvessel_sink.jpg%3Fitok%3DwFF3cW7c&q=75"></div>
 
-习近平说，中国今年举办上合组织、金砖国家、G20、APEC等会议，愿同各国推动构建人类命运共同体。
+<h4><a href="https://www.8world.com/in-depth/focus/analysis-cyber-security-personal-data-3386551">焦点分析 | 个资外泄事件连环爆！AI让黑客无孔不入</a></h4>
 
-他表示中国经济顶压前行，国内生产总值预计约148万亿元；贺词也提及AI、港澳和两岸议题。
+31/12/2026 20:48
 
-本摘要由AI辅助生成，仅供参考
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F1798715111-image.jpg%3Fitok%3D9LjlwEje&q=75"></div>
 
----
+<h4><a href="https://www.8world.com/singapore/guangxi-pyramid-scheme-arrested-sporean-released-3387321">外交部：广西涉传销活动被扣留 19名新加坡人获释</a></h4>
 
-中国国家主席习近平表示，当今世界变乱交织，中国、俄罗斯和美国三国元首今年实现历史性会晤，发表和平宣言，为推动全球稳定、安全、发展发挥积极作用。
+01/01/2027 21:15
 
-《央视新闻网》报道，习近平今天（31日）发表2027年新年贺词时表示，中国今年举办了上海合作组织、金砖国家、20国集团、亚太经合组织等会议。中国愿同各国一起，推动构建人类命运共同体。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F05%2Fistock-915806412.jpg%3Fitok%3DvAa6BB7m&q=75"></div>
 
-习近平也说，中国经济今年在风浪中顶压前行，彰显出强大活力和韧性，国内生产总值预计达到人民币大约148万亿元。
+<h4><a href="https://www.8world.com/singapore/new-year-toto-3387501">元旦多多首奖逾539万元 三注各得近180万元</a></h4>
 
-习近平也在贺词中，谈到人工智能发展、香港和澳门长期繁荣稳定，以及两岸和平发展与统一等课题。
+02/01/2027 07:19
 
-標籤：习近平、新年贺词、中国
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fsg_7.jpg%3Fitok%3DK-SzGWTG&q=75"></div>
 
+<h4><a href="https://www.8world.com/in-depth/hello-singapore/tott-how-to-manage-finances-in-2027-3387376">狮城有约 | 2027年钱该怎么放？理财专家：炸鸡理论</a></h4>
 
----
-### 习近平：中国今年经济料增长4.6% 顺利完成主要发展目标
+01/01/2027 22:37
 
-*2026-12-31 20:54｜8world*
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_hs_tott_thumb_0.jpg%3Fitok%3DE1W2aJwm&q=75"></div>
 
-摘要：中国国家主席习近平表示，中国今年顺利完成经济和社会发展主要目标，全年经济预计增长约4.6%，中国经济总量预计达约人民币148万亿元。
+<h4>订阅电邮简报</h4>
 
-习近平称，新的增长动力不断增强，经济结构持续改善，民生保障也有所加强。
+精选内容速递，时时刻刻掌握最新动态。
 
-习近平称，明年中共将召开二十一次全国代表大会，并将坚持稳中求进、维护社会稳定。
+- [x] 8world
 
-本摘要由AI辅助生成，仅供参考
+- [x] vibes by 8world
 
----
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fscreenshot_2026-12-31_205542.png%3Fitok%3Dw4ak_pZA&q=75"></div>
+<h4>下载 8world 应用程序</h4>
 
-中国国家主席习近平今天（31日）在全国政协新年茶话会上发表讲话。（图：新华网）
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fapplestore.png&q=75"></div>
 
-中国国家主席习近平表示，中国今年顺利完成经济和社会发展的主要目标，预计全年经济增长4.6%左右，经济总量达到人民币约148万亿元。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fgoogleplay.png&q=75"></div>
 
-《新华社》报道，习近平今天（31日）在全国政协新年茶话会上发表讲话时指出，过去一年，中国经济稳健发展，新的增长动力不断增强，经济结构持续改善，民生保障也有所加强。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fhuaweistore_0.png&q=75"></div>
 
-展望明年，习近平指出，中国共产党将召开第二十一次全国代表大会，这是中国政治生活中的一件大事。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F8world_app_dark.png%3Fitok%3DZn-UlI5q&q=55"></div>
 
-他强调，中国将继续坚持稳中求进的方针，推动经济持续向好发展，同时维护社会和谐稳定。
+Mediacorp News Group © 2027
 
-標籤：习近平、全国政协新年茶话会、中国经济
-
-
----
-### 台湾嘉义传掳人弃尸命案 三人涉案包括两名少年
-
-*2026-12-31 20:28｜8world*
-
-摘要：台湾嘉义发生命案，一名男子疑被强行掳走后持刀杀害，遗体被弃置高雄小港深山山沟。
-
-警方已查获3名涉案者；2名少年移送少年法院，1名成年被告因涉伤害致死被羁押禁见。
-
-据报道，嫌犯拍下犯案过程并在网上流传；警方19日接报调查，遗体20日寻获。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F08%2Fistock-523699180.jpg%3Fitok%3DPI5_ddE9&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
-
-台湾嘉义传出命案。受害者据悉从台中南下嘉义与友人相约唱歌后失联，疑似遭人强行掳走并持刀杀害，遗体被弃置在一处深山的山沟。
-
-台湾新闻网报道，当地警方表示已查获涉案的三人，其中包括两名依少年事件处理法移至管辖法院处理的少年，另一名成年被告则因涉及伤害致死罪被羁押禁见。
-
-死者家属称，受害者在日遭人强行掳走，并于隔天（日）清晨遭人持刀杀害，其遗体之后被载往高雄小港并丢弃在山沟里。
-
-据报道，嫌犯还将犯案过程拍下，相关影片之后在网络上流传。
-
-影片画面显示，受害者倒卧在柏油路上、浑身是血，仅剩微弱呼吸，并已无法抵抗，但凶嫌仍继续行刺。
-
-死者家属表示，只盼所有真相都能被查清，所有真正涉案的人都能依法惩处，并强调人可以走了，但公道不能就这样没了。
-
-报道也指，当地警方于日接获通报后，随即派遣警务人员前往调查。检方指出，逝者遗体最终于日被寻获。
-
-標籤：台湾、Taiwan、嘉义、命案、murder
+✓
 
 
 ---
@@ -1753,3 +3635,457 @@ Crypto.com表示，可能受到影响的仅限于旗下交易所客户的交易�
 Crypto.com强调，客户资金安全，从未面临风险，公司正积极处理这起事故。
 
 標籤：加密货币、币安、Binance、Crypto.com、网络安全事故
+
+
+---
+### 日元兑新元料明年升值 何时兑换日元较划算？
+
+*2026-12-27 23:18*
+
+摘要：[x] 简体 繁体
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+Edition:
+
+8world
+
+- [x] 简体 繁体
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75"></div>
+
+- [x]
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fyoutubr.png%3Fitok%3DFPEwcf6A&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F27%2Fwhatsapp_white.png%3Fitok%3DloeSmlLw&q=75"></div>
+
+可以玩游戏啦
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75"></div>
+
+* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75"></div>
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+分钟
+
+此音频由AI生成
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75"></div>
+
+词典
+
+字号
+
+* 极小 * 小 * 中 * 大 * 特大
+
+收藏 分享
+
+UH-OH! 难免有故障。请稍后再试。
+
+* 财经
+
+* 文: 朱静盈
+
+* 发布: 29 Dec 2026 10:28 * 更新: 29 Dec 2026 10:53
+
+点选设定，提升 Google搜索功能。知道了
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fistock-680903226.jpg%3Fitok%3D_8y0NAhF&q=75"></div>
+
+示意图。（图：iStock）
+
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+点击文内词语，看词语解释、发音及翻译
+
+收藏 收藏
+
+分享
+
+日本是新加坡人最喜爱的旅游目的地之一。目前，1新元兑日元在124左右的水平。随着受访银行对明年中旬 新元兑日元汇率的预测介于118至130之间 ，计划明年赴日旅游的国人，应该现在兑换日元，还是等到临近出发时再换？
+
+尽管各银行对日元走势的看法不一，华侨银行和马来亚银行分析师都建议旅客分批兑换日元，以降低汇率波动带来的风险。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75"></div>
+
+华侨银行外汇策略师沈茂雄指出，目前日元汇率仍处于相对低位，但预计接下来会逐步回升。计划明年上半年赴日旅游的国人，可考虑现在先兑换部分日元，其余则在出发前陆续兑换。
+
+马来亚银行外汇研究与策略主管安迪也认为，与其等待最佳兑换时机，不如分批兑换。这样既能为部分旅游开支锁定较有利的汇率，也能在日元进一步走弱时享有更划算的汇率，同时避免日元突然走强而增加旅游开支。
+
+星展银行则认为，旅客不必急于兑换日元。与去年新元兑日元汇率大幅攀升不同，今年汇率主要在一定区间内徘徊，走势相对平稳。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75"></div>
+
+<h3>订阅电邮简报</h3>
+
+每日接收头条新闻内容
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75"></div>
+
+<h3>下载《8视界》应用程序</h3>
+
+一机在手，掌握天下事
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75"></div>
+
+<h3>加入Telegram群组</h3>
+
+天天送上精选好内容！
+
+<h4>视频精选</h4>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798737312-image.jpg%3Fitok%3DJzlWZUCH&q=75"></div>
+
+2m 18s
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798816827-image.jpg%3Fitok%3DofXTkBzU&q=75"></div>
+
+35s
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798802156-image.jpg%3Fitok%3DwCE-yi5K&q=75"></div>
+
+1m 17s
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798800619-image.jpg%3Fitok%3D72zV-lpr&q=75"></div>
+
+37s
+
+<h3>热门 Popular</h3>
+
+<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062fee66f3a8a69ab4dbe1046d5385d522cfb276da489e541b4a9d684533a52df64174d94fd641c078c8ab24df32bfd5e1a4e31cd4d5b019d915e01b1e88be1acab1d075161a5d32329b7cd72a839ba2c5fc123aad615aa085ecc567d468c82da535e7692255e2ccc25c1c9507b413c418cfb7102f27a0dd58ff9b0614d57d6f2543965caddff2b324d57d88fde072fa97a40c5542283b7c0cf4fd26d5cce30969e422c5170171cf21351872dafe7dc78f5a988c4d3fe9f3363d27e7db3e52e6e6caaf62d11f88aee1d7e66228b013f40e5909ca2651fcb3ac5c252e8deef679c9636257bd20c3a5c2b42a9b9ddf01486a7610b8c56b0919a8fd0e3d41dc3e4ac424e4eb2741d0b8b16bf2caf306932ed250cf652c0240fa5998beb9b31de5c8ae646cebac77096d0a74c3769858dc3ec6d7828d522f772d6db9bc837176715eb519364c0b01aa559a8954ee98e833e8fd5a8c99482502de54bb74c3b09851a6d053aaed6a5287aae518c4fbc722b89767013d0f48745a88f995eabf1773a07be208700b11318d7b4f6d741d8195f49ef5cdc06bfe3852d37d3d547523f63749e260d8d36e46398aa58c863fd382f5c35bc15bd3f17b354bb9e1869ba975b426b31b8403ef032eabe222be28dd47698ccf63f1fc232946f938f59f064f8435cd81a8d6ccadcc3363e03220988c7e8df1589cb69ef88ea6042337956b88bd9ead27ce41a9518ea803d00f0f81f91df2a3df2a422a54770a11fc31d41dfe9cc08d73081d5bc63469284f814f3c4291174dcc05b7246c5369bafd8dae42b778fc98de271a2bc43b936722f9d0973defd83fbb9e03deeb0412ff3b68d125f212797fcf00cf19b2f54a8a9260322f6d28a1249c0f1decd1f0b0240f4c2c98f9979b3130185999f7d1c6286f2483000cfa8e36e7507095eef73049e1e9798b9b39628f5a66/5720ffe6dd8cd7490ac606371e1d1e09cd3b42160206e6a136f0283fd87b67e0fded3e0eee9b39a9b30293b5af1f27c34812f333cebdab6c23b0d19ed7d3a78171559c1c3229907ed4beff634f97d96010203a7619e26b29fd8ae1e9f8b77335519c0f4cab4fa17e830998e220799d80d0203b82d3841ce02b0bc4d697cd702f/reax-electronic-arrival-card-malaysia-3387051">马国数码入境卡新规首日 部分国人申报遇阻 有人未填仍通关</a></h4>
+
+* 东南亚
+
+01/01/2027 00:08
+
+5
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2FIMG_6773.jpg%3Fitok%3DbGPPqBqL&q=75"></div>
+
+<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062fda25087f3efb6bc6245d233bf233ad7f3f72207978a559d7032b944390c7f03be3f41631e8e27fc67b253e47245fbd052334a4fda6610b3503817ecb4a286df5993aaff0b6bf28f159a2aa5c3b1039ad83f43dec6e023e0772235ebe7394296768042d44299b4e140d7334b49acccf1cdbddc66f62c463f9e41027afd598c9539d60e872add7e7ac9b097b757e8bae811eb01967ccad672bcdbd202d2809d5d2834028717a1969fd374bfd0347d24a7e6967dc2bbd494952fd3f137b1afaaf0bad02eebbd28790801294a9c2d546708c8da0a201e962c227e0680c3108dc7b96cd0aaf76f4540bd28b1f2ccc6f794c769fa063fa17a21cbf529ea3c4fc064d9611fc23692bda5b0ac1fa535c253b6a01443daf0620b7af9fee2a6991079dac338db0ea4e4da6398b4be3dd5a65bc5547f01bd0c49031eebd02cbb6d52957b7999d5bb6bb3b38dc246b0c99b8add869c8c0435c0bce34d6bcd477276cb1cdf6d11d29057dd10116bb4efbd61cd897319eeebc63ce3dceb057d40326ae4390f278e7128b31bf6091c7cd74e897e2ab18621d5f1005ff16a2d5fde413e1204c8fae0d65ad160ea384119ca60e193436803645c119204fa0dc86eae31527c73ca63e06f42aa2fe2738f9160784ba64684364d794cf08d274b3ffc2c3b122d8ada3ebd37a1720d441fbac2dd192ba2b0549b471aae554ae5a40019ceef1a0e380047037316f94b624f9fd4d3533d75fd23ddcf01376476e41d36781144b32b24b5f6ab567a964c84bea23be75c59c0b6668ddf3c04da1b120bbf3b91af3de06ce61b5a08724629236a1f26ea7b2f6a44831b10965917e51df21f55adec4c3ac46e78236778d7e33b5c4558bdc57ef4b7d8fccf44fad221387d5e481e27277ec9b235b9d451360d1798cda44e0364f70952fde40c914cfbad50caa4eab202c142a4135/5720ffe6dd8cd7490ac606371e1d1e09cd3b42160206e6a136f0283fd87b67e0609b2215010c134b8081eedf7f8df5b094452cd7be7b42195e7a2c638583a484eaf03b7aa389d04f255cde3efb5188c13094497998019e12af1da6caa83edaaec65b21e8510d83f3e0deac601ccfabc9">马国数码入境卡申报遇阻 旅客仍可通过其他渠道申报</a></h4>
+
+01/01/2027 04:00
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fniise_reponse_to_mdac.jpg%3Fitok%3DLpFNc5E7&q=75"></div>
+
+<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f4e53ec5bae97bbcf30b9dd9ad6af7199a8868259ddbc85eb835e40464fce9b2bcd242fc8300c5e83db0d80e9c134d0106f8a98a8f644dcd9bd8bdf59530564cde433584b31cc9e4ccab666281865f13daf1a28725d04357c3b2ca630252279dab12fcbd2e6efc8ad7e1efd923aafe4f8fc9cb00288517281c64dd602fd4910075006b8f9e51ec44c5866ce29de28c49f88406697afc31924b76dca25e6929f1adf5c2f755270f4ddc5406c537d6d78a9d3c64511f0364488f7d00b7525fadb8542ed31ce9c700c973d428a5dee3f594f7df219ba1c29979b15f5d0d6e3b73520a7eff0bf105a7e23c31fe52775e5ce9c658bc80ec37d080b65fe51504141490f0b7dd3177f38c7560d9486d131f9bd6d3779f4eb025eafce833b0f8a493528e7b70583c4d899aaedc48128b7582f0ff1f2a44add5c8182e1352fe1f0464eb5ab99da8cb1f01cda43c55cab3531b19642049c453caf2bd0bcd0f877bcd1ea9051a1bfd652ed813259fbe61f9415f2be27645c40ddc7dfe5f1cc845215c42767a17f2dba1cd8bdbcd6fd10eeba18a35ee234a0e2b8895a22357c14c4b4e8a752ef1fe2faeb110e85c9966138c6977a0cc23c0d5e046805805118770763eb9c2a6cc9b83e7f577b5724cff84bbf90833340a44508a69b96c87f5191892629e1f99246df61b4702a8e5d352285a0b84a91e79a914406cbfc6c777323da701eb4188fbe81c06d138b051c87a4bd22764d057fac0b77c48e9c048aef7c50f7c67195283279ede9398b12beb13fea408b1f109a15d5d8c0105a3ce031a23b5a34625a4ed32985096a10b1c26882215b908adcce3b6dc4ba1f2cef1a5c4e3216c6d11f65de086a5dbc4d06539da85f92d83ab121099418b80daa82497e734c9c19930e2c7a2a2b587a8e7b8d8d14dc2ab582a9b50d6acbcbbf3743a4d8d2d7beff681f77f2e938cc442dd5a726da58b65c0c534d/5720ffe6dd8cd7490ac606371e1d1e09c10ea1cb2e93815dd5bde2e0330e00fb0cb14432c4e78e4897fae3ab19e65ecfe93fec27de1eb631834f5e63fff671eee2962853641935e5c2b4ca28d3346b51529fe4da71a839dca10734d1c3c941918aea1a9a872c3b7ea43fba5860915fb848beb275ff6332d4c1f073bec779be16/posb-150th-anniversary-new-year-babies-gold-bars-3387111">储蓄银行迎150周年推800万元回馈 佘林发：人民的银行</a></h4>
+
+* 新加坡
+
+01/01/2027 02:58
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_162829.png%3Fitok%3D-mQqrTxU&q=75"></div>
+
+<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062fda25087f3efb6bc6245d233bf233ad7f3f72207978a559d7032b944390c7f03b2260f89a133e33afcfb6073080cd781c360179b50cc1da87574d198b74524f3bc2126059a8f769fb6f27f27429d1f58faa0394541bb98681f9bbc456bda955734f0e2dde0557113f3dc37ff2f3a1f16b1c8ad8e8074634df38a946f01261e63541eae8f621467e05f5e143c260c001650f90f05356d1ea17132b45125d5497b0128108374304704ac994bec4e1bfec4450c46a1a0ebc7c8c844ae74104cb5b855d39b87ed668db582b55fcb047b9886108a063ebfdf69937ab5e44c62c90a878a11a91c74ef9c199f6e6920a7d834180bb75989ee3ea8e80ad728da7fcbeaae3cb33666565b79ac017437e14a36727e3be7957a272c5dc93ba07259b350f16caf90267771d4840630ab180e365ae0881de47cfd9ed3569b20b1fea5f7d878e26d82f35ead9af0e94a80d5388524226d1e5bfb4bfb4762c3580fc4134fd03cf765fe2025e1278b040b5945b98a82e993e8748f3242daf31532186e928d8b217b43517a016e0fe43cdd2f82e125ef5b8d6e27c2e80d0aba585731d9abc94b31ea25986044441f03ee0f43a5f361cd084e4a0f7e5b762be5685079d1b3ce50911204273a08b6f5eed02b17dc3ce5e839464f819562652266e3c3f85db38fd5d610297e8025ec5e13a4255d26729980e6bc729426d3526bf9967f34113a3df6a790a4377246a17c7881fbcab55b73171fffd01c4bef2e4f6107f5cf4bb1dd93565e498fabec644be3e1036a22e52a01821b1da299bbf5658dd6de00c054f9e0518798744ed8ebcfda9c4a498d75121f9a190fa9030e6e5a36fc51079a39ebf07dbd82f600469325f46fc659e4a7dd4ca0d7d222b1cbe0aa2ba82f27ddf542aca90e8fca318a1cbc5eb904dff4b07747762be77ad11a3248f97be1d450a23c4c5b2d058b38276671448f682b9888d0f503602/5720ffe6dd8cd7490ac606371e1d1e09c10ea1cb2e93815dd5bde2e0330e00fb48b350289cbcb85162cee5049fcbb98d5ad7cb89ad348227932e5e7a68b5fcc84d2c94b8fa445de856176b0ad2a212ddb0e2efb0a5a18f1bf46e399ed154ec90eaebfc3935ed73d425e2c524f2510ae52d188d22003978e388b8b18b5076d21b4f4104b4cfcffedfe05911832f8ed9d7/uob-temporary-suspension-of-online-form-submissions-3387241">大华银行暂停网上表格提交服务 其他网上银行服务不受影响</a></h4>
+
+01/01/2027 05:10
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F07%2Fezgif.com-webp-to-jpg-converter_2_0.jpg%3Fitok%3Dv7cEE7DG&q=75"></div>
+
+<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f4e53ec5bae97bbcf30b9dd9ad6af7199a8868259ddbc85eb835e40464fce9b2bcd242fc8300c5e83db0d80e9c134d0106f8a98a8f644dcd9bd8bdf59530564cd694cf88b7d81f567fcdbab55fb1ec2d68d37dd21d1d35a45d46cc70f478581325ab959336e5122ba504b8911b2d16b43beb82af13fbafa79513fe38421f92e2b1191be5d505eea748d346ab753232b241b4c0f28f6eeb76bea948f33b08d0c9438d6fb6cdb8d9c981e8cac727947e8566ef68b932665c7b1f75f47a7d6fd693280f7393d89f860aecfcb5aaabe96f6cd1c367bacf541d8e1b1d162ec8f8a5d853d489ea1930e698da771076ef64d03ed00849ef9d871135ff105862c4c7b8f06b8bd73e4f6e983e4cee4e6b5702cbaf8e7535167f0676633c1415cc3ad9d6799c1c195907a7bdd0888ce0703d1afd4621d45c1a94757cf496269232652cfb920e0ca1ba15467efff532b9f3b68b7395435a76ffcd45cbe56b23e3532d279dac45ce53fca3fe408354d1bcf521535b5c5203efcaf267be61f390872cf82e824de02a4a7617e10d965ebd17ca56966b64860658fc289e3786464ff0bbcce14aa5bbff76874cb268458e9a41d6ac7f25b21ed5d716cb33bdfed2c4abee30dc4b145e1ba1c27d7fb509df00ce65a99a93dec2a521b97adf944540b330860b5a2a54c0253131f647336e248429ff1c5e697451a38263b04ee7d7520a9b5e4224cb140d699856e86d36c703bdf2f6932ad64ad43afced5b4fbd9b3697f9d552f95785a068a1dd37359164e2c0bc6c34a3ec4008c8d6d83563e8fb1311d0afb826f2c49b204d75703ea5cc1a19b8aef456a73c22acce6ba3b1dd7f5b48e4dc1f6b0918e2767bc83e78e34c217324dfd63b581fc20a31e53112ebeaa5bc43166124c08089810dd173b2edf1b627d951de1fd4279c74dc0c39a7e03d4d9a548d29c6d74adace2eae5013a0cca59eb472b6cbd73e6/5720ffe6dd8cd7490ac606371e1d1e09cd3b42160206e6a136f0283fd87b67e0e910ba9936d3db7cbdb330b64fa7da02bdd54cc4ee09d56525ff6a9847640ae01d61e2b0a84ac800123e136d040db7b6122c6e0a644acd2f7babdc72d1090eae2ef6b95377f966f6bbe3f505af315c1b/jb-transtar-cross-border-bus-3387171">蔡厝港经克兰芝往返新山 新跨境巴士服务今天启用</a></h4>
+
+01/01/2027 03:16
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Ftranstar_cross_border_bus_2.jpg%3Fitok%3D2Ci8K0dc&q=75"></div>
+
+<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062fda25087f3efb6bc6245d233bf233ad7f3f72207978a559d7032b944390c7f03bffd9d576e93d06e3b2e430c91075792ad5bcd05bad72ca553d029f2e295f369583ce193dbea8362590941518ce99c73f7375b7a65497d503f89a7c7e1eed1a5926e3455f5f1d56d99d2aeab0be63edb6826984b73d0f04cdede4284266922f79f6da202d5bac4daf463cbe425a0b7fc8896151b819da37e1ff92da37bd96203e06b309d89155716fd588954283bfaa942372b5921da2fcb035adc5be13c8b79e8aa2a3c82aac2696d17cddd069afe4a995797304e6325c73c7de555bc03218ad7e231869d2c43dff4c4184ba1fde8222416a90a2611b6f42f618d7fbc5a2644507e26509a36c6b5dfd87955450ca06917f29312a11068eb0dd175925b1a4660eba2f3581bf1eb74868ed8eb7f1ec1b9fe6f3fbff69d67a2ad6f291d0c77cefabf090bedc790af7aed452cda24f6f3d9c0d040fa188124e5196c90226d352e0b92bf63e686dc5e6709feacda4871afedf13974bbe7fb83aaeb42a4d258951696cb53dc1f3137b2eec617d523d1efcc5541738d0b130f6d675762b9f28f0f36563bbc63ea86451569b24bff42995a7654e56a714c67cb1176dc32297f04cf1274a27a282a32f398790b714e29024894661bf6de30b9bfe4e09e2731f2825a7578a609baeacaac1a27d4df4c6590751d68689dd3dda1b9af58f3d59419a6a35d93e06c7fe7499a04f270f995e57ed0893dce47441014fde24544d6b104026a19ed04e92537508bce45055688864ee45c884bbf2fdf5d15ac444a25c19c88acd074fb11a0430e51b9866fc09e1bb9f26bd979556b949709b97db80ca76c3ce53596c74ddc3a39aa27512d79d1fa4840a17459ecefc03eb077962973cdb46ae27ce9ca4c102422b986ff4466ba2bb4707406f6f97a728c3f2d1618cb76c50408ca421/5720ffe6dd8cd7490ac606371e1d1e09cd3b42160206e6a136f0283fd87b67e01fc85470cf446566de3a865a9d1c2e5302ff02b7fbc09f1a52a8f97b1ae84ef1281680dec9604bf0bedf2a828e61de924920486b0be3c8e2cea6e7574e110ab6f379c5cebc02b1756cad71d5e077dae449c27213df600d3c4566a80a79e386de/jb-sentral-shifted-to-new-location-3387106">新山中央车站巴士上车地点今起迁移 乘客赞更有序但嫌不便</a></h4>
+
+01/01/2027 02:11
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fimg_6745.jpg%3Fitok%3DJvS_4Rfr&q=75"></div>
+
+<h3>头条新闻</h3>
+
+<h4><a href="https://www.8world.com/world/iranian-state-media-reports-explosions-in-tehran-3387506">美以据报发动联合空袭 伊朗多座城市接连传爆炸声</a></h4>
+
+02/01/2027 07:18
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2Fw.jpg%3Fitok%3D810Cnl_L&q=75"></div>
+
+<h4><a href="https://www.8world.com/world/trump-launches-new-strikes-on-iran-3387516">特朗普证实美军空袭伊朗 警告伊朗勿袭击区域能源设施</a></h4>
+
+02/01/2027 07:36
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_150953.png%3Fitok%3DOtnI4Lkw&q=75"></div>
+
+<h4><a href="https://www.8world.com/singapore/sg-bulit-electric-cargo-vessel-sinks-in-local-waters-3387611">全电动货船在我国水域沉没 船员安全脱险无人受伤</a></h4>
+
+02/01/2027 11:08
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fvessel_sink.jpg%3Fitok%3DwFF3cW7c&q=75"></div>
+
+<h4><a href="https://www.8world.com/in-depth/focus/analysis-cyber-security-personal-data-3386551">焦点分析 | 个资外泄事件连环爆！AI让黑客无孔不入</a></h4>
+
+31/12/2026 20:48
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F1798715111-image.jpg%3Fitok%3D9LjlwEje&q=75"></div>
+
+<h4><a href="https://www.8world.com/singapore/guangxi-pyramid-scheme-arrested-sporean-released-3387321">外交部：广西涉传销活动被扣留 19名新加坡人获释</a></h4>
+
+01/01/2027 21:15
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F05%2Fistock-915806412.jpg%3Fitok%3DvAa6BB7m&q=75"></div>
+
+<h4><a href="https://www.8world.com/singapore/new-year-toto-3387501">元旦多多首奖逾539万元 三注各得近180万元</a></h4>
+
+02/01/2027 07:19
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fsg_7.jpg%3Fitok%3DK-SzGWTG&q=75"></div>
+
+<h4><a href="https://www.8world.com/in-depth/hello-singapore/tott-how-to-manage-finances-in-2027-3387376">狮城有约 | 2027年钱该怎么放？理财专家：炸鸡理论</a></h4>
+
+01/01/2027 22:37
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_hs_tott_thumb_0.jpg%3Fitok%3DE1W2aJwm&q=75"></div>
+
+<h4>订阅电邮简报</h4>
+
+精选内容速递，时时刻刻掌握最新动态。
+
+- [x] 8world
+
+- [x] vibes by 8world
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75"></div>
+
+<h4>下载 8world 应用程序</h4>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fapplestore.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fgoogleplay.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fhuaweistore_0.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F8world_app_dark.png%3Fitok%3DZn-UlI5q&q=55"></div>
+
+Mediacorp News Group © 2027
+
+✓
+
+
+---
+### 我国男乒迎新血 19岁小将加入国家队
+
+*2027-01-01 14:37｜8world*
+
+摘要：我国国家男子乒乓球队迎来新血，19岁本地小将Nicholas Tan今天（1日）起正式加入国家男子乒乓球队。
+
+Nicholas 去年在越南和马来西亚举行的两项成年组国际赛事中，分别夺得男单银牌。
+
+乒乓总会表示，Nicholas加入国家队让他有更多机会提升球技、累积国际赛事经验。这也体现了乒总致力于栽培本地人才、完善运动员培养体系，以及培育新一代国手代表我国征战国际赛场的承诺。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fnicholas_tan.png%3Fitok%3DyzI3xrhE&q=75"></div>
+
+19岁本地小将Nicholas Tan今天（1日）起正式加入国家队。(图：新加坡乒乓总会）
+
+我国国家男子乒乓球队迎来新血，去年在两项成年组国际赛事中夺得男单银牌的19岁本地小将Nicholas Tan，今天起正式加入国家队。
+
+新加坡乒乓总会今天（1日）发文告说，Nicholas Tan自幼加入乒总的少年发展队，之后在新加坡体育学校乒乓球学院接受训练，多年来稳步成长，并在国内外赛事中取得不俗的成绩。
+
+Nicholas Tan于2026年在成年组赛事中崭露头角，分别在越南举行的第34届金球拍乒乓球锦标赛，以及马来西亚举行的东南亚乒乓球锦标赛中，夺得男单银牌。
+
+乒总表示，他面对经验丰富的区域选手时表现亮眼，展现了作为我国年轻乒乓球员的潜力。
+
+Nicholas在青少年赛事中也屡获佳绩。2024年，他首次在世界乒乓球职业大联盟（WTT）系列赛事中站上领奖台，在捷克举行的WTT青少年常规挑战赛哈维若夫（Harirov）站17岁以下（U17）男子单打项目中，并列第三，获得铜牌。
+
+2025年，他在印度尼西亚雅加达举行的东南亚青少年乒乓球锦标赛中，夺得19岁以下（U19）男单铜牌，并在第28届茶阳杯全国少年十杰乒乓邀请赛中，赢得U19男单冠军。
+
+去年，他也在我国主办的东南亚少年乒乓球锦标赛中，帮助我国成功卫冕U19男团冠军。
+
+乒总表示，加入国家队是Nicholas运动生涯的重要里程碑，让他有更多机会提升球技、累积国际赛事经验，并参与更高水平的比赛。
+
+这也体现了乒总致力于栽培本土人才、完善运动员培养体系，以及培育新一代国手代表我国征战国际赛场的承诺。
+
+標籤：新加坡乒乓总会、Nicholas Tan
+
+
+---
+### 阿申纳同17岁新星道曼签署长期合约
+
+*2026-12-31 23:03｜8world*
+
+英格兰超级足球联赛消息：上届联赛冠军阿申纳（Arsenal）宣布，同进攻型中场新人道曼（Max Dowman）签署长期合约。据英国媒体报道，道曼的新合约将持续到2029年6月，并附带延长两年的选项。阿申纳是在道曼今天（31日）年满17岁时，跟他签署新合约。道曼至今已代表阿申纳出场25次，成为英格兰足坛最具潜力的年轻球员之一，并创下多项最年轻球员纪录，包括英超和阿申纳最年轻进球球员、欧洲冠军杯足球联赛史上最年轻出场球员等。道曼今年3月在对垒埃弗顿的英超比赛中，凭借一次精彩的个人突破取得进球，当时他年仅16岁又73天。在这之前，道曼在英格兰联赛杯第四轮对垒布莱顿的比赛中首发上阵，成为阿申纳队史最年轻的首发球员。当时他年仅15岁又302天。另外，道曼去年11月，在对垒捷克布拉格斯拉维亚的比赛中替补上阵，成为欧冠联赛历史上最年轻的出场球员。
+
+摘要：阿申纳同17岁进攻型中场道曼签署长期合约。
+
+英媒报道，新合约至2029年6月，并附带延长两年选项。
+
+道曼已为阿申纳出场25次，并创下英超、阿申纳和欧冠多项最年轻球员纪录。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F2026-12-31t131021z_1732253552_rc2h2pajatr8_rtrmadp_3_soccer-england-ars-dowman.jpg%3Fitok%3DYYoH6YQ3&q=75"></div>
+
+道曼（Max Dowman）。（图：路透社）
+
+上届联赛冠军阿申纳（Arsenal）宣布，同进攻型中场新人道曼（Max Dowman）签署长期合约。
+
+据英国媒体报道，道曼的新合约将持续到2029年6月，并附带延长两年的选项。阿申纳是在道曼今天（31日）年满17岁时，跟他签署新合约。
+
+道曼至今已代表阿申纳出场25次，成为英格兰足坛最具潜力的年轻球员之一，并创下多项最年轻球员纪录，包括英超和阿申纳最年轻进球球员、欧洲冠军杯足球联赛史上最年轻出场球员等。
+
+道曼今年3月在对垒埃弗顿的英超比赛中，凭借一次精彩的个人突破取得进球，当时他年仅16岁又73天。
+
+在这之前，道曼在英格兰联赛杯第四轮对垒布莱顿的比赛中首发上阵，成为阿申纳队史最年轻的首发球员。当时他年仅15岁又302天。
+
+另外，道曼去年11月，在对垒捷克布拉格斯拉维亚的比赛中替补上阵，成为欧冠联赛历史上最年轻的出场球员。
+
+標籤：阿申纳、道曼、Max Dowman
+
+
+---
+### 英超：阿申纳踢和水晶宫 曼联切尔西双双报捷
+
+*2026-12-28 07:13｜8world*
+
+英格兰超级足球联赛消息：领头羊阿申纳在客场以1比1踢和水晶宫，争冠之路受挫，目前在积分榜上只领先排名第二的曼彻斯特市队四分。曼彻斯特联队以2比0，击败诺丁汉森林，成功摆脱降级区。考文垂以1比3，不敌切尔西。
+
+摘要：英超领头羊阿申纳客场1比1战平水晶宫，争冠优势缩小。
+
+阿申纳目前只领先排名第二的曼彻斯特市4分。
+
+曼彻斯特联2比0击败诺丁汉森林，成功摆脱降级区；切尔西3比1战胜考文垂。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_072304.png%3Fitok%3Dcs2UKrOy&q=60"></div>
+
+领头羊阿申纳在客场以1比1踢和水晶宫。（图：法新社）
+
+领头羊阿申纳在客场以1比1踢和水晶宫，争冠之路受挫，目前在积分榜上只领先排名第二的曼彻斯特市队四分。
+
+曼彻斯特联队以2比0，击败诺丁汉森林，成功摆脱降级区。
+
+標籤：英格兰超级足球联赛、阿申纳、Arsenal、水晶宫、曼彻斯特市队
+
+
+---
+### 英超：曼城客胜纽卡斯尔 利物浦遭赫尔市逼平
+
+*2026-12-27 06:43｜8world*
+
+英格兰超级足球联赛消息：客场作战的曼彻斯特市队在节礼日的第17轮比赛中，以2比1战胜纽卡斯尔。同样客场作战的利物浦和赫尔市打成平手，比数是1比1。阿斯顿维拉以2比0，打败利兹联队。埃弗顿以0比2，不敌桑德兰。布莱顿以4比0，轻取富勒姆。伊普斯维奇踢和布伦特福德，两队都毫无建树。托特纳姆以1比0，小胜伯恩茅斯。
+
+摘要：英超第17轮节礼日赛，曼城客场2比1击败纽卡斯尔。
+
+利物浦客场1比1战平赫尔市；热刺1比0小胜伯恩茅斯。
+
+阿斯顿维拉2比0胜利兹联，布莱顿4比0大胜富勒姆。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_064259.png%3Fitok%3D5qoN8LSQ&q=75"></div><p align="center"><em>曼彻斯特市队和纽卡斯尔。（图：路透社）</em></p>
+
+客场作战的曼彻斯特市队在节礼日的第17轮比赛中，以2比1战胜纽卡斯尔。
+
+同样客场作战的利物浦和赫尔市打成平手，比数是1比1。
+
+伊普斯维奇踢和布伦特福德，两队都毫无建树。
+
+標籤：英格兰超级足球联赛、English Premier League、曼彻斯特市队、纽卡斯尔
+
+
+---
+### 西甲：毕尔巴鄂2比1击败贝迪斯
+
+*2026-12-22 06:43｜8world*
+
+摘要：西甲联赛：毕尔巴鄂以2比1击败贝迪斯。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FiStock-992892836_0.jpg%3Fitok%3DOO_7WsRK&q=75"></div><p align="center"><em>足球。（图：iStock）</em></p>
+
+西班牙甲组足球联赛消息：毕尔巴鄂以2比1，击退贝迪斯。
+
+標籤：西班牙甲组足球联赛、La Liga
+
+
+---
+### 英超：切尔西0比2不敌十人埃斯顿维拉
+
+*2026-12-22 06:40｜8world*
+
+摘要：英超：切尔西0比2不敌十人作战的埃斯顿维拉。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F2026-12-21t221132z_999562718_up1emcl1pn7jj_rtrmadp_3_soccer-england-che-avl.jpg%3Fitok%3DS32J1mf7&q=75"></div>
+
+切尔西以0比2，输给十人作战的埃斯顿维拉。（图：路透社）
+
+英格兰超级足球联赛消息：切尔西以0比2，输给十人作战的埃斯顿维拉。
+
+標籤：英格兰超级足球联赛、EPL
+
+
+---
+### 西甲：巴列卡诺3比2击退马拉加
+
+*2026-12-21 07:16｜8world*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F958273824_1483058869935061_5145030048917278533_n.jpeg%3Fitok%3Dd2H-jJZg&q=60"></div>
+
+巴列卡诺以3比2，击退马拉加。（图：Facebook/巴列卡诺）
+
+西班牙甲组足球联赛消息：巴列卡诺以3比2，击退马拉加。塞尔塔以0比2，不敌马德里竞技队。赫塔费以1比0，战胜莱万特。阿拉维斯以2比0，击败埃尔切。拉科鲁尼亚以0比3，惨败给皇家马德里队。
+
+標籤：西班牙甲组足球联赛、巴列卡诺、马拉加、La Liga

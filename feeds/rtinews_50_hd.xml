@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id><![CDATA[https://www.rti.org.tw/newslist?uid=3&cid=1]]></id>
   <title>中央廣播電臺 Rti（國家對外廣播）</title>
-  <updated>2027-01-02T11:07:02+08:00</updated>
+  <updated>2027-01-02T11:45:09+08:00</updated>
   <author>
     <name>中央廣播電臺 Rti（國家對外廣播）</name>
   </author>
@@ -11,178 +11,142 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.rti.org.tw.ico</icon>
   <subtitle>中央廣播電臺 Rti（國家對外廣播） 自動轉載 ─ 授權：版權屬中央廣播電臺及公眾</subtitle>
   <entry>
-    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1061076]]></id>
-    <title>美情報指古巴仰賴中國發展軍用無人機 尼加拉瓜同步加強防禦</title>
-    <updated>2027-01-02T11:07:02+08:00</updated>
+    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1061084]]></id>
+    <title>總統赴嘉義參香祈福 指立委選翁章梁有利嘉義發展</title>
+    <updated>2027-01-02T11:45:09+08:00</updated>
+    <author>
+      <name>陳念宜</name>
+    </author>
+    <content type="html"><![CDATA[<p>[Rti央廣新聞] 剛卸任嘉義縣長的翁章梁獲民進黨提名參選嘉義縣第1選區立委補選，他在今天(2日)上午陪同賴清德總統到布...
+</p>
+<p>剛卸任嘉義縣長的翁章梁獲民進黨提名參選嘉義縣第1選區立委補選，他在今天(2日)上午陪同賴清德總統到布袋鎮「魍港太聖宮」參香祈福。賴總統指出，中央近年投注嘉義縣的預算持續增加，相較於馬政府時期已經翻倍，這是翁章梁跟新科嘉義縣長蔡易餘合作無間的成果。他並強調若讓翁章梁選上立委，對嘉義的繁榮發展更有利。
+</p>
+<p>在卸任嘉義縣長翁章梁、新科嘉義縣長蔡易餘陪同下，賴清德總統2日上午在嘉義布袋鎮展開參香祈福行程。
+</p>
+<p>總統致詞時首先透露，元旦過後、新年第一個公務行程之所以安排在「魍港太聖宮」，是因為他聽說這裡的媽祖相當靈驗，所以特別到訪，代表全國人民祈求神明保佑。
+</p>
+<p>總統並感謝嘉義民眾在九合一大選投票支持蔡易餘、順利接棒嘉義縣長，他也請大家在接下來的立委補選繼續支持翁章梁，期許翁章梁衝出比蔡易餘更高的得票數。
+</p>
+<p>總統指出，馬政府執政最後一年分配給嘉義縣的預算約新台幣164億元，政黨輪替後，中央挹注在嘉義的資源持續增加，他選上總統的第一年，中央編給嘉義的經費已增加到301億元，今年更已成長到346億元，這背後是蔡易餘跟翁章梁合作無間的成果。他並肯定翁章梁擔任嘉義縣長的政績不勝枚數。總統說：『(原音)哇！你看台積電也來耶！未來無人機產業是國家很重要的產業，可以保護國家、創造經濟、造福人民，(無人機)中心也設在嘉義縣，所以(翁章梁)可說是做得很好，各種民意調查翁章梁縣長都是全國滿意度第一名，所以我真希望翁章梁可以當選立委，就像過去蔡易餘幫忙翁縣長，未來要由翁立委幫忙蔡縣長，讓嘉義更進步。』
+</p>
+<p>總統最後也提及新的一年政府將普發現金1萬元、0到18歲兒童成長每人每月5千元成長津貼等福利政策，請民眾拭目以待，他並承諾未來會持續推動更多好政策照顧人民。
+</p>]]></content>
+    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1061084"/>
+    <summary>[Rti央廣新聞]  剛卸任嘉義縣長的翁章梁獲民進黨提名參選嘉義縣第1選區立委補選，他在今天(2日)上午陪同賴清德總統到布...</summary>
+    <category term="Rti"/>
+    <category term="中央廣播電臺"/>
+    <category term="Radio Taiwan International"/>
+    <category term="央廣"/>
+    <category term="中央電台"/>
+    <published>2027-01-02T11:45:09+08:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1061083]]></id>
+    <title>台灣持續受低溫影響 下週一空檔短暫回暖</title>
+    <updated>2027-01-02T11:35:02+08:00</updated>
+    <author>
+      <name>楊雨青</name>
+    </author>
+    <content type="html"><![CDATA[<p>[Rti央廣新聞] 中央氣象署今天(2日)表示，台灣目前受到大陸強烈冷氣團影響，整天氣溫都較低，這波影響一直要到下週一...
+</p>
+<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/20270102000033.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>中央氣象署發布低溫特報，2日強烈大陸冷氣團影響，中部以北、東北部及東部天氣寒冷。圖為民眾搓著手中的暖暖包取暖。</em>
+</p>
+<p>中央氣象署今天(2日)表示，台灣目前受到大陸強烈冷氣團影響，整天氣溫都較低，這波影響一直要到下週一(4日)才會減弱。但之後又會有另一波強烈大陸冷氣團、甚至達寒流等級抵達台灣，屆時溫度會更低，氣象署呼籲民眾要做好保暖工作。
+</p>
+<p>根據中央氣象署最新的氣象預報顯示，今、明兩天台灣受到強烈大陸冷氣團影響，整天氣溫偏低，部分北部地區還發布低溫特報。這波冷空氣影響要到下週一(4日)才會稍微減弱。
+</p>
+<p>緊接著下週還有另一波強烈大陸冷氣團、甚至達到寒流等級的冷空氣將抵達台灣，會比這波更冷，預計從下週三開始溫度就會開始降低，週四、週五影響最大。中央氣象署預報員劉沛滕說：『(原音)預計週四、週五這段期間相對比較低溫，北台灣地區有可能來到(攝氏)10度左右低溫，相對比較冷一些，包括部分中南部地區或是部分花蓮地區，我們可以看到橘色跟綠色線條，相對也在週四、週五清晨這段時間相對低溫。所以未來一週整體比較偏冷，只有禮拜一這天白天相對是比較溫暖舒適的天氣，請大家做好保暖工作。』
+</p>
+<p>在降雨方面，今天在山區有零星水氣，到明天整體水氣逐漸減少。從下週一晚間開始到下週三水氣較多，下週二宜蘭跟東北角會有較大雨勢。
+</p>
+<p>至於高山降雪方面，劉沛滕表示，今、明兩天3千公尺以上高山因有中高層水氣通過，有零星降雪機率。到下週三、週四，3千公尺以上高山預計也會有局部降雪的情況，而在北台灣，下週三、週四2千公尺以上高山就可能會降雪。氣象署提醒在高山活動的民眾一定要特別留意路面結冰情況並注意安全。
+</p>
+<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/RTI/content/77c1aa1e-6445-43a1-8b1f-5da74982311b.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/RTI/content/083e9be2-7064-4e6c-a400-eb1bd053e9aa.jpg?w=1200&ssl=1&quality=75"/>
+</p>]]></content>
+    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1061083"/>
+    <summary>[Rti央廣新聞]  中央氣象署今天(2日)表示，台灣目前受到大陸強烈冷氣團影響，整天氣溫都較低，這波影響一直要到下週一...</summary>
+    <category term="Rti"/>
+    <category term="中央廣播電臺"/>
+    <category term="Radio Taiwan International"/>
+    <category term="央廣"/>
+    <category term="中央電台"/>
+    <published>2027-01-02T11:35:02+08:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1061082]]></id>
+    <title>以色列總理：襲擊伊朗鎖定核能力 盼取得長期戰略成果</title>
+    <updated>2027-01-02T11:33:28+08:00</updated>
     <author>
       <name>宋皖媛</name>
     </author>
-    <content type="html"><![CDATA[<p>[Rti央廣新聞] 美國總統川普本週下令攻擊古巴後，白宮為回應民主黨的批評，1日公布解密情報評估報告。報告指出，古...
+    <content type="html"><![CDATA[<p>[Rti央廣新聞] 以色列總理艾森科特(Gadi Eisenkot)今天(2日)表示，以色列與美國聯手發動的攻擊鎖定伊朗的核能力與其他...
 </p>
-<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/d2f41e5b-7000-4435-b0da-9686eb300d57.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/0c62fae7-c28c-4c55-9eb3-554f4190ab46.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><em>美國情報指出，古巴高度仰賴中國協助發展軍用無人機系統。示意圖。(Pixabay圖庫)</em>
+<p align="center"><em>以色列總理艾森科特(Gadi Eisenkot)表示，「以色列國與美國聯手發動強而有力且具針對性的聯合行動，從長遠來看，目的在大幅削弱伊朗政權的核子與軍事能力。」</em>
 </p>
-<p>美國總統川普本週下令攻擊古巴後，白宮為回應民主黨的批評，1日公布解密情報評估報告。報告指出，古巴高度仰賴中國協助發展軍用無人機系統，以防範美國可能採取的軍事行動。
+<p>以色列總理艾森科特(Gadi Eisenkot)今天(2日)表示，以色列與美國聯手發動的攻擊鎖定伊朗的核能力與其他軍事能力，但他也期盼取得長期戰略成果。
 </p>
-<p>路透社報導，古巴與尼加拉瓜也仰賴俄羅斯等夥伴提供特殊零組件、訓練及技術支援。評估報告指出，幾乎也可以確定尼加拉瓜正在加強防禦，但並未證實古巴和尼加拉瓜正合作發展無人機計畫。
+<p>法新社報導，上任不到1個月的艾森科特表示，在華府認定對伊朗的外交途徑已「走到盡頭」後，他與美國總統川普就發動打擊達成共識。
 </p>
-<p>評估報告顯示，「北京可能認為，向古巴與尼加拉瓜運送無人機(UAV)零組件，是支援這些夥伴的低風險方式。」說明這項評估報告的備忘錄1日正送交國會議員，一名白宮官員向路透社提供了這份備忘錄。
+<p>艾森科特在影片聲明中表示：「以色列國與美國聯手發動強而有力且具針對性的聯合行動，從長遠來看，目的在大幅削弱伊朗政權的核子與軍事能力。」
 </p>
-<p>這份由美國中央情報局(CIA)局長雷克里夫(John Ratcliffe)及國家情報總監克雷頓(Jay Clayton)簽署的備忘錄指出，情報顯示，古巴可能已測試無人水面艇(Unmanned Surface Vessel)及無人水下載具(Unmanned Underwater Vehicle)超過1年。
+<p>他說：「現在是時候在中東創造一個新現實了，在這個現實中，由極端且不受約束的政權所掌握的核子與非傳統武器將不再懸在我們頭上。」
 </p>
-<p>根據報告，古巴近年持續發展無人系統，並於2026年初「更急切地要求另一國提供無人機」，部分原因可能與美國去年逮捕委內瑞拉總統馬杜洛(Nicolas Maduro)有關。
+<p>伊朗否認尋求擁有核武，川普與以色列前總理尼坦雅胡(Benjamin Netanyahu)先前多次聲稱已消除伊朗的核威脅。
 </p>
-<p>中國駐美國大使館發言人劉暢(Liu Chang)則透過電子郵件表示，中古合作「公開透明，受到國際法及兩國法律保障，並非針對任何第三方，也不對任何人構成威脅。」
+<p>一名不願具名的軍方官員表示，這次攻擊「並非以推翻伊朗政權為目標」，與尼坦雅胡的說法有所不同。自1979年伊斯蘭革命推翻親西方的伊朗國王以來，伊朗一直是美國與以色列的宿敵。
 </p>
-<p>川普12月28日下令空襲古巴的「攻擊型無人機及飛彈計畫」，並表示遭鎖定地點正製造並測試攻擊型無人機，引發民主黨質疑古巴是否構成威脅。不過，這份解密報告並未指出古巴正準備攻擊美國。
+<p>艾森科特在談話中強調，在這波攻擊中，他尋求的是超越任何戰術勝利的戰略目標。他先前曾多次批評尼坦雅胡，指他未能透過2025年與2026年的大規模轟炸行動取得更多成果。
 </p>
-<p>「華爾街日報」(The Wall Street Journal)1日引述美國官員說法報導，五角大廈正部署攻擊性軍事裝備，為可能對古巴發動的第二波空襲預做準備。據報導，首輪攻擊的部分目的是施壓哈瓦那推動政治及經濟改革，川普隨後又稱他的耐心「並非沒有極限」。
-</p>
-<p>華爾街日報另報導，美國也再次向古巴領導階層提出一系列廣泛要求，包括停止與中國、俄羅斯等美國敵對國家合作。
-</p>
-<p>備忘錄還指出，北韓軍隊支援俄羅斯對抗烏克蘭期間，因烏克蘭無人機精準度高、殺傷力強而遭受重大損失，為此平壤已下令推動無人機現代化計畫。
+<p>艾森科特表示，與美國一起，「我們將攜手合作、協調行動，將軍事成果轉化成長期的戰略與外交成果」，「我們的目標是消除重大威脅，為正面的戰略轉變開啟大門。這可能是曠日持久的努力，但我們決心已定」。
 </p>]]></content>
-    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1061076"/>
-    <summary>[Rti央廣新聞]  美國總統川普本週下令攻擊古巴後，白宮為回應民主黨的批評，1日公布解密情報評估報告。報告指出，古...</summary>
+    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1061082"/>
+    <summary>[Rti央廣新聞]  以色列總理艾森科特(Gadi Eisenkot)今天(2日)表示，以色列與美國聯手發動的攻擊鎖定伊朗的核能力與其他...</summary>
     <category term="Rti"/>
     <category term="中央廣播電臺"/>
     <category term="Radio Taiwan International"/>
     <category term="央廣"/>
     <category term="中央電台"/>
-    <published>2027-01-02T11:07:02+08:00</published>
+    <published>2027-01-02T11:33:28+08:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1061074]]></id>
-    <title>歐盟首度關切中國侵擾台灣東部海域 外交部歡迎及肯定</title>
-    <updated>2027-01-02T10:41:51+08:00</updated>
-    <author>
-      <name>歐陽夢萍</name>
-    </author>
-    <content type="html"><![CDATA[<p>[Rti央廣新聞] 中國對台灰色地帶侵擾不斷，歐盟於台灣時間1日針對中國近期在台灣以東海域的活動表達關切。我外交部今...
-</p>
-<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/5f86fee6-11ae-4418-b04f-58e1492a6b73.jpg?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>歐盟首度關切中國侵擾台灣東部海域，外交部2日對此表達誠摯歡迎與感謝。(歐陽夢萍攝)</em>
-</p>
-<p>中國對台灰色地帶侵擾不斷，歐盟於台灣時間1日針對中國近期在台灣以東海域的活動表達關切。我外交部今天(2日)對此表達誠摯歡迎與感謝，並強調中國無權在我國專屬經濟海域內對任何自由航行的船隻採取違法行動。國安會祕書長吳釗燮也在1日針對歐盟發聲表達感謝，並表示中國的行徑理應受到譴責。
-</p>
-<p>中國在日前宣稱於台灣東部海域進行所謂第二度「海上交通執法」，侵擾台灣海域。
-</p>
-<p>歐盟外交事務發言人韋甘德(Christian Wigand)在社群平台X上發文，表示台海的和平與穩定對於全球安全與繁榮至關重要，必須確保航行與飛越自由以及海上交通安全。文中也指出，中國近期在台灣以東海域的活動對區域穩定及國際航運安全構成風險。歐盟堅持其「一個中國政策」，並反對任何單方面改變台海現狀的行為，特別是透過武力或脅迫手段。
-</p>
-<p>我外交部長林佳龍今天對歐盟的立場表示歡迎與肯定。外交部強調，中華民國台灣與中華人民共和國互不隸屬，依據國際法及海洋法相關規範，中國無權在我國專屬經濟海域內，對任何自由航行的船隻採取違法行動。
-</p>
-<p>外交部並表示，台灣作為印太區域負責任的成員，將持續與歐盟及理念相近夥伴密切合作，共同捍衛以規則為基礎的國際秩序，確保台海及印太地區的和平、穩定與繁榮。
-</p>
-<p>國安會祕書長吳釗燮也在1日透過X發文，感謝歐盟針對中國近期在台灣東部海域的擴張行徑發聲。他表示，這些行動不僅威脅到航行自由與海上交通安全，更危及台灣海峽的和平與穩定。中華人民共和國的行徑理應受到點名與譴責。
-</p>]]></content>
-    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1061074"/>
-    <summary>[Rti央廣新聞]  中國對台灰色地帶侵擾不斷，歐盟於台灣時間1日針對中國近期在台灣以東海域的活動表達關切。我外交部今...</summary>
-    <category term="Rti"/>
-    <category term="中央廣播電臺"/>
-    <category term="Radio Taiwan International"/>
-    <category term="央廣"/>
-    <category term="中央電台"/>
-    <published>2027-01-02T10:41:51+08:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1061075]]></id>
-    <title>女力爆發 地方民代女性當選率創24年新高</title>
-    <updated>2027-01-02T10:38:14+08:00</updated>
-    <author>
-      <name>王育偉</name>
-    </author>
-    <content type="html"><![CDATA[<p>[Rti央廣新聞] 內政部今天(2日)表示，2026年九合一地方公職人員選舉的女性當選比例分別為直轄市議員43.83%、縣市議...
-</p>
-<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/14cbaa26-22e8-43fe-b043-5fc4de72fc03.jpg?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>內政部表示，觀察台灣自2002年起的女性地方民意代表參政情形，無論是參選比例或是當選比例皆有持續且穩步提升的趨勢。(圖：內政部)</em>
-</p>
-<p>內政部今天(2日)表示，2026年九合一地方公職人員選舉的女性當選比例分別為直轄市議員43.83%、縣市議員37.92%及鄉鎮市區民代表29.27%，皆創下24年來新高，較上屆分別提升4.04、1.9及3.12個百分點，顯見女性參政持續增長。
-</p>
-<p>內政部透過新聞稿指出，2026年九合一地方公職人員選舉選出新一屆的直轄市議員、縣市議員、鄉鎮市民代表及直轄市山地原住民區民代表，共計3,037位地方民意代表。
-</p>
-<p>內政部表示，觀察台灣自2002年起的女性地方民意代表參政情形，無論是參選比例或是當選比例皆有持續且穩步提升的趨勢，統計2002年至2026年共7屆女性地方民意代表參選比例，直轄市議員從21.59%提升到38.02%；縣市議員從22.07%提升到34.91%；鄉鎮市民代表及直轄市山地原住民區民代表則從18.25%提升到27.33%。
-</p>
-<p>內政部說明，直轄市議員的女性當選比例亦從2002年的28.13%提升到43.83%；縣市議員從22.07%提升到37.92%；鄉鎮市民代表及直轄市山地原住民區民代表則從19.68%提升到29.27%，女性參政實力已不容小覷。
-</p>
-<p>內政部補充，為進一步促進地方性別平等參政，地方制度法第33條已於2025年12月3日修正公布，將地方民意代表每4人應有婦女當選名額1人的規定，修正為每3人應有任一性別當選名額1人，並自2030年12月25日就職的地方民意代表適用，期盼透過制度的精進，持續提升女性地方民意代表參政比率，落實地方政治參與的性別平權。
-</p>]]></content>
-    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1061075"/>
-    <summary>[Rti央廣新聞]  內政部今天(2日)表示，2026年九合一地方公職人員選舉的女性當選比例分別為直轄市議員43.83%、縣市議...</summary>
-    <category term="Rti"/>
-    <category term="中央廣播電臺"/>
-    <category term="Radio Taiwan International"/>
-    <category term="央廣"/>
-    <category term="中央電台"/>
-    <published>2027-01-02T10:38:14+08:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1061073]]></id>
-    <title>CNN：美首對伊朗投炸彈之母 估軍事行動持續數天</title>
-    <updated>2027-01-02T10:32:47+08:00</updated>
+    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1061080]]></id>
+    <title>中國上海元旦結婚登記2918對 創30年來新高</title>
+    <updated>2027-01-02T11:29:39+08:00</updated>
     <author>
       <name>宋皖媛</name>
     </author>
-    <content type="html"><![CDATA[<p>[Rti央廣新聞] 美國有線電視新聞網(CNN)1日引述5名知情人士說法報導，美國與以色列聯手對伊朗發動的軍事行動預計將...
+    <content type="html"><![CDATA[<p>[Rti央廣新聞] 上海市民政局統計資料顯示，今年元旦上海市辦理結婚登記對數2,918對，較去年同期成長88.1%，創30年來元...
 </p>
-<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/f75cdf60-be31-4c59-9ad2-af0656c99a77.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/27d46d43-ac84-47cb-be4e-f09820a9bb62.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><em>圖為俗稱「炸彈之母」(Mother Of All Bombs, MOAB)的GBU-43/B大型空爆炸彈。(圖：維基百科)</em>
+<p align="center"><em>上海市民政局統計資料顯示，今年元旦上海市辦理結婚登記對數2918對，較去年同期成長88.1%，創30年來元旦單日新高。資料照。(中新社提供)</em>
 </p>
-<p>美國有線電視新聞網(CNN)1日引述5名知情人士說法報導，美國與以色列聯手對伊朗發動的軍事行動預計將持續數天。據報美國官員說，美方在這場戰事中首度對伊朗投下「炸彈之母」。
+<p>上海市民政局統計資料顯示，今年元旦上海市辦理結婚登記對數2,918對，較去年同期成長88.1%，創30年來元旦單日新高。
 </p>
-<p>CNN報導，知情人士形容這次行動是「大規模」恢復作戰行動。一名知悉行動規劃的以色列消息人士說，預計行動將持續3至7天。
+<p>據澎湃新聞2日報導，上海市民政局統計資料顯示，今年元旦上海市辦理結婚登記對數2,918對，較去年同期成長88.1%，創30年來元旦單日新高；其中戶籍地來自外省市的結婚登記對數占總量56.3%。
 </p>
-<p>一名美國官員表示，美軍B-1轟炸機和其他軍機1日晚間搭載大量彈藥，包括俗稱「炸彈之母」(Mother of All Bombs, MOAB)的GBU-43/B大型空爆炸彈，攻擊伊朗境內目標。這是美國與以色列持續聯合軍事行動的一環。
+<p>上海市結婚登記對數激增與中國開放民眾結婚登記「全國通辦」有關。
 </p>
-<p>這名官員告訴CNN，這些轟炸機從美國基地起飛，投下「大型炸彈，包括一枚MOAB」。
+<p>中國民政部從2021年起在部分地區推動結婚登記「跨省通辦」試點；2025年4月6日「婚姻登記條例」修正公布，同年5月10日起實施，民眾辦理結婚登記不必回到戶籍地辦理，必備文件也不再要求提供戶口簿，相關變革目的為簡政便民、降低處理成本、提高結婚登記意願。
 </p>
-<p>CNN去年10月率先報導美軍已制定新的空襲計畫，一旦美國總統川普下令恢復作戰，可能動用「炸彈之母」鎖定伊朗基礎設施與核子設施攻擊。
+<p>中國社會近年結婚對數整體呈現下滑態勢。2013年結婚登記對數達1,346.9萬對，創下最高紀錄；2024年結婚對數降為610.6萬對，為1978年開始有官方統計資料以來第二低點，1978年結婚登記對數為597.8萬對。
 </p>
-<p>俗稱「炸彈之母」的GBU-43/B大型空爆炸彈是美國軍火庫中威力最大的非核炸彈，美國在對伊朗戰事中首度使用「炸彈之母」代表局勢顯著升高，不過外界仍質疑這能在多大程度上達成川普宣示的任何戰略目標或扭轉戰局。
-</p>
-<p>川普是首位動用「炸彈之母」的美國總統。他在第一個總統任期內於2017年授權美軍在阿富汗對伊斯蘭國(IS)據點使用「炸彈之母」。
-</p>
-<p>「紐約時報」報導，兩名伊朗高階官員表示，伊朗第二大城麥什赫德(Mashhad)遭到新一輪空襲鎖定，據信伊朗最高領袖穆吉塔巴．哈米尼(Mojtaba Khamenei)與其他幾名高層領袖在當地避難。
-</p>
-<p>根據兩名伊朗高階官員和一名伊斯蘭革命衛隊(IRGC)成員的說法，穆吉塔巴．哈米尼的地下掩體遭到攻擊，革命衛隊總司令瓦希迪(Ahmad Vahidi)當時也與他在一起。
+<p>檢視最近10年情況，中國民政部統計資料顯示，2016至2018年結婚登記對數均破千萬對；2019年開始跌破千萬對。在COVID-19(2019冠狀病毒疾病)疫情後，2023年、2024年結婚登記對數分別為768.2萬對、610.6萬對；2025年小幅回升達676.3萬對。
 </p>]]></content>
-    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1061073"/>
-    <summary>[Rti央廣新聞]  美國有線電視新聞網(CNN)1日引述5名知情人士說法報導，美國與以色列聯手對伊朗發動的軍事行動預計將...</summary>
+    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1061080"/>
+    <summary>[Rti央廣新聞]  上海市民政局統計資料顯示，今年元旦上海市辦理結婚登記對數2,918對，較去年同期成長88.1%，創30年來元...</summary>
     <category term="Rti"/>
     <category term="中央廣播電臺"/>
     <category term="Radio Taiwan International"/>
     <category term="央廣"/>
     <category term="中央電台"/>
-    <published>2027-01-02T10:32:47+08:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1061023]]></id>
-    <title>安徽衛視跨年晚會主持演員觀眾全AI生成 網友反應兩極</title>
-    <updated>2027-01-01T19:47:50+08:00</updated>
-    <author>
-      <name>陳怡君</name>
-    </author>
-    <content type="html"><![CDATA[<p>[Rti央廣新聞] 中國安徽衛視昨天(12月31日)播出跨年晚會，全程使用人工智慧(AI)製作，從主持人、演員到觀眾均由AI生成...
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F38ebf153-2bae-476f-bf84-764494e93fc4.jpg&q=75"/>
-</p>
-<p align="center"><em>安徽衛視跨年晚會， 主持演員觀眾全AI生成。翻攝安徽衛視《納逗Pro 2026-2027愛奇藝跨年晚會》（AI 生成畫面）</em>
-</p>
-<p>中國安徽衛視昨天(12月31日)播出跨年晚會，全程使用人工智慧(AI)製作，從主持人、演員到觀眾均由AI生成，過程中還出現「撞臉」情況。有人看了覺得新穎，也有人覺得怪怪的；一些網友說，像看了部AI短劇。 楚天都市報官方帳號「極目新聞」今天(1日)報導，安徽衛視的跨年晚會大量使用AI形象，在晚會開始前即註明「本節目由AI生成製作，畫面為節目藝術呈現」。 這場AI跨年晚會實際由愛奇藝製作，節目名稱為「納逗Pro 2026-2027愛奇藝跨年晚會」，同步在愛奇藝播出。 社群平台上，不少網友貼出晚會片段：AI主持人報幕、AI演員表演節目，還有AI古人的形象亮相，甚至觀眾都是AI生成的。一些畫面還出現「撞臉」的情況。 報導指出，晚會尾聲註明「藝人AI形象及聲音均獲合規授權」。 對於這場AI跨年晚會，網友觀後感想不一：「一開始以為是插入的短片」、「還是很新穎的，算是一次大膽的嘗試」、「正常看下來，像是看了一部短劇」。也有網友說：「AI的觀感沒有真人親切，總感覺有些怪怪的。」
-</p>
-<p>安徽衛視仍有製作真人演出的「2026國劇盛典」在今晚播出，這場晚會被不少當地網友稱為「安徽衛視真正的跨年晚會」。 生成式AI正嚴重衝擊中國影視業。中國網路視聽協會數據顯示，2026年首季全行業上線的微短劇約12.8萬部，其中AI微短劇約占12.2萬部，比例超過95%；真人短劇的開機量與2025年同期相比暴跌75%。有業內人士直言，中國演員將有8成面臨失業危機。
-</p>]]></content>
-    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1061023"/>
-    <summary>[Rti央廣新聞]  中國安徽衛視昨天(12月31日)播出跨年晚會，全程使用人工智慧(AI)製作，從主持人、演員到觀眾均由AI生成...</summary>
-    <category term="Rti"/>
-    <category term="中央廣播電臺"/>
-    <category term="Radio Taiwan International"/>
-    <category term="央廣"/>
-    <category term="中央電台"/>
-    <published>2027-01-01T19:47:50+08:00</published>
+    <published>2027-01-02T11:29:39+08:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1059322]]></id>
@@ -193,7 +157,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 科幻史詩電影「沙丘：第三部」疑因服飾設計靈感與達賴喇嘛有關，在中國的首映被迫取消，就連央視電影頻...
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fe32f4543-aade-4101-9c32-e78e6de88e00.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/e32f4543-aade-4101-9c32-e78e6de88e00.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>「沙丘：第三部」疑因服飾設計靈感與達賴喇嘛有關，導致在中國接連遭禁。圖為沙丘第三部海報。(攝自影片官網)</em>
 </p>
@@ -225,7 +189,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 被控觸犯「港區國安法」遭重判20年的壹傳媒集團創辦人黎智英，21日傳出因急性肝衰竭而被送醫治療，引發...
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F4fde6a75-d481-4d33-9fa4-3145d9bab040.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/4fde6a75-d481-4d33-9fa4-3145d9bab040.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>正在服刑的香港壹傳媒集團創辦人黎智英，21日傳出因急性肝衰竭而被送醫治療。(檔案照)</em>
 </p>
@@ -267,7 +231,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 港媒日前披露，美中俄三方會談前，美國建議涉及二戰歷史敘事應稱「中華民國」，但遭北京拒絕。中國大陸...
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F49073336-82e4-4e80-944f-aadaf2581c91.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/49073336-82e4-4e80-944f-aadaf2581c91.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>中國大陸國台辦今天(23日)聲稱中華人民共和國政府自成立起就「取代中華民國政府」，陸委會則強調，中華民國與中華人民共和國互不隸屬，不存在取代或繼承關係。(黃凡甄 攝)</em>
 </p>
@@ -291,7 +255,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 中國男星張凌赫近期即將迎來生日，不少台灣粉絲計畫發起生日應援，在街頭設置打卡牆。有媒體質疑，此舉...
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F0ec3f951-2872-4a3e-82dd-5dd8282e393e.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/0ec3f951-2872-4a3e-82dd-5dd8282e393e.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>針對外界質疑台灣粉絲跨海為中國男星張凌赫舉辦慶生活動，是否涉及統戰，陸委會副主委梁文傑24日表示，政府暫時將相關活動定義為「粉絲經濟」的一環。（黃凡甄 攝）</em>
 </p>
@@ -325,7 +289,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 美國國會通過嚴格的晶片出口管制包裹法案，美國總統川普（Donald Trump）表態簽署。中國外交部今天（...
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F5932a23f-920b-411b-bfce-9a05c5884d33.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/5932a23f-920b-411b-bfce-9a05c5884d33.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>中國外交部發言人郭嘉昆在例行記者會，回答媒體提問。資料照片。(FB＠MFA.CHN)</em>
 </p>
@@ -339,6 +303,32 @@
     <category term="央廣"/>
     <category term="中央電台"/>
     <published>2026-12-25T16:39:15+08:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1061023]]></id>
+    <title>安徽衛視跨年晚會主持演員觀眾全AI生成 網友反應兩極</title>
+    <updated>2027-01-01T19:47:50+08:00</updated>
+    <author>
+      <name>陳怡君</name>
+    </author>
+    <content type="html"><![CDATA[<p>[Rti央廣新聞] 中國安徽衛視昨天(12月31日)播出跨年晚會，全程使用人工智慧(AI)製作，從主持人、演員到觀眾均由AI生成...
+</p>
+<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/38ebf153-2bae-476f-bf84-764494e93fc4.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>安徽衛視跨年晚會， 主持演員觀眾全AI生成。翻攝安徽衛視《納逗Pro 2026-2027愛奇藝跨年晚會》（AI 生成畫面）</em>
+</p>
+<p>中國安徽衛視昨天(12月31日)播出跨年晚會，全程使用人工智慧(AI)製作，從主持人、演員到觀眾均由AI生成，過程中還出現「撞臉」情況。有人看了覺得新穎，也有人覺得怪怪的；一些網友說，像看了部AI短劇。 楚天都市報官方帳號「極目新聞」今天(1日)報導，安徽衛視的跨年晚會大量使用AI形象，在晚會開始前即註明「本節目由AI生成製作，畫面為節目藝術呈現」。 這場AI跨年晚會實際由愛奇藝製作，節目名稱為「納逗Pro 2026-2027愛奇藝跨年晚會」，同步在愛奇藝播出。 社群平台上，不少網友貼出晚會片段：AI主持人報幕、AI演員表演節目，還有AI古人的形象亮相，甚至觀眾都是AI生成的。一些畫面還出現「撞臉」的情況。 報導指出，晚會尾聲註明「藝人AI形象及聲音均獲合規授權」。 對於這場AI跨年晚會，網友觀後感想不一：「一開始以為是插入的短片」、「還是很新穎的，算是一次大膽的嘗試」、「正常看下來，像是看了一部短劇」。也有網友說：「AI的觀感沒有真人親切，總感覺有些怪怪的。」
+</p>
+<p>安徽衛視仍有製作真人演出的「2026國劇盛典」在今晚播出，這場晚會被不少當地網友稱為「安徽衛視真正的跨年晚會」。 生成式AI正嚴重衝擊中國影視業。中國網路視聽協會數據顯示，2026年首季全行業上線的微短劇約12.8萬部，其中AI微短劇約占12.2萬部，比例超過95%；真人短劇的開機量與2025年同期相比暴跌75%。有業內人士直言，中國演員將有8成面臨失業危機。
+</p>]]></content>
+    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1061023"/>
+    <summary>[Rti央廣新聞]  中國安徽衛視昨天(12月31日)播出跨年晚會，全程使用人工智慧(AI)製作，從主持人、演員到觀眾均由AI生成...</summary>
+    <category term="Rti"/>
+    <category term="中央廣播電臺"/>
+    <category term="Radio Taiwan International"/>
+    <category term="央廣"/>
+    <category term="中央電台"/>
+    <published>2027-01-01T19:47:50+08:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1060963]]></id>
@@ -1425,36 +1415,6 @@
     <published>2026-12-30T18:40:39+08:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1060577]]></id>
-    <title>統促黨論壇32人具幫派背景 陸委會盼解散案早日審結</title>
-    <updated>2026-12-30T18:12:19+08:00</updated>
-    <author>
-      <name>黃凡甄</name>
-    </author>
-    <content type="html"><![CDATA[<p>[Rti央廣新聞] 中華統一促進黨（統促黨）日前在台北市舉辦論壇，警方查獲一名通緝犯及32名具幫派背景人士。陸委會今天...
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F4e2b08f6-7cc4-4630-90de-8d07aa9408ef.jpg&q=75"/>
-</p>
-<p align="center"><em>陸委會30日表示，統促黨長期以幫派化方式運作，並非單純從事一般政黨活動，期盼憲法法庭早日就統促黨解散案作出審理結果。(資料照/黃凡甄 攝)</em>
-</p>
-<p>中華統一促進黨（統促黨）日前在台北市舉辦論壇，警方查獲一名通緝犯及32名具幫派背景人士。陸委會今天（30日）表示，統促黨長期以幫派化方式運作，並非單純從事一般政黨活動，期盼憲法法庭早日就統促黨解散案作出審理結果。
-</p>
-<p>媒體報導，統促黨日前在台北市第二果菜市場樓上舉辦「中國共產黨十一屆三中全會四十八週年」紀念活動暨「和平統一、一國兩制」論壇，轄區中山警分局出動大批警力逐一盤查，發現多名與會人士具有幫派背景。
-</p>
-<p>陸委會以書面表示，根據刑事局統計，自2010年以來，警方以組織犯罪偵辦涉及統促黨的案件多達98件，共141人涉案，其中包括32名核心幹部，逾三成反覆涉案。此外，統促黨有多名核心成員因涉嫌違反國家安全法、反滲透法、兩岸人民關係條例及選舉罷免法等遭到起訴。
-</p>
-<p>陸委會表示，統促黨這次舉辦的活動有多達32名具幫派背景人士參與，再次凸顯該黨幫派化運作的問題。內政部已向憲法法庭聲請解散統促黨，陸委會也期盼能早日有審理結果。
-</p>]]></content>
-    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1060577"/>
-    <summary>[Rti央廣新聞]  中華統一促進黨（統促黨）日前在台北市舉辦論壇，警方查獲一名通緝犯及32名具幫派背景人士。陸委會今天...</summary>
-    <category term="Rti"/>
-    <category term="中央廣播電臺"/>
-    <category term="Radio Taiwan International"/>
-    <category term="央廣"/>
-    <category term="中央電台"/>
-    <published>2026-12-30T18:12:19+08:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1061017]]></id>
     <title>總統指示遷移水庫光電 經部：正研議移至更合適場域</title>
     <updated>2027-01-01T18:55:44+08:00</updated>
@@ -1463,7 +1423,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 賴清德總統今天(1日)表示，已指示行政院應研究將水庫上的光電板移到滯洪池或適合的地方，讓民眾安心...
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F20270101000070.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/20270101000070.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>賴總統發表2027新年談話並回答媒體提問。</em>
 </p>
@@ -1489,7 +1449,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 普發現金時程出爐，財政部今天(23日)表示，明年1月20日至1月24日開放登記網站預登記，依身分證字號及居...
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F77207d3e-6c55-4b1d-8116-e2cf22a7d34f.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/77207d3e-6c55-4b1d-8116-e2cf22a7d34f.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>2027年度「AI紅利全民共享」普發現金新台幣1萬元時程，1月20日起預登記、1月26日首批入帳，ATM與郵局領現則於2月中旬後陸續開放。(財政部提供)</em>
 </p>
@@ -1527,7 +1487,7 @@
 </p>
 <p>2026-12-21 13:45(12-21 13:47更新)
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261130000015.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261130000015.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>台股21日終場上漲1083點，收在39520點，連續第4個交易日收紅。資料照片。
 </p>
@@ -1551,7 +1511,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 2027年即將到來，金管會今天(29日)公布保險業六大新制，將陸續上路。涵蓋「數位資安防護、保單資訊揭露...
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fa2517282-b08c-4551-873f-ebbad53bfba2.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/a2517282-b08c-4551-873f-ebbad53bfba2.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>金管會29日公布保險業6大新制。圖為保險局副局長蔡火炎。資料照。</em>
 </p>
@@ -1585,7 +1545,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 為降低勞工從屋頂墜落、施工架倒塌等重大職災發生的風險，勞動部今天(22日)公告，明年元旦起，雇主在安...
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F264c5ded-c0be-4c86-b332-ff55a19c5571.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/264c5ded-c0be-4c86-b332-ff55a19c5571.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>勞動部表示，明年元旦起，雇主在安排勞工從事法定危險作業前，必須先完成風險評估、做好安全防護，並向勞動檢查機構通報。</em>
 </p>
@@ -1621,7 +1581,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 美國總統川普24日表示，很快將簽署晶片出口管制法案。分析師指出，對台積電等以美系客戶為主的業者直接...
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F5f19ffba-460d-4b54-a030-3fc85712f17e.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/5f19ffba-460d-4b54-a030-3fc85712f17e.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>川普將簽晶片管制法，分析師指出，對台積電等以美系客戶為主的業者直接影響有限。示意圖。</em>
 </p>
@@ -1653,7 +1613,7 @@
 </p>
 <p>2027-01-01 17:20(01-01 17:21更新)
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F6d14b671-5a6f-4d97-ba05-73a3fc853b8c.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/6d14b671-5a6f-4d97-ba05-73a3fc853b8c.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>中油宣布，1月桶裝瓦斯不漲價。 (圖:中央社檔案照)
 </p>
@@ -1681,7 +1641,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 賴清德總統元旦談話聚焦六大施政方向，對此，工商團體表示，台灣經濟受惠於AI產業快速成長，但傳統產業...
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F8fdf6ce5-68d0-4de1-afb2-9c43ab68fe7e.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2027/1/large/8fdf6ce5-68d0-4de1-afb2-9c43ab68fe7e.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>商總理事長許舒博認為，台灣受惠於AI產業快速發展，但傳統產業與AI供應鏈的連結仍顯不足，如何加速產業轉型升級，並接軌AI供應鏈，是未來需要努力的方向。(資料照/謝佳興 攝)</em>
 </p>
@@ -1781,5 +1741,41 @@
     <category term="央廣"/>
     <category term="中央電台"/>
     <published>2027-01-01T12:58:02+08:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1060860]]></id>
+    <title>MyData 遭駭 金管會：民眾若換身分證字號 金融服務衝擊大</title>
+    <updated>2026-12-31T21:19:50+08:00</updated>
+    <author>
+      <name>陳林幸虹</name>
+    </author>
+    <content type="html"><![CDATA[<p>[Rti央廣新聞] 政府個人化資料自主運用平台(MyData)遭駭客入侵，引發民眾擔心金融帳戶安全。金管會今天(31日)表示，目...
+</p>
+<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/f1d2b37d-9e8f-4025-900d-8e0c158f93f8.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>針對MyData 遭駭事件， 金管會表示，民眾若換身分證字號， 金融服務衝擊較大。資料照片。</em>
+</p>
+<p>政府個人化資料自主運用平台(MyData)遭駭客入侵，引發民眾擔心金融帳戶安全。 金管會 今天(31日)表示，目前並沒有金融機構系統受影響，也沒有銀行資料外洩，未接獲金融機構重大偶發事件通報。不過，若有民眾因保險起見更換身分證字號，對後續金融服務衝擊較大。
+</p>
+<p>數位發展部29日證實，MyData全台共有45.89萬民眾戶籍外洩，資料恐遭駭客不當下載或讀取，占全國總戶數約4.6%。
+</p>
+<p>金管會銀行局副局長張嘉魁指出，銀行在MyData服務中扮演資料接收者的角色，經客戶授權後單向取得資料，無法從MyData反向連結到銀行的客戶資料，因此客戶資料不受影響，目前也沒有接到金融機構申報重大偶發事件。
+</p>
+<p>證期局副局長黃仲豪表示，清查後只有3家證券商介接MyData，主要用來讓民眾免附財力證明，期貨商和投信則沒有介接。事件發生後，這3家券商已各自採取關閉連線、強化API連線監控或加強身分驗證等措施，民眾仍可透過其他管道提供財力證明，不影響業務運作。
+</p>
+<p>金管會資訊服務處處長林裕泰表示，此次MyData外洩主要涉及戶籍資料，並未包含銀行帳戶、信用卡等金融資訊，因此對金融服務沒有直接衝擊。不過，若民眾因此更換身分證字號，由於金融機構多以身分證字號建立客戶基本資料，勢必牽動銀行、證券及保險等金融服務。
+</p>
+<p>林裕泰也指出，民眾一旦變更身分證字號，須通知往來金融機構辦理基本資料變更，至於新舊資料如何對照、串接，則由各金融機構依內部作業程序處理。
+</p>
+<p>對於外界擔心個資遭冒用申辦信用卡或貸款，林裕泰強調，金融機構確認客戶身分不會只憑身分證字號，而是依不同風險採取多重驗證，包括密碼搭配驗證器App一次性密碼、安全金鑰等雙因子認證，單憑戶籍資料並不代表能成功冒辦帳戶或信用卡。金管會也將要求金融機構加強異常交易監控，留意可疑申辦案件。
+</p>]]></content>
+    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1060860"/>
+    <summary>[Rti央廣新聞]  政府個人化資料自主運用平台(MyData)遭駭客入侵，引發民眾擔心金融帳戶安全。金管會今天(31日)表示，目...</summary>
+    <category term="Rti"/>
+    <category term="中央廣播電臺"/>
+    <category term="Radio Taiwan International"/>
+    <category term="央廣"/>
+    <category term="中央電台"/>
+    <published>2026-12-31T21:19:50+08:00</published>
   </entry>
 </feed>
