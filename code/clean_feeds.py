@@ -50,6 +50,7 @@ from feed_clean import (  # noqa: E402
     tail_duplicate_texts,
     tail_duplicate_texts_lines,
     md_url_encode,
+    render_markdown_body,
     norm_title_key,
     real_src,
     repair_malformed_url,
@@ -1364,6 +1365,121 @@ def _base_slug_of(stem):
     return s
 
 
+def _xml_local(tag):
+    return tag.rsplit("}", 1)[-1] if "}" in tag else tag
+
+
+def _xml_feed_entries(xml_path):
+    """讀 cleaned XML/Atom feed，回傳 [(title, content_html), ...]。"""
+    try:
+        root = ET.parse(xml_path).getroot()
+    except Exception:
+        return []
+    entries = []
+    for el in root.iter():
+        if _xml_local(el.tag) not in ("entry", "item"):
+            continue
+        title = ""
+        content = ""
+        for ch in el:
+            ln = _xml_local(ch.tag)
+            if ln == "title" and not title:
+                title = (ch.text or "").strip()
+            elif ln in ("content", "encoded") and not content:
+                content = ch.text or ""
+            elif ln == "description" and not content:
+                content = ch.text or ""
+        entries.append((title, content))
+    return entries
+
+
+def _md_parse_for_sync(text):
+    lines = text.splitlines()
+    header = []
+    articles = []
+    cur = None
+    for line in lines:
+        if _title_text(line) is not None:
+            if cur is not None:
+                articles.append(cur)
+            cur = [line]
+        elif cur is None:
+            header.append(line)
+        else:
+            cur.append(line)
+    if cur is not None:
+        articles.append(cur)
+    return header, articles
+
+
+def _strip_art_tail(art_lines):
+    ls = list(art_lines)
+    while ls and not ls[-1].strip():
+        ls.pop()
+    if ls and ls[-1].strip() == "---":
+        ls.pop()
+        while ls and not ls[-1].strip():
+            ls.pop()
+    return ls
+
+
+def _sync_md_bodies_from_xml(slug, md_path, xml_path):
+    """以 cleaned XML 內文為準同步 MD 內文：raw heading/pre、div img＋p em 圖說、
+    圖片次序同 XML 完全一致；保留 MD 標題、meta 行同標籤行。"""
+    entries = _xml_feed_entries(xml_path)
+    if not entries:
+        return False
+    with open(md_path, encoding="utf-8") as handle:
+        text = handle.read()
+    header, old_articles = _md_parse_for_sync(text)
+    by_title = {}
+    for art in old_articles:
+        art = _strip_art_tail(art)
+        if not art:
+            continue
+        t = _title_text(art[0])
+        if t is None:
+            continue
+        by_title.setdefault(norm_title_key(t), []).append(art)
+    new_articles = []
+    for xml_title, content in entries:
+        key = norm_title_key(xml_title)
+        old = by_title.get(key, [])
+        art = old.pop(0) if old else None
+        if art is not None:
+            title_line = art[0]
+            meta_line = ""
+            tag_line = ""
+            for ln in art[1:]:
+                st = ln.strip()
+                if not meta_line and META_LINE_RE.match(st):
+                    meta_line = ln
+                if st.startswith("標籤：") or st.startswith("標籤:"):
+                    tag_line = st
+        else:
+            title_line = "### " + plaintext_md_text(_clean_t(slug, xml_title))
+            meta_line = ""
+            tag_line = ""
+        body_lines = render_markdown_body(content, xml_title, slug)
+        art_lines = [title_line]
+        if meta_line:
+            art_lines += ["", meta_line]
+        if body_lines:
+            art_lines += [""] + body_lines
+        if tag_line:
+            art_lines += ["", tag_line]
+        new_articles.append(art_lines)
+    out = list(header)
+    for idx, art_lines in enumerate(new_articles):
+        if idx:
+            out.extend(["", "---"])
+        out.extend(art_lines)
+    new_text = "\n".join(out).rstrip() + "\n"
+    if new_text != text:
+        atomic_write_text(md_path, new_text)
+    return True
+
+
 def main():
     slugs = set(sys.argv[1:])
     md_files = sorted(glob.glob(os.path.join(FEEDS_DIR, "*.md")))
@@ -1384,6 +1500,8 @@ def main():
             _clean_rss(base_slug, xml_path)
             print("cleaned xml:", slug)
         _clean_markdown(base_slug, md_path)
+        if os.path.exists(xml_path):
+            _sync_md_bodies_from_xml(base_slug, md_path, xml_path)
         print("cleaned md:", slug)
         if _orig_xml is not None:
             # MD／XML 篇數閘門（cofacts 不對稱事故同類，2026-12-14 遷移實測揪出）：

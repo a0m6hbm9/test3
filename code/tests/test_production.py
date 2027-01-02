@@ -1846,9 +1846,9 @@ class XmlImgCaptionTests(unittest.TestCase):
         body = ('<p><img src="https://e.com/a.jpg" alt="圖片說明文字"/></p>'
                 '<p>正文內容文字，夠長用來測試圖說插入。</p>')
         out = _engine._xml_img_captions(body)
-        # 會加可見 <em> 圖說：img 上不再重複 alt（避免 alt 文字印兩次），只保留可見圖說
+        # 用戶定版：圖片一律 <div align="center"><img src="…"></div>＋獨立 <p align="center"><em>圖說</em></p>
         self.assertNotIn('alt="圖片說明文字"', out)
-        self.assertIn('<p align="center"><img src="https://e.com/a.jpg"/></p>', out)
+        self.assertIn('<div align="center"><img src="https://e.com/a.jpg"></div>', out)
         self.assertIn('<p align="center"><em>圖片說明文字</em></p>', out)
         self.assertIn("正文內容文字", out)
 
@@ -1916,8 +1916,12 @@ class XmlImgCaptionTests(unittest.TestCase):
         fg = _engine.build_feed(ctx, [item])
         xml = _engine._atom_cdata(fg.atom_str(pretty=True).decode("utf-8"))
         self.assertIn("<em>圖片說明文字</em>", xml)
-        # MD 嗰邊唔好重複出圖說（caption 淨喺 XML 序列化嗰陣加，content_html 本身不變）
-        self.assertNotIn("<em>", item["content_html"])
+        self.assertEqual(xml.count("<em>圖片說明文字</em>"), 1)
+        # content_html 同 feed 都係同一套 div img＋p em 格式，唔保留 alt 屬性、唔重複圖說
+        self.assertIn('<div align="center"><img src="https://e.com/a.jpg"></div>', item["content_html"])
+        self.assertIn('<p align="center"><em>圖片說明文字</em></p>', item["content_html"])
+        self.assertNotIn("alt=", item["content_html"])
+        self.assertEqual(item["content_html"].count("<em>圖片說明文字</em>"), 1)
 
 
 class ListZeroHitJinaTests(unittest.TestCase):
@@ -3321,11 +3325,11 @@ class SanitizerAttrTests(unittest.TestCase):
                 '</font><img loading="lazy" width="640" height="480" class="pic" '
                 'src="https://e.com/a.jpg" alt="圖說" /></div>')
         out = clean_article_html("demo", html)
-        for bad in ("class=", "data-x", "<font", "<span", "<div", "loading=", "width=", "height="):
+        for bad in ("class=", "data-x", "<font", "<span", "loading=", "width=", "height=", "alt="):
             self.assertNotIn(bad, out)
         self.assertIn("正文內容", out)
-        self.assertIn('src="https://e.com/a.jpg"', out)
-        self.assertIn('alt="圖說"', out)
+        self.assertIn('<div align="center"><img src="https://e.com/a.jpg"></div>', out)
+        self.assertIn('<p align="center"><em>圖說</em></p>', out)
 
     def test_inmediahk_taxonomy_fields_dropped(self):
         from feed_clean import clean_article_html
@@ -3674,9 +3678,13 @@ class DuplicateAltTests(unittest.TestCase):
                 '<p><img src="https://e.com/3.jpg" alt="另一張圖嘅圖說"></p>'
                 "<p>正文內容，講述今日發生嘅新聞事件，長度足夠二十個字以上。</p>")
         out = clean_article_html("mediaselangor", html)
-        self.assertEqual(out.count('alt="雪州明召集12地方政府"'), 1)
-        self.assertIn('src="https://e.com/2.jpg"', out)  # 圖保留，只剔重複 alt
-        self.assertIn('alt="另一張圖嘅圖說"', out)
+        # 用戶定版：剩餘有效 alt 全部轉可見 <p align="center"><em>圖說</em></p>，img 唔保留 alt；
+        # 同文重複 alt 只出一次圖說，兩張圖都保留。
+        self.assertNotIn("alt=", out)
+        self.assertEqual(out.count("<em>雪州明召集12地方政府</em>"), 1)
+        self.assertIn('src="https://e.com/1.jpg"', out)
+        self.assertIn('src="https://e.com/2.jpg"', out)
+        self.assertIn('<p align="center"><em>另一張圖嘅圖說</em></p>', out)
 
     def test_duplicate_caption_paras_dropped(self):
         from feed_clean import clean_article_html
@@ -4296,3 +4304,81 @@ class FullCleanup20261224Tests(unittest.TestCase):
         out = clean_feeds._trim_md_tail(lines, own, [own, other], "hkcitycreation")
         self.assertEqual(sum("<img" in l for l in out), 5)
         self.assertNotIn(other, "\n".join(out))
+
+
+class CanonicalImageHtmlTests(unittest.TestCase):
+    """用戶 2027-01-02 定版：XML/Atom 同 Markdown feeds 統一圖片格式
+    <div align="center"><img src="…"></div>，有 alt 就緊接
+    <p align="center"><em>…</em></p>；唔用 Markdown 圖片語法、唔保留 img alt、
+    唔出 plaintext 圖說。"""
+
+    def test_alt_becomes_centered_caption_not_attr(self):
+        from feed_clean import clean_article_html
+        html = ('<p><img src="https://e.com/a.jpg" alt="圖片 & 說明" /></p>'
+                "<p>正文內容，講述今日發生嘅新聞事件，長度足夠二十個字以上。</p>")
+        out = clean_article_html("demo", html, title="文章標題")
+        self.assertIn('<div align="center"><img src="https://e.com/a.jpg"></div>', out)
+        self.assertIn('<p align="center"><em>圖片 &amp; 說明</em></p>', out)
+        self.assertNotIn("alt=", out)
+        self.assertEqual(out.count("<em>"), 1)
+
+    def test_title_equal_alt_removed_both_outputs(self):
+        import _engine
+        from feed_clean import clean_article_html
+        title = "重複標題測試文章"
+        html = ('<p>正文內容，講述今日發生嘅新聞事件，長度足夠二十個字以上。</p>'
+                '<p><img src="https://e.com/a.jpg" alt="%s"></p>' % title)
+        cleaned = clean_article_html("demo", html, title=title)
+        self.assertNotIn(title + "</em>", cleaned)
+        self.assertNotIn("alt=", cleaned)
+        self.assertIn('<div align="center"><img src="https://e.com/a.jpg"></div>', cleaned)
+        out = _engine._xml_img_captions(
+            '<p>正文內容，講述今日發生嘅新聞事件，長度足夠二十個字以上。</p>'
+            '<p><img src="https://e.com/a.jpg" alt="%s"></p>' % title, title=title)
+        self.assertNotIn(title + "</em>", out)
+        self.assertNotIn("alt=", out)
+
+    def test_malformed_nested_img_paragraph_flattened_and_idempotent(self):
+        from feed_clean import clean_article_html
+        star = ('<p><em><div align="center"><img src="https://e.com/a.jpg" /></div></em></p>'
+                '<p align="center"><em>圖說甲</em></p>'
+                '<p>正文內容，講述今日發生嘅新聞事件，長度足夠二十個字以上。</p>')
+        out = clean_article_html("inmediahk", star, title="T")
+        self.assertIn('<div align="center"><img src="https://e.com/a.jpg"></div>', out)
+        self.assertNotIn('<div align="center"><div', out)
+        self.assertNotRegex(out, r"<p\b[^>]*>(?:(?!</p>).)*<img")
+        self.assertEqual(clean_article_html("inmediahk", out, title="T"), out)
+
+    def test_mixed_paragraph_image_then_caption_then_text(self):
+        from feed_clean import clean_article_html
+        html = ('<p>表格文字<img src="https://e.com/a.jpg" alt="圖說乙"/></p>'
+                "<h3>真子標題</h3>"
+                "<p>正文內容，講述今日發生嘅新聞事件，長度足夠二十個字以上。</p>")
+        out = clean_article_html("kazinform", html, title="T")
+        self.assertIn('<div align="center"><img src="https://e.com/a.jpg"></div>', out)
+        self.assertIn('<p align="center"><em>圖說乙</em></p>', out)
+        self.assertIn("<p>表格文字</p>", out)
+        self.assertIn("<h3>真子標題</h3>", out)
+        self.assertLess(out.index("<div align"), out.index("<p>表格文字</p>"))
+        self.assertRegex(out, r"<pre\b") if False else None
+
+    def test_pre_and_heading_preserved(self):
+        from feed_clean import clean_article_html
+        html = ("<h5><strong>案件標題</strong></h5>"
+                "<pre>案件編號：ABC 123/2026</pre>"
+                "<p>正文內容，講述今日發生嘅新聞事件，長度足夠二十個字以上。</p>")
+        out = clean_article_html("thewitness", html, title="T")
+        self.assertIn("<h5><strong>案件標題</strong></h5>", out)
+        self.assertIn("<pre>案件編號：ABC 123/2026</pre>", out)
+
+    def test_markdown_body_uses_html_caption_not_plaintext(self):
+        from feed_clean import render_markdown_body
+        body = ('<div align="center"><img src="https://e.com/a.jpg"></div>'
+                '<p align="center"><em>圖說丙</em></p>'
+                '<p>正文內容，講述今日發生嘅新聞事件，長度足夠二十個字以上。</p>')
+        lines = render_markdown_body(body, "T", "demo")
+        joined = "\n".join(lines)
+        self.assertIn('<div align="center"><img src="https://e.com/a.jpg"></div>'
+                      '<p align="center"><em>圖說丙</em></p>', joined)
+        self.assertNotIn("![", joined)
+        self.assertNotIn("\n圖說丙\n", joined)

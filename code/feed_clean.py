@@ -252,8 +252,31 @@ JUNK_TEXT = {
         # 文末兩條相關查核標題黐成一段（2026-12-22 審計）
         r"^【(?:誤導|易誤解|錯誤)】",
     ),
+    "kazinform": (
+        r"^(?:中文|Русский|Қазақша|English)$",
+        r"^\*\s*分析$",
+        r"^\d{1,2}:\d{2},\s*\d{1,2}\s*\d{1,2}月\s*\d{4}$",
+        r"^(?:\*\s*){3,}$",
+        r"^©\s*\d{4}\s*哈萨克国际通讯社",
+    ),
+    "nhkenglish": (
+        r"^Search News$",
+        r"^Languages$",
+        r"^Information$",
+        r"^Apps$",
+        r"^Podcasts$",
+        r"^\*$",
+        r"^\*You will leave the NHK WORLD-JAPAN website$",
+        r"^NHK \(Japan Broadcasting Corporation\)\s+Japan's only public media organization",
+        r"^\* Use of our service is subject to the Terms of Use",
+        r"^Copyright NHK\s*\(Japan Broadcasting Corporation\)",
+        r"^\* NHK WORLD-JAPAN Press Kit for FY 2026 released",
+    ),
     "vovworld": (
         r"\[if IE",
+        r"^打印$",
+        r"^(?:星期|周|週)[一二三四五六日天],?\s*\d{1,2}/\d{1,2}/\d{4},\s*\d{1,2}:\d{2}$",
+        r"^Thứ\s+\w+,\s*\d{1,2}/\d{1,2}/\d{4},\s*\d{1,2}:\d{2}$",
         r"^45 Ba Trieu, Hanoi, Vietnam\s*$",
         r"^关注 VOVworld:\s*$",
         r"^Listen on$",
@@ -341,6 +364,7 @@ JUNK_TEXT = {
         r"必須有指向資料來源",
         r"使用資料條件",
         r"^(?:X|Rss|Flag|BelTA)$",
+        r"^(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),\s*\d{1,2}\s+\w+\s+\d{4}$",
     ),
     "bacninhnews": (
         r"-postid\d+\.bbg$",
@@ -614,6 +638,10 @@ JUNK_IMG = {
     ),
     "mangmang": (
         r"substackcdn\.com/image/fetch/.*w_36,h_36",
+    ),
+    "nhkenglish": (
+        r"www3\.nhk\.or\.jp/nhkworld/common/assets/parts/images/",
+        r"www3\.nhk\.or\.jp/error3/",
     ),
     "vovworld": (
         r"vovworld\.vn/themes/custom/[^\"']*\.svg",
@@ -1636,16 +1664,21 @@ def _alt_of_block(block):
 
 
 def _drop_leading_title(body, own_title):
-    """正文開頭三塊之內同 feed 標題逐字相同＝標題重複，剔走（Jina 全頁轉換源常見）。"""
+    """任何位置同 feed 標題逐字相同嘅非圖片區塊（heading／段落）＝標題重複，剔走。
+    混合段落含圖唔喺呢度成段刪：交由 _dedupe_alt_and_captions 剔 caption／alt，保留圖。"""
     own_key = norm_title_key(own_title)
     if not own_key:
         return body
-    for n, m in enumerate(_BLOCK_RE.finditer(body)):
-        if n >= 3:
-            break
-        if norm_title_key(_text_of(m.group(0))) == own_key:
-            return body[:m.start()] + body[m.end():]
-    return body
+
+    def _repl(m):
+        block = m.group(0)
+        if re.search(r"<img\b", block, re.I):
+            return block
+        if norm_title_key(_text_of(block)) == own_key:
+            return ""
+        return block
+
+    return _BLOCK_RE.sub(_repl, body)
 
 
 # 有「文末相關新聞 rail」實證嘅來源：先准許按標題群／圖卡群形狀剪尾。
@@ -1724,7 +1757,9 @@ def _trim_tail_nonarticle(body, own_title, all_titles, slug=""):
         if "<img" in block and not text:
             alt = _alt_of_block(block)
             alt_key = norm_title_key(alt)
-            if alt_key and alt_key in title_keys:
+            # 圖 alt 等於自己文章標題：只係重複標題 caption（及後由
+            # _dedupe_alt_and_captions 剔 alt），唔係相關新聞卡，唔好剪走張圖
+            if alt_key and alt_key in title_keys and alt_key != own_key:
                 matched_title = True
                 matched_start = m.start()
                 img_headlines += 1
@@ -1961,14 +1996,16 @@ _MEANINGLESS_ALT = frozenset({
 })
 
 
-def _dedupe_alt_and_captions(body, visible_texts=None, slug=""):
+def _dedupe_alt_and_captions(body, visible_texts=None, slug="", title=""):
     """同一篇文章入面唔重複 alt 文字（用戶 2026-12-16 要求）：相同 alt 只留第一次，
     其後嘅圖剔走 alt 屬性（圖本身保留）；完全由 <em> 圖說組成嘅段落重複出現都只留首次。
     另外，任何有可見圖說（<p><em> 或 純 <p> 段落，內容與 alt 逐字相同）嘅 img，
     其 alt 屬性都會剔走，避免 alt 文字印兩次。無意義 alt 佔位符（如「無標題」）會被直接剔走。
+    圖說／alt 等於文章標題（重複標題）一律由 XML／MD 兩邊剔走（連 alt 都移除）。
     實證：factchecklab 99 篇/mediaselangor 57 篇（每圖都攞標題做 alt）同文重複。
     visible_texts：可選，預先收集好的可見文本集合（用於 clean_article_html 在段落
     被修剪之前收集快照，避免段落被剔走後反而保留了重複的 img alt）。"""
+    title_key = norm_title_key(title) if title else ""
     seen_alts = set()
     # 先收集全部可見圖說文本（<p><em> 或 純 <p> 段落）：有圖說嘅 img 上就唔再保留 alt
     if visible_texts is None:
@@ -2000,6 +2037,9 @@ def _dedupe_alt_and_captions(body, visible_texts=None, slug=""):
         # 無意義 alt 佔位符（如「無標題」）：直接剔走 alt，不顯示（用戶要求）
         if key in _MEANINGLESS_ALT:
             return tag[:am.start()] + tag[am.end():]
+        if title_key and norm_title_key(html_mod.unescape(val)) == title_key:
+            _alt_state["drop_caption"] = True
+            return tag[:am.start()] + tag[am.end():]
         if classify(slug, "text", val.strip()) == "junk":
             return tag[:am.start()] + tag[am.end():]
         if key in seen_alts:
@@ -2024,7 +2064,10 @@ def _dedupe_alt_and_captions(body, visible_texts=None, slug=""):
             return block
 
         def _em_repl(em):
-            key = _alt_key(em.group(1))
+            raw_txt = html_mod.unescape(re.sub(r"<[^>]+>", "", em.group(1)))
+            if title_key and norm_title_key(raw_txt) == title_key:
+                return ""
+            key = _alt_key(raw_txt)
             if key and key in seen_caps:
                 return ""
             if key:
@@ -2036,7 +2079,10 @@ def _dedupe_alt_and_captions(body, visible_texts=None, slug=""):
     body = re.sub(r"<p\b[^>]*>.*?</p\s*>", _para_cap_repl, body, flags=re.S | re.I)
 
     def _cap_repl(mm):
-        key = _alt_key(mm.group(1))
+        raw_txt = html_mod.unescape(re.sub(r"<[^>]+>", "", mm.group(1)))
+        if title_key and norm_title_key(raw_txt) == title_key:
+            return ""
+        key = _alt_key(raw_txt)
         if key and key in seen_caps:
             return ""
         if key:
@@ -2160,12 +2206,267 @@ def _trim_abc_english_topics(body):
     return body
 
 
+def _iter_outer_p_spans(body):
+    """回傳最外層 <p>…</p> 區間（處理畸形嵌套 <p>，要配對深度）。"""
+    spans = []
+    stack = []
+    for m in re.finditer(r"<p\b[^>]*>|</p\s*>", body, re.I):
+        if m.group(0).startswith("</"):
+            if stack:
+                start = stack.pop()
+                if not stack:
+                    spans.append((start, m.end()))
+        else:
+            stack.append(m.start())
+    return spans
+
+
+def _unnest_img_paragraphs(body):
+    """修復舊版將 <div align="center"><img></div>（可多張）同圖說包入 <p><em>…</em></p> 嘅畸形嵌套。"""
+    if "<div" not in body or "<img" not in body:
+        return body
+    spans = _iter_outer_p_spans(body)
+    if not spans:
+        return body
+    out = []
+    last = 0
+    changed = False
+    for start, end in spans:
+        block = body[start:end]
+        if not re.match(r"<p\b", block, re.I):
+            continue
+        has_div_img = bool(re.search(
+            r"<div\b[^>]*>(?:(?!</div\s*>).)*?<img\b.*?</div\s*>", block, re.S | re.I))
+        has_nested_p = bool(re.search(r"<p\b.*?<p\b", block, re.S | re.I)) and "<img" in block
+        if not (has_div_img or has_nested_p):
+            continue
+        imgs = re.findall(r"<img\b[^>]*/?>", block, re.I)
+        if not imgs:
+            continue
+        caps = []
+        for em in re.finditer(r"<em\b[^>]*>((?:(?!<em\b).)*?)</em\s*>", block, re.S | re.I):
+            inner = em.group(1)
+            if re.search(r"<(?:div|img|p)\b", inner, re.I):
+                continue
+            txt = _text_of(inner)
+            if txt:
+                caps.append(txt)
+        # 尚有非圖／非圖說嘅文字（畸形包裝入面極少見）先保留做普通段落
+        rest = re.sub(r"<div\b[^>]*>.*?</div\s*>", " ", block, flags=re.S | re.I)
+        rest = re.sub(r"<em\b[^>]*>.*?</em\s*>", " ", rest, flags=re.S | re.I)
+        rest = re.sub(r"<img\b[^>]*/?>", " ", rest, flags=re.I)
+        rest = re.sub(r"</?p\b[^>]*>|<br\s*/?>", " ", rest, flags=re.I)
+        rest_txt = _text_of(rest)
+        repl = "".join('<div align="center">' + im + "</div>" for im in imgs)
+        seen = set()
+        for cap in caps:
+            key = " ".join(cap.split()).casefold()
+            if not key or key in seen:
+                continue
+            seen.add(key)
+            repl += '<p align="center"><em>' + html_mod.escape(cap, quote=False) + "</em></p>"
+        if rest_txt:
+            repl += "<p>" + html_mod.escape(rest_txt, quote=False) + "</p>"
+        out.append(body[last:start])
+        out.append(repl)
+        last = end
+        changed = True
+    if not changed:
+        return body
+    out.append(body[last:])
+    return "".join(out)
+
+
+_IMG_TAG_RE = re.compile(r"<img\b[^>]*/?>", re.I)
+_IMG_SRC_ATTR_RE = re.compile(r"\bsrc\s*=\s*(?:\"([^\"]*)\"|'([^']*)'|([^\s>]+))", re.I)
+_CANON_DIV_IMG_RE = re.compile(
+    r'<div\b[^>]*align="center"[^>]*>\s*(?:<a\b[^>]*>\s*)?'
+    r'(<img\b[^>]*/?>)\s*(?:</a\s*>)?\s*</div\s*>',
+    re.S | re.I,
+)
+_P_BLOCK_RE = re.compile(r"<p\b[^>]*>.*?</p\s*>", re.S | re.I)
+_DIV_BLOCK_RE = re.compile(r"<div\b[^>]*>.*?</div\s*>", re.S | re.I)
+_EM_SIMPLE_RE = re.compile(r"<em\b[^>]*>((?:(?!<em\b).)*?)</em\s*>", re.S | re.I)
+_EM_BLOCK_RE = re.compile(r"<em\b[^>]*>.*?</em\s*>", re.S | re.I)
+
+
+def _img_src_alt(tag):
+    sm = _IMG_SRC_ATTR_RE.search(tag)
+    src = ""
+    if sm:
+        src = next((g for g in sm.groups() if g is not None), "")
+    alt = ""
+    am = re.search(r"\salt\s*=\s*(\"[^\"]*\"|'[^']*'|[^\s>]+)", tag, re.I)
+    if am:
+        raw = am.group(1)
+        val = raw[1:-1] if raw[:1] in ("\"", "'") else raw
+        alt = " ".join(html_mod.unescape(val).split())
+    return src, alt
+
+
+def _canonical_img_tag(src):
+    return '<img src="' + (src or "").replace('"', "&quot;") + '">'
+
+
+def _canon_img_without_alt(tag):
+    src, _alt = _img_src_alt(tag)
+    if not src:
+        return tag
+    return _canonical_img_tag(src)
+
+
+def _canonical_div_to_p(body):
+    # 令 clean_article_html 多次執行（make_item → dedup_items）時，已正規化嘅圖 block
+    # 仲可以經主清理 loop 做 crossdup／junk／重複圖判斷；最尾 _normalize_image_blocks 再包返 div。
+    return _CANON_DIV_IMG_RE.sub(
+        lambda m: '<p align="center">' + m.group(1) + "</p>", body
+    )
+
+
+def _normalize_image_blocks(body, slug="", title=""):
+    """統一圖片輸出格式（用戶定版）：
+    所有圖都輸出 <div align="center"><img src="…"></div>，圖說輸出
+    <p align="center"><em>…</em></p>；img 唔再保留 alt 屬性，亦唔用 Markdown 圖片語法／
+    純文字 alt。混合段落會拆出圖，圖 → 圖說 → 其餘文字；文字保留 <p>。"""
+    if "<img" not in body:
+        return body
+    title_key = norm_title_key(title) if title else ""
+    seen_caps = set()
+    # 正文已有段落文字：圖 alt 同正文逐字相同就唔好再出重複圖說
+    existing_texts = set()
+    for _pm in re.finditer(r"<p\b[^>]*>(.*?)</p\s*>", body, re.S | re.I):
+        _pin = _pm.group(1)
+        if re.search(r"<img\b", _pin, re.I):
+            continue
+        _pt = _alt_key(_text_of(_pin))
+        if _pt:
+            existing_texts.add(_pt)
+
+    def _valid_http_src(src):
+        return bool(src) and (src.startswith("http://") or src.startswith("https://")
+                              or src.startswith("//"))
+
+    def _valid_cap(txt):
+        if not txt:
+            return False
+        key = " ".join(txt.split()).casefold()
+        if not key or key in _MEANINGLESS_ALT:
+            return False
+        if _alt_key(txt) in existing_texts:
+            return False
+        if title_key and norm_title_key(txt) == title_key:
+            return False
+        if classify(slug, "text", txt) == "junk":
+            return False
+        if key in seen_caps:
+            return False
+        seen_caps.add(key)
+        return True
+
+    def _emit_block(block, outer, inner):
+        imgs = _IMG_TAG_RE.findall(inner)
+        if not imgs:
+            return block
+        img_parts = []
+        for im in imgs:
+            src, alt = _img_src_alt(im)
+            if not _valid_http_src(src):
+                continue
+            img_parts.append((_canonical_img_tag(src), alt))
+        if not img_parts:
+            # 全部係無效圖（blob:/data:/空 src）：剔走圖，保留其餘文字；唔好出圖說
+            rest = _IMG_TAG_RE.sub("", inner)
+            rest = re.sub(r"<a\b[^>]*>\s*</a\s*>", "", rest, flags=re.I)
+            rest = rest.strip()
+            if not rest or not _text_of(rest):
+                return ""
+            return "<p>" + rest + "</p>"
+        caps = []
+        for em in _EM_SIMPLE_RE.finditer(inner):
+            ein = em.group(1)
+            if re.search(r"<(?:img|div|p)\b", ein, re.I):
+                continue
+            txt = " ".join(_text_of(ein).split())
+            if txt:
+                caps.append(txt)
+        rest = _IMG_TAG_RE.sub("", inner)
+        rest = _EM_BLOCK_RE.sub("", rest)
+        rest = re.sub(r"<a\b[^>]*>\s*</a\s*>", "", rest, flags=re.I)
+        rest = re.sub(r"<br\s*/?>", " ", rest, flags=re.I)
+        rest = rest.strip()
+        out = []
+        emitted_here = set()
+        for itag, alt in img_parts:
+            out.append('<div align="center">' + itag + "</div>")
+            if _valid_cap(alt):
+                emitted_here.add(" ".join(alt.split()).casefold())
+                out.append('<p align="center"><em>' + html_mod.escape(alt, quote=False) + "</em></p>")
+        for cap in caps:
+            key = " ".join(cap.split()).casefold()
+            if key in emitted_here:
+                continue
+            if _valid_cap(cap):
+                emitted_here.add(key)
+                out.append('<p align="center"><em>' + html_mod.escape(cap, quote=False) + "</em></p>")
+        if rest and _text_of(rest):
+            out.append("<p>" + rest + "</p>")
+        return "".join(out)
+
+    def _p_repl(m):
+        block = m.group(0)
+        if "<img" not in block:
+            return block
+        inner = re.sub(r"^<p\b[^>]*>|</p\s*>$", "", block, flags=re.S | re.I)
+        return _emit_block(block, "p", inner)
+
+    def _div_repl(m):
+        block = m.group(0)
+        if "<img" not in block:
+            return block
+        inner = re.sub(r"^<div\b[^>]*>|</div\s*>$", "", block, flags=re.S | re.I)
+        # 只處理唔含巢狀 div 嘅圖 block，避免食咗外層包裝
+        if re.search(r"<div\b", inner, re.I):
+            return block
+        return _emit_block(block, "div", inner)
+
+    body = _DIV_BLOCK_RE.sub(_div_repl, body)
+    body = _P_BLOCK_RE.sub(_p_repl, body)
+    # 仍包住圖嘅 <a>（單圖連結）拆走，令輸出純粹 div＋img
+    body = re.sub(r"<a\b[^>]*>\s*(<img\b[^>]*/?>)\s*</a\s*>", r"\1", body, flags=re.I)
+
+    out_parts = []
+    last = 0
+    for m in _IMG_TAG_RE.finditer(body):
+        pre = body[:m.start()]
+        if re.search(r'<div\b[^>]*align="center"[^>]*>\s*$', pre[-200:], re.S | re.I):
+            continue
+        src, alt = _img_src_alt(m.group(0))
+        if _valid_http_src(src):
+            repl = '<div align="center">' + _canonical_img_tag(src) + "</div>"
+            if _valid_cap(alt):
+                repl += '<p align="center"><em>' + html_mod.escape(alt, quote=False) + "</em></p>"
+        else:
+            repl = ""
+        out_parts.append(body[last:m.start()])
+        out_parts.append(repl)
+        last = m.end()
+    if out_parts:
+        out_parts.append(body[last:])
+        body = "".join(out_parts)
+    # 清走空段落／空 div 包裝
+    body = re.sub(r"<p\b[^>]*>\s*</p\s*>", "", body, flags=re.I)
+    body = re.sub(r"<div\b[^>]*>\s*</div\s*>", "", body, flags=re.I)
+    return body
+
+
 def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozenset(),
                        extra_visible_texts=None, title="", all_titles=frozenset(),
                        drop_tail_texts=frozenset()):
     """清理單篇文章 HTML：<p>／<img> 逐塊分類；雜訊／廣告一律剔除。"""
     if not html_text:
         return html_text
+    if slug == "nhkenglish" and title and "エラー｜NHK" in title:
+        return ""
     if slug == "unnews":
         # 影片頁經 Jina 轉換會將站頭導航＋標題＋播放器掣撈入同一 <p>（實證）：
         # 剝走「跳至主要內容/導航 … 訂閱」前綴同殘留 Play video 字樣
@@ -2188,6 +2489,11 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
         body, re.S)
     if wrapper:
         body = wrapper.group(1)
+    if slug == "vovworld":
+        # Jina Markdown 轉 HTML 殘留反斜線轉義：\[VOVWORLD\] → [VOVWORLD]
+        body = body.replace("\\[", "[").replace("\\]", "]")
+    body = _unnest_img_paragraphs(body)
+    body = _canonical_div_to_p(body)
     # 在 _sanitize_body 之前收集可見純文本／<em> 圖說快照，供 _dedupe_alt_and_captions
     # 使用。這樣即使 _sanitize_body 後續剔走了重複的純文本段落，img 上的重複 alt
     # 亦已根據快照被清走（inmediahk 等源實證）。
@@ -2259,6 +2565,34 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
         if _h2 and _h2.start() > 0:
             body = body[_h2.start():]
         body = _trim_related_tail(body, slug)
+    if slug == "belta":
+        # 白通社 Jina 全頁：站頭成條新聞列表（一堆短標題逐段）混入正文最前，
+        # 先剝走開頭連續嘅短標題段，再剔走同 feed 其他 entry 標題逐字相同嘅段
+        _title_keys = {norm_title_key(t) for t in (all_titles or ()) if t}
+        _cut = 0
+        for _m in _BLOCK_RE.finditer(body):
+            _block = _m.group(0)
+            if body[_cut:_m.start()].strip():
+                break
+            if re.search(r"<img\b", _block, re.I):
+                break
+            _tx = _text_of(_block).strip()
+            if _tx and ("。" not in _tx and "！" not in _tx and "？" not in _tx
+                        and (_is_tail_headline(_tx) or norm_title_key(_tx) in _title_keys)):
+                _cut = _m.end()
+                continue
+            break
+        if _cut:
+            body = body[_cut:]
+        if _title_keys:
+            def _drop_belta_title_blocks(m):
+                block = m.group(0)
+                if re.search(r"<img\b", block, re.I):
+                    return block
+                if norm_title_key(_text_of(block)) in _title_keys:
+                    return ""
+                return block
+            body = _BLOCK_RE.sub(_drop_belta_title_blocks, body)
     body = _SRC_ATTR_RE.sub(
         lambda m: m.group(1) + repair_malformed_url(m.group(2)) + m.group(3), body
     )
@@ -2297,7 +2631,7 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
                         return ""
                     # 混合段落（文字＋圖）都要剔 junk 圖：vovworld 站頭 logo／分享 icon
                     # 同「Listen on」文字綁埋一齊，舊邏輯只處理純圖段落會漏（2026-12-15 實證）
-                    if classify(slug, "img", sm.group(1)) == "junk":
+                    if classify(slug, "img", sm.group(1)) == "junk" or real_src(sm.group(1)) in drop_srcs:
                         return ""
                     seen_img_ids.add(ident)
                     return mm.group(0)
@@ -2401,7 +2735,9 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
     # 全文件 wrapper 有啲閱讀器會渲染怪（2026-12-15 全樹審計 4591 篇受影響）
     if extra_visible_texts:
         _visible_texts |= set(extra_visible_texts)
-    return _dedupe_alt_and_captions(body, _visible_texts, slug) + footer
+    body = _dedupe_alt_and_captions(body, _visible_texts, slug, title)
+    body = _normalize_image_blocks(body, slug, title)
+    return body + footer
 
 
 def _iter_item_srcs(items):
@@ -2736,6 +3072,139 @@ def md_url_encode(url):
     已有嘅 %XX 唔會雙重編碼（% 喺 safe 入面）。HTML（XML）唔使行呢個，quoted attr 本身安全。
     """
     return quote(url, safe=":/?#[]@!$&'*,;=%-._~")
+
+def render_markdown_body(body, title="", slug=""):
+    """將已清理 HTML body 轉成 Markdown feed 內文行（同 XML/Atom 內容一致）。
+
+    圖片一律輸出 HTML：`<div align="center"><img src="…"></div>`；有 alt／圖說就
+    緊接 `<p align="center"><em>…</em></p>`（同一行），唔用 Markdown 圖片語法、
+    唔保留 img alt 屬性、唔出純文字 alt。回傳行 list（block 之間隔空行）。
+    """
+    from bs4 import BeautifulSoup
+    if not body:
+        return []
+    soup = BeautifulSoup(body, "lxml")
+    title_key = norm_title_key(title)
+    body_para_texts = {" ".join(el.get_text(" ", strip=True).split()) for el in soup.find_all("p")}
+    seen_caps = set()
+    lines = []
+
+    def _text_line(text):
+        text = clean_text_line(text)
+        if not text:
+            return
+        if re.match(r"^\[?googlesitekit[-a-z0-9_]*\]?$", text, re.I):
+            return
+        if title_key and norm_title_key(text) == title_key:
+            return
+        if text.startswith("#"):
+            text = "\\" + text
+        if lines:
+            lines.append("")
+        lines.append(text)
+
+    def _html_line(html_text, join_prev_img=False):
+        html_text = plaintext_html(html_text)
+        if join_prev_img and lines and lines[-1].startswith('<div align="center"><img'):
+            lines[-1] += html_text
+            return
+        if lines:
+            lines.append("")
+        lines.append(html_text)
+
+    def _cap_valid(cap):
+        cap = " ".join(clean_text_line(cap).split())
+        if not cap:
+            return ""
+        key = cap.casefold()
+        if key in _MEANINGLESS_ALT:
+            return ""
+        if title_key and norm_title_key(cap) == title_key:
+            return ""
+        if classify(slug, "text", cap) == "junk":
+            return ""
+        if key in seen_caps:
+            return ""
+        return cap
+
+    def _emit_img(el):
+        img_src = (el.get("src") or el.get("data-src") or "").strip()
+        if img_src.startswith("//"):
+            img_src = "https:" + img_src
+        if not img_src.startswith("http"):
+            return
+        alt_raw = " ".join(re.sub(r"[\[\]]", "", (el.get("alt") or "").strip()).split())
+        cap = _cap_valid(alt_raw) if alt_raw else ""
+        if cap and cap in body_para_texts:
+            cap = ""
+        if cap:
+            seen_caps.add(cap.casefold())
+        img_html = '<div align="center"><img src="' + md_url_encode(img_src) + '"></div>'
+        if cap:
+            img_html += '<p align="center"><em>' + html_mod.escape(cap, quote=False) + "</em></p>"
+        _html_line(img_html)
+
+    def _emit_caption_html(cap):
+        cap = _cap_valid(cap)
+        if not cap:
+            return
+        seen_caps.add(cap.casefold())
+        _html_line('<p align="center"><em>' + html_mod.escape(cap, quote=False) + "</em></p>",
+                   join_prev_img=True)
+
+    def _is_caption_p(el):
+        if el.find("img") is not None:
+            return False
+        kids = [c for c in el.contents if (getattr(c, "name", None) or str(c).strip())]
+        if not kids:
+            return False
+        return all(getattr(c, "name", None) == "em" for c in kids)
+
+    _special = ("p", "h1", "h2", "h3", "h4", "h5", "h6", "pre")
+    for el in soup.find_all(["p", "img", "hr", "h1", "h2", "h3", "h4", "h5", "h6", "pre"]):
+        name = getattr(el, "name", "")
+        if name == "img":
+            if el.find_parent(list(_special)) is not None:
+                continue
+            _emit_img(el)
+            continue
+        if name == "hr":
+            if lines:
+                lines.append("")
+            lines.append("---")
+            continue
+        if name in ("h1", "h2", "h3", "h4", "h5", "h6", "pre"):
+            txt = clean_text_line(el.get_text(" ", strip=True))
+            if not txt or (title_key and norm_title_key(txt) == title_key):
+                continue
+            raw = re.sub(r"\s*\n\s*", " ", str(el)).strip()
+            _html_line(raw)
+            continue
+        # <p>
+        if _is_caption_p(el):
+            for em in el.find_all("em"):
+                _emit_caption_html(em.get_text(" ", strip=True))
+            continue
+        imgs = el.find_all("img")
+        if imgs:
+            for im in imgs:
+                _emit_img(im)
+            for em in el.find_all("em"):
+                cap = clean_text_line(em.get_text(" ", strip=True))
+                if cap and not classify(slug, "text", cap) == "junk":
+                    _emit_caption_html(cap)
+            rest = BeautifulSoup(str(el), "lxml")
+            for kill in rest.find_all(["img", "em"]):
+                kill.decompose()
+            _text_line(rest.get_text(" ", strip=True))
+        else:
+            _text_line(el.get_text(" ", strip=True))
+    if not lines:
+        bare = clean_text_line(soup.get_text(" "))
+        if bare and not re.match(r"^\[?googlesitekit[-a-z0-9_]*\]?$", bare, re.I):
+            lines.append(bare)
+    return lines
+
 
 # ---- 日期解析／小工具（原 template 內置，2026-12-11 抽出共用） ----
 
