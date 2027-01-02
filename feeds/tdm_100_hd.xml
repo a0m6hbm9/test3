@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.tdm.com.mo/zh-hant/news</id>
   <title>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</title>
-  <updated>2027-01-02T09:30:00+00:00</updated>
+  <updated>2027-01-02T09:49:00+00:00</updated>
   <author>
     <name>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</name>
   </author>
@@ -31,22 +31,24 @@
     <published>2027-01-02T08:04:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1279113</id>
-    <title>美以再襲伊朗 多地傳出爆炸聲</title>
-    <updated>2027-01-02T08:01:00+00:00</updated>
+    <id>https://www.tdm.com.mo/zh-hant/news/1279146</id>
+    <title>據報伊朗領袖地堡受襲  特朗普稱行動成功</title>
+    <updated>2027-01-02T09:49:00+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F660d5845b63331413195e605b401a08a.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Ff5f89ef190a7488d7e068a7e97173137.jpg&q=75"/>
 </p>
-<p>(澳門電台消息) 美伊戰火重燃，伊朗多地傳出爆炸聲，當局宣布暫時關閉領空。美國與以色列證實聯手襲擊伊朗目標，美國總統特朗普表示，已發動新一輪導彈和無人機打擊，規模是現代軍事史上罕見，警告伊朗若攻擊區內能源設施報復，伊方基建將被摧毀。
+<p>(澳門電台消息) 伊朗再遭美以兩國打擊，當地傳媒稱，東北部城市馬什哈德 2人死亡，約 20人受傷。《紐約時報》報道，伊朗最高領袖穆傑塔巴在馬什哈德的地堡受襲，革命衛隊總司令瓦希迪當時與他同在。
 </p>
-<p>以軍發聲明稱，以美兩國恢復對伊打擊，首輪目標是軍事資產，包括導彈發射陣地和防空系統，以及軍事指揮官。經局勢評估，以色列全國調整為“必要活動狀態”，當地今日 (2日) 凌晨 1時起停工停課；以色列空域亦禁止航班降落。
+<p>美國總統特朗普宣稱打擊行動十分成功，將召開新聞發佈會。伊朗革命衛隊則稱，美以襲擊未能實現目標，伊方已發動首輪反擊，將決定戰爭結束時間及方式。
 </p>
-<p>伊朗傳媒報道，第二大城馬什哈德 2座大廈受襲，首都德黑蘭啟動防空系統。武裝部隊已向目標開火，回應美以襲擊。(何嘉敏 鄭家賜)<br/>
+<p>以色列傳媒報道，伊朗密集發射 30多枚彈道導彈，17人逃難時跌傷。總理艾森科特發表視像講話，指出伊朗近月加速獲取核武和大規模殺傷性武器，構成威脅，他與美國總統特朗普達成共識，認為與伊朗的外交“已到盡頭”。
+</p>
+<p>美國國務院提醒公民切勿前往沙特阿拉伯、卡塔爾和阿聯酋。中國駐以色列使館亦提醒當地中國公民加強安全防範。 (何嘉敏 鄭家賜)
 </p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1279113"/>
-    <published>2027-01-02T08:01:00+00:00</published>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1279146"/>
+    <published>2027-01-02T09:49:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1277448</id>
@@ -203,6 +205,24 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1279119"/>
     <published>2027-01-02T08:13:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1279113</id>
+    <title>美以再襲伊朗 多地傳出爆炸聲</title>
+    <updated>2027-01-02T08:01:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F660d5845b63331413195e605b401a08a.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 美伊戰火重燃，伊朗多地傳出爆炸聲，當局宣布暫時關閉領空。美國與以色列證實聯手襲擊伊朗目標，美國總統特朗普表示，已發動新一輪導彈和無人機打擊，規模是現代軍事史上罕見，警告伊朗若攻擊區內能源設施報復，伊方基建將被摧毀。
+</p>
+<p>以軍發聲明稱，以美兩國恢復對伊打擊，首輪目標是軍事資產，包括導彈發射陣地和防空系統，以及軍事指揮官。經局勢評估，以色列全國調整為“必要活動狀態”，當地今日 (2日) 凌晨 1時起停工停課；以色列空域亦禁止航班降落。
+</p>
+<p>伊朗傳媒報道，第二大城馬什哈德 2座大廈受襲，首都德黑蘭啟動防空系統。武裝部隊已向目標開火，回應美以襲擊。(何嘉敏 鄭家賜)<br/>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1279113"/>
+    <published>2027-01-02T08:01:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1279110</id>
@@ -1987,25 +2007,5 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1278783"/>
     <published>2027-01-01T09:02:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1278780</id>
-    <title>天安門廣場舉行元旦升旗儀式</title>
-    <updated>2027-01-01T14:52:39.533205+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Ffe243383c3aee044fb42d290c772d57c.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fa8cacd34af07db48e68288974a047dd9.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Ff1a0365c03a6c36e6203f15bbff569ad.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 北京天安門廣場舉行 2027年元旦升旗儀式。
-</p>
-<p>儀式於早上約 7時半舉行，國旗護衛隊步操進入天安門廣場，五星紅旗在國歌伴奏聲中，徐徐升上旗桿頂端。大批民眾在場觀看升旗儀式，並揮舞手中旗幟，現場隨後放飛和平鴿，迎接新一年。 (鄭家賜  何嘉敏)
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1278780"/>
-    <published>2027-01-01T08:42:00+00:00</published>
   </entry>
 </feed>

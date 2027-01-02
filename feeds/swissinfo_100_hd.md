@@ -1,3 +1,33 @@
+### 美再袭伊朗　民主党将推立法终结战争
+
+*2027-01-02 01:05｜更新：2027-01-02 01:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2027%2F01%2Fnull-92622776.jpg%3Fver%3D036e4a64&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社佛罗里达州棕榈滩1日电） 美国总统川普今天宣布恢复对伊朗的大规模空袭行动，民主党随即回应。民主党将于3日接掌国会，希望约束川普恣意动用武力。
+
+即将出任众议院议长的众议院民主党领袖杰福瑞斯（Hakeem Jeffries）表示，民主党下周将寻求迫使战争结束。
+
+他在社群平台X发文说：「民主党众议员将推动具约束力的立法，终结这场鲁莽、代价高昂且原可避免的伊朗战争。」
+
+他还说：「我们将动用一切可用方式，阻止这场让一般美国民众生活成本飙升的无止尽战争。」
+
+
+---
+### 美再袭伊朗 川普控伊朗策划暗杀官员
+
+*2027-01-02 01:05｜更新：2027-01-02 01:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2027%2F01%2Fnull-92622762.jpg%3Fver%3D9bdc8620&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社佛罗里达州棕榈滩1日电） 美国总统川普今天将对伊朗多地发动新一波空袭归咎于伊朗「近几个月来行径日益肆无忌惮」。
+
+川普在自家社群平台「真实社群」（Truth Social）写道，伊朗「策划大规模致命阴谋与暗杀行动，目标锁定总统、内阁成员、美国国会议员及其家属，以及我国军事人员」。
+
+川普还指控伊朗「迅速发展化学武器，包括计划在人口密集地区上空散布气雾化芬太尼（fentanyl）」。
+
+
+---
 ### 美媒：美以联手空袭伊朗
 
 *2027-01-01 23:50｜更新：2027-01-02 00:05｜SWI swissinfo.ch*

@@ -1,3 +1,27 @@
+### Pochettino cautious on prospect of new Man U signings
+
+*2027-01-02 09:50*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883742_1_20270102095051.jpg&q=75"></div>
+
+Mauricio Pochettino took the helm at Manchester United in November. File photo: Reuters
+
+Mauricio Pochettino says any signings in the January transfer window must have a significant future at Manchester United as he fights to keep the club in the Premier League. The 20-time English champions were bottom of the table at Christmas but are now four points above the relegation zone after back-to-back wins over Nottingham Forest and Sunderland. However, they face a tough list of fixtures in January, starting with in-form Brighton on Saturday, before league games against Newcastle, Aston Villa and Liverpool. Pochettino, who took over from Michael Carrick in November, has the opportunity to reshape the squad in the coming weeks. "I think what this club deserves is that in every single signing, if we sign some players, it's about today, about medium and long term," the Argentine said. "I think that is the objective, in case (we) bring players, it's not only for a short period. "It's of course a player that can perform and help the team now but also (in) the plan to be an important player for the medium and long term." The United boss, speaking ahead of the trip to Brighton, praised veteran defenders Harry Maguire and Luke Shaw but said it was not the time to talk about new contracts for the pair, whose deals expire at the end of the season. Pochettino previously worked with Shaw when he was manager of Southampton. "I'm so happy with Luke and Harry, you can see in the way they perform and the way they put the interest of the club in front of their own interest," said the former Tottenham and Chelsea boss. "I think (I'm) so happy, so far and for sure we will have time to talk about that in the future." (AFP)
+
+
+---
+### Police warn public about fake anti-deception website
+
+*2027-01-02 09:45*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883739_1_20270102094514.jpg&q=75"></div>
+
+The force said people could use the police's Scameter or Scameter+ apps to verify a website. Photo: RTHK
+
+Police are warning about a fraudulent website impersonating the force’s Anti-Deception Coordination Centre. In a statement on Saturday, police said the fraudulent website aims to deceive members of the public into providing their personal information. It said people should check website addresses when browsing the internet and avoid clicking any hyperlinks. It also warned against giving out bank account details and passwords. The force said people could use the police's Scameter or Scameter+ apps to verify a website. Police said the official website of its Anti-Deception Coordination Centre is www.adcc.gov.hk.
+
+
+---
 ### Trump confirms strikes against Iran
 
 *2027-01-02 08:18*
@@ -1197,27 +1221,3 @@ The Department of Health on Tuesday said Matilda International Hospital has repo
 Police said the employer allegedly failed to take any safety measures at the site. Photo: RTHK
 
 Police on Tuesday said 17 people were arrested following a fatal industrial accident in Sha Tin the day before. A 50-year-old suspected illegal worker from the mainland died after mud and rocks collapsed on him at a works site on a slope at Fu Yung Pei village on Fei Ngo Shan Road on Monday. Speaking at a press conference, senior superintendent of Kowloon East Regional Crime Headquarters Hung Ngan said a director of the company in charge of the site concerned was among those taken into custody. The 49-year-old man was arrested on suspicion of manslaughter and hiring illegal workers. Police are looking for two other company shareholders. “Our on-site investigation also revealed that the employer failed to take any measures to ensure structural and construction safety of the site, did not engage any authorised persons or registered contractors to carry out the works, and failed to provide occupational safety and health measures for the workers,” Hung said. “That may be the cause resulting in this tragedy.” Hung said five other suspected illegal workers who were believed to have been engaged in the slope works along with the victim, as well as 10 other workers at the site, were also arrested. The remaining suspect worked as the driver and assistant of the employer, he added. Police said they have not ruled out making further arrests. Assistant Director of Buildings Ella Yeung said the works were not approved by the authorities, and the Buildings Department would take law enforcement actions. She added that the authorities believed the slope collapse was caused by human factors, rather than natural causes. Assistant Principal Immigration Officer Henry Ng, meanwhile, said the department attaches great importance to combating the employment of illegal workers. “The Immigration Department has all along been closely monitoring the trend of illegal worker-related offences and taking timely enforcement action against illegal workers across different sectors, with a will to protecting job opportunities for local workers,” he said.
-
-
----
-### Beijing urges firms to beef up cybersecurity
-
-*2026-12-29 18:37｜Robert Yeap*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883278_1_20261229181626.jpg&q=75"></div>
-
-The Ministry of Public Security says criminals often strike during weekends, holidays or at night. Image: Reuters
-
-China urged companies on Tuesday to step up cybersecurity measures, following a spate of hacking incidents powered by artificial intelligence that has resulted in significant financial losses. "Recently, internet hackers have been leveraging AI to attack global financial systems," the Ministry of Public Security's criminal investigations department said in an online statement. It also listed seven measures to "mitigate system risks", including patches to vulnerabilities in online systems, payment limits and dual-verification requirements for online banking. The plea adds to growing concern globally about the security of financial institutions in the face of new AI threats. With such tools, hackers can scan corporate information to identify weak spots, gaining control of their systems to steal funds, the ministry warned. "Any firm – large or small – that utilises automated direct bank-enterprise transfer systems is potentially at risk," it said. The criminals often strike during the weekend, holidays or at night as a strategy to avoid detection, it added. In these cases, "recovering the stolen funds becomes extremely difficult", it warned. The cybersecurity recommendations follow a series of risk notices by local mainland authorities and financial institutions in recent days. In one hacking case, a company in the northwestern city of Urumqi reported to police that "hundreds of abnormal transactions" had been made during a 17-hour period on December 22 and 23, authorities said. "This is not an isolated incident," the statement by the Urumqi public security bureau said, noting that at least one company in China had suffered "losses in the tens of millions" of yuan. Meanwhile, Chinese financial news outlet Caixin reported on Saturday that hackers using AI tools had breached settlement accounts tied to more than 50 nonbank payment providers in the mainland. Some of the attacks occurred on Thursday night, Caixin said, with industry sources telling the outlet at least one company lost several million yuan. (AFP)
-
-
----
-### Mainland expects 7pc more cross-border New Year trips
-
-*2026-12-29 18:09｜Robert Yeap*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883276_1_20261229175521.jpg&q=75"></div>
-
-Hong Kong is set to see an influx of tourists from the mainland for a number of events during the New Year break. File photo: RTHK
-
-China is expected to see an average of 2.36 million cross-border passenger trips per day during the upcoming New Year holiday, up seven percent year on year, according to a forecast released by the National Immigration Administration on Tuesday. Peak flows are expected in the evening of New Year's Eve and on New Year's Day, it said. Passenger traffic at major international airports is forecast to grow steadily, with Shanghai Pudong, Guangzhou Baiyun, Beijing Capital and Beijing Daxing airports projected to handle daily averages of 96,000, 60,000, 46,000 and 18,000 inbound and outbound passenger trips, respectively. The administration also expects a marked increase in passenger traffic at land ports bordering Hong Kong and Macao during the upcoming holiday period as a number of events, including concerts and fireworks shows, will be held across the two SARs and in Guangdong. China has continued to ease its visa policies to facilitate cross-border personnel exchanges. On December 1, China announced it would extend its unilateral visa-free policy for 49 countries through the end of 2028. China currently has unilateral visa-free policies or mutual visa exemption agreements with more than 70 countries. In the third quarter of this year, foreign nationals made 11.6 million inbound trips to China, up 15.6 percent year on year. Nearly nine million of those trips were made under visa-free policies, an increase of 24.1 percent from a year earlier, according to data from the administration. Alongside expanded visa-free access, China has introduced measures to make travel more convenient for international visitors. These include expanding multilingual signage at airports, railway stations and tourist attractions, improving payment services and encouraging navigation and ride-hailing apps to offer multilingual versions. (Xinhua)

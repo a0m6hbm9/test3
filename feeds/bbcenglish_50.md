@@ -102,6 +102,14 @@ Four people who set goals at the start of this year and achieved them reveal how
 
 
 ---
+### 'Elbows up': How Carney's Canada is pushing back against Trump
+
+*2027-01-02 01:47*
+
+Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet.
+
+
+---
 ### Another solar eclipse? Five celestial highlights to look forward to in 2027
 
 *2027-01-02 01:17*
@@ -123,6 +131,14 @@ Nigel Farage's nuptials and continuing concerns over the energy sector feature o
 *2027-01-01 15:21*
 
 As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.
+
+
+---
+### As war drags on, what are Russians' hopes and fears for 2027?
+
+*2027-01-01 14:39*
+
+The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.
 
 
 ---

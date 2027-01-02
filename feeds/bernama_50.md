@@ -264,56 +264,6 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 
 ---
-### 大马拟推动教育与医疗旅游·增强业界韧性应对全球变局
-
-*2027-01-01 13:04｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F14943a2c6d94d32f4e6a79d0e1b16b686b3733b7a324e&q=75"></div>
-
-（雪邦1日马新社讯）马来西亚有意加强发展特色旅游，包括教育旅游、医疗旅游及长期居留计划，以增强旅游业应对全球局势不明朗及地缘政治紧张的韧性。
-
-旅游、艺术及文化部副秘书长（旅游）蔡春华说，鉴于这些旅游项目较少依赖传统度假活动，即使局势不明朗，这项策略也有助于维持旅游市场的需求。
-
-他今日出席大马旅游促进局配合2027年元旦在全国同步举办的国际游客迎宾活动后对马新社说，当局将着重发展教育及医疗旅游、大马第二家园计划（MM2H），以及潜水和登山等以特定兴趣为主的活动。
-
-“即使面对不明朗的局势，人们仍需要医疗保健及教育服务。前来求学的人可能在这里居住3或4年，至于大马第二家园计划，希望参与者居住更长时间。
-
-“我们要化困境为机遇，将大马打造成安全且具吸引力的长期居留目的地。”
-
-蔡春华说，大马也将加强在东盟以外地区的宣传，包括欧洲、非洲、美洲及中亚，以推动旅游客源市场多元化。
-
-他指出，东盟仍是大马的主要客源市场，而中国、印度、日本、韩国及台湾，也是我国重要的国际游客来源地。
-
-谈到我国旅游业的表现，他说，大马在2026年1月至11月迎来3950万人次的国际游客，较2025年同期的3830万人次增长3.28%。
-
-蔡春华说，西亚冲突已影响国际游客的出行模式，尤其是长途旅客，因为该地区是他们前来大马的重要中转站。
-
-他指出，大马旅游促进局目前更着重在亚洲市场展开宣传，尤其是中国、印度及东盟国家。
-
-他说，尽管游客人次的增长令人鼓舞，但将重心转向短途客源市场，可能对旅游收入造成些许影响，因为一般上，长途旅客才会逗留较久，消费也较高。
-
-蔡春华提到，2026年的旅游收入数据尚待敲定，尽管国际游客人次增加，但预计该收入将略低于2025年。
-
-另一方面，他说，为确保全国各地的游客分布更均衡，大马旅游促进局正加紧宣传吉隆坡、槟城、马六甲及浮罗交怡以外的旅游目的地。
-
-他说，这方面的举措包括在全国12个选定地点举办国际游客迎宾活动，以介绍沙巴、砂拉越、东海岸及柔佛等地的各类旅游景点。
-
-今日在全国同步举行的迎宾活动，标志着2026至2027年大马旅游年宣传活动迈入第二年，主场活动在吉隆坡国际机场第一航站举行，蔡春华则是在隆机场第二航站出席活动。
-
-大马旅游促进局指出，配合这项元旦迎宾活动，隆机场第二航站迎来29趟载有4640名乘客的国际航班。
-
-蔡春华说，该局也鼓励善用包机特别奖掖，方便国际游客直飞选定的旅游目的地，无需仅依赖隆机场第一及第二航站入境我国。
-
-该局也推出2027年活动日历，汇集全国逾300项涵盖艺术、文化、文物及旅游的项目与活动，包括缤纷大马、Rain Rave水上音乐节、大马文化节及浮罗交怡国际海事及航空展（LIMA）。
-
-蔡春华对我国2027年旅游业前景感到乐观，并指出政府持续支持及拨款推动2026至2027年大马旅游年，让大马旅游促进局得以继续在国际上展开宣传。
-
-他补充，连续两年举办大马旅游年，让我国有机会进一步向国际社会展示丰富的文化遗产、独特的美食及多元化的旅游产品。
-
-標籤：大马拟推动教育与医疗旅游·增强业界韧性应对全球变局、news malaysia
-
-
----
 ### 陆交局取缔非法赛车逾两个月·全国查获172宗吉隆坡占46宗
 
 *2027-01-01 11:13｜BERNAMA*
@@ -554,32 +504,6 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 
 ---
-### 大马谴责美国袭击古巴事件·吁国际社会介入免局势升级
-
-*2026-12-29 10:18｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F07e614d0d310ed4a49f42bb736d62c216288c146ab0eb&q=75"></div>
-
-（吉隆坡29日马新社讯）马来西亚谴责周一发生的古巴遇袭事件，有关行动严重违反《联合国宪章》，并呼吁国际社会紧急介入，以防止该区域局势进一步动荡。
-
-外交部周二发文告指出，这项袭击严重违反主权及领土完整原则，也违背联合国宪章和国际法中关于禁止使用武力的规定。
-
-外交部说，在这个关键时刻，各方必须保持最大程度的克制，避免局势进一步升级，进而导致区域局势动荡。
-
-“马来西亚重申，必须充分尊重国际法，通过对话与外交途径解决争端。
-
-“马来西亚呼吁国际社会包括联合国采取紧急行动，缓和局势，并恢复区域和平与稳定。”
-
-联合国秘书长古特雷斯也谴责有关袭击，形容此举违反国际法，并呼吁各方避免局势进一步升级。
-
-古巴总统迪亚斯卡内尔称此次袭击规模有限，但完全没有正当理由。
-
-据报道，美国总统特朗普声称，美军摧毁了位于哈瓦那港的一处军事设施及海军造船厂，并指有关设施用于制造攻击型无人机。
-
-標籤：大马谴责美国袭击古巴事件·吁国际社会介入免局势升级、news malaysia
-
-
----
 ### 国行促加强防范网络威胁·勿让AI代理操控银行户头
 
 *2027-01-01 09:45｜BERNAMA*
@@ -693,40 +617,6 @@ AI发展加剧网络诈骗威胁 · 张念群：
 SOURCE: Slovenian Tourist Board
 
 標籤：盘点斯洛文尼亚 2026 年重大新闻、news malaysia
-
-
----
-### 小鹏集团旗下极睿智芯与斯年智驾、均联智行达成战略合作，加速小鹏图灵 AI 芯片商业化落地
-
-*2026-12-31 13:45｜BERNAMA*
-
-小鹏集团旗下芯片业务板块极睿智芯携手斯年智驾、均联智行，面向重载运输和工业应用场景，共同开发高性能域控制器及 L4 级物理 AI 解决方案。
-
-继与 Volkswagen Group 合作后，小鹏将图灵 AI 芯片的商业化应用从乘用车拓展至重载物流和工业领域，加速物理 AI 在各行业落地。
-
-全球领先的物理 AI 公司 宣布，旗下芯片业务板块极睿智芯已与斯年智驾、均联智行正式签署战略合作框架协议，共建面向重载工业应用的物理 AI 协同生态。 根据协议，三方将共同开发面向重载应用的高性能域控制器，并推出 L4 级物理 AI 解决方案，优先推动其在长途物流运输、封闭场地运输及其他受控工业作业场景中的商业化应用。 继与 Volkswagen Group 达成合作后，小鹏在自研图灵 AI 芯片的产业合作方面又迎来了一个重要里程碑。从乘用车领域的智能驾驶和 AI 座舱，到重载运输和具身智能工业作业，小鹏持续拓展其自研 AI 芯片的商业化应用场景。 作为小鹏旗下负责芯片商业化的业务板块，极睿智芯专注于 AI 大模型的端侧推理，致力于成为全球领先的 AI 推理芯片及解决方案供应商。依托小鹏在芯片研发、软硬件集成及规模化量产方面的技术积累，极睿智芯致力于为全球产业伙伴提供高性能、高能效的端侧 AI 算力及解决方案。 随着 AI 走向物理世界，车辆、机器人等智能设备对实时感知、自主决策和精准控制的需求日益增长。这推动大模型推理从云端向端侧转移，而在严格的成本和散热限制下实现高效、可靠的运行，是物理 AI 实现规模化应用的关键。 小鹏图灵 AI 芯片从设计之初便面向端侧 AI 推理需求，是全球首款可同时覆盖 AI 汽车、机器人、飞行汽车三大场景的车规级多用途基座芯片，支持最高 300 亿参数 AI 模型的端侧推理。 自 2025 年第三季度开始量产并搭载于车辆以来，图灵 AI 芯片已应用于智能汽车、人形机器人等多个产品类别，为其在小鹏以外的市场进一步实现商业化奠定了基础。 极睿智芯、斯年智驾与均联智行的战略合作，将进一步推动小鹏图灵 AI 芯片在 L4 级重载运输和具身智能工业作业领域的应用。 重载运输和工业作业环境严苛，且需要全天候运行，因此是对自动化和无人化解决方案需求最迫切的领域之一。此类解决方案的价值可通过吨公里成本、装备利用率和能耗等运营指标衡量。 三方将根据技术成熟度和商业化潜力确定应用场景优先顺序，分阶段推进合作。 三方将在技术与商业化价值链各环节发挥各自优势，实现能力互补。
-
-中国广州, Dec 31 (Bernama) --
-
-小鹏集团 (NYSE: XPEV; HKEX: 9868)
-
-极睿智芯正式亮相，加速拓展端侧 AI 推理领域
-
-从乘用车到重载装备：小鹏拓展物理 AI 应用边界
-
-重载运输应用：L4 级物理 AI 商业化的优先方向
-
-整合计算平台、工程技术专长与实际应用场景
-
-极睿智芯将提供芯片及计算平台支持，包括软硬件适配、开发环境配置和 AI 模型优化。
-
-均联智行将牵头推进产品工程化，涵盖域控制器设计、系统集成、可靠性验证、制造和产品交付。
-
-斯年智驾将推动场景开发和应用集成，牵头开展算法开发、软件部署、测试和客户验证。
-
-本次合作覆盖重载应用的完整作业链条，涵盖自动驾驶运输、高阶高速公路驾驶和具身智能工业作业。 三方将共同开发面向干线物流和受控环境的 L4 级自动驾驶解决方案，重点开展多传感器融合、车辆行为预测、运动控制和车队协同。 合作还将拓展至车载设备领域，支持精准对接、自动挂接、锁止、夹持和卸载等具身智能应用。 单颗图灵 AI 芯片有效算力最高可达 750 TOPS，具备车规级可靠性与经过验证的量产能力。其下一代智能计算平台和高性能域控制器将为本次合作提供技术基础。 合作将覆盖系统开发全流程，包括计算架构、算力配置、接口定义、功耗与热管理、可靠性与成本优化。三方将共同定义需求、开发系统架构并开展集成验证。 表示：“随着 AI 与物理世界日益融合，智能终端越来越需要实时处理信息、作出决策并执行任务。小鹏图灵 AI 芯片从设计之初就面向广泛应用场景，长期愿景是推动完全自动驾驶规模化落地。我们希望与更多产业伙伴共享小鹏在端侧 AI 算力和规模化量产方面积累的经验与专业能力，加速物理 AI 在各类工业应用中的普及。” 表示：“重载工业应用是物理 AI 最具商业价值的领域之一。无论是重载运输还是物理交互，我们都尤为重视解决方案在不同作业环境中的适配性和兼容性。 高性能域控制器的联合开发，将进一步推动智能重载装备核心计算平台的国产化。通过深度融合 AI 模型、算力和工程能力，我们希望构建一套技术框架，使其既能支持不同类型的智能设备，又能兼容客户现有的生产系统，并真正融入实际作业流程。” 表示：“先进架构最终需要转化为可量产产品。作为全球汽车制造商的一级供应商，均联智行拥有 20 余年经验，擅长将新架构转化为可靠的量产解决方案。 通过本次合作，我们将把域控制器设计、可靠性测试和制造方面的专业能力融入产品开发早期阶段，助力重载装备计算平台从原型开发走向规模化量产。” 随着自研技术生态日趋成熟，小鹏正向全球产业伙伴开放核心物理 AI 技术。 Volkswagen Group 是首个采用小鹏图灵 AI 芯片和 VLA 2.0 模型的外部合作伙伴，相关技术现已应用于双方联合开发的车型。此次与斯年智驾、均联智行的合作，进一步将图灵 AI 芯片应用拓展至重载运输和工业作业领域。 从乘用车到 L4 级重载应用，小鹏正将其端侧 AI 技术和规模化量产能力拓展至更多行业。未来，小鹏将依托在芯片、AI 模型和智能终端方面的积累，赋能伙伴开发差异化产品，加速物理 AI 规模化落地。 小鹏集团是全球领先的物理 AI 公司，致力于将人工智能带入物理世界，重新定义未来出行与智能生活。通过自主研发，小鹏构建了全栈物理 AI 架构，涵盖图灵 AI 芯片、世界基座模型以及高度集成的软硬件应用。基于统一的技术底座，小鹏集团打造了智能电动汽车、Robotaxi、人形机器人等丰富产品组合，推动物理 AI 的规模化落地。小鹏集团总部位于中国广州，在纽约证券交易所 (NYSE: XPEV) 和香港联合交易所 (HKEX: 9868) 双重主要上市。凭借覆盖研发、制造、销售和服务的全球业务能力，小鹏持续推动技术创新，构建开放的物理 AI 生态，让全球用户的生活更加智能、安全、美好。更多信息，请访问 电子邮箱： 本公告随附的照片可在以下网址获取：
-
-標籤：小鹏集团旗下极睿智芯与斯年智驾、均联智行达成战略合作、加速小鹏图灵 AI 芯片商业化落地、news malaysia
 
 
 ---
@@ -1204,7 +1094,17 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 ---
 ### 7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓
 
-*2026-12-16 18:53｜BERNAMA*
+*2026-12-16 18:53*
+
+|
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
+
+国际
+
+16/12/2026 06:53 PM
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2000c529cc57fbaa88d7762a474ca0746b226da51743a&q=75"></div>
 
@@ -1238,7 +1138,63 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 较早前，所有被告在抵达法庭范围及庭讯期间，均受到警方的严密控制。
 
-標籤：7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓、news malaysia
+KEYWORDS
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F444cd77347f82b81c67de0227b55b3676b363644d7995-medium&q=75"></div>
+
+<h4><a href="https://bernama.com/man/news.php?id=2653711">明年聚焦改善民生增收入 · 安华：致力完成体制改革</a></h4>
+
+10h ago
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ffcc136b919e0faa9caa9ffe476b3ef77696b04a521016-medium&q=75"></div>
+
+<h4><a href="https://bernama.com/man/news.php?id=2653630">未授权网银交易造成资金损失·财长：若系统漏洞用户可获赔</a></h4>
+
+13h ago
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdb753d872fc79b2f0c3aa50c8b4d75086b36080b640f3-medium&q=75"></div>
+
+<h4><a href="https://bernama.com/man/news.php?id=2653621">房地部拨款6600万加强道路照明</a></h4>
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+<h4>Maklum Balas Pelanggan 2023</h4>
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[\[click here\]](https://bernama.com/man/news.php?id=2648887#) helpdesk\[at\]bernama.com
+
+<h4>新闻</h4>
+
+<h4>Microsite</h4>
+
+<h4>其他</h4>
 
 
 ---

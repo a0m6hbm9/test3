@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2027-01-02T01:17:07+00:00</updated>
+  <updated>2027-01-02T01:47:25+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -141,6 +141,16 @@
     <published>2027-01-02T01:12:28+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo</id>
+    <title>'Elbows up': How Carney's Canada is pushing back against Trump</title>
+    <updated>2027-01-02T01:47:25+00:00</updated>
+    <content type="html"><![CDATA[<p>Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo"/>
+    <summary>Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet.</summary>
+    <published>2027-01-02T01:47:25+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/weather/articles/cj7520xvewpwo</id>
     <title>Another solar eclipse? Five celestial highlights to look forward to in 2027</title>
     <updated>2027-01-02T01:17:07+00:00</updated>
@@ -169,6 +179,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o"/>
     <summary>As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.</summary>
     <published>2027-01-01T15:21:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/cwj0092nq370o</id>
+    <title>As war drags on, what are Russians' hopes and fears for 2027?</title>
+    <updated>2027-01-01T14:39:55+00:00</updated>
+    <content type="html"><![CDATA[<p>The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/cwj0092nq370o"/>
+    <summary>The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.</summary>
+    <published>2027-01-01T14:39:55+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cvwy0dr4rrwko</id>

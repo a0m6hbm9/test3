@@ -138,6 +138,36 @@ Fanny 拉著活動所派的鄒幸彤舊卡片，上面寫了一個「囚」字�
 
 
 ---
+### 元旦｜2027 新年平安！
+
+*2027-01-01*
+
+5、4、3、2、1，Happy New Year ! 踏入 2027 年，維港以 15 分鐘煙花匯演迎新歲。紫荊花、蝴蝶、孔雀、水母形狀的煙花，在夜空發放。除夕夜，晚上 11 時 50 分，先有四顆「許願流星」煙花，在維港上空發放助興。晚上尖沙嘴開始封路，有市民下午已來到尖沙嘴海傍霸位，準備晚上倒數迎接 2027。約八時許，警察開始放行，曾有市民及旅客快步跑向心水倒數位置。現場所見，除了內地遊客，也有不少來自東南亞的旅客。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2027/01/20270101_newyear-25-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2027/01/20270101_newyear-01-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2027/01/20270101_newyear-15-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2027/01/20270101_newyear-20-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2027/01/20270101_newyear-10-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2027/01/WhatsApp-Image-2026-12-31-at-23.52.45-1024x684.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261231_newyear_feature-58-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261231_newyear_feature-26-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261231_newyear_feature-27-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261231_newyear_feature-59-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261231_newyear_feature-61-1024x683.jpeg"></div>
+
+
+---
 ### 宏福苑．問責｜認收黃碧嬌錄音「聽唔到」沒跟進　民政聯絡主任「署任」更高職級　民政：運作需要
 
 *2026-12-31 21:07｜集誌社記者*

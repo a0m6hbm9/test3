@@ -1,3 +1,13 @@
+### When was the last time someone filled up your car for you?
+
+*2027-01-02 02:01｜Will Corbett*
+
+Once part-and-parcel of fuelling up, a full driveway service station is now hard to find, unless you happen to live in this remote regional town.
+
+標籤：History、Human Interest
+
+
+---
 ### Police at scene of incident in Adelaide's north-east
 
 *2027-01-02 00:27*
@@ -235,13 +245,3 @@ Marco Rubio dreams of regime change in Cuba but it might derail his presidential
 A spate of violence targeting Palestinians in Israel has left some fearing for their safety.
 
 標籤：Protests and Demonstrations、Crime、World Politics
-
-
----
-### At a gritty Melbourne pub, Georgian folk music has found an unlikely home
-
-*2027-01-01 18:30｜Ethan Seiderman*
-
-The sounds of Europe emanate from a working class Australian pub every Tuesday, as locals use foreign rhythms and harmony to escape the chaos of daily life.
-
-標籤：Communities、Choral Music、Folk Music

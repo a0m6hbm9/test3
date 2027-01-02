@@ -1,3 +1,27 @@
+### Pochettino cautious on prospect of new Man U signings
+
+*2027-01-02 09:50*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883742_1_20270102095051.jpg&q=75"></div>
+
+Mauricio Pochettino took the helm at Manchester United in November. File photo: Reuters
+
+Mauricio Pochettino says any signings in the January transfer window must have a significant future at Manchester United as he fights to keep the club in the Premier League. The 20-time English champions were bottom of the table at Christmas but are now four points above the relegation zone after back-to-back wins over Nottingham Forest and Sunderland. However, they face a tough list of fixtures in January, starting with in-form Brighton on Saturday, before league games against Newcastle, Aston Villa and Liverpool. Pochettino, who took over from Michael Carrick in November, has the opportunity to reshape the squad in the coming weeks. "I think what this club deserves is that in every single signing, if we sign some players, it's about today, about medium and long term," the Argentine said. "I think that is the objective, in case (we) bring players, it's not only for a short period. "It's of course a player that can perform and help the team now but also (in) the plan to be an important player for the medium and long term." The United boss, speaking ahead of the trip to Brighton, praised veteran defenders Harry Maguire and Luke Shaw but said it was not the time to talk about new contracts for the pair, whose deals expire at the end of the season. Pochettino previously worked with Shaw when he was manager of Southampton. "I'm so happy with Luke and Harry, you can see in the way they perform and the way they put the interest of the club in front of their own interest," said the former Tottenham and Chelsea boss. "I think (I'm) so happy, so far and for sure we will have time to talk about that in the future." (AFP)
+
+
+---
+### Police warn public about fake anti-deception website
+
+*2027-01-02 09:45*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883739_1_20270102094514.jpg&q=75"></div>
+
+The force said people could use the police's Scameter or Scameter+ apps to verify a website. Photo: RTHK
+
+Police are warning about a fraudulent website impersonating the force’s Anti-Deception Coordination Centre. In a statement on Saturday, police said the fraudulent website aims to deceive members of the public into providing their personal information. It said people should check website addresses when browsing the internet and avoid clicking any hyperlinks. It also warned against giving out bank account details and passwords. The force said people could use the police's Scameter or Scameter+ apps to verify a website. Police said the official website of its Anti-Deception Coordination Centre is www.adcc.gov.hk.
+
+
+---
 ### Trump confirms strikes against Iran
 
 *2027-01-02 08:18*
@@ -579,27 +603,3 @@ The purchasing managers' index for China's manufacturing sector came in at 49.5 
 *2026-12-31 11:41*
 
 Travel industry and legislative representatives have expressed confidence in the new operator of the Kai Tak Cruise Terminal, saying it could meet ambitious performance targets set by the government. The comments came after the government awarded a 10-year lease to Hong Kong Cruise Terminal Management Company Limited – a joint venture between Wallem Group and Global Ports Holding – starting in June 2028. Speaking on an RTHK radio programme on Thursday, Tommy Tam, chairman of the Travel Industry Council of Hong Kong, pointed out that Wallem Group, a local maritime services provider, could help attract international cruise companies. "Wallem itself does business in more than 20 countries around the world. We believe it has good relationships with many international cruise companies in different places," he said. "We feel it can really help the cruise terminal attract more international cruise ships to Hong Kong." Tam described the four key annual performance indicators – 140 ship calls, 20 non-cruise-related events, 25,000 visitors brought in by such events, and a 90 percent commercial occupancy rate – as ambitious. Still, he did not expect them to be too difficult to meet. He pointed to improving transport links, the planned Kai Tak smart and green mass transit system in 2031, and more people taking occupancy in nearby commercial and residential buildings as factors that could help the terminal. Tam also stressed that the terminal needed to be active all year round, not just on cruise days, and that its interior should appeal to tourists and locals. "We can see that non-cruise activities can be held, for example, dog or pet events, and events of various sizes such as fashion shows or exhibitions for children and young people, and so on," he said. "These can attract people, creating a two-way flow: there will be both tourists and visitors and Hong Kong residents going there. The place will then become lively and can be revitalised." Meanwhile, DAB lawmaker Vincent Cheng, who represents the Kowloon West geographical constituency, said Global Ports Holding could bring its expertise in running terminals in Europe and the Americas – including food and beverage and retail operations – to Hong Kong. He argued that the joint venture combined international and local strengths and could better develop the terminal as a tourism hub, with potential synergies with the Kai Tak Sports Park and nearby promenades. Cheng acknowledged that the KPIs were aggressive, but said they were likely based on the operator’s past experience. Penalties would apply only from the third year if targets were missed. He added that the quality of cruise calls – including high-spending and long-haul visitors – mattered as much as their quantity.
-
-
----
-### Xi, Putin exchange New Year greetings
-
-*2026-12-31 11:11｜Edmond Fong*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883495_1_20261231110456.jpg&q=75"></div>
-
-President Xi Jinping says ties between Beijing and Moscow have made "new and important progress". File photo: Xinhua
-
-President Xi Jinping on Thursday exchanged New Year greetings with his Russian counterpart Vladimir Putin. In his message, Xi said he stands ready to maintain close exchanges with Putin in 2027 and steer China-Russia relations steadily forward along the right course, according to Xinhua News Agency. CCTV quoted Xi as telling Putin that ties between the two countries have made "new and important progress", with bilateral trade reaching a "new historical high" while energy cooperation "steadily advanced". Xi noted that 2026 marked the 30th anniversary of the China-Russia strategic partnership of coordination and the 25th anniversary of the signing of the China-Russia Treaty of Good-Neighborliness and Friendly Cooperation. Meanwhile, activities under the China-Russia Years of Education have been in full swing, people-to-people exchanges have become more convenient, and the social and public support for the everlasting friendship between the two countries has grown increasingly solid, the president said. Premier Li Qiang also told his Russian counterpart Mikhail Mishustin that "China-Russia relations have entered a new stage of more proactive and faster development," CCTV said. (Xinhua & agencies)
-
-
----
-### HK, mainland markets open down amid support pledges
-
-*2026-12-31 10:36*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883489_2_20261231104015.jpg&q=75"></div>
-
-The Shanghai Composite Index opened slightly lower on Thursday. File photo: RTHK
-
-China Reform Holdings Corp and China Chengtong Holdings Group, two leading state-owned investment firms, pledged to step up share purchases after Beijing this week urged state companies to help steady the domestic stock market. In Hong Kong, the benchmark Hang Seng Index started trading for the day down 150 points, or 0.66 percent, 22,573. The tech index fell 31 points, or 0.91 percent, to 3,493 while the China enterprises index was 57 points, or 0.74 percent, lower at 7,674. Up north, the Shanghai Composite Index opened down five points, or 0.15 percent, at 3,578. The Shenzhen Component Index was 22 points, or 0.22 percent, down at 10,301 while the ChiNext Index opened down seven points, or 0.32 percent, at 2,188. The opening losses came as China Reform Holdings said it was confident in the prospects of the nation's capital market and would resolutely serve as a strategic force for market stabilisation, Reuters reported. It added that since April 2025, its subsidiaries have boosted share holdings by 70 billion yuan, using its own capital and borrowings. The company said it would continue to actively increase share holdings and step up support toward listed, state tech companies. Chengtong, for its part, said it was optimistic about China's capital market and had so far used more than 60 billion yuan from the central bank's relending facility to increase stock holdings. It pledged to make greater use of the relending facility, increase its allocation to equities and step up support for listed technology companies. Both Tokyo and Seoul bourses are closed for the year-end market holiday. (Agencies)

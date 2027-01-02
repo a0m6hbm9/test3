@@ -1,3 +1,31 @@
+### 兩股熱帶低壓槽逼近 昆州沿岸料現狂風暴雨
+
+*2027-01-02 12:49*
+
+兩股熱帶低壓槽正在澳洲北岸成形，未來數日或有機會發展成熱帶氣旋及將為昆州帶來暴雨及潛在水浸風險。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fe5%2Ff2%2F4d0931694ff0a73008723e596ac6%2Frain-and-storms-are-anticipated-across-much-of-eastern-and-northern-australia-in-the-wake-of-a-tropical-cyclone-and-heatwaves.jpg&q=75"></div><p align="center"><em>Rain and storms are anticipated across much of eastern and northern Australia in the wake of a tropical cyclone and heatwaves.jpg</em></p>
+
+兩股熱帶低壓槽正在澳洲北岸成形，未來數日料將為當地帶來暴雨及潛在水浸風險。
+
+Published 2 January 2027 12:49 pm
+
+澳洲氣象局預測，其中一股天氣系統預計在周五及周六於北領地 Top End 對開海岸形成，隨後向東南移動，進入 Gulf of Carpentaria。
+
+高級氣象學家海恩斯（Angus Hines）指出，隨着該系統向東南推進，周日及周一期間有 40% 至 45% 機會發展成為熱帶氣旋。
+
+海恩斯向澳聯社（AAP）表示：「這意味著到了周一傍晚，或者周二上半天，低壓槽移入昆州北部的海灣地區時，可能已發展為熱帶氣旋。」
+
+海恩斯強調，不論該系統最終會否增強，由周日起仍很可能為該區帶來廣泛降雨及雷暴。
+
+他指出，Gulf of Carpentaria 沿岸的偏遠社區，包括科 Kowanyama 及 Normanton，預料將受影響，區內亦可能出現局部水浸。
+
+與此同時，另一個正在珊瑚海（Coral Sea）形成的熱帶低壓槽，在周日傍晚前發展成為熱帶氣旋的機會更高。
+
+但海恩斯表示，預計該系統將於下周初被推離昆州海岸，轉向斐濟方向移動。
+
+
+---
 ### 【數據外洩風波擴大】 Chemist Warehouse遭入侵 部份信用卡資料或失守
 
 *2027-01-02 11:21*
@@ -8,7 +36,7 @@
 
 Published 2 January 2027 11:21 am
 
-Updated 36 min ago, 12:05 pm
+Updated 1 hr ago, 12:05 pm
 
 連鎖藥房巨頭 Chemist Warehouse 遭受網絡攻擊，超過 4,000 名顧客個人資料外洩，公司因此關閉官方網站。事件是近期針對澳洲主要品牌及政府機構的一連串網絡攻擊中，最新一宗。
 
@@ -52,7 +80,7 @@ Chemist Warehouse 發言人表示，黑客首次存取公司的網上紀錄數�
 
 Published 1 January 2027 2:59 pm
 
-Updated 26 min ago, 12:20 pm
+Updated 54 min ago, 12:20 pm
 
 澳洲人仍然計劃前往峇里島及東京等旅遊勝地，但有旅遊公司指出，2027 年澳洲旅客對一些遠離傳統旅遊路線的目的地，興趣顯著增加。
 
@@ -142,7 +170,7 @@ Intrepid 預訂數據亦顯示，非傳統旅遊目的地日益受歡迎，但�
 
 Published 1 January 2027 12:08 pm
 
-Updated 22 min ago, 12:24 pm
+Updated 50 min ago, 12:24 pm
 
 澳洲民眾準備迎接 2027 年，不少人會嘗試為自己訂立新年目標。但真正的挑戰在於如何持之以恆。
 
@@ -200,7 +228,7 @@ Flinders University 心理學家兼作家弗伯博士 (Dr Gareth Furber) 表示�
 
 Published 1 January 2027 10:45 am
 
-Updated 1 hr ago, 11:29 am
+Updated 2 hrs ago, 11:29 am
 
 美國政界人士早前以國家安全及就業問題為由，警告中國汽車進入美國市場可能帶來的影響。美國總統特朗普 (Donald Trump) 於澳洲東部夏令時間周四簽署法案，禁止中國汽車在美國市場銷售，禁令至少延續至 2042 年。
 
@@ -482,7 +510,7 @@ Kevin Tong 父親來自香港吉澳，1950 年代抵達位於西澳雅烏魯原�
 
 Published 2 January 2027 12:10 pm
 
-Updated 9 min ago, 12:34 pm
+Updated 40 min ago, 12:34 pm
 
 By Fujia Yang , Rachael Knowles
 
@@ -662,7 +690,7 @@ Chemist Source: Pixabay
 
 Published 2 January 2027 9:23 am
 
-Updated 3 hrs ago, 9:33 am
+Updated 4 hrs ago, 9:33 am
 
 睡衣品牌Peter Alexander、文具及配饰品牌Smiggle，以及汽车轮胎和维修服务企业MyCar Tyre and Auto，近几天也相继报告发生了数据泄露事件。
 
@@ -731,32 +759,6 @@ Skip to article content
 為加強澳洲廣東話社群的凝聚力，專題節目訪問來自社會各層面的專家與人物，探討澳洲生活、移民政策、中西醫療、親子教育等議題，亦會播出電影藝術、烹飪及創業等環節。
 
 廣東話節目周一至周日，早上 9 至 11 時；周二至周五早上 10 時半至 11 時，邀請嘉賓與聽眾及網上朋友互動交流。
-
-
----
-### 夏日英語《生活日常篇》
-
-*2026-12-30 07:00｜Kate Onomichi*
-
-夏日英語《生活日常篇》是特別推出的夏日英語系列，透過輕鬆有趣的內容，讓你享受在假日用英語交流。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fb6%2F86%2F5c40e8204796b7f5db2e651ccdf0%2Fgettyimages-1331541560.jpg&q=75"></div><p align="center"><em>Chasing a good time</em></p>
-
-兩位女士沿着海灘散步，開懷大笑。 Credit: mihailomilovanovic/Getty Images
-
-Published 30 December 2026 7:00 am
-
-夏日英語《生活日常篇》會透過一系列輕鬆有趣、容易理解的英語教學短片，讓你感受夏日氣氛之餘，學習日常生活中實用的英語表達方式。
-
-今個系列會帶大家重溫如何描述日常活動，例如飲食、呼吸和走路等。
-
-第一集會介紹各種形容「吃東西」的動詞。無論你是在海灘上大口大口喝下冰凍啤酒 (gulping) ，還是在燒烤派對上大口咀嚼牛扒(munching)，都有很多機會可以應用這些表達方法。
-
-今集帶大家認識各種與「呼吸」有關的有趣英語表達！由氣喘 (panting) 到扯鼻鼾 (snoring)，一起學習如何用不同英語詞彙，形容各種呼吸方式。
-
-走路的方式，其實可以反映我們的心情和狀態。無論是在海灘上悠閒漫步，享受陽光 (strolling)，還是工作一整天後拖着疲憊的腳步回家 (trudging)，選用適當的英語詞彙，能更準確地表達走路時的感受。今集一起認識這些有趣的英語說法！
-
-想學更多實用英語？記得也收看我們的《節日英語：生活點滴》系列！
 
 
 ---

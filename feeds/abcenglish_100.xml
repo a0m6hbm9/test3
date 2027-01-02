@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2027-01-02T00:27:18+00:00</updated>
+  <updated>2027-01-02T02:01:38+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,21 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-02/denmark-wa-service-station-driveway-service/107547366</id>
+    <title>When was the last time someone filled up your car for you?</title>
+    <updated>2027-01-02T02:01:38+00:00</updated>
+    <author>
+      <name>Will Corbett</name>
+    </author>
+    <content type="html"><![CDATA[<p>Once part-and-parcel of fuelling up, a full driveway service station is now hard to find, unless you happen to live in this remote regional town.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-02/denmark-wa-service-station-driveway-service/107547366"/>
+    <summary>Once part-and-parcel of fuelling up, a full driveway service station is now hard to find, unless you happen to live in this remote regional town.</summary>
+    <category term="History"/>
+    <category term="Human Interest"/>
+    <published>2027-01-02T02:01:38+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-02/emergency-services-called-to-hope-valley-incident/107551154</id>
     <title>Police at scene of incident in Adelaide's north-east</title>
@@ -363,21 +378,5 @@
     <category term="Crime"/>
     <category term="World Politics"/>
     <published>2027-01-01T18:48:09+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-02/georgian-folk-musics-unlikely-home-at-footscray-hotel/107497052</id>
-    <title>At a gritty Melbourne pub, Georgian folk music has found an unlikely home</title>
-    <updated>2027-01-01T18:30:00+00:00</updated>
-    <author>
-      <name>Ethan Seiderman</name>
-    </author>
-    <content type="html"><![CDATA[<p>The sounds of Europe emanate from a working class Australian pub every Tuesday, as locals use foreign rhythms and harmony to escape the chaos of daily life.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-02/georgian-folk-musics-unlikely-home-at-footscray-hotel/107497052"/>
-    <summary>The sounds of Europe emanate from a working class Australian pub every Tuesday, as locals use foreign rhythms and harmony to escape the chaos of daily life.</summary>
-    <category term="Communities"/>
-    <category term="Choral Music"/>
-    <category term="Folk Music"/>
-    <published>2027-01-01T18:30:00+00:00</published>
   </entry>
 </feed>
