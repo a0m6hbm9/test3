@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2027-01-01T23:52:00+00:00</updated>
+  <updated>2027-01-02T05:35:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/india-news-us-israel-strikes-on-iran-raise-concerns-for-india/live-80334337?maca=en-rss-en-all-1573-rdf</id>
+    <title>India news: US-Israel strikes on Iran raise concerns for India</title>
+    <updated>2027-01-02T05:35:00+00:00</updated>
+    <content type="html"><![CDATA[<p>A conflict in the Middle East could raise energy costs, threaten millions of migrant workers and hit key export industries in one of the world's largest economies. DW has more.
+</p>]]></content>
+    <link href="https://www.dw.com/en/india-news-us-israel-strikes-on-iran-raise-concerns-for-india/live-80334337?maca=en-rss-en-all-1573-rdf"/>
+    <summary>A conflict in the Middle East could raise energy costs, threaten millions of migrant workers and hit key export industries in one of the world's largest economies. DW has more.</summary>
+    <category term="News"/>
+    <published>2027-01-02T05:35:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=en-rss-en-all-1573-rdf</id>
     <title>US, Israel launch new strikes on Iran</title>
@@ -218,17 +229,6 @@
     <summary>Pakistan's military said 45 militants and 23 soldiers were killed in two separate ‌clashes ⁠in Balochistan and another province on the border with Afghanistan.</summary>
     <category term="News"/>
     <published>2026-12-31T21:01:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/india-s-space-start-ups-struggle-to-lift-off-commercially/a-80325929?maca=en-rss-en-all-1573-rdf</id>
-    <title>India's space start-ups struggle to lift off commercially</title>
-    <updated>2026-12-31T18:22:00+00:00</updated>
-    <content type="html"><![CDATA[<p>A growing start-up sector and rising investment have yet to make India a major force in the global space market.
-</p>]]></content>
-    <link href="https://www.dw.com/en/india-s-space-start-ups-struggle-to-lift-off-commercially/a-80325929?maca=en-rss-en-all-1573-rdf"/>
-    <summary>A growing start-up sector and rising investment have yet to make India a major force in the global space market.</summary>
-    <category term="World"/>
-    <published>2026-12-31T18:22:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/the-world-celebrates-beethoven-s-bicentennial/a-80278947?maca=en-rss-en-all-1573-rdf</id>

@@ -1,8 +1,42 @@
+### 越南科技部发行2027 丁未年贺年专用邮票
+
+*2027-01-02 02:37｜vietnam.vnanet.vn*
+
+越南科学与技术部于2026年12月26日发行由画家阮光荣以当代民间风格设计的2027《丁未年》生肖特种邮票，包括2枚邮票和1枚小版张，面值分别为4000越盾、15000越盾和22000越盾。
+
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2027/01/02/01-bo-tem-tet-dinh-mui2-14-32-18.png?w=800&ssl=1&quality=75"></div>
+
+2027《丁未年》生肖特种邮票于2026年12月26日发行。图自越通社
+
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2027/01/02/07-bo-tem-tet-dinh-mui2-14-33-27.png?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2027/01/02/08-bo-tem-tet-dinh-mui2-14-33-35.png?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2027/01/02/06-bo-tem-tet-dinh-mui2-14-33-51.png?w=800&ssl=1&quality=75"></div>
+
+画家阮光荣在2027《丁未年》生肖特种邮票发行当日给集邮爱好者签名。图自越通社
+
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2027/01/02/04-bo-tem-tet-dinh-mui2-14-32-12.png?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2027/01/02/05-bo-tem-tet-dinh-mui2-14-32-14.png?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2027/01/02/03-bo-tem-tet-dinh-mui2-14-33-49.png?w=800&ssl=1&quality=75"></div>
+
+画家阮光荣(身穿奥黛,中间)与集邮爱好者在2027《丁未年》生肖特种邮票发行当天。 图自越通社
+
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2027/01/01/nghe-an-21-22-14-29.png?w=800&ssl=1&quality=1"></div><p align="center"><em>乂安省挖掘遗产价值 创新旅游体验</em></p>
+
+乂安省正加快推进旅游产品创新，通过推出题为“慈光”的文化、历史与精神遗产探索之旅和多项度假、康养与美食优惠套餐，提高旅游目的地在淡季的吸引力。
+
+標籤：越南科技部发行2027 丁未年贺年专用邮票
+
+
+---
 ### 越共中央总书记、国家主席苏林关于越南主办2027年APEC领导人会议的寄语
 
 *2027-01-01 07:00｜vietnam.vnanet.vn*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F31%2Ftong-bi-thu-chu-tich-nuoc-to-lam-131-19-29-57.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/31/tong-bi-thu-chu-tich-nuoc-to-lam-131-19-29-57.jpg?w=800&ssl=1&quality=75"></div>
 
 《越南画报》谨向读者介绍越共中央总书记、国家主席苏林关于越南主办2027 APEC领导人会议的寄语全文：
 
@@ -34,7 +68,7 @@
 
 值此2027年新年来临之际，越共中央总书记、国家主席苏林发表主题为 《2027年加速发展之年的越南内生动力》的署名文章。《越南画报》谨向读者介绍文章全文。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F31%2Fvna-potal-bai-viet-cua-tong-bi-thu-chu-tich-nuoc-to-lam-noi-luc-viet-nam-trong-nam-tang-toc-2027-925689431-19-3-5.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/31/vna-potal-bai-viet-cua-tong-bi-thu-chu-tich-nuoc-to-lam-noi-luc-viet-nam-trong-nam-tang-toc-2027-925689431-19-3-5.jpg?w=800&ssl=1&quality=75"></div>
 
 新年伊始，我首先想到的是2027年出生的孩子们。到2045年越南迎来独立百年之际，他们将年满18岁。届时，我们将把一个怎样的越南交到他们手中？
 
@@ -42,7 +76,7 @@
 
 2026年，尽管国际形势风云变幻、外部挑战接踵而至，越南经济依然顶住压力，保持增长势头。在贯彻落实越共十四大决议的开局之年，越南共产党推出了一系列重要举措，推动发展方式转变，优化国土空间布局。这些战略部署，加上革新开放40年来积累的发展基础和内生动力，让我们有信心在2027年这一加速奋进之年迈出更加坚实的步伐。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F31%2Fvna-potal-bai-viet-cua-tong-bi-thu-chu-tich-nuoc-to-lam-noi-luc-viet-nam-trong-nam-tang-toc-2027-925688131-19-5-37.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/31/vna-potal-bai-viet-cua-tong-bi-thu-chu-tich-nuoc-to-lam-noi-luc-viet-nam-trong-nam-tang-toc-2027-925688131-19-5-37.jpg?w=800&ssl=1&quality=75"></div>
 
 距离2030年只剩3年。从2027年开始，过去一年党作出的重大决策必须加快落地见效，让生产生活发生实实在在的变化。 土地、资金等方面的堵点早一天打通，人民群众和企业就能早一天获得更多投资机遇，创造更多就业岗位，让百姓生活更加富足。
 
@@ -56,13 +90,13 @@
 
 20世纪80年代，面对基层农业承包实践中涌现的新探索，越南共产党及时总结经验，稳步推进管理体制改革，让农户能够自主经营、自主支配劳动成果。正是因为倾听人民心声、尊重群众首创精神，党才从人民的实践中找到了破解国家重大难题的办法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F31%2Fvna-potal-bai-viet-cua-tong-bi-thu-chu-tich-nuoc-to-lam-noi-luc-viet-nam-trong-nam-tang-toc-2027-925686531-19-6-56.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/31/vna-potal-bai-viet-cua-tong-bi-thu-chu-tich-nuoc-to-lam-noi-luc-viet-nam-trong-nam-tang-toc-2027-925686531-19-6-56.jpg?w=800&ssl=1&quality=75"></div>
 
 提高人民群众综合素质，首先要保障每个人都能接受教育、享有医疗保障，确保不让任何人掉队。建设边境乡镇寄宿制学校，将为当地群众子女创造更多接受教育的机会。要让孩子们真正学有所成，既需要优秀教师，也需要教师扎根学校、深入村寨，用心教书育人。乡镇卫生站配备充足的医务人员和药品，将有助于群众预防疾病、及早发现病情并得到有效治疗。
 
 越南文化滋养着我们的爱国情怀，传承着崇文重教的传统、自尊自强的精神和深厚的同胞情谊。这些价值观激励人们勤奋学习、踏实劳动、勇于创新，珍惜荣誉、坚守尊严，以实际行动承担社会责任。面对艰难困苦，深厚的同胞情谊更能将整个民族紧紧凝聚在一起。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F31%2Fvna-potal-bai-viet-cua-tong-bi-thu-chu-tich-nuoc-to-lam-noi-luc-viet-nam-trong-nam-tang-toc-2027-925688531-19-7-35.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/31/vna-potal-bai-viet-cua-tong-bi-thu-chu-tich-nuoc-to-lam-noi-luc-viet-nam-trong-nam-tang-toc-2027-925688531-19-7-35.jpg?w=800&ssl=1&quality=75"></div>
 
 激发人民的力量，必须切实保障人民当家作主的权利。有些影响，只有亲身经历、直接承受的人才能看得最清楚。政府在研究制定方案时就要充分听取群众意见；对于暂时难以采纳的诉求，也要把原因和道理讲清楚。凡是应由人民决定的事项，都要交由人民商议、决定，并接受人民监督，确保落实到位。
 
@@ -72,7 +106,7 @@
 
 调整行政区划、实行两级地方政府体制，是党主动适应发展需要、勇于自我革新的重要举措，也为优化国家发展空间布局、释放各地发展潜力创造了新的条件。行政区划可以划定政府的管理范围，却不能成为限制发展思路的边界。随着北南交通主干线与东西向交通线路加快互联互通，各地生产中心将拥有更加便捷的交通通道，产品能够更快运往海港和口岸，进入更广阔的市场。各地方都要立足区域和国家发展大局，找准自身定位，在共同发展中把握机遇。只有加强规划、生产、投资和市场拓展等方面的协同联动，才能充分发挥各地优势，实现优势互补，共同破解跨行政区划的发展难题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F31%2Fvna-potal-bai-viet-cua-tong-bi-thu-chu-tich-nuoc-to-lam-noi-luc-viet-nam-trong-nam-tang-toc-2027-925686031-19-8-18.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/31/vna-potal-bai-viet-cua-tong-bi-thu-chu-tich-nuoc-to-lam-noi-luc-viet-nam-trong-nam-tang-toc-2027-925686031-19-8-18.jpg?w=800&ssl=1&quality=75"></div>
 
 管理范围越大，政府越要贴近群众。乡级政府必须具备履行职责所需的权限和条件，及时解决群众遇到的实际问题。如果一个乡面临的困难源于某项普遍性规定不合理，有关主管部门就必须及时修改相关规定，从制度层面破除障碍，让更多地方不再受此类问题困扰。
 
@@ -90,19 +124,19 @@
 
 保护财产权、保障公平竞争，是让人民群众和企业安心投资、谋求长远发展的重要前提。国有经济发挥主导作用，在保障国民经济平稳运行、发展关键基础设施、引导社会投资等方面发挥重要作用。民营经济则是国民经济最重要的动力之一。 一份长期订单，就能让合作社和个体工商户增强信心，敢于进行技术改造。参与国际合作，越南企业需要逐步掌握核心技术，提升治理水平，打造自主品牌，拓展市场，不断提高自身创造的价值。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F31%2Fvna-potal-bai-viet-cua-tong-bi-thu-chu-tich-nuoc-to-lam-noi-luc-viet-nam-trong-nam-tang-toc-2027-925686831-19-9-30.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/31/vna-potal-bai-viet-cua-tong-bi-thu-chu-tich-nuoc-to-lam-noi-luc-viet-nam-trong-nam-tang-toc-2027-925686831-19-9-30.jpg?w=800&ssl=1&quality=75"></div>
 
 独立自主必须建立在国家实力的基础之上，而国家实力离不开全民族大团结。要凝聚人心，就必须尊重出于爱国之心的不同意见，妥善协调各方利益，让每个人都能为国家和社会的共同事业贡献力量。
 
 一个真正自主的经济体，必须具备保障粮食安全和能源安全的能力，并能够在国际市场出现波动时维持生产、保障就业。我们掌握的核心技术越多，拥有的可靠合作伙伴越多，就越能把握发展主动权，减少对外依赖。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F31%2Fvna-potal-bai-viet-cua-tong-bi-thu-chu-tich-nuoc-to-lam-noi-luc-viet-nam-trong-nam-tang-toc-2027-925687031-19-10-9.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/31/vna-potal-bai-viet-cua-tong-bi-thu-chu-tich-nuoc-to-lam-noi-luc-viet-nam-trong-nam-tang-toc-2027-925687031-19-10-9.jpg?w=800&ssl=1&quality=75"></div>
 
 保卫祖国是全民的事业，人民武装力量是其中的骨干力量。建设全民国防和人民安全体系，必须与巩固“民心阵势”紧密结合。关心边境和海岛地区群众的生活，让他们安心生活、扎根家乡，同样是维护国家主权的重要举措。
 
 对外工作和国际融入有助于维护和平，未雨绸缪、防范国家安全风险。国家实力是提升国际地位的坚实基础，而不断提升的国际地位和声誉，又将为越南吸引投资、引进技术、拓展市场创造更多机遇。海外越南人也在积极发挥桥梁纽带作用，促进国际知识、技术和经验交流，为祖国发展贡献力量。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F31%2Fvna-potal-bai-viet-cua-tong-bi-thu-chu-tich-nuoc-to-lam-noi-luc-viet-nam-trong-nam-tang-toc-2027-925685431-19-10-49.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/31/vna-potal-bai-viet-cua-tong-bi-thu-chu-tich-nuoc-to-lam-noi-luc-viet-nam-trong-nam-tang-toc-2027-925685431-19-10-49.jpg?w=800&ssl=1&quality=75"></div>
 
 作为2027年亚太经合组织（APEC）会议东道主，越南提出将提高生产率作为区域合作重点之一，得到各成员经济体积极响应。越南立足自身发展实际，积极为区域合作议程的制定贡献力量。重要的是，要抓住这一机遇，推动企业掌握核心技术、提升竞争力，创造更多就业机会，增加劳动者收入，以外部资源促进自身发展，进一步增强国家自主能力。
 
@@ -110,13 +144,13 @@
 
 我们始终铭记并深切感谢烈士家属、伤残军人、病残军人以及为革命事业作出贡献的人们。战争虽然早已远去，但仍有许多家庭在期盼找到亲人的安息之地。为纪念7月27日荣军烈士节，我们更要全力推进为期500昼夜的烈士遗骸搜寻、归集和身份确认专项行动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F31%2Fvna-potal-bai-viet-cua-tong-bi-thu-chu-tich-nuoc-to-lam-noi-luc-viet-nam-trong-nam-tang-toc-2027-925689031-19-11-32.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/31/vna-potal-bai-viet-cua-tong-bi-thu-chu-tich-nuoc-to-lam-noi-luc-viet-nam-trong-nam-tang-toc-2027-925689031-19-11-32.jpg?w=800&ssl=1&quality=75"></div>
 
 铭记一代又一代人民群众和战士为国家发展作出的牺牲与贡献，我们更加深刻地认识到，自己肩负着造福子孙后代的责任。我们党正在研究制定国家第二个百年发展规划（2130—2145年）。今年出生的孩子们，将成为创造这一未来的一代。今天，他们还无法对那些可能影响自己一生的重大决策表达意见。因此，党和国家在作出重大决策时，必须充分考虑他们的未来。
 
 每一位干部、党员，特别是领导干部，都必须勇于担当，敢于推进有利于人民长远利益的事业，即使在自己的任期内还看不到全部成果。年长一代要充分信任年轻人，敢于交任务、压担子，尊重他们的创新想法，在他们遇到困难时给予支持。年轻人则要把智慧、勇气和热情投入日常工作，主动发起有益于社会的行动，在国家需要的创新实践和艰巨任务中勇挑重担、走在前列。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F31%2Fvna-potal-bai-viet-cua-tong-bi-thu-chu-tich-nuoc-to-lam-noi-luc-viet-nam-trong-nam-tang-toc-2027-925686231-19-12-11.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/31/vna-potal-bai-viet-cua-tong-bi-thu-chu-tich-nuoc-to-lam-noi-luc-viet-nam-trong-nam-tang-toc-2027-925686231-19-12-11.jpg?w=800&ssl=1&quality=75"></div>
 
 2045年，当2027年出生的孩子们年满18岁时，我希望每一个孩子，无论出生在哪里，都能接受良好的教育，有机会自主选择就业创业道路，凭借自己的劳动和智慧创造美好生活，为建设和保卫祖国贡献力量。我们有责任把一个和平、独立、富强、繁荣、文明、幸福，能够与世界大国比肩的越南交到他们手中。
 
@@ -134,29 +168,27 @@
 
 2026年12月31日晚，河内还剑湖步行街广场举行的“河内迎接2027倒计时”艺术活动（Ha Noi Countdown 2027）以精彩纷呈的音乐与灯光盛宴，吸引众多市民和游客参与。活动不仅带来一场视听盛宴，也搭建起社区交流与联结的平台，让市民和游客共同分享欢乐，寄托对新年的美好期待。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2027%2F01%2F01%2Fpotal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-9257271-51-0-21-25.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2027/01/01/potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-9257271-51-0-21-25.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2027%2F01%2F01%2Fpotal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-9257271-11-0-21-24.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2027/01/01/potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-9257271-11-0-21-24.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2027%2F01%2F01%2Fpotal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-9257271-81-0-21-21.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2027/01/01/potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-9257271-81-0-21-21.png?w=800&ssl=1&quality=75"></div>
 
 “河内迎接2027倒计时”活动舞台以LED屏幕、灯光及现代化演出特效为亮点。图自越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F31%2Fvna-potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-925727531-23-26-54.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/31/vna-potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-925727531-23-26-54.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2027%2F01%2F01%2Fpotal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-9257271-91-0-23-44.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2027/01/01/potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-9257271-91-0-23-44.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2027%2F01%2F01%2Fpotal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-9257271-41-0-23-39.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2027/01/01/potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-9257271-41-0-23-39.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2027%2F01%2F01%2Fpotal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-9257271-71-0-23-37.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2027/01/01/potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-9257271-71-0-23-37.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2027%2F01%2F01%2Fpotal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-9257271-61-0-23-35.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2027/01/01/potal-ha-noi-countdown-2027-sac-mau-am-nhac-trong-dem-cuoi-nam-9257271-61-0-23-35.png?w=800&ssl=1&quality=75"></div>
 
 众多河内市民和游客来到还剑湖步行街打卡留念,在迎接2027年新年之际记录美好瞬间。图自越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2027%2F01%2F01%2Fnghe-an-21-22-14-29.png&q=75"></div><p align="center"><em>乂安省挖掘遗产价值 创新旅游体验</em></p>
-
-乂安省正加快推进旅游产品创新，通过推出题为“慈光”的文化、历史与精神遗产探索之旅和多项度假、康养与美食优惠套餐，提高旅游目的地在淡季的吸引力。
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2027/01/02/01-bo-tem-tet-dinh-mui2-14-32-18.png?w=800&ssl=1&quality=1"></div>
 
 標籤：河内迎接2027倒计时：跨年之夜的音乐盛宴
 
@@ -170,7 +202,7 @@
 
 《越南画报》谨此向读者介绍越共中央总书记、国家主席苏林赠送的2027年新年贺卡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F31%2F1798730857910-89521193263388461-g8996597615024295625-7d4aca46350c6245d9c999c4ca74bf5d31-22-36-56.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/31/1798730857910-89521193263388461-g8996597615024295625-7d4aca46350c6245d9c999c4ca74bf5d31-22-36-56.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：越共中央总书记、国家主席苏林赠送的2027年新年贺卡
 
@@ -182,31 +214,31 @@
 
 40年来，越南实施革新事业（1986-2026年），实现了从粮食短缺国家向全球主要农产品出口国之一的转变。联合国粮食及农业组织（FAO）驻越南首席代表维诺德·阿胡贾博士表示，这一成就还体现在民众生计状况和营养水平的改善上。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F09%2F019-15-10-6.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/09/019-15-10-6.jpg?w=800&ssl=1&quality=75"></div>
 
 回顾越南农业的发展历程，维诺德·阿胡贾博士评价道：“一个粮食短缺国家转变为世界主要大米出口国之一，是越南革新事业取得的突出成就。赋予农民更大生产自主权的政策，加上对水利、科研、基础设施建设和市场拓展的持续投入，为农业的蓬勃发展奠定了坚实基础。尤其是越南农民的勤劳务实、不懈努力与创新精神，更是铸就这一成功的关键因素”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F09%2F079-15-12-53.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/09/079-15-12-53.jpg?w=800&ssl=1&quality=75"></div>
 
 在他看来，粮食安全不能仅以粮食总产量来衡量。农业增长为数百万农村家庭创造了稳定收入与就业机会，而其他经济领域的发展也帮助民众提高了获取食物的能力。然而，当前面临的挑战已不再只是生产足够的粮食，更重要的是确保每个家庭都有能力获得安全、多样且营养丰富的食物。
 
 面对气候变化日益加剧的影响，维诺德·阿胡贾博士认为，越南需要继续创新生产方式，朝着高价值、低排放的农业发展方向迈进。他高度评价“100万公顷优质低排放水稻发展项目”，指出这是越南提升稻米价值的重要契机，有助于通过高效水资源管理、减少用种量、科学施肥以及加强秸秆综合利用实现提质增效。同时，运用数字技术及时提供气象预警、病虫害监测及市场行情等信息，也将助力农民作出更加精准的生产决策。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F09%2F089-15-39-10.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/09/089-15-39-10.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F09%2F099-15-16-9.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/09/099-15-16-9.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F09%2F109-15-16-12.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/09/109-15-16-12.jpg?w=800&ssl=1&quality=75"></div>
 
 转型过程中如何切实保障小农户的利益，是他尤为关注的问题。对此，合作社及各类生产者组织发挥着重要的桥梁纽带作用，帮助农民实现产销对接、获取生产性服务并增强市场议价能力。此外，适当的信贷支持、可靠的技术咨询以及公平的合同，将为农民创造更多发展机会。只有让农民获得与其贡献相匹配的收益，转型过程才能真正实现可持续发展。
 
 在评价越南在国际市场上的作用时，FAO驻越南首席代表认为，越南的贡献不仅体现在出口规模上，更体现在 于 产品质量和可持续生产方式。越南在水稻种植、水产养殖及现代农业发展方面积累的宝贵经验，完全可以为国际农业合作提供有益借鉴。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F09%2F039-15-18-39.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/09/039-15-18-39.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F09%2F029-15-20-38.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/09/029-15-20-38.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F09%2F049-15-26-10.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/09/049-15-26-10.jpg?w=800&ssl=1&quality=75"></div>
 
 多年来，FAO一直与越南保持密切合作，在气候适应型农业、土地和水资源可持续管理、食品安全、营养改善以及农村生计改善等领域提供支持。
 
@@ -232,7 +264,7 @@
 
 苏林总书记、国家主席要求，要大力创新训练与培训工作，推动由单纯传授知识向培养战略思维、系统思维和实践组织能力深刻转变；着力培养具有坚定政治定力、独立创新思维以及复杂局势预判与处置能力的战役—战略级干部。要提高对党和国家中央管理高级干部的国防与安全知识培训质量，特别是加强对中央各部委、行业以及地方国防与安全任务的研判、评估和指导能力培养。 国防学院要注重提升战略参谋、国防与军事政策制定以及应对非传统国防安全问题的能力；要按照务实、现代、极具前瞻性的方向审查、补充和更新培训课程；注重以人为本的积极培训方法，鼓励学员交流研讨、思辨质询并提出解决方案，培养独立思维和学以致用的能力；要大力推进数字化转型和科学技术在训练培训中的应用；要营造民主的学术氛围，鼓励创新和科学思辨。 苏林总书记、国家主席强调，要大力推进越南国防科学、军事科学、军事艺术和军事文化的研究与发展工作，满足国家日益提高的任务要求。 在当前形势下，国防学院需继续研究制定斗争举措，挫败“和平演变”、暴乱颠覆、助推内部“自我演变”“自我转化”以及军队“非政治化”等一切阴谋。 苏林总书记、国家主席要求，继续扩大和提升各领域尤其是教育培训领域的国际合作成效，助力在新形势下胜利贯彻党和国家的外交路线与政策，确保既促进合作、增进互信，又维护国家民族利益，保持和平稳定的发展环境。 苏林总书记、国家主席相信，凭借坚定定力、决心意志和奋进精神，国防学院全体师生将继续团结一心、主动创新、迈向新高度，在地区和国际上享有高声誉，圆满完成党和国家交付的各项任务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5tF0rPNPY1PA_721uD3-xeEn95vlFEx9uZrms4UvDdiduwT6JwMA0_AwgKIa3PlMzRMzNsnXhoq72Qm20tMrzOMyHaJZ5Se5cuBM7xtUFGGty67hFj0T1vabHuNJwWrRKJRhYYvDOBaX6UznLXoKVbe8WqSxbtTrcF1TATCj81uW%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-du-le-ky-niem-50-nam-ngay-truyen-thong-hoc-vien-quoc-phong-9253914-2.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5tF0rPNPY1PA_721uD3-xeEn95vlFEx9uZrms4UvDdiduwT6JwMA0_AwgKIa3PlMzRMzNsnXhoq72Qm20tMrzOMyHaJZ5Se5cuBM7xtUFGGty67hFj0T1vabHuNJwWrRKJRhYYvDOBaX6UznLXoKVbe8WqSxbtTrcF1TATCj81uW/vnanet_potal-tong-bi-thu-chu-tich-nuoc-du-le-ky-niem-50-nam-ngay-truyen-thong-hoc-vien-quoc-phong-9253914-2.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 越共中央总书记、国家主席苏林向国防部国防学院赠送胡志明主席雕像。图自越通社
 
@@ -250,7 +282,7 @@
 
 12月30日下午，中央政策与战略部在河内举行2026年工作总结暨2027年工作部署会议。苏林总书记、国家主席出席会议并发表指导讲话。 苏林总书记、国家主席指出，2027年是加快落实越共十四大决议的关键一年。越南力争实现GDP增长10%以上，同时保持宏观经济稳定、控制通胀，确保经济运行在合理区间。制定发展政策时，必须着眼长远，谋划能够支撑整个任期经济持续高速增长的动力。 他要求中央政策与战略部主动研究、提出重大政策主张，同时密切跟踪中央关于继续革新和完善党的领导方式、执政方式的第29号决议的具体化和落实情况。 谈及战略研究和预测工作，苏林总书记、国家主席强调，预测必须客观、准确，为中央决策留出充足的研究和研判时间，确保及时作出决策。目标越高，对预测工作的要求也越高。不能以既定目标代替客观预测，否则既无法准确判断实现目标的难度，也难以提出有针对性的解决方案。 对于下一阶段的重点工作，他要求集中力量和智慧，认真准备提交越共十四届中央部门第五次全体会议的各项提案；深入研究人口变化、社会结构演变以及社会治理面临的新要求。经济发展必须与文化发展相协调，切实保障民生和人的安全，不断提高人民生活水平和生活质量。同时，要进一步提高政策审议质量，密切跟踪中央决策落实情况，创新研究方法，广泛汇聚国内外专家学者的智慧。 在历史总结和长远战略研究方面，苏林总书记、国家主席责成中央政策与战略部主任牵头负责1975年至1986年历史阶段总结工作，为总结党领导越南革命100周年和《纲领》实施40周年作准备。重点是厘清基层探索和创新实践对党的革新路线形成所发挥的重要作用。此外，该部门将与胡志明国家政治学院合作，研究2030年至2130年国家发展方向。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwp-qFgNbf_qqX80TcQSWNGAaC5SvW1DhZqg_T9dosmrUF%2Fvnanet_anh-23.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/O5BReVH7NCsaZPGDEgQwp-qFgNbf_qqX80TcQSWNGAaC5SvW1DhZqg_T9dosmrUF/vnanet_anh-23.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 苏林总书记、国家主席发表讲话 图自越通社
 
@@ -266,33 +298,33 @@
 
 胡志明市正将数字化转型、绿色转型与创新作为战略支柱，全力推动增长模式调整，提升城市竞争力并改善居民生活质量。这些方向正助力塑造一座现代、智慧、环境友好且可持续发展的都市。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F11%2Fle-minh-111-16-3-50.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/11/le-minh-111-16-3-50.jpg?w=800&ssl=1&quality=75"></div>
 
 作为越南最大的经济中心，胡志明市明确将数字化转型、绿色转型和创新确立为发展进程中的三大战略支柱。其中，数字化转型为技术应用和提升治理效能注入动能；绿色转型则为革新增长模式、高效利用资源和保护环境开辟新机遇。
 
 该市将2026-2030年数字化转型战略与绿色增长行动计划有机结合，推动上述方向落到实处。到2030年，胡志明市力争基本建成在GRDP中占较大比重的数字经济，同时削减温室气体排放，构建智慧、循环的城市生态系统。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F11%2Fle-minh-711-16-6-40.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/11/le-minh-711-16-6-40.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F11%2Fle-minh-811-16-6-44.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/11/le-minh-811-16-6-44.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F11%2Fle-minh-211-16-5-1.jpg&q=60"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/11/le-minh-211-16-5-1.jpg?w=800&ssl=1&quality=70"></div>
 
 胡志明市人民委员会副主席裴明盛表示，绿色转型已成为必然要求，同时也为革新增长模式、提高生产效率、降低成本和吸引投资带来契机。该市力争在未来几年实现两位数经济增长，将经济发展与环境保护及提升市民生活质量紧密结合。
 
 绿色交通是胡志明市优先推进的重点领域之一。该市正在实施2026-2030年推广公共交通与清洁能源交通工具计划，重点投资建设地铁系统，拓展电动公交网络，并发展融合数字技术的清洁能源充电站。此外，对134条公交线路实行免费乘车政策，也有助于引导市民逐步改变出行习惯。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F11%2Fle-minh-1811-16-9-7.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/11/le-minh-1811-16-9-7.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F11%2Fle-minh-1011-16-9-4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/11/le-minh-1011-16-9-4.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F11%2Fle-minh-2311-16-10-18.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/11/le-minh-2311-16-10-18.jpg?w=800&ssl=1&quality=75"></div>
 
 值得一提的是，该市提出到2030年实现公共交通工具清洁能源化率达100%的目标。各厅局、部门和地方正将这一目标细化为可量化的计划、项目和指标，同时为企业对接绿色技术、资金来源及投资机遇创造便利条件。
 
 在推进绿色转型的同时，数字技术在城市治理与便民服务中的应用日益广泛。胡志明市构建共享数据库，推进电子政务发展，使超过90%的公共服务实现全流程在线办理。医疗、教育领域的数字化应用以及实时更新的内涝与环境污染电子地图，进一步提升了市民获取信息与享受基本公共服务的便利度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F15%2Fa7-new15-14-13-46.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/15/a7-new15-14-13-46.jpg?w=800&ssl=1&quality=75"></div>
 
 通过胡志明市经济论坛及各类智慧城市会议，该市不断加强与国际专家的经验交流，拓展吸引绿色投资的渠道，积极引进来自欧洲、日本和新加坡的现代城市治理技术。
 
@@ -308,11 +340,11 @@
 
 实施革新开放40年来（1986-2026年），越南的国家面貌发生深刻变化，国际地位显著提升。从一个饱受战争创伤、遭遇封锁禁运、深陷经济社会危机的经济基础薄弱国家起步，越南逐步克服重重困难，保持经济稳步增长，不断改善人民生活，并持续拓展与国际社会的合作关系。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F29%2F40namdm29-21-47-5.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/29/40namdm29-21-47-5.jpg?w=800&ssl=1&quality=70"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F10%2Fvna-potal-anh-tu-lieu-ve-thu-tuong-vo-van-kiet-030618840-200776610-14-10-4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/10/vna-potal-anh-tu-lieu-ve-thu-tuong-vo-van-kiet-030618840-200776610-14-10-4.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F29%2F40namdm229-21-46-11.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/29/40namdm229-21-46-11.jpg?w=800&ssl=1&quality=75"></div>
 
 回望1986年前的历史背景，越南当时面临着极为严峻的经济社会困难。这一时期常被称为“革新前夜”，经济陷入长期停滞与失衡，人民生活十分艰难。在此背景下，越南共产党第六次全国代表大会（1986年）提出革新路线，开启了国家发展思维与发展方式的重大转折。
 
@@ -320,31 +352,31 @@
 
 面对重重挑战，越共六大秉持“直面现实、准确评估、讲清真相”的精神，提出了全面革新路线，首要任务便是革新经济思维。这一路线推动越南经济逐步从高度集中的官僚包干机制，转向发展在国家管理下按市场机制运行的多成分商品经济，同时扩大对外经济合作，深入推进国际融入进程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F10%2Fvn-35n-102-0510-15-18-53.jpg&q=70"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/10/vn-35n-102-0510-15-18-53.jpg?w=800&ssl=1&quality=70"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F10%2Fvietnam-154-1010-14-54-1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/10/vietnam-154-1010-14-54-1.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F10%2F157t2-40nam10-14-53-26.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/10/157t2-40nam10-14-53-26.jpg?w=800&ssl=1&quality=75"></div>
 
 革新开放进程中的重要转变之一，是逐步破除包干机制，充分发挥生产者的自主权。在农业领域，1981年第100号指示，特别是1988年越共中央政治局关于革新农业经济管理的第10号决议，在生产组织方式上实现了关键突破，赋予农户更大自主权。这些改革有力促进了粮食生产，使越南于1989年首次出口大米，出口量约为140万吨，标志着越南从长期缺粮国家转变为参与世界大米出口市场的国家。
 
 与农业革新同步，越南稳步推进价格、货币、财政改革，并不断完善吸引外资政策。1987年《越南外国投资法》为外商直接投资（FDI）流入奠定了重要法律基础，有助于推动生产、拓展市场并加强国际经济对接。管理机制的变革逐步发挥了民众、家庭和企业的自主性，为经济发展增添了新动力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F10%2F63-310-14-53-1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/10/63-310-14-53-1.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F10%2Fanh-phat10-14-48-37.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/10/anh-phat10-14-48-37.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F10%2Fm04-10556-resize10-14-45-22.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/10/m04-10556-resize10-14-45-22.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F10%2Fvietnam-9910-14-50-3.jpg&q=25"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/10/vietnam-9910-14-50-3.jpg?w=800&ssl=1&quality=50"></div>
 
 另一项重要转折是打破封锁禁运、拓展对外关系的进程。1994年，美国宣布解除对越贸易禁运；1995年，两国正式实现外交关系正常化。同年，越南加入东南亚国家联盟（ASEAN），开启了融入地区与国际社会的新阶段。此后，越南不断扩大与世界各国及国际组织的外交、经贸与多领域合作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F10%2Fthi-truong-chung-khoan10-14-42-2.jpg&q=55"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/10/thi-truong-chung-khoan10-14-42-2.jpg?w=800&ssl=1&quality=60"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F29%2F40namdm2b29-21-45-23.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/29/40namdm2b29-21-45-23.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F29%2F40namdm329-21-45-45.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/29/40namdm329-21-45-45.jpg?w=800&ssl=1&quality=75"></div>
 
 贯彻革新路线四十年来，越南在经济发展、减贫脱贫、提升生活质量以及扩大国际融入等诸多领域取得重要成就。这些成果受到众多国际组织和专家的认可，被视为引人注目的发展故事。
 
@@ -352,61 +384,25 @@
 
 拉姆拉·哈利迪女士认为，越南的发展成就源于全面、系统、以人为本的发展路径，以及对城乡基础设施、人力资源、医疗卫生和教育领域的持续投入。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F10%2F4010-14-35-40.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/10/4010-14-35-40.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F10%2F4110-14-36-3.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/10/4110-14-36-3.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F10%2F1-310-14-15-46.jpg&q=65"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/10/1-310-14-15-46.jpg?w=800&ssl=1&quality=70"></div>
 
 上述评价在越南经济的显著变化中得到充分体现。统计局数据显示，2025年越南GDP规模约为5140亿美元，跃居世界第32大经济体；人均GDP约为5026美元；经济增速达8.02%，位居地区和世界前列。 经济成就有效推动了社会民生改善，减贫领域成效尤为突出。
 
 2025年，越南多维贫困户比例继续降至约1.3%。与此同时，教育、医疗、科技和数字基础设施均呈现积极变化。这些发展成果也反映在越南于人类发展和创新等国际指标上的稳步提升。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F10%2F4710-14-13-40.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/10/4710-14-13-40.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F10%2F14-110-14-14-3.jpg&q=70"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/10/14-110-14-14-3.jpg?w=800&ssl=1&quality=70"></div>
 
 40年革新开放实践留下了诸多宝贵经验：坚定发展目标、持续革新思维、充分发挥人民的主体作用与创造精神、坚持独立自主与主动融入国际社会相结合。所取得的成就进一步增强了越南的经济实力、国际地位和声誉，为国家在新阶段持续发展奠定了坚实基础。
 
 革新开放40年的成就为越南迈入新发展阶段构筑了重要基石，重点聚焦提高经济生产率、发展质量与竞争力，大力推进科技进步、创新驱动、数字化转型与绿色转型。在此基础上，越南正朝着21世纪中叶建成高收入发达国家的目标迈进，在融入与发展的道路上稳步实现建设繁荣幸福国家的愿景。
 
 標籤：革新开放40年：回望历程 面向未来
-
-
----
-### 越南三大特色美食
-
-*2026-12-28 11:39｜vietnam.vnanet.vn*
-
-从北部的清雅、中部的浓郁，到南部的豪放，越南美食以丰富多样的风味和文化内涵构成了一幅绚丽多彩的画卷。质朴的食材经由各地民众巧手烹制，化作一道道特色佳肴，充分体现了人与自然的紧密联系以及各地独特的文化风貌。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F20%2F10-mien-bac-lau-rieu-cua20-16-29-13.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F20%2F12-mien-bac-lau-rieu-cua20-16-29-16.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F20%2F09-mien-bac-lau-rieu-cua20-16-31-48.jpg&q=75"></div>
-
-在北部，田蟹酸汤火锅是一道深受人们喜爱的传统乡土美食。汤底融合了田蟹的天然鲜甜与番茄的清爽酸味，搭配各种新鲜蔬菜同食。热气腾腾的火锅不仅以清鲜爽口的滋味令人垂涎，也让人联想到家人朋友聚餐的温馨氛围。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F20%2F08-mien-trung-banh-beo-mien-trung20-16-41-22.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F20%2F04-mien-trung-canh-trai-va20-16-32-43.jpg&q=75"></div>
-
-来到中部，与当地民众生活息息相关的大无花果用于多种别具一格的菜肴。大无花果汤微涩回甘；大无花果拌虾肉则以大无花果的爽脆、虾肉的鲜甜、猪肉的香味与花生的醇香巧妙融合，风味独特。此外，小巧精致、口感和谐的虾松米糕也是这片土地的代表性美食。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F20%2F06-mien-trung-va-tron-tom-thit20-16-38-33.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F20%2F01-mien-nam-ca-hu-kho-to20-16-38-31.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F20%2F07-mien-trung-banh-beo-mien-trung20-16-38-35.jpg&q=75"></div>
-
-在九龙江平原，砂锅红烧胡鲶是一道充满水乡风味的菜肴。肥美鲜嫩的鱼块放入陶锅中，加入鱼露、白糖和胡椒，以小火慢火炖煮，呈现出诱人的红褐色，咸甜交融。搭配热气腾腾的白米饭一同享用，食客能够真正感受到南部饮食文化中豪爽、质朴的独特韵味。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F20%2F02-mien-nam-ca-hu-kho-to20-16-39-46.jpg&q=45"></div>
-
-从朴素的田蟹酸汤火锅，独具匠心的大无花果菜肴到滋味浓郁的砂锅红烧鱼，每一片土地都以各自的方式透过美食讲述文化故事。这种丰富多彩的饮食文化，进一步彰显了越南美食的独特魅力，使其更加受到国际友人的青睐。
-
-標籤：越南三大特色美食
 
 
 ---
@@ -434,7 +430,7 @@
 
 步入2027年，河内市力争实现地区生产总值（GRDP）增长11.1%以上，集中力量高效落实特殊机制和特殊政策，发展战略基础设施，创新增长模式，着力破解城市发展瓶颈，提升市民生活质量。值此2027年新年之际，河内市人民委员会主席武大胜就2026年首都经济社会发展以及领导、指导和管理工作取得的突出成果，2027年核心目标任务及新阶段发展方向接受了越通社记者采访。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2027%2F01%2F01%2Fpotal-ha-noi-cong-truong-mo-rong-quoc-lo-1a-thi-cong-3-ca-dip-cuoi-nam-92500741-16-28-44.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2027/01/01/potal-ha-noi-cong-truong-mo-rong-quoc-lo-1a-thi-cong-3-ca-dip-cuoi-nam-92500741-16-28-44.png?w=800&ssl=1&quality=75"></div>
 
 武大胜表示，河内市需重点抓好以下三项重大任务。第一，推动体制机制落地见效。抓紧细化并高效实施《首都法》相关机制政策；大力推进权力下放；集中破解规划、土地、投资审批及拆迁征地等领域长期存在的堵点和障碍。让体制机制真正成为竞争优势，为市民、企业和投资者提供便利。 第二，创新资源筹集与使用方式。除国家财政预算外，河内市将积极动员社会资本、官方发展援助（ODA）、债券以及以公共交通为导向的开发模式（TOD）带来的资源。 第三，适度超前发展战略基础设施，拓展发展空间。优先发展城市轨道交通系统；完善并闭合各条环线公路；加快推进7座跨红河大桥及跨区域联通线路建设。 与此同时，河内市将集中实施红河景观大道轴线、国际体育都市区及多功能都市区项目，逐步落实多层、多级、多极、多中心城市发展模式，形成新的增长极，缓解中心城区压力。每一项战略基础设施工程都应为首都乃至整个区域开辟新的投资机遇、经济空间和增长动力。 武大胜认为，衡量发展的最终标准是市民的生活质量和满意度。2027年，河内市下定决心以具体目标和路线图在破解交通拥堵、城市内涝、环境污染、城市秩序和食品安全五大突出瓶颈方面取得明显转变。 在破解瓶颈的同时，河内市特别注重缩小中心城区与郊区在享受社会公共服务方面的差距；优先在薄弱地区建设学校、医疗机构以及文化体育设施；提升基层医疗质量，保障社会民生；力争完成1.8万套保障性住房并发展2048套租赁住房。 要让市民通过日常生活中的具体变化切实感受到发展成果：出行更加便利、环境更加宜居、公共服务更加优质、获取社会服务的机会更加公平。这既是市政府的目标，也是应尽的责任。 武大胜指出，河内市必须为红河三角洲地区乃至全国的共同发展作出更大贡献。在新阶段，河内市将在以下三个主要方面发挥带头作用。 一是率先创新体制机制和发展治理模式，充分发挥特殊机制政策效应，大胆推行新模式和有效做法，为全国提供实践经验。 二是在科技、创新和高素质人才培养方面发挥引领作用。河内应成为汇聚、孕育和实现创新创意的地区，将知识、技术与发展成果向其他地方辐射扩散。 三是加强区域联通，共享资源与发展机遇。推进基础设施联通，深化生产、贸易、物流、旅游、人才培养和环境保护等领域的协作，与各地方共同打造具有较强竞争力的价值链。河内不仅要成为资源汇聚地，更应成为创新、联通与传播发展价值的中心。 步入2027年，武大胜希望首都河内激发渴望、创新思维、果断行动，同心协力把首都建设成为快速、可持续、文明与幸福的城市。他相信，在全市整个政治体系、企业界和市民的齐心协力下，河内一定能将发展机遇转化为不负全国人民期待的辉煌成就。（完）
 
@@ -450,7 +446,7 @@
 
 杜雄越指出，2026年从年初到年末，我们目睹了单边主义、强权政治和使用武力的行为日益增多，违反《联合国宪章》和国际法的现象不断出现。这一趋势令人深感担忧，尤其是对中小国家而言，因为此类先例会侵蚀以主权平等、尊重各国独立、主权和领土完整为基础的国际关系价值观和准则。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2027%2F01%2F01%2Fpotal-doi-ngoai-da-phuong-viet-nam-tai-lhq-vung-vang-tu-tin-va-trach-nhiem-92571601-16-23-36.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2027/01/01/potal-doi-ngoai-da-phuong-viet-nam-tai-lhq-vung-vang-tu-tin-va-trach-nhiem-92571601-16-23-36.png?w=800&ssl=1&quality=75"></div>
 
 谈及越南2026年在联合国留下的突出烙印时，杜雄越表示，2026年是贯彻落实越南共产党第十四次全国代表大会决议的第一年。其中明确将对外工作和国际融合作为“重要且经常性任务”。在联合国，越南全面、协调地开展各项对外工作，为维护和平稳定的环境、最大限度地保障国家和民族利益、提升越南地位以及调动服务国家发展的资源作出贡献。 在此背景下，杜雄越强调过去一年越南取得的五项突出成果。 第一，越共中央总书记、国家主席苏林率领越南高级代表团出席第81届联合国大会高级别周。苏林总书记、国家主席在这一全球最大多边论坛上，传递了越南坚持独立自主、热爱和平、满怀信心迈入发展新时代的信息，同时提出了重要合作方向，旨在巩固互信、推动公平和以人为本的发展，确保科技进步服务于各国和全体人民的利益。其间，苏林总书记、国家主席还见证了越南与联合国有关机构签署2027—2031年合作文件的仪式，进一步加强联合国资源、知识和经验与越南国家发展优先事项之间的紧密联系。 第二，越南首次担任《不扩散核武器条约》（NPT）第十一次审议大会主席。该审议进程是国际和平与安全领域最重要、最复杂的多边进程之一。尽管大会未能就最终文件达成共识，但在核军备竞赛风险加剧的背景下，越南为维持对话、缩小分歧以及巩固各国对该条约的承诺所作出的努力，得到了国际社会的认可和高度评价。 其后，越南牵头起草并推动联合国大会通过了关于“《不扩散核武器条约》缔约国第十二次审议大会及其筹备委员会”的决议，正式启动该条约的下一轮审议周期。 第三，越南在国际法律领域的融入进程中继续取得重要进展。副教授、博士阮氏兰英成为首位当选国际海洋法法庭（ITLOS）法官的越南人，并在首轮投票中获得亚太地区最高票数。 继2025年在河内成功举办《联合国打击网络犯罪公约》开放签署仪式后，2026年4月17日，越南提交了《河内公约》批准书，为推动该公约早日生效作出了贡献。 第四，越南继续扩大参与联合国维和行动的规模并提升参与质量。除派遣军队和公安军官以个人身份在各特派团及联合国总部执行任务外，越南还向南苏丹部署了第八批二级野战医院、向阿卜耶伊地区部署了第五工兵队，共派出近250名干部和战士。特别是，越南首次举办的参谋军官培训班获得联合国标准认证，为越南进一步参与各国维和人员培训和能力建设工作创造了机遇。 令人欣慰的是，越南维和部队近日收到联合国主管和平行动事务的副秘书长让-皮埃尔·拉克鲁瓦（Jean-Pierre Lacroix）的表扬信。信中特别高度评价了越南驻阿卜耶伊地区第四工兵队的专业精神、业务能力和敬业精神。 第五，联合国大会通过了由越南倡议、103个国家共同提案的2027—2036年“文化促进可持续发展国际十年”决议。越南将文化作为发展资源和动力的党和国家重要主张付诸实践，与联合国教育、科学及文化组织（UNESCO）及有关国家共同建立了为期十年的全球合作框架，推动文化在全球发展议程中获得更加重要的地位。 在纽约开展的文化外交活动也给国际友人留下了美好印象。从“越南：通过电影和音乐展现祖国历程”活动，到在联合国总部举办的越南美食和咖啡文化推介活动，都进一步拉近了越南国家和人民与国际友人之间的距离。 回顾上述成果可以看出，越南多边外交正朝着更加坚定、更加自信的方向发展。越南日益受到信任，被委以主持和协调复杂进程的重任。这些进程要求协调各国之间的分歧，特别是大国之间的分歧。与此同时，越南也日益主动提出倡议，争取各国支持那些既符合越南利益和优势、又回应国际社会共同关切的议题。 在最近的一次会晤中，联合国秘书长安东尼奥·古特雷斯指出，越南正成为更加公平的多极世界秩序中的坚定支柱之一。这既是对越南的高度认可，也体现了联合国和国际友人对越南国际信誉、地位及贡献能力的期待。杜雄越认为，这种信任和期待是在长期发展过程中逐步积累起来的，源于越南革新事业和国家发展取得的成就、对外路线的一贯性，以及越南在处理共同事务时所秉持的真诚、虚心、客观、平衡和负责任的态度。这也是越南有信心在未来承担更大责任的重要基础。
 
@@ -468,7 +464,7 @@
 
 越南500强企业排行榜（VNR500）创立于2007年，恰逢越南成为WTO第150个成员国。越南评估报告股份公司（Vietnam Report）总经理武登荣表示，2007年私营企业仅占VNR500上榜企业总数的约20%，到2026年这一比例已升至64.6%。榜单中私营部门营业收入增长约25.4倍，对总营收的贡献占比从13%提升至39.2%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F31%2F531-16-39-6.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/31/531-16-39-6.jpg?w=800&ssl=1&quality=75"></div>
 
 不仅规模扩大，VNR500私营企业群体的销售利润率（ROS）也从2007年的4.4%升至2026年的11.1%。近5期平均来看，私营部门ROS达10.3%，高于外商直接投资（FDI）部门的9.0%，接近国有部门的11.3%。 然而，差距在国际贸易领域依然明显。2026年前11个月，越南国内经济部门出口额达1036.6亿美元，同比增长9.0%，但仅占出口总额的18.4%；而外资企业出口额达4610.2亿美元，同比增长37.3%。据工贸部和越南工商联合会（VCCI）数据显示，在全国超过100万家企业中，仅约5000家与FDI集团建立直接对接，约100家直接向大型集团供货。 为支持私营企业发展壮大并走向国际市场，越南政府依据第626/QĐ-TTg号决定批准了《2026—2030年拓展国际市场计划》，提出到2030年至少为100家企业提供赴海外投资专项支持（其中30%采用并购M&A方式）；至少推动100家企业融入全球价值链，其中包括至少20家支柱产业大型企业。
 
@@ -502,7 +498,7 @@
 
 值得注意的是，目前线上出口额仅占全国出口总额的约0.22%，与美国、中国、日本、韩国及东盟地区等重点市场的巨大潜力尚不相称。进入2027年，越南电子商务发展的重点将发生重大转变，从单纯扩大规模转向提升增长质量、增强自主发展能力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbarDqxTqswxd_QVFrPr9-HaR6-bvSDR7aegJzKVlwqa0OrN-N8CrMEUO6AlGEKzS4gQ%2Fvnanet-thuong-mai-dien-tu4.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbarDqxTqswxd_QVFrPr9-HaR6-bvSDR7aegJzKVlwqa0OrN-N8CrMEUO6AlGEKzS4gQ/vnanet-thuong-mai-dien-tu4.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 通过线上销售渠道，“一乡一品”生产商更容易接触客户，并将产品更广泛地送达消费者。图自越通社
 
@@ -528,7 +524,7 @@
 
 据军队电信工业集团消息，12月30日上午，该集团组织开展了由Viettel航空技术中心自主研发的VT-H1直升机的首次试飞。越共中央委员、中央军委常务委员、国防部副部长范怀南上将到场观摩并指导试飞工作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F31%2F431-16-39-5.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/31/431-16-39-5.jpg?w=800&ssl=1&quality=75"></div>
 
 VT-H1直升机成功完成首次试飞，标志着该项目实现重要转折，由研发、地面测试及专用试验系统测试阶段迈入实际飞行测试阶段。这也是Viettel在构建直升机研发、设计、制造能力并逐步掌握相关核心技术进程中取得的初步成果。
 
@@ -552,7 +548,7 @@ VT-H1直升机研发制造取得的初步成功，充分体现了Viettel干部�
 
 在多家商业银行，AI正逐步组建起一支“数字员工”队伍，参与从数据分析、流程自动化到运营支持等各个环节。尽管如此，越南国家银行代表发出警告称，随着AI的参与度日益加深并被赋予自主决策权，治理风险也随之加大。 “数字员工”的治理难题 先锋商业股份银行（TPBank）总经理阮兴表示，技术的应用正大力帮助银行减轻工作负担。过去，信贷专员往往需要花费数周时间来收集企业数据、计算并分析各项财务指标，随后才能得出结论；而如今，AI仅需几分钟即可完成这些工作。 据此，AI不仅能够从多个维度收集客户信息，还具备数据分类、分析评估、对比同等规模同一行业客户、审查历史授信案例以及评估不良贷款发生概率等功能，从而为审批专员提供参考建议。AI的这一辅助作用使信贷决策变得更加轻松、快捷。 在系统运营方面，技术的应用不仅缩短了审批与放款流程，还帮助银行打通了从业务部门到总行集中审批及集中放款的所有环节，形成统一的运转机制。据此，所有流程均实现公开透明，使业务部门与总行都能对全过程进行有效监控，从而降低风险。 对于长期以来面临融资难的企业，特别是小微企业而言，银行应用技术为它们拓宽了融资渠道。过去，由于放贷成本高昂、风险较大，这一群体较少受到银行青睐；而如今，得益于技术的应用，放贷成本降低，同时风险也得到了有效控制。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5rDqxTqswxd_QVFrPr9-HaS1zvvMR79xvKOXSBJV5w69%2Fvnanet-ngan-hang.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5rDqxTqswxd_QVFrPr9-HaS1zvvMR79xvKOXSBJV5w69/vnanet-ngan-hang.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 客户体验银行科技应用。图自越通社
 
@@ -574,7 +570,7 @@ VT-H1直升机研发制造取得的初步成功，充分体现了Viettel干部�
 
 据越南国家银行第二区域分行估算数据，2026年通过各信贷机构和经济组织汇入胡志明市的侨汇总额约达99.9亿美元，相当于2025年的96.6%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F31%2F631-16-39-11.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/31/631-16-39-11.jpg?w=800&ssl=1&quality=75"></div>
 
 尽管未能维持上一年103.4亿美元的历史纪录，但这一结果表明，在经历了上半年的下滑之后，汇入该市的侨资已实现显著复苏。仅2026年第四季度，侨汇预计达31.2亿美元，环比增长10%，同比增长31.3%。 年末第四季度的积极走势，得益于侨胞在节假日、元旦及筹备春节期间汇款需求的增加。此外，汇率变动、韩元币值表现以及各信贷机构和侨汇公司采取的发展服务、拓展合作网络、推出汇款手续费及汇率优惠等举措，也有力推动了资金流向该市。 亚洲继续成为推动侨汇资金流复苏的重要动力。2026年第三季度，通过各经济组织从该地区汇入的侨汇规模大幅增长，从第二季度的6.905亿美元升至逾14亿美元。 信贷机构和经济组织累计数据显示，第三季度来自亚洲的侨汇总额超过16.7亿美元，占胡志明市侨汇收入总额的59.1%。这一结果表明，亚洲地区在侨汇来源结构中的地位日益凸显，同时有力弥补其他市场波动带来的影响。 据越南国家银行第二区分行副行长陈氏玉莲表示，尽管受全球经济形势、汇率波动以及部分国家移民和劳务政策调整的影响，2026年上半年侨汇同比下降22.8%，但后两个季度的复苏态势助力降幅收窄；预计2026年全年侨汇总额仅较2025年下降3.4%。 未来一段时间，侨汇前景仍将受到汇率、就业市场以及越南侨民聚居国家和地区劳务政策等因素的影响。因此，保持正规汇款渠道的稳定性和吸引力发挥着重要作用。（完）
 
@@ -590,7 +586,7 @@ VT-H1直升机研发制造取得的初步成功，充分体现了Viettel干部�
 
 胡国勇发表总结讲话时对2026年取得的各项成果，特别是完善体制机制、疏通科技、创新与数字化转型发展资源等方面给予认可。在半导体产业领域中，越南已有86家芯片设计企业，超额完成2026年提出的75家企业目标；芯片制造、封装和测试基础设施正逐步形成。 胡国勇要求2027年必须实现实质性转变，进一步凸显科技、创新与数字化转型对国家增长模式作出的贡献。各项科研任务必须从国家重大课题出发，紧贴实际需求，以企业为中心。 为避免科研成果浪费，胡国勇责成科学技术部梳理已完成但尚未实现商业化的方案和项目，遴选具备潜力的成果，提议政府制定资金补充机制，推动产品走向市场。 科学技术部同财政部着力解决知识产权评估、产品试验、检验认证以及技术产品订购、采购机制等方面的障碍；共同审查并调整相关政策，增加对创新型企业的优惠，优先扶持本土企业发展。 胡国勇要求科学技术部加紧促进风险投资基金投入运行，财政部研究并提出设立初创企业和创新型企业专板证券交易所的方案。 在战略技术方面，胡国勇强调：“2027年必须拿出具体产品”，同时要求科学技术部抓紧制定路线图，明确各项产品的完成时间节点并向政府总理报告。 针对半导体产业，胡国勇要求加大专用芯片的生产和供应力度，服务于承担任务的企业，优先保障本土企业需求。在数字化转型领域，2027年须完成12个国家重要数据库、104个专业数据库和79个共享平台的对接与互联互通。 胡国勇要求科学技术部和财政部于2027年2月前完成全部资金分配工作，推动科技资金拨付取得实质性进展，提高资源使用效益。 此前，科学技术部副部长黎春定在会上作报告时表示，自2026年8月成立以来，科技、创新与战略技术发展工作组重点推进跨部门协调，督促实施战略技术任务，促进院校与企业之间的对接。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FsdbOU5XlTcfm_3vSOhU2tLDqxTqswxd_QVFrPr9-HaSV862sQQNzEBaObh9DwqF3%2Fvnanet-khoa-hoc2.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/sdbOU5XlTcfm_3vSOhU2tLDqxTqswxd_QVFrPr9-HaSV862sQQNzEBaObh9DwqF3/vnanet-khoa-hoc2.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 科学技术部副部长黎春定在会上作了报告。图自越通社
 
@@ -612,7 +608,7 @@ VT-H1直升机研发制造取得的初步成功，充分体现了Viettel干部�
 
 12月30日下午，黎明兴总理在河内出席政府办公厅2026年工作总结暨2027年任务部署会议并发表指导讲话。 黎明兴强调，2027年是加快推进越共十四大决议和2026—2030年五年经济社会发展计划落实、实现突破的一年。政府提出经济增长10%以上、通胀率控制在4.5%左右的目标。在此背景下，政府办公厅作为具有战略参谋、核心枢纽和机密职能的重要机构，必须切实发挥决策质量把关作用，确保领导、指导和行政管理工作纪律严明、规范有序，推动跨部门工作高效协调、顺畅运转。 在评价2026年工作成果时，黎明兴表示，越南经济社会发展目标基本实现，其中突出表现为经济实现两位数增长，宏观经济保持稳定，通胀率低于预定目标。国家财政收入预计达3130万亿越盾，超出预算23.9%；公共投资资金实现100%拨付；进出口总额首次达到1255亿美元。 黎明兴对政府办公厅作出的贡献给予肯定和表彰，并高度评价其过去一年取得的六项突出成果，包括加强党建和完善机构组织；革新工作计划制定和任务督办方式；提升综合参谋质量，完善体制机制；推动行政改革和数字政府建设；创新政策信息传播工作；提高协调配合水平，更好地服务政府及政府领导人的工作。 值得注意的是，政府办公厅与各部委、地方密切配合，推动工作计划中94%以上的提案按要求提交审议；自2026年9月起，不再出现配套实施细则文件拖欠问题。通过革新任务督办方式，自动向各机关负责人发送提醒通知，实施仅一个月，积压任务数量便减少72.8%。 全年，政府办公厅还参谋提交国会和国会常务委员会审议通过61部法律、2项法令和13项规范性法律文件决议，并推动政府和政府总理颁布职权范围内的近500份规范性法律文件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwpy-tO7Nry_KytggPIxb-vjmX-XuSK3UsxLB-maVS67CkRSuzbahU2272jQEWyF4ur2Q42G_7T69iY9CozYoVYwlV35BhUI99uvqu1ZSXZgsh-mdK6hlxLJRPIyNzI0Cr76AoT9_n8FKbrHypTBiFuY0%2Fvnanet_potal-thu-tuong-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-van-phong-chinh-phu-9254753.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/O5BReVH7NCsaZPGDEgQwpy-tO7Nry_KytggPIxb-vjmX-XuSK3UsxLB-maVS67CkRSuzbahU2272jQEWyF4ur2Q42G_7T69iY9CozYoVYwlV35BhUI99uvqu1ZSXZgsh-mdK6hlxLJRPIyNzI0Cr76AoT9_n8FKbrHypTBiFuY0/vnanet_potal-thu-tuong-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-van-phong-chinh-phu-9254753.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 政府总理黎明兴发表讲话 图自越通社
 
@@ -630,13 +626,35 @@ VT-H1直升机研发制造取得的初步成功，充分体现了Viettel干部�
 
 12月30日下午，陈锦秀在越共中央总部主持召开2026年第四季度工作例会暨2027年任务部署会议。 在会上作出指导时，陈锦秀要求各机关和地方认真、有效落实越共十四大决议以及中央委员会、政治局和书记处的各项决议、结论，从年初起迅速部署2027年各项任务，确保完成既定指标和工作计划。 在党的建设和政治体系建设方面，要继续全面推进党的廉洁、坚强建设，完善组织机构，提高干部队伍素质，加强检查、监督和党纪执行，强化权力制约，主动预防和打击腐败、浪费及消极现象。创新决议、指示的制定和发布方式，做到简明易懂、便于执行，明确具体目标，并以实际成果作为可量化的衡量标准。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwpy-tO7Nry_KytggPIxb-vjntgXmHA7amXwggTtG95hPfZgnTdgU8CcDMJ7XcxSSQSm34gO9mHDElyuqb5UaCF5TNUg8-W-arPQJ4f1YY-9nNBX6SgKNV9EimxfHearRAYzWKa9Z6Cv3MCQQMn43L85w%2Fvnanet_potal-thuong-truc-ban-bi-thu-chu-tri-hoi-nghi-trien-khai-nhiem-vu-nam-2027-9254812.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/O5BReVH7NCsaZPGDEgQwpy-tO7Nry_KytggPIxb-vjntgXmHA7amXwggTtG95hPfZgnTdgU8CcDMJ7XcxSSQSm34gO9mHDElyuqb5UaCF5TNUg8-W-arPQJ4f1YY-9nNBX6SgKNV9EimxfHearRAYzWKa9Z6Cv3MCQQMn43L85w/vnanet_potal-thuong-truc-ban-bi-thu-chu-tri-hoi-nghi-trien-khai-nhiem-vu-nam-2027-9254812.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 越共中央书记处常务书记陈锦秀发表讲话 图自越通社
 
 陈锦秀强调，要改革干部工作，重点将干部考核与岗位安排、选拔任用、培训和培养相结合；坚决淘汰和调整不符合要求的干部，不必等到任期结束。同时，完善与岗位职责和工作成效挂钩的工资政策，有效落实人才引进和重用机制。 他要求全面推进数字化转型，创新以数据为基础的工作方式，加强各领域之间的数据互联互通和共享，确保信息安全，保护党和国家机密。扩大党内行政手续电子化办理范围，电子数据已有记录的，不得再要求提交纸质材料。 在经济社会发展方面，要为各地方、行业、领域和产品制定具体指标和增长方案，明确相应落实措施。同时，继续推进行政改革和经济结构调整，发展战略性基础设施，促进科技进步、创新和数字化转型；重视教育、医疗、文化、社会保障和环境保护。 越共中央书记处常务书记要求，以实际成效、生产率、经济竞争力、企业发展状况和人民生活水平作为衡量标准；巩固国防安全，深化对外工作和国际融入，维护和平稳定的发展环境。 特别是在强调政策传播对凝聚社会共识的重要作用时，陈锦秀要求各级党委和政府主动提供信息，从政策制定阶段以及重大方针、计划和项目实施前就与新闻媒体密切配合。 他还要求中央各机关主动解决或向有权部门提出建议，彻底处理地方和单位提出的问题，避免拖延和积压；落实分级管理和授权，同时加强事后监督。越共中央办公厅继续跟踪中央委员会、政治局和书记处各项决议、结论的落实情况，及时向有权部门报告并提请处理出现的问题，确保各项工作顺畅推进。（完）
 
 標籤：书记处常务书记陈锦秀：力争2027年经济增长超过10%
+
+
+---
+### 越南政府常务副总理范家足：安全、隆重、专业、有效办好2027 APEC“越南年”
+
+*2026-12-31 08:03｜vietnam.vnanet.vn*
+
+12月30日，越共中央政治局委员、政府常务副总理、2027年亚太经合组织（APEC）国家委员会主席范家足以线上线下相结合的方式主持召开2027年APEC 国家委员会第五次会议。越共中央政治局委员、外交部长、2027年APEC国家委员会常务副主席黎怀忠和各分委员会、APEC国家秘书处以及有关部委、地方领导代表出席会议。
+
+范家足致开幕辞时强调，2027 APEC“越南年”是越南彰显格局、地位及在塑造区域合作中作用的重要机遇，同时有助于拓展发展空间、争取国际资源，服务于实现国家各项战略发展目标。
+
+范家足表示，2027 APEC“越南年”筹备与组织工作已正式步入全面展开阶段。当前，需集中成功举办APEC第一次高官会（SOM 1）及相关会议，同时将在富国举行的APEC领导人会议周筹备工作视为贯穿全年的核心任务。
+
+黎怀忠在会上发言时表示，在国际形势复杂多变的背景下，各成员对越南担任APEC主席国寄予厚望。他建议各方成功举办SOM 1；充分发挥东道主的引领作用，提出具有标志性意义的倡议；扎实做好APEC领导人会议周及高层双边外事活动筹备工作；争取国际资源，服务于国家战略发展目标。越南外交部将继续与各部委和地方密切配合，全面履行2027 APEC“越南年”各项任务，确保各项优先事项和倡议既符合区域共同关切，又与越南的发展目标和利益紧密结合。
+
+会上，议题、礼宾、宣传与文化、安全与卫生、物质与后勤等各分委员会主任以及有关地方领导代表依次汇报了自第四次会议以来的工作进展以及2027年APEC“越南年”的内容、主题、优先事项、倡议和活动日程筹备情况；同时通报了安江省富国21项重点工程项目的实施进度、面临的困难与障碍及拟议解决方案。
+
+范家足发表总结讲话时要求各分委员会、秘书处、有关部委和地方提高责任意识，加强协调配合，主动推进各项工作，确保每项任务的进度与质量。
+
+范家足强调，全过程要始终围绕一个目标：把2027年APEC“越南年”办得安全、隆重、专业、高效、有越南特色，在会议内容和组织工作上都要留下鲜明印记，同时给国家、人民和企业带来实实在在、长久的好处。（完）
+
+標籤：越南政府常务副总理范家足：安全、隆重、专业、有效办好2027 APEC“越南年”
 
 
 ---
@@ -672,7 +690,7 @@ VT-H1直升机研发制造取得的初步成功，充分体现了Viettel干部�
 
 对于出境前检测结果未呈阴性的人员：从入境口岸到居住地的过程中，尽可能减少沿途停车；避免与周围的人密切接触。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2027/01/02/potal-vua-he-the-gioi-david-larible-den-viet-nam-bieu-dien-92588572-9-45-22.png?w=800&ssl=1&quality=1"></div><p align="center"><em>小丑巨星大卫·拉里伯来越南演出</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2027%2F01%2F02%2Fpotal-vua-he-the-gioi-david-larible-den-viet-nam-bieu-dien-92588572-9-45-22.png&q=75"></div><p align="center"><em>小丑巨星大卫·拉里伯来越南演出</em></p>
 
 越南马戏联合会主席宋全胜1月1日透露，小丑巨星大卫·拉里伯（David Larible）已抵达越南，并参加由越南马戏联合会举办的“马戏明星与世界小丑之王大卫·拉里伯”演出，为迎接2027年新年的文艺演出活动拉开序幕
 
@@ -692,7 +710,7 @@ VT-H1直升机研发制造取得的初步成功，充分体现了Viettel干部�
 
 到2030年，胡志明市力争建设成为一座文明、现代、充满活力与创新精神的大都市，跻身东南亚领先的经济、金融、文化、科技、物流和国际交流中心行列。到2045年，胡志明市力争发展成为亚洲具有国际影响力的经济、金融和创新中心，成为绿色、可持续、气候适应能力强、宜居宜业的城市。到2075年及更远的未来，胡志明市将以建设现代化、智慧化全球城市为目标，跻身世界发达城市行列。
 
-<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/28/ok-2026-0526-vn-hcm-kn-moi-muctieu-v2-b1-h84-b1-h84.jpg?w=800&ssl=1&quality=25"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F28%2Fok-2026-0526-vn-hcm-kn-moi-muctieu-v2-b1-h84-b1-h84.jpg&q=35"></div>
 
 具体经济指标包括：到2030年，地区生产总值（GRDP）年均增长至少10.5%，经济总量达2000亿至2250亿美元，人均GRDP至少1.45万美元；到2035年，经济总量达4000亿至4500亿美元，人均GRDP达2.5万美元；到2045年，经济总量达1.3万亿至1.7万亿美元，人均GRDP至少7.5万美元。2046—2075年阶段，GRDP年均增长至少6%，人均GRDP至少达10万美元。
 
@@ -700,11 +718,11 @@ VT-H1直升机研发制造取得的初步成功，充分体现了Viettel干部�
 
 城市空间采用地面、地下及高空三维立体布局，以铁路和大运量公共交通为连接主轴，注重推行公共交通导向型开发（TOD）模式，以增强互联互通并提高土地利用效率。
 
-<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/10/36.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F10%2F36.jpg&q=65"></div>
 
-<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/10/35.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Đến năm 2045, Thành phố hướng tới trung tâm kinh tế, tài chính quốc tế và đổi mới sáng tạo của châu Á, xanh, bền vững, thích ứng biến đổi khí hậu, chất lượng sống cao.. TTXVN</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F10%2F35.jpg&q=75"></div><p align="center"><em>Đến năm 2045, Thành phố hướng tới trung tâm kinh tế, tài chính quốc tế và đổi mới sáng tạo của châu Á, xanh, bền vững, thích ứng biến đổi khí hậu, chất lượng sống cao.. TTXVN</em></p>
 
-<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/10/23.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F10%2F23.jpg&q=75"></div>
 
 铁路和大运量公共交通成为城市连接主轴。图自越通社
 
@@ -712,13 +730,13 @@ VT-H1直升机研发制造取得的初步成功，充分体现了Viettel干部�
 
 在2026年11月23日举行的《2025—2050年胡志明市总体规划及百年愿景》公布会议上，越南国会主席陈青敏评价称，该规划为胡志明市开辟了新的发展空间与动能，同时为东南部地区、南部重点经济区及全国注入了强劲动力。他强调，胡志明市具有特别重要的地位，是全国经济、文化、教育培训、科技中心以及国际交流与融入枢纽，同时也是本地区和全国具有强大辐射带动作用的“火车头”和增长引擎。
 
-<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/12/chu-tich-quoc-hoi-du-hoi-nghi-cong-bo-quy-hoach-tong-the-thanh-pho-ho-chi-minh-9173279.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F12%2Fchu-tich-quoc-hoi-du-hoi-nghi-cong-bo-quy-hoach-tong-the-thanh-pho-ho-chi-minh-9173279.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/12/chu-tich-quoc-hoi-du-hoi-nghi-cong-bo-quy-hoach-tong-the-thanh-pho-ho-chi-minh-9173284.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F12%2Fchu-tich-quoc-hoi-du-hoi-nghi-cong-bo-quy-hoach-tong-the-thanh-pho-ho-chi-minh-9173284.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/12/chu-tich-quoc-hoi-du-hoi-nghi-cong-bo-quy-hoach-tong-the-thanh-pho-ho-chi-minh-9173380.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F12%2Fchu-tich-quoc-hoi-du-hoi-nghi-cong-bo-quy-hoach-tong-the-thanh-pho-ho-chi-minh-9173380.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/12/chu-tich-quoc-hoi-du-hoi-nghi-cong-bo-quy-hoach-tong-the-thanh-pho-ho-chi-minh-9173417.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F12%2Fchu-tich-quoc-hoi-du-hoi-nghi-cong-bo-quy-hoach-tong-the-thanh-pho-ho-chi-minh-9173417.jpg&q=75"></div>
 
 2026年11月23日上午，越南国会主席陈青敏在胡志明市出席《2025—2050年胡志明市总体规划及百年愿景》公布会议。图自越通社
 
@@ -732,21 +750,21 @@ VT-H1直升机研发制造取得的初步成功，充分体现了Viettel干部�
 
 胡志明市需充分利用特殊政策机制调动资源，吸引投资者参与国际金融中心、芹耶国际中转港、高科技与创新园区等引领项目；破解跨区域交通瓶颈，积极应对气候变化、内涝及环境污染等问题。
 
-<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/10/3.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F10%2F3.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/10/21.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F10%2F21.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/10/29.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F10%2F29.jpg&q=60"></div>
 
-<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/10/38.jpg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F10%2F38.jpg&q=45"></div>
 
-<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/10/40.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F10%2F40.jpg&q=75"></div>
 
 到2045年，胡志明市力争成为亚洲绿色、可持续、适应气候变化且生活质量高的国际经济、金融与创新中心。图自越通社
 
 同时，胡志明市还需提升国家治理效能和人力资源质量，推进行政审批制度改革、数字化转型及人工智能应用，建设现代、廉洁、服务型政府，严格落实土地、投资、招投标及公共资产领域的反腐败、反浪费工作。
 
-<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/11/chu-tich-quoc-hoi-tran-thanh-man-du-hoi-nghi-cong-bo-quy-hoach-tong-the-thanh-pho-ho-chi-minh-9173122.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Chủ tịch UBND Thành phố Lê Quốc Phong__ TTXVN</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F11%2Fchu-tich-quoc-hoi-tran-thanh-man-du-hoi-nghi-cong-bo-quy-hoach-tong-the-thanh-pho-ho-chi-minh-9173122.jpg&q=75"></div><p align="center"><em>Chủ tịch UBND Thành phố Lê Quốc Phong__ TTXVN</em></p>
 
 胡志明市人民委员会主席黎国峰。图自越通社
 
@@ -1098,11 +1116,47 @@ VT-H1直升机研发制造取得的初步成功，充分体现了Viettel干部�
 
 
 ---
+### 越南三大特色美食
+
+*2026-12-28 11:39｜vietnam.vnanet.vn*
+
+从北部的清雅、中部的浓郁，到南部的豪放，越南美食以丰富多样的风味和文化内涵构成了一幅绚丽多彩的画卷。质朴的食材经由各地民众巧手烹制，化作一道道特色佳肴，充分体现了人与自然的紧密联系以及各地独特的文化风貌。
+
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/20/10-mien-bac-lau-rieu-cua20-16-29-13.jpg?w=800&ssl=1&quality=65"></div>
+
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/20/12-mien-bac-lau-rieu-cua20-16-29-16.jpg?w=800&ssl=1&quality=65"></div>
+
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/20/09-mien-bac-lau-rieu-cua20-16-31-48.jpg?w=800&ssl=1&quality=75"></div>
+
+在北部，田蟹酸汤火锅是一道深受人们喜爱的传统乡土美食。汤底融合了田蟹的天然鲜甜与番茄的清爽酸味，搭配各种新鲜蔬菜同食。热气腾腾的火锅不仅以清鲜爽口的滋味令人垂涎，也让人联想到家人朋友聚餐的温馨氛围。
+
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/20/08-mien-trung-banh-beo-mien-trung20-16-41-22.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/20/04-mien-trung-canh-trai-va20-16-32-43.jpg?w=800&ssl=1&quality=75"></div>
+
+来到中部，与当地民众生活息息相关的大无花果用于多种别具一格的菜肴。大无花果汤微涩回甘；大无花果拌虾肉则以大无花果的爽脆、虾肉的鲜甜、猪肉的香味与花生的醇香巧妙融合，风味独特。此外，小巧精致、口感和谐的虾松米糕也是这片土地的代表性美食。
+
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/20/06-mien-trung-va-tron-tom-thit20-16-38-33.jpg?w=800&ssl=1&quality=65"></div>
+
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/20/01-mien-nam-ca-hu-kho-to20-16-38-31.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/20/07-mien-trung-banh-beo-mien-trung20-16-38-35.jpg?w=800&ssl=1&quality=75"></div>
+
+在九龙江平原，砂锅红烧胡鲶是一道充满水乡风味的菜肴。肥美鲜嫩的鱼块放入陶锅中，加入鱼露、白糖和胡椒，以小火慢火炖煮，呈现出诱人的红褐色，咸甜交融。搭配热气腾腾的白米饭一同享用，食客能够真正感受到南部饮食文化中豪爽、质朴的独特韵味。
+
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/20/02-mien-nam-ca-hu-kho-to20-16-39-46.jpg?w=800&ssl=1&quality=40"></div>
+
+从朴素的田蟹酸汤火锅，独具匠心的大无花果菜肴到滋味浓郁的砂锅红烧鱼，每一片土地都以各自的方式透过美食讲述文化故事。这种丰富多彩的饮食文化，进一步彰显了越南美食的独特魅力，使其更加受到国际友人的青睐。
+
+標籤：越南三大特色美食
+
+
+---
 ### 乂安省挖掘遗产价值 创新旅游体验
 
 *2027-01-02 07:00｜vietnam.vnanet.vn*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2027%2F01%2F01%2Fnghe-an-21-22-14-29.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2027/01/01/nghe-an-21-22-14-29.png?w=800&ssl=1&quality=75"></div>
 
 乂安省正加快推进旅游产品创新，通过推出题为“慈光”的文化、历史与精神遗产探索之旅和多项度假、康养与美食优惠套餐，提高旅游目的地在淡季的吸引力。2027年元旦和丁未年春节旅游需求刺激计划不仅加强企业对接，实现服务多样化，还逐步克服旅游季节性，为全年四季旅游发展奠定基础。
 
@@ -1114,7 +1168,7 @@ VT-H1直升机研发制造取得的初步成功，充分体现了Viettel干部�
 
 另外，乂安省在寻根之旅、西部文化空间探索和海洋旅游等活动具有发展优势。因此，将目的地与文化、美食和度假相结合将丰富游客的旅游行程，助力企业设计适合多种游客的旅游线路。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2027%2F01%2F01%2Fnghe-an31-22-14-40.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2027/01/01/nghe-an31-22-14-40.png?w=800&ssl=1&quality=75"></div>
 
 目前，乂安省启动了大规模旅游需求刺激计划，重点涵盖住宿、度假、康养、美食及娱乐等领域。多家酒店和度假区推出房价优惠政策，折扣幅度达20%至50%，并推出50万越盾起的套餐，在2027年元旦、丁未年春节及年初期间向游客提供更多选择。
 
@@ -1158,7 +1212,7 @@ VT-H1直升机研发制造取得的初步成功，充分体现了Viettel干部�
 
 越南美术博物馆馆长阮英明博士在致开幕辞时表示，画家陈文谨是印度支那美术大专培养的首批杰出画家之一。他不仅是一位才华横溢的艺术家、尽职尽责的教育家，更为越南革命美术的建设与发展作出了重要贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F30%2F330-7-59-53.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/30/330-7-59-53.jpg?w=800&ssl=1&quality=75"></div>
 
 在创作生涯中，陈文谨留下了众多具有极高价值的经典作品，成为越南美术史上的重要里程碑。他的作品生动刻画了越南农民的劳动场景与蓬勃生命力，深刻反映了不同历史时期国家的社会生活、人民风貌与时代变迁。
 
@@ -1169,34 +1223,6 @@ VT-H1直升机研发制造取得的初步成功，充分体现了Viettel干部�
 本次专题展将在越南美术博物馆A栋持续至2027年8月底。（完）
 
 標籤：致敬越南现代美术奠基人——陈文谨专题画展开幕
-
-
----
-### 越南杂技节目赢得印度观众热烈欢迎
-
-*2026-12-30 08:05｜vietnam.vnanet.vn*
-
-越南杂技艺术家首次参加2026年Rambo国际马戏节，并留下深刻印象。
-
-马戏节由印度最著名杂技团Rambo Circus在该国巡演期间于新德里及其他大城市举办。
-
-在Talkatora体育馆活动间隙接受越通社记者采访时，Rambo Circus第二代所有者苏吉特·迪利普肯定，越南代表出席是从未有过的事件。印度观众对来自越南的杂技节目给予特别热烈的感情，最明显的证明是，在海得拉巴、浦那、班加罗尔和新德里等大城市所有停靠点，通过观众在线调查和投票系统，越南艺术家组合均出色夺得第一名。
-
-印度观众确实非常喜爱越南艺术家。我们组织了扫码投票比赛，越南杂技艺术家组合在所有地点获得最高票数。在班加罗尔St John剧场，他们甚至获颁纪念奖杯。
-
-Rambo Circus第二代所有者苏吉特·迪利普
-
-越南艺术家黄德胜分享说：“这是我们第一次到印度演出并参加国际马戏节。真的非常意外，因为规模和观众数量如此之多。感谢印度人民给予越南艺术家很多感情。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDacTHXGbYckEplKK0VS2vV1X3RRLQEb0F0BlkxoVGyXHmhgLrLBvY7zKfWpvQzW8MK-agrXh2xYrgttauLHi_MRpi3jwudjVWLrqnCY6qQgua-rraqsy22MMJvFw_uknigQ%2Fvnanet_potal-xiec-viet-nam-tao-dau-an-lich-su-chinh-phuc-khan-gia-an-do-9251124-2.jpg.avif&q=75"></div>
-
-越南杂技艺术家顶罐平衡节目获得印度观众青睐。图自越通社
-
-从这一初步成功出发，苏吉特·迪利普表示希望与越方开展更紧密的合作，让印度艺术家赴越南与越南杂技艺术家交流、培训、锻炼技能，从而为参加更大国际杂技赛场做准备。
-
-Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个越南杂技团赴印度重点城市进行大规模巡演，推动这一特色艺术领域交流。（完）
-
-標籤：越南杂技节目赢得印度观众热烈欢迎
 
 
 ---
@@ -1480,7 +1506,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F24%2F624-7-53-37.png&q=55"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2027/01/02/potal-vua-he-the-gioi-david-larible-den-viet-nam-bieu-dien-92588572-9-45-22.png?w=800&ssl=1&quality=1"></div><p align="center"><em>小丑巨星大卫·拉里伯来越南演出</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2027%2F01%2F02%2Fpotal-vua-he-the-gioi-david-larible-den-viet-nam-bieu-dien-92588572-9-45-22.png&q=75"></div><p align="center"><em>小丑巨星大卫·拉里伯来越南演出</em></p>
 
 越南马戏联合会主席宋全胜1月1日透露，小丑巨星大卫·拉里伯（David Larible）已抵达越南，并参加由越南马戏联合会举办的“马戏明星与世界小丑之王大卫·拉里伯”演出，为迎接2027年新年的文艺演出活动拉开序幕
 
@@ -1581,65 +1607,3 @@ IMD世界竞争力中心主任阿图罗·布里斯(Arturo Bris)教授指出，�
 截至目前，同奈市指导委员会已完成将国内及柬埔寨境内搜寻与归集的全部烈士遗骸运送至烈士陵园的工作。各力量正继续完成安葬仪式的各项准备工作。（完）
 
 標籤：迎接在柬埔寨牺牲的越南志愿军和专家烈士遗骸归国
-
-
----
-### 跨越半个多世纪的寻父之路
-
-*2026-11-28 10:58｜vietnam.vnanet.vn*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F08%2F06%2Fghep-1-6-10-55-5.jpg&q=75"></div>
-
-父亲启程南下执行特殊任务半个多世纪以来，林玉山老人至今未能亲手在林通烈士墓前上一炷香，也不知父亲曾战斗和牺牲于何处。直到在国家第三档案馆接过“赴B干部”（赴南方工作干部）档案副本，全家人历时56年的寻父之路才终于迎来珍贵线索。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F08%2F06%2F96-10-44-41.jpg&q=75"></div>
-
-值此七月感恩月之际，林玉山致信国家第三档案馆，获赠这份珍藏了半个多世纪的档案副本。对这个家庭而言，这些行政文书正是无价的纪念物，留存着一去不复返的父亲为数不多的人生印记。 林玉山动情地说道：“有的离别只有几天、几个月或几年，但也有长达半个多世纪的离别。我们一家人寻找父亲整整56年了。如今，我们这些儿女都已六十多岁，却依然不知道父亲曾在哪个战场战斗、在何种情形下牺牲、长眠于何处，至今也没能找回战后失散的父家亲人。” 一家人分享这段故事，希望能借此重逢父亲当年的老战友，或找回战后失去联系的父系亲属后代。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F08%2F06%2F16-10-45-27.jpg&q=60"></div>
-
-一页页档案诉说“赴B干部”的一生 这份档案共包含赴B干部证、个人简历、工作调动决定及党组织关系材料等11份文件，完整再现了林通烈士的革命生涯。 1970年12月6日签发的“赴B”干部证清晰记载：林通（化名阮善）， 生于1925年3月2日，籍贯西贡多高（今属胡志明市），精通法语。
-
-他是教师林文心与阮氏瑞之子，有两位兄长林俊达、林晋事，妹妹林玉英（自1945年起失联），以及5位同父异母的弟妹（林晋位、林晋景、林晋春、林晋生和林翠柳）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F08%2F06%2F26-10-46-4.jpg&q=75"></div>
-
-他自1945年八月革命之初便投身革命，在1954年集结北上前曾在南部多个单位工作。据档案记载，自1945年8月25日起，他成为西贡—堤岸市先锋青年团成员；同年9月2日，任西贡新闻宣传与报刊审查科干部；1945年9月30日至1948年，志愿参军，编入平川联支第2支队第2连。1948年至1949年，任南部K7密务科研究干部、无线电台台长；1949年至1954年，先后担任东南部多高中央司令部无线电台台长，以及首边、龙洲沙省队参谋小组组长。1954年10月，他在同塔梅联合区（100天集结区）集结北上。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F08%2F06%2F36-10-47-4.jpg&q=75"></div>
-
-1954年至1959年，他担任330师658团参谋小组组长。1959年12月27日，他转业，任太原钢铁区机械施工团计划科科长；1959年至1961年，负责重工业部设计院初级技术学校工作；1962年至1963年，赴河内进修企业管理。1964年至1965年，他任鸿基煤港行政综合科科长；1966年至1969年，任迪奈煤矿财务会计科科长；自1969年10月15日起，担任锦普汽车运输企业财务会计科科长。
-
-根据鸿基煤炭公司1970年9月2日第2889 THG号决定及电力与煤炭部同年9月5日第4565 ĐT/CBCt1号决定，时任锦普汽车运输企业财务会计科科长的林通调往越共中央组织部，自1970年9月15日起接受新任务。 1970年9月，他被调往越共中央组织部，准备南下赴B工作。出于重返南方战场的绝对保密要求，他在履历表中不得不填下“从未结婚”、“无子女”。重读这些字句，家人不禁心头酸楚，却也完全理解他肩负的神圣使命。
-
-林玉山讲述道：“我母亲从未责怪过父亲。她明白，当年父亲这么做，是为了保护妻子和孩子。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F08%2F06%2F86-10-50-24.jpg&q=75"></div>
-
-他至今铭记母亲讲起的最后一次告别——那时他才6岁。那天，父亲躺在吊床上抱着两岁的小女儿，默默流泪。妻子问：“你怎么了？”他只是温和地笑着说：“眼里进灰了。”随后握住妻子的手嘱咐道：“这次出差可能会去很久，你在家辛苦照顾好孩子们。”谁也没想到，那竟成了永别。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F08%2F06%2F46-10-47-45.jpg&q=75"></div>
-
-1990年2月22日，部长会议主席签署第20/CT-KT号决定，向原籍胡志明市第一郡多高街区、1970年牺牲的林通烈士追授“祖国记功”证书。 半个多世纪的漫漫寻父路 国家统一后，林玉山的母亲回到丈夫生前工作过的广宁省各单位打听，却杳无音讯，只好前往政府统一委员会查询。 1977年，后方管理处处长潘裘受理此事时深感意外，因为档案中写着林通尚未成家。1977年4月16日，政府统一委员会签发公文证实其家庭困境，提请地方为烈士妻儿安排工作，原文写道：“河内市慈廉县忠文乡冯光村范氏审女士目前正抚养照料两名子女——1965年出生的林玉山和1969年出生的林氏清明，系林通同志亲生子女。林通同志原籍胡志明市第一郡，生前任职于广宁省锦普汽车企业，1970年赴B工作，目前下落不明。范氏审女士家庭抚养两孩目前十分困难，特提请当地政府与群众团体予以关心帮扶，为其解决就业问题，以保障范氏审女士及林玉山、林氏清明两名孩子的基本生活。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F08%2F06%2F56-10-48-22.jpg&q=75"></div>
-
-顺着履历表上的联络人信息，一家人找到了伯母范氏幸（居住在河内湖畔发电厂集体宿舍区）及堂亲黄晋杰。林玉山回忆道：“见到我们时，伯母一把抱住父亲的孩子，激动地说：‘天哪，长得太像阿通了！他怎么能说自己从未有过妻儿呢！’”一家人领回了父亲留下的统一牌自行车和行李箱，但此后范氏幸搬迁，双方再次失去联系。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F08%2F06%2F66-10-48-55.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F08%2F06%2F76-10-49-39.jpg&q=75"></div>
-
-林玉山的母亲带着孩子重返南方谋生，在渺茫的希望中继续苦苦寻找。1982年她再回河内时，政府统一委员会已撤销，最后的线索也逐渐中断。
-
-今年，林玉山的母亲已95岁高龄，一生的漫长守望早已染白了她的满头青丝。烈士的儿女也都步入晚年，却依然怀揣着寻回父家亲人、寻访父亲昔日战友的未了夙愿，只为将这份珍贵的记忆传承给下一代。 期盼寻回缺失的记忆拼图 这份馆藏档案不仅是行政纸页，更是连接过去与现在的桥梁，在历经五十余载苦寻之后，为这个家庭重新点亮了希望。
-
-一家人殷切期盼能获得关于范氏幸女士、黄晋杰先生后人、林氏宗亲，或曾在越共中央组织部、330师658团、东南部司令部、龙洲沙省队与林通烈士（化名阮善）共事过的人员，以及1970年同批“赴B”战友的相关信息。如有知情者，敬请联系林玉山先生，联系电话：0986.710.984或0768.944.168。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F08%2F06%2F106-10-51-6.jpg&q=75"></div>
-
-对许多人来说，那或许只是一段微不足道的往事；但对林玉山一家而言，却是补齐记忆的最后一块拼图，能让这段跨越半个多世纪的寻父历程画上圆满句号。
-
-文/越南画报 功达 国家第三档案馆 陈氏环
-
-標籤：跨越半个多世纪的寻父之路

@@ -1,61 +1,3 @@
-### 伊朗官媒：第2大城麦什赫德发生至少3起爆炸
-
-*2027-01-02 04:20｜更新：2027-01-02 04:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2027/01/null-92623109.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社德黑兰2日电） 伊朗国营媒体报导，位于伊朗东北部的全国第2大城麦什赫德（Mashhad）今天至少发生3起爆炸事件。
-
-伊朗通讯社（IRNA）今天清晨报导：「几分钟前，麦什赫德传出3起爆炸声响。」报导并指出：「这些爆炸的性质与确切地点目前尚不清楚。」
-
-
----
-### 伊朗遭美以空袭后反击　沙乌地拦截飞弹科威特防空应变
-
-*2027-01-02 03:50｜更新：2027-01-02 04:06｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2027/01/null-92623050.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社利雅德/科威特市2日电） 美国与以色列再度联手空袭伊朗后，沙乌地阿拉伯国防部今天表示，他们已拦截并摧毁5枚从伊朗发射飞向艾卡吉（Al-Kharj）的弹道飞弹。
-
-沙乌地国防部在社群平台X发文宣布上述消息。
-
-科威特军方今天也表示，他们的防空系统持续因应来自伊朗的「飞弹威胁」。
-
-官方科威特新闻社（KUNA）报导全国各地响起警报。
-
-
----
-### 美以再度空袭　伊朗反击称发射飞弹无人机
-
-*2027-01-02 03:50｜更新：2027-01-02 04:05｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2027/01/null-92623036.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社德黑兰2日电） 美国与以色列再度联手空袭伊朗后，伊朗伊斯兰革命卫队（IRGC）今天表示，他们针对属于美以的目标发动飞弹与无人机攻击。
-
-伊朗伊斯兰革命卫队（IRGC）在新一波攻击后发布的首份声明中表示：「此刻伊斯兰革命卫队指挥官与各部队正指挥作战单位，对美以敌方目标发动猛烈且强力的飞弹与无人机攻击。」
-
-以色列军方今天表示，伊朗今晨发射飞弹后，以军在耶路撒冷（Jerusalem）和特拉维夫（Tel Aviv）等城市上空发射飞弹拦截器。法新社记者表示在耶路撒冷至少听见6次爆炸声，特拉维夫、海法（Haifa）等以色列地区也传出巨大爆炸声响。
-
-以色列紧急医疗救护组织「红色大卫之星」（Magen David Adom）表示，目前未接获飞弹击中造成伤亡的通报，但有17人在前往避难所途中受轻伤送医。
-
-
----
-### 美以空袭伊朗后　杜拜传出爆炸声
-
-*2027-01-02 03:35｜更新：2027-01-02 04:06｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2027/01/null-92623064.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社杜拜2日电） 美国与以色列对伊朗发动新一轮攻击后，阿拉伯联合大公国杜拜居民今天表示听见数声爆炸声。
-
-一名居民告诉法新社：「我们听见数声爆炸声。」另外两名居民也向法新社描述类似情况。
-
-居民手机收到「飞弹威胁」警报，几分钟后警报解除。
-
-
----
 ### 美情报指古巴发展军用无人机　寻求中国等盟国协助
 
 *2027-01-02 02:35｜更新：2027-01-02 03:05｜SWI swissinfo.ch*
@@ -863,3 +805,35 @@ Snapchat母公司Snap Inc法务长布瑞尔斯（Zachary Briers）说：「今�
 体育方面，巴西将主办女子世界杯足球赛，西班牙将力拚卫冕。西班牙曾于2023年在雪梨击败英格兰，夺下冠军。
 
 在澳洲，橄榄球世界杯也将登场，南非跳羚（Springboks）继2019年及2023年连续夺冠后，将力拚史无前例的三连霸。（编译：徐睿承）
+
+
+---
+### 印尼爪哇岛外海地震　USGS：规模6.1
+
+*2026-12-31 04:05｜更新：2026-12-31 04:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92617118.jpg%3Fver%3D08351f94&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社印尼多隆亚公31日电） 美国地质调查所（USGS）说，印尼东爪哇省（East Java）外海今天发生规模6.1地震，但未触发海啸警报。
+
+根据USGS说法，震央位于东爪哇省博约兰古（Boyolangu）以南约146公里处，震源深度72公里。
+
+东爪哇省一名39岁居民说：「我当时坐在客厅喝咖啡，突然感觉到一阵摇晃，接着愈摇愈厉害，最后所有人都跑出屋外。」
+
+根据法新社记者报导，目前未立即传出灾损或伤亡消息，但日惹（Yogyakarta）震感强烈。
+
+
+---
+### 伊朗官媒：以色列是德黑兰近郊科学家暗杀案主谋
+
+*2026-12-31 03:50｜更新：2026-12-31 04:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92617071.jpg%3Fver%3D414c0089&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社德黑兰30日电） 伊朗国营媒体今天首度指控，本月稍早在德黑兰近郊发生的攻击事件造成包括一名科学家在内至少2人丧生，以色列就是幕后黑手。以色列并未证实执行这项行动。
+
+伊朗国营媒体20日曾报导马拉德郡（Malard County）发生爆炸，当时报导中未指明罹难者身分，也未指出是何人所为。伊朗媒体后来确认，其中一名罹难者是工程师沙拉比法拉尼（Reza Shahrabi-Farahni），并称他也是科学家。
+
+美国新闻网站Axios曾报导，沙拉比法拉尼参与伊朗的化学武器计画，但德黑兰否认这项指控。
+
+伊朗长期指控以色列暗杀伊朗科学家，当中许多人参与伊朗遭严厉制裁的核子计画。2020年，核子物理学家法克里札德（Mohsen Fakhrizadeh）在德黑兰附近因车队遇袭身亡，德黑兰当时也将此归咎于以色列。

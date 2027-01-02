@@ -1,3 +1,99 @@
+### 持续豪雨来袭 砂多区列警戒范围
+
+*2027-01-02 04:42｜Wee Sing Chia*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/05/WATERMARK-TVS-DO-NOT-DELETE-2026-05-16T095613.188.jpg?w=800&ssl=1&quality=75"></div>
+
+（吉隆坡2日讯）大马气象局发布持续豪雨警报，预计彭亨州云冰，以及柔佛州和砂拉越部分地区将受到持续降雨影响。
+
+大马气象局总监拿督莫哈末希山发文告指出，根据最新天气预测模型的分析显示，预计马来亚半岛南部及砂拉越将出现，相关天气情况将持续至星期六。
+
+对此，他表示，气象局针对砂拉越三马拉汉、实文然、斯里阿曼及古晋地区发布恶劣级别持续豪雨警报。
+
+此外，莫哈末希山指出，气象局也针对彭亨州云冰，以及柔佛州的哥打丁宜、丰盛港、古来和新山发布警戒级别持续降雨警报。
+
+他说，砂拉越其他地区也预计受到持续降雨影响，气象局因此发布警戒级别持续降雨警报，涉及沐郊、民都鲁、诗巫、泗里街、木中，以及斯里阿曼。
+
+民众可通过大马气象局官方网站（https://www.met.gov.my/）、myCuaca手机应用程序及官方社交媒体平台，获取最新天气资讯。如有任何疑问，也可拨打气象局热线（1-300-22-1638），以获取进一步信息。
+
+
+---
+### 民进党填补署理主席职？ 朋光：交党领导层决定
+
+*2027-01-02 04:31｜Dawson*
+
+民进党高级副主席朋光曼吉表示，民进党党内悬空职位填补事宜，将交由党领导层根据既定内部程序作出决定。
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/WATERMARK-TVS-DO-NOT-DELETE-88.jpg?w=800&ssl=1&quality=75"></div>
+
+（古晋2日讯）民进党高级副主席拿督朋光曼吉表示，民进党党内悬空职位填补事宜，将交由党领导层根据既定内部程序作出决定。
+
+他是在古晋国际机场主持2027年新年及马来西亚旅游年迎宾活动后，针对民进党前署理主席拿督亨利吉纳辞职，以及其本身是否有意接任时，作出以上回应。
+
+他表示，任何悬空职位都必须提呈年度代表大会（AGM）讨论，之后才能作出相关决定。同时，他说，相关事宜将取决于党主席决定，包括是否召开有关会议。
+
+“任何悬空职位都必须交由年度代表大会决定。我目前并不清楚相关安排，这取决于党主席决定。”
+
+针对本身在党内职位，朋光曼吉表示，党内职务并非他最优先考虑事项，相比之下，他更重视履行人民代议士职责能力。
+
+他指出，目前首要任务是确保能够妥善履行人民责任，至于民进党党内职位填补事宜，则交由党领导层按照既定程序处理。
+
+
+---
+### 大马旅业表现亮眼 去年访客料破4000万
+
+*2027-01-02 04:27｜Dawson*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2024/08/PIXX-20240802-KL-ENVATO.jpg?w=800&ssl=1&quality=75"></div>
+
+（诗巫2日讯）马来西亚旅游业表现亮眼，预计2026年全年访客人次将突破4000万。数据显示，去年1月到11月，马来西亚已录得3951万访客人次。
+
+此外，国内旅游业同样表现强劲，截至2026年9月，国内访客人次已超过2亿2800万。
+
+马来西亚旅游局广告与数码旅游组主任莫哈末依扎尔指出，随着12月份数据还未敲定，预计全年访客人次将进一步提高。
+
+“我们还有12月份数据尚未纳入统计，预计全年游客人次将超过4000万。至于国内访客方面，截至第三季度，即9月份，我们已录得2亿2810万国内访客人次。”
+
+莫哈末依扎尔在周五于诗巫机场举行的2027年新年迎宾活动上，接受媒体访问时透露，以上数据是来自马来西亚统计局。
+
+配合新年庆祝活动，当局准备了800份纪念品礼包，赠送给搭乘四趟主要航班抵达的访客，航班分别来自吉隆坡、新加坡及柔佛新山。
+
+另外，砂旅游、艺术及文化部副部长拿督玛章仁伊也亲临现场，向抵达机场访客派发纪念品礼包。这项活动由马来西亚旅游局联同砂旅游单位合作举办，并同步在全国12个国际机场入境处展开。
+
+该倡议旨在迎接国际游客、国内访客，以及在新年第一天返国马来西亚公民，同时进一步扩大2026至2027马来西亚旅游年宣传活动影响力。我国放眼通过这项旅游推广活动，在2027年吸引4700万国际访客人次。
+
+
+---
+### 砂拓展国际旅游市场 力争吸引500万游客
+
+*2027-01-02 04:24｜Wee Sing Chia*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/WATERMARK-TVS-DO-NOT-DELETE-88.jpg?w=800&ssl=1&quality=75"></div>
+
+（古晋2日讯）砂拉越将进一步扩大国际旅游市场的宣传力度，以增加游客到访人数，并实现吸引500万名游客的目标。
+
+砂旅游、艺术及文化部长拿督朋光曼吉表示，去年砂拉越的游客到访人数从430万人增加至440万人。
+
+不过，他表示，砂游客人数仍未达到500万人的目标，因此有必要进一步拓展游客来源市场，实现市场多元化。
+
+他指出，开拓新兴市场的宣传工作至关重要，以减少对现有客源市场的依赖。这包括参与在柏林、伦敦及中国举行的国际旅游推广活动。
+
+“这也是为什么我们将参与稍后在柏林举行的柏林国际旅游交易会，以及在伦敦和中国举行的相关活动。”
+
+“我认为，文化特色也是我们应该积极推广的重点。就像我今天一样，我并没有穿上传统峇迪服饰，但当我出国访问时，即使是在我之前担任其他部门职务期间，我都会穿上马来西亚峇迪服饰。”
+
+朋光曼吉说，让他感到惊讶的是，当他出席晚宴时，当地人士都穿着各自的传统服饰。他认为，这正是我们应该积极推广的文化特色。
+
+他周五在古晋出席2027年新年庆祝活动暨2027年马来西亚旅游年宣传活动后，接受媒体访问时，如是表示。
+
+朋光曼吉表示，要将砂旅游产品推广至国际市场，必须配合更有效的市场营销策略，其中也包括本地美食产品的推广。
+
+“我们的美食文化同样如此。我们在这方面并不缺乏资源，但缺少的是完善的供应链。一般而言，我们很擅长推广产品，例如甜菜根，但接下来呢？我们必须进一步将这些产品推向市场，不仅局限于本地，也要拓展至国际市场。”
+
+他说，砂拉越应更充分地发挥本地美食、艺术及传统文化产品的优势，以吸引更多国际游客，进一步巩固砂拉越作为首选旅游目的地的地位，并借助2026至2027年马来西亚旅游年宣传活动，推动旅游业发展。
+
+
+---
 ### 元旦送暖 刘可杰与各族民众共庆新年
 
 *2027-01-02 04:18｜Wee Sing Chia*
@@ -20,11 +116,73 @@
 
 
 ---
+### Wanita cedera kereta terbabas, terbalik di Sibu
+
+*2027-01-01 08:07｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FNOOOOO-WATERMARK-2027-01-01T155453.174.jpg&q=75"></div>
+
+SIBU, 1 Jan: Seorang wanita berusia 59 tahun cedera selepas kereta dipandunya terbabas ke kawasan semak sebelum terbalik di bahu Jalan Kuari, di sini, petang tadi.
+
+Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak dalam kenyataan memaklumkan tujuh anggota dari Balai Bomba dan Penyelamat (BBP) Sungai Merah digerakkan ke lokasi selepas menerima panggilan kecemasan pada jam 2.47 petang.
+
+“Pasukan bomba tiba di lokasi lapan minit kemudian dan mendapati sebuah kereta terbabas ke kawasan semak di bahu jalan dalam keadaan terbalik.
+
+“Pasukan operasi menjalankan penilaian awal sebelum mengeluarkan mangsa dari kenderaan,” menurut kenyataan itu.
+
+Mangsa ditemukan dalam keadaan separa sedar dengan kecederaan serta pendarahan di bahagian muka.
+
+Wanita itu diberikan bantuan awal bagi menstabilkan keadaannya sebelum diserahkan kepada pasukan ambulans Kementerian Kesihatan Malaysia (KKM) untuk rawatan lanjut.
+
+
+---
+### Wanita, kanak-kanak lelaki maut dalam kemalangan di Sri Aman
+
+*2027-01-01 12:53｜TVS*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/NOOOOO-WATERMARK-2027-01-01T190540.560.jpg?w=800&ssl=1&quality=75"></div>
+
+SRI AMAN, 1 Jan: Seorang wanita dan kanak-kanak lelaki berusia enam tahun maut, manakala dua lagi cedera selepas kereta dinaiki mereka terbabit dalam kemalangan kendiri di Kampung Gua Dalam, Simanggang, di sini, hari ini.
+
+Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak dalam kenyataan memaklumkan mangsa yang maut ialah Hii Siew Ling, 34, dan Harry Toh Hong Xuan, enam tahun.
+
+“Pasukan bomba bertindak mengeluarkan mangsa perempuan (penumpang hadapan) yang tersepit menggunakan peralatan menyelamat sehingga berjaya dikeluarkan,” katanya.
+
+Pasukan dari Balai Bomba dan Penyelamat (BBP) Sri Aman menerima panggilan kecemasan pada jam 4.47 petang sebelum tiba di lokasi kejadian pada jam 5.18 petang.
+
+Kedua-dua mangsa disahkan meninggal dunia oleh petugas Kementerian Kesihatan Malaysia (KKM) sebelum diserahkan kepada polis untuk tindakan lanjut.
+
+Operasi membabitkan enam anggota bomba itu ditamatkan pada jam 6.40 petang.
+
+“Manakala mangsa yang cedera, iaitu seorang lelaki dewasa dan seorang kanak-kanak lelaki (umur 10 tahun), telah dibawa oleh ambulans KKM untuk tindakan lanjut,” katanya.
+
+
+---
+### 元首多次提醒强化治理 安华吁政府坚守诚信
+
+*2027-01-01 10:19｜Mui Chin Tay*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-9.25.50-PM-1.jpeg?w=800&ssl=1&quality=75"></div>
+
+（布城1日讯）首相拿督斯里安华指出，国家元首苏丹依布拉欣多次提醒昌明政府，必须加强国家治理，坚守诚信与问责原则。
+
+他称，政府应重视陛下的提醒，在履行对人民的责任时，始终恪守有关原则。
+
+“这是因为陛下深知，如果没有这样的提醒，社会就可能埋下分裂的种子。有人会为了自身利益行事，这势必削弱国家的力量，若国家的庞大财富不断流失和耗损，又有哪个国家能够撑得下去？”
+
+安华周四在布城出席2027年感恩祈福活动，并发表新年献词时，这么表示。
+
+他也希望人民为政府领导层祈祷，赋予他们力量，坚定不移地提升为国家服务的素质。
+
+安华同时呼吁全民，不分种族与宗教，共同肩负起维护国家和平与和谐的责任。
+
+
+---
 ### 四大社媒今起落实年龄验证 16岁以下禁开账号
 
 *2027-01-01 10:40｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-AFP-FACEBOOK-INSTAGRAM-YOUTUBE-TIKTOK.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-AFP-FACEBOOK-INSTAGRAM-YOUTUBE-TIKTOK.jpg&q=75"></div>
 
 （吉隆坡1日讯）脸书（Facebook）、Instagram、TikTok及YouTube今日起分阶段落实多层年龄验证措施（MLAV），确保只有年满16岁者，才能在大马注册或拥有个人社交媒体账号。
 
@@ -59,6 +217,34 @@ MCMC指出，未满16岁的儿童仍可在平台允许的情况下，无需登�
 为确保措施落实，MCMC将每月检查执行进度，并审阅平台提交的合规报告。未遵守规定的持牌社交媒体服务平台，可能面对相应的监管行动。
 
 MCMC表示，这项年龄验证措施也是落实儿童保护守则（CPC）的整体工作之一，要求持牌平台加强儿童网络安全，包括提供更安全的隐私设置、家长控制功能、防范不必要的互动，以及减少儿童接触有害内容。
+
+
+---
+### 安华证实国阵部长照常履职 阿末扎希除外
+
+*2027-01-01 10:24｜Mui Chin Tay*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/WATERMARK-TVS-DO-NOT-DELETE-89.jpg?w=800&ssl=1&quality=75"></div>
+
+（布城1日讯）尽管巫统尚未决定是否继续留在联邦政府，首相拿督斯里安华证实，国阵部长将如常履行职务，惟巫统主席拿督斯里阿末扎希除外。
+
+目前，已经有4名巫统部长，确认出席本月6日举行的本年度首次内阁会议。
+
+安华周四在布城出席2027年感恩祈福活动后，接受媒体访问时表示，他并不清楚巫统接下来的立场，但强调现有的内阁成员将继续各司其职。
+
+“我不清楚，巫统的事务不归我管，不过部长们将继续履行职务，包括来自巫统的部长。”
+
+不过，安华进一步解释，阿末扎希已经不是内阁成员，因此不包括在内。
+
+较早前，政府首席秘书丹斯里山苏阿兹里发文告指出，4名巫统部长已经确认出席今年首场内阁会议。
+
+他们分别是国防部长拿督斯里莫哈末卡立、掌管法律及体制改革事务的首相署部长拿督斯里阿莎丽娜、投资、贸易及工业部长拿督斯里佐哈里阿都甘尼，以及种植及原产业部长拿督斯里诺莱妮。
+
+由安华主持的内阁会议，预计将聚焦经济课题，以及加强国家治理与行政管理。
+
+安华在去年12月29日宣布内阁小改组后，给予国阵部长期限，要求他们最迟在去年12月31日敲定各自在内阁的去留。
+
+不过，巫统决定在本月9日召开的特别代表大会上，敲定党的最终立场。
 
 
 ---
@@ -129,96 +315,6 @@ MCMC表示，这项年龄验证措施也是落实儿童保护守则（CPC）的�
 至于昆明方面，他指出，古晋与昆明早在14年前便签署谅解备忘录，虽然尚未正式签署友好城市协议，但双方多年来一直保持密切交流。
 
 黄鸿圣强调，城市合作不能只停留在旅游及互访，更重要的是建立商业联系，创造实际经济效益。
-
-
----
-### 安华证实国阵部长照常履职 阿末扎希除外
-
-*2027-01-01 10:24｜Mui Chin Tay*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/WATERMARK-TVS-DO-NOT-DELETE-89.jpg?w=800&ssl=1&quality=75"></div>
-
-（布城1日讯）尽管巫统尚未决定是否继续留在联邦政府，首相拿督斯里安华证实，国阵部长将如常履行职务，惟巫统主席拿督斯里阿末扎希除外。
-
-目前，已经有4名巫统部长，确认出席本月6日举行的本年度首次内阁会议。
-
-安华周四在布城出席2027年感恩祈福活动后，接受媒体访问时表示，他并不清楚巫统接下来的立场，但强调现有的内阁成员将继续各司其职。
-
-“我不清楚，巫统的事务不归我管，不过部长们将继续履行职务，包括来自巫统的部长。”
-
-不过，安华进一步解释，阿末扎希已经不是内阁成员，因此不包括在内。
-
-较早前，政府首席秘书丹斯里山苏阿兹里发文告指出，4名巫统部长已经确认出席今年首场内阁会议。
-
-他们分别是国防部长拿督斯里莫哈末卡立、掌管法律及体制改革事务的首相署部长拿督斯里阿莎丽娜、投资、贸易及工业部长拿督斯里佐哈里阿都甘尼，以及种植及原产业部长拿督斯里诺莱妮。
-
-由安华主持的内阁会议，预计将聚焦经济课题，以及加强国家治理与行政管理。
-
-安华在去年12月29日宣布内阁小改组后，给予国阵部长期限，要求他们最迟在去年12月31日敲定各自在内阁的去留。
-
-不过，巫统决定在本月9日召开的特别代表大会上，敲定党的最终立场。
-
-
----
-### Wanita cedera kereta terbabas, terbalik di Sibu
-
-*2027-01-01 08:07｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FNOOOOO-WATERMARK-2027-01-01T155453.174.jpg&q=75"></div>
-
-SIBU, 1 Jan: Seorang wanita berusia 59 tahun cedera selepas kereta dipandunya terbabas ke kawasan semak sebelum terbalik di bahu Jalan Kuari, di sini, petang tadi.
-
-Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak dalam kenyataan memaklumkan tujuh anggota dari Balai Bomba dan Penyelamat (BBP) Sungai Merah digerakkan ke lokasi selepas menerima panggilan kecemasan pada jam 2.47 petang.
-
-“Pasukan bomba tiba di lokasi lapan minit kemudian dan mendapati sebuah kereta terbabas ke kawasan semak di bahu jalan dalam keadaan terbalik.
-
-“Pasukan operasi menjalankan penilaian awal sebelum mengeluarkan mangsa dari kenderaan,” menurut kenyataan itu.
-
-Mangsa ditemukan dalam keadaan separa sedar dengan kecederaan serta pendarahan di bahagian muka.
-
-Wanita itu diberikan bantuan awal bagi menstabilkan keadaannya sebelum diserahkan kepada pasukan ambulans Kementerian Kesihatan Malaysia (KKM) untuk rawatan lanjut.
-
-
----
-### 元首多次提醒强化治理 安华吁政府坚守诚信
-
-*2027-01-01 10:19｜Mui Chin Tay*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-9.25.50-PM-1.jpeg?w=800&ssl=1&quality=75"></div>
-
-（布城1日讯）首相拿督斯里安华指出，国家元首苏丹依布拉欣多次提醒昌明政府，必须加强国家治理，坚守诚信与问责原则。
-
-他称，政府应重视陛下的提醒，在履行对人民的责任时，始终恪守有关原则。
-
-“这是因为陛下深知，如果没有这样的提醒，社会就可能埋下分裂的种子。有人会为了自身利益行事，这势必削弱国家的力量，若国家的庞大财富不断流失和耗损，又有哪个国家能够撑得下去？”
-
-安华周四在布城出席2027年感恩祈福活动，并发表新年献词时，这么表示。
-
-他也希望人民为政府领导层祈祷，赋予他们力量，坚定不移地提升为国家服务的素质。
-
-安华同时呼吁全民，不分种族与宗教，共同肩负起维护国家和平与和谐的责任。
-
-
----
-### Wanita, kanak-kanak lelaki maut dalam kemalangan di Sri Aman
-
-*2027-01-01 12:53｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FNOOOOO-WATERMARK-2027-01-01T190540.560.jpg&q=75"></div>
-
-SRI AMAN, 1 Jan: Seorang wanita dan kanak-kanak lelaki berusia enam tahun maut, manakala dua lagi cedera selepas kereta dinaiki mereka terbabit dalam kemalangan kendiri di Kampung Gua Dalam, Simanggang, di sini, hari ini.
-
-Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak dalam kenyataan memaklumkan mangsa yang maut ialah Hii Siew Ling, 34, dan Harry Toh Hong Xuan, enam tahun.
-
-“Pasukan bomba bertindak mengeluarkan mangsa perempuan (penumpang hadapan) yang tersepit menggunakan peralatan menyelamat sehingga berjaya dikeluarkan,” katanya.
-
-Pasukan dari Balai Bomba dan Penyelamat (BBP) Sri Aman menerima panggilan kecemasan pada jam 4.47 petang sebelum tiba di lokasi kejadian pada jam 5.18 petang.
-
-Kedua-dua mangsa disahkan meninggal dunia oleh petugas Kementerian Kesihatan Malaysia (KKM) sebelum diserahkan kepada polis untuk tindakan lanjut.
-
-Operasi membabitkan enam anggota bomba itu ditamatkan pada jam 6.40 petang.
-
-“Manakala mangsa yang cedera, iaitu seorang lelaki dewasa dan seorang kanak-kanak lelaki (umur 10 tahun), telah dibawa oleh ambulans KKM untuk tindakan lanjut,” katanya.
 
 
 ---
@@ -355,27 +451,3 @@ Operasi membabitkan enam anggota bomba itu ditamatkan pada jam 6.40 petang.
 其中，838万名每月SARA受惠者共使用78亿2000万令吉，另有2147万名国人通过全民SARA计划使用20亿8000万令吉。
 
 两项计划的受惠者使用率分别达98%及96%。
-
-
----
-### 安华：无惧全球动荡 大马以稳健经济告别2026
-
-*2027-01-01 03:51｜Siaw Yan*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-35-1.png&q=75"></div>
-
-（吉隆坡1日讯）首相拿督斯里安华指出，尽管面对全球地缘政治动荡及能源危机，大马经济依然保持稳健，为2026年画下句点。
-
-他说，经过3年奠定基础及落实改革，政府在2026年得以将更多经济增长成果及国家节省的开支回馈人民。
-
-“迈入2027年及未来，我们必须拥有更远大的目标。除了减轻人民负担，我们也要提升人民生活水平、增加家庭收入，并确保每一名大马子民都有机会创造更美好的未来。”
-
-安华通过社交媒体发表新年献词时，如是指出。
-
-安华表示，昌明政府将继续协助面对生活费压力的家庭，为劳动者争取更合理的薪资，同时扩大年轻人在教育、就业及创业方面的机会。
-
-与此同时，他强调，政府必须完成已启动的体制改革，并以更坚定的态度打击贪污、资源流失及滥权行为，确保国家资源真正用于造福人民。
-
-安华指出，随着政府迈入本届执政任期的最后一年，他与昌明政府团队将竭力履行职责，为下一代留下一个更加公平、繁荣及有尊严的马来西亚。
-
-“我们将继续仰望高远目标，同时脚踏实地。2027年新年快乐！我们将继续为大马及全体人民努力奋斗。”

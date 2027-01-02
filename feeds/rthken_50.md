@@ -1,3 +1,63 @@
+### Second attack wave starts after targeting of Khamenei
+
+*2027-01-02 15:11*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883755_1_20270102145708.jpg&q=75"></div>
+
+Rescuers work at a building in Tehran that was hit in a wave of US-Israeli strikes. Photo: Handout via Reuters
+
+US President Donald Trump told the New York Times the new US attacks on Iran targeted a meeting involving Iranian supreme leader Mojtaba Khamenei and the head of the country's Revolutionary Guards Corp. In a 15-minute interview with the newspaper, Trump was quoted as saying there was a "50-50, maybe 70-30" chance both top Iranian officials were killed. "We'll know maybe within 24 or 48 hours we'll find out," he said, adding he would know "when the body comes out", the Times reported. Khamanei's father Ayatollah Ali Khamenei and other top officials were killed during major strikes during the first day of the US-Israeli war on February 28, which also injured the son, who has not been seen publicly since. On the first round of the latest strikes, Iran said they killed its former chief nuclear negotiator Saeed Jalili and targeted its Fordo atomic site. Iran's Atomic Energy Organisation said the Fordo nuclear site, which was hit by US strikes in June 2025, was attacked again during a new wave of strikes on Saturday. The deputy secretary of the Supreme National Security Council, Ali Bagheri Kani, was killed in attacks early on Saturday, the semi-official Tasnim news agency reported. Iranian Red Crescent Society chief Pirhossein Kolivand said on Saturday that at least 27 of Iran's 31 provinces were targeted in renewed US and Israeli strikes, including residential areas. Iran's Revolutionary Guard warned oil tankers on Saturday against berthing at terminals in the Gulf and Sea of Oman, saying that ports allowing ships to dock will be targeted. "From 5pm Tehran time today (1330 GMT), January 2, 2027, oil tankers are prohibited from berthing at oil terminals in the Persian Gulf and the Sea of Oman," state television quoted the Guards as saying. "Any oil terminal that violates this prohibition will be a legitimate target for us." The escalation came as Trump told the Times he was no longer interested in negotiating. "I've negotiated with them. I've given them every chance. I'm not really looking for negotiations. We're not looking for a deal," he was quoted as saying. Instead, he said he wanted "victory" but did not specify what he means by this, the paper said. Trump was speaking as the United States and Israel launched a major new wave of strikes across Iran on Saturday, drawing retaliatory barrages from Tehran and forcing it to call for an "emergency meeting" at the UN Security Council. "Iran called for an emergency meeting to address this aggression and flagrant breach of the peace and take immediate action to end the aggression and ensure full accountability for those responsible," Tehran's permanent mission to the United Nations in New York wrote on X. Iranian President Masoud Pezeshkian accused the United States and Israel of trying to "subjugate" his country by force. The toll on the ground has been widespread, with Fars province's deputy governor Ahmad Ahmadizadeh saying at least 13 people were killed and 20 others wounded. In Israel, 108 people had sustained mild injuries as they rushed to take shelter, with 67 of them needing hospital treatment, according to Israel's Magen David Adom emergency rescue service. In Dubai, an Indian national was killed and two people were wounded when debris from an air defence interception fell on a building in the Nad Al Sheba area. In Iraq, government-aligned Hashed al-Shaabi forces, or Popular Mobilisation Forces, updated its figures to say 10 members had been killed and 10 wounded in strikes targeting several sites in Iraq. In the strikes, the headquarters of their chief of staff in Baghdad had been targeted, killing four, while strikes on homes and on the headquarters of their 19th and 13th brigades killed three, along with three others who died in an attack in Karbala. Two explosions were also heard near Erbil international airport in Iraq's autonomous Kurdistan region on Saturday. Thick smoke could be seen rising from the airport, which hosted American forces during their now-concluded mission against Islamic State group and has been repeatedly targeted during the Middle East war. The United States has also ordered all embassy and consulate staff in Israel, Saudi Arabia, Qatar, Kuwait, Bahrain, Jordan and the UAE to shelter in place. British Prime Minister Andy Burnham urged Trump to consider "all alternatives" to resuming the war against Iran as the two leaders spoke Friday, the premier's office said. "The Prime Minister pressed for all alternatives to military action in the region to be considered and reiterated the need for Iran to engage in meaningful diplomacy," a Downing Street spokeswoman said. (Agencies)
+
+
+---
+### Hotel, catering, tourism hopes up for Lunar New Year
+
+*2027-01-02 14:27*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883759_1_20270102132025.jpg&q=75"></div>
+
+Appearing on the programme are, from left, Alan Chan, Simon Wong and Timothy Chui. Photo courtesy of Commercial Radio
+
+Tourism and catering leaders expect an uptick in business in the coming Lunar New Year period, following promising turnover during the Christmas and New Year holidays that saw hotels report near 90 percent occupancy rates. Speaking on Commercial Radio on Saturday, lawmaker and Miramar Group chief operating officer Alan Chan said he expects stronger hotel bookings over the Lunar New Year, noting that with the holiday beginning on a weekend, more mainlanders are likely to opt for short-haul stays. "During these few days, room rates will definitely be high and good," he said. Chan noted that his group's hotels saw near-full occupancy over the Christmas holiday. "Christmas occupancy at our hotels in Tsim Sha Tsui and Causeway Bay reached 92 percent and was basically full at 95 percent in Causeway Bay." However, Chan pointed out that the hotel sector had yet to fully recover to pre-pandemic levels in terms of full year average room rates. With Lunar New Year's Eve falling on February 5, a Friday, he said mainland holiday scheduling would leave slightly fewer consecutive days off than in previous years, shifting demand toward short-haul destinations such as Hong Kong and Macao, from places like Southeast Asia, South Korea or Japan. Speaking on the same programme, Hong Kong Tourism Association executive director Timothy Chui noted that recent additions of direct mainland stops to the high-speed rail, which bring the total to 135 in the first quarter of 2027, would be a "huge help" in encouraging more mainland visitors to travel to the city. Hong Kong Federation of Restaurants and Related Trades president, Simon Wong, said eateries had seen business that was among the "best in recent years" over the New Year holiday period and forecast a 15 percent year-on-year increase in catering revenue over Lunar New Year, with bookings already well underway. "Looking at the current booking situation, it is quite ideal – many reunion dinners and spring banquets have already been booked, one after another, by companies and family customers," he said. "Catering will naturally shift to Chinese restaurants being busy for the Lunar New Year, being a traditional Chinese festival where family and corporate banquets all cluster together. "We're already seeing many companies booking reunion dinners, with some restaurants being fully booked."
+
+
+---
+### Bicycling worker killed by truck in Tsing Yi steelyard
+
+*2027-01-02 13:11*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883758_1_20270102121646.jpg&q=75"></div>
+
+Police have arrested the 48-year-old heavy goods vehicle driver on suspicion of dangerous driving causing death. File photo: RTHK
+
+A steelyard worker died on Saturday after being hit by a heavy goods vehicle in Tsing Yi while riding a bicycle. Police said the incident occurred around 8 am at a steel yard on Sai Tso Wan Road. The 57-year-old man was declared dead at Yan Chai Hospital. A 48-year-old driver has been arrested on suspicion of dangerous driving causing death.
+
+
+---
+### Workers suffer burns in Kwai Chung industrial accident
+
+*2027-01-02 13:08*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883756_2_20270102124402.jpg&q=75"></div>
+
+Police and fire services officers respond at the site of the industrial accident in Kwai Chung. Photo: RTHK
+
+Two workers have suffered burns in an industrial accident in Kwai Chung, police said on Saturday. Officers said the incident happened around 11 am on Wing Kei Road near Kerry Cargo Centre, where workers were excavating the road to maintain a gas pipe. The two workers are being treated at Princess Margaret Hospital. Officers say a third worker felt unwell from shock.
+
+
+---
+### Seventy evacuated as fire hits Kwai Chung estate unit
+
+*2027-01-02 13:03*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883753_1_20270102112029.jpg&q=65"></div>
+
+Police say an overheated electric blanket may have caused the fire. Photo: RTHK
+
+Around 70 residents were evacuated from a public housing block on Saturday morning after a fire broke out at Cho Yiu Chuen in Kwai Chung. Police received reports of the blaze at around 5.45 am, with thick smoke billowing from a unit at the 38-storey Kai Hang Lau. The fire was extinguished in about half an hour, and no one was injured. Police believe the fire is not suspicious and was caused by an overheated electric blanket.
+
+
+---
 ### ‘Flu activity to stay high until after Lunar New Year’
 
 *2027-01-02 11:37*
@@ -545,63 +605,3 @@ China will continue to suspend tariffs on certain Canadian agricultural and seaf
 The Hang Seng Index edged up 49 points, or 0.2 percent, to end at 22,773 on the last day of 2026. File photo: RTHK
 
 Hong Kong stocks ended on Thursday with a small gain but closed out the year more than 11 percent lower as it was weighed by Sino-US tensions and geopolitical concerns. The Hang Seng Index edged up 49 points, or 0.2 percent, to end at 22,773 but was down 11.15 percent from its close at the end of 2025. The tech index also ended up, inching three points, or 0.09 percent, higher to 3,528, while the China Enterprises Index rose 21 points, or 0.28 percent, to 7,753. The Hang Seng Index's loss for the year mirrored those of mainland markets but was in stark contrast to others elsewhere in the region. China's blue-chip CSI300 index is set for a 15 percent drop for the year while Japan's Nikkei ended the year with a 21 percent gain and South Korea's Kospi clocked a 23 percent increase. The Nikkei and Kospi were lifted by the AI rally but have lately faltered as optimism has given way to increasing concerns over massive debt-fuelled spending, rising funding costs and tighter chip export curbs, with recent troubles at chipmaker Nvidia also weighing. Investors are also anxious about a slew of cyberattacks across the globe as advanced AI tools make it easier for hackers to identify software vulnerabilities, accelerate attacks and target a broader range of companies. (AFP & Reuters)
-
-
----
-### 20 evacuated as Fanling warehouse catches fire
-
-*2026-12-31 12:32*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883504_3_20261231155906.jpg&q=75"></div>
-
-The building owner told police that no one was inside when the fire started. Photo: RTHK
-
-A fire broke out at a warehouse in Fanling on Thursday morning, prompting police to evacuate about 20 people from the surrounding area. Officers were alerted at around 11am to the building blaze in Kwan Tei North Village. The building owner told officers that no one was inside when the fire started. Preliminary findings suggest the blaze was caused by a short circuit. Photos shared online showed black smoke billowing from the building. According to the Fire Services Department, the building measures roughly 25 metres by 25 metres. Firefighters are battling the blaze with one hose line and a breathing apparatus team. People affected by the smoke are urged to close their doors and windows and remain calm.
-
-
----
-### Per capita waste disposal hits 10-year low
-
-*2026-12-31 12:23*
-
-Hong Kong’s daily municipal solid waste disposal per person fell to its lowest level in a decade in 2025, while th...
-
-Hong Kong’s daily municipal solid waste disposal per person fell to its lowest level in a decade in 2025, while the recovery rate rose for the fifth year in a row, the Environmental Protection Department said on Thursday. Speaking on RTHK’s Backchat programme, Steve Wong, the department’s acting deputy director for waste reduction, said the proportion of municipal solid waste recovered rose for the fifth year in a row, from 34 percent in 2024 to 35 percent in 2025. The amount of food waste thrown away fell by 5.1 percent, while plastic waste disposal dropped by 3.1 percent. Wong attributed the declines in part to the expansion of community recycling outlets and food waste collection services. He said more than 140 companies had taken part in a government scheme to cut back on packaging. “Approximately 13,000 tons of packaging materials have been reduced in total, which is equivalent to the weight of about 900 double-decker buses,” he said. Wong said the government is also expanding recycling at pick-up points so customers could leave packaging there for collection. Meanwhile, the total amount of construction waste generated in 2025 increased 0.6 percent from 2024 to an average of about 50,826 metric tons per day. The amount sent to landfills rose 3.6 percent year over year, slightly lower than the approximately six percent rise recorded in 2024. He said more than 90 percent of construction waste was recovered, with suitable materials either reused or stored for future projects such as reclamation. Wong also pointed out that Hong Kong’s first waste-to-energy plant, I.PARK1, had treated about 480,000 tonnes of waste since trial operations began in December last year. Wong said the second plant is expected to come on stream in the early 2030s. He estimated that once both plants were fully operational, they could treat a combined 9,000 tonnes of municipal solid waste a day and help the city to meet its goal of ending its reliance on landfills by 2035.
-
-
----
-### Musk says 'dispute with Anthropic resolved rapidly'
-
-*2026-12-31 12:16*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883497_1_20261231113033.jpg&q=75"></div>
-
-SpaceX engineers reportedly used Anthropic's models to train their own AI system, leading SpaceX to suspend access to Claude. Image: Reuters
-
-Elon Musk said he had briefly cut off access to Anthropic's AI models at SpaceX and Tesla over a dispute involving "tainted data", following a report that his space and artificial intelligence company had covertly used the technology behind Claude to train its Grok system. The New York Times reported on Wednesday that SpaceX engineers had used Anthropic's models to train their own competing AI system, prompting complaints from the startup and leading SpaceX to suspend employee access to Claude. Tesla employees also lost access to Anthropic's technology around the same time, the report said. It added that SpaceX had used Anthropic's models to improve Grok for more than a year, finding new workarounds each time its access was cut off. "The dispute with Anthropic was resolved rapidly in a common sense way and I restored access within a few days," Musk wrote in a post on X on Wednesday. He also said Tesla had signed a long-term agreement to use Anthropic's technology last week and described the relationship between the companies as "very positive". The dispute highlights the complex ties between Musk's companies and Anthropic, which compete in the AI race while also relying on each other as suppliers. SpaceX has a deal worth up to US$120.5 billion to provide Anthropic with cloud-computing capacity through 2029, a key revenue driver for its xAI division, whose models have lagged behind leading systems from Anthropic and OpenAI. Shares of SpaceX fell more than three percent while Anthropic rose about one percent. (Reuters/AFP)
-
-
----
-### 2027 a pivotal year for Hong Kong: CE
-
-*2026-12-31 12:11*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883505_1_20261231115606.jpg&q=75"></div>
-
-John Lee says Hong Kong will reach new heights with the country’s support. File photo: RTHK
-
-Chief Executive John Lee on Thursday said 2027 holds profound significance for Hong Kong, as it marks the 30th anniversary of the establishment of the SAR and the final year of the current administration. In a New Year message published in the Bauhinia Magazine, Lee said the coming year will be a pivotal one for the advancement of Hong Kong's first five-year plan, ensuring the SAR's alignment with the national 15th Five-Year Plan. Lee expressed three hopes for the new year, including fully and accurately implementing the "One Country, Two Systems" principle and upholding the principle of patriots administering Hong Kong to better coordinate development and security, and ensure the city's stability. He said the government would work with various sectors in the SAR to host events celebrating the SAR's 30th anniversary while stepping up patriotic education. The authorities would also continue to tell good stories of Hong Kong and the nation, he added. Lee also expressed the hope that the city could implement plans set out in the city's first five-year plan, consolidating its traditional advantages while enhancing new drivers for development to better align with national strategies and promote the high-quality development of Hong Kong. In the coming year, the government will translate its medium- to long-term development blueprint into concrete actions to further consolidate and enhance the city's status as an international financial, shipping, and trade centre, as well as a global aviation hub, he said. Hong Kong will also develop an international innovation and technology centre and a hub for global high-end talent, accelerate the construction of the Northern Metropolis and participate in the development of the Greater Bay Area, he added. Lee went on to say that the authorities would unite all sectors of society and continue reforms so that people can benefit from the city's development. He said the SAR, with the nation's support and efforts made by various sectors, will take on new responsibilities and achieve new accomplishments.
-
-
----
-### Longer hours at crossings to cope with travel rush
-
-*2026-12-31 12:01*
-
-With various large-scale New Year's Eve events planned for the city, authorities said they expect outbound passenge...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883496_1_20261231120150.jpg&q=75"></div>
-
-The Lo Wu crossing will operate until 3am on Friday. File photo: RTHK
-
-With various large-scale New Year's Eve events planned for the city, authorities said they expect outbound passenger traffic at cross-boundary crossings to peak during 1am to 2am on Friday. Chief Transport Officer (Boundary/Projects) Ian Tsang told an RTHK programme on Thursday that SAR and Guangdong authorities have agreed to extend the opening hours of a number of checkpoints to cater to higher demand. Lo Wu will operate until 3am and Shenzhen Bay will open overnight. Public transport will also make adjustments accordingly. Several MTR lines, for example, will run overnight. Tsang urged revellers to make use of public transport as they usher in the new year. "Members of the public can take the East Rail Line to cross the border at Lo Wu after watching the fireworks or concerts," he said. "Other boundary-control points will step up their cross-boundary services accordingly, which together will hopefully handle the peak travel rush back to the mainland." He also reminded the public to refrain from using illegal cross-boundary hire cars. Eddie Choi, chairman of Hong Kong Non-franchised Bus Association, told the same programme that there will be more pick-up points in Kowloon for cross-boundary coaches, and service would be increased to help facilitate passenger clearance. He hopes to keep the waiting time for coaches under 20 minutes.

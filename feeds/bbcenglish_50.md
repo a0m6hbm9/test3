@@ -8,7 +8,7 @@ The president has launched major military actions in Cuba and Iran just days bef
 ---
 ### What we know about US and Israel's latest strikes on Iran
 
-*2027-01-02 03:30*
+*2027-01-02 07:20*
 
 US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.
 
@@ -16,33 +16,41 @@ US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most 
 ---
 ### Burnham urged alternative to Iran strikes in Trump call, No 10 says
 
-*2027-01-01 23:42*
+*2027-01-02 07:20*
 
 BBC News has been told British bases were not used in the US strikes on Friday evening.
 
 
 ---
-### 'We're hearing sirens sound' - BBC reporter in Jerusalem
+### We're hearing sirens and seeing flares: BBC reporter in Jerusalem
 
-*2027-01-02 00:42*
+*2027-01-02 05:01*
 
-The BBC's Shaimaa Khalil says alerts have been sent to people in Israel, warning of the possibility of incoming missiles.
+Iran has vowed a response to US-Israel strikes and air raid sirens have been heard across Israel.
 
 
 ---
 ### Storm Eric brings snow and ice for parts of the UK
 
-*2027-01-02 03:28*
+*2027-01-02 07:05*
 
-New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption.
+Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said.
 
 
 ---
-### Energy bills rise for millions as price cap jumps by 26%
+### David Miliband says 2027 'shaping up to be year of living dangerously'
 
-*2027-01-01 10:43*
+*2027-01-02 06:01*
 
-Regulator Ofgem's new price cap has now taken effect, pushing up the cost of domestic energy by 26% for those on variable tariffs in England, Scotland and Wales.
+The former UK foreign secretary says "no one is really in charge", pointing to the US strike against Cuba and Russia's invasion of Ukraine.
+
+
+---
+### Traitors series 5 reviews: 'A delightfully chaotic start' but is novelty 'wearing off'?
+
+*2027-01-02 05:27*
+
+The opener of the latest series has attracted positive reviews from critics.
 
 
 ---
@@ -75,14 +83,6 @@ The couple have been in a relationship for a number of years but had not previou
 *2027-01-01 21:47*
 
 Air raid alerts are sounding again in Kyiv after the 48-hour ceasefire ended.
-
-
----
-### Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say
-
-*2027-01-01 22:20*
-
-There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.
 
 
 ---
@@ -120,7 +120,7 @@ A remarkable solar eclipse, summer shooting stars and an unusually low full Moon
 ---
 ### The Papers: 'Nigel weds in secret' and 'Power struggle over oil'
 
-*2027-01-01 23:21*
+*2027-01-02 05:49*
 
 Nigel Farage's nuptials and continuing concerns over the energy sector feature on many front pages.
 
@@ -142,11 +142,11 @@ The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on th
 
 
 ---
-### Littler to face Humphries in huge semi-final clash
+### Littler to face Humphries in titanic semi-final tie
 
 *2027-01-02 00:03*
 
-Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.
+Luke Littler beats Rob Cross to set-up a huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.
 
 
 ---
@@ -160,9 +160,17 @@ The performance has stirred controversy because Myanmar's government has been la
 ---
 ### Five-year-old boy dies in parents' arms after developing sepsis
 
-*2027-01-01 21:48*
+*2027-01-02 07:14*
 
 Archer Silver, from Wrexham, was diagnosed with sepsis and type 1 diabetes after having a mild fever.
+
+
+---
+### Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say
+
+*2027-01-01 22:20*
+
+There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.
 
 
 ---
@@ -187,14 +195,6 @@ His bandmates paid tribute, saying "there are no words to express the depth of o
 *2027-01-01 15:33*
 
 A man in his 30s is being questioned by detectives over the incident in the early hours in Stockport.
-
-
----
-### Brazilian footballer dies after suffering head injury in training
-
-*2027-01-01 19:08*
-
-Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.
 
 
 ---
@@ -234,7 +234,7 @@ A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome
 
 *2027-01-01 23:51*
 
-Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?
+Defeat by Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?
 
 
 ---
@@ -246,24 +246,32 @@ Leeds United striker Dominic Calvert-Lewin says that his family received death t
 
 
 ---
+### 'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach
+
+*2027-01-02 06:33*
+
+Cesc Fabregas was 16 when he joined Arsenal at the start of a glittering playing career. Now he is one of Europe's best young coaches.
+
+
+---
+### The sidearm men - meet England's secret weapons
+
+*2027-01-02 06:41*
+
+How sidearm specialists Saurabh Ambatkar and Aalim Ansari are helping England on a Test tour for the first time.
+
+
+---
+### Raducanu helps GB win on her return from injury
+
+*2027-01-02 06:59*
+
+Emma Raducanu returns from a near-seven month injury lay-off to help Great Britain start their United Cup campaign with a clean sweep against France.
+
+
+---
 ### Leeds beat struggling Everton to jump into top four
 
 *2027-01-01 22:39*
 
 Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes.
-
-
----
-### Key man Rice is Arsenal's 'thermostat', says Arteta
-
-*2027-01-01 23:17*
-
-Arsenal manager Mikel Arteta says midfielder Declan Rice is the "thermostat" of the team.
-
-
----
-### Patterson-White can handle decider - Atkinson
-
-*2027-01-01 12:36*
-
-Liam Patterson-White can handle the prospect of making his Test debut in England’s series decider against South Africa, says Gus Atkinson.

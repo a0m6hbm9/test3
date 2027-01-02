@@ -26,29 +26,33 @@
 
 
 ---
-### 能源与自然资源部长表示土耳其将坚定推进石油和天然气勘探工作
+### 土耳其外交部强烈谴责以色列对加沙的袭击
 
-*2027-01-01 12:57*
+*2027-01-02 07:26*
 
-部长表示：“我们的目标是将土耳其石油公司（Türkiye Petrolleri）打造成一家日产100万桶石油和天然气的公司，使其跻身全球屈指可数的企业之列。”
+以色列在加沙地带各地发动的袭击造成至少19名巴勒斯坦人死亡。此前一名伤者也不幸身亡，使新年首日的死亡人数升至20人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2027%2F01%2F01%2F6b3772ed705b9c17a2668835%2Foriginal%2Fcd8925d0-88f2-478e-89d7-253cfc960b0c-1798796013017.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2027/01/01/6b38090cdf6c7f86757fd750/original/818c4517-77dd-4d05-99f1-2181b3c26d40-1798834444711.jpg?w=1200&ssl=1&quality=75"></div>
 
-土耳其能源和自然资源部长阿尔帕斯兰·巴伊拉克塔尔表示，土耳其将坚定不移地在国内外开展石油和天然气勘探活动。他说：“我们在黑海取得了成果，在其他地区也会取得成果。”
+土耳其外交部在一份声明中表示，土耳其“以最强烈的措辞”谴责以色列近期在加沙发动的袭击。
 
-据土耳其能源和自然资源部发布的消息，巴伊拉克塔尔通过视频会议与在土耳其各地及海外工作的团队通话，迎接新年的到来。
+最近的袭击造成众多平民死亡，其中包括妇女和儿童。
 
-巴伊拉克塔尔听取了从黑海到加巴尔、从巴基斯坦到索马里等多地现场工作情况的汇报，并向各团队下达了新年的首批指示。
+土耳其方面表示，尽管已经停火，巴勒斯坦人仍面临死亡威胁。
 
-巴伊拉克塔尔表示，在迎接新年之际，工作人员在土耳其各地坚守岗位，以保障能源供应安全。他说：“在能源和自然资源部协调下，我们的下属及相关机构、21家电力分销公司，以及在1038个居民点运营的73家天然气分销公司，共有超过2.5万名人员和8000多辆车辆在现场开展工作。”
+声明警告称，以色列不断升级的无差别袭击破坏了国际社会全面落实加沙和平计划的努力，并进一步加剧地区不稳定。
 
-巴伊拉克塔尔与位于黑海萨卡里亚气田的“奥斯曼·加济”浮式生产平台取得联系。他表示，随着该平台今年投入使用，黑海天然气产量将翻一番。
+土耳其外交部说：“尽管已经停火，我们在加沙的兄弟姐妹仍被迫生活在持续的死亡威胁之下，这是不可接受的。”
 
-巴伊拉克塔尔表示，土耳其以天然气储气设施100%的储满率迎接新年，并祝愿工作人员今年为保障土耳其天然气供应安全作出贡献的工作取得成功。
+声明还说，以色列在当地的行动与其“关于和平的言辞形成鲜明对比”，并呼吁立即停止袭击。
 
-巴伊拉克塔尔还与正在巴基斯坦领海收集地震数据的“奥鲁奇·雷斯”号地震勘探船连线，了解了正在进行的工作。
+周五，以色列对加沙各地发动的袭击造成至少19名巴勒斯坦人死亡，另有一人因此前所受伤势不治身亡，使元旦当天的死亡人数升至20人。
 
-巴伊拉克塔尔强调，土耳其过去10年在勘探活动方面取得的进展令人自豪。他说：“如今，凭借由我们自己的工程师设计的地震勘探船，我们已经具备不仅在‘蓝色国土’，而且在世界各地开展作业的能力。希望我们能将这一能力提升到更高水平。”
+在最新一轮袭击中，以色列同时对加沙中部和北部发动空袭，造成两名巴勒斯坦人死亡。
+
+医护人员表示，其中一次空袭的目标是代尔拜拉赫以东的一辆汽车，另一次袭击的目标是加沙北部杰巴利耶难民营内的一名巴勒斯坦人。
+
+死者还包括巴勒斯坦急救人员瓦利德·哈利利及其六名家人。
 
 
 ---
@@ -656,8 +660,6 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 土耳其外交部长菲丹就伊斯坦布尔举行的声援巴勒斯坦活动发布帖文
 
-能源与自然资源部长表示土耳其将坚定推进石油和天然气勘探工作
-
 有关负责人在台上宣布，共有67万人参加了此次集会。
 
 
@@ -678,9 +680,33 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 土耳其“可汗”战机成功完成34分钟试飞再创新里程碑
 
-能源与自然资源部长表示土耳其将坚定推进石油和天然气勘探工作
-
 “土耳其外交政策以及土耳其在巴勒斯坦问题上立场的基础，是今天在加拉塔大桥上体现出的正义观念和团结精神。今后，我们将一如既往地把我国人民的良知和责任意识视为外交的主要支柱之一，继续在各个平台支持巴勒斯坦人民的正义斗争。这一意志绝不动摇、这一呼声绝不沉默直到巴勒斯坦获得自由，这场斗争将坚定地继续下去。”
+
+
+---
+### 能源与自然资源部长表示土耳其将坚定推进石油和天然气勘探工作
+
+*2027-01-01 12:57*
+
+部长表示：“我们的目标是将土耳其石油公司（Türkiye Petrolleri）打造成一家日产100万桶石油和天然气的公司，使其跻身全球屈指可数的企业之列。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2027%2F01%2F01%2F6b3772ed705b9c17a2668835%2Foriginal%2Fcd8925d0-88f2-478e-89d7-253cfc960b0c-1798796013017.jpg&q=75"></div>
+
+土耳其能源和自然资源部长阿尔帕斯兰·巴伊拉克塔尔表示，土耳其将坚定不移地在国内外开展石油和天然气勘探活动。他说：“我们在黑海取得了成果，在其他地区也会取得成果。”
+
+据土耳其能源和自然资源部发布的消息，巴伊拉克塔尔通过视频会议与在土耳其各地及海外工作的团队通话，迎接新年的到来。
+
+巴伊拉克塔尔听取了从黑海到加巴尔、从巴基斯坦到索马里等多地现场工作情况的汇报，并向各团队下达了新年的首批指示。
+
+巴伊拉克塔尔表示，在迎接新年之际，工作人员在土耳其各地坚守岗位，以保障能源供应安全。他说：“在能源和自然资源部协调下，我们的下属及相关机构、21家电力分销公司，以及在1038个居民点运营的73家天然气分销公司，共有超过2.5万名人员和8000多辆车辆在现场开展工作。”
+
+巴伊拉克塔尔与位于黑海萨卡里亚气田的“奥斯曼·加济”浮式生产平台取得联系。他表示，随着该平台今年投入使用，黑海天然气产量将翻一番。
+
+巴伊拉克塔尔表示，土耳其以天然气储气设施100%的储满率迎接新年，并祝愿工作人员今年为保障土耳其天然气供应安全作出贡献的工作取得成功。
+
+巴伊拉克塔尔还与正在巴基斯坦领海收集地震数据的“奥鲁奇·雷斯”号地震勘探船连线，了解了正在进行的工作。
+
+巴伊拉克塔尔强调，土耳其过去10年在勘探活动方面取得的进展令人自豪。他说：“如今，凭借由我们自己的工程师设计的地震勘探船，我们已经具备不仅在‘蓝色国土’，而且在世界各地开展作业的能力。希望我们能将这一能力提升到更高水平。”
 
 
 ---
@@ -690,7 +716,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 以色列炮击袭击加沙城一处民宅，一个家庭的七名成员遇难，其中包括两名儿童。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2027%2F01%2F01%2F6b37831bfe2c14b55e3121a2%2Foriginal%2Ff72500da-8117-4b73-965d-66c12de2ad51-1798800155892.JPG&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2027/01/01/6b37831bfe2c14b55e3121a2/original/f72500da-8117-4b73-965d-66c12de2ad51-1798800155892.JPG?w=1200&ssl=1&quality=75"></div>
 
 医疗消息人士告诉阿纳多卢通讯社，以色列周五在加沙各地发动的袭击造成14名巴勒斯坦人死亡，另有一人因先前受伤不治身亡，使2027年元旦当天的死亡人数升至15人。
 
@@ -722,7 +748,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 土耳其将其S-400系统转移出国后，安卡拉敦促华盛顿解除限制，并采取具体措施，推动土耳其重返F-35计划。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F28%2F6ae1f110b300cd1cf7175ef2%2Foriginal%2Fe2b25aa7-81a8-4437-a488-b369925f7491-1793192208981.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/10/28/6ae1f110b300cd1cf7175ef2/original/e2b25aa7-81a8-4437-a488-b369925f7491-1793192208981.jpg?w=1200&ssl=1&quality=75"></div>
 
 土耳其国防部周四表示，推动解除针对土耳其的制裁以及克服该国采购F-35战斗机所面临的法律障碍，如今可以同时进行。
 
@@ -752,7 +778,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 埃尔多安总统表示，土耳其在维持经济增长、扩大全球外交影响力的同时，在很大程度上使自身免受地区动荡的冲击，并承诺在2027年继续巩固这些成果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F31%2F6b3640a7f3da70e9db2fd676%2Foriginal%2Fd02c975e-4961-4093-ac13-25179648a596-1798717607590.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/31/6b3640a7f3da70e9db2fd676/original/d02c975e-4961-4093-ac13-25179648a596-1798717607590.jpg?w=1200&ssl=1&quality=75"></div>
 
 土耳其总统雷杰普·塔伊普·埃尔多安周四表示，过去一年，面对从伊朗局势紧张到世界各地冲突等一系列危机，土耳其以国家利益为导向，奉行“有原则、有尊严、建设性与和平”的外交政策。
 
@@ -763,8 +789,6 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 数千民众在伊斯坦布尔以声援巴勒斯坦的团结游行迎接2027年
 
 土耳其“可汗”战机成功完成34分钟试飞再创新里程碑
-
-土耳其外交部长菲丹就伊斯坦布尔举行的声援巴勒斯坦活动发布帖文
 
 展望2027年，埃尔多安表示，随着全球能源价格预计下降，政府希望保持经济增长势头。
 
@@ -780,7 +804,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 阿尔茨海默病的确切成因至今仍不完全清楚。然而，人们已经了解该疾病的影响表现形式，并且在早期症状的检测方面正取得越来越好的成果，其中可能包括在言语中体现出来的症状。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F04%2F22%2F69e8485ef8e0fe5962de3d6c%2Foriginal%2F1c785605-c58d-4aa1-8aa3-b40f0a71b2d4-1776830558080.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/04/22/69e8485ef8e0fe5962de3d6c/original/1c785605-c58d-4aa1-8aa3-b40f0a71b2d4-1776830558080.jpg?w=1200&ssl=1&quality=75"></div>
 
 波士顿大学的科学家开发了一种新的人工智能算法，用于分析轻度认知障碍（MCI）患者的语言模式。该算法能够以78.5%的准确率预测轻度认知障碍是否会在六年内发展为阿尔茨海默病。
 
@@ -820,7 +844,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 今年，共有49部TRT合拍片继续在各大电影节巡展，其中包括37部国内合拍片和12部国际合拍片；另有15部合拍片已上映。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F18%2F6afdd611d4f1d5b2008b35db%2Foriginal%2Fcbcad3c6-5610-4e37-9652-5bfc68c59793-1795020305386.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/18/6afdd611d4f1d5b2008b35db/original/cbcad3c6-5610-4e37-9652-5bfc68c59793-1795020305386.jpg?w=1200&ssl=1&quality=75"></div>
 
 土耳其广播电视公司（TRT）联合制作及支持的49部影片，2026年在国内外参加的290个电影节上共获得109个奖项。
 
@@ -862,7 +886,7 @@ TRT联合制作的《Kanto》获得第六届科尔库特·阿塔突厥世界电�
 
 据当局称，一辆载有48人、从迪亚巴克尔开往第比利斯的旅游大巴在埃尔祖鲁姆省冲出公路，坠落50米深的山崖，造成23人死亡，25人受伤。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F31%2F6b35f5aa8935f22bc16edb7f%2Foriginal%2Fb8cdff22-991f-485b-9246-7dc7d0355820-1798698410460.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/31/6b35f5aa8935f22bc16edb7f/original/b8cdff22-991f-485b-9246-7dc7d0355820-1798698410460.jpg?w=1200&ssl=1&quality=75"></div>
 
 内政部长穆斯塔法·奇夫特奇表示，土耳其东部埃尔祖鲁姆省周四发生一起大巴事故，造成至少23人死亡、25人受伤。
 
@@ -875,8 +899,6 @@ TRT联合制作的《Kanto》获得第六届科尔库特·阿塔突厥世界电�
 数千民众在伊斯坦布尔以声援巴勒斯坦的团结游行迎接2027年
 
 土耳其“可汗”战机成功完成34分钟试飞再创新里程碑
-
-土耳其外交部长菲丹就伊斯坦布尔举行的声援巴勒斯坦活动发布帖文
 
 事故发生在托尔图姆县埃尔祖鲁姆至托尔图姆公路阿克塔什地区附近。
 
@@ -892,7 +914,7 @@ TRT联合制作的《Kanto》获得第六届科尔库特·阿塔突厥世界电�
 
 古巴国家主席米格尔·迪亚斯-卡内尔在华盛顿发动袭击后，强调古巴“绝不会向美国低头”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F30%2F6b354181fe2c14b55e3119ba%2Foriginal%2F81ad9f78-28c6-48d4-857b-3d4e9b60ce56-1798652289834.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/30/6b354181fe2c14b55e3119ba/original/81ad9f78-28c6-48d4-857b-3d4e9b60ce56-1798652289834.jpg?w=1200&ssl=1&quality=75"></div>
 
 迪亚斯-卡内尔在名为《Criterio Compartido》的广播播客节目中发表讲话，对美国针对古巴的攻击进行了评价。
 
@@ -924,7 +946,7 @@ TRT联合制作的《Kanto》获得第六届科尔库特·阿塔突厥世界电�
 
 联合国维和部队正准备在一年内实现“有序、安全”的撤离，与此同时，古特雷斯再次呼吁以色列从蓝线以北的所有地区撤军。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F30%2F6b35875cdf6c7f86757fce5a%2Foriginal%2Fdebff253-4e60-47df-a3ab-d42efb08b5d7-1798670172310.JPG&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/30/6b35875cdf6c7f86757fce5a/original/debff253-4e60-47df-a3ab-d42efb08b5d7-1798670172310.JPG?w=1200&ssl=1&quality=75"></div>
 
 联合国表示，联合国驻黎巴嫩临时部队（联黎部队）的任务期限已结束，即将启动“有序、安全”的缩编和撤离进程，预计在一年内完成。
 
@@ -947,34 +969,6 @@ TRT联合制作的《Kanto》获得第六届科尔库特·阿塔突厥世界电�
 古特雷斯还赞扬黎巴嫩武装部队为维护黎巴嫩安全、稳定和主权所作的努力，敦促国际社会继续支持黎巴嫩军队。
 
 联合国重申，将继续支持黎巴嫩和以色列人民，并通过联合国黎巴嫩问题特别协调员办公室和联合国驻黎巴嫩国家工作队，协助各方全面落实第1701号决议。
-
-
----
-### 美国欢迎S-400系统撤出土耳其
-
-*2026-12-31 08:31*
-
-华盛顿期待与安卡拉密切合作，以满足美国法律对未来可能向土耳其转让F-35战机的相关要求。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F30%2F6b34cdbddf6c7f86757fcbe4%2Foriginal%2F056fe58a-4736-480a-857a-a5f765f85fda-1798622653531.jpg&q=75"></div>
-
-美国对土耳其决定将其俄制S-400防空系统运离该国表示欢迎，称这一问题取得的进展正在为恢复F-35战斗机合作铺平道路。
-
-美国国务院一名发言人周三在回答阿纳多卢通讯社提问时说：“美国赞赏土耳其不再持有其S-400导弹防御系统的决定。这是美国一项长期国家安全优先事项取得的重大进展。”
-
-这名要求匿名的发言人说：“正如特朗普总统在二十国集团峰会上所指出的，我们与土耳其在解决这一长期存在的问题上取得了重大进展，为恢复F-35合作铺平了道路。”
-
-他表示，华盛顿期待与安卡拉密切合作，满足包括《国防授权法》在内的美国法律要求，以便今后向土耳其交付F-35战斗机。
-
-他说，任何进一步行动都将符合这些要求，并补充道：“随着这一进程推进，我们将向国会充分通报情况。”
-
-2020财年《国防授权法》禁止向土耳其交付F-35，除非美国国务卿和国防部长向国会证实，安卡拉已不再持有S-400系统，并已保证不会重新获取该系统。
-
-土耳其国防部周三证实，这些系统已运离该国，并表示国防部长已就此事致信美国国防部长。
-
-美国以购买S-400系统会给F-35战机带来安全风险为由，于2019年将土耳其移出F-35项目，并于2020年12月对土耳其国防工业局及多名高级官员实施制裁。
-
-土耳其表示，在未能获得美国制造的“爱国者”导弹后，购买该系统是为了满足迫切的防空需求，安卡拉也不认同华盛顿在合规问题上的担忧。
 
 
 ---
@@ -1078,13 +1072,41 @@ TRT联合制作的《Kanto》获得第六届科尔库特·阿塔突厥世界电�
 
 
 ---
+### 美国欢迎S-400系统撤出土耳其
+
+*2026-12-31 08:31*
+
+华盛顿期待与安卡拉密切合作，以满足美国法律对未来可能向土耳其转让F-35战机的相关要求。
+
+<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/30/6b34cdbddf6c7f86757fcbe4/original/056fe58a-4736-480a-857a-a5f765f85fda-1798622653531.jpg?w=1200&ssl=1&quality=75"></div>
+
+美国对土耳其决定将其俄制S-400防空系统运离该国表示欢迎，称这一问题取得的进展正在为恢复F-35战斗机合作铺平道路。
+
+美国国务院一名发言人周三在回答阿纳多卢通讯社提问时说：“美国赞赏土耳其不再持有其S-400导弹防御系统的决定。这是美国一项长期国家安全优先事项取得的重大进展。”
+
+这名要求匿名的发言人说：“正如特朗普总统在二十国集团峰会上所指出的，我们与土耳其在解决这一长期存在的问题上取得了重大进展，为恢复F-35合作铺平了道路。”
+
+他表示，华盛顿期待与安卡拉密切合作，满足包括《国防授权法》在内的美国法律要求，以便今后向土耳其交付F-35战斗机。
+
+他说，任何进一步行动都将符合这些要求，并补充道：“随着这一进程推进，我们将向国会充分通报情况。”
+
+2020财年《国防授权法》禁止向土耳其交付F-35，除非美国国务卿和国防部长向国会证实，安卡拉已不再持有S-400系统，并已保证不会重新获取该系统。
+
+土耳其国防部周三证实，这些系统已运离该国，并表示国防部长已就此事致信美国国防部长。
+
+美国以购买S-400系统会给F-35战机带来安全风险为由，于2019年将土耳其移出F-35项目，并于2020年12月对土耳其国防工业局及多名高级官员实施制裁。
+
+土耳其表示，在未能获得美国制造的“爱国者”导弹后，购买该系统是为了满足迫切的防空需求，安卡拉也不认同华盛顿在合规问题上的担忧。
+
+
+---
 ### 《纽约时报》报道：以色列对伊朗各地住宅区的袭击已造成至少400名平民死亡
 
 *2026-12-31 08:12*
 
 《纽约时报》的一项调查发现，以色列的空袭多次击中居民区，造成平民在家中、拥挤的街道和商业区遇难，且往往事先未发出任何警告。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F04%2F07%2F69d5281ead75c3133964b6ba%2Foriginal%2F483b30d4-b94a-4a0d-8b1e-44b24b4e23cc-1775577118861.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/04/07/69d5281ead75c3133964b6ba/original/483b30d4-b94a-4a0d-8b1e-44b24b4e23cc-1775577118861.jpg?w=1200&ssl=1&quality=75"></div>
 
 报告：以色列袭击伊朗居民区，至少400名平民丧生
 
@@ -1112,7 +1134,7 @@ TRT联合制作的《Kanto》获得第六届科尔库特·阿塔突厥世界电�
 
 最新情报报告显示，哈瓦那方面相信自己能够顶住华盛顿的经济和军事压力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F30%2F6b357acfe772ac10f25c8590%2Foriginal%2F38feb4b1-c75a-49ea-8ccd-81e05fe3b1bb-1798666959771.JPG&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/30/6b357acfe772ac10f25c8590/original/38feb4b1-c75a-49ea-8ccd-81e05fe3b1bb-1798666959771.JPG?w=1200&ssl=1&quality=75"></div>
 
 美国有线电视新闻网（CNN）援引五名熟悉有关评估的消息人士的话报道，美国情报机构认为，尽管特朗普政府已施压一年多，古巴政府的地位依然稳固，没有出现即将垮台的迹象。
 
@@ -1140,7 +1162,7 @@ TRT联合制作的《Kanto》获得第六届科尔库特·阿塔突厥世界电�
 
 德国世界人口基金会（DSW）宣布，全球人口将在新年到来之际达到约83.4亿人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F29%2F6a190b87d57f6b2c1b81f7d4%2Foriginal%2Fbfe3e2b7-d715-433a-a748-08c7e5e80383-1780026247874.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/29/6a190b87d57f6b2c1b81f7d4/original/bfe3e2b7-d715-433a-a748-08c7e5e80383-1780026247874.jpg?w=1200&ssl=1&quality=75"></div>
 
 德国世界人口基金会发布了题为《2026年数据报告：全球社会与人口数据》的报告。
 
@@ -1166,7 +1188,7 @@ CNN：尽管面临美国的施压，古巴政府仍未显现出崩溃的迹象
 
 国际汽联主席赞扬土耳其的赛车运动传统，并认为该国有潜力举办更多国际赛车赛事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F30%2F6b34fe828935f22bc16ed86a%2Foriginal%2Fa4f65b47-76d6-4ba5-8382-f7c416055f76-1798635138214.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/30/6b34fe828935f22bc16ed86a/original/a4f65b47-76d6-4ba5-8382-f7c416055f76-1798635138214.jpg?w=1200&ssl=1&quality=75"></div>
 
 国际汽车联合会（FIA）主席穆罕默德·本·苏拉耶姆表示，他已兑现向土耳其总统雷杰普·塔伊普·埃尔多安作出的承诺，让土耳其重返一级方程式赛车（F1）赛历。
 
@@ -1198,7 +1220,7 @@ CNN：尽管面临美国的施压，古巴政府仍未显现出崩溃的迹象
 
 HAVELSAN开发的战术数据链网络规划软件解决方案，经过针对北约需求进行的适配改造后，以“北约自动化JICO工具”（NAJT）之名正式投入使用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F29%2F6b0c019bf8143e42d6f3a55d%2Foriginal%2Fa42de9a7-e61c-4699-bca9-86a1390b18d0-1795948955043.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/29/6b0c019bf8143e42d6f3a55d/original/a42de9a7-e61c-4699-bca9-86a1390b18d0-1795948955043.jpg?w=1200&ssl=1&quality=75"></div>
 
 北约盟军空军司令部（AIRCOM）下属北约战术数据链协调机构部门负责人彼得·兰贝蒂通过个人社交媒体账号宣布，NAJT已部署至作战环境。他表示，部署和验收工作由北约盟军空军司令部、联合空中作战中心、北约通信与信息局（NCIA）及HAVELSAN团队共同完成。
 
@@ -1224,7 +1246,7 @@ NAJT建立在HAVELSAN多年积累的战术数据链技术和网络规划工程�
 
 土耳其共和国国防部（MSB）表示，S-400防空系统已撤离土耳其，并已将有关此事的信函转交美国战争部长。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F30%2F6b34c3a9f3da70e9db2fd1a1%2Foriginal%2F3a306599-f7ed-4425-bdfe-eb975fad5fcc-1798620073651.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/30/6b34c3a9f3da70e9db2fd1a1/original/3a306599-f7ed-4425-bdfe-eb975fad5fcc-1798620073651.jpg?w=1200&ssl=1&quality=75"></div>
 
 土耳其国防部宣布，S-400远程防空导弹系统已运离土耳其。
 
@@ -1246,7 +1268,7 @@ NAJT建立在HAVELSAN多年积累的战术数据链技术和网络规划工程�
 
 据报道，克罗地亚一些银行和该国一家大型超市连锁企业遭到网络攻击，相关部门已就个人数据安全展开调查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F08%2F6b180691fc627b401b30b677%2Foriginal%2F56fed99d-fa27-44e2-8e14-a8b305e768a0-1796736657708.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b180691fc627b401b30b677/original/56fed99d-fa27-44e2-8e14-a8b305e768a0-1796736657708.jpg?w=1200&ssl=1&quality=75"></div>
 
 克罗地亚广播电视台（HRT）表示，该国一些银行和一家连锁超市遭到网络攻击，个人数据被未经授权访问。
 
@@ -1272,7 +1294,7 @@ CNN：尽管面临美国的施压，古巴政府仍未显现出崩溃的迹象
 
 这项决定将使拥有“授权经营者”资质的土耳其企业在欧盟国家被认可为可靠的贸易伙伴。由此，安全检查将减少，海关手续将加快办理，相关成本也将降低。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F30%2F6b34ba0be772ac10f25c832d%2Foriginal%2F35eddf97-a7e4-4cb1-aaa5-e0a1a05f2ded-1798617611944.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/30/6b34ba0be772ac10f25c832d/original/35eddf97-a7e4-4cb1-aaa5-e0a1a05f2ded-1798617611944.jpg?w=1200&ssl=1&quality=75"></div>
 
 土耳其贸易部周三宣布，土耳其与欧盟的“经认证的经营者”（AEO）计划互认将于2027年1月1日生效。
 
@@ -1298,7 +1320,7 @@ AEO资质授予符合海关合规、记录保存、财务偿付能力及安全�
 
 这位美国总统称这一倡议为"同类中的首个联盟"，表示该联盟旨在保护供应链、捍卫关键基础设施，并应对共同威胁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F30%2F6b349c30e772ac10f25c82a5%2Foriginal%2F5d159b8b-3546-4907-92ad-04309ab61137-1798609968024.JPG&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/30/6b349c30e772ac10f25c82a5/original/5d159b8b-3546-4907-92ad-04309ab61137-1798609968024.JPG?w=1200&ssl=1&quality=75"></div>
 
 美国总统唐纳德·特朗普周二在佛罗里达州接待了来自西半球各地的领导人和代表，出席“美洲之盾”联盟会议。他表示，该联盟旨在对抗共产主义、维护地区安全，并防止外国对手在该地区立足。
 
@@ -1328,7 +1350,7 @@ AEO资质授予符合海关合规、记录保存、财务偿付能力及安全�
 
 芬兰表示，在俄罗斯巡航导弹侵犯其领空并被击落后，将采购反无人机（UAV）雷达系统。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F23%2F6b2bcb841b0363c0a29f0b19%2Foriginal%2F136eb4b9-434d-4b1b-ba0b-bec2ea42a8c1-1798032260208.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/23/6b2bcb841b0363c0a29f0b19/original/136eb4b9-434d-4b1b-ba0b-bec2ea42a8c1-1798032260208.jpg?w=1200&ssl=1&quality=75"></div>
 
 芬兰国防部在一份书面声明中表示，为加强国家防空能力，芬兰已决定采购反无人机雷达系统，系统将从荷兰采购。
 
@@ -1358,7 +1380,7 @@ CNN：尽管面临美国的施压，古巴政府仍未显现出崩溃的迹象
 
 韩国官员否认该举动等同于加入对伊朗的战争，坚称此次任务旨在保护航运安全。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F30%2F6b346500f3da70e9db2fd01f%2Foriginal%2Ff3bdd80a-d56e-4433-9bce-1a5e57bd34dc-1798595840139.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/30/6b346500f3da70e9db2fd01f/original/f3bdd80a-d56e-4433-9bce-1a5e57bd34dc-1798595840139.jpg?w=1200&ssl=1&quality=75"></div>
 
 伊朗批评韩国决定将清海部队的海上行动范围扩大至更靠近霍尔木兹海峡的阿曼以南海域，指责首尔方面助力美国对德黑兰的军事行动。
 
@@ -1392,7 +1414,7 @@ CNN：尽管面临美国的施压，古巴政府仍未显现出崩溃的迹象
 
 土耳其与欧盟贸易迈入新阶段。海关手续将加快办理，贸易成本也将随之降低。土耳其与欧盟相互承认“授权经营者”（AEO）制度的安排，将于2027年1月1日正式生效。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F20%2F6b2796cfa24536f02a70a47c%2Foriginal%2F03eecd20-b682-4833-9eec-9b248bfd1f24-1797756623763.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/20/6b2796cfa24536f02a70a47c/original/03eecd20-b682-4833-9eec-9b248bfd1f24-1797756623763.webp?w=1200&ssl=1&quality=75"></div>
 
 土耳其共和国贸易部宣布，旨在加强土耳其与欧洲联盟（欧盟）海关领域合作的《海关合作委员会关于互认经认证经营者（YYS）计划的决定》将于2027年1月1日生效。
 
@@ -1420,7 +1442,7 @@ CNN：尽管面临美国的施压，古巴政府仍未显现出崩溃的迹象
 
 继菲律宾和尼日利亚之后，孟加拉国首都达卡将成为土耳其国产T129 ATAK武装直升机的第三个出口目的地，相关交付计划于2027年启动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F29%2F6b33786cfe2c14b55e311335%2Foriginal%2F85232271-04cb-482c-ae2f-797d9ef727ca-1798535276694.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/29/6b33786cfe2c14b55e311335/original/85232271-04cb-482c-ae2f-797d9ef727ca-1798535276694.jpg?w=1200&ssl=1&quality=75"></div>
 
 土耳其已达成协议，向孟加拉国出口6架T129 ATAK攻击和战术侦察直升机。孟加拉国由此成为继菲律宾和尼日利亚之后，该机型的第三个出口目的地。
 
@@ -1452,7 +1474,7 @@ ATAK针对高温和高海拔环境下的行动进行了优化，具有声学和�
 
 该男童被认定为第十世哲布尊丹巴呼图克图，其坐床仪式得到了达赖喇嘛的支持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F12%2F29%2F6b336d151495101eeee4cc64%2Foriginal%2Fa95a43c9-f25d-416e-8209-a9909bb5cc3a-1798532373362.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/29/6b336d151495101eeee4cc64/original/a95a43c9-f25d-416e-8209-a9909bb5cc3a-1798532373362.jpg?w=1200&ssl=1&quality=75"></div>
 
 周二，蒙古国迎来一名11岁男孩担任该国精神领袖，并在一场延续数百年的仪式上认定他为哲布尊丹巴呼图克图（又称博格达·格根）的第十世转世灵童。此举可能引发与北京方面的紧张关系。
 
@@ -1480,7 +1502,7 @@ ATAK针对高温和高海拔环境下的行动进行了优化，具有声学和�
 
 伊斯坦布尔正准备在新年的第一个早晨,第四次在加拉塔大桥上集会,反对加沙的暴行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ced2e9f1337afd1edd3233%2Foriginal%2F75621027-ed5d-43be-9f87-a086647a25a1-1775162089395.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/02/69ced2e9f1337afd1edd3233/original/75621027-ed5d-43be-9f87-a086647a25a1-1775162089395.jpg?w=1200&ssl=1&quality=75"></div>
 
 2027年1月1日星期五，民族意志平台将在土耳其青年基金会（TÜGVA）的倡导下，以“人类联盟”的名义，在加拉塔大桥举行声援加沙的游行，口号为：“即使所有人都沉默，我们也不会沉默；为了巴勒斯坦，我们相聚加拉塔！”
 
@@ -1490,41 +1512,9 @@ ATAK针对高温和高海拔环境下的行动进行了优化，具有声学和�
 
 土耳其“可汗”战机成功完成34分钟试飞再创新里程碑
 
-土耳其外交部长菲丹就伊斯坦布尔举行的声援巴勒斯坦活动发布帖文
-
 土耳其总统府通讯署署长布尔哈内丁·杜兰也在其NSosyal账号上发布视频，并附上“感受加沙”的标签。他表示，数千人将齐聚加拉塔大桥，再次向世界传递对正义的呼声。
 
 杜兰发布的视频包含凶手以色列袭击加沙以及此前声援游行的画面。他在帖文中写道：“一则呼吁巴勒斯坦自由的强烈信息将从伊斯坦布尔传向世界。为了不对加沙遭受的暴行保持沉默，支持巴勒斯坦人民的正义斗争，并再次向世界传递对正义的呼声，数千颗心将在1月1日于加拉塔大桥发出良知的声音。”
-
-
----
-### 希腊因流感和新冠疫情，医院开始实施强制佩戴口罩措施
-
-*2026-12-29 07:11*
-
-在流感和新冠肺炎疫情肆虐的希腊，医院已强制要求佩戴口罩。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F23%2F6b2c3ef62c1de0904371c1b5%2Foriginal%2F5972f726-8689-4689-8492-6a8088d21d63-1798061814892.jpg&q=75"></div>
-
-由于希腊流感、新冠及其他上呼吸道疾病病例增加，希腊卫生部要求医院工作人员、患者和访客佩戴口罩。
-
-卫生部数据显示，一周内因新冠和流感新入院的患者达1340人。
-
-同时感染流感病毒和新冠病毒的患者人数较去年增加了40%。
-
-元旦当天加沙地带遭以色列空袭 14人死亡
-
-古巴领导人迪亚斯-卡内尔向美国传递“我们绝不屈服”的信号
-
-阿尔茨海默病的早期迹象可能隐藏在说话方式之中
-
-CNN：尽管面临美国的施压，古巴政府仍未显现出崩溃的迹象
-
-据希腊媒体报道，由于流感和新冠疫情，许多药店的相关检测试剂盒已售罄，仍有货的药店则出现排队现象。
-
-希腊国家公共卫生组织（EODY）今日公布的数据显示，12月14日至20日一周内，23人死于新冠，10人死于流感。
-
-专家警告称，希腊正经历过去8年来规模最大的流感疫情。
 
 
 ---

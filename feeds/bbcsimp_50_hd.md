@@ -26,6 +26,8 @@
 
 由於當地情況難以核實，目前尚不清楚破壞程度。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
+
 BBC事實查核團隊（BBC Verify）已核實多段在社交媒體流傳的影片。畫面顯示，馬什哈德升起大量濃煙，德黑蘭一幢建築物受損，另有住宅區發生火警。
 
 特朗普在其社交媒體平台Truth Social上發文，證實美國發動了這些攻擊。
@@ -118,6 +120,8 @@ BBC駐北美記者安東尼·澤克爾分析指出，就在民主黨接掌美國
 
 特朗普解密的證據究竟有多大分量，仍有待觀察。他很可能會在週六（1月2日）上午於海湖莊園舉行的記者會上，在多名高級官員陪同下，解釋這次大規模軍事行動的理據。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
+
 目前也不清楚，為了打破這場持續數月、陷入不穩定僵局的衝突，這位美國總統願意在動用軍事力量方面走多遠。不過，他對外交途徑似乎已經失去耐性。
 
 「我與他們談判過，」他週五晚向《紐約時報》表示，「我已經給了他們所有機會。我其實不想再談判了。我們並不尋求達成協議。」
@@ -185,6 +189,8 @@ BBC駐北美記者安東尼·澤克爾分析指出，就在民主黨接掌美國
 特朗普 在社交平台Truth Social發文 ，證實美國對伊朗發動了導彈、空中及無人機攻擊，形容其規模在現代軍事史上罕見。
 
 他隨後接受霍士新聞（Fox News）訪問時表示，攻擊不會在一兩天內結束，美方將持續採取軍事行動，直至摧毀伊朗的軍事基礎設施。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5b34%2Flive%2Fdee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp&q=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
 
 特朗普指責伊朗近月的行為愈來愈肆無忌憚。他聲稱，伊朗策劃暗殺美國政要及軍事人員、發展化學武器、加強對國際航運的攻擊，以及重啟研發核武器的計劃。不過，他未有提供相關證據。
 
@@ -286,6 +292,8 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 
 賴清德還提到 台灣作家楊双子撰寫、金翎翻譯的《臺灣漫遊錄》 獲頒國際布克獎（International Booker Prize）等民間成就，並說：「我特別鼓勵台灣的年輕世代，要更勇敢地走向世界。」
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2469%2Flive%2F852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp&q=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
+
 在涉及兩岸關係的部分，賴清德說，2027年將適逢英國向中國移交香港30週年，「香港的經驗告訴我們，和平不能只靠一紙協定，也不能只寄望強權的承諾。和平必須靠實力，也必須靠共同維護。」
 
 他又同時重申「中華民國和中華人民共和國互不隸屬」，強調台灣人民有權利追求自由、民主與人權的生活方式，這不應被視為挑釁。
@@ -378,6 +386,8 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 
 經濟下行、青年就業是2026年中國國內突出的挑戰。官方數據顯示，10月中國16至24歲青年失業率為17.2%，連續兩個月下降。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
+
 美國紐約城市大學（The City University of New York）政治學教授夏明對BBC中文表示，雖然習近平提到中國各方面發展成績，但沒有回應社會正在發生的就業塌方、醫保空轉、老百姓就醫看病難等問題。
 
 在他看來，賀詞反映領導層未有切實理解社會狀況，形容在給人民編織「美好的神話」。
@@ -462,7 +472,9 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 
 此外，共和黨的伯尼·莫雷諾（Bernie Moreno）與民主黨的埃莉莎·斯洛特金（Elissa Slotkin）是所謂《聯網汽車安全法》（Connected Vehicle Security Act）的作者之一，他們主張需要禁令保護美國汽車產業免受中國的「生存威脅」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F58ba%2Flive%2Ff8910550-05e5-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>台灣總統賴清德在台北總統府發表新年講話（1/1/2027）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5b34%2Flive%2Fdee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp&q=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
 
 他們稱中國國家的大量補貼使其他經濟體處於風險，並指控中國汽車功能如同「輪子上的監控器」，收集美國人與敏感地點的數據。
 
@@ -564,7 +576,7 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 
 但由於直升機無法降落，警方隊伍正嘗試徒步前往該村莊。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F58ba%2Flive%2Ff8910550-05e5-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>台灣總統賴清德在台北總統府發表新年講話（1/1/2027）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
 地方當局最早於星期四接獲雪崩通報，但尚未確定雪崩發生的確切時間。雪崩亦導致通訊中斷。
 
@@ -607,6 +619,8 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 羅斯（Ross）問道：「這是一個自由的國家，憑什麼喬治可以買香煙，我卻不可以？」
 
 喬治（George）表示同意：「制定這樣的法律實在有點奇怪。當我44歲、他43歲的時候，他理應已經足夠成熟，可以自己作決定了吧？」
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
 伊芙（Eve）說：「吸煙對國民保健署（NHS）造成沉重負擔，我認為阻止人們吸煙是好事。」
 
@@ -676,6 +690,8 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 
 去年8月，集團創始人許家印被深圳法院判處無期徒刑。是次再有旗下地產子公司被宣告破產，亦象徵該房地產巨頭帝國走向瓦解。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5b34%2Flive%2Fdee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp&q=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
+
 中國廣東法院宣告「恆大地產集團」破產。這是恆大集團旗下地產業務子公司之一。
 
 此前，母公司中國恆大集團 已於2024年被香港法院清盤 ，翌年8月被香港交易所除牌；旗下其他地產子公司亦陸續進入破產程序。
@@ -696,7 +712,7 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 
 法院同時對恆大集團與恆大地產罰款合共158.2億元人民幣（23.52億美元；749.45億元新台幣）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F58ba%2Flive%2Ff8910550-05e5-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>台灣總統賴清德在台北總統府發表新年講話（1/1/2027）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
 彭博社（Bloomberg）分析稱，頒令恆大地產清盤的裁決說明，在歷經多年的債務違約、資產遭凍結以及子公司破產後，恆大債權人所能獲得的剩餘資產已寥寥無幾。
 
@@ -756,7 +772,9 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 
 「我曾經擔心自己無法再說話或唱歌。但我獲得了第二次機會，對此我永遠心存感激。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F58ba%2Flive%2Ff8910550-05e5-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>台灣總統賴清德在台北總統府發表新年講話（1/1/2027）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2469%2Flive%2F852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp&q=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5b34%2Flive%2Fdee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp&q=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
 
 「我以為一切到此為止，但我獲得了第二次機會。」
 
@@ -854,7 +872,9 @@ Rockstar Games將布比·艾克描述為「罪惡都市（Vice City）的本土�
 
 理查森表示，他參與了「與身體表演相關的程序、動作捕捉準備工作」以及其他掃描和錄製工作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F58ba%2Flive%2Ff8910550-05e5-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>台灣總統賴清德在台北總統府發表新年講話（1/1/2027）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5b34%2Flive%2Fdee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp&q=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
 
 他聲稱，與他本人「相對應的」身體特徵「被融入或複製到了布比·艾克這一角色及部分相關宣傳圖像中」，且旁人也曾評論過這種相似之處。
 
@@ -905,6 +925,8 @@ BBC新聞已聯繫Take-Two Interactive尋求進一步回應。
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6d34/live/577f2220-0449-11f2-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一位金髮女子看著冰箱，裡面裝滿了色彩鮮豔的蔬菜，包括胡蘿蔔和綠花椰菜。</em></p>
 
 圖像加註文字， 富含膳食纖維的食物有助於緩解壓力嗎？
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
 如果你曾懷疑「好細菌」的重要性，人類母乳含有嬰兒無法消化但可滋養某些細菌物種的物質。
 
@@ -989,6 +1011,8 @@ BBC新聞已聯繫Take-Two Interactive尋求進一步回應。
 北京星期二發出警告，敦促蒙古尊重中國的立場，並「抵制干涉」。
 
 這名男童於2015年5月出生，公開身份僅以阿勒坦納爾（A. Altannar）為人所知。他出生於美國，來自蒙古一個顯赫家族，是一對雙胞胎男孩的其中一人。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2469%2Flive%2F852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp&q=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
 達賴喇嘛2016年訪問蒙古期間，首次認定他為第十世博格多格根活佛，但這項決定直到2023年才公開。
 
@@ -1140,6 +1164,8 @@ BBC中文訪問研究中美關係及拉丁美洲事務專家，梳理中古兩�
 
 古巴距離美國佛羅里達州海岸僅約145公里，美國南方司令部（SOUTHCOM）、中央司令部（CENTCOM）及特種作戰司令部（SOCOM）總部均設於佛州。美國國務院在今年7月曾 發表報告 稱，中國「積極運作」古巴島上其中三個情報設施，又 引述報導 指中國及俄羅斯駐當地的情報人員倍增。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
+
 美國華府智庫「戰略與國際研究中心」（CSIS）美洲項目研究員亨利·齊默（Henry Ziemer）則指出，中國是古巴重要的貿易夥伴及外國投資來源，尤其在港口、電訊及能源領域。
 
 他表示，古巴對中國的重要性，遠不及中國對古巴的重要性，北京有意維持古巴作為其意識形態盟友的地位，亦可能希望保留古巴作為中國在西半球的情報據點。
@@ -1242,6 +1268,8 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 特朗普最新發言強調，中國原本準備大幅增加對美國農產品的採購，卻因為這項「充滿敵意」的立法而猶豫。這種說法把焦點從國家安全拉回經濟與農民利益。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
+
 許多評論認為，特朗普選擇「不簽也不否決」，既避開與國會正面衝突，又向北京釋出「這不是我的主張」的訊號。
 
 據此，新加坡南洋理工大學副教授駱明輝（Dylan Loh）向BBC中文指出，北京的警告與反制威脅「在一定程度上產生了影響」，但更強的驅動力是「保護更廣泛的美中關係，並讓它維持在更可預測、較正常的軌道上」。
@@ -1326,6 +1354,8 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 中國又表示，將「堅決採取措施予以反制」，維護自身利益。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
+
 特朗普星期日在其「真相社交」（TRUTH Social）帖文中，形容這項法案對中國「充滿敵意和侮辱性」。
 
 他認為，法案將促使中國加快發展自身的晶片製造能力，損害美國利益，並對美國工人造成傷害。
@@ -1385,6 +1415,8 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 國會通過的法案包括三項立法，分別針對先進AI晶片、半導體製造設備及晶片流向監控。
 
 美國總統特朗普尚未表明會否簽署這項法案。BBC新聞網已就特朗普的簽署計劃聯絡白宮。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
 《AI監管法案》（AI Overwatch Act）旨在限制向中國等受關注國家出口先進AI晶片，包括輝達（Nvidia；英偉達）Blackwell級別的晶片，並加強國會對相關出口許可決定的監督。
 
@@ -1451,6 +1483,8 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 在外界特別關切的台灣問題上，中方通報稱，習近平闡述了中方立場，而特朗普表示美國對台政策不變，「不支持台灣地區領導人的想法和舉動」。截至發稿，美方未有明確交代有關台灣問題的闡述。
 
 香港大學學者黃裕舜（Brian Wong）向BBC中文表示，特朗普在這次會晤中很可能重申了一些他相信能夠安撫習近平的說法，包括在台灣問題上的表態，以及強調自己與習近平的私人友誼。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
 不過，他認為這次會晤並未對美中關係帶來實質轉變。「兩國之間存在結構性競爭，而這種競爭在短期內不太可能得到妥善管控，也不太可能消失。」
 
@@ -1535,6 +1569,8 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 根據哈佛大學肯尼迪學院貝爾弗科學與國際事務中心（Belfer Center for Science and International Affairs）的「俄羅斯事務」（Russia Matters）項目數據，2026年1月至12月初，俄羅斯佔領了2444平方公里的土地，不及2025年的一半。其中大部分是田野、荒廢的村莊及廢墟。
 
 與此同時，烏克蘭收復了1921平方公里的土地。而在今年秋季，烏克蘭收復的領土面積更超過俄羅斯佔領的面積。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ffa32%2Flive%2F52017240-ff02-11f1-9fa6-cf13276c3d88.jpg.webp&q=75"></div><p align="center"><em>一名烏克蘭士兵在克拉馬托爾斯克的廢墟中巡邏。該市是頓涅茨克州仍由烏克蘭控制的最後兩座主要城市之一（29/11/2026）</em></p>
 
@@ -1666,6 +1702,8 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 集團聘請他，原本是希望在中國等主要市場需求下滑之際，提振旗下奢侈品品牌的銷售。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
+
 危機傳訊策略顧問林楚佩（Cho Pei Lin）指出，德梅奧的言論「令人質疑」Gucci 與最忠實顧客之間的關係是否真誠。
 
 她表示，這次事件「尤其具有破壞性」，因為奢侈品牌的成功往往建基於向顧客——以及夢想擁有 Gucci 產品的人——出售對美好生活的憧憬、獨特性，以及情感連繫。
@@ -1771,6 +1809,8 @@ BBC 已就事件聯絡 Lululemon要求置評。
 今年夏天， 北京世界人形機器人運動會 的一張照片中，一個躺在藍色帆布擔架上的人形機械人，似乎展現出超越其機械零件總和的意義。
 
 8月23日，三名身穿紅色背心的男子抬走一台剛參加完1,500米賽跑的機械人。這一幕彷彿帶有預示未來的意味，令人思考人類與人形機械人的關係將走向何方。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
 人類像處理醫療緊急情況般對待機器的畫面，令人聯想到維多利亞時代人們對描繪「兒童照顧玩偶」的畫作深感著迷，例如威廉·鮑威爾·弗里思（William Powell Frith）於1885年創作的 《生病的玩偶》（The Sick Doll） 。
 
@@ -1948,6 +1988,8 @@ BBC 已就事件聯絡 Lululemon要求置評。
 
 2017年12月，他在網絡上發表的一篇文章，改變了他的人生。這篇題為《中國神酒「鴻毛藥酒」，來自天堂的毒藥》的文章，導致他在2018年1月被內蒙警方跨省抓捕，以「損害商品聲譽罪」為名刑事拘留，隨後檢察機關批准對其逮捕。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
+
 文章指稱，經常出現在電視廣告中的「鴻茅藥酒」（文中以「鴻毛」指稱），存在廣告誇大其詞等問題，稱「中國神酒，只要每天一瓶，離天堂更近一點」，並呼籲有高血壓、糖尿病的老年人注意不能飲酒。
 
 鴻茅藥酒是一個產自內蒙古自治區凉城縣鴻茅鎮的中藥藥酒，屬於甲類非處方藥。
@@ -2021,6 +2063,8 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 有人把新規定的文件交給沙波斯基，但在記者會開始前，他根本沒有時間仔細閱讀。
 
 記者會由東德電視台現場直播，消息迅速傳遍東西德。當有人問他，民眾何時可以開始申請前往西德時，他翻查手上的文件，隨即脫口而出：「Unverzüglich」——「立即」。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
 不久後，數以千計東德居民開始湧向邊境檢查站。
 
@@ -2147,6 +2191,8 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，未來十年內，AI「可能殺死全人類」的機率超過10%。
 
 本月較早時候，微軟總裁布拉德·史密斯（Brad Smith）警告，如果不採取措施防範AI帶來的安全風險，可能會發生「真正的災難」。他說：「如果我們採取的措施仍然不足，恐怕留給我們的時間已經不多了。」
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
 此外，俄羅斯全面入侵烏克蘭至今已近五年，一些學者也指出，核戰爭的威脅仍然存在。今年5月，俄羅斯舉行了一系列核軍事演習，包括試射導彈。
 
@@ -2332,6 +2378,8 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 不過，相關規定多年來未有嚴格執行。2018年有內地媒體 報導 ，當時記者假裝無證司機向網約車平台客服查詢登記流程，獲告知沒有證件也可以在平台接單，甚至有客服提醒司機避開機場、車站等有交通人員執法的地方。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
+
 近年隨着就業市場變化，網約車行業及司機數量持續增加，市場供需失衡的問題亦逐漸浮現。大眾交通董事長楊國平2025年提交的人大建議中提到，上海網約車車輛運輸證達8.9萬張，但每日均實際營運車輛約11.3萬輛，相差約2.4萬輛。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F21db%2Flive%2F990e7180-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>2026年10月11日，在中國上海的一處地鐵站內，乘客經過「滴滴豪華車」（DiDi Premier）的宣傳廣告。</em></p>
@@ -2474,6 +2522,8 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 數十個機構都受到波及，包括政府部門、公營機構、金融保險、大專院校、醫院、航空公司、網購平台、生活百貨等一一失守，涵蓋各個範疇。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
+
 香港創新科技及工業局局長孫東上月在記者會上表示，「全球網絡安全形勢急劇惡化，」而香港與全球一樣，正遭受到前所未有的瘋狂網絡攻擊，並形容這波網絡攻擊「來勢洶洶」。
 
 當中，人工智能（AI）正大幅降低攻擊的門檻。
@@ -2568,6 +2618,8 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 河南洛陽，有15名機關幹部「臥底」送餐，排查食品安全隱患，同時聽取外賣員的訴求。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
+
 浙江杭州一名區級街道幹部為了摸清騎手對休息驛站的實際需求，利用業餘時間當了60天外賣騎手。
 
 這些活動的目的各有不同，有的聚焦食品安全，有的關注騎手的工作環境，也有的了解騎手的配送工作流程，包括如何使用充電樁等細節。
@@ -2652,7 +2704,7 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 在激烈的台北選戰中，沈伯洋最終以66萬票、45.69%得票率，敗給蔣萬安的78萬票、53.72%得票率。不過，這已是民進黨自1998年陳水扁競逐連任失利以來，在台北市長選舉中的最佳成績。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F58ba%2Flive%2Ff8910550-05e5-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>台灣總統賴清德在台北總統府發表新年講話（1/1/2027）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pqhx4z.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 觀看：台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？</em></p>
 
@@ -2820,6 +2872,8 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 多項研究發現，一個人感受到的社會連結是預測整體壽命的重要指標，其重要性與運動習慣和飲食方式不相上下。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
+
 社交生活可能透過多種方式影響健康。身邊有一群親近的人，可以為我們提供人際支援網絡，令照顧子女等日常生活中的實際挑戰變得較容易應付，減少壓力。另一方面，感到被社會排斥，本身也會帶來壓力。
 
 例如，孤獨感會觸發過度活躍的免疫反應，因為身體會以為自己可能受到攻擊，於是作出防禦準備。
@@ -2926,7 +2980,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 英國邊境部隊（Border Force）今年已檢獲超過25,000件冒牌軟膠玩具，並警告這些產品可能帶來安全風險。與此同時，英國特許貿易標準協會（Chartered Trading Standards Institute，CTSI）表示，已阻止超過130萬件不安全或「不符合規定」的軟膠玩具進入英國。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F58ba%2Flive%2Ff8910550-05e5-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>台灣總統賴清德在台北總統府發表新年講話（1/1/2027）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
 但這些技術簡單的玩具，究竟有甚麼魅力，令孩子、家長以至成年愛好者都如此渴望入手？
 
@@ -3056,6 +3110,8 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 
 「我在 Instagram 看到一個迷因說，塔羅比心理治療便宜，我覺得這幾乎總結了一切，」倫敦大學金匠學院（Goldsmiths, University of London）媒體與傳播講師、塔羅與 AI 研究共同作者瓦娜·戈布洛特博士（Dr Vana Goblot）分析。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
+
 她向BBC解釋，新冠疫情帶來的不穩定，可能是態度轉向這些較非傳統實踐的部分原因。「我們活在非常不確定的時代——真相價值正在侵蝕的時代」。
 
 她說：「有政客公開說謊，經濟不確定與不平等正在加劇。自疫情以來，我注意到更多身心靈活動，不只是塔羅，所有與某種靈性形式相關的事物，都被Z世代接受並擁有。」
@@ -3163,6 +3219,8 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 「我們研究的那隻貓，是由一個當地家庭送到庇護中心的。他們最初把牠當作寵物飼養，後來才發現牠並不是一般的家貓。」
 
 不過，要確認蒂格里諾確實屬於一個科學界此前未知的物種，諾加萊斯－阿斯庫蘭茲必須將牠的 DNA 與其他現存的「虎貓」，以及博物館收藏的骨骼標本進行比較。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
 她說：「這些證據足以證明，牠們是不同的物種，擁有另一條獨立的演化分支。」
 
@@ -3295,6 +3353,8 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 圖像加註文字， 「阿提米絲二號」的四名太空人：瑞德·懷斯曼（Reid Wiseman）、維克多·格洛弗（Victor Glover）、克里斯蒂娜·科赫和傑里米·漢森（Jeremy Hansen）。
 
 美國太空總署具有歷史意義的「阿提米絲二號」（Artemis II）任務，將四名太空人送往人類歷來距離地球最遠的地方。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
 今年4月，四人乘坐一艘大小相當於小型巴士的太空艙，在為期九天的旅程中飛越月球背面，再返回地球。
 

@@ -1,3 +1,53 @@
+### Cummins fronts sandpaper forum as CEO says saga has taken a toll on players
+
+*2027-01-02 07:16*
+
+Cricket Australia boss Todd Greenberg has conceded the renewed ball-tampering furore would have taken a toll on players, with Pat Cummins having now fronted the sport's truth forum.
+
+標籤：Cricket、Sport
+
+
+---
+### Trump delivered a lethal message to Iran in defiance of new Congress
+
+*2027-01-02 06:28｜Laura Tingle*
+
+The global scepticism about what now drives Donald Trump's international actions — and therefore his renewed attack on Iran — is now profound.
+
+標籤：War、World Politics
+
+
+---
+### Sydney rock oyster has new competition in Queensland
+
+*2027-01-02 06:14｜Isobel Gallagher*
+
+Queensland has found an alternative to the Sydney rock oyster -- a native species that loves the heat.
+
+標籤：Food and Drink、Climate Change、Small Businesses、Hospitality Industry、Fishing and Aquaculture Industry
+
+
+---
+### Union boss outraged at 'appalling' rush to condemn police over death in custody
+
+*2027-01-02 06:03｜Olivia Mason*
+
+The president of the Police Association of SA has released a statement defending members after a man died during an arrest on Boxing Day.
+
+標籤：Black Deaths In Custody、Police
+
+
+---
+### Hall of fame legend John Nicholls, Carlton's greatest footballer, dies at 87
+
+*2027-01-02 04:50｜Russell Jackson*
+
+John Nicholls, the Australian Football Hall of Fame Legend who was widely regarded as one of the most skilful and brilliant players in the game's history, has died at the age of 87.
+
+標籤：AFL、Sport、Australian Rules Football
+
+
+---
 ### Alleged New Year's assault victim wakes from coma
 
 *2027-01-02 04:30｜Rani Fletcher*
@@ -8,9 +58,9 @@ A man who was allegedly punched in the head in the early hours of New Year's Day
 
 
 ---
-### Community in shock after woman killed in random roadside attack
+### Police video shows dramatic arrest after woman killed in random roadside attack
 
-*2027-01-02 04:07*
+*2027-01-02 04:07｜Andrew Chounding, Kirsty Lichtenstein, and Georgia Loney*
 
 A man remains in police custody suspected of attacking two women on an isolated road in country Western Australia, killing one woman aged in her 60s and leaving a 72-year-old in hospital.
 
@@ -58,7 +108,7 @@ The US and Israel have launched fresh strikes against Iran in a major resumption
 
 
 ---
-### When was the last time someone filled up your car for you?
+### Tourists enjoy 'old school luxury' when fuelling up
 
 *2027-01-02 02:01｜Will Corbett*
 
@@ -68,11 +118,11 @@ Once part-and-parcel of fuelling up, a full driveway service station is now hard
 
 
 ---
-### Police at scene of incident in Adelaide's north-east
+### Man charged with murdering woman at Adelaide unit
 
 *2027-01-02 00:27*
 
-Police say emergency services were called to reports of a domestic incident in the early hours of Saturday morning.
+Police say a man has been arrested and charged with murder after a domestic incident in the early hours of Saturday morning.
 
 標籤：Police
 
@@ -88,11 +138,11 @@ Western Australian Adriana Della Franca has competed in horseback archery around
 
 
 ---
-### Summer showcases the extremes of life in Western Australia
+### Perth hits 44C as summer showcases extremes of life in Western Australia
 
 *2027-01-02 00:03｜Tabarak Al Jrood*
 
-After a hot end to spring, December wasted little time reminding Western Australians just how intense summer can be — and our readers' photographs tell the story.
+The city swelters through its hottest day of summer so far after December wasted little time reminding Western Australians just how intense summer can be — with our readers' photographs telling the story.
 
 標籤：Weather、Photography
 
@@ -195,53 +245,3 @@ The Canberra Symphony Orchestra's Future Pathways Program provides opportunities
 One of the most famous college American football games, the Rose Bowl, has been postponed for the first time in its history due to torrential rain in California.
 
 標籤：American Football、Sport
-
-
----
-### Army beats navy in lesser-known Sydney Hobart competition
-
-*2027-01-01 21:15｜Ashleigh Barraclough*
-
-The Oggin Cup is a race within a race — it's the army versus the navy. And this year, the army came out on top.
-
-標籤：Sailing、Defence Forces、Sport
-
-
----
-### Brisbane International 'knocking on the door' to level up
-
-*2027-01-01 21:06｜Jessica Stewart*
-
-The Queensland Tennis Centre is set for a significant transformation ahead of Brisbane 2032, including a new 3,000-seat show court arena and another 12 match courts.
-
-標籤：Tennis
-
-
----
-### Life as a small town's only police officer
-
-*2027-01-01 21:00｜Harrison Tippet*
-
-Joshua Goonan is Birregurra's sole police officer. It's a job where he has to balance being an authority figure with being a community member.
-
-標籤：Human Interest、Police、Regional Communities
-
-
----
-### Donated ultrasound a family legacy in action for Adelaide wildlife
-
-*2027-01-01 20:43｜Matthew Ward Agius*
-
-Pretzel is an orphaned koala joey with pneumonia, but his weekly check-ups are being boosted by having a state-of-the-art ultrasound available at an Adelaide wildlife clinic.
-
-標籤：Animals、Veterinary Medicine、Endangered and Protected Species、Human Interest
-
-
----
-### Exotic macaw becomes caregiving mum's friend and avenue to step outside
-
-*2027-01-01 20:33｜Nikki Sorbello*
-
-With her companion animal on her shoulder, Sharmaine Hondow dares to step outside her home and caring responsibilities to explore life again.
-
-標籤：Carers、Birds、Human Interest

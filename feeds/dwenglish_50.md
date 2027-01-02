@@ -1,3 +1,13 @@
+### India news: US-Israel strikes on Iran raise concerns for India
+
+*2027-01-02 05:35*
+
+A conflict in the Middle East could raise energy costs, threaten millions of migrant workers and hit key export industries in one of the world's largest economies. DW has more.
+
+標籤：News
+
+
+---
 ### US, Israel launch new strikes on Iran
 
 *2027-01-01 23:52*
@@ -185,16 +195,6 @@ A massive avalanche struck Gund Gul Sheikh village in Kashmir's Gurez valley, wi
 Pakistan's military said 45 militants and 23 soldiers were killed in two separate ‌clashes ⁠in Balochistan and another province on the border with Afghanistan.
 
 標籤：News
-
-
----
-### India's space start-ups struggle to lift off commercially
-
-*2026-12-31 18:22*
-
-A growing start-up sector and rising investment have yet to make India a major force in the global space market.
-
-標籤：World
 
 
 ---
