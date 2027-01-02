@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2027-01-02T21:05:00+08:00</updated>
+  <updated>2027-01-02T21:58:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,35 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883796-20270102.htm</id>
+    <title>伊朗稱美以空襲釀97死近400傷　美駐中東多國大使館通報遇襲</title>
+    <updated>2027-01-02T21:58:00+08:00</updated>
+    <content type="html"><![CDATA[
+<p>美國總統特朗普指控德黑蘭研發化武和策劃暗殺他和美國官員，聯同以色列再向伊朗發動空襲，目標包括一場相信有伊朗最高領袖穆傑塔巴及伊斯蘭革命衛隊總司令瓦希迪參與的會議。 瓦希迪其後否認有關穆傑塔巴喪生的報道。穆傑塔巴的社交平台亦更新動態，發布帖文呼籲民眾繼續保持警惕，積極投身於維護伊朗利益的行動。以色列政府說，目前無法確定穆傑塔巴的生死。 伊朗衛生部表示，美以空襲已造成至少97人死亡，近400人受傷，包括多名伊斯蘭革命衛隊成員。伊朗隨後反擊，美國駐卡塔爾、伊拉克及沙特的大使館都通報，遭無人機襲擊。 革命衛隊海軍又下令所有運油輪駛離波斯灣和阿曼灣的碼頭。英國海上貿易行動辦公室通報，一艘運油輪在阿曼灣航行時被不明發射物擊中。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883796-20270102.htm"/>
+    <summary>美國總統特朗普指控德黑蘭研發化武和策劃暗殺他和美國官員，聯同以色列再向伊朗發動空襲，目標包括一場相信有伊朗最高領袖穆傑塔巴及伊斯蘭革命衛隊總司令瓦希迪參與的會議。 瓦希迪其後否認有關穆傑塔巴喪生的報道。穆傑塔巴的社交平台亦更新動態，發布帖文...</summary>
+    <published>2027-01-02T21:58:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883795-20270102.htm</id>
+    <title>尖沙咀諾士佛臺有酒吧起火無人傷</title>
+    <updated>2027-01-02T21:41:00+08:00</updated>
+    <content type="html"><![CDATA[
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883795_1_20270102214138.jpg&q=75">
+</div>
+<p>尖沙咀諾士佛臺有酒吧發生火警，無人受傷。
+</p>
+<p>尖沙咀諾士佛臺有酒吧發生火警，無人受傷。 警方晚上7時許接報，指諾士佛臺地下一間酒吧廚房冒煙，當時沒有顧客。消防將火警列為二級，其後將火救熄。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883795-20270102.htm"/>
+    <summary>尖沙咀諾士佛臺有酒吧發生火警，無人受傷。 警方晚上7時許接報，指諾士佛臺地下一間酒吧廚房冒煙，當時沒有顧客。消防將火警列為二級，其後將火救熄。 編輯：陳樂謙</summary>
+    <published>2027-01-02T21:41:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883794-20270102.htm</id>
     <title>伊朗伊斯蘭革命衛隊總司令否認有關最高領袖遇襲喪生報道</title>
-    <updated>2027-01-02T21:05:00+08:00</updated>
+    <updated>2027-01-02T13:05:00+00:00</updated>
     <content type="html"><![CDATA[
 <p>伊朗伊斯蘭革命衛隊總司令瓦希迪向伊朗國營電視台否認有關最高領袖穆傑塔巴在近期襲擊中喪生的報道。 美國與以色列再向伊朗發動空襲，紐約時報較早時報道，美國總統特朗普表示，空襲擊中一場相信有穆傑塔巴及瓦希迪參與的會議，兩人在襲擊中都身亡的機會有五成，甚至七成。 瓦希迪表示，敵人指穆傑塔巴與他已死，是為了給那些企圖製造混亂、破壞伊朗國內局勢的人帶來希望。他又說，將再次聽到敵人絕望和懇求結束戰爭的聲音，只有伊朗人民才能決定戰爭的結束。 伊朗武裝部隊總參謀長阿卜杜拉希亦說，在最高領袖的領導和指揮下，美以的所有目標和利益都將遭到伊朗猛烈和毀滅性打擊，武裝部隊將用比以往更強大的力量保衛伊朗。 以色列政府發言人當地星期六在記者會則說，目前無法確定穆傑塔巴的生死。
 </p>]]></content>
@@ -24,7 +50,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883792-20270102.htm</id>
     <title>天后八旬婦失12萬元燕窩疑被前外傭偷走　警方列作盜竊案</title>
-    <updated>2027-01-02T20:43:00+08:00</updated>
+    <updated>2027-01-02T12:43:00+00:00</updated>
     <content type="html"><![CDATA[
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883792_1_20270102204320.jpg&q=75">
 </div>
@@ -1439,35 +1465,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883664-20270101.htm"/>
     <summary>元旦假期首日，截至早上10時，有29萬多人次出入境，出境有超過18萬3000人次，入境就有10萬8000多人次。 入境的內地訪客有5萬4000多人次，出境的香港居民有8萬9000多人次。 最多人經羅湖及皇崗管制站出入境，分別有6萬4000多...</summary>
     <published>2027-01-01T11:59:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883663-20270101.htm</id>
-    <title>廣州中級人民法院裁定中國恒大地產集團破產</title>
-    <updated>2027-01-02T11:18:15.818147+00:00</updated>
-    <content type="html"><![CDATA[
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883663_1_20270101114846.jpg&q=75">
-</div>
-<p>法院公告指出，恒大地產不能清償到期債務，並且資產不足以清償全部債務。（港台圖片）
-</p>
-<p>廣州中級人民法院裁定中國恒大地產集團破產。最高人民法院設立的全國企業破產重整案件信息網公布法院的公告，星期四裁定恒大地產破產。 公告指出，根據專項審計及管理人員實際清查情況，恒大地產不能清償到期債務，並且資產不足以清償全部債務，無人提出重整或和解申請。 內地法院去年8月對中國恒大創始人許家印判處無期徒刑，廣州法院隨後受理當地銀行對恒大地產的破產清算申請，並指定清算組擔任管理人，具體負責開展各項破產工作。 外電較早前報道，恒大地產破產清算案第一次債權人會議在上月初召開，管理人說，恒大地產已資不抵債，提請宣告破產。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883663-20270101.htm"/>
-    <summary>廣州中級人民法院裁定中國恒大地產集團破產。最高人民法院設立的全國企業破產重整案件信息網公布法院的公告，星期四裁定恒大地產破產。 公告指出，根據專項審計及管理人員實際清查情況，恒大地產不能清償到期債務，並且資產不足以清償全部債務，無人提出重整...</summary>
-    <published>2027-01-01T11:50:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883662-20270101.htm</id>
-    <title>韓國上月出口創單月新高　全年出口創53年最大升幅</title>
-    <updated>2027-01-02T11:18:15.818147+00:00</updated>
-    <content type="html"><![CDATA[
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883662_1_20270101114541.jpg&q=75">
-</div>
-<p>韓國去年12月出口按年增長1.03倍，達到1413億美元，創單月新高。（港台圖片）
-</p>
-<p>韓國去年12月出口按年增長1.03倍，達到1413億美元，創單月新高，亦是連續19個月按年增長，表現好過市場預期，受惠人工智能投資推動晶片銷售創新高。上月半導體出口急升約2.6倍，同樣創單月新高。 韓國全年出口增68.2%，達到1.2萬億美元，創53年以來最大年度升幅。 韓國產業通商資源部指出，上月對中國出口增長近1.5倍，對美國出口增長逾1.6倍，對東南亞出口增長1.1倍，對中東出口則下跌15%。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883662-20270101.htm"/>
-    <summary>韓國去年12月出口按年增長1.03倍，達到1413億美元，創單月新高，亦是連續19個月按年增長，表現好過市場預期，受惠人工智能投資推動晶片銷售創新高。上月半導體出口急升約2.6倍，同樣創單月新高。 韓國全年出口增68.2%，達到1.2萬億美...</summary>
-    <published>2027-01-01T11:49:00+08:00</published>
   </entry>
 </feed>

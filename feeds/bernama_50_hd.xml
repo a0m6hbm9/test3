@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://bernama.com/man/</id>
   <title>馬新社中文網 BERNAMA（馬來西亞國家新聞社）</title>
-  <updated>2027-01-02T18:32:00+00:00</updated>
+  <updated>2027-01-02T14:50:00+00:00</updated>
   <author>
     <name>馬新社中文網 BERNAMA（馬來西亞國家新聞社）</name>
   </author>
@@ -183,53 +183,6 @@
     <published>2027-01-01T11:48:00+00:00</published>
   </entry>
   <entry>
-    <id>https://bernama.com/man/news.php?id=2654323</id>
-    <title>民航管理局指示航空公司·重评估西亚航线营运风险</title>
-    <updated>2027-01-02T18:32:00+00:00</updated>
-    <author>
-      <name>BERNAMA</name>
-    </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6e1cb581148599948c684fdef70ac85a5ea9612cd34ef&q=75">
-</div>
-<p>（雪邦2日马新社讯）随着西亚军事冲突升级，马来西亚民航管理局（CAAM）已发布安全指令，提醒国内所有航空营运商和飞行运行人员，注意西亚民航营运所面临日益加剧的安全和保安风险。
-</p>
-<p>民航管理局总执行长拿督诺阿兹曼机长在今天发布的安全资讯，强烈建议在该区域或邻近地区营运的大马航空公司，立即重新评估营运风险。
-</p>
-<p>“鉴于近期中东军事冲突升级，民航管理局强烈建议执飞或计划执飞往返或途经中东地区航班，包括受影响的邻近空域的大马航空营运商，立即重新评估相关安全和保安风险。
-</p>
-<p>“即使没有公布空域限制措施，也不代表有关空域适合安全执行预定飞行任务。”
-</p>
-<p>诺阿兹曼强调，这场冲突具有不可预测性，当地安全局势依然动荡，并可能在短时间内恶化，对民航营运的安全和永续造成重大影响。
-</p>
-<p>“民航管理局敦促大马航空营运商提高警惕，并随着局势发展持续重新评估运营风险。
-</p>
-<p>“若已鉴定的风险无法充分缓解，航空营运商受促避免执飞受影响的航班；至于已在飞行途中的航班，则应立即采取适当的应急措施。”
-</p>
-<p>根据该指令，民航营运可能面临多种风险，包括导弹和无人机活动、防空军事行动、坠落残骸、民航飞机遭误判、航空基础设施受到威胁，以及全球导航卫星系统（GNSS）受到干扰。
-</p>
-<p>民航管理局指出，美国国务院已将巴林、约旦、科威特、阿曼、卡塔尔、沙地阿拉伯和阿联酋的旅行劝告提升至第四级（切勿前往）。
-</p>
-<p>该局也提及英国外交、联邦及发展事务部针对空域关闭和航班营运受影响所发布的警告，以及欧洲航空安全局目前仍生效的冲突地区资讯通报。
-</p>
-<p>民航管理局指示航空营运商重新评估预定航线和飞行高度层的适宜性，重新审视目的地机场和备降机场，并将燃油需求和有限的备降选项纳入考量，同时确保机组人员充分了解GNSS和通讯可能受到影响的情况。
-</p>
-<p>另一方面，据马新社今天在吉隆坡国际机场（KLIA）进行查访发现，飞往西亚和欧洲的航班大致上如期运行，不过，部分飞往海湾地区的航班已取消，涉及的航班日期直至明天。
-</p>
-<p>查询KLIA第一航站楼的离境航班时间表发现，取消的航班主要涉及大马航空飞往沙地阿拉伯和卡塔尔的航班，包括飞往吉达（MH150和MH156）、麦地那（MH152和MH158），以及多哈（MH160）的航班。
-</p>
-<p>较早前，原定飞往多哈的MH164航班因空域关闭，被迫改道飞往印度孟买。
-</p>
-<p>而卡塔尔航空、阿联酋航空和沙地阿拉伯航空等中东主要航空公司，仍按原定时间表从KLIA起飞。
-</p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium&q=75">
-</div>]]></content>
-    <link href="https://bernama.com/man/news.php?id=2654323"/>
-    <summary>民航管理局指示航空公司·重评估西亚</summary>
-    <category term="民航管理局指示航空公司·重评估西亚航线营运风险"/>
-    <category term="news malaysia"/>
-    <published>2027-01-02T18:32:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://bernama.com/man/news.php?id=2654258</id>
     <title>卫生部：全国724元旦宝宝迎2027</title>
     <updated>2027-01-02T14:50:00+00:00</updated>
@@ -367,11 +320,16 @@
   <entry>
     <id>https://bernama.com/man/news.php?id=2654204</id>
     <title>去年售21万5642车·宝腾销量史上第四高</title>
-    <updated>2027-01-02T12:44:00+00:00</updated>
-    <author>
-      <name>BERNAMA</name>
-    </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F1f38844d688cc1ff73ca5a3c2b0e660d61cd6fe90a7ff&q=75">
+    <updated>2027-01-02T14:23:18.922917+00:00</updated>
+    <content type="html"><![CDATA[<p>|
+</p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75">
+</div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75">
+</div>
+<p>02/01/2027 12:44 PM
+</p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F1f38844d688cc1ff73ca5a3c2b0e660d61cd6fe90a7ff&q=75">
 </div>
 <p>（吉隆坡2日马新社讯）宝腾汽车销量于2026全年高达21万5642辆，相比2025年增长36.5%，创下该公司43年来第四高的年度销量纪录。
 </p>
@@ -398,11 +356,78 @@
 <p>宝腾新能源科技公司（PRO-NET）总执行长张强说，e.MAS的销售表现归功于销售和售后服务网络的扩大，以及通过合作加强马来西亚充电基础设施，为消费者提供更多充电选择。
 </p>
 <p>“因此，xEV车款目前占宝腾整体销量近20%，使公司提前达到政府为大马原始设备制造商（OEM）设定的2030年目标。”
-</p>]]></content>
+</p>
+<p>KEYWORDS
+</p>
+<h4><a href="https://bernama.com/man/news.php?id=2654323">民航管理局指示航空公司·重评估西亚航线营运风险</a>
+</h4>
+<p>3h ago
+</p>
+<h4><a href="https://bernama.com/man/news.php?id=2654275">巴生港口去年吞吐量创新高 ·交长：破1600万标准箱大关</a>
+</h4>
+<p>6h ago
+</p>
+<h4><a href="https://bernama.com/man/news.php?id=2654258">卫生部：全国724元旦宝宝迎2027</a>
+</h4>
+<p>7h ago
+</p>
+<h4>
+  <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fkerjaya.png&q=75">
+  </div>
+</h4>
+<p>BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+</p>
+<p>Sila layari portal kerjaya BERNAMA di <a href="https://kerjaya.bernama.com/">https://kerjaya.bernama.com</a> untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+</p>
+<p>PORTAL KERJAYA BERNAMA
+</p>
+<p>BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+</p>
+<p>Close
+</p>
+<h4>Maklum Balas Pelanggan 2023
+</h4>
+<p>Para Pelanggan Yang Dihormati,
+</p>
+<p>Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+</p>
+<p>Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+</p>
+<p>Maklum balas yang diberikan adalah SULIT.
+</p>
+<p>Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+</p>
+<p>Sila klik pautan berikut:
+</p>
+<h4>
+  <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fbnr-hubungi-kami.jpg&q=75">
+  </div>
+</h4>
+<p>General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+</p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75">
+</div>
+<p> Malaysian National News Agency
+</p>
+<p>Wisma BERNAMA    No.28 Jalan BERNAMA    Off Jalan Tun Razak    50400 Kuala Lumpur    Malaysia
+</p>
+<p>[\[click here\]](https://bernama.com/man/news.php?id=2654204#)   helpdesk\[at\]bernama.com
+</p>
+<h4>新闻
+</h4>
+<h4>Microsite
+</h4>
+<h4>其他
+</h4>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ftwitter.svg&q=75">
+</div>
+<p>Post
+</p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_left.svg&q=75">
+</div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_right.svg&q=75">
+</div>]]></content>
     <link href="https://bernama.com/man/news.php?id=2654204"/>
-    <summary>去年售21万5642车·宝腾销量史上第四高</summary>
-    <category term="去年售21万5642车·宝腾销量史上第四高"/>
-    <category term="news malaysia"/>
     <published>2027-01-02T12:44:00+00:00</published>
   </entry>
   <entry>
@@ -525,11 +550,18 @@
   <entry>
     <id>https://bernama.com/man/news.php?id=2653980</id>
     <title>开学倒数两天：首相提醒家长检查书包健康卫生【视频】</title>
-    <updated>2027-01-02T12:07:53.021525+00:00</updated>
-    <author>
-      <name>BERNAMA</name>
-    </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f67570417dc69b3ef143f6a6d9dbe3965ee703ded797&q=75">
+    <updated>2027-01-02T14:23:18.922917+00:00</updated>
+    <content type="html"><![CDATA[<p>|
+</p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75">
+</div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75">
+</div>
+<p>普通新闻
+</p>
+<p>02/01/2027 09:00 AM
+</p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f67570417dc69b3ef143f6a6d9dbe3965ee703ded797&q=75">
 </div>
 <p>（士毛月1日马新社讯）2027年新学年将于来临周一开课，首相拿督斯里安华劝请家长全心为孩子做好开学准备，包括确保学习用品齐全、身体健康及个人卫生情况良好。
 </p>
@@ -538,6 +570,8 @@
 <p>安华今日在普通行动部队第4营的阿达克瓦祈祷所完成周五聚礼后，对记者说：“提醒家长和学生，检查书本、留意健康、修剪头发。希望家长专注于这些事。
 </p>
 <p>“其他事情就别想了，大家改天再想，留给我明天去想。但今天，一定要好好准备。”
+</p>
+<p>出席者包括全国总警长丹斯里莫哈末卡立。
 </p>
 <p>安华也提醒，政府向每名学生发放200令吉开学援助金，以协助他们做好开学准备，家长也须在家督促及关心孩子。
 </p>
@@ -548,11 +582,78 @@
 <p>安华去年10月9日提呈2027年财政预算案时宣布，开学援金从每名学生150令吉调高至200令吉，涉及10亿令吉拨款，惠及530万名学生。
 </p>
 <p>教育部财务组秘书雅耶阿都干尼周二说，A组州属的学校须从1月10日起向家长发放开学援金，B组州属的学校则从1月11日起发放，发放期限直至2月28日。
-</p>]]></content>
+</p>
+<p>KEYWORDS
+</p>
+<h4><a href="https://bernama.com/man/news.php?id=2654323">民航管理局指示航空公司·重评估西亚航线营运风险</a>
+</h4>
+<p>3h ago
+</p>
+<h4><a href="https://bernama.com/man/news.php?id=2654275">巴生港口去年吞吐量创新高 ·交长：破1600万标准箱大关</a>
+</h4>
+<p>6h ago
+</p>
+<h4><a href="https://bernama.com/man/news.php?id=2654258">卫生部：全国724元旦宝宝迎2027</a>
+</h4>
+<p>7h ago
+</p>
+<h4>
+  <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fkerjaya.png&q=75">
+  </div>
+</h4>
+<p>BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+</p>
+<p>Sila layari portal kerjaya BERNAMA di <a href="https://kerjaya.bernama.com/">https://kerjaya.bernama.com</a> untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+</p>
+<p>PORTAL KERJAYA BERNAMA
+</p>
+<p>BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+</p>
+<p>Close
+</p>
+<h4>Maklum Balas Pelanggan 2023
+</h4>
+<p>Para Pelanggan Yang Dihormati,
+</p>
+<p>Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+</p>
+<p>Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+</p>
+<p>Maklum balas yang diberikan adalah SULIT.
+</p>
+<p>Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+</p>
+<p>Sila klik pautan berikut:
+</p>
+<h4>
+  <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fbnr-hubungi-kami.jpg&q=75">
+  </div>
+</h4>
+<p>General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+</p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75">
+</div>
+<p> Malaysian National News Agency
+</p>
+<p>Wisma BERNAMA    No.28 Jalan BERNAMA    Off Jalan Tun Razak    50400 Kuala Lumpur    Malaysia
+</p>
+<p>[\[click here\]](https://bernama.com/man/news.php?id=2653980#)   helpdesk\[at\]bernama.com
+</p>
+<h4>新闻
+</h4>
+<h4>Microsite
+</h4>
+<h4>其他
+</h4>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ftwitter.svg&q=75">
+</div>
+<p>Post
+</p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_left.svg&q=75">
+</div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_right.svg&q=75">
+</div>]]></content>
     <link href="https://bernama.com/man/news.php?id=2653980"/>
-    <summary>开学倒数两天：首相提醒家长检查书</summary>
-    <category term="开学倒数两天：首相提醒家长检查书包健康卫生【视频】"/>
-    <category term="news malaysia"/>
     <published>2027-01-02T09:00:00+00:00</published>
   </entry>
   <entry>
@@ -659,47 +760,6 @@
     <category term="尼泊尔山洪： 2失踪大马人身份经DNA比对确认"/>
     <category term="news malaysia"/>
     <published>2027-01-01T15:25:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://bernama.com/man/news.php?id=2654275</id>
-    <title>巴生港口去年吞吐量创新高 ·交长：破1600万标准箱大关</title>
-    <updated>2027-01-02T15:42:00+00:00</updated>
-    <author>
-      <name>BERNAMA</name>
-    </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd8619462eec2428d3a68be7a3acbe46b5f321c6954d9e&q=75">
-</div>
-<p>（布城2日马新社讯）交通部长陆兆福指出，巴生港口2026年集装箱吞吐量创下历史新高，达到1608万标准箱（TEU），首次突破1600万标准箱。
-</p>
-<p>他在文告中说，这项成绩比2025年的1514万标准箱增长6.2%。
-</p>
-<p>“考虑到当前地缘政治的不确定性、全球贸易格局的变迁，以及国际供应链的持续调整，这项成绩尤为令人鼓舞。
-</p>
-<p>“这凸显马来西亚海事与物流领域的韧性，也反映国际航运公司及港口用户持续对巴生港口保持信心。”
-</p>
-<p>他说，西港的集装箱吞吐量为1165万标准箱，比2025年的1133万标准箱增长2.8%；北港则从前一年的380万标准箱，增加16.3%至443万标准箱。
-</p>
-<p>在货物组成方面，他说，转运业务占巴生港口集装箱总吞吐量的55.6%，进口及出口业务分别占22.4%及22%。
-</p>
-<p>他说，集装箱吞吐量持续增长，凸显扩大港口处理能力的必要性，以确保基础设施限制不会阻碍马来西亚经济增长。
-</p>
-<p>“西港第二期扩建计划将在满足巴生港口中期处理能力需求及加强区域竞争力方面发挥关键作用。”
-</p>
-<p>陆兆福也祝贺巴生港务局、西港及北港，并赞扬海事及物流业界，尤其是数以千计的港口作业人员，为确保贸易活动顺利进行作出贡献。
-</p>
-<p>谈及长期扩建计划时，他说，政府在凯利岛兴建第三座港口码头的筹备工作已进入最后阶段，目前正敲定港口私营化模式。
-</p>
-<p>“交通部也将优先提升营运效率、推动数码化及自动化，并加强铁路连接，同时采用节能设备及推动更环保的港口作业。”
-</p>
-<p>他强调，这些措施旨在巩固马来西亚作为全球航运公司及物流投资首选目的地的地位，同时让本地企业及出口商能够高效且具竞争力地将货物运往国际市场。
-</p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium&q=75">
-</div>]]></content>
-    <link href="https://bernama.com/man/news.php?id=2654275"/>
-    <summary>巴生港口去年吞吐量创新高 ·交长：</summary>
-    <category term="巴生港口去年吞吐量创新高 ·交长：破1600万标准箱大关"/>
-    <category term="news malaysia"/>
-    <published>2027-01-02T15:42:00+00:00</published>
   </entry>
   <entry>
     <id>https://bernama.com/man/news.php?id=2653557</id>
@@ -988,377 +1048,6 @@
     <published>2026-11-25T17:56:00+00:00</published>
   </entry>
   <entry>
-    <id>https://bernama.com/man/news.php?id=2606753</id>
-    <title>反贪会延扣董事经理·助查肥料供应延误案</title>
-    <updated>2027-01-02T13:40:36.288849+00:00</updated>
-    <author>
-      <name>BERNAMA</name>
-    </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5e7bf29149c9c2784f4582548e6cdcb15e9e6f5b769aa&q=75">
-</div>
-<p>（亚罗士打13日马新社讯）吉打反贪污委员会延扣一名肥料供应公司的董事经理，以协助调查稻米额外复合肥料（Baja 3）供应延误案。
-</p>
-<p>据反贪会消息人士透露，亚罗士打推事庭推事艾丽雅娜今早批准反贪会的申请，延扣这名30岁左右的嫌犯4天，直至9月16日。
-</p>
-<p>这名男子于昨日下午约2时30分，到吉打反贪会办公室录供时被捕。
-</p>
-<p>本案援引2009年反贪会法令第18条文（提交虚假索赔或虚假申报）展开调查。
-</p>
-<p>随着马来西亚稻农兄弟会（PeSAWAH）于8月26日针对肥料供应延误提出投诉，反贪会已立案展开调查。
-</p>
-<p>肥料供应延误被指已影响慕达农业发展机构（MADA）辖下占地10万公顷地区的稻农需求。
-</p>]]></content>
-    <link href="https://bernama.com/man/news.php?id=2606753"/>
-    <summary>反贪会延扣董事经理·助查肥料供应延</summary>
-    <category term="反贪会延扣董事经理·助查肥料供应延误案"/>
-    <category term="news malaysia"/>
-    <published>2026-09-13T16:21:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://bernama.com/man/news.php?id=2606727</id>
-    <title>胥视修宪情况研究选区重划 · 南兰：半岛选区也纳入考量【视频】</title>
-    <updated>2027-01-02T13:40:36.288849+00:00</updated>
-    <author>
-      <name>BERNAMA</name>
-    </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F42f83dd5464eb6a9a3901c0cad57d0415f1fb0f929b46&q=75">
-</div>
-<p>（布城13日马新社讯）选举委员会主席拿督斯里南兰哈伦说，选委会将胥视修宪情况，研究选区重划事宜。
-</p>
-<p>他今天发文告说，反贪会关注首相拿督斯里安华在上周五，提到修宪增加沙巴和砂拉越国会议席建议的言论。
-</p>
-<p>他指出，日后增加国席的话，也将把大马半岛选区纳入考量，并以沙巴和砂拉越代表比例从目前的情况进一步提高为原则。
-</p>
-<p>“在这3个研究单位选区划分的背景之下，选委会将胥视修宪情况进行选区重划的研究。”
-</p>
-<p>南兰也说，当官方决定出炉及有可对外公布的进展后，选委会将作进一步解释。
-</p>
-<p>安华在上周五说，政府同意提高沙巴和砂拉越国会议员的代表比例，以符合1963年马来西亚协议（MA63）的精神，而这项议决需修宪。
-</p>]]></content>
-    <link href="https://bernama.com/man/news.php?id=2606727"/>
-    <summary>胥视修宪情况研究选区重划 · 南兰：</summary>
-    <category term="胥视修宪情况研究选区重划 · 南兰：半岛选区也纳入考量【视频】"/>
-    <category term="news malaysia"/>
-    <published>2026-09-14T09:14:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://bernama.com/man/news.php?id=2606723</id>
-    <title>飞行医生服务暂停启动替代方案·4机构助卫生部提供内陆空中医疗</title>
-    <updated>2027-01-02T13:40:36.288849+00:00</updated>
-    <author>
-      <name>BERNAMA</name>
-    </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff32c74b09156c1db9d6d5ba0b3d2b6506aa64b68249d7&q=75">
-</div>
-<p>（哥打峇鲁13日马新社讯）随着砂拉越内陆地区“飞行医生服务”（FDS）暂停以进行直升机事故调查，卫生部启动替代方案，通过4家执法机构协助展开空中医疗任务，为有医疗需求的居民提供援助。
-</p>
-<p>这4家机构分别是大马皇家警察、大马皇家空军、大马海事执法机构，以及大马消拯局。
-</p>
-<p>卫生部长拿督斯里祖基菲里阿末博士说，在涉及飞行医生服务直升机事故的调查完成之前，将暂时采用上述服务。
-</p>
-<p>“目前启动的替代方案之一，是寻求消拯局通过空中紧急医疗救援服务（EMARS）提供协助。
-</p>
-<p>“我之前已在文告提到，我们已经启动相关措施，并采取其他可行方案或替代方式。”
-</p>
-<p>他今日在彭加兰仄巴的阿尔卡罗马清真寺，陪同护送“飞行医生”直升机事故罹难者之一艾努医生的遗体后，对记者这么说。
-</p>
-<p>他说，卫生部不能让有关服务中断太久，也会进一步加强安全措施。
-</p>
-<p>“卫生部目前正等待有关当局的调查结果，之后才决定下一步行动，以进一步强化安全措施，并恢复飞行医生服务的营运。
-</p>
-<p>“旗下共有7支飞行医生服务团队，为约1万4000至1万5000名一般交通路线难以到达的内陆地区居民提供服务。”
-</p>
-<p>另一方面，卫生总监拿督马哈达说，卫生部将按照卫生部长的指示，评估并重新检讨飞行医生服务所有相关合约。
-</p>
-<p>不过，他拒绝置评涉事直升机被指机龄已高的说法，并表明应交由负责调查事故的民航管理局（CAAM）处理。
-</p>
-<p>他今日为2026年马来西亚创伤大会（MTC）主持开幕式后对记者说，飞行医生服务医护人员目前每趟任务可获得30令吉津贴，也将纳入本次检讨范围。
-</p>
-<p>卫生部在该直升机事故发生后，随即宣布暂缓飞行医生服务，以便全面评估该服务的安全与营运机制。
-</p>
-<p>有关评估将涵盖飞行医生服务的整体服务框架，包括合约、治理、运作安全、服务覆盖需求，以及现有服务模式的成效。
-</p>]]></content>
-    <link href="https://bernama.com/man/news.php?id=2606723"/>
-    <summary>飞行医生服务暂停启动替代方案·4机</summary>
-    <category term="飞行医生服务暂停启动替代方案·4机构助卫生部提供内陆空中医疗"/>
-    <category term="news malaysia"/>
-    <published>2026-09-13T15:21:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://bernama.com/man/news.php?id=2606660</id>
-    <title>房地部拨642万推环境卫生运动 · 艾曼阿蒂拉：提升环境卫生标准</title>
-    <updated>2027-01-02T13:40:36.288849+00:00</updated>
-    <author>
-      <name>BERNAMA</name>
-    </author>
-    <content type="html"><![CDATA[<p>房地部拨642万推环境卫生运动 · 艾曼
-</p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0a5457c14ddc0ac8671582fab2255af35e706307a1848&q=75">
-</div>
-<p>（甲抛峇底13日马新社讯）自2021年至今年期间，房屋及地方政府部发放642万7000令吉，在635个地方政府管辖地区推行环境卫生运动。
-</p>
-<p>房地部副部长拿督艾曼阿蒂拉说，这笔通过地方政府局发放的拨款用于提升公共设备，以及提高社区环境清洁和卫生标准。
-</p>
-<p>“环境卫生不仅与清洁有关，同时与人民的健康、安全和生活质量具直接关系。
-</p>
-<p>“有鉴于此，在打造清洁、健康和安全的环境方面，需要地方政府持续采取行动和整个社区的合作，令清洁成为共同责任。”
-</p>
-<p>她今天在2026年全国世界环境卫生日庆典开幕礼暨地方政府大会闭幕仪式致词时，这么说。
-</p>
-<p>艾曼阿蒂拉说，房地部通过地方政府局和健康大马国家议程（ANMS）拨款，在今年把推行环境卫生运动的拨款增至106万令吉，去年的拨款为86万令吉。
-</p>
-<p>她指出，增加拨款之举反映政府致力于增强地方政府能力，在基层推行具高影响力的计划。
-</p>
-<p>她也说，今年房地部环境卫生运动从原有的6个次计划扩大至8个，新增“苍蝇滋生管控运动”和“清洁夜市运动”。
-</p>
-<p>另外6个运动分别是预防骨痛热症运动、灭鼠运动、清洁食肆运动、清洁巴刹运动、“BMW”地方政府清洁公厕运动，以及流浪动物管理运动。
-</p>]]></content>
-    <link href="https://bernama.com/man/news.php?id=2606660"/>
-    <summary>房地部拨642万推环境卫生运动 · 艾曼</summary>
-    <category term="房地部拨642万推环境卫生运动 · 艾曼阿蒂拉：提升环境卫生标准"/>
-    <category term="news malaysia"/>
-    <published>2026-09-13T13:27:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://bernama.com/man/news.php?id=2606651</id>
-    <title>医保涨或致政府医院病患增·卫生部持续规划和预测应对</title>
-    <updated>2027-01-02T13:40:36.288849+00:00</updated>
-    <author>
-      <name>BERNAMA</name>
-    </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F23c6b1d4c0ebe714966fd0f64a3ef10963450e10568af&q=75">
-</div>
-<p>（乔治市13日马新社讯）随着医疗保险费用上涨，卫生部持续针对医疗服务需求进行规划和预测，以应对政府医院病患人数可能增加的情况。
-</p>
-<p>卫生总监拿督马哈达说，有关规划和预测是公共医疗领域日常和长期规划的一部分，其中也包括评估财政需求，以应对医疗服务需求的变化。
-</p>
-<p>他今日为2026年马来西亚创伤大会（MTC）主持开幕式后对记者说：“在医疗服务方面，尤其是公共医疗领域，无论是日常还是未来规划，我们都会预测可能出现的情况等等。
-</p>
-<p>“这些预测是制定规划，以及政府提供财政支持的依据之一，以确保妥善应付医疗服务需求，政府也会以此为根据，在财政等方面给予相应支持。”
-</p>
-<p>他是回应媒体引述KSI亚太策略研究院主席丹斯里杨元庆指出，医疗保险费用每年上涨高至20%的情况令人担忧，必须受到严正关注，以免进一步加重人民的经济负担。
-</p>
-<p>杨元庆指出，这个涨幅比私人医疗领域逐年调高的收费更为显著，不仅对病患和公众造成压力，也会增加政府在医疗拨款方面的负担。
-</p>
-<p>马哈达说，卫生部也关注到医保费用被指每年涨幅高达两成的问题，因为这可能加重人民负担，并影响公众对公共医疗服务的使用需求。
-</p>
-<p>他说，卫生部目前正与财政部通过跨部门联合委员会合作研究该问题，包括政府通过基本医疗及健康保险与伊斯兰保险计划“Medi-Asas”所采取的措施。
-</p>
-<p>Medi-Asas旨在让大马人民能获得更可负担且具永续性的医疗保障。
-</p>
-<p>“至于保险等事务，主要涉及其他负责监管保费等方面的机构。因此，正如我刚才一开始所说，这类问题涉及其他机构，而我们也已经与相关机构展开合作，以处理相关事项。”
-</p>]]></content>
-    <link href="https://bernama.com/man/news.php?id=2606651"/>
-    <summary>医保涨或致政府医院病患增·卫生部持</summary>
-    <category term="医保涨或致政府医院病患增·卫生部持续规划和预测应对"/>
-    <category term="news malaysia"/>
-    <published>2026-09-13T17:57:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://bernama.com/man/news.php?id=2606649</id>
-    <title>环境局名义信函文件·非官方渠道发出无效</title>
-    <updated>2027-01-02T13:40:36.288849+00:00</updated>
-    <author>
-      <name>BERNAMA</name>
-    </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6a7dcc96f8c2456a0518f54a6c6668266aa6279259121&q=75">
-</div>
-<p>（布城13日马新社讯）环境局强调，任何使用该局官员姓名、职务或资料处理公务，但并非通过规定的官方渠道和程序发出的信函或文件均属无效，也不会被承认为该局的正式文件。
-</p>
-<p>环境局指出，近期社交媒体流传多项相关事件，媒体也报道有人滥用环境局名称、官员姓名和资料进行预订与采购事务，包括据报道发生在吉隆坡的案件，因此阐明此事。
-</p>
-<p>“环境局不允许任何人在未经授权的情况下使用本局官员的姓名、职务或资料，因为这可能误导公众和利益相关方，并有损本局的公信力与廉正。”
-</p>
-<p>环境局今日发文告严正否认该局和官员涉及任何由其他人士冒用该局官员姓名、职务或身份进行的预订、采购、委任供应商或任何采购交易的行为。
-</p>
-<p>文告说，该局严正看待此事，已向警方报案要求展开进一步调查，并将全力配合调查，并确保依法处理此事。
-</p>
-<p>“环境局的一切公务，包括采购和供应商委任事宜，都必须按照规定的方式、程序和官方渠道进行。”
-</p>
-<p>环境局指出，任何人士若对使用环境局名义发出的信函或文件的真实性存有疑问，受促通过官方渠道直接向环境局求证。
-</p>]]></content>
-    <link href="https://bernama.com/man/news.php?id=2606649"/>
-    <summary>环境局名义信函文件·非官方渠道发出</summary>
-    <category term="环境局名义信函文件·非官方渠道发出无效"/>
-    <category term="news malaysia"/>
-    <published>2026-09-13T18:52:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://bernama.com/man/news.php?id=2606620</id>
-    <title>飞医直升机事故：5罹难者遗体今早移交家属</title>
-    <updated>2027-01-02T13:40:36.288849+00:00</updated>
-    <author>
-      <name>BERNAMA</name>
-    </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0ea8ab8646771d9ffe066d19d885a4016aa61270b03b7&q=75">
-</div>
-<p>（吉隆坡13日马新社讯）卫生部长拿督斯里祖基菲里阿末博士说，弄勒浪飞行医生服务（FDS）直升机事故5名罹难者的遗体通过脱氧核糖核酸（DNA）分析鉴定身份之后，已于今早在美里医院法医部移交予家属。
-</p>
-<p>他今天发文告说，卫生部在警方和大马化学局正式鉴定罹难者身份后，协调把遗体运往各个安葬地点。
-</p>
-<p>他指出，艾努医生遗体将通过大马皇家空军专机从美里运往吉兰丹哥打峇鲁，并安葬在彭加兰芝柏里格德柏穆斯林墓园。
-</p>
-<p>他说，护士黛布拉遗体则将通过飞机从美里运往古晋，于周一（14日）在甘榜瑟玛当下葬；护士洁西巴雅遗体也将于今天从美里医院运回家，葬礼将于周一在蓝卑尔婆罗洲福音墓园。
-</p>
-<p>他也说，助理医疗官亚历克森遗体将于今天从美里医院运回家，并在周二（15日）葬于蓝卑尔圣公会墓园。
-</p>
-<p>“机师再诺遗体将通过马航的航班从美里运往吉隆坡国际机场第一航厦，下葬于森美兰新那旺Forest Height墓园。”
-</p>
-<p>祖基菲里感谢大马武装部队提供大马皇家空军后勤设备，把罹难者遗体运回半岛。
-</p>
-<p>他也向警方、大马化学局、消拯局、砂拉越伊斯兰宗教局（JAIS）、美里医院管理层，以及所有参与搜救行动至处理遗体事务的相关机构致以谢意。
-</p>
-<p>他强调，随着飞行医生服务暂时停止，以展开调查、审查及全面评估，卫生部继续加强与消拯局的战略合作，以支持紧急医疗后送（MEDEVAC）行动顺利进行。
-</p>
-<p>他也感谢人民在这起不幸事件，对医护人员及罹难者家属给予关怀、祈祷与支持。
-</p>]]></content>
-    <link href="https://bernama.com/man/news.php?id=2606620"/>
-    <summary>飞医直升机事故：5罹难者遗体今早移</summary>
-    <category term="飞医直升机事故：5罹难者遗体今早移交家属"/>
-    <category term="news malaysia"/>
-    <published>2026-09-13T11:03:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://bernama.com/man/news.php?id=2606456</id>
-    <title>飞医直升机事故：5罹难者遗体移交家属 【视频】</title>
-    <updated>2027-01-02T13:40:36.288849+00:00</updated>
-    <author>
-      <name>BERNAMA</name>
-    </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F863d22264acf35e9761e85605dd3c2c46aa52886b1c01&q=75">
-</div>
-<p>（美里12日马新社讯）弄勒浪飞行医生服务（FDS）直升机事故的5名罹难者遗体，已于今日分别移交予家属。
-</p>
-<p>砂拉越警察总监拿督莫哈末再纳指出，随着移交程序完成，接下来的事宜包括将遗体运返家乡，将由家属通过相关方协助处理。
-</p>
-<p>“……我们已将所有遇难者（遗体）移交给家属，以进行后续安排。”
-</p>
-<p>他今日在美里医院对记者说，将根据各家庭的需求安排航班，部分遗体预计明日运返。
-</p>
-<p>“部分家属可能会选择商业航班，至于其他航班安排，则视实际安排而定。”
-</p>
-<p>他提到，警方也已完成罹难者个人物品的辨认程序，以移交予家属。
-</p>
-<p>莫哈末再纳说，空难调查局（BSKU）目前正持续调查事故真正肈因。
-</p>
-<p>执行飞医服务的直升机周二在弄勒浪坠毁，机上5人全数罹难。
-</p>]]></content>
-    <link href="https://bernama.com/man/news.php?id=2606456"/>
-    <summary>飞医直升机事故：5罹难者遗体移交家</summary>
-    <category term="飞医直升机事故：5罹难者遗体移交家属 【视频】"/>
-    <category term="news malaysia"/>
-    <published>2026-09-14T09:15:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://bernama.com/man/news.php?id=2606437</id>
-    <title>公开面试直接登门方式招募·公服委会填补逾千护士空缺</title>
-    <updated>2027-01-02T13:40:36.288849+00:00</updated>
-    <author>
-      <name>BERNAMA</name>
-    </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F00bb1c560b67ab39431c78f381bbac046aa52276c97e6&q=75">
-</div>
-<p>（江沙12日马新社讯）公共服务委员会至今已填补公共领域逾1000个护士职位空缺，并通过公开面试招募，以加快填补空缺。
-</p>
-<p>公服委会主席拿督斯里阿末再拉尼指出，这项措施是该委员会应对关键职位人力需求所采取的即时行动之一，尤其是在医疗领域需求甚高的护士职位。
-</p>
-<p>“截至目前，我们需要大约1400多名护士，已填补逾1000个职位，所以还有数百名护士需要尽快填补。”
-</p>
-<p>他今日为公服委会乌鲁芝宁（Ulu Chenein）原住民村昌明领养村项目主持移交仪式主后说，这项工作会持续进行，因为部分护士也需要接受培训，而培训需要一定时间。
-</p>
-<p>阿末再拉尼说，自今年初，公服委会已通过在全国举办的多场职业嘉年华，推行公开面试及“直接登门”方式，以让更多符合资格的青年有机会加入公共服务。
-</p>
-<p>他提到，持有护理文凭的求职者可直接到场参加面试，而尚未在线上提交申请者，也可在面试中心完成公服委会申请手续后，再参加面试。
-</p>
-<p>“这也是我们加快程序而采取的一项突破性措施。如果采用一般程序，有时可能会出现延误问题。除了护士职位，公服委会也着重填补其他需要紧急招募的关键职位，包括公共卫生助理（PKA）。
-</p>
-<p>“护士职位的需求非常高，尤其是随着医疗保健业在我国变得日益重要。我们的目标通常是将护士（招进）公共领域，因为私人领域提供的待遇可能更好，导致相当一部分护士选择加入私人领域，而不是成为公务员。”
-</p>
-<p>此外，兼任司法及法律服务委员会（SPKP）主席的阿末再拉尼说，政府不会阻止公务员在合约期满后寻找更好的就业机会，而公服委会将通过持续招募新人才，确保落实接替人力计划。
-</p>
-<p>“他们在受委任时，确实是有规定的合约（期限），但合约期满后，他们便享有自由。我们不能阻止任何有意谋取更好就业机会的政府官员。
-</p>
-<p>“我们相信接替人力计划非常重要，因此会寻找培训新人的方式。我相信，如果我们走进玲珑芝宁垦殖区等甘榜，就能找到有意加入这项服务的青年。”
-</p>]]></content>
-    <link href="https://bernama.com/man/news.php?id=2606437"/>
-    <summary>公开面试直接登门方式招募·公服委会</summary>
-    <category term="公开面试直接登门方式招募·公服委会填补逾千护士空缺"/>
-    <category term="news malaysia"/>
-    <published>2026-09-12T18:21:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://bernama.com/man/news.php?id=2606825</id>
-    <title>安华：国家不应为还债牺牲民祉</title>
-    <updated>2027-01-02T13:40:36.288849+00:00</updated>
-    <author>
-      <name>BERNAMA</name>
-    </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F984eff53a2271d3dc65357540c0619e86aa6805acf0bd&q=75">
-</div>
-<p>（新德里13日马新社讯）首相兼财长拿督斯里安华呼吁建立更公平的全球融资体系，并强调任何国家都不应被迫在偿还债务与履行对人民的责任之间作出取舍。
-</p>
-<p>“许多发展中国家正面对债务困境，或面临严重的债务风险，其中一些国家支付的债务利息甚至高于用于青年教育或照顾病患的开销。
-</p>
-<p>“任何国家都不应被迫在履行还债义务与履行对人民的责任之间作出选择。”
-</p>
-<p>他于今天闭幕的第18届金砖国家（BRICS）领导人峰会上，发表题为“塑造包容性全球增长的未来”的国家声明时这么说。
-</p>
-<p>安华指出，融资机制必须切合实际需求，并强调满足基本需求和提供公共产品的前提是，不应该导致国家陷入不可持续的债务陷阱。
-</p>
-<p>他也强调，在健全和永续的条件下，商业资本能够发挥重要作用，并呼吁推动新开发银行（New Development Bank）、本币结算机制，以及发挥伊斯兰资本市场潜力等倡议取得进展。
-</p>
-<p>安华促请各国采取具体行动，消除不公平贸易做法，并分享发展经验，同时加强技术合作，以及在半导体和人工智能（AI）等新兴领域提供培训。
-</p>
-<p>谈到绿色转型时，他说，各国应根据自身情况和发展阶段，以不同速度和路径推进转型。
-</p>
-<p>“作为我国转型进程的一部分，我们需要投资碳捕集、利用与封存（CCUS）等技术。”
-</p>
-<p>安华也形容金砖国家机制具有“关键的地缘经济优势”，并指出其庞大的综合市场可为贸易多元化创造机会，同时协助成员经济体减少对传统西方市场的过度依赖。
-</p>
-<p>“通过创造协同效应，并加以发掘和充分利用，将成为推动经济增长与共享繁荣的动力。”
-</p>
-<p>至于西亚局势，安华指出，当战争正在推高能源价格，并威胁各国经济所依赖的海上航道之际，就无法真正讨论包容性增长与繁荣。
-</p>
-<p>“马来西亚的立场明确。国家主权必须受到尊重，平民须受到保护，而全球经济的命脉不应沦为战场。
-</p>
-<p>“那些最有能力影响局势发展的国家，尤其肩负防止局势进一步升级的责任。”
-</p>
-<p>安华说，大马希望金砖国家能明确表态“占领、定居殖民主义，甚至更确切地说‘定居者恐怖主义’，都不应成为任何人的宿命；生命的价值不应因身处何地而有所不同。”
-</p>
-<p>他指出，金砖国家机制能为各国提供更多选项，并增强各国塑造周边世界的能力，但他强调，影响力本身并非最终目的。
-</p>
-<p>“对大马而言，战略自主意味着拥有选择自身道路的自由，并在关键时刻有勇气坚持自己的选择。作为金砖国家伙伴国，大马希望本着这个精神做出贡献。”
-</p>]]></content>
-    <link href="https://bernama.com/man/news.php?id=2606825"/>
-    <summary>安华：国家不应为还债牺牲民祉</summary>
-    <category term="安华：国家不应为还债牺牲民祉"/>
-    <category term="news malaysia"/>
-    <published>2026-09-13T18:52:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://bernama.com/man/news.php?id=2606774</id>
-    <title>安华赴南印度喀拉拉邦访问·会晤大宗教司及邦政府领袖</title>
-    <updated>2027-01-02T13:40:36.288849+00:00</updated>
-    <author>
-      <name>BERNAMA</name>
-    </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F714e8bc9ba76b5867bc099fc4637055d6aa6676fcce1e&q=75">
-</div>
-<p>（新德里13日马新社讯）首相兼财长拿督斯里安华在第18届金砖国家领导人峰会结束后，启程前往印度南部的喀拉拉邦，展开其印度工作访问的第二站。
-</p>
-<p>载送安华的专机于当地时间下午2时15分（大马时间下午4时45分）从新德里巴拉姆空军基地起飞，前往喀拉拉邦的科泽科德。
-</p>
-<p>在这座沿海城镇，安华将与印度大宗教司谢赫阿布巴会晤，就社区发展、教育提升及宗教间和谐交流看法。
-</p>
-<p>此外，首相也计划会见喀拉拉邦首席部长萨迪山及邦长阿勒卡。
-</p>]]></content>
-    <link href="https://bernama.com/man/news.php?id=2606774"/>
-    <summary>安华赴南印度喀拉拉邦访问·会晤大宗</summary>
-    <category term="安华赴南印度喀拉拉邦访问·会晤大宗教司及邦政府领袖"/>
-    <category term="news malaysia"/>
-    <published>2026-09-13T17:06:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://bernama.com/man/news.php?id=2653487</id>
     <title>满18岁自动登记公积金·每年增约50万年轻会员</title>
     <updated>2027-01-02T12:07:53.021525+00:00</updated>
@@ -1504,6 +1193,31 @@
     <published>2026-12-26T12:13:00+00:00</published>
   </entry>
   <entry>
+    <id>https://bernama.com/man/news.php?id=2651662</id>
+    <title>税局调整预先裁决缴费方式·今起须用虚拟账号付申请费</title>
+    <updated>2027-01-02T12:07:53.021525+00:00</updated>
+    <author>
+      <name>BERNAMA</name>
+    </author>
+    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdbf9ed27ff3078f59cfd399117c7a39f5fbf352ae10c2&q=75">
+</div>
+<p>（赛城24日马新社讯）税务预先裁决（Ketetapan Awal）申请费从今日起须通过虚拟账号（VA）缴付，以取代原有使用银行汇票及支票的人工缴费方式。
+</p>
+<p>内陆税收局今日发文告指出，此举符合该局通过MyTax网站推动服务数码化的议程，旨在让缴费更简便、快捷及高效。
+</p>
+<p>预先裁决是税收局提供的一项服务，旨在让纳税人明确了解并确认适用的税务处理方式，并确保1967年所得税法令各项条文对纳税人的适用标准一致。
+</p>
+<p>税收局指出，纳税人须提供税务识别号码（TIN）、付款人姓名及缴付金额等资料，以申请及生成虚拟账号。
+</p>
+<p>“税收局将向申请人通报所生成的虚拟账号，申请人须使用该账号，以通过网上银行、银行柜台或自动提款机缴费。”
+</p>]]></content>
+    <link href="https://bernama.com/man/news.php?id=2651662"/>
+    <summary>税局调整预先裁决缴费方式·今起须用</summary>
+    <category term="税局调整预先裁决缴费方式·今起须用虚拟账号付申请费"/>
+    <category term="news malaysia"/>
+    <published>2026-12-24T18:22:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://bernama.com/man/news.php?id=2650799</id>
     <title>旺罗斯迪辞去MPUPK特别顾问职</title>
     <updated>2027-01-02T12:07:53.021525+00:00</updated>
@@ -1619,6 +1333,41 @@
     <category term="大马谴责美国袭击古巴事件·吁国际社会介入免局势升级"/>
     <category term="news malaysia"/>
     <published>2026-12-29T10:18:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://bernama.com/man/news.php?id=2652477</id>
+    <title>马银行新加坡网络安全事故·138客户22.7万新元被转走</title>
+    <updated>2027-01-02T12:07:53.021525+00:00</updated>
+    <author>
+      <name>BERNAMA</name>
+    </author>
+    <content type="html"><![CDATA[<p>马银行新加坡网络安全事故·138客户22.
+</p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe81c9e2279e4d3b92fe50ea27e3688176b31bfa54a32d&q=75">
+</div>
+<p>（吉隆坡28日马新社讯）马银行新加坡网上银行服务发生网络安全事故，约1160名客户受未经授权活动影响，其中138名客户的资金遭未经授权转账，涉及金额达22万7000新元（约72万6600令吉）。
+</p>
+<p>马银行新加坡昨日发文告指出，银行于12月24日发现部分个人客户账户出现异常活动及交易，并立即采取预防措施，暂停Maybank2u SG网上银行服务。
+</p>
+<p>“马来亚银行新加坡正处理一起影响Maybank2u SG网上银行平台的网络安全事件。自2026年12月25日起，该平台访问权限已受到限制。手机银行、银行卡及自动提款机服务仍可使用。”
+</p>
+<p>该银行指出，已与账户受影响的客户取得联系，并将对因这起事件而遭未经授权转账的客户作出赔偿。
+</p>
+<p>该银行补充，在审查其安全保障措施的同时，该银行业与新加坡金融管理局（MAS）、新加坡网络安全局（CSA）及新加坡警方合作调查此事。
+</p>
+<p>马来亚银行新加坡也对所有个人及企业客户的转账限额作出临时调整，以加强各类线上转账的安全保障，包括FAST即时转账、PayNow、电汇、PayNow跨境转账及DuitNow扫码付款服务，同时加强诈骗及安全监控措施。
+</p>
+<p>“客户仍可通过Maybank2u SG手机银行应用程式安全使用银行及支付服务，惟交易限额已作临时调整。扣账卡、信用卡、自动提款机及自助服务终端也维持运作。”
+</p>
+<p>该银行指出，未来数日可能进一步推出额外安全与验证措施，以加强保障，并会尽可能提前通知客户。
+</p>
+<p>“我们理解此次服务中断为客户带来的不便与担忧，并向客户致歉。保障客户资金及资料安全，始终是银行的首要任务。”
+</p>]]></content>
+    <link href="https://bernama.com/man/news.php?id=2652477"/>
+    <summary>马银行新加坡网络安全事故·138客户22.</summary>
+    <category term="马银行新加坡网络安全事故·138客户22.7万新元被转走"/>
+    <category term="news malaysia"/>
+    <published>2026-12-28T09:47:00+00:00</published>
   </entry>
   <entry>
     <id>https://bernama.com/man/news.php?id=2650453</id>
@@ -1752,6 +1501,31 @@
     <category term="印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒"/>
     <category term="news malaysia"/>
     <published>2026-12-14T19:57:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://bernama.com/man/news.php?id=2647927</id>
+    <title>加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献</title>
+    <updated>2027-01-02T12:07:53.021525+00:00</updated>
+    <author>
+      <name>BERNAMA</name>
+    </author>
+    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4&q=75">
+</div>
+<p>（吉隆坡14日马新社讯）首相拿督斯里安华悼念享年88岁的加拿大前总理保罗马丁，缅怀这名坚守原则的政治家，以及在自己身陷囹圄期间一直给予支持的挚友。
+</p>
+<p>安华今天在面子书发文说，他对马丁的逝世深感悲痛，并忆述两人的友谊始于各自担任财政部长时期，从一开始就很投契，对世界理想模样也怀有共同的愿景。
+</p>
+<p>“在我多年的牢狱生涯中，他一直给予坚定的支持，我将永远铭记于心。在我人生最黑暗的时刻，他所展现的友谊与声援，彰显他坚毅的品格和深厚的人道情怀。
+</p>
+<p>“马丁的离世，让我失去了一名挚友，也让世界失去了一名坚守原则的政治家。我谨向他的妻子希拉、马丁的家属，以及加拿大人民，致以最深切的哀悼。”
+</p>
+<p>安华肯定马丁在创立二十国集团（G20）的过程中起到关键作用，也是为全球最贫困国家争取债务减免的坚定倡导者。
+</p>]]></content>
+    <link href="https://bernama.com/man/news.php?id=2647927"/>
+    <summary>加拿大前总理马丁逝世 · 安华缅怀挚</summary>
+    <category term="加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献"/>
+    <category term="news malaysia"/>
+    <published>2026-12-14T16:23:00+00:00</published>
   </entry>
   <entry>
     <id>https://bernama.com/man/news.php?id=2653531</id>
@@ -1981,5 +1755,63 @@
     <category term="全面加速集团 AI 转型"/>
     <category term="news malaysia"/>
     <published>2026-12-23T14:14:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://bernama.com/man/news.php?id=2649688</id>
+    <title>Parabilis Medicines 启动 Zolucatetide 治疗硬纤维瘤的全球 3 期 Pedestal 注册临床试验</title>
+    <updated>2027-01-02T03:48:30.975149+00:00</updated>
+    <author>
+      <name>BERNAMA</name>
+    </author>
+    <content type="html"><![CDATA[<p>Parabilis Medicines 启动 Zolucatetide 治疗硬
+</p>
+<p>Zolucatetide 是首个且唯一直接靶向 β-catenin:TCF 相互作用的抑制剂，有望成为首款直接靶向硬纤维瘤致病驱动因子的治疗药物
+</p>
+<p>PEDESTAL 试验基于 1/2 期研究数据开展，据这些数据显示，在 32 周时间节点上，客观缓解率达到 72.2%，且安全性和耐受性表现良好；3 期试验主要结果预计于 2029 年公布
+</p>
+<p>Zolucatetide 进入注册临床开发阶段，标志着重大科学里程碑的到来 —— 三十余年来一直被认为无成药性的靶点终于有望开发出治疗药物
+</p>
+<p>马萨诸塞州剑桥市, Dec 18 (Bernama) -- Parabilis Medicines (Nasdaq: PBLS) 是一家临床阶段生物制药公司，致力于攻克素来无成药性的靶点，为重疾患者开发卓越药物。该公司今日宣布启动 PEDESTAL 试验，这是其首个全球 3 期注册临床试验，旨在评估 zolucatetide 对硬纤维瘤患者的疗效。Zolucatetide 是该公司的核心在研 Helicon® 药物，也是首个且唯一直接抑制 β-catenin:TCF 相互作用（这一相互作用此前极难靶向）的药物。
+</p>
+<p>“PEDESTAL 试验的启动对 Parabilis 而言是一个重要里程碑。我们的首款在研药物进入了 3 期临床阶段，这使得我们朝着为硬纤维瘤患者提供新疗法的目标又迈进了一步，”Parabilis Medicines 董事长、首席执行官兼总裁 Mathai Mammen 医学博士、哲学博士表示，“我们研发 zolucatetide 的初衷是阻断难以靶向的 β-catenin:TCF 相互作用，从生物学根源上解决此类肿瘤的病因。我们在 1/2 期试验中观察到的稳定肿瘤缓解反应，以及良好的安全性和耐受性表现，让我们有信心启动这项关键性研究。对于一条三十多年来一直被证明极难通过药物进行干预的通路而言，进入 3 期临床阶段无疑是一项重大的科学成就。我们对 zolucatetide 寄予厚望，期待它能为硬纤维瘤患者以及其他由相同生物学机制驱动的肿瘤患者切实改善生存质量。”
+</p>
+<p>PEDESTAL 是一项全球性、随机、双盲、安慰剂对照的 3 期临床试验，预计在美国、欧洲和亚洲的多个研究中心入组约 148 名患者。该试验在受试人群、剂量和给药方案以及随机安慰剂对照设计方面，均已与美国食品药 Food and Drug Administration (FDA) 达成一致，并将无进展生存期 (PFS) 设为主要终点。主要研究结果预计于 2029 年公布。
+</p>
+<p>该试验将评估 zolucatetide 的给药方案：诱导期每周一次 450 mg，共四个周期；随后维持期每两周一次 300 mg。入组患者必须患有处于活跃生长期的硬纤维瘤，且可为初治患者或既往接受过治疗的患者（包括接受过 γ-分泌酶抑制剂 (GSI) 治疗的患者）。患者将按 1:1 的比例随机分配至 zolucatetide 组或安慰剂组。该研究还包含一项开放标签延续试验，允许接受安慰剂治疗的入组患者在疾病进展时交叉接受 zolucatetide 治疗。关键次要终点包括客观缓解率、MRI 肿瘤体积、缓解持续时间和患者报告的结果。
+</p>
+<p>“硬纤维瘤会对患者产生深远影响，导致剧烈疼痛、功能受限和其他并发症，而患者往往是正值盛年的年轻人，”Mass General Brigham Cancer Institute 肿瘤内科医生 Gregory M. Cote 医学博士、哲学博士表示，“在 1/2 期试验中，zolucatetide 展现出了显著的肿瘤缩小效果和良好的耐受性，无论对于既往治疗后疾病进展的患者，还是首次接受治疗的患者，都极具鼓舞意义。终于能够直接靶向硬纤维瘤的潜在生物学机制，这令人振奋。我相信，PEDESTAL 试验是迈向一种能够为患者带来切实且持久临床获益的疗法的重要一步。”
+</p>
+<p>截至 2026 年 6 月 22 日的数据截止点，在 2026 年欧洲肿瘤内科学会 (ESMO) 大会上公布的 zolucatetide 正在进行的 1/2 期临床试验最新数据显示：在 18 名起始剂量 ≥450 mg 且在 32 周时间节点可评估疗效的患者中，客观缓解率 (ORR) 达到 72.2%。在该剂量下全部 46 名可评估疗效的患者中，疾病控制率达 100%，均未观察到疾病进展。无论患者既往是否接受过 GSI 治疗，病情均有缓解。
+</p>
+<p>Zolucatetide 还表现出良好的安全性和耐受性特征，治疗相关不良事件主要为低级别，且未因不良事件而导致治疗中止。Zolucatetide 未出现卵巢毒性，也未出现 GSI 类药物中常见的重度胃肠道或皮肤毒性。
+</p>
+<p>Zolucatetide 已获得 FDA 授予的用于治疗硬纤维瘤的快速通道资格和罕用药资格。1/2 期试验目前仍在进行中，研究人员正持续对硬纤维瘤患者进行随访，并评估 zolucatetide 在其他由 Wnt/β-catenin 信号通路异常驱动的疾病中的疗效，这些疾病包括家族性腺瘤性息肉病 (FAP)、造釉细胞型颅咽管瘤 (ACP)、肝细胞癌 (HCC) 以及多种其他类型的肿瘤。
+</p>
+<p>硬纤维瘤是起源于结缔组织的局部浸润性软组织肿瘤，具有侵袭性且易复发，常导致慢性疼痛、活动受限、身体畸形和器官功能障碍。据估计，仅在美国就有约 30,000 名硬纤维瘤患者，其中约 11,000 人正在接受积极治疗；放眼全球，巨大的治疗需求亟待满足。硬纤维瘤通常发生于年轻人，以女性为主，许多患者需要长期或间歇性治疗。Wnt/β-catenin 通路激活突变是硬纤维瘤的致病驱动因子，但目前尚无获批疗法能够直接靶向该疾病的潜在生物学机制。
+</p>
+<p>Zolucatetide 是一款处于研究阶段的同类首创药物，也是目前唯一能够直接抑制 β-catenin 与 T 细胞因子 (TCF) 家族转录因子之间相互作用的药物。这种相互作用已被基因研究证实是多种癌症及其他严重疾病的驱动因子，但长期以来一直被认为是无成药性的靶点。Zolucatetide 依托 Parabilis 公司的 Helicon® 肽平台开发，旨在通过直接靶向 Wnt/β-catenin 通路中的关键下游节点——β-catenin，阻止致病基因的激活。该方法有望解决 Wnt/β-catenin 信号通路异常问题，而不受导致通路激活的上游 APC 或 β-catenin 突变的影响，从而有可能克服针对该通路更上游环节的治疗方法所存在的一项关键局限。
+</p>
+<p>Zolucatetide 的疗效目前正在接受一项 1/2 期临床试验 ( NCT05919264 ) 的评估，评估范围涵盖多种适应症，包括硬纤维瘤、家族性腺瘤性息肉病 (FAP)、造釉细胞型颅咽管瘤 (ACP)、肝细胞癌 (HCC) 以及其他由 Wnt 通路驱动的肿瘤。
+</p>
+<p>关于 Parabilis Medicines
+</p>
+<p>Parabilis Medicines (Nasdaq: PBLS) 是一家临床阶段生物制药公司，致力于攻克长期被认为无成药性且具有重要生物学意义的靶点，为重疾患者开发卓越药物。该公司开创了一类新型 α-螺旋肽——Helicons®，能够调节传统药物历来无法触及的细胞内蛋白。该公司的核心在研药物 zolucatetide 是首个且唯一直接抑制 β-catenin:TCF 相互作用的药物。这种相互作用是 Wnt/β-catenin 通路的核心节点，数十年来一直令药物研发人员束手无策。目前对 zolucatetide 疗效开展评估的研究项目包括一项针对硬纤维瘤的 3 期临床试验，以及一项针对多种其他 Wnt/β-catenin 驱动型疾病（包括家族性腺瘤性息肉病 (FAP)、造釉细胞型颅咽管瘤 (ACP)、肝细胞癌 (HCC) 以及其他罕见和常见实体瘤适应症）的 1/2 期临床试验。除 zolucatetide 外，Parabilis 还在推进后续的 β-catenin 降解剂项目，并继续开发基于 Helicon 平台、针对其他难以攻克靶点的项目，包括前列腺癌中的 ERG 和变构 ARON。公司相信，这些药物有望为患者的生活带来重大改变。如需了解更多信息，请浏览 www.parabilismed.com 或在 LinkedIn 上关注我们。
+</p>
+<p>本新闻稿包含《1933 年证券法》（修订版）第 27A 条及《1934 年证券交易法》（修订版）第 21E 条所定义的“前瞻性陈述”。除历史事实外，所有陈述均为前瞻性陈述。这些陈述包括但不限于关于以下内容的明示或暗示陈述：zolucatetide 治疗硬纤维瘤的 PEDESTAL 3 期临床试验的设计、受试者招募、开展情况及时间安排（包括预计于 2029 年公布的主要试验结果）；我们与美国 Food and Drug Administration (FDA) 就注册临床开发的剂量和给药方案、试验设计和主要终点进行的沟通；zolucatetide 正在进行的 1/2 期试验，包括对受试者的持续随访；zolucatetide 的潜在治疗获益、安全性、耐受性和差异化优势，以及其扩大潜在获益患者群体的潜力；快速通道资格和罕用药资格的潜在益处；zolucatetide 在其他适应症（包括 FAP、ACP、HCC 和其他 Wnt 驱动型肿瘤）中的开发；我们的战略、计划和目标。
+</p>
+<p>“预期”、“相信”、“继续”、“可能”、“估计”、“期望”、“打算”、“或许”、“计划”、“潜在”、“预测”、“预计”、“应该”、“目标”、“将”、“会”等词和类似的表达方式旨在识别前瞻性陈述，尽管并非所有前瞻性陈述都包含这些识别词。
+</p>
+<p>前瞻性陈述基于管理层当前的预期和假设。此类陈述受多种风险、不确定性及其他重要因素的影响，可能导致实际结果与陈述中明示或暗示的内容产生重大差异。这些因素包括但不限于：本新闻稿中披露的 1/2 期数据均为中期数据（基于 2026 年 6 月 22 日的数据截止点），涉及的患者人数有限，且随着对患者的持续随访，这些数据可能会发生变化；早期临床试验的结果未必能预示后续试验（包括PEDESTAL 试验）的结果；FDA 对我们开发计划的反馈不具约束力，可能发生变化，且可能不足以支持上市批准；临床试验在受试者招募或执行过程中可能会出现延迟或困难；随着接受治疗的患者人数增加及治疗周期延长，可能会出现意料之外的不良事件或安全性问题；快速通道资格和罕用药资格未必能加快药物的开发、监管审评或获批进程。
+</p>
+<p>如需进一步了解这些风险及其他相关风险，请参阅我们截至 2026 年 9 月 30 日的季度报告（10-Q 表格）中的“Risk Factors”章节，以及我们随后向美国证券交易委员会提交的文件。本新闻稿中包含的任何前瞻性陈述仅代表截至本新闻稿发布之日的情况。除非法律要求，无论是由于新信息、未来事件或其他原因，我们均不承担更新或修改任何前瞻性陈述的义务。
+</p>
+<p>投资者联系人 Kristen Kelleher investors@parabilismed.com
+</p>
+<p>SOURCE: Parabilis Medicines, Inc.
+</p>]]></content>
+    <link href="https://bernama.com/man/news.php?id=2649688"/>
+    <summary>Parabilis Medicines 启动 Zolucatetide 治疗硬</summary>
+    <category term="news malaysia"/>
+    <published>2026-12-18T18:24:00+00:00</published>
   </entry>
 </feed>

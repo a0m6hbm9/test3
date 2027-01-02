@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2027-01-02T11:31:00+00:00</updated>
+  <updated>2027-01-02T14:03:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -11,13 +11,35 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
   <entry>
+    <id>https://www.dw.com/en/iranians-brace-for-wider-war-as-us-israel-strike/a-80335544?maca=en-rss-en-all-1573-rdf</id>
+    <title>Iranians brace for wider war as US, Israel strike</title>
+    <updated>2027-01-02T14:03:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Iranians tell DW of a sleepless night and fears of further destruction but also hopes that renewed fighting could finally bring an end to months of uncertainty.
+</p>]]></content>
+    <link href="https://www.dw.com/en/iranians-brace-for-wider-war-as-us-israel-strike/a-80335544?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Iranians tell DW of a sleepless night and fears of further destruction but also hopes that renewed fighting could finally bring an end to months of uncertainty.</summary>
+    <category term="World"/>
+    <published>2027-01-02T14:03:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/trump-lets-chip-export-bill-become-law-without-his-signature/a-80335341?maca=en-rss-en-all-1573-rdf</id>
+    <title>Trump lets chip export bill become law without his signature</title>
+    <updated>2027-01-02T13:26:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Despite criticizing the export curbs aimed at China, US President Donald Trump has allowed a bipartisan initiative to control US chip exports to become law.
+</p>]]></content>
+    <link href="https://www.dw.com/en/trump-lets-chip-export-bill-become-law-without-his-signature/a-80335341?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Despite criticizing the export curbs aimed at China, US President Donald Trump has allowed a bipartisan initiative to control US chip exports to become law.</summary>
+    <category term="News"/>
+    <published>2027-01-02T13:26:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.dw.com/en/iran-retaliates-after-us-israel-launch-new-strikes/live-80333504?maca=en-rss-en-all-1573-rdf</id>
     <title>Iran retaliates after US, Israel launch new strikes</title>
     <updated>2027-01-02T11:31:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US. Iran has fired missiles at Israel and countries across the Gulf in retaliation. DW has more.
+    <content type="html"><![CDATA[<p>Iranian state media reported explosions across the country, including in Tehran, with the regime threatening a "devastating response." Iran has fired missiles at Israel and countries across the Gulf. DW has more.
 </p>]]></content>
     <link href="https://www.dw.com/en/iran-retaliates-after-us-israel-launch-new-strikes/live-80333504?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US. Iran has fired missiles at Israel and countries across the Gulf in retaliation. DW has more.</summary>
+    <summary>Iranian state media reported explosions across the country, including in Tehran, with the regime threatening a "devastating response." Iran has fired missiles at Israel and countries across the Gulf. DW has more.</summary>
     <category term="News"/>
     <published>2027-01-02T11:31:00+00:00</published>
   </entry>
@@ -207,17 +229,6 @@
     <summary>Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, saying the tariff hike violates a trade agreement.</summary>
     <category term="News"/>
     <published>2027-01-01T08:37:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/trump-revives-anti-communist-cold-war-law/a-80329581?maca=en-rss-en-all-1573-rdf</id>
-    <title>Trump revives anti-communist Cold War law</title>
-    <updated>2027-01-01T06:10:00+00:00</updated>
-    <content type="html"><![CDATA[<p>US President Trump's revival of a rarely used anti-communist law has raised concerns over potential curbs on US political dissent. What critics called an attack on free speech, he said is a national security issue.
-</p>]]></content>
-    <link href="https://www.dw.com/en/trump-revives-anti-communist-cold-war-law/a-80329581?maca=en-rss-en-all-1573-rdf"/>
-    <summary>US President Trump's revival of a rarely used anti-communist law has raised concerns over potential curbs on US political dissent. What critics called an attack on free speech, he said is a national security issue.</summary>
-    <category term="News"/>
-    <published>2027-01-01T06:10:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/turkey-lgbtq-community-under-pressure-expects-worse-in-2027/a-80066324?maca=en-rss-en-all-1573-rdf</id>
@@ -878,17 +889,6 @@
     <summary>Nine Olympic sports — including field hockey, golf and equestrian events — could be cut as the IOC plans for Brisbane 2032. Nine new disciplines, including cricket and flag football, could replace them.</summary>
     <category term="Sports"/>
     <published>2026-12-17T08:19:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-all-1573-rdf</id>
-    <title>Ukraine wants to boost mobilization despite war fatigue</title>
-    <updated>2026-12-16T20:36:00+00:00</updated>
-    <content type="html"><![CDATA[<p>So far, many employed Ukrainians have been able to obtain military deferments, but the government is now tightening the criteria. Tens of thousands of men are likely to be affected.
-</p>]]></content>
-    <link href="https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-all-1573-rdf"/>
-    <summary>So far, many employed Ukrainians have been able to obtain military deferments, but the government is now tightening the criteria. Tens of thousands of men are likely to be affected.</summary>
-    <category term="World"/>
-    <published>2026-12-16T20:36:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/shamonda-a-cattle-virus-has-infected-humans-for-the-first-time/a-80237807?maca=en-rss-en-all-1573-rdf</id>

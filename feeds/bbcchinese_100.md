@@ -128,9 +128,9 @@ BBC駐北美記者安東尼·澤克爾分析指出，就在民主黨接掌美國
 
 <p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
-<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
-
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
+
+<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 <p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
 
@@ -202,9 +202,9 @@ BBC駐北美記者安東尼·澤克爾分析指出，就在民主黨接掌美國
 
 他隨後接受霍士新聞（Fox News）訪問時表示，攻擊不會在一兩天內結束，美方將持續採取軍事行動，直至摧毀伊朗的軍事基礎設施。
 
-<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
-
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
+
+<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 <p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
 
@@ -312,9 +312,9 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 
 <p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
-<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
-
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
+
+<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 <p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
 
@@ -412,9 +412,9 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 
 <p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
-<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
-
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
+
+<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 <p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
 
@@ -614,9 +614,9 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 
 <p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
-<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
-
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
+
+<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 <p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
 
@@ -664,9 +664,9 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 
 <p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
-<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
-
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
+
+<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 <p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
 
@@ -762,9 +762,9 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 
 <p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
-<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
-
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
+
+<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 <p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
 
@@ -828,9 +828,9 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 
 <p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
-<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
-
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
+
+<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 <p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
 
@@ -934,9 +934,9 @@ Rockstar Games將布比·艾克描述為「罪惡都市（Vice City）的本土�
 
 <p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
-<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
-
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
+
+<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
@@ -992,9 +992,9 @@ BBC新聞已聯繫Take-Two Interactive尋求進一步回應。
 
 <p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
-<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
-
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
+
+<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 <p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
 
@@ -1084,9 +1084,9 @@ BBC新聞已聯繫Take-Two Interactive尋求進一步回應。
 
 <p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
-<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
-
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
+
+<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 <p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
 
@@ -1242,9 +1242,9 @@ BBC中文訪問研究中美關係及拉丁美洲事務專家，梳理中古兩�
 
 <p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
-<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
-
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
+
+<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 <p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
 
@@ -1352,9 +1352,9 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 <p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
-<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
-
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
+
+<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 <p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
 
@@ -1444,9 +1444,9 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 <p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
-<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
-
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
+
+<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 <p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
 
@@ -1512,9 +1512,9 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 <p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
-<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
-
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
+
+<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 <p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
 
@@ -1586,9 +1586,9 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 <p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
-<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
-
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
+
+<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 <p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
 
@@ -1678,9 +1678,9 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 <p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
-<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
-
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
+
+<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 <p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
 
@@ -1816,9 +1816,9 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 <p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
-<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
-
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
+
+<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 <p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
 
@@ -1930,9 +1930,9 @@ BBC 已就事件聯絡 Lululemon要求置評。
 
 <p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
-<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
-
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
+
+<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 <p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
 
@@ -2114,9 +2114,9 @@ BBC 已就事件聯絡 Lululemon要求置評。
 
 <p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
-<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
-
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
+
+<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 <p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
 
@@ -2196,9 +2196,9 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 <p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
-<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
-
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
+
+<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 <p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
 
@@ -2330,9 +2330,9 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 <p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
-<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
-
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
+
+<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 <p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
 
@@ -2522,9 +2522,9 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 <p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
-<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
-
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
+
+<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 <p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
 
@@ -2672,9 +2672,9 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 <p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
-<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
-
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
+
+<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 <p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
 
@@ -2774,9 +2774,9 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 <p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
-<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
-
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
+
+<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 <p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
 
@@ -2866,9 +2866,9 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 <p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
-<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
-
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
+
+<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 <p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
 
@@ -3040,9 +3040,9 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 <p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
-<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
-
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
+
+<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 <p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
 
@@ -3154,9 +3154,9 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 <p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
-<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
-
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
+
+<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 <p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
 
@@ -3290,9 +3290,9 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 
 <p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
-<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
-
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
+
+<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 <p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
 
@@ -3406,9 +3406,9 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 
 <p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
-<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
-
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
+
+<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 <p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
 
@@ -3546,9 +3546,9 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 
 <p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
-<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
-
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
+
+<p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
 <p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
 

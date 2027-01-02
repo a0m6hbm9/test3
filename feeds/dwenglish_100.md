@@ -1,8 +1,28 @@
+### Iranians brace for wider war as US, Israel strike
+
+*2027-01-02 14:03*
+
+Iranians tell DW of a sleepless night and fears of further destruction but also hopes that renewed fighting could finally bring an end to months of uncertainty.
+
+標籤：World
+
+
+---
+### Trump lets chip export bill become law without his signature
+
+*2027-01-02 13:26*
+
+Despite criticizing the export curbs aimed at China, US President Donald Trump has allowed a bipartisan initiative to control US chip exports to become law.
+
+標籤：News
+
+
+---
 ### Iran retaliates after US, Israel launch new strikes
 
 *2027-01-02 11:31*
 
-Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US. Iran has fired missiles at Israel and countries across the Gulf in retaliation. DW has more.
+Iranian state media reported explosions across the country, including in Tehran, with the regime threatening a "devastating response." Iran has fired missiles at Israel and countries across the Gulf. DW has more.
 
 標籤：News
 
@@ -173,16 +193,6 @@ The 2026 New Year's disaster at a bar in Crans-Montana, Switzerland, claimed the
 *2027-01-01 08:37*
 
 Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, saying the tariff hike violates a trade agreement.
-
-標籤：News
-
-
----
-### Trump revives anti-communist Cold War law
-
-*2027-01-01 06:10*
-
-US President Trump's revival of a rarely used anti-communist law has raised concerns over potential curbs on US political dissent. What critics called an attack on free speech, he said is a national security issue.
 
 標籤：News
 
@@ -785,16 +795,6 @@ Car owners in German cities can essentially "rent" a patch of public space for p
 Nine Olympic sports — including field hockey, golf and equestrian events — could be cut as the IOC plans for Brisbane 2032. Nine new disciplines, including cricket and flag football, could replace them.
 
 標籤：Sports
-
-
----
-### Ukraine wants to boost mobilization despite war fatigue
-
-*2026-12-16 20:36*
-
-So far, many employed Ukrainians have been able to obtain military deferments, but the government is now tightening the criteria. Tens of thousands of men are likely to be affected.
-
-標籤：World
 
 
 ---

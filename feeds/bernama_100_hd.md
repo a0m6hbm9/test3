@@ -150,48 +150,6 @@ Little Caliphs于2003年投入营运，目前在全马拥有537家分行，并�
 
 
 ---
-### 民航管理局指示航空公司·重评估西亚航线营运风险
-
-*2027-01-02 18:32｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6e1cb581148599948c684fdef70ac85a5ea9612cd34ef&q=75"></div>
-
-（雪邦2日马新社讯）随着西亚军事冲突升级，马来西亚民航管理局（CAAM）已发布安全指令，提醒国内所有航空营运商和飞行运行人员，注意西亚民航营运所面临日益加剧的安全和保安风险。
-
-民航管理局总执行长拿督诺阿兹曼机长在今天发布的安全资讯，强烈建议在该区域或邻近地区营运的大马航空公司，立即重新评估营运风险。
-
-“鉴于近期中东军事冲突升级，民航管理局强烈建议执飞或计划执飞往返或途经中东地区航班，包括受影响的邻近空域的大马航空营运商，立即重新评估相关安全和保安风险。
-
-“即使没有公布空域限制措施，也不代表有关空域适合安全执行预定飞行任务。”
-
-诺阿兹曼强调，这场冲突具有不可预测性，当地安全局势依然动荡，并可能在短时间内恶化，对民航营运的安全和永续造成重大影响。
-
-“民航管理局敦促大马航空营运商提高警惕，并随着局势发展持续重新评估运营风险。
-
-“若已鉴定的风险无法充分缓解，航空营运商受促避免执飞受影响的航班；至于已在飞行途中的航班，则应立即采取适当的应急措施。”
-
-根据该指令，民航营运可能面临多种风险，包括导弹和无人机活动、防空军事行动、坠落残骸、民航飞机遭误判、航空基础设施受到威胁，以及全球导航卫星系统（GNSS）受到干扰。
-
-民航管理局指出，美国国务院已将巴林、约旦、科威特、阿曼、卡塔尔、沙地阿拉伯和阿联酋的旅行劝告提升至第四级（切勿前往）。
-
-该局也提及英国外交、联邦及发展事务部针对空域关闭和航班营运受影响所发布的警告，以及欧洲航空安全局目前仍生效的冲突地区资讯通报。
-
-民航管理局指示航空营运商重新评估预定航线和飞行高度层的适宜性，重新审视目的地机场和备降机场，并将燃油需求和有限的备降选项纳入考量，同时确保机组人员充分了解GNSS和通讯可能受到影响的情况。
-
-另一方面，据马新社今天在吉隆坡国际机场（KLIA）进行查访发现，飞往西亚和欧洲的航班大致上如期运行，不过，部分飞往海湾地区的航班已取消，涉及的航班日期直至明天。
-
-查询KLIA第一航站楼的离境航班时间表发现，取消的航班主要涉及大马航空飞往沙地阿拉伯和卡塔尔的航班，包括飞往吉达（MH150和MH156）、麦地那（MH152和MH158），以及多哈（MH160）的航班。
-
-较早前，原定飞往多哈的MH164航班因空域关闭，被迫改道飞往印度孟买。
-
-而卡塔尔航空、阿联酋航空和沙地阿拉伯航空等中东主要航空公司，仍按原定时间表从KLIA起飞。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium&q=75"></div>
-
-標籤：民航管理局指示航空公司·重评估西亚航线营运风险、news malaysia
-
-
----
 ### 卫生部：全国724元旦宝宝迎2027
 
 *2027-01-02 14:50｜BERNAMA*
@@ -314,7 +272,15 @@ Little Caliphs于2003年投入营运，目前在全马拥有537家分行，并�
 ---
 ### 去年售21万5642车·宝腾销量史上第四高
 
-*2027-01-02 12:44｜BERNAMA*
+*2027-01-02 12:44*
+
+|
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
+
+02/01/2027 12:44 PM
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F1f38844d688cc1ff73ca5a3c2b0e660d61cd6fe90a7ff&q=75"></div>
 
@@ -344,7 +310,67 @@ Little Caliphs于2003年投入营运，目前在全马拥有537家分行，并�
 
 “因此，xEV车款目前占宝腾整体销量近20%，使公司提前达到政府为大马原始设备制造商（OEM）设定的2030年目标。”
 
-標籤：去年售21万5642车·宝腾销量史上第四高、news malaysia
+KEYWORDS
+
+<h4><a href="https://bernama.com/man/news.php?id=2654323">民航管理局指示航空公司·重评估西亚航线营运风险</a></h4>
+
+3h ago
+
+<h4><a href="https://bernama.com/man/news.php?id=2654275">巴生港口去年吞吐量创新高 ·交长：破1600万标准箱大关</a></h4>
+
+6h ago
+
+<h4><a href="https://bernama.com/man/news.php?id=2654258">卫生部：全国724元旦宝宝迎2027</a></h4>
+
+7h ago
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+<h4>Maklum Balas Pelanggan 2023</h4>
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[\[click here\]](https://bernama.com/man/news.php?id=2654204#) helpdesk\[at\]bernama.com
+
+<h4>新闻</h4>
+
+<h4>Microsite</h4>
+
+<h4>其他</h4>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ftwitter.svg&q=75"></div>
+
+Post
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_left.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_right.svg&q=75"></div>
 
 
 ---
@@ -452,7 +478,17 @@ AI发展加剧网络诈骗威胁 · 张念群：
 ---
 ### 开学倒数两天：首相提醒家长检查书包健康卫生【视频】
 
-*2027-01-02 09:00｜BERNAMA*
+*2027-01-02 09:00*
+
+|
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
+
+普通新闻
+
+02/01/2027 09:00 AM
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f67570417dc69b3ef143f6a6d9dbe3965ee703ded797&q=75"></div>
 
@@ -464,6 +500,8 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 “其他事情就别想了，大家改天再想，留给我明天去想。但今天，一定要好好准备。”
 
+出席者包括全国总警长丹斯里莫哈末卡立。
+
 安华也提醒，政府向每名学生发放200令吉开学援助金，以协助他们做好开学准备，家长也须在家督促及关心孩子。
 
 他说，若家长未尽本分，确保孩子在开学前提早做好准备，政府提供的援助将无法完全达到预期目标。
@@ -474,7 +512,67 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 教育部财务组秘书雅耶阿都干尼周二说，A组州属的学校须从1月10日起向家长发放开学援金，B组州属的学校则从1月11日起发放，发放期限直至2月28日。
 
-標籤：开学倒数两天：首相提醒家长检查书包健康卫生【视频】、news malaysia
+KEYWORDS
+
+<h4><a href="https://bernama.com/man/news.php?id=2654323">民航管理局指示航空公司·重评估西亚航线营运风险</a></h4>
+
+3h ago
+
+<h4><a href="https://bernama.com/man/news.php?id=2654275">巴生港口去年吞吐量创新高 ·交长：破1600万标准箱大关</a></h4>
+
+6h ago
+
+<h4><a href="https://bernama.com/man/news.php?id=2654258">卫生部：全国724元旦宝宝迎2027</a></h4>
+
+7h ago
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+<h4>Maklum Balas Pelanggan 2023</h4>
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[\[click here\]](https://bernama.com/man/news.php?id=2653980#) helpdesk\[at\]bernama.com
+
+<h4>新闻</h4>
+
+<h4>Microsite</h4>
+
+<h4>其他</h4>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ftwitter.svg&q=75"></div>
+
+Post
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_left.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_right.svg&q=75"></div>
 
 
 ---
@@ -565,42 +663,6 @@ AI发展加剧网络诈骗威胁 · 张念群：
 “MASFIH认为，这项进展是为受影响家属带来明确消息的重要一步。只要仍有家属在等待，MASFIH就会继续努力寻求真相、捍卫家属权益，并协助将他们挚爱的人带回家。”
 
 標籤：尼泊尔山洪： 2失踪大马人身份经DNA比对确认、news malaysia
-
-
----
-### 巴生港口去年吞吐量创新高 ·交长：破1600万标准箱大关
-
-*2027-01-02 15:42｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd8619462eec2428d3a68be7a3acbe46b5f321c6954d9e&q=75"></div>
-
-（布城2日马新社讯）交通部长陆兆福指出，巴生港口2026年集装箱吞吐量创下历史新高，达到1608万标准箱（TEU），首次突破1600万标准箱。
-
-他在文告中说，这项成绩比2025年的1514万标准箱增长6.2%。
-
-“考虑到当前地缘政治的不确定性、全球贸易格局的变迁，以及国际供应链的持续调整，这项成绩尤为令人鼓舞。
-
-“这凸显马来西亚海事与物流领域的韧性，也反映国际航运公司及港口用户持续对巴生港口保持信心。”
-
-他说，西港的集装箱吞吐量为1165万标准箱，比2025年的1133万标准箱增长2.8%；北港则从前一年的380万标准箱，增加16.3%至443万标准箱。
-
-在货物组成方面，他说，转运业务占巴生港口集装箱总吞吐量的55.6%，进口及出口业务分别占22.4%及22%。
-
-他说，集装箱吞吐量持续增长，凸显扩大港口处理能力的必要性，以确保基础设施限制不会阻碍马来西亚经济增长。
-
-“西港第二期扩建计划将在满足巴生港口中期处理能力需求及加强区域竞争力方面发挥关键作用。”
-
-陆兆福也祝贺巴生港务局、西港及北港，并赞扬海事及物流业界，尤其是数以千计的港口作业人员，为确保贸易活动顺利进行作出贡献。
-
-谈及长期扩建计划时，他说，政府在凯利岛兴建第三座港口码头的筹备工作已进入最后阶段，目前正敲定港口私营化模式。
-
-“交通部也将优先提升营运效率、推动数码化及自动化，并加强铁路连接，同时采用节能设备及推动更环保的港口作业。”
-
-他强调，这些措施旨在巩固马来西亚作为全球航运公司及物流投资首选目的地的地位，同时让本地企业及出口商能够高效且具竞争力地将货物运往国际市场。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium&q=75"></div>
-
-標籤：巴生港口去年吞吐量创新高 ·交长：破1600万标准箱大关、news malaysia
 
 
 ---
@@ -852,322 +914,6 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 
 ---
-### 反贪会延扣董事经理·助查肥料供应延误案
-
-*2026-09-13 16:21｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5e7bf29149c9c2784f4582548e6cdcb15e9e6f5b769aa&q=75"></div>
-
-（亚罗士打13日马新社讯）吉打反贪污委员会延扣一名肥料供应公司的董事经理，以协助调查稻米额外复合肥料（Baja 3）供应延误案。
-
-据反贪会消息人士透露，亚罗士打推事庭推事艾丽雅娜今早批准反贪会的申请，延扣这名30岁左右的嫌犯4天，直至9月16日。
-
-这名男子于昨日下午约2时30分，到吉打反贪会办公室录供时被捕。
-
-本案援引2009年反贪会法令第18条文（提交虚假索赔或虚假申报）展开调查。
-
-随着马来西亚稻农兄弟会（PeSAWAH）于8月26日针对肥料供应延误提出投诉，反贪会已立案展开调查。
-
-肥料供应延误被指已影响慕达农业发展机构（MADA）辖下占地10万公顷地区的稻农需求。
-
-標籤：反贪会延扣董事经理·助查肥料供应延误案、news malaysia
-
-
----
-### 胥视修宪情况研究选区重划 · 南兰：半岛选区也纳入考量【视频】
-
-*2026-09-14 09:14｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F42f83dd5464eb6a9a3901c0cad57d0415f1fb0f929b46&q=75"></div>
-
-（布城13日马新社讯）选举委员会主席拿督斯里南兰哈伦说，选委会将胥视修宪情况，研究选区重划事宜。
-
-他今天发文告说，反贪会关注首相拿督斯里安华在上周五，提到修宪增加沙巴和砂拉越国会议席建议的言论。
-
-他指出，日后增加国席的话，也将把大马半岛选区纳入考量，并以沙巴和砂拉越代表比例从目前的情况进一步提高为原则。
-
-“在这3个研究单位选区划分的背景之下，选委会将胥视修宪情况进行选区重划的研究。”
-
-南兰也说，当官方决定出炉及有可对外公布的进展后，选委会将作进一步解释。
-
-安华在上周五说，政府同意提高沙巴和砂拉越国会议员的代表比例，以符合1963年马来西亚协议（MA63）的精神，而这项议决需修宪。
-
-標籤：胥视修宪情况研究选区重划 · 南兰：半岛选区也纳入考量【视频】、news malaysia
-
-
----
-### 飞行医生服务暂停启动替代方案·4机构助卫生部提供内陆空中医疗
-
-*2026-09-13 15:21｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff32c74b09156c1db9d6d5ba0b3d2b6506aa64b68249d7&q=75"></div>
-
-（哥打峇鲁13日马新社讯）随着砂拉越内陆地区“飞行医生服务”（FDS）暂停以进行直升机事故调查，卫生部启动替代方案，通过4家执法机构协助展开空中医疗任务，为有医疗需求的居民提供援助。
-
-这4家机构分别是大马皇家警察、大马皇家空军、大马海事执法机构，以及大马消拯局。
-
-卫生部长拿督斯里祖基菲里阿末博士说，在涉及飞行医生服务直升机事故的调查完成之前，将暂时采用上述服务。
-
-“目前启动的替代方案之一，是寻求消拯局通过空中紧急医疗救援服务（EMARS）提供协助。
-
-“我之前已在文告提到，我们已经启动相关措施，并采取其他可行方案或替代方式。”
-
-他今日在彭加兰仄巴的阿尔卡罗马清真寺，陪同护送“飞行医生”直升机事故罹难者之一艾努医生的遗体后，对记者这么说。
-
-他说，卫生部不能让有关服务中断太久，也会进一步加强安全措施。
-
-“卫生部目前正等待有关当局的调查结果，之后才决定下一步行动，以进一步强化安全措施，并恢复飞行医生服务的营运。
-
-“旗下共有7支飞行医生服务团队，为约1万4000至1万5000名一般交通路线难以到达的内陆地区居民提供服务。”
-
-另一方面，卫生总监拿督马哈达说，卫生部将按照卫生部长的指示，评估并重新检讨飞行医生服务所有相关合约。
-
-不过，他拒绝置评涉事直升机被指机龄已高的说法，并表明应交由负责调查事故的民航管理局（CAAM）处理。
-
-他今日为2026年马来西亚创伤大会（MTC）主持开幕式后对记者说，飞行医生服务医护人员目前每趟任务可获得30令吉津贴，也将纳入本次检讨范围。
-
-卫生部在该直升机事故发生后，随即宣布暂缓飞行医生服务，以便全面评估该服务的安全与营运机制。
-
-有关评估将涵盖飞行医生服务的整体服务框架，包括合约、治理、运作安全、服务覆盖需求，以及现有服务模式的成效。
-
-標籤：飞行医生服务暂停启动替代方案·4机构助卫生部提供内陆空中医疗、news malaysia
-
-
----
-### 房地部拨642万推环境卫生运动 · 艾曼阿蒂拉：提升环境卫生标准
-
-*2026-09-13 13:27｜BERNAMA*
-
-房地部拨642万推环境卫生运动 · 艾曼
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0a5457c14ddc0ac8671582fab2255af35e706307a1848&q=75"></div>
-
-（甲抛峇底13日马新社讯）自2021年至今年期间，房屋及地方政府部发放642万7000令吉，在635个地方政府管辖地区推行环境卫生运动。
-
-房地部副部长拿督艾曼阿蒂拉说，这笔通过地方政府局发放的拨款用于提升公共设备，以及提高社区环境清洁和卫生标准。
-
-“环境卫生不仅与清洁有关，同时与人民的健康、安全和生活质量具直接关系。
-
-“有鉴于此，在打造清洁、健康和安全的环境方面，需要地方政府持续采取行动和整个社区的合作，令清洁成为共同责任。”
-
-她今天在2026年全国世界环境卫生日庆典开幕礼暨地方政府大会闭幕仪式致词时，这么说。
-
-艾曼阿蒂拉说，房地部通过地方政府局和健康大马国家议程（ANMS）拨款，在今年把推行环境卫生运动的拨款增至106万令吉，去年的拨款为86万令吉。
-
-她指出，增加拨款之举反映政府致力于增强地方政府能力，在基层推行具高影响力的计划。
-
-她也说，今年房地部环境卫生运动从原有的6个次计划扩大至8个，新增“苍蝇滋生管控运动”和“清洁夜市运动”。
-
-另外6个运动分别是预防骨痛热症运动、灭鼠运动、清洁食肆运动、清洁巴刹运动、“BMW”地方政府清洁公厕运动，以及流浪动物管理运动。
-
-標籤：房地部拨642万推环境卫生运动 · 艾曼阿蒂拉：提升环境卫生标准、news malaysia
-
-
----
-### 医保涨或致政府医院病患增·卫生部持续规划和预测应对
-
-*2026-09-13 17:57｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F23c6b1d4c0ebe714966fd0f64a3ef10963450e10568af&q=75"></div>
-
-（乔治市13日马新社讯）随着医疗保险费用上涨，卫生部持续针对医疗服务需求进行规划和预测，以应对政府医院病患人数可能增加的情况。
-
-卫生总监拿督马哈达说，有关规划和预测是公共医疗领域日常和长期规划的一部分，其中也包括评估财政需求，以应对医疗服务需求的变化。
-
-他今日为2026年马来西亚创伤大会（MTC）主持开幕式后对记者说：“在医疗服务方面，尤其是公共医疗领域，无论是日常还是未来规划，我们都会预测可能出现的情况等等。
-
-“这些预测是制定规划，以及政府提供财政支持的依据之一，以确保妥善应付医疗服务需求，政府也会以此为根据，在财政等方面给予相应支持。”
-
-他是回应媒体引述KSI亚太策略研究院主席丹斯里杨元庆指出，医疗保险费用每年上涨高至20%的情况令人担忧，必须受到严正关注，以免进一步加重人民的经济负担。
-
-杨元庆指出，这个涨幅比私人医疗领域逐年调高的收费更为显著，不仅对病患和公众造成压力，也会增加政府在医疗拨款方面的负担。
-
-马哈达说，卫生部也关注到医保费用被指每年涨幅高达两成的问题，因为这可能加重人民负担，并影响公众对公共医疗服务的使用需求。
-
-他说，卫生部目前正与财政部通过跨部门联合委员会合作研究该问题，包括政府通过基本医疗及健康保险与伊斯兰保险计划“Medi-Asas”所采取的措施。
-
-Medi-Asas旨在让大马人民能获得更可负担且具永续性的医疗保障。
-
-“至于保险等事务，主要涉及其他负责监管保费等方面的机构。因此，正如我刚才一开始所说，这类问题涉及其他机构，而我们也已经与相关机构展开合作，以处理相关事项。”
-
-標籤：医保涨或致政府医院病患增·卫生部持续规划和预测应对、news malaysia
-
-
----
-### 环境局名义信函文件·非官方渠道发出无效
-
-*2026-09-13 18:52｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6a7dcc96f8c2456a0518f54a6c6668266aa6279259121&q=75"></div>
-
-（布城13日马新社讯）环境局强调，任何使用该局官员姓名、职务或资料处理公务，但并非通过规定的官方渠道和程序发出的信函或文件均属无效，也不会被承认为该局的正式文件。
-
-环境局指出，近期社交媒体流传多项相关事件，媒体也报道有人滥用环境局名称、官员姓名和资料进行预订与采购事务，包括据报道发生在吉隆坡的案件，因此阐明此事。
-
-“环境局不允许任何人在未经授权的情况下使用本局官员的姓名、职务或资料，因为这可能误导公众和利益相关方，并有损本局的公信力与廉正。”
-
-环境局今日发文告严正否认该局和官员涉及任何由其他人士冒用该局官员姓名、职务或身份进行的预订、采购、委任供应商或任何采购交易的行为。
-
-文告说，该局严正看待此事，已向警方报案要求展开进一步调查，并将全力配合调查，并确保依法处理此事。
-
-“环境局的一切公务，包括采购和供应商委任事宜，都必须按照规定的方式、程序和官方渠道进行。”
-
-环境局指出，任何人士若对使用环境局名义发出的信函或文件的真实性存有疑问，受促通过官方渠道直接向环境局求证。
-
-標籤：环境局名义信函文件·非官方渠道发出无效、news malaysia
-
-
----
-### 飞医直升机事故：5罹难者遗体今早移交家属
-
-*2026-09-13 11:03｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0ea8ab8646771d9ffe066d19d885a4016aa61270b03b7&q=75"></div>
-
-（吉隆坡13日马新社讯）卫生部长拿督斯里祖基菲里阿末博士说，弄勒浪飞行医生服务（FDS）直升机事故5名罹难者的遗体通过脱氧核糖核酸（DNA）分析鉴定身份之后，已于今早在美里医院法医部移交予家属。
-
-他今天发文告说，卫生部在警方和大马化学局正式鉴定罹难者身份后，协调把遗体运往各个安葬地点。
-
-他指出，艾努医生遗体将通过大马皇家空军专机从美里运往吉兰丹哥打峇鲁，并安葬在彭加兰芝柏里格德柏穆斯林墓园。
-
-他说，护士黛布拉遗体则将通过飞机从美里运往古晋，于周一（14日）在甘榜瑟玛当下葬；护士洁西巴雅遗体也将于今天从美里医院运回家，葬礼将于周一在蓝卑尔婆罗洲福音墓园。
-
-他也说，助理医疗官亚历克森遗体将于今天从美里医院运回家，并在周二（15日）葬于蓝卑尔圣公会墓园。
-
-“机师再诺遗体将通过马航的航班从美里运往吉隆坡国际机场第一航厦，下葬于森美兰新那旺Forest Height墓园。”
-
-祖基菲里感谢大马武装部队提供大马皇家空军后勤设备，把罹难者遗体运回半岛。
-
-他也向警方、大马化学局、消拯局、砂拉越伊斯兰宗教局（JAIS）、美里医院管理层，以及所有参与搜救行动至处理遗体事务的相关机构致以谢意。
-
-他强调，随着飞行医生服务暂时停止，以展开调查、审查及全面评估，卫生部继续加强与消拯局的战略合作，以支持紧急医疗后送（MEDEVAC）行动顺利进行。
-
-他也感谢人民在这起不幸事件，对医护人员及罹难者家属给予关怀、祈祷与支持。
-
-標籤：飞医直升机事故：5罹难者遗体今早移交家属、news malaysia
-
-
----
-### 飞医直升机事故：5罹难者遗体移交家属 【视频】
-
-*2026-09-14 09:15｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F863d22264acf35e9761e85605dd3c2c46aa52886b1c01&q=75"></div>
-
-（美里12日马新社讯）弄勒浪飞行医生服务（FDS）直升机事故的5名罹难者遗体，已于今日分别移交予家属。
-
-砂拉越警察总监拿督莫哈末再纳指出，随着移交程序完成，接下来的事宜包括将遗体运返家乡，将由家属通过相关方协助处理。
-
-“……我们已将所有遇难者（遗体）移交给家属，以进行后续安排。”
-
-他今日在美里医院对记者说，将根据各家庭的需求安排航班，部分遗体预计明日运返。
-
-“部分家属可能会选择商业航班，至于其他航班安排，则视实际安排而定。”
-
-他提到，警方也已完成罹难者个人物品的辨认程序，以移交予家属。
-
-莫哈末再纳说，空难调查局（BSKU）目前正持续调查事故真正肈因。
-
-执行飞医服务的直升机周二在弄勒浪坠毁，机上5人全数罹难。
-
-標籤：飞医直升机事故：5罹难者遗体移交家属 【视频】、news malaysia
-
-
----
-### 公开面试直接登门方式招募·公服委会填补逾千护士空缺
-
-*2026-09-12 18:21｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F00bb1c560b67ab39431c78f381bbac046aa52276c97e6&q=75"></div>
-
-（江沙12日马新社讯）公共服务委员会至今已填补公共领域逾1000个护士职位空缺，并通过公开面试招募，以加快填补空缺。
-
-公服委会主席拿督斯里阿末再拉尼指出，这项措施是该委员会应对关键职位人力需求所采取的即时行动之一，尤其是在医疗领域需求甚高的护士职位。
-
-“截至目前，我们需要大约1400多名护士，已填补逾1000个职位，所以还有数百名护士需要尽快填补。”
-
-他今日为公服委会乌鲁芝宁（Ulu Chenein）原住民村昌明领养村项目主持移交仪式主后说，这项工作会持续进行，因为部分护士也需要接受培训，而培训需要一定时间。
-
-阿末再拉尼说，自今年初，公服委会已通过在全国举办的多场职业嘉年华，推行公开面试及“直接登门”方式，以让更多符合资格的青年有机会加入公共服务。
-
-他提到，持有护理文凭的求职者可直接到场参加面试，而尚未在线上提交申请者，也可在面试中心完成公服委会申请手续后，再参加面试。
-
-“这也是我们加快程序而采取的一项突破性措施。如果采用一般程序，有时可能会出现延误问题。除了护士职位，公服委会也着重填补其他需要紧急招募的关键职位，包括公共卫生助理（PKA）。
-
-“护士职位的需求非常高，尤其是随着医疗保健业在我国变得日益重要。我们的目标通常是将护士（招进）公共领域，因为私人领域提供的待遇可能更好，导致相当一部分护士选择加入私人领域，而不是成为公务员。”
-
-此外，兼任司法及法律服务委员会（SPKP）主席的阿末再拉尼说，政府不会阻止公务员在合约期满后寻找更好的就业机会，而公服委会将通过持续招募新人才，确保落实接替人力计划。
-
-“他们在受委任时，确实是有规定的合约（期限），但合约期满后，他们便享有自由。我们不能阻止任何有意谋取更好就业机会的政府官员。
-
-“我们相信接替人力计划非常重要，因此会寻找培训新人的方式。我相信，如果我们走进玲珑芝宁垦殖区等甘榜，就能找到有意加入这项服务的青年。”
-
-標籤：公开面试直接登门方式招募·公服委会填补逾千护士空缺、news malaysia
-
-
----
-### 安华：国家不应为还债牺牲民祉
-
-*2026-09-13 18:52｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F984eff53a2271d3dc65357540c0619e86aa6805acf0bd&q=75"></div>
-
-（新德里13日马新社讯）首相兼财长拿督斯里安华呼吁建立更公平的全球融资体系，并强调任何国家都不应被迫在偿还债务与履行对人民的责任之间作出取舍。
-
-“许多发展中国家正面对债务困境，或面临严重的债务风险，其中一些国家支付的债务利息甚至高于用于青年教育或照顾病患的开销。
-
-“任何国家都不应被迫在履行还债义务与履行对人民的责任之间作出选择。”
-
-他于今天闭幕的第18届金砖国家（BRICS）领导人峰会上，发表题为“塑造包容性全球增长的未来”的国家声明时这么说。
-
-安华指出，融资机制必须切合实际需求，并强调满足基本需求和提供公共产品的前提是，不应该导致国家陷入不可持续的债务陷阱。
-
-他也强调，在健全和永续的条件下，商业资本能够发挥重要作用，并呼吁推动新开发银行（New Development Bank）、本币结算机制，以及发挥伊斯兰资本市场潜力等倡议取得进展。
-
-安华促请各国采取具体行动，消除不公平贸易做法，并分享发展经验，同时加强技术合作，以及在半导体和人工智能（AI）等新兴领域提供培训。
-
-谈到绿色转型时，他说，各国应根据自身情况和发展阶段，以不同速度和路径推进转型。
-
-“作为我国转型进程的一部分，我们需要投资碳捕集、利用与封存（CCUS）等技术。”
-
-安华也形容金砖国家机制具有“关键的地缘经济优势”，并指出其庞大的综合市场可为贸易多元化创造机会，同时协助成员经济体减少对传统西方市场的过度依赖。
-
-“通过创造协同效应，并加以发掘和充分利用，将成为推动经济增长与共享繁荣的动力。”
-
-至于西亚局势，安华指出，当战争正在推高能源价格，并威胁各国经济所依赖的海上航道之际，就无法真正讨论包容性增长与繁荣。
-
-“马来西亚的立场明确。国家主权必须受到尊重，平民须受到保护，而全球经济的命脉不应沦为战场。
-
-“那些最有能力影响局势发展的国家，尤其肩负防止局势进一步升级的责任。”
-
-安华说，大马希望金砖国家能明确表态“占领、定居殖民主义，甚至更确切地说‘定居者恐怖主义’，都不应成为任何人的宿命；生命的价值不应因身处何地而有所不同。”
-
-他指出，金砖国家机制能为各国提供更多选项，并增强各国塑造周边世界的能力，但他强调，影响力本身并非最终目的。
-
-“对大马而言，战略自主意味着拥有选择自身道路的自由，并在关键时刻有勇气坚持自己的选择。作为金砖国家伙伴国，大马希望本着这个精神做出贡献。”
-
-標籤：安华：国家不应为还债牺牲民祉、news malaysia
-
-
----
-### 安华赴南印度喀拉拉邦访问·会晤大宗教司及邦政府领袖
-
-*2026-09-13 17:06｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F714e8bc9ba76b5867bc099fc4637055d6aa6676fcce1e&q=75"></div>
-
-（新德里13日马新社讯）首相兼财长拿督斯里安华在第18届金砖国家领导人峰会结束后，启程前往印度南部的喀拉拉邦，展开其印度工作访问的第二站。
-
-载送安华的专机于当地时间下午2时15分（大马时间下午4时45分）从新德里巴拉姆空军基地起飞，前往喀拉拉邦的科泽科德。
-
-在这座沿海城镇，安华将与印度大宗教司谢赫阿布巴会晤，就社区发展、教育提升及宗教间和谐交流看法。
-
-此外，首相也计划会见喀拉拉邦首席部长萨迪山及邦长阿勒卡。
-
-標籤：安华赴南印度喀拉拉邦访问·会晤大宗教司及邦政府领袖、news malaysia
-
-
----
 ### 满18岁自动登记公积金·每年增约50万年轻会员
 
 *2027-01-01 09:42｜BERNAMA*
@@ -1298,6 +1044,26 @@ NAPIC也强调利用有关数据对比特定地区现有房产库存、新供应
 
 
 ---
+### 税局调整预先裁决缴费方式·今起须用虚拟账号付申请费
+
+*2026-12-24 18:22｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdbf9ed27ff3078f59cfd399117c7a39f5fbf352ae10c2&q=75"></div>
+
+（赛城24日马新社讯）税务预先裁决（Ketetapan Awal）申请费从今日起须通过虚拟账号（VA）缴付，以取代原有使用银行汇票及支票的人工缴费方式。
+
+内陆税收局今日发文告指出，此举符合该局通过MyTax网站推动服务数码化的议程，旨在让缴费更简便、快捷及高效。
+
+预先裁决是税收局提供的一项服务，旨在让纳税人明确了解并确认适用的税务处理方式，并确保1967年所得税法令各项条文对纳税人的适用标准一致。
+
+税收局指出，纳税人须提供税务识别号码（TIN）、付款人姓名及缴付金额等资料，以申请及生成虚拟账号。
+
+“税收局将向申请人通报所生成的虚拟账号，申请人须使用该账号，以通过网上银行、银行柜台或自动提款机缴费。”
+
+標籤：税局调整预先裁决缴费方式·今起须用虚拟账号付申请费、news malaysia
+
+
+---
 ### 旺罗斯迪辞去MPUPK特别顾问职
 
 *2026-12-22 18:00｜BERNAMA*
@@ -1397,6 +1163,36 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 据报道，美国总统特朗普声称，美军摧毁了位于哈瓦那港的一处军事设施及海军造船厂，并指有关设施用于制造攻击型无人机。
 
 標籤：大马谴责美国袭击古巴事件·吁国际社会介入免局势升级、news malaysia
+
+
+---
+### 马银行新加坡网络安全事故·138客户22.7万新元被转走
+
+*2026-12-28 09:47｜BERNAMA*
+
+马银行新加坡网络安全事故·138客户22.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe81c9e2279e4d3b92fe50ea27e3688176b31bfa54a32d&q=75"></div>
+
+（吉隆坡28日马新社讯）马银行新加坡网上银行服务发生网络安全事故，约1160名客户受未经授权活动影响，其中138名客户的资金遭未经授权转账，涉及金额达22万7000新元（约72万6600令吉）。
+
+马银行新加坡昨日发文告指出，银行于12月24日发现部分个人客户账户出现异常活动及交易，并立即采取预防措施，暂停Maybank2u SG网上银行服务。
+
+“马来亚银行新加坡正处理一起影响Maybank2u SG网上银行平台的网络安全事件。自2026年12月25日起，该平台访问权限已受到限制。手机银行、银行卡及自动提款机服务仍可使用。”
+
+该银行指出，已与账户受影响的客户取得联系，并将对因这起事件而遭未经授权转账的客户作出赔偿。
+
+该银行补充，在审查其安全保障措施的同时，该银行业与新加坡金融管理局（MAS）、新加坡网络安全局（CSA）及新加坡警方合作调查此事。
+
+马来亚银行新加坡也对所有个人及企业客户的转账限额作出临时调整，以加强各类线上转账的安全保障，包括FAST即时转账、PayNow、电汇、PayNow跨境转账及DuitNow扫码付款服务，同时加强诈骗及安全监控措施。
+
+“客户仍可通过Maybank2u SG手机银行应用程式安全使用银行及支付服务，惟交易限额已作临时调整。扣账卡、信用卡、自动提款机及自助服务终端也维持运作。”
+
+该银行指出，未来数日可能进一步推出额外安全与验证措施，以加强保障，并会尽可能提前通知客户。
+
+“我们理解此次服务中断为客户带来的不便与担忧，并向客户致歉。保障客户资金及资料安全，始终是银行的首要任务。”
+
+標籤：马银行新加坡网络安全事故·138客户22.7万新元被转走、news malaysia
 
 
 ---
@@ -1515,6 +1311,26 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 苏尤迪说，涉案警员已被安置在特别拘留所等待纪律程序；两个集团的嫌犯则根据印尼毒品法令，面对包括死刑或终身监禁在内的刑罚，另外也可能被控洗黑钱罪名。
 
 標籤：印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒、news malaysia
+
+
+---
+### 加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献
+
+*2026-12-14 16:23｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4&q=75"></div>
+
+（吉隆坡14日马新社讯）首相拿督斯里安华悼念享年88岁的加拿大前总理保罗马丁，缅怀这名坚守原则的政治家，以及在自己身陷囹圄期间一直给予支持的挚友。
+
+安华今天在面子书发文说，他对马丁的逝世深感悲痛，并忆述两人的友谊始于各自担任财政部长时期，从一开始就很投契，对世界理想模样也怀有共同的愿景。
+
+“在我多年的牢狱生涯中，他一直给予坚定的支持，我将永远铭记于心。在我人生最黑暗的时刻，他所展现的友谊与声援，彰显他坚毅的品格和深厚的人道情怀。
+
+“马丁的离世，让我失去了一名挚友，也让世界失去了一名坚守原则的政治家。我谨向他的妻子希拉、马丁的家属，以及加拿大人民，致以最深切的哀悼。”
+
+安华肯定马丁在创立二十国集团（G20）的过程中起到关键作用，也是为全球最贫困国家争取债务减免的坚定倡导者。
+
+標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
 
 
 ---

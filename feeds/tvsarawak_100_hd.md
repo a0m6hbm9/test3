@@ -202,26 +202,6 @@ Menurutnya, sebanyak 150 pusat khidmat telah dibuka di seluruh negara bagi menye
 
 
 ---
-### Amaran hujan lebat berterusan di Johor, Sarawak dan Rompin, Pahang hingga esok
-
-*2027-01-01 13:55｜Bernama*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2022%2F12%2FPIXX-20221224-ENVATO-RAINING.jpg&q=75"></div>
-
-KUALA LUMPUR, 1 Jan: Jabatan Meteorologi Malaysia (MetMalaysia) mengeluarkan amaran hujan lebat berterusan yang dijangka melanda Rompin, Pahang serta beberapa kawasan di Johor dan Sarawak.
-
-Ketua Pengarah MetMalaysia Dr Mohd Hisham Mohd Anip dalam kenyataan berkata analisis terhadap model ramalan cuaca terkini menunjukkan penumpuan angin dijangka berlaku di selatan Semenanjung dan Sarawak hingga esok.
-
-Sehubungan dengan itu, beliau berkata MetMalaysia mengeluarkan amaran hujan lebat berterusan tahap buruk yang dijangka melanda Samarahan, Serian, Sri Aman (Pantu) dan Kuching di Sarawak.
-
-Selain itu, Mohd Hisham berkata amaran hujan berterusan tahap waspada turut dikeluarkan bagi Rompin, Pahang serta Johor melibatkan Kota Tinggi, Mersing, Kulai dan Johor Bahru.
-
-Beliau berkata amaran hujan berterusan tahap waspada turut diramal melanda Sarawak membabitkan Mukah, Bintulu (Bintulu dan Tatau), Sibu (Selangau dan Sibu), Sarikei (Sarikei dan Meradong), Betong (Pusa, Kabong dan Saratok) serta Sri Aman (Lingga).
-
-Orang ramai boleh mendapatkan maklumat cuaca terkini melalui laman web rasmi jabatan itu, aplikasi mobil myCuaca dan laman media sosial rasminya atau menghubungi talian hotline MetMalaysia 1-300-22-1638 bagi sebarang pertanyaan lanjut. -TVS
-
-
----
 ### Kepelbagaian budaya, keramahan rakyat pikat pelancong asing ke Malaysia
 
 *2027-01-01 23:38｜Lukman Mohd Amin*
@@ -289,6 +269,66 @@ Penganjuran festival itu turut menyokong momentum Kempen Melawat Malaysia 2026�
 他希望通过这些持续性的活动，进一步促进社区之间的交流与联系，让不同背景的居民都能感受到佳节的温馨。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FWhatsApp-Image-2027-01-02-at-08.33.31-1.jpeg&q=75"></div><p align="center"><em>简单的一份心意，让人民与团队关系更加贴近。</em></p>
+
+
+---
+### AS, Israel sambung semula serangan besar-besaran ke atas Iran
+
+*2027-01-02 00:31｜Bernama*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20270102-TEHRAN-AFP-IRAN-FIREBALL-DRONESTRIKE.jpg&q=75"></div>
+
+ISTANBUL/HAMILTON, 2 Jan: Amerika Syarikat (AS) dan Israel melancarkan gelombang baharu serangan ketenteraan di seluruh Iran awal Sabtu, mendorong Tehran membalas dengan siri serangan peluru berpandu berturut-turut ke atas Israel ketika kedua-dua pihak kembali terlibat dalam pertempuran berskala besar, lapor Anadolu Ajansi (AA).
+
+Presiden AS Donald Trump mengesahkan bahawa tenteranya telah melancarkan serangan peluru berpandu, udara dan dron secara besar-besaran ke atas Iran selain menuduh Tehran merancang untuk membunuh beliau, anggota Kabinet, anggota Kongres AS dan anggota tentera.
+
+Trump turut menuduh pemimpin tertinggi Iran dan Kor Pengawal Revolusi Islam (IRGC) mensia-siakan peluang yang diberikan untuk mencapai persetujuan menerusi saluran diplomatik.
+
+Serangan itu menandakan penyambungan semula “Operation Epic Fury” secara besar-besaran dan dijangka berlarutan selama beberapa hari, lapor Fox News memetik seorang pegawai kanan AS.
+
+Anggota Kongres AS dimaklumkan mengenai operasi itu sebaik serangan bermula, menurut laporan media AS.
+
+PEMIMPIN KANAN IRAN DILAPORKAN JADI SASARAN
+
+Portal berita AS Axios yang memetik dua sumber melaporkan bahawa serangan Israel ke atas bandar Mashhad di timur laut Iran bertujuan membunuh seorang pemimpin kanan Iran.
+
+Agensi berita Fars, pada mulanya melaporkan tiga letupan di Mashhad manakala televisyen kerajaan memaklumkan dua bangunan awam di bandar itu menjadi sasaran serangan.
+
+Letupan turut menggegarkan Tehran, menyebabkan sistem pertahanan udara diaktifkan di beberapa kawasan di ibu negara itu, menurut televisyen kerajaan Iran.
+
+Beberapa lagi letupan dilaporkan berlaku di bandar Ilam dan Marivan di barat Iran, Isfahan di bahagian tengah serta bandar Qazvin dan Karaj di utara negara itu.
+
+Media Iran turut melaporkan letupan di Hamedan, Abadan, Shiraz dan bandar pelabuhan Bandar Abbas di selatan.
+
+Peluru berpandu AS dan Israel membedil beberapa kawasan di wilayah Khuzestan di barat daya Iran, menurut timbalan gabenor wilayah berkenaan.
+
+Pihak berkuasa penerbangan awam Iran mengumumkan penutupan ruang udara negara susulan serangan berkenaan manakala Kementerian Kesihatan mengarahkan semua hospital dan pusat perubatan di seluruh negara berada dalam keadaan berjaga-jaga.
+
+IRAN LANCAR SIRI SERANGAN PELURU BERPANDU KE ISRAEL
+
+Televisyen kerajaan Iran pada mulanya melaporkan bahawa angkatan tentera negara itu mula melancarkan peluru berpandu ke arah “musuh”.
+
+Tentera Israel kemudiannya mengesahkan bahawa peluru berpandu telah dilancarkan dari Iran ke arah Israel.
+
+Televisyen kerajaan Iran selepas itu mengumumkan pelancaran gelombang baharu serangan peluru berpandu ke atas Israel.
+
+Bunyi letupan kedengaran di Tel Aviv ketika siren amaran serangan udara berbunyi di Baitulmuqaddis dan kawasan sekitarnya.
+
+Tentera Israel sebelum itu membunyikan siren di seluruh negara sebagai langkah berjaga-jaga bagi menghadapi kemungkinan serangan peluru berpandu.
+
+DEMOKRAT AS IKRAR AMBIL TINDAKAN TAMATKAN PERANG
+
+Pertempuran yang tercetus semula itu mengundang kritikan daripada bakal Speaker Dewan Perwakilan AS Hakeem Jeffries yang berikrar untuk mengambil tindakan melalui saluran perundangan bagi menamatkan konflik berkenaan.
+
+Jeffries berkata anggota Parti Demokrat di Dewan Perwakilan akan mengemukakan rang undang-undang yang mempunyai kuasa mengikat pada awal minggu depan bagi menamatkan apa yang disifatkannya sebagai “perang yang dipilih sendiri oleh Trump secara melulu dan menelan belanja besar” di Iran.
+
+MASYARAKAT ANTARABANGSA GESA SEMUA PIHAK MENAHAN DIRI
+
+Perdana Menteri Britain Andy Burnham “mendesak agar semua pilihan lain” selain tindakan ketenteraan terhadap Iran dipertimbangkan ketika perbualan telefon dengan Trump pada Jumaat, menurut Downing Street.
+
+Kementerian Luar Britain kemudian menasihatkan rakyatnya supaya mengelak perjalanan ke Israel kecuali atas urusan penting, selain mengekalkan amaran supaya mengelak sebarang perjalanan ke beberapa kawasan tertentu di negara itu.
+
+Menteri Luar Itali Antonio Tajani menggesa “semua pihak supaya mengelak daripada memburukkan lagi ketegangan” di rantau itu susulan serangan bersama AS dan Israel. – TVS
 
 
 ---
@@ -462,59 +502,27 @@ Penganjuran festival itu turut menyokong momentum Kempen Melawat Malaysia 2026�
 
 
 ---
-### Tourism Malaysia perkukuh promosi domestik susulan perubahan kadar mata wang asing
+### 大马旅业表现亮眼 去年访客料破4000万
 
-*2027-01-01 13:34｜更新：2027-01-01 23:05｜TVS*
+*2027-01-02 04:27｜Dawson*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FTHiYDT3JIfM%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F08%2FPIXX-20240802-KL-ENVATO.jpg&q=75"></div>
 
-KULAI, 1 Jan: Tourism Malaysia akan mempergiatkan promosi pelancongan domestik menerusi kerjasama strategik dengan kerajaan negeri bagi memastikan destinasi tempatan terus menjadi pilihan rakyat Malaysia.
+（诗巫2日讯）马来西亚旅游业表现亮眼，预计2026年全年访客人次将突破4000万。数据显示，去年1月到11月，马来西亚已录得3951万访客人次。
 
-Timbalan Ketua Pengarah (Promosi) Tourism Malaysia, Samuel Lee Thai Hung berkata perubahan kadar pertukaran mata wang asing turut mempengaruhi keputusan rakyat untuk memilih destinasi percutian, termasuk ke luar negara.
+此外，国内旅游业同样表现强劲，截至2026年9月，国内访客人次已超过2亿2800万。
 
-Beliau berkata penyusutan nilai mata wang Indonesia berbanding ringgit antara faktor yang boleh menjadikan negara jiran itu lebih menarik kepada pelancong Malaysia, khususnya dari segi kos percutian dan perbelanjaan.
+马来西亚旅游局广告与数码旅游组主任莫哈末依扎尔指出，随着12月份数据还未敲定，预计全年访客人次将进一步提高。
 
-Katanya, keadaan itu menjadi cabaran kepada industri pelancongan domestik yang perlu menawarkan pakej lebih menarik dan kompetitif bagi mengekalkan minat pelancong tempatan.
+“我们还有12月份数据尚未纳入统计，预计全年游客人次将超过4000万。至于国内访客方面，截至第三季度，即9月份，我们已录得2亿2810万国内访客人次。”
 
-“Kita tidak dapat menafikan bahawa perubahan kadar pertukaran mata wang memberi impak kepada industri pelancongan.
+莫哈末依扎尔在周五于诗巫机场举行的2027年新年迎宾活动上，接受媒体访问时透露，以上数据是来自马来西亚统计局。
 
-“Justeru, Tourism Malaysia akan memperkukuh kerjasama dengan Tourism negeri dan badan pelancongan untuk memperkenalkan lebih banyak pakej pelancongan domestik yang menarik,” katanya.
+配合新年庆祝活动，当局准备了800份纪念品礼包，赠送给搭乘四趟主要航班抵达的访客，航班分别来自吉隆坡、新加坡及柔佛新山。
 
-Beliau berkata demikian ketika ditemui TVS selepas menghadiri Majlis Sambutan Tahun Baharu 2027 di Pintu-Pintu Masuk Utama Seluruh Negara, di Lapangan Terbang Antarabangsa Senai, di sini.
+另外，砂旅游、艺术及文化部副部长拿督玛章仁伊也亲临现场，向抵达机场访客派发纪念品礼包。这项活动由马来西亚旅游局联同砂旅游单位合作举办，并同步在全国12个国际机场入境处展开。
 
-Samuel berkata pendekatan secara bersama dengan kerajaan negeri penting bagi mengetengahkan keunikan destinasi pelancongan tempatan serta meningkatkan daya saing produk pelancongan dalam negara.
-
-“Usaha ini diharap dapat menggalakkan rakyat Malaysia meneroka destinasi tempatan, sekali gus merancakkan aktiviti ekonomi setempat dan memberi manfaat kepada pengusaha industri pelancongan,” katanya.
-
-Menurutnya, promosi berterusan dan penawaran pakej bersesuaian perlu dilaksanakan bagi memastikan pelancongan domestik terus berkembang seiring usaha negara menarik kedatangan pelancong antarabangsa. – TVS
-
-
----
-### Pembangunan fasiliti sukan luar bandar turut jadi keutamaan - Saifuddin Nasution
-
-*2027-01-01 13:28｜Bernama*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FBER1575642_KL49_01012027_BOLA_DESA-mpr.jpg&q=75"></div>
-
-PETALING JAYA, 1 Jan: Pembangunan dan penaiktarafan fasiliti sukan di kawasan luar bandar akan turut diberi perhatian oleh Kementerian Kemajuan Desa dan Wilayah (KKDW) dalam usaha memperluas akses masyarakat kepada kemudahan sukan.
-
-Menterinya Datuk Seri Saifuddin Nasution Ismail berkata prasarana luar bandar tidak seharusnya hanya tertumpu pada kemudahan asas seperti jalan raya, lampu dan sistem perparitan, sebaliknya perlu merangkumi pembangunan infrastruktur sukan.
-
-Beliau berkata kemudahan sukan yang baik mampu menarik minat golongan muda untuk melibatkan diri dalam aktiviti berfaedah sekali gus mengelakkan mereka daripada terjebak dengan gejala sosial dan penyalahgunaan dadah.
-
-“Kalau kita sediakan kemudahan yang boleh menggamit minat mereka daripada memilih laluan yang boleh merugikan, aktiviti sukan ini sebenarnya satu yang boleh menjadi alternatif buat mereka.
-
-“Saya nak masuk ni dengan tekad bahawa sementara tugas hakiki itu kita laksanakan, tapi menaik taraf… melihat ruang atau peluang menaik taraf kemudahan sukan di bawah agensi-agensi di bawah kementerian ini juga akan mendapat perhatian saya,” katanya.
-
-Beliau berkata demikian kepada pemberita ketika ditemui selepas aksi persahabatan bola sepak antara pasukan pilihan Menteri Kemajuan Desa dan Wilayah menentang pasukan pilihan Presiden Persatuan Penulis-Penulis Sukan Malaysia (SAM) di Stadium Majlis Bandaraya Petaling Jaya (MBPJ), di sini hari ini.
-
-Mengulas lanjut, Saifuddin Nasution berkata beliau dimaklumkan bahawa beberapa agensi di bawah kementerian itu pernah memiliki stadium namun terdapat kemudahan yang kini dilaporkan terbiar dan tidak dimanfaatkan sepenuhnya.
-
-Beliau mengambil contoh sebuah stadium di Pahang yang dimiliki agensi di bawah KKDW tetapi difahamkan berada dalam keadaan terbiar.
-
-Katanya, perkara itu membuka ruang untuk kementerian melihat potensi menaik taraf kemudahan sedia ada supaya dapat digunakan semula oleh masyarakat setempat.
-
-Terdahulu, Saifuddin Nasution turut merasmikan Majlis Peluncuran Star City Fun Run yang akan berlangsung di Alor Setar pada 30 Jan ini. -TVS
+该倡议旨在迎接国际游客、国内访客，以及在新年第一天返国马来西亚公民，同时进一步扩大2026至2027马来西亚旅游年宣传活动影响力。我国放眼通过这项旅游推广活动，在2027年吸引4700万国际访客人次。
 
 
 ---
@@ -609,27 +617,3 @@ Terdahulu, Saifuddin Nasution turut merasmikan Majlis Peluncuran Star City Fun R
 针对本身在党内职位，朋光曼吉表示，党内职务并非他最优先考虑事项，相比之下，他更重视履行人民代议士职责能力。
 
 他指出，目前首要任务是确保能够妥善履行人民责任，至于民进党党内职位填补事宜，则交由党领导层按照既定程序处理。
-
-
----
-### 大马旅业表现亮眼 去年访客料破4000万
-
-*2027-01-02 04:27｜Dawson*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F08%2FPIXX-20240802-KL-ENVATO.jpg&q=75"></div>
-
-（诗巫2日讯）马来西亚旅游业表现亮眼，预计2026年全年访客人次将突破4000万。数据显示，去年1月到11月，马来西亚已录得3951万访客人次。
-
-此外，国内旅游业同样表现强劲，截至2026年9月，国内访客人次已超过2亿2800万。
-
-马来西亚旅游局广告与数码旅游组主任莫哈末依扎尔指出，随着12月份数据还未敲定，预计全年访客人次将进一步提高。
-
-“我们还有12月份数据尚未纳入统计，预计全年游客人次将超过4000万。至于国内访客方面，截至第三季度，即9月份，我们已录得2亿2810万国内访客人次。”
-
-莫哈末依扎尔在周五于诗巫机场举行的2027年新年迎宾活动上，接受媒体访问时透露，以上数据是来自马来西亚统计局。
-
-配合新年庆祝活动，当局准备了800份纪念品礼包，赠送给搭乘四趟主要航班抵达的访客，航班分别来自吉隆坡、新加坡及柔佛新山。
-
-另外，砂旅游、艺术及文化部副部长拿督玛章仁伊也亲临现场，向抵达机场访客派发纪念品礼包。这项活动由马来西亚旅游局联同砂旅游单位合作举办，并同步在全国12个国际机场入境处展开。
-
-该倡议旨在迎接国际游客、国内访客，以及在新年第一天返国马来西亚公民，同时进一步扩大2026至2027马来西亚旅游年宣传活动影响力。我国放眼通过这项旅游推广活动，在2027年吸引4700万国际访客人次。

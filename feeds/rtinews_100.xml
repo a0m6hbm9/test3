@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id><![CDATA[https://www.rti.org.tw/newslist?uid=3&cid=1]]></id>
   <title>中央廣播電臺 Rti（國家對外廣播）</title>
-  <updated>2027-01-02T21:38:19+08:00</updated>
+  <updated>2027-01-02T22:01:13+08:00</updated>
   <author>
     <name>中央廣播電臺 Rti（國家對外廣播）</name>
   </author>
@@ -11,18 +11,64 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.rti.org.tw.ico</icon>
   <subtitle>中央廣播電臺 Rti（國家對外廣播） 自動轉載 ─ 授權：版權屬中央廣播電臺及公眾</subtitle>
   <entry>
+    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1061162]]></id>
+    <title>Anthropic又爆洩資　誤傳用戶對話標題給反詐業者</title>
+    <updated>2027-01-02T22:01:13+08:00</updated>
+    <author>
+      <name>陳文蔚</name>
+    </author>
+    <content type="html"><![CDATA[<p>[Rti央廣新聞] 美國人工智慧(AI)巨頭Anthropic坦承，在長達兩年多時間裡公司意外將用戶使用Claude的頁面網址及對話...
+</p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F9723fc35-4042-4363-bb45-a2dd95a81686.jpg&q=75">
+</div>
+<p align="center"><em>美國AI公司Anthropic再報資安問題，坦承過去兩年誤傳用戶對話標題給反詐業。示意圖(路透社/達志影像)</em>
+</p>
+<p>美國人工智慧(AI)巨頭Anthropic坦承，在長達兩年多時間裡公司意外將用戶使用Claude的頁面網址及對話、專案和作品的標題，分享給防詐欺檢測服務商Sift。
+</p>
+<p>受此消息及用戶反彈影響，Anthropic股價在2026年最後一個交易日下跌5%。
+</p>
+<p>Anthropic工程主管巴蒂爾(Rahul Patil)在1日發文致歉，承認過去一段時間曾將部分Claude用戶的聊天、專案與有時包含直接引用提示詞的標題，傳送給反詐欺服務商Sift。
+</p>
+<p>Anthropic表示，這些標題大多是由Claude自動生成的摘要，但有時也可能逐字援引用戶輸入的提示詞；部分網址則可能包含預先填入的提示詞或搜尋關鍵字。另在2025年9月至2026年7月間，若用戶曾授權Claude應用程式存取位置資訊，少數情況下Sift也同時蒐集到用戶的行動裝置定位資料。
+</p>
+<p>這起外洩事件影響範圍涵蓋2024年6月至2026年12月期間的Claude網頁版與桌面版，同時也波及Claude Code和Claude Duet的網頁與桌面版本。
+</p>
+<p>不過Anthropic強調，完整的對話內容、API請求或回應並未外洩，企業用戶以及Bedrock、Vertex AI等雲端服務也未受影響。
+</p>
+<p>至於善後處理，Anthropic表示目前正著手補救並與Sift合作刪除相關資料；按Anthropic的說法，Sift已確認並未將這些標題用於訓練模型。
+</p>
+<p>與此同時，Anthropic也正在全面稽核與其他供應商之間的資料共享狀況，並承諾加強隱私保護方面的投資。
+</p>
+<p>有專門的科技新聞網站指出，這是Anthropic繼Umber Finch事件後，第二度遭揭涉及Claude的資料外洩。另一方面，已有兩名Claude訂閱用戶針對Umber Finch事件，在加州的聯邦法院對Anthropic興訟。
+</p>
+<p>原告指控Anthropic在未充分告知且未經用戶同意的情況下，對用戶裝置執行檢測，因此要求賠償損失，並請求法院下令Anthropic未來在執行類似檢測前，必須取得用戶的明確同意。
+</p>]]></content>
+    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1061162"/>
+    <summary>[Rti央廣新聞]  美國人工智慧(AI)巨頭Anthropic坦承，在長達兩年多時間裡公司意外將用戶使用Claude的頁面網址及對話...</summary>
+    <category term="Rti"/>
+    <category term="中央廣播電臺"/>
+    <category term="Radio Taiwan International"/>
+    <category term="央廣"/>
+    <category term="中央電台"/>
+    <published>2027-01-02T22:01:13+08:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1061161]]></id>
     <title>中東戰火重燃致印度逾百航班取消 莫迪籲各方保持克制</title>
     <updated>2027-01-02T21:38:19+08:00</updated>
     <author>
       <name>李昱葳</name>
     </author>
-    <content type="html"><![CDATA[<p>[Rti央廣新聞] 美國和以色列聯手空襲伊朗，伊朗也不甘示弱回擊，中東緊張局勢進一步升級。印度今天已有至少107個航班...
+    <content type="html"><![CDATA[<p>[Rti央廣新聞] 美國和以色列聯手空襲伊朗，伊朗也不甘示弱回擊，中東緊張局勢進一步升級。印度今天(2日)已有至少107個...
 </p>
-<p>美國和以色列聯手空襲伊朗，伊朗也不甘示弱回擊，中東緊張局勢進一步升級。印度今天已有至少107個航班因此被迫取消，總理莫迪（Narendra Modi）對衝突表示擔憂之餘，也敦促各方保持克制。 美國、以色列對伊朗核設施、軍事設施發動新一輪攻擊後，伊朗隨即以飛彈、無人機展開報復性反擊，包括大使館、美軍基地都成為伊朗回擊的目標。 隨著衝突不斷擴大，中東地區的航班受到嚴重影響，航空公司紛紛取消航班、暫停讓旅客報到，並提醒乘客班機可能會有延誤。 今日印度（India Today）報導，印度航空（Air India）、印度快運航空（Air India Express）、阿卡薩航空（Akasa Air）今天已經有至少107個航班因此取消。 印度快運航空有不少飛往中東的航班，今天已取消66個航班，印度航空有33個航班取消，另有至少19個航班改飛羅馬、維也納、倫敦、法蘭克福等地，阿卡薩航空則已取消8個航班。 靛藍航空（IndiGo）的航班也受到波及，該公司已經取消3日凌晨2時前所有飛往中東的航班，並稱後續會密切觀察當地動態，對航班的時刻表做出必要的調整。 莫迪今天（2日）透過社群媒體表示，中東新一輪的衝突再次危及整個地區的和平與穩定，對全球能源安全與貿易產生更深一層的影響。 莫迪表示，保障船員在內的印度公民在中東地區安全是政府的第一要務，他也呼籲各方保持克制，避免讓局勢再進一步升級。 莫迪重申，印度認為應該要以外交方式解決衝突的立場始終如一，唯有透過對話和外交途徑，才能找到解決問題的方案。他也補充道，印度願意為恢復和平努力做出貢獻。 根據印度新聞局（PIB）提供給包括中央社等媒體的資料，莫迪今天召開會議評估中東局勢，他在會中聽取地緣政治發展對全球能源市場、國際貿易、海上互聯互通影響的最新簡報。 會議中也對因應中東局勢升溫、維護印度利益需採取的措施做出評估。 印度在中東地區的使館已全天候為受影響的印度公民提供協助，由於莫迪高度重視包括船員在內所有在中東地區印度公民的安全，因此要求印度在中東地區的使館必須與當地僑民和有關當局保持密切聯繫。 會議中特別評估了戰火重燃對全球能源供應及印度國內能源需求可能造成的影響，莫迪強調，必須積極做好準備，以保障印度能源安全，期間必須同時考量全球能源供應、海上航線、國際貿易可能受到的干擾。 莫迪指出，印度在上一波中東衝突累積的經驗，包括讓採購來源多元化、加強供應與分銷網絡，都可以用來因應這次的危機。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2Fc77d2ed8-5dde-4641-8811-4ff015903ceb.jpg&q=75">
+</div>
+<p align="center"><em>印度總理莫迪(Narendra Modi)對新一波中東衝突表示擔憂之餘，也呼籲各方保持克制。 (圖:@PIB_India)</em>
+</p>
+<p>美國和以色列聯手空襲伊朗，伊朗也不甘示弱回擊，中東緊張局勢進一步升級。印度今天(2日)已有至少107個航班因此被迫取消，總理莫迪(Narendra Modi)對衝突表示擔憂之餘，也敦促各方保持克制。 美國、以色列對伊朗核設施、軍事設施發動新一輪攻擊後，伊朗隨即以飛彈、無人機展開報復性反擊，包括大使館、美軍基地都成為伊朗回擊的目標。 隨著衝突不斷擴大，中東地區的航班受到嚴重影響，航空公司紛紛取消航班、暫停讓旅客報到，並提醒乘客班機可能會有延誤。 今日印度(India Today)報導，印度航空(Air India)、印度快運航空(Air India Express)、阿卡薩航空(Akasa Air)今天已經有至少107個航班因此取消。 印度快運航空有不少飛往中東的航班，今天已取消66個航班，印度航空有33個航班取消，另有至少19個航班改飛羅馬、維也納、倫敦、法蘭克福等地，阿卡薩航空則已取消8個航班。 靛藍航空(IndiGo)的航班也受到波及，該公司已經取消3日凌晨2時前所有飛往中東的航班，並稱後續會密切觀察當地動態，對航班的時刻表做出必要的調整。 莫迪今天(2日)透過社群媒體表示，中東新一輪的衝突再次危及整個地區的和平與穩定，對全球能源安全與貿易產生更深一層的影響。 莫迪表示，保障船員在內的印度公民在中東地區安全是政府的第一要務，他也呼籲各方保持克制，避免讓局勢再進一步升級。 莫迪重申，印度認為應該要以外交方式解決衝突的立場始終如一，唯有透過對話和外交途徑，才能找到解決問題的方案。他也補充道，印度願意為恢復和平努力做出貢獻。 根據印度新聞局（PIB）提供給包括中央社等媒體的資料，莫迪今天召開會議評估中東局勢，他在會中聽取地緣政治發展對全球能源市場、國際貿易、海上互聯互通影響的最新簡報。 會議中也對因應中東局勢升溫、維護印度利益需採取的措施做出評估。 印度在中東地區的使館已全天候為受影響的印度公民提供協助，由於莫迪高度重視包括船員在內所有在中東地區印度公民的安全，因此要求印度在中東地區的使館必須與當地僑民和有關當局保持密切聯繫。 會議中特別評估了戰火重燃對全球能源供應及印度國內能源需求可能造成的影響，莫迪強調，必須積極做好準備，以保障印度能源安全，期間必須同時考量全球能源供應、海上航線、國際貿易可能受到的干擾。 莫迪指出，印度在上一波中東衝突累積的經驗，包括讓採購來源多元化、加強供應與分銷網絡，都可以用來因應這次的危機。
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1061161"/>
-    <summary>[Rti央廣新聞]  美國和以色列聯手空襲伊朗，伊朗也不甘示弱回擊，中東緊張局勢進一步升級。印度今天已有至少107個航班...</summary>
+    <summary>[Rti央廣新聞]  美國和以色列聯手空襲伊朗，伊朗也不甘示弱回擊，中東緊張局勢進一步升級。印度今天(2日)已有至少107個...</summary>
     <category term="Rti"/>
     <category term="中央廣播電臺"/>
     <category term="Radio Taiwan International"/>
@@ -91,42 +137,6 @@
     <category term="央廣"/>
     <category term="中央電台"/>
     <published>2027-01-02T21:26:00+08:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1061159]]></id>
-    <title>以色列總理參戰惹議 阿拉伯政黨領袖批「把所有人至於險境」</title>
-    <updated>2027-01-02T21:17:54+08:00</updated>
-    <author>
-      <name>李昱葳</name>
-    </author>
-    <content type="html"><![CDATA[<p>[Rti央廣新聞] 以色列聯合名單領袖賈巴林（Youssef Jabareen）今天（2日）譴責新總理艾森科特（Gadi Eisenkot），指責...
-</p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F83ec148b-0d58-48a5-b967-bc637a0a00ff.jpg&q=75">
-</div>
-<p align="center"><em>以色列最大阿拉伯政黨2日批評以色列新總理艾森科特(Gadi Eisenkot)(圖)參與美國轟炸伊朗是將所有人拉近險境。(圖：Gadi Eisenkot臉書)</em>
-</p>
-<p>以色列聯合名單領袖賈巴林（Youssef Jabareen）今天（2日）譴責新總理艾森科特（Gadi Eisenkot），指責他加入美國對伊朗的最新一波打擊。聯合名單（Joint List）為該國最大阿拉伯政黨。
-</p>
-<p>賈巴林在社群平台X上發文表示：「這場戰爭並非無可避免，而是選擇性的戰爭。」這項異議 出現在艾森科特執政初期，恐讓他的少數政府陷入棘手處境。
-</p>
-<p>美國與以色列稍早聯手對伊朗發動一系列大規模攻擊，伊朗隨即以猛烈砲火展開反擊，讓這場已經維持近一年的戰爭局勢再度升高。
-</p>
-<p>賈巴林表示，美國總統川普（Donald Trump）先前把右翼前總理尼坦雅胡（Benjamin Netanyahu） 當作「合作夥伴」，如今艾森科特也在上任的第一個月就跟川普聯手發動戰爭。
-</p>
-<p>他警告，2日的打擊是以色列自6月以來，首度參與對伊朗的軍事行動，「這把我們所有人都置於險境」。
-</p>
-<p>賈巴林前一天才剛批評以色列對加薩的最新打擊，據當地官員表示，該次打擊造成至少18人死亡。
-</p>
-<p>阿拉伯裔以色列人為1948年以色列建國後，留下的巴勒斯坦人後裔，約占該國人口的20%。
-</p>]]></content>
-    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1061159"/>
-    <summary>[Rti央廣新聞]  以色列聯合名單領袖賈巴林（Youssef Jabareen）今天（2日）譴責新總理艾森科特（Gadi Eisenkot），指責...</summary>
-    <category term="Rti"/>
-    <category term="中央廣播電臺"/>
-    <category term="Radio Taiwan International"/>
-    <category term="央廣"/>
-    <category term="中央電台"/>
-    <published>2027-01-02T21:17:54+08:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1061157]]></id>
@@ -2787,6 +2797,42 @@
     <published>2026-12-25T21:55:56+08:00</published>
   </entry>
   <entry>
+    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1061159]]></id>
+    <title>以色列總理參戰惹議 阿拉伯政黨領袖批「把所有人至於險境」</title>
+    <updated>2027-01-02T21:17:54+08:00</updated>
+    <author>
+      <name>李昱葳</name>
+    </author>
+    <content type="html"><![CDATA[<p>[Rti央廣新聞] 以色列聯合名單領袖賈巴林（Youssef Jabareen）今天（2日）譴責新總理艾森科特（Gadi Eisenkot），指責...
+</p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F83ec148b-0d58-48a5-b967-bc637a0a00ff.jpg&q=75">
+</div>
+<p align="center"><em>以色列最大阿拉伯政黨2日批評以色列新總理艾森科特(Gadi Eisenkot)(圖)參與美國轟炸伊朗是將所有人拉近險境。(圖：Gadi Eisenkot臉書)</em>
+</p>
+<p>以色列聯合名單領袖賈巴林（Youssef Jabareen）今天（2日）譴責新總理艾森科特（Gadi Eisenkot），指責他加入美國對伊朗的最新一波打擊。聯合名單（Joint List）為該國最大阿拉伯政黨。
+</p>
+<p>賈巴林在社群平台X上發文表示：「這場戰爭並非無可避免，而是選擇性的戰爭。」這項異議 出現在艾森科特執政初期，恐讓他的少數政府陷入棘手處境。
+</p>
+<p>美國與以色列稍早聯手對伊朗發動一系列大規模攻擊，伊朗隨即以猛烈砲火展開反擊，讓這場已經維持近一年的戰爭局勢再度升高。
+</p>
+<p>賈巴林表示，美國總統川普（Donald Trump）先前把右翼前總理尼坦雅胡（Benjamin Netanyahu） 當作「合作夥伴」，如今艾森科特也在上任的第一個月就跟川普聯手發動戰爭。
+</p>
+<p>他警告，2日的打擊是以色列自6月以來，首度參與對伊朗的軍事行動，「這把我們所有人都置於險境」。
+</p>
+<p>賈巴林前一天才剛批評以色列對加薩的最新打擊，據當地官員表示，該次打擊造成至少18人死亡。
+</p>
+<p>阿拉伯裔以色列人為1948年以色列建國後，留下的巴勒斯坦人後裔，約占該國人口的20%。
+</p>]]></content>
+    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1061159"/>
+    <summary>[Rti央廣新聞]  以色列聯合名單領袖賈巴林（Youssef Jabareen）今天（2日）譴責新總理艾森科特（Gadi Eisenkot），指責...</summary>
+    <category term="Rti"/>
+    <category term="中央廣播電臺"/>
+    <category term="Radio Taiwan International"/>
+    <category term="央廣"/>
+    <category term="中央電台"/>
+    <published>2027-01-02T21:17:54+08:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1061156]]></id>
     <title>美以聯手空襲伊朗　德黑蘭當局稱造成97死389傷</title>
     <updated>2027-01-02T21:11:31+08:00</updated>
@@ -3467,41 +3513,5 @@
     <category term="央廣"/>
     <category term="中央電台"/>
     <published>2027-01-02T15:05:58+08:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1061104]]></id>
-    <title>綾瀨遙宣布結婚　情定小11歲SixTONES成員傑西</title>
-    <updated>2027-01-02T14:33:07+08:00</updated>
-    <author>
-      <name>陳文蔚</name>
-    </author>
-    <content type="html"><![CDATA[<p>[Rti央廣新聞] 日本演藝圈新年傳出喜訊，41歲日本女星綾瀨遙與30歲人氣男團SixTONES成員傑西，今天(2日)分別透過所屬...
-</p>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2027%2F1%2Flarge%2F3a065b78-2f13-4c7b-8c19-5092a674e312.jpg&q=75">
-</div>
-<p align="center"><em>日本女星綾瀨遙(左)與日本人氣男團SixTONES成員傑西(右)2日宣布結婚。(維基百科)</em>
-</p>
-<p>日本演藝圈新年傳出喜訊，41歲日本女星綾瀨遙與30歲人氣男團SixTONES成員傑西，今天(2日)分別透過所屬經紀公司宣布結婚。因合作電影「左輪百合」結緣，2024年被日媒曝光戀情，如今相差11歲的兩人正式修成正果。
-</p>
-<p>體育報知報導，傑西今天透過所屬經紀公司STARTO ENTERTAINMENT官方網站發表聲明表示，「雖然是私事，但在此向大家報告，我已與綾瀨遙小姐結婚。」他也向一路支持自己的粉絲及相關人士表達感謝，並承諾今後將繼續認真面對工作，努力讓大家看到更加成長的自己。
-</p>
-<p>兩人的戀情最早於2024年7月曝光，當時日本週刊「女性SEVEN」報導，綾瀨遙與傑西正在認真交往。綾瀨遙所屬經紀公司當時回應「私生活交由本人處理」，傑西則透過個人經紀公司表示：「私生活就請交給我吧！我們相處得很融洽。」並未否認戀情。
-</p>
-<p>據報導，兩人因電影「左輪百合」首度合作。綾瀨遙在片中飾演身手不凡的前間諜，傑西則飾演陸軍上尉，兩人雖在劇中處於敵對立場，卻在多場激烈武打戲中展現十足默契。
-</p>
-<p>據悉，兩人在反覆討論劇情及拍攝武打戲的過程中逐漸拉近距離，殺青後開始私下聯繫，進而發展成戀人關係。
-</p>
-<p>綾瀨遙1985年出生於廣島縣，2001年以電視劇「金田一少年事件簿」出道，代表作包括「在世界的中心呼喊愛情」、「魚干女又怎樣」、「八重之櫻」等，並曾4度擔任NHK紅白歌唱大賽主持人，是日本國民級女星。
-</p>
-<p>傑西則於1996年出生於東京都，父親為美國人、母親為日本人，2006年進入演藝事務所，2015年與其他5名成員組成SixTONES，2020年正式發行單曲出道，近年也積極拓展戲劇領域。
-</p>]]></content>
-    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1061104"/>
-    <summary>[Rti央廣新聞]  日本演藝圈新年傳出喜訊，41歲日本女星綾瀨遙與30歲人氣男團SixTONES成員傑西，今天(2日)分別透過所屬...</summary>
-    <category term="Rti"/>
-    <category term="中央廣播電臺"/>
-    <category term="Radio Taiwan International"/>
-    <category term="央廣"/>
-    <category term="中央電台"/>
-    <published>2027-01-02T14:33:07+08:00</published>
   </entry>
 </feed>

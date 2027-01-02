@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.tdm.com.mo/zh-hant/news</id>
   <title>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</title>
-  <updated>2027-01-02T21:25:00+00:00</updated>
+  <updated>2027-01-02T21:45:00+00:00</updated>
   <author>
     <name>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</name>
   </author>
@@ -269,6 +269,24 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1279221"/>
     <published>2027-01-02T13:31:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1279332</id>
+    <title>伊朗稱美以襲擊至少97死逾300傷</title>
+    <updated>2027-01-02T21:45:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F2d85eb9d10fc8e3d3f5f531f3e07bf30.jpg&q=75">
+</div>
+<p>(澳門電台消息) 伊朗衛生部公共關係主管克爾曼普爾今日 (2日)在社交媒體平台上說，美以對伊朗多地的空襲已造成至少 97人死亡、389人受傷。
+</p>
+<p>沙特阿拉伯民防總局說，伊朗今日向沙特利雅得省發射的 2枚彈道導彈被攔截，攔截造成的碎片墜落造成 12人死亡、13人受傷。
+</p>
+<p>另外，伊拉克武裝部隊總司令辦公室説，根據伊拉克衛生部最新統計數據，今日伊拉克全國多地發生的系列襲擊事件，已造成至少 42人死亡、165人受傷。死傷者中包括安全人員和平民。(黃彩嬋 林智文)
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1279332"/>
+    <published>2027-01-02T21:45:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1279329</id>
@@ -1071,23 +1089,5 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1279170"/>
     <published>2027-01-02T11:32:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1279167</id>
-    <title>古巴率外媒訪受襲軍企 強調僅產防禦軍備</title>
-    <updated>2027-01-02T12:06:00.355562+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F9dc626161eafe0dec3914370f718641a.jpg&q=75">
-</div>
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F57ae2278fd5fb15182a6b0295b3d6850.jpg&q=75">
-</div>
-<p>(澳門電台消息) 古巴首都哈瓦那遭美國空襲的軍事設施開放海外傳媒採訪，官員帶領記者入內參觀，強調所生產軍備僅用於防禦。
-</p>
-<p>受襲軍工企業負責人、軍官戈麥斯表示，企業主要負責維修海軍裝備及生產民生用品，週一 (2026年12月28日) 遭美軍 16枚導彈擊中，兩座廠房全毀，其中 1座原本生產無人機和海上裝備，存有約 30架無人機；另有兩座廠房嚴重受損。他駁斥美方稱有關無人機具進攻能力的說法，指出無人機飛行距離不超過 10公里，不具進攻性，是用於自衛的防禦性裝備。 (鄭家賜  何嘉敏)
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1279167"/>
-    <published>2027-01-02T11:26:00+00:00</published>
   </entry>
 </feed>

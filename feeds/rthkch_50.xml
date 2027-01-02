@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2027-01-02T21:05:00+08:00</updated>
+  <updated>2027-01-02T21:58:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,35 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883796-20270102.htm</id>
+    <title>伊朗稱美以空襲釀97死近400傷　美駐中東多國大使館通報遇襲</title>
+    <updated>2027-01-02T21:58:00+08:00</updated>
+    <content type="html"><![CDATA[
+<p>美國總統特朗普指控德黑蘭研發化武和策劃暗殺他和美國官員，聯同以色列再向伊朗發動空襲，目標包括一場相信有伊朗最高領袖穆傑塔巴及伊斯蘭革命衛隊總司令瓦希迪參與的會議。 瓦希迪其後否認有關穆傑塔巴喪生的報道。穆傑塔巴的社交平台亦更新動態，發布帖文呼籲民眾繼續保持警惕，積極投身於維護伊朗利益的行動。以色列政府說，目前無法確定穆傑塔巴的生死。 伊朗衛生部表示，美以空襲已造成至少97人死亡，近400人受傷，包括多名伊斯蘭革命衛隊成員。伊朗隨後反擊，美國駐卡塔爾、伊拉克及沙特的大使館都通報，遭無人機襲擊。 革命衛隊海軍又下令所有運油輪駛離波斯灣和阿曼灣的碼頭。英國海上貿易行動辦公室通報，一艘運油輪在阿曼灣航行時被不明發射物擊中。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883796-20270102.htm"/>
+    <summary>美國總統特朗普指控德黑蘭研發化武和策劃暗殺他和美國官員，聯同以色列再向伊朗發動空襲，目標包括一場相信有伊朗最高領袖穆傑塔巴及伊斯蘭革命衛隊總司令瓦希迪參與的會議。 瓦希迪其後否認有關穆傑塔巴喪生的報道。穆傑塔巴的社交平台亦更新動態，發布帖文...</summary>
+    <published>2027-01-02T21:58:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883795-20270102.htm</id>
+    <title>尖沙咀諾士佛臺有酒吧起火無人傷</title>
+    <updated>2027-01-02T21:41:00+08:00</updated>
+    <content type="html"><![CDATA[
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883795_1_20270102214138.jpg&q=75">
+</div>
+<p>尖沙咀諾士佛臺有酒吧發生火警，無人受傷。
+</p>
+<p>尖沙咀諾士佛臺有酒吧發生火警，無人受傷。 警方晚上7時許接報，指諾士佛臺地下一間酒吧廚房冒煙，當時沒有顧客。消防將火警列為二級，其後將火救熄。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883795-20270102.htm"/>
+    <summary>尖沙咀諾士佛臺有酒吧發生火警，無人受傷。 警方晚上7時許接報，指諾士佛臺地下一間酒吧廚房冒煙，當時沒有顧客。消防將火警列為二級，其後將火救熄。 編輯：陳樂謙</summary>
+    <published>2027-01-02T21:41:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883794-20270102.htm</id>
     <title>伊朗伊斯蘭革命衛隊總司令否認有關最高領袖遇襲喪生報道</title>
-    <updated>2027-01-02T21:05:00+08:00</updated>
+    <updated>2027-01-02T13:05:00+00:00</updated>
     <content type="html"><![CDATA[
 <p>伊朗伊斯蘭革命衛隊總司令瓦希迪向伊朗國營電視台否認有關最高領袖穆傑塔巴在近期襲擊中喪生的報道。 美國與以色列再向伊朗發動空襲，紐約時報較早時報道，美國總統特朗普表示，空襲擊中一場相信有穆傑塔巴及瓦希迪參與的會議，兩人在襲擊中都身亡的機會有五成，甚至七成。 瓦希迪表示，敵人指穆傑塔巴與他已死，是為了給那些企圖製造混亂、破壞伊朗國內局勢的人帶來希望。他又說，將再次聽到敵人絕望和懇求結束戰爭的聲音，只有伊朗人民才能決定戰爭的結束。 伊朗武裝部隊總參謀長阿卜杜拉希亦說，在最高領袖的領導和指揮下，美以的所有目標和利益都將遭到伊朗猛烈和毀滅性打擊，武裝部隊將用比以往更強大的力量保衛伊朗。 以色列政府發言人當地星期六在記者會則說，目前無法確定穆傑塔巴的生死。
 </p>]]></content>
@@ -24,7 +50,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883792-20270102.htm</id>
     <title>天后八旬婦失12萬元燕窩疑被前外傭偷走　警方列作盜竊案</title>
-    <updated>2027-01-02T20:43:00+08:00</updated>
+    <updated>2027-01-02T12:43:00+00:00</updated>
     <content type="html"><![CDATA[
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883792_1_20270102204320.jpg&q=75">
 </div>
@@ -705,35 +731,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883727-20270102.htm"/>
     <summary>《華爾街日報》引述美國官員透露，美國正針對古巴的潛在第二輪打擊做準備，並已經向古巴領導人重申一系列全面要求，五角大樓正部署進攻性軍事裝備，以便在總統特朗普下令時，發動新一輪打擊。 古巴政府星期五帶領傳媒視察日前被美軍轟炸的軍工複合體，軍方官...</summary>
     <published>2027-01-02T05:41:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883726-20270102.htm</id>
-    <title>美國加州受強烈冬季風暴吹襲　有慶祝新年和美式足球比賽延期</title>
-    <updated>2027-01-02T11:18:15.818147+00:00</updated>
-    <content type="html"><![CDATA[
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883726_1_20270102041346.jpg&q=75">
-</div>
-<p align="center"><em>洛杉磯南部水浸。（法新社）</em>
-</p>
-<p>美國加州在元旦日遭受強烈冬季風暴吹襲，導致街道水浸，山區出現暴風雪，有慶祝新年的活動和美式足球比賽延期。 洛杉磯地區的居民面臨嚴峻天氣，市區雨量預計達到250毫米，高海拔地區雨量更可能超過400毫米，從聖塔芭芭拉至聖迭戈的南加州沿海地區，陣風可能達到每小時近100公里。 洛杉磯市長拉曼表示，消防已處理超過200宗求助，目前仍有大約18000戶家庭和企業停電，幾百人入住庇護所，呼籲居民如非必要，不要外出。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883726-20270102.htm"/>
-    <summary>美國加州在元旦日遭受強烈冬季風暴吹襲，導致街道水浸，山區出現暴風雪，有慶祝新年的活動和美式足球比賽延期。 洛杉磯地區的居民面臨嚴峻天氣，市區雨量預計達到250毫米，高海拔地區雨量更可能超過400毫米，從聖塔芭芭拉至聖迭戈的南加州沿海地區，陣...</summary>
-    <published>2027-01-02T04:13:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883725-20270102.htm</id>
-    <title>以軍空襲加沙增至最少20死　巴方要求以方遵守停火協議</title>
-    <updated>2027-01-02T11:18:15.818147+00:00</updated>
-    <content type="html"><![CDATA[
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883725_1_20270102034347.jpg&q=75">
-</div>
-<p>以色列持續空襲加沙，造成傷亡。（路透社）
-</p>
-<p>以色列軍方在元旦日空襲加沙，增至最少20人死亡。 以色列國防軍發表聲明說，以軍當日在加沙多處地點發動空襲，打死超過5名巴勒斯坦武裝組織哈馬斯，以及巴勒斯坦伊斯蘭聖戰組織的成員。 巴勒斯坦副總統謝赫發表聲明，譴責以方持續襲擊加沙，並要求艾森科特領導的以色列政府遵守停火協議。謝赫說，持續殺戮只會破壞地區和平、穩定與安全。 謝赫接受訪問時又批評，美國主導的加沙和平委員會，在停火、援助准入和重建方面未取得實質成果，如果以方繼續設置障礙，並阻撓巴方選舉委員會進入加沙，定於今年的巴勒斯坦選舉可能被迫推遲。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883725-20270102.htm"/>
-    <summary>以色列軍方在元旦日空襲加沙，增至最少20人死亡。 以色列國防軍發表聲明說，以軍當日在加沙多處地點發動空襲，打死超過5名巴勒斯坦武裝組織哈馬斯，以及巴勒斯坦伊斯蘭聖戰組織的成員。 巴勒斯坦副總統謝赫發表聲明，譴責以方持續襲擊加沙，並要求艾森科...</summary>
-    <published>2027-01-02T03:43:00+08:00</published>
   </entry>
 </feed>

@@ -1,3 +1,11 @@
+### Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't
+
+*2027-01-02 13:33*
+
+The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?
+
+
+---
 ### Watch: How fresh attacks on Iran by US and Israel have unfolded
 
 *2027-01-02 11:15*
@@ -6,17 +14,9 @@ The attacks have sparked a new wave of hostilities across the Gulf, as explosion
 
 
 ---
-### Analysis: Trump reignites Iran war and readies for fight with Congress
-
-*2027-01-02 03:28*
-
-The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.
-
-
----
 ### What we know about US and Israel's latest strikes on Iran
 
-*2027-01-02 13:36*
+*2027-01-02 14:05*
 
 US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.
 
@@ -26,7 +26,7 @@ US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most 
 
 *2027-01-02 10:51*
 
-Higher energy costs and mortgage rates are "almost inevitable" if the latest escalation between the US, Israel, and Iran continues, Professor Mohamed El-Erian says.
+Higher energy costs and mortgage rates are "almost inevitable" if the latest escalation between the US, Israel, and Iran continues, Mohamed El-Erian says.
 
 
 ---
@@ -86,6 +86,38 @@ Emma Raducanu returns from a near-seven month injury lay-off to help Great Brita
 
 
 ---
+### What is the 'Mother of All Bombs' and how powerful is this US weapon?
+
+*2027-01-02 13:42*
+
+The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal.
+
+
+---
+### Analysis: Trump reignites Iran war and readies for fight with Congress
+
+*2027-01-02 03:28*
+
+The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.
+
+
+---
+### UK flights to Middle East disrupted as travel warnings issued
+
+*2027-01-02 14:13*
+
+British Airways cancels flights to several airports until next week, with airline passengers advised to check before they travel.
+
+
+---
+### Burnham urged alternative to Iran strikes in Trump call, No 10 says
+
+*2027-01-02 12:43*
+
+BBC News has been told British bases were not used in the US strikes on Friday evening.
+
+
+---
 ### How Pepsi lost its fizz in the soda wars
 
 *2027-01-02 01:07*
@@ -110,11 +142,11 @@ A remarkable solar eclipse, summer shooting stars and an unusually low full Moon
 
 
 ---
-### Kashmir's locals become lifeline for tourists stranded in snowfall
+### Arrests in murder inquiry after man's disappearance
 
-*2027-01-01 22:23*
+*2027-01-02 12:57*
 
-Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals.
+A man is held on suspicion of conspiracy to commit murder after arriving on a flight from the US.
 
 
 ---
