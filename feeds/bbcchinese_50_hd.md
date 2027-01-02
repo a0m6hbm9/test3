@@ -24,6 +24,8 @@
 
 由於當地情況難以核實，目前尚不清楚破壞程度。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
+
 BBC事實查核團隊（BBC Verify）已核實多段在社交媒體流傳的影片。畫面顯示，馬什哈德升起大量濃煙，德黑蘭一幢建築物受損，另有住宅區發生火警。
 
 特朗普在其社交媒體平台Truth Social上發文，證實美國發動了這些攻擊。
@@ -181,6 +183,8 @@ BBC駐北美記者安東尼·澤克爾分析指出，就在民主黨接掌美國
 特朗普 在社交平台Truth Social發文 ，證實美國對伊朗發動了導彈、空中及無人機攻擊，形容其規模在現代軍事史上罕見。
 
 他隨後接受霍士新聞（Fox News）訪問時表示，攻擊不會在一兩天內結束，美方將持續採取軍事行動，直至摧毀伊朗的軍事基礎設施。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
 特朗普指責伊朗近月的行為愈來愈肆無忌憚。他聲稱，伊朗策劃暗殺美國政要及軍事人員、發展化學武器、加強對國際航運的攻擊，以及重啟研發核武器的計劃。不過，他未有提供相關證據。
 
@@ -457,6 +461,8 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 「這項立法在最近記憶中，任何重大法案在國會通過時擁有最強的跨黨派支持聯盟，」眾議院中國問題特選委員會共和黨主席、法案贊助人約翰·穆勒納爾（John Moolenaar）說。
 
 此外，共和黨的伯尼·莫雷諾（Bernie Moreno）與民主黨的埃莉莎·斯洛特金（Elissa Slotkin）是所謂《聯網汽車安全法》（Connected Vehicle Security Act）的作者之一，他們主張需要禁令保護美國汽車產業免受中國的「生存威脅」。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
 他們稱中國國家的大量補貼使其他經濟體處於風險，並指控中國汽車功能如同「輪子上的監控器」，收集美國人與敏感地點的數據。
 
@@ -843,6 +849,8 @@ Rockstar Games將布比·艾克描述為「罪惡都市（Vice City）的本土�
 該演員稱，他於2022年和2023年與Take 2 Productions簽署的合同，將他指定為「主要」表演者，同時也使用了「本地居民」這一稱謂。
 
 理查森表示，他參與了「與身體表演相關的程序、動作捕捉準備工作」以及其他掃描和錄製工作。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
 他聲稱，與他本人「相對應的」身體特徵「被融入或複製到了布比·艾克這一角色及部分相關宣傳圖像中」，且旁人也曾評論過這種相似之處。
 
@@ -3039,6 +3047,8 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 解牌師認為，它可用來以另一種方式獲得新鮮視角，或只是一點樂趣。
 
 「我在 Instagram 看到一個迷因說，塔羅比心理治療便宜，我覺得這幾乎總結了一切，」倫敦大學金匠學院（Goldsmiths, University of London）媒體與傳播講師、塔羅與 AI 研究共同作者瓦娜·戈布洛特博士（Dr Vana Goblot）分析。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
 她向BBC解釋，新冠疫情帶來的不穩定，可能是態度轉向這些較非傳統實踐的部分原因。「我們活在非常不確定的時代——真相價值正在侵蝕的時代」。
 

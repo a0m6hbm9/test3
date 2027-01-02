@@ -184,6 +184,28 @@
 
 
 ---
+### 中國駐科威特使館提醒公民加強安全防範
+
+*2027-01-02 16:44｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/c3c6d0a8957c8707ea816d888ef65c3e.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 美國和以色列凌晨再對伊朗發動大規模軍事行動，伊朗對美、以在地區的目標發動反擊。中國駐科威特使館發布通告，提醒在科威特的中國公民加強安全防範。科威特多次拉響防空警報，防空系統攔截。使館提醒在科威特的中國公民密切關注當地安全形勢，減少非必要外出，遠離軍事基地、能源設施、機場、港口等敏感區域。
+
+另外，中國駐以色列、伊朗和阿聯酋使領館，亦呼籲身處當地的中國公民加強安全防範。(黃彩嬋 林智文)
+
+
+---
+### NBA：公鹿 101-113 七十六人
+
+*2027-01-02 16:17｜澳廣視 TDM（澳門廣播電視）*
+
+NBA，費城七十六人作客113比101擊敗密爾沃基公鹿，繼續排東岸第二位
+
+白衫作客的七十六人，第二節一度拉開雙位數，麥斯突破上籃得手，交出28分，東岸墊底的公鹿頑強抵抗，不斷收窄差距，不過七十六人又有球星挺身而出，積倫布朗攻入隊中最高的30分，半場還有兩分優勢，勒邦占士在42歲生日後繼續提供高效表現，射入三分球，對帝王造出大三元證明寶刀未老，今場再次成為焦點，後手妙傳給恩比特輕鬆入樽，為球隊保持優勢，最後一節這一球，搶到籃板球後，即時長傳給積倫布朗完成快攻，勒邦占士貢獻17分、11個籃板球和11次助攻，以42歲之齡繼續刷新自己保持的最年長的三雙紀錄，公鹿即使有希路攻入全場最高的35分，但都未能扭轉敗局，完場前麥斯和恩比特輪流得分鎖定勝果，最終七十六人作客113比101擊敗公鹿，繼續排東岸第二位，公鹿則錄得十三連敗，是近三十年來球隊最長的連敗紀錄
+
+
+---
 ### 日本北部東北大雪 當局料明續強降雪
 
 *2027-01-02 16:09｜澳廣視 TDM（澳門廣播電視）*
@@ -448,7 +470,7 @@
 
 *2027-01-02 11:32｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/62bd1f9bb1edfe5d5ff11053f57245e1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F62bd1f9bb1edfe5d5ff11053f57245e1.jpg&q=75"></div>
 
 (澳門電台消息) 元旦連週末假期 (1至 3日) 第 2天，治安警公布，截至早上 11時，本澳各口岸錄得出入境總人次 19.8萬，其中入境 13.4萬人次，出境 6.4萬人次。
 
@@ -460,9 +482,9 @@
 
 *2027-01-02 11:26｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/9dc626161eafe0dec3914370f718641a.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F9dc626161eafe0dec3914370f718641a.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/57ae2278fd5fb15182a6b0295b3d6850.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F57ae2278fd5fb15182a6b0295b3d6850.jpg&q=75"></div>
 
 (澳門電台消息) 古巴首都哈瓦那遭美國空襲的軍事設施開放海外傳媒採訪，官員帶領記者入內參觀，強調所生產軍備僅用於防禦。
 
@@ -474,11 +496,11 @@
 
 *2027-01-02 11:19｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/8e0db1fe883ddf7e2f0aca4a9be347ce.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F8e0db1fe883ddf7e2f0aca4a9be347ce.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/0933f092027ecd2a2422c9dc94948adb.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F0933f092027ecd2a2422c9dc94948adb.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/17aeb06bfb983229bb4cdfaa6c523c51.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F17aeb06bfb983229bb4cdfaa6c523c51.jpg&q=75"></div>
 
 (澳門電台消息) 市政署市政諮詢委員會召開全體會議，投票選出 2027至 2028年度市諮會主席及副主席，許樂敏續任主席，高岸峰續任為副主席。
 
@@ -534,7 +556,7 @@
 
 *2027-01-02 09:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/4f06b56c6f245a57f261622b60d9b3a6.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F4f06b56c6f245a57f261622b60d9b3a6.jpg&q=75"></div>
 
 (澳門電台消息) 海關消息，國家主席習近平在2027年新年賀詞中，回顧了國家在“十五五”開局之年錨定目標、砥礪前行的奮鬥歷程，並強調“祖國是港澳長期繁榮穩定的堅實依託”，深刻闡明祖國與港澳血脈相連的緊密關係，為港澳同胞攜手同心、共促發展注入強大信心與動力。
 
@@ -550,7 +572,7 @@
 
 *2027-01-02 09:20｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/46fdf10151292ee88951fe37e1bc42ab.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F46fdf10151292ee88951fe37e1bc42ab.jpg&q=75"></div>
 
 (澳門電台消息) 警察總局消息，國家主席習近平發表二零二七年新年賀詞，回顧國家社會經濟發展取得的重要成就，並強調“祖國是港澳長期繁榮穩定的堅實依託”，充分體現了中央的殷切關懷。中央港澳辦1日上午發表題為《“三十而立” 更加堅定自信》的文章，深刻闡述及回顧香港回歸祖國以來，“一國兩制”成功實踐的寶貴經驗和制度優勢，亦對澳門特區具有重要啟示和指導意義 。
 
@@ -566,7 +588,7 @@
 
 *2027-01-02 09:12｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/b031338a777a4658f449e28bf41e7d24.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fb031338a777a4658f449e28bf41e7d24.jpg&q=75"></div>
 
 (澳門電台消息) 審計長辦公室消息，日前，國家主席習近平發表2027年新年賀詞，回顧了“十五五”開局之年的經濟與科技成就，並展望2027年國家大政方向與對港澳發展的期許，特別指出“祖國是港澳長期繁榮穩定的堅實依託”。審計長歐陽瑜表示，習主席的講話表達了對澳門發展的深切關懷和堅實支持，溫暖的話語讓人深受鼓舞，審計署必定恪守職責，緊扣特區對接國家發展規劃的部署，帶領團隊識變應變求變，以審計力量助力特區統籌發展與安全、提升特區依法治理效能、保障民生資源精準惠民，護航＂一國兩制＂成功實踐。
 
@@ -580,7 +602,7 @@
 
 *2027-01-02 09:09｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/c3b27ead17de6f194f9727642cc8db8d.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fc3b27ead17de6f194f9727642cc8db8d.jpg&q=75"></div>
 
 (澳門電台消息) 廉政專員辦公室消息，國家主席習近平在2027年新年賀詞中，回顧2026年國家發展情況，提及“十五五”開局良好，人民生活水平有新的提高。又惦念各地中華兒女，特別提到祖國是港澳長期繁榮穩定的堅實依託。廉政專員歐陽湘認為，習主席十分重視人民過上好生活，又關心港澳長遠發展，感受到習主席和中央對澳門特別行政區的關懷和支持。
 
@@ -596,7 +618,7 @@
 
 *2027-01-02 09:02｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/c2f5eab460df17ef5143802b2bb862e2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fc2f5eab460df17ef5143802b2bb862e2.jpg&q=75"></div>
 
 (澳門電台消息) 檢察長辦公室消息，國家主席習近平發表2027年新年賀詞，回顧國家去年發展成就，部署新一年重點工作並提出總體要求，當中強調中華兒女無論身在何方，血脉始終相連，祖國是港澳長期繁榮穩定的堅實依託。中央港澳辦昨日亦發表題為《“三十而立” 更加堅定自信》的文章，總結香港回歸祖國三十年的重大成就與寶貴經驗。
 
@@ -612,7 +634,7 @@
 
 *2027-01-02 08:41｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/bd0dd52d1974ec9cfa151ca01e9b7a9f.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fbd0dd52d1974ec9cfa151ca01e9b7a9f.jpg&q=75"></div>
 
 (澳門電台消息) 朝鮮領袖金正恩攜同夫人李雪主、女兒金主愛參謁錦繡山太陽宮。
 
@@ -624,7 +646,7 @@
 
 *2027-01-02 08:01｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/660d5845b63331413195e605b401a08a.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F660d5845b63331413195e605b401a08a.jpg&q=75"></div>
 
 (澳門電台消息) 美伊戰火重燃，伊朗多地傳出爆炸聲，當局宣布暫時關閉領空。美國與以色列證實聯手襲擊伊朗目標，美國總統特朗普表示，已發動新一輪導彈和無人機打擊，規模是現代軍事史上罕見，警告伊朗若攻擊區內能源設施報復，伊方基建將被摧毀。
 
@@ -650,9 +672,9 @@
 
 *2027-01-02 07:11｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/20b7549b71f9325a8e7a39e4a09f7e09.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F20b7549b71f9325a8e7a39e4a09f7e09.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/9b63a67597c640ff019ffa572d2c99e6.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F9b63a67597c640ff019ffa572d2c99e6.jpg&q=75"></div>
 
 (澳門電台消息) 美國紐約市有小型貨車爆炸，至今 8人受傷，其中 2人重傷。警方初步相信屬意外，是車內接駁簡易爐具的丙烷罐爆炸引致。
 
@@ -698,7 +720,7 @@
 
 *2027-01-02 00:25｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/6f0cfa0d6b9d981fcb13b0837c7c2c8a.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F6f0cfa0d6b9d981fcb13b0837c7c2c8a.jpg&q=75"></div>
 
 (澳門電台消息) 治安警公布，元旦 (1日)全日共 18.5萬人次旅客訪澳，主要行經關閘口岸及橫琴口岸；出境旅客有 21.2萬人次。
 
@@ -739,31 +761,3 @@
 當地星期五下午一時許，警方接報指東京澀谷明治神宮內有樹木倒下，壓到在附近參拜的人，據報五人輕傷。
 
 而群馬縣縣政府辦公大樓外，有四名民眾被強風吹起的招牌及帳篷等擊中，輕傷送院。
-
-
----
-### 伊否認向古巴提供無人機、進攻性武器
-
-*2027-01-01 23:56｜澳廣視 TDM（澳門廣播電視）*
-
-早前報道指，美國總統特朗普去年接獲以色列情報，顯示伊朗向古巴運送無人機，可能用於攻擊美國。德黑蘭表示否認，又批評美方為侵略辯護。
-
-對於報道指，伊朗向古巴提供無人機及進攻性武器，伊朗外交部發言人巴加埃當地星期四受訪時否認有關說法，形容有關指控完全是謊言；並指以方向美方散佈虛假資訊，美方重複這些謊言，作為襲擊古巴的藉口，這一藉口毫無國際法依據，實質上是在為侵略行徑和罪行辯護；又指古巴長期遭受嚴厲制裁，古巴人民所追求的是自主決定本國政治，和經濟制度的權利。巴加埃又批評部分歐洲國家，對美國襲擊古巴的行為袖手旁觀。
-
-另外，伊朗伊斯蘭革命衛隊海軍當地星期五指，兩艘超級油輪在霍爾木茲海峽附近觸雷後發生劇烈爆炸，並引發火災。
-
-
----
-### 俄烏互相指對方違反新年停火協議
-
-*2027-01-01 23:56｜澳廣視 TDM（澳門廣播電視）*
-
-俄烏在當地元旦前夕及元旦停火兩天，到本澳時間星期六清晨五時結束。雙方都指責對方違反停火協議。有烏克蘭民眾就期望新一年實現和平。
-
-在烏克蘭基輔，有民眾趁短暫停火外出賀新年，與家人團聚，但部分人指擔心停火結束後戰事再起。
-
-在第二大城市哈爾科夫，民眾在防空警報中迎接新年。警方指跨年夜無遭受襲擊。
-
-烏克蘭軍方星期五指責俄方，停火期間發動攻擊，造成六名平民死亡，十五人受傷
-
-俄羅斯國防部就通報，烏軍違反停火協議超過四千次，強調俄方一直遵守停火安排。

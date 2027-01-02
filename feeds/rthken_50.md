@@ -1,3 +1,17 @@
+### Subsidised drugs' list hits 151 of 400 targeted
+
+*2027-01-02 16:45*
+
+Hong Kong's Community Drug Formulary has been operating smoothly since its launch on Wednesday and now covers 151 m...
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883771_1_20270102154617.jpg&q=75"></div>
+
+Cheung Wai-lun says more than 90 percent of patients eligible for tier-one drugs get them almost for free. Photo: RTHK
+
+Hong Kong's Community Drug Formulary has been operating smoothly since its launch on Wednesday and now covers 151 medications, according to Cheung Wai-lun, director of the Health Bureau's Strategic Purchasing Office. The subsidised drug list allows private family doctors under the Primary Healthcare Co-care Network to prescribe listed medications to about 70,000 patients in the treatment phase, offering a heavily subsidised option for both existing chronic-care treatments and newly added drugs. Speaking on an RTHK programme on Saturday, Cheung said he expects the list to include 200 to 400 medications in the long run. "Today we already have 151 drugs on the formulary, and we estimate that in the long run it could reach 200 to 400," he said. "What does that pace depend on?" "It depends on the coverage of the Primary Healthcare Co-Care Network – the types of illnesses, health conditions and patient groups – and the necessity to respond to their needs as much as possible," Cheung said. Besides drugs for chronic diseases such as diabetes and hypertension, the list, he said, also covers acute conditions like painkillers and gastroenteritis as well as recently added urology and dermatology medications. Cheung also said that annual reviews would be made to determine which drugs to add to the list. "Our medication framework is anchored in the Hospital Authority Drug Formulary, and our committee reviews it annually as well as whenever new services launch," he pointed out. "We have both regular as well as service-driven reviews, weighing which tier-one and tier-two drugs are widely chosen by family doctors and effective for disease control." Speaking on the same RTHK programme, Commissioner for Primary Healthcare Pang Fei-chau said that with an ageing population, many seniors with chronic illnesses face heavy bills for everyday medications when they see private doctors and hopes this can help ease their burden. "We want to help citizens," he said. "If they have a steady, affordable supply, their financial burden drops and their medication use becomes more accurate." The government subsided formulary is structured into three tiers, including currently covered 146 tier-one off-patent drugs with a co-payment fee of HK$2 per item per week, as well as five tier-two patented drugs that cost HK$30 per item per week. The special tier-three drug category has yet to be introduced, with Cheung saying officials expect a wait of about two years before exploring it. There is also an annual HK$200 government subsidy for tier-one medications. "Most enrolled patients are screened early and take only one or two medications, so over 90 percent can get tier-one drugs close to free," Cheung said. While drugs under the earlier Chronic Disease Co-Care pilot were provided at no cost, he added, a review showed that a modest co-payment is a better long-term mechanism to reduce the risk of waste and stockpiling.
+
+
+---
 ### China's fit-again Zheng 'big expectations' for 2027
 
 *2027-01-02 16:09*
@@ -42,7 +56,7 @@ Tourism and catering leaders expect an uptick in business in the coming Lunar Ne
 
 Police have arrested the 48-year-old heavy goods vehicle driver on suspicion of dangerous driving causing death. File photo: RTHK
 
-A steelyard worker died on Saturday after being hit by a heavy goods vehicle in Tsing Yi while riding a bicycle. Police said the incident occurred around 8 am at a steel yard on Sai Tso Wan Road. The 57-year-old man was declared dead at Yan Chai Hospital. A 48-year-old driver has been arrested on suspicion of dangerous driving causing death.
+A steelyard worker died on Saturday after being hit by a heavy goods vehicle in Tsing Yi while riding a bicycle. Police said the incident occurred around 8 am at a steel yard on Sai Tso Wan Road. The 57-year-old man was declared dead at Yan Chai Hospital. A 48-year-old driver has been arrested on suspicion of dangerous driving causing death. Fay Siu, chief executive of the Association for the Rights of Industrial Accident Victims, said the worker was the family breadwinner and had worked at the site for 20 years. She said he was believed to be guiding the goods vehicle when he was struck. "We are concerned about whether the site has implemented proper pedestrian-vehicle separation measures, the road design, and whether there are safety signs when heavy vehicles enter," Siu said. She urged workers guiding vehicles to wear high-visibility uniforms, saying bicycles used at work sites should be equipped with sensors and flashing lights.
 
 
 ---
@@ -54,7 +68,7 @@ A steelyard worker died on Saturday after being hit by a heavy goods vehicle in 
 
 Police and fire services officers respond at the site of the industrial accident in Kwai Chung. Photo: RTHK
 
-Two workers have suffered burns in an industrial accident in Kwai Chung, police said on Saturday. Officers said the incident happened around 11 am on Wing Kei Road near Kerry Cargo Centre, where workers were excavating the road to maintain a gas pipe. The two workers are being treated at Princess Margaret Hospital. Officers say a third worker felt unwell from shock.
+Two workers have suffered burns in an industrial accident in Kwai Chung, police said on Saturday. Officers said the incident happened around 11 am on Wing Kei Road near Kerry Cargo Centre, where workers were excavating the road to maintain a gas pipe. The two workers are being treated at Princess Margaret Hospital. Officers say a third worker felt unwell from shock. Towngas said a contractor is believed to have accidentally hit an underground power cable with a tool during excavation work, causing a short circuit. The company said no gas pipes were involved in the incident and that it was assisting authorities with their investigation.
 
 
 ---
@@ -593,15 +607,3 @@ Five suspected illegal construction workers - whose status came to light followi
 The accident happened amid snowy conditions in Niigata. File photo: AFP
 
 Four tourists from Hong Kong were involved in a traffic accident in the city of Niigata, central Japan, at around 9pm local time on Wednesday, leaving three dead and one hospitalised with serious injuries, according to the Chinese consulate-general in Niigata. Japanese police notified the consulate-general of the accident at around 8am on Thursday. The Chinese consul-general in Niigata, Cui Weilei, went to the city hospital where the injured tourist was being treated, urged the hospital to make every effort to treat the patient, and helped contact relatives and friends to make necessary arrangements. Cui also urged Japanese police to conduct their investigation in an objective and fair manner and determine responsibility for the accident in accordance with the law. The consulate-general said it will closely follow developments in the case, firmly safeguard the legitimate rights and interests of Chinese citizens, and provide necessary consular assistance to family members traveling to Japan to deal with the aftermath of the accident. (Xinhua)
-
-
----
-### Chinese tariff relief continues for Canada
-
-*2026-12-31 13:18｜Robert Yeap*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883515_2_20261231134917.jpg&q=75"></div>
-
-Xi Jinping meets Mark Carney in January during their summit at the Great Hall of the People in Beijing. Photo courtesy of Xinhua
-
-China will continue to suspend tariffs on certain Canadian agricultural and seafood imports, including 100 percent duties on rapeseed meal and peas, from January 1, 2027, through December 31, 2028, the Finance Ministry said on Thursday. China will also retain suspensions of a further 25 percent tariff on Canadian lobster and crab, while keeping items such as sea cucumber, mollusks such as geoduck, as well as certain shrimp, prawns, pork and fish free of additional 25 percent duties, the ministry said. The Commerce Ministry said it would continue exempting certain Canadian imports from tariffs imposed under anti-discrimination measures over the same two-year period. The ministry said Beijing was willing to work with Canada to adopt the consensus reached by their leaders and promote healthy, stable economic and trade ties. The news comes after President Xi Jinping and Canadian Prime Minister Mark Carney met in Shenzhen ahead of November's Asia-Pacific Economic Cooperation summit. (Reuters)

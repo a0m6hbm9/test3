@@ -1,6 +1,94 @@
+### 跨岛线建最长最深地铁隧道 深达80米穿越自然保护区
+
+*2027-01-02 16:07｜谢伟健*
+
+摘要：跨岛线将在光明山站和CR14站之间兴建我国最长、最深的地铁隧道，全长约5公里，其中约2公里穿过中央集水地带自然保护区地底，最深达约80米。
+
+陆路交通管理局采用直径12.78米的大型隧道钻凿机，挖掘可容纳双向列车轨道的单一隧道，并结合不同技术应对复杂的地质挑战。
+
+工程团队也采取设置野生动物通道、监测野生动物活动等环保措施，尽量减少施工对生态环境的影响。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fgfx_cross_island_line4.jpeg%3Fitok%3D5p-Kq8PT&q=75"></div><p align="center"><em>跨岛线建最长最深地铁隧道。</em></p>
+
+跨岛线将在光明山站和CR14站之间兴建本地最长、最深的地铁隧道。这段隧道长约5公里，其中约2公里穿过中央集水地带自然保护区地底下，最深达约80米。
+
+陆路交通管理局采用大型隧道钻凿机，并结合不同的挖掘技术，在克服复杂地质挑战的同时，尽量减少对自然环境的影响。
+
+陆交局指出，这段隧道连接跨岛线光明山站（CR13）和CR14站。工程团队采用多种挖掘技术和创新施工方法，应对坚硬岩层以及不同地质所带来的挑战。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fgfx_cross_island_line_10.jpeg%3Fitok%3DefFg-wL7&q=75"></div><p align="center"><em>大型泥水式隧道钻凿机。</em></p>
+
+不同于一般地铁工程分别挖掘两条隧道，这项工程使用一台直径约12.78米的大型泥水式隧道钻凿机（Tunnel Boring Machine），一次挖出足以容纳双向列车轨道的隧道。
+
+这是陆路交通管理局至今在地铁工程中，采用的最大型隧道钻凿机。
+
+钻凿机利用加压泥浆来平衡地层和地下水的压力，以维持地层稳定。挖出的泥土和岩石碎块会混入泥浆，再通过封闭管道输送到地面的处理设施。泥土和岩石碎块同泥浆分离后，泥浆则可循环使用。
+
+工程师也通过实时监测系统，掌握地层的支撑压力、钻凿机的扭力、推力及挖掘方向等数据，确保机器安全、稳定前进。
+
+陆交局指出，这段隧道的其中一项工程挑战，是钻凿机必须穿过非常坚硬的花岗岩层，导致切割刀具磨损较快，需要定期检查和更换。每个圆盘刀具重约180至200公斤。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fgfx_cross_island_line3.jpeg%3Fitok%3DvfZwhJ2G&q=75"></div>
+
+为提高施工效率，工程团队也采用特别设计的施工设备，让隧道挖掘和底部结构施工能够同步进行。
+
+一般情况下，工程人员须等隧道挖掘完成后，才能开始建造隧道底部的永久结构。
+
+不过，这段隧道长约5公里，工程团队因此使用专门的施工平台，分隔不同工作区域，让钻凿机继续向前挖掘时，后方也能展开隧道底部的混凝土浇筑工程。
+
+这不仅有助加快施工进度，也能让工程团队更早展开后续工程，包括建造分隔双向列车轨道的中央墙体。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fgfx_cross_island_line.jpeg%3Fitok%3DrGDRj3MM&q=75"></div>
+
+在靠近CR14站的路段，工程团队则根据不同地质情况，采用钻孔爆破及机械挖掘等方法，兴建一段长约200米的隧道。
+
+有别于钻凿机持续向前推进，这种施工方式需要分段进行，先挖掘隧道上半部，再挖掘下半部，并随着工程推进安装临时支撑结构，确保地层稳定。
+
+为了减少人工作业并保障工人安全，工程团队引进机器人设备，机器人钻孔机负责钻凿爆破及安装支撑结构所需的孔洞，另一台喷射混凝土机器人则通过远程操控，为隧道喷射混凝土。
+
+这些设备让工人能够在较安全的距离操作，并减少他们在挖掘隧道时面对的风险。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fgfx_333.jpeg%3Fitok%3DqWB-arHc&q=75"></div><p align="center"><em>当局设野生动物通道及生态监测措施。</em></p>
+
+由于约2公里的隧道位于中央集水地带自然保护区地地底下，陆交局指出，工程团队在规划和施工时，必须特别考虑对野生动物及其栖息地的影响。
+
+除了通过工程设计减少施工占地面积，当局也采取多项环保措施，包括设置特别设计的动物通道、监测野生动物活动，以及采用替代性的侵蚀控制材料等。
+
+当局表示，从这些措施收集的数据，将有助持续强化在生态敏感地区施工时的作业。
+
+为了推动与利益相关者的互动以及公众教育，工程团队设立生物多样性培训中心（Biodiversity Training Centre），展示施工期间采取的环保措施，并提高人们对周边动植物的认识。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fgfx_cross_island_line_1.jpeg%3Fitok%3DntbXdM3G&q=75"></div><p align="center"><em>跨岛线第一阶段预计2030年完成。</em></p>
+
+跨岛线全线建成后，全长约67公里，将成为我国第八条，也是最长的全地下地铁线。它连接东部、西部和东北部地区，包括樟宜、榜鹅数码园区、裕廊湖区和大士等。
+
+跨岛线第一阶段长约29公里，设有12个地铁站，预计2030年完成；第二阶段长约15公里，设有六个地铁站，预计2032年完成。
+
+榜鹅延长线预计也将在2032年完成。至于通往樟宜机场第五搭客大厦的延长线则预计在2030年代中期完成，第三阶段的目标是在2030年代末通车。
+
+当局预计，跨岛线启用初期每天乘客量将达至少60万人次，长期有望增加至100万人次。
+
+標籤：跨岛线、最深地铁隧道、80米、自然保护区、大型隧道钻凿机、光明山站、CR13、CR14
+
+
+---
 ### 美以新一轮军事打击伊朗 至少42死数十伤
 
 *2027-01-02 16:30｜8world*
+
+摘要：据CNN综合伊朗官方和半官方媒体报道，美以新一轮军事打击已在伊朗造成至少42人死亡、数十人受伤。
+
+死者包括妇女与儿童；伊朗31个省份中至少27个省份遭袭。
+
+伊朗媒体称，南部地区至少13人死亡、20多人受伤；法尔斯省多个地区凌晨起遭攻击。
+
+本摘要由AI辅助生成，仅供参考
+
+---
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fscreenshot_2027-01-02_163032.png%3Fitok%3DdKkiI1DG&q=75"></div>
 
@@ -348,38 +436,6 @@ CNN引述知情人士报道，美以对伊朗的军事打击预计将持续数�
 
 
 ---
-### 迪拜称防空碎片坠落建筑 造成一死两伤
-
-*2027-01-02 14:03｜8world*
-
-摘要：迪拜当局说，防空拦截碎片坠落纳德谢巴一栋建筑，造成1名印度籍人士死亡、2人受伤。
-
-阿联酋因区域局势暂时关闭部分领空，迪拜国际机场和阿勒马克图姆国际机场部分航班延误或取消。
-
-阿联酋航空暂停迪拜出发航班登机手续；迪拜航空部分航班受影响，卡塔尔航空正关注局势。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fscreenshot_2027-01-02_140327.png%3Fitok%3DceXX2BJY&q=75"></div>
-
-迪拜防空拦截行动产生的碎片坠落在一建筑上，造成一死两伤。（图：今日印度）
-
-迪拜当局表示，防空拦截行动产生的碎片坠落在一栋建筑物上，造成一人死亡、两人受伤。
-
-综合《路透社》和《法新社》报道，迪拜媒体办公室在社交网站X平台发文说，这些碎片坠落在纳德谢巴地区（Nad Al Sheba）的一栋建筑物上，造成一名印度籍人士死亡，另有两人受伤。当局已派员处理这起事故。
-
-在这同时，迪拜国际机场（Dubai International Airport）表示，随着区域局势不断变化，阿拉伯联合酋长国暂时关闭部分领空，导致迪拜一些航班延误或取消。
-
-部分领空关闭也影响迪拜阿勒马克图姆国际机场（Al Maktoum International Airport）的一些航班，并呼吁旅客向航空公司查询航班的最新情况。
-
-阿联酋航空公司宣布，已暂停从迪拜出发的航班办理登机手续。迪拜航空也表示，旗下部分航班受到影响。卡塔尔航空则表示，正密切关注区域局势发展。
-
-標籤：迪拜、防空拦截弹、碎片、迪拜国际机场、阿拉伯联合酋长国、Dubai、United Arab Emirates
-
-
----
 ### 第三方供应商发生网安事件 大华保险部分客户受影响
 
 *2027-01-02 12:53｜8world*
@@ -674,24 +730,6 @@ Chris Tan建议，家人应留意年长者有没有因为使用电子设备而�
 
 
 ---
-### 本地骨痛热症病例去年达3701起 为八年来最低
-
-*2027-01-01 22:18｜8world*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F24%2F2025-11-24_16h55_33.png%3Fitok%3DqDC5-oDa&q=75"></div><p align="center"><em>伊蚊。（图：法新社）</em></p>
-
-尽管受到厄尔尼诺现象影响，但本地骨痛热症病例不增反跌。去年通报的骨痛热症病例，比前年少约8%，而且还是八年来最低的。
-
-根据国家环境局的数据，我国2026年共通报3701起骨痛热症病例，比2025年的累计4036起，减少8.3%。这也是本地自2018年通报3283起骨痛热症病例以来，累计病例最低的一年。
-
-永续发展与环境部高级政务部长普杰立医生上指出，极端高温和降雨模式改变，可能让骨痛热症传播风险进一步上升。
-
-我国去年出现厄尔尼诺现象，但这并未导致骨痛热症情况恶化。在这同时，在我国推行的伊蚊绝育计划去年迎来。计划涵盖范围扩大到超过84万户家庭所在地区，相当于全国家庭的一半。
-
-標籤：伊蚊、aedes mosquito、骨痛热症、dengue、国家环境局、National Environment Agency
-
-
----
 ### 泰男捉蟒蛇反遭缠住手脚 受困一小时
 
 *2027-01-02 12:10｜8world*
@@ -766,7 +804,7 @@ Chris Tan建议，家人应留意年长者有没有因为使用电子设备而�
 
 *2026-12-30 10:14｜关佑昇*
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_dennis_chew_1.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_dennis_chew_1.jpeg%3Fitok%3DeWjC1szp&q=75"></div>
 
 赵贤生除了经营汽油增强剂公司，也经营一家市场营销及会展业务公司。（图：关佑昇）
 
@@ -776,7 +814,7 @@ Chris Tan建议，家人应留意年长者有没有因为使用电子设备而�
 
 后来发现，他也能为其他商家筹办活动，于是逐渐涉足会展行业，并于2009年注册成立一家私人有限公司。他曾参与筹办“春到河畔”等本地大型的活动，因此累积了开拓市场的经验和人脉关系。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_dennis_chew.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_dennis_chew.jpeg%3Fitok%3DMvWD8oie&q=75"></div>
 
 赵先生与他越南工厂生产的燃油添加剂。（图：关佑昇）
 
@@ -794,7 +832,7 @@ Chris Tan建议，家人应留意年长者有没有因为使用电子设备而�
 
 工厂目前聘请约30名当地员工，主要依靠人工作业，将以棕榈油为基础原料的液态配方，倒入硅胶模具，制成适用于汽油及柴油引擎的固态添加剂，再进行包装。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_dennis_chew_2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_dennis_chew_2.jpg%3Fitok%3DuWwgLz1a&q=75"></div>
 
 赵贤生与越南工厂营运经理，在当地工厂外合影。（图：受访者提供）
 
@@ -1118,6 +1156,38 @@ Chris Tan建议，家人应留意年长者有没有因为使用电子设备而�
 
 
 ---
+### 迪拜称防空碎片坠落建筑 造成一死两伤
+
+*2027-01-02 14:03｜8world*
+
+摘要：迪拜当局说，防空拦截碎片坠落纳德谢巴一栋建筑，造成1名印度籍人士死亡、2人受伤。
+
+阿联酋因区域局势暂时关闭部分领空，迪拜国际机场和阿勒马克图姆国际机场部分航班延误或取消。
+
+阿联酋航空暂停迪拜出发航班登机手续；迪拜航空部分航班受影响，卡塔尔航空正关注局势。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fscreenshot_2027-01-02_140327.png%3Fitok%3DceXX2BJY&q=75"></div>
+
+迪拜防空拦截行动产生的碎片坠落在一建筑上，造成一死两伤。（图：今日印度）
+
+迪拜当局表示，防空拦截行动产生的碎片坠落在一栋建筑物上，造成一人死亡、两人受伤。
+
+综合《路透社》和《法新社》报道，迪拜媒体办公室在社交网站X平台发文说，这些碎片坠落在纳德谢巴地区（Nad Al Sheba）的一栋建筑物上，造成一名印度籍人士死亡，另有两人受伤。当局已派员处理这起事故。
+
+在这同时，迪拜国际机场（Dubai International Airport）表示，随着区域局势不断变化，阿拉伯联合酋长国暂时关闭部分领空，导致迪拜一些航班延误或取消。
+
+部分领空关闭也影响迪拜阿勒马克图姆国际机场（Al Maktoum International Airport）的一些航班，并呼吁旅客向航空公司查询航班的最新情况。
+
+阿联酋航空公司宣布，已暂停从迪拜出发的航班办理登机手续。迪拜航空也表示，旗下部分航班受到影响。卡塔尔航空则表示，正密切关注区域局势发展。
+
+標籤：迪拜、防空拦截弹、碎片、迪拜国际机场、阿拉伯联合酋长国、Dubai、United Arab Emirates
+
+
+---
 ### 伊朗要求联合国安理会召紧急会议 制止侵略与追责
 
 *2027-01-02 13:03｜8world*
@@ -1305,38 +1375,6 @@ Axios引述知情人士称，以色列把穆杰塔巴列为袭击目标，并在
 阿联酋内政部在社交网站X平台发文说，防空系统正在应对导弹威胁，并呼吁居民遵循官方渠道发布的指示。
 
 標籤：伊拉克、阿拉伯联合酋长国、Iraq、United Arab Emirates
-
-
----
-### 以总理：以美联手旨在削弱伊朗核能力和军力
-
-*2027-01-02 09:00｜8world*
-
-摘要：以色列总理艾森科特称，以色列联同美国袭击伊朗，旨在削弱伊朗核能力和其他军事能力。
-
-艾森科特说，美国认定外交途径已走到尽头，因此他与美国总统特朗普就袭击达成共识。
-
-他强调以色列将同美国合作，把军事成果转化为长期战略和外交成果；伊朗一直否认寻求发展核武器。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--5GXdKoNQ--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2027%2F01%2F02%2Fw_0.jpg%3Fitok%3D4r9puHpZ&q=75"></div>
-
-以色列总理艾森科特。（图：Ynet Global）
-
-以色列总理艾森科特表示，以色列联同美国对伊朗发动袭击，以削弱伊朗的核能力和其他军事能力，同时也希望取得长期战略成果。
-
-上任不到一个月的艾森科特在视频声明中表示，美国认定通过外交途径解决伊朗问题的努力已走到尽头，因此他同美国总统特朗普就发动袭击达成共识。
-
-他说，现在是时候重塑中东格局，让以色列不再受到伊朗政权的核武器，以及非常规武器威胁。
-
-艾森科特强调，以色列将同美国密切合作，把军事成果转化为长期的战略和外交成果。他也坦言，这可能是一项长期任务，但以色列已下定决心消除有关威胁。
-
-伊朗一直否认寻求发展核武器，而特朗普和以色列前总理内坦亚胡之前都曾多次声称，已消除伊朗的核威胁。
-
-標籤：伊朗遇袭、Attack on Iran、伊朗、美国、以色列、艾森科特
 
 
 ---
@@ -1928,7 +1966,7 @@ Crypto.com强调，客户资金安全，从未面临风险，公司正积极处�
 
 股市动态：美国华尔街股市走低。道琼斯工商指数下跌57点，报5万零482点；标准与普尔500指数退低12点，报7419点；反映科技股走势的纳斯达克指数下滑97点，报2万5091点。交易员说，美国对古巴发动军事打击，加剧了地缘政治的不确定性。此外，美国总统特朗普表示不会签署国会通过的晶片出口管制法案，但也不会否决法案，而是让法案自动生效，拖累科技股下跌。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/21/istock-1220666187.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F21%2Fistock-1220666187.jpg%3Fitok%3Dd873YWed&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 道琼斯工商指数下跌57点，报5万零482点；标准与普尔500指数退低12点，报7419点；反映科技股走势的纳斯达克指数下滑97点，报2万5091点。
 
@@ -2514,7 +2552,7 @@ Margot Robbie有望担纲主演；报道指“Jack Sparrow”戏份或减少，�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ent_johnny_depp_01.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_johnny_depp_01.jpg%3Fitok%3DPyZYJe6m&q=75"></div>
 
 （综合讯） 经典“Captain Jack Sparrow”有望回归大银幕！好莱坞巨星Johnny Depp近日传出正洽谈回归迪士尼经典电影系列“Pirates of the Caribbean”，再度饰演深受影迷喜爱的“Captain Jack Sparrow”，而新作据报将由“Barbie”女星Margot Robbie担纲主演，令不少影迷期待。
 
@@ -2664,7 +2702,7 @@ Jesse也同步宣布婚讯，感谢一路支持自己的人，并承诺今后会
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ent_cheung_tat_ming_01.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_cheung_tat_ming_01.jpg%3Fitok%3DxiuLwkPO&q=75"></div>
 
 （综合讯）香港男星张达明近日受访时，首度透露自己2025年8月突发中风，至今仍需依靠轮椅代步，目前正通过物理治疗练习拄手杖走路。曾患鼻咽癌、饱受治疗后遗症困扰的他，坦言至今仍未适应坐轮椅的生活，康复进展也相当有限，但依然保持乐观心态，勉励自己：“努力保持身体健康！”
 
@@ -3563,3 +3601,75 @@ Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心�
 “在看戏的时候，也会希望自己能够像对方一样。” 无论是在参演和追看《玫瑰战争》，都让陈展鹏在这一群女同事身上，看到了很多值得反思的地方。
 
 標籤：陈展鹏、玫瑰战争
+
+
+---
+### 成为独立歌手后想“穿辣一点”，文慧如还想解锁唱跳技能！
+
+*2026-12-30 23:27｜林家豪*
+
+摘要：文慧如成为独立歌手后更敢突破，想尝试较性感造型，也希望挑战R&B、舞曲和唱跳路线；她表示老公张暐弘对此相当支持。
+
+文慧如借新歌《万人迷》鼓励大家肯定自我，不必依赖外界认同；面对网络评论时，她最在意专业意见，并持续调整心态。
+
+文慧如目前希望尽量每个月推出一首新歌，与歌迷保持联系；她也透露夫妻靠沟通和散步维系感情，婚后相处变化不大。
+
+文慧如曾跨界演戏，虽觉得拍摄节奏辛苦，但仍认可演戏的成就感；若遇到喜欢的角色或好剧本，她不排斥再接戏。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_boonhuilu_01.jpeg%3Fitok%3D4rqKYs-Z&q=75"></div><p align="center"><em>（摄影：林家豪）</em></p>
+
+定居台湾的本地歌手文慧如成为独立歌手后，勇于突破过去的框架，除了想在造型上展现更性感的一面，未来也想挑战唱跳。
+
+文慧如接受vibes专访时透露，有些过去不能做的事情，如今终于可以放胆尝试。她笑说：“就是穿辣一点！但我觉得服装这方面有更多的自由度。”
+
+她认为，独立歌手也必须逐渐建立自己的审美、想法和观点。“当然今天想穿什么就穿什么，但也要经得起大家觉得我穿得好不好看，所以还是有主观和客观的东西在互相做平衡。”
+
+至于老公会不会介意她穿得性感？文慧如表示，另一半在这方面相当开明，“只要是我觉得有自信的东西，我穿得很舒服或者开心，其实他基本上都不会有什么意见。”
+
+拥有一颗摇滚魂的文慧如发现，R&B和舞曲是自己鲜少涉猎的音乐类型，希望未来有机会尝试。
+
+是否有信心挑战唱跳，成为下一个 蔡依林 ？她笑言：“蔡依林是没办法啦，但是我心目中自己的蔡依林是可以的，达到我自己的标准就可以了。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_boonhuilu_02.jpg%3Fitok%3Degr-OJoD&q=75"></div><p align="center"><em>（图：文慧如FB）</em></p>
+
+文慧如早前推出新歌《万人迷》，希望借此鼓励大家找回自我价值，不必依赖他人的喜爱和肯定，成为自己最忠实的歌迷和影迷。
+
+她笑称自己顶多算是“百人迷”或“千人迷”，不敢自称万人迷。“出道那么久，我慢慢学习自洽，找到自己有自信的地方，然后更勇于把自己喜欢、有自信的事情表现出来。”
+
+早年凭翻唱视频走红，文慧如也曾被突如其来的网络评论吓到，如今已逐渐调整好心态。
+
+“我是一个很理智的人，如果他说我是丑八怪，我反而不会理他。但如果这个人给很专业的意见，觉得文慧如不适合某种曲风，我就会很走心。”
+
+现阶段，文慧如给自己定下尽量每个月推出一首新歌的目标，希望持续以作品与歌迷保持联系。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_boonhuilu_03.jpg%3Fitok%3D59qEi245&q=75"></div>
+
+与音乐制作人老公张暐弘从大学时期就相识，文慧如坦言，婚前婚后的生活模式和习惯并没有太大改变，笑称两人的相处“十年如一日”。
+
+除了多沟通、互相理解，她也推荐情侣一起散步。“我觉得这个过程又健康，而且我们在一起，可以分享很多有兴趣的事情。我觉得这是一个蛮好的活动。”
+
+夫妻相处的生活点滴偶尔也会成为她的创作灵感，身边朋友的故事、新闻事件，同样是她汲取创作养分的来源。
+
+在台北生活多年，文慧如已建立自己的朋友圈和支持网络，目前经常在新加坡和台湾两地往返。
+
+不过，台湾定时收垃圾的方式仍让她感到不便，工作时一旦错过垃圾车，就得再等上一两天。十分怕冷的她，每逢冬天也格外向往新加坡温暖的天气。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_boonhuilu_04.jpg%3Fitok%3D8QFL4DoL&q=75"></div>
+
+曾尝试跨界演戏的文慧如，亲身体验过演员与歌手截然不同的工作节奏。
+
+她笑说：“后来发现演戏真的好累！你看我们唱歌，上台唱20分钟就下台了。可是演戏，5am就要化妆，然后可能一直待到7pm才能结束，我真的很敬佩我身边的演员朋友。”
+
+虽然拍摄过程辛苦，但与剧组人员共同完成一部作品，也让她体会到演戏独有的乐趣。
+
+“我觉得演好一个角色，会让你很有满足感，因为大家一起努力，会有那种革命情感。”
+
+文慧如对戏剧发展仍持开放态度。“如果有好的剧本，或者是我自己很喜欢、想尝试的角色，我也不排斥去演戏。”
+
+標籤：文慧如、Boon Hui Lu

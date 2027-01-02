@@ -1,3 +1,137 @@
+### 跨岛线工程兼顾生态保护 陆交局首设生物多样性培训中心
+
+*2027-01-02 17:00｜黄佳琪*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d4fb6dbcb0d5a094654724ee14029ecc92ce3a6c4954ad9d4fca92887e2f6332?w=800&ssl=1&quality=75"></div><p align="center"><em>生物多样性培训中心展示陆交局在跨岛线工程中，各种与生态环境有关的考量，包括蚊虫病媒控制、防止土地侵蚀、食物残渣处理等。 （叶振忠摄）</em></p>
+
+从防止野生动物取得人类食物的垃圾桶设计，到增设动物专用过道等， 陆路交通管理局 在建造 地铁 跨岛 线 时，无论大小细节都考虑到工程对自然生态环境的影响，竭尽所能把影响减至最低。
+
+跨岛线部分隧道位于中央集水区自然保护区地底下，陆交局在策划与执行工程时，采取多项生态环境保护措施，包括设立首个“生物多样性培训中心”（Biodiversity Training Centre）。
+
+陆交局日前邀媒体参观位于59A美丽道通道（Fairways Drive），即新加坡赛马公会（Singapore Turf Club）原址附近的培训中心。
+
+中心除了向访客介绍中央集水区自然保护区的自然生态情况，也展现此项目所涉及的生态考量，凸显陆交局对环境保护的重视。
+
+为降低对生态环境的影响，陆交局严禁在自然保护区内进行地面施工，也注重防止土壤侵蚀措施，同时指导工作人员如何缓解人兽冲突。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/241dd07e78293af8365e86a54ad713bd63b3ad8ed8dfa1e0a41a68c7054a5539?w=800&ssl=1&quality=75"></div><p align="center"><em>跨岛线隧道深入自然保护区地底下80米 为我国最深地铁线</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c4a533dc47e4593e0cf5b32bf397d18f2faf1b8c985881d63b66ad2ff0057a22?w=800&ssl=1&quality=75"></div><p align="center"><em>本地首用大直径钻凿机开挖地铁隧道 跨岛线工程效率提高</em></p>
+
+例如，当局特别定制可生物降解（biodegradable）的防侵蚀毯。相较于传统塑料制的网布，这种椰衣或黄麻材料同样可发挥防止土壤侵蚀作用，但较容易断裂，万一野生动物受困其中，可得以挣脱。
+
+另外，团队反复改良工地内垃圾桶设计，以避免食物气味吸引动物误闯工地；从增设铁架限制桶盖开关，到在盖上添置重量，最后还别具匠心，善用回收木材设计木箱隐藏式垃圾桶。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5f45aefce1f73f3acca88b2ffe597aa55db0dcf7af3fd38ec4058aee38a52768?w=800&ssl=1&quality=75"></div><p align="center"><em>为避免食物气味吸引动物误闯工地，工作人员须确保食物残渣与包装处理妥当，野生动物无法轻易接触到食余垃圾。图为陆交局团队设计的各种垃圾桶，从增设铁架限制桶盖开关（红桶），到在盖上添置重量（绿桶），最后还善用再循环材料设计木箱隐藏式垃圾桶。（叶振忠摄）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5c2555c0fbbd9c235d081cc5cdbaed1c5d163a545b628ee171959c5b0906ae33?w=800&ssl=1&quality=65"></div><p align="center"><em>团队最终采用隐藏式垃圾桶，把垃圾桶藏在木质箱里。野生动物无法轻易掀起箱盖，也不能把木箱推倒。（叶振忠摄）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a78451150c65109604ccabcbc70ff147799ca0875128d5d455ed5e90ea4d2011?w=800&ssl=1&quality=75"></div><p align="center"><em>工程期间，重型车辆频繁进出工地，或危及野生动物安全。陆交局在工地附近两处增设动物专用过道，以降低动物面对的风险。（李冠卫摄）</em></p>
+
+为降低动物面对的路杀风险，陆交局分别在美丽道通道和岛屿俱乐部路（Island Club Road）附近设置涵管式（culvert）动物过道和绳桥，引导动物安全通行。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3d89428eb6284fa40e4fa913f240f81008054864cbb7a8b40e115edbd5c9f280?w=800&ssl=1&quality=75"></div><p align="center"><em>其中一个动物专用道是岛屿俱乐部路附近的绳桥，主要让树栖动物安全通行。（李冠卫摄）</em></p>
+
+陆交局也在周围部署摄像机，以及音量、灯光和尘土监测仪，以密切观察区内生态活动。从中收集的数据将有助于持续推动可持续施工实践，尤其是处在环境敏感区的项目。
+
+陆交局向《联合早报》提供的照片显示，穿山甲（Pangolin）和猕猴等动物都使用了这两处的动物过道。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dd233dec75c467c690961dccaefb3e94c970dd802242a744e8742c7611d80792?w=800&ssl=1&quality=75"></div><p align="center"><em>猕猴等动物使用岛屿俱乐部路附近的绳桥通行，并在陆交局的摄像机前逗留。（陆交局提供）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/799b14505c2eb313b570bef1dbb97372e282c915a39201eff123b97849014baf?w=800&ssl=1&quality=75"></div><p align="center"><em>陆交局的摄像机拍到穿山甲等野生动物使用涵管式动物通道。 （陆交局提供）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/af3b8997079c3245c3f570e64a8b4e56778bcca9f5eb5bd7c5e583fba6a2c777?w=800&ssl=1&quality=75"></div><p align="center"><em>生物多样性培训中心里的地图显示，跨岛线隧道几乎沿着自然保护区里路面上的徒步道弯曲建造，而非采取距离最短的直线。这是为了减少砍伐树木的需要。（叶振忠摄）</em></p>
+
+另外，跨岛线隧道几乎沿着自然保护区里路面上的徒步道弯曲建造，而非采取距离最短的直线，以减少砍伐树木的需要。
+
+陆交局在动工开挖隧道前，须先展开前期土壤检测，过程中须操作庞大器材从地面采集一定深度的土壤样本以作分析。
+
+若沿着最短的直线距离开辟隧道，当局或得砍伐部分树木，将器材运输到林中施工。为降低伐树需要，陆交局沿着已开辟的徒步道进行土壤检测，之后也大致延着这条路在地底下展开挖掘。
+
+据估计，两站之间最短距离约为4公里，比挖掘中的弯曲隧道短1公里。
+
+有兴趣参加生物多样性培训中心导览的公众，可通过 https://go.gov.sg/crl-btc 报名。每一场免费导览时长约两个半小时。
+
+標籤：陆路交通管理局、跨岛地铁线、跨岛线、地铁、生态保护、动物
+
+
+---
+### 跨岛线隧道深入自然保护区地底下80米 为我国最深地铁线
+
+*2027-01-02 17:00｜黄佳琪*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2d89de6a58b964484facb2db60b56f2fab72a317573aeed6b7de2ce98cb84a44?w=800&ssl=1&quality=75"></div><p align="center"><em>媒体日前首次受邀参观位于中央集水区自然保护区地底下的跨岛线隧道工地。陆交局工程团队代表全程花了约四小时，向媒体解释不同土壤条件，以及相应的挖掘方式。图为使用大直径隧道钻凿机开挖的隧道，横断面直径长达12.78米，相当于组屋四层楼高。 （叶振忠摄）</em></p>
+
+地铁跨岛线 有约2公里长的隧道穿过中央集水区自然保护区地底下。为减少对地面自然生态环境的影响，部分隧道深至地底下80米，相当于组屋约25层楼的高度，是我国迄今最深的地铁隧道。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/941fe425fe739530d385a694818e65274dc79853b894a5371a48451d513c8485?w=800&ssl=1&quality=75"></div>
+
+穿过中央集水区自然保护区地底下的隧道，介于光明山转换站（CR13）和武吉知马马城原址附近的CR14站（未命名）之间。 陆路交通管理局 日前首次邀请媒体参观项目工地，并汇报现阶段工程进度，以及当局采取的生态保护措施。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/affeff1bc3a81b574f1528d8982af8ad82fcda5a96390ef946580e952411c946?w=800&ssl=1&quality=75"></div><p align="center"><em>图为地深约50米的隧道钻凿机始发井（launch shaft）。这项工程最深处位于地底下80米，相当于组屋25层楼高。（叶振忠摄）</em></p>
+
+陆交局发言人答复《联合早报》询问时说，光明山站与CR14站之间的隧道长约5公里。这项工程于2025年5月动工，其中位于中央集水区自然保护区地底下的隧道挖掘作业，则始于2026年8月。
+
+目前，当局已完成约1.6公里的隧道挖掘工作。
+
+据陆交局统计，中央集水区自然保护区内共有超过500种动物和逾1600种植物，属于本地环境敏感区。因此自然保护区内不会进行任何地面工程，地下工程也深至约80米，以降低对生态环境的影响。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/00037b68cfa9e1561cf8c9388aab8e2cefd881ea793a745b9de046974deabcea?w=800&ssl=1&quality=75"></div><p align="center"><em>跨岛线工程兼顾生态保护 陆交局首设生物多样性培训中心</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c4a533dc47e4593e0cf5b32bf397d18f2faf1b8c985881d63b66ad2ff0057a22?w=800&ssl=1&quality=75"></div><p align="center"><em>本地首用大直径钻凿机开挖地铁隧道 跨岛线工程效率提高</em></p>
+
+为减少地铁隧道整体占用的土地空间，这段隧道采用直径达12.78米，相当于组屋四层楼高的大直径泥浆隧道钻凿机开挖。这也是本地所有地铁项目中，迄今使用的最大型钻凿机。
+
+大直径隧道钻凿机挖掘的隧道横断面面积较大，工程团队只需在隧道中央竖起间隔墙，就可把隧道一分为二，隔成一对双向轨道。
+
+在一般地铁工程中，当局通常采用直径约6米的钻凿机进行两次挖掘作业，分别挖通两条较小的平行隧道，之后各建造一条地铁轨道。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a4af82660293767f8747a18fa1bc4436011d8dde8920f959e67a30ffe775d359?w=800&ssl=1&quality=75"></div><p align="center"><em>隧道钻凿机操作员须24小时在地底下的控制室监控器材状态，即便是非施工期间，也须有人在场。（叶振忠摄）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a6e24da2738c904ecb7669ad304a2b601f19f7dc890231a5a6358bf5ee76e1c3?w=800&ssl=1&quality=75"></div><p align="center"><em>媒体受邀参观大直径隧道钻凿机，旁观机器如何在开挖一段隧道后，在坑道内墙装上一片片衬砌。共有四段跨岛线—榜鹅延长线隧道采用大直径隧道钻凿机开挖，光明山站与CR14站之间隧道采用的钻凿机，是目前直径最大的。（叶振忠摄）</em></p>
+
+挖掘工程面对的挑战之一，是钻凿机刀盘被坚硬岩石严重磨损。工作人员须频繁检查和替换刀盘等工具，每片刀盘重达200公斤。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/60e1630d4d405e866a999afe5b25c2fd2e50d410c414abcd4158a78a9dcd9af2?w=800&ssl=1&quality=60"></div>
+
+通常，隧道内部修建与铺设工作都是待整条隧道挖通后才展开。不过，陆交局开创先例，在这段5公里长的隧道首次挖掘与铺设并进，以提高工程效率。
+
+工程团队采用特定器材作为栈桥，以便一边在已挖掘的空间铺设形成隧道底部的仰拱（invert），一边操作钻凿机继续向前挖掘。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d5e8c5c953aea6d87789b0f53e2a49cd6e284c1981a41c24971269a3176114bb?w=800&ssl=1&quality=75"></div><p align="center"><em>陆交局首次挖掘与铺设隧道并进，以加快工程进度。隧道挖掘作业分段进行，每段挖掘工作完成后，工人会在确保表面干燥、检查一切无误后，灌入浇筑铺设形成隧道底部的仰拱。同时，隧道钻凿机可继续在另一端向前开挖，节省时间。（叶振忠摄）</em></p>
+
+陆交局说：“采用仰拱浇筑栈桥（invert casting bridge），允许隧道掘进与仰拱铺设同步进行，无须先后作业，从而提高施工效率。后续工程也可提早展开，包括在大直径隧道内安装分隔东向与西向轨道的间隔墙。”
+
+由于这是陆交局首次采用这类并进作业方式，当局无法提供具体节余时间。
+
+在靠近CR14站这一端，陆交局因应土壤条件与地铁站岛式月台（即轨道在两侧，站台在中间）的结构，采用矿山法（mined tunneling）挖掘183米长的隧道。这是目前我国地铁网络中，最长一段采用矿山法开挖的隧道。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a4e7b84a9b312223c5afa95031d3480afc1d64567bc726769bd83c79c93dabc7?w=800&ssl=1&quality=75"></div><p align="center"><em>在靠近CR14站这一端，陆交局采用矿山法（mined tunneling）挖掘183米长的隧道。坑洞横断面约为10米高、8米宽。图中显示的只是隧道上半部分。（叶振忠摄）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1f46097c86e4b5e5d37c4b59cc3374e8ff5072474bd756226263fa8f581b666e?w=800&ssl=1&quality=75"></div><p align="center"><em>工程师会根据实地地质情况选用最适当的挖掘方法。例如，钻爆法（drill-and-blast）适用于较硬的岩石等地质，软土则采用机械挖掘。（叶振忠摄）</em></p>
+
+相较于隧道钻凿机的连续式掘进，矿山法施工以短段分步开挖的方式进行，每挖一段就由工程师检查，并在必要时采取适当的巩固措施，如安装钢条或钢架来加固隧道结构。
+
+记者到隧道内旁观这部分作业，当机械朝坑洞内墙喷射混凝土进行加固时，隧道里尘土飞扬，一不小心就会进入眼睛，令人稍感不适；机械钻挖时的声响也大得让记者不得不用双手捂住耳朵。工程团队都配备降噪耳塞和面罩等安全设备。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7766d9ceb0f225392290936d76eb7cf0efd1c275b27ea273cb1dd180fa9db3f3?w=800&ssl=1&quality=75"></div><p align="center"><em>陆交局采用机械钻机在石墙上钻洞，以安装钢条或钢架来加固隧道结构。（叶振忠摄）</em></p>
+
+为进一步提高作业安全，并减少工程所需的人力，陆交局也采用机械器材，将部分钻挖和加固步骤自动化。
+
+例如，工人可从较远的距离操控机械手喷浆机（robotic shotcrete machine）和机械钻机，分别进行加固与钻挖工作，进一步降低潜在风险。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2f3ef2efd8df5c0568363b80fae653f533c0d75fa65230f886b4bcd98cf9a3dd?w=800&ssl=1&quality=75"></div><p align="center"><em>工作人员操作机械手喷浆机朝坑洞内墙喷射混凝土进行加固时，隧道里尘土飞扬，或令人稍感不适。即便工作人员已穿戴必要的安全设备，最好还是保持较远距离。（叶振忠摄）</em></p>
+
+全面建成后，跨岛线全长约67公里，将是我国最长的全地下地铁线，从东部的樟宜和白沙等地连接至西部的大士和裕廊湖区，预计惠及超过10万户沿线居民，让乘客出行时间缩短多达50分钟。
+
+CR13与CR14两站之间的钻掘隧道土木工程合约颁给大林集团（Obayashi Corporation）和上海隧道工程（新加坡）组成的联营公司，总值7亿5800万元。
+
+跨岛线工程分阶段进行，第一阶段12个站预计最迟2030年竣工；上述隧道工程属于第二阶段，共有六个站，与跨岛线—榜鹅延长线的四个站一样，预计2032年建好。延伸至樟宜机场第五搭客大厦（T5）的跨岛线预计2030年代中期落成，第三阶段的四个站则预计2030年代末竣工。
+
+標籤：陆路交通管理局、跨岛地铁线、跨岛线、地铁、自然保护区
+
+
+---
 ### 马林百列路 两男驾驶路中央爆激烈争执
 
 *2027-01-02 15:58｜曾薪机*
@@ -128,7 +262,7 @@
 
 
 ---
-### 九旬翁离婚 向妻索赡养费
+### 住580万元私宅户头仅838元 九旬翁离婚向妻索赡养费
 
 *2027-01-02 14:38｜王佳慧*
 
@@ -261,72 +395,6 @@
 完整报道，请翻阅2027年1月2日的《新明日报》。
 
 標籤：民生民声、组屋、房地产
-
-
----
-### 登加拟设首个社区保健站 居民可就近获健康指导
-
-*2027-01-02 14:10｜卢慧菁*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/59d8f9241150bee57510997151ea0d691757cf423617a75c0cfc7d8e6aa40f5a?w=800&ssl=1&quality=75"></div><p align="center"><em>负责登加区事务的蔡厝港集选区议员朱佩玲星期六（1月2日）在脸书发文说，社区保健站拟设在田园弯第111A座组屋，由国立大学医学组织管理。 （取自朱佩玲脸书）</em></p>
-
-登加新镇拟设立首个社区保健站，让居民在住家附近就能获得社区护士和健康教练的一对一指导，协助他们养成健康生活习惯，以及更好地管理慢性疾病。
-
-负责登加区事务的蔡厝港集选区议员 朱佩玲 星期六（1月2日）在脸书发文说，社区保健站（Community Health Post）拟设在田园弯（Plantation Crescent）第111A座组屋，由国立大学医学组织管理。
-
-除了提供一对一的健康指导，有关方面也在探讨举办健康活动和工作坊，帮助居民改善生活习惯，以及更好地管理已有的疾病。
-
-社区保健站旨在让居民不必到医院或诊所，也能在邻里获得健康指导。根据保健卫生部的资料，社区保健站提供的服务包括用药管理和生活习惯指导，协助居民达到个人健康目标。
-
-本地三个公共医疗集群已在全岛设立数百个社区保健站，多数位于活跃乐龄中心等社区设施内。其中，负责西部地区的 国大医学组织 已在蔡厝港、武吉班让、裕廊和女皇镇等地设有90多个社区保健站。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f6cb2d403629ef1f0016fb25452612045de4c9fc18ff28c563f28ed03e6de1bc?w=800&ssl=1&quality=75"></div><p align="center"><em>武吉班让升级社区保健站 居民无须转介预约直接上门求助</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2b5ac68e2a124b91246d65ebb2e172915374b7ed3f7a6a5482ef48d347efbbee?w=800&ssl=1&quality=75"></div><p align="center"><em>新保集团部署百名协调员 东部居民急诊与住院次数大减</em></p>
-
-本身是神经科学家兼物理治疗师的朱佩玲说，登加是个仍在发展的新镇，她希望从一开始就将预防保健融入社区，让居民更方便地获得健康指导，及更好地管理慢性疾病。
-
-她指出，她接手登加区事务时，那里尚无设立社区保健站的计划。登加公民咨询委员会随后着手推动这项计划，与国大医学组织共同拟定方案，并物色合适地点。
-
-双方目前仍在敲定合作细节和运作安排，更多详情将在计划取得进一步进展后公布。
-
-根据统计，截至去年6月底，登加的居民人口约3万4000多人。
-
-標籤：登加、朱佩玲、健康生活、护士
-
-
----
-### 明地迷亚路垃圾车起火 公众在民防抵达前用水扑灭
-
-*2027-01-02 13:43｜姚进顺*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e0ef96c8097a00d3df7674f3c2539f4e9ca95e2c4d3a56a1253e607d8f9b40da?w=800&ssl=1&quality=70"></div><p align="center"><em>垃圾车事后将运载的垃圾倾倒在回收站前，民防人员事后到场展开调查。 （受访者提供）</em></p>
-
-一辆垃圾车在明地迷亚路组屋楼下的垃圾站外起火，车上运载的垃圾随后被倾倒在路上，现场也一度白烟滚滚，相当骇人。
-
-这起火患发生在星期六（1月2日）上午约9时45分，地点是明地迷亚路（Bendemeer Road）第10A座组屋楼下的垃圾站外。
-
-目睹事发过程的42岁公众伊奇（Yitch，从事人工智能创新领域）告诉《联合早报》，起火的是垃圾收集业者可瑞环境（Cora Environment）的垃圾车。
-
-根据伊奇提供的现场照片，一辆垃圾车停在组屋楼下的垃圾站前，车尾不断冒出白烟。垃圾车后来将车上的垃圾倒在路上，一辆消防车在接获消息后也很快赶到现场。
-
-伊奇说，民防的反应十分迅速，从他看到白烟冒出到消防车抵达，前后不到10分钟。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/27ebe2486959db5a8354631a18118a9f09fb623764e75b3237bd746082729637?w=800&ssl=1&quality=75"></div><p align="center"><em>废电池惹祸 资源回收车在榜鹅组屋起火</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/73b55dc536ef75289762368740cfc18381b646d7867f12c3242b2a2ee57fb13b?w=800&ssl=1&quality=75"></div><p align="center"><em>勿洛蓄水池路垃圾车起火 回收物倒满路面冒白烟</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3966281b2a65d0487fbcf991bc6bc66202631fe35331c3e9e0f94cda2e6c0cd4?w=800&ssl=1&quality=25"></div><p align="center"><em>停在明地迷亚路第10A座组屋楼下垃圾站前的垃圾车尾不断冒出白烟。（受访者提供）</em></p>
-
-新加坡民防部队 答复《联合早报》询问时指出，这起火患涉及垃圾车内的废弃物。在民防部队抵达之前，公众已用水桶盛水将火扑灭。事故没有造成人员伤亡，失火原因仍在调查中。
-
-《联合早报》正在向可瑞环境了解更多详情。
-
-无独有偶，上星期五（2026年12月25日）， 可瑞环境的一辆资源回收车在榜鹅一带组屋区发生火患 ，车厢中运载的垃圾冒出浓烟并起火燃烧。初步调查显示，火患很可能是由一包废电池引发。
-
-早前报道 ，本地近年发生因电子垃圾处理不当而引发的火患通报数量逐年攀升。国家环境局当时受询时说，每次发生垃圾车火患，业者都必须进行风险评估，执行安全工作程序，并采取措施将隐患降至最低。目前，所有垃圾车都配备至少一个便携式灭火器，所有员工也受过消防应急培训。
-
-標籤：新加坡民防部队、垃圾、起火、民生民声、火患
 
 
 ---
@@ -605,6 +673,8 @@ C929是中国自主研制的首款双通道远程宽体客机，与主要用于�
 ### 报复美以新一轮袭击 伊朗向至少七国发动打击
 
 *2027-01-02 16:33｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c40259437c08d720b57250ded40005f6a58424a60ebd89a60f728c42f818deb0?w=800&ssl=1&quality=75"></div><p align="center"><em>1月2日，从以色列占领的约旦河西岸城市拉姆安拉望去，可见一枚伊朗导弹飞越以色列上空。 （路透社）</em></p>
 
 为报复美国和以色列对其领土发动的新一轮袭击，伊朗官方声明和媒体报道显示，伊朗星期六（1月2日）向至少七个国家发动打击，使西亚地区的军事升级进一步扩大。
 

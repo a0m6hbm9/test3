@@ -1,3 +1,13 @@
+### From asylum rules to citizenship: How Europe has changed for migrants
+
+*2027-01-02 08:52*
+
+Across Europe, the rules on who is granted asylum, who is sent back and who can become a citizen are shifting. DW examines where migrants are still welcome, and on what terms.
+
+標籤：World
+
+
+---
 ### India news: Modi calls for de-escalation amid renewed Iran war
 
 *2027-01-02 08:00*
@@ -188,21 +198,11 @@ A massive avalanche struck Gund Gul Sheikh village in Kashmir's Gurez valley, wi
 
 
 ---
-### Pakistan: Dozens killed as Baloch rebels target army post
-
-*2026-12-31 21:01*
-
-Pakistan's military said 45 militants and 23 soldiers were killed in two separate ‌clashes ⁠in Balochistan and another province on the border with Afghanistan.
-
-標籤：News
-
-
----
 ### The world celebrates Beethoven's bicentennial
 
 *2026-12-31 14:45*
 
-The bicentennial of Beethoven's passing will be marked by extraordinary concerts, fresh perspectives, and an exploration of why the composer's music remains so compelling.
+The bicentennial of Beethoven's passing will be marked by extraordinary concerts, fresh perspectives and an exploration of why the composer's music remains so compelling.
 
 標籤：Culture
 

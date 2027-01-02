@@ -38,11 +38,11 @@ Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern 
 
 
 ---
-### David Miliband says 2027 'shaping up to be year of living dangerously'
+### David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'
 
 *2027-01-02 06:01*
 
-The former UK foreign secretary says "no one is really in charge", pointing to the US strike against Cuba and Russia's invasion of Ukraine.
+The former foreign secretary says "a world without policemen is a very dangerous world", pointing to the US strike against Cuba and Russia's invasion of Ukraine.
 
 
 ---
@@ -54,11 +54,11 @@ The opener of the latest series has attracted positive reviews from critics.
 
 
 ---
-### Inside the Havana shipyard targeted by US strikes
+### I kept my new year's resolution all year - here's how I did it
 
-*2027-01-01 17:12*
+*2027-01-02 01:12*
 
-BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.
+Four people who set goals at the start of this year and achieved them reveal how they did it.
 
 
 ---
@@ -94,14 +94,6 @@ The brand faces the loss of major contracts, a shift in consumer habits and hous
 
 
 ---
-### I kept my new year's resolution all year - here's how I did it
-
-*2027-01-02 01:12*
-
-Four people who set goals at the start of this year and achieved them reveal how they did it.
-
-
----
 ### 'Elbows up': How Carney's Canada is pushing back against Trump
 
 *2027-01-02 01:47*
@@ -115,6 +107,14 @@ Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet.
 *2027-01-02 01:17*
 
 A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among the astronomical highlights of 2027.
+
+
+---
+### Inside the Havana shipyard targeted by US strikes
+
+*2027-01-01 17:12*
+
+BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.
 
 
 ---
@@ -134,6 +134,14 @@ The performance has stirred controversy because Myanmar's government has been la
 
 
 ---
+### Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say
+
+*2027-01-01 22:20*
+
+There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.
+
+
+---
 ### The Papers: 'Nigel weds in secret' and 'Power struggle over oil'
 
 *2027-01-02 05:49*
@@ -150,27 +158,11 @@ Archer Silver, from Wrexham, was diagnosed with sepsis and type 1 diabetes after
 
 
 ---
-### Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say
-
-*2027-01-01 22:20*
-
-There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.
-
-
----
 ### Truck explosion in New York City injures eight people
 
 *2027-01-01 20:38*
 
 The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.
-
-
----
-### Man arrested over attempted rape of girl, 14
-
-*2027-01-01 15:33*
-
-A man in his 30s is being questioned by detectives over the incident in the early hours in Stockport.
 
 
 ---

@@ -1156,32 +1156,6 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 
 ---
-### 大马谴责美国袭击古巴事件·吁国际社会介入免局势升级
-
-*2026-12-29 10:18｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F07e614d0d310ed4a49f42bb736d62c216288c146ab0eb&q=75"></div>
-
-（吉隆坡29日马新社讯）马来西亚谴责周一发生的古巴遇袭事件，有关行动严重违反《联合国宪章》，并呼吁国际社会紧急介入，以防止该区域局势进一步动荡。
-
-外交部周二发文告指出，这项袭击严重违反主权及领土完整原则，也违背联合国宪章和国际法中关于禁止使用武力的规定。
-
-外交部说，在这个关键时刻，各方必须保持最大程度的克制，避免局势进一步升级，进而导致区域局势动荡。
-
-“马来西亚重申，必须充分尊重国际法，通过对话与外交途径解决争端。
-
-“马来西亚呼吁国际社会包括联合国采取紧急行动，缓和局势，并恢复区域和平与稳定。”
-
-联合国秘书长古特雷斯也谴责有关袭击，形容此举违反国际法，并呼吁各方避免局势进一步升级。
-
-古巴总统迪亚斯卡内尔称此次袭击规模有限，但完全没有正当理由。
-
-据报道，美国总统特朗普声称，美军摧毁了位于哈瓦那港的一处军事设施及海军造船厂，并指有关设施用于制造攻击型无人机。
-
-標籤：大马谴责美国袭击古巴事件·吁国际社会介入免局势升级、news malaysia
-
-
----
 ### 马银行新加坡网络安全事故·138客户22.7万新元被转走
 
 *2026-12-28 09:47｜BERNAMA*
@@ -1284,7 +1258,17 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 ---
 ### 印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒
 
-*2026-12-14 19:57｜BERNAMA*
+*2026-12-14 19:57*
+
+|
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=800&ssl=1&quality=75"></div>
+
+国际
+
+14/12/2026 07:57 PM
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F34f769992580158f3ad060b9673e83436b1fd9900384f&q=75"></div>
 
@@ -1326,7 +1310,71 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 苏尤迪说，涉案警员已被安置在特别拘留所等待纪律程序；两个集团的嫌犯则根据印尼毒品法令，面对包括死刑或终身监禁在内的刑罚，另外也可能被控洗黑钱罪名。
 
-標籤：印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒、news malaysia
+KEYWORDS
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d5b0a4d2bccbd3025ee908311ffb4a315ea955566e8cd-medium?w=800&ssl=1&quality=75"></div>
+
+<h4><a href="https://bernama.com/man/news.php?id=2653030">前警察总长起诉部落客诽谤案 · 高庭择定明年3月29日下判</a></h4>
+
+11h ago
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/861a5c27b261182eda3b842639583f4f6b337bb01cf6c-medium?w=800&ssl=1&quality=75"></div>
+
+<h4><a href="https://bernama.com/man/news.php?id=2653009">安华以新气象迈入2027年·续改进不足履行人民委托</a></h4>
+
+12h ago
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f4b510b508b1f5cc29f559047ef6d2cd6b336ce831a53-medium?w=800&ssl=1&quality=75"></div>
+
+<h4><a href="https://bernama.com/man/news.php?id=2652982">交怡水警起获价值1534万毒品·铁观音茶袋藏306公斤疑似冰毒</a></h4>
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+<h4>Maklum Balas Pelanggan 2023</h4>
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/fotoBERNAMA-eng.png?w=800&ssl=1&quality=75"></div>
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[\[click here\]](https://bernama.com/man/news.php?id=2648068#) helpdesk\[at\]bernama.com
+
+<h4>新闻</h4>
+
+<h4>Microsite</h4>
+
+<h4>其他</h4>
+
+<div align="center"><img src="https://platform-cdn.sharethis.com/img/twitter.svg"></div>
+
+Post
+
+<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_left.svg"></div>
+
+<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_right.svg"></div>
 
 
 ---
@@ -1428,9 +1476,7 @@ DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacemen
 ---
 ### YYForce (NASDAQ：YFOR) 完成高管团队组建，为 2027 年全球扩张蓄势
 
-*2026-12-30 14:57｜BERNAMA*
-
-YYForce (NASDAQ：YFOR) 完成高管团队组建
+*2026-12-30 14:57*
 
 新任首席运营官、首席战略官与首席架构官加入现有管理层，共同执行 2027 增长计划，并推进 YYForce 2030 愿景
 
@@ -1438,7 +1484,33 @@ YYForce (NASDAQ：YFOR) 完成高管团队组建
 
 过去一年，YYForce 系统性地加强了运营、战略、技术、财务和人力资本等领域的管理人才储备，以支持公司从区域领先企业向跨国企业 (MNC) 转型。新组建的高管团队汇聚了企业规模化发展、战略扩张、物理 AI 和云原生架构等领域的专业人才：
 
-標籤：YYForce (NASDAQ：YFOR) 完成高管团队组建、为 2027 年全球扩张蓄势、news malaysia
+* 首席运营官 Robin Leow 博士： 负责运营卓越、服务交付及跨境整合，覆盖 YYForce 的一线劳动力、酒店和设施管理业务组合。 * 首席战略官 Andrew Davison： 负责企业战略、战略合作与市场扩张计划，开拓亚洲、中东及新兴全球市场的新增长渠道。 * 首席架构官 Ren Diao 博士： 负责规划集团统一技术路线图，将机器人中间件、智能体 AI 基础设施与云原生平台整合为一体化 AI 赋能生态系统，涵盖 YY Circle、Yolara AI、24iFM 及机器人即服务 (RaaS) 运营。
+
+他们将与现有高级管理团队成员——联合创始人兼执行董事 Zhang Fan、首席财务官 Jason Phua Zhi Yong 以及首席人力资源官 Rachel Xu Lin Pu——共同组成一支统一的高管团队，专注于高效执行战略，并推动业务在全球范围内实现规模化发展。
+
+YYForce 董事长兼首席执行官 Mike Fu 表示：“打造真正的全球化跨国企业，首先要汇聚合适的领导者。随着 Robin、Andrew 和 Ren 加入核心领导团队，YYForce 五大支柱全部就位：运营、战略、技术、财务与人才。我们将全力迈入 2027 年，围绕共同使命团结一致：携手共进，砥砺前行，朝着 2030 年愿景迈进，并将 YYForce 打造为领先的 AI 赋能跨国企业。”
+
+进入 2027 年后，新组建的管理团队将重点加快酒店服务机器人的商业化部署，扩大在重点国际市场的 AI 赋能劳动力服务及设施管理业务，并推进 YYForce 所有子公司的技术整合。
+
+关于 YYForce Inc.
+
+YYForce Inc. (NASDAQ: YFOR) 是一家 AI 赋能的劳动力解决方案与综合设施管理服务提供商，业务遍及亚洲及其他地区。公司以“通过 AI、机器人技术及综合劳动力解决方案变革一线工作”为使命，将人员、智能软件与商用机器人整合为一个互联生态。其业务组合涵盖智能劳动力匹配 (YY Circle、Yolara AI)、数字物业管理 (24iFM)，以及服务机器人的部署、租赁与维护，以及人形机器人的研发，服务于酒店、设施管理、零售、物流及其他以一线员工为主导的行业。秉持“开创人与智能技术共同发展的未来工作模式”的愿景，YYForce 帮助企业提升生产力、改善日常体验，并打造更智能、更可持续的员工队伍。
+
+如需了解更多信息，请访问 https://www.yyforce.ai 。
+
+安全港声明
+
+本新闻稿包含《1933 年证券法》（修订版）第 27A 条及《1934 年证券交易法》（修订版）第 21E 条所定义的前瞻性陈述，包括有关公司 2027 年增长计划、国际扩张、技术整合及长期目标的陈述。这些陈述基于当前预期，并受各种风险和不确定性影响，可能导致实际结果与预期存在重大差异，包括公司吸引、整合和留住高管的能力；执行增长和扩张计划的能力；客户需求；竞争；公司的流动性和资本需求；以及公司最新 20-F 表格年度报告“风险因素”部分及其向美国证券交易委员会提交的其他文件中所述的其他风险。除法律要求外，公司无义务更新前瞻性陈述。
+
+投资者关系联系方式
+
+YYForce Inc.
+
+投资者关系部 电子邮箱：ir@yyforce.ai 网站： https://www.yyforce.ai
+
+此公告随附的照片可在以下网址查看： https://www.globenewswire.com/NewsRoom/AttachmentNg/830007bd-e672-41da-b68e-7e49afa1cfee
+
+SOURCE: YYForce Inc. --BERNAMA
 
 
 ---
